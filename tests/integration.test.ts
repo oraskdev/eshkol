@@ -235,11 +235,10 @@ describe("games, missions and rewards", () => {
     expect((await prisma.childProfile.findUniqueOrThrow({ where: { id: children[0].id } })).coins).toBe(40);
   });
 
-  it("rejects unknown, unplayable or disabled games and bad difficulty", async () => {
+  it("rejects unknown or disabled games and bad difficulty", async () => {
     const { room, children } = await makeClass();
     const base = { childId: children[0].id, classRoomId: room.id, userId: "u", score: 1, maxScore: 1, durationSec: 1 };
     expect(await recordGameSession({ ...base, slug: "nope", difficulty: "easy" })).toBeNull();
-    expect(await recordGameSession({ ...base, slug: "cake-maker", difficulty: "easy" })).toBeNull();
     expect(await recordGameSession({ ...base, slug: "memory", difficulty: "godmode" })).toBeNull();
     await prisma.game.update({ where: { slug: "memory" }, data: { isEnabled: false } });
     expect(await recordGameSession({ ...base, slug: "memory", difficulty: "easy" })).toBeNull();

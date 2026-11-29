@@ -34,9 +34,9 @@ describe("game rewards", () => {
 });
 
 describe("game registry", () => {
-  it("has 8 playable games, 25 slots, and a loader for every playable game", () => {
+  it("has 25 playable games and a loader for every one of them", () => {
     const playable = GAMES.filter((g) => g.playable);
-    expect(playable).toHaveLength(8);
+    expect(playable).toHaveLength(25);
     expect(GAMES).toHaveLength(25);
     expect(Object.keys(GAME_LOADERS).sort()).toEqual(playable.map((g) => g.slug).sort());
     expect(new Set(GAMES.map((g) => g.slug)).size).toBe(GAMES.length);

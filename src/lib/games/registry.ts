@@ -53,33 +53,33 @@ export type GameDef = {
 };
 
 export const GAMES: GameDef[] = [
-  // ── 8 playable MVP games ──────────────────────────────────────────────
+  // ── the first 8 games ─────────────────────────────────────────────────
   { slug: "racing", titleHe: "מרוץ מכוניות", descriptionHe: "עוברים נתיב, אוספים כוכבים ונזהרים מהקונוסים!", emoji: "🏎️", zone: "racing-world", skillHe: "קשב ותגובה", playable: true },
   { slug: "penalty", titleHe: "בעיטת עונשין", descriptionHe: "חמש בעיטות לשער — תצליחו לעבור את השוער?", emoji: "⚽", zone: "class-stadium", skillHe: "תזמון ודיוק", playable: true },
   { slug: "treasure-hunt", titleHe: "ציד האוצרות", descriptionHe: "מוצאים את כל האוצרות שמתחבאים באי.", emoji: "💎", zone: "treasure-island", skillHe: "התבוננות ופרטים", playable: true },
-  { slug: "memory", titleHe: "משחק הזיכרון", descriptionHe: "הופכים קלפים ומוצאים זוגות.", emoji: "🃏", zone: "amusement-park", skillHe: "זיכרון", playable: true },
+  { slug: "memory", titleHe: "משחק הזיכרון", descriptionHe: "הופכים קלפים ומוצאים זוגות של חברים מהכיתה.", emoji: "🃏", zone: "amusement-park", skillHe: "זיכרון", playable: true },
   { slug: "letter-catcher", titleHe: "תופסים אותיות", descriptionHe: "תופסים בסל את האות הנכונה לפני שהיא בורחת.", emoji: "🔤", zone: "space-station", skillHe: "זיהוי אותיות", playable: true },
   { slug: "math-monsters", titleHe: "מפלצות החשבון", descriptionHe: "עוזרים למפלצות החמודות לפתור תרגילים.", emoji: "👾", zone: "dino-park", skillHe: "חיבור וחיסור", playable: true },
   { slug: "maze", titleHe: "מבוך ההרפתקאות", descriptionHe: "מוצאים את הדרך אל אשכול הענבים.", emoji: "🧭", zone: "underwater", skillHe: "תכנון והתמצאות", playable: true },
   { slug: "paint", titleHe: "צובעים ומציירים", descriptionHe: "לוח ציור קסום עם דפי צביעה.", emoji: "🎨", zone: "candy-kingdom", skillHe: "יצירתיות", playable: true },
-  // ── 17 future slots (shown as "בקרוב") ────────────────────────────────
-  { slug: "pirate-count", titleHe: "סופרים מטבעות", descriptionHe: "כמה מטבעות יש בתיבה?", emoji: "🪙", zone: "treasure-island", skillHe: "מנייה", playable: false },
-  { slug: "map-puzzle", titleHe: "פאזל המפה", descriptionHe: "מרכיבים את מפת האוצר.", emoji: "🗺️", zone: "treasure-island", skillHe: "תפיסה חזותית", playable: false },
-  { slug: "pit-stop", titleHe: "עצירת מוסך", descriptionHe: "מתקנים את המכונית לפי הסדר.", emoji: "🔧", zone: "racing-world", skillHe: "רצף ופעולות", playable: false },
-  { slug: "traffic-lights", titleHe: "רמזור חכם", descriptionHe: "אדום, צהוב, ירוק — מתי נוסעים?", emoji: "🚦", zone: "racing-world", skillHe: "זהירות בדרכים", playable: false },
-  { slug: "dino-eggs", titleHe: "ביצי הדינוזאור", descriptionHe: "ממיינים ביצים מהקטנה לגדולה.", emoji: "🥚", zone: "dino-park", skillHe: "סדר וגודל", playable: false },
-  { slug: "fossil-dig", titleHe: "חופרים מאובנים", descriptionHe: "מגלים עצמות ומרכיבים שלד.", emoji: "🦴", zone: "dino-park", skillHe: "סבלנות ודיוק", playable: false },
-  { slug: "word-rocket", titleHe: "טיל המילים", descriptionHe: "בונים מילה מאותיות.", emoji: "🛰️", zone: "space-station", skillHe: "ראשית קריאה", playable: false },
-  { slug: "planet-sort", titleHe: "מסדרים כוכבי לכת", descriptionHe: "כל כוכב במקום שלו.", emoji: "🪐", zone: "space-station", skillHe: "מיון", playable: false },
-  { slug: "bubble-pop", titleHe: "בועות המספרים", descriptionHe: "מפוצצים בועות לפי הסדר.", emoji: "🫧", zone: "underwater", skillHe: "רצף מספרים", playable: false },
-  { slug: "fish-patterns", titleHe: "דגים בדוגמה", descriptionHe: "מה בא אחרי? ממשיכים את הדוגמה.", emoji: "🐟", zone: "underwater", skillHe: "דפוסים", playable: false },
-  { slug: "cake-maker", titleHe: "אופים עוגה", descriptionHe: "מקשטים עוגת יום הולדת.", emoji: "🎂", zone: "candy-kingdom", skillHe: "יצירתיות", playable: false },
-  { slug: "candy-shop", titleHe: "חנות הממתקים", descriptionHe: "קונים ומחשבים עודף.", emoji: "🍬", zone: "candy-kingdom", skillHe: "חשבון וכסף", playable: false },
-  { slug: "basket-shots", titleHe: "קולעים לסל", descriptionHe: "מכוונים וקולעים.", emoji: "🏀", zone: "class-stadium", skillHe: "קואורדינציה", playable: false },
-  { slug: "relay-race", titleHe: "מרוץ שליחים", descriptionHe: "כל הכיתה רצה יחד.", emoji: "🏃", zone: "class-stadium", skillHe: "שיתוף פעולה", playable: false },
-  { slug: "balloon-letters", titleHe: "בלוני האותיות", descriptionHe: "מפוצצים את הבלון עם האות.", emoji: "🎈", zone: "amusement-park", skillHe: "זיהוי אותיות", playable: false },
-  { slug: "carousel-rhymes", titleHe: "קרוסלת החרוזים", descriptionHe: "איזו מילה מתחרזת?", emoji: "🎠", zone: "amusement-park", skillHe: "מודעות פונולוגית", playable: false },
-  { slug: "music-maker", titleHe: "מנגנים יחד", descriptionHe: "יוצרים מנגינה משלכם.", emoji: "🎵", zone: "amusement-park", skillHe: "מוזיקה וקצב", playable: false },
+  // ── 17 class games: the children of the class are the characters ──────
+  { slug: "pirate-count", titleHe: "סופרים מטבעות", descriptionHe: "כמה מטבעות מצאו הפיראטים של הכיתה?", emoji: "🪙", zone: "treasure-island", skillHe: "מנייה", playable: true },
+  { slug: "map-puzzle", titleHe: "פאזל המפה", descriptionHe: "מרכיבים את מפת האוצר יחד עם צוות המשלחת מהכיתה.", emoji: "🗺️", zone: "treasure-island", skillHe: "תפיסה חזותית", playable: true },
+  { slug: "pit-stop", titleHe: "עצירת מוסך", descriptionHe: "מתקנים את המכונית של חבר מהכיתה לפי הסדר.", emoji: "🔧", zone: "racing-world", skillHe: "רצף ופעולות", playable: true },
+  { slug: "traffic-lights", titleHe: "רמזור חכם", descriptionHe: "עוזרים לחברים מהכיתה לחצות בבטחה.", emoji: "🚦", zone: "racing-world", skillHe: "זהירות בדרכים", playable: true },
+  { slug: "dino-eggs", titleHe: "ביצי הדינוזאור", descriptionHe: "ממיינים ביצים מהקטנה לגדולה עם שומרי הדינוזאורים.", emoji: "🥚", zone: "dino-park", skillHe: "סדר וגודל", playable: true },
+  { slug: "fossil-dig", titleHe: "חופרים מאובנים", descriptionHe: "חופרים עם הארכיאולוגים של הכיתה ומגלים שלד.", emoji: "🦴", zone: "dino-park", skillHe: "סבלנות ודיוק", playable: true },
+  { slug: "word-rocket", titleHe: "טיל המילים", descriptionHe: "בונים את השמות של ילדי הכיתה מאותיות.", emoji: "🛰️", zone: "space-station", skillHe: "ראשית קריאה", playable: true },
+  { slug: "planet-sort", titleHe: "מסדרים כוכבי לכת", descriptionHe: "האסטרונאוטים של הכיתה ממיינים — לאיזה כוכב?", emoji: "🪐", zone: "space-station", skillHe: "מיון", playable: true },
+  { slug: "bubble-pop", titleHe: "בועות המספרים", descriptionHe: "מפוצצים בועות לפי הסדר עם הצוללים מהכיתה.", emoji: "🫧", zone: "underwater", skillHe: "רצף מספרים", playable: true },
+  { slug: "fish-patterns", titleHe: "דגים בדוגמה", descriptionHe: "מה בא אחרי? ממשיכים את הדוגמה.", emoji: "🐟", zone: "underwater", skillHe: "דפוסים", playable: true },
+  { slug: "cake-maker", titleHe: "אופים עוגה", descriptionHe: "מקשטים עוגת יום הולדת לחבר או חברה מהכיתה.", emoji: "🎂", zone: "candy-kingdom", skillHe: "יצירתיות", playable: true },
+  { slug: "candy-shop", titleHe: "חנות הממתקים", descriptionHe: "חברים מהכיתה באים לקנות — סופרים ומחשבים.", emoji: "🍬", zone: "candy-kingdom", skillHe: "חשבון וכסף", playable: true },
+  { slug: "basket-shots", titleHe: "קולעים לסל", descriptionHe: "קולעים לסל, וכל הקבוצה מעודדת.", emoji: "🏀", zone: "class-stadium", skillHe: "קואורדינציה", playable: true },
+  { slug: "relay-race", titleHe: "מרוץ שליחים", descriptionHe: "כל הכיתה רצה יחד ומעבירה את המקל.", emoji: "🏃", zone: "class-stadium", skillHe: "שיתוף פעולה", playable: true },
+  { slug: "balloon-letters", titleHe: "בלוני האותיות", descriptionHe: "באיזו אות מתחיל השם של החבר?", emoji: "🎈", zone: "amusement-park", skillHe: "זיהוי אותיות", playable: true },
+  { slug: "carousel-rhymes", titleHe: "קרוסלת החרוזים", descriptionHe: "איזו מילה מתחרזת? החברים על הקרוסלה.", emoji: "🎠", zone: "amusement-park", skillHe: "מודעות פונולוגית", playable: true },
+  { slug: "music-maker", titleHe: "מנגנים יחד", descriptionHe: "להקת הכיתה מנגנת — ואתם איתה.", emoji: "🎵", zone: "amusement-park", skillHe: "מוזיקה וקצב", playable: true },
 ];
 
 export function getGame(slug: string): GameDef | undefined {

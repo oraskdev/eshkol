@@ -123,7 +123,7 @@ export function GameShell({ slug, title, emoji, description, classInfo }: { slug
             ))}
           </div>
           <p className="font-display text-xl font-semibold">
-            {ok.coins > 0 ? <>הרווחת {ok.stars} כוכבים ו־{ok.coins} מטבעות 🪙</> : <>שיחקת יפה! עוד רגע יהיו גם מטבעות 😊</>}
+            {ok.coins > 0 ? <>הרווחת {ok.stars === 1 ? "כוכב אחד" : `${ok.stars} כוכבים`} ו־{ok.coins} מטבעות 🪙</> : <>שיחקת יפה! עוד רגע יהיו גם מטבעות 😊</>}
           </p>
           {ok.petLeveledUp && <p className="chip bg-leaf text-white">🐾 חיית המחמד שלך עלתה רמה!</p>}
           {ok.missionsCompleted.map((m) => (

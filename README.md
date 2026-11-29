@@ -38,9 +38,16 @@ no third-party analytics, no rankings.
 handed to the child ("מצב ילדים"); grown-up zones stay locked until the parent re-enters the
 password (or, for Google-only accounts, answers a grown-up arithmetic question).
 
-**The 8 playable games** (25 slots are defined; the other 17 show as "בקרוב"):
-racing 🏎️, penalty kicks ⚽, treasure hunt 💎, memory 🃏, letter catcher 🔤, math monsters 👾,
-maze 🧭, colour & paint 🎨. Every game gets three difficulty levels, stars/coins, pet XP,
+**25 playable games** across the eight worlds. The first eight: racing 🏎️, penalty kicks ⚽, treasure
+hunt 💎, memory 🃏, letter catcher 🔤, math monsters 👾, maze 🧭, colour & paint 🎨. The other
+seventeen are *class games*, in which **the children of the class are the characters**: coin-counting
+pirates, the map-puzzle expedition crew, pit-stop drivers, safe road crossing, dino-egg keepers,
+fossil diggers, spelling classmates' names on a rocket, sorting astronauts, bubble divers, sea
+patterns, a birthday cake for a classmate, candy-shop customers, the basketball team, a whole-class
+relay race, first-letter-of-a-name balloons, carousel rhymes and the class band. Memory cards are
+classmates' faces too. Games get classmates through `useClass()` (`src/games/class-context.tsx`):
+first name + cartoon avatar only, under the same consent rule as the classroom screen. Every game
+gets three difficulty levels, stars/coins, pet XP,
 achievement checks, automatic mission completion and a gentle "time for a break" hint after 20 minutes.
 
 **Brand:** an original glossy grape-cluster mark (*eshkol* = cluster), animated splash, loading
@@ -217,10 +224,11 @@ switched on/off at any time in the parent settings.
 
 ## Adding a game
 
-1. Add an entry to `GAMES` in `src/lib/games/registry.ts` (or flip an existing "בקרוב" slot to `playable: true`).
+1. Add an entry to `GAMES` in `src/lib/games/registry.ts` (`playable: true`; `false` shows it as "בקרוב").
 2. Create `src/games/<slug>/index.tsx` — a client component implementing `GameProps`
    (`difficulty`, `onFinish({score, maxScore})` exactly once, `sound(name)`). Use `PhaserStage` for a
-   Phaser game or plain React. No menus or game-over screens: `GameShell` provides them.
+   Phaser game or plain React, and `useClass()` / `<KidFace>` to put classmates in the game. No menus or
+   game-over screens: `GameShell` provides them.
 3. Register the lazy loader in `src/games/loaders.ts`.
 4. Sync the catalogue: *Admin → נתוני דוגמה → סנכרון קטלוג* (or `npm run db:seed`).
 
@@ -338,7 +346,7 @@ asks for the secret values.
 - [x] Hebrew, RTL, mobile-first, child-friendly UI; brand "אשכול – א׳1 / ESHKOL A1" configurable
 - [x] Teacher visible in the child experience; class-hero concept, changeable by the admin
 - [x] Invite-only onboarding, consent recorded, photo upload, parents see only their own child
-- [x] Classroom, world map (8 zones), stories library, virtual pet, 8 working games
+- [x] Classroom, world map (8 zones), stories library, virtual pet, 25 working games
 - [x] Achievements, badges, certificates, soft streaks, no comparative ranking
 - [x] Admin and teacher dashboards; analytics, live users, AI usage, privacy requests, export
 - [x] Prisma migrations, idempotent seed, `.env.example`, Render blueprint, health check
@@ -372,7 +380,6 @@ rebuilt from the migrations on every run.
 - *Read aloud* — uses the device's built-in Hebrew voice; quality depends on the device.
 - *Video stories* — a story can carry an `https` `.mp4`/`.webm` URL; there is no upload or streaming pipeline.
 - *Printables* — four built-in sheets, certificates, and published AI ideas; AI images are not generated.
-- *17 "בקרוב" game slots* — metadata only.
 
 **Suggested next steps:** invite e-mails; S3/R2 storage driver;
 multi-class admin UI; real audio files; more games; per-holiday themes; a teacher-side content
