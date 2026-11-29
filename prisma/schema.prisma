@@ -580,3 +580,15 @@ model NikudCache {
   vocalized String
   createdAt DateTime @default(now())
 }
+
+/// One-time e-mail password reset links (only the hash is stored).
+model PasswordReset {
+  id        String    @id @default(cuid())
+  userId    String
+  tokenHash String    @unique
+  expiresAt DateTime
+  usedAt    DateTime?
+  createdAt DateTime  @default(now())
+
+  @@index([userId])
+}

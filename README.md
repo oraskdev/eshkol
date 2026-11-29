@@ -27,7 +27,7 @@ no third-party analytics, no rankings.
 
 | Zone | Route | Who | What |
 | --- | --- | --- | --- |
-| Public | `/`, `/about`, `/privacy`, `/terms`, `/login`, `/invite` | anyone | Branding only — never a child's name, photo or avatar |
+| Public | `/`, `/about`, `/privacy`, `/terms`, `/login`, `/forgot`, `/invite` | anyone | Branding only — never a child's name, photo or avatar |
 | Onboarding | `/onboarding/*` | invited parent | code → confirm child → account (password or Google) → consent → photo → avatar/profile → enter |
 | Child world | `/world/*` | parent session (optionally locked in *child mode*) | home, virtual classroom, world map (8 zones), games hub, 8 games, pet, stories, achievements, birthdays, printables, profile, gallery |
 | Parent zone | `/parent`, `/parent/settings` | parent | own child only: progress, teacher notices, photo, avatar, consents, deletion request, password |
@@ -103,6 +103,7 @@ See [`.env.example`](.env.example) — every variable is documented there.
 | `OPENAI_API_KEY`, `OPENAI_MODEL` | optional | AI tools; everything works without them |
 | `AVATAR_AI_ENABLED`, `OPENAI_IMAGE_MODEL` | optional | photo → cartoon avatar through OpenAI (off by default) |
 | `NIKUD_ENABLED`, `NIKUD_DEFAULT` | optional | site-wide nikud switch |
+| `RESEND_API_KEY`, `EMAIL_FROM` | optional | "forgot password" e-mails through Resend (the sending domain must be verified there) |
 | `TEST_DATABASE_URL` | tests | **wiped on every test run** — must contain `test` in its name |
 
 ## Database, migrations, seed
@@ -117,7 +118,7 @@ The schema covers: `User`, `Session`, `ClassRoom`, `TeacherProfile`, `ParentProf
 `InviteCode`, `ConsentRecord`, `ChildPhotoAsset`, `AvatarAsset`, `Mission`, `MissionCompletion`,
 `Announcement`, `Game`, `GameSession`, `Achievement`, `ChildAchievement`, `Pet`, `PetEvent`, `Story`,
 `StoryView`, `ActivityLog`, `AuditLog`, `AppSetting`, `ThemeSetting`, `BirthdayEvent`, `AIUsageLog`,
-`GeneratedContent`, `DeletionRequest`, `NikudCache`. `Role` is an enum.
+`GeneratedContent`, `DeletionRequest`, `NikudCache`, `PasswordReset`. `Role` is an enum.
 
 **Multi-class ready:** every child, mission, story, announcement, theme and setting belongs to a
 `ClassRoom`. Only class A1 is seeded and `getClassRoom()` (in `src/lib/classroom.ts`) currently
@@ -242,6 +243,9 @@ Google never creates an account on its own: a Google identity either matches an 
   child's *customised* avatar only with the parent's optional consent; otherwise a generic character.
 - **Last names** are visible to the admin only. Children, parents and the teacher's child-facing
   views show first names / nicknames.
+- **Password recovery.** `/forgot` e-mails a one-hour, single-use link (only its hash is stored) and
+  answers identically whether or not the address exists; using it signs out every device. Without
+  `RESEND_API_KEY` the admin resets passwords instead.
 - **Sessions.** Random 256-bit token in an httpOnly, SameSite=Lax (Secure in production) cookie; only
   its SHA-256 hash is stored. Passwords are bcrypt hashes. Changing or resetting a password signs
   out every other device.
@@ -261,8 +265,7 @@ Google never creates an account on its own: a Google identity either matches an 
 - **Positive only.** No rankings; the class board shows one collective star total. The pet never
   gets sad or sick; a missed day simply restarts the streak.
 
-Known limits: the rate limiter is in-memory (fine for one instance); there is no e-mail-based
-password recovery yet (the admin resets passwords); storage is local disk behind a small interface
+Known limits: the rate limiter is in-memory (fine for one instance); storage is local disk behind a small interface
 (`src/lib/storage.ts`) that can be swapped for S3/R2.
 
 ## Deploying to Render
@@ -312,7 +315,7 @@ asks for the secret values.
 npm test
 ```
 
-53 tests. Unit tests cover the pure rules (rewards and score clamping, pet, achievements,
+55 tests. Unit tests cover the pure rules (rewards and score clamping, pet, achievements,
 permissions, invite codes, tokens, upload sniffing, the child-safety filter, dates, nikud and name
 masking). Integration tests run the real services against PostgreSQL: the invite flow (including
 concurrent redemption), consent, parent/child isolation, personalised-story visibility, photo
@@ -334,7 +337,7 @@ rebuilt from the migrations on every run.
 - *Printables* — four built-in sheets, certificates, and published AI ideas; AI images are not generated.
 - *17 "בקרוב" game slots* — metadata only.
 
-**Suggested next steps:** e-mail password recovery and invite e-mails; S3/R2 storage driver;
+**Suggested next steps:** invite e-mails; S3/R2 storage driver;
 multi-class admin UI; real audio files; more games; per-holiday themes; a teacher-side content
 approval queue; automated end-to-end browser tests in CI.
 

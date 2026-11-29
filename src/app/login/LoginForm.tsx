@@ -18,6 +18,7 @@ export function LoginForm() {
       </div>
       <FormMessage state={state} />
       <SubmitButton>כניסה ✨</SubmitButton>
+      <a href="/forgot" className="text-center text-sm text-grape-600 underline">שכחתי סיסמה</a>
     </form>
   );
 }

@@ -10,6 +10,7 @@ import { buyAccessory, getOrCreatePet, hatchPet, petAct } from "@/lib/services/p
 import { saveChildPhoto } from "@/lib/services/photos";
 import { createDeletionRequest, executeDeletion } from "@/lib/services/privacy";
 import { storage } from "@/lib/storage";
+import { createPasswordReset, resetPassword } from "@/lib/services/password-reset";
 import { storyFilter } from "@/lib/world-data-core";
 
 beforeEach(resetDb);
@@ -252,6 +253,38 @@ describe("pet shop", () => {
     expect((await hatchPet(children[0].id, "ענבי")).ok).toBe(true);
     await prisma.pet.update({ where: { childId: children[0].id }, data: { hunger: 40 } });
     expect(await petAct(children[0].id, "feed")).toMatchObject({ gainedXp: 5 });
+  });
+});
+
+describe("password reset by e-mail", () => {
+  it("issues a single-use, expiring token and signs out other sessions", async () => {
+    const { children } = await makeClass();
+    const fam = await onboard(children[0].id, "a@example.com");
+    await prisma.session.create({ data: { userId: fam.userId, tokenHash: "old-session", expiresAt: new Date(Date.now() + 1e6) } });
+
+    expect(await createPasswordReset("nobody@example.com")).toBeNull();
+    const first = await createPasswordReset("A@Example.com");
+    const second = await createPasswordReset("a@example.com");
+    expect(first && second).toBeTruthy();
+    expect(await prisma.passwordReset.count()).toBe(1); // a new request invalidates the previous link
+    expect((await prisma.passwordReset.findFirstOrThrow()).tokenHash).not.toBe(second!.token); // only a hash is stored
+
+    expect(await resetPassword(first!.token, "brand-new-pass")).toBe("invalid");
+    expect(await resetPassword(second!.token, "short")).toBe("weak");
+    expect(await resetPassword(second!.token, "brand-new-pass")).toBe("ok");
+    expect(await resetPassword(second!.token, "another-pass-1")).toBe("invalid");
+
+    const user = await prisma.user.findUniqueOrThrow({ where: { id: fam.userId } });
+    expect(await verifyPassword("brand-new-pass", user.passwordHash!)).toBe(true);
+    expect(await prisma.session.count({ where: { userId: fam.userId } })).toBe(0);
+  });
+
+  it("rejects expired tokens", async () => {
+    const { children } = await makeClass();
+    await onboard(children[0].id, "a@example.com");
+    const r = await createPasswordReset("a@example.com");
+    await prisma.passwordReset.updateMany({ data: { expiresAt: new Date(Date.now() - 1000) } });
+    expect(await resetPassword(r!.token, "brand-new-pass")).toBe("invalid");
   });
 });
 

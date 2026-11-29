@@ -35,6 +35,7 @@ export async function executeDeletion(childId: string, scope: DeletionScope, han
       await tx.consentRecord.deleteMany({ where: { childId } });
       await tx.birthdayEvent.deleteMany({ where: { childId } });
       await tx.inviteCode.deleteMany({ where: { childId } });
+      if (child.parent && child.parent.children.length <= 1) await tx.passwordReset.deleteMany({ where: { userId: child.parent.userId } });
       await tx.childProfile.update({
         where: { id: childId },
         data: {
