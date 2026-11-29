@@ -201,6 +201,19 @@ export async function changeOwnPasswordAction(_: FormState, form: FormData): Pro
   return { ok: "הסיסמה הוחלפה ✅" };
 }
 
+export async function changeOwnEmailAction(_: FormState, form: FormData): Promise<FormState> {
+  const { auth } = await ctx();
+  const email = text(form, "email", 200).toLowerCase();
+  if (!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email)) return { error: "כתובת האימייל לא תקינה." };
+  const taken = await prisma.user.findUnique({ where: { email } });
+  if (taken && taken.id !== auth.userId) return { error: "האימייל כבר בשימוש." };
+  // A new address must be linked to Google again on the next Google sign-in.
+  await prisma.user.update({ where: { id: auth.userId }, data: { email, googleSub: null, displayName: text(form, "displayName", 60) || auth.displayName } });
+  await audit(auth.userId, "ADMIN_EMAIL_CHANGED");
+  refresh();
+  return { ok: "הפרטים עודכנו ✅ מהכניסה הבאה משתמשים באימייל החדש (אפשר גם עם Google)." };
+}
+
 // ── Content ─────────────────────────────────────────────────────────────
 export async function saveStoryAction(_: FormState, form: FormData): Promise<FormState> {
   const { auth, room } = await ctx();

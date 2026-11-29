@@ -7,12 +7,12 @@ import { ActionForm } from "@/components/ui/ActionForm";
 import { Logo } from "@/components/brand/Logo";
 import { ChildAvatar } from "@/components/avatar/ChildAvatar";
 import { HeroFigure } from "@/components/world/HeroFigure";
-import { changeOwnPasswordAction, saveBrandingAction, saveHeroAction, toggleThemeAction } from "../actions";
+import { changeOwnEmailAction, changeOwnPasswordAction, saveBrandingAction, saveHeroAction, toggleThemeAction } from "../actions";
 
 export const metadata = { title: "מיתוג והגדרות" };
 
 export default async function SettingsPage() {
-  await requireZone("admin");
+  const auth = await requireZone("admin");
   const room = await getClassRoom();
   const [kids, themes] = await Promise.all([
     prisma.childProfile.findMany({ where: { classRoomId: room.id }, orderBy: { firstName: "asc" }, select: { id: true, firstName: true, lastName: true } }),
@@ -79,6 +79,13 @@ export default async function SettingsPage() {
               ))}
             </div>
             <p className="mt-2 text-xs text-ink/55">מצב פעיל מוצג כסמל בסרגל העליון של הילדים. ערכות עיצוב מלאות לכל חג — בהמשך.</p>
+          </Panel>
+          <Panel title="👤 החשבון שלי">
+            <ActionForm action={changeOwnEmailAction} submit="עדכון">
+              <input name="displayName" defaultValue={auth.displayName} maxLength={60} aria-label="שם" className="field" />
+              <input name="email" type="email" dir="ltr" required defaultValue={auth.email} aria-label="אימייל" className="field" />
+              <p className="text-xs text-ink/55">אם זו כתובת Gmail, אפשר להיכנס איתה גם דרך ״כניסה עם Google״.</p>
+            </ActionForm>
           </Panel>
           <Panel title="🔑 הסיסמה שלי">
             <ActionForm action={changeOwnPasswordAction} submit="החלפה" resetOnOk>
