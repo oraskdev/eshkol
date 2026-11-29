@@ -271,6 +271,70 @@ describe("guided tour", () => {
   });
 });
 
+describe("visitor tracking", () => {
+  it("hashes visitors irreversibly and rotates them daily", async () => {
+    const { visitorHash } = await import("@/lib/visitors");
+    const a = visitorHash("1.2.3.4", "UA", "2026-11-29", "s");
+    expect(a).toBe(visitorHash("1.2.3.4", "UA", "2026-11-29", "s"));
+    expect(a).not.toBe(visitorHash("1.2.3.4", "UA", "2026-11-30", "s"));
+    expect(a).not.toBe(visitorHash("1.2.3.5", "UA", "2026-11-29", "s"));
+    expect(a).not.toContain("1.2.3.4");
+  });
+  it("cleans paths and referrers, detects bots and devices", async () => {
+    const { cleanPath, cleanReferrer, deviceOf, isBot } = await import("@/lib/visitors");
+    expect(cleanPath("/reset?token=SECRET")).toBe("/reset");
+    expect(cleanPath("/world/stories/cmx25qyug000j7ddcvb0j415q")).toBe("/world/stories/:id");
+    expect(cleanPath("/api/files/photo/x")).toBeNull();
+    expect(cleanPath("https://evil.example/")).toBeNull();
+    expect(cleanReferrer("https://www.google.com/search?q=secret", "kitaalef.com")).toBe("google.com");
+    expect(cleanReferrer("https://kitaalef.com/login", "kitaalef.com")).toBeNull();
+    expect(cleanReferrer("not a url", "kitaalef.com")).toBeNull();
+    expect(isBot("Googlebot/2.1")).toBe(true);
+    expect(isBot("")).toBe(true);
+    expect(isBot("Mozilla/5.0 (iPhone; CPU iPhone OS 17_0) Mobile Safari")).toBe(false);
+    expect(deviceOf("Mozilla/5.0 (iPhone) Mobile")).toBe("mobile");
+    expect(deviceOf("Mozilla/5.0 (iPad)")).toBe("tablet");
+    expect(deviceOf("Mozilla/5.0 (Windows NT 10.0)")).toBe("desktop");
+  });
+});
+
+describe("inbox", () => {
+  it("verifies signed webhooks and rejects forged, stale or unsigned ones", async () => {
+    const { verifyWebhook } = await import("@/lib/inbox");
+    const { createHmac } = await import("node:crypto");
+    const key = Buffer.from("super-secret-key-material");
+    const secret = "whsec_" + key.toString("base64");
+    const now = 1_800_000_000_000;
+    const ts = String(now / 1000);
+    const body = '{"type":"email.received"}';
+    const sig = "v1," + createHmac("sha256", key).update(`msg_1.${ts}.${body}`).digest("base64");
+    const h = { id: "msg_1", timestamp: ts, signature: sig };
+    expect(verifyWebhook(secret, h, body, now)).toBe(true);
+    expect(verifyWebhook(secret, { ...h, signature: "v1,AAAA " + sig }, body, now)).toBe(true); // key rotation: any match
+    expect(verifyWebhook(secret, h, body + " ", now)).toBe(false);
+    expect(verifyWebhook("whsec_" + Buffer.from("other").toString("base64"), h, body, now)).toBe(false);
+    expect(verifyWebhook(secret, h, body, now + 6 * 60_000)).toBe(false);
+    expect(verifyWebhook(secret, { ...h, signature: null }, body, now)).toBe(false);
+    expect(verifyWebhook("", h, body, now)).toBe(false);
+  });
+  it("threads by sender + subject, parses addresses and keeps only our own recipients", async () => {
+    const { baseSubject, cleanLocalPart, htmlToText, isValidEmail, ownRecipient, parseAddress, replySubject, threadKeyOf } = await import("@/lib/inbox");
+    expect(parseAddress('"Dana Cohen" <Dana@Example.com>')).toEqual({ name: "Dana Cohen", address: "dana@example.com" });
+    expect(parseAddress("x@y.co")).toEqual({ name: null, address: "x@y.co" });
+    expect(baseSubject("Re: RE: Fwd: שאלה")).toBe("שאלה");
+    expect(threadKeyOf("A@b.co", "Re: שאלה")).toBe(threadKeyOf("a@b.co", "שאלה"));
+    expect(threadKeyOf("a@b.co", "שאלה")).not.toBe(threadKeyOf("c@b.co", "שאלה"));
+    expect(replySubject("שאלה")).toBe("Re: שאלה");
+    expect(replySubject("re: שאלה")).toBe("re: שאלה");
+    expect(ownRecipient(["x@other.com", "Info <INFO@kitaalef.com>"], "kitaalef.com")).toBe("info@kitaalef.com");
+    expect(ownRecipient(["x@other.com", "a@notkitaalef.com.evil.com"], "kitaalef.com")).toBeNull();
+    expect(htmlToText("<p>שלום<br>עולם</p><script>alert(1)</script>")).toBe("שלום\nעולם");
+    expect(isValidEmail("a@b.co")).toBe(true);
+    expect(isValidEmail("a@b.co\nBcc: x@y.z")).toBe(false);
+    expect(cleanLocalPart("In fo<>\r\n")).toBe("info");
+  });
+});
+
 describe("rate limiter", () => {
   it("blocks after the limit and recovers after the window", () => {
     resetRateLimits();

@@ -84,6 +84,8 @@ model User {
   googleSub    String?   @unique
   role         Role
   displayName  String
+  /// Only a super admin may grant or revoke the ADMIN role.
+  isSuperAdmin Boolean   @default(false)
   disabled     Boolean   @default(false)
   lastLoginAt  DateTime?
   lastSeenAt   DateTime?
@@ -597,4 +599,43 @@ model PasswordReset {
   createdAt DateTime  @default(now())
 
   @@index([userId])
+}
+
+/// Anonymous page-view log for the visitors panel. No IP address is stored:
+/// `visitor` is a hash that changes every day and cannot be reversed.
+model PageView {
+  id        String   @id @default(cuid())
+  path      String
+  visitor   String
+  /// "anon" | "PARENT" | "TEACHER" | "ADMIN"
+  audience  String   @default("anon")
+  referrer  String?
+  device    String   @default("desktop")
+  country   String?
+  createdAt DateTime @default(now())
+
+  @@index([createdAt])
+}
+
+/// In-app mailbox: mail received at the class domain and the replies sent.
+model InboxMessage {
+  id         String   @id @default(cuid())
+  direction  String // "IN" | "OUT"
+  providerId String?  @unique
+  threadKey  String
+  fromAddr   String
+  fromName   String?
+  toAddr     String
+  subject    String
+  text       String
+  html       String?
+  messageId  String?
+  inReplyTo  String?
+  attachments Json?
+  isRead     Boolean  @default(false)
+  sentById   String?
+  createdAt  DateTime @default(now())
+
+  @@index([threadKey, createdAt])
+  @@index([createdAt])
 }

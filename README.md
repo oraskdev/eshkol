@@ -32,7 +32,7 @@ no third-party analytics, no rankings.
 | Child world | `/world/*` | parent session (optionally locked in *child mode*) | guided tour with the hero's explainer video, home, virtual classroom, world map (8 zones), games hub, 8 games, pet, stories, achievements, birthdays, printables, profile, gallery |
 | Parent zone | `/parent`, `/parent/settings` | parent | own child only: progress, teacher notices, photo, avatar, consents, deletion request, password |
 | Teacher zone | `/teacher/*` | teacher, admin | dashboard, missions, announcements, birthday planner, class progress, hand out badges |
-| Admin zone | `/admin/*` | admin | dashboard, roster + bulk import, invite codes (+ printable cards, CSV export), teachers/accounts, stories + game toggles, AI tools, analytics + live users, branding/hero/themes, privacy & deletion, demo tools |
+| Admin zone | `/admin/*` | admin | visitors panel, e-mail inbox, role management (super admin), dashboard, roster + bulk import, invite codes (+ printable cards, CSV export), teachers/accounts, stories + game toggles, AI tools, analytics + live users, branding/hero/themes, privacy & deletion, demo tools |
 
 **Roles:** `ADMIN`, `TEACHER`, `PARENT`, and `CHILD_VIEW` — the *active* role of a session that was
 handed to the child ("מצב ילדים"); grown-up zones stay locked until the parent re-enters the
@@ -103,6 +103,8 @@ See [`.env.example`](.env.example) — every variable is documented there.
 | `OPENAI_API_KEY`, `OPENAI_MODEL` | optional | AI tools; everything works without them |
 | `AVATAR_AI_ENABLED`, `OPENAI_IMAGE_MODEL` | optional | photo → cartoon avatar through OpenAI (off by default) |
 | `NIKUD_ENABLED`, `NIKUD_DEFAULT` | optional | site-wide nikud switch |
+| `SEED_SUPERADMIN_EMAIL` / `SEED_SUPERADMIN_PASSWORD` | optional | the super admin — the only account that can grant or revoke the ADMIN role (defaults to the first admin) |
+| `RESEND_WEBHOOK_SECRET` | optional | signing secret of the inbound-mail webhook (admin inbox) |
 | `RESEND_API_KEY`, `EMAIL_FROM` | optional | "forgot password" e-mails through Resend (the sending domain must be verified there) |
 | `TEST_DATABASE_URL` | tests | **wiped on every test run** — must contain `test` in its name |
 
@@ -118,7 +120,7 @@ The schema covers: `User`, `Session`, `ClassRoom`, `TeacherProfile`, `ParentProf
 `InviteCode`, `ConsentRecord`, `ChildPhotoAsset`, `AvatarAsset`, `Mission`, `MissionCompletion`,
 `Announcement`, `Game`, `GameSession`, `Achievement`, `ChildAchievement`, `Pet`, `PetEvent`, `Story`,
 `StoryView`, `ActivityLog`, `AuditLog`, `AppSetting`, `ThemeSetting`, `BirthdayEvent`, `AIUsageLog`,
-`GeneratedContent`, `DeletionRequest`, `NikudCache`, `PasswordReset`. `Role` is an enum.
+`GeneratedContent`, `DeletionRequest`, `NikudCache`, `PasswordReset`, `PageView`, `InboxMessage`. `Role` is an enum.
 
 **Multi-class ready:** every child, mission, story, announcement, theme and setting belongs to a
 `ClassRoom`. Only class A1 is seeded and `getClassRoom()` (in `src/lib/classroom.ts`) currently
@@ -183,6 +185,24 @@ switched on/off at any time in the parent settings.
   consent *and* whom you marked "מוצג" — and always the cartoon avatar, never a photo.
 - **Deletion requests:** *Admin → פרטיות ומחיקה* — execute or reject parents' requests, or delete
   proactively. Every sensitive action is written to the audit log shown on the same page.
+
+## Super admin, visitors panel and inbox
+
+- **Super admin.** One account (`SEED_SUPERADMIN_EMAIL`) carries `isSuperAdmin`. Only it can create
+  admins or change a user's role (*Admin → מורים ומנהלים → הרשאות ניהול*). Other admins cannot reset,
+  disable or demote a super admin, nor reset/disable each other. A role change signs the user out.
+- **Visitors panel** (*Admin → מבקרים*). Internal, cookie-less page-view analytics: live visitors,
+  unique visitors, views per day, top pages, referrers, devices, countries, guests vs. signed-in roles.
+  No IP address is stored — a visitor is a one-way hash of day + IP + browser + server secret, so it
+  rotates daily and cannot be reversed. Paths are stripped of query strings and record ids; bots are
+  ignored; raw rows are kept for about six months.
+- **Inbox** (*Admin → דואר*). Mail sent to any address at the class domain is delivered by a signed
+  Resend `email.received` webhook to `/api/webhooks/resend`, stored, threaded by sender + subject, and
+  can be answered or composed from the app (replies go out from the address that was written to, with
+  `In-Reply-To` set). Setup: enable *receiving* for the domain in Resend, add its MX record, create
+  the webhook and put its signing secret in `RESEND_WEBHOOK_SECRET`. Mail for other domains on the
+  same Resend account is ignored. Original HTML is only ever shown inside a script-less sandboxed
+  frame with remote content blocked; attachments are listed but not stored.
 
 ## Adding a game
 
@@ -321,7 +341,7 @@ asks for the secret values.
 npm test
 ```
 
-56 tests. Unit tests cover the pure rules (rewards and score clamping, pet, achievements,
+60 tests. Unit tests cover the pure rules (rewards and score clamping, pet, achievements,
 permissions, invite codes, tokens, upload sniffing, the child-safety filter, dates, nikud and name
 masking). Integration tests run the real services against PostgreSQL: the invite flow (including
 concurrent redemption), consent, parent/child isolation, personalised-story visibility, photo

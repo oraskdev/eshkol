@@ -1,15 +1,18 @@
 import { StaffShell } from "@/components/staff/StaffShell";
 import { requireZone } from "@/lib/auth/session";
 import { getBrand } from "@/lib/classroom";
+import { prisma } from "@/lib/db";
 
 const NAV = [
   { href: "/admin", label: "לוח בקרה", emoji: "📊" },
   { href: "/admin/students", label: "תלמידים", emoji: "🧒" },
   { href: "/admin/invites", label: "קודי הזמנה", emoji: "🎟️" },
-  { href: "/admin/teachers", label: "מורים", emoji: "🧑‍🏫" },
+  { href: "/admin/teachers", label: "מורים ומנהלים", emoji: "🧑‍🏫" },
   { href: "/admin/content", label: "תוכן ומשחקים", emoji: "📚" },
   { href: "/admin/ai", label: "כלי AI", emoji: "✨" },
   { href: "/admin/analytics", label: "נתונים ומשתמשים", emoji: "📈" },
+  { href: "/admin/visitors", label: "מבקרים", emoji: "👣" },
+  { href: "/admin/inbox", label: "דואר", emoji: "📬" },
   { href: "/admin/settings", label: "מיתוג והגדרות", emoji: "🎨" },
   { href: "/admin/privacy", label: "פרטיות ומחיקה", emoji: "🛡️" },
   { href: "/admin/demo", label: "נתוני דוגמה", emoji: "🧪" },
@@ -18,8 +21,10 @@ const NAV = [
 export default async function AdminLayout({ children }: { children: React.ReactNode }) {
   const auth = await requireZone("admin");
   const brand = await getBrand();
+  const unread = await prisma.inboxMessage.count({ where: { direction: "IN", isRead: false } });
+  const nav = NAV.map((n) => (n.href === "/admin/inbox" && unread ? { ...n, label: `דואר (${unread})` } : n));
   return (
-    <StaffShell brandName={brand.appNameHe} zoneLabel="ניהול" nav={NAV} userName={auth.displayName}
+    <StaffShell brandName={brand.appNameHe} zoneLabel={auth.isSuperAdmin ? "ניהול ראשי" : "ניהול"} nav={nav} userName={auth.displayName}
       extra={[{ href: "/world", label: "העולם", emoji: "🌍" }, { href: "/teacher", label: "מורה", emoji: "🧑‍🏫" }, { href: "/parent", label: "הורה", emoji: "👤" }]}>
       {children}
     </StaffShell>

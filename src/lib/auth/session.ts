@@ -39,6 +39,7 @@ export type Auth = {
   email: string;
   displayName: string;
   role: Role;
+  isSuperAdmin: boolean;
   activeRole: Role;
   childView: boolean;
   parentProfileId: string | null;
@@ -61,6 +62,7 @@ export const getAuth = cache(async (): Promise<Auth | null> => {
     email: u.email,
     displayName: u.displayName,
     role: u.role,
+    isSuperAdmin: u.isSuperAdmin && u.role === "ADMIN",
     activeRole: activeRoleOf(u.role, session.childView),
     childView: session.childView,
     parentProfileId: u.parentProfile?.id ?? null,

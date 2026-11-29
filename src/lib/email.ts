@@ -25,3 +25,28 @@ export async function sendEmail(to: string, subject: string, heading: string, te
     return false;
   }
 }
+
+/** Domain we send from / receive at, taken from EMAIL_FROM (e.g. "kitaalef.com"). */
+export function mailDomain(): string | null {
+  const m = /@([a-z0-9.-]+\.[a-z]{2,})>?\s*$/i.exec(process.env.EMAIL_FROM || "");
+  return m ? m[1].toLowerCase() : null;
+}
+
+/** Plain-text e-mail with custom headers (used by the admin inbox for replies). */
+export async function sendPlainEmail(input: { from: string; to: string; subject: string; text: string; headers?: Record<string, string> }): Promise<{ ok: true; id: string | null } | { ok: false; error: string }> {
+  const key = process.env.RESEND_API_KEY;
+  if (!key) return { ok: false, error: "EMAIL_DISABLED" };
+  try {
+    const res = await fetch("https://api.resend.com/emails", {
+      method: "POST",
+      headers: { Authorization: `Bearer ${key}`, "Content-Type": "application/json" },
+      body: JSON.stringify({ from: input.from, to: [input.to], subject: input.subject, text: input.text, reply_to: input.from, headers: input.headers }),
+      signal: AbortSignal.timeout(20_000),
+    });
+    const data = await res.json().catch(() => ({}));
+    if (!res.ok) return { ok: false, error: String(data?.message || `HTTP ${res.status}`).slice(0, 200) };
+    return { ok: true, id: typeof data?.id === "string" ? data.id : null };
+  } catch (e) {
+    return { ok: false, error: e instanceof Error ? e.message.slice(0, 200) : "UNKNOWN" };
+  }
+}

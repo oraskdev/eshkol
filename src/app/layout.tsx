@@ -5,6 +5,7 @@ import { SoundProvider } from "@/components/ui/sound";
 import { ServiceWorkerRegister } from "@/components/ui/pwa";
 import { Splash } from "@/components/ui/Splash";
 import { NikudProvider } from "@/components/ui/nikud";
+import { PageTracker } from "@/components/ui/PageTracker";
 
 export const dynamic = "force-dynamic";
 
@@ -39,6 +40,7 @@ export default async function RootLayout({ children }: { children: React.ReactNo
           </SoundProvider>
         </NikudProvider>
         <ServiceWorkerRegister />
+        <PageTracker />
       </body>
     </html>
   );

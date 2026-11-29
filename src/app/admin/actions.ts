@@ -168,12 +168,60 @@ export async function updateTeacherAction(form: FormData) {
   refresh();
 }
 
+// ── Roles (super admin only) ────────────────────────────────────────────
+async function superCtx() {
+  const c = await ctx();
+  return c.auth.isSuperAdmin ? c : null;
+}
+
+/** Grant or revoke the ADMIN / TEACHER role. Only a super admin may do this. */
+export async function setUserRoleAction(_: FormState, form: FormData): Promise<FormState> {
+  const c = await superCtx();
+  if (!c) return { error: "רק מנהל ראשי יכול לשנות הרשאות." };
+  const role = String(form.get("role"));
+  if (role !== "ADMIN" && role !== "TEACHER" && role !== "PARENT") return { error: "תפקיד לא מוכר." };
+  const user = await prisma.user.findUnique({ where: { id: String(form.get("userId")) }, include: { teacherProfile: true, parentProfile: true } });
+  if (!user) return { error: "המשתמש לא נמצא." };
+  if (user.id === c.auth.userId) return { error: "אי אפשר לשנות את התפקיד של עצמך." };
+  if (user.isSuperAdmin) return { error: "אי אפשר לשנות תפקיד של מנהל ראשי אחר." };
+  if (user.role === role) return { ok: "אין שינוי." };
+  await prisma.$transaction(async (tx) => {
+    await tx.user.update({ where: { id: user.id }, data: { role } });
+    if (role === "TEACHER" && !user.teacherProfile) await tx.teacherProfile.create({ data: { userId: user.id, classRoomId: c.room.id, displayName: user.displayName } });
+    if (role === "PARENT" && !user.parentProfile) await tx.parentProfile.create({ data: { userId: user.id } });
+    // New permissions take effect on a fresh sign-in.
+    await tx.session.deleteMany({ where: { userId: user.id } });
+  });
+  await audit(c.auth.userId, "ROLE_CHANGED", user.id, { from: user.role, to: role });
+  refresh();
+  return { ok: `${user.displayName} הוא/היא עכשיו ${{ ADMIN: "מנהל/ת", TEACHER: "מורה", PARENT: "הורה" }[role]} ✅` };
+}
+
+/** Create a brand-new admin account. Only a super admin may do this. */
+export async function createAdminAction(_: FormState, form: FormData): Promise<FormState> {
+  const c = await superCtx();
+  if (!c) return { error: "רק מנהל ראשי יכול ליצור מנהלים." };
+  const name = text(form, "name", 60);
+  const email = text(form, "email", 200).toLowerCase();
+  const password = String(form.get("password") ?? "");
+  if (!name || !/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email)) return { error: "צריך שם ואימייל תקין." };
+  if (password.length < MIN_PASSWORD_LENGTH) return { error: "סיסמה של 8 תווים לפחות." };
+  if (await prisma.user.findUnique({ where: { email } })) return { error: "האימייל כבר קיים — שנו את התפקיד שלו ברשימה למטה." };
+  await prisma.user.create({ data: { email, displayName: name, role: "ADMIN", passwordHash: await hashPassword(password) } });
+  await audit(c.auth.userId, "ADMIN_CREATED", email);
+  refresh();
+  return { ok: `חשבון מנהל נוצר עבור ${name} ✅` };
+}
+
 export async function resetUserPasswordAction(_: FormState, form: FormData): Promise<FormState> {
   const { auth } = await ctx();
   const password = String(form.get("password") ?? "");
   if (password.length < MIN_PASSWORD_LENGTH) return { error: "סיסמה של 8 תווים לפחות." };
   const user = await prisma.user.findUnique({ where: { id: String(form.get("userId")) } });
   if (!user) return { error: "המשתמש לא נמצא." };
+  // Admin accounts can only be reset by a super admin (or by themselves).
+  if (user.role === "ADMIN" && user.id !== auth.userId && !auth.isSuperAdmin) return { error: "רק מנהל ראשי יכול לאפס סיסמה של מנהל אחר." };
+  if (user.isSuperAdmin && user.id !== auth.userId) return { error: "אי אפשר לאפס סיסמה של מנהל ראשי אחר." };
   await prisma.user.update({ where: { id: user.id }, data: { passwordHash: await hashPassword(password) } });
   await prisma.session.deleteMany({ where: { userId: user.id, id: { not: auth.sessionId } } });
   await audit(auth.userId, "PASSWORD_RESET", user.id);
@@ -183,7 +231,8 @@ export async function resetUserPasswordAction(_: FormState, form: FormData): Pro
 export async function toggleUserDisabledAction(form: FormData) {
   const { auth } = await ctx();
   const user = await prisma.user.findUnique({ where: { id: String(form.get("userId")) } });
-  if (!user || user.id === auth.userId) return;
+  if (!user || user.id === auth.userId || user.isSuperAdmin) return;
+  if (user.role === "ADMIN" && !auth.isSuperAdmin) return;
   await prisma.user.update({ where: { id: user.id }, data: { disabled: !user.disabled } });
   if (!user.disabled) await prisma.session.deleteMany({ where: { userId: user.id } });
   await audit(auth.userId, user.disabled ? "USER_ENABLED" : "USER_DISABLED", user.id);

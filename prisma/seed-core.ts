@@ -68,7 +68,16 @@ export async function runSeed(prisma: PrismaClient) {
 
   const adminEmail = (process.env.SEED_ADMIN_EMAIL || "admin@example.com").toLowerCase();
   const teacherEmail = (process.env.SEED_TEACHER_EMAIL || "teacher@example.com").toLowerCase();
-  await ensureUser(prisma, "ADMIN", adminEmail, "מנהל הכיתה", process.env.SEED_ADMIN_PASSWORD);
+  const firstAdmin = await ensureUser(prisma, "ADMIN", adminEmail, "מנהל הכיתה", process.env.SEED_ADMIN_PASSWORD);
+
+  // Super admin: the only account that may grant or revoke the ADMIN role.
+  const superEmail = process.env.SEED_SUPERADMIN_EMAIL?.trim().toLowerCase();
+  if (superEmail) {
+    const su = await ensureUser(prisma, "ADMIN", superEmail, "מנהל ראשי", process.env.SEED_SUPERADMIN_PASSWORD);
+    if (!su.isSuperAdmin || su.role !== "ADMIN") await prisma.user.update({ where: { id: su.id }, data: { isSuperAdmin: true, role: "ADMIN" } });
+  } else if ((await prisma.user.count({ where: { isSuperAdmin: true } })) === 0) {
+    await prisma.user.update({ where: { id: firstAdmin.id }, data: { isSuperAdmin: true } });
+  }
   const teacher = await ensureUser(prisma, "TEACHER", teacherEmail, teacherName, process.env.SEED_TEACHER_PASSWORD);
   await prisma.teacherProfile.upsert({ where: { userId: teacher.id }, update: {}, create: { userId: teacher.id, classRoomId: room.id, displayName: teacherName } });
 
