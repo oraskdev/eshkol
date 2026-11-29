@@ -73,6 +73,15 @@ export default async function WorldHome({ searchParams }: { searchParams: Promis
         </div>
       </section>
 
+      <Link href="/world/tour" className="card3d flex items-center gap-3 p-3.5 transition-transform active:scale-[0.98]">
+        <span className="flex size-14 shrink-0 items-center justify-center rounded-2xl bg-gradient-to-b from-candy to-grape-500 text-3xl text-white shadow-pop">{room.introVideoKey ? "🎬" : "🧭"}</span>
+        <span className="flex-1">
+          <b className="block font-display text-xl text-grape-800">{room.introVideoKey ? `${hero ? childName(hero) : "גיבור הכיתה"} מסביר: מה יש בעולם שלנו?` : "סיור בעולם שלנו"}</b>
+          <span className="text-sm text-ink/70">{room.introVideoKey ? "סרטון קצר והסבר על כל מה שאפשר לעשות כאן" : "הסבר קצר על כל מה שאפשר לעשות כאן"}</span>
+        </span>
+        <span className="text-2xl text-grape-500">◀</span>
+      </Link>
+
       {/* Today's mission */}
       <section>
         <h2 className="mb-2 text-2xl font-bold text-grape-800">🎯 המשימה של היום</h2>

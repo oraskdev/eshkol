@@ -12,7 +12,8 @@ const securityHeaders = [
 const nextConfig: NextConfig = {
   poweredByHeader: false,
   serverExternalPackages: ["sharp"],
-  experimental: { serverActions: { bodySizeLimit: "8mb" } },
+  // Uploads: photos (6 MB) and the intro video (up to 25 MB).
+  experimental: { serverActions: { bodySizeLimit: "30mb" }, proxyClientMaxBodySize: "30mb" },
   async headers() {
     return [
       { source: "/:path*", headers: securityHeaders },

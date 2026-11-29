@@ -6,17 +6,17 @@ import { getBrand } from "@/lib/classroom";
 import { getAuth } from "@/lib/auth/session";
 import { homeFor } from "@/lib/auth/permissions";
 import { ZONES } from "@/lib/games/registry";
+import { prisma } from "@/lib/db";
+import { PARENT_POINTS, TOUR } from "@/lib/tour";
+import { IntroVideo, introVersion } from "@/components/world/IntroVideo";
 
-const FEATURES = [
-  { emoji: "🎮", title: "משחקים", text: "מרוצים, חידות, אותיות וחשבון — הכול בכיף." },
-  { emoji: "🐣", title: "חיית מחמד", text: "ביצת מסתורין שבוקעת, גדלה ומתפנקת." },
-  { emoji: "📚", title: "סיפורים", text: "ספריית הרפתקאות של הכיתה." },
-  { emoji: "🏅", title: "הישגים", text: "כוכבים, מדליות ותעודות — כל אחד בקצב שלו." },
-];
 
 /** Public landing page. Shows branding only — never children, names or avatars. */
 export default async function Landing() {
   const [brand, auth] = await Promise.all([getBrand(), getAuth()]);
+  // The hero's video appears here ONLY if the admin switched it to public.
+  const intro = await prisma.classRoom.findFirst({ orderBy: { createdAt: "asc" }, select: { introVideoKey: true, introPosterKey: true, introPublic: true } }).catch(() => null);
+  const showVideo = !!intro?.introVideoKey && intro.introPublic;
   return (
     <main className="bg-world min-h-dvh overflow-hidden">
       <header className="mx-auto flex max-w-5xl items-center justify-between px-4 py-4">
@@ -62,14 +62,55 @@ export default async function Landing() {
         </div>
       </section>
 
-      <section className="mx-auto grid max-w-5xl gap-3 px-4 pb-8 sm:grid-cols-4">
-        {FEATURES.map((f) => (
-          <div key={f.title} className="card3d p-4 text-center">
-            <div className="text-4xl">{f.emoji}</div>
-            <h3 className="text-xl font-semibold text-grape-800">{f.title}</h3>
-            <p className="text-sm text-ink/70">{f.text}</p>
+      {showVideo && (
+        <section className="mx-auto max-w-5xl px-4 pb-10 text-center">
+          <h2 className="mb-1 text-3xl font-bold text-grape-800">🎬 דקה אחת — ומבינים הכול</h2>
+          <p className="mb-4 text-ink/70">סיור קצר בכל מה שמחכה בפנים.</p>
+          <IntroVideo version={introVersion(intro!.introVideoKey)} hasPoster={!!intro!.introPosterKey} />
+        </section>
+      )}
+
+      <section className="mx-auto max-w-5xl px-4 pb-10">
+        <h2 className="mb-1 text-center text-3xl font-bold text-grape-800">מה עושים בפנים?</h2>
+        <p className="mb-5 text-center text-ink/70">הנה כל מה שמחכה לילדים — צעד אחר צעד.</p>
+        <div className="mb-6 flex snap-x gap-3 overflow-x-auto pb-3 sm:justify-center">
+          {[["/tour/map.webp", "מפת העולמות"], ["/tour/games.webp", "כל המשחקים"], ["/tour/memory.webp", "משחק הזיכרון"], ["/tour/racing.webp", "מרוץ מכוניות"], ["/tour/pet.webp", "חיית המחמד"]].map(([src, label]) => (
+            <figure key={src} className="w-40 shrink-0 snap-center text-center">
+              {/* eslint-disable-next-line @next/next/no-img-element */}
+              <img src={src} alt={`צילום מסך: ${label}`} loading="lazy" width={520} height={1125} className="rounded-[1.6rem] border-[6px] border-grape-900 shadow-pop" />
+              <figcaption className="mt-2 font-display font-semibold text-grape-800">{label}</figcaption>
+            </figure>
+          ))}
+        </div>
+        <ol className="grid gap-3 sm:grid-cols-2">
+          {TOUR.map((t, i) => (
+            <li key={t.title} className="card3d flex items-start gap-3 p-3.5">
+              <span className="flex size-14 shrink-0 items-center justify-center rounded-2xl text-3xl text-white shadow-pop" style={{ background: `linear-gradient(160deg, ${t.from}, ${t.to})` }}>{t.emoji}</span>
+              <span>
+                <b className="block font-display text-lg text-grape-800">{i + 1}. {t.title}</b>
+                <span className="text-ink/75">{t.text}</span>
+              </span>
+            </li>
+          ))}
+        </ol>
+      </section>
+
+      <section className="mx-auto max-w-3xl px-4 pb-10">
+        <div className="card3d p-5">
+          <h2 className="mb-3 text-center text-2xl font-bold text-grape-800">👨‍👩‍👧 להורים: מה חשוב לדעת</h2>
+          <ul className="flex flex-col gap-2.5">
+            {PARENT_POINTS.map(([emoji, title, text]) => (
+              <li key={title} className="flex gap-2.5">
+                <span className="text-2xl">{emoji}</span>
+                <span><b className="text-grape-800">{title}.</b> <span className="text-ink/75">{text}</span></span>
+              </li>
+            ))}
+          </ul>
+          <div className="mt-4 flex flex-wrap justify-center gap-3">
+            <Link href="/invite" className="btn3d btn-sun btn-sm">יש לי קוד הזמנה 🎟️</Link>
+            <Link href="/login" className="btn3d btn-sm">כניסה להורים 🔑</Link>
           </div>
-        ))}
+        </div>
       </section>
 
       <section className="mx-auto max-w-2xl px-4 pb-8">

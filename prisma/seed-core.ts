@@ -29,8 +29,8 @@ type LocalSeed = {
 function loadLocal(): LocalSeed {
   const file = path.join(__dirname, "seed.local.json");
   try {
-    if (existsSync(file)) return JSON.parse(readFileSync(file, "utf8"));
     if (process.env.SEED_DATA_B64) return JSON.parse(Buffer.from(process.env.SEED_DATA_B64, "base64").toString("utf8"));
+    if (existsSync(file)) return JSON.parse(readFileSync(file, "utf8"));
   } catch (e) {
     console.warn("[seed] could not read local seed data:", e instanceof Error ? e.message : e);
   }
@@ -98,6 +98,21 @@ export async function runSeed(prisma: PrismaClient) {
       const out = await sharp(readFileSync(img)).rotate().resize(640, 640, { fit: "cover", position: "attention" }).webp({ quality: 88 }).toBuffer();
       await storage.put("branding/hero-seed.webp", out);
       await prisma.classRoom.update({ where: { id: room.id }, data: { heroImageKey: "branding/hero-seed.webp" } });
+    }
+  }
+
+  // Optional intro video from private, git-ignored files.
+  if (!room.introVideoKey) {
+    const video = path.join(__dirname, "..", "assets", "private", "intro.mp4");
+    const poster = path.join(__dirname, "..", "assets", "private", "intro-poster.jpg");
+    if (existsSync(video)) {
+      await storage.put("branding/intro-seed.mp4", readFileSync(video));
+      let introPosterKey: string | null = null;
+      if (existsSync(poster)) {
+        await storage.put("branding/intro-poster-seed.webp", await sharp(readFileSync(poster)).resize(720, 1280, { fit: "cover" }).webp({ quality: 84 }).toBuffer());
+        introPosterKey = "branding/intro-poster-seed.webp";
+      }
+      await prisma.classRoom.update({ where: { id: room.id }, data: { introVideoKey: "branding/intro-seed.mp4", introPosterKey } });
     }
   }
 

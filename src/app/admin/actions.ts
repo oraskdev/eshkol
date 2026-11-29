@@ -374,6 +374,49 @@ export async function saveHeroAction(_: FormState, form: FormData): Promise<Form
   return { ok: "גיבור הכיתה עודכן ✅" };
 }
 
+/** Intro / explainer video shown on the tour screen (and, only if switched on, on the public page). */
+export async function saveIntroAction(_: FormState, form: FormData): Promise<FormState> {
+  const { auth, room } = await ctx();
+  let { introVideoKey, introPosterKey } = room;
+  if (form.get("remove") === "on") {
+    if (introVideoKey) await storage.remove(introVideoKey);
+    if (introPosterKey) await storage.remove(introPosterKey);
+    introVideoKey = null;
+    introPosterKey = null;
+  }
+  const video = form.get("video");
+  if (video instanceof File && video.size > 0) {
+    if (video.size > 25 * 1024 * 1024) return { error: "הסרטון גדול מדי (עד 25MB)." };
+    const buf = Buffer.from(await video.arrayBuffer());
+    // MP4 files carry "ftyp" at byte 4.
+    if (buf.subarray(4, 8).toString("latin1") !== "ftyp") return { error: "אפשר להעלות רק קובץ וידאו מסוג MP4." };
+    const key = `branding/intro-${randomUUID()}.mp4`;
+    await storage.put(key, buf);
+    if (introVideoKey) await storage.remove(introVideoKey);
+    introVideoKey = key;
+  }
+  const poster = form.get("poster");
+  if (poster instanceof File && poster.size > 0) {
+    const buf = Buffer.from(await poster.arrayBuffer());
+    const check = validateUpload(buf);
+    if (!check.ok) return { error: UPLOAD_ERROR_HE[check.error] };
+    try {
+      const out = await sharp(buf).rotate().resize(720, 1280, { fit: "cover" }).webp({ quality: 84 }).toBuffer();
+      const key = `branding/intro-poster-${randomUUID()}.webp`;
+      await storage.put(key, out);
+      if (introPosterKey) await storage.remove(introPosterKey);
+      introPosterKey = key;
+    } catch {
+      return { error: UPLOAD_ERROR_HE.corrupt };
+    }
+  }
+  const introPublic = form.get("introPublic") === "on" && !!introVideoKey;
+  await prisma.classRoom.update({ where: { id: room.id }, data: { introVideoKey, introPosterKey, introPublic } });
+  await audit(auth.userId, "INTRO_VIDEO_UPDATED", room.id, { public: introPublic, hasVideo: !!introVideoKey });
+  refresh();
+  return { ok: introVideoKey ? (introPublic ? "נשמר ✅ הסרטון מוצג גם בדף הבית הציבורי." : "נשמר ✅ הסרטון מוצג למשתמשים מחוברים בלבד.") : "הסרטון הוסר." };
+}
+
 export async function toggleThemeAction(form: FormData) {
   const { room } = await ctx();
   const t = await prisma.themeSetting.findFirst({ where: { id: String(form.get("id")), classRoomId: room.id } });

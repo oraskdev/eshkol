@@ -29,7 +29,7 @@ no third-party analytics, no rankings.
 | --- | --- | --- | --- |
 | Public | `/`, `/about`, `/privacy`, `/terms`, `/login`, `/forgot`, `/invite` | anyone | Branding only — never a child's name, photo or avatar |
 | Onboarding | `/onboarding/*` | invited parent | code → confirm child → account (password or Google) → consent → photo → avatar/profile → enter |
-| Child world | `/world/*` | parent session (optionally locked in *child mode*) | home, virtual classroom, world map (8 zones), games hub, 8 games, pet, stories, achievements, birthdays, printables, profile, gallery |
+| Child world | `/world/*` | parent session (optionally locked in *child mode*) | guided tour with the hero's explainer video, home, virtual classroom, world map (8 zones), games hub, 8 games, pet, stories, achievements, birthdays, printables, profile, gallery |
 | Parent zone | `/parent`, `/parent/settings` | parent | own child only: progress, teacher notices, photo, avatar, consents, deletion request, password |
 | Teacher zone | `/teacher/*` | teacher, admin | dashboard, missions, announcements, birthday planner, class progress, hand out badges |
 | Admin zone | `/admin/*` | admin | dashboard, roster + bulk import, invite codes (+ printable cards, CSV export), teachers/accounts, stories + game toggles, AI tools, analytics + live users, branding/hero/themes, privacy & deletion, demo tools |
@@ -133,13 +133,14 @@ Production start (`npm run start:prod`) runs `prisma migrate deploy`, then `pris
 This repository can be public, so **no child's name, the teacher's name or any child artwork is
 committed.** The seed uses, in this order:
 
-1. `prisma/seed.local.json` — git-ignored. Copy `prisma/seed.local.example.json` and fill it in.
-2. `SEED_DATA_B64` — the same JSON, base64-encoded, as a private environment variable
+1. `SEED_DATA_B64` — the JSON below, base64-encoded, as a private environment variable
    (`base64 -w0 prisma/seed.local.json`). Handy for the first production boot.
+2. `prisma/seed.local.json` — git-ignored. Copy `prisma/seed.local.example.json` and fill it in.
 3. `SEED_TEACHER_NAME`, `SEED_HERO_NAME`, `SEED_SCHOOL_NAME`, `SEED_CITY`.
 4. Otherwise obvious placeholders: ten children named `ילד/ה 1…10`, flagged "דוגמה".
 
-Optional hero artwork: put `assets/private/hero.jpg` (git-ignored) before seeding, or upload it later
+Optional hero artwork and intro video: put `assets/private/hero.jpg` / `intro.mp4` / `intro-poster.jpg`
+(git-ignored) before seeding, or upload it later
 in **Admin → מיתוג והגדרות → גיבור הכיתה**. It is stored in private storage and only served to
 signed-in users.
 
@@ -172,6 +173,11 @@ switched on/off at any time in the parent settings.
 - **School / class branding:** *Admin → מיתוג והגדרות* — app name (Hebrew + English), slogan, school,
   city, class, year, the uniform shirt (two text lines + colour), class gallery switch, seasonal mode.
   The PWA manifest, page titles, splash, invite cards and certificates all follow these settings.
+- **Intro video ("the hero explains"):** *Admin → מיתוג והגדרות → סרטון ההסבר* — upload an MP4 (≤ 25 MB) and
+  an optional poster. It appears on the guided-tour screen (`/world/tour`), on the children's home
+  screen and right after onboarding. It is stored privately and served with access control and
+  HTTP Range support. **It is shown on the public landing page only if you tick the "public" box**
+  — off by default, because the video shows and names a child.
 - **Teacher:** *Admin → מורים* — create the account, edit the display name/title, reset passwords.
 - **Class gallery:** off by default. When on, it shows only children whose parent gave the optional
   consent *and* whom you marked "מוצג" — and always the cartoon avatar, never a photo.
@@ -315,7 +321,7 @@ asks for the secret values.
 npm test
 ```
 
-55 tests. Unit tests cover the pure rules (rewards and score clamping, pet, achievements,
+56 tests. Unit tests cover the pure rules (rewards and score clamping, pet, achievements,
 permissions, invite codes, tokens, upload sniffing, the child-safety filter, dates, nikud and name
 masking). Integration tests run the real services against PostgreSQL: the invite flow (including
 concurrent redemption), consent, parent/child isolation, personalised-story visibility, photo

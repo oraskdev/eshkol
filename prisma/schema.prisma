@@ -140,6 +140,12 @@ model ClassRoom {
   heroGreeting String        @default("היי! בואו נצא יחד להרפתקה!")
   heroImageKey String?
 
+  /// Intro / explainer video presented by the class hero (private storage).
+  introVideoKey  String?
+  introPosterKey String?
+  /// false (default) = signed-in class members only. true = also on the public landing page.
+  introPublic    Boolean @default(false)
+
   galleryEnabled Boolean @default(false)
   createdAt      DateTime @default(now())
   updatedAt      DateTime @updatedAt

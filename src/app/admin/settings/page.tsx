@@ -7,7 +7,8 @@ import { ActionForm } from "@/components/ui/ActionForm";
 import { Logo } from "@/components/brand/Logo";
 import { ChildAvatar } from "@/components/avatar/ChildAvatar";
 import { HeroFigure } from "@/components/world/HeroFigure";
-import { changeOwnEmailAction, changeOwnPasswordAction, saveBrandingAction, saveHeroAction, toggleThemeAction } from "../actions";
+import { IntroVideo, introVersion } from "@/components/world/IntroVideo";
+import { changeOwnEmailAction, changeOwnPasswordAction, saveIntroAction, saveBrandingAction, saveHeroAction, toggleThemeAction } from "../actions";
 
 export const metadata = { title: "מיתוג והגדרות" };
 
@@ -70,6 +71,19 @@ export default async function SettingsPage() {
               </div>
               <F name="heroGreeting" label="משפט הפתיחה של הגיבור" value={room.heroGreeting} max={140} />
               {room.heroImageKey && <label className="flex items-center gap-2 text-sm"><input type="checkbox" name="removeImage" className="size-4" /> להסיר את האיור ולהשתמש באווטאר המצויר</label>}
+            </ActionForm>
+          </Panel>
+          <Panel title="🎬 סרטון ההסבר של גיבור הכיתה">
+            <p className="mb-3 text-sm text-ink/65">מוצג בעמוד ״סיור בעולם שלנו״, בדף הבית של הילדים ומיד אחרי ההרשמה. הקובץ נשמר באחסון פרטי.</p>
+            {room.introVideoKey && <div className="mb-3 w-40"><IntroVideo version={introVersion(room.introVideoKey)} hasPoster={!!room.introPosterKey} /></div>}
+            <ActionForm action={saveIntroAction} submit="שמירה">
+              <div><label className="label" htmlFor="video">קובץ הסרטון (MP4, עד 25MB)</label><input id="video" name="video" type="file" accept="video/mp4" className="field text-sm" /></div>
+              <div><label className="label" htmlFor="poster">תמונת פתיחה (לא חובה)</label><input id="poster" name="poster" type="file" accept="image/jpeg,image/png,image/webp" className="field text-sm" /></div>
+              <label className="flex items-start gap-2 rounded-2xl border-2 border-dashed border-amber-300 bg-amber-50 p-3">
+                <input type="checkbox" name="introPublic" defaultChecked={room.introPublic} className="mt-1 size-5" />
+                <span><b>להציג גם בדף הבית הציבורי</b><br /><span className="text-sm text-ink/65">כבוי כברירת מחדל. כשמסומן, כל מי שנכנס לאתר — גם בלי קוד הזמנה — יראה וישמע את הילד שבסרטון ואת שמו. סמנו רק אם זו החלטה מודעת של ההורים שלו.</span></span>
+              </label>
+              {room.introVideoKey && <label className="flex items-center gap-2 text-sm"><input type="checkbox" name="remove" className="size-4" /> להסיר את הסרטון</label>}
             </ActionForm>
           </Panel>
           <Panel title="🎉 עיצוב עונתי">

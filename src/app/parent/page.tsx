@@ -101,6 +101,10 @@ export default async function ParentHome() {
           <ul className="flex flex-wrap gap-2">{birthdays.map((b) => <li key={b.id} className="chip bg-pink-100">🎈 {b.firstName} · {formatHeDate(b.birthday)}</li>)}</ul>
         </section>
       )}
+      <Link href="/world/tour" className="card3d flex items-center gap-3 p-4">
+        <span className="text-4xl">🎬</span>
+        <span><b className="block font-display text-lg text-grape-800">סיור מודרך באפליקציה</b><span className="text-sm text-ink/70">סרטון קצר והסבר על כל אזור — כדאי לצפות יחד עם הילד/ה.</span></span>
+      </Link>
       <InstallPrompt appName={room.appNameHe} />
     </div>
   );

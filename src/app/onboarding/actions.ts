@@ -110,5 +110,5 @@ export async function enterWorldAction() {
   await touchChild(child.id);
   await grantAchievements(child.id);
   revalidatePath("/", "layout");
-  redirect("/world?welcome=1");
+  redirect("/world/tour?welcome=1");
 }

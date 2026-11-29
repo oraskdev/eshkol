@@ -259,6 +259,18 @@ describe("nikud name masking", () => {
   });
 });
 
+describe("guided tour", () => {
+  it("every stop links into the child world and public screenshots exist", async () => {
+    const { TOUR } = await import("@/lib/tour");
+    const { existsSync } = await import("node:fs");
+    expect(TOUR.length).toBeGreaterThanOrEqual(6);
+    for (const t of TOUR) {
+      expect(t.href.startsWith("/world/")).toBe(true);
+      if (t.shot) expect(existsSync("public" + t.shot)).toBe(true);
+    }
+  });
+});
+
 describe("rate limiter", () => {
   it("blocks after the limit and recovers after the window", () => {
     resetRateLimits();
