@@ -2,6 +2,7 @@
 
 import { useCallback, useEffect, useRef, useState } from "react";
 import type { Difficulty, GameProps } from "@/lib/games/types";
+import { KidFace, pickClassmates, useClass, type Classmate } from "../class-context";
 
 const EMOJIS = ["🍇", "🚀", "🦖", "🏎️", "⚽", "🐠", "🍭", "🎡", "🏝️", "🎨", "🐣", "⭐"];
 
@@ -18,8 +19,13 @@ function shuffle<T>(input: T[]): T[] {
   return arr;
 }
 
-function buildDeck(pairs: number): Card[] {
-  const chosen = shuffle(EMOJIS).slice(0, pairs);
+/**
+ * The cards are the children of the class: each pair is a classmate's face.
+ * (`emoji` holds the classmate id then.) Falls back to emoji when the class
+ * is smaller than the number of pairs.
+ */
+function buildDeck(pairs: number, classmates: Classmate[]): Card[] {
+  const chosen = classmates.length >= pairs ? pickClassmates(classmates, pairs).map((k) => k.id) : shuffle(EMOJIS).slice(0, pairs);
   return shuffle([...chosen, ...chosen]).map((emoji, id) => ({ id, emoji }));
 }
 
@@ -45,7 +51,9 @@ function useTimers() {
 
 export default function MemoryGame({ difficulty, onFinish, sound }: GameProps) {
   const pairs = PAIRS[difficulty];
-  const [deck] = useState<Card[]>(() => buildDeck(pairs));
+  const { classmates } = useClass();
+  const [deck] = useState<Card[]>(() => buildDeck(pairs, classmates));
+  const kidOf = (key: string) => classmates.find((k) => k.id === key);
   const [open, setOpen] = useState<number[]>([]);
   const [matched, setMatched] = useState<string[]>([]);
   const [moves, setMoves] = useState(0);
@@ -114,7 +122,7 @@ export default function MemoryGame({ difficulty, onFinish, sound }: GameProps) {
               key={card.id}
               type="button"
               onClick={() => handleTap(index)}
-              aria-label={faceUp ? card.emoji : "קלף סגור"}
+              aria-label={faceUp ? (kidOf(card.emoji)?.name ?? card.emoji) : "קלף סגור"}
               className="relative aspect-square min-h-14 w-full cursor-pointer rounded-2xl outline-none focus-visible:ring-4 focus-visible:ring-sun"
               style={{ perspective: "600px" }}
             >
@@ -143,9 +151,16 @@ export default function MemoryGame({ difficulty, onFinish, sound }: GameProps) {
                     transform: "rotateY(180deg)",
                   }}
                 >
-                  <span className={`${emojiSize} leading-none ${isMatched ? "animate-pop" : ""}`}>
-                    {card.emoji}
-                  </span>
+                  {kidOf(card.emoji) ? (
+                    <span className={`flex flex-col items-center ${isMatched ? "animate-pop" : ""}`}>
+                      <KidFace kid={kidOf(card.emoji)!} size={difficulty === "easy" ? 58 : 46} />
+                      <span className="max-w-full truncate font-display text-xs font-semibold leading-tight text-ink">{kidOf(card.emoji)!.name}</span>
+                    </span>
+                  ) : (
+                    <span className={`${emojiSize} leading-none ${isMatched ? "animate-pop" : ""}`}>
+                      {card.emoji}
+                    </span>
+                  )}
                 </div>
               </div>
             </button>

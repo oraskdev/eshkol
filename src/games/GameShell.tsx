@@ -9,6 +9,7 @@ import { finishGameAction, type FinishResult } from "@/app/world/actions";
 import { useSound } from "@/components/ui/sound";
 import { celebrate } from "@/components/ui/confetti";
 import { LoadingGrapes } from "@/components/ui/Loading";
+import { ClassProvider, type ClassInfo } from "./class-context";
 
 type Phase = "menu" | "loading" | "playing" | "saving" | "done";
 
@@ -18,7 +19,7 @@ const PLAY_CLOCK_KEY = "eshkol_play_started";
  * Wraps every mini-game: difficulty picker → lazy load → play → rewards.
  * Games only implement GameProps; everything around them lives here.
  */
-export function GameShell({ slug, title, emoji, description }: { slug: string; title: string; emoji: string; description: string }) {
+export function GameShell({ slug, title, emoji, description, classInfo }: { slug: string; title: string; emoji: string; description: string; classInfo: ClassInfo }) {
   const [phase, setPhase] = useState<Phase>("menu");
   const [difficulty, setDifficulty] = useState<Difficulty>("easy");
   const [Game, setGame] = useState<ComponentType<GameProps> | null>(null);
@@ -99,7 +100,9 @@ export function GameShell({ slug, title, emoji, description }: { slug: string; t
           <button onClick={() => setPhase("menu")} className="chip cursor-pointer">✖ יציאה</button>
         </div>
         <div className={phase === "saving" ? "pointer-events-none opacity-60" : ""}>
-          <Game key={round} difficulty={difficulty} onFinish={onFinish} sound={play} />
+          <ClassProvider value={classInfo}>
+            <Game key={round} difficulty={difficulty} onFinish={onFinish} sound={play} />
+          </ClassProvider>
         </div>
       </div>
     );
