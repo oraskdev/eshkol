@@ -1,0 +1,53 @@
+# Render Blueprint — ESHKOL A1
+# Dashboard → New → Blueprint → pick this repo. Fill the "sync: false" values when asked.
+databases:
+  - name: eshkol-db
+    plan: basic-256mb
+    databaseName: eshkol
+    postgresMajorVersion: "16"
+
+services:
+  - type: web
+    name: eshkol-a1
+    runtime: node
+    plan: starter # a persistent disk (children's photos) needs a paid instance
+    buildCommand: npm ci --include=dev && npm run build
+    startCommand: npm run start:prod
+    healthCheckPath: /api/health
+    disk:
+      name: eshkol-storage
+      mountPath: /var/data
+      sizeGB: 1
+    envVars:
+      - key: NODE_VERSION
+        value: "22"
+      - key: DATABASE_URL
+        fromDatabase:
+          name: eshkol-db
+          property: connectionString
+      - key: SESSION_SECRET
+        generateValue: true
+      - key: STORAGE_DIR
+        value: /var/data
+      - key: APP_URL
+        sync: false # e.g. https://kitaalef.com
+      - key: SEED_ADMIN_EMAIL
+        sync: false
+      - key: SEED_ADMIN_PASSWORD
+        sync: false
+      - key: SEED_TEACHER_EMAIL
+        sync: false
+      - key: SEED_TEACHER_PASSWORD
+        sync: false
+      - key: SEED_DATA_B64 # optional: base64 of prisma/seed.local.json (real roster, never in git)
+        sync: false
+      - key: GOOGLE_CLIENT_ID
+        sync: false
+      - key: GOOGLE_CLIENT_SECRET
+        sync: false
+      - key: OPENAI_API_KEY
+        sync: false
+      - key: OPENAI_MODEL
+        value: gpt-4o-mini
+      - key: AVATAR_AI_ENABLED
+        value: "false"

@@ -1,0 +1,582 @@
+// ESHKOL A1 — data model
+// Multi-class ready: almost everything hangs off ClassRoom.
+
+generator client {
+  provider = "prisma-client-js"
+}
+
+datasource db {
+  provider = "postgresql"
+  url      = env("DATABASE_URL")
+}
+
+/// CHILD_VIEW is never stored on a User. It is the *active* role of a parent
+/// session that has been handed to the child (see Session.childView).
+enum Role {
+  ADMIN
+  TEACHER
+  PARENT
+  CHILD_VIEW
+}
+
+enum InviteStatus {
+  ACTIVE
+  USED
+  REVOKED
+}
+
+enum ConsentType {
+  GUARDIAN
+  PHOTO_UPLOAD
+  AVATAR_GENERATION
+  PRIVATE_CLASS_CONTENT
+  DELETION_RIGHT
+  SHARED_DISPLAY
+}
+
+enum AvatarKind {
+  SVG_CONFIG
+  AI_IMAGE
+}
+
+enum MissionType {
+  GENERAL
+  GAME
+  STORY
+  REAL_WORLD
+}
+
+enum Audience {
+  ALL
+  PARENTS
+  CHILDREN
+}
+
+enum StoryType {
+  STORY
+  TEACHER_MESSAGE
+  AI_STORY
+  CELEBRATION
+  BEDTIME
+}
+
+enum ContentStatus {
+  DRAFT
+  PUBLISHED
+}
+
+enum DeletionScope {
+  PHOTO_ONLY
+  FULL
+}
+
+enum DeletionStatus {
+  PENDING
+  COMPLETED
+  REJECTED
+}
+
+model User {
+  id           String    @id @default(cuid())
+  email        String    @unique
+  /// null for Google-only accounts
+  passwordHash String?
+  googleSub    String?   @unique
+  role         Role
+  displayName  String
+  disabled     Boolean   @default(false)
+  lastLoginAt  DateTime?
+  lastSeenAt   DateTime?
+  createdAt    DateTime  @default(now())
+  updatedAt    DateTime  @updatedAt
+
+  sessions         Session[]
+  teacherProfile   TeacherProfile?
+  parentProfile    ParentProfile?
+  consents         ConsentRecord[]
+  activityLogs     ActivityLog[]
+  auditLogs        AuditLog[]
+  aiUsage          AIUsageLog[]
+  deletionRequests DeletionRequest[] @relation("DeletionRequester")
+  deletionsHandled DeletionRequest[] @relation("DeletionHandler")
+}
+
+model Session {
+  id        String   @id @default(cuid())
+  tokenHash String   @unique
+  userId    String
+  user      User     @relation(fields: [userId], references: [id], onDelete: Cascade)
+  /// true = the device is in the child's hands; parent/admin zones are locked.
+  childView Boolean  @default(false)
+  userAgent String?
+  expiresAt DateTime
+  createdAt DateTime @default(now())
+
+  @@index([userId])
+}
+
+model ClassRoom {
+  id   String @id @default(cuid())
+  slug String @unique
+
+  // Branding — all editable from the admin panel.
+  appNameHe  String @default("אשכול – א׳1")
+  appNameEn  String @default("ESHKOL A1")
+  slogan     String @default("כיתה אחת, עולם שלם של הרפתקאות.")
+  className  String @default("א׳1")
+  schoolName String @default("בית הספר")
+  city       String @default("")
+  schoolYear String @default("")
+
+  // Uniform shirt printed on every avatar.
+  shirtColor String @default("#16161d")
+  shirtLine1 String @default("ממלכתי")
+  shirtLine2 String @default("אשכול")
+
+  // Class hero (mascot). Changeable by the admin at any time.
+  heroChildId  String?       @unique
+  heroChild    ChildProfile? @relation("ClassHero", fields: [heroChildId], references: [id], onDelete: SetNull)
+  heroTitle    String        @default("גיבור הכיתה")
+  heroGreeting String        @default("היי! בואו נצא יחד להרפתקה!")
+  heroImageKey String?
+
+  galleryEnabled Boolean @default(false)
+  createdAt      DateTime @default(now())
+  updatedAt      DateTime @updatedAt
+
+  teachers      TeacherProfile[]
+  children      ChildProfile[]    @relation("ClassChildren")
+  missions      Mission[]
+  announcements Announcement[]
+  stories       Story[]
+  settings      AppSetting[]
+  themes        ThemeSetting[]
+  birthdays     BirthdayEvent[]
+  activityLogs  ActivityLog[]
+  aiUsage       AIUsageLog[]
+  generated     GeneratedContent[]
+}
+
+model TeacherProfile {
+  id          String    @id @default(cuid())
+  userId      String    @unique
+  user        User      @relation(fields: [userId], references: [id], onDelete: Cascade)
+  classRoomId String
+  classRoom   ClassRoom @relation(fields: [classRoomId], references: [id], onDelete: Cascade)
+  displayName String
+  title       String    @default("המחנכת")
+  greeting    String    @default("בוקר טוב כיתה! מוכנים למשימה של היום?")
+  avatarStyle Int       @default(0)
+  createdAt   DateTime  @default(now())
+}
+
+model ParentProfile {
+  id        String         @id @default(cuid())
+  userId    String         @unique
+  user      User           @relation(fields: [userId], references: [id], onDelete: Cascade)
+  phone     String?
+  children  ChildProfile[]
+  createdAt DateTime       @default(now())
+}
+
+model ChildProfile {
+  id          String    @id @default(cuid())
+  classRoomId String
+  classRoom   ClassRoom @relation("ClassChildren", fields: [classRoomId], references: [id], onDelete: Cascade)
+  heroOf      ClassRoom? @relation("ClassHero")
+
+  firstName String
+  /// Visible to admin only; never rendered in child/parent/class views.
+  lastName  String?
+  nickname  String?
+  birthday  DateTime? @db.Date
+
+  parentId String?
+  parent   ParentProfile? @relation(fields: [parentId], references: [id], onDelete: SetNull)
+
+  /// 0 = invited, 1 = account, 2 = consent, 3 = photo, 4 = profile, 5 = done
+  onboardingStep Int     @default(0)
+  isPlaceholder  Boolean @default(false)
+  seatIndex      Int     @default(0)
+
+  /// Cartoon avatar config (skin/hair/…): see src/lib/avatar/config.ts
+  avatarConfig  Json?
+  /// May the customised avatar appear to other families (classroom / gallery)?
+  sharedDisplay Boolean @default(false)
+  showInGallery Boolean @default(false)
+
+  stars          Int       @default(0)
+  coins          Int       @default(0)
+  streakDays     Int       @default(0)
+  lastActiveDate DateTime? @db.Date
+
+  createdAt DateTime @default(now())
+  updatedAt DateTime @updatedAt
+
+  invite       InviteCode?
+  consents     ConsentRecord[]
+  photos       ChildPhotoAsset[]
+  avatars      AvatarAsset[]
+  pet          Pet?
+  gameSessions GameSession[]
+  achievements ChildAchievement[]
+  missionsDone MissionCompletion[]
+  storyViews   StoryView[]
+  activityLogs ActivityLog[]
+  birthdays    BirthdayEvent[]
+  deletions    DeletionRequest[]
+  stories      Story[]
+
+  @@index([classRoomId])
+  @@index([parentId])
+}
+
+model InviteCode {
+  id             String       @id @default(cuid())
+  code           String       @unique
+  childId        String       @unique
+  child          ChildProfile @relation(fields: [childId], references: [id], onDelete: Cascade)
+  status         InviteStatus @default(ACTIVE)
+  failedAttempts Int          @default(0)
+  usedAt         DateTime?
+  usedByUserId   String?
+  expiresAt      DateTime?
+  createdAt      DateTime     @default(now())
+}
+
+model ConsentRecord {
+  id           String       @id @default(cuid())
+  childId      String
+  child        ChildProfile @relation(fields: [childId], references: [id], onDelete: Cascade)
+  parentUserId String
+  parentUser   User         @relation(fields: [parentUserId], references: [id], onDelete: Cascade)
+  type         ConsentType
+  granted      Boolean
+  version      String       @default("1.0")
+  createdAt    DateTime     @default(now())
+  revokedAt    DateTime?
+
+  @@index([childId, type])
+}
+
+model ChildPhotoAsset {
+  id         String       @id @default(cuid())
+  childId    String
+  child      ChildProfile @relation(fields: [childId], references: [id], onDelete: Cascade)
+  storageKey String
+  mime       String
+  sizeBytes  Int
+  width      Int
+  height     Int
+  createdAt  DateTime     @default(now())
+
+  @@index([childId])
+}
+
+model AvatarAsset {
+  id         String       @id @default(cuid())
+  childId    String
+  child      ChildProfile @relation(fields: [childId], references: [id], onDelete: Cascade)
+  kind       AvatarKind
+  storageKey String?
+  config     Json?
+  provider   String       @default("svg")
+  isActive   Boolean      @default(true)
+  createdAt  DateTime     @default(now())
+
+  @@index([childId])
+}
+
+model Mission {
+  id          String      @id @default(cuid())
+  classRoomId String
+  classRoom   ClassRoom   @relation(fields: [classRoomId], references: [id], onDelete: Cascade)
+  title       String
+  description String
+  emoji       String      @default("⭐")
+  type        MissionType @default(GENERAL)
+  gameSlug    String?
+  rewardStars Int         @default(2)
+  rewardCoins Int         @default(10)
+  isPublished Boolean     @default(true)
+  startsAt    DateTime    @default(now())
+  endsAt      DateTime?
+  createdById String?
+  createdAt   DateTime    @default(now())
+
+  completions MissionCompletion[]
+
+  @@index([classRoomId, isPublished])
+}
+
+model MissionCompletion {
+  id        String       @id @default(cuid())
+  missionId String
+  mission   Mission      @relation(fields: [missionId], references: [id], onDelete: Cascade)
+  childId   String
+  child     ChildProfile @relation(fields: [childId], references: [id], onDelete: Cascade)
+  createdAt DateTime     @default(now())
+
+  @@unique([missionId, childId])
+}
+
+model Announcement {
+  id          String    @id @default(cuid())
+  classRoomId String
+  classRoom   ClassRoom @relation(fields: [classRoomId], references: [id], onDelete: Cascade)
+  title       String
+  body        String
+  emoji       String    @default("📣")
+  audience    Audience  @default(ALL)
+  pinned      Boolean   @default(false)
+  publishedAt DateTime  @default(now())
+  expiresAt   DateTime?
+  createdById String?
+
+  @@index([classRoomId])
+}
+
+/// Mirror of src/lib/games/registry.ts so the admin can toggle games.
+model Game {
+  slug       String  @id
+  titleHe    String
+  emoji      String
+  zone       String
+  isEnabled  Boolean @default(true)
+  isPlayable Boolean @default(false)
+  sortOrder  Int     @default(0)
+
+  sessions GameSession[]
+}
+
+model GameSession {
+  id          String       @id @default(cuid())
+  childId     String
+  child       ChildProfile @relation(fields: [childId], references: [id], onDelete: Cascade)
+  gameSlug    String
+  game        Game         @relation(fields: [gameSlug], references: [slug], onDelete: Cascade)
+  difficulty  String
+  score       Int
+  maxScore    Int
+  starsEarned Int
+  coinsEarned Int
+  durationSec Int          @default(0)
+  createdAt   DateTime     @default(now())
+
+  @@index([childId])
+  @@index([createdAt])
+}
+
+model Achievement {
+  id            String  @id @default(cuid())
+  key           String  @unique
+  titleHe       String
+  descriptionHe String
+  emoji         String
+  category      String  @default("general")
+  isCertificate Boolean @default(false)
+  /// Manual achievements are handed out by the teacher (e.g. "kind helper").
+  isManual      Boolean @default(false)
+  sortOrder     Int     @default(0)
+
+  awards ChildAchievement[]
+}
+
+model ChildAchievement {
+  id            String       @id @default(cuid())
+  childId       String
+  child         ChildProfile @relation(fields: [childId], references: [id], onDelete: Cascade)
+  achievementId String
+  achievement   Achievement  @relation(fields: [achievementId], references: [id], onDelete: Cascade)
+  awardedAt     DateTime     @default(now())
+
+  @@unique([childId, achievementId])
+}
+
+model Pet {
+  id             String       @id @default(cuid())
+  childId        String       @unique
+  child          ChildProfile @relation(fields: [childId], references: [id], onDelete: Cascade)
+  type           String
+  name           String?
+  hatched        Boolean      @default(false)
+  level          Int          @default(1)
+  xp             Int          @default(0)
+  hunger         Int          @default(80)
+  happiness      Int          @default(80)
+  energy         Int          @default(80)
+  cleanliness    Int          @default(80)
+  statsUpdatedAt DateTime     @default(now())
+  accessories    String[]     @default([])
+  equipped       String[]     @default([])
+  createdAt      DateTime     @default(now())
+
+  events PetEvent[]
+}
+
+model PetEvent {
+  id        String   @id @default(cuid())
+  petId     String
+  pet       Pet      @relation(fields: [petId], references: [id], onDelete: Cascade)
+  type      String
+  createdAt DateTime @default(now())
+
+  @@index([petId])
+}
+
+model Story {
+  id          String        @id @default(cuid())
+  classRoomId String
+  classRoom   ClassRoom     @relation(fields: [classRoomId], references: [id], onDelete: Cascade)
+  title       String
+  summary     String
+  content     String
+  type        StoryType     @default(STORY)
+  coverEmoji  String        @default("📖")
+  coverTheme  String        @default("space")
+  videoUrl    String?
+  status      ContentStatus @default(DRAFT)
+  aiGenerated Boolean       @default(false)
+  /// Personalised stories are only visible to this child's family.
+  forChildId  String?
+  forChild    ChildProfile? @relation(fields: [forChildId], references: [id], onDelete: Cascade)
+  createdById String?
+  publishedAt DateTime?
+  createdAt   DateTime      @default(now())
+
+  views StoryView[]
+
+  @@index([classRoomId, status])
+}
+
+model StoryView {
+  id        String       @id @default(cuid())
+  storyId   String
+  story     Story        @relation(fields: [storyId], references: [id], onDelete: Cascade)
+  childId   String
+  child     ChildProfile @relation(fields: [childId], references: [id], onDelete: Cascade)
+  createdAt DateTime     @default(now())
+
+  @@index([childId])
+  @@index([createdAt])
+}
+
+/// Privacy-friendly internal analytics. No third-party trackers.
+model ActivityLog {
+  id          String        @id @default(cuid())
+  classRoomId String?
+  classRoom   ClassRoom?    @relation(fields: [classRoomId], references: [id], onDelete: Cascade)
+  userId      String?
+  user        User?         @relation(fields: [userId], references: [id], onDelete: SetNull)
+  childId     String?
+  child       ChildProfile? @relation(fields: [childId], references: [id], onDelete: Cascade)
+  type        String
+  meta        Json?
+  createdAt   DateTime      @default(now())
+
+  @@index([type, createdAt])
+}
+
+/// Critical admin / teacher actions.
+model AuditLog {
+  id        String   @id @default(cuid())
+  userId    String?
+  user      User?    @relation(fields: [userId], references: [id], onDelete: SetNull)
+  action    String
+  target    String?
+  meta      Json?
+  createdAt DateTime @default(now())
+
+  @@index([createdAt])
+}
+
+model AppSetting {
+  id          String    @id @default(cuid())
+  classRoomId String
+  classRoom   ClassRoom @relation(fields: [classRoomId], references: [id], onDelete: Cascade)
+  key         String
+  value       String
+
+  @@unique([classRoomId, key])
+}
+
+model ThemeSetting {
+  id          String    @id @default(cuid())
+  classRoomId String
+  classRoom   ClassRoom @relation(fields: [classRoomId], references: [id], onDelete: Cascade)
+  key         String
+  nameHe      String
+  emoji       String
+  isActive    Boolean   @default(false)
+
+  @@unique([classRoomId, key])
+}
+
+model BirthdayEvent {
+  id          String        @id @default(cuid())
+  classRoomId String
+  classRoom   ClassRoom     @relation(fields: [classRoomId], references: [id], onDelete: Cascade)
+  childId     String?
+  child       ChildProfile? @relation(fields: [childId], references: [id], onDelete: Cascade)
+  title       String
+  message     String        @default("")
+  date        DateTime      @db.Date
+  createdById String?
+  createdAt   DateTime      @default(now())
+
+  @@index([classRoomId, date])
+}
+
+model AIUsageLog {
+  id          String    @id @default(cuid())
+  classRoomId String
+  classRoom   ClassRoom @relation(fields: [classRoomId], references: [id], onDelete: Cascade)
+  userId      String?
+  user        User?     @relation(fields: [userId], references: [id], onDelete: SetNull)
+  kind        String
+  model       String
+  tokensIn    Int       @default(0)
+  tokensOut   Int       @default(0)
+  success     Boolean   @default(true)
+  error       String?
+  createdAt   DateTime  @default(now())
+
+  @@index([createdAt])
+}
+
+/// AI output that is not a Story (greetings, quizzes, colouring prompts).
+/// Always stored for review before anybody else sees it.
+model GeneratedContent {
+  id          String        @id @default(cuid())
+  classRoomId String
+  classRoom   ClassRoom     @relation(fields: [classRoomId], references: [id], onDelete: Cascade)
+  kind        String
+  title       String
+  body        String
+  status      ContentStatus @default(DRAFT)
+  createdAt   DateTime      @default(now())
+}
+
+model DeletionRequest {
+  id            String         @id @default(cuid())
+  childId       String?
+  child         ChildProfile?  @relation(fields: [childId], references: [id], onDelete: SetNull)
+  childName     String
+  requestedById String?
+  requestedBy   User?          @relation("DeletionRequester", fields: [requestedById], references: [id], onDelete: SetNull)
+  scope         DeletionScope
+  reason        String?
+  status        DeletionStatus @default(PENDING)
+  handledById   String?
+  handledBy     User?          @relation("DeletionHandler", fields: [handledById], references: [id], onDelete: SetNull)
+  handledAt     DateTime?
+  createdAt     DateTime       @default(now())
+}
+
+/// Cache of automatically vocalised (nikud) interface text.
+model NikudCache {
+  hash      String   @id
+  plain     String
+  vocalized String
+  createdAt DateTime @default(now())
+}

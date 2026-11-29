@@ -1,0 +1,11 @@
+node_modules
+.next
+.env
+.env.local
+/storage
+/prisma/seed.local.json
+/assets/private
+*.tsbuildinfo
+next-env.d.ts
+coverage
+.DS_Store

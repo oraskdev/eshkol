@@ -1,0 +1,12 @@
+{
+  "schoolName": "שם בית הספר",
+  "city": "עיר",
+  "schoolYear": "תשפ״ז",
+  "teacherName": "שם המחנכת",
+  "heroFirstName": "שם פרטי של גיבור הכיתה",
+  "heroLastName": "שם משפחה (לזיהוי בלבד)",
+  "heroAvatar": { "skin": 1, "hair": 0, "hairColor": 1, "eyes": 0, "glasses": false },
+  "children": [
+    { "firstName": "שם פרטי", "lastName": "שם משפחה" }
+  ]
+}
