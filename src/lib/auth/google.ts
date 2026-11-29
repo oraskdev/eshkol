@@ -11,7 +11,7 @@ export function appOrigin(req: Request): string {
 }
 
 export function googleRedirectUri(req: Request): string {
-  return `${appOrigin(req)}/api/auth/google/callback`;
+  return `${appOrigin(req)}/api/auth/callback/google`;
 }
 
 export type GoogleIdentity = { sub: string; email: string; name: string };

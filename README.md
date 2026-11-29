@@ -250,7 +250,7 @@ Optional. Create an OAuth client (type *Web application*) and set `GOOGLE_CLIENT
 `GOOGLE_CLIENT_SECRET` and `APP_URL`.
 
 - Authorised JavaScript origin: `<APP_URL>`
-- Authorised redirect URI: `<APP_URL>/api/auth/google/callback`
+- Authorised redirect URI: `<APP_URL>/api/auth/callback/google`
 - Scopes: `openid email profile`
 
 Google never creates an account on its own: a Google identity either matches an existing user
@@ -373,7 +373,7 @@ approval queue; automated end-to-end browser tests in CI.
 | --- | --- |
 | `No classroom found` | run `npm run db:seed` (production does it automatically on start) |
 | Photos disappear after a deploy | no persistent disk, or `STORAGE_DIR` does not point at it |
-| Google: `redirect_uri_mismatch` | the redirect URI in Google Cloud must equal `<APP_URL>/api/auth/google/callback` exactly |
+| Google: `redirect_uri_mismatch` | the redirect URI in Google Cloud must equal `<APP_URL>/api/auth/callback/google` exactly |
 | Google: "לא מצאנו חשבון" | first entry must go through an invite code; afterwards Google works directly |
 | No install prompt | needs HTTPS and a production build; on iPhone use Safari → Share → "הוסף למסך הבית" |
 | Nikud does nothing | the vocaliser is unreachable from the server, or `NIKUD_ENABLED=false`; text just stays plain |
