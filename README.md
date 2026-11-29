@@ -157,7 +157,12 @@ To replace placeholders with the real class later: **Admin → נתוני דוג
 3. The parent opens the site → "יש לי קוד הזמנה" → types the code → sees the child's first name and
    confirms → creates an account (e-mail + password, or Google) → gives consent → uploads a photo
    (optional) → builds the cartoon avatar → enters the world.
-4. The code is claimed atomically inside a transaction, so it can never be used twice. Ten wrong
+4. **Each code works twice.** After the parent has finished registering, typing the same code on the
+   child's own phone/tablet connects it as *the child's device*: it goes straight into the world in
+   locked child mode (no e-mail or password, no access to the parent zone, photo or settings, and it
+   can never unlock them). A code connects one device; the parent (*הגדרות → המכשיר של…*) or the admin
+   (*קודי הזמנה → איפוס מכשיר*) can disconnect it and re-arm the code.
+5. Both uses are claimed atomically, so a code can never create a second account or a second device. Ten wrong
    confirmations lock a code; the admin can regenerate or revoke any unused code.
 
 Consent (recorded per item, per child, with a version and timestamp in `ConsentRecord`):
@@ -347,7 +352,7 @@ asks for the secret values.
 npm test
 ```
 
-61 tests. Unit tests cover the pure rules (rewards and score clamping, pet, achievements,
+63 tests. Unit tests cover the pure rules (rewards and score clamping, pet, achievements,
 permissions, invite codes, tokens, upload sniffing, the child-safety filter, dates, nikud and name
 masking). Integration tests run the real services against PostgreSQL: the invite flow (including
 concurrent redemption), consent, parent/child isolation, personalised-story visibility, photo

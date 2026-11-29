@@ -10,12 +10,13 @@ import { activeRoleOf, canAccessZone, homeFor, type Zone } from "./permissions";
 export const SESSION_COOKIE = "eshkol_session";
 const SESSION_DAYS = 30;
 
-export async function createSession(userId: string, childView = false) {
+/** `childDevice` = the child's own phone/tablet: permanently in child mode, kept signed in for a year. */
+export async function createSession(userId: string, childView = false, childDevice = false) {
   const token = newToken();
-  const expiresAt = new Date(Date.now() + SESSION_DAYS * 864e5);
+  const expiresAt = new Date(Date.now() + (childDevice ? 365 : SESSION_DAYS) * 864e5);
   const ua = (await headers()).get("user-agent")?.slice(0, 200) ?? null;
   await prisma.session.create({
-    data: { tokenHash: hashToken(token), userId, childView, expiresAt, userAgent: ua },
+    data: { tokenHash: hashToken(token), userId, childView: childView || childDevice, childDevice, expiresAt, userAgent: ua },
   });
   (await cookies()).set(SESSION_COOKIE, token, {
     httpOnly: true,
@@ -42,6 +43,7 @@ export type Auth = {
   isSuperAdmin: boolean;
   activeRole: Role;
   childView: boolean;
+  childDevice: boolean;
   parentProfileId: string | null;
   teacherProfileId: string | null;
 };
@@ -65,6 +67,7 @@ export const getAuth = cache(async (): Promise<Auth | null> => {
     isSuperAdmin: u.isSuperAdmin && u.role === "ADMIN",
     activeRole: activeRoleOf(u.role, session.childView),
     childView: session.childView,
+    childDevice: session.childDevice,
     parentProfileId: u.parentProfile?.id ?? null,
     teacherProfileId: u.teacherProfile?.id ?? null,
   };

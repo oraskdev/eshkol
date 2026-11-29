@@ -53,6 +53,8 @@ export async function enterChildModeAction() {
 export async function exitChildModeAction(_: FormState, form: FormData): Promise<FormState> {
   const auth = await getAuth();
   if (!auth) redirect("/login");
+  // A child's own device never unlocks the grown-up zones.
+  if (auth.childDevice) return { error: "במכשיר של הילד/ה אין אזור הורים. היכנסו מהמכשיר שלכם." };
   if (!rateLimit(`gate:${auth.userId}`, 8, 10 * 60_000)) return { error: "יותר מדי ניסיונות. נסו שוב בעוד כמה דקות." };
   const user = await prisma.user.findUniqueOrThrow({ where: { id: auth.userId } });
   if (user.passwordHash) {

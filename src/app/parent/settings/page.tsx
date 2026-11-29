@@ -10,7 +10,7 @@ import { AvatarBuilder } from "@/components/avatar/AvatarBuilder";
 import { ActionForm } from "@/components/ui/ActionForm";
 import { ConfirmButton } from "@/components/ui/forms";
 import { EmptyState } from "@/components/ui/EmptyState";
-import { aiAvatarAction, changePasswordAction, deletePhotoAction, deletionRequestAction, sharedDisplayAction, updateProfileAction, uploadPhotoAction } from "../actions";
+import { aiAvatarAction, changePasswordAction, resetChildDeviceAction, deletePhotoAction, deletionRequestAction, sharedDisplayAction, updateProfileAction, uploadPhotoAction } from "../actions";
 
 export const metadata = { title: "הגדרות הורה" };
 
@@ -24,6 +24,7 @@ export default async function ParentSettings() {
     prisma.consentRecord.findMany({ where: { childId: child.id, revokedAt: null, granted: true }, orderBy: { createdAt: "asc" } }),
     prisma.deletionRequest.findMany({ where: { childId: child.id }, orderBy: { createdAt: "desc" }, take: 5 }),
   ]);
+  const invite = await prisma.inviteCode.findUnique({ where: { childId: child.id } });
   const hidden = <input type="hidden" name="childId" value={child.id} />;
   const photoUrl = photo ? `/api/files/photo/${child.id}?v=${photo.id}` : null;
   return (
@@ -78,6 +79,27 @@ export default async function ParentSettings() {
           </div>
         </div>
       </section>
+
+      {invite && invite.status === "USED" && (
+        <section className="card3d p-4">
+          <h2 className="mb-1 text-xl font-bold text-grape-800">📱 המכשיר של {childName(child)}</h2>
+          {invite.childDeviceUsedAt ? (
+            <>
+              <p className="mb-3 text-ink/75">✅ מכשיר של הילד/ה מחובר (מאז {formatHeDate(invite.childDeviceUsedAt, true)}). הוא נעול במצב ילדים — בלי גישה לאזור ההורים, לתמונה או להגדרות.</p>
+              <form action={resetChildDeviceAction}>
+                {hidden}
+                <ConfirmButton message="לנתק את המכשיר של הילד/ה? אחר כך אפשר יהיה לחבר מכשיר מחדש עם אותו קוד." className="btn3d btn-ghost btn-sm">ניתוק המכשיר ואיפוס הקוד</ConfirmButton>
+              </form>
+            </>
+          ) : (
+            <>
+              <p className="text-ink/75">רוצים שהילד/ה ייכנס/תיכנס גם מהטלפון או מהטאבלט שלו/ה? פותחים שם את האתר, לוחצים ״יש לי קוד הזמנה״ ומקלידים שוב את הקוד שלכם:</p>
+              <p dir="ltr" className="my-2 text-center font-mono text-2xl font-bold tracking-widest text-grape-700">{invite.code}</p>
+              <p className="text-sm text-ink/60">הקוד יעבוד שם פעם אחת. המכשיר יהיה נעול במצב ילדים, בלי צורך בסיסמה ובלי גישה לאזור ההורים.</p>
+            </>
+          )}
+        </section>
+      )}
 
       <section className="card3d p-4">
         <h2 className="mb-2 text-xl font-bold text-grape-800">🛡️ הסכמות ופרטיות</h2>

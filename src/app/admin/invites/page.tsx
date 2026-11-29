@@ -5,10 +5,10 @@ import { Panel } from "@/components/staff/StaffShell";
 import { ConfirmButton } from "@/components/ui/forms";
 import { PrintButton } from "@/components/ui/PrintButton";
 import { GrapeMark } from "@/components/brand/Logo";
-import { regenerateInviteAction, revokeInviteAction } from "../actions";
+import { regenerateInviteAction, resetChildDeviceAdminAction, revokeInviteAction } from "../actions";
 
 export const metadata = { title: "קודי הזמנה" };
-const STATUS: Record<string, string> = { ACTIVE: "🟢 פעיל", USED: "✅ נוצל", REVOKED: "⛔ בוטל" };
+const STATUS: Record<string, string> = { ACTIVE: "🟢 פעיל (0/2)", USED: "✅ הורה נרשם", REVOKED: "⛔ בוטל" };
 
 export default async function InvitesPage() {
   await requireZone("admin");
@@ -26,18 +26,20 @@ export default async function InvitesPage() {
         </div>
       </div>
       <Panel className="no-print">
-        <p className="mb-3 text-sm text-ink/65">כל קוד הוא חד־פעמי ומקושר לילד/ה אחד/ת. מוסרים אותו להורה באופן אישי. קוד ננעל אחרי 10 ניסיונות שגויים. ״הדפסה״ מפיקה כרטיסי הזמנה לגזירה לכל הקודים הפעילים.</p>
+        <p className="mb-3 text-sm text-ink/65">כל קוד מקושר לילד/ה אחד/ת ועובד <b>פעמיים</b>: פעם אחת להרשמת ההורה, ואחר כך פעם אחת לחיבור המכשיר של הילד/ה (נעול במצב ילדים). מוסרים אותו להורה באופן אישי. קוד ננעל אחרי 10 ניסיונות שגויים. ״הדפסה״ מפיקה כרטיסי הזמנה לגזירה לכל הקודים הפעילים.</p>
         <div className="overflow-x-auto">
           <table className="table-admin">
-            <thead><tr><th>ילד/ה</th><th>קוד</th><th>סטטוס</th><th>פעולות</th></tr></thead>
+            <thead><tr><th>ילד/ה</th><th>קוד</th><th>הורה</th><th>מכשיר הילד/ה</th><th>פעולות</th></tr></thead>
             <tbody>
               {kids.map((k) => (
                 <tr key={k.id}>
                   <td className="font-semibold">{k.firstName} <span className="font-normal text-ink/50">{k.lastName}</span></td>
-                  <td dir="ltr" className="font-mono text-base tracking-wider">{k.invite?.status === "ACTIVE" ? k.invite.code : <span className="text-ink/30">{k.invite?.code ?? "—"}</span>}</td>
+                  <td dir="ltr" className="font-mono text-base tracking-wider">{k.invite && k.invite.status !== "REVOKED" && !k.invite.childDeviceUsedAt ? k.invite.code : <span className="text-ink/30">{k.invite?.code ?? "—"}</span>}</td>
                   <td>{k.invite ? STATUS[k.invite.status] : "—"}{k.invite && k.invite.failedAttempts > 0 && k.invite.status === "ACTIVE" && <span className="ms-1 text-xs text-rose-600">({k.invite.failedAttempts} שגויים)</span>}</td>
+                  <td>{k.invite?.status !== "USED" ? <span className="text-ink/40">—</span> : k.invite.childDeviceUsedAt ? "📱 מחובר (2/2)" : "ממתין (1/2)"}</td>
                   <td>
                     <div className="flex gap-1">
+                      {k.invite?.childDeviceUsedAt && <form action={resetChildDeviceAdminAction}><input type="hidden" name="childId" value={k.id} /><ConfirmButton message="לנתק את מכשיר הילד/ה ולאפשר חיבור מחדש עם הקוד?" className="chip cursor-pointer">איפוס מכשיר</ConfirmButton></form>}
                       {!k.parentId && <form action={regenerateInviteAction}><input type="hidden" name="childId" value={k.id} /><ConfirmButton message="ליצור קוד חדש? הקוד הישן יפסיק לעבוד." className="chip cursor-pointer">🔄 קוד חדש</ConfirmButton></form>}
                       {k.invite?.status === "ACTIVE" && <form action={revokeInviteAction}><input type="hidden" name="id" value={k.invite.id} /><ConfirmButton message="לבטל את הקוד?" className="chip cursor-pointer text-rose-600">ביטול</ConfirmButton></form>}
                     </div>
@@ -57,7 +59,7 @@ export default async function InvitesPage() {
             <p className="text-sm">{room.slogan}</p>
             <p className="mt-2">הזמנה אישית להורי <b>{k.firstName}</b></p>
             <p dir="ltr" className="my-1 font-mono text-2xl font-bold tracking-widest">{k.invite!.code}</p>
-            <p className="text-xs">נכנסים ל־<span dir="ltr">{site}</span> ← ״יש לי קוד הזמנה״. הקוד אישי — נא לא להעביר.</p>
+            <p className="text-xs">נכנסים ל־<span dir="ltr">{site}</span> ← ״יש לי קוד הזמנה״. הקוד עובד פעמיים: להורה, ואחר כך למכשיר של הילד/ה. הקוד אישי — נא לא להעביר.</p>
           </div>
         ))}
       </div>

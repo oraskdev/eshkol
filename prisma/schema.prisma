@@ -110,6 +110,9 @@ model Session {
   user      User     @relation(fields: [userId], references: [id], onDelete: Cascade)
   /// true = the device is in the child's hands; parent/admin zones are locked.
   childView Boolean  @default(false)
+  /// The child's own device, signed in with the second use of the invite code.
+  /// Such a session can never leave child mode.
+  childDevice Boolean @default(false)
   userAgent String?
   expiresAt DateTime
   createdAt DateTime @default(now())
@@ -246,6 +249,8 @@ model InviteCode {
   child          ChildProfile @relation(fields: [childId], references: [id], onDelete: Cascade)
   status         InviteStatus @default(ACTIVE)
   failedAttempts Int          @default(0)
+  /// Second (and last) use of the code: connecting the child's own device.
+  childDeviceUsedAt DateTime?
   usedAt         DateTime?
   usedByUserId   String?
   expiresAt      DateTime?

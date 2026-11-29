@@ -8,7 +8,7 @@ import { getClassRoom, ownChildren } from "@/lib/classroom";
 import { parseAvatarConfig } from "@/lib/avatar/config";
 import { parseDateInput } from "@/lib/dates";
 import { saveChildPhoto, deleteChildImages } from "@/lib/services/photos";
-import { setSharedDisplay } from "@/lib/services/onboarding";
+import { resetChildDevice, setSharedDisplay } from "@/lib/services/onboarding";
 import { createDeletionRequest } from "@/lib/services/privacy";
 import { aiAvatarEnabled, generateAiAvatar } from "@/lib/avatar/pipeline";
 import { hashPassword, verifyPassword, MIN_PASSWORD_LENGTH } from "@/lib/auth/password";
@@ -77,6 +77,15 @@ export async function sharedDisplayAction(form: FormData) {
   if (!child) return;
   await setSharedDisplay(child.id, auth.userId, form.get("granted") === "1");
   revalidatePath("/", "layout");
+}
+
+/** Disconnect the child's device and allow the invite code to connect a device once more. */
+export async function resetChildDeviceAction(form: FormData) {
+  const { auth, child } = await myChild(form);
+  if (!child) return;
+  await resetChildDevice(child.id);
+  await audit(auth.userId, "CHILD_DEVICE_RESET", child.id);
+  revalidatePath("/parent/settings");
 }
 
 export async function deletionRequestAction(_: FormState, form: FormData): Promise<FormState> {

@@ -9,6 +9,16 @@ export const dynamic = "force-dynamic";
 
 export default async function GatePage() {
   const auth = await requireAuth();
+  if (auth.childDevice) {
+    return (
+      <div className="card3d mx-auto flex max-w-sm flex-col items-center gap-3 p-6 text-center">
+        <span className="text-6xl">📱</span>
+        <h1 className="text-3xl font-bold text-grape-800">זה המכשיר של הילד/ה</h1>
+        <p className="text-ink/70">אזור ההורים נפתח רק מהמכשיר של ההורה, עם האימייל והסיסמה.</p>
+        <Link href="/world" className="btn3d">חזרה לעולם</Link>
+      </div>
+    );
+  }
   const user = await prisma.user.findUniqueOrThrow({ where: { id: auth.userId }, select: { passwordHash: true } });
   // Google-only accounts get a grown-up arithmetic question instead.
   const a = 6 + Math.floor(Math.random() * 4);

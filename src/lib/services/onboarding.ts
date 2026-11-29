@@ -15,9 +15,14 @@ export const REQUIRED_CONSENTS: { type: ConsentType; textHe: string }[] = [
   { type: "DELETION_RIGHT", textHe: "ידוע לי שאפשר לבקש בכל רגע למחוק את התמונה או את כל המידע של הילד/ה." },
 ];
 
+/**
+ * A code works twice: first for the PARENT (creates the account, records
+ * consent), then once more to connect the CHILD's own device in locked
+ * child mode. `mode` says which of the two this lookup is.
+ */
 export type InviteLookup =
-  | { ok: true; inviteId: string; childId: string; childFirstName: string }
-  | { ok: false; reason: "invalid" | "used" | "revoked" | "expired" | "locked" };
+  | { ok: true; mode: "parent" | "child_device"; inviteId: string; childId: string; childFirstName: string }
+  | { ok: false; reason: "invalid" | "used" | "revoked" | "expired" | "locked" | "parent_first" };
 
 /**
  * Validates an invite code. Failed guesses that hit a real-looking code are
@@ -30,10 +35,38 @@ export async function lookupInvite(rawCode: string): Promise<InviteLookup> {
   const invite = await prisma.inviteCode.findUnique({ where: { code }, include: { child: true } });
   if (!invite) return { ok: false, reason: "invalid" };
   if (invite.failedAttempts >= MAX_INVITE_ATTEMPTS) return { ok: false, reason: "locked" };
-  if (invite.status === "USED") return { ok: false, reason: "used" };
   if (invite.status === "REVOKED") return { ok: false, reason: "revoked" };
+  if (invite.status === "USED") {
+    if (invite.childDeviceUsedAt) return { ok: false, reason: "used" };
+    // The parent must have finished registration and consent before a child device may connect.
+    if (!invite.child.parentId || invite.child.onboardingStep < 5) return { ok: false, reason: "parent_first" };
+    return { ok: true, mode: "child_device", inviteId: invite.id, childId: invite.childId, childFirstName: invite.child.firstName };
+  }
   if (invite.expiresAt && invite.expiresAt < new Date()) return { ok: false, reason: "expired" };
-  return { ok: true, inviteId: invite.id, childId: invite.childId, childFirstName: invite.child.firstName };
+  return { ok: true, mode: "parent", inviteId: invite.id, childId: invite.childId, childFirstName: invite.child.firstName };
+}
+
+/**
+ * Second use of a code: connects the child's own device. Claimed atomically,
+ * so it can happen exactly once (until a parent or the admin resets it).
+ * Returns the parent account the locked child session will run under.
+ */
+export async function claimChildDevice(inviteId: string): Promise<{ ok: true; userId: string; childId: string; classRoomId: string } | { ok: false }> {
+  const invite = await prisma.inviteCode.findUnique({ where: { id: inviteId }, include: { child: { include: { parent: true } } } });
+  if (!invite || invite.status !== "USED" || !invite.child.parent || invite.child.onboardingStep < 5) return { ok: false };
+  const claimed = await prisma.inviteCode.updateMany({ where: { id: inviteId, status: "USED", childDeviceUsedAt: null }, data: { childDeviceUsedAt: new Date() } });
+  if (claimed.count !== 1) return { ok: false };
+  return { ok: true, userId: invite.child.parent.userId, childId: invite.childId, classRoomId: invite.child.classRoomId };
+}
+
+/** Disconnects the child's device(s) and lets the code be used once more for a device. */
+export async function resetChildDevice(childId: string) {
+  const child = await prisma.childProfile.findUnique({ where: { id: childId }, include: { parent: true } });
+  if (!child) return;
+  await prisma.$transaction([
+    ...(child.parent ? [prisma.session.deleteMany({ where: { userId: child.parent.userId, childDevice: true } })] : []),
+    prisma.inviteCode.updateMany({ where: { childId }, data: { childDeviceUsedAt: null } }),
+  ]);
 }
 
 /** Parent said "this is not my child" after entering a code → count it. */

@@ -7,7 +7,9 @@ import { prisma } from "@/lib/db";
 import { createSession, requireAuth } from "@/lib/auth/session";
 import { ownChildren } from "@/lib/classroom";
 import { clearInviteCookie, readInviteCookie } from "@/lib/onboarding-cookie";
-import { finishOnboarding, recordConsents, redeemInvite, registerInviteMismatch, REQUIRED_CONSENTS } from "@/lib/services/onboarding";
+import { claimChildDevice, finishOnboarding, recordConsents, redeemInvite, registerInviteMismatch, REQUIRED_CONSENTS } from "@/lib/services/onboarding";
+import { cookies } from "next/headers";
+import { CHILD_COOKIE } from "@/lib/classroom";
 import { saveChildPhoto } from "@/lib/services/photos";
 import { getOrCreatePet } from "@/lib/services/pets";
 import { grantAchievements, touchChild } from "@/lib/services/progress";
@@ -26,6 +28,26 @@ export async function confirmChildAction(form: FormData) {
   await registerInviteMismatch(inviteId);
   await clearInviteCookie();
   redirect("/invite?e=mismatch");
+}
+
+/** Second use of the code: this device becomes the child's own, locked in child mode. */
+export async function connectChildDeviceAction(form: FormData) {
+  const inviteId = await readInviteCookie();
+  if (!inviteId) redirect("/invite?e=expired");
+  if (form.get("answer") !== "yes") {
+    await clearInviteCookie();
+    redirect("/invite");
+  }
+  if (!rateLimit(`device:${await clientIp()}`, 6, 10 * 60_000)) redirect("/invite?e=expired");
+  const res = await claimChildDevice(inviteId);
+  await clearInviteCookie();
+  if (!res.ok) redirect("/invite?e=device");
+  await createSession(res.userId, true, true);
+  (await cookies()).set(CHILD_COOKIE, res.childId, { httpOnly: true, sameSite: "lax", secure: process.env.NODE_ENV === "production", path: "/", maxAge: 365 * 86400 });
+  await logActivity("LOGIN", { classRoomId: res.classRoomId, userId: res.userId, childId: res.childId, meta: { via: "child_device" } });
+  await touchChild(res.childId);
+  await grantAchievements(res.childId);
+  redirect("/world/tour?welcome=1");
 }
 
 export async function createAccountAction(_: FormState, form: FormData): Promise<FormState> {

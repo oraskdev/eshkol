@@ -1,7 +1,7 @@
 import { afterAll, beforeEach, describe, expect, it } from "vitest";
 import sharp from "sharp";
 import { makeClass, onboard, prisma, resetDb } from "./helpers";
-import { hasRequiredConsents, lookupInvite, recordConsents, redeemInvite, registerInviteMismatch, REQUIRED_CONSENTS, setSharedDisplay } from "@/lib/services/onboarding";
+import { claimChildDevice, resetChildDevice, hasRequiredConsents, lookupInvite, recordConsents, redeemInvite, registerInviteMismatch, REQUIRED_CONSENTS, setSharedDisplay } from "@/lib/services/onboarding";
 import { MAX_INVITE_ATTEMPTS } from "@/lib/invite";
 import { canManageChild } from "@/lib/auth/permissions";
 import { verifyPassword } from "@/lib/auth/password";
@@ -35,7 +35,7 @@ describe("invite flow", () => {
     expect(user.parentProfile!.children.map((c) => c.id)).toEqual([children[0].id]);
 
     // The code is dead now.
-    expect(await lookupInvite(invite.code)).toMatchObject({ ok: false, reason: "used" });
+    expect(await lookupInvite(invite.code)).toMatchObject({ ok: false, reason: "parent_first" });
     expect(await redeemInvite({ inviteId: invite.id, email: "other@example.com", password: "password123", displayName: "x" })).toEqual({ ok: false, reason: "invite_unavailable" });
     expect(await prisma.user.count()).toBe(1);
   });
@@ -79,6 +79,49 @@ describe("invite flow", () => {
     await prisma.inviteCode.update({ where: { id: c.id }, data: { expiresAt: new Date(Date.now() - 1000) } });
     expect(await lookupInvite(c.code)).toMatchObject({ ok: false, reason: "expired" });
     expect(await redeemInvite({ inviteId: c.id, email: "x@example.com", password: "password123", displayName: "x" })).toEqual({ ok: false, reason: "invite_unavailable" });
+  });
+});
+
+describe("invite code: second use for the child's device", () => {
+  it("works once for the parent, then once for the child's device, then is spent", async () => {
+    const { children } = await makeClass();
+    const invite = await prisma.inviteCode.findUniqueOrThrow({ where: { childId: children[0].id } });
+    expect(await lookupInvite(invite.code)).toMatchObject({ ok: true, mode: "parent" });
+    expect(await claimChildDevice(invite.id)).toEqual({ ok: false }); // no device before the parent
+
+    const res = await redeemInvite({ inviteId: invite.id, email: "p@example.com", password: "password123", displayName: "p" });
+    if (!res.ok) throw new Error("setup");
+    // parent registered but has not finished consent/onboarding yet
+    expect(await lookupInvite(invite.code)).toMatchObject({ ok: false, reason: "parent_first" });
+    expect(await claimChildDevice(invite.id)).toEqual({ ok: false });
+
+    await recordConsents(children[0].id, res.userId, REQUIRED_CONSENTS.map((c) => c.type), false);
+    await prisma.childProfile.update({ where: { id: children[0].id }, data: { onboardingStep: 5 } });
+    expect(await lookupInvite(invite.code)).toMatchObject({ ok: true, mode: "child_device", childId: children[0].id });
+
+    // concurrent attempts: exactly one device gets in
+    const claims = await Promise.all([claimChildDevice(invite.id), claimChildDevice(invite.id), claimChildDevice(invite.id)]);
+    expect(claims.filter((c) => c.ok)).toHaveLength(1);
+    expect(claims.find((c) => c.ok)).toMatchObject({ userId: res.userId, childId: children[0].id });
+    expect(await lookupInvite(invite.code)).toMatchObject({ ok: false, reason: "used" });
+    // a second account can still never be created from the code
+    expect(await redeemInvite({ inviteId: invite.id, email: "x@example.com", password: "password123", displayName: "x" })).toEqual({ ok: false, reason: "invite_unavailable" });
+    expect(await prisma.user.count()).toBe(1);
+  });
+
+  it("reset disconnects the child's device sessions only, and re-arms the code", async () => {
+    const { children } = await makeClass();
+    const fam = await onboard(children[0].id, "p@example.com");
+    const invite = await prisma.inviteCode.findUniqueOrThrow({ where: { childId: children[0].id } });
+    expect((await claimChildDevice(invite.id)).ok).toBe(true);
+    const exp = new Date(Date.now() + 1e6);
+    await prisma.session.createMany({ data: [
+      { userId: fam.userId, tokenHash: "parent-phone", expiresAt: exp },
+      { userId: fam.userId, tokenHash: "kid-tablet", expiresAt: exp, childView: true, childDevice: true },
+    ] });
+    await resetChildDevice(children[0].id);
+    expect((await prisma.session.findMany({ where: { userId: fam.userId } })).map((s) => s.tokenHash)).toEqual(["parent-phone"]);
+    expect(await lookupInvite(invite.code)).toMatchObject({ ok: true, mode: "child_device" });
   });
 });
 

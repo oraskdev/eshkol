@@ -12,7 +12,7 @@ import { validateUpload, UPLOAD_ERROR_HE } from "@/lib/upload";
 import { hashPassword, verifyPassword, MIN_PASSWORD_LENGTH } from "@/lib/auth/password";
 import { parseDateInput } from "@/lib/dates";
 import { addChildren, addSampleContent, parseRoster, PLACEHOLDER_CHILDREN, syncCatalog, uniqueCode } from "@/lib/seed-content";
-import { REQUIRED_CONSENTS, CONSENT_VERSION } from "@/lib/services/onboarding";
+import { REQUIRED_CONSENTS, CONSENT_VERSION, resetChildDevice } from "@/lib/services/onboarding";
 import { executeDeletion } from "@/lib/services/privacy";
 import { deleteChildImages } from "@/lib/services/photos";
 import { getOrCreatePet } from "@/lib/services/pets";
@@ -129,6 +129,15 @@ export async function regenerateInviteAction(form: FormData) {
     create: { childId: child.id, code },
   });
   await audit(auth.userId, "INVITE_REGENERATED", child.id);
+  refresh();
+}
+
+export async function resetChildDeviceAdminAction(form: FormData) {
+  const { auth, room } = await ctx();
+  const child = await prisma.childProfile.findFirst({ where: { id: String(form.get("childId")), classRoomId: room.id } });
+  if (!child) return;
+  await resetChildDevice(child.id);
+  await audit(auth.userId, "CHILD_DEVICE_RESET", child.id);
   refresh();
 }
 

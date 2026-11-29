@@ -1,0 +1,2 @@
+ALTER TABLE "Session" ADD COLUMN "childDevice" BOOLEAN NOT NULL DEFAULT false;
+ALTER TABLE "InviteCode" ADD COLUMN "childDeviceUsedAt" TIMESTAMP(3);

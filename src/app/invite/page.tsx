@@ -7,8 +7,9 @@ export const metadata = { title: "קוד הזמנה" };
 export default async function InvitePage({ searchParams }: { searchParams: Promise<{ e?: string }> }) {
   const { e } = await searchParams;
   return (
-    <PublicShell title="יש לכם קוד הזמנה?" subtitle="כל משפחה בכיתה מקבלת קוד אישי ממנהל הכיתה" emoji="🎟️" step={1}>
+    <PublicShell title="יש לכם קוד הזמנה?" subtitle="הקוד עובד פעמיים: פעם אחת להורה, ופעם אחת למכשיר של הילד/ה" emoji="🎟️" step={1}>
       {e === "mismatch" && <p className="mb-4 rounded-2xl bg-amber-50 px-4 py-3 text-amber-800">אין בעיה. בדקו שוב את הקוד שקיבלתם או פנו למנהל הכיתה.</p>}
+      {e === "device" && <p className="mb-4 rounded-2xl bg-amber-50 px-4 py-3 text-amber-800">לא הצלחנו לחבר את המכשיר — ייתכן שכבר חובר מכשיר עם הקוד הזה. אפשר לאפס מ״אזור ההורים ← הגדרות״.</p>}
       {e === "expired" && <p className="mb-4 rounded-2xl bg-amber-50 px-4 py-3 text-amber-800">עבר קצת זמן… הקלידו שוב את הקוד כדי להמשיך.</p>}
       <InviteForm />
       <p className="mt-5 text-center text-sm text-ink/60">
