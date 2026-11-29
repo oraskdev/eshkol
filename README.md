@@ -191,6 +191,12 @@ switched on/off at any time in the parent settings.
 - **Super admin.** One account (`SEED_SUPERADMIN_EMAIL`) carries `isSuperAdmin`. Only it can create
   admins or change a user's role (*Admin → מורים ומנהלים → הרשאות ניהול*). Other admins cannot reset,
   disable or demote a super admin, nor reset/disable each other. A role change signs the user out.
+- **Teacher is view-only by default.** The teacher can always *see* her dashboard, missions,
+  announcements, celebrations and class progress, but every ability to *change* something is a switch
+  owned by the super admin (*Admin → מיתוג והגדרות → מה המורה יכולה לשנות?*): hand out kind-word badges
+  (on by default), manage missions, announcements, celebrations, and her own greeting/avatar (all off
+  by default). The switches are enforced in the server actions, not only hidden in the UI. The teacher
+  never has access to photos, invite codes, branding, accounts, the inbox or analytics.
 - **Visitors panel** (*Admin → מבקרים*). Internal, cookie-less page-view analytics: live visitors,
   unique visitors, views per day, top pages, referrers, devices, countries, guests vs. signed-in roles.
   No IP address is stored — a visitor is a one-way hash of day + IP + browser + server secret, so it
@@ -341,7 +347,7 @@ asks for the secret values.
 npm test
 ```
 
-60 tests. Unit tests cover the pure rules (rewards and score clamping, pet, achievements,
+61 tests. Unit tests cover the pure rules (rewards and score clamping, pet, achievements,
 permissions, invite codes, tokens, upload sniffing, the child-safety filter, dates, nikud and name
 masking). Integration tests run the real services against PostgreSQL: the invite flow (including
 concurrent redemption), consent, parent/child isolation, personalised-story visibility, photo

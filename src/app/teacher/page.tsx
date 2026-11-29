@@ -7,6 +7,8 @@ import { formatHeDate } from "@/lib/dates";
 import { Metric, Panel } from "@/components/staff/StaffShell";
 import { TeacherAvatar } from "@/components/avatar/TeacherAvatar";
 import { ActionForm } from "@/components/ui/ActionForm";
+import { getTeacherCaps } from "@/lib/teacher-caps-server";
+import { ReadOnlyNote } from "@/components/staff/ReadOnlyNote";
 import { updateGreetingAction } from "./actions";
 
 export const metadata = { title: "לוח המורה" };
@@ -14,6 +16,7 @@ export const metadata = { title: "לוח המורה" };
 export default async function TeacherHome() {
   const auth = await requireZone("teacher");
   const room = await getClassRoom();
+  const caps = await getTeacherCaps(auth.role);
   const weekAgo = new Date(Date.now() - 7 * 864e5);
   const [kids, joined, activeWeek, gamesWeek, storiesWeek, missions, birthdays] = await Promise.all([
     prisma.childProfile.count({ where: { classRoomId: room.id } }),
@@ -47,12 +50,12 @@ export default async function TeacherHome() {
               {missions.map((m) => (
                 <li key={m.id} className="flex items-center justify-between gap-2 rounded-2xl bg-grape-50 p-3">
                   <span><b>{m.emoji} {m.title}</b><br /><span className="text-sm text-ink/60">{m._count.completions} ילדים השלימו</span></span>
-                  <Link href={`/teacher/missions?edit=${m.id}`} className="chip">עריכה</Link>
+                  {caps.missions && <Link href={`/teacher/missions?edit=${m.id}`} className="chip">עריכה</Link>}
                 </li>
               ))}
             </ul>
-          ) : <p className="text-ink/60">עוד אין משימות. זה הזמן לפרסם את הראשונה!</p>}
-          <Link href="/teacher/missions" className="btn3d btn-sm mt-3">+ משימה חדשה</Link>
+          ) : <p className="text-ink/60">עוד אין משימות.</p>}
+          <Link href="/teacher/missions" className="btn3d btn-sm mt-3">{caps.missions ? "+ משימה חדשה" : "לכל המשימות"}</Link>
         </Panel>
         <Panel title="🎂 ימי הולדת קרובים">
           {birthdays.length ? (
@@ -60,10 +63,16 @@ export default async function TeacherHome() {
               {birthdays.map((b) => <li key={b.id}>🎈 <b>{b.firstName}</b> — {formatHeDate(b.birthday)} ({b.inDays === 0 ? "היום!" : `בעוד ${b.inDays} ימים`})</li>)}
             </ul>
           ) : <p className="text-ink/60">אין ימי הולדת בחודש הקרוב.</p>}
-          <Link href="/teacher/birthdays" className="btn3d btn-candy btn-sm mt-3">תכנון חגיגה</Link>
+          <Link href="/teacher/birthdays" className="btn3d btn-candy btn-sm mt-3">{caps.celebrations ? "תכנון חגיגה" : "לוח החגיגות"}</Link>
         </Panel>
       </div>
-      {me && (
+      {me && !caps.profile && (
+        <Panel title="🪄 הדמות שלי בעולם הילדים">
+          <div className="flex items-center gap-3"><TeacherAvatar size={72} style={me.avatarStyle} /><p className="rounded-2xl bg-grape-50 px-3 py-2 font-display text-lg">״{me.greeting}״</p></div>
+          <div className="mt-3"><ReadOnlyNote what="הדמות ומשפט הפתיחה" /></div>
+        </Panel>
+      )}
+      {me && caps.profile && (
         <Panel title="🪄 הדמות שלי בעולם הילדים">
           <ActionForm action={updateGreetingAction} submit="שמירה">
             <label className="label" htmlFor="greeting">משפט הפתיחה שלי על הלוח</label>

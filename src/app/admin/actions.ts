@@ -22,6 +22,7 @@ import { generateColoringPrompt, generateGreeting, generateQuiz, generateStory }
 import { sanitizeChildText } from "@/lib/ai/safety";
 import { STORY_THEMES } from "@/lib/story-themes";
 import { getGame } from "@/lib/games/registry";
+import { capSettingKey, TEACHER_CAPS } from "@/lib/teacher-permissions";
 import type { FormState } from "@/components/ui/forms";
 
 const text = (form: FormData, key: string, max: number) => String(form.get(key) ?? "").replace(/[<>]/g, "").trim().slice(0, max);
@@ -421,6 +422,19 @@ export async function saveHeroAction(_: FormState, form: FormData): Promise<Form
   await audit(auth.userId, "HERO_UPDATED", hero?.id ?? "none");
   refresh();
   return { ok: "גיבור הכיתה עודכן ✅" };
+}
+
+/** What the teacher may change. Only the super admin owns these switches. */
+export async function saveTeacherCapsAction(_: FormState, form: FormData): Promise<FormState> {
+  const c = await superCtx();
+  if (!c) return { error: "רק מנהל ראשי יכול לשנות את הרשאות המורה." };
+  for (const cap of TEACHER_CAPS) {
+    const value = form.get(cap.key) === "on" ? "on" : "off";
+    await prisma.appSetting.upsert({ where: { classRoomId_key: { classRoomId: c.room.id, key: capSettingKey(cap.key) } }, update: { value }, create: { classRoomId: c.room.id, key: capSettingKey(cap.key), value } });
+  }
+  await audit(c.auth.userId, "TEACHER_PERMISSIONS_CHANGED", c.room.id);
+  refresh();
+  return { ok: "הרשאות המורה עודכנו ✅" };
 }
 
 /** Intro / explainer video shown on the tour screen (and, only if switched on, on the public page). */

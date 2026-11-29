@@ -6,12 +6,15 @@ import { getGame } from "@/lib/games/registry";
 import { ACHIEVEMENTS } from "@/lib/achievements";
 import { Metric, Panel } from "@/components/staff/StaffShell";
 import { ActionForm } from "@/components/ui/ActionForm";
+import { getTeacherCaps } from "@/lib/teacher-caps-server";
+import { ReadOnlyNote } from "@/components/staff/ReadOnlyNote";
 import { awardBadgeAction } from "../actions";
 
 export const metadata = { title: "התקדמות הכיתה" };
 
 export default async function ProgressPage() {
-  await requireZone("teacher");
+  const auth = await requireZone("teacher");
+  const caps = await getTeacherCaps(auth.role);
   const room = await getClassRoom();
   const [kids, breakdown, totals] = await Promise.all([
     prisma.childProfile.findMany({
@@ -48,7 +51,7 @@ export default async function ProgressPage() {
               </ul>
             )}
           </Panel>
-          <Panel title="🌟 מילה טובה — הענקת הישג">
+          {caps.badges && <Panel title="🌟 מילה טובה — הענקת הישג">
             <ActionForm action={awardBadgeAction} submit="הענקה 🌟" submitClass="btn3d btn-sun btn-sm self-start">
               <select name="childId" required className="field" aria-label="תלמיד/ה" defaultValue="">
                 <option value="" disabled>בחירת תלמיד/ה</option>
@@ -56,7 +59,7 @@ export default async function ProgressPage() {
               </select>
               <select name="key" className="field" aria-label="הישג">{ACHIEVEMENTS.filter((a) => a.isManual).map((a) => <option key={a.key} value={a.key}>{a.emoji} {a.titleHe}</option>)}</select>
             </ActionForm>
-          </Panel>
+          </Panel>}
         </div>
         <Panel title="📋 מבט על הכיתה (לפי א״ב, לא דירוג)">
           <div className="overflow-x-auto">

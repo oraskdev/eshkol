@@ -335,6 +335,21 @@ describe("inbox", () => {
   });
 });
 
+describe("teacher permissions", () => {
+  it("teacher is view-only by default except kind badges; admin is never limited", async () => {
+    const { teacherCan } = await import("@/lib/teacher-permissions");
+    for (const cap of ["missions", "announcements", "celebrations", "profile"] as const) {
+      expect(teacherCan("TEACHER", {}, cap)).toBe(false);
+      expect(teacherCan("ADMIN", {}, cap)).toBe(true);
+      expect(teacherCan("PARENT", { [`teacher.${cap}`]: "on" }, cap)).toBe(false);
+    }
+    expect(teacherCan("TEACHER", {}, "badges")).toBe(true);
+    expect(teacherCan("TEACHER", { "teacher.badges": "off" }, "badges")).toBe(false);
+    expect(teacherCan("TEACHER", { "teacher.missions": "on" }, "missions")).toBe(true);
+    expect(teacherCan("TEACHER", { "teacher.missions": "yes" }, "missions")).toBe(false);
+  });
+});
+
 describe("rate limiter", () => {
   it("blocks after the limit and recovers after the window", () => {
     resetRateLimits();

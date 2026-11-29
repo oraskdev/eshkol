@@ -1,6 +1,7 @@
 import { prisma } from "@/lib/db";
 import { requireZone } from "@/lib/auth/session";
-import { getClassRoom } from "@/lib/classroom";
+import { getClassRoom, getSettings } from "@/lib/classroom";
+import { TEACHER_CAPS, teacherCan } from "@/lib/teacher-permissions";
 import { parseAvatarConfig } from "@/lib/avatar/config";
 import { Panel } from "@/components/staff/StaffShell";
 import { ActionForm } from "@/components/ui/ActionForm";
@@ -8,7 +9,7 @@ import { Logo } from "@/components/brand/Logo";
 import { ChildAvatar } from "@/components/avatar/ChildAvatar";
 import { HeroFigure } from "@/components/world/HeroFigure";
 import { IntroVideo, introVersion } from "@/components/world/IntroVideo";
-import { changeOwnEmailAction, changeOwnPasswordAction, saveIntroAction, saveBrandingAction, saveHeroAction, toggleThemeAction } from "../actions";
+import { changeOwnEmailAction, changeOwnPasswordAction, saveIntroAction, saveTeacherCapsAction, saveBrandingAction, saveHeroAction, toggleThemeAction } from "../actions";
 
 export const metadata = { title: "מיתוג והגדרות" };
 
@@ -19,6 +20,7 @@ export default async function SettingsPage() {
     prisma.childProfile.findMany({ where: { classRoomId: room.id }, orderBy: { firstName: "asc" }, select: { id: true, firstName: true, lastName: true } }),
     prisma.themeSetting.findMany({ where: { classRoomId: room.id }, orderBy: { key: "asc" } }),
   ]);
+  const settings = await getSettings(room.id);
   const F = ({ name, label, value, max = 60, dir }: { name: string; label: string; value: string; max?: number; dir?: "ltr" }) => (
     <div><label className="label" htmlFor={name}>{label}</label><input id={name} name={name} defaultValue={value} maxLength={max} dir={dir} className="field" /></div>
   );
@@ -85,6 +87,21 @@ export default async function SettingsPage() {
               </label>
               {room.introVideoKey && <label className="flex items-center gap-2 text-sm"><input type="checkbox" name="remove" className="size-4" /> להסיר את הסרטון</label>}
             </ActionForm>
+          </Panel>
+          <Panel title="🧑‍🏫 מה המורה יכולה לשנות?">
+            <p className="mb-3 text-sm text-ink/65">המורה תמיד יכולה <b>לצפות</b> בלוח שלה, במשימות, בהודעות ובהתקדמות הכיתה. היא אף פעם לא רואה תמונות של ילדים, קודי הזמנה, מיתוג או הגדרות. כאן קובעים מה מותר לה <b>לשנות</b>:</p>
+            {auth.isSuperAdmin ? (
+              <ActionForm action={saveTeacherCapsAction} submit="שמירת ההרשאות">
+                {TEACHER_CAPS.map((c) => (
+                  <label key={c.key} className="flex items-center gap-2.5 rounded-xl border border-grape-100 px-3 py-2 has-checked:border-leaf has-checked:bg-emerald-50">
+                    <input type="checkbox" name={c.key} defaultChecked={teacherCan("TEACHER", settings, c.key)} className="size-5 accent-emerald-600" />
+                    <span>{c.labelHe}</span>
+                  </label>
+                ))}
+              </ActionForm>
+            ) : (
+              <ul className="flex flex-col gap-1 text-sm">{TEACHER_CAPS.map((c) => <li key={c.key}>{teacherCan("TEACHER", settings, c.key) ? "✅" : "🔒"} {c.labelHe}</li>)}<li className="mt-1 text-ink/55">רק המנהל/ת הראשי/ת יכול/ה לשנות זאת.</li></ul>
+            )}
           </Panel>
           <Panel title="🎉 עיצוב עונתי">
             <div className="flex flex-wrap gap-2">

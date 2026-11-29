@@ -6,12 +6,15 @@ import { formatHeDate } from "@/lib/dates";
 import { Panel } from "@/components/staff/StaffShell";
 import { ActionForm } from "@/components/ui/ActionForm";
 import { ConfirmButton } from "@/components/ui/forms";
+import { getTeacherCaps } from "@/lib/teacher-caps-server";
+import { ReadOnlyNote } from "@/components/staff/ReadOnlyNote";
 import { deleteCelebrationAction, saveCelebrationAction } from "../actions";
 
 export const metadata = { title: "ימי הולדת וחגיגות" };
 
 export default async function BirthdayPlanner() {
-  await requireZone("teacher");
+  const auth = await requireZone("teacher");
+  const caps = await getTeacherCaps(auth.role);
   const room = await getClassRoom();
   const [kids, upcoming, events] = await Promise.all([
     prisma.childProfile.findMany({ where: { classRoomId: room.id }, orderBy: { firstName: "asc" }, select: { id: true, firstName: true, lastName: true } }),
@@ -21,7 +24,8 @@ export default async function BirthdayPlanner() {
   return (
     <div className="grid gap-4 lg:grid-cols-2">
       <div className="flex flex-col gap-4">
-        <Panel title="🎉 תכנון חגיגה כיתתית">
+        {!caps.celebrations && <ReadOnlyNote what="לוח החגיגות" />}
+        {caps.celebrations && <Panel title="🎉 תכנון חגיגה כיתתית">
           <ActionForm action={saveCelebrationAction} submit="הוספה ללוח" submitClass="btn3d btn-candy btn-sm self-start" resetOnOk>
             <div><label className="label" htmlFor="title">כותרת</label><input id="title" name="title" required maxLength={80} placeholder="חוגגים יום הולדת ל…" className="field" /></div>
             <div className="grid gap-2 sm:grid-cols-2">
@@ -33,14 +37,14 @@ export default async function BirthdayPlanner() {
             </div>
             <div><label className="label" htmlFor="message">הודעה לכיתה</label><textarea id="message" name="message" maxLength={400} rows={2} placeholder="מה מביאים? מה מתוכנן?" className="field" /></div>
           </ActionForm>
-        </Panel>
+        </Panel>}
         <Panel title="🗓️ חגיגות בלוח">
           {events.length === 0 ? <p className="text-ink/60">עוד לא נקבעו חגיגות.</p> : (
             <ul className="flex flex-col gap-2">
               {events.map((e) => (
                 <li key={e.id} className="flex items-start justify-between gap-2 rounded-2xl border border-grape-100 p-3">
                   <div><b>{formatHeDate(e.date, true)} · {e.title}</b>{e.child && <span className="text-ink/60"> ({e.child.firstName})</span>}<p className="text-sm text-ink/70">{e.message}</p></div>
-                  <form action={deleteCelebrationAction}><input type="hidden" name="id" value={e.id} /><ConfirmButton message="למחוק את החגיגה?" className="chip cursor-pointer text-rose-600">מחיקה</ConfirmButton></form>
+                  {caps.celebrations && <form action={deleteCelebrationAction}><input type="hidden" name="id" value={e.id} /><ConfirmButton message="למחוק את החגיגה?" className="chip cursor-pointer text-rose-600">מחיקה</ConfirmButton></form>}
                 </li>
               ))}
             </ul>
