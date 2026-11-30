@@ -8,6 +8,7 @@ const NAV = [
   { href: "/teacher", label: "לוח המורה", emoji: "🏠" },
   { href: "/teacher/missions", label: "משימות", emoji: "🎯" },
   { href: "/teacher/announcements", label: "הודעות", emoji: "📣" },
+  { href: "/teacher/vacations", label: "לוח חופשות", emoji: "📅" },
   { href: "/teacher/birthdays", label: "ימי הולדת וחגיגות", emoji: "🎂" },
   { href: "/teacher/progress", label: "התקדמות הכיתה", emoji: "📈" },
 ];
