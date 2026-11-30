@@ -14,7 +14,7 @@ export const metadata = { title: "כלי AI" };
 const TOOLS = [
   { kind: "story", title: "📖 סיפור הרפתקה", placeholder: "נושא: למשל טיול לירח, חג פורים בכיתה…", child: "optional" },
   { kind: "greeting", title: "💌 ברכה אישית", placeholder: "אירוע: יום הולדת / סיום משימה / החלמה מהירה", child: "required" },
-  { kind: "quiz", title: "❓ חידון לכיתה א׳", placeholder: "נושא: האות ב׳, חיות, חיבור עד 10…", child: "none" },
+  { kind: "quiz", title: "❓ חידון לכיתה", placeholder: "נושא: האות ב׳, חיות, חיבור עד 10…", child: "none" },
   { kind: "coloring", title: "🎨 רעיון לדף צביעה", placeholder: "נושא: דינוזאור בחלל, אשכול ענבים שמח…", child: "none" },
 ] as const;
 

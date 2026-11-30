@@ -1,7 +1,7 @@
 import { chatJson, moderationFlagged } from "./client";
 import { sanitizeChildText } from "./safety";
 
-type Ctx = { classRoomId: string; userId: string | null };
+type Ctx = { classRoomId: string; className: string; userId: string | null };
 export type Generated = { ok: true; title: string; body: string; summary?: string } | { ok: false; error: string };
 
 function parse(content: string): Record<string, unknown> | null {
@@ -26,13 +26,13 @@ async function finish(title: string, body: string, summary?: string): Promise<Ge
 
 const clean = (v: string, max = 60) => v.replace(/[\n\r"{}<>]/g, " ").trim().slice(0, max);
 
-export async function generateStory(ctx: Ctx, p: { childName?: string; teacherName: string; className: string; heroName?: string; theme: string }): Promise<Generated> {
+export async function generateStory(ctx: Ctx, p: { childName?: string; teacherName: string; heroName?: string; theme: string }): Promise<Generated> {
   const who = p.childName ? `הגיבור/ה של הסיפור: ${clean(p.childName)}.` : p.heroName ? `הגיבור של הסיפור: ${clean(p.heroName)}, גיבור הכיתה.` : "הגיבורים: ילדי הכיתה כולם יחד.";
   const res = await chatJson({
     ...ctx,
     kind: "story",
     maxTokens: 1500,
-    user: `כתוב סיפור הרפתקה קצר (180–260 מילים) לילדי כיתה ${clean(p.className)}.
+    user: `כתוב סיפור הרפתקה קצר (180–260 מילים) לילדי כיתה ${clean(ctx.className)}.
 ${who}
 המורה ${clean(p.teacherName)} מופיעה כדמות חמה שמדריכה ומעודדת.
 נושא הסיפור: ${clean(p.theme, 120)}.
@@ -50,7 +50,7 @@ export async function generateGreeting(ctx: Ctx, p: { childName: string; occasio
     ...ctx,
     kind: "greeting",
     maxTokens: 400,
-    user: `כתוב ברכה אישית קצרה (3–4 משפטים) לילד/ה בכיתה א׳ בשם ${clean(p.childName)}.
+    user: `כתוב ברכה אישית קצרה (3–4 משפטים) לתלמיד/ה בכיתה ${clean(ctx.className)} בשם ${clean(p.childName)}.
 האירוע: ${clean(p.occasion, 120)}. הברכה מהמורה ${clean(p.teacherName)} ומכל הכיתה.
 החזר JSON: {"title": "כותרת של 2–4 מילים", "body": "הברכה"}`,
   });
@@ -65,8 +65,8 @@ export async function generateQuiz(ctx: Ctx, p: { topic: string }): Promise<Gene
     ...ctx,
     kind: "quiz",
     maxTokens: 900,
-    user: `כתוב חידון קצר לכיתה א׳ בנושא: ${clean(p.topic, 120)}.
-5 שאלות קלות, לכל שאלה 3 תשובות אפשריות, תשובה נכונה אחת ורמז עדין.
+    user: `כתוב חידון קצר לכיתה ${clean(ctx.className)} בנושא: ${clean(p.topic, 120)}.
+5 שאלות ברמת הכיתה, לכל שאלה 3 תשובות אפשריות, תשובה נכונה אחת ורמז עדין.
 החזר JSON: {"title": "שם החידון", "questions": [{"q": "שאלה", "options": ["א","ב","ג"], "answer": "התשובה הנכונה", "hint": "רמז"}]}`,
   });
   if (!res.ok) return res;
@@ -88,7 +88,7 @@ export async function generateColoringPrompt(ctx: Ctx, p: { theme: string }): Pr
     ...ctx,
     kind: "coloring",
     maxTokens: 500,
-    user: `הכן רעיון לדף צביעה להדפסה לכיתה א׳ בנושא: ${clean(p.theme, 120)}.
+    user: `הכן רעיון לדף צביעה להדפסה לכיתה ${clean(ctx.className)} בנושא: ${clean(p.theme, 120)}.
 החזר JSON: {"title": "שם הדף", "body": "תיאור קצר בעברית של הציור (2–3 משפטים) ואחריו שורה שמתחילה ב-PROMPT: עם תיאור באנגלית למחולל תמונות: black and white line art coloring page, thick outlines, no shading, child friendly"}`,
   });
   if (!res.ok) return res;

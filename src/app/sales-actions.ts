@@ -14,11 +14,14 @@ export async function sendInquiry(_: FormState, form: FormData): Promise<FormSta
   if (form.get("website")) return { ok };
   if (!isValidEmail(email) || !message || message.length > 3000) return { error: "יש למלא כתובת אימייל תקינה והודעה של עד 3,000 תווים." };
   if (!rateLimit(`sales-form:${await clientIp()}`, 6, 15 * 60_000)) return { error: "התקבלו כמה פניות ברצף. אפשר לנסות שוב בהמשך או לפנות אלינו במייל." };
+  const band = form.get("gradeBand");
+  const grade = band === "primary" ? "יסודי · א׳–ו׳" : band === "secondary" ? "חטיבה ותיכון · ז׳–י״ב" : "";
+  const text = grade ? `שכבת גיל: ${grade}\n\n${message}` : message;
   const subject = "פנייה מהאתר להקמת מרחב כיתתי";
   try {
     await prisma.inboxMessage.create({ data: {
       direction: "IN", threadKey: threadKeyOf(email, subject), fromAddr: email,
-      toAddr: SALES.toLowerCase(), subject, text: message, isRead: false,
+      toAddr: SALES.toLowerCase(), subject, text, isRead: false,
     } });
   } catch {
     return { error: "הפנייה לא נשמרה. אפשר לנסות שוב או לכתוב אלינו ישירות במייל." };

@@ -351,7 +351,7 @@ export async function aiGenerateAction(_: FormState, form: FormData): Promise<Fo
   const { auth, room } = await ctx();
   if (!aiEnabled()) return { error: "AI אינו מוגדר (חסר OPENAI_API_KEY)." };
   const kind = String(form.get("kind"));
-  const c = { classRoomId: room.id, userId: auth.userId };
+  const c = { classRoomId: room.id, className: room.className, userId: auth.userId };
   const teacherName = room.teachers[0]?.displayName ?? "המורה";
   const childId = String(form.get("childId") ?? "");
   const child = childId ? await prisma.childProfile.findFirst({ where: { id: childId, classRoomId: room.id } }) : null;
@@ -359,7 +359,7 @@ export async function aiGenerateAction(_: FormState, form: FormData): Promise<Fo
   if (!theme && kind !== "greeting") return { error: "כתבו נושא." };
 
   if (kind === "story") {
-    const res = await generateStory(c, { childName: child?.firstName, heroName: room.heroChild?.firstName, teacherName, className: room.className, theme });
+    const res = await generateStory(c, { childName: child?.firstName, heroName: room.heroChild?.firstName, teacherName, theme });
     if (!res.ok) return { error: res.error };
     await prisma.story.create({
       data: { classRoomId: room.id, title: res.title, summary: res.summary || res.body.slice(0, 90), content: res.body, type: "AI_STORY", coverEmoji: "✨", coverTheme: "space", status: "DRAFT", aiGenerated: true, forChildId: child?.id ?? null, createdById: auth.userId },
