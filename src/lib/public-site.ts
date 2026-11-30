@@ -6,7 +6,7 @@ export const PUBLIC_PATHS = ["/", "/about", "/class-committee-ideas"] as const;
 
 export function publicMetadata(path: (typeof PUBLIC_PATHS)[number], title: string, description: string): Metadata {
   const url = new URL(path, SITE).href;
-  const image = { url: SITE + "/class-adventure.webp", width: 1200, height: 800, alt: "טיל מנייר ממריא מתוך מחברת פתוחה" };
+  const image = { url: SITE + "/class-studio.webp", width: 1200, height: 800, alt: "מחברת יצירה עם טיל מנייר וקולאז׳ מוזיקלי" };
   return {
     title: { absolute: title }, description, alternates: { canonical: url }, robots: { index: true, follow: true },
     openGraph: { title, description, url, siteName: "KitaAlef", locale: "he_IL", type: "website", images: [image] },
