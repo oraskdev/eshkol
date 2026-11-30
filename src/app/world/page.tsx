@@ -20,6 +20,7 @@ const QUICK = [
   { href: "/world/map", emoji: "🗺️", label: "מפת העולם", cls: "from-grape-400 to-grape-700" },
   { href: "/world/classroom", emoji: "🏫", label: "הכיתה", cls: "from-tangerine to-rose-500" },
   { href: "/world/print", emoji: "🖨️", label: "דפי יצירה", cls: "from-teal-400 to-cyan-600" },
+  { href: "/world/vacations", emoji: "📅", label: "לוח חופשות", cls: "from-grape-500 to-indigo-700" },
   { href: "/world/birthdays", emoji: "🎂", label: "ימי הולדת", cls: "from-pink-400 to-rose-500" },
 ];
 

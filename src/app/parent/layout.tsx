@@ -14,9 +14,10 @@ export default async function ParentLayout({ children }: { children: React.React
       <header className="sticky top-0 z-30 border-b-2 border-white/70 bg-white/80 backdrop-blur">
         <div className="mx-auto flex max-w-3xl flex-wrap items-center justify-between gap-2 px-3 py-2">
           <Link href="/parent"><Logo nameHe={brand.appNameHe} size="sm" /></Link>
-          <nav className="flex items-center gap-1.5 text-sm font-bold">
+          <nav className="flex flex-wrap items-center gap-1.5 text-sm font-bold">
             <NikudToggle />
             <Link href="/parent" className="chip">🏠 ראשי</Link>
+            <Link href="/parent/vacations" className="chip">📅 לוח חופשות</Link>
             <Link href="/parent/settings" className="chip">⚙️ הגדרות</Link>
             <form action={logoutAction}><button className="chip cursor-pointer">יציאה</button></form>
           </nav>
