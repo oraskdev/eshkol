@@ -1,3 +1,4 @@
+import { Splash } from "@/components/ui/Splash";
 import Link from "next/link";
 import { Logo } from "@/components/brand/Logo";
 import { WorldNav } from "@/components/world/WorldNav";
@@ -11,6 +12,7 @@ export default async function WorldLayout({ children }: { children: React.ReactN
   const theme = room.themes[0];
   return (
     <div className="bg-world min-h-dvh overflow-x-clip pb-28">
+      <Splash nameHe={room.appNameHe} slogan={room.slogan} />
       <header className="no-print sticky top-0 z-30 border-b-2 border-white/70 bg-white/75 backdrop-blur">
         <div className="mx-auto flex max-w-3xl items-center justify-between gap-2 px-3 py-2">
           <Link href="/world" aria-label="דף הבית">

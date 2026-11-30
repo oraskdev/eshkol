@@ -1,0 +1,27 @@
+"use server";
+
+import { prisma } from "@/lib/db";
+import { isValidEmail, threadKeyOf } from "@/lib/inbox";
+import { SALES } from "@/lib/public-site";
+import { clientIp } from "@/lib/request";
+import { rateLimit } from "@/lib/rate-limit";
+import type { FormState } from "@/components/ui/forms";
+
+export async function sendInquiry(_: FormState, form: FormData): Promise<FormState> {
+  const email = String(form.get("email") ?? "").trim().toLowerCase();
+  const message = String(form.get("message") ?? "").trim();
+  const ok = "תודה! הפנייה התקבלה. נחזור אליכם במייל.";
+  if (form.get("website")) return { ok };
+  if (!isValidEmail(email) || !message || message.length > 3000) return { error: "יש למלא כתובת אימייל תקינה והודעה של עד 3,000 תווים." };
+  if (!rateLimit(`sales-form:${await clientIp()}`, 6, 15 * 60_000)) return { error: "התקבלו כמה פניות ברצף. אפשר לנסות שוב בהמשך או לפנות אלינו במייל." };
+  const subject = "פנייה מהאתר להקמת מרחב כיתתי";
+  try {
+    await prisma.inboxMessage.create({ data: {
+      direction: "IN", threadKey: threadKeyOf(email, subject), fromAddr: email,
+      toAddr: SALES.toLowerCase(), subject, text: message, isRead: false,
+    } });
+  } catch {
+    return { error: "הפנייה לא נשמרה. אפשר לנסות שוב או לכתוב אלינו ישירות במייל." };
+  }
+  return { ok };
+}

@@ -27,7 +27,7 @@ no third-party analytics, no rankings.
 
 | Zone | Route | Who | What |
 | --- | --- | --- | --- |
-| Public | `/`, `/about`, `/privacy`, `/terms`, `/login`, `/forgot`, `/invite` | anyone | Branding only — never a child's name, photo or avatar |
+| Public | `/`, `/about`, `/privacy`, `/terms`, `/login`, `/forgot`, `/invite` | anyone | Committee sales information and family entry points |
 | Onboarding | `/onboarding/*` | invited parent | code → confirm child → account (password or Google) → consent → photo → avatar/profile → enter |
 | Child world | `/world/*` | parent session (optionally locked in *child mode*) | guided tour with the hero's explainer video, home, virtual classroom, world map (8 zones), games hub, 8 games, pet, stories, achievements, birthdays, printables, profile, gallery |
 | Parent zone | `/parent`, `/parent/settings` | parent | own child only: progress, teacher notices, photo, avatar, consents, deletion request, password |
@@ -190,8 +190,7 @@ switched on/off at any time in the parent settings.
 - **Intro video ("the hero explains"):** *Admin → מיתוג והגדרות → סרטון ההסבר* — upload an MP4 (≤ 25 MB) and
   an optional poster. It appears on the guided-tour screen (`/world/tour`), on the children's home
   screen and right after onboarding. It is stored privately and served with access control and
-  HTTP Range support. **It is shown on the public landing page only if you tick the "public" box**
-  — off by default, because the video shows and names a child.
+  HTTP Range support for signed-in class members.
 - **Teacher:** *Admin → מורים* — create the account, edit the display name/title, reset passwords.
 - **Class gallery:** off by default. When on, it shows only children whose parent gave the optional
   consent *and* whom you marked "מוצג" — and always the cartoon avatar, never a photo.
@@ -214,7 +213,7 @@ switched on/off at any time in the parent settings.
   No IP address is stored — a visitor is a one-way hash of day + IP + browser + server secret, so it
   rotates daily and cannot be reversed. Paths are stripped of query strings and record ids; bots are
   ignored; raw rows are kept for about six months.
-- **Inbox** (*Admin → דואר*). Mail sent to any address at the class domain is delivered by a signed
+- **Inbox** (*Admin → דואר*). Website inquiries go directly to the inbox under Sales@kitaalef.com. Replies to sales inquiries use the KitaAlef display name. Mail sent to any address at the class domain is delivered by a signed
   Resend `email.received` webhook to `/api/webhooks/resend`, stored, threaded by sender + subject, and
   can be answered or composed from the app (replies go out from the address that was written to, with
   `In-Reply-To` set). Setup: enable *receiving* for the domain in Resend, add its MX record, create
@@ -299,8 +298,7 @@ Google never creates an account on its own: a Google identity either matches an 
   are same-origin only (Next.js verifies `Origin`), which covers CSRF.
 - **Rate limits** on login, invite entry, sign-up, the grown-up gate and nikud; invite codes also
   lock themselves in the database.
-- **No indexing.** `robots.txt` disallows everything, every response carries `X-Robots-Tag: noindex`,
-  plus `X-Frame-Options: DENY`, `nosniff`, a strict referrer policy and a locked-down permissions policy.
+- **Search visibility.** The sitemap lists the public home, about and committee ideas pages. Account and classroom routes carry `X-Robots-Tag: noindex`.
 - **Internal analytics only.** `ActivityLog` (logins, games, stories, missions) and a 60-second
   heartbeat for "online now". No third-party trackers or scripts.
 - **Deletion.** Parents can delete the photo instantly or request photo-only / full deletion. Full

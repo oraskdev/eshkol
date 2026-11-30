@@ -2,6 +2,7 @@ import Link from "next/link";
 import { prisma } from "@/lib/db";
 import { requireZone } from "@/lib/auth/session";
 import { emailEnabled, mailDomain } from "@/lib/email";
+import { SALES } from "@/lib/public-site";
 import { baseSubject } from "@/lib/inbox";
 import { formatHeDateTime } from "@/lib/dates";
 import { Panel } from "@/components/staff/StaffShell";
@@ -34,7 +35,7 @@ export default async function InboxPage({ searchParams }: { searchParams: Promis
   const canReply = thread.some((m) => m.direction === "IN");
 
   return (
-    <div className="flex flex-col gap-4">
+    <div className="flex flex-col gap-4" data-no-nikud>
       <div className="flex flex-wrap items-center justify-between gap-2">
         <h1 className="text-3xl font-bold text-grape-800">📬 תיבת דואר</h1>
         <Link href="/admin/inbox?new=1" className="btn3d btn-sm">✏️ הודעה חדשה</Link>
@@ -44,7 +45,7 @@ export default async function InboxPage({ searchParams }: { searchParams: Promis
           {!emailEnabled() ? "שליחת מיילים לא מוגדרת (RESEND_API_KEY)." : "קבלת מיילים לא מוגדרת (RESEND_WEBHOOK_SECRET / EMAIL_FROM)."} ראו README ← Inbox.
         </p>
       ) : (
-        <p className="text-sm text-ink/60">כל מייל שנשלח לכתובת כלשהי ב־<b dir="ltr">@{domain}</b> (למשל <span dir="ltr">info@{domain}</span>) מגיע לכאן. תשובות נשלחות מאותה כתובת.</p>
+        <p className="text-sm text-ink/60">כאן מופיעות פניות מטופס האתר והודעות דוא״ל נכנסות. למכירות: <b dir="ltr">{SALES}</b>. בוחרים שיחה כדי להשיב במייל.</p>
       )}
 
       <div className="grid gap-4 lg:grid-cols-[minmax(0,22rem)_minmax(0,1fr)]">
@@ -77,7 +78,7 @@ export default async function InboxPage({ searchParams }: { searchParams: Promis
               <Link href="/admin/inbox" className="mb-3 inline-block text-sm underline lg:hidden">→ חזרה לתיבה</Link>
               <ActionForm action={composeAction} submit="שליחה ✉️">
                 <div className="flex items-center gap-1" dir="ltr">
-                  <input name="fromLocal" defaultValue="info" maxLength={40} aria-label="כתובת השולח" className="field max-w-40 text-end" /><span className="text-ink/60">@{domain ?? "…"}</span>
+                  <input name="fromLocal" defaultValue="sales" maxLength={40} aria-label="כתובת השולח" className="field max-w-40 text-end" /><span className="text-ink/60">@{domain ?? "…"}</span>
                 </div>
                 <input name="to" type="email" dir="ltr" required placeholder="אל: name@example.com" className="field" />
                 <input name="subject" required maxLength={200} placeholder="נושא" className="field" />
@@ -107,7 +108,7 @@ export default async function InboxPage({ searchParams }: { searchParams: Promis
                     <li key={m.id} className={`rounded-2xl border p-3 ${m.direction === "OUT" ? "ms-6 border-emerald-200 bg-emerald-50" : "me-6 border-grape-100 bg-white"}`}>
                       <div className="mb-1 flex flex-wrap justify-between gap-2 text-xs text-ink/55">
                         <span dir="ltr">{m.direction === "OUT" ? `↩ ${m.fromAddr} → ${m.toAddr}` : `${m.fromAddr} → ${m.toAddr}`}</span>
-                        <span>{formatHeDateTime(m.createdAt)}</span>
+                        <span>{m.direction === "IN" && !m.providerId && "טופס פנייה באתר · "}{formatHeDateTime(m.createdAt)}</span>
                       </div>
                       {showHtml ? (
                         <iframe title="תצוגת המייל המקורית" sandbox="" srcDoc={safeDoc(m.html!)} className="h-96 w-full rounded-xl border border-grape-100 bg-white" />

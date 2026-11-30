@@ -1,21 +1,19 @@
 import Link from "next/link";
 import { PublicShell } from "@/components/ui/PublicShell";
-import { getBrand } from "@/lib/classroom";
 
 export const metadata = { title: "תנאי שימוש" };
 
 export default async function Terms() {
-  const b = await getBrand();
   const S = ({ t, children }: { t: string; children: React.ReactNode }) => (
     <section className="mb-5"><h2 className="mb-1 text-xl font-bold text-grape-800">{t}</h2><div className="flex flex-col gap-1.5 text-ink/80">{children}</div></section>
   );
   return (
-    <PublicShell title="תנאי שימוש" subtitle={`${b.appNameHe} · ${b.appNameEn}`} emoji="📜" wide>
+    <PublicShell title="תנאי שימוש" subtitle="KitaAlef" emoji="📜" wide>
       <S t="השירות">
-        <p>{b.appNameHe} הוא מרחב כיתתי פרטי לילדי כיתה אחת, הוריהם והמחנכת: משחקים לימודיים, סיפורים, משימות והישגים. השירות ניתן בחינם, בהתנדבות, כפי שהוא (AS IS), וללא התחייבות לזמינות רציפה.</p>
+        <p>האתר מאפשר לוועדי הורים לבקש הצעה להקמת מרחב כיתתי פרטי. תנאי ההקמה והמחיר יסוכמו עם הוועד בנפרד. במרחב הפרטי יש משחקים לימודיים, סיפורים ומשימות לילדים.</p>
       </S>
       <S t="מי רשאי להשתמש">
-        <p>רק הורים או אפוטרופוסים של ילדי הכיתה שקיבלו קוד הזמנה אישי, והצוות החינוכי. ילדים משתמשים באפליקציה דרך חשבון ההורה ובאחריותו.</p>
+        <p>המידע באתר פתוח לכולם. הכניסה למרחב הכיתה מיועדת להורים או לאפוטרופוסים שקיבלו קוד הזמנה אישי ולצוות החינוכי. ילדים משתמשים באפליקציה דרך חשבון ההורה ובאחריותו.</p>
       </S>
       <S t="אחריות ההורה">
         <p>• לשמור על קוד ההזמנה ועל פרטי ההתחברות ולא להעבירם לאחרים.</p>
@@ -26,7 +24,7 @@ export default async function Terms() {
       <S t="התנהגות ותוכן">
         <p>אין באפליקציה צ׳אט בין ילדים ואין תוכן חיצוני. תוכן שמפרסמים המחנכת ומנהל הכיתה מיועד לילדי כיתה א׳. מנהל הכיתה רשאי להסיר תוכן או להשבית חשבון שנעשה בו שימוש לרעה.</p>
       </S>
-      <S t="ללא תשלום">
+      <S t="הפעילות לילדים">
         <p>אין באפליקציה רכישות, מנויים או פרסומות. המטבעות והכוכבים הם וירטואליים בלבד ואין להם ערך כספי.</p>
       </S>
       <S t="פרטיות ומחיקה">

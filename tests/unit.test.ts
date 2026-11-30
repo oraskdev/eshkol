@@ -260,13 +260,16 @@ describe("nikud name masking", () => {
 });
 
 describe("guided tour", () => {
-  it("every stop links into the child world and public screenshots exist", async () => {
+  it("every stop links into the child world and its screenshots are stored outside public", async () => {
     const { TOUR } = await import("@/lib/tour");
     const { existsSync } = await import("node:fs");
     expect(TOUR.length).toBeGreaterThanOrEqual(6);
     for (const t of TOUR) {
       expect(t.href.startsWith("/world/")).toBe(true);
-      if (t.shot) expect(existsSync("public" + t.shot)).toBe(true);
+      if (t.shot) {
+        expect(existsSync("assets" + t.shot)).toBe(true);
+        expect(existsSync("public" + t.shot)).toBe(false);
+      }
     }
   });
 });

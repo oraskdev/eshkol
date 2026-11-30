@@ -81,10 +81,7 @@ export default async function SettingsPage() {
             <ActionForm action={saveIntroAction} submit="שמירה">
               <div><label className="label" htmlFor="video">קובץ הסרטון (MP4, עד 25MB)</label><input id="video" name="video" type="file" accept="video/mp4" className="field text-sm" /></div>
               <div><label className="label" htmlFor="poster">תמונת פתיחה (לא חובה)</label><input id="poster" name="poster" type="file" accept="image/jpeg,image/png,image/webp" className="field text-sm" /></div>
-              <label className="flex items-start gap-2 rounded-2xl border-2 border-dashed border-amber-300 bg-amber-50 p-3">
-                <input type="checkbox" name="introPublic" defaultChecked={room.introPublic} className="mt-1 size-5" />
-                <span><b>להציג גם בדף הבית הציבורי</b><br /><span className="text-sm text-ink/65">כבוי כברירת מחדל. כשמסומן, כל מי שנכנס לאתר — גם בלי קוד הזמנה — יראה וישמע את הילד שבסרטון ואת שמו. סמנו רק אם זו החלטה מודעת של ההורים שלו.</span></span>
-              </label>
+
               {room.introVideoKey && <label className="flex items-center gap-2 text-sm"><input type="checkbox" name="remove" className="size-4" /> להסיר את הסרטון</label>}
             </ActionForm>
           </Panel>

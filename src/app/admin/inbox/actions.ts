@@ -4,6 +4,7 @@ import { revalidatePath } from "next/cache";
 import { redirect } from "next/navigation";
 import { prisma } from "@/lib/db";
 import { requireZone } from "@/lib/auth/session";
+import { SALES } from "@/lib/public-site";
 import { getBrand } from "@/lib/classroom";
 import { mailDomain, sendPlainEmail } from "@/lib/email";
 import { cleanLocalPart, isValidEmail, replySubject, threadKeyOf } from "@/lib/inbox";
@@ -12,6 +13,7 @@ import { audit } from "@/lib/services/activity";
 import type { FormState } from "@/components/ui/forms";
 
 async function fromHeader(address: string) {
+  if (address.toLowerCase() === SALES.toLowerCase()) return `KitaAlef <${SALES}>`;
   const brand = await getBrand();
   // Display name must not contain characters that break the header.
   return `${brand.appNameEn.replace(/[<>"\r\n]/g, "")} <${address}>`;
@@ -50,7 +52,7 @@ export async function composeAction(_: FormState, form: FormData): Promise<FormS
   const text = String(form.get("text") ?? "").trim().slice(0, 20_000);
   if (!isValidEmail(to)) return { error: "כתובת הנמען לא תקינה." };
   if (!subject || !text) return { error: "צריך נושא ותוכן." };
-  const fromAddr = `${cleanLocalPart(String(form.get("fromLocal") ?? "info"))}@${domain}`;
+  const fromAddr = `${cleanLocalPart(String(form.get("fromLocal") ?? "sales"))}@${domain}`;
   const sent = await sendPlainEmail({ from: await fromHeader(fromAddr), to, subject, text });
   if (!sent.ok) return { error: `השליחה נכשלה: ${sent.error}` };
   const threadKey = threadKeyOf(to, subject);
