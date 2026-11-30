@@ -1,15 +1,10 @@
 import type { MetadataRoute } from "next";
-import { getBrand } from "@/lib/classroom";
 
-export const dynamic = "force-dynamic";
-
-/** Built from the admin-configurable branding. */
-export default async function manifest(): Promise<MetadataRoute.Manifest> {
-  const b = await getBrand();
+export default function manifest(): MetadataRoute.Manifest {
   return {
-    name: b.appNameHe,
-    short_name: b.appNameHe,
-    description: b.slogan,
+    name: "KitaAlef",
+    short_name: "KitaAlef",
+    description: "המרחב הפרטי של הכיתה שלכם",
     lang: "he",
     dir: "rtl",
     start_url: "/world",

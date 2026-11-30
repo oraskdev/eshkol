@@ -447,7 +447,7 @@ export async function saveTeacherCapsAction(_: FormState, form: FormData): Promi
   return { ok: "הרשאות המורה עודכנו ✅" };
 }
 
-/** Intro / explainer video shown on the tour screen (and, only if switched on, on the public page). */
+/** Intro / explainer video shown on the tour screen. */
 export async function saveIntroAction(_: FormState, form: FormData): Promise<FormState> {
   const { auth, room } = await ctx();
   let { introVideoKey, introPosterKey } = room;
@@ -483,11 +483,10 @@ export async function saveIntroAction(_: FormState, form: FormData): Promise<For
       return { error: UPLOAD_ERROR_HE.corrupt };
     }
   }
-  const introPublic = form.get("introPublic") === "on" && !!introVideoKey;
-  await prisma.classRoom.update({ where: { id: room.id }, data: { introVideoKey, introPosterKey, introPublic } });
-  await audit(auth.userId, "INTRO_VIDEO_UPDATED", room.id, { public: introPublic, hasVideo: !!introVideoKey });
+  await prisma.classRoom.update({ where: { id: room.id }, data: { introVideoKey, introPosterKey, introPublic: false } });
+  await audit(auth.userId, "INTRO_VIDEO_UPDATED", room.id, { public: false, hasVideo: !!introVideoKey });
   refresh();
-  return { ok: introVideoKey ? (introPublic ? "נשמר ✅ הסרטון מוצג גם בדף הבית הציבורי." : "נשמר ✅ הסרטון מוצג למשתמשים מחוברים בלבד.") : "הסרטון הוסר." };
+  return { ok: introVideoKey ? "נשמר ✅ הסרטון מוצג למשתמשים מחוברים בלבד." : "הסרטון הוסר." };
 }
 
 export async function toggleThemeAction(form: FormData) {

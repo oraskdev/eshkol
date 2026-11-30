@@ -39,21 +39,24 @@ export async function POST(req: Request) {
   let inReplyTo: string | null = null;
   try {
     const res = await fetch(`https://api.resend.com/emails/receiving/${encodeURIComponent(d.email_id)}`, { headers: { Authorization: `Bearer ${process.env.RESEND_API_KEY}` }, signal: AbortSignal.timeout(20_000) });
-    if (res.ok) {
-      const full = await res.json();
-      html = typeof full.html === "string" ? full.html.slice(0, 400_000) : null;
-      text = typeof full.text === "string" && full.text.trim() ? full.text : html ? htmlToText(html) : "";
-      if (Array.isArray(full.attachments)) attachments = full.attachments.slice(0, 20).map((a: { filename?: string; content_type?: string; size?: number }) => ({ filename: String(a.filename ?? "קובץ").slice(0, 120), type: String(a.content_type ?? ""), size: Number(a.size ?? 0) }));
-      const hdr = full.headers && typeof full.headers === "object" ? (full.headers as Record<string, unknown>) : {};
-      const irt = hdr["in-reply-to"] ?? hdr["In-Reply-To"];
-      inReplyTo = typeof irt === "string" ? irt.slice(0, 300) : null;
-    }
-  } catch {}
+    if (!res.ok) return new NextResponse(null, { status: 503 });
+    const full = await res.json();
+    html = typeof full.html === "string" ? full.html.slice(0, 400_000) : null;
+    text = typeof full.text === "string" && full.text.trim() ? full.text : html ? htmlToText(html) : "";
+    if (Array.isArray(full.attachments)) attachments = full.attachments.slice(0, 20).map((a: { filename?: string; content_type?: string; size?: number }) => ({ filename: String(a.filename ?? "קובץ").slice(0, 120), type: String(a.content_type ?? ""), size: Number(a.size ?? 0) }));
+    const hdr = full.headers && typeof full.headers === "object" ? (full.headers as Record<string, unknown>) : {};
+    const irt = hdr["in-reply-to"] ?? hdr["In-Reply-To"];
+    inReplyTo = typeof irt === "string" ? irt.slice(0, 300) : null;
+  } catch {
+    return new NextResponse(null, { status: 503 });
+  }
 
   const from = parseAddress(d.from ?? "");
   const subject = (d.subject ?? "").slice(0, 300) || "(ללא נושא)";
-  await prisma.inboxMessage.create({
-    data: {
+  await prisma.inboxMessage.upsert({
+    where: { providerId: d.email_id },
+    update: {},
+    create: {
       direction: "IN", providerId: d.email_id, threadKey: threadKeyOf(from.address, subject),
       fromAddr: from.address.slice(0, 200), fromName: from.name?.slice(0, 120) ?? null, toAddr,
       subject, text: text.slice(0, 100_000), html, attachments, messageId: d.message_id?.slice(0, 300) ?? null, inReplyTo,

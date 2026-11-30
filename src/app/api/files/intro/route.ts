@@ -6,19 +6,18 @@ import { getClassRoom } from "@/lib/classroom";
 export const dynamic = "force-dynamic";
 
 /**
- * The class hero's intro video. Signed-in class members only, unless the
- * admin explicitly made it public. Supports Range requests (needed by
+ * The class hero's intro video. Signed-in class members only. Supports Range requests (needed by
  * Safari/iOS to play video).
  */
 export async function GET(req: Request) {
+  if (!(await getAuth())) return new NextResponse(null, { status: 404 });
   const room = await getClassRoom();
   if (!room.introVideoKey) return new NextResponse(null, { status: 404 });
-  if (!room.introPublic && !(await getAuth())) return new NextResponse(null, { status: 404 });
   const data = await storage.get(room.introVideoKey);
   if (!data) return new NextResponse(null, { status: 404 });
 
   const total = data.length;
-  const base = { "Content-Type": "video/mp4", "Accept-Ranges": "bytes", "Cache-Control": room.introPublic ? "public, max-age=3600" : "private, max-age=3600" };
+  const base = { "Content-Type": "video/mp4", "Accept-Ranges": "bytes", "Cache-Control": "private, no-store" };
   const m = /^bytes=(\d*)-(\d*)$/.exec(req.headers.get("range") ?? "");
   if (m && (m[1] || m[2])) {
     let start = m[1] ? Number(m[1]) : Math.max(0, total - Number(m[2]));

@@ -1,6 +1,9 @@
 import type { MetadataRoute } from "next";
+import { PUBLIC_PATHS, SITE } from "@/lib/public-site";
 
-/** Private product: ask every crawler to stay out entirely. */
 export default function robots(): MetadataRoute.Robots {
-  return { rules: [{ userAgent: "*", disallow: "/" }] };
+  return {
+    rules: { userAgent: "*", disallow: "/", allow: [...PUBLIC_PATHS.map((p) => p + "$"), "/_next/static/", "/class-adventure.webp", "/sitemap.xml", "/favicon.ico", "/icon.svg"] },
+    sitemap: SITE + "/sitemap.xml",
+  };
 }

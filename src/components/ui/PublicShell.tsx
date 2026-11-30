@@ -1,15 +1,12 @@
 import Link from "next/link";
-import { Logo } from "@/components/brand/Logo";
-import { getBrand } from "@/lib/classroom";
 import { NikudToggle } from "@/components/ui/nikud";
 
 /** Centered card layout for login / onboarding screens. */
-export async function PublicShell({ title, subtitle, emoji, step, children, wide = false }: { title: string; subtitle?: string; emoji?: string; step?: number; children: React.ReactNode; wide?: boolean }) {
-  const brand = await getBrand();
+export function PublicShell({ title, subtitle, emoji, step, children, wide = false }: { title: string; subtitle?: string; emoji?: string; step?: number; children: React.ReactNode; wide?: boolean }) {
   return (
     <main className="bg-world flex min-h-dvh flex-col items-center px-4 py-6">
       <Link href="/" className="mb-5">
-        <Logo nameHe={brand.appNameHe} />
+        <span dir="ltr" className="text-2xl font-bold text-grape-800">KitaAlef</span>
       </Link>
       {step && (
         <ol className="mb-4 flex items-center gap-1.5" aria-label={`שלב ${step} מתוך 6`}>
