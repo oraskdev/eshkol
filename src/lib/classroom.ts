@@ -9,7 +9,7 @@ import { getAuth, requireAuth, type Auth } from "@/lib/auth/session";
 export const getClassRoom = cache(async () => {
   const room = await prisma.classRoom.findFirst({
     orderBy: { createdAt: "asc" },
-    include: { heroChild: true, teachers: { orderBy: { createdAt: "asc" }, take: 1 }, themes: { where: { isActive: true } } },
+    include: { heroChild: true, teachers: { where: { user: { role: { in: ["TEACHER", "ADMIN"] }, disabled: false } }, orderBy: { createdAt: "asc" }, take: 1 }, themes: { where: { isActive: true } } },
   });
   if (!room) throw new Error("No classroom found. Run `npm run db:seed` first.");
   return room;
@@ -66,7 +66,11 @@ export const getWorldContext = cache(async (): Promise<WorldContext> => {
   }
   if (auth.role === "PARENT") redirect("/login?e=nochild");
   const fallback = room.heroChild ?? (await prisma.childProfile.findFirst({ where: { classRoomId: room.id }, orderBy: { seatIndex: "asc" } }));
-  if (!fallback) redirect(auth.role === "ADMIN" ? "/admin/students" : "/teacher");
+  if (!fallback) {
+    // Nothing to preview yet: leave child mode first, or the staff zones would bounce straight back here.
+    if (auth.childView && !auth.childDevice) await prisma.session.update({ where: { id: auth.sessionId }, data: { childView: false } });
+    redirect(auth.role === "ADMIN" ? "/admin/students" : "/teacher");
+  }
   return { auth, room, child: fallback, preview: true };
 });
 

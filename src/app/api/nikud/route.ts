@@ -37,6 +37,6 @@ export async function POST(req: Request) {
   const ip = await clientIp();
   // Signed-in class members may trigger new vocalisations freely; anonymous
   // visitors (public pages) get a small budget, then cache-only answers.
-  const allowProvider = auth ? rateLimit(`nikud:u:${auth.userId}`, 120, 60_000) : rateLimit(`nikud:ip:${ip}`, 12, 60_000);
+  const allowProvider = auth ? rateLimit(`nikud:u:${auth.userId}`, 120, 60_000) : rateLimit(`nikud:ip:${ip}`, 60, 60_000);
   return NextResponse.json({ map: await vocalize(list, allowProvider, await protectedNames()) });
 }

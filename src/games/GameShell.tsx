@@ -11,7 +11,7 @@ import { celebrate } from "@/components/ui/confetti";
 import { LoadingGrapes } from "@/components/ui/Loading";
 import { ClassProvider, type ClassInfo } from "./class-context";
 
-type Phase = "menu" | "loading" | "playing" | "saving" | "done";
+type Phase = "menu" | "loading" | "load-error" | "playing" | "saving" | "done";
 
 const PLAY_CLOCK_KEY = "eshkol_play_started";
 
@@ -27,6 +27,8 @@ export function GameShell({ slug, title, emoji, description, classInfo }: { slug
   const [result, setResult] = useState<FinishResult | null>(null);
   const [needBreak, setNeedBreak] = useState(false);
   const startedAt = useRef(0);
+  /** Increments on every start/exit so a late save result from an abandoned round is ignored. */
+  const runId = useRef(0);
   const { play } = useSound();
 
   useEffect(() => {
@@ -41,10 +43,18 @@ export function GameShell({ slug, title, emoji, description, classInfo }: { slug
       setDifficulty(d);
       setResult(null);
       setPhase("loading");
+      const run = ++runId.current;
       if (!Game) {
-        const mod = await GAME_LOADERS[slug]();
-        setGame(() => mod.default);
+        try {
+          const mod = await GAME_LOADERS[slug]();
+          setGame(() => mod.default);
+        } catch {
+          // e.g. weak Wi‑Fi: the game's code could not be downloaded
+          if (run === runId.current) setPhase("load-error");
+          return;
+        }
       }
+      if (run !== runId.current) return;
       startedAt.current = Date.now();
       setRound((r) => r + 1);
       setPhase("playing");
@@ -54,6 +64,7 @@ export function GameShell({ slug, title, emoji, description, classInfo }: { slug
 
   const onFinish = useCallback(
     async (r: GameResult) => {
+      const run = runId.current;
       setPhase("saving");
       let res: FinishResult;
       try {
@@ -61,6 +72,7 @@ export function GameShell({ slug, title, emoji, description, classInfo }: { slug
       } catch {
         res = { error: true };
       }
+      if (run !== runId.current) return; // the child already left this round
       setResult(res);
       setPhase("done");
       celebrate();
@@ -90,6 +102,18 @@ export function GameShell({ slug, title, emoji, description, classInfo }: { slug
     );
   }
 
+  if (phase === "load-error") {
+    return (
+      <div className="card3d flex flex-col items-center gap-3 p-6 text-center">
+        <span className="text-6xl">📶</span>
+        <h2 className="text-2xl font-bold text-grape-800">המשחק לא נטען</h2>
+        <p className="text-ink/70">נראה שהאינטרנט חלש כרגע. ננסה שוב?</p>
+        <button onClick={() => start(difficulty)} className="btn3d btn-leaf">לנסות שוב 🔁</button>
+        <button onClick={() => setPhase("menu")} className="text-sm text-ink/60 underline">חזרה</button>
+      </div>
+    );
+  }
+
   if (phase === "loading" || !Game) return <LoadingGrapes line={3} />;
 
   if (phase === "playing" || phase === "saving") {
@@ -97,7 +121,16 @@ export function GameShell({ slug, title, emoji, description, classInfo }: { slug
       <div className="flex flex-col gap-2">
         <div className="flex items-center justify-between">
           <h1 className="text-2xl font-bold text-grape-800">{emoji} {title}</h1>
-          <button onClick={() => setPhase("menu")} className="chip cursor-pointer">✖ יציאה</button>
+          <button
+            onClick={() => {
+              runId.current++;
+              setPhase("menu");
+            }}
+            disabled={phase === "saving"}
+            className="chip cursor-pointer disabled:opacity-50"
+          >
+            ✖ יציאה
+          </button>
         </div>
         <div className={phase === "saving" ? "pointer-events-none opacity-60" : ""}>
           <ClassProvider value={classInfo}>

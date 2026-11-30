@@ -6,7 +6,7 @@ import { verifyPassword } from "@/lib/auth/password";
 import { unsign } from "@/lib/auth/tokens";
 import { createSession, destroySession, getAuth } from "@/lib/auth/session";
 import { homeFor } from "@/lib/auth/permissions";
-import { rateLimit } from "@/lib/rate-limit";
+import { failureLimited, LIMITS, rateLimit, recordFailure } from "@/lib/rate-limit";
 import { clientIp } from "@/lib/request";
 import { logActivity } from "@/lib/services/activity";
 import { touchChild, grantAchievements } from "@/lib/services/progress";
@@ -19,12 +19,17 @@ export async function loginAction(_: FormState, form: FormData): Promise<FormSta
   const email = String(form.get("email") ?? "").trim().toLowerCase();
   const password = String(form.get("password") ?? "");
   const ip = await clientIp();
-  if (!rateLimit(`login:${ip}`, 12, 10 * 60_000) || !rateLimit(`login:${email}`, 8, 10 * 60_000)) {
-    return { error: "יותר מדי ניסיונות. נסו שוב בעוד כמה דקות." };
+  // Only failed attempts count (many parents may share one school IP).
+  if (failureLimited(`login-fail:${ip}`, LIMITS.loginFailuresPerIp, 10 * 60_000) || failureLimited(`login-fail:${email}`, LIMITS.loginFailuresPerEmail, 10 * 60_000)) {
+    return { error: "יותר מדי ניסיונות שגויים. נסו שוב בעוד כמה דקות." };
   }
   const user = email ? await prisma.user.findUnique({ where: { email }, include: { parentProfile: { include: { children: true } } } }) : null;
   const ok = await verifyPassword(password, user?.passwordHash ?? DUMMY_HASH);
-  if (!user || !user.passwordHash || !ok || user.disabled) return { error: "האימייל או הסיסמה לא נכונים." };
+  if (!user || !user.passwordHash || !ok || user.disabled) {
+    recordFailure(`login-fail:${ip}`);
+    if (email) recordFailure(`login-fail:${email}`);
+    return { error: "האימייל או הסיסמה לא נכונים." };
+  }
 
   await prisma.user.update({ where: { id: user.id }, data: { lastLoginAt: new Date(), lastSeenAt: new Date() } });
   await createSession(user.id);

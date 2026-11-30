@@ -106,6 +106,6 @@ export async function changePasswordAction(_: FormState, form: FormData): Promis
   if (user.passwordHash && !(await verifyPassword(String(form.get("current") ?? ""), user.passwordHash))) return { error: "הסיסמה הנוכחית לא נכונה." };
   await prisma.user.update({ where: { id: auth.userId }, data: { passwordHash: await hashPassword(next) } });
   // Sign out every other device.
-  await prisma.session.deleteMany({ where: { userId: auth.userId, id: { not: auth.sessionId } } });
+  await prisma.session.deleteMany({ where: { userId: auth.userId, id: { not: auth.sessionId }, childDevice: false } });
   return { ok: "הסיסמה הוחלפה ✅" };
 }

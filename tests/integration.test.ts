@@ -298,6 +298,32 @@ describe("pet shop", () => {
   });
 });
 
+describe("deletion never removes a staff account", () => {
+  it("FULL deletion of a child linked to an admin only unlinks it", async () => {
+    const { children } = await makeClass();
+    const admin = await prisma.user.create({ data: { email: "boss@example.com", displayName: "מנהל", role: "ADMIN", isSuperAdmin: true, passwordHash: "x", parentProfile: { create: {} } }, include: { parentProfile: true } });
+    await prisma.childProfile.update({ where: { id: children[0].id }, data: { parentId: admin.parentProfile!.id, onboardingStep: 5 } });
+    await executeDeletion(children[0].id, "FULL", null);
+    expect(await prisma.user.findUnique({ where: { id: admin.id } })).not.toBeNull();
+    expect((await prisma.childProfile.findUniqueOrThrow({ where: { id: children[0].id } })).parentId).toBeNull();
+  });
+});
+
+describe("password changes keep the child's own device connected", () => {
+  it("an e-mail reset signs out grown-up sessions only", async () => {
+    const { children } = await makeClass();
+    const fam = await onboard(children[0].id, "a@example.com");
+    const exp = new Date(Date.now() + 1e6);
+    await prisma.session.createMany({ data: [
+      { userId: fam.userId, tokenHash: "grown-up", expiresAt: exp },
+      { userId: fam.userId, tokenHash: "kid-tablet", expiresAt: exp, childView: true, childDevice: true },
+    ] });
+    const r = await createPasswordReset("a@example.com");
+    expect(await resetPassword(r!.token, "brand-new-pass")).toBe("ok");
+    expect((await prisma.session.findMany({ where: { userId: fam.userId } })).map((s) => s.tokenHash)).toEqual(["kid-tablet"]);
+  });
+});
+
 describe("password reset by e-mail", () => {
   it("issues a single-use, expiring token and signs out other sessions", async () => {
     const { children } = await makeClass();
@@ -318,7 +344,7 @@ describe("password reset by e-mail", () => {
 
     const user = await prisma.user.findUniqueOrThrow({ where: { id: fam.userId } });
     expect(await verifyPassword("brand-new-pass", user.passwordHash!)).toBe(true);
-    expect(await prisma.session.count({ where: { userId: fam.userId } })).toBe(0);
+    expect(await prisma.session.count({ where: { userId: fam.userId, childDevice: false } })).toBe(0);
   });
 
   it("rejects expired tokens", async () => {

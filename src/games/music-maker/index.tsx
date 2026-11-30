@@ -174,7 +174,7 @@ function playSound(ctx: AudioContext, instrument: Instrument, freq: number) {
 type Mode = "free" | "follow";
 type Turn = "listen" | "play" | "cheer";
 
-export default function MusicMakerGame({ difficulty, onFinish, sound }: GameProps) {
+export default function MusicMakerGame({ difficulty, onFinish, sound: shellSound }: GameProps) {
   const { classmates } = useClass();
   const [band] = useState<Star[]>(() => fillCast(pickClassmates(classmates, 4, { includeMe: true }), 4));
   const [melodies] = useState<number[][]>(() => buildMelodies(difficulty));
@@ -196,6 +196,10 @@ export default function MusicMakerGame({ difficulty, onFinish, sound }: GameProp
   const solvedRef = useRef(0);
   const finished = useRef(false);
   const later = useTimers();
+  /** The game stays completely silent until its own sound switch is on. */
+  const sound = (name: Parameters<GameProps["sound"]>[0]) => {
+    if (soundOnRef.current) shellSound(name);
+  };
 
   // one AudioContext for the whole round, closed when the game goes away
   useEffect(() => {
@@ -258,7 +262,6 @@ export default function MusicMakerGame({ difficulty, onFinish, sound }: GameProp
     soundOnRef.current = next;
     setSoundOn(next);
     if (next) wakeAudio();
-    else sound("tap");
   };
 
   const startBand = () => {
@@ -273,7 +276,6 @@ export default function MusicMakerGame({ difficulty, onFinish, sound }: GameProp
     if (finished.current) return;
     if (mode === "follow" && turn !== "play") return;
     if (soundOnRef.current) wakeAudio();
-    else sound("tap");
     flash(pad);
     if (mode === "free") return;
 

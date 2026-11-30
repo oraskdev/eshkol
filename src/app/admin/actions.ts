@@ -106,11 +106,12 @@ export async function toggleGalleryChildAction(form: FormData) {
 
 export async function removeChildAction(form: FormData) {
   const { auth, room } = await ctx();
-  const child = await prisma.childProfile.findFirst({ where: { id: String(form.get("id")), classRoomId: room.id }, include: { parent: { include: { children: true } } } });
+  const child = await prisma.childProfile.findFirst({ where: { id: String(form.get("id")), classRoomId: room.id }, include: { parent: { include: { children: true, user: { select: { role: true, isSuperAdmin: true } } } } } });
   if (!child) return;
   await deleteChildImages(child.id);
   await prisma.childProfile.delete({ where: { id: child.id } });
-  if (child.parent && child.parent.children.length <= 1 && child.parent.userId !== auth.userId) {
+  // Never delete a staff account (admin / super admin / teacher) that happens to be this child's parent.
+  if (child.parent && child.parent.children.length <= 1 && child.parent.user.role === "PARENT" && !child.parent.user.isSuperAdmin && child.parent.userId !== auth.userId) {
     await prisma.user.delete({ where: { id: child.parent.userId } });
   }
   await audit(auth.userId, "CHILD_REMOVED", child.id);
@@ -233,7 +234,7 @@ export async function resetUserPasswordAction(_: FormState, form: FormData): Pro
   if (user.role === "ADMIN" && user.id !== auth.userId && !auth.isSuperAdmin) return { error: "רק מנהל ראשי יכול לאפס סיסמה של מנהל אחר." };
   if (user.isSuperAdmin && user.id !== auth.userId) return { error: "אי אפשר לאפס סיסמה של מנהל ראשי אחר." };
   await prisma.user.update({ where: { id: user.id }, data: { passwordHash: await hashPassword(password) } });
-  await prisma.session.deleteMany({ where: { userId: user.id, id: { not: auth.sessionId } } });
+  await prisma.session.deleteMany({ where: { userId: user.id, id: { not: auth.sessionId }, childDevice: false } });
   await audit(auth.userId, "PASSWORD_RESET", user.id);
   return { ok: "הסיסמה אופסה ✅ (המשתמש נותק מכל המכשירים)" };
 }
@@ -256,7 +257,7 @@ export async function changeOwnPasswordAction(_: FormState, form: FormData): Pro
   const user = await prisma.user.findUniqueOrThrow({ where: { id: auth.userId } });
   if (user.passwordHash && !(await verifyPassword(String(form.get("current") ?? ""), user.passwordHash))) return { error: "הסיסמה הנוכחית לא נכונה." };
   await prisma.user.update({ where: { id: user.id }, data: { passwordHash: await hashPassword(next) } });
-  await prisma.session.deleteMany({ where: { userId: user.id, id: { not: auth.sessionId } } });
+  await prisma.session.deleteMany({ where: { userId: user.id, id: { not: auth.sessionId }, childDevice: false } });
   return { ok: "הסיסמה הוחלפה ✅" };
 }
 

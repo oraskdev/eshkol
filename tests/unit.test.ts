@@ -14,7 +14,7 @@ import { parseRoster } from "@/lib/seed-content";
 import { defaultAvatar, parseAvatarConfig } from "@/lib/avatar/config";
 import { visibleAvatar } from "@/lib/display";
 import { joinDicta, maskNames, needsNikud, restoreQuotes, sameText, unmaskNames } from "@/lib/nikud";
-import { rateLimit, resetRateLimits } from "@/lib/rate-limit";
+import { failureLimited, rateLimit, recordFailure, resetRateLimits } from "@/lib/rate-limit";
 
 describe("game rewards", () => {
   it("always gives at least one star and scales with score", () => {
@@ -356,5 +356,12 @@ describe("rate limiter", () => {
     for (let i = 0; i < 3; i++) expect(rateLimit("k", 3, 1000, 0)).toBe(true);
     expect(rateLimit("k", 3, 1000, 500)).toBe(false);
     expect(rateLimit("k", 3, 1000, 1500)).toBe(true);
+  });
+  it("failure limiter ignores successes, so a shared school IP is never locked out by correct logins", () => {
+    resetRateLimits();
+    for (let i = 0; i < 500; i++) expect(failureLimited("ip", 3, 1000, 0)).toBe(false); // 500 good logins
+    recordFailure("ip", 0); recordFailure("ip", 1); recordFailure("ip", 2);
+    expect(failureLimited("ip", 3, 1000, 10)).toBe(true);
+    expect(failureLimited("ip", 3, 1000, 1500)).toBe(false);
   });
 });

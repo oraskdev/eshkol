@@ -259,7 +259,7 @@ export default function FossilDigGame({ difficulty, onFinish, sound }: GameProps
             <span
               key={k}
               data-slot={k}
-              className={`flex h-9 w-9 items-center justify-center rounded-xl text-2xl leading-none ${k < inTray ? "bg-white shadow-pop" : "bg-white/40"}`}
+              className={`flex items-center justify-center rounded-xl leading-none ${bones > 6 ? "h-8 w-8 text-xl" : "h-9 w-9 text-2xl"} ${k < inTray ? "bg-white shadow-pop" : "bg-white/40"}`}
             >
               <span className={k < inTray ? "animate-pop" : "opacity-20 grayscale"}>🦴</span>
             </span>

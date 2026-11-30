@@ -2,7 +2,7 @@
 
 import { redirect } from "next/navigation";
 import { lookupInvite } from "@/lib/services/onboarding";
-import { rateLimit } from "@/lib/rate-limit";
+import { failureLimited, LIMITS, recordFailure } from "@/lib/rate-limit";
 import { clientIp } from "@/lib/request";
 import { setInviteCookie } from "@/lib/onboarding-cookie";
 import type { FormState } from "@/components/ui/forms";
@@ -18,9 +18,13 @@ const MESSAGES = {
 
 export async function submitInviteAction(_: FormState, form: FormData): Promise<FormState> {
   const ip = await clientIp();
-  if (!rateLimit(`invite:${ip}`, 8, 10 * 60_000)) return { error: "יותר מדי ניסיונות. נסו שוב בעוד כמה דקות." };
+  // Only WRONG codes count, so a room full of parents on one Wi‑Fi is never blocked.
+  if (failureLimited(`invite-fail:${ip}`, LIMITS.inviteFailuresPerIp, 10 * 60_000)) return { error: "יותר מדי ניסיונות שגויים מהרשת הזו. נסו שוב בעוד כמה דקות." };
   const res = await lookupInvite(String(form.get("code") ?? ""));
-  if (!res.ok) return { error: MESSAGES[res.reason] };
+  if (!res.ok) {
+    if (res.reason === "invalid" || res.reason === "locked") recordFailure(`invite-fail:${ip}`);
+    return { error: MESSAGES[res.reason] };
+  }
   await setInviteCookie(res.inviteId);
   redirect(res.mode === "child_device" ? "/onboarding/device" : "/onboarding/confirm");
 }

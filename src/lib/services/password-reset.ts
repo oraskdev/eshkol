@@ -23,7 +23,7 @@ export async function resetPassword(token: string, password: string): Promise<"o
   const row = await prisma.passwordReset.findUniqueOrThrow({ where: { tokenHash: hashToken(token) } });
   await prisma.$transaction([
     prisma.user.update({ where: { id: row.userId }, data: { passwordHash } }),
-    prisma.session.deleteMany({ where: { userId: row.userId } }), // sign out everywhere
+    prisma.session.deleteMany({ where: { userId: row.userId, childDevice: false } }), // sign out every grown-up device (the child's own device stays connected)
   ]);
   return "ok";
 }

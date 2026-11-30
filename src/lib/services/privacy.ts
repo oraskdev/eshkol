@@ -22,7 +22,10 @@ export async function createDeletionRequest(childId: string, requestedById: stri
 export async function executeDeletion(childId: string, scope: DeletionScope, handledById: string | null) {
   await deleteChildImages(childId);
   if (scope === "FULL") {
-    const child = await prisma.childProfile.findUniqueOrThrow({ where: { id: childId }, include: { parent: { include: { children: true } } } });
+    const child = await prisma.childProfile.findUniqueOrThrow({ where: { id: childId }, include: { parent: { include: { children: true, user: { select: { role: true, isSuperAdmin: true } } } } } });
+    // Only a plain parent account is removed. A staff member (admin / super admin / teacher)
+    // who is also this child's parent keeps their account; the child is just unlinked.
+    const removeParentAccount = !!child.parent && child.parent.children.length <= 1 && child.parent.user.role === "PARENT" && !child.parent.user.isSuperAdmin;
     await prisma.$transaction(async (tx) => {
       await tx.gameSession.deleteMany({ where: { childId } });
       await tx.childAchievement.deleteMany({ where: { childId } });
@@ -35,7 +38,7 @@ export async function executeDeletion(childId: string, scope: DeletionScope, han
       await tx.consentRecord.deleteMany({ where: { childId } });
       await tx.birthdayEvent.deleteMany({ where: { childId } });
       await tx.inviteCode.deleteMany({ where: { childId } });
-      if (child.parent && child.parent.children.length <= 1) await tx.passwordReset.deleteMany({ where: { userId: child.parent.userId } });
+      if (removeParentAccount) await tx.passwordReset.deleteMany({ where: { userId: child.parent!.userId } });
       await tx.childProfile.update({
         where: { id: childId },
         data: {
@@ -45,9 +48,7 @@ export async function executeDeletion(childId: string, scope: DeletionScope, han
       });
       await tx.inviteCode.create({ data: { childId, code: generateInviteCode() } });
       // Remove the parent account when this was their only child.
-      if (child.parent && child.parent.children.length <= 1) {
-        await tx.user.delete({ where: { id: child.parent.userId } });
-      }
+      if (removeParentAccount) await tx.user.delete({ where: { id: child.parent!.userId } });
     });
   }
   await prisma.deletionRequest.updateMany({

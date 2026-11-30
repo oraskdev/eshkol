@@ -231,7 +231,7 @@ export default function CandyShopGame({ difficulty, onFinish, sound }: GameProps
         ? "כמעט! נספור שוב 💪"
         : "כמעט! נסו שוב 💪"
       : order.kind === "count"
-        ? "שמים סוכריות בשקית"
+        ? "שמים ממתקים בשקית"
         : order.kind === "sum"
           ? "כמה ביחד?"
           : "כמה עודף מחזירים?";
@@ -271,13 +271,13 @@ export default function CandyShopGame({ difficulty, onFinish, sound }: GameProps
             <>
               {customer.name} רוצה{" "}
               {order.want === 1 ? (
-                "סוכריה אחת"
+                "ממתק אחד"
               ) : (
                 <>
                   <Ltr>
                     <span className="text-3xl text-candy">{order.want}</span>
                   </Ltr>{" "}
-                  סוכריות
+                  ממתקים
                 </>
               )}{" "}
               <span className="text-2xl">{order.sweet}</span>
@@ -333,7 +333,7 @@ export default function CandyShopGame({ difficulty, onFinish, sound }: GameProps
                   <button
                     key={`${index}-${slot}`}
                     type="button"
-                    aria-label="סוכריה"
+                    aria-label="ממתק"
                     disabled={taken || served}
                     onClick={() => takeFromShelf(slot)}
                     className={`flex h-14 items-center justify-center rounded-2xl bg-grape-50 text-4xl leading-none transition-all active:scale-90 ${
@@ -353,7 +353,7 @@ export default function CandyShopGame({ difficulty, onFinish, sound }: GameProps
               ref={bagRef}
               type="button"
               onClick={putBack}
-              aria-label={`בשקית ${bag.length} סוכריות. לחיצה מחזירה אחת`}
+              aria-label={`בשקית ${bag.length} ממתקים. לחיצה מחזירה אחד`}
               className="flex min-h-[72px] flex-1 flex-wrap items-center justify-center gap-0.5 rounded-b-3xl rounded-t-lg border-4 border-dashed border-candy bg-white/90 px-2 py-1.5"
             >
               {bag.length === 0 ? (

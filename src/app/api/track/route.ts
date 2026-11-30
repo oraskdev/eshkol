@@ -11,7 +11,7 @@ export async function POST(req: Request) {
   const ua = req.headers.get("user-agent") ?? "";
   if (isBot(ua)) return new NextResponse(null, { status: 204 });
   const ip = await clientIp();
-  if (!rateLimit(`track:${ip}`, 90, 60_000)) return new NextResponse(null, { status: 204 });
+  if (!rateLimit(`track:${ip}`, 1500, 60_000)) return new NextResponse(null, { status: 204 });
   let body: { path?: unknown; ref?: unknown };
   try {
     body = await req.json();

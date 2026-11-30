@@ -4,7 +4,7 @@ import { redirect } from "next/navigation";
 import { revalidatePath } from "next/cache";
 import type { ConsentType, Prisma } from "@prisma/client";
 import { prisma } from "@/lib/db";
-import { createSession, requireAuth } from "@/lib/auth/session";
+import { createSession, getAuth, requireAuth } from "@/lib/auth/session";
 import { ownChildren } from "@/lib/classroom";
 import { clearInviteCookie, readInviteCookie } from "@/lib/onboarding-cookie";
 import { claimChildDevice, finishOnboarding, recordConsents, redeemInvite, registerInviteMismatch, REQUIRED_CONSENTS } from "@/lib/services/onboarding";
@@ -38,7 +38,13 @@ export async function connectChildDeviceAction(form: FormData) {
     await clearInviteCookie();
     redirect("/invite");
   }
-  if (!rateLimit(`device:${await clientIp()}`, 6, 10 * 60_000)) redirect("/invite?e=expired");
+  if (!rateLimit(`device:${await clientIp()}`, 120, 10 * 60_000)) redirect("/invite?e=busy");
+  // A grown-up already signed in on this phone must not lock their own device into child mode.
+  const current = await getAuth();
+  if (current && !current.childView) {
+    await clearInviteCookie();
+    redirect("/invite?e=grownup");
+  }
   const res = await claimChildDevice(inviteId);
   await clearInviteCookie();
   if (!res.ok) redirect("/invite?e=device");
@@ -53,7 +59,7 @@ export async function connectChildDeviceAction(form: FormData) {
 export async function createAccountAction(_: FormState, form: FormData): Promise<FormState> {
   const inviteId = await readInviteCookie();
   if (!inviteId) redirect("/invite?e=expired");
-  if (!rateLimit(`signup:${await clientIp()}`, 10, 10 * 60_000)) return { error: "יותר מדי ניסיונות. נסו שוב בעוד כמה דקות." };
+  if (!rateLimit(`signup:${await clientIp()}`, 120, 10 * 60_000)) return { error: "יותר מדי ניסיונות. נסו שוב בעוד כמה דקות." };
   const password = String(form.get("password") ?? "");
   if (password !== String(form.get("password2") ?? "")) return { error: "הסיסמאות לא זהות." };
   const res = await redeemInvite({

@@ -16,7 +16,8 @@ function VacationDates({ vacation }: { vacation: (typeof schoolVacations)[number
   );
 }
 
-export function VacationCalendar() {
+/** `showSource` = link to the Ministry of Education calendar (hidden in the children's world: no external links there). */
+export function VacationCalendar({ showSource = true }: { showSource?: boolean }) {
   const today = toDateInput(israelDate());
   const [next, ...upcoming] = schoolVacations.filter((vacation) => vacation.end >= today);
   const past = schoolVacations.filter((vacation) => vacation.end < today);
@@ -60,7 +61,11 @@ export function VacationCalendar() {
           </ul>
         </details>
       )}
-      <a className="self-start text-sm font-semibold text-grape-700 underline" href="https://apps.education.gov.il/mankal/Hodaa.aspx?siduri=362">ללוח החופשות של משרד החינוך</a>
+      {showSource && (
+        <a className="self-start text-sm font-semibold text-grape-700 underline" href="https://apps.education.gov.il/mankal/Hodaa.aspx?siduri=362" target="_blank" rel="noopener noreferrer">
+          ללוח החופשות של משרד החינוך ↗
+        </a>
+      )}
     </div>
   );
 }

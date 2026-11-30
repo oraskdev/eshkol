@@ -123,6 +123,7 @@ export default function PitStopGame({ difficulty, onFinish, sound }: GameProps) 
   const carMisses = useRef(0);
   const toughCars = useRef(0);
   const finished = useRef(false);
+  const peekToken = useRef(0);
   const later = useTimers();
 
   const car = cars[index];
@@ -141,7 +142,10 @@ export default function PitStopGame({ difficulty, onFinish, sound }: GameProps) 
     if (driving || finished.current) return;
     sound("tap");
     setShowRecipe(true);
-    later(() => setShowRecipe(false), PEEK_MS);
+    const token = ++peekToken.current;
+    later(() => {
+      if (peekToken.current === token) setShowRecipe(false);
+    }, PEEK_MS);
   };
 
   const tapCard = (step: number, e: ReactMouseEvent<HTMLButtonElement>) => {
@@ -180,6 +184,7 @@ export default function PitStopGame({ difficulty, onFinish, sound }: GameProps) 
     } else {
       later(() => {
         carMisses.current = 0;
+        peekToken.current += 1;
         setIndex(index + 1);
         setPos(0);
         setMissesHere(0);
@@ -251,7 +256,7 @@ export default function PitStopGame({ difficulty, onFinish, sound }: GameProps) 
               <span key={step} className="flex items-center gap-1">
                 {i > 0 && <span className="text-grape-300">←</span>}
                 <span
-                  className={`relative flex h-11 w-11 items-center justify-center rounded-xl text-2xl ${
+                  className={`relative flex items-center justify-center rounded-xl ${n >= 5 ? "h-9 w-9 text-xl" : "h-11 w-11 text-2xl"} ${
                     i < pos ? "bg-leaf/25" : i === pos && !driving ? "bg-sun/50 ring-2 ring-sun" : "bg-grape-50"
                   }`}
                 >

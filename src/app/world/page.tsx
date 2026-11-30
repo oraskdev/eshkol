@@ -93,7 +93,7 @@ export default async function WorldHome({ searchParams }: { searchParams: Promis
         )}
       </section>
 
-      <section className="grid grid-cols-4 gap-2.5">
+      <section className="grid grid-cols-3 gap-2.5">
         {QUICK.map((q) => (
           <Link key={q.href} href={q.href} className={`flex flex-col items-center gap-0.5 rounded-3xl bg-gradient-to-b ${q.cls} px-1 py-3 text-center text-white shadow-pop transition-transform active:translate-y-1`}>
             <span className="text-4xl drop-shadow">{q.emoji}</span>
