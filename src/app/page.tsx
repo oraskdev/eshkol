@@ -1,3 +1,5 @@
+import { ProfileStory } from "@/components/marketing/ProfileStory";
+import "@/components/marketing/showcase.css";
 import Link from "next/link";
 import { SiteFrame } from "@/components/marketing/SiteFrame";
 import { GuideLinks } from "@/components/marketing/GuideLinks";
@@ -8,7 +10,8 @@ import { sendInquiry } from "./sales-actions";
 
 export const metadata = publicMetadata(
   "/", "אפליקציה אישית לכיתה א׳–י״ב | KitaAlef",
-  "משחקי היכרות וסיפורים ליסודי, מרחב לביטוי אישי בחטיבה ובתיכון וכלי AI ליצירת תוכן בהנחיית הצוות. גלו מה אפשר לבנות לכיתה שלכם וקבלו הצעה לוועד.",
+  "אפליקציה אישית לכיתות א׳–י״ב. לכל ילד פרופיל על שמו, התקדמות אישית ובחירה אילו מדליות לשתף עם הכיתה. גלו משחקים, סיפורים וכלי AI וקבלו הצעה לוועד.",
+  { url: SITE + "/class-medal.webp", width: 1000, height: 1000, alt: "מדליית כוכב כתומה וסרט סגול" },
 );
 
 export default async function Landing({ searchParams }: { searchParams: Promise<{ activity?: string }> }) {
@@ -19,25 +22,25 @@ export default async function Landing({ searchParams }: { searchParams: Promise<
         "@context": "https://schema.org", "@type": "Organization", name: "KitaAlef", url: SITE, email: SALES,
         contactPoint: { "@type": "ContactPoint", contactType: "sales", email: SALES, availableLanguage: "he" },
       }) }} />
-      <div className="class-home">
-        <section className="studio-hero">
-          <div className="studio-intro">
-            <p className="studio-label">לוועדי הורים ולצוותי חינוך</p>
-            <h1>אפליקציה אישית <em>לכיתה שלכם,</em> מא׳ ועד י״ב</h1>
-            <p className="market-lead">יש דברים שרק הכיתה שלכם תבין. המשפט מהטיול שכולם זוכרים. החידה שרק החברים יפתרו. ב־KitaAlef אפשר להפוך את הרגעים האלה למשחק, לסיפור או לגיליון כיתתי, עם השמות הפרטיים האמיתיים של התלמידים ובקצב שמתאים לגיל שלהם.</p>
-            <div className="market-links">
-              <a href="#contact" className="market-button">לקבלת רעיון והצעת מחיר <span aria-hidden>←</span></a>
-              <a href="#ages">מה מתאים לגיל שלנו?</a>
-            </div>
-          </div>
-          <div className="studio-art">
-            <img src="/class-studio.webp" width="1200" height="800" fetchPriority="high" alt="מחברת יצירה פתוחה עם טיל מנייר בצד אחד וקולאז׳ מוזיקלי בצד השני" />
+      <div className="class-home showcase">
+        <section className="showcase-hero">
+          <div className="hero-visual">
+            <img src="/class-medal.webp" width="1000" height="1000" fetchPriority="high" alt="מדליה בצורת כוכב כתום עם סרט סגול" />
             <span className="studio-watermark" dir="ltr" aria-hidden="true">KitaAlef</span>
+          </div>
+          <div className="hero-inner">
+            <p className="folio-label">אפליקציה אישית לכיתות א׳–י״ב</p>
+            <h1>כיתה אחת.<br /><em>עולם לכל ילד.</em></h1>
+            <p className="hero-summary">פרופיל על השם שלהם. מדליות שהם הרוויחו. ובחירה אחת שהיא לגמרי שלהם — איזה הישג לשתף עם החברים בכיתה.</p>
+            <div className="hero-actions"><a href="#personal" className="hero-primary">הציצו לפרופיל <span aria-hidden>↓</span></a>
+              <a href="#contact">לקבלת הצעה לכיתה ←</a></div>
           </div>
         </section>
 
+        <ProfileStory />
+
         <section id="ages" className="studio-section">
-          <h2>מה עושים באפליקציה בגיל שלכם?</h2>
+          <p className="folio-label">מא׳ ועד י״ב</p><h2>מה עושים באפליקציה בגיל שלכם?</h2>
           <div className="grade-spread">
             <article className="grade-card primary">
               <header><p>בית ספר יסודי</p><h3>כיתות א׳–ו׳</h3></header>
@@ -56,7 +59,7 @@ export default async function Landing({ searchParams }: { searchParams: Promise<
         </section>
 
         <section className="studio-section occasion-section">
-          <h2>מה אתם מתכננים לכיתה?</h2><p>בחרו אירוע כדי לראות דוגמה שאפשר לנסות או להעביר לשאר הוועד.</p>
+          <p className="folio-label">רעיונות לוועד</p><h2>מה אתם מתכננים לכיתה?</h2><p>בחרו אירוע כדי לראות דוגמה שאפשר לנסות או להעביר לשאר הוועד.</p>
           <GuideLinks />
         </section>
 
@@ -85,6 +88,7 @@ export default async function Landing({ searchParams }: { searchParams: Promise<
           <details><summary>כמה עולה להקים אפליקציה לכיתה?</summary><p>המחיר תלוי בפעילות ובהיקף התוכן. ציינו את שכבת הגיל, מספר המשתתפים והאירוע, ונשלח הצעה שאפשר לדון בה בוועד.</p></details>
           <details><summary>כמה עבודה נדרשת מהוועד ומהמחנכת?</summary><p>הוועד בוחר מטרה ואוסף רעיונות כלליים. בשיחת ההקמה נסכם מי מכין את הפעילות הראשונה, מי מזמין את המשפחות ומי מהצוות יאשר תוכן לפני הפרסום.</p></details>
           <details><summary>אפשר לבקש פעילות רק למסיבת הסיום?</summary><p>אפשר לפנות עם אירוע אחד. ספרו לנו מה התאריך ומה תרצו להציג בו, ונבדוק איזו מתכונת מתאימה.</p></details>
+          <details><summary>האם הכיתה רואה את כל ההתקדמות של הילד?</summary><p>כל ילד רואה בפרופיל שלו את הכוכבים, המשימות והמדליות שצבר. רק מדליה שבחר לשתף מופיעה לצד שמו בלוח הכיתה. אפשר להחזיר אותה לתצוגה אישית בכל עת.</p></details>
           <details><summary>מי רואה את השמות והאם חייבים תמונה?</summary><p>השמות והכינויים של חברי הכיתה מופיעים בתוך המרחב שאליו המשפחות מוזמנות. אפשר להשתתף עם דמות מצוירת ובלי להעלות צילום.</p></details>
         </section>
 

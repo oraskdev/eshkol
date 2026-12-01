@@ -69,3 +69,16 @@ export async function toggleAccessoryAction(key: string) {
   await toggleAccessory(ctx.child.id, String(key));
   revalidatePath("/world/pet");
 }
+
+export async function setAchievementSharing(form: FormData) {
+  const ctx = await requirePlayableChild();
+  const awardId = form.get("awardId");
+  const visibility = form.get("visibility");
+  if (!ctx || typeof awardId !== "string" || (visibility !== "class" && visibility !== "private")) return;
+  await prisma.childAchievement.updateMany({
+    where: { id: awardId, childId: ctx.child.id, achievement: { isCertificate: false } },
+    data: { sharedWithClass: visibility === "class" },
+  });
+  revalidatePath("/world/achievements");
+  revalidatePath("/world/classroom");
+}
