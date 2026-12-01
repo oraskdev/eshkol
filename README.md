@@ -298,7 +298,7 @@ Google never creates an account on its own: a Google identity either matches an 
   are same-origin only (Next.js verifies `Origin`), which covers CSRF.
 - **Rate limits** on login, invite entry, sign-up, the grown-up gate and nikud; invite codes also
   lock themselves in the database.
-- **Search visibility.** The sitemap lists the public home, about and committee ideas pages. Account and classroom routes carry `X-Robots-Tag: noindex`.
+- **Search visibility.** The sitemap lists the public home, about, committee ideas and activity guide pages. Account and classroom routes carry `X-Robots-Tag: noindex`.
 - **Internal analytics only.** `ActivityLog` (logins, games, stories, missions) and a 60-second
   heartbeat for "online now". No third-party trackers or scripts.
 - **Deletion.** Parents can delete the photo instantly or request photo-only / full deletion. Full

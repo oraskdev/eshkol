@@ -1,5 +1,5 @@
 import type { NextConfig } from "next";
-import { PUBLIC_PATHS } from "./src/lib/public-site";
+import { COVER_PATHS, PUBLIC_PATHS } from "./src/lib/public-site";
 
 const securityHeaders = [
   { key: "X-Content-Type-Options", value: "nosniff" },
@@ -17,7 +17,7 @@ const nextConfig: NextConfig = {
   async headers() {
     return [
       { source: "/:path*", headers: securityHeaders },
-      ...[...PUBLIC_PATHS, "/sitemap.xml", "/robots.txt", "/class-adventure.webp", "/class-studio.webp"].map((source) => ({
+      ...[...PUBLIC_PATHS, "/sitemap.xml", "/robots.txt", "/class-adventure.webp", "/class-studio.webp", ...COVER_PATHS].map((source) => ({
         source, headers: [{ key: "X-Robots-Tag", value: "index, follow" }],
       })),
       { source: "/sw.js", headers: [{ key: "Cache-Control", value: "no-cache" }] },

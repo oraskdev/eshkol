@@ -627,6 +627,8 @@ model InboxMessage {
   id         String   @id @default(cuid())
   direction  String // "IN" | "OUT"
   providerId String?  @unique
+  salesTopic String?
+  orderedAt  DateTime?
   threadKey  String
   fromAddr   String
   fromName   String?

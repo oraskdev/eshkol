@@ -79,3 +79,14 @@ export async function markUnreadAction(form: FormData) {
   revalidatePath("/admin/inbox");
   redirect("/admin/inbox");
 }
+
+export async function setOrderStatus(form: FormData) {
+  await requireZone("admin");
+  const ordered = form.get("ordered") === "yes";
+  await prisma.inboxMessage.updateMany({
+    where: { id: String(form.get("id") ?? ""), direction: "IN", salesTopic: { not: null },
+      orderedAt: ordered ? null : { not: null } },
+    data: { orderedAt: ordered ? new Date() : null },
+  });
+  revalidatePath("/admin/inbox");
+}
