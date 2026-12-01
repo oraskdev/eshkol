@@ -12,9 +12,14 @@ export const metadata = { title: "הכיתה" };
 export default async function ClassroomPage() {
   const { auth, room, child } = await getWorldContext();
   const staff = auth.role !== "PARENT";
-  const [kids, missions] = await Promise.all([
+  const [kids, missions, sharedBadges] = await Promise.all([
     prisma.childProfile.findMany({ where: { classRoomId: room.id }, orderBy: [{ seatIndex: "asc" }, { firstName: "asc" }], select: { id: true, firstName: true, nickname: true, avatarConfig: true, sharedDisplay: true } }),
     openMissions(room.id, child.id),
+    prisma.childAchievement.findMany({
+      where: { child: { classRoomId: child.classRoomId }, sharedWithClass: true, achievement: { isCertificate: false } },
+      select: { id: true, child: { select: { firstName: true, nickname: true } }, achievement: { select: { titleHe: true, emoji: true } } },
+      orderBy: [{ awardedAt: "desc" }, { id: "asc" }],
+    }),
   ]);
   const teacher = room.teachers[0];
   const mission = missions.find((m) => !m.done) ?? missions[0];
@@ -94,6 +99,13 @@ export default async function ClassroomPage() {
         <p className="mt-3 text-center text-sm text-ink/60">💜 בכיתה שלנו כולם חברים, וכל אחד מתקדם בקצב שלו.</p>
       </section>
 
+      <section className="card3d p-4">
+        <h2 className="mb-2 text-xl font-bold text-grape-800">מדליות שבחרנו לשתף</h2>
+        {sharedBadges.length ? <ul className="flex flex-wrap gap-2">{sharedBadges.map((badge) => (
+          <li key={badge.id} className="chip bg-grape-50">{badge.achievement.emoji} {badge.achievement.titleHe} · {childName(badge.child)}</li>
+        ))}</ul> : <p>כאן יופיעו מדליות שחברים יבחרו לשתף עם הכיתה.</p>}
+        <Link href="/world/achievements" className="mt-2 inline-block underline">לבחירת המדליות שלי</Link>
+      </section>
       {room.galleryEnabled && (
         <Link href="/world/gallery" className="btn3d btn-candy self-center">🖼️ גלריית הכיתה</Link>
       )}

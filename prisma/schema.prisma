@@ -403,6 +403,8 @@ model ChildAchievement {
   achievement   Achievement  @relation(fields: [achievementId], references: [id], onDelete: Cascade)
   awardedAt     DateTime     @default(now())
 
+  sharedWithClass Boolean @default(false)
+
   @@unique([childId, achievementId])
 }
 

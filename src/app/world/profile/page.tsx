@@ -49,7 +49,7 @@ export default async function ProfilePage() {
         ) : (
           <p className="text-ink/65">עוד רגע תהיה כאן המדליה הראשונה שלך! 🌟</p>
         )}
-        <Link href="/world/achievements" className="btn3d btn-sun btn-sm mt-3">לכל ההישגים</Link>
+        <Link href="/world/achievements" className="btn3d btn-sun btn-sm mt-3">לבחירת מדליות לשיתוף ולכל ההישגים</Link>
       </section>
       <p className="text-center text-sm text-ink/60">
         {auth.childView ? <Link href="/world/gate" className="underline">🔒 אזור ההורים</Link> : auth.role === "PARENT" ? <Link href="/parent/settings" className="underline">👤 הורים: עריכת הדמות, התמונה וההגדרות</Link> : null}

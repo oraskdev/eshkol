@@ -1,3 +1,4 @@
+import { setAchievementSharing } from "../actions";
 import Link from "next/link";
 import { prisma } from "@/lib/db";
 import { getWorldContext } from "@/lib/classroom";
@@ -7,7 +8,7 @@ import { formatHeDate } from "@/lib/dates";
 export const metadata = { title: "ההישגים שלי" };
 
 export default async function AchievementsPage() {
-  const { room, child } = await getWorldContext();
+  const { room, child, preview } = await getWorldContext();
   const [all, mine, games, missions, stories, classStars] = await Promise.all([
     prisma.achievement.findMany({ orderBy: { sortOrder: "asc" } }),
     prisma.childAchievement.findMany({ where: { childId: child.id } }),
@@ -16,7 +17,7 @@ export default async function AchievementsPage() {
     prisma.storyView.findMany({ where: { childId: child.id }, distinct: ["storyId"], select: { storyId: true } }),
     prisma.childProfile.aggregate({ where: { classRoomId: room.id }, _sum: { stars: true } }),
   ]);
-  const got = new Map(mine.map((m) => [m.achievementId, m.awardedAt]));
+  const got = new Map(mine.map((m) => [m.achievementId, m]));
   const badges = all.filter((a) => !a.isCertificate);
   const certs = all.filter((a) => a.isCertificate);
   const stats = [
@@ -50,14 +51,24 @@ export default async function AchievementsPage() {
 
       <section>
         <h2 className="mb-2 text-2xl font-bold text-grape-800">המדליות שלי ({badges.filter((b) => got.has(b.id)).length}/{badges.length})</h2>
-        <ul className="grid grid-cols-3 gap-2.5 sm:grid-cols-4">
+        <p className="mb-3">כל מדליה חדשה נשארת בפרופיל שלך. אפשר לבחור איזו מדליה להראות לחברים בלוח הכיתה ולהסיר אותה בכל רגע.</p>
+        <ul className="grid grid-cols-2 gap-2.5 sm:grid-cols-4">
           {badges.map((b) => {
-            const at = got.get(b.id);
+            const award = got.get(b.id);
+            const at = award?.awardedAt;
             return (
               <li key={b.id} className={`card3d flex flex-col items-center p-3 text-center ${at ? "" : "opacity-55 grayscale"}`}>
                 <span className={`text-5xl ${at ? "animate-float" : ""}`}>{at ? b.emoji : "🔒"}</span>
                 <span className="font-display font-semibold leading-tight">{b.titleHe}</span>
                 <span className="text-xs text-ink/65">{at ? formatHeDate(at) : b.descriptionHe}</span>
+                {award && !preview && <form action={setAchievementSharing} className="mt-2 text-center">
+                  <input type="hidden" name="awardId" value={award.id} />
+                  <input type="hidden" name="visibility" value={award.sharedWithClass ? "private" : "class"} />
+                  <p className="text-xs">{award.sharedWithClass ? "מופיעה בכיתה" : "אישית"}</p>
+                  <button className="btn3d btn-sm btn-ghost mt-1" aria-label={`${award.sharedWithClass ? "הסרת" : "שיתוף"} המדליה ${b.titleHe} ${award.sharedWithClass ? "מלוח הכיתה" : "בלוח הכיתה"}`}>
+                    {award.sharedWithClass ? "הסרה מהלוח" : "שיתוף עם הכיתה"}
+                  </button>
+                </form>}
               </li>
             );
           })}
@@ -68,7 +79,7 @@ export default async function AchievementsPage() {
         <h2 className="mb-2 text-2xl font-bold text-grape-800">📜 התעודות שלי</h2>
         <div className="flex flex-col gap-3">
           {certs.map((c) => {
-            const at = got.get(c.id);
+            const at = got.get(c.id)?.awardedAt;
             return at ? (
               <Link key={c.id} href={`/world/print/certificate-${c.key}`} className="relative overflow-hidden rounded-3xl border-4 border-double border-amber-500 bg-gradient-to-b from-amber-50 to-amber-100 p-4 text-center shadow-pop">
                 <span className="text-5xl">{c.emoji}</span>
