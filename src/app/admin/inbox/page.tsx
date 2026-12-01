@@ -2,6 +2,7 @@ import Link from "next/link";
 import { prisma } from "@/lib/db";
 import { requireZone } from "@/lib/auth/session";
 import { emailEnabled, mailDomain } from "@/lib/email";
+import { findGuide } from "@/lib/activity-guides";
 import { SALES } from "@/lib/public-site";
 import { baseSubject } from "@/lib/inbox";
 import { formatHeDateTime } from "@/lib/dates";
@@ -9,7 +10,7 @@ import { Panel } from "@/components/staff/StaffShell";
 import { ActionForm } from "@/components/ui/ActionForm";
 import { ConfirmButton } from "@/components/ui/forms";
 import { EmptyState } from "@/components/ui/EmptyState";
-import { composeAction, deleteThreadAction, markUnreadAction, replyAction } from "./actions";
+import { composeAction, deleteThreadAction, markUnreadAction, replyAction, setOrderStatus } from "./actions";
 
 export const metadata = { title: "תיבת דואר" };
 export const dynamic = "force-dynamic";
@@ -28,6 +29,9 @@ export default async function InboxPage({ searchParams }: { searchParams: Promis
   // Thread list: newest message of each conversation.
   const latest = await prisma.inboxMessage.findMany({ orderBy: { createdAt: "desc" }, distinct: ["threadKey"], take: 80 });
   const unread = await prisma.inboxMessage.groupBy({ by: ["threadKey"], where: { direction: "IN", isRead: false }, _count: true });
+  const sales = await prisma.inboxMessage.groupBy({
+    by: ["salesTopic"], where: { direction: "IN", salesTopic: { not: null } }, _count: { _all: true, orderedAt: true },
+  });
   const unreadBy = new Map(unread.map((u) => [u.threadKey, u._count]));
   const thread = sp.t ? await prisma.inboxMessage.findMany({ where: { threadKey: sp.t }, orderBy: { createdAt: "asc" } }) : [];
   if (thread.length) await prisma.inboxMessage.updateMany({ where: { threadKey: sp.t, direction: "IN", isRead: false }, data: { isRead: true } });
@@ -48,6 +52,13 @@ export default async function InboxPage({ searchParams }: { searchParams: Promis
         <p className="text-sm text-ink/60">כאן מופיעות פניות מטופס האתר והודעות דוא״ל נכנסות. למכירות: <b dir="ltr">{SALES}</b>. בוחרים שיחה כדי להשיב במייל.</p>
       )}
 
+      {sales.length > 0 && <details className="card3d p-3">
+        <summary className="cursor-pointer font-bold">פניות מהאתר והזמנות לפי פעילות</summary>
+        <table className="mt-3 w-full text-start"><thead><tr><th scope="col">פעילות</th><th scope="col">פניות</th><th scope="col">הפכו להזמנה</th></tr></thead>
+          <tbody>{sales.map((row) => <tr key={row.salesTopic}><th scope="row">{findGuide(row.salesTopic)?.occasion ?? "פנייה כללית"}</th><td className="text-center">{row._count._all}</td><td className="text-center">{row._count.orderedAt}</td></tr>)}</tbody>
+        </table>
+        {sales.reduce((sum, row) => sum + row._count._all, 0) >= 10 && <p className="mt-3 text-sm">אילו שאלות חזרו בפניות האחרונות? כדאי להוסיף בדף הבית תשובה לשאלה שהכי הרבה ועדים שאלו.</p>}
+      </details>}
       <div className="grid gap-4 lg:grid-cols-[minmax(0,22rem)_minmax(0,1fr)]">
         <Panel className={sp.t || sp.new ? "hidden lg:block" : ""}>
           {latest.length === 0 ? <p className="py-6 text-center text-ink/60">התיבה ריקה.</p> : (
@@ -115,6 +126,11 @@ export default async function InboxPage({ searchParams }: { searchParams: Promis
                       ) : (
                         <p className="whitespace-pre-wrap break-words" dir="auto">{m.text || "(ללא תוכן טקסט)"}</p>
                       )}
+                      {m.salesTopic && <form action={setOrderStatus} className="mt-3 flex items-center gap-3 text-sm">
+                        <input type="hidden" name="id" value={m.id} /><input type="hidden" name="ordered" value={m.orderedAt ? "no" : "yes"} />
+                        {m.orderedAt && <b>הפכה להזמנה</b>}
+                        <button className="chip cursor-pointer">{m.orderedAt ? "ביטול סימון הזמנה" : "סימון הפנייה כהזמנה"}</button>
+                      </form>}
                       {files.length > 0 && <p className="mt-2 text-xs text-ink/60">📎 {files.map((f) => f.filename).join(", ")} <span className="text-ink/40">(קבצים מצורפים לא נשמרים באפליקציה)</span></p>}
                       {m.html && m.direction === "IN" && (
                         <Link href={`/admin/inbox?t=${encodeURIComponent(m.threadKey)}${showHtml ? "" : `&html=${m.id}`}`} className="mt-2 inline-block text-xs text-grape-600 underline">{showHtml ? "תצוגת טקסט" : "הצגת העיצוב המקורי (מבודד, בלי תמונות חיצוניות)"}</Link>

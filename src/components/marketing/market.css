@@ -82,3 +82,29 @@
   .studio-hero,.grade-spread,.studio-ai,.family-grid { grid-template-columns:minmax(0,1fr); }
   .studio-hero img { max-height:23rem; object-fit:cover; }
 }
+
+.occasion-section > p { margin-top:.65rem; }
+.occasion-grid { display:grid; grid-template-columns:repeat(auto-fit,minmax(min(100%,15rem),1fr)); gap:1rem; margin:1.25rem 0; }
+.occasion-grid a { display:block; border:1px solid #d7d2c8; border-radius:1rem; overflow:hidden; background:white; color:var(--navy); text-decoration:none; }
+.occasion-grid a:hover span { text-decoration:underline; }
+.occasion-grid img,.guide-cover { display:block; width:100%; height:auto; }
+.occasion-grid span { display:block; padding:.8rem 1rem; font-weight:650; }
+.sales-faq details { margin-top:.8rem; padding:.9rem 1rem; border-bottom:1px solid #c8c5bc; }
+.sales-faq summary,.guide-share button { cursor:pointer; font-weight:650; }
+.sales-faq details p { margin-top:.7rem; line-height:1.7; }
+.activity-guide > a:first-child { display:inline-block; margin-bottom:.85rem; color:var(--blue); text-decoration:underline; }
+.guide-cover { border-radius:1.2rem; }
+.activity-guide ol { padding-inline-start:1.7rem; list-style:decimal; line-height:1.8; }
+.guide-demo { margin:1rem 0; padding:1.4rem; background:#eee8ff; border-radius:1rem; }
+.guide-demo h3 { font-size:1.4rem; }
+.guide-demo legend { margin-block:.9rem; font-weight:650; }
+.guide-controls,.memory-row { display:flex; flex-wrap:wrap; gap:.6rem; }
+.guide-controls button,.memory-row button,.guide-share button { border:1px solid #67618a; border-radius:.7rem; background:white; color:#302047; padding:.55rem .9rem; }
+.guide-controls button[aria-pressed=true] { background:#302047; color:white; }
+.memory-row { margin-top:1rem; }
+.memory-row button { min-width:3.5rem; min-height:4.5rem; font-weight:700; }
+.guide-share { display:grid; justify-items:start; gap:.4rem; margin-top:1rem; }
+.guide-share label,.guide-share textarea { display:block; width:100%; }
+.guide-share textarea { background:white; padding:1rem; border:1px solid; }
+
+.grade-idea{padding:.7rem 0;border-bottom:1px solid #ddd6eb}.grade-idea summary{font-weight:600;cursor:pointer}.grade-idea p{margin:.5rem 0}

@@ -2,6 +2,7 @@
 
 import { prisma } from "@/lib/db";
 import { isValidEmail, threadKeyOf } from "@/lib/inbox";
+import { findGuide } from "@/lib/activity-guides";
 import { SALES } from "@/lib/public-site";
 import { clientIp } from "@/lib/request";
 import { rateLimit } from "@/lib/rate-limit";
@@ -17,11 +18,12 @@ export async function sendInquiry(_: FormState, form: FormData): Promise<FormSta
   const band = form.get("gradeBand");
   const grade = band === "primary" ? "יסודי · א׳–ו׳" : band === "secondary" ? "חטיבה ותיכון · ז׳–י״ב" : "";
   const text = grade ? `שכבת גיל: ${grade}\n\n${message}` : message;
-  const subject = "פנייה מהאתר להקמת מרחב כיתתי";
+  const guide = findGuide(form.get("activity"));
+  const subject = guide ? `בקשת הצעה מהאתר · ${guide.occasion}` : "פנייה מהאתר להקמת מרחב כיתתי";
   try {
     await prisma.inboxMessage.create({ data: {
       direction: "IN", threadKey: threadKeyOf(email, subject), fromAddr: email,
-      toAddr: SALES.toLowerCase(), subject, text, isRead: false,
+      toAddr: SALES.toLowerCase(), salesTopic: guide?.slug ?? "general", subject, text, isRead: false,
     } });
   } catch {
     return { error: "הפנייה לא נשמרה. אפשר לנסות שוב או לכתוב אלינו ישירות במייל." };
