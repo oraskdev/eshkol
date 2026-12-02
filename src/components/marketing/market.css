@@ -1,4 +1,18 @@
-.market { --navy:#172b4c; --blue:#253fba; --paper:#fffaf1; background:var(--paper); color:var(--navy); font-family:var(--font-sans); }
+.market {
+  --navy:#221b46;
+  --blue:#43227c;
+  color:var(--navy);
+  font-family:var(--font-sans);
+  min-height:100svh;
+  background-color:#cbb6f6;
+  background-image:
+    radial-gradient(ellipse at 0% 5%, #ffcc7e 0%, transparent 44%),
+    radial-gradient(ellipse at 96% 12%, #efa5da 0%, transparent 48%),
+    radial-gradient(ellipse at 8% 92%, #8bddff 0%, transparent 53%),
+    linear-gradient(150deg,#ddbbff,#c3baf4 49%,#9fe4dc);
+  background-size:100% 100%;
+  background-repeat:no-repeat;
+}
 .market :is(h1,h2,h3) { font-family:inherit; line-height:1.09; text-wrap:balance; font-weight:750; letter-spacing:-.04em; }
 .market :is(a,button,input,textarea):focus-visible { outline:3px solid #b54a09; outline-offset:4px; }
 .market-bar,.market-contact,.market-footer { max-width:76rem; margin-inline:auto; padding-inline:clamp(1.2rem,5vw,4rem); }

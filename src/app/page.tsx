@@ -11,7 +11,7 @@ import { sendInquiry } from "./sales-actions";
 export const metadata = publicMetadata(
   "/", "אפליקציה אישית לכיתה א׳–י״ב לוועדי הורים | KitaAlef",
   "אפליקציה אישית לכיתות א׳–י״ב. לכל ילד פרופיל על שמו, התקדמות אישית ובחירה אילו מדליות לשתף עם הכיתה. גלו משחקים, סיפורים וכלי AI וקבלו הצעה לוועד.",
-  { url: SITE + "/kita-prism.webp", width: 1100, height: 1100, alt: "האות K מזכוכית סגולה ותכולה" },
+  { url: SITE + "/class-islands.webp", width: 1600, height: 1000, alt: "מפת הרפתקאות עם אי אוצרות, פארק דינוזאורים ותחנת חלל" },
 );
 
 export default async function Landing({ searchParams }: { searchParams: Promise<{ activity?: string }> }) {
@@ -30,10 +30,9 @@ export default async function Landing({ searchParams }: { searchParams: Promise<
       <div className="class-home showcase">
         <section className="showcase-hero">
           <div className="hero-visual">
-            <img src="/kita-prism.webp" width="1100" height="1100" fetchPriority="high" alt="האות K מזכוכית מוארת בגוני סגול ותכלת" />
+            <img src="/class-islands.webp" width="1600" height="1000" fetchPriority="high" alt="שביל מנוקד בים טורקיז מחבר בין אי האוצרות, פארק הדינוזאורים ותחנת החלל" />
             <span className="studio-watermark" dir="ltr" aria-hidden="true">KitaAlef</span>
           </div>
-          <div className="prism-grid" aria-hidden="true" />
           <div className="hero-inner">
             <p className="folio-label">אפליקציה אישית לכיתות א׳–י״ב</p>
             <h1>כיתה אחת.<br /><em>עולם לכל ילד.</em></h1>
