@@ -1,3 +1,4 @@
+import { LiveRefresh } from "./LiveRefresh";
 import Link from "next/link";
 import { requireZone } from "@/lib/auth/session";
 import { visitorStats } from "@/lib/services/visitor-stats";
@@ -7,8 +8,8 @@ import { Metric, Panel } from "@/components/staff/StaffShell";
 export const metadata = { title: "מבקרים" };
 export const dynamic = "force-dynamic";
 
-const RANGES = [[1, "היום"], [7, "7 ימים"], [30, "30 ימים"], [90, "90 ימים"]] as const;
-const AUD: Record<string, string> = { anon: "אורחים (לא מחוברים)", PARENT: "הורים / ילדים", TEACHER: "מורים", ADMIN: "מנהלים" };
+const RANGES = [[1, "24 שעות"], [7, "7 ימים"], [30, "30 ימים"], [90, "90 ימים"]] as const;
+const AUD: Record<string, string> = { public: "ביקורים באתר הציבורי", anon: "אורחים (לא מחוברים)", PARENT: "הורים / ילדים", TEACHER: "מורים", ADMIN: "מנהלים" };
 const DEV: Record<string, string> = { mobile: "📱 טלפון", tablet: "📟 טאבלט", desktop: "💻 מחשב" };
 
 function Bars({ rows, total, color = "#7c3aed" }: { rows: { name: string; count: number }[]; total: number; color?: string }) {
@@ -35,19 +36,21 @@ export default async function VisitorsPage({ searchParams }: { searchParams: Pro
   return (
     <div className="flex flex-col gap-4">
       <div className="flex flex-wrap items-center justify-between gap-2">
-        <h1 className="text-3xl font-bold text-grape-800">👣 מבקרים באתר</h1>
+        <h1 className="text-3xl font-bold text-grape-800">תנועה באתר הציבורי</h1>
         <div className="flex gap-1">
           {RANGES.map(([n, label]) => (
             <Link key={n} href={`/admin/visitors?d=${n}`} className={`chip ${n === days ? "bg-grape-500! text-white" : ""}`}>{label}</Link>
           ))}
         </div>
       </div>
+      <LiveRefresh updated={new Intl.DateTimeFormat("he-IL",{timeZone:"Asia/Jerusalem",hour:"2-digit",minute:"2-digit",second:"2-digit"}).format(new Date())} />
       <div className="grid grid-cols-2 gap-3 md:grid-cols-4">
-        <Metric emoji="🟢" label="באתר עכשיו" value={s.live} hint="5 הדקות האחרונות" />
-        <Metric emoji="🧑‍🤝‍🧑" label="מבקרים ייחודיים" value={s.uniques} hint={`ב־${days === 1 ? "24 השעות האחרונות" : days + " הימים האחרונים"}`} />
+        <Metric emoji="🟢" label="באתר עכשיו" value={s.live} hint="מבקרים שנתנו הסכמה עם אות פעילות בחמש הדקות האחרונות" />
+        <Metric emoji="🧑‍🤝‍🧑" label="סכום מבקרים יומיים (אומדן)" value={s.uniques} hint={`ב־${days === 1 ? "24 השעות האחרונות" : days + " הימים האחרונים"}`} />
         <Metric emoji="📄" label="צפיות בדפים" value={s.views} />
-        <Metric emoji="📊" label="דפים למבקר" value={s.uniques ? (s.views / s.uniques).toFixed(1) : "0"} />
+        <Metric emoji="📊" label="צפיות למבקר יומי" value={s.uniques ? (s.views / s.uniques).toFixed(1) : "0"} />
       </div>
+      <Panel title="באילו דפים מבקרים עכשיו"><Bars rows={s.active} total={s.live} /></Panel>
       <Panel title="צפיות ומבקרים לפי יום">
         {s.byDay.length === 0 ? <p className="text-ink/60">עוד אין ביקורים בטווח הזה.</p> : (
           <>
@@ -91,7 +94,7 @@ export default async function VisitorsPage({ searchParams }: { searchParams: Pro
           </table>
         </div>
       </Panel>
-      <p className="text-sm text-ink/60">🔒 המדידה פנימית ואנונימית: בלי עוגיות, בלי כלי מעקב חיצוניים ובלי שמירת כתובות IP. מבקר מזוהה בקוד חד־כיווני שמתחלף כל יום, כך שאי אפשר לעקוב אחרי אדם לאורך זמן. לא נרשם איזה ילד/ה או הורה צפה בדף.</p>
+      <p className="text-sm text-ink/60">הדוח מציג דפים ציבוריים. המדידה החדשה כוללת רק מי שאישר אותה. אומדן המבקרים מבוסס על מזהה יומי מתחלף. רענון אות הפעילות אינו נספר כצפייה נוספת.</p>
     </div>
   );
 }

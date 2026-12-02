@@ -11,7 +11,7 @@ const NAV = [
   { href: "/admin/content", label: "תוכן ומשחקים", emoji: "📚" },
   { href: "/admin/ai", label: "כלי AI", emoji: "✨" },
   { href: "/admin/analytics", label: "נתונים ומשתמשים", emoji: "📈" },
-  { href: "/admin/visitors", label: "מבקרים", emoji: "👣" },
+  { href: "/admin/visitors", label: "תנועה באתר · חי", emoji: "👣" },
   { href: "/admin/inbox", label: "דואר", emoji: "📬" },
   { href: "/admin/settings", label: "מיתוג והגדרות", emoji: "🎨" },
   { href: "/admin/privacy", label: "פרטיות ומחיקה", emoji: "🛡️" },

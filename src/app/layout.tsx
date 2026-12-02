@@ -4,6 +4,8 @@ import { SITE } from "@/lib/public-site";
 import { SoundProvider } from "@/components/ui/sound";
 import { ServiceWorkerRegister } from "@/components/ui/pwa";
 import { NikudProvider } from "@/components/ui/nikud";
+import { SitePreferences } from "@/components/ui/SitePreferences";
+import "./preferences.css";
 import { PageTracker } from "@/components/ui/PageTracker";
 
 export const dynamic = "force-dynamic";
@@ -18,7 +20,7 @@ export const metadata: Metadata = {
 };
 
 export const viewport: Viewport = {
-  themeColor: "#6525d3",
+  themeColor: "#161631",
   width: "device-width",
   initialScale: 1,
   viewportFit: "cover",
@@ -34,6 +36,7 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
           </SoundProvider>
         </NikudProvider>
         <ServiceWorkerRegister />
+        <SitePreferences />
         <PageTracker />
       </body>
     </html>

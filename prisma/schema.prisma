@@ -648,3 +648,10 @@ model InboxMessage {
   @@index([threadKey, createdAt])
   @@index([createdAt])
 }
+
+model VisitorPresence {
+  visitor  String   @id
+  path     String
+  lastSeen DateTime
+  @@index([lastSeen])
+}

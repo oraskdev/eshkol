@@ -24,8 +24,10 @@ export default async function ActivityGuide({ params }: Props) {
       { "@type": "ListItem", position: 1, name: "רעיונות לוועד הכיתה", item: SITE + "/class-committee-ideas" },
       { "@type": "ListItem", position: 2, name: guide.occasion, item: url },
     ] };
+  const article = { "@context": "https://schema.org", "@type":"Article", headline:guide.title, description:guide.description,
+    inLanguage:"he", mainEntityOfPage:url, image:SITE + coverPath(guide), author:{ "@type":"Organization", name:"KitaAlef", url:SITE } };
   return <SiteFrame><article className="market-article activity-guide">
-    <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(breadcrumbs) }} />
+    <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify([breadcrumbs, article]) }} />
     <Link href="/class-committee-ideas">לכל הרעיונות לוועד הכיתה</Link>
     <h1>{guide.title}</h1><p className="market-lead">{guide.description}</p>
     <img className="guide-cover" src={coverPath(guide)} width="1200" height="630" alt={guide.sample + " — " + guide.cover} />

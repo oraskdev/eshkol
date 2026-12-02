@@ -1,19 +1,32 @@
 "use client";
-
 import { useEffect, useRef } from "react";
 import { usePathname } from "next/navigation";
+import { PUBLIC_PATHS } from "@/lib/public-site";
+import { consentEvent, readTrafficChoice } from "@/lib/site-preferences";
 
-/** Reports page views to the internal, cookie-less visitors panel. */
+/** A visible, opted-in public page keeps presence alive without adding page views. */
 export function PageTracker() {
   const path = usePathname();
-  const first = useRef(true);
+  const firstPath = useRef(path);
+  const leftEntry = useRef(false);
   useEffect(() => {
-    const ref = first.current ? document.referrer : "";
-    first.current = false;
-    const body = JSON.stringify({ path, ref });
-    try {
-      fetch("/api/track", { method: "POST", headers: { "Content-Type": "application/json" }, body, keepalive: true }).catch(() => {});
-    } catch {}
+    if (path !== firstPath.current) leftEntry.current = true;
+    if (!PUBLIC_PATHS.includes(path)) return;
+    let viewed = false;
+    function report() {
+      if (readTrafficChoice() !== "allow") { viewed = false; return; }
+      if (document.visibilityState !== "visible") return;
+      const kind = viewed ? "presence" : "view";
+      viewed = true;
+      let ref = "";
+      try { if (!leftEntry.current && kind === "view" && document.referrer) ref = new URL(document.referrer).origin; } catch {}
+      fetch("/api/track", { method:"POST", headers:{"Content-Type":"application/json"}, body:JSON.stringify({path,kind,ref}), keepalive:true }).catch(() => {});
+    }
+    report();
+    const timer = window.setInterval(report, 60_000);
+    document.addEventListener("visibilitychange",report);
+    window.addEventListener(consentEvent,report);
+    return () => {window.clearInterval(timer); document.removeEventListener("visibilitychange",report); window.removeEventListener(consentEvent,report);};
   }, [path]);
   return null;
 }

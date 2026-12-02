@@ -208,11 +208,11 @@ switched on/off at any time in the parent settings.
   (on by default), manage missions, announcements, celebrations, and her own greeting/avatar (all off
   by default). The switches are enforced in the server actions, not only hidden in the UI. The teacher
   never has access to photos, invite codes, branding, accounts, the inbox or analytics.
-- **Visitors panel** (*Admin → מבקרים*). Internal, cookie-less page-view analytics: live visitors,
-  unique visitors, views per day, top pages, referrers, devices, countries, guests vs. signed-in roles.
-  No IP address is stored — a visitor is a one-way hash of day + IP + browser + server secret, so it
-  rotates daily and cannot be reversed. Paths are stripped of query strings and record ids; bots are
-  ignored; raw rows are kept for about six months.
+- **Website traffic** (Admin → תנועה באתר · חי). Optional first-party analytics for the public website.
+  A choice cookie remembers consent for 180 days. With consent, a visible tab sends a heartbeat each minute.
+  The panel refreshes every 30 seconds and counts active visitors over five minutes. Heartbeats do not add page views.
+  Historical reports show public paths, daily visitor estimates, devices, countries and external referring hosts.
+  Visitor codes rotate daily. No raw IP address is stored in either analytics table. Marketing analytics exclude classroom paths.
 - **Inbox** (*Admin → דואר*). Website inquiries go directly to the inbox under Sales@kitaalef.com. Replies to sales inquiries use the KitaAlef display name. Mail sent to any address at the class domain is delivered by a signed
   Resend `email.received` webhook to `/api/webhooks/resend`, stored, threaded by sender + subject, and
   can be answered or composed from the app (replies go out from the address that was written to, with
@@ -298,7 +298,7 @@ Google never creates an account on its own: a Google identity either matches an 
   are same-origin only (Next.js verifies `Origin`), which covers CSRF.
 - **Rate limits** on login, invite entry, sign-up, the grown-up gate and nikud; invite codes also
   lock themselves in the database.
-- **Search visibility.** The sitemap lists the public home, about, committee ideas and activity guide pages. Account and classroom routes carry `X-Robots-Tag: noindex`.
+- **Search visibility.** The sitemap lists public marketing pages, activity guides, accessibility and cookie notices. Account and classroom routes carry `X-Robots-Tag: noindex`.
 - **Internal analytics only.** `ActivityLog` (logins, games, stories, missions) and a 60-second
   heartbeat for "online now". No third-party trackers or scripts.
 - **Deletion.** Parents can delete the photo instantly or request photo-only / full deletion. Full

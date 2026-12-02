@@ -3,7 +3,8 @@ import { guides, guidePath, coverPath } from "./activity-guides";
 
 export const SITE = "https://kitaalef.com";
 export const SALES = "Sales@kitaalef.com";
-export const PUBLIC_PATHS = ["/", "/about", "/class-committee-ideas", ...guides.map(guidePath)];
+export const OPERATOR = "כיתה אלף קום";
+export const PUBLIC_PATHS = ["/", "/about", "/class-committee-ideas", "/accessibility", "/cookies", ...guides.map(guidePath)];
 
 export const COVER_PATHS = guides.map(coverPath);
 

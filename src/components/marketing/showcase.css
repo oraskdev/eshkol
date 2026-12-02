@@ -113,3 +113,18 @@
   .showcase *, .showcase *::before { animation:none!important; transition:none!important; }
   .showcase .demo-shell { transform:none; }
 }
+.showcase-hero { background:#101124; }
+.hero-visual::after { background:linear-gradient(90deg,transparent 46%,#101124 100%); }
+.market .showcase-hero h1 em { color:#bcd9ff; background:linear-gradient(105deg,#86f5eb,#b1b8ff 55%,#f1bcff); background-clip:text; -webkit-text-fill-color:transparent; }
+.prism-grid { pointer-events:none; position:absolute; inset:auto 0 0 35%; height:28%; z-index:-1; opacity:.28; background:repeating-linear-gradient(90deg,transparent 0 79px,#8576ac 80px 81px),repeating-linear-gradient(0deg,transparent 0 30px,#8576ac 31px 32px); transform:perspective(220px) rotateX(56deg); transform-origin:bottom; mask-image:linear-gradient(0deg,black,transparent); }
+@media (prefers-reduced-motion:no-preference) {
+  .hero-inner { animation:prism-arrive .7s ease-out both; }
+  @keyframes prism-arrive { from { opacity:.5; transform:translateY(.8rem); } }
+  @supports (animation-timeline:view()) {
+    .prism-grid { animation:prism-travel linear both; animation-timeline:--hero; animation-range:exit 0% exit 100%; }
+    @keyframes prism-travel { to { background-position:0 45px; opacity:.55; } }
+  }
+  .showcase .occasion-grid a img { transition:transform .35s ease; }
+  .showcase .occasion-grid a:is(:hover,:focus-visible) img { transform:translateY(-.3rem); }
+}
+@media (max-width:700px) { .hero-visual::after { background:linear-gradient(to bottom,#101124,transparent 22%); } .prism-grid { display:none; } }

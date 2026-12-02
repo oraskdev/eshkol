@@ -151,11 +151,10 @@ export function NikudToggle({ floating = false, compact = false }: { floating?: 
       aria-pressed={on}
       data-no-nikud
       title={on ? "עם ניקוד — לחצו לכיבוי" : "בלי ניקוד — לחצו להפעלה"}
-      aria-label={on ? "כיבוי ניקוד" : "הפעלת ניקוד"}
       className={`chip no-print cursor-pointer ${on ? "bg-grape-500! text-white" : ""} ${floating ? "fixed bottom-3 left-3 z-50" : ""}`}
     >
-      <span className="font-display text-lg leading-none">{on ? "אָ" : "א"}</span>
-      {!compact && <span className="text-xs">{on ? "ניקוד" : "בלי ניקוד"}</span>}
+      <span className="font-display text-lg leading-none">{on ? "אָ" : "א"}</span>{" "}
+      <span className={compact ? "sr-only" : "text-xs"}>{on ? "ניקוד" : "בלי ניקוד"}</span>
     </button>
   );
 }

@@ -1,6 +1,6 @@
 /* ESHKOL A1 service worker — app-shell caching with an offline fallback.
    Private pages and API responses are never cached. */
-const VERSION = "eshkol-v1";
+const VERSION = "kitaalef-v2";
 const SHELL = ["/offline", "/icons/icon-192.png", "/icons/icon-512.png"];
 
 self.addEventListener("install", (event) => {

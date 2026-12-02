@@ -5,13 +5,13 @@ import { SiteFrame } from "@/components/marketing/SiteFrame";
 import { GuideLinks } from "@/components/marketing/GuideLinks";
 import { findGuide, guides } from "@/lib/activity-guides";
 import { ActionForm } from "@/components/ui/ActionForm";
-import { publicMetadata, SALES, SITE } from "@/lib/public-site";
+import { publicMetadata, SALES, SITE, OPERATOR } from "@/lib/public-site";
 import { sendInquiry } from "./sales-actions";
 
 export const metadata = publicMetadata(
-  "/", "אפליקציה אישית לכיתה א׳–י״ב | KitaAlef",
+  "/", "אפליקציה אישית לכיתה א׳–י״ב לוועדי הורים | KitaAlef",
   "אפליקציה אישית לכיתות א׳–י״ב. לכל ילד פרופיל על שמו, התקדמות אישית ובחירה אילו מדליות לשתף עם הכיתה. גלו משחקים, סיפורים וכלי AI וקבלו הצעה לוועד.",
-  { url: SITE + "/class-medal.webp", width: 1000, height: 1000, alt: "מדליית כוכב כתומה וסרט סגול" },
+  { url: SITE + "/kita-prism.webp", width: 1100, height: 1100, alt: "האות K מזכוכית סגולה ותכולה" },
 );
 
 export default async function Landing({ searchParams }: { searchParams: Promise<{ activity?: string }> }) {
@@ -19,19 +19,25 @@ export default async function Landing({ searchParams }: { searchParams: Promise<
   return (
     <SiteFrame>
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify({
-        "@context": "https://schema.org", "@type": "Organization", name: "KitaAlef", url: SITE, email: SALES,
-        contactPoint: { "@type": "ContactPoint", contactType: "sales", email: SALES, availableLanguage: "he" },
+        "@context": "https://schema.org", "@graph": [
+          { "@type": "Organization", "@id": SITE + "/#organization", name: "KitaAlef", legalName: OPERATOR, url: SITE, email: SALES,
+            logo: SITE + "/icons/icon-512.png", contactPoint: { "@type": "ContactPoint", contactType: "sales", email: SALES, availableLanguage: "he" } },
+          { "@type": "WebSite", "@id": SITE + "/#website", name: "KitaAlef", inLanguage: "he", url: SITE, publisher: { "@id": SITE + "/#organization" } },
+          { "@type": "Service", name: "אפליקציה אישית לכיתה לוועדי הורים", serviceType: "מרחב כיתתי דיגיטלי", areaServed: "IL",
+            url: SITE, provider: { "@id": SITE + "/#organization" }, audience: { "@type": "Audience", audienceType: "ועדי כיתה וצוותי חינוך" } },
+        ],
       }) }} />
       <div className="class-home showcase">
         <section className="showcase-hero">
           <div className="hero-visual">
-            <img src="/class-medal.webp" width="1000" height="1000" fetchPriority="high" alt="מדליה בצורת כוכב כתום עם סרט סגול" />
+            <img src="/kita-prism.webp" width="1100" height="1100" fetchPriority="high" alt="האות K מזכוכית מוארת בגוני סגול ותכלת" />
             <span className="studio-watermark" dir="ltr" aria-hidden="true">KitaAlef</span>
           </div>
+          <div className="prism-grid" aria-hidden="true" />
           <div className="hero-inner">
             <p className="folio-label">אפליקציה אישית לכיתות א׳–י״ב</p>
             <h1>כיתה אחת.<br /><em>עולם לכל ילד.</em></h1>
-            <p className="hero-summary">פרופיל על השם שלהם. מדליות שהם הרוויחו. ובחירה אחת שהיא לגמרי שלהם — איזה הישג לשתף עם החברים בכיתה.</p>
+            <p className="hero-summary">אפליקציה לוועד הכיתה עם פרופיל על השם שלהם. מדליות שהם הרוויחו. ובחירה אחת שהיא לגמרי שלהם — איזה הישג לשתף עם החברים בכיתה.</p>
             <div className="hero-actions"><a href="#personal" className="hero-primary">הציצו לפרופיל <span aria-hidden>↓</span></a>
               <a href="#contact">לקבלת הצעה לכיתה ←</a></div>
           </div>
@@ -103,6 +109,7 @@ export default async function Landing({ searchParams }: { searchParams: Promise<
             <label>למי מיועד המרחב?<select key={selected?.slug ?? "general"} name="gradeBand" defaultValue={selected?.band ?? ""}><option value="">בחרו שכבת גיל (לא חובה)</option><option value="primary">יסודי · א׳–ו׳</option><option value="secondary">חטיבה ותיכון · ז׳–י״ב</option></select></label>
             <label>לאיזה אירוע תרצו הצעה?<select key={selected?.slug ?? "general"} name="activity" defaultValue={selected?.slug ?? ""}><option value="">מרחב כיתתי או רעיון אחר</option>{guides.map((g) => <option key={g.slug} value={g.slug}>{g.occasion}</option>)}</select></label>
             <label>מה תרצו לעשות בכיתה?<textarea name="message" rows={3} required maxLength={3000} placeholder="למשל, גיליון סיום שכיתת י״ב תכתוב יחד" /></label>
+            <p className="text-sm">מסירת הפרטים לכיתה אלף קום היא לבחירתכם. האימייל וההודעה יגיעו לצוות כדי שנוכל להשיב ולהכין הצעה. ללא כתובת לא נוכל לחזור במייל. ניתן לבקש עיון ותיקון. <Link className="underline" href="/privacy">מדיניות פרטיות ופרטי קשר</Link></p>
             <label hidden aria-hidden="true">אתר<input name="website" tabIndex={-1} autoComplete="off" /></label>
           </ActionForm>
         </section>
