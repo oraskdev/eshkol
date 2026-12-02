@@ -79,6 +79,29 @@ async function periodReport(campaign){
     }catch{/* Optional dimensions depend on the production migrations. */}
   }
 
+
+  const search={basis:"Visitor identifiers rotate at midnight in Israel. The period count uses rotating identifiers. Daily charts use UTC.",visitorLabel:"Measured visitor IDs"};
+  const details={
+    "daily": "SELECT to_char(\"createdAt\"::timestamptz AT TIME ZONE 'UTC','YYYY-MM-DD') AS day,count(distinct visitor)::int AS visitors,count(*)::int AS pageviews FROM \"PageView\" WHERE (path IN ('/','/about','/class-committee-ideas','/accessibility','/cookies') OR path LIKE '/activities/%') AND \"createdAt\" >= $1::timestamptz AND \"createdAt\" < $2::timestamptz GROUP BY 1 ORDER BY 1",
+    "pages": "SELECT CASE WHEN path='/' THEN '/' WHEN split_part(path,'/',2) IN ('about','pricing','login','signup','register','blog','news','activities','map','contact','guides','events') THEN '/'||split_part(path,'/',2) ELSE 'Other pages' END AS label,count(distinct visitor)::int AS visitors,count(*)::int AS pageviews FROM \"PageView\" WHERE (path IN ('/','/about','/class-committee-ideas','/accessibility','/cookies') OR path LIKE '/activities/%') AND \"createdAt\" >= $1::timestamptz AND \"createdAt\" < $2::timestamptz GROUP BY 1 ORDER BY pageviews DESC",
+    "channels": "SELECT CASE WHEN lower(coalesce('','')) IN ('chatgpt','openai','chatgpt.com','perplexity','perplexity.ai','claude','gemini','copilot') OR lower(split_part(split_part(regexp_replace(coalesce(referrer,''),'^https?://','','i'), '/',1),':',1)) ~ '(^|[.])(chatgpt[.]com|openai[.]com|perplexity[.]ai|claude[.]ai|gemini[.]google[.]com|copilot[.]microsoft[.]com)$' THEN 'AI assistants' WHEN lower(coalesce('','')) IN ('google','bing','duckduckgo','yandex') OR lower(split_part(split_part(regexp_replace(coalesce(referrer,''),'^https?://','','i'), '/',1),':',1)) ~ '(^|[.])(google[.](com|co[.]uk|co[.]il|ae|de|fr)|bing[.]com|duckduckgo[.]com|search[.]yahoo[.]com|yandex[.]ru)$' THEN 'Search referrals' WHEN coalesce('','')<>'' OR coalesce(referrer,'')<>'' THEN 'Other referrals or tags' ELSE 'Direct / unknown' END AS label,count(distinct visitor)::int AS visitors,count(*)::int AS pageviews FROM \"PageView\" WHERE (path IN ('/','/about','/class-committee-ideas','/accessibility','/cookies') OR path LIKE '/activities/%') AND \"createdAt\" >= $1::timestamptz AND \"createdAt\" < $2::timestamptz GROUP BY 1 ORDER BY pageviews DESC",
+    "totals": "SELECT count(distinct visitor)::int AS visitors,count(*)::int AS pageviews FROM \"PageView\" WHERE (path IN ('/','/about','/class-committee-ideas','/accessibility','/cookies') OR path LIKE '/activities/%') AND \"createdAt\" >= $1::timestamptz AND \"createdAt\" < $2::timestamptz"
+};
+  await Promise.all(Object.entries(details).map(async ([kind,sql])=>{
+    try {
+      const rows=await read(sql,start,end);
+      if(kind==='totals')Object.assign(search,rows[0]);
+      else if(kind==='daily'){
+        const byDay=new Map(rows.map(r=>[r.day,r]));
+        search.daily=Array.from({length:Math.round((end-start)/day)},(_,i)=>{
+          const date=iso(start+i*day).slice(0,10);
+          return byDay.get(date) || {day:date,visitors:0,pageviews:0};
+        });
+      }else search[kind]=rows;
+    }catch{/* Only publish dimensions that the database measured. */}
+  }));
+  if(search.channels)search.assistantVisitors=Number(search.channels.find(r=>r.label==='AI assistants')?.visitors ?? 0);
+  report.search=search;
   if(report.signups==null && report.visitors==null)throw Error('No observations');
   return report;
 }
