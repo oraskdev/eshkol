@@ -1,12 +1,12 @@
 import { verify } from 'node:crypto';
 const APPLICATION = "eshkol-a1";
 const PUBLIC_KEY = "-----BEGIN PUBLIC KEY-----\nMIIBIjANBgkqhkiG9w0BAQEFAAOCAQ8AMIIBCgKCAQEAx9kbEwoHSAtMqKg/nO3G\ntmMLMnYFoJxEHw7v6dXSS41S0wno1LZFhmpzHFmYdOq2x4ElRVjunjPGchPpSKFB\nkyIOSrBvuKSK5FHVIwD9rBPxxN4skjl+JHazT1e7Zdx1kpxwtSErYC0SkhkTKt22\nlkcxJ1mmCo4knTSL4jn4ggrbJ6Gm24/ujUzDqVNL6xHLPcITv+XXQywS4e0MWZar\nnvzGIlzQqYq1qK5bHpnNEmHkGIcbG1uJ3TE5nzeIK+7wwb9h9ggx1wUR2J95vyks\ni/ao0Nfs07s7v4z02BI93yepal9ImHRVtCC8Y9rjQk01LMxawtTc9XojlVs9BF2q\npwIDAQAB\n-----END PUBLIC KEY-----\n";
-function authorized(request) {
+function authorized(request,campaign) {
   const timestamp = request.headers.get('x-pulse-time') ?? '';
   const signature = request.headers.get('x-pulse-signature') ?? '';
   if (!/^\d{10}$/.test(timestamp) || !/^[A-Za-z0-9+/=]{344}$/.test(signature)) return false;
   if (Math.abs(Date.now() / 1000 - Number(timestamp)) > 60) return false;
-  return verify('RSA-SHA256', Buffer.from('portfolio-pulse/v1:' + APPLICATION + ':' + timestamp), PUBLIC_KEY, Buffer.from(signature, 'base64'));
+  return verify('RSA-SHA256', Buffer.from((campaign ? 'mystats/campaigns/v1:' + APPLICATION + ':' + campaign : 'portfolio-pulse/v1:' + APPLICATION) + ':' + timestamp), PUBLIC_KEY, Buffer.from(signature, 'base64'));
 }
 import { prisma } from '@/lib/db';
 async function query(text) { return await prisma.$queryRawUnsafe(text); }
@@ -43,9 +43,51 @@ async function readReport() {
 export const runtime = 'nodejs';
 export const dynamic = 'force-dynamic';
 const headers = { 'Cache-Control': 'private, no-store' };
+
+const periodQueries={
+  "signups": "SELECT count(*)::int AS n FROM \"User\" WHERE \"createdAt\" < $2::timestamptz AND \"createdAt\" >= $1::timestamptz",
+  "visitors": "SELECT count(DISTINCT visitor)::int AS n FROM \"PageView\" WHERE (path IN ('/','/about','/class-committee-ideas','/accessibility','/cookies') OR path LIKE '/activities/%') AND \"createdAt\" >= $1::timestamptz AND \"createdAt\" < $2::timestamptz",
+  "pageviews": "SELECT count(*)::int AS n FROM \"PageView\" WHERE (path IN ('/','/about','/class-committee-ideas','/accessibility','/cookies') OR path LIKE '/activities/%') AND \"createdAt\" >= $1::timestamptz AND \"createdAt\" < $2::timestamptz",
+  "channels": "SELECT CASE WHEN nullif(referrer,'') IS NULL THEN 'Direct / unknown' ELSE 'Referred' END AS label, count(*)::int AS n FROM \"PageView\" WHERE (path IN ('/','/about','/class-committee-ideas','/accessibility','/cookies') OR path LIKE '/activities/%') AND \"createdAt\" >= $1::timestamptz AND \"createdAt\" < $2::timestamptz GROUP BY 1 ORDER BY n DESC, label LIMIT 20",
+  "entries": "SELECT CASE WHEN path = '/' THEN '/' WHEN split_part(path,'/',2) ~ '^[a-z][a-z-]{0,38}$' THEN '/'||split_part(path,'/',2) ELSE '/other' END AS label, count(*)::int AS n FROM (SELECT DISTINCT ON (visitor) path FROM \"PageView\" WHERE (path IN ('/','/about','/class-committee-ideas','/accessibility','/cookies') OR path LIKE '/activities/%') AND \"createdAt\" >= $1::timestamptz AND \"createdAt\" < $2::timestamptz ORDER BY visitor, \"createdAt\", id) x WHERE TRUE GROUP BY 1 ORDER BY n DESC, label LIMIT 20"
+};
+async function periodReport(campaign){
+  const [range,first,last]=campaign.split('.');
+  const today=new Date();today.setUTCHours(0,0,0,0);
+  const day=86400000;
+  const length={today:1,yesterday:1,'7d':7,'30d':30,'90d':90}[range];
+  const custom=/^custom\.\d{4}-\d{2}-\d{2}\.\d{4}-\d{2}-\d{2}$/.test(campaign);
+  if(!custom && (!length || campaign!==range))throw Error('Invalid range');
+  const end=custom?Date.parse(last)+day:today.getTime()+(range==='yesterday'?0:day);
+  const start=custom?Date.parse(first):end-length*day;
+  if(!(end>start && end-start<=90*day && end<=today.getTime()+day))throw Error('Invalid range');
+  const iso=t=>new Date(t).toISOString();
+  const prev=start-(end-start);
+  const report={asOf:new Date().toISOString(),timezone:'UTC',from:iso(start).slice(0,10),to:iso(end-day).slice(0,10),prevFrom:iso(prev).slice(0,10),prevTo:iso(start-day).slice(0,10),channelBasis:"Public pageviews by referrer availability, selected period"};
+  const read=async(sql,a,b)=>prisma.$queryRawUnsafe(sql,iso(a),iso(b));
+  for(const [key,sql] of Object.entries(periodQueries)){
+    try{
+      const rows=await read(sql,start,end);
+      if(key==='channels'||key==='entries')report[key]=rows.map(r=>({label:String(r.label),count:Number(r.n)}));
+      else{
+        report[key]=Number(rows[0].n);
+        if(key==='visitors'||key==='signups'){
+         const previous=await read(sql,prev,start);
+         report[key==='visitors'?'previousVisitors':'previousSignups']=Number(previous[0].n);
+        }
+      }
+    }catch{/* Optional dimensions depend on the production migrations. */}
+  }
+
+  if(report.signups==null && report.visitors==null)throw Error('No observations');
+  return report;
+}
+
 export async function GET(request) {
-  if (!authorized(request)) return Response.json({ error: 'Forbidden' }, { status: 403, headers });
+  const campaign=new URL(request.url).searchParams.get('campaign');
+  if (!authorized(request,campaign)) return Response.json({ error: 'Forbidden' }, { status: 403, headers });
   try {
+    if(campaign)return Response.json({appId:APPLICATION,campaign:await periodReport(campaign)},{headers});
     const report = await readReport();
     return Response.json({ appId: APPLICATION, report }, { headers });
   } catch {
