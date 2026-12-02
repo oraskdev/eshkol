@@ -17,7 +17,7 @@ const nextConfig: NextConfig = {
   async headers() {
     return [
       { source: "/:path*", headers: securityHeaders },
-      ...[...PUBLIC_PATHS, "/sitemap.xml", "/robots.txt", "/class-adventure.webp", "/class-studio.webp", "/class-medal.webp", ...COVER_PATHS].map((source) => ({
+      ...[...PUBLIC_PATHS, "/sitemap.xml", "/robots.txt", "/class-adventure.webp", "/class-studio.webp", "/class-medal.webp", "/kita-prism.webp", "/llms.txt", "/icon.svg", "/icons/:asset*", "/favicon.ico", "/favicon.png", ...COVER_PATHS].map((source) => ({
         source, headers: [{ key: "X-Robots-Tag", value: "index, follow" }],
       })),
       { source: "/sw.js", headers: [{ key: "Cache-Control", value: "no-cache" }] },

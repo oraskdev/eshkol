@@ -1,3 +1,4 @@
+import { Wordmark } from "@/components/brand/Wordmark";
 import Link from "next/link";
 import { NikudToggle } from "@/components/ui/nikud";
 
@@ -6,7 +7,7 @@ export function PublicShell({ title, subtitle, emoji, step, children, wide = fal
   return (
     <main className="bg-world flex min-h-dvh flex-col items-center px-4 py-6">
       <Link href="/" className="mb-5">
-        <span dir="ltr" className="text-2xl font-bold text-grape-800">KitaAlef</span>
+        <Wordmark />
       </Link>
       {step && (
         <ol className="mb-4 flex items-center gap-1.5" aria-label={`שלב ${step} מתוך 6`}>
@@ -25,7 +26,7 @@ export function PublicShell({ title, subtitle, emoji, step, children, wide = fal
       </section>
       <NikudToggle floating />
       <p className="mt-5 text-center text-sm text-ink/55">
-        🔒 מרחב פרטי וסגור למשפחות הכיתה בלבד · <Link href="/privacy" className="underline">פרטיות</Link> · <Link href="/terms" className="underline">תנאים</Link>
+        🔒 מרחב פרטי וסגור למשפחות הכיתה בלבד · <Link href="/privacy" className="underline">פרטיות</Link> · <Link href="/accessibility" className="underline">נגישות</Link> · <Link href="/terms" className="underline">תנאים</Link>
       </p>
     </main>
   );

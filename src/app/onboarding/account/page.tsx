@@ -12,6 +12,7 @@ export default async function AccountPage() {
   return (
     <PublicShell title="חשבון הורה" subtitle="כך תיכנסו בפעמים הבאות" emoji="👨‍👩‍👧" step={3}>
       {googleEnabled() && (<><GoogleButton label="המשך עם Google (הכי מהיר)" /><OrDivider /></>)}
+      <p className="mb-3 text-sm">מסירת פרטי ההורה לכיתה אלף קום נעשית לבחירתכם ונדרשת לפתיחת חשבון, לניהול ההזמנה ולתקשורת עם המשפחה. בלי הפרטים לא ניתן לפתוח חשבון. <a className="underline" href="/privacy">מידע על ספקים, עיון ותיקון ויצירת קשר</a></p>
       <AccountForm />
     </PublicShell>
   );
