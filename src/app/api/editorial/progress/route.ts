@@ -74,6 +74,34 @@ export async function GET() {
     },
     _count: { _all: true },
   });
+  const approvedUnits = await prisma.editorialLearningUnit.findMany({
+    select: { slug: true, proof: true, worksheets: true, updatedAt: true },
+    orderBy: { updatedAt: "desc" },
+  });
+  const printReceipts = approvedUnits
+    .map((row) => {
+      const proof = row.proof as {
+        pdfs?: { slug: string; pages: number; sha256: string }[];
+        blindReview?: string;
+        solutionReview?: string;
+      };
+      const declared = new Set(
+        (row.worksheets as { slug: string }[]).map((w) => w.slug),
+      );
+      const checked = (proof.pdfs ?? []).filter(
+        (p) =>
+          p.pages === 2 &&
+          /^[a-f0-9]{64}$/.test(p.sha256) &&
+          declared.has(p.slug),
+      );
+      return {
+        slug: row.slug,
+        updatedAt: row.updatedAt,
+        checked,
+        reviewed: !!(proof.blindReview && proof.solutionReview),
+      };
+    })
+    .filter((row) => row.reviewed);
   const guides = articles.filter((a) => a.channel === "magazine");
   const paths = new Set([
     ...allPublicPaths(),
@@ -117,6 +145,20 @@ export async function GET() {
       registeredNewsSources: registry.length,
       editorialProviderRequests: used._count,
       editorialExternalProviderUsd: (used._sum.billedMicros ?? 0) / 1e6,
+      independentlyCheckedLearning: {
+        lessons: printReceipts.length,
+        printedWorksheets: printReceipts.reduce(
+          (n, r) => n + r.checked.length,
+          0,
+        ),
+        latest: printReceipts
+          .slice(0, 3)
+          .map((r) => ({
+            lesson: "/learn/" + r.slug,
+            worksheets: r.checked.map((p) => "/worksheets/" + p.slug),
+            updatedAt: r.updatedAt,
+          })),
+      },
       spendingMode:
         "Separate editorial usage ledger with pre-request reservations and campaign and daily ceilings",
       editorialUnsettledReserveUsd: (pending._sum.reservedMicros ?? 0) / 1e6,
