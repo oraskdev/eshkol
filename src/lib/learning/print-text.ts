@@ -1,0 +1,56 @@
+import bidiFactory from "bidi-js";
+
+const bidi = bidiFactory();
+const graphemes = new Intl.Segmenter("he", { granularity: "grapheme" });
+
+function wrappedLines(pdf: PDFKit.PDFDocument, value: string, width: number) {
+  return value.split(/\r?\n/).flatMap((paragraph) => {
+    const lines: string[] = [];
+    let line = "";
+    for (const word of paragraph.trim().split(/\s+/)) {
+      if (line && pdf.widthOfString(line + " " + word) > width) {
+        lines.push(line);
+        line = "";
+      }
+      line = line ? line + " " + word : word;
+    }
+    lines.push(line);
+    return lines;
+  });
+}
+
+// Place grapheme clusters in visual order. PDFKit's default word-by-word shaping
+// reverses Hebrew letters inside each word but leaves the words in English order.
+export function printText(
+  pdf: PDFKit.PDFDocument, value: string, x: number, y: number,
+  options: {width: number; align: "center" | "right"},
+) {
+  if (!/[\u0590-\u05ff]/u.test(value)) return pdf.text(value, x, y, options);
+  const height = pdf.currentLineHeight(true);
+  for (const line of wrappedLines(pdf, value, options.width)) {
+    const levels = bidi.getEmbeddingLevels(line, "rtl");
+    const clusters = [...graphemes.segment(line)];
+    const starts: number[] = [];
+    for (const { index, segment } of clusters) {
+      for (let i = 0; i < segment.length; i++) starts[index + i] = index;
+    }
+    const byStart = new Map(clusters.map(c => [c.index, c.segment]));
+    const visual = [...new Set(bidi.getReorderedIndices(line, levels).map(i => starts[i]))].map(i => {
+      const cluster = byStart.get(i)!;
+      return (levels.levels[i] % 2 && bidi.getMirroredCharacter(cluster)) || cluster;
+    });
+    const widths = visual.map(glyph => pdf.widthOfString(glyph));
+    const remaining = options.width - widths.reduce((sum, w) => sum + w, 0);
+    let left = x + (options.align === "center" ? remaining / 2 : remaining);
+    pdf.markContent("Span", { actual: line });
+    for (const [i, glyph] of visual.entries()) {
+      if (glyph !== " ") pdf.text(glyph, left, y, { lineBreak: false });
+      left += widths[i];
+    }
+    pdf.endMarkedContent();
+    y += height;
+  }
+  pdf.x = x;
+  pdf.y = y;
+  return pdf;
+}
