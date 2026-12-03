@@ -3,15 +3,21 @@
     "/learn/weighted-grade",
     "Weighted mean of two assessment components"
   ],
-  "KW0511": ["/learn/weighted-grade", "Final grade with a percentage weight"],
+  "KW0511": [
+    "/learn/weighted-grade",
+    "Final grade with a percentage weight"
+  ],
   "KW0635": [
     "/calendars",
     "Published Hebrew-stream school breaks with the official source"
   ],
-  "KW0682": ["/learn/garden-lights", "Original Chanukah window craft"],
+  "KW0682": [
+    "/learn/garden-lights",
+    "Original Chanukah window craft"
+  ],
   "KW0752": [
-    "/calendars",
-    "Tel Aviv University periods with the institution link"
+    "/calendars/tau-5787",
+    "Current university-wide semester and exam dates, the January timetable exception and the official source."
   ],
   "KW0753": [
     "/calendars",
@@ -57,7 +63,10 @@
     "/studio/picture-bingo",
     "Subject selection and four real printable boards."
   ],
-  "KW0491": ["/games", "Verified national educational games."],
+  "KW0491": [
+    "/games",
+    "Verified national educational games."
+  ],
   "KW0500": [
     "/magazine/rubric-first",
     "Practical worked example assessing anonymised classroom work."
@@ -117,5 +126,65 @@
   "KW0594": [
     "/ai-helper",
     "The same Hebrew learning assistant serves this intent; no separate keyword page."
+  ],
+  "KW0399": [
+    "/learn/line-trails",
+    "Read the large-to-small trail demonstration, then draw straight, curved and jagged paths."
+  ],
+  "KW0405": [
+    "/learn/name-sounds",
+    "Two initial sounds contrasted aloud with a second object as transfer."
+  ],
+  "KW0410": [
+    "/learn/feeling-cards",
+    "A story pause asks the child to choose an expression and point to a clue."
+  ],
+  "KW0414": [
+    "/learn/garden-week",
+    "Pictorial sequence with a weekly change and order prompt."
+  ],
+  "KW0416": [
+    "/learn/texture-pairs",
+    "Two large, adult-supervised objects and a tactile comparison."
+  ],
+  "KW0443": [
+    "/magazine/task-start",
+    "The child converts an intimidating assignment into an observable first action."
+  ],
+  "KW0445": [
+    "/magazine/shared-desk",
+    "Dividing one work surface and marking which materials each child needs."
+  ],
+  "KW0456": [
+    "/magazine/rainy-menu",
+    "Indoor activity selection and a practical test of the available space."
+  ],
+  "KW0458": [
+    "/magazine/home-english",
+    "Labels for five useful household objects and a recall activity."
+  ],
+  "KW0470": [
+    "/magazine/allowance-sim",
+    "A simulated weekly allowance, a choice and a check against a limited budget."
+  ],
+  "KW0505": [
+    "/magazine/lesson-backwards",
+    "Start from the final observable product and work backward to the lesson."
+  ],
+  "KW0546": [
+    "/magazine/presentation-time",
+    "Allocate time using the actual oral presentation rather than a slide count."
+  ],
+  "KW0548": [
+    "/magazine/flashcard-focus",
+    "One retrieval target per card; check the response before turning it over."
+  ],
+  "KW0623": [
+    "/learn/water-cycle",
+    "Distinguishes evaporation from condensation and completes a water-cycle diagram."
+  ],
+  "KW0641": [
+    "/magazine/read-two-calendars",
+    "Current Hebrew and Gregorian conversion with first/last day and weekly recurrence exercise."
   ]
 }

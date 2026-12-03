@@ -1,3 +1,5 @@
+import { verifyEditionRelease } from "./verify-edition-release";
+import { publishEditions } from "./editions";
 import { publishSkyCandidate } from "./skywatch";
 import { auditPublicLinks } from "./link-audit";
 import { PrismaClient } from "@prisma/client";
@@ -12,6 +14,7 @@ const db = new PrismaClient();
 async function run() {
   do {
     const jobs = [
+      ["editions", () => publishEditions(db)],
       ["research", () => assessOpportunities(db)],
       ["calendar", () => refreshCalendarLab(db)],
       ["replenish", () => replenishHolidays(db)],
@@ -27,6 +30,7 @@ async function run() {
       ],
       ["digest", () => weeklyDigest(db)],
       ["links", () => auditPublicLinks(db)],
+      ["release-crawl", () => verifyEditionRelease(db)],
     ] as const;
     let failed = false;
     for (const [name, job] of jobs) {

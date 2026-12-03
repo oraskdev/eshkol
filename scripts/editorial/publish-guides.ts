@@ -28,6 +28,7 @@ async function publish() {
         else if (
           prior.status === "PUBLISHED" &&
           prior.version !== row.version &&
+          !prior.version.startsWith("edition-") &&
           !edited.has(row.slug)
         )
           await tx.publication.update({ where: { slug: row.slug }, data: row });
