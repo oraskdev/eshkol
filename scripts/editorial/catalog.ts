@@ -3,7 +3,19 @@ import { createHash } from "node:crypto";
 import { categories, type Category } from "../../src/lib/editorial/categories";
 import { findResource } from "../../src/lib/learning/catalog";
 
-export function readCatalog() {
+export function upcomingRows() {
+  return readFileSync("content/magazine/upcoming.tsv", "utf8")
+    .trim()
+    .split(/\r?\n/)
+    .map((line) => {
+      const [category, article] = line.split("\t");
+      if (!Object.hasOwn(categories, category) || !article)
+        throw new Error("Invalid upcoming guide category");
+      return { category, article, slug: article.split("|")[0] };
+    });
+}
+export function readCatalog(includeUpcoming = false) {
+  const queue = includeUpcoming ? upcomingRows() : [];
   const rows = [],
     slugs = new Set<string>(),
     titles = new Set<string>(),
@@ -19,6 +31,11 @@ export function readCatalog() {
       throw new Error(
         category + " expected " + target + " found " + lines.length,
       );
+    lines.push(
+      ...queue
+        .filter((row) => row.category === category)
+        .map((row) => row.article),
+    );
     for (const line of lines) {
       const fields = line.split("|").map((x) => x.trim());
       const [slug, title, intro, method, example, check] = fields;

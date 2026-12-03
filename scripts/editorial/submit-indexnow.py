@@ -1,0 +1,79 @@
+"""Submit up to 100 changed public URLs to Bing. Default mode prints the batch."""
+import argparse
+from collections import deque
+from concurrent.futures import ThreadPoolExecutor
+from html.parser import HTMLParser
+from pathlib import Path
+import json
+import re
+from urllib.request import Request, urlopen
+from xml.etree import ElementTree as ET
+
+SITE = "https://kitaalef.com"
+ROOT = Path(__file__).resolve().parents[2]
+
+
+def get(url):
+    with urlopen(Request(url, headers={"User-Agent": "KitaAlef-Public-QA/1.0"}), timeout=30) as r:
+        if r.geturl() != url or r.status != 200 or "noindex" in r.headers.get("X-Robots-Tag", "").lower():
+            raise ValueError("Page unavailable: " + url)
+        return r.read(2_000_000).decode()
+
+
+class Canonical(HTMLParser):
+    def __init__(self):
+        super().__init__()
+        self.url = ""
+        self.indexable = True
+
+    def handle_starttag(self, tag, attrs):
+        attrs = dict(attrs)
+        if tag == "link" and attrs.get("rel") == "canonical":
+            self.url = attrs.get("href")
+        if tag == "meta" and attrs.get("name") == "robots" and "noindex" in attrs.get("content", "").lower():
+            self.indexable = False
+
+
+def verify(url):
+    page = Canonical()
+    page.feed(get(url))
+    if page.url != url or not page.indexable:
+        raise ValueError("Canonical or robots mismatch: " + url)
+
+
+def batch():
+    urls = [SITE + path for path in ["/", "/magazine", "/news", "/news/editorial", "/custom-apps", "/learn",
+            "/worksheets", "/teachers", "/parents", "/kindergarten", "/students", "/games", "/tools",
+            "/calculators", "/calendars", "/psychometric", "/bagrut", "/ai-helper"]]
+    ns = {"s":"http://www.sitemaps.org/schemas/sitemap/0.9"}
+    lessons = ET.fromstring(get(SITE + "/sitemaps/learning.xml"))
+    urls.extend(loc.text for loc in lessons.findall("s:url/s:loc", ns) if loc.text.startswith(SITE + "/learn/"))
+    files = sorted((ROOT / "content/magazine").glob("*.txt"))
+    urls.extend(SITE + "/magazine/category/" + file.stem for file in files)
+    groups = [deque(SITE + "/magazine/" + line.partition("|")[0] for line in f.read_text().splitlines()) for f in files]
+    while any(groups) and len(urls) < 100:
+        for group in groups:
+            if group and len(urls) < 100:
+                urls.append(group.popleft())
+    return list(dict.fromkeys(urls))
+
+
+if __name__ == "__main__":
+    parser = argparse.ArgumentParser(description=__doc__)
+    parser.add_argument("--submit", action="store_true")
+    args = parser.parse_args()
+    urls = batch()
+    if args.submit:
+        key, = [p.stem for p in (ROOT / "public").glob("*.txt") if re.fullmatch("[a-f0-9]{32}",p.stem)]
+        location = SITE + "/" + key + ".txt"
+        if get(location).strip() != key:
+            raise ValueError("Domain ownership file mismatch")
+        with ThreadPoolExecutor(max_workers=3) as pool:
+            list(pool.map(verify, urls))
+        data = {"host":"kitaalef.com","key":key,"keyLocation":location,"urlList":urls}
+        request = Request("https://www.bing.com/indexnow", data=json.dumps(data).encode(),
+                          headers={"Content-Type":"application/json; charset=utf-8","User-Agent":"KitaAlef-Editorial/1.0"})
+        with urlopen(request, timeout=30) as r:
+            print(json.dumps({"http":r.status, "submitted":len(urls),"endpoint":r.geturl()}))
+    else:
+        print("\n".join(urls))

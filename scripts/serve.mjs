@@ -11,6 +11,7 @@ function startRadar() {
     "NODE_ENV",
     "DATABASE_URL",
     "KITA_DIGEST",
+    "KITA_GUIDE_QUEUE",
     "KITA_NEWS_AUTOPUBLISH",
     "RESEND_API_KEY",
     "EMAIL_FROM",
