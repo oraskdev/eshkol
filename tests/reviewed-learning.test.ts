@@ -108,3 +108,15 @@ it("requires the reviewer to solve every worksheet task and the quiz without a k
     validateBlindAnswers(draft, { ...review, distinct: false }),
   ).toThrow();
 });
+
+it("accepts a reading witness only when the supplied passage contains the exact quotation once", async () => {
+  const { containsUniqueQuotation } = await import(
+    "../scripts/editorial/learning-discovery"
+  );
+  const passage = "החלון הקטן היה פתוח. התריס לידו נשאר סגור.";
+  expect(containsUniqueQuotation(passage, "החלון הקטן")).toBe(true);
+  expect(containsUniqueQuotation(passage, "הדלת הקטנה")).toBe(false);
+  expect(containsUniqueQuotation(passage + " " + passage, "החלון הקטן")).toBe(
+    false,
+  );
+});

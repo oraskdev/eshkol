@@ -42,8 +42,13 @@ export async function writeJson(
     { role: "user", content: evidence },
   ];
   const model =
-    ["blind-indexed", "blind-layered", "author-revision"].includes(stage) &&
-    !useDefaultModel
+    [
+      "blind-indexed",
+      "blind-layered",
+      "blind-by-resource",
+      "passage-blind-review",
+      "author-revision",
+    ].includes(stage) && !useDefaultModel
       ? solvingModel
       : editorialModel;
   const format = schema
