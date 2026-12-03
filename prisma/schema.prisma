@@ -670,9 +670,50 @@ model LearningAccount {
   subscription LearningSubscription?
   links LearningAccountLink[]
   sessions LearningSession[]
+  contributions LearningContribution[]
+  assigned LearningAssignment[]
+  attempts LearningAttempt[]
+  plan LearningPlan?
   items LearningItem[]
   events LearningEvent[]
   received LearningDelivery[]
+}
+model LearningContribution {
+ id String @id @default(cuid())
+ ownerId String
+ owner LearningAccount @relation(fields:[ownerId],references:[id],onDelete:Cascade)
+ material Json
+ consent String
+ status String @default("PENDING")
+ createdAt DateTime @default(now())
+ @@index([status,createdAt])
+ @@index([ownerId])
+}
+model LearningAssignment {
+  code String @id
+  ownerId String
+  owner LearningAccount @relation(fields:[ownerId],references:[id],onDelete:Cascade)
+  title String
+  questions Json
+  createdAt DateTime @default(now())
+  expiresAt DateTime
+  attempts LearningAttempt[]
+  @@index([ownerId,createdAt])
+}
+model LearningAttempt {
+  assignmentCode String
+  assignment LearningAssignment @relation(fields:[assignmentCode],references:[code],onDelete:Cascade)
+  accountId String
+  account LearningAccount @relation(fields:[accountId],references:[id],onDelete:Cascade)
+  score Int
+  total Int
+  at DateTime @default(now())
+  @@id([assignmentCode,accountId])
+}
+model LearningPlan {
+  accountId String @id
+  account LearningAccount @relation(fields:[accountId],references:[id],onDelete:Cascade)
+  data Json
 }
 model LearningSession {
   token String @id

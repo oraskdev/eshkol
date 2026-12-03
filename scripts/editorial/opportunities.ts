@@ -1,3 +1,4 @@
+import { createHash } from "node:crypto";
 import { readFileSync } from "node:fs";
 import type { PrismaClient } from "@prisma/client";
 import mappings from "../../content/seo/mappings.json";
@@ -17,11 +18,17 @@ export async function assessOpportunities(db: PrismaClient, now = new Date()) {
   return db.$transaction(
     async (tx) => {
       await tx.$queryRaw`SELECT pg_advisory_xact_lock(648726)::text`;
+      const raw = readFileSync("content/seo/keyword-research.jsonl", "utf8");
+      const revision = createHash("sha256")
+        .update(raw)
+        .update(JSON.stringify(mappings))
+        .digest("hex");
+      const key = "assessment-" + revision;
       const marker = await tx.editorialOpportunity.findUnique({
-        where: { key: "KW0001" },
+        where: { key },
       });
       if (marker && +now - +marker.assessedAt < 7 * 86400000) return 0;
-      const input = readFileSync("content/seo/keyword-research.jsonl", "utf8")
+      const input = raw
         .trim()
         .split("\n")
         .map((s) => JSON.parse(s) as IntentRow);
@@ -54,9 +61,18 @@ export async function assessOpportunities(db: PrismaClient, now = new Date()) {
           },
           data: row,
         });
-      await tx.editorialOpportunity.update({
-        where: { key: "KW0001" },
-        data: { assessedAt: now },
+      await tx.editorialOpportunity.upsert({
+        where: { key },
+        create: {
+          key,
+          cluster: "assessment",
+          query: "Weekly intent coverage",
+          source: "editorial registry",
+          reason: "Inventory and mappings revision",
+          state: "CHECKED",
+          assessedAt: now,
+        },
+        update: { assessedAt: now },
       });
       return rows.length;
     },

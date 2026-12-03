@@ -1,0 +1,4 @@
+CREATE TABLE "LearningPlan" (
+  "accountId" TEXT PRIMARY KEY REFERENCES "LearningAccount"("id") ON DELETE CASCADE ON UPDATE CASCADE,
+  "data" JSONB NOT NULL
+);

@@ -24,6 +24,24 @@ export async function GET() {
       createdAt: true,
       consentVersion: true,
       items: true,
+      plan: { select: { data: true } },
+      contributions: {
+        select: {
+          material: true,
+          status: true,
+          createdAt: true,
+          consent: true,
+        },
+      },
+      assigned: { select: { title: true, createdAt: true, expiresAt: true } },
+      attempts: {
+        select: {
+          score: true,
+          total: true,
+          at: true,
+          assignment: { select: { title: true } },
+        },
+      },
       events: { select: { slug: true, kind: true, at: true } },
       received: { select: { slug: true, at: true } },
     },
@@ -91,8 +109,17 @@ export async function POST(req: Request) {
       });
       if (!claimed.count) return false;
       const where = { id: link.accountId };
-      if (b.kind === "delete") await tx.learningAccount.delete({ where });
-      else {
+      if (b.kind === "delete") {
+        await tx.$queryRaw`SELECT id FROM "LearningAccount" WHERE id=${link.accountId} FOR UPDATE`;
+        const community = await tx.learningContribution.findMany({
+          where: { ownerId: link.accountId, status: "APPROVED" },
+          select: { id: true },
+        });
+        await tx.publication.deleteMany({
+          where: { slug: { in: community.map((c) => "community-" + c.id) } },
+        });
+        await tx.learningAccount.delete({ where });
+      } else {
         await tx.learningAccount.update({
           where,
           data: {

@@ -6,6 +6,8 @@ The public portal now uses fourteen sitemap children. Inventory is generated fro
 
 The private Search Console report at /admin/analytics/search requires an existing super-admin session and a Google service account with read access to the KitaAlef property. Configure KITA_SEARCH_CONSOLE_SERVICE_ACCOUNT with its JSON credentials through the secret store. KITA_SEARCH_CONSOLE_PROPERTY defaults to sc-domain:kitaalef.com. The admin report requests final Google Search data for public canonical pages. Only explicitly registered query phrases contribute to query-overlap reporting. A manual inspection accepts only a known published URL. With no credentials the report shows the missing connection.
 
+The national account dashboard supports private household aliases, saved-resource folders, scheduled study tasks and a focus timer. Verified learning accounts can create closed-answer assignments using private expiring codes. Quiz creators see aggregate results. Original educator contributions require explicit permission and super-admin review at /admin/learning/community. Removing an account also removes its plan, submissions and any community articles published from it.
+
 The pre-V2 Git checkpoint is v2-checkpoint-20261203 at 2ad1404. The encrypted on-disk backup is .pre-v2-20261203. The bootstrap takes it once before applying the additive opportunity migration. For an application rollback, redeploy the checkpoint commit on Render and verify the health, private login and national pages. For data recovery, preserve current production writes, use new isolated empty destinations and the original snapshot key, follow the restore procedure below with the V2 directory, and verify recovered records and assets before any supervised cutover.
 
 ## Historical V1 baseline

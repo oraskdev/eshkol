@@ -1,3 +1,9 @@
+import { CommunityActivity } from "@/components/learning/CommunityActivity";
+import { communityMaterial } from "@/lib/learning/contributions";
+import { assignmentTopics } from "@/lib/learning/assignments";
+import { GroupPractice } from "@/components/learning/GroupPractice";
+import { StudyPlan } from "@/components/learning/StudyPlan";
+import { grades, readPlan } from "@/lib/learning/plan";
 import { findStudio } from "@/lib/learning/studio";
 import { findTool } from "@/lib/learning/tool-catalog";
 import { puzzle } from "@/lib/learning/puzzle-index";
@@ -15,30 +21,30 @@ export const metadata = {
   title: "האזור שלי",
   robots: { index: false, follow: false },
 };
-function item(slug: string) {
-  const studio = findStudio(slug);
-  if (studio)
-    return <Link href={"/studio/" + studio.slug}>{studio.title}</Link>;
-  const tool = findTool(slug);
-  if (tool) return <Link href={"/tools/" + tool.slug}>{tool.title}</Link>;
-  const game = slug.startsWith("game-") && puzzle(slug.slice(5));
-  if (game) return <Link href={"/games/" + game[0]}>{game[1]}</Link>;
-  const sheet = findWorksheet(slug);
-  if (sheet)
-    return <Link href={"/worksheets/" + sheet.slug}>{sheet.title}</Link>;
+function resourceLink(slug: string) {
+  const studio = findStudio(slug),
+    tool = findTool(slug),
+    game = slug.startsWith("game-") && puzzle(slug.slice(5)),
+    sheet = findWorksheet(slug);
+  if (studio) return { href: "/studio/" + studio.slug, title: studio.title };
+  if (tool) return { href: "/tools/" + tool.slug, title: tool.title };
+  if (game) return { href: "/games/" + game[0], title: game[1] };
+  if (sheet) return { href: "/worksheets/" + sheet.slug, title: sheet.title };
   const article = /^(magazine|news)-(.+)$/.exec(slug);
   if (article)
-    return (
-      <Link href={"/" + article[1] + "/" + article[2]}>
-        לפרסום ששמרתם · {article[2]}
-      </Link>
-    );
+    return {
+      href: "/" + article[1] + "/" + article[2],
+      title: "לפרסום ששמרתם · " + article[2],
+    };
   const r = findResource(slug);
-  return (
-    <Link href={(r ? "/learn/" : "/activities/") + slug}>
-      {r?.title || findGuide(slug)?.title || slug}
-    </Link>
-  );
+  return {
+    href: (r ? "/learn/" : "/activities/") + slug,
+    title: r?.title ?? findGuide(slug)?.title ?? slug,
+  };
+}
+function item(slug: string) {
+  const r = resourceLink(slug);
+  return <Link href={r.href}>{r.title}</Link>;
 }
 export default async function Dashboard() {
   const a = await learner();
@@ -57,22 +63,63 @@ export default async function Dashboard() {
         </section>
       </SiteFrame>
     );
-  const [items, recent, received, subscription] = await Promise.all([
-    prisma.learningItem.findMany({ where: { accountId: a.id } }),
-    prisma.learningEvent.findMany({
-      where: { accountId: a.id },
-      orderBy: { at: "desc" },
-      take: 100,
-    }),
-    prisma.learningDelivery.findMany({
-      where: { recipientId: a.id },
-      orderBy: { at: "desc" },
-    }),
-    prisma.learningSubscription.findUnique({
-      where: { accountId: a.id },
-      select: { accountId: true },
-    }),
-  ]);
+  const [items, recent, received, subscription, privatePlan] =
+    await Promise.all([
+      prisma.learningItem.findMany({ where: { accountId: a.id } }),
+      prisma.learningEvent.findMany({
+        where: { accountId: a.id },
+        orderBy: { at: "desc" },
+        take: 100,
+      }),
+      prisma.learningDelivery.findMany({
+        where: { recipientId: a.id },
+        orderBy: { at: "desc" },
+      }),
+      prisma.learningSubscription.findUnique({
+        where: { accountId: a.id },
+        select: { accountId: true },
+      }),
+      prisma.learningPlan.findUnique({ where: { accountId: a.id } }),
+    ]);
+  const groups = await prisma.learningAssignment.findMany({
+    where: { ownerId: a.id },
+    select: {
+      title: true,
+      code: true,
+      expiresAt: true,
+      _count: { select: { attempts: true } },
+    },
+    orderBy: { createdAt: "desc" },
+    take: 100,
+  });
+  const totals = await prisma.learningAttempt.groupBy({
+    by: ["assignmentCode"],
+    where: { assignmentCode: { in: groups.map((g) => g.code) } },
+    _sum: { score: true, total: true },
+  });
+  const groupsForView = groups.map((g) => {
+    const sum = totals.find((t) => t.assignmentCode === g.code)?._sum;
+    return {
+      title: g.title,
+      code: g.code,
+      active: g.expiresAt > new Date(),
+      count: g._count.attempts,
+      mean: sum?.total
+        ? Math.round((100 * (sum.score ?? 0)) / sum.total)
+        : null,
+    };
+  });
+  const submissions = await prisma.learningContribution.findMany({
+    where: { ownerId: a.id },
+    select: { material: true, status: true },
+    orderBy: { createdAt: "desc" },
+    take: 30,
+  });
+  const plan = readPlan(privatePlan?.data);
+  const saved = items.filter((i) => i.saved).map((i) => i.slug);
+  const resources = [
+    ...new Set([...saved, ...plan.entries.map((e) => e.slug)]),
+  ].map((slug) => ({ slug, ...resourceLink(slug) }));
   const href =
     a.persona === "גננת או גנן"
       ? "/kindergarten"
@@ -96,6 +143,31 @@ export default async function Dashboard() {
           <Link href={href}>חומרים בשבילי</Link> ·{" "}
           <Link href="/calendars">לוחות שנה</Link>
         </p>
+        <StudyPlan
+          plan={plan}
+          grades={grades}
+          saved={saved}
+          resources={resources}
+        />
+        <GroupPractice
+          verified={!!a.verifiedAt}
+          groups={groupsForView}
+          topics={assignmentTopics.map((slug) => ({
+            slug,
+            title: findResource(slug)?.title ?? slug,
+          }))}
+        />
+        <CommunityActivity
+          verified={!!a.verifiedAt}
+          topics={assignmentTopics.map((slug) => ({
+            slug,
+            title: findResource(slug)?.title ?? slug,
+          }))}
+          history={submissions.map((s) => ({
+            title: communityMaterial.parse(s.material).title,
+            status: s.status,
+          }))}
+        />
         <h2 id="saved">האוסף וההתקדמות שלי</h2>
         {items.length ? (
           <ul>

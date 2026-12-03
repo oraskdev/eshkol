@@ -42,4 +42,7 @@ jobs:
         run: |
           NODE_OPTIONS='--require ./tests/browser/google-fixture.cjs' npm start -- -H 127.0.0.1 -p 3191 > /tmp/learning-server.log 2>&1 &
           for i in {1..30}; do curl -fsS "$APP_URL/api/learning/auth" && break; sleep 1; done
-          CHROMIUM_PATH="$(command -v google-chrome)" xvfb-run -a npm run test:browsing
+          export CHROMIUM_PATH="$(command -v google-chrome)"
+          xvfb-run -a npm run test:browsing
+          node tests/browser/study-plan.mjs
+          node tests/browser/group-learning.mjs
