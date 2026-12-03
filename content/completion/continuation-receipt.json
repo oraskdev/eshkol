@@ -1,0 +1,39 @@
+{
+  "asOf": "2026-12-03T22:15:23.216Z",
+  "release": "f994dc3c12e1df47027aa4c2a6d3d1e7a7338987",
+  "newsCycle": "2026-12-03T22:15:02.700Z",
+  "sourceCount": 104,
+  "catalogue": {
+    "guides": 286,
+    "lessons": 84,
+    "worksheets": 89,
+    "games": 30,
+    "toolsAndGames": 100,
+    "calendarPages": 57,
+    "institutions": 56,
+    "healthyNewsSources": 104,
+    "publicPagesExcludingNews": 654,
+    "reviewedIntents": 824,
+    "reviewedPhrases": 4739
+  },
+  "independentlyCheckedLearning": {
+    "lessons": 14,
+    "printedWorksheets": 19
+  },
+  "verifiedLaterWorksheets": [
+    {
+      "url": "https://kitaalef.com/worksheets/present-perfect-period-context-clues",
+      "heading": "הבנת הקשר בין הזמנים",
+      "http": 200,
+      "robots": "index, follow, max-image-preview:large"
+    },
+    {
+      "url": "https://kitaalef.com/worksheets/present-perfect-period-independent-transfer",
+      "heading": "העברת ידע להקשרים שונים",
+      "http": 200,
+      "robots": "index, follow, max-image-preview:large"
+    }
+  ],
+  "editorialMeteredUsd": 0.575522,
+  "unsettledReservationsUsd": 0.090923
+}
