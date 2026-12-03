@@ -1,0 +1,68 @@
+{
+  "accepted": {
+    "automated": 195,
+    "testSuites": 9,
+    "productionBuild": true,
+    "typecheck": true,
+    "stagingDistinctCanonicals": 514,
+    "stagingListings": 515,
+    "stagingDuplicateTitles": 0,
+    "stagingDuplicateDescriptions": 0,
+    "stagingDuplicateBodies": 0,
+    "stagingUnreachable": 0,
+    "stagingXmlSchemasValidated": 15,
+    "worksheetPdfs": 50,
+    "studioPdfs": 6,
+    "pagesWithCheckedFootersAndQRs": 112,
+    "unsignedAndCrossAccountHttpStatus": 403,
+    "authFlows": [
+      "desktop and mobile anonymous browsing",
+      "contextual email signup and Google flow with a local provider fixture",
+      "dismissal and scroll or route continuation",
+      "standalone app-window session and offline fallback"
+    ],
+    "answersInBatches": {
+      "worksheets": 16,
+      "independentNumericalOrLogicTasks": 36,
+      "HebrewMeaningOrCreativeTasks": 12
+    }
+  },
+  "pending": {
+    "actualInstalledPwa": "Cloud browser installation is disabled by managed policy. The production-evidence GitHub-hosted job ended before its first step. The prior runner annotation reported account billing lock.",
+    "externalIndexing": "Search Console and Bing verified account data unavailable in this session.",
+    "fullContentAcceptance": "Guide count includes legacy pages still awaiting substantive review."
+  },
+  "evidencePaths": {
+    "local": "/workspace/shared/downloads/KitaAlef-completion",
+    "productionScreens": "screenshots/production/captures.json",
+    "filenameExamples": [
+      "home-390.png",
+      "kindergarten-390.png",
+      "teachers-390.png",
+      "students-390.png",
+      "worksheet-390.png",
+      "magazine-390.png",
+      "news-390.png",
+      "calendar-390.png",
+      "registration-390.png"
+    ],
+    "widths": [
+      390,
+      1440
+    ],
+    "screensOrigin": "https://kitaalef.com",
+    "screensDeploy": "6e27f93c5361061ed99300b4c3af85d0bd981565",
+    "release2ScreenNote": "All nine production views were captured shortly before the second release switched traffic. Genuine installed PWA navigation still needs a capture."
+  },
+  "costs": {
+    "externalEditorialRequests": 0,
+    "externalEditorialProviderUsd": 0,
+    "addedRenderServices": 0,
+    "renderWebPlan": "Starter",
+    "persistentDiskGB": 1,
+    "renderPostgresPlan": "Basic 256 MB",
+    "databaseDiskGB": 15,
+    "invoiceAvailable": false,
+    "scheduledEditingCharges": "Connected account execution allowance; no itemized costs visible"
+  }
+}
