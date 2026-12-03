@@ -70,7 +70,7 @@ try {
     ]),
   ];
   for (const [i, [slug, path, action, value, pages]] of files.entries()) {
-    if (i === 18) cookie = await actor();
+    if (i > 0 && i % 18 === 0) cookie = await actor();
     const post = await fetch(base + "/api/learning/action", {
       method: "POST",
       headers: { ...headers, cookie },

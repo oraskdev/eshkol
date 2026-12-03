@@ -9,6 +9,7 @@ function startRadar() {
   const allowed = [
     "PATH",
     "NODE_ENV",
+    "RENDER_GIT_COMMIT",
     "DATABASE_URL",
     "KITA_DIGEST",
     "KITA_GUIDE_QUEUE",

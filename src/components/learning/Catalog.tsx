@@ -10,6 +10,7 @@ import { guides, guidePath } from "@/lib/activity-guides";
 import { schoolVacations } from "@/lib/school-vacations";
 import { israelDate, toDateInput } from "@/lib/dates";
 import { prisma } from "@/lib/db";
+import directory from "@/lib/learning/council-directory.json";
 import { institutions } from "@/lib/learning/academic";
 import { ResourceActions } from "./ResourceActions";
 export async function Calendars({ institution }: { institution?: string }) {
@@ -117,6 +118,30 @@ export async function Calendars({ institution }: { institution?: string }) {
           </a>
         </li>
       </ul>
+      <section aria-labelledby="council-directory">
+        <h2 id="council-directory">מוסדות להשכלה גבוהה לפי אזור</h2>
+        <p>
+          מחפשים מכללה או אוניברסיטה? בחרו אזור ופתחו את הרשומה ברשימת המועצה
+          להשכלה גבוהה. מועדי הלימודים מופיעים בנפרד למעלה כאשר יש לנו לוח רשמי
+          מאומת.
+        </p>
+        {Array.from(new Set(directory.map((row) => row.region)))
+          .sort()
+          .map((region) => (
+            <details key={region}>
+              <summary>{region}</summary>
+              <ul>
+                {directory
+                  .filter((row) => row.region === region)
+                  .map((row) => (
+                    <li key={row.id}>
+                      <a href={row.source}>{row.name}</a>
+                    </li>
+                  ))}
+              </ul>
+            </details>
+          ))}
+      </section>
     </>
   );
 }

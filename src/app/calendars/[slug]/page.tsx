@@ -35,7 +35,7 @@ export default async function Page({ params }: Props) {
         </header>
         <p>{c.note}</p>
         <table>
-          <caption>מועדים נבחרים · תשפ״ז</caption>
+          <caption>מועדים נבחרים · {c.year ?? "תשפ״ז"}</caption>
           <thead>
             <tr>
               <th>מועד</th>

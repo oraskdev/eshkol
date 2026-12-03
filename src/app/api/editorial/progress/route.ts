@@ -1,0 +1,107 @@
+import targets from "../../../../../content/completion/targets.json";
+import directory from "@/lib/learning/council-directory.json";
+import { resources } from "@/lib/learning/catalog";
+import { calendars } from "@/lib/learning/calendar-collections";
+import { instruments } from "@/lib/learning/tool-catalog";
+import { puzzleIndex } from "@/lib/learning/puzzle-index";
+import { worksheets } from "@/lib/learning/worksheet-catalog";
+import { PUBLIC_PATHS } from "@/lib/public-site";
+import { prisma } from "@/lib/db";
+import { readFileSync } from "node:fs";
+import { sources } from "../../../../../scripts/editorial/sources";
+import { feeds } from "../../../../../scripts/editorial/discovery";
+export const dynamic = "force-dynamic";
+
+export async function GET() {
+  const now = new Date();
+  const articles = await prisma.publication.findMany({
+    where: {
+      status: "PUBLISHED",
+      publishedAt: { lte: now },
+      channel: { in: ["magazine", "news"] },
+    },
+    select: { slug: true, channel: true, version: true },
+  });
+  const reviews = readFileSync("content/seo/assessments.jsonl", "utf8")
+    .trim()
+    .split("\n")
+    .map(
+      (line) =>
+        JSON.parse(line) as {
+          id: string;
+          primary: string;
+          variants: string[];
+          canonical: string | null;
+        },
+    );
+  const registry = [...feeds, ...sources];
+  const [healthy, recentRun] = await Promise.all([
+    prisma.newsSource.count({
+      where: {
+        key: { in: registry.map((s) => s.key) },
+        state: "HEALTHY",
+        succeededAt: { gte: new Date(+now - 48 * 3600000) },
+      },
+    }),
+    prisma.radarRun.findFirst({
+      where: { finishedAt: { not: null } },
+      orderBy: { finishedAt: "desc" },
+      select: { finishedAt: true },
+    }),
+  ]);
+  const guides = articles.filter((a) => a.channel === "magazine");
+  const paths = new Set([
+    ...PUBLIC_PATHS,
+    ...articles.map((a) => "/" + a.channel + "/" + a.slug),
+  ]);
+  const publicPagesExcludingNews = new Set([
+    ...PUBLIC_PATHS.filter(
+      (path) => path !== "/news" && !path.startsWith("/news/"),
+    ),
+    ...guides.map((g) => "/magazine/" + g.slug),
+  ]).size;
+  const games = puzzleIndex.length + 2; // Existing public first-grade activity and graduation quiz.
+  const counts = {
+    guides: guides.length,
+    lessons: resources.length,
+    worksheets: worksheets.length,
+    games,
+    toolsAndGames: instruments.length + 1 + games,
+    calendarPages: calendars.length + 1,
+    institutions: directory.length,
+    healthyNewsSources: healthy,
+    publicPagesExcludingNews,
+    reviewedIntents: reviews.length,
+    reviewedPhrases: new Set(reviews.flatMap((r) => [r.primary, ...r.variants]))
+      .size,
+  };
+  return Response.json(
+    {
+      asOf: now.toISOString(),
+      release: process.env.RENDER_GIT_COMMIT ?? null,
+      targets,
+      counts,
+      distinctPublicCanonicals: paths.size,
+      reviewedEditionsLive: guides.filter((r) =>
+        r.version.startsWith("edition-"),
+      ).length,
+      mappedIntents: reviews.filter(
+        (r) => r.canonical && paths.has(r.canonical),
+      ).length,
+      lastCompletedNewsCycle: recentRun?.finishedAt ?? null,
+      registeredNewsSources: registry.length,
+      editorialProviderRequests: 0,
+      editorialExternalProviderUsd: 0,
+      spendingMode:
+        "local deterministic publication; no billable provider client",
+      countBasis:
+        "Catalogue and published rows. Content depth and actual search index membership require separate evidence.",
+    },
+    {
+      headers: {
+        "X-Robots-Tag": "noindex",
+        "Cache-Control": "public, max-age=30",
+      },
+    },
+  );
+}

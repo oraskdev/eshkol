@@ -3,6 +3,10 @@ import { recordDiscovery } from "./opportunities";
 import { XMLParser } from "fast-xml-parser";
 import robotsParser from "robots-parser";
 import type { PrismaClient } from "@prisma/client";
+import verifiedFeeds from "../../content/completion/source-checks.json";
+const domestic = new Set(
+  verifiedFeeds.filter((r) => r.locality === "IL").map((r) => r.key),
+);
 export const feeds = [
   {
     key: "nasa-skywatch",
@@ -40,6 +44,7 @@ export const feeds = [
     label: "NASA · משאבי הוראה",
     url: "https://www.nasa.gov/learning-resources/feed/",
   },
+  ...verifiedFeeds.map(({ key, label, url }) => ({ key, label, url })),
 ];
 export function parseFeed(raw: string) {
   if (/<!DOCTYPE|<!ENTITY/i.test(raw))
@@ -87,7 +92,7 @@ async function bounded(r: Response) {
 }
 export async function discover(db: PrismaClient, now: Date) {
   let checked = 0;
-  for (const feed of feeds) {
+  async function inspect(feed: (typeof feeds)[number]) {
     const origin = new URL(feed.url).origin;
     const row = await db.newsSource.upsert({
       where: { key: feed.key },
@@ -103,7 +108,7 @@ export async function discover(db: PrismaClient, now: Date) {
       },
       data: { leaseId, leaseUntil: new Date(+now + 120000) },
     });
-    if (!claim.count) continue;
+    if (!claim.count) return;
     checked++;
     try {
       const opts = {
@@ -113,7 +118,11 @@ export async function discover(db: PrismaClient, now: Date) {
         },
         signal: AbortSignal.timeout(15000),
       };
-      let minimumMinutes = ["nite", "che"].includes(feed.key) ? 15 : 360;
+      let minimumMinutes = ["nite", "che"].includes(feed.key)
+        ? 15
+        : domestic.has(feed.key)
+          ? 60
+          : 360;
       const robots = await fetch(origin + "/robots.txt", opts);
       if (!robots.ok && robots.status !== 404)
         throw new Error("Robots unavailable");
@@ -157,6 +166,18 @@ export async function discover(db: PrismaClient, now: Date) {
         const raw = await bounded(r);
         const { ttl, items } = parseFeed(raw);
         minimumMinutes = Math.max(minimumMinutes, ttl);
+        if (
+          feed.key.startsWith("press-") &&
+          !items.some(
+            (item) =>
+              typeof item.title === "string" &&
+              typeof item.link === "string" &&
+              URL.canParse(item.link) &&
+              new URL(item.link).origin === origin &&
+              Number.isFinite(Date.parse(item.pubDate)),
+          )
+        )
+          throw Error("No attributable dated records");
         for (const item of items.slice(0, 15)) {
           if (
             typeof item.link !== "string" ||
@@ -255,5 +276,11 @@ export async function discover(db: PrismaClient, now: Date) {
       });
     }
   }
+  // Limit both outbound requests and simultaneous database work on the shared web service.
+  const remaining = feeds.values();
+  async function consume() {
+    for (const feed of remaining) await inspect(feed);
+  }
+  await Promise.all([consume(), consume(), consume()]);
   return checked;
 }
