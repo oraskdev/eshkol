@@ -908,3 +908,18 @@ model EditorialOpportunity {
   assessedAt DateTime @default(now())
   @@index([state, cluster])
 }
+
+model EditorialCharge {
+  id              String   @id @default(cuid())
+  month           String
+  task            String
+  stage           String
+  model           String
+  reservedMicros  Int
+  billedMicros    Int?
+  inputTokens     Int?
+  outputTokens    Int?
+  result          String   @default("RESERVED")
+  createdAt       DateTime @default(now())
+  @@index([month, createdAt])
+}

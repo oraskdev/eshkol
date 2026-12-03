@@ -4,8 +4,12 @@ const web = spawn("node", ["node_modules/next/dist/bin/next", "start"], {
   stdio: "inherit",
 });
 // Startup records capability only. No credentials or classroom data are logged.
-console.info("Editorial model credential configured", Boolean(process.env.OPENAI_API_KEY));
-let radar,
+console.info(
+  "Editorial model credential configured",
+  Boolean(process.env.OPENAI_API_KEY),
+);
+let writer,
+  radar,
   stopping = false;
 function startRadar() {
   const allowed = [
@@ -40,15 +44,51 @@ function startRadar() {
     if (!stopping) setTimeout(startRadar, 15000).unref();
   });
 }
-if (process.env.KITA_RADAR_ENABLED !== "off") startRadar();
+function startWriter() {
+  const env = Object.fromEntries(
+    [
+      "PATH",
+      "NODE_ENV",
+      "DATABASE_URL",
+      "OPENAI_API_KEY",
+      "KITA_EDITORIAL_MODEL",
+      "KITA_GUIDE_QUEUE",
+      "NODE_EXTRA_CA_CERTS",
+      "NODE_USE_SYSTEM_CA",
+      "NODE_USE_ENV_PROXY",
+      "HTTPS_PROXY",
+      "HTTP_PROXY",
+      "NO_PROXY",
+    ]
+      .filter((k) => process.env[k] !== undefined)
+      .map((k) => [k, process.env[k]]),
+  );
+  if (process.env.KITA_RADAR_DATABASE_URL)
+    env.DATABASE_URL = process.env.KITA_RADAR_DATABASE_URL;
+  writer = spawn(
+    "node",
+    ["--import", "tsx", "scripts/editorial/author-runner.ts"],
+    { stdio: "inherit", env },
+  );
+  writer.once("exit", () => {
+    if (!stopping) setTimeout(startWriter, 30000).unref();
+  });
+}
+if (process.env.KITA_RADAR_ENABLED !== "off") {
+  startRadar();
+  if (process.env.OPENAI_API_KEY && process.env.KITA_EDITORIAL_MODEL !== "off")
+    startWriter();
+}
 for (const signal of ["SIGTERM", "SIGINT"])
   process.on(signal, () => {
     stopping = true;
     radar?.kill(signal);
+    writer?.kill(signal);
     web.kill(signal);
   });
 web.once("exit", (code) => {
   stopping = true;
   radar?.kill("SIGTERM");
+  writer?.kill("SIGTERM");
   process.exitCode = code ?? 1;
 });

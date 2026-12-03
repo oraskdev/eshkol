@@ -37,6 +37,7 @@ export async function GET(req: Request) {
             slug: key,
             title: sheet.title,
             intro: sheet.intro,
+            method: sheet.method,
             subject: sheet.topic,
             example: sheet.preview,
             centers: [],
