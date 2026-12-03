@@ -14,7 +14,10 @@ import {
 import { allPublicPaths } from "../src/lib/public-site";
 import { editorialPublic } from "../src/lib/learning/editorial-supplement";
 import { editorialSolutions } from "../src/lib/learning/editorial-solutions";
-import { validateBlindAnswers } from "../scripts/editorial/learning-author";
+import {
+  verifiedWorksheetSlots,
+  validateBlindAnswers,
+} from "../scripts/editorial/learning-author";
 const db = new PrismaClient();
 afterAll(() => db.$disconnect());
 it("refreshes real public resource URLs while keeping the pedagogical keys server-side, including withdrawal", async () => {
@@ -85,6 +88,21 @@ it("requires the reviewer to solve every worksheet task and the quiz without a k
         ["א", "ב", "ג"],
       ],
     }),
+  ).toThrow();
+  expect(
+    verifiedWorksheetSlots(draft, {
+      ...review,
+      answers: [
+        ["7", "9", "5"],
+        ["א", "ב", "ג"],
+      ],
+    }),
+  ).toEqual([1]);
+  expect(() =>
+    verifiedWorksheetSlots(draft, { ...review, quizAnswer: "שלוש" }),
+  ).toThrow();
+  expect(() =>
+    verifiedWorksheetSlots(draft, { ...review, supported: false }),
   ).toThrow();
   expect(() =>
     validateBlindAnswers(draft, { ...review, distinct: false }),

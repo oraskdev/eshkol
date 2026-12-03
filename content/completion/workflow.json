@@ -30,7 +30,7 @@
   "spending": {
     "renderPublication": "Provider requests use the pinned gpt-4o-mini-2024-07-18 snapshot. Reserve the upper-bound charge in the dedicated EditorialCharge table before each author and reviewer call. Lifetime cap USD 35, UTC daily cap USD 8. Store actual tokens and metered cost; uncertain responses retain their full reservations. See /api/editorial/progress. Set KITA_EDITORIAL_MODEL=off or pause automatic publication to stop.",
     "scheduledEditing": "Uses the connected account's execution allowance. Do not provision subscriptions or paid API clients without per-request reservations, model prices, monthly caps and a separate editorial ledger. Existing learner AI is separate.",
-    "blindReview": "Indexed answer checks use the separately priced gpt-4.1-mini-2025-04-14 solver at USD 0.40/1.60 per million input/output tokens with the same atomic ledger and caps. If access to that model is unavailable the publisher uses the original priced model. Pricing source https://developers.openai.com/api/docs/models/gpt-4.1-mini"
+    "blindReview": "Indexed answer checks and targeted revisions use the separately priced gpt-4.1-mini-2025-04-14 solver at USD 0.40/1.60 per million input/output tokens with the same atomic ledger and caps. If access to that model is unavailable the publisher uses the original priced model. Pricing source https://developers.openai.com/api/docs/models/gpt-4.1-mini"
   },
   "externalVerification": {
     "searchEngineIndexMembership": "Requires authorized Google or Bing property data",
@@ -38,5 +38,6 @@
     "physicalMobileApp": "Requires permitted physical iOS or Android device",
     "externalOAuthAndMail": "Requires controlled real accounts and deliverability verification"
   },
-  "draftRecovery": "Reviewed learning packs retain a private working copy in PostgreSQL between request phases. Rejected questions carry their sheet and task positions into revision. Independent reviewers solve the revised prompts without answer keys. Working copies do not enter any public catalogue."
+  "draftRecovery": "Reviewed learning packs retain a private working copy in PostgreSQL between request phases. Rejected questions carry their sheet and task positions into revision. Independent reviewers solve the revised prompts without answer keys. Working copies do not enter any public catalogue.",
+  "independentPublication": "When the full lesson and its quiz pass the independent checks, each standalone worksheet can publish after all three answers, the solution explanations and the actual PDF pass. Failed worksheets retain their private draft and can be repaired without changing live lessons or printables. The public tracker links to recent checked releases."
 }

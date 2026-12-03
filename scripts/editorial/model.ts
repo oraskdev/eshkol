@@ -42,7 +42,8 @@ export async function writeJson(
     { role: "user", content: evidence },
   ];
   const model =
-    stage === "blind-indexed" && !useDefaultModel
+    ["blind-indexed", "blind-layered", "author-revision"].includes(stage) &&
+    !useDefaultModel
       ? solvingModel
       : editorialModel;
   const format = schema
@@ -104,7 +105,7 @@ export async function writeJson(
         response_format: format,
         messages,
         max_completion_tokens: limit,
-        temperature: stage === "author" ? 0.62 : 0,
+        temperature: stage.startsWith("author") ? 0.62 : 0,
       }),
     });
   } catch {
