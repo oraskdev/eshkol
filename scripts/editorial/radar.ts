@@ -302,5 +302,10 @@ export async function scan(db: PrismaClient, now = new Date()) {
   await db.radarRun.deleteMany({
     where: { slot: { lt: new Date(+now - 90 * 24 * HOUR) } },
   });
-  console.log("KitaRadar", slot.toISOString(), { checked, published });
+  const health = await db.newsSource.groupBy({ by: ["state"], _count: true });
+  console.log("KitaRadar", slot.toISOString(), {
+    checked,
+    published,
+    sources: Object.fromEntries(health.map((s) => [s.state, s._count])),
+  });
 }

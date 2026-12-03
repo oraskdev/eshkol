@@ -1,6 +1,7 @@
 "use server";
 
 import { notFound } from "next/navigation";
+import { createHash } from "node:crypto";
 import { revalidatePath } from "next/cache";
 import { requireZone } from "@/lib/auth/session";
 import { prisma } from "@/lib/db";
@@ -87,7 +88,13 @@ export async function reviewPublication(form: FormData) {
       where: { slug },
       data:
         operation === "correct"
-          ? { intro }
+          ? {
+              intro,
+              version: createHash("sha256")
+                .update(original.version + "\n" + intro)
+                .digest("hex")
+                .slice(0, 16),
+            }
           : { status: operation === "hold" ? "REVIEW_REQUIRED" : "PUBLISHED" },
     });
   });

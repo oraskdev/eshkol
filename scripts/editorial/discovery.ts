@@ -3,6 +3,21 @@ import { XMLParser } from "fast-xml-parser";
 import robotsParser from "robots-parser";
 import type { PrismaClient } from "@prisma/client";
 export const feeds = [
+  {
+    key: "haifa-university",
+    label: "אוניברסיטת חיפה",
+    url: "https://www.haifa.ac.il/feed/",
+  },
+  {
+    key: "community-centers",
+    label: "החברה למתנ״סים",
+    url: "https://www.matnasim.org.il/blog-feed.xml",
+  },
+  {
+    key: "wisconsin",
+    label: "אוניברסיטת ויסקונסין במדיסון",
+    url: "https://news.wisc.edu/feed/",
+  },
   { key: "che", label: "המועצה להשכלה גבוהה", url: "https://che.org.il/feed/" },
   {
     key: "nite",
@@ -100,6 +115,7 @@ export async function discover(db: PrismaClient, now: Date) {
           if (
             typeof item.link !== "string" ||
             typeof item.title !== "string" ||
+            !URL.canParse(item.link) ||
             new URL(item.link).origin !== origin
           )
             continue;

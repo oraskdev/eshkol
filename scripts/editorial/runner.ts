@@ -1,4 +1,5 @@
 import { PrismaClient } from "@prisma/client";
+import { publishDailyGuide } from "./upcoming";
 import { weeklyDigest } from "./digest";
 import { scan } from "./radar";
 const db = new PrismaClient();
@@ -6,6 +7,8 @@ async function run() {
   do {
     try {
       await scan(db);
+      const next = await publishDailyGuide(db);
+      if (next) console.log("KitaMagazine published", next);
       await weeklyDigest(db);
     } catch (e) {
       console.error(

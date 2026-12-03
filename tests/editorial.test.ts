@@ -131,3 +131,24 @@ it("recovers an expired lease, backs off on errors and respects the publishing s
   await scan(db, now);
   expect(await db.publication.count()).toBe(0);
 });
+
+it("publishes one validated queued guide per day across competing workers", async () => {
+  const { publishDailyGuide } = await import("../scripts/editorial/upcoming");
+  const { upcomingRows } = await import("../scripts/editorial/catalog");
+  const slugs = upcomingRows().map((row) => row.slug);
+  expect(readCatalog(true)).toHaveLength(250 + slugs.length);
+  await db.publication.deleteMany({ where: { slug: { in: slugs } } });
+  try {
+    const when = new Date("2030-04-09T07:00:00Z");
+    const runs = await Promise.all([
+      publishDailyGuide(db, when),
+      publishDailyGuide(db, when),
+    ]);
+    expect(runs.filter(Boolean)).toEqual([slugs[0]]);
+    expect(await publishDailyGuide(db, new Date("2030-04-10T07:00:00Z"))).toBe(
+      slugs[1],
+    );
+  } finally {
+    await db.publication.deleteMany({ where: { slug: { in: slugs } } });
+  }
+});
