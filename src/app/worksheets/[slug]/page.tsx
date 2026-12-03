@@ -44,7 +44,31 @@ export default async function Page({ params }: Props) {
         <section className="resource-preview">
           <h2>מתוך דף העבודה</h2>
           <p>{w.method}</p>
-          {firstTrail && <figure><svg width="155" height="110" viewBox="0 0 105 80" role="img" aria-label="מסלול 1 לדוגמה. הנקודה הכהה מסמנת את תחילת המסלול"><polyline fill="none" stroke="currentColor" strokeWidth="2.5" points={firstTrail.map(p=>p.join(",")).join(" ")} /><circle fill="currentColor" cx={firstTrail[0][0]} cy={firstTrail[0][1]} r="3.5"/></svg><figcaption>מסלול 1 מתוך דף העבודה</figcaption></figure>}
+          {firstTrail && (
+            <figure>
+              <svg
+                width="155"
+                height="110"
+                viewBox="0 0 105 80"
+                role="img"
+                aria-label="מסלול 1 לדוגמה. הנקודה הכהה מסמנת את תחילת המסלול"
+              >
+                <polyline
+                  fill="none"
+                  stroke="currentColor"
+                  strokeWidth="2.5"
+                  points={firstTrail.map((p) => p.join(",")).join(" ")}
+                />
+                <circle
+                  fill="currentColor"
+                  cx={firstTrail[0][0]}
+                  cy={firstTrail[0][1]}
+                  r="3.5"
+                />
+              </svg>
+              <figcaption>מסלול 1 מתוך דף העבודה</figcaption>
+            </figure>
+          )}
           <blockquote>{w.preview}</blockquote>
         </section>
         <p>

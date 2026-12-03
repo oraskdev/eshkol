@@ -104,8 +104,8 @@
     "University schedule verified against Bar-Ilan source."
   ],
   "KW0757": [
-    "/calendars/technion-graduate-5787",
-    "Verified graduate school dates, explicit scope."
+    "/calendars/technion-5787",
+    "The institution’s verified 2026–2027 academic timetable, dated periods and programme-specific exceptions now have a dedicated canonical."
   ],
   "KW0527": [
     "/studio/memory-cards",
@@ -237,6 +237,14 @@
   ],
   "KW0779": [
     "/calendars/netanya-5787",
+    "The institution’s verified 2026–2027 academic timetable, dated periods and programme-specific exceptions now have a dedicated canonical."
+  ],
+  "KW0755": [
+    "/calendars/bgu-5787",
+    "The institution’s verified 2026–2027 academic timetable, dated periods and programme-specific exceptions now have a dedicated canonical."
+  ],
+  "KW0760": [
+    "/calendars/reichman-5787",
     "The institution’s verified 2026–2027 academic timetable, dated periods and programme-specific exceptions now have a dedicated canonical."
   ]
 }

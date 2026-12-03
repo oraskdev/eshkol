@@ -73,10 +73,14 @@ export async function worksheetPDF(
       .fillColor("#342556")
       .fontSize(16)
       .text("KitaAlef", 95, 52, { lineBreak: false });
-    printText(pdf.fontSize(22), r.title, 48, 108, { width: 500, align: "right" });
-    printText(pdf
-      .fillColor("#333333")
-      .fontSize(14), label, 48, 154, { width: 500, align: "right" });
+    printText(pdf.fontSize(22), r.title, 48, 108, {
+      width: 500,
+      align: "right",
+    });
+    printText(pdf.fillColor("#333333").fontSize(14), label, 48, 154, {
+      width: 500,
+      align: "right",
+    });
     pdf.image(qr, 48, 724, { width: 64 });
     pdf.fontSize(11).text("kitaalef.com", 122, 753, { lineBreak: false });
   }
@@ -92,11 +96,14 @@ export async function worksheetPDF(
       ? r.method
       : undefined;
     if (sheetInstructions) {
-      printText(pdf
-        .fontSize(13), sheetInstructions, 48, nextRow, { width: 495, align: "right" });
+      printText(pdf.fontSize(13), sheetInstructions, 48, nextRow, {
+        width: 495,
+        align: "right",
+      });
       nextRow = pdf.y + 20;
     }
-    const trails = trailIllustrations[canonicalPath?.replace(/^\/worksheets\//, "") ?? ""];
+    const trails =
+      trailIllustrations[canonicalPath?.replace(/^\/worksheets\//, "") ?? ""];
     if (trails) {
       for (const [i, points] of trails.entries()) {
         const left = 367 - i * 151;
@@ -132,7 +139,10 @@ export async function worksheetPDF(
       }
       const y = nextRow;
       nextRow += rowHeight;
-      printText(pdf.fontSize(13), prompt, 48, y, { align: "right", width: 495 });
+      printText(pdf.fontSize(13), prompt, 48, y, {
+        align: "right",
+        width: 495,
+      });
       pdf
         .moveTo(56, nextRow - 15)
         .lineTo(535, nextRow - 15)
@@ -148,8 +158,10 @@ export async function worksheetPDF(
         page("פתרונות ונימוקים · המשך");
         answerY = 200;
       }
-      printText(pdf
-        .fontSize(13), solution, 48, answerY, { align: "right", width: 495 });
+      printText(pdf.fontSize(13), solution, 48, answerY, {
+        align: "right",
+        width: 495,
+      });
       answerY = Math.max(answerY + 60, pdf.y + 14);
     });
     pdf.end();
@@ -176,14 +188,22 @@ export async function worksheetPDF(
   }
   page("דף עבודה · " + r.band);
   if (r.slug === "school-year") {
-    printText(pdf.fontSize(14), "בתי ספר יסודיים · החינוך העברי · תשפ״ז", 48, 188, {
-      align: "right",
-      width: 490,
-    });
+    printText(
+      pdf.fontSize(14),
+      "בתי ספר יסודיים · החינוך העברי · תשפ״ז",
+      48,
+      188,
+      {
+        align: "right",
+        width: 490,
+      },
+    );
     schoolVacations.forEach((vacation, i) => {
       const y = 228 + i * 53;
-      printText(pdf
-        .fontSize(14), vacation.name, 335, y, { width: 204, align: "right" });
+      printText(pdf.fontSize(14), vacation.name, 335, y, {
+        width: 204,
+        align: "right",
+      });
       pdf.fontSize(11).text(vacation.start + " – " + vacation.end, 148, y, {
         width: 175,
         align: "center",
@@ -195,8 +215,10 @@ export async function worksheetPDF(
         .strokeColor("#cabfde")
         .stroke();
     });
-    printText(pdf
-      .fontSize(10), "חזרה ללימודים", 48, 205, { width: 90, align: "center" });
+    printText(pdf.fontSize(10), "חזרה ללימודים", 48, 205, {
+      width: 90,
+      align: "center",
+    });
     printText(pdf, "תקופת החופשה", 150, 205, { width: 175, align: "center" });
   } else if (r.slug === "garden-labels") {
     for (let i = 0; i < 8; i++) {
@@ -254,9 +276,16 @@ export async function worksheetPDF(
     });
   page("פתרונות והנחיות");
   const q = question(r.slug);
-  printText(pdf.fontSize(16), q.prompt, 48, 225, { align: "right", width: 500 });
-  printText(pdf, q.correct + " — " + q.why, 48, 300, { align: "right", width: 500 });
-  printText(pdf,
+  printText(pdf.fontSize(16), q.prompt, 48, 225, {
+    align: "right",
+    width: 500,
+  });
+  printText(pdf, q.correct + " — " + q.why, 48, 300, {
+    align: "right",
+    width: 500,
+  });
+  printText(
+    pdf,
     "לשאלות הפתוחות יכולות להיות מספר תשובות. בדקו אם ההסבר מתאים לדוגמה והציעו דרך נוספת.",
     48,
     415,
