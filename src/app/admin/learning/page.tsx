@@ -66,6 +66,9 @@ export default async function AdminLearning() {
         </p>
       ))}
       <h2>מועדי לימודים לפי מוסד</h2>
+      <p>
+        <a href="/admin/analytics/search">דוח ביצועים בחיפוש Google</a>
+      </p>
       <EditorialConsole />
       <CalendarEditor />
       {periods.map((p) => (

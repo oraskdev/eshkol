@@ -43,7 +43,10 @@ const groupedHubs: Record<string, string> = {
   "/ai-helper": "tools",
   "/calendars": "calendar",
 };
-function group(path: string) {
+export function sitemapGroup(path: string) {
+  if (path.startsWith("/news/") && !PUBLIC_PATHS.includes(path)) return "news";
+  if (path.startsWith("/magazine/") && !PUBLIC_PATHS.includes(path))
+    return "magazine";
   if (path === "/learn" || path.startsWith("/learn/")) return "learning";
   if (path.startsWith("/calendars/")) return "calendar";
   if (path.startsWith("/studio/")) return "teachers";
@@ -107,7 +110,7 @@ export async function mapXML(map: string, now = new Date()) {
       )
       .join("");
   } else
-    content = PUBLIC_PATHS.filter((p) => group(p) === map)
+    content = PUBLIC_PATHS.filter((p) => sitemapGroup(p) === map)
       .map((p) => "<url><loc>" + SITE + p + "</loc></url>")
       .join("");
   return respondXML(

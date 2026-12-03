@@ -1,5 +1,18 @@
 # KitaAlef public learning release
 
+## V2 production operations, 3 December 2026
+
+The public portal now uses fourteen sitemap children. Inventory is generated from the public route registry and published database records. The source registry contains eleven official release APIs, eight institutional feeds and the Hebcal calendar API. The supervised editorial process wakes every five minutes. NITE and CHE can be checked every fifteen minutes when permitted. Other sources have separate scheduling and backoff. The calendar lab refreshes the same guide monthly. A daily publishing queue receives validated calendar activities, and feed discoveries enter a durable research queue. The low-risk skywatch pathway checks NASA's article, publication date, listing and specific claims before publishing. The administrative review screen is at /admin/learning.
+
+The private Search Console report at /admin/analytics/search requires an existing super-admin session and a Google service account with read access to the KitaAlef property. Configure KITA_SEARCH_CONSOLE_SERVICE_ACCOUNT with its JSON credentials through the secret store. KITA_SEARCH_CONSOLE_PROPERTY defaults to sc-domain:kitaalef.com. The admin report requests final Google Search data for public canonical pages. Only explicitly registered query phrases contribute to query-overlap reporting. A manual inspection accepts only a known published URL. With no credentials the report shows the missing connection.
+
+The pre-V2 Git checkpoint is v2-checkpoint-20261203 at 2ad1404. The encrypted on-disk backup is .pre-v2-20261203. The bootstrap takes it once before applying the additive opportunity migration. For an application rollback, redeploy the checkpoint commit on Render and verify the health, private login and national pages. For data recovery, preserve current production writes, use new isolated empty destinations and the original snapshot key, follow the restore procedure below with the V2 directory, and verify recovered records and assets before any supervised cutover.
+
+## Historical V1 baseline
+
+The counts, scheduling intervals and backup names in the sections below apply to the earlier release.
+
+
 KitaAlef serves public Hebrew pages on kitaalef.com. The first page, anonymous search, subject and age hubs, calendar, ratings, worksheet previews and full articles are server rendered. The classroom continues to use its original invite and role rules. Custom class applications and the existing sales enquiry form live at /custom-apps.
 
 ## Public routes and access
