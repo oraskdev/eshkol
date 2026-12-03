@@ -24,8 +24,8 @@
     },
     {
       "requirement": "healthyNewsSources",
-      "status": "open",
-      "next": "Investigate the failing or stale registered feeds. Recheck permission and attribution and document the publisher, retrieval and a dated record. Add other verified Israeli publishers and education authorities where appropriate. Do not count unhealthy endpoints."
+      "status": "verified-at-last-crawl",
+      "next": "Monitor 48-hour freshness across the registered source set. Reopen the target if fewer than 100 have fresh successful checks."
     },
     {
       "requirement": "productionInstalledPwa",
@@ -39,8 +39,9 @@
     }
   ],
   "spend": {
-    "newExternalEditorialApiCalls": 0,
-    "newExternalEditorialUsd": 0,
-    "advance": "Use included publishing first. For paid model use, atomically reserve the priced cost before sending requests, settle actual usage, stop at the configured limit, and keep learner usage separate."
+    "ledger": "https://kitaalef.com/api/editorial/progress",
+    "campaignCapUsd": 35,
+    "dailyCapUsd": 8,
+    "basis": "Separate editorial reservations, metered input/output and unconfirmed obligations are reported at receipt time."
   }
 }

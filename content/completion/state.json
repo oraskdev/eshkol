@@ -1,10 +1,10 @@
 {
-  "verifiedAt": "2026-12-03T20:26:14.046589767Z",
+  "verifiedAt": "2026-12-03T21:18:25.448965+00:00",
+  "productionRelease": "03fdf97a7670cea13f7eb7565bcef70b3d234e42",
+  "distinctPublicCanonicals": 545,
+  "currentRuntimeTracker": "https://kitaalef.com/api/editorial/progress",
+  "snapshotBasis": "Fetched the 14-category public sitemap inventory and verified every declared canonical. Article verification records the rendered edition and article paragraph word count. Later publications are tracked by the live endpoint.",
   "origin": "https://kitaalef.com",
-  "productionRelease": "ff3fd0248f67e794e9d464837e972dc0d96a325f",
-  "renderDeployment": "dep-dc8sup68bjmc73eb1pog",
-  "snapshotBasis": "Render fetched the deployed site's public progress endpoint and its complete sitemap index, then verified all 514 distinct self-canonical public URLs. Each successful checkpoint covers a bounded group of live pages. The observed source health count is time-dependent.",
-  "distinctPublicCanonicals": 514,
   "inventory": {
     "guides": {
       "target": 500,
@@ -13,13 +13,13 @@
     },
     "lessons": {
       "target": 500,
-      "observed": 60,
-      "remaining": 440
+      "observed": 64,
+      "remaining": 436
     },
     "worksheets": {
       "target": 1000,
-      "observed": 50,
-      "remaining": 950
+      "observed": 58,
+      "remaining": 942
     },
     "toolsAndGames": {
       "target": 100,
@@ -33,8 +33,8 @@
     },
     "calendarPages": {
       "target": 100,
-      "observed": 9,
-      "remaining": 91
+      "observed": 28,
+      "remaining": 72
     },
     "institutions": {
       "target": 40,
@@ -43,13 +43,13 @@
     },
     "healthyNewsSources": {
       "target": 100,
-      "observed": 94,
-      "remaining": 6
+      "observed": 104,
+      "remaining": 0
     },
     "publicPagesExcludingNews": {
       "target": 2200,
-      "observed": 511,
-      "remaining": 1689
+      "observed": 542,
+      "remaining": 1658
     },
     "reviewedIntents": {
       "target": 824,
@@ -62,92 +62,109 @@
       "remaining": 0
     }
   },
-  "guideDepth": {
-    "published": 254,
-    "reviewedEditions": 7,
-    "awaitingReview": 247,
-    "newCanonicalGuidesStillNeeded": 246,
-    "reviewedSubstantialGuidesStillNeeded": 493,
-    "items": "guide-depth.jsonl"
-  },
-  "currentRuntimeTracker": "https://kitaalef.com/api/editorial/progress",
   "live": {
-    "release": "ff3fd0248f67e794e9d464837e972dc0d96a325f",
-    "distinctPublicCanonicals": 514,
-    "observedAt": "2026-12-03T20:25:01.918Z",
-    "counts": {
-      "guides": 254,
-      "lessons": 60,
-      "worksheets": 50,
-      "games": 30,
+    "asOf": "2026-12-03T21:18:25.942Z",
+    "release": "03fdf97a7670cea13f7eb7565bcef70b3d234e42",
+    "targets": {
+      "guides": 500,
+      "lessons": 500,
+      "worksheets": 1000,
       "toolsAndGames": 100,
-      "calendarPages": 9,
-      "institutions": 56,
-      "healthyNewsSources": 94,
-      "publicPagesExcludingNews": 511,
+      "games": 30,
+      "calendarPages": 100,
+      "institutions": 40,
+      "healthyNewsSources": 100,
+      "publicPagesExcludingNews": 2200,
       "reviewedIntents": 824,
       "reviewedPhrases": 4739
     },
-    "reviewedEditionsLive": 7,
-    "mappedIntents": 48,
-    "registeredNewsSources": 109
-  },
-  "research": {
-    "groupsAssessed": 824,
-    "phrasesAssessed": 4739,
-    "mappedToPublishedCanonical": 48,
-    "otherDecisions": 776,
-    "register": "../seo/assessments.jsonl"
-  },
-  "sources": {
-    "registered": 109,
-    "healthyWithRecentSuccess": 94,
-    "newEndpointsIndividuallyVerified": 90,
-    "newIsraeliEndpoints": 19,
-    "registry": "source-checks.json"
-  },
-  "sitemap": "https://kitaalef.com/sitemap.xml",
-  "sitemaps": [
-    "https://kitaalef.com/sitemaps/site.xml",
-    "https://kitaalef.com/sitemaps/learning.xml",
-    "https://kitaalef.com/sitemaps/worksheets.xml",
-    "https://kitaalef.com/sitemaps/kindergarten.xml",
-    "https://kitaalef.com/sitemaps/teachers.xml",
-    "https://kitaalef.com/sitemaps/parents.xml",
-    "https://kitaalef.com/sitemaps/students.xml",
-    "https://kitaalef.com/sitemaps/exams.xml",
-    "https://kitaalef.com/sitemaps/games.xml",
-    "https://kitaalef.com/sitemaps/tools.xml",
-    "https://kitaalef.com/sitemaps/calendar.xml",
-    "https://kitaalef.com/sitemaps/magazine.xml",
-    "https://kitaalef.com/sitemaps/news.xml",
-    "https://kitaalef.com/sitemaps/recent-news.xml"
-  ],
-  "editorialDecisions": "../seo/assessments.jsonl",
-  "execution": "workflow.json",
-  "scheduledContinuation": {
-    "active": true,
-    "timezone": "Asia/Jerusalem",
-    "lastFiredAt": "2026-12-03T20:11:13.407133+00:00",
-    "next": "2026-12-04T04:10:00+02:00",
-    "hours": [
-      4,
-      10,
-      16,
-      22
-    ],
-    "minute": 10
-  },
-  "receipts": [
-    {
-      "at": "2026-12-03T20:26:14.046589767Z",
-      "message": "KitaAlef verified release canonicals ff3fd0248f67e794e9d464837e972dc0d96a325f 514"
+    "counts": {
+      "guides": 254,
+      "lessons": 64,
+      "worksheets": 58,
+      "games": 30,
+      "toolsAndGames": 100,
+      "calendarPages": 28,
+      "institutions": 56,
+      "healthyNewsSources": 104,
+      "publicPagesExcludingNews": 542,
+      "reviewedIntents": 824,
+      "reviewedPhrases": 4739
     },
-    {
-      "at": "2026-12-03T20:26:14.046622208Z",
-      "message": "KitaAlef public release inventory {\"release\":\"ff3fd0248f67e794e9d464837e972dc0d96a325f\",\"distinctPublicCanonicals\":514,\"observedAt\":\"2026-12-03T20:25:01.918Z\",\"counts\":{\"guides\":254,\"lessons\":60,\"worksheets\":50,\"games\":30,\"toolsAndGames\":100,\"calendarPages\":9,\"institutions\":56,\"healthyNewsSources\":94,\"publicPagesExcludingNews\":511,\"reviewedIntents\":824,\"reviewedPhrases\":4739},\"reviewedEditionsLive\":7,\"mappedIntents\":48,\"registeredNewsSources\":109}"
-    }
-  ],
-  "nextBatch": "next-batch.json",
-  "verification": "verification-2026-12-03.json"
+    "distinctPublicCanonicals": 545,
+    "reviewedEditionsLive": 13,
+    "mappedIntents": 50,
+    "lastCompletedNewsCycle": "2026-12-03T21:18:04.713Z",
+    "registeredNewsSources": 120,
+    "editorialProviderRequests": 120,
+    "editorialExternalProviderUsd": 0.077756,
+    "spendingMode": "Separate editorial usage ledger with pre-request reservations and campaign and daily ceilings",
+    "editorialUnsettledReserveUsd": 0.011715,
+    "editorialSpendCeilingsUsd": {
+      "campaign": 35,
+      "daily": 8
+    },
+    "editorialTokens": {
+      "input": 81715,
+      "output": 109068
+    },
+    "editorialWorkflow": [
+      {
+        "kind": "assisted-learning",
+        "state": "REVISE",
+        "count": 4
+      },
+      {
+        "kind": "assisted-guides",
+        "state": "PUBLISHED",
+        "count": 6
+      },
+      {
+        "kind": "assisted-learning",
+        "state": "HOLD",
+        "count": 12
+      },
+      {
+        "kind": "assisted-guides",
+        "state": "RUNNING",
+        "count": 2
+      },
+      {
+        "kind": "assisted-learning",
+        "state": "RUNNING",
+        "count": 1
+      },
+      {
+        "kind": "assisted-guides",
+        "state": "HOLD",
+        "count": 79
+      }
+    ],
+    "independentlyModelReviewedGuides": 6,
+    "countBasis": "Catalogue and published rows. Content depth and actual search index membership require separate evidence."
+  },
+  "sitemaps": {
+    "https://kitaalef.com/sitemaps/site.xml": 23,
+    "https://kitaalef.com/sitemaps/learning.xml": 65,
+    "https://kitaalef.com/sitemaps/worksheets.xml": 59,
+    "https://kitaalef.com/sitemaps/kindergarten.xml": 1,
+    "https://kitaalef.com/sitemaps/teachers.xml": 7,
+    "https://kitaalef.com/sitemaps/parents.xml": 1,
+    "https://kitaalef.com/sitemaps/students.xml": 1,
+    "https://kitaalef.com/sitemaps/exams.xml": 2,
+    "https://kitaalef.com/sitemaps/games.xml": 31,
+    "https://kitaalef.com/sitemaps/tools.xml": 72,
+    "https://kitaalef.com/sitemaps/calendar.xml": 28,
+    "https://kitaalef.com/sitemaps/magazine.xml": 254,
+    "https://kitaalef.com/sitemaps/news.xml": 1,
+    "https://kitaalef.com/sitemaps/recent-news.xml": 1
+  },
+  "guideDepth": {
+    "reviewedEditions": 15,
+    "awaitingReview": 239,
+    "reviewedSubstantialGuidesStillNeeded": 485,
+    "items": "guide-depth.jsonl"
+  },
+  "editorialDecisions": "../seo/assessments.jsonl",
+  "execution": "workflow.json"
 }

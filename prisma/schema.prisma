@@ -935,3 +935,12 @@ model EditorialLearningUnit {
   updatedAt   DateTime @updatedAt
   @@index([updatedAt])
 }
+
+
+// Server-only resumable working copy. No public reader uses unpublished drafts.
+model EditorialLearningDraft {
+  key       String @id
+  sheetCount Int
+  draft     Json
+  feedback  String?
+}
