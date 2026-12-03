@@ -1,0 +1,190 @@
+{
+  "productionCommit": "f994dc3c12e1df47027aa4c2a6d3d1e7a7338987",
+  "verifiedAt": "2026-12-03T22:13:22.453381+00:00",
+  "crawl": {
+    "checked": "2026-12-03T22:13:15.347257+00:00",
+    "origin": "https://kitaalef.com",
+    "index": "https://kitaalef.com/sitemap.xml",
+    "maps": {
+      "https://kitaalef.com/sitemaps/site.xml": 23,
+      "https://kitaalef.com/sitemaps/learning.xml": 85,
+      "https://kitaalef.com/sitemaps/worksheets.xml": 87,
+      "https://kitaalef.com/sitemaps/kindergarten.xml": 1,
+      "https://kitaalef.com/sitemaps/teachers.xml": 7,
+      "https://kitaalef.com/sitemaps/parents.xml": 1,
+      "https://kitaalef.com/sitemaps/students.xml": 1,
+      "https://kitaalef.com/sitemaps/exams.xml": 2,
+      "https://kitaalef.com/sitemaps/games.xml": 31,
+      "https://kitaalef.com/sitemaps/tools.xml": 72,
+      "https://kitaalef.com/sitemaps/calendar.xml": 57,
+      "https://kitaalef.com/sitemaps/magazine.xml": 285,
+      "https://kitaalef.com/sitemaps/news.xml": 1,
+      "https://kitaalef.com/sitemaps/recent-news.xml": 1
+    },
+    "unique": 653,
+    "totalEntries": 654,
+    "repeatedListings": {
+      "/news/skywatch-2026-12-13": [
+        "/sitemaps/news.xml",
+        "/sitemaps/recent-news.xml"
+      ]
+    },
+    "duplicateTitles": [],
+    "duplicateDescriptions": [],
+    "duplicateBodies": [],
+    "similarVisibleText": [],
+    "emptyDescription": [],
+    "unreachableFromHome": [],
+    "blocked": []
+  },
+  "unitTests": 201,
+  "testSuites": 11,
+  "printValidation": {
+    "worksheetPDFs": 70,
+    "studioPDFs": 6,
+    "verifiedPageFootersAndQRs": 152,
+    "crossAccountAndUnsignedRequests": "403"
+  },
+  "publicURLs": {
+    "at": "2026-12-03T22:13:20.449Z",
+    "release": "f994dc3c12e1df47027aa4c2a6d3d1e7a7338987",
+    "verified": [
+      {
+        "url": "https://kitaalef.com/learn/rhythm-phase",
+        "title": "מתי שני מקצבים נפגשים? חזרה משותפת ונקודת התחלה",
+        "http": 200,
+        "robots": "index, follow, max-image-preview:large"
+      },
+      {
+        "url": "https://kitaalef.com/worksheets/rhythm-overlap-score",
+        "title": "בונים פרטיטורת נקודות ומונים מכות משותפות",
+        "http": 200,
+        "robots": "index, follow, max-image-preview:large"
+      },
+      {
+        "url": "https://kitaalef.com/worksheets/rhythm-offset-rehearsal",
+        "title": "מתקנים כניסה מאוחרת כדי לקבוע מפגש רצוי",
+        "http": 200,
+        "robots": "index, follow, max-image-preview:large"
+      },
+      {
+        "url": "https://kitaalef.com/learn/simpson-aggregation",
+        "title": "כשמגמה מתהפכת באיחוד קבוצות: פרדוקס סימפסון",
+        "http": 200,
+        "robots": "index, follow, max-image-preview:large"
+      },
+      {
+        "url": "https://kitaalef.com/worksheets/shared-case-mix",
+        "title": "בחירת הרכב אחיד להשוואת ביצועים",
+        "http": 200,
+        "robots": "index, follow, max-image-preview:large"
+      },
+      {
+        "url": "https://kitaalef.com/learn/path-endpoints",
+        "title": "קו שחוזר לנקודת המוצא וקו שנשאר פתוח",
+        "http": 200,
+        "robots": "index, follow, max-image-preview:large"
+      },
+      {
+        "url": "https://kitaalef.com/worksheets/trace-the-two-ends",
+        "title": "מטיילים עם האצבע ובודקים את הקצוות",
+        "http": 200,
+        "robots": "index, follow, max-image-preview:large"
+      },
+      {
+        "url": "https://kitaalef.com/calendars/rosh-haayin-aftercare-5787",
+        "title": "צהרוני ראש העין · מתי יש קייטנה ומתי אין פעילות",
+        "http": 200,
+        "robots": "index, follow, max-image-preview:large"
+      },
+      {
+        "url": "https://kitaalef.com/calendars/weizmann-5787",
+        "title": "מכון ויצמן למדע · הוראה, ימי השלמה וחלונות בחינה בתשפ״ז",
+        "http": 200,
+        "robots": "index, follow, max-image-preview:large"
+      },
+      {
+        "url": "https://kitaalef.com/calendars/levinsky-wingate-5787",
+        "title": "לוינסקי־וינגייט · שבועות קמפוס, סדנאות וימי טקס בתשפ״ז",
+        "http": 200,
+        "robots": "index, follow, max-image-preview:large"
+      },
+      {
+        "url": "https://kitaalef.com/calendars/herzog-oral-law-sundays-5787",
+        "title": "תושב״ע נשים בהרצוג · מפגשי ראשון, הגעה לקמפוס וקיץ מרחוק",
+        "http": 200,
+        "robots": "index, follow, max-image-preview:large"
+      },
+      {
+        "url": "https://kitaalef.com/magazine/hanukkah-shadows",
+        "title": "תיאטרון צלליות לחנוכה באור פנס",
+        "http": 200,
+        "robots": "index, follow, max-image-preview:large"
+      },
+      {
+        "url": "https://kitaalef.com/magazine/passover-questions",
+        "title": "ארבע שאלות מקוריות לשולחן חג",
+        "http": 200,
+        "robots": "index, follow, max-image-preview:large"
+      },
+      {
+        "url": "https://kitaalef.com/worksheets/singular-plural-agreement-activity-f6f900701",
+        "title": "עריכת שלושה כיתובים לתערוכת החצר בלשון רבים",
+        "http": 200,
+        "robots": "index, follow, max-image-preview:large"
+      },
+      {
+        "url": "https://kitaalef.com/learn/unlabelled-number-line",
+        "title": "מגלים קנה מידה בציר חסר",
+        "http": 200,
+        "robots": "index, follow, max-image-preview:large"
+      },
+      {
+        "url": "https://kitaalef.com/learn/paired-observations",
+        "title": "ניתוח הבדלים בתוך אותם אנשים",
+        "http": 200,
+        "robots": "index, follow, max-image-preview:large"
+      },
+      {
+        "url": "https://kitaalef.com/worksheets/paired-observations-understanding-changes",
+        "title": "הבנת השינויים בתצפיות",
+        "http": 200,
+        "robots": "index, follow, max-image-preview:large"
+      },
+      {
+        "url": "https://kitaalef.com/worksheets/paired-observations-practical-application",
+        "title": "יישום מעשי של ניתוח הבדלים",
+        "http": 200,
+        "robots": "index, follow, max-image-preview:large"
+      },
+      {
+        "url": "https://kitaalef.com/learn/unit-of-analysis",
+        "title": "פרט, תצפית וקבוצת המדידה",
+        "http": 200,
+        "robots": "index, follow, max-image-preview:large"
+      }
+    ]
+  },
+  "automaticProvider": {
+    "spendUsd": 0.550471,
+    "unsettledUsd": 0.080916,
+    "limitsUsd": {
+      "campaign": 35,
+      "daily": 8
+    }
+  },
+  "screenshotViews": 9,
+  "screenshots": 18,
+  "actualInstalledBrowserScreenshot": false,
+  "recurrentEditorialJob": {
+    "enabledWhenChecked": true,
+    "hoursJerusalem": [
+      4,
+      10,
+      16,
+      22
+    ]
+  },
+  "officialSourceReceipts": "source-checks.json",
+  "nextBatch": "next-batch.json"
+}
