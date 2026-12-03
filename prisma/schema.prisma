@@ -655,3 +655,130 @@ model VisitorPresence {
   lastSeen DateTime
   @@index([lastSeen])
 }
+
+model LearningAccount {
+  id String @id @default(cuid())
+  email String @unique
+  passwordHash String?
+  googleSub String? @unique
+  persona String?
+  shareCode String @unique @default(cuid())
+  createdAt DateTime @default(now())
+  sessions LearningSession[]
+  items LearningItem[]
+  events LearningEvent[]
+  received LearningDelivery[]
+}
+model LearningSession {
+  token String @id
+  accountId String
+  account LearningAccount @relation(fields:[accountId], references:[id], onDelete:Cascade)
+  expiresAt DateTime
+  @@index([expiresAt])
+}
+model LearningItem {
+  accountId String
+  account LearningAccount @relation(fields:[accountId],references:[id],onDelete:Cascade)
+  slug String
+  saved Boolean @default(false)
+  rating Int?
+  completed Boolean @default(false)
+  @@id([accountId,slug])
+  @@index([slug])
+}
+model LearningEvent {
+  id String @id @default(cuid())
+  accountId String
+  account LearningAccount @relation(fields:[accountId],references:[id],onDelete:Cascade)
+  slug String
+  kind String
+  at DateTime @default(now())
+  @@index([accountId,at])
+}
+model LearningDelivery {
+  recipientId String
+  recipient LearningAccount @relation(fields:[recipientId],references:[id],onDelete:Cascade)
+  slug String
+  at DateTime @default(now())
+  @@id([recipientId,slug])
+}
+model LearningConversion {
+  day String
+  action String
+  stage String
+  count Int @default(0)
+  @@id([day,action,stage])
+}
+
+/// Short-lived, browser-bound continuation. The browser receives only opaque keys.
+model LearningAuthAttempt {
+  key String @id
+  browserHash String
+  intent Json
+  expiresAt DateTime
+  phase String @default("pending")
+  @@index([expiresAt])
+}
+model AcademicPeriod {
+  id String @id @default(cuid())
+  institution String
+  kind String
+  title String
+  startsOn String
+  endsOn String
+  source String
+  updatedAt DateTime @updatedAt
+  @@index([institution, startsOn])
+}
+
+model Publication {
+  slug String @id
+  channel String
+  category String
+  title String
+  intro String
+  sections Json
+  resource String
+  origin String
+  evidence Json
+  status String
+  version String
+  publishedAt DateTime?
+  updatedAt DateTime @updatedAt
+  @@index([channel,status,publishedAt])
+}
+model NewsSource {
+  key String @id
+  label String
+  url String
+  etag String?
+  lastModified String?
+  checkedAt DateTime?
+  succeededAt DateTime?
+  nextAt DateTime
+  leaseUntil DateTime?
+  leaseId String?
+  failures Int @default(0)
+  state String
+  detail String?
+  @@index([nextAt])
+}
+model NewsRecord {
+  key String @id
+  source String
+  url String
+  title String
+  eventAt DateTime
+  fetchedAt DateTime @default(now())
+  status String
+  stages Json
+  evidence Json
+  @@index([status,eventAt])
+}
+model RadarRun {
+  slot DateTime @id
+  startedAt DateTime @default(now())
+  finishedAt DateTime?
+  checked Int @default(0)
+  published Int @default(0)
+}

@@ -1,3 +1,4 @@
+import { finishLearningGoogle } from "@/lib/learning/google";
 import { NextResponse } from "next/server";
 import { cookies } from "next/headers";
 import { prisma } from "@/lib/db";
@@ -17,6 +18,7 @@ export const dynamic = "force-dynamic";
  * Invite-only access stays intact.
  */
 export async function GET(req: Request) {
+  if(new URL(req.url).searchParams.get("state")?.startsWith("learning.")) return finishLearningGoogle(req);
   const origin = appOrigin(req);
   const go = (path: string) => NextResponse.redirect(`${origin}${path}`);
   if (!googleEnabled()) return go("/login");

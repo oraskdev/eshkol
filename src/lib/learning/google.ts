@@ -1,0 +1,64 @@
+import { NextResponse } from "next/server";
+import { Prisma } from "@prisma/client";
+import { prisma } from "@/lib/db";
+import {
+  appOrigin,
+  exchangeGoogleCode,
+  googleRedirectUri,
+} from "@/lib/auth/google";
+import { countConversion, openLearningSession } from "./access";
+import { readContinuation } from "./continuation";
+
+export async function finishLearningGoogle(req: Request) {
+  const url = new URL(req.url),
+    origin = appOrigin(req);
+  const key = (url.searchParams.get("state") || "").slice("learning.".length);
+  const record = await readContinuation(key);
+  if (!record) return NextResponse.redirect(new URL("/learn", origin));
+  const { intent } = record;
+  const dest = new URL(intent.url, origin);
+  const claim = await prisma.learningAuthAttempt.updateMany({
+    where: { key, phase: "pending" },
+    data: { phase: "processing" },
+  });
+  if (!claim.count) return NextResponse.redirect(dest);
+  let success = false;
+  const code = url.searchParams.get("code");
+  const identity = code
+    ? await exchangeGoogleCode(code, googleRedirectUri(req))
+    : null;
+  if (identity) {
+    // A password signup does not establish ownership of its email address.
+    const existing = await prisma.learningAccount.findUnique({
+      where: { googleSub: identity.sub },
+    });
+    let account = existing;
+    if (!account) {
+      try {
+        account = await prisma.learningAccount.create({
+          data: { googleSub: identity.sub, email: identity.email },
+        });
+      } catch (error) {
+        if (
+          !(error instanceof Prisma.PrismaClientKnownRequestError) ||
+          error.code !== "P2002"
+        )
+          throw error;
+        account = await prisma.learningAccount.findUnique({
+          where: { googleSub: identity.sub },
+        });
+      }
+    }
+    if (account) {
+      await openLearningSession(account.id);
+      await countConversion(intent.action, existing ? "login" : "registered");
+      success = true;
+    }
+  }
+  await prisma.learningAuthAttempt.update({
+    where: { key },
+    data: { phase: success ? "success" : "cancelled" },
+  });
+  dest.searchParams.set("ka_return", key);
+  return NextResponse.redirect(dest);
+}

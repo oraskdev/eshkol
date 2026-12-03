@@ -39,6 +39,6 @@ export default function Ideas() {
     {ideas.map(([occasion, title, instructions, digital]) => <section key={title}><p className="market-kicker">{occasion}</p><h2>{title}</h2><p>{instructions}</p><p>{digital}</p></section>)}
     <h2>רוצים רעיון שילווה את הכיתה כל השנה?</h2>
     <p>נשמח לחשוב יחד איזו פעילות תתאים לילדים שלכם. כתבו ל־<a dir="ltr" href={`mailto:${SALES}`}>{SALES}</a>.</p>
-    <Link className="market-button" href="/#contact">לקבלת הצעה לכיתה שלנו ←</Link>
+    <Link className="market-button" href="/custom-apps#contact">לקבלת הצעה לכיתה שלנו ←</Link>
   </article></SiteFrame>;
 }

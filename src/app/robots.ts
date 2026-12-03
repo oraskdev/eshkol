@@ -2,7 +2,7 @@ import type { MetadataRoute } from "next";
 import { COVER_PATHS, PUBLIC_PATHS, SITE } from "@/lib/public-site";
 
 export default function robots(): MetadataRoute.Robots {
-  const allow = [...PUBLIC_PATHS.flatMap(p => [p + "$", p + "?"]), "/_next/static/", "/icons/", "/icon.svg", "/favicon.ico",
+  const allow = [...PUBLIC_PATHS.flatMap(p => [p + "$", p + "?"]), "/magazine/","/news/","/rss/","/sitemaps/","/editorial/","/_next/static/", "/icons/", "/icon.svg", "/favicon.ico",
     "/favicon.png", "/class-adventure.webp", "/class-studio.webp", "/class-medal.webp", "/kita-prism.webp", "/class-islands.webp", ...COVER_PATHS, "/sitemap.xml", "/llms.txt"];
   return {
     rules: [

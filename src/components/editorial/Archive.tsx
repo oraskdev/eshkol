@@ -1,0 +1,17 @@
+import Link from "next/link";
+import {SiteFrame} from "@/components/marketing/SiteFrame";
+import {prisma} from "@/lib/db";
+import {categories,type Category} from "@/lib/editorial/categories";
+import {channelName,categoryName,publicDate,type Channel} from "@/lib/editorial/read";
+
+export async function Archive({channel,query,category}:{channel:Channel;query?:string;category?:string}){
+ const title=channelName[channel],q=(query||"").trim().slice(0,100);
+ const rows=await prisma.publication.findMany({where:{channel,status:"PUBLISHED",publishedAt:{lte:new Date()},...(category?{category}:{}),...(q?{OR:[{title:{contains:q}},{intro:{contains:q}}]}:{})},orderBy:[{publishedAt:"desc"},{title:"asc"}],select:{title:true,intro:true,slug:true,category:true,publishedAt:true},take:300});
+ return <SiteFrame><section className="library"><h1>{title}</h1><p>{channel==="news"?"עדכונים ממקורות ראשוניים וקישורים להתנסות בכיתה.":"מדריכים קצרים שאפשר לנסות בבית, בגן, בכיתה ובאקדמיה. לכל מדריך דוגמה והצעה לבדיקת התוצאה."}</p>
+ {channel==="magazine"&&<nav aria-label="מדורי המגזין" className="learn-buttons">{Object.entries(categories).map(([key,[name]])=><Link key={key} href={"/magazine/category/"+key}>{name}</Link>)}</nav>}
+ {category&&<h2>{categories[category as Category]?.[0]}</h2>}
+ <form className="library-filter"><label>חיפוש {channel==="news"?"בחדשות":"במדריכים"}<input name="q" maxLength={100} defaultValue={q}/></label><button>חיפוש</button></form>
+ <div className="resource-grid">{rows.map(r=><Link key={r.slug} href={"/"+channel+"/"+r.slug}><small>{categoryName(r.category)} · {publicDate(r.publishedAt!)}</small><strong>{r.title}</strong><p>{r.intro}</p></Link>)}</div>
+ {!rows.length&&<p>{q?"לא נמצאו תוצאות לחיפוש הזה.":"עדיין אין ידיעות שעברו את בדיקות הפרסום. הסריקה הבאה מתבצעת אוטומטית."}</p>}
+ <Link href={"/rss/"+channel+".xml"}>עדכונים ב־RSS</Link> · <Link href="/news/editorial">מקורות, מדיניות ותיקונים</Link></section></SiteFrame>;
+}

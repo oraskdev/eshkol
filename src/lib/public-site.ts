@@ -1,10 +1,12 @@
+import {categories} from "./editorial/categories";
 import type { Metadata } from "next";
+import { resources,centers } from "./learning/catalog";
 import { guides, guidePath, coverPath } from "./activity-guides";
 
 export const SITE = "https://kitaalef.com";
 export const SALES = "Sales@kitaalef.com";
 export const OPERATOR = "כיתה אלף קום";
-export const PUBLIC_PATHS = ["/", "/about", "/class-committee-ideas", "/accessibility", "/cookies", ...guides.map(guidePath)];
+export const PUBLIC_PATHS = ["/", "/magazine","/news","/news/editorial",...Object.keys(categories).map(c=>"/magazine/category/"+c), "/custom-apps", ...Object.keys(centers).map(s=>"/"+s), ...resources.map(r=>"/learn/"+r.slug), "/about", "/class-committee-ideas", "/accessibility", "/cookies", ...guides.map(guidePath)];
 
 export const COVER_PATHS = guides.map(coverPath);
 
@@ -17,3 +19,5 @@ export function publicMetadata(path: (typeof PUBLIC_PATHS)[number], title: strin
     twitter: { card: "summary_large_image", title, description, images: [image.url] },
   };
 }
+
+export function publicBrowsingPath(path:string){return PUBLIC_PATHS.includes(path)||/^\/(magazine|news)\/[a-z0-9-]{1,68}$/.test(path);}

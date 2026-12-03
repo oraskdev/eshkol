@@ -4,10 +4,11 @@ export default function manifest(): MetadataRoute.Manifest {
   return {
     name: "KitaAlef",
     short_name: "KitaAlef",
-    description: "המרחב הפרטי של הכיתה שלכם",
+    description: "כל ישראל לומדת · דפי עבודה, משחקים וכלי למידה",
     lang: "he",
     dir: "rtl",
-    start_url: "/world",
+    id: "/",
+    start_url: "/",
     scope: "/",
     display: "standalone",
     orientation: "portrait",

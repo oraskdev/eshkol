@@ -11,14 +11,15 @@ const securityHeaders = [
 
 const nextConfig: NextConfig = {
   poweredByHeader: false,
-  serverExternalPackages: ["sharp"],
+  serverExternalPackages: ["sharp","pdfkit"],
+  outputFileTracingIncludes: { "/api/learning/file": ["./assets/learning/*","./public/icons/icon-192.png","./node_modules/pdfkit/js/data/*"] },
   // Uploads: photos (6 MB) and the intro video (up to 25 MB).
   experimental: { serverActions: { bodySizeLimit: "30mb" }, proxyClientMaxBodySize: "30mb" },
   async headers() {
     return [
       { source: "/:path*", headers: securityHeaders },
-      ...[...PUBLIC_PATHS, "/sitemap.xml", "/robots.txt", "/class-adventure.webp", "/class-studio.webp", "/class-medal.webp", "/kita-prism.webp", "/class-islands.webp", "/llms.txt", "/icon.svg", "/icons/:asset*", "/favicon.ico", "/favicon.png", ...COVER_PATHS].map((source) => ({
-        source, headers: [{ key: "X-Robots-Tag", value: "index, follow" }],
+      ...[...PUBLIC_PATHS, "/magazine/:slug","/news/:slug","/editorial/:asset","/sitemaps/:map","/rss/:feed", "/sitemap.xml", "/robots.txt", "/class-adventure.webp", "/class-studio.webp", "/class-medal.webp", "/kita-prism.webp", "/class-islands.webp", "/llms.txt", "/icon.svg", "/icons/:asset*", "/favicon.ico", "/favicon.png", ...COVER_PATHS].map((source) => ({
+        source, headers: [{ key: "X-Robots-Tag", value: "index, follow, max-image-preview:large" }],
       })),
       { source: "/sw.js", headers: [{ key: "Cache-Control", value: "no-cache" }] },
     ];
