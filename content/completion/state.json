@@ -1,32 +1,82 @@
 {
-  "snapshotBasis": "Last external full crawl prior to this release; supersede using the live progress endpoint and production reconciliation script.",
-  "verifiedAt": "2026-12-03T18:23:13.791123+00:00",
-  "productionRelease": "4913c566eea1dfc5c852b7fda39ab291dbca704a",
-  "distinctPublicCanonicals": 486,
-  "targets": {
-    "guides": 500,
-    "lessons": 500,
-    "worksheets": 1000,
-    "toolsAndGames": 100,
-    "games": 30,
-    "calendarPages": 100,
-    "institutions": 40,
-    "healthyNewsSources": 100,
-    "publicPagesExcludingNews": 2200,
-    "reviewedIntents": 824,
-    "reviewedPhrases": 4739
+  "verifiedAt": "2026-12-03T20:00:36.165050619Z",
+  "origin": "https://kitaalef.com",
+  "productionRelease": "6e27f93c5361061ed99300b4c3af85d0bd981565",
+  "renderDeployment": "dep-dc8sis4s728c73fgb6pg",
+  "snapshotBasis": "Render verified every public canonical against the released progress endpoint, database and 14 production child sitemaps. Catalogue and research subtotals were checked on the release tree. Refresh mutable source health from the public tracker.",
+  "distinctPublicCanonicals": 505,
+  "inventory": {
+    "guides": {
+      "target": 500,
+      "observed": 254,
+      "remaining": 246
+    },
+    "lessons": {
+      "target": 500,
+      "observed": 57,
+      "remaining": 443
+    },
+    "worksheets": {
+      "target": 1000,
+      "observed": 44,
+      "remaining": 956
+    },
+    "toolsAndGames": {
+      "target": 100,
+      "observed": 100,
+      "remaining": 0
+    },
+    "games": {
+      "target": 30,
+      "observed": 30,
+      "remaining": 0
+    },
+    "calendarPages": {
+      "target": 100,
+      "observed": 9,
+      "remaining": 91
+    },
+    "institutions": {
+      "target": 40,
+      "observed": 56,
+      "remaining": 0
+    },
+    "healthyNewsSources": {
+      "target": 100,
+      "observed": null,
+      "remaining": null
+    },
+    "publicPagesExcludingNews": {
+      "target": 2200,
+      "observed": 502,
+      "remaining": 1698
+    },
+    "reviewedIntents": {
+      "target": 824,
+      "observed": 824,
+      "remaining": 0
+    },
+    "reviewedPhrases": {
+      "target": 4739,
+      "observed": 4739,
+      "remaining": 0
+    }
   },
-  "published": {
-    "guides": 252,
-    "lessons": 52,
-    "worksheets": 34,
-    "games": 30,
-    "toolsAndGames": 100,
-    "calendarPages": 7,
-    "publicPagesExcludingNews": 483
+  "guideDepth": {
+    "reviewedEditions": 5,
+    "awaitingReview": 249,
+    "newCanonicalGuidesStillNeeded": 246,
+    "reviewedSubstantialGuidesStillNeeded": 495,
+    "items": "guide-depth.jsonl"
   },
-  "guideDepthItems": "guide-depth.jsonl",
-  "researchDecisions": "../seo/assessments.jsonl",
+  "newsSourceHealthEvidence": {
+    "time": "2026-12-03T19:59:18Z",
+    "registeredNews": 109,
+    "healthyAcrossAllMonitoredEndpoints": 96,
+    "totalIncludingCalendar": 110,
+    "minimumHealthyNews": 95
+  },
+  "editorialDecisions": "../seo/assessments.jsonl",
   "execution": "workflow.json",
   "currentRuntimeTracker": "https://kitaalef.com/api/editorial/progress"
 }

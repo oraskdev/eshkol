@@ -121,4 +121,13 @@ export async function verifyEditionRelease(db: PrismaClient) {
     previous = reason;
   }
   console.log("KitaAlef verified release canonicals", commit, ordered.length);
+  console.log("KitaAlef public release inventory", JSON.stringify({
+    release: commit,
+    distinctPublicCanonicals: ordered.length,
+    observedAt: progress.asOf,
+    counts: progress.counts,
+    reviewedEditionsLive: progress.reviewedEditionsLive,
+    mappedIntents: progress.mappedIntents,
+    registeredNewsSources: progress.registeredNewsSources,
+  }));
 }
