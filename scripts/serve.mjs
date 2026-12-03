@@ -3,6 +3,8 @@ import { spawn } from "node:child_process";
 const web = spawn("node", ["node_modules/next/dist/bin/next", "start"], {
   stdio: "inherit",
 });
+// Startup records capability only. No credentials or classroom data are logged.
+console.info("Editorial model credential configured", Boolean(process.env.OPENAI_API_KEY));
 let radar,
   stopping = false;
 function startRadar() {

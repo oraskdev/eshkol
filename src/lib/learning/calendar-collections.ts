@@ -1,3 +1,5 @@
+import verifiedTermDates from "./institution-calendars.json";
+
 type Period = [title: string, start: string, end: string];
 type Calendar = {
   slug: string;
@@ -11,6 +13,7 @@ type Calendar = {
 const daycare =
   "https://meyda.education.gov.il/files/PortalBaaluyot/POB/daycare/vacations-2627/";
 export const calendars: Calendar[] = [
+  ...verifiedTermDates.map((calendar) => ({ ...calendar, dates: calendar.dates.map(([title, start, end]): Period => [title, start, end]) })),
   {
     slug: "tau-5787",
     title: "שנת הלימודים באוניברסיטת תל אביב · תשפ״ז",

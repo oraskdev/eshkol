@@ -988,5 +988,126 @@
     "latestItemAt": "2026-12-03T19:31:14+00:00",
     "sampleTitleSha256": "35ec74c1bb33af0e508401467360d499e75e7a18d863e0118d46c608931a8669",
     "locality": "international"
+  },
+  {
+    "label": "National Council of Teachers of English",
+    "url": "https://ncte.org/feed/",
+    "key": "press-ncte-org",
+    "items": 10,
+    "checked": "2026-12-03T20:33:51.594412+00:00",
+    "recentItems": 10,
+    "latestItemAt": "2026-12-02T09:00:28+00:00",
+    "sampleTitleSha256": "91b36e00be4e50eae31370ab312f0bc6870de6c4a154723f22404fa48074c8af",
+    "locality": "international"
+  },
+  {
+    "label": "מכון שיטים",
+    "url": "https://www.chagim.org.il/blog-feed.xml",
+    "key": "press-chagim-org-il",
+    "items": 20,
+    "checked": "2026-12-03T20:33:52.309897+00:00",
+    "recentItems": 20,
+    "latestItemAt": "2026-11-15T13:28:53+00:00",
+    "sampleTitleSha256": "50a416a8e56f10c75f8b551929b13f42f00cbc9ab5c4e7af1acfe4222e96f425",
+    "locality": "IL"
+  },
+  {
+    "label": "Hechinger Report at Teachers College",
+    "url": "https://hechingerreport.org/feed/",
+    "key": "press-hechingerreport-org",
+    "items": 10,
+    "checked": "2026-12-03T20:33:53.971679+00:00",
+    "recentItems": 10,
+    "latestItemAt": "2026-12-03T18:50:00+00:00",
+    "sampleTitleSha256": "285e6362717ad80ee19fbacf9f7829f1ec95d953b3cc47b53c852e186dc3754a",
+    "locality": "international"
+  },
+  {
+    "label": "Chartered College of Teaching",
+    "url": "https://chartered.college/feed/",
+    "key": "press-chartered-college",
+    "items": 10,
+    "checked": "2026-12-03T20:33:55.168544+00:00",
+    "recentItems": 7,
+    "latestItemAt": "2026-11-11T17:30:28+00:00",
+    "sampleTitleSha256": "dc91282fc12843d44e80a14a19bda91b6079df1b22a57b8c1895237fe630f3f4",
+    "locality": "international"
+  },
+  {
+    "label": "American Historical Association",
+    "url": "https://www.historians.org/feed/",
+    "key": "press-historians-org",
+    "items": 10,
+    "checked": "2026-12-03T20:33:57.581963+00:00",
+    "recentItems": 10,
+    "latestItemAt": "2026-12-03T18:23:05+00:00",
+    "sampleTitleSha256": "ecf88d47316d81eec3bc7714c9cdcabc1192f76dae4722dad403493492d7c5be",
+    "locality": "international"
+  },
+  {
+    "label": "University of Reading research",
+    "url": "https://research.reading.ac.uk/research-blog/feed/",
+    "key": "press-research-reading-ac-uk",
+    "items": 10,
+    "checked": "2026-12-03T20:33:59.628151+00:00",
+    "recentItems": 10,
+    "latestItemAt": "2026-07-21T11:56:15+00:00",
+    "sampleTitleSha256": "aa8c0f16424ba723b18d2bfca04993db97505228dc4d28a89bd439b7b1ff84a5",
+    "locality": "international"
+  },
+  {
+    "label": "University of Wisconsin Madison School of Education",
+    "url": "https://education.wisc.edu/feed/",
+    "key": "press-education-wisc-edu",
+    "items": 10,
+    "checked": "2026-12-03T20:34:00.088690+00:00",
+    "recentItems": 10,
+    "latestItemAt": "2026-12-03T19:15:09+00:00",
+    "sampleTitleSha256": "256c59923de24d0acef93684dbfc1ed0e1999d49c6a081aa2de277e61b324578",
+    "locality": "international"
+  },
+  {
+    "label": "Australian Academy of the Humanities",
+    "url": "https://humanities.org.au/feed/",
+    "key": "press-humanities-org-au",
+    "items": 12,
+    "checked": "2026-12-03T20:34:00.565372+00:00",
+    "recentItems": 12,
+    "latestItemAt": "2026-12-02T04:44:52+00:00",
+    "sampleTitleSha256": "9257f69b4619cec3d19f66baa11b20eb26723691bd3de953609fa2652114d469",
+    "locality": "international"
+  },
+  {
+    "label": "Council on Undergraduate Research",
+    "url": "https://www.cur.org/feed/",
+    "key": "press-cur-org",
+    "items": 10,
+    "checked": "2026-12-03T20:34:01.098758+00:00",
+    "recentItems": 10,
+    "latestItemAt": "2026-12-01T16:03:32+00:00",
+    "sampleTitleSha256": "8ccafbe86bef045e43cbe728cf4437a0dce3e22ec4743e3e84da3f6fd48dafad",
+    "locality": "international"
+  },
+  {
+    "label": "The Education Hub New Zealand",
+    "url": "https://theeducationhub.org.nz/feed/",
+    "key": "press-theeducationhub-org-nz",
+    "items": 12,
+    "checked": "2026-12-03T20:34:02.533897+00:00",
+    "recentItems": 12,
+    "latestItemAt": "2026-11-26T01:27:00+00:00",
+    "sampleTitleSha256": "5b5945dcfd1a9fc5c3a202b8c53643d5f4420eab6361af3ec37a68ff12f0736d",
+    "locality": "international"
+  },
+  {
+    "label": "National Association of State Boards of Education",
+    "url": "https://www.nasbe.org/feed/",
+    "key": "press-nasbe-org",
+    "items": 10,
+    "checked": "2026-12-03T20:34:03.068664+00:00",
+    "recentItems": 10,
+    "latestItemAt": "2026-11-23T15:27:22+00:00",
+    "sampleTitleSha256": "942e2cb2f3cea4a735ddfa1d03aa4d09ad10287fb8e0ab6c62aa1b2b614aa939",
+    "locality": "international"
   }
 ]
