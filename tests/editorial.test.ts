@@ -152,3 +152,34 @@ it("publishes one validated queued guide per day across competing workers", asyn
     await db.publication.deleteMany({ where: { slug: { in: slugs } } });
   }
 });
+
+it("keeps verified news through transient errors and withdraws a deleted original release", async () => {
+  const { recheckPublished } = await import("../scripts/editorial/recheck");
+  await due();
+  vi.stubGlobal("fetch", responses());
+  await scan(db, now);
+  const tomorrow = new Date(+now + 86400001);
+  vi.stubGlobal(
+    "fetch",
+    async () => new Response("unavailable", { status: 503 }),
+  );
+  await recheckPublished(db, tomorrow);
+  expect((await db.releaseEvidenceCheck.findFirstOrThrow()).lastState).toBe(
+    "RETRY",
+  );
+  expect(
+    await db.publication.count({
+      where: { status: "PUBLISHED", channel: "news" },
+    }),
+  ).toBe(1);
+  vi.stubGlobal("fetch", async () => new Response("gone", { status: 404 }));
+  await recheckPublished(db, new Date(+tomorrow + 3600001));
+  expect(
+    await db.publication.count({
+      where: { status: "PUBLISHED", channel: "news" },
+    }),
+  ).toBe(0);
+  expect((await db.releaseEvidenceCheck.findFirstOrThrow()).lastState).toBe(
+    "WITHHELD",
+  );
+});

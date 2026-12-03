@@ -27,7 +27,12 @@ export function classifyRelease(source: Source, item: any, now: Date) {
     return "REVIEW_REQUIRED";
   return "AUTO_ELIGIBLE";
 }
-async function official(
+export class SourceHTTPError extends Error {
+  constructor(public status: number) {
+    super("Source HTTP " + status);
+  }
+}
+export async function official(
   source: Source,
   path: string,
   headers: Record<string, string> = {},
@@ -54,7 +59,7 @@ async function official(
   );
   if (reply.status === 304) return { data: null, etag: null, modified: null };
   if (!reply.ok || !reply.headers.get("content-type")?.includes("json"))
-    throw new Error("Source HTTP " + reply.status);
+    throw new SourceHTTPError(reply.status);
   const reader = reply.body!.getReader(),
     chunks: Uint8Array[] = [];
   let size = 0;
@@ -254,6 +259,21 @@ export async function scan(db: PrismaClient, now = new Date()) {
             create: { key, ...data },
             update: data,
           });
+          if (status === "PUBLISHED" && evidence.length > 1) {
+            await tx.releaseEvidenceCheck.upsert({
+              where: { recordKey: key },
+              create: {
+                slug,
+                recordKey: key,
+                source: s.key,
+                releaseId: String(item.id),
+                tag: version,
+                eventAt,
+                nextAt: new Date(+now + 24 * HOUR),
+              },
+              update: {},
+            });
+          }
         });
       }
       await db.newsSource.updateMany({
