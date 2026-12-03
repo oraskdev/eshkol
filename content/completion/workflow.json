@@ -36,5 +36,6 @@
     "fieldPerformance": "Requires real-user p75 data",
     "physicalMobileApp": "Requires permitted physical iOS or Android device",
     "externalOAuthAndMail": "Requires controlled real accounts and deliverability verification"
-  }
+  },
+  "draftRecovery": "Reviewed learning packs retain a private working copy in PostgreSQL between request phases. Rejected questions carry their sheet and task positions into revision. Independent reviewers solve the revised prompts without answer keys. Working copies do not enter any public catalogue."
 }
