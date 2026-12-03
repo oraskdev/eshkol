@@ -6,8 +6,12 @@ export const editorialPricingSource =
   "https://developers.openai.com/api/docs/models/gpt-4o-mini";
 export const campaignCapMicros = 35_000_000;
 export const dailyCapMicros = 8_000_000;
-const charge = (input: number, output: number) =>
-  Math.ceil((15 * input + 60 * output) / 100);
+// https://developers.openai.com/api/docs/models/gpt-4.1-mini
+const solvingModel = "gpt-4.1-mini-2025-04-14";
+const charge = (model: string, input: number, output: number) =>
+  model === solvingModel
+    ? Math.ceil((40 * input + 160 * output) / 100)
+    : Math.ceil((15 * input + 60 * output) / 100);
 
 export class ProviderPause extends Error {
   constructor(
@@ -25,6 +29,8 @@ export async function writeJson(
   instructions: string,
   evidence: string,
   limit: number,
+  schema?: Record<string, unknown>,
+  useDefaultModel = false,
 ): Promise<unknown> {
   const key = process.env.OPENAI_API_KEY;
   if (!key || process.env.KITA_EDITORIAL_MODEL === "off")
@@ -35,8 +41,19 @@ export async function writeJson(
     { role: "system", content: instructions },
     { role: "user", content: evidence },
   ];
+  const model =
+    stage === "blind-indexed" && !useDefaultModel
+      ? solvingModel
+      : editorialModel;
+  const format = schema
+    ? {
+        type: "json_schema",
+        json_schema: { name: "educational_review", strict: true, schema },
+      }
+    : { type: "json_object" };
   const reserve = charge(
-    Buffer.byteLength(JSON.stringify(messages)) + 512,
+    model,
+    Buffer.byteLength(JSON.stringify({ messages, format })) + 512,
     limit,
   );
   const now = new Date();
@@ -60,7 +77,7 @@ export async function writeJson(
       data: {
         task,
         stage,
-        model: editorialModel,
+        model,
         month: now.toISOString().slice(0, 7),
         reservedMicros: reserve,
       },
@@ -83,8 +100,8 @@ export async function writeJson(
         "Content-Type": "application/json",
       },
       body: JSON.stringify({
-        model: editorialModel,
-        response_format: { type: "json_object" },
+        model,
+        response_format: format,
         messages,
         max_completion_tokens: limit,
         temperature: stage === "author" ? 0.62 : 0,
@@ -100,6 +117,17 @@ export async function writeJson(
       result: "HTTP_" + res.status,
       ...(refused ? { billedMicros: 0 } : {}),
     });
+    if (model === solvingModel && [403, 404].includes(res.status))
+      return writeJson(
+        db,
+        task,
+        stage,
+        instructions,
+        evidence,
+        limit,
+        schema,
+        true,
+      );
     throw new ProviderPause(
       [401, 403, 404].includes(res.status) ? 86400000 : 900000,
       "provider-" + res.status,
@@ -121,7 +149,7 @@ export async function writeJson(
     result: "METERED",
     inputTokens: inCount,
     outputTokens: outCount,
-    billedMicros: charge(inCount, outCount),
+    billedMicros: charge(model, inCount, outCount),
   });
   if (body.choices?.[0]?.finish_reason !== "stop")
     throw Error("Incomplete provider output");

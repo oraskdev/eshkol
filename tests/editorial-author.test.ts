@@ -100,3 +100,40 @@ it("keeps an uncertain transport charge reserved and identifies reused paragraph
     approveShape(prepared, [d.sections.map((s) => s.text).join(" ")]),
   ).toThrow();
 });
+
+it("reserves indexed blind reviews at the selected solver's own price", async () => {
+  vi.stubEnv("OPENAI_API_KEY", "test-fixture");
+  vi.stubGlobal(
+    "fetch",
+    vi.fn(async (_url: string, init: RequestInit) => {
+      const body = JSON.parse(String(init.body));
+      expect(body.model).toBe("gpt-4.1-mini-2025-04-14");
+      expect(body.response_format.json_schema.strict).toBe(true);
+      return Response.json({
+        choices: [
+          { finish_reason: "stop", message: { content: '{"answer":"a"}' } },
+        ],
+        usage: { prompt_tokens: 100, completion_tokens: 50 },
+      });
+    }),
+  );
+  await writeJson(
+    db,
+    "test-meter-indexed",
+    "blind-indexed",
+    "Solve independently",
+    "{}",
+    300,
+    {
+      type: "object",
+      properties: { answer: { type: "string" } },
+      required: ["answer"],
+      additionalProperties: false,
+    },
+  );
+  const receipt = await db.editorialCharge.findFirstOrThrow({
+    where: { task: "test-meter-indexed" },
+  });
+  expect(receipt.billedMicros).toBe(120);
+  expect(receipt.reservedMicros).toBeGreaterThan(120);
+});
