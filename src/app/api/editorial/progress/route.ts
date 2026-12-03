@@ -68,6 +68,7 @@ export async function GET() {
         in: [
           "assisted-guides",
           "assisted-learning",
+          "catalogue-printables",
           "discovered-learning-briefs",
         ],
       },
@@ -78,6 +79,23 @@ export async function GET() {
     select: { slug: true, proof: true, worksheets: true, updatedAt: true },
     orderBy: { updatedAt: "desc" },
   });
+  const separate = await prisma.editorialPrintable.findMany({
+    select: { proof: true },
+  });
+  const checkedSeparate = separate.filter((r) => {
+    const p = r.proof as {
+      pages?: number;
+      sha256?: string;
+      blindReview?: string;
+      solutionReview?: string;
+    };
+    return (
+      p.pages === 2 &&
+      /^[a-f0-9]{64}$/.test(p.sha256 ?? "") &&
+      p.blindReview &&
+      p.solutionReview
+    );
+  }).length;
   const printReceipts = approvedUnits
     .map((row) => {
       const proof = row.proof as {
@@ -178,10 +196,10 @@ export async function GET() {
       editorialExternalProviderUsd: (used._sum.billedMicros ?? 0) / 1e6,
       independentlyCheckedLearning: {
         lessons: printReceipts.length,
-        printedWorksheets: printReceipts.reduce(
-          (n, r) => n + r.checked.length,
-          0,
-        ),
+        standaloneCatalogueWorksheets: checkedSeparate,
+        printedWorksheets:
+          checkedSeparate +
+          printReceipts.reduce((n, r) => n + r.checked.length, 0),
         latest: printReceipts.slice(0, 3).map((r) => ({
           lesson: "/learn/" + r.slug,
           worksheets: r.checked.map((p) => "/worksheets/" + p.slug),

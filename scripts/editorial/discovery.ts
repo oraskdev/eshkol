@@ -92,12 +92,14 @@ async function bounded(r: Response) {
 }
 export async function discover(db: PrismaClient, now: Date) {
   let checked = 0;
+  await db.newsSource.createMany({
+    data: feeds.map((feed) => ({ ...feed, nextAt: now, state: "READY" })),
+    skipDuplicates: true,
+  });
   async function inspect(feed: (typeof feeds)[number]) {
     const origin = new URL(feed.url).origin;
-    const row = await db.newsSource.upsert({
+    const row = await db.newsSource.findUniqueOrThrow({
       where: { key: feed.key },
-      create: { ...feed, nextAt: now, state: "READY" },
-      update: {},
     });
     const leaseId = randomUUID();
     const claim = await db.newsSource.updateMany({

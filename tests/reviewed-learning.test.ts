@@ -120,3 +120,63 @@ it("accepts a reading witness only when the supplied passage contains the exact 
     false,
   );
 });
+
+it("publishes and withdraws a reviewed standalone worksheet without exposing its answers or duplicating its parent lesson", async () => {
+  const slug = "test-standalone-paper";
+  const lesson = resources[0];
+  const worksheet = { ...worksheets[0], topic: lesson.slug, slug };
+  const answers = [
+    { prompt: "שאלה", answer: "תשובה פרטית לניסוי", why: "הסבר" },
+  ];
+  try {
+    await db.editorialPrintable.create({
+      data: {
+        slug,
+        topic: lesson.slug,
+        purpose: "test",
+        worksheet,
+        answers,
+        proof: { test: true },
+      },
+    });
+    await refreshEditorialLibrary();
+    expect(allResources().filter((r) => r.slug === lesson.slug)).toHaveLength(
+      1,
+    );
+    expect(allPublicPaths()).toContain("/worksheets/" + slug);
+    expect(findWorksheet("ws-" + slug)).toEqual(worksheet);
+    expect(JSON.stringify(editorialPublic())).not.toContain(answers[0].answer);
+    expect(editorialSolutions().answers[slug]).toEqual(answers);
+  } finally {
+    await db.editorialPrintable.deleteMany({ where: { slug } });
+    await refreshEditorialLibrary();
+  }
+  expect(findWorksheet("ws-" + slug)).toBeUndefined();
+  expect(editorialSolutions().answers[slug]).toBeUndefined();
+});
+
+it("holds an entire standalone worksheet on an ambiguous task, missing premise or wrong literal answer", async () => {
+  const { checkPaperAnswers } = await import(
+    "../scripts/editorial/print-author"
+  );
+  const paper = {
+    tasks: [{ answer: "3" }, { answer: "א" }, { answer: "11" }],
+  } as Parameters<typeof checkPaperAnswers>[1];
+  const check = {
+    ready: true,
+    distinct: true,
+    selfContained: true,
+    one: "3",
+    two: "א",
+    three: "11",
+    report: "All three problems can be reconstructed independently.",
+  };
+  expect(checkPaperAnswers(check, paper)).toBe(check.report);
+  for (const wrong of [
+    { ready: false },
+    { distinct: false },
+    { selfContained: false },
+    { three: "9" },
+  ])
+    expect(() => checkPaperAnswers({ ...check, ...wrong }, paper)).toThrow();
+});

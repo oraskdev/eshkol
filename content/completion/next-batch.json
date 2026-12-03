@@ -19,8 +19,8 @@
     },
     {
       "requirement": "calendarPages",
-      "status": "open",
-      "next": "The two Jerusalem school calendars, Rosh HaAyin, Weizmann rotations, Herzog programmes and Levinsky-Wingate are live. Continue with different Israeli school systems and further institutions. Check each issuer PDF and colour legend, and withhold conflicting dates."
+      "status": "verified-at-last-crawl",
+      "next": "Recheck the 100 detailed Israeli education calendars, source links and dates on the next academic-year change. The December 3 live crawl verified 730 visible dated rows."
     },
     {
       "requirement": "healthyNewsSources",

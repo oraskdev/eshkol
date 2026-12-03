@@ -46,6 +46,7 @@ export async function writeJson(
       "blind-indexed",
       "blind-layered",
       "blind-by-resource",
+      "paper-blind",
       "passage-blind-review",
       "author-revision",
     ].includes(stage) && !useDefaultModel

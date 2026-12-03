@@ -81,20 +81,22 @@ export async function official(
 }
 export async function scan(db: PrismaClient, now = new Date()) {
   const slot = new Date(Math.floor(+now / 600000) * 600000);
-  await db.radarRun.upsert({ where: { slot }, create: { slot }, update: {} });
+  await db.radarRun.createMany({ data: [{ slot }], skipDuplicates: true });
   let checked = await discover(db, now),
     published = 0;
-  for (const [index, s] of sources.entries()) {
-    const source = await db.newsSource.upsert({
+  await db.newsSource.createMany({
+    data: sources.map((s, index) => ({
+      key: s.key,
+      label: s.name,
+      url: s.url,
+      nextAt: new Date(+slot + Math.floor(index / 3) * 600000),
+      state: "READY",
+    })),
+    skipDuplicates: true,
+  });
+  for (const s of sources) {
+    const source = await db.newsSource.findUniqueOrThrow({
       where: { key: s.key },
-      create: {
-        key: s.key,
-        label: s.name,
-        url: s.url,
-        nextAt: new Date(+slot + Math.floor(index / 3) * 600000),
-        state: "READY",
-      },
-      update: {},
     });
     if (source.nextAt > now) continue;
     const leaseId = randomUUID(),

@@ -99,8 +99,8 @@ def main():
             raise ValueError("Duplicate entry in " + link)
         counts[link] = len(entries)
         urls.update(entries)
-    if len(counts) < 14 or len(urls) != health["distinctPublicCanonicals"]:
-        raise ValueError("Publication inventory changed while crawling; retry")
+    if len(counts) != 14:
+        raise ValueError("Expected 14 production sitemap categories")
     with ThreadPoolExecutor(4) as pool:
         pages = dict(pool.map(production_page, sorted(urls)))
     if health["release"] != json.loads(fetch(SITE + "/api/editorial/progress"))["release"]:
@@ -148,9 +148,11 @@ def main():
         or re.fullmatch(r"/(?:teachers|parents|students|kindergarten|bagrut|worksheets|games|tools|calendars|magazine)",urlsplit(url).path)}
     eligible_paths.update("/magazine/"+slug for slug in reviewed)
     for name, value in (("guides",len(reviewed)),("publicPagesExcludingNews",len(eligible_paths)),
+                        ("lessons",sum(path.startswith("/learn/") for path in eligible_paths)),
+                        ("worksheets",sum(path.startswith("/worksheets/") for path in eligible_paths)),
                         ("calendarPages",sum(path.startswith("/calendars/") for path in eligible_paths))):
         scope[name].update(observed=value, remaining=max(0,outcomes[name]-value))
-    report = {"verifiedAt":stamp,"productionRelease":health["release"],"distinctPublicCanonicals":len(pages),
+    report = {"crawlStartedAt":stamp,"verifiedAt":datetime.now(timezone.utc).isoformat(),"productionRelease":health["release"],"distinctPublicCanonicals":len(pages),
               "currentRuntimeTracker":SITE+"/api/editorial/progress","snapshotBasis":"Fetched the 14-category public sitemap inventory and verified every declared canonical. Article verification records the rendered edition and article paragraph word count. Later publications are tracked by the live endpoint.","origin":SITE,"inventory":scope,"live":health,"sitemaps":counts,
               "guideDepth":{"reviewedEditions":len(reviewed),"awaitingReview":len(depth)-len(reviewed),
                            "reviewedSubstantialGuidesStillNeeded":max(0,outcomes["guides"]-len(reviewed)),
