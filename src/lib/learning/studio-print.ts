@@ -55,7 +55,10 @@ export function studioPrint(
   const deck = decks[theme],
     themeName = studioThemes[theme];
   const write = (value: string, x: number, y: number, w: number, size = 16) =>
-    printText(pdf.fillColor("#142746").fontSize(size), value, x, y, { width: w, align: "right" });
+    printText(pdf.fillColor("#142746").fontSize(size), value, x, y, {
+      width: w,
+      align: "right",
+    });
   const cell = (x: number, y: number, w: number, h: number) =>
     pdf.lineWidth(1).roundedRect(x, y, w, h, 7).strokeColor("#617784").stroke();
   if (slug === "picture-bingo") {

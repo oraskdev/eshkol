@@ -22,8 +22,11 @@ function wrappedLines(pdf: PDFKit.PDFDocument, value: string, width: number) {
 // Place grapheme clusters in visual order. PDFKit's default word-by-word shaping
 // reverses Hebrew letters inside each word but leaves the words in English order.
 export function printText(
-  pdf: PDFKit.PDFDocument, value: string, x: number, y: number,
-  options: {width: number; align: "center" | "right"},
+  pdf: PDFKit.PDFDocument,
+  value: string,
+  x: number,
+  y: number,
+  options: { width: number; align: "center" | "right" },
 ) {
   if (!/[\u0590-\u05ff]/u.test(value)) return pdf.text(value, x, y, options);
   const height = pdf.currentLineHeight(true);
@@ -34,12 +37,16 @@ export function printText(
     for (const { index, segment } of clusters) {
       for (let i = 0; i < segment.length; i++) starts[index + i] = index;
     }
-    const byStart = new Map(clusters.map(c => [c.index, c.segment]));
-    const visual = [...new Set(bidi.getReorderedIndices(line, levels).map(i => starts[i]))].map(i => {
+    const byStart = new Map(clusters.map((c) => [c.index, c.segment]));
+    const visual = [
+      ...new Set(bidi.getReorderedIndices(line, levels).map((i) => starts[i])),
+    ].map((i) => {
       const cluster = byStart.get(i)!;
-      return (levels.levels[i] % 2 && bidi.getMirroredCharacter(cluster)) || cluster;
+      return (
+        (levels.levels[i] % 2 && bidi.getMirroredCharacter(cluster)) || cluster
+      );
     });
-    const widths = visual.map(glyph => pdf.widthOfString(glyph));
+    const widths = visual.map((glyph) => pdf.widthOfString(glyph));
     const remaining = options.width - widths.reduce((sum, w) => sum + w, 0);
     let left = x + (options.align === "center" ? remaining / 2 : remaining);
     pdf.markContent("Span", { actual: line });
