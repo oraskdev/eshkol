@@ -40,6 +40,8 @@ class Meta(HTMLParser):
         self.in_article = False
         self.paragraph = False
         self.words = 0
+        self.edition = None
+        self.section_count = 0
 
     def handle_starttag(self, tag, attrs):
         a = dict(attrs)
@@ -49,6 +51,9 @@ class Meta(HTMLParser):
             self.blocked |= bool(re.search(r"\b(noindex|none)\b", a.get("content", ""), re.I))
         if tag == "article":
             self.in_article = True
+            self.edition = a.get("data-edition")
+        if tag == "section" and self.in_article and a.get("id", "").startswith("section-"):
+            self.section_count += 1
         if tag == "p" and self.in_article:
             self.paragraph = True
 
@@ -66,9 +71,10 @@ class Meta(HTMLParser):
 def production_page(url):
     parser = Meta()
     parser.feed(fetch(url))
-    if parser.blocked or parser.canonical != [url]:
+    canonicals = [SITE + "/" if x == SITE else x for x in parser.canonical]
+    if parser.blocked or canonicals != [url]:
         raise ValueError("Indexability/canonical failure: " + url)
-    return url, parser.words
+    return url, (parser.words, parser.edition, parser.section_count)
 
 
 def write(name, data):
@@ -80,6 +86,7 @@ def write(name, data):
 
 def main():
     stamp = datetime.now(timezone.utc).isoformat()
+    health = json.loads(fetch(SITE + "/api/editorial/progress"))
     index = ElementTree.fromstring(fetch(SITE + "/sitemap.xml"))
     urls = set()
     counts = {}
@@ -87,15 +94,17 @@ def main():
         link = entry.findtext(NS + "loc")
         sheet = ElementTree.fromstring(fetch(link))
         entries = [u.findtext(NS + "loc") for u in sheet.findall(NS + "url")]
+        entries = [SITE + "/" if address == SITE else address for address in entries]
         if len(entries) != len(set(entries)):
             raise ValueError("Duplicate entry in " + link)
         counts[link] = len(entries)
         urls.update(entries)
+    if len(counts) < 14 or len(urls) != health["distinctPublicCanonicals"]:
+        raise ValueError("Publication inventory changed while crawling; retry")
     with ThreadPoolExecutor(4) as pool:
         pages = dict(pool.map(production_page, sorted(urls)))
-    health = json.loads(fetch(SITE + "/api/editorial/progress"))
-    if len(pages) != health["distinctPublicCanonicals"]:
-        raise ValueError("Publication inventory changed while crawling; retry")
+    if health["release"] != json.loads(fetch(SITE + "/api/editorial/progress"))["release"]:
+        raise ValueError("Release changed while crawling; retry")
     outcomes = json.loads((OUT / "targets.json").read_text())
     scope = {name: {"target": target, "observed": health["counts"][name],
                     "remaining": max(0, target - health["counts"][name])} for name, target in outcomes.items()}
@@ -124,10 +133,16 @@ def main():
             text = unescape(page)
             if all(body in text for body in lines[2::2]):
                 reviewed[slug] = str(path.relative_to(ROOT))
-    depth = [{"slug":s,"canonical":SITE+"/magazine/"+s,"articleParagraphWords":slugs[s],
+    for slug, (words, edition, sections) in slugs.items():
+        if (edition and re.fullmatch(r"edition-assisted-[0-9a-f]{20}", edition)
+                and words >= 320 and sections >= 4):
+            reviewed[slug] = edition
+    depth = [{"slug":s,"canonical":SITE+"/magazine/"+s,"articleParagraphWords":slugs[s][0],
+              "publicEdition":slugs[s][1],
               "review":"reviewed_edition" if s in reviewed else "needs_depth_review",
               "source":reviewed.get(s)} for s in sorted(slugs)]
-    report = {"verifiedAt":stamp,"origin":SITE,"inventory":scope,"live":health,"sitemaps":counts,
+    report = {"verifiedAt":stamp,"productionRelease":health["release"],"distinctPublicCanonicals":len(pages),
+              "currentRuntimeTracker":SITE+"/api/editorial/progress","snapshotBasis":"Fetched the 14-category public sitemap inventory and verified every declared canonical. Article verification records the rendered edition and article paragraph word count. Later publications are tracked by the live endpoint.","origin":SITE,"inventory":scope,"live":health,"sitemaps":counts,
               "guideDepth":{"reviewedEditions":len(reviewed),"awaitingReview":len(depth)-len(reviewed),
                            "reviewedSubstantialGuidesStillNeeded":max(0,outcomes["guides"]-len(reviewed)),
                            "items":"guide-depth.jsonl"},

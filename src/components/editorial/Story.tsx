@@ -107,7 +107,10 @@ export async function Story({
   ];
   return (
     <SiteFrame>
-      <article className={"library editorial-story " + channel + "-story"}>
+      <article
+        className={"library editorial-story " + channel + "-story"}
+        data-edition={channel === "magazine" ? row.version : undefined}
+      >
         <script
           type="application/ld+json"
           dangerouslySetInnerHTML={{
