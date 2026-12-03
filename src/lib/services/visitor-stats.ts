@@ -1,11 +1,11 @@
 import { Prisma } from "@prisma/client";
 import { prisma } from "@/lib/db";
-import { PUBLIC_PATHS } from "@/lib/public-site";
+import { allPublicPaths } from "@/lib/public-site";
 
 export async function visitorStats(days: number) {
   const since = new Date(Date.now() - days * 864e5);
-  const where = { createdAt: { gte: since }, path: { in: PUBLIC_PATHS } };
-  const filter = Prisma.sql`"createdAt" >= ${since} AND path IN (${Prisma.join(PUBLIC_PATHS)})`;
+  const where = { createdAt: { gte: since }, path: { in: allPublicPaths() } };
+  const filter = Prisma.sql`"createdAt" >= ${since} AND path IN (${Prisma.join(allPublicPaths())})`;
   const [byDay, pages, referrers, devices, audiences, countries, active, recent] = await Promise.all([
     prisma.$queryRaw<{ day: string; views: bigint; visitors: bigint }[]>`
       SELECT to_char("createdAt" AT TIME ZONE 'UTC' AT TIME ZONE 'Asia/Jerusalem','YYYY-MM-DD') AS day,

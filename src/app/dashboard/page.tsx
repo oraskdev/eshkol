@@ -1,6 +1,6 @@
 import { CommunityActivity } from "@/components/learning/CommunityActivity";
 import { communityMaterial } from "@/lib/learning/contributions";
-import { assignmentTopics } from "@/lib/learning/assignments";
+import { allAssignmentTopics } from "@/lib/learning/assignments";
 import { GroupPractice } from "@/components/learning/GroupPractice";
 import { StudyPlan } from "@/components/learning/StudyPlan";
 import { grades, readPlan } from "@/lib/learning/plan";
@@ -152,14 +152,14 @@ export default async function Dashboard() {
         <GroupPractice
           verified={!!a.verifiedAt}
           groups={groupsForView}
-          topics={assignmentTopics.map((slug) => ({
+          topics={allAssignmentTopics().map((slug) => ({
             slug,
             title: findResource(slug)?.title ?? slug,
           }))}
         />
         <CommunityActivity
           verified={!!a.verifiedAt}
-          topics={assignmentTopics.map((slug) => ({
+          topics={allAssignmentTopics().map((slug) => ({
             slug,
             title: findResource(slug)?.title ?? slug,
           }))}

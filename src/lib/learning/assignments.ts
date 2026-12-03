@@ -1,10 +1,17 @@
+import { editorialSolutions } from "./editorial-solutions";
 import { randomBytes, randomInt } from "node:crypto";
 import { z } from "zod";
 import prompts from "./additional-questions.json";
 import { prisma } from "@/lib/db";
 const entries: Record<string, string[]> = prompts;
 const code = z.string().regex(/^[a-f0-9]{32}$/);
-const slug = z.string().refine((s) => Object.hasOwn(entries, s));
+const slug = z
+  .string()
+  .refine(
+    (s) =>
+      Object.hasOwn(entries, s) ||
+      Object.hasOwn(editorialSolutions().practice, s),
+  );
 export const assignmentOperation = z.discriminatedUnion("op", [
   z.object({
     op: z.literal("create"),
@@ -32,6 +39,8 @@ const snapshot = z.array(
   }),
 );
 export const assignmentTopics = Object.keys(entries);
+export const allAssignmentTopics = () =>
+  assignmentTopics.concat(Object.keys(editorialSolutions().practice));
 export async function performAssignment(
   account: { id: string; verifiedAt: Date | null },
   op: z.infer<typeof assignmentOperation>,
@@ -44,7 +53,8 @@ export async function performAssignment(
         body: { error: "יש לאמת את כתובת האימייל לפני יצירת משימה לקבוצה." },
       };
     const questions = op.topics.map((key) => {
-      const [prompt, right, a, b, explanation] = entries[key],
+      const [prompt, right, a, b, explanation] =
+          entries[key] ?? editorialSolutions().practice[key],
         options = [right, a, b];
       for (let i = 2; i > 0; i--) {
         const j = randomInt(i + 1);

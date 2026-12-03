@@ -1,9 +1,13 @@
 import type { MetadataRoute } from "next";
-import { COVER_PATHS, PUBLIC_PATHS, SITE } from "@/lib/public-site";
+import { COVER_PATHS, allPublicPaths, SITE } from "@/lib/public-site";
 
 export default function robots(): MetadataRoute.Robots {
   const allow = [
-    ...PUBLIC_PATHS.flatMap((p) => [p + "$", p + "?"]),
+    ...allPublicPaths()
+      .filter((p) => !p.startsWith("/learn/") && !p.startsWith("/worksheets/"))
+      .flatMap((p) => [p + "$", p + "?"]),
+    "/learn/",
+    "/worksheets/",
     "/magazine/",
     "/news/",
     "/rss/",
@@ -44,3 +48,5 @@ export default function robots(): MetadataRoute.Robots {
     sitemap: SITE + "/sitemap.xml",
   };
 }
+
+export const dynamic = "force-dynamic";

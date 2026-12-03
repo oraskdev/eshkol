@@ -1,3 +1,4 @@
+import { editorialSolutions } from "@/lib/learning/editorial-solutions";
 import { findStudio, validTheme } from "@/lib/learning/studio";
 import { validFileTicket } from "@/lib/learning/file-tickets";
 import { findWorksheet } from "@/lib/learning/worksheet-catalog";
@@ -108,7 +109,7 @@ export async function GET(req: Request) {
   }
   let exercises:
     { prompt: string; answer: string | number; why: string }[] | undefined =
-    sheet ? answerBank[sheet.slug as keyof typeof answerBank] : undefined;
+    sheet ? answerBank[sheet.slug as keyof typeof answerBank] ?? editorialSolutions().answers[sheet.slug] : undefined;
   if (u.searchParams.has("seed")) {
     try {
       exercises = buildSheet(

@@ -1,6 +1,6 @@
 import Link from "next/link";
 import { notFound } from "next/navigation";
-import { worksheets } from "@/lib/learning/worksheet-catalog";
+import { allWorksheets } from "@/lib/learning/worksheet-catalog";
 import { publicMetadata } from "@/lib/public-site";
 import { SiteFrame } from "@/components/marketing/SiteFrame";
 import { ResourceActions } from "@/components/learning/ResourceActions";
@@ -8,7 +8,7 @@ import { prisma } from "@/lib/db";
 type Props = { params: Promise<{ slug: string }> };
 async function lookup(params: Props["params"]) {
   const { slug } = await params;
-  const w = worksheets.find((w) => w.slug === slug);
+  const w = allWorksheets().find((w) => w.slug === slug);
   if (!w) notFound();
   return w;
 }

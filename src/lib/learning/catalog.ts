@@ -1,3 +1,4 @@
+import { editorialPublic } from "./editorial-supplement";
 import additionalLessons from "./additional-lessons.json";
 // Public editorial catalogue. Answer keys and printable originals live in server-only modules.
 export const bands = [
@@ -383,8 +384,9 @@ export const resources = [
     ["students", "bagrut"],
   ),
 ];
+export const allResources = () => resources.concat(editorialPublic().lessons);
 export function findResource(slug: unknown) {
-  return resources.find((r) => r.slug === slug);
+  return resources.find((r) => r.slug === slug) ?? editorialPublic().lessons.find((r)=>r.slug===slug);
 }
 export const actions = [
   "account",

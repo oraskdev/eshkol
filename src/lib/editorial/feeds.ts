@@ -1,5 +1,5 @@
 import { prisma } from "@/lib/db";
-import { PUBLIC_PATHS, SITE } from "@/lib/public-site";
+import { allPublicPaths, SITE } from "@/lib/public-site";
 export const maps = [
   "site",
   "learning",
@@ -44,8 +44,9 @@ const groupedHubs: Record<string, string> = {
   "/calendars": "calendar",
 };
 export function sitemapGroup(path: string) {
-  if (path.startsWith("/news/") && !PUBLIC_PATHS.includes(path)) return "news";
-  if (path.startsWith("/magazine/") && !PUBLIC_PATHS.includes(path))
+  if (path.startsWith("/news/") && !allPublicPaths().includes(path))
+    return "news";
+  if (path.startsWith("/magazine/") && !allPublicPaths().includes(path))
     return "magazine";
   if (path === "/learn" || path.startsWith("/learn/")) return "learning";
   if (path.startsWith("/calendars/")) return "calendar";
@@ -67,7 +68,7 @@ export const sitemapPageSize = 50000;
 const recentLimit = 1000;
 function publicGroups() {
   const grouped = new Map<string, string[]>();
-  for (const path of PUBLIC_PATHS) {
+  for (const path of allPublicPaths()) {
     const key = sitemapGroup(path);
     const group = grouped.get(key) ?? [];
     group.push(path);

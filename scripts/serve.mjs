@@ -67,7 +67,12 @@ function startWriter() {
     env.DATABASE_URL = process.env.KITA_RADAR_DATABASE_URL;
   writer = spawn(
     "node",
-    ["--import", "tsx", "scripts/editorial/author-runner.ts"],
+    [
+      "--conditions=react-server",
+      "--import",
+      "tsx",
+      "scripts/editorial/author-runner.ts",
+    ],
     { stdio: "inherit", env },
   );
   writer.once("exit", () => {

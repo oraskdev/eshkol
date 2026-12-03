@@ -1,3 +1,4 @@
+import { editorialSolutions } from "./editorial-solutions";
 import "server-only";
 import authoredQuestions from "./additional-questions.json";
 import { randomInt } from "node:crypto";
@@ -238,7 +239,10 @@ export const trip = [
   ["איזו כותרת נבחרה לאלבום?", "יום על המים", "יומן היער", "בית הספר"],
 ];
 export function question(slug: string, index = 0): Question {
-  const row = slug === "sixth-grade-graduation-quiz" ? trip[index] : bank[slug];
+  const row =
+    slug === "sixth-grade-graduation-quiz"
+      ? trip[index]
+      : (bank[slug] ?? editorialSolutions().practice[slug]);
   if (!row) throw new Error("Missing practice unit");
   return {
     prompt: row[0],
