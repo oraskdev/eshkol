@@ -1,0 +1,224 @@
+import { createHash } from "node:crypto";
+import type { PrismaClient } from "@prisma/client";
+import robotsParser from "robots-parser";
+import notices from "../../content/news/education-notices.json";
+import registry from "../../content/completion/source-checks.json";
+const day = 86400000,
+  agent = "KitaAlef-Editorial";
+const digest = (s: string) => createHash("sha256").update(s).digest("hex");
+export const educationSource = (key: string) =>
+  notices.some((n) => "notice-" + n.source === key);
+type Notice = (typeof notices)[number];
+const plain = (s: string) =>
+  s
+    .replace(
+      /<!--[^]*?-->|<script\b[^>]*>[^]*?<\/script>|<style\b[^>]*>[^]*?<\/style>/gi,
+      " ",
+    )
+    .replace(/<[^>]+>/g, " ")
+    .replace(/&nbsp;|&#160;|\u00a0/g, " ")
+    .replace(/&quot;|&#34;/g, '"')
+    .replace(/&amp;/g, "&")
+    .replace(/\s+/g, " ")
+    .trim();
+function attribute(node: string, key: string) {
+  return new RegExp("(?:^|\\s)" + key + "\\s*=\\s*([\"'])(.*?)\\1", "i").exec(
+    node,
+  )?.[2];
+}
+export function noticeVersion(n: Notice, raw: string) {
+  const canonical = raw
+    .match(/<link\b[^>]+>/gi)
+    ?.find((tag) => attribute(tag, "rel") === "canonical");
+  const published = raw
+    .match(/<meta\b[^>]+>/gi)
+    ?.find((tag) => attribute(tag, "property") === "article:published_time");
+  const main = raw.match(/<main\b[^>]*>([^]*?)<\/main>/i)?.[1];
+  if (
+    !main ||
+    !canonical ||
+    attribute(canonical, "href") !== n.url ||
+    !published ||
+    Date.parse(attribute(published, "content") ?? "") !==
+      Date.parse(n.announcedAt)
+  )
+    return null;
+  if (
+    plain(main.match(/<h1\b[^>]*>([^]*?)<\/h1>/i)?.[1] ?? "") !==
+      n.sourceTitle ||
+    !n.markers.every((m) => plain(main).includes(m))
+  )
+    return null;
+  const hashes = new Set(
+    Array.from(main.matchAll(/<p\b[^>]*>([^]*?)<\/p>/gi), (p) =>
+      digest(plain(p[1])),
+    ),
+  );
+  if (
+    !n.verifiedParagraphHashes.every((h) => hashes.has(h)) ||
+    /התערוכה (?:בוטלה|נדחתה)|אירוע הפתיחה (?:בוטל|נדחה)|הגלריה סגורה|האירוע מבוטל/.test(
+      plain(main),
+    )
+  )
+    return null;
+  return digest(
+    JSON.stringify([
+      n.verifiedParagraphHashes,
+      n.url,
+      n.sourceTitle,
+      n.announcedAt,
+      n.eventDate,
+      n.markers,
+    ]),
+  );
+}
+async function retrieve(url: string) {
+  const res = await fetch(url, {
+    redirect: "error",
+    signal: AbortSignal.timeout(15000),
+    headers: {
+      "User-Agent": agent + " (+https://kitaalef.com/news/editorial)",
+    },
+  });
+  if (res.status === 404 || res.status === 410) return null;
+  if (!res.ok || !res.body) throw Error("Primary publisher unavailable");
+  const r = res.body.getReader(),
+    chunks: Uint8Array[] = [];
+  let size = 0;
+  for (;;) {
+    const { done, value } = await r.read();
+    if (done) break;
+    size += value.length;
+    if (size > 1500000) {
+      await r.cancel();
+      throw Error("Source exceeds size limit");
+    }
+    chunks.push(value);
+  }
+  return Buffer.concat(chunks).toString("utf8");
+}
+export async function checkNotice(url: string) {
+  const notice = notices.find((n) => n.url === url);
+  if (!notice) return null;
+  const feed = registry.find(
+    (r) => r.key === notice.source && r.locality === "IL",
+  );
+  if (!feed || new URL(feed.url).origin !== new URL(url).origin) return null;
+  const robotsUrl = new URL("/robots.txt", url).href,
+    rules = await retrieve(robotsUrl);
+  if (
+    rules !== null &&
+    (/<html/i.test(rules) ||
+      robotsParser(robotsUrl, rules).isAllowed(url, agent) === false)
+  )
+    throw Error("Publisher permissions require review");
+  const raw = await retrieve(url);
+  return raw && noticeVersion(notice, raw);
+}
+export async function publishEducationNotices(
+  db: PrismaClient,
+  now = new Date(),
+) {
+  for (const n of notices) {
+    const issued = new Date(n.announcedAt);
+    if (+issued > +now || +now - +issued > 7 * day) continue;
+    const item = await db.newsRecord.findFirst({
+      where: {
+        source: n.source,
+        url: n.url,
+        status: "REVIEW_REQUIRED",
+        eventAt: issued,
+      },
+    });
+    if (
+      !item ||
+      plain(item.title) !== n.sourceTitle ||
+      (await db.publication.findUnique({
+        where: { slug: n.slug },
+        select: { slug: true },
+      }))
+    )
+      continue;
+    const version = await checkNotice(n.url);
+    if (!version) continue;
+    const evidence = [
+      {
+        url: n.url,
+        published: issued.toISOString(),
+        eventDate: n.eventDate,
+        retrieved: now.toISOString(),
+        claimHash: version,
+        scope: "הודעת הגלריה מפרטת את החומרים, אירוע הפתיחה ומיקום התערוכה.",
+      },
+      {
+        url: registry.find((r) => r.key === n.source)!.url,
+        retrieved: now.toISOString(),
+        published: issued.toISOString(),
+        scope: "ערוץ ההודעות של המוסד מאשר את הכותרת ואת מועד פרסום המקור.",
+      },
+    ];
+    await db.$transaction(async (tx) => {
+      await tx.$queryRaw`SELECT pg_advisory_xact_lock(648722)::text`;
+      if (
+        (
+          await tx.editorialSetting.findUnique({
+            where: { key: "auto-publish" },
+          })
+        )?.enabled === false ||
+        (await tx.publication.findUnique({ where: { slug: n.slug } })) ||
+        (await tx.publication.count({
+          where: {
+            channel: "news",
+            publishedAt: { gte: new Date(+now - day) },
+          },
+        })) >= 2
+      )
+        return;
+      const claim = await tx.newsRecord.updateMany({
+        where: { key: item.key, status: "REVIEW_REQUIRED", eventAt: issued },
+        data: {
+          status: "PUBLISHED",
+          stages: [
+            "FETCHED",
+            "PRIMARY_ARTICLE_AND_FEED",
+            "FACTS_CHECKED",
+            "PUBLISHED",
+          ],
+          evidence,
+        },
+      });
+      if (!claim.count) return;
+      await tx.publication.create({
+        data: {
+          slug: n.slug,
+          title: n.title,
+          intro: n.intro,
+          channel: "news",
+          category: "enrichment",
+          sections: n.sections,
+          resource: n.resource,
+          origin: "מערכת KitaNews · בדיקת מקור אוטומטית",
+          status: "PUBLISHED",
+          version,
+          publishedAt: now,
+          evidence,
+        },
+      });
+      await tx.releaseEvidenceCheck.create({
+        data: {
+          slug: n.slug,
+          recordKey: item.key,
+          source: "notice-" + n.source,
+          releaseId: n.url,
+          tag: version,
+          eventAt: issued,
+          nextAt: new Date(+now + day),
+        },
+      });
+      await tx.radarRun.updateMany({
+        where: { slot: new Date(Math.floor(+now / 600000) * 600000) },
+        data: { published: { increment: 1 } },
+      });
+    });
+  }
+}

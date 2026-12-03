@@ -180,3 +180,17 @@ it("holds an entire standalone worksheet on an ambiguous task, missing premise o
   ])
     expect(() => checkPaperAnswers({ ...check, ...wrong }, paper)).toThrow();
 });
+
+it("recomputes the blind reader's quantitative work and rejects unsupported or incorrect calculations", async () => {
+  const { verifiedCalculation: v } = await import(
+    "../scripts/editorial/numeric-proof"
+  );
+  expect(v("12", "9 5 - 3 *", "חשבו")).toBe(true);
+  expect(v("1/4", "2 8 /", "חשבו")).toBe(true);
+  expect(v("12", "12", "חשבו")).toBe(false);
+  expect(v("12", "9 7 - 3 *", "חשבו")).toBe(false);
+  expect(v("4", "9 0 /", "חשבו")).toBe(false);
+  expect(v("4", "copy:4", "כמה צלעות יש לריבוע?")).toBe(false);
+  expect(v("3", "copy:3", "העתיקו את המספר 3")).toBe(true);
+  expect(v("א", "", "בחרו באות")).toBe(true);
+});

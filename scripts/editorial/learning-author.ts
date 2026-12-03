@@ -1,3 +1,4 @@
+import { numericInstructions, verifiedCalculation } from "./numeric-proof";
 import {
   discoveredBriefs,
   replenishLearningBriefs,
@@ -239,10 +240,14 @@ export function indexedBlindReviewInput(
     complete: { type: "boolean" },
     explanation: { type: "string" },
     quizAnswer: { type: "string" },
+    quizCalc: { type: "string" },
   };
   for (const [i, s] of publicSheets.entries()) {
     fields["s" + (i + 1) + "Ready"] = { type: "boolean" };
-    for (const t of s.tasks) fields[t.id] = { type: "string" };
+    for (const t of s.tasks) {
+      fields[t.id] = { type: "string" };
+      fields[t.id + "Calc"] = { type: "string" };
+    }
   }
   return {
     publicSheets,
@@ -623,7 +628,10 @@ export async function learningCycle(db: PrismaClient) {
           db,
           key,
           "blind-by-resource",
-          check,
+          check +
+            " " +
+            numericInstructions +
+            " Put worksheet computations under the item id suffixed Calc, and the quiz computation in quizCalc.",
           JSON.stringify(publicEvidence),
           2100,
           schema,
@@ -633,7 +641,20 @@ export async function learningCycle(db: PrismaClient) {
       ...rawReview,
       answers: publicSheets.map((s) => s.tasks.map((t) => rawReview[t.id])),
     });
+    if (!verifiedCalculation(d.quiz.correct, rawReview.quizCalc, d.quiz.prompt))
+      throw Error(
+        "Blind answer or editorial review mismatch [quiz]: numerical working does not reproduce the quiz answer",
+      );
     const slots = verifiedWorksheetSlots(d, fullReview)
+      .filter((i) =>
+        d.sheets[i].tasks.every((task, j) =>
+          verifiedCalculation(
+            task.answer,
+            rawReview["s" + (i + 1) + "t" + (j + 1) + "Calc"],
+            task.prompt,
+          ),
+        ),
+      )
       .filter(
         (i) =>
           rawReview["s" + (i + 1) + "Ready"] === true && !publishedSlots.has(i),
@@ -687,6 +708,9 @@ export async function learningCycle(db: PrismaClient) {
             quiz: d.quiz,
             sheets: eligible.map((s) => ({ method: s.method, tasks: s.tasks })),
             blind: review,
+            arithmetic: Object.fromEntries(
+              Object.entries(rawReview).filter(([k]) => k.endsWith("Calc")),
+            ),
           }),
           1200,
           {
@@ -825,6 +849,24 @@ export async function learningCycle(db: PrismaClient) {
         blindReview: review.explanation,
         solutionReview: reasoning.report,
         pdfs: [...(previousProof?.pdfs ?? []), ...proof],
+        arithmetic: {
+          ...(
+            current?.proof as
+              | { arithmetic?: Record<string, string> }
+              | undefined
+          )?.arithmetic,
+          ...Object.fromEntries(
+            slots.map((slot, index) => [
+              sheets[index].slug,
+              d.sheets[slot].tasks.map((_, j) =>
+                String(
+                  rawReview["s" + (slot + 1) + "t" + (j + 1) + "Calc"] ?? "",
+                ),
+              ),
+            ]),
+          ),
+          quiz: String(rawReview.quizCalc ?? ""),
+        },
         ...(key.startsWith("extra2-")
           ? { furtherSlots: allSlots }
           : supplement
