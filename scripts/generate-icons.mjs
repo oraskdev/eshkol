@@ -20,7 +20,7 @@ await sharp(icon).resize(48).png().toFile("public/favicon.png");
 const small=await sharp(icon).resize(128).png().toBuffer();
 const svg='<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128"><image width="128" height="128" href="data:image/png;base64,'+small.toString("base64")+'"/></svg>';
 for(const path of ["src/app/icon.svg","public/icons/icon.svg"])await writeFile(path,svg);
-const sizes=[16,32,48],entries=await Promise.all(sizes.map(s=>sharp(icon).resize(s).png().toBuffer()));
+const sizes=[16,32,48],entries=await Promise.all(sizes.map(s=>sharp(icon).resize(s).ensureAlpha().png().toBuffer()));
 const header=Buffer.alloc(6+16*sizes.length);header.writeUInt16LE(1,2);header.writeUInt16LE(sizes.length,4);
 let offset=header.length;
 entries.forEach((entry,i)=>{const pos=6+16*i;header[pos]=header[pos+1]=sizes[i];header.writeUInt16LE(1,pos+4);header.writeUInt16LE(32,pos+6);header.writeUInt32LE(entry.length,pos+8);header.writeUInt32LE(offset,pos+12);offset+=entry.length;});
