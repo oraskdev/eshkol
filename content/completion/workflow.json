@@ -7,8 +7,15 @@
   "research": "content/seo/assessments.jsonl",
   "editionInbox": "content/magazine/editions",
   "publicationCheckpoint": "EditorialOpportunity rows in cluster reviewed-edition; committed atomically with Publication",
-  "replenishment": "Scheduled connected editorial sessions prepare original resources from unmet requirements. Render checks approved editions on each worker cycle and preserves the current URL and publication date on expansion.",
-  "batchPriority": ["standalone worksheets and verified answers","legacy guide depth","complete lessons","annual calendars with official dates","new substantive guides","news discovery and freshness"],
+  "replenishment": "Render authors original Hebrew magazine workshops from public, approved learning material and expands eligible older guides. It checks near-duplicate passages, requires an independent factual, answer and practical-use review, and publishes eligible editions atomically. Scheduled editorial sessions cover all other requirements and individual holds.",
+  "batchPriority": [
+    "standalone worksheets and verified answers",
+    "legacy guide depth",
+    "complete lessons",
+    "annual calendars with official dates",
+    "new substantive guides",
+    "news discovery and freshness"
+  ],
   "acceptance": {
     "guideDepth": "Complete practical method, original worked example, audience, follow-up, accurate scope. Preserve existing URLs. Record the specific edition; a published slug or word count alone is insufficient.",
     "lessons": "Verify explanation, worked example, independent practice and feedback, audience and curriculum claims.",
@@ -21,7 +28,7 @@
     "regression": "Preserve legacy URLs, private classroom isolation, authenticated file and action boundaries, signed integrations and mobile PWA flows."
   },
   "spending": {
-    "renderPublication": "The publisher processes local reviewed material and public sources with no billable model client. Its external model spend ceiling is zero.",
+    "renderPublication": "Provider requests use the pinned gpt-4o-mini-2024-07-18 snapshot. Reserve the upper-bound charge in the dedicated EditorialCharge table before each author and reviewer call. Lifetime cap USD 35, UTC daily cap USD 8. Store actual tokens and metered cost; uncertain responses retain their full reservations. See /api/editorial/progress. Set KITA_EDITORIAL_MODEL=off or pause automatic publication to stop.",
     "scheduledEditing": "Uses the connected account's execution allowance. Do not provision subscriptions or paid API clients without per-request reservations, model prices, monthly caps and a separate editorial ledger. Existing learner AI is separate."
   },
   "externalVerification": {

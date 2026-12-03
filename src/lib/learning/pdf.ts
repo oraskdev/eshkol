@@ -86,25 +86,46 @@ export async function worksheetPDF(
   }
   if (exercises) {
     page("דף תרגול");
-    exercises.forEach((row, i) => {
-      const y = 200 + i * 61;
+    let nextRow = 200;
+    const sheetInstructions = canonicalPath?.startsWith("/worksheets/")
+      ? r.method
+      : undefined;
+    if (sheetInstructions) {
       pdf
         .fontSize(13)
-        .text(i + 1 + ". " + row.prompt, 48, y, { align: "right", width: 495 });
+        .text(sheetInstructions, 48, nextRow, { width: 495, align: "right" });
+      nextRow = pdf.y + 20;
+    }
+    exercises.forEach((row, i) => {
+      const prompt = i + 1 + ". " + row.prompt;
+      const height = pdf.fontSize(13).heightOfString(prompt, { width: 495 });
+      const rowHeight = Math.max(61, height + 36);
+      if (nextRow + rowHeight > 700) {
+        page("דף תרגול · המשך");
+        nextRow = 200;
+      }
+      const y = nextRow;
+      nextRow += rowHeight;
+      pdf.fontSize(13).text(prompt, 48, y, { align: "right", width: 495 });
       pdf
-        .moveTo(56, y + 43)
-        .lineTo(535, y + 43)
+        .moveTo(56, nextRow - 15)
+        .lineTo(535, nextRow - 15)
         .strokeColor("#b1aabf")
         .stroke();
     });
     page("פתרונות ונימוקים");
+    let answerY = 200;
     exercises.forEach((row, i) => {
+      const solution = i + 1 + ". " + row.answer + " · " + row.why;
+      const height = pdf.fontSize(13).heightOfString(solution, { width: 495 });
+      if (answerY + height > 700) {
+        page("פתרונות ונימוקים · המשך");
+        answerY = 200;
+      }
       pdf
         .fontSize(13)
-        .text(i + 1 + ". " + row.answer + " · " + row.why, 48, 200 + i * 60, {
-          align: "right",
-          width: 495,
-        });
+        .text(solution, 48, answerY, { align: "right", width: 495 });
+      answerY = Math.max(answerY + 60, pdf.y + 14);
     });
     pdf.end();
     return done;

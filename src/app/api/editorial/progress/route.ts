@@ -1,3 +1,7 @@
+import {
+  campaignCapMicros,
+  dailyCapMicros,
+} from "../../../../../scripts/editorial/model";
 import targets from "../../../../../content/completion/targets.json";
 import directory from "@/lib/learning/council-directory.json";
 import { resources } from "@/lib/learning/catalog";
@@ -49,6 +53,14 @@ export async function GET() {
       select: { finishedAt: true },
     }),
   ]);
+  const used = await prisma.editorialCharge.aggregate({
+    _count: true,
+    _sum: { billedMicros: true, inputTokens: true, outputTokens: true },
+  });
+  const pending = await prisma.editorialCharge.aggregate({
+    where: { billedMicros: null },
+    _sum: { reservedMicros: true },
+  });
   const guides = articles.filter((a) => a.channel === "magazine");
   const paths = new Set([
     ...PUBLIC_PATHS,
@@ -90,10 +102,22 @@ export async function GET() {
       ).length,
       lastCompletedNewsCycle: recentRun?.finishedAt ?? null,
       registeredNewsSources: registry.length,
-      editorialProviderRequests: 0,
-      editorialExternalProviderUsd: 0,
+      editorialProviderRequests: used._count,
+      editorialExternalProviderUsd: (used._sum.billedMicros ?? 0) / 1e6,
       spendingMode:
-        "local deterministic publication; no billable provider client",
+        "Separate editorial usage ledger with pre-request reservations and campaign and daily ceilings",
+      editorialUnsettledReserveUsd: (pending._sum.reservedMicros ?? 0) / 1e6,
+      editorialSpendCeilingsUsd: {
+        campaign: campaignCapMicros / 1e6,
+        daily: dailyCapMicros / 1e6,
+      },
+      editorialTokens: {
+        input: used._sum.inputTokens ?? 0,
+        output: used._sum.outputTokens ?? 0,
+      },
+      independentlyModelReviewedGuides: guides.filter((g) =>
+        g.version.startsWith("edition-assisted-"),
+      ).length,
       countBasis:
         "Catalogue and published rows. Content depth and actual search index membership require separate evidence.",
     },
