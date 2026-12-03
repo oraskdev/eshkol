@@ -1,3 +1,4 @@
+import { publishEducationNotices } from "./education-news";
 import { verifyEditionRelease } from "./verify-edition-release";
 import { publishEditions } from "./editions";
 import { publishSkyCandidate } from "./skywatch";
@@ -19,6 +20,7 @@ async function run() {
       ["calendar", () => refreshCalendarLab(db)],
       ["replenish", () => replenishHolidays(db)],
       ["news", () => scan(db)],
+      ["israeli-education", () => publishEducationNotices(db)],
       ["skywatch", () => publishSkyCandidate(db, new Date())],
       ["corrections", () => recheckPublished(db)],
       [

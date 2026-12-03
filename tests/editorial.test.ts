@@ -58,9 +58,13 @@ function responses(tag = s.repo, article = release) {
 }
 it("validates the independently authored guides, their targets and unique worked sections", () => {
   const guides = readCatalog();
-  expect(guides.map(g => g.slug)).toEqual(expect.arrayContaining(["class-committee-activity-brief","exit-slip"]));
+  expect(guides.map((g) => g.slug)).toEqual(
+    expect.arrayContaining(["class-committee-activity-brief", "exit-slip"]),
+  );
   expect(guides.length).toBeGreaterThanOrEqual(251);
-  expect(new Set(guides.map((r) => r.sections[1].text)).size).toBe(guides.length);
+  expect(new Set(guides.map((r) => r.sections[1].text)).size).toBe(
+    guides.length,
+  );
 });
 it("retains a public request and excludes private and external return locations", () => {
   const intent = {
@@ -183,4 +187,35 @@ it("keeps verified news through transient errors and withdraws a deleted origina
   expect((await db.releaseEvidenceCheck.findFirstOrThrow()).lastState).toBe(
     "WITHHELD",
   );
+});
+
+it("requires the host's canonical article, exact publication time and unchanged verified fact paragraphs for an education notice", async () => {
+  const { noticeVersion } = await import("../scripts/editorial/education-news");
+  const { createHash } = await import("node:crypto");
+  const { default: notices } = await import(
+    "../content/news/education-notices.json"
+  );
+  const n = {
+    ...notices[0],
+    markers: ["טקסט מקורי לבדיקה"],
+    verifiedParagraphHashes: [
+      createHash("sha256").update("טקסט מקורי לבדיקה").digest("hex"),
+    ],
+  };
+  const html =
+    '<link href="' +
+    n.url +
+    '" rel="canonical"><meta content="' +
+    n.announcedAt +
+    '" property="article:published_time"><main><h1>' +
+    n.sourceTitle +
+    "</h1><p>טקסט מקורי לבדיקה</p></main>";
+  expect(noticeVersion(n, html)).toMatch(/^[a-f0-9]{64}$/);
+  for (const changed of [
+    html.replace(n.url, n.url + "other"),
+    html.replace(n.announcedAt, "2025-01-10"),
+    html.replace("טקסט מקורי לבדיקה", "טקסט מקורי לבדיקה שערכו אותו"),
+    html.replace("</main>", "<p>אירוע הפתיחה בוטל</p></main>"),
+  ])
+    expect(noticeVersion(n, changed)).toBeNull();
 });
