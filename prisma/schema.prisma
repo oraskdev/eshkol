@@ -769,6 +769,7 @@ model NewsSource {
   @@index([nextAt])
 }
 model NewsRecord {
+  verification ReleaseEvidenceCheck?
   key String @id
   source String
   url String
@@ -838,4 +839,18 @@ model DigestDelivery {
   attempts Int @default(0)
   sentAt DateTime?
   @@id([accountId,week])
+}
+
+model ReleaseEvidenceCheck {
+  slug String @id
+  recordKey String @unique
+  record NewsRecord @relation(fields:[recordKey],references:[key],onDelete:Cascade,onUpdate:NoAction)
+  source String
+  releaseId String
+  tag String
+  eventAt DateTime
+  nextAt DateTime
+  lease String?
+  lastState String @default("VERIFIED")
+  @@index([nextAt])
 }

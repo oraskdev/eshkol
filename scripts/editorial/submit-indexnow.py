@@ -6,6 +6,8 @@ from html.parser import HTMLParser
 from pathlib import Path
 import json
 import re
+import time
+from urllib.error import HTTPError
 from urllib.request import Request, urlopen
 from xml.etree import ElementTree as ET
 
@@ -13,11 +15,18 @@ SITE = "https://kitaalef.com"
 ROOT = Path(__file__).resolve().parents[2]
 
 
-def get(url):
-    with urlopen(Request(url, headers={"User-Agent": "KitaAlef-Public-QA/1.0"}), timeout=30) as r:
-        if r.geturl() != url or r.status != 200 or "noindex" in r.headers.get("X-Robots-Tag", "").lower():
-            raise ValueError("Page unavailable: " + url)
-        return r.read(2_000_000).decode()
+def get(url, require_indexable=True):
+    for attempt in range(3):
+        try:
+            with urlopen(Request(url, headers={"User-Agent": "KitaAlef-Public-QA/1.0"}), timeout=30) as r:
+                if r.geturl() != url or r.status != 200 or (require_indexable and "noindex" in r.headers.get("X-Robots-Tag", "").lower()):
+                    raise ValueError("Page unavailable: " + url)
+                return r.read(2_000_000).decode()
+        except HTTPError as err:
+            if err.code not in (502,503,504) or attempt == 2:
+                raise
+            time.sleep(2 ** attempt)
+
 
 
 class Canonical(HTMLParser):
@@ -37,7 +46,8 @@ class Canonical(HTMLParser):
 def verify(url):
     page = Canonical()
     page.feed(get(url))
-    if page.url != url or not page.indexable:
+    same_root = url == SITE + "/" and page.url == SITE
+    if (page.url != url and not same_root) or not page.indexable:
         raise ValueError("Canonical or robots mismatch: " + url)
 
 
@@ -66,7 +76,7 @@ if __name__ == "__main__":
     if args.submit:
         key, = [p.stem for p in (ROOT / "public").glob("*.txt") if re.fullmatch("[a-f0-9]{32}",p.stem)]
         location = SITE + "/" + key + ".txt"
-        if get(location).strip() != key:
+        if get(location, require_indexable=False).strip() != key:
             raise ValueError("Domain ownership file mismatch")
         with ThreadPoolExecutor(max_workers=3) as pool:
             list(pool.map(verify, urls))

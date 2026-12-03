@@ -100,3 +100,100 @@ export async function reviewPublication(form: FormData) {
   });
   revalidatePath("/admin/learning");
 }
+
+export async function decideDiscovery(form: FormData) {
+  const actor = await requireZone("admin");
+  if (!actor.isSuperAdmin) notFound();
+  const field = (name: string) => String(form.get(name) || "").trim();
+  const key = field("key"),
+    decision = field("decision");
+  if (!/^[a-f0-9]{64}$/.test(key) || !["publish", "reject"].includes(decision))
+    throw new Error("בחירת פריט לא תקינה.");
+  const now = new Date();
+  await prisma.$transaction(async (tx) => {
+    const item = await tx.newsRecord.findUniqueOrThrow({ where: { key } });
+    if (item.status !== "REVIEW_REQUIRED") return;
+    // Only a discovery item from an official RSS channel can enter the manual writing flow.
+    // Software-release evidence conflicts are handled by their separate correction workflow.
+    const registry = await tx.newsSource.findUniqueOrThrow({
+      where: { key: item.source },
+    });
+    if (
+      new URL(registry.url).origin !== new URL(item.url).origin ||
+      registry.url === item.url
+    )
+      throw new Error("ההפניה אינה פריט RSS שניתן לעריכה.");
+    const status = decision === "publish" ? "PUBLISHED" : "REJECTED";
+    const claimed = await tx.newsRecord.updateMany({
+      where: { key, status: "REVIEW_REQUIRED" },
+      data: { status, stages: ["FETCHED", "HUMAN_REVIEW", status] },
+    });
+    if (!claimed.count) return;
+    if (decision === "publish") {
+      const getText = (name: string, min: number, max: number) => {
+        const text = field(name);
+        if (text.length < min || text.length > max || !/[א-ת]/.test(text))
+          throw new Error("נדרש טקסט מקורי בעברית בכל שדות הכתבה.");
+        return text;
+      };
+      if (form.get("verified") !== "on") throw new Error("נדרש אימות העורך.");
+      const title = getText("title", 8, 150),
+        intro = getText("intro", 30, 550),
+        facts = getText("facts", 70, 2400),
+        application = getText("application", 40, 1800);
+      const supporting = field("supporting");
+      if (!URL.canParse(supporting) || supporting.length > 1500)
+        throw new Error("נדרש קישור נוסף לאימות.");
+      const other = new URL(supporting),
+        original = new URL(item.url);
+      if (
+        other.protocol !== "https:" ||
+        other.username ||
+        other.password ||
+        other.origin === original.origin ||
+        !/[a-z]\.[a-z]{2,}$/i.test(other.hostname)
+      )
+        throw new Error("יש לספק אסמכתה נוספת מגוף אחר.");
+      const slug = "brief-" + key.slice(0, 24),
+        stamp = now.toISOString();
+      const evidence = [
+        {
+          url: item.url,
+          retrieved: item.fetchedAt.toISOString(),
+          published: item.eventAt.toISOString(),
+        },
+        { url: other.href, retrieved: stamp },
+      ];
+      await tx.publication.create({
+        data: {
+          slug,
+          channel: "news",
+          category: "enrichment",
+          title,
+          intro,
+          sections: [
+            { heading: "מה ידוע", text: facts },
+            { heading: "איך זה קשור ללמידה", text: application },
+          ],
+          resource: "digital-source",
+          origin: "מערכת KitaNews",
+          evidence,
+          status,
+          publishedAt: now,
+          version: createHash("sha256")
+            .update([title, intro, facts, application, supporting].join("\n"))
+            .digest("hex")
+            .slice(0, 16),
+        },
+      });
+    }
+    await tx.auditLog.create({
+      data: {
+        userId: actor.userId,
+        action: "editorial.discovery." + decision,
+        target: key,
+      },
+    });
+  });
+  for (const path of ["/admin/learning", "/news", "/"]) revalidatePath(path);
+}

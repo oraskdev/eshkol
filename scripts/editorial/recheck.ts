@@ -1,0 +1,86 @@
+import { randomUUID } from "node:crypto";
+import type { PrismaClient } from "@prisma/client";
+import { classifyRelease, official, SourceHTTPError } from "./radar";
+import { sources } from "./sources";
+
+// Verify the original release by its permanent ID even after newer releases replace it.
+export async function recheckPublished(db: PrismaClient, now = new Date()) {
+  const due = await db.releaseEvidenceCheck.findMany({
+    where: { nextAt: { lte: now }, lastState: { not: "WITHHELD" } },
+    orderBy: { nextAt: "asc" },
+    take: 3,
+  });
+  for (const record of due) {
+    const source = sources.find((s) => s.key === record.source);
+    if (!source) continue;
+    const lease = randomUUID(),
+      where = { slug: record.slug, lease };
+    const claim = await db.releaseEvidenceCheck.updateMany({
+      where: {
+        slug: record.slug,
+        nextAt: { lte: now },
+        lastState: { not: "WITHHELD" },
+      },
+      data: { lease, nextAt: new Date(+now + 120000) },
+    });
+    if (!claim.count) continue;
+    let state = "VERIFIED";
+    try {
+      const reply = await official(source, "/releases/" + record.releaseId);
+      const item = reply.data;
+      if (
+        !item ||
+        String(item.id) !== record.releaseId ||
+        item.tag_name !== record.tag ||
+        +new Date(item.published_at) !== +record.eventAt ||
+        classifyRelease(source, item, record.eventAt) !== "AUTO_ELIGIBLE"
+      ) {
+        state = "WITHHELD";
+      } else {
+        const tag = await official(source, "/git/ref/tags/" + record.tag);
+        if (tag.data?.ref !== "refs/tags/" + record.tag) state = "WITHHELD";
+      }
+    } catch (e) {
+      state =
+        e instanceof SourceHTTPError && (e.status === 404 || e.status === 410)
+          ? "WITHHELD"
+          : "RETRY";
+    }
+    await db.$transaction(async (tx) => {
+      const nextTime =
+        state === "RETRY"
+          ? 3600000
+          : (+now - +record.eventAt > 30 * 86400000 ? 7 : 1) * 86400000;
+      const finished = await tx.releaseEvidenceCheck.updateMany({
+        where,
+        data: {
+          lastState: state,
+          nextAt: new Date(+now + nextTime),
+          lease: null,
+        },
+      });
+      if (!finished.count || state !== "WITHHELD") return;
+      const story = await tx.publication.findUnique({
+        where: { slug: record.slug },
+        select: { status: true, version: true },
+      });
+      if (!story || story.status !== "PUBLISHED") return;
+      await tx.publication.update({
+        where: { slug: record.slug },
+        data: { status: "REVIEW_REQUIRED" },
+      });
+      await tx.newsRecord.update({
+        where: { key: record.recordKey },
+        data: { status: "REVIEW_REQUIRED" },
+      });
+      await tx.editorialRevision.create({
+        data: {
+          slug: record.slug,
+          operation: "source-recheck",
+          note: "הפרסום הועבר לבדיקה בעקבות שינוי בראיות שבמקור הרשמי.",
+          previous: story,
+        },
+      });
+    });
+  }
+}
