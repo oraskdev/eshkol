@@ -32,6 +32,9 @@ export default async function AdminLearning() {
     <section className="card3d p-5">
       <h1 className="text-3xl">למידה ציבורית</h1>
       <p>חשבונות למידה: {accounts}</p>
+      <p>
+        <Link href="/admin/learning/community">בדיקת פעילויות מהקהילה</Link>
+      </p>
       <h2>הרשמה לפי פעולה</h2>
       <p>ספירות מצטברות ממבקרים שאישרו מדידה.</p>
       <table>

@@ -41,16 +41,19 @@ export function Hub({
                 ],
                 teachers: [
                   ["/tools/quiz-points", "בניית ניקוד למבחן"],
+                  ["/dashboard#group-practice", "בוחן לקבוצה ובדיקה אוטומטית"],
                   ["/learn/triangle-area", "מחולל תרגול וגרסאות"],
                   ["/worksheets", "משימות להדפסה"],
+                  ["/dashboard#community", "הצעת פעילות לקהילה"],
                 ],
                 students: [
                   ["/tools/credits-mean", "ממוצע לפי נ״ז"],
                   ["/tools/required-final", "ציון יעד"],
                   ["/calendars#universities", "לוח אקדמי"],
+                  ["/dashboard#plan-heading", "תוכנית לימוד וטיימר"],
                 ],
                 parents: [
-                  ["/dashboard", "הפעילויות השמורות"],
+                  ["/dashboard#plan-heading", "תוכנית הלמידה המשפחתית"],
                   ["/calendars", "תכנון חופשות"],
                   ["/magazine/category/parents", "רעיונות למשפחה"],
                 ],
@@ -73,6 +76,25 @@ export function Hub({
                 </Link>
               ))}
             </div>
+          </section>
+        )}
+        {center === "students" && (
+          <section>
+            <h2>בדיקת התאמה למלגת חונכות</h2>
+            <p>
+              לפני הרשמה השוו בין שעות החונכות, הנסיעות והמערכת שלכם. רשמו מי
+              איש הקשר, מה נדרש לדווח ובאילו תאריכים מתחייבים לפעילות. סכום
+              המלגה ותנאי הזכאות נקבעים על ידי המפעיל לשנה ולמסלול הנבחרים.
+            </p>
+            <p>
+              <a href="https://www.perach.org.il/על-המלגה">
+                תנאי מלגת פר״ח באתר התוכנית
+              </a>{" "}
+              ·{" "}
+              <a href="https://www.perach.org.il/איתור-מסגרת-למלגה">
+                איתור מסגרת חונכות לפי אזור
+              </a>
+            </p>
           </section>
         )}
         {center === "bagrut" && (

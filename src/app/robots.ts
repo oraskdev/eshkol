@@ -14,6 +14,7 @@ export default function robots(): MetadataRoute.Robots {
     "/icon.svg",
     "/favicon.ico",
     "/favicon.png",
+    "/learning-studio.webp",
     "/class-adventure.webp",
     "/class-studio.webp",
     "/class-medal.webp",
