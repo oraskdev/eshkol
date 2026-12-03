@@ -169,16 +169,17 @@ export async function replenishHolidays(db: PrismaClient, now = new Date()) {
     year = now.getUTCFullYear(),
     api = (y: number) =>
       "https://www.hebcal.com/hebcal?v=1&cfg=json&year=" + y + "&maj=on&i=on";
-  await db.newsSource.upsert({
-    where: { key },
-    create: {
-      key,
-      label: "Hebcal · לוח ישראל, CC BY 4.0",
-      url: api(year),
-      nextAt: now,
-      state: "READY",
-    },
-    update: {},
+  await db.newsSource.createMany({
+    data: [
+      {
+        key,
+        label: "Hebcal · לוח ישראל, CC BY 4.0",
+        url: api(year),
+        nextAt: now,
+        state: "READY",
+      },
+    ],
+    skipDuplicates: true,
   });
   const leaseId = randomUUID();
   const lease = await db.newsSource.updateMany({

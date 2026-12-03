@@ -944,3 +944,15 @@ model EditorialLearningDraft {
   draft     Json
   feedback  String?
 }
+
+// Independently reviewed supplements to existing catalogue lessons.
+model EditorialPrintable {
+  slug        String   @id
+  topic       String
+  purpose     String
+  worksheet   Json
+  answers     Json
+  proof       Json
+  publishedAt DateTime @default(now())
+  @@unique([topic, purpose])
+}

@@ -2,6 +2,7 @@ import { PrismaClient } from "@prisma/client";
 import { guideCycle } from "./guide-author";
 import { learningCycle } from "./learning-author";
 import { ProviderPause } from "./model";
+import { printCycle } from "./print-author";
 const db = new PrismaClient();
 // Independent leases share one transactional spend reservation and one publication lock.
 async function track(
@@ -24,6 +25,7 @@ async function track(
   }
 }
 Promise.all([
+  track("catalogue-printables", printCycle),
   track("magazine", guideCycle),
   track("learning", learningCycle),
   track("learning-print", learningCycle),

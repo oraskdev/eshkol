@@ -30,7 +30,7 @@ const question = z.object({
   answer: literalAnswer(95),
   why: field(18, 450),
 });
-const sheet = z.object({
+export const worksheetDraft = z.object({
   suffix: z.string().max(100).optional(),
   title: field(7, 95),
   intro: field(35, 340),
@@ -49,7 +49,7 @@ const pack = z.object({
     other: z.array(field(1, 120)).length(2),
     why: field(18, 400),
   }),
-  sheets: z.array(sheet).min(2).max(3),
+  sheets: z.array(worksheetDraft).min(2).max(3),
 });
 const blind = z.object({
   suitable: z.boolean(),
@@ -100,9 +100,9 @@ function briefs(): Brief[] {
   }
   return out;
 }
-const forbidden =
+export const forbidden =
   /https?:|www\.|[<>]|@[\w.-]+|\b0\d[- ]?\d{7,9}\b|מחקרים (?:מוכיחים|מראים)|משרד החינוך (?:מחייב|קבע)|אבחון רפואי|תרופות מרשם|ייצור נשק/;
-function norm(s: string) {
+export function norm(s: string) {
   return s
     .normalize("NFKC")
     .replace(/[\u0591-\u05c7]/g, "")
@@ -156,21 +156,24 @@ export function validateLearningDraft(
   ];
   if (new Set(texts.map(norm)).size !== texts.length)
     throw Error("Repeated prompts");
-  const previous = prior.map(grams);
-  for (const t of texts) {
-    const sh = grams(t);
-    if (
-      sh.size >= 5 &&
-      previous.some((ref) => {
-        let k = 0;
-        for (const g of sh) if (ref.has(g)) k++;
-        return k / sh.size > 0.49;
-      })
-    )
-      throw Error("Prior worksheet or teaching text repeated");
-    previous.push(sh);
-  }
+  checkOriginalLearningText(texts, prior);
   return p;
+}
+export function checkOriginalLearningText(texts: string[], prior: string[]) {
+  const samples = texts.map(grams);
+  function compare(sample: Set<string>, reference: Set<string>) {
+    if (sample.size < 5) return;
+    let shared = 0;
+    for (const word of sample) if (reference.has(word)) shared++;
+    if (shared / sample.size > 0.49)
+      throw Error("Prior worksheet or teaching text repeated");
+  }
+  for (const text of prior) {
+    const reference = grams(text);
+    for (const sample of samples) compare(sample, reference);
+  }
+  for (let i = 0; i < samples.length; i++)
+    for (let j = 0; j < i; j++) compare(samples[i], samples[j]);
 }
 export function validateBlindAnswers(
   draft: z.infer<typeof pack>,
@@ -254,7 +257,7 @@ export function indexedBlindReviewInput(
 export async function learningCycle(db: PrismaClient) {
   if (!process.env.OPENAI_API_KEY || process.env.KITA_EDITORIAL_MODEL === "off")
     throw new ProviderPause(1800000, "disabled");
-  const [existing, receipts] = await Promise.all([
+  const [existing, receipts, independent] = await Promise.all([
     db.editorialLearningUnit.findMany({
       select: { slug: true, lesson: true, worksheets: true },
     }),
@@ -262,11 +265,13 @@ export async function learningCycle(db: PrismaClient) {
       where: { cluster: "assisted-learning" },
       select: { key: true, state: true, assessedAt: true, reason: true },
     }),
+    db.editorialPrintable.findMany({ select: { slug: true, worksheet: true } }),
   ]);
   const needed = 500 - resources.length - existing.length;
   const sheetGap =
     1000 -
     worksheets.length -
+    independent.length -
     existing.reduce(
       (sum, r) => sum + (Array.isArray(r.worksheets) ? r.worksheets.length : 0),
       0,
@@ -564,6 +569,7 @@ export async function learningCycle(db: PrismaClient) {
               JSON.stringify(x.lesson) + " " + JSON.stringify(x.worksheets),
           ),
         ...worksheets.map((x) => x.method + " " + x.preview),
+        ...independent.map((r) => JSON.stringify(r.worksheet)),
       ],
       sheetCount,
     );
@@ -778,7 +784,18 @@ export async function learningCycle(db: PrismaClient) {
       const rows = await tx.editorialLearningUnit.findMany({
         select: { slug: true, worksheets: true, lesson: true },
       });
+      const additional = await tx.editorialPrintable.findMany({
+        select: { slug: true, worksheet: true },
+      });
+      const usedSlugs = new Set([
+        ...worksheets.map((s) => s.slug),
+        ...additional.map((s) => s.slug),
+        ...rows.flatMap((r) =>
+          (r.worksheets as { slug: string }[]).map((s) => s.slug),
+        ),
+      ]);
       const titles = new Set([
+        ...additional.map((r) => (r.worksheet as { title: string }).title),
         ...resources.map((r) => r.title),
         ...worksheets.map((r) => r.title),
         ...rows.flatMap((r) => [
@@ -787,10 +804,11 @@ export async function learningCycle(db: PrismaClient) {
         ]),
       ]);
       if (
+        sheets.some((s) => usedSlugs.has(s.slug)) ||
         (!current && rows.length + resources.length >= 500) ||
         rows.reduce(
           (n, r) => n + (r.worksheets as unknown[]).length,
-          worksheets.length,
+          worksheets.length + additional.length,
         ) +
           sheets.length >
           1000 ||

@@ -5,12 +5,24 @@ import { installSolutions, type Exercise } from "./editorial-solutions";
 import type { Resource } from "./catalog";
 let fingerprint = "";
 export async function refreshEditorialLibrary() {
-  const revision = await prisma.editorialLearningUnit.aggregate({
-    _count: true,
-    _max: { updatedAt: true },
-  });
+  const [revision, prints] = await Promise.all([
+    prisma.editorialLearningUnit.aggregate({
+      _count: true,
+      _max: { updatedAt: true },
+    }),
+    prisma.editorialPrintable.aggregate({
+      _count: true,
+      _max: { publishedAt: true },
+    }),
+  ]);
   const version =
-    revision._count + "-" + revision._max.updatedAt?.toISOString();
+    revision._count +
+    "-" +
+    revision._max.updatedAt?.toISOString() +
+    "-" +
+    prints._count +
+    "-" +
+    prints._max.publishedAt?.toISOString();
   if (version === fingerprint) return;
   const rows = await prisma.editorialLearningUnit.findMany({
     orderBy: { slug: "asc" },
@@ -31,6 +43,12 @@ export async function refreshEditorialLibrary() {
     sheets.push(...(row.worksheets as unknown as Worksheet[]));
     practice[row.slug] = row.practice as string[];
     Object.assign(keys, row.answers);
+  }
+  for (const row of await prisma.editorialPrintable.findMany({
+    select: { slug: true, worksheet: true, answers: true },
+  })) {
+    sheets.push(row.worksheet as unknown as Worksheet);
+    keys[row.slug] = row.answers as unknown as Exercise[];
   }
   // Both snapshots are installed synchronously. Only the public metadata goes into the browser-facing catalogue.
   installPublicCatalogue({

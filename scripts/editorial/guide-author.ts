@@ -62,24 +62,27 @@ export function approveShape(raw: unknown, existing: string[]) {
     new Set(draft.sections.map((s) => s.heading)).size !== draft.sections.length
   )
     throw Error("Editorial structure or scope");
-  const references = existing.map(shingles);
   if (body.split(/\s+/).length < 320)
     throw Error(
       "Short guide body: " +
         body.split(/\s+/).length +
         " Hebrew words; write six developed sections of 85 words each",
     );
-  for (let i = 0; i < paragraphs.length; i++) {
-    const sig = shingles(paragraphs[i]);
-    if (sig.size < 18) throw Error("Short or repetitive paragraph");
-    for (const target of references) {
-      let shared = 0;
-      for (const sh of sig) if (target.has(sh)) shared++;
-      if (shared / sig.size > 0.23)
-        throw Error("Passage substantially overlaps prior material");
-    }
-    references.push(sig);
+  const samples = paragraphs.map(shingles);
+  if (samples.some((s) => s.size < 18))
+    throw Error("Short or repetitive paragraph");
+  function compare(sample: Set<string>, reference: Set<string>) {
+    let shared = 0;
+    for (const word of sample) if (reference.has(word)) shared++;
+    if (shared / sample.size > 0.23)
+      throw Error("Passage substantially overlaps prior material");
   }
+  for (const body of existing) {
+    const reference = shingles(body);
+    for (const sample of samples) compare(sample, reference);
+  }
+  for (let i = 0; i < samples.length; i++)
+    for (let j = 0; j < i; j++) compare(samples[i], samples[j]);
   return draft;
 }
 type Task = {
