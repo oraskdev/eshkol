@@ -1,8 +1,19 @@
 import { createHash, randomUUID } from "node:crypto";
+import { recordDiscovery } from "./opportunities";
 import { XMLParser } from "fast-xml-parser";
 import robotsParser from "robots-parser";
 import type { PrismaClient } from "@prisma/client";
 export const feeds = [
+  {
+    key: "nasa-skywatch",
+    label: "NASA Science · מדריכי שמיים",
+    url: "https://science.nasa.gov/category/solar-system/skywatching/feed/",
+  },
+  {
+    key: "hit",
+    label: "המכון הטכנולוגי חולון",
+    url: "https://www.hit.ac.il/feed/",
+  },
   {
     key: "haifa-university",
     label: "אוניברסיטת חיפה",
@@ -30,6 +41,33 @@ export const feeds = [
     url: "https://www.nasa.gov/learning-resources/feed/",
   },
 ];
+export function parseFeed(raw: string) {
+  if (/<!DOCTYPE|<!ENTITY/i.test(raw))
+    throw new Error("Unsupported feed declarations");
+  const parsed = new XMLParser({
+    ignoreAttributes: false,
+    processEntities: false,
+  }).parse(raw.trim());
+  const list = (value: any): any[] =>
+    value == null ? [] : Array.isArray(value) ? value : [value];
+  if (parsed.rss?.channel)
+    return {
+      ttl: Number(parsed.rss.channel.ttl) || 0,
+      items: list(parsed.rss.channel.item),
+    };
+  if (parsed.feed) {
+    const items = list(parsed.feed.entry).map((item) => ({
+      title:
+        typeof item.title === "string" ? item.title : item.title?.["#text"],
+      link: list(item.link).find(
+        (link) => !link["@_rel"] || link["@_rel"] === "alternate",
+      )?.["@_href"],
+      pubDate: item.published ?? item.updated,
+    }));
+    return { ttl: 0, items };
+  }
+  throw new Error("Expected RSS or Atom feed");
+}
 const agent = "KitaAlef-Editorial";
 async function bounded(r: Response) {
   const parts: Uint8Array[] = [];
@@ -75,12 +113,17 @@ export async function discover(db: PrismaClient, now: Date) {
         },
         signal: AbortSignal.timeout(15000),
       };
+      let minimumMinutes = ["nite", "che"].includes(feed.key) ? 15 : 360;
       const robots = await fetch(origin + "/robots.txt", opts);
       if (!robots.ok && robots.status !== 404)
         throw new Error("Robots unavailable");
       if (robots.ok) {
         const raw = await bounded(robots);
         const rules = robotsParser(origin + "/robots.txt", raw);
+        minimumMinutes = Math.max(
+          minimumMinutes,
+          Math.ceil((rules.getCrawlDelay(agent) || 0) / 60),
+        );
         if (raw.includes("<html") || rules.isAllowed(feed.url, agent) === false)
           throw new Error("Feed permission not confirmed");
       }
@@ -95,22 +138,25 @@ export async function discover(db: PrismaClient, now: Date) {
             : {}),
         },
       });
+      const maxAge = /(?:^|,)\s*max-age=(\d+)/i.exec(
+        r.headers.get("cache-control") ?? "",
+      );
+      if (maxAge)
+        minimumMinutes = Math.max(
+          minimumMinutes,
+          Math.ceil(Number(maxAge[1]) / 60),
+        );
+      if (r.status === 304 && row.checkedAt)
+        minimumMinutes = Math.max(
+          minimumMinutes,
+          Math.ceil((+row.nextAt - +row.checkedAt) / 60000),
+        );
       if (r.status !== 304) {
         if (!r.ok || !/xml|rss|atom/i.test(r.headers.get("content-type") || ""))
           throw new Error("Invalid feed HTTP " + r.status);
         const raw = await bounded(r);
-        if (/<!DOCTYPE|<!ENTITY/i.test(raw))
-          throw new Error("Unsupported feed declarations");
-        const channel = new XMLParser({
-          ignoreAttributes: true,
-          processEntities: false,
-        }).parse(raw.trim()).rss?.channel;
-        if (!channel) throw new Error("Expected RSS channel");
-        const items = Array.isArray(channel.item)
-          ? channel.item
-          : channel.item
-            ? [channel.item]
-            : [];
+        const { ttl, items } = parseFeed(raw);
+        minimumMinutes = Math.max(minimumMinutes, ttl);
         for (const item of items.slice(0, 15)) {
           if (
             typeof item.link !== "string" ||
@@ -142,11 +188,28 @@ export async function discover(db: PrismaClient, now: Date) {
                   url: item.link,
                   retrieved: now.toISOString(),
                   published: eventAt.toISOString(),
+                  dateMeaning:
+                    "feed publication; event date requires confirmation",
+                  sourceHash: createHash("sha256")
+                    .update(
+                      JSON.stringify([item.title, item.link, item.pubDate]),
+                    )
+                    .digest("hex"),
+                  rights:
+                    "Publisher metadata only; third-party text and imagery excluded",
+                  endpoint: feed.url,
                 },
               ],
             },
             update: {},
           });
+          await recordDiscovery(
+            db,
+            key,
+            item.title.slice(0, 160),
+            item.link,
+            now,
+          );
         }
       }
       await db.newsSource.updateMany({
@@ -156,7 +219,7 @@ export async function discover(db: PrismaClient, now: Date) {
           failures: 0,
           checkedAt: now,
           succeededAt: now,
-          nextAt: new Date(+now + 6 * 3600000),
+          nextAt: new Date(+now + minimumMinutes * 60000),
           leaseId: null,
           leaseUntil: null,
           detail: null,

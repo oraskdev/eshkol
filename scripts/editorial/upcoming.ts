@@ -16,7 +16,12 @@ export async function publishDailyGuide(db: PrismaClient, now = new Date()) {
     const released = await tx.publication.findFirst({
       where: { channel: "magazine", publishedAt: { gte: day } },
     });
-    if (released) return;
+    if (
+      released ||
+      (await tx.editorialSetting.findUnique({ where: { key: "auto-publish" } }))
+        ?.enabled === false
+    )
+      return;
     const existing = new Set(
       (
         await tx.publication.findMany({
@@ -26,7 +31,25 @@ export async function publishDailyGuide(db: PrismaClient, now = new Date()) {
       ).map((r) => r.slug),
     );
     const next = ordered.find((slug) => !existing.has(slug));
-    if (!next) return;
+    if (!next) {
+      const candidate = await tx.publication.findFirst({
+        where: { channel: "magazine", status: "READY_FOR_SCHEDULE" },
+        orderBy: [{ updatedAt: "asc" }, { slug: "asc" }],
+      });
+      if (!candidate) return;
+      await tx.publication.update({
+        where: { slug: candidate.slug },
+        data: { status: "PUBLISHED", publishedAt: now },
+      });
+      await tx.editorialOpportunity.updateMany({
+        where: {
+          canonical: "/magazine/" + candidate.slug,
+          state: "READY_FOR_SCHEDULE",
+        },
+        data: { state: "PUBLISHED", assessedAt: now },
+      });
+      return candidate.slug;
+    }
     const row = validated.get(next)!;
     await tx.publication.create({
       data: { ...row, status: "PUBLISHED", publishedAt: now },

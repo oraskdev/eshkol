@@ -24,6 +24,17 @@ export function readCatalog(includeUpcoming = false) {
     const [, target, resource] = categories[category];
     if (!findResource(resource))
       throw new Error("Missing learning resource: " + resource);
+    const workshops = new Map(
+      readFileSync("content/magazine/workshops/" + category + ".txt", "utf8")
+        .trim()
+        .split(/\r?\n/)
+        .map((line) => {
+          const [slug, text] = line.split("|");
+          if (!slug || !text || text.split(/\s+/).length < 15)
+            throw Error("Incomplete workshop " + slug);
+          return [slug, text] as const;
+        }),
+    );
     const lines = readFileSync("content/magazine/" + category + ".txt", "utf8")
       .trim()
       .split(/\r?\n/);
@@ -31,6 +42,11 @@ export function readCatalog(includeUpcoming = false) {
       throw new Error(
         category + " expected " + target + " found " + lines.length,
       );
+    if (
+      workshops.size !== target ||
+      lines.some((line) => !workshops.has(line.split("|")[0]))
+    )
+      throw Error("Workshop coverage failed for " + category);
     lines.push(
       ...queue
         .filter((row) => row.category === category)
@@ -65,6 +81,8 @@ export function readCatalog(includeUpcoming = false) {
         { heading: "דוגמה", text: example },
         { heading: "בדיקה והמשך", text: check },
       ];
+      const workshop = workshops.get(slug);
+      if (workshop) sections.push({ heading: "נסו בעצמכם", text: workshop });
       rows.push({
         slug,
         channel: "magazine",
@@ -75,7 +93,10 @@ export function readCatalog(includeUpcoming = false) {
         resource,
         origin: "KitaAlef",
         evidence: [],
-        version: createHash("sha256").update(line).digest("hex").slice(0, 16),
+        version: createHash("sha256")
+          .update(line + "|" + (workshop ?? ""))
+          .digest("hex")
+          .slice(0, 16),
       });
     }
   }

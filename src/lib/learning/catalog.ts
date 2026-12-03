@@ -1,3 +1,4 @@
+import additionalLessons from "./additional-lessons.json";
 // Public editorial catalogue. Answer keys and printable originals live in server-only modules.
 export const bands = [
   "גן 2–3",
@@ -33,7 +34,7 @@ export const centers = {
   ],
   games: [
     "משחקי למידה",
-    "הכירו את חוקי המשחק לפני שמתחילים סיבוב של זיכרון או חידון.",
+    "בחרו אתגר, קראו את הכללים ובדקו את מצב הפתיחה. אפשר לשחק בקצב שלכם.",
   ],
   kindergarten: [
     "מרכז הגן",
@@ -106,6 +107,7 @@ function unit(
   };
 }
 export const resources = [
+  ...(additionalLessons as Resource[]),
   unit(
     "school-year",
     "לוח החופשות השנתי להדפסה",

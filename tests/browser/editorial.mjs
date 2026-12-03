@@ -38,7 +38,7 @@ try {
     data: {
       key,
       source: name,
-      url: "https://example.org/fixture",
+      url: "https://example.org/fixture/" + key,
       title: "הפניה לסביבת הבדיקות",
       eventAt: new Date(),
       status: "REVIEW_REQUIRED",
@@ -72,8 +72,8 @@ try {
   const page = await context.newPage();
   await page.goto(app + "/admin/learning");
   const item = page
-    .locator("li")
-    .filter({ has: page.locator('a[href="https://example.org/fixture"]') });
+    .locator('a[href="https://example.org/fixture/' + key + '"]')
+    .locator("xpath=ancestor::li[1]");
   await item.locator("summary").click();
   const form = item.locator("form");
   for (const [field, value] of Object.entries({

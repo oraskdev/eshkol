@@ -1,3 +1,9 @@
+import { findStudio, validTheme } from "@/lib/learning/studio";
+import { findTool, evaluateTool } from "@/lib/learning/tool-catalog";
+import { puzzle } from "@/lib/learning/puzzle-index";
+import { puzzleRound } from "@/lib/learning/puzzle-round";
+import { protectedLink } from "@/lib/learning/file-tickets";
+import { findWorksheet } from "@/lib/learning/worksheet-catalog";
 import { libraryVersion } from "@/lib/learning/versions";
 import QRCode from "qrcode";
 import { randomInt } from "node:crypto";
@@ -33,6 +39,10 @@ export async function POST(req: Request) {
   if (b.action === "account" && b.slug === "dashboard")
     return json({ dashboard: true });
   const { slug, action } = b,
+    game = slug.startsWith("game-") ? puzzle(slug.slice(5)) : undefined,
+    studio = findStudio(slug),
+    tool = findTool(slug),
+    sheet = findWorksheet(slug),
     r = findResource(slug),
     guide = findGuide(slug);
   const article = await publicationAction(slug);
@@ -46,19 +56,62 @@ export async function POST(req: Request) {
     !["share", "save", "rate", "print", "download", "report"].includes(action)
   )
     return json({}, 400);
-  if (!article && !contentTitle(slug)) return json({}, 404);
+  if (
+    sheet &&
+    !["download", "print", "rate", "save", "share", "send", "report"].includes(
+      action,
+    )
+  )
+    return json({}, 400);
+  if (game && !["play", "share", "save", "report"].includes(action))
+    return json({}, 400);
+  if (tool && !["calculate", "share", "save", "report"].includes(action))
+    return json({}, 400);
+  if (studio && !["generate", "share", "save", "report"].includes(action))
+    return json({}, 400);
+  if (!studio && !tool && !game && !sheet && !article && !contentTitle(slug))
+    return json({}, 404);
   const id = { accountId: account.id, slug };
   const log = (kind: string) =>
     prisma.learningEvent.create({ data: { ...id, kind } });
+  if (studio && action === "generate") {
+    if (!validTheme(b.value))
+      return json({ error: "בחרו נושא מתוך הרשימה." }, 400);
+    await log("generate");
+    return json({
+      text: "הערכה מוכנה להדפסה.",
+      file: protectedLink(account.id, { slug, theme: b.value }),
+    });
+  }
   if (action === "share") {
     await log(action);
-    const url = article
-      ? SITE + "/" + article.channel + "/" + article.slug
-      : SITE + (r ? "/learn/" : "/activities/") + slug;
+    const url = studio
+      ? SITE + "/studio/" + studio.slug
+      : article
+        ? SITE + "/" + article.channel + "/" + article.slug
+        : tool
+          ? SITE + "/tools/" + tool.slug
+          : game
+            ? SITE + "/games/" + game[0]
+            : sheet
+              ? SITE + "/worksheets/" + sheet.slug
+              : SITE + (r ? "/learn/" : "/activities/") + slug;
     return json({
       url,
       qr: await QRCode.toDataURL(url, { width: 144, margin: 3 }),
     });
+  }
+  if (game && action === "play") {
+    const next = puzzleRound(game[0], account.id, b.challenge, b.value);
+    if (!next) return json({ error: "הסיבוב פג. התחילו סיבוב חדש." }, 400);
+    if (!b.challenge) await log("play");
+    if (next.complete)
+      await prisma.learningItem.upsert({
+        where: { accountId_slug: id },
+        create: { ...id, completed: true },
+        update: { completed: true },
+      });
+    return json(next);
   }
   if (action === "play" || action === "solve") {
     const memory = slug === "first-grade-app",
@@ -126,7 +179,17 @@ export async function POST(req: Request) {
       ),
     });
   }
-  if (!r && !article) return json({}, 400);
+  if (!r && !article && !sheet && !game && !tool) return json({}, 400);
+  if (tool && action === "calculate") {
+    try {
+      return json({ text: evaluateTool(tool, b.value) });
+    } catch (e) {
+      return json(
+        { error: e instanceof Error ? e.message : "נתונים לא תקינים" },
+        400,
+      );
+    }
+  }
   if (action === "calculate") {
     if (slug !== "weighted-grade" || typeof b.value !== "string")
       return json({}, 400);
@@ -204,18 +267,17 @@ export async function POST(req: Request) {
   await log(action);
   if (action === "download" || action === "print")
     return json({
-      file:
-        "/api/learning/file?slug=" +
-        slug +
-        "&mode=" +
-        action +
-        (action === "download" &&
+      file: protectedLink(account.id, {
+        slug,
+        mode: action,
+        ...(action === "download" &&
         r &&
         ["pptx", "png", ...(slug === "school-year" ? ["ics"] : [])].includes(
           b.value,
         )
-          ? "&format=" + b.value
-          : ""),
+          ? { format: b.value }
+          : {}),
+      }),
     });
   if (
     action === "generate" &&
@@ -233,16 +295,13 @@ export async function POST(req: Request) {
     }
     return json({
       text: "גרסה " + variant + " · " + rows.length + " תרגילים ועמוד פתרונות",
-      file:
-        "/api/learning/file?slug=" +
-        slug +
-        "&seed=" +
-        seed +
-        "&count=" +
-        count +
-        "&level=" +
-        level +
-        "&mode=download",
+      file: protectedLink(account.id, {
+        slug,
+        mode: "download",
+        seed: String(seed),
+        count,
+        level,
+      }),
     });
   }
   if (action === "generate")

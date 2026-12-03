@@ -1,0 +1,76 @@
+import Link from "next/link";
+import { notFound } from "next/navigation";
+import { worksheets } from "@/lib/learning/worksheet-catalog";
+import { publicMetadata } from "@/lib/public-site";
+import { SiteFrame } from "@/components/marketing/SiteFrame";
+import { ResourceActions } from "@/components/learning/ResourceActions";
+import { prisma } from "@/lib/db";
+type Props = { params: Promise<{ slug: string }> };
+async function lookup(params: Props["params"]) {
+  const { slug } = await params;
+  const w = worksheets.find((w) => w.slug === slug);
+  if (!w) notFound();
+  return w;
+}
+export async function generateMetadata({ params }: Props) {
+  const w = await lookup(params);
+  return publicMetadata(
+    "/worksheets/" + w.slug,
+    w.title + " · דף עבודה | KitaAlef",
+    w.intro,
+  );
+}
+export default async function Page({ params }: Props) {
+  const w = await lookup(params),
+    key = "ws-" + w.slug;
+  const ratings = await prisma.learningItem.aggregate({
+    where: { slug: key, rating: { not: null } },
+    _avg: { rating: true },
+    _count: { rating: true },
+  });
+  return (
+    <SiteFrame>
+      <article className="library resource-page">
+        <nav aria-label="נתיב ניווט">
+          <Link href="/">בית</Link> / <Link href="/worksheets">דפי עבודה</Link>
+        </nav>
+        <p>
+          {w.band} · {w.level} · PDF
+        </p>
+        <h1>{w.title}</h1>
+        <p>{w.intro}</p>
+        <section className="resource-preview">
+          <h2>מתוך דף העבודה</h2>
+          <p>{w.method}</p>
+          <blockquote>{w.preview}</blockquote>
+        </section>
+        <p>
+          שני עמודי A4 · שלוש משימות ועמוד פתרונות עם נימוקים · יצירה מקורית של
+          KitaAlef
+        </p>
+        <p>
+          {ratings._count.rating
+            ? ratings._avg.rating?.toFixed(1) +
+              " מתוך 5 · " +
+              ratings._count.rating +
+              " דירוגים"
+            : "טרם התקבלו דירוגים"}
+        </p>
+        <ResourceActions
+          slug={key}
+          title={w.title}
+          available={[
+            "download",
+            "print",
+            "share",
+            "save",
+            "rate",
+            "send",
+            "report",
+          ]}
+        />
+        <Link href={"/learn/" + w.topic}>להסבר ולתרגול בנושא ←</Link>
+      </article>
+    </SiteFrame>
+  );
+}

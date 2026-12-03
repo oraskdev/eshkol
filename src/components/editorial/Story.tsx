@@ -107,7 +107,7 @@ export async function Story({
   ];
   return (
     <SiteFrame>
-      <article className="library editorial-story">
+      <article className={"library editorial-story " + channel + "-story"}>
         <script
           type="application/ld+json"
           dangerouslySetInnerHTML={{
@@ -143,19 +143,35 @@ export async function Story({
           alt={"איור למדור " + categoryName(row.category)}
           style={{ width: "min(100%,42rem)", borderRadius: "1rem" }}
         />
-        {sectionsOf(row.sections).map((s) => (
-          <section key={s.heading}>
+        {sectionsOf(row.sections).length > 3 && (
+          <details>
+            <summary>תוכן המדריך</summary>
+            <ol>
+              {sectionsOf(row.sections).map((s, i) => (
+                <li key={i}>
+                  <a href={"#section-" + i}>{s.heading}</a>
+                </li>
+              ))}
+            </ol>
+          </details>
+        )}
+        {sectionsOf(row.sections).map((s, i) => (
+          <section key={s.heading} id={"section-" + i}>
             <h2>{s.heading}</h2>
             <p>{s.text}</p>
           </section>
         ))}
-        {channel === "news" && (
+        {(channel === "news" || source.length > 0) && (
           <section>
             <h2>מקורות ואימות</h2>
             <p>
-              {slug.startsWith("brief-")
-                ? "כתבה שנערכה ונבדקה בידי עורך על בסיס המקורות המפורטים להלן."
-                : "עדכון אוטומטי על בסיס רשומת ההפצה והתג הרשמי."}{" "}
+              {channel === "magazine"
+                ? "מקורות הנתונים ששימשו בפעילות."
+                : slug.startsWith("skywatch-")
+                  ? "העדכון האוטומטי נבדק מול מדריך נאס״א והרשומה שלו בסדרה החודשית."
+                  : slug.startsWith("brief-")
+                    ? "כתבה שנערכה ונבדקה בידי עורך על בסיס המקורות המפורטים להלן."
+                    : "עדכון אוטומטי על בסיס רשומת ההפצה והתג הרשמי."}{" "}
               האיור נועד להמחשה.
             </p>
             {source.map((s, i) => (

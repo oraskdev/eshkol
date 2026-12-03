@@ -38,7 +38,9 @@ export function SitePreferences() {
     setChoice(readTrafficChoice()); setReady(true);
     const cookies = () => open("cookies");
     window.addEventListener(settingsEvent, cookies);
-    return () => window.removeEventListener(settingsEvent, cookies);
+    const access = () => open("access");
+    window.addEventListener("kita-open-access", access);
+    return () => {window.removeEventListener(settingsEvent, cookies);window.removeEventListener("kita-open-access",access)};
   }, []);
   useEffect(() => { dialog.current?.close(); }, [path]);
   function saveSettings(next: Setting[]) {

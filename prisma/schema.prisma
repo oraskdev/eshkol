@@ -854,3 +854,16 @@ model ReleaseEvidenceCheck {
   lastState String @default("VERIFIED")
   @@index([nextAt])
 }
+
+model EditorialOpportunity {
+  key String @id
+  cluster String
+  query String
+  state String
+  canonical String?
+  reason String
+  source String
+  owner String @default("KitaAlef")
+  assessedAt DateTime @default(now())
+  @@index([state, cluster])
+}

@@ -1,3 +1,8 @@
+import { studioItems } from "./learning/studio";
+import { calendars } from "./learning/calendar-collections";
+import { instruments } from "./learning/tool-catalog";
+import { puzzleIndex } from "./learning/puzzle-index";
+import { worksheets } from "./learning/worksheet-catalog";
 import { categories } from "./editorial/categories";
 import type { Metadata } from "next";
 import { resources, centers } from "./learning/catalog";
@@ -7,6 +12,11 @@ export const SITE = "https://kitaalef.com";
 export const SALES = "Sales@kitaalef.com";
 export const OPERATOR = "כיתה אלף קום";
 export const PUBLIC_PATHS = [
+  ...studioItems.map((s) => "/studio/" + s.slug),
+  ...calendars.map((c) => "/calendars/" + c.slug),
+  ...instruments.map((t) => "/tools/" + t.slug),
+  ...puzzleIndex.map(([key]) => "/games/" + key),
+  ...worksheets.map((w) => "/worksheets/" + w.slug),
   "/",
   "/magazine",
   "/news",
@@ -32,10 +42,10 @@ export function publicMetadata(
 ): Metadata {
   const url = new URL(path, SITE).href;
   const image = shareImage ?? {
-    url: SITE + "/class-studio.webp",
+    url: SITE + "/icons/social-card.webp",
     width: 1200,
-    height: 800,
-    alt: "מחברת יצירה עם טיל מנייר וקולאז׳ מוזיקלי",
+    height: 630,
+    alt: "KitaAlef · כל ישראל לומדת",
   };
   return {
     title: { absolute: title },

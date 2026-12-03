@@ -1,4 +1,5 @@
 import "server-only";
+import authoredQuestions from "./additional-questions.json";
 import { randomInt } from "node:crypto";
 import { findResource, type Resource } from "./catalog";
 import { guides } from "../activity-guides";
@@ -9,7 +10,8 @@ type Question = {
   other: string[];
   why: string;
 };
-const bank: Record<string, [string, string, string, string, string]> = {
+const bank: Record<string, string[]> = {
+  ...authoredQuestions,
   "texture-pairs": [
     "איזה חפץ בדרך כלל רך?",
     "מגבת",

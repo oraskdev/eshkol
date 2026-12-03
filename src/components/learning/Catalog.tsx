@@ -1,3 +1,7 @@
+import { calendars } from "@/lib/learning/calendar-collections";
+import { instruments } from "@/lib/learning/tool-catalog";
+import { puzzleIndex } from "@/lib/learning/puzzle-index";
+import { worksheets } from "@/lib/learning/worksheet-catalog";
 import { normalizeSearch } from "@/lib/learning/search";
 import Link from "next/link";
 import { bands, centers, resources, type Center } from "@/lib/learning/catalog";
@@ -64,6 +68,15 @@ export async function Calendars({ institution }: { institution?: string }) {
         title="לוח חופשות תשפ״ז"
         available={["download", "print"]}
       />
+      <h2>לוחות ייעודיים לפי מוסד ומסגרת</h2>
+      <div className="resource-grid">
+        {calendars.map((c) => (
+          <Link key={c.slug} href={"/calendars/" + c.slug}>
+            <strong>{c.title}</strong>
+            <p>{c.scope}</p>
+          </Link>
+        ))}
+      </div>
       <h2 id="universities">לוחות שנה אקדמיים לפי מוסד</h2>
       <p>
         לכל אוניברסיטה מועדי סמסטר, חופשות ותקופות בחינות משלה. מועד הבחינה
@@ -112,17 +125,120 @@ export function Catalog({
   band = "",
   subject = "",
   institution,
+  level = "",
 }: {
   institution?: string;
+  level?: string;
   center: Center;
   q?: string;
   band?: string;
   subject?: string;
 }) {
+  if (center === "calculators" || center === "tools") {
+    const list = instruments.filter((t) =>
+      normalizeSearch(t.title + " " + t.description + " " + t.group).includes(
+        normalizeSearch(q),
+      ),
+    );
+    return (
+      <>
+        <form className="library-filter">
+          <label>
+            חיפוש כלי
+            <input id="catalog-search" name="q" defaultValue={q} />
+          </label>
+          <button>חיפוש</button>
+        </form>
+        <div className="resource-grid">
+          <Link href="/learn/weighted-grade">
+            <small>סטודנטים</small>
+            <strong>מחשבון ציון משוקלל</strong>
+            <p>חישוב לפי משקל העבודה והמבחן.</p>
+          </Link>
+          {list.map((t) => (
+            <Link key={t.slug} href={"/tools/" + t.slug}>
+              <small>{t.group}</small>
+              <strong>{t.title}</strong>
+              <p>{t.description}</p>
+            </Link>
+          ))}
+        </div>
+        {!list.length && (
+          <p>
+            לא נמצאו כלים נוספים לחיפוש הזה. <Link href="/tools">כל הכלים</Link>
+          </p>
+        )}
+        <Link href="/worksheets">דפי עבודה ומחוללי תרגול ←</Link>
+      </>
+    );
+  }
   if (center === "calendars") return <Calendars institution={institution} />;
+  if (center === "worksheets") {
+    const matches = worksheets.filter(
+      (w) =>
+        (!band || w.band === band) &&
+        (!level || w.level === level) &&
+        normalizeSearch(
+          [w.title, w.intro, w.method, w.band].join(" "),
+        ).includes(normalizeSearch(q)),
+    );
+    return (
+      <>
+        <form action="/worksheets" className="library-filter">
+          <label>
+            חיפוש בדפים
+            <input id="catalog-search" name="q" defaultValue={q} />
+          </label>
+          <label>
+            שכבת גיל
+            <select name="band" defaultValue={band}>
+              <option value="">כל הגילים</option>
+              {[...new Set(worksheets.map((w) => w.band))].map((b) => (
+                <option key={b}>{b}</option>
+              ))}
+            </select>
+          </label>
+          <label>
+            קושי
+            <select name="level" defaultValue={level}>
+              <option value="">כל הרמות</option>
+              {["בסיס", "יישום", "העמקה"].map((l) => (
+                <option key={l}>{l}</option>
+              ))}
+            </select>
+          </label>
+          <button>הצגת דפים</button>
+        </form>
+        <div className="resource-grid">
+          {matches.map((w) => (
+            <Link key={w.slug} href={"/worksheets/" + w.slug}>
+              <small>
+                {w.band} · {w.level}
+              </small>
+              <strong>{w.title}</strong>
+              <p>{w.intro}</p>
+            </Link>
+          ))}
+        </div>
+        {!matches.length && (
+          <p>
+            לא נמצאו דפים מתאימים. <Link href="/worksheets">איפוס מסננים</Link>
+          </p>
+        )}
+        <Link href="/learn">לכל יחידות הלמידה והתרגול</Link>
+      </>
+    );
+  }
   if (center === "games")
     return (
       <div className="resource-grid">
+        {puzzleIndex.map(([slug, title, desc, subject]) => (
+          <Link key={slug} href={"/games/" + slug}>
+            <small>{subject}</small>
+            <strong>{title}</strong>
+            <p>{desc}</p>
+          </Link>
+        ))}
         {guides
           .filter((g) =>
             ["first-grade-app", "sixth-grade-graduation-quiz"].includes(g.slug),
@@ -156,6 +272,7 @@ export function Catalog({
         <label>
           חיפוש
           <input
+            id="catalog-search"
             name="q"
             defaultValue={q}
             maxLength={100}
