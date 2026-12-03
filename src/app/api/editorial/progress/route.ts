@@ -128,12 +128,43 @@ export async function GET() {
     reviewedPhrases: new Set(reviews.flatMap((r) => [r.primary, ...r.variants]))
       .size,
   };
+  const reviewedGuides = guides.filter((r) => r.version.startsWith("edition-"));
+  // Count subject hubs and published education resources once. Administrative,
+  // marketing and news URLs stay available in the separate crawl inventory.
+  const qualifyingEducationPaths = new Set([
+    ...allPublicPaths().filter(
+      (path) =>
+        /^\/(learn|worksheets|games|tools|activities|calendars|studio)\/[a-z0-9-]+$/.test(
+          path,
+        ) ||
+        /^\/(?:teachers|parents|students|kindergarten|bagrut|worksheets|games|tools|calendars|magazine)$/.test(
+          path,
+        ),
+    ),
+    ...reviewedGuides.map((g) => "/magazine/" + g.slug),
+  ]);
+  const acceptanceCounts = {
+    ...counts,
+    guides: reviewedGuides.length,
+    calendarPages: calendars.length,
+    publicPagesExcludingNews: qualifyingEducationPaths.size,
+  };
   return Response.json(
     {
       asOf: now.toISOString(),
       release: process.env.RENDER_GIT_COMMIT ?? null,
       targets,
       counts,
+      acceptanceCounts,
+      remaining: Object.fromEntries(
+        Object.entries(targets).map(([key, target]) => [
+          key,
+          Math.max(
+            0,
+            target - acceptanceCounts[key as keyof typeof acceptanceCounts],
+          ),
+        ]),
+      ),
       distinctPublicCanonicals: paths.size,
       reviewedEditionsLive: guides.filter((r) =>
         r.version.startsWith("edition-"),
@@ -151,13 +182,11 @@ export async function GET() {
           (n, r) => n + r.checked.length,
           0,
         ),
-        latest: printReceipts
-          .slice(0, 3)
-          .map((r) => ({
-            lesson: "/learn/" + r.slug,
-            worksheets: r.checked.map((p) => "/worksheets/" + p.slug),
-            updatedAt: r.updatedAt,
-          })),
+        latest: printReceipts.slice(0, 3).map((r) => ({
+          lesson: "/learn/" + r.slug,
+          worksheets: r.checked.map((p) => "/worksheets/" + p.slug),
+          updatedAt: r.updatedAt,
+        })),
       },
       spendingMode:
         "Separate editorial usage ledger with pre-request reservations and campaign and daily ceilings",
