@@ -1,3 +1,4 @@
+import { AccountPrivacy } from "@/components/learning/AccountPrivacy";
 import Link from "next/link";
 import { SiteFrame } from "@/components/marketing/SiteFrame";
 import { AccountControls } from "@/components/learning/AccountControls";
@@ -11,8 +12,13 @@ export const metadata = {
   robots: { index: false, follow: false },
 };
 function item(slug: string) {
-  const article=/^(magazine|news)-(.+)$/.exec(slug);
-  if(article)return <Link href={"/"+article[1]+"/"+article[2]}>לפרסום ששמרתם · {article[2]}</Link>;
+  const article = /^(magazine|news)-(.+)$/.exec(slug);
+  if (article)
+    return (
+      <Link href={"/" + article[1] + "/" + article[2]}>
+        לפרסום ששמרתם · {article[2]}
+      </Link>
+    );
   const r = findResource(slug);
   return (
     <Link href={(r ? "/learn/" : "/activities/") + slug}>
@@ -26,7 +32,7 @@ export default async function Dashboard() {
     return (
       <SiteFrame>
         <section className="library">
-          <h1>האזור שלי</h1>
+          <h1 id="account">האזור שלי</h1>
           <p>היכנסו כדי לראות חומרים ששמרתם, הורדות ותכנים ששיתפו איתכם.</p>
           <ResourceActions
             slug="dashboard"
@@ -37,7 +43,7 @@ export default async function Dashboard() {
         </section>
       </SiteFrame>
     );
-  const [items, recent, received] = await Promise.all([
+  const [items, recent, received, subscription] = await Promise.all([
     prisma.learningItem.findMany({ where: { accountId: a.id } }),
     prisma.learningEvent.findMany({
       where: { accountId: a.id },
@@ -47,6 +53,10 @@ export default async function Dashboard() {
     prisma.learningDelivery.findMany({
       where: { recipientId: a.id },
       orderBy: { at: "desc" },
+    }),
+    prisma.learningSubscription.findUnique({
+      where: { accountId: a.id },
+      select: { accountId: true },
     }),
   ]);
   const href =
@@ -60,14 +70,19 @@ export default async function Dashboard() {
   return (
     <SiteFrame>
       <section className="library">
-        <h1>האזור שלי</h1>
+        <h1 id="account">האזור שלי</h1>
         <p dir="ltr">{a.email}</p>
         <AccountControls current={a.persona} />
+        <AccountPrivacy
+          subscribed={!!subscription}
+          verified={!!a.verifiedAt}
+          receiving={a.receiveResources}
+        />
         <p>
           <Link href={href}>חומרים בשבילי</Link> ·{" "}
           <Link href="/calendars">לוחות שנה</Link>
         </p>
-        <h2>האוסף וההתקדמות שלי</h2>
+        <h2 id="saved">האוסף וההתקדמות שלי</h2>
         {items.length ? (
           <ul>
             {items.map((i) => (
@@ -80,17 +95,22 @@ export default async function Dashboard() {
         ) : (
           <p>כאן יופיעו משאבים ששמרתם ותרגילים שהשלמתם.</p>
         )}
-        <h2>שיתפו איתי</h2>
+        <h2 id="received">שיתפו איתי</h2>
         <p>
-          כדי לקבל חומר מהספרייה, מסרו למשתף את קוד הקבלה שלכם:{" "}
-          <b dir="ltr">{a.shareCode}</b>
+          {a.receiveResources ? (
+            <>
+              קוד קבלה למשאב מהספרייה · <b dir="ltr">{a.shareCode}</b>
+            </>
+          ) : (
+            "קבלת משאבים כבויה. אפשר להפעיל אותה בהגדרות הפרטיות לאחר אימות האימייל."
+          )}
         </p>
         <ul>
           {received.map((i) => (
             <li key={i.slug}>{item(i.slug)}</li>
           ))}
         </ul>
-        <h2>הורדות ופעילות אחרונה</h2>
+        <h2 id="downloads">הורדות ופעילות אחרונה</h2>
         <ul>
           {recent.map((e) => (
             <li key={e.id}>

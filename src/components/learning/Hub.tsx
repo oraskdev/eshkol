@@ -1,3 +1,4 @@
+import Link from "next/link";
 import { SiteFrame } from "@/components/marketing/SiteFrame";
 import { centers, type Center } from "@/lib/learning/catalog";
 import { publicMetadata } from "@/lib/public-site";
@@ -22,6 +23,22 @@ export function Hub({
           <h1>{title}</h1>
           <p>{desc}</p>
         </header>
+        {center === "bagrut" && (
+          <p>
+            <a href="https://meyda.education.gov.il/sheeloney_bagrut/">
+              למאגר שאלוני הבגרות של משרד החינוך
+            </a>{" "}
+            · <Link href="/magazine/category/exams">שיטות פתרון</Link>
+          </p>
+        )}
+        {center === "psychometric" && (
+          <p>
+            <a href="https://www.nite.org.il/psychometric-entrance-test/preparation/">
+              הכנה רשמית של המרכז הארצי לבחינות ולהערכה
+            </a>{" "}
+            · <Link href="/magazine/analogy-direction">תרגול אנלוגיות</Link>
+          </p>
+        )}
         <Catalog
           institution={val(filters.institution)}
           center={center}

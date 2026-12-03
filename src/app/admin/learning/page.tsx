@@ -1,3 +1,4 @@
+import { EditorialConsole } from "./EditorialConsole";
 import Link from "next/link";
 import { prisma } from "@/lib/db";
 import { requireZone } from "@/lib/auth/session";
@@ -65,6 +66,7 @@ export default async function AdminLearning() {
         </p>
       ))}
       <h2>מועדי לימודים לפי מוסד</h2>
+      <EditorialConsole />
       <CalendarEditor />
       {periods.map((p) => (
         <CalendarEditor key={p.id} period={p} />

@@ -1,3 +1,4 @@
+import { normalizeSearch } from "@/lib/learning/search";
 import Link from "next/link";
 import { bands, centers, resources, type Center } from "@/lib/learning/catalog";
 import { guides, guidePath } from "@/lib/activity-guides";
@@ -15,7 +16,7 @@ export async function Calendars({ institution }: { institution?: string }) {
     next = schoolVacations.find((v) => v.end >= today);
   return (
     <>
-      <h2>חופשות בית הספר · תשפ״ז</h2>
+      <h2 id="schools">חופשות בית הספר · תשפ״ז</h2>
       {next && (
         <p>
           {next.start <= today
@@ -63,7 +64,7 @@ export async function Calendars({ institution }: { institution?: string }) {
         title="לוח חופשות תשפ״ז"
         available={["download", "print"]}
       />
-      <h2>לוחות שנה אקדמיים לפי מוסד</h2>
+      <h2 id="universities">לוחות שנה אקדמיים לפי מוסד</h2>
       <p>
         לכל אוניברסיטה מועדי סמסטר, חופשות ותקופות בחינות משלה. מועד הבחינה
         בקורס נקבע גם לפי הפקולטה. בחרו מוסד ועיינו בלוח תשפ״ז המעודכן אצלו.
@@ -141,7 +142,13 @@ export function Catalog({
     (r) =>
       (!band || r.band === band) &&
       (!subject || r.subject === subject) &&
-      [r.title, r.subject, r.intro].join(" ").includes(q.trim()),
+      normalizeSearch(q)
+        .split(" ")
+        .every((w) =>
+          normalizeSearch(
+            [r.title, r.subject, r.intro, r.band].join(" "),
+          ).includes(w),
+        ),
   );
   return (
     <>

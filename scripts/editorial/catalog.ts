@@ -1,25 +1,66 @@
-import {readFileSync} from "node:fs";
-import {createHash} from "node:crypto";
-import {categories,type Category} from "../../src/lib/editorial/categories";
-import {findResource} from "../../src/lib/learning/catalog";
+import { readFileSync } from "node:fs";
+import { createHash } from "node:crypto";
+import { categories, type Category } from "../../src/lib/editorial/categories";
+import { findResource } from "../../src/lib/learning/catalog";
 
-export function readCatalog(){
- const rows=[],slugs=new Set<string>(),titles=new Set<string>(),paragraphs=new Set<string>();
- for(const category of Object.keys(categories) as Category[]){
-  const [,target,resource]=categories[category];
-  if(!findResource(resource))throw new Error("Missing learning resource: "+resource);
-  const lines=readFileSync("content/magazine/"+category+".txt","utf8").trim().split(/\r?\n/);
-  if(lines.length!==target)throw new Error(category+" expected "+target+" found "+lines.length);
-  for(const line of lines){
-   const fields=line.split("|").map(x=>x.trim());
-   const [slug,title,intro,method,example,check]=fields;
-   if(fields.length!==6||!/^[a-z0-9-]+$/.test(slug)||slugs.has(slug)||titles.has(title)||!title||!/[א-ת]/.test(title))throw new Error("Invalid guide "+slug);
-   const body=[intro,method,example,check];
-   if(body.some(p=>!/[א-ת]/.test(p)||p.split(/\s+/).length<6||paragraphs.has(p))||body.join(" ").split(/\s+/).length<42)throw new Error("Editorial check failed "+slug);
-   slugs.add(slug);titles.add(title);body.forEach(p=>paragraphs.add(p));
-   const sections=[{heading:"איך מתחילים",text:method},{heading:"דוגמה",text:example},{heading:"בדיקה והמשך",text:check}];
-   rows.push({slug,channel:"magazine",category,title,intro,sections,resource,origin:"KitaAlef",evidence:[],version:createHash("sha256").update(line).digest("hex").slice(0,16)});
+export function readCatalog() {
+  const rows = [],
+    slugs = new Set<string>(),
+    titles = new Set<string>(),
+    paragraphs = new Set<string>();
+  for (const category of Object.keys(categories) as Category[]) {
+    const [, target, resource] = categories[category];
+    if (!findResource(resource))
+      throw new Error("Missing learning resource: " + resource);
+    const lines = readFileSync("content/magazine/" + category + ".txt", "utf8")
+      .trim()
+      .split(/\r?\n/);
+    if (lines.length !== target)
+      throw new Error(
+        category + " expected " + target + " found " + lines.length,
+      );
+    for (const line of lines) {
+      const fields = line.split("|").map((x) => x.trim());
+      const [slug, title, intro, method, example, check] = fields;
+      if (
+        fields.length !== 6 ||
+        !/^[a-z0-9-]+$/.test(slug) ||
+        slugs.has(slug) ||
+        titles.has(title) ||
+        !title ||
+        !/[א-ת]/.test(title)
+      )
+        throw new Error("Invalid guide " + slug);
+      const body = [intro, method, example, check];
+      if (
+        body.some(
+          (p) =>
+            !/[א-ת]/.test(p) || p.split(/\s+/).length < 6 || paragraphs.has(p),
+        ) ||
+        body.join(" ").split(/\s+/).length < 42
+      )
+        throw new Error("Editorial check failed " + slug);
+      slugs.add(slug);
+      titles.add(title);
+      body.forEach((p) => paragraphs.add(p));
+      const sections = [
+        { heading: "איך מתחילים", text: method },
+        { heading: "דוגמה", text: example },
+        { heading: "בדיקה והמשך", text: check },
+      ];
+      rows.push({
+        slug,
+        channel: "magazine",
+        category,
+        title,
+        intro,
+        sections,
+        resource,
+        origin: "KitaAlef",
+        evidence: [],
+        version: createHash("sha256").update(line).digest("hex").slice(0, 16),
+      });
+    }
   }
- }
- return rows;
+  return rows;
 }

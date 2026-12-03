@@ -5,6 +5,7 @@ export type Intent = {
   slug: string;
   value?: string;
   challenge?: string;
+  version?: string;
   url: string;
   scroll: number;
 };
@@ -30,6 +31,7 @@ export function parseIntent(data: unknown): Intent | null {
     slug: i.slug,
     url: u.pathname + u.search + u.hash,
     scroll: Math.max(0, Math.min(Number(i.scroll) || 0, 1000000)),
+    version: typeof i.version === "string" ? i.version.slice(0, 64) : undefined,
     challenge:
       typeof i.challenge === "string" ? i.challenge.slice(0, 1000) : undefined,
     value: typeof i.value === "string" ? i.value.slice(0, 160) : undefined,

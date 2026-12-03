@@ -664,6 +664,11 @@ model LearningAccount {
   persona String?
   shareCode String @unique @default(cuid())
   createdAt DateTime @default(now())
+  verifiedAt DateTime?
+  consentVersion String?
+  receiveResources Boolean @default(false)
+  subscription LearningSubscription?
+  links LearningAccountLink[]
   sessions LearningSession[]
   items LearningItem[]
   events LearningEvent[]
@@ -781,4 +786,56 @@ model RadarRun {
   finishedAt DateTime?
   checked Int @default(0)
   published Int @default(0)
+}
+
+model LearningAccountLink {
+  token String @id
+  accountId String
+  account LearningAccount @relation(fields:[accountId],references:[id],onDelete:Cascade)
+  kind String
+  expiresAt DateTime
+  @@index([accountId,kind])
+}
+
+model EditorialSetting {
+  key String @id
+  enabled Boolean
+  updatedAt DateTime @updatedAt
+}
+model EditorialRevision {
+  id String @id @default(cuid())
+  slug String
+  at DateTime @default(now())
+  operation String
+  note String
+  previous Json
+  @@index([slug,at])
+}
+model LearningBudget {
+  month String @id
+  reservedMicros Int @default(0)
+}
+model LearningHint {
+  key String @id
+  text String
+  at DateTime @default(now())
+}
+
+model LearningSubscription {
+  accountId String @id
+  account LearningAccount @relation(fields:[accountId],references:[id],onDelete:Cascade)
+  stopCode String @unique
+  consentAt DateTime @default(now())
+  version String
+  deliveries DigestDelivery[]
+}
+model DigestDelivery {
+  accountId String
+  subscription LearningSubscription @relation(fields:[accountId],references:[accountId],onDelete:Cascade)
+  week String
+  state String
+  leaseUntil DateTime
+  attempts Int @default(0)
+  sentAt DateTime?
+  @@id([accountId,week])
 }

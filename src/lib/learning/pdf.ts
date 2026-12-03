@@ -1,4 +1,5 @@
 import "server-only";
+import type { MathRow } from "./math-sheet";
 import PDFDocument from "pdfkit";
 import QRCode from "qrcode";
 import path from "node:path";
@@ -7,7 +8,15 @@ import { SITE } from "../public-site";
 import { type Resource } from "./catalog";
 import { printable, question } from "./practice";
 
-export async function worksheetPDF(r: Resource, article?:{channel:string;slug:string;sections:{heading:string;text:string}[]}): Promise<Buffer> {
+export async function worksheetPDF(
+  r: Resource,
+  article?: {
+    channel: string;
+    slug: string;
+    sections: { heading: string; text: string }[];
+  },
+  exercises?: MathRow[],
+): Promise<Buffer> {
   const pdf = new PDFDocument({
     size: "A4",
     margin: 48,
@@ -20,10 +29,16 @@ export async function worksheetPDF(r: Resource, article?:{channel:string;slug:st
     pdf.on("end", () => resolve(Buffer.concat(chunks)));
     pdf.on("error", reject);
   });
-  const qr = await QRCode.toBuffer(SITE+(article?"/"+article.channel+"/"+article.slug:"/learn/"+r.slug), {
-    width: 144,
-    margin: 2,
-  });
+  const qr = await QRCode.toBuffer(
+    SITE +
+      (article
+        ? "/" + article.channel + "/" + article.slug
+        : "/learn/" + r.slug),
+    {
+      width: 144,
+      margin: 2,
+    },
+  );
   const font = path.join(process.cwd(), "assets/learning/DejaVuSans.ttf");
   function page(label: string) {
     pdf.addPage();
@@ -50,35 +65,65 @@ export async function worksheetPDF(r: Resource, article?:{channel:string;slug:st
     pdf.image(qr, 48, 724, { width: 64 });
     pdf.fontSize(11).text("kitaalef.com", 122, 753, { lineBreak: false });
   }
-  if(article){
-    page(article.channel==="news"?"מערכת KitaNews":"מגזין KitaAlef");
-    let y=195;
-    for(const line of [r.intro,...article.sections.flatMap(s=>[s.heading,s.text])]){
-      pdf.fontSize(13);const height=pdf.heightOfString(line,{width:495});
-      if(y+height>700){page("המשך");y=190;}
-      pdf.fontSize(13).text(line,48,y,{width:495,align:"right"});y+=height+12;
+  if (exercises) {
+    page("דף תרגול");
+    exercises.forEach((row, i) => {
+      const y = 200 + i * 61;
+      pdf
+        .fontSize(13)
+        .text(i + 1 + ". " + row.prompt, 48, y, { align: "right", width: 495 });
+      pdf
+        .moveTo(56, y + 43)
+        .lineTo(535, y + 43)
+        .strokeColor("#b1aabf")
+        .stroke();
+    });
+    page("פתרונות ונימוקים");
+    exercises.forEach((row, i) => {
+      pdf
+        .fontSize(13)
+        .text(i + 1 + ". " + row.answer + " · " + row.why, 48, 200 + i * 60, {
+          align: "right",
+          width: 495,
+        });
+    });
+    pdf.end();
+    return done;
+  }
+  if (article) {
+    page(article.channel === "news" ? "מערכת KitaNews" : "מגזין KitaAlef");
+    let y = 195;
+    for (const line of [
+      r.intro,
+      ...article.sections.flatMap((s) => [s.heading, s.text]),
+    ]) {
+      pdf.fontSize(13);
+      const height = pdf.heightOfString(line, { width: 495 });
+      if (y + height > 700) {
+        page("המשך");
+        y = 190;
+      }
+      pdf.fontSize(13).text(line, 48, y, { width: 495, align: "right" });
+      y += height + 12;
     }
-    pdf.end();return done;
+    pdf.end();
+    return done;
   }
   page("דף עבודה · " + r.band);
   if (r.slug === "school-year") {
-    pdf
-      .fontSize(14)
-      .text("בתי ספר יסודיים · החינוך העברי · תשפ״ז", 48, 188, {
-        align: "right",
-        width: 490,
-      });
+    pdf.fontSize(14).text("בתי ספר יסודיים · החינוך העברי · תשפ״ז", 48, 188, {
+      align: "right",
+      width: 490,
+    });
     schoolVacations.forEach((vacation, i) => {
       const y = 228 + i * 53;
       pdf
         .fontSize(14)
         .text(vacation.name, 335, y, { width: 204, align: "right" });
-      pdf
-        .fontSize(11)
-        .text(vacation.start + " – " + vacation.end, 148, y, {
-          width: 175,
-          align: "center",
-        });
+      pdf.fontSize(11).text(vacation.start + " – " + vacation.end, 148, y, {
+        width: 175,
+        align: "center",
+      });
       pdf.text(vacation.back, 49, y, { width: 86, align: "center" });
       pdf
         .moveTo(50, y + 25)

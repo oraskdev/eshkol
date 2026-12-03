@@ -1,4 +1,5 @@
 import {prisma} from "@/lib/db";
+import {LegacyContact} from "@/components/marketing/LegacyContact";
 import Link from "next/link";
 import { redirect } from "next/navigation";
 import { SiteFrame } from "@/components/marketing/SiteFrame";
@@ -25,7 +26,7 @@ export default async function Home({
   if (old) redirect("/custom-apps?activity=" + old.slug + "#contact");
   const latest=await prisma.publication.findMany({where:{channel:"news",status:"PUBLISHED"},orderBy:{publishedAt:"desc"},take:3});
   return (
-    <SiteFrame>
+    <SiteFrame><LegacyContact/>
       <script
         type="application/ld+json"
         dangerouslySetInnerHTML={{

@@ -11,6 +11,18 @@ export const bands = [
   "אקדמיה",
 ] as const;
 export const centers = {
+  parents: [
+    "מרכז ההורים",
+    "פעילויות למשפחה, תכנון שבוע ושיתוף בחירה עם הילדים.",
+  ],
+  psychometric: [
+    "הכנה לפסיכומטרי",
+    "תרגול מקורי בחשיבה כמותית ובקריאת טיעון. חומרי ההכנה הרשמיים זמינים אצל המרכז הארצי.",
+  ],
+  calculators: [
+    "מחשבונים ללמידה",
+    "הסבר ודוגמה גלויים לפני שמחשבים תוצאה אישית.",
+  ],
   learn: [
     "ספריית הלמידה",
     "חפשו לפי נושא או בחרו גיל. בכל יחידה יש הסבר ודוגמה פתוחה לקריאה.",
@@ -78,7 +90,19 @@ function unit(
     band: bands[age],
     intro,
     example,
-    centers: ["worksheets", "tools", "ai-helper", ...sections],
+    centers: [
+      "worksheets",
+      "tools",
+      "ai-helper",
+      ...sections,
+      ...(age <= 4 ? ["parents" as const] : []),
+      ...(["linear-equations", "triangle-area", "median", "map-scale"].includes(
+        slug,
+      )
+        ? ["psychometric" as const]
+        : []),
+      ...(slug === "weighted-grade" ? ["calculators" as const] : []),
+    ],
   };
 }
 export const resources = [
@@ -377,7 +401,7 @@ export type Action = (typeof actions)[number];
 export const labels: Record<Action, string> = {
   account: "פתיחת האזור שלי",
   calculate: "חישוב ציון סופי",
-  download: "הורדת PDF",
+  download: "הורדת קובץ",
   print: "הדפסה",
   share: "שיתוף קישור",
   rate: "דירוג",
@@ -396,3 +420,16 @@ export const personas = [
   "תלמיד/ה בוגר/ת",
   "סטודנט/ית",
 ] as const;
+
+export const mathTopics = [
+  "number-bonds",
+  "linear-equations",
+  "triangle-area",
+  "average-speed",
+  "map-scale",
+  "coding-loops",
+  "weekly-budget",
+  "median",
+] as const;
+export const supportsSheet = (slug: string) =>
+  mathTopics.some((s) => s === slug);

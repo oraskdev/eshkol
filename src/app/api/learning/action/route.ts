@@ -1,4 +1,10 @@
-import {publicationAction} from "@/lib/editorial/read";
+import { libraryVersion } from "@/lib/learning/versions";
+import QRCode from "qrcode";
+import { randomInt } from "node:crypto";
+import { supportsSheet } from "@/lib/learning/catalog";
+import { buildSheet } from "@/lib/learning/math-sheet";
+import { memoryRound } from "@/lib/learning/memory";
+import { publicationAction } from "@/lib/editorial/read";
 import { prisma } from "@/lib/db";
 import { json, learner, sameSiteJSON } from "@/lib/learning/access";
 import { actions, findResource } from "@/lib/learning/catalog";
@@ -29,15 +35,30 @@ export async function POST(req: Request) {
   const { slug, action } = b,
     r = findResource(slug),
     guide = findGuide(slug);
-  const article=await publicationAction(slug);
-  if(article&&!["share","save","rate","print","download","report"].includes(action))return json({},400);
-  if (!article&&!contentTitle(slug)) return json({}, 404);
+  const article = await publicationAction(slug);
+  if (b.version && b.version !== (article?.version || libraryVersion))
+    return json(
+      { error: "המשאב עודכן. רעננו ובחרו שוב את הפעולה בגרסה החדשה." },
+      409,
+    );
+  if (
+    article &&
+    !["share", "save", "rate", "print", "download", "report"].includes(action)
+  )
+    return json({}, 400);
+  if (!article && !contentTitle(slug)) return json({}, 404);
   const id = { accountId: account.id, slug };
   const log = (kind: string) =>
     prisma.learningEvent.create({ data: { ...id, kind } });
   if (action === "share") {
     await log(action);
-    return json({ url: article?SITE+"/"+article.channel+"/"+article.slug:SITE + (r ? "/learn/" : "/activities/") + slug });
+    const url = article
+      ? SITE + "/" + article.channel + "/" + article.slug
+      : SITE + (r ? "/learn/" : "/activities/") + slug;
+    return json({
+      url,
+      qr: await QRCode.toDataURL(url, { width: 144, margin: 3 }),
+    });
   }
   if (action === "play" || action === "solve") {
     const memory = slug === "first-grade-app",
@@ -45,11 +66,16 @@ export async function POST(req: Request) {
     if ((action === "play" && !memory && !quiz) || (action === "solve" && !r))
       return json({}, 400);
     if (memory) {
-      await log("play");
-      return json({
-        cards: shuffle(["🌙", "🌙", "☀️", "☀️"]),
-        text: "מצאו את שני הזוגות.",
-      });
+      const next = memoryRound(account.id, b.challenge, b.value);
+      if (!next) return json({ error: "סיבוב לא תקין. התחילו משחק חדש." }, 400);
+      if (!b.challenge) await log("play");
+      if (next.complete)
+        await prisma.learningItem.upsert({
+          where: { accountId_slug: id },
+          create: { ...id, completed: true },
+          update: { completed: true },
+        });
+      return json(next);
     }
     let round = 0,
       score = 0;
@@ -100,7 +126,7 @@ export async function POST(req: Request) {
       ),
     });
   }
-  if (!r&&!article) return json({}, 400);
+  if (!r && !article) return json({}, 400);
   if (action === "calculate") {
     if (slug !== "weighted-grade" || typeof b.value !== "string")
       return json({}, 400);
@@ -149,10 +175,21 @@ export async function POST(req: Request) {
     });
   }
   if (action === "send") {
+    if (!account.verifiedAt)
+      return json(
+        { error: "כדי לשלוח חומר יש לאמת את כתובת האימייל באזור האישי." },
+        403,
+      );
+    if (!rateLimit("learn-deliver:" + account.id, 20, 3600000))
+      return json({ error: "מכסת השיתופים לשעה הסתיימה." }, 429);
     if (typeof b.value !== "string" || b.value.length > 60)
       return json({}, 400);
     const recipient = await prisma.learningAccount.findUnique({
-      where: { shareCode: b.value },
+      where: {
+        shareCode: b.value,
+        receiveResources: true,
+        verifiedAt: { not: null },
+      },
       select: { id: true },
     });
     if (!recipient) return json({ error: "קוד הקבלה לא נמצא." }, 400);
@@ -167,8 +204,47 @@ export async function POST(req: Request) {
   await log(action);
   if (action === "download" || action === "print")
     return json({
-      file: "/api/learning/file?slug=" + slug + "&mode=" + action,
+      file:
+        "/api/learning/file?slug=" +
+        slug +
+        "&mode=" +
+        action +
+        (action === "download" &&
+        r &&
+        ["pptx", "png", ...(slug === "school-year" ? ["ics"] : [])].includes(
+          b.value,
+        )
+          ? "&format=" + b.value
+          : ""),
     });
+  if (
+    action === "generate" &&
+    supportsSheet(slug) &&
+    String(b.value).startsWith("math:")
+  ) {
+    const [, level, count, variant] = String(b.value).split(":");
+    if (!["A", "B"].includes(variant)) return json({}, 400);
+    const seed = randomInt(0, 0x7fffffff);
+    let rows;
+    try {
+      rows = buildSheet(slug, seed, Number(count), Number(level));
+    } catch {
+      return json({}, 400);
+    }
+    return json({
+      text: "גרסה " + variant + " · " + rows.length + " תרגילים ועמוד פתרונות",
+      file:
+        "/api/learning/file?slug=" +
+        slug +
+        "&seed=" +
+        seed +
+        "&count=" +
+        count +
+        "&level=" +
+        level +
+        "&mode=download",
+    });
+  }
   if (action === "generate")
     return json({ text: recipe(r!, String(b.value)).join("\n\n") });
   return json({

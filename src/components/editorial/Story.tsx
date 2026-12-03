@@ -1,29 +1,208 @@
 import Link from "next/link";
-import {notFound} from "next/navigation";
-import {SiteFrame} from "@/components/marketing/SiteFrame";
-import {ResourceActions} from "@/components/learning/ResourceActions";
-import {channelName,categoryName,getPublication,sectionsOf,evidenceOf,publicDate,type Channel} from "@/lib/editorial/read";
-import {publicMetadata,SITE,OPERATOR} from "@/lib/public-site";
-import {findResource} from "@/lib/learning/catalog";
-import {prisma} from "@/lib/db";
-export async function storyMeta(channel:Channel,slug:string){
- const row=await getPublication(channel,slug);if(!row)notFound();
- return publicMetadata("/"+channel+"/"+slug,row.title+" | KitaAlef",row.intro,{url:SITE+"/editorial/"+row.category+".webp",width:1200,height:630,alt:categoryName(row.category)+" · איור"});
+import { notFound } from "next/navigation";
+import { SiteFrame } from "@/components/marketing/SiteFrame";
+import { ResourceActions } from "@/components/learning/ResourceActions";
+import {
+  channelName,
+  categoryName,
+  getPublication,
+  sectionsOf,
+  evidenceOf,
+  publicDate,
+  type Channel,
+} from "@/lib/editorial/read";
+import { publicMetadata, SITE, OPERATOR } from "@/lib/public-site";
+import { findResource } from "@/lib/learning/catalog";
+import { prisma } from "@/lib/db";
+export async function storyMeta(channel: Channel, slug: string) {
+  const row = await getPublication(channel, slug);
+  if (!row) notFound();
+  return publicMetadata(
+    "/" + channel + "/" + slug,
+    row.title + " | KitaAlef",
+    row.intro,
+    {
+      url: SITE + "/editorial/" + row.category + ".webp",
+      width: 1200,
+      height: 630,
+      alt: categoryName(row.category) + " · איור",
+    },
+  );
 }
-export async function Story({channel,slug}:{channel:Channel;slug:string}){
- const row=await getPublication(channel,slug);if(!row)notFound();
- const path="/"+channel+"/"+slug,key=channel+"-"+slug,source=evidenceOf(row.evidence);
- const canonical=SITE+path,cover="/editorial/"+row.category+".webp";
- const [rating,related]=await Promise.all([prisma.learningItem.aggregate({where:{slug:key,rating:{not:null}},_avg:{rating:true},_count:{rating:true}}),prisma.publication.findMany({where:{channel,category:row.category,status:"PUBLISHED",slug:{not:slug}},orderBy:{slug:"asc"},take:3,select:{slug:true,title:true}})]);
- const json=[{"@context":"https://schema.org","@type":channel==="news"?"NewsArticle":"BlogPosting",headline:row.title,description:row.intro,image:SITE+cover,datePublished:row.publishedAt!.toISOString(),dateModified:row.updatedAt.toISOString(),author:{"@type":"Organization",name:row.origin,url:SITE+"/news/editorial"},publisher:{"@type":"Organization",name:"KitaAlef",legalName:OPERATOR,logo:{"@type":"ImageObject",url:SITE+"/icons/icon-512.png"}},articleSection:categoryName(row.category),inLanguage:"he",mainEntityOfPage:canonical},{"@context":"https://schema.org","@type":"BreadcrumbList",itemListElement:[{"@type":"ListItem",position:1,name:channelName[channel],item:SITE+"/"+channel},{"@type":"ListItem",position:2,name:row.title,item:canonical}]}];
- return <SiteFrame><article className="library editorial-story"><script type="application/ld+json" dangerouslySetInnerHTML={{__html:JSON.stringify(json).replace(/</g,"\\u003c")}}/>
- <nav><Link href={"/"+channel}>{channelName[channel]}</Link>{channel==="magazine"&&<> / <Link href={"/magazine/category/"+row.category}>{categoryName(row.category)}</Link></>}</nav>
- <h1>{row.title}</h1><p>{row.intro}</p><p><Link href="/news/editorial">{row.origin}</Link> · <time dateTime={row.publishedAt!.toISOString()}>{publicDate(row.publishedAt!)}</time>{+row.updatedAt-+row.publishedAt!>86400000&&" · עודכן "+publicDate(row.updatedAt)}</p>
- <img src={cover} width="1200" height="630" alt={"איור למדור "+categoryName(row.category)} style={{width:"min(100%,42rem)",borderRadius:"1rem"}}/>
- {sectionsOf(row.sections).map(s=><section key={s.heading}><h2>{s.heading}</h2><p>{s.text}</p></section>)}
- {channel==="news"&&<section><h2>מקורות ואימות</h2><p>עדכון אוטומטי על בסיס רשומת ההפצה והתג הרשמי. האיור אינו תצלום של האירוע.</p>{source.map((s,i)=><p key={s.url}><a href={s.url}>מקור {i+1} · {new URL(s.url).hostname}</a></p>)}</section>}
- <h2>להמשך למידה</h2><Link href={"/learn/"+row.resource}>{findResource(row.resource)?.title}</Link><ul>{related.map(s=><li key={s.slug}><Link href={"/"+channel+"/"+s.slug}>{s.title}</Link></li>)}</ul>
- <p>דירוג השימושיות · {rating._count.rating?rating._avg.rating?.toFixed(1)+" מתוך 5 ("+rating._count.rating+")":"טרם התקבלו דירוגים"}</p>
- <ResourceActions slug={key} title={row.title} available={["download","print","share","save","rate","report"]}/>
- <Link href={"/news/editorial#corrections"}>בקשת תיקון</Link></article></SiteFrame>;
+export async function Story({
+  channel,
+  slug,
+}: {
+  channel: Channel;
+  slug: string;
+}) {
+  const row = await getPublication(channel, slug);
+  if (!row) notFound();
+  const path = "/" + channel + "/" + slug,
+    key = channel + "-" + slug,
+    source = evidenceOf(row.evidence);
+  const canonical = SITE + path,
+    cover = "/editorial/" + row.category + ".webp";
+  const [rating, related] = await Promise.all([
+    prisma.learningItem.aggregate({
+      where: { slug: key, rating: { not: null } },
+      _avg: { rating: true },
+      _count: { rating: true },
+    }),
+    prisma.publication.findMany({
+      where: {
+        channel,
+        category: row.category,
+        status: "PUBLISHED",
+        slug: { not: slug },
+      },
+      orderBy: { slug: "asc" },
+      take: 3,
+      select: { slug: true, title: true },
+    }),
+  ]);
+  const revisions = await prisma.editorialRevision.findMany({
+    where: { slug },
+    orderBy: { at: "desc" },
+    take: 10,
+    select: { note: true, at: true },
+  });
+  const json = [
+    {
+      "@context": "https://schema.org",
+      "@type": channel === "news" ? "NewsArticle" : "BlogPosting",
+      headline: row.title,
+      description: row.intro,
+      image: SITE + cover,
+      datePublished: row.publishedAt!.toISOString(),
+      dateModified: row.updatedAt.toISOString(),
+      author: {
+        "@type": "Organization",
+        name: row.origin,
+        url: SITE + "/news/editorial",
+      },
+      publisher: {
+        "@type": "Organization",
+        name: "KitaAlef",
+        legalName: OPERATOR,
+        logo: { "@type": "ImageObject", url: SITE + "/icons/icon-512.png" },
+      },
+      articleSection: categoryName(row.category),
+      inLanguage: "he",
+      mainEntityOfPage: canonical,
+    },
+    {
+      "@context": "https://schema.org",
+      "@type": "BreadcrumbList",
+      itemListElement: [
+        {
+          "@type": "ListItem",
+          position: 1,
+          name: channelName[channel],
+          item: SITE + "/" + channel,
+        },
+        { "@type": "ListItem", position: 2, name: row.title, item: canonical },
+      ],
+    },
+  ];
+  return (
+    <SiteFrame>
+      <article className="library editorial-story">
+        <script
+          type="application/ld+json"
+          dangerouslySetInnerHTML={{
+            __html: JSON.stringify(json).replace(/</g, "\\u003c"),
+          }}
+        />
+        <nav>
+          <Link href={"/" + channel}>{channelName[channel]}</Link>
+          {channel === "magazine" && (
+            <>
+              {" "}
+              /{" "}
+              <Link href={"/magazine/category/" + row.category}>
+                {categoryName(row.category)}
+              </Link>
+            </>
+          )}
+        </nav>
+        <h1>{row.title}</h1>
+        <p>{row.intro}</p>
+        <p>
+          <Link href="/news/editorial">{row.origin}</Link> ·{" "}
+          <time dateTime={row.publishedAt!.toISOString()}>
+            {publicDate(row.publishedAt!)}
+          </time>
+          {+row.updatedAt - +row.publishedAt! > 86400000 &&
+            " · עודכן " + publicDate(row.updatedAt)}
+        </p>
+        <img
+          src={cover}
+          width="1200"
+          height="630"
+          alt={"איור למדור " + categoryName(row.category)}
+          style={{ width: "min(100%,42rem)", borderRadius: "1rem" }}
+        />
+        {sectionsOf(row.sections).map((s) => (
+          <section key={s.heading}>
+            <h2>{s.heading}</h2>
+            <p>{s.text}</p>
+          </section>
+        ))}
+        {channel === "news" && (
+          <section>
+            <h2>מקורות ואימות</h2>
+            <p>
+              עדכון אוטומטי על בסיס רשומת ההפצה והתג הרשמי. האיור אינו תצלום של
+              האירוע.
+            </p>
+            {source.map((s, i) => (
+              <p key={s.url}>
+                <a href={s.url}>
+                  מקור {i + 1} · {new URL(s.url).hostname}
+                </a>
+              </p>
+            ))}
+          </section>
+        )}
+        {revisions.length > 0 && (
+          <section>
+            <h2>היסטוריית תיקונים</h2>
+            {revisions.map((x) => (
+              <p key={x.at.toISOString()}>
+                {publicDate(x.at)} · {x.note}
+              </p>
+            ))}
+          </section>
+        )}
+        <h2>להמשך למידה</h2>
+        <Link href={"/learn/" + row.resource}>
+          {findResource(row.resource)?.title}
+        </Link>
+        <ul>
+          {related.map((s) => (
+            <li key={s.slug}>
+              <Link href={"/" + channel + "/" + s.slug}>{s.title}</Link>
+            </li>
+          ))}
+        </ul>
+        <p>
+          דירוג השימושיות ·{" "}
+          {rating._count.rating
+            ? rating._avg.rating?.toFixed(1) +
+              " מתוך 5 (" +
+              rating._count.rating +
+              ")"
+            : "טרם התקבלו דירוגים"}
+        </p>
+        <ResourceActions
+          version={row.version}
+          slug={key}
+          title={row.title}
+          available={["download", "print", "share", "save", "rate", "report"]}
+        />
+        <Link href={"/news/editorial#corrections"}>בקשת תיקון</Link>
+      </article>
+    </SiteFrame>
+  );
 }

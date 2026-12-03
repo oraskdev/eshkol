@@ -1,3 +1,4 @@
+import { getAuth } from "@/lib/auth/session";
 import { appOrigin, googleEnabled, googleRedirectUri } from "@/lib/auth/google";
 import { parseIntent } from "@/lib/learning/intent";
 import { startContinuation, takeReturn } from "@/lib/learning/continuation";
@@ -6,6 +7,14 @@ import { rateLimit } from "@/lib/rate-limit";
 import { clientIp } from "@/lib/request";
 
 export async function POST(req: Request) {
+  if ((await getAuth())?.childView)
+    return json(
+      {
+        error:
+          "במכשיר ילדים פעולות בחשבון מבוגר זמינות רק לאחר יציאה מורשית ממצב ילדים.",
+      },
+      403,
+    );
   if (!sameSiteJSON(req)) return json({}, 403);
   const body = await req.json().catch(() => null),
     intent = parseIntent(body?.intent);

@@ -19,7 +19,7 @@ export function SiteFrame({ children }: { children: React.ReactNode }) {
       <main id="site-content" tabIndex={-1}>{children}</main>
       <footer className="market-footer">
         <Link href="/" className="market-wordmark" dir="ltr"><Wordmark /></Link>
-        <Link href="/custom-apps">אפליקציות לכיתות ולגנים</Link><CookieSettingsButton /><Link href="/accessibility">הצהרת נגישות</Link><Link href="/login">כניסה לכיתה הפרטית</Link><Link href="/invite">יש לי קוד הזמנה</Link><Link href="/privacy">פרטיות</Link><Link href="/terms">תנאי שימוש</Link>
+        <Link id="contact-entry" href="/custom-apps#contact">אפליקציות לכיתות ולגנים</Link><CookieSettingsButton /><Link href="/accessibility">הצהרת נגישות</Link><Link href="/login">כניסה לכיתה הפרטית</Link><Link href="/invite">יש לי קוד הזמנה</Link><Link href="/privacy">פרטיות</Link><Link href="/terms">תנאי שימוש</Link>
       </footer>
     </div>
   );

@@ -1,14 +1,20 @@
 "use client";
 import { useEffect, useRef, useState } from "react";
 import { actions, labels, personas, type Action } from "@/lib/learning/catalog";
+import { supportsSheet, findResource } from "@/lib/learning/catalog";
+import { accountRequest } from "./AccountPrivacy";
 import { useRouter } from "next/navigation";
+import { libraryVersion } from "@/lib/learning/versions";
 import type { Intent } from "@/lib/learning/intent";
 
 type Result = {
   text?: string;
   url?: string;
+  qr?: string;
   file?: string;
   cards?: string[];
+  disabled?: number[];
+  complete?: boolean;
   prompt?: string;
   options?: string[];
   challenge?: string;
@@ -23,54 +29,15 @@ async function post(path: string, data: unknown) {
   });
   return { status: response.status, data: await response.json() };
 }
-function Memory({ cards }: { cards: string[] }) {
-  const [open, setOpen] = useState<number[]>([]),
-    [matched, setMatched] = useState<number[]>([]);
-  const done = matched.length === cards.length;
-  function flip(i: number) {
-    const next = [...open, i];
-    if (next.length === 2 && cards[next[0]] === cards[i]) {
-      setMatched([...matched, ...next]);
-      setOpen([]);
-    } else setOpen(next);
-  }
-  return (
-    <div>
-      <div className="learn-buttons">
-        {cards.map((card, i) => (
-          <button
-            key={i}
-            aria-label={
-              open.includes(i) || matched.includes(i)
-                ? card
-                : "הפיכת קלף " + (i + 1)
-            }
-            disabled={
-              done ||
-              open.length === 2 ||
-              open.includes(i) ||
-              matched.includes(i)
-            }
-            onClick={() => flip(i)}
-          >
-            {matched.includes(i) || open.includes(i) ? card : "?"}
-          </button>
-        ))}
-      </div>
-      {open.length === 2 && (
-        <button onClick={() => setOpen([])}>כיסוי הקלפים</button>
-      )}
-      <p role="status">{done ? "נמצאו כל הזוגות!" : ""}</p>
-    </div>
-  );
-}
 export function ResourceActions({
   slug,
   title,
+  version = libraryVersion,
   available = actions,
 }: {
   slug: string;
   title: string;
+  version?: string;
   available?: readonly Action[];
 }) {
   const router = useRouter();
@@ -86,6 +53,7 @@ export function ResourceActions({
     [recipe, setRecipe] = useState("דף תרגול"),
     [adult, setAdult] = useState(false),
     [google, setGoogle] = useState(false);
+  const [format, setFormat] = useState("pdf");
   const [grades, setGrades] = useState(["80", "90", "60"]);
   const processing = useRef(false),
     resumed = useRef(false);
@@ -102,6 +70,7 @@ export function ResourceActions({
       action: i.action,
       value: i.value,
       challenge: i.challenge,
+      version: i.version,
     });
     if (response.status === 401) {
       setPending(i);
@@ -126,11 +95,19 @@ export function ResourceActions({
     if (next.file && i.action === "download") {
       const a = document.createElement("a");
       a.href = next.file;
-      a.download = "KitaAlef-" + i.slug + ".pdf";
+      a.download = "";
       document.body.append(a);
       a.click();
       a.remove();
     }
+  }
+  const [confirmSend, setConfirmSend] = useState<Intent | null>(null);
+  async function resume(intent: Intent) {
+    if (intent.action === "send") {
+      setConfirmSend(intent);
+      return;
+    }
+    await perform(intent);
   }
   async function run(fn: () => Promise<void>) {
     if (processing.current) return;
@@ -148,6 +125,7 @@ export function ResourceActions({
   function request(action: Action, value?: string, challenge?: string) {
     const i = {
       action,
+      version,
       slug,
       value,
       challenge,
@@ -174,13 +152,14 @@ export function ResourceActions({
         i?.url ?? url.pathname + url.search + url.hash,
       );
       if (!i || i.slug !== slug) return;
+      if (i.action === "download" && i.value) setFormat(i.value);
       if (i.action === "calculate" && i.value) setGrades(i.value.split(","));
       if (i.action === "rate" && i.value) setRating(i.value);
       if (i.action === "generate" && i.value) setRecipe(i.value);
       if (i.action === "send" && i.value) setCode(i.value);
       await document.fonts.ready;
       window.scrollTo({ top: i.scroll, behavior: "instant" });
-      if (back.success) await perform(i);
+      if (back.success) await resume(i);
       else {
         setPending(i);
         setGoogle(true);
@@ -202,9 +181,21 @@ export function ResourceActions({
     if (!modal.current?.open) return;
     const i = pending;
     dismiss();
-    await perform(i);
+    await resume(i);
   }
   function option(action: Action) {
+    if (action === "download" && findResource(slug))
+      return (
+        <label>
+          פורמט
+          <select value={format} onChange={(e) => setFormat(e.target.value)}>
+            <option value="pdf">דף PDF</option>
+            <option value="pptx">מצגת לשיעור</option>
+            <option value="png">כרזה כתמונה</option>
+            {slug === "school-year" && <option value="ics">הוספה ליומן</option>}
+          </select>
+        </label>
+      );
     if (action === "calculate")
       return (
         <div className="learn-buttons">
@@ -252,6 +243,29 @@ export function ResourceActions({
           />
         </label>
       );
+    if (action === "generate" && supportsSheet(slug))
+      return (
+        <label>
+          סוג פעילות
+          <select value={recipe} onChange={(e) => setRecipe(e.target.value)}>
+            {["דף תרגול", "כרטיסי חזרה", "מערך שיעור"].map((m) => (
+              <option key={m}>{m}</option>
+            ))}
+            {[1, 2, 3].map((level) =>
+              [3, 5, 8].map((count) =>
+                ["A", "B"].map((v) => (
+                  <option
+                    key={[level, count, v].join()}
+                    value={["math", level, count, v].join(":")}
+                  >
+                    רמה {level} · {count} שאלות · גרסה {v}
+                  </option>
+                )),
+              ),
+            )}
+          </select>
+        </label>
+      );
     if (action === "generate")
       return (
         <label>
@@ -290,15 +304,17 @@ export function ResourceActions({
               onClick={() =>
                 request(
                   action,
-                  action === "calculate"
-                    ? grades.join(",")
-                    : action === "rate"
-                      ? rating
-                      : action === "generate"
-                        ? recipe
-                        : action === "send"
-                          ? code.trim()
-                          : undefined,
+                  action === "download"
+                    ? format
+                    : action === "calculate"
+                      ? grades.join(",")
+                      : action === "rate"
+                        ? rating
+                        : action === "generate"
+                          ? recipe
+                          : action === "send"
+                            ? code.trim()
+                            : undefined,
                 )
               }
             >
@@ -308,6 +324,25 @@ export function ResourceActions({
         ))}
       </div>
       <div className="learn-result" aria-live="polite">
+        {confirmSend && (
+          <div>
+            <p>
+              לשלוח את {title} למקבל עם הקוד {confirmSend.value}?
+            </p>
+            <button
+              disabled={busy}
+              onClick={() =>
+                void run(async () => {
+                  await perform(confirmSend);
+                  setConfirmSend(null);
+                })
+              }
+            >
+              אישור שליחת המשאב
+            </button>
+            <button onClick={() => setConfirmSend(null)}>ביטול</button>
+          </div>
+        )}
         {error && !pending && <p role="alert">{error}</p>}
         {result.text && <p style={{ whiteSpace: "pre-line" }}>{result.text}</p>}
         {result.prompt && (
@@ -325,7 +360,20 @@ export function ResourceActions({
           </fieldset>
         )}
         {result.cards && (
-          <Memory key={result.cards.join()} cards={result.cards} />
+          <div className="learn-buttons">
+            {result.cards.map((card, i) => (
+              <button
+                key={i}
+                aria-label={card || "הפיכת קלף " + (i + 1)}
+                disabled={
+                  busy || result.complete || result.disabled?.includes(i)
+                }
+                onClick={() => request("play", String(i), result.challenge)}
+              >
+                {card || "?"}
+              </button>
+            ))}
+          </div>
         )}
         {result.file && (
           <a href={result.file} target="_blank" rel="noopener">
@@ -354,6 +402,24 @@ export function ResourceActions({
               rel="noopener"
             >
               WhatsApp
+            </a>
+            {result.qr && (
+              <img
+                src={result.qr}
+                alt="קוד QR לקישור הציבורי"
+                width="112"
+                height="112"
+              />
+            )}
+            <a
+              href={
+                "mailto:?subject=" +
+                encodeURIComponent(title) +
+                "&body=" +
+                encodeURIComponent(result.url)
+              }
+            >
+              שיתוף באימייל
             </a>
             <input
               aria-label="קישור ציבורי"
@@ -468,6 +534,33 @@ export function ResourceActions({
           <button disabled={busy} className="market-button">
             {mode === "register" ? "הרשמה והמשך" : "כניסה והמשך"}
           </button>
+          {mode === "login" && (
+            <button
+              type="button"
+              onClick={async (e) => {
+                const email = (
+                  e.currentTarget.form?.elements.namedItem(
+                    "email",
+                  ) as HTMLInputElement
+                )?.value;
+                if (!email) {
+                  setError("יש להזין אימייל לאיפוס הסיסמה.");
+                  return;
+                }
+                try {
+                  const r = await accountRequest({
+                    mode: "request-reset",
+                    email,
+                  });
+                  setError(r.text || r.error);
+                } catch {
+                  setError("נסו שוב מאוחר יותר.");
+                }
+              }}
+            >
+              שכחתי סיסמה
+            </button>
+          )}
           {google && (
             <button
               type="button"

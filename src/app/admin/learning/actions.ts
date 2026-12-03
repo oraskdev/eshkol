@@ -46,3 +46,50 @@ export async function publishPeriod(form: FormData) {
   revalidatePath("/calendars");
   revalidatePath("/admin/learning");
 }
+
+export async function changePublishing(form: FormData) {
+  if (!(await requireZone("admin")).isSuperAdmin) notFound();
+  const enabled = form.get("enabled") === "yes";
+  await prisma.editorialSetting.upsert({
+    where: { key: "auto-publish" },
+    create: { key: "auto-publish", enabled },
+    update: { enabled },
+  });
+  revalidatePath("/admin/learning");
+}
+export async function reviewPublication(form: FormData) {
+  if (!(await requireZone("admin")).isSuperAdmin) notFound();
+  const slug = String(form.get("slug") || ""),
+    operation = String(form.get("operation") || ""),
+    note = String(form.get("note") || "")
+      .trim()
+      .slice(0, 500);
+  if (!["hold", "correct", "restore"].includes(operation) || !note)
+    throw new Error("נדרש נימוק לשינוי.");
+  await prisma.$transaction(async (tx) => {
+    const original = await tx.publication.findUniqueOrThrow({
+      where: { slug },
+    });
+    const previous = {
+      status: original.status,
+      intro: original.intro,
+      version: original.version,
+    };
+    await tx.editorialRevision.create({
+      data: { slug, operation, note, previous },
+    });
+    const intro = String(form.get("intro") || "")
+      .trim()
+      .slice(0, 700);
+    if (operation === "correct" && !intro)
+      throw new Error("יש להזין פתיח מתוקן.");
+    await tx.publication.update({
+      where: { slug },
+      data:
+        operation === "correct"
+          ? { intro }
+          : { status: operation === "hold" ? "REVIEW_REQUIRED" : "PUBLISHED" },
+    });
+  });
+  revalidatePath("/admin/learning");
+}

@@ -1,3 +1,4 @@
+import { getAuth } from "@/lib/auth/session";
 import { NextResponse } from "next/server";
 import { Prisma } from "@prisma/client";
 import { prisma } from "@/lib/db";
@@ -27,7 +28,7 @@ export async function finishLearningGoogle(req: Request) {
   const identity = code
     ? await exchangeGoogleCode(code, googleRedirectUri(req))
     : null;
-  if (identity) {
+  if (identity && !(await getAuth())?.childView) {
     // A password signup does not establish ownership of its email address.
     const existing = await prisma.learningAccount.findUnique({
       where: { googleSub: identity.sub },
@@ -36,7 +37,12 @@ export async function finishLearningGoogle(req: Request) {
     if (!account) {
       try {
         account = await prisma.learningAccount.create({
-          data: { googleSub: identity.sub, email: identity.email },
+          data: {
+            googleSub: identity.sub,
+            email: identity.email,
+            verifiedAt: new Date(),
+            consentVersion: "2026-12-03",
+          },
         });
       } catch (error) {
         if (

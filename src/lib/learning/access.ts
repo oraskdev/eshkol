@@ -1,4 +1,5 @@
 import "server-only";
+import { getAuth } from "@/lib/auth/session";
 import { cookies } from "next/headers";
 import { prisma } from "@/lib/db";
 import { hashToken, newToken } from "@/lib/auth/tokens";
@@ -14,12 +15,19 @@ export const cookieOptions = {
 export const learningCookie = "kita_learning_session";
 export async function learner() {
   const token = (await cookies()).get(learningCookie)?.value;
-  if (!token) return null;
+  if (!token || (await getAuth())?.childView) return null;
   const session = await prisma.learningSession.findUnique({
     where: { token: hashToken(token) },
     include: {
       account: {
-        select: { id: true, email: true, persona: true, shareCode: true },
+        select: {
+          id: true,
+          email: true,
+          persona: true,
+          shareCode: true,
+          verifiedAt: true,
+          receiveResources: true,
+        },
       },
     },
   });

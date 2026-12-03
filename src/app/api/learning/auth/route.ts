@@ -1,3 +1,6 @@
+import { getAuth } from "@/lib/auth/session";
+import { after } from "next/server";
+import { sendAccountLink } from "@/lib/learning/account-links";
 import { cookies } from "next/headers";
 import { Prisma } from "@prisma/client";
 import { prisma } from "@/lib/db";
@@ -26,6 +29,14 @@ export async function GET() {
   return json({ signedIn: !!(await learner()), google: googleEnabled() });
 }
 export async function POST(req: Request) {
+  if ((await getAuth())?.childView)
+    return json(
+      {
+        error:
+          "במכשיר ילדים פעולות בחשבון מבוגר זמינות רק לאחר יציאה מורשית ממצב ילדים.",
+      },
+      403,
+    );
   if (!sameSiteJSON(req)) return json({ error: "בקשה לא תקינה" }, 403);
   const b = await req.json().catch(() => null);
   if (!b) return json({ error: "בקשה לא תקינה" }, 400);
@@ -83,6 +94,7 @@ export async function POST(req: Request) {
       id = (
         await prisma.learningAccount.create({
           data: {
+            consentVersion: "2026-12-03",
             email,
             passwordHash: await hashPassword(password),
             persona: personas.includes(b.persona) ? b.persona : null,
@@ -100,6 +112,12 @@ export async function POST(req: Request) {
         409,
       );
     }
+    const registeredId = id;
+    after(() =>
+      sendAccountLink(req, { id: registeredId, email }, "verify").then(
+        () => {},
+      ),
+    );
   } else {
     const keys = ["learn-login:" + ip, "learn-email:" + hashToken(email)];
     if (
