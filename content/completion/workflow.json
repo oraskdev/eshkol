@@ -39,5 +39,6 @@
     "externalOAuthAndMail": "Requires controlled real accounts and deliverability verification"
   },
   "draftRecovery": "Reviewed learning packs retain a private working copy in PostgreSQL between request phases. Rejected questions carry their sheet and task positions into revision. Independent reviewers solve the revised prompts without answer keys. Working copies do not enter any public catalogue.",
-  "independentPublication": "When the full lesson and its quiz pass the independent checks, each standalone worksheet can publish after all three answers, the solution explanations and the actual PDF pass. Failed worksheets retain their private draft and can be repaired without changing live lessons or printables. The public tracker links to recent checked releases."
+  "independentPublication": "When the full lesson and its quiz pass the independent checks, each standalone worksheet can publish after all three answers, the solution explanations and the actual PDF pass. Failed worksheets retain their private draft and can be repaired without changing live lessons or printables. The public tracker links to recent checked releases.",
+  "supplementalWorksheets": "The learning publisher can attach independently written and blind-checked papers to an existing course with separate opportunity and slot receipts, retaining the existing lesson, public URLs and quiz. Signed file rendering precedes publication."
 }

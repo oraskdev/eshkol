@@ -3,7 +3,7 @@ import { guideCycle } from "./guide-author";
 import { learningCycle } from "./learning-author";
 import { ProviderPause } from "./model";
 const db = new PrismaClient();
-// Each track has only one request in flight. Both share the same atomic campaign budget.
+// Independent leases share one transactional spend reservation and one publication lock.
 async function track(
   label: string,
   cycle: (db: PrismaClient) => Promise<boolean>,
@@ -23,7 +23,11 @@ async function track(
     await new Promise((resolve) => setTimeout(resolve, delay));
   }
 }
-Promise.all([track("magazine", guideCycle), track("learning", learningCycle)])
+Promise.all([
+  track("magazine", guideCycle),
+  track("learning", learningCycle),
+  track("learning-print", learningCycle),
+])
   .catch(() => {
     process.exitCode = 1;
   })
