@@ -130,7 +130,7 @@ export async function replenishLearningBriefs(
         d.primary,
       ),
   );
-  const slot = Math.floor(Date.now() / 1800000),
+  const slot = Math.floor(Date.now() / 600000),
     key = "research-quantitative-" + slot;
   const held = await db.editorialOpportunity.createMany({
     data: [
@@ -147,7 +147,11 @@ export async function replenishLearningBriefs(
   });
   if (!held.count) return;
   const titles = [...new Set([...existingTitles, ...seedTitles])];
-  const intent = pending.filter((_, i) => (i + slot) % 4 === 0).slice(0, 22);
+  const offset = (slot * 7) % Math.max(1, pending.length);
+  const intent = [...pending.slice(offset), ...pending.slice(0, offset)].slice(
+    0,
+    22,
+  );
   const input = JSON.stringify({
     unservedEditorialIntents: intent.map((x) => ({
       id: x.id,

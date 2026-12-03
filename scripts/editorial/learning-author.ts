@@ -353,42 +353,60 @@ export async function learningCycle(db: PrismaClient) {
   // Give existing lessons a second, distinct printable objective when the paper
   // deficit is largest, including after the catalogue has reached 500 lessons.
   const paperJobs = receipts.filter((r) => r.key.startsWith("extra-"));
-  const readyPaper = (slug: string) => {
-    const job = seen.get("extra-" + slug);
-    return (
-      !job ||
-      job.state === "REVISE" ||
-      job.state === "PARTIAL" ||
-      (job.state === "RUNNING" && +job.assessedAt < +time - 900000)
-    );
-  };
   const paperDue =
     !regular ||
     paperJobs.some((r) => r.state === "PARTIAL" || r.state === "REVISE") ||
     (sheetGap > needed * 2 &&
-      paperJobs.length < Math.floor(existing.length / 6));
-  const supplement =
+      paperJobs.length < Math.ceil(existing.length / 2));
+  const queueBySlug = new Map(queue.map((brief) => [brief.slug, brief]));
+  const papers =
     sheetGap > 0 && paperDue
       ? existing
-          .filter(
-            (r) =>
-              readyPaper(r.slug) &&
-              ["PUBLISHED", "HOLD"].includes(
-                seen.get("unit-" + r.slug)?.state ?? "",
-              ),
-          )
+          .flatMap((row) => {
+            const brief = queueBySlug.get(row.slug);
+            const existingCount = Array.isArray(row.worksheets)
+              ? row.worksheets.length
+              : 0;
+            if (
+              !brief ||
+              !["PUBLISHED", "HOLD"].includes(
+                seen.get("unit-" + row.slug)?.state ?? "",
+              )
+            )
+              return [];
+            // Each lesson first gets a distinct transfer activity. A further worksheet brief
+            // is only eligible for a lesson with few printables once the first brief closes.
+            for (const prefix of ["extra-", "extra2-"]) {
+              const key = prefix + row.slug;
+              const job = seen.get(key);
+              if (job && ["HOLD", "PUBLISHED"].includes(job.state)) continue;
+              if (
+                prefix === "extra2-" &&
+                !job &&
+                (regular || existingCount >= 4)
+              )
+                break;
+              if (
+                !job ||
+                job.state === "REVISE" ||
+                job.state === "PARTIAL" ||
+                (job.state === "RUNNING" && +job.assessedAt < +time - 900000)
+              ) {
+                return [{ brief, key, existingCount }];
+              }
+              break;
+            }
+            return [];
+          })
           .sort(
             (a, b) =>
-              (Array.isArray(a.worksheets) ? a.worksheets.length : 0) -
-                (Array.isArray(b.worksheets) ? b.worksheets.length : 0) ||
-              a.slug.localeCompare(b.slug),
+              a.existingCount - b.existingCount || a.key.localeCompare(b.key),
           )
-          .map((r) => queue.find((q) => q.slug === r.slug))
-          .find((q): q is Brief => !!q)
-      : undefined;
-  const b = supplement ?? regular;
+      : [];
+  const supplement = papers[0];
+  const b = supplement?.brief ?? regular;
   if (!b) return false;
-  const key = (supplement ? "extra-" : "unit-") + b.slug;
+  const key = supplement?.key ?? "unit-" + b.slug;
   const old = seen.get(key);
   const where = { key, state: "RUNNING", assessedAt: time };
   const claim = old
@@ -426,12 +444,16 @@ export async function learningCycle(db: PrismaClient) {
       | {
           slots?: number[];
           supplementalSlots?: number[];
+          furtherSlots?: number[];
           pdfs?: { slug: string; pages: number; sha256: string }[];
         }
       | undefined;
     const publishedSlots = new Set(
-      (supplement ? previousProof?.supplementalSlots : previousProof?.slots) ??
-        [],
+      (key.startsWith("extra2-")
+        ? previousProof?.furtherSlots
+        : supplement
+          ? previousProof?.supplementalSlots
+          : previousProof?.slots) ?? [],
     );
     const existingSheets = (current?.worksheets ?? []) as {
       slug: string;
@@ -461,6 +483,9 @@ export async function learningCycle(db: PrismaClient) {
                 ? {
                     publishedLesson: current?.lesson,
                     priorSheets: existingSheets,
+                    editorialPurpose: key.startsWith("extra2-")
+                      ? "Design a self-contained case comparing two proposed methods and a different reverse-design task. Use the established lesson and already-published worksheets as exclusions."
+                      : "Diagnose a realistic misconception, then transfer the lesson to a different context.",
                   }
                 : {}),
               previousEditorialNotes:
@@ -752,7 +777,11 @@ export async function learningCycle(db: PrismaClient) {
         blindReview: review.explanation,
         solutionReview: reasoning.report,
         pdfs: [...(previousProof?.pdfs ?? []), ...proof],
-        ...(supplement ? { supplementalSlots: allSlots } : { slots: allSlots }),
+        ...(key.startsWith("extra2-")
+          ? { furtherSlots: allSlots }
+          : supplement
+            ? { supplementalSlots: allSlots }
+            : { slots: allSlots }),
       };
       if (current) {
         const changed = await tx.editorialLearningUnit.updateMany({

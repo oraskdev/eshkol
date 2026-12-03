@@ -60,6 +60,7 @@ export default async function Page({ params }: Props) {
         <p>
           בדיקת מקור · 3 בדצמבר 2026.{" "}
           <a href={c.source}>ללוח הרשמי המלא ולעדכונים</a>
+          {c.also && <> · <a href={c.also.url}>{c.also.label}</a></>}
         </p>
       </article>
     </SiteFrame>

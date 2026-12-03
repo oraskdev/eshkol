@@ -203,13 +203,14 @@ export async function guideCycle(db: PrismaClient) {
       return (
         r?.status === "PUBLISHED" &&
         r.version === b.version &&
-        allowed(b.title + " " + b.intro) &&
-        b.category !== "holidays"
+        allowed([b.title, b.intro, bodyText(b.sections)].join(" "))
       );
     })
     .map(candidate);
   const fresh =
-    rows.filter((x) => x.status === "PUBLISHED").length < 500
+    rows.filter(
+      (x) => x.status === "PUBLISHED" && x.version.startsWith("edition-"),
+    ).length < 500
       ? [...resources, ...learning.map((r) => r.lesson as unknown as Resource)]
           .filter(
             (r) => allowed(r.title + " " + r.intro) && r.slug.length <= 55,
@@ -354,7 +355,11 @@ export async function guideCycle(db: PrismaClient) {
           : !!row) ||
         (task.kind === "create" &&
           (await tx.publication.count({
-            where: { channel: "magazine", status: "PUBLISHED" },
+            where: {
+              channel: "magazine",
+              status: "PUBLISHED",
+              version: { startsWith: "edition-" },
+            },
           })) >= 500)
       ) {
         await tx.editorialOpportunity.updateMany({

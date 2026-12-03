@@ -8,6 +8,7 @@ type Calendar = {
   note: string;
   year?: string;
   source: string;
+  also?: { label: string; url: string };
   dates: Period[];
 };
 const daycare =
