@@ -923,3 +923,15 @@ model EditorialCharge {
   createdAt       DateTime @default(now())
   @@index([month, createdAt])
 }
+
+model EditorialLearningUnit {
+  slug        String @id
+  lesson      Json
+  practice    Json
+  worksheets  Json
+  answers     Json
+  proof       Json
+  publishedAt DateTime @default(now())
+  updatedAt   DateTime @updatedAt
+  @@index([updatedAt])
+}

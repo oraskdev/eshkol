@@ -1,3 +1,4 @@
+import { editorialPublic } from "./learning/editorial-supplement";
 import { studioItems } from "./learning/studio";
 import { calendars } from "./learning/calendar-collections";
 import { instruments } from "./learning/tool-catalog";
@@ -31,6 +32,9 @@ export const PUBLIC_PATHS = [
   "/cookies",
   ...guides.map(guidePath),
 ];
+
+export const allPublicPaths = () =>
+  PUBLIC_PATHS.concat(editorialPublic().canonicals);
 
 export const COVER_PATHS = guides.map(coverPath);
 
@@ -78,6 +82,6 @@ export function publicMetadata(
 export function publicBrowsingPath(path: string) {
   return (
     PUBLIC_PATHS.includes(path) ||
-    /^\/(magazine|news)\/[a-z0-9-]{1,68}$/.test(path)
+    /^\/(magazine|news|learn|worksheets)\/[a-z0-9-]{1,68}$/.test(path)
   );
 }

@@ -1,3 +1,6 @@
+import { vi } from "vitest";
+// Test files execute in Node outside Next's React Server Components resolver.
+vi.mock("server-only", () => ({}));
 // Tests always run against the dedicated test database and a temp storage dir.
 import os from "node:os";
 import path from "node:path";

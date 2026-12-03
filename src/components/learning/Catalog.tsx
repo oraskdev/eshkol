@@ -2,10 +2,10 @@ import { ToolDirectory } from "./ToolDirectory";
 import { calendars } from "@/lib/learning/calendar-collections";
 import { instruments } from "@/lib/learning/tool-catalog";
 import { puzzleIndex } from "@/lib/learning/puzzle-index";
-import { worksheets } from "@/lib/learning/worksheet-catalog";
+import { allWorksheets } from "@/lib/learning/worksheet-catalog";
 import { normalizeSearch } from "@/lib/learning/search";
 import Link from "next/link";
-import { bands, centers, resources, type Center } from "@/lib/learning/catalog";
+import { bands, centers, allResources, type Center } from "@/lib/learning/catalog";
 import { guides, guidePath } from "@/lib/activity-guides";
 import { schoolVacations } from "@/lib/school-vacations";
 import { israelDate, toDateInput } from "@/lib/dates";
@@ -206,7 +206,7 @@ export function Catalog({
   }
   if (center === "calendars") return <Calendars institution={institution} />;
   if (center === "worksheets") {
-    const matches = worksheets.filter(
+    const matches = allWorksheets().filter(
       (w) =>
         (!band || w.band === band) &&
         (!level || w.level === level) &&
@@ -225,7 +225,7 @@ export function Catalog({
             שכבת גיל
             <select name="band" defaultValue={band}>
               <option value="">כל הגילים</option>
-              {[...new Set(worksheets.map((w) => w.band))].map((b) => (
+              {[...new Set(allWorksheets().map((w) => w.band))].map((b) => (
                 <option key={b}>{b}</option>
               ))}
             </select>
@@ -283,7 +283,7 @@ export function Catalog({
           ))}
       </div>
     );
-  const pool = resources.filter(
+  const pool = allResources().filter(
     (r) => center === "learn" || r.centers.includes(center),
   );
   const showHelperExample = center === "ai-helper" && !q && !band && !subject;

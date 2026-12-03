@@ -4,12 +4,12 @@ import {
 } from "../../../../../scripts/editorial/model";
 import targets from "../../../../../content/completion/targets.json";
 import directory from "@/lib/learning/council-directory.json";
-import { resources } from "@/lib/learning/catalog";
+import { allResources } from "@/lib/learning/catalog";
 import { calendars } from "@/lib/learning/calendar-collections";
 import { instruments } from "@/lib/learning/tool-catalog";
 import { puzzleIndex } from "@/lib/learning/puzzle-index";
-import { worksheets } from "@/lib/learning/worksheet-catalog";
-import { PUBLIC_PATHS } from "@/lib/public-site";
+import { allWorksheets } from "@/lib/learning/worksheet-catalog";
+import { allPublicPaths } from "@/lib/public-site";
 import { prisma } from "@/lib/db";
 import { readFileSync } from "node:fs";
 import { sources } from "../../../../../scripts/editorial/sources";
@@ -61,13 +61,26 @@ export async function GET() {
     where: { billedMicros: null },
     _sum: { reservedMicros: true },
   });
+  const pipeline = await prisma.editorialOpportunity.groupBy({
+    by: ["cluster", "state"],
+    where: {
+      cluster: {
+        in: [
+          "assisted-guides",
+          "assisted-learning",
+          "discovered-learning-briefs",
+        ],
+      },
+    },
+    _count: { _all: true },
+  });
   const guides = articles.filter((a) => a.channel === "magazine");
   const paths = new Set([
-    ...PUBLIC_PATHS,
+    ...allPublicPaths(),
     ...articles.map((a) => "/" + a.channel + "/" + a.slug),
   ]);
   const publicPagesExcludingNews = new Set([
-    ...PUBLIC_PATHS.filter(
+    ...allPublicPaths().filter(
       (path) => path !== "/news" && !path.startsWith("/news/"),
     ),
     ...guides.map((g) => "/magazine/" + g.slug),
@@ -75,8 +88,8 @@ export async function GET() {
   const games = puzzleIndex.length + 2; // Existing public first-grade activity and graduation quiz.
   const counts = {
     guides: guides.length,
-    lessons: resources.length,
-    worksheets: worksheets.length,
+    lessons: allResources().length,
+    worksheets: allWorksheets().length,
     games,
     toolsAndGames: instruments.length + 1 + games,
     calendarPages: calendars.length + 1,
@@ -115,6 +128,11 @@ export async function GET() {
         input: used._sum.inputTokens ?? 0,
         output: used._sum.outputTokens ?? 0,
       },
+      editorialWorkflow: pipeline.map((r) => ({
+        kind: r.cluster,
+        state: r.state,
+        count: r._count._all,
+      })),
       independentlyModelReviewedGuides: guides.filter((g) =>
         g.version.startsWith("edition-assisted-"),
       ).length,

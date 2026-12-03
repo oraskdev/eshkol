@@ -1,6 +1,6 @@
 import { requireZone } from "@/lib/auth/session";
 import { prisma } from "@/lib/db";
-import { PUBLIC_PATHS } from "@/lib/public-site";
+import { allPublicPaths } from "@/lib/public-site";
 import { sitemapGroup } from "@/lib/editorial/feeds";
 import { searchConsole } from "@/lib/editorial/search-console";
 export const dynamic = "force-dynamic";
@@ -20,7 +20,7 @@ export default async function Page({
     select: { slug: true, channel: true },
   });
   const paths = new Set([
-    ...PUBLIC_PATHS,
+    ...allPublicPaths(),
     ...published.map((v) => "/" + v.channel + "/" + v.slug),
   ]);
   const { inspect } = await searchParams;

@@ -4,7 +4,7 @@ import { SiteFrame } from "@/components/marketing/SiteFrame";
 import { ResourceActions } from "@/components/learning/ResourceActions";
 import { actions, findResource } from "@/lib/learning/catalog";
 import { publicMetadata, SITE } from "@/lib/public-site";
-import { worksheets } from "@/lib/learning/worksheet-catalog";
+import { allWorksheets } from "@/lib/learning/worksheet-catalog";
 import { prisma } from "@/lib/db";
 type Props = { params: Promise<{ slug: string }> };
 export async function generateMetadata({ params }: Props) {
@@ -19,7 +19,7 @@ export async function generateMetadata({ params }: Props) {
 export default async function ResourcePage({ params }: Props) {
   const r = findResource((await params).slug);
   if (!r) notFound();
-  const relatedSheets = worksheets.filter((w) => w.topic === r.slug);
+  const relatedSheets = allWorksheets().filter((w) => w.topic === r.slug);
   const ratings = await prisma.learningItem.aggregate({
     where: { slug: r.slug, rating: { not: null } },
     _avg: { rating: true },

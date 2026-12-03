@@ -7,7 +7,7 @@
   "research": "content/seo/assessments.jsonl",
   "editionInbox": "content/magazine/editions",
   "publicationCheckpoint": "EditorialOpportunity rows in cluster reviewed-edition; committed atomically with Publication",
-  "replenishment": "Render authors original Hebrew magazine workshops from public, approved learning material and expands eligible older guides. It checks near-duplicate passages, requires an independent factual, answer and practical-use review, and publishes eligible editions atomically. Scheduled editorial sessions cover all other requirements and individual holds.",
+  "replenishment": "The Render publisher expands magazine guides and generates lessons with distinct worksheets from checked editorial briefs. An independent blind solver must reproduce each quiz and printable answer, then a separate review checks the published explanations. The same PDF renderer used by the signed endpoint verifies every proposed worksheet before the database transaction publishes the pack. The public catalogue refreshes from PostgreSQL. The gap researcher can propose distinct mathematical and algorithmic briefs backed by reproducible operations and editorial review when the ready pool runs low. The scheduled editorial sessions also inspect holds and research primary institutional calendars.",
   "batchPriority": [
     "standalone worksheets and verified answers",
     "legacy guide depth",

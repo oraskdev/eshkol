@@ -1,7 +1,7 @@
 import Link from "next/link";
-import { resources } from "@/lib/learning/catalog";
+import { allResources } from "@/lib/learning/catalog";
 import { instruments } from "@/lib/learning/tool-catalog";
-import { worksheets } from "@/lib/learning/worksheet-catalog";
+import { allWorksheets } from "@/lib/learning/worksheet-catalog";
 import { puzzleIndex } from "@/lib/learning/puzzle-index";
 import { normalizeSearch } from "@/lib/learning/search";
 
@@ -14,43 +14,48 @@ type Entry = {
   kind: string;
   level: string;
 };
-const entries: Entry[] = [
-  ...resources.map((r) => ({
-    ...r,
-    url: "/learn/" + r.slug,
-    kind: "יחידת למידה",
-    level: "",
-  })),
-  ...worksheets.map((w) => ({
-    ...w,
-    url: "/worksheets/" + w.slug,
-    subject: resources.find((r) => r.slug === w.topic)!.subject,
-    kind: "דף עבודה",
-  })),
-  ...instruments.map((t) => ({
-    url: "/tools/" + t.slug,
-    title: t.title,
-    intro: t.description,
-    subject: t.group,
-    kind: "מחשבון",
-    band: t.group === "סטודנטים" ? "אקדמיה" : "",
-    level: "",
-  })),
-  ...puzzleIndex.map(([slug, title, intro, subject]) => ({
-    url: "/games/" + slug,
-    title,
-    intro,
-    subject,
-    kind: "משחק",
-    band: "",
-    level: "",
-  })),
-];
+const getEntries = (): Entry[] => {
+  const lessons = allResources(),
+    subjects = new Map(lessons.map((r) => [r.slug, r.subject]));
+  return [
+    ...lessons.map((r) => ({
+      ...r,
+      url: "/learn/" + r.slug,
+      kind: "יחידת למידה",
+      level: "",
+    })),
+    ...allWorksheets().map((w) => ({
+      ...w,
+      url: "/worksheets/" + w.slug,
+      subject: subjects.get(w.topic) ?? "",
+      kind: "דף עבודה",
+    })),
+    ...instruments.map((t) => ({
+      url: "/tools/" + t.slug,
+      title: t.title,
+      intro: t.description,
+      subject: t.group,
+      kind: "מחשבון",
+      band: t.group === "סטודנטים" ? "אקדמיה" : "",
+      level: "",
+    })),
+    ...puzzleIndex.map(([slug, title, intro, subject]) => ({
+      url: "/games/" + slug,
+      title,
+      intro,
+      subject,
+      kind: "משחק",
+      band: "",
+      level: "",
+    })),
+  ];
+};
 export function LibrarySearch({
   filters,
 }: {
   filters: Record<string, string>;
 }) {
+  const entries = getEntries();
   const value = (key: string) =>
     typeof filters[key] === "string" ? filters[key].slice(0, 100) : "";
   const keys = ["band", "subject", "kind", "level"] as const;
