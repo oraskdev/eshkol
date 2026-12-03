@@ -41,6 +41,7 @@ export function Hub({
                 ],
                 teachers: [
                   ["/tools/quiz-points", "בניית ניקוד למבחן"],
+                  ["/magazine/exit-slip", "בניית פתק יציאה לשיעור"],
                   ["/dashboard#group-practice", "בוחן לקבוצה ובדיקה אוטומטית"],
                   ["/learn/triangle-area", "מחולל תרגול וגרסאות"],
                   ["/worksheets", "משימות להדפסה"],

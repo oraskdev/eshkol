@@ -18,7 +18,7 @@ export async function Archive({
   query?: string;
   category?: string;
 }) {
-  const title = channelName[channel],
+  const title = category ? categories[category as Category][0] : channelName[channel],
     q = (query || "").trim().slice(0, 100);
   const rows = await prisma.publication.findMany({
     where: {
@@ -58,7 +58,6 @@ export async function Archive({
             ))}
           </nav>
         )}
-        {category && <h2>{categories[category as Category]?.[0]}</h2>}
         <form className="library-filter">
           <label>
             חיפוש {channel === "news" ? "בחדשות" : "במדריכים"}

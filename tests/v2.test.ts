@@ -111,7 +111,7 @@ it("covers every published baseline workshop with a distinct, nonempty follow-up
   const workshops = readCatalog().map(
     (g) => g.sections.find((s) => s.heading === "נסו בעצמכם")?.text,
   );
-  expect(new Set(workshops).size).toBe(250);
+  expect(new Set(workshops).size).toBe(workshops.length);
   expect(workshops.every((s) => s && s.split(/\s+/).length >= 15)).toBe(true);
 });
 import { holidayCandidates } from "../scripts/editorial/calendar-discovery";

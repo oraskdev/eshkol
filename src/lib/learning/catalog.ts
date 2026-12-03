@@ -73,6 +73,8 @@ export type Resource = {
   band: string;
   intro: string;
   example: string;
+  method?: string;
+  pitfall?: string;
   centers: Center[];
 };
 function unit(

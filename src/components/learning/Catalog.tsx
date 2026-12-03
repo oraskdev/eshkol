@@ -1,3 +1,4 @@
+import { ToolDirectory } from "./ToolDirectory";
 import { calendars } from "@/lib/learning/calendar-collections";
 import { instruments } from "@/lib/learning/tool-catalog";
 import { puzzleIndex } from "@/lib/learning/puzzle-index";
@@ -134,7 +135,8 @@ export function Catalog({
   band?: string;
   subject?: string;
 }) {
-  if (center === "calculators" || center === "tools") {
+  if (center === "tools") return <ToolDirectory query={q} />;
+  if (center === "calculators") {
     const list = instruments.filter((t) =>
       normalizeSearch(t.title + " " + t.description + " " + t.group).includes(
         normalizeSearch(q),
@@ -150,11 +152,15 @@ export function Catalog({
           <button>חיפוש</button>
         </form>
         <div className="resource-grid">
-          <Link href="/learn/weighted-grade">
-            <small>סטודנטים</small>
-            <strong>מחשבון ציון משוקלל</strong>
-            <p>חישוב לפי משקל העבודה והמבחן.</p>
-          </Link>
+          {normalizeSearch("מחשבון ציון משוקלל").includes(
+            normalizeSearch(q),
+          ) && (
+            <Link href="/learn/weighted-grade">
+              <small>סטודנטים</small>
+              <strong>מחשבון ציון משוקלל</strong>
+              <p>חישוב לפי משקל העבודה והמבחן.</p>
+            </Link>
+          )}
           {list.map((t) => (
             <Link key={t.slug} href={"/tools/" + t.slug}>
               <small>{t.group}</small>
@@ -165,7 +171,8 @@ export function Catalog({
         </div>
         {!list.length && (
           <p>
-            לא נמצאו כלים נוספים לחיפוש הזה. <Link href="/tools">כל הכלים</Link>
+            לא נמצאו כלים נוספים לחיפוש הזה.{" "}
+            <Link href="/calculators">כל המחשבונים</Link>
           </p>
         )}
         <Link href="/worksheets">דפי עבודה ומחוללי תרגול ←</Link>
@@ -254,6 +261,7 @@ export function Catalog({
   const pool = resources.filter(
     (r) => center === "learn" || r.centers.includes(center),
   );
+  const showHelperExample = center === "ai-helper" && !q && !band && !subject;
   const filtered = pool.filter(
     (r) =>
       (!band || r.band === band) &&
@@ -301,8 +309,41 @@ export function Catalog({
         </label>
         <button>חיפוש</button>
       </form>
+      {showHelperExample && (
+        <section className="resource-preview">
+          <h2>נסו להסביר לפני שמבקשים רמז</h2>
+          <p>
+            מי גדול יותר, 0.7 או 0.68? נסו לכתוב את שני המספרים במאיות. אם
+            נתקעתם במעבר מעשיריות למאיות, בקשו הסבר על הדוגמה הזאת.
+          </p>
+          <ResourceActions
+            slug="decimal-comparison"
+            title="השוואת מספרים עשרוניים לפי ערך המקום"
+            available={["ai"]}
+          />
+          <p>
+            אחרי ההסבר, בדקו בעצמכם אם אותה שיטה עובדת עבור 0.6 ו־0.57.{" "}
+            <Link href="/learn/decimal-comparison">
+              לדוגמה הפתורה ולדף התרגול
+            </Link>
+          </p>
+        </section>
+      )}
+      {showHelperExample && <h2>דוגמאות נוספות שאפשר לברר עם העוזר</h2>}
       <div className="resource-grid">
-        {filtered.map((r) => (
+        {(showHelperExample
+          ? filtered.filter((r) =>
+              [
+                "fair-share",
+                "axis-baseline",
+                "hebrew-construct",
+                "linear-equations",
+                "citation-paraphrase",
+                "row-combination",
+              ].includes(r.slug),
+            )
+          : filtered
+        ).map((r) => (
           <Link key={r.slug} href={"/learn/" + r.slug}>
             <small>
               {r.band} · {r.subject}

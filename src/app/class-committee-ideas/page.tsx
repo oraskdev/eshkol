@@ -30,7 +30,8 @@ export default function Ideas() {
   return <SiteFrame><article className="market-article">
     <h1>רעיונות לוועד כיתה לפי גיל ואירוע</h1>
     <p className="market-lead">דפים, צבעים וכמה דקות של תכנון מספיקים כדי להתחיל. בחרו לפי הרגע בשנה ולפי מה שהילדים אוהבים לעשות יחד.</p>
-    <h2>מדריכים ודוגמאות לפי גיל ואירוע</h2><GuideLinks />
+    <h2>מדריכים ודוגמאות לפי גיל ואירוע</h2><p><Link href="/magazine/class-committee-activity-brief">איך בודקים רעיון אחד עם הילדים לפני שמזמינים פעילות לכיתה?</Link></p>
+        <GuideLinks />
     <section id="grades"><h2>מה מתאים לשכבת הגיל שלנו?</h2>
       <p>בחרו כיתה וקבלו רעיון ראשון שאפשר להביא לישיבת הוועד.</p>
       {gradeIdeas.map(([grade, title, idea]) => <details key={grade} className="grade-idea"><summary>כיתה {grade} · {title}</summary><p>{idea}</p></details>)}
