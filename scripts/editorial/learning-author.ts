@@ -337,7 +337,7 @@ export async function learningCycle(db: PrismaClient) {
   const recoverable = new Set(workingCopies.map((r) => r.key));
   for (const receipt of previouslyChecked)
     if (!unreadReports.has(receipt.task)) recoverable.delete(receipt.task);
-  const b = queue.find((x) => {
+  const regular = queue.find((x) => {
     const s = seen.get("unit-" + x.slug);
     return (
       (set.has(x.slug)
@@ -350,8 +350,45 @@ export async function learningCycle(db: PrismaClient) {
         (s.state === "RUNNING" && +s.assessedAt < +time - 900000))
     );
   });
+  // Give existing lessons a second, distinct printable objective when the paper
+  // deficit is largest, including after the catalogue has reached 500 lessons.
+  const paperJobs = receipts.filter((r) => r.key.startsWith("extra-"));
+  const readyPaper = (slug: string) => {
+    const job = seen.get("extra-" + slug);
+    return (
+      !job ||
+      job.state === "REVISE" ||
+      job.state === "PARTIAL" ||
+      (job.state === "RUNNING" && +job.assessedAt < +time - 900000)
+    );
+  };
+  const paperDue =
+    !regular ||
+    paperJobs.some((r) => r.state === "PARTIAL" || r.state === "REVISE") ||
+    (sheetGap > needed * 2 &&
+      paperJobs.length < Math.floor(existing.length / 6));
+  const supplement =
+    sheetGap > 0 && paperDue
+      ? existing
+          .filter(
+            (r) =>
+              readyPaper(r.slug) &&
+              ["PUBLISHED", "HOLD"].includes(
+                seen.get("unit-" + r.slug)?.state ?? "",
+              ),
+          )
+          .sort(
+            (a, b) =>
+              (Array.isArray(a.worksheets) ? a.worksheets.length : 0) -
+                (Array.isArray(b.worksheets) ? b.worksheets.length : 0) ||
+              a.slug.localeCompare(b.slug),
+          )
+          .map((r) => queue.find((q) => q.slug === r.slug))
+          .find((q): q is Brief => !!q)
+      : undefined;
+  const b = supplement ?? regular;
   if (!b) return false;
-  const key = "unit-" + b.slug;
+  const key = (supplement ? "extra-" : "unit-") + b.slug;
   const old = seen.get(key);
   const where = { key, state: "RUNNING", assessedAt: time };
   const claim = old
@@ -382,15 +419,30 @@ export async function learningCycle(db: PrismaClient) {
     const sheetCount =
       checkpoint?.sheetCount ?? (sheetGap > needed * 2 ? 3 : 2);
     const retained = checkpoint;
-    if (current && !retained)
+    if (supplement && !current) throw Error("Published resource unavailable");
+    if (current && !retained && !supplement)
       throw Error("Published lesson has no revision checkpoint");
     const previousProof = current?.proof as
       | {
           slots?: number[];
+          supplementalSlots?: number[];
           pdfs?: { slug: string; pages: number; sha256: string }[];
         }
       | undefined;
-    const publishedSlots = new Set(previousProof?.slots ?? []);
+    const publishedSlots = new Set(
+      (supplement ? previousProof?.supplementalSlots : previousProof?.slots) ??
+        [],
+    );
+    const existingSheets = (current?.worksheets ?? []) as {
+      slug: string;
+      title: string;
+      method: string;
+      preview: string;
+    }[];
+    const paperWriter =
+      writer +
+      " In this request only write the sheets. Return {sheets:[...]}. The original lesson and quiz are already published. Create a short misconception investigation and a different independent transfer activity. Compare with priorSheets to avoid repeated scenarios or exercises. You may only use the supplied source text and reproducible reasoning.";
+
     const raw =
       retained &&
       (!retained.feedback ||
@@ -401,10 +453,16 @@ export async function learningCycle(db: PrismaClient) {
             db,
             key,
             retained?.feedback ? "author-revision" : "author",
-            writer,
+            supplement ? paperWriter : writer,
             JSON.stringify({
               brief: b,
               requiredSheets: sheetCount,
+              ...(supplement
+                ? {
+                    publishedLesson: current?.lesson,
+                    priorSheets: existingSheets,
+                  }
+                : {}),
               previousEditorialNotes:
                 retained?.feedback ||
                 (old?.state === "REVISE" ? old.reason : undefined),
@@ -413,6 +471,14 @@ export async function learningCycle(db: PrismaClient) {
             6500,
           );
     let candidate = raw;
+    if (supplement && current) {
+      const [prompt, correct, ...choices] = current.practice as string[];
+      candidate = {
+        ...(current.lesson as unknown as Resource),
+        quiz: { prompt, correct, other: choices.slice(0, 2), why: choices[2] },
+        sheets: z.object({ sheets: pack.shape.sheets }).parse(raw).sheets,
+      };
+    }
     if (current && retained) {
       const previous = pack.parse(retained.draft);
       const live = current.lesson as unknown as Resource;
@@ -429,7 +495,7 @@ export async function learningCycle(db: PrismaClient) {
           ])
       )
         throw Error("Previously published lesson was edited");
-      const revised = pack.parse(raw);
+      const revised = pack.parse(candidate);
       candidate = {
         ...previous,
         sheets: revised.sheets.map((sheet, i) =>
@@ -451,6 +517,24 @@ export async function learningCycle(db: PrismaClient) {
       ],
       sheetCount,
     );
+    if (supplement) {
+      const previousPapers = existingSheets.map((w) =>
+        grams(w.method + " " + w.preview),
+      );
+      for (const [slot, sheet] of d.sheets.entries()) {
+        if (publishedSlots.has(slot)) continue;
+        const passage = grams(sheet.method + " " + sheet.tasks[0].prompt);
+        if (
+          existingSheets.some((w) => norm(w.title) === norm(sheet.title)) ||
+          previousPapers.some((reference) => {
+            let overlap = 0;
+            for (const token of passage) if (reference.has(token)) overlap++;
+            return passage.size >= 5 && overlap / passage.size > 0.49;
+          })
+        )
+          throw Error("Prior worksheet activity repeated");
+      }
+    }
     await db.editorialLearningDraft.upsert({
       where: { key },
       create: { key, sheetCount, draft: d, feedback: null },
@@ -668,7 +752,7 @@ export async function learningCycle(db: PrismaClient) {
         blindReview: review.explanation,
         solutionReview: reasoning.report,
         pdfs: [...(previousProof?.pdfs ?? []), ...proof],
-        slots: allSlots,
+        ...(supplement ? { supplementalSlots: allSlots } : { slots: allSlots }),
       };
       if (current) {
         const changed = await tx.editorialLearningUnit.updateMany({
