@@ -1,0 +1,30 @@
+name: Verify public production and capture screenshots
+on:
+  workflow_dispatch:
+  push:
+    branches: [kitaalef-v2-handoff]
+    paths:
+      - '.github/workflows/production-evidence.yml'
+      - 'tests/browser/production-evidence.mjs'
+permissions:
+  contents: read
+jobs:
+  production:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with: { node-version: '24', cache: npm }
+      - run: npm ci --ignore-scripts
+      - name: Capture public pages and install the PWA
+        run: CHROMIUM_PATH="$(command -v google-chrome)" xvfb-run -a node tests/browser/production-evidence.mjs
+      - name: Reconcile production inventory
+        if: always()
+        run: python scripts/editorial/reconcile-completion.py && cp content/completion/state.json content/completion/guide-depth.jsonl production-evidence/
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: kitaalef-production-evidence
+          path: production-evidence/
+          retention-days: 30
