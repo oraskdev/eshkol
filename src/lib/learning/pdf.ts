@@ -1,5 +1,7 @@
 import "server-only";
 
+import { trailIllustrations } from "./path-illustrations";
+import { printText } from "./print-text";
 import PDFDocument from "pdfkit";
 import { studioPrint } from "./studio-print";
 import type { Theme } from "./studio";
@@ -71,11 +73,10 @@ export async function worksheetPDF(
       .fillColor("#342556")
       .fontSize(16)
       .text("KitaAlef", 95, 52, { lineBreak: false });
-    pdf.fontSize(22).text(r.title, 48, 108, { width: 500, align: "right" });
-    pdf
+    printText(pdf.fontSize(22), r.title, 48, 108, { width: 500, align: "right" });
+    printText(pdf
       .fillColor("#333333")
-      .fontSize(14)
-      .text(label, 48, 154, { width: 500, align: "right" });
+      .fontSize(14), label, 48, 154, { width: 500, align: "right" });
     pdf.image(qr, 48, 724, { width: 64 });
     pdf.fontSize(11).text("kitaalef.com", 122, 753, { lineBreak: false });
   }
@@ -91,10 +92,35 @@ export async function worksheetPDF(
       ? r.method
       : undefined;
     if (sheetInstructions) {
-      pdf
-        .fontSize(13)
-        .text(sheetInstructions, 48, nextRow, { width: 495, align: "right" });
+      printText(pdf
+        .fontSize(13), sheetInstructions, 48, nextRow, { width: 495, align: "right" });
       nextRow = pdf.y + 20;
+    }
+    const trails = trailIllustrations[canonicalPath?.replace(/^\/worksheets\//, "") ?? ""];
+    if (trails) {
+      for (const [i, points] of trails.entries()) {
+        const left = 367 - i * 151;
+        pdf
+          .save()
+          .roundedRect(left, nextRow, 142, 85, 5)
+          .strokeColor("#a2a7b0")
+          .stroke();
+        pdf
+          .fontSize(11)
+          .fillColor("#182244")
+          .text(String(i + 1), left + 113, nextRow + 6, { width: 18 });
+        pdf
+          .lineWidth(2.5)
+          .strokeColor("#182244")
+          .moveTo(left + points[0][0], nextRow + points[0][1]);
+        for (const [x, y] of points.slice(1)) pdf.lineTo(left + x, nextRow + y);
+        pdf
+          .stroke()
+          .circle(left + points[0][0], nextRow + points[0][1], 3.5)
+          .fill("#182244")
+          .restore();
+      }
+      nextRow += 102;
     }
     exercises.forEach((row, i) => {
       const prompt = i + 1 + ". " + row.prompt;
@@ -106,7 +132,7 @@ export async function worksheetPDF(
       }
       const y = nextRow;
       nextRow += rowHeight;
-      pdf.fontSize(13).text(prompt, 48, y, { align: "right", width: 495 });
+      printText(pdf.fontSize(13), prompt, 48, y, { align: "right", width: 495 });
       pdf
         .moveTo(56, nextRow - 15)
         .lineTo(535, nextRow - 15)
@@ -122,9 +148,8 @@ export async function worksheetPDF(
         page("פתרונות ונימוקים · המשך");
         answerY = 200;
       }
-      pdf
-        .fontSize(13)
-        .text(solution, 48, answerY, { align: "right", width: 495 });
+      printText(pdf
+        .fontSize(13), solution, 48, answerY, { align: "right", width: 495 });
       answerY = Math.max(answerY + 60, pdf.y + 14);
     });
     pdf.end();
@@ -143,7 +168,7 @@ export async function worksheetPDF(
         page("המשך");
         y = 190;
       }
-      pdf.fontSize(13).text(line, 48, y, { width: 495, align: "right" });
+      printText(pdf.fontSize(13), line, 48, y, { width: 495, align: "right" });
       y += height + 12;
     }
     pdf.end();
@@ -151,15 +176,14 @@ export async function worksheetPDF(
   }
   page("דף עבודה · " + r.band);
   if (r.slug === "school-year") {
-    pdf.fontSize(14).text("בתי ספר יסודיים · החינוך העברי · תשפ״ז", 48, 188, {
+    printText(pdf.fontSize(14), "בתי ספר יסודיים · החינוך העברי · תשפ״ז", 48, 188, {
       align: "right",
       width: 490,
     });
     schoolVacations.forEach((vacation, i) => {
       const y = 228 + i * 53;
-      pdf
-        .fontSize(14)
-        .text(vacation.name, 335, y, { width: 204, align: "right" });
+      printText(pdf
+        .fontSize(14), vacation.name, 335, y, { width: 204, align: "right" });
       pdf.fontSize(11).text(vacation.start + " – " + vacation.end, 148, y, {
         width: 175,
         align: "center",
@@ -171,10 +195,9 @@ export async function worksheetPDF(
         .strokeColor("#cabfde")
         .stroke();
     });
-    pdf
-      .fontSize(10)
-      .text("חזרה ללימודים", 48, 205, { width: 90, align: "center" });
-    pdf.text("תקופת החופשה", 150, 205, { width: 175, align: "center" });
+    printText(pdf
+      .fontSize(10), "חזרה ללימודים", 48, 205, { width: 90, align: "center" });
+    printText(pdf, "תקופת החופשה", 150, 205, { width: 175, align: "center" });
   } else if (r.slug === "garden-labels") {
     for (let i = 0; i < 8; i++) {
       const x = 54 + (i % 2) * 248,
@@ -189,7 +212,7 @@ export async function worksheetPDF(
   } else if (r.slug === "garden-week") {
     ["ראשון", "שני", "שלישי", "רביעי", "חמישי", "שישי"].forEach((name, i) => {
       const y = 220 + i * 76;
-      pdf.fontSize(14).text(name, 420, y, { align: "right", width: 115 });
+      printText(pdf.fontSize(14), name, 420, y, { align: "right", width: 115 });
       pdf
         .moveTo(54, y + 28)
         .lineTo(540, y + 28)
@@ -222,7 +245,7 @@ export async function worksheetPDF(
   } else
     printable(r).forEach((line, i) => {
       const y = 215 + i * 122;
-      pdf.fontSize(15).text(line, 48, y, { align: "right", width: 494 });
+      printText(pdf.fontSize(15), line, 48, y, { align: "right", width: 494 });
       pdf
         .moveTo(52, y + 71)
         .lineTo(541, y + 71)
@@ -231,9 +254,9 @@ export async function worksheetPDF(
     });
   page("פתרונות והנחיות");
   const q = question(r.slug);
-  pdf.fontSize(16).text(q.prompt, 48, 225, { align: "right", width: 500 });
-  pdf.text(q.correct + " — " + q.why, 48, 300, { align: "right", width: 500 });
-  pdf.text(
+  printText(pdf.fontSize(16), q.prompt, 48, 225, { align: "right", width: 500 });
+  printText(pdf, q.correct + " — " + q.why, 48, 300, { align: "right", width: 500 });
+  printText(pdf,
     "לשאלות הפתוחות יכולות להיות מספר תשובות. בדקו אם ההסבר מתאים לדוגמה והציעו דרך נוספת.",
     48,
     415,

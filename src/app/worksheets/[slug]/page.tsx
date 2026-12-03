@@ -1,3 +1,4 @@
+import { trailIllustrations } from "@/lib/learning/path-illustrations";
 import Link from "next/link";
 import { notFound } from "next/navigation";
 import { allWorksheets } from "@/lib/learning/worksheet-catalog";
@@ -23,6 +24,7 @@ export async function generateMetadata({ params }: Props) {
 export default async function Page({ params }: Props) {
   const w = await lookup(params),
     key = "ws-" + w.slug;
+  const firstTrail = trailIllustrations[w.slug]?.[0];
   const ratings = await prisma.learningItem.aggregate({
     where: { slug: key, rating: { not: null } },
     _avg: { rating: true },
@@ -42,6 +44,7 @@ export default async function Page({ params }: Props) {
         <section className="resource-preview">
           <h2>מתוך דף העבודה</h2>
           <p>{w.method}</p>
+          {firstTrail && <figure><svg width="155" height="110" viewBox="0 0 105 80" role="img" aria-label="מסלול 1 לדוגמה. הנקודה הכהה מסמנת את תחילת המסלול"><polyline fill="none" stroke="currentColor" strokeWidth="2.5" points={firstTrail.map(p=>p.join(",")).join(" ")} /><circle fill="currentColor" cx={firstTrail[0][0]} cy={firstTrail[0][1]} r="3.5"/></svg><figcaption>מסלול 1 מתוך דף העבודה</figcaption></figure>}
           <blockquote>{w.preview}</blockquote>
         </section>
         <p>
