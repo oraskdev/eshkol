@@ -1,3 +1,9 @@
+# KitaAlef · כל ישראל לומדת
+
+The public Hebrew learning library, magazine and news service run alongside the existing invitation-only classroom on [kitaalef.com](https://kitaalef.com). The [national release runbook](docs/national-release.md) covers publication, authentication, Render scheduling, verification and recovery.
+
+## Existing invitation-only classroom
+
 # אשכול – א׳1 · ESHKOL A1
 
 **כיתה אחת, עולם שלם של הרפתקאות.**

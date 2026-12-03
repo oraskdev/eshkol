@@ -1,3 +1,4 @@
+export const metadata={manifest:"/class-manifest.webmanifest"};
 import { Splash } from "@/components/ui/Splash";
 import Link from "next/link";
 import { Logo } from "@/components/brand/Logo";

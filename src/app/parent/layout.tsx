@@ -1,3 +1,4 @@
+export const metadata={manifest:"/class-manifest.webmanifest"};
 import Link from "next/link";
 import { Logo } from "@/components/brand/Logo";
 import { Heartbeat } from "@/components/ui/pwa";

@@ -1,0 +1,74 @@
+import Link from "next/link";
+import { notFound } from "next/navigation";
+import { SiteFrame } from "@/components/marketing/SiteFrame";
+import { ResourceActions } from "@/components/learning/ResourceActions";
+import { actions, findResource } from "@/lib/learning/catalog";
+import { publicMetadata, SITE } from "@/lib/public-site";
+import { prisma } from "@/lib/db";
+type Props = { params: Promise<{ slug: string }> };
+export async function generateMetadata({ params }: Props) {
+  const r = findResource((await params).slug);
+  if (!r) notFound();
+  return publicMetadata(
+    "/learn/" + r.slug,
+    r.title + " · " + r.subject + " | KitaAlef",
+    r.intro,
+  );
+}
+export default async function ResourcePage({ params }: Props) {
+  const r = findResource((await params).slug);
+  if (!r) notFound();
+  const ratings = await prisma.learningItem.aggregate({
+    where: { slug: r.slug, rating: { not: null } },
+    _avg: { rating: true },
+    _count: { rating: true },
+  });
+  const schema = {
+    "@context": "https://schema.org",
+    "@type": "LearningResource",
+    name: r.title,
+    description: r.intro,
+    inLanguage: "he",
+    educationalLevel: r.band,
+    teaches: r.subject,
+    url: SITE + "/learn/" + r.slug,
+  };
+  return (
+    <SiteFrame>
+      <article className="library">
+        <script
+          type="application/ld+json"
+          dangerouslySetInnerHTML={{ __html: JSON.stringify(schema) }}
+        />
+        <Link href="/learn">ספריית הלמידה</Link>
+        <p>
+          {r.band} · {r.subject}
+        </p>
+        <h1>{r.title}</h1>
+        <p>{r.intro}</p>
+        <h2>דוגמה מתוך הפעילות</h2>
+        <p>{r.example}</p>
+        <p>קובץ ה־PDF נועד להדפסה על דף A4 וכולל עמוד הנחיות.</p>
+        <p>
+          דירוג הקוראים ·{" "}
+          {ratings._count.rating
+            ? ratings._avg.rating?.toFixed(1) +
+              " מתוך 5 (" +
+              ratings._count.rating +
+              ")"
+            : "טרם התקבלו דירוגים"}
+        </p>
+        <ResourceActions
+          slug={r.slug}
+          title={r.title}
+          available={actions.filter(
+            (a) =>
+              a !== "play" &&
+              a !== "account" &&
+              (a !== "calculate" || r.slug === "weighted-grade"),
+          )}
+        />
+      </article>
+    </SiteFrame>
+  );
+}

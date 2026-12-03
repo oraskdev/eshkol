@@ -1,0 +1,133 @@
+import { afterAll, afterEach, beforeEach, expect, it, vi } from "vitest";
+import { PrismaClient } from "@prisma/client";
+import { readCatalog } from "../scripts/editorial/catalog";
+import { scan, classifyRelease } from "../scripts/editorial/radar";
+import { sources } from "../scripts/editorial/sources";
+import { feeds } from "../scripts/editorial/discovery";
+import { parseIntent } from "../src/lib/learning/intent";
+const db = new PrismaClient(),
+  now = new Date("2026-12-03T11:00:00Z"),
+  s = sources[0];
+const release = {
+  id: 234,
+  tag_name: "v8.1.0",
+  name: "Release 8.1.0",
+  draft: false,
+  prerelease: false,
+  published_at: "2026-12-02T15:00:00Z",
+  body: "New stable package",
+  html_url: s.home + "/releases/tag/v8.1.0",
+};
+beforeEach(async () => {
+  await db.newsRecord.deleteMany();
+  await db.newsSource.deleteMany();
+  await db.publication.deleteMany({ where: { channel: "news" } });
+  await db.radarRun.deleteMany();
+  await db.editorialSetting.deleteMany();
+});
+afterEach(() => vi.unstubAllGlobals());
+afterAll(() => db.$disconnect());
+async function due() {
+  for (const f of [...sources, ...feeds])
+    await db.newsSource.upsert({
+      where: { key: f.key },
+      create: {
+        key: f.key,
+        url: f.url,
+        label: f.key,
+        state: "READY",
+        nextAt: f.key === s.key ? now : new Date(+now + 86400000),
+      },
+      update: { nextAt: f.key === s.key ? now : new Date(+now + 86400000) },
+    });
+}
+function responses(tag = s.repo, article = release) {
+  return vi.fn(async (input: string | Request | URL) => {
+    const u = new URL(String(input));
+    if (
+      u.origin !== "https://api.github.com" ||
+      !u.pathname.startsWith("/repos/" + s.repo + "/")
+    )
+      throw new Error("Unexpected fetch");
+    return Response.json(
+      u.pathname.includes("/git/")
+        ? { ref: tag === s.repo ? "refs/tags/v8.1.0" : "refs/tags/different" }
+        : article,
+    );
+  });
+}
+it("validates 250 independently authored guides, their targets and unique worked sections", () => {
+  const guides = readCatalog();
+  expect(guides).toHaveLength(250);
+  expect(new Set(guides.map((r) => r.sections[1].text)).size).toBe(250);
+});
+it("retains a public request and excludes private and external return locations", () => {
+  const intent = {
+    url: "/magazine/exit-slip?q=1#part",
+    slug: "magazine-exit-slip",
+    action: "save",
+    scroll: 411,
+  };
+  expect(parseIntent(intent)).toMatchObject(intent);
+  for (const url of [
+    "/world",
+    "//example.com",
+    "/admin",
+    "https://example.com",
+    "/learn/../../parent",
+  ])
+    expect(parseIntent({ ...intent, url })).toBeNull();
+});
+it("uses a primary release and tag to publish once across concurrent/repeated slots", async () => {
+  await due();
+  vi.stubGlobal("fetch", responses());
+  await Promise.all([scan(db, now), scan(db, now)]);
+  await due();
+  await scan(db, now);
+  expect(await db.publication.count()).toBe(1);
+  expect(await db.newsRecord.count()).toBe(1);
+  const story = await db.publication.findFirstOrThrow();
+  expect(story.evidence).toHaveLength(3);
+  expect(story.origin).toBe("מערכת KitaNews");
+});
+it("withholds conflicting evidence, stale recirculation, unverified URLs and sensitive statements", async () => {
+  expect(
+    classifyRelease(s, { ...release, published_at: "2025-01-01" }, now),
+  ).toBe("DEFERRED");
+  expect(
+    classifyRelease(
+      s,
+      { ...release, html_url: "https://unrelated.invalid" },
+      now,
+    ),
+  ).toBe("REVIEW_REQUIRED");
+  expect(
+    classifyRelease(s, { ...release, body: "security advisory" }, now),
+  ).toBe("REVIEW_REQUIRED");
+  await due();
+  vi.stubGlobal("fetch", responses("other"));
+  await scan(db, now);
+  expect((await db.newsRecord.findFirstOrThrow()).status).toBe(
+    "REVIEW_REQUIRED",
+  );
+  expect(await db.publication.count()).toBe(0);
+});
+it("recovers an expired lease, backs off on errors and respects the publishing switch", async () => {
+  await due();
+  await db.newsSource.update({
+    where: { key: s.key },
+    data: { leaseId: "abandoned", leaseUntil: new Date(+now - 1000) },
+  });
+  vi.stubGlobal("fetch", async () => new Response("down", { status: 503 }));
+  await scan(db, now);
+  expect(
+    await db.newsSource.findUnique({ where: { key: s.key } }),
+  ).toMatchObject({ state: "RETRY", leaseId: null });
+  await due();
+  await db.editorialSetting.create({
+    data: { key: "auto-publish", enabled: false },
+  });
+  vi.stubGlobal("fetch", responses());
+  await scan(db, now);
+  expect(await db.publication.count()).toBe(0);
+});

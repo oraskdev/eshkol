@@ -4,10 +4,11 @@ export default function manifest(): MetadataRoute.Manifest {
   return {
     name: "KitaAlef",
     short_name: "KitaAlef",
-    description: "המרחב הפרטי של הכיתה שלכם",
+    description: "כל ישראל לומדת · דפי עבודה, משחקים וכלי למידה",
     lang: "he",
     dir: "rtl",
-    start_url: "/world",
+    id: "/",
+    start_url: "/",
     scope: "/",
     display: "standalone",
     orientation: "portrait",
@@ -17,6 +18,7 @@ export default function manifest(): MetadataRoute.Manifest {
     icons: [
       { src: "/icons/icon-192.png", sizes: "192x192", type: "image/png", purpose: "any" },
       { src: "/icons/icon-512.png", sizes: "512x512", type: "image/png", purpose: "any" },
+      { src: "/icons/maskable-192.png", sizes:"192x192",type:"image/png",purpose:"maskable" },
       { src: "/icons/maskable-512.png", sizes: "512x512", type: "image/png", purpose: "maskable" },
     ],
   };

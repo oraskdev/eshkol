@@ -1,0 +1,404 @@
+import assert from "node:assert/strict";
+import jsQR from "jsqr";
+import sharp from "sharp";
+import { execFileSync } from "node:child_process";
+import { randomUUID } from "node:crypto";
+import { chromium, devices } from "playwright-core";
+import { PrismaClient } from "@prisma/client";
+
+const base = process.env.APP_URL || "http://127.0.0.1:3191";
+const dbUrl = process.env.DATABASE_URL;
+if (
+  !["localhost", "127.0.0.1"].includes(new URL(base).hostname) ||
+  !dbUrl ||
+  !["localhost", "127.0.0.1"].includes(new URL(dbUrl).hostname) ||
+  !/test|preview/.test(new URL(dbUrl).pathname)
+)
+  throw new Error("Use an isolated local test server and test database.");
+const db = new PrismaClient(),
+  suffix = randomUUID();
+const secret = "test-only-learning-password-" + suffix;
+const subject = "/learn/median?from=library#example",
+  pdfPath = "/api/learning/file?slug=median";
+const options = {
+  executablePath: process.env.CHROMIUM_PATH || "/usr/bin/chromium",
+  headless: !process.env.DISPLAY,
+  args: ["--no-sandbox"],
+};
+const browser = await chromium.launch(options);
+const actions = [
+  "download",
+  "print",
+  "share",
+  "rate",
+  "save",
+  "generate",
+  "solve",
+  "play",
+  "ai",
+  "report",
+  "send",
+  "calculate",
+  "account",
+];
+async function emailForm(page, email, login = false) {
+  const form = page.locator("dialog[open]");
+  if (login)
+    await form.getByRole("button", { name: "כבר יש לי חשבון" }).click();
+  await form.locator("[name=email]").fill(email);
+  await form.locator("[name=password]").fill(secret);
+  if (!login) await form.locator("[type=checkbox]").check();
+  await form.locator("button.market-button").click();
+  await form.waitFor({ state: "hidden" });
+}
+async function browse(page) {
+  for (const path of [
+    "/",
+    "/kindergarten",
+    "/worksheets?q=no-match",
+    "/calendars?institution=huji",
+    "/games",
+    subject,
+  ]) {
+    assert.equal((await page.goto(base + path)).status(), 200);
+    await page.locator("h1").waitFor();
+    assert.equal(await page.locator("dialog[open]").count(), 0);
+  }
+  await page.evaluate(() => window.scrollTo(0, document.body.scrollHeight));
+  await page.evaluate(() => window.scrollTo(0, 0));
+  assert.equal(await page.locator("dialog[open]").count(), 0);
+}
+async function entry(
+  context,
+  page,
+  email,
+  action = "שמירה באוסף",
+  login = false,
+) {
+  await browse(page);
+  const button = page.getByRole("button", { name: action, exact: true });
+  await button.scrollIntoViewIfNeeded();
+  const y = await page.evaluate(() => scrollY),
+    url = page.url();
+  await button.click();
+  await page.locator("dialog[open]").waitFor();
+  await page.getByRole("button", { name: "סגירה והמשך גלישה" }).click();
+  assert.equal(page.url(), url);
+  assert.ok(
+    Math.abs((await page.evaluate(() => scrollY)) - y) < 4,
+    "dismissal keeps scroll",
+  );
+  await button.click();
+  await emailForm(page, email, login);
+  await page.locator(".learn-result").locator("p,a").first().waitFor();
+  assert.equal(page.url(), url);
+  const cookie = (await context.cookies()).find(
+    (c) => c.name === "kita_learning_session",
+  );
+  assert.ok(
+    cookie?.httpOnly &&
+      cookie.secure &&
+      cookie.sameSite === "Lax" &&
+      cookie.expires > Date.now() / 1000 + 86400,
+  );
+  if (action === "הדפסה") {
+    const print = page.getByRole("link", { name: "פתיחת הדף להדפסה" });
+    await print.waitFor();
+    assert.match(await print.getAttribute("href"), /mode=print/);
+  }
+  await page.reload();
+  assert.equal(
+    (await (await context.request.get(base + "/api/learning/auth")).json())
+      .signedIn,
+    true,
+  );
+}
+const existing = suffix + "@example.invalid";
+let profile;
+try {
+  const context = await browser.newContext({
+    viewport: { width: 1280, height: 800 },
+  });
+  const page = await context.newPage(),
+    req = context.request;
+  const post = (action, value, slug = "median") =>
+    req.post(base + "/api/learning/action", { data: { slug, action, value } });
+  for (const action of actions)
+    assert.equal((await post(action)).status(), 401, action);
+  for (const mode of ["download", "print"])
+    assert.equal(
+      (await req.get(base + pdfPath + "&mode=" + mode)).status(),
+      401,
+    );
+  const locations = async (path) =>
+    [
+      ...(await (await req.get(base + path)).text()).matchAll(
+        /<loc>(.*?)<\/loc>/g,
+      ),
+    ].map((m) => new URL(m[1]).pathname);
+  const maps = await locations("/sitemap.xml"),
+    paths = new Set((await Promise.all(maps.map(locations))).flat());
+  const magazine = await locations("/sitemaps/magazine.xml");
+  assert.equal(magazine.length, 250);
+  for (const path of paths) {
+    const row = await req.get(base + path);
+    assert.equal(row.status(), 200, path);
+    assert.match(row.headers()["x-robots-tag"] || "", /^index/);
+    const html = await row.text();
+    assert.match(html, /<h1/);
+    if (magazine.includes(path)) {
+      assert.ok(
+        html.includes(
+          'rel="canonical" href="https://kitaalef.com' + path + '"',
+        ),
+        path,
+      );
+      assert.ok((html.match(/<h2/g) || []).length >= 4, path);
+      assert.match(html, /BlogPosting/);
+    }
+    await row.dispose();
+  }
+  assert.ok(
+    paths.size > 290 &&
+      ![...paths].some((p) => /^\/(admin|world|api|dashboard)/.test(p)),
+  );
+  await entry(context, page, existing);
+  for (const zone of ["/world", "/parent", "/teacher", "/admin/learning"]) {
+    const row = await req.get(base + zone, { maxRedirects: 0 });
+    assert.ok([303, 307, 308].includes(row.status()), zone);
+  }
+  assert.match(
+    await (await post("share")).text(),
+    /https:\/\/kitaalef.com\/learn\/median/,
+  );
+  await post("save");
+  await post("rate", "3");
+  await post("rate", "4");
+  const id = (
+    await db.learningAccount.findUniqueOrThrow({ where: { email: existing } })
+  ).id;
+  const items = await db.learningItem.findMany({
+    where: { accountId: id, slug: "median" },
+  });
+  assert.equal(items.length, 1);
+  assert.equal(items[0].rating, 4);
+  assert.equal(items[0].saved, true);
+  const question = await (await post("solve")).json();
+  const done = await req.post(base + "/api/learning/action", {
+    data: {
+      slug: "median",
+      action: "solve",
+      value: "6",
+      challenge: question.challenge,
+    },
+  });
+  assert.match(await done.text(), /נכון/);
+  assert.equal(
+    (await (await post("play", null, "first-grade-app")).json()).cards.length,
+    6,
+  );
+  assert.match(
+    await (await post("calculate", "80,100,60", "weighted-grade")).text(),
+    /88/,
+  );
+  assert.match(await (await post("generate", "כרטיסי חזרה")).text(), /חזית/);
+  assert.match(await (await post("ai")).text(), /רמז/);
+  assert.equal((await post("send", "disabled")).status(), 403);
+  await db.learningAccount.update({
+    where: { id },
+    data: { verifiedAt: new Date() },
+  });
+  await req.post(base + "/api/learning/account", {
+    data: { mode: "receive", enabled: true },
+  });
+  const shared = (await db.learningAccount.findUniqueOrThrow({ where: { id } }))
+    .shareCode;
+  assert.equal((await post("send", shared)).status(), 200);
+  const print = await req.get(base + pdfPath + "&mode=print");
+  assert.equal(print.status(), 200);
+  assert.match(print.headers()["cache-control"], /no-store/);
+  assert.match(print.headers()["content-disposition"], /^inline/);
+  const pdf = await print.body();
+  assert.equal(pdf.subarray(0, 5).toString(), "%PDF-");
+  const pdfText = execFileSync("pdftotext", ["-", "-"], {
+    input: pdf,
+    encoding: "utf8",
+  });
+  assert.equal((pdfText.match(/kitaalef\.com/gi) || []).length, 2);
+  assert.match(pdfText, /KitaAlef/);
+  for (const n of [1, 2]) {
+    const raster = execFileSync(
+      "pdftoppm",
+      ["-f", String(n), "-l", String(n), "-r", "96", "-png", "-"],
+      { input: pdf, maxBuffer: 1024 * 1024 * 16 },
+    );
+    const { data, info } = await sharp(raster)
+      .ensureAlpha()
+      .raw()
+      .toBuffer({ resolveWithObject: true });
+    assert.equal(
+      jsQR(new Uint8ClampedArray(data), info.width, info.height)?.data,
+      "https://kitaalef.com/learn/median",
+    );
+  }
+  for (const format of ["pptx", "png", "ics"]) {
+    const f = await req.get(
+      base + "/api/learning/file?slug=school-year&format=" + format,
+    );
+    assert.equal(f.status(), 200, format);
+    const bytes = await f.body();
+    if (format === "ics") assert.match(bytes.toString(), /BEGIN:VEVENT/);
+    else if (format === "png")
+      assert.equal(bytes.subarray(1, 4).toString(), "PNG");
+    else assert.equal(bytes.subarray(0, 2).toString(), "PK");
+  }
+  assert.equal(
+    (await req.get(base + "/api/learning/file?slug=school-year")).status(),
+    200,
+  );
+  await page.goto(base + "/dashboard");
+  await page.getByText(existing).waitFor();
+  await req.post(base + "/api/learning/auth", { data: { mode: "logout" } });
+  assert.equal((await req.get(base + pdfPath)).status(), 401);
+  await context.close();
+  console.log(
+    "Desktop, public SEO, all action guards, PDFs and classroom isolation passed.",
+  );
+
+  const mobile = await browser.newContext({ ...devices["Pixel 7"] }),
+    phone = await mobile.newPage();
+  await entry(mobile, phone, existing, "שמירה באוסף", true);
+  assert.ok(
+    await phone.evaluate(
+      () => document.documentElement.scrollWidth <= innerWidth + 1,
+    ),
+  );
+  await mobile.request.post(base + "/api/learning/auth", {
+    data: { mode: "logout" },
+  });
+  // Intercept the external provider UI only. The real callback, cookies, session and
+  // code exchange run in the local test server, using the server-side fixture.
+  await mobile.addCookies([
+    { name: "kita_traffic_v1", value: "allow", url: base },
+  ]);
+  let allow = false,
+    startY;
+  await phone.route(
+    "https://accounts.google.com/o/oauth2/v2/auth**",
+    async (route) => {
+      const provider = new URL(route.request().url()),
+        callback = new URL(provider.searchParams.get("redirect_uri"));
+      callback.searchParams.set("state", provider.searchParams.get("state"));
+      if (allow) callback.searchParams.set("code", "fixture-" + suffix);
+      else callback.searchParams.set("error", "access_denied");
+      await route.fulfill({
+        status: 302,
+        headers: { location: callback.href },
+        body: "",
+      });
+    },
+  );
+  await phone.getByLabel("כוכבים").selectOption("2");
+  const rate = phone.getByRole("button", { name: "דירוג", exact: true });
+  await rate.scrollIntoViewIfNeeded();
+  startY = await phone.evaluate(() => scrollY);
+  await rate.click();
+  const form = phone.locator("dialog[open]");
+  await form.locator("[type=checkbox]").check();
+  await form.getByText("המשך עם Google").click();
+  await form.getByRole("alert").waitFor();
+  assert.equal(phone.url(), base + subject);
+  await form.getByRole("button", { name: "סגירה והמשך גלישה" }).click();
+  assert.ok(
+    Math.abs((await phone.evaluate(() => scrollY)) - startY) < 5,
+    "OAuth cancel preserves scroll",
+  );
+  assert.equal(await phone.getByLabel("כוכבים").inputValue(), "2");
+  allow = true;
+  await rate.click();
+  await form.locator("[type=checkbox]").check();
+  await form.getByText("המשך עם Google").click();
+  await phone.locator(".learn-result").getByText("הדירוג נשמר.").waitFor();
+  assert.equal(phone.url(), base + subject);
+  assert.equal(await phone.getByLabel("כוכבים").inputValue(), "2");
+  assert.ok(
+    Math.abs((await phone.evaluate(() => scrollY)) - startY) < 5,
+    "OAuth success preserves scroll",
+  );
+  const googleAccount = await db.learningAccount.findUniqueOrThrow({
+    where: { googleSub: "fixture-" + suffix },
+  });
+  assert.equal(
+    (
+      await db.learningItem.findFirstOrThrow({
+        where: { accountId: googleAccount.id },
+      })
+    ).rating,
+    2,
+  );
+  assert.ok(
+    await db.learningConversion.count({
+      where: { action: "rate", stage: "registered", count: { gt: 0 } },
+    }),
+  );
+  await mobile.close();
+  console.log(
+    "Mobile email login, Google success and cancellation with selected rating, scroll, URL and consented conversion passed.",
+  );
+
+  const installed = process.env.PWA_TEST_MODE === "installed";
+  profile = await chromium.launchPersistentContext("", {
+    ...options,
+    viewport: null,
+    args: [...options.args, ...(installed ? [] : ["--app=" + base + "/"])],
+  });
+  const tab = profile.pages()[0] || (await profile.newPage());
+  await tab.goto(base + "/");
+  await tab.evaluate(() => navigator.serviceWorker.ready.then(() => true));
+  let app = tab;
+  if (installed) {
+    const cdp = await profile.newCDPSession(tab);
+    await cdp.send("PWA.install", { manifestId: base + "/" });
+    const opened = profile.waitForEvent("page");
+    await cdp.send("PWA.launch", { manifestId: base + "/" });
+    app = await opened;
+  }
+  assert.equal(
+    await app.evaluate(() => matchMedia("(display-mode: standalone)").matches),
+    true,
+    "real standalone display mode",
+  );
+  await entry(profile, app, existing, "הדפסה", true);
+
+  await app.goto(base + "/dashboard");
+  await app.getByText(existing).waitFor();
+  assert.equal(
+    await app.evaluate(async () => {
+      for (const name of await caches.keys())
+        if (
+          (await (await caches.open(name)).keys()).some((r) =>
+            r.url.includes("/api/learning"),
+          )
+        )
+          return true;
+      return false;
+    }),
+    false,
+  );
+  await profile.setOffline(true);
+  await app.goto(base + "/worksheets");
+  assert.match(await app.locator("body").innerText(), /חיבור|אינטרנט/);
+  console.log(
+    (installed ? "Installed PWA" : "Standalone app window") +
+      ": anonymous browsing, dismissal, email resume, print continuation, session, service worker and offline fallback passed.",
+  );
+} finally {
+  await profile?.close();
+  await browser.close();
+  await db.learningAccount.deleteMany({
+    where: {
+      email: { in: [existing, "fixture-" + suffix + "@example.invalid"] },
+    },
+  });
+  await db.$disconnect();
+}

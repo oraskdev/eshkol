@@ -1,5 +1,3 @@
-export function Wordmark() {
-  return <span className="kita-signature" dir="ltr" aria-label="KitaAlef">
-    <img src="/icons/icon.svg" width="32" height="32" alt="" /><span>Kita<i>Alef</i></span>
-  </span>;
+export function Wordmark(){
+ return <img src="/icons/lockup.webp" width="164" height="38" alt="KitaAlef" style={{borderRadius:6}}/>;
 }

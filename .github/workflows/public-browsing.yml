@@ -1,0 +1,45 @@
+name: Public browsing and installed PWA
+on:
+  pull_request:
+    paths:
+      - "src/**"
+      - "prisma/**"
+      - "content/**"
+      - "scripts/**"
+      - "tests/browser/**"
+      - ".github/workflows/public-browsing.yml"
+permissions:
+  contents: read
+jobs:
+  chromium:
+    runs-on: ubuntu-latest
+    timeout-minutes: 18
+    services:
+      postgres:
+        image: postgres:16
+        env:
+          POSTGRES_USER: learning
+          POSTGRES_PASSWORD: local-test-only
+          POSTGRES_DB: learning_test
+        ports: ["5432:5432"]
+        options: --health-cmd pg_isready --health-interval 5s --health-timeout 5s --health-retries 10
+    env:
+      APP_URL: http://127.0.0.1:3191
+      DATABASE_URL: postgresql://learning:local-test-only@127.0.0.1:5432/learning_test?connection_limit=4
+      SESSION_SECRET: local-ci-only-not-a-production-secret
+      GOOGLE_CLIENT_ID: learning-browser-test
+      GOOGLE_CLIENT_SECRET: local-test-only
+      PWA_TEST_MODE: installed
+      NIKUD_DEFAULT: "off"
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with: { node-version: "24", cache: npm }
+      - run: npm ci --include=dev
+      - run: npx prisma migrate deploy && npm run build && npx tsx scripts/editorial/publish-guides.ts
+      - name: Run desktop, mobile and installed app journeys
+        shell: bash
+        run: |
+          NODE_OPTIONS='--require ./tests/browser/google-fixture.cjs' npm start -- -H 127.0.0.1 -p 3191 > /tmp/learning-server.log 2>&1 &
+          for i in {1..30}; do curl -fsS "$APP_URL/api/learning/auth" && break; sleep 1; done
+          CHROMIUM_PATH="$(command -v google-chrome)" xvfb-run -a npm run test:browsing

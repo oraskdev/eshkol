@@ -1,0 +1,54 @@
+# KitaAlef public learning release
+
+KitaAlef serves public Hebrew pages on kitaalef.com. The first page, anonymous search, subject and age hubs, calendar, ratings, worksheet previews and full articles are server rendered. The classroom continues to use its original invite and role rules. Custom class applications and the existing sales enquiry form live at /custom-apps.
+
+## Public routes and access
+
+| Route or operation | Access |
+| --- | --- |
+| /, /learn, /learn/[slug], /magazine, /magazine/[slug], /news, /news/editorial | Unlimited public reading. |
+| /worksheets, /games, /teachers, /parents, /kindergarten, /students, /bagrut, /psychometric, /calculators, /calendars | Public previews and discovery. |
+| /api/learning/action, /api/learning/file | Server checks the learning session and resource. Full files are generated on demand and marked private. |
+| /api/learning/auth, /api/learning/oauth, /api/auth/callback/google | Contextual email login or Google using the configured callback. A short-lived intent is bound to the browser. |
+| /dashboard and /learning-account | Account materials, preferences, export, reset, verification and deletion. Internal deliveries require verified opt-in accounts. |
+| /world, private APIs, /admin | Existing invited classroom roles. Public personas have no classroom or admin privileges. |
+| /admin/learning | Super-admin publication, source, calendar and operation controls. |
+| /sitemap.xml, /sitemaps/magazine.xml, /sitemaps/recent-news.xml, /rss/news.xml | Public discovery. The recent-news map uses original publication time and a 48-hour window. |
+
+The public manifest starts at /. Existing classroom installations retain their /world identity. The service worker has a narrow cache allowlist. Cookies, action responses, private originals, classroom HTML and account pages are excluded. Consent-aware registration events store the action category. Platform print events represent requests to print.
+
+## Editorial inventory and publishing
+
+The source inventory lives in content/magazine. Each UTF-8 row has a stable slug, Hebrew title, introduction, instructions, worked example and follow-up check. The build's publication step checks duplicate slugs, titles and paragraphs, article structure, Hebrew, resource links and the per-category quota. It persists published rows in PostgreSQL. A redeploy preserves withheld items and editorially revised articles.
+
+| Section | Guides | Section | Guides |
+| --- | ---: | --- | ---: |
+| Kindergarten | 40 | Parents | 35 |
+| Teachers | 30 | Elementary | 25 |
+| Secondary | 25 | Exams | 20 |
+| Students | 25 | Holidays | 20 |
+| Technology | 15 | Enrichment | 15 |
+
+The guide inventory contains 250 articles. Their illustrations are category artwork created for the site. The vendor-supplied brand original is assets/kitaalef-logo-pencil.png (SHA-256 b583e33e34c53ce53f034a64a9a7e61c24ebdd32ec3b198ede55dd50682d99c8). scripts/generate-icons.mjs derives the web and print marks. Font licensing is in assets/learning/FONT-LICENSE.txt.
+
+## Independent news and operating cost
+
+The existing paid Render web service starts two processes with npm run start:prod. scripts/serve.mjs supervises the news process separately from Next.js and restarts it after failure. scripts/editorial/runner.ts scans at boot and on ten-minute UTC boundaries. Database leases coordinate source checks, backoff and retries across restarts. Per-source healthy polling is every six hours. RadarRun records the slot, checked/published counts and completion time. NewsSource holds individual fetch health. Query these tables or use /admin/learning to confirm operation. KITA_RADAR_ENABLED=off stops the worker after restart. KITA_NEWS_AUTOPUBLISH=off keeps ingestion running while requiring editorial approval for publication.
+
+The registry in scripts/editorial/sources.ts and discovery.ts contains ten first-party software release endpoints and three official RSS feeds. RSS discoveries enter the review queue. Automatic publication is limited to recent, stable, verified releases with matching official release and tag evidence. A source that returns no eligible event produces no story. Do not publish fixtures in production. See /news/editorial for the public policy and corrections channel.
+
+News scans use zero paid AI or paid search calls. No additional Render service is needed for this setup. Optional learner AI calls require configured known model pricing and an atomic monthly reservation. A deterministic educational fallback is available. Infrastructure, mail and traffic remain subject to the existing provider agreements. A dedicated least-privilege database login can be supplied through KITA_RADAR_DATABASE_URL. Otherwise the service uses its existing database login. Email requires a verified sender and recipients' explicit subscription.
+
+## Release and recovery
+
+1. Use the service's configured production branch and compare it with the release PR. The pre-release checkpoint is Git tag pre-national-learning-20261203 at 5d0109e.
+2. Run npm ci --include=dev, npm run build, npm run typecheck and npm test against a dedicated staging database. Run npx prisma migrate deploy and npx tsx scripts/editorial/publish-guides.ts in staging. Never run the demo seed on the production database.
+3. Render builds with npm ci --include=dev and npm run build. At start, scripts/release-backup.mjs snapshots the original database and private disk files before migrations and publication. Keep the encrypted .pre-national-20261203 directory on the private persistent disk and preserve the corresponding SESSION_SECRET in the secret store. Maintain the normal provider backups independently.
+4. A code rollback can redeploy the prior commit. National migrations are additive. If data recovery is required, provision an empty isolated PostgreSQL database at the snapshot's migration history and an empty private storage directory. With DATABASE_URL and STORAGE_DIR pointing exclusively at these destinations, supply the original secret securely and run node scripts/release-backup.mjs restore /absolute/path/to/.pre-national-20261203. Verify recovered records and files before switching traffic. Never restore over live data.
+5. Run python3 scripts/editorial/verify-live.py after deployment. This read-only audit prints actual sitemap and article checks. Inspect at least two completed RadarRun slots, publication counts and source health on Render. Confirm that /world still requires the classroom login.
+
+## Acceptance evidence and limits
+
+The local staging database and production-mode build passed 72 automated tests and a Chromium browser exercise covering desktop, mobile viewport and standalone-window mode. It checks action guards and cancellation, email sessions, a simulated Google provider, encrypted classroom separation, full HTML for 250 guides, file types, and QR decoding from both pages of a real PDF. The backup was restored to empty isolated destinations and the fixture file compared. tests/browser/learning.mjs requires a dedicated local database, Chromium and PDF tools. The GitHub workflow requests an actual installed PWA session. Managed Chromium disables installation on the development host and hosted Actions reported an account billing lock. Standalone-window results establish app-mode behavior. Actual mobile OS installation and the live Google account round-trip require separate verification.
+
+The measured launch covers two national games, seeded mathematics, branded exports, a weighted-grade calculator, calendar records from a limited set of institutions, and public discovery. The long-term targets for 5,000 worksheets, 50,000 questions, 1,000 topics, 100 tools, 30 games, 40 institutions and 100 functioning news sources have not been established. Advanced educator workflows, community submission/moderation, comprehensive curriculum certification, recurring evergreen guide generation, expanded source coverage and external webmaster account reporting remain incomplete. No search placement, Google News acceptance or legal compliance certification is asserted.

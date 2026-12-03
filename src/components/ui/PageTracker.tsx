@@ -1,7 +1,7 @@
 "use client";
 import { useEffect, useRef } from "react";
 import { usePathname } from "next/navigation";
-import { PUBLIC_PATHS } from "@/lib/public-site";
+import { publicBrowsingPath } from "@/lib/public-site";
 import { consentEvent, readTrafficChoice } from "@/lib/site-preferences";
 
 /** A visible, opted-in public page keeps presence alive without adding page views. */
@@ -11,7 +11,7 @@ export function PageTracker() {
   const leftEntry = useRef(false);
   useEffect(() => {
     if (path !== firstPath.current) leftEntry.current = true;
-    if (!PUBLIC_PATHS.includes(path)) return;
+    if (!publicBrowsingPath(path)) return;
     let viewed = false;
     function report() {
       if (readTrafficChoice() !== "allow") { viewed = false; return; }

@@ -1,7 +1,7 @@
 import Link from "next/link";
 import { notFound } from "next/navigation";
 import { SiteFrame } from "@/components/marketing/SiteFrame";
-import { GraduationQuiz, MemoryDemo, ShareIdea } from "@/components/marketing/GuideDemos";
+import { ResourceActions } from "@/components/learning/ResourceActions";
 import { coverPath, findGuide, guides, guidePath } from "@/lib/activity-guides";
 import { publicMetadata, SITE } from "@/lib/public-site";
 
@@ -31,16 +31,15 @@ export default async function ActivityGuide({ params }: Props) {
     <Link href="/class-committee-ideas">לכל הרעיונות לוועד הכיתה</Link>
     <h1>{guide.title}</h1><p className="market-lead">{guide.description}</p>
     <img className="guide-cover" src={coverPath(guide)} width="1200" height="630" alt={guide.sample + " — " + guide.cover} />
-    {guide.steps.map((step, index) => <section key={step.title}><h2>{step.title}</h2><p>{step.text}</p>
-      {index === 0 && guide.slug === "first-grade-app" && <MemoryDemo />}
-      {index === 0 && guide.slug === "sixth-grade-graduation-quiz" && <GraduationQuiz />}
+    {guide.steps.map((step) => <section key={step.title}><h2>{step.title}</h2><p>{step.text}</p>
+
     </section>)}
     {guide.questions.length > 0 && <section><h2>{guide.questions.length === 10 ? "עשר שאלות לחידון של הכיתה שלכם" : "שלוש שאלות לראיון עם בוגרי י״ב"}</h2>
       <ol>{guide.questions.map((q) => <li key={q}>{q}</li>)}</ol></section>}
     <section><h2>מתאים גם לכיתה שלכם?</h2>
       <p>ספרו לנו מה אתם מתכננים. נחזור עם רעיון, הצעת מחיר ופירוט של מה שנצטרך מהוועד ומהצוות.</p>
-      <Link className="market-button" href={`/?activity=${guide.slug}#contact`}>{guide.cta} ←</Link>
-      <ShareIdea text={guide.share + "\n" + url} />
+      <Link className="market-button" href={`/custom-apps?activity=${guide.slug}#contact`}>{guide.cta} ←</Link>
+      <ResourceActions slug={guide.slug} title={guide.occasion} available={["first-grade-app","sixth-grade-graduation-quiz"].includes(guide.slug)?["play","share"]:["share"]}/>
     </section>
     <aside><h2>עוד רעיון לכיתה</h2><Link className="market-textlink" href={guidePath(nextGuide)}>{nextGuide.title} ←</Link></aside>
   </article></SiteFrame>;

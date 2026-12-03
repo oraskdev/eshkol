@@ -4,7 +4,7 @@ import { rateLimit } from "@/lib/rate-limit";
 import { israelDate } from "@/lib/dates";
 import { clientIp } from "@/lib/request";
 import { cleanReferrer, deviceOf, isBot, visitorHash } from "@/lib/visitors";
-import { PUBLIC_PATHS } from "@/lib/public-site";
+import { publicBrowsingPath } from "@/lib/public-site";
 import { consentCookie } from "@/lib/site-preferences";
 
 export const dynamic = "force-dynamic";
@@ -15,7 +15,7 @@ export async function POST(req: NextRequest) {
   const ip = await clientIp();
   if (!rateLimit(`track:${ip}`, 1500, 60_000)) return empty();
   const body = await req.json().catch(() => null);
-  if (!body || !PUBLIC_PATHS.includes(body.path) || !["view","presence"].includes(body.kind)) return empty();
+  if (!body || !publicBrowsingPath(body.path) || !["view","presence"].includes(body.kind)) return empty();
   const now = new Date();
   const visitor = visitorHash(ip, ua, israelDate(now).toISOString().slice(0,10), process.env.SESSION_SECRET || "dev");
   const presence = prisma.visitorPresence.upsert({where:{visitor},create:{visitor,path:body.path,lastSeen:now},update:{path:body.path,lastSeen:now}});

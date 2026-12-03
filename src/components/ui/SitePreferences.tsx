@@ -2,7 +2,7 @@
 import Link from "next/link";
 import { usePathname } from "next/navigation";
 import { useEffect, useRef, useState } from "react";
-import { PUBLIC_PATHS } from "@/lib/public-site";
+import { publicBrowsingPath } from "@/lib/public-site";
 import { consentCookie, consentEvent, readTrafficChoice, settingsEvent, type TrafficChoice } from "@/lib/site-preferences";
 
 const options = [
@@ -55,7 +55,7 @@ export function SitePreferences() {
   </div>;
   return <div data-no-nikud>
     <button className="access-launch" onClick={() => open("access")} aria-haspopup="dialog" aria-label="תפריט נגישות והגדרות עוגיות"><span aria-hidden>◐</span> נגישות</button>
-    {ready && !choice && PUBLIC_PATHS.includes(path) && <aside className="consent-notice" aria-label="בחירה בעוגיות">
+    {ready && !choice && publicBrowsingPath(path) && <aside className="consent-notice" aria-label="בחירה בעוגיות">
       <strong>הבחירה שלכם בעוגיות</strong>
       <p>עוגיות חיוניות מאפשרות כניסה ושמירת העדפות. באישורכם נמדוד ביקורים בדפים הציבוריים כדי לשפר אותם. <Link href="/cookies">פרטי המדידה</Link></p>
       {actions}

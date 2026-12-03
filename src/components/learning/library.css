@@ -1,0 +1,202 @@
+.library {
+  width: min(92%, 76rem);
+  margin: auto;
+  padding: clamp(2rem, 5vw, 5rem) 0;
+  color: #231d46;
+}
+.library h1 {
+  font-size: clamp(2.4rem, 5vw, 5.2rem);
+  margin: 0.45em 0;
+}
+.library h2 {
+  margin: 1.2em 0 0.5em;
+}
+.library p {
+  line-height: 1.7;
+  max-width: 74ch;
+}
+.library header > p {
+  font-size: 1.18rem;
+}
+.library a:not(.market-button) {
+  text-decoration: underline;
+  text-underline-offset: 0.2em;
+}
+.library table {
+  border-collapse: collapse;
+  margin: 1rem 0;
+  width: min(100%, 48rem);
+}
+.library :is(td, th) {
+  padding: 0.5rem;
+  border-bottom: 1px solid #857eaa;
+  text-align: start;
+}
+.library-filter,
+.learn-buttons {
+  display: flex;
+  align-items: end;
+  gap: 0.65rem;
+  flex-wrap: wrap;
+}
+.library-filter {
+  margin: 1.6rem 0;
+}
+.library-filter label,
+.learn-actions label,
+.learn-auth form {
+  display: grid;
+  gap: 0.35rem;
+}
+.library-filter :is(select, input),
+.learn-actions :is(select, input),
+.learn-auth :is(select, input) {
+  background: #fff;
+  border: 1px solid #958da8;
+  border-radius: 0.55rem;
+  padding: 0.55rem;
+  max-width: 100%;
+}
+.library-filter button,
+.learn-buttons button,
+.learn-result button,
+.learn-auth button:not(.market-button),
+.learn-result a {
+  cursor: pointer;
+  border-radius: 0.8rem;
+  border: 1px solid #9184a6;
+  background: #f6f1ff;
+  color: #352152;
+  padding: 0.6rem 0.95rem;
+  min-height: 44px;
+  font-weight: 600;
+}
+.resource-grid,
+.center-links {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 16rem), 1fr));
+  gap: 1rem;
+  margin: 1.6rem 0;
+}
+.resource-grid a,
+.center-links a {
+  display: block;
+  padding: 1.15rem 1.3rem;
+  background: linear-gradient(120deg, #ffffffc9, #ecedffd9);
+  border: 1px solid #aaa2c5;
+  border-radius: 1rem;
+  color: #31204d;
+  text-decoration: none !important;
+}
+.resource-grid a:hover,
+.center-links a:hover {
+  border-color: #584084;
+}
+.resource-grid strong,
+.center-links strong {
+  display: block;
+  margin: 0.35rem 0;
+  font-size: 1.3rem;
+}
+.resource-grid p {
+  margin: 0.35rem 0;
+}
+.learn-actions {
+  margin: 1.5rem 0;
+}
+.learn-actions button:disabled {
+  opacity: 0.6;
+}
+.learn-result {
+  margin-top: 0.8rem;
+}
+.learn-result input {
+  width: min(100%, 26rem);
+}
+.learn-auth {
+  position: fixed;
+  inset: 0;
+  margin: auto;
+  width: min(92vw, 29rem);
+  max-height: 90svh;
+  overflow: auto;
+  border-radius: 1.3rem;
+  background: linear-gradient(145deg, #f0eaff, #e1f6ff);
+  color: #241a3f;
+  padding: 1.5rem;
+  box-shadow: 0 1rem 5rem #10182855;
+}
+.learn-auth::backdrop {
+  background: #17132aa8;
+}
+.learn-auth h2 {
+  font-size: 1.45rem !important;
+}
+.learn-auth .learn-close {
+  float: left;
+}
+.learn-auth .learn-buttons {
+  margin: 0.8rem 0;
+}
+.learn-auth button[aria-pressed="true"] {
+  background: #503777;
+  color: white;
+}
+.learn-auth label {
+  display: grid;
+  gap: 0.25rem;
+}
+.learn-auth .agree {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+}
+.learn-auth form {
+  gap: 0.65rem;
+}
+.learn-auth a {
+  text-decoration: underline;
+}
+.learn-auth .agree input {
+  width: auto;
+}
+.platform-hero {
+  padding: clamp(2.5rem, 7vw, 7rem) 5%;
+  background:
+    linear-gradient(90deg, transparent 15%, #b5eee4cc 54%, #b5eee4 76%),
+    url("/class-islands.webp") left center/cover;
+  color: #152947;
+}
+.platform-hero > div {
+  width: min(100%, 76rem);
+  margin: auto;
+}
+.platform-hero h1 {
+  font-size: clamp(3.1rem, 7vw, 7rem);
+  letter-spacing: -0.065em;
+}
+.platform-hero p {
+  max-width: 35ch;
+  font-size: 1.25rem;
+  line-height: 1.55;
+  margin: 1rem 0;
+}
+.platform-hero .market-button {
+  background: #462770;
+}
+@media (max-width: 700px) {
+  .platform-hero {
+    padding-bottom: 52vw;
+    background:
+      linear-gradient(to bottom, #b5eee4 46%, transparent 74%),
+      url("/class-islands.webp") left bottom/auto 65% no-repeat,
+      #b5eee4;
+  }
+  .market-bar nav {
+    gap: 0.7rem;
+  }
+  .library-filter label,
+  .library-filter input {
+    max-width: 100%;
+  }
+}
