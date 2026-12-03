@@ -8,8 +8,7 @@ const headers = {
   "User-Agent": "KitaAlef-Public-QA (+https://kitaalef.com/news/editorial)",
 };
 async function publicRead(url: string) {
-  if (!url.startsWith(SITE + "/") || new URL(url).origin !== SITE)
-    throw Error("Foreign destination");
+  if (new URL(url).origin !== SITE) throw Error("Foreign destination");
   const response = await fetch(url, {
     headers,
     redirect: "error",
@@ -20,7 +19,12 @@ async function publicRead(url: string) {
     (/noindex/i.test(response.headers.get("x-robots-tag") ?? "") &&
       !url.endsWith("/progress"))
   )
-    throw Error("Unavailable public route");
+    throw Error(
+      "Unavailable public route " +
+        new URL(url).pathname +
+        " HTTP " +
+        response.status,
+    );
   return response.text();
 }
 const parser = new XMLParser({
@@ -36,27 +40,34 @@ export async function verifyEditionRelease(db: PrismaClient) {
     await publicRead(SITE + "/api/editorial/progress"),
   );
   if (progress.release !== commit) return; // Deployment may be starting before traffic switches.
-  const index = parser.parse(await publicRead(SITE + "/sitemap.xml"))
-    .sitemapindex.sitemap as { loc: string }[];
-  const expected = new Set(maps);
-  const paths = new Set<string>();
-  for (const { loc } of index) {
-    const match = /^\/sitemaps\/([a-z-]+?)(?:-[0-9]+)?\.xml$/.exec(
-      new URL(loc).pathname,
-    );
-    if (!match || !maps.includes(match[1]))
-      throw Error("Invalid sitemap category");
-    expected.delete(match[1]);
-    const entries = parser.parse(await publicRead(loc)).urlset.url ?? [];
-    for (const row of entries) {
-      if (match[1] === "recent-news") continue;
-      if (paths.has(row.loc) || new URL(row.loc).origin !== SITE)
-        throw Error("Duplicate or foreign canonical");
-      paths.add(row.loc);
-    }
+  // The publisher can add pages during a crawl. Pin this revision's actual
+  // sitemap inventory once so a growing catalogue cannot invalidate the cursor.
+  const manifestKey = "release-inventory-" + commit;
+  let manifest = await db.editorialOpportunity.findUnique({
+    where: { key: manifestKey },
+    select: { reason: true },
+  });
+  if (!manifest) {
+    const paths = await snapshotPaths();
+    await db.editorialOpportunity.createMany({
+      data: [
+        {
+          key: manifestKey,
+          cluster: "release-inventory",
+          query: commit,
+          source: SITE + "/sitemap.xml",
+          state: "CAPTURED",
+          reason: JSON.stringify(paths),
+        },
+      ],
+      skipDuplicates: true,
+    });
+    manifest = await db.editorialOpportunity.findUniqueOrThrow({
+      where: { key: manifestKey },
+      select: { reason: true },
+    });
   }
-  if (expected.size || paths.size !== progress.distinctPublicCanonicals) return;
-  const ordered = [...paths].sort();
+  const ordered = JSON.parse(manifest.reason) as string[];
   const signature = createHash("sha256")
     .update(ordered.join("\n"))
     .digest("hex");
@@ -121,13 +132,40 @@ export async function verifyEditionRelease(db: PrismaClient) {
     previous = reason;
   }
   console.log("KitaAlef verified release canonicals", commit, ordered.length);
-  console.log("KitaAlef public release inventory", JSON.stringify({
-    release: commit,
-    distinctPublicCanonicals: ordered.length,
-    observedAt: progress.asOf,
-    counts: progress.counts,
-    reviewedEditionsLive: progress.reviewedEditionsLive,
-    mappedIntents: progress.mappedIntents,
-    registeredNewsSources: progress.registeredNewsSources,
-  }));
+  console.log(
+    "KitaAlef public release inventory",
+    JSON.stringify({
+      release: commit,
+      distinctPublicCanonicals: ordered.length,
+      observedAt: progress.asOf,
+      counts: progress.counts,
+      reviewedEditionsLive: progress.reviewedEditionsLive,
+      mappedIntents: progress.mappedIntents,
+      registeredNewsSources: progress.registeredNewsSources,
+    }),
+  );
+}
+
+async function snapshotPaths() {
+  const index = parser.parse(await publicRead(SITE + "/sitemap.xml"))
+    .sitemapindex.sitemap as { loc: string }[];
+  const expected = new Set(maps);
+  const paths = new Set<string>();
+  for (const { loc } of index) {
+    const match = /^\/sitemaps\/([a-z-]+?)(?:-[0-9]+)?\.xml$/.exec(
+      new URL(loc).pathname,
+    );
+    if (!match || !maps.includes(match[1]))
+      throw Error("Invalid sitemap category");
+    expected.delete(match[1]);
+    const entries = parser.parse(await publicRead(loc)).urlset.url ?? [];
+    for (const row of entries) {
+      if (match[1] === "recent-news") continue;
+      if (paths.has(row.loc) || new URL(row.loc).origin !== SITE)
+        throw Error("Duplicate or foreign canonical");
+      paths.add(row.loc);
+    }
+  }
+  if (expected.size || !paths.size) throw Error("Incomplete sitemap index");
+  return [...paths].sort();
 }

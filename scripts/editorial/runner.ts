@@ -43,7 +43,11 @@ async function run() {
         console.error(
           "KitaRadar job failed",
           name,
-          error instanceof Error ? error.name : "error",
+          name === "release-crawl" && error instanceof Error
+            ? error.message.slice(0, 180)
+            : error instanceof Error
+              ? error.name
+              : "error",
         );
       }
     }

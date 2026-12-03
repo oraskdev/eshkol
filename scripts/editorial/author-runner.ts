@@ -1,3 +1,4 @@
+import { readFileSync } from "node:fs";
 import { PrismaClient } from "@prisma/client";
 import { guideCycle } from "./guide-author";
 import { learningCycle } from "./learning-author";
@@ -24,7 +25,40 @@ async function track(
     await new Promise((resolve) => setTimeout(resolve, delay));
   }
 }
+// Extra authors spend their time awaiting the provider. Start them only when the
+// shared web container still has enough headroom for a PDF render and web traffic.
+function hasHeadroom() {
+  try {
+    const limit = Number(readFileSync("/sys/fs/cgroup/memory.max", "utf8"));
+    const current = Number(
+      readFileSync("/sys/fs/cgroup/memory.current", "utf8"),
+    );
+    return (
+      Number.isFinite(limit) &&
+      current > 0 &&
+      limit - current > 145 * 1024 * 1024
+    );
+  } catch {
+    return false;
+  }
+}
+async function auxiliary(
+  delay: number,
+  label: string,
+  cycle: (db: PrismaClient) => Promise<boolean>,
+) {
+  await new Promise((resolve) => setTimeout(resolve, delay));
+  return track(label, async (db) => {
+    if (!hasHeadroom()) {
+      await new Promise((resolve) => setTimeout(resolve, 30000));
+      return true;
+    }
+    return cycle(db);
+  });
+}
 Promise.all([
+  auxiliary(20000, "learning-capacity", learningCycle),
+  auxiliary(45000, "magazine-capacity", guideCycle),
   track("catalogue-printables", printCycle),
   track("magazine", guideCycle),
   track("learning", learningCycle),

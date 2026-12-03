@@ -28,7 +28,8 @@ export function printText(
   y: number,
   options: { width: number; align: "center" | "right" },
 ) {
-  if (!/[\u0590-\u05ff]/u.test(value)) return pdf.text(value, x, y, options);
+  if (!/[\p{Script=Hebrew}\p{Script=Arabic}]/u.test(value))
+    return pdf.text(value, x, y, options);
   const height = pdf.currentLineHeight(true);
   for (const line of wrappedLines(pdf, value, options.width)) {
     const levels = bidi.getEmbeddingLevels(line, "rtl");
@@ -46,11 +47,23 @@ export function printText(
         (levels.levels[i] % 2 && bidi.getMirroredCharacter(cluster)) || cluster
       );
     });
-    const widths = visual.map((glyph) => pdf.widthOfString(glyph));
+    // Arabic shaping needs the whole word in logical order so adjacent letters
+    // can join. The surrounding runs have already been positioned by the bidi algorithm.
+    const runs: string[] = [];
+    for (const glyph of visual) {
+      if (
+        /^\p{Script=Arabic}/u.test(glyph) &&
+        runs.length &&
+        /^\p{Script=Arabic}/u.test(runs[runs.length - 1])
+      )
+        runs[runs.length - 1] = glyph + runs[runs.length - 1];
+      else runs.push(glyph);
+    }
+    const widths = runs.map((glyph) => pdf.widthOfString(glyph));
     const remaining = options.width - widths.reduce((sum, w) => sum + w, 0);
     let left = x + (options.align === "center" ? remaining / 2 : remaining);
     pdf.markContent("Span", { actual: line });
-    for (const [i, glyph] of visual.entries()) {
+    for (const [i, glyph] of runs.entries()) {
       if (glyph !== " ") pdf.text(glyph, left, y, { lineBreak: false });
       left += widths[i];
     }

@@ -18,6 +18,12 @@ const plain = (s: string) =>
     .replace(/<[^>]+>/g, " ")
     .replace(/&nbsp;|&#160;|\u00a0/g, " ")
     .replace(/&quot;|&#34;/g, '"')
+    .replace(/&#(\d{1,7});|&#x([a-f\d]{1,6});/gi, (entity, dec, hex) => {
+      const cp = Number.parseInt(dec ?? hex, dec ? 10 : 16);
+      return cp >= 32 && cp <= 0x10ffff && !(cp >= 0xd800 && cp <= 0xdfff)
+        ? String.fromCodePoint(cp)
+        : entity;
+    })
     .replace(/&amp;/g, "&")
     .replace(/\s+/g, " ")
     .trim();
