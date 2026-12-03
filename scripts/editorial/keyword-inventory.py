@@ -5,15 +5,7 @@ from pathlib import Path
 import sys
 
 # Each association has been checked against the page's visible exercise or calendar.
-MATCHES = {
-    "KW0510": ("/learn/weighted-grade", "Weighted mean of two assessment components"),
-    "KW0511": ("/learn/weighted-grade", "Final grade with a percentage weight"),
-    "KW0635": ("/calendars", "Published Hebrew-stream school breaks with the official source"),
-    "KW0682": ("/learn/garden-lights", "Original Chanukah window craft"),
-    "KW0752": ("/calendars", "Tel Aviv University periods with the institution link"),
-    "KW0753": ("/calendars", "Hebrew University periods with the institution link"),
-}
-
+MATCHES = json.loads((Path(__file__).resolve().parents[2] / "content/seo/mappings.json").read_text())
 def main():
     source = Path(__file__).resolve().parents[2] / "content/seo/keyword-research.jsonl"
     writer = csv.writer(sys.stdout)

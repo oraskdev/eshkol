@@ -57,7 +57,7 @@ export type WorldContext = {
 export const getWorldContext = cache(async (): Promise<WorldContext> => {
   const auth = await requireAuth();
   const room = await getClassRoom();
-  const mine = await ownChildren(auth);
+  const mine = (await ownChildren(auth)).filter(child=>child.classRoomId===room.id);
   if (mine.length > 0) {
     const picked = (await cookies()).get(CHILD_COOKIE)?.value;
     const child = mine.find((c) => c.id === picked) ?? mine[0];
@@ -65,7 +65,7 @@ export const getWorldContext = cache(async (): Promise<WorldContext> => {
     return { auth, room, child, preview: false };
   }
   if (auth.role === "PARENT") redirect("/login?e=nochild");
-  const fallback = room.heroChild ?? (await prisma.childProfile.findFirst({ where: { classRoomId: room.id }, orderBy: { seatIndex: "asc" } }));
+  const fallback = (room.heroChild?.classRoomId===room.id ? room.heroChild : null) ?? (await prisma.childProfile.findFirst({ where: { classRoomId: room.id }, orderBy: { seatIndex: "asc" } }));
   if (!fallback) {
     // Nothing to preview yet: leave child mode first, or the staff zones would bounce straight back here.
     if (auth.childView && !auth.childDevice) await prisma.session.update({ where: { id: auth.sessionId }, data: { childView: false } });

@@ -1,3 +1,5 @@
+import { studioItems } from "@/lib/learning/studio";
+import { LibrarySearch } from "./LibrarySearch";
 import Link from "next/link";
 import { SiteFrame } from "@/components/marketing/SiteFrame";
 import { centers, type Center } from "@/lib/learning/catalog";
@@ -18,11 +20,61 @@ export function Hub({
   const val = (s: unknown) => (typeof s === "string" ? s.slice(0, 100) : "");
   return (
     <SiteFrame>
-      <section className="library">
-        <header>
+      <section className={"library hub-" + center}>
+        <nav aria-label="נתיב ניווט">
+          <Link href="/">בית</Link> / {title}
+        </nav>
+        <header className="hub-banner">
           <h1>{title}</h1>
           <p>{desc}</p>
         </header>
+        {["kindergarten", "teachers", "students", "parents"].includes(
+          center,
+        ) && (
+          <nav className="hub-shortcuts" aria-label="קיצורי דרך">
+            {(
+              {
+                kindergarten: [
+                  ["/worksheets/garden-feeling-sequence", "קלפים למפגש"],
+                  ["/learn/garden-week", "תכנון שבוע בגן"],
+                  ["/magazine/category/kindergarten", "מדריכי הגן"],
+                ],
+                teachers: [
+                  ["/tools/quiz-points", "בניית ניקוד למבחן"],
+                  ["/learn/triangle-area", "מחולל תרגול וגרסאות"],
+                  ["/worksheets", "משימות להדפסה"],
+                ],
+                students: [
+                  ["/tools/credits-mean", "ממוצע לפי נ״ז"],
+                  ["/tools/required-final", "ציון יעד"],
+                  ["/calendars#universities", "לוח אקדמי"],
+                ],
+                parents: [
+                  ["/dashboard", "הפעילויות השמורות"],
+                  ["/calendars", "תכנון חופשות"],
+                  ["/magazine/category/parents", "רעיונות למשפחה"],
+                ],
+              } as Record<string, string[][]>
+            )[center].map(([url, label]) => (
+              <Link key={url} href={url}>
+                {label}
+              </Link>
+            ))}
+          </nav>
+        )}
+        {(center === "teachers" || center === "kindergarten") && (
+          <section>
+            <h2>סטודיו ליצירת ערכות</h2>
+            <div className="resource-grid">
+              {studioItems.map((s) => (
+                <Link key={s.slug} href={"/studio/" + s.slug}>
+                  <strong>{s.title}</strong>
+                  <p>{s.intro}</p>
+                </Link>
+              ))}
+            </div>
+          </section>
+        )}
         {center === "bagrut" && (
           <p>
             <a href="https://meyda.education.gov.il/sheeloney_bagrut/">
@@ -39,13 +91,18 @@ export function Hub({
             · <Link href="/magazine/analogy-direction">תרגול אנלוגיות</Link>
           </p>
         )}
-        <Catalog
-          institution={val(filters.institution)}
-          center={center}
-          q={val(filters.q)}
-          band={val(filters.band)}
-          subject={val(filters.subject)}
-        />
+        {center === "learn" ? (
+          <LibrarySearch filters={filters} />
+        ) : (
+          <Catalog
+            level={val(filters.level)}
+            institution={val(filters.institution)}
+            center={center}
+            q={val(filters.q)}
+            band={val(filters.band)}
+            subject={val(filters.subject)}
+          />
+        )}
       </section>
     </SiteFrame>
   );

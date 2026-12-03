@@ -26,7 +26,7 @@ import { createGzip, createGunzip } from "node:zlib";
 import { createInterface } from "node:readline";
 import { once } from "node:events";
 const storage = resolve(process.env.STORAGE_DIR || "./storage"),
-  name = ".pre-national-20261203";
+  name = ".pre-v2-20261203";
 const restore = process.argv[2] === "restore",
   snapshot = restore ? resolve(process.argv[3]) : join(storage, name);
 const tmp = snapshot + ".partial-" + randomBytes(5).toString("hex");
@@ -201,7 +201,8 @@ async function main() {
     const tar = spawn(
       "tar",
       [
-        "--exclude=./" + name + "*",
+        "--exclude=./.pre-national-*",
+        "--exclude=./.pre-v2-*",
         "--exclude=./lost+found",
         "-cf",
         "-",

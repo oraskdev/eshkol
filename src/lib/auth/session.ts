@@ -57,6 +57,10 @@ export const getAuth = cache(async (): Promise<Auth | null> => {
     include: { user: { include: { parentProfile: true, teacherProfile: true } } },
   });
   if (!session || session.expiresAt < new Date() || session.user.disabled) return null;
+  // Staff permissions are installation-wide until multi-school provisioning ships.
+  // Fail closed if a restored or manually imported database violates the single-room model.
+  const rooms = await prisma.classRoom.findMany({ take: 2, select: { id: true } });
+  if (rooms.length !== 1) return null;
   const u = session.user;
   return {
     sessionId: session.id,

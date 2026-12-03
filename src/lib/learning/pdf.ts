@@ -1,6 +1,8 @@
 import "server-only";
-import type { MathRow } from "./math-sheet";
+
 import PDFDocument from "pdfkit";
+import { studioPrint } from "./studio-print";
+import type { Theme } from "./studio";
 import QRCode from "qrcode";
 import path from "node:path";
 import { schoolVacations } from "../school-vacations";
@@ -15,7 +17,9 @@ export async function worksheetPDF(
     slug: string;
     sections: { heading: string; text: string }[];
   },
-  exercises?: MathRow[],
+  exercises?: { prompt: string; answer: string | number; why: string }[],
+  canonicalPath?: string,
+  studio?: { slug: string; theme: Theme },
 ): Promise<Buffer> {
   const pdf = new PDFDocument({
     size: "A4",
@@ -31,9 +35,10 @@ export async function worksheetPDF(
   });
   const qr = await QRCode.toBuffer(
     SITE +
-      (article
-        ? "/" + article.channel + "/" + article.slug
-        : "/learn/" + r.slug),
+      (canonicalPath ??
+        (article
+          ? "/" + article.channel + "/" + article.slug
+          : "/learn/" + r.slug)),
     {
       width: 144,
       margin: 2,
@@ -51,7 +56,16 @@ export async function worksheetPDF(
       .text("KitaAlef", 120, 360, { lineBreak: false })
       .restore();
     const icon = path.join(process.cwd(), "public/icons/icon-192.png");
-    pdf.save().opacity(0.055).image(icon, 199, 320, { width: 180 }).restore();
+    pdf
+      .save()
+      .opacity(0.09)
+      .image(
+        path.join(process.cwd(), "public/icons/print-mark.png"),
+        199,
+        320,
+        { width: 180 },
+      )
+      .restore();
     pdf.image(icon, 48, 42, { width: 38 });
     pdf
       .fillColor("#342556")
@@ -64,6 +78,11 @@ export async function worksheetPDF(
       .text(label, 48, 154, { width: 500, align: "right" });
     pdf.image(qr, 48, 724, { width: 64 });
     pdf.fontSize(11).text("kitaalef.com", 122, 753, { lineBreak: false });
+  }
+  if (studio) {
+    studioPrint(pdf, page, studio.slug, studio.theme);
+    pdf.end();
+    return done;
   }
   if (exercises) {
     page("דף תרגול");

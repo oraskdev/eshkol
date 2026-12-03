@@ -42,7 +42,7 @@ export async function Archive({
   });
   return (
     <SiteFrame>
-      <section className="library">
+      <section className={"library " + channel + "-archive"}>
         <h1>{title}</h1>
         <p>
           {channel === "news"

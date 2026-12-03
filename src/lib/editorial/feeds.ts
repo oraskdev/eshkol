@@ -4,6 +4,11 @@ export const maps = [
   "site",
   "learning",
   "worksheets",
+  "kindergarten",
+  "teachers",
+  "parents",
+  "students",
+  "exams",
   "games",
   "tools",
   "calendar",
@@ -24,18 +29,36 @@ export const respondXML = (s: string) =>
       "Cache-Control": "no-cache",
     },
   });
-const group = (p: string) =>
-  p.startsWith("/learn")
-    ? "learning"
-    : p === "/worksheets"
-      ? "worksheets"
-      : p === "/games" || p.startsWith("/activities/")
-        ? "games"
-        : p === "/tools" || p === "/ai-helper"
-          ? "tools"
-          : p === "/calendars"
-            ? "calendar"
-            : "site";
+const groupedHubs: Record<string, string> = {
+  "/worksheets": "worksheets",
+  "/kindergarten": "kindergarten",
+  "/teachers": "teachers",
+  "/parents": "parents",
+  "/students": "students",
+  "/bagrut": "exams",
+  "/psychometric": "exams",
+  "/games": "games",
+  "/tools": "tools",
+  "/calculators": "tools",
+  "/ai-helper": "tools",
+  "/calendars": "calendar",
+};
+function group(path: string) {
+  if (path === "/learn" || path.startsWith("/learn/")) return "learning";
+  if (path.startsWith("/calendars/")) return "calendar";
+  if (path.startsWith("/studio/")) return "teachers";
+  if (path.startsWith("/tools/")) return "tools";
+  if (
+    path.startsWith("/games/") ||
+    [
+      "/activities/first-grade-app",
+      "/activities/sixth-grade-graduation-quiz",
+    ].includes(path)
+  )
+    return "games";
+  if (path.startsWith("/worksheets/")) return "worksheets";
+  return groupedHubs[path] ?? "site";
+}
 export async function mapXML(map: string, now = new Date()) {
   if (!maps.includes(map)) return new Response(null, { status: 404 });
   const articles = ["magazine", "news", "recent-news"].includes(map);

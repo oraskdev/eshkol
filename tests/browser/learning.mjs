@@ -139,7 +139,17 @@ try {
   const maps = await locations("/sitemap.xml"),
     paths = new Set((await Promise.all(maps.map(locations))).flat());
   const magazine = await locations("/sitemaps/magazine.xml");
-  assert.equal(magazine.length, 250);
+  assert.ok(magazine.length >= 250);
+  assert.equal(
+    magazine.length,
+    await db.publication.count({
+      where: {
+        channel: "magazine",
+        status: "PUBLISHED",
+        publishedAt: { lte: new Date() },
+      },
+    }),
+  );
   for (const path of paths) {
     const row = await req.get(base + path);
     assert.equal(row.status(), 200, path);
@@ -214,7 +224,19 @@ try {
   const shared = (await db.learningAccount.findUniqueOrThrow({ where: { id } }))
     .shareCode;
   assert.equal((await post("send", shared)).status(), 200);
-  const print = await req.get(base + pdfPath + "&mode=print");
+  assert.equal((await req.get(base + pdfPath + "&mode=print")).status(), 403);
+  const signed = async (action, value, slug) =>
+    (await (await post(action, value, slug)).json()).file;
+  const printLink = await signed("print", undefined, "median");
+  assert.equal(
+    (
+      await req.get(
+        base + printLink.replace("slug=median", "slug=weekly-budget"),
+      )
+    ).status(),
+    403,
+  );
+  const print = await req.get(base + printLink);
   assert.equal(print.status(), 200);
   assert.match(print.headers()["cache-control"], /no-store/);
   assert.match(print.headers()["content-disposition"], /^inline/);
@@ -243,7 +265,7 @@ try {
   }
   for (const format of ["pptx", "png", "ics"]) {
     const f = await req.get(
-      base + "/api/learning/file?slug=school-year&format=" + format,
+      base + (await signed("download", format, "school-year")),
     );
     assert.equal(f.status(), 200, format);
     const bytes = await f.body();
@@ -253,7 +275,9 @@ try {
     else assert.equal(bytes.subarray(0, 2).toString(), "PK");
   }
   assert.equal(
-    (await req.get(base + "/api/learning/file?slug=school-year")).status(),
+    (
+      await req.get(base + (await signed("download", "pdf", "school-year")))
+    ).status(),
     200,
   );
   await page.goto(base + "/dashboard");
@@ -298,12 +322,14 @@ try {
       });
     },
   );
-  await phone.getByLabel("כוכבים").selectOption("2");
+
   const rate = phone.getByRole("button", { name: "דירוג", exact: true });
   await rate.scrollIntoViewIfNeeded();
   startY = await phone.evaluate(() => scrollY);
   await rate.click();
-  const form = phone.locator("dialog[open]");
+  await phone.getByRole("radio", { name: "2 מתוך 5" }).check();
+  await phone.getByRole("button", { name: "שמירת הדירוג" }).click();
+  const form = phone.locator("dialog.learn-auth[open]");
   await form.locator("[type=checkbox]").check();
   await form.getByText("המשך עם Google").click();
   await form.getByRole("alert").waitFor();
@@ -311,19 +337,29 @@ try {
   await form.getByRole("button", { name: "סגירה והמשך גלישה" }).click();
   assert.ok(
     Math.abs((await phone.evaluate(() => scrollY)) - startY) < 5,
-    "OAuth cancel preserves scroll",
+    "OAuth cancel preserves scroll, expected " +
+      startY +
+      " actual " +
+      (await phone.evaluate(() => scrollY)),
   );
-  assert.equal(await phone.getByLabel("כוכבים").inputValue(), "2");
   allow = true;
   await rate.click();
+  assert.equal(
+    await phone.getByRole("radio", { name: "2 מתוך 5" }).isChecked(),
+    true,
+  );
+  await phone.getByRole("button", { name: "שמירת הדירוג" }).click();
   await form.locator("[type=checkbox]").check();
   await form.getByText("המשך עם Google").click();
   await phone.locator(".learn-result").getByText("הדירוג נשמר.").waitFor();
   assert.equal(phone.url(), base + subject);
-  assert.equal(await phone.getByLabel("כוכבים").inputValue(), "2");
+
   assert.ok(
     Math.abs((await phone.evaluate(() => scrollY)) - startY) < 5,
-    "OAuth success preserves scroll",
+    "OAuth success preserves scroll, expected " +
+      startY +
+      " actual " +
+      (await phone.evaluate(() => scrollY)),
   );
   const googleAccount = await db.learningAccount.findUniqueOrThrow({
     where: { googleSub: "fixture-" + suffix },

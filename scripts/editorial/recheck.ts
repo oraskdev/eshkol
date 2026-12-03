@@ -1,3 +1,4 @@
+import { skyBranch, verifiedSky } from "./skywatch";
 import { randomUUID } from "node:crypto";
 import type { PrismaClient } from "@prisma/client";
 import { classifyRelease, official, SourceHTTPError } from "./radar";
@@ -12,7 +13,7 @@ export async function recheckPublished(db: PrismaClient, now = new Date()) {
   });
   for (const record of due) {
     const source = sources.find((s) => s.key === record.source);
-    if (!source) continue;
+    if (!source && record.source !== skyBranch) continue;
     const lease = randomUUID(),
       where = { slug: record.slug, lease };
     const claim = await db.releaseEvidenceCheck.updateMany({
@@ -26,19 +27,28 @@ export async function recheckPublished(db: PrismaClient, now = new Date()) {
     if (!claim.count) continue;
     let state = "VERIFIED";
     try {
-      const reply = await official(source, "/releases/" + record.releaseId);
-      const item = reply.data;
-      if (
-        !item ||
-        String(item.id) !== record.releaseId ||
-        item.tag_name !== record.tag ||
-        +new Date(item.published_at) !== +record.eventAt ||
-        classifyRelease(source, item, record.eventAt) !== "AUTO_ELIGIBLE"
-      ) {
-        state = "WITHHELD";
-      } else {
-        const tag = await official(source, "/git/ref/tags/" + record.tag);
-        if (tag.data?.ref !== "refs/tags/" + record.tag) state = "WITHHELD";
+      if (record.source === skyBranch) {
+        const claim = await verifiedSky(
+          record.releaseId,
+          record.eventAt,
+          false,
+        );
+        if (claim?.version !== record.tag) state = "WITHHELD";
+      } else if (source) {
+        const reply = await official(source, "/releases/" + record.releaseId);
+        const item = reply.data;
+        if (
+          !item ||
+          String(item.id) !== record.releaseId ||
+          item.tag_name !== record.tag ||
+          +new Date(item.published_at) !== +record.eventAt ||
+          classifyRelease(source, item, record.eventAt) !== "AUTO_ELIGIBLE"
+        ) {
+          state = "WITHHELD";
+        } else {
+          const tag = await official(source, "/git/ref/tags/" + record.tag);
+          if (tag.data?.ref !== "refs/tags/" + record.tag) state = "WITHHELD";
+        }
       }
     } catch (e) {
       state =

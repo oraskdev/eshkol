@@ -1,27 +1,51 @@
+import { publishSkyCandidate } from "./skywatch";
+import { auditPublicLinks } from "./link-audit";
 import { PrismaClient } from "@prisma/client";
 import { publishDailyGuide } from "./upcoming";
+import { assessOpportunities } from "./opportunities";
+import { replenishHolidays } from "./calendar-discovery";
+import { refreshCalendarLab } from "./calendar-lab";
 import { weeklyDigest } from "./digest";
 import { recheckPublished } from "./recheck";
 import { scan } from "./radar";
 const db = new PrismaClient();
 async function run() {
   do {
-    try {
-      await scan(db);
-      await recheckPublished(db);
-      const next = await publishDailyGuide(db);
-      if (next) console.log("KitaMagazine published", next);
-      await weeklyDigest(db);
-    } catch (e) {
-      console.error(
-        "KitaRadar scan failed",
-        e instanceof Error ? e.name : "error",
-      );
-      if (process.argv.includes("--once")) throw e;
+    const jobs = [
+      ["research", () => assessOpportunities(db)],
+      ["calendar", () => refreshCalendarLab(db)],
+      ["replenish", () => replenishHolidays(db)],
+      ["news", () => scan(db)],
+      ["skywatch", () => publishSkyCandidate(db, new Date())],
+      ["corrections", () => recheckPublished(db)],
+      [
+        "magazine",
+        async () => {
+          const next = await publishDailyGuide(db);
+          if (next) console.log("KitaMagazine published", next);
+        },
+      ],
+      ["digest", () => weeklyDigest(db)],
+      ["links", () => auditPublicLinks(db)],
+    ] as const;
+    let failed = false;
+    for (const [name, job] of jobs) {
+      try {
+        await job();
+      } catch (error) {
+        failed = true;
+        console.error(
+          "KitaRadar job failed",
+          name,
+          error instanceof Error ? error.name : "error",
+        );
+      }
     }
+    if (failed && process.argv.includes("--once"))
+      throw Error("One or more editorial jobs failed");
     if (process.argv.includes("--once")) break;
     await new Promise((resolve) =>
-      setTimeout(resolve, 600000 - (Date.now() % 600000) + 1000),
+      setTimeout(resolve, 300000 - (Date.now() % 300000) + 1000),
     );
   } while (true);
 }

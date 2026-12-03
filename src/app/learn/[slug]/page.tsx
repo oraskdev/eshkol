@@ -35,19 +35,23 @@ export default async function ResourcePage({ params }: Props) {
   };
   return (
     <SiteFrame>
-      <article className="library">
+      <article className="library resource-page">
         <script
           type="application/ld+json"
           dangerouslySetInnerHTML={{ __html: JSON.stringify(schema) }}
         />
-        <Link href="/learn">ספריית הלמידה</Link>
+        <nav aria-label="נתיב ניווט">
+          <Link href="/">בית</Link> / <Link href="/learn">ספריית הלמידה</Link>
+        </nav>
         <p>
           {r.band} · {r.subject}
         </p>
         <h1>{r.title}</h1>
         <p>{r.intro}</p>
-        <h2>דוגמה מתוך הפעילות</h2>
-        <p>{r.example}</p>
+        <section id="example" className="resource-preview">
+          <h2>דוגמה מתוך הפעילות</h2>
+          <p>{r.example}</p>
+        </section>
         <p>קובץ ה־PDF נועד להדפסה על דף A4 וכולל עמוד הנחיות.</p>
         <p>
           דירוג הקוראים ·{" "}
@@ -68,6 +72,11 @@ export default async function ResourcePage({ params }: Props) {
               (a !== "calculate" || r.slug === "weighted-grade"),
           )}
         />
+        <p>
+          <Link href={"/learn?subject=" + encodeURIComponent(r.subject)}>
+            עוד פעילויות בתחום {r.subject} ←
+          </Link>
+        </p>
       </article>
     </SiteFrame>
   );

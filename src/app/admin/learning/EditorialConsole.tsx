@@ -6,21 +6,23 @@ import {
   reviewPublication,
 } from "./actions";
 export async function EditorialConsole() {
-  const [status, counts, sources, run, queue] = await Promise.all([
-    prisma.editorialSetting.findUnique({ where: { key: "auto-publish" } }),
-    prisma.publication.groupBy({
-      by: ["category", "status"],
-      where: { channel: "magazine" },
-      _count: true,
-    }),
-    prisma.newsSource.findMany({ orderBy: { key: "asc" } }),
-    prisma.radarRun.findFirst({ orderBy: { slot: "desc" } }),
-    prisma.newsRecord.findMany({
-      where: { status: "REVIEW_REQUIRED" },
-      orderBy: { fetchedAt: "desc" },
-      take: 25,
-    }),
-  ]);
+  const [status, counts, sources, run, queue, opportunities] =
+    await Promise.all([
+      prisma.editorialSetting.findUnique({ where: { key: "auto-publish" } }),
+      prisma.publication.groupBy({
+        by: ["category", "status"],
+        where: { channel: "magazine" },
+        _count: true,
+      }),
+      prisma.newsSource.findMany({ orderBy: { key: "asc" } }),
+      prisma.radarRun.findFirst({ orderBy: { slot: "desc" } }),
+      prisma.newsRecord.findMany({
+        where: { status: "REVIEW_REQUIRED" },
+        orderBy: { fetchedAt: "desc" },
+        take: 25,
+      }),
+      prisma.editorialOpportunity.groupBy({ by: ["state"], _count: true }),
+    ]);
   const active =
     status?.enabled !== false && process.env.KITA_NEWS_AUTOPUBLISH !== "off";
   return (
@@ -31,6 +33,14 @@ export async function EditorialConsole() {
         מקורות שנבדקו בסבב · {run?.checked ?? 0} · פרסומים בסבב ·{" "}
         {run?.published ?? 0}
       </p>
+      <h3>תור מחקר ועריכה</h3>
+      <ul>
+        {opportunities.map((row) => (
+          <li key={row.state}>
+            {row.state} · {row._count}
+          </li>
+        ))}
+      </ul>
       <form action={changePublishing}>
         <input type="hidden" name="enabled" value={active ? "no" : "yes"} />
         <button>

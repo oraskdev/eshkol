@@ -1,7 +1,9 @@
 "use client";
-import { useEffect, useRef, useState } from "react";
+import { useEffect, useId, useRef, useState } from "react";
 import { actions, labels, personas, type Action } from "@/lib/learning/catalog";
 import { supportsSheet, findResource } from "@/lib/learning/catalog";
+import { findStudio, studioThemes } from "@/lib/learning/studio";
+import { findTool } from "@/lib/learning/tool-catalog";
 import { accountRequest } from "./AccountPrivacy";
 import { useRouter } from "next/navigation";
 import { libraryVersion } from "@/lib/learning/versions";
@@ -33,14 +35,35 @@ export function ResourceActions({
   slug,
   title,
   version = libraryVersion,
-  available = actions,
+  available,
 }: {
   slug: string;
   title: string;
   version?: string;
-  available?: readonly Action[];
+  available: readonly Action[];
 }) {
   const router = useRouter();
+  const componentId = useId(),
+    sheet = useRef<HTMLDialogElement>(null);
+  const [panel, setPanel] = useState<Action | null>(null);
+  const actionScroll = useRef<number | null>(null);
+  const openPanel = (a: Action) => {
+    actionScroll.current = window.scrollY;
+    setPanel(a);
+    setError("");
+    sheet.current?.showModal();
+  };
+  const closePanel = () => {
+    sheet.current?.close();
+    setPanel(null);
+  };
+  const primary = available.includes("calculate")
+    ? "calculate"
+    : available.includes("play")
+      ? "play"
+      : available.includes("download")
+        ? "download"
+        : available[0];
   const modal = useRef<HTMLDialogElement>(null);
   const [pending, setPending] = useState<Intent | null>(null),
     [mode, setMode] = useState<"register" | "login">("register");
@@ -48,23 +71,28 @@ export function ResourceActions({
     [error, setError] = useState(""),
     [result, setResult] = useState<Result>({});
   const [active, setActive] = useState<Action>("save"),
-    [rating, setRating] = useState("5"),
+    [rating, setRating] = useState(""),
     [code, setCode] = useState(""),
-    [recipe, setRecipe] = useState("דף תרגול"),
+    [recipe, setRecipe] = useState(findStudio(slug) ? "garden" : "דף תרגול"),
     [adult, setAdult] = useState(false),
     [google, setGoogle] = useState(false);
   const [format, setFormat] = useState("pdf");
-  const [grades, setGrades] = useState(["80", "90", "60"]);
+  const tool = findTool(slug);
+  const [grades, setGrades] = useState(
+    tool ? tool.fields.map((f) => f[1]) : ["80", "90", "60"],
+  );
   const processing = useRef(false),
     resumed = useRef(false);
   function dismiss() {
     modal.current?.close();
+    if (pending) window.scrollTo({ top: pending.scroll, behavior: "instant" });
     setPending(null);
     setError("");
   }
   async function perform(i: Intent) {
     setError("");
     setActive(i.action);
+    setResult({});
     const response = await post("action", {
       slug: i.slug,
       action: i.action,
@@ -130,8 +158,9 @@ export function ResourceActions({
       value,
       challenge,
       url: location.pathname + location.search + location.hash,
-      scroll: window.scrollY,
+      scroll: actionScroll.current ?? window.scrollY,
     };
+    actionScroll.current = null;
     void run(() => perform(i));
   }
   useEffect(() => {
@@ -159,8 +188,13 @@ export function ResourceActions({
       if (i.action === "send" && i.value) setCode(i.value);
       await document.fonts.ready;
       window.scrollTo({ top: i.scroll, behavior: "instant" });
-      if (back.success) await resume(i);
-      else {
+      if (back.success) {
+        await resume(i);
+        // Rendering the resumed result can move the scroll anchor under the old hash.
+        requestAnimationFrame(() =>
+          window.scrollTo({ top: i.scroll, behavior: "instant" }),
+        );
+      } else {
         setPending(i);
         setGoogle(true);
         setError("הכניסה ב־Google לא הושלמה. אפשר להמשיך באימייל או לסגור.");
@@ -199,38 +233,48 @@ export function ResourceActions({
     if (action === "calculate")
       return (
         <div className="learn-buttons">
-          {["ציון מבחן", "ציון עבודה", "משקל המבחן באחוזים"].map(
-            (name, index) => (
-              <label key={name}>
-                {name}
-                <input
-                  type="number"
-                  min="0"
-                  max="100"
-                  value={grades[index]}
-                  onChange={(e) =>
-                    setGrades(
-                      grades.map((old, j) =>
-                        j === index ? e.target.value : old,
-                      ),
-                    )
-                  }
-                />
-              </label>
-            ),
-          )}
+          {(tool
+            ? tool.fields.map((f) => f[0])
+            : ["ציון מבחן", "ציון עבודה", "משקל המבחן באחוזים"]
+          ).map((name, index) => (
+            <label key={name}>
+              {name}
+              <input
+                type="number"
+                min={tool ? undefined : 0}
+                max={tool ? undefined : 100}
+                step="any"
+                value={grades[index]}
+                onChange={(e) =>
+                  setGrades(
+                    grades.map((old, j) =>
+                      j === index ? e.target.value : old,
+                    ),
+                  )
+                }
+              />
+            </label>
+          ))}
         </div>
       );
     if (action === "rate")
       return (
-        <label>
-          כוכבים
-          <select value={rating} onChange={(e) => setRating(e.target.value)}>
-            {[1, 2, 3, 4, 5].map((n) => (
-              <option key={n}>{n}</option>
-            ))}
-          </select>
-        </label>
+        <fieldset className="rating-stars">
+          <legend>עד כמה הפעילות עזרה לכם?</legend>
+          {[1, 2, 3, 4, 5].map((n) => (
+            <label key={n}>
+              <input
+                type="radio"
+                name={componentId + "-stars"}
+                checked={rating === String(n)}
+                onChange={() => setRating(String(n))}
+                value={n}
+                aria-label={n + " מתוך 5"}
+              />
+              <span aria-hidden>{n <= Number(rating) ? "★" : "☆"}</span>
+            </label>
+          ))}
+        </fieldset>
       );
     if (action === "send")
       return (
@@ -241,6 +285,19 @@ export function ResourceActions({
             value={code}
             onChange={(e) => setCode(e.target.value)}
           />
+        </label>
+      );
+    if (action === "generate" && findStudio(slug))
+      return (
+        <label>
+          נושא הערכה
+          <select value={recipe} onChange={(e) => setRecipe(e.target.value)}>
+            {Object.entries(studioThemes).map(([id, name]) => (
+              <option key={id} value={id}>
+                {name}
+              </option>
+            ))}
+          </select>
         </label>
       );
     if (action === "generate" && supportsSheet(slug))
@@ -293,36 +350,153 @@ export function ResourceActions({
       );
     return null;
   }
+  function activate(action: Action) {
+    actionScroll.current = window.scrollY;
+    if (
+      [
+        "download",
+        "rate",
+        "generate",
+        "calculate",
+        "send",
+        "share",
+        "ai",
+        "report",
+      ].includes(action)
+    )
+      openPanel(action);
+    else request(action);
+  }
+  function confirm(action: Action) {
+    const value =
+      action === "download"
+        ? format
+        : action === "rate"
+          ? rating
+          : action === "generate"
+            ? recipe
+            : action === "calculate"
+              ? grades.join(",")
+              : action === "send"
+                ? code.trim()
+                : undefined;
+    closePanel();
+    request(action, value);
+  }
+  const direct = available.filter(
+    (a) => a !== primary && ["print", "share", "save", "rate"].includes(a),
+  );
+  const extra = available.filter(
+    (a) => a !== primary && !direct.includes(a) && a !== "send",
+  );
+  const glyph: Partial<Record<Action, string>> = {
+    print: "▤",
+    share: "↗",
+    save: "♧",
+    rate: "☆",
+  };
   return (
     <section className="learn-actions" aria-label={"פעולות עבור " + title}>
-      <div className="learn-buttons">
-        {available.map((action) => (
-          <div key={action}>
-            {option(action)}
-            <button
-              disabled={busy || (action === "send" && !code.trim())}
-              onClick={() =>
-                request(
-                  action,
-                  action === "download"
-                    ? format
-                    : action === "calculate"
-                      ? grades.join(",")
-                      : action === "rate"
-                        ? rating
-                        : action === "generate"
-                          ? recipe
-                          : action === "send"
-                            ? code.trim()
-                            : undefined,
-                )
-              }
-            >
-              {labels[action]}
+      <div className="resource-tools">
+        <button
+          className="primary-action"
+          disabled={busy}
+          onClick={() => activate(primary)}
+        >
+          {tool ? "חישוב עם הנתונים שלי" : labels[primary]}{" "}
+          <span aria-hidden>←</span>
+        </button>
+        <div className="quick-actions">
+          {direct.map((a) => (
+            <button key={a} disabled={busy} onClick={() => activate(a)}>
+              <span aria-hidden>{glyph[a]}</span>
+              {labels[a]}
             </button>
-          </div>
-        ))}
+          ))}
+          {extra.length > 0 && (
+            <details className="extra-actions">
+              <summary>עוד פעולות</summary>
+              <div>
+                {extra.map((a) => (
+                  <button
+                    key={a}
+                    disabled={busy}
+                    onClick={(e) => {
+                      e.currentTarget
+                        .closest("details")
+                        ?.removeAttribute("open");
+                      activate(a);
+                    }}
+                  >
+                    {labels[a]}
+                  </button>
+                ))}
+              </div>
+            </details>
+          )}
+        </div>
       </div>
+      <dialog
+        ref={sheet}
+        className="portal-dialog action-sheet"
+        onClose={() => setPanel(null)}
+        aria-labelledby={componentId + "-sheet"}
+      >
+        <button
+          className="sheet-close"
+          onClick={closePanel}
+          aria-label="סגירת אפשרויות"
+        >
+          ×
+        </button>
+        {panel && (
+          <>
+            <h2 id={componentId + "-sheet"}>
+              {tool && panel === "calculate" ? tool.title : labels[panel]}
+            </h2>
+            <p>{title}</p>
+            {option(panel)}
+            {panel === "ai" && (
+              <p>
+                קבלו הסבר על הדוגמה שבפעילות. אם שירות הבינה המלאכותית אינו
+                זמין, יוצג רמז מהספרייה.
+              </p>
+            )}
+            {panel === "report" && (
+              <p>אפשר להעביר לעיון המערכת דיווח על הפעילות הזו.</p>
+            )}
+            {panel === "share" && (
+              <p>אפשר לשתף קישור ציבורי בהודעה, באימייל או בהעתקה.</p>
+            )}
+            <button
+              className="primary-action"
+              disabled={
+                busy ||
+                (panel === "rate" && !rating) ||
+                (panel === "send" && !code.trim())
+              }
+              onClick={() => confirm(panel)}
+            >
+              {panel === "download"
+                ? "המשך להורדה"
+                : panel === "share"
+                  ? "הכנת קישור"
+                  : panel === "send"
+                    ? "אישור ושליחה"
+                    : panel === "rate"
+                      ? "שמירת הדירוג"
+                      : tool && panel === "calculate"
+                        ? "חישוב"
+                        : labels[panel]}
+            </button>
+            {panel === "share" && available.includes("send") && (
+              <button onClick={() => setPanel("send")}>
+                שליחה ללומד עם קוד קבלה
+              </button>
+            )}
+          </>
+        )}
+      </dialog>
       <div className="learn-result" aria-live="polite">
         {confirmSend && (
           <div>
@@ -434,7 +608,7 @@ export function ResourceActions({
         ref={modal}
         className="learn-auth"
         onCancel={dismiss}
-        aria-labelledby="learn-auth-title"
+        aria-labelledby={componentId + "-auth"}
       >
         <button
           className="learn-close"
@@ -445,7 +619,7 @@ export function ResourceActions({
           ×
         </button>
         <img src="/icons/icon.svg" width="46" height="46" alt="KitaAlef" />
-        <h2 id="learn-auth-title">
+        <h2 id={componentId + "-auth"}>
           {pending ? labels[pending.action] : "כניסה"} · {title}
         </h2>
         <p>

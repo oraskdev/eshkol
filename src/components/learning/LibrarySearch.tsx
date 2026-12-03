@@ -1,0 +1,126 @@
+import Link from "next/link";
+import { resources } from "@/lib/learning/catalog";
+import { instruments } from "@/lib/learning/tool-catalog";
+import { worksheets } from "@/lib/learning/worksheet-catalog";
+import { puzzleIndex } from "@/lib/learning/puzzle-index";
+import { normalizeSearch } from "@/lib/learning/search";
+
+type Entry = {
+  url: string;
+  title: string;
+  intro: string;
+  subject: string;
+  band: string;
+  kind: string;
+  level: string;
+};
+const entries: Entry[] = [
+  ...resources.map((r) => ({
+    ...r,
+    url: "/learn/" + r.slug,
+    kind: "יחידת למידה",
+    level: "",
+  })),
+  ...worksheets.map((w) => ({
+    ...w,
+    url: "/worksheets/" + w.slug,
+    subject: resources.find((r) => r.slug === w.topic)!.subject,
+    kind: "דף עבודה",
+  })),
+  ...instruments.map((t) => ({
+    url: "/tools/" + t.slug,
+    title: t.title,
+    intro: t.description,
+    subject: t.group,
+    kind: "מחשבון",
+    band: t.group === "סטודנטים" ? "אקדמיה" : "",
+    level: "",
+  })),
+  ...puzzleIndex.map(([slug, title, intro, subject]) => ({
+    url: "/games/" + slug,
+    title,
+    intro,
+    subject,
+    kind: "משחק",
+    band: "",
+    level: "",
+  })),
+];
+export function LibrarySearch({
+  filters,
+}: {
+  filters: Record<string, string>;
+}) {
+  const value = (key: string) =>
+    typeof filters[key] === "string" ? filters[key].slice(0, 100) : "";
+  const keys = ["band", "subject", "kind", "level"] as const;
+  const labels = {
+    band: "גיל או שכבה",
+    subject: "מקצוע",
+    kind: "סוג הפעילות",
+    level: "רמת התרגול",
+  };
+  const q = value("q"),
+    terms = normalizeSearch(q).split(" ").filter(Boolean);
+  const list = entries.filter(
+    (row) =>
+      keys.every((key) => !value(key) || row[key] === value(key)) &&
+      terms.every((term) =>
+        normalizeSearch(
+          [row.title, row.intro, row.subject, row.band, row.kind].join(" "),
+        ).includes(term),
+      ),
+  );
+  return (
+    <>
+      <form action="/learn" className="library-filter">
+        <label>
+          חיפוש
+          <input
+            id="catalog-search"
+            name="q"
+            defaultValue={q}
+            placeholder="למשל חציון או רגשות"
+            maxLength={100}
+          />
+        </label>
+        {keys.map((key) => (
+          <label key={key}>
+            {labels[key]}
+            <select name={key} defaultValue={value(key)}>
+              <option value="">הכול</option>
+              {Array.from(
+                new Set(entries.map((e) => e[key]).filter(Boolean)),
+              ).map((v) => (
+                <option key={v}>{v}</option>
+              ))}
+            </select>
+          </label>
+        ))}
+        <button>חיפוש</button>
+      </form>
+      {(terms.length > 0 || keys.some((k) => value(k))) && (
+        <p>
+          {list.length} תוצאות · <Link href="/learn">איפוס המסננים</Link>
+        </p>
+      )}
+      {!list.length && (
+        <p>
+          נסו להסיר את רמת הקושי או לחפש נושא קצר כמו ״מספרים״. רמת קושי מופיעה
+          בדפים שעברו סיווג.
+        </p>
+      )}
+      <div className="resource-grid">
+        {list.map((r) => (
+          <Link key={r.url} href={r.url}>
+            <small>
+              {[r.kind, r.subject, r.band, r.level].filter(Boolean).join(" · ")}
+            </small>
+            <strong>{r.title}</strong>
+            <p>{r.intro}</p>
+          </Link>
+        ))}
+      </div>
+    </>
+  );
+}
