@@ -4,6 +4,7 @@ import { SiteFrame } from "@/components/marketing/SiteFrame";
 import { ResourceActions } from "@/components/learning/ResourceActions";
 import { actions, findResource } from "@/lib/learning/catalog";
 import { publicMetadata, SITE } from "@/lib/public-site";
+import { worksheets } from "@/lib/learning/worksheet-catalog";
 import { prisma } from "@/lib/db";
 type Props = { params: Promise<{ slug: string }> };
 export async function generateMetadata({ params }: Props) {
@@ -18,6 +19,7 @@ export async function generateMetadata({ params }: Props) {
 export default async function ResourcePage({ params }: Props) {
   const r = findResource((await params).slug);
   if (!r) notFound();
+  const relatedSheets = worksheets.filter((w) => w.topic === r.slug);
   const ratings = await prisma.learningItem.aggregate({
     where: { slug: r.slug, rating: { not: null } },
     _avg: { rating: true },
@@ -48,6 +50,12 @@ export default async function ResourcePage({ params }: Props) {
         </p>
         <h1>{r.title}</h1>
         <p>{r.intro}</p>
+        {r.method && (
+          <section>
+            <h2>דרך עבודה</h2>
+            <p>{r.method}</p>
+          </section>
+        )}
         <section id="example" className="resource-preview">
           <h2>דוגמה מתוך הפעילות</h2>
           <p>{r.example}</p>
@@ -62,6 +70,12 @@ export default async function ResourcePage({ params }: Props) {
               ")"
             : "טרם התקבלו דירוגים"}
         </p>
+        {r.pitfall && (
+          <section>
+            <h2>נקודה לבדיקה</h2>
+            <p>{r.pitfall}</p>
+          </section>
+        )}
         <ResourceActions
           slug={r.slug}
           title={r.title}
@@ -72,6 +86,18 @@ export default async function ResourcePage({ params }: Props) {
               (a !== "calculate" || r.slug === "weighted-grade"),
           )}
         />
+        {relatedSheets.length > 0 && (
+          <section>
+            <h2>תרגול על דף</h2>
+            <ul>
+              {relatedSheets.map((w) => (
+                <li key={w.slug}>
+                  <Link href={"/worksheets/" + w.slug}>{w.title}</Link>
+                </li>
+              ))}
+            </ul>
+          </section>
+        )}
         <p>
           <Link href={"/learn?subject=" + encodeURIComponent(r.subject)}>
             עוד פעילויות בתחום {r.subject} ←

@@ -56,10 +56,11 @@ function responses(tag = s.repo, article = release) {
     );
   });
 }
-it("validates 250 independently authored guides, their targets and unique worked sections", () => {
+it("validates the independently authored guides, their targets and unique worked sections", () => {
   const guides = readCatalog();
-  expect(guides).toHaveLength(250);
-  expect(new Set(guides.map((r) => r.sections[1].text)).size).toBe(250);
+  expect(guides.map(g => g.slug)).toEqual(expect.arrayContaining(["class-committee-activity-brief","exit-slip"]));
+  expect(guides.length).toBeGreaterThanOrEqual(251);
+  expect(new Set(guides.map((r) => r.sections[1].text)).size).toBe(guides.length);
 });
 it("retains a public request and excludes private and external return locations", () => {
   const intent = {
@@ -136,7 +137,7 @@ it("publishes one validated queued guide per day across competing workers", asyn
   const { publishDailyGuide } = await import("../scripts/editorial/upcoming");
   const { upcomingRows } = await import("../scripts/editorial/catalog");
   const slugs = upcomingRows().map((row) => row.slug);
-  expect(readCatalog(true)).toHaveLength(250 + slugs.length);
+  expect(readCatalog(true)).toHaveLength(readCatalog().length + slugs.length);
   await db.publication.deleteMany({ where: { slug: { in: slugs } } });
   try {
     const when = new Date("2030-04-09T07:00:00Z");

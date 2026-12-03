@@ -1,0 +1,108 @@
+import { afterEach, expect, it, vi } from "vitest";
+import { PUBLIC_PATHS } from "../src/lib/public-site";
+import { prisma } from "../src/lib/db";
+import {
+  indexXML,
+  mapXML,
+  sitemapFiles,
+  sitemapPageSize,
+} from "../src/lib/editorial/feeds";
+afterEach(() => vi.restoreAllMocks());
+it("retains existing filenames and creates an ordinary child only across the size boundary", () => {
+  for (const count of [0, 1, sitemapPageSize]) {
+    expect(sitemapFiles({ magazine: count })).toContain("magazine");
+    expect(sitemapFiles({ magazine: count })).not.toContain("magazine-2");
+  }
+  expect(
+    sitemapFiles({
+      news: sitemapPageSize + 1,
+      magazine: 2 * sitemapPageSize + 1,
+    }),
+  ).toEqual(
+    expect.arrayContaining([
+      "news-2",
+      "magazine-2",
+      "magazine-3",
+      "recent-news",
+    ]),
+  );
+});
+it("uses the published inventory in the index and serves a disjoint, ordered overflow page", async () => {
+  vi.spyOn(prisma.publication, "groupBy").mockResolvedValue([
+    { channel: "magazine", _count: { _all: sitemapPageSize + 1 } },
+  ] as never);
+  const now = new Date("2026-12-03T10:00:00Z");
+  expect(await (await indexXML(now)).text()).toContain(
+    "/sitemaps/magazine-2.xml",
+  );
+  const lookup = vi
+    .spyOn(prisma.publication, "findMany")
+    .mockResolvedValue([
+      {
+        slug: "overflow-guide",
+        channel: "magazine",
+        title: "Guide",
+        publishedAt: now,
+        updatedAt: now,
+      },
+    ] as never);
+  expect(await (await mapXML("magazine-2", now)).text()).toContain(
+    "/magazine/overflow-guide",
+  );
+  expect(lookup.mock.calls[0][0]).toMatchObject({
+    where: {
+      channel: "magazine",
+      status: "PUBLISHED",
+      publishedAt: { lte: now },
+    },
+    skip: sitemapPageSize,
+    take: sitemapPageSize,
+    orderBy: [{ slug: "asc" }],
+  });
+  lookup.mockResolvedValue([]);
+  expect((await mapXML("magazine-3", now)).status).toBe(404);
+  for (const file of [
+    "news-1",
+    "news-02",
+    "recent-news-2",
+    "unknown",
+    "site-2",
+  ])
+    expect((await mapXML(file, now)).status).toBe(404);
+});
+it("assigns each static canonical to one ordinary child and repeats only recent archive news", async () => {
+  const dated = new Date("2026-12-03T10:00:00Z");
+  const lookup = vi
+    .spyOn(prisma.publication, "findMany")
+    .mockResolvedValue([
+      {
+        slug: "news-example",
+        channel: "news",
+        title: "A & B",
+        publishedAt: dated,
+        updatedAt: dated,
+      },
+    ] as never);
+  const files = sitemapFiles({}).filter(
+    (m) => !["magazine", "news", "recent-news"].includes(m),
+  );
+  const xml = await Promise.all(
+    files.map(async (name) => (await mapXML(name)).text()),
+  );
+  const actual = xml.flatMap((x) =>
+    Array.from(
+      x.matchAll(/<loc>https:\/\/kitaalef\.com([^<]+)<\/loc>/g),
+      (m) => m[1],
+    ),
+  );
+  expect(actual.sort()).toEqual([...PUBLIC_PATHS].sort());
+  expect(new Set(actual).size).toBe(actual.length);
+  const recent = await (await mapXML("recent-news", dated)).text();
+  expect(recent).toContain("A &amp; B");
+  expect(lookup.mock.calls.at(-1)?.[0]).toMatchObject({
+    take: 1000,
+    where: {
+      publishedAt: { gte: new Date(+dated - 48 * 3600000), lte: dated },
+    },
+  });
+});

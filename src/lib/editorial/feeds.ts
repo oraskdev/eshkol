@@ -62,8 +62,72 @@ export function sitemapGroup(path: string) {
   if (path.startsWith("/worksheets/")) return "worksheets";
   return groupedHubs[path] ?? "site";
 }
-export async function mapXML(map: string, now = new Date()) {
-  if (!maps.includes(map)) return new Response(null, { status: 404 });
+// Even a full shard of our bounded, ASCII canonical slugs stays below 50 MiB.
+export const sitemapPageSize = 50000;
+const recentLimit = 1000;
+function publicGroups() {
+  const grouped = new Map<string, string[]>();
+  for (const path of PUBLIC_PATHS) {
+    const key = sitemapGroup(path);
+    const group = grouped.get(key) ?? [];
+    group.push(path);
+    grouped.set(key, group);
+  }
+  return grouped;
+}
+export function sitemapFiles(counts: Record<string, number>) {
+  return maps.flatMap((name) => {
+    const pages =
+      name === "recent-news"
+        ? 1
+        : Math.max(1, Math.ceil((counts[name] ?? 0) / sitemapPageSize));
+    return Array.from({ length: pages }, (_, i) =>
+      i ? name + "-" + (i + 1) : name,
+    );
+  });
+}
+export async function indexXML(now = new Date()) {
+  const counts: Record<string, number> = Object.fromEntries(
+    [...publicGroups()].map(([name, paths]) => [name, paths.length]),
+  );
+  const publications = await prisma.publication.groupBy({
+    by: ["channel"],
+    where: {
+      channel: { in: ["magazine", "news"] },
+      status: "PUBLISHED",
+      publishedAt: { lte: now },
+    },
+    _count: { _all: true },
+  });
+  for (const r of publications) counts[r.channel] = r._count._all;
+  return respondXML(
+    '<sitemapindex xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">' +
+      sitemapFiles(counts)
+        .map(
+          (name) =>
+            "<sitemap><loc>" +
+            SITE +
+            "/sitemaps/" +
+            name +
+            ".xml</loc></sitemap>",
+        )
+        .join("") +
+      "</sitemapindex>",
+  );
+}
+export async function mapXML(file: string, now = new Date()) {
+  const match = /^([a-z]+(?:-[a-z]+)*)(?:-([1-9][0-9]{0,4}))?$/.exec(file);
+  if (
+    !match ||
+    !maps.includes(match[1]) ||
+    match[2] === "1" ||
+    (match[1] === "recent-news" && match[2])
+  )
+    return new Response(null, { status: 404 });
+  const map = match[1],
+    page = Number(match[2] ?? 1);
+  const offset = (page - 1) * sitemapPageSize;
+  if (offset > 2147483647) return new Response(null, { status: 404 });
   const articles = ["magazine", "news", "recent-news"].includes(map);
   let content = "";
   if (articles) {
@@ -77,8 +141,11 @@ export async function mapXML(map: string, now = new Date()) {
             ...(recent ? { gte: new Date(+now - 48 * 3600000) } : {}),
           },
         },
-        orderBy: { publishedAt: "desc" },
-        take: recent ? 1000 : 50000,
+        orderBy: recent
+          ? [{ publishedAt: "desc" }, { slug: "asc" }]
+          : [{ slug: "asc" }],
+        skip: offset,
+        take: recent ? recentLimit : sitemapPageSize,
         select: {
           channel: true,
           slug: true,
@@ -95,7 +162,7 @@ export async function mapXML(map: string, now = new Date()) {
           "/" +
           r.channel +
           "/" +
-          r.slug +
+          xml(r.slug) +
           "</loc><lastmod>" +
           r.updatedAt.toISOString() +
           "</lastmod>" +
@@ -110,9 +177,11 @@ export async function mapXML(map: string, now = new Date()) {
       )
       .join("");
   } else
-    content = PUBLIC_PATHS.filter((p) => sitemapGroup(p) === map)
-      .map((p) => "<url><loc>" + SITE + p + "</loc></url>")
+    content = (publicGroups().get(map) ?? [])
+      .slice(offset, offset + sitemapPageSize)
+      .map((p) => "<url><loc>" + xml(SITE + p) + "</loc></url>")
       .join("");
+  if (page > 1 && !content) return new Response(null, { status: 404 });
   return respondXML(
     '<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">' +
       content +

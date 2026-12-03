@@ -2,6 +2,7 @@
 from concurrent.futures import ThreadPoolExecutor
 from collections import Counter
 from html.parser import HTMLParser
+import re
 import hashlib
 import json
 import os
@@ -95,8 +96,8 @@ def main():
     assert SITE + "/sitemaps/magazine.xml" in maps
     robots = RobotFileParser()
     robots.parse(fetch("/robots.txt").splitlines())
-    guides = ET.fromstring(fetch("/sitemaps/magazine.xml"))
-    urls = [x.text for x in guides.findall("s:url/s:loc", NS)]
+    urls = [x.text for address in maps if re.fullmatch(r"/sitemaps/magazine(?:-[0-9]+)?\.xml", urlsplit(address).path)
+            for x in ET.fromstring(fetch(urlsplit(address).path)).findall("s:url/s:loc", NS)]
     assert len(set(urls)) == len(urls) and len(urls) >= 250
     assert all(robots.can_fetch("Googlebot", url) and robots.can_fetch("bingbot", url) for url in urls)
     with ThreadPoolExecutor(max_workers=3) as pool:

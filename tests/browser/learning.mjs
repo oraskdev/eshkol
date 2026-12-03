@@ -138,7 +138,7 @@ try {
     ].map((m) => new URL(m[1]).pathname);
   const maps = await locations("/sitemap.xml"),
     paths = new Set((await Promise.all(maps.map(locations))).flat());
-  const magazine = await locations("/sitemaps/magazine.xml");
+  const magazine = (await Promise.all(maps.filter(path=>/^\/sitemaps\/magazine(?:-[0-9]+)?\.xml$/.test(path)).map(locations))).flat();
   assert.ok(magazine.length >= 250);
   assert.equal(
     magazine.length,

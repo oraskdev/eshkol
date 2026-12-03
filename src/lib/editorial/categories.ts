@@ -1,6 +1,6 @@
 export const categories = {
   kindergarten: ["הגן והגיל הרך", 40, "garden-week"],
-  parents: ["הורים ומשפחה", 35, "study-plan"],
+  parents: ["הורים ומשפחה", 36, "study-plan"],
   teachers: ["הוראה בכיתה", 30, "digital-source"],
   elementary: ["בית הספר היסודי", 25, "number-bonds"],
   secondary: ["חטיבה ותיכון", 25, "linear-equations"],

@@ -23,6 +23,7 @@ export function SiteFrame({ children }: { children: React.ReactNode }) {
         <Link id="contact-entry" href="/custom-apps#contact">
           אפליקציות לכיתות ולגנים
         </Link>
+        <Link href="/cookies">מדיניות עוגיות</Link>
         <CookieSettingsButton />
         <Link href="/accessibility">הצהרת נגישות</Link>
         <Link href="/login">כניסה לכיתה הפרטית</Link>
