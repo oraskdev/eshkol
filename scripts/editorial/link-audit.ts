@@ -34,7 +34,10 @@ export async function auditPublicLinks(db: PrismaClient, now = new Date()) {
       )
         throw Error("HTTP " + res.status);
       const html = await res.text();
-      if (!html.includes('rel="canonical" href="' + url + '"'))
+      if (
+        !html.includes('rel="canonical" href="' + url + '"') &&
+        !(path === "/" && html.includes('rel="canonical" href="' + SITE + '"'))
+      )
         throw Error("canonical");
     } catch {
       failures.push(path);
