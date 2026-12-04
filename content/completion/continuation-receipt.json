@@ -1,31 +1,31 @@
 {
-  "asOf": "2026-12-04T05:52:06.717Z",
-  "release": "8e0172c584755414b085bad55b11710b069f03f1",
-  "newsCycle": "2026-12-04T05:51:52.260Z",
-  "sourceCount": 113,
+  "asOf": "2026-12-04T08:22:54.213950+00:00",
+  "release": "0aa9668d12d1fd9c50bc8ef8675d21edfaff754b",
+  "newsCycle": "2026-12-04T08:20:37.866Z",
+  "sourceCount": 114,
   "catalogue": {
     "guides": 500,
-    "lessons": 396,
-    "worksheets": 678,
-    "games": 31,
+    "lessons": 401,
+    "worksheets": 698,
     "toolsAndGames": 101,
+    "games": 31,
     "calendarPages": 100,
     "institutions": 56,
-    "healthyNewsSources": 113,
-    "publicPagesExcludingNews": 1794,
+    "healthyNewsSources": 114,
+    "publicPagesExcludingNews": 1819,
     "reviewedIntents": 824,
     "reviewedPhrases": 4739
   },
   "remaining": {
     "guides": 0,
-    "lessons": 104,
-    "worksheets": 322,
+    "lessons": 99,
+    "worksheets": 302,
     "toolsAndGames": 0,
     "games": 0,
     "calendarPages": 0,
     "institutions": 0,
     "healthyNewsSources": 0,
-    "publicPagesExcludingNews": 406,
+    "publicPagesExcludingNews": 381,
     "reviewedIntents": 0,
     "reviewedPhrases": 0
   },
@@ -69,7 +69,8 @@
     "content/completion/economics-production.json",
     "content/completion/measurement-production.json",
     "content/completion/teacher-news-production.json",
-    "content/completion/learning-home-release.json"
+    "content/completion/learning-home-release.json",
+    "content/completion/language-music-live.json"
   ],
   "editorialMeteredUsd": 10.075326,
   "unsettledReservationsUsd": 0.381166,
@@ -85,10 +86,10 @@
     "resetsAt": "2026-12-05T00:00:00.000Z"
   },
   "sincePreviousObserved": {
-    "previousAsOf": "2026-12-04T04:44:06.971Z",
-    "lessons": 12,
-    "worksheets": 36,
-    "qualifyingPublicPages": 48
+    "previousAsOf": "2026-12-04T08:06:14.323Z",
+    "lessons": 5,
+    "worksheets": 20,
+    "qualifyingPublicPages": 25
   },
   "next": "The authorized Render worker resumes paid acquisition under the same UTC/campaign ceilings. For an included editorial run, reconcile each canonical and the remote refs first. Prioritize distinct new worksheets with independently solved answers and cite primary sources. Count releases only after live HTTP and concrete PDF evidence.",
   "supervisedWorker": "Render service srv-dc66j0tg1s2s73fa8hf0",

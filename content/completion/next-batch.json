@@ -49,18 +49,18 @@
     "dailyCapUsd": 8,
     "basis": "Separate editorial reservations, metered input/output and unconfirmed obligations are reported at receipt time."
   },
-  "asOf": "2026-12-04T05:54:38.397162+00:00",
-  "release": "8e0172c584755414b085bad55b11710b069f03f1",
+  "asOf": "2026-12-04T08:22:54.213950+00:00",
+  "release": "0aa9668d12d1fd9c50bc8ef8675d21edfaff754b",
   "verifiedRemaining": {
     "guides": 0,
-    "lessons": 104,
-    "worksheets": 322,
+    "lessons": 99,
+    "worksheets": 302,
     "toolsAndGames": 0,
     "games": 0,
     "calendarPages": 0,
     "institutions": 0,
     "healthyNewsSources": 0,
-    "publicPagesExcludingNews": 406,
+    "publicPagesExcludingNews": 381,
     "reviewedIntents": 0,
     "reviewedPhrases": 0
   },
@@ -68,48 +68,49 @@
     "priority": "Independent standalone worksheet writing and checked answers, then original lessons",
     "selection": "Select three unrelated teaching decisions from the outstanding curriculum. Compare canonical previews and all corresponding worksheet siblings, including remote work. Prefer an underserved age and subject. Include useful printable instructions, original cases, independently solve every answer, render real PDFs, check protected delivery and verify live URL membership.",
     "research": [
-      "English as an additional language: audience-appropriate writing for a real-world purpose",
-      "Interpreting contemporary Israeli educational and academic primary sources",
-      "Reading and debugging worked examples outside routine number substitution"
+      "Grade-specific Hebrew grammar and English reading backed by the supplied search groups",
+      "Data and science literacy beyond audio byte counts and RGB raster layouts"
     ],
     "previouslyHeld": "Israeli notices from Shenkar and Al-Qasemi remain subject to renewed publisher-side evidence. Do not override the rights, feed, date or personal-data checks.",
     "paid": "The daily window resets at 2026-12-05T00:00:00.000Z. Keep the $8 daily and $35 campaign ceilings.",
     "proposedObjectives": [
       {
-        "proposedLesson": "compare-partitive-measures",
-        "audience": "Upper primary English",
-        "decision": "Decide whether a classroom order is asking for a material or a count of its containers. Contrast some paper, sheets of paper and a paper about ecology. Verify countability and select contexts in a primary grammar source.",
+        "proposedLesson": "grade-three-hebrew-noun-in-sentence",
+        "candidateIntent": "KW0081",
+        "audience": "כיתה ג׳",
+        "decision": "Check the existing Hebrew noun catalog and all keyword variants. If no resource fits, teach how to decide whether a word names an entity in an actual sentence, including nouns without an easily pictured object. Check a primary Hebrew reference and the grade before mapping.",
         "proposedPapers": [
-          "Correct the misread art supply order",
-          "Reconciling a cupboard inventory with a recipe",
-          "Resolve two meanings of paper in a school newsletter"
+          "Identify a lost object from a sentence of clues",
+          "Distinguish a noun from a nearby action in a school notice",
+          "Write a caption that replaces an imprecise noun and explain the change"
         ]
       },
       {
-        "proposedLesson": "oral-history-event-before-reference",
-        "audience": "Secondary humanities and English",
-        "decision": "Choose between past simple and past perfect when a recollection shifts the reference point. Keep interview quotations fictional and identify the time markers.",
+        "proposedLesson": "grade-four-english-read-for-evidence",
+        "candidateIntent": "KW0115",
+        "audience": "כיתה ד׳",
+        "decision": "Write a new age-appropriate short English story with a concrete reading objective. Support answers from lines of the story, including one question the story cannot answer. Review the group and all variants before any mapping.",
         "proposedPapers": [
-          "Rebuild the order of three events in a rehearsal interview",
-          "Edit a museum audio script so the time shift is clear",
-          "Compare two explanations with different reference events"
+          "Trace who carried each object in a library story",
+          "Find the sentence that changes a garden plan",
+          "Choose and justify a title for an original short letter"
         ]
       },
       {
-        "proposedLesson": "music-ostinato-accompaniment",
-        "audience": "Kindergarten and primary educators",
-        "decision": "Separate a repeating accompaniment from a variable call, then preserve its pattern through a rest. Check for overlap with rest-keeps-pulse and rhythm-phase before writing.",
+        "proposedLesson": "folded-map-grid-reference",
+        "audience": "יסודי",
+        "decision": "Compare existing grid, shadow, map-scale and coordinate-reflection resources first. If distinct, teach the difference between naming a map cell and locating a grid intersection, with a printable labelled map and checked directions.",
         "proposedPapers": [
-          "Restore a missing accompaniment measure",
-          "Match a changing melody to a repeating accompaniment",
-          "Use a rest card without restarting the sequence"
+          "Choose the correct cell address in a school plan",
+          "Distinguish a junction from a cell in a route description",
+          "Locate and correct a transposed row-column reference"
         ]
       }
     ],
     "previousReleasedEvidence": [
-      "content/completion/learning-home-release.json",
-      "content/completion/curriculum-49-live.json",
-      "content/completion/curriculum-49-print.json"
+      "content/completion/language-music-live.json",
+      "content/completion/language-music-print.json",
+      "content/completion/language-music-editorial.json"
     ]
   }
 }
