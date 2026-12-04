@@ -66,6 +66,7 @@ const blind = z.object({
   explanation: field(40, 1800),
 });
 type Brief = {
+  sourceGuide?: { slug: string; title: string; version: string };
   slug: string;
   title: string;
   fact: string;
@@ -753,6 +754,7 @@ export async function learningCycle(
       slug: b.slug,
       subject: b.subject,
       band: b.band,
+      ...(b.sourceGuide ? { sourceGuide: b.sourceGuide } : {}),
       centers,
     };
     const sheets = eligible.map((s) => ({

@@ -69,6 +69,7 @@ export const centers = {
 } as const;
 export type Center = keyof typeof centers;
 export type Resource = {
+  sourceGuide?: { slug: string; title: string; version: string };
   slug: string;
   title: string;
   subject: string;
@@ -385,15 +386,23 @@ const catalogue: Resource[] = [
     ["students", "bagrut"],
   ),
 ];
-const additions: Record<string, { method: string; pitfall: string }> = sequences;
+const additions: Record<string, { method: string; pitfall: string }> =
+  sequences;
 export const resources = catalogue.map((lesson) => {
   const sequence = additions[lesson.slug];
   if (!sequence) return lesson;
-  return { ...lesson, method: lesson.method ?? sequence.method, pitfall: lesson.pitfall ?? sequence.pitfall };
+  return {
+    ...lesson,
+    method: lesson.method ?? sequence.method,
+    pitfall: lesson.pitfall ?? sequence.pitfall,
+  };
 });
 export const allResources = () => resources.concat(editorialPublic().lessons);
 export function findResource(slug: unknown) {
-  return resources.find((r) => r.slug === slug) ?? editorialPublic().lessons.find((r)=>r.slug===slug);
+  return (
+    resources.find((r) => r.slug === slug) ??
+    editorialPublic().lessons.find((r) => r.slug === slug)
+  );
 }
 export const actions = [
   "account",

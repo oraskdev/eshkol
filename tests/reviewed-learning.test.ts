@@ -224,3 +224,62 @@ it("ties an arithmetic audit to the exact published questions and answer explana
     }),
   ).not.toBe(historicalCheckKey(p));
 });
+
+it("prints the same labelled alternatives seen by the blind solver and rejects an unsupported quotation", async () => {
+  const { prepareAuthoredPaper } = await import(
+    "../scripts/editorial/print-author"
+  );
+  const why =
+    "אפשר להסיק את התשובה ישירות מתוך המספרים והפרטים שמופיעים בדף העבודה.";
+  const source = {
+    title: "בודקים הזמנה לשיעור",
+    intro: "תרגיל עצמאי שבו בודקים שלושה פרטים בהזמנה שהכינה קבוצת הלימוד.",
+    method:
+      "בהזמנה כתוב ״באולם המזרחי״. בארבע השורות הראשונות יש שלושה כיסאות בכל שורה. הקבוצה תיפגש במקום הרשום.",
+    tasks: [
+      {
+        kind: "number",
+        stem: "כמה כיסאות נמצאים בארבע השורות יחד?",
+        a: "",
+        b: "",
+        c: "",
+        answer: "12",
+        why,
+      },
+      {
+        kind: "choice",
+        stem: "איזה פרט מאפשר להגיע לחדר שהוזמן?",
+        a: "מספר הכיסאות",
+        b: "שם האולם",
+        c: "צבע החלון",
+        answer: "B",
+        why,
+      },
+      {
+        kind: "quotation",
+        stem: "באיזה ביטוי מציינים בהזמנה את המקום?",
+        a: "",
+        b: "",
+        c: "",
+        answer: "באולם המזרחי",
+        why,
+      },
+    ],
+  };
+  const paper = prepareAuthoredPaper(source);
+  expect(paper.tasks[1]).toMatchObject({
+    answer: "ב",
+    prompt: expect.stringContaining("ב. שם האולם"),
+  });
+  expect(paper.tasks[2].prompt).toContain("העתיקו");
+  expect(() =>
+    prepareAuthoredPaper({
+      ...source,
+      tasks: [
+        source.tasks[0],
+        source.tasks[1],
+        { ...source.tasks[2], answer: "בתחנה" },
+      ],
+    }),
+  ).toThrow("missing");
+});

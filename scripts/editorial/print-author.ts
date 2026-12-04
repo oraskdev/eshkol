@@ -1,4 +1,8 @@
-import { numericInstructions, verifiedCalculation } from "./numeric-proof";
+import {
+  isNumericAnswer,
+  numericInstructions,
+  verifiedCalculation,
+} from "./numeric-proof";
 import { createHash } from "node:crypto";
 import type { PrismaClient } from "@prisma/client";
 import { z } from "zod";
@@ -41,6 +45,76 @@ export const paperFormat = object({
     items: object({ prompt: str, answer: str, why: str }),
   },
 });
+const responseForm = z.enum(["number", "choice", "quotation"]);
+const taskInput = z.object({
+  kind: responseForm,
+  stem: z.string().trim().min(12).max(285),
+  a: z.string().max(75),
+  b: z.string().max(75),
+  c: z.string().max(75),
+  answer: z.string().trim().min(1).max(70),
+  why: z.string().trim().min(18).max(450),
+});
+const authorForm = object({
+  title: str,
+  intro: str,
+  method: str,
+  tasks: {
+    type: "array",
+    items: object({
+      kind: { type: "string", enum: responseForm.options },
+      stem: str,
+      a: str,
+      b: str,
+      c: str,
+      answer: str,
+      why: str,
+    }),
+  },
+});
+export function prepareAuthoredPaper(raw: unknown) {
+  const d = z
+    .object({
+      title: z.string(),
+      intro: z.string(),
+      method: z.string(),
+      tasks: z.array(taskInput).length(3),
+    })
+    .parse(raw);
+  const tasks = d.tasks.map((t) => {
+    if (t.kind === "choice") {
+      const options = [t.a, t.b, t.c].map((a) => a.trim()),
+        slot = ["A", "B", "C"].indexOf(t.answer);
+      if (
+        slot < 0 ||
+        options.some((o) => !o) ||
+        new Set(options.map(norm)).size !== 3
+      )
+        throw Error("Invalid printed choice set");
+      const labels = ["א", "ב", "ג"];
+      return {
+        prompt:
+          t.stem +
+          " " +
+          options.map((o, i) => labels[i] + ". " + o).join(" · ") +
+          " (כתבו אות אחת)",
+        answer: labels[slot],
+        why: t.why,
+      };
+    }
+    if (t.kind === "number" && !isNumericAnswer(t.answer))
+      throw Error("Numeric paper task needs a finite numeric key");
+    if (
+      t.kind === "quotation" &&
+      ![d.method, t.stem].some((s) => s.includes(t.answer))
+    )
+      throw Error("Quoted paper answer is missing from the printed material");
+    const format =
+      t.kind === "number" ? " (כתבו מספר)" : " (העתיקו את הביטוי המדויק)";
+    return { prompt: t.stem + format, answer: t.answer, why: t.why };
+  });
+  return worksheetDraft.parse({ ...d, tasks });
+}
 const verdict = z.object({
   ready: z.boolean(),
   distinct: z.boolean(),
@@ -261,12 +335,13 @@ export async function printCycle(db: PrismaClient) {
         where: { key },
         select: { draft: true, feedback: true },
       }));
-    const paper = worksheetDraft.parse(
+    const paper = prepareAuthoredPaper(
       await writeJson(
         db,
         key,
         old?.state === "REVISE" ? "author-revision" : "author",
-        directions,
+        directions +
+          " The transport format for each task is {kind,stem,a,b,c,answer,why}. The platform formats the learner-facing response instruction and appends the available choices. Write a meaningful original stem, without option labels or a repeated answer-format instruction. Use kind=number with a numerical answer (including fraction or decimal), or kind=quotation with an exact phrase printed in the method/stem, and give empty strings for a,b,c in both cases. For kind=choice supply three distinct topic-specific plausible options in fields a,b,c, and the correct uppercase letter A, B or C in answer. Leave space to explain or sketch reasoning as appropriate. The complete prompt including the three options must fit 330 Hebrew characters: keep choices short. Vary how pupils use evidence across the three problems. Avoid three interchangeable multiple-choice questions.",
         JSON.stringify({
           lesson,
           objective,
@@ -276,8 +351,8 @@ export async function printCycle(db: PrismaClient) {
           instructionsForRevision:
             "Correct every identified defect in the supplied earlier draft. Vary the task only if its premise cannot be repaired.",
         }),
-        2700,
-        paperFormat,
+        2750,
+        authorForm,
       ),
     );
     await db.editorialLearningDraft.upsert({
