@@ -1,0 +1,41 @@
+{
+  "checked": "2026-12-04T02:15:51.528536+00:00",
+  "release": "a87e6d4c1f919fae5992ed39ae5b54060a09c492",
+  "production": [
+    {
+      "url": "https://kitaalef.com/games/garden-memory-pairs",
+      "heading": "זוגות בגן: מה מסתתר ליד החלון?",
+      "http": 200
+    },
+    {
+      "url": "https://kitaalef.com/learn/memory-board-evidence",
+      "heading": "משחק זיכרון לגן: איך בוחרים קלף לפי מה שכבר ראינו?",
+      "http": 200
+    },
+    {
+      "url": "https://kitaalef.com/learn/analogy-direction-test",
+      "heading": "אנלוגיות מילוליות: בונים משפט יחס ובודקים את כיוונו",
+      "http": 200
+    },
+    {
+      "url": "https://kitaalef.com/worksheets/memory-turn-map",
+      "heading": "מפת התורות: איזה קלף כדאי לפתוח עכשיו?",
+      "http": 200
+    },
+    {
+      "url": "https://kitaalef.com/worksheets/memory-hidden-swap",
+      "heading": "שני קלפים החליפו מקום: איזה רמז עדיין תקף?",
+      "http": 200
+    },
+    {
+      "url": "https://kitaalef.com/worksheets/analogy-false-neighbor",
+      "heading": "מסיחים באנלוגיות: אותה סביבה, יחס אחר",
+      "http": 200
+    },
+    {
+      "url": "https://kitaalef.com/worksheets/analogy-build-countercase",
+      "heading": "מקרה נגד למשפט יחס רחב מדי",
+      "http": 200
+    }
+  ]
+}

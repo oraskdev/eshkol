@@ -60,6 +60,14 @@ export async function GET() {
       select: { finishedAt: true },
     }),
   ]);
+  const olderChecks = await prisma.editorialOpportunity.findMany({
+    where: {
+      cluster: "historical-numerical-review",
+      state: { in: ["HOLD", "REPAIR_PENDING", "REPAIRING", "EDITOR_REVIEW"] },
+    },
+    select: { source: true, state: true },
+    orderBy: { source: "asc" },
+  });
   const used = await prisma.editorialCharge.aggregate({
     _count: true,
     _sum: { billedMicros: true, inputTokens: true, outputTokens: true },
@@ -221,6 +229,13 @@ export async function GET() {
           updatedAt: r.updatedAt,
         })),
       },
+      additionalArithmeticChecks: olderChecks
+        .filter(
+          (row) =>
+            /^\/worksheets\/[a-z0-9-]+$/.test(row.source) &&
+            paths.has(row.source),
+        )
+        .map((row) => ({ canonical: row.source, stage: row.state })),
       spendingMode:
         "Separate editorial usage ledger with pre-request reservations and campaign and daily ceilings",
       editorialUnsettledReserveUsd: (pending._sum.reservedMicros ?? 0) / 1e6,

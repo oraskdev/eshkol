@@ -1,0 +1,83 @@
+[
+  {
+    "lesson": "kohelet-paired-infinitives",
+    "sheets": [
+      "kohelet-pair-boundaries",
+      "kohelet-text-or-clock"
+    ],
+    "reference": "קהלת ג׳, א׳, ד׳ וז׳",
+    "osis": [
+      "Eccl.3.1",
+      "Eccl.3.4",
+      "Eccl.3.7"
+    ],
+    "url": "https://github.com/openscriptures/morphhb/blob/db6c5c9b46b8f39346f10915ddb1a70dcd429901/wlc/Eccl.xml",
+    "source": "Westminster Leningrad Codex / Open Scriptures Hebrew Bible",
+    "licenseUrl": "https://github.com/openscriptures/morphhb/blob/db6c5c9b46b8f39346f10915ddb1a70dcd429901/README.md",
+    "license": "Public domain (WLC text only)",
+    "verifiedAt": "2026-12-04",
+    "passages": [
+      {
+        "id": "Eccl.3.1",
+        "text": "לכל זמן ועת לכל חפץ תחת השמים"
+      },
+      {
+        "id": "Eccl.3.4",
+        "text": "עת לבכות ועת לשחוק עת ספוד ועת רקוד"
+      },
+      {
+        "id": "Eccl.3.7",
+        "text": "עת לקרוע ועת לתפור עת לחשות ועת לדבר"
+      }
+    ]
+  },
+  {
+    "lesson": "ruth-intention-and-report",
+    "sheets": [
+      "ruth-three-voices",
+      "ruth-evidence-edit"
+    ],
+    "reference": "רות ב׳, ב׳ וי״ז",
+    "osis": [
+      "Ruth.2.2",
+      "Ruth.2.17"
+    ],
+    "url": "https://github.com/openscriptures/morphhb/blob/db6c5c9b46b8f39346f10915ddb1a70dcd429901/wlc/Ruth.xml",
+    "source": "Westminster Leningrad Codex / Open Scriptures Hebrew Bible",
+    "licenseUrl": "https://github.com/openscriptures/morphhb/blob/db6c5c9b46b8f39346f10915ddb1a70dcd429901/README.md",
+    "license": "Public domain (WLC text only)",
+    "verifiedAt": "2026-12-04",
+    "passages": [
+      {
+        "id": "Ruth.2.2",
+        "text": "ותאמר רות המואביה אל נעמי אלכה נא השדה ואלקטה בשבלים אחר אשר אמצא חן בעיניו ותאמר לה לכי בתי"
+      },
+      {
+        "id": "Ruth.2.17",
+        "text": "ותלקט בשדה עד הערב ותחבט את אשר לקטה ויהי כאיפה שערים"
+      }
+    ]
+  },
+  {
+    "lesson": "proverbs-two-clause-effect",
+    "sheets": [
+      "proverbs-columns",
+      "proverbs-transfer-test"
+    ],
+    "reference": "משלי ט״ו, א׳",
+    "osis": [
+      "Prov.15.1"
+    ],
+    "url": "https://github.com/openscriptures/morphhb/blob/db6c5c9b46b8f39346f10915ddb1a70dcd429901/wlc/Prov.xml",
+    "source": "Westminster Leningrad Codex / Open Scriptures Hebrew Bible",
+    "licenseUrl": "https://github.com/openscriptures/morphhb/blob/db6c5c9b46b8f39346f10915ddb1a70dcd429901/README.md",
+    "license": "Public domain (WLC text only)",
+    "verifiedAt": "2026-12-04",
+    "passages": [
+      {
+        "id": "Prov.15.1",
+        "text": "מענה רך ישיב חמה ודבר עצב יעלה אף"
+      }
+    ]
+  }
+]

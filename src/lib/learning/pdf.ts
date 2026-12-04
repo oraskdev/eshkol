@@ -1,5 +1,6 @@
 import "server-only";
 
+import { findTextSource } from "./text-source";
 import { worksheetTable } from "./worksheet-tables";
 import { trailIllustrations } from "./path-illustrations";
 import { findIndicatorSource } from "./indicator-source";
@@ -49,6 +50,10 @@ export async function worksheetPDF(
     },
   );
   const font = path.join(process.cwd(), "assets/learning/DejaVuSans.ttf");
+  const literary = findTextSource(
+    canonicalPath?.replace(/^\/worksheets\//, "") ?? r.slug,
+    r.subject,
+  );
   const source = findIndicatorSource(
     canonicalPath?.replace(/^\/worksheets\//, "") ?? r.slug,
   );
@@ -103,6 +108,25 @@ export async function worksheetPDF(
           122,
           771,
           { lineBreak: false, link: source.licenseUrl },
+        );
+    }
+    if (literary) {
+      pdf
+        .fontSize(9)
+        .fillColor("#342556")
+        .text(
+          "Open Scriptures Hebrew Bible / WLC · " + literary.osis.join(", "),
+          122,
+          732,
+          { lineBreak: false, link: literary.url },
+        );
+      pdf
+        .fontSize(8)
+        .text(
+          "Public domain Hebrew text; original learning activity by KitaAlef",
+          122,
+          771,
+          { lineBreak: false, link: literary.licenseUrl },
         );
     }
     pdf.image(qr, 48, 724, { width: 64 });
