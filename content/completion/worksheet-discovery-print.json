@@ -1,11 +1,11 @@
 {
-  "checkedAt": "2026-12-04T15:49:21.806Z",
+  "checkedAt": "2026-12-04T15:58:27.583Z",
   "scope": "Authenticated downloads on the isolated production build and synthetic local PostgreSQL. Public canonicals verified separately.",
   "rows": [
     {
       "url": "https://kitaalef.com/worksheets/en-entrance-door",
       "bytes": 97566,
-      "sha256": "f5f0c9af24fc8b2ef7c663d5a1811f48656de1bb2ae1d5bd53463ed5be350a4b",
+      "sha256": "da82fea5b7fa7f26e2e7aef1dc01025156effa30ae0be48d348f07785bce7a51",
       "pages": 2,
       "verifiedQrFooters": 2,
       "reference": null,
@@ -14,7 +14,7 @@
     {
       "url": "https://kitaalef.com/worksheets/en-entrance-box",
       "bytes": 98747,
-      "sha256": "f80e2ac8ebd67a93bfe28e0cfa82e5810903021e49dc12f8d51880c650c95177",
+      "sha256": "19570a46f24a45c135017ccfce8d9bc807bcd08f794f3a90a9404a8ba3ea2646",
       "pages": 2,
       "verifiedQrFooters": 2,
       "reference": null,
@@ -23,7 +23,7 @@
     {
       "url": "https://kitaalef.com/worksheets/en-entrance-lab",
       "bytes": 99075,
-      "sha256": "4d40cb569d6e951e655d56b18af19b42a682ce20b782f8cd3ee13e8a8864fc94",
+      "sha256": "b5a49d09237c6ff2d8b5c6c41becf8b5a2b56dae23ef50eb47571da31e622248",
       "pages": 2,
       "verifiedQrFooters": 2,
       "reference": null,
@@ -32,7 +32,7 @@
     {
       "url": "https://kitaalef.com/worksheets/en-entrance-exhibit",
       "bytes": 100147,
-      "sha256": "aef40e64198232a6f6f6417baa76778a0b3fb65df870c7f90ac4b11fb1120db6",
+      "sha256": "15297302158d63d6a6eac834792f9ac726fc77d80e5531269835536a403f8b6d",
       "pages": 2,
       "verifiedQrFooters": 2,
       "reference": null,
@@ -41,7 +41,7 @@
     {
       "url": "https://kitaalef.com/worksheets/en-entrance-archive",
       "bytes": 101074,
-      "sha256": "ac9044016afa0f7c18cefa9dc05338e9f4d17b234156a474929919061624c5ae",
+      "sha256": "f1ffa76657b255662e4dcba41fdf59518da57eb872d3883e7669f2e322843411",
       "pages": 2,
       "verifiedQrFooters": 2,
       "reference": null,
@@ -50,7 +50,7 @@
     {
       "url": "https://kitaalef.com/worksheets/en-entrance-repository",
       "bytes": 101429,
-      "sha256": "c34ff5b49e57c6311d7fc0a1f4a06e62791f562d56206d9394ac793d0a9299f7",
+      "sha256": "dd6f41a11701a99e25fb6f4675afee2e62242a1065c72992d38739e438f72bc2",
       "pages": 2,
       "verifiedQrFooters": 2,
       "reference": null,
@@ -59,7 +59,7 @@
     {
       "url": "https://kitaalef.com/worksheets/en-lost-hat",
       "bytes": 97168,
-      "sha256": "4d4c94ae35366766d703c7fb9b5415bd36b24af012d1a4c90439ae37f2e0472c",
+      "sha256": "40134c8e562e6780c0f336825b5d462313402073fe0ee56a06df2abb81b10fd6",
       "pages": 2,
       "verifiedQrFooters": 2,
       "reference": null,
@@ -68,7 +68,7 @@
     {
       "url": "https://kitaalef.com/worksheets/en-lost-bag",
       "bytes": 97781,
-      "sha256": "4ffbda347c1ed434bab0ac69b085e1df48e293cb1b9a6ae3f8866e7ec9a4d161",
+      "sha256": "0f0fad03e768f9e40e86a463ac54609c5519f9aed0cbff1f98197c543af4740c",
       "pages": 2,
       "verifiedQrFooters": 2,
       "reference": null,
@@ -77,7 +77,7 @@
     {
       "url": "https://kitaalef.com/worksheets/en-lost-keys",
       "bytes": 99185,
-      "sha256": "70042f8c77047ff571a15cdc500ca0d5d40e734e2ab180228fe47a2076ab4d55",
+      "sha256": "95aabda2931f85ce6df7bf907c9e6c584538bb49523f22b85d3e71725db74df2",
       "pages": 2,
       "verifiedQrFooters": 2,
       "reference": null,
@@ -86,7 +86,7 @@
     {
       "url": "https://kitaalef.com/worksheets/en-lost-bottle",
       "bytes": 100801,
-      "sha256": "639cde11ce48ed689f120a96ede1a3b8cd78acb397d30a20c0b6a8e66bb9dbaa",
+      "sha256": "a83cc19d71a848de3da092f1a63aa636ef8dc457d121eb308f3ecca8ae7f1152",
       "pages": 2,
       "verifiedQrFooters": 2,
       "reference": null,
@@ -95,7 +95,7 @@
     {
       "url": "https://kitaalef.com/worksheets/en-lost-sketch",
       "bytes": 99487,
-      "sha256": "59648cb0b4ae1b765f19e010abed934c9bc69dc7be20ee24309e92fa968dea78",
+      "sha256": "8c16ea78b35260b2fa4751c8b6286c2a908b108e532c740a8006ad7dfe9b94b9",
       "pages": 2,
       "verifiedQrFooters": 2,
       "reference": null,
@@ -104,7 +104,7 @@
     {
       "url": "https://kitaalef.com/worksheets/en-lost-sample",
       "bytes": 102092,
-      "sha256": "25831d8a187aea2dc8d5c693d552f4667f267f383d5ec08e0e337bde7d64e4e4",
+      "sha256": "9d030be4188b8fe107db63a53219b90d9920286ff5cdd47b99c315e47e54c515",
       "pages": 2,
       "verifiedQrFooters": 2,
       "reference": null,
@@ -113,7 +113,7 @@
     {
       "url": "https://kitaalef.com/worksheets/en-orders-clap",
       "bytes": 97360,
-      "sha256": "bf61bfc1ceddee9ff934c0ff06cfa40b0ff7fbcd0143b7cb86feca2533286665",
+      "sha256": "e6ef12b6b8d52403f8f48055675de0069d5bd9ea95640dec780a11beed86e796",
       "pages": 2,
       "verifiedQrFooters": 2,
       "reference": null,
@@ -122,7 +122,7 @@
     {
       "url": "https://kitaalef.com/worksheets/en-orders-fold",
       "bytes": 97691,
-      "sha256": "e2900952a10ecd8118cb4b467948e75edadc9d30d1b31b6098bf46fdc8ae871a",
+      "sha256": "5996d0e80d093cbd3b41c2ea0e0e0a51b1a83b41820fc0df1ac37235285085ca",
       "pages": 2,
       "verifiedQrFooters": 2,
       "reference": null,
@@ -131,7 +131,7 @@
     {
       "url": "https://kitaalef.com/worksheets/en-orders-label",
       "bytes": 98910,
-      "sha256": "2c6c27aa7db49c8d4c21033313e40fddb59d6ceb626083ad12ec87397785b3d0",
+      "sha256": "f5ae1e215dadf54dd751e8e74e4084ab414c27527de057eb49115c4eddd04667",
       "pages": 2,
       "verifiedQrFooters": 2,
       "reference": null,
@@ -140,7 +140,7 @@
     {
       "url": "https://kitaalef.com/worksheets/en-orders-clip",
       "bytes": 99857,
-      "sha256": "e85bc11704b395b3dc68ecf4881ebb5d72e32b7f689d1c1cac8d42d3014c4034",
+      "sha256": "73ee331f42c75583523d67011f9c3178c78c362bf8dba5ba202a335762f59203",
       "pages": 2,
       "verifiedQrFooters": 2,
       "reference": null,
@@ -149,7 +149,7 @@
     {
       "url": "https://kitaalef.com/worksheets/en-orders-revision",
       "bytes": 101030,
-      "sha256": "c52bd0f70824612afeba48c935ac84e0b0c62eda0ec2a087e4aa15993c489af4",
+      "sha256": "254cb97cf48b70ab09e1dc27c2b683a5e83c502f2dead8ea9ed1d4b4f0c102d2",
       "pages": 2,
       "verifiedQrFooters": 2,
       "reference": null,
@@ -158,7 +158,7 @@
     {
       "url": "https://kitaalef.com/worksheets/en-orders-protocol",
       "bytes": 100067,
-      "sha256": "7ec3ef702ef16a53349db3c28c48682d1b02527a029037bfc50d89f6dc414bdf",
+      "sha256": "c0fda983c400984b0bee461994b2e5ed6b3f90747fce89337fd935be34810dd0",
       "pages": 2,
       "verifiedQrFooters": 2,
       "reference": null,
@@ -167,7 +167,7 @@
     {
       "url": "https://kitaalef.com/worksheets/en-people-bear",
       "bytes": 97371,
-      "sha256": "4ebf13a46a3201264dc53371f58c64577050602fef05f59e7b3db8cf8a7645a3",
+      "sha256": "9bd544af5ea652a19a6523712b3e0e8814de993a4be7b85d50699d02632ab6af",
       "pages": 2,
       "verifiedQrFooters": 2,
       "reference": null,
@@ -176,7 +176,7 @@
     {
       "url": "https://kitaalef.com/worksheets/en-people-sam",
       "bytes": 96736,
-      "sha256": "7b4529d26cc4cb1f2abb7978a1cf60519e02afbd83cc1c3a32a07e8af6d25a0a",
+      "sha256": "0429bbd189480ae2d5a35797b7156a298bcf7212a759aa5991d95277a1c0a89c",
       "pages": 2,
       "verifiedQrFooters": 2,
       "reference": null,
@@ -185,7 +185,7 @@
     {
       "url": "https://kitaalef.com/worksheets/en-people-teams",
       "bytes": 99641,
-      "sha256": "26655e029cecc5f9791ab751f1803b111f9d6810e571b03699d4f0d3e79ec645",
+      "sha256": "a44cc54b31b53a8498055bc7f0a374a19e750e8f235eb8803ec5fa78f1a0e99f",
       "pages": 2,
       "verifiedQrFooters": 2,
       "reference": null,
@@ -194,7 +194,7 @@
     {
       "url": "https://kitaalef.com/worksheets/en-people-actors",
       "bytes": 99861,
-      "sha256": "d65cc11dab70f518cec7d2d595ded98fe2339b0a58e73546299c17e6cb08ec28",
+      "sha256": "c54b7c977308aaea38ec75df23ef74fcdca09b4079f3d19ecc6e97d4349b9481",
       "pages": 2,
       "verifiedQrFooters": 2,
       "reference": null,
@@ -203,7 +203,7 @@
     {
       "url": "https://kitaalef.com/worksheets/en-people-representative",
       "bytes": 100709,
-      "sha256": "f77b21e9114ee7344a1ccfc9f4bd57bda18446f02e88de06b3dce933bcc37df0",
+      "sha256": "5958aebb3c15b2777be28d96cca238b0335a081675256b2cb096e8a1763efd95",
       "pages": 2,
       "verifiedQrFooters": 2,
       "reference": null,
@@ -212,7 +212,7 @@
     {
       "url": "https://kitaalef.com/worksheets/en-people-reviewer",
       "bytes": 100423,
-      "sha256": "f78da228853762a344db9aa37f51a26beecfd56e9d1d837b0399d53306e6de84",
+      "sha256": "a3d8add492e5ce2c7dafb1772f54914a0166df54e4f32c514a605b4172127126",
       "pages": 2,
       "verifiedQrFooters": 2,
       "reference": null,
@@ -221,7 +221,7 @@
     {
       "url": "https://kitaalef.com/worksheets/en-place-toy",
       "bytes": 95946,
-      "sha256": "da9caa19917b582e3347e1c05c8c961d02eb9551923fa5742834041f0d74ce74",
+      "sha256": "e328e1f0fd385728ca7de840da42df5267cedc4616eebfec2e4760f67ee225d5",
       "pages": 2,
       "verifiedQrFooters": 2,
       "reference": null,
@@ -230,7 +230,7 @@
     {
       "url": "https://kitaalef.com/worksheets/en-place-pencil",
       "bytes": 97091,
-      "sha256": "f2005ba910405b78146e3da57f2988b6bd7629da93516f93cfb9a40fcbe9a9e0",
+      "sha256": "7ff28251cafe5a26a6d46d156d3137b532fae0fddf3df29113eadc6e20b077f7",
       "pages": 2,
       "verifiedQrFooters": 2,
       "reference": null,
@@ -239,7 +239,7 @@
     {
       "url": "https://kitaalef.com/worksheets/en-place-poster",
       "bytes": 98154,
-      "sha256": "05d7743b4661522bcc7979cb8873e98daafb39a4fb30961950cc8585d98181cc",
+      "sha256": "b1069878e9493e4133d6468454808ebda041928d87508813fb5f6c2cbe4df00a",
       "pages": 2,
       "verifiedQrFooters": 2,
       "reference": null,
@@ -248,7 +248,7 @@
     {
       "url": "https://kitaalef.com/worksheets/en-place-station",
       "bytes": 100219,
-      "sha256": "ad19e72d8612a59425143915a3a0492660060c3603545dc81dd5e97e5d1c25d8",
+      "sha256": "c22f8b850c4e134c851110a08eb8d2061b3a96260fd51a70f4df346d21308b29",
       "pages": 2,
       "verifiedQrFooters": 2,
       "reference": null,
@@ -257,7 +257,7 @@
     {
       "url": "https://kitaalef.com/worksheets/en-place-drawer",
       "bytes": 100110,
-      "sha256": "5bce6c4b0d49c94ca649868dc98ee07a1b23adbf99d0d1d75e534f88ea0278f9",
+      "sha256": "2ed26b3a78fb3971a70e90604e47caf9bc7444d814790f8a6a9aa0527deda9ea",
       "pages": 2,
       "verifiedQrFooters": 2,
       "reference": null,
@@ -266,7 +266,7 @@
     {
       "url": "https://kitaalef.com/worksheets/en-place-figure",
       "bytes": 101752,
-      "sha256": "75ad0a5684f20903279a9c72d3950125418af6cfe5dc19b31cc60cbbe59db144",
+      "sha256": "7887f5ee3ad2d13ad52827246f4302d0e60ec3ef27e0b35ee41510e877250ee8",
       "pages": 2,
       "verifiedQrFooters": 2,
       "reference": null,
@@ -275,7 +275,7 @@
     {
       "url": "https://kitaalef.com/worksheets/en-contrast-balls",
       "bytes": 96660,
-      "sha256": "78bfbc5de59bb2bc94341cdff4da554b2882f9608c6465b7c3c866fa23856e7c",
+      "sha256": "6977f2fd060bb7d88127bf94dda1b17e37e4e0b246efe7cb68b354686e528646",
       "pages": 2,
       "verifiedQrFooters": 2,
       "reference": null,
@@ -284,7 +284,7 @@
     {
       "url": "https://kitaalef.com/worksheets/en-contrast-cats",
       "bytes": 98108,
-      "sha256": "c7fea0fb5c8ab41b85dc960b2aa6543bf3b352808b7748566f0b8a1957565b45",
+      "sha256": "6051e35ad873daadb97e62c7a6bd0a8c5ee26819cd4b8dca5589b8e1d61572b3",
       "pages": 2,
       "verifiedQrFooters": 2,
       "reference": null,
@@ -293,7 +293,7 @@
     {
       "url": "https://kitaalef.com/worksheets/en-contrast-routes",
       "bytes": 97926,
-      "sha256": "4ef9948d24bfcfc89fa3a8a0af5038df8dff4280153abb186396a0919542a7c9",
+      "sha256": "2ef8e65cfc4bbf7a7bcfc6368e6f1dbf76bf666ade421ef6565545f939a9b4ab",
       "pages": 2,
       "verifiedQrFooters": 2,
       "reference": null,
@@ -302,7 +302,7 @@
     {
       "url": "https://kitaalef.com/worksheets/en-contrast-notebooks",
       "bytes": 99611,
-      "sha256": "6fd777e80f592f482e3406f2f2dd0bc90f26ec582b37731d5ff93365a09f090a",
+      "sha256": "cfcfb642ed0f993fece6729c61b89b4a0194697587817e5a0d2452afc1f7e216",
       "pages": 2,
       "verifiedQrFooters": 2,
       "reference": null,
@@ -311,7 +311,7 @@
     {
       "url": "https://kitaalef.com/worksheets/en-contrast-accounts",
       "bytes": 99575,
-      "sha256": "7a41cf47f982b6926f70149331ab225afd3e83478b952dd49b4a971240ad7adc",
+      "sha256": "67bad9b2772d0de291e00ef786c0a33f7710c22a2f0a913035d39d6bfb8805ef",
       "pages": 2,
       "verifiedQrFooters": 2,
       "reference": null,
@@ -320,7 +320,7 @@
     {
       "url": "https://kitaalef.com/worksheets/en-contrast-studies",
       "bytes": 100976,
-      "sha256": "1a514807a3b0d0eb5b141d8a527aea45523513644c87a374b6433b27716e8438",
+      "sha256": "3f4288abe0653a616c51830e4ee8eac5350abd4be1cc955199fd3b544b0b425f",
       "pages": 2,
       "verifiedQrFooters": 2,
       "reference": null,
@@ -329,7 +329,7 @@
     {
       "url": "https://kitaalef.com/worksheets/en-choice-fruit",
       "bytes": 98264,
-      "sha256": "e71e2d66a60a6387b6cec799d4bb10748d4b15f2c35ca9047c856e1ca4d9fd6b",
+      "sha256": "227b8b3993564d91bbc17aa4e4bb4cb5f81de58cbd049ceaeb9c4fdaec4ac5d6",
       "pages": 2,
       "verifiedQrFooters": 2,
       "reference": null,
@@ -338,7 +338,7 @@
     {
       "url": "https://kitaalef.com/worksheets/en-choice-snack",
       "bytes": 98378,
-      "sha256": "7ae699f9d5a3205327e57f072e46366514facffe8885765fff05959ce73bd0c9",
+      "sha256": "62a406c32ae2e656c7d0fc495ebf527682bccf96502e3bc68be59ffd70dc6a38",
       "pages": 2,
       "verifiedQrFooters": 2,
       "reference": null,
@@ -347,7 +347,7 @@
     {
       "url": "https://kitaalef.com/worksheets/en-choice-ride",
       "bytes": 99588,
-      "sha256": "4674a4a2189cc0167a247d2b38ff19dd4687a473286b3a22a239f730a9e0667e",
+      "sha256": "4d8d1a05a89da6fd26f5c897bca3f3f6c64e813061fe8c9f7cc3767b6b84f8a6",
       "pages": 2,
       "verifiedQrFooters": 2,
       "reference": null,
@@ -356,7 +356,7 @@
     {
       "url": "https://kitaalef.com/worksheets/en-choice-museum",
       "bytes": 100952,
-      "sha256": "417b906820f2ea9b6072202aa34ebbde87d12ae804ff202da872cd682c31d015",
+      "sha256": "d9d5bd3a0ea3ce3f37c56442239e19c0923a0631a84d60fcf27e709b488a0475",
       "pages": 2,
       "verifiedQrFooters": 2,
       "reference": null,
@@ -365,7 +365,7 @@
     {
       "url": "https://kitaalef.com/worksheets/en-choice-placement",
       "bytes": 99412,
-      "sha256": "fea9fc40512f7e6380bf76d6bc06acf40df4170db23cf7f329a7053b95cf0c18",
+      "sha256": "12817aeb07252da85b6e1ce11c17e21e3b4eca91b31b7414eb07910dab5ef69d",
       "pages": 2,
       "verifiedQrFooters": 2,
       "reference": null,
@@ -374,7 +374,7 @@
     {
       "url": "https://kitaalef.com/worksheets/en-choice-journal",
       "bytes": 99118,
-      "sha256": "5c792fe426f0cddf888df2b5369189c444fb5559150a2918b96d8f3af0b0656d",
+      "sha256": "738eab51a44bee0fe24179b0eb56ddc5bc61c0e314c931ef94bccd13d15ccfe3",
       "pages": 2,
       "verifiedQrFooters": 2,
       "reference": null,
@@ -383,7 +383,7 @@
     {
       "url": "https://kitaalef.com/worksheets/en-missing-picnic",
       "bytes": 98239,
-      "sha256": "26e05f63bc7a6adfac8a5cdc2a8924ceeb440186fc6aabebb0c94cfef31e3d55",
+      "sha256": "d5d86ddebef79186be1aa591e8080829446bb8f3ec53daee6c4f8e7c40dcc268",
       "pages": 2,
       "verifiedQrFooters": 2,
       "reference": null,
@@ -392,7 +392,7 @@
     {
       "url": "https://kitaalef.com/worksheets/en-missing-party",
       "bytes": 98977,
-      "sha256": "bbe0e6300aaf4d5e95bd2e06d7780fab3cb33f0875456ca8c9969e33d2acb875",
+      "sha256": "c959d1507bde614aecf1e16eac010a32c0a51845e8d0966fb2bf62586028a8eb",
       "pages": 2,
       "verifiedQrFooters": 2,
       "reference": null,
@@ -401,7 +401,7 @@
     {
       "url": "https://kitaalef.com/worksheets/en-missing-game",
       "bytes": 100054,
-      "sha256": "be264a7c69dacf012a51044dd87732d84fbdd078dedf647dd175d24e74d90327",
+      "sha256": "871d4f27d0e47e81a5386b5732a2d6dfbc041ffa828af174ae3363a1b2ff96bc",
       "pages": 2,
       "verifiedQrFooters": 2,
       "reference": null,
@@ -410,7 +410,7 @@
     {
       "url": "https://kitaalef.com/worksheets/en-missing-poster",
       "bytes": 99726,
-      "sha256": "fc613bd44de7d978e3226cbce7c827c91875c789fa9bf3a72688baf482519e14",
+      "sha256": "9d2c38f96ad8ae43af02abdecd757650f56ad0ce8861d66b6ac8e315a241f01e",
       "pages": 2,
       "verifiedQrFooters": 2,
       "reference": null,
@@ -419,7 +419,7 @@
     {
       "url": "https://kitaalef.com/worksheets/en-missing-grant",
       "bytes": 100581,
-      "sha256": "7b9554f65cc431e616c84de035f0083f2555687b020c12226d3dbe65d825c06a",
+      "sha256": "09cdea1bed8f560242ce5d2c8dcf9a6f9a44603753a46b1b58a655d774a1c22c",
       "pages": 2,
       "verifiedQrFooters": 2,
       "reference": null,
@@ -428,7 +428,7 @@
     {
       "url": "https://kitaalef.com/worksheets/en-missing-data",
       "bytes": 102718,
-      "sha256": "d7c970688fade8906725039b1bd8989d5907a62e97d06296bfb888e74788e49d",
+      "sha256": "0d0d6788e3a2305e0cc6584c29b6e0b8e769d437701e9bee266ee4a509225397",
       "pages": 2,
       "verifiedQrFooters": 2,
       "reference": null,
@@ -437,7 +437,7 @@
     {
       "url": "https://kitaalef.com/worksheets/en-time-song",
       "bytes": 99023,
-      "sha256": "85c206df6d3b59c804a797d95385edba2b881f08d48b137778f523a80a3dce9c",
+      "sha256": "1b05061c6f640e22f24729a922abc4e113f5438bc44a719283a42f82a8a0973b",
       "pages": 2,
       "verifiedQrFooters": 2,
       "reference": null,
@@ -446,7 +446,7 @@
     {
       "url": "https://kitaalef.com/worksheets/en-time-day",
       "bytes": 98407,
-      "sha256": "26ac75b8e60bf7cab557816b768bd29e46ccfeb59637b8d2528aba19aa9b95c7",
+      "sha256": "1abdf48e4b35cdf2957f1675926ddbcb82aa1da2f2672e49e80d5bdd34eb3463",
       "pages": 2,
       "verifiedQrFooters": 2,
       "reference": null,
@@ -455,7 +455,7 @@
     {
       "url": "https://kitaalef.com/worksheets/en-time-room",
       "bytes": 97746,
-      "sha256": "9535640e9aa3326e699af559c54565732c8c157540f5df06fb4223d6121bf61a",
+      "sha256": "37547f687bd89e3b3e616a53417c77583ddb6cc0a01b6b7e8f635aeb61ac8697",
       "pages": 2,
       "verifiedQrFooters": 2,
       "reference": null,
@@ -464,7 +464,7 @@
     {
       "url": "https://kitaalef.com/worksheets/en-time-train",
       "bytes": 98922,
-      "sha256": "9242433c5fca5f2eb64e3f3e95175f0eb38e7eab20da38eb41c4af9f899e0e39",
+      "sha256": "40597ead90049b77ab88efa297ad51461e0a9899bf76dd2531d7e1238dc0d9d4",
       "pages": 2,
       "verifiedQrFooters": 2,
       "reference": null,
@@ -473,7 +473,7 @@
     {
       "url": "https://kitaalef.com/worksheets/en-time-deadline",
       "bytes": 99986,
-      "sha256": "770970c2b92a7ccaa5273299a9fef43a714c2d1ee5912be3adf77e08da1903ed",
+      "sha256": "d6e6e6066fab45bcd654871b9aeb27c9d7ceff0e31ed296c40769e51f1e5e793",
       "pages": 2,
       "verifiedQrFooters": 2,
       "reference": null,
@@ -482,7 +482,7 @@
     {
       "url": "https://kitaalef.com/worksheets/en-time-panel",
       "bytes": 100340,
-      "sha256": "3229842e5b448ebbe9ed256e64c1e464e0dc26ab0ea4e13b275c5cbd57d4b70f",
+      "sha256": "0885e3f5e704838c1f282beb94d1cce88435bff021ff5ed4cec3fa1859e34c4e",
       "pages": 2,
       "verifiedQrFooters": 2,
       "reference": null,
@@ -491,7 +491,7 @@
     {
       "url": "https://kitaalef.com/worksheets/en-evidence-pet",
       "bytes": 97443,
-      "sha256": "580a21284610b2eb0e0856d5cdac848f221e685284762dfe604853b16edbf317",
+      "sha256": "61bd02dc5025d464c78cc29fbeaea90da655d110cb698313ef77a32f527e981c",
       "pages": 2,
       "verifiedQrFooters": 2,
       "reference": null,
@@ -500,7 +500,7 @@
     {
       "url": "https://kitaalef.com/worksheets/en-evidence-rain",
       "bytes": 98649,
-      "sha256": "b883834d352c8bec9ccfe4385291e12bd40921146d7fe22be9aeebb95687745f",
+      "sha256": "37cdf718cce05e0d8fdd9f9982ef40439035402b99628a779fdc40d52d99b40b",
       "pages": 2,
       "verifiedQrFooters": 2,
       "reference": null,
@@ -509,7 +509,7 @@
     {
       "url": "https://kitaalef.com/worksheets/en-evidence-library",
       "bytes": 99740,
-      "sha256": "dd33555b83563ed3abe782fb93ee58e147e55f558c4f96f4986b605e7e138da1",
+      "sha256": "93fbac8477fa7ebe76a1a2878bbc8e50b0eb2ed51f4f6e81e1d9f9f2c5b37b36",
       "pages": 2,
       "verifiedQrFooters": 2,
       "reference": null,
@@ -518,7 +518,7 @@
     {
       "url": "https://kitaalef.com/worksheets/en-evidence-wildlife",
       "bytes": 99442,
-      "sha256": "06b04aadbdfd79124c125164cda81a27a16543dda72eebd6bc8fc2efe8a2fd2e",
+      "sha256": "551d115e45da93da88207bdc9e3b37e8f76649fbb88f3cf177ec2579bf1d08c4",
       "pages": 2,
       "verifiedQrFooters": 2,
       "reference": null,
@@ -527,7 +527,7 @@
     {
       "url": "https://kitaalef.com/worksheets/en-evidence-survey",
       "bytes": 101193,
-      "sha256": "59b57cac86841a89e3d030231f465adf35cf9e9a827142447d704464e67c1c41",
+      "sha256": "644de860f506e0a3c9d8c92ea13994cbac1c3efc4e052f85a1da1cc4255f8345",
       "pages": 2,
       "verifiedQrFooters": 2,
       "reference": null,
@@ -536,7 +536,7 @@
     {
       "url": "https://kitaalef.com/worksheets/en-evidence-abstract",
       "bytes": 101411,
-      "sha256": "a9a8a92064007e7d0be6dd6bafa2fb987e0dcc97a71bab9336d1ea9efea7edb2",
+      "sha256": "ebeb2177dfb42f211f5985f6ed0b714ab90e0a4be76d1a0d32e6dfd4e5480746",
       "pages": 2,
       "verifiedQrFooters": 2,
       "reference": null,
@@ -545,7 +545,7 @@
     {
       "url": "https://kitaalef.com/worksheets/bsearch-lower-bound",
       "bytes": 97189,
-      "sha256": "eec0567b20094e20cbf6e5b22855ee14b1c5538e164fb2b3efff3b56e9b62390",
+      "sha256": "686fa29558ba8964d962bfa8db56638c524a737ec0e0dd63dc8f35f55a5be2b2",
       "pages": 2,
       "verifiedQrFooters": 2,
       "reference": null,
@@ -553,8 +553,8 @@
     },
     {
       "url": "https://kitaalef.com/worksheets/bsearch-last-copy",
-      "bytes": 97340,
-      "sha256": "f2c94a748b6556ecf969580ede71c6115b049a5eb2d410533f8babe942c1d1de",
+      "bytes": 97299,
+      "sha256": "2572c4ccd93eb82835fa5768f8aad054266f46a3adfa0b631fe2880f92f2279e",
       "pages": 2,
       "verifiedQrFooters": 2,
       "reference": null,
@@ -563,7 +563,7 @@
     {
       "url": "https://kitaalef.com/worksheets/bsearch-empty-interval",
       "bytes": 97854,
-      "sha256": "e1669e1e6aba40999f82d8b062eb9766298573b59999b11e6f5610d3f3d70009",
+      "sha256": "b100b4c733496c5dd83c4d6dd81665da9478659499d5eb0b1306b0e3cd3e15f4",
       "pages": 2,
       "verifiedQrFooters": 2,
       "reference": null,
@@ -572,7 +572,7 @@
     {
       "url": "https://kitaalef.com/worksheets/bsearch-boundary-clock",
       "bytes": 98139,
-      "sha256": "2e357f3a493d15a85c6d4c03f553d87fa2fa5cfe4d0aedcc10b136d858aa250b",
+      "sha256": "f2ed4411ac8a8be5a66aee33454ed569e4b1b8147a1084f6a820cd599ad06311",
       "pages": 2,
       "verifiedQrFooters": 2,
       "reference": null,
@@ -581,7 +581,7 @@
     {
       "url": "https://kitaalef.com/worksheets/bsearch-threshold-load",
       "bytes": 97680,
-      "sha256": "148c61fdde68636eb43517b93e6d4124f393c370fb1ebb1b26457d3a4a2c74db",
+      "sha256": "f0b497d51d2449c824a34915cdd511d9219eb68039bf825d5fdeafe89fffa70e",
       "pages": 2,
       "verifiedQrFooters": 2,
       "reference": null,
@@ -590,7 +590,7 @@
     {
       "url": "https://kitaalef.com/worksheets/bsearch-floor-root",
       "bytes": 97645,
-      "sha256": "dbac17f4362fcec95f1b6c8908cae18e8beeaad5aacfcf5919e51fa9bc2c90ba",
+      "sha256": "7da90784cdedd1592e6f0df8d33f7b401d06a31afb81f453d8c4443d4e990fd5",
       "pages": 2,
       "verifiedQrFooters": 2,
       "reference": null,
@@ -599,7 +599,7 @@
     {
       "url": "https://kitaalef.com/worksheets/bsearch-predicate-grid",
       "bytes": 96914,
-      "sha256": "5e64aa15bfd7084f0c2d91e5ee72ebdb33333046346b02fd98cb5d4d85d5976c",
+      "sha256": "49ec4dc1a11203c59602036e7859d3e1b38bb34cc34973bcd381c845fcf0dd51",
       "pages": 2,
       "verifiedQrFooters": 2,
       "reference": null,
@@ -608,7 +608,7 @@
     {
       "url": "https://kitaalef.com/worksheets/bsearch-midpoint-loop",
       "bytes": 97184,
-      "sha256": "1699fbffdfba8de258a7c14a1e88e9c46b1e84e63f164a5b5458a09ff1158908",
+      "sha256": "b0262e8279d76af225a9b56252840a990952474d8eb33ea5a19859024d54ead7",
       "pages": 2,
       "verifiedQrFooters": 2,
       "reference": null,
@@ -617,7 +617,7 @@
     {
       "url": "https://kitaalef.com/worksheets/bsearch-unbounded-search",
       "bytes": 98222,
-      "sha256": "501bd4bfc37c8d3d42e77143e84a6db265dc885a3a183ff0b6844c41508af3db",
+      "sha256": "a4174a9653b11050132fb8cefe9f245adbfaac4e0f5fb9de1a8052a8e56c8b3d",
       "pages": 2,
       "verifiedQrFooters": 2,
       "reference": null,
@@ -626,7 +626,367 @@
     {
       "url": "https://kitaalef.com/worksheets/bsearch-rotated-search",
       "bytes": 97903,
-      "sha256": "6f489042a98877dd281cf93f0254a7ce6fb74b4d7acde40b9f98757903d6bdc6",
+      "sha256": "91c6635420757dbefc5a99d4862b16d5d5acbd21bb35babd2d4e5583d3f922d3",
+      "pages": 2,
+      "verifiedQrFooters": 2,
+      "reference": null,
+      "cacheControl": "private, no-store"
+    },
+    {
+      "url": "https://kitaalef.com/worksheets/linalg-pivot-order",
+      "bytes": 97145,
+      "sha256": "7a6ad9208778f0bb0d8238c65228a801589649048d9101fec7562624056ac8a5",
+      "pages": 2,
+      "verifiedQrFooters": 2,
+      "reference": null,
+      "cacheControl": "private, no-store"
+    },
+    {
+      "url": "https://kitaalef.com/worksheets/linalg-dependent-system",
+      "bytes": 97095,
+      "sha256": "d73201572cd59c56aef7de65385a8a3ea8c4497c2caca433cdbcfb6c164b5748",
+      "pages": 2,
+      "verifiedQrFooters": 2,
+      "reference": null,
+      "cacheControl": "private, no-store"
+    },
+    {
+      "url": "https://kitaalef.com/worksheets/linalg-affine-shift",
+      "bytes": 98244,
+      "sha256": "8a5fea2c0c42189b55da4746cd0552250ae82643011a3383664c1a2f7e812456",
+      "pages": 2,
+      "verifiedQrFooters": 2,
+      "reference": null,
+      "cacheControl": "private, no-store"
+    },
+    {
+      "url": "https://kitaalef.com/worksheets/linalg-null-direction",
+      "bytes": 97407,
+      "sha256": "54424a898f8872efed545c49017850f05067d32b8f4e703e31b600de644f87f8",
+      "pages": 2,
+      "verifiedQrFooters": 2,
+      "reference": null,
+      "cacheControl": "private, no-store"
+    },
+    {
+      "url": "https://kitaalef.com/worksheets/linalg-basis-ticket",
+      "bytes": 98237,
+      "sha256": "a4a13120d75ab3d96807c74e740d387102d5229efdb73bd43e3b8917084ad80c",
+      "pages": 2,
+      "verifiedQrFooters": 2,
+      "reference": null,
+      "cacheControl": "private, no-store"
+    },
+    {
+      "url": "https://kitaalef.com/worksheets/linalg-compose-maps",
+      "bytes": 97476,
+      "sha256": "c49de36c73d1fae072d9f87f35bb0c860f122f732f4e91ab68f08d373e648031",
+      "pages": 2,
+      "verifiedQrFooters": 2,
+      "reference": null,
+      "cacheControl": "private, no-store"
+    },
+    {
+      "url": "https://kitaalef.com/worksheets/linalg-project-axis",
+      "bytes": 97647,
+      "sha256": "167c2179ef3f00fbc7eb4511b02034ecc2f17f6e219e421c8abb12aa44a7b4de",
+      "pages": 2,
+      "verifiedQrFooters": 2,
+      "reference": null,
+      "cacheControl": "private, no-store"
+    },
+    {
+      "url": "https://kitaalef.com/worksheets/linalg-column-image",
+      "bytes": 98303,
+      "sha256": "d79208ffa73a3645d12a32cb92a5c57aeeae2c6b465b9e2107413671211b8a34",
+      "pages": 2,
+      "verifiedQrFooters": 2,
+      "reference": null,
+      "cacheControl": "private, no-store"
+    },
+    {
+      "url": "https://kitaalef.com/worksheets/linalg-eigen-check",
+      "bytes": 96825,
+      "sha256": "17a091e6e8ea2ea1b9983b7c897dfcfb780d1a099c315dee178e6e805d857ab1",
+      "pages": 2,
+      "verifiedQrFooters": 2,
+      "reference": null,
+      "cacheControl": "private, no-store"
+    },
+    {
+      "url": "https://kitaalef.com/worksheets/linalg-det-area",
+      "bytes": 97215,
+      "sha256": "4c42df107530cdc63b3c6d011ed22caada20d7de24575bc2ca72567f76aa6ec3",
+      "pages": 2,
+      "verifiedQrFooters": 2,
+      "reference": null,
+      "cacheControl": "private, no-store"
+    },
+    {
+      "url": "https://kitaalef.com/worksheets/play-en-hide-cup",
+      "bytes": 98174,
+      "sha256": "1bb545972d35d9fa5054e584237a796570455d410d9ec7948d3d6ffcf4c4cc0b",
+      "pages": 2,
+      "verifiedQrFooters": 2,
+      "reference": null,
+      "cacheControl": "private, no-store"
+    },
+    {
+      "url": "https://kitaalef.com/worksheets/play-en-tap-knees",
+      "bytes": 97858,
+      "sha256": "603325541e823353dc92a5603e71ee3adc0e1631e1245fc138ee2c1f57ffc5d3",
+      "pages": 2,
+      "verifiedQrFooters": 2,
+      "reference": null,
+      "cacheControl": "private, no-store"
+    },
+    {
+      "url": "https://kitaalef.com/worksheets/play-en-big-ball",
+      "bytes": 98265,
+      "sha256": "e4bd5df57383348b73155b8930b91ef4c1f8c62eadbe9ce5ad973fe31991b5d3",
+      "pages": 2,
+      "verifiedQrFooters": 2,
+      "reference": null,
+      "cacheControl": "private, no-store"
+    },
+    {
+      "url": "https://kitaalef.com/worksheets/play-en-open-box",
+      "bytes": 98126,
+      "sha256": "9cddc90c83f4ecf9a2836dade8b583aafce83edb366b0aabd5014af089127ac6",
+      "pages": 2,
+      "verifiedQrFooters": 2,
+      "reference": null,
+      "cacheControl": "private, no-store"
+    },
+    {
+      "url": "https://kitaalef.com/worksheets/play-en-bear-sits",
+      "bytes": 96785,
+      "sha256": "5d23ceff227ad9585cfd49e15ec6c58d88074ce5c417854990904b1f104f16b8",
+      "pages": 2,
+      "verifiedQrFooters": 2,
+      "reference": null,
+      "cacheControl": "private, no-store"
+    },
+    {
+      "url": "https://kitaalef.com/worksheets/play-en-hand-wave",
+      "bytes": 97435,
+      "sha256": "5d247aaf3e18cfaaddcdb05356905e2aed03b6261e910a30d35463f6ca69bbab",
+      "pages": 2,
+      "verifiedQrFooters": 2,
+      "reference": null,
+      "cacheControl": "private, no-store"
+    },
+    {
+      "url": "https://kitaalef.com/worksheets/play-en-pass-spoon",
+      "bytes": 98122,
+      "sha256": "44f87bf63523dcb0e0243d302f9f9cce3bfe24d8bb863501d7db68ee15c18025",
+      "pages": 2,
+      "verifiedQrFooters": 2,
+      "reference": null,
+      "cacheControl": "private, no-store"
+    },
+    {
+      "url": "https://kitaalef.com/worksheets/play-en-paper-boat",
+      "bytes": 96764,
+      "sha256": "f6f1d4cd3a6e367abd161f6148dd9da7ede076645d6135267b2555b2dbe6de4f",
+      "pages": 2,
+      "verifiedQrFooters": 2,
+      "reference": null,
+      "cacheControl": "private, no-store"
+    },
+    {
+      "url": "https://kitaalef.com/worksheets/play-en-bedtime-pillow",
+      "bytes": 98395,
+      "sha256": "338e9ee25f38f3e02fabbb7c102f67f85e7f3ffb6daf40a73e1627a4190a0a2a",
+      "pages": 2,
+      "verifiedQrFooters": 2,
+      "reference": null,
+      "cacheControl": "private, no-store"
+    },
+    {
+      "url": "https://kitaalef.com/worksheets/play-en-rain-fingers",
+      "bytes": 97599,
+      "sha256": "174abb73952e24f8bf37f0b9978a9b7bc44091fb7844a0947d74ba0c2d6b51f3",
+      "pages": 2,
+      "verifiedQrFooters": 2,
+      "reference": null,
+      "cacheControl": "private, no-store"
+    },
+    {
+      "url": "https://kitaalef.com/worksheets/play-en-blue-sock",
+      "bytes": 97699,
+      "sha256": "0355d7dabedd0059329d5b146210c3227e719f7ee6737b1f31e0b8142bf401db",
+      "pages": 2,
+      "verifiedQrFooters": 2,
+      "reference": null,
+      "cacheControl": "private, no-store"
+    },
+    {
+      "url": "https://kitaalef.com/worksheets/play-en-dog-voice",
+      "bytes": 97554,
+      "sha256": "e90d631e18543c1c4cfd136152af23a02299bc57619bf50c286c362de44d9b62",
+      "pages": 2,
+      "verifiedQrFooters": 2,
+      "reference": null,
+      "cacheControl": "private, no-store"
+    },
+    {
+      "url": "https://kitaalef.com/worksheets/play-en-empty-bowl",
+      "bytes": 97349,
+      "sha256": "8869a66cf3ec5ef384dc72f8f8968eae4d431d69a465c539c52ac60ddf1bce0c",
+      "pages": 2,
+      "verifiedQrFooters": 2,
+      "reference": null,
+      "cacheControl": "private, no-store"
+    },
+    {
+      "url": "https://kitaalef.com/worksheets/play-en-slow-train",
+      "bytes": 97875,
+      "sha256": "9053e34ae43ad35ad76868bc5205db660fd08efd2446bb6a798fd75bc52079a8",
+      "pages": 2,
+      "verifiedQrFooters": 2,
+      "reference": null,
+      "cacheControl": "private, no-store"
+    },
+    {
+      "url": "https://kitaalef.com/worksheets/play-en-two-claps",
+      "bytes": 97956,
+      "sha256": "3b434a8b6ac345b42bad22dc9ba962bb545c010d1e97c9788ecf37a4c39dade2",
+      "pages": 2,
+      "verifiedQrFooters": 2,
+      "reference": null,
+      "cacheControl": "private, no-store"
+    },
+    {
+      "url": "https://kitaalef.com/worksheets/play-en-circle-door",
+      "bytes": 98501,
+      "sha256": "0dbc82e5f26bd9fa9b8e86ed7e96d7206dfa3d94048b661b002b8093181ca016",
+      "pages": 2,
+      "verifiedQrFooters": 2,
+      "reference": null,
+      "cacheControl": "private, no-store"
+    },
+    {
+      "url": "https://kitaalef.com/worksheets/play-en-under-chair",
+      "bytes": 97480,
+      "sha256": "7c43d155d82cb9908ca10e018c47b0f7ebf09dc0766d2f8f8b2f091304a831ca",
+      "pages": 2,
+      "verifiedQrFooters": 2,
+      "reference": null,
+      "cacheControl": "private, no-store"
+    },
+    {
+      "url": "https://kitaalef.com/worksheets/play-en-brush-draw",
+      "bytes": 97483,
+      "sha256": "9135737cdadc4437f0db34bacfb8d8369852784696ed96e4c5fea369144b9893",
+      "pages": 2,
+      "verifiedQrFooters": 2,
+      "reference": null,
+      "cacheControl": "private, no-store"
+    },
+    {
+      "url": "https://kitaalef.com/worksheets/play-en-tall-tower",
+      "bytes": 98276,
+      "sha256": "d54d6b9271ff4f2928ece059f74da64fcb2893f16626afe1af09b7453a072725",
+      "pages": 2,
+      "verifiedQrFooters": 2,
+      "reference": null,
+      "cacheControl": "private, no-store"
+    },
+    {
+      "url": "https://kitaalef.com/worksheets/play-en-turn-card",
+      "bytes": 97193,
+      "sha256": "933839600a7de2578cd5e5e5fa4fc4d1198942fc01b77288a7a26ae9c72e7304",
+      "pages": 2,
+      "verifiedQrFooters": 2,
+      "reference": null,
+      "cacheControl": "private, no-store"
+    },
+    {
+      "url": "https://kitaalef.com/worksheets/play-en-picnic-plan",
+      "bytes": 98275,
+      "sha256": "cd0507eed0bc535947971784a2ac60d0a1784b5c31e7af0dbd265b86c0df2fef",
+      "pages": 2,
+      "verifiedQrFooters": 2,
+      "reference": null,
+      "cacheControl": "private, no-store"
+    },
+    {
+      "url": "https://kitaalef.com/worksheets/play-en-puppet-show",
+      "bytes": 98377,
+      "sha256": "ae4a7f6b48a2b19d937b43e0c845e2d4f8a719f7583cb98f20e6c7478a2115b8",
+      "pages": 2,
+      "verifiedQrFooters": 2,
+      "reference": null,
+      "cacheControl": "private, no-store"
+    },
+    {
+      "url": "https://kitaalef.com/worksheets/play-en-sort-shop",
+      "bytes": 98038,
+      "sha256": "c556198e99fe9d148371682b2a17e4cc9d4ad11a87ddd05ecb1977fd408ba770",
+      "pages": 2,
+      "verifiedQrFooters": 2,
+      "reference": null,
+      "cacheControl": "private, no-store"
+    },
+    {
+      "url": "https://kitaalef.com/worksheets/play-en-paint-mix",
+      "bytes": 98631,
+      "sha256": "69fd8062532aad442edfe360f217b97edd6b72b38b4d369936df48ceaef65c5c",
+      "pages": 2,
+      "verifiedQrFooters": 2,
+      "reference": null,
+      "cacheControl": "private, no-store"
+    },
+    {
+      "url": "https://kitaalef.com/worksheets/play-en-line-leader",
+      "bytes": 97010,
+      "sha256": "a75dbd7d2bb18a91ebf45a819a3987d5025526eaa25633081a64b13e7bf0a563",
+      "pages": 2,
+      "verifiedQrFooters": 2,
+      "reference": null,
+      "cacheControl": "private, no-store"
+    },
+    {
+      "url": "https://kitaalef.com/worksheets/play-en-weather-window",
+      "bytes": 99440,
+      "sha256": "2c67e82ec43a8d1100286db9993c0784123f94c909c199aba37b212b638011bc",
+      "pages": 2,
+      "verifiedQrFooters": 2,
+      "reference": null,
+      "cacheControl": "private, no-store"
+    },
+    {
+      "url": "https://kitaalef.com/worksheets/play-en-quiet-step",
+      "bytes": 98041,
+      "sha256": "898cc622b424d4ab7712586291d5dff8c7540444352e9b0abeaf14e5fe70022e",
+      "pages": 2,
+      "verifiedQrFooters": 2,
+      "reference": null,
+      "cacheControl": "private, no-store"
+    },
+    {
+      "url": "https://kitaalef.com/worksheets/play-en-mail-role",
+      "bytes": 98583,
+      "sha256": "2151c4af443216977edf900d1d0be878b9c5d91b779016b0aa6e4a3671a3126c",
+      "pages": 2,
+      "verifiedQrFooters": 2,
+      "reference": null,
+      "cacheControl": "private, no-store"
+    },
+    {
+      "url": "https://kitaalef.com/worksheets/play-en-fox-tracks",
+      "bytes": 97559,
+      "sha256": "aa812cf6d8d035b503fa4b65361471db26e3735ef4e715fabccf7d6054555f2b",
+      "pages": 2,
+      "verifiedQrFooters": 2,
+      "reference": null,
+      "cacheControl": "private, no-store"
+    },
+    {
+      "url": "https://kitaalef.com/worksheets/play-en-redraw-face",
+      "bytes": 97877,
+      "sha256": "49b44b141f525791f56685d164c7fbafbe952c7fbd64dba94c8692e1523c752b",
       "pages": 2,
       "verifiedQrFooters": 2,
       "reference": null,
