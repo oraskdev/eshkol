@@ -1,3 +1,4 @@
+import "@/components/learning/public-preview.css";
 import Link from "next/link";
 import { notFound } from "next/navigation";
 import { puzzle } from "@/lib/learning/puzzle-index";
@@ -30,7 +31,7 @@ export default async function Page({ params }: Props) {
         <p>{topic} · אתגר ליחיד</p>
         <h1>{title}</h1>
         <p>{desc}</p>
-        <section className="resource-preview">
+        <section className="resource-preview public-sample" aria-label="תצוגה מקדימה">
           <h2>מצב הפתיחה</h2>
           <p style={{ whiteSpace: "pre-line" }}>
             {board(k, startPuzzle(k)).view}

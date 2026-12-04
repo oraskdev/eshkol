@@ -1,3 +1,4 @@
+import { PrintPreview } from "@/components/learning/PrintPreview";
 import {
   symbolDescription,
   worksheetTable,
@@ -64,6 +65,7 @@ export default async function Page({ params }: Props) {
         </p>
         <h1>{w.title}</h1>
         <p>{w.intro}</p>
+        <PrintPreview item={key} title={w.title} />
         <section className="resource-preview">
           <h2>מתוך דף העבודה</h2>
           <p>{instructions}</p>

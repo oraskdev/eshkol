@@ -11,8 +11,8 @@ const securityHeaders = [
 
 const nextConfig: NextConfig = {
   poweredByHeader: false,
-  serverExternalPackages: ["sharp","pdfkit"],
-  outputFileTracingIncludes: { "/api/learning/file": ["./assets/learning/*","./public/icons/icon-192.png","./public/icons/print-mark.png","./node_modules/pdfkit/js/data/*"] },
+  serverExternalPackages: ["sharp","pdfkit","@hyzyla/pdfium"],
+  outputFileTracingIncludes: { "/api/learning/preview/*": ["./assets/learning/*","./public/icons/icon-192.png","./public/icons/print-mark.png","./node_modules/pdfkit/js/data/*","./node_modules/@hyzyla/pdfium/dist/pdfium.wasm"], "/api/learning/file": ["./assets/learning/*","./public/icons/icon-192.png","./public/icons/print-mark.png","./node_modules/pdfkit/js/data/*"] },
   // Uploads: photos (6 MB) and the intro video (up to 25 MB).
   experimental: { serverActions: { bodySizeLimit: "30mb" }, proxyClientMaxBodySize: "30mb" },
   async redirects(){

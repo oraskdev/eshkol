@@ -1,3 +1,4 @@
+import { PrintPreview } from "@/components/learning/PrintPreview";
 import { allWorksheets } from "@/lib/learning/worksheet-catalog";
 import Link from "next/link";
 import { notFound } from "next/navigation";
@@ -147,6 +148,7 @@ export async function Story({
           alt={"איור למדור " + categoryName(row.category)}
           style={{ width: "min(100%,42rem)", borderRadius: "1rem" }}
         />
+        <PrintPreview item={key} title={row.title} />
         {sectionsOf(row.sections).length > 3 && (
           <details>
             <summary>תוכן המדריך</summary>

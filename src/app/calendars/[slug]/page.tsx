@@ -1,3 +1,4 @@
+import "@/components/learning/public-preview.css";
 import Link from "next/link";
 import { notFound } from "next/navigation";
 import { calendars } from "@/lib/learning/calendar-collections";
@@ -34,7 +35,7 @@ export default async function Page({ params }: Props) {
           <p>{c.scope}</p>
         </header>
         <p>{c.note}</p>
-        <table>
+        <div className="public-sample" aria-label="תצוגה מקדימה של הלוח"><table>
           <caption>מועדים נבחרים · {c.year ?? "תשפ״ז"}</caption>
           <thead>
             <tr>
@@ -56,7 +57,7 @@ export default async function Page({ params }: Props) {
               </tr>
             ))}
           </tbody>
-        </table>
+        </table></div>
         <p>
           בדיקת מקור · 3 בדצמבר 2026.{" "}
           <a href={c.source}>ללוח הרשמי המלא ולעדכונים</a>

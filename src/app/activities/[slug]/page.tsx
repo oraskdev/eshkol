@@ -1,3 +1,4 @@
+import "@/components/learning/public-preview.css";
 import Link from "next/link";
 import { notFound } from "next/navigation";
 import { SiteFrame } from "@/components/marketing/SiteFrame";
@@ -30,7 +31,7 @@ export default async function ActivityGuide({ params }: Props) {
     <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify([breadcrumbs, article]) }} />
     <Link href="/class-committee-ideas">לכל הרעיונות לוועד הכיתה</Link>
     <h1>{guide.title}</h1><p className="market-lead">{guide.description}</p>
-    <img className="guide-cover" src={coverPath(guide)} width="1200" height="630" alt={guide.sample + " — " + guide.cover} />
+    <figure className="public-sample" style={{ margin: 0 }}><img className="guide-cover" src={coverPath(guide)} width="1200" height="630" alt={guide.sample + " — " + guide.cover} /></figure>
     {guide.steps.map((step) => <section key={step.title}><h2>{step.title}</h2><p>{step.text}</p>
 
     </section>)}

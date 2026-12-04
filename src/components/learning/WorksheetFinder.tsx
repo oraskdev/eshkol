@@ -1,3 +1,4 @@
+import { WorksheetPeek } from "./WorksheetPeek";
 import Link from "next/link";
 import { grades } from "@/lib/learning/search";
 import {
@@ -88,10 +89,10 @@ export function WorksheetFinder({ selection }: { selection: Selection }) {
       )}
       <div className="resource-grid">
         {results.map((w) => (
+          <div className="worksheet-result" key={w.slug}>
           <Link
             prefetch={false}
             data-worksheet={w.slug}
-            key={w.slug}
             href={
               "/worksheets/" +
               w.slug +
@@ -109,6 +110,8 @@ export function WorksheetFinder({ selection }: { selection: Selection }) {
               {w.levels.length > 1 ? "ארבע רמות תרגול" : w.levels[0]}
             </small>
           </Link>
+          <WorksheetPeek slug={w.slug} title={w.title} />
+          </div>
         ))}
       </div>
       <Link href="/learn">לשיעורים ולפעילויות נוספות ←</Link>
