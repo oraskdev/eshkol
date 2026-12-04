@@ -1,5 +1,16 @@
 {
-  "guides":500,"lessons":500,"worksheets":1000,"toolsAndGames":100,"games":30,
-  "calendarPages":100,"institutions":40,"healthyNewsSources":100,"publicPagesExcludingNews":2200,
-  "reviewedIntents":824,"reviewedPhrases":4739
+  "guides": 2000,
+  "lessons": 2000,
+  "worksheets": 5000,
+  "toolsAndGames": 300,
+  "games": 30,
+  "calendarPages": 100,
+  "institutions": 40,
+  "healthyNewsSources": 100,
+  "publicPagesExcludingNews": 9600,
+  "reviewedIntents": 824,
+  "reviewedPhrases": 4739,
+  "workedExercises": 50000,
+  "detailedExplanations": 1000,
+  "calendarAndInstitutionPages": 300
 }

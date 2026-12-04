@@ -112,6 +112,25 @@ export function collectSearchRows(
       })),
   };
 }
+// Summaries use only returned provider rows, never the SEO research estimates.
+export function searchGrowthRows(rows: Metric[], paths: Set<string>, byQuery: boolean) {
+  const grouped = new Map<string, Summary>();
+  for (const row of rows) {
+    if (!row.keys?.[0] || ![row.clicks,row.impressions,row.position].every(Number.isFinite) || row.impressions<=0) continue;
+    const url = URL.canParse(row.keys[0]) ? new URL(row.keys[0]) : null;
+    if (!url || url.origin!==SITE || url.search || url.hash || !paths.has(url.pathname)) continue;
+    const key=byQuery ? (row.keys[1]??"").trim() : url.pathname;
+    // Don't surface obvious email or long phone-number strings in the dashboard.
+    if (!key || (byQuery && (/@|\d{8,}/u.test(key)))) continue;
+    const s=grouped.get(key)??{path:key,clicks:0,impressions:0,positionSum:0};
+    s.clicks+=row.clicks; s.impressions+=row.impressions; s.positionSum+=row.position*row.impressions;
+    grouped.set(key,s);
+  }
+  return [...grouped.values()].map(s=>({
+    name:s.path, clicks:s.clicks, impressions:s.impressions,
+    ctr:100*s.clicks/s.impressions, position:s.positionSum/s.impressions,
+  })).sort((a,b)=>b.impressions-a.impressions);
+}
 export async function searchConsole(
   paths: Set<string>,
   group: (path: string) => string,
@@ -243,6 +262,9 @@ export async function searchConsole(
     }
     return {
       status: "available",
+      topPages: searchGrowthRows(pages, paths, false).slice(0, 50),
+      topQueries: searchGrowthRows(terms, paths, true).slice(0, 50),
+      opportunities: searchGrowthRows(pages, paths, false).filter(r=>r.impressions>=20 && r.position>=4 && r.position<=20).slice(0,20),
       totals,
       multiple,
       maps,

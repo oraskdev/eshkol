@@ -956,3 +956,23 @@ model EditorialPrintable {
   publishedAt DateTime @default(now())
   @@unique([topic, purpose])
 }
+
+/// Consented public-site counters. No person, account, raw query or network identifier.
+model GrowthSignal {
+  day String
+  path String
+  kind String
+  bucket String
+  count Int @default(0)
+  @@id([day, path, kind, bucket])
+  @@index([kind, day])
+}
+model GrowthReport {
+  key String @id
+  period String
+  start DateTime
+  end DateTime
+  collectedAt DateTime @default(now())
+  metrics Json
+  @@index([period, end])
+}

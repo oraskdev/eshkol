@@ -1,3 +1,4 @@
+import targets from "../../content/completion/targets.json";
 import { createHash } from "node:crypto";
 import { PrismaClient } from "@prisma/client";
 import { z } from "zod";
@@ -213,7 +214,7 @@ export async function guideCycle(db: PrismaClient) {
   const fresh =
     rows.filter(
       (x) => x.status === "PUBLISHED" && x.version.startsWith("edition-"),
-    ).length < 500
+    ).length < targets.guides
       ? [...resources, ...learning.map((r) => r.lesson as unknown as Resource)]
           .filter(
             (r) => allowed(r.title + " " + r.intro) && r.slug.length <= 55,
@@ -390,7 +391,7 @@ export async function guideCycle(db: PrismaClient) {
               status: "PUBLISHED",
               version: { startsWith: "edition-" },
             },
-          })) >= 500)
+          })) >= targets.guides)
       ) {
         await tx.editorialOpportunity.updateMany({
           where,

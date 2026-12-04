@@ -32,6 +32,7 @@ export function coverageCandidate(
   lessons: Resource[],
   jobs: Map<string, State>,
   now: Date,
+  decisions = new Map<string,string>(),
 ) {
   const rows = worksheetEntries(papers, lessons);
   const sourcesByBand = new Map(cohorts.map((band) => [
@@ -59,6 +60,7 @@ export function coverageCandidate(
         purpose: string;
         approach: string;
         rank: string;
+        priority:number;
       }
     | undefined;
   for (const band of cohorts)
@@ -66,8 +68,12 @@ export function coverageCandidate(
       for (const level of facets.levels) {
         const id = keyOf(band, subject, level),
           count = counts.get(id) ?? 0;
-        if (count >= 10 || (best && count > best.count)) continue;
+        if (count >= 10) continue;
         const hash = createHash("sha256").update(id).digest("hex").slice(0, 18);
+        const decision=decisions.get("growth-gap-"+hash);
+        if(decision==="REJECTED")continue;
+        const priority=decision==="PRIORITY"?2:decision==="APPROVED"?1:0;
+        if(best && (priority<best.priority || (priority===best.priority && count>best.count)))continue;
         for (let i = 0; i < approaches.length; i++) {
           const purpose = "coverage-" + hash + "-" + i,
             key = "print-" + purpose,
@@ -79,7 +85,7 @@ export function coverageCandidate(
           )
             continue;
           const rank = (prior?.state === "REVISE" ? "0" : "1") + hash;
-          if (!best || count < best.count || rank < best.rank)
+          if (!best || priority > best.priority || count < best.count || rank < best.rank)
             best = {
               band,
               subject,
@@ -89,6 +95,7 @@ export function coverageCandidate(
               purpose,
               key,
               rank,
+              priority,
               approach: approaches[i],
             };
           break;
