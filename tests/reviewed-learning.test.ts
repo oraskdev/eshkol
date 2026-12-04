@@ -204,3 +204,23 @@ it("loads every distinct curriculum brief and keeps a teaching method and transf
     true,
   );
 });
+
+it("ties an arithmetic audit to the exact published questions and answer explanations", async () => {
+  const { historicalCheckKey } = await import(
+    "../scripts/editorial/numeric-backfill"
+  );
+  const p = {
+    worksheet: worksheets[0],
+    tasks: [{ prompt: "כמה?", answer: "7", why: "הסבר" }],
+  };
+  expect(historicalCheckKey(p)).toBe(historicalCheckKey({ ...p }));
+  expect(
+    historicalCheckKey({ ...p, tasks: [{ ...p.tasks[0], answer: "8" }] }),
+  ).not.toBe(historicalCheckKey(p));
+  expect(
+    historicalCheckKey({
+      ...p,
+      worksheet: { ...p.worksheet, method: "changed" },
+    }),
+  ).not.toBe(historicalCheckKey(p));
+});

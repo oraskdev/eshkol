@@ -141,7 +141,10 @@ export async function publishEducationNotices(
     );
     if (!feed || new URL(feed.url).origin !== new URL(n.url).origin) continue;
     const version = await checkNotice(n.url);
-    if (!version) continue;
+    if (!version) {
+      console.info("Education notice held", n.slug, "primary evidence changed");
+      continue;
+    }
     const robotsUrl = new URL("/robots.txt", feed.url).href,
       rules = await retrieve(robotsUrl);
     if (
@@ -161,7 +164,10 @@ export async function publishEducationNotices(
           typeof it.pubDate === "string" &&
           Date.parse(it.pubDate) === +issued,
       );
-    if (!match) continue;
+    if (!match) {
+      console.info("Education notice held", n.slug, "RSS evidence unavailable");
+      continue;
+    }
     const key = digest(n.url);
     await db.newsRecord.createMany({
       data: [
@@ -193,7 +199,14 @@ export async function publishEducationNotices(
         eventAt: issued,
       },
     });
-    if (!item) continue;
+    if (!item) {
+      console.info(
+        "Education notice held",
+        n.slug,
+        "record under review or source changed",
+      );
+      continue;
+    }
     const evidence = [
       {
         url: n.url,
@@ -225,8 +238,14 @@ export async function publishEducationNotices(
             publishedAt: { gte: new Date(+now - day) },
           },
         })) >= 2
-      )
+      ) {
+        console.info(
+          "Education notice deferred",
+          n.slug,
+          "publisher paused, existing publication or daily limit",
+        );
         return;
+      }
       const claim = await tx.newsRecord.updateMany({
         where: { key: item.key, status: "REVIEW_REQUIRED", eventAt: issued },
         data: {
