@@ -1,0 +1,341 @@
+{
+  "verifiedAt": "2026-12-04T13:12:46.348280+00:00",
+  "institutions": [
+    {
+      "name": "אוניברסיטת אריאל שבשומרון",
+      "officialUrl": "https://che.org.il/%D7%9E%D7%95%D7%A1%D7%93%D7%95%D7%AA-%D7%9C%D7%99%D7%9E%D7%95%D7%93/?area=%D7%90%D7%96%D7%95%D7%A8+%D7%99%D7%A8%D7%95%D7%A9%D7%9C%D7%99%D7%9D#15369",
+      "documentSha256": "4636f576e54e9afc978eed5dfaf55564e7c438370f8dd450f5ac2674bc80359c",
+      "matchedInstitutionId": "15369"
+    },
+    {
+      "name": "אוניברסיטת בן-גוריון בנגב",
+      "officialUrl": "https://che.org.il/%D7%9E%D7%95%D7%A1%D7%93%D7%95%D7%AA-%D7%9C%D7%99%D7%9E%D7%95%D7%93/?area=%D7%90%D7%96%D7%95%D7%A8+%D7%94%D7%93%D7%A8%D7%95%D7%9D#15326",
+      "documentSha256": "91fd4321bd3e0bb4d2303048a1cc2dd5edd2014bbdaaeb07e963c16ec60760b7",
+      "matchedInstitutionId": "15326"
+    },
+    {
+      "name": "אוניברסיטת בר-אילן",
+      "officialUrl": "https://che.org.il/%D7%9E%D7%95%D7%A1%D7%93%D7%95%D7%AA-%D7%9C%D7%99%D7%9E%D7%95%D7%93/?area=%D7%90%D7%96%D7%95%D7%A8+%D7%AA%D7%9C+%D7%90%D7%91%D7%99%D7%91#15327",
+      "documentSha256": "474a820c844b007651c2bc778c0227c1ee1e36890b057d264278ad0a4030d9f7",
+      "matchedInstitutionId": "15327"
+    },
+    {
+      "name": "אוניברסיטת חיפה",
+      "officialUrl": "https://che.org.il/%D7%9E%D7%95%D7%A1%D7%93%D7%95%D7%AA-%D7%9C%D7%99%D7%9E%D7%95%D7%93/?area=%D7%90%D7%96%D7%95%D7%A8+%D7%97%D7%99%D7%A4%D7%94#15328",
+      "documentSha256": "21242fab2f59c9660fe028a069ff3888b1b5927f4c90afa0f141c41ce8c40aad",
+      "matchedInstitutionId": "15328"
+    },
+    {
+      "name": "אוניברסיטת קריית שמונה בגליל",
+      "officialUrl": "https://che.org.il/%D7%9E%D7%95%D7%A1%D7%93%D7%95%D7%AA-%D7%9C%D7%99%D7%9E%D7%95%D7%93/?area=%D7%90%D7%96%D7%95%D7%A8+%D7%94%D7%A6%D7%A4%D7%95%D7%9F#15363",
+      "documentSha256": "b9cb57013b6e6994d981e10b040011e0e0aba67dd16e207c274fcf940c4e3902",
+      "matchedInstitutionId": "15363"
+    },
+    {
+      "name": "אוניברסיטת רייכמן",
+      "officialUrl": "https://che.org.il/%D7%9E%D7%95%D7%A1%D7%93%D7%95%D7%AA-%D7%9C%D7%99%D7%9E%D7%95%D7%93/?area=%D7%90%D7%96%D7%95%D7%A8+%D7%94%D7%A9%D7%A8%D7%95%D7%9F#15375",
+      "documentSha256": "9b9e46d0a61a93756cb8e0f57a03c1fa277c35c8d622d52ef3bf2af89c1cdce5",
+      "matchedInstitutionId": "15375"
+    },
+    {
+      "name": "אוניברסיטת תל אביב",
+      "officialUrl": "https://che.org.il/%D7%9E%D7%95%D7%A1%D7%93%D7%95%D7%AA-%D7%9C%D7%99%D7%9E%D7%95%D7%93/?area=%D7%90%D7%96%D7%95%D7%A8+%D7%AA%D7%9C+%D7%90%D7%91%D7%99%D7%91#15329",
+      "documentSha256": "474a820c844b007651c2bc778c0227c1ee1e36890b057d264278ad0a4030d9f7",
+      "matchedInstitutionId": "15329"
+    },
+    {
+      "name": "אלקאסמי – מכללה אקדמית לחינוך",
+      "officialUrl": "https://che.org.il/%D7%9E%D7%95%D7%A1%D7%93%D7%95%D7%AA-%D7%9C%D7%99%D7%9E%D7%95%D7%93/?area=%D7%90%D7%96%D7%95%D7%A8+%D7%97%D7%99%D7%A4%D7%94#15330",
+      "documentSha256": "21242fab2f59c9660fe028a069ff3888b1b5927f4c90afa0f141c41ce8c40aad",
+      "matchedInstitutionId": "15330"
+    },
+    {
+      "name": "אמונה-אפרתה – מכללה אקדמית לאמנויות וחינוך",
+      "officialUrl": "https://che.org.il/%D7%9E%D7%95%D7%A1%D7%93%D7%95%D7%AA-%D7%9C%D7%99%D7%9E%D7%95%D7%93/?area=%D7%90%D7%96%D7%95%D7%A8+%D7%99%D7%A8%D7%95%D7%A9%D7%9C%D7%99%D7%9D#15324",
+      "documentSha256": "4636f576e54e9afc978eed5dfaf55564e7c438370f8dd450f5ac2674bc80359c",
+      "matchedInstitutionId": "15324"
+    },
+    {
+      "name": "אפקה – המכללה האקדמית להנדסה בתל-אביב",
+      "officialUrl": "https://che.org.il/%D7%9E%D7%95%D7%A1%D7%93%D7%95%D7%AA-%D7%9C%D7%99%D7%9E%D7%95%D7%93/?area=%D7%90%D7%96%D7%95%D7%A8+%D7%AA%D7%9C+%D7%90%D7%91%D7%99%D7%91#15331",
+      "documentSha256": "474a820c844b007651c2bc778c0227c1ee1e36890b057d264278ad0a4030d9f7",
+      "matchedInstitutionId": "15331"
+    },
+    {
+      "name": "בצלאל – אקדמיה לאמנות ועיצוב ירושלים",
+      "officialUrl": "https://che.org.il/%D7%9E%D7%95%D7%A1%D7%93%D7%95%D7%AA-%D7%9C%D7%99%D7%9E%D7%95%D7%93/?area=%D7%90%D7%96%D7%95%D7%A8+%D7%99%D7%A8%D7%95%D7%A9%D7%9C%D7%99%D7%9D#15333",
+      "documentSha256": "4636f576e54e9afc978eed5dfaf55564e7c438370f8dd450f5ac2674bc80359c",
+      "matchedInstitutionId": "15333"
+    },
+    {
+      "name": "האוניברסיטה העברית בירושלים",
+      "officialUrl": "https://che.org.il/%D7%9E%D7%95%D7%A1%D7%93%D7%95%D7%AA-%D7%9C%D7%99%D7%9E%D7%95%D7%93/?area=%D7%90%D7%96%D7%95%D7%A8+%D7%99%D7%A8%D7%95%D7%A9%D7%9C%D7%99%D7%9D#15334",
+      "documentSha256": "4636f576e54e9afc978eed5dfaf55564e7c438370f8dd450f5ac2674bc80359c",
+      "matchedInstitutionId": "15334"
+    },
+    {
+      "name": "האוניברסיטה הפתוחה",
+      "officialUrl": "https://che.org.il/%D7%9E%D7%95%D7%A1%D7%93%D7%95%D7%AA-%D7%9C%D7%99%D7%9E%D7%95%D7%93/?area=%D7%90%D7%96%D7%95%D7%A8+%D7%94%D7%A9%D7%A8%D7%95%D7%9F#15335",
+      "documentSha256": "9b9e46d0a61a93756cb8e0f57a03c1fa277c35c8d622d52ef3bf2af89c1cdce5",
+      "matchedInstitutionId": "15335"
+    },
+    {
+      "name": "האקדמיה למוסיקה ולמחול בירושלים",
+      "officialUrl": "https://che.org.il/%D7%9E%D7%95%D7%A1%D7%93%D7%95%D7%AA-%D7%9C%D7%99%D7%9E%D7%95%D7%93/?area=%D7%90%D7%96%D7%95%D7%A8+%D7%99%D7%A8%D7%95%D7%A9%D7%9C%D7%99%D7%9D#15336",
+      "documentSha256": "4636f576e54e9afc978eed5dfaf55564e7c438370f8dd450f5ac2674bc80359c",
+      "matchedInstitutionId": "15336"
+    },
+    {
+      "name": "הטכניון – מכון טכנולוגי לישראל",
+      "officialUrl": "https://che.org.il/%D7%9E%D7%95%D7%A1%D7%93%D7%95%D7%AA-%D7%9C%D7%99%D7%9E%D7%95%D7%93/?area=%D7%90%D7%96%D7%95%D7%A8+%D7%97%D7%99%D7%A4%D7%94#15337",
+      "documentSha256": "21242fab2f59c9660fe028a069ff3888b1b5927f4c90afa0f141c41ce8c40aad",
+      "matchedInstitutionId": "15337"
+    },
+    {
+      "name": "המכללה האקדמית אחוה",
+      "officialUrl": "https://che.org.il/%D7%9E%D7%95%D7%A1%D7%93%D7%95%D7%AA-%D7%9C%D7%99%D7%9E%D7%95%D7%93/?area=%D7%90%D7%96%D7%95%D7%A8+%D7%94%D7%93%D7%A8%D7%95%D7%9D#15339",
+      "documentSha256": "91fd4321bd3e0bb4d2303048a1cc2dd5edd2014bbdaaeb07e963c16ec60760b7",
+      "matchedInstitutionId": "15339"
+    },
+    {
+      "name": "המכללה האקדמית אשקלון",
+      "officialUrl": "https://che.org.il/%D7%9E%D7%95%D7%A1%D7%93%D7%95%D7%AA-%D7%9C%D7%99%D7%9E%D7%95%D7%93/?area=%D7%90%D7%96%D7%95%D7%A8+%D7%94%D7%93%D7%A8%D7%95%D7%9D#15340",
+      "documentSha256": "91fd4321bd3e0bb4d2303048a1cc2dd5edd2014bbdaaeb07e963c16ec60760b7",
+      "matchedInstitutionId": "15340"
+    },
+    {
+      "name": "המכללה האקדמית בית-ברל",
+      "officialUrl": "https://che.org.il/%D7%9E%D7%95%D7%A1%D7%93%D7%95%D7%AA-%D7%9C%D7%99%D7%9E%D7%95%D7%93/?area=%D7%90%D7%96%D7%95%D7%A8+%D7%94%D7%A9%D7%A8%D7%95%D7%9F#15341",
+      "documentSha256": "9b9e46d0a61a93756cb8e0f57a03c1fa277c35c8d622d52ef3bf2af89c1cdce5",
+      "matchedInstitutionId": "15341"
+    },
+    {
+      "name": "המכללה האקדמית גליל מערבי",
+      "officialUrl": "https://che.org.il/%D7%9E%D7%95%D7%A1%D7%93%D7%95%D7%AA-%D7%9C%D7%99%D7%9E%D7%95%D7%93/?area=%D7%90%D7%96%D7%95%D7%A8+%D7%94%D7%A6%D7%A4%D7%95%D7%9F#15342",
+      "documentSha256": "b9cb57013b6e6994d981e10b040011e0e0aba67dd16e207c274fcf940c4e3902",
+      "matchedInstitutionId": "15342"
+    },
+    {
+      "name": "המכללה האקדמית הדתית לחינוך שאנן",
+      "officialUrl": "https://che.org.il/%D7%9E%D7%95%D7%A1%D7%93%D7%95%D7%AA-%D7%9C%D7%99%D7%9E%D7%95%D7%93/?area=%D7%90%D7%96%D7%95%D7%A8+%D7%97%D7%99%D7%A4%D7%94#15346",
+      "documentSha256": "21242fab2f59c9660fe028a069ff3888b1b5927f4c90afa0f141c41ce8c40aad",
+      "matchedInstitutionId": "15346"
+    },
+    {
+      "name": "המכללה האקדמית הערבית לחינוך בישראל – חיפה",
+      "officialUrl": "https://che.org.il/%D7%9E%D7%95%D7%A1%D7%93%D7%95%D7%AA-%D7%9C%D7%99%D7%9E%D7%95%D7%93/?area=%D7%90%D7%96%D7%95%D7%A8+%D7%97%D7%99%D7%A4%D7%94#15347",
+      "documentSha256": "21242fab2f59c9660fe028a069ff3888b1b5927f4c90afa0f141c41ce8c40aad",
+      "matchedInstitutionId": "15347"
+    },
+    {
+      "name": "המכללה האקדמית חמדת",
+      "officialUrl": "https://che.org.il/%D7%9E%D7%95%D7%A1%D7%93%D7%95%D7%AA-%D7%9C%D7%99%D7%9E%D7%95%D7%93/?area=%D7%90%D7%96%D7%95%D7%A8+%D7%94%D7%A9%D7%A4%D7%9C%D7%94#15325",
+      "documentSha256": "2230e900d94d513c9eec08690b600a459bfe42e18cd4aeb7a842d696425cc421",
+      "matchedInstitutionId": "15325"
+    },
+    {
+      "name": "המכללה האקדמית כנרת",
+      "officialUrl": "https://che.org.il/%D7%9E%D7%95%D7%A1%D7%93%D7%95%D7%AA-%D7%9C%D7%99%D7%9E%D7%95%D7%93/?area=%D7%90%D7%96%D7%95%D7%A8+%D7%94%D7%A6%D7%A4%D7%95%D7%9F#15348",
+      "documentSha256": "b9cb57013b6e6994d981e10b040011e0e0aba67dd16e207c274fcf940c4e3902",
+      "matchedInstitutionId": "15348"
+    },
+    {
+      "name": "המכללה האקדמית להנדסה בראודה בכרמיאל",
+      "officialUrl": "https://che.org.il/%D7%9E%D7%95%D7%A1%D7%93%D7%95%D7%AA-%D7%9C%D7%99%D7%9E%D7%95%D7%93/?area=%D7%90%D7%96%D7%95%D7%A8+%D7%94%D7%A6%D7%A4%D7%95%D7%9F#15349",
+      "documentSha256": "b9cb57013b6e6994d981e10b040011e0e0aba67dd16e207c274fcf940c4e3902",
+      "matchedInstitutionId": "15349"
+    },
+    {
+      "name": "המכללה האקדמית להנדסה ע”ש סמי שמעון",
+      "officialUrl": "https://che.org.il/%D7%9E%D7%95%D7%A1%D7%93%D7%95%D7%AA-%D7%9C%D7%99%D7%9E%D7%95%D7%93/?area=%D7%90%D7%96%D7%95%D7%A8+%D7%94%D7%93%D7%A8%D7%95%D7%9D#15352",
+      "documentSha256": "91fd4321bd3e0bb4d2303048a1cc2dd5edd2014bbdaaeb07e963c16ec60760b7",
+      "matchedInstitutionId": "15352"
+    },
+    {
+      "name": "המכללה האקדמית לחינוך גבעת וושינגטון",
+      "officialUrl": "https://che.org.il/%D7%9E%D7%95%D7%A1%D7%93%D7%95%D7%AA-%D7%9C%D7%99%D7%9E%D7%95%D7%93/?area=%D7%90%D7%96%D7%95%D7%A8+%D7%94%D7%A9%D7%A4%D7%9C%D7%94#15354",
+      "documentSha256": "2230e900d94d513c9eec08690b600a459bfe42e18cd4aeb7a842d696425cc421",
+      "matchedInstitutionId": "15354"
+    },
+    {
+      "name": "המכללה האקדמית לחינוך ע\"ש א. ד. גורדון",
+      "officialUrl": "https://che.org.il/%D7%9E%D7%95%D7%A1%D7%93%D7%95%D7%AA-%D7%9C%D7%99%D7%9E%D7%95%D7%93/?area=%D7%90%D7%96%D7%95%D7%A8+%D7%97%D7%99%D7%A4%D7%94#15366",
+      "documentSha256": "21242fab2f59c9660fe028a069ff3888b1b5927f4c90afa0f141c41ce8c40aad",
+      "matchedInstitutionId": "15366"
+    },
+    {
+      "name": "המכללה האקדמית לחינוך ע\"ש דוד ילין",
+      "officialUrl": "https://che.org.il/%D7%9E%D7%95%D7%A1%D7%93%D7%95%D7%AA-%D7%9C%D7%99%D7%9E%D7%95%D7%93/?area=%D7%90%D7%96%D7%95%D7%A8+%D7%99%D7%A8%D7%95%D7%A9%D7%9C%D7%99%D7%9D#15367",
+      "documentSha256": "4636f576e54e9afc978eed5dfaf55564e7c438370f8dd450f5ac2674bc80359c",
+      "matchedInstitutionId": "15367"
+    },
+    {
+      "name": "המכללה האקדמית לחינוך ע\"ש קיי",
+      "officialUrl": "https://che.org.il/%D7%9E%D7%95%D7%A1%D7%93%D7%95%D7%AA-%D7%9C%D7%99%D7%9E%D7%95%D7%93/?area=%D7%90%D7%96%D7%95%D7%A8+%D7%94%D7%93%D7%A8%D7%95%D7%9D#15356",
+      "documentSha256": "91fd4321bd3e0bb4d2303048a1cc2dd5edd2014bbdaaeb07e963c16ec60760b7",
+      "matchedInstitutionId": "15356"
+    },
+    {
+      "name": "המכללה האקדמית נתניה",
+      "officialUrl": "https://che.org.il/%D7%9E%D7%95%D7%A1%D7%93%D7%95%D7%AA-%D7%9C%D7%99%D7%9E%D7%95%D7%93/?area=%D7%90%D7%96%D7%95%D7%A8+%D7%94%D7%A9%D7%A8%D7%95%D7%9F#15358",
+      "documentSha256": "9b9e46d0a61a93756cb8e0f57a03c1fa277c35c8d622d52ef3bf2af89c1cdce5",
+      "matchedInstitutionId": "15358"
+    },
+    {
+      "name": "המכללה האקדמית ספיר",
+      "officialUrl": "https://che.org.il/%D7%9E%D7%95%D7%A1%D7%93%D7%95%D7%AA-%D7%9C%D7%99%D7%9E%D7%95%D7%93/?area=%D7%90%D7%96%D7%95%D7%A8+%D7%94%D7%93%D7%A8%D7%95%D7%9D#15359",
+      "documentSha256": "91fd4321bd3e0bb4d2303048a1cc2dd5edd2014bbdaaeb07e963c16ec60760b7",
+      "matchedInstitutionId": "15359"
+    },
+    {
+      "name": "המכללה האקדמית עמק יזרעאל ע\"ש מקס שטרן",
+      "officialUrl": "https://che.org.il/%D7%9E%D7%95%D7%A1%D7%93%D7%95%D7%AA-%D7%9C%D7%99%D7%9E%D7%95%D7%93/?area=%D7%90%D7%96%D7%95%D7%A8+%D7%94%D7%A6%D7%A4%D7%95%D7%9F#15360",
+      "documentSha256": "b9cb57013b6e6994d981e10b040011e0e0aba67dd16e207c274fcf940c4e3902",
+      "matchedInstitutionId": "15360"
+    },
+    {
+      "name": "המכללה האקדמית צפת",
+      "officialUrl": "https://che.org.il/%D7%9E%D7%95%D7%A1%D7%93%D7%95%D7%AA-%D7%9C%D7%99%D7%9E%D7%95%D7%93/?area=%D7%90%D7%96%D7%95%D7%A8+%D7%94%D7%A6%D7%A4%D7%95%D7%9F#15361",
+      "documentSha256": "b9cb57013b6e6994d981e10b040011e0e0aba67dd16e207c274fcf940c4e3902",
+      "matchedInstitutionId": "15361"
+    },
+    {
+      "name": "המכללה האקדמית רמת גן",
+      "officialUrl": "https://che.org.il/%D7%9E%D7%95%D7%A1%D7%93%D7%95%D7%AA-%D7%9C%D7%99%D7%9E%D7%95%D7%93/?area=%D7%90%D7%96%D7%95%D7%A8+%D7%AA%D7%9C+%D7%90%D7%91%D7%99%D7%91#15357",
+      "documentSha256": "474a820c844b007651c2bc778c0227c1ee1e36890b057d264278ad0a4030d9f7",
+      "matchedInstitutionId": "15357"
+    },
+    {
+      "name": "המכללה האקדמית תל-אביב יפו",
+      "officialUrl": "https://che.org.il/%D7%9E%D7%95%D7%A1%D7%93%D7%95%D7%AA-%D7%9C%D7%99%D7%9E%D7%95%D7%93/?area=%D7%90%D7%96%D7%95%D7%A8+%D7%AA%D7%9C+%D7%90%D7%91%D7%99%D7%91#15362",
+      "documentSha256": "474a820c844b007651c2bc778c0227c1ee1e36890b057d264278ad0a4030d9f7",
+      "matchedInstitutionId": "15362"
+    },
+    {
+      "name": "המסלול האקדמי המכללה למינהל",
+      "officialUrl": "https://che.org.il/%D7%9E%D7%95%D7%A1%D7%93%D7%95%D7%AA-%D7%9C%D7%99%D7%9E%D7%95%D7%93/?area=%D7%90%D7%96%D7%95%D7%A8+%D7%AA%D7%9C+%D7%90%D7%91%D7%99%D7%91#15368",
+      "documentSha256": "474a820c844b007651c2bc778c0227c1ee1e36890b057d264278ad0a4030d9f7",
+      "matchedInstitutionId": "15368"
+    },
+    {
+      "name": "המרכז האקדמי הרב תחומי ירושלים",
+      "officialUrl": "https://che.org.il/%D7%9E%D7%95%D7%A1%D7%93%D7%95%D7%AA-%D7%9C%D7%99%D7%9E%D7%95%D7%93/?area=%D7%90%D7%96%D7%95%D7%A8+%D7%99%D7%A8%D7%95%D7%A9%D7%9C%D7%99%D7%9D#15344",
+      "documentSha256": "4636f576e54e9afc978eed5dfaf55564e7c438370f8dd450f5ac2674bc80359c",
+      "matchedInstitutionId": "15344"
+    },
+    {
+      "name": "המרכז האקדמי לב",
+      "officialUrl": "https://che.org.il/%D7%9E%D7%95%D7%A1%D7%93%D7%95%D7%AA-%D7%9C%D7%99%D7%9E%D7%95%D7%93/?area=%D7%90%D7%96%D7%95%D7%A8+%D7%99%D7%A8%D7%95%D7%A9%D7%9C%D7%99%D7%9D#15332",
+      "documentSha256": "4636f576e54e9afc978eed5dfaf55564e7c438370f8dd450f5ac2674bc80359c",
+      "matchedInstitutionId": "15332"
+    },
+    {
+      "name": "המרכז האקדמי לוינסקי-וינגייט",
+      "officialUrl": "https://che.org.il/%D7%9E%D7%95%D7%A1%D7%93%D7%95%D7%AA-%D7%9C%D7%99%D7%9E%D7%95%D7%93/?area=%D7%90%D7%96%D7%95%D7%A8+%D7%AA%D7%9C+%D7%90%D7%91%D7%99%D7%91#15386",
+      "documentSha256": "474a820c844b007651c2bc778c0227c1ee1e36890b057d264278ad0a4030d9f7",
+      "matchedInstitutionId": "15386"
+    },
+    {
+      "name": "המרכז האקדמי למשפט ולעסקים",
+      "officialUrl": "https://che.org.il/%D7%9E%D7%95%D7%A1%D7%93%D7%95%D7%AA-%D7%9C%D7%99%D7%9E%D7%95%D7%93/?area=%D7%90%D7%96%D7%95%D7%A8+%D7%AA%D7%9C+%D7%90%D7%91%D7%99%D7%91#15371",
+      "documentSha256": "474a820c844b007651c2bc778c0227c1ee1e36890b057d264278ad0a4030d9f7",
+      "matchedInstitutionId": "15371"
+    },
+    {
+      "name": "המרכז האקדמי פרס",
+      "officialUrl": "https://che.org.il/%D7%9E%D7%95%D7%A1%D7%93%D7%95%D7%AA-%D7%9C%D7%99%D7%9E%D7%95%D7%93/?area=%D7%90%D7%96%D7%95%D7%A8+%D7%94%D7%A9%D7%A4%D7%9C%D7%94#15373",
+      "documentSha256": "2230e900d94d513c9eec08690b600a459bfe42e18cd4aeb7a842d696425cc421",
+      "matchedInstitutionId": "15373"
+    },
+    {
+      "name": "המרכז האקדמי רופין",
+      "officialUrl": "https://che.org.il/%D7%9E%D7%95%D7%A1%D7%93%D7%95%D7%AA-%D7%9C%D7%99%D7%9E%D7%95%D7%93/?area=%D7%90%D7%96%D7%95%D7%A8+%D7%94%D7%A9%D7%A8%D7%95%D7%9F#15374",
+      "documentSha256": "9b9e46d0a61a93756cb8e0f57a03c1fa277c35c8d622d52ef3bf2af89c1cdce5",
+      "matchedInstitutionId": "15374"
+    },
+    {
+      "name": "המרכז האקדמי שלם",
+      "officialUrl": "https://che.org.il/%D7%9E%D7%95%D7%A1%D7%93%D7%95%D7%AA-%D7%9C%D7%99%D7%9E%D7%95%D7%93/?area=%D7%90%D7%96%D7%95%D7%A8+%D7%99%D7%A8%D7%95%D7%A9%D7%9C%D7%99%D7%9D#24404",
+      "documentSha256": "4636f576e54e9afc978eed5dfaf55564e7c438370f8dd450f5ac2674bc80359c",
+      "matchedInstitutionId": "24404"
+    },
+    {
+      "name": "המרכז האקדמי שערי מדע ומשפט",
+      "officialUrl": "https://che.org.il/%D7%9E%D7%95%D7%A1%D7%93%D7%95%D7%AA-%D7%9C%D7%99%D7%9E%D7%95%D7%93/?area=%D7%90%D7%96%D7%95%D7%A8+%D7%94%D7%A9%D7%A8%D7%95%D7%9F#15388",
+      "documentSha256": "9b9e46d0a61a93756cb8e0f57a03c1fa277c35c8d622d52ef3bf2af89c1cdce5",
+      "matchedInstitutionId": "15388"
+    },
+    {
+      "name": "הקריה האקדמית אונו",
+      "officialUrl": "https://che.org.il/%D7%9E%D7%95%D7%A1%D7%93%D7%95%D7%AA-%D7%9C%D7%99%D7%9E%D7%95%D7%93/?area=%D7%90%D7%96%D7%95%D7%A8+%D7%AA%D7%9C+%D7%90%D7%91%D7%99%D7%91#15377",
+      "documentSha256": "474a820c844b007651c2bc778c0227c1ee1e36890b057d264278ad0a4030d9f7",
+      "matchedInstitutionId": "15377"
+    },
+    {
+      "name": "מכון ויצמן למדע",
+      "officialUrl": "https://che.org.il/%D7%9E%D7%95%D7%A1%D7%93%D7%95%D7%AA-%D7%9C%D7%99%D7%9E%D7%95%D7%93/?area=%D7%90%D7%96%D7%95%D7%A8+%D7%94%D7%A9%D7%A4%D7%9C%D7%94#15378",
+      "documentSha256": "2230e900d94d513c9eec08690b600a459bfe42e18cd4aeb7a842d696425cc421",
+      "matchedInstitutionId": "15378"
+    },
+    {
+      "name": "מכון טכנולוגי חולון – HIT",
+      "officialUrl": "https://che.org.il/%D7%9E%D7%95%D7%A1%D7%93%D7%95%D7%AA-%D7%9C%D7%99%D7%9E%D7%95%D7%93/?area=%D7%90%D7%96%D7%95%D7%A8+%D7%AA%D7%9C+%D7%90%D7%91%D7%99%D7%91#15379",
+      "documentSha256": "474a820c844b007651c2bc778c0227c1ee1e36890b057d264278ad0a4030d9f7",
+      "matchedInstitutionId": "15379"
+    },
+    {
+      "name": "מכון שכטר למדעי היהדות",
+      "officialUrl": "https://che.org.il/%D7%9E%D7%95%D7%A1%D7%93%D7%95%D7%AA-%D7%9C%D7%99%D7%9E%D7%95%D7%93/?area=%D7%90%D7%96%D7%95%D7%A8+%D7%99%D7%A8%D7%95%D7%A9%D7%9C%D7%99%D7%9D#15381",
+      "documentSha256": "4636f576e54e9afc978eed5dfaf55564e7c438370f8dd450f5ac2674bc80359c",
+      "matchedInstitutionId": "15381"
+    },
+    {
+      "name": "מכללה אקדמית לחינוך \"אורנים\"",
+      "officialUrl": "https://che.org.il/%D7%9E%D7%95%D7%A1%D7%93%D7%95%D7%AA-%D7%9C%D7%99%D7%9E%D7%95%D7%93/?area=%D7%90%D7%96%D7%95%D7%A8+%D7%94%D7%A6%D7%A4%D7%95%D7%9F#15383",
+      "documentSha256": "b9cb57013b6e6994d981e10b040011e0e0aba67dd16e207c274fcf940c4e3902",
+      "matchedInstitutionId": "15383"
+    },
+    {
+      "name": "מכללה אקדמית לחינוך – אורות ישראל מיסודן של מכללת אורות ישראל ומכללת מורשת יעקב",
+      "officialUrl": "https://che.org.il/%D7%9E%D7%95%D7%A1%D7%93%D7%95%D7%AA-%D7%9C%D7%99%D7%9E%D7%95%D7%93/?area=%D7%90%D7%96%D7%95%D7%A8+%D7%AA%D7%9C+%D7%90%D7%91%D7%99%D7%91#15382",
+      "documentSha256": "474a820c844b007651c2bc778c0227c1ee1e36890b057d264278ad0a4030d9f7",
+      "matchedInstitutionId": "15382"
+    },
+    {
+      "name": "מכללה ירושלים",
+      "officialUrl": "https://che.org.il/%D7%9E%D7%95%D7%A1%D7%93%D7%95%D7%AA-%D7%9C%D7%99%D7%9E%D7%95%D7%93/?area=%D7%90%D7%96%D7%95%D7%A8+%D7%99%D7%A8%D7%95%D7%A9%D7%9C%D7%99%D7%9D#15384",
+      "documentSha256": "4636f576e54e9afc978eed5dfaf55564e7c438370f8dd450f5ac2674bc80359c",
+      "matchedInstitutionId": "15384"
+    },
+    {
+      "name": "מכללת סכנין להכשרת עובדי הוראה",
+      "officialUrl": "https://che.org.il/%D7%9E%D7%95%D7%A1%D7%93%D7%95%D7%AA-%D7%9C%D7%99%D7%9E%D7%95%D7%93/?area=%D7%90%D7%96%D7%95%D7%A8+%D7%94%D7%A6%D7%A4%D7%95%D7%9F#15387",
+      "documentSha256": "b9cb57013b6e6994d981e10b040011e0e0aba67dd16e207c274fcf940c4e3902",
+      "matchedInstitutionId": "15387"
+    },
+    {
+      "name": "סמינר הקיבוצים – המכללה לחינוך לטכנולוגיה ולאומנויות",
+      "officialUrl": "https://che.org.il/%D7%9E%D7%95%D7%A1%D7%93%D7%95%D7%AA-%D7%9C%D7%99%D7%9E%D7%95%D7%93/?area=%D7%90%D7%96%D7%95%D7%A8+%D7%AA%D7%9C+%D7%90%D7%91%D7%99%D7%91#15390",
+      "documentSha256": "474a820c844b007651c2bc778c0227c1ee1e36890b057d264278ad0a4030d9f7",
+      "matchedInstitutionId": "15390"
+    },
+    {
+      "name": "עזריאלי- מכללה אקדמית להנדסה ירושלים",
+      "officialUrl": "https://che.org.il/%D7%9E%D7%95%D7%A1%D7%93%D7%95%D7%AA-%D7%9C%D7%99%D7%9E%D7%95%D7%93/?area=%D7%90%D7%96%D7%95%D7%A8+%D7%99%D7%A8%D7%95%D7%A9%D7%9C%D7%99%D7%9D#15351",
+      "documentSha256": "4636f576e54e9afc978eed5dfaf55564e7c438370f8dd450f5ac2674bc80359c",
+      "matchedInstitutionId": "15351"
+    },
+    {
+      "name": "שנקר. הנדסה. עיצוב. אמנות",
+      "officialUrl": "https://che.org.il/%D7%9E%D7%95%D7%A1%D7%93%D7%95%D7%AA-%D7%9C%D7%99%D7%9E%D7%95%D7%93/?area=%D7%90%D7%96%D7%95%D7%A8+%D7%AA%D7%9C+%D7%90%D7%91%D7%99%D7%91#15391",
+      "documentSha256": "474a820c844b007651c2bc778c0227c1ee1e36890b057d264278ad0a4030d9f7",
+      "matchedInstitutionId": "15391"
+    },
+    {
+      "name": "תלפיות – המכללה האקדמית לחינוך",
+      "officialUrl": "https://che.org.il/%D7%9E%D7%95%D7%A1%D7%93%D7%95%D7%AA-%D7%9C%D7%99%D7%9E%D7%95%D7%93/?area=%D7%90%D7%96%D7%95%D7%A8+%D7%AA%D7%9C+%D7%90%D7%91%D7%99%D7%91#15353",
+      "documentSha256": "474a820c844b007651c2bc778c0227c1ee1e36890b057d264278ad0a4030d9f7",
+      "matchedInstitutionId": "15353"
+    }
+  ]
+}

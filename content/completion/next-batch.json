@@ -3,33 +3,38 @@
   "items": [
     {
       "requirement": "worksheets",
-      "status": "open",
+      "status": "verified-in-production",
       "priority": "highest",
-      "next": "Read live supplemental and primary pack receipts and check actual public previews, paper prerequisites and private answer explanations. Continue writing original printables with independent answer checks, including high-school humanities and kindergarten tasks. Prefer new objectives for underserved lessons."
+      "next": "Reconcile live counts and reopen only if previously qualifying resources become unavailable or cease to satisfy the editorial criteria.",
+      "observed": 1001
     },
     {
       "requirement": "guides",
       "status": "verified-in-production",
-      "next": "Keep published editions available and recheck every version on subsequent reconciliation. All original catalogue guides expanded. Continue holding any new manuscripts that fail independent editorial review.",
+      "next": "Reconcile live counts and reopen only if previously qualifying resources become unavailable or cease to satisfy the editorial criteria.",
       "evidence": [
         "content/completion/original-guides-verification.json",
         "content/completion/guide-depth.jsonl"
-      ]
+      ],
+      "observed": 500
     },
     {
       "requirement": "lessons",
-      "status": "open",
-      "next": "Select unserved teaching intents with an explanation, worked solution, independent activity and feedback. Check the resource is discoverable in the correct audience centre."
+      "status": "verified-in-production",
+      "next": "Reconcile live counts and reopen only if previously qualifying resources become unavailable or cease to satisfy the editorial criteria.",
+      "observed": 500
     },
     {
       "requirement": "calendarPages",
-      "status": "verified-at-last-crawl",
-      "next": "Recheck the 100 detailed Israeli education calendars, source links and dates on the next academic-year change. The December 3 live crawl verified 730 visible dated rows."
+      "status": "verified-in-production",
+      "next": "Reconcile live counts and reopen only if previously qualifying resources become unavailable or cease to satisfy the editorial criteria.",
+      "observed": 100
     },
     {
       "requirement": "healthyNewsSources",
-      "status": "verified-at-last-crawl",
-      "next": "Monitor 48-hour freshness across the registered source set. Reopen the target if fewer than 100 have fresh successful checks."
+      "status": "verified-in-production",
+      "next": "Reconcile live counts and reopen only if previously qualifying resources become unavailable or cease to satisfy the editorial criteria.",
+      "observed": 114
     },
     {
       "requirement": "productionInstalledPwa",
@@ -49,138 +54,21 @@
     "dailyCapUsd": 8,
     "basis": "Separate editorial reservations, metered input/output and unconfirmed obligations are reported at receipt time."
   },
-  "asOf": "2026-12-04T12:33:34.640449+00:00",
-  "release": "8b4c6f480b43ab2201f606f748329dd14e6d1696",
+  "asOf": "2026-12-04T13:18:15.042845+00:00",
+  "release": "c94f1dc8f923cc14dbfbd0165b18dd745eb47373",
   "verifiedRemaining": {
     "guides": 0,
-    "lessons": 74,
-    "worksheets": 221,
+    "lessons": 0,
+    "worksheets": 0,
     "toolsAndGames": 0,
     "games": 0,
     "calendarPages": 0,
     "institutions": 0,
     "healthyNewsSources": 0,
-    "publicPagesExcludingNews": 275,
+    "publicPagesExcludingNews": 0,
     "reviewedIntents": 0,
     "reviewedPhrases": 0
   },
-  "nextIsolatedBatch": {
-    "priority": "Independent standalone worksheet writing and checked answers, then original lessons",
-    "selection": "Select three unrelated teaching decisions from the outstanding curriculum. Compare canonical previews and all corresponding worksheet siblings, including remote work. Prefer an underserved age and subject. Include useful printable instructions, original cases, independently solve every answer, render real PDFs, check protected delivery and verify live URL membership.",
-    "research": [
-      "Grade-nine movement and interpreting quadratic graphs, with individually checked quantitative exercises",
-      "Fourth-grade Hebrew prepositions: compare meaning and attachment in a sentence with an actual primary linguistic source"
-    ],
-    "previouslyHeld": "Israeli notices from Shenkar and Al-Qasemi remain subject to renewed publisher-side evidence. Do not override the rights, feed, date or personal-data checks.",
-    "paid": "The daily window resets at 2026-12-05T00:00:00.000Z. Keep the $8 daily and $35 campaign ceilings.",
-    "proposedObjectives": [
-      {
-        "proposedLesson": "grade-nine-trip-average-speed",
-        "candidateIntent": "KW0267",
-        "decision": "Contrast total distance over elapsed time with the mean of leg speeds. Compare current catalog journeys and motion graphs first. Research an independent grade-level source before assigning the broad cluster.",
-        "proposedPapers": [
-          "Equal distances at unequal speeds",
-          "A stop between two measured legs",
-          "Solve a missing leg from total arrival time"
-        ]
-      },
-      {
-        "proposedLesson": "grade-nine-parabola-from-crossings-and-points",
-        "candidateIntents": [
-          "KW0249",
-          "KW0250"
-        ],
-        "decision": "Identify a graph from two roots plus a point away from the roots. Check completing-the-square and vertex lessons; avoid a new URL per synonym. Independently reconstruct each graph, including what cannot be inferred from roots alone."
-      },
-      {
-        "proposedLesson": "grade-four-hebrew-preposition-packing-map",
-        "candidateIntent": "KW0111",
-        "decision": "Teach how a Hebrew preposition changes the described relation in a room or route. Compare against existing English direction work and Hebrew grammar rows; design an original diagram and verify it on paper."
-      }
-    ],
-    "previousReleasedEvidence": [
-      "content/completion/observation-measurement-live.json",
-      "content/completion/observation-measurement-print.json",
-      "content/completion/observation-measurement-editorial.json"
-    ],
-    "checkedCandidateReferences": [
-      {
-        "candidate": "quadratic",
-        "url": "https://openstax.org/books/algebra-and-trigonometry-2e/pages/5-1-quadratic-functions",
-        "title": "5.1 Quadratic Functions - Algebra and Trigonometry 2e | OpenStax",
-        "sha256": "1af211ad8761345234de9b3d11650ecb9f83492d8a419db03e4f78197c4b7b2c",
-        "observedTeachingTerm": "parabola"
-      },
-      {
-        "candidate": "speed",
-        "url": "https://openstax.org/books/physics/pages/2-2-speed-and-velocity",
-        "title": "2.2 Speed and Velocity - Physics | OpenStax",
-        "sha256": "a7f52024a86c5f0c23a631970cf9db5b8bec0cdb451e107a120edf71ac9b785a",
-        "observedTeachingTerm": "average speed"
-      },
-      {
-        "candidate": "preposition",
-        "url": "https://raw.githubusercontent.com/UniversalDependencies/UD_Hebrew-HTB/9c6125f816a5f94e9db7f7e700197b1362e300d0/he_htb-ud-dev.conllu",
-        "title": "Universal Dependencies Hebrew HTB, pinned annotated development corpus",
-        "sha256": "4c7fcc2df3eeec7e0e06841cd2027d2c6f0fe7519758f56a8775ba0a5c6c6640",
-        "verifiedADPTokens": 1868,
-        "scope": "Teacher reference for Hebrew adpositions. Grade-four texts and questions should be newly written."
-      }
-    ],
-    "productionNote": "The Render service has one instance with an attached disk. Coalesce eligible changes before deploying to limit restarts. Verify public recovery and private guards against the release SHA.",
-    "candidateIntentRecords": [
-      {
-        "id": "KW0111",
-        "primary": "מילות יחס כיתה ד",
-        "variants": [
-          "מילות יחס לכיתה ד",
-          "תרגילים במילות יחס כיתה ד",
-          "מילות יחס כיתה ד עם פתרונות",
-          "דפי עבודה מילות יחס כיתה ד להדפסה",
-          "עברית כיתה ד מילות יחס",
-          "מילות יחס כיתה ד תרגול אונליין"
-        ],
-        "canonical": null
-      },
-      {
-        "id": "KW0249",
-        "primary": "פונקציה ריבועית כיתה ט",
-        "variants": [
-          "פונקציה ריבועית לכיתה ט",
-          "תרגילים בפונקציה ריבועית כיתה ט",
-          "פונקציה ריבועית כיתה ט עם פתרונות",
-          "דפי עבודה פונקציה ריבועית כיתה ט להדפסה",
-          "מתמטיקה כיתה ט פונקציה ריבועית",
-          "פונקציה ריבועית כיתה ט תרגול אונליין"
-        ],
-        "canonical": null
-      },
-      {
-        "id": "KW0250",
-        "primary": "פרבולה כיתה ט",
-        "variants": [
-          "פרבולה לכיתה ט",
-          "תרגילים בפרבולה כיתה ט",
-          "פרבולה כיתה ט עם פתרונות",
-          "דפי עבודה פרבולה כיתה ט להדפסה",
-          "מתמטיקה כיתה ט פרבולה",
-          "פרבולה כיתה ט תרגול אונליין"
-        ],
-        "canonical": null
-      },
-      {
-        "id": "KW0267",
-        "primary": "תנועה ומהירות כיתה ט",
-        "variants": [
-          "תנועה ומהירות לכיתה ט",
-          "תרגילים בתנועה ומהירות כיתה ט",
-          "תנועה ומהירות כיתה ט עם פתרונות",
-          "דפי עבודה תנועה ומהירות כיתה ט להדפסה",
-          "פיזיקה כיתה ט תנועה ומהירות",
-          "תנועה ומהירות כיתה ט תרגול אונליין"
-        ],
-        "canonical": null
-      }
-    ]
-  }
+  "nextIsolatedBatch": null,
+  "acceptanceSnapshot": "latest-production-evidence.json"
 }

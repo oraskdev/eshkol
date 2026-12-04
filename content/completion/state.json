@@ -1,8 +1,8 @@
 {
-  "crawlStartedAt": "2026-12-04T12:30:36.999046+00:00",
-  "verifiedAt": "2026-12-04T12:33:34.640449+00:00",
-  "productionRelease": "8b4c6f480b43ab2201f606f748329dd14e6d1696",
-  "distinctPublicCanonicals": 1950,
+  "crawlStartedAt": "2026-12-04T13:14:29.032304+00:00",
+  "verifiedAt": "2026-12-04T13:18:15.042845+00:00",
+  "productionRelease": "c94f1dc8f923cc14dbfbd0165b18dd745eb47373",
+  "distinctPublicCanonicals": 2246,
   "currentRuntimeTracker": "https://kitaalef.com/api/editorial/progress",
   "snapshotBasis": "Fetched the 14-category public sitemap inventory and verified every declared canonical. Article verification records the rendered edition and article paragraph word count. Later publications are tracked by the live endpoint.",
   "origin": "https://kitaalef.com",
@@ -14,13 +14,13 @@
     },
     "lessons": {
       "target": 500,
-      "observed": 426,
-      "remaining": 74
+      "observed": 500,
+      "remaining": 0
     },
     "worksheets": {
       "target": 1000,
-      "observed": 779,
-      "remaining": 221
+      "observed": 1001,
+      "remaining": 0
     },
     "toolsAndGames": {
       "target": 100,
@@ -49,8 +49,8 @@
     },
     "publicPagesExcludingNews": {
       "target": 2200,
-      "observed": 1925,
-      "remaining": 275
+      "observed": 2221,
+      "remaining": 0
     },
     "reviewedIntents": {
       "target": 824,
@@ -64,8 +64,8 @@
     }
   },
   "live": {
-    "asOf": "2026-12-04T12:30:37.113Z",
-    "release": "8b4c6f480b43ab2201f606f748329dd14e6d1696",
+    "asOf": "2026-12-04T13:14:29.176Z",
+    "release": "c94f1dc8f923cc14dbfbd0165b18dd745eb47373",
     "targets": {
       "guides": 500,
       "lessons": 500,
@@ -81,47 +81,47 @@
     },
     "counts": {
       "guides": 501,
-      "lessons": 426,
-      "worksheets": 779,
+      "lessons": 500,
+      "worksheets": 1001,
       "games": 31,
       "toolsAndGames": 101,
       "calendarPages": 101,
       "institutions": 56,
       "healthyNewsSources": 125,
-      "publicPagesExcludingNews": 1946,
+      "publicPagesExcludingNews": 2242,
       "reviewedIntents": 824,
       "reviewedPhrases": 4739
     },
     "acceptanceCounts": {
       "guides": 500,
-      "lessons": 426,
-      "worksheets": 779,
+      "lessons": 500,
+      "worksheets": 1001,
       "games": 31,
       "toolsAndGames": 101,
       "calendarPages": 100,
       "institutions": 56,
       "healthyNewsSources": 114,
-      "publicPagesExcludingNews": 1925,
+      "publicPagesExcludingNews": 2221,
       "reviewedIntents": 824,
       "reviewedPhrases": 4739
     },
     "remaining": {
       "guides": 0,
-      "lessons": 74,
-      "worksheets": 221,
+      "lessons": 0,
+      "worksheets": 0,
       "toolsAndGames": 0,
       "games": 0,
       "calendarPages": 0,
       "institutions": 0,
       "healthyNewsSources": 0,
-      "publicPagesExcludingNews": 275,
+      "publicPagesExcludingNews": 0,
       "reviewedIntents": 0,
       "reviewedPhrases": 0
     },
-    "distinctPublicCanonicals": 1950,
+    "distinctPublicCanonicals": 2246,
     "reviewedEditionsLive": 500,
     "mappedIntents": 84,
-    "lastCompletedNewsCycle": "2026-12-04T12:30:25.398Z",
+    "lastCompletedNewsCycle": "2026-12-04T13:14:16.000Z",
     "registeredNewsSources": 143,
     "educationAndAcademicFeeds": {
       "registered": 132,
@@ -275,8 +275,8 @@
   },
   "sitemaps": {
     "https://kitaalef.com/sitemaps/site.xml": 23,
-    "https://kitaalef.com/sitemaps/learning.xml": 427,
-    "https://kitaalef.com/sitemaps/worksheets.xml": 780,
+    "https://kitaalef.com/sitemaps/learning.xml": 501,
+    "https://kitaalef.com/sitemaps/worksheets.xml": 1002,
     "https://kitaalef.com/sitemaps/kindergarten.xml": 1,
     "https://kitaalef.com/sitemaps/teachers.xml": 7,
     "https://kitaalef.com/sitemaps/parents.xml": 1,
@@ -296,5 +296,24 @@
     "items": "guide-depth.jsonl"
   },
   "editorialDecisions": "../seo/assessments.jsonl",
-  "execution": "workflow.json"
+  "execution": "workflow.json",
+  "worksheetVerification": {
+    "catalogueSignedPdfs": 508,
+    "publisherPdfReceipts": 493,
+    "total": 1001,
+    "artifacts": [
+      "all-static-print-checks.json",
+      "studio-answer-checks.json"
+    ],
+    "scope": "Authenticated production-mode build for static resources and durable published database receipts for the dynamic resources."
+  },
+  "editorialCompletionAutomation": {
+    "id": "Automation_e58f29f628588191a7618304ed85e1d5",
+    "title": "Publish KitaAlef learning content",
+    "status": "paused",
+    "enabled": false,
+    "timezone": "Asia/Jerusalem",
+    "recordedAt": "2026-12-04T13:21:03.988331+00:00",
+    "stopCondition": "All mandatory editorial quantity targets independently verified against production. The separate Render newsroom continues."
+  }
 }
