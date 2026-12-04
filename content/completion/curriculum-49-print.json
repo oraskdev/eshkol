@@ -1,0 +1,330 @@
+{
+  "checkedAt": "2026-12-04T05:49:01.475Z",
+  "scope": "Authenticated downloads on the isolated production build and synthetic local PostgreSQL. Public canonicals verified separately.",
+  "rows": [
+    {
+      "url": "https://kitaalef.com/worksheets/psalm-suffix-cards",
+      "bytes": 102001,
+      "sha256": "ec1b05894606fbeb793eb77819562cf57fd90cad327d2630376ae24e97ad573a",
+      "pages": 2,
+      "verifiedQrFooters": 2,
+      "reference": null,
+      "cacheControl": "private, no-store"
+    },
+    {
+      "url": "https://kitaalef.com/worksheets/psalm-question-answer-bridge",
+      "bytes": 101610,
+      "sha256": "1b164841dd281109e6e17bcc7e66a4450a84a4d1750e56b3ccbd098de4ff57fa",
+      "pages": 2,
+      "verifiedQrFooters": 2,
+      "reference": null,
+      "cacheControl": "private, no-store"
+    },
+    {
+      "url": "https://kitaalef.com/worksheets/psalm-stage-or-evidence",
+      "bytes": 102276,
+      "sha256": "44a2ef35882f381b7dbe6305587fef5e4564f0e0632edcf17bde19fca788f344",
+      "pages": 2,
+      "verifiedQrFooters": 2,
+      "reference": null,
+      "cacheControl": "private, no-store"
+    },
+    {
+      "url": "https://kitaalef.com/worksheets/restore-midrank-to-input",
+      "bytes": 98847,
+      "sha256": "7292cfa28752cd9700db10dd82453ac3722ee18e5fdb8823c964ce722f563c5c",
+      "pages": 2,
+      "verifiedQrFooters": 2,
+      "reference": "https://stat.ethz.ch/R-manual/R-devel/library/base/html/rank.html",
+      "cacheControl": "private, no-store"
+    },
+    {
+      "url": "https://kitaalef.com/worksheets/midrank-sum-audit",
+      "bytes": 99028,
+      "sha256": "dcdb93a9fe416c9b732575587378bce3e5ce3680248adce05247c2312009fa5f",
+      "pages": 2,
+      "verifiedQrFooters": 2,
+      "reference": "https://stat.ethz.ch/R-manual/R-devel/library/base/html/rank.html",
+      "cacheControl": "private, no-store"
+    },
+    {
+      "url": "https://kitaalef.com/worksheets/rank-two-conventions",
+      "bytes": 99238,
+      "sha256": "f549a5e3f5c6b9b82782c454f1e902cbeb15a9dcfd1b5df3a7c123d1d57f8336",
+      "pages": 2,
+      "verifiedQrFooters": 2,
+      "reference": "https://stat.ethz.ch/R-manual/R-devel/library/base/html/rank.html",
+      "cacheControl": "private, no-store"
+    },
+    {
+      "url": "https://kitaalef.com/worksheets/movement-legend-sequence",
+      "bytes": 96675,
+      "sha256": "fc22e8fcbb087568128fad15defc299ef999d388ecef912025742b457c5026cd",
+      "pages": 2,
+      "verifiedQrFooters": 2,
+      "reference": null,
+      "cacheControl": "private, no-store"
+    },
+    {
+      "url": "https://kitaalef.com/worksheets/movement-legend-one-change",
+      "bytes": 95747,
+      "sha256": "6d8913ed2a506c9a195d676c81ad22a1298523abe06068039380b05b623f83aa",
+      "pages": 2,
+      "verifiedQrFooters": 2,
+      "reference": null,
+      "cacheControl": "private, no-store"
+    },
+    {
+      "url": "https://kitaalef.com/worksheets/movement-legend-missing-key",
+      "bytes": 97062,
+      "sha256": "b1c34639ebec880cc319fb3810a17a464eee58320426ed4423ccda5e55d73fb5",
+      "pages": 2,
+      "verifiedQrFooters": 2,
+      "reference": null,
+      "cacheControl": "private, no-store"
+    },
+    {
+      "url": "https://kitaalef.com/worksheets/cdf-flat-interval",
+      "bytes": 98923,
+      "sha256": "651b2b5428fd7964b01abb4e63a2d63f0b777a772ffd5c1f48192f155d89858c",
+      "pages": 2,
+      "verifiedQrFooters": 2,
+      "reference": "https://stat.ethz.ch/R-manual/R-devel/library/stats/html/ecdf.html",
+      "cacheControl": "private, no-store"
+    },
+    {
+      "url": "https://kitaalef.com/worksheets/cdf-jump-reconstruction",
+      "bytes": 97597,
+      "sha256": "fc56565cabf3884bcea51a791babec85c64f6220c78004dc802b77dec98655c6",
+      "pages": 2,
+      "verifiedQrFooters": 2,
+      "reference": "https://stat.ethz.ch/R-manual/R-devel/library/stats/html/ecdf.html",
+      "cacheControl": "private, no-store"
+    },
+    {
+      "url": "https://kitaalef.com/worksheets/cdf-bounds-from-two-counters",
+      "bytes": 99075,
+      "sha256": "e9b638dc149352f4b4598a1da64a0e9daee3413237de47972f6a097550d518bc",
+      "pages": 2,
+      "verifiedQrFooters": 2,
+      "reference": "https://stat.ethz.ch/R-manual/R-devel/library/stats/html/ecdf.html",
+      "cacheControl": "private, no-store"
+    },
+    {
+      "url": "https://kitaalef.com/worksheets/mad-two-sorts",
+      "bytes": 98382,
+      "sha256": "db3df065cb1a280e1154ef78a8dbfe43e4e2f29729a08a845182752dde6f947f",
+      "pages": 2,
+      "verifiedQrFooters": 2,
+      "reference": "https://stat.ethz.ch/R-manual/R-devel/library/stats/html/mad.html",
+      "cacheControl": "private, no-store"
+    },
+    {
+      "url": "https://kitaalef.com/worksheets/mad-zero-with-outlier",
+      "bytes": 98347,
+      "sha256": "d79f69873c13eda3616b43bdaa63e5bc86a53ca192eafc1ffe862c4000b44fbb",
+      "pages": 2,
+      "verifiedQrFooters": 2,
+      "reference": "https://stat.ethz.ch/R-manual/R-devel/library/stats/html/mad.html",
+      "cacheControl": "private, no-store"
+    },
+    {
+      "url": "https://kitaalef.com/worksheets/mad-change-of-unit",
+      "bytes": 99858,
+      "sha256": "3da8d74bae781690932fb0c674f19238abe99729222d8301b8978f93cd1cc99c",
+      "pages": 2,
+      "verifiedQrFooters": 2,
+      "reference": "https://stat.ethz.ch/R-manual/R-devel/library/stats/html/mad.html",
+      "cacheControl": "private, no-store"
+    },
+    {
+      "url": "https://kitaalef.com/worksheets/pair-rows-before-subtracting",
+      "bytes": 99933,
+      "sha256": "c32500c2109f78630dbdbd5c70277c0f7b71dbb56f3244cd818a53e6aed24231",
+      "pages": 2,
+      "verifiedQrFooters": 2,
+      "reference": "https://www.itl.nist.gov/div898/handbook/prc/section3/prc311.htm",
+      "cacheControl": "private, no-store"
+    },
+    {
+      "url": "https://kitaalef.com/worksheets/pairing-same-mean-different-count",
+      "bytes": 101439,
+      "sha256": "efe1bceea645620bc2770106f7ff4897a001215a31d10bd7ab4d58d7a7fdad01",
+      "pages": 2,
+      "verifiedQrFooters": 2,
+      "reference": "https://www.itl.nist.gov/div898/handbook/prc/section3/prc311.htm",
+      "cacheControl": "private, no-store"
+    },
+    {
+      "url": "https://kitaalef.com/worksheets/pair-incomplete-followup",
+      "bytes": 99694,
+      "sha256": "e589a9c4f9ea21699a885dd6d76d529526fde83f38bb70e3c36a76d3b9a0bde7",
+      "pages": 2,
+      "verifiedQrFooters": 2,
+      "reference": "https://www.itl.nist.gov/div898/handbook/prc/section3/prc311.htm",
+      "cacheControl": "private, no-store"
+    },
+    {
+      "url": "https://kitaalef.com/worksheets/bridge-two-courtyards",
+      "bytes": 98861,
+      "sha256": "5ca014a5ee4c1687cb2889f69b8136e7200204bf662503607734fef2e3e7bec0",
+      "pages": 2,
+      "verifiedQrFooters": 2,
+      "reference": "https://networkx.org/documentation/stable/reference/algorithms/generated/networkx.algorithms.bridges.bridges.html",
+      "cacheControl": "private, no-store"
+    },
+    {
+      "url": "https://kitaalef.com/worksheets/bridge-backup-link",
+      "bytes": 99101,
+      "sha256": "c724d1b4a9308dd393a2aefde1992e510522753b818e025c5808f1af0a77b987",
+      "pages": 2,
+      "verifiedQrFooters": 2,
+      "reference": "https://networkx.org/documentation/stable/reference/algorithms/generated/networkx.algorithms.bridges.bridges.html",
+      "cacheControl": "private, no-store"
+    },
+    {
+      "url": "https://kitaalef.com/worksheets/bridge-already-split",
+      "bytes": 97570,
+      "sha256": "afea7cc002a9714e64298ee4a2a94693686d81f121cb142f6b3899dbabbc4e4c",
+      "pages": 2,
+      "verifiedQrFooters": 2,
+      "reference": "https://networkx.org/documentation/stable/reference/algorithms/generated/networkx.algorithms.bridges.bridges.html",
+      "cacheControl": "private, no-store"
+    },
+    {
+      "url": "https://kitaalef.com/worksheets/order-two-valid-schedules",
+      "bytes": 98816,
+      "sha256": "5dc45530b4fdfd4eb53dc1e120e8208965f6c6d12da66504039da318ca709285",
+      "pages": 2,
+      "verifiedQrFooters": 2,
+      "reference": "https://docs.python.org/3/library/graphlib.html",
+      "cacheControl": "private, no-store"
+    },
+    {
+      "url": "https://kitaalef.com/worksheets/order-stalled-project",
+      "bytes": 98628,
+      "sha256": "7d2b658681327df77993601c169239515902f24408dc2d47e18725d2fd3a4c5e",
+      "pages": 2,
+      "verifiedQrFooters": 2,
+      "reference": "https://docs.python.org/3/library/graphlib.html",
+      "cacheControl": "private, no-store"
+    },
+    {
+      "url": "https://kitaalef.com/worksheets/order-independent-pair",
+      "bytes": 99311,
+      "sha256": "2cd68211d9afbef3ec0a84f500876753a2083a30fb9355f3c4ac0640462ccecf",
+      "pages": 2,
+      "verifiedQrFooters": 2,
+      "reference": "https://docs.python.org/3/library/graphlib.html",
+      "cacheControl": "private, no-store"
+    },
+    {
+      "url": "https://kitaalef.com/worksheets/teams-four-cycle-extra-link",
+      "bytes": 97707,
+      "sha256": "b75e5d393fa9fec96e23a2a3d04b55c379624836b21a3b13c33557d310f53983",
+      "pages": 2,
+      "verifiedQrFooters": 2,
+      "reference": "https://networkx.org/documentation/stable/reference/algorithms/generated/networkx.algorithms.bipartite.basic.color.html",
+      "cacheControl": "private, no-store"
+    },
+    {
+      "url": "https://kitaalef.com/worksheets/teams-independent-components",
+      "bytes": 97941,
+      "sha256": "ae106c09cf95c622fb8f07f0ab5654617d760adc28f502080b09fd948b03c1c8",
+      "pages": 2,
+      "verifiedQrFooters": 2,
+      "reference": "https://networkx.org/documentation/stable/reference/algorithms/generated/networkx.algorithms.bipartite.basic.color.html",
+      "cacheControl": "private, no-store"
+    },
+    {
+      "url": "https://kitaalef.com/worksheets/teams-color-or-capacity",
+      "bytes": 98677,
+      "sha256": "7d0006eafce8ea834cfcf4d9475c06bf7ae70f088ab9d06fbaad9a3b35580aa7",
+      "pages": 2,
+      "verifiedQrFooters": 2,
+      "reference": "https://networkx.org/documentation/stable/reference/algorithms/generated/networkx.algorithms.bipartite.basic.color.html",
+      "cacheControl": "private, no-store"
+    },
+    {
+      "url": "https://kitaalef.com/worksheets/matching-bottleneck-certificate",
+      "bytes": 101831,
+      "sha256": "a7ba0e6c246919b20b150dcab1d44d731d10aa183c7d64fa920d04cb5ce67799",
+      "pages": 2,
+      "verifiedQrFooters": 2,
+      "reference": "https://networkx.org/documentation/stable/reference/algorithms/generated/networkx.algorithms.bipartite.matching.maximum_matching.html",
+      "cacheControl": "private, no-store"
+    },
+    {
+      "url": "https://kitaalef.com/worksheets/matching-reroute-chain",
+      "bytes": 98462,
+      "sha256": "a25eff9ec2d60374b44fe0de00a614575fbb5792ac58c090acafa429c7ffa666",
+      "pages": 2,
+      "verifiedQrFooters": 2,
+      "reference": "https://networkx.org/documentation/stable/reference/algorithms/generated/networkx.algorithms.bipartite.matching.maximum_matching.html",
+      "cacheControl": "private, no-store"
+    },
+    {
+      "url": "https://kitaalef.com/worksheets/matching-maximum-or-stuck",
+      "bytes": 98580,
+      "sha256": "bd124f143fbb9537a3fa74877d6eaf40bf6fa281abe449e138c4f117df399b18",
+      "pages": 2,
+      "verifiedQrFooters": 2,
+      "reference": "https://networkx.org/documentation/stable/reference/algorithms/generated/networkx.algorithms.bipartite.matching.maximum_matching.html",
+      "cacheControl": "private, no-store"
+    },
+    {
+      "url": "https://kitaalef.com/worksheets/club-poster-time-slots",
+      "bytes": 99939,
+      "sha256": "ff56adc582d68584e171d9296c6ac0ea07fc753a91fc3dcb19658f2a6138bbcc",
+      "pages": 2,
+      "verifiedQrFooters": 2,
+      "reference": "https://learnenglish.britishcouncil.org/free-resources/grammar/a1-a2-grammar/prepositions-of-time-at-in-on",
+      "cacheControl": "private, no-store"
+    },
+    {
+      "url": "https://kitaalef.com/worksheets/calendar-editor-crossout",
+      "bytes": 100646,
+      "sha256": "4812685d1417da47962a76f5b307b9555c9fe679e7145e1b7609221ee6670c4b",
+      "pages": 2,
+      "verifiedQrFooters": 2,
+      "reference": "https://learnenglish.britishcouncil.org/free-resources/grammar/a1-a2-grammar/prepositions-of-time-at-in-on",
+      "cacheControl": "private, no-store"
+    },
+    {
+      "url": "https://kitaalef.com/worksheets/timetable-anonymous-slip",
+      "bytes": 100300,
+      "sha256": "c60fc387ae73fbec7568934daaefe209dad6657910dac861abc7d3878bfb9361",
+      "pages": 2,
+      "verifiedQrFooters": 2,
+      "reference": "https://learnenglish.britishcouncil.org/free-resources/grammar/a1-a2-grammar/prepositions-of-time-at-in-on",
+      "cacheControl": "private, no-store"
+    },
+    {
+      "url": "https://kitaalef.com/worksheets/interview-experience-switch",
+      "bytes": 100597,
+      "sha256": "a0acc77da6fa7534874d2def6f7cbaf4952da356daa7292948dd4b4bd7f5130a",
+      "pages": 2,
+      "verifiedQrFooters": 2,
+      "reference": "https://learnenglish.britishcouncil.org/free-resources/grammar/b1-b2/present-perfect",
+      "cacheControl": "private, no-store"
+    },
+    {
+      "url": "https://kitaalef.com/worksheets/newsroom-timeline-verbs",
+      "bytes": 101269,
+      "sha256": "7a88174e72b8abf9f9be2e57cd58eb9fd1a644f67132f95252b45cb7d222b694",
+      "pages": 2,
+      "verifiedQrFooters": 2,
+      "reference": "https://learnenglish.britishcouncil.org/free-resources/grammar/b1-b2/present-perfect",
+      "cacheControl": "private, no-store"
+    },
+    {
+      "url": "https://kitaalef.com/worksheets/unfinished-exhibition-log",
+      "bytes": 101272,
+      "sha256": "fadcd442d1d9eeaedd7f87beef736ea0f3714de1b3789e94b9cf25e4f37379ed",
+      "pages": 2,
+      "verifiedQrFooters": 2,
+      "reference": "https://learnenglish.britishcouncil.org/free-resources/grammar/b1-b2/present-perfect",
+      "cacheControl": "private, no-store"
+    }
+  ]
+}
