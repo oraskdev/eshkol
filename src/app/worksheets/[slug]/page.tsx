@@ -114,7 +114,7 @@ export default async function Page({ params }: Props) {
               <figcaption>מסלול 1 מתוך דף העבודה</figcaption>
             </figure>
           )}
-          <blockquote>{w.preview}</blockquote>
+          <blockquote style={code.length ? { whiteSpace: "pre-wrap" } : undefined}>{w.preview}</blockquote>
         </section>
         <p>
           שני עמודי A4 · שלוש משימות ועמוד פתרונות עם נימוקים · יצירה מקורית של
