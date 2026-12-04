@@ -138,6 +138,14 @@ export default async function Page({ params }: Props) {
             "report",
           ]}
         />
+        {w.sourceGuide && (
+          <p>
+            הרחבה במגזין ·{" "}
+            <Link href={"/magazine/" + w.sourceGuide.slug}>
+              {w.sourceGuide.title}
+            </Link>
+          </p>
+        )}
         <Link href={"/learn/" + w.topic}>להסבר ולתרגול בנושא ←</Link>
       </article>
     </SiteFrame>

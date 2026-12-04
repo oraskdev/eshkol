@@ -67,7 +67,15 @@ Promise.all([
   ),
   auxiliary(20000, "learning-capacity", learningCycle),
   auxiliary(65000, "worksheet-capacity", printCycle),
-  auxiliary(45000, "magazine-capacity", guideCycle),
+  auxiliary(
+    45000,
+    "magazine-capacity",
+    async (db) =>
+      (await guideCycle(db)) ||
+      (await printCycle(db, "workshop")) ||
+      (await printCycle(db)),
+  ),
+  auxiliary(85000, "workshop-application", (db) => printCycle(db, "workshop")),
   track("catalogue-printables", printCycle),
   track(
     "magazine",

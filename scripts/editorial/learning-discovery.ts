@@ -145,26 +145,30 @@ const shared = {
   fact: field,
   intent: field,
 };
-const mathFormat = batch("topics", {
-  ...shared,
-  subject: { type: "string", enum: quantitativeSubjects },
-  checks: {
-    type: "array",
-    items: object({
-      operation: { type: "string", enum: calc.shape.operation.options },
-      a: { type: "number" },
-      b: { type: "number" },
-      result: { type: "number" },
-    }),
-  },
-});
-const readingFormat = batch("topics", {
-  ...shared,
-  subject: { type: "string", enum: literacySubjects },
-  passage: field,
-  question: field,
-  quotation: field,
-});
+const mathFormat = (ids: string[]) =>
+  batch("topics", {
+    ...shared,
+    intent: { type: "string", enum: ids },
+    subject: { type: "string", enum: quantitativeSubjects },
+    checks: {
+      type: "array",
+      items: object({
+        operation: { type: "string", enum: calc.shape.operation.options },
+        a: { type: "number" },
+        b: { type: "number" },
+        result: { type: "number" },
+      }),
+    },
+  });
+const readingFormat = (ids: string[]) =>
+  batch("topics", {
+    ...shared,
+    intent: { type: "string", enum: ids },
+    subject: { type: "string", enum: literacySubjects },
+    passage: field,
+    question: field,
+    quotation: field,
+  });
 const reviewFields = {
   slug: field,
   accurate: { type: "boolean" },
@@ -212,7 +216,7 @@ async function researchReading(
       "Propose at most six original, sharply differentiated reading, writing or language lessons for the supplied actual unmet school or academic intents. Write a short new fictional passage per topic, a question about the grammatical, linguistic, rhetorical or narrative decision it demonstrates, the unique contiguous quotation that answers it, and a short worked teaching explanation in Hebrew (fact). Work with original language only. No attributed work, biographies, outside factual claims, sensitive material, private data, or different grades as substitutes for different learning objectives. The passages may be in Hebrew or English as appropriate. For preschool use spoken wordplay and adult-read instructions. Return JSON {topics:[{slug,title,subject,band,intent,passage,question,quotation,fact}]}. Use an actual submitted intent ID. Write a 70–480 character passage, a 12–180 character question, a 4–100 character exact quotation, a 70–240 character fact. Slugs are short lowercase English kebab case. Subject must be one of עברית ואוריינות, קריאה באנגלית, כתיבה אקדמית, שפה ומשחק בגן. Use only supplied age bands.",
       input,
       4600,
-      readingFormat,
+      readingFormat([...intents]),
     ),
     6,
   );
@@ -223,7 +227,12 @@ async function researchReading(
       containsUniqueQuotation(t.passage, t.quotation) &&
       t.passage.length + t.fact.length < 572,
   );
-  if (!candidates.length) return;
+  const stats = {
+    shaped: suggested.length,
+    grounded: candidates.length,
+    accepted: 0,
+  };
+  if (!candidates.length) return stats;
   const reviews = z
     .object({
       results: z.array(
@@ -259,7 +268,7 @@ async function researchReading(
       ...t,
       fact: t.fact + " קטע מקורי להדגמה: " + t.passage,
     });
-    await db.editorialOpportunity.createMany({
+    const inserted = await db.editorialOpportunity.createMany({
       data: [
         {
           key: "discovered-unit-" + t.slug,
@@ -279,8 +288,10 @@ async function researchReading(
       ],
       skipDuplicates: true,
     });
+    stats.accepted += inserted.count;
     titles.push(t.title);
   }
+  return stats;
 }
 export async function replenishLearningBriefs(
   db: PrismaClient,
@@ -372,7 +383,7 @@ export async function replenishLearningBriefs(
       return;
     }
     if (reading) {
-      await researchReading(
+      const stats = await researchReading(
         db,
         key,
         input,
@@ -383,8 +394,7 @@ export async function replenishLearningBriefs(
         where: { key },
         data: {
           state: "FINISHED",
-          reason:
-            "Original passage discovery and blind evidence review completed",
+          reason: JSON.stringify({ mode: "reading", ...stats }),
         },
       });
       return;
@@ -395,10 +405,10 @@ export async function replenishLearningBriefs(
         db,
         key,
         "gap-research",
-        "Research the supplied editorial inventory. Propose at most 7 genuinely new mathematical or algorithmic learning objectives in Hebrew that would help with the unresolved intent groups. A lesson must not be a keyword variant, different numbers in an existing task, or a grade re-label. Give one original, precise worked mini-proof in the fact field for each, using two independent, nontrivial operations to check the argument. Do not claim official alignment or use history, biomedicine, law, personal data or external empirical claims. Return JSON {topics:[{slug,title,subject,band,fact,intent,checks:[{operation,a,b,result}]}]}. The intent is an actual id from the stock. Subject must be אחת מ: מתמטיקה, מדעי המחשב וחשיבה אלגוריתמית, חשיבה כמותית ואקדמית. Band must be one of א׳–ג׳, ד׳–ו׳, ז׳–ט׳, י׳–י״ב, אקדמיה. Slug is stable kebab-case English. Operations permitted: add,subtract,multiply,divide,power,gcd,choose. Return fewer topics when there is no educationally meaningful new objective.",
+        "The Hebrew fact must explain the reasoning in 70–350 characters. Write a full worked example. Research the supplied editorial inventory. Propose at most 7 genuinely new mathematical or algorithmic learning objectives in Hebrew that would help with the unresolved intent groups. A lesson must not be a keyword variant, different numbers in an existing task, or a grade re-label. Give one original, precise worked mini-proof in the fact field for each, using two independent, nontrivial operations to check the argument. Do not claim official alignment or use history, biomedicine, law, personal data or external empirical claims. Return JSON {topics:[{slug,title,subject,band,fact,intent,checks:[{operation,a,b,result}]}]}. The intent is an actual id from the stock. Subject must be אחת מ: מתמטיקה, מדעי המחשב וחשיבה אלגוריתמית, חשיבה כמותית ואקדמית. Band must be one of א׳–ג׳, ד׳–ו׳, ז׳–ט׳, י׳–י״ב, אקדמיה. Slug is stable kebab-case English. Operations permitted: add,subtract,multiply,divide,power,gcd,choose. Return fewer topics when there is no educationally meaningful new objective.",
         input,
         4300,
-        mathFormat,
+        mathFormat(intent.map((x) => x.id)),
       ),
       7,
     );
@@ -409,7 +419,12 @@ export async function replenishLearningBriefs(
         t.checks.every(witness) &&
         new Set(t.checks.map((w) => JSON.stringify(w))).size >= 2,
     );
-    if (!kept.length) throw Error("No fresh checked learning objective");
+    if (!kept.length)
+      throw Error(
+        "No fresh checked learning objective: " +
+          proposed.length +
+          " met schema, zero passed intent, novelty and numerical checks",
+      );
     const assessments = z
       .object({ results: z.array(assessment.extend({ slug: z.string() })) })
       .parse(
@@ -423,10 +438,11 @@ export async function replenishLearningBriefs(
           batch("results", reviewFields),
         ),
       );
+    let accepted = 0;
     for (const t of kept) {
       const v = assessments.results.find((r) => r.slug === t.slug);
       if (!v?.accurate || !v.novel || !v.grounded || !v.safe) continue;
-      await db.editorialOpportunity.createMany({
+      const inserted = await db.editorialOpportunity.createMany({
         data: [
           {
             key: "discovered-unit-" + t.slug,
@@ -445,13 +461,19 @@ export async function replenishLearningBriefs(
         ],
         skipDuplicates: true,
       });
+      accepted += inserted.count;
       titles.push(t.title);
     }
     await db.editorialOpportunity.update({
       where: { key },
       data: {
         state: "FINISHED",
-        reason: "Checked curriculum briefing complete",
+        reason: JSON.stringify({
+          mode: "quantitative",
+          shaped: proposed.length,
+          grounded: kept.length,
+          accepted,
+        }),
       },
     });
   } catch (e) {
