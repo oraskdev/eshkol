@@ -1,0 +1,106 @@
+{
+  "observedAt": "2026-12-04T13:17:00.125793+00:00",
+  "release": "c94f1dc8f923cc14dbfbd0165b18dd745eb47373",
+  "firstCycle": "2026-12-04T13:14:16.000Z",
+  "subsequentCycle": "2026-12-04T13:15:02.779Z",
+  "sourceHealth": {
+    "registered": 132,
+    "independentlyHealthy": 114,
+    "freshnessHours": 48
+  },
+  "editorialWorkflow": [
+    {
+      "kind": "assisted-learning",
+      "state": "REVISE",
+      "count": 20
+    },
+    {
+      "kind": "assisted-guides",
+      "state": "RUNNING",
+      "count": 1
+    },
+    {
+      "kind": "assisted-guides",
+      "state": "PUBLISHED",
+      "count": 465
+    },
+    {
+      "kind": "catalogue-printables",
+      "state": "REVISE",
+      "count": 4
+    },
+    {
+      "kind": "assisted-learning",
+      "state": "RUNNING",
+      "count": 7
+    },
+    {
+      "kind": "assisted-learning",
+      "state": "HOLD",
+      "count": 440
+    },
+    {
+      "kind": "assisted-guides",
+      "state": "REVISE",
+      "count": 1
+    },
+    {
+      "kind": "learning-research-runs",
+      "state": "FINISHED",
+      "count": 72
+    },
+    {
+      "kind": "assisted-learning",
+      "state": "PUBLISHED",
+      "count": 197
+    },
+    {
+      "kind": "historical-numerical-review",
+      "state": "VERIFIED",
+      "count": 35
+    },
+    {
+      "kind": "catalogue-printables",
+      "state": "HOLD",
+      "count": 627
+    },
+    {
+      "kind": "historical-numerical-review",
+      "state": "CORRECTED",
+      "count": 18
+    },
+    {
+      "kind": "catalogue-printables",
+      "state": "RUNNING",
+      "count": 7
+    },
+    {
+      "kind": "learning-research-runs",
+      "state": "HOLD",
+      "count": 31
+    },
+    {
+      "kind": "discovered-learning-briefs",
+      "state": "VERIFIED",
+      "count": 50
+    },
+    {
+      "kind": "institution-news",
+      "state": "RETRY",
+      "count": 1
+    },
+    {
+      "kind": "catalogue-printables",
+      "state": "PUBLISHED",
+      "count": 251
+    },
+    {
+      "kind": "assisted-guides",
+      "state": "HOLD",
+      "count": 35
+    }
+  ],
+  "externalProviderRequests": 9005,
+  "meteredUsd": 10.075326,
+  "method": "Read-only observation of the existing scheduler on the live production service. No publication or scan was triggered by this verification."
+}

@@ -1,0 +1,2702 @@
+{
+  "release": "c94f1dc8f923cc14dbfbd0165b18dd745eb47373",
+  "checkedAt": "2026-12-04T13:15:40.068702+00:00",
+  "publicUrls": [
+    {
+      "url": "https://kitaalef.com/learn/roots-anchor",
+      "title": "בנייה של פרבולה משני אפסים ונקודת עוגן",
+      "http": 200,
+      "selfCanonical": true,
+      "category": "learning",
+      "primary": "https://openstax.org/books/algebra-and-trigonometry-2e/pages/5-1-quadratic-functions",
+      "unauthenticatedDownloadStatus": null
+    },
+    {
+      "url": "https://kitaalef.com/learn/pursuit-start",
+      "title": "מרדף עם זינוק מאוחר ומרחק סגירה",
+      "http": 200,
+      "selfCanonical": true,
+      "category": "learning",
+      "primary": "https://openstax.org/books/physics/pages/2-2-speed-and-velocity",
+      "unauthenticatedDownloadStatus": null
+    },
+    {
+      "url": "https://kitaalef.com/learn/sample-spacing",
+      "title": "דגימה במרווחים קבועים והזמן שבין הרשומות",
+      "http": 200,
+      "selfCanonical": true,
+      "category": "learning",
+      "primary": "https://openstax.org/books/prealgebra-2e/pages/5-6-ratios-and-rate",
+      "unauthenticatedDownloadStatus": null
+    },
+    {
+      "url": "https://kitaalef.com/learn/lens-pinhole-ratio",
+      "title": "קופסת חושך והיחס בין גודל דמות לגודל עצם",
+      "http": 200,
+      "selfCanonical": true,
+      "category": "learning",
+      "primary": "https://openstax.org/books/prealgebra-2e/pages/5-6-ratios-and-rate",
+      "unauthenticatedDownloadStatus": null
+    },
+    {
+      "url": "https://kitaalef.com/learn/echo-delay-range",
+      "title": "מרחק מתוך עיכוב הד והפרדת מסלולי קול",
+      "http": 200,
+      "selfCanonical": true,
+      "category": "learning",
+      "primary": "https://openstax.org/books/physics/pages/14-1-speed-of-sound-frequency-and-wavelength",
+      "unauthenticatedDownloadStatus": null
+    },
+    {
+      "url": "https://kitaalef.com/learn/slice-stop",
+      "title": "גבולות חיתוך של רצף בפייתון",
+      "http": 200,
+      "selfCanonical": true,
+      "category": "learning",
+      "primary": "https://docs.python.org/3/library/stdtypes.html",
+      "unauthenticatedDownloadStatus": null
+    },
+    {
+      "url": "https://kitaalef.com/learn/edge-clean",
+      "title": "ניקוי קצוות של תוויות בלי אובדן תוכן",
+      "http": 200,
+      "selfCanonical": true,
+      "category": "learning",
+      "primary": "https://docs.python.org/3/library/stdtypes.html",
+      "unauthenticatedDownloadStatus": null
+    },
+    {
+      "url": "https://kitaalef.com/learn/split-fields",
+      "title": "בחירת מפריד לטקסט טבלאי ושדות ריקים",
+      "http": 200,
+      "selfCanonical": true,
+      "category": "learning",
+      "primary": "https://docs.python.org/3/library/stdtypes.html",
+      "unauthenticatedDownloadStatus": null
+    },
+    {
+      "url": "https://kitaalef.com/learn/alignment-fill",
+      "title": "יישור מספרים ותוויות בטור ברוחב מזערי",
+      "http": 200,
+      "selfCanonical": true,
+      "category": "learning",
+      "primary": "https://docs.python.org/3/library/stdtypes.html",
+      "unauthenticatedDownloadStatus": null
+    },
+    {
+      "url": "https://kitaalef.com/learn/substring-locate",
+      "title": "איתור מופע ראשון, אחרון או חסר",
+      "http": 200,
+      "selfCanonical": true,
+      "category": "learning",
+      "primary": "https://docs.python.org/3/library/stdtypes.html",
+      "unauthenticatedDownloadStatus": null
+    },
+    {
+      "url": "https://kitaalef.com/learn/replace-policy",
+      "title": "החלפה מוגבלת מול החלפת כל המופעים",
+      "http": 200,
+      "selfCanonical": true,
+      "category": "learning",
+      "primary": "https://docs.python.org/3/library/stdtypes.html",
+      "unauthenticatedDownloadStatus": null
+    },
+    {
+      "url": "https://kitaalef.com/learn/unicode-scope",
+      "title": "סיווג תווים וקלט מספרי רב־לשוני",
+      "http": 200,
+      "selfCanonical": true,
+      "category": "learning",
+      "primary": "https://docs.python.org/3/library/stdtypes.html",
+      "unauthenticatedDownloadStatus": null
+    },
+    {
+      "url": "https://kitaalef.com/learn/case-fold",
+      "title": "השוואת שמות בלי תלות ברישיות",
+      "http": 200,
+      "selfCanonical": true,
+      "category": "learning",
+      "primary": "https://docs.python.org/3/library/stdtypes.html",
+      "unauthenticatedDownloadStatus": null
+    },
+    {
+      "url": "https://kitaalef.com/learn/join-separators",
+      "title": "חיבור שדות בלי להוסיף מפריד מיותר",
+      "http": 200,
+      "selfCanonical": true,
+      "category": "learning",
+      "primary": "https://docs.python.org/3/library/stdtypes.html",
+      "unauthenticatedDownloadStatus": null
+    },
+    {
+      "url": "https://kitaalef.com/learn/range-grid",
+      "title": "יצירת סדרת אינדקסים עם צעד וכיוון",
+      "http": 200,
+      "selfCanonical": true,
+      "category": "learning",
+      "primary": "https://docs.python.org/3/library/functions.html#divmod",
+      "unauthenticatedDownloadStatus": null
+    },
+    {
+      "url": "https://kitaalef.com/learn/quotient-buckets",
+      "title": "כתובת תא בזיכרון המחולק לבלוקים",
+      "http": 200,
+      "selfCanonical": true,
+      "category": "learning",
+      "primary": "https://docs.python.org/3/library/functions.html#divmod",
+      "unauthenticatedDownloadStatus": null
+    },
+    {
+      "url": "https://kitaalef.com/learn/wrap-dial",
+      "title": "סיבוב מחוג בלוח מחזורי באמצעות מודולו",
+      "http": 200,
+      "selfCanonical": true,
+      "category": "learning",
+      "primary": "https://docs.python.org/3/library/stdtypes.html",
+      "unauthenticatedDownloadStatus": null
+    },
+    {
+      "url": "https://kitaalef.com/learn/pack-ceiling",
+      "title": "עיגול כלפי מעלה בקיבולת ובמשלוחים",
+      "http": 200,
+      "selfCanonical": true,
+      "category": "learning",
+      "primary": "https://docs.python.org/3/library/math.html",
+      "unauthenticatedDownloadStatus": null
+    },
+    {
+      "url": "https://kitaalef.com/learn/integer-thresholds",
+      "title": "ספים שלמים ודרישה מחמירה לעומת כוללת",
+      "http": 200,
+      "selfCanonical": true,
+      "category": "learning",
+      "primary": "https://openstax.org/books/elementary-algebra-2e/pages/2-4-use-a-general-strategy-to-solve-linear-equations",
+      "unauthenticatedDownloadStatus": null
+    },
+    {
+      "url": "https://kitaalef.com/learn/overlap-interval",
+      "title": "משך חפיפה בין חלונות זמן",
+      "http": 200,
+      "selfCanonical": true,
+      "category": "learning",
+      "primary": "https://docs.python.org/3/library/datetime.html",
+      "unauthenticatedDownloadStatus": null
+    },
+    {
+      "url": "https://kitaalef.com/learn/half-open-seats",
+      "title": "מספור מקומות בין שני גבולות שלמים",
+      "http": 200,
+      "selfCanonical": true,
+      "category": "learning",
+      "primary": "https://docs.python.org/3/library/functions.html#divmod",
+      "unauthenticatedDownloadStatus": null
+    },
+    {
+      "url": "https://kitaalef.com/learn/moving-baseline",
+      "title": "מדד הזזה בחלון תצפית מקומי",
+      "http": 200,
+      "selfCanonical": true,
+      "category": "learning",
+      "primary": "https://docs.python.org/3/library/statistics.html",
+      "unauthenticatedDownloadStatus": null
+    },
+    {
+      "url": "https://kitaalef.com/learn/run-changes",
+      "title": "מעברים בין מצבים ביומן רציף",
+      "http": 200,
+      "selfCanonical": true,
+      "category": "learning",
+      "primary": "https://docs.python.org/3/library/itertools.html#itertools.accumulate",
+      "unauthenticatedDownloadStatus": null
+    },
+    {
+      "url": "https://kitaalef.com/learn/prefix-balances",
+      "title": "יתרה מצטברת וכלל אי־השליליות",
+      "http": 200,
+      "selfCanonical": true,
+      "category": "learning",
+      "primary": "https://docs.python.org/3/library/itertools.html#itertools.accumulate",
+      "unauthenticatedDownloadStatus": null
+    },
+    {
+      "url": "https://kitaalef.com/learn/finite-differences",
+      "title": "הפרשים סופיים וחיזוי בסדרה ריבועית",
+      "http": 200,
+      "selfCanonical": true,
+      "category": "learning",
+      "primary": "https://openstax.org/books/algebra-and-trigonometry-2e/pages/5-1-quadratic-functions",
+      "unauthenticatedDownloadStatus": null
+    },
+    {
+      "url": "https://kitaalef.com/learn/set-containment",
+      "title": "הכלה, שוויון ודרישות סף ברשימות ציוד",
+      "http": 200,
+      "selfCanonical": true,
+      "category": "learning",
+      "primary": "https://docs.python.org/3/library/stdtypes.html",
+      "unauthenticatedDownloadStatus": null
+    },
+    {
+      "url": "https://kitaalef.com/learn/parity-toggles",
+      "title": "מתגים, זוגיות ושחזור מצב אחרי סדרת פעולות",
+      "http": 200,
+      "selfCanonical": true,
+      "category": "learning",
+      "primary": "https://docs.python.org/3/library/stdtypes.html",
+      "unauthenticatedDownloadStatus": null
+    },
+    {
+      "url": "https://kitaalef.com/learn/bit-masks",
+      "title": "קריאת דגלים משדה סיביות",
+      "http": 200,
+      "selfCanonical": true,
+      "category": "learning",
+      "primary": "https://docs.python.org/3/library/stdtypes.html",
+      "unauthenticatedDownloadStatus": null
+    },
+    {
+      "url": "https://kitaalef.com/learn/bit-fields",
+      "title": "חילוץ שדות ארוזים מתוך בית",
+      "http": 200,
+      "selfCanonical": true,
+      "category": "learning",
+      "primary": "https://docs.python.org/3/library/stdtypes.html",
+      "unauthenticatedDownloadStatus": null
+    },
+    {
+      "url": "https://kitaalef.com/learn/binary-capacity",
+      "title": "רוחב ייצוג לערכים ולמספר אפשרויות",
+      "http": 200,
+      "selfCanonical": true,
+      "category": "learning",
+      "primary": "https://docs.python.org/3/library/stdtypes.html",
+      "unauthenticatedDownloadStatus": null
+    },
+    {
+      "url": "https://kitaalef.com/learn/reduced-ratio",
+      "title": "תקנון מתכונים ליחס שלם מצומצם",
+      "http": 200,
+      "selfCanonical": true,
+      "category": "learning",
+      "primary": "https://docs.python.org/3/library/math.html",
+      "unauthenticatedDownloadStatus": null
+    },
+    {
+      "url": "https://kitaalef.com/learn/tiling-divisors",
+      "title": "מידות חוקיות לאריח ריבועי ברשת",
+      "http": 200,
+      "selfCanonical": true,
+      "category": "learning",
+      "primary": "https://docs.python.org/3/library/math.html",
+      "unauthenticatedDownloadStatus": null
+    },
+    {
+      "url": "https://kitaalef.com/learn/cycle-orders",
+      "title": "מחזור חזרה של גלגל שיניים מופשט",
+      "http": 200,
+      "selfCanonical": true,
+      "category": "learning",
+      "primary": "https://docs.python.org/3/library/math.html",
+      "unauthenticatedDownloadStatus": null
+    },
+    {
+      "url": "https://kitaalef.com/learn/integer-roots",
+      "title": "שורש שלם, ריבוע מושלם ורשת חסרה",
+      "http": 200,
+      "selfCanonical": true,
+      "category": "learning",
+      "primary": "https://docs.python.org/3/library/math.html",
+      "unauthenticatedDownloadStatus": null
+    },
+    {
+      "url": "https://kitaalef.com/learn/weighted-centre",
+      "title": "מיקום מרכז כובד בדגם מסות נקודתיות",
+      "http": 200,
+      "selfCanonical": true,
+      "category": "learning",
+      "primary": "https://openstax.org/books/prealgebra-2e/pages/5-6-ratios-and-rate",
+      "unauthenticatedDownloadStatus": null
+    },
+    {
+      "url": "https://kitaalef.com/learn/parallel-resistance",
+      "title": "חיבור נגדים במקביל ומדידת ענפים",
+      "http": 200,
+      "selfCanonical": true,
+      "category": "learning",
+      "primary": "https://openstax.org/books/physics/pages/19-1-ohms-law",
+      "unauthenticatedDownloadStatus": null
+    },
+    {
+      "url": "https://kitaalef.com/learn/divider-voltage",
+      "title": "מחלק מתח אידאלי ומיקום נקודת המדידה",
+      "http": 200,
+      "selfCanonical": true,
+      "category": "learning",
+      "primary": "https://openstax.org/books/physics/pages/19-1-ohms-law",
+      "unauthenticatedDownloadStatus": null
+    },
+    {
+      "url": "https://kitaalef.com/learn/meter-energy",
+      "title": "הספק לעומת אנרגיה במחזור הפעלה",
+      "http": 200,
+      "selfCanonical": true,
+      "category": "learning",
+      "primary": "https://openstax.org/books/physics/pages/9-1-work-power-and-the-work-energy-theorem",
+      "unauthenticatedDownloadStatus": null
+    },
+    {
+      "url": "https://kitaalef.com/learn/work-projection",
+      "title": "עבודה מכנית ורכיב הכוח לאורך המסלול",
+      "http": 200,
+      "selfCanonical": true,
+      "category": "learning",
+      "primary": "https://openstax.org/books/physics/pages/9-1-work-power-and-the-work-energy-theorem",
+      "unauthenticatedDownloadStatus": null
+    },
+    {
+      "url": "https://kitaalef.com/learn/wave-fronts",
+      "title": "מרחק בין חזיתות גל וספירת מחזורים",
+      "http": 200,
+      "selfCanonical": true,
+      "category": "learning",
+      "primary": "https://openstax.org/books/physics/pages/13-2-wave-properties-speed-amplitude-frequency-and-period",
+      "unauthenticatedDownloadStatus": null
+    },
+    {
+      "url": "https://kitaalef.com/learn/period-frequency",
+      "title": "תקופה, תדירות ומספר תנודות שלמות",
+      "http": 200,
+      "selfCanonical": true,
+      "category": "learning",
+      "primary": "https://openstax.org/books/physics/pages/13-2-wave-properties-speed-amplitude-frequency-and-period",
+      "unauthenticatedDownloadStatus": null
+    },
+    {
+      "url": "https://kitaalef.com/learn/round-trip-speed",
+      "title": "מהירות הלוך ושוב כאשר המרחקים שווים",
+      "http": 200,
+      "selfCanonical": true,
+      "category": "learning",
+      "primary": "https://openstax.org/books/physics/pages/2-2-speed-and-velocity",
+      "unauthenticatedDownloadStatus": null
+    },
+    {
+      "url": "https://kitaalef.com/learn/tank-blending",
+      "title": "ריכוז בתערובת ונפח חומר מומס",
+      "http": 200,
+      "selfCanonical": true,
+      "category": "learning",
+      "primary": "https://openstax.org/books/prealgebra-2e/pages/5-6-ratios-and-rate",
+      "unauthenticatedDownloadStatus": null
+    },
+    {
+      "url": "https://kitaalef.com/learn/yield-loss",
+      "title": "תפוקה בשלבים ובדיקת חומר הגלם הדרוש",
+      "http": 200,
+      "selfCanonical": true,
+      "category": "learning",
+      "primary": "https://openstax.org/books/prealgebra-2e/pages/6-2-solve-general-applications-of-percent",
+      "unauthenticatedDownloadStatus": null
+    },
+    {
+      "url": "https://kitaalef.com/learn/population-merge",
+      "title": "שחזור סכום מקבוצות וסינון קבוצה מתוך ממוצע",
+      "http": 200,
+      "selfCanonical": true,
+      "category": "learning",
+      "primary": "https://docs.python.org/3/library/statistics.html",
+      "unauthenticatedDownloadStatus": null
+    },
+    {
+      "url": "https://kitaalef.com/learn/weighted-picks",
+      "title": "בחירה אקראית מכרטיסים בעלי משקל",
+      "http": 200,
+      "selfCanonical": true,
+      "category": "learning",
+      "primary": "https://openstax.org/books/introductory-statistics-2e/pages/3-1-terminology",
+      "unauthenticatedDownloadStatus": null
+    },
+    {
+      "url": "https://kitaalef.com/learn/dice-events",
+      "title": "זוג קוביות מסומנות ומרחב התוצאות הסדור",
+      "http": 200,
+      "selfCanonical": true,
+      "category": "learning",
+      "primary": "https://openstax.org/books/introductory-statistics-2e/pages/3-1-terminology",
+      "unauthenticatedDownloadStatus": null
+    },
+    {
+      "url": "https://kitaalef.com/learn/sample-orders",
+      "title": "התאמה בין דגימה סדורה לבחירת ועד",
+      "http": 200,
+      "selfCanonical": true,
+      "category": "learning",
+      "primary": "https://docs.python.org/3/library/itertools.html",
+      "unauthenticatedDownloadStatus": null
+    },
+    {
+      "url": "https://kitaalef.com/learn/multiset-arrange",
+      "title": "סידורים שונים כשחלק מהכרטיסים זהים",
+      "http": 200,
+      "selfCanonical": true,
+      "category": "learning",
+      "primary": "https://docs.python.org/3/library/itertools.html",
+      "unauthenticatedDownloadStatus": null
+    },
+    {
+      "url": "https://kitaalef.com/learn/pigeonhole-guarantee",
+      "title": "הבדל בין אפשרות להבטחה בחלוקת עצמים",
+      "http": 200,
+      "selfCanonical": true,
+      "category": "learning",
+      "primary": "https://docs.python.org/3/library/functions.html#divmod",
+      "unauthenticatedDownloadStatus": null
+    },
+    {
+      "url": "https://kitaalef.com/learn/cumulative-bands",
+      "title": "שחזור שכיחויות מטבלת שכיחות מצטברת",
+      "http": 200,
+      "selfCanonical": true,
+      "category": "learning",
+      "primary": "https://docs.python.org/3/library/statistics.html",
+      "unauthenticatedDownloadStatus": null
+    },
+    {
+      "url": "https://kitaalef.com/learn/hist-bin-edges",
+      "title": "שיוך מדידה לתא היסטוגרמה עם גבולות מפורשים",
+      "http": 200,
+      "selfCanonical": true,
+      "category": "learning",
+      "primary": "https://docs.python.org/3/library/statistics.html",
+      "unauthenticatedDownloadStatus": null
+    },
+    {
+      "url": "https://kitaalef.com/learn/normalise-score",
+      "title": "נרמול מדידה בין מינימום למקסימום",
+      "http": 200,
+      "selfCanonical": true,
+      "category": "learning",
+      "primary": "https://docs.python.org/3/library/statistics.html",
+      "unauthenticatedDownloadStatus": null
+    },
+    {
+      "url": "https://kitaalef.com/learn/percentile-nearest",
+      "title": "אחוזון לפי כלל הדרגה הקרובה כלפי מעלה",
+      "http": 200,
+      "selfCanonical": true,
+      "category": "learning",
+      "primary": "https://docs.python.org/3/library/statistics.html",
+      "unauthenticatedDownloadStatus": null
+    },
+    {
+      "url": "https://kitaalef.com/learn/manhattan-geometry",
+      "title": "מרחק מנהטן, מסלולים וסביבת שכנות",
+      "http": 200,
+      "selfCanonical": true,
+      "category": "learning",
+      "primary": "https://openstax.org/books/prealgebra-2e/pages/5-6-ratios-and-rate",
+      "unauthenticatedDownloadStatus": null
+    },
+    {
+      "url": "https://kitaalef.com/learn/chebyshev-walk",
+      "title": "רשת שבה צעד אלכסוני עולה כמו צעד ישר",
+      "http": 200,
+      "selfCanonical": true,
+      "category": "learning",
+      "primary": "https://openstax.org/books/prealgebra-2e/pages/5-6-ratios-and-rate",
+      "unauthenticatedDownloadStatus": null
+    },
+    {
+      "url": "https://kitaalef.com/learn/rect-crop",
+      "title": "חיתוך מלבני בתמונה ורוחב שטח משותף",
+      "http": 200,
+      "selfCanonical": true,
+      "category": "learning",
+      "primary": "https://openstax.org/books/prealgebra-2e/pages/9-7-solve-a-formula-for-a-specific-variable",
+      "unauthenticatedDownloadStatus": null
+    },
+    {
+      "url": "https://kitaalef.com/learn/aspect-fit",
+      "title": "התאמת תמונה למסגרת תוך שמירת יחס ממדים",
+      "http": 200,
+      "selfCanonical": true,
+      "category": "learning",
+      "primary": "https://openstax.org/books/prealgebra-2e/pages/5-6-ratios-and-rate",
+      "unauthenticatedDownloadStatus": null
+    },
+    {
+      "url": "https://kitaalef.com/learn/raster-stride",
+      "title": "צעד שורה וריפוד בזיכרון של תמונה",
+      "http": 200,
+      "selfCanonical": true,
+      "category": "learning",
+      "primary": "https://docs.python.org/3/library/functions.html#divmod",
+      "unauthenticatedDownloadStatus": null
+    },
+    {
+      "url": "https://kitaalef.com/learn/palette-storage",
+      "title": "אינדקסים לפלטת צבע לעומת צבע ישיר",
+      "http": 200,
+      "selfCanonical": true,
+      "category": "learning",
+      "primary": "https://docs.python.org/3/library/stdtypes.html",
+      "unauthenticatedDownloadStatus": null
+    },
+    {
+      "url": "https://kitaalef.com/learn/frame-timing",
+      "title": "מספר פריימים, זמן תצוגה ורגע תחילת פריים",
+      "http": 200,
+      "selfCanonical": true,
+      "category": "learning",
+      "primary": "https://openstax.org/books/prealgebra-2e/pages/5-6-ratios-and-rate",
+      "unauthenticatedDownloadStatus": null
+    },
+    {
+      "url": "https://kitaalef.com/learn/audio-quantisation",
+      "title": "קוונטיזציה בסולם צעצוע ובדיקת שגיאת עיגול",
+      "http": 200,
+      "selfCanonical": true,
+      "category": "learning",
+      "primary": "https://docs.python.org/3/library/math.html",
+      "unauthenticatedDownloadStatus": null
+    },
+    {
+      "url": "https://kitaalef.com/learn/string-rotation",
+      "title": "סיבוב מחזורי של מחרוזת וסדר האותיות",
+      "http": 200,
+      "selfCanonical": true,
+      "category": "learning",
+      "primary": "https://docs.python.org/3/library/stdtypes.html",
+      "unauthenticatedDownloadStatus": null
+    },
+    {
+      "url": "https://kitaalef.com/learn/mirror-strings",
+      "title": "סימטריה בטקסט ובדיקת פלינדרום",
+      "http": 200,
+      "selfCanonical": true,
+      "category": "learning",
+      "primary": "https://docs.python.org/3/library/stdtypes.html",
+      "unauthenticatedDownloadStatus": null
+    },
+    {
+      "url": "https://kitaalef.com/learn/set-symmetric",
+      "title": "השוואת מהדורות בעזרת הפרש סימטרי",
+      "http": 200,
+      "selfCanonical": true,
+      "category": "learning",
+      "primary": "https://docs.python.org/3/library/stdtypes.html",
+      "unauthenticatedDownloadStatus": null
+    },
+    {
+      "url": "https://kitaalef.com/learn/inventory-multiset",
+      "title": "חיסור מלאי לפי ריבוי פריטים",
+      "http": 200,
+      "selfCanonical": true,
+      "category": "learning",
+      "primary": "https://docs.python.org/3/library/stdtypes.html",
+      "unauthenticatedDownloadStatus": null
+    },
+    {
+      "url": "https://kitaalef.com/learn/sliding-substrings",
+      "title": "חלונות טקסט חופפים וזיהוי דפוס חוזר",
+      "http": 200,
+      "selfCanonical": true,
+      "category": "learning",
+      "primary": "https://docs.python.org/3/library/stdtypes.html",
+      "unauthenticatedDownloadStatus": null
+    },
+    {
+      "url": "https://kitaalef.com/learn/table-transpose",
+      "title": "קריאת עמודה והחלפת צירים בטבלת נתונים",
+      "http": 200,
+      "selfCanonical": true,
+      "category": "learning",
+      "primary": "https://docs.python.org/3/library/stdtypes.html",
+      "unauthenticatedDownloadStatus": null
+    },
+    {
+      "url": "https://kitaalef.com/learn/matrix-triangle",
+      "title": "אלכסון במטריצה ופירוש טבלת מפגשים",
+      "http": 200,
+      "selfCanonical": true,
+      "category": "learning",
+      "primary": "https://docs.python.org/3/library/functions.html#divmod",
+      "unauthenticatedDownloadStatus": null
+    },
+    {
+      "url": "https://kitaalef.com/learn/greedy-coins",
+      "title": "בדיקת אלגוריתם חמדן במטבעות משחק",
+      "http": 200,
+      "selfCanonical": true,
+      "category": "learning",
+      "primary": "https://docs.python.org/3/library/functions.html#divmod",
+      "unauthenticatedDownloadStatus": null
+    },
+    {
+      "url": "https://kitaalef.com/learn/calendar-weekday",
+      "title": "יום בשבוע בתוך טווח תאריכים ממשי",
+      "http": 200,
+      "selfCanonical": true,
+      "category": "learning",
+      "primary": "https://docs.python.org/3/library/datetime.html",
+      "unauthenticatedDownloadStatus": null
+    },
+    {
+      "url": "https://kitaalef.com/learn/clock-ledger",
+      "title": "הקצבת דקות וגביית יחידות זמן שהתחילו",
+      "http": 200,
+      "selfCanonical": true,
+      "category": "learning",
+      "primary": "https://docs.python.org/3/library/datetime.html",
+      "unauthenticatedDownloadStatus": null
+    },
+    {
+      "url": "https://kitaalef.com/learn/batch-throughput",
+      "title": "אצוות, זמן הכנה ותפוקת עמדה",
+      "http": 200,
+      "selfCanonical": true,
+      "category": "learning",
+      "primary": "https://openstax.org/books/prealgebra-2e/pages/5-6-ratios-and-rate",
+      "unauthenticatedDownloadStatus": null
+    },
+    {
+      "url": "https://kitaalef.com/learn/piecewise-shipping",
+      "title": "פונקציית מדרגות והצעת מחיר בשובר דמיוני",
+      "http": 200,
+      "selfCanonical": true,
+      "category": "learning",
+      "primary": "https://openstax.org/books/elementary-algebra-2e/pages/2-4-use-a-general-strategy-to-solve-linear-equations",
+      "unauthenticatedDownloadStatus": null
+    },
+    {
+      "url": "https://kitaalef.com/worksheets/arch-post",
+      "title": "גובה קשת מעל שתי יתדות",
+      "http": 200,
+      "selfCanonical": true,
+      "category": "worksheets",
+      "primary": "https://openstax.org/books/algebra-and-trigonometry-2e/pages/5-1-quadratic-functions",
+      "unauthenticatedDownloadStatus": 401
+    },
+    {
+      "url": "https://kitaalef.com/worksheets/root-scaling",
+      "title": "שתי מסילות חולקות נקודות חיבור",
+      "http": 200,
+      "selfCanonical": true,
+      "category": "worksheets",
+      "primary": "https://openstax.org/books/algebra-and-trigonometry-2e/pages/5-1-quadratic-functions",
+      "unauthenticatedDownloadStatus": 401
+    },
+    {
+      "url": "https://kitaalef.com/worksheets/root-audit",
+      "title": "ביקורת כרטיס ייצור לקשת",
+      "http": 200,
+      "selfCanonical": true,
+      "category": "worksheets",
+      "primary": "https://openstax.org/books/algebra-and-trigonometry-2e/pages/5-1-quadratic-functions",
+      "unauthenticatedDownloadStatus": 401
+    },
+    {
+      "url": "https://kitaalef.com/worksheets/catch-post",
+      "title": "איפה מציבים את דגל המפגש?",
+      "http": 200,
+      "selfCanonical": true,
+      "category": "worksheets",
+      "primary": "https://openstax.org/books/physics/pages/2-2-speed-and-velocity",
+      "unauthenticatedDownloadStatus": 401
+    },
+    {
+      "url": "https://kitaalef.com/worksheets/finish-gate",
+      "title": "האם הרדיפה מסתיימת לפני השער?",
+      "http": 200,
+      "selfCanonical": true,
+      "category": "worksheets",
+      "primary": "https://openstax.org/books/physics/pages/2-2-speed-and-velocity",
+      "unauthenticatedDownloadStatus": 401
+    },
+    {
+      "url": "https://kitaalef.com/worksheets/catch-design",
+      "title": "קובעים מהירות ליעד משותף",
+      "http": 200,
+      "selfCanonical": true,
+      "category": "worksheets",
+      "primary": "https://openstax.org/books/physics/pages/2-2-speed-and-velocity",
+      "unauthenticatedDownloadStatus": 401
+    },
+    {
+      "url": "https://kitaalef.com/worksheets/sample-log",
+      "title": "שחזור שעון של אוגר מדידות",
+      "http": 200,
+      "selfCanonical": true,
+      "category": "worksheets",
+      "primary": "https://openstax.org/books/prealgebra-2e/pages/5-6-ratios-and-rate",
+      "unauthenticatedDownloadStatus": 401
+    },
+    {
+      "url": "https://kitaalef.com/worksheets/sample-hole",
+      "title": "איתור חור בסדרת תצפיות",
+      "http": 200,
+      "selfCanonical": true,
+      "category": "worksheets",
+      "primary": "https://openstax.org/books/prealgebra-2e/pages/5-6-ratios-and-rate",
+      "unauthenticatedDownloadStatus": 401
+    },
+    {
+      "url": "https://kitaalef.com/worksheets/sample-budget",
+      "title": "תכנון צילום עם זיכרון מוגבל",
+      "http": 200,
+      "selfCanonical": true,
+      "category": "worksheets",
+      "primary": "https://openstax.org/books/prealgebra-2e/pages/5-6-ratios-and-rate",
+      "unauthenticatedDownloadStatus": 401
+    },
+    {
+      "url": "https://kitaalef.com/worksheets/pinhole-screen",
+      "title": "בחירת גובה מסך לקופסת תצפית",
+      "http": 200,
+      "selfCanonical": true,
+      "category": "worksheets",
+      "primary": "https://openstax.org/books/prealgebra-2e/pages/5-6-ratios-and-rate",
+      "unauthenticatedDownloadStatus": 401
+    },
+    {
+      "url": "https://kitaalef.com/worksheets/pinhole-survey",
+      "title": "אומדים את גובהו של שלט מדגם",
+      "http": 200,
+      "selfCanonical": true,
+      "category": "worksheets",
+      "primary": "https://openstax.org/books/prealgebra-2e/pages/5-6-ratios-and-rate",
+      "unauthenticatedDownloadStatus": 401
+    },
+    {
+      "url": "https://kitaalef.com/worksheets/pinhole-floor",
+      "title": "מוצאים מקום לעמדת הדגם",
+      "http": 200,
+      "selfCanonical": true,
+      "category": "worksheets",
+      "primary": "https://openstax.org/books/prealgebra-2e/pages/5-6-ratios-and-rate",
+      "unauthenticatedDownloadStatus": 401
+    },
+    {
+      "url": "https://kitaalef.com/worksheets/echo-two-walls",
+      "title": "מציירים שני קירות לפי שני הדים",
+      "http": 200,
+      "selfCanonical": true,
+      "category": "worksheets",
+      "primary": "https://openstax.org/books/physics/pages/14-1-speed-of-sound-frequency-and-wavelength",
+      "unauthenticatedDownloadStatus": 401
+    },
+    {
+      "url": "https://kitaalef.com/worksheets/echo-calibrate",
+      "title": "כיול ההשהיה בתחנת מדידה",
+      "http": 200,
+      "selfCanonical": true,
+      "category": "worksheets",
+      "primary": "https://openstax.org/books/physics/pages/14-1-speed-of-sound-frequency-and-wavelength",
+      "unauthenticatedDownloadStatus": 401
+    },
+    {
+      "url": "https://kitaalef.com/worksheets/echo-or-relay",
+      "title": "אות ישיר מול אות מוחזר",
+      "http": 200,
+      "selfCanonical": true,
+      "category": "worksheets",
+      "primary": "https://openstax.org/books/physics/pages/14-1-speed-of-sound-frequency-and-wavelength",
+      "unauthenticatedDownloadStatus": 401
+    },
+    {
+      "url": "https://kitaalef.com/worksheets/ticket-prefix",
+      "title": "חלונית הקידומת בכרטיס נסיעה",
+      "http": 200,
+      "selfCanonical": true,
+      "category": "worksheets",
+      "primary": "https://docs.python.org/3/library/stdtypes.html",
+      "unauthenticatedDownloadStatus": 401
+    },
+    {
+      "url": "https://kitaalef.com/worksheets/label-core",
+      "title": "הסרת מסגרת מתווית תערוכה",
+      "http": 200,
+      "selfCanonical": true,
+      "category": "worksheets",
+      "primary": "https://docs.python.org/3/library/stdtypes.html",
+      "unauthenticatedDownloadStatus": 401
+    },
+    {
+      "url": "https://kitaalef.com/worksheets/even-channel",
+      "title": "הפרדת ערוץ מתוך סרט משולב",
+      "http": 200,
+      "selfCanonical": true,
+      "category": "worksheets",
+      "primary": "https://docs.python.org/3/library/stdtypes.html",
+      "unauthenticatedDownloadStatus": 401
+    },
+    {
+      "url": "https://kitaalef.com/worksheets/trim-padding",
+      "title": "אריזות טקסט וסימני ריפוד",
+      "http": 200,
+      "selfCanonical": true,
+      "category": "worksheets",
+      "primary": "https://docs.python.org/3/library/stdtypes.html",
+      "unauthenticatedDownloadStatus": 401
+    },
+    {
+      "url": "https://kitaalef.com/worksheets/trim-prefix",
+      "title": "קידומת מסוף שאמורה להימחק פעם אחת",
+      "http": 200,
+      "selfCanonical": true,
+      "category": "worksheets",
+      "primary": "https://docs.python.org/3/library/stdtypes.html",
+      "unauthenticatedDownloadStatus": 401
+    },
+    {
+      "url": "https://kitaalef.com/worksheets/trim-trailer",
+      "title": "מדבקת קובץ עם סיומת ישנה",
+      "http": 200,
+      "selfCanonical": true,
+      "category": "worksheets",
+      "primary": "https://docs.python.org/3/library/stdtypes.html",
+      "unauthenticatedDownloadStatus": 401
+    },
+    {
+      "url": "https://kitaalef.com/worksheets/blank-columns",
+      "title": "מונה עמודות בקלפי תוצאות",
+      "http": 200,
+      "selfCanonical": true,
+      "category": "worksheets",
+      "primary": "https://docs.python.org/3/library/stdtypes.html",
+      "unauthenticatedDownloadStatus": 401
+    },
+    {
+      "url": "https://kitaalef.com/worksheets/word-gap",
+      "title": "שרת הכריזה סופר מילים בהודעה",
+      "http": 200,
+      "selfCanonical": true,
+      "category": "worksheets",
+      "primary": "https://docs.python.org/3/library/stdtypes.html",
+      "unauthenticatedDownloadStatus": 401
+    },
+    {
+      "url": "https://kitaalef.com/worksheets/first-colon",
+      "title": "פתק עם כותרת והמשך חופשי",
+      "http": 200,
+      "selfCanonical": true,
+      "category": "worksheets",
+      "primary": "https://docs.python.org/3/library/stdtypes.html",
+      "unauthenticatedDownloadStatus": 401
+    },
+    {
+      "url": "https://kitaalef.com/worksheets/signed-tag",
+      "title": "מספר מגירה עם סימן ואפסים",
+      "http": 200,
+      "selfCanonical": true,
+      "category": "worksheets",
+      "primary": "https://docs.python.org/3/library/stdtypes.html",
+      "unauthenticatedDownloadStatus": 401
+    },
+    {
+      "url": "https://kitaalef.com/worksheets/ruler-ticks",
+      "title": "תוויות מימין לקצה הסרגל",
+      "http": 200,
+      "selfCanonical": true,
+      "category": "worksheets",
+      "primary": "https://docs.python.org/3/library/stdtypes.html",
+      "unauthenticatedDownloadStatus": 401
+    },
+    {
+      "url": "https://kitaalef.com/worksheets/stub-fill",
+      "title": "סימון סוף כותרת על ספח",
+      "http": 200,
+      "selfCanonical": true,
+      "category": "worksheets",
+      "primary": "https://docs.python.org/3/library/stdtypes.html",
+      "unauthenticatedDownloadStatus": 401
+    },
+    {
+      "url": "https://kitaalef.com/worksheets/first-marker",
+      "title": "סמן הפתיחה הראשון ביומן",
+      "http": 200,
+      "selfCanonical": true,
+      "category": "worksheets",
+      "primary": "https://docs.python.org/3/library/stdtypes.html",
+      "unauthenticatedDownloadStatus": 401
+    },
+    {
+      "url": "https://kitaalef.com/worksheets/last-slash",
+      "title": "מיקום המחיצה האחרונה בקטלוג",
+      "http": 200,
+      "selfCanonical": true,
+      "category": "worksheets",
+      "primary": "https://docs.python.org/3/library/stdtypes.html",
+      "unauthenticatedDownloadStatus": 401
+    },
+    {
+      "url": "https://kitaalef.com/worksheets/next-beacon",
+      "title": "חיפוש משואה אחרי עמדת הבקרה",
+      "http": 200,
+      "selfCanonical": true,
+      "category": "worksheets",
+      "primary": "https://docs.python.org/3/library/stdtypes.html",
+      "unauthenticatedDownloadStatus": 401
+    },
+    {
+      "url": "https://kitaalef.com/worksheets/single-coupon",
+      "title": "מימוש שובר אחד בסרט קופה",
+      "http": 200,
+      "selfCanonical": true,
+      "category": "worksheets",
+      "primary": "https://docs.python.org/3/library/stdtypes.html",
+      "unauthenticatedDownloadStatus": 401
+    },
+    {
+      "url": "https://kitaalef.com/worksheets/pair-tiles",
+      "title": "החלפת זוגות אריחים ללא חפיפה",
+      "http": 200,
+      "selfCanonical": true,
+      "category": "worksheets",
+      "primary": "https://docs.python.org/3/library/stdtypes.html",
+      "unauthenticatedDownloadStatus": 401
+    },
+    {
+      "url": "https://kitaalef.com/worksheets/expand-tabsim",
+      "title": "סימן מקוצר שנפתח לשני סימנים",
+      "http": 200,
+      "selfCanonical": true,
+      "category": "worksheets",
+      "primary": "https://docs.python.org/3/library/stdtypes.html",
+      "unauthenticatedDownloadStatus": 401
+    },
+    {
+      "url": "https://kitaalef.com/worksheets/decimal-gate",
+      "title": "שער לספרות עשרוניות בשתי מערכות כתיבה",
+      "http": 200,
+      "selfCanonical": true,
+      "category": "worksheets",
+      "primary": "https://docs.python.org/3/library/stdtypes.html",
+      "unauthenticatedDownloadStatus": 401
+    },
+    {
+      "url": "https://kitaalef.com/worksheets/numeric-glyph",
+      "title": "סימני מספר בתוויות מוזיאון",
+      "http": 200,
+      "selfCanonical": true,
+      "category": "worksheets",
+      "primary": "https://docs.python.org/3/library/stdtypes.html",
+      "unauthenticatedDownloadStatus": 401
+    },
+    {
+      "url": "https://kitaalef.com/worksheets/ascii-port",
+      "title": "תוויות מתאימות למסוף ישן",
+      "http": 200,
+      "selfCanonical": true,
+      "category": "worksheets",
+      "primary": "https://docs.python.org/3/library/stdtypes.html",
+      "unauthenticatedDownloadStatus": 401
+    },
+    {
+      "url": "https://kitaalef.com/worksheets/fold-street",
+      "title": "התאמת שם רחוב לכרטיס מילון",
+      "http": 200,
+      "selfCanonical": true,
+      "category": "worksheets",
+      "primary": "https://docs.python.org/3/library/stdtypes.html",
+      "unauthenticatedDownloadStatus": 401
+    },
+    {
+      "url": "https://kitaalef.com/worksheets/key-length",
+      "title": "כמה מקום דורש מפתח ההשוואה?",
+      "http": 200,
+      "selfCanonical": true,
+      "category": "worksheets",
+      "primary": "https://docs.python.org/3/library/stdtypes.html",
+      "unauthenticatedDownloadStatus": 401
+    },
+    {
+      "url": "https://kitaalef.com/worksheets/fold-labels",
+      "title": "איחוד איותים במפתח הרשמה",
+      "http": 200,
+      "selfCanonical": true,
+      "category": "worksheets",
+      "primary": "https://docs.python.org/3/library/stdtypes.html",
+      "unauthenticatedDownloadStatus": 401
+    },
+    {
+      "url": "https://kitaalef.com/worksheets/route-ribbon",
+      "title": "סרט תחנות לקו סיור",
+      "http": 200,
+      "selfCanonical": true,
+      "category": "worksheets",
+      "primary": "https://docs.python.org/3/library/stdtypes.html",
+      "unauthenticatedDownloadStatus": 401
+    },
+    {
+      "url": "https://kitaalef.com/worksheets/short-caption",
+      "title": "כיתוב גלריה בלי תגיות ריקות",
+      "http": 200,
+      "selfCanonical": true,
+      "category": "worksheets",
+      "primary": "https://docs.python.org/3/library/stdtypes.html",
+      "unauthenticatedDownloadStatus": 401
+    },
+    {
+      "url": "https://kitaalef.com/worksheets/line-estimate",
+      "title": "חישוב רוחב של שורת קטלוג",
+      "http": 200,
+      "selfCanonical": true,
+      "category": "worksheets",
+      "primary": "https://docs.python.org/3/library/stdtypes.html",
+      "unauthenticatedDownloadStatus": 401
+    },
+    {
+      "url": "https://kitaalef.com/worksheets/shutter-stops",
+      "title": "תחנות צילום במרחק שלוש משבצות",
+      "http": 200,
+      "selfCanonical": true,
+      "category": "worksheets",
+      "primary": "https://docs.python.org/3/library/functions.html#divmod",
+      "unauthenticatedDownloadStatus": 401
+    },
+    {
+      "url": "https://kitaalef.com/worksheets/reverse-dock",
+      "title": "רציף נספר לאחור בזוגות",
+      "http": 200,
+      "selfCanonical": true,
+      "category": "worksheets",
+      "primary": "https://docs.python.org/3/library/functions.html#divmod",
+      "unauthenticatedDownloadStatus": 401
+    },
+    {
+      "url": "https://kitaalef.com/worksheets/range-membership",
+      "title": "האם נגיע לעמדת תחזוקה?",
+      "http": 200,
+      "selfCanonical": true,
+      "category": "worksheets",
+      "primary": "https://docs.python.org/3/library/functions.html#divmod",
+      "unauthenticatedDownloadStatus": 401
+    },
+    {
+      "url": "https://kitaalef.com/worksheets/block-address",
+      "title": "פענוח כתובות בבלוק של שמונה",
+      "http": 200,
+      "selfCanonical": true,
+      "category": "worksheets",
+      "primary": "https://docs.python.org/3/library/functions.html#divmod",
+      "unauthenticatedDownloadStatus": 401
+    },
+    {
+      "url": "https://kitaalef.com/worksheets/locker-bank",
+      "title": "מספור תאים המודפס מאחת",
+      "http": 200,
+      "selfCanonical": true,
+      "category": "worksheets",
+      "primary": "https://docs.python.org/3/library/functions.html#divmod",
+      "unauthenticatedDownloadStatus": 401
+    },
+    {
+      "url": "https://kitaalef.com/worksheets/restore-offset",
+      "title": "שחזור כתובת מפתק כפול",
+      "http": 200,
+      "selfCanonical": true,
+      "category": "worksheets",
+      "primary": "https://docs.python.org/3/library/functions.html#divmod",
+      "unauthenticatedDownloadStatus": 401
+    },
+    {
+      "url": "https://kitaalef.com/worksheets/dial-back",
+      "title": "סיבוב לאחור מעבר לקו האפס",
+      "http": 200,
+      "selfCanonical": true,
+      "category": "worksheets",
+      "primary": "https://docs.python.org/3/library/stdtypes.html",
+      "unauthenticatedDownloadStatus": 401
+    },
+    {
+      "url": "https://kitaalef.com/worksheets/forward-dial",
+      "title": "כמה נקישות קדימה עד לסמל?",
+      "http": 200,
+      "selfCanonical": true,
+      "category": "worksheets",
+      "primary": "https://docs.python.org/3/library/stdtypes.html",
+      "unauthenticatedDownloadStatus": 401
+    },
+    {
+      "url": "https://kitaalef.com/worksheets/dial-shortest",
+      "title": "שליח הבוחר כיוון על טבעת",
+      "http": 200,
+      "selfCanonical": true,
+      "category": "worksheets",
+      "primary": "https://docs.python.org/3/library/stdtypes.html",
+      "unauthenticatedDownloadStatus": 401
+    },
+    {
+      "url": "https://kitaalef.com/worksheets/crate-count",
+      "title": "ארגזים לשקיות חימר",
+      "http": 200,
+      "selfCanonical": true,
+      "category": "worksheets",
+      "primary": "https://docs.python.org/3/library/math.html",
+      "unauthenticatedDownloadStatus": 401
+    },
+    {
+      "url": "https://kitaalef.com/worksheets/split-batches",
+      "title": "הפרדת צבעים במשלוח",
+      "http": 200,
+      "selfCanonical": true,
+      "category": "worksheets",
+      "primary": "https://docs.python.org/3/library/math.html",
+      "unauthenticatedDownloadStatus": 401
+    },
+    {
+      "url": "https://kitaalef.com/worksheets/empty-slots",
+      "title": "השטח הריק בארגז האחרון",
+      "http": 200,
+      "selfCanonical": true,
+      "category": "worksheets",
+      "primary": "https://docs.python.org/3/library/math.html",
+      "unauthenticatedDownloadStatus": 401
+    },
+    {
+      "url": "https://kitaalef.com/worksheets/strict-vote",
+      "title": "רוב ממש בהצבעה",
+      "http": 200,
+      "selfCanonical": true,
+      "category": "worksheets",
+      "primary": "https://openstax.org/books/elementary-algebra-2e/pages/2-4-use-a-general-strategy-to-solve-linear-equations",
+      "unauthenticatedDownloadStatus": 401
+    },
+    {
+      "url": "https://kitaalef.com/worksheets/quorum-third",
+      "title": "סף נוכחות של שליש לפחות",
+      "http": 200,
+      "selfCanonical": true,
+      "category": "worksheets",
+      "primary": "https://openstax.org/books/elementary-algebra-2e/pages/2-4-use-a-general-strategy-to-solve-linear-equations",
+      "unauthenticatedDownloadStatus": 401
+    },
+    {
+      "url": "https://kitaalef.com/worksheets/absent-budget",
+      "title": "מספר החיסורים המותר ביום משחק",
+      "http": 200,
+      "selfCanonical": true,
+      "category": "worksheets",
+      "primary": "https://openstax.org/books/elementary-algebra-2e/pages/2-4-use-a-general-strategy-to-solve-linear-equations",
+      "unauthenticatedDownloadStatus": 401
+    },
+    {
+      "url": "https://kitaalef.com/worksheets/room-overlap",
+      "title": "כמה דקות נדרש חדר חלופי?",
+      "http": 200,
+      "selfCanonical": true,
+      "category": "worksheets",
+      "primary": "https://docs.python.org/3/library/datetime.html",
+      "unauthenticatedDownloadStatus": 401
+    },
+    {
+      "url": "https://kitaalef.com/worksheets/room-union",
+      "title": "חשבון ההשגחה על שתי משמרות",
+      "http": 200,
+      "selfCanonical": true,
+      "category": "worksheets",
+      "primary": "https://docs.python.org/3/library/datetime.html",
+      "unauthenticatedDownloadStatus": 401
+    },
+    {
+      "url": "https://kitaalef.com/worksheets/free-gap",
+      "title": "חלון הפסקה בין שתי חזרות",
+      "http": 200,
+      "selfCanonical": true,
+      "category": "worksheets",
+      "primary": "https://docs.python.org/3/library/datetime.html",
+      "unauthenticatedDownloadStatus": 401
+    },
+    {
+      "url": "https://kitaalef.com/worksheets/inclusive-seats",
+      "title": "כמה כיסאות מכיל שלט שמור?",
+      "http": 200,
+      "selfCanonical": true,
+      "category": "worksheets",
+      "primary": "https://docs.python.org/3/library/functions.html#divmod",
+      "unauthenticatedDownloadStatus": 401
+    },
+    {
+      "url": "https://kitaalef.com/worksheets/inside-posts",
+      "title": "עמודי ביניים משני צדי שער",
+      "http": 200,
+      "selfCanonical": true,
+      "category": "worksheets",
+      "primary": "https://docs.python.org/3/library/functions.html#divmod",
+      "unauthenticatedDownloadStatus": 401
+    },
+    {
+      "url": "https://kitaalef.com/worksheets/even-seats",
+      "title": "בחירת המקומות הזוגיים בגוש",
+      "http": 200,
+      "selfCanonical": true,
+      "category": "worksheets",
+      "primary": "https://docs.python.org/3/library/functions.html#divmod",
+      "unauthenticatedDownloadStatus": 401
+    },
+    {
+      "url": "https://kitaalef.com/worksheets/last-three",
+      "title": "ממוצע שלוש המדידות האחרונות",
+      "http": 200,
+      "selfCanonical": true,
+      "category": "worksheets",
+      "primary": "https://docs.python.org/3/library/statistics.html",
+      "unauthenticatedDownloadStatus": 401
+    },
+    {
+      "url": "https://kitaalef.com/worksheets/slide-delta",
+      "title": "שינוי הממוצע כשהחלון מתקדם",
+      "http": 200,
+      "selfCanonical": true,
+      "category": "worksheets",
+      "primary": "https://docs.python.org/3/library/statistics.html",
+      "unauthenticatedDownloadStatus": 401
+    },
+    {
+      "url": "https://kitaalef.com/worksheets/median-filter",
+      "title": "מסנן קפיצה בחלון של שלוש",
+      "http": 200,
+      "selfCanonical": true,
+      "category": "worksheets",
+      "primary": "https://docs.python.org/3/library/statistics.html",
+      "unauthenticatedDownloadStatus": 401
+    },
+    {
+      "url": "https://kitaalef.com/worksheets/switch-count",
+      "title": "בלאי של מתג בהדמיה",
+      "http": 200,
+      "selfCanonical": true,
+      "category": "worksheets",
+      "primary": "https://docs.python.org/3/library/itertools.html#itertools.accumulate",
+      "unauthenticatedDownloadStatus": 401
+    },
+    {
+      "url": "https://kitaalef.com/worksheets/on-edges",
+      "title": "ספירת הדלקות בלבד",
+      "http": 200,
+      "selfCanonical": true,
+      "category": "worksheets",
+      "primary": "https://docs.python.org/3/library/itertools.html#itertools.accumulate",
+      "unauthenticatedDownloadStatus": 401
+    },
+    {
+      "url": "https://kitaalef.com/worksheets/state-runs",
+      "title": "מספר פרקי העבודה ביומן",
+      "http": 200,
+      "selfCanonical": true,
+      "category": "worksheets",
+      "primary": "https://docs.python.org/3/library/itertools.html#itertools.accumulate",
+      "unauthenticatedDownloadStatus": 401
+    },
+    {
+      "url": "https://kitaalef.com/worksheets/lowest-stock",
+      "title": "מה היתרה הנמוכה במשמרת?",
+      "http": 200,
+      "selfCanonical": true,
+      "category": "worksheets",
+      "primary": "https://docs.python.org/3/library/itertools.html#itertools.accumulate",
+      "unauthenticatedDownloadStatus": 401
+    },
+    {
+      "url": "https://kitaalef.com/worksheets/seed-stock",
+      "title": "מלאי פתיחה מזערי לרשימת הזמנות",
+      "http": 200,
+      "selfCanonical": true,
+      "category": "worksheets",
+      "primary": "https://docs.python.org/3/library/itertools.html#itertools.accumulate",
+      "unauthenticatedDownloadStatus": 401
+    },
+    {
+      "url": "https://kitaalef.com/worksheets/limit-breaches",
+      "title": "כמה בדיקות עברו את קיבולת המכל?",
+      "http": 200,
+      "selfCanonical": true,
+      "category": "worksheets",
+      "primary": "https://docs.python.org/3/library/itertools.html#itertools.accumulate",
+      "unauthenticatedDownloadStatus": 401
+    },
+    {
+      "url": "https://kitaalef.com/worksheets/curve-second",
+      "title": "עקמומיות בטבלת שלוש נקודות",
+      "http": 200,
+      "selfCanonical": true,
+      "category": "worksheets",
+      "primary": "https://openstax.org/books/algebra-and-trigonometry-2e/pages/5-1-quadratic-functions",
+      "unauthenticatedDownloadStatus": 401
+    },
+    {
+      "url": "https://kitaalef.com/worksheets/curve-next",
+      "title": "המשך סדרת אריחים ריבועית",
+      "http": 200,
+      "selfCanonical": true,
+      "category": "worksheets",
+      "primary": "https://openstax.org/books/algebra-and-trigonometry-2e/pages/5-1-quadratic-functions",
+      "unauthenticatedDownloadStatus": 401
+    },
+    {
+      "url": "https://kitaalef.com/worksheets/curve-missing",
+      "title": "שחזור מדידה באמצע שלשה",
+      "http": 200,
+      "selfCanonical": true,
+      "category": "worksheets",
+      "primary": "https://openstax.org/books/algebra-and-trigonometry-2e/pages/5-1-quadratic-functions",
+      "unauthenticatedDownloadStatus": 401
+    },
+    {
+      "url": "https://kitaalef.com/worksheets/kit-required",
+      "title": "בדיקת רשימת חובה לקופסת תיקון",
+      "http": 200,
+      "selfCanonical": true,
+      "category": "worksheets",
+      "primary": "https://docs.python.org/3/library/stdtypes.html",
+      "unauthenticatedDownloadStatus": 401
+    },
+    {
+      "url": "https://kitaalef.com/worksheets/kit-extension",
+      "title": "האם הוזמנה הרחבה ממשית?",
+      "http": 200,
+      "selfCanonical": true,
+      "category": "worksheets",
+      "primary": "https://docs.python.org/3/library/stdtypes.html",
+      "unauthenticatedDownloadStatus": 401
+    },
+    {
+      "url": "https://kitaalef.com/worksheets/kit-coverage",
+      "title": "כמה סוגי חובה חסרים?",
+      "http": 200,
+      "selfCanonical": true,
+      "category": "worksheets",
+      "primary": "https://docs.python.org/3/library/stdtypes.html",
+      "unauthenticatedDownloadStatus": 401
+    },
+    {
+      "url": "https://kitaalef.com/worksheets/lamp-a",
+      "title": "מצב נורת A בסוף החזרה",
+      "http": 200,
+      "selfCanonical": true,
+      "category": "worksheets",
+      "primary": "https://docs.python.org/3/library/stdtypes.html",
+      "unauthenticatedDownloadStatus": 401
+    },
+    {
+      "url": "https://kitaalef.com/worksheets/lamp-count",
+      "title": "כמה נורות נשארו דולקות?",
+      "http": 200,
+      "selfCanonical": true,
+      "category": "worksheets",
+      "primary": "https://docs.python.org/3/library/stdtypes.html",
+      "unauthenticatedDownloadStatus": 401
+    },
+    {
+      "url": "https://kitaalef.com/worksheets/lamp-service",
+      "title": "בדיקת חזרה למצב המוצא",
+      "http": 200,
+      "selfCanonical": true,
+      "category": "worksheets",
+      "primary": "https://docs.python.org/3/library/stdtypes.html",
+      "unauthenticatedDownloadStatus": 401
+    },
+    {
+      "url": "https://kitaalef.com/worksheets/mask-read",
+      "title": "האם נורית ערך ארבע דולקת?",
+      "http": 200,
+      "selfCanonical": true,
+      "category": "worksheets",
+      "primary": "https://docs.python.org/3/library/stdtypes.html",
+      "unauthenticatedDownloadStatus": 401
+    },
+    {
+      "url": "https://kitaalef.com/worksheets/mask-enable",
+      "title": "הדלקת סמן ערך שתיים פעם אחת",
+      "http": 200,
+      "selfCanonical": true,
+      "category": "worksheets",
+      "primary": "https://docs.python.org/3/library/stdtypes.html",
+      "unauthenticatedDownloadStatus": 401
+    },
+    {
+      "url": "https://kitaalef.com/worksheets/mask-toggle",
+      "title": "בדיקת פעולת לחצן ערך שמונה",
+      "http": 200,
+      "selfCanonical": true,
+      "category": "worksheets",
+      "primary": "https://docs.python.org/3/library/stdtypes.html",
+      "unauthenticatedDownloadStatus": 401
+    },
+    {
+      "url": "https://kitaalef.com/worksheets/nibble-id",
+      "title": "קוד דגם בארבע הסיביות התחתונות",
+      "http": 200,
+      "selfCanonical": true,
+      "category": "worksheets",
+      "primary": "https://docs.python.org/3/library/stdtypes.html",
+      "unauthenticatedDownloadStatus": 401
+    },
+    {
+      "url": "https://kitaalef.com/worksheets/mid-sensor",
+      "title": "שתי סיביות אמצעיות של חיישן",
+      "http": 200,
+      "selfCanonical": true,
+      "category": "worksheets",
+      "primary": "https://docs.python.org/3/library/stdtypes.html",
+      "unauthenticatedDownloadStatus": 401
+    },
+    {
+      "url": "https://kitaalef.com/worksheets/pack-colour",
+      "title": "אריזת שני קודי צבע לכרטיס אחד",
+      "http": 200,
+      "selfCanonical": true,
+      "category": "worksheets",
+      "primary": "https://docs.python.org/3/library/stdtypes.html",
+      "unauthenticatedDownloadStatus": 401
+    },
+    {
+      "url": "https://kitaalef.com/worksheets/unsigned-width",
+      "title": "רוחב שדה לערך נתון",
+      "http": 200,
+      "selfCanonical": true,
+      "category": "worksheets",
+      "primary": "https://docs.python.org/3/library/stdtypes.html",
+      "unauthenticatedDownloadStatus": 401
+    },
+    {
+      "url": "https://kitaalef.com/worksheets/state-width",
+      "title": "הקצאת שדה למספר מצבים",
+      "http": 200,
+      "selfCanonical": true,
+      "category": "worksheets",
+      "primary": "https://docs.python.org/3/library/stdtypes.html",
+      "unauthenticatedDownloadStatus": 401
+    },
+    {
+      "url": "https://kitaalef.com/worksheets/unused-codes",
+      "title": "קודים שאינם מוקצים בטבלה",
+      "http": 200,
+      "selfCanonical": true,
+      "category": "worksheets",
+      "primary": "https://docs.python.org/3/library/stdtypes.html",
+      "unauthenticatedDownloadStatus": 401
+    },
+    {
+      "url": "https://kitaalef.com/worksheets/mix-signature",
+      "title": "תקן לזיהוי אותו גוון מדומה",
+      "http": 200,
+      "selfCanonical": true,
+      "category": "worksheets",
+      "primary": "https://docs.python.org/3/library/math.html",
+      "unauthenticatedDownloadStatus": 401
+    },
+    {
+      "url": "https://kitaalef.com/worksheets/mix-packets",
+      "title": "כמה שקיות זהות אפשר ליצור?",
+      "http": 200,
+      "selfCanonical": true,
+      "category": "worksheets",
+      "primary": "https://docs.python.org/3/library/math.html",
+      "unauthenticatedDownloadStatus": 401
+    },
+    {
+      "url": "https://kitaalef.com/worksheets/recipe-fit",
+      "title": "בדיקת התאמה בלי עיגול שברים",
+      "http": 200,
+      "selfCanonical": true,
+      "category": "worksheets",
+      "primary": "https://docs.python.org/3/library/math.html",
+      "unauthenticatedDownloadStatus": 401
+    },
+    {
+      "url": "https://kitaalef.com/worksheets/tile-candidate",
+      "title": "בודקים אריח מדגם שלוש",
+      "http": 200,
+      "selfCanonical": true,
+      "category": "worksheets",
+      "primary": "https://docs.python.org/3/library/math.html",
+      "unauthenticatedDownloadStatus": 401
+    },
+    {
+      "url": "https://kitaalef.com/worksheets/tile-options",
+      "title": "קטלוג הצלעות האפשריות",
+      "http": 200,
+      "selfCanonical": true,
+      "category": "worksheets",
+      "primary": "https://docs.python.org/3/library/math.html",
+      "unauthenticatedDownloadStatus": 401
+    },
+    {
+      "url": "https://kitaalef.com/worksheets/tile-delivery",
+      "title": "כמה אריחים בהזמנת המידה הגדולה?",
+      "http": 200,
+      "selfCanonical": true,
+      "category": "worksheets",
+      "primary": "https://docs.python.org/3/library/math.html",
+      "unauthenticatedDownloadStatus": 401
+    },
+    {
+      "url": "https://kitaalef.com/worksheets/wheel-return",
+      "title": "כמה פעימות עד לשובו של סימן?",
+      "http": 200,
+      "selfCanonical": true,
+      "category": "worksheets",
+      "primary": "https://docs.python.org/3/library/math.html",
+      "unauthenticatedDownloadStatus": 401
+    },
+    {
+      "url": "https://kitaalef.com/worksheets/wheel-reach",
+      "title": "האם הסמן יכול להגיע לחריץ המבוקש?",
+      "http": 200,
+      "selfCanonical": true,
+      "category": "worksheets",
+      "primary": "https://docs.python.org/3/library/math.html",
+      "unauthenticatedDownloadStatus": 401
+    },
+    {
+      "url": "https://kitaalef.com/worksheets/wheel-laps",
+      "title": "מספר הקפות מלאות עד החזרה הראשונה",
+      "http": 200,
+      "selfCanonical": true,
+      "category": "worksheets",
+      "primary": "https://docs.python.org/3/library/math.html",
+      "unauthenticatedDownloadStatus": 401
+    },
+    {
+      "url": "https://kitaalef.com/worksheets/square-stock",
+      "title": "צלע הריבוע הגדול מהמלאי",
+      "http": 200,
+      "selfCanonical": true,
+      "category": "worksheets",
+      "primary": "https://docs.python.org/3/library/math.html",
+      "unauthenticatedDownloadStatus": 401
+    },
+    {
+      "url": "https://kitaalef.com/worksheets/square-inspect",
+      "title": "בדיקת פלטה ללא שאריות",
+      "http": 200,
+      "selfCanonical": true,
+      "category": "worksheets",
+      "primary": "https://docs.python.org/3/library/math.html",
+      "unauthenticatedDownloadStatus": 401
+    },
+    {
+      "url": "https://kitaalef.com/worksheets/square-upgrade",
+      "title": "כמה חסר לריבוע שצלעו גדולה באחת?",
+      "http": 200,
+      "selfCanonical": true,
+      "category": "worksheets",
+      "primary": "https://docs.python.org/3/library/math.html",
+      "unauthenticatedDownloadStatus": 401
+    },
+    {
+      "url": "https://kitaalef.com/worksheets/balance-location",
+      "title": "נקודת תמיכה לשתי משקולות",
+      "http": 200,
+      "selfCanonical": true,
+      "category": "worksheets",
+      "primary": "https://openstax.org/books/prealgebra-2e/pages/5-6-ratios-and-rate",
+      "unauthenticatedDownloadStatus": 401
+    },
+    {
+      "url": "https://kitaalef.com/worksheets/balance-add",
+      "title": "הוספת משקולת במרכז המסילה",
+      "http": 200,
+      "selfCanonical": true,
+      "category": "worksheets",
+      "primary": "https://openstax.org/books/prealgebra-2e/pages/5-6-ratios-and-rate",
+      "unauthenticatedDownloadStatus": 401
+    },
+    {
+      "url": "https://kitaalef.com/worksheets/balance-inverse",
+      "title": "היכן להניח את משקולת הפיצוי?",
+      "http": 200,
+      "selfCanonical": true,
+      "category": "worksheets",
+      "primary": "https://openstax.org/books/prealgebra-2e/pages/5-6-ratios-and-rate",
+      "unauthenticatedDownloadStatus": 401
+    },
+    {
+      "url": "https://kitaalef.com/worksheets/branch-current",
+      "title": "קריאות שני מדי זרם",
+      "http": 200,
+      "selfCanonical": true,
+      "category": "worksheets",
+      "primary": "https://openstax.org/books/physics/pages/19-1-ohms-law",
+      "unauthenticatedDownloadStatus": 401
+    },
+    {
+      "url": "https://kitaalef.com/worksheets/parallel-pair",
+      "title": "תווית לנגד חלופי",
+      "http": 200,
+      "selfCanonical": true,
+      "category": "worksheets",
+      "primary": "https://openstax.org/books/physics/pages/19-1-ohms-law",
+      "unauthenticatedDownloadStatus": 401
+    },
+    {
+      "url": "https://kitaalef.com/worksheets/lost-branch",
+      "title": "שינוי אחרי ניתוק ענף אחד",
+      "http": 200,
+      "selfCanonical": true,
+      "category": "worksheets",
+      "primary": "https://openstax.org/books/physics/pages/19-1-ohms-law",
+      "unauthenticatedDownloadStatus": 401
+    },
+    {
+      "url": "https://kitaalef.com/worksheets/divider-low",
+      "title": "מתח על הנגד התחתון",
+      "http": 200,
+      "selfCanonical": true,
+      "category": "worksheets",
+      "primary": "https://openstax.org/books/physics/pages/19-1-ohms-law",
+      "unauthenticatedDownloadStatus": 401
+    },
+    {
+      "url": "https://kitaalef.com/worksheets/divider-target",
+      "title": "בחירת נגד עליון למתח יעד",
+      "http": 200,
+      "selfCanonical": true,
+      "category": "worksheets",
+      "primary": "https://openstax.org/books/physics/pages/19-1-ohms-law",
+      "unauthenticatedDownloadStatus": 401
+    },
+    {
+      "url": "https://kitaalef.com/worksheets/divider-scale",
+      "title": "זרם במחלק אחרי שינוי קנה מידה",
+      "http": 200,
+      "selfCanonical": true,
+      "category": "worksheets",
+      "primary": "https://openstax.org/books/physics/pages/19-1-ohms-law",
+      "unauthenticatedDownloadStatus": 401
+    },
+    {
+      "url": "https://kitaalef.com/worksheets/duty-energy",
+      "title": "מונה אנרגיה במצב פעולה ובהמתנה",
+      "http": 200,
+      "selfCanonical": true,
+      "category": "worksheets",
+      "primary": "https://openstax.org/books/physics/pages/9-1-work-power-and-the-work-energy-theorem",
+      "unauthenticatedDownloadStatus": 401
+    },
+    {
+      "url": "https://kitaalef.com/worksheets/energy-duration",
+      "title": "זמן עבודה מתקציב אנרגיה",
+      "http": 200,
+      "selfCanonical": true,
+      "category": "worksheets",
+      "primary": "https://openstax.org/books/physics/pages/9-1-work-power-and-the-work-energy-theorem",
+      "unauthenticatedDownloadStatus": 401
+    },
+    {
+      "url": "https://kitaalef.com/worksheets/meter-mean",
+      "title": "שחזור הספק אופייני ממונה",
+      "http": 200,
+      "selfCanonical": true,
+      "category": "worksheets",
+      "primary": "https://openstax.org/books/physics/pages/9-1-work-power-and-the-work-energy-theorem",
+      "unauthenticatedDownloadStatus": 401
+    },
+    {
+      "url": "https://kitaalef.com/worksheets/parallel-work",
+      "title": "עבודת כוח על עגלה הנעה ימינה",
+      "http": 200,
+      "selfCanonical": true,
+      "category": "worksheets",
+      "primary": "https://openstax.org/books/physics/pages/9-1-work-power-and-the-work-energy-theorem",
+      "unauthenticatedDownloadStatus": 401
+    },
+    {
+      "url": "https://kitaalef.com/worksheets/net-work",
+      "title": "מאזן עבודה של מנוע וחיכוך",
+      "http": 200,
+      "selfCanonical": true,
+      "category": "worksheets",
+      "primary": "https://openstax.org/books/physics/pages/9-1-work-power-and-the-work-energy-theorem",
+      "unauthenticatedDownloadStatus": 401
+    },
+    {
+      "url": "https://kitaalef.com/worksheets/work-recover",
+      "title": "חילוץ רכיב כוח מניסוי עבודה",
+      "http": 200,
+      "selfCanonical": true,
+      "category": "worksheets",
+      "primary": "https://openstax.org/books/physics/pages/9-1-work-power-and-the-work-energy-theorem",
+      "unauthenticatedDownloadStatus": 401
+    },
+    {
+      "url": "https://kitaalef.com/worksheets/crest-map",
+      "title": "שחזור אורך גל מתמונה קפואה",
+      "http": 200,
+      "selfCanonical": true,
+      "category": "worksheets",
+      "primary": "https://openstax.org/books/physics/pages/13-2-wave-properties-speed-amplitude-frequency-and-period",
+      "unauthenticatedDownloadStatus": 401
+    },
+    {
+      "url": "https://kitaalef.com/worksheets/wave-speed",
+      "title": "כיול מסוע חזיתות",
+      "http": 200,
+      "selfCanonical": true,
+      "category": "worksheets",
+      "primary": "https://openstax.org/books/physics/pages/13-2-wave-properties-speed-amplitude-frequency-and-period",
+      "unauthenticatedDownloadStatus": 401
+    },
+    {
+      "url": "https://kitaalef.com/worksheets/crest-arrival",
+      "title": "המתנה מהשיא הראשון לשיא המסומן",
+      "http": 200,
+      "selfCanonical": true,
+      "category": "worksheets",
+      "primary": "https://openstax.org/books/physics/pages/13-2-wave-properties-speed-amplitude-frequency-and-period",
+      "unauthenticatedDownloadStatus": 401
+    },
+    {
+      "url": "https://kitaalef.com/worksheets/cycle-period",
+      "title": "מדידת תקופה על פני מחזורים רבים",
+      "http": 200,
+      "selfCanonical": true,
+      "category": "worksheets",
+      "primary": "https://openstax.org/books/physics/pages/13-2-wave-properties-speed-amplitude-frequency-and-period",
+      "unauthenticatedDownloadStatus": 401
+    },
+    {
+      "url": "https://kitaalef.com/worksheets/frequency-ms",
+      "title": "מדבקת תדר משעון מילישניות",
+      "http": 200,
+      "selfCanonical": true,
+      "category": "worksheets",
+      "primary": "https://openstax.org/books/physics/pages/13-2-wave-properties-speed-amplitude-frequency-and-period",
+      "unauthenticatedDownloadStatus": 401
+    },
+    {
+      "url": "https://kitaalef.com/worksheets/full-periods",
+      "title": "כמה תנודות הסתיימו עד הכיבוי?",
+      "http": 200,
+      "selfCanonical": true,
+      "category": "worksheets",
+      "primary": "https://openstax.org/books/physics/pages/13-2-wave-properties-speed-amplitude-frequency-and-period",
+      "unauthenticatedDownloadStatus": 401
+    },
+    {
+      "url": "https://kitaalef.com/worksheets/round-trip-rate",
+      "title": "מד מהירות חלופי למסע כפול",
+      "http": 200,
+      "selfCanonical": true,
+      "category": "worksheets",
+      "primary": "https://openstax.org/books/physics/pages/2-2-speed-and-velocity",
+      "unauthenticatedDownloadStatus": 401
+    },
+    {
+      "url": "https://kitaalef.com/worksheets/time-share",
+      "title": "איזה חלק מהזמן תפסה הדרך החוצה?",
+      "http": 200,
+      "selfCanonical": true,
+      "category": "worksheets",
+      "primary": "https://openstax.org/books/physics/pages/2-2-speed-and-velocity",
+      "unauthenticatedDownloadStatus": 401
+    },
+    {
+      "url": "https://kitaalef.com/worksheets/return-target",
+      "title": "מהירות חזרה לעמידה בזמן מוקצב",
+      "http": 200,
+      "selfCanonical": true,
+      "category": "worksheets",
+      "primary": "https://openstax.org/books/physics/pages/2-2-speed-and-velocity",
+      "unauthenticatedDownloadStatus": 401
+    },
+    {
+      "url": "https://kitaalef.com/worksheets/blend-equal",
+      "title": "אחוז צבע אחרי הוספת מים",
+      "http": 200,
+      "selfCanonical": true,
+      "category": "worksheets",
+      "primary": "https://openstax.org/books/prealgebra-2e/pages/5-6-ratios-and-rate",
+      "unauthenticatedDownloadStatus": 401
+    },
+    {
+      "url": "https://kitaalef.com/worksheets/blend-pair",
+      "title": "שתי כוסות בריכוזים שונים",
+      "http": 200,
+      "selfCanonical": true,
+      "category": "worksheets",
+      "primary": "https://openstax.org/books/prealgebra-2e/pages/5-6-ratios-and-rate",
+      "unauthenticatedDownloadStatus": 401
+    },
+    {
+      "url": "https://kitaalef.com/worksheets/blend-withdraw",
+      "title": "כמה צבע הוצאנו בדגימה?",
+      "http": 200,
+      "selfCanonical": true,
+      "category": "worksheets",
+      "primary": "https://openstax.org/books/prealgebra-2e/pages/5-6-ratios-and-rate",
+      "unauthenticatedDownloadStatus": 401
+    },
+    {
+      "url": "https://kitaalef.com/worksheets/two-yields",
+      "title": "משקל זמין אחרי סינון וייבוש",
+      "http": 200,
+      "selfCanonical": true,
+      "category": "worksheets",
+      "primary": "https://openstax.org/books/prealgebra-2e/pages/6-2-solve-general-applications-of-percent",
+      "unauthenticatedDownloadStatus": 401
+    },
+    {
+      "url": "https://kitaalef.com/worksheets/yield-reverse",
+      "title": "הזמנה לפי משקל מוצר סופי",
+      "http": 200,
+      "selfCanonical": true,
+      "category": "worksheets",
+      "primary": "https://openstax.org/books/prealgebra-2e/pages/6-2-solve-general-applications-of-percent",
+      "unauthenticatedDownloadStatus": 401
+    },
+    {
+      "url": "https://kitaalef.com/worksheets/reject-stage",
+      "title": "איפה אבד יותר חומר?",
+      "http": 200,
+      "selfCanonical": true,
+      "category": "worksheets",
+      "primary": "https://openstax.org/books/prealgebra-2e/pages/6-2-solve-general-applications-of-percent",
+      "unauthenticatedDownloadStatus": 401
+    },
+    {
+      "url": "https://kitaalef.com/worksheets/missing-member",
+      "title": "כמה זמן נמשכה התצפית שנשמטה?",
+      "http": 200,
+      "selfCanonical": true,
+      "category": "worksheets",
+      "primary": "https://docs.python.org/3/library/statistics.html",
+      "unauthenticatedDownloadStatus": 401
+    },
+    {
+      "url": "https://kitaalef.com/worksheets/remove-cohort",
+      "title": "שחזור ממוצע החלק שנותר",
+      "http": 200,
+      "selfCanonical": true,
+      "category": "worksheets",
+      "primary": "https://docs.python.org/3/library/statistics.html",
+      "unauthenticatedDownloadStatus": 401
+    },
+    {
+      "url": "https://kitaalef.com/worksheets/target-last",
+      "title": "מה צריך להיות סכום שני הניסויים הבאים?",
+      "http": 200,
+      "selfCanonical": true,
+      "category": "worksheets",
+      "primary": "https://docs.python.org/3/library/statistics.html",
+      "unauthenticatedDownloadStatus": 401
+    },
+    {
+      "url": "https://kitaalef.com/worksheets/ticket-weight",
+      "title": "אחוז הכרטיסים המזכים בכניסה",
+      "http": 200,
+      "selfCanonical": true,
+      "category": "worksheets",
+      "primary": "https://openstax.org/books/introductory-statistics-2e/pages/3-1-terminology",
+      "unauthenticatedDownloadStatus": 401
+    },
+    {
+      "url": "https://kitaalef.com/worksheets/weight-bonus",
+      "title": "השפעת הוספת כרטיס לאותו שם",
+      "http": 200,
+      "selfCanonical": true,
+      "category": "worksheets",
+      "primary": "https://openstax.org/books/introductory-statistics-2e/pages/3-1-terminology",
+      "unauthenticatedDownloadStatus": 401
+    },
+    {
+      "url": "https://kitaalef.com/worksheets/prize-mean",
+      "title": "ערך צפוי בנקודות למשיכה",
+      "http": 200,
+      "selfCanonical": true,
+      "category": "worksheets",
+      "primary": "https://openstax.org/books/introductory-statistics-2e/pages/3-1-terminology",
+      "unauthenticatedDownloadStatus": 401
+    },
+    {
+      "url": "https://kitaalef.com/worksheets/dice-total",
+      "title": "כמה תאים נותנים סכום יעד?",
+      "http": 200,
+      "selfCanonical": true,
+      "category": "worksheets",
+      "primary": "https://openstax.org/books/introductory-statistics-2e/pages/3-1-terminology",
+      "unauthenticatedDownloadStatus": 401
+    },
+    {
+      "url": "https://kitaalef.com/worksheets/dice-distance",
+      "title": "מרחק בין שתי תוצאות",
+      "http": 200,
+      "selfCanonical": true,
+      "category": "worksheets",
+      "primary": "https://openstax.org/books/introductory-statistics-2e/pages/3-1-terminology",
+      "unauthenticatedDownloadStatus": 401
+    },
+    {
+      "url": "https://kitaalef.com/worksheets/dice-max",
+      "title": "מה הסיכוי ששום קובייה לא תעבור את הסף?",
+      "http": 200,
+      "selfCanonical": true,
+      "category": "worksheets",
+      "primary": "https://openstax.org/books/introductory-statistics-2e/pages/3-1-terminology",
+      "unauthenticatedDownloadStatus": 401
+    },
+    {
+      "url": "https://kitaalef.com/worksheets/two-offices",
+      "title": "שני תפקידים שונים מאותה קבוצה",
+      "http": 200,
+      "selfCanonical": true,
+      "category": "worksheets",
+      "primary": "https://docs.python.org/3/library/itertools.html",
+      "unauthenticatedDownloadStatus": 401
+    },
+    {
+      "url": "https://kitaalef.com/worksheets/pair-committee",
+      "title": "צמד קוראים ללא תפקידים",
+      "http": 200,
+      "selfCanonical": true,
+      "category": "worksheets",
+      "primary": "https://docs.python.org/3/library/itertools.html",
+      "unauthenticatedDownloadStatus": 401
+    },
+    {
+      "url": "https://kitaalef.com/worksheets/fixed-chair",
+      "title": "הרכבת ועדה שחברה מסוימת מובטחת בה",
+      "http": 200,
+      "selfCanonical": true,
+      "category": "worksheets",
+      "primary": "https://docs.python.org/3/library/itertools.html",
+      "unauthenticatedDownloadStatus": 401
+    },
+    {
+      "url": "https://kitaalef.com/worksheets/identical-pair",
+      "title": "אות אחת מופיעה פעמיים",
+      "http": 200,
+      "selfCanonical": true,
+      "category": "worksheets",
+      "primary": "https://docs.python.org/3/library/itertools.html",
+      "unauthenticatedDownloadStatus": 401
+    },
+    {
+      "url": "https://kitaalef.com/worksheets/two-colours-row",
+      "title": "שורות דגלים משני צבעים",
+      "http": 200,
+      "selfCanonical": true,
+      "category": "worksheets",
+      "primary": "https://docs.python.org/3/library/itertools.html",
+      "unauthenticatedDownloadStatus": 401
+    },
+    {
+      "url": "https://kitaalef.com/worksheets/anagram-stock",
+      "title": "כרטיסי אותיות עם ריבוי לא ידוע מראש",
+      "http": 200,
+      "selfCanonical": true,
+      "category": "worksheets",
+      "primary": "https://docs.python.org/3/library/itertools.html",
+      "unauthenticatedDownloadStatus": 401
+    },
+    {
+      "url": "https://kitaalef.com/worksheets/force-pair",
+      "title": "המעטפה הראשונה שכופה כפילות",
+      "http": 200,
+      "selfCanonical": true,
+      "category": "worksheets",
+      "primary": "https://docs.python.org/3/library/functions.html#divmod",
+      "unauthenticatedDownloadStatus": 401
+    },
+    {
+      "url": "https://kitaalef.com/worksheets/force-triple",
+      "title": "כמה דגימות כופות שלשה באותו תא?",
+      "http": 200,
+      "selfCanonical": true,
+      "category": "worksheets",
+      "primary": "https://docs.python.org/3/library/functions.html#divmod",
+      "unauthenticatedDownloadStatus": 401
+    },
+    {
+      "url": "https://kitaalef.com/worksheets/largest-stack",
+      "title": "גובה מובטח של מגדל אחד",
+      "http": 200,
+      "selfCanonical": true,
+      "category": "worksheets",
+      "primary": "https://docs.python.org/3/library/functions.html#divmod",
+      "unauthenticatedDownloadStatus": 401
+    },
+    {
+      "url": "https://kitaalef.com/worksheets/band-middle",
+      "title": "חילוץ מספר ההגשות בין שתי קריאות",
+      "http": 200,
+      "selfCanonical": true,
+      "category": "worksheets",
+      "primary": "https://docs.python.org/3/library/statistics.html",
+      "unauthenticatedDownloadStatus": 401
+    },
+    {
+      "url": "https://kitaalef.com/worksheets/band-audit",
+      "title": "בדיקת עקביות של טבלת הצטברות",
+      "http": 200,
+      "selfCanonical": true,
+      "category": "worksheets",
+      "primary": "https://docs.python.org/3/library/statistics.html",
+      "unauthenticatedDownloadStatus": 401
+    },
+    {
+      "url": "https://kitaalef.com/worksheets/band-rank",
+      "title": "איתור הקבוצה שאליה שייך פריט מדורג",
+      "http": 200,
+      "selfCanonical": true,
+      "category": "worksheets",
+      "primary": "https://docs.python.org/3/library/statistics.html",
+      "unauthenticatedDownloadStatus": 401
+    },
+    {
+      "url": "https://kitaalef.com/worksheets/bin-index",
+      "title": "מספר התא על סרגל בעשיריות",
+      "http": 200,
+      "selfCanonical": true,
+      "category": "worksheets",
+      "primary": "https://docs.python.org/3/library/statistics.html",
+      "unauthenticatedDownloadStatus": 401
+    },
+    {
+      "url": "https://kitaalef.com/worksheets/bin-count",
+      "title": "כמה מדידות בתחום הביניים?",
+      "http": 200,
+      "selfCanonical": true,
+      "category": "worksheets",
+      "primary": "https://docs.python.org/3/library/statistics.html",
+      "unauthenticatedDownloadStatus": 401
+    },
+    {
+      "url": "https://kitaalef.com/worksheets/bin-last",
+      "title": "טיפול מיוחד בקצה הסרגל",
+      "http": 200,
+      "selfCanonical": true,
+      "category": "worksheets",
+      "primary": "https://docs.python.org/3/library/statistics.html",
+      "unauthenticatedDownloadStatus": 401
+    },
+    {
+      "url": "https://kitaalef.com/worksheets/slider-position",
+      "title": "סמן על מסילה שאינה מתחילה באפס",
+      "http": 200,
+      "selfCanonical": true,
+      "category": "worksheets",
+      "primary": "https://docs.python.org/3/library/statistics.html",
+      "unauthenticatedDownloadStatus": 401
+    },
+    {
+      "url": "https://kitaalef.com/worksheets/restore-slider",
+      "title": "שחזור קריאה מאחוז המוצג",
+      "http": 200,
+      "selfCanonical": true,
+      "category": "worksheets",
+      "primary": "https://docs.python.org/3/library/statistics.html",
+      "unauthenticatedDownloadStatus": 401
+    },
+    {
+      "url": "https://kitaalef.com/worksheets/clip-signal",
+      "title": "הבחנה בין חריגה לקטימת תצוגה",
+      "http": 200,
+      "selfCanonical": true,
+      "category": "worksheets",
+      "primary": "https://docs.python.org/3/library/statistics.html",
+      "unauthenticatedDownloadStatus": 401
+    },
+    {
+      "url": "https://kitaalef.com/worksheets/rank-location",
+      "title": "מספר השורה של האחוזון ה־75",
+      "http": 200,
+      "selfCanonical": true,
+      "category": "worksheets",
+      "primary": "https://docs.python.org/3/library/statistics.html",
+      "unauthenticatedDownloadStatus": 401
+    },
+    {
+      "url": "https://kitaalef.com/worksheets/quartile-card",
+      "title": "קריאת ערך הרבעון התחתון",
+      "http": 200,
+      "selfCanonical": true,
+      "category": "worksheets",
+      "primary": "https://docs.python.org/3/library/statistics.html",
+      "unauthenticatedDownloadStatus": 401
+    },
+    {
+      "url": "https://kitaalef.com/worksheets/rank-ties",
+      "title": "כמה ערכים אינם גדולים מסף מוצג?",
+      "http": 200,
+      "selfCanonical": true,
+      "category": "worksheets",
+      "primary": "https://docs.python.org/3/library/statistics.html",
+      "unauthenticatedDownloadStatus": 401
+    },
+    {
+      "url": "https://kitaalef.com/worksheets/grid-meter",
+      "title": "מונה צעדים מהמחסן לצומת",
+      "http": 200,
+      "selfCanonical": true,
+      "category": "worksheets",
+      "primary": "https://openstax.org/books/prealgebra-2e/pages/5-6-ratios-and-rate",
+      "unauthenticatedDownloadStatus": 401
+    },
+    {
+      "url": "https://kitaalef.com/worksheets/grid-radius",
+      "title": "בדיקת אזור שירות בהליכה",
+      "http": 200,
+      "selfCanonical": true,
+      "category": "worksheets",
+      "primary": "https://openstax.org/books/prealgebra-2e/pages/5-6-ratios-and-rate",
+      "unauthenticatedDownloadStatus": 401
+    },
+    {
+      "url": "https://kitaalef.com/worksheets/exact-steps",
+      "title": "הגעה בדיוק בזמן בסיבובים מיותרים",
+      "http": 200,
+      "selfCanonical": true,
+      "category": "worksheets",
+      "primary": "https://openstax.org/books/prealgebra-2e/pages/5-6-ratios-and-rate",
+      "unauthenticatedDownloadStatus": 401
+    },
+    {
+      "url": "https://kitaalef.com/worksheets/king-distance",
+      "title": "מרחק כלי משחק על לוח פתוח",
+      "http": 200,
+      "selfCanonical": true,
+      "category": "worksheets",
+      "primary": "https://openstax.org/books/prealgebra-2e/pages/5-6-ratios-and-rate",
+      "unauthenticatedDownloadStatus": 401
+    },
+    {
+      "url": "https://kitaalef.com/worksheets/diagonal-budget",
+      "title": "כמה אלכסונים מחליפים זוג צעדים ישרים?",
+      "http": 200,
+      "selfCanonical": true,
+      "category": "worksheets",
+      "primary": "https://openstax.org/books/prealgebra-2e/pages/5-6-ratios-and-rate",
+      "unauthenticatedDownloadStatus": 401
+    },
+    {
+      "url": "https://kitaalef.com/worksheets/square-reach",
+      "title": "כמה משבצות נגישות עד זמן היעד?",
+      "http": 200,
+      "selfCanonical": true,
+      "category": "worksheets",
+      "primary": "https://openstax.org/books/prealgebra-2e/pages/5-6-ratios-and-rate",
+      "unauthenticatedDownloadStatus": 401
+    },
+    {
+      "url": "https://kitaalef.com/worksheets/crop-width",
+      "title": "כמה עמודות באמת ייכנסו?",
+      "http": 200,
+      "selfCanonical": true,
+      "category": "worksheets",
+      "primary": "https://openstax.org/books/prealgebra-2e/pages/9-7-solve-a-formula-for-a-specific-variable",
+      "unauthenticatedDownloadStatus": 401
+    },
+    {
+      "url": "https://kitaalef.com/worksheets/crop-area",
+      "title": "שטח חלון שבורח מהפינה",
+      "http": 200,
+      "selfCanonical": true,
+      "category": "worksheets",
+      "primary": "https://openstax.org/books/prealgebra-2e/pages/9-7-solve-a-formula-for-a-specific-variable",
+      "unauthenticatedDownloadStatus": 401
+    },
+    {
+      "url": "https://kitaalef.com/worksheets/crop-padding",
+      "title": "כמה פיקסלי רקע מוסיפים להשלמה?",
+      "http": 200,
+      "selfCanonical": true,
+      "category": "worksheets",
+      "primary": "https://openstax.org/books/prealgebra-2e/pages/9-7-solve-a-formula-for-a-specific-variable",
+      "unauthenticatedDownloadStatus": 401
+    },
+    {
+      "url": "https://kitaalef.com/worksheets/contain-ratio",
+      "title": "בחירת מקדם לתמונה שלמה",
+      "http": 200,
+      "selfCanonical": true,
+      "category": "worksheets",
+      "primary": "https://openstax.org/books/prealgebra-2e/pages/5-6-ratios-and-rate",
+      "unauthenticatedDownloadStatus": 401
+    },
+    {
+      "url": "https://kitaalef.com/worksheets/cover-ratio",
+      "title": "הגדלה עד כיסוי מלא",
+      "http": 200,
+      "selfCanonical": true,
+      "category": "worksheets",
+      "primary": "https://openstax.org/books/prealgebra-2e/pages/5-6-ratios-and-rate",
+      "unauthenticatedDownloadStatus": 401
+    },
+    {
+      "url": "https://kitaalef.com/worksheets/letterbox-bars",
+      "title": "עובי הרצועה מעל התמונה",
+      "http": 200,
+      "selfCanonical": true,
+      "category": "worksheets",
+      "primary": "https://openstax.org/books/prealgebra-2e/pages/5-6-ratios-and-rate",
+      "unauthenticatedDownloadStatus": 401
+    },
+    {
+      "url": "https://kitaalef.com/worksheets/row-padding",
+      "title": "בתי מילוי לשורת צבע",
+      "http": 200,
+      "selfCanonical": true,
+      "category": "worksheets",
+      "primary": "https://docs.python.org/3/library/functions.html#divmod",
+      "unauthenticatedDownloadStatus": 401
+    },
+    {
+      "url": "https://kitaalef.com/worksheets/frame-bytes",
+      "title": "נפח מסגרת כולל יישור שורות",
+      "http": 200,
+      "selfCanonical": true,
+      "category": "worksheets",
+      "primary": "https://docs.python.org/3/library/functions.html#divmod",
+      "unauthenticatedDownloadStatus": 401
+    },
+    {
+      "url": "https://kitaalef.com/worksheets/pixel-address",
+      "title": "כתובת תחילת פיקסל אחרי ריפוד",
+      "http": 200,
+      "selfCanonical": true,
+      "category": "worksheets",
+      "primary": "https://docs.python.org/3/library/functions.html#divmod",
+      "unauthenticatedDownloadStatus": 401
+    },
+    {
+      "url": "https://kitaalef.com/worksheets/palette-bits",
+      "title": "רוחב אינדקס צבע לפלטה",
+      "http": 200,
+      "selfCanonical": true,
+      "category": "worksheets",
+      "primary": "https://docs.python.org/3/library/stdtypes.html",
+      "unauthenticatedDownloadStatus": 401
+    },
+    {
+      "url": "https://kitaalef.com/worksheets/palette-packed",
+      "title": "אריזת פיקסלים בני שתי סיביות",
+      "http": 200,
+      "selfCanonical": true,
+      "category": "worksheets",
+      "primary": "https://docs.python.org/3/library/stdtypes.html",
+      "unauthenticatedDownloadStatus": 401
+    },
+    {
+      "url": "https://kitaalef.com/worksheets/palette-break",
+      "title": "רווח בנפח אחרי הוספת טבלה",
+      "http": 200,
+      "selfCanonical": true,
+      "category": "worksheets",
+      "primary": "https://docs.python.org/3/library/stdtypes.html",
+      "unauthenticatedDownloadStatus": 401
+    },
+    {
+      "url": "https://kitaalef.com/worksheets/frame-start",
+      "title": "רגע תחילת תמונה ממוספרת",
+      "http": 200,
+      "selfCanonical": true,
+      "category": "worksheets",
+      "primary": "https://openstax.org/books/prealgebra-2e/pages/5-6-ratios-and-rate",
+      "unauthenticatedDownloadStatus": 401
+    },
+    {
+      "url": "https://kitaalef.com/worksheets/clip-duration",
+      "title": "משך קטע שלם ללא דילוגים",
+      "http": 200,
+      "selfCanonical": true,
+      "category": "worksheets",
+      "primary": "https://openstax.org/books/prealgebra-2e/pages/5-6-ratios-and-rate",
+      "unauthenticatedDownloadStatus": 401
+    },
+    {
+      "url": "https://kitaalef.com/worksheets/frame-lookup",
+      "title": "איזו תמונה נמצאת על המסך?",
+      "http": 200,
+      "selfCanonical": true,
+      "category": "worksheets",
+      "primary": "https://openstax.org/books/prealgebra-2e/pages/5-6-ratios-and-rate",
+      "unauthenticatedDownloadStatus": 401
+    },
+    {
+      "url": "https://kitaalef.com/worksheets/quant-code",
+      "title": "קוד רמה לחיישן צעצוע",
+      "http": 200,
+      "selfCanonical": true,
+      "category": "worksheets",
+      "primary": "https://docs.python.org/3/library/math.html",
+      "unauthenticatedDownloadStatus": 401
+    },
+    {
+      "url": "https://kitaalef.com/worksheets/quant-error",
+      "title": "שגיאת שחזור חתומה",
+      "http": 200,
+      "selfCanonical": true,
+      "category": "worksheets",
+      "primary": "https://docs.python.org/3/library/math.html",
+      "unauthenticatedDownloadStatus": 401
+    },
+    {
+      "url": "https://kitaalef.com/worksheets/saturate-level",
+      "title": "מדידה מעבר לטווח הממיר",
+      "http": 200,
+      "selfCanonical": true,
+      "category": "worksheets",
+      "primary": "https://docs.python.org/3/library/math.html",
+      "unauthenticatedDownloadStatus": 401
+    },
+    {
+      "url": "https://kitaalef.com/worksheets/marquee-step",
+      "title": "הזזת שלט בתחנה אחת",
+      "http": 200,
+      "selfCanonical": true,
+      "category": "worksheets",
+      "primary": "https://docs.python.org/3/library/stdtypes.html",
+      "unauthenticatedDownloadStatus": 401
+    },
+    {
+      "url": "https://kitaalef.com/worksheets/drum-offset",
+      "title": "טבעת בת חמש אותיות",
+      "http": 200,
+      "selfCanonical": true,
+      "category": "worksheets",
+      "primary": "https://docs.python.org/3/library/stdtypes.html",
+      "unauthenticatedDownloadStatus": 401
+    },
+    {
+      "url": "https://kitaalef.com/worksheets/rotation-check",
+      "title": "האם שתי כתובות הן אותה טבעת?",
+      "http": 200,
+      "selfCanonical": true,
+      "category": "worksheets",
+      "primary": "https://docs.python.org/3/library/stdtypes.html",
+      "unauthenticatedDownloadStatus": 401
+    },
+    {
+      "url": "https://kitaalef.com/worksheets/mirror-exact",
+      "title": "תגית סימטרית בבדיקה מחמירה",
+      "http": 200,
+      "selfCanonical": true,
+      "category": "worksheets",
+      "primary": "https://docs.python.org/3/library/stdtypes.html",
+      "unauthenticatedDownloadStatus": 401
+    },
+    {
+      "url": "https://kitaalef.com/worksheets/mirror-repair",
+      "title": "מספר תיקוני אות להפיכת תג לסימטרי",
+      "http": 200,
+      "selfCanonical": true,
+      "category": "worksheets",
+      "primary": "https://docs.python.org/3/library/stdtypes.html",
+      "unauthenticatedDownloadStatus": 401
+    },
+    {
+      "url": "https://kitaalef.com/worksheets/mirror-build",
+      "title": "בניית החצי הימני בלי לשכפל מרכז",
+      "http": 200,
+      "selfCanonical": true,
+      "category": "worksheets",
+      "primary": "https://docs.python.org/3/library/stdtypes.html",
+      "unauthenticatedDownloadStatus": 401
+    },
+    {
+      "url": "https://kitaalef.com/worksheets/edition-adds",
+      "title": "כמה פרקים חדשים נוספו לתוכנית?",
+      "http": 200,
+      "selfCanonical": true,
+      "category": "worksheets",
+      "primary": "https://docs.python.org/3/library/stdtypes.html",
+      "unauthenticatedDownloadStatus": 401
+    },
+    {
+      "url": "https://kitaalef.com/worksheets/edition-churn",
+      "title": "כמה פרקים שינו מצב פרסום?",
+      "http": 200,
+      "selfCanonical": true,
+      "category": "worksheets",
+      "primary": "https://docs.python.org/3/library/stdtypes.html",
+      "unauthenticatedDownloadStatus": 401
+    },
+    {
+      "url": "https://kitaalef.com/worksheets/edition-net",
+      "title": "גידול נטו במספר הפרקים",
+      "http": 200,
+      "selfCanonical": true,
+      "category": "worksheets",
+      "primary": "https://docs.python.org/3/library/stdtypes.html",
+      "unauthenticatedDownloadStatus": 401
+    },
+    {
+      "url": "https://kitaalef.com/worksheets/order-short",
+      "title": "מספר הרכיבים החסרים להזמנה",
+      "http": 200,
+      "selfCanonical": true,
+      "category": "worksheets",
+      "primary": "https://docs.python.org/3/library/stdtypes.html",
+      "unauthenticatedDownloadStatus": 401
+    },
+    {
+      "url": "https://kitaalef.com/worksheets/kit-output",
+      "title": "כמות ערכות שאפשר להרכיב בלי תחליפים",
+      "http": 200,
+      "selfCanonical": true,
+      "category": "worksheets",
+      "primary": "https://docs.python.org/3/library/stdtypes.html",
+      "unauthenticatedDownloadStatus": 401
+    },
+    {
+      "url": "https://kitaalef.com/worksheets/left-on-shelf",
+      "title": "מה נשאר אחרי מסירה חלקית?",
+      "http": 200,
+      "selfCanonical": true,
+      "category": "worksheets",
+      "primary": "https://docs.python.org/3/library/stdtypes.html",
+      "unauthenticatedDownloadStatus": 401
+    },
+    {
+      "url": "https://kitaalef.com/worksheets/pair-window",
+      "title": "כמה מופעים חופפים לסמן AA?",
+      "http": 200,
+      "selfCanonical": true,
+      "category": "worksheets",
+      "primary": "https://docs.python.org/3/library/stdtypes.html",
+      "unauthenticatedDownloadStatus": 401
+    },
+    {
+      "url": "https://kitaalef.com/worksheets/triplet-vocab",
+      "title": "מילון של שלשות רצופות שונות",
+      "http": 200,
+      "selfCanonical": true,
+      "category": "worksheets",
+      "primary": "https://docs.python.org/3/library/stdtypes.html",
+      "unauthenticatedDownloadStatus": 401
+    },
+    {
+      "url": "https://kitaalef.com/worksheets/window-coverage",
+      "title": "כמה חלונות בני שלושה מכסים את המרכז?",
+      "http": 200,
+      "selfCanonical": true,
+      "category": "worksheets",
+      "primary": "https://docs.python.org/3/library/stdtypes.html",
+      "unauthenticatedDownloadStatus": 401
+    },
+    {
+      "url": "https://kitaalef.com/worksheets/column-load",
+      "title": "עמודה אחת מתוך משמרות עבודה",
+      "http": 200,
+      "selfCanonical": true,
+      "category": "worksheets",
+      "primary": "https://docs.python.org/3/library/stdtypes.html",
+      "unauthenticatedDownloadStatus": 401
+    },
+    {
+      "url": "https://kitaalef.com/worksheets/transpose-card",
+      "title": "הכנת כרטיסי עמודות",
+      "http": 200,
+      "selfCanonical": true,
+      "category": "worksheets",
+      "primary": "https://docs.python.org/3/library/stdtypes.html",
+      "unauthenticatedDownloadStatus": 401
+    },
+    {
+      "url": "https://kitaalef.com/worksheets/transpose-address",
+      "title": "כתובת תא לאחר שחלוף",
+      "http": 200,
+      "selfCanonical": true,
+      "category": "worksheets",
+      "primary": "https://docs.python.org/3/library/stdtypes.html",
+      "unauthenticatedDownloadStatus": 401
+    },
+    {
+      "url": "https://kitaalef.com/worksheets/self-events",
+      "title": "אירועים על האלכסון הראשי",
+      "http": 200,
+      "selfCanonical": true,
+      "category": "worksheets",
+      "primary": "https://docs.python.org/3/library/functions.html#divmod",
+      "unauthenticatedDownloadStatus": 401
+    },
+    {
+      "url": "https://kitaalef.com/worksheets/pair-once",
+      "title": "ספירת משחקים ללא גומלין כפולים",
+      "http": 200,
+      "selfCanonical": true,
+      "category": "worksheets",
+      "primary": "https://docs.python.org/3/library/functions.html#divmod",
+      "unauthenticatedDownloadStatus": 401
+    },
+    {
+      "url": "https://kitaalef.com/worksheets/reciprocal-check",
+      "title": "בדיקת עקביות דוחות המפגשים",
+      "http": 200,
+      "selfCanonical": true,
+      "category": "worksheets",
+      "primary": "https://docs.python.org/3/library/functions.html#divmod",
+      "unauthenticatedDownloadStatus": 401
+    },
+    {
+      "url": "https://kitaalef.com/worksheets/greedy-till",
+      "title": "קופה עם מטבעות 4, 3 ו־1",
+      "http": 200,
+      "selfCanonical": true,
+      "category": "worksheets",
+      "primary": "https://docs.python.org/3/library/functions.html#divmod",
+      "unauthenticatedDownloadStatus": 401
+    },
+    {
+      "url": "https://kitaalef.com/worksheets/two-coin-test",
+      "title": "האם מספיקים בדיוק שני מטבעות?",
+      "http": 200,
+      "selfCanonical": true,
+      "category": "worksheets",
+      "primary": "https://docs.python.org/3/library/functions.html#divmod",
+      "unauthenticatedDownloadStatus": 401
+    },
+    {
+      "url": "https://kitaalef.com/worksheets/coin-lower-bound",
+      "title": "גבול תחתון לפני חיפוש פתרון",
+      "http": 200,
+      "selfCanonical": true,
+      "category": "worksheets",
+      "primary": "https://docs.python.org/3/library/functions.html#divmod",
+      "unauthenticatedDownloadStatus": 401
+    },
+    {
+      "url": "https://kitaalef.com/worksheets/weekday-shift",
+      "title": "יום בשבוע לאחר דחיית פגישה",
+      "http": 200,
+      "selfCanonical": true,
+      "category": "worksheets",
+      "primary": "https://docs.python.org/3/library/datetime.html",
+      "unauthenticatedDownloadStatus": 401
+    },
+    {
+      "url": "https://kitaalef.com/worksheets/month-cross",
+      "title": "משך סדנה מעבר לגבול חודש",
+      "http": 200,
+      "selfCanonical": true,
+      "category": "worksheets",
+      "primary": "https://docs.python.org/3/library/datetime.html",
+      "unauthenticatedDownloadStatus": 401
+    },
+    {
+      "url": "https://kitaalef.com/worksheets/friday-count",
+      "title": "כמה ימי שישי בתוך חלון פעילות?",
+      "http": 200,
+      "selfCanonical": true,
+      "category": "worksheets",
+      "primary": "https://docs.python.org/3/library/datetime.html",
+      "unauthenticatedDownloadStatus": 401
+    },
+    {
+      "url": "https://kitaalef.com/worksheets/free-minutes",
+      "title": "כמות הזמן החייבת ברישום",
+      "http": 200,
+      "selfCanonical": true,
+      "category": "worksheets",
+      "primary": "https://docs.python.org/3/library/datetime.html",
+      "unauthenticatedDownloadStatus": 401
+    },
+    {
+      "url": "https://kitaalef.com/worksheets/time-blocks",
+      "title": "יחידות חיוב אחרי תקופת חסד",
+      "http": 200,
+      "selfCanonical": true,
+      "category": "worksheets",
+      "primary": "https://docs.python.org/3/library/datetime.html",
+      "unauthenticatedDownloadStatus": 401
+    },
+    {
+      "url": "https://kitaalef.com/worksheets/cap-ledger",
+      "title": "השפעת תקרה על מחיר הביקור",
+      "http": 200,
+      "selfCanonical": true,
+      "category": "worksheets",
+      "primary": "https://docs.python.org/3/library/datetime.html",
+      "unauthenticatedDownloadStatus": 401
+    },
+    {
+      "url": "https://kitaalef.com/worksheets/batch-runtime",
+      "title": "משך הזמנת כרטיסים במדפסת",
+      "http": 200,
+      "selfCanonical": true,
+      "category": "worksheets",
+      "primary": "https://openstax.org/books/prealgebra-2e/pages/5-6-ratios-and-rate",
+      "unauthenticatedDownloadStatus": 401
+    },
+    {
+      "url": "https://kitaalef.com/worksheets/batch-merge",
+      "title": "חיסכון מאיחוד שתי הזמנות",
+      "http": 200,
+      "selfCanonical": true,
+      "category": "worksheets",
+      "primary": "https://openstax.org/books/prealgebra-2e/pages/5-6-ratios-and-rate",
+      "unauthenticatedDownloadStatus": 401
+    },
+    {
+      "url": "https://kitaalef.com/worksheets/batch-capacity",
+      "title": "מגבלת ייצור במשמרת מלאה",
+      "http": 200,
+      "selfCanonical": true,
+      "category": "worksheets",
+      "primary": "https://openstax.org/books/prealgebra-2e/pages/5-6-ratios-and-rate",
+      "unauthenticatedDownloadStatus": 401
+    },
+    {
+      "url": "https://kitaalef.com/worksheets/parcel-class",
+      "title": "שובר משלוח לפי משקל כולל",
+      "http": 200,
+      "selfCanonical": true,
+      "category": "worksheets",
+      "primary": "https://openstax.org/books/elementary-algebra-2e/pages/2-4-use-a-general-strategy-to-solve-linear-equations",
+      "unauthenticatedDownloadStatus": 401
+    },
+    {
+      "url": "https://kitaalef.com/worksheets/marginal-units",
+      "title": "מחיר מצטבר על כרטיסי סטודיו",
+      "http": 200,
+      "selfCanonical": true,
+      "category": "worksheets",
+      "primary": "https://openstax.org/books/elementary-algebra-2e/pages/2-4-use-a-general-strategy-to-solve-linear-equations",
+      "unauthenticatedDownloadStatus": 401
+    },
+    {
+      "url": "https://kitaalef.com/worksheets/threshold-rebate",
+      "title": "הנחה קבועה הנפתחת רק בסף",
+      "http": 200,
+      "selfCanonical": true,
+      "category": "worksheets",
+      "primary": "https://openstax.org/books/elementary-algebra-2e/pages/2-4-use-a-general-strategy-to-solve-linear-equations",
+      "unauthenticatedDownloadStatus": 401
+    }
+  ],
+  "releaseSwitchPollFailures": {},
+  "baselineAcceptance": {
+    "guides": 500,
+    "lessons": 426,
+    "worksheets": 779,
+    "games": 31,
+    "toolsAndGames": 101,
+    "calendarPages": 100,
+    "institutions": 56,
+    "healthyNewsSources": 114,
+    "publicPagesExcludingNews": 1925,
+    "reviewedIntents": 824,
+    "reviewedPhrases": 4739
+  },
+  "observedAcceptance": {
+    "guides": 500,
+    "lessons": 500,
+    "worksheets": 1001,
+    "games": 31,
+    "toolsAndGames": 101,
+    "calendarPages": 100,
+    "institutions": 56,
+    "healthyNewsSources": 114,
+    "publicPagesExcludingNews": 2221,
+    "reviewedIntents": 824,
+    "reviewedPhrases": 4739
+  },
+  "submissionIndex": "https://kitaalef.com/sitemap.xml",
+  "sourceAndPdfReceipts": [
+    "studio-answer-checks.json",
+    "studio-print-checks.json"
+  ]
+}

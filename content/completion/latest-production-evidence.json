@@ -1,21 +1,22 @@
 {
-  "asOf": "2026-12-04T12:33:34.640449+00:00",
-  "release": "8b4c6f480b43ab2201f606f748329dd14e6d1696",
+  "asOf": "2026-12-04T13:18:15.042845+00:00",
+  "release": "c94f1dc8f923cc14dbfbd0165b18dd745eb47373",
   "pullRequests": [
-    57
+    59,
+    60,
+    61
   ],
-  "batchReceipt": "observation-measurement-live.json",
-  "sourceReview": "observation-measurement-editorial.json",
+  "batchReceipt": "completion-studio-live.json",
   "counts": {
     "guides": 500,
-    "lessons": 426,
-    "worksheets": 779,
+    "lessons": 500,
+    "worksheets": 1001,
     "toolsAndGames": 101,
     "games": 31,
     "calendarPages": 100,
     "institutions": 56,
     "healthyNewsSources": 114,
-    "publicPagesExcludingNews": 1925,
+    "publicPagesExcludingNews": 2221,
     "reviewedIntents": 824,
     "reviewedPhrases": 4739
   },
@@ -34,39 +35,81 @@
   },
   "remaining": {
     "guides": 0,
-    "lessons": 74,
-    "worksheets": 221,
+    "lessons": 0,
+    "worksheets": 0,
     "toolsAndGames": 0,
     "games": 0,
     "calendarPages": 0,
     "institutions": 0,
     "healthyNewsSources": 0,
-    "publicPagesExcludingNews": 275,
+    "publicPagesExcludingNews": 0,
     "reviewedIntents": 0,
     "reviewedPhrases": 0
   },
-  "checks": {
-    "build": "passed",
-    "tsc": "passed",
-    "unitTests": 275,
-    "unitFiles": 20,
-    "allAnswerKeys": 60,
-    "authenticatedPrintIntegration": {
-      "worksheetPDFs": 20,
-      "studioPDFs": 6,
-      "verifiedPageFootersAndQRs": 52,
-      "crossAccountAndUnsignedRequests": "403"
-    },
-    "browserRegression": [
-      "Desktop, public SEO, all action guards, PDFs and classroom isolation passed.",
-      "Mobile email login, Google success and cancellation with selected rating, scroll, URL and consented conversion passed.",
-      "Standalone app window: anonymous browsing, dismissal, email resume, print continuation, session, service worker and offline fallback passed."
-    ],
-    "xmlSchemaDocuments": 15,
-    "sitemapCategoryCounts": {
+  "liveCatalogue": {
+    "guides": 500,
+    "lessons": 500,
+    "worksheets": 1001,
+    "toolsAndGames": 101,
+    "games": 31,
+    "calendarPages": 100,
+    "institutions": 56,
+    "healthyNewsSources": 114,
+    "publicPagesExcludingNews": 2221,
+    "reviewedIntents": 824,
+    "reviewedPhrases": 4739
+  },
+  "renderDeployment": {
+    "id": "dep-dc9bo3bv73ms73815npg",
+    "status": "live",
+    "finishedAt": "2026-12-04T13:14:19.5437Z",
+    "commit": "c94f1dc8f923cc14dbfbd0165b18dd745eb47373"
+  },
+  "publications": {
+    "newLessons": 74,
+    "newStandalonePrintables": 222,
+    "newPublicCanonicals": 296,
+    "newCheckedAnswers": 666,
+    "registeredContentProof": "completion-studio-live.json",
+    "localAnswerReplay": "scripts/editorial/verify-studio-answers.py",
+    "sourceChecks": {
+      "registered": 124,
+      "valid": 124,
+      "rollingHealthy": 114,
+      "rollingHours": 48
+    }
+  },
+  "buildAndTest": {
+    "productionBuild": "passed",
+    "typecheck": "passed",
+    "vitest": 275,
+    "testFiles": 20,
+    "stagingStaticPdfs": 508,
+    "stagingStudioPdfs": 6,
+    "verifiedPageQrCodes": 1028,
+    "newPdfRows": 222,
+    "publishedDatabasePdfReceipts": 493,
+    "productionAnonymousDownloadDenials": 1001,
+    "signedAndCrossAccountStage": "403",
+    "googleTest": "local controlled provider fixture"
+  },
+  "visualEvidence": {
+    "productionCaptures": 21,
+    "installedInChromium": 3,
+    "url": "https://kitaalef.com",
+    "package": "KitaAlef-final-acceptance.zip",
+    "mobileWidth": 390,
+    "desktopWidth": 1440
+  },
+  "previousPublicCanonicalsPreserved": 1950,
+  "sitemapAudit": {
+    "index": "https://kitaalef.com/sitemap.xml",
+    "unique": 2246,
+    "totalEntries": 2248,
+    "maps": {
       "https://kitaalef.com/sitemaps/site.xml": 23,
-      "https://kitaalef.com/sitemaps/learning.xml": 427,
-      "https://kitaalef.com/sitemaps/worksheets.xml": 780,
+      "https://kitaalef.com/sitemaps/learning.xml": 501,
+      "https://kitaalef.com/sitemaps/worksheets.xml": 1002,
       "https://kitaalef.com/sitemaps/kindergarten.xml": 1,
       "https://kitaalef.com/sitemaps/teachers.xml": 7,
       "https://kitaalef.com/sitemaps/parents.xml": 1,
@@ -79,86 +122,46 @@
       "https://kitaalef.com/sitemaps/news.xml": 2,
       "https://kitaalef.com/sitemaps/recent-news.xml": 2
     },
-    "allPublicCanonicalsFetched": 1950,
-    "sitemapUniqueUrls": 1950,
-    "siteCrawl": {
-      "duplicateTitles": 0,
-      "duplicateBodies": 0,
-      "blocked": 0,
-      "unreachableFromHome": 0
+    "repeatedListings": {
+      "/news/library-of-congress-primary-source-module": [
+        "/sitemaps/news.xml",
+        "/sitemaps/recent-news.xml"
+      ],
+      "/news/skywatch-2026-12-13": [
+        "/sitemaps/news.xml",
+        "/sitemaps/recent-news.xml"
+      ]
     },
-    "printVisualSample": "Two rasterized signed originals (train pieces and missing weather observation) were visually inspected. The grouping, missing-data key, question spacing and QR footers are legible."
+    "duplicateTitles": [],
+    "duplicateDescriptions": [],
+    "duplicateBodies": [],
+    "unreachableFromHome": [],
+    "blocked": []
   },
-  "operational": {
-    "renderDeployId": "dep-dc9b3lm7bikc73f5af70",
-    "newsCycleAtCheck": "2026-12-04T12:30:25.398Z",
-    "editorialBilledUsd": 10.075326,
+  "costs": {
+    "extraProviderChargesForAuthoredReleaseUsd": 0,
+    "meteredEditorialChargesUsd": 10.075326,
     "unsettledEditorialReserveUsd": 0.381166,
-    "editorialProviderRequestDelta": 0,
-    "meteredRequestsForThisManuallyWrittenBatch": 0,
-    "currentUtcDayLedger": {
-      "utcDate": "2026-12-04",
-      "billed": 7.745735,
-      "unsettledReserve": 0.251914,
-      "availableAfterReservations": 0.002351,
-      "resetsAt": "2026-12-05T00:00:00.000Z"
-    },
-    "ceilingsUsd": {
+    "limitsUsd": {
       "campaign": 35,
       "daily": 8
     },
-    "automationId": "Automation_e58f29f628588191a7618304ed85e1d5",
-    "continuation": "active"
+    "hostingMailInvoices": "unavailable"
   },
-  "previousVisualAcceptance": "learning-home-release.json",
-  "existingMagazineExpansion": {
-    "url": "https://kitaalef.com/magazine/read-two-calendars",
-    "version": "0324e152ce2ae8fb",
-    "status": 200,
-    "paragraphWords": 634,
-    "checkedAt": "2026-12-04T12:30:33.138247+00:00",
-    "newSections": [
-      "בלשי ראש החודש: תשובה יכולה להיות גם אפס",
-      "אותו ערב, שתי שורות ביומן",
-      "שני פתקים למפגש אחד"
-    ]
-  },
-  "automaticContinuation": {
+  "externalEvidenceOutstanding": [
+    "Verified search-property indexing and query metrics",
+    "Physical iOS and Android installation",
+    "Live Google account and external mailbox delivery",
+    "Production provider invoices and field p75 performance",
+    "Independent legal assessment of the Israeli notices"
+  ],
+  "automation": {
     "id": "Automation_e58f29f628588191a7618304ed85e1d5",
-    "checkedStatus": "active",
+    "title": "Publish KitaAlef learning content",
+    "status": "paused",
+    "enabled": false,
     "timezone": "Asia/Jerusalem",
-    "schedule": "FREQ=HOURLY;BYMINUTE=10;BYSECOND=0",
-    "nextRunAtVerification": "2026-12-04T15:10:00+02:00",
-    "stopCondition": "Pause only after all mandatory targets pass independent live verification."
-  },
-  "screenshots": {
-    "screenshotCount": 21,
-    "installedPwa": [
-      {
-        "name": "installed-pwa-navigation",
-        "url": "https://kitaalef.com/worksheets",
-        "width": 500,
-        "standalone": true
-      },
-      {
-        "name": "installed-pwa-worksheet",
-        "url": "https://kitaalef.com/worksheets/arabic-packing-list",
-        "width": 500,
-        "standalone": true
-      },
-      {
-        "name": "installed-pwa-registration",
-        "url": "https://kitaalef.com/worksheets/arabic-packing-list",
-        "width": 500,
-        "standalone": true
-      }
-    ],
-    "exampleWorksheet": "/worksheets/weather-missing-observer",
-    "actualMagazine": "/magazine/read-two-calendars",
-    "viewports": [
-      390,
-      1440
-    ],
-    "fullScreenshots": "KitaAlef-observation-measurement.zip"
+    "recordedAt": "2026-12-04T13:21:03.988331+00:00",
+    "stopCondition": "All mandatory editorial quantity targets independently verified against production. The separate Render newsroom continues."
   }
 }
