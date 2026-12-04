@@ -1,31 +1,31 @@
 {
-  "asOf": "2026-12-04T11:36:36.309149+00:00",
-  "release": "1aa87902d8d5b11fb0dcc76370b5adcd5f166508",
-  "newsCycle": "2026-12-04T11:33:13.600Z",
+  "asOf": "2026-12-04T12:33:34.640449+00:00",
+  "release": "8b4c6f480b43ab2201f606f748329dd14e6d1696",
+  "newsCycle": "2026-12-04T12:30:25.398Z",
   "sourceCount": 114,
   "catalogue": {
     "guides": 500,
-    "lessons": 421,
-    "worksheets": 759,
+    "lessons": 426,
+    "worksheets": 779,
     "toolsAndGames": 101,
     "games": 31,
     "calendarPages": 100,
     "institutions": 56,
     "healthyNewsSources": 114,
-    "publicPagesExcludingNews": 1900,
+    "publicPagesExcludingNews": 1925,
     "reviewedIntents": 824,
     "reviewedPhrases": 4739
   },
   "remaining": {
     "guides": 0,
-    "lessons": 79,
-    "worksheets": 241,
+    "lessons": 74,
+    "worksheets": 221,
     "toolsAndGames": 0,
     "games": 0,
     "calendarPages": 0,
     "institutions": 0,
     "healthyNewsSources": 0,
-    "publicPagesExcludingNews": 300,
+    "publicPagesExcludingNews": 275,
     "reviewedIntents": 0,
     "reviewedPhrases": 0
   },
@@ -73,7 +73,8 @@
     "content/completion/language-music-live.json",
     "content/completion/reading-science-live.json",
     "content/completion/writing-craft-live.json",
-    "content/completion/preschool-hands-on-live.json"
+    "content/completion/preschool-hands-on-live.json",
+    "content/completion/observation-measurement-live.json"
   ],
   "editorialMeteredUsd": 10.075326,
   "unsettledReservationsUsd": 0.381166,
@@ -89,10 +90,10 @@
     "resetsAt": "2026-12-05T00:00:00.000Z"
   },
   "sincePreviousObserved": {
-    "previousAsOf": "2026-12-04T11:20:48.318Z",
-    "lessons": 3,
-    "worksheets": 9,
-    "qualifyingPublicPages": 12
+    "previousAsOf": "2026-12-04T12:14:06.165Z",
+    "lessons": 5,
+    "worksheets": 20,
+    "qualifyingPublicPages": 25
   },
   "next": "The authorized Render worker resumes paid acquisition under the same UTC/campaign ceilings. For an included editorial run, reconcile each canonical and the remote refs first. Prioritize distinct new worksheets with independently solved answers and cite primary sources. Count releases only after live HTTP and concrete PDF evidence.",
   "supervisedWorker": "Render service srv-dc66j0tg1s2s73fa8hf0",
@@ -101,8 +102,8 @@
     "checkedStatus": "active",
     "timezone": "Asia/Jerusalem",
     "schedule": "FREQ=HOURLY;BYMINUTE=10;BYSECOND=0",
-    "nextRunAtVerification": "2026-12-04T14:10:00+02:00",
+    "nextRunAtVerification": "2026-12-04T15:10:00+02:00",
     "stopCondition": "Pause only after all mandatory targets pass independent live verification."
   },
-  "providerStateAtCheck": "Production meter sampled; the remaining daily allowance is below an author reservation. Included editorial runs can publish on the hourly schedule."
+  "providerStateAtCheck": "Included editorial release incurred no billable provider requests. Live daily and campaign reservations remain enforced."
 }
