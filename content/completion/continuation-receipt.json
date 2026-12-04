@@ -1,31 +1,31 @@
 {
-  "asOf": "2026-12-04T04:26:47.561Z",
-  "release": "6d837b2c3474e144531dc6d15c890b043bb0e381",
-  "newsCycle": "2026-12-04T04:25:05.020Z",
+  "asOf": "2026-12-04T04:44:06.971Z",
+  "release": "65f14e4de9653512e958c9b935a699ed0c0a7a11",
+  "newsCycle": "2026-12-04T04:40:02.946Z",
   "sourceCount": 113,
   "catalogue": {
     "guides": 500,
-    "lessons": 380,
-    "worksheets": 629,
+    "lessons": 384,
+    "worksheets": 642,
     "games": 31,
     "toolsAndGames": 101,
     "calendarPages": 100,
     "institutions": 56,
     "healthyNewsSources": 113,
-    "publicPagesExcludingNews": 1729,
+    "publicPagesExcludingNews": 1746,
     "reviewedIntents": 824,
     "reviewedPhrases": 4739
   },
   "remaining": {
     "guides": 0,
-    "lessons": 120,
-    "worksheets": 371,
+    "lessons": 116,
+    "worksheets": 358,
     "toolsAndGames": 0,
     "games": 0,
     "calendarPages": 0,
     "institutions": 0,
     "healthyNewsSources": 0,
-    "publicPagesExcludingNews": 471,
+    "publicPagesExcludingNews": 454,
     "reviewedIntents": 0,
     "reviewedPhrases": 0
   },
@@ -66,9 +66,11 @@
     "content/completion/catalogue-lesson-verification.json",
     "content/completion/calendar-detail-verification.json",
     "content/completion/arithmetic-correction-live.json",
-    "content/completion/economics-production.json"
+    "content/completion/economics-production.json",
+    "content/completion/measurement-production.json",
+    "content/completion/teacher-news-production.json"
   ],
-  "editorialMeteredUsd": 10.07447,
+  "editorialMeteredUsd": 10.075326,
   "unsettledReservationsUsd": 0.381166,
   "spendingCeilings": {
     "campaign": 35,
@@ -76,16 +78,29 @@
   },
   "utcDay": {
     "utcDate": "2026-12-04",
-    "billed": 7.744879,
+    "billed": 7.745735,
     "unsettledReserve": 0.251914,
-    "availableAfterReservations": 0.003207,
+    "availableAfterReservations": 0.002351,
     "resetsAt": "2026-12-05T00:00:00.000Z"
   },
   "sincePreviousObserved": {
-    "previousAsOf": "2026-12-04T00:48:05.379Z",
-    "lessons": 170,
-    "worksheets": 344,
-    "qualifyingPublicPages": 588
+    "previousAsOf": "2026-12-04T03:41:44.753Z",
+    "lessons": 7,
+    "worksheets": 19,
+    "qualifyingPublicPages": 26
   },
-  "next": "The authorized Render worker resumes paid acquisition under the same UTC/campaign ceilings. For an included editorial run, reconcile each canonical and the remote refs first. Prioritize distinct new worksheets with independently solved answers and cite primary sources. Count releases only after live HTTP and concrete PDF evidence."
+  "next": "The authorized Render worker resumes paid acquisition under the same UTC/campaign ceilings. For an included editorial run, reconcile each canonical and the remote refs first. Prioritize distinct new worksheets with independently solved answers and cite primary sources. Count releases only after live HTTP and concrete PDF evidence.",
+  "supervisedWorker": "Render service srv-dc66j0tg1s2s73fa8hf0",
+  "automation": {
+    "id": "Automation_e58f29f628588191a7618304ed85e1d5",
+    "checkedStatus": "active",
+    "timezone": "Asia/Jerusalem",
+    "localRunTimes": [
+      "04:10",
+      "10:10",
+      "16:10",
+      "22:10"
+    ]
+  },
+  "providerStateAtCheck": "Live Render logs recorded budget pauses for worksheet and lesson authors. Atomic USD ceilings remain enabled. The worker retries and evaluates the next UTC spending window independently. News verification and public access continue."
 }

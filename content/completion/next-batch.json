@@ -48,5 +48,65 @@
     "campaignCapUsd": 35,
     "dailyCapUsd": 8,
     "basis": "Separate editorial reservations, metered input/output and unconfirmed obligations are reported at receipt time."
+  },
+  "asOf": "2026-12-04T04:44:06.971Z",
+  "release": "65f14e4de9653512e958c9b935a699ed0c0a7a11",
+  "verifiedRemaining": {
+    "guides": 0,
+    "lessons": 116,
+    "worksheets": 358,
+    "toolsAndGames": 0,
+    "games": 0,
+    "calendarPages": 0,
+    "institutions": 0,
+    "healthyNewsSources": 0,
+    "publicPagesExcludingNews": 454,
+    "reviewedIntents": 0,
+    "reviewedPhrases": 0
+  },
+  "nextIsolatedBatch": {
+    "priority": "Independent standalone worksheet writing and checked answers, then original lessons",
+    "selection": "Select three unrelated teaching decisions from the outstanding curriculum. Compare canonical previews and all corresponding worksheet siblings, including remote work. Prefer an underserved age and subject. Include useful printable instructions, original cases, independently solve every answer, render real PDFs, check protected delivery and verify live URL membership.",
+    "research": [
+      "Public-domain primary text close reading for upper school",
+      "Academic interpretation of published Israeli indicators with edition and units",
+      "Nursery or elementary hands-on learning outside the numerical topics just published"
+    ],
+    "previouslyHeld": "Israeli notices from Shenkar and Al-Qasemi remain subject to renewed publisher-side evidence. Do not override the rights, feed, date or personal-data checks.",
+    "paid": "The daily window resets at 2026-12-05T00:00:00.000Z. Keep the $8 daily and $35 campaign ceilings.",
+    "proposedObjectives": [
+      {
+        "proposedLesson": "psalm-121-address-shift",
+        "audience": "Secondary Hebrew literature and Tanakh",
+        "decision": "Compare the speaker’s first-person question and answer in Psalms 121:1–2 with second-person address in 121:3. Cite a particular pronoun or ending and separate what the wording establishes from conjecture about speakers.",
+        "primary": "https://github.com/openscriptures/morphhb/blob/db6c5c9b46b8f39346f10915ddb1a70dcd429901/wlc/Ps.xml",
+        "primarySha256": "f8ca52eb40aff5bbcc69f5d9a4e6a668d93a5756d616e233986fa6602abec334",
+        "proposedPapers": [
+          "Mark the grammatical person in each line",
+          "Locate the change of addressee",
+          "Separate the evidence for a voice change from imagined staging"
+        ]
+      },
+      {
+        "proposedLesson": "tied-observations-midrank",
+        "audience": "Higher education, introductory data analysis",
+        "decision": "Decide whether to use shared midranks in an explicitly defined ranking exercise and verify that the sum of the ranks is preserved. Use invented anonymous observations and clearly name the convention.",
+        "proposedPapers": [
+          "Rank observations with two ties",
+          "Recover a missing tie group from its rank sum",
+          "Contrast midrank with competition rank under two explicit scoring rules"
+        ]
+      },
+      {
+        "proposedLesson": "kindergarten-signal-switch",
+        "audience": "Kindergarten educators and parents",
+        "decision": "Act on a two-symbol instruction only after the group agrees which action each symbol represents. Transfer to a second pair of signals and explain one mismatch.",
+        "proposedPapers": [
+          "Match a printed legend to a movement",
+          "Detect the one card that no longer matches a revised legend",
+          "Give directions to a partner who has never seen the cards"
+        ]
+      }
+    ]
   }
 }

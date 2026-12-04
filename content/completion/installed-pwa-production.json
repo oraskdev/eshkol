@@ -1,41 +1,29 @@
 {
-  "at": "2026-12-04T00:28:51.445Z",
-  "runner": "isolated Ubuntu 24.04 CI",
-  "image": "mcr.microsoft.com/playwright:v1.65.2-noble",
-  "browser": "Chrome/159.0.8154.6",
+  "at": "2026-12-04T04:40:03.148Z",
+  "release": "65f14e4de9653512e958c9b935a699ed0c0a7a11",
   "manifestId": "https://kitaalef.com/",
-  "manifest": "https://kitaalef.com/manifest.webmanifest",
-  "osRegistration": {
+  "registration": {
     "badgeCount": 0,
     "fileHandlers": []
   },
-  "launcherTarget": "8FA59EA61CFA3A13FF2FD085336B4842",
-  "standalonePageTarget": "877E6812EF630C095FA64AB0C2654612",
-  "release": "7a11bbfa5def2e4354bea4d8e9c4488bc7d33510",
   "pages": [
     {
-      "file": "installed-pwa-navigation",
+      "name": "installed-pwa-navigation",
       "url": "https://kitaalef.com/worksheets",
       "width": 500,
-      "height": 745,
-      "standalone": true,
-      "title": "דפי עבודה להדפסה | KitaAlef"
+      "standalone": true
     },
     {
-      "file": "installed-pwa-worksheet",
+      "name": "installed-pwa-worksheet",
       "url": "https://kitaalef.com/worksheets/arabic-packing-list",
       "width": 500,
-      "height": 745,
-      "standalone": true,
-      "title": "מה נמצא בתוך מה? קוראים פתק אריזה בערבית · דף עבודה | KitaAlef"
+      "standalone": true
     },
     {
-      "file": "installed-pwa-registration",
+      "name": "installed-pwa-registration",
       "url": "https://kitaalef.com/worksheets/arabic-packing-list",
       "width": 500,
-      "height": 745,
-      "standalone": true,
-      "title": "מה נמצא בתוך מה? קוראים פתק אריזה בערבית · דף עבודה | KitaAlef"
+      "standalone": true
     }
   ]
 }
