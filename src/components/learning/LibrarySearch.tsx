@@ -3,7 +3,7 @@ import { allResources } from "@/lib/learning/catalog";
 import { instruments } from "@/lib/learning/tool-catalog";
 import { allWorksheets } from "@/lib/learning/worksheet-catalog";
 import { puzzleIndex } from "@/lib/learning/puzzle-index";
-import { matchesLearningBand, normalizeSearch } from "@/lib/learning/search";
+import { grades, matchesLearningBand, normalizeSearch } from "@/lib/learning/search";
 
 type Entry = {
   url: string;
@@ -99,9 +99,9 @@ export function LibrarySearch({
             <select name={key} defaultValue={value(key)}>
               <option value="">הכול</option>
               {Array.from(
-                new Set(entries.map((e) => e[key]).filter(Boolean)),
+                new Set([...(key === "band" ? grades : []), ...entries.map((e) => e[key]).filter(Boolean)]),
               ).map((v) => (
-                <option key={v}>{v}</option>
+                <option key={v} value={v}>{key === "band" && grades.includes(v) ? "כיתה " + v : v}</option>
               ))}
             </select>
           </label>

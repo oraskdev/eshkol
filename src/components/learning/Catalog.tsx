@@ -3,7 +3,7 @@ import { calendars } from "@/lib/learning/calendar-collections";
 import { instruments } from "@/lib/learning/tool-catalog";
 import { puzzleIndex } from "@/lib/learning/puzzle-index";
 import { allWorksheets } from "@/lib/learning/worksheet-catalog";
-import { matchesLearningBand, normalizeSearch } from "@/lib/learning/search";
+import { grades, matchesLearningBand, normalizeSearch } from "@/lib/learning/search";
 import Link from "next/link";
 import {
   bands,
@@ -321,10 +321,10 @@ export function Catalog({
           גיל או שכבה
           <select name="band" defaultValue={band}>
             <option value="">כל הגילים</option>
-            {[...new Set([...bands, ...pool.map((r) => r.band)])]
+            {[...new Set([...bands, ...grades, ...pool.map((r) => r.band)])]
               .filter((b) => pool.some((r) => matchesLearningBand(r.band, b)))
               .map((b) => (
-                <option key={b}>{b}</option>
+                <option key={b} value={b}>{grades.includes(b) ? "כיתה " + b : b}</option>
               ))}
           </select>
         </label>

@@ -3,12 +3,13 @@ import Link from "next/link";
 import { usePathname } from "next/navigation";
 import { useEffect, useRef, useState } from "react";
 import { Wordmark } from "@/components/brand/Wordmark";
+import { PortalIcon } from "./PortalIcon";
 const destinations = [
-  ["/", "בית", "⌂"],
-  ["/learn", "למידה", "▤"],
-  ["/worksheets", "דפי עבודה", "▧"],
-  ["/calendars", "לוח שנה", "▦"],
-  ["/dashboard", "האזור שלי", "◎"],
+  ["/", "בית", "house"],
+  ["/learn", "למידה", "book-open"],
+  ["/worksheets", "דפי עבודה", "files"],
+  ["/calendars", "לוח שנה", "calendar-days"],
+  ["/dashboard", "האזור שלי", "circle-user-round"],
 ] as const;
 const more = [
   ["/kindergarten", "גנים וגננות"],
@@ -76,17 +77,17 @@ export function PortalNav() {
                 window.dispatchEvent(new Event("kita-open-access"))
               }
             >
-              <span aria-hidden>◐</span>
+              <PortalIcon name="accessibility" />
             </button>
             <Link href="/learn#catalog-search" aria-label="חיפוש בספרייה">
-              ⌕
+              <PortalIcon name="search" />
             </Link>
             <button
               onClick={() => menu.current?.showModal()}
               aria-label="פתיחת תפריט"
               aria-haspopup="dialog"
             >
-              ☰
+              <PortalIcon name="menu" />
             </button>
           </span>
         </div>
@@ -94,7 +95,7 @@ export function PortalNav() {
       <nav className="portal-dock" aria-label="יעדים ראשיים">
         {destinations.map(([u, t, i]) => (
           <Link key={u} aria-current={current(u) ? "page" : undefined} href={u}>
-            <span aria-hidden>{i}</span>
+            <PortalIcon name={i} />
             {t}
           </Link>
         ))}

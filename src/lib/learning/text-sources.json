@@ -79,5 +79,43 @@
         "text": "מענה רך ישיב חמה ודבר עצב יעלה אף"
       }
     ]
+  },
+  {
+    "lesson": "psalm-121-address-shift",
+    "sheets": [
+      "psalm-suffix-cards",
+      "psalm-question-answer-bridge",
+      "psalm-stage-or-evidence"
+    ],
+    "reference": "תהלים קכ״א, א׳–ד׳",
+    "osis": [
+      "Ps.121.1",
+      "Ps.121.2",
+      "Ps.121.3",
+      "Ps.121.4"
+    ],
+    "url": "https://github.com/openscriptures/morphhb/blob/db6c5c9b46b8f39346f10915ddb1a70dcd429901/wlc/Ps.xml",
+    "source": "Westminster Leningrad Codex / Open Scriptures Hebrew Bible",
+    "licenseUrl": "https://github.com/openscriptures/morphhb/blob/db6c5c9b46b8f39346f10915ddb1a70dcd429901/README.md",
+    "license": "Public domain (WLC text only)",
+    "verifiedAt": "2026-12-04",
+    "passages": [
+      {
+        "id": "Ps.121.1",
+        "text": "שיר למעלות אשא עיני אל ההרים מאין יבא עזרי"
+      },
+      {
+        "id": "Ps.121.2",
+        "text": "עזרי מעם יהוה עשה שמים וארץ"
+      },
+      {
+        "id": "Ps.121.3",
+        "text": "אל יתן למוט רגלך אל ינום שמרך"
+      },
+      {
+        "id": "Ps.121.4",
+        "text": "הנה לא ינום ולא יישן שומר ישראל"
+      }
+    ]
   }
 ]

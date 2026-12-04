@@ -5,7 +5,9 @@ import { SiteFrame } from "@/components/marketing/SiteFrame";
 import { LegacyContact } from "@/components/marketing/LegacyContact";
 import { findGuide } from "@/lib/activity-guides";
 import { publicMetadata, SITE, OPERATOR, SALES } from "@/lib/public-site";
-import { bands, resources } from "@/lib/learning/catalog";
+import { PortalIcon } from "@/components/learning/PortalIcon";
+import { grades } from "@/lib/learning/search";
+import { resources } from "@/lib/learning/catalog";
 export const metadata = publicMetadata(
   "/",
   "KitaAlef – כל ישראל לומדת | ספריית למידה בעברית",
@@ -18,12 +20,11 @@ export const metadata = publicMetadata(
   },
 );
 const destinations = [
-  ["/worksheets", "▧", "דפי עבודה", "תרגול להדפסה עם דוגמאות"],
-  ["/kindergarten", "✿", "לגן ולגננות", "יצירה, צלילים ותנועה"],
-  ["/teachers", "▣", "למורים", "משאבים ותכנון שיעורים"],
-  ["/parents", "⌂", "להורים", "רעיונות ללמידה בבית"],
-  ["/students", "∑", "לסטודנטים", "כלים, ציונים וחזרה למבחן"],
-];
+  ["/kindergarten", "sprout", "לגן ולגננות", "משחק, צליל ותנועה"],
+  ["/teachers", "presentation", "למורות ולמורים", "רעיונות לשיעור הבא"],
+  ["/parents", "users-round", "להורים", "לומדים יחד בבית"],
+  ["/students", "graduation-cap", "לסטודנטים", "תרגול והכנה למבחן"],
+] as const;
 export default async function Home({
   searchParams,
 }: {
@@ -64,44 +65,37 @@ export default async function Home({
         }}
       />
       <div className="portal-home">
-        <section className="study-hero">
-          <div className="hero-copy">
-            <p className="hero-category">ספריית הלמידה הישראלית</p>
-            <h1>
-              כל ישראל <em>לומדת.</em>
-            </h1>
-            <p>
-              דפי עבודה, משחקים ורעיונות לשיעור הבא. בחרו נושא והתחילו לגלות,
-              מהגן ועד האקדמיה.
-            </p>
-            <form action="/learn" role="search">
-              <input
-                name="q"
-                aria-label="חיפוש בספריית הלמידה"
-                placeholder="מה תרצו ללמוד היום?"
-              />
-              <button>חיפוש ←</button>
-            </form>
+        <section className="paper-hero" aria-labelledby="home-title">
+          <div className="paper-heading">
+            <p className="paper-kicker"><span aria-hidden="true" />ספריית הלמידה הישראלית</p>
+            <h1 id="home-title">כל ישראל <em>לומדת.</em></h1>
           </div>
-          <div className="hero-figure">
-            <img
-              src="/learning-studio.webp"
-              width="1100"
-              height="730"
-              fetchPriority="high"
-              alt="כלי שרטוט ומחברת משובצת על שולחן למידה"
-            />
+          <picture className="paper-art">
+            <source media="(max-width: 700px)" srcSet="/learning-pop-up-small.webp" />
+            <img src="/learning-pop-up-wide.webp" width="1120" height="691" alt="" fetchPriority="high" />
+          </picture>
+          <div className="paper-actions">
+            <p>מהגן ועד האקדמיה, מוצאים כאן מה ללמוד, איך לתרגל ובמה לשחק.</p>
+            <form action="/learn" role="search" aria-label="חיפוש בספריית הלמידה">
+              <PortalIcon name="search" />
+              <input type="search" name="q" aria-label="חיפוש בספריית הלמידה" placeholder="חיפוש נושא, מקצוע או פעילות" />
+              <button type="submit">חיפוש</button>
+            </form>
+            <nav className="paper-shortcuts" aria-label="קיצורי דרך ללמידה">
+              <Link href="/games"><PortalIcon name="gamepad-2" />משחקים</Link>
+              <Link href="/worksheets"><PortalIcon name="printer" />דפי עבודה</Link>
+              <Link href="/bagrut"><PortalIcon name="notebook-pen" />בגרויות</Link>
+            </nav>
           </div>
         </section>
-        <section className="home-block">
-          <h2>למי מיועדת הפעילות?</h2>
-          <div className="audience-row">
-            {destinations.map(([url, icon, title, detail], i) => (
-              <Link key={url} href={url} className={"tint-" + i}>
-                <b aria-hidden>{icon}</b>
-                <strong>{title}</strong>
-                <small>{detail}</small>
-                <span aria-hidden>←</span>
+        <section className="home-block pathways" aria-labelledby="pathways-title">
+          <div className="section-head"><h2 id="pathways-title">מרכזי הלמידה</h2><Link href="/learn">לספרייה <PortalIcon name="arrow-left" /></Link></div>
+          <div className="pathway-grid">
+            {destinations.map(([url, icon, title, detail]) => (
+              <Link key={url} href={url} className={"pathway pathway-" + icon}>
+                <span className="pathway-mark"><PortalIcon name={icon} /></span>
+                <div><strong>{title}</strong><small>{detail}</small></div>
+                <PortalIcon name="chevron-left" />
               </Link>
             ))}
           </div>
@@ -110,13 +104,13 @@ export default async function Home({
           <h2>למידה לפי גיל ושכבה</h2>
           <div>
             <Link href="/kindergarten">גן</Link>
-            {["א", "ב", "ג", "ד", "ה", "ו", "ז", "ח", "ט", "י", "יא", "יב"].map(
-              (g, i) => (
+            {grades.map(
+              (g) => (
                 <Link
                   key={g}
                   href={
                     "/learn?band=" +
-                    encodeURIComponent(bands[4 + Math.floor(i / 3)])
+                    encodeURIComponent(g)
                   }
                 >
                   כיתה {g.length === 1 ? g + "׳" : g[0] + "״" + g[1]}

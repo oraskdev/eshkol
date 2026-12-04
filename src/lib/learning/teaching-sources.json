@@ -101,5 +101,125 @@
     "url": "https://www.nist.gov/pml/owm/metric-si/si-units-area",
     "checkedAt": "2026-12-04",
     "sourceSha256": "fb39276112fba7d967692e7522aec4e5726a7eea39560c6ff0b433e75ea18968"
+  },
+  {
+    "lesson": "tied-observations-midrank",
+    "sheets": [
+      "restore-midrank-to-input",
+      "midrank-sum-audit",
+      "rank-two-conventions"
+    ],
+    "issuer": "מיזם R לתכנות סטטיסטי",
+    "title": "תיעוד הפונקציה rank ומוסכמות הדירוג בערכים שווים",
+    "scope": "בתיעוד הרשמי מתוארות מוסכמות average ו־min לטיפול בקשרים. נתוני הארכיון והתרגילים בדף נוצרו לצורך הלימוד.",
+    "printLabel": "R Core Team: R Base Documentation - rank and ties",
+    "url": "https://stat.ethz.ch/R-manual/R-devel/library/base/html/rank.html",
+    "checkedAt": "2026-12-04",
+    "sourceSha256": "c20cf3a26b7fab028a7e554acb76efcff33ab73c0b1578a909a7a09cf2b3073f"
+  },
+  {
+    "lesson": "empirical-cdf-threshold",
+    "sheets": [
+      "cdf-flat-interval",
+      "cdf-jump-reconstruction",
+      "cdf-bounds-from-two-counters"
+    ],
+    "issuer": "מיזם R",
+    "title": "פונקציית ההתפלגות האמפירית",
+    "scope": "בתיעוד מתוארת פונקציית מדרגות הקופצת בכל ערך שנצפה. זמני המשימות בשיעור מדומים.",
+    "printLabel": "R Core Team: empirical cumulative distribution functions",
+    "url": "https://stat.ethz.ch/R-manual/R-devel/library/stats/html/ecdf.html",
+    "checkedAt": "2026-12-04",
+    "sourceSha256": "4a370839870a19246f9d014367ab5ea1f960d1b6800fa3a472987c578a30d515"
+  },
+  {
+    "lesson": "median-absolute-deviation",
+    "sheets": [
+      "mad-two-sorts",
+      "mad-zero-with-outlier",
+      "mad-change-of-unit"
+    ],
+    "issuer": "מיזם R",
+    "title": "תיעוד mad והפרמטר constant",
+    "scope": "המקור מגדיר את חציון הסטיות המוחלטות ואת מקדם קנה המידה. כאן משתמשים במקדם 1 בכל הדוגמאות.",
+    "printLabel": "R Core Team: median absolute deviation",
+    "url": "https://stat.ethz.ch/R-manual/R-devel/library/stats/html/mad.html",
+    "checkedAt": "2026-12-04",
+    "sourceSha256": "9fac30bcfb71e8f8c997a805782c9e8afbbe9d8d38c50c018a5573ccbf9628b7"
+  },
+  {
+    "lesson": "paired-change-versus-groups",
+    "sheets": [
+      "pair-rows-before-subtracting",
+      "pairing-same-mean-different-count",
+      "pair-incomplete-followup"
+    ],
+    "issuer": "המכון הלאומי האמריקאי לתקנים ולטכנולוגיה (NIST)",
+    "title": "השוואת תצפיות מזווגות",
+    "scope": "בספר העזר לסטטיסטיקה מתוארת יצירת הבדל לכל זוג תצפיות תואם. השיעור עוסק בתיאור השינויים ואינו מבצע מבחן מובהקות.",
+    "printLabel": "NIST/SEMATECH: paired comparisons",
+    "url": "https://www.itl.nist.gov/div898/handbook/prc/section3/prc311.htm",
+    "checkedAt": "2026-12-04",
+    "sourceSha256": "15562f6f469a9f451a49544ff21bb66d6d4c2753829543aced480b0c955c6180"
+  },
+  {
+    "lesson": "edge-bridge-detour",
+    "sheets": [
+      "bridge-two-courtyards",
+      "bridge-backup-link",
+      "bridge-already-split"
+    ],
+    "issuer": "מיזם NetworkX",
+    "title": "גשרים בגרף לא מכוון",
+    "scope": "התיעוד מגדיר גשר באמצעות השינוי במספר רכיבי הקשירות. מפת החצרות היא דוגמה מקורית.",
+    "printLabel": "NetworkX: bridges",
+    "url": "https://networkx.org/documentation/stable/reference/algorithms/generated/networkx.algorithms.bridges.bridges.html",
+    "checkedAt": "2026-12-04",
+    "sourceSha256": "315b9108ff0811fe0a020902c3a019cc92ec987d9219c942257b21ccdb9d04eb"
+  },
+  {
+    "lesson": "task-prerequisite-order",
+    "sheets": [
+      "order-two-valid-schedules",
+      "order-stalled-project",
+      "order-independent-pair"
+    ],
+    "issuer": "קרן התוכנה פייתון",
+    "title": "תלויות ומיון טופולוגי במודול graphlib",
+    "scope": "התיעוד מסביר מתי צומת מוכן אחרי קודמיו וכיצד מעגל מונע השלמת סדר. רצפי העבודה בתרגילים נכתבו לכיתה.",
+    "printLabel": "Python Software Foundation: graphlib",
+    "url": "https://docs.python.org/3/library/graphlib.html",
+    "checkedAt": "2026-12-04",
+    "sourceSha256": "3c91a26e3f242139d25e11705d36bb52bf4f4d2c86ecb209375704a3bc25166c"
+  },
+  {
+    "lesson": "graph-bipartite-teams",
+    "sheets": [
+      "teams-four-cycle-extra-link",
+      "teams-independent-components",
+      "teams-color-or-capacity"
+    ],
+    "issuer": "מיזם NetworkX",
+    "title": "צביעה בשני צבעים של גרף דו־צדדי",
+    "scope": "התיעוד מסביר את החלוקה לשתי קבוצות ללא קו פנימי. הדוגמאות עוסקות במשמרות שהוגדרו בשיעור.",
+    "printLabel": "NetworkX: bipartite coloring",
+    "url": "https://networkx.org/documentation/stable/reference/algorithms/generated/networkx.algorithms.bipartite.basic.color.html",
+    "checkedAt": "2026-12-04",
+    "sourceSha256": "cf14a08b572ab2c1568ed3f711f443ee5f4e6030c8d5df8f9642a1ab6af6de38"
+  },
+  {
+    "lesson": "matching-disjoint-assignments",
+    "sheets": [
+      "matching-bottleneck-certificate",
+      "matching-reroute-chain",
+      "matching-maximum-or-stuck"
+    ],
+    "issuer": "מיזם NetworkX",
+    "title": "שידוך בגודל מרבי בגרף דו־צדדי",
+    "scope": "במקור מוגדר שידוך שבו כל קודקוד משמש פעם אחת לכל היותר. התאמות העמדות בדפים הן נתונים מדומים.",
+    "printLabel": "NetworkX: maximum bipartite matching",
+    "url": "https://networkx.org/documentation/stable/reference/algorithms/generated/networkx.algorithms.bipartite.matching.maximum_matching.html",
+    "checkedAt": "2026-12-04",
+    "sourceSha256": "98588c375fb974761f6bc1495e02acd2e56fccfe374e0b1260c0b7a28fe295f5"
   }
 ]

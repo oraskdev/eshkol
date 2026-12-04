@@ -3,6 +3,7 @@ import "@/components/learning/library.css";
 import { Wordmark } from "@/components/brand/Wordmark";
 import { CookieSettingsButton } from "@/components/ui/SitePreferences";
 import "@/components/learning/portal.css";
+import "@/components/learning/home.css";
 import { PortalNav } from "@/components/learning/PortalNav";
 import Link from "next/link";
 

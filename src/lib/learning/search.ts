@@ -37,7 +37,7 @@ export function normalizeSearch(value: string) {
     .trim();
 }
 
-const grades = ["א", "ב", "ג", "ד", "ה", "ו", "ז", "ח", "ט", "י", "יא", "יב"];
+export const grades = ["א", "ב", "ג", "ד", "ה", "ו", "ז", "ח", "ט", "י", "יא", "יב"];
 function schoolRange(band: string) {
   const parts = band.replace(/[׳״'"]/g, "").split(/[–־-]/);
   if (parts.length > 2) return null;

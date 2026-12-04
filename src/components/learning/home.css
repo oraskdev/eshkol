@@ -1,0 +1,104 @@
+@font-face {
+  font-family: "Portal Lucide";
+  src: url("/icons/portal-lucide.woff") format("woff");
+  font-display: block;
+}
+.portal .portal-icon {
+  font: normal 1.25em/1 "Portal Lucide";
+  display: inline-block;
+  flex: none;
+  speak: never;
+}
+.market.portal:has(.paper-hero) {background: #faf7ee; color: #202648}
+.portal-top {background: #fffdf7}
+.portal .top-tools > :is(a,button) {border-radius: 50%; background: transparent; color: #293150; font-size: 17px}
+.portal .top-tools > :is(a,button):hover {background: #ebe8df}
+.portal .top-tools > button:last-child {background: #222c53; color: #fff}
+.portal-home {padding-top: clamp(14px,2vw,28px)}
+.paper-hero {
+  border-radius: 32px;
+  background: #ffe29a;
+  background-image: radial-gradient(ellipse at 24% 46%, #fff1b6, transparent 48%);
+  isolation: isolate;
+  display: grid;
+  grid-template-columns: minmax(0,1fr) minmax(0,1fr);
+  grid-template-areas: "heading art" "actions art";
+  align-content: center;
+  align-items: center;
+  column-gap: clamp(16px,3vw,54px);
+  padding: clamp(28px,4.5vw,66px);
+  overflow: clip;
+}
+.paper-heading {grid-area: heading; align-self: end; color: #202648}
+.paper-kicker {display: flex; align-items: center; gap: 9px; font-size: 15px; font-weight: 650}
+.paper-kicker span {display: block; width: 25px; height: 3px; background: #db593a; border-radius: 2px}
+.paper-hero h1 {font-size: clamp(52px,6.4vw,91px); line-height: .99; font-weight: 770; letter-spacing: -.02em; word-spacing: .045em; margin: 20px 0 0}
+.paper-hero h1 em {display: block; color: #14635b; font-style: normal}
+.paper-actions {grid-area: actions; align-self: start; min-width: 0; margin-top: 18px}
+.paper-actions > p {font-size: clamp(17px,1.5vw,22px); max-width: 35ch; color: #373b47; line-height: 1.5}
+.paper-art {grid-area: art; display: block; width: 100%; align-self: center; filter: drop-shadow(0 14px 9px #855a111b)}
+.paper-art img {width: 100%; height: auto; display: block}
+.paper-actions form {display: flex; align-items: center; gap: 7px; min-width: 0; margin-top: 22px; padding: 5px; padding-inline-start: 15px; border: 1px solid #ada383; background: #fffefa; border-radius: 16px; color: #33415c; box-shadow: 0 4px 0 #a47b2224}
+.paper-actions input {min-width: 0; width: 0; flex: 1; display: block; height: 44px; font: inherit; background: transparent; border: 0; color:#252c44}
+.paper-actions input::placeholder {color: #59616c; opacity: 1}
+.paper-actions button {padding: 0 18px; min-height: 44px; flex: none; font-weight: 650; color: #fff; background: #233862; border-radius: 11px; cursor: pointer}
+.paper-shortcuts {display: flex; align-items: center; flex-wrap: wrap; gap: 4px 16px; margin-top: 6px}
+.paper-shortcuts a {display: inline-flex; gap: 6px; align-items: center; min-height: 44px; font-size: 14px; font-weight: 550; color: #37403b}
+.paper-shortcuts a:hover,.pathways .section-head a:hover {text-decoration: underline}
+.paper-shortcuts .portal-icon {font-size: 18px}
+.pathways .section-head {margin-bottom: 14px}
+.pathways .section-head h2 {margin: 0}
+.pathways .section-head a {display: inline-flex; align-items: center; gap: 7px; min-height: 44px; font-weight: 550; color: #23534e; text-decoration: none}
+.pathway-grid {display: grid; grid-template-columns: repeat(4,minmax(0,1fr)); gap: 12px}
+.pathway {--paper:#d4eadc; --ink:#235948; background: var(--paper); color: var(--ink); border-radius: 19px; min-width: 0; padding: 18px; display: grid; grid-template-columns: 1fr auto; align-items: center; gap: 16px 5px}
+.pathway-presentation {--paper:#e4ddf6; --ink:#584072}
+.pathway-users-round {--paper:#ffdbca; --ink:#86462f}
+.pathway-graduation-cap {--paper:#d8e6ff; --ink:#304e7a}
+.pathway-mark {display: grid; place-items: center; width: 43px; height: 43px; background: var(--ink); border-radius: 14px; color: var(--paper); font-size: 20px}
+.pathway > div {grid-row: 2; grid-column: 1 / -1}
+.pathway > .portal-icon {grid-column: 2; grid-row: 1; font-size: 19px}
+.pathway strong,.pathway small {display: block}
+.pathway strong {color:#242a43; font-size: clamp(17px,1.5vw,22px); line-height: 1.25}
+.pathway small {margin-top: 3px; color: var(--ink); font-size: 15px}
+@media (prefers-reduced-motion:no-preference) {
+  .pathway {transition: transform 180ms ease, box-shadow 180ms ease}
+  .pathway:hover {transform: translateY(-3px); box-shadow: 0 4px 0 #2636501a}
+}
+@media(max-width:840px) {
+  .portal-dock {background: #fffdf7; border-top-color: #dedace; padding-top: 5px}
+  .portal-dock a {color: #475069; gap: 3px}
+  .portal-dock .portal-icon {font-size: 21px}
+  .portal-dock [aria-current] {color: #17564f; background: #e2f1e4; border-radius: 16px}
+  .pathway-grid {grid-template-columns: repeat(2,minmax(0,1fr))}
+}
+@media(max-width:660px) {
+  .portal-home {width: calc(100% - 24px); padding-top: 12px}
+  .paper-hero {grid-template-columns: minmax(0,.97fr) minmax(0,1.03fr); grid-template-areas:"heading art" "actions actions"; column-gap: 5px; padding: 24px 18px 10px; border-radius: 24px}
+  .paper-heading {align-self: center}
+  .paper-kicker {font-size: 12px; gap: 5px}
+  .paper-kicker span {width: 12px}
+  .paper-hero h1 {font-size: clamp(40px,10.7vw,67px); margin-top: 13px; line-height: 1.03}
+  .paper-art {width: calc(100% + 12px); margin-inline-end: -12px}
+  .paper-actions {margin-top: 15px}
+  .paper-actions > p {font-size: 16px; max-width: 37ch}
+  .paper-actions form {margin-top: 14px; padding-inline-start: 10px}
+  .paper-actions input {font-size: 16px}
+  .paper-shortcuts {gap: 0 14px}
+  .pathways .section-head {margin-bottom: 8px}
+  .pathway-grid {gap: 9px}
+  .pathway {padding: 13px; gap: 11px 3px; border-radius: 16px}
+  .pathway small {font-size: 13px}
+  .pathway-mark {width: 34px; height: 34px; border-radius: 10px; font-size: 17px}
+}
+@media(max-width:359px) {
+  .paper-hero {padding-inline: 13px}
+  .paper-kicker span {display: none}
+  .paper-shortcuts {gap: 0 9px}
+  .paper-shortcuts a {font-size: 13px}
+}
+.portal-home .browse-band {padding: clamp(18px,3vw,34px); border-radius: 22px; background: #d4eae5}
+.portal-home .browse-band a {border-color: #9fbfb8; border-radius: 24px; background: #f5faf6; color: #1c4844; font-weight: 550}
+.portal-home .browse-links a {background: transparent; color: #274d53; border-color: #b0c5c0; border-radius: 24px; text-decoration: none}
+.portal-home .home-articles > a {background: #fffdf7; border-color: #dbd9cd; border-top: 4px solid #437568}
+.portal-home .home-articles > a:nth-child(2) {border-top-color: #c97954}
+.portal-home .home-articles > a:nth-child(3) {border-top-color: #756b9e}
