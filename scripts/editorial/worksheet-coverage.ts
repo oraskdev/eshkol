@@ -3,7 +3,7 @@ import facets from "../../src/lib/learning/catalogue-facets.json";
 import { grades, matchesLearningBand } from "../../src/lib/learning/search";
 import type { Resource } from "../../src/lib/learning/catalog";
 import type { Worksheet } from "../../src/lib/learning/editorial-supplement";
-import { worksheetEntries } from "../../src/lib/learning/worksheet-filters";
+import { worksheetEntries, worksheetSourcesForBand } from "../../src/lib/learning/worksheet-filters";
 
 const cohorts = [
   ...grades,
@@ -34,15 +34,10 @@ export function coverageCandidate(
   now: Date,
 ) {
   const rows = worksheetEntries(papers, lessons);
-  const sourceBySubject = new Map(facets.subjects.map((s) => [s.label, s]));
-  for (const r of lessons)
-    if (!sourceBySubject.has(r.subject))
-      sourceBySubject.set(r.subject, {
-        label: r.subject,
-        path: "/learn/" + r.slug,
-        title: r.title,
-        description: r.intro,
-      });
+  const sourcesByBand = new Map(cohorts.map((band) => [
+    band,
+    worksheetSourcesForBand(rows, lessons, band),
+  ]));
   const counts = new Map<string, number>();
   const keyOf = (band: string, subject: string, level: string) =>
     [band, subject, level].join("|");
@@ -59,7 +54,7 @@ export function coverageCandidate(
         subject: string;
         level: string;
         count: number;
-        source: (typeof facets.subjects)[number];
+        source: Resource;
         key: string;
         purpose: string;
         approach: string;
@@ -67,7 +62,7 @@ export function coverageCandidate(
       }
     | undefined;
   for (const band of cohorts)
-    for (const [subject, source] of sourceBySubject)
+    for (const [subject, source] of sourcesByBand.get(band) ?? [])
       for (const level of facets.levels) {
         const id = keyOf(band, subject, level),
           count = counts.get(id) ?? 0;
@@ -101,15 +96,7 @@ export function coverageCandidate(
       }
   if (!best) return;
   const { band, subject, level, source, key, purpose, approach } = best;
-  const lesson = lessons.find((r) => source.path === "/learn/" + r.slug) ?? {
-    slug: source.path.split("/").pop()!,
-    title: source.title,
-    intro: source.description,
-    example: source.description,
-    band,
-    subject,
-    centers: [],
-  };
+  const lesson = source;
   const siblings = papers.filter(
     (p, i) =>
       p.topic === lesson.slug ||
@@ -121,7 +108,7 @@ export function coverageCandidate(
     lesson: { ...lesson, band, subject },
     siblings,
     level,
-    source: source.path,
-    objective: `Exact subject: ${subject}. Target age/grade: ${band}. Difficulty within this age: ${level}. Learning objective: ${approach}. Use the reference for the domain, adapt the real subject to this learner. Accept only when all three tasks directly teach this subject and level. For preschool require play, objects and educator-read language; reject age-inappropriate or merely relabelled material. All needed information must appear on paper. Reject an unsuitable combination, never invent a curriculum claim.`,
+    source: "/learn/" + source.slug,
+    objective: `Exact subject: ${subject}. Target age/grade: ${band}. Difficulty within this age: ${level}. Learning objective: ${approach}. Use the age-matched reference for the domain; never merely relabel advanced content for younger learners. Accept only when all three tasks directly teach this subject and level. For preschool require play, objects and educator-read language; reject age-inappropriate or merely relabelled material. All needed information must appear on paper. Reject an unsuitable combination, never invent a curriculum claim.`,
   };
 }
