@@ -1,0 +1,543 @@
+{
+  "checkedAt": "2026-12-04T11:08:42.019438+00:00",
+  "batchBase": "54d1654582f7603eb3da736d773072023814e895",
+  "primaryReferences": [
+    {
+      "lesson": "grade-three-hebrew-noun-in-sentence",
+      "sheets": [
+        "lost-property-noun-clues",
+        "unseen-nouns-classroom",
+        "one-note-two-envelopes"
+      ],
+      "issuer": "Universal Dependencies",
+      "title": "שמות עצם בניתוח המורפולוגי של עברית",
+      "scope": "במאגר העברי מתויגים שמות עצם ותכונות מספר ומין כשאלה רלוונטיות. פתקי האבידות ותרגילי הכיתה מקוריים.",
+      "printLabel": "UD Hebrew HTB: NOUN",
+      "url": "https://raw.githubusercontent.com/UniversalDependencies/UD_Hebrew-HTB/9c6125f816a5f94e9db7f7e700197b1362e300d0/he_htb-ud-dev.conllu",
+      "checkedAt": "2026-12-04",
+      "sourceSha256": "4c7fcc2df3eeec7e0e06841cd2027d2c6f0fe7519758f56a8775ba0a5c6c6640"
+    },
+    {
+      "lesson": "adjective-identification-label",
+      "sheets": [
+        "describe-one-of-three-mugs",
+        "adjective-attaches-to-which-object",
+        "repair-a-museum-plural-label"
+      ],
+      "issuer": "Universal Dependencies",
+      "title": "שמות תואר והתאמה בעברית",
+      "scope": "המאגר העברי מסמן שמות תואר ומאפייני מין ומספר. תוויות המוצגים והחפצים בדוגמאות נכתבו לשיעור.",
+      "printLabel": "UD Hebrew HTB: ADJ",
+      "url": "https://raw.githubusercontent.com/UniversalDependencies/UD_Hebrew-HTB/9c6125f816a5f94e9db7f7e700197b1362e300d0/he_htb-ud-dev.conllu",
+      "checkedAt": "2026-12-04",
+      "sourceSha256": "4c7fcc2df3eeec7e0e06841cd2027d2c6f0fe7519758f56a8775ba0a5c6c6640"
+    },
+    {
+      "lesson": "verb-action-diary-third-grade",
+      "sheets": [
+        "garden-duty-tense-repair",
+        "verbs-you-cannot-mime",
+        "change-the-doers-keep-yesterday"
+      ],
+      "issuer": "Universal Dependencies",
+      "title": "פעלים ותכונות נטייה במאגר העברי",
+      "scope": "המקור מדגים תיוג של פעלים, גוף, זמן ומספר. יומן הכיתה ומשפטי ההשוואה חוברו כאן.",
+      "printLabel": "UD Hebrew HTB: VERB",
+      "url": "https://raw.githubusercontent.com/UniversalDependencies/UD_Hebrew-HTB/9c6125f816a5f94e9db7f7e700197b1362e300d0/he_htb-ud-dev.conllu",
+      "checkedAt": "2026-12-04",
+      "sourceSha256": "4c7fcc2df3eeec7e0e06841cd2027d2c6f0fe7519758f56a8775ba0a5c6c6640"
+    },
+    {
+      "lesson": "grade-four-english-read-for-evidence",
+      "sheets": [
+        "library-bag-story-evidence",
+        "garden-plan-a1-reading",
+        "letter-with-a-missing-detail",
+        "two-children-one-kite"
+      ],
+      "issuer": "המועצה הבריטית",
+      "title": "פעילויות קריאה באנגלית לילדים",
+      "scope": "המקור מציע קריאת טקסטים ופעילויות להבנה. הסיפורים, הדמויות והשאלות בעברית ובאנגלית בדפים הם מקוריים.",
+      "printLabel": "British Council: reading practice",
+      "url": "https://learnenglishkids.britishcouncil.org/read-write/reading-practice",
+      "checkedAt": "2026-12-04",
+      "sourceSha256": "29986cdb5ef83fa78e8a43c1e3abd64a409d5b3621996bbd3e996faf78746a16"
+    },
+    {
+      "lesson": "grade-three-english-read-short-notices",
+      "sheets": [
+        "read-the-paint-table-cards",
+        "snack-box-reading-note",
+        "choose-a-door-sign"
+      ],
+      "issuer": "המועצה הבריטית",
+      "title": "קריאת מידע קצר ברמת A1",
+      "scope": "בתיאור הרמה מוסברת קריאה של מידע, מילים ומשפטים פשוטים בנושאים מוכרים. פתקים ומשימות הכיתה נכתבו בעברית ובאנגלית במיוחד לפעילות. אין כאן טענה להשוואה רשמית בין רמת שפה לכיתת גיל.",
+      "printLabel": "British Council: A1 reading",
+      "url": "https://learnenglish.britishcouncil.org/free-resources/reading/a1",
+      "checkedAt": "2026-12-04",
+      "sourceSha256": "68b9f0bd2df888fa62b744edb81271e45a957ae4bd98aa5ca1019322b8d8872f"
+    },
+    {
+      "lesson": "folded-map-grid-reference",
+      "sheets": [
+        "grid-gate-or-garden",
+        "four-tiles-one-pin",
+        "grid-detect-swapped-coordinates"
+      ],
+      "issuer": "מיזם GDAL",
+      "title": "צומת ומרכז תא ברשת תמונה",
+      "scope": "בתיעוד GDAL מוסבר ההבדל בין הפינה השמאלית העליונה למרכז הפיקסל. מפות המשבצות בשיעור הן דגם כיתתי מקומי עם מקרא משלו.",
+      "printLabel": "GDAL: geotransform tutorial",
+      "url": "https://gdal.org/en/stable/tutorials/geotransforms_tut.html",
+      "checkedAt": "2026-12-04",
+      "sourceSha256": "a34a6497b82d7c02cfea80d8bf5db806b7c389207249ed234fcbc386f2e774d9"
+    },
+    {
+      "lesson": "cold-cup-condensation",
+      "sheets": [
+        "choose-a-condensation-comparison",
+        "condensation-observation-log",
+        "dew-after-wiping"
+      ],
+      "issuer": "הסקר הגאולוגי של ארצות הברית",
+      "title": "התעבות כחלק ממחזור המים",
+      "scope": "המקור מתאר את המעבר מאדי מים לטיפות ואת הופעתן על כוס קרה. נתוני התצפיות בדפים הומצאו להוראה ואינם דיווח על ניסוי שבוצע.",
+      "printLabel": "USGS: condensation and the water cycle",
+      "url": "https://www.usgs.gov/water-science-school/science/condensation-and-water-cycle",
+      "checkedAt": "2026-12-04",
+      "sourceSha256": "e63c6c90b92d601ac7566558954fe5d621475a9cc19435e5611107d52aa36799"
+    },
+    {
+      "lesson": "moon-lit-half-changing-view",
+      "sheets": [
+        "moon-model-fixed-lamp",
+        "moon-quarter-label-editor",
+        "spot-the-model-eclipse"
+      ],
+      "issuer": "נאס״א",
+      "title": "מופעי הירח והגאומטריה של התאורה",
+      "scope": "נאס״א מסבירה כיצד אור השמש ונקודת המבט מכדור הארץ קובעים את המופע הנראה. דגם הכיתה והכיתובים בדפי העבודה מקוריים.",
+      "printLabel": "NASA Science: Moon phases",
+      "url": "https://science.nasa.gov/moon/moon-phases/",
+      "checkedAt": "2026-12-04",
+      "sourceSha256": "2c3a9459cc3c9b2d77c9b8ab8a06d8266e555f25ef4f1639bbbce820f3dad1b1"
+    },
+    {
+      "lesson": "cut-with-greatest-common-divisor",
+      "sheets": [
+        "ribbon-cut-or-count",
+        "third-strip-changes-the-plan",
+        "identical-kits-divisor"
+      ],
+      "issuer": "קרן התוכנה פייתון",
+      "title": "הגדרת המחלק המשותף הגדול ביותר",
+      "scope": "בתיעוד math.gcd מופיעה ההגדרה המתמטית. אורכי הסרטים וערכות הציוד בדפים הם מקרי תרגול מקוריים.",
+      "printLabel": "Python: math.gcd",
+      "url": "https://docs.python.org/3/library/math.html",
+      "checkedAt": "2026-12-04",
+      "sourceSha256": "a002276aa761af110f1f6a856fd5cdf4e993872cb7188627126165cebfba6376"
+    },
+    {
+      "lesson": "gregorian-century-leap-rule",
+      "sheets": [
+        "leap-test-four-kinds",
+        "february-booking-audit",
+        "count-a-four-century-block"
+      ],
+      "issuer": "קרן התוכנה פייתון",
+      "title": "מימוש isleap בלוח הגרגוריאני",
+      "scope": "קוד המקור של calendar מגדיר במפורש את בדיקות החלוקה ב־4, ב־100 וב־400. ההזמנות לאולם הן תרחיש לימודי.",
+      "printLabel": "Python: calendar.isleap",
+      "url": "https://raw.githubusercontent.com/python/cpython/v3.13.0/Lib/calendar.py",
+      "checkedAt": "2026-12-04",
+      "sourceSha256": "55743baf28c98e2bcf49a9be3922061f4daa9127b26443e34119b21794b2cccd"
+    },
+    {
+      "lesson": "euler-walk-every-path",
+      "sheets": [
+        "euler-exhibit-square",
+        "euler-disconnected-rooms",
+        "euler-repair-star"
+      ],
+      "issuer": "מיזם NetworkX",
+      "title": "תנאים למסלול אוילרי",
+      "scope": "התיעוד מגדיר מעבר בכל קשת פעם אחת ואת תנאי הקשירות והדרגות. מפות הגלריה ומשימות התיקון נבנו לפעילות.",
+      "printLabel": "NetworkX: Eulerian path",
+      "url": "https://networkx.org/documentation/stable/reference/algorithms/generated/networkx.algorithms.euler.has_eulerian_path.html",
+      "checkedAt": "2026-12-04",
+      "sourceSha256": "d7a42ef4a9c1dd723c6da3ff1a2ab46d86e88eb37e1a57726aa64c8dd701e3d0"
+    },
+    {
+      "lesson": "degrees-minutes-seconds-map",
+      "sheets": [
+        "dms-half-or-decimal-thirty",
+        "dms-west-sign-audit",
+        "dms-seconds-roundtrip"
+      ],
+      "issuer": "מיזם GeographicLib",
+      "title": "המרה בין מעלות, דקות ושניות",
+      "scope": "התיעוד עוסק בקריאה ובכתיבה של זוויות בפורמט מעלות, דקות ושניות. הרשומות בשיעור מדומות ואינן מיקומים של אנשים.",
+      "printLabel": "GeographicLib: DMS",
+      "url": "https://geographiclib.sourceforge.io/C++/doc/classGeographicLib_1_1DMS.html",
+      "checkedAt": "2026-12-04",
+      "sourceSha256": "68be47695f3b63b2aa3b03c5b16128fef5c7c664498d16aceabca249bf87851f"
+    },
+    {
+      "lesson": "utf-eight-byte-budget",
+      "sheets": [
+        "utf8-bilingual-label",
+        "utf8-prefix-not-half-a-letter",
+        "utf8-text-counter-dispute"
+      ],
+      "issuer": "קרן התוכנה פייתון",
+      "title": "Unicode וקידוד UTF-8",
+      "scope": "המדריך מסביר את הקשר בין תווים לבין ייצוגם בבתים. כל דוגמאות הכיתוב ללא ניקוד והן נבדקו בקידוד UTF-8.",
+      "printLabel": "Python: Unicode HOWTO",
+      "url": "https://docs.python.org/3/howto/unicode.html",
+      "checkedAt": "2026-12-04",
+      "sourceSha256": "324dc36ca781519f087c577faf17f3cc9821d9aff6e44de2424be8bb242cfca1"
+    },
+    {
+      "lesson": "ean-thirteen-check-digit",
+      "sheets": [
+        "ean-weight-the-place",
+        "ean-zero-is-a-digit",
+        "ean-swap-that-slips-through"
+      ],
+      "issuer": "מיזם python-stdnum",
+      "title": "חישוב ספרת ביקורת EAN",
+      "scope": "תיעוד המימוש מבחין בין בדיקה חשבונית לבין זיהוי של קוד שהוקצה. כל רצפי הספרות בתרגילים משמשים תוויות דמה.",
+      "printLabel": "python-stdnum: EAN check digit",
+      "url": "https://arthurdejong.org/python-stdnum/doc/1.20/stdnum.ean",
+      "checkedAt": "2026-12-04",
+      "sourceSha256": "584ba42d61fe4a7702f7826419c83de67d91a1fa050a313952ae0b6d5952af2a"
+    }
+  ],
+  "staticCatalogueOverlap": {
+    "grade-three-hebrew-noun-in-sentence": {
+      "closest": "weighted-assessment",
+      "sharedFiveWordFraction": 0.0
+    },
+    "adjective-identification-label": {
+      "closest": "weighted-assessment",
+      "sharedFiveWordFraction": 0.0
+    },
+    "verb-action-diary-third-grade": {
+      "closest": "weighted-assessment",
+      "sharedFiveWordFraction": 0.0
+    },
+    "grade-four-english-read-for-evidence": {
+      "closest": "weighted-assessment",
+      "sharedFiveWordFraction": 0.0
+    },
+    "grade-three-english-read-short-notices": {
+      "closest": "weighted-assessment",
+      "sharedFiveWordFraction": 0.0
+    },
+    "folded-map-grid-reference": {
+      "closest": "weighted-assessment",
+      "sharedFiveWordFraction": 0.0
+    },
+    "cold-cup-condensation": {
+      "closest": "condensation-observation-log",
+      "sharedFiveWordFraction": 0.022
+    },
+    "moon-lit-half-changing-view": {
+      "closest": "weighted-assessment",
+      "sharedFiveWordFraction": 0.0
+    },
+    "cut-with-greatest-common-divisor": {
+      "closest": "weighted-assessment",
+      "sharedFiveWordFraction": 0.0
+    },
+    "gregorian-century-leap-rule": {
+      "closest": "weighted-assessment",
+      "sharedFiveWordFraction": 0.0
+    },
+    "euler-walk-every-path": {
+      "closest": "order-stalled-project",
+      "sharedFiveWordFraction": 0.023
+    },
+    "degrees-minutes-seconds-map": {
+      "closest": "weighted-assessment",
+      "sharedFiveWordFraction": 0.0
+    },
+    "utf-eight-byte-budget": {
+      "closest": "weighted-assessment",
+      "sharedFiveWordFraction": 0.0
+    },
+    "ean-thirteen-check-digit": {
+      "closest": "weighted-assessment",
+      "sharedFiveWordFraction": 0.0
+    },
+    "lost-property-noun-clues": {
+      "closest": "weighted-assessment",
+      "sharedFiveWordFraction": 0.0
+    },
+    "unseen-nouns-classroom": {
+      "closest": "weighted-assessment",
+      "sharedFiveWordFraction": 0.0
+    },
+    "one-note-two-envelopes": {
+      "closest": "weighted-assessment",
+      "sharedFiveWordFraction": 0.0
+    },
+    "describe-one-of-three-mugs": {
+      "closest": "weighted-assessment",
+      "sharedFiveWordFraction": 0.0
+    },
+    "adjective-attaches-to-which-object": {
+      "closest": "weighted-assessment",
+      "sharedFiveWordFraction": 0.0
+    },
+    "repair-a-museum-plural-label": {
+      "closest": "weighted-assessment",
+      "sharedFiveWordFraction": 0.0
+    },
+    "garden-duty-tense-repair": {
+      "closest": "change-the-doers-keep-yesterday",
+      "sharedFiveWordFraction": 0.031
+    },
+    "verbs-you-cannot-mime": {
+      "closest": "weighted-assessment",
+      "sharedFiveWordFraction": 0.0
+    },
+    "change-the-doers-keep-yesterday": {
+      "closest": "garden-duty-tense-repair",
+      "sharedFiveWordFraction": 0.031
+    },
+    "library-bag-story-evidence": {
+      "closest": "weighted-assessment",
+      "sharedFiveWordFraction": 0.0
+    },
+    "garden-plan-a1-reading": {
+      "closest": "weighted-assessment",
+      "sharedFiveWordFraction": 0.0
+    },
+    "letter-with-a-missing-detail": {
+      "closest": "weighted-assessment",
+      "sharedFiveWordFraction": 0.0
+    },
+    "two-children-one-kite": {
+      "closest": "weighted-assessment",
+      "sharedFiveWordFraction": 0.0
+    },
+    "read-the-paint-table-cards": {
+      "closest": "weighted-assessment",
+      "sharedFiveWordFraction": 0.0
+    },
+    "snack-box-reading-note": {
+      "closest": "weighted-assessment",
+      "sharedFiveWordFraction": 0.0
+    },
+    "choose-a-door-sign": {
+      "closest": "weighted-assessment",
+      "sharedFiveWordFraction": 0.0
+    },
+    "grid-gate-or-garden": {
+      "closest": "weighted-assessment",
+      "sharedFiveWordFraction": 0.0
+    },
+    "four-tiles-one-pin": {
+      "closest": "weighted-assessment",
+      "sharedFiveWordFraction": 0.0
+    },
+    "grid-detect-swapped-coordinates": {
+      "closest": "weighted-assessment",
+      "sharedFiveWordFraction": 0.0
+    },
+    "choose-a-condensation-comparison": {
+      "closest": "weighted-assessment",
+      "sharedFiveWordFraction": 0.0
+    },
+    "condensation-observation-log": {
+      "closest": "cold-cup-condensation",
+      "sharedFiveWordFraction": 0.022
+    },
+    "dew-after-wiping": {
+      "closest": "weighted-assessment",
+      "sharedFiveWordFraction": 0.0
+    },
+    "moon-model-fixed-lamp": {
+      "closest": "weighted-assessment",
+      "sharedFiveWordFraction": 0.0
+    },
+    "moon-quarter-label-editor": {
+      "closest": "weighted-assessment",
+      "sharedFiveWordFraction": 0.0
+    },
+    "spot-the-model-eclipse": {
+      "closest": "weighted-assessment",
+      "sharedFiveWordFraction": 0.0
+    },
+    "ribbon-cut-or-count": {
+      "closest": "weighted-assessment",
+      "sharedFiveWordFraction": 0.0
+    },
+    "third-strip-changes-the-plan": {
+      "closest": "weighted-assessment",
+      "sharedFiveWordFraction": 0.0
+    },
+    "identical-kits-divisor": {
+      "closest": "weighted-assessment",
+      "sharedFiveWordFraction": 0.0
+    },
+    "leap-test-four-kinds": {
+      "closest": "weighted-assessment",
+      "sharedFiveWordFraction": 0.0
+    },
+    "february-booking-audit": {
+      "closest": "weighted-assessment",
+      "sharedFiveWordFraction": 0.0
+    },
+    "count-a-four-century-block": {
+      "closest": "weighted-assessment",
+      "sharedFiveWordFraction": 0.0
+    },
+    "euler-exhibit-square": {
+      "closest": "weighted-assessment",
+      "sharedFiveWordFraction": 0.0
+    },
+    "euler-disconnected-rooms": {
+      "closest": "weighted-assessment",
+      "sharedFiveWordFraction": 0.0
+    },
+    "euler-repair-star": {
+      "closest": "weighted-assessment",
+      "sharedFiveWordFraction": 0.0
+    },
+    "dms-half-or-decimal-thirty": {
+      "closest": "weighted-assessment",
+      "sharedFiveWordFraction": 0.0
+    },
+    "dms-west-sign-audit": {
+      "closest": "weighted-assessment",
+      "sharedFiveWordFraction": 0.0
+    },
+    "dms-seconds-roundtrip": {
+      "closest": "weighted-assessment",
+      "sharedFiveWordFraction": 0.0
+    },
+    "utf8-bilingual-label": {
+      "closest": "weighted-assessment",
+      "sharedFiveWordFraction": 0.0
+    },
+    "utf8-prefix-not-half-a-letter": {
+      "closest": "weighted-assessment",
+      "sharedFiveWordFraction": 0.0
+    },
+    "utf8-text-counter-dispute": {
+      "closest": "weighted-assessment",
+      "sharedFiveWordFraction": 0.0
+    },
+    "ean-weight-the-place": {
+      "closest": "weighted-assessment",
+      "sharedFiveWordFraction": 0.0
+    },
+    "ean-zero-is-a-digit": {
+      "closest": "weighted-assessment",
+      "sharedFiveWordFraction": 0.0
+    },
+    "ean-swap-that-slips-through": {
+      "closest": "weighted-assessment",
+      "sharedFiveWordFraction": 0.0
+    }
+  },
+  "overlapMetric": "Shared distinct five-word sequences divided by the smaller vocabulary of sequences in the two records. Applied to available intro, method, example, pitfall fields in the whole static lesson and worksheet catalogs.",
+  "calendarSpotCheck": {
+    "primary": "https://www.tau.ac.il/calendar?tab=1",
+    "detail": "https://kitaalef.com/calendars/tau-5787",
+    "primaryHash": "adea5aea398ec7ba1fbff8dde97f4c4468554c8ce2eb478bbd2a2fc52ff6b73f",
+    "confirmed": [
+      "2026-12-06 student Hanukkah break",
+      "2027-01-19 exam preparation day"
+    ]
+  },
+  "publisherSpotChecks": [
+    {
+      "publisher": "המכללה האקדמית אחוה",
+      "url": "https://www.achva.ac.il/news/feed/",
+      "entries": 6,
+      "firstDate": "Wed, 02 Dec 2026 13:19:18 +0000",
+      "verified": true
+    },
+    {
+      "publisher": "המכללה האקדמית בית ברל",
+      "url": "https://www.beitberl.ac.il/feed/",
+      "entries": 10,
+      "firstDate": "Tue, 01 Dec 2026 10:30:24 +0000",
+      "verified": true
+    }
+  ],
+  "intentReview": [
+    {
+      "id": "KW0081",
+      "primary": "שם עצם כיתה ג",
+      "variants": [
+        "שם עצם לכיתה ג",
+        "תרגילים בשם עצם כיתה ג",
+        "שם עצם כיתה ג עם פתרונות",
+        "דפי עבודה שם עצם כיתה ג להדפסה",
+        "עברית כיתה ג שם עצם",
+        "שם עצם כיתה ג תרגול אונליין"
+      ],
+      "canonical": "/learn/grade-three-hebrew-noun-in-sentence"
+    },
+    {
+      "id": "KW0082",
+      "primary": "שם תואר כיתה ג",
+      "variants": [
+        "שם תואר לכיתה ג",
+        "תרגילים בשם תואר כיתה ג",
+        "שם תואר כיתה ג עם פתרונות",
+        "דפי עבודה שם תואר כיתה ג להדפסה",
+        "עברית כיתה ג שם תואר",
+        "שם תואר כיתה ג תרגול אונליין"
+      ],
+      "canonical": "/learn/adjective-identification-label"
+    },
+    {
+      "id": "KW0083",
+      "primary": "פועל כיתה ג",
+      "variants": [
+        "פועל לכיתה ג",
+        "תרגילים בפועל כיתה ג",
+        "פועל כיתה ג עם פתרונות",
+        "דפי עבודה פועל כיתה ג להדפסה",
+        "עברית כיתה ג פועל",
+        "פועל כיתה ג תרגול אונליין"
+      ],
+      "canonical": "/learn/verb-action-diary-third-grade"
+    },
+    {
+      "id": "KW0115",
+      "primary": "קריאה באנגלית כיתה ד",
+      "variants": [
+        "קריאה באנגלית לכיתה ד",
+        "תרגילים בקריאה באנגלית כיתה ד",
+        "קריאה באנגלית כיתה ד עם פתרונות",
+        "דפי עבודה קריאה באנגלית כיתה ד להדפסה",
+        "אנגלית כיתה ד קריאה באנגלית",
+        "קריאה באנגלית כיתה ד תרגול אונליין"
+      ],
+      "canonical": "/learn/grade-four-english-read-for-evidence"
+    },
+    {
+      "id": "KW0087",
+      "primary": "קריאה באנגלית כיתה ג",
+      "variants": [
+        "קריאה באנגלית לכיתה ג",
+        "תרגילים בקריאה באנגלית כיתה ג",
+        "קריאה באנגלית כיתה ג עם פתרונות",
+        "דפי עבודה קריאה באנגלית כיתה ג להדפסה",
+        "אנגלית כיתה ג קריאה באנגלית",
+        "קריאה באנגלית כיתה ג תרגול אונליין"
+      ],
+      "canonical": "/learn/grade-three-english-read-short-notices"
+    }
+  ],
+  "worksheetAnswersVerified": 129,
+  "printReceipt": "reading-science-print.json",
+  "regression": "tests/reading-science-curriculum.test.ts"
+}

@@ -1,0 +1,393 @@
+{
+  "checkedAt": "2026-12-04T11:06:55.116Z",
+  "scope": "Authenticated downloads on the isolated production build and synthetic local PostgreSQL. Public canonicals verified separately.",
+  "rows": [
+    {
+      "url": "https://kitaalef.com/worksheets/lost-property-noun-clues",
+      "bytes": 98607,
+      "sha256": "c1c326e22372a3764480c745a3e70b8f37c3417355d6cbac02e74b815d6acce2",
+      "pages": 2,
+      "verifiedQrFooters": 2,
+      "reference": "https://raw.githubusercontent.com/UniversalDependencies/UD_Hebrew-HTB/9c6125f816a5f94e9db7f7e700197b1362e300d0/he_htb-ud-dev.conllu",
+      "cacheControl": "private, no-store"
+    },
+    {
+      "url": "https://kitaalef.com/worksheets/unseen-nouns-classroom",
+      "bytes": 98973,
+      "sha256": "cf3a515c351dfa879a4a65566771199c19afb28c326a737c80bdfe2df5a6d3f6",
+      "pages": 2,
+      "verifiedQrFooters": 2,
+      "reference": "https://raw.githubusercontent.com/UniversalDependencies/UD_Hebrew-HTB/9c6125f816a5f94e9db7f7e700197b1362e300d0/he_htb-ud-dev.conllu",
+      "cacheControl": "private, no-store"
+    },
+    {
+      "url": "https://kitaalef.com/worksheets/one-note-two-envelopes",
+      "bytes": 98360,
+      "sha256": "77ee4cdbfb08b50d581ac2c8b02957d34ce84f3945b6e2672f1268a41576c87d",
+      "pages": 2,
+      "verifiedQrFooters": 2,
+      "reference": "https://raw.githubusercontent.com/UniversalDependencies/UD_Hebrew-HTB/9c6125f816a5f94e9db7f7e700197b1362e300d0/he_htb-ud-dev.conllu",
+      "cacheControl": "private, no-store"
+    },
+    {
+      "url": "https://kitaalef.com/worksheets/describe-one-of-three-mugs",
+      "bytes": 97213,
+      "sha256": "267912d6b5d53e970d8399201210ce17b34db4b1a8e276fdbc1c55cae32e5040",
+      "pages": 2,
+      "verifiedQrFooters": 2,
+      "reference": "https://raw.githubusercontent.com/UniversalDependencies/UD_Hebrew-HTB/9c6125f816a5f94e9db7f7e700197b1362e300d0/he_htb-ud-dev.conllu",
+      "cacheControl": "private, no-store"
+    },
+    {
+      "url": "https://kitaalef.com/worksheets/adjective-attaches-to-which-object",
+      "bytes": 100327,
+      "sha256": "c3761e577b2cef94f2c9813afef16a53fb5c5a0f28d7da2cb2b3d1d5b4505990",
+      "pages": 2,
+      "verifiedQrFooters": 2,
+      "reference": "https://raw.githubusercontent.com/UniversalDependencies/UD_Hebrew-HTB/9c6125f816a5f94e9db7f7e700197b1362e300d0/he_htb-ud-dev.conllu",
+      "cacheControl": "private, no-store"
+    },
+    {
+      "url": "https://kitaalef.com/worksheets/repair-a-museum-plural-label",
+      "bytes": 97546,
+      "sha256": "e72502deb1b617a1213886f6b6c627be9e13340d88a7f098ebd623fb3be74280",
+      "pages": 2,
+      "verifiedQrFooters": 2,
+      "reference": "https://raw.githubusercontent.com/UniversalDependencies/UD_Hebrew-HTB/9c6125f816a5f94e9db7f7e700197b1362e300d0/he_htb-ud-dev.conllu",
+      "cacheControl": "private, no-store"
+    },
+    {
+      "url": "https://kitaalef.com/worksheets/garden-duty-tense-repair",
+      "bytes": 98302,
+      "sha256": "9465a22263408e0612372b76522df2e1d4d9f763199ad3df31b09110619b41f1",
+      "pages": 2,
+      "verifiedQrFooters": 2,
+      "reference": "https://raw.githubusercontent.com/UniversalDependencies/UD_Hebrew-HTB/9c6125f816a5f94e9db7f7e700197b1362e300d0/he_htb-ud-dev.conllu",
+      "cacheControl": "private, no-store"
+    },
+    {
+      "url": "https://kitaalef.com/worksheets/verbs-you-cannot-mime",
+      "bytes": 99456,
+      "sha256": "5a91690ec15251eb923f581781928daa21c7275162c7cd6495870e92da70fed6",
+      "pages": 2,
+      "verifiedQrFooters": 2,
+      "reference": "https://raw.githubusercontent.com/UniversalDependencies/UD_Hebrew-HTB/9c6125f816a5f94e9db7f7e700197b1362e300d0/he_htb-ud-dev.conllu",
+      "cacheControl": "private, no-store"
+    },
+    {
+      "url": "https://kitaalef.com/worksheets/change-the-doers-keep-yesterday",
+      "bytes": 100182,
+      "sha256": "4fd6481d7ae29fb825394e215cee42b7c06bbf77cce10af58e8516dc2d09d439",
+      "pages": 2,
+      "verifiedQrFooters": 2,
+      "reference": "https://raw.githubusercontent.com/UniversalDependencies/UD_Hebrew-HTB/9c6125f816a5f94e9db7f7e700197b1362e300d0/he_htb-ud-dev.conllu",
+      "cacheControl": "private, no-store"
+    },
+    {
+      "url": "https://kitaalef.com/worksheets/library-bag-story-evidence",
+      "bytes": 99163,
+      "sha256": "ff0bbc5b7a3f87683f8f8bad8cf6bc638a847613f1750d60dcfb63452ff70825",
+      "pages": 2,
+      "verifiedQrFooters": 2,
+      "reference": "https://learnenglishkids.britishcouncil.org/read-write/reading-practice",
+      "cacheControl": "private, no-store"
+    },
+    {
+      "url": "https://kitaalef.com/worksheets/garden-plan-a1-reading",
+      "bytes": 99586,
+      "sha256": "337141bbaf93b1a3aeb267a858dc0687059fe4bd3ce198ce5a8fc5ab736c1341",
+      "pages": 2,
+      "verifiedQrFooters": 2,
+      "reference": "https://learnenglishkids.britishcouncil.org/read-write/reading-practice",
+      "cacheControl": "private, no-store"
+    },
+    {
+      "url": "https://kitaalef.com/worksheets/letter-with-a-missing-detail",
+      "bytes": 100589,
+      "sha256": "227792202ffceb7a4934c2feb46e1b2667eafa3bacb1fc2014631a2d9d155aa7",
+      "pages": 2,
+      "verifiedQrFooters": 2,
+      "reference": "https://learnenglishkids.britishcouncil.org/read-write/reading-practice",
+      "cacheControl": "private, no-store"
+    },
+    {
+      "url": "https://kitaalef.com/worksheets/two-children-one-kite",
+      "bytes": 98975,
+      "sha256": "3c9d5dd2f3d3d6b42067f2b0052faa6adb49ef6924df42da3962533375d8785f",
+      "pages": 2,
+      "verifiedQrFooters": 2,
+      "reference": "https://learnenglishkids.britishcouncil.org/read-write/reading-practice",
+      "cacheControl": "private, no-store"
+    },
+    {
+      "url": "https://kitaalef.com/worksheets/read-the-paint-table-cards",
+      "bytes": 98532,
+      "sha256": "6a76e2cfb05bf07249e8503c082d9872f23295cb7afa9a5cb5bf72dcdf1ae008",
+      "pages": 2,
+      "verifiedQrFooters": 2,
+      "reference": "https://learnenglish.britishcouncil.org/free-resources/reading/a1",
+      "cacheControl": "private, no-store"
+    },
+    {
+      "url": "https://kitaalef.com/worksheets/snack-box-reading-note",
+      "bytes": 97892,
+      "sha256": "8ce2db0994cc39757fa5f33c22263fad724d966bfe52dc9f06eab15c9e75e676",
+      "pages": 2,
+      "verifiedQrFooters": 2,
+      "reference": "https://learnenglish.britishcouncil.org/free-resources/reading/a1",
+      "cacheControl": "private, no-store"
+    },
+    {
+      "url": "https://kitaalef.com/worksheets/choose-a-door-sign",
+      "bytes": 99084,
+      "sha256": "3a864250016eef98a96de5b0b009c428c12dca6a19d12b2380ef35d56ad4b892",
+      "pages": 2,
+      "verifiedQrFooters": 2,
+      "reference": "https://learnenglish.britishcouncil.org/free-resources/reading/a1",
+      "cacheControl": "private, no-store"
+    },
+    {
+      "url": "https://kitaalef.com/worksheets/grid-gate-or-garden",
+      "bytes": 99891,
+      "sha256": "07450f5b1d42874b974af9981168881cd9e89f3afc4a17f1fde56ad98f56896e",
+      "pages": 2,
+      "verifiedQrFooters": 2,
+      "reference": "https://gdal.org/en/stable/tutorials/geotransforms_tut.html",
+      "cacheControl": "private, no-store"
+    },
+    {
+      "url": "https://kitaalef.com/worksheets/four-tiles-one-pin",
+      "bytes": 100241,
+      "sha256": "c456dd8423c1b396a34315ed176bb6650f975b0bace5b44dcb65ec1cd1fc67e6",
+      "pages": 2,
+      "verifiedQrFooters": 2,
+      "reference": "https://gdal.org/en/stable/tutorials/geotransforms_tut.html",
+      "cacheControl": "private, no-store"
+    },
+    {
+      "url": "https://kitaalef.com/worksheets/grid-detect-swapped-coordinates",
+      "bytes": 102032,
+      "sha256": "671cb3ff67af7113dc5c94fb1ea117c25ddd4f1aea6ab9b87847eff76468e12c",
+      "pages": 2,
+      "verifiedQrFooters": 2,
+      "reference": "https://gdal.org/en/stable/tutorials/geotransforms_tut.html",
+      "cacheControl": "private, no-store"
+    },
+    {
+      "url": "https://kitaalef.com/worksheets/choose-a-condensation-comparison",
+      "bytes": 101810,
+      "sha256": "ff5c5c000fd69dd1b4efa08cde85958e35dc0c6188c8300a1b46a19cf4e78bcf",
+      "pages": 2,
+      "verifiedQrFooters": 2,
+      "reference": "https://www.usgs.gov/water-science-school/science/condensation-and-water-cycle",
+      "cacheControl": "private, no-store"
+    },
+    {
+      "url": "https://kitaalef.com/worksheets/condensation-observation-log",
+      "bytes": 99042,
+      "sha256": "d55592bda8b95b4e327343b56ad4b7c2668da8db7fe6cadcec47c846c0c2c712",
+      "pages": 2,
+      "verifiedQrFooters": 2,
+      "reference": "https://www.usgs.gov/water-science-school/science/condensation-and-water-cycle",
+      "cacheControl": "private, no-store"
+    },
+    {
+      "url": "https://kitaalef.com/worksheets/dew-after-wiping",
+      "bytes": 100068,
+      "sha256": "3e9eeddeab8f2b1dabbf7f3657dcacc00be2bbdc3edab5fdbe7630d396bf6afc",
+      "pages": 2,
+      "verifiedQrFooters": 2,
+      "reference": "https://www.usgs.gov/water-science-school/science/condensation-and-water-cycle",
+      "cacheControl": "private, no-store"
+    },
+    {
+      "url": "https://kitaalef.com/worksheets/moon-model-fixed-lamp",
+      "bytes": 97811,
+      "sha256": "974069845b6f99ae8df11a13d3eab1f67ff32851f0f4b2e99538d8f40d4506e7",
+      "pages": 2,
+      "verifiedQrFooters": 2,
+      "reference": "https://science.nasa.gov/moon/moon-phases/",
+      "cacheControl": "private, no-store"
+    },
+    {
+      "url": "https://kitaalef.com/worksheets/moon-quarter-label-editor",
+      "bytes": 99421,
+      "sha256": "8aaeb423f4e378dae7d27191bef1ec09c32d822f2b10e3e05df13e8f4acc54ea",
+      "pages": 2,
+      "verifiedQrFooters": 2,
+      "reference": "https://science.nasa.gov/moon/moon-phases/",
+      "cacheControl": "private, no-store"
+    },
+    {
+      "url": "https://kitaalef.com/worksheets/spot-the-model-eclipse",
+      "bytes": 98442,
+      "sha256": "6c93621dd909831d9513e99db16a274eca046ff508c38722d354e2549639a682",
+      "pages": 2,
+      "verifiedQrFooters": 2,
+      "reference": "https://science.nasa.gov/moon/moon-phases/",
+      "cacheControl": "private, no-store"
+    },
+    {
+      "url": "https://kitaalef.com/worksheets/ribbon-cut-or-count",
+      "bytes": 97304,
+      "sha256": "5330cb3a784ef02f690ca8791799d8110a38469abd1f61cbc757b70024f2464d",
+      "pages": 2,
+      "verifiedQrFooters": 2,
+      "reference": "https://docs.python.org/3/library/math.html",
+      "cacheControl": "private, no-store"
+    },
+    {
+      "url": "https://kitaalef.com/worksheets/third-strip-changes-the-plan",
+      "bytes": 98135,
+      "sha256": "a29972904943de48eca2c49b28a00c5d0002466447518ad7567deb48bdced9ad",
+      "pages": 2,
+      "verifiedQrFooters": 2,
+      "reference": "https://docs.python.org/3/library/math.html",
+      "cacheControl": "private, no-store"
+    },
+    {
+      "url": "https://kitaalef.com/worksheets/identical-kits-divisor",
+      "bytes": 97072,
+      "sha256": "8c2db2c9462c66954820b17bddcc5c098130bc29264d9bd1d393c120882eacfa",
+      "pages": 2,
+      "verifiedQrFooters": 2,
+      "reference": "https://docs.python.org/3/library/math.html",
+      "cacheControl": "private, no-store"
+    },
+    {
+      "url": "https://kitaalef.com/worksheets/leap-test-four-kinds",
+      "bytes": 98280,
+      "sha256": "618822e958c44e59280672dc9d7f930dcff9fe609f8d195f1ecd34428e947e5a",
+      "pages": 2,
+      "verifiedQrFooters": 2,
+      "reference": "https://raw.githubusercontent.com/python/cpython/v3.13.0/Lib/calendar.py",
+      "cacheControl": "private, no-store"
+    },
+    {
+      "url": "https://kitaalef.com/worksheets/february-booking-audit",
+      "bytes": 97949,
+      "sha256": "59679236db411aad07c87e364331d9ad254037a3e8b032b255a1927266234e86",
+      "pages": 2,
+      "verifiedQrFooters": 2,
+      "reference": "https://raw.githubusercontent.com/python/cpython/v3.13.0/Lib/calendar.py",
+      "cacheControl": "private, no-store"
+    },
+    {
+      "url": "https://kitaalef.com/worksheets/count-a-four-century-block",
+      "bytes": 98668,
+      "sha256": "db5d2a4a4ba79f7ca20dbd6c7c1df192a84f06d0c7f44b339d228cdfb470c616",
+      "pages": 2,
+      "verifiedQrFooters": 2,
+      "reference": "https://raw.githubusercontent.com/python/cpython/v3.13.0/Lib/calendar.py",
+      "cacheControl": "private, no-store"
+    },
+    {
+      "url": "https://kitaalef.com/worksheets/euler-exhibit-square",
+      "bytes": 97566,
+      "sha256": "4595b9239e3b0d361135757de9ec956185c6992c11005e58a9df384e7dbd58f5",
+      "pages": 2,
+      "verifiedQrFooters": 2,
+      "reference": "https://networkx.org/documentation/stable/reference/algorithms/generated/networkx.algorithms.euler.has_eulerian_path.html",
+      "cacheControl": "private, no-store"
+    },
+    {
+      "url": "https://kitaalef.com/worksheets/euler-disconnected-rooms",
+      "bytes": 98135,
+      "sha256": "5138620b5ce80a8f501e7fd73a891c326cd8abf203400d0c596cd89fae6aff03",
+      "pages": 2,
+      "verifiedQrFooters": 2,
+      "reference": "https://networkx.org/documentation/stable/reference/algorithms/generated/networkx.algorithms.euler.has_eulerian_path.html",
+      "cacheControl": "private, no-store"
+    },
+    {
+      "url": "https://kitaalef.com/worksheets/euler-repair-star",
+      "bytes": 97347,
+      "sha256": "fe3c043309984a253ed14b963c64e8de74481e8c77b1c2feecace9e92e39fd3c",
+      "pages": 2,
+      "verifiedQrFooters": 2,
+      "reference": "https://networkx.org/documentation/stable/reference/algorithms/generated/networkx.algorithms.euler.has_eulerian_path.html",
+      "cacheControl": "private, no-store"
+    },
+    {
+      "url": "https://kitaalef.com/worksheets/dms-half-or-decimal-thirty",
+      "bytes": 97941,
+      "sha256": "cf7109d35ab063c97f9f133855ba420588eae2f9f408821b4cc0e7e104aee5cb",
+      "pages": 2,
+      "verifiedQrFooters": 2,
+      "reference": "https://geographiclib.sourceforge.io/C++/doc/classGeographicLib_1_1DMS.html",
+      "cacheControl": "private, no-store"
+    },
+    {
+      "url": "https://kitaalef.com/worksheets/dms-west-sign-audit",
+      "bytes": 98830,
+      "sha256": "730750476a9d75f370d99f4a0f87ba72d17ad3a2f7b1aeae071f6cdf1e6a4f68",
+      "pages": 2,
+      "verifiedQrFooters": 2,
+      "reference": "https://geographiclib.sourceforge.io/C++/doc/classGeographicLib_1_1DMS.html",
+      "cacheControl": "private, no-store"
+    },
+    {
+      "url": "https://kitaalef.com/worksheets/dms-seconds-roundtrip",
+      "bytes": 97699,
+      "sha256": "e937eb4be6b41eaa7ee96c63dbe4a4d229ef88191c8cdcf0808eaa4c01d23613",
+      "pages": 2,
+      "verifiedQrFooters": 2,
+      "reference": "https://geographiclib.sourceforge.io/C++/doc/classGeographicLib_1_1DMS.html",
+      "cacheControl": "private, no-store"
+    },
+    {
+      "url": "https://kitaalef.com/worksheets/utf8-bilingual-label",
+      "bytes": 98491,
+      "sha256": "3dd902ec7da184731eae72e7a9679b388c29de86bfb31a1a7b544328a08d7371",
+      "pages": 2,
+      "verifiedQrFooters": 2,
+      "reference": "https://docs.python.org/3/howto/unicode.html",
+      "cacheControl": "private, no-store"
+    },
+    {
+      "url": "https://kitaalef.com/worksheets/utf8-prefix-not-half-a-letter",
+      "bytes": 98225,
+      "sha256": "18d096e5f9815a9e431bc872912cab78006a308daf52785063a5ebe610b6c968",
+      "pages": 2,
+      "verifiedQrFooters": 2,
+      "reference": "https://docs.python.org/3/howto/unicode.html",
+      "cacheControl": "private, no-store"
+    },
+    {
+      "url": "https://kitaalef.com/worksheets/utf8-text-counter-dispute",
+      "bytes": 99076,
+      "sha256": "fcd852c1ee5acd97ba3f6f2c2260fcdb6b8d196c8fd6f9e1427d41feb7f875ec",
+      "pages": 2,
+      "verifiedQrFooters": 2,
+      "reference": "https://docs.python.org/3/howto/unicode.html",
+      "cacheControl": "private, no-store"
+    },
+    {
+      "url": "https://kitaalef.com/worksheets/ean-weight-the-place",
+      "bytes": 97991,
+      "sha256": "98d8169911aefcac082a81a8d5e5a6a830e44b28a59be6e3dc80eb888f2af51c",
+      "pages": 2,
+      "verifiedQrFooters": 2,
+      "reference": "https://arthurdejong.org/python-stdnum/doc/1.20/stdnum.ean",
+      "cacheControl": "private, no-store"
+    },
+    {
+      "url": "https://kitaalef.com/worksheets/ean-zero-is-a-digit",
+      "bytes": 98607,
+      "sha256": "501efb0e6f1f070e2bdf97bcfaafbaf5748f1147c238e52b7567801c7ba51a54",
+      "pages": 2,
+      "verifiedQrFooters": 2,
+      "reference": "https://arthurdejong.org/python-stdnum/doc/1.20/stdnum.ean",
+      "cacheControl": "private, no-store"
+    },
+    {
+      "url": "https://kitaalef.com/worksheets/ean-swap-that-slips-through",
+      "bytes": 98836,
+      "sha256": "4d45f0c928a505b3fdf35c23ffd56a48b6ae9406bd8b59215800a71a3508a7f5",
+      "pages": 2,
+      "verifiedQrFooters": 2,
+      "reference": "https://arthurdejong.org/python-stdnum/doc/1.20/stdnum.ean",
+      "cacheControl": "private, no-store"
+    }
+  ]
+}

@@ -1,6 +1,22 @@
 type ResourceTable = { caption: string; headers: string[]; rows: string[][] };
 
 const tables: Record<string, ResourceTable> = {
+  "grid-gate-or-garden": {
+    caption: "מפת הגינה · המערב משמאל והצפון למעלה",
+    headers: ["שורה", "עמודה 2", "עמודה 1", "עמודה 0"],
+    rows: [["0", "·", "G", "·"], ["1", "P", "·", "·"]],
+  },
+  "four-tiles-one-pin": {
+    caption: "שש המשבצות שבמסגרת · כל אות היא אריח",
+    headers: ["שורה", "עמודה 2", "עמודה 1", "עמודה 0"],
+    rows: [["0", "C", "B", "A"], ["1", "F", "E", "D"]],
+  },
+  "grid-detect-swapped-coordinates": {
+    caption: "מפת המחסן · האות היא תכולת התא",
+    headers: ["שורה", "עמודה 2", "עמודה 1", "עמודה 0"],
+    rows: [["0", "C", "B", "A"], ["1", "F", "E", "D"], ["2", "I", "H", "G"]],
+  },
+
   "question-to-register": {
     caption: "שלושה מפגשים בחלל העבודה",
     headers: ["מפגש", "משתתפים", "כרטיסים שנמסרו"],
