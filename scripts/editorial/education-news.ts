@@ -33,6 +33,61 @@ function attribute(node: string, key: string) {
     node,
   )?.[2];
 }
+function urlIdentity(value: string | undefined) {
+  if (!value || !URL.canParse(value)) return null;
+  return new URL(value).href.replace(/%[0-9a-f]{2}/gi, (pair) =>
+    pair.toUpperCase(),
+  );
+}
+
+type Agenda = NonNullable<Notice["agenda"]>;
+export function checkAgenda(agenda: Agenda, raw: string) {
+  const canonical = raw
+    .match(/<link\b[^>]+>/gi)
+    ?.find((tag) => attribute(tag, "rel") === "canonical");
+  if (
+    !canonical ||
+    urlIdentity(attribute(canonical, "href")) !== urlIdentity(agenda.url)
+  )
+    return false;
+  const main = raw.match(/<main\b[^>]*>([^]*?)<\/main>/i)?.[1];
+  if (!main) return false;
+  const visible = plain(main);
+  if (
+    ![agenda.venue, agenda.visibleDate, agenda.address].every((text) =>
+      visible.includes(text),
+    ) ||
+    /האירוע (?:בוטל|נדחה)|הכנס (?:בוטל|נדחה)|تم إلغاء المؤتمر/.test(visible)
+  )
+    return false;
+  const events = [];
+  for (const script of raw.matchAll(/<script\b([^>]*)>([^]*?)<\/script>/gi)) {
+    if (attribute(script[1], "type") !== "application/ld+json") continue;
+    try {
+      const json = JSON.parse(script[2]);
+      const list = Array.isArray(json) ? json : (json["@graph"] ?? [json]);
+      if (Array.isArray(list))
+        events.push(
+          ...list.filter(
+            (x) => x && x["@type"] === "Event" && x.url === agenda.url,
+          ),
+        );
+    } catch {
+      continue;
+    }
+  }
+  if (events.length !== 1) return false;
+  const event = events[0];
+  return (
+    event.name === agenda.name &&
+    event.startDate === agenda.start &&
+    event.endDate === agenda.end &&
+    event.eventStatus === "https://schema.org/EventScheduled" &&
+    event.location?.name === agenda.venue &&
+    event.location?.address?.streetAddress === agenda.address
+  );
+}
+
 export function noticeVersion(
   n: Notice,
   raw: string,
@@ -48,9 +103,14 @@ export function noticeVersion(
   const published = raw
     .match(/<meta\b[^>]+>/gi)
     ?.find((tag) => attribute(tag, "property") === "article:published_time");
-  const main = raw.match(/<main\b[^>]*>([^]*?)<\/main>/i)?.[1];
+  const main =
+    raw.match(/<main\b[^>]*>([^]*?)<\/main>/i)?.[1] ??
+    raw.match(/<article\b[^>]*>([^]*?)<\/article>/i)?.[1];
   if (!main) return hold("primary page lacks article markup");
-  if (!canonical || attribute(canonical, "href") !== n.url)
+  if (
+    !canonical ||
+    urlIdentity(attribute(canonical, "href")) !== urlIdentity(n.url)
+  )
     return hold("canonical mismatch");
   if (
     !published ||
@@ -59,7 +119,7 @@ export function noticeVersion(
   )
     return hold("published timestamp mismatch");
   if (
-    plain(main.match(/<h1\b[^>]*>([^]*?)<\/h1>/i)?.[1] ?? "") !== n.sourceTitle
+    plain(raw.match(/<h1\b[^>]*>([^]*?)<\/h1>/i)?.[1] ?? "") !== n.sourceTitle
   )
     return hold("headline mismatch");
   for (const [i, marker] of n.markers.entries())
@@ -115,6 +175,17 @@ async function retrieve(url: string) {
   }
   return Buffer.concat(chunks).toString("utf8");
 }
+async function permittedPage(url: string) {
+  const robotsUrl = new URL("/robots.txt", url).href;
+  const rules = await retrieve(robotsUrl);
+  if (
+    rules !== null &&
+    (/<html/i.test(rules) ||
+      robotsParser(robotsUrl, rules).isAllowed(url, agent) === false)
+  )
+    throw Error("Publisher permissions require review");
+  return retrieve(url);
+}
 export async function checkNotice(url: string) {
   const notice = notices.find((n) => n.url === url);
   if (!notice) return null;
@@ -122,192 +193,235 @@ export async function checkNotice(url: string) {
     (r) => r.key === notice.source && r.locality === "IL",
   );
   if (!feed || new URL(feed.url).origin !== new URL(url).origin) return null;
-  const robotsUrl = new URL("/robots.txt", url).href,
-    rules = await retrieve(robotsUrl);
-  if (
-    rules !== null &&
-    (/<html/i.test(rules) ||
-      robotsParser(robotsUrl, rules).isAllowed(url, agent) === false)
-  )
-    throw Error("Publisher permissions require review");
-  const raw = await retrieve(url);
+  const raw = await permittedPage(url);
   if (!raw) {
     console.info("Education notice source", notice.slug, "article unavailable");
     return null;
   }
-  return noticeVersion(notice, raw, (reason) =>
+  const version = noticeVersion(notice, raw, (reason) =>
     console.info("Education notice source", notice.slug, reason),
   );
+  if (!version || !notice.agenda) return version;
+  const agenda = notice.agenda;
+  const other = registry.find(
+    (r) => r.key === agenda.source && r.locality === "IL",
+  );
+  if (
+    !other ||
+    new URL(other.url).origin !== new URL(agenda.url).origin ||
+    new URL(other.url).origin === new URL(url).origin
+  )
+    return null;
+  const corroboration = await permittedPage(agenda.url);
+  return corroboration && checkAgenda(agenda, corroboration)
+    ? digest(version + JSON.stringify(agenda))
+    : null;
 }
 export async function publishEducationNotices(
   db: PrismaClient,
   now = new Date(),
 ) {
+  const failures: unknown[] = [];
   for (const n of notices) {
-    const issued = new Date(n.announcedAt);
-    if (+issued > +now || +now - +issued > 7 * day) continue;
-    if (
-      await db.publication.findUnique({
-        where: { slug: n.slug },
-        select: { slug: true },
-      })
-    )
-      continue;
-    const feed = registry.find(
-      (r) => r.key === n.source && r.locality === "IL",
-    );
-    if (!feed || new URL(feed.url).origin !== new URL(n.url).origin) continue;
-    const version = await checkNotice(n.url);
-    if (!version) {
-      console.info("Education notice held", n.slug, "primary evidence changed");
-      continue;
-    }
-    const robotsUrl = new URL("/robots.txt", feed.url).href,
-      rules = await retrieve(robotsUrl);
-    if (
-      rules !== null &&
-      (/<html/i.test(rules) ||
-        robotsParser(robotsUrl, rules).isAllowed(feed.url, agent) === false)
-    )
-      continue;
-    const feedXml = await retrieve(feed.url);
-    const match =
-      feedXml &&
-      parseFeed(feedXml).items.some(
-        (it: { link?: unknown; title?: unknown; pubDate?: unknown }) =>
-          it.link === n.url &&
-          typeof it.title === "string" &&
-          plain(it.title) === n.sourceTitle &&
-          typeof it.pubDate === "string" &&
-          Date.parse(it.pubDate) === +issued,
-      );
-    if (!match) {
-      console.info("Education notice held", n.slug, "RSS evidence unavailable");
-      continue;
-    }
-    const key = digest(n.url);
-    await db.newsRecord.createMany({
-      data: [
-        {
-          key,
-          source: n.source,
-          url: n.url,
-          title: n.sourceTitle,
-          eventAt: issued,
-          status: "REVIEW_REQUIRED",
-          stages: ["FETCHED", "PRIMARY_ARTICLE_AND_FEED"],
-          evidence: [
-            {
-              url: feed.url,
-              retrieved: now.toISOString(),
-              published: issued.toISOString(),
-            },
-          ],
-        },
-      ],
-      skipDuplicates: true,
-    });
-    const item = await db.newsRecord.findFirst({
-      where: {
-        key,
-        url: n.url,
-        source: n.source,
-        status: "REVIEW_REQUIRED",
-        eventAt: issued,
-      },
-    });
-    if (!item) {
-      console.info(
-        "Education notice held",
-        n.slug,
-        "record under review or source changed",
-      );
-      continue;
-    }
-    const evidence = [
-      {
-        url: n.url,
-        published: issued.toISOString(),
-        eventDate: n.eventDate,
-        retrieved: now.toISOString(),
-        claimHash: version,
-        scope: "הודעת הגלריה מפרטת את החומרים, אירוע הפתיחה ומיקום התערוכה.",
-      },
-      {
-        url: registry.find((r) => r.key === n.source)!.url,
-        retrieved: now.toISOString(),
-        published: issued.toISOString(),
-        scope: "ערוץ ההודעות של המוסד מאשר את הכותרת ואת מועד פרסום המקור.",
-      },
-    ];
-    await db.$transaction(async (tx) => {
-      await tx.$queryRaw`SELECT pg_advisory_xact_lock(648722)::text`;
+    try {
+      const issued = new Date(n.announcedAt);
+      if (+issued > +now || +now - +issued > 7 * day) continue;
       if (
-        (
-          await tx.editorialSetting.findUnique({
-            where: { key: "auto-publish" },
-          })
-        )?.enabled === false ||
-        (await tx.publication.findUnique({ where: { slug: n.slug } })) ||
-        (await tx.publication.count({
-          where: {
-            channel: "news",
-            publishedAt: { gte: new Date(+now - day) },
-          },
-        })) >= 2
-      ) {
+        await db.publication.findUnique({
+          where: { slug: n.slug },
+          select: { slug: true },
+        })
+      )
+        continue;
+      const feed = registry.find(
+        (r) => r.key === n.source && r.locality === "IL",
+      );
+      if (!feed || new URL(feed.url).origin !== new URL(n.url).origin) continue;
+      const version = await checkNotice(n.url);
+      if (!version) {
         console.info(
-          "Education notice deferred",
+          "Education notice held",
           n.slug,
-          "publisher paused, existing publication or daily limit",
+          "primary evidence changed",
         );
-        return;
+        continue;
       }
-      const claim = await tx.newsRecord.updateMany({
-        where: { key: item.key, status: "REVIEW_REQUIRED", eventAt: issued },
-        data: {
-          status: "PUBLISHED",
-          stages: [
-            "FETCHED",
-            "PRIMARY_ARTICLE_AND_FEED",
-            "FACTS_CHECKED",
-            "PUBLISHED",
-          ],
-          evidence,
-        },
+      const robotsUrl = new URL("/robots.txt", feed.url).href,
+        rules = await retrieve(robotsUrl);
+      if (
+        rules !== null &&
+        (/<html/i.test(rules) ||
+          robotsParser(robotsUrl, rules).isAllowed(feed.url, agent) === false)
+      )
+        continue;
+      const feedXml = await retrieve(feed.url);
+      const match =
+        feedXml &&
+        parseFeed(feedXml).items.some(
+          (it: { link?: unknown; title?: unknown; pubDate?: unknown }) =>
+            it.link === n.url &&
+            typeof it.title === "string" &&
+            plain(it.title) === n.sourceTitle &&
+            typeof it.pubDate === "string" &&
+            Date.parse(it.pubDate) === +issued,
+        );
+      if (!match) {
+        console.info(
+          "Education notice held",
+          n.slug,
+          "RSS evidence unavailable",
+        );
+        continue;
+      }
+      const key = digest(n.url);
+      await db.newsRecord.createMany({
+        data: [
+          {
+            key,
+            source: n.source,
+            url: n.url,
+            title: n.sourceTitle,
+            eventAt: issued,
+            status: "REVIEW_REQUIRED",
+            stages: ["FETCHED", "PRIMARY_ARTICLE_AND_FEED"],
+            evidence: [
+              {
+                url: feed.url,
+                retrieved: now.toISOString(),
+                published: issued.toISOString(),
+              },
+            ],
+          },
+        ],
+        skipDuplicates: true,
       });
-      if (!claim.count) return;
-      await tx.publication.create({
-        data: {
-          slug: n.slug,
-          title: n.title,
-          intro: n.intro,
-          channel: "news",
-          category: "enrichment",
-          sections: n.sections,
-          resource: n.resource,
-          origin: "מערכת KitaNews · בדיקת מקור אוטומטית",
-          status: "PUBLISHED",
-          version,
-          publishedAt: now,
-          evidence,
-        },
-      });
-      await tx.releaseEvidenceCheck.create({
-        data: {
-          slug: n.slug,
-          recordKey: item.key,
-          source: "notice-" + n.source,
-          releaseId: n.url,
-          tag: version,
+      const item = await db.newsRecord.findFirst({
+        where: {
+          key,
+          url: n.url,
+          source: n.source,
+          status: "REVIEW_REQUIRED",
           eventAt: issued,
-          nextAt: new Date(+now + day),
         },
       });
-      await tx.radarRun.updateMany({
-        where: { slot: new Date(Math.floor(+now / 600000) * 600000) },
-        data: { published: { increment: 1 } },
+      if (!item) {
+        console.info(
+          "Education notice held",
+          n.slug,
+          "record under review or source changed",
+        );
+        continue;
+      }
+      const evidence = [
+        ...(n.agenda
+          ? [
+              {
+                url: n.agenda.url,
+                retrieved: now.toISOString(),
+                eventDate: n.eventDate,
+                scope:
+                  "תוכנית הכנס של גוף נוסף מאשרת את התאריך ואת המקום ומציגה את השאלות שנקבעו לדיון.",
+              },
+            ]
+          : []),
+        {
+          url: n.url,
+          published: issued.toISOString(),
+          eventDate: n.eventDate,
+          retrieved: now.toISOString(),
+          claimHash: version,
+          scope: n.sourceScope,
+        },
+        {
+          url: registry.find((r) => r.key === n.source)!.url,
+          retrieved: now.toISOString(),
+          published: issued.toISOString(),
+          scope: "ערוץ ההודעות של המוסד מאשר את הכותרת ואת מועד פרסום המקור.",
+        },
+      ];
+      await db.$transaction(async (tx) => {
+        await tx.$queryRaw`SELECT pg_advisory_xact_lock(648722)::text`;
+        if (
+          (
+            await tx.editorialSetting.findUnique({
+              where: { key: "auto-publish" },
+            })
+          )?.enabled === false ||
+          (await tx.publication.findUnique({ where: { slug: n.slug } })) ||
+          (await tx.publication.count({
+            where: {
+              channel: "news",
+              publishedAt: { gte: new Date(+now - day) },
+            },
+          })) >= 2
+        ) {
+          console.info(
+            "Education notice deferred",
+            n.slug,
+            "publisher paused, existing publication or daily limit",
+          );
+          return;
+        }
+        const claim = await tx.newsRecord.updateMany({
+          where: { key: item.key, status: "REVIEW_REQUIRED", eventAt: issued },
+          data: {
+            status: "PUBLISHED",
+            stages: [
+              "FETCHED",
+              "PRIMARY_ARTICLE_AND_FEED",
+              "FACTS_CHECKED",
+              "PUBLISHED",
+            ],
+            evidence,
+          },
+        });
+        if (!claim.count) return;
+        await tx.publication.create({
+          data: {
+            slug: n.slug,
+            title: n.title,
+            intro: n.intro,
+            channel: "news",
+            category: "enrichment",
+            sections: n.sections,
+            resource: n.resource,
+            origin: "מערכת KitaNews · בדיקת מקור אוטומטית",
+            status: "PUBLISHED",
+            version,
+            publishedAt: now,
+            evidence,
+          },
+        });
+        await tx.releaseEvidenceCheck.create({
+          data: {
+            slug: n.slug,
+            recordKey: item.key,
+            source: "notice-" + n.source,
+            releaseId: n.url,
+            tag: version,
+            eventAt: issued,
+            nextAt: new Date(+now + day),
+          },
+        });
+        await tx.radarRun.updateMany({
+          where: { slot: new Date(Math.floor(+now / 600000) * 600000) },
+          data: { published: { increment: 1 } },
+        });
       });
-    });
+    } catch (error) {
+      failures.push(error);
+      console.info(
+        "Education publisher check deferred",
+        n.slug,
+        error instanceof Error
+          ? error.message.slice(0, 120)
+          : "source unavailable",
+      );
+    }
   }
+  if (failures.length)
+    throw new AggregateError(
+      failures,
+      "One or more education notices require rechecking",
+    );
 }

@@ -1,0 +1,56 @@
+[
+  {
+    "url": "https://kitaalef.com/learn/school-enrolment-denominator",
+    "title": "האם שיעור רישום לבית הספר יכול לעבור מאה אחוזים?",
+    "status": 200,
+    "source": "https://data.worldbank.org/indicator/SE.PRM.ENRR?locations=IL"
+  },
+  {
+    "url": "https://kitaalef.com/learn/internet-survey-unit",
+    "title": "מה בעצם שאלו כשמדדו שימוש באינטרנט?",
+    "status": 200,
+    "source": "https://data.worldbank.org/indicator/IT.NET.USER.ZS?locations=IL"
+  },
+  {
+    "url": "https://kitaalef.com/learn/arable-land-count-once",
+    "title": "איך סופרים חלקת אדמה שמגדלים עליה פעמיים?",
+    "status": 200,
+    "source": "https://data.worldbank.org/indicator/AG.LND.ARBL.ZS?locations=IL"
+  },
+  {
+    "url": "https://kitaalef.com/worksheets/enrolment-register-pairs",
+    "title": "שתי רשימות רישום עם אותו שיעור",
+    "status": 200,
+    "source": "https://data.worldbank.org/indicator/SE.PRM.ENRR?locations=IL"
+  },
+  {
+    "url": "https://kitaalef.com/worksheets/education-data-caption",
+    "title": "עריכת כיתוב לתרשים על רישום ליסודי",
+    "status": 200,
+    "source": "https://data.worldbank.org/indicator/SE.PRM.ENRR?locations=IL"
+  },
+  {
+    "url": "https://kitaalef.com/worksheets/internet-survey-person-cards",
+    "title": "כרטיסי מקרה לסקר שימוש באינטרנט",
+    "status": 200,
+    "source": "https://data.worldbank.org/indicator/IT.NET.USER.ZS?locations=IL"
+  },
+  {
+    "url": "https://kitaalef.com/worksheets/internet-evidence-for-homework",
+    "title": "איזה מידע חסר לפני שנותנים שיעורים מקוונים?",
+    "status": 200,
+    "source": "https://data.worldbank.org/indicator/IT.NET.USER.ZS?locations=IL"
+  },
+  {
+    "url": "https://kitaalef.com/worksheets/field-register-deduplicate",
+    "title": "פנקס הזריעה והמפה: מוצאים ספירה כפולה",
+    "status": 200,
+    "source": "https://data.worldbank.org/indicator/AG.LND.ARBL.ZS?locations=IL"
+  },
+  {
+    "url": "https://kitaalef.com/worksheets/cropland-harvest-question",
+    "title": "האם מדד שטח יכול לנבא כמה ארגזים נקטפו?",
+    "status": 200,
+    "source": "https://data.worldbank.org/indicator/AG.LND.ARBL.ZS?locations=IL"
+  }
+]
