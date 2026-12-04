@@ -1,6 +1,7 @@
 import "server-only";
 
 import { trailIllustrations } from "./path-illustrations";
+import { findIndicatorSource } from "./indicator-source";
 import { printText } from "./print-text";
 import PDFDocument from "pdfkit";
 import { studioPrint } from "./studio-print";
@@ -47,6 +48,9 @@ export async function worksheetPDF(
     },
   );
   const font = path.join(process.cwd(), "assets/learning/DejaVuSans.ttf");
+  const source = findIndicatorSource(
+    canonicalPath?.replace(/^\/worksheets\//, "") ?? r.slug,
+  );
   function page(label: string) {
     pdf.addPage();
     pdf.font(font);
@@ -81,6 +85,25 @@ export async function worksheetPDF(
       width: 500,
       align: "right",
     });
+    if (source) {
+      pdf
+        .fontSize(9)
+        .fillColor("#342556")
+        .text(
+          source.issuer + " / World Bank WDI · " + source.code + " · Israel",
+          122,
+          732,
+          { lineBreak: false, link: source.url },
+        );
+      pdf
+        .fontSize(8)
+        .text(
+          "CC BY 4.0 · Rounded data; original teaching examples by KitaAlef",
+          122,
+          771,
+          { lineBreak: false, link: source.licenseUrl },
+        );
+    }
     pdf.image(qr, 48, 724, { width: 64 });
     pdf.fontSize(11).text("kitaalef.com", 122, 753, { lineBreak: false });
   }

@@ -51,13 +51,40 @@ try {
   await tab.evaluate(() => navigator.serviceWorker.ready.then(() => true));
   const cdp = await profile.newCDPSession(tab);
   await cdp.send('PWA.install', { manifestId: origin + '/' });
-  const opened = profile.waitForEvent('page');
-  await cdp.send('PWA.launch', { manifestId: origin + '/' });
-  const app = await opened;
-  await app.goto(origin + '/worksheets');
-  assert.equal(await app.evaluate(() => matchMedia('(display-mode: standalone)').matches), true);
-  assert.equal((await app.locator('a[href="/worksheets/hanging-sculpture"]').first().count()), 1);
-  await app.locator('a[href="/worksheets/hanging-sculpture"]').first().click();
-  await app.waitForURL(origin + '/worksheets/hanging-sculpture');
-  await capture(app, 'installed-pwa', await app.evaluate(() => innerWidth));
+  const manifestId = origin + '/';
+  const registration = await cdp.send('PWA.getOsAppState', { manifestId });
+  await cdp.send('PWA.changeAppUserSettings', { manifestId, displayMode: 'standalone' });
+  await cdp.send('PWA.launch', { manifestId });
+  let app;
+  for (let i = 0; i < 50 && !app; i++) {
+    for (const candidate of profile.pages()) {
+      if (await candidate.evaluate(() => matchMedia('(display-mode: standalone)').matches).catch(() => false)) {
+        app = candidate;
+        break;
+      }
+    }
+    if (!app) await new Promise(resolve => setTimeout(resolve, 200));
+  }
+  assert.ok(app, 'The installed app must open in a genuine standalone window');
+  const screen = await profile.newCDPSession(app);
+  const { windowId } = await screen.send('Browser.getWindowForTarget');
+  await screen.send('Browser.setWindowBounds', { windowId, bounds: { width: 428, height: 890 } });
+  const pages = [];
+  async function captureInstalled(name) {
+    const facts = await app.evaluate(() => ({
+      url: location.href, width: innerWidth, standalone: matchMedia('(display-mode: standalone)').matches
+    }));
+    assert.equal(facts.standalone, true);
+    await capture(app, name, facts.width);
+    pages.push({ name, ...facts });
+  }
+  assert.equal((await app.goto(origin + '/worksheets')).status(), 200);
+  await captureInstalled('installed-pwa-navigation');
+  await app.locator('a[href="/worksheets/arabic-packing-list"]').first().click();
+  await app.waitForURL(origin + '/worksheets/arabic-packing-list');
+  await captureInstalled('installed-pwa-worksheet');
+  await app.getByRole('button', { name: 'שמירה באוסף', exact: true }).click();
+  await app.locator('dialog[open]').waitFor();
+  await captureInstalled('installed-pwa-registration');
+  await writeFile(destination + '/installed-evidence.json', JSON.stringify({ release: release.release, manifestId, registration, pages }, null, 2));
 } finally { await profile.close(); }

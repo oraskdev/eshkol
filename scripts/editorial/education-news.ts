@@ -33,7 +33,15 @@ function attribute(node: string, key: string) {
     node,
   )?.[2];
 }
-export function noticeVersion(n: Notice, raw: string) {
+export function noticeVersion(
+  n: Notice,
+  raw: string,
+  diagnostic?: (reason: string) => void,
+) {
+  function hold(reason: string) {
+    diagnostic?.(reason);
+    return null;
+  }
   const canonical = raw
     .match(/<link\b[^>]+>/gi)
     ?.find((tag) => attribute(tag, "rel") === "canonical");
@@ -41,33 +49,36 @@ export function noticeVersion(n: Notice, raw: string) {
     .match(/<meta\b[^>]+>/gi)
     ?.find((tag) => attribute(tag, "property") === "article:published_time");
   const main = raw.match(/<main\b[^>]*>([^]*?)<\/main>/i)?.[1];
+  if (!main) return hold("primary page lacks article markup");
+  if (!canonical || attribute(canonical, "href") !== n.url)
+    return hold("canonical mismatch");
   if (
-    !main ||
-    !canonical ||
-    attribute(canonical, "href") !== n.url ||
     !published ||
     Date.parse(attribute(published, "content") ?? "") !==
       Date.parse(n.announcedAt)
   )
-    return null;
+    return hold("published timestamp mismatch");
   if (
-    plain(main.match(/<h1\b[^>]*>([^]*?)<\/h1>/i)?.[1] ?? "") !==
-      n.sourceTitle ||
-    !n.markers.every((m) => plain(main).includes(m))
+    plain(main.match(/<h1\b[^>]*>([^]*?)<\/h1>/i)?.[1] ?? "") !== n.sourceTitle
   )
-    return null;
+    return hold("headline mismatch");
+  for (const [i, marker] of n.markers.entries())
+    if (!plain(main).includes(marker))
+      return hold("factual marker " + (i + 1) + " differs");
   const hashes = new Set(
     Array.from(main.matchAll(/<p\b[^>]*>([^]*?)<\/p>/gi), (p) =>
       digest(plain(p[1])),
     ),
   );
+  for (const [i, hash] of n.verifiedParagraphHashes.entries())
+    if (!hashes.has(hash))
+      return hold("verified paragraph " + (i + 1) + " changed");
   if (
-    !n.verifiedParagraphHashes.every((h) => hashes.has(h)) ||
     /התערוכה (?:בוטלה|נדחתה)|אירוע הפתיחה (?:בוטל|נדחה)|הגלריה סגורה|האירוע מבוטל/.test(
       plain(main),
     )
   )
-    return null;
+    return hold("publisher cancellation or postponement");
   return digest(
     JSON.stringify([
       n.verifiedParagraphHashes,
@@ -120,7 +131,13 @@ export async function checkNotice(url: string) {
   )
     throw Error("Publisher permissions require review");
   const raw = await retrieve(url);
-  return raw && noticeVersion(notice, raw);
+  if (!raw) {
+    console.info("Education notice source", notice.slug, "article unavailable");
+    return null;
+  }
+  return noticeVersion(notice, raw, (reason) =>
+    console.info("Education notice source", notice.slug, reason),
+  );
 }
 export async function publishEducationNotices(
   db: PrismaClient,

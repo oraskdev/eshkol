@@ -114,7 +114,7 @@ function lessonTask(r: Resource): Task {
     key: "authored-create-" + r.slug,
     kind: "create",
     title: r.title,
-    category: r.band === "גן" ? "kindergarten" : "teachers",
+    category: r.band.startsWith("גן") ? "kindergarten" : "teachers",
     lesson: r.slug,
     brief: JSON.stringify({
       topic: r.title,
@@ -243,12 +243,39 @@ export async function guideCycle(db: PrismaClient) {
   const retryable = new Set(
     charged.filter((r) => r._count._all < 3).map((r) => r.task),
   );
+  const repairCandidates = expansions
+    .filter((t) => {
+      const receipt = handled.get(t.key);
+      return (
+        receipt?.state === "HOLD" &&
+        /Short guide body|Short or repetitive paragraph|Revise after independent review|Passage substantially overlaps|too_small|too_big/.test(
+          receipt.reason,
+        )
+      );
+    })
+    .map((t) => t.key);
+  const revisions = repairCandidates.length
+    ? await db.editorialCharge.groupBy({
+        by: ["task"],
+        where: {
+          task: { in: repairCandidates },
+          stage: "author-revision",
+          result: "METERED",
+        },
+        _count: { _all: true },
+      })
+    : [];
+  const revisionCount = new Map(revisions.map((r) => [r.task, r._count._all]));
+  const recover = new Set(
+    repairCandidates.filter((key) => (revisionCount.get(key) ?? 0) < 2),
+  );
   const task = queue.find((t) => {
     const h = handled.get(t.key);
     return (
       !h ||
       h.state === "REVISE" ||
       retryable.has(t.key) ||
+      recover.has(t.key) ||
       (h.state === "RUNNING" && +h.assessedAt < Date.now() - holdTime)
     );
   });
@@ -293,7 +320,7 @@ export async function guideCycle(db: PrismaClient) {
     const raw = await writeJson(
       db,
       task.key,
-      "author",
+      recover.has(task.key) ? "author-revision" : "author",
       authorInstructions,
       evidence,
       4200,
