@@ -1,5 +1,8 @@
 import { Hub, hubMeta } from "@/components/learning/Hub";
-export const metadata = hubMeta("worksheets");
+export async function generateMetadata({searchParams}: {searchParams: Promise<Record<string,string>>}) {
+  const base = hubMeta("worksheets");
+  return Object.values(await searchParams).some(Boolean) ? {...base, robots: {index:false,follow:true}} : base;
+}
 export default async function Page({
   searchParams,
 }: {

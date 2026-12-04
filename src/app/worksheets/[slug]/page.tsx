@@ -7,7 +7,7 @@ import { trailIllustrations } from "@/lib/learning/path-illustrations";
 import Link from "next/link";
 import { notFound } from "next/navigation";
 import { allWorksheets } from "@/lib/learning/worksheet-catalog";
-import { publicMetadata } from "@/lib/public-site";
+import { SITE, publicMetadata } from "@/lib/public-site";
 import { SiteFrame } from "@/components/marketing/SiteFrame";
 import { ResourceActions } from "@/components/learning/ResourceActions";
 import { prisma } from "@/lib/db";
@@ -40,6 +40,12 @@ export default async function Page({ params }: Props) {
   return (
     <SiteFrame>
       <article className="library resource-page">
+        <script type="application/ld+json" dangerouslySetInnerHTML={{__html: JSON.stringify({
+          "@context": "https://schema.org", "@type": "LearningResource",
+          name: w.title, description: w.intro, url: SITE + "/worksheets/" + w.slug,
+          educationalLevel: w.band, learningResourceType: "דף עבודה", inLanguage: "he",
+          ...(w.subjects && {teaches: w.subjects})
+        }).replace(/</g, "\\u003c")}} />
         <nav aria-label="נתיב ניווט">
           <Link href="/">בית</Link> / <Link href="/worksheets">דפי עבודה</Link>
         </nav>
@@ -114,10 +120,11 @@ export default async function Page({ params }: Props) {
               <figcaption>מסלול 1 מתוך דף העבודה</figcaption>
             </figure>
           )}
-          <blockquote style={code.length ? { whiteSpace: "pre-wrap" } : undefined}>{w.preview}</blockquote>
+          {w.stages && <ol className="worksheet-stages">{w.stages.map((stage,i) => <li key={stage.level} id={"stage-"+(i+1)}>{stage.prompt}</li>)}</ol>}
+          {!w.stages && <blockquote style={code.length ? { whiteSpace: "pre-wrap" } : undefined}>{w.preview}</blockquote>}
         </section>
         <p>
-          שני עמודי A4 · שלוש משימות ועמוד פתרונות עם נימוקים · יצירה מקורית של
+          שני עמודי A4 · {w.stages ? "ארבע משימות מדורגות" : "שלוש משימות"} ועמוד פתרונות עם נימוקים · יצירה מקורית של
           KitaAlef
         </p>
         <p>
@@ -150,7 +157,7 @@ export default async function Page({ params }: Props) {
             </Link>
           </p>
         )}
-        <Link href={"/learn/" + w.topic}>להסבר ולתרגול בנושא ←</Link>
+        <Link href={w.relatedPath ?? "/learn/" + w.topic}>להסבר ולתרגול בנושא ←</Link>
       </article>
     </SiteFrame>
   );

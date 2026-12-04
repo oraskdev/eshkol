@@ -13,6 +13,7 @@ export const SITE = "https://kitaalef.com";
 export const SALES = "Sales@kitaalef.com";
 export const OPERATOR = "כיתה אלף קום";
 export const PUBLIC_PATHS = [
+  "/worksheets/collections/grade-1/english",
   ...studioItems.map((s) => "/studio/" + s.slug),
   ...calendars.map((c) => "/calendars/" + c.slug),
   ...instruments.map((t) => "/tools/" + t.slug),

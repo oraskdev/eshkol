@@ -2,7 +2,7 @@ import { ToolDirectory } from "./ToolDirectory";
 import { calendars } from "@/lib/learning/calendar-collections";
 import { instruments } from "@/lib/learning/tool-catalog";
 import { puzzleIndex } from "@/lib/learning/puzzle-index";
-import { allWorksheets } from "@/lib/learning/worksheet-catalog";
+import { WorksheetFinder } from "./WorksheetFinder";
 import { grades, matchesLearningBand, normalizeSearch } from "@/lib/learning/search";
 import Link from "next/link";
 import {
@@ -210,62 +210,7 @@ export function Catalog({
     );
   }
   if (center === "calendars") return <Calendars institution={institution} />;
-  if (center === "worksheets") {
-    const matches = allWorksheets().filter(
-      (w) =>
-        matchesLearningBand(w.band, band) &&
-        (!level || w.level === level) &&
-        normalizeSearch(
-          [w.title, w.intro, w.method, w.band].join(" "),
-        ).includes(normalizeSearch(q)),
-    );
-    return (
-      <>
-        <form action="/worksheets" className="library-filter">
-          <label>
-            חיפוש בדפים
-            <input id="catalog-search" name="q" defaultValue={q} />
-          </label>
-          <label>
-            שכבת גיל
-            <select name="band" defaultValue={band}>
-              <option value="">כל הגילים</option>
-              {[...new Set(allWorksheets().map((w) => w.band))].map((b) => (
-                <option key={b}>{b}</option>
-              ))}
-            </select>
-          </label>
-          <label>
-            קושי
-            <select name="level" defaultValue={level}>
-              <option value="">כל הרמות</option>
-              {["בסיס", "יישום", "העמקה"].map((l) => (
-                <option key={l}>{l}</option>
-              ))}
-            </select>
-          </label>
-          <button>הצגת דפים</button>
-        </form>
-        <div className="resource-grid">
-          {matches.map((w) => (
-            <Link key={w.slug} href={"/worksheets/" + w.slug}>
-              <small>
-                {w.band} · {w.level}
-              </small>
-              <strong>{w.title}</strong>
-              <p>{w.intro}</p>
-            </Link>
-          ))}
-        </div>
-        {!matches.length && (
-          <p>
-            לא נמצאו דפים מתאימים. <Link href="/worksheets">איפוס מסננים</Link>
-          </p>
-        )}
-        <Link href="/learn">לכל יחידות הלמידה והתרגול</Link>
-      </>
-    );
-  }
+  if (center === "worksheets") return <WorksheetFinder selection={{band, subject, level, q}} />;
   if (center === "games")
     return (
       <div className="resource-grid">
