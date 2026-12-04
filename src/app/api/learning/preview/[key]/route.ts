@@ -33,7 +33,7 @@ export async function GET(request: Request, { params }: { params: Promise<{ key:
   const { key } = await params;
   if (!/^[a-z0-9-]{1,150}$/.test(key) || new URL(request.url).search)
     return new Response(null, { status: 404 });
-  const { resource, sheet, article, exercises } = await publicPrint(key);
+  const { resource, canonicalPath, article, exercises } = await publicPrint(key);
   const studio = findStudio(key);
   if (!resource && !studio) return new Response(null, { status: 404 });
   const version = key + ":" + (article?.updatedAt.toISOString() ?? "");
@@ -44,7 +44,7 @@ export async function GET(request: Request, { params }: { params: Promise<{ key:
       if (pending.size >= 6) return new Response(null, { status: 503, headers: { "Retry-After": "2", "Cache-Control": "no-store" } });
       const pdf = studio
         ? worksheetPDF({ slug: key, title: studio.title, intro: studio.intro, subject: "", example: studio.preview, centers: [], band: studio.audience }, undefined, undefined, "/studio/" + studio.slug, { slug: studio.slug, theme: "garden" })
-        : worksheetPDF(resource!, article ? { ...article, sections: sectionsOf(article.sections) } : undefined, exercises, sheet ? "/worksheets/" + sheet.slug : undefined);
+        : worksheetPDF(resource!, article ? { ...article, sections: sectionsOf(article.sections) } : undefined, exercises, canonicalPath);
       job = pdf.then(firstPage).then((result) => {
         if (thumbs.size >= 128) thumbs.delete(thumbs.keys().next().value!);
         thumbs.set(version, result);

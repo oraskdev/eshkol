@@ -50,6 +50,7 @@ export function sitemapGroup(path: string) {
     return "magazine";
   if (path === "/learn" || path.startsWith("/learn/")) return "learning";
   if (path.startsWith("/calendars/")) return "calendar";
+  if (path === "/coloring" || path.startsWith("/coloring/")) return "kindergarten";
   if (path.startsWith("/studio/")) return "teachers";
   if (path.startsWith("/tools/")) return "tools";
   if (

@@ -18,6 +18,7 @@ export async function generateMetadata({ params }: Props) {
 export default async function ActivityGuide({ params }: Props) {
   const guide = findGuide((await params).slug);
   if (!guide) notFound();
+  const playable = ["first-grade-app","sixth-grade-graduation-quiz"].includes(guide.slug);
   const nextGuide = guides[(guides.indexOf(guide) + 1) % guides.length];
   const url = SITE + guidePath(guide);
   const breadcrumbs = { "@context": "https://schema.org", "@type": "BreadcrumbList",
@@ -32,6 +33,7 @@ export default async function ActivityGuide({ params }: Props) {
     <Link href="/class-committee-ideas">לכל הרעיונות לוועד הכיתה</Link>
     <h1>{guide.title}</h1><p className="market-lead">{guide.description}</p>
     <figure className="public-sample" style={{ margin: 0 }}><img className="guide-cover" src={coverPath(guide)} width="1200" height="630" alt={guide.sample + " — " + guide.cover} /></figure>
+    {playable && <ResourceActions slug={guide.slug} title={guide.occasion} available={["play","share"]} openingBoard={guide.slug === "first-grade-app" ? "שישה קלפים הפוכים · מצאו שלושה זוגות." : "בחרו תשובה בכל שאלה כדי להתקדם בחידון."} />}
     {guide.steps.map((step) => <section key={step.title}><h2>{step.title}</h2><p>{step.text}</p>
 
     </section>)}
@@ -40,7 +42,7 @@ export default async function ActivityGuide({ params }: Props) {
     <section><h2>מתאים גם לכיתה שלכם?</h2>
       <p>ספרו לנו מה אתם מתכננים. נחזור עם רעיון, הצעת מחיר ופירוט של מה שנצטרך מהוועד ומהצוות.</p>
       <Link className="market-button" href={`/custom-apps?activity=${guide.slug}#contact`}>{guide.cta} ←</Link>
-      <ResourceActions slug={guide.slug} title={guide.occasion} available={["first-grade-app","sixth-grade-graduation-quiz"].includes(guide.slug)?["play","share"]:["share"]}/>
+      {!playable && <ResourceActions slug={guide.slug} title={guide.occasion} available={["share"]}/>}
     </section>
     <aside><h2>עוד רעיון לכיתה</h2><Link className="market-textlink" href={guidePath(nextGuide)}>{nextGuide.title} ←</Link></aside>
   </article></SiteFrame>;

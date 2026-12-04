@@ -1,3 +1,6 @@
+import { arithmeticCards } from "./arithmetic-cards";
+import { findColoring } from "./coloring";
+import { drawColoring } from "./coloring-pdf";
 import "server-only";
 
 import { findTeachingSource } from "./teaching-source";
@@ -29,7 +32,7 @@ export async function worksheetPDF(
 ): Promise<Buffer> {
   const pdf = new PDFDocument({
     size: "A4",
-    margin: 48,
+    margins: { top: 48, right: 48, bottom: 136, left: 48 },
     autoFirstPage: false,
     bufferPages: true,
     info: { Title: r.title, Author: "KitaAlef" },
@@ -170,6 +173,12 @@ export async function worksheetPDF(
     pdf.image(qr, 46, 721, { width: 72 });
     pdf.fontSize(11).text("kitaalef.com", 122, 753, { lineBreak: false });
   }
+  const coloring = findColoring(r.slug);
+  if (coloring) {
+    page("דף צביעה לגן");
+    await drawColoring(pdf, coloring);
+    return finish();
+  }
   if (studio) {
     studioPrint(pdf, page, studio.slug, studio.theme);
     return finish();
@@ -186,6 +195,18 @@ export async function worksheetPDF(
         align: "right",
       });
       nextRow = pdf.y + 20;
+    }
+    const cards = arithmeticCards[canonicalPath?.replace(/^\/worksheets\//, "") ?? ""];
+    if (cards) {
+      const gap = 5;
+      const width = (494 - (cards.cells.length - 1) * gap) / cards.cells.length;
+      cards.cells.forEach((value, index) => {
+        const x = 48 + index * (width + gap);
+        pdf.roundedRect(x, nextRow, width, 44, 6).lineWidth(1).stroke("#737e90");
+        pdf.fillColor("#152441").fontSize(24).text(value, x, nextRow + 6, { width, align: "center", lineBreak: false });
+      });
+      printText(pdf.fontSize(11), cards.label, 48, nextRow + 51, { width: 494, align: "right" });
+      nextRow = pdf.y + 14;
     }
     const table = worksheetTable(
       canonicalPath?.replace(/^\/worksheets\//, "") ?? "",

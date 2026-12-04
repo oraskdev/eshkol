@@ -1,4 +1,4 @@
-"""Reconcile every selectable worksheet combination with distinct canonical production URLs."""
+"""Verify age-matched, source-backed coverage against distinct canonical worksheet URLs."""
 import argparse
 from collections import Counter
 from datetime import datetime, timezone
@@ -43,20 +43,40 @@ def reconcile(origin):
     sitemap = ET.fromstring(read(origin, "/sitemaps/worksheets.xml"))
     sitemap_slugs = {e.text.rsplit("/", 1)[1] for e in sitemap.findall(".//{*}loc") if re.fullmatch(re.escape(SITE) + r"/worksheets/[a-z0-9-]+", e.text)}
     assert sitemap_slugs == slugs, f"Worksheet catalogue differs from sitemap by {slugs ^ sitemap_slugs}"
-    bands, subjects, levels = [[""] + inventory[key] for key in ("bands", "subjects", "levels")]
+    assert inventory["coveragePolicy"] == "age-matched-source-v1"
+    eligible = inventory["eligibleSubjectsByBand"]
+    levels = inventory["levels"]
+    assert levels and all(levels) and len(set(levels)) == len(levels)
     counts = Counter()
     for row in rows:
-        for band in bands:
+        for band, subjects in eligible.items():
             if age_matches(row["band"], band):
-                for subject in {"", *row["subjects"]}:
+                for subject in set(subjects).intersection(row["subjects"]):
                     for level in {"", *row["levels"]}:
                         counts[band, subject, level] += 1
-    cells = [[b,s,l,counts[b,s,l]] for b in bands for s in subjects for l in levels]
-    passed = sum(c[3] >= 10 for c in cells)
-    return {"checkedUTC":datetime.now(timezone.utc).isoformat(),"origin":origin,"target":10,
-            "uniqueWorksheets":len(slugs),"total":len(cells),"passed":passed,"below":len(cells)-passed,
-            "empty":sum(c[3]==0 for c in cells),"fields":["band","subject","level","uniqueWorksheets"],
-            "bands":bands,"subjects":subjects,"levels":levels,"cells":cells}
+    cells = [[band, subject, level, counts[band, subject, level]]
+             for band, subjects in eligible.items() for subject in subjects for level in levels]
+    all_levels = [[band, subject, counts[band, subject, ""]]
+                  for band, subjects in eligible.items() for subject in subjects]
+    passed = sum(cell[3] >= inventory["minimum"] for cell in cells)
+    empty = sum(cell[3] == 0 for cell in cells)
+    assert len(all_levels) == inventory["eligiblePairCount"]
+    assert inventory["eligibleCoverage"] == {
+        "total": len(cells), "satisfied": passed, "remaining": len(cells) - passed, "empty": empty,
+    }, "Independent reconciliation disagrees with the published eligibility summary"
+    return {
+        "checkedUTC": datetime.now(timezone.utc).isoformat(), "origin": origin,
+        "policy": inventory["coveragePolicy"], "target": inventory["minimum"],
+        "uniqueWorksheets": len(slugs), "total": len(cells), "passed": passed,
+        "below": len(cells) - passed, "empty": empty,
+        "bands": list(eligible), "subjects": inventory["subjects"], "levels": levels,
+        "eligiblePairCount": len(all_levels), "eligibleSubjectsByBand": eligible,
+        "fields": ["band", "subject", "level", "uniqueWorksheets"], "cells": cells,
+        "allLevelsFields": ["band", "subject", "uniqueWorksheets"], "allLevels": all_levels,
+        "curriculumReviewByBand": {
+            band: sorted(set(inventory["subjects"]) - set(subjects)) for band, subjects in eligible.items()
+        },
+    }
 
 
 if __name__ == "__main__":

@@ -1,3 +1,4 @@
+import { isolateMath } from "@/lib/learning/math-direction";
 import { WorksheetPeek } from "./WorksheetPeek";
 import Link from "next/link";
 import { WorksheetAgeSubject } from "./WorksheetAgeSubject";
@@ -75,6 +76,8 @@ export function WorksheetFinder({ selection }: { selection: Selection }) {
         </div>
       </form>
       <aside className="sheet-collection">
+        {(!band || band.startsWith("גן")) && <Link href="/coloring">דפי צביעה לגן ←</Link>}
+        {(!band || band === "א") && <Link href={"/worksheets?band="+encodeURIComponent("א")+"&subject="+encodeURIComponent("חשבון")}>חשבון לכיתה א׳ · תרגילים עם מספרים ←</Link>}
         <Link href={gradeOneEnglish}>
           אנגלית לכיתה א׳ · עשרה דפים שאפשר להתחיל איתם ←
         </Link>
@@ -114,7 +117,7 @@ export function WorksheetFinder({ selection }: { selection: Selection }) {
             </small>
             <strong>{w.title}</strong>
             <p>{w.intro}</p>
-            <span className="worksheet-card-sample"><span dir="ltr" className="worksheet-mini-brand">KitaAlef</span><span>{w.sample}</span></span>
+            <span className="worksheet-card-sample"><span dir="ltr" className="worksheet-mini-brand">KitaAlef</span><span>{isolateMath(w.sample)}</span></span>
             <small>
               {w.levels.length > 1 ? "ארבע רמות תרגול" : w.levels[0]}
             </small>

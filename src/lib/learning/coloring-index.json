@@ -1,0 +1,2802 @@
+[
+  {
+    "slug": "hanukkiah",
+    "name": "חנוכייה",
+    "category": "חגים ומקומות",
+    "code": "HANUKKIAH",
+    "author": "KitaAlef"
+  },
+  {
+    "slug": "dreidel",
+    "name": "סביבון",
+    "category": "חגים ומקומות",
+    "code": "DREIDEL",
+    "author": "KitaAlef"
+  },
+  {
+    "slug": "unicorn",
+    "name": "חד קרן",
+    "category": "בעלי חיים",
+    "code": "1F984",
+    "author": "Sofie Ascherl"
+  },
+  {
+    "slug": "t-rex",
+    "name": "טי-רקס",
+    "category": "בעלי חיים",
+    "code": "1F996",
+    "author": "Selina Bauder"
+  },
+  {
+    "slug": "sauropod",
+    "name": "סרופוד",
+    "category": "בעלי חיים",
+    "code": "1F995",
+    "author": "Selina Bauder"
+  },
+  {
+    "slug": "butterfly",
+    "name": "פרפר",
+    "category": "בעלי חיים",
+    "code": "1F98B",
+    "author": "Robert Winslow"
+  },
+  {
+    "slug": "lady-beetle",
+    "name": "פרת משה רבנו",
+    "category": "בעלי חיים",
+    "code": "1F41E",
+    "author": "Liz Bravo"
+  },
+  {
+    "slug": "honeybee",
+    "name": "דבורה",
+    "category": "בעלי חיים",
+    "code": "1F41D",
+    "author": "Selina Bauder"
+  },
+  {
+    "slug": "turtle",
+    "name": "צב",
+    "category": "בעלי חיים",
+    "code": "1F422",
+    "author": "Robert Winslow"
+  },
+  {
+    "slug": "octopus",
+    "name": "תמנון",
+    "category": "בעלי חיים",
+    "code": "1F419",
+    "author": "Selina Bauder"
+  },
+  {
+    "slug": "dolphin",
+    "name": "דולפין",
+    "category": "בעלי חיים",
+    "code": "1F42C",
+    "author": "Kris Kowal"
+  },
+  {
+    "slug": "whale",
+    "name": "לוויתן",
+    "category": "בעלי חיים",
+    "code": "1F40B",
+    "author": "Kris Kowal"
+  },
+  {
+    "slug": "dove",
+    "name": "יונה",
+    "category": "בעלי חיים",
+    "code": "1F54A",
+    "author": "Selina Bauder"
+  },
+  {
+    "slug": "duck",
+    "name": "ברווז",
+    "category": "בעלי חיים",
+    "code": "1F986",
+    "author": "Selina Bauder"
+  },
+  {
+    "slug": "flamingo",
+    "name": "פלמינגו",
+    "category": "בעלי חיים",
+    "code": "1F9A9",
+    "author": "Mariella Steeb"
+  },
+  {
+    "slug": "hedgehog",
+    "name": "קיפוד",
+    "category": "בעלי חיים",
+    "code": "1F994",
+    "author": "Sofie Ascherl"
+  },
+  {
+    "slug": "giraffe",
+    "name": "ג׳ירף",
+    "category": "בעלי חיים",
+    "code": "1F992",
+    "author": "Sofie Ascherl"
+  },
+  {
+    "slug": "elephant",
+    "name": "פיל",
+    "category": "בעלי חיים",
+    "code": "1F418",
+    "author": "Sofie Ascherl"
+  },
+  {
+    "slug": "penguin",
+    "name": "פינגווין",
+    "category": "בעלי חיים",
+    "code": "1F427",
+    "author": "Selina Bauder"
+  },
+  {
+    "slug": "owl",
+    "name": "ינשוף",
+    "category": "בעלי חיים",
+    "code": "1F989",
+    "author": "Selina Bauder"
+  },
+  {
+    "slug": "horse",
+    "name": "סוס",
+    "category": "בעלי חיים",
+    "code": "1F40E",
+    "author": "Sofie Ascherl"
+  },
+  {
+    "slug": "rabbit",
+    "name": "ארנב",
+    "category": "בעלי חיים",
+    "code": "1F407",
+    "author": "Sofie Ascherl"
+  },
+  {
+    "slug": "dog",
+    "name": "כלב",
+    "category": "בעלי חיים",
+    "code": "1F415",
+    "author": "Sofie Ascherl"
+  },
+  {
+    "slug": "cat",
+    "name": "חתול",
+    "category": "בעלי חיים",
+    "code": "1F408",
+    "author": "Sofie Ascherl"
+  },
+  {
+    "slug": "lion",
+    "name": "אריה",
+    "category": "בעלי חיים",
+    "code": "1F981",
+    "author": "Sofie Ascherl"
+  },
+  {
+    "slug": "fox",
+    "name": "שועל",
+    "category": "בעלי חיים",
+    "code": "1F98A",
+    "author": "Sofie Ascherl"
+  },
+  {
+    "slug": "koala",
+    "name": "קואלה",
+    "category": "בעלי חיים",
+    "code": "1F428",
+    "author": "Sofie Ascherl"
+  },
+  {
+    "slug": "kangaroo",
+    "name": "קנגורו",
+    "category": "בעלי חיים",
+    "code": "1F998",
+    "author": "Laura Schießer"
+  },
+  {
+    "slug": "panda",
+    "name": "פנדה",
+    "category": "בעלי חיים",
+    "code": "1F43C",
+    "author": "Sofie Ascherl"
+  },
+  {
+    "slug": "peacock",
+    "name": "טווס",
+    "category": "בעלי חיים",
+    "code": "1F99A",
+    "author": "Laura Schießer"
+  },
+  {
+    "slug": "monkey-face",
+    "name": "פני קוף",
+    "category": "בעלי חיים",
+    "code": "1F435",
+    "author": "Sofie Ascherl"
+  },
+  {
+    "slug": "monkey",
+    "name": "קוף",
+    "category": "בעלי חיים",
+    "code": "1F412",
+    "author": "Sofie Ascherl"
+  },
+  {
+    "slug": "gorilla",
+    "name": "גורילה",
+    "category": "בעלי חיים",
+    "code": "1F98D",
+    "author": "Sofie Ascherl"
+  },
+  {
+    "slug": "orangutan",
+    "name": "אורנגאוטן",
+    "category": "בעלי חיים",
+    "code": "1F9A7",
+    "author": "Yasmin Abdullahi"
+  },
+  {
+    "slug": "dog-face",
+    "name": "פני כלב",
+    "category": "בעלי חיים",
+    "code": "1F436",
+    "author": "Sofie Ascherl"
+  },
+  {
+    "slug": "guide-dog",
+    "name": "כלב נחייה",
+    "category": "בעלי חיים",
+    "code": "1F9AE",
+    "author": "Yasmin Abdullahi"
+  },
+  {
+    "slug": "service-dog",
+    "name": "כלב שירות",
+    "category": "בעלי חיים",
+    "code": "1F415-200D-1F9BA",
+    "author": "Yasmin Abdullahi"
+  },
+  {
+    "slug": "poodle",
+    "name": "פודל",
+    "category": "בעלי חיים",
+    "code": "1F429",
+    "author": "Anne Frauendorf"
+  },
+  {
+    "slug": "wolf",
+    "name": "זאב",
+    "category": "בעלי חיים",
+    "code": "1F43A",
+    "author": "Sofie Ascherl"
+  },
+  {
+    "slug": "raccoon",
+    "name": "רקון",
+    "category": "בעלי חיים",
+    "code": "1F99D",
+    "author": "Laura Schießer"
+  },
+  {
+    "slug": "cat-face",
+    "name": "פני חתול",
+    "category": "בעלי חיים",
+    "code": "1F431",
+    "author": "Sofie Ascherl"
+  },
+  {
+    "slug": "black-cat",
+    "name": "חתול שחור",
+    "category": "בעלי חיים",
+    "code": "1F408-200D-2B1B",
+    "author": "Sofie Ascherl"
+  },
+  {
+    "slug": "tiger-face",
+    "name": "פני טיגריס",
+    "category": "בעלי חיים",
+    "code": "1F42F",
+    "author": "Sofie Ascherl"
+  },
+  {
+    "slug": "tiger",
+    "name": "טיגריס",
+    "category": "בעלי חיים",
+    "code": "1F405",
+    "author": "Sofie Ascherl"
+  },
+  {
+    "slug": "leopard",
+    "name": "נמר",
+    "category": "בעלי חיים",
+    "code": "1F406",
+    "author": "Sofie Ascherl"
+  },
+  {
+    "slug": "horse-face",
+    "name": "פני סוס",
+    "category": "בעלי חיים",
+    "code": "1F434",
+    "author": "Sofie Ascherl"
+  },
+  {
+    "slug": "moose",
+    "name": "אייל קורא",
+    "category": "בעלי חיים",
+    "code": "1FACE",
+    "author": "Linda Hartmann"
+  },
+  {
+    "slug": "donkey",
+    "name": "חמור",
+    "category": "בעלי חיים",
+    "code": "1FACF",
+    "author": "Charlotte Beha"
+  },
+  {
+    "slug": "zebra",
+    "name": "זברה",
+    "category": "בעלי חיים",
+    "code": "1F993",
+    "author": "Sofie Ascherl"
+  },
+  {
+    "slug": "deer",
+    "name": "אייל",
+    "category": "בעלי חיים",
+    "code": "1F98C",
+    "author": "Sofie Ascherl"
+  },
+  {
+    "slug": "bison",
+    "name": "ביזון",
+    "category": "בעלי חיים",
+    "code": "1F9AC",
+    "author": "Liz Bravo"
+  },
+  {
+    "slug": "cow-face",
+    "name": "פני פרה",
+    "category": "בעלי חיים",
+    "code": "1F42E",
+    "author": "Sofie Ascherl"
+  },
+  {
+    "slug": "ox",
+    "name": "שור",
+    "category": "בעלי חיים",
+    "code": "1F402",
+    "author": "Sofie Ascherl"
+  },
+  {
+    "slug": "water-buffalo",
+    "name": "תאו המים",
+    "category": "בעלי חיים",
+    "code": "1F403",
+    "author": "Sofie Ascherl"
+  },
+  {
+    "slug": "cow",
+    "name": "פרה",
+    "category": "בעלי חיים",
+    "code": "1F404",
+    "author": "Sofie Ascherl"
+  },
+  {
+    "slug": "pig-face",
+    "name": "פני חזיר",
+    "category": "בעלי חיים",
+    "code": "1F437",
+    "author": "Sofie Ascherl"
+  },
+  {
+    "slug": "pig",
+    "name": "חזיר",
+    "category": "בעלי חיים",
+    "code": "1F416",
+    "author": "Sofie Ascherl"
+  },
+  {
+    "slug": "boar",
+    "name": "חזיר בר",
+    "category": "בעלי חיים",
+    "code": "1F417",
+    "author": "Sofie Ascherl"
+  },
+  {
+    "slug": "pig-nose",
+    "name": "אף חזיר",
+    "category": "בעלי חיים",
+    "code": "1F43D",
+    "author": "Sofie Ascherl"
+  },
+  {
+    "slug": "ram",
+    "name": "אַיִל",
+    "category": "בעלי חיים",
+    "code": "1F40F",
+    "author": "Sofie Ascherl"
+  },
+  {
+    "slug": "ewe",
+    "name": "כבשה",
+    "category": "בעלי חיים",
+    "code": "1F411",
+    "author": "Sofie Ascherl"
+  },
+  {
+    "slug": "goat",
+    "name": "תיש",
+    "category": "בעלי חיים",
+    "code": "1F410",
+    "author": "Sofie Ascherl"
+  },
+  {
+    "slug": "camel",
+    "name": "גמל",
+    "category": "בעלי חיים",
+    "code": "1F42A",
+    "author": "Sofie Ascherl"
+  },
+  {
+    "slug": "two-hump-camel",
+    "name": "גמל דו-דבשתי",
+    "category": "בעלי חיים",
+    "code": "1F42B",
+    "author": "Sofie Ascherl"
+  },
+  {
+    "slug": "llama",
+    "name": "למה",
+    "category": "בעלי חיים",
+    "code": "1F999",
+    "author": "Carlin MacKenzie"
+  },
+  {
+    "slug": "mammoth",
+    "name": "ממותה",
+    "category": "בעלי חיים",
+    "code": "1F9A3",
+    "author": "Liz Bravo"
+  },
+  {
+    "slug": "rhinoceros",
+    "name": "קרנף",
+    "category": "בעלי חיים",
+    "code": "1F98F",
+    "author": "Sofie Ascherl"
+  },
+  {
+    "slug": "hippopotamus",
+    "name": "היפופוטם",
+    "category": "בעלי חיים",
+    "code": "1F99B",
+    "author": "Laura Schießer"
+  },
+  {
+    "slug": "mouse-face",
+    "name": "פני עכבר",
+    "category": "בעלי חיים",
+    "code": "1F42D",
+    "author": "Sofie Ascherl"
+  },
+  {
+    "slug": "mouse",
+    "name": "עכבר",
+    "category": "בעלי חיים",
+    "code": "1F401",
+    "author": "Sofie Ascherl"
+  },
+  {
+    "slug": "rat",
+    "name": "חולדה",
+    "category": "בעלי חיים",
+    "code": "1F400",
+    "author": "Sofie Ascherl"
+  },
+  {
+    "slug": "hamster",
+    "name": "אוגר",
+    "category": "בעלי חיים",
+    "code": "1F439",
+    "author": "Sofie Ascherl"
+  },
+  {
+    "slug": "rabbit-face",
+    "name": "פני ארנב",
+    "category": "בעלי חיים",
+    "code": "1F430",
+    "author": "Sofie Ascherl"
+  },
+  {
+    "slug": "chipmunk",
+    "name": "סנאי",
+    "category": "בעלי חיים",
+    "code": "1F43F",
+    "author": "Sofie Ascherl"
+  },
+  {
+    "slug": "beaver",
+    "name": "בונה",
+    "category": "בעלי חיים",
+    "code": "1F9AB",
+    "author": "Liz Bravo"
+  },
+  {
+    "slug": "bat",
+    "name": "עטלף",
+    "category": "בעלי חיים",
+    "code": "1F987",
+    "author": "Sofie Ascherl"
+  },
+  {
+    "slug": "bear",
+    "name": "דוב",
+    "category": "בעלי חיים",
+    "code": "1F43B",
+    "author": "Sofie Ascherl"
+  },
+  {
+    "slug": "polar-bear",
+    "name": "דוב קוטב",
+    "category": "בעלי חיים",
+    "code": "1F43B-200D-2744-FE0F",
+    "author": "Sina Grund"
+  },
+  {
+    "slug": "sloth",
+    "name": "עצלן",
+    "category": "בעלי חיים",
+    "code": "1F9A5",
+    "author": "Yasmin Abdullahi"
+  },
+  {
+    "slug": "otter",
+    "name": "לוטרה",
+    "category": "בעלי חיים",
+    "code": "1F9A6",
+    "author": "Yasmin Abdullahi"
+  },
+  {
+    "slug": "skunk",
+    "name": "בואש",
+    "category": "בעלי חיים",
+    "code": "1F9A8",
+    "author": "Yasmin Abdullahi"
+  },
+  {
+    "slug": "badger",
+    "name": "גירית",
+    "category": "בעלי חיים",
+    "code": "1F9A1",
+    "author": "Laura Schießer"
+  },
+  {
+    "slug": "paw-prints",
+    "name": "טביעות רגל של חיה",
+    "category": "בעלי חיים",
+    "code": "1F43E",
+    "author": "Sofie Ascherl"
+  },
+  {
+    "slug": "turkey",
+    "name": "תרנגול הודו",
+    "category": "בעלי חיים",
+    "code": "1F983",
+    "author": "Selina Bauder"
+  },
+  {
+    "slug": "chicken",
+    "name": "תרנגולת",
+    "category": "בעלי חיים",
+    "code": "1F414",
+    "author": "Selina Bauder"
+  },
+  {
+    "slug": "rooster",
+    "name": "תרנגול",
+    "category": "בעלי חיים",
+    "code": "1F413",
+    "author": "Selina Bauder"
+  },
+  {
+    "slug": "hatching-chick",
+    "name": "אפרוח בוקע",
+    "category": "בעלי חיים",
+    "code": "1F423",
+    "author": "Selina Bauder"
+  },
+  {
+    "slug": "baby-chick",
+    "name": "אפרוח",
+    "category": "בעלי חיים",
+    "code": "1F424",
+    "author": "Selina Bauder"
+  },
+  {
+    "slug": "front-facing-baby-chick",
+    "name": "אפרוח מלפנים",
+    "category": "בעלי חיים",
+    "code": "1F425",
+    "author": "Selina Bauder"
+  },
+  {
+    "slug": "bird",
+    "name": "ציפור",
+    "category": "בעלי חיים",
+    "code": "1F426",
+    "author": "Selina Bauder"
+  },
+  {
+    "slug": "eagle",
+    "name": "נשר",
+    "category": "בעלי חיים",
+    "code": "1F985",
+    "author": "Selina Bauder"
+  },
+  {
+    "slug": "swan",
+    "name": "ברבור",
+    "category": "בעלי חיים",
+    "code": "1F9A2",
+    "author": "Laura Schießer"
+  },
+  {
+    "slug": "dodo",
+    "name": "ציפור דודו",
+    "category": "בעלי חיים",
+    "code": "1F9A4",
+    "author": "Liz Bravo"
+  },
+  {
+    "slug": "feather",
+    "name": "נוצה",
+    "category": "בעלי חיים",
+    "code": "1FAB6",
+    "author": "Liz Bravo"
+  },
+  {
+    "slug": "parrot",
+    "name": "תוכי",
+    "category": "בעלי חיים",
+    "code": "1F99C",
+    "author": "Ricarda Krejci"
+  },
+  {
+    "slug": "wing",
+    "name": "כנף",
+    "category": "בעלי חיים",
+    "code": "1FABD",
+    "author": "Kathrin Gerold"
+  },
+  {
+    "slug": "ant",
+    "name": "נמלה",
+    "category": "בעלי חיים",
+    "code": "1F41C",
+    "author": "Selina Bauder"
+  },
+  {
+    "slug": "goose",
+    "name": "אווז",
+    "category": "בעלי חיים",
+    "code": "1FABF",
+    "author": "Paul Gabriel"
+  },
+  {
+    "slug": "phoenix",
+    "name": "עוף החול",
+    "category": "בעלי חיים",
+    "code": "1F426-200D-1F525",
+    "author": "Vanessa Stoessinger"
+  },
+  {
+    "slug": "frog",
+    "name": "פני צפרדע",
+    "category": "בעלי חיים",
+    "code": "1F438",
+    "author": "Selina Bauder"
+  },
+  {
+    "slug": "crocodile",
+    "name": "תנין",
+    "category": "בעלי חיים",
+    "code": "1F40A",
+    "author": "Selina Bauder"
+  },
+  {
+    "slug": "lizard",
+    "name": "לטאה",
+    "category": "בעלי חיים",
+    "code": "1F98E",
+    "author": "Selina Bauder"
+  },
+  {
+    "slug": "snake",
+    "name": "נחש",
+    "category": "בעלי חיים",
+    "code": "1F40D",
+    "author": "Selina Bauder"
+  },
+  {
+    "slug": "dragon-face",
+    "name": "פני דרקון",
+    "category": "בעלי חיים",
+    "code": "1F432",
+    "author": "Selina Bauder"
+  },
+  {
+    "slug": "dragon",
+    "name": "דרקון",
+    "category": "בעלי חיים",
+    "code": "1F409",
+    "author": "Selina Bauder"
+  },
+  {
+    "slug": "spouting-whale",
+    "name": "לווייתן מתיז סילון מים",
+    "category": "בעלי חיים",
+    "code": "1F433",
+    "author": "Kris Kowal"
+  },
+  {
+    "slug": "orca",
+    "name": "אורקה",
+    "category": "בעלי חיים",
+    "code": "1FACD",
+    "author": "Selina Bauder"
+  },
+  {
+    "slug": "seal",
+    "name": "כלב ים",
+    "category": "בעלי חיים",
+    "code": "1F9AD",
+    "author": "Liz Bravo"
+  },
+  {
+    "slug": "fish",
+    "name": "דג",
+    "category": "בעלי חיים",
+    "code": "1F41F",
+    "author": "Selina Bauder"
+  },
+  {
+    "slug": "tropical-fish",
+    "name": "דג טרופי",
+    "category": "בעלי חיים",
+    "code": "1F420",
+    "author": "Selina Bauder"
+  },
+  {
+    "slug": "blowfish",
+    "name": "אבו נפחא",
+    "category": "בעלי חיים",
+    "code": "1F421",
+    "author": "Selina Bauder"
+  },
+  {
+    "slug": "shark",
+    "name": "כריש",
+    "category": "בעלי חיים",
+    "code": "1F988",
+    "author": "Selina Bauder"
+  },
+  {
+    "slug": "spiral-shell",
+    "name": "צדף מסולסל",
+    "category": "בעלי חיים",
+    "code": "1F41A",
+    "author": "Selina Bauder"
+  },
+  {
+    "slug": "coral",
+    "name": "אלמוג",
+    "category": "בעלי חיים",
+    "code": "1FAB8",
+    "author": "Alena Peichl"
+  },
+  {
+    "slug": "jellyfish",
+    "name": "מדוזה",
+    "category": "בעלי חיים",
+    "code": "1FABC",
+    "author": "Raluca Maniu"
+  },
+  {
+    "slug": "crab",
+    "name": "סרטן",
+    "category": "בעלי חיים",
+    "code": "1F980",
+    "author": "Liz Bravo"
+  },
+  {
+    "slug": "lobster",
+    "name": "לובסטר",
+    "category": "בעלי חיים",
+    "code": "1F99E",
+    "author": "Ricarda Krejci"
+  },
+  {
+    "slug": "shrimp",
+    "name": "שרימפ",
+    "category": "בעלי חיים",
+    "code": "1F990",
+    "author": "Robert Winslow"
+  },
+  {
+    "slug": "squid",
+    "name": "דיונון",
+    "category": "בעלי חיים",
+    "code": "1F991",
+    "author": "Selina Bauder"
+  },
+  {
+    "slug": "oyster",
+    "name": "צדפה",
+    "category": "בעלי חיים",
+    "code": "1F9AA",
+    "author": "Liz Bravo"
+  },
+  {
+    "slug": "snail",
+    "name": "חלזון",
+    "category": "בעלי חיים",
+    "code": "1F40C",
+    "author": "Selina Bauder"
+  },
+  {
+    "slug": "bug",
+    "name": "זחל",
+    "category": "בעלי חיים",
+    "code": "1F41B",
+    "author": "Liz Bravo"
+  },
+  {
+    "slug": "sunflower",
+    "name": "חמניה",
+    "category": "פרחים וצמחים",
+    "code": "1F33B",
+    "author": "Hilda Kalyoncu"
+  },
+  {
+    "slug": "tulip",
+    "name": "צבעוני",
+    "category": "פרחים וצמחים",
+    "code": "1F337",
+    "author": "Hilda Kalyoncu"
+  },
+  {
+    "slug": "deciduous-tree",
+    "name": "עץ נשיר",
+    "category": "פרחים וצמחים",
+    "code": "1F333",
+    "author": "Hilda Kalyoncu"
+  },
+  {
+    "slug": "cactus",
+    "name": "קקטוס",
+    "category": "פרחים וצמחים",
+    "code": "1F335",
+    "author": "Liz Bravo"
+  },
+  {
+    "slug": "palm-tree",
+    "name": "עץ דקל",
+    "category": "פרחים וצמחים",
+    "code": "1F334",
+    "author": "Hilda Kalyoncu"
+  },
+  {
+    "slug": "bouquet",
+    "name": "זר פרחים",
+    "category": "פרחים וצמחים",
+    "code": "1F490",
+    "author": "Liz Bravo"
+  },
+  {
+    "slug": "cherry-blossom",
+    "name": "פריחת דובדבן",
+    "category": "פרחים וצמחים",
+    "code": "1F338",
+    "author": "Hilda Kalyoncu"
+  },
+  {
+    "slug": "white-flower",
+    "name": "פרח לבן",
+    "category": "פרחים וצמחים",
+    "code": "1F4AE",
+    "author": "Ricarda Krejci"
+  },
+  {
+    "slug": "lotus",
+    "name": "לוטוס",
+    "category": "פרחים וצמחים",
+    "code": "1FAB7",
+    "author": "Max Isele"
+  },
+  {
+    "slug": "rosette",
+    "name": "פרח צהוב",
+    "category": "פרחים וצמחים",
+    "code": "1F3F5",
+    "author": "Ricarda Krejci"
+  },
+  {
+    "slug": "rose",
+    "name": "ורד",
+    "category": "פרחים וצמחים",
+    "code": "1F339",
+    "author": "Hilda Kalyoncu"
+  },
+  {
+    "slug": "wilted-flower",
+    "name": "פרח נובל",
+    "category": "פרחים וצמחים",
+    "code": "1F940",
+    "author": "Hilda Kalyoncu"
+  },
+  {
+    "slug": "hibiscus",
+    "name": "היביסקוס",
+    "category": "פרחים וצמחים",
+    "code": "1F33A",
+    "author": "Hilda Kalyoncu"
+  },
+  {
+    "slug": "blossom",
+    "name": "פריחה",
+    "category": "פרחים וצמחים",
+    "code": "1F33C",
+    "author": "Hilda Kalyoncu"
+  },
+  {
+    "slug": "hyacinth",
+    "name": "יקינתון",
+    "category": "פרחים וצמחים",
+    "code": "1FABB",
+    "author": "Simon Rutsch"
+  },
+  {
+    "slug": "seedling",
+    "name": "נבט",
+    "category": "פרחים וצמחים",
+    "code": "1F331",
+    "author": "Hilda Kalyoncu"
+  },
+  {
+    "slug": "potted-plant",
+    "name": "צמח בעציץ",
+    "category": "פרחים וצמחים",
+    "code": "1FAB4",
+    "author": "Liz Bravo"
+  },
+  {
+    "slug": "evergreen-tree",
+    "name": "עץ ירוק-עד",
+    "category": "פרחים וצמחים",
+    "code": "1F332",
+    "author": "Hilda Kalyoncu"
+  },
+  {
+    "slug": "sheaf-of-rice",
+    "name": "שיבולי אורז",
+    "category": "פרחים וצמחים",
+    "code": "1F33E",
+    "author": "Hend Hourani"
+  },
+  {
+    "slug": "herb",
+    "name": "צמח תבלין",
+    "category": "פרחים וצמחים",
+    "code": "1F33F",
+    "author": "Hilda Kalyoncu"
+  },
+  {
+    "slug": "shamrock",
+    "name": "תלתן",
+    "category": "פרחים וצמחים",
+    "code": "2618",
+    "author": "Hilda Kalyoncu"
+  },
+  {
+    "slug": "four-leaf-clover",
+    "name": "תלתן ארבעה עלים",
+    "category": "פרחים וצמחים",
+    "code": "1F340",
+    "author": "Hilda Kalyoncu"
+  },
+  {
+    "slug": "maple-leaf",
+    "name": "עלה מייפל",
+    "category": "פרחים וצמחים",
+    "code": "1F341",
+    "author": "Hilda Kalyoncu"
+  },
+  {
+    "slug": "fallen-leaf",
+    "name": "עלי שלכת",
+    "category": "פרחים וצמחים",
+    "code": "1F342",
+    "author": "Ricarda Krejci"
+  },
+  {
+    "slug": "peach",
+    "name": "אפרסק",
+    "category": "פירות וירקות",
+    "code": "1F351",
+    "author": "Marius Schnabel"
+  },
+  {
+    "slug": "carrot",
+    "name": "גזר",
+    "category": "פירות וירקות",
+    "code": "1F955",
+    "author": "Marius Schnabel"
+  },
+  {
+    "slug": "grapes",
+    "name": "ענבים",
+    "category": "פירות וירקות",
+    "code": "1F347",
+    "author": "Hend Hourani"
+  },
+  {
+    "slug": "melon",
+    "name": "מלון",
+    "category": "פירות וירקות",
+    "code": "1F348",
+    "author": "Hend Hourani"
+  },
+  {
+    "slug": "watermelon",
+    "name": "אבטיח",
+    "category": "פירות וירקות",
+    "code": "1F349",
+    "author": "Marius Schnabel"
+  },
+  {
+    "slug": "tangerine",
+    "name": "קלמנטינה",
+    "category": "פירות וירקות",
+    "code": "1F34A",
+    "author": "Liz Bravo"
+  },
+  {
+    "slug": "lemon",
+    "name": "לימון",
+    "category": "פירות וירקות",
+    "code": "1F34B",
+    "author": "Marius Schnabel"
+  },
+  {
+    "slug": "lime",
+    "name": "ליים",
+    "category": "פירות וירקות",
+    "code": "1F34B-200D-1F7E9",
+    "author": "Annika Raue"
+  },
+  {
+    "slug": "banana",
+    "name": "בננה",
+    "category": "פירות וירקות",
+    "code": "1F34C",
+    "author": "Marius Schnabel"
+  },
+  {
+    "slug": "pineapple",
+    "name": "אננס",
+    "category": "פירות וירקות",
+    "code": "1F34D",
+    "author": "Marius Schnabel"
+  },
+  {
+    "slug": "mango",
+    "name": "מנגו",
+    "category": "פירות וירקות",
+    "code": "1F96D",
+    "author": "Ricarda Krejci"
+  },
+  {
+    "slug": "red-apple",
+    "name": "תפוח אדום",
+    "category": "פירות וירקות",
+    "code": "1F34E",
+    "author": "Liz Bravo"
+  },
+  {
+    "slug": "green-apple",
+    "name": "תפוח ירוק",
+    "category": "פירות וירקות",
+    "code": "1F34F",
+    "author": "Marius Schnabel"
+  },
+  {
+    "slug": "pear",
+    "name": "אגס",
+    "category": "פירות וירקות",
+    "code": "1F350",
+    "author": "Marius Schnabel"
+  },
+  {
+    "slug": "cherries",
+    "name": "דובדבנים",
+    "category": "פירות וירקות",
+    "code": "1F352",
+    "author": "Marius Schnabel"
+  },
+  {
+    "slug": "strawberry",
+    "name": "תות שדה",
+    "category": "פירות וירקות",
+    "code": "1F353",
+    "author": "Liz Bravo"
+  },
+  {
+    "slug": "blueberries",
+    "name": "אוכמניות",
+    "category": "פירות וירקות",
+    "code": "1FAD0",
+    "author": "Liz Bravo"
+  },
+  {
+    "slug": "kiwi-fruit",
+    "name": "קיווי",
+    "category": "פירות וירקות",
+    "code": "1F95D",
+    "author": "Marius Schnabel"
+  },
+  {
+    "slug": "tomato",
+    "name": "עגבנייה",
+    "category": "פירות וירקות",
+    "code": "1F345",
+    "author": "Marius Schnabel"
+  },
+  {
+    "slug": "olive",
+    "name": "זית",
+    "category": "פירות וירקות",
+    "code": "1FAD2",
+    "author": "Liz Bravo"
+  },
+  {
+    "slug": "coconut",
+    "name": "קוקוס",
+    "category": "פירות וירקות",
+    "code": "1F965",
+    "author": "Marius Schnabel"
+  },
+  {
+    "slug": "avocado",
+    "name": "אבוקדו",
+    "category": "פירות וירקות",
+    "code": "1F951",
+    "author": "Marius Schnabel"
+  },
+  {
+    "slug": "eggplant",
+    "name": "חציל",
+    "category": "פירות וירקות",
+    "code": "1F346",
+    "author": "Marius Schnabel"
+  },
+  {
+    "slug": "potato",
+    "name": "תפוח אדמה",
+    "category": "פירות וירקות",
+    "code": "1F954",
+    "author": "Marius Schnabel"
+  },
+  {
+    "slug": "ear-of-corn",
+    "name": "קלח תירס",
+    "category": "פירות וירקות",
+    "code": "1F33D",
+    "author": "Marius Schnabel"
+  },
+  {
+    "slug": "hot-pepper",
+    "name": "פלפל חריף",
+    "category": "פירות וירקות",
+    "code": "1F336",
+    "author": "Marius Schnabel"
+  },
+  {
+    "slug": "bell-pepper",
+    "name": "פלפל אדום",
+    "category": "פירות וירקות",
+    "code": "1FAD1",
+    "author": "Liz Bravo"
+  },
+  {
+    "slug": "cucumber",
+    "name": "מלפפון",
+    "category": "פירות וירקות",
+    "code": "1F952",
+    "author": "Liz Bravo"
+  },
+  {
+    "slug": "leafy-green",
+    "name": "עלים ירוקים",
+    "category": "פירות וירקות",
+    "code": "1F96C",
+    "author": "Ricarda Krejci"
+  },
+  {
+    "slug": "broccoli",
+    "name": "ברוקולי",
+    "category": "פירות וירקות",
+    "code": "1F966",
+    "author": "Marius Schnabel"
+  },
+  {
+    "slug": "garlic",
+    "name": "שום",
+    "category": "פירות וירקות",
+    "code": "1F9C4",
+    "author": "Yasmin Abdullahi"
+  },
+  {
+    "slug": "onion",
+    "name": "בצל",
+    "category": "פירות וירקות",
+    "code": "1F9C5",
+    "author": "Yasmin Abdullahi"
+  },
+  {
+    "slug": "peanuts",
+    "name": "בוטנים",
+    "category": "פירות וירקות",
+    "code": "1F95C",
+    "author": "Marius Schnabel"
+  },
+  {
+    "slug": "beans",
+    "name": "שעועית",
+    "category": "פירות וירקות",
+    "code": "1FAD8",
+    "author": "Jana Junk"
+  },
+  {
+    "slug": "chestnut",
+    "name": "ערמון",
+    "category": "פירות וירקות",
+    "code": "1F330",
+    "author": "Hend Hourani"
+  },
+  {
+    "slug": "ginger-root",
+    "name": "שורש ג׳ינג׳ר",
+    "category": "פירות וירקות",
+    "code": "1FADA",
+    "author": "Jennifer Zhu"
+  },
+  {
+    "slug": "pea-pod",
+    "name": "אפונה",
+    "category": "פירות וירקות",
+    "code": "1FADB",
+    "author": "Sonja Partheymüller"
+  },
+  {
+    "slug": "brown-mushroom",
+    "name": "פטרייה חומה",
+    "category": "פירות וירקות",
+    "code": "1F344-200D-1F7EB",
+    "author": "Annika Raue"
+  },
+  {
+    "slug": "ice-cream",
+    "name": "גלידה",
+    "category": "אוכל ומטבח",
+    "code": "1F368",
+    "author": "Miriam Vollmeier"
+  },
+  {
+    "slug": "doughnut",
+    "name": "סופגניה",
+    "category": "אוכל ומטבח",
+    "code": "1F369",
+    "author": "Miriam Vollmeier"
+  },
+  {
+    "slug": "cupcake",
+    "name": "קפקייק",
+    "category": "אוכל ומטבח",
+    "code": "1F9C1",
+    "author": "Jonas Dunkel"
+  },
+  {
+    "slug": "cup-with-straw",
+    "name": "כוס עם קש",
+    "category": "אוכל ומטבח",
+    "code": "1F964",
+    "author": "Laura Humpfer"
+  },
+  {
+    "slug": "bread",
+    "name": "לחם",
+    "category": "אוכל ומטבח",
+    "code": "1F35E",
+    "author": "Miriam Vollmeier"
+  },
+  {
+    "slug": "pancakes",
+    "name": "פנקייקס",
+    "category": "אוכל ומטבח",
+    "code": "1F95E",
+    "author": "Ricarda Krejci"
+  },
+  {
+    "slug": "pizza",
+    "name": "פיצה",
+    "category": "אוכל ומטבח",
+    "code": "1F355",
+    "author": "Miriam Vollmeier"
+  },
+  {
+    "slug": "birthday-cake",
+    "name": "עוגת יום הולדת",
+    "category": "אוכל ומטבח",
+    "code": "1F382",
+    "author": "Miriam Vollmeier"
+  },
+  {
+    "slug": "croissant",
+    "name": "קרואסון",
+    "category": "אוכל ומטבח",
+    "code": "1F950",
+    "author": "Miriam Vollmeier"
+  },
+  {
+    "slug": "baguette-bread",
+    "name": "באגט",
+    "category": "אוכל ומטבח",
+    "code": "1F956",
+    "author": "Miriam Vollmeier"
+  },
+  {
+    "slug": "flatbread",
+    "name": "פיתה",
+    "category": "אוכל ומטבח",
+    "code": "1FAD3",
+    "author": "Liz Bravo"
+  },
+  {
+    "slug": "pretzel",
+    "name": "בייגלה",
+    "category": "אוכל ומטבח",
+    "code": "1F968",
+    "author": "Miriam Vollmeier"
+  },
+  {
+    "slug": "bagel",
+    "name": "בייגל",
+    "category": "אוכל ומטבח",
+    "code": "1F96F",
+    "author": "Ricarda Krejci"
+  },
+  {
+    "slug": "waffle",
+    "name": "וופל",
+    "category": "אוכל ומטבח",
+    "code": "1F9C7",
+    "author": "Liz Bravo"
+  },
+  {
+    "slug": "cheese-wedge",
+    "name": "חריץ גבינה",
+    "category": "אוכל ומטבח",
+    "code": "1F9C0",
+    "author": "Miriam Vollmeier"
+  },
+  {
+    "slug": "meat-on-bone",
+    "name": "בשר על עצם",
+    "category": "אוכל ומטבח",
+    "code": "1F356",
+    "author": "Miriam Vollmeier"
+  },
+  {
+    "slug": "poultry-leg",
+    "name": "שוק",
+    "category": "אוכל ומטבח",
+    "code": "1F357",
+    "author": "Miriam Vollmeier"
+  },
+  {
+    "slug": "cut-of-meat",
+    "name": "נתח בשר",
+    "category": "אוכל ומטבח",
+    "code": "1F969",
+    "author": "Miriam Vollmeier"
+  },
+  {
+    "slug": "bacon",
+    "name": "בייקון",
+    "category": "אוכל ומטבח",
+    "code": "1F953",
+    "author": "Miriam Vollmeier"
+  },
+  {
+    "slug": "hamburger",
+    "name": "המבורגר",
+    "category": "אוכל ומטבח",
+    "code": "1F354",
+    "author": "Miriam Vollmeier"
+  },
+  {
+    "slug": "french-fries",
+    "name": "צ׳יפס",
+    "category": "אוכל ומטבח",
+    "code": "1F35F",
+    "author": "Miriam Vollmeier"
+  },
+  {
+    "slug": "hot-dog",
+    "name": "נקניקייה בלחמניה",
+    "category": "אוכל ומטבח",
+    "code": "1F32D",
+    "author": "Miriam Vollmeier"
+  },
+  {
+    "slug": "sandwich",
+    "name": "סנדביץ׳",
+    "category": "אוכל ומטבח",
+    "code": "1F96A",
+    "author": "Miriam Vollmeier"
+  },
+  {
+    "slug": "taco",
+    "name": "טאקו",
+    "category": "אוכל ומטבח",
+    "code": "1F32E",
+    "author": "Miriam Vollmeier"
+  },
+  {
+    "slug": "burrito",
+    "name": "בוריטו",
+    "category": "אוכל ומטבח",
+    "code": "1F32F",
+    "author": "Miriam Vollmeier"
+  },
+  {
+    "slug": "tamale",
+    "name": "טמלה",
+    "category": "אוכל ומטבח",
+    "code": "1FAD4",
+    "author": "Liz Bravo"
+  },
+  {
+    "slug": "stuffed-flatbread",
+    "name": "פיתה עם פלאפל",
+    "category": "אוכל ומטבח",
+    "code": "1F959",
+    "author": "Ricarda Krejci"
+  },
+  {
+    "slug": "falafel",
+    "name": "פלאפל",
+    "category": "אוכל ומטבח",
+    "code": "1F9C6",
+    "author": "Corvin Kraasch"
+  },
+  {
+    "slug": "egg",
+    "name": "ביצה",
+    "category": "אוכל ומטבח",
+    "code": "1F95A",
+    "author": "Niklas Kuntz"
+  },
+  {
+    "slug": "cooking",
+    "name": "בישול",
+    "category": "אוכל ומטבח",
+    "code": "1F373",
+    "author": "Miriam Vollmeier"
+  },
+  {
+    "slug": "shallow-pan-of-food",
+    "name": "תבשיל קדרה",
+    "category": "אוכל ומטבח",
+    "code": "1F958",
+    "author": "Ricarda Krejci"
+  },
+  {
+    "slug": "pot-of-food",
+    "name": "סיר אוכל",
+    "category": "אוכל ומטבח",
+    "code": "1F372",
+    "author": "Miriam Vollmeier"
+  },
+  {
+    "slug": "fondue",
+    "name": "פונדו",
+    "category": "אוכל ומטבח",
+    "code": "1FAD5",
+    "author": "Liz Bravo"
+  },
+  {
+    "slug": "bowl-with-spoon",
+    "name": "קערה עם כף",
+    "category": "אוכל ומטבח",
+    "code": "1F963",
+    "author": "Liz Bravo"
+  },
+  {
+    "slug": "green-salad",
+    "name": "סלט ירקות",
+    "category": "אוכל ומטבח",
+    "code": "1F957",
+    "author": "Ricarda Krejci"
+  },
+  {
+    "slug": "popcorn",
+    "name": "פופקורן",
+    "category": "אוכל ומטבח",
+    "code": "1F37F",
+    "author": "Miriam Vollmeier"
+  },
+  {
+    "slug": "butter",
+    "name": "חמאה",
+    "category": "אוכל ומטבח",
+    "code": "1F9C8",
+    "author": "Evelyn Soos"
+  },
+  {
+    "slug": "salt",
+    "name": "מלח",
+    "category": "אוכל ומטבח",
+    "code": "1F9C2",
+    "author": "Ricarda Krejci"
+  },
+  {
+    "slug": "canned-food",
+    "name": "שימורים",
+    "category": "אוכל ומטבח",
+    "code": "1F96B",
+    "author": "Daniel Quiros"
+  },
+  {
+    "slug": "bento-box",
+    "name": "חמגשית עם אוכל",
+    "category": "אוכל ומטבח",
+    "code": "1F371",
+    "author": "Miriam Vollmeier"
+  },
+  {
+    "slug": "rice-cracker",
+    "name": "פריכית אורז",
+    "category": "אוכל ומטבח",
+    "code": "1F358",
+    "author": "Miriam Vollmeier"
+  },
+  {
+    "slug": "rice-ball",
+    "name": "כדור אורז",
+    "category": "אוכל ומטבח",
+    "code": "1F359",
+    "author": "Miriam Vollmeier"
+  },
+  {
+    "slug": "cooked-rice",
+    "name": "אורז מבושל",
+    "category": "אוכל ומטבח",
+    "code": "1F35A",
+    "author": "Miriam Vollmeier"
+  },
+  {
+    "slug": "curry-rice",
+    "name": "אורז קארי",
+    "category": "אוכל ומטבח",
+    "code": "1F35B",
+    "author": "Ricarda Krejci"
+  },
+  {
+    "slug": "steaming-bowl",
+    "name": "קערה מהבילה",
+    "category": "אוכל ומטבח",
+    "code": "1F35C",
+    "author": "Hend Hourani"
+  },
+  {
+    "slug": "spaghetti",
+    "name": "ספגטי",
+    "category": "אוכל ומטבח",
+    "code": "1F35D",
+    "author": "Liz Bravo"
+  },
+  {
+    "slug": "roasted-sweet-potato",
+    "name": "בטטה צלויה",
+    "category": "אוכל ומטבח",
+    "code": "1F360",
+    "author": "Miriam Vollmeier"
+  },
+  {
+    "slug": "bicycle",
+    "name": "אופניים",
+    "category": "כלי תחבורה",
+    "code": "1F6B2",
+    "author": "Ronja Bäurlen"
+  },
+  {
+    "slug": "airplane",
+    "name": "מטוס",
+    "category": "כלי תחבורה",
+    "code": "2708",
+    "author": "Ronja Bäurlen"
+  },
+  {
+    "slug": "helicopter",
+    "name": "מסוק",
+    "category": "כלי תחבורה",
+    "code": "1F681",
+    "author": "Ronja Bäurlen"
+  },
+  {
+    "slug": "sailboat",
+    "name": "סירת מפרש",
+    "category": "כלי תחבורה",
+    "code": "26F5",
+    "author": "Ronja Bäurlen"
+  },
+  {
+    "slug": "canoe",
+    "name": "קאנו",
+    "category": "כלי תחבורה",
+    "code": "1F6F6",
+    "author": "Jonas Dunkel"
+  },
+  {
+    "slug": "rocket",
+    "name": "טיל",
+    "category": "כלי תחבורה",
+    "code": "1F680",
+    "author": "Kris Kowal"
+  },
+  {
+    "slug": "fire-engine",
+    "name": "כבאית",
+    "category": "כלי תחבורה",
+    "code": "1F692",
+    "author": "Ronja Bäurlen"
+  },
+  {
+    "slug": "tractor",
+    "name": "טרקטור",
+    "category": "כלי תחבורה",
+    "code": "1F69C",
+    "author": "Ronja Bäurlen"
+  },
+  {
+    "slug": "locomotive",
+    "name": "קטר",
+    "category": "כלי תחבורה",
+    "code": "1F682",
+    "author": "Ronja Bäurlen"
+  },
+  {
+    "slug": "railway-car",
+    "name": "קרון רכבת",
+    "category": "כלי תחבורה",
+    "code": "1F683",
+    "author": "Liz Bravo"
+  },
+  {
+    "slug": "high-speed-train",
+    "name": "רכבת מהירה",
+    "category": "כלי תחבורה",
+    "code": "1F684",
+    "author": "Jonas Dunkel"
+  },
+  {
+    "slug": "bullet-train",
+    "name": "רכבת מהירה עם חרטום בצורת קליע",
+    "category": "כלי תחבורה",
+    "code": "1F685",
+    "author": "Ronja Bäurlen"
+  },
+  {
+    "slug": "train",
+    "name": "רכבת",
+    "category": "כלי תחבורה",
+    "code": "1F686",
+    "author": "Nadja Grün"
+  },
+  {
+    "slug": "metro",
+    "name": "רכבת תחתית",
+    "category": "כלי תחבורה",
+    "code": "1F687",
+    "author": "Nadja Grün"
+  },
+  {
+    "slug": "light-rail",
+    "name": "רכבת קלה",
+    "category": "כלי תחבורה",
+    "code": "1F688",
+    "author": "Nadja Grün"
+  },
+  {
+    "slug": "station",
+    "name": "תחנה",
+    "category": "כלי תחבורה",
+    "code": "1F689",
+    "author": "Ronja Bäurlen"
+  },
+  {
+    "slug": "tram",
+    "name": "חשמלית",
+    "category": "כלי תחבורה",
+    "code": "1F68A",
+    "author": "Nadja Grün"
+  },
+  {
+    "slug": "monorail",
+    "name": "רכבת עילית",
+    "category": "כלי תחבורה",
+    "code": "1F69D",
+    "author": "Ronja Bäurlen"
+  },
+  {
+    "slug": "mountain-railway",
+    "name": "רכבת בהרים",
+    "category": "כלי תחבורה",
+    "code": "1F69E",
+    "author": "Nadja Grün"
+  },
+  {
+    "slug": "tram-car",
+    "name": "קרון חשמלית",
+    "category": "כלי תחבורה",
+    "code": "1F68B",
+    "author": "Nadja Grün"
+  },
+  {
+    "slug": "bus",
+    "name": "אוטובוס",
+    "category": "כלי תחבורה",
+    "code": "1F68C",
+    "author": "Ronja Bäurlen"
+  },
+  {
+    "slug": "oncoming-bus",
+    "name": "אוטובוס מלפנים",
+    "category": "כלי תחבורה",
+    "code": "1F68D",
+    "author": "Nadja Grün"
+  },
+  {
+    "slug": "trolleybus",
+    "name": "אוטובוס חשמלי",
+    "category": "כלי תחבורה",
+    "code": "1F68E",
+    "author": "Nadja Grün"
+  },
+  {
+    "slug": "minibus",
+    "name": "מיניבוס",
+    "category": "כלי תחבורה",
+    "code": "1F690",
+    "author": "Ronja Bäurlen"
+  },
+  {
+    "slug": "ambulance",
+    "name": "אמבולנס",
+    "category": "כלי תחבורה",
+    "code": "1F691",
+    "author": "Ronja Bäurlen"
+  },
+  {
+    "slug": "police-car",
+    "name": "ניידת משטרה",
+    "category": "כלי תחבורה",
+    "code": "1F693",
+    "author": "Ronja Bäurlen"
+  },
+  {
+    "slug": "oncoming-police-car",
+    "name": "ניידת משטרה מלפנים",
+    "category": "כלי תחבורה",
+    "code": "1F694",
+    "author": "Nadja Grün"
+  },
+  {
+    "slug": "taxi",
+    "name": "מונית",
+    "category": "כלי תחבורה",
+    "code": "1F695",
+    "author": "Ronja Bäurlen"
+  },
+  {
+    "slug": "small-airplane",
+    "name": "מטוס קל",
+    "category": "כלי תחבורה",
+    "code": "1F6E9",
+    "author": "Liz Bravo"
+  },
+  {
+    "slug": "automobile",
+    "name": "מכונית",
+    "category": "כלי תחבורה",
+    "code": "1F697",
+    "author": "Ronja Bäurlen"
+  },
+  {
+    "slug": "oncoming-automobile",
+    "name": "מכונית מלפנים",
+    "category": "כלי תחבורה",
+    "code": "1F698",
+    "author": "Nadja Grün"
+  },
+  {
+    "slug": "sport-utility-vehicle",
+    "name": "ג׳יפ",
+    "category": "כלי תחבורה",
+    "code": "1F699",
+    "author": "Ronja Bäurlen"
+  },
+  {
+    "slug": "pickup-truck",
+    "name": "טנדר",
+    "category": "כלי תחבורה",
+    "code": "1F6FB",
+    "author": "Liz Bravo"
+  },
+  {
+    "slug": "delivery-truck",
+    "name": "משאית",
+    "category": "כלי תחבורה",
+    "code": "1F69A",
+    "author": "Ronja Bäurlen"
+  },
+  {
+    "slug": "articulated-lorry",
+    "name": "משאית מפרקית",
+    "category": "כלי תחבורה",
+    "code": "1F69B",
+    "author": "Ronja Bäurlen"
+  },
+  {
+    "slug": "racing-car",
+    "name": "מכונית מירוץ",
+    "category": "כלי תחבורה",
+    "code": "1F3CE",
+    "author": "Johanna Wellnitz"
+  },
+  {
+    "slug": "motorcycle",
+    "name": "אופנוע",
+    "category": "כלי תחבורה",
+    "code": "1F3CD",
+    "author": "Johanna Wellnitz"
+  },
+  {
+    "slug": "motor-scooter",
+    "name": "קטנוע",
+    "category": "כלי תחבורה",
+    "code": "1F6F5",
+    "author": "Ronja Bäurlen"
+  },
+  {
+    "slug": "manual-wheelchair",
+    "name": "כסא גלגלים ידני",
+    "category": "כלי תחבורה",
+    "code": "1F9BD",
+    "author": "Evelyn Soos"
+  },
+  {
+    "slug": "motorized-wheelchair",
+    "name": "כסא גלגלים ממונע",
+    "category": "כלי תחבורה",
+    "code": "1F9BC",
+    "author": "Evelyn Soos"
+  },
+  {
+    "slug": "auto-rickshaw",
+    "name": "ריקשה ממונעת",
+    "category": "כלי תחבורה",
+    "code": "1F6FA",
+    "author": "Evelyn Soos"
+  },
+  {
+    "slug": "kick-scooter",
+    "name": "קורקינט",
+    "category": "כלי תחבורה",
+    "code": "1F6F4",
+    "author": "Ronja Bäurlen"
+  },
+  {
+    "slug": "skateboard",
+    "name": "סקייטבורד",
+    "category": "כלי תחבורה",
+    "code": "1F6F9",
+    "author": "Jonas Dunkel"
+  },
+  {
+    "slug": "yarn",
+    "name": "צמר",
+    "category": "מוזיקה ויצירה",
+    "code": "1F9F6",
+    "author": "Nicole Kornhaas"
+  },
+  {
+    "slug": "artist-palette",
+    "name": "פלטת צבעים",
+    "category": "מוזיקה ויצירה",
+    "code": "1F3A8",
+    "author": "Martin Wehl"
+  },
+  {
+    "slug": "framed-picture",
+    "name": "מסגרת עם תמונה",
+    "category": "מוזיקה ויצירה",
+    "code": "1F5BC",
+    "author": "Martin Wehl"
+  },
+  {
+    "slug": "performing-arts",
+    "name": "אמנויות הבמה",
+    "category": "מוזיקה ויצירה",
+    "code": "1F3AD",
+    "author": "Martin Wehl"
+  },
+  {
+    "slug": "sewing-needle",
+    "name": "מחט",
+    "category": "מוזיקה ויצירה",
+    "code": "1FAA1",
+    "author": "Liz Bravo"
+  },
+  {
+    "slug": "thread",
+    "name": "חוט",
+    "category": "מוזיקה ויצירה",
+    "code": "1F9F5",
+    "author": "Nicole Kornhaas"
+  },
+  {
+    "slug": "guitar",
+    "name": "גיטרה",
+    "category": "מוזיקה ויצירה",
+    "code": "1F3B8",
+    "author": "Sina Schulz"
+  },
+  {
+    "slug": "violin",
+    "name": "כינור",
+    "category": "מוזיקה ויצירה",
+    "code": "1F3BB",
+    "author": "Sina Schulz"
+  },
+  {
+    "slug": "drum",
+    "name": "תוף",
+    "category": "מוזיקה ויצירה",
+    "code": "1F941",
+    "author": "Sina Schulz"
+  },
+  {
+    "slug": "musical-keyboard",
+    "name": "קלידים",
+    "category": "מוזיקה ויצירה",
+    "code": "1F3B9",
+    "author": "Sina Schulz"
+  },
+  {
+    "slug": "flute",
+    "name": "חליל",
+    "category": "מוזיקה ויצירה",
+    "code": "1FA88",
+    "author": "Christian Engler"
+  },
+  {
+    "slug": "trumpet",
+    "name": "חצוצרה",
+    "category": "מוזיקה ויצירה",
+    "code": "1F3BA",
+    "author": "Sina Schulz"
+  },
+  {
+    "slug": "saxophone",
+    "name": "סקסופון",
+    "category": "מוזיקה ויצירה",
+    "code": "1F3B7",
+    "author": "Sina Schulz"
+  },
+  {
+    "slug": "knot",
+    "name": "קשר",
+    "category": "מוזיקה ויצירה",
+    "code": "1FAA2",
+    "author": "Liz Bravo"
+  },
+  {
+    "slug": "trombone",
+    "name": "טרומבון",
+    "category": "מוזיקה ויצירה",
+    "code": "1FA8A",
+    "author": "Natalia Kenig"
+  },
+  {
+    "slug": "accordion",
+    "name": "אקורדיון",
+    "category": "מוזיקה ויצירה",
+    "code": "1FA97",
+    "author": "Liz Bravo"
+  },
+  {
+    "slug": "banjo",
+    "name": "בנג׳ו",
+    "category": "מוזיקה ויצירה",
+    "code": "1FA95",
+    "author": "Sam Eckert"
+  },
+  {
+    "slug": "long-drum",
+    "name": "תוף גבוה",
+    "category": "מוזיקה ויצירה",
+    "code": "1FA98",
+    "author": "Liz Bravo"
+  },
+  {
+    "slug": "maracas",
+    "name": "מאראקס",
+    "category": "מוזיקה ויצירה",
+    "code": "1FA87",
+    "author": "Ben Engelhardt"
+  },
+  {
+    "slug": "soccer-ball",
+    "name": "כדורגל",
+    "category": "משחקים וספורט",
+    "code": "26BD",
+    "author": "Vanessa Boutzikoudi"
+  },
+  {
+    "slug": "goal-net",
+    "name": "שער כדורגל",
+    "category": "משחקים וספורט",
+    "code": "1F945",
+    "author": "Nicole Kornhaas"
+  },
+  {
+    "slug": "kite",
+    "name": "עפיפון",
+    "category": "משחקים וספורט",
+    "code": "1FA81",
+    "author": "Evelyn Soos"
+  },
+  {
+    "slug": "teddy-bear",
+    "name": "דובי",
+    "category": "משחקים וספורט",
+    "code": "1F9F8",
+    "author": "Liz Bravo"
+  },
+  {
+    "slug": "puzzle-piece",
+    "name": "חלק בפאזל",
+    "category": "משחקים וספורט",
+    "code": "1F9E9",
+    "author": "Nicole Kornhaas"
+  },
+  {
+    "slug": "baseball",
+    "name": "כדור בסיס",
+    "category": "משחקים וספורט",
+    "code": "26BE",
+    "author": "Vanessa Boutzikoudi"
+  },
+  {
+    "slug": "softball",
+    "name": "סופטבול",
+    "category": "משחקים וספורט",
+    "code": "1F94E",
+    "author": "Jonas Dunkel"
+  },
+  {
+    "slug": "basketball",
+    "name": "כדור סל",
+    "category": "משחקים וספורט",
+    "code": "1F3C0",
+    "author": "Vanessa Boutzikoudi"
+  },
+  {
+    "slug": "volleyball",
+    "name": "כדורעף",
+    "category": "משחקים וספורט",
+    "code": "1F3D0",
+    "author": "Vanessa Boutzikoudi"
+  },
+  {
+    "slug": "american-football",
+    "name": "פוטבול אמריקאי",
+    "category": "משחקים וספורט",
+    "code": "1F3C8",
+    "author": "Vanessa Boutzikoudi"
+  },
+  {
+    "slug": "rugby-football",
+    "name": "כדור רוגבי",
+    "category": "משחקים וספורט",
+    "code": "1F3C9",
+    "author": "Vanessa Boutzikoudi"
+  },
+  {
+    "slug": "tennis",
+    "name": "כדור טניס",
+    "category": "משחקים וספורט",
+    "code": "1F3BE",
+    "author": "Vanessa Boutzikoudi"
+  },
+  {
+    "slug": "flying-disc",
+    "name": "פריזבי",
+    "category": "משחקים וספורט",
+    "code": "1F94F",
+    "author": "Nicole Kornhaas"
+  },
+  {
+    "slug": "bowling",
+    "name": "כדור באולינג",
+    "category": "משחקים וספורט",
+    "code": "1F3B3",
+    "author": "Sarah Mager"
+  },
+  {
+    "slug": "cricket-game",
+    "name": "קריקט",
+    "category": "משחקים וספורט",
+    "code": "1F3CF",
+    "author": "Vanessa Boutzikoudi"
+  },
+  {
+    "slug": "field-hockey",
+    "name": "הוקי שדה",
+    "category": "משחקים וספורט",
+    "code": "1F3D1",
+    "author": "Vanessa Boutzikoudi"
+  },
+  {
+    "slug": "ice-hockey",
+    "name": "מקל ודיסקית של הוקי קרח",
+    "category": "משחקים וספורט",
+    "code": "1F3D2",
+    "author": "Vanessa Boutzikoudi"
+  },
+  {
+    "slug": "lacrosse",
+    "name": "לקרוס",
+    "category": "משחקים וספורט",
+    "code": "1F94D",
+    "author": "Nicole Kornhaas"
+  },
+  {
+    "slug": "ping-pong",
+    "name": "פינג פונג",
+    "category": "משחקים וספורט",
+    "code": "1F3D3",
+    "author": "Vanessa Boutzikoudi"
+  },
+  {
+    "slug": "badminton",
+    "name": "בדמינטון",
+    "category": "משחקים וספורט",
+    "code": "1F3F8",
+    "author": "Sarah Mager"
+  },
+  {
+    "slug": "boxing-glove",
+    "name": "כפפת אגרוף",
+    "category": "משחקים וספורט",
+    "code": "1F94A",
+    "author": "Vanessa Boutzikoudi"
+  },
+  {
+    "slug": "martial-arts-uniform",
+    "name": "חליפת אומנויות לחימה",
+    "category": "משחקים וספורט",
+    "code": "1F94B",
+    "author": "Vanessa Boutzikoudi"
+  },
+  {
+    "slug": "flag-in-hole",
+    "name": "דגל גולף",
+    "category": "משחקים וספורט",
+    "code": "26F3",
+    "author": "Vanessa Boutzikoudi"
+  },
+  {
+    "slug": "ice-skate",
+    "name": "נעל החלקה על קרח",
+    "category": "משחקים וספורט",
+    "code": "26F8",
+    "author": "Sarah Mager"
+  },
+  {
+    "slug": "fishing-pole",
+    "name": "חכת דיג",
+    "category": "משחקים וספורט",
+    "code": "1F3A3",
+    "author": "Vanessa Boutzikoudi"
+  },
+  {
+    "slug": "diving-mask",
+    "name": "מסיכת צלילה",
+    "category": "משחקים וספורט",
+    "code": "1F93F",
+    "author": "Evelyn Soos"
+  },
+  {
+    "slug": "running-shirt",
+    "name": "חולצת ריצה",
+    "category": "משחקים וספורט",
+    "code": "1F3BD",
+    "author": "Sarah Mager"
+  },
+  {
+    "slug": "skis",
+    "name": "מגלשי סקי",
+    "category": "משחקים וספורט",
+    "code": "1F3BF",
+    "author": "Vanessa Boutzikoudi"
+  },
+  {
+    "slug": "sled",
+    "name": "מִזְחֶלֶת",
+    "category": "משחקים וספורט",
+    "code": "1F6F7",
+    "author": "Nicole Kornhaas"
+  },
+  {
+    "slug": "curling-stone",
+    "name": "אבן קרלינג",
+    "category": "משחקים וספורט",
+    "code": "1F94C",
+    "author": "Daniel Quiros"
+  },
+  {
+    "slug": "bullseye",
+    "name": "פגיעה בול",
+    "category": "משחקים וספורט",
+    "code": "1F3AF",
+    "author": "Vanessa Boutzikoudi"
+  },
+  {
+    "slug": "yo-yo",
+    "name": "יו-יו",
+    "category": "משחקים וספורט",
+    "code": "1FA80",
+    "author": "Evelyn Soos"
+  },
+  {
+    "slug": "rainbow",
+    "name": "קשת בענן",
+    "category": "טבע ומזג האוויר",
+    "code": "1F308",
+    "author": "Vanessa Boutzikoudi"
+  },
+  {
+    "slug": "sun",
+    "name": "שמש",
+    "category": "טבע ומזג האוויר",
+    "code": "2600",
+    "author": "Vanessa Boutzikoudi"
+  },
+  {
+    "slug": "cloud-with-rain",
+    "name": "ענן עם גשם",
+    "category": "טבע ומזג האוויר",
+    "code": "1F327",
+    "author": "Vanessa Boutzikoudi"
+  },
+  {
+    "slug": "snowman",
+    "name": "איש שלג",
+    "category": "טבע ומזג האוויר",
+    "code": "2603",
+    "author": "Lois Proksch"
+  },
+  {
+    "slug": "umbrella",
+    "name": "מטריה",
+    "category": "טבע ומזג האוויר",
+    "code": "2602",
+    "author": "Vanessa Boutzikoudi"
+  },
+  {
+    "slug": "snow-capped-mountain",
+    "name": "הר עם פסגה מושלגת",
+    "category": "טבע ומזג האוויר",
+    "code": "1F3D4",
+    "author": "Martin Wehl"
+  },
+  {
+    "slug": "mountain",
+    "name": "הר",
+    "category": "טבע ומזג האוויר",
+    "code": "26F0",
+    "author": "Martin Wehl"
+  },
+  {
+    "slug": "landslide",
+    "name": "מפולת",
+    "category": "טבע ומזג האוויר",
+    "code": "1F6D8",
+    "author": "Guemil Project"
+  },
+  {
+    "slug": "volcano",
+    "name": "הר געש",
+    "category": "טבע ומזג האוויר",
+    "code": "1F30B",
+    "author": "Guemil Project"
+  },
+  {
+    "slug": "mount-fuji",
+    "name": "הר פוג׳י",
+    "category": "טבע ומזג האוויר",
+    "code": "1F5FB",
+    "author": "Martin Wehl"
+  },
+  {
+    "slug": "camping",
+    "name": "מחנאות",
+    "category": "טבע ומזג האוויר",
+    "code": "1F3D5",
+    "author": "Martin Wehl"
+  },
+  {
+    "slug": "beach-with-umbrella",
+    "name": "חוף עם שמשיה",
+    "category": "טבע ומזג האוויר",
+    "code": "1F3D6",
+    "author": "Martin Wehl"
+  },
+  {
+    "slug": "desert",
+    "name": "מדבר",
+    "category": "טבע ומזג האוויר",
+    "code": "1F3DC",
+    "author": "Martin Wehl"
+  },
+  {
+    "slug": "desert-island",
+    "name": "אי בודד",
+    "category": "טבע ומזג האוויר",
+    "code": "1F3DD",
+    "author": "Martin Wehl"
+  },
+  {
+    "slug": "national-park",
+    "name": "שמורת טבע",
+    "category": "טבע ומזג האוויר",
+    "code": "1F3DE",
+    "author": "Martin Wehl"
+  },
+  {
+    "slug": "new-moon",
+    "name": "ירח חדש",
+    "category": "טבע ומזג האוויר",
+    "code": "1F311",
+    "author": "Lois Proksch"
+  },
+  {
+    "slug": "waxing-crescent-moon",
+    "name": "סהר ירח מתמלא",
+    "category": "טבע ומזג האוויר",
+    "code": "1F312",
+    "author": "Lois Proksch"
+  },
+  {
+    "slug": "first-quarter-moon",
+    "name": "חצי ירח מתמלא",
+    "category": "טבע ומזג האוויר",
+    "code": "1F313",
+    "author": "Lois Proksch"
+  },
+  {
+    "slug": "waxing-gibbous-moon",
+    "name": "ירח כמעט מלא",
+    "category": "טבע ומזג האוויר",
+    "code": "1F314",
+    "author": "Lois Proksch"
+  },
+  {
+    "slug": "full-moon",
+    "name": "ירח מלא",
+    "category": "טבע ומזג האוויר",
+    "code": "1F315",
+    "author": "Lois Proksch"
+  },
+  {
+    "slug": "waning-gibbous-moon",
+    "name": "ירח מתחיל להתרוקן",
+    "category": "טבע ומזג האוויר",
+    "code": "1F316",
+    "author": "Lois Proksch"
+  },
+  {
+    "slug": "last-quarter-moon",
+    "name": "חצי ירח מתרוקן",
+    "category": "טבע ומזג האוויר",
+    "code": "1F317",
+    "author": "Lois Proksch"
+  },
+  {
+    "slug": "waning-crescent-moon",
+    "name": "סהר ירח מתרוקן",
+    "category": "טבע ומזג האוויר",
+    "code": "1F318",
+    "author": "Lois Proksch"
+  },
+  {
+    "slug": "crescent-moon",
+    "name": "סהר",
+    "category": "טבע ומזג האוויר",
+    "code": "1F319",
+    "author": "Vanessa Boutzikoudi"
+  },
+  {
+    "slug": "crayon",
+    "name": "צבע פנדה",
+    "category": "בבית ובגן",
+    "code": "1F58D",
+    "author": "Rana Cakir"
+  },
+  {
+    "slug": "pencil",
+    "name": "עיפרון",
+    "category": "בבית ובגן",
+    "code": "270F",
+    "author": "Rana Cakir"
+  },
+  {
+    "slug": "basket",
+    "name": "סל",
+    "category": "בבית ובגן",
+    "code": "1F9FA",
+    "author": "Tonia Reinhardt"
+  },
+  {
+    "slug": "chair",
+    "name": "כיסא",
+    "category": "בבית ובגן",
+    "code": "1FA91",
+    "author": "Sam Eckert"
+  },
+  {
+    "slug": "toothbrush",
+    "name": "מברשת שיניים",
+    "category": "בבית ובגן",
+    "code": "1FAA5",
+    "author": "Liz Bravo"
+  },
+  {
+    "slug": "broom",
+    "name": "מטאטא",
+    "category": "בבית ובגן",
+    "code": "1F9F9",
+    "author": "Tonia Reinhardt"
+  },
+  {
+    "slug": "bed",
+    "name": "מיטה",
+    "category": "בבית ובגן",
+    "code": "1F6CF",
+    "author": "Lisa Schulz"
+  },
+  {
+    "slug": "bathtub",
+    "name": "אמבטיה",
+    "category": "בבית ובגן",
+    "code": "1F6C1",
+    "author": "Lisa Schulz"
+  },
+  {
+    "slug": "sponge",
+    "name": "ספוג",
+    "category": "בבית ובגן",
+    "code": "1F9FD",
+    "author": "Tonia Reinhardt"
+  },
+  {
+    "slug": "wastebasket",
+    "name": "סל ניירות",
+    "category": "בבית ובגן",
+    "code": "1F5D1",
+    "author": "Sina Schulz"
+  },
+  {
+    "slug": "backpack",
+    "name": "ילקוט",
+    "category": "בבית ובגן",
+    "code": "1F392",
+    "author": "Jonas Roßner"
+  },
+  {
+    "slug": "scarf",
+    "name": "צעיף",
+    "category": "בבית ובגן",
+    "code": "1F9E3",
+    "author": "Laura Schießer"
+  },
+  {
+    "slug": "coat",
+    "name": "מעיל",
+    "category": "בבית ובגן",
+    "code": "1F9E5",
+    "author": "Daniel Quiros"
+  },
+  {
+    "slug": "gloves",
+    "name": "כפפות",
+    "category": "בבית ובגן",
+    "code": "1F9E4",
+    "author": "Laura Schießer"
+  },
+  {
+    "slug": "paintbrush",
+    "name": "מכחול",
+    "category": "בבית ובגן",
+    "code": "1F58C",
+    "author": "Rana Cakir"
+  },
+  {
+    "slug": "glasses",
+    "name": "משקפיים",
+    "category": "בבית ובגן",
+    "code": "1F453",
+    "author": "Jonas Roßner"
+  },
+  {
+    "slug": "sunglasses",
+    "name": "משקפי שמש",
+    "category": "בבית ובגן",
+    "code": "1F576",
+    "author": "Jonas Roßner"
+  },
+  {
+    "slug": "goggles",
+    "name": "משקפי שחייה",
+    "category": "בבית ובגן",
+    "code": "1F97D",
+    "author": "Laura Schießer"
+  },
+  {
+    "slug": "lab-coat",
+    "name": "חלוק מעבדה",
+    "category": "בבית ובגן",
+    "code": "1F97C",
+    "author": "Laura Schießer"
+  },
+  {
+    "slug": "safety-vest",
+    "name": "אפוד בטיחות",
+    "category": "בבית ובגן",
+    "code": "1F9BA",
+    "author": "Sam Eckert"
+  },
+  {
+    "slug": "necktie",
+    "name": "חולצה עם עניבה",
+    "category": "בבית ובגן",
+    "code": "1F454",
+    "author": "Jonas Roßner"
+  },
+  {
+    "slug": "t-shirt",
+    "name": "חולצת טי",
+    "category": "בבית ובגן",
+    "code": "1F455",
+    "author": "Jonas Roßner"
+  },
+  {
+    "slug": "jeans",
+    "name": "מכנסי ג׳ינס",
+    "category": "בבית ובגן",
+    "code": "1F456",
+    "author": "Jonas Roßner"
+  },
+  {
+    "slug": "socks",
+    "name": "גרביים",
+    "category": "בבית ובגן",
+    "code": "1F9E6",
+    "author": "Laura Schießer"
+  },
+  {
+    "slug": "dress",
+    "name": "שמלה",
+    "category": "בבית ובגן",
+    "code": "1F457",
+    "author": "Jonas Roßner"
+  },
+  {
+    "slug": "kimono",
+    "name": "קימונו",
+    "category": "בבית ובגן",
+    "code": "1F458",
+    "author": "Liz Bravo"
+  },
+  {
+    "slug": "sari",
+    "name": "סארי",
+    "category": "בבית ובגן",
+    "code": "1F97B",
+    "author": "Carlin MacKenzie"
+  },
+  {
+    "slug": "one-piece-swimsuit",
+    "name": "בגד ים שלם",
+    "category": "בבית ובגן",
+    "code": "1FA71",
+    "author": "Sam Eckert"
+  },
+  {
+    "slug": "briefs",
+    "name": "תחתונים",
+    "category": "בבית ובגן",
+    "code": "1FA72",
+    "author": "Sam Eckert"
+  },
+  {
+    "slug": "shorts",
+    "name": "מכנסיים קצרים",
+    "category": "בבית ובגן",
+    "code": "1FA73",
+    "author": "Sam Eckert"
+  },
+  {
+    "slug": "bikini",
+    "name": "ביקיני",
+    "category": "בבית ובגן",
+    "code": "1F459",
+    "author": "Jonas Roßner"
+  },
+  {
+    "slug": "woman-s-clothes",
+    "name": "חולצת אישה",
+    "category": "בבית ובגן",
+    "code": "1F45A",
+    "author": "Jonas Roßner"
+  },
+  {
+    "slug": "folding-hand-fan",
+    "name": "מניפת יד מתקפלת",
+    "category": "בבית ובגן",
+    "code": "1FAAD",
+    "author": "Anna Schneider"
+  },
+  {
+    "slug": "purse",
+    "name": "ארנק",
+    "category": "בבית ובגן",
+    "code": "1F45B",
+    "author": "Jonas Roßner"
+  },
+  {
+    "slug": "handbag",
+    "name": "תיק יד",
+    "category": "בבית ובגן",
+    "code": "1F45C",
+    "author": "Jonas Roßner"
+  },
+  {
+    "slug": "clutch-bag",
+    "name": "תיק ערב",
+    "category": "בבית ובגן",
+    "code": "1F45D",
+    "author": "Jonas Roßner"
+  },
+  {
+    "slug": "shopping-bags",
+    "name": "שקיות קניות",
+    "category": "בבית ובגן",
+    "code": "1F6CD",
+    "author": "Jonas Roßner"
+  },
+  {
+    "slug": "running-shoe",
+    "name": "נעל ריצה",
+    "category": "בבית ובגן",
+    "code": "1F45F",
+    "author": "Jonas Roßner"
+  },
+  {
+    "slug": "hiking-boot",
+    "name": "נעלי הליכה",
+    "category": "בבית ובגן",
+    "code": "1F97E",
+    "author": "Laura Schießer"
+  },
+  {
+    "slug": "balloon",
+    "name": "בלון",
+    "category": "חגים ומקומות",
+    "code": "1F388",
+    "author": "Laura Humpfer"
+  },
+  {
+    "slug": "wrapped-gift",
+    "name": "קופסת מתנה",
+    "category": "חגים ומקומות",
+    "code": "1F381",
+    "author": "Laura Humpfer"
+  },
+  {
+    "slug": "party-popper",
+    "name": "פצצת קונפטי",
+    "category": "חגים ומקומות",
+    "code": "1F389",
+    "author": "Laura Humpfer"
+  },
+  {
+    "slug": "ribbon",
+    "name": "סרט מתנה",
+    "category": "חגים ומקומות",
+    "code": "1F380",
+    "author": "Laura Humpfer"
+  },
+  {
+    "slug": "christmas-tree",
+    "name": "עץ אשוח מקושט",
+    "category": "חגים ומקומות",
+    "code": "1F384",
+    "author": "Liz Bravo"
+  },
+  {
+    "slug": "wind-chime",
+    "name": "פעמון רוח",
+    "category": "חגים ומקומות",
+    "code": "1F390",
+    "author": "Jonas Dunkel"
+  },
+  {
+    "slug": "ferris-wheel",
+    "name": "גלגל ענק",
+    "category": "חגים ומקומות",
+    "code": "1F3A1",
+    "author": "Louisa Mantsch"
+  },
+  {
+    "slug": "castle",
+    "name": "טירה",
+    "category": "חגים ומקומות",
+    "code": "1F3F0",
+    "author": "Martin Wehl"
+  },
+  {
+    "slug": "house-with-garden",
+    "name": "בית עם גינה",
+    "category": "חגים ומקומות",
+    "code": "1F3E1",
+    "author": "Martin Wehl"
+  },
+  {
+    "slug": "school",
+    "name": "בית ספר",
+    "category": "חגים ומקומות",
+    "code": "1F3EB",
+    "author": "Niklas Kuntz"
+  },
+  {
+    "slug": "stadium",
+    "name": "איצטדיון",
+    "category": "חגים ומקומות",
+    "code": "1F3DF",
+    "author": "Martin Wehl"
+  },
+  {
+    "slug": "classical-building",
+    "name": "מבנה קלאסי",
+    "category": "חגים ומקומות",
+    "code": "1F3DB",
+    "author": "Martin Wehl"
+  }
+]

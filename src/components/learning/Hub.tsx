@@ -35,6 +35,7 @@ export function Hub({
             {(
               {
                 kindergarten: [
+                  ["/coloring", "דפי צביעה לגן"],
                   ["/worksheets/garden-feeling-sequence", "קלפים למפגש"],
                   ["/learn/garden-week", "תכנון שבוע בגן"],
                   ["/magazine/category/kindergarten", "מדריכי הגן"],

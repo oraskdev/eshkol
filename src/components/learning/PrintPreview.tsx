@@ -2,12 +2,11 @@
 
 import { useRef, useState } from "react";
 import "./public-preview.css";
+import { PreviewImage } from "./PreviewImage";
 
 export function PrintPreview({ item, title }: { item: string; title: string }) {
   const dialog = useRef<HTMLDialogElement>(null);
   const [fitPage, setFitPage] = useState(false);
-  const [error, setError] = useState(false);
-  const [attempt, setAttempt] = useState(0);
   const src = "/api/learning/preview/" + encodeURIComponent(item);
   return (
     <figure className="print-preview">
@@ -21,7 +20,7 @@ export function PrintPreview({ item, title }: { item: string; title: string }) {
         }}>הגדלה <span aria-hidden="true">⤢</span></a>
       </figcaption>
       <div className="print-preview-desk">
-        {!error ? <img key={attempt} src={src} width="840" height="1188" alt={"העמוד הראשון של " + title + " עם סימן המים של KitaAlef"} onError={() => setError(true)} /> : <div className="worksheet-preview-error"><span>לא הצלחנו לטעון את התצוגה המקדימה. נסו שוב או המשיכו לעיין בדף.</span><button type="button" onClick={() => { setAttempt((n) => n + 1); setError(false); }}>טעינה מחדש</button></div>}
+        <PreviewImage key={src} src={src} alt={"העמוד הראשון של " + title + " עם סימן המים של KitaAlef"} />
       </div>
       <dialog ref={dialog} className="print-preview-dialog" aria-label={"תצוגה מוגדלת של " + title}
         onClick={(e) => { if (e.target === e.currentTarget) dialog.current?.close(); }}>
@@ -30,7 +29,7 @@ export function PrintPreview({ item, title }: { item: string; title: string }) {
           <button type="button" onClick={() => dialog.current?.close()}>סגירה ✕</button>
         </div>
         <div className="print-preview-viewport" data-fit={fitPage} role="region" aria-label="עמוד התצוגה המקדימה, ניתן לגלול לאורך ולרוחב" tabIndex={0}>
-          <img loading="lazy" src={src} width="840" height="1188" alt={"עמוד מוגדל · " + title} />
+          <PreviewImage key={src} lazy src={src} alt={"עמוד מוגדל · " + title} />
         </div>
       </dialog>
     </figure>

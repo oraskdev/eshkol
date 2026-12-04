@@ -1,3 +1,4 @@
+import { isolateMath } from "./math-direction";
 import bidiFactory from "bidi-js";
 
 const bidi = bidiFactory();
@@ -44,15 +45,16 @@ export function printText(
   }
   const height = pdf.currentLineHeight(true);
   for (const line of wrappedLines(pdf, value, options.width)) {
-    const levels = bidi.getEmbeddingLevels(line, "rtl");
-    const clusters = [...graphemes.segment(line)];
+    const display = isolateMath(line);
+    const levels = bidi.getEmbeddingLevels(display, "rtl");
+    const clusters = [...graphemes.segment(display)];
     const starts: number[] = [];
     for (const { index, segment } of clusters) {
       for (let i = 0; i < segment.length; i++) starts[index + i] = index;
     }
     const byStart = new Map(clusters.map((c) => [c.index, c.segment]));
     const visual = [
-      ...new Set(bidi.getReorderedIndices(line, levels).map((i) => starts[i])),
+      ...new Set(bidi.getReorderedIndices(display, levels).map((i) => starts[i])),
     ].map((i) => {
       const cluster = byStart.get(i)!;
       return (
@@ -63,6 +65,7 @@ export function printText(
     // can join. The surrounding runs have already been positioned by the bidi algorithm.
     const runs: string[] = [];
     for (const glyph of visual) {
+      if (glyph === "\u2066" || glyph === "\u2069") continue;
       if (
         /^\p{Script=Arabic}/u.test(glyph) &&
         runs.length &&
