@@ -1,6 +1,6 @@
 {
-  "release": "76720efd1d65276de17a56a7cfc5bf472b1cc9b4",
-  "asOf": "2026-12-04T20:27:03.179898+00:00",
+  "release": "297625c9cc61721611379a8f25f97150d6c6e20e",
+  "asOf": "2026-12-04T21:24:11.711010+00:00",
   "site": "https://kitaalef.com",
   "requirement": "Ten distinct appropriate worksheets in each eligible age, subject, and named difficulty. All-level views deduplicate shared worksheets. Unmapped subjects require curriculum assessment.",
   "policy": "age-matched-source-v1",
@@ -33,11 +33,11 @@
   "eligiblePairCount": 435,
   "eligibleCoverage": {
     "total": 1740,
-    "passed": 299,
-    "below": 1441,
-    "empty": 1057
+    "passed": 306,
+    "below": 1434,
+    "empty": 1054
   },
-  "allLevelsMet": 125,
+  "allLevelsMet": 126,
   "snapshot": "worksheet-coverage-matrix.json",
   "liveCatalogue": "https://kitaalef.com/api/learning/worksheet-coverage",
   "publicSitemap": "https://kitaalef.com/sitemap.xml",
@@ -106,31 +106,31 @@
   ],
   "liveEditorialCounts": {
     "guides": 500,
-    "lessons": 528,
-    "worksheets": 1251,
+    "lessons": 529,
+    "worksheets": 1261,
     "games": 31,
     "toolsAndGames": 101,
     "calendarPages": 100,
     "institutions": 56,
     "healthyNewsSources": 113,
-    "publicPagesExcludingNews": 2499,
+    "publicPagesExcludingNews": 2510,
     "reviewedIntents": 824,
     "reviewedPhrases": 4739
   },
-  "uniquePublicCanonicals": 2926,
+  "uniquePublicCanonicals": 2937,
   "printRuntimeRelease": "29f1f31db9899fcefa6d0c687bca08e953956405",
   "latestBatch": {
-    "band": "ד",
+    "band": "ה",
     "subject": "חשבון",
     "added": 10,
     "gradedTasks": 40,
     "newLessons": 1,
     "verifiedPrintPages": 20,
     "allLevelUnion": 15,
-    "receipts": "grade-four-arithmetic-live.json"
+    "receipts": "grade-five-arithmetic-live.json"
   },
   "nextArithmeticBatch": {
-    "band": "ה",
+    "band": "ו",
     "subject": "חשבון",
     "minimum": 10,
     "eligibleNamedLevelCounts": {
@@ -140,6 +140,8 @@
       "העמקה": 0
     },
     "allLevelUnion": 5,
-    "handoff": "Reconcile production before starting. Choose Grade 5-specific evidence and tasks, verify each answer, and review all four difficulties before publishing."
+    "curriculumSource": "https://meyda.education.gov.il/files/mazkirut_pedagogit/matematika/tochnyotlemud/kita6.pdf",
+    "candidateFocus": "Ratios, percentages and scale in Grade 6, as listed in the Ministry syllabus.",
+    "handoff": "Reconcile the current production filters before choosing tasks. Check each answer and all four difficulties before publishing."
   }
 }
