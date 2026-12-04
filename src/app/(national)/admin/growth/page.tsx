@@ -1,3 +1,6 @@
+import { GrowthAssistant } from "./Assistant";
+import { Insights } from "./Insights";
+import { growthPeriod, type GrowthSelection } from "@/lib/growth/period";
 import Link from "next/link";
 import { requireZone } from "@/lib/auth/session";
 import { prisma } from "@/lib/db";
@@ -6,7 +9,7 @@ import { allResources, labels, type Action } from "@/lib/learning/catalog";
 import { allWorksheets } from "@/lib/learning/worksheet-catalog";
 import { worksheetEntries, worksheetSourcesForBand, matchWorksheet, worksheetOptions } from "@/lib/learning/worksheet-filters";
 import { grades } from "@/lib/learning/search";
-import { LiveRefresh } from "../visitors/LiveRefresh";
+import { LiveRefresh } from "@/app/admin/visitors/LiveRefresh";
 import "./growth.css";
 
 export const dynamic = "force-dynamic";
@@ -26,8 +29,8 @@ const groupName = (path: string) => sectionLabel[path === "/" ? "/" : path.split
 function Metric({label, value, hint}: {label: string; value: React.ReactNode; hint: string}) {
   return <div className="growth-metric"><span>{label}</span><strong>{value}</strong><small>{hint}</small></div>;
 }
-function Panel({title, children}: {title:string; children:React.ReactNode}) {
-  return <section className="growth-panel"><h2>{title}</h2>{children}</section>;
+function Panel({title,id,children}: {title:string; id?:string; children:React.ReactNode}) {
+  return <section id={id} className="growth-panel"><h2>{title}</h2>{children}</section>;
 }
 function Empty(){return <p className="growth-muted">אין עדיין נתונים נמדדים בטווח שנבחר.</p>}
 function Rows({rows}: {rows: {name:string; count:number}[]}) {
@@ -57,23 +60,24 @@ function coverage() {
   return {total:cells.length,passed:cells.filter(c=>c.count>=10).length,rows,missing};
 }
 
-export default async function GrowthPage({searchParams}:{searchParams:Promise<{d?:string}>}) {
+export default async function GrowthPage({searchParams}:{searchParams:Promise<GrowthSelection>}) {
   const auth=await requireZone("admin");
   if(!auth.isSuperAdmin) return <p>מרכז הצמיחה זמין למנהל הראשי בלבד.</p>;
-  const n=Number((await searchParams).d), days=[1,7,30,90].includes(n)?n:7;
-  const now=new Date(), since=new Date(+now-days*864e5), prior=new Date(+since-days*864e5);
+  const now=new Date();
+  const period=growthPeriod(await searchParams,now);
+  const {days,since,until,prior,priorUntil}=period;
   const monthStart=new Date(Date.UTC(now.getUTCFullYear(),now.getUTCMonth(),1));
   const [traffic, totalAccounts, newAccounts, previousAccounts, verified, personas, activity, funnel, topSheets, news, radar, spend, reserve, published] = await Promise.all([
-    visitorStats(days),
+    visitorStats(days,period),
     prisma.learningAccount.count(),
-    prisma.learningAccount.count({where:{createdAt:{gte:since}}}),
-    prisma.learningAccount.count({where:{createdAt:{gte:prior,lt:since}}}),
+    prisma.learningAccount.count({where:{createdAt:{gte:since,lt:until}}}),
+    prisma.learningAccount.count({where:{createdAt:{gte:prior,lt:priorUntil}}}),
     prisma.learningAccount.count({where:{verifiedAt:{not:null}}}),
-    prisma.learningAccount.groupBy({by:["persona"],where:{createdAt:{gte:since}},_count:{_all:true}}),
-    prisma.learningEvent.groupBy({by:["kind"],where:{at:{gte:since}},_count:{_all:true}}),
-    prisma.learningConversion.groupBy({by:["action","stage"],where:{day:{gte:dayKey(since),lte:dayKey(now)}},_sum:{count:true}}),
-    prisma.learningEvent.groupBy({by:["slug"],where:{at:{gte:since},slug:{startsWith:"ws-"},kind:{in:["download","print","share","save"]}},_count:{slug:true},orderBy:{_count:{slug:"desc"}},take:20}),
-    prisma.publication.count({where:{channel:"news",status:"PUBLISHED",publishedAt:{gte:since,lte:now}}}),
+    prisma.learningAccount.groupBy({by:["persona"],where:{createdAt:{gte:since,lt:until}},_count:{_all:true}}),
+    prisma.learningEvent.groupBy({by:["kind"],where:{at:{gte:since,lt:until}},_count:{_all:true}}),
+    prisma.learningConversion.groupBy({by:["action","stage"],where:{day:{gte:dayKey(since),lte:period.last}},_sum:{count:true}}),
+    prisma.learningEvent.groupBy({by:["slug"],where:{at:{gte:since,lt:until},slug:{startsWith:"ws-"},kind:{in:["download","print","share","save"]}},_count:{slug:true},orderBy:{_count:{slug:"desc"}},take:20}),
+    prisma.publication.count({where:{channel:"news",status:"PUBLISHED",publishedAt:{gte:since,lt:until}}}),
     prisma.radarRun.findFirst({where:{finishedAt:{not:null}},orderBy:{finishedAt:"desc"},select:{finishedAt:true,checked:true,published:true}}),
     prisma.editorialCharge.aggregate({where:{createdAt:{gte:monthStart}},_sum:{billedMicros:true}}),
     prisma.editorialCharge.aggregate({where:{createdAt:{gte:monthStart},billedMicros:null},_sum:{reservedMicros:true}}),
@@ -90,6 +94,7 @@ export default async function GrowthPage({searchParams}:{searchParams:Promise<{d
   }
   const sortedFunnel=[...stages].sort((a,b)=>b[1].prompt-a[1].prompt);
   const prompts=sortedFunnel.reduce((a,[,v])=>a+v.prompt,0), registered=sortedFunnel.reduce((a,[,v])=>a+v.registered,0);
+  const previousTraffic=await visitorStats(days,{since:prior,until:priorUntil});
   const peak=Math.max(1,...traffic.byDay.map(d=>d.views));
   const guides=published.find(r=>r.channel==="magazine")?._count._all??0;
   const newsTotal=published.find(r=>r.channel==="news")?._count._all??0;
@@ -108,14 +113,14 @@ export default async function GrowthPage({searchParams}:{searchParams:Promise<{d
   else recommendations.push({title:"לבדוק הזדמנויות אורגניות",why:"פתחו את דוח Google כדי לבדוק ביטויים ועמודים עם חשיפות ומיקום ממוצע 4–20.",href:"/admin/analytics/search"});
   if(!radar?.finishedAt || +now - +radar.finishedAt>60*60*1000) recommendations.push({title:"לבדוק את מנוע החדשות",why:"לא זוהתה סריקה שהסתיימה בשעה האחרונה. בדקו זמינות ותור עבודה.",href:"/admin/learning"});
   return <div className="growth" dir="rtl">
-    <header className="growth-header">
+    <header id="overview" className="growth-header">
       <div><span className="growth-kicker">KitaAlef · ניהול ארצי</span><h1>מרכז הצמיחה</h1><p>תנועה, שימוש, הרשמות, תוכן והחלטות — במקום אחד.</p></div>
-      <nav className="growth-ranges" aria-label="טווח הדוח">{[1,7,30,90].map(d=><Link href={"/admin/growth?d="+d} aria-current={days===d?"page":undefined} key={d}>{d===1?"24 שעות":d+" ימים"}</Link>)}</nav>
+      <nav className="growth-ranges" aria-label="טווח הדוח">{["1","yesterday","7","30","90","365"].map(d=><Link href={"/admin/growth?d="+d} aria-current={period.label===d?"page":undefined} key={d}>{d==="1"?"היום":d==="yesterday"?"אתמול":d==="365"?"שנה":d+" ימים"}</Link>)}</nav>
     </header>
-    <div className="growth-utility"><a className="growth-export" href={"/admin/growth/export?d="+days}>ייצוא CSV</a><LiveRefresh defaultAuto={false} intervalMs={60000} updated={new Intl.DateTimeFormat("he-IL",{timeZone:"Asia/Jerusalem",hour:"2-digit",minute:"2-digit",second:"2-digit"}).format(now)}/></div>
+    <form className="growth-period" action="/admin/growth"><label>מתאריך<input type="date" required name="from" defaultValue={period.first}/></label><label>עד תאריך<input type="date" required name="to" defaultValue={period.last}/></label><button>הצגת הטווח</button><small>ימי הדוח לפי UTC · נתוני צפייה גולמיים נשמרים עד 180 יום</small></form>{period.invalid && <p role="alert">בחרו טווח תקין של עד שנה שמסתיים היום או לפניו. מוצגים שבעת הימים האחרונים.</p>}<div id="reports" className="growth-utility"><a className="growth-export" href={"/admin/growth/export?"+period.query}>ייצוא CSV</a><LiveRefresh defaultAuto={false} intervalMs={60000} updated={new Intl.DateTimeFormat("he-IL",{timeZone:"Asia/Jerusalem",hour:"2-digit",minute:"2-digit",second:"2-digit"}).format(now)}/></div>
     <div className="growth-metrics">
       <Metric label="פעילים באתר כעת" value={fmt(traffic.live)} hint="אותות פעילות בהסכמה, 5 דקות"/>
-      <Metric label="צפיות בטווח" value={fmt(traffic.views)} hint="מדידה בהסכמה בלבד"/>
+      <Metric label="צפיות בטווח" value={fmt(traffic.views)} hint={fmt(previousTraffic.views)+" צפיות בטווח ההשוואה הקודם"}/>
       <Metric label="מבקרים יומיים מצטברים" value={fmt(traffic.uniques)} hint="אומדן; אינו מספר אנשים ייחודיים לכל התקופה"/>
       <Metric label="נרשמים חדשים" value={fmt(newAccounts)} hint={fmt(previousAccounts)+" בטווח הקודם באותו אורך"}/>
       <Metric label="חשבונות למידה" value={fmt(totalAccounts)} hint={fmt(verified)+" עם אימייל מאומת"}/>
@@ -123,23 +128,23 @@ export default async function GrowthPage({searchParams}:{searchParams:Promise<{d
       <Metric label="אירועי שיתוף" value={fmt(events.share??0)} hint="פעולת שיתוף באתר, לא אישור מסירה"/>
       <Metric label="הרשמות מתוך בקשת התחברות" value={rate(registered,prompts)} hint="יחס ספירות; אינו משפך משתמשים ייחודיים"/>
     </div>
-    <Panel title="מה כדאי לעשות עכשיו">
+    <Panel id="opportunities" title="מה כדאי לעשות עכשיו">
       <div className="growth-recommendations">{recommendations.map(r=><Link key={r.title} href={r.href}><strong>{r.title}</strong><span>{r.why}</span><small>לבדיקה ←</small></Link>)}</div>
       <p className="growth-muted">המלצות מבוססות כללים ונתונים זמינים. הן אינן מבטיחות תנועה או דירוג, ואין שינוי אוטומטי בתוכן מכאן.</p>
     </Panel>
-    <Panel title="מגמת התנועה">
-      {traffic.byDay.length?<><div className="growth-chart" dir="ltr" role="img" aria-label="צפיות יומיות לפי תאריך">{traffic.byDay.map(d=><div key={d.day} title={d.day+": "+d.views}><div className="growth-chart-track"><i style={{height:100*d.views/peak+"%"}}/></div><small>{traffic.byDay.length<=31?d.day.slice(5):""}</small></div>)}</div><details><summary>טבלת הנתונים המדויקת</summary><div className="growth-table"><table><thead><tr><th>תאריך</th><th>צפיות</th><th>מבקרים יומיים</th></tr></thead><tbody>{traffic.byDay.map(d=><tr key={d.day}><td>{d.day}</td><td>{fmt(d.views)}</td><td>{fmt(d.visitors)}</td></tr>)}</tbody></table></div></details></>:<Empty/>}
+    <Panel id="trends" title="מגמת התנועה">
+      {traffic.byDay.length?<><div className="growth-chart" dir="ltr" role="group" aria-label="צפיות יומיות. בחרו יום להצגת הדוח שלו">{traffic.byDay.map(d=><div key={d.day} title={d.day+": "+d.views}><a className="growth-chart-track" aria-label={d.day+" · "+d.views+" צפיות"} href={"/admin/growth?from="+d.day+"&to="+d.day}><i style={{height:100*d.views/peak+"%"}}/></a><small>{traffic.byDay.length<=31?d.day.slice(5):""}</small></div>)}</div><details><summary>טבלת הנתונים המדויקת</summary><div className="growth-table"><table><thead><tr><th>תאריך</th><th>צפיות</th><th>מבקרים יומיים</th></tr></thead><tbody>{traffic.byDay.map(d=><tr key={d.day}><td>{d.day}</td><td>{fmt(d.views)}</td><td>{fmt(d.visitors)}</td></tr>)}</tbody></table></div></details></>:<Empty/>}
       <Link href="/admin/visitors">לתנועה בזמן אמת, מקורות, מכשירים ומדינות ←</Link>
     </Panel>
     <div className="growth-grid">
-      <Panel title="הדפים המובילים"><div className="growth-table"><table><thead><tr><th>עמוד</th><th>צפיות</th><th>מבקרים</th></tr></thead><tbody>{traffic.pages.map(p=><tr key={p.path}><td><Link href={p.path} target="_blank" rel="noopener">{groupName(p.path)}<small className="growth-path" dir="ltr">{p.path}</small></Link></td><td>{fmt(p.views)}</td><td>{fmt(p.visitors)}</td></tr>)}</tbody></table>{!traffic.pages.length&&<Empty/>}</div></Panel>
-      <Panel title="מקורות כניסה"><Rows rows={traffic.referrers}/><p className="growth-muted">כניסות ללא referrer אינן מיוחסות למקור מסוים.</p><h3>מכשירים</h3><Rows rows={traffic.devices}/><h3>מדינות</h3><Rows rows={traffic.countries}/></Panel>
-      <Panel title="מה עושים באתר"><Rows rows={activity.map(a=>({name:actionLabel(a.kind),count:a._count._all})).sort((a,b)=>b.count-a.count)}/><h3>קהל הנרשמים החדשים</h3><Rows rows={personas.map(p=>({name:p.persona??"לא נבחר",count:p._count._all})).sort((a,b)=>b.count-a.count)}/></Panel>
-      <Panel title="דפי העבודה המבוקשים"><div className="growth-table"><table><thead><tr><th>דף</th><th>פעולות נמדדות</th></tr></thead><tbody>{topSheets.flatMap(r=>{const w=sheetBySlug.get(r.slug);return w?[<tr key={r.slug}><td><Link href={"/worksheets/"+w.slug}>{w.title}</Link><small className="growth-path">{w.band}</small></td><td>{fmt(r._count.slug)}</td></tr>]:[]})}</tbody></table>{!topSheets.length&&<Empty/>}</div><p className="growth-muted">סכום אירועי הורדה, הדפסה, שיתוף ושמירה; לא משתמשים ייחודיים.</p></Panel>
+      <Panel id="content" title="הדפים המובילים"><div className="growth-table"><table><thead><tr><th>עמוד</th><th>צפיות</th><th>מבקרים</th></tr></thead><tbody>{traffic.pages.map(p=><tr key={p.path}><td><Link href={p.path} target="_blank" rel="noopener">{groupName(p.path)}<small className="growth-path" dir="ltr">{p.path}</small></Link></td><td>{fmt(p.views)}</td><td>{fmt(p.visitors)}</td></tr>)}</tbody></table>{!traffic.pages.length&&<Empty/>}</div></Panel>
+      <Panel id="acquisition" title="מקורות כניסה"><Rows rows={traffic.referrers}/><p className="growth-muted">כניסות ללא referrer אינן מיוחסות למקור מסוים.</p><h3>מכשירים</h3><Rows rows={traffic.devices}/><h3>מדינות</h3><Rows rows={traffic.countries}/></Panel>
+      <Panel id="behavior" title="מה עושים באתר"><Rows rows={activity.map(a=>({name:actionLabel(a.kind),count:a._count._all})).sort((a,b)=>b.count-a.count)}/><h3>קהל הנרשמים החדשים</h3><Rows rows={personas.map(p=>({name:p.persona??"לא נבחר",count:p._count._all})).sort((a,b)=>b.count-a.count)}/></Panel>
+      <Panel id="worksheets" title="דפי העבודה המבוקשים"><div className="growth-table"><table><thead><tr><th>דף</th><th>פעולות נמדדות</th></tr></thead><tbody>{topSheets.flatMap(r=>{const w=sheetBySlug.get(r.slug);return w?[<tr key={r.slug}><td><Link href={"/worksheets/"+w.slug}>{w.title}</Link><small className="growth-path">{w.band}</small></td><td>{fmt(r._count.slug)}</td></tr>]:[]})}</tbody></table>{!topSheets.length&&<Empty/>}</div><p className="growth-muted">סכום אירועי הורדה, הדפסה, שיתוף ושמירה; לא משתמשים ייחודיים.</p></Panel>
     </div>
     <div id="growth-funnel"><Panel title="הרשמה לפי פעולה"><p className="growth-muted">ספירות ממבקרים שאישרו מדידה. היחס בין אירועים אינו שיעור המרה של אנשים ייחודיים. הטווח לפי ימי המדידה.</p><div className="growth-table"><table><thead><tr><th>פעולה</th><th>פתיחת טופס</th><th>הרשמות</th><th>כניסות</th><th>יחס הרשמות/פתיחות</th></tr></thead><tbody>{sortedFunnel.map(([a,v])=><tr key={a}><td>{actionLabel(a)}</td><td>{fmt(v.prompt)}</td><td>{fmt(v.registered)}</td><td>{fmt(v.login)}</td><td>{rate(v.registered,v.prompt)}</td></tr>)}</tbody></table>{!sortedFunnel.length&&<Empty/>}</div></Panel></div>
     <div className="growth-grid">
-      <Panel title="מלאי תוכן והפקה"><div className="growth-mini-metrics"><Metric label="דפי עבודה" value={fmt(sheets.length)} hint="קטלוג ציבורי"/><Metric label="שיעורים" value={fmt(lessons.length)} hint="קטלוג ציבורי"/><Metric label="מדריכי מגזין" value={fmt(guides)} hint="פורסמו"/><Metric label="חדשות" value={fmt(newsTotal)} hint={fmt(news)+" בטווח"}/></div><p>סריקת חדשות אחרונה שהושלמה: {radar?.finishedAt?radar.finishedAt.toLocaleString("he-IL",{timeZone:"Asia/Jerusalem"}):"אין נתון"}.</p><Link href="/admin/learning">לניהול התוכן והמערכת ←</Link></Panel>
+      <Panel id="news" title="מלאי תוכן והפקה"><div className="growth-mini-metrics"><Metric label="דפי עבודה" value={fmt(sheets.length)} hint="קטלוג ציבורי"/><Metric label="שיעורים" value={fmt(lessons.length)} hint="קטלוג ציבורי"/><Metric label="מדריכי מגזין" value={fmt(guides)} hint="פורסמו"/><Metric label="חדשות" value={fmt(newsTotal)} hint={fmt(news)+" בטווח"}/></div><p>סריקת חדשות אחרונה שהושלמה: {radar?.finishedAt?radar.finishedAt.toLocaleString("he-IL",{timeZone:"Asia/Jerusalem"}):"אין נתון"}.</p><Link href="/admin/learning">לניהול התוכן והמערכת ←</Link></Panel>
       <Panel title="SEO ומנועי חיפוש"><p>Google Search Console: {gscConfigured?"הוגדרה תצורה; יש לאמת קבלת נתונים בפועל.":"חיבור טרם הוגדר."}</p><p>מפת האתר: <a href="/sitemap.xml" target="_blank" rel="noopener">sitemap.xml</a></p><p className="growth-muted">עמודים שפורסמו אינם בהכרח עמודים מאונדקסים. דוח Google מציג נתוני ספק רק לאחר חיבור תקין.</p><Link href="/admin/analytics/search">ביצועי Google, בדיקת אינדוקס ומפות ←</Link><p><a href="https://www.bing.com/webmasters/" target="_blank" rel="noopener">Bing Webmaster Tools ←</a></p></Panel>
     </div>
     <div id="growth-coverage"><Panel title="לאן לכוון עכשיו — פערי תוכן">
@@ -149,6 +154,8 @@ export default async function GrowthPage({searchParams}:{searchParams:Promise<{d
       <div className="growth-table"><table><thead><tr><th>שכבה</th><th>הושלמו</th><th>חסרים</th><th>כיסוי</th></tr></thead><tbody>{cov.rows.map(r=><tr key={r.band}><td>{r.band}</td><td>{fmt(r.passed)} / {fmt(r.total)}</td><td>{fmt(r.total-r.passed)}</td><td>{rate(r.passed,r.total)}</td></tr>)}</tbody></table></div>
       <h3>הזדמנויות תוכן — עדיפות ראשונית למקצועות הליבה</h3><div className="growth-table"><table><thead><tr><th>גיל</th><th>מקצוע</th><th>רמה</th><th>דפים קיימים</th><th>השלמה</th></tr></thead><tbody>{cov.missing.map(c=><tr key={JSON.stringify([c.band,c.subject,c.level])}><td>{c.band}</td><td>{c.subject}</td><td>{c.level}</td><td>{c.count}</td><td><Link href={"/worksheets?"+new URLSearchParams({band:c.band,subject:c.subject,level:c.level}).toString()}>חסרים {10-c.count} ←</Link></td></tr>)}</tbody></table></div>
     </Panel></div>
-    <Panel title="עלויות ותפעול"><div className="growth-mini-metrics"><Metric label="הוצאות עריכה החודש" value={"$"+((spend._sum.billedMicros??0)/1e6).toFixed(2)} hint="ספר חיובים פנימי, UTC; לא חשבונית ספק"/><Metric label="חיובים שמורים שטרם נסגרו" value={"$"+((reserve._sum.reservedMicros??0)/1e6).toFixed(2)} hint="התחייבויות AI בעריכה בלבד"/></div><p className="growth-muted">לא כולל תשתית, חדשות ממקורות בתשלום או חיובי AI אחרים שאינם בספר העריכה.</p></Panel>
+    <Panel id="cost" title="עלויות ותפעול"><div className="growth-mini-metrics"><Metric label="הוצאות עריכה החודש" value={"$"+((spend._sum.billedMicros??0)/1e6).toFixed(2)} hint="ספר חיובים פנימי, UTC; לא חשבונית ספק"/><Metric label="חיובים שמורים שטרם נסגרו" value={"$"+((reserve._sum.reservedMicros??0)/1e6).toFixed(2)} hint="התחייבויות AI בעריכה בלבד"/></div><p className="growth-muted">לא כולל תשתית, חדשות ממקורות בתשלום או חיובי AI אחרים שאינם בספר העריכה.</p></Panel>
+    <GrowthAssistant/>
+    <Insights period={period} live={traffic.active} gaps={cov.missing}/>
   </div>;
 }

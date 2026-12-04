@@ -1,9 +1,10 @@
+import { randomUUID } from "node:crypto";
 import { NextRequest, NextResponse } from "next/server";
 import { prisma } from "@/lib/db";
 import { rateLimit } from "@/lib/rate-limit";
 import { israelDate } from "@/lib/dates";
 import { clientIp } from "@/lib/request";
-import { cleanReferrer, deviceOf, isBot, visitorHash } from "@/lib/visitors";
+import { cleanReferrer, deviceOf, isBot } from "@/lib/visitors";
 import { publicBrowsingPath } from "@/lib/public-site";
 import { consentCookie } from "@/lib/site-preferences";
 
@@ -17,7 +18,10 @@ export async function POST(req: NextRequest) {
   const body = await req.json().catch(() => null);
   if (!body || !publicBrowsingPath(body.path) || !["view","presence"].includes(body.kind)) return empty();
   const now = new Date();
-  const visitor = visitorHash(ip, ua, israelDate(now).toISOString().slice(0,10), process.env.SESSION_SECRET || "dev");
+  const day=israelDate(now).toISOString().slice(0,10);
+  const dailyCookie=req.cookies.get("kita_public_day")?.value;
+  const valid=!!dailyCookie && dailyCookie.startsWith(day+".") && /^[0-9a-f-]{36}$/.test(dailyCookie.slice(11));
+  const visitor=valid?dailyCookie!:day+"."+randomUUID();
   const presence = prisma.visitorPresence.upsert({where:{visitor},create:{visitor,path:body.path,lastSeen:now},update:{path:body.path,lastSeen:now}});
   if (body.kind === "view") {
     const country = (req.headers.get("cf-ipcountry") || "").toUpperCase();
@@ -30,5 +34,7 @@ export async function POST(req: NextRequest) {
     prisma.pageView.deleteMany({where:{createdAt:{lt:new Date(now.getTime()-180*864e5)}}}),
     prisma.visitorPresence.deleteMany({where:{lastSeen:{lt:new Date(now.getTime()-864e5)}}}),
   ]);
-  return empty();
+  const response=empty();
+  if(!valid)response.cookies.set("kita_public_day",visitor,{path:"/api/track",httpOnly:true,secure:req.nextUrl.protocol==="https:",sameSite:"strict",maxAge:86400});
+  return response;
 }

@@ -1,3 +1,4 @@
+import { growthReports } from "./growth-reports";
 import { publishInstitutionReport } from "./institution-news";
 import { publishEducationNotices } from "./education-news";
 import { verifyEditionRelease } from "./verify-edition-release";
@@ -16,6 +17,7 @@ const db = new PrismaClient();
 async function run() {
   do {
     const jobs = [
+      ["growth-reports", () => growthReports(db)],
       ["editions", () => publishEditions(db)],
       ["research", () => assessOpportunities(db)],
       ["calendar", () => refreshCalendarLab(db)],

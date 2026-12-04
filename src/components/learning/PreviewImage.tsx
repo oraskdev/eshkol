@@ -1,18 +1,25 @@
 "use client";
+import { signal } from "@/lib/growth/client";
 import { useEffect, useRef, useState } from "react";
 
 export function PreviewImage({ src, alt, lazy }: { src: string; alt: string; lazy?: boolean }) {
   const image = useRef<HTMLImageElement>(null);
+  const reported=useRef("");
+  function failure(){
+    const key=src+"#"+attempt;
+    if(reported.current!==key){reported.current=key;signal("preview-error");}
+    setFailed(true);
+  }
   const [failed, setFailed] = useState(false);
   const [attempt, setAttempt] = useState(0);
   useEffect(() => {
     // An SSR image can finish its request before React attaches the error handler.
     const node = image.current;
-    if (node?.complete && node.currentSrc && !node.naturalWidth) setFailed(true);
+    if (node?.complete && node.currentSrc && !node.naturalWidth) failure();
   }, [src, attempt]);
   if (failed) return <div className="worksheet-preview-error" role="status">
     <span>התצוגה לא נטענה. אפשר לנסות שוב ולהמשיך לעיין בדף.</span>
     <button type="button" onClick={() => { setAttempt(n => n + 1); setFailed(false); }}>טעינה מחדש</button>
   </div>;
-  return <img ref={image} key={attempt} loading={lazy ? "lazy" : undefined} src={src} width="840" height="1188" alt={alt} onError={() => setFailed(true)} />;
+  return <img ref={image} key={attempt} loading={lazy ? "lazy" : undefined} src={src} width="840" height="1188" alt={alt} onError={failure} />;
 }

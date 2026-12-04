@@ -2,8 +2,10 @@ import { Prisma } from "@prisma/client";
 import { prisma } from "@/lib/db";
 import { allPublicPaths } from "@/lib/public-site";
 
-export async function visitorStats(days: number) {
-  const since = new Date(Date.now() - days * 864e5);
+export async function visitorStats(days: number, bounds?: { since:Date; until:Date }) {
+  const since = bounds?.since ?? new Date(Date.now() - days * 864e5);
+  const until = bounds?.until ?? new Date();
+  const timezone = bounds ? "UTC" : "Asia/Jerusalem";
   // Include real published news/magazine pages; never include arbitrary public-looking
   // paths supplied by the tracking client or private classroom paths.
   const articles = await prisma.publication.findMany({
@@ -11,11 +13,11 @@ export async function visitorStats(days: number) {
     select: {channel: true, slug: true},
   });
   const paths = [...new Set([...allPublicPaths(), ...articles.map(a => "/" + a.channel + "/" + a.slug)])];
-  const where = { createdAt: { gte: since }, path: { in: paths } };
-  const filter = Prisma.sql`"createdAt" >= ${since} AND path IN (${Prisma.join(paths)})`;
+  const where = { createdAt: { gte: since, lt:until }, path: { in: paths } };
+  const filter = Prisma.sql`"createdAt" >= ${since} AND "createdAt" < ${until} AND path IN (${Prisma.join(paths)})`;
   const [byDay, pages, referrers, devices, audiences, countries, active, recent] = await Promise.all([
     prisma.$queryRaw<{ day: string; views: bigint; visitors: bigint }[]>`
-      SELECT to_char("createdAt" AT TIME ZONE 'UTC' AT TIME ZONE 'Asia/Jerusalem','YYYY-MM-DD') AS day,
+      SELECT to_char("createdAt" AT TIME ZONE 'UTC' AT TIME ZONE ${timezone},'YYYY-MM-DD') AS day,
       count(*) AS views, count(DISTINCT visitor) AS visitors FROM "PageView" WHERE ${filter} GROUP BY 1 ORDER BY 1`,
     prisma.$queryRaw<{ path: string; views: bigint; visitors: bigint }[]>`
       SELECT path, count(*) AS views, count(DISTINCT visitor) AS visitors FROM "PageView" WHERE ${filter} GROUP BY 1 ORDER BY 2 DESC LIMIT 15`,

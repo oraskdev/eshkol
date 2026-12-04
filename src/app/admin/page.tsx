@@ -1,3 +1,4 @@
+import { redirect } from "next/navigation";
 import Link from "next/link";
 import { prisma } from "@/lib/db";
 import { requireZone } from "@/lib/auth/session";
@@ -12,8 +13,9 @@ import { HeroFigure } from "@/components/world/HeroFigure";
 export const metadata = { title: "לוח בקרה" };
 const ROLE_HE: Record<string, string> = { ADMIN: "מנהל", TEACHER: "מורה", PARENT: "הורה" };
 
-export default async function AdminHome() {
-  await requireZone("admin");
+export default async function AdminHome({searchParams}:{searchParams:Promise<{view?:string}>}) {
+  const auth=await requireZone("admin");
+  if(auth.isSuperAdmin && (await searchParams).view!=="classroom")redirect("/admin/growth");
   const room = await getClassRoom();
   const [o, birthdays, steps] = await Promise.all([
     adminOverview(room.id),

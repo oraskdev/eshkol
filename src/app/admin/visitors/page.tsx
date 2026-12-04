@@ -28,7 +28,8 @@ function Bars({ rows, total, color = "#7c3aed" }: { rows: { name: string; count:
 }
 
 export default async function VisitorsPage({ searchParams }: { searchParams: Promise<{ d?: string }> }) {
-  await requireZone("admin");
+  const auth=await requireZone("admin");
+  if(!auth.isSuperAdmin)return <p>נתוני התנועה הארציים זמינים למנהל הראשי בלבד.</p>;
   const d = Number((await searchParams).d);
   const days = RANGES.some(([n]) => n === d) ? d : 7;
   const s = await visitorStats(days);

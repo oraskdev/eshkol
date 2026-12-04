@@ -1,3 +1,4 @@
+import targets from "../../content/completion/targets.json";
 import { numericInstructions, verifiedCalculation } from "./numeric-proof";
 import {
   discoveredBriefs,
@@ -294,9 +295,9 @@ export async function learningCycle(
     }),
     db.editorialPrintable.findMany({ select: { slug: true, worksheet: true } }),
   ]);
-  const needed = 500 - resources.length - existing.length;
+  const needed = targets.lessons - resources.length - existing.length;
   const sheetGap =
-    1000 -
+    targets.worksheets -
     worksheets.length -
     independent.length -
     existing.reduce(
@@ -909,13 +910,13 @@ export async function learningCycle(
       ]);
       if (
         sheets.some((s) => usedSlugs.has(s.slug)) ||
-        (!current && rows.length + resources.length >= 500) ||
+        (!current && rows.length + resources.length >= targets.lessons) ||
         rows.reduce(
           (n, r) => n + (r.worksheets as unknown[]).length,
           worksheets.length + additional.length,
         ) +
           sheets.length >
-          1000 ||
+          targets.worksheets ||
         [...(current ? [] : [d.title]), ...sheets.map((s) => s.title)].some(
           (t) => titles.has(t),
         )

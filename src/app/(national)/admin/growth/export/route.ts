@@ -1,3 +1,4 @@
+import { growthPeriod } from "@/lib/growth/period";
 import { requireZone } from "@/lib/auth/session";
 import { prisma } from "@/lib/db";
 import { visitorStats } from "@/lib/services/visitor-stats";
@@ -10,13 +11,14 @@ function field(value: string|number) {
 export async function GET(request: Request) {
   const auth=await requireZone("admin");
   if(!auth.isSuperAdmin) return new Response("Forbidden",{status:403,headers:{"Cache-Control":"private, no-store"}});
-  const requested=Number(new URL(request.url).searchParams.get("d"));
-  const days=[1,7,30,90].includes(requested)?requested:7;
-  const since=new Date(Date.now()-days*864e5);
+  const q=new URL(request.url).searchParams;
+  const period=growthPeriod(Object.fromEntries(q));
+  const {days,since,until}=period;
+  if(period.invalid)return new Response("Invalid date range",{status:400,headers:{"Cache-Control":"private, no-store"}});
   const [traffic, newAccounts, actions]=await Promise.all([
-    visitorStats(days),
-    prisma.learningAccount.count({where:{createdAt:{gte:since}}}),
-    prisma.learningEvent.groupBy({by:["kind"],where:{at:{gte:since}},_count:{_all:true}})
+    visitorStats(days,period),
+    prisma.learningAccount.count({where:{createdAt:{gte:since,lt:until}}}),
+    prisma.learningEvent.groupBy({by:["kind"],where:{at:{gte:since,lt:until}},_count:{_all:true}})
   ]);
   const rows:(string|number)[][]=[
     ["section","key","count","secondary","period_days"],
