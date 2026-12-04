@@ -4,7 +4,7 @@
   "private": true,
   "scripts": {
     "dev": "next dev",
-    "build": "prisma generate && next build",
+    "build": "prisma generate && next build && node --conditions=react-server --import tsx scripts/learning/build-printables.ts",
     "start": "next start",
     "start:prod": "node scripts/release-backup.mjs && prisma migrate deploy && tsx prisma/bootstrap.ts && tsx scripts/editorial/publish-guides.ts && node scripts/serve.mjs",
     "typecheck": "tsc --noEmit",
