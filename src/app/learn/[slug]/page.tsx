@@ -1,3 +1,4 @@
+import { PrintPreview } from "@/components/learning/PrintPreview";
 import { DataCitation } from "@/components/learning/DataCitation";
 import Link from "next/link";
 import { notFound } from "next/navigation";
@@ -54,6 +55,7 @@ export default async function ResourcePage({ params }: Props) {
         </p>
         <h1>{r.title}</h1>
         <p>{r.intro}</p>
+        <PrintPreview item={r.slug} title={r.title} />
         {r.method && (
           <section>
             <h2>דרך עבודה</h2>

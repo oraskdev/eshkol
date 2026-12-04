@@ -1,0 +1,20 @@
+.print-preview {margin:1.35rem 0 1.75rem;border:1px solid #cadbd9;border-radius:1.15rem;background:#f4f9f7;color:#193e41;overflow:hidden}
+.print-preview figcaption,.print-preview-toolbar {display:flex;align-items:center;justify-content:space-between;gap:.75rem;padding:.65rem 1rem;font-weight:700}
+.print-preview figcaption small {display:inline-block;margin-inline-start:.5rem;color:#53616a;font-weight:400}
+.print-preview figcaption a,.print-preview-toolbar button {display:inline-flex;align-items:center;gap:.35rem;min-height:44px;color:#07575b;font:inherit;white-space:nowrap}
+.print-preview-desk {display:grid;place-items:center;padding:clamp(.75rem,3vw,1.75rem);background-color:#e5eeed;background-image:radial-gradient(#bdcfcb 1px,transparent 1px);background-size:12px 12px}
+.print-preview-desk img,.print-preview-dialog img {display:block;width:min(100%,29rem);height:auto;background:white;box-shadow:0 4px 18px #17373328}
+.print-preview-dialog {width:min(94vw,56rem);max-width:96vw;max-height:90dvh;overflow:auto;overscroll-behavior:contain;border:1px solid #c8dbdb;border-radius:1rem;padding:0;background:#dfeae7;color:#173c40}
+.print-preview-dialog::backdrop {background:#0a1936b8}
+.print-preview-toolbar {position:sticky;top:0;background:#f7fbfa;border-bottom:1px solid #b9ccc9;z-index:1}
+.print-preview-toolbar strong {overflow-wrap:anywhere}
+.print-preview-toolbar button {border:1px solid #bdd1cd;border-radius:.6rem;background:#fff;padding:0 .65rem;cursor:pointer}
+.print-preview-dialog img {width:min(100%,840px);margin:.5rem auto}
+.public-sample {position:relative;isolation:isolate}
+.public-sample::after {content:"";position:absolute;inset:0;pointer-events:none;background:url('/icons/lockup.webp') center / min(44%,15rem) auto no-repeat;opacity:.13;z-index:1}
+@media print {.print-preview-dialog,.print-preview figcaption a {display:none}}
+.worksheet-result {display:flex;flex-direction:column;min-width:0;align-self:start;border:1px solid #d3dfdf;border-radius:.9rem;background:var(--paper,white);overflow:hidden}
+.portal .worksheet-result > a {padding:1rem 1.1rem;background:transparent;border:0;border-radius:0}
+.worksheet-peek {border-top:1px solid #d6e2df}
+.worksheet-peek summary {cursor:pointer;padding:.7rem 1.1rem;font-weight:600;color:#135b5a;background:#edf6f3;min-height:44px}
+.worksheet-peek img {display:block;width:100%;height:auto}

@@ -1,3 +1,4 @@
+import { PrintPreview } from "@/components/learning/PrintPreview";
 import Link from "next/link";
 import { notFound } from "next/navigation";
 import { findStudio } from "@/lib/learning/studio";
@@ -25,6 +26,7 @@ export default async function Page({ params }: Props) {
           <h1>{s.title}</h1>
           <p>{s.intro}</p>
         </header>
+        <PrintPreview item={"studio-" + s.slug} title={s.title} />
         <section className="resource-preview">
           <h2>איך משתמשים?</h2>
           <p>{s.preview}</p>

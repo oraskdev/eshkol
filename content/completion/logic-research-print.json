@@ -1,0 +1,366 @@
+{
+  "checkedAt": "2026-12-04T17:27:22.401Z",
+  "scope": "Authenticated downloads on the isolated production build and synthetic local PostgreSQL. Public canonicals verified separately.",
+  "rows": [
+    {
+      "url": "https://kitaalef.com/worksheets/lab-parcel-rules",
+      "bytes": 97197,
+      "sha256": "e64b2b3d53a74e80726ae22aa3d5f05e03f191a9b87f9ed98519b4665d0e45b6",
+      "pages": 2,
+      "verifiedQrFooters": 2,
+      "reference": null,
+      "cacheControl": "private, no-store"
+    },
+    {
+      "url": "https://kitaalef.com/worksheets/lab-tile-instructions",
+      "bytes": 98020,
+      "sha256": "8875e5598853783852b496bedaef46e930be78a71e7bd9316a0439b621f5d492",
+      "pages": 2,
+      "verifiedQrFooters": 2,
+      "reference": null,
+      "cacheControl": "private, no-store"
+    },
+    {
+      "url": "https://kitaalef.com/worksheets/lab-queue-turns",
+      "bytes": 97299,
+      "sha256": "c42982d1b9f3ea900e42d7e5fe1cc72e24be2298a2a435e3cd88c5d44cfa99c4",
+      "pages": 2,
+      "verifiedQrFooters": 2,
+      "reference": null,
+      "cacheControl": "private, no-store"
+    },
+    {
+      "url": "https://kitaalef.com/worksheets/lab-undo-stamps",
+      "bytes": 97371,
+      "sha256": "b5ea37f8aa04e9da0e79a61176094c681f52c0d615844ee82162fc9f31c7de07",
+      "pages": 2,
+      "verifiedQrFooters": 2,
+      "reference": null,
+      "cacheControl": "private, no-store"
+    },
+    {
+      "url": "https://kitaalef.com/worksheets/lab-message-pixels",
+      "bytes": 97426,
+      "sha256": "f54726a492000aa96ef4a8a15a53acb70f11ae1b2297284c7393166c20b19319",
+      "pages": 2,
+      "verifiedQrFooters": 2,
+      "reference": null,
+      "cacheControl": "private, no-store"
+    },
+    {
+      "url": "https://kitaalef.com/worksheets/lab-minimum-notebook",
+      "bytes": 97916,
+      "sha256": "a76bee0e1afec563ef1f3ca23e66b898297a29c3c2508159370f9fbe43625098",
+      "pages": 2,
+      "verifiedQrFooters": 2,
+      "reference": null,
+      "cacheControl": "private, no-store"
+    },
+    {
+      "url": "https://kitaalef.com/worksheets/lab-length-code",
+      "bytes": 96907,
+      "sha256": "3c054e012ca7da24c424c78a0663c083ddfb8b3a898ee30502d83604062fe504",
+      "pages": 2,
+      "verifiedQrFooters": 2,
+      "reference": null,
+      "cacheControl": "private, no-store"
+    },
+    {
+      "url": "https://kitaalef.com/worksheets/lab-label-lookup",
+      "bytes": 97491,
+      "sha256": "635e4724c2b545942f4ee5bb320056c21a95e5884485f6656fc2bc804b27bce2",
+      "pages": 2,
+      "verifiedQrFooters": 2,
+      "reference": null,
+      "cacheControl": "private, no-store"
+    },
+    {
+      "url": "https://kitaalef.com/worksheets/lab-bridge-network",
+      "bytes": 96504,
+      "sha256": "653bcf27de5a09fecf4c8308a4849b44f7c41e16222305afd08077f1f2fe546d",
+      "pages": 2,
+      "verifiedQrFooters": 2,
+      "reference": null,
+      "cacheControl": "private, no-store"
+    },
+    {
+      "url": "https://kitaalef.com/worksheets/lab-job-before-job",
+      "bytes": 97307,
+      "sha256": "ef57ee6ddf4fef21f510402e34c40a08c81ebeac8e45b6e3d90082e016c13e1d",
+      "pages": 2,
+      "verifiedQrFooters": 2,
+      "reference": null,
+      "cacheControl": "private, no-store"
+    },
+    {
+      "url": "https://kitaalef.com/worksheets/lab-terrace-area",
+      "bytes": 98627,
+      "sha256": "23e2cbdfb9552369182c36f5e67251809b56182dec736180c9a2387129425531",
+      "pages": 2,
+      "verifiedQrFooters": 2,
+      "reference": null,
+      "cacheControl": "private, no-store"
+    },
+    {
+      "url": "https://kitaalef.com/worksheets/lab-bicycle-deposit",
+      "bytes": 98591,
+      "sha256": "cf5950db3cec953515a343bf7000657960d3da00975e0dbd0cbf3d75e8cf34cf",
+      "pages": 2,
+      "verifiedQrFooters": 2,
+      "reference": null,
+      "cacheControl": "private, no-store"
+    },
+    {
+      "url": "https://kitaalef.com/worksheets/lab-archive-decay",
+      "bytes": 98024,
+      "sha256": "9f7aaf3e44ee5baeb667234b0b2c4b71add0aee124c9a37d429a907293dc7387",
+      "pages": 2,
+      "verifiedQrFooters": 2,
+      "reference": null,
+      "cacheControl": "private, no-store"
+    },
+    {
+      "url": "https://kitaalef.com/worksheets/lab-two-bags",
+      "bytes": 96693,
+      "sha256": "896872bd7c35be02959b25f95f5cf87a94301210f8f48fbdd4a44d1b56e91fb1",
+      "pages": 2,
+      "verifiedQrFooters": 2,
+      "reference": null,
+      "cacheControl": "private, no-store"
+    },
+    {
+      "url": "https://kitaalef.com/worksheets/lab-train-sequence",
+      "bytes": 98606,
+      "sha256": "2fc979cad052fe46e6c342bd006f43a8a4c1d4df901924fc1dc6b87933e68c4a",
+      "pages": 2,
+      "verifiedQrFooters": 2,
+      "reference": null,
+      "cacheControl": "private, no-store"
+    },
+    {
+      "url": "https://kitaalef.com/worksheets/lab-circle-path",
+      "bytes": 99219,
+      "sha256": "e198d9392a6dcc9aad200c0d1cd1110097ca8c98ba44569ff8ba7c1f439594c0",
+      "pages": 2,
+      "verifiedQrFooters": 2,
+      "reference": null,
+      "cacheControl": "private, no-store"
+    },
+    {
+      "url": "https://kitaalef.com/worksheets/lab-pool-flow",
+      "bytes": 97837,
+      "sha256": "5f1b67014823f3c2f40776d360b0a47abcc28c8f4f22656d225d764aa4839bfc",
+      "pages": 2,
+      "verifiedQrFooters": 2,
+      "reference": null,
+      "cacheControl": "private, no-store"
+    },
+    {
+      "url": "https://kitaalef.com/worksheets/lab-score-weights",
+      "bytes": 97584,
+      "sha256": "5095261ccc752f67c55897ae8ef8735b425658f048dca1874707f9c593fb5cdc",
+      "pages": 2,
+      "verifiedQrFooters": 2,
+      "reference": null,
+      "cacheControl": "private, no-store"
+    },
+    {
+      "url": "https://kitaalef.com/worksheets/lab-quadratic-window",
+      "bytes": 97772,
+      "sha256": "daf153750c64c5347b272b30ef488a2874d8fbcaeebeb3b2b315e51e74669c39",
+      "pages": 2,
+      "verifiedQrFooters": 2,
+      "reference": null,
+      "cacheControl": "private, no-store"
+    },
+    {
+      "url": "https://kitaalef.com/worksheets/lab-map-scale",
+      "bytes": 97666,
+      "sha256": "2fe7a1c21225c5055b4defad106e39a5640e8262e627d231b8510aef2827d645",
+      "pages": 2,
+      "verifiedQrFooters": 2,
+      "reference": null,
+      "cacheControl": "private, no-store"
+    },
+    {
+      "url": "https://kitaalef.com/worksheets/lab-library-hours",
+      "bytes": 98314,
+      "sha256": "faf994ed880ab0f1a0a89bfb3f1640f151004f77e2aef96f33d4aa9803f8c0fc",
+      "pages": 2,
+      "verifiedQrFooters": 2,
+      "reference": null,
+      "cacheControl": "private, no-store"
+    },
+    {
+      "url": "https://kitaalef.com/worksheets/lab-allocation-cards",
+      "bytes": 97625,
+      "sha256": "4efdf7a532085f66a2e45c3ba7b5ee5e29081c65ab6b3f72ee87ef7625ff1d5b",
+      "pages": 2,
+      "verifiedQrFooters": 2,
+      "reference": null,
+      "cacheControl": "private, no-store"
+    },
+    {
+      "url": "https://kitaalef.com/worksheets/lab-followup-gaps",
+      "bytes": 97985,
+      "sha256": "69e62d677b5f50a8d5acf0e5bfc4f871dd1f1ff94fc8415d62c2984594394eae",
+      "pages": 2,
+      "verifiedQrFooters": 2,
+      "reference": null,
+      "cacheControl": "private, no-store"
+    },
+    {
+      "url": "https://kitaalef.com/worksheets/lab-sampling-frame-bus",
+      "bytes": 97386,
+      "sha256": "78705394a41a21dcfcf13f23cec22e63148f09535dedf8f48c2f99ee89483b8e",
+      "pages": 2,
+      "verifiedQrFooters": 2,
+      "reference": null,
+      "cacheControl": "private, no-store"
+    },
+    {
+      "url": "https://kitaalef.com/worksheets/lab-campus-weights",
+      "bytes": 97091,
+      "sha256": "d91647bee1c79a4d2effa4abf1ebac3bea11ece01ba959032c6edad1c2fa8aed",
+      "pages": 2,
+      "verifiedQrFooters": 2,
+      "reference": null,
+      "cacheControl": "private, no-store"
+    },
+    {
+      "url": "https://kitaalef.com/worksheets/lab-coding-agreement",
+      "bytes": 97658,
+      "sha256": "21e606718fa6cb9787b4451ffd1a83d732906475ee45637174b94c44e34ee072",
+      "pages": 2,
+      "verifiedQrFooters": 2,
+      "reference": null,
+      "cacheControl": "private, no-store"
+    },
+    {
+      "url": "https://kitaalef.com/worksheets/lab-task-order",
+      "bytes": 97612,
+      "sha256": "9081e64b8865c18961f2935be0689773cdf99b603e13929b963cff481d15ce35",
+      "pages": 2,
+      "verifiedQrFooters": 2,
+      "reference": null,
+      "cacheControl": "private, no-store"
+    },
+    {
+      "url": "https://kitaalef.com/worksheets/lab-attention-clicks",
+      "bytes": 97408,
+      "sha256": "1c6499a3d3ff9009cd10a48fb352b58b5c851ea5be1617f7be7533945071c6d8",
+      "pages": 2,
+      "verifiedQrFooters": 2,
+      "reference": null,
+      "cacheControl": "private, no-store"
+    },
+    {
+      "url": "https://kitaalef.com/worksheets/lab-seminar-clusters",
+      "bytes": 97293,
+      "sha256": "be13fcb93c275e30a3ed4912c6468d1d2e969ea025ab1b0de79f74f29ea81af7",
+      "pages": 2,
+      "verifiedQrFooters": 2,
+      "reference": null,
+      "cacheControl": "private, no-store"
+    },
+    {
+      "url": "https://kitaalef.com/worksheets/lab-interval-reading",
+      "bytes": 97623,
+      "sha256": "a99285b3e0501d0e0505666b26999dbc8a8143d08427e90ab3d2bb9fd55a65ca",
+      "pages": 2,
+      "verifiedQrFooters": 2,
+      "reference": null,
+      "cacheControl": "private, no-store"
+    },
+    {
+      "url": "https://kitaalef.com/worksheets/lab-sound-soup",
+      "bytes": 96328,
+      "sha256": "71e01463ed2b9494fc0ca6239c59e36ab192abebe2dff0d3f3e2fbe07328c174",
+      "pages": 2,
+      "verifiedQrFooters": 2,
+      "reference": null,
+      "cacheControl": "private, no-store"
+    },
+    {
+      "url": "https://kitaalef.com/worksheets/lab-syllable-train",
+      "bytes": 96541,
+      "sha256": "ecceb1ae454e5188514b64f1a9ce690f3c0997c5c218867d36c9301726d6f0b7",
+      "pages": 2,
+      "verifiedQrFooters": 2,
+      "reference": null,
+      "cacheControl": "private, no-store"
+    },
+    {
+      "url": "https://kitaalef.com/worksheets/lab-rhyme-postman",
+      "bytes": 96722,
+      "sha256": "b5667c31fba966246eca91f7cfa6602e2a50888a6c4198c0bbf836b5f457e213",
+      "pages": 2,
+      "verifiedQrFooters": 2,
+      "reference": null,
+      "cacheControl": "private, no-store"
+    },
+    {
+      "url": "https://kitaalef.com/worksheets/lab-cover-title",
+      "bytes": 96693,
+      "sha256": "465efc5374ff4a057e8ce970bee234ae960ad2daeb6db61f934a40ccaaa8e5ee",
+      "pages": 2,
+      "verifiedQrFooters": 2,
+      "reference": null,
+      "cacheControl": "private, no-store"
+    },
+    {
+      "url": "https://kitaalef.com/worksheets/lab-pointer-path",
+      "bytes": 96834,
+      "sha256": "f730d2c44132dcee65ee678be881a006a79ff1ce10f8f5102041e0a9e030def4",
+      "pages": 2,
+      "verifiedQrFooters": 2,
+      "reference": null,
+      "cacheControl": "private, no-store"
+    },
+    {
+      "url": "https://kitaalef.com/worksheets/lab-word-steps",
+      "bytes": 96555,
+      "sha256": "7005186a4e82a386ed38b178e2e66eee9e090b42eb1e72574970c2ab03fc74f4",
+      "pages": 2,
+      "verifiedQrFooters": 2,
+      "reference": null,
+      "cacheControl": "private, no-store"
+    },
+    {
+      "url": "https://kitaalef.com/worksheets/lab-note-or-picture",
+      "bytes": 96446,
+      "sha256": "d264c1124cffc7ccfb7fbcb35e8ffd778ea8c972c83b0896620dd6e500e9ac97",
+      "pages": 2,
+      "verifiedQrFooters": 2,
+      "reference": null,
+      "cacheControl": "private, no-store"
+    },
+    {
+      "url": "https://kitaalef.com/worksheets/lab-missing-ending",
+      "bytes": 96683,
+      "sha256": "809bf6765234fccf751b2319b4aaeaf0064a11fbd7b7665bced5f473013b6380",
+      "pages": 2,
+      "verifiedQrFooters": 2,
+      "reference": null,
+      "cacheControl": "private, no-store"
+    },
+    {
+      "url": "https://kitaalef.com/worksheets/lab-label-swap",
+      "bytes": 96654,
+      "sha256": "dec3d3881ad09c9861c0807b8a9cc0e05eca2b6c4f43503a5e0e7bdb8d5b9fab",
+      "pages": 2,
+      "verifiedQrFooters": 2,
+      "reference": null,
+      "cacheControl": "private, no-store"
+    },
+    {
+      "url": "https://kitaalef.com/worksheets/lab-matching-moon",
+      "bytes": 96765,
+      "sha256": "7b128fd1389abc9b58789d57f597950609673ace527455ed99266c6462826d4d",
+      "pages": 2,
+      "verifiedQrFooters": 2,
+      "reference": null,
+      "cacheControl": "private, no-store"
+    }
+  ]
+}

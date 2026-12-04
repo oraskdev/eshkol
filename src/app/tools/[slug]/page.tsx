@@ -1,3 +1,4 @@
+import "@/components/learning/public-preview.css";
 import Link from "next/link";
 import { notFound } from "next/navigation";
 import { findTool } from "@/lib/learning/tool-catalog";
@@ -29,7 +30,7 @@ export default async function Page({ params }: Props) {
         <p>{t.group}</p>
         <h1>{t.title}</h1>
         <p>{t.description}</p>
-        <section className="resource-preview">
+        <section className="resource-preview public-sample" aria-label="תצוגה מקדימה">
           <h2>איך מחשבים?</h2>
           <p>{t.rule}</p>
           <h3>דוגמה פתורה</h3>

@@ -1,0 +1,18 @@
+"use client";
+
+import { useState } from "react";
+import "./public-preview.css";
+
+export function WorksheetPeek({ slug, title }: { slug: string; title: string }) {
+  const [shown, setShown] = useState(false);
+  const src = "/api/learning/preview/ws-" + slug;
+  return (
+    <details className="worksheet-peek" name="worksheet-peek" onToggle={(event) => {
+      if (event.currentTarget.open) setShown(true);
+    }}>
+      <summary>תצוגה מקדימה</summary>
+      {shown && <img loading="lazy" src={src} width="840" height="1188" alt={"הצצה לעמוד הראשון · " + title} />}
+      <noscript><a href={src}>פתיחת תמונת העמוד הראשון</a></noscript>
+    </details>
+  );
+}

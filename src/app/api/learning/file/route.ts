@@ -1,13 +1,10 @@
-import { editorialSolutions } from "@/lib/learning/editorial-solutions";
+import { publicPrint } from "@/lib/learning/public-print";
 import { findStudio, validTheme } from "@/lib/learning/studio";
 import { validFileTicket } from "@/lib/learning/file-tickets";
-import { findWorksheet } from "@/lib/learning/worksheet-catalog";
-import answerBank from "@/lib/learning/worksheet-answers.json";
 import { teachingExport, annualICS } from "@/lib/learning/exports";
 import { buildSheet } from "@/lib/learning/math-sheet";
-import { publicationAction, sectionsOf } from "@/lib/editorial/read";
+import { sectionsOf } from "@/lib/editorial/read";
 import { learner, json } from "@/lib/learning/access";
-import { findResource } from "@/lib/learning/catalog";
 import { worksheetPDF } from "@/lib/learning/pdf";
 import { rateLimit } from "@/lib/rate-limit";
 export const dynamic = "force-dynamic";
@@ -20,31 +17,8 @@ export async function GET(req: Request) {
       { error: "קישור ההורדה פג. אפשר לבקש קובץ חדש בעמוד המשאב." },
       403,
     );
-  const key = u.searchParams.get("slug") || "",
-    sheet = findWorksheet(key),
-    article = await publicationAction(key),
-    r = article
-      ? {
-          slug: key,
-          title: article.title,
-          intro: article.intro,
-          subject: "",
-          example: "",
-          centers: [],
-          band: "",
-        }
-      : sheet
-        ? {
-            slug: key,
-            title: sheet.title,
-            intro: sheet.intro,
-            method: sheet.method,
-            subject: sheet.topic,
-            example: sheet.preview,
-            centers: [],
-            band: sheet.band,
-          }
-        : findResource(key);
+  const key = u.searchParams.get("slug") || "";
+  const { sheet, article, resource: r, exercises: originalExercises } = await publicPrint(key);
   const studio = findStudio(key);
   if (studio) {
     const theme = u.searchParams.get("theme");
@@ -109,7 +83,7 @@ export async function GET(req: Request) {
   }
   let exercises:
     { prompt: string; answer: string | number; why: string }[] | undefined =
-    sheet ? answerBank[sheet.slug as keyof typeof answerBank] ?? editorialSolutions().answers[sheet.slug] : undefined;
+    originalExercises;
   if (u.searchParams.has("seed")) {
     try {
       exercises = buildSheet(
