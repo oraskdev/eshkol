@@ -1,5 +1,5 @@
 {
-  "verifiedAt": "2026-12-04T02:59:36.401Z",
+  "verifiedAt": "2026-12-04T03:32:07.054Z",
   "scope": "Pre-deployment authenticated-print renderer preflight; publication requires the separate runtime version check.",
   "receipts": [
     {
@@ -9,7 +9,7 @@
       "parsedCalculations": 3,
       "qrFooters": 2,
       "printedBytes": 90510,
-      "pdfSha256": "d957241d6df66820b6031578722af2cb85b45e72dd0d5f94a0922c2eee2fc568"
+      "pdfSha256": "be9fd1f1ba61f4f5bed8b58addcb563f8ca23d7c2ff44ac4d6b8f88c5ff809ee"
     },
     {
       "canonical": "/worksheets/logarithm-inverse-logarithm-basic",
@@ -18,7 +18,7 @@
       "parsedCalculations": 3,
       "qrFooters": 2,
       "printedBytes": 90923,
-      "pdfSha256": "9fbab2a8ad8428beadd1dc2cd6891ecb9102951ad87071fdbd3b0e2b5aa723b3"
+      "pdfSha256": "e80bc4db21687429570e6a8eee13c630d1b289acef4c0fe0aa5c5b135e0acb9d"
     },
     {
       "canonical": "/worksheets/one-to-one-setting-sorting-and-logic",
@@ -27,7 +27,7 @@
       "parsedCalculations": 3,
       "qrFooters": 2,
       "printedBytes": 89823,
-      "pdfSha256": "b488b18076cc562c423732e48355bef299e3f9a2c1aa87180980c011e8a3e32b"
+      "pdfSha256": "989a4daf37fb84ef806607641ad971b00c3404d9bf59423692d701647f45a1b8"
     },
     {
       "canonical": "/worksheets/ordinal-versus-count-mekomot",
@@ -36,7 +36,7 @@
       "parsedCalculations": 3,
       "qrFooters": 2,
       "printedBytes": 89462,
-      "pdfSha256": "6a6f4613b06d75ef565c9d8c6772903bfc05b6f201dcbfedb8633a622b5247f3"
+      "pdfSha256": "fdee8908f7217379876952753b249066bfb3ad3c9a0236f06fb2f653489eb459"
     },
     {
       "canonical": "/worksheets/ordinal-versus-count-misparim",
@@ -45,7 +45,7 @@
       "parsedCalculations": 3,
       "qrFooters": 2,
       "printedBytes": 90018,
-      "pdfSha256": "cae169757a20fd4e6605f2df61d27e99225709c0162fe42959427235a62e90ab"
+      "pdfSha256": "f38a9fc4855cabf55e5aacec82aa0d39541b908c84b559da3a6ddae9bc9f8493"
     },
     {
       "canonical": "/worksheets/parallel-intercept-hitchut-y",
@@ -54,7 +54,7 @@
       "parsedCalculations": 3,
       "qrFooters": 2,
       "printedBytes": 91264,
-      "pdfSha256": "84f16d98334da62bf562604b58e15d9eecc764c4ff5e72a614bae68b948a4835"
+      "pdfSha256": "e1f6c02648ee205608b56e11b9c72415c2b1f5cfccf4bf2488649d20d579cced"
     },
     {
       "canonical": "/worksheets/parallel-intercept-mishkal",
@@ -63,7 +63,7 @@
       "parsedCalculations": 3,
       "qrFooters": 2,
       "printedBytes": 90740,
-      "pdfSha256": "6b3c6c8fbf6e7ca523daf41480c500c7152fdeb8bc684f6318b95e68c0383eb9"
+      "pdfSha256": "6ab361f41ddff7b56c8b5dbc915b0ece38667acf49bc45584f6b46c1372871a9"
     },
     {
       "canonical": "/worksheets/slope-from-points-real-world-slope",
@@ -72,7 +72,7 @@
       "parsedCalculations": 3,
       "qrFooters": 2,
       "printedBytes": 90338,
-      "pdfSha256": "f375e2f4252f62bc5399462c6a2c6328526de3f520cdbf6b6c384d49230706d6"
+      "pdfSha256": "b0edf932bb4f6667d74d81c7bb99f2f64c6dfc98a2bb958eb749bffdd68b2230"
     },
     {
       "canonical": "/worksheets/standard-error-mean-calculating-standard-error",
@@ -81,7 +81,7 @@
       "parsedCalculations": 3,
       "qrFooters": 2,
       "printedBytes": 91537,
-      "pdfSha256": "90e2efff7c185af5614c18750cf1425857d092f75f39a0e47f3781d585f25d71"
+      "pdfSha256": "60d33e9fdeb69353456a26a8ab0b8ca63ea4cc739bdbdd98aae6353290addaaf"
     },
     {
       "canonical": "/worksheets/tangent-line-calculate-slope",
@@ -90,7 +90,7 @@
       "parsedCalculations": 3,
       "qrFooters": 2,
       "printedBytes": 90062,
-      "pdfSha256": "e36c283b761319b22cabab06f3680e90eca66dba6006db80f5cff40f159e89d9"
+      "pdfSha256": "ba77f7e9eea573a8d81f0a9dc5fad4b1ee1fc31720cca1afc7da580069cf5304"
     },
     {
       "canonical": "/worksheets/variable-both-sides-solve-equation-1",
@@ -99,7 +99,7 @@
       "parsedCalculations": 3,
       "qrFooters": 2,
       "printedBytes": 90493,
-      "pdfSha256": "9a528e862c749a9c60383305282140b7dc1009011606770954e7ec55d9335f93"
+      "pdfSha256": "c40dce30da653a699bfe74a239639703158ab3273026ccc831e43ab667c776f7"
     },
     {
       "canonical": "/worksheets/variance-units-sample-variance",
@@ -108,7 +108,7 @@
       "parsedCalculations": 3,
       "qrFooters": 2,
       "printedBytes": 90923,
-      "pdfSha256": "010800c570c9ff7893e933b4cb0efbe689bd11caabc77d4f8d10290f623f96a0"
+      "pdfSha256": "863253f21dd7ca7a50def592653c14536dd0dcca391c6b162957c4ec84328130"
     }
   ]
 }

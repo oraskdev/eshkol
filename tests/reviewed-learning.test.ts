@@ -361,3 +361,40 @@ it("recomputes quantities in the timetable, map, measurement and music papers", 
     end + 13 >= 1440 ? "שלישי" : "שני",
   ]);
 });
+
+it("binds the approved arithmetic editions to real resource slugs, unchanged public evidence and executable checks", async () => {
+  const { reviewedCorrections, checkedRevision, reviewedEditionId } =
+    await import("../scripts/editorial/checked-revisions");
+  const { createHash } = await import("node:crypto");
+  for (const [path, sheet] of reviewedCorrections) {
+    expect(path).toBe("/worksheets/" + sheet.slug);
+    expect(sheet.topic).toMatch(/^[a-z][a-z0-9-]+$/);
+    const original = {
+      slug: sheet.slug,
+      topic: sheet.topic,
+      title: sheet.title,
+      intro: "נוסח לבדיקה",
+      method: "הוראת בדיקה",
+      band: "בדיקה",
+      level: "יישום",
+      preview: "",
+    };
+    const sourceSha256 = createHash("sha256")
+      .update(JSON.stringify([original.title, original.intro, original.method]))
+      .digest("hex");
+    const revision = { ...sheet, sourceSha256 };
+    expect(checkedRevision(revision, original).arithmetic).toHaveLength(3);
+    expect(() =>
+      checkedRevision(revision, {
+        ...original,
+        topic: "/learn/" + sheet.topic,
+      }),
+    ).toThrow(/edition changed/);
+    expect(() =>
+      checkedRevision(revision, { ...original, method: "עריכה חדשה" }),
+    ).toThrow(/edition changed/);
+    expect(reviewedEditionId(revision)).not.toBe(
+      reviewedEditionId({ ...revision, method: revision.method + " אחר" }),
+    );
+  }
+});
