@@ -1,5970 +1,613 @@
-# KitaAlef · SEO, worksheet discovery and production acceptance
+# KitaAlef · Production, content and SEO acceptance
 
-Production snapshot **2026-12-04T16:23:27.724397+00:00**. Render commit `3446f2ce50da2084d36734968680b8c366db51e2`. The public library contains **1,161 standalone worksheets**. **1,225 of 27,880 worksheet selections meet the ten-resource minimum. 26,655 remain below ten**, including 24,970 selections with zero matches.
+Production was checked on 2026-12-04T18:29:59.345Z. The learning-library content release is `352fb49cf65bb90e52af8b4c715a00c7100c776c`. The bounded-memory print release is `29f1f31db9899fcefa6d0c687bca08e953956405`. Under concurrent site crawling, PDF downloads and preview generation on the earlier build, Render reported an out-of-memory restart at the 512 MiB limit. The production build now renders the fixed catalogue once, outside the web process. The web service checks the account and its signed ticket before reading a protected PDF. Dynamic content continues to use the renderer. During the final live checks Render’s one-minute samples reached 505 MiB of 512 MiB. No restart was reported during that check window. Peak observed headroom was narrow. Repeated public discovery and mobile/PDF checks on the corrected deployment are recorded in the ZIP. The earlier classroom-game repair deployed as `578b8dbdc544e090f3fffa6937574e51061acd0d` and was confirmed by the public production inventory. Supporting screenshots, PDF receipts, robots and sitemap checks are in `docs/evidence/KitaAlef-release-proof.zip`. Verification scopes and outstanding items below are part of the acceptance record.
 
-The latest release published **40 preschool music and rhythm worksheets, 10 Arabic worksheets for grades 1–3 and five companion lessons**. Each of the four preschool age cohorts meets the ten-per-level requirement for music and rhythm. Grades 1, 2 and 3 each meet it for Arabic. The ten Arabic papers are shared across the three appropriate grades. The previous release’s English coverage remains at ten or more throughout every named age and level. University binary search and linear algebra also retain that minimum.
+## Arithmetic and public worksheets
 
-[Worksheet finder](https://kitaalef.com/worksheets) · [Arabic in the classroom](https://kitaalef.com/worksheets/arabic-door-signs) · [Preschool rhythm](https://kitaalef.com/worksheets/sound-rest-window) · [Master sitemap](https://kitaalef.com/sitemap.xml) · [Machine-readable catalogue](https://kitaalef.com/api/learning/worksheet-coverage)
+The live subject חשבון returns 40 individual worksheets across all ages, 15 for Grade 1 and 10 for ages four to five. Five earlier previews now show the actual numerical problem. Grade 2 returns 11 standalone sheets. Thirty new worksheets include four graded tasks, worked answers and a large illustrated number or counting strip on the first page. These strips include ten frames, numeral sequences, dot comparisons and addition with a missing addend. Public previews rasterize the first page of the actual protected PDF. Every live arithmetic preview was compared against the rendered body of the signed original; the test checks the exercise area, excluding the page frame. All 40 comparisons passed. The same numbers appear in the download. The ten Grade 2 resources cover bridging tens, regrouping, library stock, distances, change, inverse operations, equality, order fulfilment, scoreboards and error analysis. Their forty worked results were checked independently. [Grade 2 release](https://github.com/oraskdev/eshkol/pull/73) Archive evidence includes the authenticated first-page number checks for 40 live arithmetic worksheets.
 
-## What shipped
+[Grade 1 arithmetic](https://kitaalef.com/worksheets?band=%D7%90&subject=%D7%97%D7%A9%D7%91%D7%95%D7%9F) · [Missing addend](https://kitaalef.com/worksheets/count-missing-addend) · [Preschool buttons](https://kitaalef.com/worksheets/count-button-tray)
 
-- The latest batch adds 50 public worksheet URLs, 200 distinct graded prompts with worked answers, and five lessons. Preschoolers can listen, point, move or lead an adult. Older preschoolers use marked beats, rests, phrases and simultaneous instrument parts. The Arabic sheets include complete Hebrew instructions, an illustrated-play or written task and an Arabic/Hebrew vocabulary key. Each of the five live lessons links directly to its ten worksheets. Each age label was checked against the actual exercise. [Production PR](https://github.com/oraskdev/eshkol/pull/66)
+## Product inventory
 
-- The preceding two production releases published 110 original standalone printables and 14 companion lessons. The printables comprise 60 English reading and adult-led language worksheets for six teaching bands, 30 separate preschool listening and play activities, ten university binary-search investigations and ten university linear-algebra investigations. Each new printable includes four distinct tasks, visible public previews and a protected two-page PDF containing answers. Open-ended prompts provide model responses.
-- The worksheet finder offers age, subject, level and text search. It shows the exact count, retains selections in a shareable URL and links to the selected task on graded sheets. A native GET form, visible labels and RTL layout support keyboard use and browsers with JavaScript disabled. Empty selections remain available for inspection.
-- The general learning finder supports multi-subject and multi-level papers. The catalogue retains the complete specialist vocabulary. An explicit directional subject hierarchy lets a linear algebra paper appear under mathematics. A general mathematics paper receives a specialist label only when its content supplies that evidence.
-- One editorial collection answers the specific Grade 1 English worksheet intent with a reading routine, teaching guidance and ten examples. Filter permutations resolve to the public worksheet hub as canonical and carry noindex,follow. Individual printables and the editorial collection have their own canonical, title, description, structured data and crawlable HTML links. Changes reached the worksheet and learning sitemaps automatically.
-- Production changes used ordinary merges. The deployment introduced no database schema change. The existing public catalogue, private classroom credentials, PDF authorization, branding and search infrastructure remain in service. [First production PR](https://github.com/oraskdev/eshkol/pull/63) · [Second production PR](https://github.com/oraskdev/eshkol/pull/64) · [Render deployment](https://dashboard.render.com/web/srv-dc66j0tg1s2s73fa8hf0/deploys/dep-dc9e6futlv9c738k20e0)
-
-## Live product counts
-
-| Product measure | Production | Prior acceptance target |
+| Product | Target | Reported live count |
 | --- | --- | --- |
-| guides | 500 | 500 |
-| lessons | 519 | 500 |
-| worksheets | 1161 | 1000 |
-| toolsAndGames | 101 | 100 |
-| games | 31 | 30 |
-| calendarPages | 100 | 100 |
-| institutions | 56 | 40 |
-| healthyNewsSources | 114 | 100 |
-| publicPagesExcludingNews | 2400 | 2200 |
-| reviewedIntents | 824 | 824 |
-| reviewedPhrases | 4739 | 4739 |
+| Substantial magazine guides | 500 | 500 |
+| Lessons | 500 | 526 |
+| Standalone worksheets | 1000 | 1231 |
+| Tools and games | 100 | 101 |
+| Playable public games | 30 | 31 |
+| Calendars | 100 | 100 |
+| Verified institutions | 40 | 56 |
+| Healthy sources | 100 | 114 |
+| Useful public pages excluding news | 2200 | 2477 |
+| Reviewed intent groups | 824 | 824 |
+| Search phrases assessed | 4739 | 4739 |
 
-The established educational inventory contains 2,400 qualifying pages. The production crawl found 2,426 unique public canonicals across all sitemap categories. The latter includes public service and marketing pages. [Inventory](https://kitaalef.com/api/editorial/progress)
+The category counts are drawn from the live inventory. Counts overlap where games also belong to tools. The public sitemap crawl checked 2904 distinct canonicals including news. Catalogue totals and resource quality use different evidence. The site reports 500 live reviewed editions. The earlier audited depth/edition evidence is linked in content/completion/state.json. This release tested the changed resources and did not repeat a line-by-line editorial audit of every historical guide.
 
-## Search architecture and submission
+[Live inventory](https://kitaalef.com/api/editorial/progress)
 
-The production origin serves Hebrew RTL HTML. Worksheet detail pages expose LearningResource metadata and meaningful preview text. The new editorial route exposes CollectionPage and an ordered ItemList. Titles and descriptions match the visible content. Robots rules allow public canonical pages for Googlebot, bingbot and OAI-SearchBot. The public llms.txt points to the directory, English collection, calendars and news. Private classroom pages, protected files and account actions stay outside public sitemaps. [Robots](https://kitaalef.com/robots.txt) · [AI discovery](https://kitaalef.com/llms.txt) · [News RSS](https://kitaalef.com/rss/news.xml)
+## Coloring collection and demand evidence
 
-Submit the root sitemap once to each verified property. It references all fourteen category feeds. The production index and children passed XML schema validation. The recent-news feed lists eligible recent news already present in the regular news archive.
+400 separate illustrated A4 sheets have public watermarked previews and authenticated printable files. There are 400 distinct source artworks and 400 distinct raster thumbnails. All 400 live thumbnails were individually downloaded and matched against the approved artwork files. All 400 PDFs were opened and their canonical QR codes decoded on the isolated production build. A live download was checked separately. 398 drawings are attributed OpenMoji artwork under CC BY-SA 4.0 and two are original KitaAlef drawings. The gallery is counted separately from the educational worksheet minimum.
 
-| Sitemap URL | URL entries |
+The Google Trends Israel feed supported football and Hanukkah as timely themes. Traffic shown below is approximate and describes the search term itself. The public Related Queries service returned HTTP 429 during this release. The remaining subjects are editorial selections. A ranking of Israel’s top 400 coloring searches remains unverified.
+
+| Observed query | Approximate searches | Source feed publication time |
+| --- | --- | --- |
+| כדורגל | 10000+ | Fri, 4 Dec 2026 08:00:00 -0800 |
+| הנרות הללו | 200+ | Fri, 4 Dec 2026 06:10:00 -0800 |
+| הדלקת נר ראשון של חנוכה | 1000+ | Fri, 4 Dec 2026 04:30:00 -0800 |
+
+[Coloring gallery](https://kitaalef.com/coloring) · [Israel Trends feed](https://trends.google.com/trending/rss?geo=IL) · [OpenMoji attribution and license](https://openmoji.org/about/)
+
+## Games, access and preview experience
+
+Thirty-one public games were launched and a real move was executed in each through the production mobile UI. Current board state, memory cards and move choices are displayed together. The guest play button opens contextual sign-in. The round resumes after sign-in. The regression suite also checked that all 29 puzzle engines have a legal winning path. All 25 private classroom games entered a round using a synthetic classroom on a mobile viewport. A previously unseeded classroom could list games yet display a coming-soon message on entry. PR #72 initializes the missing catalogue record on demand and preserves administrator disable settings. The integration suite passed 283 checks in 22 files. Actual children's accounts were not used. [Classroom repair](https://github.com/oraskdev/eshkol/pull/72)
+
+Public browsing is unlimited. Download, platform print and learning actions use server-side auth. Requesting another account’s file or removing its ticket returned 403 in isolated tests. Public images contain the watermarked first page. The public response does not contain the printable original or answer page. Registration, Google callback handling, preserved URL and scroll, session reuse, classroom boundaries and PWA installation were checked with the browser suite. Live tests on two releases used synthetic adult QA accounts under the reserved .invalid domain. Their sessions were signed out after testing.
+
+PR #70 limits generation to subjects with curriculum evidence appropriate for the selected age. All-level results count the union of the four levels once per worksheet. Unmapped age/subject pairs stay in the curriculum-review backlog. Filtered URLs are available to users with canonical discovery on resource detail pages. Previews support retry, enlargement, keyboard dismissal, restored focus and mobile panning. The independent 320, 390, 430, 768 and 1440 pixel tests passed. Printed regular and overflow pages retained branding, readable margins and canonical QR codes. A stress document with 90 markers verified every marker, page boundary and QR in grayscale.
+
+[Production PR](https://github.com/oraskdev/eshkol/pull/71) · [Approved curriculum PR](https://github.com/oraskdev/eshkol/pull/70) · [Machine-readable coverage](https://kitaalef.com/api/learning/worksheet-coverage)
+
+## Search, sitemaps and search-engine reporting
+
+| Production sitemap | URLs in feed |
 | --- | --- |
-| [https://kitaalef.com/sitemaps/site.xml](https://kitaalef.com/sitemaps/site.xml) | 23 |
-| [https://kitaalef.com/sitemaps/learning.xml](https://kitaalef.com/sitemaps/learning.xml) | 520 |
-| [https://kitaalef.com/sitemaps/worksheets.xml](https://kitaalef.com/sitemaps/worksheets.xml) | 1163 |
-| [https://kitaalef.com/sitemaps/kindergarten.xml](https://kitaalef.com/sitemaps/kindergarten.xml) | 1 |
-| [https://kitaalef.com/sitemaps/teachers.xml](https://kitaalef.com/sitemaps/teachers.xml) | 7 |
-| [https://kitaalef.com/sitemaps/parents.xml](https://kitaalef.com/sitemaps/parents.xml) | 1 |
-| [https://kitaalef.com/sitemaps/students.xml](https://kitaalef.com/sitemaps/students.xml) | 1 |
-| [https://kitaalef.com/sitemaps/exams.xml](https://kitaalef.com/sitemaps/exams.xml) | 2 |
-| [https://kitaalef.com/sitemaps/games.xml](https://kitaalef.com/sitemaps/games.xml) | 32 |
-| [https://kitaalef.com/sitemaps/tools.xml](https://kitaalef.com/sitemaps/tools.xml) | 72 |
-| [https://kitaalef.com/sitemaps/calendar.xml](https://kitaalef.com/sitemaps/calendar.xml) | 101 |
-| [https://kitaalef.com/sitemaps/magazine.xml](https://kitaalef.com/sitemaps/magazine.xml) | 501 |
-| [https://kitaalef.com/sitemaps/news.xml](https://kitaalef.com/sitemaps/news.xml) | 2 |
-| [https://kitaalef.com/sitemaps/recent-news.xml](https://kitaalef.com/sitemaps/recent-news.xml) | 2 |
+| https://kitaalef.com/sitemaps/site.xml | 23 |
+| https://kitaalef.com/sitemaps/learning.xml | 527 |
+| https://kitaalef.com/sitemaps/worksheets.xml | 1233 |
+| https://kitaalef.com/sitemaps/kindergarten.xml | 402 |
+| https://kitaalef.com/sitemaps/teachers.xml | 7 |
+| https://kitaalef.com/sitemaps/parents.xml | 1 |
+| https://kitaalef.com/sitemaps/students.xml | 1 |
+| https://kitaalef.com/sitemaps/exams.xml | 2 |
+| https://kitaalef.com/sitemaps/games.xml | 32 |
+| https://kitaalef.com/sitemaps/tools.xml | 72 |
+| https://kitaalef.com/sitemaps/calendar.xml | 101 |
+| https://kitaalef.com/sitemaps/magazine.xml | 501 |
+| https://kitaalef.com/sitemaps/news.xml | 2 |
+| https://kitaalef.com/sitemaps/recent-news.xml | 2 |
 
-The new full-site crawl verified HTTP 200, HTML canonical tags, robots directives and internal links for 2,426 URLs across 2,428 entries. Homepage-unreachable URLs: 0. Blocked URLs: 0. Missing descriptions: 0. Duplicate-title, duplicate-description and identical-body groups: 0, 0 and 0. Five-token visible-text similarity pairs at or above 0.65: 0. The XML index and all 14 feeds passed their schema checks.
+The master sitemap and all 14 children passed XML Schema validation. The crawl checked public HTTP status, canonical, robots, title, description and internal link reachability. It found 0 duplicate title groups, 0 duplicate description groups, 0 identical text-body groups and 0 pages without a link path from home. The text similarity test flagged 10535 pairs, of which 10535 pairs are coloring pages. Coloring sheets share craft instructions and layout; the separate raster-uniqueness test checks their actual illustrations. The ZIP contains the full crawl. Stable original URLs, structured data, Hebrew metadata, RSS, robots and llms.txt remain publicly accessible. Worksheet filter combinations are not separate SEO landing pages.
 
-The earlier verified submission to Bing IndexNow returned **HTTP 200** for a batch of 100 distinct verified changed URLs on 2026-12-04T16:02:31.411361+00:00. Another 27 changed URLs from that submission were covered through sitemaps. All 55 public resources in the latest release are included in the current sitemaps. No new IndexNow delivery is claimed for this batch. The response records the delivery outcome. No verified property export of indexed pages, impressions, clicks, positions or Core Web Vitals was available for this release. Search Console reporting and URL inspection are integrated in the private administrator area. The Bing reporting script reads the authorized property’s traffic, crawl and query metrics. It uses the operator-managed API key. [Private Search Console dashboard](https://kitaalef.com/admin/analytics/search) · [Bing reporting source](https://github.com/oraskdev/eshkol/blob/cbf8c868cd36434bc77e3309b56534a77b0e9470/scripts/editorial/bing-webmaster-report.py)
+Search Console and Bing reporting require authorized property access. The earlier 100-URL IndexNow submission received HTTP 200 on 2026-12-04. This release did not submit a second batch under the owner’s 100-URL allowance. Historical receipts are preserved in Appendix E. Actual search index membership is unverified for this release. The master sitemap is the submission URL.
 
+[Master sitemap](https://kitaalef.com/sitemap.xml) · [Robots](https://kitaalef.com/robots.txt) · [AI discovery](https://kitaalef.com/llms.txt)
 
-## Worksheet acceptance and mobile experience
+## Autonomous publishing and cost
 
-An independent implementation reconciled the unique worksheet slugs in the production inventory with the worksheet sitemap before measuring counts. The grid includes 163 named subject labels, 33 named ages or overlapping school bands, four graded levels and the all-values choices. A canonical worksheet contributes once to a cell; its four graded tasks qualify separately for the four named levels. Grade ranges overlap when a resource actually covers the selected age. The search text was empty throughout the matrix. Arbitrary typed phrases and the general library’s activity-type filter are outside this worksheet count.
+Render reported its most recent completed news cycle at 2026-12-04T18:29:44.244Z. The publishing workflow keeps sensitive or unverified material on hold. The hourly coverage schedule remains active with the age-matched denominator. Its next batches use the live worksheet API and the durable worksheet coverage tracker. There were zero extra billable generation requests for this release. The existing site ledger reported cumulative provider spend of USD 10.075326, daily spend of USD 7.745735 and unsettled reserves of USD 0.381166. Daily and campaign ceilings are USD 8 and USD 35. Hosting charges and total operating costs need the billing invoice; they cannot be inferred from this usage ledger.
 
-Among 26,895 combinations with both age and subject explicitly set, 959 meet the minimum. Including the wildcard age and subject choices gives 27,880 combinations. Coverage reflects published classifications. A human specialist can challenge a classification by opening the worksheet and inspecting its tasks.
+## Acceptance evidence
 
-| Selection | All levels | Basic | Intermediate | Application | Extension |
-| --- | --- | --- | --- | --- | --- |
-| גן 5–6 · מוזיקה וקצב | 10 | 10 | 10 | 10 | 10 |
-| גן 3–4 · מוזיקה וקצב | 10 | 10 | 10 | 10 | 10 |
-| גן 4–5 · מוזיקה וקצב | 10 | 10 | 10 | 10 | 10 |
-| גן 2–3 · מוזיקה וקצב | 10 | 10 | 10 | 10 | 10 |
-| א · ערבית | 10 | 10 | 10 | 10 | 10 |
-| ב · ערבית | 10 | 10 | 10 | 10 | 10 |
-| ג · ערבית | 10 | 10 | 10 | 10 | 10 |
-| א · אנגלית | 11 | 10 | 10 | 11 | 10 |
-| אקדמיה · חיפוש בינארי | 10 | 10 | 10 | 10 | 10 |
-| אקדמיה · אלגברה לינארית | 12 | 10 | 10 | 12 | 10 |
-| גן 2–3 · אלגברה לינארית | 0 | 0 | 0 | 0 | 0 |
+The archive includes production desktop/mobile screenshots of the home, kindergarten, teacher, student, worksheet, magazine, news, calendar, registration modal and installed PWA. It also includes an actual game move, a coloring sheet, an arithmetic page, five-width finder results, private-file denial checks, printed QR receipts, the live catalogue and the full independently crawled URL inventory. The archive also records all 15 verified Grade 2, Grade 1 and preschool arithmetic filter selections, all 40 public-to-print image comparisons and every decoded QR from the signed arithmetic worksheets and the coloring sample. Protected original files and login details are excluded. The rendered illustrations and arithmetic page were also visually inspected.
 
-The current batch moved 78 previously under-covered selections to ten or more. Each four-stage sheet counts once per matching filter. The all-levels column counts distinct worksheet URLs.
+## Appendix A · Eligible worksheet selections
 
-**Grade 1 English, ten distinct public previews**
-
-- [en-entrance-box](https://kitaalef.com/worksheets/en-entrance-box)
-- [en-lost-bag](https://kitaalef.com/worksheets/en-lost-bag)
-- [en-orders-fold](https://kitaalef.com/worksheets/en-orders-fold)
-- [en-people-sam](https://kitaalef.com/worksheets/en-people-sam)
-- [en-place-pencil](https://kitaalef.com/worksheets/en-place-pencil)
-- [en-contrast-cats](https://kitaalef.com/worksheets/en-contrast-cats)
-- [en-choice-snack](https://kitaalef.com/worksheets/en-choice-snack)
-- [en-missing-party](https://kitaalef.com/worksheets/en-missing-party)
-- [en-time-day](https://kitaalef.com/worksheets/en-time-day)
-- [en-evidence-rain](https://kitaalef.com/worksheets/en-evidence-rain)
-
-The preceding release’s live selection audit exercised 195 filter URLs, comparing the server-rendered list of unique cards with independently computed totals. All 110 worksheet URLs from that release exposed a correct canonical and four public stages and returned HTTP 401 to unauthenticated requests for the original file. [First-grade example](https://kitaalef.com/worksheets/collections/grade-1/english)
-
-
-## Visual evidence and tests
-
-- On this deployed revision, the live HTML tests exercised 110 combinations across both subjects, including adjacent cohorts and empty selections. They matched the deduplicated production counts, canonical and robots directives. All 50 new worksheet previews exposed four stages, a page-specific canonical and LearningResource metadata. All 50 requests for the protected originals without a session returned HTTP 401.
-- The isolated signed-download checks rendered the 50 new printable originals, verified two A4 pages and decoded both QR footers for every file. Cross-account and unsigned requests were rejected. Each of the 200 printed prompts matched its keyed answer and explanation. A separate pass replayed 36 specific vocabulary, rhythm-count and sequencing answers. The Arabic page and the rhythm answer page were also reviewed visually.
-- New production screenshots show filtered Arabic and preschool music selections at 320, 390 and 1,440 CSS pixels, task selection and the application in an installed Chromium PWA. [Latest release screenshots and receipts](https://github.com/oraskdev/eshkol/blob/kitaalef-v2-handoff/docs/evidence/KitaAlef-rhythm-arabic-proof.zip)
-
-![Production worksheet filters and previews](https://raw.githubusercontent.com/oraskdev/eshkol/kitaalef-v2-handoff/docs/evidence/rhythm-arabic-production.jpg)
-
-**Earlier discovery release checks**
-
-- The production-mode Next.js build and TypeScript checks passed. Vitest passed 277 tests in 21 files. Tests cover the four-stage answer mapping, single counting, preservation of all labels and resumption of editorial work under leases and review holds.
-- The isolated signed-download suite rendered all 110 new worksheet PDFs plus six existing studio documents. It verified all 220 worksheet QR footers, two pages per worksheet, page-specific canonical destinations, private cache controls and rejection of unsigned or cross-account tickets. The combined run decoded 232 footers. Preview membership and protection were checked separately on the production origin.
-- The browser suite confirmed anonymous navigation, contextual registration, dismissal, email login, restored scroll/resource/action, a simulated Google callback, public/private classroom isolation, service-worker offline fallback and a standalone app window. A real Google account and physical mobile operating systems were outside this verification.
-- The live worksheet finder was exercised in Chromium at 320, 390 and 1,440 CSS pixels with JavaScript disabled. Choosing the intermediate level opened the corresponding task on the printable. No horizontal overflow occurred. The earlier production screenshots include the main site and an installed Chromium PWA. Captures are visual review evidence; automated tests alone do not establish visual quality.
-
-[Download production screenshots and receipts](https://github.com/oraskdev/eshkol/blob/kitaalef-v2-handoff/docs/evidence/KitaAlef-SEO-proof.zip)
-
-- `home-390.png` · https://kitaalef.com/
-- `kindergarten-390.png` · https://kitaalef.com/kindergarten
-- `teachers-390.png` · https://kitaalef.com/teachers
-- `students-390.png` · https://kitaalef.com/students
-- `worksheet-390.png` · https://kitaalef.com/worksheets/en-entrance-box
-- `registration-390.png` · https://kitaalef.com/worksheets/en-entrance-box
-- `magazine-390.png` · https://kitaalef.com/magazine/choose-the-denominator
-- `news-390.png` · https://kitaalef.com/news/library-of-congress-primary-source-module
-- `calendar-390.png` · https://kitaalef.com/calendars/tau-5787
-- `home-1440.png` · https://kitaalef.com/
-- `kindergarten-1440.png` · https://kitaalef.com/kindergarten
-- `teachers-1440.png` · https://kitaalef.com/teachers
-- `students-1440.png` · https://kitaalef.com/students
-- `worksheet-1440.png` · https://kitaalef.com/worksheets/en-entrance-box
-- `registration-1440.png` · https://kitaalef.com/worksheets/en-entrance-box
-- `magazine-1440.png` · https://kitaalef.com/magazine/choose-the-denominator
-- `news-1440.png` · https://kitaalef.com/news/library-of-congress-primary-source-module
-- `calendar-1440.png` · https://kitaalef.com/calendars/tau-5787
-- `installed-pwa-navigation-500.png` · https://kitaalef.com/worksheets
-- `installed-pwa-worksheet-500.png` · https://kitaalef.com/worksheets/arabic-packing-list
-- `installed-pwa-registration-500.png` · https://kitaalef.com/worksheets/arabic-packing-list
-
-![Twelve actual production views including the finder, education centres and installed PWA](https://raw.githubusercontent.com/oraskdev/eshkol/kitaalef-v2-handoff/docs/evidence/worksheet-seo-production.jpg)
-
-Standalone Chromium installation and navigation captures are included in the archive along with the worksheet finder at 320, 390 and 1,440 pixels. Each capture manifest records the actual URL and UTC timestamp.
-
-## Editorial and search priorities
-
-The next publication batches should complete concrete cells that can serve learners immediately. Record a draft as pending until its printable and canonical are live. The following examples use the observed counts in this release.
-
-| Audience and subject | All levels | Basic | Intermediate | Application | Extension |
-| --- | --- | --- | --- | --- | --- |
-| ה · מדעי המחשב | 1 | 0 | 0 | 1 | 0 |
-| יא · מתמטיקה לבגרות | 24 | 0 | 0 | 24 | 0 |
-| אקדמיה · שיטות מחקר | 21 | 0 | 0 | 21 | 0 |
-| גן 4–5 · מוכנות לקריאה | 0 | 0 | 0 | 0 | 0 |
-| ד · ערבית | 8 | 0 | 0 | 8 | 0 |
-
-- For each subject, audit the actual prerequisite, learning objective, worksheet instructions and answer before qualifying it for an age or level. Preschool work should specify what the adult demonstrates and what the child can show orally, by gesture or with objects.
-- Use one permanent editorial destination where a search intent has enough independent material to justify a collection. Promote it from appropriate audience hubs and related detail pages. Map spelling, grade wording and worksheet variants to the destination that actually satisfies them. Keep curriculum-alignment and exam-preparation claims open until separately evidenced.
-- Use the verified property dashboards to compare indexed canonicals, non-brand and committee enquiries, impressions, clicks, click-through rate and search-engine exclusions by sitemap category. The current review contains no externally measured ranking or conversion uplift. Use aggregate counts for filter usage and the protected action that led to sign-in; exclude private names, pupil activity and submitted search text from public reports.
-
-## Editorial operations, privacy and cost
-
-The Render editorial supervisor runs the newsroom and worksheet author independently of this conversation. The latest completed newsroom cycle was 2026-12-04T16:23:14.746Z. It registered 132 education/academic sources. 114 passed the last 48 hours’ health checks. Sensitive or unverified items are held. [Newsroom methodology](https://kitaalef.com/news/editorial)
-
-The worksheet worker selects an under-covered subject, exact cohort and level, creates a durable leased job and drafts new tasks with source context. Blind independent solving, numerical checks, an explanation audit, duplicate checks and a PDF preflight precede publication. A transaction locks the publication decision and checks capacity again. A rejected or unpublished draft contributes zero pages. The separate hourly included-execution automation is active and can continue manual-quality batches while the billed worker is paused. Lease acquisition, resumption and hold handling have regression coverage. Actual future volume and time to completion depend on educational suitability and available capacity.
-
-The production logs confirmed `Editorial author paused worksheet-filter-coverage budget`. The release’s manually authored content incurred $0 in additional API generation charges. The shared campaign ledger reports USD 10.075326 settled, USD 0.381166 reserved, capped at USD 8/day and USD 35 for the campaign. Daily headroom in this snapshot was USD 0.002351. Render hosting and mail invoices were unavailable. The schedule uses existing authorization with no subscription or ceiling increase.
-
-Public pages use instructional examples and fictional scenarios. Registration is contextual to protected actions. Search engines receive the same previews as ordinary visitors. The national site exposes the operator name כיתה אלף קום and Sales@kitaalef.com for committee enquiries. Public audiences include kindergarten educators, school teachers, families, students and university learners. The original private classroom remains invite-only. Public notices, accessibility controls, consent features, class management, inbox and administrative analytics predate this release. This release did not independently test external mail delivery or certify Israeli legal compliance. [Committee information](https://kitaalef.com/custom-apps) · [Accessibility](https://kitaalef.com/accessibility) · [Privacy](https://kitaalef.com/privacy)
-
-
-## Reproduction and review criteria
-
-From the repository, run the following with the project’s isolated test database configured. The coverage audit is read-only and uses public production endpoints. An eligible page must have its own substantive resource, working public preview, clean canonical and, for worksheets, an actual protected printable and an answer key. The matrix keeps all shortfalls until matching published URLs exist.
-
-```sh
-npm run build
-npm run typecheck
-npm test
-npm run test:browsing
-python scripts/editorial/audit-worksheet-coverage.py --output /tmp/kitaalef-live-coverage.json
-```
-
-
-## Appendix A · Every worksheet selection
-
-Each row gives counts of distinct public worksheets. All includes every difficulty. Counts below ten are open requirements.
-
-### All ages
-
-| Subject | All levels | בסיס | ביניים | יישום | העמקה |
-| --- | --- | --- | --- | --- | --- |
-| All subjects | 1161 | 163 | 166 | 1149 | 163 |
-| אומנות | 1 | 0 | 0 | 1 | 0 |
-| אופטימיזציה | 0 | 0 | 0 | 0 | 0 |
-| אוריינות דיגיטלית | 3 | 0 | 0 | 3 | 0 |
-| אוריינות נתונים | 1 | 0 | 1 | 0 | 0 |
-| אוריינות נתונים בחינוך | 2 | 0 | 0 | 2 | 0 |
-| אוריינות פיננסית | 6 | 1 | 0 | 5 | 0 |
-| אוריינות פיננסית ומתמטיקה | 2 | 0 | 0 | 2 | 0 |
-| אזרחות | 2 | 0 | 0 | 2 | 0 |
-| אלגברה | 52 | 10 | 10 | 52 | 10 |
-| אלגברה וגאומטריה | 38 | 0 | 0 | 38 | 0 |
-| אלגברה לינארית | 12 | 10 | 10 | 12 | 10 |
-| אלגוריתמים | 10 | 10 | 10 | 10 | 10 |
-| אמנות ועיצוב | 2 | 0 | 0 | 2 | 0 |
-| אמנות חזותית וגאומטריה | 2 | 0 | 0 | 2 | 0 |
-| אמנות, מוסיקה ותכנון במה | 4 | 0 | 0 | 4 | 0 |
-| אנגלית | 153 | 90 | 90 | 153 | 90 |
-| אנגלית והבנת הנקרא | 73 | 60 | 60 | 73 | 60 |
-| אסטרטגיה | 0 | 0 | 0 | 0 | 0 |
-| ביולוגיה | 1 | 0 | 0 | 1 | 0 |
-| גאוגרפיה | 26 | 0 | 0 | 26 | 0 |
-| גאוגרפיה וחקלאות | 2 | 0 | 0 | 2 | 0 |
-| גאוגרפיה וחשיבה כמותית | 2 | 0 | 0 | 2 | 0 |
-| גאוגרפיה וייצוג מרחבי | 1 | 0 | 0 | 1 | 0 |
-| גאוגרפיה ומתמטיקה | 6 | 0 | 0 | 6 | 0 |
-| גאוגרפיה וקריאת מפות | 8 | 0 | 0 | 8 | 0 |
-| גאומטריה | 53 | 0 | 1 | 51 | 1 |
-| גאומטריה אנליטית | 0 | 0 | 0 | 0 | 0 |
-| גאומטריה ומשחק | 3 | 0 | 0 | 3 | 0 |
-| הבעה וקריאה | 20 | 0 | 0 | 20 | 0 |
-| הוראה | 0 | 0 | 0 | 0 | 0 |
-| היסטוריה | 3 | 0 | 0 | 3 | 0 |
-| הכנה למבחנים | 0 | 0 | 0 | 0 | 0 |
-| הכנה לפסיכומטרי | 2 | 0 | 0 | 2 | 0 |
-| הסקה מילולית | 0 | 0 | 0 | 0 | 0 |
-| הסתברות | 0 | 0 | 0 | 0 | 0 |
-| הקשבה ומשחק בגן | 3 | 0 | 0 | 3 | 0 |
-| זיכרון חזותי ושפה בגן | 0 | 0 | 0 | 0 | 0 |
-| חדו״א | 3 | 0 | 0 | 3 | 0 |
-| חומרים ותכונותיהם | 3 | 0 | 0 | 3 | 0 |
-| חושים | 0 | 0 | 0 | 0 | 0 |
-| חינוך גופני | 1 | 0 | 0 | 1 | 0 |
-| חינוך פיננסי | 2 | 0 | 0 | 2 | 0 |
-| חיפוש בינארי | 10 | 10 | 10 | 10 | 10 |
-| חישוב ציונים | 3 | 0 | 0 | 3 | 0 |
-| חקר, יצירה ותנועה | 6 | 0 | 0 | 6 | 0 |
-| חשבון | 10 | 0 | 2 | 8 | 0 |
-| חשבון וקריאת נתונים | 2 | 0 | 0 | 2 | 0 |
-| חשיבה אלגוריתמית | 3 | 0 | 0 | 3 | 0 |
-| חשיבה הנדסית וקריאת מידע | 4 | 0 | 0 | 4 | 0 |
-| חשיבה חישובית | 207 | 0 | 0 | 207 | 0 |
-| חשיבה כמותית ואקדמית | 25 | 0 | 0 | 25 | 0 |
-| חשיבה מרחבית | 0 | 0 | 0 | 0 | 0 |
-| חשיבה מתמטית | 6 | 0 | 0 | 6 | 0 |
-| טריגונומטריה | 0 | 0 | 0 | 0 | 0 |
-| ייצוג מספרים | 0 | 0 | 0 | 0 | 0 |
-| יסודות המחשב | 2 | 0 | 0 | 1 | 1 |
-| יצירה והתבוננות | 4 | 0 | 0 | 4 | 0 |
-| יצירה וחגים | 0 | 0 | 0 | 0 | 0 |
-| כימיה | 0 | 0 | 0 | 0 | 0 |
-| כלכלה | 8 | 0 | 0 | 8 | 0 |
-| כלכלה וקבלת החלטות | 4 | 0 | 0 | 4 | 0 |
-| כסף | 1 | 0 | 0 | 1 | 0 |
-| כתיבה | 1 | 0 | 0 | 1 | 0 |
-| כתיבה אקדמית | 3 | 0 | 0 | 3 | 0 |
-| כתיבה ומחקר | 4 | 0 | 0 | 4 | 0 |
-| כתיבה וקריאה מחקרית | 5 | 0 | 0 | 5 | 0 |
-| כתיבת סיפור | 3 | 0 | 0 | 3 | 0 |
-| לוגיקה | 0 | 0 | 0 | 0 | 0 |
-| לוח שנה | 0 | 0 | 0 | 0 | 0 |
-| למידה עצמאית | 0 | 0 | 0 | 0 | 0 |
-| למידה רגשית | 3 | 1 | 0 | 2 | 0 |
-| מדידה | 10 | 0 | 0 | 10 | 0 |
-| מדע וחלל | 3 | 0 | 0 | 3 | 0 |
-| מדע ותצפית | 2 | 0 | 0 | 2 | 0 |
-| מדעי המחשב | 49 | 10 | 10 | 48 | 11 |
-| מדעי המחשב ואמנות | 4 | 0 | 0 | 4 | 0 |
-| מדעי המחשב וחשיבה אלגוריתמית | 17 | 0 | 0 | 17 | 0 |
-| מדעי המחשב ומדיה | 4 | 0 | 0 | 4 | 0 |
-| מדעי כדור הארץ | 2 | 0 | 0 | 2 | 0 |
-| מדעים | 63 | 0 | 0 | 63 | 0 |
-| מדעים והתנסות | 4 | 0 | 0 | 4 | 0 |
-| מדעים ומתמטיקה | 6 | 0 | 0 | 6 | 0 |
-| מדעים ונתונים | 3 | 0 | 0 | 3 | 0 |
-| מדעים וקריאת טבלה | 2 | 0 | 0 | 2 | 0 |
-| מודעות לצליל | 2 | 0 | 0 | 2 | 0 |
-| מוזיקה והאזנה | 3 | 0 | 0 | 3 | 0 |
-| מוזיקה ומתמטיקה | 3 | 0 | 0 | 3 | 0 |
-| מוזיקה וקצב | 42 | 40 | 40 | 42 | 40 |
-| מוזיקה ותנועה | 5 | 0 | 0 | 5 | 0 |
-| מוטוריקה עדינה | 0 | 0 | 0 | 0 | 0 |
-| מוכנות לקריאה | 1 | 0 | 0 | 1 | 0 |
-| מיומנויות למידה | 2 | 0 | 0 | 2 | 0 |
-| מיון | 0 | 0 | 0 | 0 | 0 |
-| מלאכה, תקשורת ומדידה | 5 | 0 | 0 | 5 | 0 |
-| מערכת צירים | 0 | 0 | 0 | 0 | 0 |
-| מפת משחק | 2 | 0 | 0 | 2 | 0 |
-| משוואות | 0 | 0 | 0 | 0 | 0 |
-| משחק וחקר חפצים | 4 | 0 | 0 | 4 | 0 |
-| משחק וחשיבה בגן | 3 | 0 | 0 | 3 | 0 |
-| משחק ותנועה | 7 | 0 | 0 | 7 | 0 |
-| משחק סמלי ושפה | 3 | 0 | 0 | 3 | 0 |
-| משחקי תנועה והקשבה | 3 | 0 | 0 | 3 | 0 |
-| מתמטיקה | 238 | 11 | 13 | 233 | 11 |
-| מתמטיקה בדידה | 12 | 0 | 0 | 12 | 0 |
-| מתמטיקה ולוחות שנה | 3 | 0 | 0 | 3 | 0 |
-| מתמטיקה ומדידה | 3 | 0 | 0 | 3 | 0 |
-| מתמטיקה וקריאה מדעית | 1 | 0 | 0 | 1 | 0 |
-| מתמטיקה לבגרות | 24 | 0 | 0 | 24 | 0 |
-| מתמטיקה שימושית | 3 | 0 | 0 | 3 | 0 |
-| ניהול פרויקטים וחשיבה כמותית | 3 | 0 | 0 | 3 | 0 |
-| ניווט | 0 | 0 | 0 | 0 | 0 |
-| סביבה אוריינית | 1 | 0 | 0 | 1 | 0 |
-| סדר פעולות | 0 | 0 | 0 | 0 | 0 |
-| סטודנטים | 0 | 0 | 0 | 0 | 0 |
-| סטטיסטיקה | 25 | 0 | 1 | 23 | 1 |
-| סטטיסטיקה וחינוך | 3 | 0 | 0 | 3 | 0 |
-| סטטיסטיקה וכלכלה | 2 | 0 | 0 | 2 | 0 |
-| סטטיסטיקה וקריאת נתונים | 2 | 0 | 0 | 2 | 0 |
-| סידור במרחב | 0 | 0 | 0 | 0 | 0 |
-| ספרות | 12 | 0 | 0 | 12 | 0 |
-| ספרות ותיאטרון | 5 | 0 | 0 | 5 | 0 |
-| עברית | 89 | 0 | 1 | 88 | 0 |
-| עברית ואוריינות | 3 | 0 | 0 | 3 | 0 |
-| עברית והבנת הנקרא | 3 | 0 | 0 | 3 | 0 |
-| עברית והבעה | 14 | 0 | 0 | 14 | 0 |
-| עברית וקריאה | 27 | 0 | 0 | 27 | 0 |
-| עיצוב ומדידה | 0 | 0 | 0 | 0 | 0 |
-| ערבית | 24 | 10 | 10 | 24 | 10 |
-| ערבית ותקשורת רב־לשונית | 8 | 0 | 0 | 8 | 0 |
-| ערבית ספרותית | 3 | 0 | 0 | 3 | 0 |
-| פיזיקה | 21 | 0 | 0 | 21 | 0 |
-| פיזיקה וייצוג נתונים | 3 | 0 | 0 | 3 | 0 |
-| פיזיקה ומודלים | 4 | 0 | 0 | 4 | 0 |
-| צורות וצבעים | 1 | 0 | 0 | 1 | 0 |
-| ציור ספירלות | 1 | 0 | 0 | 1 | 0 |
-| קבוצות | 0 | 0 | 0 | 0 | 0 |
-| קריאה אקדמית | 2 | 0 | 0 | 2 | 0 |
-| קריאה אקדמית ושיטות מחקר | 16 | 0 | 0 | 16 | 0 |
-| קריאה באנגלית | 61 | 60 | 60 | 61 | 60 |
-| קריאת מאמרים ותכנון מחקר | 5 | 0 | 0 | 5 | 0 |
-| ראייה מרחבית וגאומטריה | 3 | 0 | 0 | 3 | 0 |
-| שברים | 0 | 0 | 0 | 0 | 0 |
-| שיטות מחקר | 24 | 0 | 0 | 24 | 0 |
-| שיטות נומריות | 0 | 0 | 0 | 0 | 0 |
-| שפה | 1 | 0 | 0 | 1 | 0 |
-| שפה ומשחק בגן | 5 | 0 | 0 | 5 | 0 |
-| שפה וסיפור | 3 | 0 | 0 | 3 | 0 |
-| שפה, משחק ומיון | 27 | 0 | 0 | 27 | 0 |
-| תורת הגרפים | 0 | 0 | 0 | 0 | 0 |
-| תורת המספרים | 0 | 0 | 0 | 0 | 0 |
-| תכנון הוראה | 0 | 0 | 0 | 0 | 0 |
-| תכנון והסקה | 0 | 0 | 0 | 0 | 0 |
-| תכנון ורצף | 0 | 0 | 0 | 0 | 0 |
-| תכנון לימודים | 0 | 0 | 0 | 0 | 0 |
-| תכנון מהלכים | 0 | 0 | 0 | 0 | 0 |
-| תכנון פרויקט | 0 | 0 | 0 | 0 | 0 |
-| תכנות | 0 | 0 | 0 | 0 | 0 |
-| תנ״ך | 9 | 0 | 0 | 9 | 0 |
-| תנ״ך ולשון | 2 | 0 | 0 | 2 | 0 |
-| תנ״ך וספרות | 2 | 0 | 0 | 2 | 0 |
-| תנ״ך וקריאה צמודה | 5 | 0 | 0 | 5 | 0 |
-| תנועה ומנייה | 1 | 0 | 0 | 1 | 0 |
-| תנועה וקצב | 3 | 0 | 0 | 3 | 0 |
-
+285 of 1740 eligible age, subject and difficulty combinations have ten distinct worksheets. 1455 still need work, including 1065 empty combinations. 123 of 435 combined-level views meet the minimum. The snapshot includes 17 explicit cohorts. Unsupported age/subject pairs are listed in the accompanying JSON for curriculum review. The legacy Cartesian count was retired by PR #70. The arithmetic batch for Grade 2 raised sitewide passing named-level cells from 278 to 285. The matrix records 2336 unsupported or unmapped age/subject pairs separately. The next arithmetic cohort in the durable tracker is Grade 3.
 
 ### א
 
 | Subject | All levels | בסיס | ביניים | יישום | העמקה |
 | --- | --- | --- | --- | --- | --- |
-| All subjects | 113 | 21 | 20 | 112 | 20 |
-| אומנות | 0 | 0 | 0 | 0 | 0 |
-| אופטימיזציה | 0 | 0 | 0 | 0 | 0 |
-| אוריינות דיגיטלית | 0 | 0 | 0 | 0 | 0 |
-| אוריינות נתונים | 0 | 0 | 0 | 0 | 0 |
-| אוריינות נתונים בחינוך | 0 | 0 | 0 | 0 | 0 |
-| אוריינות פיננסית | 0 | 0 | 0 | 0 | 0 |
-| אוריינות פיננסית ומתמטיקה | 0 | 0 | 0 | 0 | 0 |
-| אזרחות | 0 | 0 | 0 | 0 | 0 |
-| אלגברה | 0 | 0 | 0 | 0 | 0 |
-| אלגברה וגאומטריה | 0 | 0 | 0 | 0 | 0 |
-| אלגברה לינארית | 0 | 0 | 0 | 0 | 0 |
-| אלגוריתמים | 0 | 0 | 0 | 0 | 0 |
-| אמנות ועיצוב | 0 | 0 | 0 | 0 | 0 |
-| אמנות חזותית וגאומטריה | 0 | 0 | 0 | 0 | 0 |
-| אמנות, מוסיקה ותכנון במה | 0 | 0 | 0 | 0 | 0 |
 | אנגלית | 11 | 10 | 10 | 11 | 10 |
-| אנגלית והבנת הנקרא | 10 | 10 | 10 | 10 | 10 |
-| אסטרטגיה | 0 | 0 | 0 | 0 | 0 |
-| ביולוגיה | 0 | 0 | 0 | 0 | 0 |
-| גאוגרפיה | 0 | 0 | 0 | 0 | 0 |
-| גאוגרפיה וחקלאות | 0 | 0 | 0 | 0 | 0 |
-| גאוגרפיה וחשיבה כמותית | 0 | 0 | 0 | 0 | 0 |
-| גאוגרפיה וייצוג מרחבי | 0 | 0 | 0 | 0 | 0 |
-| גאוגרפיה ומתמטיקה | 0 | 0 | 0 | 0 | 0 |
-| גאוגרפיה וקריאת מפות | 0 | 0 | 0 | 0 | 0 |
-| גאומטריה | 0 | 0 | 0 | 0 | 0 |
-| גאומטריה אנליטית | 0 | 0 | 0 | 0 | 0 |
-| גאומטריה ומשחק | 0 | 0 | 0 | 0 | 0 |
-| הבעה וקריאה | 0 | 0 | 0 | 0 | 0 |
-| הוראה | 0 | 0 | 0 | 0 | 0 |
-| היסטוריה | 0 | 0 | 0 | 0 | 0 |
-| הכנה למבחנים | 0 | 0 | 0 | 0 | 0 |
-| הכנה לפסיכומטרי | 0 | 0 | 0 | 0 | 0 |
-| הסקה מילולית | 0 | 0 | 0 | 0 | 0 |
-| הסתברות | 0 | 0 | 0 | 0 | 0 |
-| הקשבה ומשחק בגן | 0 | 0 | 0 | 0 | 0 |
-| זיכרון חזותי ושפה בגן | 0 | 0 | 0 | 0 | 0 |
-| חדו״א | 0 | 0 | 0 | 0 | 0 |
-| חומרים ותכונותיהם | 0 | 0 | 0 | 0 | 0 |
-| חושים | 0 | 0 | 0 | 0 | 0 |
-| חינוך גופני | 0 | 0 | 0 | 0 | 0 |
-| חינוך פיננסי | 0 | 0 | 0 | 0 | 0 |
-| חיפוש בינארי | 0 | 0 | 0 | 0 | 0 |
-| חישוב ציונים | 0 | 0 | 0 | 0 | 0 |
-| חקר, יצירה ותנועה | 0 | 0 | 0 | 0 | 0 |
-| חשבון | 5 | 0 | 0 | 5 | 0 |
-| חשבון וקריאת נתונים | 0 | 0 | 0 | 0 | 0 |
-| חשיבה אלגוריתמית | 0 | 0 | 0 | 0 | 0 |
-| חשיבה הנדסית וקריאת מידע | 0 | 0 | 0 | 0 | 0 |
-| חשיבה חישובית | 0 | 0 | 0 | 0 | 0 |
-| חשיבה כמותית ואקדמית | 0 | 0 | 0 | 0 | 0 |
-| חשיבה מרחבית | 0 | 0 | 0 | 0 | 0 |
-| חשיבה מתמטית | 0 | 0 | 0 | 0 | 0 |
-| טריגונומטריה | 0 | 0 | 0 | 0 | 0 |
-| ייצוג מספרים | 0 | 0 | 0 | 0 | 0 |
-| יסודות המחשב | 0 | 0 | 0 | 0 | 0 |
-| יצירה והתבוננות | 0 | 0 | 0 | 0 | 0 |
-| יצירה וחגים | 0 | 0 | 0 | 0 | 0 |
-| כימיה | 0 | 0 | 0 | 0 | 0 |
-| כלכלה | 0 | 0 | 0 | 0 | 0 |
-| כלכלה וקבלת החלטות | 0 | 0 | 0 | 0 | 0 |
-| כסף | 0 | 0 | 0 | 0 | 0 |
-| כתיבה | 0 | 0 | 0 | 0 | 0 |
-| כתיבה אקדמית | 0 | 0 | 0 | 0 | 0 |
-| כתיבה ומחקר | 0 | 0 | 0 | 0 | 0 |
-| כתיבה וקריאה מחקרית | 0 | 0 | 0 | 0 | 0 |
-| כתיבת סיפור | 0 | 0 | 0 | 0 | 0 |
-| לוגיקה | 0 | 0 | 0 | 0 | 0 |
+| חשבון | 15 | 10 | 10 | 15 | 10 |
 | לוח שנה | 0 | 0 | 0 | 0 | 0 |
-| למידה עצמאית | 0 | 0 | 0 | 0 | 0 |
-| למידה רגשית | 0 | 0 | 0 | 0 | 0 |
 | מדידה | 5 | 0 | 0 | 5 | 0 |
-| מדע וחלל | 0 | 0 | 0 | 0 | 0 |
-| מדע ותצפית | 0 | 0 | 0 | 0 | 0 |
-| מדעי המחשב | 0 | 0 | 0 | 0 | 0 |
-| מדעי המחשב ואמנות | 0 | 0 | 0 | 0 | 0 |
-| מדעי המחשב וחשיבה אלגוריתמית | 0 | 0 | 0 | 0 | 0 |
-| מדעי המחשב ומדיה | 0 | 0 | 0 | 0 | 0 |
-| מדעי כדור הארץ | 0 | 0 | 0 | 0 | 0 |
-| מדעים | 0 | 0 | 0 | 0 | 0 |
-| מדעים והתנסות | 0 | 0 | 0 | 0 | 0 |
-| מדעים ומתמטיקה | 0 | 0 | 0 | 0 | 0 |
-| מדעים ונתונים | 0 | 0 | 0 | 0 | 0 |
-| מדעים וקריאת טבלה | 0 | 0 | 0 | 0 | 0 |
-| מודעות לצליל | 0 | 0 | 0 | 0 | 0 |
-| מוזיקה והאזנה | 0 | 0 | 0 | 0 | 0 |
-| מוזיקה ומתמטיקה | 0 | 0 | 0 | 0 | 0 |
-| מוזיקה וקצב | 0 | 0 | 0 | 0 | 0 |
-| מוזיקה ותנועה | 0 | 0 | 0 | 0 | 0 |
-| מוטוריקה עדינה | 0 | 0 | 0 | 0 | 0 |
-| מוכנות לקריאה | 0 | 0 | 0 | 0 | 0 |
-| מיומנויות למידה | 0 | 0 | 0 | 0 | 0 |
-| מיון | 0 | 0 | 0 | 0 | 0 |
 | מלאכה, תקשורת ומדידה | 5 | 0 | 0 | 5 | 0 |
-| מערכת צירים | 0 | 0 | 0 | 0 | 0 |
-| מפת משחק | 0 | 0 | 0 | 0 | 0 |
-| משוואות | 0 | 0 | 0 | 0 | 0 |
-| משחק וחקר חפצים | 0 | 0 | 0 | 0 | 0 |
-| משחק וחשיבה בגן | 0 | 0 | 0 | 0 | 0 |
-| משחק ותנועה | 0 | 0 | 0 | 0 | 0 |
-| משחק סמלי ושפה | 0 | 0 | 0 | 0 | 0 |
-| משחקי תנועה והקשבה | 0 | 0 | 0 | 0 | 0 |
-| מתמטיקה | 40 | 1 | 0 | 39 | 0 |
-| מתמטיקה בדידה | 0 | 0 | 0 | 0 | 0 |
-| מתמטיקה ולוחות שנה | 0 | 0 | 0 | 0 | 0 |
-| מתמטיקה ומדידה | 0 | 0 | 0 | 0 | 0 |
-| מתמטיקה וקריאה מדעית | 0 | 0 | 0 | 0 | 0 |
-| מתמטיקה לבגרות | 0 | 0 | 0 | 0 | 0 |
-| מתמטיקה שימושית | 0 | 0 | 0 | 0 | 0 |
-| ניהול פרויקטים וחשיבה כמותית | 0 | 0 | 0 | 0 | 0 |
-| ניווט | 0 | 0 | 0 | 0 | 0 |
-| סביבה אוריינית | 0 | 0 | 0 | 0 | 0 |
-| סדר פעולות | 0 | 0 | 0 | 0 | 0 |
-| סטודנטים | 0 | 0 | 0 | 0 | 0 |
-| סטטיסטיקה | 0 | 0 | 0 | 0 | 0 |
-| סטטיסטיקה וחינוך | 0 | 0 | 0 | 0 | 0 |
-| סטטיסטיקה וכלכלה | 0 | 0 | 0 | 0 | 0 |
-| סטטיסטיקה וקריאת נתונים | 0 | 0 | 0 | 0 | 0 |
-| סידור במרחב | 0 | 0 | 0 | 0 | 0 |
-| ספרות | 0 | 0 | 0 | 0 | 0 |
-| ספרות ותיאטרון | 0 | 0 | 0 | 0 | 0 |
+| מתמטיקה | 50 | 11 | 10 | 49 | 10 |
 | עברית | 47 | 0 | 0 | 47 | 0 |
 | עברית ואוריינות | 3 | 0 | 0 | 3 | 0 |
-| עברית והבנת הנקרא | 0 | 0 | 0 | 0 | 0 |
 | עברית והבעה | 11 | 0 | 0 | 11 | 0 |
 | עברית וקריאה | 27 | 0 | 0 | 27 | 0 |
-| עיצוב ומדידה | 0 | 0 | 0 | 0 | 0 |
 | ערבית | 10 | 10 | 10 | 10 | 10 |
-| ערבית ותקשורת רב־לשונית | 0 | 0 | 0 | 0 | 0 |
-| ערבית ספרותית | 0 | 0 | 0 | 0 | 0 |
-| פיזיקה | 0 | 0 | 0 | 0 | 0 |
-| פיזיקה וייצוג נתונים | 0 | 0 | 0 | 0 | 0 |
-| פיזיקה ומודלים | 0 | 0 | 0 | 0 | 0 |
-| צורות וצבעים | 0 | 0 | 0 | 0 | 0 |
-| ציור ספירלות | 0 | 0 | 0 | 0 | 0 |
-| קבוצות | 0 | 0 | 0 | 0 | 0 |
-| קריאה אקדמית | 0 | 0 | 0 | 0 | 0 |
-| קריאה אקדמית ושיטות מחקר | 0 | 0 | 0 | 0 | 0 |
 | קריאה באנגלית | 11 | 10 | 10 | 11 | 10 |
-| קריאת מאמרים ותכנון מחקר | 0 | 0 | 0 | 0 | 0 |
-| ראייה מרחבית וגאומטריה | 0 | 0 | 0 | 0 | 0 |
-| שברים | 0 | 0 | 0 | 0 | 0 |
-| שיטות מחקר | 0 | 0 | 0 | 0 | 0 |
-| שיטות נומריות | 0 | 0 | 0 | 0 | 0 |
-| שפה | 0 | 0 | 0 | 0 | 0 |
-| שפה ומשחק בגן | 0 | 0 | 0 | 0 | 0 |
-| שפה וסיפור | 0 | 0 | 0 | 0 | 0 |
-| שפה, משחק ומיון | 0 | 0 | 0 | 0 | 0 |
-| תורת הגרפים | 0 | 0 | 0 | 0 | 0 |
-| תורת המספרים | 0 | 0 | 0 | 0 | 0 |
-| תכנון הוראה | 0 | 0 | 0 | 0 | 0 |
-| תכנון והסקה | 0 | 0 | 0 | 0 | 0 |
-| תכנון ורצף | 0 | 0 | 0 | 0 | 0 |
-| תכנון לימודים | 0 | 0 | 0 | 0 | 0 |
-| תכנון מהלכים | 0 | 0 | 0 | 0 | 0 |
-| תכנון פרויקט | 0 | 0 | 0 | 0 | 0 |
-| תכנות | 0 | 0 | 0 | 0 | 0 |
-| תנ״ך | 0 | 0 | 0 | 0 | 0 |
-| תנ״ך ולשון | 0 | 0 | 0 | 0 | 0 |
-| תנ״ך וספרות | 0 | 0 | 0 | 0 | 0 |
-| תנ״ך וקריאה צמודה | 0 | 0 | 0 | 0 | 0 |
-| תנועה ומנייה | 0 | 0 | 0 | 0 | 0 |
-| תנועה וקצב | 0 | 0 | 0 | 0 | 0 |
-
 
 ### ב
 
 | Subject | All levels | בסיס | ביניים | יישום | העמקה |
 | --- | --- | --- | --- | --- | --- |
-| All subjects | 120 | 21 | 20 | 119 | 20 |
-| אומנות | 0 | 0 | 0 | 0 | 0 |
-| אופטימיזציה | 0 | 0 | 0 | 0 | 0 |
-| אוריינות דיגיטלית | 0 | 0 | 0 | 0 | 0 |
-| אוריינות נתונים | 0 | 0 | 0 | 0 | 0 |
-| אוריינות נתונים בחינוך | 0 | 0 | 0 | 0 | 0 |
-| אוריינות פיננסית | 0 | 0 | 0 | 0 | 0 |
-| אוריינות פיננסית ומתמטיקה | 0 | 0 | 0 | 0 | 0 |
-| אזרחות | 0 | 0 | 0 | 0 | 0 |
-| אלגברה | 0 | 0 | 0 | 0 | 0 |
-| אלגברה וגאומטריה | 0 | 0 | 0 | 0 | 0 |
-| אלגברה לינארית | 0 | 0 | 0 | 0 | 0 |
-| אלגוריתמים | 0 | 0 | 0 | 0 | 0 |
-| אמנות ועיצוב | 0 | 0 | 0 | 0 | 0 |
-| אמנות חזותית וגאומטריה | 0 | 0 | 0 | 0 | 0 |
-| אמנות, מוסיקה ותכנון במה | 0 | 0 | 0 | 0 | 0 |
 | אנגלית | 11 | 10 | 10 | 11 | 10 |
-| אנגלית והבנת הנקרא | 10 | 10 | 10 | 10 | 10 |
-| אסטרטגיה | 0 | 0 | 0 | 0 | 0 |
-| ביולוגיה | 0 | 0 | 0 | 0 | 0 |
-| גאוגרפיה | 0 | 0 | 0 | 0 | 0 |
-| גאוגרפיה וחקלאות | 0 | 0 | 0 | 0 | 0 |
-| גאוגרפיה וחשיבה כמותית | 0 | 0 | 0 | 0 | 0 |
-| גאוגרפיה וייצוג מרחבי | 0 | 0 | 0 | 0 | 0 |
-| גאוגרפיה ומתמטיקה | 0 | 0 | 0 | 0 | 0 |
-| גאוגרפיה וקריאת מפות | 0 | 0 | 0 | 0 | 0 |
-| גאומטריה | 0 | 0 | 0 | 0 | 0 |
-| גאומטריה אנליטית | 0 | 0 | 0 | 0 | 0 |
-| גאומטריה ומשחק | 0 | 0 | 0 | 0 | 0 |
-| הבעה וקריאה | 0 | 0 | 0 | 0 | 0 |
-| הוראה | 0 | 0 | 0 | 0 | 0 |
-| היסטוריה | 0 | 0 | 0 | 0 | 0 |
-| הכנה למבחנים | 0 | 0 | 0 | 0 | 0 |
-| הכנה לפסיכומטרי | 0 | 0 | 0 | 0 | 0 |
-| הסקה מילולית | 0 | 0 | 0 | 0 | 0 |
-| הסתברות | 0 | 0 | 0 | 0 | 0 |
-| הקשבה ומשחק בגן | 0 | 0 | 0 | 0 | 0 |
-| זיכרון חזותי ושפה בגן | 0 | 0 | 0 | 0 | 0 |
-| חדו״א | 0 | 0 | 0 | 0 | 0 |
-| חומרים ותכונותיהם | 0 | 0 | 0 | 0 | 0 |
-| חושים | 0 | 0 | 0 | 0 | 0 |
-| חינוך גופני | 0 | 0 | 0 | 0 | 0 |
-| חינוך פיננסי | 0 | 0 | 0 | 0 | 0 |
-| חיפוש בינארי | 0 | 0 | 0 | 0 | 0 |
-| חישוב ציונים | 0 | 0 | 0 | 0 | 0 |
-| חקר, יצירה ותנועה | 0 | 0 | 0 | 0 | 0 |
-| חשבון | 1 | 0 | 0 | 1 | 0 |
-| חשבון וקריאת נתונים | 0 | 0 | 0 | 0 | 0 |
-| חשיבה אלגוריתמית | 0 | 0 | 0 | 0 | 0 |
-| חשיבה הנדסית וקריאת מידע | 0 | 0 | 0 | 0 | 0 |
-| חשיבה חישובית | 0 | 0 | 0 | 0 | 0 |
-| חשיבה כמותית ואקדמית | 0 | 0 | 0 | 0 | 0 |
-| חשיבה מרחבית | 0 | 0 | 0 | 0 | 0 |
-| חשיבה מתמטית | 0 | 0 | 0 | 0 | 0 |
-| טריגונומטריה | 0 | 0 | 0 | 0 | 0 |
-| ייצוג מספרים | 0 | 0 | 0 | 0 | 0 |
-| יסודות המחשב | 0 | 0 | 0 | 0 | 0 |
-| יצירה והתבוננות | 0 | 0 | 0 | 0 | 0 |
-| יצירה וחגים | 0 | 0 | 0 | 0 | 0 |
-| כימיה | 0 | 0 | 0 | 0 | 0 |
-| כלכלה | 0 | 0 | 0 | 0 | 0 |
-| כלכלה וקבלת החלטות | 0 | 0 | 0 | 0 | 0 |
-| כסף | 0 | 0 | 0 | 0 | 0 |
-| כתיבה | 0 | 0 | 0 | 0 | 0 |
-| כתיבה אקדמית | 0 | 0 | 0 | 0 | 0 |
-| כתיבה ומחקר | 0 | 0 | 0 | 0 | 0 |
-| כתיבה וקריאה מחקרית | 0 | 0 | 0 | 0 | 0 |
-| כתיבת סיפור | 0 | 0 | 0 | 0 | 0 |
-| לוגיקה | 0 | 0 | 0 | 0 | 0 |
+| חשבון | 11 | 10 | 10 | 11 | 10 |
 | לוח שנה | 0 | 0 | 0 | 0 | 0 |
-| למידה עצמאית | 0 | 0 | 0 | 0 | 0 |
-| למידה רגשית | 0 | 0 | 0 | 0 | 0 |
 | מדידה | 5 | 0 | 0 | 5 | 0 |
-| מדע וחלל | 0 | 0 | 0 | 0 | 0 |
-| מדע ותצפית | 0 | 0 | 0 | 0 | 0 |
-| מדעי המחשב | 0 | 0 | 0 | 0 | 0 |
-| מדעי המחשב ואמנות | 0 | 0 | 0 | 0 | 0 |
-| מדעי המחשב וחשיבה אלגוריתמית | 0 | 0 | 0 | 0 | 0 |
-| מדעי המחשב ומדיה | 0 | 0 | 0 | 0 | 0 |
-| מדעי כדור הארץ | 0 | 0 | 0 | 0 | 0 |
 | מדעים | 7 | 0 | 0 | 7 | 0 |
-| מדעים והתנסות | 0 | 0 | 0 | 0 | 0 |
 | מדעים ומתמטיקה | 3 | 0 | 0 | 3 | 0 |
-| מדעים ונתונים | 0 | 0 | 0 | 0 | 0 |
-| מדעים וקריאת טבלה | 0 | 0 | 0 | 0 | 0 |
-| מודעות לצליל | 0 | 0 | 0 | 0 | 0 |
-| מוזיקה והאזנה | 0 | 0 | 0 | 0 | 0 |
-| מוזיקה ומתמטיקה | 0 | 0 | 0 | 0 | 0 |
-| מוזיקה וקצב | 0 | 0 | 0 | 0 | 0 |
-| מוזיקה ותנועה | 0 | 0 | 0 | 0 | 0 |
-| מוטוריקה עדינה | 0 | 0 | 0 | 0 | 0 |
-| מוכנות לקריאה | 0 | 0 | 0 | 0 | 0 |
-| מיומנויות למידה | 0 | 0 | 0 | 0 | 0 |
-| מיון | 0 | 0 | 0 | 0 | 0 |
 | מלאכה, תקשורת ומדידה | 5 | 0 | 0 | 5 | 0 |
-| מערכת צירים | 0 | 0 | 0 | 0 | 0 |
-| מפת משחק | 0 | 0 | 0 | 0 | 0 |
-| משוואות | 0 | 0 | 0 | 0 | 0 |
-| משחק וחקר חפצים | 0 | 0 | 0 | 0 | 0 |
-| משחק וחשיבה בגן | 0 | 0 | 0 | 0 | 0 |
-| משחק ותנועה | 0 | 0 | 0 | 0 | 0 |
-| משחק סמלי ושפה | 0 | 0 | 0 | 0 | 0 |
-| משחקי תנועה והקשבה | 0 | 0 | 0 | 0 | 0 |
-| מתמטיקה | 39 | 1 | 0 | 38 | 0 |
-| מתמטיקה בדידה | 0 | 0 | 0 | 0 | 0 |
-| מתמטיקה ולוחות שנה | 0 | 0 | 0 | 0 | 0 |
-| מתמטיקה ומדידה | 0 | 0 | 0 | 0 | 0 |
-| מתמטיקה וקריאה מדעית | 0 | 0 | 0 | 0 | 0 |
-| מתמטיקה לבגרות | 0 | 0 | 0 | 0 | 0 |
-| מתמטיקה שימושית | 0 | 0 | 0 | 0 | 0 |
-| ניהול פרויקטים וחשיבה כמותית | 0 | 0 | 0 | 0 | 0 |
-| ניווט | 0 | 0 | 0 | 0 | 0 |
-| סביבה אוריינית | 0 | 0 | 0 | 0 | 0 |
-| סדר פעולות | 0 | 0 | 0 | 0 | 0 |
-| סטודנטים | 0 | 0 | 0 | 0 | 0 |
-| סטטיסטיקה | 0 | 0 | 0 | 0 | 0 |
-| סטטיסטיקה וחינוך | 0 | 0 | 0 | 0 | 0 |
-| סטטיסטיקה וכלכלה | 0 | 0 | 0 | 0 | 0 |
-| סטטיסטיקה וקריאת נתונים | 0 | 0 | 0 | 0 | 0 |
-| סידור במרחב | 0 | 0 | 0 | 0 | 0 |
-| ספרות | 0 | 0 | 0 | 0 | 0 |
-| ספרות ותיאטרון | 0 | 0 | 0 | 0 | 0 |
+| מתמטיקה | 49 | 11 | 10 | 48 | 10 |
 | עברית | 51 | 0 | 0 | 51 | 0 |
 | עברית ואוריינות | 3 | 0 | 0 | 3 | 0 |
-| עברית והבנת הנקרא | 0 | 0 | 0 | 0 | 0 |
 | עברית והבעה | 11 | 0 | 0 | 11 | 0 |
 | עברית וקריאה | 27 | 0 | 0 | 27 | 0 |
-| עיצוב ומדידה | 0 | 0 | 0 | 0 | 0 |
 | ערבית | 10 | 10 | 10 | 10 | 10 |
-| ערבית ותקשורת רב־לשונית | 0 | 0 | 0 | 0 | 0 |
-| ערבית ספרותית | 0 | 0 | 0 | 0 | 0 |
-| פיזיקה | 0 | 0 | 0 | 0 | 0 |
-| פיזיקה וייצוג נתונים | 0 | 0 | 0 | 0 | 0 |
-| פיזיקה ומודלים | 0 | 0 | 0 | 0 | 0 |
-| צורות וצבעים | 0 | 0 | 0 | 0 | 0 |
-| ציור ספירלות | 0 | 0 | 0 | 0 | 0 |
-| קבוצות | 0 | 0 | 0 | 0 | 0 |
-| קריאה אקדמית | 0 | 0 | 0 | 0 | 0 |
-| קריאה אקדמית ושיטות מחקר | 0 | 0 | 0 | 0 | 0 |
 | קריאה באנגלית | 11 | 10 | 10 | 11 | 10 |
-| קריאת מאמרים ותכנון מחקר | 0 | 0 | 0 | 0 | 0 |
-| ראייה מרחבית וגאומטריה | 0 | 0 | 0 | 0 | 0 |
-| שברים | 0 | 0 | 0 | 0 | 0 |
-| שיטות מחקר | 0 | 0 | 0 | 0 | 0 |
-| שיטות נומריות | 0 | 0 | 0 | 0 | 0 |
-| שפה | 0 | 0 | 0 | 0 | 0 |
-| שפה ומשחק בגן | 0 | 0 | 0 | 0 | 0 |
-| שפה וסיפור | 0 | 0 | 0 | 0 | 0 |
-| שפה, משחק ומיון | 0 | 0 | 0 | 0 | 0 |
-| תורת הגרפים | 0 | 0 | 0 | 0 | 0 |
-| תורת המספרים | 0 | 0 | 0 | 0 | 0 |
-| תכנון הוראה | 0 | 0 | 0 | 0 | 0 |
-| תכנון והסקה | 0 | 0 | 0 | 0 | 0 |
-| תכנון ורצף | 0 | 0 | 0 | 0 | 0 |
-| תכנון לימודים | 0 | 0 | 0 | 0 | 0 |
-| תכנון מהלכים | 0 | 0 | 0 | 0 | 0 |
-| תכנון פרויקט | 0 | 0 | 0 | 0 | 0 |
-| תכנות | 0 | 0 | 0 | 0 | 0 |
-| תנ״ך | 0 | 0 | 0 | 0 | 0 |
-| תנ״ך ולשון | 0 | 0 | 0 | 0 | 0 |
-| תנ״ך וספרות | 0 | 0 | 0 | 0 | 0 |
-| תנ״ך וקריאה צמודה | 0 | 0 | 0 | 0 | 0 |
-| תנועה ומנייה | 0 | 0 | 0 | 0 | 0 |
-| תנועה וקצב | 0 | 0 | 0 | 0 | 0 |
-
 
 ### ג
 
 | Subject | All levels | בסיס | ביניים | יישום | העמקה |
 | --- | --- | --- | --- | --- | --- |
-| All subjects | 137 | 21 | 20 | 136 | 20 |
-| אומנות | 0 | 0 | 0 | 0 | 0 |
-| אופטימיזציה | 0 | 0 | 0 | 0 | 0 |
-| אוריינות דיגיטלית | 0 | 0 | 0 | 0 | 0 |
-| אוריינות נתונים | 0 | 0 | 0 | 0 | 0 |
-| אוריינות נתונים בחינוך | 0 | 0 | 0 | 0 | 0 |
-| אוריינות פיננסית | 0 | 0 | 0 | 0 | 0 |
-| אוריינות פיננסית ומתמטיקה | 0 | 0 | 0 | 0 | 0 |
-| אזרחות | 0 | 0 | 0 | 0 | 0 |
-| אלגברה | 0 | 0 | 0 | 0 | 0 |
-| אלגברה וגאומטריה | 0 | 0 | 0 | 0 | 0 |
-| אלגברה לינארית | 0 | 0 | 0 | 0 | 0 |
-| אלגוריתמים | 0 | 0 | 0 | 0 | 0 |
-| אמנות ועיצוב | 0 | 0 | 0 | 0 | 0 |
-| אמנות חזותית וגאומטריה | 0 | 0 | 0 | 0 | 0 |
-| אמנות, מוסיקה ותכנון במה | 0 | 0 | 0 | 0 | 0 |
 | אנגלית | 14 | 10 | 10 | 14 | 10 |
-| אנגלית והבנת הנקרא | 10 | 10 | 10 | 10 | 10 |
-| אסטרטגיה | 0 | 0 | 0 | 0 | 0 |
-| ביולוגיה | 0 | 0 | 0 | 0 | 0 |
-| גאוגרפיה | 0 | 0 | 0 | 0 | 0 |
-| גאוגרפיה וחקלאות | 0 | 0 | 0 | 0 | 0 |
-| גאוגרפיה וחשיבה כמותית | 0 | 0 | 0 | 0 | 0 |
-| גאוגרפיה וייצוג מרחבי | 0 | 0 | 0 | 0 | 0 |
-| גאוגרפיה ומתמטיקה | 0 | 0 | 0 | 0 | 0 |
-| גאוגרפיה וקריאת מפות | 0 | 0 | 0 | 0 | 0 |
-| גאומטריה | 0 | 0 | 0 | 0 | 0 |
-| גאומטריה אנליטית | 0 | 0 | 0 | 0 | 0 |
-| גאומטריה ומשחק | 0 | 0 | 0 | 0 | 0 |
-| הבעה וקריאה | 0 | 0 | 0 | 0 | 0 |
-| הוראה | 0 | 0 | 0 | 0 | 0 |
-| היסטוריה | 0 | 0 | 0 | 0 | 0 |
-| הכנה למבחנים | 0 | 0 | 0 | 0 | 0 |
-| הכנה לפסיכומטרי | 0 | 0 | 0 | 0 | 0 |
-| הסקה מילולית | 0 | 0 | 0 | 0 | 0 |
-| הסתברות | 0 | 0 | 0 | 0 | 0 |
-| הקשבה ומשחק בגן | 0 | 0 | 0 | 0 | 0 |
-| זיכרון חזותי ושפה בגן | 0 | 0 | 0 | 0 | 0 |
-| חדו״א | 0 | 0 | 0 | 0 | 0 |
-| חומרים ותכונותיהם | 0 | 0 | 0 | 0 | 0 |
-| חושים | 0 | 0 | 0 | 0 | 0 |
-| חינוך גופני | 0 | 0 | 0 | 0 | 0 |
-| חינוך פיננסי | 0 | 0 | 0 | 0 | 0 |
-| חיפוש בינארי | 0 | 0 | 0 | 0 | 0 |
-| חישוב ציונים | 0 | 0 | 0 | 0 | 0 |
-| חקר, יצירה ותנועה | 0 | 0 | 0 | 0 | 0 |
 | חשבון | 1 | 0 | 0 | 1 | 0 |
-| חשבון וקריאת נתונים | 0 | 0 | 0 | 0 | 0 |
-| חשיבה אלגוריתמית | 0 | 0 | 0 | 0 | 0 |
-| חשיבה הנדסית וקריאת מידע | 0 | 0 | 0 | 0 | 0 |
-| חשיבה חישובית | 0 | 0 | 0 | 0 | 0 |
-| חשיבה כמותית ואקדמית | 0 | 0 | 0 | 0 | 0 |
-| חשיבה מרחבית | 0 | 0 | 0 | 0 | 0 |
-| חשיבה מתמטית | 0 | 0 | 0 | 0 | 0 |
-| טריגונומטריה | 0 | 0 | 0 | 0 | 0 |
-| ייצוג מספרים | 0 | 0 | 0 | 0 | 0 |
-| יסודות המחשב | 0 | 0 | 0 | 0 | 0 |
-| יצירה והתבוננות | 0 | 0 | 0 | 0 | 0 |
-| יצירה וחגים | 0 | 0 | 0 | 0 | 0 |
-| כימיה | 0 | 0 | 0 | 0 | 0 |
-| כלכלה | 0 | 0 | 0 | 0 | 0 |
-| כלכלה וקבלת החלטות | 0 | 0 | 0 | 0 | 0 |
-| כסף | 0 | 0 | 0 | 0 | 0 |
-| כתיבה | 0 | 0 | 0 | 0 | 0 |
-| כתיבה אקדמית | 0 | 0 | 0 | 0 | 0 |
-| כתיבה ומחקר | 0 | 0 | 0 | 0 | 0 |
-| כתיבה וקריאה מחקרית | 0 | 0 | 0 | 0 | 0 |
-| כתיבת סיפור | 0 | 0 | 0 | 0 | 0 |
-| לוגיקה | 0 | 0 | 0 | 0 | 0 |
 | לוח שנה | 0 | 0 | 0 | 0 | 0 |
-| למידה עצמאית | 0 | 0 | 0 | 0 | 0 |
-| למידה רגשית | 0 | 0 | 0 | 0 | 0 |
 | מדידה | 5 | 0 | 0 | 5 | 0 |
-| מדע וחלל | 0 | 0 | 0 | 0 | 0 |
-| מדע ותצפית | 0 | 0 | 0 | 0 | 0 |
-| מדעי המחשב | 0 | 0 | 0 | 0 | 0 |
-| מדעי המחשב ואמנות | 0 | 0 | 0 | 0 | 0 |
-| מדעי המחשב וחשיבה אלגוריתמית | 0 | 0 | 0 | 0 | 0 |
-| מדעי המחשב ומדיה | 0 | 0 | 0 | 0 | 0 |
-| מדעי כדור הארץ | 0 | 0 | 0 | 0 | 0 |
 | מדעים | 10 | 0 | 0 | 10 | 0 |
-| מדעים והתנסות | 0 | 0 | 0 | 0 | 0 |
 | מדעים ומתמטיקה | 3 | 0 | 0 | 3 | 0 |
-| מדעים ונתונים | 0 | 0 | 0 | 0 | 0 |
-| מדעים וקריאת טבלה | 0 | 0 | 0 | 0 | 0 |
-| מודעות לצליל | 0 | 0 | 0 | 0 | 0 |
-| מוזיקה והאזנה | 0 | 0 | 0 | 0 | 0 |
-| מוזיקה ומתמטיקה | 0 | 0 | 0 | 0 | 0 |
-| מוזיקה וקצב | 0 | 0 | 0 | 0 | 0 |
-| מוזיקה ותנועה | 0 | 0 | 0 | 0 | 0 |
-| מוטוריקה עדינה | 0 | 0 | 0 | 0 | 0 |
-| מוכנות לקריאה | 0 | 0 | 0 | 0 | 0 |
-| מיומנויות למידה | 0 | 0 | 0 | 0 | 0 |
-| מיון | 0 | 0 | 0 | 0 | 0 |
 | מלאכה, תקשורת ומדידה | 5 | 0 | 0 | 5 | 0 |
-| מערכת צירים | 0 | 0 | 0 | 0 | 0 |
-| מפת משחק | 0 | 0 | 0 | 0 | 0 |
-| משוואות | 0 | 0 | 0 | 0 | 0 |
-| משחק וחקר חפצים | 0 | 0 | 0 | 0 | 0 |
-| משחק וחשיבה בגן | 0 | 0 | 0 | 0 | 0 |
-| משחק ותנועה | 0 | 0 | 0 | 0 | 0 |
-| משחק סמלי ושפה | 0 | 0 | 0 | 0 | 0 |
-| משחקי תנועה והקשבה | 0 | 0 | 0 | 0 | 0 |
 | מתמטיקה | 42 | 1 | 0 | 41 | 0 |
-| מתמטיקה בדידה | 0 | 0 | 0 | 0 | 0 |
-| מתמטיקה ולוחות שנה | 0 | 0 | 0 | 0 | 0 |
-| מתמטיקה ומדידה | 0 | 0 | 0 | 0 | 0 |
-| מתמטיקה וקריאה מדעית | 0 | 0 | 0 | 0 | 0 |
-| מתמטיקה לבגרות | 0 | 0 | 0 | 0 | 0 |
-| מתמטיקה שימושית | 0 | 0 | 0 | 0 | 0 |
-| ניהול פרויקטים וחשיבה כמותית | 0 | 0 | 0 | 0 | 0 |
-| ניווט | 0 | 0 | 0 | 0 | 0 |
-| סביבה אוריינית | 0 | 0 | 0 | 0 | 0 |
-| סדר פעולות | 0 | 0 | 0 | 0 | 0 |
-| סטודנטים | 0 | 0 | 0 | 0 | 0 |
-| סטטיסטיקה | 0 | 0 | 0 | 0 | 0 |
-| סטטיסטיקה וחינוך | 0 | 0 | 0 | 0 | 0 |
-| סטטיסטיקה וכלכלה | 0 | 0 | 0 | 0 | 0 |
-| סטטיסטיקה וקריאת נתונים | 0 | 0 | 0 | 0 | 0 |
-| סידור במרחב | 0 | 0 | 0 | 0 | 0 |
-| ספרות | 0 | 0 | 0 | 0 | 0 |
-| ספרות ותיאטרון | 0 | 0 | 0 | 0 | 0 |
 | עברית | 59 | 0 | 0 | 59 | 0 |
 | עברית ואוריינות | 3 | 0 | 0 | 3 | 0 |
-| עברית והבנת הנקרא | 0 | 0 | 0 | 0 | 0 |
 | עברית והבעה | 11 | 0 | 0 | 11 | 0 |
 | עברית וקריאה | 27 | 0 | 0 | 27 | 0 |
-| עיצוב ומדידה | 0 | 0 | 0 | 0 | 0 |
 | ערבית | 10 | 10 | 10 | 10 | 10 |
-| ערבית ותקשורת רב־לשונית | 0 | 0 | 0 | 0 | 0 |
-| ערבית ספרותית | 0 | 0 | 0 | 0 | 0 |
-| פיזיקה | 0 | 0 | 0 | 0 | 0 |
-| פיזיקה וייצוג נתונים | 0 | 0 | 0 | 0 | 0 |
-| פיזיקה ומודלים | 0 | 0 | 0 | 0 | 0 |
-| צורות וצבעים | 0 | 0 | 0 | 0 | 0 |
-| ציור ספירלות | 0 | 0 | 0 | 0 | 0 |
-| קבוצות | 0 | 0 | 0 | 0 | 0 |
-| קריאה אקדמית | 0 | 0 | 0 | 0 | 0 |
-| קריאה אקדמית ושיטות מחקר | 0 | 0 | 0 | 0 | 0 |
 | קריאה באנגלית | 11 | 10 | 10 | 11 | 10 |
-| קריאת מאמרים ותכנון מחקר | 0 | 0 | 0 | 0 | 0 |
-| ראייה מרחבית וגאומטריה | 0 | 0 | 0 | 0 | 0 |
-| שברים | 0 | 0 | 0 | 0 | 0 |
-| שיטות מחקר | 0 | 0 | 0 | 0 | 0 |
-| שיטות נומריות | 0 | 0 | 0 | 0 | 0 |
-| שפה | 0 | 0 | 0 | 0 | 0 |
-| שפה ומשחק בגן | 0 | 0 | 0 | 0 | 0 |
-| שפה וסיפור | 0 | 0 | 0 | 0 | 0 |
-| שפה, משחק ומיון | 0 | 0 | 0 | 0 | 0 |
-| תורת הגרפים | 0 | 0 | 0 | 0 | 0 |
-| תורת המספרים | 0 | 0 | 0 | 0 | 0 |
-| תכנון הוראה | 0 | 0 | 0 | 0 | 0 |
-| תכנון והסקה | 0 | 0 | 0 | 0 | 0 |
-| תכנון ורצף | 0 | 0 | 0 | 0 | 0 |
-| תכנון לימודים | 0 | 0 | 0 | 0 | 0 |
-| תכנון מהלכים | 0 | 0 | 0 | 0 | 0 |
-| תכנון פרויקט | 0 | 0 | 0 | 0 | 0 |
-| תכנות | 0 | 0 | 0 | 0 | 0 |
-| תנ״ך | 0 | 0 | 0 | 0 | 0 |
-| תנ״ך ולשון | 0 | 0 | 0 | 0 | 0 |
-| תנ״ך וספרות | 0 | 0 | 0 | 0 | 0 |
-| תנ״ך וקריאה צמודה | 0 | 0 | 0 | 0 | 0 |
-| תנועה ומנייה | 0 | 0 | 0 | 0 | 0 |
-| תנועה וקצב | 0 | 0 | 0 | 0 | 0 |
-
 
 ### ד
 
 | Subject | All levels | בסיס | ביניים | יישום | העמקה |
 | --- | --- | --- | --- | --- | --- |
-| All subjects | 191 | 11 | 13 | 186 | 11 |
-| אומנות | 0 | 0 | 0 | 0 | 0 |
-| אופטימיזציה | 0 | 0 | 0 | 0 | 0 |
 | אוריינות דיגיטלית | 2 | 0 | 0 | 2 | 0 |
-| אוריינות נתונים | 0 | 0 | 0 | 0 | 0 |
-| אוריינות נתונים בחינוך | 0 | 0 | 0 | 0 | 0 |
-| אוריינות פיננסית | 1 | 1 | 0 | 0 | 0 |
-| אוריינות פיננסית ומתמטיקה | 0 | 0 | 0 | 0 | 0 |
-| אזרחות | 0 | 0 | 0 | 0 | 0 |
-| אלגברה | 0 | 0 | 0 | 0 | 0 |
-| אלגברה וגאומטריה | 0 | 0 | 0 | 0 | 0 |
-| אלגברה לינארית | 0 | 0 | 0 | 0 | 0 |
-| אלגוריתמים | 0 | 0 | 0 | 0 | 0 |
-| אמנות ועיצוב | 0 | 0 | 0 | 0 | 0 |
+| אלגוריתמים | 2 | 2 | 2 | 2 | 2 |
 | אמנות חזותית וגאומטריה | 2 | 0 | 0 | 2 | 0 |
-| אמנות, מוסיקה ותכנון במה | 0 | 0 | 0 | 0 | 0 |
 | אנגלית | 46 | 10 | 10 | 46 | 10 |
 | אנגלית והבנת הנקרא | 10 | 10 | 10 | 10 | 10 |
-| אסטרטגיה | 0 | 0 | 0 | 0 | 0 |
 | ביולוגיה | 1 | 0 | 0 | 1 | 0 |
 | גאוגרפיה | 15 | 0 | 0 | 15 | 0 |
-| גאוגרפיה וחקלאות | 0 | 0 | 0 | 0 | 0 |
-| גאוגרפיה וחשיבה כמותית | 0 | 0 | 0 | 0 | 0 |
 | גאוגרפיה וייצוג מרחבי | 1 | 0 | 0 | 1 | 0 |
 | גאוגרפיה ומתמטיקה | 3 | 0 | 0 | 3 | 0 |
 | גאוגרפיה וקריאת מפות | 8 | 0 | 0 | 8 | 0 |
 | גאומטריה | 9 | 0 | 1 | 7 | 1 |
-| גאומטריה אנליטית | 0 | 0 | 0 | 0 | 0 |
-| גאומטריה ומשחק | 0 | 0 | 0 | 0 | 0 |
 | הבעה וקריאה | 20 | 0 | 0 | 20 | 0 |
-| הוראה | 0 | 0 | 0 | 0 | 0 |
-| היסטוריה | 0 | 0 | 0 | 0 | 0 |
-| הכנה למבחנים | 0 | 0 | 0 | 0 | 0 |
-| הכנה לפסיכומטרי | 0 | 0 | 0 | 0 | 0 |
-| הסקה מילולית | 0 | 0 | 0 | 0 | 0 |
-| הסתברות | 0 | 0 | 0 | 0 | 0 |
-| הקשבה ומשחק בגן | 0 | 0 | 0 | 0 | 0 |
-| זיכרון חזותי ושפה בגן | 0 | 0 | 0 | 0 | 0 |
-| חדו״א | 0 | 0 | 0 | 0 | 0 |
-| חומרים ותכונותיהם | 0 | 0 | 0 | 0 | 0 |
-| חושים | 0 | 0 | 0 | 0 | 0 |
-| חינוך גופני | 0 | 0 | 0 | 0 | 0 |
-| חינוך פיננסי | 0 | 0 | 0 | 0 | 0 |
-| חיפוש בינארי | 0 | 0 | 0 | 0 | 0 |
-| חישוב ציונים | 0 | 0 | 0 | 0 | 0 |
-| חקר, יצירה ותנועה | 0 | 0 | 0 | 0 | 0 |
 | חשבון | 5 | 0 | 2 | 3 | 0 |
 | חשבון וקריאת נתונים | 2 | 0 | 0 | 2 | 0 |
-| חשיבה אלגוריתמית | 0 | 0 | 0 | 0 | 0 |
 | חשיבה הנדסית וקריאת מידע | 4 | 0 | 0 | 4 | 0 |
-| חשיבה חישובית | 0 | 0 | 0 | 0 | 0 |
-| חשיבה כמותית ואקדמית | 0 | 0 | 0 | 0 | 0 |
-| חשיבה מרחבית | 0 | 0 | 0 | 0 | 0 |
-| חשיבה מתמטית | 0 | 0 | 0 | 0 | 0 |
-| טריגונומטריה | 0 | 0 | 0 | 0 | 0 |
-| ייצוג מספרים | 0 | 0 | 0 | 0 | 0 |
 | יסודות המחשב | 1 | 0 | 0 | 1 | 0 |
-| יצירה והתבוננות | 0 | 0 | 0 | 0 | 0 |
-| יצירה וחגים | 0 | 0 | 0 | 0 | 0 |
-| כימיה | 0 | 0 | 0 | 0 | 0 |
-| כלכלה | 0 | 0 | 0 | 0 | 0 |
-| כלכלה וקבלת החלטות | 0 | 0 | 0 | 0 | 0 |
-| כסף | 0 | 0 | 0 | 0 | 0 |
-| כתיבה | 0 | 0 | 0 | 0 | 0 |
-| כתיבה אקדמית | 0 | 0 | 0 | 0 | 0 |
-| כתיבה ומחקר | 0 | 0 | 0 | 0 | 0 |
-| כתיבה וקריאה מחקרית | 0 | 0 | 0 | 0 | 0 |
-| כתיבת סיפור | 0 | 0 | 0 | 0 | 0 |
-| לוגיקה | 0 | 0 | 0 | 0 | 0 |
-| לוח שנה | 0 | 0 | 0 | 0 | 0 |
-| למידה עצמאית | 0 | 0 | 0 | 0 | 0 |
-| למידה רגשית | 0 | 0 | 0 | 0 | 0 |
 | מדידה | 2 | 0 | 0 | 2 | 0 |
 | מדע וחלל | 3 | 0 | 0 | 3 | 0 |
 | מדע ותצפית | 2 | 0 | 0 | 2 | 0 |
-| מדעי המחשב | 1 | 0 | 0 | 1 | 0 |
-| מדעי המחשב ואמנות | 0 | 0 | 0 | 0 | 0 |
-| מדעי המחשב וחשיבה אלגוריתמית | 0 | 0 | 0 | 0 | 0 |
-| מדעי המחשב ומדיה | 0 | 0 | 0 | 0 | 0 |
+| מדעי המחשב | 11 | 10 | 10 | 11 | 10 |
 | מדעי כדור הארץ | 2 | 0 | 0 | 2 | 0 |
 | מדעים | 26 | 0 | 0 | 26 | 0 |
 | מדעים והתנסות | 4 | 0 | 0 | 4 | 0 |
 | מדעים ומתמטיקה | 3 | 0 | 0 | 3 | 0 |
-| מדעים ונתונים | 0 | 0 | 0 | 0 | 0 |
-| מדעים וקריאת טבלה | 0 | 0 | 0 | 0 | 0 |
-| מודעות לצליל | 0 | 0 | 0 | 0 | 0 |
-| מוזיקה והאזנה | 0 | 0 | 0 | 0 | 0 |
-| מוזיקה ומתמטיקה | 0 | 0 | 0 | 0 | 0 |
 | מוזיקה וקצב | 2 | 0 | 0 | 2 | 0 |
-| מוזיקה ותנועה | 0 | 0 | 0 | 0 | 0 |
-| מוטוריקה עדינה | 0 | 0 | 0 | 0 | 0 |
-| מוכנות לקריאה | 0 | 0 | 0 | 0 | 0 |
-| מיומנויות למידה | 0 | 0 | 0 | 0 | 0 |
-| מיון | 0 | 0 | 0 | 0 | 0 |
-| מלאכה, תקשורת ומדידה | 0 | 0 | 0 | 0 | 0 |
-| מערכת צירים | 0 | 0 | 0 | 0 | 0 |
-| מפת משחק | 0 | 0 | 0 | 0 | 0 |
-| משוואות | 0 | 0 | 0 | 0 | 0 |
-| משחק וחקר חפצים | 0 | 0 | 0 | 0 | 0 |
-| משחק וחשיבה בגן | 0 | 0 | 0 | 0 | 0 |
-| משחק ותנועה | 0 | 0 | 0 | 0 | 0 |
-| משחק סמלי ושפה | 0 | 0 | 0 | 0 | 0 |
-| משחקי תנועה והקשבה | 0 | 0 | 0 | 0 | 0 |
 | מתמטיקה | 53 | 0 | 3 | 49 | 1 |
-| מתמטיקה בדידה | 0 | 0 | 0 | 0 | 0 |
-| מתמטיקה ולוחות שנה | 0 | 0 | 0 | 0 | 0 |
-| מתמטיקה ומדידה | 0 | 0 | 0 | 0 | 0 |
-| מתמטיקה וקריאה מדעית | 0 | 0 | 0 | 0 | 0 |
-| מתמטיקה לבגרות | 0 | 0 | 0 | 0 | 0 |
-| מתמטיקה שימושית | 0 | 0 | 0 | 0 | 0 |
-| ניהול פרויקטים וחשיבה כמותית | 0 | 0 | 0 | 0 | 0 |
-| ניווט | 0 | 0 | 0 | 0 | 0 |
-| סביבה אוריינית | 0 | 0 | 0 | 0 | 0 |
-| סדר פעולות | 0 | 0 | 0 | 0 | 0 |
-| סטודנטים | 0 | 0 | 0 | 0 | 0 |
-| סטטיסטיקה | 0 | 0 | 0 | 0 | 0 |
-| סטטיסטיקה וחינוך | 0 | 0 | 0 | 0 | 0 |
-| סטטיסטיקה וכלכלה | 0 | 0 | 0 | 0 | 0 |
-| סטטיסטיקה וקריאת נתונים | 0 | 0 | 0 | 0 | 0 |
-| סידור במרחב | 0 | 0 | 0 | 0 | 0 |
-| ספרות | 0 | 0 | 0 | 0 | 0 |
-| ספרות ותיאטרון | 0 | 0 | 0 | 0 | 0 |
 | עברית | 13 | 0 | 0 | 13 | 0 |
-| עברית ואוריינות | 0 | 0 | 0 | 0 | 0 |
 | עברית והבנת הנקרא | 3 | 0 | 0 | 3 | 0 |
 | עברית והבעה | 3 | 0 | 0 | 3 | 0 |
-| עברית וקריאה | 0 | 0 | 0 | 0 | 0 |
-| עיצוב ומדידה | 0 | 0 | 0 | 0 | 0 |
 | ערבית | 8 | 0 | 0 | 8 | 0 |
 | ערבית ותקשורת רב־לשונית | 8 | 0 | 0 | 8 | 0 |
-| ערבית ספרותית | 0 | 0 | 0 | 0 | 0 |
-| פיזיקה | 0 | 0 | 0 | 0 | 0 |
-| פיזיקה וייצוג נתונים | 0 | 0 | 0 | 0 | 0 |
-| פיזיקה ומודלים | 0 | 0 | 0 | 0 | 0 |
-| צורות וצבעים | 0 | 0 | 0 | 0 | 0 |
-| ציור ספירלות | 0 | 0 | 0 | 0 | 0 |
-| קבוצות | 0 | 0 | 0 | 0 | 0 |
-| קריאה אקדמית | 0 | 0 | 0 | 0 | 0 |
-| קריאה אקדמית ושיטות מחקר | 0 | 0 | 0 | 0 | 0 |
 | קריאה באנגלית | 10 | 10 | 10 | 10 | 10 |
-| קריאת מאמרים ותכנון מחקר | 0 | 0 | 0 | 0 | 0 |
 | ראייה מרחבית וגאומטריה | 3 | 0 | 0 | 3 | 0 |
-| שברים | 0 | 0 | 0 | 0 | 0 |
-| שיטות מחקר | 0 | 0 | 0 | 0 | 0 |
-| שיטות נומריות | 0 | 0 | 0 | 0 | 0 |
-| שפה | 0 | 0 | 0 | 0 | 0 |
-| שפה ומשחק בגן | 0 | 0 | 0 | 0 | 0 |
-| שפה וסיפור | 0 | 0 | 0 | 0 | 0 |
-| שפה, משחק ומיון | 0 | 0 | 0 | 0 | 0 |
-| תורת הגרפים | 0 | 0 | 0 | 0 | 0 |
-| תורת המספרים | 0 | 0 | 0 | 0 | 0 |
-| תכנון הוראה | 0 | 0 | 0 | 0 | 0 |
-| תכנון והסקה | 0 | 0 | 0 | 0 | 0 |
-| תכנון ורצף | 0 | 0 | 0 | 0 | 0 |
-| תכנון לימודים | 0 | 0 | 0 | 0 | 0 |
-| תכנון מהלכים | 0 | 0 | 0 | 0 | 0 |
-| תכנון פרויקט | 0 | 0 | 0 | 0 | 0 |
-| תכנות | 0 | 0 | 0 | 0 | 0 |
 | תנ״ך | 2 | 0 | 0 | 2 | 0 |
-| תנ״ך ולשון | 0 | 0 | 0 | 0 | 0 |
-| תנ״ך וספרות | 0 | 0 | 0 | 0 | 0 |
 | תנ״ך וקריאה צמודה | 2 | 0 | 0 | 2 | 0 |
-| תנועה ומנייה | 0 | 0 | 0 | 0 | 0 |
-| תנועה וקצב | 0 | 0 | 0 | 0 | 0 |
-
 
 ### ה
 
 | Subject | All levels | בסיס | ביניים | יישום | העמקה |
 | --- | --- | --- | --- | --- | --- |
-| All subjects | 171 | 11 | 13 | 166 | 11 |
-| אומנות | 0 | 0 | 0 | 0 | 0 |
-| אופטימיזציה | 0 | 0 | 0 | 0 | 0 |
 | אוריינות דיגיטלית | 2 | 0 | 0 | 2 | 0 |
-| אוריינות נתונים | 0 | 0 | 0 | 0 | 0 |
-| אוריינות נתונים בחינוך | 0 | 0 | 0 | 0 | 0 |
-| אוריינות פיננסית | 1 | 1 | 0 | 0 | 0 |
-| אוריינות פיננסית ומתמטיקה | 0 | 0 | 0 | 0 | 0 |
-| אזרחות | 0 | 0 | 0 | 0 | 0 |
-| אלגברה | 0 | 0 | 0 | 0 | 0 |
-| אלגברה וגאומטריה | 0 | 0 | 0 | 0 | 0 |
-| אלגברה לינארית | 0 | 0 | 0 | 0 | 0 |
-| אלגוריתמים | 0 | 0 | 0 | 0 | 0 |
-| אמנות ועיצוב | 0 | 0 | 0 | 0 | 0 |
+| אלגוריתמים | 2 | 2 | 2 | 2 | 2 |
 | אמנות חזותית וגאומטריה | 2 | 0 | 0 | 2 | 0 |
-| אמנות, מוסיקה ותכנון במה | 0 | 0 | 0 | 0 | 0 |
 | אנגלית | 42 | 10 | 10 | 42 | 10 |
 | אנגלית והבנת הנקרא | 10 | 10 | 10 | 10 | 10 |
-| אסטרטגיה | 0 | 0 | 0 | 0 | 0 |
 | ביולוגיה | 1 | 0 | 0 | 1 | 0 |
 | גאוגרפיה | 15 | 0 | 0 | 15 | 0 |
-| גאוגרפיה וחקלאות | 0 | 0 | 0 | 0 | 0 |
-| גאוגרפיה וחשיבה כמותית | 0 | 0 | 0 | 0 | 0 |
 | גאוגרפיה וייצוג מרחבי | 1 | 0 | 0 | 1 | 0 |
 | גאוגרפיה ומתמטיקה | 3 | 0 | 0 | 3 | 0 |
 | גאוגרפיה וקריאת מפות | 8 | 0 | 0 | 8 | 0 |
 | גאומטריה | 9 | 0 | 1 | 7 | 1 |
-| גאומטריה אנליטית | 0 | 0 | 0 | 0 | 0 |
-| גאומטריה ומשחק | 0 | 0 | 0 | 0 | 0 |
 | הבעה וקריאה | 20 | 0 | 0 | 20 | 0 |
-| הוראה | 0 | 0 | 0 | 0 | 0 |
-| היסטוריה | 0 | 0 | 0 | 0 | 0 |
-| הכנה למבחנים | 0 | 0 | 0 | 0 | 0 |
-| הכנה לפסיכומטרי | 0 | 0 | 0 | 0 | 0 |
-| הסקה מילולית | 0 | 0 | 0 | 0 | 0 |
-| הסתברות | 0 | 0 | 0 | 0 | 0 |
-| הקשבה ומשחק בגן | 0 | 0 | 0 | 0 | 0 |
-| זיכרון חזותי ושפה בגן | 0 | 0 | 0 | 0 | 0 |
-| חדו״א | 0 | 0 | 0 | 0 | 0 |
-| חומרים ותכונותיהם | 0 | 0 | 0 | 0 | 0 |
-| חושים | 0 | 0 | 0 | 0 | 0 |
-| חינוך גופני | 0 | 0 | 0 | 0 | 0 |
-| חינוך פיננסי | 0 | 0 | 0 | 0 | 0 |
-| חיפוש בינארי | 0 | 0 | 0 | 0 | 0 |
-| חישוב ציונים | 0 | 0 | 0 | 0 | 0 |
-| חקר, יצירה ותנועה | 0 | 0 | 0 | 0 | 0 |
 | חשבון | 5 | 0 | 2 | 3 | 0 |
 | חשבון וקריאת נתונים | 2 | 0 | 0 | 2 | 0 |
-| חשיבה אלגוריתמית | 0 | 0 | 0 | 0 | 0 |
 | חשיבה הנדסית וקריאת מידע | 4 | 0 | 0 | 4 | 0 |
-| חשיבה חישובית | 0 | 0 | 0 | 0 | 0 |
-| חשיבה כמותית ואקדמית | 0 | 0 | 0 | 0 | 0 |
-| חשיבה מרחבית | 0 | 0 | 0 | 0 | 0 |
-| חשיבה מתמטית | 0 | 0 | 0 | 0 | 0 |
-| טריגונומטריה | 0 | 0 | 0 | 0 | 0 |
-| ייצוג מספרים | 0 | 0 | 0 | 0 | 0 |
 | יסודות המחשב | 1 | 0 | 0 | 1 | 0 |
-| יצירה והתבוננות | 0 | 0 | 0 | 0 | 0 |
-| יצירה וחגים | 0 | 0 | 0 | 0 | 0 |
-| כימיה | 0 | 0 | 0 | 0 | 0 |
-| כלכלה | 0 | 0 | 0 | 0 | 0 |
-| כלכלה וקבלת החלטות | 0 | 0 | 0 | 0 | 0 |
-| כסף | 0 | 0 | 0 | 0 | 0 |
-| כתיבה | 0 | 0 | 0 | 0 | 0 |
-| כתיבה אקדמית | 0 | 0 | 0 | 0 | 0 |
-| כתיבה ומחקר | 0 | 0 | 0 | 0 | 0 |
-| כתיבה וקריאה מחקרית | 0 | 0 | 0 | 0 | 0 |
-| כתיבת סיפור | 0 | 0 | 0 | 0 | 0 |
-| לוגיקה | 0 | 0 | 0 | 0 | 0 |
-| לוח שנה | 0 | 0 | 0 | 0 | 0 |
-| למידה עצמאית | 0 | 0 | 0 | 0 | 0 |
-| למידה רגשית | 0 | 0 | 0 | 0 | 0 |
 | מדידה | 5 | 0 | 0 | 5 | 0 |
 | מדע וחלל | 3 | 0 | 0 | 3 | 0 |
 | מדע ותצפית | 2 | 0 | 0 | 2 | 0 |
-| מדעי המחשב | 1 | 0 | 0 | 1 | 0 |
-| מדעי המחשב ואמנות | 0 | 0 | 0 | 0 | 0 |
-| מדעי המחשב וחשיבה אלגוריתמית | 0 | 0 | 0 | 0 | 0 |
-| מדעי המחשב ומדיה | 0 | 0 | 0 | 0 | 0 |
+| מדעי המחשב | 11 | 10 | 10 | 11 | 10 |
 | מדעי כדור הארץ | 2 | 0 | 0 | 2 | 0 |
 | מדעים | 16 | 0 | 0 | 16 | 0 |
 | מדעים והתנסות | 4 | 0 | 0 | 4 | 0 |
-| מדעים ומתמטיקה | 0 | 0 | 0 | 0 | 0 |
-| מדעים ונתונים | 0 | 0 | 0 | 0 | 0 |
-| מדעים וקריאת טבלה | 0 | 0 | 0 | 0 | 0 |
-| מודעות לצליל | 0 | 0 | 0 | 0 | 0 |
-| מוזיקה והאזנה | 0 | 0 | 0 | 0 | 0 |
-| מוזיקה ומתמטיקה | 0 | 0 | 0 | 0 | 0 |
 | מוזיקה וקצב | 2 | 0 | 0 | 2 | 0 |
-| מוזיקה ותנועה | 0 | 0 | 0 | 0 | 0 |
-| מוטוריקה עדינה | 0 | 0 | 0 | 0 | 0 |
-| מוכנות לקריאה | 0 | 0 | 0 | 0 | 0 |
-| מיומנויות למידה | 0 | 0 | 0 | 0 | 0 |
-| מיון | 0 | 0 | 0 | 0 | 0 |
-| מלאכה, תקשורת ומדידה | 0 | 0 | 0 | 0 | 0 |
-| מערכת צירים | 0 | 0 | 0 | 0 | 0 |
-| מפת משחק | 0 | 0 | 0 | 0 | 0 |
-| משוואות | 0 | 0 | 0 | 0 | 0 |
-| משחק וחקר חפצים | 0 | 0 | 0 | 0 | 0 |
-| משחק וחשיבה בגן | 0 | 0 | 0 | 0 | 0 |
-| משחק ותנועה | 0 | 0 | 0 | 0 | 0 |
-| משחק סמלי ושפה | 0 | 0 | 0 | 0 | 0 |
-| משחקי תנועה והקשבה | 0 | 0 | 0 | 0 | 0 |
 | מתמטיקה | 50 | 0 | 3 | 46 | 1 |
-| מתמטיקה בדידה | 0 | 0 | 0 | 0 | 0 |
-| מתמטיקה ולוחות שנה | 0 | 0 | 0 | 0 | 0 |
 | מתמטיקה ומדידה | 3 | 0 | 0 | 3 | 0 |
-| מתמטיקה וקריאה מדעית | 0 | 0 | 0 | 0 | 0 |
-| מתמטיקה לבגרות | 0 | 0 | 0 | 0 | 0 |
-| מתמטיקה שימושית | 0 | 0 | 0 | 0 | 0 |
-| ניהול פרויקטים וחשיבה כמותית | 0 | 0 | 0 | 0 | 0 |
-| ניווט | 0 | 0 | 0 | 0 | 0 |
-| סביבה אוריינית | 0 | 0 | 0 | 0 | 0 |
-| סדר פעולות | 0 | 0 | 0 | 0 | 0 |
-| סטודנטים | 0 | 0 | 0 | 0 | 0 |
-| סטטיסטיקה | 0 | 0 | 0 | 0 | 0 |
-| סטטיסטיקה וחינוך | 0 | 0 | 0 | 0 | 0 |
-| סטטיסטיקה וכלכלה | 0 | 0 | 0 | 0 | 0 |
-| סטטיסטיקה וקריאת נתונים | 0 | 0 | 0 | 0 | 0 |
-| סידור במרחב | 0 | 0 | 0 | 0 | 0 |
-| ספרות | 0 | 0 | 0 | 0 | 0 |
-| ספרות ותיאטרון | 0 | 0 | 0 | 0 | 0 |
 | עברית | 7 | 0 | 0 | 7 | 0 |
-| עברית ואוריינות | 0 | 0 | 0 | 0 | 0 |
 | עברית והבנת הנקרא | 3 | 0 | 0 | 3 | 0 |
 | עברית והבעה | 3 | 0 | 0 | 3 | 0 |
-| עברית וקריאה | 0 | 0 | 0 | 0 | 0 |
-| עיצוב ומדידה | 0 | 0 | 0 | 0 | 0 |
 | ערבית | 8 | 0 | 0 | 8 | 0 |
 | ערבית ותקשורת רב־לשונית | 8 | 0 | 0 | 8 | 0 |
-| ערבית ספרותית | 0 | 0 | 0 | 0 | 0 |
-| פיזיקה | 0 | 0 | 0 | 0 | 0 |
-| פיזיקה וייצוג נתונים | 0 | 0 | 0 | 0 | 0 |
-| פיזיקה ומודלים | 0 | 0 | 0 | 0 | 0 |
-| צורות וצבעים | 0 | 0 | 0 | 0 | 0 |
-| ציור ספירלות | 0 | 0 | 0 | 0 | 0 |
-| קבוצות | 0 | 0 | 0 | 0 | 0 |
-| קריאה אקדמית | 0 | 0 | 0 | 0 | 0 |
-| קריאה אקדמית ושיטות מחקר | 0 | 0 | 0 | 0 | 0 |
 | קריאה באנגלית | 10 | 10 | 10 | 10 | 10 |
-| קריאת מאמרים ותכנון מחקר | 0 | 0 | 0 | 0 | 0 |
 | ראייה מרחבית וגאומטריה | 3 | 0 | 0 | 3 | 0 |
-| שברים | 0 | 0 | 0 | 0 | 0 |
-| שיטות מחקר | 0 | 0 | 0 | 0 | 0 |
-| שיטות נומריות | 0 | 0 | 0 | 0 | 0 |
-| שפה | 0 | 0 | 0 | 0 | 0 |
-| שפה ומשחק בגן | 0 | 0 | 0 | 0 | 0 |
-| שפה וסיפור | 0 | 0 | 0 | 0 | 0 |
-| שפה, משחק ומיון | 0 | 0 | 0 | 0 | 0 |
-| תורת הגרפים | 0 | 0 | 0 | 0 | 0 |
-| תורת המספרים | 0 | 0 | 0 | 0 | 0 |
-| תכנון הוראה | 0 | 0 | 0 | 0 | 0 |
-| תכנון והסקה | 0 | 0 | 0 | 0 | 0 |
-| תכנון ורצף | 0 | 0 | 0 | 0 | 0 |
-| תכנון לימודים | 0 | 0 | 0 | 0 | 0 |
-| תכנון מהלכים | 0 | 0 | 0 | 0 | 0 |
-| תכנון פרויקט | 0 | 0 | 0 | 0 | 0 |
-| תכנות | 0 | 0 | 0 | 0 | 0 |
 | תנ״ך | 2 | 0 | 0 | 2 | 0 |
-| תנ״ך ולשון | 0 | 0 | 0 | 0 | 0 |
-| תנ״ך וספרות | 0 | 0 | 0 | 0 | 0 |
 | תנ״ך וקריאה צמודה | 2 | 0 | 0 | 2 | 0 |
-| תנועה ומנייה | 0 | 0 | 0 | 0 | 0 |
-| תנועה וקצב | 0 | 0 | 0 | 0 | 0 |
-
 
 ### ו
 
 | Subject | All levels | בסיס | ביניים | יישום | העמקה |
 | --- | --- | --- | --- | --- | --- |
-| All subjects | 171 | 11 | 13 | 166 | 11 |
-| אומנות | 0 | 0 | 0 | 0 | 0 |
-| אופטימיזציה | 0 | 0 | 0 | 0 | 0 |
 | אוריינות דיגיטלית | 2 | 0 | 0 | 2 | 0 |
-| אוריינות נתונים | 0 | 0 | 0 | 0 | 0 |
-| אוריינות נתונים בחינוך | 0 | 0 | 0 | 0 | 0 |
-| אוריינות פיננסית | 1 | 1 | 0 | 0 | 0 |
-| אוריינות פיננסית ומתמטיקה | 0 | 0 | 0 | 0 | 0 |
-| אזרחות | 0 | 0 | 0 | 0 | 0 |
-| אלגברה | 0 | 0 | 0 | 0 | 0 |
-| אלגברה וגאומטריה | 0 | 0 | 0 | 0 | 0 |
-| אלגברה לינארית | 0 | 0 | 0 | 0 | 0 |
-| אלגוריתמים | 0 | 0 | 0 | 0 | 0 |
-| אמנות ועיצוב | 0 | 0 | 0 | 0 | 0 |
+| אלגוריתמים | 2 | 2 | 2 | 2 | 2 |
 | אמנות חזותית וגאומטריה | 2 | 0 | 0 | 2 | 0 |
-| אמנות, מוסיקה ותכנון במה | 0 | 0 | 0 | 0 | 0 |
 | אנגלית | 42 | 10 | 10 | 42 | 10 |
 | אנגלית והבנת הנקרא | 10 | 10 | 10 | 10 | 10 |
-| אסטרטגיה | 0 | 0 | 0 | 0 | 0 |
 | ביולוגיה | 1 | 0 | 0 | 1 | 0 |
 | גאוגרפיה | 15 | 0 | 0 | 15 | 0 |
-| גאוגרפיה וחקלאות | 0 | 0 | 0 | 0 | 0 |
-| גאוגרפיה וחשיבה כמותית | 0 | 0 | 0 | 0 | 0 |
 | גאוגרפיה וייצוג מרחבי | 1 | 0 | 0 | 1 | 0 |
 | גאוגרפיה ומתמטיקה | 3 | 0 | 0 | 3 | 0 |
 | גאוגרפיה וקריאת מפות | 8 | 0 | 0 | 8 | 0 |
 | גאומטריה | 9 | 0 | 1 | 7 | 1 |
-| גאומטריה אנליטית | 0 | 0 | 0 | 0 | 0 |
-| גאומטריה ומשחק | 0 | 0 | 0 | 0 | 0 |
 | הבעה וקריאה | 20 | 0 | 0 | 20 | 0 |
-| הוראה | 0 | 0 | 0 | 0 | 0 |
-| היסטוריה | 0 | 0 | 0 | 0 | 0 |
-| הכנה למבחנים | 0 | 0 | 0 | 0 | 0 |
-| הכנה לפסיכומטרי | 0 | 0 | 0 | 0 | 0 |
-| הסקה מילולית | 0 | 0 | 0 | 0 | 0 |
-| הסתברות | 0 | 0 | 0 | 0 | 0 |
-| הקשבה ומשחק בגן | 0 | 0 | 0 | 0 | 0 |
-| זיכרון חזותי ושפה בגן | 0 | 0 | 0 | 0 | 0 |
-| חדו״א | 0 | 0 | 0 | 0 | 0 |
-| חומרים ותכונותיהם | 0 | 0 | 0 | 0 | 0 |
-| חושים | 0 | 0 | 0 | 0 | 0 |
-| חינוך גופני | 0 | 0 | 0 | 0 | 0 |
-| חינוך פיננסי | 0 | 0 | 0 | 0 | 0 |
-| חיפוש בינארי | 0 | 0 | 0 | 0 | 0 |
-| חישוב ציונים | 0 | 0 | 0 | 0 | 0 |
-| חקר, יצירה ותנועה | 0 | 0 | 0 | 0 | 0 |
 | חשבון | 5 | 0 | 2 | 3 | 0 |
 | חשבון וקריאת נתונים | 2 | 0 | 0 | 2 | 0 |
-| חשיבה אלגוריתמית | 0 | 0 | 0 | 0 | 0 |
 | חשיבה הנדסית וקריאת מידע | 4 | 0 | 0 | 4 | 0 |
-| חשיבה חישובית | 0 | 0 | 0 | 0 | 0 |
-| חשיבה כמותית ואקדמית | 0 | 0 | 0 | 0 | 0 |
-| חשיבה מרחבית | 0 | 0 | 0 | 0 | 0 |
-| חשיבה מתמטית | 0 | 0 | 0 | 0 | 0 |
-| טריגונומטריה | 0 | 0 | 0 | 0 | 0 |
-| ייצוג מספרים | 0 | 0 | 0 | 0 | 0 |
 | יסודות המחשב | 1 | 0 | 0 | 1 | 0 |
-| יצירה והתבוננות | 0 | 0 | 0 | 0 | 0 |
-| יצירה וחגים | 0 | 0 | 0 | 0 | 0 |
-| כימיה | 0 | 0 | 0 | 0 | 0 |
-| כלכלה | 0 | 0 | 0 | 0 | 0 |
-| כלכלה וקבלת החלטות | 0 | 0 | 0 | 0 | 0 |
-| כסף | 0 | 0 | 0 | 0 | 0 |
-| כתיבה | 0 | 0 | 0 | 0 | 0 |
-| כתיבה אקדמית | 0 | 0 | 0 | 0 | 0 |
-| כתיבה ומחקר | 0 | 0 | 0 | 0 | 0 |
-| כתיבה וקריאה מחקרית | 0 | 0 | 0 | 0 | 0 |
-| כתיבת סיפור | 0 | 0 | 0 | 0 | 0 |
-| לוגיקה | 0 | 0 | 0 | 0 | 0 |
-| לוח שנה | 0 | 0 | 0 | 0 | 0 |
-| למידה עצמאית | 0 | 0 | 0 | 0 | 0 |
-| למידה רגשית | 0 | 0 | 0 | 0 | 0 |
 | מדידה | 5 | 0 | 0 | 5 | 0 |
 | מדע וחלל | 3 | 0 | 0 | 3 | 0 |
 | מדע ותצפית | 2 | 0 | 0 | 2 | 0 |
-| מדעי המחשב | 1 | 0 | 0 | 1 | 0 |
-| מדעי המחשב ואמנות | 0 | 0 | 0 | 0 | 0 |
-| מדעי המחשב וחשיבה אלגוריתמית | 0 | 0 | 0 | 0 | 0 |
-| מדעי המחשב ומדיה | 0 | 0 | 0 | 0 | 0 |
+| מדעי המחשב | 11 | 10 | 10 | 11 | 10 |
 | מדעי כדור הארץ | 2 | 0 | 0 | 2 | 0 |
 | מדעים | 16 | 0 | 0 | 16 | 0 |
 | מדעים והתנסות | 4 | 0 | 0 | 4 | 0 |
-| מדעים ומתמטיקה | 0 | 0 | 0 | 0 | 0 |
-| מדעים ונתונים | 0 | 0 | 0 | 0 | 0 |
-| מדעים וקריאת טבלה | 0 | 0 | 0 | 0 | 0 |
-| מודעות לצליל | 0 | 0 | 0 | 0 | 0 |
-| מוזיקה והאזנה | 0 | 0 | 0 | 0 | 0 |
-| מוזיקה ומתמטיקה | 0 | 0 | 0 | 0 | 0 |
 | מוזיקה וקצב | 2 | 0 | 0 | 2 | 0 |
-| מוזיקה ותנועה | 0 | 0 | 0 | 0 | 0 |
-| מוטוריקה עדינה | 0 | 0 | 0 | 0 | 0 |
-| מוכנות לקריאה | 0 | 0 | 0 | 0 | 0 |
-| מיומנויות למידה | 0 | 0 | 0 | 0 | 0 |
-| מיון | 0 | 0 | 0 | 0 | 0 |
-| מלאכה, תקשורת ומדידה | 0 | 0 | 0 | 0 | 0 |
-| מערכת צירים | 0 | 0 | 0 | 0 | 0 |
-| מפת משחק | 0 | 0 | 0 | 0 | 0 |
-| משוואות | 0 | 0 | 0 | 0 | 0 |
-| משחק וחקר חפצים | 0 | 0 | 0 | 0 | 0 |
-| משחק וחשיבה בגן | 0 | 0 | 0 | 0 | 0 |
-| משחק ותנועה | 0 | 0 | 0 | 0 | 0 |
-| משחק סמלי ושפה | 0 | 0 | 0 | 0 | 0 |
-| משחקי תנועה והקשבה | 0 | 0 | 0 | 0 | 0 |
 | מתמטיקה | 50 | 0 | 3 | 46 | 1 |
-| מתמטיקה בדידה | 0 | 0 | 0 | 0 | 0 |
-| מתמטיקה ולוחות שנה | 0 | 0 | 0 | 0 | 0 |
 | מתמטיקה ומדידה | 3 | 0 | 0 | 3 | 0 |
-| מתמטיקה וקריאה מדעית | 0 | 0 | 0 | 0 | 0 |
-| מתמטיקה לבגרות | 0 | 0 | 0 | 0 | 0 |
-| מתמטיקה שימושית | 0 | 0 | 0 | 0 | 0 |
-| ניהול פרויקטים וחשיבה כמותית | 0 | 0 | 0 | 0 | 0 |
-| ניווט | 0 | 0 | 0 | 0 | 0 |
-| סביבה אוריינית | 0 | 0 | 0 | 0 | 0 |
-| סדר פעולות | 0 | 0 | 0 | 0 | 0 |
-| סטודנטים | 0 | 0 | 0 | 0 | 0 |
-| סטטיסטיקה | 0 | 0 | 0 | 0 | 0 |
-| סטטיסטיקה וחינוך | 0 | 0 | 0 | 0 | 0 |
-| סטטיסטיקה וכלכלה | 0 | 0 | 0 | 0 | 0 |
-| סטטיסטיקה וקריאת נתונים | 0 | 0 | 0 | 0 | 0 |
-| סידור במרחב | 0 | 0 | 0 | 0 | 0 |
-| ספרות | 0 | 0 | 0 | 0 | 0 |
-| ספרות ותיאטרון | 0 | 0 | 0 | 0 | 0 |
 | עברית | 7 | 0 | 0 | 7 | 0 |
-| עברית ואוריינות | 0 | 0 | 0 | 0 | 0 |
 | עברית והבנת הנקרא | 3 | 0 | 0 | 3 | 0 |
 | עברית והבעה | 3 | 0 | 0 | 3 | 0 |
-| עברית וקריאה | 0 | 0 | 0 | 0 | 0 |
-| עיצוב ומדידה | 0 | 0 | 0 | 0 | 0 |
 | ערבית | 8 | 0 | 0 | 8 | 0 |
 | ערבית ותקשורת רב־לשונית | 8 | 0 | 0 | 8 | 0 |
-| ערבית ספרותית | 0 | 0 | 0 | 0 | 0 |
-| פיזיקה | 0 | 0 | 0 | 0 | 0 |
-| פיזיקה וייצוג נתונים | 0 | 0 | 0 | 0 | 0 |
-| פיזיקה ומודלים | 0 | 0 | 0 | 0 | 0 |
-| צורות וצבעים | 0 | 0 | 0 | 0 | 0 |
-| ציור ספירלות | 0 | 0 | 0 | 0 | 0 |
-| קבוצות | 0 | 0 | 0 | 0 | 0 |
-| קריאה אקדמית | 0 | 0 | 0 | 0 | 0 |
-| קריאה אקדמית ושיטות מחקר | 0 | 0 | 0 | 0 | 0 |
 | קריאה באנגלית | 10 | 10 | 10 | 10 | 10 |
-| קריאת מאמרים ותכנון מחקר | 0 | 0 | 0 | 0 | 0 |
 | ראייה מרחבית וגאומטריה | 3 | 0 | 0 | 3 | 0 |
-| שברים | 0 | 0 | 0 | 0 | 0 |
-| שיטות מחקר | 0 | 0 | 0 | 0 | 0 |
-| שיטות נומריות | 0 | 0 | 0 | 0 | 0 |
-| שפה | 0 | 0 | 0 | 0 | 0 |
-| שפה ומשחק בגן | 0 | 0 | 0 | 0 | 0 |
-| שפה וסיפור | 0 | 0 | 0 | 0 | 0 |
-| שפה, משחק ומיון | 0 | 0 | 0 | 0 | 0 |
-| תורת הגרפים | 0 | 0 | 0 | 0 | 0 |
-| תורת המספרים | 0 | 0 | 0 | 0 | 0 |
-| תכנון הוראה | 0 | 0 | 0 | 0 | 0 |
-| תכנון והסקה | 0 | 0 | 0 | 0 | 0 |
-| תכנון ורצף | 0 | 0 | 0 | 0 | 0 |
-| תכנון לימודים | 0 | 0 | 0 | 0 | 0 |
-| תכנון מהלכים | 0 | 0 | 0 | 0 | 0 |
-| תכנון פרויקט | 0 | 0 | 0 | 0 | 0 |
-| תכנות | 0 | 0 | 0 | 0 | 0 |
 | תנ״ך | 2 | 0 | 0 | 2 | 0 |
-| תנ״ך ולשון | 0 | 0 | 0 | 0 | 0 |
-| תנ״ך וספרות | 0 | 0 | 0 | 0 | 0 |
 | תנ״ך וקריאה צמודה | 2 | 0 | 0 | 2 | 0 |
-| תנועה ומנייה | 0 | 0 | 0 | 0 | 0 |
-| תנועה וקצב | 0 | 0 | 0 | 0 | 0 |
-
 
 ### ז
 
 | Subject | All levels | בסיס | ביניים | יישום | העמקה |
 | --- | --- | --- | --- | --- | --- |
-| All subjects | 185 | 10 | 12 | 181 | 12 |
-| אומנות | 0 | 0 | 0 | 0 | 0 |
-| אופטימיזציה | 0 | 0 | 0 | 0 | 0 |
 | אוריינות דיגיטלית | 1 | 0 | 0 | 1 | 0 |
 | אוריינות נתונים | 1 | 0 | 1 | 0 | 0 |
 | אוריינות נתונים בחינוך | 2 | 0 | 0 | 2 | 0 |
 | אוריינות פיננסית | 5 | 0 | 0 | 5 | 0 |
 | אוריינות פיננסית ומתמטיקה | 2 | 0 | 0 | 2 | 0 |
-| אזרחות | 0 | 0 | 0 | 0 | 0 |
 | אלגברה | 40 | 0 | 0 | 40 | 0 |
 | אלגברה וגאומטריה | 38 | 0 | 0 | 38 | 0 |
-| אלגברה לינארית | 0 | 0 | 0 | 0 | 0 |
-| אלגוריתמים | 0 | 0 | 0 | 0 | 0 |
 | אמנות ועיצוב | 2 | 0 | 0 | 2 | 0 |
-| אמנות חזותית וגאומטריה | 0 | 0 | 0 | 0 | 0 |
 | אמנות, מוסיקה ותכנון במה | 4 | 0 | 0 | 4 | 0 |
 | אנגלית | 33 | 10 | 10 | 33 | 10 |
 | אנגלית והבנת הנקרא | 23 | 10 | 10 | 23 | 10 |
-| אסטרטגיה | 0 | 0 | 0 | 0 | 0 |
-| ביולוגיה | 0 | 0 | 0 | 0 | 0 |
 | גאוגרפיה | 11 | 0 | 0 | 11 | 0 |
 | גאוגרפיה וחקלאות | 2 | 0 | 0 | 2 | 0 |
 | גאוגרפיה וחשיבה כמותית | 2 | 0 | 0 | 2 | 0 |
-| גאוגרפיה וייצוג מרחבי | 0 | 0 | 0 | 0 | 0 |
 | גאוגרפיה ומתמטיקה | 3 | 0 | 0 | 3 | 0 |
-| גאוגרפיה וקריאת מפות | 0 | 0 | 0 | 0 | 0 |
 | גאומטריה | 41 | 0 | 0 | 41 | 0 |
-| גאומטריה אנליטית | 0 | 0 | 0 | 0 | 0 |
-| גאומטריה ומשחק | 0 | 0 | 0 | 0 | 0 |
-| הבעה וקריאה | 0 | 0 | 0 | 0 | 0 |
-| הוראה | 0 | 0 | 0 | 0 | 0 |
-| היסטוריה | 1 | 0 | 0 | 1 | 0 |
-| הכנה למבחנים | 0 | 0 | 0 | 0 | 0 |
-| הכנה לפסיכומטרי | 0 | 0 | 0 | 0 | 0 |
-| הסקה מילולית | 0 | 0 | 0 | 0 | 0 |
-| הסתברות | 0 | 0 | 0 | 0 | 0 |
-| הקשבה ומשחק בגן | 0 | 0 | 0 | 0 | 0 |
-| זיכרון חזותי ושפה בגן | 0 | 0 | 0 | 0 | 0 |
-| חדו״א | 0 | 0 | 0 | 0 | 0 |
-| חומרים ותכונותיהם | 0 | 0 | 0 | 0 | 0 |
-| חושים | 0 | 0 | 0 | 0 | 0 |
-| חינוך גופני | 0 | 0 | 0 | 0 | 0 |
 | חינוך פיננסי | 2 | 0 | 0 | 2 | 0 |
-| חיפוש בינארי | 0 | 0 | 0 | 0 | 0 |
-| חישוב ציונים | 0 | 0 | 0 | 0 | 0 |
-| חקר, יצירה ותנועה | 0 | 0 | 0 | 0 | 0 |
-| חשבון | 0 | 0 | 0 | 0 | 0 |
-| חשבון וקריאת נתונים | 0 | 0 | 0 | 0 | 0 |
 | חשיבה אלגוריתמית | 3 | 0 | 0 | 3 | 0 |
-| חשיבה הנדסית וקריאת מידע | 0 | 0 | 0 | 0 | 0 |
-| חשיבה חישובית | 0 | 0 | 0 | 0 | 0 |
-| חשיבה כמותית ואקדמית | 0 | 0 | 0 | 0 | 0 |
-| חשיבה מרחבית | 0 | 0 | 0 | 0 | 0 |
-| חשיבה מתמטית | 0 | 0 | 0 | 0 | 0 |
-| טריגונומטריה | 0 | 0 | 0 | 0 | 0 |
-| ייצוג מספרים | 0 | 0 | 0 | 0 | 0 |
-| יסודות המחשב | 1 | 0 | 0 | 0 | 1 |
-| יצירה והתבוננות | 0 | 0 | 0 | 0 | 0 |
-| יצירה וחגים | 0 | 0 | 0 | 0 | 0 |
 | כימיה | 0 | 0 | 0 | 0 | 0 |
 | כלכלה | 4 | 0 | 0 | 4 | 0 |
 | כלכלה וקבלת החלטות | 4 | 0 | 0 | 4 | 0 |
-| כסף | 0 | 0 | 0 | 0 | 0 |
-| כתיבה | 0 | 0 | 0 | 0 | 0 |
-| כתיבה אקדמית | 0 | 0 | 0 | 0 | 0 |
-| כתיבה ומחקר | 0 | 0 | 0 | 0 | 0 |
-| כתיבה וקריאה מחקרית | 0 | 0 | 0 | 0 | 0 |
-| כתיבת סיפור | 0 | 0 | 0 | 0 | 0 |
-| לוגיקה | 0 | 0 | 0 | 0 | 0 |
-| לוח שנה | 0 | 0 | 0 | 0 | 0 |
-| למידה עצמאית | 0 | 0 | 0 | 0 | 0 |
-| למידה רגשית | 0 | 0 | 0 | 0 | 0 |
-| מדידה | 0 | 0 | 0 | 0 | 0 |
-| מדע וחלל | 0 | 0 | 0 | 0 | 0 |
-| מדע ותצפית | 0 | 0 | 0 | 0 | 0 |
 | מדעי המחשב | 30 | 0 | 0 | 29 | 1 |
 | מדעי המחשב ואמנות | 4 | 0 | 0 | 4 | 0 |
 | מדעי המחשב וחשיבה אלגוריתמית | 17 | 0 | 0 | 17 | 0 |
-| מדעי המחשב ומדיה | 0 | 0 | 0 | 0 | 0 |
-| מדעי כדור הארץ | 0 | 0 | 0 | 0 | 0 |
 | מדעים | 14 | 0 | 0 | 14 | 0 |
-| מדעים והתנסות | 0 | 0 | 0 | 0 | 0 |
 | מדעים ומתמטיקה | 3 | 0 | 0 | 3 | 0 |
 | מדעים ונתונים | 3 | 0 | 0 | 3 | 0 |
 | מדעים וקריאת טבלה | 2 | 0 | 0 | 2 | 0 |
-| מודעות לצליל | 0 | 0 | 0 | 0 | 0 |
 | מוזיקה והאזנה | 3 | 0 | 0 | 3 | 0 |
 | מוזיקה ומתמטיקה | 3 | 0 | 0 | 3 | 0 |
-| מוזיקה וקצב | 0 | 0 | 0 | 0 | 0 |
-| מוזיקה ותנועה | 0 | 0 | 0 | 0 | 0 |
-| מוטוריקה עדינה | 0 | 0 | 0 | 0 | 0 |
-| מוכנות לקריאה | 0 | 0 | 0 | 0 | 0 |
-| מיומנויות למידה | 0 | 0 | 0 | 0 | 0 |
-| מיון | 0 | 0 | 0 | 0 | 0 |
-| מלאכה, תקשורת ומדידה | 0 | 0 | 0 | 0 | 0 |
-| מערכת צירים | 0 | 0 | 0 | 0 | 0 |
-| מפת משחק | 0 | 0 | 0 | 0 | 0 |
-| משוואות | 0 | 0 | 0 | 0 | 0 |
-| משחק וחקר חפצים | 0 | 0 | 0 | 0 | 0 |
-| משחק וחשיבה בגן | 0 | 0 | 0 | 0 | 0 |
-| משחק ותנועה | 0 | 0 | 0 | 0 | 0 |
-| משחק סמלי ושפה | 0 | 0 | 0 | 0 | 0 |
-| משחקי תנועה והקשבה | 0 | 0 | 0 | 0 | 0 |
 | מתמטיקה | 60 | 0 | 0 | 60 | 0 |
-| מתמטיקה בדידה | 0 | 0 | 0 | 0 | 0 |
 | מתמטיקה ולוחות שנה | 3 | 0 | 0 | 3 | 0 |
-| מתמטיקה ומדידה | 0 | 0 | 0 | 0 | 0 |
-| מתמטיקה וקריאה מדעית | 0 | 0 | 0 | 0 | 0 |
-| מתמטיקה לבגרות | 0 | 0 | 0 | 0 | 0 |
 | מתמטיקה שימושית | 3 | 0 | 0 | 3 | 0 |
-| ניהול פרויקטים וחשיבה כמותית | 0 | 0 | 0 | 0 | 0 |
-| ניווט | 0 | 0 | 0 | 0 | 0 |
-| סביבה אוריינית | 0 | 0 | 0 | 0 | 0 |
-| סדר פעולות | 0 | 0 | 0 | 0 | 0 |
-| סטודנטים | 0 | 0 | 0 | 0 | 0 |
-| סטטיסטיקה | 1 | 0 | 0 | 0 | 1 |
-| סטטיסטיקה וחינוך | 0 | 0 | 0 | 0 | 0 |
-| סטטיסטיקה וכלכלה | 0 | 0 | 0 | 0 | 0 |
-| סטטיסטיקה וקריאת נתונים | 0 | 0 | 0 | 0 | 0 |
-| סידור במרחב | 0 | 0 | 0 | 0 | 0 |
 | ספרות | 5 | 0 | 0 | 5 | 0 |
 | ספרות ותיאטרון | 3 | 0 | 0 | 3 | 0 |
 | עברית | 2 | 0 | 1 | 1 | 0 |
-| עברית ואוריינות | 0 | 0 | 0 | 0 | 0 |
-| עברית והבנת הנקרא | 0 | 0 | 0 | 0 | 0 |
-| עברית והבעה | 0 | 0 | 0 | 0 | 0 |
-| עברית וקריאה | 0 | 0 | 0 | 0 | 0 |
-| עיצוב ומדידה | 0 | 0 | 0 | 0 | 0 |
 | ערבית | 6 | 0 | 0 | 6 | 0 |
-| ערבית ותקשורת רב־לשונית | 0 | 0 | 0 | 0 | 0 |
 | ערבית ספרותית | 3 | 0 | 0 | 3 | 0 |
 | פיזיקה | 6 | 0 | 0 | 6 | 0 |
-| פיזיקה וייצוג נתונים | 0 | 0 | 0 | 0 | 0 |
-| פיזיקה ומודלים | 0 | 0 | 0 | 0 | 0 |
-| צורות וצבעים | 0 | 0 | 0 | 0 | 0 |
-| ציור ספירלות | 0 | 0 | 0 | 0 | 0 |
-| קבוצות | 0 | 0 | 0 | 0 | 0 |
-| קריאה אקדמית | 0 | 0 | 0 | 0 | 0 |
-| קריאה אקדמית ושיטות מחקר | 0 | 0 | 0 | 0 | 0 |
-| קריאה באנגלית | 10 | 10 | 10 | 10 | 10 |
-| קריאת מאמרים ותכנון מחקר | 0 | 0 | 0 | 0 | 0 |
-| ראייה מרחבית וגאומטריה | 0 | 0 | 0 | 0 | 0 |
-| שברים | 0 | 0 | 0 | 0 | 0 |
-| שיטות מחקר | 0 | 0 | 0 | 0 | 0 |
-| שיטות נומריות | 0 | 0 | 0 | 0 | 0 |
-| שפה | 0 | 0 | 0 | 0 | 0 |
-| שפה ומשחק בגן | 0 | 0 | 0 | 0 | 0 |
-| שפה וסיפור | 0 | 0 | 0 | 0 | 0 |
-| שפה, משחק ומיון | 0 | 0 | 0 | 0 | 0 |
-| תורת הגרפים | 0 | 0 | 0 | 0 | 0 |
-| תורת המספרים | 0 | 0 | 0 | 0 | 0 |
-| תכנון הוראה | 0 | 0 | 0 | 0 | 0 |
-| תכנון והסקה | 0 | 0 | 0 | 0 | 0 |
-| תכנון ורצף | 0 | 0 | 0 | 0 | 0 |
-| תכנון לימודים | 0 | 0 | 0 | 0 | 0 |
-| תכנון מהלכים | 0 | 0 | 0 | 0 | 0 |
-| תכנון פרויקט | 0 | 0 | 0 | 0 | 0 |
-| תכנות | 0 | 0 | 0 | 0 | 0 |
 | תנ״ך | 7 | 0 | 0 | 7 | 0 |
 | תנ״ך ולשון | 2 | 0 | 0 | 2 | 0 |
 | תנ״ך וספרות | 2 | 0 | 0 | 2 | 0 |
 | תנ״ך וקריאה צמודה | 3 | 0 | 0 | 3 | 0 |
-| תנועה ומנייה | 0 | 0 | 0 | 0 | 0 |
-| תנועה וקצב | 0 | 0 | 0 | 0 | 0 |
-
 
 ### ח
 
 | Subject | All levels | בסיס | ביניים | יישום | העמקה |
 | --- | --- | --- | --- | --- | --- |
-| All subjects | 191 | 10 | 12 | 187 | 12 |
-| אומנות | 0 | 0 | 0 | 0 | 0 |
-| אופטימיזציה | 0 | 0 | 0 | 0 | 0 |
 | אוריינות דיגיטלית | 1 | 0 | 0 | 1 | 0 |
 | אוריינות נתונים | 1 | 0 | 1 | 0 | 0 |
 | אוריינות נתונים בחינוך | 2 | 0 | 0 | 2 | 0 |
 | אוריינות פיננסית | 5 | 0 | 0 | 5 | 0 |
 | אוריינות פיננסית ומתמטיקה | 2 | 0 | 0 | 2 | 0 |
-| אזרחות | 0 | 0 | 0 | 0 | 0 |
 | אלגברה | 40 | 0 | 0 | 40 | 0 |
 | אלגברה וגאומטריה | 38 | 0 | 0 | 38 | 0 |
-| אלגברה לינארית | 0 | 0 | 0 | 0 | 0 |
-| אלגוריתמים | 0 | 0 | 0 | 0 | 0 |
 | אמנות ועיצוב | 2 | 0 | 0 | 2 | 0 |
-| אמנות חזותית וגאומטריה | 0 | 0 | 0 | 0 | 0 |
 | אמנות, מוסיקה ותכנון במה | 4 | 0 | 0 | 4 | 0 |
 | אנגלית | 33 | 10 | 10 | 33 | 10 |
 | אנגלית והבנת הנקרא | 23 | 10 | 10 | 23 | 10 |
-| אסטרטגיה | 0 | 0 | 0 | 0 | 0 |
-| ביולוגיה | 0 | 0 | 0 | 0 | 0 |
 | גאוגרפיה | 11 | 0 | 0 | 11 | 0 |
 | גאוגרפיה וחקלאות | 2 | 0 | 0 | 2 | 0 |
 | גאוגרפיה וחשיבה כמותית | 2 | 0 | 0 | 2 | 0 |
-| גאוגרפיה וייצוג מרחבי | 0 | 0 | 0 | 0 | 0 |
 | גאוגרפיה ומתמטיקה | 3 | 0 | 0 | 3 | 0 |
-| גאוגרפיה וקריאת מפות | 0 | 0 | 0 | 0 | 0 |
 | גאומטריה | 41 | 0 | 0 | 41 | 0 |
-| גאומטריה אנליטית | 0 | 0 | 0 | 0 | 0 |
-| גאומטריה ומשחק | 0 | 0 | 0 | 0 | 0 |
-| הבעה וקריאה | 0 | 0 | 0 | 0 | 0 |
-| הוראה | 0 | 0 | 0 | 0 | 0 |
-| היסטוריה | 1 | 0 | 0 | 1 | 0 |
-| הכנה למבחנים | 0 | 0 | 0 | 0 | 0 |
-| הכנה לפסיכומטרי | 0 | 0 | 0 | 0 | 0 |
-| הסקה מילולית | 0 | 0 | 0 | 0 | 0 |
-| הסתברות | 0 | 0 | 0 | 0 | 0 |
-| הקשבה ומשחק בגן | 0 | 0 | 0 | 0 | 0 |
-| זיכרון חזותי ושפה בגן | 0 | 0 | 0 | 0 | 0 |
-| חדו״א | 0 | 0 | 0 | 0 | 0 |
-| חומרים ותכונותיהם | 0 | 0 | 0 | 0 | 0 |
-| חושים | 0 | 0 | 0 | 0 | 0 |
-| חינוך גופני | 0 | 0 | 0 | 0 | 0 |
 | חינוך פיננסי | 2 | 0 | 0 | 2 | 0 |
-| חיפוש בינארי | 0 | 0 | 0 | 0 | 0 |
-| חישוב ציונים | 0 | 0 | 0 | 0 | 0 |
-| חקר, יצירה ותנועה | 0 | 0 | 0 | 0 | 0 |
-| חשבון | 0 | 0 | 0 | 0 | 0 |
-| חשבון וקריאת נתונים | 0 | 0 | 0 | 0 | 0 |
 | חשיבה אלגוריתמית | 3 | 0 | 0 | 3 | 0 |
-| חשיבה הנדסית וקריאת מידע | 0 | 0 | 0 | 0 | 0 |
-| חשיבה חישובית | 0 | 0 | 0 | 0 | 0 |
-| חשיבה כמותית ואקדמית | 0 | 0 | 0 | 0 | 0 |
-| חשיבה מרחבית | 0 | 0 | 0 | 0 | 0 |
-| חשיבה מתמטית | 0 | 0 | 0 | 0 | 0 |
-| טריגונומטריה | 0 | 0 | 0 | 0 | 0 |
-| ייצוג מספרים | 0 | 0 | 0 | 0 | 0 |
-| יסודות המחשב | 1 | 0 | 0 | 0 | 1 |
-| יצירה והתבוננות | 0 | 0 | 0 | 0 | 0 |
-| יצירה וחגים | 0 | 0 | 0 | 0 | 0 |
 | כימיה | 0 | 0 | 0 | 0 | 0 |
 | כלכלה | 4 | 0 | 0 | 4 | 0 |
 | כלכלה וקבלת החלטות | 4 | 0 | 0 | 4 | 0 |
-| כסף | 0 | 0 | 0 | 0 | 0 |
-| כתיבה | 0 | 0 | 0 | 0 | 0 |
-| כתיבה אקדמית | 0 | 0 | 0 | 0 | 0 |
-| כתיבה ומחקר | 0 | 0 | 0 | 0 | 0 |
-| כתיבה וקריאה מחקרית | 0 | 0 | 0 | 0 | 0 |
-| כתיבת סיפור | 0 | 0 | 0 | 0 | 0 |
-| לוגיקה | 0 | 0 | 0 | 0 | 0 |
-| לוח שנה | 0 | 0 | 0 | 0 | 0 |
-| למידה עצמאית | 0 | 0 | 0 | 0 | 0 |
-| למידה רגשית | 0 | 0 | 0 | 0 | 0 |
-| מדידה | 0 | 0 | 0 | 0 | 0 |
-| מדע וחלל | 0 | 0 | 0 | 0 | 0 |
-| מדע ותצפית | 0 | 0 | 0 | 0 | 0 |
 | מדעי המחשב | 30 | 0 | 0 | 29 | 1 |
 | מדעי המחשב ואמנות | 4 | 0 | 0 | 4 | 0 |
 | מדעי המחשב וחשיבה אלגוריתמית | 17 | 0 | 0 | 17 | 0 |
-| מדעי המחשב ומדיה | 0 | 0 | 0 | 0 | 0 |
-| מדעי כדור הארץ | 0 | 0 | 0 | 0 | 0 |
 | מדעים | 20 | 0 | 0 | 20 | 0 |
-| מדעים והתנסות | 0 | 0 | 0 | 0 | 0 |
 | מדעים ומתמטיקה | 3 | 0 | 0 | 3 | 0 |
 | מדעים ונתונים | 3 | 0 | 0 | 3 | 0 |
 | מדעים וקריאת טבלה | 2 | 0 | 0 | 2 | 0 |
-| מודעות לצליל | 0 | 0 | 0 | 0 | 0 |
 | מוזיקה והאזנה | 3 | 0 | 0 | 3 | 0 |
 | מוזיקה ומתמטיקה | 3 | 0 | 0 | 3 | 0 |
-| מוזיקה וקצב | 0 | 0 | 0 | 0 | 0 |
-| מוזיקה ותנועה | 0 | 0 | 0 | 0 | 0 |
-| מוטוריקה עדינה | 0 | 0 | 0 | 0 | 0 |
-| מוכנות לקריאה | 0 | 0 | 0 | 0 | 0 |
-| מיומנויות למידה | 0 | 0 | 0 | 0 | 0 |
-| מיון | 0 | 0 | 0 | 0 | 0 |
-| מלאכה, תקשורת ומדידה | 0 | 0 | 0 | 0 | 0 |
-| מערכת צירים | 0 | 0 | 0 | 0 | 0 |
-| מפת משחק | 0 | 0 | 0 | 0 | 0 |
-| משוואות | 0 | 0 | 0 | 0 | 0 |
-| משחק וחקר חפצים | 0 | 0 | 0 | 0 | 0 |
-| משחק וחשיבה בגן | 0 | 0 | 0 | 0 | 0 |
-| משחק ותנועה | 0 | 0 | 0 | 0 | 0 |
-| משחק סמלי ושפה | 0 | 0 | 0 | 0 | 0 |
-| משחקי תנועה והקשבה | 0 | 0 | 0 | 0 | 0 |
 | מתמטיקה | 60 | 0 | 0 | 60 | 0 |
-| מתמטיקה בדידה | 0 | 0 | 0 | 0 | 0 |
 | מתמטיקה ולוחות שנה | 3 | 0 | 0 | 3 | 0 |
-| מתמטיקה ומדידה | 0 | 0 | 0 | 0 | 0 |
-| מתמטיקה וקריאה מדעית | 0 | 0 | 0 | 0 | 0 |
-| מתמטיקה לבגרות | 0 | 0 | 0 | 0 | 0 |
 | מתמטיקה שימושית | 3 | 0 | 0 | 3 | 0 |
-| ניהול פרויקטים וחשיבה כמותית | 0 | 0 | 0 | 0 | 0 |
-| ניווט | 0 | 0 | 0 | 0 | 0 |
-| סביבה אוריינית | 0 | 0 | 0 | 0 | 0 |
-| סדר פעולות | 0 | 0 | 0 | 0 | 0 |
-| סטודנטים | 0 | 0 | 0 | 0 | 0 |
-| סטטיסטיקה | 1 | 0 | 0 | 0 | 1 |
-| סטטיסטיקה וחינוך | 0 | 0 | 0 | 0 | 0 |
-| סטטיסטיקה וכלכלה | 0 | 0 | 0 | 0 | 0 |
-| סטטיסטיקה וקריאת נתונים | 0 | 0 | 0 | 0 | 0 |
-| סידור במרחב | 0 | 0 | 0 | 0 | 0 |
 | ספרות | 5 | 0 | 0 | 5 | 0 |
 | ספרות ותיאטרון | 3 | 0 | 0 | 3 | 0 |
 | עברית | 2 | 0 | 1 | 1 | 0 |
-| עברית ואוריינות | 0 | 0 | 0 | 0 | 0 |
-| עברית והבנת הנקרא | 0 | 0 | 0 | 0 | 0 |
-| עברית והבעה | 0 | 0 | 0 | 0 | 0 |
-| עברית וקריאה | 0 | 0 | 0 | 0 | 0 |
-| עיצוב ומדידה | 0 | 0 | 0 | 0 | 0 |
 | ערבית | 6 | 0 | 0 | 6 | 0 |
-| ערבית ותקשורת רב־לשונית | 0 | 0 | 0 | 0 | 0 |
 | ערבית ספרותית | 3 | 0 | 0 | 3 | 0 |
 | פיזיקה | 12 | 0 | 0 | 12 | 0 |
-| פיזיקה וייצוג נתונים | 0 | 0 | 0 | 0 | 0 |
-| פיזיקה ומודלים | 0 | 0 | 0 | 0 | 0 |
-| צורות וצבעים | 0 | 0 | 0 | 0 | 0 |
-| ציור ספירלות | 0 | 0 | 0 | 0 | 0 |
-| קבוצות | 0 | 0 | 0 | 0 | 0 |
-| קריאה אקדמית | 0 | 0 | 0 | 0 | 0 |
-| קריאה אקדמית ושיטות מחקר | 0 | 0 | 0 | 0 | 0 |
-| קריאה באנגלית | 10 | 10 | 10 | 10 | 10 |
-| קריאת מאמרים ותכנון מחקר | 0 | 0 | 0 | 0 | 0 |
-| ראייה מרחבית וגאומטריה | 0 | 0 | 0 | 0 | 0 |
-| שברים | 0 | 0 | 0 | 0 | 0 |
-| שיטות מחקר | 0 | 0 | 0 | 0 | 0 |
-| שיטות נומריות | 0 | 0 | 0 | 0 | 0 |
-| שפה | 0 | 0 | 0 | 0 | 0 |
-| שפה ומשחק בגן | 0 | 0 | 0 | 0 | 0 |
-| שפה וסיפור | 0 | 0 | 0 | 0 | 0 |
-| שפה, משחק ומיון | 0 | 0 | 0 | 0 | 0 |
-| תורת הגרפים | 0 | 0 | 0 | 0 | 0 |
-| תורת המספרים | 0 | 0 | 0 | 0 | 0 |
-| תכנון הוראה | 0 | 0 | 0 | 0 | 0 |
-| תכנון והסקה | 0 | 0 | 0 | 0 | 0 |
-| תכנון ורצף | 0 | 0 | 0 | 0 | 0 |
-| תכנון לימודים | 0 | 0 | 0 | 0 | 0 |
-| תכנון מהלכים | 0 | 0 | 0 | 0 | 0 |
-| תכנון פרויקט | 0 | 0 | 0 | 0 | 0 |
-| תכנות | 0 | 0 | 0 | 0 | 0 |
 | תנ״ך | 7 | 0 | 0 | 7 | 0 |
 | תנ״ך ולשון | 2 | 0 | 0 | 2 | 0 |
 | תנ״ך וספרות | 2 | 0 | 0 | 2 | 0 |
 | תנ״ך וקריאה צמודה | 3 | 0 | 0 | 3 | 0 |
-| תנועה ומנייה | 0 | 0 | 0 | 0 | 0 |
-| תנועה וקצב | 0 | 0 | 0 | 0 | 0 |
-
 
 ### ט
 
 | Subject | All levels | בסיס | ביניים | יישום | העמקה |
 | --- | --- | --- | --- | --- | --- |
-| All subjects | 401 | 10 | 12 | 397 | 12 |
-| אומנות | 0 | 0 | 0 | 0 | 0 |
-| אופטימיזציה | 0 | 0 | 0 | 0 | 0 |
 | אוריינות דיגיטלית | 1 | 0 | 0 | 1 | 0 |
 | אוריינות נתונים | 1 | 0 | 1 | 0 | 0 |
 | אוריינות נתונים בחינוך | 2 | 0 | 0 | 2 | 0 |
 | אוריינות פיננסית | 5 | 0 | 0 | 5 | 0 |
 | אוריינות פיננסית ומתמטיקה | 2 | 0 | 0 | 2 | 0 |
-| אזרחות | 0 | 0 | 0 | 0 | 0 |
 | אלגברה | 40 | 0 | 0 | 40 | 0 |
 | אלגברה וגאומטריה | 38 | 0 | 0 | 38 | 0 |
-| אלגברה לינארית | 0 | 0 | 0 | 0 | 0 |
-| אלגוריתמים | 0 | 0 | 0 | 0 | 0 |
 | אמנות ועיצוב | 2 | 0 | 0 | 2 | 0 |
-| אמנות חזותית וגאומטריה | 0 | 0 | 0 | 0 | 0 |
 | אמנות, מוסיקה ותכנון במה | 4 | 0 | 0 | 4 | 0 |
 | אנגלית | 33 | 10 | 10 | 33 | 10 |
 | אנגלית והבנת הנקרא | 23 | 10 | 10 | 23 | 10 |
-| אסטרטגיה | 0 | 0 | 0 | 0 | 0 |
-| ביולוגיה | 0 | 0 | 0 | 0 | 0 |
 | גאוגרפיה | 11 | 0 | 0 | 11 | 0 |
 | גאוגרפיה וחקלאות | 2 | 0 | 0 | 2 | 0 |
 | גאוגרפיה וחשיבה כמותית | 2 | 0 | 0 | 2 | 0 |
-| גאוגרפיה וייצוג מרחבי | 0 | 0 | 0 | 0 | 0 |
 | גאוגרפיה ומתמטיקה | 3 | 0 | 0 | 3 | 0 |
-| גאוגרפיה וקריאת מפות | 0 | 0 | 0 | 0 | 0 |
 | גאומטריה | 41 | 0 | 0 | 41 | 0 |
-| גאומטריה אנליטית | 0 | 0 | 0 | 0 | 0 |
-| גאומטריה ומשחק | 0 | 0 | 0 | 0 | 0 |
-| הבעה וקריאה | 0 | 0 | 0 | 0 | 0 |
-| הוראה | 0 | 0 | 0 | 0 | 0 |
-| היסטוריה | 1 | 0 | 0 | 1 | 0 |
-| הכנה למבחנים | 0 | 0 | 0 | 0 | 0 |
-| הכנה לפסיכומטרי | 0 | 0 | 0 | 0 | 0 |
-| הסקה מילולית | 0 | 0 | 0 | 0 | 0 |
-| הסתברות | 0 | 0 | 0 | 0 | 0 |
-| הקשבה ומשחק בגן | 0 | 0 | 0 | 0 | 0 |
-| זיכרון חזותי ושפה בגן | 0 | 0 | 0 | 0 | 0 |
-| חדו״א | 0 | 0 | 0 | 0 | 0 |
-| חומרים ותכונותיהם | 0 | 0 | 0 | 0 | 0 |
-| חושים | 0 | 0 | 0 | 0 | 0 |
-| חינוך גופני | 0 | 0 | 0 | 0 | 0 |
 | חינוך פיננסי | 2 | 0 | 0 | 2 | 0 |
-| חיפוש בינארי | 0 | 0 | 0 | 0 | 0 |
-| חישוב ציונים | 0 | 0 | 0 | 0 | 0 |
-| חקר, יצירה ותנועה | 0 | 0 | 0 | 0 | 0 |
-| חשבון | 0 | 0 | 0 | 0 | 0 |
-| חשבון וקריאת נתונים | 0 | 0 | 0 | 0 | 0 |
 | חשיבה אלגוריתמית | 3 | 0 | 0 | 3 | 0 |
-| חשיבה הנדסית וקריאת מידע | 0 | 0 | 0 | 0 | 0 |
 | חשיבה חישובית | 207 | 0 | 0 | 207 | 0 |
-| חשיבה כמותית ואקדמית | 0 | 0 | 0 | 0 | 0 |
-| חשיבה מרחבית | 0 | 0 | 0 | 0 | 0 |
-| חשיבה מתמטית | 0 | 0 | 0 | 0 | 0 |
-| טריגונומטריה | 0 | 0 | 0 | 0 | 0 |
-| ייצוג מספרים | 0 | 0 | 0 | 0 | 0 |
-| יסודות המחשב | 1 | 0 | 0 | 0 | 1 |
-| יצירה והתבוננות | 0 | 0 | 0 | 0 | 0 |
-| יצירה וחגים | 0 | 0 | 0 | 0 | 0 |
 | כימיה | 0 | 0 | 0 | 0 | 0 |
 | כלכלה | 4 | 0 | 0 | 4 | 0 |
 | כלכלה וקבלת החלטות | 4 | 0 | 0 | 4 | 0 |
-| כסף | 0 | 0 | 0 | 0 | 0 |
-| כתיבה | 0 | 0 | 0 | 0 | 0 |
-| כתיבה אקדמית | 0 | 0 | 0 | 0 | 0 |
-| כתיבה ומחקר | 0 | 0 | 0 | 0 | 0 |
-| כתיבה וקריאה מחקרית | 0 | 0 | 0 | 0 | 0 |
-| כתיבת סיפור | 0 | 0 | 0 | 0 | 0 |
-| לוגיקה | 0 | 0 | 0 | 0 | 0 |
-| לוח שנה | 0 | 0 | 0 | 0 | 0 |
-| למידה עצמאית | 0 | 0 | 0 | 0 | 0 |
-| למידה רגשית | 0 | 0 | 0 | 0 | 0 |
-| מדידה | 0 | 0 | 0 | 0 | 0 |
-| מדע וחלל | 0 | 0 | 0 | 0 | 0 |
-| מדע ותצפית | 0 | 0 | 0 | 0 | 0 |
 | מדעי המחשב | 30 | 0 | 0 | 29 | 1 |
 | מדעי המחשב ואמנות | 4 | 0 | 0 | 4 | 0 |
 | מדעי המחשב וחשיבה אלגוריתמית | 17 | 0 | 0 | 17 | 0 |
-| מדעי המחשב ומדיה | 0 | 0 | 0 | 0 | 0 |
-| מדעי כדור הארץ | 0 | 0 | 0 | 0 | 0 |
 | מדעים | 20 | 0 | 0 | 20 | 0 |
-| מדעים והתנסות | 0 | 0 | 0 | 0 | 0 |
 | מדעים ומתמטיקה | 3 | 0 | 0 | 3 | 0 |
 | מדעים ונתונים | 3 | 0 | 0 | 3 | 0 |
 | מדעים וקריאת טבלה | 2 | 0 | 0 | 2 | 0 |
-| מודעות לצליל | 0 | 0 | 0 | 0 | 0 |
 | מוזיקה והאזנה | 3 | 0 | 0 | 3 | 0 |
 | מוזיקה ומתמטיקה | 3 | 0 | 0 | 3 | 0 |
-| מוזיקה וקצב | 0 | 0 | 0 | 0 | 0 |
-| מוזיקה ותנועה | 0 | 0 | 0 | 0 | 0 |
-| מוטוריקה עדינה | 0 | 0 | 0 | 0 | 0 |
-| מוכנות לקריאה | 0 | 0 | 0 | 0 | 0 |
-| מיומנויות למידה | 0 | 0 | 0 | 0 | 0 |
-| מיון | 0 | 0 | 0 | 0 | 0 |
-| מלאכה, תקשורת ומדידה | 0 | 0 | 0 | 0 | 0 |
-| מערכת צירים | 0 | 0 | 0 | 0 | 0 |
-| מפת משחק | 0 | 0 | 0 | 0 | 0 |
-| משוואות | 0 | 0 | 0 | 0 | 0 |
-| משחק וחקר חפצים | 0 | 0 | 0 | 0 | 0 |
-| משחק וחשיבה בגן | 0 | 0 | 0 | 0 | 0 |
-| משחק ותנועה | 0 | 0 | 0 | 0 | 0 |
-| משחק סמלי ושפה | 0 | 0 | 0 | 0 | 0 |
-| משחקי תנועה והקשבה | 0 | 0 | 0 | 0 | 0 |
 | מתמטיקה | 63 | 0 | 0 | 63 | 0 |
-| מתמטיקה בדידה | 0 | 0 | 0 | 0 | 0 |
 | מתמטיקה ולוחות שנה | 3 | 0 | 0 | 3 | 0 |
-| מתמטיקה ומדידה | 0 | 0 | 0 | 0 | 0 |
-| מתמטיקה וקריאה מדעית | 0 | 0 | 0 | 0 | 0 |
-| מתמטיקה לבגרות | 0 | 0 | 0 | 0 | 0 |
 | מתמטיקה שימושית | 3 | 0 | 0 | 3 | 0 |
-| ניהול פרויקטים וחשיבה כמותית | 0 | 0 | 0 | 0 | 0 |
-| ניווט | 0 | 0 | 0 | 0 | 0 |
-| סביבה אוריינית | 0 | 0 | 0 | 0 | 0 |
-| סדר פעולות | 0 | 0 | 0 | 0 | 0 |
-| סטודנטים | 0 | 0 | 0 | 0 | 0 |
-| סטטיסטיקה | 1 | 0 | 0 | 0 | 1 |
-| סטטיסטיקה וחינוך | 0 | 0 | 0 | 0 | 0 |
-| סטטיסטיקה וכלכלה | 0 | 0 | 0 | 0 | 0 |
-| סטטיסטיקה וקריאת נתונים | 0 | 0 | 0 | 0 | 0 |
-| סידור במרחב | 0 | 0 | 0 | 0 | 0 |
 | ספרות | 5 | 0 | 0 | 5 | 0 |
 | ספרות ותיאטרון | 3 | 0 | 0 | 3 | 0 |
 | עברית | 2 | 0 | 1 | 1 | 0 |
-| עברית ואוריינות | 0 | 0 | 0 | 0 | 0 |
-| עברית והבנת הנקרא | 0 | 0 | 0 | 0 | 0 |
-| עברית והבעה | 0 | 0 | 0 | 0 | 0 |
-| עברית וקריאה | 0 | 0 | 0 | 0 | 0 |
-| עיצוב ומדידה | 0 | 0 | 0 | 0 | 0 |
 | ערבית | 6 | 0 | 0 | 6 | 0 |
-| ערבית ותקשורת רב־לשונית | 0 | 0 | 0 | 0 | 0 |
 | ערבית ספרותית | 3 | 0 | 0 | 3 | 0 |
 | פיזיקה | 12 | 0 | 0 | 12 | 0 |
-| פיזיקה וייצוג נתונים | 0 | 0 | 0 | 0 | 0 |
-| פיזיקה ומודלים | 0 | 0 | 0 | 0 | 0 |
-| צורות וצבעים | 0 | 0 | 0 | 0 | 0 |
-| ציור ספירלות | 0 | 0 | 0 | 0 | 0 |
-| קבוצות | 0 | 0 | 0 | 0 | 0 |
-| קריאה אקדמית | 0 | 0 | 0 | 0 | 0 |
-| קריאה אקדמית ושיטות מחקר | 0 | 0 | 0 | 0 | 0 |
-| קריאה באנגלית | 10 | 10 | 10 | 10 | 10 |
-| קריאת מאמרים ותכנון מחקר | 0 | 0 | 0 | 0 | 0 |
-| ראייה מרחבית וגאומטריה | 0 | 0 | 0 | 0 | 0 |
-| שברים | 0 | 0 | 0 | 0 | 0 |
-| שיטות מחקר | 0 | 0 | 0 | 0 | 0 |
-| שיטות נומריות | 0 | 0 | 0 | 0 | 0 |
-| שפה | 0 | 0 | 0 | 0 | 0 |
-| שפה ומשחק בגן | 0 | 0 | 0 | 0 | 0 |
-| שפה וסיפור | 0 | 0 | 0 | 0 | 0 |
-| שפה, משחק ומיון | 0 | 0 | 0 | 0 | 0 |
-| תורת הגרפים | 0 | 0 | 0 | 0 | 0 |
-| תורת המספרים | 0 | 0 | 0 | 0 | 0 |
-| תכנון הוראה | 0 | 0 | 0 | 0 | 0 |
-| תכנון והסקה | 0 | 0 | 0 | 0 | 0 |
-| תכנון ורצף | 0 | 0 | 0 | 0 | 0 |
-| תכנון לימודים | 0 | 0 | 0 | 0 | 0 |
-| תכנון מהלכים | 0 | 0 | 0 | 0 | 0 |
-| תכנון פרויקט | 0 | 0 | 0 | 0 | 0 |
-| תכנות | 0 | 0 | 0 | 0 | 0 |
 | תנ״ך | 7 | 0 | 0 | 7 | 0 |
 | תנ״ך ולשון | 2 | 0 | 0 | 2 | 0 |
 | תנ״ך וספרות | 2 | 0 | 0 | 2 | 0 |
 | תנ״ך וקריאה צמודה | 3 | 0 | 0 | 3 | 0 |
-| תנועה ומנייה | 0 | 0 | 0 | 0 | 0 |
-| תנועה וקצב | 0 | 0 | 0 | 0 | 0 |
-
 
 ### י
 
 | Subject | All levels | בסיס | ביניים | יישום | העמקה |
 | --- | --- | --- | --- | --- | --- |
-| All subjects | 312 | 10 | 11 | 311 | 10 |
-| אומנות | 0 | 0 | 0 | 0 | 0 |
-| אופטימיזציה | 0 | 0 | 0 | 0 | 0 |
-| אוריינות דיגיטלית | 0 | 0 | 0 | 0 | 0 |
-| אוריינות נתונים | 0 | 0 | 0 | 0 | 0 |
-| אוריינות נתונים בחינוך | 0 | 0 | 0 | 0 | 0 |
-| אוריינות פיננסית | 0 | 0 | 0 | 0 | 0 |
-| אוריינות פיננסית ומתמטיקה | 0 | 0 | 0 | 0 | 0 |
+| אופטימיזציה | 1 | 1 | 1 | 1 | 1 |
 | אזרחות | 2 | 0 | 0 | 2 | 0 |
-| אלגברה | 0 | 0 | 0 | 0 | 0 |
-| אלגברה וגאומטריה | 0 | 0 | 0 | 0 | 0 |
-| אלגברה לינארית | 0 | 0 | 0 | 0 | 0 |
-| אלגוריתמים | 0 | 0 | 0 | 0 | 0 |
-| אמנות ועיצוב | 0 | 0 | 0 | 0 | 0 |
-| אמנות חזותית וגאומטריה | 0 | 0 | 0 | 0 | 0 |
-| אמנות, מוסיקה ותכנון במה | 0 | 0 | 0 | 0 | 0 |
-| אנגלית | 10 | 10 | 10 | 10 | 10 |
-| אנגלית והבנת הנקרא | 10 | 10 | 10 | 10 | 10 |
-| אסטרטגיה | 0 | 0 | 0 | 0 | 0 |
-| ביולוגיה | 0 | 0 | 0 | 0 | 0 |
-| גאוגרפיה | 0 | 0 | 0 | 0 | 0 |
-| גאוגרפיה וחקלאות | 0 | 0 | 0 | 0 | 0 |
-| גאוגרפיה וחשיבה כמותית | 0 | 0 | 0 | 0 | 0 |
-| גאוגרפיה וייצוג מרחבי | 0 | 0 | 0 | 0 | 0 |
-| גאוגרפיה ומתמטיקה | 0 | 0 | 0 | 0 | 0 |
-| גאוגרפיה וקריאת מפות | 0 | 0 | 0 | 0 | 0 |
-| גאומטריה | 0 | 0 | 0 | 0 | 0 |
-| גאומטריה אנליטית | 0 | 0 | 0 | 0 | 0 |
-| גאומטריה ומשחק | 0 | 0 | 0 | 0 | 0 |
-| הבעה וקריאה | 0 | 0 | 0 | 0 | 0 |
-| הוראה | 0 | 0 | 0 | 0 | 0 |
+| אלגברה | 1 | 1 | 1 | 1 | 1 |
+| גאומטריה | 1 | 1 | 1 | 1 | 1 |
+| גאומטריה אנליטית | 1 | 1 | 1 | 1 | 1 |
 | היסטוריה | 2 | 0 | 0 | 2 | 0 |
-| הכנה למבחנים | 0 | 0 | 0 | 0 | 0 |
 | הכנה לפסיכומטרי | 2 | 0 | 0 | 2 | 0 |
-| הסקה מילולית | 0 | 0 | 0 | 0 | 0 |
-| הסתברות | 0 | 0 | 0 | 0 | 0 |
-| הקשבה ומשחק בגן | 0 | 0 | 0 | 0 | 0 |
-| זיכרון חזותי ושפה בגן | 0 | 0 | 0 | 0 | 0 |
-| חדו״א | 0 | 0 | 0 | 0 | 0 |
-| חומרים ותכונותיהם | 0 | 0 | 0 | 0 | 0 |
-| חושים | 0 | 0 | 0 | 0 | 0 |
-| חינוך גופני | 0 | 0 | 0 | 0 | 0 |
-| חינוך פיננסי | 0 | 0 | 0 | 0 | 0 |
-| חיפוש בינארי | 0 | 0 | 0 | 0 | 0 |
-| חישוב ציונים | 0 | 0 | 0 | 0 | 0 |
-| חקר, יצירה ותנועה | 0 | 0 | 0 | 0 | 0 |
-| חשבון | 0 | 0 | 0 | 0 | 0 |
-| חשבון וקריאת נתונים | 0 | 0 | 0 | 0 | 0 |
-| חשיבה אלגוריתמית | 0 | 0 | 0 | 0 | 0 |
-| חשיבה הנדסית וקריאת מידע | 0 | 0 | 0 | 0 | 0 |
+| הסתברות | 1 | 1 | 1 | 1 | 1 |
 | חשיבה חישובית | 207 | 0 | 0 | 207 | 0 |
-| חשיבה כמותית ואקדמית | 0 | 0 | 0 | 0 | 0 |
-| חשיבה מרחבית | 0 | 0 | 0 | 0 | 0 |
-| חשיבה מתמטית | 0 | 0 | 0 | 0 | 0 |
-| טריגונומטריה | 0 | 0 | 0 | 0 | 0 |
-| ייצוג מספרים | 0 | 0 | 0 | 0 | 0 |
-| יסודות המחשב | 0 | 0 | 0 | 0 | 0 |
-| יצירה והתבוננות | 0 | 0 | 0 | 0 | 0 |
-| יצירה וחגים | 0 | 0 | 0 | 0 | 0 |
-| כימיה | 0 | 0 | 0 | 0 | 0 |
 | כלכלה | 4 | 0 | 0 | 4 | 0 |
-| כלכלה וקבלת החלטות | 0 | 0 | 0 | 0 | 0 |
-| כסף | 0 | 0 | 0 | 0 | 0 |
-| כתיבה | 0 | 0 | 0 | 0 | 0 |
-| כתיבה אקדמית | 0 | 0 | 0 | 0 | 0 |
-| כתיבה ומחקר | 0 | 0 | 0 | 0 | 0 |
-| כתיבה וקריאה מחקרית | 0 | 0 | 0 | 0 | 0 |
-| כתיבת סיפור | 0 | 0 | 0 | 0 | 0 |
-| לוגיקה | 0 | 0 | 0 | 0 | 0 |
-| לוח שנה | 0 | 0 | 0 | 0 | 0 |
-| למידה עצמאית | 0 | 0 | 0 | 0 | 0 |
-| למידה רגשית | 0 | 0 | 0 | 0 | 0 |
-| מדידה | 0 | 0 | 0 | 0 | 0 |
-| מדע וחלל | 0 | 0 | 0 | 0 | 0 |
-| מדע ותצפית | 0 | 0 | 0 | 0 | 0 |
 | מדעי המחשב | 8 | 0 | 0 | 8 | 0 |
-| מדעי המחשב ואמנות | 0 | 0 | 0 | 0 | 0 |
-| מדעי המחשב וחשיבה אלגוריתמית | 0 | 0 | 0 | 0 | 0 |
 | מדעי המחשב ומדיה | 4 | 0 | 0 | 4 | 0 |
-| מדעי כדור הארץ | 0 | 0 | 0 | 0 | 0 |
 | מדעים | 18 | 0 | 0 | 18 | 0 |
-| מדעים והתנסות | 0 | 0 | 0 | 0 | 0 |
-| מדעים ומתמטיקה | 0 | 0 | 0 | 0 | 0 |
-| מדעים ונתונים | 0 | 0 | 0 | 0 | 0 |
-| מדעים וקריאת טבלה | 0 | 0 | 0 | 0 | 0 |
-| מודעות לצליל | 0 | 0 | 0 | 0 | 0 |
-| מוזיקה והאזנה | 0 | 0 | 0 | 0 | 0 |
-| מוזיקה ומתמטיקה | 0 | 0 | 0 | 0 | 0 |
-| מוזיקה וקצב | 0 | 0 | 0 | 0 | 0 |
-| מוזיקה ותנועה | 0 | 0 | 0 | 0 | 0 |
-| מוטוריקה עדינה | 0 | 0 | 0 | 0 | 0 |
-| מוכנות לקריאה | 0 | 0 | 0 | 0 | 0 |
-| מיומנויות למידה | 0 | 0 | 0 | 0 | 0 |
-| מיון | 0 | 0 | 0 | 0 | 0 |
-| מלאכה, תקשורת ומדידה | 0 | 0 | 0 | 0 | 0 |
-| מערכת צירים | 0 | 0 | 0 | 0 | 0 |
-| מפת משחק | 0 | 0 | 0 | 0 | 0 |
-| משוואות | 0 | 0 | 0 | 0 | 0 |
-| משחק וחקר חפצים | 0 | 0 | 0 | 0 | 0 |
-| משחק וחשיבה בגן | 0 | 0 | 0 | 0 | 0 |
-| משחק ותנועה | 0 | 0 | 0 | 0 | 0 |
-| משחק סמלי ושפה | 0 | 0 | 0 | 0 | 0 |
-| משחקי תנועה והקשבה | 0 | 0 | 0 | 0 | 0 |
-| מתמטיקה | 41 | 0 | 0 | 41 | 0 |
+| מתמטיקה | 51 | 10 | 10 | 51 | 10 |
 | מתמטיקה בדידה | 12 | 0 | 0 | 12 | 0 |
-| מתמטיקה ולוחות שנה | 0 | 0 | 0 | 0 | 0 |
-| מתמטיקה ומדידה | 0 | 0 | 0 | 0 | 0 |
 | מתמטיקה וקריאה מדעית | 1 | 0 | 0 | 1 | 0 |
-| מתמטיקה לבגרות | 24 | 0 | 0 | 24 | 0 |
-| מתמטיקה שימושית | 0 | 0 | 0 | 0 | 0 |
-| ניהול פרויקטים וחשיבה כמותית | 0 | 0 | 0 | 0 | 0 |
-| ניווט | 0 | 0 | 0 | 0 | 0 |
-| סביבה אוריינית | 0 | 0 | 0 | 0 | 0 |
-| סדר פעולות | 0 | 0 | 0 | 0 | 0 |
-| סטודנטים | 0 | 0 | 0 | 0 | 0 |
-| סטטיסטיקה | 13 | 0 | 1 | 12 | 0 |
+| מתמטיקה לבגרות | 34 | 10 | 10 | 34 | 10 |
+| סטטיסטיקה | 14 | 1 | 2 | 13 | 1 |
 | סטטיסטיקה וחינוך | 3 | 0 | 0 | 3 | 0 |
 | סטטיסטיקה וכלכלה | 2 | 0 | 0 | 2 | 0 |
-| סטטיסטיקה וקריאת נתונים | 0 | 0 | 0 | 0 | 0 |
-| סידור במרחב | 0 | 0 | 0 | 0 | 0 |
 | ספרות | 4 | 0 | 0 | 4 | 0 |
 | ספרות ותיאטרון | 2 | 0 | 0 | 2 | 0 |
-| עברית | 0 | 0 | 0 | 0 | 0 |
-| עברית ואוריינות | 0 | 0 | 0 | 0 | 0 |
-| עברית והבנת הנקרא | 0 | 0 | 0 | 0 | 0 |
-| עברית והבעה | 0 | 0 | 0 | 0 | 0 |
-| עברית וקריאה | 0 | 0 | 0 | 0 | 0 |
-| עיצוב ומדידה | 0 | 0 | 0 | 0 | 0 |
-| ערבית | 0 | 0 | 0 | 0 | 0 |
-| ערבית ותקשורת רב־לשונית | 0 | 0 | 0 | 0 | 0 |
-| ערבית ספרותית | 0 | 0 | 0 | 0 | 0 |
 | פיזיקה | 18 | 0 | 0 | 18 | 0 |
 | פיזיקה וייצוג נתונים | 3 | 0 | 0 | 3 | 0 |
 | פיזיקה ומודלים | 4 | 0 | 0 | 4 | 0 |
-| צורות וצבעים | 0 | 0 | 0 | 0 | 0 |
-| ציור ספירלות | 0 | 0 | 0 | 0 | 0 |
-| קבוצות | 0 | 0 | 0 | 0 | 0 |
-| קריאה אקדמית | 0 | 0 | 0 | 0 | 0 |
-| קריאה אקדמית ושיטות מחקר | 0 | 0 | 0 | 0 | 0 |
-| קריאה באנגלית | 10 | 10 | 10 | 10 | 10 |
-| קריאת מאמרים ותכנון מחקר | 0 | 0 | 0 | 0 | 0 |
-| ראייה מרחבית וגאומטריה | 0 | 0 | 0 | 0 | 0 |
-| שברים | 0 | 0 | 0 | 0 | 0 |
 | שיטות מחקר | 3 | 0 | 0 | 3 | 0 |
-| שיטות נומריות | 0 | 0 | 0 | 0 | 0 |
-| שפה | 0 | 0 | 0 | 0 | 0 |
-| שפה ומשחק בגן | 0 | 0 | 0 | 0 | 0 |
-| שפה וסיפור | 0 | 0 | 0 | 0 | 0 |
-| שפה, משחק ומיון | 0 | 0 | 0 | 0 | 0 |
-| תורת הגרפים | 0 | 0 | 0 | 0 | 0 |
-| תורת המספרים | 0 | 0 | 0 | 0 | 0 |
-| תכנון הוראה | 0 | 0 | 0 | 0 | 0 |
-| תכנון והסקה | 0 | 0 | 0 | 0 | 0 |
-| תכנון ורצף | 0 | 0 | 0 | 0 | 0 |
-| תכנון לימודים | 0 | 0 | 0 | 0 | 0 |
-| תכנון מהלכים | 0 | 0 | 0 | 0 | 0 |
-| תכנון פרויקט | 0 | 0 | 0 | 0 | 0 |
-| תכנות | 0 | 0 | 0 | 0 | 0 |
-| תנ״ך | 0 | 0 | 0 | 0 | 0 |
-| תנ״ך ולשון | 0 | 0 | 0 | 0 | 0 |
-| תנ״ך וספרות | 0 | 0 | 0 | 0 | 0 |
-| תנ״ך וקריאה צמודה | 0 | 0 | 0 | 0 | 0 |
-| תנועה ומנייה | 0 | 0 | 0 | 0 | 0 |
-| תנועה וקצב | 0 | 0 | 0 | 0 | 0 |
-
 
 ### יא
 
 | Subject | All levels | בסיס | ביניים | יישום | העמקה |
 | --- | --- | --- | --- | --- | --- |
-| All subjects | 300 | 10 | 11 | 299 | 10 |
-| אומנות | 0 | 0 | 0 | 0 | 0 |
-| אופטימיזציה | 0 | 0 | 0 | 0 | 0 |
-| אוריינות דיגיטלית | 0 | 0 | 0 | 0 | 0 |
-| אוריינות נתונים | 0 | 0 | 0 | 0 | 0 |
-| אוריינות נתונים בחינוך | 0 | 0 | 0 | 0 | 0 |
-| אוריינות פיננסית | 0 | 0 | 0 | 0 | 0 |
-| אוריינות פיננסית ומתמטיקה | 0 | 0 | 0 | 0 | 0 |
+| אופטימיזציה | 1 | 1 | 1 | 1 | 1 |
 | אזרחות | 2 | 0 | 0 | 2 | 0 |
-| אלגברה | 0 | 0 | 0 | 0 | 0 |
-| אלגברה וגאומטריה | 0 | 0 | 0 | 0 | 0 |
-| אלגברה לינארית | 0 | 0 | 0 | 0 | 0 |
-| אלגוריתמים | 0 | 0 | 0 | 0 | 0 |
-| אמנות ועיצוב | 0 | 0 | 0 | 0 | 0 |
-| אמנות חזותית וגאומטריה | 0 | 0 | 0 | 0 | 0 |
-| אמנות, מוסיקה ותכנון במה | 0 | 0 | 0 | 0 | 0 |
-| אנגלית | 10 | 10 | 10 | 10 | 10 |
-| אנגלית והבנת הנקרא | 10 | 10 | 10 | 10 | 10 |
-| אסטרטגיה | 0 | 0 | 0 | 0 | 0 |
-| ביולוגיה | 0 | 0 | 0 | 0 | 0 |
-| גאוגרפיה | 0 | 0 | 0 | 0 | 0 |
-| גאוגרפיה וחקלאות | 0 | 0 | 0 | 0 | 0 |
-| גאוגרפיה וחשיבה כמותית | 0 | 0 | 0 | 0 | 0 |
-| גאוגרפיה וייצוג מרחבי | 0 | 0 | 0 | 0 | 0 |
-| גאוגרפיה ומתמטיקה | 0 | 0 | 0 | 0 | 0 |
-| גאוגרפיה וקריאת מפות | 0 | 0 | 0 | 0 | 0 |
-| גאומטריה | 0 | 0 | 0 | 0 | 0 |
-| גאומטריה אנליטית | 0 | 0 | 0 | 0 | 0 |
-| גאומטריה ומשחק | 0 | 0 | 0 | 0 | 0 |
-| הבעה וקריאה | 0 | 0 | 0 | 0 | 0 |
-| הוראה | 0 | 0 | 0 | 0 | 0 |
+| אלגברה | 1 | 1 | 1 | 1 | 1 |
+| גאומטריה | 1 | 1 | 1 | 1 | 1 |
+| גאומטריה אנליטית | 1 | 1 | 1 | 1 | 1 |
 | היסטוריה | 2 | 0 | 0 | 2 | 0 |
-| הכנה למבחנים | 0 | 0 | 0 | 0 | 0 |
 | הכנה לפסיכומטרי | 2 | 0 | 0 | 2 | 0 |
-| הסקה מילולית | 0 | 0 | 0 | 0 | 0 |
-| הסתברות | 0 | 0 | 0 | 0 | 0 |
-| הקשבה ומשחק בגן | 0 | 0 | 0 | 0 | 0 |
-| זיכרון חזותי ושפה בגן | 0 | 0 | 0 | 0 | 0 |
-| חדו״א | 0 | 0 | 0 | 0 | 0 |
-| חומרים ותכונותיהם | 0 | 0 | 0 | 0 | 0 |
-| חושים | 0 | 0 | 0 | 0 | 0 |
-| חינוך גופני | 0 | 0 | 0 | 0 | 0 |
-| חינוך פיננסי | 0 | 0 | 0 | 0 | 0 |
-| חיפוש בינארי | 0 | 0 | 0 | 0 | 0 |
-| חישוב ציונים | 0 | 0 | 0 | 0 | 0 |
-| חקר, יצירה ותנועה | 0 | 0 | 0 | 0 | 0 |
-| חשבון | 0 | 0 | 0 | 0 | 0 |
-| חשבון וקריאת נתונים | 0 | 0 | 0 | 0 | 0 |
-| חשיבה אלגוריתמית | 0 | 0 | 0 | 0 | 0 |
-| חשיבה הנדסית וקריאת מידע | 0 | 0 | 0 | 0 | 0 |
+| הסתברות | 1 | 1 | 1 | 1 | 1 |
 | חשיבה חישובית | 207 | 0 | 0 | 207 | 0 |
-| חשיבה כמותית ואקדמית | 0 | 0 | 0 | 0 | 0 |
-| חשיבה מרחבית | 0 | 0 | 0 | 0 | 0 |
-| חשיבה מתמטית | 0 | 0 | 0 | 0 | 0 |
-| טריגונומטריה | 0 | 0 | 0 | 0 | 0 |
-| ייצוג מספרים | 0 | 0 | 0 | 0 | 0 |
-| יסודות המחשב | 0 | 0 | 0 | 0 | 0 |
-| יצירה והתבוננות | 0 | 0 | 0 | 0 | 0 |
-| יצירה וחגים | 0 | 0 | 0 | 0 | 0 |
-| כימיה | 0 | 0 | 0 | 0 | 0 |
 | כלכלה | 4 | 0 | 0 | 4 | 0 |
-| כלכלה וקבלת החלטות | 0 | 0 | 0 | 0 | 0 |
-| כסף | 0 | 0 | 0 | 0 | 0 |
-| כתיבה | 0 | 0 | 0 | 0 | 0 |
-| כתיבה אקדמית | 0 | 0 | 0 | 0 | 0 |
-| כתיבה ומחקר | 0 | 0 | 0 | 0 | 0 |
-| כתיבה וקריאה מחקרית | 0 | 0 | 0 | 0 | 0 |
-| כתיבת סיפור | 0 | 0 | 0 | 0 | 0 |
-| לוגיקה | 0 | 0 | 0 | 0 | 0 |
-| לוח שנה | 0 | 0 | 0 | 0 | 0 |
-| למידה עצמאית | 0 | 0 | 0 | 0 | 0 |
-| למידה רגשית | 0 | 0 | 0 | 0 | 0 |
-| מדידה | 0 | 0 | 0 | 0 | 0 |
-| מדע וחלל | 0 | 0 | 0 | 0 | 0 |
-| מדע ותצפית | 0 | 0 | 0 | 0 | 0 |
 | מדעי המחשב | 8 | 0 | 0 | 8 | 0 |
-| מדעי המחשב ואמנות | 0 | 0 | 0 | 0 | 0 |
-| מדעי המחשב וחשיבה אלגוריתמית | 0 | 0 | 0 | 0 | 0 |
 | מדעי המחשב ומדיה | 4 | 0 | 0 | 4 | 0 |
-| מדעי כדור הארץ | 0 | 0 | 0 | 0 | 0 |
 | מדעים | 9 | 0 | 0 | 9 | 0 |
-| מדעים והתנסות | 0 | 0 | 0 | 0 | 0 |
-| מדעים ומתמטיקה | 0 | 0 | 0 | 0 | 0 |
-| מדעים ונתונים | 0 | 0 | 0 | 0 | 0 |
-| מדעים וקריאת טבלה | 0 | 0 | 0 | 0 | 0 |
-| מודעות לצליל | 0 | 0 | 0 | 0 | 0 |
-| מוזיקה והאזנה | 0 | 0 | 0 | 0 | 0 |
-| מוזיקה ומתמטיקה | 0 | 0 | 0 | 0 | 0 |
-| מוזיקה וקצב | 0 | 0 | 0 | 0 | 0 |
-| מוזיקה ותנועה | 0 | 0 | 0 | 0 | 0 |
-| מוטוריקה עדינה | 0 | 0 | 0 | 0 | 0 |
-| מוכנות לקריאה | 0 | 0 | 0 | 0 | 0 |
-| מיומנויות למידה | 0 | 0 | 0 | 0 | 0 |
-| מיון | 0 | 0 | 0 | 0 | 0 |
-| מלאכה, תקשורת ומדידה | 0 | 0 | 0 | 0 | 0 |
-| מערכת צירים | 0 | 0 | 0 | 0 | 0 |
-| מפת משחק | 0 | 0 | 0 | 0 | 0 |
-| משוואות | 0 | 0 | 0 | 0 | 0 |
-| משחק וחקר חפצים | 0 | 0 | 0 | 0 | 0 |
-| משחק וחשיבה בגן | 0 | 0 | 0 | 0 | 0 |
-| משחק ותנועה | 0 | 0 | 0 | 0 | 0 |
-| משחק סמלי ושפה | 0 | 0 | 0 | 0 | 0 |
-| משחקי תנועה והקשבה | 0 | 0 | 0 | 0 | 0 |
-| מתמטיקה | 38 | 0 | 0 | 38 | 0 |
+| מתמטיקה | 48 | 10 | 10 | 48 | 10 |
 | מתמטיקה בדידה | 12 | 0 | 0 | 12 | 0 |
-| מתמטיקה ולוחות שנה | 0 | 0 | 0 | 0 | 0 |
-| מתמטיקה ומדידה | 0 | 0 | 0 | 0 | 0 |
 | מתמטיקה וקריאה מדעית | 1 | 0 | 0 | 1 | 0 |
-| מתמטיקה לבגרות | 24 | 0 | 0 | 24 | 0 |
-| מתמטיקה שימושית | 0 | 0 | 0 | 0 | 0 |
-| ניהול פרויקטים וחשיבה כמותית | 0 | 0 | 0 | 0 | 0 |
-| ניווט | 0 | 0 | 0 | 0 | 0 |
-| סביבה אוריינית | 0 | 0 | 0 | 0 | 0 |
-| סדר פעולות | 0 | 0 | 0 | 0 | 0 |
-| סטודנטים | 0 | 0 | 0 | 0 | 0 |
-| סטטיסטיקה | 13 | 0 | 1 | 12 | 0 |
+| מתמטיקה לבגרות | 34 | 10 | 10 | 34 | 10 |
+| סטטיסטיקה | 14 | 1 | 2 | 13 | 1 |
 | סטטיסטיקה וחינוך | 3 | 0 | 0 | 3 | 0 |
 | סטטיסטיקה וכלכלה | 2 | 0 | 0 | 2 | 0 |
-| סטטיסטיקה וקריאת נתונים | 0 | 0 | 0 | 0 | 0 |
-| סידור במרחב | 0 | 0 | 0 | 0 | 0 |
 | ספרות | 4 | 0 | 0 | 4 | 0 |
 | ספרות ותיאטרון | 2 | 0 | 0 | 2 | 0 |
-| עברית | 0 | 0 | 0 | 0 | 0 |
-| עברית ואוריינות | 0 | 0 | 0 | 0 | 0 |
-| עברית והבנת הנקרא | 0 | 0 | 0 | 0 | 0 |
-| עברית והבעה | 0 | 0 | 0 | 0 | 0 |
-| עברית וקריאה | 0 | 0 | 0 | 0 | 0 |
-| עיצוב ומדידה | 0 | 0 | 0 | 0 | 0 |
-| ערבית | 0 | 0 | 0 | 0 | 0 |
-| ערבית ותקשורת רב־לשונית | 0 | 0 | 0 | 0 | 0 |
-| ערבית ספרותית | 0 | 0 | 0 | 0 | 0 |
 | פיזיקה | 9 | 0 | 0 | 9 | 0 |
 | פיזיקה וייצוג נתונים | 3 | 0 | 0 | 3 | 0 |
 | פיזיקה ומודלים | 4 | 0 | 0 | 4 | 0 |
-| צורות וצבעים | 0 | 0 | 0 | 0 | 0 |
-| ציור ספירלות | 0 | 0 | 0 | 0 | 0 |
-| קבוצות | 0 | 0 | 0 | 0 | 0 |
-| קריאה אקדמית | 0 | 0 | 0 | 0 | 0 |
-| קריאה אקדמית ושיטות מחקר | 0 | 0 | 0 | 0 | 0 |
-| קריאה באנגלית | 10 | 10 | 10 | 10 | 10 |
-| קריאת מאמרים ותכנון מחקר | 0 | 0 | 0 | 0 | 0 |
-| ראייה מרחבית וגאומטריה | 0 | 0 | 0 | 0 | 0 |
-| שברים | 0 | 0 | 0 | 0 | 0 |
 | שיטות מחקר | 3 | 0 | 0 | 3 | 0 |
-| שיטות נומריות | 0 | 0 | 0 | 0 | 0 |
-| שפה | 0 | 0 | 0 | 0 | 0 |
-| שפה ומשחק בגן | 0 | 0 | 0 | 0 | 0 |
-| שפה וסיפור | 0 | 0 | 0 | 0 | 0 |
-| שפה, משחק ומיון | 0 | 0 | 0 | 0 | 0 |
-| תורת הגרפים | 0 | 0 | 0 | 0 | 0 |
-| תורת המספרים | 0 | 0 | 0 | 0 | 0 |
-| תכנון הוראה | 0 | 0 | 0 | 0 | 0 |
-| תכנון והסקה | 0 | 0 | 0 | 0 | 0 |
-| תכנון ורצף | 0 | 0 | 0 | 0 | 0 |
-| תכנון לימודים | 0 | 0 | 0 | 0 | 0 |
-| תכנון מהלכים | 0 | 0 | 0 | 0 | 0 |
-| תכנון פרויקט | 0 | 0 | 0 | 0 | 0 |
-| תכנות | 0 | 0 | 0 | 0 | 0 |
-| תנ״ך | 0 | 0 | 0 | 0 | 0 |
-| תנ״ך ולשון | 0 | 0 | 0 | 0 | 0 |
-| תנ״ך וספרות | 0 | 0 | 0 | 0 | 0 |
-| תנ״ך וקריאה צמודה | 0 | 0 | 0 | 0 | 0 |
-| תנועה ומנייה | 0 | 0 | 0 | 0 | 0 |
-| תנועה וקצב | 0 | 0 | 0 | 0 | 0 |
-
 
 ### יב
 
 | Subject | All levels | בסיס | ביניים | יישום | העמקה |
 | --- | --- | --- | --- | --- | --- |
-| All subjects | 300 | 10 | 11 | 299 | 10 |
-| אומנות | 0 | 0 | 0 | 0 | 0 |
-| אופטימיזציה | 0 | 0 | 0 | 0 | 0 |
-| אוריינות דיגיטלית | 0 | 0 | 0 | 0 | 0 |
-| אוריינות נתונים | 0 | 0 | 0 | 0 | 0 |
-| אוריינות נתונים בחינוך | 0 | 0 | 0 | 0 | 0 |
-| אוריינות פיננסית | 0 | 0 | 0 | 0 | 0 |
-| אוריינות פיננסית ומתמטיקה | 0 | 0 | 0 | 0 | 0 |
+| אופטימיזציה | 1 | 1 | 1 | 1 | 1 |
 | אזרחות | 2 | 0 | 0 | 2 | 0 |
-| אלגברה | 0 | 0 | 0 | 0 | 0 |
-| אלגברה וגאומטריה | 0 | 0 | 0 | 0 | 0 |
-| אלגברה לינארית | 0 | 0 | 0 | 0 | 0 |
-| אלגוריתמים | 0 | 0 | 0 | 0 | 0 |
-| אמנות ועיצוב | 0 | 0 | 0 | 0 | 0 |
-| אמנות חזותית וגאומטריה | 0 | 0 | 0 | 0 | 0 |
-| אמנות, מוסיקה ותכנון במה | 0 | 0 | 0 | 0 | 0 |
-| אנגלית | 10 | 10 | 10 | 10 | 10 |
-| אנגלית והבנת הנקרא | 10 | 10 | 10 | 10 | 10 |
-| אסטרטגיה | 0 | 0 | 0 | 0 | 0 |
-| ביולוגיה | 0 | 0 | 0 | 0 | 0 |
-| גאוגרפיה | 0 | 0 | 0 | 0 | 0 |
-| גאוגרפיה וחקלאות | 0 | 0 | 0 | 0 | 0 |
-| גאוגרפיה וחשיבה כמותית | 0 | 0 | 0 | 0 | 0 |
-| גאוגרפיה וייצוג מרחבי | 0 | 0 | 0 | 0 | 0 |
-| גאוגרפיה ומתמטיקה | 0 | 0 | 0 | 0 | 0 |
-| גאוגרפיה וקריאת מפות | 0 | 0 | 0 | 0 | 0 |
-| גאומטריה | 0 | 0 | 0 | 0 | 0 |
-| גאומטריה אנליטית | 0 | 0 | 0 | 0 | 0 |
-| גאומטריה ומשחק | 0 | 0 | 0 | 0 | 0 |
-| הבעה וקריאה | 0 | 0 | 0 | 0 | 0 |
-| הוראה | 0 | 0 | 0 | 0 | 0 |
+| אלגברה | 1 | 1 | 1 | 1 | 1 |
+| גאומטריה | 1 | 1 | 1 | 1 | 1 |
+| גאומטריה אנליטית | 1 | 1 | 1 | 1 | 1 |
 | היסטוריה | 2 | 0 | 0 | 2 | 0 |
-| הכנה למבחנים | 0 | 0 | 0 | 0 | 0 |
 | הכנה לפסיכומטרי | 2 | 0 | 0 | 2 | 0 |
-| הסקה מילולית | 0 | 0 | 0 | 0 | 0 |
-| הסתברות | 0 | 0 | 0 | 0 | 0 |
-| הקשבה ומשחק בגן | 0 | 0 | 0 | 0 | 0 |
-| זיכרון חזותי ושפה בגן | 0 | 0 | 0 | 0 | 0 |
-| חדו״א | 0 | 0 | 0 | 0 | 0 |
-| חומרים ותכונותיהם | 0 | 0 | 0 | 0 | 0 |
-| חושים | 0 | 0 | 0 | 0 | 0 |
-| חינוך גופני | 0 | 0 | 0 | 0 | 0 |
-| חינוך פיננסי | 0 | 0 | 0 | 0 | 0 |
-| חיפוש בינארי | 0 | 0 | 0 | 0 | 0 |
-| חישוב ציונים | 0 | 0 | 0 | 0 | 0 |
-| חקר, יצירה ותנועה | 0 | 0 | 0 | 0 | 0 |
-| חשבון | 0 | 0 | 0 | 0 | 0 |
-| חשבון וקריאת נתונים | 0 | 0 | 0 | 0 | 0 |
-| חשיבה אלגוריתמית | 0 | 0 | 0 | 0 | 0 |
-| חשיבה הנדסית וקריאת מידע | 0 | 0 | 0 | 0 | 0 |
+| הסתברות | 1 | 1 | 1 | 1 | 1 |
 | חשיבה חישובית | 207 | 0 | 0 | 207 | 0 |
-| חשיבה כמותית ואקדמית | 0 | 0 | 0 | 0 | 0 |
-| חשיבה מרחבית | 0 | 0 | 0 | 0 | 0 |
-| חשיבה מתמטית | 0 | 0 | 0 | 0 | 0 |
-| טריגונומטריה | 0 | 0 | 0 | 0 | 0 |
-| ייצוג מספרים | 0 | 0 | 0 | 0 | 0 |
-| יסודות המחשב | 0 | 0 | 0 | 0 | 0 |
-| יצירה והתבוננות | 0 | 0 | 0 | 0 | 0 |
-| יצירה וחגים | 0 | 0 | 0 | 0 | 0 |
-| כימיה | 0 | 0 | 0 | 0 | 0 |
 | כלכלה | 4 | 0 | 0 | 4 | 0 |
-| כלכלה וקבלת החלטות | 0 | 0 | 0 | 0 | 0 |
-| כסף | 0 | 0 | 0 | 0 | 0 |
-| כתיבה | 0 | 0 | 0 | 0 | 0 |
-| כתיבה אקדמית | 0 | 0 | 0 | 0 | 0 |
-| כתיבה ומחקר | 0 | 0 | 0 | 0 | 0 |
-| כתיבה וקריאה מחקרית | 0 | 0 | 0 | 0 | 0 |
-| כתיבת סיפור | 0 | 0 | 0 | 0 | 0 |
-| לוגיקה | 0 | 0 | 0 | 0 | 0 |
-| לוח שנה | 0 | 0 | 0 | 0 | 0 |
-| למידה עצמאית | 0 | 0 | 0 | 0 | 0 |
-| למידה רגשית | 0 | 0 | 0 | 0 | 0 |
-| מדידה | 0 | 0 | 0 | 0 | 0 |
-| מדע וחלל | 0 | 0 | 0 | 0 | 0 |
-| מדע ותצפית | 0 | 0 | 0 | 0 | 0 |
 | מדעי המחשב | 8 | 0 | 0 | 8 | 0 |
-| מדעי המחשב ואמנות | 0 | 0 | 0 | 0 | 0 |
-| מדעי המחשב וחשיבה אלגוריתמית | 0 | 0 | 0 | 0 | 0 |
 | מדעי המחשב ומדיה | 4 | 0 | 0 | 4 | 0 |
-| מדעי כדור הארץ | 0 | 0 | 0 | 0 | 0 |
 | מדעים | 9 | 0 | 0 | 9 | 0 |
-| מדעים והתנסות | 0 | 0 | 0 | 0 | 0 |
-| מדעים ומתמטיקה | 0 | 0 | 0 | 0 | 0 |
-| מדעים ונתונים | 0 | 0 | 0 | 0 | 0 |
-| מדעים וקריאת טבלה | 0 | 0 | 0 | 0 | 0 |
-| מודעות לצליל | 0 | 0 | 0 | 0 | 0 |
-| מוזיקה והאזנה | 0 | 0 | 0 | 0 | 0 |
-| מוזיקה ומתמטיקה | 0 | 0 | 0 | 0 | 0 |
-| מוזיקה וקצב | 0 | 0 | 0 | 0 | 0 |
-| מוזיקה ותנועה | 0 | 0 | 0 | 0 | 0 |
-| מוטוריקה עדינה | 0 | 0 | 0 | 0 | 0 |
-| מוכנות לקריאה | 0 | 0 | 0 | 0 | 0 |
-| מיומנויות למידה | 0 | 0 | 0 | 0 | 0 |
-| מיון | 0 | 0 | 0 | 0 | 0 |
-| מלאכה, תקשורת ומדידה | 0 | 0 | 0 | 0 | 0 |
-| מערכת צירים | 0 | 0 | 0 | 0 | 0 |
-| מפת משחק | 0 | 0 | 0 | 0 | 0 |
-| משוואות | 0 | 0 | 0 | 0 | 0 |
-| משחק וחקר חפצים | 0 | 0 | 0 | 0 | 0 |
-| משחק וחשיבה בגן | 0 | 0 | 0 | 0 | 0 |
-| משחק ותנועה | 0 | 0 | 0 | 0 | 0 |
-| משחק סמלי ושפה | 0 | 0 | 0 | 0 | 0 |
-| משחקי תנועה והקשבה | 0 | 0 | 0 | 0 | 0 |
-| מתמטיקה | 38 | 0 | 0 | 38 | 0 |
+| מתמטיקה | 48 | 10 | 10 | 48 | 10 |
 | מתמטיקה בדידה | 12 | 0 | 0 | 12 | 0 |
-| מתמטיקה ולוחות שנה | 0 | 0 | 0 | 0 | 0 |
-| מתמטיקה ומדידה | 0 | 0 | 0 | 0 | 0 |
 | מתמטיקה וקריאה מדעית | 1 | 0 | 0 | 1 | 0 |
-| מתמטיקה לבגרות | 24 | 0 | 0 | 24 | 0 |
-| מתמטיקה שימושית | 0 | 0 | 0 | 0 | 0 |
-| ניהול פרויקטים וחשיבה כמותית | 0 | 0 | 0 | 0 | 0 |
-| ניווט | 0 | 0 | 0 | 0 | 0 |
-| סביבה אוריינית | 0 | 0 | 0 | 0 | 0 |
-| סדר פעולות | 0 | 0 | 0 | 0 | 0 |
-| סטודנטים | 0 | 0 | 0 | 0 | 0 |
-| סטטיסטיקה | 13 | 0 | 1 | 12 | 0 |
+| מתמטיקה לבגרות | 34 | 10 | 10 | 34 | 10 |
+| סטטיסטיקה | 14 | 1 | 2 | 13 | 1 |
 | סטטיסטיקה וחינוך | 3 | 0 | 0 | 3 | 0 |
 | סטטיסטיקה וכלכלה | 2 | 0 | 0 | 2 | 0 |
-| סטטיסטיקה וקריאת נתונים | 0 | 0 | 0 | 0 | 0 |
-| סידור במרחב | 0 | 0 | 0 | 0 | 0 |
 | ספרות | 4 | 0 | 0 | 4 | 0 |
 | ספרות ותיאטרון | 2 | 0 | 0 | 2 | 0 |
-| עברית | 0 | 0 | 0 | 0 | 0 |
-| עברית ואוריינות | 0 | 0 | 0 | 0 | 0 |
-| עברית והבנת הנקרא | 0 | 0 | 0 | 0 | 0 |
-| עברית והבעה | 0 | 0 | 0 | 0 | 0 |
-| עברית וקריאה | 0 | 0 | 0 | 0 | 0 |
-| עיצוב ומדידה | 0 | 0 | 0 | 0 | 0 |
-| ערבית | 0 | 0 | 0 | 0 | 0 |
-| ערבית ותקשורת רב־לשונית | 0 | 0 | 0 | 0 | 0 |
-| ערבית ספרותית | 0 | 0 | 0 | 0 | 0 |
 | פיזיקה | 9 | 0 | 0 | 9 | 0 |
 | פיזיקה וייצוג נתונים | 3 | 0 | 0 | 3 | 0 |
 | פיזיקה ומודלים | 4 | 0 | 0 | 4 | 0 |
-| צורות וצבעים | 0 | 0 | 0 | 0 | 0 |
-| ציור ספירלות | 0 | 0 | 0 | 0 | 0 |
-| קבוצות | 0 | 0 | 0 | 0 | 0 |
-| קריאה אקדמית | 0 | 0 | 0 | 0 | 0 |
-| קריאה אקדמית ושיטות מחקר | 0 | 0 | 0 | 0 | 0 |
-| קריאה באנגלית | 10 | 10 | 10 | 10 | 10 |
-| קריאת מאמרים ותכנון מחקר | 0 | 0 | 0 | 0 | 0 |
-| ראייה מרחבית וגאומטריה | 0 | 0 | 0 | 0 | 0 |
-| שברים | 0 | 0 | 0 | 0 | 0 |
 | שיטות מחקר | 3 | 0 | 0 | 3 | 0 |
-| שיטות נומריות | 0 | 0 | 0 | 0 | 0 |
-| שפה | 0 | 0 | 0 | 0 | 0 |
-| שפה ומשחק בגן | 0 | 0 | 0 | 0 | 0 |
-| שפה וסיפור | 0 | 0 | 0 | 0 | 0 |
-| שפה, משחק ומיון | 0 | 0 | 0 | 0 | 0 |
-| תורת הגרפים | 0 | 0 | 0 | 0 | 0 |
-| תורת המספרים | 0 | 0 | 0 | 0 | 0 |
-| תכנון הוראה | 0 | 0 | 0 | 0 | 0 |
-| תכנון והסקה | 0 | 0 | 0 | 0 | 0 |
-| תכנון ורצף | 0 | 0 | 0 | 0 | 0 |
-| תכנון לימודים | 0 | 0 | 0 | 0 | 0 |
-| תכנון מהלכים | 0 | 0 | 0 | 0 | 0 |
-| תכנון פרויקט | 0 | 0 | 0 | 0 | 0 |
-| תכנות | 0 | 0 | 0 | 0 | 0 |
-| תנ״ך | 0 | 0 | 0 | 0 | 0 |
-| תנ״ך ולשון | 0 | 0 | 0 | 0 | 0 |
-| תנ״ך וספרות | 0 | 0 | 0 | 0 | 0 |
-| תנ״ך וקריאה צמודה | 0 | 0 | 0 | 0 | 0 |
-| תנועה ומנייה | 0 | 0 | 0 | 0 | 0 |
-| תנועה וקצב | 0 | 0 | 0 | 0 | 0 |
-
-
-### א׳–ג׳
-
-| Subject | All levels | בסיס | ביניים | יישום | העמקה |
-| --- | --- | --- | --- | --- | --- |
-| All subjects | 149 | 21 | 20 | 148 | 20 |
-| אומנות | 0 | 0 | 0 | 0 | 0 |
-| אופטימיזציה | 0 | 0 | 0 | 0 | 0 |
-| אוריינות דיגיטלית | 0 | 0 | 0 | 0 | 0 |
-| אוריינות נתונים | 0 | 0 | 0 | 0 | 0 |
-| אוריינות נתונים בחינוך | 0 | 0 | 0 | 0 | 0 |
-| אוריינות פיננסית | 0 | 0 | 0 | 0 | 0 |
-| אוריינות פיננסית ומתמטיקה | 0 | 0 | 0 | 0 | 0 |
-| אזרחות | 0 | 0 | 0 | 0 | 0 |
-| אלגברה | 0 | 0 | 0 | 0 | 0 |
-| אלגברה וגאומטריה | 0 | 0 | 0 | 0 | 0 |
-| אלגברה לינארית | 0 | 0 | 0 | 0 | 0 |
-| אלגוריתמים | 0 | 0 | 0 | 0 | 0 |
-| אמנות ועיצוב | 0 | 0 | 0 | 0 | 0 |
-| אמנות חזותית וגאומטריה | 0 | 0 | 0 | 0 | 0 |
-| אמנות, מוסיקה ותכנון במה | 0 | 0 | 0 | 0 | 0 |
-| אנגלית | 14 | 10 | 10 | 14 | 10 |
-| אנגלית והבנת הנקרא | 10 | 10 | 10 | 10 | 10 |
-| אסטרטגיה | 0 | 0 | 0 | 0 | 0 |
-| ביולוגיה | 0 | 0 | 0 | 0 | 0 |
-| גאוגרפיה | 0 | 0 | 0 | 0 | 0 |
-| גאוגרפיה וחקלאות | 0 | 0 | 0 | 0 | 0 |
-| גאוגרפיה וחשיבה כמותית | 0 | 0 | 0 | 0 | 0 |
-| גאוגרפיה וייצוג מרחבי | 0 | 0 | 0 | 0 | 0 |
-| גאוגרפיה ומתמטיקה | 0 | 0 | 0 | 0 | 0 |
-| גאוגרפיה וקריאת מפות | 0 | 0 | 0 | 0 | 0 |
-| גאומטריה | 0 | 0 | 0 | 0 | 0 |
-| גאומטריה אנליטית | 0 | 0 | 0 | 0 | 0 |
-| גאומטריה ומשחק | 0 | 0 | 0 | 0 | 0 |
-| הבעה וקריאה | 0 | 0 | 0 | 0 | 0 |
-| הוראה | 0 | 0 | 0 | 0 | 0 |
-| היסטוריה | 0 | 0 | 0 | 0 | 0 |
-| הכנה למבחנים | 0 | 0 | 0 | 0 | 0 |
-| הכנה לפסיכומטרי | 0 | 0 | 0 | 0 | 0 |
-| הסקה מילולית | 0 | 0 | 0 | 0 | 0 |
-| הסתברות | 0 | 0 | 0 | 0 | 0 |
-| הקשבה ומשחק בגן | 0 | 0 | 0 | 0 | 0 |
-| זיכרון חזותי ושפה בגן | 0 | 0 | 0 | 0 | 0 |
-| חדו״א | 0 | 0 | 0 | 0 | 0 |
-| חומרים ותכונותיהם | 0 | 0 | 0 | 0 | 0 |
-| חושים | 0 | 0 | 0 | 0 | 0 |
-| חינוך גופני | 0 | 0 | 0 | 0 | 0 |
-| חינוך פיננסי | 0 | 0 | 0 | 0 | 0 |
-| חיפוש בינארי | 0 | 0 | 0 | 0 | 0 |
-| חישוב ציונים | 0 | 0 | 0 | 0 | 0 |
-| חקר, יצירה ותנועה | 0 | 0 | 0 | 0 | 0 |
-| חשבון | 5 | 0 | 0 | 5 | 0 |
-| חשבון וקריאת נתונים | 0 | 0 | 0 | 0 | 0 |
-| חשיבה אלגוריתמית | 0 | 0 | 0 | 0 | 0 |
-| חשיבה הנדסית וקריאת מידע | 0 | 0 | 0 | 0 | 0 |
-| חשיבה חישובית | 0 | 0 | 0 | 0 | 0 |
-| חשיבה כמותית ואקדמית | 0 | 0 | 0 | 0 | 0 |
-| חשיבה מרחבית | 0 | 0 | 0 | 0 | 0 |
-| חשיבה מתמטית | 0 | 0 | 0 | 0 | 0 |
-| טריגונומטריה | 0 | 0 | 0 | 0 | 0 |
-| ייצוג מספרים | 0 | 0 | 0 | 0 | 0 |
-| יסודות המחשב | 0 | 0 | 0 | 0 | 0 |
-| יצירה והתבוננות | 0 | 0 | 0 | 0 | 0 |
-| יצירה וחגים | 0 | 0 | 0 | 0 | 0 |
-| כימיה | 0 | 0 | 0 | 0 | 0 |
-| כלכלה | 0 | 0 | 0 | 0 | 0 |
-| כלכלה וקבלת החלטות | 0 | 0 | 0 | 0 | 0 |
-| כסף | 0 | 0 | 0 | 0 | 0 |
-| כתיבה | 0 | 0 | 0 | 0 | 0 |
-| כתיבה אקדמית | 0 | 0 | 0 | 0 | 0 |
-| כתיבה ומחקר | 0 | 0 | 0 | 0 | 0 |
-| כתיבה וקריאה מחקרית | 0 | 0 | 0 | 0 | 0 |
-| כתיבת סיפור | 0 | 0 | 0 | 0 | 0 |
-| לוגיקה | 0 | 0 | 0 | 0 | 0 |
-| לוח שנה | 0 | 0 | 0 | 0 | 0 |
-| למידה עצמאית | 0 | 0 | 0 | 0 | 0 |
-| למידה רגשית | 0 | 0 | 0 | 0 | 0 |
-| מדידה | 5 | 0 | 0 | 5 | 0 |
-| מדע וחלל | 0 | 0 | 0 | 0 | 0 |
-| מדע ותצפית | 0 | 0 | 0 | 0 | 0 |
-| מדעי המחשב | 0 | 0 | 0 | 0 | 0 |
-| מדעי המחשב ואמנות | 0 | 0 | 0 | 0 | 0 |
-| מדעי המחשב וחשיבה אלגוריתמית | 0 | 0 | 0 | 0 | 0 |
-| מדעי המחשב ומדיה | 0 | 0 | 0 | 0 | 0 |
-| מדעי כדור הארץ | 0 | 0 | 0 | 0 | 0 |
-| מדעים | 14 | 0 | 0 | 14 | 0 |
-| מדעים והתנסות | 0 | 0 | 0 | 0 | 0 |
-| מדעים ומתמטיקה | 3 | 0 | 0 | 3 | 0 |
-| מדעים ונתונים | 0 | 0 | 0 | 0 | 0 |
-| מדעים וקריאת טבלה | 0 | 0 | 0 | 0 | 0 |
-| מודעות לצליל | 0 | 0 | 0 | 0 | 0 |
-| מוזיקה והאזנה | 0 | 0 | 0 | 0 | 0 |
-| מוזיקה ומתמטיקה | 0 | 0 | 0 | 0 | 0 |
-| מוזיקה וקצב | 0 | 0 | 0 | 0 | 0 |
-| מוזיקה ותנועה | 0 | 0 | 0 | 0 | 0 |
-| מוטוריקה עדינה | 0 | 0 | 0 | 0 | 0 |
-| מוכנות לקריאה | 0 | 0 | 0 | 0 | 0 |
-| מיומנויות למידה | 0 | 0 | 0 | 0 | 0 |
-| מיון | 0 | 0 | 0 | 0 | 0 |
-| מלאכה, תקשורת ומדידה | 5 | 0 | 0 | 5 | 0 |
-| מערכת צירים | 0 | 0 | 0 | 0 | 0 |
-| מפת משחק | 0 | 0 | 0 | 0 | 0 |
-| משוואות | 0 | 0 | 0 | 0 | 0 |
-| משחק וחקר חפצים | 0 | 0 | 0 | 0 | 0 |
-| משחק וחשיבה בגן | 0 | 0 | 0 | 0 | 0 |
-| משחק ותנועה | 0 | 0 | 0 | 0 | 0 |
-| משחק סמלי ושפה | 0 | 0 | 0 | 0 | 0 |
-| משחקי תנועה והקשבה | 0 | 0 | 0 | 0 | 0 |
-| מתמטיקה | 46 | 1 | 0 | 45 | 0 |
-| מתמטיקה בדידה | 0 | 0 | 0 | 0 | 0 |
-| מתמטיקה ולוחות שנה | 0 | 0 | 0 | 0 | 0 |
-| מתמטיקה ומדידה | 0 | 0 | 0 | 0 | 0 |
-| מתמטיקה וקריאה מדעית | 0 | 0 | 0 | 0 | 0 |
-| מתמטיקה לבגרות | 0 | 0 | 0 | 0 | 0 |
-| מתמטיקה שימושית | 0 | 0 | 0 | 0 | 0 |
-| ניהול פרויקטים וחשיבה כמותית | 0 | 0 | 0 | 0 | 0 |
-| ניווט | 0 | 0 | 0 | 0 | 0 |
-| סביבה אוריינית | 0 | 0 | 0 | 0 | 0 |
-| סדר פעולות | 0 | 0 | 0 | 0 | 0 |
-| סטודנטים | 0 | 0 | 0 | 0 | 0 |
-| סטטיסטיקה | 0 | 0 | 0 | 0 | 0 |
-| סטטיסטיקה וחינוך | 0 | 0 | 0 | 0 | 0 |
-| סטטיסטיקה וכלכלה | 0 | 0 | 0 | 0 | 0 |
-| סטטיסטיקה וקריאת נתונים | 0 | 0 | 0 | 0 | 0 |
-| סידור במרחב | 0 | 0 | 0 | 0 | 0 |
-| ספרות | 0 | 0 | 0 | 0 | 0 |
-| ספרות ותיאטרון | 0 | 0 | 0 | 0 | 0 |
-| עברית | 63 | 0 | 0 | 63 | 0 |
-| עברית ואוריינות | 3 | 0 | 0 | 3 | 0 |
-| עברית והבנת הנקרא | 0 | 0 | 0 | 0 | 0 |
-| עברית והבעה | 11 | 0 | 0 | 11 | 0 |
-| עברית וקריאה | 27 | 0 | 0 | 27 | 0 |
-| עיצוב ומדידה | 0 | 0 | 0 | 0 | 0 |
-| ערבית | 10 | 10 | 10 | 10 | 10 |
-| ערבית ותקשורת רב־לשונית | 0 | 0 | 0 | 0 | 0 |
-| ערבית ספרותית | 0 | 0 | 0 | 0 | 0 |
-| פיזיקה | 0 | 0 | 0 | 0 | 0 |
-| פיזיקה וייצוג נתונים | 0 | 0 | 0 | 0 | 0 |
-| פיזיקה ומודלים | 0 | 0 | 0 | 0 | 0 |
-| צורות וצבעים | 0 | 0 | 0 | 0 | 0 |
-| ציור ספירלות | 0 | 0 | 0 | 0 | 0 |
-| קבוצות | 0 | 0 | 0 | 0 | 0 |
-| קריאה אקדמית | 0 | 0 | 0 | 0 | 0 |
-| קריאה אקדמית ושיטות מחקר | 0 | 0 | 0 | 0 | 0 |
-| קריאה באנגלית | 11 | 10 | 10 | 11 | 10 |
-| קריאת מאמרים ותכנון מחקר | 0 | 0 | 0 | 0 | 0 |
-| ראייה מרחבית וגאומטריה | 0 | 0 | 0 | 0 | 0 |
-| שברים | 0 | 0 | 0 | 0 | 0 |
-| שיטות מחקר | 0 | 0 | 0 | 0 | 0 |
-| שיטות נומריות | 0 | 0 | 0 | 0 | 0 |
-| שפה | 0 | 0 | 0 | 0 | 0 |
-| שפה ומשחק בגן | 0 | 0 | 0 | 0 | 0 |
-| שפה וסיפור | 0 | 0 | 0 | 0 | 0 |
-| שפה, משחק ומיון | 0 | 0 | 0 | 0 | 0 |
-| תורת הגרפים | 0 | 0 | 0 | 0 | 0 |
-| תורת המספרים | 0 | 0 | 0 | 0 | 0 |
-| תכנון הוראה | 0 | 0 | 0 | 0 | 0 |
-| תכנון והסקה | 0 | 0 | 0 | 0 | 0 |
-| תכנון ורצף | 0 | 0 | 0 | 0 | 0 |
-| תכנון לימודים | 0 | 0 | 0 | 0 | 0 |
-| תכנון מהלכים | 0 | 0 | 0 | 0 | 0 |
-| תכנון פרויקט | 0 | 0 | 0 | 0 | 0 |
-| תכנות | 0 | 0 | 0 | 0 | 0 |
-| תנ״ך | 0 | 0 | 0 | 0 | 0 |
-| תנ״ך ולשון | 0 | 0 | 0 | 0 | 0 |
-| תנ״ך וספרות | 0 | 0 | 0 | 0 | 0 |
-| תנ״ך וקריאה צמודה | 0 | 0 | 0 | 0 | 0 |
-| תנועה ומנייה | 0 | 0 | 0 | 0 | 0 |
-| תנועה וקצב | 0 | 0 | 0 | 0 | 0 |
-
-
-### ד׳–ו׳
-
-| Subject | All levels | בסיס | ביניים | יישום | העמקה |
-| --- | --- | --- | --- | --- | --- |
-| All subjects | 194 | 11 | 13 | 189 | 11 |
-| אומנות | 0 | 0 | 0 | 0 | 0 |
-| אופטימיזציה | 0 | 0 | 0 | 0 | 0 |
-| אוריינות דיגיטלית | 2 | 0 | 0 | 2 | 0 |
-| אוריינות נתונים | 0 | 0 | 0 | 0 | 0 |
-| אוריינות נתונים בחינוך | 0 | 0 | 0 | 0 | 0 |
-| אוריינות פיננסית | 1 | 1 | 0 | 0 | 0 |
-| אוריינות פיננסית ומתמטיקה | 0 | 0 | 0 | 0 | 0 |
-| אזרחות | 0 | 0 | 0 | 0 | 0 |
-| אלגברה | 0 | 0 | 0 | 0 | 0 |
-| אלגברה וגאומטריה | 0 | 0 | 0 | 0 | 0 |
-| אלגברה לינארית | 0 | 0 | 0 | 0 | 0 |
-| אלגוריתמים | 0 | 0 | 0 | 0 | 0 |
-| אמנות ועיצוב | 0 | 0 | 0 | 0 | 0 |
-| אמנות חזותית וגאומטריה | 2 | 0 | 0 | 2 | 0 |
-| אמנות, מוסיקה ותכנון במה | 0 | 0 | 0 | 0 | 0 |
-| אנגלית | 46 | 10 | 10 | 46 | 10 |
-| אנגלית והבנת הנקרא | 10 | 10 | 10 | 10 | 10 |
-| אסטרטגיה | 0 | 0 | 0 | 0 | 0 |
-| ביולוגיה | 1 | 0 | 0 | 1 | 0 |
-| גאוגרפיה | 15 | 0 | 0 | 15 | 0 |
-| גאוגרפיה וחקלאות | 0 | 0 | 0 | 0 | 0 |
-| גאוגרפיה וחשיבה כמותית | 0 | 0 | 0 | 0 | 0 |
-| גאוגרפיה וייצוג מרחבי | 1 | 0 | 0 | 1 | 0 |
-| גאוגרפיה ומתמטיקה | 3 | 0 | 0 | 3 | 0 |
-| גאוגרפיה וקריאת מפות | 8 | 0 | 0 | 8 | 0 |
-| גאומטריה | 9 | 0 | 1 | 7 | 1 |
-| גאומטריה אנליטית | 0 | 0 | 0 | 0 | 0 |
-| גאומטריה ומשחק | 0 | 0 | 0 | 0 | 0 |
-| הבעה וקריאה | 20 | 0 | 0 | 20 | 0 |
-| הוראה | 0 | 0 | 0 | 0 | 0 |
-| היסטוריה | 0 | 0 | 0 | 0 | 0 |
-| הכנה למבחנים | 0 | 0 | 0 | 0 | 0 |
-| הכנה לפסיכומטרי | 0 | 0 | 0 | 0 | 0 |
-| הסקה מילולית | 0 | 0 | 0 | 0 | 0 |
-| הסתברות | 0 | 0 | 0 | 0 | 0 |
-| הקשבה ומשחק בגן | 0 | 0 | 0 | 0 | 0 |
-| זיכרון חזותי ושפה בגן | 0 | 0 | 0 | 0 | 0 |
-| חדו״א | 0 | 0 | 0 | 0 | 0 |
-| חומרים ותכונותיהם | 0 | 0 | 0 | 0 | 0 |
-| חושים | 0 | 0 | 0 | 0 | 0 |
-| חינוך גופני | 0 | 0 | 0 | 0 | 0 |
-| חינוך פיננסי | 0 | 0 | 0 | 0 | 0 |
-| חיפוש בינארי | 0 | 0 | 0 | 0 | 0 |
-| חישוב ציונים | 0 | 0 | 0 | 0 | 0 |
-| חקר, יצירה ותנועה | 0 | 0 | 0 | 0 | 0 |
-| חשבון | 5 | 0 | 2 | 3 | 0 |
-| חשבון וקריאת נתונים | 2 | 0 | 0 | 2 | 0 |
-| חשיבה אלגוריתמית | 0 | 0 | 0 | 0 | 0 |
-| חשיבה הנדסית וקריאת מידע | 4 | 0 | 0 | 4 | 0 |
-| חשיבה חישובית | 0 | 0 | 0 | 0 | 0 |
-| חשיבה כמותית ואקדמית | 0 | 0 | 0 | 0 | 0 |
-| חשיבה מרחבית | 0 | 0 | 0 | 0 | 0 |
-| חשיבה מתמטית | 0 | 0 | 0 | 0 | 0 |
-| טריגונומטריה | 0 | 0 | 0 | 0 | 0 |
-| ייצוג מספרים | 0 | 0 | 0 | 0 | 0 |
-| יסודות המחשב | 1 | 0 | 0 | 1 | 0 |
-| יצירה והתבוננות | 0 | 0 | 0 | 0 | 0 |
-| יצירה וחגים | 0 | 0 | 0 | 0 | 0 |
-| כימיה | 0 | 0 | 0 | 0 | 0 |
-| כלכלה | 0 | 0 | 0 | 0 | 0 |
-| כלכלה וקבלת החלטות | 0 | 0 | 0 | 0 | 0 |
-| כסף | 0 | 0 | 0 | 0 | 0 |
-| כתיבה | 0 | 0 | 0 | 0 | 0 |
-| כתיבה אקדמית | 0 | 0 | 0 | 0 | 0 |
-| כתיבה ומחקר | 0 | 0 | 0 | 0 | 0 |
-| כתיבה וקריאה מחקרית | 0 | 0 | 0 | 0 | 0 |
-| כתיבת סיפור | 0 | 0 | 0 | 0 | 0 |
-| לוגיקה | 0 | 0 | 0 | 0 | 0 |
-| לוח שנה | 0 | 0 | 0 | 0 | 0 |
-| למידה עצמאית | 0 | 0 | 0 | 0 | 0 |
-| למידה רגשית | 0 | 0 | 0 | 0 | 0 |
-| מדידה | 5 | 0 | 0 | 5 | 0 |
-| מדע וחלל | 3 | 0 | 0 | 3 | 0 |
-| מדע ותצפית | 2 | 0 | 0 | 2 | 0 |
-| מדעי המחשב | 1 | 0 | 0 | 1 | 0 |
-| מדעי המחשב ואמנות | 0 | 0 | 0 | 0 | 0 |
-| מדעי המחשב וחשיבה אלגוריתמית | 0 | 0 | 0 | 0 | 0 |
-| מדעי המחשב ומדיה | 0 | 0 | 0 | 0 | 0 |
-| מדעי כדור הארץ | 2 | 0 | 0 | 2 | 0 |
-| מדעים | 26 | 0 | 0 | 26 | 0 |
-| מדעים והתנסות | 4 | 0 | 0 | 4 | 0 |
-| מדעים ומתמטיקה | 3 | 0 | 0 | 3 | 0 |
-| מדעים ונתונים | 0 | 0 | 0 | 0 | 0 |
-| מדעים וקריאת טבלה | 0 | 0 | 0 | 0 | 0 |
-| מודעות לצליל | 0 | 0 | 0 | 0 | 0 |
-| מוזיקה והאזנה | 0 | 0 | 0 | 0 | 0 |
-| מוזיקה ומתמטיקה | 0 | 0 | 0 | 0 | 0 |
-| מוזיקה וקצב | 2 | 0 | 0 | 2 | 0 |
-| מוזיקה ותנועה | 0 | 0 | 0 | 0 | 0 |
-| מוטוריקה עדינה | 0 | 0 | 0 | 0 | 0 |
-| מוכנות לקריאה | 0 | 0 | 0 | 0 | 0 |
-| מיומנויות למידה | 0 | 0 | 0 | 0 | 0 |
-| מיון | 0 | 0 | 0 | 0 | 0 |
-| מלאכה, תקשורת ומדידה | 0 | 0 | 0 | 0 | 0 |
-| מערכת צירים | 0 | 0 | 0 | 0 | 0 |
-| מפת משחק | 0 | 0 | 0 | 0 | 0 |
-| משוואות | 0 | 0 | 0 | 0 | 0 |
-| משחק וחקר חפצים | 0 | 0 | 0 | 0 | 0 |
-| משחק וחשיבה בגן | 0 | 0 | 0 | 0 | 0 |
-| משחק ותנועה | 0 | 0 | 0 | 0 | 0 |
-| משחק סמלי ושפה | 0 | 0 | 0 | 0 | 0 |
-| משחקי תנועה והקשבה | 0 | 0 | 0 | 0 | 0 |
-| מתמטיקה | 56 | 0 | 3 | 52 | 1 |
-| מתמטיקה בדידה | 0 | 0 | 0 | 0 | 0 |
-| מתמטיקה ולוחות שנה | 0 | 0 | 0 | 0 | 0 |
-| מתמטיקה ומדידה | 3 | 0 | 0 | 3 | 0 |
-| מתמטיקה וקריאה מדעית | 0 | 0 | 0 | 0 | 0 |
-| מתמטיקה לבגרות | 0 | 0 | 0 | 0 | 0 |
-| מתמטיקה שימושית | 0 | 0 | 0 | 0 | 0 |
-| ניהול פרויקטים וחשיבה כמותית | 0 | 0 | 0 | 0 | 0 |
-| ניווט | 0 | 0 | 0 | 0 | 0 |
-| סביבה אוריינית | 0 | 0 | 0 | 0 | 0 |
-| סדר פעולות | 0 | 0 | 0 | 0 | 0 |
-| סטודנטים | 0 | 0 | 0 | 0 | 0 |
-| סטטיסטיקה | 0 | 0 | 0 | 0 | 0 |
-| סטטיסטיקה וחינוך | 0 | 0 | 0 | 0 | 0 |
-| סטטיסטיקה וכלכלה | 0 | 0 | 0 | 0 | 0 |
-| סטטיסטיקה וקריאת נתונים | 0 | 0 | 0 | 0 | 0 |
-| סידור במרחב | 0 | 0 | 0 | 0 | 0 |
-| ספרות | 0 | 0 | 0 | 0 | 0 |
-| ספרות ותיאטרון | 0 | 0 | 0 | 0 | 0 |
-| עברית | 13 | 0 | 0 | 13 | 0 |
-| עברית ואוריינות | 0 | 0 | 0 | 0 | 0 |
-| עברית והבנת הנקרא | 3 | 0 | 0 | 3 | 0 |
-| עברית והבעה | 3 | 0 | 0 | 3 | 0 |
-| עברית וקריאה | 0 | 0 | 0 | 0 | 0 |
-| עיצוב ומדידה | 0 | 0 | 0 | 0 | 0 |
-| ערבית | 8 | 0 | 0 | 8 | 0 |
-| ערבית ותקשורת רב־לשונית | 8 | 0 | 0 | 8 | 0 |
-| ערבית ספרותית | 0 | 0 | 0 | 0 | 0 |
-| פיזיקה | 0 | 0 | 0 | 0 | 0 |
-| פיזיקה וייצוג נתונים | 0 | 0 | 0 | 0 | 0 |
-| פיזיקה ומודלים | 0 | 0 | 0 | 0 | 0 |
-| צורות וצבעים | 0 | 0 | 0 | 0 | 0 |
-| ציור ספירלות | 0 | 0 | 0 | 0 | 0 |
-| קבוצות | 0 | 0 | 0 | 0 | 0 |
-| קריאה אקדמית | 0 | 0 | 0 | 0 | 0 |
-| קריאה אקדמית ושיטות מחקר | 0 | 0 | 0 | 0 | 0 |
-| קריאה באנגלית | 10 | 10 | 10 | 10 | 10 |
-| קריאת מאמרים ותכנון מחקר | 0 | 0 | 0 | 0 | 0 |
-| ראייה מרחבית וגאומטריה | 3 | 0 | 0 | 3 | 0 |
-| שברים | 0 | 0 | 0 | 0 | 0 |
-| שיטות מחקר | 0 | 0 | 0 | 0 | 0 |
-| שיטות נומריות | 0 | 0 | 0 | 0 | 0 |
-| שפה | 0 | 0 | 0 | 0 | 0 |
-| שפה ומשחק בגן | 0 | 0 | 0 | 0 | 0 |
-| שפה וסיפור | 0 | 0 | 0 | 0 | 0 |
-| שפה, משחק ומיון | 0 | 0 | 0 | 0 | 0 |
-| תורת הגרפים | 0 | 0 | 0 | 0 | 0 |
-| תורת המספרים | 0 | 0 | 0 | 0 | 0 |
-| תכנון הוראה | 0 | 0 | 0 | 0 | 0 |
-| תכנון והסקה | 0 | 0 | 0 | 0 | 0 |
-| תכנון ורצף | 0 | 0 | 0 | 0 | 0 |
-| תכנון לימודים | 0 | 0 | 0 | 0 | 0 |
-| תכנון מהלכים | 0 | 0 | 0 | 0 | 0 |
-| תכנון פרויקט | 0 | 0 | 0 | 0 | 0 |
-| תכנות | 0 | 0 | 0 | 0 | 0 |
-| תנ״ך | 2 | 0 | 0 | 2 | 0 |
-| תנ״ך ולשון | 0 | 0 | 0 | 0 | 0 |
-| תנ״ך וספרות | 0 | 0 | 0 | 0 | 0 |
-| תנ״ך וקריאה צמודה | 2 | 0 | 0 | 2 | 0 |
-| תנועה ומנייה | 0 | 0 | 0 | 0 | 0 |
-| תנועה וקצב | 0 | 0 | 0 | 0 | 0 |
-
-
-### ז׳–ט׳
-
-| Subject | All levels | בסיס | ביניים | יישום | העמקה |
-| --- | --- | --- | --- | --- | --- |
-| All subjects | 401 | 10 | 12 | 397 | 12 |
-| אומנות | 0 | 0 | 0 | 0 | 0 |
-| אופטימיזציה | 0 | 0 | 0 | 0 | 0 |
-| אוריינות דיגיטלית | 1 | 0 | 0 | 1 | 0 |
-| אוריינות נתונים | 1 | 0 | 1 | 0 | 0 |
-| אוריינות נתונים בחינוך | 2 | 0 | 0 | 2 | 0 |
-| אוריינות פיננסית | 5 | 0 | 0 | 5 | 0 |
-| אוריינות פיננסית ומתמטיקה | 2 | 0 | 0 | 2 | 0 |
-| אזרחות | 0 | 0 | 0 | 0 | 0 |
-| אלגברה | 40 | 0 | 0 | 40 | 0 |
-| אלגברה וגאומטריה | 38 | 0 | 0 | 38 | 0 |
-| אלגברה לינארית | 0 | 0 | 0 | 0 | 0 |
-| אלגוריתמים | 0 | 0 | 0 | 0 | 0 |
-| אמנות ועיצוב | 2 | 0 | 0 | 2 | 0 |
-| אמנות חזותית וגאומטריה | 0 | 0 | 0 | 0 | 0 |
-| אמנות, מוסיקה ותכנון במה | 4 | 0 | 0 | 4 | 0 |
-| אנגלית | 33 | 10 | 10 | 33 | 10 |
-| אנגלית והבנת הנקרא | 23 | 10 | 10 | 23 | 10 |
-| אסטרטגיה | 0 | 0 | 0 | 0 | 0 |
-| ביולוגיה | 0 | 0 | 0 | 0 | 0 |
-| גאוגרפיה | 11 | 0 | 0 | 11 | 0 |
-| גאוגרפיה וחקלאות | 2 | 0 | 0 | 2 | 0 |
-| גאוגרפיה וחשיבה כמותית | 2 | 0 | 0 | 2 | 0 |
-| גאוגרפיה וייצוג מרחבי | 0 | 0 | 0 | 0 | 0 |
-| גאוגרפיה ומתמטיקה | 3 | 0 | 0 | 3 | 0 |
-| גאוגרפיה וקריאת מפות | 0 | 0 | 0 | 0 | 0 |
-| גאומטריה | 41 | 0 | 0 | 41 | 0 |
-| גאומטריה אנליטית | 0 | 0 | 0 | 0 | 0 |
-| גאומטריה ומשחק | 0 | 0 | 0 | 0 | 0 |
-| הבעה וקריאה | 0 | 0 | 0 | 0 | 0 |
-| הוראה | 0 | 0 | 0 | 0 | 0 |
-| היסטוריה | 1 | 0 | 0 | 1 | 0 |
-| הכנה למבחנים | 0 | 0 | 0 | 0 | 0 |
-| הכנה לפסיכומטרי | 0 | 0 | 0 | 0 | 0 |
-| הסקה מילולית | 0 | 0 | 0 | 0 | 0 |
-| הסתברות | 0 | 0 | 0 | 0 | 0 |
-| הקשבה ומשחק בגן | 0 | 0 | 0 | 0 | 0 |
-| זיכרון חזותי ושפה בגן | 0 | 0 | 0 | 0 | 0 |
-| חדו״א | 0 | 0 | 0 | 0 | 0 |
-| חומרים ותכונותיהם | 0 | 0 | 0 | 0 | 0 |
-| חושים | 0 | 0 | 0 | 0 | 0 |
-| חינוך גופני | 0 | 0 | 0 | 0 | 0 |
-| חינוך פיננסי | 2 | 0 | 0 | 2 | 0 |
-| חיפוש בינארי | 0 | 0 | 0 | 0 | 0 |
-| חישוב ציונים | 0 | 0 | 0 | 0 | 0 |
-| חקר, יצירה ותנועה | 0 | 0 | 0 | 0 | 0 |
-| חשבון | 0 | 0 | 0 | 0 | 0 |
-| חשבון וקריאת נתונים | 0 | 0 | 0 | 0 | 0 |
-| חשיבה אלגוריתמית | 3 | 0 | 0 | 3 | 0 |
-| חשיבה הנדסית וקריאת מידע | 0 | 0 | 0 | 0 | 0 |
-| חשיבה חישובית | 207 | 0 | 0 | 207 | 0 |
-| חשיבה כמותית ואקדמית | 0 | 0 | 0 | 0 | 0 |
-| חשיבה מרחבית | 0 | 0 | 0 | 0 | 0 |
-| חשיבה מתמטית | 0 | 0 | 0 | 0 | 0 |
-| טריגונומטריה | 0 | 0 | 0 | 0 | 0 |
-| ייצוג מספרים | 0 | 0 | 0 | 0 | 0 |
-| יסודות המחשב | 1 | 0 | 0 | 0 | 1 |
-| יצירה והתבוננות | 0 | 0 | 0 | 0 | 0 |
-| יצירה וחגים | 0 | 0 | 0 | 0 | 0 |
-| כימיה | 0 | 0 | 0 | 0 | 0 |
-| כלכלה | 4 | 0 | 0 | 4 | 0 |
-| כלכלה וקבלת החלטות | 4 | 0 | 0 | 4 | 0 |
-| כסף | 0 | 0 | 0 | 0 | 0 |
-| כתיבה | 0 | 0 | 0 | 0 | 0 |
-| כתיבה אקדמית | 0 | 0 | 0 | 0 | 0 |
-| כתיבה ומחקר | 0 | 0 | 0 | 0 | 0 |
-| כתיבה וקריאה מחקרית | 0 | 0 | 0 | 0 | 0 |
-| כתיבת סיפור | 0 | 0 | 0 | 0 | 0 |
-| לוגיקה | 0 | 0 | 0 | 0 | 0 |
-| לוח שנה | 0 | 0 | 0 | 0 | 0 |
-| למידה עצמאית | 0 | 0 | 0 | 0 | 0 |
-| למידה רגשית | 0 | 0 | 0 | 0 | 0 |
-| מדידה | 0 | 0 | 0 | 0 | 0 |
-| מדע וחלל | 0 | 0 | 0 | 0 | 0 |
-| מדע ותצפית | 0 | 0 | 0 | 0 | 0 |
-| מדעי המחשב | 30 | 0 | 0 | 29 | 1 |
-| מדעי המחשב ואמנות | 4 | 0 | 0 | 4 | 0 |
-| מדעי המחשב וחשיבה אלגוריתמית | 17 | 0 | 0 | 17 | 0 |
-| מדעי המחשב ומדיה | 0 | 0 | 0 | 0 | 0 |
-| מדעי כדור הארץ | 0 | 0 | 0 | 0 | 0 |
-| מדעים | 20 | 0 | 0 | 20 | 0 |
-| מדעים והתנסות | 0 | 0 | 0 | 0 | 0 |
-| מדעים ומתמטיקה | 3 | 0 | 0 | 3 | 0 |
-| מדעים ונתונים | 3 | 0 | 0 | 3 | 0 |
-| מדעים וקריאת טבלה | 2 | 0 | 0 | 2 | 0 |
-| מודעות לצליל | 0 | 0 | 0 | 0 | 0 |
-| מוזיקה והאזנה | 3 | 0 | 0 | 3 | 0 |
-| מוזיקה ומתמטיקה | 3 | 0 | 0 | 3 | 0 |
-| מוזיקה וקצב | 0 | 0 | 0 | 0 | 0 |
-| מוזיקה ותנועה | 0 | 0 | 0 | 0 | 0 |
-| מוטוריקה עדינה | 0 | 0 | 0 | 0 | 0 |
-| מוכנות לקריאה | 0 | 0 | 0 | 0 | 0 |
-| מיומנויות למידה | 0 | 0 | 0 | 0 | 0 |
-| מיון | 0 | 0 | 0 | 0 | 0 |
-| מלאכה, תקשורת ומדידה | 0 | 0 | 0 | 0 | 0 |
-| מערכת צירים | 0 | 0 | 0 | 0 | 0 |
-| מפת משחק | 0 | 0 | 0 | 0 | 0 |
-| משוואות | 0 | 0 | 0 | 0 | 0 |
-| משחק וחקר חפצים | 0 | 0 | 0 | 0 | 0 |
-| משחק וחשיבה בגן | 0 | 0 | 0 | 0 | 0 |
-| משחק ותנועה | 0 | 0 | 0 | 0 | 0 |
-| משחק סמלי ושפה | 0 | 0 | 0 | 0 | 0 |
-| משחקי תנועה והקשבה | 0 | 0 | 0 | 0 | 0 |
-| מתמטיקה | 63 | 0 | 0 | 63 | 0 |
-| מתמטיקה בדידה | 0 | 0 | 0 | 0 | 0 |
-| מתמטיקה ולוחות שנה | 3 | 0 | 0 | 3 | 0 |
-| מתמטיקה ומדידה | 0 | 0 | 0 | 0 | 0 |
-| מתמטיקה וקריאה מדעית | 0 | 0 | 0 | 0 | 0 |
-| מתמטיקה לבגרות | 0 | 0 | 0 | 0 | 0 |
-| מתמטיקה שימושית | 3 | 0 | 0 | 3 | 0 |
-| ניהול פרויקטים וחשיבה כמותית | 0 | 0 | 0 | 0 | 0 |
-| ניווט | 0 | 0 | 0 | 0 | 0 |
-| סביבה אוריינית | 0 | 0 | 0 | 0 | 0 |
-| סדר פעולות | 0 | 0 | 0 | 0 | 0 |
-| סטודנטים | 0 | 0 | 0 | 0 | 0 |
-| סטטיסטיקה | 1 | 0 | 0 | 0 | 1 |
-| סטטיסטיקה וחינוך | 0 | 0 | 0 | 0 | 0 |
-| סטטיסטיקה וכלכלה | 0 | 0 | 0 | 0 | 0 |
-| סטטיסטיקה וקריאת נתונים | 0 | 0 | 0 | 0 | 0 |
-| סידור במרחב | 0 | 0 | 0 | 0 | 0 |
-| ספרות | 5 | 0 | 0 | 5 | 0 |
-| ספרות ותיאטרון | 3 | 0 | 0 | 3 | 0 |
-| עברית | 2 | 0 | 1 | 1 | 0 |
-| עברית ואוריינות | 0 | 0 | 0 | 0 | 0 |
-| עברית והבנת הנקרא | 0 | 0 | 0 | 0 | 0 |
-| עברית והבעה | 0 | 0 | 0 | 0 | 0 |
-| עברית וקריאה | 0 | 0 | 0 | 0 | 0 |
-| עיצוב ומדידה | 0 | 0 | 0 | 0 | 0 |
-| ערבית | 6 | 0 | 0 | 6 | 0 |
-| ערבית ותקשורת רב־לשונית | 0 | 0 | 0 | 0 | 0 |
-| ערבית ספרותית | 3 | 0 | 0 | 3 | 0 |
-| פיזיקה | 12 | 0 | 0 | 12 | 0 |
-| פיזיקה וייצוג נתונים | 0 | 0 | 0 | 0 | 0 |
-| פיזיקה ומודלים | 0 | 0 | 0 | 0 | 0 |
-| צורות וצבעים | 0 | 0 | 0 | 0 | 0 |
-| ציור ספירלות | 0 | 0 | 0 | 0 | 0 |
-| קבוצות | 0 | 0 | 0 | 0 | 0 |
-| קריאה אקדמית | 0 | 0 | 0 | 0 | 0 |
-| קריאה אקדמית ושיטות מחקר | 0 | 0 | 0 | 0 | 0 |
-| קריאה באנגלית | 10 | 10 | 10 | 10 | 10 |
-| קריאת מאמרים ותכנון מחקר | 0 | 0 | 0 | 0 | 0 |
-| ראייה מרחבית וגאומטריה | 0 | 0 | 0 | 0 | 0 |
-| שברים | 0 | 0 | 0 | 0 | 0 |
-| שיטות מחקר | 0 | 0 | 0 | 0 | 0 |
-| שיטות נומריות | 0 | 0 | 0 | 0 | 0 |
-| שפה | 0 | 0 | 0 | 0 | 0 |
-| שפה ומשחק בגן | 0 | 0 | 0 | 0 | 0 |
-| שפה וסיפור | 0 | 0 | 0 | 0 | 0 |
-| שפה, משחק ומיון | 0 | 0 | 0 | 0 | 0 |
-| תורת הגרפים | 0 | 0 | 0 | 0 | 0 |
-| תורת המספרים | 0 | 0 | 0 | 0 | 0 |
-| תכנון הוראה | 0 | 0 | 0 | 0 | 0 |
-| תכנון והסקה | 0 | 0 | 0 | 0 | 0 |
-| תכנון ורצף | 0 | 0 | 0 | 0 | 0 |
-| תכנון לימודים | 0 | 0 | 0 | 0 | 0 |
-| תכנון מהלכים | 0 | 0 | 0 | 0 | 0 |
-| תכנון פרויקט | 0 | 0 | 0 | 0 | 0 |
-| תכנות | 0 | 0 | 0 | 0 | 0 |
-| תנ״ך | 7 | 0 | 0 | 7 | 0 |
-| תנ״ך ולשון | 2 | 0 | 0 | 2 | 0 |
-| תנ״ך וספרות | 2 | 0 | 0 | 2 | 0 |
-| תנ״ך וקריאה צמודה | 3 | 0 | 0 | 3 | 0 |
-| תנועה ומנייה | 0 | 0 | 0 | 0 | 0 |
-| תנועה וקצב | 0 | 0 | 0 | 0 | 0 |
-
-
-### י׳–י״ב
-
-| Subject | All levels | בסיס | ביניים | יישום | העמקה |
-| --- | --- | --- | --- | --- | --- |
-| All subjects | 312 | 10 | 11 | 311 | 10 |
-| אומנות | 0 | 0 | 0 | 0 | 0 |
-| אופטימיזציה | 0 | 0 | 0 | 0 | 0 |
-| אוריינות דיגיטלית | 0 | 0 | 0 | 0 | 0 |
-| אוריינות נתונים | 0 | 0 | 0 | 0 | 0 |
-| אוריינות נתונים בחינוך | 0 | 0 | 0 | 0 | 0 |
-| אוריינות פיננסית | 0 | 0 | 0 | 0 | 0 |
-| אוריינות פיננסית ומתמטיקה | 0 | 0 | 0 | 0 | 0 |
-| אזרחות | 2 | 0 | 0 | 2 | 0 |
-| אלגברה | 0 | 0 | 0 | 0 | 0 |
-| אלגברה וגאומטריה | 0 | 0 | 0 | 0 | 0 |
-| אלגברה לינארית | 0 | 0 | 0 | 0 | 0 |
-| אלגוריתמים | 0 | 0 | 0 | 0 | 0 |
-| אמנות ועיצוב | 0 | 0 | 0 | 0 | 0 |
-| אמנות חזותית וגאומטריה | 0 | 0 | 0 | 0 | 0 |
-| אמנות, מוסיקה ותכנון במה | 0 | 0 | 0 | 0 | 0 |
-| אנגלית | 10 | 10 | 10 | 10 | 10 |
-| אנגלית והבנת הנקרא | 10 | 10 | 10 | 10 | 10 |
-| אסטרטגיה | 0 | 0 | 0 | 0 | 0 |
-| ביולוגיה | 0 | 0 | 0 | 0 | 0 |
-| גאוגרפיה | 0 | 0 | 0 | 0 | 0 |
-| גאוגרפיה וחקלאות | 0 | 0 | 0 | 0 | 0 |
-| גאוגרפיה וחשיבה כמותית | 0 | 0 | 0 | 0 | 0 |
-| גאוגרפיה וייצוג מרחבי | 0 | 0 | 0 | 0 | 0 |
-| גאוגרפיה ומתמטיקה | 0 | 0 | 0 | 0 | 0 |
-| גאוגרפיה וקריאת מפות | 0 | 0 | 0 | 0 | 0 |
-| גאומטריה | 0 | 0 | 0 | 0 | 0 |
-| גאומטריה אנליטית | 0 | 0 | 0 | 0 | 0 |
-| גאומטריה ומשחק | 0 | 0 | 0 | 0 | 0 |
-| הבעה וקריאה | 0 | 0 | 0 | 0 | 0 |
-| הוראה | 0 | 0 | 0 | 0 | 0 |
-| היסטוריה | 2 | 0 | 0 | 2 | 0 |
-| הכנה למבחנים | 0 | 0 | 0 | 0 | 0 |
-| הכנה לפסיכומטרי | 2 | 0 | 0 | 2 | 0 |
-| הסקה מילולית | 0 | 0 | 0 | 0 | 0 |
-| הסתברות | 0 | 0 | 0 | 0 | 0 |
-| הקשבה ומשחק בגן | 0 | 0 | 0 | 0 | 0 |
-| זיכרון חזותי ושפה בגן | 0 | 0 | 0 | 0 | 0 |
-| חדו״א | 0 | 0 | 0 | 0 | 0 |
-| חומרים ותכונותיהם | 0 | 0 | 0 | 0 | 0 |
-| חושים | 0 | 0 | 0 | 0 | 0 |
-| חינוך גופני | 0 | 0 | 0 | 0 | 0 |
-| חינוך פיננסי | 0 | 0 | 0 | 0 | 0 |
-| חיפוש בינארי | 0 | 0 | 0 | 0 | 0 |
-| חישוב ציונים | 0 | 0 | 0 | 0 | 0 |
-| חקר, יצירה ותנועה | 0 | 0 | 0 | 0 | 0 |
-| חשבון | 0 | 0 | 0 | 0 | 0 |
-| חשבון וקריאת נתונים | 0 | 0 | 0 | 0 | 0 |
-| חשיבה אלגוריתמית | 0 | 0 | 0 | 0 | 0 |
-| חשיבה הנדסית וקריאת מידע | 0 | 0 | 0 | 0 | 0 |
-| חשיבה חישובית | 207 | 0 | 0 | 207 | 0 |
-| חשיבה כמותית ואקדמית | 0 | 0 | 0 | 0 | 0 |
-| חשיבה מרחבית | 0 | 0 | 0 | 0 | 0 |
-| חשיבה מתמטית | 0 | 0 | 0 | 0 | 0 |
-| טריגונומטריה | 0 | 0 | 0 | 0 | 0 |
-| ייצוג מספרים | 0 | 0 | 0 | 0 | 0 |
-| יסודות המחשב | 0 | 0 | 0 | 0 | 0 |
-| יצירה והתבוננות | 0 | 0 | 0 | 0 | 0 |
-| יצירה וחגים | 0 | 0 | 0 | 0 | 0 |
-| כימיה | 0 | 0 | 0 | 0 | 0 |
-| כלכלה | 4 | 0 | 0 | 4 | 0 |
-| כלכלה וקבלת החלטות | 0 | 0 | 0 | 0 | 0 |
-| כסף | 0 | 0 | 0 | 0 | 0 |
-| כתיבה | 0 | 0 | 0 | 0 | 0 |
-| כתיבה אקדמית | 0 | 0 | 0 | 0 | 0 |
-| כתיבה ומחקר | 0 | 0 | 0 | 0 | 0 |
-| כתיבה וקריאה מחקרית | 0 | 0 | 0 | 0 | 0 |
-| כתיבת סיפור | 0 | 0 | 0 | 0 | 0 |
-| לוגיקה | 0 | 0 | 0 | 0 | 0 |
-| לוח שנה | 0 | 0 | 0 | 0 | 0 |
-| למידה עצמאית | 0 | 0 | 0 | 0 | 0 |
-| למידה רגשית | 0 | 0 | 0 | 0 | 0 |
-| מדידה | 0 | 0 | 0 | 0 | 0 |
-| מדע וחלל | 0 | 0 | 0 | 0 | 0 |
-| מדע ותצפית | 0 | 0 | 0 | 0 | 0 |
-| מדעי המחשב | 8 | 0 | 0 | 8 | 0 |
-| מדעי המחשב ואמנות | 0 | 0 | 0 | 0 | 0 |
-| מדעי המחשב וחשיבה אלגוריתמית | 0 | 0 | 0 | 0 | 0 |
-| מדעי המחשב ומדיה | 4 | 0 | 0 | 4 | 0 |
-| מדעי כדור הארץ | 0 | 0 | 0 | 0 | 0 |
-| מדעים | 18 | 0 | 0 | 18 | 0 |
-| מדעים והתנסות | 0 | 0 | 0 | 0 | 0 |
-| מדעים ומתמטיקה | 0 | 0 | 0 | 0 | 0 |
-| מדעים ונתונים | 0 | 0 | 0 | 0 | 0 |
-| מדעים וקריאת טבלה | 0 | 0 | 0 | 0 | 0 |
-| מודעות לצליל | 0 | 0 | 0 | 0 | 0 |
-| מוזיקה והאזנה | 0 | 0 | 0 | 0 | 0 |
-| מוזיקה ומתמטיקה | 0 | 0 | 0 | 0 | 0 |
-| מוזיקה וקצב | 0 | 0 | 0 | 0 | 0 |
-| מוזיקה ותנועה | 0 | 0 | 0 | 0 | 0 |
-| מוטוריקה עדינה | 0 | 0 | 0 | 0 | 0 |
-| מוכנות לקריאה | 0 | 0 | 0 | 0 | 0 |
-| מיומנויות למידה | 0 | 0 | 0 | 0 | 0 |
-| מיון | 0 | 0 | 0 | 0 | 0 |
-| מלאכה, תקשורת ומדידה | 0 | 0 | 0 | 0 | 0 |
-| מערכת צירים | 0 | 0 | 0 | 0 | 0 |
-| מפת משחק | 0 | 0 | 0 | 0 | 0 |
-| משוואות | 0 | 0 | 0 | 0 | 0 |
-| משחק וחקר חפצים | 0 | 0 | 0 | 0 | 0 |
-| משחק וחשיבה בגן | 0 | 0 | 0 | 0 | 0 |
-| משחק ותנועה | 0 | 0 | 0 | 0 | 0 |
-| משחק סמלי ושפה | 0 | 0 | 0 | 0 | 0 |
-| משחקי תנועה והקשבה | 0 | 0 | 0 | 0 | 0 |
-| מתמטיקה | 41 | 0 | 0 | 41 | 0 |
-| מתמטיקה בדידה | 12 | 0 | 0 | 12 | 0 |
-| מתמטיקה ולוחות שנה | 0 | 0 | 0 | 0 | 0 |
-| מתמטיקה ומדידה | 0 | 0 | 0 | 0 | 0 |
-| מתמטיקה וקריאה מדעית | 1 | 0 | 0 | 1 | 0 |
-| מתמטיקה לבגרות | 24 | 0 | 0 | 24 | 0 |
-| מתמטיקה שימושית | 0 | 0 | 0 | 0 | 0 |
-| ניהול פרויקטים וחשיבה כמותית | 0 | 0 | 0 | 0 | 0 |
-| ניווט | 0 | 0 | 0 | 0 | 0 |
-| סביבה אוריינית | 0 | 0 | 0 | 0 | 0 |
-| סדר פעולות | 0 | 0 | 0 | 0 | 0 |
-| סטודנטים | 0 | 0 | 0 | 0 | 0 |
-| סטטיסטיקה | 13 | 0 | 1 | 12 | 0 |
-| סטטיסטיקה וחינוך | 3 | 0 | 0 | 3 | 0 |
-| סטטיסטיקה וכלכלה | 2 | 0 | 0 | 2 | 0 |
-| סטטיסטיקה וקריאת נתונים | 0 | 0 | 0 | 0 | 0 |
-| סידור במרחב | 0 | 0 | 0 | 0 | 0 |
-| ספרות | 4 | 0 | 0 | 4 | 0 |
-| ספרות ותיאטרון | 2 | 0 | 0 | 2 | 0 |
-| עברית | 0 | 0 | 0 | 0 | 0 |
-| עברית ואוריינות | 0 | 0 | 0 | 0 | 0 |
-| עברית והבנת הנקרא | 0 | 0 | 0 | 0 | 0 |
-| עברית והבעה | 0 | 0 | 0 | 0 | 0 |
-| עברית וקריאה | 0 | 0 | 0 | 0 | 0 |
-| עיצוב ומדידה | 0 | 0 | 0 | 0 | 0 |
-| ערבית | 0 | 0 | 0 | 0 | 0 |
-| ערבית ותקשורת רב־לשונית | 0 | 0 | 0 | 0 | 0 |
-| ערבית ספרותית | 0 | 0 | 0 | 0 | 0 |
-| פיזיקה | 18 | 0 | 0 | 18 | 0 |
-| פיזיקה וייצוג נתונים | 3 | 0 | 0 | 3 | 0 |
-| פיזיקה ומודלים | 4 | 0 | 0 | 4 | 0 |
-| צורות וצבעים | 0 | 0 | 0 | 0 | 0 |
-| ציור ספירלות | 0 | 0 | 0 | 0 | 0 |
-| קבוצות | 0 | 0 | 0 | 0 | 0 |
-| קריאה אקדמית | 0 | 0 | 0 | 0 | 0 |
-| קריאה אקדמית ושיטות מחקר | 0 | 0 | 0 | 0 | 0 |
-| קריאה באנגלית | 10 | 10 | 10 | 10 | 10 |
-| קריאת מאמרים ותכנון מחקר | 0 | 0 | 0 | 0 | 0 |
-| ראייה מרחבית וגאומטריה | 0 | 0 | 0 | 0 | 0 |
-| שברים | 0 | 0 | 0 | 0 | 0 |
-| שיטות מחקר | 3 | 0 | 0 | 3 | 0 |
-| שיטות נומריות | 0 | 0 | 0 | 0 | 0 |
-| שפה | 0 | 0 | 0 | 0 | 0 |
-| שפה ומשחק בגן | 0 | 0 | 0 | 0 | 0 |
-| שפה וסיפור | 0 | 0 | 0 | 0 | 0 |
-| שפה, משחק ומיון | 0 | 0 | 0 | 0 | 0 |
-| תורת הגרפים | 0 | 0 | 0 | 0 | 0 |
-| תורת המספרים | 0 | 0 | 0 | 0 | 0 |
-| תכנון הוראה | 0 | 0 | 0 | 0 | 0 |
-| תכנון והסקה | 0 | 0 | 0 | 0 | 0 |
-| תכנון ורצף | 0 | 0 | 0 | 0 | 0 |
-| תכנון לימודים | 0 | 0 | 0 | 0 | 0 |
-| תכנון מהלכים | 0 | 0 | 0 | 0 | 0 |
-| תכנון פרויקט | 0 | 0 | 0 | 0 | 0 |
-| תכנות | 0 | 0 | 0 | 0 | 0 |
-| תנ״ך | 0 | 0 | 0 | 0 | 0 |
-| תנ״ך ולשון | 0 | 0 | 0 | 0 | 0 |
-| תנ״ך וספרות | 0 | 0 | 0 | 0 | 0 |
-| תנ״ך וקריאה צמודה | 0 | 0 | 0 | 0 | 0 |
-| תנועה ומנייה | 0 | 0 | 0 | 0 | 0 |
-| תנועה וקצב | 0 | 0 | 0 | 0 | 0 |
-
 
 ### אקדמיה
 
 | Subject | All levels | בסיס | ביניים | יישום | העמקה |
 | --- | --- | --- | --- | --- | --- |
-| All subjects | 116 | 30 | 30 | 116 | 30 |
-| אומנות | 0 | 0 | 0 | 0 | 0 |
-| אופטימיזציה | 0 | 0 | 0 | 0 | 0 |
-| אוריינות דיגיטלית | 0 | 0 | 0 | 0 | 0 |
-| אוריינות נתונים | 0 | 0 | 0 | 0 | 0 |
-| אוריינות נתונים בחינוך | 0 | 0 | 0 | 0 | 0 |
-| אוריינות פיננסית | 0 | 0 | 0 | 0 | 0 |
-| אוריינות פיננסית ומתמטיקה | 0 | 0 | 0 | 0 | 0 |
-| אזרחות | 0 | 0 | 0 | 0 | 0 |
 | אלגברה | 12 | 10 | 10 | 12 | 10 |
-| אלגברה וגאומטריה | 0 | 0 | 0 | 0 | 0 |
 | אלגברה לינארית | 12 | 10 | 10 | 12 | 10 |
 | אלגוריתמים | 10 | 10 | 10 | 10 | 10 |
-| אמנות ועיצוב | 0 | 0 | 0 | 0 | 0 |
-| אמנות חזותית וגאומטריה | 0 | 0 | 0 | 0 | 0 |
-| אמנות, מוסיקה ותכנון במה | 0 | 0 | 0 | 0 | 0 |
-| אנגלית | 10 | 10 | 10 | 10 | 10 |
-| אנגלית והבנת הנקרא | 10 | 10 | 10 | 10 | 10 |
-| אסטרטגיה | 0 | 0 | 0 | 0 | 0 |
-| ביולוגיה | 0 | 0 | 0 | 0 | 0 |
-| גאוגרפיה | 0 | 0 | 0 | 0 | 0 |
-| גאוגרפיה וחקלאות | 0 | 0 | 0 | 0 | 0 |
-| גאוגרפיה וחשיבה כמותית | 0 | 0 | 0 | 0 | 0 |
-| גאוגרפיה וייצוג מרחבי | 0 | 0 | 0 | 0 | 0 |
-| גאוגרפיה ומתמטיקה | 0 | 0 | 0 | 0 | 0 |
-| גאוגרפיה וקריאת מפות | 0 | 0 | 0 | 0 | 0 |
-| גאומטריה | 0 | 0 | 0 | 0 | 0 |
-| גאומטריה אנליטית | 0 | 0 | 0 | 0 | 0 |
-| גאומטריה ומשחק | 0 | 0 | 0 | 0 | 0 |
-| הבעה וקריאה | 0 | 0 | 0 | 0 | 0 |
-| הוראה | 0 | 0 | 0 | 0 | 0 |
-| היסטוריה | 0 | 0 | 0 | 0 | 0 |
-| הכנה למבחנים | 0 | 0 | 0 | 0 | 0 |
-| הכנה לפסיכומטרי | 0 | 0 | 0 | 0 | 0 |
-| הסקה מילולית | 0 | 0 | 0 | 0 | 0 |
-| הסתברות | 0 | 0 | 0 | 0 | 0 |
-| הקשבה ומשחק בגן | 0 | 0 | 0 | 0 | 0 |
-| זיכרון חזותי ושפה בגן | 0 | 0 | 0 | 0 | 0 |
 | חדו״א | 3 | 0 | 0 | 3 | 0 |
-| חומרים ותכונותיהם | 0 | 0 | 0 | 0 | 0 |
-| חושים | 0 | 0 | 0 | 0 | 0 |
-| חינוך גופני | 0 | 0 | 0 | 0 | 0 |
-| חינוך פיננסי | 0 | 0 | 0 | 0 | 0 |
 | חיפוש בינארי | 10 | 10 | 10 | 10 | 10 |
 | חישוב ציונים | 3 | 0 | 0 | 3 | 0 |
-| חקר, יצירה ותנועה | 0 | 0 | 0 | 0 | 0 |
-| חשבון | 0 | 0 | 0 | 0 | 0 |
-| חשבון וקריאת נתונים | 0 | 0 | 0 | 0 | 0 |
-| חשיבה אלגוריתמית | 0 | 0 | 0 | 0 | 0 |
-| חשיבה הנדסית וקריאת מידע | 0 | 0 | 0 | 0 | 0 |
-| חשיבה חישובית | 0 | 0 | 0 | 0 | 0 |
 | חשיבה כמותית ואקדמית | 25 | 0 | 0 | 25 | 0 |
-| חשיבה מרחבית | 0 | 0 | 0 | 0 | 0 |
-| חשיבה מתמטית | 0 | 0 | 0 | 0 | 0 |
-| טריגונומטריה | 0 | 0 | 0 | 0 | 0 |
-| ייצוג מספרים | 0 | 0 | 0 | 0 | 0 |
-| יסודות המחשב | 0 | 0 | 0 | 0 | 0 |
-| יצירה והתבוננות | 0 | 0 | 0 | 0 | 0 |
-| יצירה וחגים | 0 | 0 | 0 | 0 | 0 |
-| כימיה | 0 | 0 | 0 | 0 | 0 |
 | כלכלה | 0 | 0 | 0 | 0 | 0 |
-| כלכלה וקבלת החלטות | 0 | 0 | 0 | 0 | 0 |
-| כסף | 0 | 0 | 0 | 0 | 0 |
-| כתיבה | 0 | 0 | 0 | 0 | 0 |
 | כתיבה אקדמית | 3 | 0 | 0 | 3 | 0 |
 | כתיבה ומחקר | 4 | 0 | 0 | 4 | 0 |
 | כתיבה וקריאה מחקרית | 5 | 0 | 0 | 5 | 0 |
-| כתיבת סיפור | 0 | 0 | 0 | 0 | 0 |
-| לוגיקה | 0 | 0 | 0 | 0 | 0 |
-| לוח שנה | 0 | 0 | 0 | 0 | 0 |
-| למידה עצמאית | 0 | 0 | 0 | 0 | 0 |
-| למידה רגשית | 0 | 0 | 0 | 0 | 0 |
-| מדידה | 0 | 0 | 0 | 0 | 0 |
-| מדע וחלל | 0 | 0 | 0 | 0 | 0 |
-| מדע ותצפית | 0 | 0 | 0 | 0 | 0 |
 | מדעי המחשב | 10 | 10 | 10 | 10 | 10 |
-| מדעי המחשב ואמנות | 0 | 0 | 0 | 0 | 0 |
-| מדעי המחשב וחשיבה אלגוריתמית | 0 | 0 | 0 | 0 | 0 |
-| מדעי המחשב ומדיה | 0 | 0 | 0 | 0 | 0 |
-| מדעי כדור הארץ | 0 | 0 | 0 | 0 | 0 |
-| מדעים | 0 | 0 | 0 | 0 | 0 |
-| מדעים והתנסות | 0 | 0 | 0 | 0 | 0 |
-| מדעים ומתמטיקה | 0 | 0 | 0 | 0 | 0 |
-| מדעים ונתונים | 0 | 0 | 0 | 0 | 0 |
-| מדעים וקריאת טבלה | 0 | 0 | 0 | 0 | 0 |
-| מודעות לצליל | 0 | 0 | 0 | 0 | 0 |
-| מוזיקה והאזנה | 0 | 0 | 0 | 0 | 0 |
-| מוזיקה ומתמטיקה | 0 | 0 | 0 | 0 | 0 |
-| מוזיקה וקצב | 0 | 0 | 0 | 0 | 0 |
-| מוזיקה ותנועה | 0 | 0 | 0 | 0 | 0 |
-| מוטוריקה עדינה | 0 | 0 | 0 | 0 | 0 |
-| מוכנות לקריאה | 0 | 0 | 0 | 0 | 0 |
 | מיומנויות למידה | 2 | 0 | 0 | 2 | 0 |
-| מיון | 0 | 0 | 0 | 0 | 0 |
-| מלאכה, תקשורת ומדידה | 0 | 0 | 0 | 0 | 0 |
-| מערכת צירים | 0 | 0 | 0 | 0 | 0 |
-| מפת משחק | 0 | 0 | 0 | 0 | 0 |
-| משוואות | 0 | 0 | 0 | 0 | 0 |
-| משחק וחקר חפצים | 0 | 0 | 0 | 0 | 0 |
-| משחק וחשיבה בגן | 0 | 0 | 0 | 0 | 0 |
-| משחק ותנועה | 0 | 0 | 0 | 0 | 0 |
-| משחק סמלי ושפה | 0 | 0 | 0 | 0 | 0 |
-| משחקי תנועה והקשבה | 0 | 0 | 0 | 0 | 0 |
 | מתמטיקה | 17 | 10 | 10 | 17 | 10 |
-| מתמטיקה בדידה | 0 | 0 | 0 | 0 | 0 |
-| מתמטיקה ולוחות שנה | 0 | 0 | 0 | 0 | 0 |
-| מתמטיקה ומדידה | 0 | 0 | 0 | 0 | 0 |
-| מתמטיקה וקריאה מדעית | 0 | 0 | 0 | 0 | 0 |
-| מתמטיקה לבגרות | 0 | 0 | 0 | 0 | 0 |
-| מתמטיקה שימושית | 0 | 0 | 0 | 0 | 0 |
 | ניהול פרויקטים וחשיבה כמותית | 3 | 0 | 0 | 3 | 0 |
-| ניווט | 0 | 0 | 0 | 0 | 0 |
-| סביבה אוריינית | 0 | 0 | 0 | 0 | 0 |
-| סדר פעולות | 0 | 0 | 0 | 0 | 0 |
-| סטודנטים | 0 | 0 | 0 | 0 | 0 |
-| סטטיסטיקה | 11 | 0 | 0 | 11 | 0 |
-| סטטיסטיקה וחינוך | 0 | 0 | 0 | 0 | 0 |
-| סטטיסטיקה וכלכלה | 0 | 0 | 0 | 0 | 0 |
+| סטטיסטיקה | 13 | 2 | 2 | 13 | 2 |
 | סטטיסטיקה וקריאת נתונים | 2 | 0 | 0 | 2 | 0 |
-| סידור במרחב | 0 | 0 | 0 | 0 | 0 |
-| ספרות | 0 | 0 | 0 | 0 | 0 |
-| ספרות ותיאטרון | 0 | 0 | 0 | 0 | 0 |
-| עברית | 0 | 0 | 0 | 0 | 0 |
-| עברית ואוריינות | 0 | 0 | 0 | 0 | 0 |
-| עברית והבנת הנקרא | 0 | 0 | 0 | 0 | 0 |
-| עברית והבעה | 0 | 0 | 0 | 0 | 0 |
-| עברית וקריאה | 0 | 0 | 0 | 0 | 0 |
-| עיצוב ומדידה | 0 | 0 | 0 | 0 | 0 |
-| ערבית | 0 | 0 | 0 | 0 | 0 |
-| ערבית ותקשורת רב־לשונית | 0 | 0 | 0 | 0 | 0 |
-| ערבית ספרותית | 0 | 0 | 0 | 0 | 0 |
-| פיזיקה | 0 | 0 | 0 | 0 | 0 |
-| פיזיקה וייצוג נתונים | 0 | 0 | 0 | 0 | 0 |
-| פיזיקה ומודלים | 0 | 0 | 0 | 0 | 0 |
-| צורות וצבעים | 0 | 0 | 0 | 0 | 0 |
-| ציור ספירלות | 0 | 0 | 0 | 0 | 0 |
-| קבוצות | 0 | 0 | 0 | 0 | 0 |
 | קריאה אקדמית | 2 | 0 | 0 | 2 | 0 |
 | קריאה אקדמית ושיטות מחקר | 16 | 0 | 0 | 16 | 0 |
-| קריאה באנגלית | 10 | 10 | 10 | 10 | 10 |
 | קריאת מאמרים ותכנון מחקר | 5 | 0 | 0 | 5 | 0 |
-| ראייה מרחבית וגאומטריה | 0 | 0 | 0 | 0 | 0 |
-| שברים | 0 | 0 | 0 | 0 | 0 |
-| שיטות מחקר | 21 | 0 | 0 | 21 | 0 |
-| שיטות נומריות | 0 | 0 | 0 | 0 | 0 |
-| שפה | 0 | 0 | 0 | 0 | 0 |
-| שפה ומשחק בגן | 0 | 0 | 0 | 0 | 0 |
-| שפה וסיפור | 0 | 0 | 0 | 0 | 0 |
-| שפה, משחק ומיון | 0 | 0 | 0 | 0 | 0 |
-| תורת הגרפים | 0 | 0 | 0 | 0 | 0 |
-| תורת המספרים | 0 | 0 | 0 | 0 | 0 |
-| תכנון הוראה | 0 | 0 | 0 | 0 | 0 |
-| תכנון והסקה | 0 | 0 | 0 | 0 | 0 |
-| תכנון ורצף | 0 | 0 | 0 | 0 | 0 |
-| תכנון לימודים | 0 | 0 | 0 | 0 | 0 |
-| תכנון מהלכים | 0 | 0 | 0 | 0 | 0 |
-| תכנון פרויקט | 0 | 0 | 0 | 0 | 0 |
-| תכנות | 0 | 0 | 0 | 0 | 0 |
-| תנ״ך | 0 | 0 | 0 | 0 | 0 |
-| תנ״ך ולשון | 0 | 0 | 0 | 0 | 0 |
-| תנ״ך וספרות | 0 | 0 | 0 | 0 | 0 |
-| תנ״ך וקריאה צמודה | 0 | 0 | 0 | 0 | 0 |
-| תנועה ומנייה | 0 | 0 | 0 | 0 | 0 |
-| תנועה וקצב | 0 | 0 | 0 | 0 | 0 |
-
-
-### גן
-
-| Subject | All levels | בסיס | ביניים | יישום | העמקה |
-| --- | --- | --- | --- | --- | --- |
-| All subjects | 221 | 81 | 80 | 220 | 80 |
-| אומנות | 1 | 0 | 0 | 1 | 0 |
-| אופטימיזציה | 0 | 0 | 0 | 0 | 0 |
-| אוריינות דיגיטלית | 0 | 0 | 0 | 0 | 0 |
-| אוריינות נתונים | 0 | 0 | 0 | 0 | 0 |
-| אוריינות נתונים בחינוך | 0 | 0 | 0 | 0 | 0 |
-| אוריינות פיננסית | 0 | 0 | 0 | 0 | 0 |
-| אוריינות פיננסית ומתמטיקה | 0 | 0 | 0 | 0 | 0 |
-| אזרחות | 0 | 0 | 0 | 0 | 0 |
-| אלגברה | 0 | 0 | 0 | 0 | 0 |
-| אלגברה וגאומטריה | 0 | 0 | 0 | 0 | 0 |
-| אלגברה לינארית | 0 | 0 | 0 | 0 | 0 |
-| אלגוריתמים | 0 | 0 | 0 | 0 | 0 |
-| אמנות ועיצוב | 0 | 0 | 0 | 0 | 0 |
-| אמנות חזותית וגאומטריה | 0 | 0 | 0 | 0 | 0 |
-| אמנות, מוסיקה ותכנון במה | 0 | 0 | 0 | 0 | 0 |
-| אנגלית | 40 | 40 | 40 | 40 | 40 |
-| אנגלית והבנת הנקרא | 10 | 10 | 10 | 10 | 10 |
-| אסטרטגיה | 0 | 0 | 0 | 0 | 0 |
-| ביולוגיה | 0 | 0 | 0 | 0 | 0 |
-| גאוגרפיה | 0 | 0 | 0 | 0 | 0 |
-| גאוגרפיה וחקלאות | 0 | 0 | 0 | 0 | 0 |
-| גאוגרפיה וחשיבה כמותית | 0 | 0 | 0 | 0 | 0 |
-| גאוגרפיה וייצוג מרחבי | 0 | 0 | 0 | 0 | 0 |
-| גאוגרפיה ומתמטיקה | 0 | 0 | 0 | 0 | 0 |
-| גאוגרפיה וקריאת מפות | 0 | 0 | 0 | 0 | 0 |
-| גאומטריה | 3 | 0 | 0 | 3 | 0 |
-| גאומטריה אנליטית | 0 | 0 | 0 | 0 | 0 |
-| גאומטריה ומשחק | 3 | 0 | 0 | 3 | 0 |
-| הבעה וקריאה | 0 | 0 | 0 | 0 | 0 |
-| הוראה | 0 | 0 | 0 | 0 | 0 |
-| היסטוריה | 0 | 0 | 0 | 0 | 0 |
-| הכנה למבחנים | 0 | 0 | 0 | 0 | 0 |
-| הכנה לפסיכומטרי | 0 | 0 | 0 | 0 | 0 |
-| הסקה מילולית | 0 | 0 | 0 | 0 | 0 |
-| הסתברות | 0 | 0 | 0 | 0 | 0 |
-| הקשבה ומשחק בגן | 3 | 0 | 0 | 3 | 0 |
-| זיכרון חזותי ושפה בגן | 0 | 0 | 0 | 0 | 0 |
-| חדו״א | 0 | 0 | 0 | 0 | 0 |
-| חומרים ותכונותיהם | 3 | 0 | 0 | 3 | 0 |
-| חושים | 0 | 0 | 0 | 0 | 0 |
-| חינוך גופני | 1 | 0 | 0 | 1 | 0 |
-| חינוך פיננסי | 0 | 0 | 0 | 0 | 0 |
-| חיפוש בינארי | 0 | 0 | 0 | 0 | 0 |
-| חישוב ציונים | 0 | 0 | 0 | 0 | 0 |
-| חקר, יצירה ותנועה | 6 | 0 | 0 | 6 | 0 |
-| חשבון | 0 | 0 | 0 | 0 | 0 |
-| חשבון וקריאת נתונים | 0 | 0 | 0 | 0 | 0 |
-| חשיבה אלגוריתמית | 0 | 0 | 0 | 0 | 0 |
-| חשיבה הנדסית וקריאת מידע | 0 | 0 | 0 | 0 | 0 |
-| חשיבה חישובית | 0 | 0 | 0 | 0 | 0 |
-| חשיבה כמותית ואקדמית | 0 | 0 | 0 | 0 | 0 |
-| חשיבה מרחבית | 0 | 0 | 0 | 0 | 0 |
-| חשיבה מתמטית | 6 | 0 | 0 | 6 | 0 |
-| טריגונומטריה | 0 | 0 | 0 | 0 | 0 |
-| ייצוג מספרים | 0 | 0 | 0 | 0 | 0 |
-| יסודות המחשב | 0 | 0 | 0 | 0 | 0 |
-| יצירה והתבוננות | 4 | 0 | 0 | 4 | 0 |
-| יצירה וחגים | 0 | 0 | 0 | 0 | 0 |
-| כימיה | 0 | 0 | 0 | 0 | 0 |
-| כלכלה | 0 | 0 | 0 | 0 | 0 |
-| כלכלה וקבלת החלטות | 0 | 0 | 0 | 0 | 0 |
-| כסף | 1 | 0 | 0 | 1 | 0 |
-| כתיבה | 1 | 0 | 0 | 1 | 0 |
-| כתיבה אקדמית | 0 | 0 | 0 | 0 | 0 |
-| כתיבה ומחקר | 0 | 0 | 0 | 0 | 0 |
-| כתיבה וקריאה מחקרית | 0 | 0 | 0 | 0 | 0 |
-| כתיבת סיפור | 3 | 0 | 0 | 3 | 0 |
-| לוגיקה | 0 | 0 | 0 | 0 | 0 |
-| לוח שנה | 0 | 0 | 0 | 0 | 0 |
-| למידה עצמאית | 0 | 0 | 0 | 0 | 0 |
-| למידה רגשית | 3 | 1 | 0 | 2 | 0 |
-| מדידה | 0 | 0 | 0 | 0 | 0 |
-| מדע וחלל | 0 | 0 | 0 | 0 | 0 |
-| מדע ותצפית | 0 | 0 | 0 | 0 | 0 |
-| מדעי המחשב | 0 | 0 | 0 | 0 | 0 |
-| מדעי המחשב ואמנות | 0 | 0 | 0 | 0 | 0 |
-| מדעי המחשב וחשיבה אלגוריתמית | 0 | 0 | 0 | 0 | 0 |
-| מדעי המחשב ומדיה | 0 | 0 | 0 | 0 | 0 |
-| מדעי כדור הארץ | 0 | 0 | 0 | 0 | 0 |
-| מדעים | 4 | 0 | 0 | 4 | 0 |
-| מדעים והתנסות | 0 | 0 | 0 | 0 | 0 |
-| מדעים ומתמטיקה | 0 | 0 | 0 | 0 | 0 |
-| מדעים ונתונים | 0 | 0 | 0 | 0 | 0 |
-| מדעים וקריאת טבלה | 0 | 0 | 0 | 0 | 0 |
-| מודעות לצליל | 2 | 0 | 0 | 2 | 0 |
-| מוזיקה והאזנה | 0 | 0 | 0 | 0 | 0 |
-| מוזיקה ומתמטיקה | 0 | 0 | 0 | 0 | 0 |
-| מוזיקה וקצב | 40 | 40 | 40 | 40 | 40 |
-| מוזיקה ותנועה | 5 | 0 | 0 | 5 | 0 |
-| מוטוריקה עדינה | 0 | 0 | 0 | 0 | 0 |
-| מוכנות לקריאה | 1 | 0 | 0 | 1 | 0 |
-| מיומנויות למידה | 0 | 0 | 0 | 0 | 0 |
-| מיון | 0 | 0 | 0 | 0 | 0 |
-| מלאכה, תקשורת ומדידה | 0 | 0 | 0 | 0 | 0 |
-| מערכת צירים | 0 | 0 | 0 | 0 | 0 |
-| מפת משחק | 2 | 0 | 0 | 2 | 0 |
-| משוואות | 0 | 0 | 0 | 0 | 0 |
-| משחק וחקר חפצים | 4 | 0 | 0 | 4 | 0 |
-| משחק וחשיבה בגן | 3 | 0 | 0 | 3 | 0 |
-| משחק ותנועה | 7 | 0 | 0 | 7 | 0 |
-| משחק סמלי ושפה | 3 | 0 | 0 | 3 | 0 |
-| משחקי תנועה והקשבה | 3 | 0 | 0 | 3 | 0 |
-| מתמטיקה | 24 | 0 | 0 | 24 | 0 |
-| מתמטיקה בדידה | 0 | 0 | 0 | 0 | 0 |
-| מתמטיקה ולוחות שנה | 0 | 0 | 0 | 0 | 0 |
-| מתמטיקה ומדידה | 0 | 0 | 0 | 0 | 0 |
-| מתמטיקה וקריאה מדעית | 0 | 0 | 0 | 0 | 0 |
-| מתמטיקה לבגרות | 0 | 0 | 0 | 0 | 0 |
-| מתמטיקה שימושית | 0 | 0 | 0 | 0 | 0 |
-| ניהול פרויקטים וחשיבה כמותית | 0 | 0 | 0 | 0 | 0 |
-| ניווט | 0 | 0 | 0 | 0 | 0 |
-| סביבה אוריינית | 1 | 0 | 0 | 1 | 0 |
-| סדר פעולות | 0 | 0 | 0 | 0 | 0 |
-| סטודנטים | 0 | 0 | 0 | 0 | 0 |
-| סטטיסטיקה | 0 | 0 | 0 | 0 | 0 |
-| סטטיסטיקה וחינוך | 0 | 0 | 0 | 0 | 0 |
-| סטטיסטיקה וכלכלה | 0 | 0 | 0 | 0 | 0 |
-| סטטיסטיקה וקריאת נתונים | 0 | 0 | 0 | 0 | 0 |
-| סידור במרחב | 0 | 0 | 0 | 0 | 0 |
-| ספרות | 3 | 0 | 0 | 3 | 0 |
-| ספרות ותיאטרון | 0 | 0 | 0 | 0 | 0 |
-| עברית | 11 | 0 | 0 | 11 | 0 |
-| עברית ואוריינות | 0 | 0 | 0 | 0 | 0 |
-| עברית והבנת הנקרא | 0 | 0 | 0 | 0 | 0 |
-| עברית והבעה | 0 | 0 | 0 | 0 | 0 |
-| עברית וקריאה | 0 | 0 | 0 | 0 | 0 |
-| עיצוב ומדידה | 0 | 0 | 0 | 0 | 0 |
-| ערבית | 0 | 0 | 0 | 0 | 0 |
-| ערבית ותקשורת רב־לשונית | 0 | 0 | 0 | 0 | 0 |
-| ערבית ספרותית | 0 | 0 | 0 | 0 | 0 |
-| פיזיקה | 0 | 0 | 0 | 0 | 0 |
-| פיזיקה וייצוג נתונים | 0 | 0 | 0 | 0 | 0 |
-| פיזיקה ומודלים | 0 | 0 | 0 | 0 | 0 |
-| צורות וצבעים | 1 | 0 | 0 | 1 | 0 |
-| ציור ספירלות | 1 | 0 | 0 | 1 | 0 |
-| קבוצות | 0 | 0 | 0 | 0 | 0 |
-| קריאה אקדמית | 0 | 0 | 0 | 0 | 0 |
-| קריאה אקדמית ושיטות מחקר | 0 | 0 | 0 | 0 | 0 |
-| קריאה באנגלית | 10 | 10 | 10 | 10 | 10 |
-| קריאת מאמרים ותכנון מחקר | 0 | 0 | 0 | 0 | 0 |
-| ראייה מרחבית וגאומטריה | 0 | 0 | 0 | 0 | 0 |
-| שברים | 0 | 0 | 0 | 0 | 0 |
-| שיטות מחקר | 0 | 0 | 0 | 0 | 0 |
-| שיטות נומריות | 0 | 0 | 0 | 0 | 0 |
-| שפה | 1 | 0 | 0 | 1 | 0 |
-| שפה ומשחק בגן | 5 | 0 | 0 | 5 | 0 |
-| שפה וסיפור | 3 | 0 | 0 | 3 | 0 |
-| שפה, משחק ומיון | 27 | 0 | 0 | 27 | 0 |
-| תורת הגרפים | 0 | 0 | 0 | 0 | 0 |
-| תורת המספרים | 0 | 0 | 0 | 0 | 0 |
-| תכנון הוראה | 0 | 0 | 0 | 0 | 0 |
-| תכנון והסקה | 0 | 0 | 0 | 0 | 0 |
-| תכנון ורצף | 0 | 0 | 0 | 0 | 0 |
-| תכנון לימודים | 0 | 0 | 0 | 0 | 0 |
-| תכנון מהלכים | 0 | 0 | 0 | 0 | 0 |
-| תכנון פרויקט | 0 | 0 | 0 | 0 | 0 |
-| תכנות | 0 | 0 | 0 | 0 | 0 |
-| תנ״ך | 0 | 0 | 0 | 0 | 0 |
-| תנ״ך ולשון | 0 | 0 | 0 | 0 | 0 |
-| תנ״ך וספרות | 0 | 0 | 0 | 0 | 0 |
-| תנ״ך וקריאה צמודה | 0 | 0 | 0 | 0 | 0 |
-| תנועה ומנייה | 1 | 0 | 0 | 1 | 0 |
-| תנועה וקצב | 3 | 0 | 0 | 3 | 0 |
-
+| שיטות מחקר | 31 | 10 | 10 | 31 | 10 |
 
 ### גן 5–6
 
 | Subject | All levels | בסיס | ביניים | יישום | העמקה |
 | --- | --- | --- | --- | --- | --- |
-| All subjects | 47 | 20 | 20 | 47 | 20 |
-| אומנות | 0 | 0 | 0 | 0 | 0 |
-| אופטימיזציה | 0 | 0 | 0 | 0 | 0 |
-| אוריינות דיגיטלית | 0 | 0 | 0 | 0 | 0 |
-| אוריינות נתונים | 0 | 0 | 0 | 0 | 0 |
-| אוריינות נתונים בחינוך | 0 | 0 | 0 | 0 | 0 |
-| אוריינות פיננסית | 0 | 0 | 0 | 0 | 0 |
-| אוריינות פיננסית ומתמטיקה | 0 | 0 | 0 | 0 | 0 |
-| אזרחות | 0 | 0 | 0 | 0 | 0 |
-| אלגברה | 0 | 0 | 0 | 0 | 0 |
-| אלגברה וגאומטריה | 0 | 0 | 0 | 0 | 0 |
-| אלגברה לינארית | 0 | 0 | 0 | 0 | 0 |
-| אלגוריתמים | 0 | 0 | 0 | 0 | 0 |
-| אמנות ועיצוב | 0 | 0 | 0 | 0 | 0 |
-| אמנות חזותית וגאומטריה | 0 | 0 | 0 | 0 | 0 |
-| אמנות, מוסיקה ותכנון במה | 0 | 0 | 0 | 0 | 0 |
-| אנגלית | 10 | 10 | 10 | 10 | 10 |
-| אנגלית והבנת הנקרא | 10 | 10 | 10 | 10 | 10 |
-| אסטרטגיה | 0 | 0 | 0 | 0 | 0 |
-| ביולוגיה | 0 | 0 | 0 | 0 | 0 |
-| גאוגרפיה | 0 | 0 | 0 | 0 | 0 |
-| גאוגרפיה וחקלאות | 0 | 0 | 0 | 0 | 0 |
-| גאוגרפיה וחשיבה כמותית | 0 | 0 | 0 | 0 | 0 |
-| גאוגרפיה וייצוג מרחבי | 0 | 0 | 0 | 0 | 0 |
-| גאוגרפיה ומתמטיקה | 0 | 0 | 0 | 0 | 0 |
-| גאוגרפיה וקריאת מפות | 0 | 0 | 0 | 0 | 0 |
 | גאומטריה | 3 | 0 | 0 | 3 | 0 |
-| גאומטריה אנליטית | 0 | 0 | 0 | 0 | 0 |
 | גאומטריה ומשחק | 3 | 0 | 0 | 3 | 0 |
-| הבעה וקריאה | 0 | 0 | 0 | 0 | 0 |
-| הוראה | 0 | 0 | 0 | 0 | 0 |
-| היסטוריה | 0 | 0 | 0 | 0 | 0 |
-| הכנה למבחנים | 0 | 0 | 0 | 0 | 0 |
-| הכנה לפסיכומטרי | 0 | 0 | 0 | 0 | 0 |
-| הסקה מילולית | 0 | 0 | 0 | 0 | 0 |
-| הסתברות | 0 | 0 | 0 | 0 | 0 |
-| הקשבה ומשחק בגן | 0 | 0 | 0 | 0 | 0 |
-| זיכרון חזותי ושפה בגן | 0 | 0 | 0 | 0 | 0 |
-| חדו״א | 0 | 0 | 0 | 0 | 0 |
-| חומרים ותכונותיהם | 0 | 0 | 0 | 0 | 0 |
-| חושים | 0 | 0 | 0 | 0 | 0 |
-| חינוך גופני | 0 | 0 | 0 | 0 | 0 |
-| חינוך פיננסי | 0 | 0 | 0 | 0 | 0 |
-| חיפוש בינארי | 0 | 0 | 0 | 0 | 0 |
-| חישוב ציונים | 0 | 0 | 0 | 0 | 0 |
-| חקר, יצירה ותנועה | 0 | 0 | 0 | 0 | 0 |
-| חשבון | 0 | 0 | 0 | 0 | 0 |
-| חשבון וקריאת נתונים | 0 | 0 | 0 | 0 | 0 |
-| חשיבה אלגוריתמית | 0 | 0 | 0 | 0 | 0 |
-| חשיבה הנדסית וקריאת מידע | 0 | 0 | 0 | 0 | 0 |
-| חשיבה חישובית | 0 | 0 | 0 | 0 | 0 |
-| חשיבה כמותית ואקדמית | 0 | 0 | 0 | 0 | 0 |
-| חשיבה מרחבית | 0 | 0 | 0 | 0 | 0 |
 | חשיבה מתמטית | 6 | 0 | 0 | 6 | 0 |
-| טריגונומטריה | 0 | 0 | 0 | 0 | 0 |
-| ייצוג מספרים | 0 | 0 | 0 | 0 | 0 |
-| יסודות המחשב | 0 | 0 | 0 | 0 | 0 |
-| יצירה והתבוננות | 0 | 0 | 0 | 0 | 0 |
-| יצירה וחגים | 0 | 0 | 0 | 0 | 0 |
-| כימיה | 0 | 0 | 0 | 0 | 0 |
-| כלכלה | 0 | 0 | 0 | 0 | 0 |
-| כלכלה וקבלת החלטות | 0 | 0 | 0 | 0 | 0 |
-| כסף | 0 | 0 | 0 | 0 | 0 |
-| כתיבה | 0 | 0 | 0 | 0 | 0 |
-| כתיבה אקדמית | 0 | 0 | 0 | 0 | 0 |
-| כתיבה ומחקר | 0 | 0 | 0 | 0 | 0 |
-| כתיבה וקריאה מחקרית | 0 | 0 | 0 | 0 | 0 |
-| כתיבת סיפור | 0 | 0 | 0 | 0 | 0 |
-| לוגיקה | 0 | 0 | 0 | 0 | 0 |
-| לוח שנה | 0 | 0 | 0 | 0 | 0 |
-| למידה עצמאית | 0 | 0 | 0 | 0 | 0 |
-| למידה רגשית | 0 | 0 | 0 | 0 | 0 |
-| מדידה | 0 | 0 | 0 | 0 | 0 |
-| מדע וחלל | 0 | 0 | 0 | 0 | 0 |
-| מדע ותצפית | 0 | 0 | 0 | 0 | 0 |
-| מדעי המחשב | 0 | 0 | 0 | 0 | 0 |
-| מדעי המחשב ואמנות | 0 | 0 | 0 | 0 | 0 |
-| מדעי המחשב וחשיבה אלגוריתמית | 0 | 0 | 0 | 0 | 0 |
-| מדעי המחשב ומדיה | 0 | 0 | 0 | 0 | 0 |
-| מדעי כדור הארץ | 0 | 0 | 0 | 0 | 0 |
-| מדעים | 0 | 0 | 0 | 0 | 0 |
-| מדעים והתנסות | 0 | 0 | 0 | 0 | 0 |
-| מדעים ומתמטיקה | 0 | 0 | 0 | 0 | 0 |
-| מדעים ונתונים | 0 | 0 | 0 | 0 | 0 |
-| מדעים וקריאת טבלה | 0 | 0 | 0 | 0 | 0 |
 | מודעות לצליל | 2 | 0 | 0 | 2 | 0 |
-| מוזיקה והאזנה | 0 | 0 | 0 | 0 | 0 |
-| מוזיקה ומתמטיקה | 0 | 0 | 0 | 0 | 0 |
 | מוזיקה וקצב | 10 | 10 | 10 | 10 | 10 |
 | מוזיקה ותנועה | 5 | 0 | 0 | 5 | 0 |
 | מוטוריקה עדינה | 0 | 0 | 0 | 0 | 0 |
 | מוכנות לקריאה | 1 | 0 | 0 | 1 | 0 |
-| מיומנויות למידה | 0 | 0 | 0 | 0 | 0 |
-| מיון | 0 | 0 | 0 | 0 | 0 |
-| מלאכה, תקשורת ומדידה | 0 | 0 | 0 | 0 | 0 |
-| מערכת צירים | 0 | 0 | 0 | 0 | 0 |
-| מפת משחק | 0 | 0 | 0 | 0 | 0 |
-| משוואות | 0 | 0 | 0 | 0 | 0 |
-| משחק וחקר חפצים | 0 | 0 | 0 | 0 | 0 |
 | משחק וחשיבה בגן | 3 | 0 | 0 | 3 | 0 |
-| משחק ותנועה | 0 | 0 | 0 | 0 | 0 |
-| משחק סמלי ושפה | 0 | 0 | 0 | 0 | 0 |
-| משחקי תנועה והקשבה | 0 | 0 | 0 | 0 | 0 |
 | מתמטיקה | 9 | 0 | 0 | 9 | 0 |
-| מתמטיקה בדידה | 0 | 0 | 0 | 0 | 0 |
-| מתמטיקה ולוחות שנה | 0 | 0 | 0 | 0 | 0 |
-| מתמטיקה ומדידה | 0 | 0 | 0 | 0 | 0 |
-| מתמטיקה וקריאה מדעית | 0 | 0 | 0 | 0 | 0 |
-| מתמטיקה לבגרות | 0 | 0 | 0 | 0 | 0 |
-| מתמטיקה שימושית | 0 | 0 | 0 | 0 | 0 |
-| ניהול פרויקטים וחשיבה כמותית | 0 | 0 | 0 | 0 | 0 |
-| ניווט | 0 | 0 | 0 | 0 | 0 |
-| סביבה אוריינית | 0 | 0 | 0 | 0 | 0 |
-| סדר פעולות | 0 | 0 | 0 | 0 | 0 |
-| סטודנטים | 0 | 0 | 0 | 0 | 0 |
-| סטטיסטיקה | 0 | 0 | 0 | 0 | 0 |
-| סטטיסטיקה וחינוך | 0 | 0 | 0 | 0 | 0 |
-| סטטיסטיקה וכלכלה | 0 | 0 | 0 | 0 | 0 |
-| סטטיסטיקה וקריאת נתונים | 0 | 0 | 0 | 0 | 0 |
-| סידור במרחב | 0 | 0 | 0 | 0 | 0 |
-| ספרות | 0 | 0 | 0 | 0 | 0 |
-| ספרות ותיאטרון | 0 | 0 | 0 | 0 | 0 |
-| עברית | 0 | 0 | 0 | 0 | 0 |
-| עברית ואוריינות | 0 | 0 | 0 | 0 | 0 |
-| עברית והבנת הנקרא | 0 | 0 | 0 | 0 | 0 |
-| עברית והבעה | 0 | 0 | 0 | 0 | 0 |
-| עברית וקריאה | 0 | 0 | 0 | 0 | 0 |
-| עיצוב ומדידה | 0 | 0 | 0 | 0 | 0 |
-| ערבית | 0 | 0 | 0 | 0 | 0 |
-| ערבית ותקשורת רב־לשונית | 0 | 0 | 0 | 0 | 0 |
-| ערבית ספרותית | 0 | 0 | 0 | 0 | 0 |
-| פיזיקה | 0 | 0 | 0 | 0 | 0 |
-| פיזיקה וייצוג נתונים | 0 | 0 | 0 | 0 | 0 |
-| פיזיקה ומודלים | 0 | 0 | 0 | 0 | 0 |
-| צורות וצבעים | 0 | 0 | 0 | 0 | 0 |
 | ציור ספירלות | 1 | 0 | 0 | 1 | 0 |
-| קבוצות | 0 | 0 | 0 | 0 | 0 |
-| קריאה אקדמית | 0 | 0 | 0 | 0 | 0 |
-| קריאה אקדמית ושיטות מחקר | 0 | 0 | 0 | 0 | 0 |
-| קריאה באנגלית | 10 | 10 | 10 | 10 | 10 |
-| קריאת מאמרים ותכנון מחקר | 0 | 0 | 0 | 0 | 0 |
-| ראייה מרחבית וגאומטריה | 0 | 0 | 0 | 0 | 0 |
-| שברים | 0 | 0 | 0 | 0 | 0 |
-| שיטות מחקר | 0 | 0 | 0 | 0 | 0 |
-| שיטות נומריות | 0 | 0 | 0 | 0 | 0 |
-| שפה | 0 | 0 | 0 | 0 | 0 |
-| שפה ומשחק בגן | 0 | 0 | 0 | 0 | 0 |
 | שפה וסיפור | 3 | 0 | 0 | 3 | 0 |
-| שפה, משחק ומיון | 0 | 0 | 0 | 0 | 0 |
-| תורת הגרפים | 0 | 0 | 0 | 0 | 0 |
-| תורת המספרים | 0 | 0 | 0 | 0 | 0 |
-| תכנון הוראה | 0 | 0 | 0 | 0 | 0 |
-| תכנון והסקה | 0 | 0 | 0 | 0 | 0 |
 | תכנון ורצף | 0 | 0 | 0 | 0 | 0 |
-| תכנון לימודים | 0 | 0 | 0 | 0 | 0 |
-| תכנון מהלכים | 0 | 0 | 0 | 0 | 0 |
-| תכנון פרויקט | 0 | 0 | 0 | 0 | 0 |
-| תכנות | 0 | 0 | 0 | 0 | 0 |
-| תנ״ך | 0 | 0 | 0 | 0 | 0 |
-| תנ״ך ולשון | 0 | 0 | 0 | 0 | 0 |
-| תנ״ך וספרות | 0 | 0 | 0 | 0 | 0 |
-| תנ״ך וקריאה צמודה | 0 | 0 | 0 | 0 | 0 |
-| תנועה ומנייה | 0 | 0 | 0 | 0 | 0 |
 | תנועה וקצב | 3 | 0 | 0 | 3 | 0 |
-
 
 ### גן 3–4
 
 | Subject | All levels | בסיס | ביניים | יישום | העמקה |
 | --- | --- | --- | --- | --- | --- |
-| All subjects | 52 | 20 | 20 | 52 | 20 |
-| אומנות | 0 | 0 | 0 | 0 | 0 |
-| אופטימיזציה | 0 | 0 | 0 | 0 | 0 |
-| אוריינות דיגיטלית | 0 | 0 | 0 | 0 | 0 |
-| אוריינות נתונים | 0 | 0 | 0 | 0 | 0 |
-| אוריינות נתונים בחינוך | 0 | 0 | 0 | 0 | 0 |
-| אוריינות פיננסית | 0 | 0 | 0 | 0 | 0 |
-| אוריינות פיננסית ומתמטיקה | 0 | 0 | 0 | 0 | 0 |
-| אזרחות | 0 | 0 | 0 | 0 | 0 |
-| אלגברה | 0 | 0 | 0 | 0 | 0 |
-| אלגברה וגאומטריה | 0 | 0 | 0 | 0 | 0 |
-| אלגברה לינארית | 0 | 0 | 0 | 0 | 0 |
-| אלגוריתמים | 0 | 0 | 0 | 0 | 0 |
-| אמנות ועיצוב | 0 | 0 | 0 | 0 | 0 |
-| אמנות חזותית וגאומטריה | 0 | 0 | 0 | 0 | 0 |
-| אמנות, מוסיקה ותכנון במה | 0 | 0 | 0 | 0 | 0 |
 | אנגלית | 10 | 10 | 10 | 10 | 10 |
-| אנגלית והבנת הנקרא | 0 | 0 | 0 | 0 | 0 |
-| אסטרטגיה | 0 | 0 | 0 | 0 | 0 |
-| ביולוגיה | 0 | 0 | 0 | 0 | 0 |
-| גאוגרפיה | 0 | 0 | 0 | 0 | 0 |
-| גאוגרפיה וחקלאות | 0 | 0 | 0 | 0 | 0 |
-| גאוגרפיה וחשיבה כמותית | 0 | 0 | 0 | 0 | 0 |
-| גאוגרפיה וייצוג מרחבי | 0 | 0 | 0 | 0 | 0 |
-| גאוגרפיה ומתמטיקה | 0 | 0 | 0 | 0 | 0 |
-| גאוגרפיה וקריאת מפות | 0 | 0 | 0 | 0 | 0 |
-| גאומטריה | 0 | 0 | 0 | 0 | 0 |
-| גאומטריה אנליטית | 0 | 0 | 0 | 0 | 0 |
-| גאומטריה ומשחק | 0 | 0 | 0 | 0 | 0 |
-| הבעה וקריאה | 0 | 0 | 0 | 0 | 0 |
-| הוראה | 0 | 0 | 0 | 0 | 0 |
-| היסטוריה | 0 | 0 | 0 | 0 | 0 |
-| הכנה למבחנים | 0 | 0 | 0 | 0 | 0 |
-| הכנה לפסיכומטרי | 0 | 0 | 0 | 0 | 0 |
-| הסקה מילולית | 0 | 0 | 0 | 0 | 0 |
-| הסתברות | 0 | 0 | 0 | 0 | 0 |
 | הקשבה ומשחק בגן | 3 | 0 | 0 | 3 | 0 |
-| זיכרון חזותי ושפה בגן | 0 | 0 | 0 | 0 | 0 |
-| חדו״א | 0 | 0 | 0 | 0 | 0 |
-| חומרים ותכונותיהם | 0 | 0 | 0 | 0 | 0 |
-| חושים | 0 | 0 | 0 | 0 | 0 |
-| חינוך גופני | 0 | 0 | 0 | 0 | 0 |
-| חינוך פיננסי | 0 | 0 | 0 | 0 | 0 |
-| חיפוש בינארי | 0 | 0 | 0 | 0 | 0 |
-| חישוב ציונים | 0 | 0 | 0 | 0 | 0 |
-| חקר, יצירה ותנועה | 0 | 0 | 0 | 0 | 0 |
-| חשבון | 0 | 0 | 0 | 0 | 0 |
-| חשבון וקריאת נתונים | 0 | 0 | 0 | 0 | 0 |
-| חשיבה אלגוריתמית | 0 | 0 | 0 | 0 | 0 |
-| חשיבה הנדסית וקריאת מידע | 0 | 0 | 0 | 0 | 0 |
-| חשיבה חישובית | 0 | 0 | 0 | 0 | 0 |
-| חשיבה כמותית ואקדמית | 0 | 0 | 0 | 0 | 0 |
-| חשיבה מרחבית | 0 | 0 | 0 | 0 | 0 |
 | חשיבה מתמטית | 6 | 0 | 0 | 6 | 0 |
-| טריגונומטריה | 0 | 0 | 0 | 0 | 0 |
-| ייצוג מספרים | 0 | 0 | 0 | 0 | 0 |
-| יסודות המחשב | 0 | 0 | 0 | 0 | 0 |
-| יצירה והתבוננות | 0 | 0 | 0 | 0 | 0 |
-| יצירה וחגים | 0 | 0 | 0 | 0 | 0 |
-| כימיה | 0 | 0 | 0 | 0 | 0 |
-| כלכלה | 0 | 0 | 0 | 0 | 0 |
-| כלכלה וקבלת החלטות | 0 | 0 | 0 | 0 | 0 |
-| כסף | 0 | 0 | 0 | 0 | 0 |
-| כתיבה | 0 | 0 | 0 | 0 | 0 |
-| כתיבה אקדמית | 0 | 0 | 0 | 0 | 0 |
-| כתיבה ומחקר | 0 | 0 | 0 | 0 | 0 |
-| כתיבה וקריאה מחקרית | 0 | 0 | 0 | 0 | 0 |
-| כתיבת סיפור | 0 | 0 | 0 | 0 | 0 |
-| לוגיקה | 0 | 0 | 0 | 0 | 0 |
-| לוח שנה | 0 | 0 | 0 | 0 | 0 |
-| למידה עצמאית | 0 | 0 | 0 | 0 | 0 |
-| למידה רגשית | 0 | 0 | 0 | 0 | 0 |
-| מדידה | 0 | 0 | 0 | 0 | 0 |
-| מדע וחלל | 0 | 0 | 0 | 0 | 0 |
-| מדע ותצפית | 0 | 0 | 0 | 0 | 0 |
-| מדעי המחשב | 0 | 0 | 0 | 0 | 0 |
-| מדעי המחשב ואמנות | 0 | 0 | 0 | 0 | 0 |
-| מדעי המחשב וחשיבה אלגוריתמית | 0 | 0 | 0 | 0 | 0 |
-| מדעי המחשב ומדיה | 0 | 0 | 0 | 0 | 0 |
-| מדעי כדור הארץ | 0 | 0 | 0 | 0 | 0 |
 | מדעים | 3 | 0 | 0 | 3 | 0 |
-| מדעים והתנסות | 0 | 0 | 0 | 0 | 0 |
-| מדעים ומתמטיקה | 0 | 0 | 0 | 0 | 0 |
-| מדעים ונתונים | 0 | 0 | 0 | 0 | 0 |
-| מדעים וקריאת טבלה | 0 | 0 | 0 | 0 | 0 |
 | מודעות לצליל | 2 | 0 | 0 | 2 | 0 |
-| מוזיקה והאזנה | 0 | 0 | 0 | 0 | 0 |
-| מוזיקה ומתמטיקה | 0 | 0 | 0 | 0 | 0 |
 | מוזיקה וקצב | 10 | 10 | 10 | 10 | 10 |
-| מוזיקה ותנועה | 0 | 0 | 0 | 0 | 0 |
-| מוטוריקה עדינה | 0 | 0 | 0 | 0 | 0 |
-| מוכנות לקריאה | 0 | 0 | 0 | 0 | 0 |
-| מיומנויות למידה | 0 | 0 | 0 | 0 | 0 |
-| מיון | 0 | 0 | 0 | 0 | 0 |
-| מלאכה, תקשורת ומדידה | 0 | 0 | 0 | 0 | 0 |
-| מערכת צירים | 0 | 0 | 0 | 0 | 0 |
-| מפת משחק | 0 | 0 | 0 | 0 | 0 |
-| משוואות | 0 | 0 | 0 | 0 | 0 |
-| משחק וחקר חפצים | 0 | 0 | 0 | 0 | 0 |
-| משחק וחשיבה בגן | 0 | 0 | 0 | 0 | 0 |
-| משחק ותנועה | 0 | 0 | 0 | 0 | 0 |
 | משחק סמלי ושפה | 3 | 0 | 0 | 3 | 0 |
-| משחקי תנועה והקשבה | 0 | 0 | 0 | 0 | 0 |
 | מתמטיקה | 10 | 0 | 0 | 10 | 0 |
-| מתמטיקה בדידה | 0 | 0 | 0 | 0 | 0 |
-| מתמטיקה ולוחות שנה | 0 | 0 | 0 | 0 | 0 |
-| מתמטיקה ומדידה | 0 | 0 | 0 | 0 | 0 |
-| מתמטיקה וקריאה מדעית | 0 | 0 | 0 | 0 | 0 |
-| מתמטיקה לבגרות | 0 | 0 | 0 | 0 | 0 |
-| מתמטיקה שימושית | 0 | 0 | 0 | 0 | 0 |
-| ניהול פרויקטים וחשיבה כמותית | 0 | 0 | 0 | 0 | 0 |
-| ניווט | 0 | 0 | 0 | 0 | 0 |
 | סביבה אוריינית | 1 | 0 | 0 | 1 | 0 |
-| סדר פעולות | 0 | 0 | 0 | 0 | 0 |
-| סטודנטים | 0 | 0 | 0 | 0 | 0 |
-| סטטיסטיקה | 0 | 0 | 0 | 0 | 0 |
-| סטטיסטיקה וחינוך | 0 | 0 | 0 | 0 | 0 |
-| סטטיסטיקה וכלכלה | 0 | 0 | 0 | 0 | 0 |
-| סטטיסטיקה וקריאת נתונים | 0 | 0 | 0 | 0 | 0 |
-| סידור במרחב | 0 | 0 | 0 | 0 | 0 |
-| ספרות | 0 | 0 | 0 | 0 | 0 |
-| ספרות ותיאטרון | 0 | 0 | 0 | 0 | 0 |
-| עברית | 0 | 0 | 0 | 0 | 0 |
-| עברית ואוריינות | 0 | 0 | 0 | 0 | 0 |
-| עברית והבנת הנקרא | 0 | 0 | 0 | 0 | 0 |
-| עברית והבעה | 0 | 0 | 0 | 0 | 0 |
-| עברית וקריאה | 0 | 0 | 0 | 0 | 0 |
-| עיצוב ומדידה | 0 | 0 | 0 | 0 | 0 |
-| ערבית | 0 | 0 | 0 | 0 | 0 |
-| ערבית ותקשורת רב־לשונית | 0 | 0 | 0 | 0 | 0 |
-| ערבית ספרותית | 0 | 0 | 0 | 0 | 0 |
-| פיזיקה | 0 | 0 | 0 | 0 | 0 |
-| פיזיקה וייצוג נתונים | 0 | 0 | 0 | 0 | 0 |
-| פיזיקה ומודלים | 0 | 0 | 0 | 0 | 0 |
-| צורות וצבעים | 0 | 0 | 0 | 0 | 0 |
-| ציור ספירלות | 0 | 0 | 0 | 0 | 0 |
-| קבוצות | 0 | 0 | 0 | 0 | 0 |
-| קריאה אקדמית | 0 | 0 | 0 | 0 | 0 |
-| קריאה אקדמית ושיטות מחקר | 0 | 0 | 0 | 0 | 0 |
-| קריאה באנגלית | 0 | 0 | 0 | 0 | 0 |
-| קריאת מאמרים ותכנון מחקר | 0 | 0 | 0 | 0 | 0 |
-| ראייה מרחבית וגאומטריה | 0 | 0 | 0 | 0 | 0 |
-| שברים | 0 | 0 | 0 | 0 | 0 |
-| שיטות מחקר | 0 | 0 | 0 | 0 | 0 |
-| שיטות נומריות | 0 | 0 | 0 | 0 | 0 |
 | שפה | 1 | 0 | 0 | 1 | 0 |
 | שפה ומשחק בגן | 5 | 0 | 0 | 5 | 0 |
 | שפה וסיפור | 3 | 0 | 0 | 3 | 0 |
-| שפה, משחק ומיון | 0 | 0 | 0 | 0 | 0 |
-| תורת הגרפים | 0 | 0 | 0 | 0 | 0 |
-| תורת המספרים | 0 | 0 | 0 | 0 | 0 |
-| תכנון הוראה | 0 | 0 | 0 | 0 | 0 |
-| תכנון והסקה | 0 | 0 | 0 | 0 | 0 |
-| תכנון ורצף | 0 | 0 | 0 | 0 | 0 |
-| תכנון לימודים | 0 | 0 | 0 | 0 | 0 |
-| תכנון מהלכים | 0 | 0 | 0 | 0 | 0 |
-| תכנון פרויקט | 0 | 0 | 0 | 0 | 0 |
-| תכנות | 0 | 0 | 0 | 0 | 0 |
-| תנ״ך | 0 | 0 | 0 | 0 | 0 |
-| תנ״ך ולשון | 0 | 0 | 0 | 0 | 0 |
-| תנ״ך וספרות | 0 | 0 | 0 | 0 | 0 |
-| תנ״ך וקריאה צמודה | 0 | 0 | 0 | 0 | 0 |
 | תנועה ומנייה | 1 | 0 | 0 | 1 | 0 |
-| תנועה וקצב | 0 | 0 | 0 | 0 | 0 |
-
-
-### ג׳–ד׳
-
-| Subject | All levels | בסיס | ביניים | יישום | העמקה |
-| --- | --- | --- | --- | --- | --- |
-| All subjects | 315 | 32 | 33 | 309 | 31 |
-| אומנות | 0 | 0 | 0 | 0 | 0 |
-| אופטימיזציה | 0 | 0 | 0 | 0 | 0 |
-| אוריינות דיגיטלית | 2 | 0 | 0 | 2 | 0 |
-| אוריינות נתונים | 0 | 0 | 0 | 0 | 0 |
-| אוריינות נתונים בחינוך | 0 | 0 | 0 | 0 | 0 |
-| אוריינות פיננסית | 1 | 1 | 0 | 0 | 0 |
-| אוריינות פיננסית ומתמטיקה | 0 | 0 | 0 | 0 | 0 |
-| אזרחות | 0 | 0 | 0 | 0 | 0 |
-| אלגברה | 0 | 0 | 0 | 0 | 0 |
-| אלגברה וגאומטריה | 0 | 0 | 0 | 0 | 0 |
-| אלגברה לינארית | 0 | 0 | 0 | 0 | 0 |
-| אלגוריתמים | 0 | 0 | 0 | 0 | 0 |
-| אמנות ועיצוב | 0 | 0 | 0 | 0 | 0 |
-| אמנות חזותית וגאומטריה | 2 | 0 | 0 | 2 | 0 |
-| אמנות, מוסיקה ותכנון במה | 0 | 0 | 0 | 0 | 0 |
-| אנגלית | 60 | 20 | 20 | 60 | 20 |
-| אנגלית והבנת הנקרא | 20 | 20 | 20 | 20 | 20 |
-| אסטרטגיה | 0 | 0 | 0 | 0 | 0 |
-| ביולוגיה | 1 | 0 | 0 | 1 | 0 |
-| גאוגרפיה | 15 | 0 | 0 | 15 | 0 |
-| גאוגרפיה וחקלאות | 0 | 0 | 0 | 0 | 0 |
-| גאוגרפיה וחשיבה כמותית | 0 | 0 | 0 | 0 | 0 |
-| גאוגרפיה וייצוג מרחבי | 1 | 0 | 0 | 1 | 0 |
-| גאוגרפיה ומתמטיקה | 3 | 0 | 0 | 3 | 0 |
-| גאוגרפיה וקריאת מפות | 8 | 0 | 0 | 8 | 0 |
-| גאומטריה | 9 | 0 | 1 | 7 | 1 |
-| גאומטריה אנליטית | 0 | 0 | 0 | 0 | 0 |
-| גאומטריה ומשחק | 0 | 0 | 0 | 0 | 0 |
-| הבעה וקריאה | 20 | 0 | 0 | 20 | 0 |
-| הוראה | 0 | 0 | 0 | 0 | 0 |
-| היסטוריה | 0 | 0 | 0 | 0 | 0 |
-| הכנה למבחנים | 0 | 0 | 0 | 0 | 0 |
-| הכנה לפסיכומטרי | 0 | 0 | 0 | 0 | 0 |
-| הסקה מילולית | 0 | 0 | 0 | 0 | 0 |
-| הסתברות | 0 | 0 | 0 | 0 | 0 |
-| הקשבה ומשחק בגן | 0 | 0 | 0 | 0 | 0 |
-| זיכרון חזותי ושפה בגן | 0 | 0 | 0 | 0 | 0 |
-| חדו״א | 0 | 0 | 0 | 0 | 0 |
-| חומרים ותכונותיהם | 0 | 0 | 0 | 0 | 0 |
-| חושים | 0 | 0 | 0 | 0 | 0 |
-| חינוך גופני | 0 | 0 | 0 | 0 | 0 |
-| חינוך פיננסי | 0 | 0 | 0 | 0 | 0 |
-| חיפוש בינארי | 0 | 0 | 0 | 0 | 0 |
-| חישוב ציונים | 0 | 0 | 0 | 0 | 0 |
-| חקר, יצירה ותנועה | 0 | 0 | 0 | 0 | 0 |
-| חשבון | 6 | 0 | 2 | 4 | 0 |
-| חשבון וקריאת נתונים | 2 | 0 | 0 | 2 | 0 |
-| חשיבה אלגוריתמית | 0 | 0 | 0 | 0 | 0 |
-| חשיבה הנדסית וקריאת מידע | 4 | 0 | 0 | 4 | 0 |
-| חשיבה חישובית | 0 | 0 | 0 | 0 | 0 |
-| חשיבה כמותית ואקדמית | 0 | 0 | 0 | 0 | 0 |
-| חשיבה מרחבית | 0 | 0 | 0 | 0 | 0 |
-| חשיבה מתמטית | 0 | 0 | 0 | 0 | 0 |
-| טריגונומטריה | 0 | 0 | 0 | 0 | 0 |
-| ייצוג מספרים | 0 | 0 | 0 | 0 | 0 |
-| יסודות המחשב | 1 | 0 | 0 | 1 | 0 |
-| יצירה והתבוננות | 0 | 0 | 0 | 0 | 0 |
-| יצירה וחגים | 0 | 0 | 0 | 0 | 0 |
-| כימיה | 0 | 0 | 0 | 0 | 0 |
-| כלכלה | 0 | 0 | 0 | 0 | 0 |
-| כלכלה וקבלת החלטות | 0 | 0 | 0 | 0 | 0 |
-| כסף | 0 | 0 | 0 | 0 | 0 |
-| כתיבה | 0 | 0 | 0 | 0 | 0 |
-| כתיבה אקדמית | 0 | 0 | 0 | 0 | 0 |
-| כתיבה ומחקר | 0 | 0 | 0 | 0 | 0 |
-| כתיבה וקריאה מחקרית | 0 | 0 | 0 | 0 | 0 |
-| כתיבת סיפור | 0 | 0 | 0 | 0 | 0 |
-| לוגיקה | 0 | 0 | 0 | 0 | 0 |
-| לוח שנה | 0 | 0 | 0 | 0 | 0 |
-| למידה עצמאית | 0 | 0 | 0 | 0 | 0 |
-| למידה רגשית | 0 | 0 | 0 | 0 | 0 |
-| מדידה | 7 | 0 | 0 | 7 | 0 |
-| מדע וחלל | 3 | 0 | 0 | 3 | 0 |
-| מדע ותצפית | 2 | 0 | 0 | 2 | 0 |
-| מדעי המחשב | 1 | 0 | 0 | 1 | 0 |
-| מדעי המחשב ואמנות | 0 | 0 | 0 | 0 | 0 |
-| מדעי המחשב וחשיבה אלגוריתמית | 0 | 0 | 0 | 0 | 0 |
-| מדעי המחשב ומדיה | 0 | 0 | 0 | 0 | 0 |
-| מדעי כדור הארץ | 2 | 0 | 0 | 2 | 0 |
-| מדעים | 26 | 0 | 0 | 26 | 0 |
-| מדעים והתנסות | 4 | 0 | 0 | 4 | 0 |
-| מדעים ומתמטיקה | 3 | 0 | 0 | 3 | 0 |
-| מדעים ונתונים | 0 | 0 | 0 | 0 | 0 |
-| מדעים וקריאת טבלה | 0 | 0 | 0 | 0 | 0 |
-| מודעות לצליל | 0 | 0 | 0 | 0 | 0 |
-| מוזיקה והאזנה | 0 | 0 | 0 | 0 | 0 |
-| מוזיקה ומתמטיקה | 0 | 0 | 0 | 0 | 0 |
-| מוזיקה וקצב | 2 | 0 | 0 | 2 | 0 |
-| מוזיקה ותנועה | 0 | 0 | 0 | 0 | 0 |
-| מוטוריקה עדינה | 0 | 0 | 0 | 0 | 0 |
-| מוכנות לקריאה | 0 | 0 | 0 | 0 | 0 |
-| מיומנויות למידה | 0 | 0 | 0 | 0 | 0 |
-| מיון | 0 | 0 | 0 | 0 | 0 |
-| מלאכה, תקשורת ומדידה | 5 | 0 | 0 | 5 | 0 |
-| מערכת צירים | 0 | 0 | 0 | 0 | 0 |
-| מפת משחק | 0 | 0 | 0 | 0 | 0 |
-| משוואות | 0 | 0 | 0 | 0 | 0 |
-| משחק וחקר חפצים | 0 | 0 | 0 | 0 | 0 |
-| משחק וחשיבה בגן | 0 | 0 | 0 | 0 | 0 |
-| משחק ותנועה | 0 | 0 | 0 | 0 | 0 |
-| משחק סמלי ושפה | 0 | 0 | 0 | 0 | 0 |
-| משחקי תנועה והקשבה | 0 | 0 | 0 | 0 | 0 |
-| מתמטיקה | 89 | 1 | 3 | 84 | 1 |
-| מתמטיקה בדידה | 0 | 0 | 0 | 0 | 0 |
-| מתמטיקה ולוחות שנה | 0 | 0 | 0 | 0 | 0 |
-| מתמטיקה ומדידה | 0 | 0 | 0 | 0 | 0 |
-| מתמטיקה וקריאה מדעית | 0 | 0 | 0 | 0 | 0 |
-| מתמטיקה לבגרות | 0 | 0 | 0 | 0 | 0 |
-| מתמטיקה שימושית | 0 | 0 | 0 | 0 | 0 |
-| ניהול פרויקטים וחשיבה כמותית | 0 | 0 | 0 | 0 | 0 |
-| ניווט | 0 | 0 | 0 | 0 | 0 |
-| סביבה אוריינית | 0 | 0 | 0 | 0 | 0 |
-| סדר פעולות | 0 | 0 | 0 | 0 | 0 |
-| סטודנטים | 0 | 0 | 0 | 0 | 0 |
-| סטטיסטיקה | 0 | 0 | 0 | 0 | 0 |
-| סטטיסטיקה וחינוך | 0 | 0 | 0 | 0 | 0 |
-| סטטיסטיקה וכלכלה | 0 | 0 | 0 | 0 | 0 |
-| סטטיסטיקה וקריאת נתונים | 0 | 0 | 0 | 0 | 0 |
-| סידור במרחב | 0 | 0 | 0 | 0 | 0 |
-| ספרות | 0 | 0 | 0 | 0 | 0 |
-| ספרות ותיאטרון | 0 | 0 | 0 | 0 | 0 |
-| עברית | 72 | 0 | 0 | 72 | 0 |
-| עברית ואוריינות | 3 | 0 | 0 | 3 | 0 |
-| עברית והבנת הנקרא | 3 | 0 | 0 | 3 | 0 |
-| עברית והבעה | 14 | 0 | 0 | 14 | 0 |
-| עברית וקריאה | 27 | 0 | 0 | 27 | 0 |
-| עיצוב ומדידה | 0 | 0 | 0 | 0 | 0 |
-| ערבית | 18 | 10 | 10 | 18 | 10 |
-| ערבית ותקשורת רב־לשונית | 8 | 0 | 0 | 8 | 0 |
-| ערבית ספרותית | 0 | 0 | 0 | 0 | 0 |
-| פיזיקה | 0 | 0 | 0 | 0 | 0 |
-| פיזיקה וייצוג נתונים | 0 | 0 | 0 | 0 | 0 |
-| פיזיקה ומודלים | 0 | 0 | 0 | 0 | 0 |
-| צורות וצבעים | 0 | 0 | 0 | 0 | 0 |
-| ציור ספירלות | 0 | 0 | 0 | 0 | 0 |
-| קבוצות | 0 | 0 | 0 | 0 | 0 |
-| קריאה אקדמית | 0 | 0 | 0 | 0 | 0 |
-| קריאה אקדמית ושיטות מחקר | 0 | 0 | 0 | 0 | 0 |
-| קריאה באנגלית | 21 | 20 | 20 | 21 | 20 |
-| קריאת מאמרים ותכנון מחקר | 0 | 0 | 0 | 0 | 0 |
-| ראייה מרחבית וגאומטריה | 3 | 0 | 0 | 3 | 0 |
-| שברים | 0 | 0 | 0 | 0 | 0 |
-| שיטות מחקר | 0 | 0 | 0 | 0 | 0 |
-| שיטות נומריות | 0 | 0 | 0 | 0 | 0 |
-| שפה | 0 | 0 | 0 | 0 | 0 |
-| שפה ומשחק בגן | 0 | 0 | 0 | 0 | 0 |
-| שפה וסיפור | 0 | 0 | 0 | 0 | 0 |
-| שפה, משחק ומיון | 0 | 0 | 0 | 0 | 0 |
-| תורת הגרפים | 0 | 0 | 0 | 0 | 0 |
-| תורת המספרים | 0 | 0 | 0 | 0 | 0 |
-| תכנון הוראה | 0 | 0 | 0 | 0 | 0 |
-| תכנון והסקה | 0 | 0 | 0 | 0 | 0 |
-| תכנון ורצף | 0 | 0 | 0 | 0 | 0 |
-| תכנון לימודים | 0 | 0 | 0 | 0 | 0 |
-| תכנון מהלכים | 0 | 0 | 0 | 0 | 0 |
-| תכנון פרויקט | 0 | 0 | 0 | 0 | 0 |
-| תכנות | 0 | 0 | 0 | 0 | 0 |
-| תנ״ך | 2 | 0 | 0 | 2 | 0 |
-| תנ״ך ולשון | 0 | 0 | 0 | 0 | 0 |
-| תנ״ך וספרות | 0 | 0 | 0 | 0 | 0 |
-| תנ״ך וקריאה צמודה | 2 | 0 | 0 | 2 | 0 |
-| תנועה ומנייה | 0 | 0 | 0 | 0 | 0 |
-| תנועה וקצב | 0 | 0 | 0 | 0 | 0 |
-
-
-### ב׳–ד׳
-
-| Subject | All levels | בסיס | ביניים | יישום | העמקה |
-| --- | --- | --- | --- | --- | --- |
-| All subjects | 323 | 32 | 33 | 317 | 31 |
-| אומנות | 0 | 0 | 0 | 0 | 0 |
-| אופטימיזציה | 0 | 0 | 0 | 0 | 0 |
-| אוריינות דיגיטלית | 2 | 0 | 0 | 2 | 0 |
-| אוריינות נתונים | 0 | 0 | 0 | 0 | 0 |
-| אוריינות נתונים בחינוך | 0 | 0 | 0 | 0 | 0 |
-| אוריינות פיננסית | 1 | 1 | 0 | 0 | 0 |
-| אוריינות פיננסית ומתמטיקה | 0 | 0 | 0 | 0 | 0 |
-| אזרחות | 0 | 0 | 0 | 0 | 0 |
-| אלגברה | 0 | 0 | 0 | 0 | 0 |
-| אלגברה וגאומטריה | 0 | 0 | 0 | 0 | 0 |
-| אלגברה לינארית | 0 | 0 | 0 | 0 | 0 |
-| אלגוריתמים | 0 | 0 | 0 | 0 | 0 |
-| אמנות ועיצוב | 0 | 0 | 0 | 0 | 0 |
-| אמנות חזותית וגאומטריה | 2 | 0 | 0 | 2 | 0 |
-| אמנות, מוסיקה ותכנון במה | 0 | 0 | 0 | 0 | 0 |
-| אנגלית | 60 | 20 | 20 | 60 | 20 |
-| אנגלית והבנת הנקרא | 20 | 20 | 20 | 20 | 20 |
-| אסטרטגיה | 0 | 0 | 0 | 0 | 0 |
-| ביולוגיה | 1 | 0 | 0 | 1 | 0 |
-| גאוגרפיה | 15 | 0 | 0 | 15 | 0 |
-| גאוגרפיה וחקלאות | 0 | 0 | 0 | 0 | 0 |
-| גאוגרפיה וחשיבה כמותית | 0 | 0 | 0 | 0 | 0 |
-| גאוגרפיה וייצוג מרחבי | 1 | 0 | 0 | 1 | 0 |
-| גאוגרפיה ומתמטיקה | 3 | 0 | 0 | 3 | 0 |
-| גאוגרפיה וקריאת מפות | 8 | 0 | 0 | 8 | 0 |
-| גאומטריה | 9 | 0 | 1 | 7 | 1 |
-| גאומטריה אנליטית | 0 | 0 | 0 | 0 | 0 |
-| גאומטריה ומשחק | 0 | 0 | 0 | 0 | 0 |
-| הבעה וקריאה | 20 | 0 | 0 | 20 | 0 |
-| הוראה | 0 | 0 | 0 | 0 | 0 |
-| היסטוריה | 0 | 0 | 0 | 0 | 0 |
-| הכנה למבחנים | 0 | 0 | 0 | 0 | 0 |
-| הכנה לפסיכומטרי | 0 | 0 | 0 | 0 | 0 |
-| הסקה מילולית | 0 | 0 | 0 | 0 | 0 |
-| הסתברות | 0 | 0 | 0 | 0 | 0 |
-| הקשבה ומשחק בגן | 0 | 0 | 0 | 0 | 0 |
-| זיכרון חזותי ושפה בגן | 0 | 0 | 0 | 0 | 0 |
-| חדו״א | 0 | 0 | 0 | 0 | 0 |
-| חומרים ותכונותיהם | 0 | 0 | 0 | 0 | 0 |
-| חושים | 0 | 0 | 0 | 0 | 0 |
-| חינוך גופני | 0 | 0 | 0 | 0 | 0 |
-| חינוך פיננסי | 0 | 0 | 0 | 0 | 0 |
-| חיפוש בינארי | 0 | 0 | 0 | 0 | 0 |
-| חישוב ציונים | 0 | 0 | 0 | 0 | 0 |
-| חקר, יצירה ותנועה | 0 | 0 | 0 | 0 | 0 |
-| חשבון | 6 | 0 | 2 | 4 | 0 |
-| חשבון וקריאת נתונים | 2 | 0 | 0 | 2 | 0 |
-| חשיבה אלגוריתמית | 0 | 0 | 0 | 0 | 0 |
-| חשיבה הנדסית וקריאת מידע | 4 | 0 | 0 | 4 | 0 |
-| חשיבה חישובית | 0 | 0 | 0 | 0 | 0 |
-| חשיבה כמותית ואקדמית | 0 | 0 | 0 | 0 | 0 |
-| חשיבה מרחבית | 0 | 0 | 0 | 0 | 0 |
-| חשיבה מתמטית | 0 | 0 | 0 | 0 | 0 |
-| טריגונומטריה | 0 | 0 | 0 | 0 | 0 |
-| ייצוג מספרים | 0 | 0 | 0 | 0 | 0 |
-| יסודות המחשב | 1 | 0 | 0 | 1 | 0 |
-| יצירה והתבוננות | 0 | 0 | 0 | 0 | 0 |
-| יצירה וחגים | 0 | 0 | 0 | 0 | 0 |
-| כימיה | 0 | 0 | 0 | 0 | 0 |
-| כלכלה | 0 | 0 | 0 | 0 | 0 |
-| כלכלה וקבלת החלטות | 0 | 0 | 0 | 0 | 0 |
-| כסף | 0 | 0 | 0 | 0 | 0 |
-| כתיבה | 0 | 0 | 0 | 0 | 0 |
-| כתיבה אקדמית | 0 | 0 | 0 | 0 | 0 |
-| כתיבה ומחקר | 0 | 0 | 0 | 0 | 0 |
-| כתיבה וקריאה מחקרית | 0 | 0 | 0 | 0 | 0 |
-| כתיבת סיפור | 0 | 0 | 0 | 0 | 0 |
-| לוגיקה | 0 | 0 | 0 | 0 | 0 |
-| לוח שנה | 0 | 0 | 0 | 0 | 0 |
-| למידה עצמאית | 0 | 0 | 0 | 0 | 0 |
-| למידה רגשית | 0 | 0 | 0 | 0 | 0 |
-| מדידה | 7 | 0 | 0 | 7 | 0 |
-| מדע וחלל | 3 | 0 | 0 | 3 | 0 |
-| מדע ותצפית | 2 | 0 | 0 | 2 | 0 |
-| מדעי המחשב | 1 | 0 | 0 | 1 | 0 |
-| מדעי המחשב ואמנות | 0 | 0 | 0 | 0 | 0 |
-| מדעי המחשב וחשיבה אלגוריתמית | 0 | 0 | 0 | 0 | 0 |
-| מדעי המחשב ומדיה | 0 | 0 | 0 | 0 | 0 |
-| מדעי כדור הארץ | 2 | 0 | 0 | 2 | 0 |
-| מדעים | 30 | 0 | 0 | 30 | 0 |
-| מדעים והתנסות | 4 | 0 | 0 | 4 | 0 |
-| מדעים ומתמטיקה | 3 | 0 | 0 | 3 | 0 |
-| מדעים ונתונים | 0 | 0 | 0 | 0 | 0 |
-| מדעים וקריאת טבלה | 0 | 0 | 0 | 0 | 0 |
-| מודעות לצליל | 0 | 0 | 0 | 0 | 0 |
-| מוזיקה והאזנה | 0 | 0 | 0 | 0 | 0 |
-| מוזיקה ומתמטיקה | 0 | 0 | 0 | 0 | 0 |
-| מוזיקה וקצב | 2 | 0 | 0 | 2 | 0 |
-| מוזיקה ותנועה | 0 | 0 | 0 | 0 | 0 |
-| מוטוריקה עדינה | 0 | 0 | 0 | 0 | 0 |
-| מוכנות לקריאה | 0 | 0 | 0 | 0 | 0 |
-| מיומנויות למידה | 0 | 0 | 0 | 0 | 0 |
-| מיון | 0 | 0 | 0 | 0 | 0 |
-| מלאכה, תקשורת ומדידה | 5 | 0 | 0 | 5 | 0 |
-| מערכת צירים | 0 | 0 | 0 | 0 | 0 |
-| מפת משחק | 0 | 0 | 0 | 0 | 0 |
-| משוואות | 0 | 0 | 0 | 0 | 0 |
-| משחק וחקר חפצים | 0 | 0 | 0 | 0 | 0 |
-| משחק וחשיבה בגן | 0 | 0 | 0 | 0 | 0 |
-| משחק ותנועה | 0 | 0 | 0 | 0 | 0 |
-| משחק סמלי ושפה | 0 | 0 | 0 | 0 | 0 |
-| משחקי תנועה והקשבה | 0 | 0 | 0 | 0 | 0 |
-| מתמטיקה | 89 | 1 | 3 | 84 | 1 |
-| מתמטיקה בדידה | 0 | 0 | 0 | 0 | 0 |
-| מתמטיקה ולוחות שנה | 0 | 0 | 0 | 0 | 0 |
-| מתמטיקה ומדידה | 0 | 0 | 0 | 0 | 0 |
-| מתמטיקה וקריאה מדעית | 0 | 0 | 0 | 0 | 0 |
-| מתמטיקה לבגרות | 0 | 0 | 0 | 0 | 0 |
-| מתמטיקה שימושית | 0 | 0 | 0 | 0 | 0 |
-| ניהול פרויקטים וחשיבה כמותית | 0 | 0 | 0 | 0 | 0 |
-| ניווט | 0 | 0 | 0 | 0 | 0 |
-| סביבה אוריינית | 0 | 0 | 0 | 0 | 0 |
-| סדר פעולות | 0 | 0 | 0 | 0 | 0 |
-| סטודנטים | 0 | 0 | 0 | 0 | 0 |
-| סטטיסטיקה | 0 | 0 | 0 | 0 | 0 |
-| סטטיסטיקה וחינוך | 0 | 0 | 0 | 0 | 0 |
-| סטטיסטיקה וכלכלה | 0 | 0 | 0 | 0 | 0 |
-| סטטיסטיקה וקריאת נתונים | 0 | 0 | 0 | 0 | 0 |
-| סידור במרחב | 0 | 0 | 0 | 0 | 0 |
-| ספרות | 0 | 0 | 0 | 0 | 0 |
-| ספרות ותיאטרון | 0 | 0 | 0 | 0 | 0 |
-| עברית | 76 | 0 | 0 | 76 | 0 |
-| עברית ואוריינות | 3 | 0 | 0 | 3 | 0 |
-| עברית והבנת הנקרא | 3 | 0 | 0 | 3 | 0 |
-| עברית והבעה | 14 | 0 | 0 | 14 | 0 |
-| עברית וקריאה | 27 | 0 | 0 | 27 | 0 |
-| עיצוב ומדידה | 0 | 0 | 0 | 0 | 0 |
-| ערבית | 18 | 10 | 10 | 18 | 10 |
-| ערבית ותקשורת רב־לשונית | 8 | 0 | 0 | 8 | 0 |
-| ערבית ספרותית | 0 | 0 | 0 | 0 | 0 |
-| פיזיקה | 0 | 0 | 0 | 0 | 0 |
-| פיזיקה וייצוג נתונים | 0 | 0 | 0 | 0 | 0 |
-| פיזיקה ומודלים | 0 | 0 | 0 | 0 | 0 |
-| צורות וצבעים | 0 | 0 | 0 | 0 | 0 |
-| ציור ספירלות | 0 | 0 | 0 | 0 | 0 |
-| קבוצות | 0 | 0 | 0 | 0 | 0 |
-| קריאה אקדמית | 0 | 0 | 0 | 0 | 0 |
-| קריאה אקדמית ושיטות מחקר | 0 | 0 | 0 | 0 | 0 |
-| קריאה באנגלית | 21 | 20 | 20 | 21 | 20 |
-| קריאת מאמרים ותכנון מחקר | 0 | 0 | 0 | 0 | 0 |
-| ראייה מרחבית וגאומטריה | 3 | 0 | 0 | 3 | 0 |
-| שברים | 0 | 0 | 0 | 0 | 0 |
-| שיטות מחקר | 0 | 0 | 0 | 0 | 0 |
-| שיטות נומריות | 0 | 0 | 0 | 0 | 0 |
-| שפה | 0 | 0 | 0 | 0 | 0 |
-| שפה ומשחק בגן | 0 | 0 | 0 | 0 | 0 |
-| שפה וסיפור | 0 | 0 | 0 | 0 | 0 |
-| שפה, משחק ומיון | 0 | 0 | 0 | 0 | 0 |
-| תורת הגרפים | 0 | 0 | 0 | 0 | 0 |
-| תורת המספרים | 0 | 0 | 0 | 0 | 0 |
-| תכנון הוראה | 0 | 0 | 0 | 0 | 0 |
-| תכנון והסקה | 0 | 0 | 0 | 0 | 0 |
-| תכנון ורצף | 0 | 0 | 0 | 0 | 0 |
-| תכנון לימודים | 0 | 0 | 0 | 0 | 0 |
-| תכנון מהלכים | 0 | 0 | 0 | 0 | 0 |
-| תכנון פרויקט | 0 | 0 | 0 | 0 | 0 |
-| תכנות | 0 | 0 | 0 | 0 | 0 |
-| תנ״ך | 2 | 0 | 0 | 2 | 0 |
-| תנ״ך ולשון | 0 | 0 | 0 | 0 | 0 |
-| תנ״ך וספרות | 0 | 0 | 0 | 0 | 0 |
-| תנ״ך וקריאה צמודה | 2 | 0 | 0 | 2 | 0 |
-| תנועה ומנייה | 0 | 0 | 0 | 0 | 0 |
-| תנועה וקצב | 0 | 0 | 0 | 0 | 0 |
-
-
-### ה׳–ו׳
-
-| Subject | All levels | בסיס | ביניים | יישום | העמקה |
-| --- | --- | --- | --- | --- | --- |
-| All subjects | 171 | 11 | 13 | 166 | 11 |
-| אומנות | 0 | 0 | 0 | 0 | 0 |
-| אופטימיזציה | 0 | 0 | 0 | 0 | 0 |
-| אוריינות דיגיטלית | 2 | 0 | 0 | 2 | 0 |
-| אוריינות נתונים | 0 | 0 | 0 | 0 | 0 |
-| אוריינות נתונים בחינוך | 0 | 0 | 0 | 0 | 0 |
-| אוריינות פיננסית | 1 | 1 | 0 | 0 | 0 |
-| אוריינות פיננסית ומתמטיקה | 0 | 0 | 0 | 0 | 0 |
-| אזרחות | 0 | 0 | 0 | 0 | 0 |
-| אלגברה | 0 | 0 | 0 | 0 | 0 |
-| אלגברה וגאומטריה | 0 | 0 | 0 | 0 | 0 |
-| אלגברה לינארית | 0 | 0 | 0 | 0 | 0 |
-| אלגוריתמים | 0 | 0 | 0 | 0 | 0 |
-| אמנות ועיצוב | 0 | 0 | 0 | 0 | 0 |
-| אמנות חזותית וגאומטריה | 2 | 0 | 0 | 2 | 0 |
-| אמנות, מוסיקה ותכנון במה | 0 | 0 | 0 | 0 | 0 |
-| אנגלית | 42 | 10 | 10 | 42 | 10 |
-| אנגלית והבנת הנקרא | 10 | 10 | 10 | 10 | 10 |
-| אסטרטגיה | 0 | 0 | 0 | 0 | 0 |
-| ביולוגיה | 1 | 0 | 0 | 1 | 0 |
-| גאוגרפיה | 15 | 0 | 0 | 15 | 0 |
-| גאוגרפיה וחקלאות | 0 | 0 | 0 | 0 | 0 |
-| גאוגרפיה וחשיבה כמותית | 0 | 0 | 0 | 0 | 0 |
-| גאוגרפיה וייצוג מרחבי | 1 | 0 | 0 | 1 | 0 |
-| גאוגרפיה ומתמטיקה | 3 | 0 | 0 | 3 | 0 |
-| גאוגרפיה וקריאת מפות | 8 | 0 | 0 | 8 | 0 |
-| גאומטריה | 9 | 0 | 1 | 7 | 1 |
-| גאומטריה אנליטית | 0 | 0 | 0 | 0 | 0 |
-| גאומטריה ומשחק | 0 | 0 | 0 | 0 | 0 |
-| הבעה וקריאה | 20 | 0 | 0 | 20 | 0 |
-| הוראה | 0 | 0 | 0 | 0 | 0 |
-| היסטוריה | 0 | 0 | 0 | 0 | 0 |
-| הכנה למבחנים | 0 | 0 | 0 | 0 | 0 |
-| הכנה לפסיכומטרי | 0 | 0 | 0 | 0 | 0 |
-| הסקה מילולית | 0 | 0 | 0 | 0 | 0 |
-| הסתברות | 0 | 0 | 0 | 0 | 0 |
-| הקשבה ומשחק בגן | 0 | 0 | 0 | 0 | 0 |
-| זיכרון חזותי ושפה בגן | 0 | 0 | 0 | 0 | 0 |
-| חדו״א | 0 | 0 | 0 | 0 | 0 |
-| חומרים ותכונותיהם | 0 | 0 | 0 | 0 | 0 |
-| חושים | 0 | 0 | 0 | 0 | 0 |
-| חינוך גופני | 0 | 0 | 0 | 0 | 0 |
-| חינוך פיננסי | 0 | 0 | 0 | 0 | 0 |
-| חיפוש בינארי | 0 | 0 | 0 | 0 | 0 |
-| חישוב ציונים | 0 | 0 | 0 | 0 | 0 |
-| חקר, יצירה ותנועה | 0 | 0 | 0 | 0 | 0 |
-| חשבון | 5 | 0 | 2 | 3 | 0 |
-| חשבון וקריאת נתונים | 2 | 0 | 0 | 2 | 0 |
-| חשיבה אלגוריתמית | 0 | 0 | 0 | 0 | 0 |
-| חשיבה הנדסית וקריאת מידע | 4 | 0 | 0 | 4 | 0 |
-| חשיבה חישובית | 0 | 0 | 0 | 0 | 0 |
-| חשיבה כמותית ואקדמית | 0 | 0 | 0 | 0 | 0 |
-| חשיבה מרחבית | 0 | 0 | 0 | 0 | 0 |
-| חשיבה מתמטית | 0 | 0 | 0 | 0 | 0 |
-| טריגונומטריה | 0 | 0 | 0 | 0 | 0 |
-| ייצוג מספרים | 0 | 0 | 0 | 0 | 0 |
-| יסודות המחשב | 1 | 0 | 0 | 1 | 0 |
-| יצירה והתבוננות | 0 | 0 | 0 | 0 | 0 |
-| יצירה וחגים | 0 | 0 | 0 | 0 | 0 |
-| כימיה | 0 | 0 | 0 | 0 | 0 |
-| כלכלה | 0 | 0 | 0 | 0 | 0 |
-| כלכלה וקבלת החלטות | 0 | 0 | 0 | 0 | 0 |
-| כסף | 0 | 0 | 0 | 0 | 0 |
-| כתיבה | 0 | 0 | 0 | 0 | 0 |
-| כתיבה אקדמית | 0 | 0 | 0 | 0 | 0 |
-| כתיבה ומחקר | 0 | 0 | 0 | 0 | 0 |
-| כתיבה וקריאה מחקרית | 0 | 0 | 0 | 0 | 0 |
-| כתיבת סיפור | 0 | 0 | 0 | 0 | 0 |
-| לוגיקה | 0 | 0 | 0 | 0 | 0 |
-| לוח שנה | 0 | 0 | 0 | 0 | 0 |
-| למידה עצמאית | 0 | 0 | 0 | 0 | 0 |
-| למידה רגשית | 0 | 0 | 0 | 0 | 0 |
-| מדידה | 5 | 0 | 0 | 5 | 0 |
-| מדע וחלל | 3 | 0 | 0 | 3 | 0 |
-| מדע ותצפית | 2 | 0 | 0 | 2 | 0 |
-| מדעי המחשב | 1 | 0 | 0 | 1 | 0 |
-| מדעי המחשב ואמנות | 0 | 0 | 0 | 0 | 0 |
-| מדעי המחשב וחשיבה אלגוריתמית | 0 | 0 | 0 | 0 | 0 |
-| מדעי המחשב ומדיה | 0 | 0 | 0 | 0 | 0 |
-| מדעי כדור הארץ | 2 | 0 | 0 | 2 | 0 |
-| מדעים | 16 | 0 | 0 | 16 | 0 |
-| מדעים והתנסות | 4 | 0 | 0 | 4 | 0 |
-| מדעים ומתמטיקה | 0 | 0 | 0 | 0 | 0 |
-| מדעים ונתונים | 0 | 0 | 0 | 0 | 0 |
-| מדעים וקריאת טבלה | 0 | 0 | 0 | 0 | 0 |
-| מודעות לצליל | 0 | 0 | 0 | 0 | 0 |
-| מוזיקה והאזנה | 0 | 0 | 0 | 0 | 0 |
-| מוזיקה ומתמטיקה | 0 | 0 | 0 | 0 | 0 |
-| מוזיקה וקצב | 2 | 0 | 0 | 2 | 0 |
-| מוזיקה ותנועה | 0 | 0 | 0 | 0 | 0 |
-| מוטוריקה עדינה | 0 | 0 | 0 | 0 | 0 |
-| מוכנות לקריאה | 0 | 0 | 0 | 0 | 0 |
-| מיומנויות למידה | 0 | 0 | 0 | 0 | 0 |
-| מיון | 0 | 0 | 0 | 0 | 0 |
-| מלאכה, תקשורת ומדידה | 0 | 0 | 0 | 0 | 0 |
-| מערכת צירים | 0 | 0 | 0 | 0 | 0 |
-| מפת משחק | 0 | 0 | 0 | 0 | 0 |
-| משוואות | 0 | 0 | 0 | 0 | 0 |
-| משחק וחקר חפצים | 0 | 0 | 0 | 0 | 0 |
-| משחק וחשיבה בגן | 0 | 0 | 0 | 0 | 0 |
-| משחק ותנועה | 0 | 0 | 0 | 0 | 0 |
-| משחק סמלי ושפה | 0 | 0 | 0 | 0 | 0 |
-| משחקי תנועה והקשבה | 0 | 0 | 0 | 0 | 0 |
-| מתמטיקה | 50 | 0 | 3 | 46 | 1 |
-| מתמטיקה בדידה | 0 | 0 | 0 | 0 | 0 |
-| מתמטיקה ולוחות שנה | 0 | 0 | 0 | 0 | 0 |
-| מתמטיקה ומדידה | 3 | 0 | 0 | 3 | 0 |
-| מתמטיקה וקריאה מדעית | 0 | 0 | 0 | 0 | 0 |
-| מתמטיקה לבגרות | 0 | 0 | 0 | 0 | 0 |
-| מתמטיקה שימושית | 0 | 0 | 0 | 0 | 0 |
-| ניהול פרויקטים וחשיבה כמותית | 0 | 0 | 0 | 0 | 0 |
-| ניווט | 0 | 0 | 0 | 0 | 0 |
-| סביבה אוריינית | 0 | 0 | 0 | 0 | 0 |
-| סדר פעולות | 0 | 0 | 0 | 0 | 0 |
-| סטודנטים | 0 | 0 | 0 | 0 | 0 |
-| סטטיסטיקה | 0 | 0 | 0 | 0 | 0 |
-| סטטיסטיקה וחינוך | 0 | 0 | 0 | 0 | 0 |
-| סטטיסטיקה וכלכלה | 0 | 0 | 0 | 0 | 0 |
-| סטטיסטיקה וקריאת נתונים | 0 | 0 | 0 | 0 | 0 |
-| סידור במרחב | 0 | 0 | 0 | 0 | 0 |
-| ספרות | 0 | 0 | 0 | 0 | 0 |
-| ספרות ותיאטרון | 0 | 0 | 0 | 0 | 0 |
-| עברית | 7 | 0 | 0 | 7 | 0 |
-| עברית ואוריינות | 0 | 0 | 0 | 0 | 0 |
-| עברית והבנת הנקרא | 3 | 0 | 0 | 3 | 0 |
-| עברית והבעה | 3 | 0 | 0 | 3 | 0 |
-| עברית וקריאה | 0 | 0 | 0 | 0 | 0 |
-| עיצוב ומדידה | 0 | 0 | 0 | 0 | 0 |
-| ערבית | 8 | 0 | 0 | 8 | 0 |
-| ערבית ותקשורת רב־לשונית | 8 | 0 | 0 | 8 | 0 |
-| ערבית ספרותית | 0 | 0 | 0 | 0 | 0 |
-| פיזיקה | 0 | 0 | 0 | 0 | 0 |
-| פיזיקה וייצוג נתונים | 0 | 0 | 0 | 0 | 0 |
-| פיזיקה ומודלים | 0 | 0 | 0 | 0 | 0 |
-| צורות וצבעים | 0 | 0 | 0 | 0 | 0 |
-| ציור ספירלות | 0 | 0 | 0 | 0 | 0 |
-| קבוצות | 0 | 0 | 0 | 0 | 0 |
-| קריאה אקדמית | 0 | 0 | 0 | 0 | 0 |
-| קריאה אקדמית ושיטות מחקר | 0 | 0 | 0 | 0 | 0 |
-| קריאה באנגלית | 10 | 10 | 10 | 10 | 10 |
-| קריאת מאמרים ותכנון מחקר | 0 | 0 | 0 | 0 | 0 |
-| ראייה מרחבית וגאומטריה | 3 | 0 | 0 | 3 | 0 |
-| שברים | 0 | 0 | 0 | 0 | 0 |
-| שיטות מחקר | 0 | 0 | 0 | 0 | 0 |
-| שיטות נומריות | 0 | 0 | 0 | 0 | 0 |
-| שפה | 0 | 0 | 0 | 0 | 0 |
-| שפה ומשחק בגן | 0 | 0 | 0 | 0 | 0 |
-| שפה וסיפור | 0 | 0 | 0 | 0 | 0 |
-| שפה, משחק ומיון | 0 | 0 | 0 | 0 | 0 |
-| תורת הגרפים | 0 | 0 | 0 | 0 | 0 |
-| תורת המספרים | 0 | 0 | 0 | 0 | 0 |
-| תכנון הוראה | 0 | 0 | 0 | 0 | 0 |
-| תכנון והסקה | 0 | 0 | 0 | 0 | 0 |
-| תכנון ורצף | 0 | 0 | 0 | 0 | 0 |
-| תכנון לימודים | 0 | 0 | 0 | 0 | 0 |
-| תכנון מהלכים | 0 | 0 | 0 | 0 | 0 |
-| תכנון פרויקט | 0 | 0 | 0 | 0 | 0 |
-| תכנות | 0 | 0 | 0 | 0 | 0 |
-| תנ״ך | 2 | 0 | 0 | 2 | 0 |
-| תנ״ך ולשון | 0 | 0 | 0 | 0 | 0 |
-| תנ״ך וספרות | 0 | 0 | 0 | 0 | 0 |
-| תנ״ך וקריאה צמודה | 2 | 0 | 0 | 2 | 0 |
-| תנועה ומנייה | 0 | 0 | 0 | 0 | 0 |
-| תנועה וקצב | 0 | 0 | 0 | 0 | 0 |
-
 
 ### גן 4–5
 
 | Subject | All levels | בסיס | ביניים | יישום | העמקה |
 | --- | --- | --- | --- | --- | --- |
-| All subjects | 85 | 21 | 20 | 84 | 20 |
 | אומנות | 1 | 0 | 0 | 1 | 0 |
-| אופטימיזציה | 0 | 0 | 0 | 0 | 0 |
-| אוריינות דיגיטלית | 0 | 0 | 0 | 0 | 0 |
-| אוריינות נתונים | 0 | 0 | 0 | 0 | 0 |
-| אוריינות נתונים בחינוך | 0 | 0 | 0 | 0 | 0 |
-| אוריינות פיננסית | 0 | 0 | 0 | 0 | 0 |
-| אוריינות פיננסית ומתמטיקה | 0 | 0 | 0 | 0 | 0 |
-| אזרחות | 0 | 0 | 0 | 0 | 0 |
-| אלגברה | 0 | 0 | 0 | 0 | 0 |
-| אלגברה וגאומטריה | 0 | 0 | 0 | 0 | 0 |
-| אלגברה לינארית | 0 | 0 | 0 | 0 | 0 |
-| אלגוריתמים | 0 | 0 | 0 | 0 | 0 |
-| אמנות ועיצוב | 0 | 0 | 0 | 0 | 0 |
-| אמנות חזותית וגאומטריה | 0 | 0 | 0 | 0 | 0 |
-| אמנות, מוסיקה ותכנון במה | 0 | 0 | 0 | 0 | 0 |
 | אנגלית | 10 | 10 | 10 | 10 | 10 |
-| אנגלית והבנת הנקרא | 0 | 0 | 0 | 0 | 0 |
-| אסטרטגיה | 0 | 0 | 0 | 0 | 0 |
-| ביולוגיה | 0 | 0 | 0 | 0 | 0 |
-| גאוגרפיה | 0 | 0 | 0 | 0 | 0 |
-| גאוגרפיה וחקלאות | 0 | 0 | 0 | 0 | 0 |
-| גאוגרפיה וחשיבה כמותית | 0 | 0 | 0 | 0 | 0 |
-| גאוגרפיה וייצוג מרחבי | 0 | 0 | 0 | 0 | 0 |
-| גאוגרפיה ומתמטיקה | 0 | 0 | 0 | 0 | 0 |
-| גאוגרפיה וקריאת מפות | 0 | 0 | 0 | 0 | 0 |
-| גאומטריה | 0 | 0 | 0 | 0 | 0 |
-| גאומטריה אנליטית | 0 | 0 | 0 | 0 | 0 |
-| גאומטריה ומשחק | 0 | 0 | 0 | 0 | 0 |
-| הבעה וקריאה | 0 | 0 | 0 | 0 | 0 |
-| הוראה | 0 | 0 | 0 | 0 | 0 |
-| היסטוריה | 0 | 0 | 0 | 0 | 0 |
-| הכנה למבחנים | 0 | 0 | 0 | 0 | 0 |
-| הכנה לפסיכומטרי | 0 | 0 | 0 | 0 | 0 |
-| הסקה מילולית | 0 | 0 | 0 | 0 | 0 |
-| הסתברות | 0 | 0 | 0 | 0 | 0 |
-| הקשבה ומשחק בגן | 0 | 0 | 0 | 0 | 0 |
-| זיכרון חזותי ושפה בגן | 0 | 0 | 0 | 0 | 0 |
-| חדו״א | 0 | 0 | 0 | 0 | 0 |
-| חומרים ותכונותיהם | 0 | 0 | 0 | 0 | 0 |
-| חושים | 0 | 0 | 0 | 0 | 0 |
-| חינוך גופני | 0 | 0 | 0 | 0 | 0 |
-| חינוך פיננסי | 0 | 0 | 0 | 0 | 0 |
-| חיפוש בינארי | 0 | 0 | 0 | 0 | 0 |
-| חישוב ציונים | 0 | 0 | 0 | 0 | 0 |
 | חקר, יצירה ותנועה | 6 | 0 | 0 | 6 | 0 |
-| חשבון | 0 | 0 | 0 | 0 | 0 |
-| חשבון וקריאת נתונים | 0 | 0 | 0 | 0 | 0 |
-| חשיבה אלגוריתמית | 0 | 0 | 0 | 0 | 0 |
-| חשיבה הנדסית וקריאת מידע | 0 | 0 | 0 | 0 | 0 |
-| חשיבה חישובית | 0 | 0 | 0 | 0 | 0 |
-| חשיבה כמותית ואקדמית | 0 | 0 | 0 | 0 | 0 |
-| חשיבה מרחבית | 0 | 0 | 0 | 0 | 0 |
+| חשבון | 10 | 10 | 10 | 10 | 10 |
 | חשיבה מתמטית | 6 | 0 | 0 | 6 | 0 |
-| טריגונומטריה | 0 | 0 | 0 | 0 | 0 |
-| ייצוג מספרים | 0 | 0 | 0 | 0 | 0 |
-| יסודות המחשב | 0 | 0 | 0 | 0 | 0 |
 | יצירה והתבוננות | 4 | 0 | 0 | 4 | 0 |
 | יצירה וחגים | 0 | 0 | 0 | 0 | 0 |
-| כימיה | 0 | 0 | 0 | 0 | 0 |
-| כלכלה | 0 | 0 | 0 | 0 | 0 |
-| כלכלה וקבלת החלטות | 0 | 0 | 0 | 0 | 0 |
-| כסף | 0 | 0 | 0 | 0 | 0 |
-| כתיבה | 0 | 0 | 0 | 0 | 0 |
-| כתיבה אקדמית | 0 | 0 | 0 | 0 | 0 |
-| כתיבה ומחקר | 0 | 0 | 0 | 0 | 0 |
-| כתיבה וקריאה מחקרית | 0 | 0 | 0 | 0 | 0 |
-| כתיבת סיפור | 0 | 0 | 0 | 0 | 0 |
-| לוגיקה | 0 | 0 | 0 | 0 | 0 |
-| לוח שנה | 0 | 0 | 0 | 0 | 0 |
-| למידה עצמאית | 0 | 0 | 0 | 0 | 0 |
 | למידה רגשית | 3 | 1 | 0 | 2 | 0 |
-| מדידה | 0 | 0 | 0 | 0 | 0 |
-| מדע וחלל | 0 | 0 | 0 | 0 | 0 |
-| מדע ותצפית | 0 | 0 | 0 | 0 | 0 |
-| מדעי המחשב | 0 | 0 | 0 | 0 | 0 |
-| מדעי המחשב ואמנות | 0 | 0 | 0 | 0 | 0 |
-| מדעי המחשב וחשיבה אלגוריתמית | 0 | 0 | 0 | 0 | 0 |
-| מדעי המחשב ומדיה | 0 | 0 | 0 | 0 | 0 |
-| מדעי כדור הארץ | 0 | 0 | 0 | 0 | 0 |
-| מדעים | 0 | 0 | 0 | 0 | 0 |
-| מדעים והתנסות | 0 | 0 | 0 | 0 | 0 |
-| מדעים ומתמטיקה | 0 | 0 | 0 | 0 | 0 |
-| מדעים ונתונים | 0 | 0 | 0 | 0 | 0 |
-| מדעים וקריאת טבלה | 0 | 0 | 0 | 0 | 0 |
 | מודעות לצליל | 2 | 0 | 0 | 2 | 0 |
-| מוזיקה והאזנה | 0 | 0 | 0 | 0 | 0 |
-| מוזיקה ומתמטיקה | 0 | 0 | 0 | 0 | 0 |
 | מוזיקה וקצב | 10 | 10 | 10 | 10 | 10 |
-| מוזיקה ותנועה | 0 | 0 | 0 | 0 | 0 |
-| מוטוריקה עדינה | 0 | 0 | 0 | 0 | 0 |
-| מוכנות לקריאה | 0 | 0 | 0 | 0 | 0 |
-| מיומנויות למידה | 0 | 0 | 0 | 0 | 0 |
-| מיון | 0 | 0 | 0 | 0 | 0 |
-| מלאכה, תקשורת ומדידה | 0 | 0 | 0 | 0 | 0 |
-| מערכת צירים | 0 | 0 | 0 | 0 | 0 |
-| מפת משחק | 0 | 0 | 0 | 0 | 0 |
-| משוואות | 0 | 0 | 0 | 0 | 0 |
-| משחק וחקר חפצים | 0 | 0 | 0 | 0 | 0 |
-| משחק וחשיבה בגן | 0 | 0 | 0 | 0 | 0 |
-| משחק ותנועה | 0 | 0 | 0 | 0 | 0 |
-| משחק סמלי ושפה | 0 | 0 | 0 | 0 | 0 |
+| מוכנות לקריאה | 10 | 10 | 10 | 10 | 10 |
 | משחקי תנועה והקשבה | 3 | 0 | 0 | 3 | 0 |
-| מתמטיקה | 12 | 0 | 0 | 12 | 0 |
-| מתמטיקה בדידה | 0 | 0 | 0 | 0 | 0 |
-| מתמטיקה ולוחות שנה | 0 | 0 | 0 | 0 | 0 |
-| מתמטיקה ומדידה | 0 | 0 | 0 | 0 | 0 |
-| מתמטיקה וקריאה מדעית | 0 | 0 | 0 | 0 | 0 |
-| מתמטיקה לבגרות | 0 | 0 | 0 | 0 | 0 |
-| מתמטיקה שימושית | 0 | 0 | 0 | 0 | 0 |
-| ניהול פרויקטים וחשיבה כמותית | 0 | 0 | 0 | 0 | 0 |
-| ניווט | 0 | 0 | 0 | 0 | 0 |
-| סביבה אוריינית | 0 | 0 | 0 | 0 | 0 |
-| סדר פעולות | 0 | 0 | 0 | 0 | 0 |
-| סטודנטים | 0 | 0 | 0 | 0 | 0 |
-| סטטיסטיקה | 0 | 0 | 0 | 0 | 0 |
-| סטטיסטיקה וחינוך | 0 | 0 | 0 | 0 | 0 |
-| סטטיסטיקה וכלכלה | 0 | 0 | 0 | 0 | 0 |
-| סטטיסטיקה וקריאת נתונים | 0 | 0 | 0 | 0 | 0 |
-| סידור במרחב | 0 | 0 | 0 | 0 | 0 |
+| מתמטיקה | 22 | 10 | 10 | 22 | 10 |
 | ספרות | 3 | 0 | 0 | 3 | 0 |
-| ספרות ותיאטרון | 0 | 0 | 0 | 0 | 0 |
-| עברית | 0 | 0 | 0 | 0 | 0 |
-| עברית ואוריינות | 0 | 0 | 0 | 0 | 0 |
-| עברית והבנת הנקרא | 0 | 0 | 0 | 0 | 0 |
-| עברית והבעה | 0 | 0 | 0 | 0 | 0 |
-| עברית וקריאה | 0 | 0 | 0 | 0 | 0 |
-| עיצוב ומדידה | 0 | 0 | 0 | 0 | 0 |
-| ערבית | 0 | 0 | 0 | 0 | 0 |
-| ערבית ותקשורת רב־לשונית | 0 | 0 | 0 | 0 | 0 |
-| ערבית ספרותית | 0 | 0 | 0 | 0 | 0 |
-| פיזיקה | 0 | 0 | 0 | 0 | 0 |
-| פיזיקה וייצוג נתונים | 0 | 0 | 0 | 0 | 0 |
-| פיזיקה ומודלים | 0 | 0 | 0 | 0 | 0 |
 | צורות וצבעים | 1 | 0 | 0 | 1 | 0 |
-| ציור ספירלות | 0 | 0 | 0 | 0 | 0 |
-| קבוצות | 0 | 0 | 0 | 0 | 0 |
-| קריאה אקדמית | 0 | 0 | 0 | 0 | 0 |
-| קריאה אקדמית ושיטות מחקר | 0 | 0 | 0 | 0 | 0 |
-| קריאה באנגלית | 0 | 0 | 0 | 0 | 0 |
-| קריאת מאמרים ותכנון מחקר | 0 | 0 | 0 | 0 | 0 |
-| ראייה מרחבית וגאומטריה | 0 | 0 | 0 | 0 | 0 |
-| שברים | 0 | 0 | 0 | 0 | 0 |
-| שיטות מחקר | 0 | 0 | 0 | 0 | 0 |
-| שיטות נומריות | 0 | 0 | 0 | 0 | 0 |
-| שפה | 0 | 0 | 0 | 0 | 0 |
-| שפה ומשחק בגן | 0 | 0 | 0 | 0 | 0 |
 | שפה וסיפור | 3 | 0 | 0 | 3 | 0 |
 | שפה, משחק ומיון | 27 | 0 | 0 | 27 | 0 |
-| תורת הגרפים | 0 | 0 | 0 | 0 | 0 |
-| תורת המספרים | 0 | 0 | 0 | 0 | 0 |
-| תכנון הוראה | 0 | 0 | 0 | 0 | 0 |
-| תכנון והסקה | 0 | 0 | 0 | 0 | 0 |
-| תכנון ורצף | 0 | 0 | 0 | 0 | 0 |
-| תכנון לימודים | 0 | 0 | 0 | 0 | 0 |
-| תכנון מהלכים | 0 | 0 | 0 | 0 | 0 |
-| תכנון פרויקט | 0 | 0 | 0 | 0 | 0 |
-| תכנות | 0 | 0 | 0 | 0 | 0 |
-| תנ״ך | 0 | 0 | 0 | 0 | 0 |
-| תנ״ך ולשון | 0 | 0 | 0 | 0 | 0 |
-| תנ״ך וספרות | 0 | 0 | 0 | 0 | 0 |
-| תנ״ך וקריאה צמודה | 0 | 0 | 0 | 0 | 0 |
-| תנועה ומנייה | 0 | 0 | 0 | 0 | 0 |
-| תנועה וקצב | 0 | 0 | 0 | 0 | 0 |
-
-
-### ג׳
-
-| Subject | All levels | בסיס | ביניים | יישום | העמקה |
-| --- | --- | --- | --- | --- | --- |
-| All subjects | 137 | 21 | 20 | 136 | 20 |
-| אומנות | 0 | 0 | 0 | 0 | 0 |
-| אופטימיזציה | 0 | 0 | 0 | 0 | 0 |
-| אוריינות דיגיטלית | 0 | 0 | 0 | 0 | 0 |
-| אוריינות נתונים | 0 | 0 | 0 | 0 | 0 |
-| אוריינות נתונים בחינוך | 0 | 0 | 0 | 0 | 0 |
-| אוריינות פיננסית | 0 | 0 | 0 | 0 | 0 |
-| אוריינות פיננסית ומתמטיקה | 0 | 0 | 0 | 0 | 0 |
-| אזרחות | 0 | 0 | 0 | 0 | 0 |
-| אלגברה | 0 | 0 | 0 | 0 | 0 |
-| אלגברה וגאומטריה | 0 | 0 | 0 | 0 | 0 |
-| אלגברה לינארית | 0 | 0 | 0 | 0 | 0 |
-| אלגוריתמים | 0 | 0 | 0 | 0 | 0 |
-| אמנות ועיצוב | 0 | 0 | 0 | 0 | 0 |
-| אמנות חזותית וגאומטריה | 0 | 0 | 0 | 0 | 0 |
-| אמנות, מוסיקה ותכנון במה | 0 | 0 | 0 | 0 | 0 |
-| אנגלית | 14 | 10 | 10 | 14 | 10 |
-| אנגלית והבנת הנקרא | 10 | 10 | 10 | 10 | 10 |
-| אסטרטגיה | 0 | 0 | 0 | 0 | 0 |
-| ביולוגיה | 0 | 0 | 0 | 0 | 0 |
-| גאוגרפיה | 0 | 0 | 0 | 0 | 0 |
-| גאוגרפיה וחקלאות | 0 | 0 | 0 | 0 | 0 |
-| גאוגרפיה וחשיבה כמותית | 0 | 0 | 0 | 0 | 0 |
-| גאוגרפיה וייצוג מרחבי | 0 | 0 | 0 | 0 | 0 |
-| גאוגרפיה ומתמטיקה | 0 | 0 | 0 | 0 | 0 |
-| גאוגרפיה וקריאת מפות | 0 | 0 | 0 | 0 | 0 |
-| גאומטריה | 0 | 0 | 0 | 0 | 0 |
-| גאומטריה אנליטית | 0 | 0 | 0 | 0 | 0 |
-| גאומטריה ומשחק | 0 | 0 | 0 | 0 | 0 |
-| הבעה וקריאה | 0 | 0 | 0 | 0 | 0 |
-| הוראה | 0 | 0 | 0 | 0 | 0 |
-| היסטוריה | 0 | 0 | 0 | 0 | 0 |
-| הכנה למבחנים | 0 | 0 | 0 | 0 | 0 |
-| הכנה לפסיכומטרי | 0 | 0 | 0 | 0 | 0 |
-| הסקה מילולית | 0 | 0 | 0 | 0 | 0 |
-| הסתברות | 0 | 0 | 0 | 0 | 0 |
-| הקשבה ומשחק בגן | 0 | 0 | 0 | 0 | 0 |
-| זיכרון חזותי ושפה בגן | 0 | 0 | 0 | 0 | 0 |
-| חדו״א | 0 | 0 | 0 | 0 | 0 |
-| חומרים ותכונותיהם | 0 | 0 | 0 | 0 | 0 |
-| חושים | 0 | 0 | 0 | 0 | 0 |
-| חינוך גופני | 0 | 0 | 0 | 0 | 0 |
-| חינוך פיננסי | 0 | 0 | 0 | 0 | 0 |
-| חיפוש בינארי | 0 | 0 | 0 | 0 | 0 |
-| חישוב ציונים | 0 | 0 | 0 | 0 | 0 |
-| חקר, יצירה ותנועה | 0 | 0 | 0 | 0 | 0 |
-| חשבון | 1 | 0 | 0 | 1 | 0 |
-| חשבון וקריאת נתונים | 0 | 0 | 0 | 0 | 0 |
-| חשיבה אלגוריתמית | 0 | 0 | 0 | 0 | 0 |
-| חשיבה הנדסית וקריאת מידע | 0 | 0 | 0 | 0 | 0 |
-| חשיבה חישובית | 0 | 0 | 0 | 0 | 0 |
-| חשיבה כמותית ואקדמית | 0 | 0 | 0 | 0 | 0 |
-| חשיבה מרחבית | 0 | 0 | 0 | 0 | 0 |
-| חשיבה מתמטית | 0 | 0 | 0 | 0 | 0 |
-| טריגונומטריה | 0 | 0 | 0 | 0 | 0 |
-| ייצוג מספרים | 0 | 0 | 0 | 0 | 0 |
-| יסודות המחשב | 0 | 0 | 0 | 0 | 0 |
-| יצירה והתבוננות | 0 | 0 | 0 | 0 | 0 |
-| יצירה וחגים | 0 | 0 | 0 | 0 | 0 |
-| כימיה | 0 | 0 | 0 | 0 | 0 |
-| כלכלה | 0 | 0 | 0 | 0 | 0 |
-| כלכלה וקבלת החלטות | 0 | 0 | 0 | 0 | 0 |
-| כסף | 0 | 0 | 0 | 0 | 0 |
-| כתיבה | 0 | 0 | 0 | 0 | 0 |
-| כתיבה אקדמית | 0 | 0 | 0 | 0 | 0 |
-| כתיבה ומחקר | 0 | 0 | 0 | 0 | 0 |
-| כתיבה וקריאה מחקרית | 0 | 0 | 0 | 0 | 0 |
-| כתיבת סיפור | 0 | 0 | 0 | 0 | 0 |
-| לוגיקה | 0 | 0 | 0 | 0 | 0 |
-| לוח שנה | 0 | 0 | 0 | 0 | 0 |
-| למידה עצמאית | 0 | 0 | 0 | 0 | 0 |
-| למידה רגשית | 0 | 0 | 0 | 0 | 0 |
-| מדידה | 5 | 0 | 0 | 5 | 0 |
-| מדע וחלל | 0 | 0 | 0 | 0 | 0 |
-| מדע ותצפית | 0 | 0 | 0 | 0 | 0 |
-| מדעי המחשב | 0 | 0 | 0 | 0 | 0 |
-| מדעי המחשב ואמנות | 0 | 0 | 0 | 0 | 0 |
-| מדעי המחשב וחשיבה אלגוריתמית | 0 | 0 | 0 | 0 | 0 |
-| מדעי המחשב ומדיה | 0 | 0 | 0 | 0 | 0 |
-| מדעי כדור הארץ | 0 | 0 | 0 | 0 | 0 |
-| מדעים | 10 | 0 | 0 | 10 | 0 |
-| מדעים והתנסות | 0 | 0 | 0 | 0 | 0 |
-| מדעים ומתמטיקה | 3 | 0 | 0 | 3 | 0 |
-| מדעים ונתונים | 0 | 0 | 0 | 0 | 0 |
-| מדעים וקריאת טבלה | 0 | 0 | 0 | 0 | 0 |
-| מודעות לצליל | 0 | 0 | 0 | 0 | 0 |
-| מוזיקה והאזנה | 0 | 0 | 0 | 0 | 0 |
-| מוזיקה ומתמטיקה | 0 | 0 | 0 | 0 | 0 |
-| מוזיקה וקצב | 0 | 0 | 0 | 0 | 0 |
-| מוזיקה ותנועה | 0 | 0 | 0 | 0 | 0 |
-| מוטוריקה עדינה | 0 | 0 | 0 | 0 | 0 |
-| מוכנות לקריאה | 0 | 0 | 0 | 0 | 0 |
-| מיומנויות למידה | 0 | 0 | 0 | 0 | 0 |
-| מיון | 0 | 0 | 0 | 0 | 0 |
-| מלאכה, תקשורת ומדידה | 5 | 0 | 0 | 5 | 0 |
-| מערכת צירים | 0 | 0 | 0 | 0 | 0 |
-| מפת משחק | 0 | 0 | 0 | 0 | 0 |
-| משוואות | 0 | 0 | 0 | 0 | 0 |
-| משחק וחקר חפצים | 0 | 0 | 0 | 0 | 0 |
-| משחק וחשיבה בגן | 0 | 0 | 0 | 0 | 0 |
-| משחק ותנועה | 0 | 0 | 0 | 0 | 0 |
-| משחק סמלי ושפה | 0 | 0 | 0 | 0 | 0 |
-| משחקי תנועה והקשבה | 0 | 0 | 0 | 0 | 0 |
-| מתמטיקה | 42 | 1 | 0 | 41 | 0 |
-| מתמטיקה בדידה | 0 | 0 | 0 | 0 | 0 |
-| מתמטיקה ולוחות שנה | 0 | 0 | 0 | 0 | 0 |
-| מתמטיקה ומדידה | 0 | 0 | 0 | 0 | 0 |
-| מתמטיקה וקריאה מדעית | 0 | 0 | 0 | 0 | 0 |
-| מתמטיקה לבגרות | 0 | 0 | 0 | 0 | 0 |
-| מתמטיקה שימושית | 0 | 0 | 0 | 0 | 0 |
-| ניהול פרויקטים וחשיבה כמותית | 0 | 0 | 0 | 0 | 0 |
-| ניווט | 0 | 0 | 0 | 0 | 0 |
-| סביבה אוריינית | 0 | 0 | 0 | 0 | 0 |
-| סדר פעולות | 0 | 0 | 0 | 0 | 0 |
-| סטודנטים | 0 | 0 | 0 | 0 | 0 |
-| סטטיסטיקה | 0 | 0 | 0 | 0 | 0 |
-| סטטיסטיקה וחינוך | 0 | 0 | 0 | 0 | 0 |
-| סטטיסטיקה וכלכלה | 0 | 0 | 0 | 0 | 0 |
-| סטטיסטיקה וקריאת נתונים | 0 | 0 | 0 | 0 | 0 |
-| סידור במרחב | 0 | 0 | 0 | 0 | 0 |
-| ספרות | 0 | 0 | 0 | 0 | 0 |
-| ספרות ותיאטרון | 0 | 0 | 0 | 0 | 0 |
-| עברית | 59 | 0 | 0 | 59 | 0 |
-| עברית ואוריינות | 3 | 0 | 0 | 3 | 0 |
-| עברית והבנת הנקרא | 0 | 0 | 0 | 0 | 0 |
-| עברית והבעה | 11 | 0 | 0 | 11 | 0 |
-| עברית וקריאה | 27 | 0 | 0 | 27 | 0 |
-| עיצוב ומדידה | 0 | 0 | 0 | 0 | 0 |
-| ערבית | 10 | 10 | 10 | 10 | 10 |
-| ערבית ותקשורת רב־לשונית | 0 | 0 | 0 | 0 | 0 |
-| ערבית ספרותית | 0 | 0 | 0 | 0 | 0 |
-| פיזיקה | 0 | 0 | 0 | 0 | 0 |
-| פיזיקה וייצוג נתונים | 0 | 0 | 0 | 0 | 0 |
-| פיזיקה ומודלים | 0 | 0 | 0 | 0 | 0 |
-| צורות וצבעים | 0 | 0 | 0 | 0 | 0 |
-| ציור ספירלות | 0 | 0 | 0 | 0 | 0 |
-| קבוצות | 0 | 0 | 0 | 0 | 0 |
-| קריאה אקדמית | 0 | 0 | 0 | 0 | 0 |
-| קריאה אקדמית ושיטות מחקר | 0 | 0 | 0 | 0 | 0 |
-| קריאה באנגלית | 11 | 10 | 10 | 11 | 10 |
-| קריאת מאמרים ותכנון מחקר | 0 | 0 | 0 | 0 | 0 |
-| ראייה מרחבית וגאומטריה | 0 | 0 | 0 | 0 | 0 |
-| שברים | 0 | 0 | 0 | 0 | 0 |
-| שיטות מחקר | 0 | 0 | 0 | 0 | 0 |
-| שיטות נומריות | 0 | 0 | 0 | 0 | 0 |
-| שפה | 0 | 0 | 0 | 0 | 0 |
-| שפה ומשחק בגן | 0 | 0 | 0 | 0 | 0 |
-| שפה וסיפור | 0 | 0 | 0 | 0 | 0 |
-| שפה, משחק ומיון | 0 | 0 | 0 | 0 | 0 |
-| תורת הגרפים | 0 | 0 | 0 | 0 | 0 |
-| תורת המספרים | 0 | 0 | 0 | 0 | 0 |
-| תכנון הוראה | 0 | 0 | 0 | 0 | 0 |
-| תכנון והסקה | 0 | 0 | 0 | 0 | 0 |
-| תכנון ורצף | 0 | 0 | 0 | 0 | 0 |
-| תכנון לימודים | 0 | 0 | 0 | 0 | 0 |
-| תכנון מהלכים | 0 | 0 | 0 | 0 | 0 |
-| תכנון פרויקט | 0 | 0 | 0 | 0 | 0 |
-| תכנות | 0 | 0 | 0 | 0 | 0 |
-| תנ״ך | 0 | 0 | 0 | 0 | 0 |
-| תנ״ך ולשון | 0 | 0 | 0 | 0 | 0 |
-| תנ״ך וספרות | 0 | 0 | 0 | 0 | 0 |
-| תנ״ך וקריאה צמודה | 0 | 0 | 0 | 0 | 0 |
-| תנועה ומנייה | 0 | 0 | 0 | 0 | 0 |
-| תנועה וקצב | 0 | 0 | 0 | 0 | 0 |
-
-
-### ד׳
-
-| Subject | All levels | בסיס | ביניים | יישום | העמקה |
-| --- | --- | --- | --- | --- | --- |
-| All subjects | 191 | 11 | 13 | 186 | 11 |
-| אומנות | 0 | 0 | 0 | 0 | 0 |
-| אופטימיזציה | 0 | 0 | 0 | 0 | 0 |
-| אוריינות דיגיטלית | 2 | 0 | 0 | 2 | 0 |
-| אוריינות נתונים | 0 | 0 | 0 | 0 | 0 |
-| אוריינות נתונים בחינוך | 0 | 0 | 0 | 0 | 0 |
-| אוריינות פיננסית | 1 | 1 | 0 | 0 | 0 |
-| אוריינות פיננסית ומתמטיקה | 0 | 0 | 0 | 0 | 0 |
-| אזרחות | 0 | 0 | 0 | 0 | 0 |
-| אלגברה | 0 | 0 | 0 | 0 | 0 |
-| אלגברה וגאומטריה | 0 | 0 | 0 | 0 | 0 |
-| אלגברה לינארית | 0 | 0 | 0 | 0 | 0 |
-| אלגוריתמים | 0 | 0 | 0 | 0 | 0 |
-| אמנות ועיצוב | 0 | 0 | 0 | 0 | 0 |
-| אמנות חזותית וגאומטריה | 2 | 0 | 0 | 2 | 0 |
-| אמנות, מוסיקה ותכנון במה | 0 | 0 | 0 | 0 | 0 |
-| אנגלית | 46 | 10 | 10 | 46 | 10 |
-| אנגלית והבנת הנקרא | 10 | 10 | 10 | 10 | 10 |
-| אסטרטגיה | 0 | 0 | 0 | 0 | 0 |
-| ביולוגיה | 1 | 0 | 0 | 1 | 0 |
-| גאוגרפיה | 15 | 0 | 0 | 15 | 0 |
-| גאוגרפיה וחקלאות | 0 | 0 | 0 | 0 | 0 |
-| גאוגרפיה וחשיבה כמותית | 0 | 0 | 0 | 0 | 0 |
-| גאוגרפיה וייצוג מרחבי | 1 | 0 | 0 | 1 | 0 |
-| גאוגרפיה ומתמטיקה | 3 | 0 | 0 | 3 | 0 |
-| גאוגרפיה וקריאת מפות | 8 | 0 | 0 | 8 | 0 |
-| גאומטריה | 9 | 0 | 1 | 7 | 1 |
-| גאומטריה אנליטית | 0 | 0 | 0 | 0 | 0 |
-| גאומטריה ומשחק | 0 | 0 | 0 | 0 | 0 |
-| הבעה וקריאה | 20 | 0 | 0 | 20 | 0 |
-| הוראה | 0 | 0 | 0 | 0 | 0 |
-| היסטוריה | 0 | 0 | 0 | 0 | 0 |
-| הכנה למבחנים | 0 | 0 | 0 | 0 | 0 |
-| הכנה לפסיכומטרי | 0 | 0 | 0 | 0 | 0 |
-| הסקה מילולית | 0 | 0 | 0 | 0 | 0 |
-| הסתברות | 0 | 0 | 0 | 0 | 0 |
-| הקשבה ומשחק בגן | 0 | 0 | 0 | 0 | 0 |
-| זיכרון חזותי ושפה בגן | 0 | 0 | 0 | 0 | 0 |
-| חדו״א | 0 | 0 | 0 | 0 | 0 |
-| חומרים ותכונותיהם | 0 | 0 | 0 | 0 | 0 |
-| חושים | 0 | 0 | 0 | 0 | 0 |
-| חינוך גופני | 0 | 0 | 0 | 0 | 0 |
-| חינוך פיננסי | 0 | 0 | 0 | 0 | 0 |
-| חיפוש בינארי | 0 | 0 | 0 | 0 | 0 |
-| חישוב ציונים | 0 | 0 | 0 | 0 | 0 |
-| חקר, יצירה ותנועה | 0 | 0 | 0 | 0 | 0 |
-| חשבון | 5 | 0 | 2 | 3 | 0 |
-| חשבון וקריאת נתונים | 2 | 0 | 0 | 2 | 0 |
-| חשיבה אלגוריתמית | 0 | 0 | 0 | 0 | 0 |
-| חשיבה הנדסית וקריאת מידע | 4 | 0 | 0 | 4 | 0 |
-| חשיבה חישובית | 0 | 0 | 0 | 0 | 0 |
-| חשיבה כמותית ואקדמית | 0 | 0 | 0 | 0 | 0 |
-| חשיבה מרחבית | 0 | 0 | 0 | 0 | 0 |
-| חשיבה מתמטית | 0 | 0 | 0 | 0 | 0 |
-| טריגונומטריה | 0 | 0 | 0 | 0 | 0 |
-| ייצוג מספרים | 0 | 0 | 0 | 0 | 0 |
-| יסודות המחשב | 1 | 0 | 0 | 1 | 0 |
-| יצירה והתבוננות | 0 | 0 | 0 | 0 | 0 |
-| יצירה וחגים | 0 | 0 | 0 | 0 | 0 |
-| כימיה | 0 | 0 | 0 | 0 | 0 |
-| כלכלה | 0 | 0 | 0 | 0 | 0 |
-| כלכלה וקבלת החלטות | 0 | 0 | 0 | 0 | 0 |
-| כסף | 0 | 0 | 0 | 0 | 0 |
-| כתיבה | 0 | 0 | 0 | 0 | 0 |
-| כתיבה אקדמית | 0 | 0 | 0 | 0 | 0 |
-| כתיבה ומחקר | 0 | 0 | 0 | 0 | 0 |
-| כתיבה וקריאה מחקרית | 0 | 0 | 0 | 0 | 0 |
-| כתיבת סיפור | 0 | 0 | 0 | 0 | 0 |
-| לוגיקה | 0 | 0 | 0 | 0 | 0 |
-| לוח שנה | 0 | 0 | 0 | 0 | 0 |
-| למידה עצמאית | 0 | 0 | 0 | 0 | 0 |
-| למידה רגשית | 0 | 0 | 0 | 0 | 0 |
-| מדידה | 2 | 0 | 0 | 2 | 0 |
-| מדע וחלל | 3 | 0 | 0 | 3 | 0 |
-| מדע ותצפית | 2 | 0 | 0 | 2 | 0 |
-| מדעי המחשב | 1 | 0 | 0 | 1 | 0 |
-| מדעי המחשב ואמנות | 0 | 0 | 0 | 0 | 0 |
-| מדעי המחשב וחשיבה אלגוריתמית | 0 | 0 | 0 | 0 | 0 |
-| מדעי המחשב ומדיה | 0 | 0 | 0 | 0 | 0 |
-| מדעי כדור הארץ | 2 | 0 | 0 | 2 | 0 |
-| מדעים | 26 | 0 | 0 | 26 | 0 |
-| מדעים והתנסות | 4 | 0 | 0 | 4 | 0 |
-| מדעים ומתמטיקה | 3 | 0 | 0 | 3 | 0 |
-| מדעים ונתונים | 0 | 0 | 0 | 0 | 0 |
-| מדעים וקריאת טבלה | 0 | 0 | 0 | 0 | 0 |
-| מודעות לצליל | 0 | 0 | 0 | 0 | 0 |
-| מוזיקה והאזנה | 0 | 0 | 0 | 0 | 0 |
-| מוזיקה ומתמטיקה | 0 | 0 | 0 | 0 | 0 |
-| מוזיקה וקצב | 2 | 0 | 0 | 2 | 0 |
-| מוזיקה ותנועה | 0 | 0 | 0 | 0 | 0 |
-| מוטוריקה עדינה | 0 | 0 | 0 | 0 | 0 |
-| מוכנות לקריאה | 0 | 0 | 0 | 0 | 0 |
-| מיומנויות למידה | 0 | 0 | 0 | 0 | 0 |
-| מיון | 0 | 0 | 0 | 0 | 0 |
-| מלאכה, תקשורת ומדידה | 0 | 0 | 0 | 0 | 0 |
-| מערכת צירים | 0 | 0 | 0 | 0 | 0 |
-| מפת משחק | 0 | 0 | 0 | 0 | 0 |
-| משוואות | 0 | 0 | 0 | 0 | 0 |
-| משחק וחקר חפצים | 0 | 0 | 0 | 0 | 0 |
-| משחק וחשיבה בגן | 0 | 0 | 0 | 0 | 0 |
-| משחק ותנועה | 0 | 0 | 0 | 0 | 0 |
-| משחק סמלי ושפה | 0 | 0 | 0 | 0 | 0 |
-| משחקי תנועה והקשבה | 0 | 0 | 0 | 0 | 0 |
-| מתמטיקה | 53 | 0 | 3 | 49 | 1 |
-| מתמטיקה בדידה | 0 | 0 | 0 | 0 | 0 |
-| מתמטיקה ולוחות שנה | 0 | 0 | 0 | 0 | 0 |
-| מתמטיקה ומדידה | 0 | 0 | 0 | 0 | 0 |
-| מתמטיקה וקריאה מדעית | 0 | 0 | 0 | 0 | 0 |
-| מתמטיקה לבגרות | 0 | 0 | 0 | 0 | 0 |
-| מתמטיקה שימושית | 0 | 0 | 0 | 0 | 0 |
-| ניהול פרויקטים וחשיבה כמותית | 0 | 0 | 0 | 0 | 0 |
-| ניווט | 0 | 0 | 0 | 0 | 0 |
-| סביבה אוריינית | 0 | 0 | 0 | 0 | 0 |
-| סדר פעולות | 0 | 0 | 0 | 0 | 0 |
-| סטודנטים | 0 | 0 | 0 | 0 | 0 |
-| סטטיסטיקה | 0 | 0 | 0 | 0 | 0 |
-| סטטיסטיקה וחינוך | 0 | 0 | 0 | 0 | 0 |
-| סטטיסטיקה וכלכלה | 0 | 0 | 0 | 0 | 0 |
-| סטטיסטיקה וקריאת נתונים | 0 | 0 | 0 | 0 | 0 |
-| סידור במרחב | 0 | 0 | 0 | 0 | 0 |
-| ספרות | 0 | 0 | 0 | 0 | 0 |
-| ספרות ותיאטרון | 0 | 0 | 0 | 0 | 0 |
-| עברית | 13 | 0 | 0 | 13 | 0 |
-| עברית ואוריינות | 0 | 0 | 0 | 0 | 0 |
-| עברית והבנת הנקרא | 3 | 0 | 0 | 3 | 0 |
-| עברית והבעה | 3 | 0 | 0 | 3 | 0 |
-| עברית וקריאה | 0 | 0 | 0 | 0 | 0 |
-| עיצוב ומדידה | 0 | 0 | 0 | 0 | 0 |
-| ערבית | 8 | 0 | 0 | 8 | 0 |
-| ערבית ותקשורת רב־לשונית | 8 | 0 | 0 | 8 | 0 |
-| ערבית ספרותית | 0 | 0 | 0 | 0 | 0 |
-| פיזיקה | 0 | 0 | 0 | 0 | 0 |
-| פיזיקה וייצוג נתונים | 0 | 0 | 0 | 0 | 0 |
-| פיזיקה ומודלים | 0 | 0 | 0 | 0 | 0 |
-| צורות וצבעים | 0 | 0 | 0 | 0 | 0 |
-| ציור ספירלות | 0 | 0 | 0 | 0 | 0 |
-| קבוצות | 0 | 0 | 0 | 0 | 0 |
-| קריאה אקדמית | 0 | 0 | 0 | 0 | 0 |
-| קריאה אקדמית ושיטות מחקר | 0 | 0 | 0 | 0 | 0 |
-| קריאה באנגלית | 10 | 10 | 10 | 10 | 10 |
-| קריאת מאמרים ותכנון מחקר | 0 | 0 | 0 | 0 | 0 |
-| ראייה מרחבית וגאומטריה | 3 | 0 | 0 | 3 | 0 |
-| שברים | 0 | 0 | 0 | 0 | 0 |
-| שיטות מחקר | 0 | 0 | 0 | 0 | 0 |
-| שיטות נומריות | 0 | 0 | 0 | 0 | 0 |
-| שפה | 0 | 0 | 0 | 0 | 0 |
-| שפה ומשחק בגן | 0 | 0 | 0 | 0 | 0 |
-| שפה וסיפור | 0 | 0 | 0 | 0 | 0 |
-| שפה, משחק ומיון | 0 | 0 | 0 | 0 | 0 |
-| תורת הגרפים | 0 | 0 | 0 | 0 | 0 |
-| תורת המספרים | 0 | 0 | 0 | 0 | 0 |
-| תכנון הוראה | 0 | 0 | 0 | 0 | 0 |
-| תכנון והסקה | 0 | 0 | 0 | 0 | 0 |
-| תכנון ורצף | 0 | 0 | 0 | 0 | 0 |
-| תכנון לימודים | 0 | 0 | 0 | 0 | 0 |
-| תכנון מהלכים | 0 | 0 | 0 | 0 | 0 |
-| תכנון פרויקט | 0 | 0 | 0 | 0 | 0 |
-| תכנות | 0 | 0 | 0 | 0 | 0 |
-| תנ״ך | 2 | 0 | 0 | 2 | 0 |
-| תנ״ך ולשון | 0 | 0 | 0 | 0 | 0 |
-| תנ״ך וספרות | 0 | 0 | 0 | 0 | 0 |
-| תנ״ך וקריאה צמודה | 2 | 0 | 0 | 2 | 0 |
-| תנועה ומנייה | 0 | 0 | 0 | 0 | 0 |
-| תנועה וקצב | 0 | 0 | 0 | 0 | 0 |
-
-
-### א׳
-
-| Subject | All levels | בסיס | ביניים | יישום | העמקה |
-| --- | --- | --- | --- | --- | --- |
-| All subjects | 113 | 21 | 20 | 112 | 20 |
-| אומנות | 0 | 0 | 0 | 0 | 0 |
-| אופטימיזציה | 0 | 0 | 0 | 0 | 0 |
-| אוריינות דיגיטלית | 0 | 0 | 0 | 0 | 0 |
-| אוריינות נתונים | 0 | 0 | 0 | 0 | 0 |
-| אוריינות נתונים בחינוך | 0 | 0 | 0 | 0 | 0 |
-| אוריינות פיננסית | 0 | 0 | 0 | 0 | 0 |
-| אוריינות פיננסית ומתמטיקה | 0 | 0 | 0 | 0 | 0 |
-| אזרחות | 0 | 0 | 0 | 0 | 0 |
-| אלגברה | 0 | 0 | 0 | 0 | 0 |
-| אלגברה וגאומטריה | 0 | 0 | 0 | 0 | 0 |
-| אלגברה לינארית | 0 | 0 | 0 | 0 | 0 |
-| אלגוריתמים | 0 | 0 | 0 | 0 | 0 |
-| אמנות ועיצוב | 0 | 0 | 0 | 0 | 0 |
-| אמנות חזותית וגאומטריה | 0 | 0 | 0 | 0 | 0 |
-| אמנות, מוסיקה ותכנון במה | 0 | 0 | 0 | 0 | 0 |
-| אנגלית | 11 | 10 | 10 | 11 | 10 |
-| אנגלית והבנת הנקרא | 10 | 10 | 10 | 10 | 10 |
-| אסטרטגיה | 0 | 0 | 0 | 0 | 0 |
-| ביולוגיה | 0 | 0 | 0 | 0 | 0 |
-| גאוגרפיה | 0 | 0 | 0 | 0 | 0 |
-| גאוגרפיה וחקלאות | 0 | 0 | 0 | 0 | 0 |
-| גאוגרפיה וחשיבה כמותית | 0 | 0 | 0 | 0 | 0 |
-| גאוגרפיה וייצוג מרחבי | 0 | 0 | 0 | 0 | 0 |
-| גאוגרפיה ומתמטיקה | 0 | 0 | 0 | 0 | 0 |
-| גאוגרפיה וקריאת מפות | 0 | 0 | 0 | 0 | 0 |
-| גאומטריה | 0 | 0 | 0 | 0 | 0 |
-| גאומטריה אנליטית | 0 | 0 | 0 | 0 | 0 |
-| גאומטריה ומשחק | 0 | 0 | 0 | 0 | 0 |
-| הבעה וקריאה | 0 | 0 | 0 | 0 | 0 |
-| הוראה | 0 | 0 | 0 | 0 | 0 |
-| היסטוריה | 0 | 0 | 0 | 0 | 0 |
-| הכנה למבחנים | 0 | 0 | 0 | 0 | 0 |
-| הכנה לפסיכומטרי | 0 | 0 | 0 | 0 | 0 |
-| הסקה מילולית | 0 | 0 | 0 | 0 | 0 |
-| הסתברות | 0 | 0 | 0 | 0 | 0 |
-| הקשבה ומשחק בגן | 0 | 0 | 0 | 0 | 0 |
-| זיכרון חזותי ושפה בגן | 0 | 0 | 0 | 0 | 0 |
-| חדו״א | 0 | 0 | 0 | 0 | 0 |
-| חומרים ותכונותיהם | 0 | 0 | 0 | 0 | 0 |
-| חושים | 0 | 0 | 0 | 0 | 0 |
-| חינוך גופני | 0 | 0 | 0 | 0 | 0 |
-| חינוך פיננסי | 0 | 0 | 0 | 0 | 0 |
-| חיפוש בינארי | 0 | 0 | 0 | 0 | 0 |
-| חישוב ציונים | 0 | 0 | 0 | 0 | 0 |
-| חקר, יצירה ותנועה | 0 | 0 | 0 | 0 | 0 |
-| חשבון | 5 | 0 | 0 | 5 | 0 |
-| חשבון וקריאת נתונים | 0 | 0 | 0 | 0 | 0 |
-| חשיבה אלגוריתמית | 0 | 0 | 0 | 0 | 0 |
-| חשיבה הנדסית וקריאת מידע | 0 | 0 | 0 | 0 | 0 |
-| חשיבה חישובית | 0 | 0 | 0 | 0 | 0 |
-| חשיבה כמותית ואקדמית | 0 | 0 | 0 | 0 | 0 |
-| חשיבה מרחבית | 0 | 0 | 0 | 0 | 0 |
-| חשיבה מתמטית | 0 | 0 | 0 | 0 | 0 |
-| טריגונומטריה | 0 | 0 | 0 | 0 | 0 |
-| ייצוג מספרים | 0 | 0 | 0 | 0 | 0 |
-| יסודות המחשב | 0 | 0 | 0 | 0 | 0 |
-| יצירה והתבוננות | 0 | 0 | 0 | 0 | 0 |
-| יצירה וחגים | 0 | 0 | 0 | 0 | 0 |
-| כימיה | 0 | 0 | 0 | 0 | 0 |
-| כלכלה | 0 | 0 | 0 | 0 | 0 |
-| כלכלה וקבלת החלטות | 0 | 0 | 0 | 0 | 0 |
-| כסף | 0 | 0 | 0 | 0 | 0 |
-| כתיבה | 0 | 0 | 0 | 0 | 0 |
-| כתיבה אקדמית | 0 | 0 | 0 | 0 | 0 |
-| כתיבה ומחקר | 0 | 0 | 0 | 0 | 0 |
-| כתיבה וקריאה מחקרית | 0 | 0 | 0 | 0 | 0 |
-| כתיבת סיפור | 0 | 0 | 0 | 0 | 0 |
-| לוגיקה | 0 | 0 | 0 | 0 | 0 |
-| לוח שנה | 0 | 0 | 0 | 0 | 0 |
-| למידה עצמאית | 0 | 0 | 0 | 0 | 0 |
-| למידה רגשית | 0 | 0 | 0 | 0 | 0 |
-| מדידה | 5 | 0 | 0 | 5 | 0 |
-| מדע וחלל | 0 | 0 | 0 | 0 | 0 |
-| מדע ותצפית | 0 | 0 | 0 | 0 | 0 |
-| מדעי המחשב | 0 | 0 | 0 | 0 | 0 |
-| מדעי המחשב ואמנות | 0 | 0 | 0 | 0 | 0 |
-| מדעי המחשב וחשיבה אלגוריתמית | 0 | 0 | 0 | 0 | 0 |
-| מדעי המחשב ומדיה | 0 | 0 | 0 | 0 | 0 |
-| מדעי כדור הארץ | 0 | 0 | 0 | 0 | 0 |
-| מדעים | 0 | 0 | 0 | 0 | 0 |
-| מדעים והתנסות | 0 | 0 | 0 | 0 | 0 |
-| מדעים ומתמטיקה | 0 | 0 | 0 | 0 | 0 |
-| מדעים ונתונים | 0 | 0 | 0 | 0 | 0 |
-| מדעים וקריאת טבלה | 0 | 0 | 0 | 0 | 0 |
-| מודעות לצליל | 0 | 0 | 0 | 0 | 0 |
-| מוזיקה והאזנה | 0 | 0 | 0 | 0 | 0 |
-| מוזיקה ומתמטיקה | 0 | 0 | 0 | 0 | 0 |
-| מוזיקה וקצב | 0 | 0 | 0 | 0 | 0 |
-| מוזיקה ותנועה | 0 | 0 | 0 | 0 | 0 |
-| מוטוריקה עדינה | 0 | 0 | 0 | 0 | 0 |
-| מוכנות לקריאה | 0 | 0 | 0 | 0 | 0 |
-| מיומנויות למידה | 0 | 0 | 0 | 0 | 0 |
-| מיון | 0 | 0 | 0 | 0 | 0 |
-| מלאכה, תקשורת ומדידה | 5 | 0 | 0 | 5 | 0 |
-| מערכת צירים | 0 | 0 | 0 | 0 | 0 |
-| מפת משחק | 0 | 0 | 0 | 0 | 0 |
-| משוואות | 0 | 0 | 0 | 0 | 0 |
-| משחק וחקר חפצים | 0 | 0 | 0 | 0 | 0 |
-| משחק וחשיבה בגן | 0 | 0 | 0 | 0 | 0 |
-| משחק ותנועה | 0 | 0 | 0 | 0 | 0 |
-| משחק סמלי ושפה | 0 | 0 | 0 | 0 | 0 |
-| משחקי תנועה והקשבה | 0 | 0 | 0 | 0 | 0 |
-| מתמטיקה | 40 | 1 | 0 | 39 | 0 |
-| מתמטיקה בדידה | 0 | 0 | 0 | 0 | 0 |
-| מתמטיקה ולוחות שנה | 0 | 0 | 0 | 0 | 0 |
-| מתמטיקה ומדידה | 0 | 0 | 0 | 0 | 0 |
-| מתמטיקה וקריאה מדעית | 0 | 0 | 0 | 0 | 0 |
-| מתמטיקה לבגרות | 0 | 0 | 0 | 0 | 0 |
-| מתמטיקה שימושית | 0 | 0 | 0 | 0 | 0 |
-| ניהול פרויקטים וחשיבה כמותית | 0 | 0 | 0 | 0 | 0 |
-| ניווט | 0 | 0 | 0 | 0 | 0 |
-| סביבה אוריינית | 0 | 0 | 0 | 0 | 0 |
-| סדר פעולות | 0 | 0 | 0 | 0 | 0 |
-| סטודנטים | 0 | 0 | 0 | 0 | 0 |
-| סטטיסטיקה | 0 | 0 | 0 | 0 | 0 |
-| סטטיסטיקה וחינוך | 0 | 0 | 0 | 0 | 0 |
-| סטטיסטיקה וכלכלה | 0 | 0 | 0 | 0 | 0 |
-| סטטיסטיקה וקריאת נתונים | 0 | 0 | 0 | 0 | 0 |
-| סידור במרחב | 0 | 0 | 0 | 0 | 0 |
-| ספרות | 0 | 0 | 0 | 0 | 0 |
-| ספרות ותיאטרון | 0 | 0 | 0 | 0 | 0 |
-| עברית | 47 | 0 | 0 | 47 | 0 |
-| עברית ואוריינות | 3 | 0 | 0 | 3 | 0 |
-| עברית והבנת הנקרא | 0 | 0 | 0 | 0 | 0 |
-| עברית והבעה | 11 | 0 | 0 | 11 | 0 |
-| עברית וקריאה | 27 | 0 | 0 | 27 | 0 |
-| עיצוב ומדידה | 0 | 0 | 0 | 0 | 0 |
-| ערבית | 10 | 10 | 10 | 10 | 10 |
-| ערבית ותקשורת רב־לשונית | 0 | 0 | 0 | 0 | 0 |
-| ערבית ספרותית | 0 | 0 | 0 | 0 | 0 |
-| פיזיקה | 0 | 0 | 0 | 0 | 0 |
-| פיזיקה וייצוג נתונים | 0 | 0 | 0 | 0 | 0 |
-| פיזיקה ומודלים | 0 | 0 | 0 | 0 | 0 |
-| צורות וצבעים | 0 | 0 | 0 | 0 | 0 |
-| ציור ספירלות | 0 | 0 | 0 | 0 | 0 |
-| קבוצות | 0 | 0 | 0 | 0 | 0 |
-| קריאה אקדמית | 0 | 0 | 0 | 0 | 0 |
-| קריאה אקדמית ושיטות מחקר | 0 | 0 | 0 | 0 | 0 |
-| קריאה באנגלית | 11 | 10 | 10 | 11 | 10 |
-| קריאת מאמרים ותכנון מחקר | 0 | 0 | 0 | 0 | 0 |
-| ראייה מרחבית וגאומטריה | 0 | 0 | 0 | 0 | 0 |
-| שברים | 0 | 0 | 0 | 0 | 0 |
-| שיטות מחקר | 0 | 0 | 0 | 0 | 0 |
-| שיטות נומריות | 0 | 0 | 0 | 0 | 0 |
-| שפה | 0 | 0 | 0 | 0 | 0 |
-| שפה ומשחק בגן | 0 | 0 | 0 | 0 | 0 |
-| שפה וסיפור | 0 | 0 | 0 | 0 | 0 |
-| שפה, משחק ומיון | 0 | 0 | 0 | 0 | 0 |
-| תורת הגרפים | 0 | 0 | 0 | 0 | 0 |
-| תורת המספרים | 0 | 0 | 0 | 0 | 0 |
-| תכנון הוראה | 0 | 0 | 0 | 0 | 0 |
-| תכנון והסקה | 0 | 0 | 0 | 0 | 0 |
-| תכנון ורצף | 0 | 0 | 0 | 0 | 0 |
-| תכנון לימודים | 0 | 0 | 0 | 0 | 0 |
-| תכנון מהלכים | 0 | 0 | 0 | 0 | 0 |
-| תכנון פרויקט | 0 | 0 | 0 | 0 | 0 |
-| תכנות | 0 | 0 | 0 | 0 | 0 |
-| תנ״ך | 0 | 0 | 0 | 0 | 0 |
-| תנ״ך ולשון | 0 | 0 | 0 | 0 | 0 |
-| תנ״ך וספרות | 0 | 0 | 0 | 0 | 0 |
-| תנ״ך וקריאה צמודה | 0 | 0 | 0 | 0 | 0 |
-| תנועה ומנייה | 0 | 0 | 0 | 0 | 0 |
-| תנועה וקצב | 0 | 0 | 0 | 0 | 0 |
-
-
-### ב׳
-
-| Subject | All levels | בסיס | ביניים | יישום | העמקה |
-| --- | --- | --- | --- | --- | --- |
-| All subjects | 120 | 21 | 20 | 119 | 20 |
-| אומנות | 0 | 0 | 0 | 0 | 0 |
-| אופטימיזציה | 0 | 0 | 0 | 0 | 0 |
-| אוריינות דיגיטלית | 0 | 0 | 0 | 0 | 0 |
-| אוריינות נתונים | 0 | 0 | 0 | 0 | 0 |
-| אוריינות נתונים בחינוך | 0 | 0 | 0 | 0 | 0 |
-| אוריינות פיננסית | 0 | 0 | 0 | 0 | 0 |
-| אוריינות פיננסית ומתמטיקה | 0 | 0 | 0 | 0 | 0 |
-| אזרחות | 0 | 0 | 0 | 0 | 0 |
-| אלגברה | 0 | 0 | 0 | 0 | 0 |
-| אלגברה וגאומטריה | 0 | 0 | 0 | 0 | 0 |
-| אלגברה לינארית | 0 | 0 | 0 | 0 | 0 |
-| אלגוריתמים | 0 | 0 | 0 | 0 | 0 |
-| אמנות ועיצוב | 0 | 0 | 0 | 0 | 0 |
-| אמנות חזותית וגאומטריה | 0 | 0 | 0 | 0 | 0 |
-| אמנות, מוסיקה ותכנון במה | 0 | 0 | 0 | 0 | 0 |
-| אנגלית | 11 | 10 | 10 | 11 | 10 |
-| אנגלית והבנת הנקרא | 10 | 10 | 10 | 10 | 10 |
-| אסטרטגיה | 0 | 0 | 0 | 0 | 0 |
-| ביולוגיה | 0 | 0 | 0 | 0 | 0 |
-| גאוגרפיה | 0 | 0 | 0 | 0 | 0 |
-| גאוגרפיה וחקלאות | 0 | 0 | 0 | 0 | 0 |
-| גאוגרפיה וחשיבה כמותית | 0 | 0 | 0 | 0 | 0 |
-| גאוגרפיה וייצוג מרחבי | 0 | 0 | 0 | 0 | 0 |
-| גאוגרפיה ומתמטיקה | 0 | 0 | 0 | 0 | 0 |
-| גאוגרפיה וקריאת מפות | 0 | 0 | 0 | 0 | 0 |
-| גאומטריה | 0 | 0 | 0 | 0 | 0 |
-| גאומטריה אנליטית | 0 | 0 | 0 | 0 | 0 |
-| גאומטריה ומשחק | 0 | 0 | 0 | 0 | 0 |
-| הבעה וקריאה | 0 | 0 | 0 | 0 | 0 |
-| הוראה | 0 | 0 | 0 | 0 | 0 |
-| היסטוריה | 0 | 0 | 0 | 0 | 0 |
-| הכנה למבחנים | 0 | 0 | 0 | 0 | 0 |
-| הכנה לפסיכומטרי | 0 | 0 | 0 | 0 | 0 |
-| הסקה מילולית | 0 | 0 | 0 | 0 | 0 |
-| הסתברות | 0 | 0 | 0 | 0 | 0 |
-| הקשבה ומשחק בגן | 0 | 0 | 0 | 0 | 0 |
-| זיכרון חזותי ושפה בגן | 0 | 0 | 0 | 0 | 0 |
-| חדו״א | 0 | 0 | 0 | 0 | 0 |
-| חומרים ותכונותיהם | 0 | 0 | 0 | 0 | 0 |
-| חושים | 0 | 0 | 0 | 0 | 0 |
-| חינוך גופני | 0 | 0 | 0 | 0 | 0 |
-| חינוך פיננסי | 0 | 0 | 0 | 0 | 0 |
-| חיפוש בינארי | 0 | 0 | 0 | 0 | 0 |
-| חישוב ציונים | 0 | 0 | 0 | 0 | 0 |
-| חקר, יצירה ותנועה | 0 | 0 | 0 | 0 | 0 |
-| חשבון | 1 | 0 | 0 | 1 | 0 |
-| חשבון וקריאת נתונים | 0 | 0 | 0 | 0 | 0 |
-| חשיבה אלגוריתמית | 0 | 0 | 0 | 0 | 0 |
-| חשיבה הנדסית וקריאת מידע | 0 | 0 | 0 | 0 | 0 |
-| חשיבה חישובית | 0 | 0 | 0 | 0 | 0 |
-| חשיבה כמותית ואקדמית | 0 | 0 | 0 | 0 | 0 |
-| חשיבה מרחבית | 0 | 0 | 0 | 0 | 0 |
-| חשיבה מתמטית | 0 | 0 | 0 | 0 | 0 |
-| טריגונומטריה | 0 | 0 | 0 | 0 | 0 |
-| ייצוג מספרים | 0 | 0 | 0 | 0 | 0 |
-| יסודות המחשב | 0 | 0 | 0 | 0 | 0 |
-| יצירה והתבוננות | 0 | 0 | 0 | 0 | 0 |
-| יצירה וחגים | 0 | 0 | 0 | 0 | 0 |
-| כימיה | 0 | 0 | 0 | 0 | 0 |
-| כלכלה | 0 | 0 | 0 | 0 | 0 |
-| כלכלה וקבלת החלטות | 0 | 0 | 0 | 0 | 0 |
-| כסף | 0 | 0 | 0 | 0 | 0 |
-| כתיבה | 0 | 0 | 0 | 0 | 0 |
-| כתיבה אקדמית | 0 | 0 | 0 | 0 | 0 |
-| כתיבה ומחקר | 0 | 0 | 0 | 0 | 0 |
-| כתיבה וקריאה מחקרית | 0 | 0 | 0 | 0 | 0 |
-| כתיבת סיפור | 0 | 0 | 0 | 0 | 0 |
-| לוגיקה | 0 | 0 | 0 | 0 | 0 |
-| לוח שנה | 0 | 0 | 0 | 0 | 0 |
-| למידה עצמאית | 0 | 0 | 0 | 0 | 0 |
-| למידה רגשית | 0 | 0 | 0 | 0 | 0 |
-| מדידה | 5 | 0 | 0 | 5 | 0 |
-| מדע וחלל | 0 | 0 | 0 | 0 | 0 |
-| מדע ותצפית | 0 | 0 | 0 | 0 | 0 |
-| מדעי המחשב | 0 | 0 | 0 | 0 | 0 |
-| מדעי המחשב ואמנות | 0 | 0 | 0 | 0 | 0 |
-| מדעי המחשב וחשיבה אלגוריתמית | 0 | 0 | 0 | 0 | 0 |
-| מדעי המחשב ומדיה | 0 | 0 | 0 | 0 | 0 |
-| מדעי כדור הארץ | 0 | 0 | 0 | 0 | 0 |
-| מדעים | 7 | 0 | 0 | 7 | 0 |
-| מדעים והתנסות | 0 | 0 | 0 | 0 | 0 |
-| מדעים ומתמטיקה | 3 | 0 | 0 | 3 | 0 |
-| מדעים ונתונים | 0 | 0 | 0 | 0 | 0 |
-| מדעים וקריאת טבלה | 0 | 0 | 0 | 0 | 0 |
-| מודעות לצליל | 0 | 0 | 0 | 0 | 0 |
-| מוזיקה והאזנה | 0 | 0 | 0 | 0 | 0 |
-| מוזיקה ומתמטיקה | 0 | 0 | 0 | 0 | 0 |
-| מוזיקה וקצב | 0 | 0 | 0 | 0 | 0 |
-| מוזיקה ותנועה | 0 | 0 | 0 | 0 | 0 |
-| מוטוריקה עדינה | 0 | 0 | 0 | 0 | 0 |
-| מוכנות לקריאה | 0 | 0 | 0 | 0 | 0 |
-| מיומנויות למידה | 0 | 0 | 0 | 0 | 0 |
-| מיון | 0 | 0 | 0 | 0 | 0 |
-| מלאכה, תקשורת ומדידה | 5 | 0 | 0 | 5 | 0 |
-| מערכת צירים | 0 | 0 | 0 | 0 | 0 |
-| מפת משחק | 0 | 0 | 0 | 0 | 0 |
-| משוואות | 0 | 0 | 0 | 0 | 0 |
-| משחק וחקר חפצים | 0 | 0 | 0 | 0 | 0 |
-| משחק וחשיבה בגן | 0 | 0 | 0 | 0 | 0 |
-| משחק ותנועה | 0 | 0 | 0 | 0 | 0 |
-| משחק סמלי ושפה | 0 | 0 | 0 | 0 | 0 |
-| משחקי תנועה והקשבה | 0 | 0 | 0 | 0 | 0 |
-| מתמטיקה | 39 | 1 | 0 | 38 | 0 |
-| מתמטיקה בדידה | 0 | 0 | 0 | 0 | 0 |
-| מתמטיקה ולוחות שנה | 0 | 0 | 0 | 0 | 0 |
-| מתמטיקה ומדידה | 0 | 0 | 0 | 0 | 0 |
-| מתמטיקה וקריאה מדעית | 0 | 0 | 0 | 0 | 0 |
-| מתמטיקה לבגרות | 0 | 0 | 0 | 0 | 0 |
-| מתמטיקה שימושית | 0 | 0 | 0 | 0 | 0 |
-| ניהול פרויקטים וחשיבה כמותית | 0 | 0 | 0 | 0 | 0 |
-| ניווט | 0 | 0 | 0 | 0 | 0 |
-| סביבה אוריינית | 0 | 0 | 0 | 0 | 0 |
-| סדר פעולות | 0 | 0 | 0 | 0 | 0 |
-| סטודנטים | 0 | 0 | 0 | 0 | 0 |
-| סטטיסטיקה | 0 | 0 | 0 | 0 | 0 |
-| סטטיסטיקה וחינוך | 0 | 0 | 0 | 0 | 0 |
-| סטטיסטיקה וכלכלה | 0 | 0 | 0 | 0 | 0 |
-| סטטיסטיקה וקריאת נתונים | 0 | 0 | 0 | 0 | 0 |
-| סידור במרחב | 0 | 0 | 0 | 0 | 0 |
-| ספרות | 0 | 0 | 0 | 0 | 0 |
-| ספרות ותיאטרון | 0 | 0 | 0 | 0 | 0 |
-| עברית | 51 | 0 | 0 | 51 | 0 |
-| עברית ואוריינות | 3 | 0 | 0 | 3 | 0 |
-| עברית והבנת הנקרא | 0 | 0 | 0 | 0 | 0 |
-| עברית והבעה | 11 | 0 | 0 | 11 | 0 |
-| עברית וקריאה | 27 | 0 | 0 | 27 | 0 |
-| עיצוב ומדידה | 0 | 0 | 0 | 0 | 0 |
-| ערבית | 10 | 10 | 10 | 10 | 10 |
-| ערבית ותקשורת רב־לשונית | 0 | 0 | 0 | 0 | 0 |
-| ערבית ספרותית | 0 | 0 | 0 | 0 | 0 |
-| פיזיקה | 0 | 0 | 0 | 0 | 0 |
-| פיזיקה וייצוג נתונים | 0 | 0 | 0 | 0 | 0 |
-| פיזיקה ומודלים | 0 | 0 | 0 | 0 | 0 |
-| צורות וצבעים | 0 | 0 | 0 | 0 | 0 |
-| ציור ספירלות | 0 | 0 | 0 | 0 | 0 |
-| קבוצות | 0 | 0 | 0 | 0 | 0 |
-| קריאה אקדמית | 0 | 0 | 0 | 0 | 0 |
-| קריאה אקדמית ושיטות מחקר | 0 | 0 | 0 | 0 | 0 |
-| קריאה באנגלית | 11 | 10 | 10 | 11 | 10 |
-| קריאת מאמרים ותכנון מחקר | 0 | 0 | 0 | 0 | 0 |
-| ראייה מרחבית וגאומטריה | 0 | 0 | 0 | 0 | 0 |
-| שברים | 0 | 0 | 0 | 0 | 0 |
-| שיטות מחקר | 0 | 0 | 0 | 0 | 0 |
-| שיטות נומריות | 0 | 0 | 0 | 0 | 0 |
-| שפה | 0 | 0 | 0 | 0 | 0 |
-| שפה ומשחק בגן | 0 | 0 | 0 | 0 | 0 |
-| שפה וסיפור | 0 | 0 | 0 | 0 | 0 |
-| שפה, משחק ומיון | 0 | 0 | 0 | 0 | 0 |
-| תורת הגרפים | 0 | 0 | 0 | 0 | 0 |
-| תורת המספרים | 0 | 0 | 0 | 0 | 0 |
-| תכנון הוראה | 0 | 0 | 0 | 0 | 0 |
-| תכנון והסקה | 0 | 0 | 0 | 0 | 0 |
-| תכנון ורצף | 0 | 0 | 0 | 0 | 0 |
-| תכנון לימודים | 0 | 0 | 0 | 0 | 0 |
-| תכנון מהלכים | 0 | 0 | 0 | 0 | 0 |
-| תכנון פרויקט | 0 | 0 | 0 | 0 | 0 |
-| תכנות | 0 | 0 | 0 | 0 | 0 |
-| תנ״ך | 0 | 0 | 0 | 0 | 0 |
-| תנ״ך ולשון | 0 | 0 | 0 | 0 | 0 |
-| תנ״ך וספרות | 0 | 0 | 0 | 0 | 0 |
-| תנ״ך וקריאה צמודה | 0 | 0 | 0 | 0 | 0 |
-| תנועה ומנייה | 0 | 0 | 0 | 0 | 0 |
-| תנועה וקצב | 0 | 0 | 0 | 0 | 0 |
-
-
-### ט׳–י׳
-
-| Subject | All levels | בסיס | ביניים | יישום | העמקה |
-| --- | --- | --- | --- | --- | --- |
-| All subjects | 494 | 20 | 23 | 489 | 22 |
-| אומנות | 0 | 0 | 0 | 0 | 0 |
-| אופטימיזציה | 0 | 0 | 0 | 0 | 0 |
-| אוריינות דיגיטלית | 1 | 0 | 0 | 1 | 0 |
-| אוריינות נתונים | 1 | 0 | 1 | 0 | 0 |
-| אוריינות נתונים בחינוך | 2 | 0 | 0 | 2 | 0 |
-| אוריינות פיננסית | 5 | 0 | 0 | 5 | 0 |
-| אוריינות פיננסית ומתמטיקה | 2 | 0 | 0 | 2 | 0 |
-| אזרחות | 2 | 0 | 0 | 2 | 0 |
-| אלגברה | 40 | 0 | 0 | 40 | 0 |
-| אלגברה וגאומטריה | 38 | 0 | 0 | 38 | 0 |
-| אלגברה לינארית | 0 | 0 | 0 | 0 | 0 |
-| אלגוריתמים | 0 | 0 | 0 | 0 | 0 |
-| אמנות ועיצוב | 2 | 0 | 0 | 2 | 0 |
-| אמנות חזותית וגאומטריה | 0 | 0 | 0 | 0 | 0 |
-| אמנות, מוסיקה ותכנון במה | 4 | 0 | 0 | 4 | 0 |
-| אנגלית | 43 | 20 | 20 | 43 | 20 |
-| אנגלית והבנת הנקרא | 33 | 20 | 20 | 33 | 20 |
-| אסטרטגיה | 0 | 0 | 0 | 0 | 0 |
-| ביולוגיה | 0 | 0 | 0 | 0 | 0 |
-| גאוגרפיה | 11 | 0 | 0 | 11 | 0 |
-| גאוגרפיה וחקלאות | 2 | 0 | 0 | 2 | 0 |
-| גאוגרפיה וחשיבה כמותית | 2 | 0 | 0 | 2 | 0 |
-| גאוגרפיה וייצוג מרחבי | 0 | 0 | 0 | 0 | 0 |
-| גאוגרפיה ומתמטיקה | 3 | 0 | 0 | 3 | 0 |
-| גאוגרפיה וקריאת מפות | 0 | 0 | 0 | 0 | 0 |
-| גאומטריה | 41 | 0 | 0 | 41 | 0 |
-| גאומטריה אנליטית | 0 | 0 | 0 | 0 | 0 |
-| גאומטריה ומשחק | 0 | 0 | 0 | 0 | 0 |
-| הבעה וקריאה | 0 | 0 | 0 | 0 | 0 |
-| הוראה | 0 | 0 | 0 | 0 | 0 |
-| היסטוריה | 3 | 0 | 0 | 3 | 0 |
-| הכנה למבחנים | 0 | 0 | 0 | 0 | 0 |
-| הכנה לפסיכומטרי | 2 | 0 | 0 | 2 | 0 |
-| הסקה מילולית | 0 | 0 | 0 | 0 | 0 |
-| הסתברות | 0 | 0 | 0 | 0 | 0 |
-| הקשבה ומשחק בגן | 0 | 0 | 0 | 0 | 0 |
-| זיכרון חזותי ושפה בגן | 0 | 0 | 0 | 0 | 0 |
-| חדו״א | 0 | 0 | 0 | 0 | 0 |
-| חומרים ותכונותיהם | 0 | 0 | 0 | 0 | 0 |
-| חושים | 0 | 0 | 0 | 0 | 0 |
-| חינוך גופני | 0 | 0 | 0 | 0 | 0 |
-| חינוך פיננסי | 2 | 0 | 0 | 2 | 0 |
-| חיפוש בינארי | 0 | 0 | 0 | 0 | 0 |
-| חישוב ציונים | 0 | 0 | 0 | 0 | 0 |
-| חקר, יצירה ותנועה | 0 | 0 | 0 | 0 | 0 |
-| חשבון | 0 | 0 | 0 | 0 | 0 |
-| חשבון וקריאת נתונים | 0 | 0 | 0 | 0 | 0 |
-| חשיבה אלגוריתמית | 3 | 0 | 0 | 3 | 0 |
-| חשיבה הנדסית וקריאת מידע | 0 | 0 | 0 | 0 | 0 |
-| חשיבה חישובית | 207 | 0 | 0 | 207 | 0 |
-| חשיבה כמותית ואקדמית | 0 | 0 | 0 | 0 | 0 |
-| חשיבה מרחבית | 0 | 0 | 0 | 0 | 0 |
-| חשיבה מתמטית | 0 | 0 | 0 | 0 | 0 |
-| טריגונומטריה | 0 | 0 | 0 | 0 | 0 |
-| ייצוג מספרים | 0 | 0 | 0 | 0 | 0 |
-| יסודות המחשב | 1 | 0 | 0 | 0 | 1 |
-| יצירה והתבוננות | 0 | 0 | 0 | 0 | 0 |
-| יצירה וחגים | 0 | 0 | 0 | 0 | 0 |
-| כימיה | 0 | 0 | 0 | 0 | 0 |
-| כלכלה | 8 | 0 | 0 | 8 | 0 |
-| כלכלה וקבלת החלטות | 4 | 0 | 0 | 4 | 0 |
-| כסף | 0 | 0 | 0 | 0 | 0 |
-| כתיבה | 0 | 0 | 0 | 0 | 0 |
-| כתיבה אקדמית | 0 | 0 | 0 | 0 | 0 |
-| כתיבה ומחקר | 0 | 0 | 0 | 0 | 0 |
-| כתיבה וקריאה מחקרית | 0 | 0 | 0 | 0 | 0 |
-| כתיבת סיפור | 0 | 0 | 0 | 0 | 0 |
-| לוגיקה | 0 | 0 | 0 | 0 | 0 |
-| לוח שנה | 0 | 0 | 0 | 0 | 0 |
-| למידה עצמאית | 0 | 0 | 0 | 0 | 0 |
-| למידה רגשית | 0 | 0 | 0 | 0 | 0 |
-| מדידה | 0 | 0 | 0 | 0 | 0 |
-| מדע וחלל | 0 | 0 | 0 | 0 | 0 |
-| מדע ותצפית | 0 | 0 | 0 | 0 | 0 |
-| מדעי המחשב | 38 | 0 | 0 | 37 | 1 |
-| מדעי המחשב ואמנות | 4 | 0 | 0 | 4 | 0 |
-| מדעי המחשב וחשיבה אלגוריתמית | 17 | 0 | 0 | 17 | 0 |
-| מדעי המחשב ומדיה | 4 | 0 | 0 | 4 | 0 |
-| מדעי כדור הארץ | 0 | 0 | 0 | 0 | 0 |
-| מדעים | 29 | 0 | 0 | 29 | 0 |
-| מדעים והתנסות | 0 | 0 | 0 | 0 | 0 |
-| מדעים ומתמטיקה | 3 | 0 | 0 | 3 | 0 |
-| מדעים ונתונים | 3 | 0 | 0 | 3 | 0 |
-| מדעים וקריאת טבלה | 2 | 0 | 0 | 2 | 0 |
-| מודעות לצליל | 0 | 0 | 0 | 0 | 0 |
-| מוזיקה והאזנה | 3 | 0 | 0 | 3 | 0 |
-| מוזיקה ומתמטיקה | 3 | 0 | 0 | 3 | 0 |
-| מוזיקה וקצב | 0 | 0 | 0 | 0 | 0 |
-| מוזיקה ותנועה | 0 | 0 | 0 | 0 | 0 |
-| מוטוריקה עדינה | 0 | 0 | 0 | 0 | 0 |
-| מוכנות לקריאה | 0 | 0 | 0 | 0 | 0 |
-| מיומנויות למידה | 0 | 0 | 0 | 0 | 0 |
-| מיון | 0 | 0 | 0 | 0 | 0 |
-| מלאכה, תקשורת ומדידה | 0 | 0 | 0 | 0 | 0 |
-| מערכת צירים | 0 | 0 | 0 | 0 | 0 |
-| מפת משחק | 0 | 0 | 0 | 0 | 0 |
-| משוואות | 0 | 0 | 0 | 0 | 0 |
-| משחק וחקר חפצים | 0 | 0 | 0 | 0 | 0 |
-| משחק וחשיבה בגן | 0 | 0 | 0 | 0 | 0 |
-| משחק ותנועה | 0 | 0 | 0 | 0 | 0 |
-| משחק סמלי ושפה | 0 | 0 | 0 | 0 | 0 |
-| משחקי תנועה והקשבה | 0 | 0 | 0 | 0 | 0 |
-| מתמטיקה | 101 | 0 | 0 | 101 | 0 |
-| מתמטיקה בדידה | 12 | 0 | 0 | 12 | 0 |
-| מתמטיקה ולוחות שנה | 3 | 0 | 0 | 3 | 0 |
-| מתמטיקה ומדידה | 0 | 0 | 0 | 0 | 0 |
-| מתמטיקה וקריאה מדעית | 1 | 0 | 0 | 1 | 0 |
-| מתמטיקה לבגרות | 24 | 0 | 0 | 24 | 0 |
-| מתמטיקה שימושית | 3 | 0 | 0 | 3 | 0 |
-| ניהול פרויקטים וחשיבה כמותית | 0 | 0 | 0 | 0 | 0 |
-| ניווט | 0 | 0 | 0 | 0 | 0 |
-| סביבה אוריינית | 0 | 0 | 0 | 0 | 0 |
-| סדר פעולות | 0 | 0 | 0 | 0 | 0 |
-| סטודנטים | 0 | 0 | 0 | 0 | 0 |
-| סטטיסטיקה | 14 | 0 | 1 | 12 | 1 |
-| סטטיסטיקה וחינוך | 3 | 0 | 0 | 3 | 0 |
-| סטטיסטיקה וכלכלה | 2 | 0 | 0 | 2 | 0 |
-| סטטיסטיקה וקריאת נתונים | 0 | 0 | 0 | 0 | 0 |
-| סידור במרחב | 0 | 0 | 0 | 0 | 0 |
-| ספרות | 9 | 0 | 0 | 9 | 0 |
-| ספרות ותיאטרון | 5 | 0 | 0 | 5 | 0 |
-| עברית | 2 | 0 | 1 | 1 | 0 |
-| עברית ואוריינות | 0 | 0 | 0 | 0 | 0 |
-| עברית והבנת הנקרא | 0 | 0 | 0 | 0 | 0 |
-| עברית והבעה | 0 | 0 | 0 | 0 | 0 |
-| עברית וקריאה | 0 | 0 | 0 | 0 | 0 |
-| עיצוב ומדידה | 0 | 0 | 0 | 0 | 0 |
-| ערבית | 6 | 0 | 0 | 6 | 0 |
-| ערבית ותקשורת רב־לשונית | 0 | 0 | 0 | 0 | 0 |
-| ערבית ספרותית | 3 | 0 | 0 | 3 | 0 |
-| פיזיקה | 21 | 0 | 0 | 21 | 0 |
-| פיזיקה וייצוג נתונים | 3 | 0 | 0 | 3 | 0 |
-| פיזיקה ומודלים | 4 | 0 | 0 | 4 | 0 |
-| צורות וצבעים | 0 | 0 | 0 | 0 | 0 |
-| ציור ספירלות | 0 | 0 | 0 | 0 | 0 |
-| קבוצות | 0 | 0 | 0 | 0 | 0 |
-| קריאה אקדמית | 0 | 0 | 0 | 0 | 0 |
-| קריאה אקדמית ושיטות מחקר | 0 | 0 | 0 | 0 | 0 |
-| קריאה באנגלית | 20 | 20 | 20 | 20 | 20 |
-| קריאת מאמרים ותכנון מחקר | 0 | 0 | 0 | 0 | 0 |
-| ראייה מרחבית וגאומטריה | 0 | 0 | 0 | 0 | 0 |
-| שברים | 0 | 0 | 0 | 0 | 0 |
-| שיטות מחקר | 3 | 0 | 0 | 3 | 0 |
-| שיטות נומריות | 0 | 0 | 0 | 0 | 0 |
-| שפה | 0 | 0 | 0 | 0 | 0 |
-| שפה ומשחק בגן | 0 | 0 | 0 | 0 | 0 |
-| שפה וסיפור | 0 | 0 | 0 | 0 | 0 |
-| שפה, משחק ומיון | 0 | 0 | 0 | 0 | 0 |
-| תורת הגרפים | 0 | 0 | 0 | 0 | 0 |
-| תורת המספרים | 0 | 0 | 0 | 0 | 0 |
-| תכנון הוראה | 0 | 0 | 0 | 0 | 0 |
-| תכנון והסקה | 0 | 0 | 0 | 0 | 0 |
-| תכנון ורצף | 0 | 0 | 0 | 0 | 0 |
-| תכנון לימודים | 0 | 0 | 0 | 0 | 0 |
-| תכנון מהלכים | 0 | 0 | 0 | 0 | 0 |
-| תכנון פרויקט | 0 | 0 | 0 | 0 | 0 |
-| תכנות | 0 | 0 | 0 | 0 | 0 |
-| תנ״ך | 7 | 0 | 0 | 7 | 0 |
-| תנ״ך ולשון | 2 | 0 | 0 | 2 | 0 |
-| תנ״ך וספרות | 2 | 0 | 0 | 2 | 0 |
-| תנ״ך וקריאה צמודה | 3 | 0 | 0 | 3 | 0 |
-| תנועה ומנייה | 0 | 0 | 0 | 0 | 0 |
-| תנועה וקצב | 0 | 0 | 0 | 0 | 0 |
-
-
-### ח׳–י׳
-
-| Subject | All levels | בסיס | ביניים | יישום | העמקה |
-| --- | --- | --- | --- | --- | --- |
-| All subjects | 494 | 20 | 23 | 489 | 22 |
-| אומנות | 0 | 0 | 0 | 0 | 0 |
-| אופטימיזציה | 0 | 0 | 0 | 0 | 0 |
-| אוריינות דיגיטלית | 1 | 0 | 0 | 1 | 0 |
-| אוריינות נתונים | 1 | 0 | 1 | 0 | 0 |
-| אוריינות נתונים בחינוך | 2 | 0 | 0 | 2 | 0 |
-| אוריינות פיננסית | 5 | 0 | 0 | 5 | 0 |
-| אוריינות פיננסית ומתמטיקה | 2 | 0 | 0 | 2 | 0 |
-| אזרחות | 2 | 0 | 0 | 2 | 0 |
-| אלגברה | 40 | 0 | 0 | 40 | 0 |
-| אלגברה וגאומטריה | 38 | 0 | 0 | 38 | 0 |
-| אלגברה לינארית | 0 | 0 | 0 | 0 | 0 |
-| אלגוריתמים | 0 | 0 | 0 | 0 | 0 |
-| אמנות ועיצוב | 2 | 0 | 0 | 2 | 0 |
-| אמנות חזותית וגאומטריה | 0 | 0 | 0 | 0 | 0 |
-| אמנות, מוסיקה ותכנון במה | 4 | 0 | 0 | 4 | 0 |
-| אנגלית | 43 | 20 | 20 | 43 | 20 |
-| אנגלית והבנת הנקרא | 33 | 20 | 20 | 33 | 20 |
-| אסטרטגיה | 0 | 0 | 0 | 0 | 0 |
-| ביולוגיה | 0 | 0 | 0 | 0 | 0 |
-| גאוגרפיה | 11 | 0 | 0 | 11 | 0 |
-| גאוגרפיה וחקלאות | 2 | 0 | 0 | 2 | 0 |
-| גאוגרפיה וחשיבה כמותית | 2 | 0 | 0 | 2 | 0 |
-| גאוגרפיה וייצוג מרחבי | 0 | 0 | 0 | 0 | 0 |
-| גאוגרפיה ומתמטיקה | 3 | 0 | 0 | 3 | 0 |
-| גאוגרפיה וקריאת מפות | 0 | 0 | 0 | 0 | 0 |
-| גאומטריה | 41 | 0 | 0 | 41 | 0 |
-| גאומטריה אנליטית | 0 | 0 | 0 | 0 | 0 |
-| גאומטריה ומשחק | 0 | 0 | 0 | 0 | 0 |
-| הבעה וקריאה | 0 | 0 | 0 | 0 | 0 |
-| הוראה | 0 | 0 | 0 | 0 | 0 |
-| היסטוריה | 3 | 0 | 0 | 3 | 0 |
-| הכנה למבחנים | 0 | 0 | 0 | 0 | 0 |
-| הכנה לפסיכומטרי | 2 | 0 | 0 | 2 | 0 |
-| הסקה מילולית | 0 | 0 | 0 | 0 | 0 |
-| הסתברות | 0 | 0 | 0 | 0 | 0 |
-| הקשבה ומשחק בגן | 0 | 0 | 0 | 0 | 0 |
-| זיכרון חזותי ושפה בגן | 0 | 0 | 0 | 0 | 0 |
-| חדו״א | 0 | 0 | 0 | 0 | 0 |
-| חומרים ותכונותיהם | 0 | 0 | 0 | 0 | 0 |
-| חושים | 0 | 0 | 0 | 0 | 0 |
-| חינוך גופני | 0 | 0 | 0 | 0 | 0 |
-| חינוך פיננסי | 2 | 0 | 0 | 2 | 0 |
-| חיפוש בינארי | 0 | 0 | 0 | 0 | 0 |
-| חישוב ציונים | 0 | 0 | 0 | 0 | 0 |
-| חקר, יצירה ותנועה | 0 | 0 | 0 | 0 | 0 |
-| חשבון | 0 | 0 | 0 | 0 | 0 |
-| חשבון וקריאת נתונים | 0 | 0 | 0 | 0 | 0 |
-| חשיבה אלגוריתמית | 3 | 0 | 0 | 3 | 0 |
-| חשיבה הנדסית וקריאת מידע | 0 | 0 | 0 | 0 | 0 |
-| חשיבה חישובית | 207 | 0 | 0 | 207 | 0 |
-| חשיבה כמותית ואקדמית | 0 | 0 | 0 | 0 | 0 |
-| חשיבה מרחבית | 0 | 0 | 0 | 0 | 0 |
-| חשיבה מתמטית | 0 | 0 | 0 | 0 | 0 |
-| טריגונומטריה | 0 | 0 | 0 | 0 | 0 |
-| ייצוג מספרים | 0 | 0 | 0 | 0 | 0 |
-| יסודות המחשב | 1 | 0 | 0 | 0 | 1 |
-| יצירה והתבוננות | 0 | 0 | 0 | 0 | 0 |
-| יצירה וחגים | 0 | 0 | 0 | 0 | 0 |
-| כימיה | 0 | 0 | 0 | 0 | 0 |
-| כלכלה | 8 | 0 | 0 | 8 | 0 |
-| כלכלה וקבלת החלטות | 4 | 0 | 0 | 4 | 0 |
-| כסף | 0 | 0 | 0 | 0 | 0 |
-| כתיבה | 0 | 0 | 0 | 0 | 0 |
-| כתיבה אקדמית | 0 | 0 | 0 | 0 | 0 |
-| כתיבה ומחקר | 0 | 0 | 0 | 0 | 0 |
-| כתיבה וקריאה מחקרית | 0 | 0 | 0 | 0 | 0 |
-| כתיבת סיפור | 0 | 0 | 0 | 0 | 0 |
-| לוגיקה | 0 | 0 | 0 | 0 | 0 |
-| לוח שנה | 0 | 0 | 0 | 0 | 0 |
-| למידה עצמאית | 0 | 0 | 0 | 0 | 0 |
-| למידה רגשית | 0 | 0 | 0 | 0 | 0 |
-| מדידה | 0 | 0 | 0 | 0 | 0 |
-| מדע וחלל | 0 | 0 | 0 | 0 | 0 |
-| מדע ותצפית | 0 | 0 | 0 | 0 | 0 |
-| מדעי המחשב | 38 | 0 | 0 | 37 | 1 |
-| מדעי המחשב ואמנות | 4 | 0 | 0 | 4 | 0 |
-| מדעי המחשב וחשיבה אלגוריתמית | 17 | 0 | 0 | 17 | 0 |
-| מדעי המחשב ומדיה | 4 | 0 | 0 | 4 | 0 |
-| מדעי כדור הארץ | 0 | 0 | 0 | 0 | 0 |
-| מדעים | 29 | 0 | 0 | 29 | 0 |
-| מדעים והתנסות | 0 | 0 | 0 | 0 | 0 |
-| מדעים ומתמטיקה | 3 | 0 | 0 | 3 | 0 |
-| מדעים ונתונים | 3 | 0 | 0 | 3 | 0 |
-| מדעים וקריאת טבלה | 2 | 0 | 0 | 2 | 0 |
-| מודעות לצליל | 0 | 0 | 0 | 0 | 0 |
-| מוזיקה והאזנה | 3 | 0 | 0 | 3 | 0 |
-| מוזיקה ומתמטיקה | 3 | 0 | 0 | 3 | 0 |
-| מוזיקה וקצב | 0 | 0 | 0 | 0 | 0 |
-| מוזיקה ותנועה | 0 | 0 | 0 | 0 | 0 |
-| מוטוריקה עדינה | 0 | 0 | 0 | 0 | 0 |
-| מוכנות לקריאה | 0 | 0 | 0 | 0 | 0 |
-| מיומנויות למידה | 0 | 0 | 0 | 0 | 0 |
-| מיון | 0 | 0 | 0 | 0 | 0 |
-| מלאכה, תקשורת ומדידה | 0 | 0 | 0 | 0 | 0 |
-| מערכת צירים | 0 | 0 | 0 | 0 | 0 |
-| מפת משחק | 0 | 0 | 0 | 0 | 0 |
-| משוואות | 0 | 0 | 0 | 0 | 0 |
-| משחק וחקר חפצים | 0 | 0 | 0 | 0 | 0 |
-| משחק וחשיבה בגן | 0 | 0 | 0 | 0 | 0 |
-| משחק ותנועה | 0 | 0 | 0 | 0 | 0 |
-| משחק סמלי ושפה | 0 | 0 | 0 | 0 | 0 |
-| משחקי תנועה והקשבה | 0 | 0 | 0 | 0 | 0 |
-| מתמטיקה | 101 | 0 | 0 | 101 | 0 |
-| מתמטיקה בדידה | 12 | 0 | 0 | 12 | 0 |
-| מתמטיקה ולוחות שנה | 3 | 0 | 0 | 3 | 0 |
-| מתמטיקה ומדידה | 0 | 0 | 0 | 0 | 0 |
-| מתמטיקה וקריאה מדעית | 1 | 0 | 0 | 1 | 0 |
-| מתמטיקה לבגרות | 24 | 0 | 0 | 24 | 0 |
-| מתמטיקה שימושית | 3 | 0 | 0 | 3 | 0 |
-| ניהול פרויקטים וחשיבה כמותית | 0 | 0 | 0 | 0 | 0 |
-| ניווט | 0 | 0 | 0 | 0 | 0 |
-| סביבה אוריינית | 0 | 0 | 0 | 0 | 0 |
-| סדר פעולות | 0 | 0 | 0 | 0 | 0 |
-| סטודנטים | 0 | 0 | 0 | 0 | 0 |
-| סטטיסטיקה | 14 | 0 | 1 | 12 | 1 |
-| סטטיסטיקה וחינוך | 3 | 0 | 0 | 3 | 0 |
-| סטטיסטיקה וכלכלה | 2 | 0 | 0 | 2 | 0 |
-| סטטיסטיקה וקריאת נתונים | 0 | 0 | 0 | 0 | 0 |
-| סידור במרחב | 0 | 0 | 0 | 0 | 0 |
-| ספרות | 9 | 0 | 0 | 9 | 0 |
-| ספרות ותיאטרון | 5 | 0 | 0 | 5 | 0 |
-| עברית | 2 | 0 | 1 | 1 | 0 |
-| עברית ואוריינות | 0 | 0 | 0 | 0 | 0 |
-| עברית והבנת הנקרא | 0 | 0 | 0 | 0 | 0 |
-| עברית והבעה | 0 | 0 | 0 | 0 | 0 |
-| עברית וקריאה | 0 | 0 | 0 | 0 | 0 |
-| עיצוב ומדידה | 0 | 0 | 0 | 0 | 0 |
-| ערבית | 6 | 0 | 0 | 6 | 0 |
-| ערבית ותקשורת רב־לשונית | 0 | 0 | 0 | 0 | 0 |
-| ערבית ספרותית | 3 | 0 | 0 | 3 | 0 |
-| פיזיקה | 21 | 0 | 0 | 21 | 0 |
-| פיזיקה וייצוג נתונים | 3 | 0 | 0 | 3 | 0 |
-| פיזיקה ומודלים | 4 | 0 | 0 | 4 | 0 |
-| צורות וצבעים | 0 | 0 | 0 | 0 | 0 |
-| ציור ספירלות | 0 | 0 | 0 | 0 | 0 |
-| קבוצות | 0 | 0 | 0 | 0 | 0 |
-| קריאה אקדמית | 0 | 0 | 0 | 0 | 0 |
-| קריאה אקדמית ושיטות מחקר | 0 | 0 | 0 | 0 | 0 |
-| קריאה באנגלית | 20 | 20 | 20 | 20 | 20 |
-| קריאת מאמרים ותכנון מחקר | 0 | 0 | 0 | 0 | 0 |
-| ראייה מרחבית וגאומטריה | 0 | 0 | 0 | 0 | 0 |
-| שברים | 0 | 0 | 0 | 0 | 0 |
-| שיטות מחקר | 3 | 0 | 0 | 3 | 0 |
-| שיטות נומריות | 0 | 0 | 0 | 0 | 0 |
-| שפה | 0 | 0 | 0 | 0 | 0 |
-| שפה ומשחק בגן | 0 | 0 | 0 | 0 | 0 |
-| שפה וסיפור | 0 | 0 | 0 | 0 | 0 |
-| שפה, משחק ומיון | 0 | 0 | 0 | 0 | 0 |
-| תורת הגרפים | 0 | 0 | 0 | 0 | 0 |
-| תורת המספרים | 0 | 0 | 0 | 0 | 0 |
-| תכנון הוראה | 0 | 0 | 0 | 0 | 0 |
-| תכנון והסקה | 0 | 0 | 0 | 0 | 0 |
-| תכנון ורצף | 0 | 0 | 0 | 0 | 0 |
-| תכנון לימודים | 0 | 0 | 0 | 0 | 0 |
-| תכנון מהלכים | 0 | 0 | 0 | 0 | 0 |
-| תכנון פרויקט | 0 | 0 | 0 | 0 | 0 |
-| תכנות | 0 | 0 | 0 | 0 | 0 |
-| תנ״ך | 7 | 0 | 0 | 7 | 0 |
-| תנ״ך ולשון | 2 | 0 | 0 | 2 | 0 |
-| תנ״ך וספרות | 2 | 0 | 0 | 2 | 0 |
-| תנ״ך וקריאה צמודה | 3 | 0 | 0 | 3 | 0 |
-| תנועה ומנייה | 0 | 0 | 0 | 0 | 0 |
-| תנועה וקצב | 0 | 0 | 0 | 0 | 0 |
-
-
-### ז׳–י׳
-
-| Subject | All levels | בסיס | ביניים | יישום | העמקה |
-| --- | --- | --- | --- | --- | --- |
-| All subjects | 494 | 20 | 23 | 489 | 22 |
-| אומנות | 0 | 0 | 0 | 0 | 0 |
-| אופטימיזציה | 0 | 0 | 0 | 0 | 0 |
-| אוריינות דיגיטלית | 1 | 0 | 0 | 1 | 0 |
-| אוריינות נתונים | 1 | 0 | 1 | 0 | 0 |
-| אוריינות נתונים בחינוך | 2 | 0 | 0 | 2 | 0 |
-| אוריינות פיננסית | 5 | 0 | 0 | 5 | 0 |
-| אוריינות פיננסית ומתמטיקה | 2 | 0 | 0 | 2 | 0 |
-| אזרחות | 2 | 0 | 0 | 2 | 0 |
-| אלגברה | 40 | 0 | 0 | 40 | 0 |
-| אלגברה וגאומטריה | 38 | 0 | 0 | 38 | 0 |
-| אלגברה לינארית | 0 | 0 | 0 | 0 | 0 |
-| אלגוריתמים | 0 | 0 | 0 | 0 | 0 |
-| אמנות ועיצוב | 2 | 0 | 0 | 2 | 0 |
-| אמנות חזותית וגאומטריה | 0 | 0 | 0 | 0 | 0 |
-| אמנות, מוסיקה ותכנון במה | 4 | 0 | 0 | 4 | 0 |
-| אנגלית | 43 | 20 | 20 | 43 | 20 |
-| אנגלית והבנת הנקרא | 33 | 20 | 20 | 33 | 20 |
-| אסטרטגיה | 0 | 0 | 0 | 0 | 0 |
-| ביולוגיה | 0 | 0 | 0 | 0 | 0 |
-| גאוגרפיה | 11 | 0 | 0 | 11 | 0 |
-| גאוגרפיה וחקלאות | 2 | 0 | 0 | 2 | 0 |
-| גאוגרפיה וחשיבה כמותית | 2 | 0 | 0 | 2 | 0 |
-| גאוגרפיה וייצוג מרחבי | 0 | 0 | 0 | 0 | 0 |
-| גאוגרפיה ומתמטיקה | 3 | 0 | 0 | 3 | 0 |
-| גאוגרפיה וקריאת מפות | 0 | 0 | 0 | 0 | 0 |
-| גאומטריה | 41 | 0 | 0 | 41 | 0 |
-| גאומטריה אנליטית | 0 | 0 | 0 | 0 | 0 |
-| גאומטריה ומשחק | 0 | 0 | 0 | 0 | 0 |
-| הבעה וקריאה | 0 | 0 | 0 | 0 | 0 |
-| הוראה | 0 | 0 | 0 | 0 | 0 |
-| היסטוריה | 3 | 0 | 0 | 3 | 0 |
-| הכנה למבחנים | 0 | 0 | 0 | 0 | 0 |
-| הכנה לפסיכומטרי | 2 | 0 | 0 | 2 | 0 |
-| הסקה מילולית | 0 | 0 | 0 | 0 | 0 |
-| הסתברות | 0 | 0 | 0 | 0 | 0 |
-| הקשבה ומשחק בגן | 0 | 0 | 0 | 0 | 0 |
-| זיכרון חזותי ושפה בגן | 0 | 0 | 0 | 0 | 0 |
-| חדו״א | 0 | 0 | 0 | 0 | 0 |
-| חומרים ותכונותיהם | 0 | 0 | 0 | 0 | 0 |
-| חושים | 0 | 0 | 0 | 0 | 0 |
-| חינוך גופני | 0 | 0 | 0 | 0 | 0 |
-| חינוך פיננסי | 2 | 0 | 0 | 2 | 0 |
-| חיפוש בינארי | 0 | 0 | 0 | 0 | 0 |
-| חישוב ציונים | 0 | 0 | 0 | 0 | 0 |
-| חקר, יצירה ותנועה | 0 | 0 | 0 | 0 | 0 |
-| חשבון | 0 | 0 | 0 | 0 | 0 |
-| חשבון וקריאת נתונים | 0 | 0 | 0 | 0 | 0 |
-| חשיבה אלגוריתמית | 3 | 0 | 0 | 3 | 0 |
-| חשיבה הנדסית וקריאת מידע | 0 | 0 | 0 | 0 | 0 |
-| חשיבה חישובית | 207 | 0 | 0 | 207 | 0 |
-| חשיבה כמותית ואקדמית | 0 | 0 | 0 | 0 | 0 |
-| חשיבה מרחבית | 0 | 0 | 0 | 0 | 0 |
-| חשיבה מתמטית | 0 | 0 | 0 | 0 | 0 |
-| טריגונומטריה | 0 | 0 | 0 | 0 | 0 |
-| ייצוג מספרים | 0 | 0 | 0 | 0 | 0 |
-| יסודות המחשב | 1 | 0 | 0 | 0 | 1 |
-| יצירה והתבוננות | 0 | 0 | 0 | 0 | 0 |
-| יצירה וחגים | 0 | 0 | 0 | 0 | 0 |
-| כימיה | 0 | 0 | 0 | 0 | 0 |
-| כלכלה | 8 | 0 | 0 | 8 | 0 |
-| כלכלה וקבלת החלטות | 4 | 0 | 0 | 4 | 0 |
-| כסף | 0 | 0 | 0 | 0 | 0 |
-| כתיבה | 0 | 0 | 0 | 0 | 0 |
-| כתיבה אקדמית | 0 | 0 | 0 | 0 | 0 |
-| כתיבה ומחקר | 0 | 0 | 0 | 0 | 0 |
-| כתיבה וקריאה מחקרית | 0 | 0 | 0 | 0 | 0 |
-| כתיבת סיפור | 0 | 0 | 0 | 0 | 0 |
-| לוגיקה | 0 | 0 | 0 | 0 | 0 |
-| לוח שנה | 0 | 0 | 0 | 0 | 0 |
-| למידה עצמאית | 0 | 0 | 0 | 0 | 0 |
-| למידה רגשית | 0 | 0 | 0 | 0 | 0 |
-| מדידה | 0 | 0 | 0 | 0 | 0 |
-| מדע וחלל | 0 | 0 | 0 | 0 | 0 |
-| מדע ותצפית | 0 | 0 | 0 | 0 | 0 |
-| מדעי המחשב | 38 | 0 | 0 | 37 | 1 |
-| מדעי המחשב ואמנות | 4 | 0 | 0 | 4 | 0 |
-| מדעי המחשב וחשיבה אלגוריתמית | 17 | 0 | 0 | 17 | 0 |
-| מדעי המחשב ומדיה | 4 | 0 | 0 | 4 | 0 |
-| מדעי כדור הארץ | 0 | 0 | 0 | 0 | 0 |
-| מדעים | 29 | 0 | 0 | 29 | 0 |
-| מדעים והתנסות | 0 | 0 | 0 | 0 | 0 |
-| מדעים ומתמטיקה | 3 | 0 | 0 | 3 | 0 |
-| מדעים ונתונים | 3 | 0 | 0 | 3 | 0 |
-| מדעים וקריאת טבלה | 2 | 0 | 0 | 2 | 0 |
-| מודעות לצליל | 0 | 0 | 0 | 0 | 0 |
-| מוזיקה והאזנה | 3 | 0 | 0 | 3 | 0 |
-| מוזיקה ומתמטיקה | 3 | 0 | 0 | 3 | 0 |
-| מוזיקה וקצב | 0 | 0 | 0 | 0 | 0 |
-| מוזיקה ותנועה | 0 | 0 | 0 | 0 | 0 |
-| מוטוריקה עדינה | 0 | 0 | 0 | 0 | 0 |
-| מוכנות לקריאה | 0 | 0 | 0 | 0 | 0 |
-| מיומנויות למידה | 0 | 0 | 0 | 0 | 0 |
-| מיון | 0 | 0 | 0 | 0 | 0 |
-| מלאכה, תקשורת ומדידה | 0 | 0 | 0 | 0 | 0 |
-| מערכת צירים | 0 | 0 | 0 | 0 | 0 |
-| מפת משחק | 0 | 0 | 0 | 0 | 0 |
-| משוואות | 0 | 0 | 0 | 0 | 0 |
-| משחק וחקר חפצים | 0 | 0 | 0 | 0 | 0 |
-| משחק וחשיבה בגן | 0 | 0 | 0 | 0 | 0 |
-| משחק ותנועה | 0 | 0 | 0 | 0 | 0 |
-| משחק סמלי ושפה | 0 | 0 | 0 | 0 | 0 |
-| משחקי תנועה והקשבה | 0 | 0 | 0 | 0 | 0 |
-| מתמטיקה | 101 | 0 | 0 | 101 | 0 |
-| מתמטיקה בדידה | 12 | 0 | 0 | 12 | 0 |
-| מתמטיקה ולוחות שנה | 3 | 0 | 0 | 3 | 0 |
-| מתמטיקה ומדידה | 0 | 0 | 0 | 0 | 0 |
-| מתמטיקה וקריאה מדעית | 1 | 0 | 0 | 1 | 0 |
-| מתמטיקה לבגרות | 24 | 0 | 0 | 24 | 0 |
-| מתמטיקה שימושית | 3 | 0 | 0 | 3 | 0 |
-| ניהול פרויקטים וחשיבה כמותית | 0 | 0 | 0 | 0 | 0 |
-| ניווט | 0 | 0 | 0 | 0 | 0 |
-| סביבה אוריינית | 0 | 0 | 0 | 0 | 0 |
-| סדר פעולות | 0 | 0 | 0 | 0 | 0 |
-| סטודנטים | 0 | 0 | 0 | 0 | 0 |
-| סטטיסטיקה | 14 | 0 | 1 | 12 | 1 |
-| סטטיסטיקה וחינוך | 3 | 0 | 0 | 3 | 0 |
-| סטטיסטיקה וכלכלה | 2 | 0 | 0 | 2 | 0 |
-| סטטיסטיקה וקריאת נתונים | 0 | 0 | 0 | 0 | 0 |
-| סידור במרחב | 0 | 0 | 0 | 0 | 0 |
-| ספרות | 9 | 0 | 0 | 9 | 0 |
-| ספרות ותיאטרון | 5 | 0 | 0 | 5 | 0 |
-| עברית | 2 | 0 | 1 | 1 | 0 |
-| עברית ואוריינות | 0 | 0 | 0 | 0 | 0 |
-| עברית והבנת הנקרא | 0 | 0 | 0 | 0 | 0 |
-| עברית והבעה | 0 | 0 | 0 | 0 | 0 |
-| עברית וקריאה | 0 | 0 | 0 | 0 | 0 |
-| עיצוב ומדידה | 0 | 0 | 0 | 0 | 0 |
-| ערבית | 6 | 0 | 0 | 6 | 0 |
-| ערבית ותקשורת רב־לשונית | 0 | 0 | 0 | 0 | 0 |
-| ערבית ספרותית | 3 | 0 | 0 | 3 | 0 |
-| פיזיקה | 21 | 0 | 0 | 21 | 0 |
-| פיזיקה וייצוג נתונים | 3 | 0 | 0 | 3 | 0 |
-| פיזיקה ומודלים | 4 | 0 | 0 | 4 | 0 |
-| צורות וצבעים | 0 | 0 | 0 | 0 | 0 |
-| ציור ספירלות | 0 | 0 | 0 | 0 | 0 |
-| קבוצות | 0 | 0 | 0 | 0 | 0 |
-| קריאה אקדמית | 0 | 0 | 0 | 0 | 0 |
-| קריאה אקדמית ושיטות מחקר | 0 | 0 | 0 | 0 | 0 |
-| קריאה באנגלית | 20 | 20 | 20 | 20 | 20 |
-| קריאת מאמרים ותכנון מחקר | 0 | 0 | 0 | 0 | 0 |
-| ראייה מרחבית וגאומטריה | 0 | 0 | 0 | 0 | 0 |
-| שברים | 0 | 0 | 0 | 0 | 0 |
-| שיטות מחקר | 3 | 0 | 0 | 3 | 0 |
-| שיטות נומריות | 0 | 0 | 0 | 0 | 0 |
-| שפה | 0 | 0 | 0 | 0 | 0 |
-| שפה ומשחק בגן | 0 | 0 | 0 | 0 | 0 |
-| שפה וסיפור | 0 | 0 | 0 | 0 | 0 |
-| שפה, משחק ומיון | 0 | 0 | 0 | 0 | 0 |
-| תורת הגרפים | 0 | 0 | 0 | 0 | 0 |
-| תורת המספרים | 0 | 0 | 0 | 0 | 0 |
-| תכנון הוראה | 0 | 0 | 0 | 0 | 0 |
-| תכנון והסקה | 0 | 0 | 0 | 0 | 0 |
-| תכנון ורצף | 0 | 0 | 0 | 0 | 0 |
-| תכנון לימודים | 0 | 0 | 0 | 0 | 0 |
-| תכנון מהלכים | 0 | 0 | 0 | 0 | 0 |
-| תכנון פרויקט | 0 | 0 | 0 | 0 | 0 |
-| תכנות | 0 | 0 | 0 | 0 | 0 |
-| תנ״ך | 7 | 0 | 0 | 7 | 0 |
-| תנ״ך ולשון | 2 | 0 | 0 | 2 | 0 |
-| תנ״ך וספרות | 2 | 0 | 0 | 2 | 0 |
-| תנ״ך וקריאה צמודה | 3 | 0 | 0 | 3 | 0 |
-| תנועה ומנייה | 0 | 0 | 0 | 0 | 0 |
-| תנועה וקצב | 0 | 0 | 0 | 0 | 0 |
-
-
-### ט׳–י״ב
-
-| Subject | All levels | בסיס | ביניים | יישום | העמקה |
-| --- | --- | --- | --- | --- | --- |
-| All subjects | 494 | 20 | 23 | 489 | 22 |
-| אומנות | 0 | 0 | 0 | 0 | 0 |
-| אופטימיזציה | 0 | 0 | 0 | 0 | 0 |
-| אוריינות דיגיטלית | 1 | 0 | 0 | 1 | 0 |
-| אוריינות נתונים | 1 | 0 | 1 | 0 | 0 |
-| אוריינות נתונים בחינוך | 2 | 0 | 0 | 2 | 0 |
-| אוריינות פיננסית | 5 | 0 | 0 | 5 | 0 |
-| אוריינות פיננסית ומתמטיקה | 2 | 0 | 0 | 2 | 0 |
-| אזרחות | 2 | 0 | 0 | 2 | 0 |
-| אלגברה | 40 | 0 | 0 | 40 | 0 |
-| אלגברה וגאומטריה | 38 | 0 | 0 | 38 | 0 |
-| אלגברה לינארית | 0 | 0 | 0 | 0 | 0 |
-| אלגוריתמים | 0 | 0 | 0 | 0 | 0 |
-| אמנות ועיצוב | 2 | 0 | 0 | 2 | 0 |
-| אמנות חזותית וגאומטריה | 0 | 0 | 0 | 0 | 0 |
-| אמנות, מוסיקה ותכנון במה | 4 | 0 | 0 | 4 | 0 |
-| אנגלית | 43 | 20 | 20 | 43 | 20 |
-| אנגלית והבנת הנקרא | 33 | 20 | 20 | 33 | 20 |
-| אסטרטגיה | 0 | 0 | 0 | 0 | 0 |
-| ביולוגיה | 0 | 0 | 0 | 0 | 0 |
-| גאוגרפיה | 11 | 0 | 0 | 11 | 0 |
-| גאוגרפיה וחקלאות | 2 | 0 | 0 | 2 | 0 |
-| גאוגרפיה וחשיבה כמותית | 2 | 0 | 0 | 2 | 0 |
-| גאוגרפיה וייצוג מרחבי | 0 | 0 | 0 | 0 | 0 |
-| גאוגרפיה ומתמטיקה | 3 | 0 | 0 | 3 | 0 |
-| גאוגרפיה וקריאת מפות | 0 | 0 | 0 | 0 | 0 |
-| גאומטריה | 41 | 0 | 0 | 41 | 0 |
-| גאומטריה אנליטית | 0 | 0 | 0 | 0 | 0 |
-| גאומטריה ומשחק | 0 | 0 | 0 | 0 | 0 |
-| הבעה וקריאה | 0 | 0 | 0 | 0 | 0 |
-| הוראה | 0 | 0 | 0 | 0 | 0 |
-| היסטוריה | 3 | 0 | 0 | 3 | 0 |
-| הכנה למבחנים | 0 | 0 | 0 | 0 | 0 |
-| הכנה לפסיכומטרי | 2 | 0 | 0 | 2 | 0 |
-| הסקה מילולית | 0 | 0 | 0 | 0 | 0 |
-| הסתברות | 0 | 0 | 0 | 0 | 0 |
-| הקשבה ומשחק בגן | 0 | 0 | 0 | 0 | 0 |
-| זיכרון חזותי ושפה בגן | 0 | 0 | 0 | 0 | 0 |
-| חדו״א | 0 | 0 | 0 | 0 | 0 |
-| חומרים ותכונותיהם | 0 | 0 | 0 | 0 | 0 |
-| חושים | 0 | 0 | 0 | 0 | 0 |
-| חינוך גופני | 0 | 0 | 0 | 0 | 0 |
-| חינוך פיננסי | 2 | 0 | 0 | 2 | 0 |
-| חיפוש בינארי | 0 | 0 | 0 | 0 | 0 |
-| חישוב ציונים | 0 | 0 | 0 | 0 | 0 |
-| חקר, יצירה ותנועה | 0 | 0 | 0 | 0 | 0 |
-| חשבון | 0 | 0 | 0 | 0 | 0 |
-| חשבון וקריאת נתונים | 0 | 0 | 0 | 0 | 0 |
-| חשיבה אלגוריתמית | 3 | 0 | 0 | 3 | 0 |
-| חשיבה הנדסית וקריאת מידע | 0 | 0 | 0 | 0 | 0 |
-| חשיבה חישובית | 207 | 0 | 0 | 207 | 0 |
-| חשיבה כמותית ואקדמית | 0 | 0 | 0 | 0 | 0 |
-| חשיבה מרחבית | 0 | 0 | 0 | 0 | 0 |
-| חשיבה מתמטית | 0 | 0 | 0 | 0 | 0 |
-| טריגונומטריה | 0 | 0 | 0 | 0 | 0 |
-| ייצוג מספרים | 0 | 0 | 0 | 0 | 0 |
-| יסודות המחשב | 1 | 0 | 0 | 0 | 1 |
-| יצירה והתבוננות | 0 | 0 | 0 | 0 | 0 |
-| יצירה וחגים | 0 | 0 | 0 | 0 | 0 |
-| כימיה | 0 | 0 | 0 | 0 | 0 |
-| כלכלה | 8 | 0 | 0 | 8 | 0 |
-| כלכלה וקבלת החלטות | 4 | 0 | 0 | 4 | 0 |
-| כסף | 0 | 0 | 0 | 0 | 0 |
-| כתיבה | 0 | 0 | 0 | 0 | 0 |
-| כתיבה אקדמית | 0 | 0 | 0 | 0 | 0 |
-| כתיבה ומחקר | 0 | 0 | 0 | 0 | 0 |
-| כתיבה וקריאה מחקרית | 0 | 0 | 0 | 0 | 0 |
-| כתיבת סיפור | 0 | 0 | 0 | 0 | 0 |
-| לוגיקה | 0 | 0 | 0 | 0 | 0 |
-| לוח שנה | 0 | 0 | 0 | 0 | 0 |
-| למידה עצמאית | 0 | 0 | 0 | 0 | 0 |
-| למידה רגשית | 0 | 0 | 0 | 0 | 0 |
-| מדידה | 0 | 0 | 0 | 0 | 0 |
-| מדע וחלל | 0 | 0 | 0 | 0 | 0 |
-| מדע ותצפית | 0 | 0 | 0 | 0 | 0 |
-| מדעי המחשב | 38 | 0 | 0 | 37 | 1 |
-| מדעי המחשב ואמנות | 4 | 0 | 0 | 4 | 0 |
-| מדעי המחשב וחשיבה אלגוריתמית | 17 | 0 | 0 | 17 | 0 |
-| מדעי המחשב ומדיה | 4 | 0 | 0 | 4 | 0 |
-| מדעי כדור הארץ | 0 | 0 | 0 | 0 | 0 |
-| מדעים | 29 | 0 | 0 | 29 | 0 |
-| מדעים והתנסות | 0 | 0 | 0 | 0 | 0 |
-| מדעים ומתמטיקה | 3 | 0 | 0 | 3 | 0 |
-| מדעים ונתונים | 3 | 0 | 0 | 3 | 0 |
-| מדעים וקריאת טבלה | 2 | 0 | 0 | 2 | 0 |
-| מודעות לצליל | 0 | 0 | 0 | 0 | 0 |
-| מוזיקה והאזנה | 3 | 0 | 0 | 3 | 0 |
-| מוזיקה ומתמטיקה | 3 | 0 | 0 | 3 | 0 |
-| מוזיקה וקצב | 0 | 0 | 0 | 0 | 0 |
-| מוזיקה ותנועה | 0 | 0 | 0 | 0 | 0 |
-| מוטוריקה עדינה | 0 | 0 | 0 | 0 | 0 |
-| מוכנות לקריאה | 0 | 0 | 0 | 0 | 0 |
-| מיומנויות למידה | 0 | 0 | 0 | 0 | 0 |
-| מיון | 0 | 0 | 0 | 0 | 0 |
-| מלאכה, תקשורת ומדידה | 0 | 0 | 0 | 0 | 0 |
-| מערכת צירים | 0 | 0 | 0 | 0 | 0 |
-| מפת משחק | 0 | 0 | 0 | 0 | 0 |
-| משוואות | 0 | 0 | 0 | 0 | 0 |
-| משחק וחקר חפצים | 0 | 0 | 0 | 0 | 0 |
-| משחק וחשיבה בגן | 0 | 0 | 0 | 0 | 0 |
-| משחק ותנועה | 0 | 0 | 0 | 0 | 0 |
-| משחק סמלי ושפה | 0 | 0 | 0 | 0 | 0 |
-| משחקי תנועה והקשבה | 0 | 0 | 0 | 0 | 0 |
-| מתמטיקה | 101 | 0 | 0 | 101 | 0 |
-| מתמטיקה בדידה | 12 | 0 | 0 | 12 | 0 |
-| מתמטיקה ולוחות שנה | 3 | 0 | 0 | 3 | 0 |
-| מתמטיקה ומדידה | 0 | 0 | 0 | 0 | 0 |
-| מתמטיקה וקריאה מדעית | 1 | 0 | 0 | 1 | 0 |
-| מתמטיקה לבגרות | 24 | 0 | 0 | 24 | 0 |
-| מתמטיקה שימושית | 3 | 0 | 0 | 3 | 0 |
-| ניהול פרויקטים וחשיבה כמותית | 0 | 0 | 0 | 0 | 0 |
-| ניווט | 0 | 0 | 0 | 0 | 0 |
-| סביבה אוריינית | 0 | 0 | 0 | 0 | 0 |
-| סדר פעולות | 0 | 0 | 0 | 0 | 0 |
-| סטודנטים | 0 | 0 | 0 | 0 | 0 |
-| סטטיסטיקה | 14 | 0 | 1 | 12 | 1 |
-| סטטיסטיקה וחינוך | 3 | 0 | 0 | 3 | 0 |
-| סטטיסטיקה וכלכלה | 2 | 0 | 0 | 2 | 0 |
-| סטטיסטיקה וקריאת נתונים | 0 | 0 | 0 | 0 | 0 |
-| סידור במרחב | 0 | 0 | 0 | 0 | 0 |
-| ספרות | 9 | 0 | 0 | 9 | 0 |
-| ספרות ותיאטרון | 5 | 0 | 0 | 5 | 0 |
-| עברית | 2 | 0 | 1 | 1 | 0 |
-| עברית ואוריינות | 0 | 0 | 0 | 0 | 0 |
-| עברית והבנת הנקרא | 0 | 0 | 0 | 0 | 0 |
-| עברית והבעה | 0 | 0 | 0 | 0 | 0 |
-| עברית וקריאה | 0 | 0 | 0 | 0 | 0 |
-| עיצוב ומדידה | 0 | 0 | 0 | 0 | 0 |
-| ערבית | 6 | 0 | 0 | 6 | 0 |
-| ערבית ותקשורת רב־לשונית | 0 | 0 | 0 | 0 | 0 |
-| ערבית ספרותית | 3 | 0 | 0 | 3 | 0 |
-| פיזיקה | 21 | 0 | 0 | 21 | 0 |
-| פיזיקה וייצוג נתונים | 3 | 0 | 0 | 3 | 0 |
-| פיזיקה ומודלים | 4 | 0 | 0 | 4 | 0 |
-| צורות וצבעים | 0 | 0 | 0 | 0 | 0 |
-| ציור ספירלות | 0 | 0 | 0 | 0 | 0 |
-| קבוצות | 0 | 0 | 0 | 0 | 0 |
-| קריאה אקדמית | 0 | 0 | 0 | 0 | 0 |
-| קריאה אקדמית ושיטות מחקר | 0 | 0 | 0 | 0 | 0 |
-| קריאה באנגלית | 20 | 20 | 20 | 20 | 20 |
-| קריאת מאמרים ותכנון מחקר | 0 | 0 | 0 | 0 | 0 |
-| ראייה מרחבית וגאומטריה | 0 | 0 | 0 | 0 | 0 |
-| שברים | 0 | 0 | 0 | 0 | 0 |
-| שיטות מחקר | 3 | 0 | 0 | 3 | 0 |
-| שיטות נומריות | 0 | 0 | 0 | 0 | 0 |
-| שפה | 0 | 0 | 0 | 0 | 0 |
-| שפה ומשחק בגן | 0 | 0 | 0 | 0 | 0 |
-| שפה וסיפור | 0 | 0 | 0 | 0 | 0 |
-| שפה, משחק ומיון | 0 | 0 | 0 | 0 | 0 |
-| תורת הגרפים | 0 | 0 | 0 | 0 | 0 |
-| תורת המספרים | 0 | 0 | 0 | 0 | 0 |
-| תכנון הוראה | 0 | 0 | 0 | 0 | 0 |
-| תכנון והסקה | 0 | 0 | 0 | 0 | 0 |
-| תכנון ורצף | 0 | 0 | 0 | 0 | 0 |
-| תכנון לימודים | 0 | 0 | 0 | 0 | 0 |
-| תכנון מהלכים | 0 | 0 | 0 | 0 | 0 |
-| תכנון פרויקט | 0 | 0 | 0 | 0 | 0 |
-| תכנות | 0 | 0 | 0 | 0 | 0 |
-| תנ״ך | 7 | 0 | 0 | 7 | 0 |
-| תנ״ך ולשון | 2 | 0 | 0 | 2 | 0 |
-| תנ״ך וספרות | 2 | 0 | 0 | 2 | 0 |
-| תנ״ך וקריאה צמודה | 3 | 0 | 0 | 3 | 0 |
-| תנועה ומנייה | 0 | 0 | 0 | 0 | 0 |
-| תנועה וקצב | 0 | 0 | 0 | 0 | 0 |
-
 
 ### גן 2–3
 
 | Subject | All levels | בסיס | ביניים | יישום | העמקה |
 | --- | --- | --- | --- | --- | --- |
-| All subjects | 70 | 20 | 20 | 70 | 20 |
-| אומנות | 0 | 0 | 0 | 0 | 0 |
-| אופטימיזציה | 0 | 0 | 0 | 0 | 0 |
-| אוריינות דיגיטלית | 0 | 0 | 0 | 0 | 0 |
-| אוריינות נתונים | 0 | 0 | 0 | 0 | 0 |
-| אוריינות נתונים בחינוך | 0 | 0 | 0 | 0 | 0 |
-| אוריינות פיננסית | 0 | 0 | 0 | 0 | 0 |
-| אוריינות פיננסית ומתמטיקה | 0 | 0 | 0 | 0 | 0 |
-| אזרחות | 0 | 0 | 0 | 0 | 0 |
-| אלגברה | 0 | 0 | 0 | 0 | 0 |
-| אלגברה וגאומטריה | 0 | 0 | 0 | 0 | 0 |
-| אלגברה לינארית | 0 | 0 | 0 | 0 | 0 |
-| אלגוריתמים | 0 | 0 | 0 | 0 | 0 |
-| אמנות ועיצוב | 0 | 0 | 0 | 0 | 0 |
-| אמנות חזותית וגאומטריה | 0 | 0 | 0 | 0 | 0 |
-| אמנות, מוסיקה ותכנון במה | 0 | 0 | 0 | 0 | 0 |
 | אנגלית | 10 | 10 | 10 | 10 | 10 |
-| אנגלית והבנת הנקרא | 0 | 0 | 0 | 0 | 0 |
-| אסטרטגיה | 0 | 0 | 0 | 0 | 0 |
-| ביולוגיה | 0 | 0 | 0 | 0 | 0 |
-| גאוגרפיה | 0 | 0 | 0 | 0 | 0 |
-| גאוגרפיה וחקלאות | 0 | 0 | 0 | 0 | 0 |
-| גאוגרפיה וחשיבה כמותית | 0 | 0 | 0 | 0 | 0 |
-| גאוגרפיה וייצוג מרחבי | 0 | 0 | 0 | 0 | 0 |
-| גאוגרפיה ומתמטיקה | 0 | 0 | 0 | 0 | 0 |
-| גאוגרפיה וקריאת מפות | 0 | 0 | 0 | 0 | 0 |
-| גאומטריה | 0 | 0 | 0 | 0 | 0 |
-| גאומטריה אנליטית | 0 | 0 | 0 | 0 | 0 |
-| גאומטריה ומשחק | 0 | 0 | 0 | 0 | 0 |
-| הבעה וקריאה | 0 | 0 | 0 | 0 | 0 |
-| הוראה | 0 | 0 | 0 | 0 | 0 |
-| היסטוריה | 0 | 0 | 0 | 0 | 0 |
-| הכנה למבחנים | 0 | 0 | 0 | 0 | 0 |
-| הכנה לפסיכומטרי | 0 | 0 | 0 | 0 | 0 |
-| הסקה מילולית | 0 | 0 | 0 | 0 | 0 |
-| הסתברות | 0 | 0 | 0 | 0 | 0 |
-| הקשבה ומשחק בגן | 0 | 0 | 0 | 0 | 0 |
-| זיכרון חזותי ושפה בגן | 0 | 0 | 0 | 0 | 0 |
-| חדו״א | 0 | 0 | 0 | 0 | 0 |
 | חומרים ותכונותיהם | 3 | 0 | 0 | 3 | 0 |
 | חושים | 0 | 0 | 0 | 0 | 0 |
 | חינוך גופני | 1 | 0 | 0 | 1 | 0 |
-| חינוך פיננסי | 0 | 0 | 0 | 0 | 0 |
-| חיפוש בינארי | 0 | 0 | 0 | 0 | 0 |
-| חישוב ציונים | 0 | 0 | 0 | 0 | 0 |
-| חקר, יצירה ותנועה | 0 | 0 | 0 | 0 | 0 |
-| חשבון | 0 | 0 | 0 | 0 | 0 |
-| חשבון וקריאת נתונים | 0 | 0 | 0 | 0 | 0 |
-| חשיבה אלגוריתמית | 0 | 0 | 0 | 0 | 0 |
-| חשיבה הנדסית וקריאת מידע | 0 | 0 | 0 | 0 | 0 |
-| חשיבה חישובית | 0 | 0 | 0 | 0 | 0 |
-| חשיבה כמותית ואקדמית | 0 | 0 | 0 | 0 | 0 |
-| חשיבה מרחבית | 0 | 0 | 0 | 0 | 0 |
 | חשיבה מתמטית | 6 | 0 | 0 | 6 | 0 |
-| טריגונומטריה | 0 | 0 | 0 | 0 | 0 |
-| ייצוג מספרים | 0 | 0 | 0 | 0 | 0 |
-| יסודות המחשב | 0 | 0 | 0 | 0 | 0 |
-| יצירה והתבוננות | 0 | 0 | 0 | 0 | 0 |
-| יצירה וחגים | 0 | 0 | 0 | 0 | 0 |
-| כימיה | 0 | 0 | 0 | 0 | 0 |
-| כלכלה | 0 | 0 | 0 | 0 | 0 |
-| כלכלה וקבלת החלטות | 0 | 0 | 0 | 0 | 0 |
 | כסף | 1 | 0 | 0 | 1 | 0 |
 | כתיבה | 1 | 0 | 0 | 1 | 0 |
-| כתיבה אקדמית | 0 | 0 | 0 | 0 | 0 |
-| כתיבה ומחקר | 0 | 0 | 0 | 0 | 0 |
-| כתיבה וקריאה מחקרית | 0 | 0 | 0 | 0 | 0 |
 | כתיבת סיפור | 3 | 0 | 0 | 3 | 0 |
-| לוגיקה | 0 | 0 | 0 | 0 | 0 |
-| לוח שנה | 0 | 0 | 0 | 0 | 0 |
-| למידה עצמאית | 0 | 0 | 0 | 0 | 0 |
-| למידה רגשית | 0 | 0 | 0 | 0 | 0 |
-| מדידה | 0 | 0 | 0 | 0 | 0 |
-| מדע וחלל | 0 | 0 | 0 | 0 | 0 |
-| מדע ותצפית | 0 | 0 | 0 | 0 | 0 |
-| מדעי המחשב | 0 | 0 | 0 | 0 | 0 |
-| מדעי המחשב ואמנות | 0 | 0 | 0 | 0 | 0 |
-| מדעי המחשב וחשיבה אלגוריתמית | 0 | 0 | 0 | 0 | 0 |
-| מדעי המחשב ומדיה | 0 | 0 | 0 | 0 | 0 |
-| מדעי כדור הארץ | 0 | 0 | 0 | 0 | 0 |
 | מדעים | 1 | 0 | 0 | 1 | 0 |
-| מדעים והתנסות | 0 | 0 | 0 | 0 | 0 |
-| מדעים ומתמטיקה | 0 | 0 | 0 | 0 | 0 |
-| מדעים ונתונים | 0 | 0 | 0 | 0 | 0 |
-| מדעים וקריאת טבלה | 0 | 0 | 0 | 0 | 0 |
 | מודעות לצליל | 2 | 0 | 0 | 2 | 0 |
-| מוזיקה והאזנה | 0 | 0 | 0 | 0 | 0 |
-| מוזיקה ומתמטיקה | 0 | 0 | 0 | 0 | 0 |
 | מוזיקה וקצב | 10 | 10 | 10 | 10 | 10 |
-| מוזיקה ותנועה | 0 | 0 | 0 | 0 | 0 |
-| מוטוריקה עדינה | 0 | 0 | 0 | 0 | 0 |
-| מוכנות לקריאה | 0 | 0 | 0 | 0 | 0 |
-| מיומנויות למידה | 0 | 0 | 0 | 0 | 0 |
-| מיון | 0 | 0 | 0 | 0 | 0 |
-| מלאכה, תקשורת ומדידה | 0 | 0 | 0 | 0 | 0 |
-| מערכת צירים | 0 | 0 | 0 | 0 | 0 |
 | מפת משחק | 2 | 0 | 0 | 2 | 0 |
-| משוואות | 0 | 0 | 0 | 0 | 0 |
 | משחק וחקר חפצים | 4 | 0 | 0 | 4 | 0 |
-| משחק וחשיבה בגן | 0 | 0 | 0 | 0 | 0 |
 | משחק ותנועה | 7 | 0 | 0 | 7 | 0 |
-| משחק סמלי ושפה | 0 | 0 | 0 | 0 | 0 |
-| משחקי תנועה והקשבה | 0 | 0 | 0 | 0 | 0 |
 | מתמטיקה | 11 | 0 | 0 | 11 | 0 |
-| מתמטיקה בדידה | 0 | 0 | 0 | 0 | 0 |
-| מתמטיקה ולוחות שנה | 0 | 0 | 0 | 0 | 0 |
-| מתמטיקה ומדידה | 0 | 0 | 0 | 0 | 0 |
-| מתמטיקה וקריאה מדעית | 0 | 0 | 0 | 0 | 0 |
-| מתמטיקה לבגרות | 0 | 0 | 0 | 0 | 0 |
-| מתמטיקה שימושית | 0 | 0 | 0 | 0 | 0 |
-| ניהול פרויקטים וחשיבה כמותית | 0 | 0 | 0 | 0 | 0 |
-| ניווט | 0 | 0 | 0 | 0 | 0 |
-| סביבה אוריינית | 0 | 0 | 0 | 0 | 0 |
-| סדר פעולות | 0 | 0 | 0 | 0 | 0 |
-| סטודנטים | 0 | 0 | 0 | 0 | 0 |
-| סטטיסטיקה | 0 | 0 | 0 | 0 | 0 |
-| סטטיסטיקה וחינוך | 0 | 0 | 0 | 0 | 0 |
-| סטטיסטיקה וכלכלה | 0 | 0 | 0 | 0 | 0 |
-| סטטיסטיקה וקריאת נתונים | 0 | 0 | 0 | 0 | 0 |
-| סידור במרחב | 0 | 0 | 0 | 0 | 0 |
-| ספרות | 0 | 0 | 0 | 0 | 0 |
-| ספרות ותיאטרון | 0 | 0 | 0 | 0 | 0 |
 | עברית | 11 | 0 | 0 | 11 | 0 |
-| עברית ואוריינות | 0 | 0 | 0 | 0 | 0 |
-| עברית והבנת הנקרא | 0 | 0 | 0 | 0 | 0 |
-| עברית והבעה | 0 | 0 | 0 | 0 | 0 |
-| עברית וקריאה | 0 | 0 | 0 | 0 | 0 |
-| עיצוב ומדידה | 0 | 0 | 0 | 0 | 0 |
-| ערבית | 0 | 0 | 0 | 0 | 0 |
-| ערבית ותקשורת רב־לשונית | 0 | 0 | 0 | 0 | 0 |
-| ערבית ספרותית | 0 | 0 | 0 | 0 | 0 |
-| פיזיקה | 0 | 0 | 0 | 0 | 0 |
-| פיזיקה וייצוג נתונים | 0 | 0 | 0 | 0 | 0 |
-| פיזיקה ומודלים | 0 | 0 | 0 | 0 | 0 |
-| צורות וצבעים | 0 | 0 | 0 | 0 | 0 |
-| ציור ספירלות | 0 | 0 | 0 | 0 | 0 |
-| קבוצות | 0 | 0 | 0 | 0 | 0 |
-| קריאה אקדמית | 0 | 0 | 0 | 0 | 0 |
-| קריאה אקדמית ושיטות מחקר | 0 | 0 | 0 | 0 | 0 |
-| קריאה באנגלית | 0 | 0 | 0 | 0 | 0 |
-| קריאת מאמרים ותכנון מחקר | 0 | 0 | 0 | 0 | 0 |
-| ראייה מרחבית וגאומטריה | 0 | 0 | 0 | 0 | 0 |
-| שברים | 0 | 0 | 0 | 0 | 0 |
-| שיטות מחקר | 0 | 0 | 0 | 0 | 0 |
-| שיטות נומריות | 0 | 0 | 0 | 0 | 0 |
-| שפה | 0 | 0 | 0 | 0 | 0 |
-| שפה ומשחק בגן | 0 | 0 | 0 | 0 | 0 |
 | שפה וסיפור | 3 | 0 | 0 | 3 | 0 |
-| שפה, משחק ומיון | 0 | 0 | 0 | 0 | 0 |
-| תורת הגרפים | 0 | 0 | 0 | 0 | 0 |
-| תורת המספרים | 0 | 0 | 0 | 0 | 0 |
-| תכנון הוראה | 0 | 0 | 0 | 0 | 0 |
-| תכנון והסקה | 0 | 0 | 0 | 0 | 0 |
-| תכנון ורצף | 0 | 0 | 0 | 0 | 0 |
-| תכנון לימודים | 0 | 0 | 0 | 0 | 0 |
-| תכנון מהלכים | 0 | 0 | 0 | 0 | 0 |
-| תכנון פרויקט | 0 | 0 | 0 | 0 | 0 |
-| תכנות | 0 | 0 | 0 | 0 | 0 |
-| תנ״ך | 0 | 0 | 0 | 0 | 0 |
-| תנ״ך ולשון | 0 | 0 | 0 | 0 | 0 |
-| תנ״ך וספרות | 0 | 0 | 0 | 0 | 0 |
-| תנ״ך וקריאה צמודה | 0 | 0 | 0 | 0 | 0 |
-| תנועה ומנייה | 0 | 0 | 0 | 0 | 0 |
-| תנועה וקצב | 0 | 0 | 0 | 0 | 0 |
 
 ## Appendix B · Complete keyword decisions and phrases
 
@@ -10410,6 +5053,13 @@ Disposition · Optics, organic chemistry and evolution are different electives. 
 | התאמת מילים בערבית להודעות ולציורים · ערבית &#124; KitaAlef | https://kitaalef.com/learn/arabic-first-messages |
 | צליל ותנועה משותפת לפעוטות · מוזיקה וקצב &#124; KitaAlef | https://kitaalef.com/learn/early-sound-play |
 | חוקי נגינה שאפשר לשנות יחד · מוזיקה וקצב &#124; KitaAlef | https://kitaalef.com/learn/middle-sound-play |
+| כשהוראה פוגשת מקרה קצה · מדעי המחשב &#124; KitaAlef | https://kitaalef.com/learn/desk-computing |
+| מפתרון אלגברי להחלטה בתחום האפשרי · מתמטיקה לבגרות &#124; KitaAlef | https://kitaalef.com/learn/exam-math-decisions |
+| מנסחים בדיוק למי שייכת מסקנת המחקר · שיטות מחקר &#124; KitaAlef | https://kitaalef.com/learn/research-design-lab |
+| מקשיבים למילה ועוקבים אחרי הכתב בגן · מוכנות לקריאה &#124; KitaAlef | https://kitaalef.com/learn/picture-print-readiness |
+| מהכמות לספרה במשחק בגן · חשבון &#124; KitaAlef | https://kitaalef.com/learn/number-picture-play |
+| איך קוראים תרגיל חשבון בכיתה א׳ · חשבון &#124; KitaAlef | https://kitaalef.com/learn/first-number-notebook |
+| חיבור וחיסור עד 100 בכיתה ב׳ · חשבון &#124; KitaAlef | https://kitaalef.com/learn/two-digit-strategies |
 | לוח החופשות השנתי להדפסה · לוח שנה &#124; KitaAlef | https://kitaalef.com/learn/school-year |
 | חלון של אור לחנוכה · יצירה וחגים &#124; KitaAlef | https://kitaalef.com/learn/garden-lights |
 | תגי שם וסימנים בגן · סביבה אוריינית &#124; KitaAlef | https://kitaalef.com/learn/garden-labels |
@@ -11393,6 +6043,76 @@ Disposition · Optics, organic chemistry and evolution are different electives. 
 | המילה שמסיימת את הנגינה · דף עבודה &#124; KitaAlef | https://kitaalef.com/worksheets/sound-stop-at-word |
 | שרשרת תנועות שמאריכים בתור · דף עבודה &#124; KitaAlef | https://kitaalef.com/worksheets/sound-rhythm-chain |
 | רכבת הברות עם שם חדש · דף עבודה &#124; KitaAlef | https://kitaalef.com/worksheets/sound-step-syllables |
+| רובוט המיון והחבילה עם שני סימנים · דף עבודה &#124; KitaAlef | https://kitaalef.com/worksheets/lab-parcel-rules |
+| לולאה בונה פס אריחים · דף עבודה &#124; KitaAlef | https://kitaalef.com/worksheets/lab-tile-instructions |
+| תור הרובוטים לעמדת הצביעה · דף עבודה &#124; KitaAlef | https://kitaalef.com/worksheets/lab-queue-turns |
+| מה נשאר אחרי ביטול החותמת האחרונה? · דף עבודה &#124; KitaAlef | https://kitaalef.com/worksheets/lab-undo-stamps |
+| גלויה מצוירת בעשר משבצות · דף עבודה &#124; KitaAlef | https://kitaalef.com/worksheets/lab-message-pixels |
+| הפתק ששומר את המחיר הקטן ביותר · דף עבודה &#124; KitaAlef | https://kitaalef.com/worksheets/lab-minimum-notebook |
+| דוחסים שורת חרוזים ומחזירים אותה · דף עבודה &#124; KitaAlef | https://kitaalef.com/worksheets/lab-length-code |
+| מחפשים מפתח בטבלת התאים · דף עבודה &#124; KitaAlef | https://kitaalef.com/worksheets/lab-label-lookup |
+| מעבר אחד ברשת השבילים · דף עבודה &#124; KitaAlef | https://kitaalef.com/worksheets/lab-bridge-network |
+| מה אפשר להכין במקביל לקראת התערוכה? · דף עבודה &#124; KitaAlef | https://kitaalef.com/worksheets/lab-job-before-job |
+| איזו מרפסת מקבלת שטח מרבי? · דף עבודה &#124; KitaAlef | https://kitaalef.com/worksheets/lab-terrace-area |
+| מתי שני מסלולי השכרת אופניים עולים אותו סכום? · דף עבודה &#124; KitaAlef | https://kitaalef.com/worksheets/lab-bicycle-deposit |
+| מה נשאר במאגר אחרי כמה סבבים? · דף עבודה &#124; KitaAlef | https://kitaalef.com/worksheets/lab-archive-decay |
+| מאיזה שק הגיע האסימון האדום? · דף עבודה &#124; KitaAlef | https://kitaalef.com/worksheets/lab-two-bags |
+| כמה מושבים בסך הכול בקרונות המדורגים? · דף עבודה &#124; KitaAlef | https://kitaalef.com/worksheets/lab-train-sequence |
+| כמה מהמסלול הישר נמצא בתוך המעגל? · דף עבודה &#124; KitaAlef | https://kitaalef.com/worksheets/lab-circle-path |
+| איך משתנה נפח כשהספיקה משתנה? · דף עבודה &#124; KitaAlef | https://kitaalef.com/worksheets/lab-pool-flow |
+| ממוצע של שתי קבוצות שאינן שוות בגודלן · דף עבודה &#124; KitaAlef | https://kitaalef.com/worksheets/lab-score-weights |
+| מתי הפרבולה נמצאת מעל סף המדידה? · דף עבודה &#124; KitaAlef | https://kitaalef.com/worksheets/lab-quadratic-window |
+| מפת גינה שמוגדלת בהדפסה · דף עבודה &#124; KitaAlef | https://kitaalef.com/worksheets/lab-map-scale |
+| שעת הפתיחה כמשתנה מתערב · דף עבודה &#124; KitaAlef | https://kitaalef.com/worksheets/lab-library-hours |
+| מי בחר את קבוצת התרגול? · דף עבודה &#124; KitaAlef | https://kitaalef.com/worksheets/lab-allocation-cards |
+| מי נשאר למדידת המעקב? · דף עבודה &#124; KitaAlef | https://kitaalef.com/worksheets/lab-followup-gaps |
+| מי חסר ברשימת הדגימה? · דף עבודה &#124; KitaAlef | https://kitaalef.com/worksheets/lab-sampling-frame-bus |
+| ממוצע משוקלל בין שני חוגים · דף עבודה &#124; KitaAlef | https://kitaalef.com/worksheets/lab-campus-weights |
+| שני מקודדים וקטגוריה שכיחה · דף עבודה &#124; KitaAlef | https://kitaalef.com/worksheets/lab-coding-agreement |
+| האם המטלה השנייה מרוויחה מתרגול? · דף עבודה &#124; KitaAlef | https://kitaalef.com/worksheets/lab-task-order |
+| קליקים כמדד לקשב · דף עבודה &#124; KitaAlef | https://kitaalef.com/worksheets/lab-attention-clicks |
+| כיתות הוגרלו ותלמידים נמדדו · דף עבודה &#124; KitaAlef | https://kitaalef.com/worksheets/lab-seminar-clusters |
+| קוראים אומדן וטווח אי־ודאות · דף עבודה &#124; KitaAlef | https://kitaalef.com/worksheets/lab-interval-reading |
+| מה נכנס למרק של הצליל סְ? · דף עבודה &#124; KitaAlef | https://kitaalef.com/worksheets/lab-sound-soup |
+| כמה קרונות צריך השם? · דף עבודה &#124; KitaAlef | https://kitaalef.com/worksheets/lab-syllable-train |
+| לדירה של חתול מגיע חרוז · דף עבודה &#124; KitaAlef | https://kitaalef.com/worksheets/lab-rhyme-postman |
+| איזה שם מתאים לספרון? · דף עבודה &#124; KitaAlef | https://kitaalef.com/worksheets/lab-cover-title |
+| האצבע מוצאת את התחלת השורה · דף עבודה &#124; KitaAlef | https://kitaalef.com/worksheets/lab-pointer-path |
+| צעד לכל מילה במשפט · דף עבודה &#124; KitaAlef | https://kitaalef.com/worksheets/lab-word-steps |
+| שני פתקים לאותה סירה · דף עבודה &#124; KitaAlef | https://kitaalef.com/worksheets/lab-note-or-picture |
+| מה קרה לפני שהמגבת נרטבה? · דף עבודה &#124; KitaAlef | https://kitaalef.com/worksheets/lab-missing-ending |
+| הפתק שנשאר כשהקופסאות זזו · דף עבודה &#124; KitaAlef | https://kitaalef.com/worksheets/lab-label-swap |
+| אותו ירח בשלושה פתקים · דף עבודה &#124; KitaAlef | https://kitaalef.com/worksheets/lab-matching-moon |
+| סופרים כפתורים עד 5 · דף עבודה &#124; KitaAlef | https://kitaalef.com/worksheets/count-button-tray |
+| ברווזים נכנסים ויוצאים מהאגם · דף עבודה &#124; KitaAlef | https://kitaalef.com/worksheets/count-duck-pond |
+| איזו אבן חסרה בשביל המספרים? · דף עבודה &#124; KitaAlef | https://kitaalef.com/worksheets/count-step-stones |
+| משווים בין שתי קערות פירות · דף עבודה &#124; KitaAlef | https://kitaalef.com/worksheets/count-bowl-compare |
+| משלוח של עיגולים ומשולשים · דף עבודה &#124; KitaAlef | https://kitaalef.com/worksheets/count-shape-post |
+| שני החצאים של הדומינו · דף עבודה &#124; KitaAlef | https://kitaalef.com/worksheets/count-dot-domino |
+| כמה כיסאות חסרים לבובות? · דף עבודה &#124; KitaAlef | https://kitaalef.com/worksheets/count-chair-guests |
+| מי ראשון ומי שלישי בשורת הקוביות? · דף עבודה &#124; KitaAlef | https://kitaalef.com/worksheets/count-ribbon-order |
+| יד פתוחה ואצבעות מקופלות · דף עבודה &#124; KitaAlef | https://kitaalef.com/worksheets/count-hand-five |
+| רושמים כמה מחיאות שמענו · דף עבודה &#124; KitaAlef | https://kitaalef.com/worksheets/count-beat-counter |
+| השלמה ל־10 במסגרת עשרת · דף עבודה &#124; KitaAlef | https://kitaalef.com/worksheets/count-ten-frame |
+| קפיצות על ישר עד 12 · דף עבודה &#124; KitaAlef | https://kitaalef.com/worksheets/count-number-jumps |
+| שקלים בקופה של החנות · דף עבודה &#124; KitaAlef | https://kitaalef.com/worksheets/count-coin-kiosk |
+| כמה נוסעים אחרי כל תחנה? · דף עבודה &#124; KitaAlef | https://kitaalef.com/worksheets/count-bus-stops |
+| זוגות במגירת הגרביים · דף עבודה &#124; KitaAlef | https://kitaalef.com/worksheets/count-pair-socks |
+| המספר שהסתתר בקופסה · דף עבודה &#124; KitaAlef | https://kitaalef.com/worksheets/count-missing-addend |
+| עשרת אחת וכמה יחידות? · דף עבודה &#124; KitaAlef | https://kitaalef.com/worksheets/count-tens-bundle |
+| שוויון משני צידי הצלחת · דף עבודה &#124; KitaAlef | https://kitaalef.com/worksheets/count-equal-plates |
+| נקודות בשתי כנפי הפרפר · דף עבודה &#124; KitaAlef | https://kitaalef.com/worksheets/count-double-butterfly |
+| מספרי ימים והפרשים בלוח קטן · דף עבודה &#124; KitaAlef | https://kitaalef.com/worksheets/count-number-calendar |
+| עוברים דרך העשרת הקרובה · דף עבודה &#124; KitaAlef | https://kitaalef.com/worksheets/count-two-bridge-to-ten |
+| בונים מספר ומחליפים אגודה · דף עבודה &#124; KitaAlef | https://kitaalef.com/worksheets/count-two-whole-tens |
+| מה השתנה במדף הספרים? · דף עבודה &#124; KitaAlef | https://kitaalef.com/worksheets/count-two-library-change |
+| מודד המרחק בשביל · דף עבודה &#124; KitaAlef | https://kitaalef.com/worksheets/count-two-distance-route |
+| עודף בשוק הכיתתי · דף עבודה &#124; KitaAlef | https://kitaalef.com/worksheets/count-two-market-change |
+| מכונת המספרים ההפיכה · דף עבודה &#124; KitaAlef | https://kitaalef.com/worksheets/count-two-inverse-machine |
+| שומרים על שוויון · דף עבודה &#124; KitaAlef | https://kitaalef.com/worksheets/count-two-balance-sums |
+| ממלאים הזמנה מהמחסן · דף עבודה &#124; KitaAlef | https://kitaalef.com/worksheets/count-two-workshop-stock |
+| קוראים לוח תוצאות · דף עבודה &#124; KitaAlef | https://kitaalef.com/worksheets/count-two-scoreboard-rounds |
+| בלשי עשרות ויחידות · דף עבודה &#124; KitaAlef | https://kitaalef.com/worksheets/count-two-error-detective |
 | דפי עבודה להדפסה &#124; KitaAlef | https://kitaalef.com/worksheets |
 | פיצול משוואות מתקדמות · דף עבודה &#124; KitaAlef | https://kitaalef.com/worksheets/absolute-branches-split-advanced |
 | יישום פיצול משוואות · דף עבודה &#124; KitaAlef | https://kitaalef.com/worksheets/absolute-branches-split-application |
@@ -11887,6 +6607,407 @@ Disposition · Optics, organic chemistry and evolution are different electives. 
 | שאלות בעבר פשוט עם Did – זיהוי ותיקון טעויות · דף עבודה &#124; KitaAlef | https://kitaalef.com/worksheets/practice-past-english-7fe2743d5632 |
 | חישוב צפיפות אוכלוסייה לפי אזורים · דף עבודה &#124; KitaAlef | https://kitaalef.com/worksheets/practice-density-land-weight-c5b6080efd50 |
 | האם הקופסה הגבוהה תיכנס לקופסה הרחבה? · דף עבודה &#124; KitaAlef | https://kitaalef.com/worksheets/practice-big-small-nest-a7615378ab26 |
+| דפי צביעה לגן להדפסה &#124; KitaAlef | https://kitaalef.com/coloring |
+| חנוכייה · דף צביעה לגן להדפסה &#124; KitaAlef | https://kitaalef.com/coloring/hanukkiah |
+| סביבון · דף צביעה לגן להדפסה &#124; KitaAlef | https://kitaalef.com/coloring/dreidel |
+| חד קרן · דף צביעה לגן להדפסה &#124; KitaAlef | https://kitaalef.com/coloring/unicorn |
+| טי-רקס · דף צביעה לגן להדפסה &#124; KitaAlef | https://kitaalef.com/coloring/t-rex |
+| סרופוד · דף צביעה לגן להדפסה &#124; KitaAlef | https://kitaalef.com/coloring/sauropod |
+| פרפר · דף צביעה לגן להדפסה &#124; KitaAlef | https://kitaalef.com/coloring/butterfly |
+| פרת משה רבנו · דף צביעה לגן להדפסה &#124; KitaAlef | https://kitaalef.com/coloring/lady-beetle |
+| דבורה · דף צביעה לגן להדפסה &#124; KitaAlef | https://kitaalef.com/coloring/honeybee |
+| צב · דף צביעה לגן להדפסה &#124; KitaAlef | https://kitaalef.com/coloring/turtle |
+| תמנון · דף צביעה לגן להדפסה &#124; KitaAlef | https://kitaalef.com/coloring/octopus |
+| דולפין · דף צביעה לגן להדפסה &#124; KitaAlef | https://kitaalef.com/coloring/dolphin |
+| לוויתן · דף צביעה לגן להדפסה &#124; KitaAlef | https://kitaalef.com/coloring/whale |
+| יונה · דף צביעה לגן להדפסה &#124; KitaAlef | https://kitaalef.com/coloring/dove |
+| ברווז · דף צביעה לגן להדפסה &#124; KitaAlef | https://kitaalef.com/coloring/duck |
+| פלמינגו · דף צביעה לגן להדפסה &#124; KitaAlef | https://kitaalef.com/coloring/flamingo |
+| קיפוד · דף צביעה לגן להדפסה &#124; KitaAlef | https://kitaalef.com/coloring/hedgehog |
+| ג׳ירף · דף צביעה לגן להדפסה &#124; KitaAlef | https://kitaalef.com/coloring/giraffe |
+| פיל · דף צביעה לגן להדפסה &#124; KitaAlef | https://kitaalef.com/coloring/elephant |
+| פינגווין · דף צביעה לגן להדפסה &#124; KitaAlef | https://kitaalef.com/coloring/penguin |
+| ינשוף · דף צביעה לגן להדפסה &#124; KitaAlef | https://kitaalef.com/coloring/owl |
+| סוס · דף צביעה לגן להדפסה &#124; KitaAlef | https://kitaalef.com/coloring/horse |
+| ארנב · דף צביעה לגן להדפסה &#124; KitaAlef | https://kitaalef.com/coloring/rabbit |
+| כלב · דף צביעה לגן להדפסה &#124; KitaAlef | https://kitaalef.com/coloring/dog |
+| חתול · דף צביעה לגן להדפסה &#124; KitaAlef | https://kitaalef.com/coloring/cat |
+| אריה · דף צביעה לגן להדפסה &#124; KitaAlef | https://kitaalef.com/coloring/lion |
+| שועל · דף צביעה לגן להדפסה &#124; KitaAlef | https://kitaalef.com/coloring/fox |
+| קואלה · דף צביעה לגן להדפסה &#124; KitaAlef | https://kitaalef.com/coloring/koala |
+| קנגורו · דף צביעה לגן להדפסה &#124; KitaAlef | https://kitaalef.com/coloring/kangaroo |
+| פנדה · דף צביעה לגן להדפסה &#124; KitaAlef | https://kitaalef.com/coloring/panda |
+| טווס · דף צביעה לגן להדפסה &#124; KitaAlef | https://kitaalef.com/coloring/peacock |
+| פני קוף · דף צביעה לגן להדפסה &#124; KitaAlef | https://kitaalef.com/coloring/monkey-face |
+| קוף · דף צביעה לגן להדפסה &#124; KitaAlef | https://kitaalef.com/coloring/monkey |
+| גורילה · דף צביעה לגן להדפסה &#124; KitaAlef | https://kitaalef.com/coloring/gorilla |
+| אורנגאוטן · דף צביעה לגן להדפסה &#124; KitaAlef | https://kitaalef.com/coloring/orangutan |
+| פני כלב · דף צביעה לגן להדפסה &#124; KitaAlef | https://kitaalef.com/coloring/dog-face |
+| כלב נחייה · דף צביעה לגן להדפסה &#124; KitaAlef | https://kitaalef.com/coloring/guide-dog |
+| כלב שירות · דף צביעה לגן להדפסה &#124; KitaAlef | https://kitaalef.com/coloring/service-dog |
+| פודל · דף צביעה לגן להדפסה &#124; KitaAlef | https://kitaalef.com/coloring/poodle |
+| זאב · דף צביעה לגן להדפסה &#124; KitaAlef | https://kitaalef.com/coloring/wolf |
+| רקון · דף צביעה לגן להדפסה &#124; KitaAlef | https://kitaalef.com/coloring/raccoon |
+| פני חתול · דף צביעה לגן להדפסה &#124; KitaAlef | https://kitaalef.com/coloring/cat-face |
+| חתול שחור · דף צביעה לגן להדפסה &#124; KitaAlef | https://kitaalef.com/coloring/black-cat |
+| פני טיגריס · דף צביעה לגן להדפסה &#124; KitaAlef | https://kitaalef.com/coloring/tiger-face |
+| טיגריס · דף צביעה לגן להדפסה &#124; KitaAlef | https://kitaalef.com/coloring/tiger |
+| נמר · דף צביעה לגן להדפסה &#124; KitaAlef | https://kitaalef.com/coloring/leopard |
+| פני סוס · דף צביעה לגן להדפסה &#124; KitaAlef | https://kitaalef.com/coloring/horse-face |
+| אייל קורא · דף צביעה לגן להדפסה &#124; KitaAlef | https://kitaalef.com/coloring/moose |
+| חמור · דף צביעה לגן להדפסה &#124; KitaAlef | https://kitaalef.com/coloring/donkey |
+| זברה · דף צביעה לגן להדפסה &#124; KitaAlef | https://kitaalef.com/coloring/zebra |
+| אייל · דף צביעה לגן להדפסה &#124; KitaAlef | https://kitaalef.com/coloring/deer |
+| ביזון · דף צביעה לגן להדפסה &#124; KitaAlef | https://kitaalef.com/coloring/bison |
+| פני פרה · דף צביעה לגן להדפסה &#124; KitaAlef | https://kitaalef.com/coloring/cow-face |
+| שור · דף צביעה לגן להדפסה &#124; KitaAlef | https://kitaalef.com/coloring/ox |
+| תאו המים · דף צביעה לגן להדפסה &#124; KitaAlef | https://kitaalef.com/coloring/water-buffalo |
+| פרה · דף צביעה לגן להדפסה &#124; KitaAlef | https://kitaalef.com/coloring/cow |
+| פני חזיר · דף צביעה לגן להדפסה &#124; KitaAlef | https://kitaalef.com/coloring/pig-face |
+| חזיר · דף צביעה לגן להדפסה &#124; KitaAlef | https://kitaalef.com/coloring/pig |
+| חזיר בר · דף צביעה לגן להדפסה &#124; KitaAlef | https://kitaalef.com/coloring/boar |
+| אף חזיר · דף צביעה לגן להדפסה &#124; KitaAlef | https://kitaalef.com/coloring/pig-nose |
+| אַיִל · דף צביעה לגן להדפסה &#124; KitaAlef | https://kitaalef.com/coloring/ram |
+| כבשה · דף צביעה לגן להדפסה &#124; KitaAlef | https://kitaalef.com/coloring/ewe |
+| תיש · דף צביעה לגן להדפסה &#124; KitaAlef | https://kitaalef.com/coloring/goat |
+| גמל · דף צביעה לגן להדפסה &#124; KitaAlef | https://kitaalef.com/coloring/camel |
+| גמל דו-דבשתי · דף צביעה לגן להדפסה &#124; KitaAlef | https://kitaalef.com/coloring/two-hump-camel |
+| למה · דף צביעה לגן להדפסה &#124; KitaAlef | https://kitaalef.com/coloring/llama |
+| ממותה · דף צביעה לגן להדפסה &#124; KitaAlef | https://kitaalef.com/coloring/mammoth |
+| קרנף · דף צביעה לגן להדפסה &#124; KitaAlef | https://kitaalef.com/coloring/rhinoceros |
+| היפופוטם · דף צביעה לגן להדפסה &#124; KitaAlef | https://kitaalef.com/coloring/hippopotamus |
+| פני עכבר · דף צביעה לגן להדפסה &#124; KitaAlef | https://kitaalef.com/coloring/mouse-face |
+| עכבר · דף צביעה לגן להדפסה &#124; KitaAlef | https://kitaalef.com/coloring/mouse |
+| חולדה · דף צביעה לגן להדפסה &#124; KitaAlef | https://kitaalef.com/coloring/rat |
+| אוגר · דף צביעה לגן להדפסה &#124; KitaAlef | https://kitaalef.com/coloring/hamster |
+| פני ארנב · דף צביעה לגן להדפסה &#124; KitaAlef | https://kitaalef.com/coloring/rabbit-face |
+| סנאי · דף צביעה לגן להדפסה &#124; KitaAlef | https://kitaalef.com/coloring/chipmunk |
+| בונה · דף צביעה לגן להדפסה &#124; KitaAlef | https://kitaalef.com/coloring/beaver |
+| עטלף · דף צביעה לגן להדפסה &#124; KitaAlef | https://kitaalef.com/coloring/bat |
+| דוב · דף צביעה לגן להדפסה &#124; KitaAlef | https://kitaalef.com/coloring/bear |
+| דוב קוטב · דף צביעה לגן להדפסה &#124; KitaAlef | https://kitaalef.com/coloring/polar-bear |
+| עצלן · דף צביעה לגן להדפסה &#124; KitaAlef | https://kitaalef.com/coloring/sloth |
+| לוטרה · דף צביעה לגן להדפסה &#124; KitaAlef | https://kitaalef.com/coloring/otter |
+| בואש · דף צביעה לגן להדפסה &#124; KitaAlef | https://kitaalef.com/coloring/skunk |
+| גירית · דף צביעה לגן להדפסה &#124; KitaAlef | https://kitaalef.com/coloring/badger |
+| טביעות רגל של חיה · דף צביעה לגן להדפסה &#124; KitaAlef | https://kitaalef.com/coloring/paw-prints |
+| תרנגול הודו · דף צביעה לגן להדפסה &#124; KitaAlef | https://kitaalef.com/coloring/turkey |
+| תרנגולת · דף צביעה לגן להדפסה &#124; KitaAlef | https://kitaalef.com/coloring/chicken |
+| תרנגול · דף צביעה לגן להדפסה &#124; KitaAlef | https://kitaalef.com/coloring/rooster |
+| אפרוח בוקע · דף צביעה לגן להדפסה &#124; KitaAlef | https://kitaalef.com/coloring/hatching-chick |
+| אפרוח · דף צביעה לגן להדפסה &#124; KitaAlef | https://kitaalef.com/coloring/baby-chick |
+| אפרוח מלפנים · דף צביעה לגן להדפסה &#124; KitaAlef | https://kitaalef.com/coloring/front-facing-baby-chick |
+| ציפור · דף צביעה לגן להדפסה &#124; KitaAlef | https://kitaalef.com/coloring/bird |
+| נשר · דף צביעה לגן להדפסה &#124; KitaAlef | https://kitaalef.com/coloring/eagle |
+| ברבור · דף צביעה לגן להדפסה &#124; KitaAlef | https://kitaalef.com/coloring/swan |
+| ציפור דודו · דף צביעה לגן להדפסה &#124; KitaAlef | https://kitaalef.com/coloring/dodo |
+| נוצה · דף צביעה לגן להדפסה &#124; KitaAlef | https://kitaalef.com/coloring/feather |
+| תוכי · דף צביעה לגן להדפסה &#124; KitaAlef | https://kitaalef.com/coloring/parrot |
+| כנף · דף צביעה לגן להדפסה &#124; KitaAlef | https://kitaalef.com/coloring/wing |
+| נמלה · דף צביעה לגן להדפסה &#124; KitaAlef | https://kitaalef.com/coloring/ant |
+| אווז · דף צביעה לגן להדפסה &#124; KitaAlef | https://kitaalef.com/coloring/goose |
+| עוף החול · דף צביעה לגן להדפסה &#124; KitaAlef | https://kitaalef.com/coloring/phoenix |
+| פני צפרדע · דף צביעה לגן להדפסה &#124; KitaAlef | https://kitaalef.com/coloring/frog |
+| תנין · דף צביעה לגן להדפסה &#124; KitaAlef | https://kitaalef.com/coloring/crocodile |
+| לטאה · דף צביעה לגן להדפסה &#124; KitaAlef | https://kitaalef.com/coloring/lizard |
+| נחש · דף צביעה לגן להדפסה &#124; KitaAlef | https://kitaalef.com/coloring/snake |
+| פני דרקון · דף צביעה לגן להדפסה &#124; KitaAlef | https://kitaalef.com/coloring/dragon-face |
+| דרקון · דף צביעה לגן להדפסה &#124; KitaAlef | https://kitaalef.com/coloring/dragon |
+| לווייתן מתיז סילון מים · דף צביעה לגן להדפסה &#124; KitaAlef | https://kitaalef.com/coloring/spouting-whale |
+| אורקה · דף צביעה לגן להדפסה &#124; KitaAlef | https://kitaalef.com/coloring/orca |
+| כלב ים · דף צביעה לגן להדפסה &#124; KitaAlef | https://kitaalef.com/coloring/seal |
+| דג · דף צביעה לגן להדפסה &#124; KitaAlef | https://kitaalef.com/coloring/fish |
+| דג טרופי · דף צביעה לגן להדפסה &#124; KitaAlef | https://kitaalef.com/coloring/tropical-fish |
+| אבו נפחא · דף צביעה לגן להדפסה &#124; KitaAlef | https://kitaalef.com/coloring/blowfish |
+| כריש · דף צביעה לגן להדפסה &#124; KitaAlef | https://kitaalef.com/coloring/shark |
+| צדף מסולסל · דף צביעה לגן להדפסה &#124; KitaAlef | https://kitaalef.com/coloring/spiral-shell |
+| אלמוג · דף צביעה לגן להדפסה &#124; KitaAlef | https://kitaalef.com/coloring/coral |
+| מדוזה · דף צביעה לגן להדפסה &#124; KitaAlef | https://kitaalef.com/coloring/jellyfish |
+| סרטן · דף צביעה לגן להדפסה &#124; KitaAlef | https://kitaalef.com/coloring/crab |
+| לובסטר · דף צביעה לגן להדפסה &#124; KitaAlef | https://kitaalef.com/coloring/lobster |
+| שרימפ · דף צביעה לגן להדפסה &#124; KitaAlef | https://kitaalef.com/coloring/shrimp |
+| דיונון · דף צביעה לגן להדפסה &#124; KitaAlef | https://kitaalef.com/coloring/squid |
+| צדפה · דף צביעה לגן להדפסה &#124; KitaAlef | https://kitaalef.com/coloring/oyster |
+| חלזון · דף צביעה לגן להדפסה &#124; KitaAlef | https://kitaalef.com/coloring/snail |
+| זחל · דף צביעה לגן להדפסה &#124; KitaAlef | https://kitaalef.com/coloring/bug |
+| חמניה · דף צביעה לגן להדפסה &#124; KitaAlef | https://kitaalef.com/coloring/sunflower |
+| צבעוני · דף צביעה לגן להדפסה &#124; KitaAlef | https://kitaalef.com/coloring/tulip |
+| עץ נשיר · דף צביעה לגן להדפסה &#124; KitaAlef | https://kitaalef.com/coloring/deciduous-tree |
+| קקטוס · דף צביעה לגן להדפסה &#124; KitaAlef | https://kitaalef.com/coloring/cactus |
+| עץ דקל · דף צביעה לגן להדפסה &#124; KitaAlef | https://kitaalef.com/coloring/palm-tree |
+| זר פרחים · דף צביעה לגן להדפסה &#124; KitaAlef | https://kitaalef.com/coloring/bouquet |
+| פריחת דובדבן · דף צביעה לגן להדפסה &#124; KitaAlef | https://kitaalef.com/coloring/cherry-blossom |
+| פרח לבן · דף צביעה לגן להדפסה &#124; KitaAlef | https://kitaalef.com/coloring/white-flower |
+| לוטוס · דף צביעה לגן להדפסה &#124; KitaAlef | https://kitaalef.com/coloring/lotus |
+| פרח צהוב · דף צביעה לגן להדפסה &#124; KitaAlef | https://kitaalef.com/coloring/rosette |
+| ורד · דף צביעה לגן להדפסה &#124; KitaAlef | https://kitaalef.com/coloring/rose |
+| פרח נובל · דף צביעה לגן להדפסה &#124; KitaAlef | https://kitaalef.com/coloring/wilted-flower |
+| היביסקוס · דף צביעה לגן להדפסה &#124; KitaAlef | https://kitaalef.com/coloring/hibiscus |
+| פריחה · דף צביעה לגן להדפסה &#124; KitaAlef | https://kitaalef.com/coloring/blossom |
+| יקינתון · דף צביעה לגן להדפסה &#124; KitaAlef | https://kitaalef.com/coloring/hyacinth |
+| נבט · דף צביעה לגן להדפסה &#124; KitaAlef | https://kitaalef.com/coloring/seedling |
+| צמח בעציץ · דף צביעה לגן להדפסה &#124; KitaAlef | https://kitaalef.com/coloring/potted-plant |
+| עץ ירוק-עד · דף צביעה לגן להדפסה &#124; KitaAlef | https://kitaalef.com/coloring/evergreen-tree |
+| שיבולי אורז · דף צביעה לגן להדפסה &#124; KitaAlef | https://kitaalef.com/coloring/sheaf-of-rice |
+| צמח תבלין · דף צביעה לגן להדפסה &#124; KitaAlef | https://kitaalef.com/coloring/herb |
+| תלתן · דף צביעה לגן להדפסה &#124; KitaAlef | https://kitaalef.com/coloring/shamrock |
+| תלתן ארבעה עלים · דף צביעה לגן להדפסה &#124; KitaAlef | https://kitaalef.com/coloring/four-leaf-clover |
+| עלה מייפל · דף צביעה לגן להדפסה &#124; KitaAlef | https://kitaalef.com/coloring/maple-leaf |
+| עלי שלכת · דף צביעה לגן להדפסה &#124; KitaAlef | https://kitaalef.com/coloring/fallen-leaf |
+| אפרסק · דף צביעה לגן להדפסה &#124; KitaAlef | https://kitaalef.com/coloring/peach |
+| גזר · דף צביעה לגן להדפסה &#124; KitaAlef | https://kitaalef.com/coloring/carrot |
+| ענבים · דף צביעה לגן להדפסה &#124; KitaAlef | https://kitaalef.com/coloring/grapes |
+| מלון · דף צביעה לגן להדפסה &#124; KitaAlef | https://kitaalef.com/coloring/melon |
+| אבטיח · דף צביעה לגן להדפסה &#124; KitaAlef | https://kitaalef.com/coloring/watermelon |
+| קלמנטינה · דף צביעה לגן להדפסה &#124; KitaAlef | https://kitaalef.com/coloring/tangerine |
+| לימון · דף צביעה לגן להדפסה &#124; KitaAlef | https://kitaalef.com/coloring/lemon |
+| ליים · דף צביעה לגן להדפסה &#124; KitaAlef | https://kitaalef.com/coloring/lime |
+| בננה · דף צביעה לגן להדפסה &#124; KitaAlef | https://kitaalef.com/coloring/banana |
+| אננס · דף צביעה לגן להדפסה &#124; KitaAlef | https://kitaalef.com/coloring/pineapple |
+| מנגו · דף צביעה לגן להדפסה &#124; KitaAlef | https://kitaalef.com/coloring/mango |
+| תפוח אדום · דף צביעה לגן להדפסה &#124; KitaAlef | https://kitaalef.com/coloring/red-apple |
+| תפוח ירוק · דף צביעה לגן להדפסה &#124; KitaAlef | https://kitaalef.com/coloring/green-apple |
+| אגס · דף צביעה לגן להדפסה &#124; KitaAlef | https://kitaalef.com/coloring/pear |
+| דובדבנים · דף צביעה לגן להדפסה &#124; KitaAlef | https://kitaalef.com/coloring/cherries |
+| תות שדה · דף צביעה לגן להדפסה &#124; KitaAlef | https://kitaalef.com/coloring/strawberry |
+| אוכמניות · דף צביעה לגן להדפסה &#124; KitaAlef | https://kitaalef.com/coloring/blueberries |
+| קיווי · דף צביעה לגן להדפסה &#124; KitaAlef | https://kitaalef.com/coloring/kiwi-fruit |
+| עגבנייה · דף צביעה לגן להדפסה &#124; KitaAlef | https://kitaalef.com/coloring/tomato |
+| זית · דף צביעה לגן להדפסה &#124; KitaAlef | https://kitaalef.com/coloring/olive |
+| קוקוס · דף צביעה לגן להדפסה &#124; KitaAlef | https://kitaalef.com/coloring/coconut |
+| אבוקדו · דף צביעה לגן להדפסה &#124; KitaAlef | https://kitaalef.com/coloring/avocado |
+| חציל · דף צביעה לגן להדפסה &#124; KitaAlef | https://kitaalef.com/coloring/eggplant |
+| תפוח אדמה · דף צביעה לגן להדפסה &#124; KitaAlef | https://kitaalef.com/coloring/potato |
+| קלח תירס · דף צביעה לגן להדפסה &#124; KitaAlef | https://kitaalef.com/coloring/ear-of-corn |
+| פלפל חריף · דף צביעה לגן להדפסה &#124; KitaAlef | https://kitaalef.com/coloring/hot-pepper |
+| פלפל אדום · דף צביעה לגן להדפסה &#124; KitaAlef | https://kitaalef.com/coloring/bell-pepper |
+| מלפפון · דף צביעה לגן להדפסה &#124; KitaAlef | https://kitaalef.com/coloring/cucumber |
+| עלים ירוקים · דף צביעה לגן להדפסה &#124; KitaAlef | https://kitaalef.com/coloring/leafy-green |
+| ברוקולי · דף צביעה לגן להדפסה &#124; KitaAlef | https://kitaalef.com/coloring/broccoli |
+| שום · דף צביעה לגן להדפסה &#124; KitaAlef | https://kitaalef.com/coloring/garlic |
+| בצל · דף צביעה לגן להדפסה &#124; KitaAlef | https://kitaalef.com/coloring/onion |
+| בוטנים · דף צביעה לגן להדפסה &#124; KitaAlef | https://kitaalef.com/coloring/peanuts |
+| שעועית · דף צביעה לגן להדפסה &#124; KitaAlef | https://kitaalef.com/coloring/beans |
+| ערמון · דף צביעה לגן להדפסה &#124; KitaAlef | https://kitaalef.com/coloring/chestnut |
+| שורש ג׳ינג׳ר · דף צביעה לגן להדפסה &#124; KitaAlef | https://kitaalef.com/coloring/ginger-root |
+| אפונה · דף צביעה לגן להדפסה &#124; KitaAlef | https://kitaalef.com/coloring/pea-pod |
+| פטרייה חומה · דף צביעה לגן להדפסה &#124; KitaAlef | https://kitaalef.com/coloring/brown-mushroom |
+| גלידה · דף צביעה לגן להדפסה &#124; KitaAlef | https://kitaalef.com/coloring/ice-cream |
+| סופגניה · דף צביעה לגן להדפסה &#124; KitaAlef | https://kitaalef.com/coloring/doughnut |
+| קפקייק · דף צביעה לגן להדפסה &#124; KitaAlef | https://kitaalef.com/coloring/cupcake |
+| כוס עם קש · דף צביעה לגן להדפסה &#124; KitaAlef | https://kitaalef.com/coloring/cup-with-straw |
+| לחם · דף צביעה לגן להדפסה &#124; KitaAlef | https://kitaalef.com/coloring/bread |
+| פנקייקס · דף צביעה לגן להדפסה &#124; KitaAlef | https://kitaalef.com/coloring/pancakes |
+| פיצה · דף צביעה לגן להדפסה &#124; KitaAlef | https://kitaalef.com/coloring/pizza |
+| עוגת יום הולדת · דף צביעה לגן להדפסה &#124; KitaAlef | https://kitaalef.com/coloring/birthday-cake |
+| קרואסון · דף צביעה לגן להדפסה &#124; KitaAlef | https://kitaalef.com/coloring/croissant |
+| באגט · דף צביעה לגן להדפסה &#124; KitaAlef | https://kitaalef.com/coloring/baguette-bread |
+| פיתה · דף צביעה לגן להדפסה &#124; KitaAlef | https://kitaalef.com/coloring/flatbread |
+| בייגלה · דף צביעה לגן להדפסה &#124; KitaAlef | https://kitaalef.com/coloring/pretzel |
+| בייגל · דף צביעה לגן להדפסה &#124; KitaAlef | https://kitaalef.com/coloring/bagel |
+| וופל · דף צביעה לגן להדפסה &#124; KitaAlef | https://kitaalef.com/coloring/waffle |
+| חריץ גבינה · דף צביעה לגן להדפסה &#124; KitaAlef | https://kitaalef.com/coloring/cheese-wedge |
+| בשר על עצם · דף צביעה לגן להדפסה &#124; KitaAlef | https://kitaalef.com/coloring/meat-on-bone |
+| שוק · דף צביעה לגן להדפסה &#124; KitaAlef | https://kitaalef.com/coloring/poultry-leg |
+| נתח בשר · דף צביעה לגן להדפסה &#124; KitaAlef | https://kitaalef.com/coloring/cut-of-meat |
+| בייקון · דף צביעה לגן להדפסה &#124; KitaAlef | https://kitaalef.com/coloring/bacon |
+| המבורגר · דף צביעה לגן להדפסה &#124; KitaAlef | https://kitaalef.com/coloring/hamburger |
+| צ׳יפס · דף צביעה לגן להדפסה &#124; KitaAlef | https://kitaalef.com/coloring/french-fries |
+| נקניקייה בלחמניה · דף צביעה לגן להדפסה &#124; KitaAlef | https://kitaalef.com/coloring/hot-dog |
+| סנדביץ׳ · דף צביעה לגן להדפסה &#124; KitaAlef | https://kitaalef.com/coloring/sandwich |
+| טאקו · דף צביעה לגן להדפסה &#124; KitaAlef | https://kitaalef.com/coloring/taco |
+| בוריטו · דף צביעה לגן להדפסה &#124; KitaAlef | https://kitaalef.com/coloring/burrito |
+| טמלה · דף צביעה לגן להדפסה &#124; KitaAlef | https://kitaalef.com/coloring/tamale |
+| פיתה עם פלאפל · דף צביעה לגן להדפסה &#124; KitaAlef | https://kitaalef.com/coloring/stuffed-flatbread |
+| פלאפל · דף צביעה לגן להדפסה &#124; KitaAlef | https://kitaalef.com/coloring/falafel |
+| ביצה · דף צביעה לגן להדפסה &#124; KitaAlef | https://kitaalef.com/coloring/egg |
+| בישול · דף צביעה לגן להדפסה &#124; KitaAlef | https://kitaalef.com/coloring/cooking |
+| תבשיל קדרה · דף צביעה לגן להדפסה &#124; KitaAlef | https://kitaalef.com/coloring/shallow-pan-of-food |
+| סיר אוכל · דף צביעה לגן להדפסה &#124; KitaAlef | https://kitaalef.com/coloring/pot-of-food |
+| פונדו · דף צביעה לגן להדפסה &#124; KitaAlef | https://kitaalef.com/coloring/fondue |
+| קערה עם כף · דף צביעה לגן להדפסה &#124; KitaAlef | https://kitaalef.com/coloring/bowl-with-spoon |
+| סלט ירקות · דף צביעה לגן להדפסה &#124; KitaAlef | https://kitaalef.com/coloring/green-salad |
+| פופקורן · דף צביעה לגן להדפסה &#124; KitaAlef | https://kitaalef.com/coloring/popcorn |
+| חמאה · דף צביעה לגן להדפסה &#124; KitaAlef | https://kitaalef.com/coloring/butter |
+| מלח · דף צביעה לגן להדפסה &#124; KitaAlef | https://kitaalef.com/coloring/salt |
+| שימורים · דף צביעה לגן להדפסה &#124; KitaAlef | https://kitaalef.com/coloring/canned-food |
+| חמגשית עם אוכל · דף צביעה לגן להדפסה &#124; KitaAlef | https://kitaalef.com/coloring/bento-box |
+| פריכית אורז · דף צביעה לגן להדפסה &#124; KitaAlef | https://kitaalef.com/coloring/rice-cracker |
+| כדור אורז · דף צביעה לגן להדפסה &#124; KitaAlef | https://kitaalef.com/coloring/rice-ball |
+| אורז מבושל · דף צביעה לגן להדפסה &#124; KitaAlef | https://kitaalef.com/coloring/cooked-rice |
+| אורז קארי · דף צביעה לגן להדפסה &#124; KitaAlef | https://kitaalef.com/coloring/curry-rice |
+| קערה מהבילה · דף צביעה לגן להדפסה &#124; KitaAlef | https://kitaalef.com/coloring/steaming-bowl |
+| ספגטי · דף צביעה לגן להדפסה &#124; KitaAlef | https://kitaalef.com/coloring/spaghetti |
+| בטטה צלויה · דף צביעה לגן להדפסה &#124; KitaAlef | https://kitaalef.com/coloring/roasted-sweet-potato |
+| אופניים · דף צביעה לגן להדפסה &#124; KitaAlef | https://kitaalef.com/coloring/bicycle |
+| מטוס · דף צביעה לגן להדפסה &#124; KitaAlef | https://kitaalef.com/coloring/airplane |
+| מסוק · דף צביעה לגן להדפסה &#124; KitaAlef | https://kitaalef.com/coloring/helicopter |
+| סירת מפרש · דף צביעה לגן להדפסה &#124; KitaAlef | https://kitaalef.com/coloring/sailboat |
+| קאנו · דף צביעה לגן להדפסה &#124; KitaAlef | https://kitaalef.com/coloring/canoe |
+| טיל · דף צביעה לגן להדפסה &#124; KitaAlef | https://kitaalef.com/coloring/rocket |
+| כבאית · דף צביעה לגן להדפסה &#124; KitaAlef | https://kitaalef.com/coloring/fire-engine |
+| טרקטור · דף צביעה לגן להדפסה &#124; KitaAlef | https://kitaalef.com/coloring/tractor |
+| קטר · דף צביעה לגן להדפסה &#124; KitaAlef | https://kitaalef.com/coloring/locomotive |
+| קרון רכבת · דף צביעה לגן להדפסה &#124; KitaAlef | https://kitaalef.com/coloring/railway-car |
+| רכבת מהירה · דף צביעה לגן להדפסה &#124; KitaAlef | https://kitaalef.com/coloring/high-speed-train |
+| רכבת מהירה עם חרטום בצורת קליע · דף צביעה לגן להדפסה &#124; KitaAlef | https://kitaalef.com/coloring/bullet-train |
+| רכבת · דף צביעה לגן להדפסה &#124; KitaAlef | https://kitaalef.com/coloring/train |
+| רכבת תחתית · דף צביעה לגן להדפסה &#124; KitaAlef | https://kitaalef.com/coloring/metro |
+| רכבת קלה · דף צביעה לגן להדפסה &#124; KitaAlef | https://kitaalef.com/coloring/light-rail |
+| תחנה · דף צביעה לגן להדפסה &#124; KitaAlef | https://kitaalef.com/coloring/station |
+| חשמלית · דף צביעה לגן להדפסה &#124; KitaAlef | https://kitaalef.com/coloring/tram |
+| רכבת עילית · דף צביעה לגן להדפסה &#124; KitaAlef | https://kitaalef.com/coloring/monorail |
+| רכבת בהרים · דף צביעה לגן להדפסה &#124; KitaAlef | https://kitaalef.com/coloring/mountain-railway |
+| קרון חשמלית · דף צביעה לגן להדפסה &#124; KitaAlef | https://kitaalef.com/coloring/tram-car |
+| אוטובוס · דף צביעה לגן להדפסה &#124; KitaAlef | https://kitaalef.com/coloring/bus |
+| אוטובוס מלפנים · דף צביעה לגן להדפסה &#124; KitaAlef | https://kitaalef.com/coloring/oncoming-bus |
+| אוטובוס חשמלי · דף צביעה לגן להדפסה &#124; KitaAlef | https://kitaalef.com/coloring/trolleybus |
+| מיניבוס · דף צביעה לגן להדפסה &#124; KitaAlef | https://kitaalef.com/coloring/minibus |
+| אמבולנס · דף צביעה לגן להדפסה &#124; KitaAlef | https://kitaalef.com/coloring/ambulance |
+| ניידת משטרה · דף צביעה לגן להדפסה &#124; KitaAlef | https://kitaalef.com/coloring/police-car |
+| ניידת משטרה מלפנים · דף צביעה לגן להדפסה &#124; KitaAlef | https://kitaalef.com/coloring/oncoming-police-car |
+| מונית · דף צביעה לגן להדפסה &#124; KitaAlef | https://kitaalef.com/coloring/taxi |
+| מטוס קל · דף צביעה לגן להדפסה &#124; KitaAlef | https://kitaalef.com/coloring/small-airplane |
+| מכונית · דף צביעה לגן להדפסה &#124; KitaAlef | https://kitaalef.com/coloring/automobile |
+| מכונית מלפנים · דף צביעה לגן להדפסה &#124; KitaAlef | https://kitaalef.com/coloring/oncoming-automobile |
+| ג׳יפ · דף צביעה לגן להדפסה &#124; KitaAlef | https://kitaalef.com/coloring/sport-utility-vehicle |
+| טנדר · דף צביעה לגן להדפסה &#124; KitaAlef | https://kitaalef.com/coloring/pickup-truck |
+| משאית · דף צביעה לגן להדפסה &#124; KitaAlef | https://kitaalef.com/coloring/delivery-truck |
+| משאית מפרקית · דף צביעה לגן להדפסה &#124; KitaAlef | https://kitaalef.com/coloring/articulated-lorry |
+| מכונית מירוץ · דף צביעה לגן להדפסה &#124; KitaAlef | https://kitaalef.com/coloring/racing-car |
+| אופנוע · דף צביעה לגן להדפסה &#124; KitaAlef | https://kitaalef.com/coloring/motorcycle |
+| קטנוע · דף צביעה לגן להדפסה &#124; KitaAlef | https://kitaalef.com/coloring/motor-scooter |
+| כסא גלגלים ידני · דף צביעה לגן להדפסה &#124; KitaAlef | https://kitaalef.com/coloring/manual-wheelchair |
+| כסא גלגלים ממונע · דף צביעה לגן להדפסה &#124; KitaAlef | https://kitaalef.com/coloring/motorized-wheelchair |
+| ריקשה ממונעת · דף צביעה לגן להדפסה &#124; KitaAlef | https://kitaalef.com/coloring/auto-rickshaw |
+| קורקינט · דף צביעה לגן להדפסה &#124; KitaAlef | https://kitaalef.com/coloring/kick-scooter |
+| סקייטבורד · דף צביעה לגן להדפסה &#124; KitaAlef | https://kitaalef.com/coloring/skateboard |
+| צמר · דף צביעה לגן להדפסה &#124; KitaAlef | https://kitaalef.com/coloring/yarn |
+| פלטת צבעים · דף צביעה לגן להדפסה &#124; KitaAlef | https://kitaalef.com/coloring/artist-palette |
+| מסגרת עם תמונה · דף צביעה לגן להדפסה &#124; KitaAlef | https://kitaalef.com/coloring/framed-picture |
+| אמנויות הבמה · דף צביעה לגן להדפסה &#124; KitaAlef | https://kitaalef.com/coloring/performing-arts |
+| מחט · דף צביעה לגן להדפסה &#124; KitaAlef | https://kitaalef.com/coloring/sewing-needle |
+| חוט · דף צביעה לגן להדפסה &#124; KitaAlef | https://kitaalef.com/coloring/thread |
+| גיטרה · דף צביעה לגן להדפסה &#124; KitaAlef | https://kitaalef.com/coloring/guitar |
+| כינור · דף צביעה לגן להדפסה &#124; KitaAlef | https://kitaalef.com/coloring/violin |
+| תוף · דף צביעה לגן להדפסה &#124; KitaAlef | https://kitaalef.com/coloring/drum |
+| קלידים · דף צביעה לגן להדפסה &#124; KitaAlef | https://kitaalef.com/coloring/musical-keyboard |
+| חליל · דף צביעה לגן להדפסה &#124; KitaAlef | https://kitaalef.com/coloring/flute |
+| חצוצרה · דף צביעה לגן להדפסה &#124; KitaAlef | https://kitaalef.com/coloring/trumpet |
+| סקסופון · דף צביעה לגן להדפסה &#124; KitaAlef | https://kitaalef.com/coloring/saxophone |
+| קשר · דף צביעה לגן להדפסה &#124; KitaAlef | https://kitaalef.com/coloring/knot |
+| טרומבון · דף צביעה לגן להדפסה &#124; KitaAlef | https://kitaalef.com/coloring/trombone |
+| אקורדיון · דף צביעה לגן להדפסה &#124; KitaAlef | https://kitaalef.com/coloring/accordion |
+| בנג׳ו · דף צביעה לגן להדפסה &#124; KitaAlef | https://kitaalef.com/coloring/banjo |
+| תוף גבוה · דף צביעה לגן להדפסה &#124; KitaAlef | https://kitaalef.com/coloring/long-drum |
+| מאראקס · דף צביעה לגן להדפסה &#124; KitaAlef | https://kitaalef.com/coloring/maracas |
+| כדורגל · דף צביעה לגן להדפסה &#124; KitaAlef | https://kitaalef.com/coloring/soccer-ball |
+| שער כדורגל · דף צביעה לגן להדפסה &#124; KitaAlef | https://kitaalef.com/coloring/goal-net |
+| עפיפון · דף צביעה לגן להדפסה &#124; KitaAlef | https://kitaalef.com/coloring/kite |
+| דובי · דף צביעה לגן להדפסה &#124; KitaAlef | https://kitaalef.com/coloring/teddy-bear |
+| חלק בפאזל · דף צביעה לגן להדפסה &#124; KitaAlef | https://kitaalef.com/coloring/puzzle-piece |
+| כדור בסיס · דף צביעה לגן להדפסה &#124; KitaAlef | https://kitaalef.com/coloring/baseball |
+| סופטבול · דף צביעה לגן להדפסה &#124; KitaAlef | https://kitaalef.com/coloring/softball |
+| כדור סל · דף צביעה לגן להדפסה &#124; KitaAlef | https://kitaalef.com/coloring/basketball |
+| כדורעף · דף צביעה לגן להדפסה &#124; KitaAlef | https://kitaalef.com/coloring/volleyball |
+| פוטבול אמריקאי · דף צביעה לגן להדפסה &#124; KitaAlef | https://kitaalef.com/coloring/american-football |
+| כדור רוגבי · דף צביעה לגן להדפסה &#124; KitaAlef | https://kitaalef.com/coloring/rugby-football |
+| כדור טניס · דף צביעה לגן להדפסה &#124; KitaAlef | https://kitaalef.com/coloring/tennis |
+| פריזבי · דף צביעה לגן להדפסה &#124; KitaAlef | https://kitaalef.com/coloring/flying-disc |
+| כדור באולינג · דף צביעה לגן להדפסה &#124; KitaAlef | https://kitaalef.com/coloring/bowling |
+| קריקט · דף צביעה לגן להדפסה &#124; KitaAlef | https://kitaalef.com/coloring/cricket-game |
+| הוקי שדה · דף צביעה לגן להדפסה &#124; KitaAlef | https://kitaalef.com/coloring/field-hockey |
+| מקל ודיסקית של הוקי קרח · דף צביעה לגן להדפסה &#124; KitaAlef | https://kitaalef.com/coloring/ice-hockey |
+| לקרוס · דף צביעה לגן להדפסה &#124; KitaAlef | https://kitaalef.com/coloring/lacrosse |
+| פינג פונג · דף צביעה לגן להדפסה &#124; KitaAlef | https://kitaalef.com/coloring/ping-pong |
+| בדמינטון · דף צביעה לגן להדפסה &#124; KitaAlef | https://kitaalef.com/coloring/badminton |
+| כפפת אגרוף · דף צביעה לגן להדפסה &#124; KitaAlef | https://kitaalef.com/coloring/boxing-glove |
+| חליפת אומנויות לחימה · דף צביעה לגן להדפסה &#124; KitaAlef | https://kitaalef.com/coloring/martial-arts-uniform |
+| דגל גולף · דף צביעה לגן להדפסה &#124; KitaAlef | https://kitaalef.com/coloring/flag-in-hole |
+| נעל החלקה על קרח · דף צביעה לגן להדפסה &#124; KitaAlef | https://kitaalef.com/coloring/ice-skate |
+| חכת דיג · דף צביעה לגן להדפסה &#124; KitaAlef | https://kitaalef.com/coloring/fishing-pole |
+| מסיכת צלילה · דף צביעה לגן להדפסה &#124; KitaAlef | https://kitaalef.com/coloring/diving-mask |
+| חולצת ריצה · דף צביעה לגן להדפסה &#124; KitaAlef | https://kitaalef.com/coloring/running-shirt |
+| מגלשי סקי · דף צביעה לגן להדפסה &#124; KitaAlef | https://kitaalef.com/coloring/skis |
+| מִזְחֶלֶת · דף צביעה לגן להדפסה &#124; KitaAlef | https://kitaalef.com/coloring/sled |
+| אבן קרלינג · דף צביעה לגן להדפסה &#124; KitaAlef | https://kitaalef.com/coloring/curling-stone |
+| פגיעה בול · דף צביעה לגן להדפסה &#124; KitaAlef | https://kitaalef.com/coloring/bullseye |
+| יו-יו · דף צביעה לגן להדפסה &#124; KitaAlef | https://kitaalef.com/coloring/yo-yo |
+| קשת בענן · דף צביעה לגן להדפסה &#124; KitaAlef | https://kitaalef.com/coloring/rainbow |
+| שמש · דף צביעה לגן להדפסה &#124; KitaAlef | https://kitaalef.com/coloring/sun |
+| ענן עם גשם · דף צביעה לגן להדפסה &#124; KitaAlef | https://kitaalef.com/coloring/cloud-with-rain |
+| איש שלג · דף צביעה לגן להדפסה &#124; KitaAlef | https://kitaalef.com/coloring/snowman |
+| מטריה · דף צביעה לגן להדפסה &#124; KitaAlef | https://kitaalef.com/coloring/umbrella |
+| הר עם פסגה מושלגת · דף צביעה לגן להדפסה &#124; KitaAlef | https://kitaalef.com/coloring/snow-capped-mountain |
+| הר · דף צביעה לגן להדפסה &#124; KitaAlef | https://kitaalef.com/coloring/mountain |
+| מפולת · דף צביעה לגן להדפסה &#124; KitaAlef | https://kitaalef.com/coloring/landslide |
+| הר געש · דף צביעה לגן להדפסה &#124; KitaAlef | https://kitaalef.com/coloring/volcano |
+| הר פוג׳י · דף צביעה לגן להדפסה &#124; KitaAlef | https://kitaalef.com/coloring/mount-fuji |
+| מחנאות · דף צביעה לגן להדפסה &#124; KitaAlef | https://kitaalef.com/coloring/camping |
+| חוף עם שמשיה · דף צביעה לגן להדפסה &#124; KitaAlef | https://kitaalef.com/coloring/beach-with-umbrella |
+| מדבר · דף צביעה לגן להדפסה &#124; KitaAlef | https://kitaalef.com/coloring/desert |
+| אי בודד · דף צביעה לגן להדפסה &#124; KitaAlef | https://kitaalef.com/coloring/desert-island |
+| שמורת טבע · דף צביעה לגן להדפסה &#124; KitaAlef | https://kitaalef.com/coloring/national-park |
+| ירח חדש · דף צביעה לגן להדפסה &#124; KitaAlef | https://kitaalef.com/coloring/new-moon |
+| סהר ירח מתמלא · דף צביעה לגן להדפסה &#124; KitaAlef | https://kitaalef.com/coloring/waxing-crescent-moon |
+| חצי ירח מתמלא · דף צביעה לגן להדפסה &#124; KitaAlef | https://kitaalef.com/coloring/first-quarter-moon |
+| ירח כמעט מלא · דף צביעה לגן להדפסה &#124; KitaAlef | https://kitaalef.com/coloring/waxing-gibbous-moon |
+| ירח מלא · דף צביעה לגן להדפסה &#124; KitaAlef | https://kitaalef.com/coloring/full-moon |
+| ירח מתחיל להתרוקן · דף צביעה לגן להדפסה &#124; KitaAlef | https://kitaalef.com/coloring/waning-gibbous-moon |
+| חצי ירח מתרוקן · דף צביעה לגן להדפסה &#124; KitaAlef | https://kitaalef.com/coloring/last-quarter-moon |
+| סהר ירח מתרוקן · דף צביעה לגן להדפסה &#124; KitaAlef | https://kitaalef.com/coloring/waning-crescent-moon |
+| סהר · דף צביעה לגן להדפסה &#124; KitaAlef | https://kitaalef.com/coloring/crescent-moon |
+| צבע פנדה · דף צביעה לגן להדפסה &#124; KitaAlef | https://kitaalef.com/coloring/crayon |
+| עיפרון · דף צביעה לגן להדפסה &#124; KitaAlef | https://kitaalef.com/coloring/pencil |
+| סל · דף צביעה לגן להדפסה &#124; KitaAlef | https://kitaalef.com/coloring/basket |
+| כיסא · דף צביעה לגן להדפסה &#124; KitaAlef | https://kitaalef.com/coloring/chair |
+| מברשת שיניים · דף צביעה לגן להדפסה &#124; KitaAlef | https://kitaalef.com/coloring/toothbrush |
+| מטאטא · דף צביעה לגן להדפסה &#124; KitaAlef | https://kitaalef.com/coloring/broom |
+| מיטה · דף צביעה לגן להדפסה &#124; KitaAlef | https://kitaalef.com/coloring/bed |
+| אמבטיה · דף צביעה לגן להדפסה &#124; KitaAlef | https://kitaalef.com/coloring/bathtub |
+| ספוג · דף צביעה לגן להדפסה &#124; KitaAlef | https://kitaalef.com/coloring/sponge |
+| סל ניירות · דף צביעה לגן להדפסה &#124; KitaAlef | https://kitaalef.com/coloring/wastebasket |
+| ילקוט · דף צביעה לגן להדפסה &#124; KitaAlef | https://kitaalef.com/coloring/backpack |
+| צעיף · דף צביעה לגן להדפסה &#124; KitaAlef | https://kitaalef.com/coloring/scarf |
+| מעיל · דף צביעה לגן להדפסה &#124; KitaAlef | https://kitaalef.com/coloring/coat |
+| כפפות · דף צביעה לגן להדפסה &#124; KitaAlef | https://kitaalef.com/coloring/gloves |
+| מכחול · דף צביעה לגן להדפסה &#124; KitaAlef | https://kitaalef.com/coloring/paintbrush |
+| משקפיים · דף צביעה לגן להדפסה &#124; KitaAlef | https://kitaalef.com/coloring/glasses |
+| משקפי שמש · דף צביעה לגן להדפסה &#124; KitaAlef | https://kitaalef.com/coloring/sunglasses |
+| משקפי שחייה · דף צביעה לגן להדפסה &#124; KitaAlef | https://kitaalef.com/coloring/goggles |
+| חלוק מעבדה · דף צביעה לגן להדפסה &#124; KitaAlef | https://kitaalef.com/coloring/lab-coat |
+| אפוד בטיחות · דף צביעה לגן להדפסה &#124; KitaAlef | https://kitaalef.com/coloring/safety-vest |
+| חולצה עם עניבה · דף צביעה לגן להדפסה &#124; KitaAlef | https://kitaalef.com/coloring/necktie |
+| חולצת טי · דף צביעה לגן להדפסה &#124; KitaAlef | https://kitaalef.com/coloring/t-shirt |
+| מכנסי ג׳ינס · דף צביעה לגן להדפסה &#124; KitaAlef | https://kitaalef.com/coloring/jeans |
+| גרביים · דף צביעה לגן להדפסה &#124; KitaAlef | https://kitaalef.com/coloring/socks |
+| שמלה · דף צביעה לגן להדפסה &#124; KitaAlef | https://kitaalef.com/coloring/dress |
+| קימונו · דף צביעה לגן להדפסה &#124; KitaAlef | https://kitaalef.com/coloring/kimono |
+| סארי · דף צביעה לגן להדפסה &#124; KitaAlef | https://kitaalef.com/coloring/sari |
+| בגד ים שלם · דף צביעה לגן להדפסה &#124; KitaAlef | https://kitaalef.com/coloring/one-piece-swimsuit |
+| תחתונים · דף צביעה לגן להדפסה &#124; KitaAlef | https://kitaalef.com/coloring/briefs |
+| מכנסיים קצרים · דף צביעה לגן להדפסה &#124; KitaAlef | https://kitaalef.com/coloring/shorts |
+| ביקיני · דף צביעה לגן להדפסה &#124; KitaAlef | https://kitaalef.com/coloring/bikini |
+| חולצת אישה · דף צביעה לגן להדפסה &#124; KitaAlef | https://kitaalef.com/coloring/woman-s-clothes |
+| מניפת יד מתקפלת · דף צביעה לגן להדפסה &#124; KitaAlef | https://kitaalef.com/coloring/folding-hand-fan |
+| ארנק · דף צביעה לגן להדפסה &#124; KitaAlef | https://kitaalef.com/coloring/purse |
+| תיק יד · דף צביעה לגן להדפסה &#124; KitaAlef | https://kitaalef.com/coloring/handbag |
+| תיק ערב · דף צביעה לגן להדפסה &#124; KitaAlef | https://kitaalef.com/coloring/clutch-bag |
+| שקיות קניות · דף צביעה לגן להדפסה &#124; KitaAlef | https://kitaalef.com/coloring/shopping-bags |
+| נעל ריצה · דף צביעה לגן להדפסה &#124; KitaAlef | https://kitaalef.com/coloring/running-shoe |
+| נעלי הליכה · דף צביעה לגן להדפסה &#124; KitaAlef | https://kitaalef.com/coloring/hiking-boot |
+| בלון · דף צביעה לגן להדפסה &#124; KitaAlef | https://kitaalef.com/coloring/balloon |
+| קופסת מתנה · דף צביעה לגן להדפסה &#124; KitaAlef | https://kitaalef.com/coloring/wrapped-gift |
+| פצצת קונפטי · דף צביעה לגן להדפסה &#124; KitaAlef | https://kitaalef.com/coloring/party-popper |
+| סרט מתנה · דף צביעה לגן להדפסה &#124; KitaAlef | https://kitaalef.com/coloring/ribbon |
+| עץ אשוח מקושט · דף צביעה לגן להדפסה &#124; KitaAlef | https://kitaalef.com/coloring/christmas-tree |
+| פעמון רוח · דף צביעה לגן להדפסה &#124; KitaAlef | https://kitaalef.com/coloring/wind-chime |
+| גלגל ענק · דף צביעה לגן להדפסה &#124; KitaAlef | https://kitaalef.com/coloring/ferris-wheel |
+| טירה · דף צביעה לגן להדפסה &#124; KitaAlef | https://kitaalef.com/coloring/castle |
+| בית עם גינה · דף צביעה לגן להדפסה &#124; KitaAlef | https://kitaalef.com/coloring/house-with-garden |
+| בית ספר · דף צביעה לגן להדפסה &#124; KitaAlef | https://kitaalef.com/coloring/school |
+| איצטדיון · דף צביעה לגן להדפסה &#124; KitaAlef | https://kitaalef.com/coloring/stadium |
+| מבנה קלאסי · דף צביעה לגן להדפסה &#124; KitaAlef | https://kitaalef.com/coloring/classical-building |
 | מרכז הגן &#124; KitaAlef | https://kitaalef.com/kindergarten |
 | בינגו מושגים לקבוצה &#124; KitaAlef | https://kitaalef.com/studio/picture-bingo |
 | דף הכתבה עם בדיקה עצמית &#124; KitaAlef | https://kitaalef.com/studio/dictation |
@@ -12774,6 +7895,81 @@ The actual signed-download artifacts from both coverage batches are recorded bel
 | sound-stop-at-word | 96210 | 2 | 2 | 15547969655f701424274c03185b8ec39f967aba3ce60d347ba654e3ef4e385f |
 | sound-rhythm-chain | 95479 | 2 | 2 | 286f2458baa68d3495f73832c45f2a209dec49b230140c91bba5d7e3b05c8e88 |
 | sound-step-syllables | 95697 | 2 | 2 | 0ce91e9324130d231f923bdbb95a1f3ab863bad8a3e9fac4096c17f035f3e1c2 |
+
+### Protected printable checks for the current release
+
+| Worksheet | Bytes | Pages | Verified QR footers | SHA-256 |
+| --- | --- | --- | --- | --- |
+| https://kitaalef.com/worksheets/lab-parcel-rules | 97197 | 2 | 2 | c99ab3000b9ce5566d65e0b6cd280e0c7958a0d1ea564617da8ff706d19810be |
+| https://kitaalef.com/worksheets/lab-tile-instructions | 98020 | 2 | 2 | c7460b346fa441ae5de06d10af2a5c62ec1bb3d65279ecf4b09abb978da33c1b |
+| https://kitaalef.com/worksheets/lab-queue-turns | 97299 | 2 | 2 | 03b6e135ab1e1fbd2c6c890a59e4768b0ce10a3e2d86db7931b7612bf4a09478 |
+| https://kitaalef.com/worksheets/lab-undo-stamps | 97371 | 2 | 2 | b1a08010fd6697425e2843d5abc11f52bba82c0b7a06fbaa977fe6ed67a49088 |
+| https://kitaalef.com/worksheets/lab-message-pixels | 97426 | 2 | 2 | 3841665f81ae9a047c810541fec973d6c2188398669ff412f12be5f4156af432 |
+| https://kitaalef.com/worksheets/lab-minimum-notebook | 97916 | 2 | 2 | ca1dc204a2d353e3ef2a64645045e95073a8668a6acd51543b619e8992276285 |
+| https://kitaalef.com/worksheets/lab-length-code | 96907 | 2 | 2 | 6ee6de7f011682385d1c5a67fa05ae3aa784084a3bc929751c9304dcfe52a3e4 |
+| https://kitaalef.com/worksheets/lab-label-lookup | 97491 | 2 | 2 | 7de728ed450af7bf8d1f6380ea57e9b9001825cc470deb5b0ab9da1ad3cbae42 |
+| https://kitaalef.com/worksheets/lab-bridge-network | 96504 | 2 | 2 | b2dee6afb13bb0b43acc64196c8acfbfbd2f2b01bab5477cefe0bcfacffd8d72 |
+| https://kitaalef.com/worksheets/lab-job-before-job | 97307 | 2 | 2 | 796780f91ec08ec91252ad6d5fec414608d2aa6ada69a40ad083d306ec05b950 |
+| https://kitaalef.com/worksheets/lab-terrace-area | 98627 | 2 | 2 | 3662ec384a99c79a4397bf96b46ff3fb08a5b4ae27e5d5450858062e2c7c4d24 |
+| https://kitaalef.com/worksheets/lab-bicycle-deposit | 98591 | 2 | 2 | cba27383e47070500bbafa9f9dca6a0aa4e1e32fd878c05784f470bdbcc9a6a5 |
+| https://kitaalef.com/worksheets/lab-archive-decay | 98024 | 2 | 2 | b1bf6f375a8b707c5802a10afa896f7d8ca616b8a1604ff8097fb44ee4a555bd |
+| https://kitaalef.com/worksheets/lab-two-bags | 96693 | 2 | 2 | b6df526f6147af0b55b81696bdbe3cfdeb6f4e030aa9228e0d15ee20711e708c |
+| https://kitaalef.com/worksheets/lab-train-sequence | 98606 | 2 | 2 | 7934a0bcba2dd9ce36a8608c123430981e0e56c9755284072650eb6468c2673b |
+| https://kitaalef.com/worksheets/lab-circle-path | 99219 | 2 | 2 | 035ac9b716ddaebd5938e30ed0c3619a8b9988ef32d0ae8efb6587d08d930547 |
+| https://kitaalef.com/worksheets/lab-pool-flow | 97837 | 2 | 2 | ff6efa3218726c132ee8d2689f7a37e01609000ed77a80934484fa8da4feaa41 |
+| https://kitaalef.com/worksheets/lab-score-weights | 97584 | 2 | 2 | 305309c417542f49dc39655c1ded277b6ec0a17be3c92ece2de0649993802b67 |
+| https://kitaalef.com/worksheets/lab-quadratic-window | 97772 | 2 | 2 | e7074e497bf590ecaef000e9edb1732c0827e8c259478a43b7d4eda2b1d2c413 |
+| https://kitaalef.com/worksheets/lab-map-scale | 97666 | 2 | 2 | 831cc1645c5debd5d24deec4b6a5c5fa17f44c7e5528c3306ffd31bd8efb2f9c |
+| https://kitaalef.com/worksheets/lab-library-hours | 98314 | 2 | 2 | 57662ea66edbd0a5f29d8d3fbac47210a36d75f9b5a48446ca47119714af2f04 |
+| https://kitaalef.com/worksheets/lab-allocation-cards | 97625 | 2 | 2 | 6efda3026ed3efa788f6c20466d44f6ccaa3a1a84504b111dece4df445deaeca |
+| https://kitaalef.com/worksheets/lab-followup-gaps | 97985 | 2 | 2 | c4a6c383f3e751f80ba66374397a4419a40c4ca7be6691b67ff238a1cc647737 |
+| https://kitaalef.com/worksheets/lab-sampling-frame-bus | 97386 | 2 | 2 | f61a4b1d3bd051c65638695809b5bbc598759284c30129b507a727f537006229 |
+| https://kitaalef.com/worksheets/lab-campus-weights | 97091 | 2 | 2 | acd8de977d53e004c42a3c4c5ac17219747a5a1566564d89e3b6d62d2768c22e |
+| https://kitaalef.com/worksheets/lab-coding-agreement | 97658 | 2 | 2 | 2c9c3759c3d39bcae9349ffdfd2c745d2ce850fb54498b9de4712061039a5b6f |
+| https://kitaalef.com/worksheets/lab-task-order | 97612 | 2 | 2 | 6fee9628e3cdd5106644ba45ad181d8fe56351420294fc3a548d83c7316c2060 |
+| https://kitaalef.com/worksheets/lab-attention-clicks | 97408 | 2 | 2 | b67685cdede22915f64527ff499bb724ba67139dc58657e27f4d584b09c14383 |
+| https://kitaalef.com/worksheets/lab-seminar-clusters | 97293 | 2 | 2 | 458883bb7c25067adcffa1af5529e1a62ffe2be3882a74c23b6312f3993b745e |
+| https://kitaalef.com/worksheets/lab-interval-reading | 97623 | 2 | 2 | 62dd0289d83e897ecc04cf40396cd5e99b00d0ee0be31e94be47f871d8f0a86e |
+| https://kitaalef.com/worksheets/lab-sound-soup | 96328 | 2 | 2 | a9ffcce978c3e44cd07d5665a0e4156f2e9635f2a52506bcb554ad202e9abe2f |
+| https://kitaalef.com/worksheets/lab-syllable-train | 96541 | 2 | 2 | 79bae9297992d847e2b84280e591047f5193659be9378e236f36f5ab25a22375 |
+| https://kitaalef.com/worksheets/lab-rhyme-postman | 96722 | 2 | 2 | 9e8746226cb30a42abecdd87b2594ff2cd30a0f10d4d75a265a840cb42204891 |
+| https://kitaalef.com/worksheets/lab-cover-title | 96693 | 2 | 2 | b4baf2ac5b5b358027b4b42c67b559f7164acc33ef416a6c8683c90ac0be7872 |
+| https://kitaalef.com/worksheets/lab-pointer-path | 96834 | 2 | 2 | d2ad97c9c18c0ed0cf97a341d83930fbd30f2c5954179ffdb46985d575e1a8b3 |
+| https://kitaalef.com/worksheets/lab-word-steps | 96555 | 2 | 2 | e42dfd9c52a613d1292e672c6ec3cdcfcf02e94788de132d8d28ec25a0e3bec9 |
+| https://kitaalef.com/worksheets/lab-note-or-picture | 96446 | 2 | 2 | 2476e304018bc31f2e21946b028f9874b03bc32e03772eabbcd23b37fb593085 |
+| https://kitaalef.com/worksheets/lab-missing-ending | 96683 | 2 | 2 | 6db2171c5b392ebf162b5d3f6a822935ffac9685c60a6d6af0a8fd23ea0f39e6 |
+| https://kitaalef.com/worksheets/lab-label-swap | 96654 | 2 | 2 | 59f6e1520b610068ce8acb7637e89f429aa40ff4ea776469054a791e3e5dfd58 |
+| https://kitaalef.com/worksheets/lab-matching-moon | 96765 | 2 | 2 | 2e6ed16ba6de8dd583cef3ca88ee998a00511d1144f901fc4f946ebce766b295 |
+| https://kitaalef.com/worksheets/count-button-tray | 96871 | 2 | 2 | fbd3280e849b1e5acceee037825647abe9d415d6333a63bb57a98fe9d8e286cb |
+| https://kitaalef.com/worksheets/count-duck-pond | 96337 | 2 | 2 | f408cc62c678d48248fdb12a0228e06e1cd1b95cc5edfd6585967824672ef32d |
+| https://kitaalef.com/worksheets/count-step-stones | 96797 | 2 | 2 | 3ad4f52d650204fb9e086480a8ff8589ca940ed206e0061729d27432bbd78f97 |
+| https://kitaalef.com/worksheets/count-bowl-compare | 95813 | 2 | 2 | 1ce09322e147af2ced1fefc598ddea463144098c41e5ea86a40e847d19717ec3 |
+| https://kitaalef.com/worksheets/count-shape-post | 96697 | 2 | 2 | a9e777820d0fc817ec9b5c1d1863958f1509ecdd52018b1ae9f15ed5fb2ee464 |
+| https://kitaalef.com/worksheets/count-dot-domino | 96483 | 2 | 2 | 7663e88464bbd1b1799b4dcf9fde3a23c4e0a6a6b182adb5cb8128332333d686 |
+| https://kitaalef.com/worksheets/count-chair-guests | 96094 | 2 | 2 | e45c68604bba216c0c8509418821aca700e8d4d3f60de075119380635aa76cc6 |
+| https://kitaalef.com/worksheets/count-ribbon-order | 97196 | 2 | 2 | a37f430c9a60490cb42afa198c321e88e9f9a51017e812bca37ed5167eaad85d |
+| https://kitaalef.com/worksheets/count-hand-five | 96961 | 2 | 2 | 89f8078a23b3e8c44bac8edd94d5b88cde2b6379ae7843d398402a5603f25c3b |
+| https://kitaalef.com/worksheets/count-beat-counter | 96771 | 2 | 2 | 0ece7b926603d2ebb31fb7f84e84d28caaa64058fdf6c35435f5fad3b9625588 |
+| https://kitaalef.com/worksheets/count-ten-frame | 98096 | 2 | 2 | dcbeb8ef026398e4e8fa7073c76613d8b4b150df466ee50731a46820277f414f |
+| https://kitaalef.com/worksheets/count-number-jumps | 97398 | 2 | 2 | 95ddbc1ee8bc703ad257a41d2d3e9ffc547c1e63b11b25ff066ab17b746bed8e |
+| https://kitaalef.com/worksheets/count-coin-kiosk | 97001 | 2 | 2 | d00ec5133a87bdb613e9a4e892ea53a9a69efafacec0d8eeeb61cb6dfa3b7588 |
+| https://kitaalef.com/worksheets/count-bus-stops | 97659 | 2 | 2 | bcd034e95299aa22c62df6913f1ff38136c7fbaee250f77de0443fe0aee1bcce |
+| https://kitaalef.com/worksheets/count-pair-socks | 96691 | 2 | 2 | cbac9353ea998825f2bbfc1e679b5caf1bd89ef7ebe10e4e2f526810715396ff |
+| https://kitaalef.com/worksheets/count-missing-addend | 97523 | 2 | 2 | 1e85b91ace36975df8dd33ceda3d41cb0fceecf51e1256c128cdb78a4b14a785 |
+| https://kitaalef.com/worksheets/count-tens-bundle | 97401 | 2 | 2 | 94280af80712ad930ba759dddd8f863b972df74f76a6a283b7c522fd79696165 |
+| https://kitaalef.com/worksheets/count-equal-plates | 96931 | 2 | 2 | 33529715c7bb9fcc6b337985c6112f3b7fcb98dbf0770b0d21e8716e9c2acb1a |
+| https://kitaalef.com/worksheets/count-double-butterfly | 97114 | 2 | 2 | f4fa266b129c8d8a1e091a9a9fdddd263304d9742c332e22f732c1b8d4545db6 |
+| https://kitaalef.com/worksheets/count-number-calendar | 97803 | 2 | 2 | 2c721590115ed164a5fdbdb0a71aadcdbb0bf874fa0759de781c74101823a612 |
+| https://kitaalef.com/worksheets/count-two-bridge-to-ten | 98558 | 2 | 2 | 5931b39cb58775ff4c3e78c3d58e49c1da44ab916410613419a98640802d4880 |
+| https://kitaalef.com/worksheets/count-two-whole-tens | 98173 | 2 | 2 | abcfc91e1e77d070c6930fc547dc71febe865a8d842cfcb5c72fd554d81afcd4 |
+| https://kitaalef.com/worksheets/count-two-library-change | 98572 | 2 | 2 | e54f180096392d7a5f1ed09c293c0f57dfaca3424cc3235edf7bd8e77f32aa21 |
+| https://kitaalef.com/worksheets/count-two-distance-route | 98357 | 2 | 2 | 7475506fc37d6b9a644bcd908e132eb2126f456d9bfa4ac914ff4c546a2121c5 |
+| https://kitaalef.com/worksheets/count-two-market-change | 98372 | 2 | 2 | dbcb1bfcb374bfcda639eb06c42a8e50aa4ad27a73f086387c351fe4db4aaff6 |
+| https://kitaalef.com/worksheets/count-two-inverse-machine | 97896 | 2 | 2 | 14756eef097a5586af9842335dacfe56f4fc90e9535cd53456c48b0fa05b6e31 |
+| https://kitaalef.com/worksheets/count-two-balance-sums | 98227 | 2 | 2 | 01de350955fc117d4a3f2ad82a5798d0e07208f6a230faf6440860d6300674ca |
+| https://kitaalef.com/worksheets/count-two-workshop-stock | 97546 | 2 | 2 | 2c19b5e2d0ba51416064ca248199e67a55ba8b7735a7e16dbd69ff2ff3c4bb38 |
+| https://kitaalef.com/worksheets/count-two-scoreboard-rounds | 98257 | 2 | 2 | 488a4eb5a6c4feecff1f389a02596c4febc508112064d73aae6b0777b04d2563 |
+| https://kitaalef.com/worksheets/count-two-error-detective | 98842 | 2 | 2 | b125781c42da16676b04b56508da40bb661f1bdd59c8520fe210e2e390d8edb6 |
 
 ## Appendix E · Submission receipt
 

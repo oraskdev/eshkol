@@ -1,566 +1,143 @@
 {
-  "release": "3446f2ce50da2084d36734968680b8c366db51e2",
-  "asOf": "2026-12-04T16:23:27.724397+00:00",
+  "release": "29f1f31db9899fcefa6d0c687bca08e953956405",
+  "asOf": "2026-12-04T18:30:02.872658+00:00",
   "site": "https://kitaalef.com",
-  "requirement": "At least ten appropriate distinct standalone public worksheets at every age, specialist subject and level.",
+  "requirement": "Ten distinct appropriate worksheets in each eligible age, subject, and named difficulty. All-level views deduplicate shared worksheets. Unmapped subjects require curriculum assessment.",
+  "policy": "age-matched-source-v1",
   "minimum": 10,
-  "bands": 33,
-  "subjects": 163,
-  "namedLevels": 4,
-  "includingWildcardChoices": {
-    "total": 27880,
-    "passed": 1225,
-    "below": 26655,
-    "empty": 24970
+  "bands": [
+    "א",
+    "ב",
+    "ג",
+    "ד",
+    "ה",
+    "ו",
+    "ז",
+    "ח",
+    "ט",
+    "י",
+    "יא",
+    "יב",
+    "אקדמיה",
+    "גן 5–6",
+    "גן 3–4",
+    "גן 4–5",
+    "גן 2–3"
+  ],
+  "namedLevels": [
+    "בסיס",
+    "ביניים",
+    "יישום",
+    "העמקה"
+  ],
+  "eligiblePairCount": 435,
+  "eligibleCoverage": {
+    "total": 1740,
+    "passed": 285,
+    "below": 1455,
+    "empty": 1065
   },
-  "specifiedAgeAndSubject": {
-    "total": 26895,
-    "passed": 959
-  },
+  "allLevelsMet": 123,
   "snapshot": "worksheet-coverage-matrix.json",
   "liveCatalogue": "https://kitaalef.com/api/learning/worksheet-coverage",
-  "publicSitemap": "https://kitaalef.com/sitemaps/worksheets.xml",
-  "budgetPause": {
-    "worker": "worksheet-filter-coverage",
-    "log": "Editorial author paused worksheet-filter-coverage budget",
-    "time": "2026-12-04T15:53:32.105859708Z"
-  },
-  "continuation": {
-    "render": "scripts/editorial/author-runner.ts",
-    "includedExecution": "Automation_e58f29f628588191a7618304ed85e1d5",
-    "enabled": true,
-    "cadence": "hourly",
-    "completion": "Recompute every named and wildcard cell against checked live canonicals. Stop only when every count reaches ten."
-  },
+  "publicSitemap": "https://kitaalef.com/sitemap.xml",
+  "continuation": "Active hourly. Continue the lowest eligible coverage; unsupported pairs require source and age review. Hourly progress is conditional on available editorial capacity and configured spending.",
   "nextEditorialBatches": [
-    {
-      "age": "ה",
-      "subject": "מדעי המחשב",
-      "levels": {
-        "all": 1,
-        "בסיס": 0,
-        "ביניים": 0,
-        "יישום": 1,
-        "העמקה": 0
-      }
-    },
-    {
-      "age": "יא",
-      "subject": "מתמטיקה לבגרות",
-      "levels": {
-        "all": 24,
-        "בסיס": 0,
-        "ביניים": 0,
-        "יישום": 24,
-        "העמקה": 0
-      }
-    },
-    {
-      "age": "אקדמיה",
-      "subject": "שיטות מחקר",
-      "levels": {
-        "all": 21,
-        "בסיס": 0,
-        "ביניים": 0,
-        "יישום": 21,
-        "העמקה": 0
-      }
-    },
-    {
-      "age": "גן 4–5",
-      "subject": "מוכנות לקריאה",
-      "levels": {
-        "all": 0,
-        "בסיס": 0,
-        "ביניים": 0,
-        "יישום": 0,
-        "העמקה": 0
-      }
-    },
-    {
-      "age": "ד",
-      "subject": "ערבית",
-      "levels": {
-        "all": 8,
-        "בסיס": 0,
-        "ביניים": 0,
-        "יישום": 8,
-        "העמקה": 0
-      }
-    }
+    [
+      "גן 5–6",
+      "מתמטיקה",
+      9
+    ],
+    [
+      "ד",
+      "גאומטריה",
+      9
+    ],
+    [
+      "ה",
+      "גאומטריה",
+      9
+    ],
+    [
+      "ו",
+      "גאומטריה",
+      9
+    ],
+    [
+      "יא",
+      "מדעים",
+      9
+    ],
+    [
+      "יא",
+      "פיזיקה",
+      9
+    ],
+    [
+      "יב",
+      "מדעים",
+      9
+    ],
+    [
+      "יב",
+      "פיזיקה",
+      9
+    ],
+    [
+      "ד",
+      "גאוגרפיה וקריאת מפות",
+      8
+    ],
+    [
+      "ד",
+      "ערבית",
+      8
+    ],
+    [
+      "ד",
+      "ערבית ותקשורת רב־לשונית",
+      8
+    ],
+    [
+      "ה",
+      "גאוגרפיה וקריאת מפות",
+      8
+    ]
   ],
   "liveEditorialCounts": {
     "guides": 500,
-    "lessons": 519,
-    "worksheets": 1161,
+    "lessons": 526,
+    "worksheets": 1231,
     "games": 31,
     "toolsAndGames": 101,
     "calendarPages": 100,
     "institutions": 56,
     "healthyNewsSources": 114,
-    "publicPagesExcludingNews": 2400,
+    "publicPagesExcludingNews": 2477,
     "reviewedIntents": 824,
     "reviewedPhrases": 4739
   },
-  "uniquePublicCanonicals": 2426,
+  "uniquePublicCanonicals": 2904,
+  "printRuntimeRelease": "29f1f31db9899fcefa6d0c687bca08e953956405",
   "latestBatch": {
-    "publicationPR": 66,
-    "previousRelease": "cbf8c868cd36434bc77e3309b56534a77b0e9470",
-    "worksheetUrls": [
-      "https://kitaalef.com/worksheets/sound-bear-feet",
-      "https://kitaalef.com/worksheets/sound-rain-roof",
-      "https://kitaalef.com/worksheets/sound-whisper-drum",
-      "https://kitaalef.com/worksheets/sound-sleeping-bell",
-      "https://kitaalef.com/worksheets/sound-two-voices",
-      "https://kitaalef.com/worksheets/sound-silk-wave",
-      "https://kitaalef.com/worksheets/sound-spoon-and-palm",
-      "https://kitaalef.com/worksheets/sound-train-station",
-      "https://kitaalef.com/worksheets/sound-high-leaf",
-      "https://kitaalef.com/worksheets/sound-repeat-colours",
-      "https://kitaalef.com/worksheets/sound-rest-window",
-      "https://kitaalef.com/worksheets/sound-split-beat",
-      "https://kitaalef.com/worksheets/sound-accent-wheel",
-      "https://kitaalef.com/worksheets/sound-tempo-twins",
-      "https://kitaalef.com/worksheets/sound-rhythm-post",
-      "https://kitaalef.com/worksheets/sound-drum-duet",
-      "https://kitaalef.com/worksheets/sound-body-reverse",
-      "https://kitaalef.com/worksheets/sound-phrase-breath",
-      "https://kitaalef.com/worksheets/sound-echo-gap",
-      "https://kitaalef.com/worksheets/sound-closing-signal",
-      "https://kitaalef.com/worksheets/arabic-door-signs",
-      "https://kitaalef.com/worksheets/arabic-bag-label",
-      "https://kitaalef.com/worksheets/arabic-table-place",
-      "https://kitaalef.com/worksheets/arabic-colour-counter",
-      "https://kitaalef.com/worksheets/arabic-greeting-pair",
-      "https://kitaalef.com/worksheets/arabic-picture-family",
-      "https://kitaalef.com/worksheets/arabic-food-menu",
-      "https://kitaalef.com/worksheets/arabic-sequence-story",
-      "https://kitaalef.com/worksheets/arabic-question-basket",
-      "https://kitaalef.com/worksheets/arabic-light-cards",
-      "https://kitaalef.com/worksheets/sound-peek-song",
-      "https://kitaalef.com/worksheets/sound-lap-rock",
-      "https://kitaalef.com/worksheets/sound-waterfall-voice",
-      "https://kitaalef.com/worksheets/sound-vowel-colours",
-      "https://kitaalef.com/worksheets/sound-wheel-hum",
-      "https://kitaalef.com/worksheets/sound-name-tail",
-      "https://kitaalef.com/worksheets/sound-paper-rustle",
-      "https://kitaalef.com/worksheets/sound-tap-and-slide",
-      "https://kitaalef.com/worksheets/sound-heel-hand",
-      "https://kitaalef.com/worksheets/sound-quiet-finish",
-      "https://kitaalef.com/worksheets/sound-sound-bridge",
-      "https://kitaalef.com/worksheets/sound-pattern-pockets",
-      "https://kitaalef.com/worksheets/sound-two-step-gate",
-      "https://kitaalef.com/worksheets/sound-dancing-dots",
-      "https://kitaalef.com/worksheets/sound-layers-listen",
-      "https://kitaalef.com/worksheets/sound-rising-steps",
-      "https://kitaalef.com/worksheets/sound-sound-box-route",
-      "https://kitaalef.com/worksheets/sound-stop-at-word",
-      "https://kitaalef.com/worksheets/sound-rhythm-chain",
-      "https://kitaalef.com/worksheets/sound-step-syllables"
-    ],
-    "lessons": [
-      "/learn/arabic-first-messages",
-      "/learn/early-sound-play",
-      "/learn/middle-sound-play",
-      "/learn/pulse-play",
-      "/learn/rhythm-cards"
-    ],
-    "newlyQualifiedSelections": [
-      [
-        "",
-        "מוזיקה וקצב",
-        ""
-      ],
-      [
-        "",
-        "מוזיקה וקצב",
-        "בסיס"
-      ],
-      [
-        "",
-        "מוזיקה וקצב",
-        "ביניים"
-      ],
-      [
-        "",
-        "מוזיקה וקצב",
-        "יישום"
-      ],
-      [
-        "",
-        "מוזיקה וקצב",
-        "העמקה"
-      ],
-      [
-        "",
-        "ערבית",
-        "בסיס"
-      ],
-      [
-        "",
-        "ערבית",
-        "ביניים"
-      ],
-      [
-        "",
-        "ערבית",
-        "העמקה"
-      ],
-      [
-        "א",
-        "ערבית",
-        ""
-      ],
-      [
-        "א",
-        "ערבית",
-        "בסיס"
-      ],
-      [
-        "א",
-        "ערבית",
-        "ביניים"
-      ],
-      [
-        "א",
-        "ערבית",
-        "יישום"
-      ],
-      [
-        "א",
-        "ערבית",
-        "העמקה"
-      ],
-      [
-        "ב",
-        "ערבית",
-        ""
-      ],
-      [
-        "ב",
-        "ערבית",
-        "בסיס"
-      ],
-      [
-        "ב",
-        "ערבית",
-        "ביניים"
-      ],
-      [
-        "ב",
-        "ערבית",
-        "יישום"
-      ],
-      [
-        "ב",
-        "ערבית",
-        "העמקה"
-      ],
-      [
-        "ג",
-        "ערבית",
-        ""
-      ],
-      [
-        "ג",
-        "ערבית",
-        "בסיס"
-      ],
-      [
-        "ג",
-        "ערבית",
-        "ביניים"
-      ],
-      [
-        "ג",
-        "ערבית",
-        "יישום"
-      ],
-      [
-        "ג",
-        "ערבית",
-        "העמקה"
-      ],
-      [
-        "א׳–ג׳",
-        "ערבית",
-        ""
-      ],
-      [
-        "א׳–ג׳",
-        "ערבית",
-        "בסיס"
-      ],
-      [
-        "א׳–ג׳",
-        "ערבית",
-        "ביניים"
-      ],
-      [
-        "א׳–ג׳",
-        "ערבית",
-        "יישום"
-      ],
-      [
-        "א׳–ג׳",
-        "ערבית",
-        "העמקה"
-      ],
-      [
-        "גן",
-        "מוזיקה וקצב",
-        ""
-      ],
-      [
-        "גן",
-        "מוזיקה וקצב",
-        "בסיס"
-      ],
-      [
-        "גן",
-        "מוזיקה וקצב",
-        "ביניים"
-      ],
-      [
-        "גן",
-        "מוזיקה וקצב",
-        "יישום"
-      ],
-      [
-        "גן",
-        "מוזיקה וקצב",
-        "העמקה"
-      ],
-      [
-        "גן 5–6",
-        "מוזיקה וקצב",
-        ""
-      ],
-      [
-        "גן 5–6",
-        "מוזיקה וקצב",
-        "בסיס"
-      ],
-      [
-        "גן 5–6",
-        "מוזיקה וקצב",
-        "ביניים"
-      ],
-      [
-        "גן 5–6",
-        "מוזיקה וקצב",
-        "יישום"
-      ],
-      [
-        "גן 5–6",
-        "מוזיקה וקצב",
-        "העמקה"
-      ],
-      [
-        "גן 3–4",
-        "מוזיקה וקצב",
-        ""
-      ],
-      [
-        "גן 3–4",
-        "מוזיקה וקצב",
-        "בסיס"
-      ],
-      [
-        "גן 3–4",
-        "מוזיקה וקצב",
-        "ביניים"
-      ],
-      [
-        "גן 3–4",
-        "מוזיקה וקצב",
-        "יישום"
-      ],
-      [
-        "גן 3–4",
-        "מוזיקה וקצב",
-        "העמקה"
-      ],
-      [
-        "ג׳–ד׳",
-        "ערבית",
-        ""
-      ],
-      [
-        "ג׳–ד׳",
-        "ערבית",
-        "בסיס"
-      ],
-      [
-        "ג׳–ד׳",
-        "ערבית",
-        "ביניים"
-      ],
-      [
-        "ג׳–ד׳",
-        "ערבית",
-        "יישום"
-      ],
-      [
-        "ג׳–ד׳",
-        "ערבית",
-        "העמקה"
-      ],
-      [
-        "ב׳–ד׳",
-        "ערבית",
-        ""
-      ],
-      [
-        "ב׳–ד׳",
-        "ערבית",
-        "בסיס"
-      ],
-      [
-        "ב׳–ד׳",
-        "ערבית",
-        "ביניים"
-      ],
-      [
-        "ב׳–ד׳",
-        "ערבית",
-        "יישום"
-      ],
-      [
-        "ב׳–ד׳",
-        "ערבית",
-        "העמקה"
-      ],
-      [
-        "גן 4–5",
-        "מוזיקה וקצב",
-        ""
-      ],
-      [
-        "גן 4–5",
-        "מוזיקה וקצב",
-        "בסיס"
-      ],
-      [
-        "גן 4–5",
-        "מוזיקה וקצב",
-        "ביניים"
-      ],
-      [
-        "גן 4–5",
-        "מוזיקה וקצב",
-        "יישום"
-      ],
-      [
-        "גן 4–5",
-        "מוזיקה וקצב",
-        "העמקה"
-      ],
-      [
-        "ג׳",
-        "ערבית",
-        ""
-      ],
-      [
-        "ג׳",
-        "ערבית",
-        "בסיס"
-      ],
-      [
-        "ג׳",
-        "ערבית",
-        "ביניים"
-      ],
-      [
-        "ג׳",
-        "ערבית",
-        "יישום"
-      ],
-      [
-        "ג׳",
-        "ערבית",
-        "העמקה"
-      ],
-      [
-        "א׳",
-        "ערבית",
-        ""
-      ],
-      [
-        "א׳",
-        "ערבית",
-        "בסיס"
-      ],
-      [
-        "א׳",
-        "ערבית",
-        "ביניים"
-      ],
-      [
-        "א׳",
-        "ערבית",
-        "יישום"
-      ],
-      [
-        "א׳",
-        "ערבית",
-        "העמקה"
-      ],
-      [
-        "ב׳",
-        "ערבית",
-        ""
-      ],
-      [
-        "ב׳",
-        "ערבית",
-        "בסיס"
-      ],
-      [
-        "ב׳",
-        "ערבית",
-        "ביניים"
-      ],
-      [
-        "ב׳",
-        "ערבית",
-        "יישום"
-      ],
-      [
-        "ב׳",
-        "ערבית",
-        "העמקה"
-      ],
-      [
-        "גן 2–3",
-        "מוזיקה וקצב",
-        ""
-      ],
-      [
-        "גן 2–3",
-        "מוזיקה וקצב",
-        "בסיס"
-      ],
-      [
-        "גן 2–3",
-        "מוזיקה וקצב",
-        "ביניים"
-      ],
-      [
-        "גן 2–3",
-        "מוזיקה וקצב",
-        "יישום"
-      ],
-      [
-        "גן 2–3",
-        "מוזיקה וקצב",
-        "העמקה"
-      ]
-    ],
-    "previouslyQualifiedSelectionsLost": [],
-    "distinctNewPapers": 50,
-    "protectedPdfPages": 100,
-    "additionalProviderUsd": 0,
-    "proof": "rhythm-arabic-print.json"
+    "newArithmetic": 30,
+    "existingArithmeticPreviewsRepaired": 5,
+    "newLessons": 3,
+    "coloringSheets": 400,
+    "publicGamesVerified": 31
+  },
+  "nextArithmeticBatch": {
+    "band": "ג",
+    "subject": "חשבון",
+    "eligibleNamedLevelCounts": {
+      "בסיס": 0,
+      "ביניים": 0,
+      "יישום": 1,
+      "העמקה": 0
+    },
+    "minimum": 10,
+    "allLevelUnion": 1,
+    "candidateAgeSource": "https://pop.education.gov.il/sherutey-tiksuv-bachinuch/vod-broadcasts/brodcast-hebrew-12-5/math-2-3-grade-12-5-14/",
+    "handoff": "Author independent Grade 3 tasks with visible numbers and suitable extensions. Check every printed answer, preserve existing accepted resources, and re-read live coverage before choosing the count."
   }
 }
