@@ -1,0 +1,54 @@
+/* Worksheet previews share the public KitaAlef palette. Scoped to worksheets. */
+.portal .worksheet-preview-heading { margin-block: 1.6rem .8rem; }
+.portal .worksheet-preview-heading h2 { margin: 0 0 .45rem; font-size: clamp(1.25rem, 3.8vw, 1.65rem); }
+.portal .worksheet-preview-heading p { color: #475569; font-size: .96rem; margin: 0; }
+.portal .worksheet-paper-preview {
+  position: relative; isolation: isolate; overflow: hidden;
+  width: min(100%, 47rem); box-sizing: border-box; margin: 1rem auto;
+  border: 1px solid #d9e2ef; border-radius: 12px;
+  padding: clamp(1rem, 4vw, 2.4rem);
+  background: #fff; color: #182b49;
+  box-shadow: 0 12px 30px #1327460c;
+}
+.worksheet-paper-preview > :not(.worksheet-paper-watermark) { position: relative; z-index: 1; }
+.worksheet-paper-watermark {
+  position: absolute; inset: 0; display: grid; align-content: center;
+  justify-items: center; pointer-events: none; opacity: .075; z-index: 0;
+  color: #1763db; user-select: none; transform: rotate(-18deg);
+}
+.worksheet-paper-watermark img { width: min(38%, 180px); height: auto; object-fit: contain; }
+.worksheet-paper-watermark span { font-size: clamp(2rem, 11vw, 4.4rem); font-weight: 800; }
+.worksheet-paper-header, .worksheet-paper-footer {
+  display: flex; align-items: center; justify-content: space-between;
+  gap: .5rem; flex-wrap: wrap; font-size: .8rem; color: #52637a;
+}
+.worksheet-paper-header { border-bottom: 1px solid #dce4ef; padding-block-end: .7rem; }
+.worksheet-paper-brand { display: inline-flex; gap: .4rem; align-items: center; color: #142746; font-size: 1rem; }
+.worksheet-paper-brand img { object-fit: contain; }
+.portal .worksheet-paper-preview h3 { font-size: clamp(1.25rem, 4.5vw, 1.8rem); text-align: center; margin: 1rem 0 .45rem; line-height: 1.4; overflow-wrap: anywhere; }
+.worksheet-paper-meta { text-align: center; color: #52637a; font-size: .85rem; margin: .25rem auto .8rem; }
+.worksheet-paper-fields { display: flex; gap: .8rem; flex-wrap: wrap; justify-content: space-between; font-size: .85rem; color: #52637a; margin-bottom: 1.2rem; }
+.worksheet-paper-preview p, .worksheet-paper-preview li, .worksheet-paper-preview blockquote { overflow-wrap: anywhere; }
+.worksheet-answer-line { display: block; min-height: 1.65rem; margin: .45rem 0 .25rem; border-bottom: 1px solid #aebace; }
+.worksheet-paper-footer { margin-block-start: 1.2rem; border-top: 1px solid #dce4ef; padding-block-start: .8rem; }
+.worksheet-table-scroll, .worksheet-paper-preview pre { overflow-x: auto; max-width: 100%; }
+.portal .worksheet-paper-preview blockquote { background: transparent; border-inline-start: 3px solid #b8cce9; margin: 1rem 0; padding: .5rem 1rem; color: #182b49; }
+.worksheet-filter-hint { font-weight: normal; color: #52637a; font-size: .78rem; line-height: 1.45; }
+.portal .worksheet-card-grid { grid-template-columns: repeat(auto-fill, minmax(min(100%, 17rem), 1fr)); }
+.portal .worksheet-card-grid > .worksheet-card { display: flex; flex-direction: column; min-width: 0; gap: .45rem; }
+.worksheet-card-preview { position: relative; isolation: isolate; overflow: hidden; display: block;
+  background: #fff; color: #31445f; border: 1px solid #dce4ef; border-radius: 8px; padding: .8rem; margin-block: .3rem;
+  line-height: 1.55; font-size: .86rem; min-height: 5rem; }
+.worksheet-card-preview > span:last-child { display: -webkit-box; -webkit-line-clamp: 3; -webkit-box-orient: vertical; overflow: hidden; overflow-wrap: anywhere; }
+.worksheet-mini-brand { display: block; color: #1763db; font-weight: 800; font-size: .7rem; margin-bottom: .35rem; }
+.worksheet-card-preview::before { content: "KitaAlef"; position: absolute; color: #1763db; opacity: .08; font-weight: 800; font-size: 2rem; left: 10%; top: 35%; transform: rotate(-20deg); pointer-events: none; z-index: -1; }
+.worksheet-preview-cta { color: #1457bd; font-weight: 700; font-size: .9rem; margin-block-start: auto; padding-block: .45rem; text-decoration: underline; text-underline-offset: .2em; }
+@media (max-width: 420px) {
+  .portal .worksheet-paper-preview { padding: .9rem; }
+  .worksheet-paper-fields { font-size: .78rem; }
+  .worksheet-paper-header { font-size: .74rem; }
+}
+@media print {
+  .worksheet-paper-preview { break-inside: avoid; box-shadow: none !important; }
+  .worksheet-paper-watermark { print-color-adjust: exact; -webkit-print-color-adjust: exact; }
+}
