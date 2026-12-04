@@ -137,3 +137,18 @@ it("reserves indexed blind reviews at the selected solver's own price", async ()
   expect(receipt.billedMicros).toBe(120);
   expect(receipt.reservedMicros).toBeGreaterThan(120);
 });
+
+it("keeps independently valid discovery candidates when another proposed topic is malformed", async () => {
+  const { checkedCandidates } = await import(
+    "../scripts/editorial/learning-discovery"
+  );
+  const { z } = await import("zod");
+  const shape = z.object({
+    title: z.string().min(8),
+    band: z.enum(["גן 2–3", "אקדמיה"]),
+  });
+  const good = { title: "הצעת פעילות עם הוראות", band: "גן 2–3" };
+  expect(
+    checkedCandidates(shape, { topics: [{ title: "", band: "א" }, good] }, 7),
+  ).toEqual([good]);
+});

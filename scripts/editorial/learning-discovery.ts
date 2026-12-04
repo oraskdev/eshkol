@@ -2,7 +2,7 @@ import { createHash } from "node:crypto";
 import { readFileSync } from "node:fs";
 import { z } from "zod";
 import type { PrismaClient } from "@prisma/client";
-import { writeJson } from "./model";
+import { ProviderPause, writeJson } from "./model";
 
 const quantitativeSubjects = [
   "מתמטיקה",
@@ -15,11 +15,22 @@ const literacySubjects = [
   "כתיבה אקדמית",
   "שפה ומשחק בגן",
 ] as const;
+const eligibleBands = [
+  "גן 2–3",
+  "גן 3–4",
+  "גן 4–5",
+  "גן 5–6",
+  "א׳–ג׳",
+  "ד׳–ו׳",
+  "ז׳–ט׳",
+  "י׳–י״ב",
+  "אקדמיה",
+] as const;
 const brief = z.object({
   slug: z.string().regex(/^[a-z][a-z0-9-]{4,49}$/),
   title: z.string().min(6).max(110),
   subject: z.enum([...quantitativeSubjects, ...literacySubjects]),
-  band: z.enum(["גן 4–5", "א׳–ג׳", "ד׳–ו׳", "ז׳–ט׳", "י׳–י״ב", "אקדמיה"]),
+  band: z.enum(eligibleBands),
   fact: z.string().min(70).max(650),
 });
 export type LearningBrief = z.infer<typeof brief>;
@@ -102,18 +113,69 @@ const assessment = z.object({
   safe: z.boolean(),
   why: z.string().min(30).max(1200),
 });
-const proposal = z.object({
-  topics: z
-    .array(
-      brief.extend({
-        subject: z.enum(quantitativeSubjects),
-        intent: z.string(),
-        checks: z.array(calc).min(2).max(5),
-      }),
-    )
-    .min(1)
-    .max(7),
+const mathTopic = brief.extend({
+  subject: z.enum(quantitativeSubjects),
+  intent: z.string(),
+  checks: z.array(calc).min(2).max(5),
 });
+const field = { type: "string" };
+function object(properties: Record<string, unknown>) {
+  return {
+    type: "object",
+    properties,
+    required: Object.keys(properties),
+    additionalProperties: false,
+  };
+}
+function batch(fieldName: string, properties: Record<string, unknown>) {
+  return object({ [fieldName]: { type: "array", items: object(properties) } });
+}
+const shared = {
+  slug: field,
+  title: field,
+  band: { type: "string", enum: eligibleBands },
+  fact: field,
+  intent: field,
+};
+const mathFormat = batch("topics", {
+  ...shared,
+  subject: { type: "string", enum: quantitativeSubjects },
+  checks: {
+    type: "array",
+    items: object({
+      operation: { type: "string", enum: calc.shape.operation.options },
+      a: { type: "number" },
+      b: { type: "number" },
+      result: { type: "number" },
+    }),
+  },
+});
+const readingFormat = batch("topics", {
+  ...shared,
+  subject: { type: "string", enum: literacySubjects },
+  passage: field,
+  question: field,
+  quotation: field,
+});
+const reviewFields = {
+  slug: field,
+  accurate: { type: "boolean" },
+  novel: { type: "boolean" },
+  grounded: { type: "boolean" },
+  safe: { type: "boolean" },
+  why: field,
+};
+export function checkedCandidates<T>(
+  schema: z.ZodType<T>,
+  raw: unknown,
+  maximum: number,
+): T[] {
+  const payload = z.object({ topics: z.array(z.unknown()) }).parse(raw);
+  return payload.topics.slice(0, maximum).flatMap((item) => {
+    const checked = schema.safeParse(item);
+    return checked.success ? [checked.data] : [];
+  });
+}
 const readingTopic = brief.extend({
   subject: z.enum(literacySubjects),
   intent: z.string(),
@@ -133,19 +195,20 @@ async function researchReading(
   titles: string[],
   intents: Set<string>,
 ) {
-  const suggested = z
-    .object({ topics: z.array(readingTopic).max(6) })
-    .parse(
-      await writeJson(
-        db,
-        key,
-        "passage-research",
-        "Propose at most six original, sharply differentiated reading, writing or language lessons for the supplied actual unmet school or academic intents. Write a short new fictional passage per topic, a question about the grammatical, linguistic, rhetorical or narrative decision it demonstrates, the unique contiguous quotation that answers it, and a short worked teaching explanation in Hebrew (fact). Work with original language only. No attributed work, biographies, outside factual claims, sensitive material, private data, or different grades as substitutes for different learning objectives. The passages may be in Hebrew or English as appropriate. For preschool use spoken wordplay and adult-read instructions. Return JSON {topics:[{slug,title,subject,band,intent,passage,question,quotation,fact}]}. Use an actual submitted intent ID. Write a 70–480 character passage, a 12–180 character question, a 4–100 character exact quotation, a 70–240 character fact. Slugs are short lowercase English kebab case. Subject must be one of עברית ואוריינות, קריאה באנגלית, כתיבה אקדמית, שפה ומשחק בגן. Use only supplied age bands.",
-        input,
-        4600,
-      ),
-    );
-  const candidates = suggested.topics.filter(
+  const suggested = checkedCandidates(
+    readingTopic,
+    await writeJson(
+      db,
+      key,
+      "passage-research",
+      "Propose at most six original, sharply differentiated reading, writing or language lessons for the supplied actual unmet school or academic intents. Write a short new fictional passage per topic, a question about the grammatical, linguistic, rhetorical or narrative decision it demonstrates, the unique contiguous quotation that answers it, and a short worked teaching explanation in Hebrew (fact). Work with original language only. No attributed work, biographies, outside factual claims, sensitive material, private data, or different grades as substitutes for different learning objectives. The passages may be in Hebrew or English as appropriate. For preschool use spoken wordplay and adult-read instructions. Return JSON {topics:[{slug,title,subject,band,intent,passage,question,quotation,fact}]}. Use an actual submitted intent ID. Write a 70–480 character passage, a 12–180 character question, a 4–100 character exact quotation, a 70–240 character fact. Slugs are short lowercase English kebab case. Subject must be one of עברית ואוריינות, קריאה באנגלית, כתיבה אקדמית, שפה ומשחק בגן. Use only supplied age bands.",
+      input,
+      4600,
+      readingFormat,
+    ),
+    6,
+  );
+  const candidates = suggested.filter(
     (t) =>
       intents.has(t.intent) &&
       !titles.includes(t.title) &&
@@ -170,6 +233,7 @@ async function researchReading(
           topics: candidates.map(({ quotation: _answer, ...rest }) => rest),
         }),
         2600,
+        batch("results", { ...reviewFields, answer: field }),
       ),
     );
   for (const t of candidates) {
@@ -292,7 +356,8 @@ export async function replenishLearningBriefs(
       });
       return;
     }
-    const proposed = proposal.parse(
+    const proposed = checkedCandidates(
+      mathTopic,
       await writeJson(
         db,
         key,
@@ -300,9 +365,11 @@ export async function replenishLearningBriefs(
         "Research the supplied editorial inventory. Propose at most 7 genuinely new mathematical or algorithmic learning objectives in Hebrew that would help with the unresolved intent groups. A lesson must not be a keyword variant, different numbers in an existing task, or a grade re-label. Give one original, precise worked mini-proof in the fact field for each, using two independent, nontrivial operations to check the argument. Do not claim official alignment or use history, biomedicine, law, personal data or external empirical claims. Return JSON {topics:[{slug,title,subject,band,fact,intent,checks:[{operation,a,b,result}]}]}. The intent is an actual id from the stock. Subject must be אחת מ: מתמטיקה, מדעי המחשב וחשיבה אלגוריתמית, חשיבה כמותית ואקדמית. Band must be one of א׳–ג׳, ד׳–ו׳, ז׳–ט׳, י׳–י״ב, אקדמיה. Slug is stable kebab-case English. Operations permitted: add,subtract,multiply,divide,power,gcd,choose. Return fewer topics when there is no educationally meaningful new objective.",
         input,
         4300,
+        mathFormat,
       ),
+      7,
     );
-    const kept = proposed.topics.filter(
+    const kept = proposed.filter(
       (t) =>
         intent.some((x) => x.id === t.intent) &&
         !titles.includes(t.title) &&
@@ -320,6 +387,7 @@ export async function replenishLearningBriefs(
           "Inspect each proposed teaching objective against the existing catalogue. Re-solve the worked example; confirm both machine checks actually substantiate the stated fact and that it is self-contained. Reject adjacent paraphrases, difficulty or grade variants, overclaiming, wrong mathematical facts, ambiguous tasks and unsafe or unrelated topics. Return JSON {results:[{slug,accurate,novel,grounded,safe,why}]} with a concrete independent calculation for each.",
           JSON.stringify({ kept, covered: titles }),
           2400,
+          batch("results", reviewFields),
         ),
       );
     for (const t of kept) {
@@ -358,9 +426,28 @@ export async function replenishLearningBriefs(
       where: { key },
       data: {
         state: "HOLD",
-        reason: "No approved discovery or provider unavailable",
+        reason:
+          e instanceof ProviderPause
+            ? e.message
+            : e instanceof z.ZodError
+              ? e.issues
+                  .map((i) => i.path.join(".") + ":" + i.code)
+                  .slice(0, 8)
+                  .join(",")
+              : e instanceof Error
+                ? e.message.slice(0, 250)
+                : "Discovery unavailable",
       },
     });
-    throw e;
+    if (e instanceof ProviderPause) throw e;
+    console.info(
+      "Curriculum research held",
+      key,
+      e instanceof z.ZodError
+        ? "editorial schema"
+        : e instanceof Error
+          ? e.message.slice(0, 120)
+          : "validation",
+    );
   }
 }

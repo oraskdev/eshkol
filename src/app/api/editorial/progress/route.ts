@@ -71,6 +71,7 @@ export async function GET() {
           "catalogue-printables",
           "historical-numerical-review",
           "discovered-learning-briefs",
+          "learning-research-runs",
         ],
       },
     },

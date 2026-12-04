@@ -219,3 +219,42 @@ it("requires the host's canonical article, exact publication time and unchanged 
   ])
     expect(noticeVersion(n, changed)).toBeNull();
 });
+
+it("requires the separate institution's structured and visible conference dates and venue to agree", async () => {
+  const { checkAgenda } = await import("../scripts/editorial/education-news");
+  const { default: editions } = await import(
+    "../content/news/education-notices.json"
+  );
+  const a = editions.find((e) => e.agenda)!.agenda!;
+  const event = {
+    "@type": "Event",
+    name: a.name,
+    url: a.url,
+    startDate: a.start,
+    endDate: a.end,
+    eventStatus: "https://schema.org/EventScheduled",
+    location: { name: a.venue, address: { streetAddress: a.address } },
+  };
+  const document =
+    '<link rel="canonical" href="' +
+    a.url +
+    '"><main><p>' +
+    a.venue +
+    " " +
+    a.address +
+    " " +
+    a.visibleDate +
+    '</p></main><script type="application/ld+json">' +
+    JSON.stringify(event) +
+    "</script>";
+  expect(checkAgenda(a, document)).toBe(true);
+  expect(
+    checkAgenda(a, document.replace(a.start, "2027-12-03T09:00:00+02:00")),
+  ).toBe(false);
+  expect(checkAgenda(a, document.replace(a.visibleDate, "04/12/2026"))).toBe(
+    false,
+  );
+  expect(
+    checkAgenda(a, document.replace("EventScheduled", "EventCancelled")),
+  ).toBe(false);
+});

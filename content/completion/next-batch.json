@@ -29,8 +29,9 @@
     },
     {
       "requirement": "productionInstalledPwa",
-      "status": "open",
-      "next": "Run the read-only installed-browser capture on an installation-enabled runner. The current GitHub account's hosted runner stopped before executing a step. Leave installation evidence open until a real installation launches and navigates."
+      "status": "verified-in-production",
+      "next": "Re-run the installed profile regression after navigation or manifest changes. The evidence covers Chromium in an isolated Ubuntu environment.",
+      "evidence": "content/completion/installed-pwa-production.json"
     },
     {
       "requirement": "reporting",
