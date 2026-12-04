@@ -49,18 +49,18 @@
     "dailyCapUsd": 8,
     "basis": "Separate editorial reservations, metered input/output and unconfirmed obligations are reported at receipt time."
   },
-  "asOf": "2026-12-04T11:24:04.666296+00:00",
-  "release": "d2f5227f997694364d704142efa15e580c6363e8",
+  "asOf": "2026-12-04T11:36:36.309149+00:00",
+  "release": "1aa87902d8d5b11fb0dcc76370b5adcd5f166508",
   "verifiedRemaining": {
     "guides": 0,
-    "lessons": 82,
-    "worksheets": 250,
+    "lessons": 79,
+    "worksheets": 241,
     "toolsAndGames": 0,
     "games": 0,
     "calendarPages": 0,
     "institutions": 0,
     "healthyNewsSources": 0,
-    "publicPagesExcludingNews": 312,
+    "publicPagesExcludingNews": 300,
     "reviewedIntents": 0,
     "reviewedPhrases": 0
   },
@@ -68,29 +68,56 @@
     "priority": "Independent standalone worksheet writing and checked answers, then original lessons",
     "selection": "Select three unrelated teaching decisions from the outstanding curriculum. Compare canonical previews and all corresponding worksheet siblings, including remote work. Prefer an underserved age and subject. Include useful printable instructions, original cases, independently solve every answer, render real PDFs, check protected delivery and verify live URL membership.",
     "research": [
-      "Concrete kindergarten and early primary activities using locally printable materials",
-      "Review nearby topic and age variants before claiming an additional canonical"
+      "Primary-school punctuation and number sense from underserved grade-specific searches",
+      "Recheck the approved primary mathematical and language references before using them"
     ],
     "previouslyHeld": "Israeli notices from Shenkar and Al-Qasemi remain subject to renewed publisher-side evidence. Do not override the rights, feed, date or personal-data checks.",
     "paid": "The daily window resets at 2026-12-05T00:00:00.000Z. Keep the $8 daily and $35 campaign ceilings.",
     "proposedObjectives": [
       {
-        "proposedLesson": "shadow-puppet-sequence",
-        "decision": "Kindergarten narrative sequencing using silhouette props: prepare original printable cutouts, retelling with and without an intermediate action, and teacher observation prompts. Check for overlap with existing light and theatre lessons."
+        "proposedLesson": "grade-two-punctuation-change-the-reader",
+        "candidateIntent": "KW0056",
+        "decision": "Teach which punctuation changes a reader’s interpretation of an original message. Compare against the grade-specific existing catalog before mapping all variants.",
+        "proposedPapers": [
+          "A question versus an announcement at a lost-and-found desk",
+          "Punctuate dialogue cards to mark who is asking",
+          "Choose and justify the end mark of a classroom message"
+        ]
       },
       {
-        "proposedLesson": "kindergarten-clap-syllable-sorting",
-        "decision": "Research the actual Hebrew readings before sorting names by syllable. Print illustrated tiles with unambiguous names and a teacher key; verify with a primary Hebrew reference."
+        "proposedLesson": "grade-one-measure-from-zero",
+        "candidateIntent": "KW0012",
+        "decision": "Focus on first-grade measurement using equal units and a ruler zero, including a broken ruler. The kindergarten ribbon ordering lesson teaches direct comparison and is a separate objective. Validate the printed geometry."
       },
       {
-        "proposedLesson": "reciprocal-reading-question-evidence",
-        "decision": "Contrast a literal question, an inference supported by two lines, and a question the source cannot answer, using new texts written for the intended grade. Compare existing reading-evidence pages to avoid duplicate destinations."
+        "proposedLesson": "grade-two-weather-record-versus-forecast",
+        "candidateIntent": "KW0063",
+        "decision": "Distinguish an observation made now from a forecast. Use a publicly available official Israeli Meteorological Service primary explanation and original clearly labeled teaching situations. Verify that the dynamic climate catalog does not already teach the same age-specific objective."
       }
     ],
     "previousReleasedEvidence": [
-      "content/completion/writing-craft-live.json",
-      "content/completion/writing-craft-print.json",
-      "content/completion/writing-craft-editorial.json"
-    ]
+      "content/completion/preschool-hands-on-live.json",
+      "content/completion/preschool-hands-on-print.json",
+      "content/completion/preschool-hands-on-editorial.json"
+    ],
+    "checkedCandidateReferences": [
+      {
+        "group": "KW0063",
+        "requested": "https://ims.gov.il/he/Forecasts",
+        "final": "https://ims.gov.il/he/Forecasts",
+        "title": "תחזית | Israel Meteorological Service",
+        "sha256": "312592b50d70b5181b15cd84aa631aead381302a55d168f2baca038aed6fc565",
+        "usage": "Primary reference candidate checked for retrieval. Check the specific teaching claim, age and current catalogue before writing."
+      },
+      {
+        "group": "KW0056",
+        "requested": "https://hebrew-academy.org.il/topic/hahlatot/punctuation/",
+        "final": "https://hebrew-academy.org.il/topic/hahlatot/punctuation/",
+        "title": "כללי הפיסוק - האקדמיה ללשון העברית",
+        "sha256": "4bd0cacc6e54accf6fc99ca46a20232c340a2dfa4aafaaef1160243c9ad7b787",
+        "usage": "Primary reference candidate checked for retrieval. Check the specific teaching claim, age and current catalogue before writing."
+      }
+    ],
+    "productionNote": "The Render service has one instance with an attached disk. Coalesce eligible changes before deploying to limit restarts. Verify public recovery and private guards against the release SHA."
   }
 }
