@@ -44,7 +44,11 @@ export type WorksheetEntry = ReturnType<typeof worksheetEntries>[number];
 // vocabulary into a curriculum for each age. Unmapped pairs need editorial
 // assessment; absence of evidence is not a declaration that a subject is banned.
 export function subjectAppropriateForBand(subject: string, band?: string) {
-  if (!band?.startsWith("גן")) return true;
+  if (!band || band === "אקדמיה") return true;
+  if (/(אקדמי|אקדמיה|סטודנטים|שיטות נומריות)/u.test(subject)) return false;
+  const advanced = /(אלגברה לינ[אי]רית|חדו[״"'׳]?א|טריגונומטריה|מתמטיקה לבגרות|פסיכומטרי|תורת הגרפים|חיפוש בינארי)/u.test(subject);
+  if (advanced && !["י", "יא", "יב"].some((grade) => matchesLearningBand(band, grade))) return false;
+  if (!band.startsWith("גן")) return true;
   return !/(אלגברה|חדו[״"'׳]?א|טריגונומטריה|אקדמי|בגרות|פסיכומטרי|שיטות מחקר|תורת הגרפים|תורת המספרים|שיטות נומריות|חיפוש בינארי|משוואות|סטטיסטיקה|פיזיקה|כימיה)/u.test(subject);
 }
 export function worksheetSubjectsForBand(
