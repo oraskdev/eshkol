@@ -1,0 +1,343 @@
+{
+  "verifiedAgainst": "https://kitaalef.com",
+  "guestDownload": 401,
+  "unsignedSignedInRequest": 403,
+  "filters": [
+    {
+      "level": "כל הרמות",
+      "distinctURLs": 11,
+      "URL": "https://kitaalef.com/worksheets?band=%D7%92&subject=%D7%97%D7%A9%D7%91%D7%95%D7%9F&level="
+    },
+    {
+      "level": "בסיס",
+      "distinctURLs": 10,
+      "URL": "https://kitaalef.com/worksheets?band=%D7%92&subject=%D7%97%D7%A9%D7%91%D7%95%D7%9F&level=%D7%91%D7%A1%D7%99%D7%A1"
+    },
+    {
+      "level": "ביניים",
+      "distinctURLs": 10,
+      "URL": "https://kitaalef.com/worksheets?band=%D7%92&subject=%D7%97%D7%A9%D7%91%D7%95%D7%9F&level=%D7%91%D7%99%D7%A0%D7%99%D7%99%D7%9D"
+    },
+    {
+      "level": "יישום",
+      "distinctURLs": 11,
+      "URL": "https://kitaalef.com/worksheets?band=%D7%92&subject=%D7%97%D7%A9%D7%91%D7%95%D7%9F&level=%D7%99%D7%99%D7%A9%D7%95%D7%9D"
+    },
+    {
+      "level": "העמקה",
+      "distinctURLs": 10,
+      "URL": "https://kitaalef.com/worksheets?band=%D7%92&subject=%D7%97%D7%A9%D7%91%D7%95%D7%9F&level=%D7%94%D7%A2%D7%9E%D7%A7%D7%94"
+    }
+  ],
+  "worksheets": [
+    {
+      "url": "https://kitaalef.com/worksheets/count-three-seed-trays",
+      "signedPdfSha256": "8601b9d397081edae2685f13017b69ef7819d4636848505d08f1597388b4a91c",
+      "publicPreviewSha256": "71a262d53a364e0a8eb215b5d50194988451126ffdeb161e4b2348420429d8f1",
+      "pages": 2,
+      "signedPdfBytes": 100070,
+      "numericAnswers": [
+        14,
+        42,
+        36,
+        1
+      ],
+      "meanGrayDifference": 1.236
+    },
+    {
+      "url": "https://kitaalef.com/worksheets/count-three-ribbon-spools",
+      "signedPdfSha256": "eb8477512078046e9b6d6429c79bab047d5b4bd9dbcc22335c81417ad9c3db13",
+      "publicPreviewSha256": "0710f42265edf1a1a7b11aed9be9fba6cd699e80cbb93204c6bafdb901504a71",
+      "pages": 2,
+      "signedPdfBytes": 100617,
+      "numericAnswers": [
+        3,
+        3,
+        13,
+        39
+      ],
+      "meanGrayDifference": 1.118
+    },
+    {
+      "url": "https://kitaalef.com/worksheets/count-three-ticket-families",
+      "signedPdfSha256": "e30ecb4e29551d08bed6029f81e155cb81e6762a171b444a90038f100589d977",
+      "publicPreviewSha256": "b6929fd340f60eecadbe8e0bf2f7df661800b4506ecb4446182e5e21f78f89d2",
+      "pages": 2,
+      "signedPdfBytes": 99594,
+      "numericAnswers": [
+        30,
+        8,
+        6,
+        3
+      ],
+      "meanGrayDifference": 1.147
+    },
+    {
+      "url": "https://kitaalef.com/worksheets/count-three-nine-orders",
+      "signedPdfSha256": "8b55746c8909997677f0bbe0fb3b3a36870518f53092a949581574c5a705b973",
+      "publicPreviewSha256": "d440a5fe242b692fde9dc13ed1953bce03e2dbf74d850a993501967b70da6337",
+      "pages": 2,
+      "signedPdfBytes": 99001,
+      "numericAnswers": [
+        30,
+        27,
+        63,
+        7
+      ],
+      "meanGrayDifference": 1.091
+    },
+    {
+      "url": "https://kitaalef.com/worksheets/count-three-bakery-shifts",
+      "signedPdfSha256": "b4bec1d91c08d4d7c622b877d59b3f0fac7f2e3e6056c239b0cf5eff9615848e",
+      "publicPreviewSha256": "a1b65ff5f5902857e588e715380891e1f7bbeecf48748836d297978e845ca883",
+      "pages": 2,
+      "signedPdfBytes": 99725,
+      "numericAnswers": [
+        24,
+        42,
+        5,
+        6
+      ],
+      "meanGrayDifference": 0.983
+    },
+    {
+      "url": "https://kitaalef.com/worksheets/count-three-pair-outfits",
+      "signedPdfSha256": "fcb4dfcce98afa84e672b5f3b284128cbce76f1d2151069ce41caea87d241486",
+      "publicPreviewSha256": "87309d0b1e4f0f0483daa923dff71085925feb74a3ba34d57427749cbf1d8490",
+      "pages": 2,
+      "signedPdfBytes": 99286,
+      "numericAnswers": [
+        4,
+        12,
+        3,
+        10
+      ],
+      "meanGrayDifference": 1.232
+    },
+    {
+      "url": "https://kitaalef.com/worksheets/count-three-double-half",
+      "signedPdfSha256": "31f45500e67c9013191f6771a7f46e14e2d6addcd480ebb01cfcaaa1f793109a",
+      "publicPreviewSha256": "32d03b697f51d0802bdfae3cc4414a04766d51a600651ff64a4f5ae51e274dab",
+      "pages": 2,
+      "signedPdfBytes": 100080,
+      "numericAnswers": [
+        32,
+        8,
+        16,
+        16
+      ],
+      "meanGrayDifference": 1.048
+    },
+    {
+      "url": "https://kitaalef.com/worksheets/count-three-pebble-remainders",
+      "signedPdfSha256": "04d775f86fa65a776ff368daa3a22ce1dcbf98e3edcddb9364da0485975115ea",
+      "publicPreviewSha256": "59578271148062181a8372be00555aa4769702d1e4c1fbce05dada9f8372b3d2",
+      "pages": 2,
+      "signedPdfBytes": 98848,
+      "numericAnswers": [
+        4,
+        3,
+        2,
+        4
+      ],
+      "meanGrayDifference": 1.12
+    },
+    {
+      "url": "https://kitaalef.com/worksheets/count-three-equal-prices",
+      "signedPdfSha256": "ce62b988fdadc846e4b224aad160c4c11d0a4b14e413b698d1df3ca2c3fb309b",
+      "publicPreviewSha256": "5b3a806ac4e38a8883aa7f6aef54bca7030a16f03aa1be7f7af0524077996bf5",
+      "pages": 2,
+      "signedPdfBytes": 99424,
+      "numericAnswers": [
+        4,
+        3,
+        6,
+        0
+      ],
+      "meanGrayDifference": 0.898
+    },
+    {
+      "url": "https://kitaalef.com/worksheets/count-three-mosaic-corner",
+      "signedPdfSha256": "b9b322fd5482e34fef850641dd400b96c4a5600357942176ae91ed88c5d98bac",
+      "publicPreviewSha256": "ef8977d0f30f01d02b59947a91210b6bceef8e4efef25205f20517034442bf55",
+      "pages": 2,
+      "signedPdfBytes": 98797,
+      "numericAnswers": [
+        40,
+        6,
+        34,
+        10
+      ],
+      "meanGrayDifference": 1.123
+    }
+  ],
+  "decodedQRFooters": [
+    {
+      "url": "https://kitaalef.com/worksheets/count-three-bakery-shifts",
+      "page": 1
+    },
+    {
+      "url": "https://kitaalef.com/worksheets/count-three-bakery-shifts",
+      "page": 2
+    },
+    {
+      "url": "https://kitaalef.com/worksheets/count-three-double-half",
+      "page": 1
+    },
+    {
+      "url": "https://kitaalef.com/worksheets/count-three-double-half",
+      "page": 2
+    },
+    {
+      "url": "https://kitaalef.com/worksheets/count-three-equal-prices",
+      "page": 1
+    },
+    {
+      "url": "https://kitaalef.com/worksheets/count-three-equal-prices",
+      "page": 2
+    },
+    {
+      "url": "https://kitaalef.com/worksheets/count-three-mosaic-corner",
+      "page": 1
+    },
+    {
+      "url": "https://kitaalef.com/worksheets/count-three-mosaic-corner",
+      "page": 2
+    },
+    {
+      "url": "https://kitaalef.com/worksheets/count-three-nine-orders",
+      "page": 1
+    },
+    {
+      "url": "https://kitaalef.com/worksheets/count-three-nine-orders",
+      "page": 2
+    },
+    {
+      "url": "https://kitaalef.com/worksheets/count-three-pair-outfits",
+      "page": 1
+    },
+    {
+      "url": "https://kitaalef.com/worksheets/count-three-pair-outfits",
+      "page": 2
+    },
+    {
+      "url": "https://kitaalef.com/worksheets/count-three-pebble-remainders",
+      "page": 1
+    },
+    {
+      "url": "https://kitaalef.com/worksheets/count-three-pebble-remainders",
+      "page": 2
+    },
+    {
+      "url": "https://kitaalef.com/worksheets/count-three-ribbon-spools",
+      "page": 1
+    },
+    {
+      "url": "https://kitaalef.com/worksheets/count-three-ribbon-spools",
+      "page": 2
+    },
+    {
+      "url": "https://kitaalef.com/worksheets/count-three-seed-trays",
+      "page": 1
+    },
+    {
+      "url": "https://kitaalef.com/worksheets/count-three-seed-trays",
+      "page": 2
+    },
+    {
+      "url": "https://kitaalef.com/worksheets/count-three-ticket-families",
+      "page": 1
+    },
+    {
+      "url": "https://kitaalef.com/worksheets/count-three-ticket-families",
+      "page": 2
+    }
+  ],
+  "release": "6f763beaf3b2672e72068a49f1915336da998281",
+  "verifiedUTC": "2026-12-04T19:30:06.298860+00:00",
+  "curriculumSources": [
+    "https://pop.education.gov.il/sherutey-tiksuv-bachinuch/vod-broadcasts/new-broadcast-arb/1300-math-arabic-grade-3-18-6/",
+    "https://pop.education.gov.il/sherutey-tiksuv-bachinuch/vod-broadcasts/ivrit-313/math-3grade-31-3-10/"
+  ],
+  "sitemapCategories": {
+    "https://kitaalef.com/sitemaps/site.xml": 23,
+    "https://kitaalef.com/sitemaps/learning.xml": 528,
+    "https://kitaalef.com/sitemaps/worksheets.xml": 1243,
+    "https://kitaalef.com/sitemaps/kindergarten.xml": 402,
+    "https://kitaalef.com/sitemaps/teachers.xml": 7,
+    "https://kitaalef.com/sitemaps/parents.xml": 1,
+    "https://kitaalef.com/sitemaps/students.xml": 1,
+    "https://kitaalef.com/sitemaps/exams.xml": 2,
+    "https://kitaalef.com/sitemaps/games.xml": 32,
+    "https://kitaalef.com/sitemaps/tools.xml": 72,
+    "https://kitaalef.com/sitemaps/calendar.xml": 101,
+    "https://kitaalef.com/sitemaps/magazine.xml": 501,
+    "https://kitaalef.com/sitemaps/news.xml": 2,
+    "https://kitaalef.com/sitemaps/recent-news.xml": 2
+  },
+  "canonicalCrawlCount": 2915,
+  "independentNumericCalculations": 40,
+  "origin": "https://kitaalef.com",
+  "mobileViewportResults": [
+    {
+      "width": 320,
+      "results": 11,
+      "rtl": true,
+      "anonymousPreview": true,
+      "keyboardZoomAndFocus": true,
+      "saveRequiresAuth": true
+    },
+    {
+      "width": 390,
+      "results": 11,
+      "rtl": true,
+      "anonymousPreview": true,
+      "keyboardZoomAndFocus": true,
+      "saveRequiresAuth": true
+    },
+    {
+      "width": 430,
+      "results": 11,
+      "rtl": true,
+      "anonymousPreview": true,
+      "keyboardZoomAndFocus": true,
+      "saveRequiresAuth": true
+    },
+    {
+      "width": 768,
+      "results": 11,
+      "rtl": true,
+      "anonymousPreview": true,
+      "keyboardZoomAndFocus": true,
+      "saveRequiresAuth": true
+    },
+    {
+      "width": 1440,
+      "results": 11,
+      "rtl": true,
+      "anonymousPreview": true,
+      "keyboardZoomAndFocus": true,
+      "saveRequiresAuth": true
+    }
+  ],
+  "installedPWA": [
+    {
+      "name": "installed-pwa-navigation",
+      "url": "https://kitaalef.com/worksheets?band=%D7%92&subject=%D7%97%D7%A9%D7%91%D7%95%D7%9F",
+      "width": 500,
+      "standalone": true
+    },
+    {
+      "name": "installed-pwa-worksheet",
+      "url": "https://kitaalef.com/worksheets/count-three-mosaic-corner",
+      "width": 500,
+      "standalone": true
+    },
+    {
+      "name": "installed-pwa-registration",
+      "url": "https://kitaalef.com/worksheets/count-three-mosaic-corner",
+      "width": 500,
+      "standalone": true
+    }
+  ]
+}

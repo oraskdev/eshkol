@@ -1,32 +1,59 @@
 # KitaAlef · Production, content and SEO acceptance
 
-Production was checked on 2026-12-04T18:29:59.345Z. The learning-library content release is `352fb49cf65bb90e52af8b4c715a00c7100c776c`. The bounded-memory print release is `29f1f31db9899fcefa6d0c687bca08e953956405`. Under concurrent site crawling, PDF downloads and preview generation on the earlier build, Render reported an out-of-memory restart at the 512 MiB limit. The production build now renders the fixed catalogue once, outside the web process. The web service checks the account and its signed ticket before reading a protected PDF. Dynamic content continues to use the renderer. During the final live checks Render’s one-minute samples reached 505 MiB of 512 MiB. No restart was reported during that check window. Peak observed headroom was narrow. Repeated public discovery and mobile/PDF checks on the corrected deployment are recorded in the ZIP. The earlier classroom-game repair deployed as `578b8dbdc544e090f3fffa6937574e51061acd0d` and was confirmed by the public production inventory. Supporting screenshots, PDF receipts, robots and sitemap checks are in `docs/evidence/KitaAlef-release-proof.zip`. Verification scopes and outstanding items below are part of the acceptance record.
+Verified production release `6f763beaf3b2672e72068a49f1915336da998281` on 2026-12-04T19:30:06.298860+00:00. The public library contains 1,241 standalone worksheets. Age-matched coverage is 292 of 1740 named difficulty combinations, with 1448 below the ten-resource minimum. Evidence for this publication is in `docs/evidence/KitaAlef-grade-three-proof.zip`. The preceding sitewide print, games and visual audit remains in `docs/evidence/KitaAlef-release-proof.zip`.
 
-## Arithmetic and public worksheets
+## Grade 3 arithmetic
 
-The live subject חשבון returns 40 individual worksheets across all ages, 15 for Grade 1 and 10 for ages four to five. Five earlier previews now show the actual numerical problem. Grade 2 returns 11 standalone sheets. Thirty new worksheets include four graded tasks, worked answers and a large illustrated number or counting strip on the first page. These strips include ten frames, numeral sequences, dot comparisons and addition with a missing addend. Public previews rasterize the first page of the actual protected PDF. Every live arithmetic preview was compared against the rendered body of the signed original; the test checks the exercise area, excluding the page frame. All 40 comparisons passed. The same numbers appear in the download. The ten Grade 2 resources cover bridging tens, regrouping, library stock, distances, change, inverse operations, equality, order fulfilment, scoreboards and error analysis. Their forty worked results were checked independently. [Grade 2 release](https://github.com/oraskdev/eshkol/pull/73) Archive evidence includes the authenticated first-page number checks for 40 live arithmetic worksheets.
+Ten original Hebrew worksheets and a companion lesson teach equal groups, inverse operations, multiplication by decomposition, interpreting remainders and comparing prices. The Ministry of Education lists multiplication and division facts and distributive multiplication for Grade 3. Each printable has a different model and four complete tasks. Forty numerical results were independently calculated and reconciled with the answer keys. On production, every protected two-page PDF was opened, checked for all four answer values, compared with the actual anonymous first-page preview, and rasterized to decode both QR footers.
 
-[Grade 1 arithmetic](https://kitaalef.com/worksheets?band=%D7%90&subject=%D7%97%D7%A9%D7%91%D7%95%D7%9F) · [Missing addend](https://kitaalef.com/worksheets/count-missing-addend) · [Preschool buttons](https://kitaalef.com/worksheets/count-button-tray)
+| Grade 3 arithmetic filter | Distinct public worksheets |
+| --- | --- |
+| כל הרמות | 11 |
+| בסיס | 10 |
+| ביניים | 10 |
+| יישום | 11 |
+| העמקה | 10 |
+
+| Resource | Canonical |
+| --- | --- |
+| count-three-seed-trays | https://kitaalef.com/worksheets/count-three-seed-trays |
+| count-three-ribbon-spools | https://kitaalef.com/worksheets/count-three-ribbon-spools |
+| count-three-ticket-families | https://kitaalef.com/worksheets/count-three-ticket-families |
+| count-three-nine-orders | https://kitaalef.com/worksheets/count-three-nine-orders |
+| count-three-bakery-shifts | https://kitaalef.com/worksheets/count-three-bakery-shifts |
+| count-three-pair-outfits | https://kitaalef.com/worksheets/count-three-pair-outfits |
+| count-three-double-half | https://kitaalef.com/worksheets/count-three-double-half |
+| count-three-pebble-remainders | https://kitaalef.com/worksheets/count-three-pebble-remainders |
+| count-three-equal-prices | https://kitaalef.com/worksheets/count-three-equal-prices |
+| count-three-mosaic-corner | https://kitaalef.com/worksheets/count-three-mosaic-corner |
+
+[Grade 3 arithmetic finder](https://kitaalef.com/worksheets?band=%D7%92&subject=%D7%97%D7%A9%D7%91%D7%95%D7%9F) · [First-page watermarked preview](https://kitaalef.com/api/learning/preview/ws-count-three-mosaic-corner) · [Companion lesson](https://kitaalef.com/learn/groups-and-products) · [Ministry curriculum evidence](https://pop.education.gov.il/sherutey-tiksuv-bachinuch/vod-broadcasts/new-broadcast-arb/1300-math-arabic-grade-3-18-6/) · [Distributive multiplication lesson](https://pop.education.gov.il/sherutey-tiksuv-bachinuch/vod-broadcasts/ivrit-313/math-3grade-31-3-10/)
 
 ## Product inventory
 
-| Product | Target | Reported live count |
+| Product | Accepted catalogue count | Target |
 | --- | --- | --- |
-| Substantial magazine guides | 500 | 500 |
-| Lessons | 500 | 526 |
-| Standalone worksheets | 1000 | 1231 |
-| Tools and games | 100 | 101 |
-| Playable public games | 30 | 31 |
-| Calendars | 100 | 100 |
-| Verified institutions | 40 | 56 |
-| Healthy sources | 100 | 114 |
-| Useful public pages excluding news | 2200 | 2477 |
-| Reviewed intent groups | 824 | 824 |
-| Search phrases assessed | 4739 | 4739 |
+| guides | 500 | 500 |
+| lessons | 527 | 500 |
+| worksheets | 1241 | 1000 |
+| games | 31 | 30 |
+| toolsAndGames | 101 | 100 |
+| calendarPages | 100 | 100 |
+| institutions | 56 | 40 |
+| healthyNewsSources | 114 | 100 |
+| publicPagesExcludingNews | 2488 | 2200 |
+| reviewedIntents | 824 | 824 |
+| reviewedPhrases | 4739 | 4739 |
 
-The category counts are drawn from the live inventory. Counts overlap where games also belong to tools. The public sitemap crawl checked 2904 distinct canonicals including news. Catalogue totals and resource quality use different evidence. The site reports 500 live reviewed editions. The earlier audited depth/edition evidence is linked in content/completion/state.json. This release tested the changed resources and did not repeat a line-by-line editorial audit of every historical guide.
+The inventory reports 500 live reviewed magazine editions. Games also form part of the tools total. Article depth and historical worksheet print audits retain their individual dates in the machine-readable completion tracker.
 
 [Live inventory](https://kitaalef.com/api/editorial/progress)
+
+## Earlier arithmetic releases
+
+The preceding release established numerical previews and checked printable answer keys for Grade 1, Grade 2 and ages four to five. Its release report, screenshots, and recovery from the previous 512 MiB print-memory limit are archived in [the prior evidence package](evidence/KitaAlef-release-proof.zip).
+
+[Grade 1 arithmetic](https://kitaalef.com/worksheets?band=%D7%90&subject=%D7%97%D7%A9%D7%91%D7%95%D7%9F) · [Missing addend](https://kitaalef.com/worksheets/count-missing-addend) · [Preschool buttons](https://kitaalef.com/worksheets/count-button-tray)
 
 ## Coloring collection and demand evidence
 
@@ -54,11 +81,13 @@ PR #70 limits generation to subjects with curriculum evidence appropriate for th
 
 ## Search, sitemaps and search-engine reporting
 
-| Production sitemap | URLs in feed |
+The master sitemap and all fourteen children passed schema validation. The production crawl fetched 2,915 distinct public canonicals. It checked HTTP status, the canonical tag, robots directives, titles, descriptions, article metadata where applicable and internal-link reachability. It found 0 duplicate-title groups, 0 duplicate-description groups, 0 identical text-body groups and 0 unreachable URLs. The prior audit recorded text similarity among coloring templates and verified distinct illustrations. This release did not repeat that similarity computation.
+
+| Sitemap | URL entries |
 | --- | --- |
 | https://kitaalef.com/sitemaps/site.xml | 23 |
-| https://kitaalef.com/sitemaps/learning.xml | 527 |
-| https://kitaalef.com/sitemaps/worksheets.xml | 1233 |
+| https://kitaalef.com/sitemaps/learning.xml | 528 |
+| https://kitaalef.com/sitemaps/worksheets.xml | 1243 |
 | https://kitaalef.com/sitemaps/kindergarten.xml | 402 |
 | https://kitaalef.com/sitemaps/teachers.xml | 7 |
 | https://kitaalef.com/sitemaps/parents.xml | 1 |
@@ -71,23 +100,21 @@ PR #70 limits generation to subjects with curriculum evidence appropriate for th
 | https://kitaalef.com/sitemaps/news.xml | 2 |
 | https://kitaalef.com/sitemaps/recent-news.xml | 2 |
 
-The master sitemap and all 14 children passed XML Schema validation. The crawl checked public HTTP status, canonical, robots, title, description and internal link reachability. It found 0 duplicate title groups, 0 duplicate description groups, 0 identical text-body groups and 0 pages without a link path from home. The text similarity test flagged 10535 pairs, of which 10535 pairs are coloring pages. Coloring sheets share craft instructions and layout; the separate raster-uniqueness test checks their actual illustrations. The ZIP contains the full crawl. Stable original URLs, structured data, Hebrew metadata, RSS, robots and llms.txt remain publicly accessible. Worksheet filter combinations are not separate SEO landing pages.
+The robots policy allowed Googlebot, Bingbot and OAI-SearchBot for every audited canonical. Historical receipts for the 100-URL IndexNow batch are in Appendix E. Search Console and Bing Webmaster reporting require authorized property access. Individual worksheet details are eligible for discovery. Filter URLs are navigation views. A successful sitemap crawl or historical IndexNow receipt does not confirm Google or Bing index membership. No additional URLs were submitted in this batch.
 
-Search Console and Bing reporting require authorized property access. The earlier 100-URL IndexNow submission received HTTP 200 on 2026-12-04. This release did not submit a second batch under the owner’s 100-URL allowance. Historical receipts are preserved in Appendix E. Actual search index membership is unverified for this release. The master sitemap is the submission URL.
-
-[Master sitemap](https://kitaalef.com/sitemap.xml) · [Robots](https://kitaalef.com/robots.txt) · [AI discovery](https://kitaalef.com/llms.txt)
+[Master sitemap](https://kitaalef.com/sitemap.xml) · [Robots](https://kitaalef.com/robots.txt) · [Machine-readable discovery](https://kitaalef.com/llms.txt)
 
 ## Autonomous publishing and cost
 
-Render reported its most recent completed news cycle at 2026-12-04T18:29:44.244Z. The publishing workflow keeps sensitive or unverified material on hold. The hourly coverage schedule remains active with the age-matched denominator. Its next batches use the live worksheet API and the durable worksheet coverage tracker. There were zero extra billable generation requests for this release. The existing site ledger reported cumulative provider spend of USD 10.075326, daily spend of USD 7.745735 and unsettled reserves of USD 0.381166. Daily and campaign ceilings are USD 8 and USD 35. Hosting charges and total operating costs need the billing invoice; they cannot be inferred from this usage ledger.
+The hourly continuation uses `age-matched-source-v1`. Per-cell worksheet counts and the separate curriculum-review backlog are in `content/completion/worksheet-coverage-matrix.json`. Render reported its most recent completed news cycle at 2026-12-04T19:30:01.623Z. There were no paid generation calls for this Grade 3 batch. The independent platform ledger reserved USD 0.251914 for unsettled work and reported USD 10.075326 cumulative usage and USD 7.745735 billed on the UTC day, under the existing USD 8 daily and USD 35 campaign limits. The hosting invoice is outside these figures.
 
 ## Acceptance evidence
 
-The archive includes production desktop/mobile screenshots of the home, kindergarten, teacher, student, worksheet, magazine, news, calendar, registration modal and installed PWA. It also includes an actual game move, a coloring sheet, an arithmetic page, five-width finder results, private-file denial checks, printed QR receipts, the live catalogue and the full independently crawled URL inventory. The archive also records all 15 verified Grade 2, Grade 1 and preschool arithmetic filter selections, all 40 public-to-print image comparisons and every decoded QR from the signed arithmetic worksheets and the coloring sample. Protected original files and login details are excluded. The rendered illustrations and arithmetic page were also visually inspected.
+The complete regression suite passed 283 tests in 22 files. Type checking and a production build passed. GitHub Actions recorded a billing lock before starting its Chromium job on PR #76. An isolated local checkout exercised the desktop and mobile browsing, email and Google fixture sign-in, private-classroom isolation, planner and group-learning journeys. The local standalone-window test passed print continuation and offline fallback. A separate live test installed the PWA in upstream Chromium. The receipt package includes the hosted job annotation and the independent browser logs. The tested build generated 1,148 fixed original/preview pairs. Live browser checks covered widths of 320, 390, 430, 768 and 1440 pixels, RTL, keyboard enlargement and focus restoration, tap targets, public browsing and a contextual sign-in modal. Chromium installed the PWA and opened the new worksheet in a standalone window. Actual authenticated file downloads used a synthetic adult QA account under the reserved .invalid domain; the session was signed out. Guest access returned 401 and removing a ticket from an authenticated request returned 403. The ZIP contains screenshots, receipts, the live inventory and sitemap XML; it excludes protected originals and account credentials.
 
 ## Appendix A · Eligible worksheet selections
 
-285 of 1740 eligible age, subject and difficulty combinations have ten distinct worksheets. 1455 still need work, including 1065 empty combinations. 123 of 435 combined-level views meet the minimum. The snapshot includes 17 explicit cohorts. Unsupported age/subject pairs are listed in the accompanying JSON for curriculum review. The legacy Cartesian count was retired by PR #70. The arithmetic batch for Grade 2 raised sitewide passing named-level cells from 278 to 285. The matrix records 2336 unsupported or unmapped age/subject pairs separately. The next arithmetic cohort in the durable tracker is Grade 3.
+The minimum is ten independently usable worksheets per eligible age, subject and named difficulty. 292 of 1740 cells meet that criterion, compared with 285 before this batch. Of the 1448 remaining cells, 1060 have zero resources. 124 of 435 all-level unions have ten distinct resources. The 2336 age/subject pairs awaiting curriculum assessment are tracked outside the denominator.
 
 ### א
 
@@ -130,13 +157,13 @@ The archive includes production desktop/mobile screenshots of the home, kinderga
 | Subject | All levels | בסיס | ביניים | יישום | העמקה |
 | --- | --- | --- | --- | --- | --- |
 | אנגלית | 14 | 10 | 10 | 14 | 10 |
-| חשבון | 1 | 0 | 0 | 1 | 0 |
+| חשבון | 11 | 10 | 10 | 11 | 10 |
 | לוח שנה | 0 | 0 | 0 | 0 | 0 |
 | מדידה | 5 | 0 | 0 | 5 | 0 |
 | מדעים | 10 | 0 | 0 | 10 | 0 |
 | מדעים ומתמטיקה | 3 | 0 | 0 | 3 | 0 |
 | מלאכה, תקשורת ומדידה | 5 | 0 | 0 | 5 | 0 |
-| מתמטיקה | 42 | 1 | 0 | 41 | 0 |
+| מתמטיקה | 52 | 11 | 10 | 51 | 10 |
 | עברית | 59 | 0 | 0 | 59 | 0 |
 | עברית ואוריינות | 3 | 0 | 0 | 3 | 0 |
 | עברית והבעה | 11 | 0 | 0 | 11 | 0 |
@@ -4822,7 +4849,7 @@ Disposition · Optics, organic chemistry and evolution are different electives. 
 
 ## Appendix C · Every independently crawled public canonical
 
-| HTML title | Canonical URL |
+| Title | Canonical |
 | --- | --- |
 | KitaAlef – כל ישראל לומדת &#124; ספריית למידה בעברית | https://kitaalef.com |
 | מגזין הלמידה &#124; KitaAlef | https://kitaalef.com/magazine |
@@ -5060,6 +5087,7 @@ Disposition · Optics, organic chemistry and evolution are different electives. 
 | מהכמות לספרה במשחק בגן · חשבון &#124; KitaAlef | https://kitaalef.com/learn/number-picture-play |
 | איך קוראים תרגיל חשבון בכיתה א׳ · חשבון &#124; KitaAlef | https://kitaalef.com/learn/first-number-notebook |
 | חיבור וחיסור עד 100 בכיתה ב׳ · חשבון &#124; KitaAlef | https://kitaalef.com/learn/two-digit-strategies |
+| כפל וחילוק בכיתה ג׳: מה בעצם סופרים? · חשבון &#124; KitaAlef | https://kitaalef.com/learn/groups-and-products |
 | לוח החופשות השנתי להדפסה · לוח שנה &#124; KitaAlef | https://kitaalef.com/learn/school-year |
 | חלון של אור לחנוכה · יצירה וחגים &#124; KitaAlef | https://kitaalef.com/learn/garden-lights |
 | תגי שם וסימנים בגן · סביבה אוריינית &#124; KitaAlef | https://kitaalef.com/learn/garden-labels |
@@ -6113,6 +6141,16 @@ Disposition · Optics, organic chemistry and evolution are different electives. 
 | ממלאים הזמנה מהמחסן · דף עבודה &#124; KitaAlef | https://kitaalef.com/worksheets/count-two-workshop-stock |
 | קוראים לוח תוצאות · דף עבודה &#124; KitaAlef | https://kitaalef.com/worksheets/count-two-scoreboard-rounds |
 | בלשי עשרות ויחידות · דף עבודה &#124; KitaAlef | https://kitaalef.com/worksheets/count-two-error-detective |
+| מה מסתתר מתחת לפתק במגש ההנבטה? · דף עבודה &#124; KitaAlef | https://kitaalef.com/worksheets/count-three-seed-trays |
+| חנות הסרטים מוכרת רק קטעים שלמים · דף עבודה &#124; KitaAlef | https://kitaalef.com/worksheets/count-three-ribbon-spools |
+| משפחת תרגילים מכרטיסי קולנוע · דף עבודה &#124; KitaAlef | https://kitaalef.com/worksheets/count-three-ticket-families |
+| הזמנות בתשע בעזרת עשר · דף עבודה &#124; KitaAlef | https://kitaalef.com/worksheets/count-three-nine-orders |
+| שתי משמרות במאפייה · דף עבודה &#124; KitaAlef | https://kitaalef.com/worksheets/count-three-bakery-shifts |
+| כמה תלבושות יש לבובת ההצגה? · דף עבודה &#124; KitaAlef | https://kitaalef.com/worksheets/count-three-pair-outfits |
+| מסדרים שולחנות מחדש בלי להזמין אורחים · דף עבודה &#124; KitaAlef | https://kitaalef.com/worksheets/count-three-double-half |
+| חוקרים אילו שאריות אפשר לקבל · דף עבודה &#124; KitaAlef | https://kitaalef.com/worksheets/count-three-pebble-remainders |
+| בודקים שתי הצעות לחבילת מחברות · דף עבודה &#124; KitaAlef | https://kitaalef.com/worksheets/count-three-equal-prices |
+| כמה אריחים נשארו בפסיפס? · דף עבודה &#124; KitaAlef | https://kitaalef.com/worksheets/count-three-mosaic-corner |
 | דפי עבודה להדפסה &#124; KitaAlef | https://kitaalef.com/worksheets |
 | פיצול משוואות מתקדמות · דף עבודה &#124; KitaAlef | https://kitaalef.com/worksheets/absolute-branches-split-advanced |
 | יישום פיצול משוואות · דף עבודה &#124; KitaAlef | https://kitaalef.com/worksheets/absolute-branches-split-application |
@@ -7970,6 +8008,21 @@ The actual signed-download artifacts from both coverage batches are recorded bel
 | https://kitaalef.com/worksheets/count-two-workshop-stock | 97546 | 2 | 2 | 2c19b5e2d0ba51416064ca248199e67a55ba8b7735a7e16dbd69ff2ff3c4bb38 |
 | https://kitaalef.com/worksheets/count-two-scoreboard-rounds | 98257 | 2 | 2 | 488a4eb5a6c4feecff1f389a02596c4febc508112064d73aae6b0777b04d2563 |
 | https://kitaalef.com/worksheets/count-two-error-detective | 98842 | 2 | 2 | b125781c42da16676b04b56508da40bb661f1bdd59c8520fe210e2e390d8edb6 |
+
+### Grade 3 production downloads
+
+| Canonical | Signed PDF bytes | Pages | SHA-256 |
+| --- | --- | --- | --- |
+| https://kitaalef.com/worksheets/count-three-seed-trays | 100070 | 2 | 8601b9d397081edae2685f13017b69ef7819d4636848505d08f1597388b4a91c |
+| https://kitaalef.com/worksheets/count-three-ribbon-spools | 100617 | 2 | eb8477512078046e9b6d6429c79bab047d5b4bd9dbcc22335c81417ad9c3db13 |
+| https://kitaalef.com/worksheets/count-three-ticket-families | 99594 | 2 | e30ecb4e29551d08bed6029f81e155cb81e6762a171b444a90038f100589d977 |
+| https://kitaalef.com/worksheets/count-three-nine-orders | 99001 | 2 | 8b55746c8909997677f0bbe0fb3b3a36870518f53092a949581574c5a705b973 |
+| https://kitaalef.com/worksheets/count-three-bakery-shifts | 99725 | 2 | b4bec1d91c08d4d7c622b877d59b3f0fac7f2e3e6056c239b0cf5eff9615848e |
+| https://kitaalef.com/worksheets/count-three-pair-outfits | 99286 | 2 | fcb4dfcce98afa84e672b5f3b284128cbce76f1d2151069ce41caea87d241486 |
+| https://kitaalef.com/worksheets/count-three-double-half | 100080 | 2 | 31f45500e67c9013191f6771a7f46e14e2d6addcd480ebb01cfcaaa1f793109a |
+| https://kitaalef.com/worksheets/count-three-pebble-remainders | 98848 | 2 | 04d775f86fa65a776ff368daa3a22ce1dcbf98e3edcddb9364da0485975115ea |
+| https://kitaalef.com/worksheets/count-three-equal-prices | 99424 | 2 | ce62b988fdadc846e4b224aad160c4c11d0a4b14e413b698d1df3ca2c3fb309b |
+| https://kitaalef.com/worksheets/count-three-mosaic-corner | 98797 | 2 | b9b322fd5482e34fef850641dd400b96c4a5600357942176ae91ed88c5d98bac |
 
 ## Appendix E · Submission receipt
 
