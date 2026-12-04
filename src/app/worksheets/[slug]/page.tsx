@@ -40,12 +40,22 @@ export default async function Page({ params }: Props) {
   return (
     <SiteFrame>
       <article className="library resource-page">
-        <script type="application/ld+json" dangerouslySetInnerHTML={{__html: JSON.stringify({
-          "@context": "https://schema.org", "@type": "LearningResource",
-          name: w.title, description: w.intro, url: SITE + "/worksheets/" + w.slug,
-          educationalLevel: w.band, learningResourceType: "דף עבודה", inLanguage: "he",
-          ...(w.subjects && {teaches: w.subjects})
-        }).replace(/</g, "\\u003c")}} />
+        <script
+          type="application/ld+json"
+          dangerouslySetInnerHTML={{
+            __html: JSON.stringify({
+              "@context": "https://schema.org",
+              "@type": "LearningResource",
+              name: w.title,
+              description: w.intro,
+              url: SITE + "/worksheets/" + w.slug,
+              educationalLevel: w.band,
+              learningResourceType: "דף עבודה",
+              inLanguage: "he",
+              ...(w.subjects && { teaches: w.subjects }),
+            }).replace(/</g, "\\u003c"),
+          }}
+        />
         <nav aria-label="נתיב ניווט">
           <Link href="/">בית</Link> / <Link href="/worksheets">דפי עבודה</Link>
         </nav>
@@ -58,7 +68,9 @@ export default async function Page({ params }: Props) {
           <h2>מתוך דף העבודה</h2>
           <p>{instructions}</p>
           {code.length > 0 && (
-            <pre dir="ltr" className="worksheet-program"><code>{code.join("\n")}</code></pre>
+            <pre dir="ltr" className="worksheet-program">
+              <code>{code.join("\n")}</code>
+            </pre>
           )}
           {table && (
             <table className="worksheet-data-table">
@@ -120,12 +132,26 @@ export default async function Page({ params }: Props) {
               <figcaption>מסלול 1 מתוך דף העבודה</figcaption>
             </figure>
           )}
-          {w.stages && <ol className="worksheet-stages">{w.stages.map((stage,i) => <li key={stage.level} id={"stage-"+(i+1)}>{stage.prompt}</li>)}</ol>}
-          {!w.stages && <blockquote style={code.length ? { whiteSpace: "pre-wrap" } : undefined}>{w.preview}</blockquote>}
+          {w.stages && (
+            <ol className="worksheet-stages">
+              {w.stages.map((stage, i) => (
+                <li key={stage.level} id={"stage-" + (i + 1)}>
+                  {stage.prompt}
+                </li>
+              ))}
+            </ol>
+          )}
+          {!w.stages && (
+            <blockquote
+              style={code.length ? { whiteSpace: "pre-wrap" } : undefined}
+            >
+              {w.preview}
+            </blockquote>
+          )}
         </section>
         <p>
-          שני עמודי A4 · {w.stages ? "ארבע משימות מדורגות" : "שלוש משימות"} ועמוד פתרונות עם נימוקים · יצירה מקורית של
-          KitaAlef
+          שני עמודי A4 · {w.stages ? "ארבע משימות מדורגות" : "שלוש משימות"}{" "}
+          ועמוד פתרונות עם נימוקים · יצירה מקורית של KitaAlef
         </p>
         <p>
           {ratings._count.rating
@@ -157,7 +183,9 @@ export default async function Page({ params }: Props) {
             </Link>
           </p>
         )}
-        <Link href={w.relatedPath ?? "/learn/" + w.topic}>להסבר ולתרגול בנושא ←</Link>
+        <Link href={w.relatedPath ?? "/learn/" + w.topic}>
+          להסבר ולתרגול בנושא ←
+        </Link>
       </article>
     </SiteFrame>
   );
