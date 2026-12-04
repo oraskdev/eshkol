@@ -1,3 +1,4 @@
+import { explanations } from "@/lib/learning/explanations";
 import { isolateMath } from "@/lib/learning/math-direction";
 import { PrintPreview } from "@/components/learning/PrintPreview";
 import { DataCitation } from "@/components/learning/DataCitation";
@@ -22,6 +23,7 @@ export async function generateMetadata({ params }: Props) {
 export default async function ResourcePage({ params }: Props) {
   const r = findResource((await params).slug);
   if (!r) notFound();
+  const explanation=explanations[r.slug];
   const relatedSheets = allWorksheets().filter((w) => w.topic === r.slug);
   const ratings = await prisma.learningItem.aggregate({
     where: { slug: r.slug, rating: { not: null } },
@@ -83,6 +85,7 @@ export default async function ResourcePage({ params }: Props) {
             <p>{r.pitfall}</p>
           </section>
         )}
+        {explanation && <section id="worked-explanation" className="resource-preview"><h2>{explanation.title}</h2><p>{explanation.problem}</p><ol>{explanation.steps.map(step=><li key={step}>{isolateMath(step)}</li>)}</ol><h3>בדיקה עצמית</h3><p>{isolateMath(explanation.check)}</p></section>}
         <DataCitation slug={r.slug} />
         {r.slug === "memory-board-evidence" && (
           <p>

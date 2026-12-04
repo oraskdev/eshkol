@@ -1,3 +1,4 @@
+import targets from "../../content/completion/targets.json";
 import {
   isNumericAnswer,
   numericInstructions,
@@ -278,7 +279,7 @@ export async function printCycle(
     ...independent.map((row) => row.worksheet as unknown as Worksheet),
     ...units.flatMap((row) => row.worksheets as unknown as Worksheet[]),
   ];
-  if (mode !== "coverage" && papers.length >= 1000) return false;
+  if (mode !== "coverage" && papers.length >= targets.worksheets) return false;
   const now = new Date();
   const existingJobs = new Map(jobs.map((row) => [row.key, row]));
   const activeTopics = new Set(
@@ -340,7 +341,8 @@ export async function printCycle(
       key: "print-" + purpose + "-" + lesson.slug,
     })),
   );
-  const cell = mode === "coverage" ? coverageCandidate(papers, lessons, existingJobs, now) : undefined;
+  const decisions = mode==="coverage" ? await db.editorialOpportunity.findMany({where:{cluster:"growth-decisions"},select:{key:true,state:true}}) : [];
+  const cell = mode === "coverage" ? coverageCandidate(papers, lessons, existingJobs, now,new Map(decisions.map(d=>[d.key,d.state]))) : undefined;
   const pick = cell ?? candidates.find((c) => {
     const j = existingJobs.get(c.key);
     return (
@@ -489,7 +491,7 @@ export async function printCycle(
         ...grouped.flatMap((r) => r.worksheets as unknown as Worksheet[]),
       ];
       if (
-        (cell ? worksheetEntries(live, lessons).filter(w => matchWorksheet(w, {band:lesson.band, subject:lesson.subject, level:cell.level})).length >= 10 : live.length >= 1000) ||
+        (cell ? worksheetEntries(live, lessons).filter(w => matchWorksheet(w, {band:lesson.band, subject:lesson.subject, level:cell.level})).length >= 10 : live.length >= targets.worksheets) ||
         live.some((s) => s.slug === slug || norm(s.title) === norm(paper.title))
       )
         throw Error("Capacity or title conflict");

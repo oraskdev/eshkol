@@ -1,5 +1,6 @@
 "use client";
 
+import { signal } from "@/lib/growth/client";
 import { useRef, useState } from "react";
 import "./public-preview.css";
 import { PreviewImage } from "./PreviewImage";
@@ -16,7 +17,7 @@ export function PrintPreview({ item, title }: { item: string; title: string }) {
           if (!dialog.current?.showModal || e.ctrlKey || e.metaKey || e.shiftKey || e.altKey) return;
           e.preventDefault();
           setFitPage(false);
-          dialog.current.showModal();
+          dialog.current.showModal();signal("preview-open");
         }}>הגדלה <span aria-hidden="true">⤢</span></a>
       </figcaption>
       <div className="print-preview-desk">

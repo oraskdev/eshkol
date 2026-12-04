@@ -1,0 +1,48 @@
+import Link from "next/link";
+import { prisma } from "@/lib/db";
+import { maps } from "@/lib/editorial/feeds";
+import { bingMetrics } from "@/lib/growth/bing";
+import type {growthPeriod} from "@/lib/growth/period";
+import {defaultGrowthThresholds} from "../../../../../scripts/editorial/growth-alerts";
+import {decideGap,setAlertThreshold} from "./decisions";
+type Gap={band:string;subject:string;level:string;count:number};
+const channels:Record<string,string>={"paid":"קמפיין ממומן","organic-search":"חיפוש אורגני","direct-unattributed":"ישיר או ללא שיוך","ai-referral":"הפניה משירות AI","social":"רשת חברתית","referral":"אתר מפנה"};
+function List({items}:{items:[string,number][]}){
+  return items.length?<ul className="growth-bars">{items.map(([s,n])=><li key={s}><div><span>{channels[s]??s}</span><b>{n.toLocaleString("he-IL")}</b></div></li>)}</ul>:<p className="growth-muted">אין מדידות זמינות בטווח הנבחר.</p>;
+}
+function Box({id,title,children}:{id?:string;title:string;children:React.ReactNode}){return <section id={id} className="growth-panel"><h2>{title}</h2>{children}</section>}
+export async function Insights({period,live,gaps}:{period:ReturnType<typeof growthPeriod>;live:{name:string;count:number}[];gaps:Gap[]}){
+  const where={day:{gte:period.first,lte:period.last}};
+  const [signals,leadingAi,news,states,reports,decisions,bing,alerts]=await Promise.all([
+    prisma.growthSignal.groupBy({by:["kind","bucket"],where:{...where,kind:{not:"navigation"}},_sum:{count:true}}),
+    prisma.growthSignal.groupBy({by:["path"],where:{...where,kind:"entry",bucket:"ai-referral"},_sum:{count:true},orderBy:{_sum:{count:"desc"}},take:10}),
+    prisma.newsSource.groupBy({by:["state"],_count:true}),
+    prisma.editorialOpportunity.groupBy({by:["cluster","state"],where:{state:{in:["RUNNING","REVISE","RETRY","HOLD"]}},_count:true,orderBy:{_count:{key:"desc"}},take:20}),
+    prisma.growthReport.findMany({orderBy:{end:"desc"},take:12}),
+    prisma.editorialOpportunity.findMany({where:{cluster:"growth-decisions"},orderBy:{assessedAt:"desc"},take:30}),
+    bingMetrics(),
+    prisma.growthSignal.groupBy({by:["path"],where:{...where,kind:"preview-error"},_sum:{count:true},orderBy:{_sum:{count:"desc"}},take:10})
+  ]);
+  const [rules,activeAlerts]=await Promise.all([
+    prisma.editorialOpportunity.findMany({where:{cluster:"growth-alert-settings"}}),
+    prisma.editorialOpportunity.findMany({where:{cluster:"growth-alerts",state:"OPEN"},orderBy:{assessedAt:"desc"},take:20})
+  ]);
+  const alertNames:Record<string,string>={"preview-errors":"אירועי כשל תצוגה ביום","ledger-usd":"חיובי עריכה יומיים בדולר","traffic-drop-pct":"ירידת צפיות באחוזים","failed-sources":"מקורות שנכשלו שלוש פעמים"};
+  const tally=(kind:string):[string,number][]=>signals.filter(s=>s.kind===kind).map(s=>[s.bucket,s._sum.count??0] as [string,number]).sort((a,b)=>b[1]-a[1]);
+  const distinctInRange=bing.traffic.filter(r=>r.Date>=period.first&&r.Date<=period.last);
+  const indexEvidence=bing.crawl.filter(r=>r.Date<=period.last).sort((a,b)=>b.Date.localeCompare(a.Date))[0];
+  return <div className="growth-grid">
+    <Box id="live" title="איפה מבקרים עכשיו"><List items={live.map(r=>[r.name,r.count])}/><small>פעילות בחמש הדקות האחרונות בדפים ציבוריים.</small></Box>
+    <Box title="כניסות לפי ערוץ וקמפיין"><List items={tally("entry")}/><h3>קמפיינים מזוהים</h3><List items={tally("campaign")}/><small>החל מהפעלת המדידה ובהסכמה. שמות קמפיינים נשמרים רק מרשימה מאושרת.</small></Box>
+    <Box title="מערכות הפעלה ודפדפנים"><List items={tally("os")}/><h3>דפדפנים</h3><List items={tally("browser")}/></Box>
+    <Box title="שימוש בתצוגות ובאפליקציה"><List items={signals.filter(s=>["installed","preview-open","preview-error","engaged-seconds"].includes(s.kind)).map(s=>[({"installed":"אירועי התקנה מאושרים בדפדפן","preview-open":"פתיחות הגדלה","preview-error":"שגיאות טעינת תמונה","engaged-seconds":"שניות שבהן דפים היו גלויים"} as Record<string,string>)[s.kind],s._sum.count??0])}/></Box>
+    <Box id="bing" title="ביצועי Bing">{bing.status==="available"?<><p>נתונים מ־Bing Webmaster Tools לנכס kitaalef.com. בדיקה אחרונה {bing.at.slice(0,16)} UTC.</p><List items={distinctInRange.filter(r=>typeof r.Clicks==="number").map(r=>[r.Date+" · קליקים",r.Clicks!])}/>{indexEvidence&&<p>מדד InIndex של Bing בתאריך {indexEvidence.Date}: {indexEvidence.InIndex??"לא נמסר"}. שגיאות סריקה: {indexEvidence.CrawlErrors??"לא נמסר"}.</p>}</>:<p>{bing.status==="unconfigured"?"נדרש BING_WEBMASTER_API_KEY של משתמש מורשה לנכס https://kitaalef.com/.":"לא התקבלה תשובה תקינה מ־Bing. בדקו את הרשאת הגישה לנכס."}</p>}</Box>
+    <Box id="ai-discovery" title="הפניות מחיפוש AI"><List items={leadingAi.map(r=>[r.path,r._sum.count??0])}/><p className="growth-muted">נספרת כניסה עם מקור מפנה מזוהה. מידע על הופעה בתשובה של מנוע חיפוש דורש עדות נפרדת.</p></Box>
+    <Box id="research" title="מחקר אתרי חינוך בישראל"><p><a href="https://school.kotar.cet.ac.il/KotarApp/Index/Alphabetical.aspx">כותר ספרי לימוד</a> מאפשר לעבור בין כותרים, נושאים והוצאות. עבור KitaAlef כדאי לבדוק אם מורים מצליחים לעבור ממטרת שיעור לדף תרגול מתאים בחיפוש אחד.</p><p><a href="https://itu.cet.ac.il/אירועים-ורגשות/">בין הצלצולים</a> משלב בכרטיס פעילות שכבת גיל והנחיות למנחה. הזדמנות לבדיקה אצלנו היא קישור מפעילות שיתופית להתאמה למשפחה.</p><small>תצפיות בדפים ציבוריים, 4 בדצמבר 2026. אין מדידת תנועה או נתח שוק של האתרים.</small></Box>
+    <Box id="health" title="בריאות מפות האתר"><Link href="/sitemap.xml">פתיחת האינדקס הראשי</Link><ul>{maps.map(m=><li key={m}><a href={"/sitemaps/"+m+".xml"}>{m}</a></li>)}</ul><Link href="/admin/analytics/search">סטטוס המפות וקריאה אחרונה לפי Google</Link></Box>
+    <Box id="automation" title="המערכת האוטונומית"><h3>מצב תורי העריכה</h3><List items={states.map(r=>[r.cluster+" · "+r.state,r._count])}/><h3>בריאות מקורות החדשות</h3><List items={news.map(r=>[r.state,r._count])}/><Link href="/admin/growth/operations">נתוני תפעול מלאים ב־JSON</Link></Box>
+    <Box title="דוחות יומיים ושבועיים">{reports.length?reports.map(r=><details key={r.key}><summary>{r.period==="weekly"?"שבוע":"יום"} · {r.start.toISOString().slice(0,10)}</summary><p>נאסף {r.collectedAt.toISOString().slice(0,16)} UTC</p><pre dir="ltr" style={{overflow:"auto"}}>{JSON.stringify(r.metrics,null,2)}</pre></details>):<p>הדוח נוצר לאחר סגירת תקופת UTC בסבב העבודה הבא של Render.</p>}</Box>
+    <Box id="tasks" title="החלטות עריכה והתראות"><p>סדר העדיפויות משפיע על בחירת עבודת העריכה הבאה. כל דף עדיין עובר בדיקת התאמת גיל, מקור ופתרונות.</p>{gaps.slice(0,4).map(g=><form className="growth-task" key={g.band+g.subject+g.level} action={decideGap}><p><strong>{g.band} · {g.subject} · {g.level}</strong> · קיימים {g.count} מתוך 10.</p>{Object.entries({band:g.band,subject:g.subject,level:g.level}).map(([k,v])=><input key={k} type="hidden" name={k} value={v}/>)}<button name="state" value="APPROVED">אישור</button> <button name="state" value="PRIORITY">עדיפות גבוהה</button> <button name="state" value="REJECTED">דחייה</button></form>)}{decisions.length>0&&<ul>{decisions.map(d=><li key={d.key}>{d.query} · {d.state}</li>)}</ul>}<h3>עמודים עם שגיאות תצוגה</h3><List items={alerts.map(r=>[r.path,r._sum.count??0])}/></Box>
+    <Box title="ספי התראה">{Object.entries(defaultGrowthThresholds).map(([rule,defaultValue])=>{const config=rules.find(r=>r.query===rule);return <form className="growth-period" key={rule} action={setAlertThreshold}><input type="hidden" name="rule" value={rule}/><label>{alertNames[rule]}<input required name="threshold" type="number" min="1" step="any" defaultValue={config?.reason??defaultValue}/></label><label><input name="enabled" type="checkbox" defaultChecked={config?.state!=="DISABLED"}/>פעילה</label><button>שמירת סף</button></form>})}<h3>התראות שנרשמו</h3>{activeAlerts.length?<ul>{activeAlerts.map(r=><li key={r.key}>{alertNames[r.query]} · {r.assessedAt.toISOString().slice(0,10)} · {r.reason}</li>)}</ul>:<p>לא נרשמה חריגה מהספים.</p>}</Box>
+  </div>;
+}
