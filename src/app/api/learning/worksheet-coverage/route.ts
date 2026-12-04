@@ -1,14 +1,27 @@
 import {
   worksheetEntries,
   worksheetOptions,
+  worksheetSourcesForBand,
 } from "@/lib/learning/worksheet-filters";
+import { allResources } from "@/lib/learning/catalog";
+import { grades } from "@/lib/learning/search";
 export const dynamic = "force-dynamic";
 export function GET() {
-  const entries = worksheetEntries();
+  const lessons = allResources();
+  const entries = worksheetEntries(undefined, lessons);
+  const options = worksheetOptions(entries);
+  const cohorts = [...new Set([...grades, ...options.bands.filter((b) => b.startsWith("גן ") || b === "אקדמיה")])];
+  const eligibleSubjectsByBand = Object.fromEntries(cohorts.map((band) => [
+    band, [...worksheetSourcesForBand(entries, lessons, band).keys()].sort((a,b) => a.localeCompare(b,"he")),
+  ]));
   return Response.json(
     {
       minimum: 10,
-      ...worksheetOptions(entries),
+      ...options,
+      coveragePolicy: "age-matched-source-v1",
+      eligibleSubjectsByBand,
+      eligiblePairCount: Object.values(eligibleSubjectsByBand).reduce((n, values) => n + values.length, 0),
+      note: "Unmapped combinations require curriculum assessment; do not count them as completed or create worksheets for them automatically.",
       worksheets: entries.map(({ slug, band, subjects, levels }) => ({
         slug,
         band,
