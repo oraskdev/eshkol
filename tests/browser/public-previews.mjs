@@ -31,6 +31,10 @@ try {
     const zoom = figure.getByRole("link", { name: /הגדלה/ });
     await zoom.click();
     assert.equal(await page.locator(".print-preview-dialog[open]").count(), 1);
+    const sheet = page.locator(".print-preview-dialog[open] .print-preview-viewport");
+    assert.ok(await sheet.evaluate(el => el.scrollWidth >= 2 * el.clientWidth));
+    await page.getByRole("button", { name: "התאמה לרוחב" }).click();
+    assert.ok(await sheet.evaluate(el => el.scrollWidth <= el.clientWidth + 1));
     await page.keyboard.press("Escape");
     assert.equal(await page.locator("dialog[open]").count(), 0);
     assert.equal(await zoom.evaluate(el => document.activeElement === el), true);

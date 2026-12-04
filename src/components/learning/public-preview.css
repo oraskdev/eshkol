@@ -9,7 +9,15 @@
 .print-preview-toolbar {position:sticky;top:0;background:#f7fbfa;border-bottom:1px solid #b9ccc9;z-index:1}
 .print-preview-toolbar strong {overflow-wrap:anywhere}
 .print-preview-toolbar button {border:1px solid #bdd1cd;border-radius:.6rem;background:#fff;padding:0 .65rem;cursor:pointer}
-.print-preview-dialog img {width:min(100%,840px);margin:.5rem auto}
+.print-preview-dialog {margin:auto;overflow:hidden}
+.print-preview-dialog[open] {display:flex;flex-direction:column}
+.print-preview-toolbar {flex:none;flex-wrap:wrap}
+.print-preview-toolbar strong {flex:1 1 12rem}
+.print-preview-viewport {min-height:0;overflow:auto;overscroll-behavior:contain;direction:rtl}
+.print-preview-viewport img {width:max(100%,840px);max-width:none;margin:0}
+.print-preview-viewport[data-fit="true"] img {width:100%}
+@media(max-width:36rem){.print-preview-toolbar strong{flex-basis:100%}.print-preview-toolbar{gap:.35rem .75rem;justify-content:flex-start}}
+
 .public-sample {position:relative;isolation:isolate}
 .public-sample::after {content:"";position:absolute;inset:0;pointer-events:none;background:url('/icons/lockup.webp') center / min(44%,15rem) auto no-repeat;opacity:.13;z-index:1}
 @media print {.print-preview-dialog,.print-preview figcaption a {display:none}}
