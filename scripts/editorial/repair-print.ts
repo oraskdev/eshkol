@@ -54,7 +54,7 @@ export async function repairEarlierPaper(db: PrismaClient) {
   let audit = await db.editorialOpportunity.findFirst({
     where: {
       cluster: "historical-numerical-review",
-      canonical: { startsWith: "/worksheets/" },
+      source: { startsWith: "/worksheets/" },
       OR: [
         { state: { in: ["HOLD", "REPAIR_PENDING"] } },
         { state: "REPAIRING", assessedAt: { lt: new Date(+now - 900000) } },
@@ -89,14 +89,16 @@ export async function repairEarlierPaper(db: PrismaClient) {
       waiting.find((r) => (counts.get("repair-" + r.key) ?? 0) < 2) ?? null;
     specialist = !!audit;
   }
-  if (!audit?.canonical) return false;
+  if (!audit) return false;
+  const canonical = audit.canonical ?? audit.source;
+  if (!/^\/worksheets\/[a-z0-9-]+$/.test(canonical)) return false;
   const lease = { key: audit.key, state: "REPAIRING", assessedAt: now };
   const claim = await db.editorialOpportunity.updateMany({
     where: { key: audit.key, state: audit.state, assessedAt: audit.assessedAt },
-    data: lease,
+    data: { ...lease, canonical },
   });
   if (!claim.count) return true;
-  const slug = audit.canonical.slice("/worksheets/".length),
+  const slug = canonical.slice("/worksheets/".length),
     key = "repair-" + audit.key;
   try {
     const current = await readPaper(db, slug);

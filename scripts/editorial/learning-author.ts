@@ -118,10 +118,15 @@ export function norm(s: string) {
     .toLowerCase();
 }
 function grams(s: string) {
-  const w = norm(s)
-    .replace(/[^א-תa-z0-9 ]/gi, " ")
-    .split(/\s+/)
-    .filter(Boolean);
+  // Keep multilingual words and mathematical relations. The formatter's short
+  // response instruction belongs to the interface, not the authored exercise.
+  const w =
+    norm(
+      s.replace(
+        /\s*\((?:כתבו מספר|כתבו אות אחת|העתיקו את הביטוי המדויק)\)/g,
+        " ",
+      ),
+    ).match(/[\p{L}\p{M}\p{N}]+|[+−×÷=^<>≤≥*/-]/gu) ?? [];
   return new Set(w.slice(4).map((_, i) => w.slice(i, i + 5).join(" ")));
 }
 export function validateLearningDraft(
@@ -166,19 +171,29 @@ export function validateLearningDraft(
 }
 export function checkOriginalLearningText(texts: string[], prior: string[]) {
   const samples = texts.map(grams);
-  function compare(sample: Set<string>, reference: Set<string>) {
+  function compare(index: number, reference: Set<string>, origin: string) {
+    const sample = samples[index];
     if (sample.size < 5) return;
-    let shared = 0;
-    for (const word of sample) if (reference.has(word)) shared++;
-    if (shared / sample.size > 0.49)
-      throw Error("Prior worksheet or teaching text repeated");
+    const shared: string[] = [];
+    for (const words of sample) if (reference.has(words)) shared.push(words);
+    if (shared.length / sample.size > 0.49)
+      throw Error(
+        "Prior worksheet or teaching text repeated: passage " +
+          (index + 1) +
+          " overlaps " +
+          origin +
+          ". Replace the repeated activity, including its evidence and reasoning. Example overlap: " +
+          shared.slice(0, 2).join(" / "),
+      );
   }
   for (const text of prior) {
     const reference = grams(text);
-    for (const sample of samples) compare(sample, reference);
+    for (let i = 0; i < samples.length; i++)
+      compare(i, reference, "an existing teaching resource");
   }
   for (let i = 0; i < samples.length; i++)
-    for (let j = 0; j < i; j++) compare(samples[i], samples[j]);
+    for (let j = 0; j < i; j++)
+      compare(i, samples[j], "passage " + (j + 1) + " in the same draft");
 }
 export function validateBlindAnswers(
   draft: z.infer<typeof pack>,

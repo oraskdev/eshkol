@@ -1,5 +1,26 @@
 import { findIndicatorSource } from "@/lib/learning/indicator-source";
-export function DataCitation({ slug }: { slug: string }) {
+import { findTextSource } from "@/lib/learning/text-source";
+export function DataCitation({
+  slug,
+  topic,
+}: {
+  slug: string;
+  topic?: string;
+}) {
+  const text = findTextSource(slug, topic);
+  if (text)
+    return (
+      <aside aria-label="מקור הטקסט">
+        <h2>לקריאה במקור</h2>
+        <p>
+          {text.reference}. המובאות מובאות ללא ניקוד מתוך נוסח וסטמינסטר של כתב
+          יד לנינגרד. השאלות והפירושים בדף נכתבו בכיתה אלף.
+        </p>
+        <a href={text.url}>טקסט המקרא במאגר Open Scriptures</a>
+        {" · "}
+        <a href={text.licenseUrl}>פרטי המהדורה ונחלת הכלל</a>
+      </aside>
+    );
   const source = findIndicatorSource(slug);
   if (!source) return null;
   return (

@@ -79,7 +79,10 @@ Promise.all([
   track("catalogue-printables", printCycle),
   track(
     "magazine",
-    async (db) => (await guideCycle(db)) || (await printCycle(db)),
+    async (db) =>
+      (await guideCycle(db)) ||
+      (await repairEarlierPaper(db)) ||
+      (await printCycle(db)),
   ),
   track(
     "learning",

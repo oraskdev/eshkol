@@ -283,3 +283,23 @@ it("prints the same labelled alternatives seen by the blind solver and rejects a
     }),
   ).toThrow("missing");
 });
+
+it("checks Arabic teaching prose for overlap and identifies the passage to rewrite", async () => {
+  const { checkOriginalLearningText } = await import(
+    "../scripts/editorial/learning-author"
+  );
+  const original =
+    "وضعت المعلمة ثلاث بطاقات على الطاولة ثم طلبت من الأطفال ترتيب البطاقات بحسب موقعها من النافذة";
+  expect(() =>
+    checkOriginalLearningText(
+      ["ابحثوا في الخريطة عن موقع المدرسة", original],
+      [original],
+    ),
+  ).toThrow(/passage 2 overlaps/);
+  expect(() =>
+    checkOriginalLearningText(
+      ["قرأ سامر إعلان الرحلة وبحث عن موعد العودة ومكان تجمع المشاركين"],
+      [original],
+    ),
+  ).not.toThrow();
+});

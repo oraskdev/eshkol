@@ -124,7 +124,7 @@ export default async function Page({ params }: Props) {
               " דירוגים"
             : "טרם התקבלו דירוגים"}
         </p>
-        <DataCitation slug={w.slug} />
+        <DataCitation slug={w.slug} topic={w.topic} />
         <ResourceActions
           slug={key}
           title={w.title}
