@@ -1,3 +1,4 @@
+import { classroomGame } from "@/lib/games/catalog-row";
 import { prisma } from "@/lib/db";
 import { ACHIEVEMENTS, earnedAchievementKeys, type ChildStats } from "@/lib/achievements";
 import { clampScore, computeReward, isDifficulty } from "@/lib/games/rewards";
@@ -98,7 +99,7 @@ export async function recordGameSession(input: {
 }): Promise<GameOutcome | null> {
   const def = getGame(input.slug);
   if (!def || !def.playable || !isDifficulty(input.difficulty)) return null;
-  const game = await prisma.game.findUnique({ where: { slug: input.slug } });
+  const game = await classroomGame(def);
   if (!game || !game.isEnabled) return null;
 
   const { score, maxScore } = clampScore(input.score, input.maxScore);

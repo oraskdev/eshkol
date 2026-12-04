@@ -235,6 +235,18 @@ describe("games, missions and rewards", () => {
     expect((await prisma.childProfile.findUniqueOrThrow({ where: { id: children[0].id } })).coins).toBe(40);
   });
 
+  it("initializes a missing classroom game once and preserves an administrator's disable setting", async () => {
+    const { classroomGame } = await import("@/lib/games/catalog-row");
+    const { getGame } = await import("@/lib/games/registry");
+    const game = getGame("memory")!;
+    await prisma.game.deleteMany({ where: { slug: game.slug } });
+    const rows = await Promise.all([classroomGame(game), classroomGame(game)]);
+    expect(rows.every(row => row.isEnabled && row.isPlayable)).toBe(true);
+    expect(await prisma.game.count({ where: { slug: game.slug } })).toBe(1);
+    await prisma.game.update({ where: { slug: game.slug }, data: { isEnabled: false } });
+    expect((await classroomGame(game)).isEnabled).toBe(false);
+  });
+
   it("rejects unknown or disabled games and bad difficulty", async () => {
     const { room, children } = await makeClass();
     const base = { childId: children[0].id, classRoomId: room.id, userId: "u", score: 1, maxScore: 1, durationSec: 1 };
