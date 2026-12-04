@@ -3,7 +3,8 @@ import { prisma } from "@/lib/db";
 import { maps } from "@/lib/editorial/feeds";
 import { bingMetrics } from "@/lib/growth/bing";
 import type {growthPeriod} from "@/lib/growth/period";
-import {decideGap} from "./decisions";
+import {defaultGrowthThresholds} from "../../../../../scripts/editorial/growth-alerts";
+import {decideGap,setAlertThreshold} from "./decisions";
 type Gap={band:string;subject:string;level:string;count:number};
 const channels:Record<string,string>={"paid":"קמפיין ממומן","organic-search":"חיפוש אורגני","direct-unattributed":"ישיר או ללא שיוך","ai-referral":"הפניה משירות AI","social":"רשת חברתית","referral":"אתר מפנה"};
 function List({items}:{items:[string,number][]}){
@@ -22,6 +23,11 @@ export async function Insights({period,live,gaps}:{period:ReturnType<typeof grow
     bingMetrics(),
     prisma.growthSignal.groupBy({by:["path"],where:{...where,kind:"preview-error"},_sum:{count:true},orderBy:{_sum:{count:"desc"}},take:10})
   ]);
+  const [rules,activeAlerts]=await Promise.all([
+    prisma.editorialOpportunity.findMany({where:{cluster:"growth-alert-settings"}}),
+    prisma.editorialOpportunity.findMany({where:{cluster:"growth-alerts",state:"OPEN"},orderBy:{assessedAt:"desc"},take:20})
+  ]);
+  const alertNames:Record<string,string>={"preview-errors":"אירועי כשל תצוגה ביום","ledger-usd":"חיובי עריכה יומיים בדולר","traffic-drop-pct":"ירידת צפיות באחוזים","failed-sources":"מקורות שנכשלו שלוש פעמים"};
   const tally=(kind:string):[string,number][]=>signals.filter(s=>s.kind===kind).map(s=>[s.bucket,s._sum.count??0] as [string,number]).sort((a,b)=>b[1]-a[1]);
   const distinctInRange=bing.traffic.filter(r=>r.Date>=period.first&&r.Date<=period.last);
   const indexEvidence=bing.crawl.filter(r=>r.Date<=period.last).sort((a,b)=>b.Date.localeCompare(a.Date))[0];
@@ -37,5 +43,6 @@ export async function Insights({period,live,gaps}:{period:ReturnType<typeof grow
     <Box id="automation" title="המערכת האוטונומית"><h3>מצב תורי העריכה</h3><List items={states.map(r=>[r.cluster+" · "+r.state,r._count])}/><h3>בריאות מקורות החדשות</h3><List items={news.map(r=>[r.state,r._count])}/><Link href="/admin/growth/operations">נתוני תפעול מלאים ב־JSON</Link></Box>
     <Box title="דוחות יומיים ושבועיים">{reports.length?reports.map(r=><details key={r.key}><summary>{r.period==="weekly"?"שבוע":"יום"} · {r.start.toISOString().slice(0,10)}</summary><p>נאסף {r.collectedAt.toISOString().slice(0,16)} UTC</p><pre dir="ltr" style={{overflow:"auto"}}>{JSON.stringify(r.metrics,null,2)}</pre></details>):<p>הדוח נוצר לאחר סגירת תקופת UTC בסבב העבודה הבא של Render.</p>}</Box>
     <Box id="tasks" title="החלטות עריכה והתראות"><p>סדר העדיפויות משפיע על בחירת עבודת העריכה הבאה. כל דף עדיין עובר בדיקת התאמת גיל, מקור ופתרונות.</p>{gaps.slice(0,4).map(g=><form className="growth-task" key={g.band+g.subject+g.level} action={decideGap}><p><strong>{g.band} · {g.subject} · {g.level}</strong> · קיימים {g.count} מתוך 10.</p>{Object.entries({band:g.band,subject:g.subject,level:g.level}).map(([k,v])=><input key={k} type="hidden" name={k} value={v}/>)}<button name="state" value="APPROVED">אישור</button> <button name="state" value="PRIORITY">עדיפות גבוהה</button> <button name="state" value="REJECTED">דחייה</button></form>)}{decisions.length>0&&<ul>{decisions.map(d=><li key={d.key}>{d.query} · {d.state}</li>)}</ul>}<h3>עמודים עם שגיאות תצוגה</h3><List items={alerts.map(r=>[r.path,r._sum.count??0])}/></Box>
+    <Box title="ספי התראה">{Object.entries(defaultGrowthThresholds).map(([rule,defaultValue])=>{const config=rules.find(r=>r.query===rule);return <form className="growth-period" key={rule} action={setAlertThreshold}><input type="hidden" name="rule" value={rule}/><label>{alertNames[rule]}<input required name="threshold" type="number" min="1" step="any" defaultValue={config?.reason??defaultValue}/></label><label><input name="enabled" type="checkbox" defaultChecked={config?.state!=="DISABLED"}/>פעילה</label><button>שמירת סף</button></form>})}<h3>התראות שנרשמו</h3>{activeAlerts.length?<ul>{activeAlerts.map(r=><li key={r.key}>{alertNames[r.query]} · {r.assessedAt.toISOString().slice(0,10)} · {r.reason}</li>)}</ul>:<p>לא נרשמה חריגה מהספים.</p>}</Box>
   </div>;
 }

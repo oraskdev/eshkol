@@ -9,7 +9,7 @@ export const viewport={themeColor:"#132943"};
 export default async function GrowthLayout({children}:{children:React.ReactNode}){
   const auth=await requireZone("admin"); if(!auth.isSuperAdmin)notFound();
   return <div dir="rtl" className="growth-workspace"><a className="growth-skip" href="#growth-main">דילוג לדוח</a>
-    <aside className="growth-sidebar"><img src="/icons/lockup.webp" width="148" height="43" alt="KitaAlef"/>
+    <aside className="growth-sidebar"><img src="/icons/lockup-light.webp" width="148" height="43" alt="KitaAlef"/>
     <nav aria-label="ניהול ארצי">{Object.entries({
       "סקירת הנהלה":"#overview","תנועה בזמן אמת":"#live","מגמות תנועה":"#trends","מקורות כניסה":"#acquisition","Google SEO":"/admin/analytics/search","Bing SEO":"#bing","חיפוש בבינה מלאכותית":"#ai-discovery","התנהגות באתר":"#behavior","משפך הרשמה":"#growth-funnel","ביצועי תוכן":"#content","דפי עבודה":"#worksheets","כיסוי לימודי":"#growth-coverage","מערכת החדשות":"#news","מחקר מתחרים":"#research","הזדמנויות צמיחה":"#opportunities","בריאות האתר":"#health","עלויות":"#cost","ניהול אוטומציה":"#automation","דוחות וייצוא":"#reports","התראות ומשימות":"#tasks"
     }).map(([name,url])=><Link key={url} href={url.startsWith("#")?"/admin/growth"+url:url}>{name}</Link>)}</nav>

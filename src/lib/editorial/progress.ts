@@ -123,9 +123,9 @@ export async function editorialProgress() {
     orderBy: { updatedAt: "desc" },
   });
   const separate = await prisma.editorialPrintable.findMany({
-    select: { proof: true },
+    select: { slug:true, proof: true },
   });
-  const checkedSeparate = separate.filter((r) => {
+  const checkedSeparateRows = separate.filter((r) => {
     const p = r.proof as {
       pages?: number;
       sha256?: string;
@@ -138,7 +138,8 @@ export async function editorialProgress() {
       p.blindReview &&
       p.solutionReview
     );
-  }).length;
+  });
+  const checkedSeparate=checkedSeparateRows.length;
   const printReceipts = approvedUnits
     .map((row) => {
       const proof = row.proof as {
@@ -176,11 +177,20 @@ export async function editorialProgress() {
   ]).size;
   const games = puzzleIndex.length + 2; // Existing public first-grade activity and graduation quiz.
   const keys: Record<string, {prompt:string;answer:string;why:string}[]> = {...fixedKeys, ...editorialSolutions().answers};
+  const reviewedSheets=new Set([...checkedSeparateRows.map(r=>r.slug),...printReceipts.flatMap(r=>r.checked.map(p=>p.slug))]);
+  const reviewedAnswers=new Map<string,string[]>();
+  for(const name of ["grade-two-arithmetic","grade-three-arithmetic","grade-four-arithmetic","grade-five-arithmetic","grade-six-arithmetic","preschool-maths-56"]){
+    const receipt=JSON.parse(readFileSync("content/completion/"+name+"-verification.json","utf8")) as {worksheets:{url:string;independentResults?:unknown[];independentNumericResults?:unknown[]}[]};
+    for(const row of receipt.worksheets)reviewedAnswers.set(row.url.split("/").pop()!, (row.independentResults??row.independentNumericResults??[]).map(String));
+  }
+  const verifiedPrompts=new Set<string>();
   const prompts = new Set<string>();
   for (const worksheet of allWorksheets()) {
-    for (const task of keys[worksheet.slug] ?? []) {
+    for (const [index,task] of (keys[worksheet.slug] ?? []).entries()) {
       if (task.prompt?.trim() && task.answer?.trim() && task.why?.trim()) {
-        prompts.add(task.prompt.normalize("NFC").replace(/^(בסיס|ביניים|יישום|העמקה) · /, "").replace(/\s+/g," ").trim());
+        const normalized=task.prompt.normalize("NFC").replace(/^(בסיס|ביניים|יישום|העמקה) · /, "").replace(/\s+/g," ").trim();
+        prompts.add(normalized);
+        if(reviewedSheets.has(worksheet.slug)||reviewedAnswers.get(worksheet.slug)?.[index]===task.answer.trim())verifiedPrompts.add(normalized);
       }
     }
   }
@@ -218,6 +228,7 @@ export async function editorialProgress() {
   ]);
   const acceptanceCounts = {
     ...counts,
+    workedExercises:verifiedPrompts.size,
     guides: reviewedGuides.length,
     healthyNewsSources: healthyEducation,
     calendarPages: calendars.length,

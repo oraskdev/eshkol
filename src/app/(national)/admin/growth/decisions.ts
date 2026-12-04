@@ -20,3 +20,12 @@ export async function decideGap(form:FormData){
   await prisma.editorialOpportunity.upsert({where:{key},update:data,create:{key,...data}});
   revalidatePath("/admin/growth");
 }
+const thresholdLimits:Record<string,number>={"preview-errors":500,"ledger-usd":1000,"traffic-drop-pct":100,"failed-sources":200};
+export async function setAlertThreshold(form:FormData){
+  const auth=await requireZone("admin");if(!auth.isSuperAdmin)throw Error("Forbidden");
+  const name=String(form.get("rule")),raw=String(form.get("threshold")),value=Number(raw);
+  if(!Object.hasOwn(thresholdLimits,name)||!raw||!Number.isFinite(value)||value<1||value>thresholdLimits[name])throw Error("Invalid threshold");
+  const data={cluster:"growth-alert-settings",query:name,state:form.get("enabled")==="on"?"ENABLED":"DISABLED",source:"super-admin",reason:String(value),assessedAt:new Date()};
+  await prisma.editorialOpportunity.upsert({where:{key:"growth-rule-"+name},create:{key:"growth-rule-"+name,...data},update:data});
+  revalidatePath("/admin/growth");
+}
