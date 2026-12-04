@@ -18,3 +18,14 @@
 .worksheet-peek {border-top:1px solid #d6e2df}
 .worksheet-peek summary {cursor:pointer;padding:.7rem 1.1rem;font-weight:600;color:#135b5a;background:#edf6f3;min-height:44px}
 .worksheet-peek img {display:block;width:100%;height:auto}
+
+/* Worksheet previews remain readable on narrow phones and in the installed PWA. */
+.worksheet-filter-hint {color:#52637a;font-size:.78rem;font-weight:400;line-height:1.45}
+.worksheet-card-sample {display:block;min-width:0;overflow:hidden;position:relative;isolation:isolate;background:#fff;color:#31445f;border:1px solid #dce4ef;border-radius:8px;padding:.7rem;margin-block:.6rem;line-height:1.55;font-size:.86rem}
+.worksheet-card-sample > span:last-child {display:-webkit-box;-webkit-line-clamp:3;-webkit-box-orient:vertical;overflow:hidden;overflow-wrap:anywhere}
+.worksheet-mini-brand {display:block;font-weight:800;color:#1763db;font-size:.7rem;margin-block-end:.3rem}
+.worksheet-card-sample::before {content:"KitaAlef";position:absolute;opacity:.07;color:#1763db;font-size:2rem;font-weight:800;inset-inline-start:10%;top:35%;transform:rotate(-20deg);z-index:-1;pointer-events:none}
+.worksheet-table-scroll {max-width:100%;overflow-x:auto}
+.worksheet-preview-error {display:grid;justify-items:center;gap:.6rem;padding:1rem;text-align:center;line-height:1.6}
+.worksheet-preview-error button {min-height:44px;padding:.5rem 1rem;border:1px solid #bdd1cd;background:white;border-radius:.6rem;color:#07575b;cursor:pointer;font:inherit}
+@media(max-width:430px){.print-preview figcaption{flex-wrap:wrap;padding:.45rem .75rem}.print-preview-desk{padding:.65rem}.print-preview-toolbar{padding:.6rem;gap:.5rem}.print-preview-toolbar strong{font-size:.9rem}}

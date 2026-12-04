@@ -31,6 +31,7 @@ export async function worksheetPDF(
     size: "A4",
     margin: 48,
     autoFirstPage: false,
+    bufferPages: true,
     info: { Title: r.title, Author: "KitaAlef" },
   });
   const chunks: Buffer[] = [];
@@ -62,8 +63,32 @@ export async function worksheetPDF(
   const source = findIndicatorSource(
     canonicalPath?.replace(/^\/worksheets\//, "") ?? r.slug,
   );
+  const brandedPages = new Set<number>();
+  // PDFKit may create additional pages during text wrapping. Explicit pages
+  // have the full header/footer; stamp any implicit overflow page as well.
+  function finish() {
+    const range = pdf.bufferedPageRange();
+    for (let i = range.start; i < range.start + range.count; i++) {
+      if (brandedPages.has(i)) continue;
+      pdf.switchToPage(i);
+      pdf.font(font);
+      pdf.save().opacity(0.075)
+        .rotate(-28, { origin: [300, 420] })
+        .fillColor("#1763db").fontSize(70)
+        .text("KitaAlef", 126, 365, { lineBreak: false })
+        .restore();
+      pdf.image(path.join(process.cwd(), "public/icons/icon-192.png"), 48, 12, { width: 27 });
+      pdf.image(qr, 515, 804, { width: 28 });
+      pdf.fillColor("#342556").fontSize(9)
+        .text("KitaAlef · kitaalef.com", 48, 809, { lineBreak: false });
+    }
+    pdf.end();
+    return done;
+  }
   function page(label: string) {
     pdf.addPage();
+    const range = pdf.bufferedPageRange();
+    brandedPages.add(range.start + range.count - 1);
     pdf.font(font);
     pdf
       .save()
@@ -147,8 +172,7 @@ export async function worksheetPDF(
   }
   if (studio) {
     studioPrint(pdf, page, studio.slug, studio.theme);
-    pdf.end();
-    return done;
+    return finish();
   }
   if (exercises) {
     page("דף תרגול");
@@ -254,8 +278,7 @@ export async function worksheetPDF(
       });
       answerY = Math.max(answerY + 60, pdf.y + 14);
     });
-    pdf.end();
-    return done;
+    return finish();
   }
   if (article) {
     page(article.channel === "news" ? "מערכת KitaNews" : "מגזין KitaAlef");
@@ -273,8 +296,7 @@ export async function worksheetPDF(
       printText(pdf.fontSize(13), line, 48, y, { width: 495, align: "right" });
       y += height + 12;
     }
-    pdf.end();
-    return done;
+    return finish();
   }
   page("דף עבודה · " + r.band);
   if (r.slug === "school-year") {
@@ -381,6 +403,5 @@ export async function worksheetPDF(
     415,
     { width: 494, align: "right" },
   );
-  pdf.end();
-  return done;
+  return finish();
 }

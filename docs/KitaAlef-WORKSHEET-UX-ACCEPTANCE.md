@@ -1,0 +1,10 @@
+# Worksheet UX and curriculum correction — integrated with latest preview implementation
+
+This change supersedes PR #69. It preserves the newer public first-page PDF raster preview, protected originals, current content batches and existing canonical URLs.
+
+- Age-dependent subjects and age-matched generation targets, not the Cartesian product of every subject and age. Unsupported pairs need curriculum assessment; they are not completed targets.
+- Coverage API exposes the eligible denominator and per-level coverage summary alongside existing catalogue fields.
+- Every worksheet card contains a short branded sample and retains an expandable preview of the actual first page. Each detail retains the real first-page preview, enlarged viewing and crawlable text. Add graceful retry and mobile overflow fixes.
+- PDF renderer retains existing branding on normal pages and stamps any implicit overflow page. No private records, protected original files or answer keys are exposed by this patch.
+
+Before production: rebase/merge without losing the ongoing content batches. Run the full tests, typecheck, build and existing public-preview browser tests; verify 320/390/430/768/1440 widths, RTL, tap targets, preview error/retry, keyboard access, signed PDF downloads, anonymous denial and cross-account denial. Inspect rendered PDFs and their answer/overflow pages for logo, watermark, domain, QR, no clipping and readable black-and-white printing. Validate the new eligibility counts and update docs/KitaAlef-SEO-FULL.md and the hourly worksheet continuation instructions; retain old coverage reports only as historical snapshots. Validate all fourteen sitemaps, preserve existing privacy and auth boundaries, and deploy using the normal tested release process. Do not mark this work live before deployment evidence exists.
