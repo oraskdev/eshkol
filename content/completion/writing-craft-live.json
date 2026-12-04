@@ -1,0 +1,240 @@
+{
+  "release": "d2f5227f997694364d704142efa15e580c6363e8",
+  "checkedAt": "2026-12-04T11:20:52.024092+00:00",
+  "publicUrls": [
+    {
+      "url": "https://kitaalef.com/learn/grade-three-story-with-a-choice",
+      "title": "כתיבה יצירתית לכיתה ג׳: כשהגיבור צריך לבחור",
+      "http": 200,
+      "selfCanonical": true,
+      "category": "learning",
+      "primary": "https://ies.ed.gov/ncee/wwc/PracticeGuide/17",
+      "unauthenticatedDownloadStatus": null
+    },
+    {
+      "url": "https://kitaalef.com/learn/grade-four-summary-without-inventing",
+      "title": "סיכום טקסט לכיתה ד׳: מה השתנה ולמה?",
+      "http": 200,
+      "selfCanonical": true,
+      "category": "learning",
+      "primary": "https://owl.purdue.edu/owl/research_and_citation/using_research/quoting_paraphrasing_and_summarizing/index.html",
+      "unauthenticatedDownloadStatus": null
+    },
+    {
+      "url": "https://kitaalef.com/learn/grade-four-claim-supported-by-reason",
+      "title": "כתיבת טיעון לכיתה ד׳: ממליצים על שינוי ומבססים אותו",
+      "http": 200,
+      "selfCanonical": true,
+      "category": "learning",
+      "primary": "https://owl.purdue.edu/owl/general_writing/academic_writing/essay_writing/argumentative_essays.html",
+      "unauthenticatedDownloadStatus": null
+    },
+    {
+      "url": "https://kitaalef.com/worksheets/story-choice-train-platform",
+      "title": "רציף צעצועים: בוחרים פעולה שמשנה את הסוף",
+      "http": 200,
+      "selfCanonical": true,
+      "category": "worksheets",
+      "primary": "https://ies.ed.gov/ncee/wwc/PracticeGuide/17",
+      "unauthenticatedDownloadStatus": 401
+    },
+    {
+      "url": "https://kitaalef.com/worksheets/missing-sound-story-clue",
+      "title": "מתי מוסיפים רמז? עורכים תעלומה בת שלוש שורות",
+      "http": 200,
+      "selfCanonical": true,
+      "category": "worksheets",
+      "primary": "https://ies.ed.gov/ncee/wwc/PracticeGuide/17",
+      "unauthenticatedDownloadStatus": 401
+    },
+    {
+      "url": "https://kitaalef.com/worksheets/two-narrators-one-scratch",
+      "title": "אותו שבר קטן, שני מספרים שונים",
+      "http": 200,
+      "selfCanonical": true,
+      "category": "worksheets",
+      "primary": "https://ies.ed.gov/ncee/wwc/PracticeGuide/17",
+      "unauthenticatedDownloadStatus": 401
+    },
+    {
+      "url": "https://kitaalef.com/worksheets/summary-rainy-route",
+      "title": "מסכמים שינוי מסלול בלי להמציא מועד סיום",
+      "http": 200,
+      "selfCanonical": true,
+      "category": "worksheets",
+      "primary": "https://owl.purdue.edu/owl/research_and_citation/using_research/quoting_paraphrasing_and_summarizing/index.html",
+      "unauthenticatedDownloadStatus": 401
+    },
+    {
+      "url": "https://kitaalef.com/worksheets/summary-shelf-two-versions",
+      "title": "אותו אוסף, סדר חדש: מאתרים הגזמה בסיכום",
+      "http": 200,
+      "selfCanonical": true,
+      "category": "worksheets",
+      "primary": "https://owl.purdue.edu/owl/research_and_citation/using_research/quoting_paraphrasing_and_summarizing/index.html",
+      "unauthenticatedDownloadStatus": 401
+    },
+    {
+      "url": "https://kitaalef.com/worksheets/summary-shared-and-specific",
+      "title": "שתי פינות יצירה: סיכום שמכבד את שתי הקבוצות",
+      "http": 200,
+      "selfCanonical": true,
+      "category": "worksheets",
+      "primary": "https://owl.purdue.edu/owl/research_and_citation/using_research/quoting_paraphrasing_and_summarizing/index.html",
+      "unauthenticatedDownloadStatus": 401
+    },
+    {
+      "url": "https://kitaalef.com/worksheets/claim-boardgame-turn",
+      "title": "משכנעים להוסיף כרטיס תור: סיבה או חזרה על הבקשה?",
+      "http": 200,
+      "selfCanonical": true,
+      "category": "worksheets",
+      "primary": "https://owl.purdue.edu/owl/general_writing/academic_writing/essay_writing/argumentative_essays.html",
+      "unauthenticatedDownloadStatus": 401
+    },
+    {
+      "url": "https://kitaalef.com/worksheets/argument-about-noisy-rehearsal",
+      "title": "מגיבים להתנגדות על רעש בזמן חזרה",
+      "http": 200,
+      "selfCanonical": true,
+      "category": "worksheets",
+      "primary": "https://owl.purdue.edu/owl/general_writing/academic_writing/essay_writing/argumentative_essays.html",
+      "unauthenticatedDownloadStatus": 401
+    },
+    {
+      "url": "https://kitaalef.com/worksheets/argument-evidence-three-ballots",
+      "title": "שלושה פתקים ובקשה אחת: מה אפשר לטעון ביושר?",
+      "http": 200,
+      "selfCanonical": true,
+      "category": "worksheets",
+      "primary": "https://owl.purdue.edu/owl/general_writing/academic_writing/essay_writing/argumentative_essays.html",
+      "unauthenticatedDownloadStatus": 401
+    }
+  ],
+  "releaseSwitchPollFailures": {
+    "502": 6
+  },
+  "baselineAcceptance": {
+    "guides": 500,
+    "lessons": 415,
+    "worksheets": 741,
+    "games": 31,
+    "toolsAndGames": 101,
+    "calendarPages": 100,
+    "institutions": 56,
+    "healthyNewsSources": 114,
+    "publicPagesExcludingNews": 1876,
+    "reviewedIntents": 824,
+    "reviewedPhrases": 4739
+  },
+  "observedAcceptance": {
+    "guides": 500,
+    "lessons": 418,
+    "worksheets": 750,
+    "toolsAndGames": 101,
+    "games": 31,
+    "calendarPages": 100,
+    "institutions": 56,
+    "healthyNewsSources": 114,
+    "publicPagesExcludingNews": 1888,
+    "reviewedIntents": 824,
+    "reviewedPhrases": 4739
+  },
+  "submissionIndex": "https://kitaalef.com/sitemap.xml",
+  "sourceAndPdfReceipts": [
+    "writing-craft-editorial.json",
+    "writing-craft-print.json"
+  ],
+  "verifiedAt": "2026-12-04T11:24:04.666296+00:00",
+  "remaining": {
+    "guides": 0,
+    "lessons": 82,
+    "worksheets": 250,
+    "toolsAndGames": 0,
+    "games": 0,
+    "calendarPages": 0,
+    "institutions": 0,
+    "healthyNewsSources": 0,
+    "publicPagesExcludingNews": 312,
+    "reviewedIntents": 0,
+    "reviewedPhrases": 0
+  },
+  "targets": {
+    "guides": 500,
+    "lessons": 500,
+    "worksheets": 1000,
+    "toolsAndGames": 100,
+    "games": 30,
+    "calendarPages": 100,
+    "institutions": 40,
+    "healthyNewsSources": 100,
+    "publicPagesExcludingNews": 2200,
+    "reviewedIntents": 824,
+    "reviewedPhrases": 4739
+  },
+  "checks": {
+    "build": "passed",
+    "tsc": "passed",
+    "unitTests": 266,
+    "unitFiles": 18,
+    "allAnswerKeys": 27,
+    "authenticatedPrintIntegration": {
+      "worksheetPDFs": 9,
+      "studioPDFs": 6,
+      "verifiedPageFootersAndQRs": 30,
+      "crossAccountAndUnsignedRequests": "403"
+    },
+    "browserRegression": [
+      "Desktop, public SEO, all action guards, PDFs and classroom isolation passed.",
+      "Mobile email login, Google success and cancellation with selected rating, scroll, URL and consented conversion passed.",
+      "Standalone app window: anonymous browsing, dismissal, email resume, print continuation, session, service worker and offline fallback passed."
+    ],
+    "xmlSchemaDocuments": 15,
+    "sitemapCategoryCounts": {
+      "https://kitaalef.com/sitemaps/site.xml": 23,
+      "https://kitaalef.com/sitemaps/learning.xml": 419,
+      "https://kitaalef.com/sitemaps/worksheets.xml": 751,
+      "https://kitaalef.com/sitemaps/kindergarten.xml": 1,
+      "https://kitaalef.com/sitemaps/teachers.xml": 7,
+      "https://kitaalef.com/sitemaps/parents.xml": 1,
+      "https://kitaalef.com/sitemaps/students.xml": 1,
+      "https://kitaalef.com/sitemaps/exams.xml": 2,
+      "https://kitaalef.com/sitemaps/games.xml": 32,
+      "https://kitaalef.com/sitemaps/tools.xml": 72,
+      "https://kitaalef.com/sitemaps/calendar.xml": 101,
+      "https://kitaalef.com/sitemaps/magazine.xml": 501,
+      "https://kitaalef.com/sitemaps/news.xml": 2,
+      "https://kitaalef.com/sitemaps/recent-news.xml": 2
+    },
+    "allPublicCanonicalsFetched": 1913,
+    "sitemapUniqueUrls": 1913,
+    "siteCrawl": {
+      "duplicateTitles": 0,
+      "duplicateBodies": 0,
+      "blocked": 0,
+      "unreachableFromHome": 0
+    },
+    "printVisualSample": "The ballot model answer page was rasterized and inspected for legible Hebrew numerals, item separation and attribution. The nine final signed originals contain the writing tasks on the paper itself."
+  },
+  "operational": {
+    "renderDeployId": "dep-dc9a31m7bikc73f3so1g",
+    "newsCycleAtCheck": "2026-12-04T11:20:41.368Z",
+    "editorialBilledUsd": 10.075326,
+    "unsettledEditorialReserveUsd": 0.381166,
+    "editorialProviderRequestDelta": 0,
+    "meteredRequestsForThisManuallyWrittenBatch": 0,
+    "currentUtcDayLedger": {
+      "utcDate": "2026-12-04",
+      "billed": 7.745735,
+      "unsettledReserve": 0.251914,
+      "availableAfterReservations": 0.002351,
+      "resetsAt": "2026-12-05T00:00:00.000Z"
+    },
+    "ceilingsUsd": {
+      "campaign": 35,
+      "daily": 8
+    },
+    "automationId": "Automation_e58f29f628588191a7618304ed85e1d5",
+    "continuation": "active"
+  }
+}

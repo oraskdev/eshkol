@@ -1,6 +1,5 @@
 {
-  "at": "2026-12-04T05:52:24.570Z",
-  "release": "8e0172c584755414b085bad55b11710b069f03f1",
+  "release": "d2f5227f997694364d704142efa15e580c6363e8",
   "manifestId": "https://kitaalef.com/",
   "registration": {
     "badgeCount": 0,
@@ -25,5 +24,6 @@
       "width": 500,
       "standalone": true
     }
-  ]
+  ],
+  "at": "2026-12-04T11:24:04.666296+00:00"
 }

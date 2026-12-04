@@ -49,18 +49,18 @@
     "dailyCapUsd": 8,
     "basis": "Separate editorial reservations, metered input/output and unconfirmed obligations are reported at receipt time."
   },
-  "asOf": "2026-12-04T11:14:52.656669+00:00",
-  "release": "6ea00c1f68284b99f85ceeba6339ecbfff635147",
+  "asOf": "2026-12-04T11:24:04.666296+00:00",
+  "release": "d2f5227f997694364d704142efa15e580c6363e8",
   "verifiedRemaining": {
     "guides": 0,
-    "lessons": 85,
-    "worksheets": 259,
+    "lessons": 82,
+    "worksheets": 250,
     "toolsAndGames": 0,
     "games": 0,
     "calendarPages": 0,
     "institutions": 0,
     "healthyNewsSources": 0,
-    "publicPagesExcludingNews": 324,
+    "publicPagesExcludingNews": 312,
     "reviewedIntents": 0,
     "reviewedPhrases": 0
   },
@@ -68,31 +68,29 @@
     "priority": "Independent standalone worksheet writing and checked answers, then original lessons",
     "selection": "Select three unrelated teaching decisions from the outstanding curriculum. Compare canonical previews and all corresponding worksheet siblings, including remote work. Prefer an underserved age and subject. Include useful printable instructions, original cases, independently solve every answer, render real PDFs, check protected delivery and verify live URL membership.",
     "research": [
-      "Grade-specific original fiction, source-constrained summaries and practical argumentation for three underserved writing intents"
+      "Concrete kindergarten and early primary activities using locally printable materials",
+      "Review nearby topic and age variants before claiming an additional canonical"
     ],
     "previouslyHeld": "Israeli notices from Shenkar and Al-Qasemi remain subject to renewed publisher-side evidence. Do not override the rights, feed, date or personal-data checks.",
     "paid": "The daily window resets at 2026-12-05T00:00:00.000Z. Keep the $8 daily and $35 campaign ceilings.",
     "proposedObjectives": [
       {
-        "proposedLesson": "grade-three-story-with-a-choice",
-        "candidateIntent": "KW0084",
-        "decision": "Write fiction where the protagonist makes a consequential decision. Separate open writing from closed feedback."
+        "proposedLesson": "shadow-puppet-sequence",
+        "decision": "Kindergarten narrative sequencing using silhouette props: prepare original printable cutouts, retelling with and without an intermediate action, and teacher observation prompts. Check for overlap with existing light and theatre lessons."
       },
       {
-        "proposedLesson": "grade-four-summary-without-inventing",
-        "candidateIntent": "KW0109",
-        "decision": "Summarize a new local text, keeping its actual causal claims and uncertainty."
+        "proposedLesson": "kindergarten-clap-syllable-sorting",
+        "decision": "Research the actual Hebrew readings before sorting names by syllable. Print illustrated tiles with unambiguous names and a teacher key; verify with a primary Hebrew reference."
       },
       {
-        "proposedLesson": "grade-four-claim-supported-by-reason",
-        "candidateIntent": "KW0113",
-        "decision": "Support a recommendation, engage an objection and respect the limits of actual evidence."
+        "proposedLesson": "reciprocal-reading-question-evidence",
+        "decision": "Contrast a literal question, an inference supported by two lines, and a question the source cannot answer, using new texts written for the intended grade. Compare existing reading-evidence pages to avoid duplicate destinations."
       }
     ],
     "previousReleasedEvidence": [
-      "content/completion/reading-science-live.json",
-      "content/completion/reading-science-print.json",
-      "content/completion/reading-science-editorial.json"
+      "content/completion/writing-craft-live.json",
+      "content/completion/writing-craft-print.json",
+      "content/completion/writing-craft-editorial.json"
     ]
   }
 }

@@ -1,31 +1,31 @@
 {
-  "asOf": "2026-12-04T11:14:52.656669+00:00",
-  "release": "6ea00c1f68284b99f85ceeba6339ecbfff635147",
-  "newsCycle": "2026-12-04T11:11:58.446Z",
+  "asOf": "2026-12-04T11:24:04.666296+00:00",
+  "release": "d2f5227f997694364d704142efa15e580c6363e8",
+  "newsCycle": "2026-12-04T11:20:41.368Z",
   "sourceCount": 114,
   "catalogue": {
     "guides": 500,
-    "lessons": 415,
-    "worksheets": 741,
+    "lessons": 418,
+    "worksheets": 750,
     "toolsAndGames": 101,
     "games": 31,
     "calendarPages": 100,
     "institutions": 56,
     "healthyNewsSources": 114,
-    "publicPagesExcludingNews": 1876,
+    "publicPagesExcludingNews": 1888,
     "reviewedIntents": 824,
     "reviewedPhrases": 4739
   },
   "remaining": {
     "guides": 0,
-    "lessons": 85,
-    "worksheets": 259,
+    "lessons": 82,
+    "worksheets": 250,
     "toolsAndGames": 0,
     "games": 0,
     "calendarPages": 0,
     "institutions": 0,
     "healthyNewsSources": 0,
-    "publicPagesExcludingNews": 324,
+    "publicPagesExcludingNews": 312,
     "reviewedIntents": 0,
     "reviewedPhrases": 0
   },
@@ -71,7 +71,8 @@
     "content/completion/teacher-news-production.json",
     "content/completion/learning-home-release.json",
     "content/completion/language-music-live.json",
-    "content/completion/reading-science-live.json"
+    "content/completion/reading-science-live.json",
+    "content/completion/writing-craft-live.json"
   ],
   "editorialMeteredUsd": 10.075326,
   "unsettledReservationsUsd": 0.381166,
@@ -87,10 +88,10 @@
     "resetsAt": "2026-12-05T00:00:00.000Z"
   },
   "sincePreviousObserved": {
-    "previousAsOf": "2026-12-04T10:49:53.492Z",
-    "lessons": 14,
-    "worksheets": 43,
-    "qualifyingPublicPages": 57
+    "previousAsOf": "2026-12-04T11:12:11.032Z",
+    "lessons": 3,
+    "worksheets": 9,
+    "qualifyingPublicPages": 12
   },
   "next": "The authorized Render worker resumes paid acquisition under the same UTC/campaign ceilings. For an included editorial run, reconcile each canonical and the remote refs first. Prioritize distinct new worksheets with independently solved answers and cite primary sources. Count releases only after live HTTP and concrete PDF evidence.",
   "supervisedWorker": "Render service srv-dc66j0tg1s2s73fa8hf0",
