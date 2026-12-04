@@ -280,3 +280,62 @@ it("requires the separate institution's structured and visible conference dates 
     checkAgenda(a, document.replace("EventScheduled", "EventCancelled")),
   ).toBe(false);
 });
+
+it("checks the government publisher's displayed and catalogued publication day without treating comment dates as the edition date", async () => {
+  const { libraryPublicationDay, noticeVersion } = await import(
+    "../scripts/editorial/education-news"
+  );
+  const { default: notices } = await import(
+    "../content/news/education-notices.json"
+  );
+  const n = notices.find((x) => x.source === "press-blogs-loc-gov")!;
+  const { createHash } = await import("node:crypto");
+  const checked = {
+    ...n,
+    markers: ["A map workshop"],
+    verifiedParagraphHashes: [
+      createHash("sha256").update("A map workshop").digest("hex"),
+    ],
+  };
+  const day = n.announcedAt.slice(0, 10);
+  const fields =
+    '<meta name="dc.date" content="' +
+    day +
+    '"><div class="entry-meta"><p><time datetime="' +
+    day +
+    '">Public date</time></p></div>';
+  const page =
+    '<link rel="canonical" href="' +
+    n.url +
+    '"><article><h1>' +
+    n.sourceTitle +
+    "</h1>" +
+    fields +
+    '<p>A map workshop</p><footer><time datetime="2027-01-01">comment</time></footer></article>';
+  expect(libraryPublicationDay(fields, n.announcedAt)).toBe(true);
+  expect(noticeVersion(checked, page)).toMatch(/^[a-f0-9]{64}$/);
+  expect(
+    noticeVersion(
+      checked,
+      page.replace('datetime="' + day, 'datetime="2037-05-05'),
+    ),
+  ).toBeNull();
+  expect(
+    noticeVersion(checked, page.replace('name="dc.date"', 'name="modified"')),
+  ).toBeNull();
+  expect(
+    noticeVersion(
+      checked,
+      page.replace(
+        "<article>",
+        '<meta property="article:published_time" content="2037-05-05"><article>',
+      ),
+    ),
+  ).toBeNull();
+  expect(
+    noticeVersion(
+      checked,
+      page.replace("</article>", "<p>The module is withdrawn</p></article>"),
+    ),
+  ).toBeNull();
+});

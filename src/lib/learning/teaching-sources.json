@@ -40,5 +40,65 @@
     "url": "https://www.cbs.gov.il/he/publications/DocLib/2025/yarhon0525/intro_h.pdf#page=20",
     "checkedAt": "2026-12-04",
     "sourceSha256": "b9ca56ef2593f87ece09b081398798c3a8ea8559f1e4401f044bac8140a2e3c1"
+  },
+  {
+    "lesson": "division-question-units",
+    "sheets": [
+      "envelopes-before-counting",
+      "division-check-with-units",
+      "missing-divisor-label"
+    ],
+    "issuer": "מרכז המורים הארצי למתמטיקה בחינוך היסודי, אוניברסיטת חיפה",
+    "title": "טיפול בתלמידים המתקשים במתמטיקה בבית הספר היסודי, בעריכת ברכה סגליס, עמ׳ 63",
+    "scope": "החוברת מבחינה בין חילוק לקבוצות שוות נתונות לבין מציאת מספר הקבוצות על פי גודל הקבוצה. ערכות הכיתה והתרגילים נכתבו במיוחד לשיעור.",
+    "printLabel": "University of Haifa: Elementary Mathematics Teacher Centre, p. 63",
+    "url": "https://ymath.haifa.ac.il/images/stories/hitpathut/ldbooklet_compressed.pdf#page=63",
+    "checkedAt": "2026-12-04",
+    "sourceSha256": "d58a8b234f284756dd96113bb1a2e43e3e2b1de5edff2984df9649a32cc095d1"
+  },
+  {
+    "lesson": "hundred-grid-changing-unit",
+    "sheets": [
+      "same-ink-new-border",
+      "restore-grid-caption",
+      "grid-pair-sum"
+    ],
+    "issuer": "מרכז המורים הארצי למתמטיקה בחינוך היסודי, אוניברסיטת חיפה",
+    "title": "טיפול בתלמידים המתקשים במתמטיקה בבית הספר היסודי, עמ׳ 64–65",
+    "scope": "בפרק על השבר העשרוני מוצגים אמצעי המחשה של ערך המקום. תרגיל החלפת היחידה והמספרים בפסיפס הם דוגמאות מקוריות.",
+    "printLabel": "University of Haifa: Elementary Mathematics Teacher Centre, pp. 64-65",
+    "url": "https://ymath.haifa.ac.il/images/stories/hitpathut/ldbooklet_compressed.pdf#page=64",
+    "checkedAt": "2026-12-04",
+    "sourceSha256": "d58a8b234f284756dd96113bb1a2e43e3e2b1de5edff2984df9649a32cc095d1"
+  },
+  {
+    "lesson": "offset-ruler-length",
+    "sheets": [
+      "ruler-record-repair",
+      "ruler-slide-prediction",
+      "ruler-small-ticks"
+    ],
+    "issuer": "המכון הלאומי האמריקאי לתקנים ולטכנולוגיה (NIST)",
+    "title": "יחידות אורך ומדידה בסרגל מטרי",
+    "scope": "דף המקור מסביר את יחידת המטר ומפנה לאמצעים ללימוד מדידה בסרגל מטרי. כל רצועות הנייר במחברת המדידה הן דוגמאות שנבנו לתרגיל.",
+    "printLabel": "NIST, Office of Weights and Measures: SI Units - Length",
+    "url": "https://www.nist.gov/pml/owm/si-units-length",
+    "checkedAt": "2026-12-04",
+    "sourceSha256": "972b84e7d4ea30b22bb5409405f14433193f4d73acfe3c961e80605e42672811"
+  },
+  {
+    "lesson": "square-unit-rescale",
+    "sheets": [
+      "tile-order-unit-audit",
+      "equal-area-different-edges",
+      "missing-shelf-width"
+    ],
+    "issuer": "המכון הלאומי האמריקאי לתקנים ולטכנולוגיה (NIST)",
+    "title": "יחידות שטח וכיסוי ביחידות ריבועיות",
+    "scope": "דף המקור מגדיר שטח ואת המטר הרבוע כיחידת שטח. ההזמנה, הפסיפס ומידות היריעות הם מצבים מדומים לחישוב.",
+    "printLabel": "NIST, Office of Weights and Measures: SI Units - Area",
+    "url": "https://www.nist.gov/pml/owm/metric-si/si-units-area",
+    "checkedAt": "2026-12-04",
+    "sourceSha256": "fb39276112fba7d967692e7522aec4e5726a7eea39560c6ff0b433e75ea18968"
   }
 ]

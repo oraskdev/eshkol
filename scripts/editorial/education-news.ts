@@ -10,6 +10,30 @@ const digest = (s: string) => createHash("sha256").update(s).digest("hex");
 export const educationSource = (key: string) =>
   notices.some((n) => "notice-" + n.source === key);
 type Notice = (typeof notices)[number];
+function noticeFeed(key: string) {
+  return registry.find(
+    (r) =>
+      r.key === key && (r.locality === "IL" || r.key === "press-blogs-loc-gov"),
+  );
+}
+// The Library gives the publication day in two independent fields on the
+// primary page. Its official RSS entry separately supplies the exact instant.
+export function libraryPublicationDay(raw: string, issued: string) {
+  const day = new Date(issued).toISOString().slice(0, 10);
+  const meta = raw
+    .match(/<meta\b[^>]+>/gi)
+    ?.find((t) => attribute(t, "name") === "dc.date");
+  const entry = raw.match(
+    /<div\b[^>]*class=["']entry-meta["'][^>]*>([^]*?)<\/div>/i,
+  )?.[1];
+  const dates = entry?.match(/<time\b[^>]+>/gi);
+  return (
+    !!meta &&
+    attribute(meta, "content") === day &&
+    dates?.length === 1 &&
+    attribute(dates[0], "datetime") === day
+  );
+}
 export const plain = (s: string) =>
   s
     .replace(
@@ -113,9 +137,13 @@ export function noticeVersion(
   )
     return hold("canonical mismatch");
   if (
-    !published ||
-    Date.parse(attribute(published, "content") ?? "") !==
-      Date.parse(n.announcedAt)
+    published
+      ? Date.parse(attribute(published, "content") ?? "") !==
+        Date.parse(n.announcedAt)
+      : !(
+          n.source === "press-blogs-loc-gov" &&
+          libraryPublicationDay(raw, n.announcedAt)
+        )
   )
     return hold("published timestamp mismatch");
   if (
@@ -142,7 +170,7 @@ function verifyNoticeBody(
     if (!hashes.has(hash))
       return hold("verified paragraph " + (i + 1) + " changed");
   if (
-    /התערוכה (?:בוטלה|נדחתה)|אירוע הפתיחה (?:בוטל|נדחה)|הגלריה סגורה|האירוע מבוטל/.test(
+    /התערוכה (?:בוטלה|נדחתה)|אירוע הפתיחה (?:בוטל|נדחה)|הגלריה סגורה|האירוע מבוטל|module (?:has been|is) (?:withdrawn|removed|unavailable)|no longer (?:available|offered)/i.test(
       plain(main),
     )
   )
@@ -217,9 +245,7 @@ export async function permittedPage(url: string) {
 export async function checkNotice(url: string) {
   const notice = notices.find((n) => n.url === url);
   if (!notice) return null;
-  const feed = registry.find(
-    (r) => r.key === notice.source && r.locality === "IL",
-  );
+  const feed = noticeFeed(notice.source);
   if (!feed || new URL(feed.url).origin !== new URL(url).origin) return null;
   const raw = await permittedPage(url);
   if (!raw) {
@@ -252,7 +278,7 @@ export async function checkNotice(url: string) {
         urlIdentity(attribute(canonical, "href")) !==
           urlIdentity(notice.url)) ||
       (title && plain(title) !== notice.sourceTitle) ||
-      /התערוכה (?:בוטלה|נדחתה)|אירוע הפתיחה (?:בוטל|נדחה)|הגלריה סגורה|האירוע מבוטל/.test(
+      /התערוכה (?:בוטלה|נדחתה)|אירוע הפתיחה (?:בוטל|נדחה)|הגלריה סגורה|האירוע מבוטל|module (?:has been|is) (?:withdrawn|removed|unavailable)|no longer (?:available|offered)/i.test(
         plain(raw),
       )
     )
@@ -292,9 +318,7 @@ export async function publishEducationNotices(
         })
       )
         continue;
-      const feed = registry.find(
-        (r) => r.key === n.source && r.locality === "IL",
-      );
+      const feed = noticeFeed(n.source);
       if (!feed || new URL(feed.url).origin !== new URL(n.url).origin) continue;
       const version = await checkNotice(n.url);
       if (!version) {
