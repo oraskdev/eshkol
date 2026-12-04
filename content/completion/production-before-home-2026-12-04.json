@@ -1,0 +1,148 @@
+{
+  "time": "2026-12-04T04:44:06.971Z",
+  "productionRelease": "65f14e4de9653512e958c9b935a699ed0c0a7a11",
+  "pullRequests": [
+    44,
+    45,
+    46
+  ],
+  "automationStatus": "active",
+  "counts": {
+    "guides": 500,
+    "lessons": 384,
+    "worksheets": 642,
+    "games": 31,
+    "toolsAndGames": 101,
+    "calendarPages": 100,
+    "institutions": 56,
+    "healthyNewsSources": 113,
+    "publicPagesExcludingNews": 1746,
+    "reviewedIntents": 824,
+    "reviewedPhrases": 4739
+  },
+  "remaining": {
+    "guides": 0,
+    "lessons": 116,
+    "worksheets": 358,
+    "toolsAndGames": 0,
+    "games": 0,
+    "calendarPages": 0,
+    "institutions": 0,
+    "healthyNewsSources": 0,
+    "publicPagesExcludingNews": 454,
+    "reviewedIntents": 0,
+    "reviewedPhrases": 0
+  },
+  "indexedBySearchEngines": "unverified",
+  "sitemap": {
+    "index": "https://kitaalef.com/sitemap.xml",
+    "categories": {
+      "https://kitaalef.com/sitemaps/site.xml": 23,
+      "https://kitaalef.com/sitemaps/learning.xml": 385,
+      "https://kitaalef.com/sitemaps/worksheets.xml": 643,
+      "https://kitaalef.com/sitemaps/kindergarten.xml": 1,
+      "https://kitaalef.com/sitemaps/teachers.xml": 7,
+      "https://kitaalef.com/sitemaps/parents.xml": 1,
+      "https://kitaalef.com/sitemaps/students.xml": 1,
+      "https://kitaalef.com/sitemaps/exams.xml": 2,
+      "https://kitaalef.com/sitemaps/games.xml": 32,
+      "https://kitaalef.com/sitemaps/tools.xml": 72,
+      "https://kitaalef.com/sitemaps/calendar.xml": 101,
+      "https://kitaalef.com/sitemaps/magazine.xml": 501,
+      "https://kitaalef.com/sitemaps/news.xml": 2,
+      "https://kitaalef.com/sitemaps/recent-news.xml": 2
+    },
+    "uniqueCanonicals": 1771,
+    "listings": 1773,
+    "doubleListed": {
+      "/news/library-of-congress-primary-source-module": [
+        "/sitemaps/news.xml",
+        "/sitemaps/recent-news.xml"
+      ],
+      "/news/skywatch-2026-12-13": [
+        "/sitemaps/news.xml",
+        "/sitemaps/recent-news.xml"
+      ]
+    },
+    "schemaValidated": 15,
+    "reachableFromHome": true,
+    "blockedByRobots": [],
+    "duplicateTitles": [],
+    "duplicatesByDescription": [],
+    "exactDuplicateBodies": [],
+    "similarVisibleText": []
+  },
+  "qa": {
+    "unitTestsPassed": 241,
+    "testFiles": 14,
+    "build": "pass",
+    "tsc": "pass",
+    "localAuthenticatedPdf": {
+      "worksheetPDFs": 149,
+      "studioPDFs": 6,
+      "verifiedPageFootersAndQRs": 310,
+      "crossAccountAndUnsignedRequests": "403"
+    },
+    "publicSignedInFlow": "Synthetic accounts on an isolated PostgreSQL instance. Google success and cancellation used the repository OAuth fixture.",
+    "browserLogs": [
+      "Desktop, public SEO, all action guards, PDFs and classroom isolation passed.\nMobile email login, Google success and cancellation with selected rating, scroll, URL and consented conversion passed.\nStandalone app window: anonymous browsing, dismissal, email resume, print continuation, session, service worker and offline fallback passed.",
+      "Synthetic two-account browser: creator made and closed a quiz, participant scored 1/1, owner saw aggregate. Unverified submissions and non-admin moderation blocked. SSR draft 404, reviewed credited guide 200. Local fixture removed.",
+      "Signed-in 390px planner passed: family alias, saved folder, due date, completion, reload, account export, countdown expiration. Anonymous plan mutation returned 401.",
+      "Verified authorized editor publication from review, public evidence and actor audit; fixture removed."
+    ],
+    "perBatchDownloadReceipts": "economics-measurement-print-receipts.json",
+    "productionScreenshots": 21,
+    "installedPwa": "Chromium on Linux with actual PWA.install and PWA.launch; standalone display mode observed in all three views. Physical iOS and Android hardware not independently tested.",
+    "transparentLogo": {
+      "url": "https://kitaalef.com/icons/lockup.webp",
+      "sha256": "16293f0bad110f15a1208988a72fff7d981c94956ea1e0463e57d9cf7aa83223",
+      "dimensions": [
+        512,
+        120
+      ],
+      "alphaMinMax": [
+        0,
+        255
+      ],
+      "suppliedOriginalSha256": "b583e33e34c53ce53f034a64a9a7e61c24ebdd32ec3b198ede55dd50682d99c8"
+    },
+    "reviewedGuideMinParagraphWords": 372
+  },
+  "economics": "economics-production.json",
+  "measurement": "measurement-production.json",
+  "news": "teacher-news-production.json",
+  "lastCompletedNewsCycle": "2026-12-04T04:40:02.946Z",
+  "paid": {
+    "campaignBilledUsd": 10.075326,
+    "campaignUnsettledReserveUsd": 0.381166,
+    "today": {
+      "utcDate": "2026-12-04",
+      "billed": 7.745735,
+      "unsettledReserve": 0.251914,
+      "availableAfterReservations": 0.002351,
+      "resetsAt": "2026-12-05T00:00:00.000Z"
+    },
+    "ceilingsUsd": {
+      "campaign": 35,
+      "daily": 8
+    },
+    "monthlyHostingInvoice": "unverified"
+  },
+  "searchReporting": "Google Search Console and Bing Webmaster account-level reporting credentials unavailable. Technical crawl receipts are in the evidence archive.",
+  "searchIntentDestinations": {
+    "validatedLive": 73,
+    "assessed": 824,
+    "phrases": 4739,
+    "revisedGroups": [
+      "KW0128",
+      "KW0129",
+      "KW0158"
+    ],
+    "sharedCanonical": "https://kitaalef.com/learn/hundred-grid-changing-unit"
+  },
+  "publishedNewsExample": {
+    "publisher": "Library of Congress, Teaching with the Library",
+    "article": "https://kitaalef.com/news/library-of-congress-primary-source-module",
+    "primaryArticleAndRSS": "teacher-news-production.json"
+  }
+}

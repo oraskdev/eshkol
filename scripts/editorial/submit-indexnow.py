@@ -56,16 +56,22 @@ def batch():
             "/worksheets", "/teachers", "/parents", "/kindergarten", "/students", "/games", "/tools",
             "/calculators", "/calendars", "/psychometric", "/bagrut", "/ai-helper"]]
     ns = {"s":"http://www.sitemaps.org/schemas/sitemap/0.9"}
-    lessons = ET.fromstring(get(SITE + "/sitemaps/learning.xml"))
-    urls.extend(loc.text for loc in lessons.findall("s:url/s:loc", ns) if loc.text.startswith(SITE + "/learn/"))
+    catalogs = []
+    for name, prefix in [("learning", "/learn/"), ("worksheets", "/worksheets/")]:
+        xml = ET.fromstring(get(SITE + "/sitemaps/" + name + ".xml"))
+        catalogs.append(deque(loc.text for loc in xml.findall("s:url/s:loc", ns)
+                              if loc.text.startswith(SITE + prefix)))
     files = sorted((ROOT / "content/magazine").glob("*.txt"))
     urls.extend(SITE + "/magazine/category/" + file.stem for file in files)
-    groups = [deque(SITE + "/magazine/" + line.partition("|")[0] for line in f.read_text().splitlines()) for f in files]
-    while any(groups) and len(urls) < 100:
-        for group in groups:
-            if group and len(urls) < 100:
-                urls.append(group.popleft())
-    return list(dict.fromkeys(urls))
+    catalogs.extend(deque(SITE + "/magazine/" + line.partition("|")[0]
+                          for line in f.read_text().splitlines()) for f in files)
+    selected = dict.fromkeys(urls)
+    while any(catalogs) and len(selected) < 100:
+        for group in catalogs:
+            if group and len(selected) < 100:
+                selected[group.popleft()] = None
+    return list(selected)[:100]
+
 
 
 if __name__ == "__main__":

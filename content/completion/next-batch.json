@@ -49,18 +49,18 @@
     "dailyCapUsd": 8,
     "basis": "Separate editorial reservations, metered input/output and unconfirmed obligations are reported at receipt time."
   },
-  "asOf": "2026-12-04T05:45:18.603881+00:00",
-  "release": "17186a825c3bba0f9bd82714f694eb1575a377a0",
+  "asOf": "2026-12-04T05:54:38.397162+00:00",
+  "release": "8e0172c584755414b085bad55b11710b069f03f1",
   "verifiedRemaining": {
     "guides": 0,
-    "lessons": 106,
-    "worksheets": 328,
+    "lessons": 104,
+    "worksheets": 322,
     "toolsAndGames": 0,
     "games": 0,
     "calendarPages": 0,
     "institutions": 0,
     "healthyNewsSources": 0,
-    "publicPagesExcludingNews": 414,
+    "publicPagesExcludingNews": 406,
     "reviewedIntents": 0,
     "reviewedPhrases": 0
   },
@@ -107,8 +107,9 @@
       }
     ],
     "previousReleasedEvidence": [
-      "content/completion/curriculum-48-live.json",
-      "content/completion/curriculum-48-print.json"
+      "content/completion/learning-home-release.json",
+      "content/completion/curriculum-49-live.json",
+      "content/completion/curriculum-49-print.json"
     ]
   }
 }
