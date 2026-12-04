@@ -3,7 +3,7 @@ import { allResources } from "@/lib/learning/catalog";
 import { instruments } from "@/lib/learning/tool-catalog";
 import { allWorksheets } from "@/lib/learning/worksheet-catalog";
 import { puzzleIndex } from "@/lib/learning/puzzle-index";
-import { normalizeSearch } from "@/lib/learning/search";
+import { matchesLearningBand, normalizeSearch } from "@/lib/learning/search";
 
 type Entry = {
   url: string;
@@ -69,7 +69,11 @@ export function LibrarySearch({
     terms = normalizeSearch(q).split(" ").filter(Boolean);
   const list = entries.filter(
     (row) =>
-      keys.every((key) => !value(key) || row[key] === value(key)) &&
+      keys.every((key) =>
+        key === "band"
+          ? matchesLearningBand(row.band, value(key))
+          : !value(key) || row[key] === value(key),
+      ) &&
       terms.every((term) =>
         normalizeSearch(
           [row.title, row.intro, row.subject, row.band, row.kind].join(" "),

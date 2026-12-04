@@ -3,9 +3,14 @@ import { calendars } from "@/lib/learning/calendar-collections";
 import { instruments } from "@/lib/learning/tool-catalog";
 import { puzzleIndex } from "@/lib/learning/puzzle-index";
 import { allWorksheets } from "@/lib/learning/worksheet-catalog";
-import { normalizeSearch } from "@/lib/learning/search";
+import { matchesLearningBand, normalizeSearch } from "@/lib/learning/search";
 import Link from "next/link";
-import { bands, centers, allResources, type Center } from "@/lib/learning/catalog";
+import {
+  bands,
+  centers,
+  allResources,
+  type Center,
+} from "@/lib/learning/catalog";
 import { guides, guidePath } from "@/lib/activity-guides";
 import { schoolVacations } from "@/lib/school-vacations";
 import { israelDate, toDateInput } from "@/lib/dates";
@@ -208,7 +213,7 @@ export function Catalog({
   if (center === "worksheets") {
     const matches = allWorksheets().filter(
       (w) =>
-        (!band || w.band === band) &&
+        matchesLearningBand(w.band, band) &&
         (!level || w.level === level) &&
         normalizeSearch(
           [w.title, w.intro, w.method, w.band].join(" "),
@@ -289,7 +294,7 @@ export function Catalog({
   const showHelperExample = center === "ai-helper" && !q && !band && !subject;
   const filtered = pool.filter(
     (r) =>
-      (!band || r.band === band) &&
+      matchesLearningBand(r.band, band) &&
       (!subject || r.subject === subject) &&
       normalizeSearch(q)
         .split(" ")
@@ -316,8 +321,8 @@ export function Catalog({
           גיל או שכבה
           <select name="band" defaultValue={band}>
             <option value="">כל הגילים</option>
-            {bands
-              .filter((b) => pool.some((r) => r.band === b))
+            {[...new Set([...bands, ...pool.map((r) => r.band)])]
+              .filter((b) => pool.some((r) => matchesLearningBand(r.band, b)))
               .map((b) => (
                 <option key={b}>{b}</option>
               ))}
@@ -334,6 +339,36 @@ export function Catalog({
         </label>
         <button>חיפוש</button>
       </form>
+      {center === "parents" && !q && !band && !subject && (
+        <section>
+          <h2>מה אפשר לנסות בבית השבוע?</h2>
+          <div className="resource-grid">
+            <Link href="/learn/memory-board-evidence">
+              <strong>בגן · משחק זיכרון עם חפצים מהבית</strong>
+              <p>
+                הניחו שלושה חפצים על מגבת. הילדה בוחרת מה לכסות ואתם מנחשים מה
+                השתנה. החליפו תפקידים ובקשו רמז אחד על המקום.
+              </p>
+            </Link>
+            <Link href="/learn/offset-ruler-length">
+              <strong>ביסודי · כמה ארוך העיפרון?</strong>
+              <p>
+                התחילו למדוד בסימון 3 ושוב בסימון 5. השוו את שתי הקריאות ובקשו
+                מהילד להראות באצבע את המרווח שמייצג סנטימטר אחד.
+              </p>
+            </Link>
+            <Link href="/learn/cash-calendar-commitments">
+              <strong>בחטיבה · מתכננים ערב משחקים</strong>
+              <p>
+                רשמו על פתקים שלושה דברים שאפשר להכין ומה כבר הוזמן. בחרו יחד מה
+                אפשר להוסיף לתכנון בעזרת תקציב דמיוני. את פרטי התקציב המשפחתי
+                אפשר להשאיר מחוץ למשחק.
+              </p>
+            </Link>
+          </div>
+          <h2>עוד פעילויות לפי גיל ומקצוע</h2>
+        </section>
+      )}
       {showHelperExample && (
         <section className="resource-preview">
           <h2>נסו להסביר לפני שמבקשים רמז</h2>
@@ -374,7 +409,7 @@ export function Catalog({
               {r.band} · {r.subject}
             </small>
             <strong>{r.title}</strong>
-            <p>{r.intro}</p>
+            {(center !== "parents" || q || band || subject) && <p>{r.intro}</p>}
           </Link>
         ))}
       </div>

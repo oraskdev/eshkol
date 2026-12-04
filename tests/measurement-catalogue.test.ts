@@ -31,3 +31,22 @@ for (const [slug, computed] of Object.entries(expected)) {
     expect(findTeachingSource(slug)?.sourceSha256).toMatch(/^[a-f0-9]{64}$/);
   });
 }
+
+it("places equivalent decimal labels on the same tick", () => {
+  expect(answers["place-decimals-between-marks"].map((t) => t.answer)).toEqual([
+    String((40 + 3) / 100),
+    String(50 - 43),
+    "לא",
+  ]);
+  expect(430 / 1000).toBe(43 / 100);
+});
+it("matches the actual school grades across resource and search range boundaries", async () => {
+  const { matchesLearningBand } = await import("../src/lib/learning/search");
+  expect(matchesLearningBand("ג׳–ד׳", "א׳–ג׳")).toBe(true);
+  expect(matchesLearningBand("ג׳–ד׳", "ד׳–ו׳")).toBe(true);
+  expect(matchesLearningBand("ה׳–ו׳", "א׳–ג׳")).toBe(false);
+  expect(matchesLearningBand("י׳–י״ב", "יא")).toBe(true);
+  expect(matchesLearningBand("גן 3–4", "גן 5–6")).toBe(false);
+  expect(matchesLearningBand("גן", "גן 3–4")).toBe(true);
+  expect(matchesLearningBand("אקדמיה", "ה׳–ו׳")).toBe(false);
+});
