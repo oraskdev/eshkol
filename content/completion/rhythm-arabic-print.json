@@ -1,0 +1,456 @@
+{
+  "checkedAt": "2026-12-04T16:19:09.874Z",
+  "scope": "Authenticated downloads on the isolated production build and synthetic local PostgreSQL. Public canonicals verified separately.",
+  "rows": [
+    {
+      "url": "https://kitaalef.com/worksheets/sound-bear-feet",
+      "bytes": 96394,
+      "sha256": "123ff0788f2ad4663f1e055bbfbcc4428c8d4b28e2ee1c95bb1239d34de9c6b9",
+      "pages": 2,
+      "verifiedQrFooters": 2,
+      "reference": null,
+      "cacheControl": "private, no-store"
+    },
+    {
+      "url": "https://kitaalef.com/worksheets/sound-rain-roof",
+      "bytes": 96038,
+      "sha256": "9aa9e8c3f642959f8a0482106670bbb070efc2f88fb77ac0082615765440b993",
+      "pages": 2,
+      "verifiedQrFooters": 2,
+      "reference": null,
+      "cacheControl": "private, no-store"
+    },
+    {
+      "url": "https://kitaalef.com/worksheets/sound-whisper-drum",
+      "bytes": 96776,
+      "sha256": "c5061f144e75b692654e2fcdd76aa85e9e3aeadfa61bd404d1c3a9e3434a4d2c",
+      "pages": 2,
+      "verifiedQrFooters": 2,
+      "reference": null,
+      "cacheControl": "private, no-store"
+    },
+    {
+      "url": "https://kitaalef.com/worksheets/sound-sleeping-bell",
+      "bytes": 96526,
+      "sha256": "4043d4f0112b20683ee081424411b8cef759967fd6f2fac317f3c11762c5ccd3",
+      "pages": 2,
+      "verifiedQrFooters": 2,
+      "reference": null,
+      "cacheControl": "private, no-store"
+    },
+    {
+      "url": "https://kitaalef.com/worksheets/sound-two-voices",
+      "bytes": 96154,
+      "sha256": "4f2d951837315856c6835f38a6d972e4c0eda202a00089fd1a649470d17d0d26",
+      "pages": 2,
+      "verifiedQrFooters": 2,
+      "reference": null,
+      "cacheControl": "private, no-store"
+    },
+    {
+      "url": "https://kitaalef.com/worksheets/sound-silk-wave",
+      "bytes": 96280,
+      "sha256": "2df195e555ac974922a45b3dcee1f09087c6631c3dc988b4470a1a82288fc79c",
+      "pages": 2,
+      "verifiedQrFooters": 2,
+      "reference": null,
+      "cacheControl": "private, no-store"
+    },
+    {
+      "url": "https://kitaalef.com/worksheets/sound-spoon-and-palm",
+      "bytes": 96349,
+      "sha256": "dac055bf71d2302b6f6383d42add3fe84f3961d7d18aec4634b2b742b21ac076",
+      "pages": 2,
+      "verifiedQrFooters": 2,
+      "reference": null,
+      "cacheControl": "private, no-store"
+    },
+    {
+      "url": "https://kitaalef.com/worksheets/sound-train-station",
+      "bytes": 95980,
+      "sha256": "c9b90c1db9f6344a9dbe01070f36c85692e8e7580c13c3e66b68c858bf3a0d1b",
+      "pages": 2,
+      "verifiedQrFooters": 2,
+      "reference": null,
+      "cacheControl": "private, no-store"
+    },
+    {
+      "url": "https://kitaalef.com/worksheets/sound-high-leaf",
+      "bytes": 96257,
+      "sha256": "1a1b84828894f5dea72ceb2c09bdab3d9b7f4b8e2f26bf6050ccb559f9432c2e",
+      "pages": 2,
+      "verifiedQrFooters": 2,
+      "reference": null,
+      "cacheControl": "private, no-store"
+    },
+    {
+      "url": "https://kitaalef.com/worksheets/sound-repeat-colours",
+      "bytes": 96197,
+      "sha256": "5dc629c5fb556f812c70dd79eac6e926afa304a9d1573b2aeff991a2b083d75c",
+      "pages": 2,
+      "verifiedQrFooters": 2,
+      "reference": null,
+      "cacheControl": "private, no-store"
+    },
+    {
+      "url": "https://kitaalef.com/worksheets/sound-rest-window",
+      "bytes": 96608,
+      "sha256": "72115993b2b2f3a8dae2bac448b555c623b41bceb01a40c8fe92fb8ae025e6e3",
+      "pages": 2,
+      "verifiedQrFooters": 2,
+      "reference": null,
+      "cacheControl": "private, no-store"
+    },
+    {
+      "url": "https://kitaalef.com/worksheets/sound-split-beat",
+      "bytes": 96760,
+      "sha256": "42444e4ead2fa330c51cdfe1d573b0dd67bd5350329d3c8791e245f0814ae713",
+      "pages": 2,
+      "verifiedQrFooters": 2,
+      "reference": null,
+      "cacheControl": "private, no-store"
+    },
+    {
+      "url": "https://kitaalef.com/worksheets/sound-accent-wheel",
+      "bytes": 96273,
+      "sha256": "6cabfea26741152ce30f596da77a2de9c1efb360288a53099cb10f5a636be279",
+      "pages": 2,
+      "verifiedQrFooters": 2,
+      "reference": null,
+      "cacheControl": "private, no-store"
+    },
+    {
+      "url": "https://kitaalef.com/worksheets/sound-tempo-twins",
+      "bytes": 96917,
+      "sha256": "fc08c32c5398fc3d5aa5be4c3cf52f367e5c560f21ca94ae81ddf65d424254f4",
+      "pages": 2,
+      "verifiedQrFooters": 2,
+      "reference": null,
+      "cacheControl": "private, no-store"
+    },
+    {
+      "url": "https://kitaalef.com/worksheets/sound-rhythm-post",
+      "bytes": 96699,
+      "sha256": "7c117fd58536795ef35ae11d8ca9d8456e58021dcef9bf4d6790460d68c0c33f",
+      "pages": 2,
+      "verifiedQrFooters": 2,
+      "reference": null,
+      "cacheControl": "private, no-store"
+    },
+    {
+      "url": "https://kitaalef.com/worksheets/sound-drum-duet",
+      "bytes": 95636,
+      "sha256": "80a70cbeb6782830ffe5edaafaf34eddfd8ce537b155df5fd3bf325f3abc5ca1",
+      "pages": 2,
+      "verifiedQrFooters": 2,
+      "reference": null,
+      "cacheControl": "private, no-store"
+    },
+    {
+      "url": "https://kitaalef.com/worksheets/sound-body-reverse",
+      "bytes": 96130,
+      "sha256": "347fe7abe3bd110a02a700d8e63efadfb4f995e21d4e8d031ecf186bf0146d4b",
+      "pages": 2,
+      "verifiedQrFooters": 2,
+      "reference": null,
+      "cacheControl": "private, no-store"
+    },
+    {
+      "url": "https://kitaalef.com/worksheets/sound-phrase-breath",
+      "bytes": 97025,
+      "sha256": "a0c84682dd7b419402b9b3e8880a0286429eb252486ee456085f732c7653656c",
+      "pages": 2,
+      "verifiedQrFooters": 2,
+      "reference": null,
+      "cacheControl": "private, no-store"
+    },
+    {
+      "url": "https://kitaalef.com/worksheets/sound-echo-gap",
+      "bytes": 96569,
+      "sha256": "4dedbefe9f711a3d03e2fe0c79fb448bdbdac6073edcd98114bc641c27c48f2e",
+      "pages": 2,
+      "verifiedQrFooters": 2,
+      "reference": null,
+      "cacheControl": "private, no-store"
+    },
+    {
+      "url": "https://kitaalef.com/worksheets/sound-closing-signal",
+      "bytes": 96474,
+      "sha256": "d9bc2f82c8babef6304394b51b10b4e448a7e599655fa595aa2d8b6337c1dbce",
+      "pages": 2,
+      "verifiedQrFooters": 2,
+      "reference": null,
+      "cacheControl": "private, no-store"
+    },
+    {
+      "url": "https://kitaalef.com/worksheets/arabic-door-signs",
+      "bytes": 98873,
+      "sha256": "f7c8fd207b4c7d69a0b996350cf09d0a8efb2aefeff72b99cf837cfbb1d1b547",
+      "pages": 2,
+      "verifiedQrFooters": 2,
+      "reference": null,
+      "cacheControl": "private, no-store"
+    },
+    {
+      "url": "https://kitaalef.com/worksheets/arabic-bag-label",
+      "bytes": 98476,
+      "sha256": "cc3e195e18b0220c1654967b90bd5a09acc9decd79e96b2d4f18c62ae6ce2850",
+      "pages": 2,
+      "verifiedQrFooters": 2,
+      "reference": null,
+      "cacheControl": "private, no-store"
+    },
+    {
+      "url": "https://kitaalef.com/worksheets/arabic-table-place",
+      "bytes": 98269,
+      "sha256": "f06b8a9030330318d6bdaf839d6930026e4fa2999a0e8e1546982b1eb40ee057",
+      "pages": 2,
+      "verifiedQrFooters": 2,
+      "reference": null,
+      "cacheControl": "private, no-store"
+    },
+    {
+      "url": "https://kitaalef.com/worksheets/arabic-colour-counter",
+      "bytes": 98228,
+      "sha256": "c3f1a40d93269ad1e949c4119850cf71e233e910b064e304fc79eec8c3f0d91c",
+      "pages": 2,
+      "verifiedQrFooters": 2,
+      "reference": null,
+      "cacheControl": "private, no-store"
+    },
+    {
+      "url": "https://kitaalef.com/worksheets/arabic-greeting-pair",
+      "bytes": 98406,
+      "sha256": "b1a6b84362a2791ec599e748b133a11df98444dcf5fb6daf621b09ed70ed5b96",
+      "pages": 2,
+      "verifiedQrFooters": 2,
+      "reference": null,
+      "cacheControl": "private, no-store"
+    },
+    {
+      "url": "https://kitaalef.com/worksheets/arabic-picture-family",
+      "bytes": 97808,
+      "sha256": "375b252ec13ef4a1f34b5d5531a8d8633f18988034e987b51ca6520fd8508535",
+      "pages": 2,
+      "verifiedQrFooters": 2,
+      "reference": null,
+      "cacheControl": "private, no-store"
+    },
+    {
+      "url": "https://kitaalef.com/worksheets/arabic-food-menu",
+      "bytes": 98523,
+      "sha256": "c134fbda5cba21c53008234efd062d75cbebc22d3fc549c1bc3dc558ca84d846",
+      "pages": 2,
+      "verifiedQrFooters": 2,
+      "reference": null,
+      "cacheControl": "private, no-store"
+    },
+    {
+      "url": "https://kitaalef.com/worksheets/arabic-sequence-story",
+      "bytes": 98576,
+      "sha256": "21ed4a53773eb24af109eb4b91d39e469babbe5f6ef6a99f0e23cce67dc096a8",
+      "pages": 2,
+      "verifiedQrFooters": 2,
+      "reference": null,
+      "cacheControl": "private, no-store"
+    },
+    {
+      "url": "https://kitaalef.com/worksheets/arabic-question-basket",
+      "bytes": 97709,
+      "sha256": "0ded0d3d3f2777feed51047b68031f525232017cea9e18d49cdf7afe842f5799",
+      "pages": 2,
+      "verifiedQrFooters": 2,
+      "reference": null,
+      "cacheControl": "private, no-store"
+    },
+    {
+      "url": "https://kitaalef.com/worksheets/arabic-light-cards",
+      "bytes": 98827,
+      "sha256": "3ad4b23daf68f29e8c9ee632a036bd8d9f611d3e182e000997097175269e967f",
+      "pages": 2,
+      "verifiedQrFooters": 2,
+      "reference": null,
+      "cacheControl": "private, no-store"
+    },
+    {
+      "url": "https://kitaalef.com/worksheets/sound-peek-song",
+      "bytes": 97743,
+      "sha256": "6650d56162dff066c3354779e9a6b568a8755622cf9b4609290b4037e9294195",
+      "pages": 2,
+      "verifiedQrFooters": 2,
+      "reference": null,
+      "cacheControl": "private, no-store"
+    },
+    {
+      "url": "https://kitaalef.com/worksheets/sound-lap-rock",
+      "bytes": 96820,
+      "sha256": "7fc703ecd7a377ad2f6bc271660e16747033a3ffb383f9e387f7ad425ebcafaa",
+      "pages": 2,
+      "verifiedQrFooters": 2,
+      "reference": null,
+      "cacheControl": "private, no-store"
+    },
+    {
+      "url": "https://kitaalef.com/worksheets/sound-waterfall-voice",
+      "bytes": 96827,
+      "sha256": "73fb7f19b7762237bba1124d877db74125c847f75758bc97b8c011daa40b77ad",
+      "pages": 2,
+      "verifiedQrFooters": 2,
+      "reference": null,
+      "cacheControl": "private, no-store"
+    },
+    {
+      "url": "https://kitaalef.com/worksheets/sound-vowel-colours",
+      "bytes": 97539,
+      "sha256": "d7c1805c810057be63dcf9b31d0ad11672a2b6bb82a234b108d1e2dc3f2bac8b",
+      "pages": 2,
+      "verifiedQrFooters": 2,
+      "reference": null,
+      "cacheControl": "private, no-store"
+    },
+    {
+      "url": "https://kitaalef.com/worksheets/sound-wheel-hum",
+      "bytes": 96633,
+      "sha256": "ae540c32b5c771f5ede013d4c92f176bc9de0dd58170b64f5477a11c4ccd87dc",
+      "pages": 2,
+      "verifiedQrFooters": 2,
+      "reference": null,
+      "cacheControl": "private, no-store"
+    },
+    {
+      "url": "https://kitaalef.com/worksheets/sound-name-tail",
+      "bytes": 96802,
+      "sha256": "a4f9205a46ea08accbb08f4422f30b7c5d8385f6303751bf2cfa30d0916f3082",
+      "pages": 2,
+      "verifiedQrFooters": 2,
+      "reference": null,
+      "cacheControl": "private, no-store"
+    },
+    {
+      "url": "https://kitaalef.com/worksheets/sound-paper-rustle",
+      "bytes": 96423,
+      "sha256": "e610d44a591b6307fab818a1e0bfada85c60967952a4b4a3dd0fe3e658ee3d13",
+      "pages": 2,
+      "verifiedQrFooters": 2,
+      "reference": null,
+      "cacheControl": "private, no-store"
+    },
+    {
+      "url": "https://kitaalef.com/worksheets/sound-tap-and-slide",
+      "bytes": 96501,
+      "sha256": "21f5ad250a1c273f39b96f2e9e47c5ad6f7f6c4e7f4ccfed464b476281849404",
+      "pages": 2,
+      "verifiedQrFooters": 2,
+      "reference": null,
+      "cacheControl": "private, no-store"
+    },
+    {
+      "url": "https://kitaalef.com/worksheets/sound-heel-hand",
+      "bytes": 96627,
+      "sha256": "743e4b6a3982e7ebb0bc5cc22ded88590b8f913a020a8038fbb3bd0572e9d157",
+      "pages": 2,
+      "verifiedQrFooters": 2,
+      "reference": null,
+      "cacheControl": "private, no-store"
+    },
+    {
+      "url": "https://kitaalef.com/worksheets/sound-quiet-finish",
+      "bytes": 96549,
+      "sha256": "f9b34464042509fd274079ffc7baa3b5d23ef3d734158754d80175445024a29e",
+      "pages": 2,
+      "verifiedQrFooters": 2,
+      "reference": null,
+      "cacheControl": "private, no-store"
+    },
+    {
+      "url": "https://kitaalef.com/worksheets/sound-sound-bridge",
+      "bytes": 95850,
+      "sha256": "1df65f55c504428cf9afdccc93dfcf0ff2fd40a6f912aa0d2b6fc2530bf5bcf6",
+      "pages": 2,
+      "verifiedQrFooters": 2,
+      "reference": null,
+      "cacheControl": "private, no-store"
+    },
+    {
+      "url": "https://kitaalef.com/worksheets/sound-pattern-pockets",
+      "bytes": 96206,
+      "sha256": "c0975f9b60e3a39feccb8788ba3ebbff96c938b6ce8ccf456b29fe72c73d70b2",
+      "pages": 2,
+      "verifiedQrFooters": 2,
+      "reference": null,
+      "cacheControl": "private, no-store"
+    },
+    {
+      "url": "https://kitaalef.com/worksheets/sound-two-step-gate",
+      "bytes": 96181,
+      "sha256": "78702c7b9de10145a8f3e5eb82c1ba8986be9d10afe331059ae2baec8e64afc6",
+      "pages": 2,
+      "verifiedQrFooters": 2,
+      "reference": null,
+      "cacheControl": "private, no-store"
+    },
+    {
+      "url": "https://kitaalef.com/worksheets/sound-dancing-dots",
+      "bytes": 97237,
+      "sha256": "5b416957bf8009ce4c4fa5dd21a13084eb29a78a60cfc5e7390f246b14d00c44",
+      "pages": 2,
+      "verifiedQrFooters": 2,
+      "reference": null,
+      "cacheControl": "private, no-store"
+    },
+    {
+      "url": "https://kitaalef.com/worksheets/sound-layers-listen",
+      "bytes": 96197,
+      "sha256": "7bd309a5f6bf6c43a70f995efe821237004ab40b765ea4f5be6ad61a62f7a3f6",
+      "pages": 2,
+      "verifiedQrFooters": 2,
+      "reference": null,
+      "cacheControl": "private, no-store"
+    },
+    {
+      "url": "https://kitaalef.com/worksheets/sound-rising-steps",
+      "bytes": 96508,
+      "sha256": "6372cd9bd0f0d7ce8010f475c70ca6a29164088deb0bd7977481813847b18e5c",
+      "pages": 2,
+      "verifiedQrFooters": 2,
+      "reference": null,
+      "cacheControl": "private, no-store"
+    },
+    {
+      "url": "https://kitaalef.com/worksheets/sound-sound-box-route",
+      "bytes": 96217,
+      "sha256": "2391e6c79ddf818580f1dbaa0b08b8021884b0ab020a8a755d0aedf69deec377",
+      "pages": 2,
+      "verifiedQrFooters": 2,
+      "reference": null,
+      "cacheControl": "private, no-store"
+    },
+    {
+      "url": "https://kitaalef.com/worksheets/sound-stop-at-word",
+      "bytes": 96210,
+      "sha256": "15547969655f701424274c03185b8ec39f967aba3ce60d347ba654e3ef4e385f",
+      "pages": 2,
+      "verifiedQrFooters": 2,
+      "reference": null,
+      "cacheControl": "private, no-store"
+    },
+    {
+      "url": "https://kitaalef.com/worksheets/sound-rhythm-chain",
+      "bytes": 95479,
+      "sha256": "286f2458baa68d3495f73832c45f2a209dec49b230140c91bba5d7e3b05c8e88",
+      "pages": 2,
+      "verifiedQrFooters": 2,
+      "reference": null,
+      "cacheControl": "private, no-store"
+    },
+    {
+      "url": "https://kitaalef.com/worksheets/sound-step-syllables",
+      "bytes": 95697,
+      "sha256": "0ce91e9324130d231f923bdbb95a1f3ab863bad8a3e9fac4096c17f035f3e1c2",
+      "pages": 2,
+      "verifiedQrFooters": 2,
+      "reference": null,
+      "cacheControl": "private, no-store"
+    }
+  ]
+}
