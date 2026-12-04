@@ -1,3 +1,4 @@
+import { builtPrint } from "@/lib/learning/print-cache";
 import { publicPrint } from "@/lib/learning/public-print";
 import { findStudio, validTheme } from "@/lib/learning/studio";
 import { validFileTicket } from "@/lib/learning/file-tickets";
@@ -96,9 +97,12 @@ export async function GET(req: Request) {
       return json({}, 400);
     }
   }
+  // Only a verified account-bound ticket can reach this point. Seeded variations
+  // always use their own exercises; the private build artifact is the original.
+  const stored = u.searchParams.has("seed") ? null : await builtPrint(key, "pdf");
   return new Response(
     new Uint8Array(
-      await worksheetPDF(
+      stored ?? await worksheetPDF(
         r,
         article
           ? { ...article, sections: sectionsOf(article.sections) }
