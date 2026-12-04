@@ -1,6 +1,21 @@
 type ResourceTable = { caption: string; headers: string[]; rows: string[][] };
 
 const tables: Record<string, ResourceTable> = {
+  "unit-train-joints": {
+    caption: "שש משבצות רצופות ושלושה כרטיסים. כל אות חוזרת על פני אותו כרטיס.",
+    headers: ["1", "2", "3", "4", "5", "6"],
+    rows: [["א", "א", "ב", "ב", "ג", "ג"]],
+  },
+  "seed-diary-first-seen": {
+    caption: "רשימת מיקומי הזרעים שנראה בהם שורשון בעת כל בדיקה",
+    headers: ["יום", "מיקומים"],
+    rows: [["א", "ד"], ["ב", "ב, ד"], ["ג", "א, ב, ד"]],
+  },
+  "weather-missing-observer": {
+    caption: "יומן התצפיות באותה נקודה בחצר",
+    headers: ["שעה", "מצב הבדיקה", "תוצאה"],
+    rows: [["9", "בוצעה", "נראו טיפות"], ["10", "לא בוצעה", "אין נתון"], ["11", "בוצעה", "לא נראו טיפות"]],
+  },
   "kindergarten-seats-two-empty-ends": {
     caption: "השולחן לפני שהחתול והינשוף מתיישבים",
     headers: ["ליד הדלת", "באמצע", "ליד החלון"],

@@ -1,0 +1,337 @@
+{
+  "checkedAt": "2026-12-04T12:26:50.216918+00:00",
+  "batchBase": "cd0bf90360f666465736621e38b0b863cad2ddc7",
+  "primaryReferences": [
+    {
+      "lesson": "grade-one-repeat-a-length-unit",
+      "sheets": [
+        "unit-train-joints",
+        "unit-gap-and-overlap",
+        "unit-exchange-two-tickets",
+        "unit-last-piece-does-not-fit"
+      ],
+      "issuer": "המכון למדעי החינוך בארצות הברית",
+      "title": "ללמד מתמטיקה בגיל הרך: מדידה ביחידות לא תקניות",
+      "scope": "ההמלצה על מדידה כוללת שימוש ביחידות לא תקניות. הכרטיסים, המשבצות והפתרונות נכתבו כאן לתרגול בכיתה א׳.",
+      "printLabel": "IES: early mathematics",
+      "url": "https://ies.ed.gov/ncee/WWC/Docs/PracticeGuide/early_math_pg_111313.pdf",
+      "checkedAt": "2026-12-04",
+      "sourceSha256": "2cb8b9d2e406c72107c435bbbecf6a6f7101cb1e07cefb1fd8dd96f59aeb03bf"
+    },
+    {
+      "lesson": "grade-two-punctuation-message-desk",
+      "sheets": [
+        "punctuation-key-return",
+        "punctuation-who-is-asking",
+        "punctuation-stage-call",
+        "punctuation-split-a-delivery-note"
+      ],
+      "issuer": "האקדמיה ללשון העברית",
+      "title": "כללי הפיסוק: נקודה, סימן שאלה וסימן קריאה",
+      "scope": "כללי האקדמיה מבחינים בין שאלה ישירה לעקיפה ומסבירים את סימני הסיום. הפתקים והוראות הביצוע נכתבו לשיעור.",
+      "printLabel": "Hebrew Academy: punctuation",
+      "url": "https://hebrew-academy.org.il/topic/hahlatot/punctuation/",
+      "checkedAt": "2026-12-04",
+      "sourceSha256": "c9b057d9ed0919c99870b13ca20fd61ddbb361122cafbf811a0af0a2419d8978"
+    },
+    {
+      "lesson": "grade-two-weather-record-versus-forecast",
+      "sheets": [
+        "weather-two-clocks",
+        "weather-place-on-card",
+        "weather-feeling-or-thermometer",
+        "weather-missing-observer"
+      ],
+      "issuer": "השירות המטאורולוגי הישראלי",
+      "title": "התחזית של השירות המטאורולוגי הישראלי",
+      "scope": "כאן אפשר לעיין בתחזית ליישוב. כל מזג האוויר, השעות והערכים המופיעים בתרגילים הם תרחישי לימוד מקוריים.",
+      "printLabel": "IMS: forecasts",
+      "url": "https://ims.gov.il/he/Forecasts",
+      "checkedAt": "2026-12-04",
+      "sourceSha256": "312592b50d70b5181b15cd84aa631aead381302a55d168f2baca038aed6fc565"
+    },
+    {
+      "lesson": "seed-diary-count-germination",
+      "sheets": [
+        "seed-diary-first-seen",
+        "seed-diary-gap-in-visits",
+        "seed-trays-share-of-start",
+        "seed-one-test-two-conditions"
+      ],
+      "issuer": "שירות ההדרכה של אוניברסיטת מינסוטה",
+      "title": "הנבטת זרעים וגידול שתילים",
+      "scope": "המקור מציג מעקב אחר הנבטה ושתילים. השורשון הנראה הוא סף התצפית שקבענו ביומני התרגול, והנתונים בדויים לצורך הלמידה.",
+      "printLabel": "UMN Extension: starting seeds",
+      "url": "https://extension.umn.edu/garden-and-home/yard-and-garden/gardening-in-minnesota/starting-seeds-indoors",
+      "checkedAt": "2026-12-04",
+      "sourceSha256": "fd18d2378fb59f5aa0822220ace1162a0a6b34a8550a4fdc8e10b7b67d456bf5"
+    },
+    {
+      "lesson": "source-over-opacity-pixel",
+      "sheets": [
+        "alpha-poster-readout",
+        "alpha-reverse-overlay-order",
+        "alpha-coverage-not-a-sum",
+        "alpha-premultiplied-input-ticket"
+      ],
+      "issuer": "W3C",
+      "title": "הרכבת שכבות צבע ושקיפות",
+      "scope": "המפרט מגדיר הרכבת מקור מעל רקע ותרומות צבע מוכפלות באלפא. ערכי הערוצים והתרגילים בשיעור מקוריים.",
+      "printLabel": "W3C: alpha compositing",
+      "url": "https://www.w3.org/TR/compositing-1/",
+      "checkedAt": "2026-12-04",
+      "sourceSha256": "0fb91119308e706a5e4df368a91fa3b43cd5fe8cd8f192418b2df0a30ba8a62b"
+    }
+  ],
+  "staticCatalogueOverlap": {
+    "grade-one-repeat-a-length-unit": {
+      "closest": "weighted-assessment",
+      "sharedFiveWordFraction": 0.0
+    },
+    "grade-two-punctuation-message-desk": {
+      "closest": "weighted-assessment",
+      "sharedFiveWordFraction": 0.0
+    },
+    "grade-two-weather-record-versus-forecast": {
+      "closest": "weighted-assessment",
+      "sharedFiveWordFraction": 0.0
+    },
+    "seed-diary-count-germination": {
+      "closest": "weighted-assessment",
+      "sharedFiveWordFraction": 0.0
+    },
+    "source-over-opacity-pixel": {
+      "closest": "weighted-assessment",
+      "sharedFiveWordFraction": 0.0
+    },
+    "unit-train-joints": {
+      "closest": "weighted-assessment",
+      "sharedFiveWordFraction": 0.0
+    },
+    "unit-gap-and-overlap": {
+      "closest": "weighted-assessment",
+      "sharedFiveWordFraction": 0.0
+    },
+    "unit-exchange-two-tickets": {
+      "closest": "weighted-assessment",
+      "sharedFiveWordFraction": 0.0
+    },
+    "unit-last-piece-does-not-fit": {
+      "closest": "weighted-assessment",
+      "sharedFiveWordFraction": 0.0
+    },
+    "punctuation-key-return": {
+      "closest": "weighted-assessment",
+      "sharedFiveWordFraction": 0.0
+    },
+    "punctuation-who-is-asking": {
+      "closest": "weighted-assessment",
+      "sharedFiveWordFraction": 0.0
+    },
+    "punctuation-stage-call": {
+      "closest": "weighted-assessment",
+      "sharedFiveWordFraction": 0.0
+    },
+    "punctuation-split-a-delivery-note": {
+      "closest": "weighted-assessment",
+      "sharedFiveWordFraction": 0.0
+    },
+    "weather-two-clocks": {
+      "closest": "weighted-assessment",
+      "sharedFiveWordFraction": 0.0
+    },
+    "weather-place-on-card": {
+      "closest": "weighted-assessment",
+      "sharedFiveWordFraction": 0.0
+    },
+    "weather-feeling-or-thermometer": {
+      "closest": "weighted-assessment",
+      "sharedFiveWordFraction": 0.0
+    },
+    "weather-missing-observer": {
+      "closest": "weighted-assessment",
+      "sharedFiveWordFraction": 0.0
+    },
+    "seed-diary-first-seen": {
+      "closest": "weighted-assessment",
+      "sharedFiveWordFraction": 0.0
+    },
+    "seed-diary-gap-in-visits": {
+      "closest": "weighted-assessment",
+      "sharedFiveWordFraction": 0.0
+    },
+    "seed-trays-share-of-start": {
+      "closest": "weighted-assessment",
+      "sharedFiveWordFraction": 0.0
+    },
+    "seed-one-test-two-conditions": {
+      "closest": "weighted-assessment",
+      "sharedFiveWordFraction": 0.0
+    },
+    "alpha-poster-readout": {
+      "closest": "weighted-assessment",
+      "sharedFiveWordFraction": 0.0
+    },
+    "alpha-reverse-overlay-order": {
+      "closest": "weighted-assessment",
+      "sharedFiveWordFraction": 0.0
+    },
+    "alpha-coverage-not-a-sum": {
+      "closest": "weighted-assessment",
+      "sharedFiveWordFraction": 0.0
+    },
+    "alpha-premultiplied-input-ticket": {
+      "closest": "weighted-assessment",
+      "sharedFiveWordFraction": 0.0
+    }
+  },
+  "overlapMetric": "Shared distinct five-word sequences divided by the smaller vocabulary of sequences in the two records. Applied to available intro, method, example, pitfall fields in the whole static lesson and worksheet catalogs.",
+  "calendarSpotCheck": {
+    "primary": "https://www.tau.ac.il/calendar?tab=1",
+    "detail": "https://kitaalef.com/calendars/tau-5787",
+    "primaryHash": "adea5aea398ec7ba1fbff8dde97f4c4468554c8ce2eb478bbd2a2fc52ff6b73f",
+    "confirmed": [
+      "2026-12-06 student Hanukkah break",
+      "2027-01-19 exam preparation day"
+    ]
+  },
+  "publisherSpotChecks": [
+    {
+      "publisher": "בית טרזין",
+      "url": "https://bterezin.org.il/feed/",
+      "entries": 10,
+      "firstDate": "Sun, 22 Mar 2026 14:53:51 +0000",
+      "verified": true
+    },
+    {
+      "publisher": "מכון שלום הרטמן",
+      "url": "https://heb.hartman.org.il/feed/",
+      "entries": 10,
+      "firstDate": "Thu, 03 Dec 2026 14:54:23 +0000",
+      "verified": true
+    },
+    {
+      "publisher": "איגוד האינטרנט הישראלי",
+      "url": "https://www.isoc.org.il/feed",
+      "entries": 10,
+      "firstDate": "Wed, 02 Dec 2026 14:50:48 +0000",
+      "verified": true
+    }
+  ],
+  "intentReview": [
+    {
+      "id": "KW0012",
+      "primary": "מדידת אורך כיתה א",
+      "variants": [
+        "מדידת אורך לכיתה א",
+        "תרגילים במדידת אורך כיתה א",
+        "מדידת אורך כיתה א עם פתרונות",
+        "דפי עבודה מדידת אורך כיתה א להדפסה",
+        "חשבון כיתה א מדידת אורך",
+        "מדידת אורך כיתה א תרגול אונליין"
+      ],
+      "canonical": "/learn/grade-one-repeat-a-length-unit",
+      "rationale": "Grade-one learners measure a line by iterating the same unit, audit gaps, convert the unit and report a partial final unit. The other existing ruler lesson starts from offset numerals and teaches subtraction."
+    },
+    {
+      "id": "KW0056",
+      "primary": "סימני פיסוק כיתה ב",
+      "variants": [
+        "סימני פיסוק לכיתה ב",
+        "תרגילים בסימני פיסוק כיתה ב",
+        "סימני פיסוק כיתה ב עם פתרונות",
+        "דפי עבודה סימני פיסוק כיתה ב להדפסה",
+        "עברית כיתה ב סימני פיסוק",
+        "סימני פיסוק כיתה ב תרגול אונליין"
+      ],
+      "canonical": "/learn/grade-two-punctuation-message-desk",
+      "rationale": "A grade-two sender and recipient choose a sentence ending for a report, an actual request for an answer or an excited call. Existing dialogue attribution for older pupils and a separate worksheet on reading aloud have different objectives."
+    },
+    {
+      "id": "KW0063",
+      "primary": "מזג האוויר כיתה ב",
+      "variants": [
+        "מזג האוויר לכיתה ב",
+        "תרגילים במזג האוויר כיתה ב",
+        "מזג האוויר כיתה ב עם פתרונות",
+        "דפי עבודה מזג האוויר כיתה ב להדפסה",
+        "מדעים כיתה ב מזג האוויר",
+        "מזג האוויר כיתה ב תרגול אונליין"
+      ],
+      "canonical": "/learn/grade-two-weather-record-versus-forecast",
+      "rationale": "Grade-two weather journaling compares forecast and observation at a common site and valid time, separates temperature from sensation and distinguishes missing reports from a dry observation."
+    },
+    {
+      "id": "KW0065",
+      "primary": "מחזור החיים כיתה ב",
+      "variants": [
+        "מחזור החיים לכיתה ב",
+        "תרגילים במחזור החיים כיתה ב",
+        "מחזור החיים כיתה ב עם פתרונות",
+        "דפי עבודה מחזור החיים כיתה ב להדפסה",
+        "מדעים כיתה ב מחזור החיים",
+        "מחזור החיים כיתה ב תרגול אונליין"
+      ],
+      "canonical": null,
+      "decision": "Retain existing disposition. A grade-three/four germination log is not the requested entire grade-two life cycle."
+    }
+  ],
+  "worksheetAnswersVerified": 60,
+  "printReceipt": "observation-measurement-print.json",
+  "regression": "tests/observation-measurement.test.ts",
+  "additionalCalendarAndInstitutionChecks": [
+    {
+      "detail": "https://kitaalef.com/calendars/weizmann-5787",
+      "source": "https://www.weizmann.ac.il/wsos/academics/academic-calendar/academic-calendar-2026-2027",
+      "confirmed": [
+        "Semester 1 Semester 1 courses 18-10-2026 14-01-2027",
+        "Semester 1 exams - Schedule A 17-01-2027 18-02-2027"
+      ],
+      "sourceSha256": "9f5e374a59b916806c9ce69bd03f50dc3fac4f0b65f0ebd7a74f6fb08b759541"
+    },
+    {
+      "detail": "https://kitaalef.com/calendars/bgu-5788",
+      "source": "https://www.bgu.ac.il/media/desl1ul0/academic-calendar-2027-2028.pdf",
+      "confirmed": [
+        "Verified the October 31, 2027 academic-year opening on the rasterized primary university year planner."
+      ],
+      "sourceSha256": "403b23c000cd70644703d7099169636c8a55560f811ff73a0b6d97c80354a4fc"
+    },
+    {
+      "detail": "https://kitaalef.com/calendars/huji-5787",
+      "source": "https://academic-secretary.huji.ac.il/sites/default/files/acs/files/calendar_2026-27-eng_updated_15.10.26_final.pdf",
+      "externalRecheck": "The fetch returned an HTML error page in place of the PDF. No institutional dates changed and this request is not counted as a successful source verification."
+    }
+  ],
+  "magazineWork": {
+    "path": "/magazine/read-two-calendars",
+    "existing": true,
+    "change": "Three original activities for months with zero, one or two Hebrew month starts, Jewish evening boundary and checking two written invitations. Replaced an instruction that assumed every civil month contained a Hebrew month start.",
+    "independentConverter": {
+      "gy": 2026,
+      "gm": 12,
+      "gd": 11,
+      "afterSunset": false,
+      "hy": 5787,
+      "hm": "Tevet",
+      "hd": 1,
+      "hebrew": "א׳ בְּטֵבֵת תשפ״ז",
+      "heDateParts": {
+        "y": "תשפ״ז",
+        "m": "טבת",
+        "d": "א׳"
+      },
+      "events": [
+        "Rosh Chodesh Tevet",
+        "Chanukah day 7",
+        "Parashat Miketz"
+      ]
+    },
+    "source": "https://www.hebcal.com/converter?cfg=json&date=2026-12-11&g2h=1&strict=1"
+  },
+  "supplementaryObservationReference": {
+    "url": "https://www.weather.gov/asos/",
+    "sha256": "23cc26f150c8e132208de7d058f93e85829027d358f398b446c1a072f0ec8900",
+    "usage": "NWS ASOS lists observed variables, including precipitation and air temperature. All numbers in student tasks are invented and identified as instructional scenarios."
+  }
+}
