@@ -190,7 +190,9 @@ it("keeps verified news through transient errors and withdraws a deleted origina
 });
 
 it("requires the host's canonical article, exact publication time and unchanged verified fact paragraphs for an education notice", async () => {
-  const { noticeVersion } = await import("../scripts/editorial/education-news");
+  const { noticeVersion, syndicatedNoticeVersion } = await import(
+    "../scripts/editorial/education-news"
+  );
   const { createHash } = await import("node:crypto");
   const { default: notices } = await import(
     "../content/news/education-notices.json"
@@ -211,6 +213,26 @@ it("requires the host's canonical article, exact publication time and unchanged 
     n.sourceTitle +
     "</h1><p>טקסט מקורי לבדיקה</p></main>";
   expect(noticeVersion(n, html)).toMatch(/^[a-f0-9]{64}$/);
+  const item =
+    "<item><title>" +
+    n.sourceTitle +
+    "</title><link>" +
+    n.url +
+    "</link><pubDate>" +
+    n.announcedAt +
+    "</pubDate><content:encoded><![CDATA[<p>טקסט מקורי לבדיקה</p>]]></content:encoded></item>";
+  const feed = (record: string) =>
+    '<rss xmlns:content="http://purl.org/rss/1.0/modules/content/"><channel>' +
+    record +
+    "</channel></rss>";
+  expect(syndicatedNoticeVersion(n, feed(item))).toBe(noticeVersion(n, html));
+  for (const changed of [
+    item + item,
+    item.replaceAll("content:encoded", "description"),
+    item.replace("טקסט מקורי לבדיקה", "שינוי"),
+    item.replace(n.url, n.url + "other"),
+  ])
+    expect(syndicatedNoticeVersion(n, feed(changed))).toBeNull();
   for (const changed of [
     html.replace(n.url, n.url + "other"),
     html.replace(n.announcedAt, "2025-01-10"),

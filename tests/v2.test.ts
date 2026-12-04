@@ -210,3 +210,24 @@ it("validates the standalone studio and authored lesson registries", () => {
     expect(new Set(row.slice(1, 4)).size).toBe(3);
   }
 });
+
+it("keeps a mismatched pair visible until the learner covers it, then accepts both pairs", () => {
+  const key = "garden-memory-pairs";
+  for (let layout = 0; layout < 6; layout++) {
+    const initial = [0, -1, -1, layout];
+    const first = board(key, initial).turns[0].next;
+    const options = board(key, first).turns;
+    const mismatch = options.find((t) =>
+      board(key, t.next).view.includes("שני ציורים שונים"),
+    );
+    expect(mismatch).toBeDefined();
+    expect(board(key, mismatch!.next).turns[0].next).toEqual(initial);
+    const pair = options.find((t) =>
+      board(key, t.next).view.includes("מצאתם זוג"),
+    );
+    const rest = board(key, board(key, pair!.next).turns[0].next);
+    expect(rest.turns).toHaveLength(2);
+    const last = board(key, rest.turns[0].next).turns[0];
+    expect(board(key, last.next).won).toBe(true);
+  }
+});

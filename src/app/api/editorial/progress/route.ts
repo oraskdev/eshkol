@@ -39,10 +39,17 @@ export async function GET() {
         },
     );
   const registry = [...feeds, ...sources];
-  const [healthy, recentRun] = await Promise.all([
+  const [healthy, healthyEducation, recentRun] = await Promise.all([
     prisma.newsSource.count({
       where: {
         key: { in: registry.map((s) => s.key) },
+        state: "HEALTHY",
+        succeededAt: { gte: new Date(+now - 48 * 3600000) },
+      },
+    }),
+    prisma.newsSource.count({
+      where: {
+        key: { in: feeds.map((s) => s.key) },
         state: "HEALTHY",
         succeededAt: { gte: new Date(+now - 48 * 3600000) },
       },
@@ -166,6 +173,7 @@ export async function GET() {
   const acceptanceCounts = {
     ...counts,
     guides: reviewedGuides.length,
+    healthyNewsSources: healthyEducation,
     calendarPages: calendars.length,
     publicPagesExcludingNews: qualifyingEducationPaths.size,
   };
@@ -194,6 +202,11 @@ export async function GET() {
       ).length,
       lastCompletedNewsCycle: recentRun?.finishedAt ?? null,
       registeredNewsSources: registry.length,
+      educationAndAcademicFeeds: {
+        registered: feeds.length,
+        independentlyHealthy: healthyEducation,
+        freshnessHours: 48,
+      },
       editorialProviderRequests: used._count,
       editorialExternalProviderUsd: (used._sum.billedMicros ?? 0) / 1e6,
       independentlyCheckedLearning: {

@@ -17,6 +17,7 @@ const adjacent = (a: number, b: number, width: number) =>
     Math.abs(Math.floor(a / width) - Math.floor(b / width)) ===
   1;
 const starts: Record<string, Position> = {
+  "garden-memory-pairs": [0, -1, -1, 0],
   "river-crossing": [0],
   hanoi: [0, 0, 0],
   "water-jugs": [0, 0],
@@ -56,6 +57,61 @@ export function board(key: string, s: Position): Board {
     turns: Turn[] = [];
   const [a, b, c] = s;
   switch (key) {
+    case "garden-memory-pairs": {
+      const places = ["חלון", "דלת", "שטיח", "שולחן"];
+      const arrangements = [
+        [0, 0, 1, 1],
+        [0, 1, 0, 1],
+        [0, 1, 1, 0],
+        [1, 0, 0, 1],
+        [1, 0, 1, 0],
+        [1, 1, 0, 0],
+      ];
+      const cards = arrangements[s[3]] ?? arrangements[0];
+      const names = ["סירה ⛵", "פרח ✿"];
+      const pair = b >= 0 && c >= 0 && cards[b] === cards[c];
+      const matched = pair ? a | (1 << b) | (1 << c) : a;
+      view = places
+        .map(
+          (place, i) =>
+            place +
+            " · " +
+            (bit(matched, i) || i === b || i === c
+              ? names[cards[i]]
+              : "קלף מכוסה"),
+        )
+        .join("\n");
+      won = matched === 15;
+      if (b >= 0 && c >= 0) {
+        view +=
+          "\n" +
+          (pair
+            ? "מצאתם זוג!"
+            : "שני ציורים שונים. זכרו את המקומות לפני הכיסוי.");
+        turns = [
+          turn(pair ? "להמשיך לזוג הבא" : "לכסות את שני הקלפים", [
+            matched,
+            -1,
+            -1,
+            s[3],
+          ]),
+        ];
+      } else {
+        turns = places.flatMap((place, i) =>
+          bit(matched, i) || i === b
+            ? []
+            : [
+                turn("לפתוח ליד " + place, [
+                  matched,
+                  b < 0 ? i : b,
+                  b < 0 ? -1 : i,
+                  s[3],
+                ]),
+              ],
+        );
+      }
+      break;
+    }
     case "river-crossing": {
       const bank = (side: number) =>
         names.filter((_, i) => bit(a, i) === side).join(", ") || "ריקה";

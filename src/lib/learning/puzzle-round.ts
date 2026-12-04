@@ -1,4 +1,5 @@
 import "server-only";
+import { randomInt } from "node:crypto";
 import { board, startPuzzle } from "./puzzle-engine";
 import { sign, unsign } from "../auth/tokens";
 export function puzzleRound(
@@ -8,6 +9,7 @@ export function puzzleRound(
   value: unknown,
 ) {
   let state = startPuzzle(key);
+  if (!challenge && key === "garden-memory-pairs") state[3] = randomInt(6);
   let moved = false;
   if (challenge) {
     if (typeof challenge !== "string" || challenge.length > 4096) return null;

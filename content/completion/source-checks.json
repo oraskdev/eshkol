@@ -1109,5 +1109,115 @@
     "latestItemAt": "2026-11-23T15:27:22+00:00",
     "sampleTitleSha256": "942e2cb2f3cea4a735ddfa1d03aa4d09ad10287fb8e0ab6c62aa1b2b614aa939",
     "locality": "international"
+  },
+  {
+    "label": "ספריית הקונגרס · הוראה באמצעות מקורות ראשוניים",
+    "url": "https://blogs.loc.gov/teachers/feed/",
+    "key": "press-blogs-loc-gov",
+    "items": 10,
+    "checked": "2026-12-04T01:32:26.601880+00:00",
+    "recentItems": 10,
+    "latestItemAt": "2026-12-03T16:00:46+00:00",
+    "sampleTitleSha256": "792a30e8cc6a182bbbd417595891eded9ea9d741acbdd2e4d31cceccf9fbf0fe",
+    "locality": "international"
+  },
+  {
+    "label": "האקדמיה הלאומית לחינוך בארצות הברית",
+    "url": "https://naeducation.org/feed/",
+    "key": "press-naeducation-org",
+    "items": 10,
+    "checked": "2026-12-04T01:32:26.838364+00:00",
+    "recentItems": 10,
+    "latestItemAt": "2026-11-03T21:26:31+00:00",
+    "sampleTitleSha256": "b90d6e53e4b5d9a33519e9bef2d61d23ebc55b5125d737e1d463af017212fa42",
+    "locality": "international"
+  },
+  {
+    "label": "הפקולטה לחינוך באוניברסיטת חיפה",
+    "url": "https://edu.haifa.ac.il/feed/",
+    "key": "press-edu-haifa-ac-il",
+    "items": 10,
+    "checked": "2026-12-04T01:32:34.583975+00:00",
+    "recentItems": 10,
+    "latestItemAt": "2026-12-03T09:03:22+00:00",
+    "sampleTitleSha256": "e79bf4bf812e9fdd2952889b65bb1224148b09d3c685c427510a0361c5729621",
+    "locality": "IL"
+  },
+  {
+    "label": "מכון UCL לחינוך ולחברה",
+    "url": "https://blogs.ucl.ac.uk/ioe/feed/",
+    "key": "press-blogs-ucl-ac-uk",
+    "items": 10,
+    "checked": "2026-12-04T01:32:29.303010+00:00",
+    "recentItems": 10,
+    "latestItemAt": "2026-12-03T11:00:08+00:00",
+    "sampleTitleSha256": "9dd416bc5f01db2893cb73ef3f5a27aa7dc0cabfc8464ea2e9286aa507f844a8",
+    "locality": "international"
+  },
+  {
+    "label": "רשת המורים לחינוך גאוגרפי בבריטניה",
+    "url": "https://geography.org.uk/feed/",
+    "key": "press-geography-org-uk",
+    "items": 72,
+    "checked": "2026-12-04T01:32:29.875982+00:00",
+    "recentItems": 67,
+    "latestItemAt": "2026-12-03T07:55:13+00:00",
+    "sampleTitleSha256": "8da71e05ba920ec9dddfe6d63e2f074a3778388f45551db477f59064a4e20d59",
+    "locality": "international"
+  },
+  {
+    "label": "אגודת בתי הספר למוזיקה בבריטניה",
+    "url": "https://www.musicmark.org.uk/news/feed/",
+    "key": "press-musicmark-org-uk",
+    "items": 10,
+    "checked": "2026-12-04T01:32:30.793330+00:00",
+    "recentItems": 10,
+    "latestItemAt": "2026-12-02T09:30:53+00:00",
+    "sampleTitleSha256": "756599bfc704ace1b1856d1388e9739b05311e8ac2b4305fea7ccf43227dac8e",
+    "locality": "international"
+  },
+  {
+    "label": "הפקולטה לחינוך באוניברסיטת מדינת קרוליינה הצפונית",
+    "url": "https://ced.ncsu.edu/feed/",
+    "key": "press-ced-ncsu-edu",
+    "items": 10,
+    "checked": "2026-12-04T01:32:30.413929+00:00",
+    "recentItems": 10,
+    "latestItemAt": "2026-12-03T20:13:30+00:00",
+    "sampleTitleSha256": "19f37f23455ac1bb740408237dbd2faa13d633427e24a6919c5e18d41e38e4ed",
+    "locality": "international"
+  },
+  {
+    "label": "בית הספר לחינוך באוניברסיטת ג׳ונס הופקינס",
+    "url": "https://education.jhu.edu/news/feed/",
+    "key": "press-education-jhu-edu",
+    "items": 10,
+    "checked": "2026-12-04T01:32:31.142384+00:00",
+    "recentItems": 10,
+    "latestItemAt": "2026-12-03T18:10:39+00:00",
+    "sampleTitleSha256": "9e24c5d1eda41ce03bf2bb7fcca165bd409866040c1067ea00878232a2f7de53",
+    "locality": "international"
+  },
+  {
+    "label": "הפקולטה לחינוך באוניברסיטת בריטיש קולומביה",
+    "url": "https://educ.ubc.ca/feed/",
+    "key": "press-educ-ubc-ca",
+    "items": 10,
+    "checked": "2026-12-04T01:32:31.686554+00:00",
+    "recentItems": 10,
+    "latestItemAt": "2026-12-01T23:40:32+00:00",
+    "sampleTitleSha256": "9f5d89ee97db6173991146cf2b6c9bba29902ae161e72e5fd687f8c77a4583fb",
+    "locality": "international"
+  },
+  {
+    "label": "הפקולטה לחינוך באוניברסיטת דלהוור",
+    "url": "https://www.cehd.udel.edu/feed/",
+    "key": "press-cehd-udel-edu",
+    "items": 10,
+    "checked": "2026-12-04T01:32:32.162696+00:00",
+    "recentItems": 10,
+    "latestItemAt": "2026-11-30T16:22:24+00:00",
+    "sampleTitleSha256": "35736824f9e92eb10b920228623509f5040b8b90d8bf5c47210ef447d7ead801",
+    "locality": "international"
   }
 ]

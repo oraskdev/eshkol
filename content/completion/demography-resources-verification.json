@@ -1,0 +1,51 @@
+{
+  "checked": "2026-12-04T01:29:24.051530+00:00",
+  "release": "d885e65722ce2f13f5fe8d8559c73133909a3bcd",
+  "production": [
+    {
+      "url": "https://kitaalef.com/learn/demographic-age-denominator",
+      "title": "קוראים פירמידת גיל: יחס צעירים לעומת חלקם באוכלוסייה",
+      "source": "https://data.worldbank.org/indicator/SP.POP.DPND.YG?locations=IL"
+    },
+    {
+      "url": "https://kitaalef.com/worksheets/age-cards-boundaries",
+      "title": "מי נכנס לאיזו קבוצת גיל ביום הספירה?",
+      "source": "https://data.worldbank.org/indicator/SP.POP.DPND.YG?locations=IL"
+    },
+    {
+      "url": "https://kitaalef.com/worksheets/age-ratio-restore",
+      "title": "משחזרים טבלת אוכלוסייה מכותרת ומוצאים מידע חסר",
+      "source": "https://data.worldbank.org/indicator/SP.POP.DPND.YG?locations=IL"
+    },
+    {
+      "url": "https://kitaalef.com/learn/class-size-and-staff-ratio",
+      "title": "כמה תלמידים יש לכל מורה, ומה אי אפשר ללמוד מזה על גודל הכיתה?",
+      "source": "https://data.worldbank.org/indicator/SE.PRM.ENRL.TC.ZS?locations=IL"
+    },
+    {
+      "url": "https://kitaalef.com/worksheets/staff-ratio-merge",
+      "title": "שני בתי ספר מתאחדים: איך מחברים יחסי הוראה?",
+      "source": "https://data.worldbank.org/indicator/SE.PRM.ENRL.TC.ZS?locations=IL"
+    },
+    {
+      "url": "https://kitaalef.com/worksheets/staff-series-missing",
+      "title": "מה לכתוב ליד שנה ריקה בסדרת תלמידים למורה?",
+      "source": "https://data.worldbank.org/indicator/SE.PRM.ENRL.TC.ZS?locations=IL"
+    },
+    {
+      "url": "https://kitaalef.com/learn/density-land-weight",
+      "title": "מדוע מפת צפיפות ארצית מסתירה הבדלים בין אזורים?",
+      "source": "https://data.worldbank.org/indicator/EN.POP.DNST?locations=IL"
+    },
+    {
+      "url": "https://kitaalef.com/worksheets/density-island-water",
+      "title": "מפת האי: איזה שטח נכנס לחישוב צפיפות ביבשה?",
+      "source": "https://data.worldbank.org/indicator/EN.POP.DNST?locations=IL"
+    },
+    {
+      "url": "https://kitaalef.com/worksheets/density-map-same-shade",
+      "title": "שני אזורים באותו צבע: מה המקרא מסתיר?",
+      "source": "https://data.worldbank.org/indicator/EN.POP.DNST?locations=IL"
+    }
+  ]
+}

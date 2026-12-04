@@ -49,6 +49,7 @@ export async function writeJson(
       "paper-blind",
       "passage-blind-review",
       "author-revision",
+      "author-proof-revision",
     ].includes(stage) && !useDefaultModel
       ? solvingModel
       : editorialModel;
