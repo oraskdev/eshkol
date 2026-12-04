@@ -712,5 +712,1115 @@
     "url": "https://www.w3.org/TR/compositing-1/",
     "checkedAt": "2026-12-04",
     "sourceSha256": "0fb91119308e706a5e4df368a91fa3b43cd5fe8cd8f192418b2df0a30ba8a62b"
+  },
+  {
+    "lesson": "roots-anchor",
+    "sheets": [
+      "arch-post",
+      "root-scaling",
+      "root-audit"
+    ],
+    "issuer": "OpenStax",
+    "title": "5.1 Quadratic Functions - Algebra and Trigonometry 2e",
+    "scope": "מקור לעיקרון ולמונחים. התרחישים, הקלטים, החישובים ודפי החקירה נכתבו עבור KitaAlef.",
+    "printLabel": "OpenStax: quadratic",
+    "url": "https://openstax.org/books/algebra-and-trigonometry-2e/pages/5-1-quadratic-functions",
+    "checkedAt": "2026-12-04",
+    "sourceSha256": "1af211ad8761345234de9b3d11650ecb9f83492d8a419db03e4f78197c4b7b2c"
+  },
+  {
+    "lesson": "pursuit-start",
+    "sheets": [
+      "catch-post",
+      "finish-gate",
+      "catch-design"
+    ],
+    "issuer": "OpenStax",
+    "title": "2.2 Speed and Velocity - Physics",
+    "scope": "מקור לעיקרון ולמונחים. התרחישים, הקלטים, החישובים ודפי החקירה נכתבו עבור KitaAlef.",
+    "printLabel": "OpenStax: motion",
+    "url": "https://openstax.org/books/physics/pages/2-2-speed-and-velocity",
+    "checkedAt": "2026-12-04",
+    "sourceSha256": "a7f52024a86c5f0c23a631970cf9db5b8bec0cdb451e107a120edf71ac9b785a"
+  },
+  {
+    "lesson": "sample-spacing",
+    "sheets": [
+      "sample-log",
+      "sample-hole",
+      "sample-budget"
+    ],
+    "issuer": "OpenStax",
+    "title": "5.6 Ratios and Rate - Prealgebra 2e",
+    "scope": "מקור לעיקרון ולמונחים. התרחישים, הקלטים, החישובים ודפי החקירה נכתבו עבור KitaAlef.",
+    "printLabel": "OpenStax: ratios",
+    "url": "https://openstax.org/books/prealgebra-2e/pages/5-6-ratios-and-rate",
+    "checkedAt": "2026-12-04",
+    "sourceSha256": "9d3325453ea4228ffc0b852095ce1ff69c4c14c4f4a70425513001cf895d613e"
+  },
+  {
+    "lesson": "lens-pinhole-ratio",
+    "sheets": [
+      "pinhole-screen",
+      "pinhole-survey",
+      "pinhole-floor"
+    ],
+    "issuer": "OpenStax",
+    "title": "5.6 Ratios and Rate - Prealgebra 2e",
+    "scope": "מקור לעיקרון ולמונחים. התרחישים, הקלטים, החישובים ודפי החקירה נכתבו עבור KitaAlef.",
+    "printLabel": "OpenStax: ratios",
+    "url": "https://openstax.org/books/prealgebra-2e/pages/5-6-ratios-and-rate",
+    "checkedAt": "2026-12-04",
+    "sourceSha256": "9d3325453ea4228ffc0b852095ce1ff69c4c14c4f4a70425513001cf895d613e"
+  },
+  {
+    "lesson": "echo-delay-range",
+    "sheets": [
+      "echo-two-walls",
+      "echo-calibrate",
+      "echo-or-relay"
+    ],
+    "issuer": "OpenStax",
+    "title": "14.1 Speed of Sound, Frequency, and Wavelength - Physics",
+    "scope": "מקור לעיקרון ולמונחים. התרחישים, הקלטים, החישובים ודפי החקירה נכתבו עבור KitaAlef.",
+    "printLabel": "OpenStax: sound",
+    "url": "https://openstax.org/books/physics/pages/14-1-speed-of-sound-frequency-and-wavelength",
+    "checkedAt": "2026-12-04",
+    "sourceSha256": "7daba730ed3f0c4f35e68548c0eff7602106a694c9d7fde07e1b59b4dd63e93b"
+  },
+  {
+    "lesson": "slice-stop",
+    "sheets": [
+      "ticket-prefix",
+      "label-core",
+      "even-channel"
+    ],
+    "issuer": "Python Software Foundation",
+    "title": "Built-in Types — Python 3.15.2 documentation",
+    "scope": "מקור לעיקרון ולמונחים. התרחישים, הקלטים, החישובים ודפי החקירה נכתבו עבור KitaAlef.",
+    "printLabel": "Python: bits",
+    "url": "https://docs.python.org/3/library/stdtypes.html",
+    "checkedAt": "2026-12-04",
+    "sourceSha256": "c04c99ff5242b3bbae3d654819a6999f83df71e1bb2266960836727d2aba4419"
+  },
+  {
+    "lesson": "edge-clean",
+    "sheets": [
+      "trim-padding",
+      "trim-prefix",
+      "trim-trailer"
+    ],
+    "issuer": "Python Software Foundation",
+    "title": "Built-in Types — Python 3.15.2 documentation",
+    "scope": "מקור לעיקרון ולמונחים. התרחישים, הקלטים, החישובים ודפי החקירה נכתבו עבור KitaAlef.",
+    "printLabel": "Python: bits",
+    "url": "https://docs.python.org/3/library/stdtypes.html",
+    "checkedAt": "2026-12-04",
+    "sourceSha256": "c04c99ff5242b3bbae3d654819a6999f83df71e1bb2266960836727d2aba4419"
+  },
+  {
+    "lesson": "split-fields",
+    "sheets": [
+      "blank-columns",
+      "word-gap",
+      "first-colon"
+    ],
+    "issuer": "Python Software Foundation",
+    "title": "Built-in Types — Python 3.15.2 documentation",
+    "scope": "מקור לעיקרון ולמונחים. התרחישים, הקלטים, החישובים ודפי החקירה נכתבו עבור KitaAlef.",
+    "printLabel": "Python: bits",
+    "url": "https://docs.python.org/3/library/stdtypes.html",
+    "checkedAt": "2026-12-04",
+    "sourceSha256": "c04c99ff5242b3bbae3d654819a6999f83df71e1bb2266960836727d2aba4419"
+  },
+  {
+    "lesson": "alignment-fill",
+    "sheets": [
+      "signed-tag",
+      "ruler-ticks",
+      "stub-fill"
+    ],
+    "issuer": "Python Software Foundation",
+    "title": "Built-in Types — Python 3.15.2 documentation",
+    "scope": "מקור לעיקרון ולמונחים. התרחישים, הקלטים, החישובים ודפי החקירה נכתבו עבור KitaAlef.",
+    "printLabel": "Python: bits",
+    "url": "https://docs.python.org/3/library/stdtypes.html",
+    "checkedAt": "2026-12-04",
+    "sourceSha256": "c04c99ff5242b3bbae3d654819a6999f83df71e1bb2266960836727d2aba4419"
+  },
+  {
+    "lesson": "substring-locate",
+    "sheets": [
+      "first-marker",
+      "last-slash",
+      "next-beacon"
+    ],
+    "issuer": "Python Software Foundation",
+    "title": "Built-in Types — Python 3.15.2 documentation",
+    "scope": "מקור לעיקרון ולמונחים. התרחישים, הקלטים, החישובים ודפי החקירה נכתבו עבור KitaAlef.",
+    "printLabel": "Python: bits",
+    "url": "https://docs.python.org/3/library/stdtypes.html",
+    "checkedAt": "2026-12-04",
+    "sourceSha256": "c04c99ff5242b3bbae3d654819a6999f83df71e1bb2266960836727d2aba4419"
+  },
+  {
+    "lesson": "replace-policy",
+    "sheets": [
+      "single-coupon",
+      "pair-tiles",
+      "expand-tabsim"
+    ],
+    "issuer": "Python Software Foundation",
+    "title": "Built-in Types — Python 3.15.2 documentation",
+    "scope": "מקור לעיקרון ולמונחים. התרחישים, הקלטים, החישובים ודפי החקירה נכתבו עבור KitaAlef.",
+    "printLabel": "Python: bits",
+    "url": "https://docs.python.org/3/library/stdtypes.html",
+    "checkedAt": "2026-12-04",
+    "sourceSha256": "c04c99ff5242b3bbae3d654819a6999f83df71e1bb2266960836727d2aba4419"
+  },
+  {
+    "lesson": "unicode-scope",
+    "sheets": [
+      "decimal-gate",
+      "numeric-glyph",
+      "ascii-port"
+    ],
+    "issuer": "Python Software Foundation",
+    "title": "Built-in Types — Python 3.15.2 documentation",
+    "scope": "מקור לעיקרון ולמונחים. התרחישים, הקלטים, החישובים ודפי החקירה נכתבו עבור KitaAlef.",
+    "printLabel": "Python: bits",
+    "url": "https://docs.python.org/3/library/stdtypes.html",
+    "checkedAt": "2026-12-04",
+    "sourceSha256": "c04c99ff5242b3bbae3d654819a6999f83df71e1bb2266960836727d2aba4419"
+  },
+  {
+    "lesson": "case-fold",
+    "sheets": [
+      "fold-street",
+      "key-length",
+      "fold-labels"
+    ],
+    "issuer": "Python Software Foundation",
+    "title": "Built-in Types — Python 3.15.2 documentation",
+    "scope": "מקור לעיקרון ולמונחים. התרחישים, הקלטים, החישובים ודפי החקירה נכתבו עבור KitaAlef.",
+    "printLabel": "Python: bits",
+    "url": "https://docs.python.org/3/library/stdtypes.html",
+    "checkedAt": "2026-12-04",
+    "sourceSha256": "c04c99ff5242b3bbae3d654819a6999f83df71e1bb2266960836727d2aba4419"
+  },
+  {
+    "lesson": "join-separators",
+    "sheets": [
+      "route-ribbon",
+      "short-caption",
+      "line-estimate"
+    ],
+    "issuer": "Python Software Foundation",
+    "title": "Built-in Types — Python 3.15.2 documentation",
+    "scope": "מקור לעיקרון ולמונחים. התרחישים, הקלטים, החישובים ודפי החקירה נכתבו עבור KitaAlef.",
+    "printLabel": "Python: bits",
+    "url": "https://docs.python.org/3/library/stdtypes.html",
+    "checkedAt": "2026-12-04",
+    "sourceSha256": "c04c99ff5242b3bbae3d654819a6999f83df71e1bb2266960836727d2aba4419"
+  },
+  {
+    "lesson": "range-grid",
+    "sheets": [
+      "shutter-stops",
+      "reverse-dock",
+      "range-membership"
+    ],
+    "issuer": "Python Software Foundation",
+    "title": "Built-in functions — Python 3.15.2 documentation",
+    "scope": "מקור לעיקרון ולמונחים. התרחישים, הקלטים, החישובים ודפי החקירה נכתבו עבור KitaAlef.",
+    "printLabel": "Python: integer",
+    "url": "https://docs.python.org/3/library/functions.html#divmod",
+    "checkedAt": "2026-12-04",
+    "sourceSha256": "a8fba83bf39dd9c235b0f38f51d93b746cd81db42321dc607141bdd341deba4a"
+  },
+  {
+    "lesson": "quotient-buckets",
+    "sheets": [
+      "block-address",
+      "locker-bank",
+      "restore-offset"
+    ],
+    "issuer": "Python Software Foundation",
+    "title": "Built-in functions — Python 3.15.2 documentation",
+    "scope": "מקור לעיקרון ולמונחים. התרחישים, הקלטים, החישובים ודפי החקירה נכתבו עבור KitaAlef.",
+    "printLabel": "Python: integer",
+    "url": "https://docs.python.org/3/library/functions.html#divmod",
+    "checkedAt": "2026-12-04",
+    "sourceSha256": "a8fba83bf39dd9c235b0f38f51d93b746cd81db42321dc607141bdd341deba4a"
+  },
+  {
+    "lesson": "wrap-dial",
+    "sheets": [
+      "dial-back",
+      "forward-dial",
+      "dial-shortest"
+    ],
+    "issuer": "Python Software Foundation",
+    "title": "Built-in Types — Python 3.15.2 documentation",
+    "scope": "מקור לעיקרון ולמונחים. התרחישים, הקלטים, החישובים ודפי החקירה נכתבו עבור KitaAlef.",
+    "printLabel": "Python: bits",
+    "url": "https://docs.python.org/3/library/stdtypes.html",
+    "checkedAt": "2026-12-04",
+    "sourceSha256": "c04c99ff5242b3bbae3d654819a6999f83df71e1bb2266960836727d2aba4419"
+  },
+  {
+    "lesson": "pack-ceiling",
+    "sheets": [
+      "crate-count",
+      "split-batches",
+      "empty-slots"
+    ],
+    "issuer": "Python Software Foundation",
+    "title": "math — Mathematical functions — Python 3.15.2 documentation",
+    "scope": "מקור לעיקרון ולמונחים. התרחישים, הקלטים, החישובים ודפי החקירה נכתבו עבור KitaAlef.",
+    "printLabel": "Python: rounding",
+    "url": "https://docs.python.org/3/library/math.html",
+    "checkedAt": "2026-12-04",
+    "sourceSha256": "a002276aa761af110f1f6a856fd5cdf4e993872cb7188627126165cebfba6376"
+  },
+  {
+    "lesson": "integer-thresholds",
+    "sheets": [
+      "strict-vote",
+      "quorum-third",
+      "absent-budget"
+    ],
+    "issuer": "OpenStax",
+    "title": "2.4 Use a General Strategy to Solve Linear Equations - Elementary Algebra 2e",
+    "scope": "מקור לעיקרון ולמונחים. התרחישים, הקלטים, החישובים ודפי החקירה נכתבו עבור KitaAlef.",
+    "printLabel": "OpenStax: linear",
+    "url": "https://openstax.org/books/elementary-algebra-2e/pages/2-4-use-a-general-strategy-to-solve-linear-equations",
+    "checkedAt": "2026-12-04",
+    "sourceSha256": "463a9b7c25cff46da2f1eec080664c9d3cf5f3420109fe243366a474461da851"
+  },
+  {
+    "lesson": "overlap-interval",
+    "sheets": [
+      "room-overlap",
+      "room-union",
+      "free-gap"
+    ],
+    "issuer": "Python Software Foundation",
+    "title": "datetime — Basic date and time types — Python 3.15.2 documentation",
+    "scope": "מקור לעיקרון ולמונחים. התרחישים, הקלטים, החישובים ודפי החקירה נכתבו עבור KitaAlef.",
+    "printLabel": "Python: clock",
+    "url": "https://docs.python.org/3/library/datetime.html",
+    "checkedAt": "2026-12-04",
+    "sourceSha256": "2ea6108f742cd3cd9f8dc275f749140f025605762938a280f1492472a40afdf3"
+  },
+  {
+    "lesson": "half-open-seats",
+    "sheets": [
+      "inclusive-seats",
+      "inside-posts",
+      "even-seats"
+    ],
+    "issuer": "Python Software Foundation",
+    "title": "Built-in functions — Python 3.15.2 documentation",
+    "scope": "מקור לעיקרון ולמונחים. התרחישים, הקלטים, החישובים ודפי החקירה נכתבו עבור KitaAlef.",
+    "printLabel": "Python: integer",
+    "url": "https://docs.python.org/3/library/functions.html#divmod",
+    "checkedAt": "2026-12-04",
+    "sourceSha256": "a8fba83bf39dd9c235b0f38f51d93b746cd81db42321dc607141bdd341deba4a"
+  },
+  {
+    "lesson": "moving-baseline",
+    "sheets": [
+      "last-three",
+      "slide-delta",
+      "median-filter"
+    ],
+    "issuer": "Python Software Foundation",
+    "title": "statistics — Mathematical statistics functions — Python 3.15.2 documentation",
+    "scope": "מקור לעיקרון ולמונחים. התרחישים, הקלטים, החישובים ודפי החקירה נכתבו עבור KitaAlef.",
+    "printLabel": "Python: statistics",
+    "url": "https://docs.python.org/3/library/statistics.html",
+    "checkedAt": "2026-12-04",
+    "sourceSha256": "79c62ec532f0663433eac68faffeb969e1267a7b8a534e269c46dbfb30b9b07c"
+  },
+  {
+    "lesson": "run-changes",
+    "sheets": [
+      "switch-count",
+      "on-edges",
+      "state-runs"
+    ],
+    "issuer": "Python Software Foundation",
+    "title": "itertools — Functions creating iterators for efficient looping — Python 3.15.2 documentation",
+    "scope": "מקור לעיקרון ולמונחים. התרחישים, הקלטים, החישובים ודפי החקירה נכתבו עבור KitaAlef.",
+    "printLabel": "Python: sequence",
+    "url": "https://docs.python.org/3/library/itertools.html#itertools.accumulate",
+    "checkedAt": "2026-12-04",
+    "sourceSha256": "d098c09469e736145e516ba287fd17d87397ddbd640376bbdeee6ac036ced729"
+  },
+  {
+    "lesson": "prefix-balances",
+    "sheets": [
+      "lowest-stock",
+      "seed-stock",
+      "limit-breaches"
+    ],
+    "issuer": "Python Software Foundation",
+    "title": "itertools — Functions creating iterators for efficient looping — Python 3.15.2 documentation",
+    "scope": "מקור לעיקרון ולמונחים. התרחישים, הקלטים, החישובים ודפי החקירה נכתבו עבור KitaAlef.",
+    "printLabel": "Python: sequence",
+    "url": "https://docs.python.org/3/library/itertools.html#itertools.accumulate",
+    "checkedAt": "2026-12-04",
+    "sourceSha256": "d098c09469e736145e516ba287fd17d87397ddbd640376bbdeee6ac036ced729"
+  },
+  {
+    "lesson": "finite-differences",
+    "sheets": [
+      "curve-second",
+      "curve-next",
+      "curve-missing"
+    ],
+    "issuer": "OpenStax",
+    "title": "5.1 Quadratic Functions - Algebra and Trigonometry 2e",
+    "scope": "מקור לעיקרון ולמונחים. התרחישים, הקלטים, החישובים ודפי החקירה נכתבו עבור KitaAlef.",
+    "printLabel": "OpenStax: quadratic",
+    "url": "https://openstax.org/books/algebra-and-trigonometry-2e/pages/5-1-quadratic-functions",
+    "checkedAt": "2026-12-04",
+    "sourceSha256": "1af211ad8761345234de9b3d11650ecb9f83492d8a419db03e4f78197c4b7b2c"
+  },
+  {
+    "lesson": "set-containment",
+    "sheets": [
+      "kit-required",
+      "kit-extension",
+      "kit-coverage"
+    ],
+    "issuer": "Python Software Foundation",
+    "title": "Built-in Types — Python 3.15.2 documentation",
+    "scope": "מקור לעיקרון ולמונחים. התרחישים, הקלטים, החישובים ודפי החקירה נכתבו עבור KitaAlef.",
+    "printLabel": "Python: bits",
+    "url": "https://docs.python.org/3/library/stdtypes.html",
+    "checkedAt": "2026-12-04",
+    "sourceSha256": "c04c99ff5242b3bbae3d654819a6999f83df71e1bb2266960836727d2aba4419"
+  },
+  {
+    "lesson": "parity-toggles",
+    "sheets": [
+      "lamp-a",
+      "lamp-count",
+      "lamp-service"
+    ],
+    "issuer": "Python Software Foundation",
+    "title": "Built-in Types — Python 3.15.2 documentation",
+    "scope": "מקור לעיקרון ולמונחים. התרחישים, הקלטים, החישובים ודפי החקירה נכתבו עבור KitaAlef.",
+    "printLabel": "Python: bits",
+    "url": "https://docs.python.org/3/library/stdtypes.html",
+    "checkedAt": "2026-12-04",
+    "sourceSha256": "c04c99ff5242b3bbae3d654819a6999f83df71e1bb2266960836727d2aba4419"
+  },
+  {
+    "lesson": "bit-masks",
+    "sheets": [
+      "mask-read",
+      "mask-enable",
+      "mask-toggle"
+    ],
+    "issuer": "Python Software Foundation",
+    "title": "Built-in Types — Python 3.15.2 documentation",
+    "scope": "מקור לעיקרון ולמונחים. התרחישים, הקלטים, החישובים ודפי החקירה נכתבו עבור KitaAlef.",
+    "printLabel": "Python: bits",
+    "url": "https://docs.python.org/3/library/stdtypes.html",
+    "checkedAt": "2026-12-04",
+    "sourceSha256": "c04c99ff5242b3bbae3d654819a6999f83df71e1bb2266960836727d2aba4419"
+  },
+  {
+    "lesson": "bit-fields",
+    "sheets": [
+      "nibble-id",
+      "mid-sensor",
+      "pack-colour"
+    ],
+    "issuer": "Python Software Foundation",
+    "title": "Built-in Types — Python 3.15.2 documentation",
+    "scope": "מקור לעיקרון ולמונחים. התרחישים, הקלטים, החישובים ודפי החקירה נכתבו עבור KitaAlef.",
+    "printLabel": "Python: bits",
+    "url": "https://docs.python.org/3/library/stdtypes.html",
+    "checkedAt": "2026-12-04",
+    "sourceSha256": "c04c99ff5242b3bbae3d654819a6999f83df71e1bb2266960836727d2aba4419"
+  },
+  {
+    "lesson": "binary-capacity",
+    "sheets": [
+      "unsigned-width",
+      "state-width",
+      "unused-codes"
+    ],
+    "issuer": "Python Software Foundation",
+    "title": "Built-in Types — Python 3.15.2 documentation",
+    "scope": "מקור לעיקרון ולמונחים. התרחישים, הקלטים, החישובים ודפי החקירה נכתבו עבור KitaAlef.",
+    "printLabel": "Python: bits",
+    "url": "https://docs.python.org/3/library/stdtypes.html",
+    "checkedAt": "2026-12-04",
+    "sourceSha256": "c04c99ff5242b3bbae3d654819a6999f83df71e1bb2266960836727d2aba4419"
+  },
+  {
+    "lesson": "reduced-ratio",
+    "sheets": [
+      "mix-signature",
+      "mix-packets",
+      "recipe-fit"
+    ],
+    "issuer": "Python Software Foundation",
+    "title": "math — Mathematical functions — Python 3.15.2 documentation",
+    "scope": "מקור לעיקרון ולמונחים. התרחישים, הקלטים, החישובים ודפי החקירה נכתבו עבור KitaAlef.",
+    "printLabel": "Python: rounding",
+    "url": "https://docs.python.org/3/library/math.html",
+    "checkedAt": "2026-12-04",
+    "sourceSha256": "a002276aa761af110f1f6a856fd5cdf4e993872cb7188627126165cebfba6376"
+  },
+  {
+    "lesson": "tiling-divisors",
+    "sheets": [
+      "tile-candidate",
+      "tile-options",
+      "tile-delivery"
+    ],
+    "issuer": "Python Software Foundation",
+    "title": "math — Mathematical functions — Python 3.15.2 documentation",
+    "scope": "מקור לעיקרון ולמונחים. התרחישים, הקלטים, החישובים ודפי החקירה נכתבו עבור KitaAlef.",
+    "printLabel": "Python: rounding",
+    "url": "https://docs.python.org/3/library/math.html",
+    "checkedAt": "2026-12-04",
+    "sourceSha256": "a002276aa761af110f1f6a856fd5cdf4e993872cb7188627126165cebfba6376"
+  },
+  {
+    "lesson": "cycle-orders",
+    "sheets": [
+      "wheel-return",
+      "wheel-reach",
+      "wheel-laps"
+    ],
+    "issuer": "Python Software Foundation",
+    "title": "math — Mathematical functions — Python 3.15.2 documentation",
+    "scope": "מקור לעיקרון ולמונחים. התרחישים, הקלטים, החישובים ודפי החקירה נכתבו עבור KitaAlef.",
+    "printLabel": "Python: rounding",
+    "url": "https://docs.python.org/3/library/math.html",
+    "checkedAt": "2026-12-04",
+    "sourceSha256": "a002276aa761af110f1f6a856fd5cdf4e993872cb7188627126165cebfba6376"
+  },
+  {
+    "lesson": "integer-roots",
+    "sheets": [
+      "square-stock",
+      "square-inspect",
+      "square-upgrade"
+    ],
+    "issuer": "Python Software Foundation",
+    "title": "math — Mathematical functions — Python 3.15.2 documentation",
+    "scope": "מקור לעיקרון ולמונחים. התרחישים, הקלטים, החישובים ודפי החקירה נכתבו עבור KitaAlef.",
+    "printLabel": "Python: rounding",
+    "url": "https://docs.python.org/3/library/math.html",
+    "checkedAt": "2026-12-04",
+    "sourceSha256": "a002276aa761af110f1f6a856fd5cdf4e993872cb7188627126165cebfba6376"
+  },
+  {
+    "lesson": "weighted-centre",
+    "sheets": [
+      "balance-location",
+      "balance-add",
+      "balance-inverse"
+    ],
+    "issuer": "OpenStax",
+    "title": "5.6 Ratios and Rate - Prealgebra 2e",
+    "scope": "מקור לעיקרון ולמונחים. התרחישים, הקלטים, החישובים ודפי החקירה נכתבו עבור KitaAlef.",
+    "printLabel": "OpenStax: ratios",
+    "url": "https://openstax.org/books/prealgebra-2e/pages/5-6-ratios-and-rate",
+    "checkedAt": "2026-12-04",
+    "sourceSha256": "9d3325453ea4228ffc0b852095ce1ff69c4c14c4f4a70425513001cf895d613e"
+  },
+  {
+    "lesson": "parallel-resistance",
+    "sheets": [
+      "branch-current",
+      "parallel-pair",
+      "lost-branch"
+    ],
+    "issuer": "OpenStax",
+    "title": "19.1 Ohm's law - Physics",
+    "scope": "מקור לעיקרון ולמונחים. התרחישים, הקלטים, החישובים ודפי החקירה נכתבו עבור KitaAlef.",
+    "printLabel": "OpenStax: circuits",
+    "url": "https://openstax.org/books/physics/pages/19-1-ohms-law",
+    "checkedAt": "2026-12-04",
+    "sourceSha256": "b858a015b8913666c98c5e40d0c52716527633cb8797fd9dbd8028c7d4b1f1c8"
+  },
+  {
+    "lesson": "divider-voltage",
+    "sheets": [
+      "divider-low",
+      "divider-target",
+      "divider-scale"
+    ],
+    "issuer": "OpenStax",
+    "title": "19.1 Ohm's law - Physics",
+    "scope": "מקור לעיקרון ולמונחים. התרחישים, הקלטים, החישובים ודפי החקירה נכתבו עבור KitaAlef.",
+    "printLabel": "OpenStax: circuits",
+    "url": "https://openstax.org/books/physics/pages/19-1-ohms-law",
+    "checkedAt": "2026-12-04",
+    "sourceSha256": "b858a015b8913666c98c5e40d0c52716527633cb8797fd9dbd8028c7d4b1f1c8"
+  },
+  {
+    "lesson": "meter-energy",
+    "sheets": [
+      "duty-energy",
+      "energy-duration",
+      "meter-mean"
+    ],
+    "issuer": "OpenStax",
+    "title": "9.1 Work, Power, and the Work–Energy Theorem - Physics",
+    "scope": "מקור לעיקרון ולמונחים. התרחישים, הקלטים, החישובים ודפי החקירה נכתבו עבור KitaAlef.",
+    "printLabel": "OpenStax: energy",
+    "url": "https://openstax.org/books/physics/pages/9-1-work-power-and-the-work-energy-theorem",
+    "checkedAt": "2026-12-04",
+    "sourceSha256": "df637c0f3daebac2c7ce4babe0e4ce4920b6ccccc3574887425bd15d4ae57dd7"
+  },
+  {
+    "lesson": "work-projection",
+    "sheets": [
+      "parallel-work",
+      "net-work",
+      "work-recover"
+    ],
+    "issuer": "OpenStax",
+    "title": "9.1 Work, Power, and the Work–Energy Theorem - Physics",
+    "scope": "מקור לעיקרון ולמונחים. התרחישים, הקלטים, החישובים ודפי החקירה נכתבו עבור KitaAlef.",
+    "printLabel": "OpenStax: energy",
+    "url": "https://openstax.org/books/physics/pages/9-1-work-power-and-the-work-energy-theorem",
+    "checkedAt": "2026-12-04",
+    "sourceSha256": "df637c0f3daebac2c7ce4babe0e4ce4920b6ccccc3574887425bd15d4ae57dd7"
+  },
+  {
+    "lesson": "wave-fronts",
+    "sheets": [
+      "crest-map",
+      "wave-speed",
+      "crest-arrival"
+    ],
+    "issuer": "OpenStax",
+    "title": "13.2 Wave Properties: Speed, Amplitude, Frequency, and Period - Physics",
+    "scope": "מקור לעיקרון ולמונחים. התרחישים, הקלטים, החישובים ודפי החקירה נכתבו עבור KitaAlef.",
+    "printLabel": "OpenStax: waves",
+    "url": "https://openstax.org/books/physics/pages/13-2-wave-properties-speed-amplitude-frequency-and-period",
+    "checkedAt": "2026-12-04",
+    "sourceSha256": "8772b4f0f5e7f5f5e3d83eaec2c6175f8b551c1e51ee11231902b3bb4e4a5750"
+  },
+  {
+    "lesson": "period-frequency",
+    "sheets": [
+      "cycle-period",
+      "frequency-ms",
+      "full-periods"
+    ],
+    "issuer": "OpenStax",
+    "title": "13.2 Wave Properties: Speed, Amplitude, Frequency, and Period - Physics",
+    "scope": "מקור לעיקרון ולמונחים. התרחישים, הקלטים, החישובים ודפי החקירה נכתבו עבור KitaAlef.",
+    "printLabel": "OpenStax: waves",
+    "url": "https://openstax.org/books/physics/pages/13-2-wave-properties-speed-amplitude-frequency-and-period",
+    "checkedAt": "2026-12-04",
+    "sourceSha256": "8772b4f0f5e7f5f5e3d83eaec2c6175f8b551c1e51ee11231902b3bb4e4a5750"
+  },
+  {
+    "lesson": "round-trip-speed",
+    "sheets": [
+      "round-trip-rate",
+      "time-share",
+      "return-target"
+    ],
+    "issuer": "OpenStax",
+    "title": "2.2 Speed and Velocity - Physics",
+    "scope": "מקור לעיקרון ולמונחים. התרחישים, הקלטים, החישובים ודפי החקירה נכתבו עבור KitaAlef.",
+    "printLabel": "OpenStax: motion",
+    "url": "https://openstax.org/books/physics/pages/2-2-speed-and-velocity",
+    "checkedAt": "2026-12-04",
+    "sourceSha256": "a7f52024a86c5f0c23a631970cf9db5b8bec0cdb451e107a120edf71ac9b785a"
+  },
+  {
+    "lesson": "tank-blending",
+    "sheets": [
+      "blend-equal",
+      "blend-pair",
+      "blend-withdraw"
+    ],
+    "issuer": "OpenStax",
+    "title": "5.6 Ratios and Rate - Prealgebra 2e",
+    "scope": "מקור לעיקרון ולמונחים. התרחישים, הקלטים, החישובים ודפי החקירה נכתבו עבור KitaAlef.",
+    "printLabel": "OpenStax: ratios",
+    "url": "https://openstax.org/books/prealgebra-2e/pages/5-6-ratios-and-rate",
+    "checkedAt": "2026-12-04",
+    "sourceSha256": "9d3325453ea4228ffc0b852095ce1ff69c4c14c4f4a70425513001cf895d613e"
+  },
+  {
+    "lesson": "yield-loss",
+    "sheets": [
+      "two-yields",
+      "yield-reverse",
+      "reject-stage"
+    ],
+    "issuer": "OpenStax",
+    "title": "6.2 Solve General Applications of Percent - Prealgebra 2e",
+    "scope": "מקור לעיקרון ולמונחים. התרחישים, הקלטים, החישובים ודפי החקירה נכתבו עבור KitaAlef.",
+    "printLabel": "OpenStax: percent",
+    "url": "https://openstax.org/books/prealgebra-2e/pages/6-2-solve-general-applications-of-percent",
+    "checkedAt": "2026-12-04",
+    "sourceSha256": "0a3bdc71f6b0b09798e577317b733657163faac9cda1a0fc5774d78a06ab93b2"
+  },
+  {
+    "lesson": "population-merge",
+    "sheets": [
+      "missing-member",
+      "remove-cohort",
+      "target-last"
+    ],
+    "issuer": "Python Software Foundation",
+    "title": "statistics — Mathematical statistics functions — Python 3.15.2 documentation",
+    "scope": "מקור לעיקרון ולמונחים. התרחישים, הקלטים, החישובים ודפי החקירה נכתבו עבור KitaAlef.",
+    "printLabel": "Python: statistics",
+    "url": "https://docs.python.org/3/library/statistics.html",
+    "checkedAt": "2026-12-04",
+    "sourceSha256": "79c62ec532f0663433eac68faffeb969e1267a7b8a534e269c46dbfb30b9b07c"
+  },
+  {
+    "lesson": "weighted-picks",
+    "sheets": [
+      "ticket-weight",
+      "weight-bonus",
+      "prize-mean"
+    ],
+    "issuer": "OpenStax",
+    "title": "3.1 Terminology - Introductory Statistics 2e",
+    "scope": "מקור לעיקרון ולמונחים. התרחישים, הקלטים, החישובים ודפי החקירה נכתבו עבור KitaAlef.",
+    "printLabel": "OpenStax: probability",
+    "url": "https://openstax.org/books/introductory-statistics-2e/pages/3-1-terminology",
+    "checkedAt": "2026-12-04",
+    "sourceSha256": "7a9370177be271c3f6f037f7a9f254dc58db29d715b865ae621839f70304e0e5"
+  },
+  {
+    "lesson": "dice-events",
+    "sheets": [
+      "dice-total",
+      "dice-distance",
+      "dice-max"
+    ],
+    "issuer": "OpenStax",
+    "title": "3.1 Terminology - Introductory Statistics 2e",
+    "scope": "מקור לעיקרון ולמונחים. התרחישים, הקלטים, החישובים ודפי החקירה נכתבו עבור KitaAlef.",
+    "printLabel": "OpenStax: probability",
+    "url": "https://openstax.org/books/introductory-statistics-2e/pages/3-1-terminology",
+    "checkedAt": "2026-12-04",
+    "sourceSha256": "7a9370177be271c3f6f037f7a9f254dc58db29d715b865ae621839f70304e0e5"
+  },
+  {
+    "lesson": "sample-orders",
+    "sheets": [
+      "two-offices",
+      "pair-committee",
+      "fixed-chair"
+    ],
+    "issuer": "Python Software Foundation",
+    "title": "itertools — Functions creating iterators for efficient looping — Python 3.15.2 documentation",
+    "scope": "מקור לעיקרון ולמונחים. התרחישים, הקלטים, החישובים ודפי החקירה נכתבו עבור KitaAlef.",
+    "printLabel": "Python: counting",
+    "url": "https://docs.python.org/3/library/itertools.html",
+    "checkedAt": "2026-12-04",
+    "sourceSha256": "d098c09469e736145e516ba287fd17d87397ddbd640376bbdeee6ac036ced729"
+  },
+  {
+    "lesson": "multiset-arrange",
+    "sheets": [
+      "identical-pair",
+      "two-colours-row",
+      "anagram-stock"
+    ],
+    "issuer": "Python Software Foundation",
+    "title": "itertools — Functions creating iterators for efficient looping — Python 3.15.2 documentation",
+    "scope": "מקור לעיקרון ולמונחים. התרחישים, הקלטים, החישובים ודפי החקירה נכתבו עבור KitaAlef.",
+    "printLabel": "Python: counting",
+    "url": "https://docs.python.org/3/library/itertools.html",
+    "checkedAt": "2026-12-04",
+    "sourceSha256": "d098c09469e736145e516ba287fd17d87397ddbd640376bbdeee6ac036ced729"
+  },
+  {
+    "lesson": "pigeonhole-guarantee",
+    "sheets": [
+      "force-pair",
+      "force-triple",
+      "largest-stack"
+    ],
+    "issuer": "Python Software Foundation",
+    "title": "Built-in functions — Python 3.15.2 documentation",
+    "scope": "מקור לעיקרון ולמונחים. התרחישים, הקלטים, החישובים ודפי החקירה נכתבו עבור KitaAlef.",
+    "printLabel": "Python: integer",
+    "url": "https://docs.python.org/3/library/functions.html#divmod",
+    "checkedAt": "2026-12-04",
+    "sourceSha256": "a8fba83bf39dd9c235b0f38f51d93b746cd81db42321dc607141bdd341deba4a"
+  },
+  {
+    "lesson": "cumulative-bands",
+    "sheets": [
+      "band-middle",
+      "band-audit",
+      "band-rank"
+    ],
+    "issuer": "Python Software Foundation",
+    "title": "statistics — Mathematical statistics functions — Python 3.15.2 documentation",
+    "scope": "מקור לעיקרון ולמונחים. התרחישים, הקלטים, החישובים ודפי החקירה נכתבו עבור KitaAlef.",
+    "printLabel": "Python: statistics",
+    "url": "https://docs.python.org/3/library/statistics.html",
+    "checkedAt": "2026-12-04",
+    "sourceSha256": "79c62ec532f0663433eac68faffeb969e1267a7b8a534e269c46dbfb30b9b07c"
+  },
+  {
+    "lesson": "hist-bin-edges",
+    "sheets": [
+      "bin-index",
+      "bin-count",
+      "bin-last"
+    ],
+    "issuer": "Python Software Foundation",
+    "title": "statistics — Mathematical statistics functions — Python 3.15.2 documentation",
+    "scope": "מקור לעיקרון ולמונחים. התרחישים, הקלטים, החישובים ודפי החקירה נכתבו עבור KitaAlef.",
+    "printLabel": "Python: statistics",
+    "url": "https://docs.python.org/3/library/statistics.html",
+    "checkedAt": "2026-12-04",
+    "sourceSha256": "79c62ec532f0663433eac68faffeb969e1267a7b8a534e269c46dbfb30b9b07c"
+  },
+  {
+    "lesson": "normalise-score",
+    "sheets": [
+      "slider-position",
+      "restore-slider",
+      "clip-signal"
+    ],
+    "issuer": "Python Software Foundation",
+    "title": "statistics — Mathematical statistics functions — Python 3.15.2 documentation",
+    "scope": "מקור לעיקרון ולמונחים. התרחישים, הקלטים, החישובים ודפי החקירה נכתבו עבור KitaAlef.",
+    "printLabel": "Python: statistics",
+    "url": "https://docs.python.org/3/library/statistics.html",
+    "checkedAt": "2026-12-04",
+    "sourceSha256": "79c62ec532f0663433eac68faffeb969e1267a7b8a534e269c46dbfb30b9b07c"
+  },
+  {
+    "lesson": "percentile-nearest",
+    "sheets": [
+      "rank-location",
+      "quartile-card",
+      "rank-ties"
+    ],
+    "issuer": "Python Software Foundation",
+    "title": "statistics — Mathematical statistics functions — Python 3.15.2 documentation",
+    "scope": "מקור לעיקרון ולמונחים. התרחישים, הקלטים, החישובים ודפי החקירה נכתבו עבור KitaAlef.",
+    "printLabel": "Python: statistics",
+    "url": "https://docs.python.org/3/library/statistics.html",
+    "checkedAt": "2026-12-04",
+    "sourceSha256": "79c62ec532f0663433eac68faffeb969e1267a7b8a534e269c46dbfb30b9b07c"
+  },
+  {
+    "lesson": "manhattan-geometry",
+    "sheets": [
+      "grid-meter",
+      "grid-radius",
+      "exact-steps"
+    ],
+    "issuer": "OpenStax",
+    "title": "5.6 Ratios and Rate - Prealgebra 2e",
+    "scope": "מקור לעיקרון ולמונחים. התרחישים, הקלטים, החישובים ודפי החקירה נכתבו עבור KitaAlef.",
+    "printLabel": "OpenStax: ratios",
+    "url": "https://openstax.org/books/prealgebra-2e/pages/5-6-ratios-and-rate",
+    "checkedAt": "2026-12-04",
+    "sourceSha256": "9d3325453ea4228ffc0b852095ce1ff69c4c14c4f4a70425513001cf895d613e"
+  },
+  {
+    "lesson": "chebyshev-walk",
+    "sheets": [
+      "king-distance",
+      "diagonal-budget",
+      "square-reach"
+    ],
+    "issuer": "OpenStax",
+    "title": "5.6 Ratios and Rate - Prealgebra 2e",
+    "scope": "מקור לעיקרון ולמונחים. התרחישים, הקלטים, החישובים ודפי החקירה נכתבו עבור KitaAlef.",
+    "printLabel": "OpenStax: ratios",
+    "url": "https://openstax.org/books/prealgebra-2e/pages/5-6-ratios-and-rate",
+    "checkedAt": "2026-12-04",
+    "sourceSha256": "9d3325453ea4228ffc0b852095ce1ff69c4c14c4f4a70425513001cf895d613e"
+  },
+  {
+    "lesson": "rect-crop",
+    "sheets": [
+      "crop-width",
+      "crop-area",
+      "crop-padding"
+    ],
+    "issuer": "OpenStax",
+    "title": "9.7 Solve a Formula for a Specific Variable - Prealgebra 2e",
+    "scope": "מקור לעיקרון ולמונחים. התרחישים, הקלטים, החישובים ודפי החקירה נכתבו עבור KitaAlef.",
+    "printLabel": "OpenStax: scale",
+    "url": "https://openstax.org/books/prealgebra-2e/pages/9-7-solve-a-formula-for-a-specific-variable",
+    "checkedAt": "2026-12-04",
+    "sourceSha256": "596fee0e57562c906452b19efeb3da97ff8a8d862f2cd9a11070e17a5d928f67"
+  },
+  {
+    "lesson": "aspect-fit",
+    "sheets": [
+      "contain-ratio",
+      "cover-ratio",
+      "letterbox-bars"
+    ],
+    "issuer": "OpenStax",
+    "title": "5.6 Ratios and Rate - Prealgebra 2e",
+    "scope": "מקור לעיקרון ולמונחים. התרחישים, הקלטים, החישובים ודפי החקירה נכתבו עבור KitaAlef.",
+    "printLabel": "OpenStax: ratios",
+    "url": "https://openstax.org/books/prealgebra-2e/pages/5-6-ratios-and-rate",
+    "checkedAt": "2026-12-04",
+    "sourceSha256": "9d3325453ea4228ffc0b852095ce1ff69c4c14c4f4a70425513001cf895d613e"
+  },
+  {
+    "lesson": "raster-stride",
+    "sheets": [
+      "row-padding",
+      "frame-bytes",
+      "pixel-address"
+    ],
+    "issuer": "Python Software Foundation",
+    "title": "Built-in functions — Python 3.15.2 documentation",
+    "scope": "מקור לעיקרון ולמונחים. התרחישים, הקלטים, החישובים ודפי החקירה נכתבו עבור KitaAlef.",
+    "printLabel": "Python: integer",
+    "url": "https://docs.python.org/3/library/functions.html#divmod",
+    "checkedAt": "2026-12-04",
+    "sourceSha256": "a8fba83bf39dd9c235b0f38f51d93b746cd81db42321dc607141bdd341deba4a"
+  },
+  {
+    "lesson": "palette-storage",
+    "sheets": [
+      "palette-bits",
+      "palette-packed",
+      "palette-break"
+    ],
+    "issuer": "Python Software Foundation",
+    "title": "Built-in Types — Python 3.15.2 documentation",
+    "scope": "מקור לעיקרון ולמונחים. התרחישים, הקלטים, החישובים ודפי החקירה נכתבו עבור KitaAlef.",
+    "printLabel": "Python: bits",
+    "url": "https://docs.python.org/3/library/stdtypes.html",
+    "checkedAt": "2026-12-04",
+    "sourceSha256": "c04c99ff5242b3bbae3d654819a6999f83df71e1bb2266960836727d2aba4419"
+  },
+  {
+    "lesson": "frame-timing",
+    "sheets": [
+      "frame-start",
+      "clip-duration",
+      "frame-lookup"
+    ],
+    "issuer": "OpenStax",
+    "title": "5.6 Ratios and Rate - Prealgebra 2e",
+    "scope": "מקור לעיקרון ולמונחים. התרחישים, הקלטים, החישובים ודפי החקירה נכתבו עבור KitaAlef.",
+    "printLabel": "OpenStax: ratios",
+    "url": "https://openstax.org/books/prealgebra-2e/pages/5-6-ratios-and-rate",
+    "checkedAt": "2026-12-04",
+    "sourceSha256": "9d3325453ea4228ffc0b852095ce1ff69c4c14c4f4a70425513001cf895d613e"
+  },
+  {
+    "lesson": "audio-quantisation",
+    "sheets": [
+      "quant-code",
+      "quant-error",
+      "saturate-level"
+    ],
+    "issuer": "Python Software Foundation",
+    "title": "math — Mathematical functions — Python 3.15.2 documentation",
+    "scope": "מקור לעיקרון ולמונחים. התרחישים, הקלטים, החישובים ודפי החקירה נכתבו עבור KitaAlef.",
+    "printLabel": "Python: rounding",
+    "url": "https://docs.python.org/3/library/math.html",
+    "checkedAt": "2026-12-04",
+    "sourceSha256": "a002276aa761af110f1f6a856fd5cdf4e993872cb7188627126165cebfba6376"
+  },
+  {
+    "lesson": "string-rotation",
+    "sheets": [
+      "marquee-step",
+      "drum-offset",
+      "rotation-check"
+    ],
+    "issuer": "Python Software Foundation",
+    "title": "Built-in Types — Python 3.15.2 documentation",
+    "scope": "מקור לעיקרון ולמונחים. התרחישים, הקלטים, החישובים ודפי החקירה נכתבו עבור KitaAlef.",
+    "printLabel": "Python: bits",
+    "url": "https://docs.python.org/3/library/stdtypes.html",
+    "checkedAt": "2026-12-04",
+    "sourceSha256": "c04c99ff5242b3bbae3d654819a6999f83df71e1bb2266960836727d2aba4419"
+  },
+  {
+    "lesson": "mirror-strings",
+    "sheets": [
+      "mirror-exact",
+      "mirror-repair",
+      "mirror-build"
+    ],
+    "issuer": "Python Software Foundation",
+    "title": "Built-in Types — Python 3.15.2 documentation",
+    "scope": "מקור לעיקרון ולמונחים. התרחישים, הקלטים, החישובים ודפי החקירה נכתבו עבור KitaAlef.",
+    "printLabel": "Python: bits",
+    "url": "https://docs.python.org/3/library/stdtypes.html",
+    "checkedAt": "2026-12-04",
+    "sourceSha256": "c04c99ff5242b3bbae3d654819a6999f83df71e1bb2266960836727d2aba4419"
+  },
+  {
+    "lesson": "set-symmetric",
+    "sheets": [
+      "edition-adds",
+      "edition-churn",
+      "edition-net"
+    ],
+    "issuer": "Python Software Foundation",
+    "title": "Built-in Types — Python 3.15.2 documentation",
+    "scope": "מקור לעיקרון ולמונחים. התרחישים, הקלטים, החישובים ודפי החקירה נכתבו עבור KitaAlef.",
+    "printLabel": "Python: bits",
+    "url": "https://docs.python.org/3/library/stdtypes.html",
+    "checkedAt": "2026-12-04",
+    "sourceSha256": "c04c99ff5242b3bbae3d654819a6999f83df71e1bb2266960836727d2aba4419"
+  },
+  {
+    "lesson": "inventory-multiset",
+    "sheets": [
+      "order-short",
+      "kit-output",
+      "left-on-shelf"
+    ],
+    "issuer": "Python Software Foundation",
+    "title": "Built-in Types — Python 3.15.2 documentation",
+    "scope": "מקור לעיקרון ולמונחים. התרחישים, הקלטים, החישובים ודפי החקירה נכתבו עבור KitaAlef.",
+    "printLabel": "Python: bits",
+    "url": "https://docs.python.org/3/library/stdtypes.html",
+    "checkedAt": "2026-12-04",
+    "sourceSha256": "c04c99ff5242b3bbae3d654819a6999f83df71e1bb2266960836727d2aba4419"
+  },
+  {
+    "lesson": "sliding-substrings",
+    "sheets": [
+      "pair-window",
+      "triplet-vocab",
+      "window-coverage"
+    ],
+    "issuer": "Python Software Foundation",
+    "title": "Built-in Types — Python 3.15.2 documentation",
+    "scope": "מקור לעיקרון ולמונחים. התרחישים, הקלטים, החישובים ודפי החקירה נכתבו עבור KitaAlef.",
+    "printLabel": "Python: bits",
+    "url": "https://docs.python.org/3/library/stdtypes.html",
+    "checkedAt": "2026-12-04",
+    "sourceSha256": "c04c99ff5242b3bbae3d654819a6999f83df71e1bb2266960836727d2aba4419"
+  },
+  {
+    "lesson": "table-transpose",
+    "sheets": [
+      "column-load",
+      "transpose-card",
+      "transpose-address"
+    ],
+    "issuer": "Python Software Foundation",
+    "title": "Built-in Types — Python 3.15.2 documentation",
+    "scope": "מקור לעיקרון ולמונחים. התרחישים, הקלטים, החישובים ודפי החקירה נכתבו עבור KitaAlef.",
+    "printLabel": "Python: bits",
+    "url": "https://docs.python.org/3/library/stdtypes.html",
+    "checkedAt": "2026-12-04",
+    "sourceSha256": "c04c99ff5242b3bbae3d654819a6999f83df71e1bb2266960836727d2aba4419"
+  },
+  {
+    "lesson": "matrix-triangle",
+    "sheets": [
+      "self-events",
+      "pair-once",
+      "reciprocal-check"
+    ],
+    "issuer": "Python Software Foundation",
+    "title": "Built-in functions — Python 3.15.2 documentation",
+    "scope": "מקור לעיקרון ולמונחים. התרחישים, הקלטים, החישובים ודפי החקירה נכתבו עבור KitaAlef.",
+    "printLabel": "Python: integer",
+    "url": "https://docs.python.org/3/library/functions.html#divmod",
+    "checkedAt": "2026-12-04",
+    "sourceSha256": "a8fba83bf39dd9c235b0f38f51d93b746cd81db42321dc607141bdd341deba4a"
+  },
+  {
+    "lesson": "greedy-coins",
+    "sheets": [
+      "greedy-till",
+      "two-coin-test",
+      "coin-lower-bound"
+    ],
+    "issuer": "Python Software Foundation",
+    "title": "Built-in functions — Python 3.15.2 documentation",
+    "scope": "מקור לעיקרון ולמונחים. התרחישים, הקלטים, החישובים ודפי החקירה נכתבו עבור KitaAlef.",
+    "printLabel": "Python: integer",
+    "url": "https://docs.python.org/3/library/functions.html#divmod",
+    "checkedAt": "2026-12-04",
+    "sourceSha256": "a8fba83bf39dd9c235b0f38f51d93b746cd81db42321dc607141bdd341deba4a"
+  },
+  {
+    "lesson": "calendar-weekday",
+    "sheets": [
+      "weekday-shift",
+      "month-cross",
+      "friday-count"
+    ],
+    "issuer": "Python Software Foundation",
+    "title": "datetime — Basic date and time types — Python 3.15.2 documentation",
+    "scope": "מקור לעיקרון ולמונחים. התרחישים, הקלטים, החישובים ודפי החקירה נכתבו עבור KitaAlef.",
+    "printLabel": "Python: clock",
+    "url": "https://docs.python.org/3/library/datetime.html",
+    "checkedAt": "2026-12-04",
+    "sourceSha256": "2ea6108f742cd3cd9f8dc275f749140f025605762938a280f1492472a40afdf3"
+  },
+  {
+    "lesson": "clock-ledger",
+    "sheets": [
+      "free-minutes",
+      "time-blocks",
+      "cap-ledger"
+    ],
+    "issuer": "Python Software Foundation",
+    "title": "datetime — Basic date and time types — Python 3.15.2 documentation",
+    "scope": "מקור לעיקרון ולמונחים. התרחישים, הקלטים, החישובים ודפי החקירה נכתבו עבור KitaAlef.",
+    "printLabel": "Python: clock",
+    "url": "https://docs.python.org/3/library/datetime.html",
+    "checkedAt": "2026-12-04",
+    "sourceSha256": "2ea6108f742cd3cd9f8dc275f749140f025605762938a280f1492472a40afdf3"
+  },
+  {
+    "lesson": "batch-throughput",
+    "sheets": [
+      "batch-runtime",
+      "batch-merge",
+      "batch-capacity"
+    ],
+    "issuer": "OpenStax",
+    "title": "5.6 Ratios and Rate - Prealgebra 2e",
+    "scope": "מקור לעיקרון ולמונחים. התרחישים, הקלטים, החישובים ודפי החקירה נכתבו עבור KitaAlef.",
+    "printLabel": "OpenStax: ratios",
+    "url": "https://openstax.org/books/prealgebra-2e/pages/5-6-ratios-and-rate",
+    "checkedAt": "2026-12-04",
+    "sourceSha256": "9d3325453ea4228ffc0b852095ce1ff69c4c14c4f4a70425513001cf895d613e"
+  },
+  {
+    "lesson": "piecewise-shipping",
+    "sheets": [
+      "parcel-class",
+      "marginal-units",
+      "threshold-rebate"
+    ],
+    "issuer": "OpenStax",
+    "title": "2.4 Use a General Strategy to Solve Linear Equations - Elementary Algebra 2e",
+    "scope": "מקור לעיקרון ולמונחים. התרחישים, הקלטים, החישובים ודפי החקירה נכתבו עבור KitaAlef.",
+    "printLabel": "OpenStax: linear",
+    "url": "https://openstax.org/books/elementary-algebra-2e/pages/2-4-use-a-general-strategy-to-solve-linear-equations",
+    "checkedAt": "2026-12-04",
+    "sourceSha256": "463a9b7c25cff46da2f1eec080664c9d3cf5f3420109fe243366a474461da851"
   }
 ]

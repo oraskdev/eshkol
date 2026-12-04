@@ -57,7 +57,7 @@ export default async function ResourcePage({ params }: Props) {
         {r.method && (
           <section>
             <h2>דרך עבודה</h2>
-            <p>{r.method}</p>
+            {r.method.split("\n\n").map((step, index) => <p key={index}>{step}</p>)}
           </section>
         )}
         <section id="example" className="resource-preview">
