@@ -1,8 +1,8 @@
 {
-  "crawlStartedAt": "2026-12-04T05:43:23.472818+00:00",
-  "verifiedAt": "2026-12-04T05:45:18.603881+00:00",
-  "productionRelease": "17186a825c3bba0f9bd82714f694eb1575a377a0",
-  "distinctPublicCanonicals": 1811,
+  "crawlStartedAt": "2026-12-04T05:52:07.379611+00:00",
+  "verifiedAt": "2026-12-04T05:54:38.397162+00:00",
+  "productionRelease": "8e0172c584755414b085bad55b11710b069f03f1",
+  "distinctPublicCanonicals": 1819,
   "currentRuntimeTracker": "https://kitaalef.com/api/editorial/progress",
   "snapshotBasis": "Fetched the 14-category public sitemap inventory and verified every declared canonical. Article verification records the rendered edition and article paragraph word count. Later publications are tracked by the live endpoint.",
   "origin": "https://kitaalef.com",
@@ -14,13 +14,13 @@
     },
     "lessons": {
       "target": 500,
-      "observed": 394,
-      "remaining": 106
+      "observed": 396,
+      "remaining": 104
     },
     "worksheets": {
       "target": 1000,
-      "observed": 672,
-      "remaining": 328
+      "observed": 678,
+      "remaining": 322
     },
     "toolsAndGames": {
       "target": 100,
@@ -49,8 +49,8 @@
     },
     "publicPagesExcludingNews": {
       "target": 2200,
-      "observed": 1786,
-      "remaining": 414
+      "observed": 1794,
+      "remaining": 406
     },
     "reviewedIntents": {
       "target": 824,
@@ -64,8 +64,8 @@
     }
   },
   "live": {
-    "asOf": "2026-12-04T05:43:23.618Z",
-    "release": "17186a825c3bba0f9bd82714f694eb1575a377a0",
+    "asOf": "2026-12-04T05:52:07.502Z",
+    "release": "8e0172c584755414b085bad55b11710b069f03f1",
     "targets": {
       "guides": 500,
       "lessons": 500,
@@ -81,47 +81,47 @@
     },
     "counts": {
       "guides": 501,
-      "lessons": 394,
-      "worksheets": 672,
+      "lessons": 396,
+      "worksheets": 678,
       "games": 31,
       "toolsAndGames": 101,
       "calendarPages": 101,
       "institutions": 56,
       "healthyNewsSources": 124,
-      "publicPagesExcludingNews": 1807,
+      "publicPagesExcludingNews": 1815,
       "reviewedIntents": 824,
       "reviewedPhrases": 4739
     },
     "acceptanceCounts": {
       "guides": 500,
-      "lessons": 394,
-      "worksheets": 672,
+      "lessons": 396,
+      "worksheets": 678,
       "games": 31,
       "toolsAndGames": 101,
       "calendarPages": 100,
       "institutions": 56,
       "healthyNewsSources": 113,
-      "publicPagesExcludingNews": 1786,
+      "publicPagesExcludingNews": 1794,
       "reviewedIntents": 824,
       "reviewedPhrases": 4739
     },
     "remaining": {
       "guides": 0,
-      "lessons": 106,
-      "worksheets": 328,
+      "lessons": 104,
+      "worksheets": 322,
       "toolsAndGames": 0,
       "games": 0,
       "calendarPages": 0,
       "institutions": 0,
       "healthyNewsSources": 0,
-      "publicPagesExcludingNews": 414,
+      "publicPagesExcludingNews": 406,
       "reviewedIntents": 0,
       "reviewedPhrases": 0
     },
-    "distinctPublicCanonicals": 1811,
+    "distinctPublicCanonicals": 1819,
     "reviewedEditionsLive": 500,
     "mappedIntents": 73,
-    "lastCompletedNewsCycle": "2026-12-04T05:43:16.007Z",
+    "lastCompletedNewsCycle": "2026-12-04T05:51:52.260Z",
     "registeredNewsSources": 143,
     "educationAndAcademicFeeds": {
       "registered": 132,
@@ -247,7 +247,7 @@
       {
         "kind": "learning-research-runs",
         "state": "HOLD",
-        "count": 19
+        "count": 21
       },
       {
         "kind": "discovered-learning-briefs",
@@ -275,8 +275,8 @@
   },
   "sitemaps": {
     "https://kitaalef.com/sitemaps/site.xml": 23,
-    "https://kitaalef.com/sitemaps/learning.xml": 395,
-    "https://kitaalef.com/sitemaps/worksheets.xml": 673,
+    "https://kitaalef.com/sitemaps/learning.xml": 397,
+    "https://kitaalef.com/sitemaps/worksheets.xml": 679,
     "https://kitaalef.com/sitemaps/kindergarten.xml": 1,
     "https://kitaalef.com/sitemaps/teachers.xml": 7,
     "https://kitaalef.com/sitemaps/parents.xml": 1,

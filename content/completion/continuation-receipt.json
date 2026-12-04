@@ -1,31 +1,31 @@
 {
-  "asOf": "2026-12-04T04:44:06.971Z",
-  "release": "65f14e4de9653512e958c9b935a699ed0c0a7a11",
-  "newsCycle": "2026-12-04T04:40:02.946Z",
+  "asOf": "2026-12-04T05:52:06.717Z",
+  "release": "8e0172c584755414b085bad55b11710b069f03f1",
+  "newsCycle": "2026-12-04T05:51:52.260Z",
   "sourceCount": 113,
   "catalogue": {
     "guides": 500,
-    "lessons": 384,
-    "worksheets": 642,
+    "lessons": 396,
+    "worksheets": 678,
     "games": 31,
     "toolsAndGames": 101,
     "calendarPages": 100,
     "institutions": 56,
     "healthyNewsSources": 113,
-    "publicPagesExcludingNews": 1746,
+    "publicPagesExcludingNews": 1794,
     "reviewedIntents": 824,
     "reviewedPhrases": 4739
   },
   "remaining": {
     "guides": 0,
-    "lessons": 116,
-    "worksheets": 358,
+    "lessons": 104,
+    "worksheets": 322,
     "toolsAndGames": 0,
     "games": 0,
     "calendarPages": 0,
     "institutions": 0,
     "healthyNewsSources": 0,
-    "publicPagesExcludingNews": 454,
+    "publicPagesExcludingNews": 406,
     "reviewedIntents": 0,
     "reviewedPhrases": 0
   },
@@ -68,7 +68,8 @@
     "content/completion/arithmetic-correction-live.json",
     "content/completion/economics-production.json",
     "content/completion/measurement-production.json",
-    "content/completion/teacher-news-production.json"
+    "content/completion/teacher-news-production.json",
+    "content/completion/learning-home-release.json"
   ],
   "editorialMeteredUsd": 10.075326,
   "unsettledReservationsUsd": 0.381166,
@@ -84,10 +85,10 @@
     "resetsAt": "2026-12-05T00:00:00.000Z"
   },
   "sincePreviousObserved": {
-    "previousAsOf": "2026-12-04T03:41:44.753Z",
-    "lessons": 7,
-    "worksheets": 19,
-    "qualifyingPublicPages": 26
+    "previousAsOf": "2026-12-04T04:44:06.971Z",
+    "lessons": 12,
+    "worksheets": 36,
+    "qualifyingPublicPages": 48
   },
   "next": "The authorized Render worker resumes paid acquisition under the same UTC/campaign ceilings. For an included editorial run, reconcile each canonical and the remote refs first. Prioritize distinct new worksheets with independently solved answers and cite primary sources. Count releases only after live HTTP and concrete PDF evidence.",
   "supervisedWorker": "Render service srv-dc66j0tg1s2s73fa8hf0",
