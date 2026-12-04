@@ -4,8 +4,15 @@ import { allPublicPaths } from "@/lib/public-site";
 
 export async function visitorStats(days: number) {
   const since = new Date(Date.now() - days * 864e5);
-  const where = { createdAt: { gte: since }, path: { in: allPublicPaths() } };
-  const filter = Prisma.sql`"createdAt" >= ${since} AND path IN (${Prisma.join(allPublicPaths())})`;
+  // Include real published news/magazine pages; never include arbitrary public-looking
+  // paths supplied by the tracking client or private classroom paths.
+  const articles = await prisma.publication.findMany({
+    where: {status: "PUBLISHED", publishedAt: {lte: new Date()}, channel: {in: ["news", "magazine"]}},
+    select: {channel: true, slug: true},
+  });
+  const paths = [...new Set([...allPublicPaths(), ...articles.map(a => "/" + a.channel + "/" + a.slug)])];
+  const where = { createdAt: { gte: since }, path: { in: paths } };
+  const filter = Prisma.sql`"createdAt" >= ${since} AND path IN (${Prisma.join(paths)})`;
   const [byDay, pages, referrers, devices, audiences, countries, active, recent] = await Promise.all([
     prisma.$queryRaw<{ day: string; views: bigint; visitors: bigint }[]>`
       SELECT to_char("createdAt" AT TIME ZONE 'UTC' AT TIME ZONE 'Asia/Jerusalem','YYYY-MM-DD') AS day,
@@ -16,7 +23,7 @@ export async function visitorStats(days: number) {
     prisma.pageView.groupBy({ by: ["device"], where, _count: true }),
     prisma.pageView.groupBy({ by: ["audience"], where, _count: true }),
     prisma.pageView.groupBy({ by: ["country"], where: { ...where, country: { not: null } }, _count: true, orderBy: { _count: { country: "desc" } }, take: 8 }),
-    prisma.visitorPresence.groupBy({ by:["path"], where:{lastSeen:{gte:new Date(Date.now()-300_000)}},_count:true, orderBy:{_count:{path:"desc"}} }),
+    prisma.visitorPresence.groupBy({ by:["path"], where:{lastSeen:{gte:new Date(Date.now()-300_000)},path:{in:paths}},_count:true, orderBy:{_count:{path:"desc"}} }),
     prisma.pageView.findMany({ where, orderBy: { createdAt: "desc" }, take: 25 }),
   ]);
   return {
