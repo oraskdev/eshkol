@@ -1,8 +1,8 @@
 {
-  "crawlStartedAt": "2026-12-04T19:30:09.401675+00:00",
-  "verifiedAt": "2026-12-04T19:30:06.298860+00:00",
-  "productionRelease": "6f763beaf3b2672e72068a49f1915336da998281",
-  "distinctPublicCanonicals": 2915,
+  "crawlStartedAt": "2026-12-04T20:27:07.049723+00:00",
+  "verifiedAt": "2026-12-04T20:27:03.179898+00:00",
+  "productionRelease": "76720efd1d65276de17a56a7cfc5bf472b1cc9b4",
+  "distinctPublicCanonicals": 2926,
   "currentRuntimeTracker": "https://kitaalef.com/api/editorial/progress",
   "snapshotBasis": "Latest release inventory reconciled with the public crawl, XML schema validation and catalogue API. Historical editorial and printable audits retain their own scopes.",
   "origin": "https://kitaalef.com",
@@ -14,12 +14,12 @@
     },
     "lessons": {
       "target": 500,
-      "observed": 527,
+      "observed": 528,
       "remaining": 0
     },
     "worksheets": {
       "target": 1000,
-      "observed": 1241,
+      "observed": 1251,
       "remaining": 0
     },
     "toolsAndGames": {
@@ -44,12 +44,12 @@
     },
     "healthyNewsSources": {
       "target": 100,
-      "observed": 114,
+      "observed": 113,
       "remaining": 0
     },
     "publicPagesExcludingNews": {
       "target": 2200,
-      "observed": 2488,
+      "observed": 2499,
       "remaining": 0
     },
     "reviewedIntents": {
@@ -64,8 +64,8 @@
     }
   },
   "live": {
-    "asOf": "2026-12-04T19:30:01.861Z",
-    "release": "6f763beaf3b2672e72068a49f1915336da998281",
+    "asOf": "2026-12-04T20:27:00.243Z",
+    "release": "76720efd1d65276de17a56a7cfc5bf472b1cc9b4",
     "targets": {
       "guides": 500,
       "lessons": 500,
@@ -81,27 +81,27 @@
     },
     "counts": {
       "guides": 501,
-      "lessons": 527,
-      "worksheets": 1241,
+      "lessons": 528,
+      "worksheets": 1251,
       "games": 31,
       "toolsAndGames": 101,
       "calendarPages": 101,
       "institutions": 56,
-      "healthyNewsSources": 125,
-      "publicPagesExcludingNews": 2911,
+      "healthyNewsSources": 124,
+      "publicPagesExcludingNews": 2922,
       "reviewedIntents": 824,
       "reviewedPhrases": 4739
     },
     "acceptanceCounts": {
       "guides": 500,
-      "lessons": 527,
-      "worksheets": 1241,
+      "lessons": 528,
+      "worksheets": 1251,
       "games": 31,
       "toolsAndGames": 101,
       "calendarPages": 100,
       "institutions": 56,
-      "healthyNewsSources": 114,
-      "publicPagesExcludingNews": 2488,
+      "healthyNewsSources": 113,
+      "publicPagesExcludingNews": 2499,
       "reviewedIntents": 824,
       "reviewedPhrases": 4739
     },
@@ -118,14 +118,14 @@
       "reviewedIntents": 0,
       "reviewedPhrases": 0
     },
-    "distinctPublicCanonicals": 2915,
+    "distinctPublicCanonicals": 2926,
     "reviewedEditionsLive": 500,
     "mappedIntents": 84,
-    "lastCompletedNewsCycle": "2026-12-04T19:30:01.623Z",
+    "lastCompletedNewsCycle": "2026-12-04T20:26:48.423Z",
     "registeredNewsSources": 143,
     "educationAndAcademicFeeds": {
       "registered": 132,
-      "independentlyHealthy": 114,
+      "independentlyHealthy": 113,
       "freshnessHours": 48
     },
     "editorialProviderRequests": 9005,
@@ -275,8 +275,8 @@
   },
   "sitemaps": {
     "https://kitaalef.com/sitemaps/site.xml": 23,
-    "https://kitaalef.com/sitemaps/learning.xml": 528,
-    "https://kitaalef.com/sitemaps/worksheets.xml": 1243,
+    "https://kitaalef.com/sitemaps/learning.xml": 529,
+    "https://kitaalef.com/sitemaps/worksheets.xml": 1253,
     "https://kitaalef.com/sitemaps/kindergarten.xml": 402,
     "https://kitaalef.com/sitemaps/teachers.xml": 7,
     "https://kitaalef.com/sitemaps/parents.xml": 1,
@@ -309,6 +309,8 @@
     "scope": "Authenticated production-mode build for static resources and durable published database receipts for the dynamic resources.",
     "historicalAuditAsOf": "2026-12-04T13:18:15.042845+00:00",
     "latestReceipts": [
+      "grade-four-arithmetic-live.json",
+      "grade-four-arithmetic-verification.json",
       "grade-three-arithmetic-live.json",
       "grade-three-arithmetic-verification.json",
       "preview-arithmetic-print.json",

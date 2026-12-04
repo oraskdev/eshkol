@@ -1,6 +1,6 @@
 {
-  "release": "6f763beaf3b2672e72068a49f1915336da998281",
-  "asOf": "2026-12-04T19:30:06.298860+00:00",
+  "release": "76720efd1d65276de17a56a7cfc5bf472b1cc9b4",
+  "asOf": "2026-12-04T20:27:03.179898+00:00",
   "site": "https://kitaalef.com",
   "requirement": "Ten distinct appropriate worksheets in each eligible age, subject, and named difficulty. All-level views deduplicate shared worksheets. Unmapped subjects require curriculum assessment.",
   "policy": "age-matched-source-v1",
@@ -33,11 +33,11 @@
   "eligiblePairCount": 435,
   "eligibleCoverage": {
     "total": 1740,
-    "passed": 292,
-    "below": 1448,
-    "empty": 1060
+    "passed": 299,
+    "below": 1441,
+    "empty": 1057
   },
-  "allLevelsMet": 124,
+  "allLevelsMet": 125,
   "snapshot": "worksheet-coverage-matrix.json",
   "liveCatalogue": "https://kitaalef.com/api/learning/worksheet-coverage",
   "publicSitemap": "https://kitaalef.com/sitemap.xml",
@@ -106,31 +106,31 @@
   ],
   "liveEditorialCounts": {
     "guides": 500,
-    "lessons": 527,
-    "worksheets": 1241,
+    "lessons": 528,
+    "worksheets": 1251,
     "games": 31,
     "toolsAndGames": 101,
     "calendarPages": 100,
     "institutions": 56,
-    "healthyNewsSources": 114,
-    "publicPagesExcludingNews": 2488,
+    "healthyNewsSources": 113,
+    "publicPagesExcludingNews": 2499,
     "reviewedIntents": 824,
     "reviewedPhrases": 4739
   },
-  "uniquePublicCanonicals": 2915,
+  "uniquePublicCanonicals": 2926,
   "printRuntimeRelease": "29f1f31db9899fcefa6d0c687bca08e953956405",
   "latestBatch": {
-    "band": "ג",
+    "band": "ד",
     "subject": "חשבון",
     "added": 10,
     "gradedTasks": 40,
     "newLessons": 1,
     "verifiedPrintPages": 20,
-    "allLevelUnion": 11,
-    "receipts": "grade-three-arithmetic-live.json"
+    "allLevelUnion": 15,
+    "receipts": "grade-four-arithmetic-live.json"
   },
   "nextArithmeticBatch": {
-    "band": "ד",
+    "band": "ה",
     "subject": "חשבון",
     "minimum": 10,
     "eligibleNamedLevelCounts": {
@@ -140,6 +140,6 @@
       "העמקה": 0
     },
     "allLevelUnion": 5,
-    "handoff": "Reconcile production before starting. Choose Grade 4-specific evidence and tasks, verify each answer, and review all four difficulties before publishing."
+    "handoff": "Reconcile production before starting. Choose Grade 5-specific evidence and tasks, verify each answer, and review all four difficulties before publishing."
   }
 }

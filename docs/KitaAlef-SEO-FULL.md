@@ -1,6 +1,53 @@
 # KitaAlef · Production, content and SEO acceptance
 
-Verified production release `6f763beaf3b2672e72068a49f1915336da998281` on 2026-12-04T19:30:06.298860+00:00. The public library contains 1,241 standalone worksheets. Age-matched coverage is 292 of 1740 named difficulty combinations, with 1448 below the ten-resource minimum. Evidence for this publication is in `docs/evidence/KitaAlef-grade-three-proof.zip`. The preceding sitewide print, games and visual audit remains in `docs/evidence/KitaAlef-release-proof.zip`.
+Verified production release `76720efd1d65276de17a56a7cfc5bf472b1cc9b4` on 2026-12-04T20:27:03.179898+00:00. The public library contains 1,251 standalone worksheets. Age-matched coverage is 299 of 1740 named difficulty combinations, with 1441 below the ten-resource minimum. Evidence for this publication is in `docs/evidence/KitaAlef-grade-four-proof.zip`. The Grade 3 release is documented in `docs/evidence/KitaAlef-grade-three-proof.zip`. The preceding sitewide print, games and visual audit remains in `docs/evidence/KitaAlef-release-proof.zip`.
+
+## Grade 4 arithmetic
+
+Ten original Hebrew worksheets and a companion lesson teach equal fractional units, recovering the whole from its parts, comparing quantities with different wholes, and adding or subtracting fractional lengths or durations. The Ministry of Education’s Grade 4 mathematics syllabus and annotated fractions chapter cover these topics. The official PDFs were read through the search service’s cached copies. Direct requests from the execution host returned an error page. Each printable has a different model and four complete tasks. Forty numerical results were independently calculated and reconciled with the answer keys. On production, every protected two-page PDF was opened, checked for all four answer values, compared with the actual anonymous first-page preview, and rasterized to decode both QR footers.
+
+| Grade 4 arithmetic filter | Distinct public worksheets |
+| --- | --- |
+| כל הרמות | 15 |
+| בסיס | 10 |
+| ביניים | 12 |
+| יישום | 13 |
+| העמקה | 10 |
+
+| Resource | Canonical |
+| --- | --- |
+| count-four-folded-window | https://kitaalef.com/worksheets/count-four-folded-window |
+| count-four-trail-markers | https://kitaalef.com/worksheets/count-four-trail-markers |
+| count-four-borrowed-cup | https://kitaalef.com/worksheets/count-four-borrowed-cup |
+| count-four-bead-loops | https://kitaalef.com/worksheets/count-four-bead-loops |
+| count-four-music-bars | https://kitaalef.com/worksheets/count-four-music-bars |
+| count-four-map-fragments | https://kitaalef.com/worksheets/count-four-map-fragments |
+| count-four-mirror-tiles | https://kitaalef.com/worksheets/count-four-mirror-tiles |
+| count-four-race-clock | https://kitaalef.com/worksheets/count-four-race-clock |
+| count-four-unequal-cakes | https://kitaalef.com/worksheets/count-four-unequal-cakes |
+| count-four-empty-squares | https://kitaalef.com/worksheets/count-four-empty-squares |
+
+[Grade 4 arithmetic finder](https://kitaalef.com/worksheets?band=%D7%93&subject=%D7%97%D7%A9%D7%91%D7%95%D7%9F) · [First-page watermarked preview](https://kitaalef.com/api/learning/preview/ws-count-four-folded-window) · [Companion lesson](https://kitaalef.com/learn/fraction-units-and-wholes) · [Ministry curriculum evidence](https://meyda.education.gov.il/files/Tochniyot_Limudim/Math/Yesodi/kita4.pdf) · [Annotated Grade 4 fractions curriculum](https://meyda.education.gov.il/files/Tochniyot_Limudim/Math/Yesodi/Mevoeret/D.Shvarim.pdf)
+
+## Product inventory
+
+| Product | Accepted catalogue count | Target |
+| --- | --- | --- |
+| guides | 500 | 500 |
+| lessons | 528 | 500 |
+| worksheets | 1251 | 1000 |
+| games | 31 | 30 |
+| toolsAndGames | 101 | 100 |
+| calendarPages | 100 | 100 |
+| institutions | 56 | 40 |
+| healthyNewsSources | 113 | 100 |
+| publicPagesExcludingNews | 2499 | 2200 |
+| reviewedIntents | 824 | 824 |
+| reviewedPhrases | 4739 | 4739 |
+
+The inventory reports 500 live reviewed magazine editions. Games also form part of the tools total. Article depth and historical worksheet print audits retain their individual dates in the machine-readable completion tracker.
+
+[Live inventory](https://kitaalef.com/api/editorial/progress)
 
 ## Grade 3 arithmetic
 
@@ -29,25 +76,6 @@ Ten original Hebrew worksheets and a companion lesson teach equal groups, invers
 
 [Grade 3 arithmetic finder](https://kitaalef.com/worksheets?band=%D7%92&subject=%D7%97%D7%A9%D7%91%D7%95%D7%9F) · [First-page watermarked preview](https://kitaalef.com/api/learning/preview/ws-count-three-mosaic-corner) · [Companion lesson](https://kitaalef.com/learn/groups-and-products) · [Ministry curriculum evidence](https://pop.education.gov.il/sherutey-tiksuv-bachinuch/vod-broadcasts/new-broadcast-arb/1300-math-arabic-grade-3-18-6/) · [Distributive multiplication lesson](https://pop.education.gov.il/sherutey-tiksuv-bachinuch/vod-broadcasts/ivrit-313/math-3grade-31-3-10/)
 
-## Product inventory
-
-| Product | Accepted catalogue count | Target |
-| --- | --- | --- |
-| guides | 500 | 500 |
-| lessons | 527 | 500 |
-| worksheets | 1241 | 1000 |
-| games | 31 | 30 |
-| toolsAndGames | 101 | 100 |
-| calendarPages | 100 | 100 |
-| institutions | 56 | 40 |
-| healthyNewsSources | 114 | 100 |
-| publicPagesExcludingNews | 2488 | 2200 |
-| reviewedIntents | 824 | 824 |
-| reviewedPhrases | 4739 | 4739 |
-
-The inventory reports 500 live reviewed magazine editions. Games also form part of the tools total. Article depth and historical worksheet print audits retain their individual dates in the machine-readable completion tracker.
-
-[Live inventory](https://kitaalef.com/api/editorial/progress)
 
 ## Earlier arithmetic releases
 
@@ -81,13 +109,13 @@ PR #70 limits generation to subjects with curriculum evidence appropriate for th
 
 ## Search, sitemaps and search-engine reporting
 
-The master sitemap and all fourteen children passed schema validation. The production crawl fetched 2,915 distinct public canonicals. It checked HTTP status, the canonical tag, robots directives, titles, descriptions, article metadata where applicable and internal-link reachability. It found 0 duplicate-title groups, 0 duplicate-description groups, 0 identical text-body groups and 0 unreachable URLs. The prior audit recorded text similarity among coloring templates and verified distinct illustrations. This release did not repeat that similarity computation.
+The master sitemap and all fourteen children passed schema validation. The production crawl fetched 2,926 distinct public canonicals. It checked HTTP status, the canonical tag, robots directives, titles, descriptions, article metadata where applicable and internal-link reachability. It found 0 duplicate-title groups, 0 duplicate-description groups, 0 identical text-body groups and 0 unreachable URLs. The prior audit recorded text similarity among coloring templates and verified distinct illustrations. This release did not repeat that similarity computation.
 
 | Sitemap | URL entries |
 | --- | --- |
 | https://kitaalef.com/sitemaps/site.xml | 23 |
-| https://kitaalef.com/sitemaps/learning.xml | 528 |
-| https://kitaalef.com/sitemaps/worksheets.xml | 1243 |
+| https://kitaalef.com/sitemaps/learning.xml | 529 |
+| https://kitaalef.com/sitemaps/worksheets.xml | 1253 |
 | https://kitaalef.com/sitemaps/kindergarten.xml | 402 |
 | https://kitaalef.com/sitemaps/teachers.xml | 7 |
 | https://kitaalef.com/sitemaps/parents.xml | 1 |
@@ -106,15 +134,15 @@ The robots policy allowed Googlebot, Bingbot and OAI-SearchBot for every audited
 
 ## Autonomous publishing and cost
 
-The hourly continuation uses `age-matched-source-v1`. Per-cell worksheet counts and the separate curriculum-review backlog are in `content/completion/worksheet-coverage-matrix.json`. Render reported its most recent completed news cycle at 2026-12-04T19:30:01.623Z. There were no paid generation calls for this Grade 3 batch. The independent platform ledger reserved USD 0.251914 for unsettled work and reported USD 10.075326 cumulative usage and USD 7.745735 billed on the UTC day, under the existing USD 8 daily and USD 35 campaign limits. The hosting invoice is outside these figures.
+The hourly continuation uses `age-matched-source-v1`. Per-cell worksheet counts and the separate curriculum-review backlog are in `content/completion/worksheet-coverage-matrix.json`. Render reported its most recent completed news cycle at 2026-12-04T20:26:48.423Z. There were no paid generation calls for this Grade 4 batch. The independent platform ledger reserved USD 0.251914 for unsettled work and reported USD 10.075326 cumulative usage and USD 7.745735 billed on the UTC day, under the existing USD 8 daily and USD 35 campaign limits. The hosting invoice is outside these figures.
 
 ## Acceptance evidence
 
-The complete regression suite passed 283 tests in 22 files. Type checking and a production build passed. GitHub Actions recorded a billing lock before starting its Chromium job on PR #76. An isolated local checkout exercised the desktop and mobile browsing, email and Google fixture sign-in, private-classroom isolation, planner and group-learning journeys. The local standalone-window test passed print continuation and offline fallback. A separate live test installed the PWA in upstream Chromium. The receipt package includes the hosted job annotation and the independent browser logs. The tested build generated 1,148 fixed original/preview pairs. Live browser checks covered widths of 320, 390, 430, 768 and 1440 pixels, RTL, keyboard enlargement and focus restoration, tap targets, public browsing and a contextual sign-in modal. Chromium installed the PWA and opened the new worksheet in a standalone window. Actual authenticated file downloads used a synthetic adult QA account under the reserved .invalid domain; the session was signed out. Guest access returned 401 and removing a ticket from an authenticated request returned 403. The ZIP contains screenshots, receipts, the live inventory and sitemap XML; it excludes protected originals and account credentials.
+The complete regression suite passed 283 tests in 22 files. Type checking and a production build passed. GitHub Actions recorded a billing lock before starting its Chromium job on the content PR. An isolated local checkout exercised the desktop and mobile browsing, email and Google fixture sign-in, private-classroom isolation, planner and group-learning journeys. The local standalone-window test passed print continuation and offline fallback. A separate live test installed the PWA in upstream Chromium. The receipt package includes the hosted job annotation and the independent browser logs. The tested build generated 1,158 fixed original/preview pairs. An additional layout check measured the exercise and solution text on all twenty pages. Each text block ended above the QR footer. Live browser checks covered widths of 320, 390, 430, 768 and 1440 pixels, RTL, keyboard enlargement and focus restoration, tap targets, public browsing and a contextual sign-in modal. An axe-core scan on the live mobile finder, worksheet and lesson reported zero automated WCAG 2 A/AA and 2.1 A/AA violations. The archive lists issues requiring manual assessment separately. Chromium installed the PWA and opened the new worksheet in a standalone window. Actual authenticated file downloads used a synthetic adult QA account under the reserved .invalid domain; the session was signed out. Guest access returned 401 and removing a ticket from an authenticated request returned 403. The ZIP contains screenshots, receipts, the live inventory and sitemap XML; it excludes protected originals and account credentials.
 
 ## Appendix A · Eligible worksheet selections
 
-The minimum is ten independently usable worksheets per eligible age, subject and named difficulty. 292 of 1740 cells meet that criterion, compared with 285 before this batch. Of the 1448 remaining cells, 1060 have zero resources. 124 of 435 all-level unions have ten distinct resources. The 2336 age/subject pairs awaiting curriculum assessment are tracked outside the denominator.
+The minimum is ten independently usable worksheets per eligible age, subject and named difficulty. 299 of 1740 cells meet that criterion, compared with 292 before this batch. Of the 1441 remaining cells, 1057 have zero resources. 125 of 435 all-level unions have ten distinct resources. The 2336 age/subject pairs awaiting curriculum assessment are tracked outside the denominator.
 
 ### א
 
@@ -187,7 +215,7 @@ The minimum is ten independently usable worksheets per eligible age, subject and
 | גאוגרפיה וקריאת מפות | 8 | 0 | 0 | 8 | 0 |
 | גאומטריה | 9 | 0 | 1 | 7 | 1 |
 | הבעה וקריאה | 20 | 0 | 0 | 20 | 0 |
-| חשבון | 5 | 0 | 2 | 3 | 0 |
+| חשבון | 15 | 10 | 12 | 13 | 10 |
 | חשבון וקריאת נתונים | 2 | 0 | 0 | 2 | 0 |
 | חשיבה הנדסית וקריאת מידע | 4 | 0 | 0 | 4 | 0 |
 | יסודות המחשב | 1 | 0 | 0 | 1 | 0 |
@@ -200,7 +228,7 @@ The minimum is ten independently usable worksheets per eligible age, subject and
 | מדעים והתנסות | 4 | 0 | 0 | 4 | 0 |
 | מדעים ומתמטיקה | 3 | 0 | 0 | 3 | 0 |
 | מוזיקה וקצב | 2 | 0 | 0 | 2 | 0 |
-| מתמטיקה | 53 | 0 | 3 | 49 | 1 |
+| מתמטיקה | 63 | 10 | 13 | 59 | 11 |
 | עברית | 13 | 0 | 0 | 13 | 0 |
 | עברית והבנת הנקרא | 3 | 0 | 0 | 3 | 0 |
 | עברית והבעה | 3 | 0 | 0 | 3 | 0 |
@@ -5088,6 +5116,7 @@ Disposition · Optics, organic chemistry and evolution are different electives. 
 | איך קוראים תרגיל חשבון בכיתה א׳ · חשבון &#124; KitaAlef | https://kitaalef.com/learn/first-number-notebook |
 | חיבור וחיסור עד 100 בכיתה ב׳ · חשבון &#124; KitaAlef | https://kitaalef.com/learn/two-digit-strategies |
 | כפל וחילוק בכיתה ג׳: מה בעצם סופרים? · חשבון &#124; KitaAlef | https://kitaalef.com/learn/groups-and-products |
+| מהו השלם? סדנת שברים לכיתה ד׳ · חשבון &#124; KitaAlef | https://kitaalef.com/learn/fraction-units-and-wholes |
 | לוח החופשות השנתי להדפסה · לוח שנה &#124; KitaAlef | https://kitaalef.com/learn/school-year |
 | חלון של אור לחנוכה · יצירה וחגים &#124; KitaAlef | https://kitaalef.com/learn/garden-lights |
 | תגי שם וסימנים בגן · סביבה אוריינית &#124; KitaAlef | https://kitaalef.com/learn/garden-labels |
@@ -6151,6 +6180,16 @@ Disposition · Optics, organic chemistry and evolution are different electives. 
 | חוקרים אילו שאריות אפשר לקבל · דף עבודה &#124; KitaAlef | https://kitaalef.com/worksheets/count-three-pebble-remainders |
 | בודקים שתי הצעות לחבילת מחברות · דף עבודה &#124; KitaAlef | https://kitaalef.com/worksheets/count-three-equal-prices |
 | כמה אריחים נשארו בפסיפס? · דף עבודה &#124; KitaAlef | https://kitaalef.com/worksheets/count-three-mosaic-corner |
+| חלון מנייר: כמה נשאר צבוע אחרי קיפול נוסף? · דף עבודה &#124; KitaAlef | https://kitaalef.com/worksheets/count-four-folded-window |
+| תחנות על שביל: סופרים מרווחים בין הדגלים · דף עבודה &#124; KitaAlef | https://kitaalef.com/worksheets/count-four-trail-markers |
+| מוזגים בשמיניות: מתי צריך לפתוח כד נוסף? · דף עבודה &#124; KitaAlef | https://kitaalef.com/worksheets/count-four-borrowed-cup |
+| שרשרת חרוזים: האם הצבע הכחול תופס חצי? · דף עבודה &#124; KitaAlef | https://kitaalef.com/worksheets/count-four-bead-loops |
+| כותבים תיבה מוזיקלית שאורכה שמונה פעימות · דף עבודה &#124; KitaAlef | https://kitaalef.com/worksheets/count-four-music-bars |
+| משחזרים מפה מתוך פיסה ידועה · דף עבודה &#124; KitaAlef | https://kitaalef.com/worksheets/count-four-map-fragments |
+| פסיפס המראה: חלק משטח לעומת מספר אריחים · דף עבודה &#124; KitaAlef | https://kitaalef.com/worksheets/count-four-mirror-tiles |
+| לוח האימונים: מחברים חלקים של שעה · דף עבודה &#124; KitaAlef | https://kitaalef.com/worksheets/count-four-race-clock |
+| אותו שבר, מגשים שונים: למי נשאר יותר? · דף עבודה &#124; KitaAlef | https://kitaalef.com/worksheets/count-four-unequal-cakes |
+| חידת השבר החסר: בונים שלם מחלקים · דף עבודה &#124; KitaAlef | https://kitaalef.com/worksheets/count-four-empty-squares |
 | דפי עבודה להדפסה &#124; KitaAlef | https://kitaalef.com/worksheets |
 | פיצול משוואות מתקדמות · דף עבודה &#124; KitaAlef | https://kitaalef.com/worksheets/absolute-branches-split-advanced |
 | יישום פיצול משוואות · דף עבודה &#124; KitaAlef | https://kitaalef.com/worksheets/absolute-branches-split-application |
@@ -8023,6 +8062,21 @@ The actual signed-download artifacts from both coverage batches are recorded bel
 | https://kitaalef.com/worksheets/count-three-pebble-remainders | 98848 | 2 | 04d775f86fa65a776ff368daa3a22ce1dcbf98e3edcddb9364da0485975115ea |
 | https://kitaalef.com/worksheets/count-three-equal-prices | 99424 | 2 | ce62b988fdadc846e4b224aad160c4c11d0a4b14e413b698d1df3ca2c3fb309b |
 | https://kitaalef.com/worksheets/count-three-mosaic-corner | 98797 | 2 | b9b322fd5482e34fef850641dd400b96c4a5600357942176ae91ed88c5d98bac |
+
+### Grade 4 production downloads
+
+| Canonical | Signed PDF bytes | Pages | SHA-256 |
+| --- | --- | --- | --- |
+| https://kitaalef.com/worksheets/count-four-folded-window | 100993 | 2 | 0c3291de77970c72cdee73490ff6c76bf9701f2f0dcf50b2f10aa7ce5c09fdab |
+| https://kitaalef.com/worksheets/count-four-trail-markers | 100892 | 2 | d2e629697f132544ff93c23930b553c088a11b2eb86feb2221a1816bbde89ba5 |
+| https://kitaalef.com/worksheets/count-four-borrowed-cup | 100109 | 2 | 2b7944ad6d566d6872044f398176a21ac7299ffdab7e57ec3b92d2551ed63c1f |
+| https://kitaalef.com/worksheets/count-four-bead-loops | 100877 | 2 | 361cf565327c5ba58a4db936818412d6fc281ea32f180b85f66b12e396e85775 |
+| https://kitaalef.com/worksheets/count-four-music-bars | 100911 | 2 | 93ec7df7a3f742cec6d46b4e3595ccfc8bdd7f59b50f8a22534059a7e59c2139 |
+| https://kitaalef.com/worksheets/count-four-map-fragments | 100964 | 2 | 2ef85012b92c4ab2fe2da915915af7c2dfade9f581fcbd5eb65574e4fc20304d |
+| https://kitaalef.com/worksheets/count-four-mirror-tiles | 100846 | 2 | c9a9cf4ad5516d50d8f65b55d032b6d789e9e14af78b94510fbe14dc155f3b85 |
+| https://kitaalef.com/worksheets/count-four-race-clock | 100238 | 2 | 896d76d92b9d06e2620eb1a585beee58e8ac5c211bd0f4d0bf790d63c8fd08c9 |
+| https://kitaalef.com/worksheets/count-four-unequal-cakes | 100204 | 2 | f0b2d3db1e85552a328631b4ee02e54e47e1ac5f0d29b8611824ffa79610270a |
+| https://kitaalef.com/worksheets/count-four-empty-squares | 100520 | 2 | 3774a44ef919e8a9165fe1c8a4c513c9877b0f182edeb4f912013e7900c6b5f4 |
 
 ## Appendix E · Submission receipt
 
