@@ -1,6 +1,51 @@
 # KitaAlef · Production, content and SEO acceptance
 
-Verified production release `300c8e73592a26627800bc63da8366ec97271c2d` on 2026-12-04T22:28:27.958583+00:00. The public library contains 1,271 standalone worksheets. Age-matched coverage is 313 of 1740 named difficulty combinations, with 1427 below the ten-resource minimum. Evidence for this publication is in `docs/evidence/KitaAlef-grade-six-proof.zip`. The Grade 5 evidence is in `docs/evidence/KitaAlef-grade-five-proof.zip`. The Grade 4 evidence is in `docs/evidence/KitaAlef-grade-four-proof.zip`. The Grade 3 release is documented in `docs/evidence/KitaAlef-grade-three-proof.zip`. The preceding sitewide print, games and visual audit remains in `docs/evidence/KitaAlef-release-proof.zip`.
+Verified live release `8697eec0ca53f86a397cad04301c696a4fa8fa48` on 2026-12-04T23:28:56.219736+00:00. The public website lists 1,281 distinct worksheets. 317 of 1740 eligible named difficulty selections reach the ten-resource minimum. Content was merged in [PR 85](https://github.com/oraskdev/eshkol/pull/85) and Render marked deploy `dep-dc9kmpuk1f9s739l0k7g` live at 2026-12-04T23:28:47.420316Z. The production screenshots, PDF checks, source references and sitemap crawl for this release are in [the preschool evidence archive](evidence/KitaAlef-preschool-maths-proof.zip).
+
+## Mathematics for preschool, ages five to six
+
+Ten original Hebrew printables and an oral teaching lesson give children hands-on practice with ordinals, counting sounds, one-to-one matching, length, comparing votes, repeating patterns, conservation of quantity, tiling and movement on a number path. Adults can read aloud; children can point, arrange common objects, show a number with their fingers, or draw. The four separate prompts in each worksheet progress from representing a quantity to reasoning about a change. Each canonical counts once in the all-level union. An object model independently checked each of the 40 published answers. Maximum number-masked five-word shingle similarity against 788 versioned worksheets was 0.005.
+
+| Live filter | Distinct worksheets |
+| --- | --- |
+| כל הרמות | 19 |
+| בסיס | 10 |
+| ביניים | 10 |
+| יישום | 19 |
+| העמקה | 10 |
+
+| New worksheet | Canonical |
+| --- | --- |
+| כמה צדפים נחו על כל מחצלת? · דף עבודה &#124; KitaAlef | https://kitaalef.com/worksheets/count-garden-shell-mats |
+| דגל בתור של חמש בובות · דף עבודה &#124; KitaAlef | https://kitaalef.com/worksheets/count-garden-queue-flag |
+| שומעים, מחכים ומונים נקישות · דף עבודה &#124; KitaAlef | https://kitaalef.com/worksheets/count-garden-sound-pockets |
+| דוורית מחלקת מכתבים לחלונות · דף עבודה &#124; KitaAlef | https://kitaalef.com/worksheets/count-garden-parcel-windows |
+| מודדים שביל באבנים שוות · דף עבודה &#124; KitaAlef | https://kitaalef.com/worksheets/count-garden-pebble-ruler |
+| הקלפי של סל הפירות · דף עבודה &#124; KitaAlef | https://kitaalef.com/worksheets/count-garden-fruit-votes |
+| שרשרת שחוזרת על עצמה · דף עבודה &#124; KitaAlef | https://kitaalef.com/worksheets/count-garden-button-repeat |
+| שומרים על הכמות כשמעבירים בין סלים · דף עבודה &#124; KitaAlef | https://kitaalef.com/worksheets/count-garden-basket-transfer |
+| מרצפים שטיח בלי חורים · דף עבודה &#124; KitaAlef | https://kitaalef.com/worksheets/count-garden-shadow-tiles |
+| קוד תנועה על מסלול רצפה · דף עבודה &#124; KitaAlef | https://kitaalef.com/worksheets/count-garden-step-code |
+
+[Live finder](https://kitaalef.com/worksheets?band=%D7%92%D7%9F+5%E2%80%936&subject=%D7%9E%D7%AA%D7%9E%D7%98%D7%99%D7%A7%D7%94&level=) · [Teaching lesson](https://kitaalef.com/learn/numbers-you-can-move) · [Curriculum on concrete comparisons](https://meyda.education.gov.il/files/Tochniyot_Limudim/KdamYesodi/Math2.pdf#page=8) · [Curriculum on ordinal position](https://meyda.education.gov.il/files/Tochniyot_Limudim/KdamYesodi/Math2.pdf#page=11) · [Curriculum on representing quantities](https://meyda.education.gov.il/files/Tochniyot_Limudim/KdamYesodi/Math2.pdf#page=18)
+
+## Product inventory
+
+| Product | Accepted catalogue count | Target |
+| --- | --- | --- |
+| guides | 500 | 500 |
+| lessons | 531 | 500 |
+| worksheets | 1281 | 1000 |
+| games | 31 | 30 |
+| toolsAndGames | 101 | 100 |
+| calendarPages | 100 | 100 |
+| institutions | 56 | 40 |
+| healthyNewsSources | 113 | 100 |
+| publicPagesExcludingNews | 2532 | 2200 |
+| reviewedIntents | 824 | 824 |
+| reviewedPhrases | 4739 | 4739 |
+
+The [live editorial API](https://kitaalef.com/api/editorial/progress) distinguishes catalogue counts, previously reviewed editions and actual verified print receipts. The total for tools includes games.
 
 ## Grade 6 arithmetic
 
@@ -28,26 +73,6 @@ Ten original Hebrew worksheets and a companion lesson cover ratio, percentages, 
 | count-six-mural-transfer | https://kitaalef.com/worksheets/count-six-mural-transfer |
 
 [Grade 6 arithmetic finder](https://kitaalef.com/worksheets?band=%D7%95&subject=%D7%97%D7%A9%D7%91%D7%95%D7%9F) · [First-page watermarked preview](https://kitaalef.com/api/learning/preview/ws-count-six-solar-roof) · [Companion lesson](https://kitaalef.com/learn/ratio-and-reference-whole) · [Ministry curriculum evidence](https://meyda.education.gov.il/files/mazkirut_pedagogit/matematika/tochnyotlemud/kita6.pdf#page=14) · [Grade 6 percentage learning objectives](https://meyda.education.gov.il/files/Mazkirut_Pedagogit/math/primary-school/math2023/Newprogramgrade6.pdf#page=11)
-
-## Product inventory
-
-| Product | Accepted catalogue count | Target |
-| --- | --- | --- |
-| guides | 500 | 500 |
-| lessons | 530 | 500 |
-| worksheets | 1271 | 1000 |
-| games | 31 | 30 |
-| toolsAndGames | 101 | 100 |
-| calendarPages | 100 | 100 |
-| institutions | 56 | 40 |
-| healthyNewsSources | 113 | 100 |
-| publicPagesExcludingNews | 2521 | 2200 |
-| reviewedIntents | 824 | 824 |
-| reviewedPhrases | 4739 | 4739 |
-
-The inventory reports 500 live reviewed magazine editions. Games also form part of the tools total. Article depth and historical worksheet print audits retain their individual dates in the machine-readable completion tracker.
-
-[Live inventory](https://kitaalef.com/api/editorial/progress)
 
 ## Grade 5 arithmetic
 
@@ -168,13 +193,13 @@ PR #70 limits generation to subjects with curriculum evidence appropriate for th
 
 ## Search, sitemaps and search-engine reporting
 
-The master sitemap and all fourteen children passed schema validation. The production crawl fetched 2,948 distinct public canonicals. It checked HTTP status, the canonical tag, robots directives, titles, descriptions, article metadata where applicable and internal-link reachability. It found 0 duplicate-title groups, 0 duplicate-description groups, 0 identical text-body groups and 0 unreachable URLs. The prior audit recorded text similarity among coloring templates and verified distinct illustrations. This release did not repeat that similarity computation.
+The master sitemap and all fourteen children passed XML schema validation. Requests to each of the 2,959 canonical pages returned public HTML, a matching canonical and permitted robots directives. Googlebot, Bingbot and OAI-SearchBot were allowed to crawl these URLs. The audit found 0 duplicate-title groups, 0 duplicate-description groups, 0 identical visible-body groups and 0 canonicals unreachable from the homepage. This batch did not repeat the historical fuzzy-match audit of coloring pages.
 
-| Sitemap | URL entries |
+| Sitemap URL | Entries |
 | --- | --- |
 | https://kitaalef.com/sitemaps/site.xml | 23 |
-| https://kitaalef.com/sitemaps/learning.xml | 531 |
-| https://kitaalef.com/sitemaps/worksheets.xml | 1273 |
+| https://kitaalef.com/sitemaps/learning.xml | 532 |
+| https://kitaalef.com/sitemaps/worksheets.xml | 1283 |
 | https://kitaalef.com/sitemaps/kindergarten.xml | 402 |
 | https://kitaalef.com/sitemaps/teachers.xml | 7 |
 | https://kitaalef.com/sitemaps/parents.xml | 1 |
@@ -187,23 +212,19 @@ The master sitemap and all fourteen children passed schema validation. The produ
 | https://kitaalef.com/sitemaps/news.xml | 2 |
 | https://kitaalef.com/sitemaps/recent-news.xml | 2 |
 
-The robots policy allowed Googlebot, Bingbot and OAI-SearchBot for every audited canonical. Historical receipts for the 100-URL IndexNow batch are in Appendix E. Search Console and Bing Webmaster reporting require authorized property access. Individual worksheet details are eligible for discovery. Filter URLs are navigation views. A successful sitemap crawl or historical IndexNow receipt does not confirm Google or Bing index membership. No additional URLs were submitted in this batch.
-
-[Master sitemap](https://kitaalef.com/sitemap.xml) · [Robots](https://kitaalef.com/robots.txt) · [Machine-readable discovery](https://kitaalef.com/llms.txt)
+[Master sitemap](https://kitaalef.com/sitemap.xml) · [Robots](https://kitaalef.com/robots.txt) · [Machine-readable discovery](https://kitaalef.com/llms.txt). No new external submissions were made for this batch. Historical IndexNow submission receipts are in Appendix E. Google and Bing index membership requires separate webmaster-property evidence.
 
 ## Autonomous publishing and cost
 
-The hourly continuation uses `age-matched-source-v1`. Per-cell worksheet counts and the separate curriculum-review backlog are in `content/completion/worksheet-coverage-matrix.json`. Render reported its most recent completed news cycle at 2026-12-04T22:28:19.109Z. There were no paid generation calls for this Grade 6 batch. The independent platform ledger reserved USD 0.251914 for unsettled work and reported USD 10.075326 cumulative usage and USD 7.745735 billed on the UTC day, under the existing USD 8 daily and USD 35 campaign limits. The hosting invoice is outside these figures.
+The hourly schedule remains active under the age-matched curriculum policy. No paid provider calls were made for this batch. The separate editorial worker reported its latest completed news cycle at 2026-12-04T23:28:43.567Z, USD 10.075326 cumulative billed usage and USD 7.745735 billed on its UTC day. Daily and campaign ceilings remain USD 8 and USD 35. Hosting invoices are separate.
 
 ## Acceptance evidence
 
-The complete regression suite passed 283 tests in 22 files. Type checking and a production build passed. GitHub Actions recorded a billing lock before starting its Chromium job on the content PR. An isolated local checkout exercised the desktop and mobile browsing, email and Google fixture sign-in, private-classroom isolation, planner and group-learning journeys. The local standalone-window test passed print continuation and offline fallback. A separate live test installed the PWA in upstream Chromium. The receipt package includes the hosted job annotation and the independent browser logs. The tested build generated 1,178 fixed original/preview pairs. An additional layout check measured the exercise and solution text on all twenty pages. Each text block ended above the QR footer. Live browser checks covered widths of 320, 390, 430, 768 and 1440 pixels, RTL, keyboard enlargement and focus restoration, tap targets, public browsing and a contextual sign-in modal. An axe-core scan on the live mobile finder, worksheet and lesson reported zero automated WCAG 2 A/AA and 2.1 A/AA violations. The archive lists issues requiring manual assessment separately. Chromium installed the PWA and opened the new worksheet in a standalone window. Actual authenticated file downloads used a synthetic adult QA account under the reserved .invalid domain; the session was signed out. Guest access returned 401 and removing a ticket from an authenticated request returned 403. The ZIP contains screenshots, receipts, the live inventory and sitemap XML; it excludes protected originals and account credentials.
+Type checking, the production build and 283 automated tests passed. The build prepared 1,188 fixed original/preview pairs. The signed-in planner and the two-account moderated group learning regression passed. GitHub reported that its hosted Chromium job could not start because of an account billing lock. The local browser regression exercised two-user access controls, desktop, mobile, email/Google test flows, standalone navigation and offline fallback. Live checks covered 320, 390, 430, 768 and 1440 px, keyboard interaction, focus return, anonymous previews, the contextual registration dialog and a real installed Chromium PWA. The finder, worksheet and lesson reported zero automated WCAG 2/2.1 A/AA violations in axe-core. Manual-review items are preserved separately. All ten production PDF originals passed signed-session checks, two-page layout, diagonal KitaAlef watermark on both pages, answer text, public-preview raster comparison and independently decoded canonical QR checks on both pages. Anonymous download returned 401; a signed-in request missing its ticket returned 403. The packaged evidence contains no protected originals or account credentials.
 
 ## Appendix A · Eligible worksheet selections
 
-The minimum is ten independently usable worksheets per eligible age, subject and named difficulty. 313 of 1740 cells meet that criterion, compared with 306 before this batch. Of the 1427 remaining cells, 1051 have zero resources. 127 of 435 all-level unions have ten distinct resources. The 2336 age/subject pairs awaiting curriculum assessment are tracked outside the denominator.
-
-The next scheduled cohort is preschool mathematics, ages five to six. Its current filter counts are 0 basic, 0 intermediate, 9 application and 0 extension. The all-level selection currently returns 9 distinct worksheets. The Ministry's [pre-primary curriculum, page 18](https://meyda.education.gov.il/files/Tochniyot_Limudim/KdamYesodi/Math2.pdf#page=18) identifies representing quantities with objects, marks and numerals in its age-band table. These counts will be reconciled with the live finder before publication.
+317 of 1740 named cells pass, compared with 313 at the start of this batch. 1423 remain below ten, including 1048 empty cells. 128 of 435 all-level unions reach ten distinct URLs. The 2336 unsupported or unmapped age/subject pairs are tracked separately. The next selected area is mathematical reasoning (חשיבה מתמטית) for ages five to six with 6 distinct resources at this check.
 
 ### א
 
@@ -657,7 +678,7 @@ The next scheduled cohort is preschool mathematics, ages five to six. Its curren
 | מוטוריקה עדינה | 0 | 0 | 0 | 0 | 0 |
 | מוכנות לקריאה | 1 | 0 | 0 | 1 | 0 |
 | משחק וחשיבה בגן | 3 | 0 | 0 | 3 | 0 |
-| מתמטיקה | 9 | 0 | 0 | 9 | 0 |
+| מתמטיקה | 19 | 10 | 10 | 19 | 10 |
 | ציור ספירלות | 1 | 0 | 0 | 1 | 0 |
 | שפה וסיפור | 3 | 0 | 0 | 3 | 0 |
 | תכנון ורצף | 0 | 0 | 0 | 0 | 0 |
@@ -5180,6 +5201,7 @@ Disposition · Optics, organic chemistry and evolution are different electives. 
 | מהו השלם? סדנת שברים לכיתה ד׳ · חשבון &#124; KitaAlef | https://kitaalef.com/learn/fraction-units-and-wholes |
 | מה משתנה כשמזיזים ספרה? סדנת מספרים עשרוניים לכיתה ה׳ · חשבון &#124; KitaAlef | https://kitaalef.com/learn/decimal-place-workshop |
 | איזה שלם בחרנו? מעבדת יחס ואחוזים לכיתה ו׳ · חשבון &#124; KitaAlef | https://kitaalef.com/learn/ratio-and-reference-whole |
+| מספר שאפשר להזיז: מעבדת כמויות בגן חובה · מתמטיקה &#124; KitaAlef | https://kitaalef.com/learn/numbers-you-can-move |
 | לוח החופשות השנתי להדפסה · לוח שנה &#124; KitaAlef | https://kitaalef.com/learn/school-year |
 | חלון של אור לחנוכה · יצירה וחגים &#124; KitaAlef | https://kitaalef.com/learn/garden-lights |
 | תגי שם וסימנים בגן · סביבה אוריינית &#124; KitaAlef | https://kitaalef.com/learn/garden-labels |
@@ -6273,6 +6295,16 @@ Disposition · Optics, organic chemistry and evolution are different electives. 
 | יומן מים: מבחינים בין אחוז לנקודת אחוז · דף עבודה &#124; KitaAlef | https://kitaalef.com/worksheets/count-six-water-log |
 | אריזות לסדנת חמר: בוחרים קנייה לפי צורך · דף עבודה &#124; KitaAlef | https://kitaalef.com/worksheets/count-six-kiln-batches |
 | מעבירים ציור קיר מרשת תכנון לקיר האמיתי · דף עבודה &#124; KitaAlef | https://kitaalef.com/worksheets/count-six-mural-transfer |
+| כמה צדפים נחו על כל מחצלת? · דף עבודה &#124; KitaAlef | https://kitaalef.com/worksheets/count-garden-shell-mats |
+| דגל בתור של חמש בובות · דף עבודה &#124; KitaAlef | https://kitaalef.com/worksheets/count-garden-queue-flag |
+| שומעים, מחכים ומונים נקישות · דף עבודה &#124; KitaAlef | https://kitaalef.com/worksheets/count-garden-sound-pockets |
+| דוורית מחלקת מכתבים לחלונות · דף עבודה &#124; KitaAlef | https://kitaalef.com/worksheets/count-garden-parcel-windows |
+| מודדים שביל באבנים שוות · דף עבודה &#124; KitaAlef | https://kitaalef.com/worksheets/count-garden-pebble-ruler |
+| הקלפי של סל הפירות · דף עבודה &#124; KitaAlef | https://kitaalef.com/worksheets/count-garden-fruit-votes |
+| שרשרת שחוזרת על עצמה · דף עבודה &#124; KitaAlef | https://kitaalef.com/worksheets/count-garden-button-repeat |
+| שומרים על הכמות כשמעבירים בין סלים · דף עבודה &#124; KitaAlef | https://kitaalef.com/worksheets/count-garden-basket-transfer |
+| מרצפים שטיח בלי חורים · דף עבודה &#124; KitaAlef | https://kitaalef.com/worksheets/count-garden-shadow-tiles |
+| קוד תנועה על מסלול רצפה · דף עבודה &#124; KitaAlef | https://kitaalef.com/worksheets/count-garden-step-code |
 | דפי עבודה להדפסה &#124; KitaAlef | https://kitaalef.com/worksheets |
 | פיצול משוואות מתקדמות · דף עבודה &#124; KitaAlef | https://kitaalef.com/worksheets/absolute-branches-split-advanced |
 | יישום פיצול משוואות · דף עבודה &#124; KitaAlef | https://kitaalef.com/worksheets/absolute-branches-split-application |
@@ -8190,6 +8222,21 @@ The actual signed-download artifacts from both coverage batches are recorded bel
 | https://kitaalef.com/worksheets/count-six-water-log | 102280 | 2 | fdef59743aaa1e63445b7696f21cfe09799e6819e61eecc24be1b3c62c228745 |
 | https://kitaalef.com/worksheets/count-six-kiln-batches | 102825 | 2 | c2d4effb30001e32b1e432b98e9ac6ba9c4939f0ca1015417970c6376889eeff |
 | https://kitaalef.com/worksheets/count-six-mural-transfer | 102757 | 2 | 98b60caf4e7090adb0b63d3f4902a8220757d27a3db0b40eb567d1b0517456bc |
+
+### Ages five to six · Production downloads
+
+| Canonical | Signed PDF bytes | Pages | SHA-256 |
+| --- | --- | --- | --- |
+| https://kitaalef.com/worksheets/count-garden-shell-mats | 99588 | 2 | 16f496e53de48d64de99c48fe4613d2058eb67e7974875868728fc037c642842 |
+| https://kitaalef.com/worksheets/count-garden-queue-flag | 99046 | 2 | b651ac42251cfab080d0f1820242e790488081fd206ad07212ff72c7ce8f48a7 |
+| https://kitaalef.com/worksheets/count-garden-sound-pockets | 99661 | 2 | fa12863626f29ca6f1af1b04dbca4012b5f7c9cb567e993f06f15e06ed6b629d |
+| https://kitaalef.com/worksheets/count-garden-parcel-windows | 99642 | 2 | 5d751586f9a6b2b3588121a64e9d980735d0087e8b2fd1b0256e5eff64aeb0f6 |
+| https://kitaalef.com/worksheets/count-garden-pebble-ruler | 99673 | 2 | afac84ba763d566bc57cbc982e78809b20a10305a042da2b12af0f8046d5b595 |
+| https://kitaalef.com/worksheets/count-garden-fruit-votes | 99306 | 2 | dbbe2ba3d6bcf8ab18c327fe23c07309ff8eb6b6770e83641f6e3f147881849c |
+| https://kitaalef.com/worksheets/count-garden-button-repeat | 99460 | 2 | e2f41d542fe02c540ca69190283a86dab0edb1afbd6788e187098c58c8afa84c |
+| https://kitaalef.com/worksheets/count-garden-basket-transfer | 99981 | 2 | 40dc7cfca0a488bc7e6a70b710cb064dabb0a5a1217880c2291d0b94121fcdf9 |
+| https://kitaalef.com/worksheets/count-garden-shadow-tiles | 99736 | 2 | db31d8c24d1d49d81a5cc024b5aecf21d79bac7407c1ea8b5ddeaec4c65c6a85 |
+| https://kitaalef.com/worksheets/count-garden-step-code | 98925 | 2 | 6d24d50f9aa281109fd9100dbb47070f62a51cf981eefba1fa796a19b7325823 |
 
 ## Appendix E · Submission receipt
 

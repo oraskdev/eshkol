@@ -1,0 +1,518 @@
+{
+  "verifiedAgainst": "https://kitaalef.com",
+  "guestDownload": 401,
+  "unsignedSignedInRequest": 403,
+  "filters": [
+    {
+      "level": "כל הרמות",
+      "distinctURLs": 19,
+      "canonicalURLs": [
+        "https://kitaalef.com/worksheets/count-garden-basket-transfer",
+        "https://kitaalef.com/worksheets/count-garden-button-repeat",
+        "https://kitaalef.com/worksheets/count-garden-fruit-votes",
+        "https://kitaalef.com/worksheets/count-garden-parcel-windows",
+        "https://kitaalef.com/worksheets/count-garden-pebble-ruler",
+        "https://kitaalef.com/worksheets/count-garden-queue-flag",
+        "https://kitaalef.com/worksheets/count-garden-shadow-tiles",
+        "https://kitaalef.com/worksheets/count-garden-shell-mats",
+        "https://kitaalef.com/worksheets/count-garden-sound-pockets",
+        "https://kitaalef.com/worksheets/count-garden-step-code",
+        "https://kitaalef.com/worksheets/kindergarten-between-two-strips",
+        "https://kitaalef.com/worksheets/kindergarten-bus-swap-seats",
+        "https://kitaalef.com/worksheets/kindergarten-plate-spacing",
+        "https://kitaalef.com/worksheets/kindergarten-seats-two-empty-ends",
+        "https://kitaalef.com/worksheets/kindergarten-strip-start-line",
+        "https://kitaalef.com/worksheets/kindergarten-tied-ribbons",
+        "https://kitaalef.com/worksheets/practice-path-endpoints-8f71eeb11777",
+        "https://kitaalef.com/worksheets/repair-the-loop",
+        "https://kitaalef.com/worksheets/trace-the-two-ends"
+      ],
+      "URL": "https://kitaalef.com/worksheets?band=%D7%92%D7%9F+5%E2%80%936&subject=%D7%9E%D7%AA%D7%9E%D7%98%D7%99%D7%A7%D7%94&level="
+    },
+    {
+      "level": "בסיס",
+      "distinctURLs": 10,
+      "canonicalURLs": [
+        "https://kitaalef.com/worksheets/count-garden-basket-transfer",
+        "https://kitaalef.com/worksheets/count-garden-button-repeat",
+        "https://kitaalef.com/worksheets/count-garden-fruit-votes",
+        "https://kitaalef.com/worksheets/count-garden-parcel-windows",
+        "https://kitaalef.com/worksheets/count-garden-pebble-ruler",
+        "https://kitaalef.com/worksheets/count-garden-queue-flag",
+        "https://kitaalef.com/worksheets/count-garden-shadow-tiles",
+        "https://kitaalef.com/worksheets/count-garden-shell-mats",
+        "https://kitaalef.com/worksheets/count-garden-sound-pockets",
+        "https://kitaalef.com/worksheets/count-garden-step-code"
+      ],
+      "URL": "https://kitaalef.com/worksheets?band=%D7%92%D7%9F+5%E2%80%936&subject=%D7%9E%D7%AA%D7%9E%D7%98%D7%99%D7%A7%D7%94&level=%D7%91%D7%A1%D7%99%D7%A1"
+    },
+    {
+      "level": "ביניים",
+      "distinctURLs": 10,
+      "canonicalURLs": [
+        "https://kitaalef.com/worksheets/count-garden-basket-transfer",
+        "https://kitaalef.com/worksheets/count-garden-button-repeat",
+        "https://kitaalef.com/worksheets/count-garden-fruit-votes",
+        "https://kitaalef.com/worksheets/count-garden-parcel-windows",
+        "https://kitaalef.com/worksheets/count-garden-pebble-ruler",
+        "https://kitaalef.com/worksheets/count-garden-queue-flag",
+        "https://kitaalef.com/worksheets/count-garden-shadow-tiles",
+        "https://kitaalef.com/worksheets/count-garden-shell-mats",
+        "https://kitaalef.com/worksheets/count-garden-sound-pockets",
+        "https://kitaalef.com/worksheets/count-garden-step-code"
+      ],
+      "URL": "https://kitaalef.com/worksheets?band=%D7%92%D7%9F+5%E2%80%936&subject=%D7%9E%D7%AA%D7%9E%D7%98%D7%99%D7%A7%D7%94&level=%D7%91%D7%99%D7%A0%D7%99%D7%99%D7%9D"
+    },
+    {
+      "level": "יישום",
+      "distinctURLs": 19,
+      "canonicalURLs": [
+        "https://kitaalef.com/worksheets/count-garden-basket-transfer",
+        "https://kitaalef.com/worksheets/count-garden-button-repeat",
+        "https://kitaalef.com/worksheets/count-garden-fruit-votes",
+        "https://kitaalef.com/worksheets/count-garden-parcel-windows",
+        "https://kitaalef.com/worksheets/count-garden-pebble-ruler",
+        "https://kitaalef.com/worksheets/count-garden-queue-flag",
+        "https://kitaalef.com/worksheets/count-garden-shadow-tiles",
+        "https://kitaalef.com/worksheets/count-garden-shell-mats",
+        "https://kitaalef.com/worksheets/count-garden-sound-pockets",
+        "https://kitaalef.com/worksheets/count-garden-step-code",
+        "https://kitaalef.com/worksheets/kindergarten-between-two-strips",
+        "https://kitaalef.com/worksheets/kindergarten-bus-swap-seats",
+        "https://kitaalef.com/worksheets/kindergarten-plate-spacing",
+        "https://kitaalef.com/worksheets/kindergarten-seats-two-empty-ends",
+        "https://kitaalef.com/worksheets/kindergarten-strip-start-line",
+        "https://kitaalef.com/worksheets/kindergarten-tied-ribbons",
+        "https://kitaalef.com/worksheets/practice-path-endpoints-8f71eeb11777",
+        "https://kitaalef.com/worksheets/repair-the-loop",
+        "https://kitaalef.com/worksheets/trace-the-two-ends"
+      ],
+      "URL": "https://kitaalef.com/worksheets?band=%D7%92%D7%9F+5%E2%80%936&subject=%D7%9E%D7%AA%D7%9E%D7%98%D7%99%D7%A7%D7%94&level=%D7%99%D7%99%D7%A9%D7%95%D7%9D"
+    },
+    {
+      "level": "העמקה",
+      "distinctURLs": 10,
+      "canonicalURLs": [
+        "https://kitaalef.com/worksheets/count-garden-basket-transfer",
+        "https://kitaalef.com/worksheets/count-garden-button-repeat",
+        "https://kitaalef.com/worksheets/count-garden-fruit-votes",
+        "https://kitaalef.com/worksheets/count-garden-parcel-windows",
+        "https://kitaalef.com/worksheets/count-garden-pebble-ruler",
+        "https://kitaalef.com/worksheets/count-garden-queue-flag",
+        "https://kitaalef.com/worksheets/count-garden-shadow-tiles",
+        "https://kitaalef.com/worksheets/count-garden-shell-mats",
+        "https://kitaalef.com/worksheets/count-garden-sound-pockets",
+        "https://kitaalef.com/worksheets/count-garden-step-code"
+      ],
+      "URL": "https://kitaalef.com/worksheets?band=%D7%92%D7%9F+5%E2%80%936&subject=%D7%9E%D7%AA%D7%9E%D7%98%D7%99%D7%A7%D7%94&level=%D7%94%D7%A2%D7%9E%D7%A7%D7%94"
+    }
+  ],
+  "worksheets": [
+    {
+      "url": "https://kitaalef.com/worksheets/count-garden-shell-mats",
+      "signedPdfSha256": "16f496e53de48d64de99c48fe4613d2058eb67e7974875868728fc037c642842",
+      "publicPreviewSha256": "718cda62d3ad3ce905cc18ab2fddd1ba3f69c0e6aace76cda939be49512d8ff2",
+      "pages": 2,
+      "diagonalWatermarkPages": 2,
+      "signedPdfBytes": 99588,
+      "numericAnswers": [
+        "5",
+        "3",
+        "3",
+        "3"
+      ],
+      "diagram": {
+        "type": "counting or numeral strip",
+        "cells": 4
+      },
+      "meanGrayDifference": 1.12
+    },
+    {
+      "url": "https://kitaalef.com/worksheets/count-garden-queue-flag",
+      "signedPdfSha256": "b651ac42251cfab080d0f1820242e790488081fd206ad07212ff72c7ce8f48a7",
+      "publicPreviewSha256": "d189c91ab27a5e8488a12e2e5653b89de2b2f5036126daa9dffc566b06a1ed8e",
+      "pages": 2,
+      "diagonalWatermarkPages": 2,
+      "signedPdfBytes": 99046,
+      "numericAnswers": [
+        "2",
+        "3",
+        "4",
+        "5"
+      ],
+      "diagram": {
+        "type": "counting or numeral strip",
+        "cells": 5
+      },
+      "meanGrayDifference": 1.066
+    },
+    {
+      "url": "https://kitaalef.com/worksheets/count-garden-sound-pockets",
+      "signedPdfSha256": "fa12863626f29ca6f1af1b04dbca4012b5f7c9cb567e993f06f15e06ed6b629d",
+      "publicPreviewSha256": "7d5c54374257f2f71ed74acf27d27ae5f210693defb61fd375e6347fdcac7ab2",
+      "pages": 2,
+      "diagonalWatermarkPages": 2,
+      "signedPdfBytes": 99661,
+      "numericAnswers": [
+        "3",
+        "4",
+        "2",
+        "4"
+      ],
+      "diagram": {
+        "type": "counting or numeral strip",
+        "cells": 4
+      },
+      "meanGrayDifference": 1.024
+    },
+    {
+      "url": "https://kitaalef.com/worksheets/count-garden-parcel-windows",
+      "signedPdfSha256": "5d751586f9a6b2b3588121a64e9d980735d0087e8b2fd1b0256e5eff64aeb0f6",
+      "publicPreviewSha256": "63b14645a3783679d588c696757676a857557c270215efdf21bef0628a75ae24",
+      "pages": 2,
+      "diagonalWatermarkPages": 2,
+      "signedPdfBytes": 99642,
+      "numericAnswers": [
+        "1",
+        "2",
+        "2",
+        "2"
+      ],
+      "diagram": {
+        "type": "counting or numeral strip",
+        "cells": 4
+      },
+      "meanGrayDifference": 1.025
+    },
+    {
+      "url": "https://kitaalef.com/worksheets/count-garden-pebble-ruler",
+      "signedPdfSha256": "afac84ba763d566bc57cbc982e78809b20a10305a042da2b12af0f8046d5b595",
+      "publicPreviewSha256": "789e5535e4670372babf49ee5c743770cab47b535c28b88d2194233a2bbe4c6d",
+      "pages": 2,
+      "diagonalWatermarkPages": 2,
+      "signedPdfBytes": 99673,
+      "numericAnswers": [
+        "4",
+        "6",
+        "1",
+        "3"
+      ],
+      "diagram": {
+        "type": "counting or numeral strip",
+        "cells": 4
+      },
+      "meanGrayDifference": 1.115
+    },
+    {
+      "url": "https://kitaalef.com/worksheets/count-garden-fruit-votes",
+      "signedPdfSha256": "dbbe2ba3d6bcf8ab18c327fe23c07309ff8eb6b6770e83641f6e3f147881849c",
+      "publicPreviewSha256": "134de016e72ad56814293feeef80cd57d99adac5eaa1c37037b4e4d620d4c99f",
+      "pages": 2,
+      "diagonalWatermarkPages": 2,
+      "signedPdfBytes": 99306,
+      "numericAnswers": [
+        "1",
+        "6",
+        "2",
+        "1"
+      ],
+      "diagram": {
+        "type": "counting or numeral strip",
+        "cells": 4
+      },
+      "meanGrayDifference": 1.245
+    },
+    {
+      "url": "https://kitaalef.com/worksheets/count-garden-button-repeat",
+      "signedPdfSha256": "e2f41d542fe02c540ca69190283a86dab0edb1afbd6788e187098c58c8afa84c",
+      "publicPreviewSha256": "ceee9fe43367cdfe84f12ef18df5046024a7ddb7b15305268142cdbc81788f86",
+      "pages": 2,
+      "diagonalWatermarkPages": 2,
+      "signedPdfBytes": 99460,
+      "numericAnswers": [
+        "3",
+        "4",
+        "3",
+        "3"
+      ],
+      "diagram": {
+        "type": "counting or numeral strip",
+        "cells": 6
+      },
+      "meanGrayDifference": 1.008
+    },
+    {
+      "url": "https://kitaalef.com/worksheets/count-garden-basket-transfer",
+      "signedPdfSha256": "40dc7cfca0a488bc7e6a70b710cb064dabb0a5a1217880c2291d0b94121fcdf9",
+      "publicPreviewSha256": "afdf395a13501f0e25a43c950cd0b5c0ff7ccf4cbfbc5d83e6b76f45a6b2f9ed",
+      "pages": 2,
+      "diagonalWatermarkPages": 2,
+      "signedPdfBytes": 99981,
+      "numericAnswers": [
+        "4",
+        "3",
+        "7",
+        "3"
+      ],
+      "diagram": {
+        "type": "counting or numeral strip",
+        "cells": 4
+      },
+      "meanGrayDifference": 1.119
+    },
+    {
+      "url": "https://kitaalef.com/worksheets/count-garden-shadow-tiles",
+      "signedPdfSha256": "db31d8c24d1d49d81a5cc024b5aecf21d79bac7407c1ea8b5ddeaec4c65c6a85",
+      "publicPreviewSha256": "32b4c6e0e41c2e30fd17c37490ed538206657e908be61e8806f7d0c227553e34",
+      "pages": 2,
+      "diagonalWatermarkPages": 2,
+      "signedPdfBytes": 99736,
+      "numericAnswers": [
+        "4",
+        "2",
+        "1",
+        "0"
+      ],
+      "diagram": {
+        "type": "counting or numeral strip",
+        "cells": 4
+      },
+      "meanGrayDifference": 1.114
+    },
+    {
+      "url": "https://kitaalef.com/worksheets/count-garden-step-code",
+      "signedPdfSha256": "6d24d50f9aa281109fd9100dbb47070f62a51cf981eefba1fa796a19b7325823",
+      "publicPreviewSha256": "be6e5536663048ccea9104aaf41307c38bcaacfc589035588d5da000ff760210",
+      "pages": 2,
+      "diagonalWatermarkPages": 2,
+      "signedPdfBytes": 98925,
+      "numericAnswers": [
+        "3",
+        "3",
+        "3",
+        "4"
+      ],
+      "diagram": {
+        "type": "counting or numeral strip",
+        "cells": 5
+      },
+      "meanGrayDifference": 1.197
+    }
+  ],
+  "decodedQRFooters": [
+    {
+      "url": "https://kitaalef.com/worksheets/count-garden-basket-transfer",
+      "page": 1
+    },
+    {
+      "url": "https://kitaalef.com/worksheets/count-garden-basket-transfer",
+      "page": 2
+    },
+    {
+      "url": "https://kitaalef.com/worksheets/count-garden-button-repeat",
+      "page": 1
+    },
+    {
+      "url": "https://kitaalef.com/worksheets/count-garden-button-repeat",
+      "page": 2
+    },
+    {
+      "url": "https://kitaalef.com/worksheets/count-garden-fruit-votes",
+      "page": 1
+    },
+    {
+      "url": "https://kitaalef.com/worksheets/count-garden-fruit-votes",
+      "page": 2
+    },
+    {
+      "url": "https://kitaalef.com/worksheets/count-garden-parcel-windows",
+      "page": 1
+    },
+    {
+      "url": "https://kitaalef.com/worksheets/count-garden-parcel-windows",
+      "page": 2
+    },
+    {
+      "url": "https://kitaalef.com/worksheets/count-garden-pebble-ruler",
+      "page": 1
+    },
+    {
+      "url": "https://kitaalef.com/worksheets/count-garden-pebble-ruler",
+      "page": 2
+    },
+    {
+      "url": "https://kitaalef.com/worksheets/count-garden-queue-flag",
+      "page": 1
+    },
+    {
+      "url": "https://kitaalef.com/worksheets/count-garden-queue-flag",
+      "page": 2
+    },
+    {
+      "url": "https://kitaalef.com/worksheets/count-garden-shadow-tiles",
+      "page": 1
+    },
+    {
+      "url": "https://kitaalef.com/worksheets/count-garden-shadow-tiles",
+      "page": 2
+    },
+    {
+      "url": "https://kitaalef.com/worksheets/count-garden-shell-mats",
+      "page": 1
+    },
+    {
+      "url": "https://kitaalef.com/worksheets/count-garden-shell-mats",
+      "page": 2
+    },
+    {
+      "url": "https://kitaalef.com/worksheets/count-garden-sound-pockets",
+      "page": 1
+    },
+    {
+      "url": "https://kitaalef.com/worksheets/count-garden-sound-pockets",
+      "page": 2
+    },
+    {
+      "url": "https://kitaalef.com/worksheets/count-garden-step-code",
+      "page": 1
+    },
+    {
+      "url": "https://kitaalef.com/worksheets/count-garden-step-code",
+      "page": 2
+    }
+  ],
+  "release": "8697eec0ca53f86a397cad04301c696a4fa8fa48",
+  "verifiedUTC": "2026-12-04T23:28:56.219736+00:00",
+  "productionDeploy": "dep-dc9kmpuk1f9s739l0k7g",
+  "curriculumSources": [
+    "https://meyda.education.gov.il/files/Tochniyot_Limudim/KdamYesodi/Math2.pdf#page=8",
+    "https://meyda.education.gov.il/files/Tochniyot_Limudim/KdamYesodi/Math2.pdf#page=11",
+    "https://meyda.education.gov.il/files/Tochniyot_Limudim/KdamYesodi/Math2.pdf#page=18"
+  ],
+  "canonicalCrawlCount": 2959,
+  "sitemapCategories": {
+    "https://kitaalef.com/sitemaps/site.xml": 23,
+    "https://kitaalef.com/sitemaps/learning.xml": 532,
+    "https://kitaalef.com/sitemaps/worksheets.xml": 1283,
+    "https://kitaalef.com/sitemaps/kindergarten.xml": 402,
+    "https://kitaalef.com/sitemaps/teachers.xml": 7,
+    "https://kitaalef.com/sitemaps/parents.xml": 1,
+    "https://kitaalef.com/sitemaps/students.xml": 1,
+    "https://kitaalef.com/sitemaps/exams.xml": 2,
+    "https://kitaalef.com/sitemaps/games.xml": 32,
+    "https://kitaalef.com/sitemaps/tools.xml": 72,
+    "https://kitaalef.com/sitemaps/calendar.xml": 101,
+    "https://kitaalef.com/sitemaps/magazine.xml": 501,
+    "https://kitaalef.com/sitemaps/news.xml": 2,
+    "https://kitaalef.com/sitemaps/recent-news.xml": 2
+  },
+  "mobileViewportResults": [
+    {
+      "width": 320,
+      "results": 19,
+      "rtl": true,
+      "anonymousPreview": true,
+      "keyboardZoomAndFocus": true,
+      "saveRequiresAuth": true
+    },
+    {
+      "width": 390,
+      "results": 19,
+      "rtl": true,
+      "anonymousPreview": true,
+      "keyboardZoomAndFocus": true,
+      "saveRequiresAuth": true
+    },
+    {
+      "width": 430,
+      "results": 19,
+      "rtl": true,
+      "anonymousPreview": true,
+      "keyboardZoomAndFocus": true,
+      "saveRequiresAuth": true
+    },
+    {
+      "width": 768,
+      "results": 19,
+      "rtl": true,
+      "anonymousPreview": true,
+      "keyboardZoomAndFocus": true,
+      "saveRequiresAuth": true
+    },
+    {
+      "width": 1440,
+      "results": 19,
+      "rtl": true,
+      "anonymousPreview": true,
+      "keyboardZoomAndFocus": true,
+      "saveRequiresAuth": true
+    }
+  ],
+  "installedPWA": [
+    {
+      "name": "installed-pwa-navigation",
+      "url": "https://kitaalef.com/worksheets?band=%D7%92%D7%9F+5%E2%80%936&subject=%D7%9E%D7%AA%D7%9E%D7%98%D7%99%D7%A7%D7%94",
+      "width": 500,
+      "standalone": true
+    },
+    {
+      "name": "installed-pwa-worksheet",
+      "url": "https://kitaalef.com/worksheets/count-garden-button-repeat",
+      "width": 500,
+      "standalone": true
+    },
+    {
+      "name": "installed-pwa-registration",
+      "url": "https://kitaalef.com/worksheets/count-garden-button-repeat",
+      "width": 500,
+      "standalone": true
+    }
+  ],
+  "contentPullRequest": "https://github.com/oraskdev/eshkol/pull/85",
+  "checkedObjectModelAnswers": 40,
+  "taskAndCurriculumReview": {
+    "cohort": "גן 5–6",
+    "subject": "מתמטיקה",
+    "language": "Hebrew, with oral delivery and non-reading response options",
+    "referenceNotes": [
+      {
+        "publisher": "Israeli Ministry of Education",
+        "url": "https://meyda.education.gov.il/files/Tochniyot_Limudim/KdamYesodi/Math2.pdf#page=8",
+        "scope": "One-to-one pairing, counting and comparing concrete groups."
+      },
+      {
+        "publisher": "Israeli Ministry of Education",
+        "url": "https://meyda.education.gov.il/files/Tochniyot_Limudim/KdamYesodi/Math2.pdf#page=11",
+        "scope": "Comparing group sizes and ordinal position through sixth place."
+      },
+      {
+        "publisher": "Israeli Ministry of Education",
+        "url": "https://meyda.education.gov.il/files/Tochniyot_Limudim/KdamYesodi/Math2.pdf#page=18",
+        "scope": "Representing small quantities by objects, movements, sounds, marks or numerals."
+      },
+      {
+        "publisher": "Israeli Ministry of Education",
+        "url": "https://meyda.education.gov.il/files/Tochniyot_Limudim/KdamYesodi/Math1.pdf#page=62",
+        "scope": "Measuring by repeated units and preschool length activities."
+      },
+      {
+        "publisher": "Israeli Ministry of Education, Teachers' Portal",
+        "url": "https://pop.education.gov.il/sherutey-tiksuv-bachinuch/vod-broadcasts/realtime-vod-10-6-2020/math-kindergarten-13471/",
+        "scope": "Recognizing and building repeating patterns in everyday objects in kindergarten."
+      }
+    ],
+    "access": "Official page text and indexed excerpts of the Ministry's curriculum PDFs were reviewed. The direct legacy Math1 PDF URL returned an HTML response in this environment.",
+    "taskReview": {
+      "shell-mats": "Count, move one, share evenly, infer a hidden part using at most seven objects.",
+      "queue-flag": "Mark the direction of a queue and reason about changing the flag or inserting a newcomer. No requested ordinal exceeds sixth.",
+      "sound-pockets": "Record distinct taps, distinguish speed from quantity, match taps to counters and complete a split sequence. Tactile alternative included.",
+      "parcel-windows": "Use one envelope per window, recognize excess and shortage, and adjust demand after one window closes.",
+      "pebble-ruler": "Iterate identical pieces without gaps, extend a line, correct a faulty measurement and compare two paths.",
+      "fruit-votes": "Represent each choice once, pair columns, move the same token when a vote changes, and compare the final margin.",
+      "button-repeat": "Identify the repeat unit, count a single category, repair incomplete repeats and construct the pattern with a limited stock.",
+      "basket-transfer": "Combine baskets, transfer one object, conserve the total through transfer and equalize two baskets.",
+      "shadow-tiles": "Fill a border with equal pieces, identify holes, complete a new two-row mat and conserve the number of pieces when rearranged.",
+      "step-code": "Track a single move, follow backward steps, count the gaps between positions and reconstruct a starting point."
+    }
+  }
+}

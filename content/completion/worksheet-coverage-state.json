@@ -1,6 +1,6 @@
 {
-  "release": "300c8e73592a26627800bc63da8366ec97271c2d",
-  "asOf": "2026-12-04T22:28:27.958583+00:00",
+  "release": "8697eec0ca53f86a397cad04301c696a4fa8fa48",
+  "asOf": "2026-12-04T23:28:56.219736+00:00",
   "site": "https://kitaalef.com",
   "requirement": "Ten distinct appropriate worksheets in each eligible age, subject, and named difficulty. All-level views deduplicate shared worksheets. Unmapped subjects require curriculum assessment.",
   "policy": "age-matched-source-v1",
@@ -33,21 +33,16 @@
   "eligiblePairCount": 435,
   "eligibleCoverage": {
     "total": 1740,
-    "passed": 313,
-    "below": 1427,
-    "empty": 1051
+    "passed": 317,
+    "below": 1423,
+    "empty": 1048
   },
-  "allLevelsMet": 127,
+  "allLevelsMet": 128,
   "snapshot": "worksheet-coverage-matrix.json",
   "liveCatalogue": "https://kitaalef.com/api/learning/worksheet-coverage",
   "publicSitemap": "https://kitaalef.com/sitemap.xml",
   "continuation": "Active hourly. Continue the lowest eligible coverage; unsupported pairs require source and age review. Hourly progress is conditional on available editorial capacity and configured spending.",
   "nextEditorialBatches": [
-    [
-      "גן 5–6",
-      "מתמטיקה",
-      9
-    ],
     [
       "ד",
       "גאומטריה",
@@ -102,47 +97,50 @@
       "ה",
       "גאוגרפיה וקריאת מפות",
       8
+    ],
+    [
+      "ה",
+      "ערבית",
+      8
     ]
   ],
   "liveEditorialCounts": {
     "guides": 500,
-    "lessons": 530,
-    "worksheets": 1271,
+    "lessons": 531,
+    "worksheets": 1281,
     "games": 31,
     "toolsAndGames": 101,
     "calendarPages": 100,
     "institutions": 56,
     "healthyNewsSources": 113,
-    "publicPagesExcludingNews": 2521,
+    "publicPagesExcludingNews": 2532,
     "reviewedIntents": 824,
     "reviewedPhrases": 4739
   },
-  "uniquePublicCanonicals": 2948,
+  "uniquePublicCanonicals": 2959,
   "printRuntimeRelease": "29f1f31db9899fcefa6d0c687bca08e953956405",
   "latestBatch": {
-    "band": "ו",
-    "subject": "חשבון",
+    "band": "גן 5–6",
+    "subject": "מתמטיקה",
     "added": 10,
     "gradedTasks": 40,
     "newLessons": 1,
     "verifiedPrintPages": 20,
-    "allLevelUnion": 15,
-    "receipts": "grade-six-arithmetic-live.json"
+    "allLevelUnion": 19,
+    "receipts": "preschool-maths-56-live.json"
   },
   "nextArithmeticBatch": {
     "band": "גן 5–6",
-    "subject": "מתמטיקה",
+    "subject": "חשיבה מתמטית",
     "minimum": 10,
+    "allLevelUnion": 6,
     "eligibleNamedLevelCounts": {
       "בסיס": 0,
       "ביניים": 0,
-      "יישום": 9,
+      "יישום": 6,
       "העמקה": 0
     },
-    "allLevelUnion": 9,
-    "curriculumSource": "https://meyda.education.gov.il/files/MinhalPedagogy/a-print.pdf#page=47",
-    "ageSpecificCurriculum": "https://meyda.education.gov.il/files/Tochniyot_Limudim/KdamYesodi/Math2.pdf#page=18",
-    "candidateFocus": "Counting, comparing quantities and composing small groups using concrete manipulatives for ages five to six.",
-    "handoff": "Reconcile the current production filters before choosing tasks. Check each answer and all four difficulties before publishing."
+    "source": "https://meyda.education.gov.il/files/Tochniyot_Limudim/KdamYesodi/Math2.pdf#page=8",
+    "handoff": "Reconcile current URLs and inspect existing prompts. Prioritize logic, sorting by a stated property and explaining alternative solutions with manipulatives. Check age-specific primary evidence for each proposed activity."
   }
 }
