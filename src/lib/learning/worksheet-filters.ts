@@ -31,6 +31,8 @@ export function worksheetEntries(
     intro: w.intro,
     band: w.band,
     method: w.method,
+    topic: w.topic,
+    sample: w.stages?.[0]?.prompt ?? w.preview,
     subjects: withBroaderSubjects(
       w.subjects ?? [topics.get(w.topic) ?? ""].filter(Boolean),
     ),
@@ -38,6 +40,56 @@ export function worksheetEntries(
   }));
 }
 export type WorksheetEntry = ReturnType<typeof worksheetEntries>[number];
+// Conservative, evidence-based applicability. Never turn the entire facet
+// vocabulary into a curriculum for each age. Unmapped pairs need editorial
+// assessment; absence of evidence is not a declaration that a subject is banned.
+export function subjectAppropriateForBand(subject: string, band?: string) {
+  if (!band?.startsWith("גן")) return true;
+  return !/(אלגברה|חדו[״"'׳]?א|טריגונומטריה|אקדמי|בגרות|פסיכומטרי|שיטות מחקר|תורת הגרפים|תורת המספרים|שיטות נומריות|חיפוש בינארי|משוואות|סטטיסטיקה|פיזיקה|כימיה)/u.test(subject);
+}
+export function worksheetSubjectsForBand(
+  entries: WorksheetEntry[],
+  band: string,
+  lessons: Resource[] = allResources(),
+) {
+  if (!band) return worksheetOptions(entries).subjects;
+  const subjects = new Set<string>();
+  for (const entry of entries)
+    if (matchesLearningBand(entry.band, band))
+      for (const subject of entry.subjects)
+        if (subjectAppropriateForBand(subject, band)) subjects.add(subject);
+  for (const lesson of lessons)
+    if (matchesLearningBand(lesson.band, band))
+      for (const subject of withBroaderSubjects([lesson.subject]))
+        if (subjectAppropriateForBand(subject, band)) subjects.add(subject);
+  return [...subjects].sort((a, b) => a.localeCompare(b, "he"));
+}
+
+// Only use a source that actually teaches the selected age. A specialist
+// label may inherit evidence from an existing paper, but never from a
+// different-age lesson picked solely because it has the same subject.
+export function worksheetSourcesForBand(
+  entries: WorksheetEntry[],
+  lessons: Resource[],
+  band: string,
+) {
+  const candidates = new Map<string, Resource>();
+  const bySlug = new Map(lessons.map((r) => [r.slug, r]));
+  function add(subject: string, lesson: Resource) {
+    if (subjectAppropriateForBand(subject, band) &&
+        matchesLearningBand(lesson.band, band) && !candidates.has(subject))
+      candidates.set(subject, lesson);
+  }
+  for (const lesson of lessons)
+    if (matchesLearningBand(lesson.band, band))
+      for (const subject of withBroaderSubjects([lesson.subject])) add(subject, lesson);
+  for (const row of entries) {
+    if (!matchesLearningBand(row.band, band)) continue;
+    const lesson = bySlug.get(row.topic);
+    if (lesson) for (const subject of row.subjects) add(subject, lesson);
+  }
+  return candidates;
+}
 export function worksheetOptions(entries: WorksheetEntry[]) {
   const union = (values: string[]) => [...new Set(values.filter(Boolean))];
   return {
@@ -56,6 +108,7 @@ export function matchWorksheet(
 ) {
   return (
     matchesLearningBand(w.band, band) &&
+    (!subject || subjectAppropriateForBand(subject, band)) &&
     (!subject || w.subjects.includes(subject)) &&
     (!level || w.levels.includes(level)) &&
     (!q ||
