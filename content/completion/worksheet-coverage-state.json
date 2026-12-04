@@ -1,0 +1,92 @@
+{
+  "release": "cbf8c868cd36434bc77e3309b56534a77b0e9470",
+  "asOf": "2026-12-04T16:02:08.427838+00:00",
+  "site": "https://kitaalef.com",
+  "requirement": "At least ten appropriate distinct standalone public worksheets at every age, specialist subject and level.",
+  "minimum": 10,
+  "bands": 33,
+  "subjects": 163,
+  "namedLevels": 4,
+  "includingWildcardChoices": {
+    "total": 27880,
+    "passed": 1147,
+    "below": 26733,
+    "empty": 25042
+  },
+  "specifiedAgeAndSubject": {
+    "total": 26895,
+    "passed": 889
+  },
+  "snapshot": "worksheet-coverage-matrix.json",
+  "liveCatalogue": "https://kitaalef.com/api/learning/worksheet-coverage",
+  "publicSitemap": "https://kitaalef.com/sitemaps/worksheets.xml",
+  "budgetPause": {
+    "worker": "worksheet-filter-coverage",
+    "log": "Editorial author paused worksheet-filter-coverage budget",
+    "time": "2026-12-04T15:53:32.105859708Z"
+  },
+  "continuation": {
+    "render": "scripts/editorial/author-runner.ts",
+    "includedExecution": "Automation_e58f29f628588191a7618304ed85e1d5",
+    "enabled": true,
+    "cadence": "hourly",
+    "completion": "Recompute every named and wildcard cell against checked live canonicals. Stop only when every count reaches ten."
+  },
+  "nextEditorialBatches": [
+    {
+      "age": "א",
+      "subject": "ערבית",
+      "levels": {
+        "all": 0,
+        "בסיס": 0,
+        "ביניים": 0,
+        "יישום": 0,
+        "העמקה": 0
+      }
+    },
+    {
+      "age": "גן 3–4",
+      "subject": "מוזיקה וקצב",
+      "levels": {
+        "all": 0,
+        "בסיס": 0,
+        "ביניים": 0,
+        "יישום": 0,
+        "העמקה": 0
+      }
+    },
+    {
+      "age": "ה",
+      "subject": "מדעי המחשב",
+      "levels": {
+        "all": 1,
+        "בסיס": 0,
+        "ביניים": 0,
+        "יישום": 1,
+        "העמקה": 0
+      }
+    },
+    {
+      "age": "יא",
+      "subject": "מתמטיקה לבגרות",
+      "levels": {
+        "all": 24,
+        "בסיס": 0,
+        "ביניים": 0,
+        "יישום": 24,
+        "העמקה": 0
+      }
+    },
+    {
+      "age": "אקדמיה",
+      "subject": "שיטות מחקר",
+      "levels": {
+        "all": 21,
+        "בסיס": 0,
+        "ביניים": 0,
+        "יישום": 21,
+        "העמקה": 0
+      }
+    }
+  ]
+}
