@@ -1,7 +1,9 @@
 import type { Resource } from "./catalog";
-import type inventory from "./worksheet-index.json";
 
-export type Worksheet = (typeof inventory)[number] & {
+
+export type Worksheet = {
+  slug: string; title: string; band: string; level: string; preview: string; intro: string; method: string; topic: string;
+  subjects?: string[]; stages?: {level: string; prompt: string}[]; relatedPath?: string;
   sourceGuide?: Resource["sourceGuide"];
 };
 type Supplement = {

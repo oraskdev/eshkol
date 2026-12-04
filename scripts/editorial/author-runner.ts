@@ -76,6 +76,7 @@ Promise.all([
       (await printCycle(db)),
   ),
   auxiliary(85000, "workshop-application", (db) => printCycle(db, "workshop")),
+  track("worksheet-filter-coverage", (db) => printCycle(db, "coverage")),
   track("catalogue-printables", printCycle),
   track(
     "magazine",

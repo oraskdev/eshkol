@@ -8634,5 +8634,1545 @@
       "answer": "21",
       "why": "השוו את התשלום מעט מתחת לסף ובדיוק עליו.\nx = 26\nx-(5 if x>=20 else 0)  →  21"
     }
+  ],
+  "en-entrance-door": [
+    {
+      "prompt": "בסיס · שלט על דלת היצירה — איזה מקום או חפץ מופיע בשלט?",
+      "answer": "דלת כחולה, blue door.",
+      "why": "רמז לבדיקה: BLUE DOOR. Come in!"
+    },
+    {
+      "prompt": "ביניים · מה צריך לעשות לפי השלט?",
+      "answer": "להיכנס דרך הדלת הכחולה.",
+      "why": "רמז לבדיקה: BLUE DOOR. Come in!"
+    },
+    {
+      "prompt": "יישום · חלצו מן השלט פרט שצריך לשמור גם כשמבצעים את ההוראה. מה הוא מגביל?",
+      "answer": "BLUE קובע באיזו דלת משתמשים.",
+      "why": "רמז לבדיקה: BLUE DOOR. Come in!"
+    },
+    {
+      "prompt": "העמקה · איזו טעות בקריאה עלולה לגרום לפעולה אחרת?",
+      "answer": "blue הוא צבע הדלת; הוא אינו אומר לקחת צבע כחול.",
+      "why": "רמז לבדיקה: BLUE DOOR. Come in!"
+    }
+  ],
+  "en-entrance-box": [
+    {
+      "prompt": "בסיס · שלט באנגלית לתיבת הכרטיסים — איזה מקום או חפץ מופיע בשלט?",
+      "answer": "התיבה האדומה, red box.",
+      "why": "רמז לבדיקה: Red box. Put one card here. אפשר להיעזר בהקראה."
+    },
+    {
+      "prompt": "ביניים · מה צריך לעשות לפי השלט?",
+      "answer": "להניח כאן כרטיס אחד.",
+      "why": "רמז לבדיקה: Red box. Put one card here. אפשר להיעזר בהקראה."
+    },
+    {
+      "prompt": "יישום · חלצו מן השלט פרט שצריך לשמור גם כשמבצעים את ההוראה. מה הוא מגביל?",
+      "answer": "one card קובע שמניחים כרטיס יחיד.",
+      "why": "רמז לבדיקה: Red box. Put one card here. אפשר להיעזר בהקראה."
+    },
+    {
+      "prompt": "העמקה · איזו טעות בקריאה עלולה לגרום לפעולה אחרת?",
+      "answer": "one מתאר את מספר הכרטיסים. הוא אינו מספר התיבות.",
+      "why": "רמז לבדיקה: Red box. Put one card here. אפשר להיעזר בהקראה."
+    }
+  ],
+  "en-entrance-lab": [
+    {
+      "prompt": "בסיס · שלט מחוץ למעבדה — איזה מקום או חפץ מופיע בשלט?",
+      "answer": "הכניסה למעבדה.",
+      "why": "רמז לבדיקה: Lab entrance. Leave your bag outside and bring your notebook inside."
+    },
+    {
+      "prompt": "ביניים · מה צריך לעשות לפי השלט?",
+      "answer": "להשאיר את התיק בחוץ ולהכניס את המחברת.",
+      "why": "רמז לבדיקה: Lab entrance. Leave your bag outside and bring your notebook inside."
+    },
+    {
+      "prompt": "יישום · חלצו מן השלט פרט שצריך לשמור גם כשמבצעים את ההוראה. מה הוא מגביל?",
+      "answer": "notebook קובע מה לוקחים פנימה.",
+      "why": "רמז לבדיקה: Lab entrance. Leave your bag outside and bring your notebook inside."
+    },
+    {
+      "prompt": "העמקה · איזו טעות בקריאה עלולה לגרום לפעולה אחרת?",
+      "answer": "outside מתייחס לתיק. אין להשאיר את המחברת בחוץ.",
+      "why": "רמז לבדיקה: Lab entrance. Leave your bag outside and bring your notebook inside."
+    }
+  ],
+  "en-entrance-exhibit": [
+    {
+      "prompt": "בסיס · הנחיה בכניסה לתערוכה — איזה מקום או חפץ מופיע בשלט?",
+      "answer": "הכניסה לתערוכה ובה דגם.",
+      "why": "רמז לבדיקה: Exhibit entrance. Visitors may photograph the model, but keep the flash off."
+    },
+    {
+      "prompt": "ביניים · מה צריך לעשות לפי השלט?",
+      "answer": "אפשר לצלם את הדגם עם מבזק כבוי.",
+      "why": "רמז לבדיקה: Exhibit entrance. Visitors may photograph the model, but keep the flash off."
+    },
+    {
+      "prompt": "יישום · חלצו מן השלט פרט שצריך לשמור גם כשמבצעים את ההוראה. מה הוא מגביל?",
+      "answer": "keep the flash off קובע כיצד מצלמים.",
+      "why": "רמז לבדיקה: Exhibit entrance. Visitors may photograph the model, but keep the flash off."
+    },
+    {
+      "prompt": "העמקה · איזו טעות בקריאה עלולה לגרום לפעולה אחרת?",
+      "answer": "האיסור נוגע למבזק. המילה may מתירה צילום.",
+      "why": "רמז לבדיקה: Exhibit entrance. Visitors may photograph the model, but keep the flash off."
+    }
+  ],
+  "en-entrance-archive": [
+    {
+      "prompt": "בסיס · תנאי כניסה לארכיון — איזה מקום או חפץ מופיע בשלט?",
+      "answer": "דלפק הארכיון.",
+      "why": "רמז לבדיקה: Archive desk. Request a reader pass before entering, unless your group leader has already collected one for you."
+    },
+    {
+      "prompt": "ביניים · מה צריך לעשות לפי השלט?",
+      "answer": "לבקש כרטיס קורא לפני הכניסה אם המדריך לא אסף כרטיס עבורכם.",
+      "why": "רמז לבדיקה: Archive desk. Request a reader pass before entering, unless your group leader has already collected one for you."
+    },
+    {
+      "prompt": "יישום · חלצו מן השלט פרט שצריך לשמור גם כשמבצעים את ההוראה. מה הוא מגביל?",
+      "answer": "before entering קובע מתי מטפלים בכרטיס.",
+      "why": "רמז לבדיקה: Archive desk. Request a reader pass before entering, unless your group leader has already collected one for you."
+    },
+    {
+      "prompt": "העמקה · איזו טעות בקריאה עלולה לגרום לפעולה אחרת?",
+      "answer": "unless מסמן חריג. כרטיס שאסף המדריך מייתר בקשה נוספת.",
+      "why": "רמז לבדיקה: Archive desk. Request a reader pass before entering, unless your group leader has already collected one for you."
+    }
+  ],
+  "en-entrance-repository": [
+    {
+      "prompt": "בסיס · מדיניות עיון במאגר — איזה מקום או חפץ מופיע בשלט?",
+      "answer": "מאגר כתבי היד והקטלוג הציבורי.",
+      "why": "רמז לבדיקה: Repository notice. Consult the public catalogue first. An appointment is required only for handling the original manuscripts."
+    },
+    {
+      "prompt": "ביניים · מה צריך לעשות לפי השלט?",
+      "answer": "לעיין תחילה בקטלוג ולקבוע פגישה לטיפול בכתבי היד המקוריים.",
+      "why": "רמז לבדיקה: Repository notice. Consult the public catalogue first. An appointment is required only for handling the original manuscripts."
+    },
+    {
+      "prompt": "יישום · חלצו מן השלט פרט שצריך לשמור גם כשמבצעים את ההוראה. מה הוא מגביל?",
+      "answer": "original manuscripts קובע לאילו פריטים נדרשת פגישה.",
+      "why": "רמז לבדיקה: Repository notice. Consult the public catalogue first. An appointment is required only for handling the original manuscripts."
+    },
+    {
+      "prompt": "העמקה · איזו טעות בקריאה עלולה לגרום לפעולה אחרת?",
+      "answer": "only מצמצמת את דרישת הפגישה לטיפול במקור.",
+      "why": "רמז לבדיקה: Repository notice. Consult the public catalogue first. An appointment is required only for handling the original manuscripts."
+    }
+  ],
+  "en-lost-hat": [
+    {
+      "prompt": "בסיס · מחפשים כובע בחצר — מהו החפץ שמחפשים?",
+      "answer": "כובע, hat.",
+      "why": "רמז לבדיקה: My hat is red. It has a star."
+    },
+    {
+      "prompt": "ביניים · אילו שני פרטים יחד יעזרו לזהות אותו?",
+      "answer": "הוא אדום ויש עליו כוכב.",
+      "why": "רמז לבדיקה: My hat is red. It has a star."
+    },
+    {
+      "prompt": "יישום · נסחו שאלת זיהוי שהתשובה לה בטקסט, וענו עליה לפי התיאור.",
+      "answer": "Is there a star? Yes.",
+      "why": "רמז לבדיקה: My hat is red. It has a star."
+    },
+    {
+      "prompt": "העמקה · מה אפשר לשלול בעזרת התיאור?",
+      "answer": "כובע אדום בלי כוכב אינו מתאים לשני הרמזים.",
+      "why": "רמז לבדיקה: My hat is red. It has a star."
+    }
+  ],
+  "en-lost-bag": [
+    {
+      "prompt": "בסיס · מודעת תיק אבוד באנגלית — מהו החפץ שמחפשים?",
+      "answer": "תיק, bag.",
+      "why": "רמז לבדיקה: I lost a bag. It is green. It has two cats on it."
+    },
+    {
+      "prompt": "ביניים · אילו שני פרטים יחד יעזרו לזהות אותו?",
+      "answer": "הוא ירוק ועליו שני חתולים.",
+      "why": "רמז לבדיקה: I lost a bag. It is green. It has two cats on it."
+    },
+    {
+      "prompt": "יישום · נסחו שאלת זיהוי שהתשובה לה בטקסט, וענו עליה לפי התיאור.",
+      "answer": "How many cats? Two.",
+      "why": "רמז לבדיקה: I lost a bag. It is green. It has two cats on it."
+    },
+    {
+      "prompt": "העמקה · מה אפשר לשלול בעזרת התיאור?",
+      "answer": "תיק ירוק ועליו חתול אחד אינו התיק המתואר.",
+      "why": "רמז לבדיקה: I lost a bag. It is green. It has two cats on it."
+    }
+  ],
+  "en-lost-keys": [
+    {
+      "prompt": "בסיס · צרור מפתחות נמצא בחדר — מהו החפץ שמחפשים?",
+      "answer": "צרור מפתחות.",
+      "why": "רמז לבדיקה: Found: three keys on a yellow ring. The smallest key has a blue mark."
+    },
+    {
+      "prompt": "ביניים · אילו שני פרטים יחד יעזרו לזהות אותו?",
+      "answer": "שלושה מפתחות על טבעת צהובה; על הקטן סימן כחול.",
+      "why": "רמז לבדיקה: Found: three keys on a yellow ring. The smallest key has a blue mark."
+    },
+    {
+      "prompt": "יישום · נסחו שאלת זיהוי שהתשובה לה בטקסט, וענו עליה לפי התיאור.",
+      "answer": "Which key is marked? The smallest.",
+      "why": "רמז לבדיקה: Found: three keys on a yellow ring. The smallest key has a blue mark."
+    },
+    {
+      "prompt": "העמקה · מה אפשר לשלול בעזרת התיאור?",
+      "answer": "צרור של שני מפתחות לא יתאים גם אם הטבעת צהובה.",
+      "why": "רמז לבדיקה: Found: three keys on a yellow ring. The smallest key has a blue mark."
+    }
+  ],
+  "en-lost-bottle": [
+    {
+      "prompt": "בסיס · החזרת בקבוק לבעלים — מהו החפץ שמחפשים?",
+      "answer": "בקבוק.",
+      "why": "רמז לבדיקה: My bottle looks silver in the photo. Check the lid: mine is square and the name is written underneath."
+    },
+    {
+      "prompt": "ביניים · אילו שני פרטים יחד יעזרו לזהות אותו?",
+      "answer": "מכסה מרובע ושם בצד התחתון.",
+      "why": "רמז לבדיקה: My bottle looks silver in the photo. Check the lid: mine is square and the name is written underneath."
+    },
+    {
+      "prompt": "יישום · נסחו שאלת זיהוי שהתשובה לה בטקסט, וענו עליה לפי התיאור.",
+      "answer": "What shape is the lid? Square.",
+      "why": "רמז לבדיקה: My bottle looks silver in the photo. Check the lid: mine is square and the name is written underneath."
+    },
+    {
+      "prompt": "העמקה · מה אפשר לשלול בעזרת התיאור?",
+      "answer": "אין להסתמך על מראה כסוף בתמונה בלבד.",
+      "why": "רמז לבדיקה: My bottle looks silver in the photo. Check the lid: mine is square and the name is written underneath."
+    }
+  ],
+  "en-lost-sketch": [
+    {
+      "prompt": "בסיס · בירור בעלות על פנקס — מהו החפץ שמחפשים?",
+      "answer": "פנקס רישום.",
+      "why": "רמז לבדיקה: The missing sketchbook has no title. Its first leaf is torn, and the final page folds out into a map."
+    },
+    {
+      "prompt": "ביניים · אילו שני פרטים יחד יעזרו לזהות אותו?",
+      "answer": "דף ראשון קרוע ודף אחרון שנפתח למפה.",
+      "why": "רמז לבדיקה: The missing sketchbook has no title. Its first leaf is torn, and the final page folds out into a map."
+    },
+    {
+      "prompt": "יישום · נסחו שאלת זיהוי שהתשובה לה בטקסט, וענו עליה לפי התיאור.",
+      "answer": "Where is the map? On the final page.",
+      "why": "רמז לבדיקה: The missing sketchbook has no title. Its first leaf is torn, and the final page folds out into a map."
+    },
+    {
+      "prompt": "העמקה · מה אפשר לשלול בעזרת התיאור?",
+      "answer": "פנקס עם מפה בעמוד הראשון בלבד אינו עומד בתיאור.",
+      "why": "רמז לבדיקה: The missing sketchbook has no title. Its first leaf is torn, and the final page folds out into a map."
+    }
+  ],
+  "en-lost-sample": [
+    {
+      "prompt": "בסיס · זיהוי מעטפת דגימה — מהו החפץ שמחפשים?",
+      "answer": "מעטפת הדגימה C.",
+      "why": "רמז לבדיקה: Sample envelope C bears the same date as B. Identify C by the double seal and the handwritten suffix, not by the date alone."
+    },
+    {
+      "prompt": "ביניים · אילו שני פרטים יחד יעזרו לזהות אותו?",
+      "answer": "חותם כפול וסיומת בכתב יד.",
+      "why": "רמז לבדיקה: Sample envelope C bears the same date as B. Identify C by the double seal and the handwritten suffix, not by the date alone."
+    },
+    {
+      "prompt": "יישום · נסחו שאלת זיהוי שהתשובה לה בטקסט, וענו עליה לפי התיאור.",
+      "answer": "What kind of seal? A double seal.",
+      "why": "רמז לבדיקה: Sample envelope C bears the same date as B. Identify C by the double seal and the handwritten suffix, not by the date alone."
+    },
+    {
+      "prompt": "העמקה · מה אפשר לשלול בעזרת התיאור?",
+      "answer": "התאריך המשותף אינו מבדיל בין המעטפות.",
+      "why": "רמז לבדיקה: Sample envelope C bears the same date as B. Identify C by the double seal and the handwritten suffix, not by the date alone."
+    }
+  ],
+  "en-orders-clap": [
+    {
+      "prompt": "בסיס · מחיאת כף לפני קפיצה — מה הפעולה הראשונה?",
+      "answer": "מוחאים כף פעם אחת.",
+      "why": "רמז לבדיקה: Clap once. Then jump! מקריאים ומבצעים בישיבה או בעמידה."
+    },
+    {
+      "prompt": "ביניים · מה מבצעים אחריה?",
+      "answer": "קופצים או מסמנים קפיצה ביד.",
+      "why": "רמז לבדיקה: Clap once. Then jump! מקריאים ומבצעים בישיבה או בעמידה."
+    },
+    {
+      "prompt": "יישום · אתרו מילת סדר או קשר זמן. הסבירו איזה חלק של ההוראה היא מחברת.",
+      "answer": "Then מעבירה ממחיאה לקפיצה.",
+      "why": "רמז לבדיקה: Clap once. Then jump! מקריאים ומבצעים בישיבה או בעמידה."
+    },
+    {
+      "prompt": "העמקה · מה עלול להשתבש אם הופכים את הסדר?",
+      "answer": "קפיצה תחילה אינה מדגימה את המילה then בהוראה.",
+      "why": "רמז לבדיקה: Clap once. Then jump! מקריאים ומבצעים בישיבה או בעמידה."
+    }
+  ],
+  "en-orders-fold": [
+    {
+      "prompt": "בסיס · פתק מקופל באנגלית — מה הפעולה הראשונה?",
+      "answer": "מציירים שמש.",
+      "why": "רמז לבדיקה: First draw a sun. Then fold the paper over it."
+    },
+    {
+      "prompt": "ביניים · מה מבצעים אחריה?",
+      "answer": "מקפלים את הדף מעל הציור.",
+      "why": "רמז לבדיקה: First draw a sun. Then fold the paper over it."
+    },
+    {
+      "prompt": "יישום · אתרו מילת סדר או קשר זמן. הסבירו איזה חלק של ההוראה היא מחברת.",
+      "answer": "First פותחת בציור ו־Then מעבירה לקיפול.",
+      "why": "רמז לבדיקה: First draw a sun. Then fold the paper over it."
+    },
+    {
+      "prompt": "העמקה · מה עלול להשתבש אם הופכים את הסדר?",
+      "answer": "אם מקפלים קודם ייתכן שהציור יימצא מחוץ לקיפול.",
+      "why": "רמז לבדיקה: First draw a sun. Then fold the paper over it."
+    }
+  ],
+  "en-orders-label": [
+    {
+      "prompt": "בסיס · סימון קופסה לפני אחסון — מה הפעולה הראשונה?",
+      "answer": "כותבים תאריך על המכסה.",
+      "why": "רמז לבדיקה: Write the date on the lid before you put the box on the high shelf."
+    },
+    {
+      "prompt": "ביניים · מה מבצעים אחריה?",
+      "answer": "מניחים את הקופסה על המדף הגבוה.",
+      "why": "רמז לבדיקה: Write the date on the lid before you put the box on the high shelf."
+    },
+    {
+      "prompt": "יישום · אתרו מילת סדר או קשר זמן. הסבירו איזה חלק של ההוראה היא מחברת.",
+      "answer": "before מחייב כתיבה לפני העלאת הקופסה.",
+      "why": "רמז לבדיקה: Write the date on the lid before you put the box on the high shelf."
+    },
+    {
+      "prompt": "העמקה · מה עלול להשתבש אם הופכים את הסדר?",
+      "answer": "אם מעלים קודם קשה לכתוב על המכסה כשהוא על המדף.",
+      "why": "רמז לבדיקה: Write the date on the lid before you put the box on the high shelf."
+    }
+  ],
+  "en-orders-clip": [
+    {
+      "prompt": "בסיס · הכנת קטע שמע להגשה — מה הפעולה הראשונה?",
+      "answer": "מאזינים לכל הקטע.",
+      "why": "רמז לבדיקה: Listen to the whole clip before cutting it. Save a copy after you choose the excerpt."
+    },
+    {
+      "prompt": "ביניים · מה מבצעים אחריה?",
+      "answer": "בוחרים וגוזרים קטע ושומרים עותק אחרי הבחירה.",
+      "why": "רמז לבדיקה: Listen to the whole clip before cutting it. Save a copy after you choose the excerpt."
+    },
+    {
+      "prompt": "יישום · אתרו מילת סדר או קשר זמן. הסבירו איזה חלק של ההוראה היא מחברת.",
+      "answer": "after מחבר את שמירת העותק לבחירה שכבר הושלמה.",
+      "why": "רמז לבדיקה: Listen to the whole clip before cutting it. Save a copy after you choose the excerpt."
+    },
+    {
+      "prompt": "העמקה · מה עלול להשתבש אם הופכים את הסדר?",
+      "answer": "חיתוך מוקדם עלול להשמיט הקשר שטרם שמענו.",
+      "why": "רמז לבדיקה: Listen to the whole clip before cutting it. Save a copy after you choose the excerpt."
+    }
+  ],
+  "en-orders-revision": [
+    {
+      "prompt": "בסיס · עריכת כותרת לפי משוב — מה הפעולה הראשונה?",
+      "answer": "בודקים את הראיות.",
+      "why": "רמז לבדיקה: Revise the heading only after checking the evidence. Once the new heading fits, send the draft to the editor."
+    },
+    {
+      "prompt": "ביניים · מה מבצעים אחריה?",
+      "answer": "מתקנים את הכותרת ושולחים את הטיוטה אחרי שבודקים שהיא מתאימה.",
+      "why": "רמז לבדיקה: Revise the heading only after checking the evidence. Once the new heading fits, send the draft to the editor."
+    },
+    {
+      "prompt": "יישום · אתרו מילת סדר או קשר זמן. הסבירו איזה חלק של ההוראה היא מחברת.",
+      "answer": "Once מתנה את השליחה בהתאמת הכותרת.",
+      "why": "רמז לבדיקה: Revise the heading only after checking the evidence. Once the new heading fits, send the draft to the editor."
+    },
+    {
+      "prompt": "העמקה · מה עלול להשתבש אם הופכים את הסדר?",
+      "answer": "שליחה לפני הבדיקה עלולה להפיץ כותרת שאינה נתמכת.",
+      "why": "רמז לבדיקה: Revise the heading only after checking the evidence. Once the new heading fits, send the draft to the editor."
+    }
+  ],
+  "en-orders-protocol": [
+    {
+      "prompt": "בסיס · מעקב אחר רצף במחקר — מה הפעולה הראשונה?",
+      "answer": "מתעדים את כלל ההחלטה לפני בחינת התוצאות.",
+      "why": "רמז לבדיקה: Register the decision rule before examining outcomes. Archive the signed version before running the comparison."
+    },
+    {
+      "prompt": "ביניים · מה מבצעים אחריה?",
+      "answer": "שומרים את הגרסה החתומה ואז מפעילים את ההשוואה.",
+      "why": "רמז לבדיקה: Register the decision rule before examining outcomes. Archive the signed version before running the comparison."
+    },
+    {
+      "prompt": "יישום · אתרו מילת סדר או קשר זמן. הסבירו איזה חלק של ההוראה היא מחברת.",
+      "answer": "before מופיעה פעמיים ומציבה שתי מגבלות על סדר העבודה.",
+      "why": "רמז לבדיקה: Register the decision rule before examining outcomes. Archive the signed version before running the comparison."
+    },
+    {
+      "prompt": "העמקה · מה עלול להשתבש אם הופכים את הסדר?",
+      "answer": "בחירת כלל לאחר ראיית התוצאות מקשה לברר מה נקבע מראש.",
+      "why": "רמז לבדיקה: Register the decision rule before examining outcomes. Archive the signed version before running the comparison."
+    }
+  ],
+  "en-people-bear": [
+    {
+      "prompt": "בסיס · הודעה לדוב במשחק — מי מקבל את ההודעה?",
+      "answer": "הדוב.",
+      "why": "רמז לבדיקה: Bear, sit here. Fox, stand there."
+    },
+    {
+      "prompt": "ביניים · מה מבקשים ממנו?",
+      "answer": "לשבת כאן.",
+      "why": "רמז לבדיקה: Bear, sit here. Fox, stand there."
+    },
+    {
+      "prompt": "יישום · המחיזו תשובה של הנמען באנגלית ובה הפעולה המתאימה.",
+      "answer": "I will sit here, אומר הדוב.",
+      "why": "רמז לבדיקה: Bear, sit here. Fox, stand there."
+    },
+    {
+      "prompt": "העמקה · איזו מילה או פנייה עזרה לכם לזהות את התפקיד?",
+      "answer": "Bear בתחילת המשפט הראשון הוא הנמען.",
+      "why": "רמז לבדיקה: Bear, sit here. Fox, stand there."
+    }
+  ],
+  "en-people-sam": [
+    {
+      "prompt": "בסיס · פתק לשולחן הבוקר — מי מקבל את ההודעה?",
+      "answer": "סם.",
+      "why": "רמז לבדיקה: Sam, bring a red pen. From Kim."
+    },
+    {
+      "prompt": "ביניים · מה מבקשים ממנו?",
+      "answer": "להביא עט אדום.",
+      "why": "רמז לבדיקה: Sam, bring a red pen. From Kim."
+    },
+    {
+      "prompt": "יישום · המחיזו תשובה של הנמען באנגלית ובה הפעולה המתאימה.",
+      "answer": "I will bring a red pen, אומר סם.",
+      "why": "רמז לבדיקה: Sam, bring a red pen. From Kim."
+    },
+    {
+      "prompt": "העמקה · איזו מילה או פנייה עזרה לכם לזהות את התפקיד?",
+      "answer": "Sam פותח את הפנייה; From Kim מציין מי כתב.",
+      "why": "רמז לבדיקה: Sam, bring a red pen. From Kim."
+    }
+  ],
+  "en-people-teams": [
+    {
+      "prompt": "בסיס · הודעה לשתי קבוצות — מי מקבל את ההודעה?",
+      "answer": "הקבוצה הכחולה.",
+      "why": "רמז לבדיקה: Blue team, bring the map. Green team, wait at the gate. התייחסו לקבוצה שמביאה ציוד."
+    },
+    {
+      "prompt": "ביניים · מה מבקשים ממנו?",
+      "answer": "להביא את המפה.",
+      "why": "רמז לבדיקה: Blue team, bring the map. Green team, wait at the gate. התייחסו לקבוצה שמביאה ציוד."
+    },
+    {
+      "prompt": "יישום · המחיזו תשובה של הנמען באנגלית ובה הפעולה המתאימה.",
+      "answer": "We will bring the map, אומרת הקבוצה הכחולה.",
+      "why": "רמז לבדיקה: Blue team, bring the map. Green team, wait at the gate. התייחסו לקבוצה שמביאה ציוד."
+    },
+    {
+      "prompt": "העמקה · איזו מילה או פנייה עזרה לכם לזהות את התפקיד?",
+      "answer": "Blue team מופיע לפני הבקשה להביא את המפה.",
+      "why": "רמז לבדיקה: Blue team, bring the map. Green team, wait at the gate. התייחסו לקבוצה שמביאה ציוד."
+    }
+  ],
+  "en-people-actors": [
+    {
+      "prompt": "בסיס · מודעת חזרה לבמה — מי מקבל את ההודעה?",
+      "answer": "השחקנים.",
+      "why": "רמז לבדיקה: To the actors: meet at five. Crew members may finish the set earlier. התייחסו לפגישה."
+    },
+    {
+      "prompt": "ביניים · מה מבקשים ממנו?",
+      "answer": "להיפגש בשעה חמש.",
+      "why": "רמז לבדיקה: To the actors: meet at five. Crew members may finish the set earlier. התייחסו לפגישה."
+    },
+    {
+      "prompt": "יישום · המחיזו תשובה של הנמען באנגלית ובה הפעולה המתאימה.",
+      "answer": "We will meet at five, מתחייבים השחקנים.",
+      "why": "רמז לבדיקה: To the actors: meet at five. Crew members may finish the set earlier. התייחסו לפגישה."
+    },
+    {
+      "prompt": "העמקה · איזו מילה או פנייה עזרה לכם לזהות את התפקיד?",
+      "answer": "To the actors מציין נמען; crew members מקבלים מידע אחר.",
+      "why": "רמז לבדיקה: To the actors: meet at five. Crew members may finish the set earlier. התייחסו לפגישה."
+    }
+  ],
+  "en-people-representative": [
+    {
+      "prompt": "בסיס · מכתב לנציגת ועדה — מי מקבל את ההודעה?",
+      "answer": "נציגת או נציג הכיתה.",
+      "why": "רמז לבדיקה: Dear representative, please collect comments from your class. I will present them at the meeting. Signed, the chair."
+    },
+    {
+      "prompt": "ביניים · מה מבקשים ממנו?",
+      "answer": "לאסוף הערות מהכיתה.",
+      "why": "רמז לבדיקה: Dear representative, please collect comments from your class. I will present them at the meeting. Signed, the chair."
+    },
+    {
+      "prompt": "יישום · המחיזו תשובה של הנמען באנגלית ובה הפעולה המתאימה.",
+      "answer": "I will collect our class comments, משיב הנציג.",
+      "why": "רמז לבדיקה: Dear representative, please collect comments from your class. I will present them at the meeting. Signed, the chair."
+    },
+    {
+      "prompt": "העמקה · איזו מילה או פנייה עזרה לכם לזהות את התפקיד?",
+      "answer": "Dear representative פונה לנציג ואילו the chair הוא החותם והמציג.",
+      "why": "רמז לבדיקה: Dear representative, please collect comments from your class. I will present them at the meeting. Signed, the chair."
+    }
+  ],
+  "en-people-reviewer": [
+    {
+      "prompt": "בסיס · בקשה לקורא עמית — מי מקבל את ההודעה?",
+      "answer": "הקורא השני.",
+      "why": "רמז לבדיקה: For the second reader: assess the reasoning independently. The lead reviewer will combine both reports."
+    },
+    {
+      "prompt": "ביניים · מה מבקשים ממנו?",
+      "answer": "להעריך את ההנמקה באופן עצמאי.",
+      "why": "רמז לבדיקה: For the second reader: assess the reasoning independently. The lead reviewer will combine both reports."
+    },
+    {
+      "prompt": "יישום · המחיזו תשובה של הנמען באנגלית ובה הפעולה המתאימה.",
+      "answer": "I will assess the reasoning independently, כותב הקורא השני.",
+      "why": "רמז לבדיקה: For the second reader: assess the reasoning independently. The lead reviewer will combine both reports."
+    },
+    {
+      "prompt": "העמקה · איזו מילה או פנייה עזרה לכם לזהות את התפקיד?",
+      "answer": "For the second reader מגדיר למי שייכת מטלת ההערכה.",
+      "why": "רמז לבדיקה: For the second reader: assess the reasoning independently. The lead reviewer will combine both reports."
+    }
+  ],
+  "en-place-toy": [
+    {
+      "prompt": "בסיס · דובון ליד הכיסא — איזה חפץ מחפשים?",
+      "answer": "הדובון.",
+      "why": "רמז לבדיקה: Bear is on the chair."
+    },
+    {
+      "prompt": "ביניים · היכן הוא ביחס לנקודת הייחוס?",
+      "answer": "על הכיסא.",
+      "why": "רמז לבדיקה: Bear is on the chair."
+    },
+    {
+      "prompt": "יישום · חברו הוראת איתור קצרה באנגלית שמשמרת את היחס המרחבי.",
+      "answer": "Look on the chair.",
+      "why": "רמז לבדיקה: Bear is on the chair."
+    },
+    {
+      "prompt": "העמקה · איזה מיקום דומה לכאורה יהיה שגוי?",
+      "answer": "מתחת לכיסא אינו on the chair.",
+      "why": "רמז לבדיקה: Bear is on the chair."
+    }
+  ],
+  "en-place-pencil": [
+    {
+      "prompt": "בסיס · איפה העיפרון הכחול — איזה חפץ מחפשים?",
+      "answer": "העיפרון הכחול.",
+      "why": "רמז לבדיקה: The blue pencil is in the cup. The cup is on the desk."
+    },
+    {
+      "prompt": "ביניים · היכן הוא ביחס לנקודת הייחוס?",
+      "answer": "בתוך הכוס שעל השולחן.",
+      "why": "רמז לבדיקה: The blue pencil is in the cup. The cup is on the desk."
+    },
+    {
+      "prompt": "יישום · חברו הוראת איתור קצרה באנגלית שמשמרת את היחס המרחבי.",
+      "answer": "Look in the cup on the desk.",
+      "why": "רמז לבדיקה: The blue pencil is in the cup. The cup is on the desk."
+    },
+    {
+      "prompt": "העמקה · איזה מיקום דומה לכאורה יהיה שגוי?",
+      "answer": "עיפרון ליד הכוס אינו בתוך הכוס.",
+      "why": "רמז לבדיקה: The blue pencil is in the cup. The cup is on the desk."
+    }
+  ],
+  "en-place-poster": [
+    {
+      "prompt": "בסיס · מפת מודעות בכיתה — איזה חפץ מחפשים?",
+      "answer": "הכרזה.",
+      "why": "רמז לבדיקה: The poster is between the clock and the door. The calendar is below the clock."
+    },
+    {
+      "prompt": "ביניים · היכן הוא ביחס לנקודת הייחוס?",
+      "answer": "בין השעון לדלת.",
+      "why": "רמז לבדיקה: The poster is between the clock and the door. The calendar is below the clock."
+    },
+    {
+      "prompt": "יישום · חברו הוראת איתור קצרה באנגלית שמשמרת את היחס המרחבי.",
+      "answer": "Look between the clock and the door.",
+      "why": "רמז לבדיקה: The poster is between the clock and the door. The calendar is below the clock."
+    },
+    {
+      "prompt": "העמקה · איזה מיקום דומה לכאורה יהיה שגוי?",
+      "answer": "המקום שמתחת לשעון מתאר את לוח השנה.",
+      "why": "רמז לבדיקה: The poster is between the clock and the door. The calendar is below the clock."
+    }
+  ],
+  "en-place-station": [
+    {
+      "prompt": "בסיס · הנחיות לעמדת מפה — איזה חפץ מחפשים?",
+      "answer": "עמדת המפות.",
+      "why": "רמז לבדיקה: Find the map stand opposite the exit, just beyond the water fountain when you walk from the hall."
+    },
+    {
+      "prompt": "ביניים · היכן הוא ביחס לנקודת הייחוס?",
+      "answer": "מול היציאה, אחרי הברזייה לבאים מהאולם.",
+      "why": "רמז לבדיקה: Find the map stand opposite the exit, just beyond the water fountain when you walk from the hall."
+    },
+    {
+      "prompt": "יישום · חברו הוראת איתור קצרה באנגלית שמשמרת את היחס המרחבי.",
+      "answer": "Walk past the fountain and look opposite the exit.",
+      "why": "רמז לבדיקה: Find the map stand opposite the exit, just beyond the water fountain when you walk from the hall."
+    },
+    {
+      "prompt": "העמקה · איזה מיקום דומה לכאורה יהיה שגוי?",
+      "answer": "עמדה לפני הברזייה מאותו כיוון אינה מתאימה.",
+      "why": "רמז לבדיקה: Find the map stand opposite the exit, just beyond the water fountain when you walk from the hall."
+    }
+  ],
+  "en-place-drawer": [
+    {
+      "prompt": "בסיס · מיקומו של מסמך בכספת מדומה — איזה חפץ מחפשים?",
+      "answer": "התיקייה הירוקה.",
+      "why": "רמז לבדיקה: Look for the green folder in the drawer beneath the blue one. The loose papers above it are unrelated."
+    },
+    {
+      "prompt": "ביניים · היכן הוא ביחס לנקודת הייחוס?",
+      "answer": "במגירה שמתחת למגירה הכחולה.",
+      "why": "רמז לבדיקה: Look for the green folder in the drawer beneath the blue one. The loose papers above it are unrelated."
+    },
+    {
+      "prompt": "יישום · חברו הוראת איתור קצרה באנגלית שמשמרת את היחס המרחבי.",
+      "answer": "Open the drawer beneath the blue one.",
+      "why": "רמז לבדיקה: Look for the green folder in the drawer beneath the blue one. The loose papers above it are unrelated."
+    },
+    {
+      "prompt": "העמקה · איזה מיקום דומה לכאורה יהיה שגוי?",
+      "answer": "הדפים הרופפים מלמעלה אינם התיקייה.",
+      "why": "רמז לבדיקה: Look for the green folder in the drawer beneath the blue one. The loose papers above it are unrelated."
+    }
+  ],
+  "en-place-figure": [
+    {
+      "prompt": "בסיס · איתור ראיה באיור מחקרי — איזה חפץ מחפשים?",
+      "answer": "סימן הביקורת באיור.",
+      "why": "רמז לבדיקה: The control marker appears immediately to the left of the vertical divider, beneath the upper axis. Do not use the legend symbol."
+    },
+    {
+      "prompt": "ביניים · היכן הוא ביחס לנקודת הייחוס?",
+      "answer": "משמאל לקו המפריד ומתחת לציר העליון.",
+      "why": "רמז לבדיקה: The control marker appears immediately to the left of the vertical divider, beneath the upper axis. Do not use the legend symbol."
+    },
+    {
+      "prompt": "יישום · חברו הוראת איתור קצרה באנגלית שמשמרת את היחס המרחבי.",
+      "answer": "Look left of the divider and below the upper axis.",
+      "why": "רמז לבדיקה: The control marker appears immediately to the left of the vertical divider, beneath the upper axis. Do not use the legend symbol."
+    },
+    {
+      "prompt": "העמקה · איזה מיקום דומה לכאורה יהיה שגוי?",
+      "answer": "הסמל הדומה במקרא אינו נקודת המדידה.",
+      "why": "רמז לבדיקה: The control marker appears immediately to the left of the vertical divider, beneath the upper axis. Do not use the legend symbol."
+    }
+  ],
+  "en-contrast-balls": [
+    {
+      "prompt": "בסיס · השוואת כדורים בהקראה — אילו שני דברים משווים?",
+      "answer": "שני כדורים.",
+      "why": "רמז לבדיקה: This ball is big. That ball is small."
+    },
+    {
+      "prompt": "ביניים · במה הם שונים לפי הטקסט?",
+      "answer": "הראשון גדול והשני קטן.",
+      "why": "רמז לבדיקה: This ball is big. That ball is small."
+    },
+    {
+      "prompt": "יישום · העבירו את ההשוואה לשתי עמודות ותנו לכל עמודה תכונה הנתמכת במקור.",
+      "answer": "כדור ראשון: big; כדור שני: small.",
+      "why": "רמז לבדיקה: This ball is big. That ball is small."
+    },
+    {
+      "prompt": "העמקה · איזו מסקנה אינה נתמכת בהשוואה?",
+      "answer": "לא נאמר איזה כדור כבד יותר.",
+      "why": "רמז לבדיקה: This ball is big. That ball is small."
+    }
+  ],
+  "en-contrast-cats": [
+    {
+      "prompt": "בסיס · שני חתולים במשפט אחד — אילו שני דברים משווים?",
+      "answer": "החתול הראשון והאחר.",
+      "why": "רמז לבדיקה: One cat is black. The other cat is white. Both can jump."
+    },
+    {
+      "prompt": "ביניים · במה הם שונים לפי הטקסט?",
+      "answer": "צבעם שונה.",
+      "why": "רמז לבדיקה: One cat is black. The other cat is white. Both can jump."
+    },
+    {
+      "prompt": "יישום · העבירו את ההשוואה לשתי עמודות ותנו לכל עמודה תכונה הנתמכת במקור.",
+      "answer": "חתול ראשון: black; חתול אחר: white.",
+      "why": "רמז לבדיקה: One cat is black. The other cat is white. Both can jump."
+    },
+    {
+      "prompt": "העמקה · איזו מסקנה אינה נתמכת בהשוואה?",
+      "answer": "אי אפשר לומר שרק חתול אחד קופץ; both מתייחס לשניהם.",
+      "why": "רמז לבדיקה: One cat is black. The other cat is white. Both can jump."
+    }
+  ],
+  "en-contrast-routes": [
+    {
+      "prompt": "בסיס · שני מסלולים לספרייה — אילו שני דברים משווים?",
+      "answer": "מסלול הפארק ומסלול הרחוב.",
+      "why": "רמז לבדיקה: The park route is shorter, but the street route has more lights."
+    },
+    {
+      "prompt": "ביניים · במה הם שונים לפי הטקסט?",
+      "answer": "הפארק קצר יותר וברחוב יש יותר אורות.",
+      "why": "רמז לבדיקה: The park route is shorter, but the street route has more lights."
+    },
+    {
+      "prompt": "יישום · העבירו את ההשוואה לשתי עמודות ותנו לכל עמודה תכונה הנתמכת במקור.",
+      "answer": "פארק: shorter; רחוב: more lights.",
+      "why": "רמז לבדיקה: The park route is shorter, but the street route has more lights."
+    },
+    {
+      "prompt": "העמקה · איזו מסקנה אינה נתמכת בהשוואה?",
+      "answer": "לא נאמר באיזה מסלול עוברים יותר אנשים.",
+      "why": "רמז לבדיקה: The park route is shorter, but the street route has more lights."
+    }
+  ],
+  "en-contrast-notebooks": [
+    {
+      "prompt": "בסיס · השוואת מחברות לפרויקט — אילו שני דברים משווים?",
+      "answer": "מחברת הכיס ומחברת השולחן.",
+      "why": "רמז לבדיקה: Unlike the pocket notebook, the desk notebook opens flat. Both have the same number of pages."
+    },
+    {
+      "prompt": "ביניים · במה הם שונים לפי הטקסט?",
+      "answer": "מחברת השולחן נפתחת שטוחה והאחרת אינה נפתחת כך.",
+      "why": "רמז לבדיקה: Unlike the pocket notebook, the desk notebook opens flat. Both have the same number of pages."
+    },
+    {
+      "prompt": "יישום · העבירו את ההשוואה לשתי עמודות ותנו לכל עמודה תכונה הנתמכת במקור.",
+      "answer": "מחברת כיס: אינה נפתחת שטוחה; מחברת שולחן: opens flat.",
+      "why": "רמז לבדיקה: Unlike the pocket notebook, the desk notebook opens flat. Both have the same number of pages."
+    },
+    {
+      "prompt": "העמקה · איזו מסקנה אינה נתמכת בהשוואה?",
+      "answer": "אין בסיס לקביעה שיש בה יותר עמודים.",
+      "why": "רמז לבדיקה: Unlike the pocket notebook, the desk notebook opens flat. Both have the same number of pages."
+    }
+  ],
+  "en-contrast-accounts": [
+    {
+      "prompt": "בסיס · שני תיאורים של מפגש — אילו שני דברים משווים?",
+      "answer": "שני תיאורי העדים.",
+      "why": "רמז לבדיקה: Both witnesses recall a bell, yet only the second places it before the announcement."
+    },
+    {
+      "prompt": "ביניים · במה הם שונים לפי הטקסט?",
+      "answer": "רק השני קובע שהצלצול קדם להודעה.",
+      "why": "רמז לבדיקה: Both witnesses recall a bell, yet only the second places it before the announcement."
+    },
+    {
+      "prompt": "יישום · העבירו את ההשוואה לשתי עמודות ותנו לכל עמודה תכונה הנתמכת במקור.",
+      "answer": "עד ראשון: זוכר צלצול; עד שני: זוכר צלצול לפני הודעה.",
+      "why": "רמז לבדיקה: Both witnesses recall a bell, yet only the second places it before the announcement."
+    },
+    {
+      "prompt": "העמקה · איזו מסקנה אינה נתמכת בהשוואה?",
+      "answer": "אין להסיק שהעד הראשון הכחיש את הצלצול.",
+      "why": "רמז לבדיקה: Both witnesses recall a bell, yet only the second places it before the announcement."
+    }
+  ],
+  "en-contrast-studies": [
+    {
+      "prompt": "בסיס · הבחנה בין שני מחקרים — אילו שני דברים משווים?",
+      "answer": "ניסוי מוקדם ומאוחר.",
+      "why": "רמז לבדיקה: Both trials used the same task, whereas only the later trial recorded response time. Neither assessed recall the next day."
+    },
+    {
+      "prompt": "ביניים · במה הם שונים לפי הטקסט?",
+      "answer": "רק המאוחר תיעד זמן תגובה.",
+      "why": "רמז לבדיקה: Both trials used the same task, whereas only the later trial recorded response time. Neither assessed recall the next day."
+    },
+    {
+      "prompt": "יישום · העבירו את ההשוואה לשתי עמודות ותנו לכל עמודה תכונה הנתמכת במקור.",
+      "answer": "ניסוי מוקדם: אותה משימה; ניסוי מאוחר: אותה משימה וגם מדידת זמן.",
+      "why": "רמז לבדיקה: Both trials used the same task, whereas only the later trial recorded response time. Neither assessed recall the next day."
+    },
+    {
+      "prompt": "העמקה · איזו מסקנה אינה נתמכת בהשוואה?",
+      "answer": "אין נתונים על זיכרון למחרת בשום ניסוי.",
+      "why": "רמז לבדיקה: Both trials used the same task, whereas only the later trial recorded response time. Neither assessed recall the next day."
+    }
+  ],
+  "en-choice-fruit": [
+    {
+      "prompt": "בסיס · בחירת פרי במשחק צבעים — מהם שני תנאי הבחירה?",
+      "answer": "תפוח וצבע אדום.",
+      "why": "רמז לבדיקה: Pick a red apple. Here are a red apple and a green apple. מקריאים ומציירים את האפשרויות."
+    },
+    {
+      "prompt": "ביניים · איזו אפשרות מתאימה?",
+      "answer": "התפוח האדום.",
+      "why": "רמז לבדיקה: Pick a red apple. Here are a red apple and a green apple. מקריאים ומציירים את האפשרויות."
+    },
+    {
+      "prompt": "יישום · שנו תנאי אחד כך שהאפשרות האחרת תתאים. ציינו איזה תנאי נשאר.",
+      "answer": "להחליף red ב־green ולהשאיר apple.",
+      "why": "רמז לבדיקה: Pick a red apple. Here are a red apple and a green apple. מקריאים ומציירים את האפשרויות."
+    },
+    {
+      "prompt": "העמקה · מדוע האפשרות האחרת נפסלת?",
+      "answer": "התפוח הירוק הוא תפוח אך צבעו אחר.",
+      "why": "רמז לבדיקה: Pick a red apple. Here are a red apple and a green apple. מקריאים ומציירים את האפשרויות."
+    }
+  ],
+  "en-choice-snack": [
+    {
+      "prompt": "בסיס · בקשה לדוכן הכריכים — מהם שני תנאי הבחירה?",
+      "answer": "לחמנייה קטנה ובה גבינה.",
+      "why": "רמז לבדיקה: I want a small roll with cheese. Here are a small cheese roll and a big cheese roll."
+    },
+    {
+      "prompt": "ביניים · איזו אפשרות מתאימה?",
+      "answer": "לחמניית הגבינה הקטנה.",
+      "why": "רמז לבדיקה: I want a small roll with cheese. Here are a small cheese roll and a big cheese roll."
+    },
+    {
+      "prompt": "יישום · שנו תנאי אחד כך שהאפשרות האחרת תתאים. ציינו איזה תנאי נשאר.",
+      "answer": "להחליף small ב־big ולהשאיר גבינה.",
+      "why": "רמז לבדיקה: I want a small roll with cheese. Here are a small cheese roll and a big cheese roll."
+    },
+    {
+      "prompt": "העמקה · מדוע האפשרות האחרת נפסלת?",
+      "answer": "לגדולה יש גבינה אך גודלה אינו מתאים.",
+      "why": "רמז לבדיקה: I want a small roll with cheese. Here are a small cheese roll and a big cheese roll."
+    }
+  ],
+  "en-choice-ride": [
+    {
+      "prompt": "בסיס · בחירת אוטובוס באנגלית — מהם שני תנאי הבחירה?",
+      "answer": "יעד היל פארק ויציאה אחרי תשע.",
+      "why": "רמז לבדיקה: Take a bus to Hill Park after nine. Bus A leaves at eight for Hill Park. Bus B leaves at ten for Hill Park."
+    },
+    {
+      "prompt": "ביניים · איזו אפשרות מתאימה?",
+      "answer": "אוטובוס B.",
+      "why": "רמז לבדיקה: Take a bus to Hill Park after nine. Bus A leaves at eight for Hill Park. Bus B leaves at ten for Hill Park."
+    },
+    {
+      "prompt": "יישום · שנו תנאי אחד כך שהאפשרות האחרת תתאים. ציינו איזה תנאי נשאר.",
+      "answer": "להחליף אחרי תשע בלפני תשע ולהשאיר את היעד.",
+      "why": "רמז לבדיקה: Take a bus to Hill Park after nine. Bus A leaves at eight for Hill Park. Bus B leaves at ten for Hill Park."
+    },
+    {
+      "prompt": "העמקה · מדוע האפשרות האחרת נפסלת?",
+      "answer": "אוטובוס A מגיע ליעד אך יוצא מוקדם מדי.",
+      "why": "רמז לבדיקה: Take a bus to Hill Park after nine. Bus A leaves at eight for Hill Park. Bus B leaves at ten for Hill Park."
+    }
+  ],
+  "en-choice-museum": [
+    {
+      "prompt": "בסיס · בחירת סיור לקבוצה — מהם שני תנאי הבחירה?",
+      "answer": "פחות משעה וזמן לצייר.",
+      "why": "רמז לבדיקה: Choose a tour under one hour with time to sketch. Red Tour lasts 45 minutes with a drawing stop. Gold Tour lasts 50 minutes with no stops."
+    },
+    {
+      "prompt": "ביניים · איזו אפשרות מתאימה?",
+      "answer": "Red Tour.",
+      "why": "רמז לבדיקה: Choose a tour under one hour with time to sketch. Red Tour lasts 45 minutes with a drawing stop. Gold Tour lasts 50 minutes with no stops."
+    },
+    {
+      "prompt": "יישום · שנו תנאי אחד כך שהאפשרות האחרת תתאים. ציינו איזה תנאי נשאר.",
+      "answer": "לוותר על עצירת הרישום ולהשאיר את מגבלת השעה.",
+      "why": "רמז לבדיקה: Choose a tour under one hour with time to sketch. Red Tour lasts 45 minutes with a drawing stop. Gold Tour lasts 50 minutes with no stops."
+    },
+    {
+      "prompt": "העמקה · מדוע האפשרות האחרת נפסלת?",
+      "answer": "סיור Gold קצר מספיק אך אין בו עצירת רישום.",
+      "why": "רמז לבדיקה: Choose a tour under one hour with time to sketch. Red Tour lasts 45 minutes with a drawing stop. Gold Tour lasts 50 minutes with no stops."
+    }
+  ],
+  "en-choice-placement": [
+    {
+      "prompt": "בסיס · מודעת התמחות באנגלית — מהם שני תנאי הבחירה?",
+      "answer": "קבלת מתחילים ופעילות בימי שישי.",
+      "why": "רמז לבדיקה: Select a placement that accepts beginners and runs on Fridays."
+    },
+    {
+      "prompt": "ביניים · איזו אפשרות מתאימה?",
+      "answer": "Studio M.",
+      "why": "רמז לבדיקה: Select a placement that accepts beginners and runs on Fridays."
+    },
+    {
+      "prompt": "יישום · שנו תנאי אחד כך שהאפשרות האחרת תתאים. ציינו איזה תנאי נשאר.",
+      "answer": "להחליף קבלת מתחילים בדרישת ניסיון ולהשאיר יום שישי.",
+      "why": "רמז לבדיקה: Select a placement that accepts beginners and runs on Fridays."
+    },
+    {
+      "prompt": "העמקה · מדוע האפשרות האחרת נפסלת?",
+      "answer": "Studio K דורש ניסיון.",
+      "why": "רמז לבדיקה: Select a placement that accepts beginners and runs on Fridays."
+    }
+  ],
+  "en-choice-journal": [
+    {
+      "prompt": "בסיס · התאמת מאמר למדור — מהם שני תנאי הבחירה?",
+      "answer": "שחזור מחקר וזמינות נתונים פתוחה.",
+      "why": "רמז לבדיקה: The section accepts replications with openly available data."
+    },
+    {
+      "prompt": "ביניים · איזו אפשרות מתאימה?",
+      "answer": "Paper R.",
+      "why": "רמז לבדיקה: The section accepts replications with openly available data."
+    },
+    {
+      "prompt": "יישום · שנו תנאי אחד כך שהאפשרות האחרת תתאים. ציינו איזה תנאי נשאר.",
+      "answer": "להחליף דרישת שחזור בדרישת משימה חדשה ולהשאיר נתונים פתוחים.",
+      "why": "רמז לבדיקה: The section accepts replications with openly available data."
+    },
+    {
+      "prompt": "העמקה · מדוע האפשרות האחרת נפסלת?",
+      "answer": "מחקר S פתוח אך משימתו חדשה.",
+      "why": "רמז לבדיקה: The section accepts replications with openly available data."
+    }
+  ],
+  "en-missing-picnic": [
+    {
+      "prompt": "בסיס · הזמנה לפיקניק בהקראה — איזה פרט כבר ידוע?",
+      "answer": "מדובר בפיקניק.",
+      "why": "רמז לבדיקה: Come to a picnic! נרצה להגיע למקום, אך אין ציור של מקום."
+    },
+    {
+      "prompt": "ביניים · איזו שאלה נשארה פתוחה?",
+      "answer": "היכן הוא יתקיים?",
+      "why": "רמז לבדיקה: Come to a picnic! נרצה להגיע למקום, אך אין ציור של מקום."
+    },
+    {
+      "prompt": "יישום · הוסיפו להודעה תשובה אפשרית באנגלית. סמנו בעל פה שמדובר בפרט שהמצאתם.",
+      "answer": "In the park היא הצעה למקום.",
+      "why": "רמז לבדיקה: Come to a picnic! נרצה להגיע למקום, אך אין ציור של מקום."
+    },
+    {
+      "prompt": "העמקה · כתבו שאלה קצרה באנגלית שתברר את הפרט.",
+      "answer": "Where? או Where is the picnic?",
+      "why": "רמז לבדיקה: Come to a picnic! נרצה להגיע למקום, אך אין ציור של מקום."
+    }
+  ],
+  "en-missing-party": [
+    {
+      "prompt": "בסיס · הזמנה למסיבה עם פרט חסר — איזה פרט כבר ידוע?",
+      "answer": "המסיבה בבית הכותב ביום שישי.",
+      "why": "רמז לבדיקה: Party at my house on Friday! אנו יודעים היכן נמצא הבית ורוצים לדעת מתי לצאת."
+    },
+    {
+      "prompt": "ביניים · איזו שאלה נשארה פתוחה?",
+      "answer": "מהי השעה?",
+      "why": "רמז לבדיקה: Party at my house on Friday! אנו יודעים היכן נמצא הבית ורוצים לדעת מתי לצאת."
+    },
+    {
+      "prompt": "יישום · הוסיפו להודעה תשובה אפשרית באנגלית. סמנו בעל פה שמדובר בפרט שהמצאתם.",
+      "answer": "At four מציע שעה חדשה.",
+      "why": "רמז לבדיקה: Party at my house on Friday! אנו יודעים היכן נמצא הבית ורוצים לדעת מתי לצאת."
+    },
+    {
+      "prompt": "העמקה · כתבו שאלה קצרה באנגלית שתברר את הפרט.",
+      "answer": "What time is the party?",
+      "why": "רמז לבדיקה: Party at my house on Friday! אנו יודעים היכן נמצא הבית ורוצים לדעת מתי לצאת."
+    }
+  ],
+  "en-missing-game": [
+    {
+      "prompt": "בסיס · מודעה להחלפת משחקים — איזה פרט כבר ידוע?",
+      "answer": "יש חדר ושעה וצריך להביא משחק.",
+      "why": "רמז לבדיקה: Bring a board game to Room 3 at two. רוצים לדעת באיזה יום להגיע."
+    },
+    {
+      "prompt": "ביניים · איזו שאלה נשארה פתוחה?",
+      "answer": "באיזה יום נפגשים?",
+      "why": "רמז לבדיקה: Bring a board game to Room 3 at two. רוצים לדעת באיזה יום להגיע."
+    },
+    {
+      "prompt": "יישום · הוסיפו להודעה תשובה אפשרית באנגלית. סמנו בעל פה שמדובר בפרט שהמצאתם.",
+      "answer": "On Thursday מציע יום.",
+      "why": "רמז לבדיקה: Bring a board game to Room 3 at two. רוצים לדעת באיזה יום להגיע."
+    },
+    {
+      "prompt": "העמקה · כתבו שאלה קצרה באנגלית שתברר את הפרט.",
+      "answer": "Which day should we come?",
+      "why": "רמז לבדיקה: Bring a board game to Room 3 at two. רוצים לדעת באיזה יום להגיע."
+    }
+  ],
+  "en-missing-poster": [
+    {
+      "prompt": "בסיס · קול קורא לתערוכת כרזות — איזה פרט כבר ידוע?",
+      "answer": "מועד ההגשה יום שלישי ומותר כל נושא.",
+      "why": "רמז לבדיקה: Submit one poster by Tuesday. All themes are welcome. The printer needs the dimensions."
+    },
+    {
+      "prompt": "ביניים · איזו שאלה נשארה פתוחה?",
+      "answer": "מה גודל הכרזה המבוקש?",
+      "why": "רמז לבדיקה: Submit one poster by Tuesday. All themes are welcome. The printer needs the dimensions."
+    },
+    {
+      "prompt": "יישום · הוסיפו להודעה תשובה אפשרית באנגלית. סמנו בעל פה שמדובר בפרט שהמצאתם.",
+      "answer": "A4 is fine מציע גודל.",
+      "why": "רמז לבדיקה: Submit one poster by Tuesday. All themes are welcome. The printer needs the dimensions."
+    },
+    {
+      "prompt": "העמקה · כתבו שאלה קצרה באנגלית שתברר את הפרט.",
+      "answer": "What size should the poster be?",
+      "why": "רמז לבדיקה: Submit one poster by Tuesday. All themes are welcome. The printer needs the dimensions."
+    }
+  ],
+  "en-missing-grant": [
+    {
+      "prompt": "בסיס · בירור זכאות לפי הודעה — איזה פרט כבר ידוע?",
+      "answer": "אפשר להגיש טיוטת תקציב לפני מאי.",
+      "why": "רמז לבדיקה: Applicants may submit a draft budget before May. The notice gives no information about age restrictions."
+    },
+    {
+      "prompt": "ביניים · איזו שאלה נשארה פתוחה?",
+      "answer": "האם יש מגבלת גיל?",
+      "why": "רמז לבדיקה: Applicants may submit a draft budget before May. The notice gives no information about age restrictions."
+    },
+    {
+      "prompt": "יישום · הוסיפו להודעה תשובה אפשרית באנגלית. סמנו בעל פה שמדובר בפרט שהמצאתם.",
+      "answer": "Applicants must be over eighteen מציע תנאי שאינו מופיע בהודעה.",
+      "why": "רמז לבדיקה: Applicants may submit a draft budget before May. The notice gives no information about age restrictions."
+    },
+    {
+      "prompt": "העמקה · כתבו שאלה קצרה באנגלית שתברר את הפרט.",
+      "answer": "Is there an age limit for applicants?",
+      "why": "רמז לבדיקה: Applicants may submit a draft budget before May. The notice gives no information about age restrictions."
+    }
+  ],
+  "en-missing-data": [
+    {
+      "prompt": "בסיס · בירור יחידת ניתוח באנגלית — איזה פרט כבר ידוע?",
+      "answer": "יש 80 תצפיות מארבע מרפאות.",
+      "why": "רמז לבדיקה: The study analysed 80 observations from four clinics. The abstract does not indicate whether participants contributed more than once."
+    },
+    {
+      "prompt": "ביניים · איזו שאלה נשארה פתוחה?",
+      "answer": "האם לכל משתתף יותר מתצפית אחת?",
+      "why": "רמז לבדיקה: The study analysed 80 observations from four clinics. The abstract does not indicate whether participants contributed more than once."
+    },
+    {
+      "prompt": "יישום · הוסיפו להודעה תשובה אפשרית באנגלית. סמנו בעל פה שמדובר בפרט שהמצאתם.",
+      "answer": "Each participant contributed once היא השלמה אפשרית, ולא ממצא מהתקציר.",
+      "why": "רמז לבדיקה: The study analysed 80 observations from four clinics. The abstract does not indicate whether participants contributed more than once."
+    },
+    {
+      "prompt": "העמקה · כתבו שאלה קצרה באנגלית שתברר את הפרט.",
+      "answer": "Could one participant contribute multiple observations?",
+      "why": "רמז לבדיקה: The study analysed 80 observations from four clinics. The abstract does not indicate whether participants contributed more than once."
+    }
+  ],
+  "en-time-song": [
+    {
+      "prompt": "בסיס · שינוי שיר המפגש — מה תוכנן בהתחלה?",
+      "answer": "לשיר שיר חתול.",
+      "why": "רמז לבדיקה: First we planned a cat song. Now we will sing a dog song. We still sing together. ההוראה בהקראה."
+    },
+    {
+      "prompt": "ביניים · מה השתנה?",
+      "answer": "עוברים לשיר כלב.",
+      "why": "רמז לבדיקה: First we planned a cat song. Now we will sing a dog song. We still sing together. ההוראה בהקראה."
+    },
+    {
+      "prompt": "יישום · כתבו פתק עדכון באנגלית עם הפרט החדש ועם פרט שנשמר.",
+      "answer": "We sing a dog song together.",
+      "why": "רמז לבדיקה: First we planned a cat song. Now we will sing a dog song. We still sing together. ההוראה בהקראה."
+    },
+    {
+      "prompt": "העמקה · איזה פרט מהתכנון עדיין תקף?",
+      "answer": "עדיין שרים יחד.",
+      "why": "רמז לבדיקה: First we planned a cat song. Now we will sing a dog song. We still sing together. ההוראה בהקראה."
+    }
+  ],
+  "en-time-day": [
+    {
+      "prompt": "בסיס · פתק על יום משחק באנגלית — מה תוכנן בהתחלה?",
+      "answer": "יום המשחק היה שני.",
+      "why": "רמז לבדיקה: Game day was Monday. Now it is Tuesday. Bring your ball."
+    },
+    {
+      "prompt": "ביניים · מה השתנה?",
+      "answer": "המשחק עבר ליום שלישי.",
+      "why": "רמז לבדיקה: Game day was Monday. Now it is Tuesday. Bring your ball."
+    },
+    {
+      "prompt": "יישום · כתבו פתק עדכון באנגלית עם הפרט החדש ועם פרט שנשמר.",
+      "answer": "Bring your ball on Tuesday.",
+      "why": "רמז לבדיקה: Game day was Monday. Now it is Tuesday. Bring your ball."
+    },
+    {
+      "prompt": "העמקה · איזה פרט מהתכנון עדיין תקף?",
+      "answer": "עדיין מביאים כדור.",
+      "why": "רמז לבדיקה: Game day was Monday. Now it is Tuesday. Bring your ball."
+    }
+  ],
+  "en-time-room": [
+    {
+      "prompt": "בסיס · שינוי חדר בחוג — מה תוכנן בהתחלה?",
+      "answer": "מועדון השחמט היה בחדר 2.",
+      "why": "רמז לבדיקה: Chess club will move from Room 2 to Room 4. We still start at three."
+    },
+    {
+      "prompt": "ביניים · מה השתנה?",
+      "answer": "מעתה הוא בחדר 4.",
+      "why": "רמז לבדיקה: Chess club will move from Room 2 to Room 4. We still start at three."
+    },
+    {
+      "prompt": "יישום · כתבו פתק עדכון באנגלית עם הפרט החדש ועם פרט שנשמר.",
+      "answer": "Chess is in Room 4 at three.",
+      "why": "רמז לבדיקה: Chess club will move from Room 2 to Room 4. We still start at three."
+    },
+    {
+      "prompt": "העמקה · איזה פרט מהתכנון עדיין תקף?",
+      "answer": "שעת ההתחלה נשארה שלוש.",
+      "why": "רמז לבדיקה: Chess club will move from Room 2 to Room 4. We still start at three."
+    }
+  ],
+  "en-time-train": [
+    {
+      "prompt": "בסיס · עדכון נסיעה ברכבת — מה תוכנן בהתחלה?",
+      "answer": "יציאה בשעה 10:15.",
+      "why": "רמז לבדיקה: The 10:15 train will leave at 10:35. Platform 2 and the final stop remain the same."
+    },
+    {
+      "prompt": "ביניים · מה השתנה?",
+      "answer": "היציאה נדחתה בעשרים דקות.",
+      "why": "רמז לבדיקה: The 10:15 train will leave at 10:35. Platform 2 and the final stop remain the same."
+    },
+    {
+      "prompt": "יישום · כתבו פתק עדכון באנגלית עם הפרט החדש ועם פרט שנשמר.",
+      "answer": "The train leaves at 10:35 from Platform 2.",
+      "why": "רמז לבדיקה: The 10:15 train will leave at 10:35. Platform 2 and the final stop remain the same."
+    },
+    {
+      "prompt": "העמקה · איזה פרט מהתכנון עדיין תקף?",
+      "answer": "הרציף והיעד האחרון נשארו כשהיו.",
+      "why": "רמז לבדיקה: The 10:15 train will leave at 10:35. Platform 2 and the final stop remain the same."
+    }
+  ],
+  "en-time-deadline": [
+    {
+      "prompt": "בסיס · דחיית מועד הגשה — מה תוכנן בהתחלה?",
+      "answer": "הגשת הצעה עד הצהריים.",
+      "why": "רמז לבדיקה: The proposal deadline moves from noon to 5 p.m. on the same date. The word limit remains binding."
+    },
+    {
+      "prompt": "ביניים · מה השתנה?",
+      "answer": "אפשר להגיש עד חמש אחר הצהריים באותו יום.",
+      "why": "רמז לבדיקה: The proposal deadline moves from noon to 5 p.m. on the same date. The word limit remains binding."
+    },
+    {
+      "prompt": "יישום · כתבו פתק עדכון באנגלית עם הפרט החדש ועם פרט שנשמר.",
+      "answer": "The deadline is 5 p.m.; the word limit stays.",
+      "why": "רמז לבדיקה: The proposal deadline moves from noon to 5 p.m. on the same date. The word limit remains binding."
+    },
+    {
+      "prompt": "העמקה · איזה פרט מהתכנון עדיין תקף?",
+      "answer": "מגבלת המילים עדיין חלה.",
+      "why": "רמז לבדיקה: The proposal deadline moves from noon to 5 p.m. on the same date. The word limit remains binding."
+    }
+  ],
+  "en-time-panel": [
+    {
+      "prompt": "בסיס · תיקון לתוכנית כנס — מה תוכנן בהתחלה?",
+      "answer": "הפאנל תוכנן לפני הרצאת הפתיחה.",
+      "why": "רמז לבדיקה: The response panel will follow the keynote instead of preceding it. The speakers and their allotted time are unchanged."
+    },
+    {
+      "prompt": "ביניים · מה השתנה?",
+      "answer": "הוא יעבור לאחריה.",
+      "why": "רמז לבדיקה: The response panel will follow the keynote instead of preceding it. The speakers and their allotted time are unchanged."
+    },
+    {
+      "prompt": "יישום · כתבו פתק עדכון באנגלית עם הפרט החדש ועם פרט שנשמר.",
+      "answer": "The same panel now follows the keynote.",
+      "why": "רמז לבדיקה: The response panel will follow the keynote instead of preceding it. The speakers and their allotted time are unchanged."
+    },
+    {
+      "prompt": "העמקה · איזה פרט מהתכנון עדיין תקף?",
+      "answer": "זהות הדוברים והזמן שהוקצה להם נשמרים.",
+      "why": "רמז לבדיקה: The response panel will follow the keynote instead of preceding it. The speakers and their allotted time are unchanged."
+    }
+  ],
+  "en-evidence-pet": [
+    {
+      "prompt": "בסיס · מילים שמעידות על חיה בהקראה — מה אפשר לקבוע מתוך הטקסט?",
+      "answer": "הדובר שומע כלב.",
+      "why": "רמז לבדיקה: I hear a dog. Woof!"
+    },
+    {
+      "prompt": "ביניים · אילו מילים הן הראיה שלכם?",
+      "answer": "I hear a dog.",
+      "why": "רמז לבדיקה: I hear a dog. Woof!"
+    },
+    {
+      "prompt": "יישום · נסחו שאלה אחת באנגלית שהתשובה לה נמצאת במילים הנתונות.",
+      "answer": "What can you hear? A dog.",
+      "why": "רמז לבדיקה: I hear a dog. Woof!"
+    },
+    {
+      "prompt": "העמקה · מה עדיין אי אפשר לדעת?",
+      "answer": "לא ידוע אם הדובר רואה את הכלב.",
+      "why": "רמז לבדיקה: I hear a dog. Woof!"
+    }
+  ],
+  "en-evidence-rain": [
+    {
+      "prompt": "בסיס · מטרייה ליד הדלת באנגלית — מה אפשר לקבוע מתוך הטקסט?",
+      "answer": "המטרייה של מיה רטובה.",
+      "why": "רמז לבדיקה: Mia has a wet umbrella. She puts it by the door."
+    },
+    {
+      "prompt": "ביניים · אילו מילים הן הראיה שלכם?",
+      "answer": "a wet umbrella.",
+      "why": "רמז לבדיקה: Mia has a wet umbrella. She puts it by the door."
+    },
+    {
+      "prompt": "יישום · נסחו שאלה אחת באנגלית שהתשובה לה נמצאת במילים הנתונות.",
+      "answer": "Where does Mia put the umbrella? By the door.",
+      "why": "רמז לבדיקה: Mia has a wet umbrella. She puts it by the door."
+    },
+    {
+      "prompt": "העמקה · מה עדיין אי אפשר לדעת?",
+      "answer": "לא נכתב מי פתח את המטרייה ומתי.",
+      "why": "רמז לבדיקה: Mia has a wet umbrella. She puts it by the door."
+    }
+  ],
+  "en-evidence-library": [
+    {
+      "prompt": "בסיס · משפט ראיה בסיפור קצר — מה אפשר לקבוע מתוך הטקסט?",
+      "answer": "הספר הוחזר לפני ארוחת הצהריים.",
+      "why": "רמז לבדיקה: Dan returned the book before lunch. The librarian stamped the card at eleven."
+    },
+    {
+      "prompt": "ביניים · אילו מילים הן הראיה שלכם?",
+      "answer": "before lunch; החותמת מתועדת גם בשעה אחת־עשרה.",
+      "why": "רמז לבדיקה: Dan returned the book before lunch. The librarian stamped the card at eleven."
+    },
+    {
+      "prompt": "יישום · נסחו שאלה אחת באנגלית שהתשובה לה נמצאת במילים הנתונות.",
+      "answer": "When was the card stamped? At eleven.",
+      "why": "רמז לבדיקה: Dan returned the book before lunch. The librarian stamped the card at eleven."
+    },
+    {
+      "prompt": "העמקה · מה עדיין אי אפשר לדעת?",
+      "answer": "לא ידוע באיזה יום הושאל הספר.",
+      "why": "רמז לבדיקה: Dan returned the book before lunch. The librarian stamped the card at eleven."
+    }
+  ],
+  "en-evidence-wildlife": [
+    {
+      "prompt": "בסיס · הפרדה בין תצפית לניחוש באנגלית — מה אפשר לקבוע מתוך הטקסט?",
+      "answer": "נצפו שתי עקבות ליד המים.",
+      "why": "רמז לבדיקה: At dawn we saw two tracks beside the water. We did not see the animal that made them."
+    },
+    {
+      "prompt": "ביניים · אילו מילים הן הראיה שלכם?",
+      "answer": "we saw two tracks.",
+      "why": "רמז לבדיקה: At dawn we saw two tracks beside the water. We did not see the animal that made them."
+    },
+    {
+      "prompt": "יישום · נסחו שאלה אחת באנגלית שהתשובה לה נמצאת במילים הנתונות.",
+      "answer": "How many tracks did we see? Two.",
+      "why": "רמז לבדיקה: At dawn we saw two tracks beside the water. We did not see the animal that made them."
+    },
+    {
+      "prompt": "העמקה · מה עדיין אי אפשר לדעת?",
+      "answer": "אין עדות ישירה לזהות החיה.",
+      "why": "רמז לבדיקה: At dawn we saw two tracks beside the water. We did not see the animal that made them."
+    }
+  ],
+  "en-evidence-survey": [
+    {
+      "prompt": "בסיס · היקף טענה מתוך דיווח באנגלית — מה אפשר לקבוע מתוך הטקסט?",
+      "answer": "אצל המשיבים היה רוב לפגישה המוקדמת.",
+      "why": "רמז לבדיקה: Of the eighteen volunteers who replied, eleven preferred the earlier meeting. No other members were asked."
+    },
+    {
+      "prompt": "ביניים · אילו מילים הן הראיה שלכם?",
+      "answer": "eleven מתוך eighteen volunteers who replied.",
+      "why": "רמז לבדיקה: Of the eighteen volunteers who replied, eleven preferred the earlier meeting. No other members were asked."
+    },
+    {
+      "prompt": "יישום · נסחו שאלה אחת באנגלית שהתשובה לה נמצאת במילים הנתונות.",
+      "answer": "How many volunteers replied? Eighteen.",
+      "why": "רמז לבדיקה: Of the eighteen volunteers who replied, eleven preferred the earlier meeting. No other members were asked."
+    },
+    {
+      "prompt": "העמקה · מה עדיין אי אפשר לדעת?",
+      "answer": "אין די ראיות להעדפת כלל החברים.",
+      "why": "רמז לבדיקה: Of the eighteen volunteers who replied, eleven preferred the earlier meeting. No other members were asked."
+    }
+  ],
+  "en-evidence-abstract": [
+    {
+      "prompt": "בסיס · קריאת טענה זהירה בתקציר — מה אפשר לקבוע מתוך הטקסט?",
+      "answer": "בניסוי החלוץ נצפתה עלייה בציונים.",
+      "why": "רמז לבדיקה: Scores rose during the pilot. Without a comparison group, the authors describe the rise as an observation and reserve causal claims."
+    },
+    {
+      "prompt": "ביניים · אילו מילים הן הראיה שלכם?",
+      "answer": "Scores rose during the pilot.",
+      "why": "רמז לבדיקה: Scores rose during the pilot. Without a comparison group, the authors describe the rise as an observation and reserve causal claims."
+    },
+    {
+      "prompt": "יישום · נסחו שאלה אחת באנגלית שהתשובה לה נמצאת במילים הנתונות.",
+      "answer": "What was missing? A comparison group.",
+      "why": "רמז לבדיקה: Scores rose during the pilot. Without a comparison group, the authors describe the rise as an observation and reserve causal claims."
+    },
+    {
+      "prompt": "העמקה · מה עדיין אי אפשר לדעת?",
+      "answer": "אי אפשר לייחס את העלייה להתערבות על בסיס דיווח זה.",
+      "why": "רמז לבדיקה: Scores rose during the pilot. Without a comparison group, the authors describe the rise as an observation and reserve causal claims."
+    }
+  ],
+  "bsearch-lower-bound": [
+    {
+      "prompt": "בסיס · ההופעה הראשונה של ערך חוזר — איזה אינדקס נבדק ראשון?",
+      "answer": "2",
+      "why": "אמצע התחום מאפס עד חמש הוא שתיים לאחר עיגול מטה."
+    },
+    {
+      "prompt": "ביניים · לאיזה גבול מעבירים את האמצע כשמתגלה בו 4?",
+      "answer": "לגבול הימני",
+      "why": "הערך מתאים אבל ייתכן שיש התאמה מוקדמת יותר."
+    },
+    {
+      "prompt": "יישום · מה האינדקס המוחזר בסוף?",
+      "answer": "1",
+      "why": "באפס מופיע 2 ובאחד מופיע 4, ולכן המעבר הראשון חל באחד."
+    },
+    {
+      "prompt": "העמקה · החליפו את היעד ל־10. מה משמעות התוצאה 5?",
+      "answer": "אין ערך מתאים",
+      "why": "חמש הוא הגבול שאחרי התא האחרון וכל חמשת הערכים קטנים מעשר."
+    }
+  ],
+  "bsearch-last-copy": [
+    {
+      "prompt": "בסיס · היכן מסתיים רצף כפילויות — איזה תנאי מחפשים שיהפוך לשלם לראשונה?",
+      "answer": "הערך גדול מ־3",
+      "why": "שוויון עדיין שייך לרצף הישן. המבחן המדויק הוא גדול ממש."
+    },
+    {
+      "prompt": "ביניים · מה מחזיר החיפוש במקרה הנתון?",
+      "answer": "4",
+      "why": "הערך 7 באינדקס ארבע הוא הראשון שגדול משלוש."
+    },
+    {
+      "prompt": "יישום · כיצד מוצאים את מספר העותקים בעזרת הגבול הראשון של 3?",
+      "answer": "4 פחות 1 שווה 3",
+      "why": "האינדקסים של העותקים יוצרים תחום חצי פתוח מאחד ועד ארבע."
+    },
+    {
+      "prompt": "העמקה · איזו בדיקה דרושה לפני שמחזירים את התא הקודם כעותק אחרון?",
+      "answer": "לוודא שהאינדקס הקודם קיים ושערכו 3",
+      "why": "אם היעד חסר, הגבול עדיין קיים אך קודמו עשוי להיות ערך אחר."
+    }
+  ],
+  "bsearch-empty-interval": [
+    {
+      "prompt": "בסיס · כיצד תחום חיפוש ריק מיוצג — כמה מועמדים קיימים כשהגבולות שווים?",
+      "answer": "אפס",
+      "why": "אורך התחום הוא ההפרש בין הגבולות."
+    },
+    {
+      "prompt": "ביניים · מה הסכנה בחישוב האמצע וקריאת התא לפני בדיקת הלולאה?",
+      "answer": "קריאה מחוץ לטבלה",
+      "why": "אין תא באינדקס אפס בטבלה ריקה."
+    },
+    {
+      "prompt": "יישום · בטבלה בת תא אחד שערכו 5, היכן מכניסים 9 בסדר עולה?",
+      "answer": "באינדקס 1",
+      "why": "האינדקס שמעבר לאיבר היחיד הוא נקודת ההכנסה."
+    },
+    {
+      "prompt": "העמקה · כיצד אותו כלל מטפל הן בטבלה ריקה והן בהכנסה בסוף?",
+      "answer": "מחזירים את הגבול השמאלי לאחר שהתחום התרוקן",
+      "why": "במקרה הראשון הגבול אפס ובשני הוא אחד. אין צורך לקרוא תא בגבול המוחזר."
+    }
+  ],
+  "bsearch-boundary-clock": [
+    {
+      "prompt": "בסיס · איתור הבדיקה הראשונה שנכשלה — אם בודקים גרסה 4 והיא מצליחה, אילו גרסאות עדיין יכולות להיות הראשונה שנכשלה?",
+      "answer": "5 עד 8",
+      "why": "רציפות הכישלון שוללת את 4 ואת כל הקודמות לה."
+    },
+    {
+      "prompt": "ביניים · בבדיקה הבאה גרסה 6 נכשלת. למה צריך לשמור אותה כמועמדת?",
+      "answer": "ייתכן שהיא הראשונה",
+      "why": "הכישלון מצמצם את החיפוש אך אינו פוסל את הגרסה שנבדקה."
+    },
+    {
+      "prompt": "יישום · איזו בדיקה אחת מבחינה עתה בין כל המועמדות?",
+      "answer": "גרסה 5",
+      "why": "הצלחה ב־5 קובעת את הגבול ב־6 וכישלון ב־5 קובע אותו ב־5."
+    },
+    {
+      "prompt": "העמקה · אם גרסה 3 נכשלת אך גרסה 4 מצליחה, איזו הבטחה נשברה?",
+      "answer": "מונוטוניות הכישלון",
+      "why": "כישלון ואחריו הצלחה שוברים את סדר האמת שעליו מבוססת פסילת חצי טווח."
+    }
+  ],
+  "bsearch-threshold-load": [
+    {
+      "prompt": "בסיס · קיבולת מינימלית לשתי הובלות — מדוע קיבולת 4 אינה אפשרית?",
+      "answer": "יש ארגז בודד במשקל 5",
+      "why": "גם נסיעה המוקדשת לארגז לא תספיק."
+    },
+    {
+      "prompt": "ביניים · הדגימו חלוקה אפשרית בקיבולת 6.",
+      "answer": "4 ועוד 2, ואחר כך 5 ועוד 1",
+      "why": "שני הסכומים שווים לשש והסדר המקורי נשמר."
+    },
+    {
+      "prompt": "יישום · איך פוסלים קיבולת 5 בלי למנות חלוקות?",
+      "answer": "שתי נסיעות יישאו לכל היותר 10 אך המשקל הכולל 12",
+      "why": "החסם על הקיבולת הכוללת מוציא את כל האפשרויות."
+    },
+    {
+      "prompt": "העמקה · למה חיפוש בינארי על הקיבולת מוצדק?",
+      "answer": "כל חלוקה אפשרית נשארת אפשרית בקיבולת גדולה יותר",
+      "why": "התנאי עובר מאי אפשר לאפשר פעם אחת, גם אם כמה קיבולות חולקות אותה חלוקה."
+    }
+  ],
+  "bsearch-floor-root": [
+    {
+      "prompt": "בסיס · שורש שלם בלי נקודה צפה — האם 7 הוא מועמד אפשרי?",
+      "answer": "כן",
+      "why": "49 קטן מ־70."
+    },
+    {
+      "prompt": "ביניים · מדוע ערך 9 פוסל גם את כל הערכים הגדולים ממנו?",
+      "answer": "הריבוע עולה בתחום הלא שלילי",
+      "why": "81 גדול מ־70 וכל ריבוע בהמשך גדול ממנו."
+    },
+    {
+      "prompt": "יישום · מה התוצאה ואיזה זוג בדיקות מוכיח אותה?",
+      "answer": "8, כי 64 לכל היותר 70 ואילו 81 גדול מ־70",
+      "why": "שני השלמים סמוכים ולכן לא דילגנו על פתרון טוב יותר."
+    },
+    {
+      "prompt": "העמקה · איך בודקים את התנאי עבור אמצע חיובי בלי לחשב ריבוע שעלול לגלוש?",
+      "answer": "משווים את האמצע למנה השלמה של 70 חלקי האמצע",
+      "why": "חלוקה במספר חיובי שומרת את כיוון האי־שוויון. באפס מטפלים בנפרד."
+    }
+  ],
+  "bsearch-predicate-grid": [
+    {
+      "prompt": "בסיס · חיפוש בין מועדי מדידה בדידים — מהי יחידת החיפוש, שעות או מיקומי דגימות?",
+      "answer": "מיקומי דגימות",
+      "why": "הזמנים אינם מחולקים למרווחים שווים."
+    },
+    {
+      "prompt": "ביניים · איזו דגימה קודמת לגבול המבוקש?",
+      "answer": "בשעה 2 נמדד 6",
+      "why": "זו הדגימה האחרונה לפני הערך הראשון שעבר את הסף."
+    },
+    {
+      "prompt": "יישום · איזה מועד נחזיר?",
+      "answer": "שעה 5",
+      "why": "ערך 10 הוא המדידה הראשונה שמקיימת את הסף."
+    },
+    {
+      "prompt": "העמקה · האם מצאנו את הרגע המדויק שבו הערך הפיזי עבר 8?",
+      "answer": "לא",
+      "why": "הנתונים כוללים רק דגימות בדידות. ההתנהגות בין שעה 2 לשעה 5 לא נמדדה."
+    }
+  ],
+  "bsearch-midpoint-loop": [
+    {
+      "prompt": "בסיס · איתור לולאה שאינה מתקדמת — איזה אמצע נבחר?",
+      "answer": "4",
+      "why": "הממוצע 4.5 מעוגל מטה."
+    },
+    {
+      "prompt": "ביניים · מה יהיו שני הגבולות אחרי הצלחה?",
+      "answer": "4 ו־5",
+      "why": "הצבת האמצע בגבול השמאלי אינה משנה אותו."
+    },
+    {
+      "prompt": "יישום · מהו תיקון לבחירת האמצע כאשר חייבים לשמור את המועמד המצליח?",
+      "answer": "לעגל את האמצע כלפי מעלה",
+      "why": "כאשר נותרו שני איברים ייבדק האיבר הימני."
+    },
+    {
+      "prompt": "העמקה · אחרי בחירת אמצע עליון, איך מעדכנים את הגבול הימני לאחר כישלון?",
+      "answer": "מציבים אותו באינדקס האמצע פחות אחד",
+      "why": "האמצע עצמו נפסל ולכן שני סוגי התשובה מקצרים תחום לא יחיד."
+    }
+  ],
+  "bsearch-unbounded-search": [
+    {
+      "prompt": "בסיס · חיפוש גבול כשהקצה אינו ידוע — באיזה מספר מתקבל לראשונה ״הגיע״ בשלב ההכפלה?",
+      "answer": "32",
+      "why": "החזקה הקודמת של שתיים היא 16, שעדיין קטנה מ־19."
+    },
+    {
+      "prompt": "ביניים · מהו תחום המועמדים לאחר ההכפלה?",
+      "answer": "17 עד 32",
+      "why": "את 16 כבר שללנו ואילו 32 עדיין עשוי להיות הגבול לפי תוצאות הבדיקות בלבד."
+    },
+    {
+      "prompt": "יישום · איזו תכונה מאפשרת לעבור לחיפוש בינארי בתוך התחום?",
+      "answer": "אחרי ״הגיע״ אין שוב ״קטן״",
+      "why": "כך כל תוצאה מסירה קטע שלם ממועמדי הגבול."
+    },
+    {
+      "prompt": "העמקה · אם אין ערובה לקיום גבול, מה חסר בתוכנית המעשית?",
+      "answer": "תנאי עצירה או מגבלה על משאבי הבדיקה",
+      "why": "אחרת שלב ההכפלה עשוי להמשיך גם כאשר אין תשובת ״הגיע״."
+    }
+  ],
+  "bsearch-rotated-search": [
+    {
+      "prompt": "בסיס · מיון שהוזז מעגלית — איזה זוג שכנים חושף את נקודת השבירה?",
+      "answer": "12 ואחריו 1",
+      "why": "זו הירידה היחידה בסדר עולה."
+    },
+    {
+      "prompt": "ביניים · למה חיפוש רגיל בכל המערך עלול להחמיץ את 4?",
+      "answer": "השוואת ערך יחיד אינה קובעת באיזה צד נמצאים כל הערכים הקטנים ממנו",
+      "why": "חלק מהערכים הקטנים נמצאים אחרי נקודת השבירה."
+    },
+    {
+      "prompt": "יישום · אילו שני תחומים ממוינים אפשר לחפש בנפרד?",
+      "answer": "8 עד 12 ו־1 עד 6 לפי מיקומיהם במערך",
+      "why": "כל קטע כשלעצמו עולה."
+    },
+    {
+      "prompt": "העמקה · איך בוחרים באיזה קטע לחפש את 4 אחרי שמצאנו את השבירה?",
+      "answer": "משווים את 4 לקצות הקטעים ובוחרים בקטע 1, 4, 6",
+      "why": "ערכי הקצוות של הקטע הראשון שוללים את היעד, והקטע השני ממויין."
+    }
   ]
 }

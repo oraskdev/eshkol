@@ -1,7 +1,7 @@
 import Link from "next/link";
 import { allResources } from "@/lib/learning/catalog";
 import { instruments } from "@/lib/learning/tool-catalog";
-import { allWorksheets } from "@/lib/learning/worksheet-catalog";
+import { worksheetEntries } from "@/lib/learning/worksheet-filters";
 import { puzzleIndex } from "@/lib/learning/puzzle-index";
 import { grades, matchesLearningBand, normalizeSearch } from "@/lib/learning/search";
 
@@ -11,12 +11,12 @@ type Entry = {
   intro: string;
   subject: string;
   band: string;
+  subjects?: string[]; levels?: string[];
   kind: string;
   level: string;
 };
 const getEntries = (): Entry[] => {
-  const lessons = allResources(),
-    subjects = new Map(lessons.map((r) => [r.slug, r.subject]));
+  const lessons = allResources();
   return [
     ...lessons.map((r) => ({
       ...r,
@@ -24,10 +24,10 @@ const getEntries = (): Entry[] => {
       kind: "יחידת למידה",
       level: "",
     })),
-    ...allWorksheets().map((w) => ({
+    ...worksheetEntries().map((w) => ({
       ...w,
       url: "/worksheets/" + w.slug,
-      subject: subjects.get(w.topic) ?? "",
+      subject: w.subjects[0] ?? "", level: w.levels.join(" · "),
       kind: "דף עבודה",
     })),
     ...instruments.map((t) => ({
@@ -72,11 +72,11 @@ export function LibrarySearch({
       keys.every((key) =>
         key === "band"
           ? matchesLearningBand(row.band, value(key))
-          : !value(key) || row[key] === value(key),
+          : !value(key) || (key === "level" && row.levels ? row.levels.includes(value(key)) : key === "subject" && row.subjects ? row.subjects.includes(value(key)) : row[key] === value(key)),
       ) &&
       terms.every((term) =>
         normalizeSearch(
-          [row.title, row.intro, row.subject, row.band, row.kind].join(" "),
+          [row.title, row.intro, row.subjects?.join(" ") ?? row.subject, row.band, row.kind].join(" "),
         ).includes(term),
       ),
   );
@@ -99,7 +99,7 @@ export function LibrarySearch({
             <select name={key} defaultValue={value(key)}>
               <option value="">הכול</option>
               {Array.from(
-                new Set([...(key === "band" ? grades : []), ...entries.map((e) => e[key]).filter(Boolean)]),
+                new Set([...(key === "band" ? grades : []), ...entries.flatMap((e) => key === "subject" ? e.subjects ?? [e.subject] : key === "level" ? e.levels ?? [e.level] : [e[key]]).filter(Boolean)]),
               ).map((v) => (
                 <option key={v} value={v}>{key === "band" && grades.includes(v) ? "כיתה " + v : v}</option>
               ))}

@@ -24,10 +24,10 @@ export function Hub({
         <nav aria-label="נתיב ניווט">
           <Link href="/">בית</Link> / {title}
         </nav>
-        <header className="hub-banner">
+        {center !== "worksheets" && <header className="hub-banner">
           <h1>{title}</h1>
           <p>{desc}</p>
-        </header>
+        </header>}
         {["kindergarten", "teachers", "students", "parents"].includes(
           center,
         ) && (

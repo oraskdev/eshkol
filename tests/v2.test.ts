@@ -34,7 +34,10 @@ it("pairs distinct public worksheet previews with original, complete private ans
   for (const w of worksheets) {
     expect(findResource(w.topic)).toBeTruthy();
     const rows = answers[w.slug as keyof typeof answers];
-    expect(rows).toHaveLength(3);
+    if (w.stages) {
+      expect(w.stages.map(s => s.level)).toEqual(["בסיס", "ביניים", "יישום", "העמקה"]);
+      expect(rows.map(r => r.prompt)).toEqual(w.stages.map(s => s.prompt));
+    } else expect(rows).toHaveLength(3);
     expect(rows[0].prompt).toBe(w.preview);
     expect(rows.every((r) => r.answer && r.why)).toBe(true);
   }
