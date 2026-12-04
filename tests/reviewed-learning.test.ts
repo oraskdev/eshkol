@@ -303,3 +303,61 @@ it("checks Arabic teaching prose for overlap and identifies the passage to rewri
     ),
   ).not.toThrow();
 });
+
+it("recomputes quantities in the timetable, map, measurement and music papers", async () => {
+  const { default: keys } = await import(
+    "../src/lib/learning/worksheet-answers.json"
+  );
+  const answers = (slug: keyof typeof keys) => keys[slug].map((r) => r.answer);
+  const peak = (a: number[]) => Math.max(...a);
+  const climb = (a: number[]) =>
+    a.reduce((n, h, i) => n + (i ? Math.max(0, h - a[i - 1]) : 0), 0);
+  const a = [100, 170, 150, 210, 120],
+    b = [100, 195, 190, 200, 120];
+  expect(answers("map-pass-saddle")).toEqual([
+    peak(a) < peak(b) ? "א" : "ב",
+    String(climb(a)),
+    String(climb(a) - climb(b)),
+  ]);
+  const common = Array.from({ length: 31 }, (_, i) => i).filter(
+    (t) => t % 4 === 0 && t >= 2 && (t - 2) % 6 === 0,
+  );
+  expect(answers("bells-first-offset")).toEqual([
+    String(2 + 6),
+    ...common.slice(0, 2).map(String),
+  ]);
+  const distances = [5 / 12, 7 / 10].map((s) =>
+    Math.round(Math.abs(s - 1 / 2) * 60),
+  );
+  expect(answers("fraction-distance-half")).toEqual([
+    ...distances.map(String),
+    distances[0] < distances[1] ? "א" : "ב",
+  ]);
+  expect(answers("cooling-irregular-samples")).toEqual(
+    [(68 - 60) / 2, (60 - 48) / 6, (68 - 48) / 8].map(String),
+  );
+  expect(answers("reservoir-derivative-unit")).toEqual([
+    String((27 - 24) / (16 - 10)),
+    String(((27 - 24) / (16 - 10)) * 60),
+    "לא",
+  ]);
+  const pairs = Array.from({ length: 12 }, (_, c) =>
+    Array.from({ length: 12 }, (_, d) => [c, d]),
+  ).flat();
+  const [cube, disc] = pairs.find(([c, d]) => c + 2 * d === 11 && c + d === 7)!;
+  expect(answers("redundant-balance-row")).toEqual(
+    [22 / 11, disc, cube * 3].map(String),
+  );
+  expect(answers("borrower-row-column")).toEqual([
+    String(4 + 8),
+    String((100 * 8) / (2 + 8)),
+    "לא",
+  ]);
+  const start = 23 * 60 + 42,
+    end = start + 35;
+  expect(answers("night-shift-log")).toEqual([
+    String(1440 - start),
+    "00:" + String(end % 60),
+    end + 13 >= 1440 ? "שלישי" : "שני",
+  ]);
+});

@@ -63,7 +63,15 @@ export async function GET() {
   const olderChecks = await prisma.editorialOpportunity.findMany({
     where: {
       cluster: "historical-numerical-review",
-      state: { in: ["HOLD", "REPAIR_PENDING", "REPAIRING", "EDITOR_REVIEW"] },
+      state: {
+        in: [
+          "HOLD",
+          "REPAIR_PENDING",
+          "REPAIRING",
+          "EDITOR_REVIEW",
+          "REVIEWED_EDITION_HELD",
+        ],
+      },
     },
     select: { source: true, state: true },
     orderBy: { source: "asc" },

@@ -1219,5 +1219,148 @@
     "latestItemAt": "2026-11-30T16:22:24+00:00",
     "sampleTitleSha256": "35736824f9e92eb10b920228623509f5040b8b90d8bf5c47210ef447d7ead801",
     "locality": "international"
+  },
+  {
+    "label": "מרכז מדע ים המלח והערבה",
+    "url": "https://www.adssc.org/feed/",
+    "key": "press-adssc-org",
+    "items": 10,
+    "checked": "2026-12-04T02:57:21.202723+00:00",
+    "recentItems": 10,
+    "latestItemAt": "2026-09-09T14:44:41+00:00",
+    "sampleTitleSha256": "90270714679e594b62a7c126964e66c58524189d2a64cdefb21b4363a6858e8c",
+    "locality": "IL"
+  },
+  {
+    "label": "מרכז פסג״ה תל אביב־יפו",
+    "url": "https://www.pisgatlv.co.il/feed/",
+    "key": "press-pisgatlv-co-il",
+    "items": 10,
+    "checked": "2026-12-04T02:57:21.698606+00:00",
+    "recentItems": 8,
+    "latestItemAt": "2026-05-28T10:26:01+00:00",
+    "sampleTitleSha256": "b10efe5717f33c1a581251b54f525b8234ee7809435d2772a7a9540973fde0ea",
+    "locality": "IL"
+  },
+  {
+    "label": "הטכניון · הפקולטה להנדסה אזרחית וסביבתית",
+    "url": "https://cee.technion.ac.il/feed/",
+    "key": "press-cee-technion-ac-il",
+    "items": 10,
+    "checked": "2026-12-04T02:57:24.075067+00:00",
+    "recentItems": 10,
+    "latestItemAt": "2026-11-19T07:21:38+00:00",
+    "sampleTitleSha256": "d4d01ef8ea580cc3a82e6ef9008ab30f922e5620e02d1f7eba522d8048edb655",
+    "locality": "IL"
+  },
+  {
+    "label": "האגודה האמריקנית ללימודי פולקלור",
+    "url": "https://americanfolkloresociety.org/feed/",
+    "key": "press-americanfolkloresociety-org",
+    "items": 15,
+    "checked": "2026-12-04T02:57:23.353222+00:00",
+    "recentItems": 15,
+    "latestItemAt": "2026-12-03T17:55:18+00:00",
+    "sampleTitleSha256": "7bf066fdd7c3d338df2c79e2863fa384d9013cf7046308048a97e82cf5cbbf18",
+    "locality": "international"
+  },
+  {
+    "label": "מרכז MIT להוראה וללמידה",
+    "url": "https://tll.mit.edu/feed/",
+    "key": "press-tll-mit-edu",
+    "items": 10,
+    "checked": "2026-12-04T02:57:23.597353+00:00",
+    "recentItems": 8,
+    "latestItemAt": "2026-11-20T19:59:16+00:00",
+    "sampleTitleSha256": "013ec539b1d6bae47abadde18bea1526158392be4c6eb8cb9ce8b247da050cdd",
+    "locality": "international"
+  },
+  {
+    "label": "מעבדת המדיה של MIT",
+    "url": "https://www.media.mit.edu/feed.rss",
+    "key": "press-media-mit-edu",
+    "items": 25,
+    "checked": "2026-12-04T02:57:23.845374+00:00",
+    "recentItems": 25,
+    "latestItemAt": "2026-12-03T05:00:00+00:00",
+    "sampleTitleSha256": "1124ce6bad0f725510dcae01a70b853b018574790bbe644de24ca25178d68f3c",
+    "locality": "international"
+  },
+  {
+    "label": "הרשת האוסטרלית להוראת מדעים",
+    "url": "https://asta.edu.au/feed/",
+    "key": "press-asta-edu-au",
+    "items": 23,
+    "checked": "2026-12-04T02:57:26.452493+00:00",
+    "recentItems": 23,
+    "latestItemAt": "2026-11-25T14:05:29+00:00",
+    "sampleTitleSha256": "d8d643ae7e29d6f434b59c65cf40e60e48e14237978cf9174d01262345d9e28e",
+    "locality": "international"
+  },
+  {
+    "label": "ספריות MIT",
+    "url": "https://libraries.mit.edu/news/feed/",
+    "key": "press-libraries-mit-edu",
+    "items": 30,
+    "checked": "2026-12-04T02:57:24.210763+00:00",
+    "recentItems": 30,
+    "latestItemAt": "2026-12-03T18:11:12+00:00",
+    "sampleTitleSha256": "0fb9bf7e50621f970cea34e3db4ce505df1734ffc72ec958b9a6325e174d4859",
+    "locality": "international"
+  },
+  {
+    "label": "ספריית אוניברסיטת קיימברידג׳ · אוספים מיוחדים",
+    "url": "https://specialcollections-blog.lib.cam.ac.uk/?feed=rss2",
+    "key": "press-specialcollections-blog-lib-cam-ac-uk",
+    "items": 10,
+    "checked": "2026-12-04T02:57:25.421278+00:00",
+    "recentItems": 10,
+    "latestItemAt": "2026-12-03T11:53:22+00:00",
+    "sampleTitleSha256": "7e219633b6e084fa343bfb7b726ae3557bcef81da9ee78e6ce402770f4a862ae",
+    "locality": "international"
+  },
+  {
+    "label": "ספריית אוניברסיטת ברקלי",
+    "url": "https://update.lib.berkeley.edu/feed/",
+    "key": "press-update-lib-berkeley-edu",
+    "items": 10,
+    "checked": "2026-12-04T02:57:25.697737+00:00",
+    "recentItems": 10,
+    "latestItemAt": "2026-11-30T18:16:31+00:00",
+    "sampleTitleSha256": "d7d11353e6e86b60e1708983d98b3953b1d64b0b948cebb567b7eaf6ba06a433",
+    "locality": "international"
+  },
+  {
+    "label": "ספריית אוניברסיטת לידס",
+    "url": "https://leedsunilibrary.wordpress.com/feed/",
+    "key": "press-leedsunilibrary-wordpress-com",
+    "items": 10,
+    "checked": "2026-12-04T02:57:25.781217+00:00",
+    "recentItems": 10,
+    "latestItemAt": "2026-11-25T14:00:00+00:00",
+    "sampleTitleSha256": "1f7fb1ceab10734004b4cc1df7e8ddff24f99b19593ab981a273e585be68bdbd",
+    "locality": "international"
+  },
+  {
+    "label": "ספריית אוניברסיטת דיוק · אוספים מיוחדים",
+    "url": "https://blogs.library.duke.edu/rubenstein/feed/",
+    "key": "press-blogs-library-duke-edu",
+    "items": 10,
+    "checked": "2026-12-04T02:57:26.952004+00:00",
+    "recentItems": 10,
+    "latestItemAt": "2026-11-19T22:06:50+00:00",
+    "sampleTitleSha256": "000d7c783a3fa6c500ab4687be2d196d9c11548d0869a48c6297571c7657eb7a",
+    "locality": "international"
+  },
+  {
+    "label": "חינוך פתוח · אוניברסיטת אדינבורו",
+    "url": "https://open.ed.ac.uk/feed/",
+    "key": "press-open-ed-ac-uk",
+    "items": 8,
+    "checked": "2026-12-04T02:57:28.628843+00:00",
+    "recentItems": 10,
+    "latestItemAt": "2026-11-26T13:14:51+00:00",
+    "sampleTitleSha256": "3bc87d1e421ecf8c279416de843dd654c32da062dbff43609e33ce269c4ecab5",
+    "locality": "international"
   }
 ]
