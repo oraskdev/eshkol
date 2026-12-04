@@ -1,0 +1,69 @@
+{
+  "verifiedAt": "2026-12-04T04:11:05.795490+00:00",
+  "release": "6d837b2c3474e144531dc6d15c890b043bb0e381",
+  "receipts": [
+    {
+      "url": "https://kitaalef.com/learn/cash-calendar-commitments",
+      "http": 200,
+      "canonical": true,
+      "title": "תקציב כיתתי: מתי יש כסף בקופה ומתי הוא כבר מיועד להוצאה?",
+      "verifiedReference": "https://www.boi.org.il/14762?culture=he"
+    },
+    {
+      "url": "https://kitaalef.com/worksheets/commitment-double-entry",
+      "http": 200,
+      "canonical": true,
+      "title": "שילמנו על ההזמנה: איך מזהים הפחתה כפולה?",
+      "verifiedReference": "https://www.boi.org.il/14762?culture=he"
+    },
+    {
+      "url": "https://kitaalef.com/worksheets/promise-two-dates",
+      "http": 200,
+      "canonical": true,
+      "title": "כסף שעוד לא נכנס: בונים שני תרחישים לרכישה כיתתית",
+      "verifiedReference": "https://www.boi.org.il/14762?culture=he"
+    },
+    {
+      "url": "https://kitaalef.com/learn/opportunity-cost-workbench",
+      "http": 200,
+      "canonical": true,
+      "title": "מחיר אלטרנטיבי בסדנה: על מה מוותרים כשהציוד מוגבל?",
+      "verifiedReference": "https://www.openu.ac.il/courses/10131.htm?t=h"
+    },
+    {
+      "url": "https://kitaalef.com/worksheets/idle-machine-margin",
+      "http": 200,
+      "canonical": true,
+      "title": "זמן פנוי לעומת זמן תפוס: מתי נדרש ויתור?",
+      "verifiedReference": "https://www.openu.ac.il/courses/10131.htm?t=h"
+    },
+    {
+      "url": "https://kitaalef.com/worksheets/opportunity-unit-inversion",
+      "http": 200,
+      "canonical": true,
+      "title": "מחליפים את יחידת הוויתור בין שני מוצרים",
+      "verifiedReference": "https://www.openu.ac.il/courses/10131.htm?t=h"
+    },
+    {
+      "url": "https://kitaalef.com/learn/price-index-base-period",
+      "http": 200,
+      "canonical": true,
+      "title": "מדד מחירים: למה 120 נקודות אינן מחיר של 120 שקלים?",
+      "verifiedReference": "https://www.cbs.gov.il/he/publications/DocLib/2025/yarhon0525/intro_h.pdf#page=20"
+    },
+    {
+      "url": "https://kitaalef.com/worksheets/index-rebase-two-labels",
+      "http": 200,
+      "canonical": true,
+      "title": "אותו סל בשתי סקאלות: ממירים בסיס בלי לשנות מחיר",
+      "verifiedReference": "https://www.cbs.gov.il/he/publications/DocLib/2025/yarhon0525/intro_h.pdf#page=20"
+    },
+    {
+      "url": "https://kitaalef.com/worksheets/basket-weights-observation",
+      "http": 200,
+      "canonical": true,
+      "title": "למה הוזלה בפריט אחד לא מספיקה כדי לתאר את כל הסל?",
+      "verifiedReference": "https://www.cbs.gov.il/he/publications/DocLib/2025/yarhon0525/intro_h.pdf#page=20"
+    }
+  ]
+}

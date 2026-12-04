@@ -1,53 +1,61 @@
 {
-  "asOf": "2026-12-04T00:48:05.379Z",
-  "release": "ac2b03141fb229cfb40df752cf6361c175ab9161",
-  "newsCycle": "2026-12-04T00:45:02.495Z",
-  "sourceCount": 104,
+  "asOf": "2026-12-04T04:26:47.561Z",
+  "release": "6d837b2c3474e144531dc6d15c890b043bb0e381",
+  "newsCycle": "2026-12-04T04:25:05.020Z",
+  "sourceCount": 113,
   "catalogue": {
-    "guides": 427,
-    "lessons": 210,
-    "worksheets": 285,
-    "games": 30,
-    "toolsAndGames": 100,
+    "guides": 500,
+    "lessons": 380,
+    "worksheets": 629,
+    "games": 31,
+    "toolsAndGames": 101,
     "calendarPages": 100,
     "institutions": 56,
-    "healthyNewsSources": 104,
-    "publicPagesExcludingNews": 1141,
+    "healthyNewsSources": 113,
+    "publicPagesExcludingNews": 1729,
     "reviewedIntents": 824,
     "reviewedPhrases": 4739
   },
   "remaining": {
-    "guides": 73,
-    "lessons": 290,
-    "worksheets": 715,
+    "guides": 0,
+    "lessons": 120,
+    "worksheets": 371,
     "toolsAndGames": 0,
     "games": 0,
     "calendarPages": 0,
     "institutions": 0,
     "healthyNewsSources": 0,
-    "publicPagesExcludingNews": 1059,
+    "publicPagesExcludingNews": 471,
     "reviewedIntents": 0,
     "reviewedPhrases": 0
   },
   "independentlyCheckedLearning": {
-    "lessons": 130,
-    "standaloneCatalogueWorksheets": 24,
-    "printedWorksheets": 195,
+    "lessons": 283,
+    "standaloneCatalogueWorksheets": 251,
+    "printedWorksheets": 493,
     "latest": [
       {
-        "lesson": "/learn/without-replacement",
-        "worksheets": [],
-        "updatedAt": "2026-12-04T00:35:34.480Z"
+        "lesson": "/learn/standard-error-mean",
+        "worksheets": [
+          "/worksheets/standard-error-mean-common-misconceptions",
+          "/worksheets/standard-error-mean-calculating-standard-error"
+        ],
+        "updatedAt": "2026-12-04T03:37:01.555Z"
       },
       {
-        "lesson": "/learn/line-symmetry-fold",
-        "worksheets": [],
-        "updatedAt": "2026-12-04T00:35:09.486Z"
+        "lesson": "/learn/tangent-line",
+        "worksheets": [
+          "/worksheets/tangent-line-calculate-slope"
+        ],
+        "updatedAt": "2026-12-04T03:36:58.375Z"
       },
       {
-        "lesson": "/learn/angle-around-point",
-        "worksheets": [],
-        "updatedAt": "2026-12-04T00:34:52.215Z"
+        "lesson": "/learn/parallel-intercept",
+        "worksheets": [
+          "/worksheets/parallel-intercept-hitchut-y",
+          "/worksheets/parallel-intercept-mishkal"
+        ],
+        "updatedAt": "2026-12-04T03:36:58.356Z"
       }
     ]
   },
@@ -56,13 +64,28 @@
     "content/completion/installed-pwa-production.json",
     "content/completion/guide-category-sample.json",
     "content/completion/catalogue-lesson-verification.json",
-    "content/completion/calendar-detail-verification.json"
+    "content/completion/calendar-detail-verification.json",
+    "content/completion/arithmetic-correction-live.json",
+    "content/completion/economics-production.json"
   ],
-  "editorialMeteredUsd": 3.716836,
-  "unsettledReservationsUsd": 0.235308,
+  "editorialMeteredUsd": 10.07447,
+  "unsettledReservationsUsd": 0.381166,
   "spendingCeilings": {
     "campaign": 35,
     "daily": 8
   },
-  "next": "The largest remaining gap is the worksheet collection. Live counts are exposed independently at /api/editorial/progress and the resumable author reads shared production leases."
+  "utcDay": {
+    "utcDate": "2026-12-04",
+    "billed": 7.744879,
+    "unsettledReserve": 0.251914,
+    "availableAfterReservations": 0.003207,
+    "resetsAt": "2026-12-05T00:00:00.000Z"
+  },
+  "sincePreviousObserved": {
+    "previousAsOf": "2026-12-04T00:48:05.379Z",
+    "lessons": 170,
+    "worksheets": 344,
+    "qualifyingPublicPages": 588
+  },
+  "next": "The authorized Render worker resumes paid acquisition under the same UTC/campaign ceilings. For an included editorial run, reconcile each canonical and the remote refs first. Prioritize distinct new worksheets with independently solved answers and cite primary sources. Count releases only after live HTTP and concrete PDF evidence."
 }
