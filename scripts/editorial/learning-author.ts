@@ -69,7 +69,7 @@ type Brief = {
   band: string;
   subject: string;
 };
-function briefs(): Brief[] {
+export function briefs(): Brief[] {
   let band = "",
     subject = "";
   const out: Brief[] = [];

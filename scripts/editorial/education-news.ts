@@ -1,3 +1,4 @@
+import { parseFeed } from "./discovery";
 import { createHash } from "node:crypto";
 import type { PrismaClient } from "@prisma/client";
 import robotsParser from "robots-parser";
@@ -128,25 +129,71 @@ export async function publishEducationNotices(
   for (const n of notices) {
     const issued = new Date(n.announcedAt);
     if (+issued > +now || +now - +issued > 7 * day) continue;
+    if (
+      await db.publication.findUnique({
+        where: { slug: n.slug },
+        select: { slug: true },
+      })
+    )
+      continue;
+    const feed = registry.find(
+      (r) => r.key === n.source && r.locality === "IL",
+    );
+    if (!feed || new URL(feed.url).origin !== new URL(n.url).origin) continue;
+    const version = await checkNotice(n.url);
+    if (!version) continue;
+    const robotsUrl = new URL("/robots.txt", feed.url).href,
+      rules = await retrieve(robotsUrl);
+    if (
+      rules !== null &&
+      (/<html/i.test(rules) ||
+        robotsParser(robotsUrl, rules).isAllowed(feed.url, agent) === false)
+    )
+      continue;
+    const feedXml = await retrieve(feed.url);
+    const match =
+      feedXml &&
+      parseFeed(feedXml).items.some(
+        (it: { link?: unknown; title?: unknown; pubDate?: unknown }) =>
+          it.link === n.url &&
+          typeof it.title === "string" &&
+          plain(it.title) === n.sourceTitle &&
+          typeof it.pubDate === "string" &&
+          Date.parse(it.pubDate) === +issued,
+      );
+    if (!match) continue;
+    const key = digest(n.url);
+    await db.newsRecord.createMany({
+      data: [
+        {
+          key,
+          source: n.source,
+          url: n.url,
+          title: n.sourceTitle,
+          eventAt: issued,
+          status: "REVIEW_REQUIRED",
+          stages: ["FETCHED", "PRIMARY_ARTICLE_AND_FEED"],
+          evidence: [
+            {
+              url: feed.url,
+              retrieved: now.toISOString(),
+              published: issued.toISOString(),
+            },
+          ],
+        },
+      ],
+      skipDuplicates: true,
+    });
     const item = await db.newsRecord.findFirst({
       where: {
-        source: n.source,
+        key,
         url: n.url,
+        source: n.source,
         status: "REVIEW_REQUIRED",
         eventAt: issued,
       },
     });
-    if (
-      !item ||
-      plain(item.title) !== n.sourceTitle ||
-      (await db.publication.findUnique({
-        where: { slug: n.slug },
-        select: { slug: true },
-      }))
-    )
-      continue;
-    const version = await checkNotice(n.url);
-    if (!version) continue;
+    if (!item) continue;
     const evidence = [
       {
         url: n.url,

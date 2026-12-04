@@ -1,5 +1,6 @@
 import { editorialPublic } from "./editorial-supplement";
 import additionalLessons from "./additional-lessons.json";
+import sequences from "./lesson-sequences.json";
 // Public editorial catalogue. Answer keys and printable originals live in server-only modules.
 export const bands = [
   "גן 2–3",
@@ -109,7 +110,7 @@ function unit(
     ],
   };
 }
-export const resources = [
+const catalogue: Resource[] = [
   ...(additionalLessons as Resource[]),
   unit(
     "school-year",
@@ -384,6 +385,12 @@ export const resources = [
     ["students", "bagrut"],
   ),
 ];
+const additions: Record<string, { method: string; pitfall: string }> = sequences;
+export const resources = catalogue.map((lesson) => {
+  const sequence = additions[lesson.slug];
+  if (!sequence) return lesson;
+  return { ...lesson, method: lesson.method ?? sequence.method, pitfall: lesson.pitfall ?? sequence.pitfall };
+});
 export const allResources = () => resources.concat(editorialPublic().lessons);
 export function findResource(slug: unknown) {
   return resources.find((r) => r.slug === slug) ?? editorialPublic().lessons.find((r)=>r.slug===slug);

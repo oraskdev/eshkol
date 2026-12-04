@@ -194,3 +194,13 @@ it("recomputes the blind reader's quantitative work and rejects unsupported or i
   expect(v("3", "copy:3", "העתיקו את המספר 3")).toBe(true);
   expect(v("א", "", "בחרו באות")).toBe(true);
 });
+
+it("loads every distinct curriculum brief and keeps a teaching method and transfer check on each original lesson", async () => {
+  const { briefs } = await import("../scripts/editorial/learning-author");
+  const queue = briefs();
+  expect(queue.length).toBeGreaterThan(180);
+  expect(new Set(queue.map((b) => b.slug)).size).toBe(queue.length);
+  expect(resources.every((r) => r.method?.trim() && r.pitfall?.trim())).toBe(
+    true,
+  );
+});
