@@ -15,10 +15,23 @@ export function GET() {
   const eligibleSubjectsByBand = Object.fromEntries(cohorts.map((band) => [
     band, [...worksheetSourcesForBand(entries, lessons, band).keys()].sort((a,b) => a.localeCompare(b,"he")),
   ]));
+  const counts = new Map<string, Set<string>>();
+  const key = (band: string, subject: string, level: string) => JSON.stringify([band, subject, level]);
+  for (const row of entries) for (const band of cohorts) {
+    if (!matchWorksheet(row, {band})) continue;
+    for (const subject of row.subjects) {
+      if (!eligibleSubjectsByBand[band].includes(subject)) continue;
+      for (const level of row.levels) {
+        const id = key(band, subject, level);
+        if (!counts.has(id)) counts.set(id, new Set());
+        counts.get(id)!.add(row.slug);
+      }
+    }
+  }
   const cells = Object.entries(eligibleSubjectsByBand).flatMap(([band, subjects]) =>
     subjects.flatMap((subject) => options.levels.map((level) => ({
       band, subject, level,
-      count: new Set(entries.filter((row) => matchWorksheet(row, {band, subject, level})).map((row) => row.slug)).size,
+      count: counts.get(key(band, subject, level))?.size ?? 0,
     }))),
   );
   const satisfied = cells.filter((cell) => cell.count >= 10).length;
