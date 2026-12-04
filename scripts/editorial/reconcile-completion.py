@@ -106,8 +106,9 @@ def main():
     if health["release"] != json.loads(fetch(SITE + "/api/editorial/progress"))["release"]:
         raise ValueError("Release changed while crawling; retry")
     outcomes = json.loads((OUT / "targets.json").read_text())
-    scope = {name: {"target": target, "observed": health["counts"][name],
-                    "remaining": max(0, target - health["counts"][name])} for name, target in outcomes.items()}
+    accepted = health.get("acceptanceCounts",health["counts"])
+    scope = {name: {"target": target, "observed": accepted[name],
+                    "remaining": max(0, target - accepted[name])} for name, target in outcomes.items()}
     slugs = {url.rsplit("/", 1)[1]: words for url, words in pages.items()
              if re.fullmatch(r"/magazine/[a-z0-9-]+", urlsplit(url).path)}
     decisions = {r["id"]: r for r in map(json.loads,(ROOT/"content/seo/assessments.jsonl").read_text().splitlines())}

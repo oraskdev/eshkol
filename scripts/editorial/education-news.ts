@@ -122,6 +122,14 @@ export function noticeVersion(
     plain(raw.match(/<h1\b[^>]*>([^]*?)<\/h1>/i)?.[1] ?? "") !== n.sourceTitle
   )
     return hold("headline mismatch");
+  return verifyNoticeBody(n, main, hold);
+}
+
+function verifyNoticeBody(
+  n: Notice,
+  main: string,
+  hold: (reason: string) => null,
+) {
   for (const [i, marker] of n.markers.entries())
     if (!plain(main).includes(marker))
       return hold("factual marker " + (i + 1) + " differs");
@@ -149,6 +157,26 @@ export function noticeVersion(
       n.markers,
     ]),
   );
+}
+// Some publishers explicitly syndicate their complete articles. Use the exact
+// observed edition, never a feed summary or the presence of a link as proof.
+export function syndicatedNoticeVersion(n: Notice, xml: string) {
+  if (!n.verifiedFullSyndication || xml.length > 1500000) return null;
+  const entries = parseFeed(xml).items.filter(
+    (r: { link?: string }) => urlIdentity(r.link) === urlIdentity(n.url),
+  );
+  if (entries.length !== 1) return null;
+  const post = entries[0],
+    html = post["content:encoded"];
+  if (
+    typeof html !== "string" ||
+    typeof post.title !== "string" ||
+    plain(post.title) !== n.sourceTitle ||
+    typeof post.pubDate !== "string" ||
+    Date.parse(post.pubDate) !== Date.parse(n.announcedAt)
+  )
+    return null;
+  return verifyNoticeBody(n, html, () => null);
 }
 async function retrieve(url: string) {
   const res = await fetch(url, {
@@ -198,9 +226,40 @@ export async function checkNotice(url: string) {
     console.info("Education notice source", notice.slug, "article unavailable");
     return null;
   }
-  const version = noticeVersion(notice, raw, (reason) =>
-    console.info("Education notice source", notice.slug, reason),
-  );
+  let issue = "";
+  let version = noticeVersion(notice, raw, (reason) => {
+    issue = reason;
+    console.info("Education notice source", notice.slug, reason);
+  });
+  if (
+    !version &&
+    issue === "primary page lacks article markup" &&
+    notice.verifiedFullSyndication
+  ) {
+    const published = raw
+      .match(/<meta\b[^>]+>/gi)
+      ?.find((t) => attribute(t, "property") === "article:published_time");
+    const canonical = raw
+      .match(/<link\b[^>]+>/gi)
+      ?.find((t) => attribute(t, "rel") === "canonical");
+    const title = raw.match(/<h1\b[^>]*>([^]*?)<\/h1>/i)?.[1];
+    // A real conflicting edition, withdrawal, or explicit closure always holds.
+    if (
+      (published &&
+        Date.parse(attribute(published, "content") ?? "") !==
+          Date.parse(notice.announcedAt)) ||
+      (canonical &&
+        urlIdentity(attribute(canonical, "href")) !==
+          urlIdentity(notice.url)) ||
+      (title && plain(title) !== notice.sourceTitle) ||
+      /התערוכה (?:בוטלה|נדחתה)|אירוע הפתיחה (?:בוטל|נדחה)|הגלריה סגורה|האירוע מבוטל/.test(
+        plain(raw),
+      )
+    )
+      return null;
+    const xml = await permittedPage(feed.url);
+    if (xml) version = syndicatedNoticeVersion(notice, xml);
+  }
   if (!version || !notice.agenda) return version;
   const agenda = notice.agenda;
   const other = registry.find(
@@ -336,7 +395,9 @@ export async function publishEducationNotices(
           url: registry.find((r) => r.key === n.source)!.url,
           retrieved: now.toISOString(),
           published: issued.toISOString(),
-          scope: "ערוץ ההודעות של המוסד מאשר את הכותרת ואת מועד פרסום המקור.",
+          scope: n.verifiedFullSyndication
+            ? "הערוץ הרשמי מפיץ את טקסט המאמר המלא, לצד הכותרת ומועד הפרסום."
+            : "ערוץ ההודעות של המוסד מאשר את הכותרת ואת מועד פרסום המקור.",
         },
       ];
       await db.$transaction(async (tx) => {

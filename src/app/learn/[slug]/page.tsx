@@ -81,6 +81,20 @@ export default async function ResourcePage({ params }: Props) {
           </section>
         )}
         <DataCitation slug={r.slug} />
+        {r.slug === "memory-board-evidence" && (
+          <p>
+            <Link href="/games/garden-memory-pairs">
+              לשחק בזוגות בלוח הזיכרון של הגן
+            </Link>
+          </p>
+        )}
+        {r.slug === "analogy-direction-test" && (
+          <p>
+            <a href="https://www.nite.org.il/news/notice-081026/">
+              מידע רשמי ממאל״ו על מתכונת הבחינה החל מחורף 2026
+            </a>
+          </p>
+        )}
         {r.sourceGuide && (
           <p>
             למדריך ההוראה הקשור ·{" "}

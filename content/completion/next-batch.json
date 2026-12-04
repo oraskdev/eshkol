@@ -9,8 +9,12 @@
     },
     {
       "requirement": "guides",
-      "status": "open",
-      "next": "Start with the first two matching unmet needs in guide-depth.jsonl. Compare the current public text with the new worked examples, preserve the canonical URL and publication date, then verify the visible article."
+      "status": "verified-in-production",
+      "next": "Keep published editions available and recheck every version on subsequent reconciliation. All original catalogue guides expanded. Continue holding any new manuscripts that fail independent editorial review.",
+      "evidence": [
+        "content/completion/original-guides-verification.json",
+        "content/completion/guide-depth.jsonl"
+      ]
     },
     {
       "requirement": "lessons",
