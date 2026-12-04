@@ -1,3 +1,4 @@
+import { DataCitation } from "@/components/learning/DataCitation";
 import Link from "next/link";
 import { notFound } from "next/navigation";
 import { SiteFrame } from "@/components/marketing/SiteFrame";
@@ -76,6 +77,7 @@ export default async function ResourcePage({ params }: Props) {
             <p>{r.pitfall}</p>
           </section>
         )}
+        <DataCitation slug={r.slug} />
         <ResourceActions
           slug={r.slug}
           title={r.title}

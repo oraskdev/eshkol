@@ -1,0 +1,57 @@
+[
+  {
+    "code": "SE.PRM.ENRR",
+    "issuer": "UNESCO UIS",
+    "label": "יונסק״ו, המכון לסטטיסטיקה",
+    "url": "https://data.worldbank.org/indicator/SE.PRM.ENRR?locations=IL",
+    "api": "https://api.worldbank.org/v2/country/ISR/indicator/SE.PRM.ENRR?date=2010:2024&format=json",
+    "license": "CC BY 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+    "verifiedAt": "2026-12-04",
+    "observations": {
+      "2024": 97.4422836303711,
+      "2023": 98.3346786499023
+    },
+    "lesson": "school-enrolment-denominator",
+    "sheets": [
+      "enrolment-register-pairs",
+      "education-data-caption"
+    ]
+  },
+  {
+    "code": "IT.NET.USER.ZS",
+    "issuer": "ITU",
+    "label": "איגוד התקשורת הבין־לאומי",
+    "url": "https://data.worldbank.org/indicator/IT.NET.USER.ZS?locations=IL",
+    "api": "https://api.worldbank.org/v2/country/ISR/indicator/IT.NET.USER.ZS?date=2010:2024&format=json",
+    "license": "CC BY 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+    "verifiedAt": "2026-12-04",
+    "observations": {
+      "2024": 88.18242225
+    },
+    "lesson": "internet-survey-unit",
+    "sheets": [
+      "internet-survey-person-cards",
+      "internet-evidence-for-homework"
+    ]
+  },
+  {
+    "code": "AG.LND.ARBL.ZS",
+    "issuer": "FAO",
+    "label": "ארגון המזון והחקלאות",
+    "url": "https://data.worldbank.org/indicator/AG.LND.ARBL.ZS?locations=IL",
+    "api": "https://api.worldbank.org/v2/country/ISR/indicator/AG.LND.ARBL.ZS?date=2010:2024&format=json",
+    "license": "CC BY 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+    "verifiedAt": "2026-12-04",
+    "observations": {
+      "2024": 11.8946395563771
+    },
+    "lesson": "arable-land-count-once",
+    "sheets": [
+      "field-register-deduplicate",
+      "cropland-harvest-question"
+    ]
+  }
+]

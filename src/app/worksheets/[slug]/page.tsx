@@ -1,3 +1,4 @@
+import { DataCitation } from "@/components/learning/DataCitation";
 import { trailIllustrations } from "@/lib/learning/path-illustrations";
 import Link from "next/link";
 import { notFound } from "next/navigation";
@@ -83,6 +84,7 @@ export default async function Page({ params }: Props) {
               " דירוגים"
             : "טרם התקבלו דירוגים"}
         </p>
+        <DataCitation slug={w.slug} />
         <ResourceActions
           slug={key}
           title={w.title}
