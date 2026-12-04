@@ -1,8 +1,8 @@
 {
-  "crawlStartedAt": "2026-12-04T20:27:07.049723+00:00",
-  "verifiedAt": "2026-12-04T20:27:03.179898+00:00",
-  "productionRelease": "76720efd1d65276de17a56a7cfc5bf472b1cc9b4",
-  "distinctPublicCanonicals": 2926,
+  "crawlStartedAt": "2026-12-04T21:24:15.071664+00:00",
+  "verifiedAt": "2026-12-04T21:24:11.711010+00:00",
+  "productionRelease": "297625c9cc61721611379a8f25f97150d6c6e20e",
+  "distinctPublicCanonicals": 2937,
   "currentRuntimeTracker": "https://kitaalef.com/api/editorial/progress",
   "snapshotBasis": "Latest release inventory reconciled with the public crawl, XML schema validation and catalogue API. Historical editorial and printable audits retain their own scopes.",
   "origin": "https://kitaalef.com",
@@ -14,12 +14,12 @@
     },
     "lessons": {
       "target": 500,
-      "observed": 528,
+      "observed": 529,
       "remaining": 0
     },
     "worksheets": {
       "target": 1000,
-      "observed": 1251,
+      "observed": 1261,
       "remaining": 0
     },
     "toolsAndGames": {
@@ -49,7 +49,7 @@
     },
     "publicPagesExcludingNews": {
       "target": 2200,
-      "observed": 2499,
+      "observed": 2510,
       "remaining": 0
     },
     "reviewedIntents": {
@@ -64,8 +64,8 @@
     }
   },
   "live": {
-    "asOf": "2026-12-04T20:27:00.243Z",
-    "release": "76720efd1d65276de17a56a7cfc5bf472b1cc9b4",
+    "asOf": "2026-12-04T21:24:09.590Z",
+    "release": "297625c9cc61721611379a8f25f97150d6c6e20e",
     "targets": {
       "guides": 500,
       "lessons": 500,
@@ -81,27 +81,27 @@
     },
     "counts": {
       "guides": 501,
-      "lessons": 528,
-      "worksheets": 1251,
+      "lessons": 529,
+      "worksheets": 1261,
       "games": 31,
       "toolsAndGames": 101,
       "calendarPages": 101,
       "institutions": 56,
       "healthyNewsSources": 124,
-      "publicPagesExcludingNews": 2922,
+      "publicPagesExcludingNews": 2933,
       "reviewedIntents": 824,
       "reviewedPhrases": 4739
     },
     "acceptanceCounts": {
       "guides": 500,
-      "lessons": 528,
-      "worksheets": 1251,
+      "lessons": 529,
+      "worksheets": 1261,
       "games": 31,
       "toolsAndGames": 101,
       "calendarPages": 100,
       "institutions": 56,
       "healthyNewsSources": 113,
-      "publicPagesExcludingNews": 2499,
+      "publicPagesExcludingNews": 2510,
       "reviewedIntents": 824,
       "reviewedPhrases": 4739
     },
@@ -118,10 +118,10 @@
       "reviewedIntents": 0,
       "reviewedPhrases": 0
     },
-    "distinctPublicCanonicals": 2926,
+    "distinctPublicCanonicals": 2937,
     "reviewedEditionsLive": 500,
     "mappedIntents": 84,
-    "lastCompletedNewsCycle": "2026-12-04T20:26:48.423Z",
+    "lastCompletedNewsCycle": "2026-12-04T21:24:07.705Z",
     "registeredNewsSources": 143,
     "educationAndAcademicFeeds": {
       "registered": 132,
@@ -275,8 +275,8 @@
   },
   "sitemaps": {
     "https://kitaalef.com/sitemaps/site.xml": 23,
-    "https://kitaalef.com/sitemaps/learning.xml": 529,
-    "https://kitaalef.com/sitemaps/worksheets.xml": 1253,
+    "https://kitaalef.com/sitemaps/learning.xml": 530,
+    "https://kitaalef.com/sitemaps/worksheets.xml": 1263,
     "https://kitaalef.com/sitemaps/kindergarten.xml": 402,
     "https://kitaalef.com/sitemaps/teachers.xml": 7,
     "https://kitaalef.com/sitemaps/parents.xml": 1,
@@ -309,6 +309,8 @@
     "scope": "Authenticated production-mode build for static resources and durable published database receipts for the dynamic resources.",
     "historicalAuditAsOf": "2026-12-04T13:18:15.042845+00:00",
     "latestReceipts": [
+      "grade-five-arithmetic-live.json",
+      "grade-five-arithmetic-verification.json",
       "grade-four-arithmetic-live.json",
       "grade-four-arithmetic-verification.json",
       "grade-three-arithmetic-live.json",
