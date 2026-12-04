@@ -1,6 +1,6 @@
 // Each strip represents the opening task in the corresponding printed worksheet.
 // Cells are laid out in mathematical reading order, including inside an RTL page.
-export const arithmeticCards: Record<string, { cells: string[]; label: string }> = {
+export const arithmeticCards: Record<string, { cells: string[]; label: string; diagram?: "hundred-grids" | "decimal-line" }> = {
   "count-button-tray": { cells: ["● ● ●", "2", "3", "5"], label: "ספרו את הכפתורים והקיפו את הספרה המתאימה." },
   "count-duck-pond": { cells: ["●  ●", "1", "2"], label: "שני עיגולים מייצגים את הברווזים באגם. בחרו ספרה." },
   "count-step-stones": { cells: ["1", "2", "□", "4", "5"], label: "עברו באצבע מאבן לאבן וכתבו את המספר החסר." },
@@ -51,4 +51,14 @@ export const arithmeticCards: Record<string, { cells: string[]; label: string }>
   "count-four-race-clock": { cells: ["60", "÷", "4", "=", "□"], label: "מצאו את מספר הדקות ברבע שעה." },
   "count-four-unequal-cakes": { cells: ["1/2", "×", "12", "=", "□"], label: "כמה חתיכות מכסה החצי במגש הקטן?" },
   "count-four-empty-squares": { cells: ["3/12", "+", "□/12", "=", "1"], label: "מהו המונה החסר?" },
+  "count-five-hundred-square": { diagram: "hundred-grids", cells: ["0.3", "+", "0.07", "=", "□"], label: "קראו כל מחובר ביחידות של משבצת אחת." },
+  "count-five-station-dial": { diagram: "decimal-line", cells: ["2.30", "+", "0.01", "=", "□"], label: "התקדמו סימון קטן אחד על החוגה." },
+  "count-five-library-receipt": { cells: ["6.75", "+", "3.80", "=", "□"], label: "רשמו את העשיריות מתחת לעשיריות ואת המאיות מתחת למאיות." },
+  "count-five-finish-camera": { cells: ["14.70", "−", "14.68", "=", "□"], label: "באיזו עמודה מופיע הפער הקטן בין הזמנים?" },
+  "count-five-water-jug": { cells: ["0.65", "+", "0.25", "=", "□"], label: "בדקו אם הסכום מגיע לקו של ליטר אחד." },
+  "count-five-parcel-scale": { cells: ["1.25", "−", "0.18", "=", "□"], label: "הפרידו את משקל הקופסה ממשקל התכולה." },
+  "count-five-decimal-tiles": { cells: ["0", "3", "7", "→", "□.□□"], label: "בנו מספר בעל ספרה אחת לפני הנקודה ושתי ספרות אחריה." },
+  "count-five-ribbon-seam": { cells: ["0.85", "+", "0.60", "−", "0.05"], label: "מצאו את האורך שמתקבל כשיש חפיפה אחת." },
+  "count-five-mosaic-labels": { diagram: "hundred-grids", cells: ["3/4", "=", "□", "/", "100"], label: "איזה מונה ישמור על אותו שטח כשעוברים למכנה מאה?" },
+  "count-five-stamp-invoice": { cells: ["2.06", "+", "0.7", "=", "□"], label: "כתבו את שבע העשיריות גם במאיות לפני החיבור." },
 };

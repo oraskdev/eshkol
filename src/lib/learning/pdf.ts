@@ -284,6 +284,44 @@ export async function worksheetPDF(
         .strokeColor("#b1aabf")
         .stroke();
     });
+    if (cards?.diagram) {
+      // Leave the QR footer clear even when the instructions wrap to another line.
+      const diagramHeight = cards.diagram === "hundred-grids" ? 109 : 47;
+      if (nextRow + diagramHeight > 713) {
+        page("דף תרגול · המשך");
+        nextRow = 200;
+      }
+      pdf.save().strokeColor("#334155").fillColor("#152441");
+      if (cards.diagram === "hundred-grids") {
+        for (let exercise = 0; exercise < 4; exercise++) {
+          const left = 433 - exercise * 124;
+          const top = nextRow + 15;
+          pdf.fontSize(10).text(String(exercise + 1), left, nextRow, {
+            width: 90, align: "center", lineBreak: false,
+          });
+          for (let tick = 0; tick <= 10; tick++) {
+            const distance = tick * 9;
+            pdf.lineWidth(tick % 5 === 0 ? 1 : 0.5);
+            pdf.moveTo(left + distance, top).lineTo(left + distance, top + 90).stroke();
+            pdf.moveTo(left, top + distance).lineTo(left + 90, top + distance).stroke();
+          }
+        }
+      } else {
+        const left = 106, right = 436, y = nextRow + 12;
+        pdf.lineWidth(1).moveTo(left - 40, y).lineTo(right + 85, y).stroke();
+        for (let tick = 0; tick <= 10; tick++) {
+          const x = left + tick * (right - left) / 10;
+          const height = tick % 5 === 0 ? 7 : 4;
+          pdf.moveTo(x, y - height).lineTo(x, y + height).stroke();
+        }
+        for (const [x, label] of [[left, "2.30"], [right, "2.40"]] as const) {
+          pdf.fontSize(11).text(label, x - 20, y + 10, {
+            width: 40, align: "center", lineBreak: false,
+          });
+        }
+      }
+      pdf.restore();
+    }
     page("פתרונות ונימוקים");
     let answerY = 200;
     exercises.forEach((row, i) => {
