@@ -1,0 +1,31 @@
+# KitaAlef Growth Intelligence — implementation and acceptance
+
+Owner request, 5 December 2026. This branch adds a real super-admin-only national growth dashboard at /admin/growth, links it in the existing staff navigation, expands the existing Google search report, and includes aggregate CSV export. Preserve the classroom, private data boundaries, public catalogue, current editorial batches, and the Portfolio Pulse read-only API.
+
+## Implemented in this branch
+- 24h/7d/30d/90d ranges; actual consented public page views, daily visitor estimates, live 5-minute presence, new accounts vs previous period, verified accounts, measured learning actions, referrers, device and country breakdown, daily chart, leading pages and worksheets, personas, registration prompt/login/registration event counts.
+- Actual source-backed age/subject/level coverage gaps and suggested priority for core subjects. No fabricated demand or impossible curriculum combinations.
+- Explainable recommendation cards based on observed worksheet activity, low registration-event ratios, known curriculum gaps, search connection status and news freshness.
+- Published catalogue counts, recent news run, editorial billing/reservations (not total infrastructure invoices).
+- Search Console report: actual returned queries/pages, clicks/impressions/CTR/weighted average position and a heuristic opportunity list (position 4–20 and >=20 impressions), if authorized Google data is available. Do not confuse query-page sums with property-level totals. Existing sitemap and inspection report retained.
+- Aggregate CSV with formula-injection protection, no personal identifiers. No new tracking beyond existing consented data collection. Optional 60-second refresh; external provider requests not made by growth refresh.
+- Visitor aggregation includes genuine published editorial pages; live paths restricted to public inventory.
+
+## Next required product phase (do not label as already implemented)
+1. Connect Search Console with least-privilege property-authorized service account if missing. Confirm successful live provider fetch, display sync timestamp/status and lag. Reuse existing operator-managed Bing API configuration; add read-only in-app Bing search report, sitemap status, and IndexNow receipts. No fake zeros on failed provider calls.
+2. Build daily persisted aggregates and filters by period/channel/category/age/subject/content type. Compare prior period, chart trends, show new/returning accounts and cohort retention from permitted account activity. Distinguish anonymous daily estimates from actual signed-in accounts. Never fingerprint across days or collect children’s personal data.
+3. Add opt-in first-party events for anonymous search, zero-result filters, preview open/error, action intent/success, signup prompt/close/error/success, verified install signals and share intent. Minimize query data, remove personal details, impose retention limits, aggregate and suppress small groups. Do not label browser print request as printed sheets, WhatsApp launch as sent message, or unsupported install inference as confirmed installs. Keep anonymous browsing frictionless.
+4. Actionable prioritization: actual searches with no results, high impressions/low CTR, positions 4–20, popular resource families with missing related content, low conversion pages, stale sources, broken previews and unexpected traffic drops. Show evidence, sample size, date, target page, recommended change, and confidence/limitations. Distinguish potential from verified search volume. Allow admin review and prioritization of editorial work; safe audited actions only.
+5. Add 7/30/90-day comparisons, useful CSV by report, saved filters, daily/weekly digest and configurable threshold alerts. Alert on source failures, unexpected 404/5xx, preview and download failures, search provider stale data, and spending. Deduplicate alerts; no personal records or credentials. Track actual provider bills separately from estimates; no budget increases by default.
+6. Add per-sitemap URL counts and recent successful read, actual provider indexing evidence with quota-aware sampling and clear limitations, Core Web Vitals field data only if supplied by a legitimate provider, broken-link/canonical/duplicate reports, and categorized search traffic. No Google Indexing API for generic pages; root sitemap remains stable and automatically updated; use IndexNow for supported changed URLs.
+7. Keep the public and private classroom dashboards distinct. Do not mix child names or profiles with national growth data. Use server authorization on all pages and export endpoints. Preserve existing analytics and avoid double-counting consent events.
+8. Integrate rankings and recommendations into the hourly content workflow only after measured signals and eligibility validation are available. Do not automatically create content based only on a numerical target. Provide a task queue with states, decisions and evidence.
+
+## Release gates
+- Reconcile newer production/handoff commits. Run npm test, npm run typecheck, npm run build and browser checks. No unreviewed deployment.
+- Verify super-admin allowed and unauthenticated/ordinary admin denied including CSV. Check no-store and noindex. Verify query display, CSV safety and no leaked identifiers.
+- Seed isolated deterministic traffic/actions/coverage data and reconcile every metric with DB counts, including zero/unknown, no consent, period boundaries, duplicate events, provider unavailable and high/low traffic. Validate actual production counts without publishing sensitive data.
+- Test desktop and mobile 320/390/430/768/1440px, tables, RTL, keyboard, range selection, refresh and CSV. Inspect real screenshots.
+- Verify Search Console property connection and Bing integration separately; mark inaccessible external metrics unavailable, never claim actual Google indexing merely from sitemap membership.
+- Measure query load and cache expensive aggregations if necessary. Use opt-in refresh and keep API calls quota-aware. Preserve other public features and all ongoing worksheet publication.
+- Report deployment ID, exact code commit, screenshots and test receipts. No claim of live completion until verified.
