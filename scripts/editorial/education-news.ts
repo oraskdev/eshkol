@@ -10,7 +10,7 @@ const digest = (s: string) => createHash("sha256").update(s).digest("hex");
 export const educationSource = (key: string) =>
   notices.some((n) => "notice-" + n.source === key);
 type Notice = (typeof notices)[number];
-const plain = (s: string) =>
+export const plain = (s: string) =>
   s
     .replace(
       /<!--[^]*?-->|<script\b[^>]*>[^]*?<\/script>|<style\b[^>]*>[^]*?<\/style>/gi,
@@ -28,12 +28,12 @@ const plain = (s: string) =>
     .replace(/&amp;/g, "&")
     .replace(/\s+/g, " ")
     .trim();
-function attribute(node: string, key: string) {
+export function attribute(node: string, key: string) {
   return new RegExp("(?:^|\\s)" + key + "\\s*=\\s*([\"'])(.*?)\\1", "i").exec(
     node,
   )?.[2];
 }
-function urlIdentity(value: string | undefined) {
+export function urlIdentity(value: string | undefined) {
   if (!value || !URL.canParse(value)) return null;
   return new URL(value).href.replace(/%[0-9a-f]{2}/gi, (pair) =>
     pair.toUpperCase(),
@@ -203,7 +203,7 @@ async function retrieve(url: string) {
   }
   return Buffer.concat(chunks).toString("utf8");
 }
-async function permittedPage(url: string) {
+export async function permittedPage(url: string) {
   const robotsUrl = new URL("/robots.txt", url).href;
   const rules = await retrieve(robotsUrl);
   if (

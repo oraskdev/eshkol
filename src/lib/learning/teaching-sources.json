@@ -1,0 +1,44 @@
+[
+  {
+    "lesson": "cash-calendar-commitments",
+    "sheets": [
+      "commitment-double-entry",
+      "promise-two-dates"
+    ],
+    "issuer": "בנק ישראל ומשרד החינוך",
+    "title": "תכנית לחינוך פיננסי לתלמידי חטיבת הביניים",
+    "scope": "הודעת בנק ישראל מתארת תכנון תקציב ומעקב אחר הכנסות והוצאות בכיתות ז׳–ח׳. הקופה וכל תאריכי התשלום כאן הם תרחיש לתרגול.",
+    "printLabel": "Bank of Israel / Ministry of Education: financial literacy",
+    "url": "https://www.boi.org.il/14762?culture=he",
+    "checkedAt": "2026-12-04",
+    "sourceSha256": "58cb27bc0193b6a8916dba6e91ee7a9581640da8c2631f2a57a2bc7f023f3e18"
+  },
+  {
+    "lesson": "opportunity-cost-workbench",
+    "sheets": [
+      "idle-machine-margin",
+      "opportunity-unit-inversion"
+    ],
+    "issuer": "האוניברסיטה הפתוחה",
+    "title": "מבוא למיקרוכלכלה, קורס 10131",
+    "scope": "התיאור האקדמי עוסק בבחירה בין חלופות כאשר המשאבים מוגבלים. זמני הייצור והמוצרים בסדנה נקבעו במיוחד לתרגול.",
+    "printLabel": "Open University of Israel: Introduction to Microeconomics, 10131",
+    "url": "https://www.openu.ac.il/courses/10131.htm?t=h",
+    "checkedAt": "2026-12-04",
+    "sourceSha256": "3ee4c41b43d14119ef386daafa12d0bff492f77fa036039e2fe7407fd7c6b41c"
+  },
+  {
+    "lesson": "price-index-base-period",
+    "sheets": [
+      "index-rebase-two-labels",
+      "basket-weights-observation"
+    ],
+    "issuer": "הלשכה המרכזית לסטטיסטיקה",
+    "title": "ירחון סטטיסטי לישראל, מאי 2025, מבוא, פרק מחירים",
+    "scope": "ההסבר על מדד המחירים לצרכן וסל הבסיס מופיע בעמ׳ 20 בקובץ. סל ציוד היצירה בשיעור קטן ומדומה ואינו משחזר את נתוני המדד הרשמי.",
+    "printLabel": "Israel CBS: Monthly Bulletin, May 2025, prices (PDF p. 20)",
+    "url": "https://www.cbs.gov.il/he/publications/DocLib/2025/yarhon0525/intro_h.pdf#page=20",
+    "checkedAt": "2026-12-04",
+    "sourceSha256": "b9ca56ef2593f87ece09b081398798c3a8ea8559f1e4401f044bac8140a2e3c1"
+  }
+]

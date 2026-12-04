@@ -84,6 +84,19 @@ export async function GET() {
     where: { billedMicros: null },
     _sum: { reservedMicros: true },
   });
+  const utcStart = new Date(now.toISOString().slice(0, 10) + "T00:00:00Z");
+  const [settledToday, unsettledToday] = await Promise.all([
+    prisma.editorialCharge.aggregate({
+      where: { createdAt: { gte: utcStart } },
+      _sum: { billedMicros: true },
+    }),
+    prisma.editorialCharge.aggregate({
+      where: { createdAt: { gte: utcStart }, billedMicros: null },
+      _sum: { reservedMicros: true },
+    }),
+  ]);
+  const dayBilled = settledToday._sum.billedMicros ?? 0;
+  const dayReserved = unsettledToday._sum.reservedMicros ?? 0;
   const pipeline = await prisma.editorialOpportunity.groupBy({
     by: ["cluster", "state"],
     where: {
@@ -95,6 +108,7 @@ export async function GET() {
           "historical-numerical-review",
           "discovered-learning-briefs",
           "learning-research-runs",
+          "institution-news",
         ],
       },
     },
@@ -250,6 +264,14 @@ export async function GET() {
       editorialSpendCeilingsUsd: {
         campaign: campaignCapMicros / 1e6,
         daily: dailyCapMicros / 1e6,
+      },
+      editorialTodayUsd: {
+        utcDate: utcStart.toISOString().slice(0, 10),
+        billed: dayBilled / 1e6,
+        unsettledReserve: dayReserved / 1e6,
+        availableAfterReservations:
+          Math.max(0, dailyCapMicros - dayBilled - dayReserved) / 1e6,
+        resetsAt: new Date(+utcStart + 86400000).toISOString(),
       },
       editorialTokens: {
         input: used._sum.inputTokens ?? 0,

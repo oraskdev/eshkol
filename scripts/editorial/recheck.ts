@@ -1,3 +1,4 @@
+import { institutionalSource, recheckInstitution } from "./institution-news";
 import { checkNotice, educationSource } from "./education-news";
 import { skyBranch, verifiedSky } from "./skywatch";
 import { randomUUID } from "node:crypto";
@@ -17,7 +18,8 @@ export async function recheckPublished(db: PrismaClient, now = new Date()) {
     if (
       !source &&
       record.source !== skyBranch &&
-      !educationSource(record.source)
+      !educationSource(record.source) &&
+      !institutionalSource(record.source)
     )
       continue;
     const lease = randomUUID(),
@@ -33,7 +35,22 @@ export async function recheckPublished(db: PrismaClient, now = new Date()) {
     if (!claim.count) continue;
     let state = "VERIFIED";
     try {
-      if (educationSource(record.source)) {
+      if (institutionalSource(record.source)) {
+        const item = await db.newsRecord.findUnique({
+          where: { key: record.recordKey },
+          select: { title: true },
+        });
+        if (
+          !item ||
+          (await recheckInstitution(
+            record.source,
+            record.releaseId,
+            item.title,
+            record.eventAt,
+          )) !== record.tag
+        )
+          state = "WITHHELD";
+      } else if (educationSource(record.source)) {
         if ((await checkNotice(record.releaseId)) !== record.tag)
           state = "WITHHELD";
       } else if (record.source === skyBranch) {

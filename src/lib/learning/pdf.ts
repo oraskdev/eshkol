@@ -1,5 +1,6 @@
 import "server-only";
 
+import { findTeachingSource } from "./teaching-source";
 import { findTextSource } from "./text-source";
 import { worksheetTable } from "./worksheet-tables";
 import { trailIllustrations } from "./path-illustrations";
@@ -50,6 +51,10 @@ export async function worksheetPDF(
     },
   );
   const font = path.join(process.cwd(), "assets/learning/DejaVuSans.ttf");
+  const teaching = findTeachingSource(
+    canonicalPath?.replace(/^\/worksheets\//, "") ?? r.slug,
+    r.subject,
+  );
   const literary = findTextSource(
     canonicalPath?.replace(/^\/worksheets\//, "") ?? r.slug,
     r.subject,
@@ -110,6 +115,14 @@ export async function worksheetPDF(
           { lineBreak: false, link: source.licenseUrl },
         );
     }
+    if (teaching)
+      pdf
+        .fontSize(8)
+        .fillColor("#342556")
+        .text(teaching.printLabel, 122, 732, {
+          link: teaching.url,
+          lineBreak: false,
+        });
     if (literary) {
       pdf
         .fontSize(9)
