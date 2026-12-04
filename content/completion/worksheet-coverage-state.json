@@ -1,6 +1,6 @@
 {
-  "release": "297625c9cc61721611379a8f25f97150d6c6e20e",
-  "asOf": "2026-12-04T21:24:11.711010+00:00",
+  "release": "300c8e73592a26627800bc63da8366ec97271c2d",
+  "asOf": "2026-12-04T22:28:27.958583+00:00",
   "site": "https://kitaalef.com",
   "requirement": "Ten distinct appropriate worksheets in each eligible age, subject, and named difficulty. All-level views deduplicate shared worksheets. Unmapped subjects require curriculum assessment.",
   "policy": "age-matched-source-v1",
@@ -33,11 +33,11 @@
   "eligiblePairCount": 435,
   "eligibleCoverage": {
     "total": 1740,
-    "passed": 306,
-    "below": 1434,
-    "empty": 1054
+    "passed": 313,
+    "below": 1427,
+    "empty": 1051
   },
-  "allLevelsMet": 126,
+  "allLevelsMet": 127,
   "snapshot": "worksheet-coverage-matrix.json",
   "liveCatalogue": "https://kitaalef.com/api/learning/worksheet-coverage",
   "publicSitemap": "https://kitaalef.com/sitemap.xml",
@@ -106,42 +106,43 @@
   ],
   "liveEditorialCounts": {
     "guides": 500,
-    "lessons": 529,
-    "worksheets": 1261,
+    "lessons": 530,
+    "worksheets": 1271,
     "games": 31,
     "toolsAndGames": 101,
     "calendarPages": 100,
     "institutions": 56,
     "healthyNewsSources": 113,
-    "publicPagesExcludingNews": 2510,
+    "publicPagesExcludingNews": 2521,
     "reviewedIntents": 824,
     "reviewedPhrases": 4739
   },
-  "uniquePublicCanonicals": 2937,
+  "uniquePublicCanonicals": 2948,
   "printRuntimeRelease": "29f1f31db9899fcefa6d0c687bca08e953956405",
   "latestBatch": {
-    "band": "ה",
+    "band": "ו",
     "subject": "חשבון",
     "added": 10,
     "gradedTasks": 40,
     "newLessons": 1,
     "verifiedPrintPages": 20,
     "allLevelUnion": 15,
-    "receipts": "grade-five-arithmetic-live.json"
+    "receipts": "grade-six-arithmetic-live.json"
   },
   "nextArithmeticBatch": {
-    "band": "ו",
-    "subject": "חשבון",
+    "band": "גן 5–6",
+    "subject": "מתמטיקה",
     "minimum": 10,
     "eligibleNamedLevelCounts": {
       "בסיס": 0,
-      "ביניים": 2,
-      "יישום": 3,
+      "ביניים": 0,
+      "יישום": 9,
       "העמקה": 0
     },
-    "allLevelUnion": 5,
-    "curriculumSource": "https://meyda.education.gov.il/files/mazkirut_pedagogit/matematika/tochnyotlemud/kita6.pdf",
-    "candidateFocus": "Ratios, percentages and scale in Grade 6, as listed in the Ministry syllabus.",
+    "allLevelUnion": 9,
+    "curriculumSource": "https://meyda.education.gov.il/files/MinhalPedagogy/a-print.pdf#page=47",
+    "ageSpecificCurriculum": "https://meyda.education.gov.il/files/Tochniyot_Limudim/KdamYesodi/Math2.pdf#page=18",
+    "candidateFocus": "Counting, comparing quantities and composing small groups using concrete manipulatives for ages five to six.",
     "handoff": "Reconcile the current production filters before choosing tasks. Check each answer and all four difficulties before publishing."
   }
 }
