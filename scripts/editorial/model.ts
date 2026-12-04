@@ -47,6 +47,7 @@ export async function writeJson(
       "blind-layered",
       "blind-by-resource",
       "paper-blind",
+      "news-independent-review",
       "passage-blind-review",
       "author-revision",
       "author-proof-revision",
@@ -125,7 +126,11 @@ export async function writeJson(
       result: "HTTP_" + res.status,
       ...(refused ? { billedMicros: 0 } : {}),
     });
-    if (model === solvingModel && [403, 404].includes(res.status))
+    if (
+      model === solvingModel &&
+      stage !== "news-independent-review" &&
+      [403, 404].includes(res.status)
+    )
       return writeJson(
         db,
         task,

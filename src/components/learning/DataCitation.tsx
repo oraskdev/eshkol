@@ -1,3 +1,4 @@
+import { findTeachingSource } from "@/lib/learning/teaching-source";
 import { findIndicatorSource } from "@/lib/learning/indicator-source";
 import { findTextSource } from "@/lib/learning/text-source";
 export function DataCitation({
@@ -7,6 +8,17 @@ export function DataCitation({
   slug: string;
   topic?: string;
 }) {
+  const teaching = findTeachingSource(slug, topic);
+  if (teaching)
+    return (
+      <aside aria-label="מקור להרחבה">
+        <h2>לקריאה נוספת</h2>
+        <p>{teaching.scope}</p>
+        <a href={teaching.url}>
+          {teaching.issuer} · {teaching.title}
+        </a>
+      </aside>
+    );
   const text = findTextSource(slug, topic);
   if (text)
     return (
