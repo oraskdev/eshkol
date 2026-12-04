@@ -1,6 +1,31 @@
 type ResourceTable = { caption: string; headers: string[]; rows: string[][] };
 
 const tables: Record<string, ResourceTable> = {
+  "kindergarten-seats-two-empty-ends": {
+    caption: "השולחן לפני שהחתול והינשוף מתיישבים",
+    headers: ["ליד הדלת", "באמצע", "ליד החלון"],
+    rows: [["פנוי", "דוב", "פנוי"]],
+  },
+  "kindergarten-plate-spacing": {
+    caption: "ארבע צלחות בתחילת המשחק",
+    headers: ["צלחת א", "צלחת ב", "צלחת ג", "צלחת ד"],
+    rows: [["מפית", "מפית", "מפית", "מפית"]],
+  },
+  "kindergarten-bus-swap-seats": {
+    caption: "ארבעת המושבים לפני הנסיעה",
+    headers: ["מושב א", "מושב ב", "מושב ג", "מושב ד"],
+    rows: [["נטע", "לב", "נור", "פנוי"]],
+  },
+  "kindergarten-strip-start-line": {
+    caption: "שבילים במשבצות שוות. מלבן מלא מסמן נייר ונקודה מסמנת רווח.",
+    headers: ["שביל", "א", "ב", "ג", "ד", "ה", "ו"],
+    rows: [["דג", "·", "·", "■", "■", "■", "·"], ["סירה", "■", "■", "■", "■", "·", "·"]],
+  },
+  "kindergarten-between-two-strips": {
+    caption: "כרטיסי מועמדים. כל מלבן מסמן משבצת אחת.",
+    headers: ["כרטיס", "משבצות"],
+    rows: [["א", "■ ■"], ["ב", "■ ■ ■ ■"], ["ג", "■ ■ ■ ■ ■ ■"]],
+  },
   "grid-gate-or-garden": {
     caption: "מפת הגינה · המערב משמאל והצפון למעלה",
     headers: ["שורה", "עמודה 2", "עמודה 1", "עמודה 0"],

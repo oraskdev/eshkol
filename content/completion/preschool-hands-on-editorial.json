@@ -1,0 +1,144 @@
+{
+  "checkedAt": "2026-12-04T11:29:36.214704+00:00",
+  "batchBase": "d2f5227f997694364d704142efa15e580c6363e8",
+  "primaryReferences": [
+    {
+      "lesson": "kindergarten-one-place-one-guest",
+      "sheets": [
+        "kindergarten-seats-two-empty-ends",
+        "kindergarten-plate-spacing",
+        "kindergarten-bus-swap-seats"
+      ],
+      "issuer": "המכון למדעי החינוך בארצות הברית",
+      "title": "התפתחות למידה מתמטית בגיל הרך",
+      "scope": "המדריך לגננות ממליץ ללמד מושגי מספר ופעולות בהדרגה. סצנות הבובות, הצלחות והמושבים נכתבו כאן.",
+      "printLabel": "IES: preschool mathematics",
+      "url": "https://ies.ed.gov/ncee/wwc/PracticeGuide/18",
+      "checkedAt": "2026-12-04",
+      "sourceSha256": "56347cd0d9836b07ce7941c142e49837cc31fd5d359014ad617d497adb8b5ded"
+    },
+    {
+      "lesson": "kindergarten-order-three-strips",
+      "sheets": [
+        "kindergarten-strip-start-line",
+        "kindergarten-between-two-strips",
+        "kindergarten-tied-ribbons"
+      ],
+      "issuer": "המכון למדעי החינוך בארצות הברית",
+      "title": "הוראת מדידה והשוואה בגיל הרך",
+      "scope": "המדריך מציג התקדמות בלמידת מדידה וגאומטריה בגיל הרך. משימות הסרטים, הנתונים והתרשימים מקוריים.",
+      "printLabel": "IES: preschool mathematics",
+      "url": "https://ies.ed.gov/ncee/wwc/PracticeGuide/18",
+      "checkedAt": "2026-12-04",
+      "sourceSha256": "56347cd0d9836b07ce7941c142e49837cc31fd5d359014ad617d497adb8b5ded"
+    },
+    {
+      "lesson": "kindergarten-story-word-from-action",
+      "sheets": [
+        "kindergarten-listen-hesitate",
+        "kindergarten-whisper-or-call",
+        "kindergarten-peek-or-watch"
+      ],
+      "issuer": "המכון למדעי החינוך בארצות הברית",
+      "title": "אוצר מילים וקריאה משותפת לקראת בית הספר",
+      "scope": "המדריך מציע קריאה משותפת ועבודה מכוונת על אוצר מילים. הסיפורים, ההמחזות והבחנות המשמעות בעברית נכתבו במיוחד לפעילות.",
+      "printLabel": "IES: preschool language",
+      "url": "https://ies.ed.gov/ncee/wwc/PracticeGuide/30",
+      "checkedAt": "2026-12-04",
+      "sourceSha256": "654c07820980c73d8b2f0c1d4cb3516abc20776bbf41e1dfd4ba82411ed69c70"
+    }
+  ],
+  "staticCatalogueOverlap": {
+    "kindergarten-one-place-one-guest": {
+      "closest": "weighted-assessment",
+      "sharedFiveWordFraction": 0.0
+    },
+    "kindergarten-order-three-strips": {
+      "closest": "weighted-assessment",
+      "sharedFiveWordFraction": 0.0
+    },
+    "kindergarten-story-word-from-action": {
+      "closest": "weighted-assessment",
+      "sharedFiveWordFraction": 0.0
+    },
+    "kindergarten-seats-two-empty-ends": {
+      "closest": "weighted-assessment",
+      "sharedFiveWordFraction": 0.0
+    },
+    "kindergarten-plate-spacing": {
+      "closest": "weighted-assessment",
+      "sharedFiveWordFraction": 0.0
+    },
+    "kindergarten-bus-swap-seats": {
+      "closest": "weighted-assessment",
+      "sharedFiveWordFraction": 0.0
+    },
+    "kindergarten-strip-start-line": {
+      "closest": "weighted-assessment",
+      "sharedFiveWordFraction": 0.0
+    },
+    "kindergarten-between-two-strips": {
+      "closest": "weighted-assessment",
+      "sharedFiveWordFraction": 0.0
+    },
+    "kindergarten-tied-ribbons": {
+      "closest": "weighted-assessment",
+      "sharedFiveWordFraction": 0.0
+    },
+    "kindergarten-listen-hesitate": {
+      "closest": "weighted-assessment",
+      "sharedFiveWordFraction": 0.0
+    },
+    "kindergarten-whisper-or-call": {
+      "closest": "weighted-assessment",
+      "sharedFiveWordFraction": 0.0
+    },
+    "kindergarten-peek-or-watch": {
+      "closest": "weighted-assessment",
+      "sharedFiveWordFraction": 0.0
+    }
+  },
+  "overlapMetric": "Shared distinct five-word sequences divided by the smaller vocabulary of sequences in the two records. Applied to available intro, method, example, pitfall fields in the whole static lesson and worksheet catalogs.",
+  "calendarSpotCheck": {
+    "primary": "https://www.tau.ac.il/calendar?tab=1",
+    "detail": "https://kitaalef.com/calendars/tau-5787",
+    "primaryHash": "adea5aea398ec7ba1fbff8dde97f4c4468554c8ce2eb478bbd2a2fc52ff6b73f",
+    "confirmed": [
+      "2026-12-06 student Hanukkah break",
+      "2027-01-19 exam preparation day"
+    ]
+  },
+  "publisherSpotChecks": [
+    {
+      "publisher": "המכללה האקדמית אחוה",
+      "url": "https://www.achva.ac.il/news/feed/",
+      "entries": 6,
+      "firstDate": "Wed, 02 Dec 2026 13:19:18 +0000",
+      "verified": true
+    },
+    {
+      "publisher": "המכללה האקדמית בית ברל",
+      "url": "https://www.beitberl.ac.il/feed/",
+      "entries": 10,
+      "firstDate": "Tue, 01 Dec 2026 10:30:24 +0000",
+      "verified": true
+    }
+  ],
+  "intentReview": [
+    {
+      "id": "KW0402",
+      "primary": "מספרים לגן חובה",
+      "variants": [
+        "מספרים לגן חובה בחינם",
+        "מספרים לגן חובה להדפסה",
+        "מספרים לגן חובה רעיונות",
+        "מספרים לגן חובה אונליין"
+      ],
+      "canonical": null,
+      "decision": "Retain the broader kindergarten number intent for a comprehensive destination. This activity teaches one-to-one correspondence through physical seating. It does not teach the full range of numerals requested by the group."
+    }
+  ],
+  "worksheetAnswersVerified": 27,
+  "printReceipt": "preschool-hands-on-print.json",
+  "regression": "tests/preschool-hands-on.test.ts"
+}

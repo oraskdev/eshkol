@@ -1,0 +1,87 @@
+{
+  "checkedAt": "2026-12-04T11:29:32.398Z",
+  "scope": "Authenticated downloads on the isolated production build and synthetic local PostgreSQL. Public canonicals verified separately.",
+  "rows": [
+    {
+      "url": "https://kitaalef.com/worksheets/kindergarten-seats-two-empty-ends",
+      "bytes": 102272,
+      "sha256": "2a687512448c24ea2b4145d4f92a2fdc2b3cb71e27b4a7bf7cf5182c897b516a",
+      "pages": 2,
+      "verifiedQrFooters": 2,
+      "reference": "https://ies.ed.gov/ncee/wwc/PracticeGuide/18",
+      "cacheControl": "private, no-store"
+    },
+    {
+      "url": "https://kitaalef.com/worksheets/kindergarten-plate-spacing",
+      "bytes": 98926,
+      "sha256": "47b34a2799e41dd50db8f0629a7c394807a3d87da6e16b02f53a15fe626d7581",
+      "pages": 2,
+      "verifiedQrFooters": 2,
+      "reference": "https://ies.ed.gov/ncee/wwc/PracticeGuide/18",
+      "cacheControl": "private, no-store"
+    },
+    {
+      "url": "https://kitaalef.com/worksheets/kindergarten-bus-swap-seats",
+      "bytes": 99150,
+      "sha256": "438d9ff856ee3bbe8ad0d1434760498f4a1712ba7f54cc6a5d61fa673fe86c85",
+      "pages": 2,
+      "verifiedQrFooters": 2,
+      "reference": "https://ies.ed.gov/ncee/wwc/PracticeGuide/18",
+      "cacheControl": "private, no-store"
+    },
+    {
+      "url": "https://kitaalef.com/worksheets/kindergarten-strip-start-line",
+      "bytes": 99485,
+      "sha256": "ae54558fec721aab7a74471b6992b0ff08a634afdb18a96a6769a243e751c96d",
+      "pages": 2,
+      "verifiedQrFooters": 2,
+      "reference": "https://ies.ed.gov/ncee/wwc/PracticeGuide/18",
+      "cacheControl": "private, no-store"
+    },
+    {
+      "url": "https://kitaalef.com/worksheets/kindergarten-between-two-strips",
+      "bytes": 100462,
+      "sha256": "9ebae2f4a87046b2259ba46c96ae6fb980dd930a83ed32c5f3d393505ce7803c",
+      "pages": 2,
+      "verifiedQrFooters": 2,
+      "reference": "https://ies.ed.gov/ncee/wwc/PracticeGuide/18",
+      "cacheControl": "private, no-store"
+    },
+    {
+      "url": "https://kitaalef.com/worksheets/kindergarten-tied-ribbons",
+      "bytes": 98394,
+      "sha256": "6fa9e14bb4b6dfe4c83e6eef9003d8fcf52e6e8e82756415b9d6d0a0fba9b5c3",
+      "pages": 2,
+      "verifiedQrFooters": 2,
+      "reference": "https://ies.ed.gov/ncee/wwc/PracticeGuide/18",
+      "cacheControl": "private, no-store"
+    },
+    {
+      "url": "https://kitaalef.com/worksheets/kindergarten-listen-hesitate",
+      "bytes": 98472,
+      "sha256": "b399ae7f69ebb2d03b8d001a60ee6013b10bb45812b6a236c4a7f077a4f7a388",
+      "pages": 2,
+      "verifiedQrFooters": 2,
+      "reference": "https://ies.ed.gov/ncee/wwc/PracticeGuide/30",
+      "cacheControl": "private, no-store"
+    },
+    {
+      "url": "https://kitaalef.com/worksheets/kindergarten-whisper-or-call",
+      "bytes": 99137,
+      "sha256": "d846afd2127d21dce225d956dc5b55596988adb24d229fb084a2ef99b2c371e3",
+      "pages": 2,
+      "verifiedQrFooters": 2,
+      "reference": "https://ies.ed.gov/ncee/wwc/PracticeGuide/30",
+      "cacheControl": "private, no-store"
+    },
+    {
+      "url": "https://kitaalef.com/worksheets/kindergarten-peek-or-watch",
+      "bytes": 99750,
+      "sha256": "08ddc9758b8767af8f5f0aaebf6a34ede10f5a12bf7fed63f4af0de471007c4d",
+      "pages": 2,
+      "verifiedQrFooters": 2,
+      "reference": "https://ies.ed.gov/ncee/wwc/PracticeGuide/30",
+      "cacheControl": "private, no-store"
+    }
+  ]
+}

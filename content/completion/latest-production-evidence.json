@@ -1,21 +1,21 @@
 {
-  "asOf": "2026-12-04T11:14:52.656669+00:00",
-  "release": "6ea00c1f68284b99f85ceeba6339ecbfff635147",
+  "asOf": "2026-12-04T11:24:04.666296+00:00",
+  "release": "d2f5227f997694364d704142efa15e580c6363e8",
   "pullRequests": [
-    53
+    54
   ],
-  "batchReceipt": "reading-science-live.json",
-  "sourceReview": "reading-science-editorial.json",
+  "batchReceipt": "writing-craft-live.json",
+  "sourceReview": "writing-craft-editorial.json",
   "counts": {
     "guides": 500,
-    "lessons": 415,
-    "worksheets": 741,
+    "lessons": 418,
+    "worksheets": 750,
     "toolsAndGames": 101,
     "games": 31,
     "calendarPages": 100,
     "institutions": 56,
     "healthyNewsSources": 114,
-    "publicPagesExcludingNews": 1876,
+    "publicPagesExcludingNews": 1888,
     "reviewedIntents": 824,
     "reviewedPhrases": 4739
   },
@@ -34,27 +34,27 @@
   },
   "remaining": {
     "guides": 0,
-    "lessons": 85,
-    "worksheets": 259,
+    "lessons": 82,
+    "worksheets": 250,
     "toolsAndGames": 0,
     "games": 0,
     "calendarPages": 0,
     "institutions": 0,
     "healthyNewsSources": 0,
-    "publicPagesExcludingNews": 324,
+    "publicPagesExcludingNews": 312,
     "reviewedIntents": 0,
     "reviewedPhrases": 0
   },
   "checks": {
     "build": "passed",
     "tsc": "passed",
-    "unitTests": 263,
-    "unitFiles": 17,
-    "allAnswerKeys": 129,
+    "unitTests": 266,
+    "unitFiles": 18,
+    "allAnswerKeys": 27,
     "authenticatedPrintIntegration": {
-      "worksheetPDFs": 43,
+      "worksheetPDFs": 9,
       "studioPDFs": 6,
-      "verifiedPageFootersAndQRs": 98,
+      "verifiedPageFootersAndQRs": 30,
       "crossAccountAndUnsignedRequests": "403"
     },
     "browserRegression": [
@@ -65,8 +65,8 @@
     "xmlSchemaDocuments": 15,
     "sitemapCategoryCounts": {
       "https://kitaalef.com/sitemaps/site.xml": 23,
-      "https://kitaalef.com/sitemaps/learning.xml": 416,
-      "https://kitaalef.com/sitemaps/worksheets.xml": 742,
+      "https://kitaalef.com/sitemaps/learning.xml": 419,
+      "https://kitaalef.com/sitemaps/worksheets.xml": 751,
       "https://kitaalef.com/sitemaps/kindergarten.xml": 1,
       "https://kitaalef.com/sitemaps/teachers.xml": 7,
       "https://kitaalef.com/sitemaps/parents.xml": 1,
@@ -79,19 +79,19 @@
       "https://kitaalef.com/sitemaps/news.xml": 2,
       "https://kitaalef.com/sitemaps/recent-news.xml": 2
     },
-    "allPublicCanonicalsFetched": 1901,
-    "sitemapUniqueUrls": 1901,
+    "allPublicCanonicalsFetched": 1913,
+    "sitemapUniqueUrls": 1913,
     "siteCrawl": {
       "duplicateTitles": 0,
       "duplicateBodies": 0,
       "blocked": 0,
       "unreachableFromHome": 0
     },
-    "printVisualSample": "Independently rasterized the grid and bilingual letter. Observed west-to-east column order, north-to-south rows, readable original material, answer space and footer links."
+    "printVisualSample": "The ballot model answer page was rasterized and inspected for legible Hebrew numerals, item separation and attribution. The nine final signed originals contain the writing tasks on the paper itself."
   },
   "operational": {
-    "renderDeployId": "dep-dc99ulivcj2c73csmq9g",
-    "newsCycleAtCheck": "2026-12-04T11:11:58.446Z",
+    "renderDeployId": "dep-dc9a31m7bikc73f3so1g",
+    "newsCycleAtCheck": "2026-12-04T11:20:41.368Z",
     "editorialBilledUsd": 10.075326,
     "unsettledEditorialReserveUsd": 0.381166,
     "editorialProviderRequestDelta": 0,
