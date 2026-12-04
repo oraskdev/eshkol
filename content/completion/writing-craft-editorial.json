@@ -1,0 +1,171 @@
+{
+  "checkedAt": "2026-12-04T11:17:40.392644+00:00",
+  "batchBase": "6ea00c1f68284b99f85ceeba6339ecbfff635147",
+  "primaryReferences": [
+    {
+      "lesson": "grade-three-story-with-a-choice",
+      "sheets": [
+        "story-choice-train-platform",
+        "missing-sound-story-clue",
+        "two-narrators-one-scratch"
+      ],
+      "issuer": "המכון למדעי החינוך בארצות הברית",
+      "title": "תהליך הכתיבה בגיל היסודי",
+      "scope": "המדריך למורים מציע לתכנן, לכתוב ולשפר טקסטים למטרות שונות. הסיפורים ומשימות הבחירה בדף נכתבו כאן.",
+      "printLabel": "IES: elementary writing",
+      "url": "https://ies.ed.gov/ncee/wwc/PracticeGuide/17",
+      "checkedAt": "2026-12-04",
+      "sourceSha256": "c89dc9b0061152cdcb2c2c94c6e50df931ed836f6c14f6d4765da5892ccc1474"
+    },
+    {
+      "lesson": "grade-four-summary-without-inventing",
+      "sheets": [
+        "summary-rainy-route",
+        "summary-shelf-two-versions",
+        "summary-shared-and-specific"
+      ],
+      "issuer": "מעבדת הכתיבה של אוניברסיטת פרדו",
+      "title": "הבחנה בין סיכום, ניסוח מחדש וציטוט",
+      "scope": "המקור מגדיר סיכום כשמירת הרעיונות המרכזיים במילים של הכותב. הדיווחים והפתרונות לתלמידי כיתה ד׳ מקוריים.",
+      "printLabel": "Purdue OWL: summarizing",
+      "url": "https://owl.purdue.edu/owl/research_and_citation/using_research/quoting_paraphrasing_and_summarizing/index.html",
+      "checkedAt": "2026-12-04",
+      "sourceSha256": "11c891b617ac5ffcc8106eccad4b950e0e84c0006091c4036efb3ca68f25abbc"
+    },
+    {
+      "lesson": "grade-four-claim-supported-by-reason",
+      "sheets": [
+        "claim-boardgame-turn",
+        "argument-about-noisy-rehearsal",
+        "argument-evidence-three-ballots"
+      ],
+      "issuer": "מעבדת הכתיבה של אוניברסיטת פרדו",
+      "title": "ביסוס טענה והתייחסות לעמדה אחרת",
+      "scope": "המקור למורים מתאר ביסוס ראייתי של טיעון והתייחסות לנקודות מבט נוספות. ההצעות הבית־ספריות והדוגמאות הותאמו לכיתה ד׳ ונכתבו כאן.",
+      "printLabel": "Purdue OWL: argument",
+      "url": "https://owl.purdue.edu/owl/general_writing/academic_writing/essay_writing/argumentative_essays.html",
+      "checkedAt": "2026-12-04",
+      "sourceSha256": "c1e1f55c3a253f7b84b1438f47deecc71de105f03c08cee518080bebab9694a4"
+    }
+  ],
+  "staticCatalogueOverlap": {
+    "grade-three-story-with-a-choice": {
+      "closest": "weighted-assessment",
+      "sharedFiveWordFraction": 0.0
+    },
+    "grade-four-summary-without-inventing": {
+      "closest": "weighted-assessment",
+      "sharedFiveWordFraction": 0.0
+    },
+    "grade-four-claim-supported-by-reason": {
+      "closest": "weighted-assessment",
+      "sharedFiveWordFraction": 0.0
+    },
+    "story-choice-train-platform": {
+      "closest": "weighted-assessment",
+      "sharedFiveWordFraction": 0.0
+    },
+    "missing-sound-story-clue": {
+      "closest": "weighted-assessment",
+      "sharedFiveWordFraction": 0.0
+    },
+    "two-narrators-one-scratch": {
+      "closest": "weighted-assessment",
+      "sharedFiveWordFraction": 0.0
+    },
+    "summary-rainy-route": {
+      "closest": "weighted-assessment",
+      "sharedFiveWordFraction": 0.0
+    },
+    "summary-shelf-two-versions": {
+      "closest": "weighted-assessment",
+      "sharedFiveWordFraction": 0.0
+    },
+    "summary-shared-and-specific": {
+      "closest": "weighted-assessment",
+      "sharedFiveWordFraction": 0.0
+    },
+    "claim-boardgame-turn": {
+      "closest": "weighted-assessment",
+      "sharedFiveWordFraction": 0.0
+    },
+    "argument-about-noisy-rehearsal": {
+      "closest": "weighted-assessment",
+      "sharedFiveWordFraction": 0.0
+    },
+    "argument-evidence-three-ballots": {
+      "closest": "weighted-assessment",
+      "sharedFiveWordFraction": 0.0
+    }
+  },
+  "overlapMetric": "Shared distinct five-word sequences divided by the smaller vocabulary of sequences in the two records. Applied to available intro, method, example, pitfall fields in the whole static lesson and worksheet catalogs.",
+  "calendarSpotCheck": {
+    "primary": "https://www.tau.ac.il/calendar?tab=1",
+    "detail": "https://kitaalef.com/calendars/tau-5787",
+    "primaryHash": "adea5aea398ec7ba1fbff8dde97f4c4468554c8ce2eb478bbd2a2fc52ff6b73f",
+    "confirmed": [
+      "2026-12-06 student Hanukkah break",
+      "2027-01-19 exam preparation day"
+    ]
+  },
+  "publisherSpotChecks": [
+    {
+      "publisher": "המכללה האקדמית אחוה",
+      "url": "https://www.achva.ac.il/news/feed/",
+      "entries": 6,
+      "firstDate": "Wed, 02 Dec 2026 13:19:18 +0000",
+      "verified": true
+    },
+    {
+      "publisher": "המכללה האקדמית בית ברל",
+      "url": "https://www.beitberl.ac.il/feed/",
+      "entries": 10,
+      "firstDate": "Tue, 01 Dec 2026 10:30:24 +0000",
+      "verified": true
+    }
+  ],
+  "intentReview": [
+    {
+      "id": "KW0084",
+      "primary": "כתיבה יצירתית כיתה ג",
+      "variants": [
+        "כתיבה יצירתית לכיתה ג",
+        "תרגילים בכתיבה יצירתית כיתה ג",
+        "כתיבה יצירתית כיתה ג עם פתרונות",
+        "דפי עבודה כתיבה יצירתית כיתה ג להדפסה",
+        "עברית כיתה ג כתיבה יצירתית",
+        "כתיבה יצירתית כיתה ג תרגול אונליין"
+      ],
+      "canonical": "/learn/grade-three-story-with-a-choice"
+    },
+    {
+      "id": "KW0109",
+      "primary": "סיכום טקסט כיתה ד",
+      "variants": [
+        "סיכום טקסט לכיתה ד",
+        "תרגילים בסיכום טקסט כיתה ד",
+        "סיכום טקסט כיתה ד עם פתרונות",
+        "דפי עבודה סיכום טקסט כיתה ד להדפסה",
+        "עברית כיתה ד סיכום טקסט",
+        "סיכום טקסט כיתה ד תרגול אונליין"
+      ],
+      "canonical": "/learn/grade-four-summary-without-inventing"
+    },
+    {
+      "id": "KW0113",
+      "primary": "כתיבת טיעון כיתה ד",
+      "variants": [
+        "כתיבת טיעון לכיתה ד",
+        "תרגילים בכתיבת טיעון כיתה ד",
+        "כתיבת טיעון כיתה ד עם פתרונות",
+        "דפי עבודה כתיבת טיעון כיתה ד להדפסה",
+        "עברית כיתה ד כתיבת טיעון",
+        "כתיבת טיעון כיתה ד תרגול אונליין"
+      ],
+      "canonical": "/learn/grade-four-claim-supported-by-reason"
+    }
+  ],
+  "worksheetAnswersVerified": 27,
+  "printReceipt": "writing-craft-print.json",
+  "regression": "tests/grade-school-writing.test.ts"
+}

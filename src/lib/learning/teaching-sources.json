@@ -542,5 +542,50 @@
     "url": "https://arthurdejong.org/python-stdnum/doc/1.20/stdnum.ean",
     "checkedAt": "2026-12-04",
     "sourceSha256": "584ba42d61fe4a7702f7826419c83de67d91a1fa050a313952ae0b6d5952af2a"
+  },
+  {
+    "lesson": "grade-three-story-with-a-choice",
+    "sheets": [
+      "story-choice-train-platform",
+      "missing-sound-story-clue",
+      "two-narrators-one-scratch"
+    ],
+    "issuer": "המכון למדעי החינוך בארצות הברית",
+    "title": "תהליך הכתיבה בגיל היסודי",
+    "scope": "המדריך למורים מציע לתכנן, לכתוב ולשפר טקסטים למטרות שונות. הסיפורים ומשימות הבחירה בדף נכתבו כאן.",
+    "printLabel": "IES: elementary writing",
+    "url": "https://ies.ed.gov/ncee/wwc/PracticeGuide/17",
+    "checkedAt": "2026-12-04",
+    "sourceSha256": "c89dc9b0061152cdcb2c2c94c6e50df931ed836f6c14f6d4765da5892ccc1474"
+  },
+  {
+    "lesson": "grade-four-summary-without-inventing",
+    "sheets": [
+      "summary-rainy-route",
+      "summary-shelf-two-versions",
+      "summary-shared-and-specific"
+    ],
+    "issuer": "מעבדת הכתיבה של אוניברסיטת פרדו",
+    "title": "הבחנה בין סיכום, ניסוח מחדש וציטוט",
+    "scope": "המקור מגדיר סיכום כשמירת הרעיונות המרכזיים במילים של הכותב. הדיווחים והפתרונות לתלמידי כיתה ד׳ מקוריים.",
+    "printLabel": "Purdue OWL: summarizing",
+    "url": "https://owl.purdue.edu/owl/research_and_citation/using_research/quoting_paraphrasing_and_summarizing/index.html",
+    "checkedAt": "2026-12-04",
+    "sourceSha256": "11c891b617ac5ffcc8106eccad4b950e0e84c0006091c4036efb3ca68f25abbc"
+  },
+  {
+    "lesson": "grade-four-claim-supported-by-reason",
+    "sheets": [
+      "claim-boardgame-turn",
+      "argument-about-noisy-rehearsal",
+      "argument-evidence-three-ballots"
+    ],
+    "issuer": "מעבדת הכתיבה של אוניברסיטת פרדו",
+    "title": "ביסוס טענה והתייחסות לעמדה אחרת",
+    "scope": "המקור למורים מתאר ביסוס ראייתי של טיעון והתייחסות לנקודות מבט נוספות. ההצעות הבית־ספריות והדוגמאות הותאמו לכיתה ד׳ ונכתבו כאן.",
+    "printLabel": "Purdue OWL: argument",
+    "url": "https://owl.purdue.edu/owl/general_writing/academic_writing/essay_writing/argumentative_essays.html",
+    "checkedAt": "2026-12-04",
+    "sourceSha256": "c1e1f55c3a253f7b84b1438f47deecc71de105f03c08cee518080bebab9694a4"
   }
 ]

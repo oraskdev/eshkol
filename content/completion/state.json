@@ -1,8 +1,8 @@
 {
-  "crawlStartedAt": "2026-12-04T08:20:53.711776+00:00",
-  "verifiedAt": "2026-12-04T08:22:54.213950+00:00",
-  "productionRelease": "0aa9668d12d1fd9c50bc8ef8675d21edfaff754b",
-  "distinctPublicCanonicals": 1844,
+  "crawlStartedAt": "2026-12-04T11:12:13.517866+00:00",
+  "verifiedAt": "2026-12-04T11:14:52.656669+00:00",
+  "productionRelease": "6ea00c1f68284b99f85ceeba6339ecbfff635147",
+  "distinctPublicCanonicals": 1901,
   "currentRuntimeTracker": "https://kitaalef.com/api/editorial/progress",
   "snapshotBasis": "Fetched the 14-category public sitemap inventory and verified every declared canonical. Article verification records the rendered edition and article paragraph word count. Later publications are tracked by the live endpoint.",
   "origin": "https://kitaalef.com",
@@ -14,13 +14,13 @@
     },
     "lessons": {
       "target": 500,
-      "observed": 401,
-      "remaining": 99
+      "observed": 415,
+      "remaining": 85
     },
     "worksheets": {
       "target": 1000,
-      "observed": 698,
-      "remaining": 302
+      "observed": 741,
+      "remaining": 259
     },
     "toolsAndGames": {
       "target": 100,
@@ -49,8 +49,8 @@
     },
     "publicPagesExcludingNews": {
       "target": 2200,
-      "observed": 1819,
-      "remaining": 381
+      "observed": 1876,
+      "remaining": 324
     },
     "reviewedIntents": {
       "target": 824,
@@ -64,8 +64,8 @@
     }
   },
   "live": {
-    "asOf": "2026-12-04T08:20:53.814Z",
-    "release": "0aa9668d12d1fd9c50bc8ef8675d21edfaff754b",
+    "asOf": "2026-12-04T11:12:14.147Z",
+    "release": "6ea00c1f68284b99f85ceeba6339ecbfff635147",
     "targets": {
       "guides": 500,
       "lessons": 500,
@@ -81,47 +81,47 @@
     },
     "counts": {
       "guides": 501,
-      "lessons": 401,
-      "worksheets": 698,
+      "lessons": 415,
+      "worksheets": 741,
       "games": 31,
       "toolsAndGames": 101,
       "calendarPages": 101,
       "institutions": 56,
       "healthyNewsSources": 125,
-      "publicPagesExcludingNews": 1840,
+      "publicPagesExcludingNews": 1897,
       "reviewedIntents": 824,
       "reviewedPhrases": 4739
     },
     "acceptanceCounts": {
       "guides": 500,
-      "lessons": 401,
-      "worksheets": 698,
+      "lessons": 415,
+      "worksheets": 741,
       "games": 31,
       "toolsAndGames": 101,
       "calendarPages": 100,
       "institutions": 56,
       "healthyNewsSources": 114,
-      "publicPagesExcludingNews": 1819,
+      "publicPagesExcludingNews": 1876,
       "reviewedIntents": 824,
       "reviewedPhrases": 4739
     },
     "remaining": {
       "guides": 0,
-      "lessons": 99,
-      "worksheets": 302,
+      "lessons": 85,
+      "worksheets": 259,
       "toolsAndGames": 0,
       "games": 0,
       "calendarPages": 0,
       "institutions": 0,
       "healthyNewsSources": 0,
-      "publicPagesExcludingNews": 381,
+      "publicPagesExcludingNews": 324,
       "reviewedIntents": 0,
       "reviewedPhrases": 0
     },
-    "distinctPublicCanonicals": 1844,
+    "distinctPublicCanonicals": 1901,
     "reviewedEditionsLive": 500,
-    "mappedIntents": 73,
-    "lastCompletedNewsCycle": "2026-12-04T08:20:37.866Z",
+    "mappedIntents": 78,
+    "lastCompletedNewsCycle": "2026-12-04T11:11:58.446Z",
     "registeredNewsSources": 143,
     "educationAndAcademicFeeds": {
       "registered": 132,
@@ -247,7 +247,7 @@
       {
         "kind": "learning-research-runs",
         "state": "HOLD",
-        "count": 24
+        "count": 27
       },
       {
         "kind": "discovered-learning-briefs",
@@ -275,8 +275,8 @@
   },
   "sitemaps": {
     "https://kitaalef.com/sitemaps/site.xml": 23,
-    "https://kitaalef.com/sitemaps/learning.xml": 402,
-    "https://kitaalef.com/sitemaps/worksheets.xml": 699,
+    "https://kitaalef.com/sitemaps/learning.xml": 416,
+    "https://kitaalef.com/sitemaps/worksheets.xml": 742,
     "https://kitaalef.com/sitemaps/kindergarten.xml": 1,
     "https://kitaalef.com/sitemaps/teachers.xml": 7,
     "https://kitaalef.com/sitemaps/parents.xml": 1,

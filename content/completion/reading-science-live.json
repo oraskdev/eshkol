@@ -1,0 +1,645 @@
+{
+  "release": "6ea00c1f68284b99f85ceeba6339ecbfff635147",
+  "checkedAt": "2026-12-04T11:12:20.595678+00:00",
+  "publicUrls": [
+    {
+      "url": "https://kitaalef.com/learn/grade-three-hebrew-noun-in-sentence",
+      "title": "שם עצם בכיתה ג׳: מה מחפשים בארגז האבידות?",
+      "http": 200,
+      "selfCanonical": true,
+      "category": "learning",
+      "primary": "https://raw.githubusercontent.com/UniversalDependencies/UD_Hebrew-HTB/9c6125f816a5f94e9db7f7e700197b1362e300d0/he_htb-ud-dev.conllu",
+      "unauthenticatedDownloadStatus": null
+    },
+    {
+      "url": "https://kitaalef.com/learn/adjective-identification-label",
+      "title": "שם תואר בכיתה ג׳: כותבים תווית שמבדילה בין מוצגים",
+      "http": 200,
+      "selfCanonical": true,
+      "category": "learning",
+      "primary": "https://raw.githubusercontent.com/UniversalDependencies/UD_Hebrew-HTB/9c6125f816a5f94e9db7f7e700197b1362e300d0/he_htb-ud-dev.conllu",
+      "unauthenticatedDownloadStatus": null
+    },
+    {
+      "url": "https://kitaalef.com/learn/verb-action-diary-third-grade",
+      "title": "פועל בכיתה ג׳: מה השתנה בין אתמול למחר ביומן הכיתה?",
+      "http": 200,
+      "selfCanonical": true,
+      "category": "learning",
+      "primary": "https://raw.githubusercontent.com/UniversalDependencies/UD_Hebrew-HTB/9c6125f816a5f94e9db7f7e700197b1362e300d0/he_htb-ud-dev.conllu",
+      "unauthenticatedDownloadStatus": null
+    },
+    {
+      "url": "https://kitaalef.com/learn/grade-four-english-read-for-evidence",
+      "title": "קריאה באנגלית לכיתה ד׳: איזו שורה בסיפור מוכיחה את התשובה?",
+      "http": 200,
+      "selfCanonical": true,
+      "category": "learning",
+      "primary": "https://learnenglishkids.britishcouncil.org/read-write/reading-practice",
+      "unauthenticatedDownloadStatus": null
+    },
+    {
+      "url": "https://kitaalef.com/learn/grade-three-english-read-short-notices",
+      "title": "קריאה ראשונה באנגלית לכיתה ג׳: מה מבקש הפתק לעשות?",
+      "http": 200,
+      "selfCanonical": true,
+      "category": "learning",
+      "primary": "https://learnenglish.britishcouncil.org/free-resources/reading/a1",
+      "unauthenticatedDownloadStatus": null
+    },
+    {
+      "url": "https://kitaalef.com/learn/folded-map-grid-reference",
+      "title": "איפה להניח את הסיכה? תא, פינה וצומת במפת משבצות",
+      "http": 200,
+      "selfCanonical": true,
+      "category": "learning",
+      "primary": "https://gdal.org/en/stable/tutorials/geotransforms_tut.html",
+      "unauthenticatedDownloadStatus": null
+    },
+    {
+      "url": "https://kitaalef.com/learn/cold-cup-condensation",
+      "title": "מאין הגיעו הטיפות על כוס סגורה? חוקרים התעבות",
+      "http": 200,
+      "selfCanonical": true,
+      "category": "learning",
+      "primary": "https://www.usgs.gov/water-science-school/science/condensation-and-water-cycle",
+      "unauthenticatedDownloadStatus": null
+    },
+    {
+      "url": "https://kitaalef.com/learn/moon-lit-half-changing-view",
+      "title": "חצי מואר, מראה משתנה: בונים דגם למופעי הירח",
+      "http": 200,
+      "selfCanonical": true,
+      "category": "learning",
+      "primary": "https://science.nasa.gov/moon/moon-phases/",
+      "unauthenticatedDownloadStatus": null
+    },
+    {
+      "url": "https://kitaalef.com/learn/cut-with-greatest-common-divisor",
+      "title": "גוזרים בלי שארית: למה המחלק המשותף הגדול ביותר קובע את האורך?",
+      "http": 200,
+      "selfCanonical": true,
+      "category": "learning",
+      "primary": "https://docs.python.org/3/library/math.html",
+      "unauthenticatedDownloadStatus": null
+    },
+    {
+      "url": "https://kitaalef.com/learn/gregorian-century-leap-rule",
+      "title": "מתי יש 29 בפברואר? בודקים כלל, חריג וחריג לחריג",
+      "http": 200,
+      "selfCanonical": true,
+      "category": "learning",
+      "primary": "https://raw.githubusercontent.com/python/cpython/v3.13.0/Lib/calendar.py",
+      "unauthenticatedDownloadStatus": null
+    },
+    {
+      "url": "https://kitaalef.com/learn/euler-walk-every-path",
+      "title": "האם אפשר לעבור בכל שביל בדיוק פעם אחת?",
+      "http": 200,
+      "selfCanonical": true,
+      "category": "learning",
+      "primary": "https://networkx.org/documentation/stable/reference/algorithms/generated/networkx.algorithms.euler.has_eulerian_path.html",
+      "unauthenticatedDownloadStatus": null
+    },
+    {
+      "url": "https://kitaalef.com/learn/degrees-minutes-seconds-map",
+      "title": "מתרגמים קואורדינטה ממעלות ודקות למעלות עשרוניות",
+      "http": 200,
+      "selfCanonical": true,
+      "category": "learning",
+      "primary": "https://geographiclib.sourceforge.io/C++/doc/classGeographicLib_1_1DMS.html",
+      "unauthenticatedDownloadStatus": null
+    },
+    {
+      "url": "https://kitaalef.com/learn/utf-eight-byte-budget",
+      "title": "הודעה בעברית נכנסת? סופרים בתים ב־UTF‑8",
+      "http": 200,
+      "selfCanonical": true,
+      "category": "learning",
+      "primary": "https://docs.python.org/3/howto/unicode.html",
+      "unauthenticatedDownloadStatus": null
+    },
+    {
+      "url": "https://kitaalef.com/learn/ean-thirteen-check-digit",
+      "title": "הספרה האחרונה בתווית: בודקים קוד EAN‑13",
+      "http": 200,
+      "selfCanonical": true,
+      "category": "learning",
+      "primary": "https://arthurdejong.org/python-stdnum/doc/1.20/stdnum.ean",
+      "unauthenticatedDownloadStatus": null
+    },
+    {
+      "url": "https://kitaalef.com/worksheets/lost-property-noun-clues",
+      "title": "קוראים פתק אבידה ומפרידים בין חפץ למקום",
+      "http": 200,
+      "selfCanonical": true,
+      "category": "worksheets",
+      "primary": "https://raw.githubusercontent.com/UniversalDependencies/UD_Hebrew-HTB/9c6125f816a5f94e9db7f7e700197b1362e300d0/he_htb-ud-dev.conllu",
+      "unauthenticatedDownloadStatus": 401
+    },
+    {
+      "url": "https://kitaalef.com/worksheets/unseen-nouns-classroom",
+      "title": "מה אפשר לתת לו שם גם בלי להחזיק אותו ביד?",
+      "http": 200,
+      "selfCanonical": true,
+      "category": "worksheets",
+      "primary": "https://raw.githubusercontent.com/UniversalDependencies/UD_Hebrew-HTB/9c6125f816a5f94e9db7f7e700197b1362e300d0/he_htb-ud-dev.conllu",
+      "unauthenticatedDownloadStatus": 401
+    },
+    {
+      "url": "https://kitaalef.com/worksheets/one-note-two-envelopes",
+      "title": "עורכים תווית מרבים ליחיד בלי לשנות את המדף",
+      "http": 200,
+      "selfCanonical": true,
+      "category": "worksheets",
+      "primary": "https://raw.githubusercontent.com/UniversalDependencies/UD_Hebrew-HTB/9c6125f816a5f94e9db7f7e700197b1362e300d0/he_htb-ud-dev.conllu",
+      "unauthenticatedDownloadStatus": 401
+    },
+    {
+      "url": "https://kitaalef.com/worksheets/describe-one-of-three-mugs",
+      "title": "שלושה ספלים והוראה אחת שאפשר לבצע",
+      "http": 200,
+      "selfCanonical": true,
+      "category": "worksheets",
+      "primary": "https://raw.githubusercontent.com/UniversalDependencies/UD_Hebrew-HTB/9c6125f816a5f94e9db7f7e700197b1362e300d0/he_htb-ud-dev.conllu",
+      "unauthenticatedDownloadStatus": 401
+    },
+    {
+      "url": "https://kitaalef.com/worksheets/adjective-attaches-to-which-object",
+      "title": "קוראים הוראת תלייה ומוצאים מה באמת צבוע",
+      "http": 200,
+      "selfCanonical": true,
+      "category": "worksheets",
+      "primary": "https://raw.githubusercontent.com/UniversalDependencies/UD_Hebrew-HTB/9c6125f816a5f94e9db7f7e700197b1362e300d0/he_htb-ud-dev.conllu",
+      "unauthenticatedDownloadStatus": 401
+    },
+    {
+      "url": "https://kitaalef.com/worksheets/repair-a-museum-plural-label",
+      "title": "תווית משותפת לכמה קערות",
+      "http": 200,
+      "selfCanonical": true,
+      "category": "worksheets",
+      "primary": "https://raw.githubusercontent.com/UniversalDependencies/UD_Hebrew-HTB/9c6125f816a5f94e9db7f7e700197b1362e300d0/he_htb-ud-dev.conllu",
+      "unauthenticatedDownloadStatus": 401
+    },
+    {
+      "url": "https://kitaalef.com/worksheets/garden-duty-tense-repair",
+      "title": "מתקנים תורנות גינה שהועברה ליום אחר",
+      "http": 200,
+      "selfCanonical": true,
+      "category": "worksheets",
+      "primary": "https://raw.githubusercontent.com/UniversalDependencies/UD_Hebrew-HTB/9c6125f816a5f94e9db7f7e700197b1362e300d0/he_htb-ud-dev.conllu",
+      "unauthenticatedDownloadStatus": 401
+    },
+    {
+      "url": "https://kitaalef.com/worksheets/verbs-you-cannot-mime",
+      "title": "מזהים פועל גם בפעולה שאינה נראית מבחוץ",
+      "http": 200,
+      "selfCanonical": true,
+      "category": "worksheets",
+      "primary": "https://raw.githubusercontent.com/UniversalDependencies/UD_Hebrew-HTB/9c6125f816a5f94e9db7f7e700197b1362e300d0/he_htb-ud-dev.conllu",
+      "unauthenticatedDownloadStatus": 401
+    },
+    {
+      "url": "https://kitaalef.com/worksheets/change-the-doers-keep-yesterday",
+      "title": "משנים את המבצעים ומשאירים את הפעולה אתמול",
+      "http": 200,
+      "selfCanonical": true,
+      "category": "worksheets",
+      "primary": "https://raw.githubusercontent.com/UniversalDependencies/UD_Hebrew-HTB/9c6125f816a5f94e9db7f7e700197b1362e300d0/he_htb-ud-dev.conllu",
+      "unauthenticatedDownloadStatus": 401
+    },
+    {
+      "url": "https://kitaalef.com/worksheets/library-bag-story-evidence",
+      "title": "שני תיקים בספרייה: מי לקח מה בסוף הסיפור?",
+      "http": 200,
+      "selfCanonical": true,
+      "category": "worksheets",
+      "primary": "https://learnenglishkids.britishcouncil.org/read-write/reading-practice",
+      "unauthenticatedDownloadStatus": 401
+    },
+    {
+      "url": "https://kitaalef.com/worksheets/garden-plan-a1-reading",
+      "title": "תוכנית גינה שהשתנתה: מוצאים את המשפט המכריע",
+      "http": 200,
+      "selfCanonical": true,
+      "category": "worksheets",
+      "primary": "https://learnenglishkids.britishcouncil.org/read-write/reading-practice",
+      "unauthenticatedDownloadStatus": 401
+    },
+    {
+      "url": "https://kitaalef.com/worksheets/letter-with-a-missing-detail",
+      "title": "מכתב קצר באנגלית: מה אפשר להביא ומה צריך לברר?",
+      "http": 200,
+      "selfCanonical": true,
+      "category": "worksheets",
+      "primary": "https://learnenglishkids.britishcouncil.org/read-write/reading-practice",
+      "unauthenticatedDownloadStatus": 401
+    },
+    {
+      "url": "https://kitaalef.com/worksheets/two-children-one-kite",
+      "title": "עפיפון אחד ושתי דמויות: משחזרים פעולה לפי הטקסט",
+      "http": 200,
+      "selfCanonical": true,
+      "category": "worksheets",
+      "primary": "https://learnenglishkids.britishcouncil.org/read-write/reading-practice",
+      "unauthenticatedDownloadStatus": 401
+    },
+    {
+      "url": "https://kitaalef.com/worksheets/read-the-paint-table-cards",
+      "title": "שולחן הצבעים: פתק אחד, פעולה אחת",
+      "http": 200,
+      "selfCanonical": true,
+      "category": "worksheets",
+      "primary": "https://learnenglish.britishcouncil.org/free-resources/reading/a1",
+      "unauthenticatedDownloadStatus": 401
+    },
+    {
+      "url": "https://kitaalef.com/worksheets/snack-box-reading-note",
+      "title": "קוראים תווית של ארוחת משחק",
+      "http": 200,
+      "selfCanonical": true,
+      "category": "worksheets",
+      "primary": "https://learnenglish.britishcouncil.org/free-resources/reading/a1",
+      "unauthenticatedDownloadStatus": 401
+    },
+    {
+      "url": "https://kitaalef.com/worksheets/choose-a-door-sign",
+      "title": "בוחרים שלט לדלת לפי מה שיקרה אחר כך",
+      "http": 200,
+      "selfCanonical": true,
+      "category": "worksheets",
+      "primary": "https://learnenglish.britishcouncil.org/free-resources/reading/a1",
+      "unauthenticatedDownloadStatus": 401
+    },
+    {
+      "url": "https://kitaalef.com/worksheets/grid-gate-or-garden",
+      "title": "שער בפינת הגינה לעומת שתילה בתוך הגינה",
+      "http": 200,
+      "selfCanonical": true,
+      "category": "worksheets",
+      "primary": "https://gdal.org/en/stable/tutorials/geotransforms_tut.html",
+      "unauthenticatedDownloadStatus": 401
+    },
+    {
+      "url": "https://kitaalef.com/worksheets/four-tiles-one-pin",
+      "title": "כמה משבצות נוגעות בסיכה? משווים פינה, שפה ופנים",
+      "http": 200,
+      "selfCanonical": true,
+      "category": "worksheets",
+      "primary": "https://gdal.org/en/stable/tutorials/geotransforms_tut.html",
+      "unauthenticatedDownloadStatus": 401
+    },
+    {
+      "url": "https://kitaalef.com/worksheets/grid-detect-swapped-coordinates",
+      "title": "מתקנים כתובת שהשורות והעמודות בה התחלפו",
+      "http": 200,
+      "selfCanonical": true,
+      "category": "worksheets",
+      "primary": "https://gdal.org/en/stable/tutorials/geotransforms_tut.html",
+      "unauthenticatedDownloadStatus": 401
+    },
+    {
+      "url": "https://kitaalef.com/worksheets/choose-a-condensation-comparison",
+      "title": "בוחרים זוג כוסות להשוואה הוגנת",
+      "http": 200,
+      "selfCanonical": true,
+      "category": "worksheets",
+      "primary": "https://www.usgs.gov/water-science-school/science/condensation-and-water-cycle",
+      "unauthenticatedDownloadStatus": 401
+    },
+    {
+      "url": "https://kitaalef.com/worksheets/condensation-observation-log",
+      "title": "עורכים יומן ניסוי: תצפית, הסבר ושאלה פתוחה",
+      "http": 200,
+      "selfCanonical": true,
+      "category": "worksheets",
+      "primary": "https://www.usgs.gov/water-science-school/science/condensation-and-water-cycle",
+      "unauthenticatedDownloadStatus": 401
+    },
+    {
+      "url": "https://kitaalef.com/worksheets/dew-after-wiping",
+      "title": "מה קורה אחרי הניגוב השני? מסיקים מסקנה זהירה",
+      "http": 200,
+      "selfCanonical": true,
+      "category": "worksheets",
+      "primary": "https://www.usgs.gov/water-science-school/science/condensation-and-water-cycle",
+      "unauthenticatedDownloadStatus": 401
+    },
+    {
+      "url": "https://kitaalef.com/worksheets/moon-model-fixed-lamp",
+      "title": "שלושה מקומות לכדור ומנורה אחת קבועה",
+      "http": 200,
+      "selfCanonical": true,
+      "category": "worksheets",
+      "primary": "https://science.nasa.gov/moon/moon-phases/",
+      "unauthenticatedDownloadStatus": 401
+    },
+    {
+      "url": "https://kitaalef.com/worksheets/moon-quarter-label-editor",
+      "title": "מתקנים כיתוב שגוי מתחת לתצלום של רבע ירח",
+      "http": 200,
+      "selfCanonical": true,
+      "category": "worksheets",
+      "primary": "https://science.nasa.gov/moon/moon-phases/",
+      "unauthenticatedDownloadStatus": 401
+    },
+    {
+      "url": "https://kitaalef.com/worksheets/spot-the-model-eclipse",
+      "title": "כשצל הראש נכנס לדגם: מתקנים את ניסוי הירח",
+      "http": 200,
+      "selfCanonical": true,
+      "category": "worksheets",
+      "primary": "https://science.nasa.gov/moon/moon-phases/",
+      "unauthenticatedDownloadStatus": 401
+    },
+    {
+      "url": "https://kitaalef.com/worksheets/ribbon-cut-or-count",
+      "title": "מבדילים בין אורך חתיכה למספר החתיכות",
+      "http": 200,
+      "selfCanonical": true,
+      "category": "worksheets",
+      "primary": "https://docs.python.org/3/library/math.html",
+      "unauthenticatedDownloadStatus": 401
+    },
+    {
+      "url": "https://kitaalef.com/worksheets/third-strip-changes-the-plan",
+      "title": "פס שלישי מצטרף: בודקים מחדש את ההחלטה",
+      "http": 200,
+      "selfCanonical": true,
+      "category": "worksheets",
+      "primary": "https://docs.python.org/3/library/math.html",
+      "unauthenticatedDownloadStatus": 401
+    },
+    {
+      "url": "https://kitaalef.com/worksheets/identical-kits-divisor",
+      "title": "ערכות זהות: המספר המשותף סופר הפעם ערכות",
+      "http": 200,
+      "selfCanonical": true,
+      "category": "worksheets",
+      "primary": "https://docs.python.org/3/library/math.html",
+      "unauthenticatedDownloadStatus": 401
+    },
+    {
+      "url": "https://kitaalef.com/worksheets/leap-test-four-kinds",
+      "title": "בונים לוח בדיקות לארבעה סוגי שנים",
+      "http": 200,
+      "selfCanonical": true,
+      "category": "worksheets",
+      "primary": "https://raw.githubusercontent.com/python/cpython/v3.13.0/Lib/calendar.py",
+      "unauthenticatedDownloadStatus": 401
+    },
+    {
+      "url": "https://kitaalef.com/worksheets/february-booking-audit",
+      "title": "בודקים הזמנות לאולם סביב סוף פברואר",
+      "http": 200,
+      "selfCanonical": true,
+      "category": "worksheets",
+      "primary": "https://raw.githubusercontent.com/python/cpython/v3.13.0/Lib/calendar.py",
+      "unauthenticatedDownloadStatus": 401
+    },
+    {
+      "url": "https://kitaalef.com/worksheets/count-a-four-century-block",
+      "title": "סופרים ימים נוספים במחזור של 400 שנים",
+      "http": 200,
+      "selfCanonical": true,
+      "category": "worksheets",
+      "primary": "https://raw.githubusercontent.com/python/cpython/v3.13.0/Lib/calendar.py",
+      "unauthenticatedDownloadStatus": 401
+    },
+    {
+      "url": "https://kitaalef.com/worksheets/euler-exhibit-square",
+      "title": "בוחרים כניסה לגלריה בעלת אלכסון אחד",
+      "http": 200,
+      "selfCanonical": true,
+      "category": "worksheets",
+      "primary": "https://networkx.org/documentation/stable/reference/algorithms/generated/networkx.algorithms.euler.has_eulerian_path.html",
+      "unauthenticatedDownloadStatus": 401
+    },
+    {
+      "url": "https://kitaalef.com/worksheets/euler-disconnected-rooms",
+      "title": "שתי תצוגות מנותקות: מה משנה חיבור אחד?",
+      "http": 200,
+      "selfCanonical": true,
+      "category": "worksheets",
+      "primary": "https://networkx.org/documentation/stable/reference/algorithms/generated/networkx.algorithms.euler.has_eulerian_path.html",
+      "unauthenticatedDownloadStatus": 401
+    },
+    {
+      "url": "https://kitaalef.com/worksheets/euler-repair-star",
+      "title": "מתקנים מפת כוכב באמצעות שביל אחד",
+      "http": 200,
+      "selfCanonical": true,
+      "category": "worksheets",
+      "primary": "https://networkx.org/documentation/stable/reference/algorithms/generated/networkx.algorithms.euler.has_eulerian_path.html",
+      "unauthenticatedDownloadStatus": 401
+    },
+    {
+      "url": "https://kitaalef.com/worksheets/dms-half-or-decimal-thirty",
+      "title": "האם 30 דקות הן 0.30 מעלה? משווים שתי רשומות",
+      "http": 200,
+      "selfCanonical": true,
+      "category": "worksheets",
+      "primary": "https://geographiclib.sourceforge.io/C++/doc/classGeographicLib_1_1DMS.html",
+      "unauthenticatedDownloadStatus": 401
+    },
+    {
+      "url": "https://kitaalef.com/worksheets/dms-west-sign-audit",
+      "title": "בודקים סימן של קו אורך מערבי",
+      "http": 200,
+      "selfCanonical": true,
+      "category": "worksheets",
+      "primary": "https://geographiclib.sourceforge.io/C++/doc/classGeographicLib_1_1DMS.html",
+      "unauthenticatedDownloadStatus": 401
+    },
+    {
+      "url": "https://kitaalef.com/worksheets/dms-seconds-roundtrip",
+      "title": "משחזרת רשומה: ממעלות עשרוניות חזרה לשניות",
+      "http": 200,
+      "selfCanonical": true,
+      "category": "worksheets",
+      "primary": "https://geographiclib.sourceforge.io/C++/doc/classGeographicLib_1_1DMS.html",
+      "unauthenticatedDownloadStatus": 401
+    },
+    {
+      "url": "https://kitaalef.com/worksheets/utf8-bilingual-label",
+      "title": "מחשבים את מחירו של כיתוב דו־לשוני בבתים",
+      "http": 200,
+      "selfCanonical": true,
+      "category": "worksheets",
+      "primary": "https://docs.python.org/3/howto/unicode.html",
+      "unauthenticatedDownloadStatus": 401
+    },
+    {
+      "url": "https://kitaalef.com/worksheets/utf8-prefix-not-half-a-letter",
+      "title": "מפסיקים בגבול תו: מה אפשר להציג בשלמותו?",
+      "http": 200,
+      "selfCanonical": true,
+      "category": "worksheets",
+      "primary": "https://docs.python.org/3/howto/unicode.html",
+      "unauthenticatedDownloadStatus": 401
+    },
+    {
+      "url": "https://kitaalef.com/worksheets/utf8-text-counter-dispute",
+      "title": "שני מונים, שתי תשובות: תווים מול בתים",
+      "http": 200,
+      "selfCanonical": true,
+      "category": "worksheets",
+      "primary": "https://docs.python.org/3/howto/unicode.html",
+      "unauthenticatedDownloadStatus": 401
+    },
+    {
+      "url": "https://kitaalef.com/worksheets/ean-weight-the-place",
+      "title": "סורקים לפי מקום: למה שתי ספרות זהות אינן תמיד שוות בחשבון?",
+      "http": 200,
+      "selfCanonical": true,
+      "category": "worksheets",
+      "primary": "https://arthurdejong.org/python-stdnum/doc/1.20/stdnum.ean",
+      "unauthenticatedDownloadStatus": 401
+    },
+    {
+      "url": "https://kitaalef.com/worksheets/ean-zero-is-a-digit",
+      "title": "כשהסכום כבר עגול: מה מדפיסים בסוף?",
+      "http": 200,
+      "selfCanonical": true,
+      "category": "worksheets",
+      "primary": "https://arthurdejong.org/python-stdnum/doc/1.20/stdnum.ean",
+      "unauthenticatedDownloadStatus": 401
+    },
+    {
+      "url": "https://kitaalef.com/worksheets/ean-swap-that-slips-through",
+      "title": "טעות שלא התגלתה: מחליפים שתי ספרות סמוכות",
+      "http": 200,
+      "selfCanonical": true,
+      "category": "worksheets",
+      "primary": "https://arthurdejong.org/python-stdnum/doc/1.20/stdnum.ean",
+      "unauthenticatedDownloadStatus": 401
+    }
+  ],
+  "releaseSwitchPollFailures": {
+    "502": 12
+  },
+  "baselineAcceptance": {
+    "guides": 500,
+    "lessons": 401,
+    "worksheets": 698,
+    "games": 31,
+    "toolsAndGames": 101,
+    "calendarPages": 100,
+    "institutions": 56,
+    "healthyNewsSources": 114,
+    "publicPagesExcludingNews": 1819,
+    "reviewedIntents": 824,
+    "reviewedPhrases": 4739
+  },
+  "observedAcceptance": {
+    "guides": 500,
+    "lessons": 415,
+    "worksheets": 741,
+    "toolsAndGames": 101,
+    "games": 31,
+    "calendarPages": 100,
+    "institutions": 56,
+    "healthyNewsSources": 114,
+    "publicPagesExcludingNews": 1876,
+    "reviewedIntents": 824,
+    "reviewedPhrases": 4739
+  },
+  "submissionIndex": "https://kitaalef.com/sitemap.xml",
+  "sourceAndPdfReceipts": [
+    "reading-science-editorial.json",
+    "reading-science-print.json"
+  ],
+  "verifiedAt": "2026-12-04T11:14:52.656669+00:00",
+  "remaining": {
+    "guides": 0,
+    "lessons": 85,
+    "worksheets": 259,
+    "toolsAndGames": 0,
+    "games": 0,
+    "calendarPages": 0,
+    "institutions": 0,
+    "healthyNewsSources": 0,
+    "publicPagesExcludingNews": 324,
+    "reviewedIntents": 0,
+    "reviewedPhrases": 0
+  },
+  "targets": {
+    "guides": 500,
+    "lessons": 500,
+    "worksheets": 1000,
+    "toolsAndGames": 100,
+    "games": 30,
+    "calendarPages": 100,
+    "institutions": 40,
+    "healthyNewsSources": 100,
+    "publicPagesExcludingNews": 2200,
+    "reviewedIntents": 824,
+    "reviewedPhrases": 4739
+  },
+  "checks": {
+    "build": "passed",
+    "tsc": "passed",
+    "unitTests": 263,
+    "unitFiles": 17,
+    "allAnswerKeys": 129,
+    "authenticatedPrintIntegration": {
+      "worksheetPDFs": 43,
+      "studioPDFs": 6,
+      "verifiedPageFootersAndQRs": 98,
+      "crossAccountAndUnsignedRequests": "403"
+    },
+    "browserRegression": [
+      "Desktop, public SEO, all action guards, PDFs and classroom isolation passed.",
+      "Mobile email login, Google success and cancellation with selected rating, scroll, URL and consented conversion passed.",
+      "Standalone app window: anonymous browsing, dismissal, email resume, print continuation, session, service worker and offline fallback passed."
+    ],
+    "xmlSchemaDocuments": 15,
+    "sitemapCategoryCounts": {
+      "https://kitaalef.com/sitemaps/site.xml": 23,
+      "https://kitaalef.com/sitemaps/learning.xml": 416,
+      "https://kitaalef.com/sitemaps/worksheets.xml": 742,
+      "https://kitaalef.com/sitemaps/kindergarten.xml": 1,
+      "https://kitaalef.com/sitemaps/teachers.xml": 7,
+      "https://kitaalef.com/sitemaps/parents.xml": 1,
+      "https://kitaalef.com/sitemaps/students.xml": 1,
+      "https://kitaalef.com/sitemaps/exams.xml": 2,
+      "https://kitaalef.com/sitemaps/games.xml": 32,
+      "https://kitaalef.com/sitemaps/tools.xml": 72,
+      "https://kitaalef.com/sitemaps/calendar.xml": 101,
+      "https://kitaalef.com/sitemaps/magazine.xml": 501,
+      "https://kitaalef.com/sitemaps/news.xml": 2,
+      "https://kitaalef.com/sitemaps/recent-news.xml": 2
+    },
+    "allPublicCanonicalsFetched": 1901,
+    "sitemapUniqueUrls": 1901,
+    "siteCrawl": {
+      "duplicateTitles": 0,
+      "duplicateBodies": 0,
+      "blocked": 0,
+      "unreachableFromHome": 0
+    },
+    "printVisualSample": "Independently rasterized the grid and bilingual letter. Observed west-to-east column order, north-to-south rows, readable original material, answer space and footer links."
+  },
+  "operational": {
+    "renderDeployId": "dep-dc99ulivcj2c73csmq9g",
+    "newsCycleAtCheck": "2026-12-04T11:11:58.446Z",
+    "editorialBilledUsd": 10.075326,
+    "unsettledEditorialReserveUsd": 0.381166,
+    "editorialProviderRequestDelta": 0,
+    "meteredRequestsForThisManuallyWrittenBatch": 0,
+    "currentUtcDayLedger": {
+      "utcDate": "2026-12-04",
+      "billed": 7.745735,
+      "unsettledReserve": 0.251914,
+      "availableAfterReservations": 0.002351,
+      "resetsAt": "2026-12-05T00:00:00.000Z"
+    },
+    "ceilingsUsd": {
+      "campaign": 35,
+      "daily": 8
+    },
+    "automationId": "Automation_e58f29f628588191a7618304ed85e1d5",
+    "continuation": "active"
+  }
+}

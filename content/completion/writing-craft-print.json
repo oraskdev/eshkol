@@ -1,0 +1,87 @@
+{
+  "checkedAt": "2026-12-04T11:17:33.528Z",
+  "scope": "Authenticated downloads on the isolated production build and synthetic local PostgreSQL. Public canonicals verified separately.",
+  "rows": [
+    {
+      "url": "https://kitaalef.com/worksheets/story-choice-train-platform",
+      "bytes": 99682,
+      "sha256": "2bd5a919acd94f9116cac520336180453fa7a40b5ec3a752133245ee2d24ee29",
+      "pages": 2,
+      "verifiedQrFooters": 2,
+      "reference": "https://ies.ed.gov/ncee/wwc/PracticeGuide/17",
+      "cacheControl": "private, no-store"
+    },
+    {
+      "url": "https://kitaalef.com/worksheets/missing-sound-story-clue",
+      "bytes": 100865,
+      "sha256": "0f2c0d5f7dbc44d32bbe0eeca0f872751e49302c2e67371f3afa65968d2a7c92",
+      "pages": 2,
+      "verifiedQrFooters": 2,
+      "reference": "https://ies.ed.gov/ncee/wwc/PracticeGuide/17",
+      "cacheControl": "private, no-store"
+    },
+    {
+      "url": "https://kitaalef.com/worksheets/two-narrators-one-scratch",
+      "bytes": 100394,
+      "sha256": "a20077e0a3034c52c297c34babedfb93c36fa96b4c3b68bd3ef75d062a26be8d",
+      "pages": 2,
+      "verifiedQrFooters": 2,
+      "reference": "https://ies.ed.gov/ncee/wwc/PracticeGuide/17",
+      "cacheControl": "private, no-store"
+    },
+    {
+      "url": "https://kitaalef.com/worksheets/summary-rainy-route",
+      "bytes": 100876,
+      "sha256": "001662f17d8326b1679259f903d141798b8d3c49c66a83c459abac1c4d54bfb0",
+      "pages": 2,
+      "verifiedQrFooters": 2,
+      "reference": "https://owl.purdue.edu/owl/research_and_citation/using_research/quoting_paraphrasing_and_summarizing/index.html",
+      "cacheControl": "private, no-store"
+    },
+    {
+      "url": "https://kitaalef.com/worksheets/summary-shelf-two-versions",
+      "bytes": 100823,
+      "sha256": "746f7b6c20806415ab0e82119313b6d9d1a987a12aac5dd3acf950aeab661bbf",
+      "pages": 2,
+      "verifiedQrFooters": 2,
+      "reference": "https://owl.purdue.edu/owl/research_and_citation/using_research/quoting_paraphrasing_and_summarizing/index.html",
+      "cacheControl": "private, no-store"
+    },
+    {
+      "url": "https://kitaalef.com/worksheets/summary-shared-and-specific",
+      "bytes": 100690,
+      "sha256": "e1fd1b3259883dc14e718c2487d208aac5d554c95557806317d75f46eed5a39a",
+      "pages": 2,
+      "verifiedQrFooters": 2,
+      "reference": "https://owl.purdue.edu/owl/research_and_citation/using_research/quoting_paraphrasing_and_summarizing/index.html",
+      "cacheControl": "private, no-store"
+    },
+    {
+      "url": "https://kitaalef.com/worksheets/claim-boardgame-turn",
+      "bytes": 99756,
+      "sha256": "0ec48e9d035cffbb0e9422b27b534f9b711a716496663f6e6bd9992ef7460c5c",
+      "pages": 2,
+      "verifiedQrFooters": 2,
+      "reference": "https://owl.purdue.edu/owl/general_writing/academic_writing/essay_writing/argumentative_essays.html",
+      "cacheControl": "private, no-store"
+    },
+    {
+      "url": "https://kitaalef.com/worksheets/argument-about-noisy-rehearsal",
+      "bytes": 99326,
+      "sha256": "ae3ad85783d020eab7ed37c6743d7537fc29f113e890d9db73e144fb8ad5b8c9",
+      "pages": 2,
+      "verifiedQrFooters": 2,
+      "reference": "https://owl.purdue.edu/owl/general_writing/academic_writing/essay_writing/argumentative_essays.html",
+      "cacheControl": "private, no-store"
+    },
+    {
+      "url": "https://kitaalef.com/worksheets/argument-evidence-three-ballots",
+      "bytes": 102381,
+      "sha256": "9b940020263be74fb64ded6edac02bd1eda922c1ff4a2d0840e6b5a40a496f55",
+      "pages": 2,
+      "verifiedQrFooters": 2,
+      "reference": "https://owl.purdue.edu/owl/general_writing/academic_writing/essay_writing/argumentative_essays.html",
+      "cacheControl": "private, no-store"
+    }
+  ]
+}
