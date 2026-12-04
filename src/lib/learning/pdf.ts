@@ -46,8 +46,8 @@ export async function worksheetPDF(
           ? "/" + article.channel + "/" + article.slug
           : "/learn/" + r.slug)),
     {
-      width: 144,
-      margin: 2,
+      scale: 8,
+      margin: 4,
     },
   );
   const font = path.join(process.cwd(), "assets/learning/DejaVuSans.ttf");
@@ -142,7 +142,7 @@ export async function worksheetPDF(
           { lineBreak: false, link: literary.licenseUrl },
         );
     }
-    pdf.image(qr, 48, 724, { width: 64 });
+    pdf.image(qr, 46, 721, { width: 72 });
     pdf.fontSize(11).text("kitaalef.com", 122, 753, { lineBreak: false });
   }
   if (studio) {

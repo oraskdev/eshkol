@@ -230,3 +230,34 @@ it("replays closures and room assignments against finite graphs", () => {
   check("matching-reroute-chain", [3, "ג", 2]);
   check("matching-maximum-or-stuck", ["לא", 1, maximum([[1, 2], [2]]) - 1]);
 });
+
+it("checks each invitation against its time expression and calendar clues", () => {
+  const preposition = (type: "clock" | "day" | "month") =>
+    ({ clock: "at", day: "on", month: "in" })[type];
+  expect(answers("club-poster-time-slots")).toEqual([
+    preposition("month"), preposition("day"), preposition("clock"),
+  ]);
+  const extraneous = "on next Monday".replace("next Monday", "").trim();
+  expect(answers("calendar-editor-crossout")).toEqual([
+    extraneous, preposition("day"), preposition("clock"),
+  ]);
+  const slips = ["Rehearsals begin in October.", "Bring the drum on Sunday.", "Ring the bell at seven."];
+  const card = (word: string) => "ABC"[slips.findIndex(slip => slip.includes(word))];
+  expect(answers("timetable-anonymous-slip")).toEqual([
+    card("seven"), card("October"), card("drum"),
+  ]);
+});
+
+it("matches the bilingual interview tasks to completed events and ongoing experience", () => {
+  const interview = ["Have you ever drawn a poster?", "When did you draw the blue poster?", "Did you draw it at school?"];
+  const exhibit = ["We have shown six films so far.", "We showed six films last year.", "When did you show the first film?"];
+  const card = (deck: string[], cue: string) => "ABC"[deck.findIndex(statement => statement.includes(cue))];
+  expect(answers("interview-experience-switch")).toEqual([
+    card(interview, "ever"), card(interview, "When"), "paint",
+  ]);
+  const reportingVerb = { thirdPersonSingularAuxiliary: "has", pastOfRecord: "recorded", infinitiveOfMade: "make" };
+  expect(answers("newsroom-timeline-verbs")).toEqual(Object.values(reportingVerb));
+  expect(answers("unfinished-exhibition-log")).toEqual([
+    card(exhibit, "so far"), card(exhibit, "last year"), card(exhibit, "When"),
+  ]);
+});

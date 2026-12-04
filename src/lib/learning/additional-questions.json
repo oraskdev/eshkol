@@ -558,5 +558,19 @@
     "1",
     "אין שיבוץ מלא",
     "משאירים את התחנה היחידה המתאימה לא, ומשתמשים באפשרות הנוספת של ב."
+  ],
+  "english-time-invitations": [
+    "השלימו רק את המילה החסרה בהזמנה: Meet us ___ Thursday morning.",
+    "on",
+    "in",
+    "at",
+    "זהו בוקר של יום מסוים. בביטוי מסוג זה משתמשים ב־on גם כאשר מופיעה המילה morning."
+  ],
+  "english-experience-finished-time": [
+    "המראיין כבר יודע שהאורח בנה במה אתמול. איזו שאלה מבקשת פרט על אותו אירוע?",
+    "Where did you build it?",
+    "Have you ever built one?",
+    "Have you built it yesterday?",
+    "האירוע ממוקם בעבר שהסתיים. בשאלת הפרט משתמשים ב־did ואחריו build."
   ]
 }

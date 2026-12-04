@@ -221,5 +221,35 @@
     "url": "https://networkx.org/documentation/stable/reference/algorithms/generated/networkx.algorithms.bipartite.matching.maximum_matching.html",
     "checkedAt": "2026-12-04",
     "sourceSha256": "98588c375fb974761f6bc1495e02acd2e56fccfe374e0b1260c0b7a28fe295f5"
+  },
+  {
+    "lesson": "english-time-invitations",
+    "sheets": [
+      "club-poster-time-slots",
+      "calendar-editor-crossout",
+      "timetable-anonymous-slip"
+    ],
+    "issuer": "המועצה הבריטית",
+    "title": "מילות יחס לזמן באנגלית",
+    "scope": "מדריך ל־at, in ו־on. ההזמנות וכרטיסי היומן בדפים נכתבו לתרגול.",
+    "printLabel": "British Council: prepositions of time",
+    "url": "https://learnenglish.britishcouncil.org/free-resources/grammar/a1-a2-grammar/prepositions-of-time-at-in-on",
+    "checkedAt": "2026-12-04",
+    "sourceSha256": "ee711a21d82651237a1125297a7a5c3efd09f6d35f1a0878a90e9db070ce9e9d"
+  },
+  {
+    "lesson": "english-experience-finished-time",
+    "sheets": [
+      "interview-experience-switch",
+      "newsroom-timeline-verbs",
+      "unfinished-exhibition-log"
+    ],
+    "issuer": "המועצה הבריטית",
+    "title": "Present perfect לעומת מועד עבר מוגדר",
+    "scope": "המדריך מתאר ניסיון עד עכשיו ואת ההבחנה מעבר פשוט. הראיונות והתערוכה בדפים הם מצבים מדומים.",
+    "printLabel": "British Council: present perfect",
+    "url": "https://learnenglish.britishcouncil.org/free-resources/grammar/b1-b2/present-perfect",
+    "checkedAt": "2026-12-04",
+    "sourceSha256": "4faacabb2cf8bd1c99c34f6218df34be69fed32565595a0f54fb2f18d3479e34"
   }
 ]
