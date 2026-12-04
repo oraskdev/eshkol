@@ -1,27 +1,21 @@
 {
-  "asOf": "2026-12-04T05:54:38.397162+00:00",
-  "release": "8e0172c584755414b085bad55b11710b069f03f1",
+  "asOf": "2026-12-04T08:22:54.213950+00:00",
+  "release": "0aa9668d12d1fd9c50bc8ef8675d21edfaff754b",
   "pullRequests": [
-    48,
-    49
+    51
   ],
-  "batch": {
-    "lessons": 12,
-    "standaloneWorksheets": 36,
-    "canonicals": "curriculum-49-live.json",
-    "verifiedAnswers": 108,
-    "printEvidence": "curriculum-49-print.json"
-  },
+  "batchReceipt": "language-music-live.json",
+  "sourceReview": "language-music-editorial.json",
   "counts": {
     "guides": 500,
-    "lessons": 396,
-    "worksheets": 678,
-    "games": 31,
+    "lessons": 401,
+    "worksheets": 698,
     "toolsAndGames": 101,
+    "games": 31,
     "calendarPages": 100,
     "institutions": 56,
-    "healthyNewsSources": 113,
-    "publicPagesExcludingNews": 1794,
+    "healthyNewsSources": 114,
+    "publicPagesExcludingNews": 1819,
     "reviewedIntents": 824,
     "reviewedPhrases": 4739
   },
@@ -40,458 +34,39 @@
   },
   "remaining": {
     "guides": 0,
-    "lessons": 104,
-    "worksheets": 322,
+    "lessons": 99,
+    "worksheets": 302,
     "toolsAndGames": 0,
     "games": 0,
     "calendarPages": 0,
     "institutions": 0,
     "healthyNewsSources": 0,
-    "publicPagesExcludingNews": 406,
+    "publicPagesExcludingNews": 381,
     "reviewedIntents": 0,
     "reviewedPhrases": 0
   },
-  "tests": {
-    "vitestPassed": 248,
+  "checks": {
     "build": "passed",
-    "typecheck": "passed",
-    "anonymousAndAuthenticatedBrowserFlows": [
+    "tsc": "passed",
+    "unitTests": 253,
+    "unitFiles": 16,
+    "allAnswerKeys": 60,
+    "authenticatedPrintIntegration": {
+      "worksheetPDFs": 20,
+      "studioPDFs": 6,
+      "verifiedPageFootersAndQRs": 52,
+      "crossAccountAndUnsignedRequests": "403"
+    },
+    "browserRegression": [
       "Desktop, public SEO, all action guards, PDFs and classroom isolation passed.",
       "Mobile email login, Google success and cancellation with selected rating, scroll, URL and consented conversion passed.",
       "Standalone app window: anonymous browsing, dismissal, email resume, print continuation, session, service worker and offline fallback passed."
     ],
-    "productionViewports": [
-      {
-        "width": 320,
-        "scrollWidth": 320,
-        "titleLines": 2,
-        "hero": {
-          "left": 12,
-          "right": 308,
-          "width": 296
-        },
-        "controls": [
-          {
-            "left": 25,
-            "right": 295,
-            "width": 270
-          },
-          {
-            "left": 114.71875,
-            "right": 257,
-            "width": 142.28125
-          },
-          {
-            "left": 31,
-            "right": 107.71875,
-            "width": 76.71875
-          }
-        ],
-        "iconsLoaded": true
-      },
-      {
-        "width": 360,
-        "scrollWidth": 360,
-        "titleLines": 2,
-        "hero": {
-          "left": 12,
-          "right": 348,
-          "width": 336
-        },
-        "controls": [
-          {
-            "left": 30.015625,
-            "right": 330,
-            "width": 299.984375
-          },
-          {
-            "left": 119.734375,
-            "right": 292,
-            "width": 172.265625
-          },
-          {
-            "left": 36.015625,
-            "right": 112.734375,
-            "width": 76.71875
-          }
-        ],
-        "iconsLoaded": true
-      },
-      {
-        "width": 375,
-        "scrollWidth": 375,
-        "titleLines": 2,
-        "hero": {
-          "left": 12,
-          "right": 363,
-          "width": 351
-        },
-        "controls": [
-          {
-            "left": 30,
-            "right": 345,
-            "width": 315
-          },
-          {
-            "left": 119.71875,
-            "right": 307,
-            "width": 187.28125
-          },
-          {
-            "left": 36,
-            "right": 112.71875,
-            "width": 76.71875
-          }
-        ],
-        "iconsLoaded": true
-      },
-      {
-        "width": 390,
-        "scrollWidth": 390,
-        "titleLines": 2,
-        "hero": {
-          "left": 12,
-          "right": 378,
-          "width": 366
-        },
-        "controls": [
-          {
-            "left": 30,
-            "right": 360,
-            "width": 330
-          },
-          {
-            "left": 119.71875,
-            "right": 322,
-            "width": 202.28125
-          },
-          {
-            "left": 36,
-            "right": 112.71875,
-            "width": 76.71875
-          }
-        ],
-        "iconsLoaded": true
-      },
-      {
-        "width": 412,
-        "scrollWidth": 412,
-        "titleLines": 2,
-        "hero": {
-          "left": 12,
-          "right": 400,
-          "width": 388
-        },
-        "controls": [
-          {
-            "left": 30,
-            "right": 382,
-            "width": 352
-          },
-          {
-            "left": 119.71875,
-            "right": 344,
-            "width": 224.28125
-          },
-          {
-            "left": 36,
-            "right": 112.71875,
-            "width": 76.71875
-          }
-        ],
-        "iconsLoaded": true
-      },
-      {
-        "width": 660,
-        "scrollWidth": 660,
-        "titleLines": 2,
-        "hero": {
-          "left": 12,
-          "right": 648,
-          "width": 636
-        },
-        "controls": [
-          {
-            "left": 30,
-            "right": 630,
-            "width": 600
-          },
-          {
-            "left": 119.71875,
-            "right": 592,
-            "width": 472.28125
-          },
-          {
-            "left": 36,
-            "right": 112.71875,
-            "width": 76.71875
-          }
-        ],
-        "iconsLoaded": true
-      },
-      {
-        "width": 768,
-        "scrollWidth": 768,
-        "titleLines": 2,
-        "hero": {
-          "left": 16,
-          "right": 752,
-          "width": 736
-        },
-        "controls": [
-          {
-            "left": 395.515625,
-            "right": 717.453125,
-            "width": 321.9375
-          },
-          {
-            "left": 485.234375,
-            "right": 674.453125,
-            "width": 189.21875
-          },
-          {
-            "left": 401.515625,
-            "right": 478.234375,
-            "width": 76.71875
-          }
-        ],
-        "iconsLoaded": true
-      },
-      {
-        "width": 1024,
-        "scrollWidth": 1024,
-        "titleLines": 2,
-        "hero": {
-          "left": 24,
-          "right": 1000,
-          "width": 976
-        },
-        "controls": [
-          {
-            "left": 527.359375,
-            "right": 953.921875,
-            "width": 426.5625
-          },
-          {
-            "left": 617.078125,
-            "right": 910.921875,
-            "width": 293.84375
-          },
-          {
-            "left": 533.359375,
-            "right": 610.078125,
-            "width": 76.71875
-          }
-        ],
-        "iconsLoaded": true
-      },
-      {
-        "width": 1440,
-        "scrollWidth": 1440,
-        "titleLines": 2,
-        "hero": {
-          "left": 120,
-          "right": 1320,
-          "width": 1200
-        },
-        "controls": [
-          {
-            "left": 741.59375,
-            "right": 1255.203125,
-            "width": 513.609375
-          },
-          {
-            "left": 831.3125,
-            "right": 1212.203125,
-            "width": 380.890625
-          },
-          {
-            "left": 747.59375,
-            "right": 824.3125,
-            "width": 76.71875
-          }
-        ],
-        "iconsLoaded": true
-      }
-    ],
-    "printPreflight": {
-      "worksheetPDFs": 36,
-      "studioPDFs": 6,
-      "verifiedPageFootersAndQRs": 84,
-      "crossAccountAndUnsignedRequests": "403"
-    },
-    "physicalMobileDevices": "unverified",
-    "installedPwa": {
-      "release": "8e0172c584755414b085bad55b11710b069f03f1",
-      "manifestId": "https://kitaalef.com/",
-      "registration": {
-        "badgeCount": 0,
-        "fileHandlers": []
-      },
-      "pages": [
-        {
-          "name": "installed-pwa-navigation",
-          "url": "https://kitaalef.com/worksheets",
-          "width": 500,
-          "standalone": true
-        },
-        {
-          "name": "installed-pwa-worksheet",
-          "url": "https://kitaalef.com/worksheets/arabic-packing-list",
-          "width": 500,
-          "standalone": true
-        },
-        {
-          "name": "installed-pwa-registration",
-          "url": "https://kitaalef.com/worksheets/arabic-packing-list",
-          "width": 500,
-          "standalone": true
-        }
-      ]
-    },
-    "productionScreenshots": [
-      {
-        "file": "home-390.png",
-        "url": "https://kitaalef.com/",
-        "title": "KitaAlef – כל ישראל לומדת | ספריית למידה בעברית",
-        "capturedAt": "2026-12-04T05:52:27.233Z"
-      },
-      {
-        "file": "kindergarten-390.png",
-        "url": "https://kitaalef.com/kindergarten",
-        "title": "מרכז הגן | KitaAlef",
-        "capturedAt": "2026-12-04T05:52:28.113Z"
-      },
-      {
-        "file": "teachers-390.png",
-        "url": "https://kitaalef.com/teachers",
-        "title": "חדר המורים | KitaAlef",
-        "capturedAt": "2026-12-04T05:52:29.211Z"
-      },
-      {
-        "file": "students-390.png",
-        "url": "https://kitaalef.com/students",
-        "title": "מרכז הסטודנטים | KitaAlef",
-        "capturedAt": "2026-12-04T05:52:29.984Z"
-      },
-      {
-        "file": "worksheet-390.png",
-        "url": "https://kitaalef.com/worksheets/hanging-sculpture",
-        "title": "תכנון פסל תלוי עם שתי זרועות · דף עבודה | KitaAlef",
-        "capturedAt": "2026-12-04T05:52:30.643Z"
-      },
-      {
-        "file": "registration-390.png",
-        "url": "https://kitaalef.com/worksheets/hanging-sculpture",
-        "title": "תכנון פסל תלוי עם שתי זרועות · דף עבודה | KitaAlef",
-        "capturedAt": "2026-12-04T05:52:31.497Z"
-      },
-      {
-        "file": "magazine-390.png",
-        "url": "https://kitaalef.com/magazine/choose-the-denominator",
-        "title": "לפני שמאמינים לאחוז: סדנת קריאת סקר בכיתה | KitaAlef",
-        "capturedAt": "2026-12-04T05:52:32.502Z"
-      },
-      {
-        "file": "news-390.png",
-        "url": "https://kitaalef.com/news/library-of-congress-primary-source-module",
-        "title": "למורים שמחפשים תעודה היסטורית: יחידה חדשה של ספריית הקונגרס | KitaAlef",
-        "capturedAt": "2026-12-04T05:52:32.939Z"
-      },
-      {
-        "file": "calendar-390.png",
-        "url": "https://kitaalef.com/calendars/tau-5787",
-        "title": "שנת הלימודים באוניברסיטת תל אביב · תשפ״ז | KitaAlef",
-        "capturedAt": "2026-12-04T05:52:33.490Z"
-      },
-      {
-        "file": "home-1440.png",
-        "url": "https://kitaalef.com/",
-        "title": "KitaAlef – כל ישראל לומדת | ספריית למידה בעברית",
-        "capturedAt": "2026-12-04T05:52:35.218Z"
-      },
-      {
-        "file": "kindergarten-1440.png",
-        "url": "https://kitaalef.com/kindergarten",
-        "title": "מרכז הגן | KitaAlef",
-        "capturedAt": "2026-12-04T05:52:36.110Z"
-      },
-      {
-        "file": "teachers-1440.png",
-        "url": "https://kitaalef.com/teachers",
-        "title": "חדר המורים | KitaAlef",
-        "capturedAt": "2026-12-04T05:52:37.105Z"
-      },
-      {
-        "file": "students-1440.png",
-        "url": "https://kitaalef.com/students",
-        "title": "מרכז הסטודנטים | KitaAlef",
-        "capturedAt": "2026-12-04T05:52:37.988Z"
-      },
-      {
-        "file": "worksheet-1440.png",
-        "url": "https://kitaalef.com/worksheets/hanging-sculpture",
-        "title": "תכנון פסל תלוי עם שתי זרועות · דף עבודה | KitaAlef",
-        "capturedAt": "2026-12-04T05:52:38.515Z"
-      },
-      {
-        "file": "registration-1440.png",
-        "url": "https://kitaalef.com/worksheets/hanging-sculpture",
-        "title": "תכנון פסל תלוי עם שתי זרועות · דף עבודה | KitaAlef",
-        "capturedAt": "2026-12-04T05:52:38.915Z"
-      },
-      {
-        "file": "magazine-1440.png",
-        "url": "https://kitaalef.com/magazine/choose-the-denominator",
-        "title": "לפני שמאמינים לאחוז: סדנת קריאת סקר בכיתה | KitaAlef",
-        "capturedAt": "2026-12-04T05:52:40.014Z"
-      },
-      {
-        "file": "news-1440.png",
-        "url": "https://kitaalef.com/news/library-of-congress-primary-source-module",
-        "title": "למורים שמחפשים תעודה היסטורית: יחידה חדשה של ספריית הקונגרס | KitaAlef",
-        "capturedAt": "2026-12-04T05:52:40.747Z"
-      },
-      {
-        "file": "calendar-1440.png",
-        "url": "https://kitaalef.com/calendars/tau-5787",
-        "title": "שנת הלימודים באוניברסיטת תל אביב · תשפ״ז | KitaAlef",
-        "capturedAt": "2026-12-04T05:52:41.232Z"
-      },
-      {
-        "file": "installed-pwa-navigation-500.png",
-        "url": "https://kitaalef.com/worksheets",
-        "title": "דפי עבודה להדפסה | KitaAlef",
-        "capturedAt": "2026-12-04T05:52:45.455Z"
-      },
-      {
-        "file": "installed-pwa-worksheet-500.png",
-        "url": "https://kitaalef.com/worksheets/arabic-packing-list",
-        "title": "מה נמצא בתוך מה? קוראים פתק אריזה בערבית · דף עבודה | KitaAlef",
-        "capturedAt": "2026-12-04T05:52:45.740Z"
-      },
-      {
-        "file": "installed-pwa-registration-500.png",
-        "url": "https://kitaalef.com/worksheets/arabic-packing-list",
-        "title": "מה נמצא בתוך מה? קוראים פתק אריזה בערבית · דף עבודה | KitaAlef",
-        "capturedAt": "2026-12-04T05:52:47.003Z"
-      }
-    ],
-    "logo": {
-      "sha256": "16293f0bad110f15a1208988a72fff7d981c94956ea1e0463e57d9cf7aa83223",
-      "alphaRange": [
-        0,
-        255
-      ],
-      "sourceSha256": "b583e33e34c53ce53f034a64a9a7e61c24ebdd32ec3b198ede55dd50682d99c8"
-    }
-  },
-  "sitemaps": {
-    "index": "https://kitaalef.com/sitemap.xml",
-    "categories": {
+    "xmlSchemaDocuments": 15,
+    "sitemapCategoryCounts": {
       "https://kitaalef.com/sitemaps/site.xml": 23,
-      "https://kitaalef.com/sitemaps/learning.xml": 397,
-      "https://kitaalef.com/sitemaps/worksheets.xml": 679,
+      "https://kitaalef.com/sitemaps/learning.xml": 402,
+      "https://kitaalef.com/sitemaps/worksheets.xml": 699,
       "https://kitaalef.com/sitemaps/kindergarten.xml": 1,
       "https://kitaalef.com/sitemaps/teachers.xml": 7,
       "https://kitaalef.com/sitemaps/parents.xml": 1,
@@ -504,51 +79,29 @@
       "https://kitaalef.com/sitemaps/news.xml": 2,
       "https://kitaalef.com/sitemaps/recent-news.xml": 2
     },
-    "distinctCanonicals": 1819,
-    "entries": 1821,
-    "repeated": {
-      "/news/library-of-congress-primary-source-module": [
-        "/sitemaps/news.xml",
-        "/sitemaps/recent-news.xml"
-      ],
-      "/news/skywatch-2026-12-13": [
-        "/sitemaps/news.xml",
-        "/sitemaps/recent-news.xml"
-      ]
-    },
-    "schemaDocumentsValidated": 15,
-    "unreachable": [],
-    "duplicateTitles": [],
-    "duplicateDescriptions": [],
-    "duplicateBodies": [],
-    "similarText": [],
-    "indexingStatus": "Google and Bing account-level data unavailable."
+    "allPublicCanonicalsFetched": 1844,
+    "printVisualSample": "The first printed PPM postcard page was rasterized and inspected for legible RGB triples, task separation, illustration-free answer space, source footer and QR."
   },
-  "operations": {
-    "settledEditorialUsd": 10.075326,
-    "reservedEditorialUsd": 0.381166,
-    "today": {
+  "operational": {
+    "renderDeployId": "dep-dc97en6tlv9c738a4nug",
+    "newsCycleAtCheck": "2026-12-04T08:20:37.866Z",
+    "editorialBilledUsd": 10.075326,
+    "unsettledEditorialReserveUsd": 0.381166,
+    "editorialProviderRequestDelta": 0,
+    "meteredRequestsForThisManuallyWrittenBatch": 0,
+    "currentUtcDayLedger": {
       "utcDate": "2026-12-04",
       "billed": 7.745735,
       "unsettledReserve": 0.251914,
       "availableAfterReservations": 0.002351,
       "resetsAt": "2026-12-05T00:00:00.000Z"
     },
-    "ceilings": {
+    "ceilingsUsd": {
       "campaign": 35,
       "daily": 8
     },
-    "lastNewsWorkerCycle": "2026-12-04T05:51:52.260Z",
-    "scheduledEditor": {
-      "enabled": true,
-      "timezone": "Asia/Jerusalem",
-      "times": [
-        "04:10",
-        "10:10",
-        "16:10",
-        "22:10"
-      ]
-    },
-    "hostingAndImageInvoice": "unavailable"
-  }
+    "automationId": "Automation_e58f29f628588191a7618304ed85e1d5",
+    "continuation": "enabled"
+  },
+  "previousVisualAcceptance": "learning-home-release.json"
 }
