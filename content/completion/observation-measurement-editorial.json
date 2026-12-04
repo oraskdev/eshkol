@@ -300,7 +300,16 @@
     {
       "detail": "https://kitaalef.com/calendars/huji-5787",
       "source": "https://academic-secretary.huji.ac.il/sites/default/files/acs/files/calendar_2026-27-eng_updated_15.10.26_final.pdf",
-      "externalRecheck": "The fetch returned an HTML error page in place of the PDF. No institutional dates changed and this request is not counted as a successful source verification."
+      "externalRecheck": "The fetch returned an HTML error page in place of the PDF. No institutional dates changed and this request is not counted as a successful source verification.",
+      "secondaryAccessToPrimary": {
+        "method": "Opened the search service’s previously crawled PDF at the same Hebrew University official URL. This was not a new successful direct fetch.",
+        "documentTitle": "Academic Calendar 2026-2027",
+        "verifiedFactRows": [
+          "2026-10-11 through 2027-01-15, first semester",
+          "2026-12-04, Mount Scopus lessons asynchronous or via Zoom"
+        ],
+        "source": "https://academic-secretary.huji.ac.il/sites/default/files/acs/files/calendar_2026-27-eng_updated_15.10.26_final.pdf"
+      }
     }
   ],
   "magazineWork": {

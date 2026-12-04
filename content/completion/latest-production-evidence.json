@@ -1,21 +1,21 @@
 {
-  "asOf": "2026-12-04T11:36:36.309149+00:00",
-  "release": "1aa87902d8d5b11fb0dcc76370b5adcd5f166508",
+  "asOf": "2026-12-04T12:33:34.640449+00:00",
+  "release": "8b4c6f480b43ab2201f606f748329dd14e6d1696",
   "pullRequests": [
-    55
+    57
   ],
-  "batchReceipt": "preschool-hands-on-live.json",
-  "sourceReview": "preschool-hands-on-editorial.json",
+  "batchReceipt": "observation-measurement-live.json",
+  "sourceReview": "observation-measurement-editorial.json",
   "counts": {
     "guides": 500,
-    "lessons": 421,
-    "worksheets": 759,
+    "lessons": 426,
+    "worksheets": 779,
     "toolsAndGames": 101,
     "games": 31,
     "calendarPages": 100,
     "institutions": 56,
     "healthyNewsSources": 114,
-    "publicPagesExcludingNews": 1900,
+    "publicPagesExcludingNews": 1925,
     "reviewedIntents": 824,
     "reviewedPhrases": 4739
   },
@@ -34,27 +34,27 @@
   },
   "remaining": {
     "guides": 0,
-    "lessons": 79,
-    "worksheets": 241,
+    "lessons": 74,
+    "worksheets": 221,
     "toolsAndGames": 0,
     "games": 0,
     "calendarPages": 0,
     "institutions": 0,
     "healthyNewsSources": 0,
-    "publicPagesExcludingNews": 300,
+    "publicPagesExcludingNews": 275,
     "reviewedIntents": 0,
     "reviewedPhrases": 0
   },
   "checks": {
     "build": "passed",
     "tsc": "passed",
-    "unitTests": 269,
-    "unitFiles": 19,
-    "allAnswerKeys": 27,
+    "unitTests": 275,
+    "unitFiles": 20,
+    "allAnswerKeys": 60,
     "authenticatedPrintIntegration": {
-      "worksheetPDFs": 9,
+      "worksheetPDFs": 20,
       "studioPDFs": 6,
-      "verifiedPageFootersAndQRs": 30,
+      "verifiedPageFootersAndQRs": 52,
       "crossAccountAndUnsignedRequests": "403"
     },
     "browserRegression": [
@@ -65,8 +65,8 @@
     "xmlSchemaDocuments": 15,
     "sitemapCategoryCounts": {
       "https://kitaalef.com/sitemaps/site.xml": 23,
-      "https://kitaalef.com/sitemaps/learning.xml": 422,
-      "https://kitaalef.com/sitemaps/worksheets.xml": 760,
+      "https://kitaalef.com/sitemaps/learning.xml": 427,
+      "https://kitaalef.com/sitemaps/worksheets.xml": 780,
       "https://kitaalef.com/sitemaps/kindergarten.xml": 1,
       "https://kitaalef.com/sitemaps/teachers.xml": 7,
       "https://kitaalef.com/sitemaps/parents.xml": 1,
@@ -79,19 +79,19 @@
       "https://kitaalef.com/sitemaps/news.xml": 2,
       "https://kitaalef.com/sitemaps/recent-news.xml": 2
     },
-    "allPublicCanonicalsFetched": 1925,
-    "sitemapUniqueUrls": 1925,
+    "allPublicCanonicalsFetched": 1950,
+    "sitemapUniqueUrls": 1950,
     "siteCrawl": {
       "duplicateTitles": 0,
       "duplicateBodies": 0,
       "blocked": 0,
       "unreachableFromHome": 0
     },
-    "printVisualSample": "The first paper strip page was rasterized: the real grid visibly contains three and four inked units, offset from one another, separate answer space, readable adult prompts, source footer and QR."
+    "printVisualSample": "Two rasterized signed originals (train pieces and missing weather observation) were visually inspected. The grouping, missing-data key, question spacing and QR footers are legible."
   },
   "operational": {
-    "renderDeployId": "dep-dc9a8g60tbcc73dck9j0",
-    "newsCycleAtCheck": "2026-12-04T11:33:13.600Z",
+    "renderDeployId": "dep-dc9b3lm7bikc73f5af70",
+    "newsCycleAtCheck": "2026-12-04T12:30:25.398Z",
     "editorialBilledUsd": 10.075326,
     "unsettledEditorialReserveUsd": 0.381166,
     "editorialProviderRequestDelta": 0,
@@ -111,18 +111,54 @@
     "continuation": "active"
   },
   "previousVisualAcceptance": "learning-home-release.json",
-  "combinedEvidence": "dec04-three-batches-live.json",
-  "releasePullRequests": [
-    53,
-    54,
-    55
-  ],
+  "existingMagazineExpansion": {
+    "url": "https://kitaalef.com/magazine/read-two-calendars",
+    "version": "0324e152ce2ae8fb",
+    "status": 200,
+    "paragraphWords": 634,
+    "checkedAt": "2026-12-04T12:30:33.138247+00:00",
+    "newSections": [
+      "בלשי ראש החודש: תשובה יכולה להיות גם אפס",
+      "אותו ערב, שתי שורות ביומן",
+      "שני פתקים למפגש אחד"
+    ]
+  },
   "automaticContinuation": {
     "id": "Automation_e58f29f628588191a7618304ed85e1d5",
     "checkedStatus": "active",
     "timezone": "Asia/Jerusalem",
     "schedule": "FREQ=HOURLY;BYMINUTE=10;BYSECOND=0",
-    "nextRunAtVerification": "2026-12-04T14:10:00+02:00",
+    "nextRunAtVerification": "2026-12-04T15:10:00+02:00",
     "stopCondition": "Pause only after all mandatory targets pass independent live verification."
+  },
+  "screenshots": {
+    "screenshotCount": 21,
+    "installedPwa": [
+      {
+        "name": "installed-pwa-navigation",
+        "url": "https://kitaalef.com/worksheets",
+        "width": 500,
+        "standalone": true
+      },
+      {
+        "name": "installed-pwa-worksheet",
+        "url": "https://kitaalef.com/worksheets/arabic-packing-list",
+        "width": 500,
+        "standalone": true
+      },
+      {
+        "name": "installed-pwa-registration",
+        "url": "https://kitaalef.com/worksheets/arabic-packing-list",
+        "width": 500,
+        "standalone": true
+      }
+    ],
+    "exampleWorksheet": "/worksheets/weather-missing-observer",
+    "actualMagazine": "/magazine/read-two-calendars",
+    "viewports": [
+      390,
+      1440
+    ],
+    "fullScreenshots": "KitaAlef-observation-measurement.zip"
   }
 }

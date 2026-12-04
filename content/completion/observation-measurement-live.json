@@ -1,0 +1,424 @@
+{
+  "release": "8b4c6f480b43ab2201f606f748329dd14e6d1696",
+  "checkedAt": "2026-12-04T12:30:35.279684+00:00",
+  "publicUrls": [
+    {
+      "url": "https://kitaalef.com/learn/grade-one-repeat-a-length-unit",
+      "title": "מדידת אורך בכיתה א׳: כמה פעמים אותה יחידה נכנסת?",
+      "http": 200,
+      "selfCanonical": true,
+      "category": "learning",
+      "primary": "https://ies.ed.gov/ncee/WWC/Docs/PracticeGuide/early_math_pg_111313.pdf",
+      "unauthenticatedDownloadStatus": null
+    },
+    {
+      "url": "https://kitaalef.com/learn/grade-two-punctuation-message-desk",
+      "title": "סימני פיסוק לכיתה ב׳: האם מי שקיבל את הפתק צריך לענות?",
+      "http": 200,
+      "selfCanonical": true,
+      "category": "learning",
+      "primary": "https://hebrew-academy.org.il/topic/hahlatot/punctuation/",
+      "unauthenticatedDownloadStatus": null
+    },
+    {
+      "url": "https://kitaalef.com/learn/grade-two-weather-record-versus-forecast",
+      "title": "מזג האוויר בכיתה ב׳: מה ראינו ומה אנחנו מצפים לראות?",
+      "http": 200,
+      "selfCanonical": true,
+      "category": "learning",
+      "primary": "https://ims.gov.il/he/Forecasts",
+      "unauthenticatedDownloadStatus": null
+    },
+    {
+      "url": "https://kitaalef.com/learn/seed-diary-count-germination",
+      "title": "יומן נביטה: סופרים זרעים שנבטו בלי לספור את אותו נבט פעמיים",
+      "http": 200,
+      "selfCanonical": true,
+      "category": "learning",
+      "primary": "https://extension.umn.edu/garden-and-home/yard-and-garden/gardening-in-minnesota/starting-seeds-indoors",
+      "unauthenticatedDownloadStatus": null
+    },
+    {
+      "url": "https://kitaalef.com/learn/source-over-opacity-pixel",
+      "title": "שקיפות בפיקסל: מה רואים כשמניחים שכבה על רקע?",
+      "http": 200,
+      "selfCanonical": true,
+      "category": "learning",
+      "primary": "https://www.w3.org/TR/compositing-1/",
+      "unauthenticatedDownloadStatus": null
+    },
+    {
+      "url": "https://kitaalef.com/worksheets/unit-train-joints",
+      "title": "פסי נייר לרכבת: סופרים הנחות ולא סימני חיבור",
+      "http": 200,
+      "selfCanonical": true,
+      "category": "worksheets",
+      "primary": "https://ies.ed.gov/ncee/WWC/Docs/PracticeGuide/early_math_pg_111313.pdf",
+      "unauthenticatedDownloadStatus": 401
+    },
+    {
+      "url": "https://kitaalef.com/worksheets/unit-gap-and-overlap",
+      "title": "בלשי המדידה: מי השאיר רווח ומי כיסה מקום פעמיים?",
+      "http": 200,
+      "selfCanonical": true,
+      "category": "worksheets",
+      "primary": "https://ies.ed.gov/ncee/WWC/Docs/PracticeGuide/early_math_pg_111313.pdf",
+      "unauthenticatedDownloadStatus": 401
+    },
+    {
+      "url": "https://kitaalef.com/worksheets/unit-exchange-two-tickets",
+      "title": "שתי הזמנות לאותו סרט: איזו יחידה קיבל כל לקוח?",
+      "http": 200,
+      "selfCanonical": true,
+      "category": "worksheets",
+      "primary": "https://ies.ed.gov/ncee/WWC/Docs/PracticeGuide/early_math_pg_111313.pdf",
+      "unauthenticatedDownloadStatus": 401
+    },
+    {
+      "url": "https://kitaalef.com/worksheets/unit-last-piece-does-not-fit",
+      "title": "השארית בקצה הגשר: מתי אין מספיק מקום לכרטיס שלם?",
+      "http": 200,
+      "selfCanonical": true,
+      "category": "worksheets",
+      "primary": "https://ies.ed.gov/ncee/WWC/Docs/PracticeGuide/early_math_pg_111313.pdf",
+      "unauthenticatedDownloadStatus": 401
+    },
+    {
+      "url": "https://kitaalef.com/worksheets/punctuation-key-return",
+      "title": "שני פתקים על אותו מפתח: מי מחכה לתשובה?",
+      "http": 200,
+      "selfCanonical": true,
+      "category": "worksheets",
+      "primary": "https://hebrew-academy.org.il/topic/hahlatot/punctuation/",
+      "unauthenticatedDownloadStatus": 401
+    },
+    {
+      "url": "https://kitaalef.com/worksheets/punctuation-who-is-asking",
+      "title": "״איפה״ מופיע פעמיים: באיזה משפט שואלים?",
+      "http": 200,
+      "selfCanonical": true,
+      "category": "worksheets",
+      "primary": "https://hebrew-academy.org.il/topic/hahlatot/punctuation/",
+      "unauthenticatedDownloadStatus": 401
+    },
+    {
+      "url": "https://kitaalef.com/worksheets/punctuation-stage-call",
+      "title": "אותן מילים מאחורי הקלעים: לחישה, קריאה ובירור",
+      "http": 200,
+      "selfCanonical": true,
+      "category": "worksheets",
+      "primary": "https://hebrew-academy.org.il/topic/hahlatot/punctuation/",
+      "unauthenticatedDownloadStatus": 401
+    },
+    {
+      "url": "https://kitaalef.com/worksheets/punctuation-split-a-delivery-note",
+      "title": "פתק משלוח אחד ושני משפטים: מה ידוע ומה חסר?",
+      "http": 200,
+      "selfCanonical": true,
+      "category": "worksheets",
+      "primary": "https://hebrew-academy.org.il/topic/hahlatot/punctuation/",
+      "unauthenticatedDownloadStatus": 401
+    },
+    {
+      "url": "https://kitaalef.com/worksheets/weather-two-clocks",
+      "title": "שעון הכתיבה ושעון התחזית: מתי צריך לגשת לחלון?",
+      "http": 200,
+      "selfCanonical": true,
+      "category": "worksheets",
+      "primary": "https://ims.gov.il/he/Forecasts",
+      "unauthenticatedDownloadStatus": 401
+    },
+    {
+      "url": "https://kitaalef.com/worksheets/weather-place-on-card",
+      "title": "שני מגרשים באותה שעה: מדוע חשוב לכתוב מקום?",
+      "http": 200,
+      "selfCanonical": true,
+      "category": "worksheets",
+      "primary": "https://ims.gov.il/he/Forecasts",
+      "unauthenticatedDownloadStatus": 401
+    },
+    {
+      "url": "https://kitaalef.com/worksheets/weather-feeling-or-thermometer",
+      "title": "״היה לי קר״: מה נכנס לעמודת המדידה?",
+      "http": 200,
+      "selfCanonical": true,
+      "category": "worksheets",
+      "primary": "https://ims.gov.il/he/Forecasts",
+      "unauthenticatedDownloadStatus": 401
+    },
+    {
+      "url": "https://kitaalef.com/worksheets/weather-missing-observer",
+      "title": "המשבצת הריקה ביומן: האם ״לא נבדק״ פירושו ״לא ירד״?",
+      "http": 200,
+      "selfCanonical": true,
+      "category": "worksheets",
+      "primary": "https://ims.gov.il/he/Forecasts",
+      "unauthenticatedDownloadStatus": 401
+    },
+    {
+      "url": "https://kitaalef.com/worksheets/seed-diary-first-seen",
+      "title": "יומן מיקום: מסמנים את הפעם הראשונה שראינו שורשון",
+      "http": 200,
+      "selfCanonical": true,
+      "category": "worksheets",
+      "primary": "https://extension.umn.edu/garden-and-home/yard-and-garden/gardening-in-minnesota/starting-seeds-indoors",
+      "unauthenticatedDownloadStatus": 401
+    },
+    {
+      "url": "https://kitaalef.com/worksheets/seed-diary-gap-in-visits",
+      "title": "ביקור שהוחמץ: איזה תאריך מותר לרשום ביומן?",
+      "http": 200,
+      "selfCanonical": true,
+      "category": "worksheets",
+      "primary": "https://extension.umn.edu/garden-and-home/yard-and-garden/gardening-in-minnesota/starting-seeds-indoors",
+      "unauthenticatedDownloadStatus": 401
+    },
+    {
+      "url": "https://kitaalef.com/worksheets/seed-trays-share-of-start",
+      "title": "שני מגשים וארבעה נבטים: איזה חלק נבט?",
+      "http": 200,
+      "selfCanonical": true,
+      "category": "worksheets",
+      "primary": "https://extension.umn.edu/garden-and-home/yard-and-garden/gardening-in-minnesota/starting-seeds-indoors",
+      "unauthenticatedDownloadStatus": 401
+    },
+    {
+      "url": "https://kitaalef.com/worksheets/seed-one-test-two-conditions",
+      "title": "תוויות המגש התערבבו: מה אפשר להסיק מן ההשוואה?",
+      "http": 200,
+      "selfCanonical": true,
+      "category": "worksheets",
+      "primary": "https://extension.umn.edu/garden-and-home/yard-and-garden/gardening-in-minnesota/starting-seeds-indoors",
+      "unauthenticatedDownloadStatus": 401
+    },
+    {
+      "url": "https://kitaalef.com/worksheets/alpha-poster-readout",
+      "title": "פיקסל בכרזה: מפרידים בין ערך המקור לתרומתו",
+      "http": 200,
+      "selfCanonical": true,
+      "category": "worksheets",
+      "primary": "https://www.w3.org/TR/compositing-1/",
+      "unauthenticatedDownloadStatus": 401
+    },
+    {
+      "url": "https://kitaalef.com/worksheets/alpha-reverse-overlay-order",
+      "title": "שני שקפים ושני סדרים: מה משתנה בצבע הפיקסל?",
+      "http": 200,
+      "selfCanonical": true,
+      "category": "worksheets",
+      "primary": "https://www.w3.org/TR/compositing-1/",
+      "unauthenticatedDownloadStatus": 401
+    },
+    {
+      "url": "https://kitaalef.com/worksheets/alpha-coverage-not-a-sum",
+      "title": "שטח שנותר גלוי: אטימות של שתי שכבות חלקיות",
+      "http": 200,
+      "selfCanonical": true,
+      "category": "worksheets",
+      "primary": "https://www.w3.org/TR/compositing-1/",
+      "unauthenticatedDownloadStatus": 401
+    },
+    {
+      "url": "https://kitaalef.com/worksheets/alpha-premultiplied-input-ticket",
+      "title": "כרטיס קלט מעורבב מראש: מאתרים כפל כפול",
+      "http": 200,
+      "selfCanonical": true,
+      "category": "worksheets",
+      "primary": "https://www.w3.org/TR/compositing-1/",
+      "unauthenticatedDownloadStatus": 401
+    }
+  ],
+  "releaseSwitchPollFailures": {
+    "502": 6
+  },
+  "baselineAcceptance": {
+    "guides": 500,
+    "lessons": 421,
+    "worksheets": 759,
+    "games": 31,
+    "toolsAndGames": 101,
+    "calendarPages": 100,
+    "institutions": 56,
+    "healthyNewsSources": 114,
+    "publicPagesExcludingNews": 1900,
+    "reviewedIntents": 824,
+    "reviewedPhrases": 4739
+  },
+  "observedAcceptance": {
+    "guides": 500,
+    "lessons": 426,
+    "worksheets": 779,
+    "toolsAndGames": 101,
+    "games": 31,
+    "calendarPages": 100,
+    "institutions": 56,
+    "healthyNewsSources": 114,
+    "publicPagesExcludingNews": 1925,
+    "reviewedIntents": 824,
+    "reviewedPhrases": 4739
+  },
+  "submissionIndex": "https://kitaalef.com/sitemap.xml",
+  "sourceAndPdfReceipts": [
+    "observation-measurement-editorial.json",
+    "observation-measurement-print.json"
+  ],
+  "verifiedAt": "2026-12-04T12:33:34.640449+00:00",
+  "remaining": {
+    "guides": 0,
+    "lessons": 74,
+    "worksheets": 221,
+    "toolsAndGames": 0,
+    "games": 0,
+    "calendarPages": 0,
+    "institutions": 0,
+    "healthyNewsSources": 0,
+    "publicPagesExcludingNews": 275,
+    "reviewedIntents": 0,
+    "reviewedPhrases": 0
+  },
+  "targets": {
+    "guides": 500,
+    "lessons": 500,
+    "worksheets": 1000,
+    "toolsAndGames": 100,
+    "games": 30,
+    "calendarPages": 100,
+    "institutions": 40,
+    "healthyNewsSources": 100,
+    "publicPagesExcludingNews": 2200,
+    "reviewedIntents": 824,
+    "reviewedPhrases": 4739
+  },
+  "checks": {
+    "build": "passed",
+    "tsc": "passed",
+    "unitTests": 275,
+    "unitFiles": 20,
+    "allAnswerKeys": 60,
+    "authenticatedPrintIntegration": {
+      "worksheetPDFs": 20,
+      "studioPDFs": 6,
+      "verifiedPageFootersAndQRs": 52,
+      "crossAccountAndUnsignedRequests": "403"
+    },
+    "browserRegression": [
+      "Desktop, public SEO, all action guards, PDFs and classroom isolation passed.",
+      "Mobile email login, Google success and cancellation with selected rating, scroll, URL and consented conversion passed.",
+      "Standalone app window: anonymous browsing, dismissal, email resume, print continuation, session, service worker and offline fallback passed."
+    ],
+    "xmlSchemaDocuments": 15,
+    "sitemapCategoryCounts": {
+      "https://kitaalef.com/sitemaps/site.xml": 23,
+      "https://kitaalef.com/sitemaps/learning.xml": 427,
+      "https://kitaalef.com/sitemaps/worksheets.xml": 780,
+      "https://kitaalef.com/sitemaps/kindergarten.xml": 1,
+      "https://kitaalef.com/sitemaps/teachers.xml": 7,
+      "https://kitaalef.com/sitemaps/parents.xml": 1,
+      "https://kitaalef.com/sitemaps/students.xml": 1,
+      "https://kitaalef.com/sitemaps/exams.xml": 2,
+      "https://kitaalef.com/sitemaps/games.xml": 32,
+      "https://kitaalef.com/sitemaps/tools.xml": 72,
+      "https://kitaalef.com/sitemaps/calendar.xml": 101,
+      "https://kitaalef.com/sitemaps/magazine.xml": 501,
+      "https://kitaalef.com/sitemaps/news.xml": 2,
+      "https://kitaalef.com/sitemaps/recent-news.xml": 2
+    },
+    "allPublicCanonicalsFetched": 1950,
+    "sitemapUniqueUrls": 1950,
+    "siteCrawl": {
+      "duplicateTitles": 0,
+      "duplicateBodies": 0,
+      "blocked": 0,
+      "unreachableFromHome": 0
+    },
+    "printVisualSample": "Two rasterized signed originals (train pieces and missing weather observation) were visually inspected. The grouping, missing-data key, question spacing and QR footers are legible."
+  },
+  "operational": {
+    "renderDeployId": "dep-dc9b3lm7bikc73f5af70",
+    "newsCycleAtCheck": "2026-12-04T12:30:25.398Z",
+    "editorialBilledUsd": 10.075326,
+    "unsettledEditorialReserveUsd": 0.381166,
+    "editorialProviderRequestDelta": 0,
+    "meteredRequestsForThisManuallyWrittenBatch": 0,
+    "currentUtcDayLedger": {
+      "utcDate": "2026-12-04",
+      "billed": 7.745735,
+      "unsettledReserve": 0.251914,
+      "availableAfterReservations": 0.002351,
+      "resetsAt": "2026-12-05T00:00:00.000Z"
+    },
+    "ceilingsUsd": {
+      "campaign": 35,
+      "daily": 8
+    },
+    "automationId": "Automation_e58f29f628588191a7618304ed85e1d5",
+    "continuation": "active"
+  },
+  "existingMagazineExpansion": {
+    "url": "https://kitaalef.com/magazine/read-two-calendars",
+    "version": "0324e152ce2ae8fb",
+    "status": 200,
+    "paragraphWords": 634,
+    "checkedAt": "2026-12-04T12:30:33.138247+00:00",
+    "newSections": [
+      "בלשי ראש החודש: תשובה יכולה להיות גם אפס",
+      "אותו ערב, שתי שורות ביומן",
+      "שני פתקים למפגש אחד"
+    ]
+  },
+  "newCanonicals": 25,
+  "mappedGradeSpecificGroups": [
+    "KW0012",
+    "KW0056",
+    "KW0063"
+  ],
+  "technicalDiscovery": {
+    "unique": 1950,
+    "totalEntries": 1952,
+    "repeatedListings": {
+      "/news/library-of-congress-primary-source-module": [
+        "/sitemaps/news.xml",
+        "/sitemaps/recent-news.xml"
+      ],
+      "/news/skywatch-2026-12-13": [
+        "/sitemaps/news.xml",
+        "/sitemaps/recent-news.xml"
+      ]
+    },
+    "duplicateTitles": [],
+    "duplicateDescriptions": [],
+    "duplicateBodies": [],
+    "unreachableFromHome": [],
+    "blocked": []
+  },
+  "visualVerification": {
+    "screenshotCount": 21,
+    "installedPwa": [
+      {
+        "name": "installed-pwa-navigation",
+        "url": "https://kitaalef.com/worksheets",
+        "width": 500,
+        "standalone": true
+      },
+      {
+        "name": "installed-pwa-worksheet",
+        "url": "https://kitaalef.com/worksheets/arabic-packing-list",
+        "width": 500,
+        "standalone": true
+      },
+      {
+        "name": "installed-pwa-registration",
+        "url": "https://kitaalef.com/worksheets/arabic-packing-list",
+        "width": 500,
+        "standalone": true
+      }
+    ],
+    "exampleWorksheet": "/worksheets/weather-missing-observer",
+    "actualMagazine": "/magazine/read-two-calendars",
+    "viewports": [
+      390,
+      1440
+    ],
+    "fullScreenshots": "KitaAlef-observation-measurement.zip"
+  }
+}

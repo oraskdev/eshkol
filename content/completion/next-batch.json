@@ -49,18 +49,18 @@
     "dailyCapUsd": 8,
     "basis": "Separate editorial reservations, metered input/output and unconfirmed obligations are reported at receipt time."
   },
-  "asOf": "2026-12-04T11:36:36.309149+00:00",
-  "release": "1aa87902d8d5b11fb0dcc76370b5adcd5f166508",
+  "asOf": "2026-12-04T12:33:34.640449+00:00",
+  "release": "8b4c6f480b43ab2201f606f748329dd14e6d1696",
   "verifiedRemaining": {
     "guides": 0,
-    "lessons": 79,
-    "worksheets": 241,
+    "lessons": 74,
+    "worksheets": 221,
     "toolsAndGames": 0,
     "games": 0,
     "calendarPages": 0,
     "institutions": 0,
     "healthyNewsSources": 0,
-    "publicPagesExcludingNews": 300,
+    "publicPagesExcludingNews": 275,
     "reviewedIntents": 0,
     "reviewedPhrases": 0
   },
@@ -68,56 +68,119 @@
     "priority": "Independent standalone worksheet writing and checked answers, then original lessons",
     "selection": "Select three unrelated teaching decisions from the outstanding curriculum. Compare canonical previews and all corresponding worksheet siblings, including remote work. Prefer an underserved age and subject. Include useful printable instructions, original cases, independently solve every answer, render real PDFs, check protected delivery and verify live URL membership.",
     "research": [
-      "Primary-school punctuation and number sense from underserved grade-specific searches",
-      "Recheck the approved primary mathematical and language references before using them"
+      "Grade-nine movement and interpreting quadratic graphs, with individually checked quantitative exercises",
+      "Fourth-grade Hebrew prepositions: compare meaning and attachment in a sentence with an actual primary linguistic source"
     ],
     "previouslyHeld": "Israeli notices from Shenkar and Al-Qasemi remain subject to renewed publisher-side evidence. Do not override the rights, feed, date or personal-data checks.",
     "paid": "The daily window resets at 2026-12-05T00:00:00.000Z. Keep the $8 daily and $35 campaign ceilings.",
     "proposedObjectives": [
       {
-        "proposedLesson": "grade-two-punctuation-change-the-reader",
-        "candidateIntent": "KW0056",
-        "decision": "Teach which punctuation changes a reader’s interpretation of an original message. Compare against the grade-specific existing catalog before mapping all variants.",
+        "proposedLesson": "grade-nine-trip-average-speed",
+        "candidateIntent": "KW0267",
+        "decision": "Contrast total distance over elapsed time with the mean of leg speeds. Compare current catalog journeys and motion graphs first. Research an independent grade-level source before assigning the broad cluster.",
         "proposedPapers": [
-          "A question versus an announcement at a lost-and-found desk",
-          "Punctuate dialogue cards to mark who is asking",
-          "Choose and justify the end mark of a classroom message"
+          "Equal distances at unequal speeds",
+          "A stop between two measured legs",
+          "Solve a missing leg from total arrival time"
         ]
       },
       {
-        "proposedLesson": "grade-one-measure-from-zero",
-        "candidateIntent": "KW0012",
-        "decision": "Focus on first-grade measurement using equal units and a ruler zero, including a broken ruler. The kindergarten ribbon ordering lesson teaches direct comparison and is a separate objective. Validate the printed geometry."
+        "proposedLesson": "grade-nine-parabola-from-crossings-and-points",
+        "candidateIntents": [
+          "KW0249",
+          "KW0250"
+        ],
+        "decision": "Identify a graph from two roots plus a point away from the roots. Check completing-the-square and vertex lessons; avoid a new URL per synonym. Independently reconstruct each graph, including what cannot be inferred from roots alone."
       },
       {
-        "proposedLesson": "grade-two-weather-record-versus-forecast",
-        "candidateIntent": "KW0063",
-        "decision": "Distinguish an observation made now from a forecast. Use a publicly available official Israeli Meteorological Service primary explanation and original clearly labeled teaching situations. Verify that the dynamic climate catalog does not already teach the same age-specific objective."
+        "proposedLesson": "grade-four-hebrew-preposition-packing-map",
+        "candidateIntent": "KW0111",
+        "decision": "Teach how a Hebrew preposition changes the described relation in a room or route. Compare against existing English direction work and Hebrew grammar rows; design an original diagram and verify it on paper."
       }
     ],
     "previousReleasedEvidence": [
-      "content/completion/preschool-hands-on-live.json",
-      "content/completion/preschool-hands-on-print.json",
-      "content/completion/preschool-hands-on-editorial.json"
+      "content/completion/observation-measurement-live.json",
+      "content/completion/observation-measurement-print.json",
+      "content/completion/observation-measurement-editorial.json"
     ],
     "checkedCandidateReferences": [
       {
-        "group": "KW0063",
-        "requested": "https://ims.gov.il/he/Forecasts",
-        "final": "https://ims.gov.il/he/Forecasts",
-        "title": "תחזית | Israel Meteorological Service",
-        "sha256": "312592b50d70b5181b15cd84aa631aead381302a55d168f2baca038aed6fc565",
-        "usage": "Primary reference candidate checked for retrieval. Check the specific teaching claim, age and current catalogue before writing."
+        "candidate": "quadratic",
+        "url": "https://openstax.org/books/algebra-and-trigonometry-2e/pages/5-1-quadratic-functions",
+        "title": "5.1 Quadratic Functions - Algebra and Trigonometry 2e | OpenStax",
+        "sha256": "1af211ad8761345234de9b3d11650ecb9f83492d8a419db03e4f78197c4b7b2c",
+        "observedTeachingTerm": "parabola"
       },
       {
-        "group": "KW0056",
-        "requested": "https://hebrew-academy.org.il/topic/hahlatot/punctuation/",
-        "final": "https://hebrew-academy.org.il/topic/hahlatot/punctuation/",
-        "title": "כללי הפיסוק - האקדמיה ללשון העברית",
-        "sha256": "4bd0cacc6e54accf6fc99ca46a20232c340a2dfa4aafaaef1160243c9ad7b787",
-        "usage": "Primary reference candidate checked for retrieval. Check the specific teaching claim, age and current catalogue before writing."
+        "candidate": "speed",
+        "url": "https://openstax.org/books/physics/pages/2-2-speed-and-velocity",
+        "title": "2.2 Speed and Velocity - Physics | OpenStax",
+        "sha256": "a7f52024a86c5f0c23a631970cf9db5b8bec0cdb451e107a120edf71ac9b785a",
+        "observedTeachingTerm": "average speed"
+      },
+      {
+        "candidate": "preposition",
+        "url": "https://raw.githubusercontent.com/UniversalDependencies/UD_Hebrew-HTB/9c6125f816a5f94e9db7f7e700197b1362e300d0/he_htb-ud-dev.conllu",
+        "title": "Universal Dependencies Hebrew HTB, pinned annotated development corpus",
+        "sha256": "4c7fcc2df3eeec7e0e06841cd2027d2c6f0fe7519758f56a8775ba0a5c6c6640",
+        "verifiedADPTokens": 1868,
+        "scope": "Teacher reference for Hebrew adpositions. Grade-four texts and questions should be newly written."
       }
     ],
-    "productionNote": "The Render service has one instance with an attached disk. Coalesce eligible changes before deploying to limit restarts. Verify public recovery and private guards against the release SHA."
+    "productionNote": "The Render service has one instance with an attached disk. Coalesce eligible changes before deploying to limit restarts. Verify public recovery and private guards against the release SHA.",
+    "candidateIntentRecords": [
+      {
+        "id": "KW0111",
+        "primary": "מילות יחס כיתה ד",
+        "variants": [
+          "מילות יחס לכיתה ד",
+          "תרגילים במילות יחס כיתה ד",
+          "מילות יחס כיתה ד עם פתרונות",
+          "דפי עבודה מילות יחס כיתה ד להדפסה",
+          "עברית כיתה ד מילות יחס",
+          "מילות יחס כיתה ד תרגול אונליין"
+        ],
+        "canonical": null
+      },
+      {
+        "id": "KW0249",
+        "primary": "פונקציה ריבועית כיתה ט",
+        "variants": [
+          "פונקציה ריבועית לכיתה ט",
+          "תרגילים בפונקציה ריבועית כיתה ט",
+          "פונקציה ריבועית כיתה ט עם פתרונות",
+          "דפי עבודה פונקציה ריבועית כיתה ט להדפסה",
+          "מתמטיקה כיתה ט פונקציה ריבועית",
+          "פונקציה ריבועית כיתה ט תרגול אונליין"
+        ],
+        "canonical": null
+      },
+      {
+        "id": "KW0250",
+        "primary": "פרבולה כיתה ט",
+        "variants": [
+          "פרבולה לכיתה ט",
+          "תרגילים בפרבולה כיתה ט",
+          "פרבולה כיתה ט עם פתרונות",
+          "דפי עבודה פרבולה כיתה ט להדפסה",
+          "מתמטיקה כיתה ט פרבולה",
+          "פרבולה כיתה ט תרגול אונליין"
+        ],
+        "canonical": null
+      },
+      {
+        "id": "KW0267",
+        "primary": "תנועה ומהירות כיתה ט",
+        "variants": [
+          "תנועה ומהירות לכיתה ט",
+          "תרגילים בתנועה ומהירות כיתה ט",
+          "תנועה ומהירות כיתה ט עם פתרונות",
+          "דפי עבודה תנועה ומהירות כיתה ט להדפסה",
+          "פיזיקה כיתה ט תנועה ומהירות",
+          "תנועה ומהירות כיתה ט תרגול אונליין"
+        ],
+        "canonical": null
+      }
+    ]
   }
 }
