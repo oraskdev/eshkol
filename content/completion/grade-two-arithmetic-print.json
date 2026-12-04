@@ -1,0 +1,96 @@
+{
+  "checkedAt": "2026-12-04T18:10:44.840Z",
+  "scope": "Authenticated downloads on the isolated production build and synthetic local PostgreSQL. Public canonicals verified separately.",
+  "rows": [
+    {
+      "url": "https://kitaalef.com/worksheets/count-two-bridge-to-ten",
+      "bytes": 98558,
+      "sha256": "5931b39cb58775ff4c3e78c3d58e49c1da44ab916410613419a98640802d4880",
+      "pages": 2,
+      "verifiedQrFooters": 2,
+      "reference": null,
+      "cacheControl": "private, no-store"
+    },
+    {
+      "url": "https://kitaalef.com/worksheets/count-two-whole-tens",
+      "bytes": 98173,
+      "sha256": "abcfc91e1e77d070c6930fc547dc71febe865a8d842cfcb5c72fd554d81afcd4",
+      "pages": 2,
+      "verifiedQrFooters": 2,
+      "reference": null,
+      "cacheControl": "private, no-store"
+    },
+    {
+      "url": "https://kitaalef.com/worksheets/count-two-library-change",
+      "bytes": 98572,
+      "sha256": "e54f180096392d7a5f1ed09c293c0f57dfaca3424cc3235edf7bd8e77f32aa21",
+      "pages": 2,
+      "verifiedQrFooters": 2,
+      "reference": null,
+      "cacheControl": "private, no-store"
+    },
+    {
+      "url": "https://kitaalef.com/worksheets/count-two-distance-route",
+      "bytes": 98357,
+      "sha256": "7475506fc37d6b9a644bcd908e132eb2126f456d9bfa4ac914ff4c546a2121c5",
+      "pages": 2,
+      "verifiedQrFooters": 2,
+      "reference": null,
+      "cacheControl": "private, no-store"
+    },
+    {
+      "url": "https://kitaalef.com/worksheets/count-two-market-change",
+      "bytes": 98372,
+      "sha256": "dbcb1bfcb374bfcda639eb06c42a8e50aa4ad27a73f086387c351fe4db4aaff6",
+      "pages": 2,
+      "verifiedQrFooters": 2,
+      "reference": null,
+      "cacheControl": "private, no-store"
+    },
+    {
+      "url": "https://kitaalef.com/worksheets/count-two-inverse-machine",
+      "bytes": 97896,
+      "sha256": "14756eef097a5586af9842335dacfe56f4fc90e9535cd53456c48b0fa05b6e31",
+      "pages": 2,
+      "verifiedQrFooters": 2,
+      "reference": null,
+      "cacheControl": "private, no-store"
+    },
+    {
+      "url": "https://kitaalef.com/worksheets/count-two-balance-sums",
+      "bytes": 98227,
+      "sha256": "01de350955fc117d4a3f2ad82a5798d0e07208f6a230faf6440860d6300674ca",
+      "pages": 2,
+      "verifiedQrFooters": 2,
+      "reference": null,
+      "cacheControl": "private, no-store"
+    },
+    {
+      "url": "https://kitaalef.com/worksheets/count-two-workshop-stock",
+      "bytes": 97546,
+      "sha256": "2c19b5e2d0ba51416064ca248199e67a55ba8b7735a7e16dbd69ff2ff3c4bb38",
+      "pages": 2,
+      "verifiedQrFooters": 2,
+      "reference": null,
+      "cacheControl": "private, no-store"
+    },
+    {
+      "url": "https://kitaalef.com/worksheets/count-two-scoreboard-rounds",
+      "bytes": 98257,
+      "sha256": "488a4eb5a6c4feecff1f389a02596c4febc508112064d73aae6b0777b04d2563",
+      "pages": 2,
+      "verifiedQrFooters": 2,
+      "reference": null,
+      "cacheControl": "private, no-store"
+    },
+    {
+      "url": "https://kitaalef.com/worksheets/count-two-error-detective",
+      "bytes": 98842,
+      "sha256": "b125781c42da16676b04b56508da40bb661f1bdd59c8520fe210e2e390d8edb6",
+      "pages": 2,
+      "verifiedQrFooters": 2,
+      "reference": null,
+      "cacheControl": "private, no-store"
+    }
+  ]
+}
