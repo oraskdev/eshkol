@@ -1,3 +1,4 @@
+import { coloringPages } from "./learning/coloring";
 import { editorialPublic } from "./learning/editorial-supplement";
 import { studioItems } from "./learning/studio";
 import { calendars } from "./learning/calendar-collections";
@@ -13,6 +14,8 @@ export const SITE = "https://kitaalef.com";
 export const SALES = "Sales@kitaalef.com";
 export const OPERATOR = "כיתה אלף קום";
 export const PUBLIC_PATHS = [
+  "/coloring",
+  ...coloringPages.map(p => "/coloring/" + p.slug),
   "/worksheets/collections/grade-1/english",
   ...studioItems.map((s) => "/studio/" + s.slug),
   ...calendars.map((c) => "/calendars/" + c.slug),

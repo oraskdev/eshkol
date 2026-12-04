@@ -1,3 +1,4 @@
+import { findColoring, coloringTitle, coloringPrompt } from "./coloring";
 import "server-only";
 import { publicationAction } from "@/lib/editorial/read";
 import { findResource } from "./catalog";
@@ -9,7 +10,8 @@ import answerBank from "./worksheet-answers.json";
 export async function publicPrint(key: string) {
   const sheet = findWorksheet(key);
   const article = await publicationAction(key);
-  const resource = article
+  const color = findColoring(key);
+  const resource = color ? { slug:key, title:coloringTitle(color), intro:coloringPrompt(color), subject:"ציור", example:"", centers:[], band:"גן" } : article
     ? { slug: key, title: article.title, intro: article.intro, subject: "", example: "", centers: [], band: "" }
     : sheet
       ? { slug: key, title: sheet.title, intro: sheet.intro, method: sheet.method, subject: sheet.topic, example: sheet.preview, centers: [], band: sheet.band }
@@ -17,5 +19,5 @@ export async function publicPrint(key: string) {
   const exercises = sheet
     ? answerBank[sheet.slug as keyof typeof answerBank] ?? editorialSolutions().answers[sheet.slug]
     : undefined;
-  return { sheet, article, resource, exercises };
+  return { sheet, article, resource, exercises, canonicalPath: sheet ? "/worksheets/" + sheet.slug : color ? "/coloring/" + color.slug : undefined };
 }

@@ -18,7 +18,7 @@ export async function GET(req: Request) {
       403,
     );
   const key = u.searchParams.get("slug") || "";
-  const { sheet, article, resource: r, exercises: originalExercises } = await publicPrint(key);
+  const { sheet, article, canonicalPath, resource: r, exercises: originalExercises } = await publicPrint(key);
   const studio = findStudio(key);
   if (studio) {
     const theme = u.searchParams.get("theme");
@@ -104,7 +104,7 @@ export async function GET(req: Request) {
           ? { ...article, sections: sectionsOf(article.sections) }
           : undefined,
         exercises,
-        sheet ? "/worksheets/" + sheet.slug : undefined,
+        canonicalPath,
       ),
     ),
     {

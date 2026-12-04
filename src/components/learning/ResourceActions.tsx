@@ -36,11 +36,13 @@ export function ResourceActions({
   title,
   version = libraryVersion,
   available,
+  openingBoard,
 }: {
   slug: string;
   title: string;
   version?: string;
   available: readonly Action[];
+  openingBoard?: string;
 }) {
   const router = useRouter();
   const componentId = useId(),
@@ -70,6 +72,7 @@ export function ResourceActions({
   const [busy, setBusy] = useState(false),
     [error, setError] = useState(""),
     [result, setResult] = useState<Result>({});
+  const [round, setRound] = useState<Result | null>(null);
   const [active, setActive] = useState<Action>("save"),
     [rating, setRating] = useState(""),
     [code, setCode] = useState(""),
@@ -118,7 +121,8 @@ export function ResourceActions({
       return;
     }
     const next = response.data as Result;
-    setResult(next);
+    if (i.action === "play") setRound(next);
+    else setResult(next);
     if (i.action === "rate" && !resumed.current) router.refresh();
     if (next.file && i.action === "download") {
       const a = document.createElement("a");
@@ -397,15 +401,37 @@ export function ResourceActions({
   };
   return (
     <section className="learn-actions" aria-label={"פעולות עבור " + title}>
+      {available.includes("play") && (
+        <section className={"game-arena" + (round ? "" : " public-sample")} aria-label="לוח המשחק" aria-busy={busy}>
+          <h2>{round ? round.complete ? "המשחק הושלם" : "לוח המשחק" : "מצב הפתיחה"}</h2>
+          <div className="game-position" aria-live="polite">
+            {(round?.text ?? openingBoard)?.trim().split("\n").filter(Boolean).map((line, i) => <p key={i}>{line}</p>)}
+          </div>
+          {round?.cards && <div className="game-memory">
+            {round.cards.map((card, i) => <button type="button" key={i}
+              disabled={busy || round.complete || round.disabled?.includes(i)}
+              aria-label={card || "הפיכת קלף " + (i + 1)}
+              onClick={() => request("play", String(i), round.challenge)}>{card || "?"}</button>)}
+          </div>}
+          {round?.prompt && <fieldset className="game-moves">
+            <legend>{round.prompt}</legend>
+            {round.options?.map(move => <button type="button" disabled={busy} key={move}
+              onClick={() => request("play", move, round.challenge)}>{move}</button>)}
+          </fieldset>}
+          {active === "play" && error && !pending && <p role="alert">{error}</p>}
+          <button type="button" className={round ? "game-restart" : "primary-action"} disabled={busy}
+            onClick={() => activate("play")}>{round ? "התחלת סיבוב חדש" : "התחלת משחק"}</button>
+        </section>
+      )}
       <div className="resource-tools">
-        <button
+        {primary !== "play" && (<button
           className="primary-action"
           disabled={busy}
           onClick={() => activate(primary)}
         >
           {tool ? "חישוב עם הנתונים שלי" : labels[primary]}{" "}
           <span aria-hidden>←</span>
-        </button>
+        </button>)}
         <div className="quick-actions">
           {direct.map((a) => (
             <button key={a} disabled={busy} onClick={() => activate(a)}>
@@ -517,7 +543,7 @@ export function ResourceActions({
             <button onClick={() => setConfirmSend(null)}>ביטול</button>
           </div>
         )}
-        {error && !pending && <p role="alert">{error}</p>}
+        {active !== "play" && error && !pending && <p role="alert">{error}</p>}
         {result.text && <p style={{ whiteSpace: "pre-line" }}>{result.text}</p>}
         {result.prompt && (
           <fieldset>
@@ -532,22 +558,6 @@ export function ResourceActions({
               </button>
             ))}
           </fieldset>
-        )}
-        {result.cards && (
-          <div className="learn-buttons">
-            {result.cards.map((card, i) => (
-              <button
-                key={i}
-                aria-label={card || "הפיכת קלף " + (i + 1)}
-                disabled={
-                  busy || result.complete || result.disabled?.includes(i)
-                }
-                onClick={() => request("play", String(i), result.challenge)}
-              >
-                {card || "?"}
-              </button>
-            ))}
-          </div>
         )}
         {result.file && (
           <a href={result.file} target="_blank" rel="noopener">

@@ -1,0 +1,2832 @@
+{
+  "artworks": 400,
+  "distinctArtworkHashes": 400,
+  "distinctRasterThumbnails": 400,
+  "licensedOpenMoji": 398,
+  "originalKitaAlef": 2,
+  "sourceCommit": "d638d9896acc2c850af92ad85ffeaab9d3f8c398",
+  "source": "https://github.com/hfg-gmuend/openmoji",
+  "googleTrendsRegion": "IL",
+  "feed": "https://trends.google.com/trending/rss?geo=IL",
+  "observedQueries": [
+    {
+      "query": "כדורגל",
+      "date": "Fri, 4 Dec 2026 08:00:00 -0800",
+      "approxTraffic": "10000+"
+    },
+    {
+      "query": "הנרות הללו",
+      "date": "Fri, 4 Dec 2026 06:10:00 -0800",
+      "approxTraffic": "200+"
+    },
+    {
+      "query": "הדלקת נר ראשון של חנוכה",
+      "date": "Fri, 4 Dec 2026 04:30:00 -0800",
+      "approxTraffic": "1000+"
+    }
+  ],
+  "selection": "Two timely themes supported by the public feed. Remaining artwork selected by editorial suitability. No verified ranking of 400 coloring queries.",
+  "printEnvironment": "Isolated production build, signed PDF downloads; canonical QR checked on every sheet.",
+  "verifiedPrints": [
+    {
+      "url": "https://kitaalef.com/coloring/hanukkiah",
+      "bytes": 170241,
+      "sha256": "e0b13a648611027540da75605afbfde05be74a99998a1148236d22298272d9d9",
+      "pages": 1,
+      "qr": true
+    },
+    {
+      "url": "https://kitaalef.com/coloring/dreidel",
+      "bytes": 145375,
+      "sha256": "cae9cd8496ed7315b1dbac2b1e8796067675623bf0eda2bb8ede7030badccf3b",
+      "pages": 1,
+      "qr": true
+    },
+    {
+      "url": "https://kitaalef.com/coloring/unicorn",
+      "bytes": 119320,
+      "sha256": "1e5a5bee0e92d4f7fb5f764bf468c006462286babbc93698d1185eb2672fb3e4",
+      "pages": 1,
+      "qr": true
+    },
+    {
+      "url": "https://kitaalef.com/coloring/t-rex",
+      "bytes": 114145,
+      "sha256": "25a1cc84115e58a0d7d3df4d250ac91d1a9576df005edfe248c0e7d9e2517eff",
+      "pages": 1,
+      "qr": true
+    },
+    {
+      "url": "https://kitaalef.com/coloring/sauropod",
+      "bytes": 111964,
+      "sha256": "47d5bea0df24852fe8508a9ab0c820000ceba21d9a935b17ec3bfd2fa75d8195",
+      "pages": 1,
+      "qr": true
+    },
+    {
+      "url": "https://kitaalef.com/coloring/butterfly",
+      "bytes": 120892,
+      "sha256": "966fabbb9a3df2ab44e22548004ee164fccc8a7a03e8fe2210620c1f1cb956ae",
+      "pages": 1,
+      "qr": true
+    },
+    {
+      "url": "https://kitaalef.com/coloring/lady-beetle",
+      "bytes": 118214,
+      "sha256": "a391bc4e111e6a9b908d5b74b3c912c5e1494006ce7ce1b9176a5a20f4f2324c",
+      "pages": 1,
+      "qr": true
+    },
+    {
+      "url": "https://kitaalef.com/coloring/honeybee",
+      "bytes": 112971,
+      "sha256": "cd1b36e11ab357371394d6d5ab5aed6f6d31b84e86ccec1aa97e97edfc3483d3",
+      "pages": 1,
+      "qr": true
+    },
+    {
+      "url": "https://kitaalef.com/coloring/turtle",
+      "bytes": 126046,
+      "sha256": "5d27f0b28824b63395b99a80ddafea2828b267a716d87d91ae9e54a0f3364f45",
+      "pages": 1,
+      "qr": true
+    },
+    {
+      "url": "https://kitaalef.com/coloring/octopus",
+      "bytes": 122194,
+      "sha256": "2732a0a0f68fd25b1205e97ef94479900242c5e871e539257947a3cd8677802e",
+      "pages": 1,
+      "qr": true
+    },
+    {
+      "url": "https://kitaalef.com/coloring/dolphin",
+      "bytes": 112005,
+      "sha256": "2ccad86797341ce30f6f805e240f3c0a7d65bb8c0ee992b4b9ef59a3005ce88c",
+      "pages": 1,
+      "qr": true
+    },
+    {
+      "url": "https://kitaalef.com/coloring/whale",
+      "bytes": 116121,
+      "sha256": "b292314868b983508059c12bdc33a79468641dfebeaae64bb0eb58214fdf98d7",
+      "pages": 1,
+      "qr": true
+    },
+    {
+      "url": "https://kitaalef.com/coloring/dove",
+      "bytes": 116122,
+      "sha256": "432429bba30910cd2a4c155caf3aaa486c62ae3aa6b36f0ab52552809cc600e5",
+      "pages": 1,
+      "qr": true
+    },
+    {
+      "url": "https://kitaalef.com/coloring/duck",
+      "bytes": 116696,
+      "sha256": "be42c686e49a39951c214684ce11cbe3fb219234f7fc3288e1d098b425ddbc67",
+      "pages": 1,
+      "qr": true
+    },
+    {
+      "url": "https://kitaalef.com/coloring/flamingo",
+      "bytes": 109725,
+      "sha256": "9ec76121f0c9084b10af9330102937d519fa48044e73079856d45f5513a5a3b8",
+      "pages": 1,
+      "qr": true
+    },
+    {
+      "url": "https://kitaalef.com/coloring/hedgehog",
+      "bytes": 115291,
+      "sha256": "a4208c445cb206d705667a13cbb894163e42c13488e5ee817823787c9e813458",
+      "pages": 1,
+      "qr": true
+    },
+    {
+      "url": "https://kitaalef.com/coloring/giraffe",
+      "bytes": 114792,
+      "sha256": "c4f934ca0d7fcb2bf07c6ec8dc07f7980f86a00caba26c361bff28e06374830d",
+      "pages": 1,
+      "qr": true
+    },
+    {
+      "url": "https://kitaalef.com/coloring/elephant",
+      "bytes": 121376,
+      "sha256": "b4f81422675669b9a8befbf386614553102897e775d53a3352973a6f85d739c2",
+      "pages": 1,
+      "qr": true
+    },
+    {
+      "url": "https://kitaalef.com/coloring/penguin",
+      "bytes": 120762,
+      "sha256": "3a7cf7c52adb306763540b92e6d8a14270d4880a492bb26d3a8eb6c1a60d4af0",
+      "pages": 1,
+      "qr": true
+    },
+    {
+      "url": "https://kitaalef.com/coloring/owl",
+      "bytes": 119470,
+      "sha256": "d8aba58a7ac96b52f43c992e6ab575f0657c967bb2439fe563c6550cc9600f1b",
+      "pages": 1,
+      "qr": true
+    },
+    {
+      "url": "https://kitaalef.com/coloring/horse",
+      "bytes": 124522,
+      "sha256": "c9ab898affbdc7a943c28f3d8dbfe2be3c7748f98bef5dd16d6bcc66654c3a7b",
+      "pages": 1,
+      "qr": true
+    },
+    {
+      "url": "https://kitaalef.com/coloring/rabbit",
+      "bytes": 114460,
+      "sha256": "64b0836e6d6bf2019ac49f7a07377ae6da5f8971f4f3d85304adf3766348af20",
+      "pages": 1,
+      "qr": true
+    },
+    {
+      "url": "https://kitaalef.com/coloring/dog",
+      "bytes": 121154,
+      "sha256": "2ecd69987011fa05bc0bb81b5ba153b2e72124a1f6ff4cc9653930a63150ca72",
+      "pages": 1,
+      "qr": true
+    },
+    {
+      "url": "https://kitaalef.com/coloring/cat",
+      "bytes": 116492,
+      "sha256": "e2cc13373ad5f093e6bf6986c89bf0358605ed0acbab584d64eb609330df93b1",
+      "pages": 1,
+      "qr": true
+    },
+    {
+      "url": "https://kitaalef.com/coloring/lion",
+      "bytes": 128536,
+      "sha256": "30dd251815525f4d6556a8fdbbe8077a2ef73a7bcf014bab9399ff5ec2b30be0",
+      "pages": 1,
+      "qr": true
+    },
+    {
+      "url": "https://kitaalef.com/coloring/fox",
+      "bytes": 124685,
+      "sha256": "dc21742f82cd2ed5b54ce8c0e9d17fadd3805f40914ad0319890d0f505d5d3dd",
+      "pages": 1,
+      "qr": true
+    },
+    {
+      "url": "https://kitaalef.com/coloring/koala",
+      "bytes": 117645,
+      "sha256": "1e7e0cb15616c7fe54f934010fe594c45876f4cb6690aa25cff66460409eeebe",
+      "pages": 1,
+      "qr": true
+    },
+    {
+      "url": "https://kitaalef.com/coloring/kangaroo",
+      "bytes": 114803,
+      "sha256": "a9d1bc22f1aac86fbf06902fd07bd42fca50f3611901f49d356a25e3fed14f0f",
+      "pages": 1,
+      "qr": true
+    },
+    {
+      "url": "https://kitaalef.com/coloring/panda",
+      "bytes": 125239,
+      "sha256": "3c6c1888c0cbbb90766ad05f0ea458b47778452814b925889f271956c21562df",
+      "pages": 1,
+      "qr": true
+    },
+    {
+      "url": "https://kitaalef.com/coloring/peacock",
+      "bytes": 129120,
+      "sha256": "973f10c1877909a338fb79f4d0587af2f41d135f2fef413883b1330a0005061f",
+      "pages": 1,
+      "qr": true
+    },
+    {
+      "url": "https://kitaalef.com/coloring/monkey-face",
+      "bytes": 131035,
+      "sha256": "06fcfeca14d9afde47f5bbd863b8f0d0dd8dcf2a0e835d4ef7e1b84a1290c980",
+      "pages": 1,
+      "qr": true
+    },
+    {
+      "url": "https://kitaalef.com/coloring/monkey",
+      "bytes": 123476,
+      "sha256": "dd2e8f17b9ee0df15bdd051e9f848d446fad4ef026f4f56a86c0039a99bfea85",
+      "pages": 1,
+      "qr": true
+    },
+    {
+      "url": "https://kitaalef.com/coloring/gorilla",
+      "bytes": 120296,
+      "sha256": "7b8f4abd972e05d8f50ba8fb8954b8515a52f789118ba9811a44299f9ad27e3e",
+      "pages": 1,
+      "qr": true
+    },
+    {
+      "url": "https://kitaalef.com/coloring/orangutan",
+      "bytes": 133012,
+      "sha256": "2ffe6cf6e3778b8b2c29a14dc36223bb7ddf31939ae3c415c244f8b4ca5b5057",
+      "pages": 1,
+      "qr": true
+    },
+    {
+      "url": "https://kitaalef.com/coloring/dog-face",
+      "bytes": 122370,
+      "sha256": "e157748a922214227fa74a3ba7ad81bd8edb866b65c163b8098fc42f21423f71",
+      "pages": 1,
+      "qr": true
+    },
+    {
+      "url": "https://kitaalef.com/coloring/guide-dog",
+      "bytes": 117474,
+      "sha256": "b6d885da1e2cc9b9c3093a1392aa2f351731541ed81ba7e864fbc3e41406ee6f",
+      "pages": 1,
+      "qr": true
+    },
+    {
+      "url": "https://kitaalef.com/coloring/service-dog",
+      "bytes": 117392,
+      "sha256": "09248c8d7c5914bf85150a43174e98ef0ccc992ba463671d4116c8ed3fe401f4",
+      "pages": 1,
+      "qr": true
+    },
+    {
+      "url": "https://kitaalef.com/coloring/poodle",
+      "bytes": 116177,
+      "sha256": "138750ac6a97a11dc9238a45307741cc4fa6a33bbeab0ad1c5b559289220a4d8",
+      "pages": 1,
+      "qr": true
+    },
+    {
+      "url": "https://kitaalef.com/coloring/wolf",
+      "bytes": 125917,
+      "sha256": "972a6318169fffbc022094cc129deecff284355281cd2c54ab6f39b0ac5c6647",
+      "pages": 1,
+      "qr": true
+    },
+    {
+      "url": "https://kitaalef.com/coloring/raccoon",
+      "bytes": 115533,
+      "sha256": "2a57b7bde72d0133756dde437a2824b6bb507cce30b76d1c53b78a3220687c22",
+      "pages": 1,
+      "qr": true
+    },
+    {
+      "url": "https://kitaalef.com/coloring/cat-face",
+      "bytes": 123208,
+      "sha256": "ef20a31923b74c85080eb1098b0a983a609e044b922379f4faae6de126239837",
+      "pages": 1,
+      "qr": true
+    },
+    {
+      "url": "https://kitaalef.com/coloring/black-cat",
+      "bytes": 116674,
+      "sha256": "8457996cbc8de071217ce606c609cc50a0a276c63f940617f6ddd2cb8133ef35",
+      "pages": 1,
+      "qr": true
+    },
+    {
+      "url": "https://kitaalef.com/coloring/tiger-face",
+      "bytes": 127718,
+      "sha256": "9ec29a462ac6d1ec41b3cc15884956c709ec6a1ca7c83769cb5c98a9c130aebf",
+      "pages": 1,
+      "qr": true
+    },
+    {
+      "url": "https://kitaalef.com/coloring/tiger",
+      "bytes": 123780,
+      "sha256": "1ed977c3abfc4b99a9da2ca6a5016afaf3f38a594b420ed3b9c4e37fed52fa76",
+      "pages": 1,
+      "qr": true
+    },
+    {
+      "url": "https://kitaalef.com/coloring/leopard",
+      "bytes": 121933,
+      "sha256": "65d23df3f84590029de195114d96e7ad345a8c79f763191b89a2cecd315b8341",
+      "pages": 1,
+      "qr": true
+    },
+    {
+      "url": "https://kitaalef.com/coloring/horse-face",
+      "bytes": 116801,
+      "sha256": "933a22fe5422210544d219a469989d5ddf644ae9809b647ef9dac200fb02bd89",
+      "pages": 1,
+      "qr": true
+    },
+    {
+      "url": "https://kitaalef.com/coloring/moose",
+      "bytes": 111821,
+      "sha256": "1ab45f8d34489a4441ead888919fb152228f224661cff0d33ec2007981d83ee1",
+      "pages": 1,
+      "qr": true
+    },
+    {
+      "url": "https://kitaalef.com/coloring/donkey",
+      "bytes": 116872,
+      "sha256": "4c0baaa681a932ba8d5f00e8cea0b8e26e180b2148b2cf65b9d79aa223da0062",
+      "pages": 1,
+      "qr": true
+    },
+    {
+      "url": "https://kitaalef.com/coloring/zebra",
+      "bytes": 126623,
+      "sha256": "f2f1c5e81263d68875e47ca00e885f0a2571b533d34559370a0fab31bfafe5fb",
+      "pages": 1,
+      "qr": true
+    },
+    {
+      "url": "https://kitaalef.com/coloring/deer",
+      "bytes": 123323,
+      "sha256": "6b1be871b97a0abed181680036d3848c28008d478938a667a0d46968931761a4",
+      "pages": 1,
+      "qr": true
+    },
+    {
+      "url": "https://kitaalef.com/coloring/bison",
+      "bytes": 119257,
+      "sha256": "b77a1853c41b21de67303c0e56bad058fb21cce619c6da8bb19c3f558af90b73",
+      "pages": 1,
+      "qr": true
+    },
+    {
+      "url": "https://kitaalef.com/coloring/cow-face",
+      "bytes": 121229,
+      "sha256": "d02ab299cf40ccc0c4638c5002e3b10e6437b1502904ae31707124d2cb2d2089",
+      "pages": 1,
+      "qr": true
+    },
+    {
+      "url": "https://kitaalef.com/coloring/ox",
+      "bytes": 115827,
+      "sha256": "5d20f0effc16852f99102cc0807b3430cedea35364673100329e627997d0e231",
+      "pages": 1,
+      "qr": true
+    },
+    {
+      "url": "https://kitaalef.com/coloring/water-buffalo",
+      "bytes": 122325,
+      "sha256": "0d194a586f5610e042cf2737ca16f8f53505c6803ed76b6026e9889f90858943",
+      "pages": 1,
+      "qr": true
+    },
+    {
+      "url": "https://kitaalef.com/coloring/cow",
+      "bytes": 116838,
+      "sha256": "5f3540ec2259008241ddae9c3b927c06c1f242de7e9112beede9f2056b984a1e",
+      "pages": 1,
+      "qr": true
+    },
+    {
+      "url": "https://kitaalef.com/coloring/pig-face",
+      "bytes": 124247,
+      "sha256": "782325aed5452debac0403a17c7d7f829eb425af68a90cfa4b27828ad23e1898",
+      "pages": 1,
+      "qr": true
+    },
+    {
+      "url": "https://kitaalef.com/coloring/pig",
+      "bytes": 117254,
+      "sha256": "11d0f4d280ff8a6c942d4741457e561d423f8e3b0b1f96c3d2c90af961292880",
+      "pages": 1,
+      "qr": true
+    },
+    {
+      "url": "https://kitaalef.com/coloring/boar",
+      "bytes": 117610,
+      "sha256": "06b096854cddbe37bf31c31a74a2d7898f93a83c24d2648cae1afd8be1dc89cf",
+      "pages": 1,
+      "qr": true
+    },
+    {
+      "url": "https://kitaalef.com/coloring/pig-nose",
+      "bytes": 114453,
+      "sha256": "0933213b4344807a91f75fe14b0537e1def1769e1b19a3a19545abfd95ed7450",
+      "pages": 1,
+      "qr": true
+    },
+    {
+      "url": "https://kitaalef.com/coloring/ram",
+      "bytes": 118854,
+      "sha256": "8966e158350adf6f0ac47848db283466a106fc3bb3da70e529bc9921704c8444",
+      "pages": 1,
+      "qr": true
+    },
+    {
+      "url": "https://kitaalef.com/coloring/ewe",
+      "bytes": 118312,
+      "sha256": "a7e64972b5571f1ddd1111688490a7cacd86a722c6cf09e153ea853c0597751b",
+      "pages": 1,
+      "qr": true
+    },
+    {
+      "url": "https://kitaalef.com/coloring/goat",
+      "bytes": 120368,
+      "sha256": "ab0f6effcbe76708682585e3182b22a371ee601ebb7290142a7d28b040c3d681",
+      "pages": 1,
+      "qr": true
+    },
+    {
+      "url": "https://kitaalef.com/coloring/camel",
+      "bytes": 123276,
+      "sha256": "a39d08f45e44ff7223d56e777c91cf767dc02cb347dcd0b3e62026ce2b10c68c",
+      "pages": 1,
+      "qr": true
+    },
+    {
+      "url": "https://kitaalef.com/coloring/two-hump-camel",
+      "bytes": 123755,
+      "sha256": "e7300cac46035c4afc70b84170d38ca2d65e20975fb0680d288c44aebad57c0e",
+      "pages": 1,
+      "qr": true
+    },
+    {
+      "url": "https://kitaalef.com/coloring/llama",
+      "bytes": 116027,
+      "sha256": "5a53524953f71cbd7a41ec2021330d8f39ae0aa8f4ae70c93a38a9858ac67096",
+      "pages": 1,
+      "qr": true
+    },
+    {
+      "url": "https://kitaalef.com/coloring/mammoth",
+      "bytes": 118102,
+      "sha256": "6a15bd76aa20d5da2fbf245db55e978059cf2511701a0c88733a93d91dc96484",
+      "pages": 1,
+      "qr": true
+    },
+    {
+      "url": "https://kitaalef.com/coloring/rhinoceros",
+      "bytes": 122575,
+      "sha256": "4fc4651c727652762674b38207a06e9ccd3e665d3d794c3956d25bb37e558776",
+      "pages": 1,
+      "qr": true
+    },
+    {
+      "url": "https://kitaalef.com/coloring/hippopotamus",
+      "bytes": 111254,
+      "sha256": "fc126d0ae38f0f59b4a222aba15e3c16bf746eac4a338c3c87b3543db44366ee",
+      "pages": 1,
+      "qr": true
+    },
+    {
+      "url": "https://kitaalef.com/coloring/mouse-face",
+      "bytes": 120406,
+      "sha256": "10d76cabfc8c4b31ba2580f319abef1fe6f760e3b8d1eec6bc8ce6bd33eb9a85",
+      "pages": 1,
+      "qr": true
+    },
+    {
+      "url": "https://kitaalef.com/coloring/mouse",
+      "bytes": 114385,
+      "sha256": "87b7d3e4fc45c30bd182a3bb116629eb9cdee0eef827e2746cf35b0d82f42164",
+      "pages": 1,
+      "qr": true
+    },
+    {
+      "url": "https://kitaalef.com/coloring/rat",
+      "bytes": 116209,
+      "sha256": "458feae404d8fa6c38a0a1bbf6174921350405253ab8cc4ab028efc01403c357",
+      "pages": 1,
+      "qr": true
+    },
+    {
+      "url": "https://kitaalef.com/coloring/hamster",
+      "bytes": 121689,
+      "sha256": "33c6076b8949dcd9de4a45ea6ce2287f532490d81d0786cd5f090729240a1eb6",
+      "pages": 1,
+      "qr": true
+    },
+    {
+      "url": "https://kitaalef.com/coloring/rabbit-face",
+      "bytes": 127291,
+      "sha256": "fab65741bdd30ba077119ba60d9a5b6802facc8d860e2cef5607d04ef65fdd9c",
+      "pages": 1,
+      "qr": true
+    },
+    {
+      "url": "https://kitaalef.com/coloring/chipmunk",
+      "bytes": 126912,
+      "sha256": "fd945a137a241e0ad8c17ef8529b9389df3d38644fb2656c71f980857b27dd5a",
+      "pages": 1,
+      "qr": true
+    },
+    {
+      "url": "https://kitaalef.com/coloring/beaver",
+      "bytes": 112858,
+      "sha256": "2ee3b713b5c39288c8aaa030e481bfb8a75daa5a10b459b8bea4cd44d87f09dd",
+      "pages": 1,
+      "qr": true
+    },
+    {
+      "url": "https://kitaalef.com/coloring/bat",
+      "bytes": 118441,
+      "sha256": "e5f8b21d8cc8cb24380f7ac029f6063ba7d88e79c64bf71b5957bb9139b14311",
+      "pages": 1,
+      "qr": true
+    },
+    {
+      "url": "https://kitaalef.com/coloring/bear",
+      "bytes": 120657,
+      "sha256": "38b463546e51737d93613cd7671282a587740c7d36147cf9fae56eb394529f1b",
+      "pages": 1,
+      "qr": true
+    },
+    {
+      "url": "https://kitaalef.com/coloring/polar-bear",
+      "bytes": 112878,
+      "sha256": "656ba60417988fe9f0b09da4bfad267621703ff7d693a77e2e418b74c6f1ffdd",
+      "pages": 1,
+      "qr": true
+    },
+    {
+      "url": "https://kitaalef.com/coloring/sloth",
+      "bytes": 122394,
+      "sha256": "70d2cfb802a9ef2d437bae862a7e0d25df4cf0cd9d52291fd59c855e271c9890",
+      "pages": 1,
+      "qr": true
+    },
+    {
+      "url": "https://kitaalef.com/coloring/otter",
+      "bytes": 118228,
+      "sha256": "1736ed12f8efb8978a65b014b3a36336b277eb732ed3484a6aa0c5e745d862b2",
+      "pages": 1,
+      "qr": true
+    },
+    {
+      "url": "https://kitaalef.com/coloring/skunk",
+      "bytes": 113849,
+      "sha256": "ef33cf0dcf5a6fe0abb96469f30a8ce910fed39ca052a5565e861540cbc2953d",
+      "pages": 1,
+      "qr": true
+    },
+    {
+      "url": "https://kitaalef.com/coloring/badger",
+      "bytes": 112075,
+      "sha256": "adea065522dc6880fdf18f72ca502798623ab10cc1d058538dbebb98cfca0d0c",
+      "pages": 1,
+      "qr": true
+    },
+    {
+      "url": "https://kitaalef.com/coloring/paw-prints",
+      "bytes": 122591,
+      "sha256": "71155c09d8cc26a41c816a7c1acd2ec7aa6f66962046f6a5ba7874f70ff97b83",
+      "pages": 1,
+      "qr": true
+    },
+    {
+      "url": "https://kitaalef.com/coloring/turkey",
+      "bytes": 116347,
+      "sha256": "489b3d63cae2618ed39bde50f749e2c2108fbad1d3a97615fb6f4142997857b4",
+      "pages": 1,
+      "qr": true
+    },
+    {
+      "url": "https://kitaalef.com/coloring/chicken",
+      "bytes": 117194,
+      "sha256": "a2c6c4ad364318228424e26667f93130646a83b0d9f2bb16ce1bd8c5f4d4a111",
+      "pages": 1,
+      "qr": true
+    },
+    {
+      "url": "https://kitaalef.com/coloring/rooster",
+      "bytes": 119249,
+      "sha256": "e4fd7309b6a15ba594f1aa89909cd295ccc635d1bf59e16926b6c36aa70a807f",
+      "pages": 1,
+      "qr": true
+    },
+    {
+      "url": "https://kitaalef.com/coloring/hatching-chick",
+      "bytes": 116403,
+      "sha256": "fa4cc7843e491bacb01f7d6173c5d62827b49a9f6de04f7da55f6f1a2d3586bf",
+      "pages": 1,
+      "qr": true
+    },
+    {
+      "url": "https://kitaalef.com/coloring/baby-chick",
+      "bytes": 112233,
+      "sha256": "9612c77cd7baec4abb1a44be5cd01a659bf9f60b7025d030e93bb0c44d2440a3",
+      "pages": 1,
+      "qr": true
+    },
+    {
+      "url": "https://kitaalef.com/coloring/front-facing-baby-chick",
+      "bytes": 114796,
+      "sha256": "1cd3b58f2f5911e1febadc20f1a5d6be1312362dd3fe3fc9faf09328c48b54b0",
+      "pages": 1,
+      "qr": true
+    },
+    {
+      "url": "https://kitaalef.com/coloring/bird",
+      "bytes": 109857,
+      "sha256": "1407ff6b1c4a07c4b1e2a51e6dd9723517b78eb56c3fa67b0e9448df97babf98",
+      "pages": 1,
+      "qr": true
+    },
+    {
+      "url": "https://kitaalef.com/coloring/eagle",
+      "bytes": 117794,
+      "sha256": "b2d9fb5bcf231f5fabeef08f981a99dc4e2cb7c07e4da96508bbb1606b715cea",
+      "pages": 1,
+      "qr": true
+    },
+    {
+      "url": "https://kitaalef.com/coloring/swan",
+      "bytes": 114200,
+      "sha256": "7abd31ddbb622e68bb4795e8a8e0cc1db1c81bcabff97d2710986405288197d9",
+      "pages": 1,
+      "qr": true
+    },
+    {
+      "url": "https://kitaalef.com/coloring/dodo",
+      "bytes": 115823,
+      "sha256": "49c399460a12f9db5d4da789952ca66738625fd1ab28fea6f7def1529785725a",
+      "pages": 1,
+      "qr": true
+    },
+    {
+      "url": "https://kitaalef.com/coloring/feather",
+      "bytes": 112037,
+      "sha256": "7f20d2c2a5dec2cd3c7423f0d629a6f0e327eb60132bc24d21ab260e02d8531e",
+      "pages": 1,
+      "qr": true
+    },
+    {
+      "url": "https://kitaalef.com/coloring/parrot",
+      "bytes": 113819,
+      "sha256": "1acaa02f9b249bbdb89f9f244aec835528990934cd0d792ac890b6f1782cc69c",
+      "pages": 1,
+      "qr": true
+    },
+    {
+      "url": "https://kitaalef.com/coloring/wing",
+      "bytes": 109357,
+      "sha256": "2e4a6e93cef00081fede3edfca98028eaaff041871c6d3cfd61a9258f221eb82",
+      "pages": 1,
+      "qr": true
+    },
+    {
+      "url": "https://kitaalef.com/coloring/goose",
+      "bytes": 110851,
+      "sha256": "f92287ab45045b673823bb0e5d3502f3f9d04111a235345147e864d11e50521f",
+      "pages": 1,
+      "qr": true
+    },
+    {
+      "url": "https://kitaalef.com/coloring/phoenix",
+      "bytes": 116777,
+      "sha256": "3ebc4a15c926b129088011b5073e4107db945bdc7d89bbb9c3185eec3b09fb52",
+      "pages": 1,
+      "qr": true
+    },
+    {
+      "url": "https://kitaalef.com/coloring/frog",
+      "bytes": 115771,
+      "sha256": "cba7d23570b6e1e59ea00048ba17ded31fd3bef57597d0a25c1d3fe9f539f44d",
+      "pages": 1,
+      "qr": true
+    },
+    {
+      "url": "https://kitaalef.com/coloring/crocodile",
+      "bytes": 108707,
+      "sha256": "4cad9c3324130ae0c9e8541cfce6b9a3d72151f058d2bfd038a7f6413320ebfb",
+      "pages": 1,
+      "qr": true
+    },
+    {
+      "url": "https://kitaalef.com/coloring/lizard",
+      "bytes": 103182,
+      "sha256": "ad48c55fbcb76943f2348100caa77606dbc028207b51d92bb2f26a43fc308adb",
+      "pages": 1,
+      "qr": true
+    },
+    {
+      "url": "https://kitaalef.com/coloring/snake",
+      "bytes": 112085,
+      "sha256": "860d9c6fddc2f6e77c79aa8846d4df55ad7b1380414866fc7e4cd70bbc4f3e10",
+      "pages": 1,
+      "qr": true
+    },
+    {
+      "url": "https://kitaalef.com/coloring/dragon-face",
+      "bytes": 124524,
+      "sha256": "e696cdbd15978408b4b4fb41065a451ed5b3d059a94d72e5acd7fd062687d892",
+      "pages": 1,
+      "qr": true
+    },
+    {
+      "url": "https://kitaalef.com/coloring/dragon",
+      "bytes": 123123,
+      "sha256": "cc36d56a6469db5c12a5c0add76968d5b65f74ad0e8a050488da8d84dfb3daf5",
+      "pages": 1,
+      "qr": true
+    },
+    {
+      "url": "https://kitaalef.com/coloring/spouting-whale",
+      "bytes": 119103,
+      "sha256": "6a118200afb11981effb680b2e7c9c8c43421b26e4ea20f73e4515858936eef9",
+      "pages": 1,
+      "qr": true
+    },
+    {
+      "url": "https://kitaalef.com/coloring/orca",
+      "bytes": 110915,
+      "sha256": "5d91282a8046bacc7a8126dad840a336f977f387517d2351c77ad88e45a29bee",
+      "pages": 1,
+      "qr": true
+    },
+    {
+      "url": "https://kitaalef.com/coloring/seal",
+      "bytes": 114822,
+      "sha256": "a2919f9a092f31aba7c522590a789d81c4b74e7072c891c8ff02c31d142e029b",
+      "pages": 1,
+      "qr": true
+    },
+    {
+      "url": "https://kitaalef.com/coloring/fish",
+      "bytes": 111488,
+      "sha256": "576a8f35c1f93dafc331c4cd60846a691dc2e124bd279626387155f2393f7700",
+      "pages": 1,
+      "qr": true
+    },
+    {
+      "url": "https://kitaalef.com/coloring/tropical-fish",
+      "bytes": 124765,
+      "sha256": "c6622c614acaea6ab8fc0778ccc801540dc0abb4e985159f46622d169de7690d",
+      "pages": 1,
+      "qr": true
+    },
+    {
+      "url": "https://kitaalef.com/coloring/blowfish",
+      "bytes": 122825,
+      "sha256": "e866873f936e3e1c6dd2c3b7979643d88ace02506e9f0332ce11064c2de1de7d",
+      "pages": 1,
+      "qr": true
+    },
+    {
+      "url": "https://kitaalef.com/coloring/shark",
+      "bytes": 110227,
+      "sha256": "bb8b213d161eeb8bd8f3102a5a4d0d513c4f02f45beb2f4be3b0d3d350fe7fa9",
+      "pages": 1,
+      "qr": true
+    },
+    {
+      "url": "https://kitaalef.com/coloring/spiral-shell",
+      "bytes": 106147,
+      "sha256": "3a801a187a42a26c6c895a57907371b7d4db814d915fbf207e660289e1efc622",
+      "pages": 1,
+      "qr": true
+    },
+    {
+      "url": "https://kitaalef.com/coloring/coral",
+      "bytes": 123608,
+      "sha256": "e31830a7e1abf577e0faba52b83bacf818713a06f4275013945d487f0f294cbc",
+      "pages": 1,
+      "qr": true
+    },
+    {
+      "url": "https://kitaalef.com/coloring/jellyfish",
+      "bytes": 117066,
+      "sha256": "862a805e2b2424f08b9f67cce03a5ca2c653ea83907d27d71c2408131f92d631",
+      "pages": 1,
+      "qr": true
+    },
+    {
+      "url": "https://kitaalef.com/coloring/crab",
+      "bytes": 121711,
+      "sha256": "e3b1b999dd1842bbd9d928c7abac0de38407a7ab08049fe9dd4e82bcb597b531",
+      "pages": 1,
+      "qr": true
+    },
+    {
+      "url": "https://kitaalef.com/coloring/lobster",
+      "bytes": 126089,
+      "sha256": "b4b7667d76ca04529415aa6a90d90f891c92d37661082cd93e8bb1bb548a54d4",
+      "pages": 1,
+      "qr": true
+    },
+    {
+      "url": "https://kitaalef.com/coloring/shrimp",
+      "bytes": 119843,
+      "sha256": "878e440a1de6d4e189e0c0694c184e1cdca21af6670363538fb52231bfddbbb1",
+      "pages": 1,
+      "qr": true
+    },
+    {
+      "url": "https://kitaalef.com/coloring/squid",
+      "bytes": 120059,
+      "sha256": "7dfb4cac4dd8bcec892ed8c1fd605cf864166bb041f62d92c721a7d76f6ff484",
+      "pages": 1,
+      "qr": true
+    },
+    {
+      "url": "https://kitaalef.com/coloring/oyster",
+      "bytes": 127989,
+      "sha256": "21297f6ed1af7d8318321f1f98a0ea6d4a0a4c2d165be617b68e6a24293698a4",
+      "pages": 1,
+      "qr": true
+    },
+    {
+      "url": "https://kitaalef.com/coloring/snail",
+      "bytes": 110924,
+      "sha256": "f6f18cbdbfa2fa71cca24fab1b48a0bca462426447425f8ef78619405b7eb852",
+      "pages": 1,
+      "qr": true
+    },
+    {
+      "url": "https://kitaalef.com/coloring/bug",
+      "bytes": 117795,
+      "sha256": "bc0314a0e989bfe135679a3d76b579971791aca9c49f3ab3181cd84bac141896",
+      "pages": 1,
+      "qr": true
+    },
+    {
+      "url": "https://kitaalef.com/coloring/sunflower",
+      "bytes": 121943,
+      "sha256": "89833b07638e891cc230fbe60fef2716a0d01b076a0ca30629d6a9f6cc146471",
+      "pages": 1,
+      "qr": true
+    },
+    {
+      "url": "https://kitaalef.com/coloring/tulip",
+      "bytes": 115667,
+      "sha256": "53dc351c8066724838a5fb35f99decc88fe7b61d2ffc9550c74f1963c92e943a",
+      "pages": 1,
+      "qr": true
+    },
+    {
+      "url": "https://kitaalef.com/coloring/deciduous-tree",
+      "bytes": 110055,
+      "sha256": "de9fa6a2d2e6cfa9ecaaac8f8ca6412c17f9ed32d31b01c4f66e48e49159a8d8",
+      "pages": 1,
+      "qr": true
+    },
+    {
+      "url": "https://kitaalef.com/coloring/cactus",
+      "bytes": 111673,
+      "sha256": "5a9b50447708917e6719d02ba8702dd7424c23d2beda924576439085de6573e5",
+      "pages": 1,
+      "qr": true
+    },
+    {
+      "url": "https://kitaalef.com/coloring/palm-tree",
+      "bytes": 115271,
+      "sha256": "5923922939a3cc83cfdbf8ef9422282b70456d8ec7155977d6f84f40d6dbdd1e",
+      "pages": 1,
+      "qr": true
+    },
+    {
+      "url": "https://kitaalef.com/coloring/bouquet",
+      "bytes": 126737,
+      "sha256": "9891087c23a695d8fb11ffc182f5a14c141b46d8a8ef322b63ca81ecb83df4d8",
+      "pages": 1,
+      "qr": true
+    },
+    {
+      "url": "https://kitaalef.com/coloring/cherry-blossom",
+      "bytes": 118509,
+      "sha256": "f4b9a81eab25f34bc9e0dc34238f4f0760e0829b2d7ad3c20af63975a70e5e1d",
+      "pages": 1,
+      "qr": true
+    },
+    {
+      "url": "https://kitaalef.com/coloring/white-flower",
+      "bytes": 121914,
+      "sha256": "afbf49555d35ece1f8adb3f9cce68611cb811f01b69b5eb6eef7b33a16e163c9",
+      "pages": 1,
+      "qr": true
+    },
+    {
+      "url": "https://kitaalef.com/coloring/lotus",
+      "bytes": 116616,
+      "sha256": "058f7c8cf1f625894d034f605264e887ef0b2afe2c7f605a1c243ac2bc4eba65",
+      "pages": 1,
+      "qr": true
+    },
+    {
+      "url": "https://kitaalef.com/coloring/rosette",
+      "bytes": 123170,
+      "sha256": "2f125758d4b2569da8f28adee4ceb70a887bac548b8b5f0fccce019331abad6e",
+      "pages": 1,
+      "qr": true
+    },
+    {
+      "url": "https://kitaalef.com/coloring/rose",
+      "bytes": 116778,
+      "sha256": "1c6ab0f18057da3f562674e5395bd16ddb4f7c212b5571ccf9c8b4f8fa02214a",
+      "pages": 1,
+      "qr": true
+    },
+    {
+      "url": "https://kitaalef.com/coloring/wilted-flower",
+      "bytes": 121550,
+      "sha256": "2dac4e14e1dca6204c10eea1cce2aa3a167113e5dd15ac55a1bb241bf17f00a2",
+      "pages": 1,
+      "qr": true
+    },
+    {
+      "url": "https://kitaalef.com/coloring/hibiscus",
+      "bytes": 114968,
+      "sha256": "7dda72493b973864e7e5323a4e829da2456b4d8843319c663d595d3b746441c2",
+      "pages": 1,
+      "qr": true
+    },
+    {
+      "url": "https://kitaalef.com/coloring/blossom",
+      "bytes": 114594,
+      "sha256": "849eab12ae6c999e1dc860cc05d6eafcc555cf2ea3c05ab867807f2c47908256",
+      "pages": 1,
+      "qr": true
+    },
+    {
+      "url": "https://kitaalef.com/coloring/hyacinth",
+      "bytes": 110642,
+      "sha256": "223a213b9d22d992cb908454673fbcbb3e0ff6bfb919625003c26c380d508a30",
+      "pages": 1,
+      "qr": true
+    },
+    {
+      "url": "https://kitaalef.com/coloring/seedling",
+      "bytes": 101711,
+      "sha256": "4ff9d5c364946ad77278cbcd3913e7c19ec266b5e39518512fc059d96aa435b9",
+      "pages": 1,
+      "qr": true
+    },
+    {
+      "url": "https://kitaalef.com/coloring/potted-plant",
+      "bytes": 112662,
+      "sha256": "1490a13b1db4129220989e42bae428742992ca420ea973ffca7547b7c3faaaaf",
+      "pages": 1,
+      "qr": true
+    },
+    {
+      "url": "https://kitaalef.com/coloring/evergreen-tree",
+      "bytes": 110329,
+      "sha256": "aad942461813dd174eb91f27918c7d9ae38c5b0dfa0a1db93fe38ef522356374",
+      "pages": 1,
+      "qr": true
+    },
+    {
+      "url": "https://kitaalef.com/coloring/sheaf-of-rice",
+      "bytes": 116159,
+      "sha256": "09388fde855de6ddcad7846a01abbe184e60c2f579ae55bbca73ea55eb74acf2",
+      "pages": 1,
+      "qr": true
+    },
+    {
+      "url": "https://kitaalef.com/coloring/herb",
+      "bytes": 108615,
+      "sha256": "a533d70a4fcf75f8402a5f009ccd56d22b0ababb9a0fde86d13749d9c30b658a",
+      "pages": 1,
+      "qr": true
+    },
+    {
+      "url": "https://kitaalef.com/coloring/shamrock",
+      "bytes": 110756,
+      "sha256": "af683c5a57218655e659754155342d4f9bd8403b2a756affb95ab891699ac244",
+      "pages": 1,
+      "qr": true
+    },
+    {
+      "url": "https://kitaalef.com/coloring/four-leaf-clover",
+      "bytes": 112572,
+      "sha256": "6e9993c7aecb6d5b2255bd0048a82161745b54cf76bd58703a7ff0a88903b32a",
+      "pages": 1,
+      "qr": true
+    },
+    {
+      "url": "https://kitaalef.com/coloring/maple-leaf",
+      "bytes": 113557,
+      "sha256": "dac9d11018b19443e6755cea02c8a0df25715d825cd60463b3f15fc08ade3f34",
+      "pages": 1,
+      "qr": true
+    },
+    {
+      "url": "https://kitaalef.com/coloring/fallen-leaf",
+      "bytes": 106018,
+      "sha256": "adb43d242c97beabfaa174e2f96eac5d44385feffb1f1c8767464e6e81850b51",
+      "pages": 1,
+      "qr": true
+    },
+    {
+      "url": "https://kitaalef.com/coloring/peach",
+      "bytes": 116113,
+      "sha256": "6bfcd5738723a4fbf057fbe48d39c15d7252e8218db9662b225403e4d977762b",
+      "pages": 1,
+      "qr": true
+    },
+    {
+      "url": "https://kitaalef.com/coloring/carrot",
+      "bytes": 109026,
+      "sha256": "301388197fc405f3ecc14eb20501c2240e301b4d53211853122d92fdf34c8c88",
+      "pages": 1,
+      "qr": true
+    },
+    {
+      "url": "https://kitaalef.com/coloring/grapes",
+      "bytes": 122385,
+      "sha256": "4684f5b2b34952cbfb832504bd0feea977993d8fd949c3555b72fcfd22b13e2a",
+      "pages": 1,
+      "qr": true
+    },
+    {
+      "url": "https://kitaalef.com/coloring/melon",
+      "bytes": 117380,
+      "sha256": "9b130ab32446947c061a8594d1745c06a267829adf939101795e580da9e7ec94",
+      "pages": 1,
+      "qr": true
+    },
+    {
+      "url": "https://kitaalef.com/coloring/watermelon",
+      "bytes": 113234,
+      "sha256": "6c30860f3b0e43cc8755505e79c548c8075a0319cb6bff4031d80e5cc3b030d8",
+      "pages": 1,
+      "qr": true
+    },
+    {
+      "url": "https://kitaalef.com/coloring/tangerine",
+      "bytes": 108524,
+      "sha256": "f13530a0973c9f74f187be53788d2c3749d1083f74df5c0c6370773b08bdbff0",
+      "pages": 1,
+      "qr": true
+    },
+    {
+      "url": "https://kitaalef.com/coloring/lemon",
+      "bytes": 106948,
+      "sha256": "c2dbae0a4ad385f26354e7bd2d00407b444497629c31b0d87486b481317a6e6d",
+      "pages": 1,
+      "qr": true
+    },
+    {
+      "url": "https://kitaalef.com/coloring/lime",
+      "bytes": 103816,
+      "sha256": "090a9f2c6d86d545dcfc13e5127546d0f69c1f486b6864a67a22c5586d95dbc1",
+      "pages": 1,
+      "qr": true
+    },
+    {
+      "url": "https://kitaalef.com/coloring/banana",
+      "bytes": 111282,
+      "sha256": "eef64c4f583a275ae0042ef3802a9b08a2fcd8790b0f3ab60ea98ca7c6ed53fa",
+      "pages": 1,
+      "qr": true
+    },
+    {
+      "url": "https://kitaalef.com/coloring/pineapple",
+      "bytes": 112346,
+      "sha256": "c08960d1013d847f9873c1bb3a52b9da3cb95f0c5efca86c5d68622e7b7d4112",
+      "pages": 1,
+      "qr": true
+    },
+    {
+      "url": "https://kitaalef.com/coloring/mango",
+      "bytes": 110373,
+      "sha256": "2650a8a429e1e37208bdae0eba32403522776ad9302cc5b9cec0b74ae7333d80",
+      "pages": 1,
+      "qr": true
+    },
+    {
+      "url": "https://kitaalef.com/coloring/red-apple",
+      "bytes": 109772,
+      "sha256": "c265d3fb0599f7aa185e9ae83c4df517c997962709bb29005e8eb6954a90e83b",
+      "pages": 1,
+      "qr": true
+    },
+    {
+      "url": "https://kitaalef.com/coloring/green-apple",
+      "bytes": 110077,
+      "sha256": "fc46cc2757d488220ca7a712ccd85d35c191a876a245f15e27624f171c8e5eb7",
+      "pages": 1,
+      "qr": true
+    },
+    {
+      "url": "https://kitaalef.com/coloring/pear",
+      "bytes": 106699,
+      "sha256": "7db17b3a64b8842c05ca9433b8d84c97bf412371c8341633bb3252db323b814c",
+      "pages": 1,
+      "qr": true
+    },
+    {
+      "url": "https://kitaalef.com/coloring/cherries",
+      "bytes": 114693,
+      "sha256": "1d00de86bb3e702f6ad8a3e6177d7e8e86a23d260394f6a462ff7f3fa2ab0f41",
+      "pages": 1,
+      "qr": true
+    },
+    {
+      "url": "https://kitaalef.com/coloring/strawberry",
+      "bytes": 112148,
+      "sha256": "1b85935e4030c152b6df46aadf681bffa48ad0235ee92dc202ae0280abcb13e2",
+      "pages": 1,
+      "qr": true
+    },
+    {
+      "url": "https://kitaalef.com/coloring/blueberries",
+      "bytes": 115097,
+      "sha256": "b4797979da2f0b98c02b283ad8cce9d8060a563ff30c6fb674cfe6ec65385018",
+      "pages": 1,
+      "qr": true
+    },
+    {
+      "url": "https://kitaalef.com/coloring/kiwi-fruit",
+      "bytes": 120422,
+      "sha256": "e2c11647375195127f1a996d8a6ea1abd8c74d517837a3f39e4a891223bfbbf0",
+      "pages": 1,
+      "qr": true
+    },
+    {
+      "url": "https://kitaalef.com/coloring/tomato",
+      "bytes": 112312,
+      "sha256": "03bc33313f90ae300834bfbb79bfeddb1fa8b5ace4c3b16479ec05c522478c85",
+      "pages": 1,
+      "qr": true
+    },
+    {
+      "url": "https://kitaalef.com/coloring/olive",
+      "bytes": 108715,
+      "sha256": "76864633e405e8c0466149b5d413aa171507323e645a2cc0e43c283f18344562",
+      "pages": 1,
+      "qr": true
+    },
+    {
+      "url": "https://kitaalef.com/coloring/coconut",
+      "bytes": 115329,
+      "sha256": "40ffbfc2d63ae4918390a4979c6b5df07f8c1349bd241225a5d27477be4abab3",
+      "pages": 1,
+      "qr": true
+    },
+    {
+      "url": "https://kitaalef.com/coloring/avocado",
+      "bytes": 112321,
+      "sha256": "0a4fd0fa85668a00fe7a13f55398d613c38bdbfacc176539bfd475079749becd",
+      "pages": 1,
+      "qr": true
+    },
+    {
+      "url": "https://kitaalef.com/coloring/eggplant",
+      "bytes": 110212,
+      "sha256": "2420b3eeb50bff9bb0d7dc457788eb8578c921e05fa9d2abfbbf78ad4bfed9fc",
+      "pages": 1,
+      "qr": true
+    },
+    {
+      "url": "https://kitaalef.com/coloring/potato",
+      "bytes": 110439,
+      "sha256": "4ab0143323f4fa2d01704f3cd857ce5c348c0e862b97a5e678728e6c33b4eebc",
+      "pages": 1,
+      "qr": true
+    },
+    {
+      "url": "https://kitaalef.com/coloring/ear-of-corn",
+      "bytes": 110087,
+      "sha256": "d3a302a66e652618b424bd95d6803cd69692cbf66c1e94b5fd8467db0bb70c4a",
+      "pages": 1,
+      "qr": true
+    },
+    {
+      "url": "https://kitaalef.com/coloring/hot-pepper",
+      "bytes": 107154,
+      "sha256": "146215f7f12cb8a02cc273234e8d80597298d5721c11cef68fe7f762e5443e46",
+      "pages": 1,
+      "qr": true
+    },
+    {
+      "url": "https://kitaalef.com/coloring/bell-pepper",
+      "bytes": 112292,
+      "sha256": "c84b7cb85cb80d47a69c4e966e248a90934e4e385d5eb6d35d5720bcc47e8dc6",
+      "pages": 1,
+      "qr": true
+    },
+    {
+      "url": "https://kitaalef.com/coloring/cucumber",
+      "bytes": 108034,
+      "sha256": "44547faf6966d6098e16ab4b3bb5c24049fcb26ebb97344d34cdf4b91a8a255e",
+      "pages": 1,
+      "qr": true
+    },
+    {
+      "url": "https://kitaalef.com/coloring/leafy-green",
+      "bytes": 105986,
+      "sha256": "4e7260ade140a6315df9f288a29c1a70197afdd8acfeff68348319c85a3606e2",
+      "pages": 1,
+      "qr": true
+    },
+    {
+      "url": "https://kitaalef.com/coloring/broccoli",
+      "bytes": 106632,
+      "sha256": "a5028d60258b41e3dc63362e7fb8be1a5f531b91c330539d2e43e973a3698fde",
+      "pages": 1,
+      "qr": true
+    },
+    {
+      "url": "https://kitaalef.com/coloring/garlic",
+      "bytes": 117039,
+      "sha256": "7c635cebbdef4374c2fc19d47964e649d84c07e31994f38471bcf5190b4af64f",
+      "pages": 1,
+      "qr": true
+    },
+    {
+      "url": "https://kitaalef.com/coloring/onion",
+      "bytes": 121608,
+      "sha256": "cdc289b04bb5320968b7382a18784b7cf9ff8fd0f8e91e3bf2c5e229a15fe57a",
+      "pages": 1,
+      "qr": true
+    },
+    {
+      "url": "https://kitaalef.com/coloring/peanuts",
+      "bytes": 107961,
+      "sha256": "865e72857bac862e6aba91ea08e90088f8a487858add5c470bbcfcfd9905c463",
+      "pages": 1,
+      "qr": true
+    },
+    {
+      "url": "https://kitaalef.com/coloring/beans",
+      "bytes": 114212,
+      "sha256": "b0ec17562bab583a8cf4a74f43515ac946432c19000d0c81b6473a59b5b868bf",
+      "pages": 1,
+      "qr": true
+    },
+    {
+      "url": "https://kitaalef.com/coloring/chestnut",
+      "bytes": 114353,
+      "sha256": "fad28bbec3a8bd9be8bfd4e450516f40ff81f92c23d2516a4dc0b17e2cfa9606",
+      "pages": 1,
+      "qr": true
+    },
+    {
+      "url": "https://kitaalef.com/coloring/ginger-root",
+      "bytes": 116489,
+      "sha256": "7a23c33c951383a93a0f3036157acbe86c7b20e7b1387c2d7392dde2ac70e014",
+      "pages": 1,
+      "qr": true
+    },
+    {
+      "url": "https://kitaalef.com/coloring/pea-pod",
+      "bytes": 115861,
+      "sha256": "8b8cf5d8d7b1f7959659fe638421cd262d45ccdf26b126a97b0ae5cd069f1417",
+      "pages": 1,
+      "qr": true
+    },
+    {
+      "url": "https://kitaalef.com/coloring/brown-mushroom",
+      "bytes": 106309,
+      "sha256": "5efd7e15c92b327f51f8b5ccf16dcc96a6a3868c538e8175d0a3dc6b6552a724",
+      "pages": 1,
+      "qr": true
+    },
+    {
+      "url": "https://kitaalef.com/coloring/ice-cream",
+      "bytes": 107136,
+      "sha256": "26c22760345f0acd706e4817a0e54590e823b8475ece110e7e68b94e27487f8e",
+      "pages": 1,
+      "qr": true
+    },
+    {
+      "url": "https://kitaalef.com/coloring/doughnut",
+      "bytes": 130850,
+      "sha256": "98b1e770f709d46549c905a124239f89e1963549630211ff06a594ff07578ccf",
+      "pages": 1,
+      "qr": true
+    },
+    {
+      "url": "https://kitaalef.com/coloring/cupcake",
+      "bytes": 120143,
+      "sha256": "f986cd6d4855243bf41e02e3e1a55bd1c237de0551229287864f2dba548402d2",
+      "pages": 1,
+      "qr": true
+    },
+    {
+      "url": "https://kitaalef.com/coloring/cup-with-straw",
+      "bytes": 105408,
+      "sha256": "9428db825de62850a5e55c25e786e5bc1da9d391055fdeace57028eeeee08c1a",
+      "pages": 1,
+      "qr": true
+    },
+    {
+      "url": "https://kitaalef.com/coloring/bread",
+      "bytes": 100085,
+      "sha256": "df57e71e4f1783742dc57d2d3f2a0140411dab5aafbfde043fd1a5588ba2ae2c",
+      "pages": 1,
+      "qr": true
+    },
+    {
+      "url": "https://kitaalef.com/coloring/pancakes",
+      "bytes": 117482,
+      "sha256": "540cd775f54f38aa38a1302c46cb1f4a97b60d4efe4d6a81c29f16c0c792da1a",
+      "pages": 1,
+      "qr": true
+    },
+    {
+      "url": "https://kitaalef.com/coloring/pizza",
+      "bytes": 115235,
+      "sha256": "aa6e2cc8474f8f29b56dbec2cd91d15304edcc0a02fdab168702d1575d337920",
+      "pages": 1,
+      "qr": true
+    },
+    {
+      "url": "https://kitaalef.com/coloring/birthday-cake",
+      "bytes": 110457,
+      "sha256": "fc8b6acb38928acb5c8500cb1e41d0c0c12050e760a96fadba787f6cca195e53",
+      "pages": 1,
+      "qr": true
+    },
+    {
+      "url": "https://kitaalef.com/coloring/croissant",
+      "bytes": 109169,
+      "sha256": "13c478c5fb51be2895c57801dfc284165b5bee0e66748ba2e6f5239a9c439841",
+      "pages": 1,
+      "qr": true
+    },
+    {
+      "url": "https://kitaalef.com/coloring/baguette-bread",
+      "bytes": 110292,
+      "sha256": "4a4ea8d64379d3b7f33935b363c721a4d8a8eb98f5d30560abb6f2f1dd885fb3",
+      "pages": 1,
+      "qr": true
+    },
+    {
+      "url": "https://kitaalef.com/coloring/flatbread",
+      "bytes": 110590,
+      "sha256": "0f21256d4c500130fbb1cf37bc8e336239a1f58fbf29d4e8f5dc19dd2026ef8d",
+      "pages": 1,
+      "qr": true
+    },
+    {
+      "url": "https://kitaalef.com/coloring/pretzel",
+      "bytes": 129606,
+      "sha256": "9aac48a0c107e1614b47826876455ada6500d356b7130a066cf562cff14076c8",
+      "pages": 1,
+      "qr": true
+    },
+    {
+      "url": "https://kitaalef.com/coloring/bagel",
+      "bytes": 119408,
+      "sha256": "a15fcdb4ddcb7b23a5e3601592b12773ee6d4f8e9febaeca9ac85957fbf5e4a4",
+      "pages": 1,
+      "qr": true
+    },
+    {
+      "url": "https://kitaalef.com/coloring/waffle",
+      "bytes": 116890,
+      "sha256": "8f50b394fcb74e38d38899f2175d6b6ccff5700bd301969dc9a2efe407884956",
+      "pages": 1,
+      "qr": true
+    },
+    {
+      "url": "https://kitaalef.com/coloring/cheese-wedge",
+      "bytes": 112132,
+      "sha256": "aae8d9715fb12cfd813651f142eac084b1b07a313e1b03278cbe37496395d96a",
+      "pages": 1,
+      "qr": true
+    },
+    {
+      "url": "https://kitaalef.com/coloring/meat-on-bone",
+      "bytes": 111315,
+      "sha256": "7f8f07cee68dc7522219e40e7d1766b3d4c7eb1f34178bce37d4e15fe4326fb2",
+      "pages": 1,
+      "qr": true
+    },
+    {
+      "url": "https://kitaalef.com/coloring/poultry-leg",
+      "bytes": 105002,
+      "sha256": "69c2422bea5575a529146d888a83c3926ca32cf7d35796526f97603b9cb874b8",
+      "pages": 1,
+      "qr": true
+    },
+    {
+      "url": "https://kitaalef.com/coloring/cut-of-meat",
+      "bytes": 116990,
+      "sha256": "2b324ac85a0b51f143d171a2d2a76c8bb7734675acf546e5e778fb7b33150a66",
+      "pages": 1,
+      "qr": true
+    },
+    {
+      "url": "https://kitaalef.com/coloring/bacon",
+      "bytes": 125199,
+      "sha256": "babc12ff93507a4f0c87f085ad5f16b3aac56e8ef8357ce33364a68984188a87",
+      "pages": 1,
+      "qr": true
+    },
+    {
+      "url": "https://kitaalef.com/coloring/hamburger",
+      "bytes": 105910,
+      "sha256": "62eb6b3f53816ccfef5d958eee8f2f6d232bcbc42ff4f13a723dc762c7d69b72",
+      "pages": 1,
+      "qr": true
+    },
+    {
+      "url": "https://kitaalef.com/coloring/french-fries",
+      "bytes": 108360,
+      "sha256": "b8b22021288ae9bdc2dbbc9a1d903f43925fba60601a5f19bc1370f3672fe38b",
+      "pages": 1,
+      "qr": true
+    },
+    {
+      "url": "https://kitaalef.com/coloring/hot-dog",
+      "bytes": 108238,
+      "sha256": "a997df778a7d72ec7420b70ee79f26e5f09e9632fcf160af86aa7eb4478a58f8",
+      "pages": 1,
+      "qr": true
+    },
+    {
+      "url": "https://kitaalef.com/coloring/sandwich",
+      "bytes": 123625,
+      "sha256": "ff7f21e0e401cbfe4d3e50572a0cf94db77e47796f812c1f3263f7f9a2bdec94",
+      "pages": 1,
+      "qr": true
+    },
+    {
+      "url": "https://kitaalef.com/coloring/taco",
+      "bytes": 113702,
+      "sha256": "2fc5e99633be3b01e243a59f94bb769ce5261e34358277efd70b8d2b606abcb9",
+      "pages": 1,
+      "qr": true
+    },
+    {
+      "url": "https://kitaalef.com/coloring/burrito",
+      "bytes": 113343,
+      "sha256": "15d90cad6be3a3b020d9d8683a35ee49da9e177ba71240d0a596bed29c7133d9",
+      "pages": 1,
+      "qr": true
+    },
+    {
+      "url": "https://kitaalef.com/coloring/tamale",
+      "bytes": 110435,
+      "sha256": "3ebf659936466b060cc0467452a9bc1e9c3e2dcd1f14c8b4c77ddb86fb263fa2",
+      "pages": 1,
+      "qr": true
+    },
+    {
+      "url": "https://kitaalef.com/coloring/stuffed-flatbread",
+      "bytes": 117963,
+      "sha256": "f1a31543c6b8d60bbaa4be389ee718ede8e62138f5963fa7513b48c54a5828ef",
+      "pages": 1,
+      "qr": true
+    },
+    {
+      "url": "https://kitaalef.com/coloring/falafel",
+      "bytes": 127389,
+      "sha256": "a67351430d402f9964caefd484a2455ee1ee66c0fec6e866bfc0532132c07898",
+      "pages": 1,
+      "qr": true
+    },
+    {
+      "url": "https://kitaalef.com/coloring/egg",
+      "bytes": 109100,
+      "sha256": "b5adeb218a12be0f8a17ac423f2348d66fa4b72955fbf2e15d5cbcde160700b7",
+      "pages": 1,
+      "qr": true
+    },
+    {
+      "url": "https://kitaalef.com/coloring/cooking",
+      "bytes": 121641,
+      "sha256": "99748f462ae5f09fe37ababebe6a9b60a20f6ba5953a3932bb2e60572ddd2959",
+      "pages": 1,
+      "qr": true
+    },
+    {
+      "url": "https://kitaalef.com/coloring/shallow-pan-of-food",
+      "bytes": 118931,
+      "sha256": "39f7b9fc5f0f2650762078d8cf8ab43a1a8b032d3d3bbd822695fcea79c17a2a",
+      "pages": 1,
+      "qr": true
+    },
+    {
+      "url": "https://kitaalef.com/coloring/pot-of-food",
+      "bytes": 112590,
+      "sha256": "ea6cf0028c144b4a0f70f8ede8cb3a2ee3c85334031603bef8f0bd7e90b85e9e",
+      "pages": 1,
+      "qr": true
+    },
+    {
+      "url": "https://kitaalef.com/coloring/fondue",
+      "bytes": 112552,
+      "sha256": "8b8eb10281e3e95ee729295b2fda62d8079c30042bf666bbbbe3f00a276c1101",
+      "pages": 1,
+      "qr": true
+    },
+    {
+      "url": "https://kitaalef.com/coloring/bowl-with-spoon",
+      "bytes": 107665,
+      "sha256": "6c8c6681544283ddee1deefc91c06826497998aafda2e81ee846308463e63a19",
+      "pages": 1,
+      "qr": true
+    },
+    {
+      "url": "https://kitaalef.com/coloring/green-salad",
+      "bytes": 112241,
+      "sha256": "fe365eb0ff934083393e5befc1d516241a667bc4cab44b4b277246a3b52dc90b",
+      "pages": 1,
+      "qr": true
+    },
+    {
+      "url": "https://kitaalef.com/coloring/popcorn",
+      "bytes": 103826,
+      "sha256": "c58b5fb882f08507e7973c2c8e150625205930f90f48a9c4aa03d935007f227d",
+      "pages": 1,
+      "qr": true
+    },
+    {
+      "url": "https://kitaalef.com/coloring/butter",
+      "bytes": 98241,
+      "sha256": "b1ed5573bd8ff77238be56f94dae0e824577324bc48a9ebbf60a6ded9006ea69",
+      "pages": 1,
+      "qr": true
+    },
+    {
+      "url": "https://kitaalef.com/coloring/salt",
+      "bytes": 103847,
+      "sha256": "94d7616114cb382d1a15a7164c9acbd300fc9365996e5d546e057f45ea9c630f",
+      "pages": 1,
+      "qr": true
+    },
+    {
+      "url": "https://kitaalef.com/coloring/canned-food",
+      "bytes": 103821,
+      "sha256": "7742a1ca0449639f3ff3518450f44cef2d01bb5ce82fead67df2f7b0dec1a28a",
+      "pages": 1,
+      "qr": true
+    },
+    {
+      "url": "https://kitaalef.com/coloring/bento-box",
+      "bytes": 111966,
+      "sha256": "a066fbf567d65cba54fef0c22203e3ee4275f3c5d0d5cbe9301fa09866b14446",
+      "pages": 1,
+      "qr": true
+    },
+    {
+      "url": "https://kitaalef.com/coloring/rice-cracker",
+      "bytes": 114521,
+      "sha256": "2c6f855889c30f9bd19261b339ac1ded27fd800b8ec25050b7ed3f42d1c850b6",
+      "pages": 1,
+      "qr": true
+    },
+    {
+      "url": "https://kitaalef.com/coloring/rice-ball",
+      "bytes": 115480,
+      "sha256": "b6e3ac421ff760af2f75c9a340e949bb2ef3bd7bee18b0b71087bbb9a4d434f9",
+      "pages": 1,
+      "qr": true
+    },
+    {
+      "url": "https://kitaalef.com/coloring/cooked-rice",
+      "bytes": 111157,
+      "sha256": "62cda92c0b3c34295f15510c9daa190329031bd392a0dca44f2dfb79878dc8b2",
+      "pages": 1,
+      "qr": true
+    },
+    {
+      "url": "https://kitaalef.com/coloring/curry-rice",
+      "bytes": 126840,
+      "sha256": "75f3abf5845f01e119f5a7099fbb37404c02623dcbbb51770931a21b8f1c6630",
+      "pages": 1,
+      "qr": true
+    },
+    {
+      "url": "https://kitaalef.com/coloring/steaming-bowl",
+      "bytes": 104817,
+      "sha256": "597d0b1ea6c19fc2688553299134d150b29e824ee3f1dbb3ef9e0d94534259e7",
+      "pages": 1,
+      "qr": true
+    },
+    {
+      "url": "https://kitaalef.com/coloring/spaghetti",
+      "bytes": 116673,
+      "sha256": "835383962f1462ff0fe0b4143359dbc272a2653702fa245cd6644c7760423b48",
+      "pages": 1,
+      "qr": true
+    },
+    {
+      "url": "https://kitaalef.com/coloring/roasted-sweet-potato",
+      "bytes": 112257,
+      "sha256": "c45ea126ee089e3f2c5f9be1450c8b410b4284baf63315fd79e06f5eba1f391c",
+      "pages": 1,
+      "qr": true
+    },
+    {
+      "url": "https://kitaalef.com/coloring/bicycle",
+      "bytes": 111430,
+      "sha256": "4a03f00ccfb72fe9a92e911f88f636b1481f6bfca70db83a79cf419a9179a060",
+      "pages": 1,
+      "qr": true
+    },
+    {
+      "url": "https://kitaalef.com/coloring/airplane",
+      "bytes": 110722,
+      "sha256": "fa3f972f826c3d6b48e380e30926c14a5d91a4b32c81cdb30dc9992726416a2b",
+      "pages": 1,
+      "qr": true
+    },
+    {
+      "url": "https://kitaalef.com/coloring/helicopter",
+      "bytes": 107579,
+      "sha256": "5a7eac1d3174a2fa036c44839a508b2a4c3dfce45473c5c6c3e2682c0d5cefa8",
+      "pages": 1,
+      "qr": true
+    },
+    {
+      "url": "https://kitaalef.com/coloring/sailboat",
+      "bytes": 105802,
+      "sha256": "5b23203f055cfee65854538a35b8168acbfd235381564ae4bbbed49b795027e9",
+      "pages": 1,
+      "qr": true
+    },
+    {
+      "url": "https://kitaalef.com/coloring/canoe",
+      "bytes": 107398,
+      "sha256": "3e7402d19d38c1c0a98030205f5a121602d1017ba29b2c4bed052455097c7f5c",
+      "pages": 1,
+      "qr": true
+    },
+    {
+      "url": "https://kitaalef.com/coloring/rocket",
+      "bytes": 118649,
+      "sha256": "39ba270b66efc35e180d7d4ca3db933ea22a167052e0d4930b6b96ead491d0be",
+      "pages": 1,
+      "qr": true
+    },
+    {
+      "url": "https://kitaalef.com/coloring/fire-engine",
+      "bytes": 106240,
+      "sha256": "f3bb3ccc2b2e898e74ddad79c3f4e3ef65246d77d5b76d36ac617b4472767248",
+      "pages": 1,
+      "qr": true
+    },
+    {
+      "url": "https://kitaalef.com/coloring/tractor",
+      "bytes": 114605,
+      "sha256": "6f7606fc279420e0da82505d597deb00a71e89a23b1945622b2295c44bd7acd6",
+      "pages": 1,
+      "qr": true
+    },
+    {
+      "url": "https://kitaalef.com/coloring/locomotive",
+      "bytes": 107934,
+      "sha256": "4dfb2e15050149ce1d384729d3dd049e4cbd287c604c02906fc3e83cd10df1b6",
+      "pages": 1,
+      "qr": true
+    },
+    {
+      "url": "https://kitaalef.com/coloring/railway-car",
+      "bytes": 105330,
+      "sha256": "bb983f0fdc13c6c885fa329129a118dad3a0bd9276b390bb6717a46bbbece1dd",
+      "pages": 1,
+      "qr": true
+    },
+    {
+      "url": "https://kitaalef.com/coloring/high-speed-train",
+      "bytes": 101501,
+      "sha256": "8f66b1934edded9518394a0d4d10217aa65079362bf4e44517acc2482db9da93",
+      "pages": 1,
+      "qr": true
+    },
+    {
+      "url": "https://kitaalef.com/coloring/bullet-train",
+      "bytes": 104129,
+      "sha256": "602be9760b27fa6ce9608c0e9b62eeab0034ce9f20335d863a6e2d996464e8c9",
+      "pages": 1,
+      "qr": true
+    },
+    {
+      "url": "https://kitaalef.com/coloring/train",
+      "bytes": 101438,
+      "sha256": "687367d8e33fc47f3a33e5af9cf109f2794ccb157071feaff6244c281cf42e51",
+      "pages": 1,
+      "qr": true
+    },
+    {
+      "url": "https://kitaalef.com/coloring/metro",
+      "bytes": 98511,
+      "sha256": "68379e3ea1d0ce3a59981866cc20b62c9e0073c53298a7ca301620d09cafefff",
+      "pages": 1,
+      "qr": true
+    },
+    {
+      "url": "https://kitaalef.com/coloring/light-rail",
+      "bytes": 101581,
+      "sha256": "b5ea32bcc299d4edd790ed87fe672e6910ee0d554f34d15d0af97fd80adefc1e",
+      "pages": 1,
+      "qr": true
+    },
+    {
+      "url": "https://kitaalef.com/coloring/station",
+      "bytes": 107374,
+      "sha256": "fbd1e8538673e46a87e1eb44d570f0edd7bf71f27013e9491dd957a1e26c414c",
+      "pages": 1,
+      "qr": true
+    },
+    {
+      "url": "https://kitaalef.com/coloring/tram",
+      "bytes": 101158,
+      "sha256": "5c7275f1311fe7ed9540d4416ea019018f02e27902c0e33630884cfba93b6e02",
+      "pages": 1,
+      "qr": true
+    },
+    {
+      "url": "https://kitaalef.com/coloring/monorail",
+      "bytes": 103358,
+      "sha256": "69f1e1d1b1edd6d7e8e4887750d6555b8669f34c4b251c592e3c6596b73b81a8",
+      "pages": 1,
+      "qr": true
+    },
+    {
+      "url": "https://kitaalef.com/coloring/mountain-railway",
+      "bytes": 107579,
+      "sha256": "108aa28850104dafccc3abd009ee9930091f110786f96ef617051226c6a47f0b",
+      "pages": 1,
+      "qr": true
+    },
+    {
+      "url": "https://kitaalef.com/coloring/tram-car",
+      "bytes": 103512,
+      "sha256": "1507c4c4feaeae7ec90bfa4039b7094d6a5c929d7343ab2da950e67f3e8a04e5",
+      "pages": 1,
+      "qr": true
+    },
+    {
+      "url": "https://kitaalef.com/coloring/bus",
+      "bytes": 105258,
+      "sha256": "7c1e19094f953e4979c8ea697d94b3845c551c94062eec92ae08622accd9462b",
+      "pages": 1,
+      "qr": true
+    },
+    {
+      "url": "https://kitaalef.com/coloring/oncoming-bus",
+      "bytes": 103769,
+      "sha256": "026f701e3f15b6eb356ff7a212eb54041cb34b6f16a8ea3a2ef859712bc853b6",
+      "pages": 1,
+      "qr": true
+    },
+    {
+      "url": "https://kitaalef.com/coloring/trolleybus",
+      "bytes": 105757,
+      "sha256": "ee73fd3b13f4e18eb76b5f363cf9686706388eb2438ebeae4900c67e342b2502",
+      "pages": 1,
+      "qr": true
+    },
+    {
+      "url": "https://kitaalef.com/coloring/minibus",
+      "bytes": 109245,
+      "sha256": "b597ba892f24fa58af766a495c01f54951aabe31a1d06d59d2860486a83c98ef",
+      "pages": 1,
+      "qr": true
+    },
+    {
+      "url": "https://kitaalef.com/coloring/ambulance",
+      "bytes": 105868,
+      "sha256": "91378ee99f6fd367a8a18991e724600d0dfeb8ce3d10f833a94208c6dfbc0793",
+      "pages": 1,
+      "qr": true
+    },
+    {
+      "url": "https://kitaalef.com/coloring/police-car",
+      "bytes": 109389,
+      "sha256": "d04a14f0fa8342e4b8875ee4021c59c1382198a7b20ac9154a5fde1eb13b37b4",
+      "pages": 1,
+      "qr": true
+    },
+    {
+      "url": "https://kitaalef.com/coloring/oncoming-police-car",
+      "bytes": 105985,
+      "sha256": "7e23d855b8a5b454bcf41474d7ae84a86a9f710cd1c70387cfd527fb5d6d3902",
+      "pages": 1,
+      "qr": true
+    },
+    {
+      "url": "https://kitaalef.com/coloring/taxi",
+      "bytes": 109097,
+      "sha256": "009b1298c1a96c0ae641f034caffe06a8f6815cec719b86e3c1023ffd83d5528",
+      "pages": 1,
+      "qr": true
+    },
+    {
+      "url": "https://kitaalef.com/coloring/automobile",
+      "bytes": 107610,
+      "sha256": "7e57514e1df7854ca18cce7bf7cd088cbfa4e53d11374fce2d178be74a89d1b0",
+      "pages": 1,
+      "qr": true
+    },
+    {
+      "url": "https://kitaalef.com/coloring/oncoming-automobile",
+      "bytes": 104140,
+      "sha256": "77c04209f72eec8b7cb5d75f3a15f39305a22d0a39491a133cc173a98c87b0ec",
+      "pages": 1,
+      "qr": true
+    },
+    {
+      "url": "https://kitaalef.com/coloring/sport-utility-vehicle",
+      "bytes": 110995,
+      "sha256": "8e0a9e23f1dc6982049afa0aced34492f86ddf11ccb2c6f4fce797f7377657b7",
+      "pages": 1,
+      "qr": true
+    },
+    {
+      "url": "https://kitaalef.com/coloring/pickup-truck",
+      "bytes": 106017,
+      "sha256": "9cb357a72ffb69dd95e002a4a1928212e4952bf43dd60c49bcc936f4cf3da2ff",
+      "pages": 1,
+      "qr": true
+    },
+    {
+      "url": "https://kitaalef.com/coloring/delivery-truck",
+      "bytes": 108319,
+      "sha256": "9deed95c7a8eb31055d078cb36e2d890eaa1d9bd4bc13718b118d6900565cb7d",
+      "pages": 1,
+      "qr": true
+    },
+    {
+      "url": "https://kitaalef.com/coloring/articulated-lorry",
+      "bytes": 104992,
+      "sha256": "5fcb3ccb6aab2ab51ef13d7e463813e1f53f3f999ca191dbb2b4ac7c6ef52c3b",
+      "pages": 1,
+      "qr": true
+    },
+    {
+      "url": "https://kitaalef.com/coloring/racing-car",
+      "bytes": 102932,
+      "sha256": "8defa9afdd35df238e73e655b00b48a69e618f75f8555bc752d0723c6c97de1b",
+      "pages": 1,
+      "qr": true
+    },
+    {
+      "url": "https://kitaalef.com/coloring/motorcycle",
+      "bytes": 117856,
+      "sha256": "576e14fe8cbf3662e68bd15fff0979a33d5aca73e42c585b266722f87c8401f1",
+      "pages": 1,
+      "qr": true
+    },
+    {
+      "url": "https://kitaalef.com/coloring/motor-scooter",
+      "bytes": 112143,
+      "sha256": "15d439b364264c67c3b7ed5fafc5e26bc0f17f6ec0fb95e2741bf46344e835d2",
+      "pages": 1,
+      "qr": true
+    },
+    {
+      "url": "https://kitaalef.com/coloring/manual-wheelchair",
+      "bytes": 110683,
+      "sha256": "370db36a252e9f06dd59309276967f39e85832019d3075ad217e9af2217684cc",
+      "pages": 1,
+      "qr": true
+    },
+    {
+      "url": "https://kitaalef.com/coloring/motorized-wheelchair",
+      "bytes": 116683,
+      "sha256": "172d35c7021ace31a9ad44bc48e2f4c8a35933e1bf3f4bb565a9da32fc3cadda",
+      "pages": 1,
+      "qr": true
+    },
+    {
+      "url": "https://kitaalef.com/coloring/auto-rickshaw",
+      "bytes": 110651,
+      "sha256": "1913b3414c662320b66fa1b5750945a4549e04589b8394de180731ef3be8a22c",
+      "pages": 1,
+      "qr": true
+    },
+    {
+      "url": "https://kitaalef.com/coloring/kick-scooter",
+      "bytes": 108386,
+      "sha256": "3eb59f0b7cc9e8214715720b5273d31dcafdb9a1748bdeda4253dc7b0f8d74e4",
+      "pages": 1,
+      "qr": true
+    },
+    {
+      "url": "https://kitaalef.com/coloring/skateboard",
+      "bytes": 94634,
+      "sha256": "8d3e7844fe466978c9ca1069ecf6716937d7d1db78e38dc99f751f27c47cce33",
+      "pages": 1,
+      "qr": true
+    },
+    {
+      "url": "https://kitaalef.com/coloring/yarn",
+      "bytes": 132990,
+      "sha256": "abec63be02fe681aceb06d3b67ba7b70f6ca5816692d026f826ff6f267467f21",
+      "pages": 1,
+      "qr": true
+    },
+    {
+      "url": "https://kitaalef.com/coloring/artist-palette",
+      "bytes": 115014,
+      "sha256": "242dfebd15c124737822b09f33c9a1b1a2bef19077b9eddf43af3102b7bf3bcb",
+      "pages": 1,
+      "qr": true
+    },
+    {
+      "url": "https://kitaalef.com/coloring/framed-picture",
+      "bytes": 105730,
+      "sha256": "1a64b6ededd4e119eb0a910791082102a56c51d250619fffd59d68fbbb7fb509",
+      "pages": 1,
+      "qr": true
+    },
+    {
+      "url": "https://kitaalef.com/coloring/performing-arts",
+      "bytes": 126022,
+      "sha256": "ab1d12f23cd96055e66b8b1191ddc55cda6cf192fb6986be21baabc3771647e9",
+      "pages": 1,
+      "qr": true
+    },
+    {
+      "url": "https://kitaalef.com/coloring/sewing-needle",
+      "bytes": 112636,
+      "sha256": "02a8b514113a7a30e0d405a955542842021d65f044fbfd917fa7d08d8a5bfe72",
+      "pages": 1,
+      "qr": true
+    },
+    {
+      "url": "https://kitaalef.com/coloring/thread",
+      "bytes": 99449,
+      "sha256": "b074a9854484913e35f8833089d25a6b57b9f262da78290632317caa682d512f",
+      "pages": 1,
+      "qr": true
+    },
+    {
+      "url": "https://kitaalef.com/coloring/guitar",
+      "bytes": 112108,
+      "sha256": "31da36835944158d64cd5ddc8bb4eb1cc31c645a313a09317463d491d028fffb",
+      "pages": 1,
+      "qr": true
+    },
+    {
+      "url": "https://kitaalef.com/coloring/violin",
+      "bytes": 114679,
+      "sha256": "820d07a1c9405d456df07623ae21290052feb9613530bff4a86a982bd790ff20",
+      "pages": 1,
+      "qr": true
+    },
+    {
+      "url": "https://kitaalef.com/coloring/drum",
+      "bytes": 103978,
+      "sha256": "5f454cac238188f023883e9a4f4b9a6ef997de2dc144b30c41e746a341b25079",
+      "pages": 1,
+      "qr": true
+    },
+    {
+      "url": "https://kitaalef.com/coloring/musical-keyboard",
+      "bytes": 100760,
+      "sha256": "e5101cbe0c2b37f9d3182f694335fdec3610603b86d05906b4963fc1adf0b128",
+      "pages": 1,
+      "qr": true
+    },
+    {
+      "url": "https://kitaalef.com/coloring/flute",
+      "bytes": 111248,
+      "sha256": "2fdd7dd740a63d01772901be632accf484a570c625c8edbff9db6db348f2373e",
+      "pages": 1,
+      "qr": true
+    },
+    {
+      "url": "https://kitaalef.com/coloring/trumpet",
+      "bytes": 116750,
+      "sha256": "b9374c5019543016a22d8eec70148af25dc51d51a0f626e4337a9a405eae2ed6",
+      "pages": 1,
+      "qr": true
+    },
+    {
+      "url": "https://kitaalef.com/coloring/saxophone",
+      "bytes": 114637,
+      "sha256": "15ce45c270cfd0c10781f0546576288ff85f6de498d153938913dc770a307d1b",
+      "pages": 1,
+      "qr": true
+    },
+    {
+      "url": "https://kitaalef.com/coloring/knot",
+      "bytes": 122399,
+      "sha256": "b40763ebad68f31cddb03964e82ed2eda5ff8bb8c8808b7f01b28d3e4bf0bd0a",
+      "pages": 1,
+      "qr": true
+    },
+    {
+      "url": "https://kitaalef.com/coloring/trombone",
+      "bytes": 131551,
+      "sha256": "42f77ea191a1f25b3af8c05bab989f000c1d3482377ff12bc39ef34a492a6629",
+      "pages": 1,
+      "qr": true
+    },
+    {
+      "url": "https://kitaalef.com/coloring/accordion",
+      "bytes": 128746,
+      "sha256": "5df2e03b9155af97f918a2d4d358aa4dea91835f0e7b951c5c944b4bbb97a0d0",
+      "pages": 1,
+      "qr": true
+    },
+    {
+      "url": "https://kitaalef.com/coloring/banjo",
+      "bytes": 107770,
+      "sha256": "05437371b4f207990a0b53d1a47d58db41070d71d4ffe96f6c82b2df34c3c081",
+      "pages": 1,
+      "qr": true
+    },
+    {
+      "url": "https://kitaalef.com/coloring/long-drum",
+      "bytes": 115964,
+      "sha256": "684e0301c4eb0066c90533c9b4473532f581e811a6b9a29e614012fd5394464e",
+      "pages": 1,
+      "qr": true
+    },
+    {
+      "url": "https://kitaalef.com/coloring/maracas",
+      "bytes": 123729,
+      "sha256": "83843cad7619584878c10fec058f9b2ee69489871b352fe8efce9dbe03c70060",
+      "pages": 1,
+      "qr": true
+    },
+    {
+      "url": "https://kitaalef.com/coloring/soccer-ball",
+      "bytes": 118075,
+      "sha256": "5e2e79f0b9075e7b74b82d5ff1aa11fbcdb2f5e778a28d0441487a3a7d06e0fb",
+      "pages": 1,
+      "qr": true
+    },
+    {
+      "url": "https://kitaalef.com/coloring/goal-net",
+      "bytes": 106795,
+      "sha256": "c990f2cc4b7b5be8c02f6ab9b89fefe183a487053f8cbf5ddc4f036f1fa3c5d0",
+      "pages": 1,
+      "qr": true
+    },
+    {
+      "url": "https://kitaalef.com/coloring/kite",
+      "bytes": 112453,
+      "sha256": "1cc975042d7372c60a31eb9cbc74e87e2d839bf735000cd7930a29c2499f2dde",
+      "pages": 1,
+      "qr": true
+    },
+    {
+      "url": "https://kitaalef.com/coloring/teddy-bear",
+      "bytes": 132034,
+      "sha256": "6bd0b2a5595b3a7572a38401c3680d07c29b9a19348569864202762522e9b6fb",
+      "pages": 1,
+      "qr": true
+    },
+    {
+      "url": "https://kitaalef.com/coloring/puzzle-piece",
+      "bytes": 108452,
+      "sha256": "7f7c9afbf1e1b77886b0953a852063d068dd5de958b54f7032443a58ac43d03b",
+      "pages": 1,
+      "qr": true
+    },
+    {
+      "url": "https://kitaalef.com/coloring/baseball",
+      "bytes": 124448,
+      "sha256": "14c7c6232428009a6fa4ae3e4ced19bb18cde1b43ea154140c831e7feeb3641b",
+      "pages": 1,
+      "qr": true
+    },
+    {
+      "url": "https://kitaalef.com/coloring/softball",
+      "bytes": 128605,
+      "sha256": "860a94dd939cf209b5bd634b48df06d555e85e1e517efad5f696d58a7db84d09",
+      "pages": 1,
+      "qr": true
+    },
+    {
+      "url": "https://kitaalef.com/coloring/basketball",
+      "bytes": 123403,
+      "sha256": "d8759bba7dad72d8820f676dc6606b52fa99b6092fcc49453e3401e6e7772339",
+      "pages": 1,
+      "qr": true
+    },
+    {
+      "url": "https://kitaalef.com/coloring/volleyball",
+      "bytes": 133249,
+      "sha256": "b8eb14f2b885bf90ab121790f833c0972df2e44bd46e4d20497e602522969caa",
+      "pages": 1,
+      "qr": true
+    },
+    {
+      "url": "https://kitaalef.com/coloring/american-football",
+      "bytes": 115114,
+      "sha256": "525f552e7f70f77584068399910d55b198af36d728522006e0274bf8e965160b",
+      "pages": 1,
+      "qr": true
+    },
+    {
+      "url": "https://kitaalef.com/coloring/rugby-football",
+      "bytes": 117388,
+      "sha256": "2b411ad4ce115ab80182bb01d12f0fd58033053647c64184573a3e4cef607ffb",
+      "pages": 1,
+      "qr": true
+    },
+    {
+      "url": "https://kitaalef.com/coloring/tennis",
+      "bytes": 121533,
+      "sha256": "adc8296924f174aa3e4f1a676dabec584687b50570a54236116dfcc4052854dc",
+      "pages": 1,
+      "qr": true
+    },
+    {
+      "url": "https://kitaalef.com/coloring/flying-disc",
+      "bytes": 114393,
+      "sha256": "7a52becdd3f1cef664f7566b5f8e22187a8f2e5315723742eb3352cd7d8738e7",
+      "pages": 1,
+      "qr": true
+    },
+    {
+      "url": "https://kitaalef.com/coloring/bowling",
+      "bytes": 135653,
+      "sha256": "b22401a6973d0c65bae52075e0c05caf814c8ef25c7797188f9171acc07ff305",
+      "pages": 1,
+      "qr": true
+    },
+    {
+      "url": "https://kitaalef.com/coloring/cricket-game",
+      "bytes": 103085,
+      "sha256": "0a6dce5f91d6a2bdeefdf8fe59446338f40bd57ade1dd39266caea54fc5a11b9",
+      "pages": 1,
+      "qr": true
+    },
+    {
+      "url": "https://kitaalef.com/coloring/field-hockey",
+      "bytes": 115601,
+      "sha256": "9e24597afc2cca9f29f750d5092216b0c485aa6a878dea0464ec935721fdd4a2",
+      "pages": 1,
+      "qr": true
+    },
+    {
+      "url": "https://kitaalef.com/coloring/ice-hockey",
+      "bytes": 112270,
+      "sha256": "b3b0c9ae2df104f0c719925c12e5843c742ffd62dc13e4b32555e3887fd08003",
+      "pages": 1,
+      "qr": true
+    },
+    {
+      "url": "https://kitaalef.com/coloring/lacrosse",
+      "bytes": 104729,
+      "sha256": "d85ca9564a12fda65dcf1060cdba2f9d8fc2bffd61cc1d8f910e166bf2d98503",
+      "pages": 1,
+      "qr": true
+    },
+    {
+      "url": "https://kitaalef.com/coloring/ping-pong",
+      "bytes": 115210,
+      "sha256": "6e6b9ab5ddd64c3c9471452d6d3ddfdea47941fb861fd0c954cc6337706759f4",
+      "pages": 1,
+      "qr": true
+    },
+    {
+      "url": "https://kitaalef.com/coloring/badminton",
+      "bytes": 105537,
+      "sha256": "25c2b2577e63ff76637ee42c7b4635427fc671f4d9dea91380e25cbd797b64a1",
+      "pages": 1,
+      "qr": true
+    },
+    {
+      "url": "https://kitaalef.com/coloring/boxing-glove",
+      "bytes": 111826,
+      "sha256": "53fa299b0ef8c9dfa343f6e0f7a7aef54d13a8ade951d2233d6fde0fcbeb263c",
+      "pages": 1,
+      "qr": true
+    },
+    {
+      "url": "https://kitaalef.com/coloring/martial-arts-uniform",
+      "bytes": 128414,
+      "sha256": "1343d5ee95c1e0e3c5478a23f24c61577c3a799f3f3361d4bdae839fcce8e63f",
+      "pages": 1,
+      "qr": true
+    },
+    {
+      "url": "https://kitaalef.com/coloring/flag-in-hole",
+      "bytes": 103304,
+      "sha256": "0e25eb6baf1118fbdde1208a4673db194d1319ca19b923cd26176af0416acb64",
+      "pages": 1,
+      "qr": true
+    },
+    {
+      "url": "https://kitaalef.com/coloring/ice-skate",
+      "bytes": 110719,
+      "sha256": "1fe4d45b4a0202ca3b143cd14c6ef937e7778f680639687af86e7e6bfafaf48b",
+      "pages": 1,
+      "qr": true
+    },
+    {
+      "url": "https://kitaalef.com/coloring/fishing-pole",
+      "bytes": 122233,
+      "sha256": "389fe6710158150a0ae9cfca4fae2992c75c9b85d40471093e768fba2be9efc3",
+      "pages": 1,
+      "qr": true
+    },
+    {
+      "url": "https://kitaalef.com/coloring/diving-mask",
+      "bytes": 115652,
+      "sha256": "b47a9d60569ab3ec139dd2ead42edfab52e1d791d9f6f138616e5a7bd5a45328",
+      "pages": 1,
+      "qr": true
+    },
+    {
+      "url": "https://kitaalef.com/coloring/running-shirt",
+      "bytes": 117468,
+      "sha256": "13020a7d671cb39fb842a393d25f641be3f41136789c0316e3496de196bc9262",
+      "pages": 1,
+      "qr": true
+    },
+    {
+      "url": "https://kitaalef.com/coloring/skis",
+      "bytes": 122040,
+      "sha256": "1c157dfa81af2f946e0de5bc69d83ae7f886042d39ebecf46214e1e6cace5904",
+      "pages": 1,
+      "qr": true
+    },
+    {
+      "url": "https://kitaalef.com/coloring/sled",
+      "bytes": 99205,
+      "sha256": "550117ca056da50b3710f0d1127074fbd9488c5261dfbc69ec4f1b094c9abb63",
+      "pages": 1,
+      "qr": true
+    },
+    {
+      "url": "https://kitaalef.com/coloring/curling-stone",
+      "bytes": 103505,
+      "sha256": "e5e6db902773a883cdca5a481fe2e854fa62a006cfd1eb0d28089655d81c0f8e",
+      "pages": 1,
+      "qr": true
+    },
+    {
+      "url": "https://kitaalef.com/coloring/bullseye",
+      "bytes": 142660,
+      "sha256": "ebfba8d0bba33c5060ae83c5641e939567b7680569f7550855a50b99e515cdd4",
+      "pages": 1,
+      "qr": true
+    },
+    {
+      "url": "https://kitaalef.com/coloring/yo-yo",
+      "bytes": 120185,
+      "sha256": "d028f6525462c7a85affd5914b8dffd0a214c85f2805e4997c6d9048569685a4",
+      "pages": 1,
+      "qr": true
+    },
+    {
+      "url": "https://kitaalef.com/coloring/rainbow",
+      "bytes": 134018,
+      "sha256": "6ef60f6df1a0c005fe09546aaaa47c605e10470a7a1f3ae4a4670a9798fbd94d",
+      "pages": 1,
+      "qr": true
+    },
+    {
+      "url": "https://kitaalef.com/coloring/sun",
+      "bytes": 124945,
+      "sha256": "2b1567958f4bd31be449257745b80010daa767496ce1eba5b7ca84eb1866ba67",
+      "pages": 1,
+      "qr": true
+    },
+    {
+      "url": "https://kitaalef.com/coloring/cloud-with-rain",
+      "bytes": 114344,
+      "sha256": "e9f2c18e25a81b0c30af445b06baf362daa8b166b5dc37905bf12a342cd6ef83",
+      "pages": 1,
+      "qr": true
+    },
+    {
+      "url": "https://kitaalef.com/coloring/snowman",
+      "bytes": 122151,
+      "sha256": "ebd7c6dd239e0197e49394642898056cac832684e96bcef5d3108275f93a15ac",
+      "pages": 1,
+      "qr": true
+    },
+    {
+      "url": "https://kitaalef.com/coloring/umbrella",
+      "bytes": 122439,
+      "sha256": "ba89afd84f76183c5fbc035ff7fff7829b1f88f6690038963c8d0efc30325001",
+      "pages": 1,
+      "qr": true
+    },
+    {
+      "url": "https://kitaalef.com/coloring/snow-capped-mountain",
+      "bytes": 110332,
+      "sha256": "644223b8e21cbaaea5d1a620c5b594005b6d1fd79ee4cba5cc5f111d6e8edceb",
+      "pages": 1,
+      "qr": true
+    },
+    {
+      "url": "https://kitaalef.com/coloring/mountain",
+      "bytes": 101787,
+      "sha256": "0b14112278cc035b469f32775add201246a97a9f5ab453b60595984f5d4f7445",
+      "pages": 1,
+      "qr": true
+    },
+    {
+      "url": "https://kitaalef.com/coloring/landslide",
+      "bytes": 120570,
+      "sha256": "fd11925a90b00ba5204aac3e65b2232e9fbc73df922399957139447bf3e8b2aa",
+      "pages": 1,
+      "qr": true
+    },
+    {
+      "url": "https://kitaalef.com/coloring/volcano",
+      "bytes": 118254,
+      "sha256": "d789194eb1a11e6383c7e75a1f13b6e14f5a581ea6dc5d6bcabfe387ae1139e0",
+      "pages": 1,
+      "qr": true
+    },
+    {
+      "url": "https://kitaalef.com/coloring/mount-fuji",
+      "bytes": 106153,
+      "sha256": "4ca2b2144f2d9377bf283eb59892ef21dbf8e5d15ac7f075718c4c0b9b28409c",
+      "pages": 1,
+      "qr": true
+    },
+    {
+      "url": "https://kitaalef.com/coloring/camping",
+      "bytes": 111427,
+      "sha256": "846a33ba245c14224461e2e1a631caca44d8531a32c7ef4d846ffeb6d9fc59f1",
+      "pages": 1,
+      "qr": true
+    },
+    {
+      "url": "https://kitaalef.com/coloring/beach-with-umbrella",
+      "bytes": 111203,
+      "sha256": "cfbf4c31cf219ba989cc7474b9994f0e2d32a0037342238c59ec5e2620f54d90",
+      "pages": 1,
+      "qr": true
+    },
+    {
+      "url": "https://kitaalef.com/coloring/desert",
+      "bytes": 108035,
+      "sha256": "6ccfd629e9e532b191f41e23d985248f364e0e3a42a78f2c88289a2c5202ab6a",
+      "pages": 1,
+      "qr": true
+    },
+    {
+      "url": "https://kitaalef.com/coloring/desert-island",
+      "bytes": 124960,
+      "sha256": "69a5d38d95b7bcfac6b1ceed4747defa1be642d3fd3fcbcb67e9b51c925eecb2",
+      "pages": 1,
+      "qr": true
+    },
+    {
+      "url": "https://kitaalef.com/coloring/national-park",
+      "bytes": 111386,
+      "sha256": "4e1f5148825e0ee8d47cde56c6eb5b52cb381e014a700b54a131ff426a807c8a",
+      "pages": 1,
+      "qr": true
+    },
+    {
+      "url": "https://kitaalef.com/coloring/new-moon",
+      "bytes": 102798,
+      "sha256": "a3127684526637c36af7eec17cbd6fe0d2038a86569c8d59465b410d26abfc8e",
+      "pages": 1,
+      "qr": true
+    },
+    {
+      "url": "https://kitaalef.com/coloring/waxing-crescent-moon",
+      "bytes": 111133,
+      "sha256": "a9a0f54e34a33bac9c7e52ff4379e50c0b6199d03340eab029b3ee87b96dd11f",
+      "pages": 1,
+      "qr": true
+    },
+    {
+      "url": "https://kitaalef.com/coloring/first-quarter-moon",
+      "bytes": 109883,
+      "sha256": "884b8acaac9288499540b0721e764493725f06d851dab8f293c4964dd729f270",
+      "pages": 1,
+      "qr": true
+    },
+    {
+      "url": "https://kitaalef.com/coloring/waxing-gibbous-moon",
+      "bytes": 112192,
+      "sha256": "16fa9dc775769103fe6a22aba5e80f48b729407bc71d46184b336103af66e43a",
+      "pages": 1,
+      "qr": true
+    },
+    {
+      "url": "https://kitaalef.com/coloring/full-moon",
+      "bytes": 110385,
+      "sha256": "c9cab883f7e458c2b10321567a218ba17a2e6f5915f06f822e41a2c7f373019e",
+      "pages": 1,
+      "qr": true
+    },
+    {
+      "url": "https://kitaalef.com/coloring/waning-gibbous-moon",
+      "bytes": 112219,
+      "sha256": "355f4f03db0a68a130dfb37843af6310179d696e5bc4cb83800f635cf6094eae",
+      "pages": 1,
+      "qr": true
+    },
+    {
+      "url": "https://kitaalef.com/coloring/last-quarter-moon",
+      "bytes": 109599,
+      "sha256": "3e520dba887e1aa328822d3ebcafbbb0d9f35f994fa3cdba319a83f7aad551ad",
+      "pages": 1,
+      "qr": true
+    },
+    {
+      "url": "https://kitaalef.com/coloring/waning-crescent-moon",
+      "bytes": 111428,
+      "sha256": "9e5b714851db0a0a8506bfba3adb7b85ea6a4007ee4a7e756c0b9e30060c5444",
+      "pages": 1,
+      "qr": true
+    },
+    {
+      "url": "https://kitaalef.com/coloring/crescent-moon",
+      "bytes": 115244,
+      "sha256": "9e0314463be6379f3ece359d8087a35654941f72c3953c3707c530117b2a4720",
+      "pages": 1,
+      "qr": true
+    },
+    {
+      "url": "https://kitaalef.com/coloring/crayon",
+      "bytes": 97817,
+      "sha256": "6331a056a1d4f95352ee5f7243e9bfb002ffa64412571caf195e0a05fbbf70c2",
+      "pages": 1,
+      "qr": true
+    },
+    {
+      "url": "https://kitaalef.com/coloring/pencil",
+      "bytes": 100350,
+      "sha256": "85b6937eab7c448c58597ac45771cd942335b6a05d51309ae8450655f8d50d58",
+      "pages": 1,
+      "qr": true
+    },
+    {
+      "url": "https://kitaalef.com/coloring/basket",
+      "bytes": 115895,
+      "sha256": "502f366124e3c8677bbde9b9a1bed88f9f81c3b0774c59275f8d7bc319260be7",
+      "pages": 1,
+      "qr": true
+    },
+    {
+      "url": "https://kitaalef.com/coloring/chair",
+      "bytes": 110766,
+      "sha256": "eef7c0ee284812540b92c8d00e33ab9257f35d25a1a7615e9acd21d38a15cb5c",
+      "pages": 1,
+      "qr": true
+    },
+    {
+      "url": "https://kitaalef.com/coloring/toothbrush",
+      "bytes": 104364,
+      "sha256": "43d64ba539a1a8c8f1f5700b3295121f4cbfd289d21f47545b4910bc71df30ee",
+      "pages": 1,
+      "qr": true
+    },
+    {
+      "url": "https://kitaalef.com/coloring/broom",
+      "bytes": 111039,
+      "sha256": "f14f8eda4609bd95a91dd0885c05e773944ad371f44dc948422dfb6a6020e797",
+      "pages": 1,
+      "qr": true
+    },
+    {
+      "url": "https://kitaalef.com/coloring/bed",
+      "bytes": 97596,
+      "sha256": "9035f0317e553dc54cfe9a2dffeac01201c5cf209eefebc5bf6d14299f37e565",
+      "pages": 1,
+      "qr": true
+    },
+    {
+      "url": "https://kitaalef.com/coloring/bathtub",
+      "bytes": 105273,
+      "sha256": "9db280573f03cc6de46aedb2572a034583b2e9b7cfe52a6682172b1a5c68ade6",
+      "pages": 1,
+      "qr": true
+    },
+    {
+      "url": "https://kitaalef.com/coloring/sponge",
+      "bytes": 113141,
+      "sha256": "97f5366a1193efc28d57bb9296e32035d9840c2fc7f3daa233da3adebe7f8123",
+      "pages": 1,
+      "qr": true
+    },
+    {
+      "url": "https://kitaalef.com/coloring/wastebasket",
+      "bytes": 119025,
+      "sha256": "d2568be5c3ae43ec76564aa1594ee4c53a1016e121cad0c58ccc619876e9c73c",
+      "pages": 1,
+      "qr": true
+    },
+    {
+      "url": "https://kitaalef.com/coloring/backpack",
+      "bytes": 109851,
+      "sha256": "6c3704060763c283267a0f35e8d4fbd48fed3667aa2788f8cad695807ca81cd2",
+      "pages": 1,
+      "qr": true
+    },
+    {
+      "url": "https://kitaalef.com/coloring/scarf",
+      "bytes": 107435,
+      "sha256": "e64d89bf58fcfe6318e46bf44aedeff0c609f22ba5a5a4019975494483cd40aa",
+      "pages": 1,
+      "qr": true
+    },
+    {
+      "url": "https://kitaalef.com/coloring/coat",
+      "bytes": 109585,
+      "sha256": "8133ec5a4daf6657035dbf3637a925c569337841ffef890519acfc69877734c9",
+      "pages": 1,
+      "qr": true
+    },
+    {
+      "url": "https://kitaalef.com/coloring/gloves",
+      "bytes": 114474,
+      "sha256": "8007c4e27873ebcc3915daa20c590b324544a487a9752915202d0b1eb5db70c8",
+      "pages": 1,
+      "qr": true
+    },
+    {
+      "url": "https://kitaalef.com/coloring/paintbrush",
+      "bytes": 107849,
+      "sha256": "0ab4677a2dd988d776db7485bb2ae551cd51694ef3bbbff8cff60139628b210a",
+      "pages": 1,
+      "qr": true
+    },
+    {
+      "url": "https://kitaalef.com/coloring/glasses",
+      "bytes": 119528,
+      "sha256": "9bdda055490bbf37932bb6b9ae53b2f8f84d1ee7718d3731e3fd93c93e32b151",
+      "pages": 1,
+      "qr": true
+    },
+    {
+      "url": "https://kitaalef.com/coloring/sunglasses",
+      "bytes": 119150,
+      "sha256": "bd8216966d5e06afc1e49a4e2faf7d0726e39035eada6194afe4cc966a95318d",
+      "pages": 1,
+      "qr": true
+    },
+    {
+      "url": "https://kitaalef.com/coloring/goggles",
+      "bytes": 107739,
+      "sha256": "eb114a70c488a6eb7688109ec28c34f5ec3e23cf6fd9e637c70533955453a93c",
+      "pages": 1,
+      "qr": true
+    },
+    {
+      "url": "https://kitaalef.com/coloring/lab-coat",
+      "bytes": 127198,
+      "sha256": "7494865f176d09e7e7135c7c570f1285b37de7dd7b3d8f3fd7da45889231ab39",
+      "pages": 1,
+      "qr": true
+    },
+    {
+      "url": "https://kitaalef.com/coloring/safety-vest",
+      "bytes": 110266,
+      "sha256": "39d015be3c82e2dde081d27e3318447871a9c14eb7fc83116e044102a4b075a2",
+      "pages": 1,
+      "qr": true
+    },
+    {
+      "url": "https://kitaalef.com/coloring/necktie",
+      "bytes": 119050,
+      "sha256": "755c486d4b213ce91887a1c81e6179f521e3fbb890cb40cc7547224e8344a0b5",
+      "pages": 1,
+      "qr": true
+    },
+    {
+      "url": "https://kitaalef.com/coloring/t-shirt",
+      "bytes": 111470,
+      "sha256": "c8b26442c2721efe5f4febeabcdd51d772c0b93a89e9553333241920e0fb2742",
+      "pages": 1,
+      "qr": true
+    },
+    {
+      "url": "https://kitaalef.com/coloring/jeans",
+      "bytes": 112336,
+      "sha256": "7bb358de0f81eda40c53d3ab254c99eb9b6933106552997bf7703b7799515da8",
+      "pages": 1,
+      "qr": true
+    },
+    {
+      "url": "https://kitaalef.com/coloring/socks",
+      "bytes": 115699,
+      "sha256": "bd7adb585daf9aa64eadcf16a7db4c1aa908fdec0e0e79eb5a5580768798f1fe",
+      "pages": 1,
+      "qr": true
+    },
+    {
+      "url": "https://kitaalef.com/coloring/dress",
+      "bytes": 110227,
+      "sha256": "cc9977863a2969665dd88df3adbbaadc5025343d6ed08217dffbf84d30ef15f3",
+      "pages": 1,
+      "qr": true
+    },
+    {
+      "url": "https://kitaalef.com/coloring/kimono",
+      "bytes": 122692,
+      "sha256": "faa6133bf12edf768774993a91d0641249f3e5ec57389569cc2cd0d1630a94a4",
+      "pages": 1,
+      "qr": true
+    },
+    {
+      "url": "https://kitaalef.com/coloring/sari",
+      "bytes": 122085,
+      "sha256": "8cbf108907f8b54cbadb676279769d38d16305d671da1a6a674610edd3afff97",
+      "pages": 1,
+      "qr": true
+    },
+    {
+      "url": "https://kitaalef.com/coloring/one-piece-swimsuit",
+      "bytes": 115646,
+      "sha256": "ecb840d0940c300030952c757ebebca3ce668dc01de14826c7398886eff6c33e",
+      "pages": 1,
+      "qr": true
+    },
+    {
+      "url": "https://kitaalef.com/coloring/briefs",
+      "bytes": 105920,
+      "sha256": "0d4d881f2005882a769bba1e594fc09fd24a272247f5dfe86ec483d6fb5fec77",
+      "pages": 1,
+      "qr": true
+    },
+    {
+      "url": "https://kitaalef.com/coloring/shorts",
+      "bytes": 103876,
+      "sha256": "e77722b105d3ee24a585b85f3f4766a4b0fdddd0698a7ebfddd15905ceca94e3",
+      "pages": 1,
+      "qr": true
+    },
+    {
+      "url": "https://kitaalef.com/coloring/bikini",
+      "bytes": 104888,
+      "sha256": "531a3ff5b00b5c5b5af2bea4605f7b0f3b2d1afbeb150f083317927eccf1a862",
+      "pages": 1,
+      "qr": true
+    },
+    {
+      "url": "https://kitaalef.com/coloring/woman-s-clothes",
+      "bytes": 114648,
+      "sha256": "20d681a3ad97dc472f7b6f64edd19707e27a0a2ad21d92c1a2b28f9927eed794",
+      "pages": 1,
+      "qr": true
+    },
+    {
+      "url": "https://kitaalef.com/coloring/folding-hand-fan",
+      "bytes": 123528,
+      "sha256": "ed7466d8e0ffed5462daae358b5a3147411258f0b25c6f6ffe619dd9bafd22f5",
+      "pages": 1,
+      "qr": true
+    },
+    {
+      "url": "https://kitaalef.com/coloring/purse",
+      "bytes": 110124,
+      "sha256": "d3de8153be2a1d8a63cb986e288375a66d4a2754f4eeba9b77d5c35100ab9797",
+      "pages": 1,
+      "qr": true
+    },
+    {
+      "url": "https://kitaalef.com/coloring/handbag",
+      "bytes": 107129,
+      "sha256": "bb65ae9d4150b2519e1d6429f4c7d9a3c1ba4fd43d784196d9de0b11d0147bca",
+      "pages": 1,
+      "qr": true
+    },
+    {
+      "url": "https://kitaalef.com/coloring/clutch-bag",
+      "bytes": 104492,
+      "sha256": "7d42bb20a0f4686883fb48d662869357256509688b46f23bbcc64b0f277a0b87",
+      "pages": 1,
+      "qr": true
+    },
+    {
+      "url": "https://kitaalef.com/coloring/shopping-bags",
+      "bytes": 107134,
+      "sha256": "da912483ffd07b14a5b39a59782fb5dc8d09ba8cbd4210029d38daed108b094b",
+      "pages": 1,
+      "qr": true
+    },
+    {
+      "url": "https://kitaalef.com/coloring/running-shoe",
+      "bytes": 107925,
+      "sha256": "f8f081aadd1eac4f9a063f1c707cac72db29d6505865985a161800d2da7a7829",
+      "pages": 1,
+      "qr": true
+    },
+    {
+      "url": "https://kitaalef.com/coloring/hiking-boot",
+      "bytes": 109057,
+      "sha256": "8ba94597f95ee34c030ed0c805f4ad93afb1341354c922405d33f4fad0e47d74",
+      "pages": 1,
+      "qr": true
+    },
+    {
+      "url": "https://kitaalef.com/coloring/balloon",
+      "bytes": 111453,
+      "sha256": "c81ca11d5796c685e53cf5fec619db3c82ca46fe5ad115e0ab3c6c3a7ff81934",
+      "pages": 1,
+      "qr": true
+    },
+    {
+      "url": "https://kitaalef.com/coloring/wrapped-gift",
+      "bytes": 102273,
+      "sha256": "2152204915291c6645187942626453043e632b5c49f6915fa0d74cc46b3ce543",
+      "pages": 1,
+      "qr": true
+    },
+    {
+      "url": "https://kitaalef.com/coloring/party-popper",
+      "bytes": 107976,
+      "sha256": "50a85c61daa560a57e08d4bcde3722f5707a7801915e586a9fe018a0f85be383",
+      "pages": 1,
+      "qr": true
+    },
+    {
+      "url": "https://kitaalef.com/coloring/ribbon",
+      "bytes": 122977,
+      "sha256": "8df2545c3a2459ebdb39cff077d9fe7db44c8af198a150093e1d89093351d12b",
+      "pages": 1,
+      "qr": true
+    },
+    {
+      "url": "https://kitaalef.com/coloring/christmas-tree",
+      "bytes": 115307,
+      "sha256": "eb6370f3045d21ef40eaf5889abba6a13bb4d656a891b40ab27917c52944ec51",
+      "pages": 1,
+      "qr": true
+    },
+    {
+      "url": "https://kitaalef.com/coloring/wind-chime",
+      "bytes": 107057,
+      "sha256": "fe65bad20a4c44417a7c5245fa09999aac3ad5442f4244e13d2e26178175d267",
+      "pages": 1,
+      "qr": true
+    },
+    {
+      "url": "https://kitaalef.com/coloring/ferris-wheel",
+      "bytes": 133028,
+      "sha256": "1c1a299e57f59bd54912c04e55ceb09b09c57a1d3c48b9c735455c3b92b3382f",
+      "pages": 1,
+      "qr": true
+    },
+    {
+      "url": "https://kitaalef.com/coloring/castle",
+      "bytes": 105549,
+      "sha256": "e8e9dbafb5d4a716d7e7b32ab5ac5b615060e041f6a938e77fd10bbf6eeeca88",
+      "pages": 1,
+      "qr": true
+    },
+    {
+      "url": "https://kitaalef.com/coloring/house-with-garden",
+      "bytes": 110050,
+      "sha256": "f35906c667fbda169570b0d697eed138fc3780031f02014baba87c1354971b2f",
+      "pages": 1,
+      "qr": true
+    },
+    {
+      "url": "https://kitaalef.com/coloring/school",
+      "bytes": 113331,
+      "sha256": "237dc4cb4ddb31d02ca4673f616412f7cd5d30e4bab8296452ec5ddb3f60bca3",
+      "pages": 1,
+      "qr": true
+    },
+    {
+      "url": "https://kitaalef.com/coloring/stadium",
+      "bytes": 109335,
+      "sha256": "124df804de72c092e538356bdabf53af4694cd32b934acc81f17476480f93c7a",
+      "pages": 1,
+      "qr": true
+    },
+    {
+      "url": "https://kitaalef.com/coloring/classical-building",
+      "bytes": 102071,
+      "sha256": "e56ab261441a6f830a5e28136dfb18d3fea86cfa1be2dc78f7146fbaa846c715",
+      "pages": 1,
+      "qr": true
+    },
+    {
+      "url": "https://kitaalef.com/coloring/ant",
+      "bytes": 107877,
+      "sha256": "55d5fbc5b5a655c90c923e8810ba24a36795919e4db59cd4c4f94cfb19a04f02",
+      "pages": 1,
+      "qr": true
+    },
+    {
+      "url": "https://kitaalef.com/coloring/small-airplane",
+      "bytes": 119718,
+      "sha256": "50a7a8f74e732c1d4a93a90dd53bf89f51c94b05983a7390274698eb98a0be06",
+      "pages": 1,
+      "qr": true
+    }
+  ]
+}

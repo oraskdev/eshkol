@@ -1,3 +1,4 @@
+import { isolateMath } from "@/lib/learning/math-direction";
 import { PrintPreview } from "@/components/learning/PrintPreview";
 import {
   symbolDescription,
@@ -66,15 +67,16 @@ export default async function Page({ params }: Props) {
         <h1>{w.title}</h1>
         <p>{w.intro}</p>
         <PrintPreview item={key} title={w.title} />
-        <section className="resource-preview">
+        <section className="resource-preview public-sample" id="worksheet-text-preview">
           <h2>מתוך דף העבודה</h2>
-          <p>{instructions}</p>
+          <p>{isolateMath(instructions)}</p>
           {code.length > 0 && (
             <pre dir="ltr" className="worksheet-program">
               <code>{code.join("\n")}</code>
             </pre>
           )}
           {table && (
+            <div className="worksheet-table-scroll" role="region" aria-label="טבלת נתונים לתרגול" tabIndex={0}>
             <table className="worksheet-data-table">
               <caption>{table.caption}</caption>
               <thead>
@@ -108,6 +110,7 @@ export default async function Page({ params }: Props) {
                 ))}
               </tbody>
             </table>
+            </div>
           )}
           {firstTrail && (
             <figure>
@@ -138,7 +141,7 @@ export default async function Page({ params }: Props) {
             <ol className="worksheet-stages">
               {w.stages.map((stage, i) => (
                 <li key={stage.level} id={"stage-" + (i + 1)}>
-                  {stage.prompt}
+                  {isolateMath(stage.prompt)}
                 </li>
               ))}
             </ol>
@@ -147,12 +150,12 @@ export default async function Page({ params }: Props) {
             <blockquote
               style={code.length ? { whiteSpace: "pre-wrap" } : undefined}
             >
-              {w.preview}
+              {isolateMath(w.preview)}
             </blockquote>
           )}
         </section>
         <p>
-          שני עמודי A4 · {w.stages ? "ארבע משימות מדורגות" : "שלוש משימות"}{" "}
+          דפי A4 · {w.stages ? "ארבע משימות מדורגות" : "שלוש משימות"}{" "}
           ועמוד פתרונות עם נימוקים · יצירה מקורית של KitaAlef
         </p>
         <p>

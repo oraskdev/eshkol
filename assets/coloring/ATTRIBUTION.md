@@ -1,0 +1,3 @@
+# Coloring illustrations
+
+The 398 Unicode-named SVG files are monochrome illustrations by OpenMoji contributors, distributed under [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/). Individual artist names are stored with the filename in the coloring index and displayed on the resource and print. The source revision is [d638d9896acc2c850af92ad85ffeaab9d3f8c398](https://github.com/hfg-gmuend/openmoji/tree/d638d9896acc2c850af92ad85ffeaab9d3f8c398/black/svg). KitaAlef places the illustrations in a new printable layout. The adapted artwork retains the same license. HANUKKIAH.svg and DREIDEL.svg are original KitaAlef illustrations. Hebrew object labels are drawn from Unicode CLDR (Unicode License v3).

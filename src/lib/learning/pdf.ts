@@ -1,3 +1,6 @@
+import { arithmeticCards } from "./arithmetic-cards";
+import { findColoring } from "./coloring";
+import { drawColoring } from "./coloring-pdf";
 import "server-only";
 
 import { findTeachingSource } from "./teaching-source";
@@ -29,8 +32,9 @@ export async function worksheetPDF(
 ): Promise<Buffer> {
   const pdf = new PDFDocument({
     size: "A4",
-    margin: 48,
+    margins: { top: 48, right: 48, bottom: 136, left: 48 },
     autoFirstPage: false,
+    bufferPages: true,
     info: { Title: r.title, Author: "KitaAlef" },
   });
   const chunks: Buffer[] = [];
@@ -62,8 +66,32 @@ export async function worksheetPDF(
   const source = findIndicatorSource(
     canonicalPath?.replace(/^\/worksheets\//, "") ?? r.slug,
   );
+  const brandedPages = new Set<number>();
+  // PDFKit may create additional pages during text wrapping. Explicit pages
+  // have the full header/footer; stamp any implicit overflow page as well.
+  function finish() {
+    const range = pdf.bufferedPageRange();
+    for (let i = range.start; i < range.start + range.count; i++) {
+      if (brandedPages.has(i)) continue;
+      pdf.switchToPage(i);
+      pdf.font(font);
+      pdf.save().opacity(0.075)
+        .rotate(-28, { origin: [300, 420] })
+        .fillColor("#1763db").fontSize(70)
+        .text("KitaAlef", 126, 365, { lineBreak: false })
+        .restore();
+      pdf.image(path.join(process.cwd(), "public/icons/icon-192.png"), 48, 12, { width: 27 });
+      pdf.image(qr, 515, 804, { width: 28 });
+      pdf.fillColor("#342556").fontSize(9)
+        .text("KitaAlef · kitaalef.com", 48, 809, { lineBreak: false });
+    }
+    pdf.end();
+    return done;
+  }
   function page(label: string) {
     pdf.addPage();
+    const range = pdf.bufferedPageRange();
+    brandedPages.add(range.start + range.count - 1);
     pdf.font(font);
     pdf
       .save()
@@ -145,10 +173,15 @@ export async function worksheetPDF(
     pdf.image(qr, 46, 721, { width: 72 });
     pdf.fontSize(11).text("kitaalef.com", 122, 753, { lineBreak: false });
   }
+  const coloring = findColoring(r.slug);
+  if (coloring) {
+    page("דף צביעה לגן");
+    await drawColoring(pdf, coloring);
+    return finish();
+  }
   if (studio) {
     studioPrint(pdf, page, studio.slug, studio.theme);
-    pdf.end();
-    return done;
+    return finish();
   }
   if (exercises) {
     page("דף תרגול");
@@ -162,6 +195,18 @@ export async function worksheetPDF(
         align: "right",
       });
       nextRow = pdf.y + 20;
+    }
+    const cards = arithmeticCards[canonicalPath?.replace(/^\/worksheets\//, "") ?? ""];
+    if (cards) {
+      const gap = 5;
+      const width = (494 - (cards.cells.length - 1) * gap) / cards.cells.length;
+      cards.cells.forEach((value, index) => {
+        const x = 48 + index * (width + gap);
+        pdf.roundedRect(x, nextRow, width, 44, 6).lineWidth(1).stroke("#737e90");
+        pdf.fillColor("#152441").fontSize(24).text(value, x, nextRow + 6, { width, align: "center", lineBreak: false });
+      });
+      printText(pdf.fontSize(11), cards.label, 48, nextRow + 51, { width: 494, align: "right" });
+      nextRow = pdf.y + 14;
     }
     const table = worksheetTable(
       canonicalPath?.replace(/^\/worksheets\//, "") ?? "",
@@ -254,8 +299,7 @@ export async function worksheetPDF(
       });
       answerY = Math.max(answerY + 60, pdf.y + 14);
     });
-    pdf.end();
-    return done;
+    return finish();
   }
   if (article) {
     page(article.channel === "news" ? "מערכת KitaNews" : "מגזין KitaAlef");
@@ -273,8 +317,7 @@ export async function worksheetPDF(
       printText(pdf.fontSize(13), line, 48, y, { width: 495, align: "right" });
       y += height + 12;
     }
-    pdf.end();
-    return done;
+    return finish();
   }
   page("דף עבודה · " + r.band);
   if (r.slug === "school-year") {
@@ -381,6 +424,5 @@ export async function worksheetPDF(
     415,
     { width: 494, align: "right" },
   );
-  pdf.end();
-  return done;
+  return finish();
 }

@@ -1,3 +1,4 @@
+import { findColoring } from "@/lib/learning/coloring";
 import { findStudio, validTheme } from "@/lib/learning/studio";
 import { findTool, evaluateTool } from "@/lib/learning/tool-catalog";
 import { puzzle } from "@/lib/learning/puzzle-index";
@@ -40,6 +41,7 @@ export async function POST(req: Request) {
     return json({ dashboard: true });
   const { slug, action } = b,
     game = slug.startsWith("game-") ? puzzle(slug.slice(5)) : undefined,
+    color = findColoring(slug),
     studio = findStudio(slug),
     tool = findTool(slug),
     sheet = findWorksheet(slug),
@@ -69,7 +71,8 @@ export async function POST(req: Request) {
     return json({}, 400);
   if (studio && !["generate", "share", "save", "report"].includes(action))
     return json({}, 400);
-  if (!studio && !tool && !game && !sheet && !article && !contentTitle(slug))
+  if (color && !["download","print","share"].includes(action)) return json({},400);
+  if (!color && !studio && !tool && !game && !sheet && !article && !contentTitle(slug))
     return json({}, 404);
   const id = { accountId: account.id, slug };
   const log = (kind: string) =>
@@ -85,7 +88,7 @@ export async function POST(req: Request) {
   }
   if (action === "share") {
     await log(action);
-    const url = studio
+    const url = color ? SITE + "/coloring/" + color.slug : studio
       ? SITE + "/studio/" + studio.slug
       : article
         ? SITE + "/" + article.channel + "/" + article.slug
@@ -157,6 +160,7 @@ export async function POST(req: Request) {
           update: { completed: true },
         });
         return json({
+          complete: true,
           text:
             (correct ? "נכון! " : "התשובה היא " + q.correct + ". ") +
             q.why +
@@ -179,7 +183,7 @@ export async function POST(req: Request) {
       ),
     });
   }
-  if (!r && !article && !sheet && !game && !tool) return json({}, 400);
+  if (!r && !article && !sheet && !game && !tool && !color) return json({}, 400);
   if (tool && action === "calculate") {
     try {
       return json({ text: evaluateTool(tool, b.value) });

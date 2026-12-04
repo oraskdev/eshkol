@@ -13,6 +13,7 @@ const destinations = [
 ] as const;
 const more = [
   ["/kindergarten", "גנים וגננות"],
+  ["/coloring", "דפי צביעה לגן"],
   ["/teachers", "מורים"],
   ["/parents", "הורים"],
   ["/students", "סטודנטים"],

@@ -549,3 +549,14 @@ body:has(.portal) .consent-notice {
 .worksheet-data-table caption { text-align: start; margin-block-end: .5rem; font-weight: 650; }
 .worksheet-data-table th,.worksheet-data-table td { border: 1px solid currentColor; padding: .35em .45em; }
 .worksheet-data-table th { font-weight: 650; }
+.portal .game-arena {margin:1rem 0;padding:clamp(1rem,3vw,1.6rem);color:#193347;background:#f0f7f9;border:1px solid #b6d0d2;border-radius:1rem}
+.portal .game-arena h2 {margin:0 0 .5rem;font-size:1.35rem}
+.game-position {border-inline-start:4px solid #167a76;background:white;border-radius:.55rem;padding:.55rem 1rem;margin:.5rem 0 1rem;font-variant-numeric:tabular-nums;overflow-wrap:anywhere}
+.game-position p {margin:.3rem 0}
+.game-moves {display:flex;gap:.5rem;flex-wrap:wrap;padding:.75rem 0;border:0}
+.game-moves legend {font-weight:700}
+.game-moves button,.game-memory button,.game-restart {min-height:44px;border:1px solid #789699;border-radius:.6rem;background:white;color:#163d48;font:inherit;cursor:pointer;padding:.5rem .85rem}
+.game-moves button:focus-visible,.game-memory button:focus-visible {outline:3px solid #0052ad;outline-offset:2px}
+.game-memory {display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:.5rem;margin:1rem 0}
+.game-memory button {min-height:60px;font-size:1.5rem}
+.game-restart {margin-top:.6rem}

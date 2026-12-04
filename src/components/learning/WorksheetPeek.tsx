@@ -2,6 +2,7 @@
 
 import { useState } from "react";
 import "./public-preview.css";
+import { PreviewImage } from "./PreviewImage";
 
 export function WorksheetPeek({ slug, title }: { slug: string; title: string }) {
   const [shown, setShown] = useState(false);
@@ -11,7 +12,7 @@ export function WorksheetPeek({ slug, title }: { slug: string; title: string }) 
       if (event.currentTarget.open) setShown(true);
     }}>
       <summary>תצוגה מקדימה</summary>
-      {shown && <img loading="lazy" src={src} width="840" height="1188" alt={"הצצה לעמוד הראשון · " + title} />}
+      {shown && <PreviewImage key={src} lazy src={src} alt={"הצצה לעמוד הראשון · " + title} />}
       <noscript><a href={src}>פתיחת תמונת העמוד הראשון</a></noscript>
     </details>
   );

@@ -12,6 +12,7 @@ export async function sendAccountLink(
 ) {
   if (
     !emailEnabled() ||
+    account.email.toLowerCase().endsWith(".invalid") ||
     !rateLimit("learn-link:" + kind + ":" + account.id, 3, 60 * 60000)
   )
     return false;

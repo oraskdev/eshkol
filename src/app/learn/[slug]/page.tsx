@@ -1,3 +1,4 @@
+import { isolateMath } from "@/lib/learning/math-direction";
 import { PrintPreview } from "@/components/learning/PrintPreview";
 import { DataCitation } from "@/components/learning/DataCitation";
 import Link from "next/link";
@@ -64,7 +65,7 @@ export default async function ResourcePage({ params }: Props) {
         )}
         <section id="example" className="resource-preview">
           <h2>דוגמה מתוך הפעילות</h2>
-          <p>{r.example}</p>
+          <p>{isolateMath(r.example)}</p>
         </section>
         <p>קובץ ה־PDF נועד להדפסה על דף A4 וכולל עמוד הנחיות.</p>
         <p>
