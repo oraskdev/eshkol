@@ -64,8 +64,25 @@ export default async function Page({ params }: Props) {
         </p>
         <h1>{w.title}</h1>
         <p>{w.intro}</p>
-        <section className="resource-preview">
-          <h2>מתוך דף העבודה</h2>
+        <div className="worksheet-preview-heading">
+          <h2 id="worksheet-preview-title">תצוגה מקדימה של דף העבודה</h2>
+          <p>אפשר לעיין בדוגמה בחינם וללא הרשמה. הקובץ המלא והפתרונות זמינים בהורדה.</p>
+        </div>
+        <section className="resource-preview worksheet-paper-preview" id="worksheet-preview" aria-labelledby="worksheet-preview-title">
+          <div className="worksheet-paper-watermark" aria-hidden="true">
+            <img src="/icons/print-mark.png" alt="" width="180" height="180" />
+            <span dir="ltr">KitaAlef</span>
+          </div>
+          <header className="worksheet-paper-header">
+            <div className="worksheet-paper-brand" dir="ltr">
+              <img src="/icons/icon-192.png" width="34" height="34" alt="" />
+              <strong>KitaAlef</strong>
+            </div>
+            <span>דף עבודה · תצוגה מקדימה</span>
+          </header>
+          <h3>{w.title}</h3>
+          <p className="worksheet-paper-meta">{w.band} · {w.level}</p>
+          <div className="worksheet-paper-fields"><span>שם: __________</span><span>תאריך: __________</span></div>
           <p>{instructions}</p>
           {code.length > 0 && (
             <pre dir="ltr" className="worksheet-program">
@@ -73,6 +90,7 @@ export default async function Page({ params }: Props) {
             </pre>
           )}
           {table && (
+            <div className="worksheet-table-scroll" role="region" aria-label="טבלת נתונים לתרגול" tabIndex={0}>
             <table className="worksheet-data-table">
               <caption>{table.caption}</caption>
               <thead>
@@ -106,6 +124,7 @@ export default async function Page({ params }: Props) {
                 ))}
               </tbody>
             </table>
+            </div>
           )}
           {firstTrail && (
             <figure>
@@ -136,7 +155,8 @@ export default async function Page({ params }: Props) {
             <ol className="worksheet-stages">
               {w.stages.map((stage, i) => (
                 <li key={stage.level} id={"stage-" + (i + 1)}>
-                  {stage.prompt}
+                  <span>{stage.prompt}</span>
+                  <span className="worksheet-answer-line" aria-hidden="true" />
                 </li>
               ))}
             </ol>
@@ -148,9 +168,14 @@ export default async function Page({ params }: Props) {
               {w.preview}
             </blockquote>
           )}
+          {!w.stages && <div className="worksheet-answer-line" aria-hidden="true" />}
+          <footer className="worksheet-paper-footer">
+            <span dir="ltr">kitaalef.com</span>
+            <span>כל ישראל לומדת</span>
+          </footer>
         </section>
         <p>
-          שני עמודי A4 · {w.stages ? "ארבע משימות מדורגות" : "שלוש משימות"}{" "}
+          דפי A4 · {w.stages ? "ארבע משימות מדורגות" : "שלוש משימות"}{" "}
           ועמוד פתרונות עם נימוקים · יצירה מקורית של KitaAlef
         </p>
         <p>
