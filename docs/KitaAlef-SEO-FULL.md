@@ -1,15 +1,16 @@
 # KitaAlef · SEO, worksheet discovery and production acceptance
 
-Production snapshot **2026-12-04T16:02:08.427838+00:00**. Release `cbf8c868cd36434bc77e3309b56534a77b0e9470`. Prepared for independent AI and editorial review. The appendices contain every filter count, every supplied keyword group and its phrases, and every public canonical found by the production crawl.
+Production snapshot **2026-12-04T16:23:27.724397+00:00**. Render commit `3446f2ce50da2084d36734968680b8c366db51e2`. The public library contains **1,161 standalone worksheets**. **1,225 of 27,880 worksheet selections meet the ten-resource minimum. 26,655 remain below ten**, including 24,970 selections with zero matches.
 
-**English meets the ten-worksheet minimum for all 33 named age selections and all four levels, including every kindergarten cohort and university.** University binary search and linear algebra each meet the minimum at every level. The portal contains 1,111 standalone worksheets. Across all subjects, **1,147 of 27,880** selectable combinations return ten or more. **26,733 still fall short**, including 25,042 with zero. The universal target remains open.
+The latest release published **40 preschool music and rhythm worksheets, 10 Arabic worksheets for grades 1–3 and five companion lessons**. Each of the four preschool age cohorts meets the ten-per-level requirement for music and rhythm. Grades 1, 2 and 3 each meet it for Arabic. The ten Arabic papers are shared across the three appropriate grades. The previous release’s English coverage remains at ten or more throughout every named age and level. University binary search and linear algebra also retain that minimum.
 
-[Worksheet finder](https://kitaalef.com/worksheets) · [Grade 1 English collection](https://kitaalef.com/worksheets/collections/grade-1/english) · [Master sitemap](https://kitaalef.com/sitemap.xml) · [Public inventory](https://kitaalef.com/api/learning/worksheet-coverage)
-
+[Worksheet finder](https://kitaalef.com/worksheets) · [Arabic in the classroom](https://kitaalef.com/worksheets/arabic-door-signs) · [Preschool rhythm](https://kitaalef.com/worksheets/sound-rest-window) · [Master sitemap](https://kitaalef.com/sitemap.xml) · [Machine-readable catalogue](https://kitaalef.com/api/learning/worksheet-coverage)
 
 ## What shipped
 
-- 110 original standalone printables and 14 public companion lessons shipped across two production releases. The printables comprise 60 English reading and adult-led language worksheets for six teaching bands, 30 separate preschool listening and play activities, ten university binary-search investigations and ten university linear-algebra investigations. Each new printable includes four distinct tasks, visible public previews and a protected two-page PDF containing answers. Open-ended prompts provide model responses.
+- The latest batch adds 50 public worksheet URLs, 200 distinct graded prompts with worked answers, and five lessons. Preschoolers can listen, point, move or lead an adult. Older preschoolers use marked beats, rests, phrases and simultaneous instrument parts. The Arabic sheets include complete Hebrew instructions, an illustrated-play or written task and an Arabic/Hebrew vocabulary key. Each of the five live lessons links directly to its ten worksheets. Each age label was checked against the actual exercise. [Production PR](https://github.com/oraskdev/eshkol/pull/66)
+
+- The preceding two production releases published 110 original standalone printables and 14 companion lessons. The printables comprise 60 English reading and adult-led language worksheets for six teaching bands, 30 separate preschool listening and play activities, ten university binary-search investigations and ten university linear-algebra investigations. Each new printable includes four distinct tasks, visible public previews and a protected two-page PDF containing answers. Open-ended prompts provide model responses.
 - The worksheet finder offers age, subject, level and text search. It shows the exact count, retains selections in a shareable URL and links to the selected task on graded sheets. A native GET form, visible labels and RTL layout support keyboard use and browsers with JavaScript disabled. Empty selections remain available for inspection.
 - The general learning finder supports multi-subject and multi-level papers. The catalogue retains the complete specialist vocabulary. An explicit directional subject hierarchy lets a linear algebra paper appear under mathematics. A general mathematics paper receives a specialist label only when its content supplies that evidence.
 - One editorial collection answers the specific Grade 1 English worksheet intent with a reading routine, teaching guidance and ten examples. Filter permutations resolve to the public worksheet hub as canonical and carry noindex,follow. Individual printables and the editorial collection have their own canonical, title, description, structured data and crawlable HTML links. Changes reached the worksheet and learning sitemaps automatically.
@@ -20,18 +21,18 @@ Production snapshot **2026-12-04T16:02:08.427838+00:00**. Release `cbf8c868cd364
 | Product measure | Production | Prior acceptance target |
 | --- | --- | --- |
 | guides | 500 | 500 |
-| lessons | 514 | 500 |
-| worksheets | 1111 | 1000 |
+| lessons | 519 | 500 |
+| worksheets | 1161 | 1000 |
 | toolsAndGames | 101 | 100 |
 | games | 31 | 30 |
 | calendarPages | 100 | 100 |
 | institutions | 56 | 40 |
 | healthyNewsSources | 114 | 100 |
-| publicPagesExcludingNews | 2345 | 2200 |
+| publicPagesExcludingNews | 2400 | 2200 |
 | reviewedIntents | 824 | 824 |
 | reviewedPhrases | 4739 | 4739 |
 
-The educational page count follows the established eligibility rules for qualifying content. The broader live crawl found **2,371 distinct canonical URLs**, including the new curated collection, public marketing and editorial pages. It measures availability and technical eligibility. Google and Bing determine actual indexing independently. [Live product and newsroom inventory](https://kitaalef.com/api/editorial/progress)
+The established educational inventory contains 2,400 qualifying pages. The production crawl found 2,426 unique public canonicals across all sitemap categories. The latter includes public service and marketing pages. [Inventory](https://kitaalef.com/api/editorial/progress)
 
 ## Search architecture and submission
 
@@ -42,8 +43,8 @@ Submit the root sitemap once to each verified property. It references all fourte
 | Sitemap URL | URL entries |
 | --- | --- |
 | [https://kitaalef.com/sitemaps/site.xml](https://kitaalef.com/sitemaps/site.xml) | 23 |
-| [https://kitaalef.com/sitemaps/learning.xml](https://kitaalef.com/sitemaps/learning.xml) | 515 |
-| [https://kitaalef.com/sitemaps/worksheets.xml](https://kitaalef.com/sitemaps/worksheets.xml) | 1113 |
+| [https://kitaalef.com/sitemaps/learning.xml](https://kitaalef.com/sitemaps/learning.xml) | 520 |
+| [https://kitaalef.com/sitemaps/worksheets.xml](https://kitaalef.com/sitemaps/worksheets.xml) | 1163 |
 | [https://kitaalef.com/sitemaps/kindergarten.xml](https://kitaalef.com/sitemaps/kindergarten.xml) | 1 |
 | [https://kitaalef.com/sitemaps/teachers.xml](https://kitaalef.com/sitemaps/teachers.xml) | 7 |
 | [https://kitaalef.com/sitemaps/parents.xml](https://kitaalef.com/sitemaps/parents.xml) | 1 |
@@ -56,28 +57,32 @@ Submit the root sitemap once to each verified property. It references all fourte
 | [https://kitaalef.com/sitemaps/news.xml](https://kitaalef.com/sitemaps/news.xml) | 2 |
 | [https://kitaalef.com/sitemaps/recent-news.xml](https://kitaalef.com/sitemaps/recent-news.xml) | 2 |
 
-The complete site crawl requested every listed canonical, tested robots permission and the HTML index directive, and followed same-site navigation from the homepage. It found 0 blocked URLs, 0 unreachable pages, 0 missing descriptions, 0 duplicate-title groups, 0 duplicate-description groups, 0 identical visible-body groups and 0 flagged similarity pairs at a five-token-shingle Jaccard threshold of 0.65. Checks compare server-rendered HTML.
+The new full-site crawl verified HTTP 200, HTML canonical tags, robots directives and internal links for 2,426 URLs across 2,428 entries. Homepage-unreachable URLs: 0. Blocked URLs: 0. Missing descriptions: 0. Duplicate-title, duplicate-description and identical-body groups: 0, 0 and 0. Five-token visible-text similarity pairs at or above 0.65: 0. The XML index and all 14 feeds passed their schema checks.
 
-Bing IndexNow returned **HTTP 200** for a batch of 100 distinct verified changed URLs on 2026-12-04T16:02:31.411361+00:00. Another 27 changed URLs were covered through sitemaps. The response records the delivery outcome. No verified property export of indexed pages, impressions, clicks, positions or Core Web Vitals was available for this release. Search Console reporting and URL inspection are integrated in the private administrator area. The Bing reporting script reads the authorized property’s traffic, crawl and query metrics. It uses the operator-managed API key. [Private Search Console dashboard](https://kitaalef.com/admin/analytics/search) · [Bing reporting source](https://github.com/oraskdev/eshkol/blob/cbf8c868cd36434bc77e3309b56534a77b0e9470/scripts/editorial/bing-webmaster-report.py)
+The earlier verified submission to Bing IndexNow returned **HTTP 200** for a batch of 100 distinct verified changed URLs on 2026-12-04T16:02:31.411361+00:00. Another 27 changed URLs from that submission were covered through sitemaps. All 55 public resources in the latest release are included in the current sitemaps. No new IndexNow delivery is claimed for this batch. The response records the delivery outcome. No verified property export of indexed pages, impressions, clicks, positions or Core Web Vitals was available for this release. Search Console reporting and URL inspection are integrated in the private administrator area. The Bing reporting script reads the authorized property’s traffic, crawl and query metrics. It uses the operator-managed API key. [Private Search Console dashboard](https://kitaalef.com/admin/analytics/search) · [Bing reporting source](https://github.com/oraskdev/eshkol/blob/cbf8c868cd36434bc77e3309b56534a77b0e9470/scripts/editorial/bing-webmaster-report.py)
 
 
 ## Worksheet acceptance and mobile experience
 
 An independent implementation reconciled the unique worksheet slugs in the production inventory with the worksheet sitemap before measuring counts. The grid includes 163 named subject labels, 33 named ages or overlapping school bands, four graded levels and the all-values choices. A canonical worksheet contributes once to a cell; its four graded tasks qualify separately for the four named levels. Grade ranges overlap when a resource actually covers the selected age. The search text was empty throughout the matrix. Arbitrary typed phrases and the general library’s activity-type filter are outside this worksheet count.
 
-Among 26,895 combinations with both age and subject explicitly set, 889 meet the minimum. Including the wildcard age and subject choices gives 27,880 combinations. Coverage reflects published classifications. A human specialist can challenge a classification by opening the worksheet and inspecting its tasks.
+Among 26,895 combinations with both age and subject explicitly set, 959 meet the minimum. Including the wildcard age and subject choices gives 27,880 combinations. Coverage reflects published classifications. A human specialist can challenge a classification by opening the worksheet and inspecting its tasks.
 
 | Selection | All levels | Basic | Intermediate | Application | Extension |
 | --- | --- | --- | --- | --- | --- |
+| גן 5–6 · מוזיקה וקצב | 10 | 10 | 10 | 10 | 10 |
+| גן 3–4 · מוזיקה וקצב | 10 | 10 | 10 | 10 | 10 |
+| גן 4–5 · מוזיקה וקצב | 10 | 10 | 10 | 10 | 10 |
+| גן 2–3 · מוזיקה וקצב | 10 | 10 | 10 | 10 | 10 |
+| א · ערבית | 10 | 10 | 10 | 10 | 10 |
+| ב · ערבית | 10 | 10 | 10 | 10 | 10 |
+| ג · ערבית | 10 | 10 | 10 | 10 | 10 |
 | א · אנגלית | 11 | 10 | 10 | 11 | 10 |
-| גן 2–3 · אנגלית | 10 | 10 | 10 | 10 | 10 |
-| גן 3–4 · אנגלית | 10 | 10 | 10 | 10 | 10 |
-| גן 4–5 · אנגלית | 10 | 10 | 10 | 10 | 10 |
-| גן 5–6 · אנגלית | 10 | 10 | 10 | 10 | 10 |
 | אקדמיה · חיפוש בינארי | 10 | 10 | 10 | 10 | 10 |
 | אקדמיה · אלגברה לינארית | 12 | 10 | 10 | 12 | 10 |
-| גן 2–3 · חיפוש בינארי | 0 | 0 | 0 | 0 | 0 |
 | גן 2–3 · אלגברה לינארית | 0 | 0 | 0 | 0 | 0 |
+
+The current batch moved 78 previously under-covered selections to ten or more. Each four-stage sheet counts once per matching filter. The all-levels column counts distinct worksheet URLs.
 
 **Grade 1 English, ten distinct public previews**
 
@@ -92,15 +97,23 @@ Among 26,895 combinations with both age and subject explicitly set, 889 meet the
 - [en-time-day](https://kitaalef.com/worksheets/en-time-day)
 - [en-evidence-rain](https://kitaalef.com/worksheets/en-evidence-rain)
 
-The live selection audit exercised 195 filter URLs, comparing the server-rendered list of unique cards with independently computed totals. All 110 new worksheet URLs exposed a correct canonical and four public stages and returned HTTP 401 to unauthenticated requests for the original file. [First-grade example](https://kitaalef.com/worksheets/collections/grade-1/english)
+The preceding release’s live selection audit exercised 195 filter URLs, comparing the server-rendered list of unique cards with independently computed totals. All 110 worksheet URLs from that release exposed a correct canonical and four public stages and returned HTTP 401 to unauthenticated requests for the original file. [First-grade example](https://kitaalef.com/worksheets/collections/grade-1/english)
 
 
 ## Visual evidence and tests
 
+- On this deployed revision, the live HTML tests exercised 110 combinations across both subjects, including adjacent cohorts and empty selections. They matched the deduplicated production counts, canonical and robots directives. All 50 new worksheet previews exposed four stages, a page-specific canonical and LearningResource metadata. All 50 requests for the protected originals without a session returned HTTP 401.
+- The isolated signed-download checks rendered the 50 new printable originals, verified two A4 pages and decoded both QR footers for every file. Cross-account and unsigned requests were rejected. Each of the 200 printed prompts matched its keyed answer and explanation. A separate pass replayed 36 specific vocabulary, rhythm-count and sequencing answers. The Arabic page and the rhythm answer page were also reviewed visually.
+- New production screenshots show filtered Arabic and preschool music selections at 320, 390 and 1,440 CSS pixels, task selection and the application in an installed Chromium PWA. [Latest release screenshots and receipts](https://github.com/oraskdev/eshkol/blob/kitaalef-v2-handoff/docs/evidence/KitaAlef-rhythm-arabic-proof.zip)
+
+![Production worksheet filters and previews](https://raw.githubusercontent.com/oraskdev/eshkol/kitaalef-v2-handoff/docs/evidence/rhythm-arabic-production.jpg)
+
+**Earlier discovery release checks**
+
 - The production-mode Next.js build and TypeScript checks passed. Vitest passed 277 tests in 21 files. Tests cover the four-stage answer mapping, single counting, preservation of all labels and resumption of editorial work under leases and review holds.
 - The isolated signed-download suite rendered all 110 new worksheet PDFs plus six existing studio documents. It verified all 220 worksheet QR footers, two pages per worksheet, page-specific canonical destinations, private cache controls and rejection of unsigned or cross-account tickets. The combined run decoded 232 footers. Preview membership and protection were checked separately on the production origin.
 - The browser suite confirmed anonymous navigation, contextual registration, dismissal, email login, restored scroll/resource/action, a simulated Google callback, public/private classroom isolation, service-worker offline fallback and a standalone app window. A real Google account and physical mobile operating systems were outside this verification.
-- The live worksheet finder was exercised in Chromium at 320, 390 and 1,440 CSS pixels with JavaScript disabled. Choosing the intermediate level opened the corresponding task on the printable. No horizontal overflow occurred. The fresh production screenshots include the main site and an installed Chromium PWA. Captures are visual review evidence; automated tests alone do not establish visual quality.
+- The live worksheet finder was exercised in Chromium at 320, 390 and 1,440 CSS pixels with JavaScript disabled. Choosing the intermediate level opened the corresponding task on the printable. No horizontal overflow occurred. The earlier production screenshots include the main site and an installed Chromium PWA. Captures are visual review evidence; automated tests alone do not establish visual quality.
 
 [Download production screenshots and receipts](https://github.com/oraskdev/eshkol/blob/kitaalef-v2-handoff/docs/evidence/KitaAlef-SEO-proof.zip)
 
@@ -136,11 +149,11 @@ The next publication batches should complete concrete cells that can serve learn
 
 | Audience and subject | All levels | Basic | Intermediate | Application | Extension |
 | --- | --- | --- | --- | --- | --- |
-| א · ערבית | 0 | 0 | 0 | 0 | 0 |
-| גן 3–4 · מוזיקה וקצב | 0 | 0 | 0 | 0 | 0 |
 | ה · מדעי המחשב | 1 | 0 | 0 | 1 | 0 |
 | יא · מתמטיקה לבגרות | 24 | 0 | 0 | 24 | 0 |
 | אקדמיה · שיטות מחקר | 21 | 0 | 0 | 21 | 0 |
+| גן 4–5 · מוכנות לקריאה | 0 | 0 | 0 | 0 | 0 |
+| ד · ערבית | 8 | 0 | 0 | 8 | 0 |
 
 - For each subject, audit the actual prerequisite, learning objective, worksheet instructions and answer before qualifying it for an age or level. Preschool work should specify what the adult demonstrates and what the child can show orally, by gesture or with objects.
 - Use one permanent editorial destination where a search intent has enough independent material to justify a collection. Promote it from appropriate audience hubs and related detail pages. Map spelling, grade wording and worksheet variants to the destination that actually satisfies them. Keep curriculum-alignment and exam-preparation claims open until separately evidenced.
@@ -148,7 +161,7 @@ The next publication batches should complete concrete cells that can serve learn
 
 ## Editorial operations, privacy and cost
 
-The Render editorial supervisor runs the newsroom and worksheet author independently of this conversation. The latest completed newsroom cycle in this snapshot was 2026-12-04T16:01:53.892Z. It registered 132 education/academic sources; 114 passed the last 48 hours’ health checks. Sensitive or unverified items are held. [Newsroom methodology](https://kitaalef.com/news/editorial)
+The Render editorial supervisor runs the newsroom and worksheet author independently of this conversation. The latest completed newsroom cycle was 2026-12-04T16:23:14.746Z. It registered 132 education/academic sources. 114 passed the last 48 hours’ health checks. Sensitive or unverified items are held. [Newsroom methodology](https://kitaalef.com/news/editorial)
 
 The worksheet worker selects an under-covered subject, exact cohort and level, creates a durable leased job and drafts new tasks with source context. Blind independent solving, numerical checks, an explanation audit, duplicate checks and a PDF preflight precede publication. A transaction locks the publication decision and checks capacity again. A rejected or unpublished draft contributes zero pages. The separate hourly included-execution automation is active and can continue manual-quality batches while the billed worker is paused. Lease acquisition, resumption and hold handling have regression coverage. Actual future volume and time to completion depend on educational suitability and available capacity.
 
@@ -172,14 +185,13 @@ python scripts/editorial/audit-worksheet-coverage.py --output /tmp/kitaalef-live
 
 ## Appendix A · Every worksheet selection
 
-Each table gives one age selection. Each row gives one subject and the five counts in displayed column order. Counts below ten are open requirements. A blank filter is shown as “all”.
-
+Each row gives counts of distinct public worksheets. All includes every difficulty. Counts below ten are open requirements.
 
 ### All ages
 
 | Subject | All levels | בסיס | ביניים | יישום | העמקה |
 | --- | --- | --- | --- | --- | --- |
-| All subjects | 1111 | 113 | 116 | 1099 | 113 |
+| All subjects | 1161 | 163 | 166 | 1149 | 163 |
 | אומנות | 1 | 0 | 0 | 1 | 0 |
 | אופטימיזציה | 0 | 0 | 0 | 0 | 0 |
 | אוריינות דיגיטלית | 3 | 0 | 0 | 3 | 0 |
@@ -267,7 +279,7 @@ Each table gives one age selection. Each row gives one subject and the five coun
 | מודעות לצליל | 2 | 0 | 0 | 2 | 0 |
 | מוזיקה והאזנה | 3 | 0 | 0 | 3 | 0 |
 | מוזיקה ומתמטיקה | 3 | 0 | 0 | 3 | 0 |
-| מוזיקה וקצב | 2 | 0 | 0 | 2 | 0 |
+| מוזיקה וקצב | 42 | 40 | 40 | 42 | 40 |
 | מוזיקה ותנועה | 5 | 0 | 0 | 5 | 0 |
 | מוטוריקה עדינה | 0 | 0 | 0 | 0 | 0 |
 | מוכנות לקריאה | 1 | 0 | 0 | 1 | 0 |
@@ -307,7 +319,7 @@ Each table gives one age selection. Each row gives one subject and the five coun
 | עברית והבעה | 14 | 0 | 0 | 14 | 0 |
 | עברית וקריאה | 27 | 0 | 0 | 27 | 0 |
 | עיצוב ומדידה | 0 | 0 | 0 | 0 | 0 |
-| ערבית | 14 | 0 | 0 | 14 | 0 |
+| ערבית | 24 | 10 | 10 | 24 | 10 |
 | ערבית ותקשורת רב־לשונית | 8 | 0 | 0 | 8 | 0 |
 | ערבית ספרותית | 3 | 0 | 0 | 3 | 0 |
 | פיזיקה | 21 | 0 | 0 | 21 | 0 |
@@ -349,7 +361,7 @@ Each table gives one age selection. Each row gives one subject and the five coun
 
 | Subject | All levels | בסיס | ביניים | יישום | העמקה |
 | --- | --- | --- | --- | --- | --- |
-| All subjects | 103 | 11 | 10 | 102 | 10 |
+| All subjects | 113 | 21 | 20 | 112 | 20 |
 | אומנות | 0 | 0 | 0 | 0 | 0 |
 | אופטימיזציה | 0 | 0 | 0 | 0 | 0 |
 | אוריינות דיגיטלית | 0 | 0 | 0 | 0 | 0 |
@@ -477,7 +489,7 @@ Each table gives one age selection. Each row gives one subject and the five coun
 | עברית והבעה | 11 | 0 | 0 | 11 | 0 |
 | עברית וקריאה | 27 | 0 | 0 | 27 | 0 |
 | עיצוב ומדידה | 0 | 0 | 0 | 0 | 0 |
-| ערבית | 0 | 0 | 0 | 0 | 0 |
+| ערבית | 10 | 10 | 10 | 10 | 10 |
 | ערבית ותקשורת רב־לשונית | 0 | 0 | 0 | 0 | 0 |
 | ערבית ספרותית | 0 | 0 | 0 | 0 | 0 |
 | פיזיקה | 0 | 0 | 0 | 0 | 0 |
@@ -519,7 +531,7 @@ Each table gives one age selection. Each row gives one subject and the five coun
 
 | Subject | All levels | בסיס | ביניים | יישום | העמקה |
 | --- | --- | --- | --- | --- | --- |
-| All subjects | 110 | 11 | 10 | 109 | 10 |
+| All subjects | 120 | 21 | 20 | 119 | 20 |
 | אומנות | 0 | 0 | 0 | 0 | 0 |
 | אופטימיזציה | 0 | 0 | 0 | 0 | 0 |
 | אוריינות דיגיטלית | 0 | 0 | 0 | 0 | 0 |
@@ -647,7 +659,7 @@ Each table gives one age selection. Each row gives one subject and the five coun
 | עברית והבעה | 11 | 0 | 0 | 11 | 0 |
 | עברית וקריאה | 27 | 0 | 0 | 27 | 0 |
 | עיצוב ומדידה | 0 | 0 | 0 | 0 | 0 |
-| ערבית | 0 | 0 | 0 | 0 | 0 |
+| ערבית | 10 | 10 | 10 | 10 | 10 |
 | ערבית ותקשורת רב־לשונית | 0 | 0 | 0 | 0 | 0 |
 | ערבית ספרותית | 0 | 0 | 0 | 0 | 0 |
 | פיזיקה | 0 | 0 | 0 | 0 | 0 |
@@ -689,7 +701,7 @@ Each table gives one age selection. Each row gives one subject and the five coun
 
 | Subject | All levels | בסיס | ביניים | יישום | העמקה |
 | --- | --- | --- | --- | --- | --- |
-| All subjects | 127 | 11 | 10 | 126 | 10 |
+| All subjects | 137 | 21 | 20 | 136 | 20 |
 | אומנות | 0 | 0 | 0 | 0 | 0 |
 | אופטימיזציה | 0 | 0 | 0 | 0 | 0 |
 | אוריינות דיגיטלית | 0 | 0 | 0 | 0 | 0 |
@@ -817,7 +829,7 @@ Each table gives one age selection. Each row gives one subject and the five coun
 | עברית והבעה | 11 | 0 | 0 | 11 | 0 |
 | עברית וקריאה | 27 | 0 | 0 | 27 | 0 |
 | עיצוב ומדידה | 0 | 0 | 0 | 0 | 0 |
-| ערבית | 0 | 0 | 0 | 0 | 0 |
+| ערבית | 10 | 10 | 10 | 10 | 10 |
 | ערבית ותקשורת רב־לשונית | 0 | 0 | 0 | 0 | 0 |
 | ערבית ספרותית | 0 | 0 | 0 | 0 | 0 |
 | פיזיקה | 0 | 0 | 0 | 0 | 0 |
@@ -2389,7 +2401,7 @@ Each table gives one age selection. Each row gives one subject and the five coun
 
 | Subject | All levels | בסיס | ביניים | יישום | העמקה |
 | --- | --- | --- | --- | --- | --- |
-| All subjects | 139 | 11 | 10 | 138 | 10 |
+| All subjects | 149 | 21 | 20 | 148 | 20 |
 | אומנות | 0 | 0 | 0 | 0 | 0 |
 | אופטימיזציה | 0 | 0 | 0 | 0 | 0 |
 | אוריינות דיגיטלית | 0 | 0 | 0 | 0 | 0 |
@@ -2517,7 +2529,7 @@ Each table gives one age selection. Each row gives one subject and the five coun
 | עברית והבעה | 11 | 0 | 0 | 11 | 0 |
 | עברית וקריאה | 27 | 0 | 0 | 27 | 0 |
 | עיצוב ומדידה | 0 | 0 | 0 | 0 | 0 |
-| ערבית | 0 | 0 | 0 | 0 | 0 |
+| ערבית | 10 | 10 | 10 | 10 | 10 |
 | ערבית ותקשורת רב־לשונית | 0 | 0 | 0 | 0 | 0 |
 | ערבית ספרותית | 0 | 0 | 0 | 0 | 0 |
 | פיזיקה | 0 | 0 | 0 | 0 | 0 |
@@ -3239,7 +3251,7 @@ Each table gives one age selection. Each row gives one subject and the five coun
 
 | Subject | All levels | בסיס | ביניים | יישום | העמקה |
 | --- | --- | --- | --- | --- | --- |
-| All subjects | 181 | 41 | 40 | 180 | 40 |
+| All subjects | 221 | 81 | 80 | 220 | 80 |
 | אומנות | 1 | 0 | 0 | 1 | 0 |
 | אופטימיזציה | 0 | 0 | 0 | 0 | 0 |
 | אוריינות דיגיטלית | 0 | 0 | 0 | 0 | 0 |
@@ -3327,7 +3339,7 @@ Each table gives one age selection. Each row gives one subject and the five coun
 | מודעות לצליל | 2 | 0 | 0 | 2 | 0 |
 | מוזיקה והאזנה | 0 | 0 | 0 | 0 | 0 |
 | מוזיקה ומתמטיקה | 0 | 0 | 0 | 0 | 0 |
-| מוזיקה וקצב | 0 | 0 | 0 | 0 | 0 |
+| מוזיקה וקצב | 40 | 40 | 40 | 40 | 40 |
 | מוזיקה ותנועה | 5 | 0 | 0 | 5 | 0 |
 | מוטוריקה עדינה | 0 | 0 | 0 | 0 | 0 |
 | מוכנות לקריאה | 1 | 0 | 0 | 1 | 0 |
@@ -3409,7 +3421,7 @@ Each table gives one age selection. Each row gives one subject and the five coun
 
 | Subject | All levels | בסיס | ביניים | יישום | העמקה |
 | --- | --- | --- | --- | --- | --- |
-| All subjects | 37 | 10 | 10 | 37 | 10 |
+| All subjects | 47 | 20 | 20 | 47 | 20 |
 | אומנות | 0 | 0 | 0 | 0 | 0 |
 | אופטימיזציה | 0 | 0 | 0 | 0 | 0 |
 | אוריינות דיגיטלית | 0 | 0 | 0 | 0 | 0 |
@@ -3497,7 +3509,7 @@ Each table gives one age selection. Each row gives one subject and the five coun
 | מודעות לצליל | 2 | 0 | 0 | 2 | 0 |
 | מוזיקה והאזנה | 0 | 0 | 0 | 0 | 0 |
 | מוזיקה ומתמטיקה | 0 | 0 | 0 | 0 | 0 |
-| מוזיקה וקצב | 0 | 0 | 0 | 0 | 0 |
+| מוזיקה וקצב | 10 | 10 | 10 | 10 | 10 |
 | מוזיקה ותנועה | 5 | 0 | 0 | 5 | 0 |
 | מוטוריקה עדינה | 0 | 0 | 0 | 0 | 0 |
 | מוכנות לקריאה | 1 | 0 | 0 | 1 | 0 |
@@ -3579,7 +3591,7 @@ Each table gives one age selection. Each row gives one subject and the five coun
 
 | Subject | All levels | בסיס | ביניים | יישום | העמקה |
 | --- | --- | --- | --- | --- | --- |
-| All subjects | 42 | 10 | 10 | 42 | 10 |
+| All subjects | 52 | 20 | 20 | 52 | 20 |
 | אומנות | 0 | 0 | 0 | 0 | 0 |
 | אופטימיזציה | 0 | 0 | 0 | 0 | 0 |
 | אוריינות דיגיטלית | 0 | 0 | 0 | 0 | 0 |
@@ -3667,7 +3679,7 @@ Each table gives one age selection. Each row gives one subject and the five coun
 | מודעות לצליל | 2 | 0 | 0 | 2 | 0 |
 | מוזיקה והאזנה | 0 | 0 | 0 | 0 | 0 |
 | מוזיקה ומתמטיקה | 0 | 0 | 0 | 0 | 0 |
-| מוזיקה וקצב | 0 | 0 | 0 | 0 | 0 |
+| מוזיקה וקצב | 10 | 10 | 10 | 10 | 10 |
 | מוזיקה ותנועה | 0 | 0 | 0 | 0 | 0 |
 | מוטוריקה עדינה | 0 | 0 | 0 | 0 | 0 |
 | מוכנות לקריאה | 0 | 0 | 0 | 0 | 0 |
@@ -3749,7 +3761,7 @@ Each table gives one age selection. Each row gives one subject and the five coun
 
 | Subject | All levels | בסיס | ביניים | יישום | העמקה |
 | --- | --- | --- | --- | --- | --- |
-| All subjects | 305 | 22 | 23 | 299 | 21 |
+| All subjects | 315 | 32 | 33 | 309 | 31 |
 | אומנות | 0 | 0 | 0 | 0 | 0 |
 | אופטימיזציה | 0 | 0 | 0 | 0 | 0 |
 | אוריינות דיגיטלית | 2 | 0 | 0 | 2 | 0 |
@@ -3877,7 +3889,7 @@ Each table gives one age selection. Each row gives one subject and the five coun
 | עברית והבעה | 14 | 0 | 0 | 14 | 0 |
 | עברית וקריאה | 27 | 0 | 0 | 27 | 0 |
 | עיצוב ומדידה | 0 | 0 | 0 | 0 | 0 |
-| ערבית | 8 | 0 | 0 | 8 | 0 |
+| ערבית | 18 | 10 | 10 | 18 | 10 |
 | ערבית ותקשורת רב־לשונית | 8 | 0 | 0 | 8 | 0 |
 | ערבית ספרותית | 0 | 0 | 0 | 0 | 0 |
 | פיזיקה | 0 | 0 | 0 | 0 | 0 |
@@ -3919,7 +3931,7 @@ Each table gives one age selection. Each row gives one subject and the five coun
 
 | Subject | All levels | בסיס | ביניים | יישום | העמקה |
 | --- | --- | --- | --- | --- | --- |
-| All subjects | 313 | 22 | 23 | 307 | 21 |
+| All subjects | 323 | 32 | 33 | 317 | 31 |
 | אומנות | 0 | 0 | 0 | 0 | 0 |
 | אופטימיזציה | 0 | 0 | 0 | 0 | 0 |
 | אוריינות דיגיטלית | 2 | 0 | 0 | 2 | 0 |
@@ -4047,7 +4059,7 @@ Each table gives one age selection. Each row gives one subject and the five coun
 | עברית והבעה | 14 | 0 | 0 | 14 | 0 |
 | עברית וקריאה | 27 | 0 | 0 | 27 | 0 |
 | עיצוב ומדידה | 0 | 0 | 0 | 0 | 0 |
-| ערבית | 8 | 0 | 0 | 8 | 0 |
+| ערבית | 18 | 10 | 10 | 18 | 10 |
 | ערבית ותקשורת רב־לשונית | 8 | 0 | 0 | 8 | 0 |
 | ערבית ספרותית | 0 | 0 | 0 | 0 | 0 |
 | פיזיקה | 0 | 0 | 0 | 0 | 0 |
@@ -4259,7 +4271,7 @@ Each table gives one age selection. Each row gives one subject and the five coun
 
 | Subject | All levels | בסיס | ביניים | יישום | העמקה |
 | --- | --- | --- | --- | --- | --- |
-| All subjects | 75 | 11 | 10 | 74 | 10 |
+| All subjects | 85 | 21 | 20 | 84 | 20 |
 | אומנות | 1 | 0 | 0 | 1 | 0 |
 | אופטימיזציה | 0 | 0 | 0 | 0 | 0 |
 | אוריינות דיגיטלית | 0 | 0 | 0 | 0 | 0 |
@@ -4347,7 +4359,7 @@ Each table gives one age selection. Each row gives one subject and the five coun
 | מודעות לצליל | 2 | 0 | 0 | 2 | 0 |
 | מוזיקה והאזנה | 0 | 0 | 0 | 0 | 0 |
 | מוזיקה ומתמטיקה | 0 | 0 | 0 | 0 | 0 |
-| מוזיקה וקצב | 0 | 0 | 0 | 0 | 0 |
+| מוזיקה וקצב | 10 | 10 | 10 | 10 | 10 |
 | מוזיקה ותנועה | 0 | 0 | 0 | 0 | 0 |
 | מוטוריקה עדינה | 0 | 0 | 0 | 0 | 0 |
 | מוכנות לקריאה | 0 | 0 | 0 | 0 | 0 |
@@ -4429,7 +4441,7 @@ Each table gives one age selection. Each row gives one subject and the five coun
 
 | Subject | All levels | בסיס | ביניים | יישום | העמקה |
 | --- | --- | --- | --- | --- | --- |
-| All subjects | 127 | 11 | 10 | 126 | 10 |
+| All subjects | 137 | 21 | 20 | 136 | 20 |
 | אומנות | 0 | 0 | 0 | 0 | 0 |
 | אופטימיזציה | 0 | 0 | 0 | 0 | 0 |
 | אוריינות דיגיטלית | 0 | 0 | 0 | 0 | 0 |
@@ -4557,7 +4569,7 @@ Each table gives one age selection. Each row gives one subject and the five coun
 | עברית והבעה | 11 | 0 | 0 | 11 | 0 |
 | עברית וקריאה | 27 | 0 | 0 | 27 | 0 |
 | עיצוב ומדידה | 0 | 0 | 0 | 0 | 0 |
-| ערבית | 0 | 0 | 0 | 0 | 0 |
+| ערבית | 10 | 10 | 10 | 10 | 10 |
 | ערבית ותקשורת רב־לשונית | 0 | 0 | 0 | 0 | 0 |
 | ערבית ספרותית | 0 | 0 | 0 | 0 | 0 |
 | פיזיקה | 0 | 0 | 0 | 0 | 0 |
@@ -4769,7 +4781,7 @@ Each table gives one age selection. Each row gives one subject and the five coun
 
 | Subject | All levels | בסיס | ביניים | יישום | העמקה |
 | --- | --- | --- | --- | --- | --- |
-| All subjects | 103 | 11 | 10 | 102 | 10 |
+| All subjects | 113 | 21 | 20 | 112 | 20 |
 | אומנות | 0 | 0 | 0 | 0 | 0 |
 | אופטימיזציה | 0 | 0 | 0 | 0 | 0 |
 | אוריינות דיגיטלית | 0 | 0 | 0 | 0 | 0 |
@@ -4897,7 +4909,7 @@ Each table gives one age selection. Each row gives one subject and the five coun
 | עברית והבעה | 11 | 0 | 0 | 11 | 0 |
 | עברית וקריאה | 27 | 0 | 0 | 27 | 0 |
 | עיצוב ומדידה | 0 | 0 | 0 | 0 | 0 |
-| ערבית | 0 | 0 | 0 | 0 | 0 |
+| ערבית | 10 | 10 | 10 | 10 | 10 |
 | ערבית ותקשורת רב־לשונית | 0 | 0 | 0 | 0 | 0 |
 | ערבית ספרותית | 0 | 0 | 0 | 0 | 0 |
 | פיזיקה | 0 | 0 | 0 | 0 | 0 |
@@ -4939,7 +4951,7 @@ Each table gives one age selection. Each row gives one subject and the five coun
 
 | Subject | All levels | בסיס | ביניים | יישום | העמקה |
 | --- | --- | --- | --- | --- | --- |
-| All subjects | 110 | 11 | 10 | 109 | 10 |
+| All subjects | 120 | 21 | 20 | 119 | 20 |
 | אומנות | 0 | 0 | 0 | 0 | 0 |
 | אופטימיזציה | 0 | 0 | 0 | 0 | 0 |
 | אוריינות דיגיטלית | 0 | 0 | 0 | 0 | 0 |
@@ -5067,7 +5079,7 @@ Each table gives one age selection. Each row gives one subject and the five coun
 | עברית והבעה | 11 | 0 | 0 | 11 | 0 |
 | עברית וקריאה | 27 | 0 | 0 | 27 | 0 |
 | עיצוב ומדידה | 0 | 0 | 0 | 0 | 0 |
-| ערבית | 0 | 0 | 0 | 0 | 0 |
+| ערבית | 10 | 10 | 10 | 10 | 10 |
 | ערבית ותקשורת רב־לשונית | 0 | 0 | 0 | 0 | 0 |
 | ערבית ספרותית | 0 | 0 | 0 | 0 | 0 |
 | פיזיקה | 0 | 0 | 0 | 0 | 0 |
@@ -5789,7 +5801,7 @@ Each table gives one age selection. Each row gives one subject and the five coun
 
 | Subject | All levels | בסיס | ביניים | יישום | העמקה |
 | --- | --- | --- | --- | --- | --- |
-| All subjects | 60 | 10 | 10 | 60 | 10 |
+| All subjects | 70 | 20 | 20 | 70 | 20 |
 | אומנות | 0 | 0 | 0 | 0 | 0 |
 | אופטימיזציה | 0 | 0 | 0 | 0 | 0 |
 | אוריינות דיגיטלית | 0 | 0 | 0 | 0 | 0 |
@@ -5877,7 +5889,7 @@ Each table gives one age selection. Each row gives one subject and the five coun
 | מודעות לצליל | 2 | 0 | 0 | 2 | 0 |
 | מוזיקה והאזנה | 0 | 0 | 0 | 0 | 0 |
 | מוזיקה ומתמטיקה | 0 | 0 | 0 | 0 | 0 |
-| מוזיקה וקצב | 0 | 0 | 0 | 0 | 0 |
+| מוזיקה וקצב | 10 | 10 | 10 | 10 | 10 |
 | מוזיקה ותנועה | 0 | 0 | 0 | 0 | 0 |
 | מוטוריקה עדינה | 0 | 0 | 0 | 0 | 0 |
 | מוכנות לקריאה | 0 | 0 | 0 | 0 | 0 |
@@ -5953,7 +5965,6 @@ Each table gives one age selection. Each row gives one subject and the five coun
 | תנ״ך וקריאה צמודה | 0 | 0 | 0 | 0 | 0 |
 | תנועה ומנייה | 0 | 0 | 0 | 0 | 0 |
 | תנועה וקצב | 0 | 0 | 0 | 0 | 0 |
-
 
 ## Appendix B · Complete keyword decisions and phrases
 
@@ -10168,8 +10179,6 @@ Disposition · Optics, organic chemistry and evolution are different electives. 
 
 ## Appendix C · Every independently crawled public canonical
 
-The full list below contains the HTML title and destination observed in this release. Sitemap counts and news-window overlap are documented above.
-
 | HTML title | Canonical URL |
 | --- | --- |
 | KitaAlef – כל ישראל לומדת &#124; ספריית למידה בעברית | https://kitaalef.com |
@@ -10396,6 +10405,11 @@ The full list below contains the HTML title and destination observed in this rel
 | מילה באנגלית שאפשר להראות ביד · אנגלית &#124; KitaAlef | https://kitaalef.com/learn/play-english-23 |
 | אותה מילה באנגלית בחפץ אחר · אנגלית &#124; KitaAlef | https://kitaalef.com/learn/play-english-34 |
 | מקשיבים לשני רמזים בהוראה באנגלית · אנגלית &#124; KitaAlef | https://kitaalef.com/learn/play-english-45 |
+| תור, דופק ושקט במשחקי מוזיקה · מוזיקה וקצב &#124; KitaAlef | https://kitaalef.com/learn/pulse-play |
+| קוראים וכותבים תבנית קצב בגן · מוזיקה וקצב &#124; KitaAlef | https://kitaalef.com/learn/rhythm-cards |
+| התאמת מילים בערבית להודעות ולציורים · ערבית &#124; KitaAlef | https://kitaalef.com/learn/arabic-first-messages |
+| צליל ותנועה משותפת לפעוטות · מוזיקה וקצב &#124; KitaAlef | https://kitaalef.com/learn/early-sound-play |
+| חוקי נגינה שאפשר לשנות יחד · מוזיקה וקצב &#124; KitaAlef | https://kitaalef.com/learn/middle-sound-play |
 | לוח החופשות השנתי להדפסה · לוח שנה &#124; KitaAlef | https://kitaalef.com/learn/school-year |
 | חלון של אור לחנוכה · יצירה וחגים &#124; KitaAlef | https://kitaalef.com/learn/garden-lights |
 | תגי שם וסימנים בגן · סביבה אוריינית &#124; KitaAlef | https://kitaalef.com/learn/garden-labels |
@@ -11329,6 +11343,56 @@ The full list below contains the HTML title and destination observed in this rel
 | מכתב למי שמצויר עליו כוכב · דף עבודה &#124; KitaAlef | https://kitaalef.com/worksheets/play-en-mail-role |
 | עקבות לפני ואחרי הגשר · דף עבודה &#124; KitaAlef | https://kitaalef.com/worksheets/play-en-fox-tracks |
 | הודעה קצרה לצייר · דף עבודה &#124; KitaAlef | https://kitaalef.com/worksheets/play-en-redraw-face |
+| הדוב דורך על הפעמה · דף עבודה &#124; KitaAlef | https://kitaalef.com/worksheets/sound-bear-feet |
+| הטיפות על הגג של הבובה · דף עבודה &#124; KitaAlef | https://kitaalef.com/worksheets/sound-rain-roof |
+| תוף חזק ותוף עדין · דף עבודה &#124; KitaAlef | https://kitaalef.com/worksheets/sound-whisper-drum |
+| פעמון שנרדם לרגע · דף עבודה &#124; KitaAlef | https://kitaalef.com/worksheets/sound-sleeping-bell |
+| מי עונה לציפור · דף עבודה &#124; KitaAlef | https://kitaalef.com/worksheets/sound-two-voices |
+| צליל שנמשך כמו גל · דף עבודה &#124; KitaAlef | https://kitaalef.com/worksheets/sound-silk-wave |
+| צליל הכף וצליל כף היד · דף עבודה &#124; KitaAlef | https://kitaalef.com/worksheets/sound-spoon-and-palm |
+| הרכבת עוצרת בסוף השורה · דף עבודה &#124; KitaAlef | https://kitaalef.com/worksheets/sound-train-station |
+| עלה עולה עם הקול · דף עבודה &#124; KitaAlef | https://kitaalef.com/worksheets/sound-high-leaf |
+| הצבעים הופכים לפזמון · דף עבודה &#124; KitaAlef | https://kitaalef.com/worksheets/sound-repeat-colours |
+| החלון השקט בתוך ארבע פעימות · דף עבודה &#124; KitaAlef | https://kitaalef.com/worksheets/sound-rest-window |
+| שתי טיפות בתוך פעימה אחת · דף עבודה &#124; KitaAlef | https://kitaalef.com/worksheets/sound-split-beat |
+| ההדגשה שעוברת סביב המעגל · דף עבודה &#124; KitaAlef | https://kitaalef.com/worksheets/sound-accent-wheel |
+| אותה שורה בשתי מהירויות · דף עבודה &#124; KitaAlef | https://kitaalef.com/worksheets/sound-tempo-twins |
+| מכתב קצבי שנמסר בלי קול · דף עבודה &#124; KitaAlef | https://kitaalef.com/worksheets/sound-rhythm-post |
+| שתי שורות מנגנות יחד · דף עבודה &#124; KitaAlef | https://kitaalef.com/worksheets/sound-drum-duet |
+| מנגנים את המשפט מן הסוף · דף עבודה &#124; KitaAlef | https://kitaalef.com/worksheets/sound-body-reverse |
+| איפה מסתיים המשפט המוזיקלי · דף עבודה &#124; KitaAlef | https://kitaalef.com/worksheets/sound-phrase-breath |
+| ההד שנכנס רק אחרי הסימן · דף עבודה &#124; KitaAlef | https://kitaalef.com/worksheets/sound-echo-gap |
+| סיום שמוסכם על כל התזמורת · דף עבודה &#124; KitaAlef | https://kitaalef.com/worksheets/sound-closing-signal |
+| לאיזו דלת שייך השלט בערבית? · דף עבודה &#124; KitaAlef | https://kitaalef.com/worksheets/arabic-door-signs |
+| ממיינים את התיק לפי תוויות בערבית · דף עבודה &#124; KitaAlef | https://kitaalef.com/worksheets/arabic-bag-label |
+| איפה הכדור בתיאור בערבית? · דף עבודה &#124; KitaAlef | https://kitaalef.com/worksheets/arabic-table-place |
+| שני צבעים וכרטיס הזמנה בערבית · דף עבודה &#124; KitaAlef | https://kitaalef.com/worksheets/arabic-colour-counter |
+| הפנייה והתשובה בברכת בוקר בערבית · דף עבודה &#124; KitaAlef | https://kitaalef.com/worksheets/arabic-greeting-pair |
+| קוראים כרטיסי משפחה של דמויות · דף עבודה &#124; KitaAlef | https://kitaalef.com/worksheets/arabic-picture-family |
+| מגש פרי לפי תפריט בערבית · דף עבודה &#124; KitaAlef | https://kitaalef.com/worksheets/arabic-food-menu |
+| מי הגיע ראשון במשפט בערבית? · דף עבודה &#124; KitaAlef | https://kitaalef.com/worksheets/arabic-sequence-story |
+| מתאימים תשובה למילת השאלה בערבית · דף עבודה &#124; KitaAlef | https://kitaalef.com/worksheets/arabic-question-basket |
+| החלון נפתח ונסגר בסיפור בערבית · דף עבודה &#124; KitaAlef | https://kitaalef.com/worksheets/arabic-light-cards |
+| השיר שמגלה את הצעצוע · דף עבודה &#124; KitaAlef | https://kitaalef.com/worksheets/sound-peek-song |
+| נדנוד של שיר ערש לבובה · דף עבודה &#124; KitaAlef | https://kitaalef.com/worksheets/sound-lap-rock |
+| מסלול לקול מחליק · דף עבודה &#124; KitaAlef | https://kitaalef.com/worksheets/sound-waterfall-voice |
+| שתי תנועות פה למנגינה אחת · דף עבודה &#124; KitaAlef | https://kitaalef.com/worksheets/sound-vowel-colours |
+| גלגל שמזמזם כל עוד הוא מסתובב · דף עבודה &#124; KitaAlef | https://kitaalef.com/worksheets/sound-wheel-hum |
+| ההברה האחרונה חוזרת · דף עבודה &#124; KitaAlef | https://kitaalef.com/worksheets/sound-name-tail |
+| מתי הנייר מרשרש · דף עבודה &#124; KitaAlef | https://kitaalef.com/worksheets/sound-paper-rustle |
+| אצבע נוקשת ואצבע מחליקה · דף עבודה &#124; KitaAlef | https://kitaalef.com/worksheets/sound-tap-and-slide |
+| עקב פוגש יד בתורו · דף עבודה &#124; KitaAlef | https://kitaalef.com/worksheets/sound-heel-hand |
+| סימן קטן לסיום מנגינה · דף עבודה &#124; KitaAlef | https://kitaalef.com/worksheets/sound-quiet-finish |
+| גשר קולי בין שתי גדות · דף עבודה &#124; KitaAlef | https://kitaalef.com/worksheets/sound-sound-bridge |
+| מה חסר בכיס הפזמון · דף עבודה &#124; KitaAlef | https://kitaalef.com/worksheets/sound-pattern-pockets |
+| שער שנפתח על הפעמה השנייה · דף עבודה &#124; KitaAlef | https://kitaalef.com/worksheets/sound-two-step-gate |
+| נקודות מלמדות מתי לקפוץ באצבע · דף עבודה &#124; KitaAlef | https://kitaalef.com/worksheets/sound-dancing-dots |
+| קול הרקע וקול האורח · דף עבודה &#124; KitaAlef | https://kitaalef.com/worksheets/sound-layers-listen |
+| שלוש מדרגות לקול עולה · דף עבודה &#124; KitaAlef | https://kitaalef.com/worksheets/sound-rising-steps |
+| מחליפים כלי באותה פעמה · דף עבודה &#124; KitaAlef | https://kitaalef.com/worksheets/sound-sound-box-route |
+| המילה שמסיימת את הנגינה · דף עבודה &#124; KitaAlef | https://kitaalef.com/worksheets/sound-stop-at-word |
+| שרשרת תנועות שמאריכים בתור · דף עבודה &#124; KitaAlef | https://kitaalef.com/worksheets/sound-rhythm-chain |
+| רכבת הברות עם שם חדש · דף עבודה &#124; KitaAlef | https://kitaalef.com/worksheets/sound-step-syllables |
 | דפי עבודה להדפסה &#124; KitaAlef | https://kitaalef.com/worksheets |
 | פיצול משוואות מתקדמות · דף עבודה &#124; KitaAlef | https://kitaalef.com/worksheets/absolute-branches-split-advanced |
 | יישום פיצול משוואות · דף עבודה &#124; KitaAlef | https://kitaalef.com/worksheets/absolute-branches-split-application |
@@ -12544,12 +12608,11 @@ The full list below contains the HTML title and destination observed in this rel
 | למורים שמחפשים תעודה היסטורית: יחידה חדשה של ספריית הקונגרס &#124; KitaAlef | https://kitaalef.com/news/library-of-congress-primary-source-module |
 | נאס״א פרסמה מדריך שמיים לדצמבר 2026 ובו שיא מטר הג׳מינידים &#124; KitaAlef | https://kitaalef.com/news/skywatch-2026-12-13 |
 
-
 ## Appendix D · Printable verification receipts
 
-Each SHA-256 below identifies the actual file rendered during the isolated signed-download checks. Dynamic PDF timestamps may produce a different binary digest on a later download.
+The actual signed-download artifacts from both coverage batches are recorded below. PDF generation timestamps can change the digest in later runs.
 
-| Worksheet | Bytes | Pages | Decoded QR footers | SHA-256 |
+| Worksheet | Bytes | Pages | QR footers | SHA-256 |
 | --- | --- | --- | --- | --- |
 | en-entrance-door | 97566 | 2 | 2 | da82fea5b7fa7f26e2e7aef1dc01025156effa30ae0be48d348f07785bce7a51 |
 | en-entrance-box | 98747 | 2 | 2 | 19570a46f24a45c135017ccfce8d9bc807bcd08f794f3a90a9404a8ba3ea2646 |
@@ -12661,7 +12724,56 @@ Each SHA-256 below identifies the actual file rendered during the isolated signe
 | play-en-mail-role | 98583 | 2 | 2 | 2151c4af443216977edf900d1d0be878b9c5d91b779016b0aa6e4a3671a3126c |
 | play-en-fox-tracks | 97559 | 2 | 2 | aa812cf6d8d035b503fa4b65361471db26e3735ef4e715fabccf7d6054555f2b |
 | play-en-redraw-face | 97877 | 2 | 2 | 49b44b141f525791f56685d164c7fbafbe952c7fbd64dba94c8692e1523c752b |
-
+| sound-bear-feet | 96394 | 2 | 2 | 123ff0788f2ad4663f1e055bbfbcc4428c8d4b28e2ee1c95bb1239d34de9c6b9 |
+| sound-rain-roof | 96038 | 2 | 2 | 9aa9e8c3f642959f8a0482106670bbb070efc2f88fb77ac0082615765440b993 |
+| sound-whisper-drum | 96776 | 2 | 2 | c5061f144e75b692654e2fcdd76aa85e9e3aeadfa61bd404d1c3a9e3434a4d2c |
+| sound-sleeping-bell | 96526 | 2 | 2 | 4043d4f0112b20683ee081424411b8cef759967fd6f2fac317f3c11762c5ccd3 |
+| sound-two-voices | 96154 | 2 | 2 | 4f2d951837315856c6835f38a6d972e4c0eda202a00089fd1a649470d17d0d26 |
+| sound-silk-wave | 96280 | 2 | 2 | 2df195e555ac974922a45b3dcee1f09087c6631c3dc988b4470a1a82288fc79c |
+| sound-spoon-and-palm | 96349 | 2 | 2 | dac055bf71d2302b6f6383d42add3fe84f3961d7d18aec4634b2b742b21ac076 |
+| sound-train-station | 95980 | 2 | 2 | c9b90c1db9f6344a9dbe01070f36c85692e8e7580c13c3e66b68c858bf3a0d1b |
+| sound-high-leaf | 96257 | 2 | 2 | 1a1b84828894f5dea72ceb2c09bdab3d9b7f4b8e2f26bf6050ccb559f9432c2e |
+| sound-repeat-colours | 96197 | 2 | 2 | 5dc629c5fb556f812c70dd79eac6e926afa304a9d1573b2aeff991a2b083d75c |
+| sound-rest-window | 96608 | 2 | 2 | 72115993b2b2f3a8dae2bac448b555c623b41bceb01a40c8fe92fb8ae025e6e3 |
+| sound-split-beat | 96760 | 2 | 2 | 42444e4ead2fa330c51cdfe1d573b0dd67bd5350329d3c8791e245f0814ae713 |
+| sound-accent-wheel | 96273 | 2 | 2 | 6cabfea26741152ce30f596da77a2de9c1efb360288a53099cb10f5a636be279 |
+| sound-tempo-twins | 96917 | 2 | 2 | fc08c32c5398fc3d5aa5be4c3cf52f367e5c560f21ca94ae81ddf65d424254f4 |
+| sound-rhythm-post | 96699 | 2 | 2 | 7c117fd58536795ef35ae11d8ca9d8456e58021dcef9bf4d6790460d68c0c33f |
+| sound-drum-duet | 95636 | 2 | 2 | 80a70cbeb6782830ffe5edaafaf34eddfd8ce537b155df5fd3bf325f3abc5ca1 |
+| sound-body-reverse | 96130 | 2 | 2 | 347fe7abe3bd110a02a700d8e63efadfb4f995e21d4e8d031ecf186bf0146d4b |
+| sound-phrase-breath | 97025 | 2 | 2 | a0c84682dd7b419402b9b3e8880a0286429eb252486ee456085f732c7653656c |
+| sound-echo-gap | 96569 | 2 | 2 | 4dedbefe9f711a3d03e2fe0c79fb448bdbdac6073edcd98114bc641c27c48f2e |
+| sound-closing-signal | 96474 | 2 | 2 | d9bc2f82c8babef6304394b51b10b4e448a7e599655fa595aa2d8b6337c1dbce |
+| arabic-door-signs | 98873 | 2 | 2 | f7c8fd207b4c7d69a0b996350cf09d0a8efb2aefeff72b99cf837cfbb1d1b547 |
+| arabic-bag-label | 98476 | 2 | 2 | cc3e195e18b0220c1654967b90bd5a09acc9decd79e96b2d4f18c62ae6ce2850 |
+| arabic-table-place | 98269 | 2 | 2 | f06b8a9030330318d6bdaf839d6930026e4fa2999a0e8e1546982b1eb40ee057 |
+| arabic-colour-counter | 98228 | 2 | 2 | c3f1a40d93269ad1e949c4119850cf71e233e910b064e304fc79eec8c3f0d91c |
+| arabic-greeting-pair | 98406 | 2 | 2 | b1a6b84362a2791ec599e748b133a11df98444dcf5fb6daf621b09ed70ed5b96 |
+| arabic-picture-family | 97808 | 2 | 2 | 375b252ec13ef4a1f34b5d5531a8d8633f18988034e987b51ca6520fd8508535 |
+| arabic-food-menu | 98523 | 2 | 2 | c134fbda5cba21c53008234efd062d75cbebc22d3fc549c1bc3dc558ca84d846 |
+| arabic-sequence-story | 98576 | 2 | 2 | 21ed4a53773eb24af109eb4b91d39e469babbe5f6ef6a99f0e23cce67dc096a8 |
+| arabic-question-basket | 97709 | 2 | 2 | 0ded0d3d3f2777feed51047b68031f525232017cea9e18d49cdf7afe842f5799 |
+| arabic-light-cards | 98827 | 2 | 2 | 3ad4b23daf68f29e8c9ee632a036bd8d9f611d3e182e000997097175269e967f |
+| sound-peek-song | 97743 | 2 | 2 | 6650d56162dff066c3354779e9a6b568a8755622cf9b4609290b4037e9294195 |
+| sound-lap-rock | 96820 | 2 | 2 | 7fc703ecd7a377ad2f6bc271660e16747033a3ffb383f9e387f7ad425ebcafaa |
+| sound-waterfall-voice | 96827 | 2 | 2 | 73fb7f19b7762237bba1124d877db74125c847f75758bc97b8c011daa40b77ad |
+| sound-vowel-colours | 97539 | 2 | 2 | d7c1805c810057be63dcf9b31d0ad11672a2b6bb82a234b108d1e2dc3f2bac8b |
+| sound-wheel-hum | 96633 | 2 | 2 | ae540c32b5c771f5ede013d4c92f176bc9de0dd58170b64f5477a11c4ccd87dc |
+| sound-name-tail | 96802 | 2 | 2 | a4f9205a46ea08accbb08f4422f30b7c5d8385f6303751bf2cfa30d0916f3082 |
+| sound-paper-rustle | 96423 | 2 | 2 | e610d44a591b6307fab818a1e0bfada85c60967952a4b4a3dd0fe3e658ee3d13 |
+| sound-tap-and-slide | 96501 | 2 | 2 | 21f5ad250a1c273f39b96f2e9e47c5ad6f7f6c4e7f4ccfed464b476281849404 |
+| sound-heel-hand | 96627 | 2 | 2 | 743e4b6a3982e7ebb0bc5cc22ded88590b8f913a020a8038fbb3bd0572e9d157 |
+| sound-quiet-finish | 96549 | 2 | 2 | f9b34464042509fd274079ffc7baa3b5d23ef3d734158754d80175445024a29e |
+| sound-sound-bridge | 95850 | 2 | 2 | 1df65f55c504428cf9afdccc93dfcf0ff2fd40a6f912aa0d2b6fc2530bf5bcf6 |
+| sound-pattern-pockets | 96206 | 2 | 2 | c0975f9b60e3a39feccb8788ba3ebbff96c938b6ce8ccf456b29fe72c73d70b2 |
+| sound-two-step-gate | 96181 | 2 | 2 | 78702c7b9de10145a8f3e5eb82c1ba8986be9d10afe331059ae2baec8e64afc6 |
+| sound-dancing-dots | 97237 | 2 | 2 | 5b416957bf8009ce4c4fa5dd21a13084eb29a78a60cfc5e7390f246b14d00c44 |
+| sound-layers-listen | 96197 | 2 | 2 | 7bd309a5f6bf6c43a70f995efe821237004ab40b765ea4f5be6ad61a62f7a3f6 |
+| sound-rising-steps | 96508 | 2 | 2 | 6372cd9bd0f0d7ce8010f475c70ca6a29164088deb0bd7977481813847b18e5c |
+| sound-sound-box-route | 96217 | 2 | 2 | 2391e6c79ddf818580f1dbaa0b08b8021884b0ab020a8a755d0aedf69deec377 |
+| sound-stop-at-word | 96210 | 2 | 2 | 15547969655f701424274c03185b8ec39f967aba3ce60d347ba654e3ef4e385f |
+| sound-rhythm-chain | 95479 | 2 | 2 | 286f2458baa68d3495f73832c45f2a209dec49b230140c91bba5d7e3b05c8e88 |
+| sound-step-syllables | 95697 | 2 | 2 | 0ce91e9324130d231f923bdbb95a1f3ab863bad8a3e9fac4096c17f035f3e1c2 |
 
 ## Appendix E · Submission receipt
 
