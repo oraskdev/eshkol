@@ -239,7 +239,7 @@ import { arithmeticCards } from "../src/lib/learning/arithmetic-cards";
 import { isolateMath } from "../src/lib/learning/math-direction";
 
 it("pairs each early arithmetic activity with its printable number or counting strip", () => {
-  const sheets = worksheets.filter(sheet => sheet.slug.startsWith("count-") && sheet.subjects?.includes("חשבון"));
+  const sheets = worksheets.filter(sheet => sheet.slug.startsWith("count-") && sheet.subjects?.some(subject => ["חשבון", "מתמטיקה"].includes(subject)));
   expect(Object.keys(arithmeticCards).sort()).toEqual(sheets.map(sheet => sheet.slug).sort());
   for (const sheet of sheets) {
     expect(sheet.preview).toMatch(/[0-9]/);
