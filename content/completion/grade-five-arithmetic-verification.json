@@ -1,0 +1,161 @@
+{
+  "band": "ה",
+  "subject": "חשבון",
+  "lesson": "https://kitaalef.com/learn/decimal-place-workshop",
+  "sourcePages": [
+    "https://meyda.education.gov.il/files/Tochniyot_Limudim/Math/Yesodi/kita5.pdf",
+    "https://meyda.education.gov.il/files/Mazkirut_Pedagogit/math/primary-school/math2025/teaching%20organization.PDF"
+  ],
+  "worksheets": [
+    {
+      "url": "https://kitaalef.com/worksheets/count-five-hundred-square",
+      "independentResults": [
+        "30",
+        "0.37",
+        "13",
+        "0.37"
+      ],
+      "recomputedRationals": [
+        "30",
+        "37/100",
+        "13",
+        "37/100"
+      ]
+    },
+    {
+      "url": "https://kitaalef.com/worksheets/count-five-station-dial",
+      "independentResults": [
+        "0.01",
+        "2.37",
+        "2.42",
+        "2.34"
+      ],
+      "recomputedRationals": [
+        "1/100",
+        "237/100",
+        "121/50",
+        "117/50"
+      ]
+    },
+    {
+      "url": "https://kitaalef.com/worksheets/count-five-library-receipt",
+      "independentResults": [
+        "80",
+        "10.55",
+        "9.45",
+        "3.40"
+      ],
+      "recomputedRationals": [
+        "80",
+        "211/20",
+        "189/20",
+        "17/5"
+      ]
+    },
+    {
+      "url": "https://kitaalef.com/worksheets/count-five-finish-camera",
+      "independentResults": [
+        "0",
+        "14.68",
+        "63",
+        "0.62"
+      ],
+      "recomputedRationals": [
+        "0",
+        "367/25",
+        "63",
+        "31/50"
+      ]
+    },
+    {
+      "url": "https://kitaalef.com/worksheets/count-five-water-jug",
+      "independentResults": [
+        "300",
+        "0.90",
+        "0.65",
+        "8"
+      ],
+      "recomputedRationals": [
+        "300",
+        "9/10",
+        "13/20",
+        "8"
+      ]
+    },
+    {
+      "url": "https://kitaalef.com/worksheets/count-five-parcel-scale",
+      "independentResults": [
+        "180",
+        "1.07",
+        "1.31",
+        "60"
+      ],
+      "recomputedRationals": [
+        "180",
+        "107/100",
+        "131/100",
+        "60"
+      ]
+    },
+    {
+      "url": "https://kitaalef.com/worksheets/count-five-decimal-tiles",
+      "independentResults": [
+        "7",
+        "7.30",
+        "3.07",
+        "3.70"
+      ],
+      "recomputedRationals": [
+        "7",
+        "73/10",
+        "307/100",
+        "37/10"
+      ]
+    },
+    {
+      "url": "https://kitaalef.com/worksheets/count-five-ribbon-seam",
+      "independentResults": [
+        "1.45",
+        "1.40",
+        "1.75",
+        "0.80"
+      ],
+      "recomputedRationals": [
+        "29/20",
+        "7/5",
+        "7/4",
+        "4/5"
+      ]
+    },
+    {
+      "url": "https://kitaalef.com/worksheets/count-five-mosaic-labels",
+      "independentResults": [
+        "25",
+        "0.75",
+        "0.25",
+        "55"
+      ],
+      "recomputedRationals": [
+        "25",
+        "3/4",
+        "1/4",
+        "55"
+      ]
+    },
+    {
+      "url": "https://kitaalef.com/worksheets/count-five-stamp-invoice",
+      "independentResults": [
+        "6",
+        "2.76",
+        "63",
+        "4.89"
+      ],
+      "recomputedRationals": [
+        "6",
+        "69/25",
+        "63",
+        "489/100"
+      ]
+    }
+  ]
+}
