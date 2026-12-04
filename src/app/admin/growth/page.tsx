@@ -94,12 +94,25 @@ export default async function GrowthPage({searchParams}:{searchParams:Promise<{d
   const guides=published.find(r=>r.channel==="magazine")?._count._all??0;
   const newsTotal=published.find(r=>r.channel==="news")?._count._all??0;
   const gscConfigured=Boolean(process.env.KITA_SEARCH_CONSOLE_SERVICE_ACCOUNT);
+  const recommendations: {title:string; why:string; href:string}[]=[];
+  const popular=topSheets.find(r=>sheetBySlug.has(r.slug));
+  if(popular){
+    const w=sheetBySlug.get(popular.slug)!;
+    recommendations.push({title:"להרחיב תוכן שמקבל שימוש",why:w.title+" · "+fmt(popular._count.slug)+" פעולות נמדדות בטווח. בדקו נושאים קרובים ורמות חסרות.",href:"/worksheets/"+w.slug});
+  }
+  const friction=sortedFunnel.find(([,v])=>v.prompt>=10 && v.registered/v.prompt<0.2);
+  if(friction) recommendations.push({title:"לבדוק את מסלול ההרשמה",why:actionLabel(friction[0])+" · "+fmt(friction[1].prompt)+" פתיחות ו-"+fmt(friction[1].registered)+" הרשמות. יחס אירועים נמוך מ-20%; יש לבדוק את החוויה ולא להסיק סיבה אוטומטית.",href:"#growth-funnel"});
+  const gap=cov.missing[0];
+  if(gap) recommendations.push({title:"להשלים פער במקצוע ליבה או בנושא ממופה",why:gap.band+" · "+gap.subject+" · "+gap.level+" · חסרים "+(10-gap.count)+" דפים ליעד. עדיפות תוכן ראשונית, לא נתוני ביקוש.",href:"#growth-coverage"});
+  if(!gscConfigured) recommendations.push({title:"לחבר נתוני חיפוש אמיתיים",why:"אין תצורת Search Console. אי אפשר לדרג הזדמנויות לפי חשיפות ומיקומים אמיתיים עד לחיבור.",href:"/admin/analytics/search"});
+  else recommendations.push({title:"לבדוק הזדמנויות אורגניות",why:"פתחו את דוח Google כדי לבדוק ביטויים ועמודים עם חשיפות ומיקום ממוצע 4–20.",href:"/admin/analytics/search"});
+  if(!radar?.finishedAt || +now - +radar.finishedAt>60*60*1000) recommendations.push({title:"לבדוק את מנוע החדשות",why:"לא זוהתה סריקה שהסתיימה בשעה האחרונה. בדקו זמינות ותור עבודה.",href:"/admin/learning"});
   return <div className="growth" dir="rtl">
     <header className="growth-header">
       <div><span className="growth-kicker">KitaAlef · ניהול ארצי</span><h1>מרכז הצמיחה</h1><p>תנועה, שימוש, הרשמות, תוכן והחלטות — במקום אחד.</p></div>
       <nav className="growth-ranges" aria-label="טווח הדוח">{[1,7,30,90].map(d=><Link href={"/admin/growth?d="+d} aria-current={days===d?"page":undefined} key={d}>{d===1?"24 שעות":d+" ימים"}</Link>)}</nav>
     </header>
-    <LiveRefresh updated={new Intl.DateTimeFormat("he-IL",{timeZone:"Asia/Jerusalem",hour:"2-digit",minute:"2-digit",second:"2-digit"}).format(now)}/>
+    <div className="growth-utility"><a className="growth-export" href={"/admin/growth/export?d="+days}>ייצוא CSV</a><LiveRefresh defaultAuto={false} intervalMs={60000} updated={new Intl.DateTimeFormat("he-IL",{timeZone:"Asia/Jerusalem",hour:"2-digit",minute:"2-digit",second:"2-digit"}).format(now)}/></div>
     <div className="growth-metrics">
       <Metric label="פעילים באתר כעת" value={fmt(traffic.live)} hint="אותות פעילות בהסכמה, 5 דקות"/>
       <Metric label="צפיות בטווח" value={fmt(traffic.views)} hint="מדידה בהסכמה בלבד"/>
@@ -110,6 +123,10 @@ export default async function GrowthPage({searchParams}:{searchParams:Promise<{d
       <Metric label="אירועי שיתוף" value={fmt(events.share??0)} hint="פעולת שיתוף באתר, לא אישור מסירה"/>
       <Metric label="הרשמות מתוך בקשת התחברות" value={rate(registered,prompts)} hint="יחס ספירות; אינו משפך משתמשים ייחודיים"/>
     </div>
+    <Panel title="מה כדאי לעשות עכשיו">
+      <div className="growth-recommendations">{recommendations.map(r=><Link key={r.title} href={r.href}><strong>{r.title}</strong><span>{r.why}</span><small>לבדיקה ←</small></Link>)}</div>
+      <p className="growth-muted">המלצות מבוססות כללים ונתונים זמינים. הן אינן מבטיחות תנועה או דירוג, ואין שינוי אוטומטי בתוכן מכאן.</p>
+    </Panel>
     <Panel title="מגמת התנועה">
       {traffic.byDay.length?<><div className="growth-chart" dir="ltr" role="img" aria-label="צפיות יומיות לפי תאריך">{traffic.byDay.map(d=><div key={d.day} title={d.day+": "+d.views}><div className="growth-chart-track"><i style={{height:100*d.views/peak+"%"}}/></div><small>{traffic.byDay.length<=31?d.day.slice(5):""}</small></div>)}</div><details><summary>טבלת הנתונים המדויקת</summary><div className="growth-table"><table><thead><tr><th>תאריך</th><th>צפיות</th><th>מבקרים יומיים</th></tr></thead><tbody>{traffic.byDay.map(d=><tr key={d.day}><td>{d.day}</td><td>{fmt(d.views)}</td><td>{fmt(d.visitors)}</td></tr>)}</tbody></table></div></details></>:<Empty/>}
       <Link href="/admin/visitors">לתנועה בזמן אמת, מקורות, מכשירים ומדינות ←</Link>
@@ -120,18 +137,18 @@ export default async function GrowthPage({searchParams}:{searchParams:Promise<{d
       <Panel title="מה עושים באתר"><Rows rows={activity.map(a=>({name:actionLabel(a.kind),count:a._count._all})).sort((a,b)=>b.count-a.count)}/><h3>קהל הנרשמים החדשים</h3><Rows rows={personas.map(p=>({name:p.persona??"לא נבחר",count:p._count._all})).sort((a,b)=>b.count-a.count)}/></Panel>
       <Panel title="דפי העבודה המבוקשים"><div className="growth-table"><table><thead><tr><th>דף</th><th>פעולות נמדדות</th></tr></thead><tbody>{topSheets.flatMap(r=>{const w=sheetBySlug.get(r.slug);return w?[<tr key={r.slug}><td><Link href={"/worksheets/"+w.slug}>{w.title}</Link><small className="growth-path">{w.band}</small></td><td>{fmt(r._count.slug)}</td></tr>]:[]})}</tbody></table>{!topSheets.length&&<Empty/>}</div><p className="growth-muted">סכום אירועי הורדה, הדפסה, שיתוף ושמירה; לא משתמשים ייחודיים.</p></Panel>
     </div>
-    <Panel title="הרשמה לפי פעולה"><p className="growth-muted">ספירות ממבקרים שאישרו מדידה. היחס בין אירועים אינו שיעור המרה של אנשים ייחודיים. הטווח לפי ימי המדידה.</p><div className="growth-table"><table><thead><tr><th>פעולה</th><th>פתיחת טופס</th><th>הרשמות</th><th>כניסות</th><th>יחס הרשמות/פתיחות</th></tr></thead><tbody>{sortedFunnel.map(([a,v])=><tr key={a}><td>{actionLabel(a)}</td><td>{fmt(v.prompt)}</td><td>{fmt(v.registered)}</td><td>{fmt(v.login)}</td><td>{rate(v.registered,v.prompt)}</td></tr>)}</tbody></table>{!sortedFunnel.length&&<Empty/>}</div></Panel>
+    <div id="growth-funnel"><Panel title="הרשמה לפי פעולה"><p className="growth-muted">ספירות ממבקרים שאישרו מדידה. היחס בין אירועים אינו שיעור המרה של אנשים ייחודיים. הטווח לפי ימי המדידה.</p><div className="growth-table"><table><thead><tr><th>פעולה</th><th>פתיחת טופס</th><th>הרשמות</th><th>כניסות</th><th>יחס הרשמות/פתיחות</th></tr></thead><tbody>{sortedFunnel.map(([a,v])=><tr key={a}><td>{actionLabel(a)}</td><td>{fmt(v.prompt)}</td><td>{fmt(v.registered)}</td><td>{fmt(v.login)}</td><td>{rate(v.registered,v.prompt)}</td></tr>)}</tbody></table>{!sortedFunnel.length&&<Empty/>}</div></Panel></div>
     <div className="growth-grid">
       <Panel title="מלאי תוכן והפקה"><div className="growth-mini-metrics"><Metric label="דפי עבודה" value={fmt(sheets.length)} hint="קטלוג ציבורי"/><Metric label="שיעורים" value={fmt(lessons.length)} hint="קטלוג ציבורי"/><Metric label="מדריכי מגזין" value={fmt(guides)} hint="פורסמו"/><Metric label="חדשות" value={fmt(newsTotal)} hint={fmt(news)+" בטווח"}/></div><p>סריקת חדשות אחרונה שהושלמה: {radar?.finishedAt?radar.finishedAt.toLocaleString("he-IL",{timeZone:"Asia/Jerusalem"}):"אין נתון"}.</p><Link href="/admin/learning">לניהול התוכן והמערכת ←</Link></Panel>
       <Panel title="SEO ומנועי חיפוש"><p>Google Search Console: {gscConfigured?"הוגדרה תצורה; יש לאמת קבלת נתונים בפועל.":"חיבור טרם הוגדר."}</p><p>מפת האתר: <a href="/sitemap.xml" target="_blank" rel="noopener">sitemap.xml</a></p><p className="growth-muted">עמודים שפורסמו אינם בהכרח עמודים מאונדקסים. דוח Google מציג נתוני ספק רק לאחר חיבור תקין.</p><Link href="/admin/analytics/search">ביצועי Google, בדיקת אינדוקס ומפות ←</Link><p><a href="https://www.bing.com/webmasters/" target="_blank" rel="noopener">Bing Webmaster Tools ←</a></p></Panel>
     </div>
-    <Panel title="לאן לכוון עכשיו — פערי תוכן">
+    <div id="growth-coverage"><Panel title="לאן לכוון עכשיו — פערי תוכן">
       <div className="growth-coverage"><strong>{rate(cov.passed,cov.total)}</strong><span>{fmt(cov.passed)} מתוך {fmt(cov.total)} שילובי גיל, מקצוע ורמה עם לפחות עשרה דפים</span></div>
       <div className="growth-bar"><i style={{width:cov.total?100*cov.passed/cov.total+"%":"0%"}}/></div>
       <p className="growth-muted">מבוסס על מיפוי גיל ומקור לימודי. לא כולל נושאים שלא מופו; אינו מדד ביקוש או אישור משרד החינוך.</p>
       <div className="growth-table"><table><thead><tr><th>שכבה</th><th>הושלמו</th><th>חסרים</th><th>כיסוי</th></tr></thead><tbody>{cov.rows.map(r=><tr key={r.band}><td>{r.band}</td><td>{fmt(r.passed)} / {fmt(r.total)}</td><td>{fmt(r.total-r.passed)}</td><td>{rate(r.passed,r.total)}</td></tr>)}</tbody></table></div>
       <h3>הזדמנויות תוכן — עדיפות ראשונית למקצועות הליבה</h3><div className="growth-table"><table><thead><tr><th>גיל</th><th>מקצוע</th><th>רמה</th><th>דפים קיימים</th><th>השלמה</th></tr></thead><tbody>{cov.missing.map(c=><tr key={JSON.stringify([c.band,c.subject,c.level])}><td>{c.band}</td><td>{c.subject}</td><td>{c.level}</td><td>{c.count}</td><td><Link href={"/worksheets?"+new URLSearchParams({band:c.band,subject:c.subject,level:c.level}).toString()}>חסרים {10-c.count} ←</Link></td></tr>)}</tbody></table></div>
-    </Panel>
+    </Panel></div>
     <Panel title="עלויות ותפעול"><div className="growth-mini-metrics"><Metric label="הוצאות עריכה החודש" value={"$"+((spend._sum.billedMicros??0)/1e6).toFixed(2)} hint="ספר חיובים פנימי, UTC; לא חשבונית ספק"/><Metric label="חיובים שמורים שטרם נסגרו" value={"$"+((reserve._sum.reservedMicros??0)/1e6).toFixed(2)} hint="התחייבויות AI בעריכה בלבד"/></div><p className="growth-muted">לא כולל תשתית, חדשות ממקורות בתשלום או חיובי AI אחרים שאינם בספר העריכה.</p></Panel>
   </div>;
 }
