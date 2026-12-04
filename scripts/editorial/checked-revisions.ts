@@ -7,6 +7,12 @@ export const reviewedCorrections = new Map(
   editions.map((e) => ["/worksheets/" + e.slug, e]),
 );
 type Edition = (typeof editions)[number];
+export function reviewedEditionId(e: Edition) {
+  return createHash("sha256")
+    .update(JSON.stringify(e))
+    .digest("hex")
+    .slice(0, 20);
+}
 const sum = (values: number[]) => values.reduce((a, b) => a + b, 0);
 
 function independentlySolve(slug: string): number[] {

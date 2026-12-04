@@ -4,7 +4,11 @@ import { Prisma, type PrismaClient } from "@prisma/client";
 import { resources, type Resource } from "../../src/lib/learning/catalog";
 import { worksheets } from "../../src/lib/learning/worksheet-catalog";
 import type { Worksheet } from "../../src/lib/learning/editorial-supplement";
-import { checkedRevision, reviewedCorrections } from "./checked-revisions";
+import {
+  checkedRevision,
+  reviewedCorrections,
+  reviewedEditionId,
+} from "./checked-revisions";
 import { historicalCheckKey } from "./numeric-backfill";
 import {
   checkOriginalLearningText,
@@ -70,7 +74,7 @@ export async function repairEarlierPaper(db: PrismaClient) {
     const waiting = await db.editorialOpportunity.findMany({
       where: {
         cluster: "historical-numerical-review",
-        state: "EDITOR_REVIEW",
+        state: { in: ["EDITOR_REVIEW", "REVIEWED_EDITION_HELD"] },
         canonical: { startsWith: "/worksheets/" },
       },
       orderBy: { assessedAt: "asc" },
@@ -87,10 +91,21 @@ export async function repairEarlierPaper(db: PrismaClient) {
     });
     const counts = new Map(charges.map((r) => [r.task, r._count._all]));
     audit =
+      waiting.find((row) => {
+        const edition = reviewedCorrections.get(row.canonical ?? "");
+        return (
+          edition &&
+          (row.state === "EDITOR_REVIEW" ||
+            !row.reason.startsWith(
+              "Reviewed " + reviewedEditionId(edition) + ":",
+            ))
+        );
+      }) ??
       waiting.find(
-        (r) => r.canonical && reviewedCorrections.has(r.canonical),
+        (r) =>
+          r.state === "EDITOR_REVIEW" &&
+          (counts.get("repair-" + r.key) ?? 0) < 2,
       ) ??
-      waiting.find((r) => (counts.get("repair-" + r.key) ?? 0) < 2) ??
       null;
     specialist = !!audit;
   }
@@ -326,7 +341,9 @@ export async function repairEarlierPaper(db: PrismaClient) {
             ? "EDITOR_REVIEW"
             : "REPAIR_PENDING",
         assessedAt: new Date(),
-        reason,
+        reason: authored
+          ? "Reviewed " + reviewedEditionId(authored) + ": " + reason
+          : reason,
       },
     });
   }
