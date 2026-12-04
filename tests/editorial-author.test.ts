@@ -152,3 +152,126 @@ it("keeps independently valid discovery candidates when another proposed topic i
     checkedCandidates(shape, { topics: [{ title: "", band: "א" }, good] }, 7),
   ).toEqual([good]);
 });
+
+it("repairs a held printed answer only after blind solving it, retains the old private key and keeps its public URL", async () => {
+  const { historicalCheckKey } = await import(
+    "../scripts/editorial/numeric-backfill"
+  );
+  const { repairEarlierPaper } = await import(
+    "../scripts/editorial/repair-print"
+  );
+  const worksheet = {
+    slug: "test-repair-paper",
+    topic: "weighted-grade",
+    title: "בדיקת תרומה לציון משוקלל",
+    intro: "התרגיל בוחן כיצד ציון של רכיב אחד תורם לממוצע המורכב מכמה רכיבים.",
+    method:
+      "לצורך התרגיל שני רכיבים שווי משקל. כל רכיב תורם מחצית מהציון שלו לציון הסופי. חשבו לפי הציונים הניתנים בכל שאלה.",
+    preview: "מהי התרומה של רכיב שציונו 80, בנקודות?",
+    band: "אקדמיה",
+    level: "יישום",
+  };
+  const tasks = [
+    {
+      prompt: worksheet.preview,
+      answer: "40",
+      why: "המשקל הוא מחצית ולכן שמונים נקודות תורמות ארבעים נקודות לציון הסופי.",
+    },
+    {
+      prompt: "הרכיבים קיבלו 80 ו־60. מהו הציון המשוקלל בנקודות?",
+      answer: "70",
+      why: "התרומות הן ארבעים ושלושים נקודות, וסכומן שבעים נקודות.",
+    },
+    {
+      prompt: "הרכיב הראשון עלה מ־80 ל־86. בכמה נקודות השתנה הציון הסופי?",
+      answer: "3",
+      why: "שש נקודות נוספו לרכיב אחד שמשקלו מחצית ולכן לציון הסופי נוספו שלוש.",
+    },
+  ];
+  const old = tasks.map((t, i) => (i === 2 ? { ...t, answer: "6" } : t));
+  const key = historicalCheckKey({ worksheet, tasks: old });
+  const report =
+    "The three computations were independently reconstructed from the published values and equal weights.";
+  const replies = [
+    { ...worksheet, tasks },
+    {
+      ready: true,
+      distinct: true,
+      selfContained: true,
+      one: "40",
+      two: "70",
+      three: "3",
+      oneCalc: "80 2 /",
+      twoCalc: "80 60 + 2 /",
+      threeCalc: "86 80 - 2 /",
+      report,
+    },
+    { correct: true, report },
+  ];
+  vi.stubEnv("OPENAI_API_KEY", "test-fixture");
+  vi.stubEnv("KITA_EDITORIAL_MODEL", "on");
+  vi.stubGlobal(
+    "fetch",
+    vi.fn(async () =>
+      Response.json({
+        choices: [
+          {
+            finish_reason: "stop",
+            message: { content: JSON.stringify(replies.shift()) },
+          },
+        ],
+        usage: { prompt_tokens: 100, completion_tokens: 100 },
+      }),
+    ),
+  );
+  try {
+    await db.editorialPrintable.create({
+      data: {
+        slug: worksheet.slug,
+        topic: worksheet.topic,
+        purpose: "test-correction",
+        worksheet,
+        answers: old,
+        proof: { test: true },
+      },
+    });
+    await db.editorialOpportunity.create({
+      data: {
+        key,
+        source: "/worksheets/" + worksheet.slug,
+        canonical: "/worksheets/" + worksheet.slug,
+        query: worksheet.title,
+        cluster: "historical-numerical-review",
+        state: "HOLD",
+        reason: "Unresolved independent arithmetic verification",
+      },
+    });
+    expect(await repairEarlierPaper(db)).toBe(true);
+    expect(
+      (await db.editorialOpportunity.findUnique({ where: { key } }))?.state,
+    ).toBe("CORRECTED");
+    const fixed = await db.editorialPrintable.findUniqueOrThrow({
+      where: { slug: worksheet.slug },
+    });
+    expect(fixed.answers).toEqual(tasks);
+    expect(fixed.proof).toMatchObject({
+      pages: 2,
+      arithmetic: ["80 2 /", "80 60 + 2 /", "86 80 - 2 /"],
+    });
+    expect(
+      (
+        await db.editorialLearningDraft.findUnique({
+          where: { key: "original-" + key },
+        })
+      )?.draft,
+    ).toMatchObject({ tasks: old });
+    expect(replies).toHaveLength(0);
+  } finally {
+    await db.editorialLearningDraft.deleteMany({
+      where: { key: { in: ["original-" + key, "repair-" + key] } },
+    });
+    await db.editorialPrintable.deleteMany({ where: { slug: worksheet.slug } });
+    await db.editorialOpportunity.deleteMany({ where: { key } });
+    await db.editorialCharge.deleteMany({ where: { task: "repair-" + key } });
+  }
+});

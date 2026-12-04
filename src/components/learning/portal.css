@@ -683,3 +683,8 @@ body:has(.portal) .consent-notice {
     padding-bottom: calc(72px + env(safe-area-inset-bottom));
   }
 }
+
+.worksheet-data-table { border-collapse: collapse; margin-block: 1rem; width: 100%; max-width: 36rem; text-align: center; font-variant-numeric: tabular-nums; }
+.worksheet-data-table caption { text-align: start; margin-block-end: .5rem; font-weight: 650; }
+.worksheet-data-table th,.worksheet-data-table td { border: 1px solid currentColor; padding: .35em .45em; }
+.worksheet-data-table th { font-weight: 650; }

@@ -5,10 +5,14 @@ import { installSolutions, type Exercise } from "./editorial-solutions";
 import type { Resource } from "./catalog";
 let fingerprint = "";
 export async function refreshEditorialLibrary() {
-  const [revision, prints] = await Promise.all([
+  const [revision, corrections, prints] = await Promise.all([
     prisma.editorialLearningUnit.aggregate({
       _count: true,
       _max: { updatedAt: true },
+    }),
+    prisma.editorialOpportunity.aggregate({
+      where: { cluster: "historical-numerical-review", state: "CORRECTED" },
+      _max: { assessedAt: true },
     }),
     prisma.editorialPrintable.aggregate({
       _count: true,
@@ -22,7 +26,9 @@ export async function refreshEditorialLibrary() {
     "-" +
     prints._count +
     "-" +
-    prints._max.publishedAt?.toISOString();
+    prints._max.publishedAt?.toISOString() +
+    "-" +
+    corrections._max.assessedAt?.toISOString();
   if (version === fingerprint) return;
   const rows = await prisma.editorialLearningUnit.findMany({
     orderBy: { slug: "asc" },

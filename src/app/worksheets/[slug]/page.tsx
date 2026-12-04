@@ -1,3 +1,7 @@
+import {
+  symbolDescription,
+  worksheetTable,
+} from "@/lib/learning/worksheet-tables";
 import { DataCitation } from "@/components/learning/DataCitation";
 import { trailIllustrations } from "@/lib/learning/path-illustrations";
 import Link from "next/link";
@@ -25,6 +29,7 @@ export async function generateMetadata({ params }: Props) {
 export default async function Page({ params }: Props) {
   const w = await lookup(params),
     key = "ws-" + w.slug;
+  const table = worksheetTable(w.slug);
   const firstTrail = trailIllustrations[w.slug]?.[0];
   const ratings = await prisma.learningItem.aggregate({
     where: { slug: key, rating: { not: null } },
@@ -45,6 +50,41 @@ export default async function Page({ params }: Props) {
         <section className="resource-preview">
           <h2>מתוך דף העבודה</h2>
           <p>{w.method}</p>
+          {table && (
+            <table className="worksheet-data-table">
+              <caption>{table.caption}</caption>
+              <thead>
+                <tr>
+                  {table.headers.map((header) => (
+                    <th scope="col" key={header}>
+                      {header}
+                    </th>
+                  ))}
+                </tr>
+              </thead>
+              <tbody>
+                {table.rows.map(([label, ...cells]) => (
+                  <tr key={label}>
+                    <th scope="row">{label}</th>
+                    {cells.map((cell, i) => {
+                      const description = symbolDescription(cell);
+                      return (
+                        <td key={i}>
+                          {description ? (
+                            <span role="img" aria-label={description}>
+                              {cell}
+                            </span>
+                          ) : (
+                            cell
+                          )}
+                        </td>
+                      );
+                    })}
+                  </tr>
+                ))}
+              </tbody>
+            </table>
+          )}
           {firstTrail && (
             <figure>
               <svg

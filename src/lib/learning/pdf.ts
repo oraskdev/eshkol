@@ -1,5 +1,6 @@
 import "server-only";
 
+import { worksheetTable } from "./worksheet-tables";
 import { trailIllustrations } from "./path-illustrations";
 import { findIndicatorSource } from "./indicator-source";
 import { printText } from "./print-text";
@@ -124,6 +125,35 @@ export async function worksheetPDF(
         align: "right",
       });
       nextRow = pdf.y + 20;
+    }
+    const table = worksheetTable(
+      canonicalPath?.replace(/^\/worksheets\//, "") ?? "",
+    );
+    if (table) {
+      printText(pdf.fontSize(12), table.caption, 48, nextRow, {
+        width: 495,
+        align: "right",
+      });
+      nextRow = pdf.y + 7;
+      const width = 495 / table.headers.length,
+        height = 25;
+      for (const [index, row] of [table.headers, ...table.rows].entries()) {
+        for (const [col, value] of row.entries()) {
+          const x = 543 - (col + 1) * width;
+          pdf
+            .rect(x, nextRow, width, height)
+            .fillAndStroke(index === 0 ? "#edf2f7" : "#ffffff", "#64748b");
+          printText(
+            pdf.fillColor("#182244").fontSize(11),
+            value,
+            x + 3,
+            nextRow + 5,
+            { width: width - 6, align: "center" },
+          );
+        }
+        nextRow += height;
+      }
+      nextRow += 14;
     }
     const trails =
       trailIllustrations[canonicalPath?.replace(/^\/worksheets\//, "") ?? ""];
