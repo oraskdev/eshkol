@@ -251,5 +251,85 @@
     "url": "https://learnenglish.britishcouncil.org/free-resources/grammar/b1-b2/present-perfect",
     "checkedAt": "2026-12-04",
     "sourceSha256": "4faacabb2cf8bd1c99c34f6218df34be69fed32565595a0f54fb2f18d3479e34"
+  },
+  {
+    "lesson": "compare-partitive-measures",
+    "sheets": [
+      "paper-order-unit-label",
+      "kitchen-jug-shopping-english",
+      "newsletter-paper-meanings",
+      "classroom-advice-translation"
+    ],
+    "issuer": "הוצאת אוניברסיטת קיימברידג׳",
+    "title": "שמות עצם ספירים ובלתי ספירים באנגלית",
+    "scope": "ההבחנה בין חומר לבין יחידה שניתן לספור מבוססת על המדריך הדקדוקי של קיימברידג׳. בקשות הרכש ומשימות העריכה חוברו כאן.",
+    "printLabel": "Cambridge Grammar: countable and uncountable nouns",
+    "url": "https://dictionary.cambridge.org/grammar/british-grammar/nouns-countable-and-uncountable",
+    "checkedAt": "2026-12-04",
+    "sourceSha256": "1eda477fe7ebf39263c619624f36319a06752ef635419337bce6448de2e04fc7"
+  },
+  {
+    "lesson": "oral-history-event-before-reference",
+    "sheets": [
+      "rehearsal-tape-before-arrival",
+      "museum-audio-past-anchor",
+      "station-announcement-sequence",
+      "interview-uncertain-order"
+    ],
+    "issuer": "המועצה הבריטית",
+    "title": "Past perfect וסדר אירועים בעבר",
+    "scope": "במדריך מוסבר היחס בין פעולה שהושלמה לרגע ייחוס בעבר. התמלילים והזמנים המדויקים בדפים הם תרחישים בדיוניים לצורך התרגול.",
+    "printLabel": "British Council: past perfect",
+    "url": "https://learnenglish.britishcouncil.org/free-resources/grammar/b1-b2/past-perfect",
+    "checkedAt": "2026-12-04",
+    "sourceSha256": "77d8429e5789dbce76546844d6d4e5972c8414aaef9fb867a66f95ba5ce6aad2"
+  },
+  {
+    "lesson": "music-ostinato-accompaniment",
+    "sheets": [
+      "ostinato-rebuild-missing-measure",
+      "ostinato-singer-and-drummer",
+      "ostinato-silent-beat-cards",
+      "ostinato-change-instrument-or-pattern"
+    ],
+    "issuer": "הוצאת אוניברסיטת קיימברידג׳",
+    "title": "המשמעות המוזיקלית של ostinato",
+    "scope": "המקור מגדיר חזרה על קצב או משפט מוזיקלי. הכרטיסים, הליווי והוראות ההנחיה נכתבו לגן ואינם עיבוד של יצירה קיימת.",
+    "printLabel": "Cambridge Dictionary: ostinato",
+    "url": "https://dictionary.cambridge.org/dictionary/english/ostinato",
+    "checkedAt": "2026-12-04",
+    "sourceSha256": "6b84757f15471a2f65fa9efb2fed3571d002f87c26fbfd1abf2d3c18ba895b66"
+  },
+  {
+    "lesson": "pcm-audio-frames",
+    "sheets": [
+      "pcm-channel-audit",
+      "pcm-trim-on-frame",
+      "pcm-data-versus-container",
+      "pcm-export-tradeoff"
+    ],
+    "issuer": "מיקרוסופט",
+    "title": "WAVEFORMATEX: ערוצים, קצב ורוחב מסגרת",
+    "scope": "תיעוד הפורמט מגדיר את גודל בלוק PCM מתוך מספר הערוצים ומספר הסיביות לדגימה. התרגילים משתמשים בבתים שלמים ובנתוני שמע מדומים.",
+    "printLabel": "Microsoft: PCM block alignment",
+    "url": "https://learn.microsoft.com/en-us/windows/win32/api/mmeapi/ns-mmeapi-waveformatex",
+    "checkedAt": "2026-12-04",
+    "sourceSha256": "653879d19a31fc4984980e6c145103493470a608a763302f850d57cadfb387d6"
+  },
+  {
+    "lesson": "ppm-plain-pixel-map",
+    "sheets": [
+      "ppm-decode-postcard",
+      "ppm-line-wrap-repair",
+      "ppm-find-damaged-transfer",
+      "ppm-transpose-mosaic"
+    ],
+    "issuer": "מיזם Netpbm",
+    "title": "מפרט PPM וגרסת הטקסט Plain PPM",
+    "scope": "מפרט הפורמט קובע את סדר השורות, הערוצים וערכי הדגימות. כל הפסיפסים והטקסטים בדפים חוברו במיוחד לשיעור.",
+    "printLabel": "Netpbm: plain PPM specification",
+    "url": "https://netpbm.sourceforge.net/doc/ppm.html",
+    "checkedAt": "2026-12-04",
+    "sourceSha256": "d029cd9c665322af35f94f77097aa0c6f02829ce8a9e5ffb1bcd3abbdd3a3805"
   }
 ]
