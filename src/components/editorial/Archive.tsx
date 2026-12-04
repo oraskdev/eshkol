@@ -18,7 +18,9 @@ export async function Archive({
   query?: string;
   category?: string;
 }) {
-  const title = category ? categories[category as Category][0] : channelName[channel],
+  const title = category
+      ? categories[category as Category][0]
+      : channelName[channel],
     q = (query || "").trim().slice(0, 100);
   const rows = await prisma.publication.findMany({
     where: {
@@ -38,8 +40,23 @@ export async function Archive({
       category: true,
       publishedAt: true,
     },
-    take: 300,
   });
+  const overview = channel === "magazine" && !category && !q;
+  function cards(group: typeof rows) {
+    return (
+      <div className="resource-grid">
+        {group.map((r) => (
+          <Link key={r.slug} href={"/" + channel + "/" + r.slug}>
+            <small>
+              {categoryName(r.category)} · {publicDate(r.publishedAt!)}
+            </small>
+            <strong>{r.title}</strong>
+            <p>{r.intro}</p>
+          </Link>
+        ))}
+      </div>
+    );
+  }
   return (
     <SiteFrame>
       <section className={"library " + channel + "-archive"}>
@@ -47,7 +64,7 @@ export async function Archive({
         <p>
           {channel === "news"
             ? "עדכונים ממקורות ראשוניים וקישורים להתנסות בכיתה."
-            : "מדריכים קצרים שאפשר לנסות בבית, בגן, בכיתה ובאקדמיה. לכל מדריך דוגמה והצעה לבדיקת התוצאה."}
+            : "מדריכים שאפשר לנסות בבית, בגן, בכיתה ובאקדמיה. בחרו מדור לפי קהל או נושא, או חפשו פעילות לפי שאלה."}
         </p>
         {channel === "magazine" && (
           <nav aria-label="מדורי המגזין" className="learn-buttons">
@@ -65,17 +82,24 @@ export async function Archive({
           </label>
           <button>חיפוש</button>
         </form>
-        <div className="resource-grid">
-          {rows.map((r) => (
-            <Link key={r.slug} href={"/" + channel + "/" + r.slug}>
-              <small>
-                {categoryName(r.category)} · {publicDate(r.publishedAt!)}
-              </small>
-              <strong>{r.title}</strong>
-              <p>{r.intro}</p>
-            </Link>
-          ))}
-        </div>
+        {overview
+          ? Object.entries(categories).map(([key, [name]]) => {
+              const recent = rows.filter((r) => r.category === key).slice(0, 3);
+              return (
+                recent.length > 0 && (
+                  <section key={key}>
+                    <h2>{name}</h2>
+                    {cards(recent)}
+                    <p>
+                      <Link href={"/magazine/category/" + key}>
+                        לכל המדריכים במדור {name}
+                      </Link>
+                    </p>
+                  </section>
+                )
+              );
+            })
+          : cards(rows)}
         {!rows.length && (
           <p>
             {q

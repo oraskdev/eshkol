@@ -1,0 +1,34 @@
+{
+  "checked": "2026-12-04T04:31:42.283947+00:00",
+  "release": "4d35f5e6516ea4c8c0657e791d8ae9654adbc897",
+  "url": "https://kitaalef.com/news/library-of-congress-primary-source-module",
+  "http": 200,
+  "headline": "למורים שמחפשים תעודה היסטורית: יחידה חדשה של ספריית הקונגרס",
+  "articlePublishedAt": "2026-12-04T04:30:05.462Z",
+  "publisherAnnouncedAt": "2026-12-02T16:00:35+00:00",
+  "primary": "https://blogs.loc.gov/teachers/2026/12/self-paced-professional-development-module-on-finding-primary-sources-now-available/",
+  "publisherFeed": "https://blogs.loc.gov/teachers/feed/",
+  "firstPartyParagraphHashes": [
+    "62ee9b379e19a4dbc02bd1e23cbb317de444caa1a9e0a1c738874b49f87cd240",
+    "254763c8eab62b5825933029184394c89dee296082defa812828b6b8a06afa08"
+  ],
+  "edition": "ec773b83294a3c96917e663cc074e59578f8ccc9a6b25248b6b6e61e7ced8932",
+  "learningResource": "https://kitaalef.com/learn/digital-source",
+  "outlets": [
+    {
+      "url": "https://kitaalef.com/sitemaps/news.xml",
+      "http": 200,
+      "listsStory": true
+    },
+    {
+      "url": "https://kitaalef.com/sitemaps/recent-news.xml",
+      "http": 200,
+      "listsStory": true
+    },
+    {
+      "url": "https://kitaalef.com/rss/news.xml",
+      "http": 200,
+      "listsStory": true
+    }
+  ]
+}
