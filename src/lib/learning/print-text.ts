@@ -30,6 +30,17 @@ export function printText(
 ) {
   if (!/[\p{Script=Hebrew}\p{Script=Arabic}]/u.test(value))
     return pdf.text(value, x, y, options);
+  if (value.includes("\n")) {
+    for (const paragraph of value.split("\n")) {
+      if (/[\p{Script=Hebrew}\p{Script=Arabic}]/u.test(paragraph)) {
+        printText(pdf, paragraph, x, y, options);
+      } else {
+        pdf.text(paragraph, x, y, { width: options.width, align: "left" });
+      }
+      y = pdf.y;
+    }
+    return pdf;
+  }
   const height = pdf.currentLineHeight(true);
   for (const line of wrappedLines(pdf, value, options.width)) {
     const levels = bidi.getEmbeddingLevels(line, "rtl");
