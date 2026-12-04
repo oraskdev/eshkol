@@ -1,0 +1,1514 @@
+{
+  "verifiedAt": "2026-12-04T01:19:55.199271+00:00",
+  "site": "https://kitaalef.com",
+  "source": "All individual catalogue entries in content/magazine/*.txt on production; word counts from guide body; some later authored catalogue additions included.",
+  "count": 251,
+  "rows": [
+    {
+      "url": "/magazine/credit-average",
+      "category": "students",
+      "words": 452,
+      "edition": "edition-47b44d84adc0519b"
+    },
+    {
+      "url": "/magazine/required-final",
+      "category": "students",
+      "words": 492,
+      "edition": "edition-assisted-c6e04abee8cfad1522fe"
+    },
+    {
+      "url": "/magazine/matrix-product",
+      "category": "students",
+      "words": 496,
+      "edition": "edition-assisted-95abceefccb422635624"
+    },
+    {
+      "url": "/magazine/derivative-domain",
+      "category": "students",
+      "words": 434,
+      "edition": "edition-assisted-8b7f45ce460cbf77ef72"
+    },
+    {
+      "url": "/magazine/integral-sign",
+      "category": "students",
+      "words": 484,
+      "edition": "edition-3380872014ed10ee"
+    },
+    {
+      "url": "/magazine/citation-card",
+      "category": "students",
+      "words": 501,
+      "edition": "edition-1646179b59f1d9e3"
+    },
+    {
+      "url": "/magazine/article-abstract",
+      "category": "students",
+      "words": 473,
+      "edition": "edition-assisted-316c9b80f6f36c3ef1b8"
+    },
+    {
+      "url": "/magazine/semester-grid",
+      "category": "students",
+      "words": 481,
+      "edition": "edition-ddb40b5d336c3c41"
+    },
+    {
+      "url": "/magazine/study-sprint",
+      "category": "students",
+      "words": 522,
+      "edition": "edition-assisted-3b489575c32d17d11426"
+    },
+    {
+      "url": "/magazine/note-columns",
+      "category": "students",
+      "words": 576,
+      "edition": "edition-assisted-3a03fd201b971c26a9d1"
+    },
+    {
+      "url": "/magazine/flashcard-focus",
+      "category": "students",
+      "words": 470,
+      "edition": "edition-assisted-51a1edb2b19b54b8f517"
+    },
+    {
+      "url": "/magazine/paper-outline",
+      "category": "students",
+      "words": 485,
+      "edition": "edition-assisted-b052e3a0c99d000768d0"
+    },
+    {
+      "url": "/magazine/paraphrase-check",
+      "category": "students",
+      "words": 467,
+      "edition": "edition-assisted-abef31d4fc7d79d5425d"
+    },
+    {
+      "url": "/magazine/sample-mean",
+      "category": "students",
+      "words": 471,
+      "edition": "edition-assisted-2354fcbe2252c88b683d"
+    },
+    {
+      "url": "/magazine/sd-intuition",
+      "category": "students",
+      "words": 485,
+      "edition": "edition-assisted-53d7b89dcc06805d333f"
+    },
+    {
+      "url": "/magazine/marginal-cost",
+      "category": "students",
+      "words": 450,
+      "edition": "edition-assisted-2d4124bf19e310921621"
+    },
+    {
+      "url": "/magazine/break-even",
+      "category": "students",
+      "words": 649,
+      "edition": "edition-assisted-3ba030603202927f5a70"
+    },
+    {
+      "url": "/magazine/reference-manager",
+      "category": "students",
+      "words": 497,
+      "edition": "edition-assisted-02f576942351fe84fb7d"
+    },
+    {
+      "url": "/magazine/presentation-time",
+      "category": "students",
+      "words": 579,
+      "edition": "edition-assisted-c43a64f437a8d13cd946"
+    },
+    {
+      "url": "/magazine/scatter-read",
+      "category": "students",
+      "words": 627,
+      "edition": "edition-assisted-9fa4bf0729a4c9259957"
+    },
+    {
+      "url": "/magazine/unit-convert",
+      "category": "students",
+      "words": 448,
+      "edition": "edition-assisted-dda6e870db26f5c8e763"
+    },
+    {
+      "url": "/magazine/group-project",
+      "category": "students",
+      "words": 596,
+      "edition": "edition-assisted-f2edb6b5eb7d7f78a550"
+    },
+    {
+      "url": "/magazine/office-hour",
+      "category": "students",
+      "words": 464,
+      "edition": "edition-assisted-dd5f866aa8362b5128de"
+    },
+    {
+      "url": "/magazine/research-query",
+      "category": "students",
+      "words": 465,
+      "edition": "edition-assisted-a174fec77187b0c92e4c"
+    },
+    {
+      "url": "/magazine/revision-calendar",
+      "category": "students",
+      "words": 496,
+      "edition": "edition-assisted-41c09b2cf589030cf142"
+    },
+    {
+      "url": "/magazine/ten-frame",
+      "category": "elementary",
+      "words": 577,
+      "edition": "edition-assisted-6179519cc2a0e0d0e697"
+    },
+    {
+      "url": "/magazine/skip-fives",
+      "category": "elementary",
+      "words": 435,
+      "edition": "edition-assisted-64becb7531be40b26f6f"
+    },
+    {
+      "url": "/magazine/borrow-ten",
+      "category": "elementary",
+      "words": 622,
+      "edition": "edition-assisted-d179488839366f01959f"
+    },
+    {
+      "url": "/magazine/times-grid",
+      "category": "elementary",
+      "words": 636,
+      "edition": "edition-assisted-3979f20cd6a02ef15a8d"
+    },
+    {
+      "url": "/magazine/division-rest",
+      "category": "elementary",
+      "words": 504,
+      "edition": "edition-assisted-169b48df3ee3b5a54cd6"
+    },
+    {
+      "url": "/magazine/fraction-strip",
+      "category": "elementary",
+      "words": 418,
+      "edition": "edition-5a33f46eb7f8374f"
+    },
+    {
+      "url": "/magazine/clock-jumps",
+      "category": "elementary",
+      "words": 447,
+      "edition": "edition-4a65fb5f8c42db07"
+    },
+    {
+      "url": "/magazine/perimeter-walk",
+      "category": "elementary",
+      "words": 468,
+      "edition": "edition-assisted-a949c76b043dd2a90424"
+    },
+    {
+      "url": "/magazine/area-tiles",
+      "category": "elementary",
+      "words": 445,
+      "edition": "edition-assisted-1e1b4e6ddae929d6b465"
+    },
+    {
+      "url": "/magazine/round-price",
+      "category": "elementary",
+      "words": 425,
+      "edition": "edition-assisted-2a684fac697ac2cf5658"
+    },
+    {
+      "url": "/magazine/noun-hunt",
+      "category": "elementary",
+      "words": 459,
+      "edition": "edition-assisted-a935ac10d0b87babe9a7"
+    },
+    {
+      "url": "/magazine/verb-time",
+      "category": "elementary",
+      "words": 534,
+      "edition": "edition-assisted-eefddef5743a515ddda0"
+    },
+    {
+      "url": "/magazine/punctuation-voice",
+      "category": "elementary",
+      "words": 598,
+      "edition": "edition-assisted-18295987db22d4eb24f5"
+    },
+    {
+      "url": "/magazine/root-family",
+      "category": "elementary",
+      "words": 453,
+      "edition": "edition-assisted-68c0e564766d878f1dca"
+    },
+    {
+      "url": "/magazine/caption-picture",
+      "category": "elementary",
+      "words": 549,
+      "edition": "edition-assisted-27f5cd241a4fefae7453"
+    },
+    {
+      "url": "/magazine/english-prepositions",
+      "category": "elementary",
+      "words": 463,
+      "edition": "edition-assisted-d4ed91ad699e17e4495b"
+    },
+    {
+      "url": "/magazine/map-key",
+      "category": "elementary",
+      "words": 622,
+      "edition": "edition-assisted-f12ab560af727518a232"
+    },
+    {
+      "url": "/magazine/cloud-observe",
+      "category": "elementary",
+      "words": 510,
+      "edition": "edition-assisted-4037d2a870d7a6146285"
+    },
+    {
+      "url": "/magazine/animal-sort",
+      "category": "elementary",
+      "words": 453,
+      "edition": "edition-assisted-a3a3832341c86d480d9a"
+    },
+    {
+      "url": "/magazine/money-change",
+      "category": "elementary",
+      "words": 599,
+      "edition": "edition-assisted-7c7e1df3620bfa2a616d"
+    },
+    {
+      "url": "/magazine/symmetry-fold",
+      "category": "elementary",
+      "words": 559,
+      "edition": "edition-assisted-656c3d4db027489c2b6f"
+    },
+    {
+      "url": "/magazine/timeline-four",
+      "category": "elementary",
+      "words": 481,
+      "edition": "edition-assisted-2e0af8e4901cd6e32eab"
+    },
+    {
+      "url": "/magazine/list-instructions",
+      "category": "elementary",
+      "words": 444,
+      "edition": "edition-assisted-35abfd2a21fcdd5b15c3"
+    },
+    {
+      "url": "/magazine/tally-five",
+      "category": "elementary",
+      "words": 486,
+      "edition": "edition-assisted-facf0afd58f5d2a93da6"
+    },
+    {
+      "url": "/magazine/ruler-zero",
+      "category": "elementary",
+      "words": 610,
+      "edition": "edition-assisted-c3cc0762c51b0dde73bc"
+    },
+    {
+      "url": "/magazine/texture-post",
+      "category": "kindergarten",
+      "words": 538,
+      "edition": "edition-assisted-3aa3740c07b47e174a9b"
+    },
+    {
+      "url": "/magazine/shadow-outline",
+      "category": "kindergarten",
+      "words": 458,
+      "edition": "edition-e5952ad1652898f8"
+    },
+    {
+      "url": "/magazine/sound-map",
+      "category": "kindergarten",
+      "words": 459,
+      "edition": "edition-assisted-53d62217199f196379a4"
+    },
+    {
+      "url": "/magazine/ribbon-weather",
+      "category": "kindergarten",
+      "words": 478,
+      "edition": "edition-assisted-058af227bb4ef992610d"
+    },
+    {
+      "url": "/magazine/paper-road",
+      "category": "kindergarten",
+      "words": 452,
+      "edition": "edition-assisted-465acf2914a7641bae5e"
+    },
+    {
+      "url": "/magazine/color-windows",
+      "category": "kindergarten",
+      "words": 465,
+      "edition": "edition-assisted-cd00bb4f2e4b9e16eef3"
+    },
+    {
+      "url": "/magazine/name-syllables",
+      "category": "kindergarten",
+      "words": 472,
+      "edition": "edition-assisted-d7b8158fa93d546cac04"
+    },
+    {
+      "url": "/magazine/buttonless-sort",
+      "category": "kindergarten",
+      "words": 459,
+      "edition": "edition-assisted-774b0c391cac52752b47"
+    },
+    {
+      "url": "/magazine/puppet-feelings",
+      "category": "kindergarten",
+      "words": 509,
+      "edition": "edition-assisted-671269b804e5afce5ed3"
+    },
+    {
+      "url": "/magazine/story-basket",
+      "category": "kindergarten",
+      "words": 626,
+      "edition": "edition-assisted-519ce7c1a6b7a6ab64ad"
+    },
+    {
+      "url": "/magazine/quiet-conductor",
+      "category": "kindergarten",
+      "words": 484,
+      "edition": "edition-assisted-3b15001a7c0bc724568e"
+    },
+    {
+      "url": "/magazine/shape-museum",
+      "category": "kindergarten",
+      "words": 463,
+      "edition": "edition-2ab260429791b6a8"
+    },
+    {
+      "url": "/magazine/step-pattern",
+      "category": "kindergarten",
+      "words": 429,
+      "edition": "edition-assisted-54a3ad20b81f37a7de38"
+    },
+    {
+      "url": "/magazine/garden-shop",
+      "category": "kindergarten",
+      "words": 449,
+      "edition": "edition-assisted-1ba157ae153f813f37c4"
+    },
+    {
+      "url": "/magazine/torn-collage",
+      "category": "kindergarten",
+      "words": 438,
+      "edition": "edition-assisted-bec29a2f238dbcf44d2c"
+    },
+    {
+      "url": "/magazine/rain-dance",
+      "category": "kindergarten",
+      "words": 445,
+      "edition": "edition-assisted-11c835f28de99963c775"
+    },
+    {
+      "url": "/magazine/big-small-nest",
+      "category": "kindergarten",
+      "words": 437,
+      "edition": "edition-assisted-3db259eae92dfaac1d29"
+    },
+    {
+      "url": "/magazine/first-last",
+      "category": "kindergarten",
+      "words": 620,
+      "edition": "edition-assisted-114d88380980eb61c1eb"
+    },
+    {
+      "url": "/magazine/clay-letters",
+      "category": "kindergarten",
+      "words": 445,
+      "edition": "edition-assisted-9cb6d8e1f8a162c1153b"
+    },
+    {
+      "url": "/magazine/look-again",
+      "category": "kindergarten",
+      "words": 458,
+      "edition": "edition-assisted-680928a2545b708a1584"
+    },
+    {
+      "url": "/magazine/sound-pairs",
+      "category": "kindergarten",
+      "words": 398,
+      "edition": "edition-fe538008763502c3"
+    },
+    {
+      "url": "/magazine/water-marks",
+      "category": "kindergarten",
+      "words": 618,
+      "edition": "edition-assisted-f8cd252b2e36034fae0e"
+    },
+    {
+      "url": "/magazine/paper-bridge",
+      "category": "kindergarten",
+      "words": 485,
+      "edition": "edition-assisted-75dfb8c2cb529185b1b8"
+    },
+    {
+      "url": "/magazine/plant-diary",
+      "category": "kindergarten",
+      "words": 468,
+      "edition": "edition-assisted-4c2dcce1802fb731d9c3"
+    },
+    {
+      "url": "/magazine/snail-path",
+      "category": "kindergarten",
+      "words": 625,
+      "edition": "edition-assisted-880576f7925c3bc32cfa"
+    },
+    {
+      "url": "/magazine/clap-names",
+      "category": "kindergarten",
+      "words": 455,
+      "edition": "edition-assisted-90f4f151cb3c16a9f02f"
+    },
+    {
+      "url": "/magazine/paper-clock",
+      "category": "kindergarten",
+      "words": 438,
+      "edition": "edition-assisted-0c4a1e6d032001538a9c"
+    },
+    {
+      "url": "/magazine/socks-pairs",
+      "category": "kindergarten",
+      "words": 444,
+      "edition": "edition-assisted-aacb9d2846f579d01b84"
+    },
+    {
+      "url": "/magazine/folded-message",
+      "category": "kindergarten",
+      "words": 436,
+      "edition": "edition-assisted-e4366fa1be88e8b4fcf7"
+    },
+    {
+      "url": "/magazine/circle-story",
+      "category": "kindergarten",
+      "words": 461,
+      "edition": "edition-assisted-65e0f87c139c5fe0a5ca"
+    },
+    {
+      "url": "/magazine/sticker-route",
+      "category": "kindergarten",
+      "words": 450,
+      "edition": "edition-assisted-1147a757be2c91d9dc4a"
+    },
+    {
+      "url": "/magazine/story-cover",
+      "category": "kindergarten",
+      "words": 463,
+      "edition": "edition-assisted-a915914086c85d99f8b2"
+    },
+    {
+      "url": "/magazine/garden-picnic",
+      "category": "kindergarten",
+      "words": 452,
+      "edition": "edition-assisted-c378535327547fb023f1"
+    },
+    {
+      "url": "/magazine/emotion-weather",
+      "category": "kindergarten",
+      "words": 499,
+      "edition": "edition-assisted-cfce3e7982c34995264b"
+    },
+    {
+      "url": "/magazine/handprint-free",
+      "category": "kindergarten",
+      "words": 461,
+      "edition": "edition-assisted-a23dc423ee35fed355e7"
+    },
+    {
+      "url": "/magazine/paper-crown",
+      "category": "kindergarten",
+      "words": 593,
+      "edition": "edition-assisted-dc3110411d902d6f9ce0"
+    },
+    {
+      "url": "/magazine/rhythm-cards",
+      "category": "kindergarten",
+      "words": 439,
+      "edition": "edition-assisted-1008e457c3f2d327e953"
+    },
+    {
+      "url": "/magazine/class-signs",
+      "category": "kindergarten",
+      "words": 478,
+      "edition": "edition-assisted-196b75d4a27a093eb78a"
+    },
+    {
+      "url": "/magazine/count-sounds",
+      "category": "kindergarten",
+      "words": 480,
+      "edition": "edition-assisted-43156f80426202db6829"
+    },
+    {
+      "url": "/magazine/twin-drawings",
+      "category": "kindergarten",
+      "words": 555,
+      "edition": "edition-assisted-6d143e565e2615032f30"
+    },
+    {
+      "url": "/magazine/family-bag",
+      "category": "parents",
+      "words": 476,
+      "edition": "edition-assisted-8deb08a9c1d925382625"
+    },
+    {
+      "url": "/magazine/family-calendar",
+      "category": "parents",
+      "words": 560,
+      "edition": "edition-assisted-eff955a4d2589cb28a70"
+    },
+    {
+      "url": "/magazine/reading-turns",
+      "category": "parents",
+      "words": 379,
+      "edition": "edition-f508e03746c8e9d4"
+    },
+    {
+      "url": "/magazine/grocery-estimate",
+      "category": "parents",
+      "words": 445,
+      "edition": "edition-assisted-8b50ca02e59042079f72"
+    },
+    {
+      "url": "/magazine/rainy-menu",
+      "category": "parents",
+      "words": 433,
+      "edition": "edition-assisted-f39c527b7946a5cd9afd"
+    },
+    {
+      "url": "/magazine/family-message",
+      "category": "parents",
+      "words": 421,
+      "edition": "edition-4c187fa9860e23ee"
+    },
+    {
+      "url": "/magazine/home-map",
+      "category": "parents",
+      "words": 592,
+      "edition": "edition-assisted-cf6d05f443990ad6e2a5"
+    },
+    {
+      "url": "/magazine/shared-desk",
+      "category": "parents",
+      "words": 504,
+      "edition": "edition-assisted-d3ba50fc6e505ca5b89d"
+    },
+    {
+      "url": "/magazine/family-interview",
+      "category": "parents",
+      "words": 611,
+      "edition": "edition-assisted-f4fe7df59ee8662bcb37"
+    },
+    {
+      "url": "/magazine/shoe-measure",
+      "category": "parents",
+      "words": 488,
+      "edition": "edition-assisted-ed29338f829f40fe4810"
+    },
+    {
+      "url": "/magazine/home-library",
+      "category": "parents",
+      "words": 671,
+      "edition": "edition-assisted-14313f4e028c8c6bd392"
+    },
+    {
+      "url": "/magazine/kitchen-fractions",
+      "category": "parents",
+      "words": 491,
+      "edition": "edition-assisted-07e39a1d66038d1b7c32"
+    },
+    {
+      "url": "/magazine/task-start",
+      "category": "parents",
+      "words": 464,
+      "edition": "edition-assisted-aa983578ebd5127d29ce"
+    },
+    {
+      "url": "/magazine/travel-bingo",
+      "category": "parents",
+      "words": 521,
+      "edition": "edition-assisted-86a6090c1f6cc565c52d"
+    },
+    {
+      "url": "/magazine/home-science",
+      "category": "parents",
+      "words": 470,
+      "edition": "edition-210aa5592b45f825"
+    },
+    {
+      "url": "/magazine/water-use",
+      "category": "parents",
+      "words": 456,
+      "edition": "edition-assisted-c670d55a4f01222409f5"
+    },
+    {
+      "url": "/magazine/park-treasure",
+      "category": "parents",
+      "words": 466,
+      "edition": "edition-assisted-836d78f99891c0308c2f"
+    },
+    {
+      "url": "/magazine/movie-prediction",
+      "category": "parents",
+      "words": 636,
+      "edition": "edition-assisted-a22a32d14632e2385042"
+    },
+    {
+      "url": "/magazine/home-english",
+      "category": "parents",
+      "words": 468,
+      "edition": "edition-assisted-1f37ccaf392d59bd0c8c"
+    },
+    {
+      "url": "/magazine/two-week-plan",
+      "category": "parents",
+      "words": 437,
+      "edition": "edition-assisted-ab67481c4c8cc8995fc1"
+    },
+    {
+      "url": "/magazine/lego-instructions",
+      "category": "parents",
+      "words": 469,
+      "edition": "edition-assisted-43c41d61d8715f1e77f5"
+    },
+    {
+      "url": "/magazine/math-guess",
+      "category": "parents",
+      "words": 445,
+      "edition": "edition-assisted-68b6961891caf4eeff56"
+    },
+    {
+      "url": "/magazine/photo-story",
+      "category": "parents",
+      "words": 430,
+      "edition": "edition-assisted-e51bbdeec1ed662632f5"
+    },
+    {
+      "url": "/magazine/useful-feedback",
+      "category": "parents",
+      "words": 553,
+      "edition": "edition-assisted-2e809e7198918ac552c9"
+    },
+    {
+      "url": "/magazine/family-timetable",
+      "category": "parents",
+      "words": 499,
+      "edition": "edition-assisted-3f6851ff762e3386e7b6"
+    },
+    {
+      "url": "/magazine/word-collector",
+      "category": "parents",
+      "words": 450,
+      "edition": "edition-assisted-249865bf87b5a3e986ec"
+    },
+    {
+      "url": "/magazine/lost-piece",
+      "category": "parents",
+      "words": 437,
+      "edition": "edition-assisted-502d678e1a5ff0bc166e"
+    },
+    {
+      "url": "/magazine/library-return",
+      "category": "parents",
+      "words": 427,
+      "edition": "edition-5582f93de2f80bc2"
+    },
+    {
+      "url": "/magazine/paper-vote",
+      "category": "parents",
+      "words": 466,
+      "edition": "edition-assisted-b4e5827032cf67ca6d2c"
+    },
+    {
+      "url": "/magazine/weather-bag",
+      "category": "parents",
+      "words": 406,
+      "edition": "edition-6d465fb8858b82ec"
+    },
+    {
+      "url": "/magazine/cook-sequence",
+      "category": "parents",
+      "words": 437,
+      "edition": "edition-assisted-1c717526dd26a20c4f17"
+    },
+    {
+      "url": "/magazine/question-jar",
+      "category": "parents",
+      "words": 562,
+      "edition": "edition-assisted-70d878e6e15340aa2c43"
+    },
+    {
+      "url": "/magazine/allowance-sim",
+      "category": "parents",
+      "words": 544,
+      "edition": "edition-assisted-1328630c23c5eb6080d2"
+    },
+    {
+      "url": "/magazine/repair-note",
+      "category": "parents",
+      "words": 516,
+      "edition": "edition-assisted-43d05897ef02335517df"
+    },
+    {
+      "url": "/magazine/family-show",
+      "category": "parents",
+      "words": 629,
+      "edition": "edition-assisted-69edd93255e298a23a31"
+    },
+    {
+      "url": "/magazine/class-committee-activity-brief",
+      "category": "parents",
+      "words": 755,
+      "edition": "edition-423211c4d3b0727c"
+    },
+    {
+      "url": "/magazine/tangram-free",
+      "category": "enrichment",
+      "words": 475,
+      "edition": "edition-assisted-957a6600b2fd80b860ea"
+    },
+    {
+      "url": "/magazine/secret-rule",
+      "category": "enrichment",
+      "words": 423,
+      "edition": "edition-dd9d8d5ac7097843"
+    },
+    {
+      "url": "/magazine/paper-spiral",
+      "category": "enrichment",
+      "words": 487,
+      "edition": "edition-assisted-c3dd0924fa7b631c22e9"
+    },
+    {
+      "url": "/magazine/mini-museum",
+      "category": "enrichment",
+      "words": 467,
+      "edition": "edition-assisted-078fb84df680dd9429a7"
+    },
+    {
+      "url": "/magazine/origami-map",
+      "category": "enrichment",
+      "words": 492,
+      "edition": "edition-assisted-9cb3e8211c0a945928d3"
+    },
+    {
+      "url": "/magazine/sound-story",
+      "category": "enrichment",
+      "words": 452,
+      "edition": "edition-assisted-ea2f6ab8b42e0f6f2716"
+    },
+    {
+      "url": "/magazine/coin-path",
+      "category": "enrichment",
+      "words": 438,
+      "edition": "edition-c078aa1433f69513"
+    },
+    {
+      "url": "/magazine/star-distance",
+      "category": "enrichment",
+      "words": 457,
+      "edition": "edition-assisted-4e0c92537e04f1b1d743"
+    },
+    {
+      "url": "/magazine/paper-cipher",
+      "category": "enrichment",
+      "words": 465,
+      "edition": "edition-assisted-144458ace6384a166720"
+    },
+    {
+      "url": "/magazine/story-branch",
+      "category": "enrichment",
+      "words": 452,
+      "edition": "edition-assisted-8fc79c2f80ce55e86929"
+    },
+    {
+      "url": "/magazine/logic-seats",
+      "category": "enrichment",
+      "words": 457,
+      "edition": "edition-assisted-41e17e9e43312cebffd6"
+    },
+    {
+      "url": "/magazine/mini-comic",
+      "category": "enrichment",
+      "words": 618,
+      "edition": "edition-assisted-289c654b5b1c27c06ffb"
+    },
+    {
+      "url": "/magazine/map-sounds",
+      "category": "enrichment",
+      "words": 440,
+      "edition": "edition-assisted-97d5770204dff2f9b6d7"
+    },
+    {
+      "url": "/magazine/paper-scale",
+      "category": "enrichment",
+      "words": 453,
+      "edition": "edition-assisted-0d8b5014b1460449b4cc"
+    },
+    {
+      "url": "/magazine/memory-design",
+      "category": "enrichment",
+      "words": 637,
+      "edition": "edition-assisted-d2012d017321a0fefd01"
+    },
+    {
+      "url": "/magazine/slope-steps",
+      "category": "secondary",
+      "words": 439,
+      "edition": "edition-assisted-392cbcd3a8c8c99b5480"
+    },
+    {
+      "url": "/magazine/balance-equation",
+      "category": "secondary",
+      "words": 451,
+      "edition": "edition-assisted-3306a083217e297fc62b"
+    },
+    {
+      "url": "/magazine/triangle-exterior",
+      "category": "secondary",
+      "words": 472,
+      "edition": "edition-assisted-f5fbdb52911cc386a901"
+    },
+    {
+      "url": "/magazine/percent-base",
+      "category": "secondary",
+      "words": 435,
+      "edition": "edition-assisted-901e84f7e64e0f6c773d"
+    },
+    {
+      "url": "/magazine/boxplot-median",
+      "category": "secondary",
+      "words": 441,
+      "edition": "edition-assisted-74a88b7ba887a84ea194"
+    },
+    {
+      "url": "/magazine/ratio-recipe",
+      "category": "secondary",
+      "words": 492,
+      "edition": "edition-assisted-9ecc4f246b21a6113e72"
+    },
+    {
+      "url": "/magazine/linear-cost",
+      "category": "secondary",
+      "words": 504,
+      "edition": "edition-assisted-7bb4c237e4ccf07b708f"
+    },
+    {
+      "url": "/magazine/negative-power",
+      "category": "secondary",
+      "words": 437,
+      "edition": "edition-assisted-47ac41a8a0189add9338"
+    },
+    {
+      "url": "/magazine/probability-tree",
+      "category": "secondary",
+      "words": 480,
+      "edition": "edition-assisted-7b93dee97ab9bbc89fd1"
+    },
+    {
+      "url": "/magazine/history-voices",
+      "category": "secondary",
+      "words": 517,
+      "edition": "edition-assisted-ab4b844181b31070fbe5"
+    },
+    {
+      "url": "/magazine/poem-image",
+      "category": "secondary",
+      "words": 596,
+      "edition": "edition-assisted-38fe2c9e23bd07d56a49"
+    },
+    {
+      "url": "/magazine/argument-counter",
+      "category": "secondary",
+      "words": 439,
+      "edition": "edition-assisted-93bcaa040fac7b60c7c0"
+    },
+    {
+      "url": "/magazine/english-connectors",
+      "category": "secondary",
+      "words": 529,
+      "edition": "edition-assisted-5f56ff80d6bf73f4fdfc"
+    },
+    {
+      "url": "/magazine/arabic-direction",
+      "category": "secondary",
+      "words": 460,
+      "edition": "edition-assisted-763e1847c16c9480a7b9"
+    },
+    {
+      "url": "/magazine/map-distance",
+      "category": "secondary",
+      "words": 461,
+      "edition": "edition-assisted-4245ac2df358ffff285c"
+    },
+    {
+      "url": "/magazine/density-block",
+      "category": "secondary",
+      "words": 504,
+      "edition": "edition-assisted-17a0e4fddc6b704bf9a8"
+    },
+    {
+      "url": "/magazine/speed-stop",
+      "category": "secondary",
+      "words": 473,
+      "edition": "edition-assisted-43dc80075fcab9f8cc03"
+    },
+    {
+      "url": "/magazine/states-graph",
+      "category": "secondary",
+      "words": 640,
+      "edition": "edition-assisted-4244a55623a41f97f2af"
+    },
+    {
+      "url": "/magazine/leaf-sample",
+      "category": "secondary",
+      "words": 464,
+      "edition": "edition-assisted-e44944fd839699a503df"
+    },
+    {
+      "url": "/magazine/variable-trace",
+      "category": "secondary",
+      "words": 483,
+      "edition": "edition-assisted-b65de9f8b2cc5689426f"
+    },
+    {
+      "url": "/magazine/budget-fixed",
+      "category": "secondary",
+      "words": 451,
+      "edition": "edition-assisted-93a70f8bbc495ddf1ca8"
+    },
+    {
+      "url": "/magazine/median-outlier",
+      "category": "secondary",
+      "words": 458,
+      "edition": "edition-assisted-ea8be9e1785a0e99f7b5"
+    },
+    {
+      "url": "/magazine/civic-proposal",
+      "category": "secondary",
+      "words": 495,
+      "edition": "edition-assisted-f513adafaf0054cba611"
+    },
+    {
+      "url": "/magazine/biblical-speaker",
+      "category": "secondary",
+      "words": 489,
+      "edition": "edition-3b7ec61d42037684"
+    },
+    {
+      "url": "/magazine/source-date",
+      "category": "secondary",
+      "words": 470,
+      "edition": "edition-assisted-fbaf014505e428101af2"
+    },
+    {
+      "url": "/magazine/holiday-chain",
+      "category": "holidays",
+      "words": 438,
+      "edition": "edition-4498a85108a7fab5"
+    },
+    {
+      "url": "/magazine/hanukkah-shadows",
+      "category": "holidays",
+      "words": 471,
+      "edition": "edition-619a94ba1671f97c"
+    },
+    {
+      "url": "/magazine/new-year-card",
+      "category": "holidays",
+      "words": 442,
+      "edition": "edition-9166557023bf6c75"
+    },
+    {
+      "url": "/magazine/passover-questions",
+      "category": "holidays",
+      "words": 476,
+      "edition": "edition-2082bb4a171a5f39"
+    },
+    {
+      "url": "/magazine/purim-props",
+      "category": "holidays",
+      "words": 450,
+      "edition": "edition-assisted-3e359ea96a14565354f0"
+    },
+    {
+      "url": "/magazine/trees-observe",
+      "category": "holidays",
+      "words": 637,
+      "edition": "edition-assisted-b5daa73c26b2999b560b"
+    },
+    {
+      "url": "/magazine/shavuot-basket",
+      "category": "holidays",
+      "words": 453,
+      "edition": "edition-assisted-a8049641134f13cf6f6b"
+    },
+    {
+      "url": "/magazine/summer-diary",
+      "category": "holidays",
+      "words": 627,
+      "edition": "edition-assisted-b590ee973511012bdf81"
+    },
+    {
+      "url": "/magazine/holiday-cost",
+      "category": "holidays",
+      "words": 461,
+      "edition": "edition-assisted-3d04def810f68b9e5413"
+    },
+    {
+      "url": "/magazine/vacation-postcard",
+      "category": "holidays",
+      "words": 481,
+      "edition": "edition-assisted-e7c78e87a61397e7c835"
+    },
+    {
+      "url": "/magazine/paper-lantern",
+      "category": "holidays",
+      "words": 478,
+      "edition": "edition-assisted-6bdbaef8ce8d3452bc17"
+    },
+    {
+      "url": "/magazine/holiday-recipe-card",
+      "category": "holidays",
+      "words": 468,
+      "edition": "edition-assisted-d2826b8257f52ad73e86"
+    },
+    {
+      "url": "/magazine/family-customs",
+      "category": "holidays",
+      "words": 489,
+      "edition": "edition-assisted-cf76af3be28ba6b01a39"
+    },
+    {
+      "url": "/magazine/countdown-chain",
+      "category": "holidays",
+      "words": 612,
+      "edition": "edition-assisted-ae4d7c1c717baea3cd81"
+    },
+    {
+      "url": "/magazine/holiday-mosaic",
+      "category": "holidays",
+      "words": 508,
+      "edition": "edition-assisted-7c58e6a18754df264f9e"
+    },
+    {
+      "url": "/magazine/seder-order",
+      "category": "holidays",
+      "words": 442,
+      "edition": "edition-assisted-e95e27ca8c27c248b6d1"
+    },
+    {
+      "url": "/magazine/break-reading",
+      "category": "holidays",
+      "words": 467,
+      "edition": "edition-assisted-f508d73835badd00d3bf"
+    },
+    {
+      "url": "/magazine/holiday-stations",
+      "category": "holidays",
+      "words": 458,
+      "edition": "edition-assisted-7a9a8b68df514188b4bc"
+    },
+    {
+      "url": "/magazine/season-poem",
+      "category": "holidays",
+      "words": 605,
+      "edition": "edition-assisted-43c97a9fd4cd18e62da3"
+    },
+    {
+      "url": "/magazine/back-to-school",
+      "category": "holidays",
+      "words": 592,
+      "edition": "edition-assisted-1c0cffa79c4227714da6"
+    },
+    {
+      "url": "/magazine/exit-slip",
+      "category": "teachers",
+      "words": 717,
+      "edition": "edition-assisted-1bb89dc4179e1d6e5397"
+    },
+    {
+      "url": "/magazine/board-zones",
+      "category": "teachers",
+      "words": 440,
+      "edition": "edition-assisted-e47ca196048c86e7db26"
+    },
+    {
+      "url": "/magazine/example-pair",
+      "category": "teachers",
+      "words": 550,
+      "edition": "edition-assisted-d66d4d5451230c71ce69"
+    },
+    {
+      "url": "/magazine/quiet-start",
+      "category": "teachers",
+      "words": 610,
+      "edition": "edition-assisted-f176925457eb05d4a600"
+    },
+    {
+      "url": "/magazine/rubric-first",
+      "category": "teachers",
+      "words": 473,
+      "edition": "edition-26b22b207523ccc1"
+    },
+    {
+      "url": "/magazine/pair-roles",
+      "category": "teachers",
+      "words": 607,
+      "edition": "edition-assisted-ea943294e4a0fcd70a46"
+    },
+    {
+      "url": "/magazine/error-gallery",
+      "category": "teachers",
+      "words": 500,
+      "edition": "edition-assisted-61069744865a37873571"
+    },
+    {
+      "url": "/magazine/station-cards",
+      "category": "teachers",
+      "words": 645,
+      "edition": "edition-assisted-b97a788b172617e35964"
+    },
+    {
+      "url": "/magazine/discussion-tokens",
+      "category": "teachers",
+      "words": 479,
+      "edition": "edition-assisted-6a3cc9ac41faaafcc535"
+    },
+    {
+      "url": "/magazine/mini-lesson",
+      "category": "teachers",
+      "words": 421,
+      "edition": "edition-003e5a28e395d9ba"
+    },
+    {
+      "url": "/magazine/question-ladder",
+      "category": "teachers",
+      "words": 485,
+      "edition": "edition-assisted-606a1e8554987e050596"
+    },
+    {
+      "url": "/magazine/homework-choice",
+      "category": "teachers",
+      "words": 439,
+      "edition": "edition-assisted-90c462fec67720a1c4cf"
+    },
+    {
+      "url": "/magazine/peer-note",
+      "category": "teachers",
+      "words": 487,
+      "edition": "edition-assisted-1e1d1ab461e98283f1c6"
+    },
+    {
+      "url": "/magazine/graph-walk",
+      "category": "teachers",
+      "words": 506,
+      "edition": "edition-assisted-6df160b1b1a68b3abcc4"
+    },
+    {
+      "url": "/magazine/dictation-check",
+      "category": "teachers",
+      "words": 438,
+      "edition": "edition-assisted-40c9ca61f5edf66d310d"
+    },
+    {
+      "url": "/magazine/science-table",
+      "category": "teachers",
+      "words": 604,
+      "edition": "edition-assisted-23f9adef1a1cf4cfa456"
+    },
+    {
+      "url": "/magazine/no-tech-quiz",
+      "category": "teachers",
+      "words": 606,
+      "edition": "edition-assisted-5f8b3516ded9e49636fc"
+    },
+    {
+      "url": "/magazine/revision-marks",
+      "category": "teachers",
+      "words": 473,
+      "edition": "edition-assisted-4f2c913e365efaa44f97"
+    },
+    {
+      "url": "/magazine/lesson-backwards",
+      "category": "teachers",
+      "words": 422,
+      "edition": "edition-c831036dca28681d"
+    },
+    {
+      "url": "/magazine/group-poster",
+      "category": "teachers",
+      "words": 579,
+      "edition": "edition-assisted-b06be4216e2643b8f6ed"
+    },
+    {
+      "url": "/magazine/substitute-page",
+      "category": "teachers",
+      "words": 562,
+      "edition": "edition-assisted-924a7fd11deb6ba0311f"
+    },
+    {
+      "url": "/magazine/vocab-wall",
+      "category": "teachers",
+      "words": 565,
+      "edition": "edition-assisted-eca2cf7ca5ccf9ab68fc"
+    },
+    {
+      "url": "/magazine/desk-experiment",
+      "category": "teachers",
+      "words": 473,
+      "edition": "edition-assisted-c02d8c87df24ee1cbae7"
+    },
+    {
+      "url": "/magazine/oral-rehearsal",
+      "category": "teachers",
+      "words": 424,
+      "edition": "edition-f2f9b044087c3de5"
+    },
+    {
+      "url": "/magazine/test-blueprint",
+      "category": "teachers",
+      "words": 521,
+      "edition": "edition-assisted-1ef54026b200368fab96"
+    },
+    {
+      "url": "/magazine/visual-instructions",
+      "category": "teachers",
+      "words": 463,
+      "edition": "edition-assisted-32f9ae5dfe5d57d09cb9"
+    },
+    {
+      "url": "/magazine/debate-evidence",
+      "category": "teachers",
+      "words": 434,
+      "edition": "edition-assisted-a9303f383c3a3f0c63ac"
+    },
+    {
+      "url": "/magazine/music-transition",
+      "category": "teachers",
+      "words": 472,
+      "edition": "edition-assisted-541c2dad6689564e98db"
+    },
+    {
+      "url": "/magazine/missing-data",
+      "category": "teachers",
+      "words": 466,
+      "edition": "edition-assisted-45879700c5814bbdaa14"
+    },
+    {
+      "url": "/magazine/end-review",
+      "category": "teachers",
+      "words": 469,
+      "edition": "edition-assisted-6abe403ac86005fe53f6"
+    },
+    {
+      "url": "/magazine/exam-first-pass",
+      "category": "exams",
+      "words": 504,
+      "edition": "edition-assisted-c942355ed218c27564f0"
+    },
+    {
+      "url": "/magazine/units-formula",
+      "category": "exams",
+      "words": 411,
+      "edition": "edition-d6ee5a3ba8fe25f3"
+    },
+    {
+      "url": "/magazine/quadratic-roots",
+      "category": "exams",
+      "words": 651,
+      "edition": "edition-assisted-e0675200b4be70ade213"
+    },
+    {
+      "url": "/magazine/derivative-sign",
+      "category": "exams",
+      "words": 414,
+      "edition": "edition-8ae167e1fda403e3"
+    },
+    {
+      "url": "/magazine/trig-side",
+      "category": "exams",
+      "words": 427,
+      "edition": "edition-assisted-10a15b6cf2e4790f81dd"
+    },
+    {
+      "url": "/magazine/geometry-proof",
+      "category": "exams",
+      "words": 467,
+      "edition": "edition-assisted-0ccc50143dbe95dbbeca"
+    },
+    {
+      "url": "/magazine/circle-arc",
+      "category": "exams",
+      "words": 437,
+      "edition": "edition-assisted-c475854fba5ba566f606"
+    },
+    {
+      "url": "/magazine/sequence-gap",
+      "category": "exams",
+      "words": 433,
+      "edition": "edition-assisted-a91239fb07f7461c880d"
+    },
+    {
+      "url": "/magazine/conditional-table",
+      "category": "exams",
+      "words": 472,
+      "edition": "edition-assisted-5f6fe67ff147c12c256e"
+    },
+    {
+      "url": "/magazine/inequality-turn",
+      "category": "exams",
+      "words": 431,
+      "edition": "edition-70ec296b32ef85d0"
+    },
+    {
+      "url": "/magazine/analogy-direction",
+      "category": "exams",
+      "words": 558,
+      "edition": "edition-assisted-116b63e153b8190623cd"
+    },
+    {
+      "url": "/magazine/reading-qualifier",
+      "category": "exams",
+      "words": 511,
+      "edition": "edition-assisted-851aee849582f9fd0f52"
+    },
+    {
+      "url": "/magazine/percent-shortcut",
+      "category": "exams",
+      "words": 526,
+      "edition": "edition-assisted-a67dda803cea9554e5ec"
+    },
+    {
+      "url": "/magazine/estimate-options",
+      "category": "exams",
+      "words": 452,
+      "edition": "edition-assisted-f7ef658a712175a448ad"
+    },
+    {
+      "url": "/magazine/sentence-logic",
+      "category": "exams",
+      "words": 619,
+      "edition": "edition-assisted-b86ff3acf9d51a532e9f"
+    },
+    {
+      "url": "/magazine/source-question",
+      "category": "exams",
+      "words": 443,
+      "edition": "edition-0395ce18642eda52"
+    },
+    {
+      "url": "/magazine/literary-claim",
+      "category": "exams",
+      "words": 474,
+      "edition": "edition-assisted-4217c8bb6be3819637aa"
+    },
+    {
+      "url": "/magazine/english-summary",
+      "category": "exams",
+      "words": 503,
+      "edition": "edition-assisted-3bf4d022dc655b9dee0e"
+    },
+    {
+      "url": "/magazine/timed-review",
+      "category": "exams",
+      "words": 419,
+      "edition": "edition-b8503727eb14b60d"
+    },
+    {
+      "url": "/magazine/essay-outline",
+      "category": "exams",
+      "words": 627,
+      "edition": "edition-assisted-44ac37a7813b9fd6069d"
+    },
+    {
+      "url": "/magazine/ai-example-check",
+      "category": "technology",
+      "words": 561,
+      "edition": "edition-assisted-e4f80d5622b979437ef0"
+    },
+    {
+      "url": "/magazine/prompt-goal",
+      "category": "technology",
+      "words": 500,
+      "edition": "edition-assisted-ebd5ec7a1848195e274c"
+    },
+    {
+      "url": "/magazine/fake-reference",
+      "category": "technology",
+      "words": 480,
+      "edition": "edition-assisted-456e3749aabca7704f58"
+    },
+    {
+      "url": "/magazine/safe-screenshot",
+      "category": "technology",
+      "words": 467,
+      "edition": "edition-assisted-881e4753a02e5227073c"
+    },
+    {
+      "url": "/magazine/alt-text",
+      "category": "technology",
+      "words": 597,
+      "edition": "edition-assisted-41d1b5980753e7a975b3"
+    },
+    {
+      "url": "/magazine/file-version",
+      "category": "technology",
+      "words": 449,
+      "edition": "edition-assisted-187049fd840260daaa23"
+    },
+    {
+      "url": "/magazine/spreadsheet-formula",
+      "category": "technology",
+      "words": 482,
+      "edition": "edition-assisted-6f94973fd8e3f7428576"
+    },
+    {
+      "url": "/magazine/search-snippet",
+      "category": "technology",
+      "words": 435,
+      "edition": "edition-assisted-398e57c7ef4eacdb14fb"
+    },
+    {
+      "url": "/magazine/keyboard-route",
+      "category": "technology",
+      "words": 455,
+      "edition": "edition-assisted-47c2922fcc5366a43910"
+    },
+    {
+      "url": "/magazine/data-minimize",
+      "category": "technology",
+      "words": 443,
+      "edition": "edition-assisted-55c7f9fb7475985344a2"
+    },
+    {
+      "url": "/magazine/human-edit",
+      "category": "technology",
+      "words": 428,
+      "edition": "edition-21abbf8c1a8a2dc5"
+    },
+    {
+      "url": "/magazine/screen-reader-math",
+      "category": "technology",
+      "words": 545,
+      "edition": "edition-assisted-f9d7b8231a666d2a4c5b"
+    },
+    {
+      "url": "/magazine/chart-colors",
+      "category": "technology",
+      "words": 435,
+      "edition": "edition-assisted-878f2d64a33002830adb"
+    },
+    {
+      "url": "/magazine/qr-check",
+      "category": "technology",
+      "words": 459,
+      "edition": "edition-assisted-e3ba8849fe7a4ba8d00c"
+    },
+    {
+      "url": "/magazine/ai-rewrite-tone",
+      "category": "technology",
+      "words": 437,
+      "edition": "edition-assisted-2b071ffc2e4d013e3c31"
+    }
+  ]
+}

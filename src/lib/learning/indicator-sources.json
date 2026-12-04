@@ -53,5 +53,61 @@
       "field-register-deduplicate",
       "cropland-harvest-question"
     ]
+  },
+  {
+    "code": "SP.POP.DPND.YG",
+    "issuer": "UN Population Division / World Bank",
+    "label": "חטיבת האוכלוסייה של האו״ם והבנק העולמי",
+    "url": "https://data.worldbank.org/indicator/SP.POP.DPND.YG?locations=IL",
+    "api": "https://api.worldbank.org/v2/country/ISR/indicator/SP.POP.DPND.YG?date=2010:2024&format=json",
+    "license": "CC BY 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+    "verifiedAt": "2026-12-04",
+    "observations": {
+      "2024": 45.653154597115
+    },
+    "lesson": "demographic-age-denominator",
+    "sheets": [
+      "age-cards-boundaries",
+      "age-ratio-restore"
+    ]
+  },
+  {
+    "code": "SE.PRM.ENRL.TC.ZS",
+    "issuer": "UNESCO UIS",
+    "label": "המכון לסטטיסטיקה של יונסק״ו",
+    "url": "https://data.worldbank.org/indicator/SE.PRM.ENRL.TC.ZS?locations=IL",
+    "api": "https://api.worldbank.org/v2/country/ISR/indicator/SE.PRM.ENRL.TC.ZS?date=2010:2024&format=json",
+    "license": "CC BY 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+    "verifiedAt": "2026-12-04",
+    "observations": {
+      "2024": null,
+      "2016": 12.07069,
+      "2015": 12.08838
+    },
+    "lesson": "class-size-and-staff-ratio",
+    "sheets": [
+      "staff-ratio-merge",
+      "staff-series-missing"
+    ]
+  },
+  {
+    "code": "EN.POP.DNST",
+    "issuer": "FAO / World Bank",
+    "label": "ארגון המזון והחקלאות והבנק העולמי",
+    "url": "https://data.worldbank.org/indicator/EN.POP.DNST?locations=IL",
+    "api": "https://api.worldbank.org/v2/country/ISR/indicator/EN.POP.DNST?date=2010:2024&format=json",
+    "license": "CC BY 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+    "verifiedAt": "2026-12-04",
+    "observations": {
+      "2024": 462.20887245841
+    },
+    "lesson": "density-land-weight",
+    "sheets": [
+      "density-island-water",
+      "density-map-same-shade"
+    ]
   }
 ]

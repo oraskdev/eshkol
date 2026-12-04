@@ -1,3 +1,4 @@
+import { allWorksheets } from "@/lib/learning/worksheet-catalog";
 import Link from "next/link";
 import { notFound } from "next/navigation";
 import { SiteFrame } from "@/components/marketing/SiteFrame";
@@ -174,7 +175,9 @@ export async function Story({
                   ? "העדכון האוטומטי נבדק מול מדריך נאס״א והרשומה שלו בסדרה החודשית."
                   : slug.startsWith("brief-")
                     ? "כתבה שנערכה ונבדקה בידי עורך על בסיס המקורות המפורטים להלן."
-                    : slug.startsWith("release-") ? "עדכון אוטומטי על בסיס רשומת ההפצה והתג הרשמי." : "פרטי העדכון נבדקו מול הפרסומים הרשמיים המופיעים כאן."}{" "}
+                    : slug.startsWith("release-")
+                      ? "עדכון אוטומטי על בסיס רשומת ההפצה והתג הרשמי."
+                      : "פרטי העדכון נבדקו מול הפרסומים הרשמיים המופיעים כאן."}{" "}
               האיור נועד להמחשה.
             </p>
             {source.map((s, i) => (
@@ -200,6 +203,16 @@ export async function Story({
         <Link href={"/learn/" + row.resource}>
           {findResource(row.resource)?.title}
         </Link>
+        {channel === "magazine" &&
+          allWorksheets()
+            .filter((w) => w.sourceGuide?.slug === row.slug)
+            .map((w) => (
+              <p key={w.slug}>
+                <Link href={"/worksheets/" + w.slug}>
+                  דף העבודה למדריך · {w.title}
+                </Link>
+              </p>
+            ))}
         <ul>
           {related.map((s) => (
             <li key={s.slug}>

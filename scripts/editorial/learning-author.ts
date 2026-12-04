@@ -446,10 +446,39 @@ export async function learningCycle(
               a.existingCount - b.existingCount || a.key.localeCompare(b.key),
           )
       : [];
+  // A failed worksheet must never certify or permanently suppress a different, complete lesson.
+  const recovery =
+    !regular && mode === "lesson" && needed > 0
+      ? queue.find((b) => {
+          if (set.has(b.slug)) return false;
+          const original = seen.get("unit-" + b.slug),
+            independent = seen.get("lesson-check-" + b.slug);
+          if (
+            original?.state !== "HOLD" ||
+            /sensitive|unsafe|unsupported factual|privacy|suitable|grounded|owner|paused/i.test(
+              original.reason,
+            )
+          )
+            return false;
+          if (
+            !/worksheet|sheet|prompt|too_small|too_big|teaching sequence|solution explanation|unambiguous/i.test(
+              original.reason,
+            )
+          )
+            return false;
+          return (
+            !independent ||
+            independent.state === "REVISE" ||
+            (independent.state === "RUNNING" &&
+              +independent.assessedAt < +time - 900000)
+          );
+        })
+      : undefined;
   const supplement = papers[0];
-  const b = supplement?.brief ?? regular;
+  const b = supplement?.brief ?? regular ?? recovery;
   if (!b) return false;
-  const key = supplement?.key ?? "unit-" + b.slug;
+  const key =
+    supplement?.key ?? (recovery ? "lesson-check-" : "unit-") + b.slug;
   const old = seen.get(key);
   const where = { key, state: "RUNNING", assessedAt: time };
   const claim = old
@@ -463,7 +492,11 @@ export async function learningCycle(
             ...where,
             query: b.title,
             cluster: "assisted-learning",
-            source: "content/learning/editorial-briefs.tsv",
+            source: b.sourceGuide
+              ? "/magazine/" + b.sourceGuide.slug
+              : recovery
+                ? "unit-" + b.slug
+                : "content/learning/editorial-briefs.tsv",
             reason: "Pending blind solution check",
           },
         ],
@@ -480,6 +513,22 @@ export async function learningCycle(
     const sheetCount =
       checkpoint?.sheetCount ??
       (mode === "lesson" || sheetGap <= 0 ? 0 : sheetGap > needed * 2 ? 3 : 2);
+    const oldPack =
+      recovery && !checkpoint && !old
+        ? await db.editorialLearningDraft.findUnique({
+            where: { key: "unit-" + b.slug },
+            select: { draft: true },
+          })
+        : undefined;
+    let recoveredLesson;
+    if (
+      oldPack?.draft &&
+      typeof oldPack.draft === "object" &&
+      !Array.isArray(oldPack.draft)
+    ) {
+      const candidate = pack.safeParse({ ...oldPack.draft, sheets: [] });
+      if (candidate.success) recoveredLesson = candidate.data;
+    }
     const retained = checkpoint;
     if (supplement && !current) throw Error("Published resource unavailable");
     if (current && !retained && !supplement)
@@ -510,7 +559,8 @@ export async function learningCycle(
       " In this request only write the sheets. Return {sheets:[...]}. The original lesson and quiz are already published. Create a short misconception investigation and a different independent transfer activity. Compare with priorSheets to avoid repeated scenarios or exercises. You may only use the supplied source text and reproducible reasoning.";
 
     const raw =
-      retained &&
+      recoveredLesson ??
+      (retained &&
       (!retained.feedback ||
         recoverable.has(key) ||
         reportFormatFailure(retained.feedback))
@@ -543,7 +593,7 @@ export async function learningCycle(
               previousDraft: retained?.draft,
             }),
             sheetCount === 0 ? 2400 : 6500,
-          );
+          ));
     let candidate = raw;
     if (supplement && current) {
       const [prompt, correct, ...choices] = current.practice as string[];
