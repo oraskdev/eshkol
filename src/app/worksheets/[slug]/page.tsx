@@ -66,7 +66,7 @@ export default async function Page({ params }: Props) {
         <h1>{w.title}</h1>
         <p>{w.intro}</p>
         <PrintPreview item={key} title={w.title} />
-        <section className="resource-preview">
+        <section className="resource-preview public-sample" id="worksheet-text-preview">
           <h2>מתוך דף העבודה</h2>
           <p>{instructions}</p>
           {code.length > 0 && (
@@ -75,6 +75,7 @@ export default async function Page({ params }: Props) {
             </pre>
           )}
           {table && (
+            <div className="worksheet-table-scroll" role="region" aria-label="טבלת נתונים לתרגול" tabIndex={0}>
             <table className="worksheet-data-table">
               <caption>{table.caption}</caption>
               <thead>
@@ -108,6 +109,7 @@ export default async function Page({ params }: Props) {
                 ))}
               </tbody>
             </table>
+            </div>
           )}
           {firstTrail && (
             <figure>
@@ -152,7 +154,7 @@ export default async function Page({ params }: Props) {
           )}
         </section>
         <p>
-          שני עמודי A4 · {w.stages ? "ארבע משימות מדורגות" : "שלוש משימות"}{" "}
+          דפי A4 · {w.stages ? "ארבע משימות מדורגות" : "שלוש משימות"}{" "}
           ועמוד פתרונות עם נימוקים · יצירה מקורית של KitaAlef
         </p>
         <p>
