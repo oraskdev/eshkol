@@ -7,12 +7,13 @@ function wrappedLines(pdf: PDFKit.PDFDocument, value: string, width: number) {
   return value.split(/\r?\n/).flatMap((paragraph) => {
     const lines: string[] = [];
     let line = "";
-    for (const word of paragraph.trim().split(/\s+/)) {
-      if (line && pdf.widthOfString(line + " " + word) > width) {
-        lines.push(line);
+    // A sequence of spaces inside an example string is part of its input.
+    for (const part of paragraph.trim().match(/\S+|\s+/g) ?? []) {
+      if (/\S/u.test(part) && line && pdf.widthOfString(line + part) > width) {
+        lines.push(line.trimEnd());
         line = "";
       }
-      line = line ? line + " " + word : word;
+      line += part;
     }
     lines.push(line);
     return lines;
