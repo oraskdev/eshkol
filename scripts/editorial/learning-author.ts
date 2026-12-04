@@ -50,7 +50,10 @@ const pack = z.object({
     other: z.array(field(1, 120)).length(2),
     why: field(18, 400),
   }),
-  sheets: z.array(worksheetDraft).min(2).max(3),
+  sheets: z.union([
+    z.array(worksheetDraft).length(0),
+    z.array(worksheetDraft).min(2).max(3),
+  ]),
 });
 const blind = z.object({
   suitable: z.boolean(),
@@ -259,7 +262,10 @@ export function indexedBlindReviewInput(
     },
   };
 }
-export async function learningCycle(db: PrismaClient) {
+export async function learningCycle(
+  db: PrismaClient,
+  mode: "pack" | "lesson" = "pack",
+) {
   if (!process.env.OPENAI_API_KEY || process.env.KITA_EDITORIAL_MODEL === "off")
     throw new ProviderPause(1800000, "disabled");
   const [existing, receipts, independent] = await Promise.all([
@@ -281,7 +287,7 @@ export async function learningCycle(db: PrismaClient) {
       (sum, r) => sum + (Array.isArray(r.worksheets) ? r.worksheets.length : 0),
       0,
     );
-  if (needed <= 0 && sheetGap <= 0) return false;
+  if (needed <= 0 && (sheetGap <= 0 || mode === "lesson")) return false;
   const time = new Date(),
     set = new Set([
       ...resources.map((r) => r.slug),
@@ -374,6 +380,7 @@ export async function learningCycle(db: PrismaClient) {
   }
   const regular = queue.find((x) => {
     const s = seen.get("unit-" + x.slug);
+    if (mode === "lesson" && (set.has(x.slug) || s)) return false;
     return (
       (set.has(x.slug)
         ? sheetGap > 0 && existing.some((r) => r.slug === x.slug)
@@ -395,7 +402,7 @@ export async function learningCycle(db: PrismaClient) {
       paperJobs.length < Math.ceil(existing.length / 2));
   const queueBySlug = new Map(queue.map((brief) => [brief.slug, brief]));
   const papers =
-    sheetGap > 0 && paperDue
+    sheetGap > 0 && paperDue && mode === "pack"
       ? existing
           .flatMap((row) => {
             const brief = queueBySlug.get(row.slug);
@@ -470,7 +477,8 @@ export async function learningCycle(db: PrismaClient) {
       where: { key },
     });
     const sheetCount =
-      checkpoint?.sheetCount ?? (sheetGap > needed * 2 ? 3 : 2);
+      checkpoint?.sheetCount ??
+      (mode === "lesson" || sheetGap <= 0 ? 0 : sheetGap > needed * 2 ? 3 : 2);
     const retained = checkpoint;
     if (supplement && !current) throw Error("Published resource unavailable");
     if (current && !retained && !supplement)
@@ -510,7 +518,12 @@ export async function learningCycle(db: PrismaClient) {
             db,
             key,
             retained?.feedback ? "author-revision" : "author",
-            supplement ? paperWriter : writer,
+            supplement
+              ? paperWriter
+              : sheetCount === 0
+                ? writer +
+                  " This is a standalone lesson request. Focus on the explanation, worked demonstration, transfer, misconception and independent quiz. Return the empty array [] in sheets. A separate author researches complementary printables after the lesson has passed verification."
+                : writer,
             JSON.stringify({
               brief: b,
               requiredSheets: sheetCount,
@@ -528,7 +541,7 @@ export async function learningCycle(db: PrismaClient) {
                 (old?.state === "REVISE" ? old.reason : undefined),
               previousDraft: retained?.draft,
             }),
-            6500,
+            sheetCount === 0 ? 2400 : 6500,
           );
     let candidate = raw;
     if (supplement && current) {

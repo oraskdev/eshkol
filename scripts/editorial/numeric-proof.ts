@@ -15,6 +15,9 @@ function target(answer: string) {
     return Number(parts[0]) / Number(parts[1]);
   return null;
 }
+export function isNumericAnswer(value: string) {
+  return target(value) !== null;
+}
 export function verifiedCalculation(
   answer: string,
   calculation: unknown,

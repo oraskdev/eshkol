@@ -15,6 +15,15 @@ const header = z
     resource: z.string(),
     title: z.string().optional(),
     intro: z.string().optional(),
+    sources: z
+      .array(
+        z.object({
+          url: z.url().startsWith("https://"),
+          retrieved: z.iso.date(),
+        }),
+      )
+      .max(8)
+      .optional(),
   })
   .strict();
 const digest = (s: string) =>
@@ -78,7 +87,7 @@ export function readEditions() {
           resource: h.resource,
           origin: "KitaAlef",
           channel: "magazine",
-          evidence: [],
+          evidence: h.sources ?? [],
           version: "edition-" + digest(text + (base?.version ?? "")),
         },
       };
@@ -125,7 +134,10 @@ export async function publishEditions(db: PrismaClient, now = new Date()) {
       if (prior) {
         const updated = await tx.publication.updateMany({
           where: { slug, version: prior.version, status: "PUBLISHED" },
-          data,
+          data: {
+            ...data,
+            evidence: data.evidence.length ? data.evidence : undefined,
+          },
         });
         if (!updated.count) return false;
       } else

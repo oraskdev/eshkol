@@ -3,6 +3,7 @@ import { PrismaClient } from "@prisma/client";
 import { guideCycle } from "./guide-author";
 import { learningCycle } from "./learning-author";
 import { ProviderPause } from "./model";
+import { recheckOlderArithmetic } from "./numeric-backfill";
 import { printCycle } from "./print-author";
 const db = new PrismaClient();
 // Independent leases share one transactional spend reservation and one publication lock.
@@ -57,11 +58,13 @@ async function auxiliary(
   });
 }
 Promise.all([
+  auxiliary(10000, "historical-arithmetic", recheckOlderArithmetic),
   auxiliary(20000, "learning-capacity", learningCycle),
+  auxiliary(65000, "worksheet-capacity", printCycle),
   auxiliary(45000, "magazine-capacity", guideCycle),
   track("catalogue-printables", printCycle),
   track("magazine", guideCycle),
-  track("learning", learningCycle),
+  track("learning", (db) => learningCycle(db, "lesson")),
   track("learning-print", learningCycle),
 ])
   .catch(() => {

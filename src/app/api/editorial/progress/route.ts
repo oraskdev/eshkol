@@ -69,6 +69,7 @@ export async function GET() {
           "assisted-guides",
           "assisted-learning",
           "catalogue-printables",
+          "historical-numerical-review",
           "discovered-learning-briefs",
         ],
       },
