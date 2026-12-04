@@ -1,82 +1,62 @@
-# KitaAlef production acceptance and review
+# KitaAlef production acceptance snapshot
 
-Snapshot taken 04 December 2026, 00:13 IST. Production release `f994dc3c12e1df47027aa4c2a6d3d1e7a7338987` is running on the existing Render service. The approved product scope remains open. The publishing and verification records below distinguish reviewed material from catalogue totals.
+Production at 2026-12-04T04:44:06.971Z. Commit `65f14e4de9653512e958c9b935a699ed0c0a7a11`. The completion tracker has three open quantity targets.
 
-## Product acceptance
-
-| Requirement | Verified in production | Target | Remaining |
+| Requirement | Verified live | Target | Remaining |
 |---|---:|---:|---:|
-| Substantial magazine editions with visible review evidence | 108 | 500 | 392 |
-| All magazine article URLs | 285 | 500 | 215 |
-| Lessons | 84 | 500 | 416 |
-| Standalone printable worksheets | 86 | 1,000 | 914 |
-| Tools and games combined | 100 | 100 | 0 |
-| Games included above | 30 | 30 | 0 |
-| Calendars | 57 | 100 | 43 |
-| Academic institutions | 56 | 40 | 0 |
-| Recently healthy news sources | 104 | 100 | 0 |
-| Distinct public canonical pages excluding news | 650 | 2,200 | 1,550 |
-| Assessed search intents | 824 | 824 | 0 |
-| Phrases covered by those assessments | 4,739 | 4,739 | 0 |
+| Substantial magazine guides | 500 | 500 | 0 |
+| Complete lessons | 384 | 500 | 116 |
+| Standalone printables | 642 | 1,000 | 358 |
+| Tools and games, combined | 101 | 100 | 0 |
+| Playable games, included above | 31 | 30 | 0 |
+| Detailed Israeli academic and school calendars | 100 | 100 | 0 |
+| Institutions | 56 | 40 | 0 |
+| Healthy education and academic feeds, last 48 hours | 113 | 100 | 0 |
+| Distinct qualifying educational pages | 1,746 | 2,200 | 454 |
+| Reviewed search-intent groups | 824 | 824 | 0 |
+| Reviewed search phrases | 4,739 | 4,739 | 0 |
 
-The snapshot includes 653 distinct public canonical URLs across all categories. 177 magazine articles still need evidence of substantial editorial depth. 64 assessed intent groups currently have a mapped canonical. The assessment ledger retains the decision and supplied variants for every group.
+## Published work
 
-## Deployed work
+This editorial batch added seven Hebrew lessons, nineteen standalone worksheets and one original education news article. All nineteen worksheets passed an independent answer replay. The newsroom published the Library of Congress teacher-module dispatch after verifying the primary page and the exact official feed edition. The official announcement was dated December 2. KitaAlef published the Hebrew coverage on December 4. The dated evidence links are in the article.
 
-Production pull requests 17–27 preserved the public domain, existing public URLs, private classroom routes and sign-in system. Institutional and municipal calendars now include source documents, academic years, programme boundaries and planning exceptions. Examples include early dismissal in Jerusalem, separate campus and remote meetings in teacher training, laboratory rotations at Weizmann, and student-exchange deadlines at Reichman.
+- Economics covers budget commitments, constrained workshop capacity and price-index base periods. [Budget lesson](https://kitaalef.com/learn/cash-calendar-commitments) · [Fixed-basket printable](https://kitaalef.com/worksheets/basket-weights-observation)
+- Elementary mathematics covers division units, the decimal whole, displaced rulers and square-unit conversion. [Ruler lesson](https://kitaalef.com/learn/offset-ruler-length) · [Decimal number-line printable](https://kitaalef.com/worksheets/place-decimals-between-marks)
+- The magazine now selects resources from all ten sections. The parent centre opens with age-specific activities. Readers can filter mixed-grade activities from either applicable band. [Magazine](https://kitaalef.com/magazine) · [Parent centre](https://kitaalef.com/parents)
+- The independent Render newsroom continues scheduled discovery, source checks, publication and withdrawal review. [News article](https://kitaalef.com/news/library-of-congress-primary-source-module) · [RSS](https://kitaalef.com/rss/news.xml)
+- All 500 accepted magazine editions have an HTTP-verified article receipt. The shortest has 372 rendered paragraph words. Separate evidence covers all 251 original catalogue entries, the 100 calendar detail pages and 730 dated entries.
 
-New Hebrew material spans illustrated preschool path tracing, composition of rhythms, Simpson’s paradox, pixel run lengths, hourglass events and multi-stage matrices. Existing holiday articles gained full workshops with worked classroom examples. Grammar materials that referenced missing pictures were replaced on their original worksheet URLs with self-contained editorial corrections. Hebrew print text now uses bidirectional layout, including mixed Hebrew and numbers.
+## Search discovery
 
-Anonymous readers can see the directions and first panel of an illustrated worksheet. Protected print files include the complete activity, its source material, and a separate explained answer sheet. Downloads use account-bound tickets. Existing tests also cover contextual sign-in and resumption, private classroom access and standalone app navigation.
+The crawl retrieved 1,771 distinct canonicals through 1,773 sitemap listings. All returned HTTP 200, permitted indexing, declared their own canonical and were reachable from the homepage. Two recent articles appeared in both eligible news maps. All 15 XML documents passed schema checks. Exact title, description and body duplicates each numbered zero. Similarity flags appear in the audit JSON. Indexing, impressions and rankings need authorized property reports. [Sitemap index](https://kitaalef.com/sitemap.xml)
 
-## Recent production examples
+- [site.xml](https://kitaalef.com/sitemaps/site.xml) · 23 entries
+- [learning.xml](https://kitaalef.com/sitemaps/learning.xml) · 385 entries
+- [worksheets.xml](https://kitaalef.com/sitemaps/worksheets.xml) · 643 entries
+- [kindergarten.xml](https://kitaalef.com/sitemaps/kindergarten.xml) · 1 entries
+- [teachers.xml](https://kitaalef.com/sitemaps/teachers.xml) · 7 entries
+- [parents.xml](https://kitaalef.com/sitemaps/parents.xml) · 1 entries
+- [students.xml](https://kitaalef.com/sitemaps/students.xml) · 1 entries
+- [exams.xml](https://kitaalef.com/sitemaps/exams.xml) · 2 entries
+- [games.xml](https://kitaalef.com/sitemaps/games.xml) · 32 entries
+- [tools.xml](https://kitaalef.com/sitemaps/tools.xml) · 72 entries
+- [calendar.xml](https://kitaalef.com/sitemaps/calendar.xml) · 101 entries
+- [magazine.xml](https://kitaalef.com/sitemaps/magazine.xml) · 501 entries
+- [news.xml](https://kitaalef.com/sitemaps/news.xml) · 2 entries
+- [recent-news.xml](https://kitaalef.com/sitemaps/recent-news.xml) · 2 entries
 
-- [Preschool path lesson](https://kitaalef.com/learn/path-endpoints) and [illustrated worksheet](https://kitaalef.com/worksheets/trace-the-two-ends)
-- [Simpson’s paradox](https://kitaalef.com/learn/simpson-aggregation) and [equal case-mix exercise](https://kitaalef.com/worksheets/shared-case-mix)
-- [Classroom rhythm lesson](https://kitaalef.com/learn/rhythm-phase) and [rhythm score](https://kitaalef.com/worksheets/rhythm-overlap-score)
-- [Hanukkah shadow-theatre workshop](https://kitaalef.com/magazine/hanukkah-shadows) and [Passover question workshop](https://kitaalef.com/magazine/passover-questions)
-- [Hebrew grammar](https://kitaalef.com/learn/singular-plural-agreement) and [edited printable](https://kitaalef.com/worksheets/singular-plural-agreement-activity-f6f900701)
-- [Rosh HaAyin after-school calendar](https://kitaalef.com/calendars/rosh-haayin-aftercare-5787), [Weizmann](https://kitaalef.com/calendars/weizmann-5787) and [Levinsky-Wingate](https://kitaalef.com/calendars/levinsky-wingate-5787)
+## Tests and visual evidence
 
-## Sitemaps and discoverability
+The production build, TypeScript and 241 tests passed. Isolated signed-download integration rendered 149 static worksheet PDFs and six studio PDFs and decoded 310 page QR codes. Cross-account and unsigned requests returned HTTP 403. Runtime-generated worksheets have separate publication receipts; the 149 static PDF checks are a distinct population.
 
-A separate full-site crawl at 2026-12-03T22:13:15.347257+00:00 found 653 unique URLs and 654 sitemap listings. Every listed URL returned HTTP 200, was indexable and self-canonical, and could be reached through a link path from the homepage. No duplicate titles, descriptions, exact body duplicates or near-identical visible pages were detected by that crawl. The same news article appeared in its editorial and recent-news maps as intended. The inventory CSV, XML snapshots, schema validation and timestamped audit are in this packet.
+Desktop, mobile and standalone regressions covered anonymous browsing, dismissal, email and Google callback continuation, preservation of the URL and scroll position, private classroom isolation, offline fallback and authenticated printing. The Google identity flow used a fixture. Two-account group work, the study planner and editor moderation passed on the isolated test database.
 
-The submission index is https://kitaalef.com/sitemap.xml. All 15 XML documents passed schema validation. Bing previously returned HTTP 202 for the owner-authorized batch of 100 IndexNow URLs. Search Console and Bing property reports were unavailable for verification of indexing, impressions or rankings.
+The screenshots folder contains 18 actual production desktop/mobile images and three installed Chromium PWA captures. It includes the homepage, kindergarten, teachers, students, worksheet detail, magazine, news, calendar and registration. The installed app opened separately and reported standalone display mode. A physical iPhone or Android handset was unavailable. The served pencil wordmark has both transparent and opaque pixels.
 
-| Category sitemap | Listings in checked snapshot |
-|---|---:|
-| https://kitaalef.com/sitemaps/site.xml | 23 |
-| https://kitaalef.com/sitemaps/learning.xml | 85 |
-| https://kitaalef.com/sitemaps/worksheets.xml | 87 |
-| https://kitaalef.com/sitemaps/kindergarten.xml | 1 |
-| https://kitaalef.com/sitemaps/teachers.xml | 7 |
-| https://kitaalef.com/sitemaps/parents.xml | 1 |
-| https://kitaalef.com/sitemaps/students.xml | 1 |
-| https://kitaalef.com/sitemaps/exams.xml | 2 |
-| https://kitaalef.com/sitemaps/games.xml | 31 |
-| https://kitaalef.com/sitemaps/tools.xml | 72 |
-| https://kitaalef.com/sitemaps/calendar.xml | 57 |
-| https://kitaalef.com/sitemaps/magazine.xml | 285 |
-| https://kitaalef.com/sitemaps/news.xml | 1 |
-| https://kitaalef.com/sitemaps/recent-news.xml | 1 |
+## Cost and continuing execution
 
-## Execution and operating costs
+The editorial ledger recorded $10.075326 in settled usage and $0.381166 provisionally reserved. The current UTC day had $0.002351 available after reservations. The caps are $8 per UTC day and $35 for the campaign. The next daily window starts 2026-12-05T00:00:00.000Z. A hosting invoice was unavailable. No new subscription was created. [Live ledger and completion tracker](https://kitaalef.com/api/editorial/progress)
 
-Render’s publisher has live receipts for 14 reviewed database-backed lessons and 16 actual two-page printables. These are included in the catalogue totals. Dedicated guide revisions have 96 publication receipts. The separate news process completed its latest recorded cycle at 2026-12-03T22:13:09.251Z. The endpoint reported 120 registered sources and 104 healthy sources. A healthy feed records successful retrieval. Each news item still has its own publication checks.
+The existing six-hour automation is active. The server persists individual leases, drafts, review decisions, spend reservations and publication records. Its independent worker recorded budget pauses for metered authors. The exact remaining backlog is in next-batch.json. Held stories and drafts are excluded from these counts.
 
-The editorial ledger reported USD 0.550471 metered across 650 requests and USD 0.080916 in unsettled reservations. Both content tracks reserve a worst-case charge atomically before a paid call. The release uses an $8 UTC-day cap and $35 campaign cap shared by the authoring processes. Existing Render and database invoice totals, learner-AI consumption and final provider invoices were unavailable. Existing hosting was reused.
-
-Working copies, failed checks and completed publications persist in PostgreSQL. The separately scheduled editorial job was confirmed enabled every six hours (04:10, 10:10, 16:10 and 22:10 Israel time). It reconciles GitHub and production, researches the remaining calendar and editorial gaps, and records the next batch. Supplementary worksheets can be published against an already completed lesson. The owner’s stopping condition remains all mandatory acceptance criteria.
-
-## Verification and outstanding evidence
-
-- The final production build and TypeScript checks passed. All 201 tests across 11 suites passed in an isolated environment.
-- Rendered 70 static worksheets and six studio files. Verified 152 page footers and QR codes across their actual PDFs. Unsigned and cross-account download requests each returned 403. Runtime-created papers carry separate per-file rendering receipts, and reviewed samples were checked through production pages.
-- The ZIP includes 18 production screenshots at 390px and 1440px. They cover the homepage, kindergarten, teacher and student centers, worksheet detail, magazine, news, calendar and dismissible registration. The tracing worksheet includes an actual illustration, and the logo evidence records pixel transparency in the derived assets.
-- Standalone-window browser flows, session recovery and offline fallback passed. An installed-device screenshot remains open. The available browser reported kWebAppDisabled, and GitHub Actions reported an account billing lock before the alternative capture job could start.
-- Public routes briefly returned 502 during a Render deployment restart. The full production crawl followed the rollout. Public technical discoverability, paid-provider receipts, search-engine index membership, and actual hosting invoices are separate measurements.
-
-## Handoff evidence
-
-[Deployed Git revision](https://github.com/oraskdev/eshkol/commit/f994dc3c12e1df47027aa4c2a6d3d1e7a7338987) · [Live progress and spending](https://kitaalef.com/api/editorial/progress) · [Machine-readable tracker](https://github.com/oraskdev/eshkol/blob/kitaalef-v2-handoff/content/completion/state.json)
+A brief HTTP 502 was observed during the Render update of the disk-backed web service. The reported HTTP and sitemap checks were performed after the application recovered.

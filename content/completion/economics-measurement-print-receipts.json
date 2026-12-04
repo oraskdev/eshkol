@@ -1,0 +1,177 @@
+{
+  "checkedAt": "2026-12-04T04:41:20.165Z",
+  "scope": "Authenticated downloads on the isolated production build and synthetic local PostgreSQL. Public canonicals verified separately.",
+  "rows": [
+    {
+      "url": "https://kitaalef.com/worksheets/commitment-double-entry",
+      "bytes": 93422,
+      "sha256": "955d91870c7bb529f34e36a6d84a7985bc4222803d194488167578a94bdf0663",
+      "pages": 2,
+      "verifiedQrFooters": 2,
+      "reference": "https://www.boi.org.il/14762?culture=he",
+      "cacheControl": "private, no-store"
+    },
+    {
+      "url": "https://kitaalef.com/worksheets/promise-two-dates",
+      "bytes": 93991,
+      "sha256": "74d1b9b64c4658865d10053063c59f282b12d4a7c301d4e16a920ede77d1803e",
+      "pages": 2,
+      "verifiedQrFooters": 2,
+      "reference": "https://www.boi.org.il/14762?culture=he",
+      "cacheControl": "private, no-store"
+    },
+    {
+      "url": "https://kitaalef.com/worksheets/idle-machine-margin",
+      "bytes": 93548,
+      "sha256": "471334e394a863e1d64a5a7e5681034ecd1f4960bdcdedb313bc2fe4bcc9d555",
+      "pages": 2,
+      "verifiedQrFooters": 2,
+      "reference": "https://www.openu.ac.il/courses/10131.htm?t=h",
+      "cacheControl": "private, no-store"
+    },
+    {
+      "url": "https://kitaalef.com/worksheets/opportunity-unit-inversion",
+      "bytes": 94016,
+      "sha256": "15f109a104ae19590f7012372dabbfb84e53032e6b065094da0449cfe02d116f",
+      "pages": 2,
+      "verifiedQrFooters": 2,
+      "reference": "https://www.openu.ac.il/courses/10131.htm?t=h",
+      "cacheControl": "private, no-store"
+    },
+    {
+      "url": "https://kitaalef.com/worksheets/index-rebase-two-labels",
+      "bytes": 93385,
+      "sha256": "11e3df960df1f574d6887ec2bd9c8188c7bbb0ae7b81e4ba50dbcafd15328faa",
+      "pages": 2,
+      "verifiedQrFooters": 2,
+      "reference": "https://www.cbs.gov.il/he/publications/DocLib/2025/yarhon0525/intro_h.pdf#page=20",
+      "cacheControl": "private, no-store"
+    },
+    {
+      "url": "https://kitaalef.com/worksheets/basket-weights-observation",
+      "bytes": 94901,
+      "sha256": "006bc04d7a0aa05c2619a2ea8ded59d378fbd604d97a6b5c0c2457f6ff959283",
+      "pages": 2,
+      "verifiedQrFooters": 2,
+      "reference": "https://www.cbs.gov.il/he/publications/DocLib/2025/yarhon0525/intro_h.pdf#page=20",
+      "cacheControl": "private, no-store"
+    },
+    {
+      "url": "https://kitaalef.com/worksheets/envelopes-before-counting",
+      "bytes": 92758,
+      "sha256": "2b55078db8cb892d7ae1de70c2962f933419de71ec062372183bf54240ea94d4",
+      "pages": 2,
+      "verifiedQrFooters": 2,
+      "reference": "https://ymath.haifa.ac.il/images/stories/hitpathut/ldbooklet_compressed.pdf#page=63",
+      "cacheControl": "private, no-store"
+    },
+    {
+      "url": "https://kitaalef.com/worksheets/division-check-with-units",
+      "bytes": 93096,
+      "sha256": "b406aadb9488222725ad3bdf9ccf20e918da48f713483e580aa2d48c356ac944",
+      "pages": 2,
+      "verifiedQrFooters": 2,
+      "reference": "https://ymath.haifa.ac.il/images/stories/hitpathut/ldbooklet_compressed.pdf#page=63",
+      "cacheControl": "private, no-store"
+    },
+    {
+      "url": "https://kitaalef.com/worksheets/missing-divisor-label",
+      "bytes": 94273,
+      "sha256": "10145bd338bddd811df0584faedf7da4babfba3b5b740ab83789258ed646e084",
+      "pages": 2,
+      "verifiedQrFooters": 2,
+      "reference": "https://ymath.haifa.ac.il/images/stories/hitpathut/ldbooklet_compressed.pdf#page=63",
+      "cacheControl": "private, no-store"
+    },
+    {
+      "url": "https://kitaalef.com/worksheets/same-ink-new-border",
+      "bytes": 93293,
+      "sha256": "c2005e26282c27a3fcb30c4e69a72a4d0272aa63c3077e10964501119a7bc3d3",
+      "pages": 2,
+      "verifiedQrFooters": 2,
+      "reference": "https://ymath.haifa.ac.il/images/stories/hitpathut/ldbooklet_compressed.pdf#page=64",
+      "cacheControl": "private, no-store"
+    },
+    {
+      "url": "https://kitaalef.com/worksheets/restore-grid-caption",
+      "bytes": 94303,
+      "sha256": "0749446ff0ef9b2fcd413817bb9cc4708b93a75484b00b2abe9ba4488d0ca6ce",
+      "pages": 2,
+      "verifiedQrFooters": 2,
+      "reference": "https://ymath.haifa.ac.il/images/stories/hitpathut/ldbooklet_compressed.pdf#page=64",
+      "cacheControl": "private, no-store"
+    },
+    {
+      "url": "https://kitaalef.com/worksheets/grid-pair-sum",
+      "bytes": 94160,
+      "sha256": "48ceb780feff4dd4c44f3fb34e802b03242b5612e2a88e5f29610485d4d664e9",
+      "pages": 2,
+      "verifiedQrFooters": 2,
+      "reference": "https://ymath.haifa.ac.il/images/stories/hitpathut/ldbooklet_compressed.pdf#page=64",
+      "cacheControl": "private, no-store"
+    },
+    {
+      "url": "https://kitaalef.com/worksheets/ruler-record-repair",
+      "bytes": 93417,
+      "sha256": "70c1b92c4f799a5cfa33f08abc3beefea6a084d7f1e946235d5371b2be175430",
+      "pages": 2,
+      "verifiedQrFooters": 2,
+      "reference": "https://www.nist.gov/pml/owm/si-units-length",
+      "cacheControl": "private, no-store"
+    },
+    {
+      "url": "https://kitaalef.com/worksheets/ruler-slide-prediction",
+      "bytes": 94353,
+      "sha256": "e049c814b0746ec033d0de98194e720f9a88ca1b81796e98c1e656a3ef03820a",
+      "pages": 2,
+      "verifiedQrFooters": 2,
+      "reference": "https://www.nist.gov/pml/owm/si-units-length",
+      "cacheControl": "private, no-store"
+    },
+    {
+      "url": "https://kitaalef.com/worksheets/ruler-small-ticks",
+      "bytes": 94346,
+      "sha256": "47e8b88845e5903f9880ff38cbc96bed10fe6a695ad4933858c091f84f9b17c3",
+      "pages": 2,
+      "verifiedQrFooters": 2,
+      "reference": "https://www.nist.gov/pml/owm/si-units-length",
+      "cacheControl": "private, no-store"
+    },
+    {
+      "url": "https://kitaalef.com/worksheets/tile-order-unit-audit",
+      "bytes": 93898,
+      "sha256": "73a3385d4a2a08e8d66a033d65e1b39ad835fa9a40ad2056f054390b6cc27c77",
+      "pages": 2,
+      "verifiedQrFooters": 2,
+      "reference": "https://www.nist.gov/pml/owm/metric-si/si-units-area",
+      "cacheControl": "private, no-store"
+    },
+    {
+      "url": "https://kitaalef.com/worksheets/equal-area-different-edges",
+      "bytes": 93786,
+      "sha256": "fd18127049af2e14da9df0ddcbac1e4eb4243a2c2c6c4217b8ac2cfed1aac01c",
+      "pages": 2,
+      "verifiedQrFooters": 2,
+      "reference": "https://www.nist.gov/pml/owm/metric-si/si-units-area",
+      "cacheControl": "private, no-store"
+    },
+    {
+      "url": "https://kitaalef.com/worksheets/missing-shelf-width",
+      "bytes": 93538,
+      "sha256": "87c473360ccbf72acc04cd8d39fdd28a42a155f1593d5a7f7b0e97a3f829e290",
+      "pages": 2,
+      "verifiedQrFooters": 2,
+      "reference": "https://www.nist.gov/pml/owm/metric-si/si-units-area",
+      "cacheControl": "private, no-store"
+    },
+    {
+      "url": "https://kitaalef.com/worksheets/place-decimals-between-marks",
+      "bytes": 93992,
+      "sha256": "6ca664220d2d22dbf77fc4d07adc5d051cb3adf5952c67adf7cc90ba87585b3e",
+      "pages": 2,
+      "verifiedQrFooters": 2,
+      "reference": "https://ymath.haifa.ac.il/images/stories/hitpathut/ldbooklet_compressed.pdf#page=64",
+      "cacheControl": "private, no-store"
+    }
+  ]
+}
