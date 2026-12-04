@@ -1,8 +1,11 @@
 import Link from "next/link";
+import { WorksheetAgeSubject } from "./WorksheetAgeSubject";
+import { allResources } from "@/lib/learning/catalog";
 import { grades } from "@/lib/learning/search";
 import {
   worksheetEntries,
   worksheetOptions,
+  worksheetSubjectsForBand,
   matchWorksheet,
   type Selection,
 } from "@/lib/learning/worksheet-filters";
@@ -11,6 +14,16 @@ export const gradeOneEnglish = "/worksheets/collections/grade-1/english";
 export function WorksheetFinder({ selection }: { selection: Selection }) {
   const entries = worksheetEntries(),
     options = worksheetOptions(entries);
+  const lessons = allResources();
+  const normalizeBand = (b: string) => {
+    const bare = b.replace(/[׳״'"]/g, "");
+    return grades.includes(bare) ? bare : b;
+  };
+  const band = normalizeBand(selection.band || "");
+  const displayBands = [...new Set(options.bands.map(normalizeBand))];
+  const subjectsByBand = Object.fromEntries(
+    ["", ...displayBands].map((b) => [b, worksheetSubjectsForBand(entries, b, lessons)]),
+  );
   const results = entries.filter((w) => matchWorksheet(w, selection));
   const active = Object.values(selection).some(Boolean);
   const bandName = (b: string) => (grades.includes(b) ? "כיתה " + b : b);
@@ -30,25 +43,20 @@ export function WorksheetFinder({ selection }: { selection: Selection }) {
           </p>
         </div>
         <div className="finder-fields">
-          {(
-            [
-              ["band", "גיל או כיתה", "כל הגילים", options.bands],
-              ["subject", "מקצוע או נושא", "כל המקצועות", options.subjects],
-              ["level", "רמת התרגול", "כל הרמות", options.levels],
-            ] as const
-          ).map(([key, label, all, values]) => (
-            <label key={key} className={"finder-" + key}>
-              {label}
-              <select name={key} defaultValue={selection[key]}>
-                <option value="">{all}</option>
-                {values.map((v) => (
-                  <option value={v} key={v}>
-                    {key === "band" ? bandName(v) : v}
-                  </option>
-                ))}
-              </select>
-            </label>
-          ))}
+          <WorksheetAgeSubject
+            key={band + "|" + (selection.subject || "")}
+            bands={displayBands}
+            subjectsByBand={subjectsByBand}
+            initialBand={displayBands.includes(band) ? band : ""}
+            initialSubject={selection.subject || ""}
+          />
+          <label className="finder-level">
+            רמת התרגול
+            <select name="level" defaultValue={selection.level}>
+              <option value="">כל הרמות</option>
+              {options.levels.map((v) => <option key={v} value={v}>{v}</option>)}
+            </select>
+          </label>
           <label className="finder-query">
             מילות חיפוש
             <input
@@ -86,11 +94,12 @@ export function WorksheetFinder({ selection }: { selection: Selection }) {
       {!results.length && (
         <p>עדיין אין דף שמתאים לבחירה הזאת. אפשר לשנות מסנן אחד ולהציג שוב.</p>
       )}
-      <div className="resource-grid">
+      <div className="resource-grid worksheet-card-grid">
         {results.map((w) => (
           <Link
             prefetch={false}
             data-worksheet={w.slug}
+            className="worksheet-card"
             key={w.slug}
             href={
               "/worksheets/" +
@@ -105,9 +114,11 @@ export function WorksheetFinder({ selection }: { selection: Selection }) {
             </small>
             <strong>{w.title}</strong>
             <p>{w.intro}</p>
+            <span className="worksheet-card-preview" aria-hidden="true"><span className="worksheet-mini-brand" dir="ltr">KitaAlef</span><span>{w.sample}</span></span>
             <small>
               {w.levels.length > 1 ? "ארבע רמות תרגול" : w.levels[0]}
             </small>
+            <span className="worksheet-preview-cta">תצוגה מקדימה של דף העבודה ←</span>
           </Link>
         ))}
       </div>
