@@ -1,0 +1,2004 @@
+{
+  "checkedAt": "2026-12-04T13:05:42.054Z",
+  "scope": "Authenticated downloads on the isolated production build and synthetic local PostgreSQL. Public canonicals verified separately.",
+  "rows": [
+    {
+      "url": "https://kitaalef.com/worksheets/arch-post",
+      "bytes": 95897,
+      "sha256": "14cfc314cd8942835baa303d5224c02f9b04114b47cddc17f61cd299a693e08a",
+      "pages": 2,
+      "verifiedQrFooters": 2,
+      "reference": "https://openstax.org/books/algebra-and-trigonometry-2e/pages/5-1-quadratic-functions",
+      "cacheControl": "private, no-store"
+    },
+    {
+      "url": "https://kitaalef.com/worksheets/root-scaling",
+      "bytes": 97794,
+      "sha256": "d898f7f3d645f789dd1b10844aa92db7434c44eba89e445a85ae465286257f94",
+      "pages": 2,
+      "verifiedQrFooters": 2,
+      "reference": "https://openstax.org/books/algebra-and-trigonometry-2e/pages/5-1-quadratic-functions",
+      "cacheControl": "private, no-store"
+    },
+    {
+      "url": "https://kitaalef.com/worksheets/root-audit",
+      "bytes": 95800,
+      "sha256": "82d3e66f069444b64e075d4b86ba485e5ee926e8400ecfbe7b16a0561cd71b8d",
+      "pages": 2,
+      "verifiedQrFooters": 2,
+      "reference": "https://openstax.org/books/algebra-and-trigonometry-2e/pages/5-1-quadratic-functions",
+      "cacheControl": "private, no-store"
+    },
+    {
+      "url": "https://kitaalef.com/worksheets/catch-post",
+      "bytes": 95316,
+      "sha256": "75eab009cd4840dbb288244d5f82abdb7a6efabb23fb7fdfd59208e72d62f2e9",
+      "pages": 2,
+      "verifiedQrFooters": 2,
+      "reference": "https://openstax.org/books/physics/pages/2-2-speed-and-velocity",
+      "cacheControl": "private, no-store"
+    },
+    {
+      "url": "https://kitaalef.com/worksheets/finish-gate",
+      "bytes": 98683,
+      "sha256": "608e7f25be963a0ef36fa44b8b970b83af4b9ef2f34985923babb6f54022d47f",
+      "pages": 2,
+      "verifiedQrFooters": 2,
+      "reference": "https://openstax.org/books/physics/pages/2-2-speed-and-velocity",
+      "cacheControl": "private, no-store"
+    },
+    {
+      "url": "https://kitaalef.com/worksheets/catch-design",
+      "bytes": 97563,
+      "sha256": "d889ceb840006bee54d90aaca42eee836e273dac5c798381fe97f0fa15edf635",
+      "pages": 2,
+      "verifiedQrFooters": 2,
+      "reference": "https://openstax.org/books/physics/pages/2-2-speed-and-velocity",
+      "cacheControl": "private, no-store"
+    },
+    {
+      "url": "https://kitaalef.com/worksheets/sample-log",
+      "bytes": 95836,
+      "sha256": "1fa8a1df292fee446afb91765251f58e1964f202cf01a395749e49609984bbb6",
+      "pages": 2,
+      "verifiedQrFooters": 2,
+      "reference": "https://openstax.org/books/prealgebra-2e/pages/5-6-ratios-and-rate",
+      "cacheControl": "private, no-store"
+    },
+    {
+      "url": "https://kitaalef.com/worksheets/sample-hole",
+      "bytes": 97932,
+      "sha256": "aedfaf305a71f7306a19725ff109a19747a22585f92ce4af1aee6ed4477421de",
+      "pages": 2,
+      "verifiedQrFooters": 2,
+      "reference": "https://openstax.org/books/prealgebra-2e/pages/5-6-ratios-and-rate",
+      "cacheControl": "private, no-store"
+    },
+    {
+      "url": "https://kitaalef.com/worksheets/sample-budget",
+      "bytes": 97539,
+      "sha256": "1c77208e895a08417566a247f5f96aff2f2f07ea438063ec1d5f189ca091bae0",
+      "pages": 2,
+      "verifiedQrFooters": 2,
+      "reference": "https://openstax.org/books/prealgebra-2e/pages/5-6-ratios-and-rate",
+      "cacheControl": "private, no-store"
+    },
+    {
+      "url": "https://kitaalef.com/worksheets/pinhole-screen",
+      "bytes": 98231,
+      "sha256": "4735389ad9b0236f09ad8757629013f2839f826f37de859e87ce73490acc8b99",
+      "pages": 2,
+      "verifiedQrFooters": 2,
+      "reference": "https://openstax.org/books/prealgebra-2e/pages/5-6-ratios-and-rate",
+      "cacheControl": "private, no-store"
+    },
+    {
+      "url": "https://kitaalef.com/worksheets/pinhole-survey",
+      "bytes": 97943,
+      "sha256": "60527b352407cdd6ea3837daa25d2d48fcf34898c3e7971fca881c2b7b7f6910",
+      "pages": 2,
+      "verifiedQrFooters": 2,
+      "reference": "https://openstax.org/books/prealgebra-2e/pages/5-6-ratios-and-rate",
+      "cacheControl": "private, no-store"
+    },
+    {
+      "url": "https://kitaalef.com/worksheets/pinhole-floor",
+      "bytes": 98488,
+      "sha256": "014dfe80b71bab354037c68a071dbd8c16cd97f0061e5d0bff6a6d06b7e2bb6f",
+      "pages": 2,
+      "verifiedQrFooters": 2,
+      "reference": "https://openstax.org/books/prealgebra-2e/pages/5-6-ratios-and-rate",
+      "cacheControl": "private, no-store"
+    },
+    {
+      "url": "https://kitaalef.com/worksheets/echo-two-walls",
+      "bytes": 97529,
+      "sha256": "fb64d1f8637449472a3c7750743172db94ffdf0bca121f2c58e44c52cb821de3",
+      "pages": 2,
+      "verifiedQrFooters": 2,
+      "reference": "https://openstax.org/books/physics/pages/14-1-speed-of-sound-frequency-and-wavelength",
+      "cacheControl": "private, no-store"
+    },
+    {
+      "url": "https://kitaalef.com/worksheets/echo-calibrate",
+      "bytes": 98487,
+      "sha256": "be2f3d7016232241309d9cdb578fd00113fed86d1be750ae61f705809af182d7",
+      "pages": 2,
+      "verifiedQrFooters": 2,
+      "reference": "https://openstax.org/books/physics/pages/14-1-speed-of-sound-frequency-and-wavelength",
+      "cacheControl": "private, no-store"
+    },
+    {
+      "url": "https://kitaalef.com/worksheets/echo-or-relay",
+      "bytes": 97921,
+      "sha256": "f534b0e60b9fb288e86f9383cbeb554d0459f19447abdad0b735fad64d2e08a5",
+      "pages": 2,
+      "verifiedQrFooters": 2,
+      "reference": "https://openstax.org/books/physics/pages/14-1-speed-of-sound-frequency-and-wavelength",
+      "cacheControl": "private, no-store"
+    },
+    {
+      "url": "https://kitaalef.com/worksheets/ticket-prefix",
+      "bytes": 99462,
+      "sha256": "be1cdeb20a60f36ca7ec864183e37cf00ba2a39f86af4287c320ea5badab4197",
+      "pages": 2,
+      "verifiedQrFooters": 2,
+      "reference": "https://docs.python.org/3/library/stdtypes.html",
+      "cacheControl": "private, no-store"
+    },
+    {
+      "url": "https://kitaalef.com/worksheets/label-core",
+      "bytes": 97206,
+      "sha256": "2acfde7c4e15ed60189018c3269fdd643006a4a0b474606572c474b8c47dc23b",
+      "pages": 2,
+      "verifiedQrFooters": 2,
+      "reference": "https://docs.python.org/3/library/stdtypes.html",
+      "cacheControl": "private, no-store"
+    },
+    {
+      "url": "https://kitaalef.com/worksheets/even-channel",
+      "bytes": 100959,
+      "sha256": "d76415267dd343ef8fbd9fe17d6a0991866ab4d5a7c2ee54d0bc00b994295af5",
+      "pages": 2,
+      "verifiedQrFooters": 2,
+      "reference": "https://docs.python.org/3/library/stdtypes.html",
+      "cacheControl": "private, no-store"
+    },
+    {
+      "url": "https://kitaalef.com/worksheets/trim-padding",
+      "bytes": 100182,
+      "sha256": "be49c32985e9716a969136380a9216831f2a87e9f6aee5e0d58bca9518b51f99",
+      "pages": 2,
+      "verifiedQrFooters": 2,
+      "reference": "https://docs.python.org/3/library/stdtypes.html",
+      "cacheControl": "private, no-store"
+    },
+    {
+      "url": "https://kitaalef.com/worksheets/trim-prefix",
+      "bytes": 101108,
+      "sha256": "5c1385e3376572f6d95bbc84a757985f7c5c13d43d511757245b6e0bfa1e33ca",
+      "pages": 2,
+      "verifiedQrFooters": 2,
+      "reference": "https://docs.python.org/3/library/stdtypes.html",
+      "cacheControl": "private, no-store"
+    },
+    {
+      "url": "https://kitaalef.com/worksheets/trim-trailer",
+      "bytes": 100768,
+      "sha256": "1d997cb088024191c704434e9b1005456b78754b30f95f5cfca9e6afdebea439",
+      "pages": 2,
+      "verifiedQrFooters": 2,
+      "reference": "https://docs.python.org/3/library/stdtypes.html",
+      "cacheControl": "private, no-store"
+    },
+    {
+      "url": "https://kitaalef.com/worksheets/blank-columns",
+      "bytes": 100344,
+      "sha256": "a7dd80cb5f579a995450d8651d9ed5d6d19c3c82910fcae7942142a9f39b6a68",
+      "pages": 2,
+      "verifiedQrFooters": 2,
+      "reference": "https://docs.python.org/3/library/stdtypes.html",
+      "cacheControl": "private, no-store"
+    },
+    {
+      "url": "https://kitaalef.com/worksheets/word-gap",
+      "bytes": 99388,
+      "sha256": "36b00de0596020f8196c548cb7f3c61cd156efb844fa8b6190a512ca5e9ffc3a",
+      "pages": 2,
+      "verifiedQrFooters": 2,
+      "reference": "https://docs.python.org/3/library/stdtypes.html",
+      "cacheControl": "private, no-store"
+    },
+    {
+      "url": "https://kitaalef.com/worksheets/first-colon",
+      "bytes": 100809,
+      "sha256": "4719384dfcd92a6207e4300b1fbf7d2155b483ae064b75c2ca37143fe63b1dc0",
+      "pages": 2,
+      "verifiedQrFooters": 2,
+      "reference": "https://docs.python.org/3/library/stdtypes.html",
+      "cacheControl": "private, no-store"
+    },
+    {
+      "url": "https://kitaalef.com/worksheets/signed-tag",
+      "bytes": 97266,
+      "sha256": "0c3a685c0559430c0cce7fd5b3bc4d9ada02b0738795fd17b70242127c235bf3",
+      "pages": 2,
+      "verifiedQrFooters": 2,
+      "reference": "https://docs.python.org/3/library/stdtypes.html",
+      "cacheControl": "private, no-store"
+    },
+    {
+      "url": "https://kitaalef.com/worksheets/ruler-ticks",
+      "bytes": 100247,
+      "sha256": "d46e233c9efcd630227d15fa295bd7790a6e38b6f5a4ac2edb89a46ee271818b",
+      "pages": 2,
+      "verifiedQrFooters": 2,
+      "reference": "https://docs.python.org/3/library/stdtypes.html",
+      "cacheControl": "private, no-store"
+    },
+    {
+      "url": "https://kitaalef.com/worksheets/stub-fill",
+      "bytes": 98466,
+      "sha256": "830979de5c6ec69739b4867b9c33b52cf1ecaf0c189248dc8c0022c9cfb5e789",
+      "pages": 2,
+      "verifiedQrFooters": 2,
+      "reference": "https://docs.python.org/3/library/stdtypes.html",
+      "cacheControl": "private, no-store"
+    },
+    {
+      "url": "https://kitaalef.com/worksheets/first-marker",
+      "bytes": 100071,
+      "sha256": "7b52bfb2c4a1c75fb1b54069b2f3133fb0bee41cc58c316b7a474e59340a0ffa",
+      "pages": 2,
+      "verifiedQrFooters": 2,
+      "reference": "https://docs.python.org/3/library/stdtypes.html",
+      "cacheControl": "private, no-store"
+    },
+    {
+      "url": "https://kitaalef.com/worksheets/last-slash",
+      "bytes": 96703,
+      "sha256": "0dba1f4d024ccead57d988d4bece77771e8835b5151be461eea3f45ffe36a8a8",
+      "pages": 2,
+      "verifiedQrFooters": 2,
+      "reference": "https://docs.python.org/3/library/stdtypes.html",
+      "cacheControl": "private, no-store"
+    },
+    {
+      "url": "https://kitaalef.com/worksheets/next-beacon",
+      "bytes": 99177,
+      "sha256": "f23cc8a95240f436d42ca4119a40b9649e1d4dfca5644cfca58edcb8cc1121d0",
+      "pages": 2,
+      "verifiedQrFooters": 2,
+      "reference": "https://docs.python.org/3/library/stdtypes.html",
+      "cacheControl": "private, no-store"
+    },
+    {
+      "url": "https://kitaalef.com/worksheets/single-coupon",
+      "bytes": 100153,
+      "sha256": "47efeb3c87df64589995f188700829b26a9929dd028e4005e35eeb88abd1f8a4",
+      "pages": 2,
+      "verifiedQrFooters": 2,
+      "reference": "https://docs.python.org/3/library/stdtypes.html",
+      "cacheControl": "private, no-store"
+    },
+    {
+      "url": "https://kitaalef.com/worksheets/pair-tiles",
+      "bytes": 97642,
+      "sha256": "0497265a9960a6e79272072123041677467e46d901430fed2eb1d2041d286b64",
+      "pages": 2,
+      "verifiedQrFooters": 2,
+      "reference": "https://docs.python.org/3/library/stdtypes.html",
+      "cacheControl": "private, no-store"
+    },
+    {
+      "url": "https://kitaalef.com/worksheets/expand-tabsim",
+      "bytes": 100595,
+      "sha256": "7f5c0042452fc08d89847df0769c547ad3456fb41fc83ab1c3bee9de0195f205",
+      "pages": 2,
+      "verifiedQrFooters": 2,
+      "reference": "https://docs.python.org/3/library/stdtypes.html",
+      "cacheControl": "private, no-store"
+    },
+    {
+      "url": "https://kitaalef.com/worksheets/decimal-gate",
+      "bytes": 100664,
+      "sha256": "13a15874b84b0e663b12ead2b865d1214cf5761ff585c22c4be92f9544e257e5",
+      "pages": 2,
+      "verifiedQrFooters": 2,
+      "reference": "https://docs.python.org/3/library/stdtypes.html",
+      "cacheControl": "private, no-store"
+    },
+    {
+      "url": "https://kitaalef.com/worksheets/numeric-glyph",
+      "bytes": 99897,
+      "sha256": "0817f9befe38af8ed94ec9174844abf35f79ef99bd7f21bb0d1f4cb6dfb3d7cf",
+      "pages": 2,
+      "verifiedQrFooters": 2,
+      "reference": "https://docs.python.org/3/library/stdtypes.html",
+      "cacheControl": "private, no-store"
+    },
+    {
+      "url": "https://kitaalef.com/worksheets/ascii-port",
+      "bytes": 96996,
+      "sha256": "c033157f811aa64ecb538d3dadc24b62f73795bb71a8fd37176f543883e19f8c",
+      "pages": 2,
+      "verifiedQrFooters": 2,
+      "reference": "https://docs.python.org/3/library/stdtypes.html",
+      "cacheControl": "private, no-store"
+    },
+    {
+      "url": "https://kitaalef.com/worksheets/fold-street",
+      "bytes": 101356,
+      "sha256": "717e67ae77627ea7853969e8e86eaa33e0b5a22136cd6ea306bbb1a4396718b9",
+      "pages": 2,
+      "verifiedQrFooters": 2,
+      "reference": "https://docs.python.org/3/library/stdtypes.html",
+      "cacheControl": "private, no-store"
+    },
+    {
+      "url": "https://kitaalef.com/worksheets/key-length",
+      "bytes": 98043,
+      "sha256": "963b4c374cfaf719c93e61637d07910f7ebff58bd32909a9b63731dfc859c51e",
+      "pages": 2,
+      "verifiedQrFooters": 2,
+      "reference": "https://docs.python.org/3/library/stdtypes.html",
+      "cacheControl": "private, no-store"
+    },
+    {
+      "url": "https://kitaalef.com/worksheets/fold-labels",
+      "bytes": 100721,
+      "sha256": "175b2a3286e102e7bfd77fda2f101f5cbe9f83299ebee5dc5c6c126093a4e62f",
+      "pages": 2,
+      "verifiedQrFooters": 2,
+      "reference": "https://docs.python.org/3/library/stdtypes.html",
+      "cacheControl": "private, no-store"
+    },
+    {
+      "url": "https://kitaalef.com/worksheets/route-ribbon",
+      "bytes": 99894,
+      "sha256": "c4e6d16f4d115a1cf5bd7637a5d729a39e7e58c677bea41b6ba43a4c9fbcfa8b",
+      "pages": 2,
+      "verifiedQrFooters": 2,
+      "reference": "https://docs.python.org/3/library/stdtypes.html",
+      "cacheControl": "private, no-store"
+    },
+    {
+      "url": "https://kitaalef.com/worksheets/short-caption",
+      "bytes": 100420,
+      "sha256": "8094e0e8540baf4119c00e81142741f02e50036df9a77dcdaa38396c46d960a0",
+      "pages": 2,
+      "verifiedQrFooters": 2,
+      "reference": "https://docs.python.org/3/library/stdtypes.html",
+      "cacheControl": "private, no-store"
+    },
+    {
+      "url": "https://kitaalef.com/worksheets/line-estimate",
+      "bytes": 100525,
+      "sha256": "91315213ad6904e331aa497bc9d6d82d70db4a9c99efcd15a6781de42593caa2",
+      "pages": 2,
+      "verifiedQrFooters": 2,
+      "reference": "https://docs.python.org/3/library/stdtypes.html",
+      "cacheControl": "private, no-store"
+    },
+    {
+      "url": "https://kitaalef.com/worksheets/shutter-stops",
+      "bytes": 98660,
+      "sha256": "612e1e5db48f8cdce6cce90aca6d01c9a8208f5da8f742be98e11b6b63aebe5f",
+      "pages": 2,
+      "verifiedQrFooters": 2,
+      "reference": "https://docs.python.org/3/library/functions.html#divmod",
+      "cacheControl": "private, no-store"
+    },
+    {
+      "url": "https://kitaalef.com/worksheets/reverse-dock",
+      "bytes": 99838,
+      "sha256": "7201f5778111619e39dbeccc8df658badd4a7cc2ec87efa253ca7eb1e4f48d2b",
+      "pages": 2,
+      "verifiedQrFooters": 2,
+      "reference": "https://docs.python.org/3/library/functions.html#divmod",
+      "cacheControl": "private, no-store"
+    },
+    {
+      "url": "https://kitaalef.com/worksheets/range-membership",
+      "bytes": 98771,
+      "sha256": "6a6bf791b5517b965b5c143be0594dfe470034fe1faff7f5e20845f9ce7e9ac8",
+      "pages": 2,
+      "verifiedQrFooters": 2,
+      "reference": "https://docs.python.org/3/library/functions.html#divmod",
+      "cacheControl": "private, no-store"
+    },
+    {
+      "url": "https://kitaalef.com/worksheets/block-address",
+      "bytes": 98823,
+      "sha256": "bafd17c8dbe886c88869486fe48c8002f41ca73cfd07df99dd7e8af9472acb4a",
+      "pages": 2,
+      "verifiedQrFooters": 2,
+      "reference": "https://docs.python.org/3/library/functions.html#divmod",
+      "cacheControl": "private, no-store"
+    },
+    {
+      "url": "https://kitaalef.com/worksheets/locker-bank",
+      "bytes": 98189,
+      "sha256": "48a3b3fdabd39faa4b0a61cff4108eeb811498bb52c60643fa33c4d3660b1f0e",
+      "pages": 2,
+      "verifiedQrFooters": 2,
+      "reference": "https://docs.python.org/3/library/functions.html#divmod",
+      "cacheControl": "private, no-store"
+    },
+    {
+      "url": "https://kitaalef.com/worksheets/restore-offset",
+      "bytes": 100343,
+      "sha256": "60d9f88feca61412067a724a4553698016363a44ea0a34464b43613b948a8873",
+      "pages": 2,
+      "verifiedQrFooters": 2,
+      "reference": "https://docs.python.org/3/library/functions.html#divmod",
+      "cacheControl": "private, no-store"
+    },
+    {
+      "url": "https://kitaalef.com/worksheets/dial-back",
+      "bytes": 97917,
+      "sha256": "92d2671b3ac6a99004dc63552996758ccd3d5ad195f9f6c9198bb0154626c89a",
+      "pages": 2,
+      "verifiedQrFooters": 2,
+      "reference": "https://docs.python.org/3/library/stdtypes.html",
+      "cacheControl": "private, no-store"
+    },
+    {
+      "url": "https://kitaalef.com/worksheets/forward-dial",
+      "bytes": 99483,
+      "sha256": "50f571eff99bb9d9688189f03ed48fc8109a86041f1b158fcf1e5ba26a4a6dbe",
+      "pages": 2,
+      "verifiedQrFooters": 2,
+      "reference": "https://docs.python.org/3/library/stdtypes.html",
+      "cacheControl": "private, no-store"
+    },
+    {
+      "url": "https://kitaalef.com/worksheets/dial-shortest",
+      "bytes": 100953,
+      "sha256": "0ce27971667d13e26eadfb1f26f2132390a1a5b204a7abbeea953976a2ad86f0",
+      "pages": 2,
+      "verifiedQrFooters": 2,
+      "reference": "https://docs.python.org/3/library/stdtypes.html",
+      "cacheControl": "private, no-store"
+    },
+    {
+      "url": "https://kitaalef.com/worksheets/crate-count",
+      "bytes": 99201,
+      "sha256": "80f7717d3e4ca844380ee8e5af22868a2d4f4aca04a03466cb15034a73e61b2e",
+      "pages": 2,
+      "verifiedQrFooters": 2,
+      "reference": "https://docs.python.org/3/library/math.html",
+      "cacheControl": "private, no-store"
+    },
+    {
+      "url": "https://kitaalef.com/worksheets/split-batches",
+      "bytes": 99665,
+      "sha256": "19fc3e99f819eeaa0f1b7d1a6f311a5aff3d028e5d347969294ccc6d3881c582",
+      "pages": 2,
+      "verifiedQrFooters": 2,
+      "reference": "https://docs.python.org/3/library/math.html",
+      "cacheControl": "private, no-store"
+    },
+    {
+      "url": "https://kitaalef.com/worksheets/empty-slots",
+      "bytes": 99252,
+      "sha256": "6591ffa4080aa1cbbb60af06c4fd9597a02ad9405bd9101693cd3e795f1a0729",
+      "pages": 2,
+      "verifiedQrFooters": 2,
+      "reference": "https://docs.python.org/3/library/math.html",
+      "cacheControl": "private, no-store"
+    },
+    {
+      "url": "https://kitaalef.com/worksheets/strict-vote",
+      "bytes": 97840,
+      "sha256": "77d18567d08413cec3513f3f9273e0e4d717f99e4c7e889586650a860daf1998",
+      "pages": 2,
+      "verifiedQrFooters": 2,
+      "reference": "https://openstax.org/books/elementary-algebra-2e/pages/2-4-use-a-general-strategy-to-solve-linear-equations",
+      "cacheControl": "private, no-store"
+    },
+    {
+      "url": "https://kitaalef.com/worksheets/quorum-third",
+      "bytes": 98094,
+      "sha256": "11b7bbe69e9cf8511fd72729ef9169bd731e02104a44c76e633274183148eeb7",
+      "pages": 2,
+      "verifiedQrFooters": 2,
+      "reference": "https://openstax.org/books/elementary-algebra-2e/pages/2-4-use-a-general-strategy-to-solve-linear-equations",
+      "cacheControl": "private, no-store"
+    },
+    {
+      "url": "https://kitaalef.com/worksheets/absent-budget",
+      "bytes": 99936,
+      "sha256": "e93679bbd3e7c664d06af429acaa742d6b053c4fc7c4f3b3be87b8f28d6629f6",
+      "pages": 2,
+      "verifiedQrFooters": 2,
+      "reference": "https://openstax.org/books/elementary-algebra-2e/pages/2-4-use-a-general-strategy-to-solve-linear-equations",
+      "cacheControl": "private, no-store"
+    },
+    {
+      "url": "https://kitaalef.com/worksheets/room-overlap",
+      "bytes": 99619,
+      "sha256": "ddc53c03e6ec79b93a5ca041200f55dcf7808bad97982172d89a477bba2a8708",
+      "pages": 2,
+      "verifiedQrFooters": 2,
+      "reference": "https://docs.python.org/3/library/datetime.html",
+      "cacheControl": "private, no-store"
+    },
+    {
+      "url": "https://kitaalef.com/worksheets/room-union",
+      "bytes": 98821,
+      "sha256": "20ff9c29c165381ea332f77674f28804e5837b8b07efbe84e8863f0d22ead9e4",
+      "pages": 2,
+      "verifiedQrFooters": 2,
+      "reference": "https://docs.python.org/3/library/datetime.html",
+      "cacheControl": "private, no-store"
+    },
+    {
+      "url": "https://kitaalef.com/worksheets/free-gap",
+      "bytes": 96323,
+      "sha256": "8128377a988d6d8ad0b5322700b8e79ce5413dc27ff15ae198e3c907e7c743f4",
+      "pages": 2,
+      "verifiedQrFooters": 2,
+      "reference": "https://docs.python.org/3/library/datetime.html",
+      "cacheControl": "private, no-store"
+    },
+    {
+      "url": "https://kitaalef.com/worksheets/inclusive-seats",
+      "bytes": 99931,
+      "sha256": "123119e26f762a4f80a89f586e156f21cc34360b28b6620fcd214ffcecccd910",
+      "pages": 2,
+      "verifiedQrFooters": 2,
+      "reference": "https://docs.python.org/3/library/functions.html#divmod",
+      "cacheControl": "private, no-store"
+    },
+    {
+      "url": "https://kitaalef.com/worksheets/inside-posts",
+      "bytes": 99440,
+      "sha256": "9afaac2ac88e5b3ba9b0e281820161f1ca84cff163220f3559af77eebf74a28c",
+      "pages": 2,
+      "verifiedQrFooters": 2,
+      "reference": "https://docs.python.org/3/library/functions.html#divmod",
+      "cacheControl": "private, no-store"
+    },
+    {
+      "url": "https://kitaalef.com/worksheets/even-seats",
+      "bytes": 98205,
+      "sha256": "d235234d84cbfc56a3b055cc896e6482f7c1f88aa6bfabc2fec2d542fa7e70c7",
+      "pages": 2,
+      "verifiedQrFooters": 2,
+      "reference": "https://docs.python.org/3/library/functions.html#divmod",
+      "cacheControl": "private, no-store"
+    },
+    {
+      "url": "https://kitaalef.com/worksheets/last-three",
+      "bytes": 98026,
+      "sha256": "30d743ad30cc07e5d7ac196ea375a6cae238f5cde3d20421fb34349fa8952eb3",
+      "pages": 2,
+      "verifiedQrFooters": 2,
+      "reference": "https://docs.python.org/3/library/statistics.html",
+      "cacheControl": "private, no-store"
+    },
+    {
+      "url": "https://kitaalef.com/worksheets/slide-delta",
+      "bytes": 100349,
+      "sha256": "4b79f5e7516122a1e2f621679e70ed4f405053b1d332cb07660ad4f7f4d694cb",
+      "pages": 2,
+      "verifiedQrFooters": 2,
+      "reference": "https://docs.python.org/3/library/statistics.html",
+      "cacheControl": "private, no-store"
+    },
+    {
+      "url": "https://kitaalef.com/worksheets/median-filter",
+      "bytes": 99952,
+      "sha256": "7e381d04a5e76ab7abfb4619d634057df4a789ecee42bf85755a512d662d425e",
+      "pages": 2,
+      "verifiedQrFooters": 2,
+      "reference": "https://docs.python.org/3/library/statistics.html",
+      "cacheControl": "private, no-store"
+    },
+    {
+      "url": "https://kitaalef.com/worksheets/switch-count",
+      "bytes": 100763,
+      "sha256": "f4510103fa8a613340f5161a38eb1ef33e104fd47c724520b2b244850d1d71a9",
+      "pages": 2,
+      "verifiedQrFooters": 2,
+      "reference": "https://docs.python.org/3/library/itertools.html#itertools.accumulate",
+      "cacheControl": "private, no-store"
+    },
+    {
+      "url": "https://kitaalef.com/worksheets/on-edges",
+      "bytes": 98085,
+      "sha256": "49fb5d3a376d06e325dc1fdcbff7cd021788b4c244ade901fd5c50500d4b93be",
+      "pages": 2,
+      "verifiedQrFooters": 2,
+      "reference": "https://docs.python.org/3/library/itertools.html#itertools.accumulate",
+      "cacheControl": "private, no-store"
+    },
+    {
+      "url": "https://kitaalef.com/worksheets/state-runs",
+      "bytes": 100290,
+      "sha256": "cf797dc51e26e1d434028252fdc833bbda8e39ab00c154ebbc2089596c0884a5",
+      "pages": 2,
+      "verifiedQrFooters": 2,
+      "reference": "https://docs.python.org/3/library/itertools.html#itertools.accumulate",
+      "cacheControl": "private, no-store"
+    },
+    {
+      "url": "https://kitaalef.com/worksheets/lowest-stock",
+      "bytes": 100603,
+      "sha256": "d1d67479d958e9cec5dbb9f90c6aeb1f11c9cbbc7a633b5719eb546ef6301883",
+      "pages": 2,
+      "verifiedQrFooters": 2,
+      "reference": "https://docs.python.org/3/library/itertools.html#itertools.accumulate",
+      "cacheControl": "private, no-store"
+    },
+    {
+      "url": "https://kitaalef.com/worksheets/seed-stock",
+      "bytes": 99742,
+      "sha256": "0681ad5149a9e1aa7625d5685d804ddea6cbbf6cd56258fff0576ebba711141d",
+      "pages": 2,
+      "verifiedQrFooters": 2,
+      "reference": "https://docs.python.org/3/library/itertools.html#itertools.accumulate",
+      "cacheControl": "private, no-store"
+    },
+    {
+      "url": "https://kitaalef.com/worksheets/limit-breaches",
+      "bytes": 101965,
+      "sha256": "51431719fc146d66d4016093e377c735901cd836265cd0434193ec0d34dc801f",
+      "pages": 2,
+      "verifiedQrFooters": 2,
+      "reference": "https://docs.python.org/3/library/itertools.html#itertools.accumulate",
+      "cacheControl": "private, no-store"
+    },
+    {
+      "url": "https://kitaalef.com/worksheets/curve-second",
+      "bytes": 99984,
+      "sha256": "96f340005c6400e8af06bcb23807db0617f3e5c1f2c2a045d53b9666f8b898a9",
+      "pages": 2,
+      "verifiedQrFooters": 2,
+      "reference": "https://openstax.org/books/algebra-and-trigonometry-2e/pages/5-1-quadratic-functions",
+      "cacheControl": "private, no-store"
+    },
+    {
+      "url": "https://kitaalef.com/worksheets/curve-next",
+      "bytes": 99110,
+      "sha256": "12162a46f3bdc13b5c6c0a6ce05ac5b699b7d918d5929bec4efb7837427924c2",
+      "pages": 2,
+      "verifiedQrFooters": 2,
+      "reference": "https://openstax.org/books/algebra-and-trigonometry-2e/pages/5-1-quadratic-functions",
+      "cacheControl": "private, no-store"
+    },
+    {
+      "url": "https://kitaalef.com/worksheets/curve-missing",
+      "bytes": 100714,
+      "sha256": "c76b6938f81bf8fcc7d77c1a0523f8c01fc883236204ff848dc1c794b427057e",
+      "pages": 2,
+      "verifiedQrFooters": 2,
+      "reference": "https://openstax.org/books/algebra-and-trigonometry-2e/pages/5-1-quadratic-functions",
+      "cacheControl": "private, no-store"
+    },
+    {
+      "url": "https://kitaalef.com/worksheets/kit-required",
+      "bytes": 100075,
+      "sha256": "bed2faabf3f4f7c7e7ecf4a70fbe5ba0f84612faf7b8918195cf636b5e324c7b",
+      "pages": 2,
+      "verifiedQrFooters": 2,
+      "reference": "https://docs.python.org/3/library/stdtypes.html",
+      "cacheControl": "private, no-store"
+    },
+    {
+      "url": "https://kitaalef.com/worksheets/kit-extension",
+      "bytes": 99897,
+      "sha256": "e2d6bb3e5cc5dfb45b1cc5c3e1335dce6528e9ea2d1c6845999adfa53413cdc2",
+      "pages": 2,
+      "verifiedQrFooters": 2,
+      "reference": "https://docs.python.org/3/library/stdtypes.html",
+      "cacheControl": "private, no-store"
+    },
+    {
+      "url": "https://kitaalef.com/worksheets/kit-coverage",
+      "bytes": 99078,
+      "sha256": "6d8c8d8707859e5099fa04f58e7bf3340a7bc0486248249cc181202fcb3d6418",
+      "pages": 2,
+      "verifiedQrFooters": 2,
+      "reference": "https://docs.python.org/3/library/stdtypes.html",
+      "cacheControl": "private, no-store"
+    },
+    {
+      "url": "https://kitaalef.com/worksheets/lamp-a",
+      "bytes": 97032,
+      "sha256": "0dc5ce2bcbdf3ad3714e614c5b020d1038937f67ee9d9ea729ab0a4917562535",
+      "pages": 2,
+      "verifiedQrFooters": 2,
+      "reference": "https://docs.python.org/3/library/stdtypes.html",
+      "cacheControl": "private, no-store"
+    },
+    {
+      "url": "https://kitaalef.com/worksheets/lamp-count",
+      "bytes": 97717,
+      "sha256": "777e5cce639daff834420b24ae9899018c8ae653a08ec0d947fb3ef24c1f2d4b",
+      "pages": 2,
+      "verifiedQrFooters": 2,
+      "reference": "https://docs.python.org/3/library/stdtypes.html",
+      "cacheControl": "private, no-store"
+    },
+    {
+      "url": "https://kitaalef.com/worksheets/lamp-service",
+      "bytes": 99917,
+      "sha256": "90edeb510a066902a06a6097a12f97c1fff02b19523abaad374ed016d59a7210",
+      "pages": 2,
+      "verifiedQrFooters": 2,
+      "reference": "https://docs.python.org/3/library/stdtypes.html",
+      "cacheControl": "private, no-store"
+    },
+    {
+      "url": "https://kitaalef.com/worksheets/mask-read",
+      "bytes": 97966,
+      "sha256": "ceb7bbe44d1d11bcba182abc6f3431eb6e04889c77151fef702b613e82da8e25",
+      "pages": 2,
+      "verifiedQrFooters": 2,
+      "reference": "https://docs.python.org/3/library/stdtypes.html",
+      "cacheControl": "private, no-store"
+    },
+    {
+      "url": "https://kitaalef.com/worksheets/mask-enable",
+      "bytes": 99527,
+      "sha256": "7e514062254173f86c40e744fa719f096607217bada62069080af51e4fb19181",
+      "pages": 2,
+      "verifiedQrFooters": 2,
+      "reference": "https://docs.python.org/3/library/stdtypes.html",
+      "cacheControl": "private, no-store"
+    },
+    {
+      "url": "https://kitaalef.com/worksheets/mask-toggle",
+      "bytes": 98595,
+      "sha256": "8b314a91e7ac66ea3d5c9cc67a6ef3aac3aa15e91d90d47c04b9bf88402bcf48",
+      "pages": 2,
+      "verifiedQrFooters": 2,
+      "reference": "https://docs.python.org/3/library/stdtypes.html",
+      "cacheControl": "private, no-store"
+    },
+    {
+      "url": "https://kitaalef.com/worksheets/nibble-id",
+      "bytes": 96909,
+      "sha256": "088a5172a6a03f215e9b33545101a7a5c81c3200da8fe148305de476fc330ee1",
+      "pages": 2,
+      "verifiedQrFooters": 2,
+      "reference": "https://docs.python.org/3/library/stdtypes.html",
+      "cacheControl": "private, no-store"
+    },
+    {
+      "url": "https://kitaalef.com/worksheets/mid-sensor",
+      "bytes": 97380,
+      "sha256": "b2326231a3a6b53d19db88df555f08dd5dcd4affce4a78ee49fdef7302e44389",
+      "pages": 2,
+      "verifiedQrFooters": 2,
+      "reference": "https://docs.python.org/3/library/stdtypes.html",
+      "cacheControl": "private, no-store"
+    },
+    {
+      "url": "https://kitaalef.com/worksheets/pack-colour",
+      "bytes": 101080,
+      "sha256": "ffaee51a67b45bac231d675d63ba295822a52b50491675d37e38a275d9a84227",
+      "pages": 2,
+      "verifiedQrFooters": 2,
+      "reference": "https://docs.python.org/3/library/stdtypes.html",
+      "cacheControl": "private, no-store"
+    },
+    {
+      "url": "https://kitaalef.com/worksheets/unsigned-width",
+      "bytes": 100096,
+      "sha256": "85aa107e501f9036089f0dfbee52366b0e7176c068ee2ed968aa4341f46a6c15",
+      "pages": 2,
+      "verifiedQrFooters": 2,
+      "reference": "https://docs.python.org/3/library/stdtypes.html",
+      "cacheControl": "private, no-store"
+    },
+    {
+      "url": "https://kitaalef.com/worksheets/state-width",
+      "bytes": 99049,
+      "sha256": "128d727f89719c08c790988fcab9ab708ef302aa010e556968f1176aa525fccf",
+      "pages": 2,
+      "verifiedQrFooters": 2,
+      "reference": "https://docs.python.org/3/library/stdtypes.html",
+      "cacheControl": "private, no-store"
+    },
+    {
+      "url": "https://kitaalef.com/worksheets/unused-codes",
+      "bytes": 100449,
+      "sha256": "b025206b460d5137a434c6dc3a75d3926abee3431aa694a62fd74c2663644ad9",
+      "pages": 2,
+      "verifiedQrFooters": 2,
+      "reference": "https://docs.python.org/3/library/stdtypes.html",
+      "cacheControl": "private, no-store"
+    },
+    {
+      "url": "https://kitaalef.com/worksheets/mix-signature",
+      "bytes": 102090,
+      "sha256": "c622605d621fc652c0f31825c1106b209739dc4ee1e81bcd1d1fcef5103a71d6",
+      "pages": 2,
+      "verifiedQrFooters": 2,
+      "reference": "https://docs.python.org/3/library/math.html",
+      "cacheControl": "private, no-store"
+    },
+    {
+      "url": "https://kitaalef.com/worksheets/mix-packets",
+      "bytes": 99647,
+      "sha256": "5aaf20714910920d70e21d0d038293574a25c18300b52197f6813e461ed5d7d7",
+      "pages": 2,
+      "verifiedQrFooters": 2,
+      "reference": "https://docs.python.org/3/library/math.html",
+      "cacheControl": "private, no-store"
+    },
+    {
+      "url": "https://kitaalef.com/worksheets/recipe-fit",
+      "bytes": 98572,
+      "sha256": "1dd09be37d5aeb132142709a3aa1dd0ed36fd05d9ad696edabbc7afe1f242797",
+      "pages": 2,
+      "verifiedQrFooters": 2,
+      "reference": "https://docs.python.org/3/library/math.html",
+      "cacheControl": "private, no-store"
+    },
+    {
+      "url": "https://kitaalef.com/worksheets/tile-candidate",
+      "bytes": 99598,
+      "sha256": "e17c5c2bfa5ef339245c23eb26d3b623d8d668586e1257511e288ddab488879e",
+      "pages": 2,
+      "verifiedQrFooters": 2,
+      "reference": "https://docs.python.org/3/library/math.html",
+      "cacheControl": "private, no-store"
+    },
+    {
+      "url": "https://kitaalef.com/worksheets/tile-options",
+      "bytes": 101936,
+      "sha256": "27141d1364948e6ff366454cffaf33da1b9a2077b99457408de81a39dcb0b306",
+      "pages": 2,
+      "verifiedQrFooters": 2,
+      "reference": "https://docs.python.org/3/library/math.html",
+      "cacheControl": "private, no-store"
+    },
+    {
+      "url": "https://kitaalef.com/worksheets/tile-delivery",
+      "bytes": 102105,
+      "sha256": "c6bd99dfa34910307b73bbe49411c2b38467920878ed26aede6bae30e769b75c",
+      "pages": 2,
+      "verifiedQrFooters": 2,
+      "reference": "https://docs.python.org/3/library/math.html",
+      "cacheControl": "private, no-store"
+    },
+    {
+      "url": "https://kitaalef.com/worksheets/wheel-return",
+      "bytes": 100075,
+      "sha256": "774af7c9cfdebf4e5700260cc54e28dc153d7e3738e26e022b54b63b57ae6edb",
+      "pages": 2,
+      "verifiedQrFooters": 2,
+      "reference": "https://docs.python.org/3/library/math.html",
+      "cacheControl": "private, no-store"
+    },
+    {
+      "url": "https://kitaalef.com/worksheets/wheel-reach",
+      "bytes": 101726,
+      "sha256": "5d7396147061eceb85331100d8c7682fda90140b410be0d02854cbd16d7447a9",
+      "pages": 2,
+      "verifiedQrFooters": 2,
+      "reference": "https://docs.python.org/3/library/math.html",
+      "cacheControl": "private, no-store"
+    },
+    {
+      "url": "https://kitaalef.com/worksheets/wheel-laps",
+      "bytes": 98705,
+      "sha256": "f42c59aefa3699a33f1b4c949ab151ed2bbf291f2f2534bdc9f8f241d3884670",
+      "pages": 2,
+      "verifiedQrFooters": 2,
+      "reference": "https://docs.python.org/3/library/math.html",
+      "cacheControl": "private, no-store"
+    },
+    {
+      "url": "https://kitaalef.com/worksheets/square-stock",
+      "bytes": 99592,
+      "sha256": "86053e946910e9ab51edd8d19179b25422f73fc9c2b82bf06477d694570dc02a",
+      "pages": 2,
+      "verifiedQrFooters": 2,
+      "reference": "https://docs.python.org/3/library/math.html",
+      "cacheControl": "private, no-store"
+    },
+    {
+      "url": "https://kitaalef.com/worksheets/square-inspect",
+      "bytes": 101142,
+      "sha256": "966a7dfb51023aa7935b386d2dfc1a4219938870ebf7267455c56028a36033a1",
+      "pages": 2,
+      "verifiedQrFooters": 2,
+      "reference": "https://docs.python.org/3/library/math.html",
+      "cacheControl": "private, no-store"
+    },
+    {
+      "url": "https://kitaalef.com/worksheets/square-upgrade",
+      "bytes": 101652,
+      "sha256": "f5477061651345aef333a7174a91fb7317b48d5bd1f31a3f82e97426a3f228ce",
+      "pages": 2,
+      "verifiedQrFooters": 2,
+      "reference": "https://docs.python.org/3/library/math.html",
+      "cacheControl": "private, no-store"
+    },
+    {
+      "url": "https://kitaalef.com/worksheets/balance-location",
+      "bytes": 99006,
+      "sha256": "d01edad34051c8b34b0ba418a59ca0ccd5e517199e43708607cf6d140c9e74f1",
+      "pages": 2,
+      "verifiedQrFooters": 2,
+      "reference": "https://openstax.org/books/prealgebra-2e/pages/5-6-ratios-and-rate",
+      "cacheControl": "private, no-store"
+    },
+    {
+      "url": "https://kitaalef.com/worksheets/balance-add",
+      "bytes": 99727,
+      "sha256": "c52f1bdfe318005bf3051a5dd2b26de4b6425ae59b8f6d012643438d92c6b0f1",
+      "pages": 2,
+      "verifiedQrFooters": 2,
+      "reference": "https://openstax.org/books/prealgebra-2e/pages/5-6-ratios-and-rate",
+      "cacheControl": "private, no-store"
+    },
+    {
+      "url": "https://kitaalef.com/worksheets/balance-inverse",
+      "bytes": 99156,
+      "sha256": "f6a555f1e38a4a762494896e245341da4821e1538d2b51bf4d998a8e72282233",
+      "pages": 2,
+      "verifiedQrFooters": 2,
+      "reference": "https://openstax.org/books/prealgebra-2e/pages/5-6-ratios-and-rate",
+      "cacheControl": "private, no-store"
+    },
+    {
+      "url": "https://kitaalef.com/worksheets/branch-current",
+      "bytes": 99304,
+      "sha256": "602c762eb850c946403cd082fae6e2780ed386754fdaf8cfe723940810d39027",
+      "pages": 2,
+      "verifiedQrFooters": 2,
+      "reference": "https://openstax.org/books/physics/pages/19-1-ohms-law",
+      "cacheControl": "private, no-store"
+    },
+    {
+      "url": "https://kitaalef.com/worksheets/parallel-pair",
+      "bytes": 100488,
+      "sha256": "7ccd2ffe7f8749adbd4b55062f0606aaa8d999495608b487ea56c876107fa367",
+      "pages": 2,
+      "verifiedQrFooters": 2,
+      "reference": "https://openstax.org/books/physics/pages/19-1-ohms-law",
+      "cacheControl": "private, no-store"
+    },
+    {
+      "url": "https://kitaalef.com/worksheets/lost-branch",
+      "bytes": 99089,
+      "sha256": "ac7dd8e449f479d920285869093802d0c9509d352101566fb4321c286a62802c",
+      "pages": 2,
+      "verifiedQrFooters": 2,
+      "reference": "https://openstax.org/books/physics/pages/19-1-ohms-law",
+      "cacheControl": "private, no-store"
+    },
+    {
+      "url": "https://kitaalef.com/worksheets/divider-low",
+      "bytes": 99218,
+      "sha256": "572980333959095a0af225520a7a82dfb9b465dd54d601aefe98af507a52e7ca",
+      "pages": 2,
+      "verifiedQrFooters": 2,
+      "reference": "https://openstax.org/books/physics/pages/19-1-ohms-law",
+      "cacheControl": "private, no-store"
+    },
+    {
+      "url": "https://kitaalef.com/worksheets/divider-target",
+      "bytes": 99054,
+      "sha256": "cdeab34f859f3f22a238990656b0191071a0ca5e5d615952192da74651de08ab",
+      "pages": 2,
+      "verifiedQrFooters": 2,
+      "reference": "https://openstax.org/books/physics/pages/19-1-ohms-law",
+      "cacheControl": "private, no-store"
+    },
+    {
+      "url": "https://kitaalef.com/worksheets/divider-scale",
+      "bytes": 99195,
+      "sha256": "290eca12452bc35fd5342d930208eec15433f32edc1fb8d73eb84b140ac13c88",
+      "pages": 2,
+      "verifiedQrFooters": 2,
+      "reference": "https://openstax.org/books/physics/pages/19-1-ohms-law",
+      "cacheControl": "private, no-store"
+    },
+    {
+      "url": "https://kitaalef.com/worksheets/duty-energy",
+      "bytes": 100769,
+      "sha256": "30ce9de8c16875d7e25046dd93e61da7e674e05404931ff7b3e1e3d765020ccc",
+      "pages": 2,
+      "verifiedQrFooters": 2,
+      "reference": "https://openstax.org/books/physics/pages/9-1-work-power-and-the-work-energy-theorem",
+      "cacheControl": "private, no-store"
+    },
+    {
+      "url": "https://kitaalef.com/worksheets/energy-duration",
+      "bytes": 99785,
+      "sha256": "d7e317321492ba0f3e61f5ad44bca5fc7f4556b2ea9ac5c6355b163abc612fb7",
+      "pages": 2,
+      "verifiedQrFooters": 2,
+      "reference": "https://openstax.org/books/physics/pages/9-1-work-power-and-the-work-energy-theorem",
+      "cacheControl": "private, no-store"
+    },
+    {
+      "url": "https://kitaalef.com/worksheets/meter-mean",
+      "bytes": 98745,
+      "sha256": "12d2abd251e418ac444e6e9117861ed01638f4c561a28092f323615ab66561f7",
+      "pages": 2,
+      "verifiedQrFooters": 2,
+      "reference": "https://openstax.org/books/physics/pages/9-1-work-power-and-the-work-energy-theorem",
+      "cacheControl": "private, no-store"
+    },
+    {
+      "url": "https://kitaalef.com/worksheets/parallel-work",
+      "bytes": 98855,
+      "sha256": "0547b6a836bf252d7e9173e0cde2bc4895c810008c7502586dd5146d4b09d242",
+      "pages": 2,
+      "verifiedQrFooters": 2,
+      "reference": "https://openstax.org/books/physics/pages/9-1-work-power-and-the-work-energy-theorem",
+      "cacheControl": "private, no-store"
+    },
+    {
+      "url": "https://kitaalef.com/worksheets/net-work",
+      "bytes": 97904,
+      "sha256": "24c7fec6e5970e39b68f7d2b673592a0b2831dcab6ca73ba92b62f9f91864518",
+      "pages": 2,
+      "verifiedQrFooters": 2,
+      "reference": "https://openstax.org/books/physics/pages/9-1-work-power-and-the-work-energy-theorem",
+      "cacheControl": "private, no-store"
+    },
+    {
+      "url": "https://kitaalef.com/worksheets/work-recover",
+      "bytes": 100692,
+      "sha256": "36177f8f601eaa462dd46d0ef752d8773d05bc0c30f66785a4e1311d32267010",
+      "pages": 2,
+      "verifiedQrFooters": 2,
+      "reference": "https://openstax.org/books/physics/pages/9-1-work-power-and-the-work-energy-theorem",
+      "cacheControl": "private, no-store"
+    },
+    {
+      "url": "https://kitaalef.com/worksheets/crest-map",
+      "bytes": 98637,
+      "sha256": "f20b516210e77239dfc754d426e8e3b3ae08e15a04d2c2e2935b89b6da3d42b4",
+      "pages": 2,
+      "verifiedQrFooters": 2,
+      "reference": "https://openstax.org/books/physics/pages/13-2-wave-properties-speed-amplitude-frequency-and-period",
+      "cacheControl": "private, no-store"
+    },
+    {
+      "url": "https://kitaalef.com/worksheets/wave-speed",
+      "bytes": 98300,
+      "sha256": "6f2846d73e60e5ea266a88848104d8e0fd95b7972cf941299b37f07fb96c6d72",
+      "pages": 2,
+      "verifiedQrFooters": 2,
+      "reference": "https://openstax.org/books/physics/pages/13-2-wave-properties-speed-amplitude-frequency-and-period",
+      "cacheControl": "private, no-store"
+    },
+    {
+      "url": "https://kitaalef.com/worksheets/crest-arrival",
+      "bytes": 99949,
+      "sha256": "df9656eea716976a56a7daf8564e37890a857d741b8d21fb07eaad1cf21308d7",
+      "pages": 2,
+      "verifiedQrFooters": 2,
+      "reference": "https://openstax.org/books/physics/pages/13-2-wave-properties-speed-amplitude-frequency-and-period",
+      "cacheControl": "private, no-store"
+    },
+    {
+      "url": "https://kitaalef.com/worksheets/cycle-period",
+      "bytes": 100380,
+      "sha256": "2b910c512d8397fbf4aa8a7ab8a3459ae81bedda3324af06d5fd6be687f5e7b1",
+      "pages": 2,
+      "verifiedQrFooters": 2,
+      "reference": "https://openstax.org/books/physics/pages/13-2-wave-properties-speed-amplitude-frequency-and-period",
+      "cacheControl": "private, no-store"
+    },
+    {
+      "url": "https://kitaalef.com/worksheets/frequency-ms",
+      "bytes": 99907,
+      "sha256": "6d7386e4847929dcb57bc45c9938d13cf152138d1fec68a2ef82ee42cee16f26",
+      "pages": 2,
+      "verifiedQrFooters": 2,
+      "reference": "https://openstax.org/books/physics/pages/13-2-wave-properties-speed-amplitude-frequency-and-period",
+      "cacheControl": "private, no-store"
+    },
+    {
+      "url": "https://kitaalef.com/worksheets/full-periods",
+      "bytes": 100606,
+      "sha256": "5c6e9dbe6cd755e60b54c467923fc831dab75417f8c1724603d2b5ad7192ba70",
+      "pages": 2,
+      "verifiedQrFooters": 2,
+      "reference": "https://openstax.org/books/physics/pages/13-2-wave-properties-speed-amplitude-frequency-and-period",
+      "cacheControl": "private, no-store"
+    },
+    {
+      "url": "https://kitaalef.com/worksheets/round-trip-rate",
+      "bytes": 100698,
+      "sha256": "b90d5a7733831981b40f42c9136355bebb1f1cc834422ef58f0236d3cd9f1f9f",
+      "pages": 2,
+      "verifiedQrFooters": 2,
+      "reference": "https://openstax.org/books/physics/pages/2-2-speed-and-velocity",
+      "cacheControl": "private, no-store"
+    },
+    {
+      "url": "https://kitaalef.com/worksheets/time-share",
+      "bytes": 98143,
+      "sha256": "d27585ed68bf2169e060144dffdc036d504654072da7d9a3f137d53427818a57",
+      "pages": 2,
+      "verifiedQrFooters": 2,
+      "reference": "https://openstax.org/books/physics/pages/2-2-speed-and-velocity",
+      "cacheControl": "private, no-store"
+    },
+    {
+      "url": "https://kitaalef.com/worksheets/return-target",
+      "bytes": 98706,
+      "sha256": "e5f8f89ee9de846c2c97fc2c2d3a4f135749442b8b798096d2d565713f482218",
+      "pages": 2,
+      "verifiedQrFooters": 2,
+      "reference": "https://openstax.org/books/physics/pages/2-2-speed-and-velocity",
+      "cacheControl": "private, no-store"
+    },
+    {
+      "url": "https://kitaalef.com/worksheets/blend-equal",
+      "bytes": 99331,
+      "sha256": "51503a868010658dc6f20f18382acb4ec5e36003ec80fd630ccdc114be1e8b7c",
+      "pages": 2,
+      "verifiedQrFooters": 2,
+      "reference": "https://openstax.org/books/prealgebra-2e/pages/5-6-ratios-and-rate",
+      "cacheControl": "private, no-store"
+    },
+    {
+      "url": "https://kitaalef.com/worksheets/blend-pair",
+      "bytes": 98106,
+      "sha256": "09a0caeb6cec587f514a7771581cf5b512292dd43c42a0bfb3c7b824fe807c40",
+      "pages": 2,
+      "verifiedQrFooters": 2,
+      "reference": "https://openstax.org/books/prealgebra-2e/pages/5-6-ratios-and-rate",
+      "cacheControl": "private, no-store"
+    },
+    {
+      "url": "https://kitaalef.com/worksheets/blend-withdraw",
+      "bytes": 98658,
+      "sha256": "3c7285622c97643519148188f5610cad620d24fbf3acc6892386e1a2fea318a0",
+      "pages": 2,
+      "verifiedQrFooters": 2,
+      "reference": "https://openstax.org/books/prealgebra-2e/pages/5-6-ratios-and-rate",
+      "cacheControl": "private, no-store"
+    },
+    {
+      "url": "https://kitaalef.com/worksheets/two-yields",
+      "bytes": 96985,
+      "sha256": "39bb6bdc888ee34c046482effd29ec5dbedbde47e94ce82c857726bd700b5db8",
+      "pages": 2,
+      "verifiedQrFooters": 2,
+      "reference": "https://openstax.org/books/prealgebra-2e/pages/6-2-solve-general-applications-of-percent",
+      "cacheControl": "private, no-store"
+    },
+    {
+      "url": "https://kitaalef.com/worksheets/yield-reverse",
+      "bytes": 99401,
+      "sha256": "9d436eff8ff45eac13a0334550e3fb730226df1fd23883340d21bade710ce06b",
+      "pages": 2,
+      "verifiedQrFooters": 2,
+      "reference": "https://openstax.org/books/prealgebra-2e/pages/6-2-solve-general-applications-of-percent",
+      "cacheControl": "private, no-store"
+    },
+    {
+      "url": "https://kitaalef.com/worksheets/reject-stage",
+      "bytes": 99537,
+      "sha256": "c3fa95a4fc22ccbd3faf07e10e06e790eadb9bc64638772edab36f8245145a75",
+      "pages": 2,
+      "verifiedQrFooters": 2,
+      "reference": "https://openstax.org/books/prealgebra-2e/pages/6-2-solve-general-applications-of-percent",
+      "cacheControl": "private, no-store"
+    },
+    {
+      "url": "https://kitaalef.com/worksheets/missing-member",
+      "bytes": 101428,
+      "sha256": "7b67dc61119e4235bce99ef183d50ebe43520e821ef5dec1d53a7f013d1cb14f",
+      "pages": 2,
+      "verifiedQrFooters": 2,
+      "reference": "https://docs.python.org/3/library/statistics.html",
+      "cacheControl": "private, no-store"
+    },
+    {
+      "url": "https://kitaalef.com/worksheets/remove-cohort",
+      "bytes": 99792,
+      "sha256": "02660a50a653066c6ac61298bf47d7019981754fc67885a96257d07b3e8a4dc0",
+      "pages": 2,
+      "verifiedQrFooters": 2,
+      "reference": "https://docs.python.org/3/library/statistics.html",
+      "cacheControl": "private, no-store"
+    },
+    {
+      "url": "https://kitaalef.com/worksheets/target-last",
+      "bytes": 99656,
+      "sha256": "7ae8c7ed9ce453874cc6d1d266f728b830f461fec0c486a443e8e3d57947b51b",
+      "pages": 2,
+      "verifiedQrFooters": 2,
+      "reference": "https://docs.python.org/3/library/statistics.html",
+      "cacheControl": "private, no-store"
+    },
+    {
+      "url": "https://kitaalef.com/worksheets/ticket-weight",
+      "bytes": 100652,
+      "sha256": "874a23d2086d66fb1654f1b577d6ffafb40d92e2c1aad532fab51f949bfafb03",
+      "pages": 2,
+      "verifiedQrFooters": 2,
+      "reference": "https://openstax.org/books/introductory-statistics-2e/pages/3-1-terminology",
+      "cacheControl": "private, no-store"
+    },
+    {
+      "url": "https://kitaalef.com/worksheets/weight-bonus",
+      "bytes": 99495,
+      "sha256": "9562a658d7e0cbcfc205d00bc1a42a2853953036224fcb5cfd1691e4231e8e15",
+      "pages": 2,
+      "verifiedQrFooters": 2,
+      "reference": "https://openstax.org/books/introductory-statistics-2e/pages/3-1-terminology",
+      "cacheControl": "private, no-store"
+    },
+    {
+      "url": "https://kitaalef.com/worksheets/prize-mean",
+      "bytes": 97521,
+      "sha256": "2599a5b92b8f0d0576aeb9d6ff7cb135aef584ac712cf46310035579531797e6",
+      "pages": 2,
+      "verifiedQrFooters": 2,
+      "reference": "https://openstax.org/books/introductory-statistics-2e/pages/3-1-terminology",
+      "cacheControl": "private, no-store"
+    },
+    {
+      "url": "https://kitaalef.com/worksheets/dice-total",
+      "bytes": 98509,
+      "sha256": "8749f5c429b22bea69f615468b1fdf2235a13b601e963605e6cf44eb4fcb9f31",
+      "pages": 2,
+      "verifiedQrFooters": 2,
+      "reference": "https://openstax.org/books/introductory-statistics-2e/pages/3-1-terminology",
+      "cacheControl": "private, no-store"
+    },
+    {
+      "url": "https://kitaalef.com/worksheets/dice-distance",
+      "bytes": 100892,
+      "sha256": "e8b01b51cc1b2aa41da4779366f64af7f786e0a9b76304e9d1118cf520bdc7bf",
+      "pages": 2,
+      "verifiedQrFooters": 2,
+      "reference": "https://openstax.org/books/introductory-statistics-2e/pages/3-1-terminology",
+      "cacheControl": "private, no-store"
+    },
+    {
+      "url": "https://kitaalef.com/worksheets/dice-max",
+      "bytes": 98190,
+      "sha256": "66871930cf996c2520680829bffb72fe6751e969e0bf5d4454079eccf89dfaec",
+      "pages": 2,
+      "verifiedQrFooters": 2,
+      "reference": "https://openstax.org/books/introductory-statistics-2e/pages/3-1-terminology",
+      "cacheControl": "private, no-store"
+    },
+    {
+      "url": "https://kitaalef.com/worksheets/two-offices",
+      "bytes": 98899,
+      "sha256": "b3f527c7999b2566b4077ca703b17d8e365cf33dfeecc97f3732287ab3ddaca7",
+      "pages": 2,
+      "verifiedQrFooters": 2,
+      "reference": "https://docs.python.org/3/library/itertools.html",
+      "cacheControl": "private, no-store"
+    },
+    {
+      "url": "https://kitaalef.com/worksheets/pair-committee",
+      "bytes": 99399,
+      "sha256": "9bc5bbfadb3044b7b63bcf5e622a9a4ecddaf2bbb01ba62550918788492d1df8",
+      "pages": 2,
+      "verifiedQrFooters": 2,
+      "reference": "https://docs.python.org/3/library/itertools.html",
+      "cacheControl": "private, no-store"
+    },
+    {
+      "url": "https://kitaalef.com/worksheets/fixed-chair",
+      "bytes": 99989,
+      "sha256": "124799c11334e655dc25cf9917c08f7fb293ace23613b76c950d26ec8f781870",
+      "pages": 2,
+      "verifiedQrFooters": 2,
+      "reference": "https://docs.python.org/3/library/itertools.html",
+      "cacheControl": "private, no-store"
+    },
+    {
+      "url": "https://kitaalef.com/worksheets/identical-pair",
+      "bytes": 100170,
+      "sha256": "16f5ba8bfebab5f60f2337ddb08c1b46111541efcc1bf108a8905b96afc62e1c",
+      "pages": 2,
+      "verifiedQrFooters": 2,
+      "reference": "https://docs.python.org/3/library/itertools.html",
+      "cacheControl": "private, no-store"
+    },
+    {
+      "url": "https://kitaalef.com/worksheets/two-colours-row",
+      "bytes": 100507,
+      "sha256": "5fb77c04122b0f7791f73d863c8393fb7316febddd08d46dbaae717e948a5b3c",
+      "pages": 2,
+      "verifiedQrFooters": 2,
+      "reference": "https://docs.python.org/3/library/itertools.html",
+      "cacheControl": "private, no-store"
+    },
+    {
+      "url": "https://kitaalef.com/worksheets/anagram-stock",
+      "bytes": 105249,
+      "sha256": "5e77a5b9d7678f861a975d2b66fdc843577e4259f9716311afb3416576b1fe3d",
+      "pages": 2,
+      "verifiedQrFooters": 2,
+      "reference": "https://docs.python.org/3/library/itertools.html",
+      "cacheControl": "private, no-store"
+    },
+    {
+      "url": "https://kitaalef.com/worksheets/force-pair",
+      "bytes": 96375,
+      "sha256": "50a87d90796ee25d7166b519763d2af2894d65d02ba0dfd0f584ba40f7197e99",
+      "pages": 2,
+      "verifiedQrFooters": 2,
+      "reference": "https://docs.python.org/3/library/functions.html#divmod",
+      "cacheControl": "private, no-store"
+    },
+    {
+      "url": "https://kitaalef.com/worksheets/force-triple",
+      "bytes": 98892,
+      "sha256": "b0573addba98903986035563f3b014506e63e74fa590c6466596025f07affbaf",
+      "pages": 2,
+      "verifiedQrFooters": 2,
+      "reference": "https://docs.python.org/3/library/functions.html#divmod",
+      "cacheControl": "private, no-store"
+    },
+    {
+      "url": "https://kitaalef.com/worksheets/largest-stack",
+      "bytes": 100149,
+      "sha256": "076b835836a682f36b79bbc336fbcc4f9bcf31f594a3322367351cab5394a8e3",
+      "pages": 2,
+      "verifiedQrFooters": 2,
+      "reference": "https://docs.python.org/3/library/functions.html#divmod",
+      "cacheControl": "private, no-store"
+    },
+    {
+      "url": "https://kitaalef.com/worksheets/band-middle",
+      "bytes": 100025,
+      "sha256": "eb4a9a11427479e83b626f46230967b235d855aafe50826195f53986b6d0e3de",
+      "pages": 2,
+      "verifiedQrFooters": 2,
+      "reference": "https://docs.python.org/3/library/statistics.html",
+      "cacheControl": "private, no-store"
+    },
+    {
+      "url": "https://kitaalef.com/worksheets/band-audit",
+      "bytes": 99397,
+      "sha256": "535b2973485fbfcd9f0ecbb8c63ae9933258f82dce182185e2ef88141863d3c8",
+      "pages": 2,
+      "verifiedQrFooters": 2,
+      "reference": "https://docs.python.org/3/library/statistics.html",
+      "cacheControl": "private, no-store"
+    },
+    {
+      "url": "https://kitaalef.com/worksheets/band-rank",
+      "bytes": 99149,
+      "sha256": "e662329328402f0d3e186cb6253ab8f8a4ac97823cc4429e42f43e7c5f83a61a",
+      "pages": 2,
+      "verifiedQrFooters": 2,
+      "reference": "https://docs.python.org/3/library/statistics.html",
+      "cacheControl": "private, no-store"
+    },
+    {
+      "url": "https://kitaalef.com/worksheets/bin-index",
+      "bytes": 95800,
+      "sha256": "912b921f5e36bb0f4660ffa3027f54dd887adbec0572298b897b4e1805b37b3d",
+      "pages": 2,
+      "verifiedQrFooters": 2,
+      "reference": "https://docs.python.org/3/library/statistics.html",
+      "cacheControl": "private, no-store"
+    },
+    {
+      "url": "https://kitaalef.com/worksheets/bin-count",
+      "bytes": 98439,
+      "sha256": "cc17298b9f849d73f2dabd6ab353451bcf737d1dea03dc939ad563a4eb9112f6",
+      "pages": 2,
+      "verifiedQrFooters": 2,
+      "reference": "https://docs.python.org/3/library/statistics.html",
+      "cacheControl": "private, no-store"
+    },
+    {
+      "url": "https://kitaalef.com/worksheets/bin-last",
+      "bytes": 96196,
+      "sha256": "3f9f1302979f66dd6c68f42702506284065c480c40256f922f72a2ee149b190f",
+      "pages": 2,
+      "verifiedQrFooters": 2,
+      "reference": "https://docs.python.org/3/library/statistics.html",
+      "cacheControl": "private, no-store"
+    },
+    {
+      "url": "https://kitaalef.com/worksheets/slider-position",
+      "bytes": 100739,
+      "sha256": "ec09521cbe91876a0b99df98511097ae7dd4a2c3efabb167aeabdcb20d215260",
+      "pages": 2,
+      "verifiedQrFooters": 2,
+      "reference": "https://docs.python.org/3/library/statistics.html",
+      "cacheControl": "private, no-store"
+    },
+    {
+      "url": "https://kitaalef.com/worksheets/restore-slider",
+      "bytes": 100442,
+      "sha256": "c9f05fe88e85f21bb91d89373df6a3eee3fb52bbc38d781f186a173bee4fbdf8",
+      "pages": 2,
+      "verifiedQrFooters": 2,
+      "reference": "https://docs.python.org/3/library/statistics.html",
+      "cacheControl": "private, no-store"
+    },
+    {
+      "url": "https://kitaalef.com/worksheets/clip-signal",
+      "bytes": 100937,
+      "sha256": "f600933eb4c65d4b0aadb9cb89d2b0dfdd960ec0a00a56ee713ae10e0ae795b2",
+      "pages": 2,
+      "verifiedQrFooters": 2,
+      "reference": "https://docs.python.org/3/library/statistics.html",
+      "cacheControl": "private, no-store"
+    },
+    {
+      "url": "https://kitaalef.com/worksheets/rank-location",
+      "bytes": 99276,
+      "sha256": "265e1343d99ca8208de7bbcd3db1531946aed11d799cbbe19212a8166e4698f9",
+      "pages": 2,
+      "verifiedQrFooters": 2,
+      "reference": "https://docs.python.org/3/library/statistics.html",
+      "cacheControl": "private, no-store"
+    },
+    {
+      "url": "https://kitaalef.com/worksheets/quartile-card",
+      "bytes": 101709,
+      "sha256": "4a2c081e3ef2aaf743f54ec7f32280cab3fa0c8cdf082d3289939d71b3da7f56",
+      "pages": 2,
+      "verifiedQrFooters": 2,
+      "reference": "https://docs.python.org/3/library/statistics.html",
+      "cacheControl": "private, no-store"
+    },
+    {
+      "url": "https://kitaalef.com/worksheets/rank-ties",
+      "bytes": 100274,
+      "sha256": "b6d4cf8a0f104d9f0688ff2352a15883fada86ffe9cbdd4f7f9e4145b5c1b5cd",
+      "pages": 2,
+      "verifiedQrFooters": 2,
+      "reference": "https://docs.python.org/3/library/statistics.html",
+      "cacheControl": "private, no-store"
+    },
+    {
+      "url": "https://kitaalef.com/worksheets/grid-meter",
+      "bytes": 97881,
+      "sha256": "908347d87fffce1e7b1d76d35efa67ac88445ed256f3f7059bef1b29dca21468",
+      "pages": 2,
+      "verifiedQrFooters": 2,
+      "reference": "https://openstax.org/books/prealgebra-2e/pages/5-6-ratios-and-rate",
+      "cacheControl": "private, no-store"
+    },
+    {
+      "url": "https://kitaalef.com/worksheets/grid-radius",
+      "bytes": 100040,
+      "sha256": "bd44c320cc39a582d00822c842394fa34d674242748deee6a97a9f8e7ca21b3d",
+      "pages": 2,
+      "verifiedQrFooters": 2,
+      "reference": "https://openstax.org/books/prealgebra-2e/pages/5-6-ratios-and-rate",
+      "cacheControl": "private, no-store"
+    },
+    {
+      "url": "https://kitaalef.com/worksheets/exact-steps",
+      "bytes": 99910,
+      "sha256": "c943adad33630443c6e5f6bf2bba4a59ac21a37174b25bcc1b23066a1216ebcd",
+      "pages": 2,
+      "verifiedQrFooters": 2,
+      "reference": "https://openstax.org/books/prealgebra-2e/pages/5-6-ratios-and-rate",
+      "cacheControl": "private, no-store"
+    },
+    {
+      "url": "https://kitaalef.com/worksheets/king-distance",
+      "bytes": 99900,
+      "sha256": "bf55cb1c1b804e0af5d63bb2034b8f5bb0b3053afb4977d8519046613581665d",
+      "pages": 2,
+      "verifiedQrFooters": 2,
+      "reference": "https://openstax.org/books/prealgebra-2e/pages/5-6-ratios-and-rate",
+      "cacheControl": "private, no-store"
+    },
+    {
+      "url": "https://kitaalef.com/worksheets/diagonal-budget",
+      "bytes": 100675,
+      "sha256": "8272103e036f200f9b16a25ec4b3b884ea29601e32bb326e29b60b4f33daeaf9",
+      "pages": 2,
+      "verifiedQrFooters": 2,
+      "reference": "https://openstax.org/books/prealgebra-2e/pages/5-6-ratios-and-rate",
+      "cacheControl": "private, no-store"
+    },
+    {
+      "url": "https://kitaalef.com/worksheets/square-reach",
+      "bytes": 99867,
+      "sha256": "7b86899eaf4261f6416d9721268f062257d48b206d836331f2435206274defad",
+      "pages": 2,
+      "verifiedQrFooters": 2,
+      "reference": "https://openstax.org/books/prealgebra-2e/pages/5-6-ratios-and-rate",
+      "cacheControl": "private, no-store"
+    },
+    {
+      "url": "https://kitaalef.com/worksheets/crop-width",
+      "bytes": 98191,
+      "sha256": "dbddc0a8fa28be282e54e4f44fa8c4ed8f0dc4ff55460b9e87e31a6c1157c34f",
+      "pages": 2,
+      "verifiedQrFooters": 2,
+      "reference": "https://openstax.org/books/prealgebra-2e/pages/9-7-solve-a-formula-for-a-specific-variable",
+      "cacheControl": "private, no-store"
+    },
+    {
+      "url": "https://kitaalef.com/worksheets/crop-area",
+      "bytes": 98342,
+      "sha256": "da041b8e49ebbef68ab93e552b284c1ff7f9508ea21ddd8c920d8f0250dcf46b",
+      "pages": 2,
+      "verifiedQrFooters": 2,
+      "reference": "https://openstax.org/books/prealgebra-2e/pages/9-7-solve-a-formula-for-a-specific-variable",
+      "cacheControl": "private, no-store"
+    },
+    {
+      "url": "https://kitaalef.com/worksheets/crop-padding",
+      "bytes": 100031,
+      "sha256": "6486499d31a9933c115228a7be793e4896b877743c87ba7b28e7d823c29ad6a5",
+      "pages": 2,
+      "verifiedQrFooters": 2,
+      "reference": "https://openstax.org/books/prealgebra-2e/pages/9-7-solve-a-formula-for-a-specific-variable",
+      "cacheControl": "private, no-store"
+    },
+    {
+      "url": "https://kitaalef.com/worksheets/contain-ratio",
+      "bytes": 100847,
+      "sha256": "13aeb01843cfa13578b3a097b35ae99ad78a692ec962a0b8b45e2a2af488020f",
+      "pages": 2,
+      "verifiedQrFooters": 2,
+      "reference": "https://openstax.org/books/prealgebra-2e/pages/5-6-ratios-and-rate",
+      "cacheControl": "private, no-store"
+    },
+    {
+      "url": "https://kitaalef.com/worksheets/cover-ratio",
+      "bytes": 99777,
+      "sha256": "3a725eacf2c2c6786899ae7fa6d919b5789bca5d13b7365bbc9d358aebcbf779",
+      "pages": 2,
+      "verifiedQrFooters": 2,
+      "reference": "https://openstax.org/books/prealgebra-2e/pages/5-6-ratios-and-rate",
+      "cacheControl": "private, no-store"
+    },
+    {
+      "url": "https://kitaalef.com/worksheets/letterbox-bars",
+      "bytes": 99551,
+      "sha256": "d02395c36c7124424895d36c74b6ee86c54b52217632e9a738adf9daf8d1fb3d",
+      "pages": 2,
+      "verifiedQrFooters": 2,
+      "reference": "https://openstax.org/books/prealgebra-2e/pages/5-6-ratios-and-rate",
+      "cacheControl": "private, no-store"
+    },
+    {
+      "url": "https://kitaalef.com/worksheets/row-padding",
+      "bytes": 98726,
+      "sha256": "3b3e413f66f3b8932d91cb732924704af7166c58a2e82dd2963a21e2c74a3990",
+      "pages": 2,
+      "verifiedQrFooters": 2,
+      "reference": "https://docs.python.org/3/library/functions.html#divmod",
+      "cacheControl": "private, no-store"
+    },
+    {
+      "url": "https://kitaalef.com/worksheets/frame-bytes",
+      "bytes": 99803,
+      "sha256": "dd0c21ef73e1375a3dbb1eb038aa008b766a7fb6a58de6547800839074de2a3e",
+      "pages": 2,
+      "verifiedQrFooters": 2,
+      "reference": "https://docs.python.org/3/library/functions.html#divmod",
+      "cacheControl": "private, no-store"
+    },
+    {
+      "url": "https://kitaalef.com/worksheets/pixel-address",
+      "bytes": 99522,
+      "sha256": "9f5dd25f3ff38853948f1e3fd90e071b65df175b168b5fedd2a0bf154d845f7a",
+      "pages": 2,
+      "verifiedQrFooters": 2,
+      "reference": "https://docs.python.org/3/library/functions.html#divmod",
+      "cacheControl": "private, no-store"
+    },
+    {
+      "url": "https://kitaalef.com/worksheets/palette-bits",
+      "bytes": 98901,
+      "sha256": "f0870d26f034ccf469d0aef45240426b8cdd09000cb0f4546b13eefba45f6a8a",
+      "pages": 2,
+      "verifiedQrFooters": 2,
+      "reference": "https://docs.python.org/3/library/stdtypes.html",
+      "cacheControl": "private, no-store"
+    },
+    {
+      "url": "https://kitaalef.com/worksheets/palette-packed",
+      "bytes": 98665,
+      "sha256": "fe86703a47a95648e8a45aa0d5f9bd72b2a18507df4dd70be800dcf50f88a74c",
+      "pages": 2,
+      "verifiedQrFooters": 2,
+      "reference": "https://docs.python.org/3/library/stdtypes.html",
+      "cacheControl": "private, no-store"
+    },
+    {
+      "url": "https://kitaalef.com/worksheets/palette-break",
+      "bytes": 99871,
+      "sha256": "e7a8d1f168b01bb4068fdec36289eb60b565910091db2f05c18cb46d017e7197",
+      "pages": 2,
+      "verifiedQrFooters": 2,
+      "reference": "https://docs.python.org/3/library/stdtypes.html",
+      "cacheControl": "private, no-store"
+    },
+    {
+      "url": "https://kitaalef.com/worksheets/frame-start",
+      "bytes": 99466,
+      "sha256": "7387d23a9cfda64adb56567f91779ef46815698d29c31f51aa77d72e57d29a12",
+      "pages": 2,
+      "verifiedQrFooters": 2,
+      "reference": "https://openstax.org/books/prealgebra-2e/pages/5-6-ratios-and-rate",
+      "cacheControl": "private, no-store"
+    },
+    {
+      "url": "https://kitaalef.com/worksheets/clip-duration",
+      "bytes": 99039,
+      "sha256": "30121471a486787339791e8153e9ea7e2b64ab05a0181ff2ba37b4c38fd61a76",
+      "pages": 2,
+      "verifiedQrFooters": 2,
+      "reference": "https://openstax.org/books/prealgebra-2e/pages/5-6-ratios-and-rate",
+      "cacheControl": "private, no-store"
+    },
+    {
+      "url": "https://kitaalef.com/worksheets/frame-lookup",
+      "bytes": 98688,
+      "sha256": "547efeb8da31989279ce92037d90702fb0882d68aa1af14ab25f6d6e05eccb6e",
+      "pages": 2,
+      "verifiedQrFooters": 2,
+      "reference": "https://openstax.org/books/prealgebra-2e/pages/5-6-ratios-and-rate",
+      "cacheControl": "private, no-store"
+    },
+    {
+      "url": "https://kitaalef.com/worksheets/quant-code",
+      "bytes": 96644,
+      "sha256": "a430a122a4c771f6db43b001b277c1f19c3d2ba2ae20367eb0dc04d843ba87ae",
+      "pages": 2,
+      "verifiedQrFooters": 2,
+      "reference": "https://docs.python.org/3/library/math.html",
+      "cacheControl": "private, no-store"
+    },
+    {
+      "url": "https://kitaalef.com/worksheets/quant-error",
+      "bytes": 99769,
+      "sha256": "cd3dd816790bfbcca74f09a2314611ec200ff68d5c0c2b6e1e8ce503a976c45e",
+      "pages": 2,
+      "verifiedQrFooters": 2,
+      "reference": "https://docs.python.org/3/library/math.html",
+      "cacheControl": "private, no-store"
+    },
+    {
+      "url": "https://kitaalef.com/worksheets/saturate-level",
+      "bytes": 99026,
+      "sha256": "77a32b576596c72f96d5ee3d6b0ec5aa52b07435fbf9759aa3875242285efebb",
+      "pages": 2,
+      "verifiedQrFooters": 2,
+      "reference": "https://docs.python.org/3/library/math.html",
+      "cacheControl": "private, no-store"
+    },
+    {
+      "url": "https://kitaalef.com/worksheets/marquee-step",
+      "bytes": 100429,
+      "sha256": "585e8d4cb820dbde50eec867eeb33dc595244342af9837aeed4e8625c547a599",
+      "pages": 2,
+      "verifiedQrFooters": 2,
+      "reference": "https://docs.python.org/3/library/stdtypes.html",
+      "cacheControl": "private, no-store"
+    },
+    {
+      "url": "https://kitaalef.com/worksheets/drum-offset",
+      "bytes": 101303,
+      "sha256": "ad598685839fa1ae563aa2d34db8394a878ea371a43250ec1eab14ba086dd02c",
+      "pages": 2,
+      "verifiedQrFooters": 2,
+      "reference": "https://docs.python.org/3/library/stdtypes.html",
+      "cacheControl": "private, no-store"
+    },
+    {
+      "url": "https://kitaalef.com/worksheets/rotation-check",
+      "bytes": 103238,
+      "sha256": "335ebeb28800a1b9a2e36f06c3b90be4992d7fddc8df0b2df30524dd97be2a09",
+      "pages": 2,
+      "verifiedQrFooters": 2,
+      "reference": "https://docs.python.org/3/library/stdtypes.html",
+      "cacheControl": "private, no-store"
+    },
+    {
+      "url": "https://kitaalef.com/worksheets/mirror-exact",
+      "bytes": 99903,
+      "sha256": "b190ed42363542a0f128228293c91a780dca29ee0fb0dc283cb1edb0630e5706",
+      "pages": 2,
+      "verifiedQrFooters": 2,
+      "reference": "https://docs.python.org/3/library/stdtypes.html",
+      "cacheControl": "private, no-store"
+    },
+    {
+      "url": "https://kitaalef.com/worksheets/mirror-repair",
+      "bytes": 101070,
+      "sha256": "729f9d7271c71fff9bef56e3b85e1c003919e081c0ab309d570c3c76ea12a767",
+      "pages": 2,
+      "verifiedQrFooters": 2,
+      "reference": "https://docs.python.org/3/library/stdtypes.html",
+      "cacheControl": "private, no-store"
+    },
+    {
+      "url": "https://kitaalef.com/worksheets/mirror-build",
+      "bytes": 100916,
+      "sha256": "33bc915462a39575c93501a68eb386ab4831f93649f17a12c35392aefe70bb64",
+      "pages": 2,
+      "verifiedQrFooters": 2,
+      "reference": "https://docs.python.org/3/library/stdtypes.html",
+      "cacheControl": "private, no-store"
+    },
+    {
+      "url": "https://kitaalef.com/worksheets/edition-adds",
+      "bytes": 100090,
+      "sha256": "0a480703c464751014ab76cad5f234615f72360bd4e7db7d7aa3eaee8a3335fc",
+      "pages": 2,
+      "verifiedQrFooters": 2,
+      "reference": "https://docs.python.org/3/library/stdtypes.html",
+      "cacheControl": "private, no-store"
+    },
+    {
+      "url": "https://kitaalef.com/worksheets/edition-churn",
+      "bytes": 100784,
+      "sha256": "8f7374da00689645faa5126156b14945696c89de52598dc2a358a30f6e6151e1",
+      "pages": 2,
+      "verifiedQrFooters": 2,
+      "reference": "https://docs.python.org/3/library/stdtypes.html",
+      "cacheControl": "private, no-store"
+    },
+    {
+      "url": "https://kitaalef.com/worksheets/edition-net",
+      "bytes": 101289,
+      "sha256": "44c5a90c825e16c7aa532cf61ede6227cd32ee0ce167b7db57e5b1c649e08462",
+      "pages": 2,
+      "verifiedQrFooters": 2,
+      "reference": "https://docs.python.org/3/library/stdtypes.html",
+      "cacheControl": "private, no-store"
+    },
+    {
+      "url": "https://kitaalef.com/worksheets/order-short",
+      "bytes": 100631,
+      "sha256": "81180d4db44d4a4c2e074a2b2d5beeb06e793b39c129086fcf64fdb9c6ac1576",
+      "pages": 2,
+      "verifiedQrFooters": 2,
+      "reference": "https://docs.python.org/3/library/stdtypes.html",
+      "cacheControl": "private, no-store"
+    },
+    {
+      "url": "https://kitaalef.com/worksheets/kit-output",
+      "bytes": 98565,
+      "sha256": "cf285f9dc2ff3791b15334660ceda7491c67927fec3700d9930799a29373a691",
+      "pages": 2,
+      "verifiedQrFooters": 2,
+      "reference": "https://docs.python.org/3/library/stdtypes.html",
+      "cacheControl": "private, no-store"
+    },
+    {
+      "url": "https://kitaalef.com/worksheets/left-on-shelf",
+      "bytes": 102160,
+      "sha256": "c9db4570c5862eee6f7d4cfabdd7e5702cdd70eccd1afd8541a93010d24f62c3",
+      "pages": 2,
+      "verifiedQrFooters": 2,
+      "reference": "https://docs.python.org/3/library/stdtypes.html",
+      "cacheControl": "private, no-store"
+    },
+    {
+      "url": "https://kitaalef.com/worksheets/pair-window",
+      "bytes": 100342,
+      "sha256": "e5267ae362d72dddfb5c2e999bff377a22b4ceb04d9c931c00b3f29fc9780bd3",
+      "pages": 2,
+      "verifiedQrFooters": 2,
+      "reference": "https://docs.python.org/3/library/stdtypes.html",
+      "cacheControl": "private, no-store"
+    },
+    {
+      "url": "https://kitaalef.com/worksheets/triplet-vocab",
+      "bytes": 101476,
+      "sha256": "1a0f38ad0da817aaec5b9db0208c5c66036a8c2aa91ac5d6d58618001b2d3247",
+      "pages": 2,
+      "verifiedQrFooters": 2,
+      "reference": "https://docs.python.org/3/library/stdtypes.html",
+      "cacheControl": "private, no-store"
+    },
+    {
+      "url": "https://kitaalef.com/worksheets/window-coverage",
+      "bytes": 100161,
+      "sha256": "4fd74d63b3869b907d238d0cb256e36acc09de2f5321f2d77d6a27ffd573fbfe",
+      "pages": 2,
+      "verifiedQrFooters": 2,
+      "reference": "https://docs.python.org/3/library/stdtypes.html",
+      "cacheControl": "private, no-store"
+    },
+    {
+      "url": "https://kitaalef.com/worksheets/column-load",
+      "bytes": 101487,
+      "sha256": "ece58c845bea6d217f9f0813a5a67f9f47b6f0cf6cfb4697d6db5c57b8ba0a97",
+      "pages": 2,
+      "verifiedQrFooters": 2,
+      "reference": "https://docs.python.org/3/library/stdtypes.html",
+      "cacheControl": "private, no-store"
+    },
+    {
+      "url": "https://kitaalef.com/worksheets/transpose-card",
+      "bytes": 101072,
+      "sha256": "0f326a4c44bfe0c41f1ff5d43845e81c705bc9cf8d575b5053efefc8f6b62c98",
+      "pages": 2,
+      "verifiedQrFooters": 2,
+      "reference": "https://docs.python.org/3/library/stdtypes.html",
+      "cacheControl": "private, no-store"
+    },
+    {
+      "url": "https://kitaalef.com/worksheets/transpose-address",
+      "bytes": 99132,
+      "sha256": "c0e5c2a91b2e726264859f493cfd9adce91973089b0640670c53f680e7b3ab9d",
+      "pages": 2,
+      "verifiedQrFooters": 2,
+      "reference": "https://docs.python.org/3/library/stdtypes.html",
+      "cacheControl": "private, no-store"
+    },
+    {
+      "url": "https://kitaalef.com/worksheets/self-events",
+      "bytes": 100287,
+      "sha256": "f704375b3275b47b6a91e04cf00f42337c20e2a3f0ebbe162c92d1a6b10ef206",
+      "pages": 2,
+      "verifiedQrFooters": 2,
+      "reference": "https://docs.python.org/3/library/functions.html#divmod",
+      "cacheControl": "private, no-store"
+    },
+    {
+      "url": "https://kitaalef.com/worksheets/pair-once",
+      "bytes": 99746,
+      "sha256": "ee0c1af087d52e10b39c58ec26d7cdd93cbfe51cb7454571630bab21c1cc926d",
+      "pages": 2,
+      "verifiedQrFooters": 2,
+      "reference": "https://docs.python.org/3/library/functions.html#divmod",
+      "cacheControl": "private, no-store"
+    },
+    {
+      "url": "https://kitaalef.com/worksheets/reciprocal-check",
+      "bytes": 101425,
+      "sha256": "6eb030c7f30e1e5d3535959c22ff8ef99e39a3c178c2a8f7719623a066690e1d",
+      "pages": 2,
+      "verifiedQrFooters": 2,
+      "reference": "https://docs.python.org/3/library/functions.html#divmod",
+      "cacheControl": "private, no-store"
+    },
+    {
+      "url": "https://kitaalef.com/worksheets/greedy-till",
+      "bytes": 99542,
+      "sha256": "61a8dbd64ebd9971f708ca89737c4360b72e1c949c037e6856b04fdc9e5d826c",
+      "pages": 2,
+      "verifiedQrFooters": 2,
+      "reference": "https://docs.python.org/3/library/functions.html#divmod",
+      "cacheControl": "private, no-store"
+    },
+    {
+      "url": "https://kitaalef.com/worksheets/two-coin-test",
+      "bytes": 100065,
+      "sha256": "43c048c36f6bcd47c6dd38ce6b60ac9cb52e59ba2e87acfae883d9f714d0391b",
+      "pages": 2,
+      "verifiedQrFooters": 2,
+      "reference": "https://docs.python.org/3/library/functions.html#divmod",
+      "cacheControl": "private, no-store"
+    },
+    {
+      "url": "https://kitaalef.com/worksheets/coin-lower-bound",
+      "bytes": 99111,
+      "sha256": "6b993ddbb94d0af3bdd6d3117145f780f46f8008600a9b00c2ea8a52b36201a9",
+      "pages": 2,
+      "verifiedQrFooters": 2,
+      "reference": "https://docs.python.org/3/library/functions.html#divmod",
+      "cacheControl": "private, no-store"
+    },
+    {
+      "url": "https://kitaalef.com/worksheets/weekday-shift",
+      "bytes": 98365,
+      "sha256": "809468f6ff641bc7b8186b5e76584f1b57b8b83627eed51a6b6458d2ddf82063",
+      "pages": 2,
+      "verifiedQrFooters": 2,
+      "reference": "https://docs.python.org/3/library/datetime.html",
+      "cacheControl": "private, no-store"
+    },
+    {
+      "url": "https://kitaalef.com/worksheets/month-cross",
+      "bytes": 100652,
+      "sha256": "6a1e36810a92810aa4011d6e48a116c32cfa34dd8f60cb2ac483017829f13fa4",
+      "pages": 2,
+      "verifiedQrFooters": 2,
+      "reference": "https://docs.python.org/3/library/datetime.html",
+      "cacheControl": "private, no-store"
+    },
+    {
+      "url": "https://kitaalef.com/worksheets/friday-count",
+      "bytes": 99730,
+      "sha256": "8c15c95e37445b28285f951575de52acb9ca7d9f9973100f9bf1f096c44c0c97",
+      "pages": 2,
+      "verifiedQrFooters": 2,
+      "reference": "https://docs.python.org/3/library/datetime.html",
+      "cacheControl": "private, no-store"
+    },
+    {
+      "url": "https://kitaalef.com/worksheets/free-minutes",
+      "bytes": 98966,
+      "sha256": "9a5d0a199fe01b291a1afa1f00cbe7a27b1f79686c95e68811a6ba318df7e2d0",
+      "pages": 2,
+      "verifiedQrFooters": 2,
+      "reference": "https://docs.python.org/3/library/datetime.html",
+      "cacheControl": "private, no-store"
+    },
+    {
+      "url": "https://kitaalef.com/worksheets/time-blocks",
+      "bytes": 99233,
+      "sha256": "9247b97055db27d7ec4ec2c87b38a2fa6d7d40666a037fe643efc381c2d28fc5",
+      "pages": 2,
+      "verifiedQrFooters": 2,
+      "reference": "https://docs.python.org/3/library/datetime.html",
+      "cacheControl": "private, no-store"
+    },
+    {
+      "url": "https://kitaalef.com/worksheets/cap-ledger",
+      "bytes": 97250,
+      "sha256": "bf20ef9498f083bc9f9f7ce3494e034964f46241c93b481d858b0866ddbd811b",
+      "pages": 2,
+      "verifiedQrFooters": 2,
+      "reference": "https://docs.python.org/3/library/datetime.html",
+      "cacheControl": "private, no-store"
+    },
+    {
+      "url": "https://kitaalef.com/worksheets/batch-runtime",
+      "bytes": 99667,
+      "sha256": "1a9ce41d4b4e89725f03997b54f9886566f65432a21034ff042b530335de5add",
+      "pages": 2,
+      "verifiedQrFooters": 2,
+      "reference": "https://openstax.org/books/prealgebra-2e/pages/5-6-ratios-and-rate",
+      "cacheControl": "private, no-store"
+    },
+    {
+      "url": "https://kitaalef.com/worksheets/batch-merge",
+      "bytes": 101355,
+      "sha256": "456dd78435c4e6d1cadac2da50f590236fc9e1dc4789fc40445f2f6139dc7b0a",
+      "pages": 2,
+      "verifiedQrFooters": 2,
+      "reference": "https://openstax.org/books/prealgebra-2e/pages/5-6-ratios-and-rate",
+      "cacheControl": "private, no-store"
+    },
+    {
+      "url": "https://kitaalef.com/worksheets/batch-capacity",
+      "bytes": 98903,
+      "sha256": "0f31c5af5863778ec4180175ce051c811ae2f7e684e5d7c3de4d5c09d0897608",
+      "pages": 2,
+      "verifiedQrFooters": 2,
+      "reference": "https://openstax.org/books/prealgebra-2e/pages/5-6-ratios-and-rate",
+      "cacheControl": "private, no-store"
+    },
+    {
+      "url": "https://kitaalef.com/worksheets/parcel-class",
+      "bytes": 98491,
+      "sha256": "e0feafbba89299dbc20b4bb9273344a829312dcd2d2e3259c2c098104d582e38",
+      "pages": 2,
+      "verifiedQrFooters": 2,
+      "reference": "https://openstax.org/books/elementary-algebra-2e/pages/2-4-use-a-general-strategy-to-solve-linear-equations",
+      "cacheControl": "private, no-store"
+    },
+    {
+      "url": "https://kitaalef.com/worksheets/marginal-units",
+      "bytes": 100042,
+      "sha256": "437062f1a800de7b607460d7ba0c417db6ae62cb2ff3d4334aac7c08e521aaf7",
+      "pages": 2,
+      "verifiedQrFooters": 2,
+      "reference": "https://openstax.org/books/elementary-algebra-2e/pages/2-4-use-a-general-strategy-to-solve-linear-equations",
+      "cacheControl": "private, no-store"
+    },
+    {
+      "url": "https://kitaalef.com/worksheets/threshold-rebate",
+      "bytes": 99473,
+      "sha256": "5a42fc097e0514ff1d85165f128e8c09b389b528ce178a9040c6314153337791",
+      "pages": 2,
+      "verifiedQrFooters": 2,
+      "reference": "https://openstax.org/books/elementary-algebra-2e/pages/2-4-use-a-general-strategy-to-solve-linear-equations",
+      "cacheControl": "private, no-store"
+    }
+  ]
+}

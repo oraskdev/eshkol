@@ -30,6 +30,7 @@ export default async function Page({ params }: Props) {
   const w = await lookup(params),
     key = "ws-" + w.slug;
   const table = worksheetTable(w.slug);
+  const [instructions, ...code] = w.method.split("\n");
   const firstTrail = trailIllustrations[w.slug]?.[0];
   const ratings = await prisma.learningItem.aggregate({
     where: { slug: key, rating: { not: null } },
@@ -49,7 +50,10 @@ export default async function Page({ params }: Props) {
         <p>{w.intro}</p>
         <section className="resource-preview">
           <h2>מתוך דף העבודה</h2>
-          <p>{w.method}</p>
+          <p>{instructions}</p>
+          {code.length > 0 && (
+            <pre dir="ltr" className="worksheet-program"><code>{code.join("\n")}</code></pre>
+          )}
           {table && (
             <table className="worksheet-data-table">
               <caption>{table.caption}</caption>

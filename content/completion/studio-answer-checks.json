@@ -1,0 +1,4628 @@
+{
+  "arch-post": [
+    {
+      "expression": "(3-1)*(3-5)",
+      "expected": -4
+    },
+    {
+      "expression": "8/(-4)",
+      "expected": -2
+    },
+    {
+      "expression": "-2*(2-1)*(2-5)",
+      "expected": 6
+    }
+  ],
+  "root-scaling": [
+    {
+      "expression": "-1*2*(2-6)",
+      "expected": 8
+    },
+    {
+      "expression": "(-2+1)*2*(2-6)",
+      "expected": 8
+    },
+    {
+      "expression": "(-2+1)*6*(6-6)",
+      "expected": 0
+    }
+  ],
+  "root-audit": [
+    {
+      "expression": "(2+8)/2",
+      "expected": 5
+    },
+    {
+      "expression": "-1*(5-2)*(5-8)",
+      "expected": 9
+    },
+    {
+      "expression": "18/((5-2)*(5-8))",
+      "expected": -2
+    }
+  ],
+  "catch-post": [
+    {
+      "expression": "4*5",
+      "expected": 20
+    },
+    {
+      "expression": "20/(6-4)",
+      "expected": 10
+    },
+    {
+      "expression": "6*10",
+      "expected": 60
+    }
+  ],
+  "finish-gate": [
+    {
+      "expression": "3.5*18/(3.5-3)",
+      "expected": 126
+    },
+    {
+      "expression": "(90-18)/3",
+      "expected": 24
+    },
+    {
+      "expression": "90-3.5*24",
+      "expected": 6
+    }
+  ],
+  "catch-design": [
+    {
+      "expression": "(70-30)/2",
+      "expected": 20
+    },
+    {
+      "expression": "70/20",
+      "expected": 3.5
+    },
+    {
+      "expression": "70-3*20",
+      "expected": 10
+    }
+  ],
+  "sample-log": [
+    {
+      "expression": "4+(5-1)*6",
+      "expected": 28
+    },
+    {
+      "expression": "(40-4)/6",
+      "expected": 6
+    },
+    {
+      "expression": "(40-4)/6+1",
+      "expected": 7
+    }
+  ],
+  "sample-hole": [
+    {
+      "expression": "32/4+1",
+      "expected": 9
+    },
+    {
+      "expression": "(20-8)/4-1",
+      "expected": 2
+    },
+    {
+      "expression": "8+2*4",
+      "expected": 16
+    }
+  ],
+  "sample-budget": [
+    {
+      "expression": "13-1",
+      "expected": 12
+    },
+    {
+      "expression": "72/12",
+      "expected": 6
+    },
+    {
+      "expression": "72/4+1-13",
+      "expected": 6
+    }
+  ],
+  "pinhole-screen": [
+    {
+      "expression": "60*15/150",
+      "expected": 6
+    },
+    {
+      "expression": "60*25/150",
+      "expected": 10
+    },
+    {
+      "expression": "10-8",
+      "expected": 2
+    }
+  ],
+  "pinhole-survey": [
+    {
+      "expression": "240/12",
+      "expected": 20
+    },
+    {
+      "expression": "3*20",
+      "expected": 60
+    },
+    {
+      "expression": "0.25*20",
+      "expected": 5
+    }
+  ],
+  "pinhole-floor": [
+    {
+      "expression": "40*10/5",
+      "expected": 80
+    },
+    {
+      "expression": "80+10",
+      "expected": 90
+    },
+    {
+      "expression": "40*10/(80+20)",
+      "expected": 4
+    }
+  ],
+  "echo-two-walls": [
+    {
+      "expression": "340*0.10/2",
+      "expected": 17
+    },
+    {
+      "expression": "340*0.30/2",
+      "expected": 51
+    },
+    {
+      "expression": "51-17",
+      "expected": 34
+    }
+  ],
+  "echo-calibrate": [
+    {
+      "expression": "2*15/300",
+      "expected": 0.1
+    },
+    {
+      "expression": "0.12-0.10",
+      "expected": 0.02
+    },
+    {
+      "expression": "300*(0.32-0.02)/2",
+      "expected": 45
+    }
+  ],
+  "echo-or-relay": [
+    {
+      "expression": "320*0.25",
+      "expected": 80
+    },
+    {
+      "expression": "320*0.25/2",
+      "expected": 40
+    },
+    {
+      "expression": "2*80/320",
+      "expected": 0.5
+    }
+  ],
+  "ticket-prefix": [
+    {
+      "input": "ORANGE",
+      "expression": "x[:3]",
+      "expected": "ORA"
+    },
+    {
+      "input": "OR",
+      "expression": "x[:3]",
+      "expected": "OR"
+    },
+    {
+      "input": "",
+      "expression": "x[:3]",
+      "expected": ""
+    }
+  ],
+  "label-core": [
+    {
+      "input": "[AB]",
+      "expression": "x[1:-1]",
+      "expected": "AB"
+    },
+    {
+      "input": "[]",
+      "expression": "x[1:-1]",
+      "expected": ""
+    },
+    {
+      "input": "[A]B]",
+      "expression": "x[1:-1]",
+      "expected": "A]B"
+    }
+  ],
+  "even-channel": [
+    {
+      "input": "A1B2C",
+      "expression": "x[::2]",
+      "expected": "ABC"
+    },
+    {
+      "input": "p9",
+      "expression": "x[::2]",
+      "expected": "p"
+    },
+    {
+      "input": "7X8Y",
+      "expression": "x[::2]",
+      "expected": "78"
+    }
+  ],
+  "trim-padding": [
+    {
+      "input": " __BOX_ ",
+      "expression": "x.strip(' _')",
+      "expected": "BOX"
+    },
+    {
+      "input": "_A_B_",
+      "expression": "x.strip(' _')",
+      "expected": "A_B"
+    },
+    {
+      "input": "___",
+      "expression": "x.strip(' _')",
+      "expected": ""
+    }
+  ],
+  "trim-prefix": [
+    {
+      "input": "ID-41",
+      "expression": "x.removeprefix('ID-')",
+      "expected": "41"
+    },
+    {
+      "input": "I-41",
+      "expression": "x.removeprefix('ID-')",
+      "expected": "I-41"
+    },
+    {
+      "input": "ID-ID-7",
+      "expression": "x.removeprefix('ID-')",
+      "expected": "ID-7"
+    }
+  ],
+  "trim-trailer": [
+    {
+      "input": "log.old",
+      "expression": "x.removesuffix('.old')",
+      "expected": "log"
+    },
+    {
+      "input": "old.log",
+      "expression": "x.removesuffix('.old')",
+      "expected": "old.log"
+    },
+    {
+      "input": "a.old.old",
+      "expression": "x.removesuffix('.old')",
+      "expected": "a.old"
+    }
+  ],
+  "blank-columns": [
+    {
+      "input": "a,,b",
+      "expression": "len(x.split(','))",
+      "expected": 3
+    },
+    {
+      "input": "a,",
+      "expression": "len(x.split(','))",
+      "expected": 2
+    },
+    {
+      "input": ",",
+      "expression": "len(x.split(','))",
+      "expected": 2
+    }
+  ],
+  "word-gap": [
+    {
+      "input": " go   now ",
+      "expression": "len(x.split())",
+      "expected": 2
+    },
+    {
+      "input": "   ",
+      "expression": "len(x.split())",
+      "expected": 0
+    },
+    {
+      "input": "a b c",
+      "expression": "len(x.split())",
+      "expected": 3
+    }
+  ],
+  "first-colon": [
+    {
+      "input": "T:a:b",
+      "expression": "x.split(':',1)[-1]",
+      "expected": "a:b"
+    },
+    {
+      "input": "T:",
+      "expression": "x.split(':',1)[-1]",
+      "expected": ""
+    },
+    {
+      "input": "plain",
+      "expression": "x.split(':',1)[-1]",
+      "expected": "plain"
+    }
+  ],
+  "signed-tag": [
+    {
+      "input": "-7",
+      "expression": "x.zfill(4)",
+      "expected": "-007"
+    },
+    {
+      "input": "23",
+      "expression": "x.zfill(4)",
+      "expected": "0023"
+    },
+    {
+      "input": "12345",
+      "expression": "x.zfill(4)",
+      "expected": "12345"
+    }
+  ],
+  "ruler-ticks": [
+    {
+      "input": "12",
+      "expression": "x.rjust(5,'.')",
+      "expected": "...12"
+    },
+    {
+      "input": "ABCDE",
+      "expression": "x.rjust(5,'.')",
+      "expected": "ABCDE"
+    },
+    {
+      "input": "L",
+      "expression": "x.rjust(5,'.')",
+      "expected": "....L"
+    }
+  ],
+  "stub-fill": [
+    {
+      "input": "A-",
+      "expression": "x.ljust(4,'-')",
+      "expected": "A---"
+    },
+    {
+      "input": "NAME",
+      "expression": "x.ljust(4,'-')",
+      "expected": "NAME"
+    },
+    {
+      "input": "",
+      "expression": "x.ljust(4,'-')",
+      "expected": "----"
+    }
+  ],
+  "first-marker": [
+    {
+      "input": "XGOGO",
+      "expression": "x.find('GO')",
+      "expected": 1
+    },
+    {
+      "input": "goGO",
+      "expression": "x.find('GO')",
+      "expected": 2
+    },
+    {
+      "input": "STOP",
+      "expression": "x.find('GO')",
+      "expected": -1
+    }
+  ],
+  "last-slash": [
+    {
+      "input": "a/b/c",
+      "expression": "x.rfind('/')",
+      "expected": 3
+    },
+    {
+      "input": "book",
+      "expression": "x.rfind('/')",
+      "expected": -1
+    },
+    {
+      "input": "end/",
+      "expression": "x.rfind('/')",
+      "expected": 3
+    }
+  ],
+  "next-beacon": [
+    {
+      "input": "XXaX",
+      "expression": "x.find('X',2)",
+      "expected": 3
+    },
+    {
+      "input": "aX",
+      "expression": "x.find('X',2)",
+      "expected": -1
+    },
+    {
+      "input": "abX",
+      "expression": "x.find('X',2)",
+      "expected": 2
+    }
+  ],
+  "single-coupon": [
+    {
+      "input": "QQA",
+      "expression": "x.replace('Q','U',1)",
+      "expected": "UQA"
+    },
+    {
+      "input": "AQ",
+      "expression": "x.replace('Q','U',1)",
+      "expected": "AU"
+    },
+    {
+      "input": "AAA",
+      "expression": "x.replace('Q','U',1)",
+      "expected": "AAA"
+    }
+  ],
+  "pair-tiles": [
+    {
+      "input": "aaa",
+      "expression": "x.replace('aa','X')",
+      "expected": "Xa"
+    },
+    {
+      "input": "aaaa",
+      "expression": "x.replace('aa','X')",
+      "expected": "XX"
+    },
+    {
+      "input": "abaa",
+      "expression": "x.replace('aa','X')",
+      "expected": "abX"
+    }
+  ],
+  "expand-tabsim": [
+    {
+      "input": "pQ",
+      "expression": "x.replace('p','pp')",
+      "expected": "ppQ"
+    },
+    {
+      "input": "pp",
+      "expression": "x.replace('p','pp')",
+      "expected": "pppp"
+    },
+    {
+      "input": "Q",
+      "expression": "x.replace('p','pp')",
+      "expected": "Q"
+    }
+  ],
+  "decimal-gate": [
+    {
+      "input": "٣٢",
+      "expression": "x.isdecimal()",
+      "expected": true
+    },
+    {
+      "input": "-4",
+      "expression": "x.isdecimal()",
+      "expected": false
+    },
+    {
+      "input": "07",
+      "expression": "x.isdecimal()",
+      "expected": true
+    }
+  ],
+  "numeric-glyph": [
+    {
+      "input": "½",
+      "expression": "x.isnumeric()",
+      "expected": true
+    },
+    {
+      "input": "1/2",
+      "expression": "x.isnumeric()",
+      "expected": false
+    },
+    {
+      "input": "Ⅳ",
+      "expression": "x.isnumeric()",
+      "expected": true
+    }
+  ],
+  "ascii-port": [
+    {
+      "input": "A-2",
+      "expression": "x.isascii()",
+      "expected": true
+    },
+    {
+      "input": "A–2",
+      "expression": "x.isascii()",
+      "expected": false
+    },
+    {
+      "input": "שלום",
+      "expression": "x.isascii()",
+      "expected": false
+    }
+  ],
+  "fold-street": [
+    {
+      "input": "Straße",
+      "expression": "x.casefold()=='strasse'",
+      "expected": true
+    },
+    {
+      "input": "STRASSE",
+      "expression": "x.casefold()=='strasse'",
+      "expected": true
+    },
+    {
+      "input": "Strand",
+      "expression": "x.casefold()=='strasse'",
+      "expected": false
+    }
+  ],
+  "key-length": [
+    {
+      "input": "ß",
+      "expression": "len(x.casefold())",
+      "expected": 2
+    },
+    {
+      "input": "SS",
+      "expression": "len(x.casefold())",
+      "expected": 2
+    },
+    {
+      "input": "AßB",
+      "expression": "len(x.casefold())",
+      "expected": 4
+    }
+  ],
+  "fold-labels": [
+    {
+      "input": [
+        " A",
+        "a "
+      ],
+      "expression": "len({s.strip().casefold() for s in x})",
+      "expected": 1
+    },
+    {
+      "input": [
+        "a b",
+        "ab"
+      ],
+      "expression": "len({s.strip().casefold() for s in x})",
+      "expected": 2
+    },
+    {
+      "input": [
+        "SS",
+        "ß",
+        "ss"
+      ],
+      "expression": "len({s.strip().casefold() for s in x})",
+      "expected": 1
+    }
+  ],
+  "route-ribbon": [
+    {
+      "input": [
+        "A",
+        "B",
+        "C"
+      ],
+      "expression": "'>'.join(x)",
+      "expected": "A>B>C"
+    },
+    {
+      "input": [
+        "A",
+        "",
+        "C"
+      ],
+      "expression": "'>'.join(x)",
+      "expected": "A>>C"
+    },
+    {
+      "input": [
+        "Q"
+      ],
+      "expression": "'>'.join(x)",
+      "expected": "Q"
+    }
+  ],
+  "short-caption": [
+    {
+      "input": [
+        "A",
+        "",
+        "B"
+      ],
+      "expression": "'-'.join(s for s in x if s)",
+      "expected": "A-B"
+    },
+    {
+      "input": [
+        "",
+        "0"
+      ],
+      "expression": "'-'.join(s for s in x if s)",
+      "expected": "0"
+    },
+    {
+      "input": [
+        "",
+        ""
+      ],
+      "expression": "'-'.join(s for s in x if s)",
+      "expected": ""
+    }
+  ],
+  "line-estimate": [
+    {
+      "input": [
+        "ab",
+        "c"
+      ],
+      "expression": "len('::'.join(x))",
+      "expected": 5
+    },
+    {
+      "input": [
+        "",
+        "x",
+        ""
+      ],
+      "expression": "len('::'.join(x))",
+      "expected": 5
+    },
+    {
+      "input": [],
+      "expression": "len('::'.join(x))",
+      "expected": 0
+    }
+  ],
+  "shutter-stops": [
+    {
+      "input": 1,
+      "expression": "len(range(1,x,3))",
+      "expected": 0
+    },
+    {
+      "input": 7,
+      "expression": "len(range(1,x,3))",
+      "expected": 2
+    },
+    {
+      "input": 8,
+      "expression": "len(range(1,x,3))",
+      "expected": 3
+    }
+  ],
+  "reverse-dock": [
+    {
+      "input": 6,
+      "expression": "sum(range(x,0,-2))",
+      "expected": 12
+    },
+    {
+      "input": 5,
+      "expression": "sum(range(x,0,-2))",
+      "expected": 9
+    },
+    {
+      "input": 0,
+      "expression": "sum(range(x,0,-2))",
+      "expected": 0
+    }
+  ],
+  "range-membership": [
+    {
+      "input": 14,
+      "expression": "x in range(2,18,4)",
+      "expected": true
+    },
+    {
+      "input": 18,
+      "expression": "x in range(2,18,4)",
+      "expected": false
+    },
+    {
+      "input": 12,
+      "expression": "x in range(2,18,4)",
+      "expected": false
+    }
+  ],
+  "block-address": [
+    {
+      "input": 7,
+      "expression": "divmod(x,8)",
+      "expected": [
+        0,
+        7
+      ]
+    },
+    {
+      "input": 8,
+      "expression": "divmod(x,8)",
+      "expected": [
+        1,
+        0
+      ]
+    },
+    {
+      "input": 19,
+      "expression": "divmod(x,8)",
+      "expected": [
+        2,
+        3
+      ]
+    }
+  ],
+  "locker-bank": [
+    {
+      "input": 1,
+      "expression": "(x-1)//6+1",
+      "expected": 1
+    },
+    {
+      "input": 6,
+      "expression": "(x-1)//6+1",
+      "expected": 1
+    },
+    {
+      "input": 13,
+      "expression": "(x-1)//6+1",
+      "expected": 3
+    }
+  ],
+  "restore-offset": [
+    {
+      "input": [
+        0,
+        15
+      ],
+      "expression": "16*x[0]+x[1]",
+      "expected": 15
+    },
+    {
+      "input": [
+        1,
+        0
+      ],
+      "expression": "16*x[0]+x[1]",
+      "expected": 16
+    },
+    {
+      "input": [
+        3,
+        4
+      ],
+      "expression": "16*x[0]+x[1]",
+      "expected": 52
+    }
+  ],
+  "dial-back": [
+    {
+      "input": [
+        1,
+        3
+      ],
+      "expression": "(x[0]-x[1])%8",
+      "expected": 6
+    },
+    {
+      "input": [
+        7,
+        8
+      ],
+      "expression": "(x[0]-x[1])%8",
+      "expected": 7
+    },
+    {
+      "input": [
+        0,
+        1
+      ],
+      "expression": "(x[0]-x[1])%8",
+      "expected": 7
+    }
+  ],
+  "forward-dial": [
+    {
+      "input": [
+        7,
+        1
+      ],
+      "expression": "(x[1]-x[0])%8",
+      "expected": 2
+    },
+    {
+      "input": [
+        2,
+        6
+      ],
+      "expression": "(x[1]-x[0])%8",
+      "expected": 4
+    },
+    {
+      "input": [
+        4,
+        4
+      ],
+      "expression": "(x[1]-x[0])%8",
+      "expected": 0
+    }
+  ],
+  "dial-shortest": [
+    {
+      "input": [
+        0,
+        7
+      ],
+      "expression": "min((x[1]-x[0])%8,(x[0]-x[1])%8)",
+      "expected": 1
+    },
+    {
+      "input": [
+        1,
+        5
+      ],
+      "expression": "min((x[1]-x[0])%8,(x[0]-x[1])%8)",
+      "expected": 4
+    },
+    {
+      "input": [
+        6,
+        2
+      ],
+      "expression": "min((x[1]-x[0])%8,(x[0]-x[1])%8)",
+      "expected": 4
+    }
+  ],
+  "crate-count": [
+    {
+      "input": 0,
+      "expression": "(x+5)//6",
+      "expected": 0
+    },
+    {
+      "input": 12,
+      "expression": "(x+5)//6",
+      "expected": 2
+    },
+    {
+      "input": 13,
+      "expression": "(x+5)//6",
+      "expected": 3
+    }
+  ],
+  "split-batches": [
+    {
+      "input": [
+        1,
+        3
+      ],
+      "expression": "(x[0]+3)//4+(x[1]+3)//4",
+      "expected": 2
+    },
+    {
+      "input": [
+        4,
+        4
+      ],
+      "expression": "(x[0]+3)//4+(x[1]+3)//4",
+      "expected": 2
+    },
+    {
+      "input": [
+        0,
+        5
+      ],
+      "expression": "(x[0]+3)//4+(x[1]+3)//4",
+      "expected": 2
+    }
+  ],
+  "empty-slots": [
+    {
+      "input": 0,
+      "expression": "(-x)%5",
+      "expected": 0
+    },
+    {
+      "input": 1,
+      "expression": "(-x)%5",
+      "expected": 4
+    },
+    {
+      "input": 9,
+      "expression": "(-x)%5",
+      "expected": 1
+    }
+  ],
+  "strict-vote": [
+    {
+      "input": 10,
+      "expression": "x//2+1",
+      "expected": 6
+    },
+    {
+      "input": 11,
+      "expression": "x//2+1",
+      "expected": 6
+    },
+    {
+      "input": 2,
+      "expression": "x//2+1",
+      "expected": 2
+    }
+  ],
+  "quorum-third": [
+    {
+      "input": 12,
+      "expression": "(x+2)//3",
+      "expected": 4
+    },
+    {
+      "input": 13,
+      "expression": "(x+2)//3",
+      "expected": 5
+    },
+    {
+      "input": 2,
+      "expression": "(x+2)//3",
+      "expected": 1
+    }
+  ],
+  "absent-budget": [
+    {
+      "input": 8,
+      "expression": "x-(3*x+3)//4",
+      "expected": 2
+    },
+    {
+      "input": 11,
+      "expression": "x-(3*x+3)//4",
+      "expected": 2
+    },
+    {
+      "input": 3,
+      "expression": "x-(3*x+3)//4",
+      "expected": 0
+    }
+  ],
+  "room-overlap": [
+    {
+      "input": [
+        5,
+        12
+      ],
+      "expression": "max(0,min(30,x[1])-max(10,x[0]))",
+      "expected": 2
+    },
+    {
+      "input": [
+        30,
+        40
+      ],
+      "expression": "max(0,min(30,x[1])-max(10,x[0]))",
+      "expected": 0
+    },
+    {
+      "input": [
+        15,
+        22
+      ],
+      "expression": "max(0,min(30,x[1])-max(10,x[0]))",
+      "expected": 7
+    }
+  ],
+  "room-union": [
+    {
+      "input": [
+        8,
+        14
+      ],
+      "expression": "12+x[1]-x[0]-max(0,min(12,x[1])-x[0])",
+      "expected": 14
+    },
+    {
+      "input": [
+        12,
+        18
+      ],
+      "expression": "12+x[1]-x[0]-max(0,min(12,x[1])-x[0])",
+      "expected": 18
+    },
+    {
+      "input": [
+        2,
+        5
+      ],
+      "expression": "12+x[1]-x[0]-max(0,min(12,x[1])-x[0])",
+      "expected": 12
+    }
+  ],
+  "free-gap": [
+    {
+      "input": 20,
+      "expression": "max(0,x-25)",
+      "expected": 0
+    },
+    {
+      "input": 25,
+      "expression": "max(0,x-25)",
+      "expected": 0
+    },
+    {
+      "input": 38,
+      "expression": "max(0,x-25)",
+      "expected": 13
+    }
+  ],
+  "inclusive-seats": [
+    {
+      "input": [
+        4,
+        9
+      ],
+      "expression": "x[1]-x[0]+1",
+      "expected": 6
+    },
+    {
+      "input": [
+        6,
+        6
+      ],
+      "expression": "x[1]-x[0]+1",
+      "expected": 1
+    },
+    {
+      "input": [
+        10,
+        11
+      ],
+      "expression": "x[1]-x[0]+1",
+      "expected": 2
+    }
+  ],
+  "inside-posts": [
+    {
+      "input": [
+        2,
+        8
+      ],
+      "expression": "max(0,x[1]-x[0]-1)",
+      "expected": 5
+    },
+    {
+      "input": [
+        4,
+        5
+      ],
+      "expression": "max(0,x[1]-x[0]-1)",
+      "expected": 0
+    },
+    {
+      "input": [
+        7,
+        7
+      ],
+      "expression": "max(0,x[1]-x[0]-1)",
+      "expected": 0
+    }
+  ],
+  "even-seats": [
+    {
+      "input": [
+        3,
+        8
+      ],
+      "expression": "x[1]//2-(x[0]-1)//2",
+      "expected": 3
+    },
+    {
+      "input": [
+        5,
+        5
+      ],
+      "expression": "x[1]//2-(x[0]-1)//2",
+      "expected": 0
+    },
+    {
+      "input": [
+        6,
+        6
+      ],
+      "expression": "x[1]//2-(x[0]-1)//2",
+      "expected": 1
+    }
+  ],
+  "last-three": [
+    {
+      "input": [
+        90,
+        3,
+        6,
+        9
+      ],
+      "expression": "sum(x[-3:])/3",
+      "expected": 6
+    },
+    {
+      "input": [
+        4,
+        4,
+        4
+      ],
+      "expression": "sum(x[-3:])/3",
+      "expected": 4
+    },
+    {
+      "input": [
+        0,
+        0,
+        6,
+        0
+      ],
+      "expression": "sum(x[-3:])/3",
+      "expected": 2
+    }
+  ],
+  "slide-delta": [
+    {
+      "input": [
+        3,
+        9,
+        9,
+        12
+      ],
+      "expression": "(x[-1]-x[0])/3",
+      "expected": 3
+    },
+    {
+      "input": [
+        12,
+        1,
+        1,
+        3
+      ],
+      "expression": "(x[-1]-x[0])/3",
+      "expected": -3
+    },
+    {
+      "input": [
+        4,
+        7,
+        6,
+        4
+      ],
+      "expression": "(x[-1]-x[0])/3",
+      "expected": 0
+    }
+  ],
+  "median-filter": [
+    {
+      "input": [
+        5,
+        99,
+        6
+      ],
+      "expression": "sorted(x)[1]",
+      "expected": 6
+    },
+    {
+      "input": [
+        8,
+        0,
+        8
+      ],
+      "expression": "sorted(x)[1]",
+      "expected": 8
+    },
+    {
+      "input": [
+        3,
+        2,
+        1
+      ],
+      "expression": "sorted(x)[1]",
+      "expected": 2
+    }
+  ],
+  "switch-count": [
+    {
+      "input": "AABBBA",
+      "expression": "sum(a!=b for a,b in zip(x,x[1:]))",
+      "expected": 2
+    },
+    {
+      "input": "BBBB",
+      "expression": "sum(a!=b for a,b in zip(x,x[1:]))",
+      "expected": 0
+    },
+    {
+      "input": "ABAB",
+      "expression": "sum(a!=b for a,b in zip(x,x[1:]))",
+      "expected": 3
+    }
+  ],
+  "on-edges": [
+    {
+      "input": "10101",
+      "expression": "sum(a=='0' and b=='1' for a,b in zip(x,x[1:]))",
+      "expected": 2
+    },
+    {
+      "input": "111",
+      "expression": "sum(a=='0' and b=='1' for a,b in zip(x,x[1:]))",
+      "expected": 0
+    },
+    {
+      "input": "0010",
+      "expression": "sum(a=='0' and b=='1' for a,b in zip(x,x[1:]))",
+      "expected": 1
+    }
+  ],
+  "state-runs": [
+    {
+      "input": "",
+      "expression": "int(bool(x))+sum(a!=b for a,b in zip(x,x[1:]))",
+      "expected": 0
+    },
+    {
+      "input": "XXYXX",
+      "expression": "int(bool(x))+sum(a!=b for a,b in zip(x,x[1:]))",
+      "expected": 3
+    },
+    {
+      "input": "Q",
+      "expression": "int(bool(x))+sum(a!=b for a,b in zip(x,x[1:]))",
+      "expected": 1
+    }
+  ],
+  "lowest-stock": [
+    {
+      "input": [
+        -3,
+        5,
+        -4
+      ],
+      "expression": "min(accumulate(x,initial=4))",
+      "expected": 1
+    },
+    {
+      "input": [
+        2,
+        2
+      ],
+      "expression": "min(accumulate(x,initial=4))",
+      "expected": 4
+    },
+    {
+      "input": [
+        -5,
+        2
+      ],
+      "expression": "min(accumulate(x,initial=4))",
+      "expected": -1
+    }
+  ],
+  "seed-stock": [
+    {
+      "input": [
+        -2,
+        -3,
+        8
+      ],
+      "expression": "-min(accumulate(x,initial=0))",
+      "expected": 5
+    },
+    {
+      "input": [
+        3,
+        -2
+      ],
+      "expression": "-min(accumulate(x,initial=0))",
+      "expected": 0
+    },
+    {
+      "input": [
+        -1,
+        1,
+        -4
+      ],
+      "expression": "-min(accumulate(x,initial=0))",
+      "expected": 4
+    }
+  ],
+  "limit-breaches": [
+    {
+      "input": [
+        5,
+        1,
+        1,
+        -4
+      ],
+      "expression": "sum(v>5 for v in accumulate(x))",
+      "expected": 2
+    },
+    {
+      "input": [
+        6,
+        -1
+      ],
+      "expression": "sum(v>5 for v in accumulate(x))",
+      "expected": 1
+    },
+    {
+      "input": [
+        2,
+        3
+      ],
+      "expression": "sum(v>5 for v in accumulate(x))",
+      "expected": 0
+    }
+  ],
+  "curve-second": [
+    {
+      "input": [
+        1,
+        4,
+        9
+      ],
+      "expression": "x[2]-2*x[1]+x[0]",
+      "expected": 2
+    },
+    {
+      "input": [
+        8,
+        6,
+        4
+      ],
+      "expression": "x[2]-2*x[1]+x[0]",
+      "expected": 0
+    },
+    {
+      "input": [
+        9,
+        4,
+        1
+      ],
+      "expression": "x[2]-2*x[1]+x[0]",
+      "expected": 2
+    }
+  ],
+  "curve-next": [
+    {
+      "input": [
+        1,
+        4,
+        9
+      ],
+      "expression": "3*x[2]-3*x[1]+x[0]",
+      "expected": 16
+    },
+    {
+      "input": [
+        2,
+        5,
+        10
+      ],
+      "expression": "3*x[2]-3*x[1]+x[0]",
+      "expected": 17
+    },
+    {
+      "input": [
+        7,
+        7,
+        7
+      ],
+      "expression": "3*x[2]-3*x[1]+x[0]",
+      "expected": 7
+    }
+  ],
+  "curve-missing": [
+    {
+      "input": [
+        1,
+        9,
+        2
+      ],
+      "expression": "(x[0]+x[1]-x[2])/2",
+      "expected": 4
+    },
+    {
+      "input": [
+        3,
+        11,
+        0
+      ],
+      "expression": "(x[0]+x[1]-x[2])/2",
+      "expected": 7
+    },
+    {
+      "input": [
+        10,
+        6,
+        -2
+      ],
+      "expression": "(x[0]+x[1]-x[2])/2",
+      "expected": 9
+    }
+  ],
+  "kit-required": [
+    {
+      "input": "ABC",
+      "expression": "{'A','B'}.issubset(x)",
+      "expected": true
+    },
+    {
+      "input": "AAB",
+      "expression": "{'A','B'}.issubset(x)",
+      "expected": true
+    },
+    {
+      "input": "AAC",
+      "expression": "{'A','B'}.issubset(x)",
+      "expected": false
+    }
+  ],
+  "kit-extension": [
+    {
+      "input": "PQQ",
+      "expression": "{'P','Q'}<set(x)",
+      "expected": false
+    },
+    {
+      "input": "PQR",
+      "expression": "{'P','Q'}<set(x)",
+      "expected": true
+    },
+    {
+      "input": "PRR",
+      "expression": "{'P','Q'}<set(x)",
+      "expected": false
+    }
+  ],
+  "kit-coverage": [
+    {
+      "input": "KKM",
+      "expression": "len(set('KLM')-set(x))",
+      "expected": 1
+    },
+    {
+      "input": "LMK",
+      "expression": "len(set('KLM')-set(x))",
+      "expected": 0
+    },
+    {
+      "input": "",
+      "expression": "len(set('KLM')-set(x))",
+      "expected": 3
+    }
+  ],
+  "lamp-a": [
+    {
+      "input": "ABA",
+      "expression": "x.count('A')%2",
+      "expected": 0
+    },
+    {
+      "input": "BAAA",
+      "expression": "x.count('A')%2",
+      "expected": 1
+    },
+    {
+      "input": "BBB",
+      "expression": "x.count('A')%2",
+      "expected": 0
+    }
+  ],
+  "lamp-count": [
+    {
+      "input": "ABCA",
+      "expression": "sum(x.count(s)%2 for s in set(x))",
+      "expected": 2
+    },
+    {
+      "input": "AABB",
+      "expression": "sum(x.count(s)%2 for s in set(x))",
+      "expected": 0
+    },
+    {
+      "input": "AAA",
+      "expression": "sum(x.count(s)%2 for s in set(x))",
+      "expected": 1
+    }
+  ],
+  "lamp-service": [
+    {
+      "input": "ABBA",
+      "expression": "all(x.count(s)%2==0 for s in set(x))",
+      "expected": true
+    },
+    {
+      "input": "AB",
+      "expression": "all(x.count(s)%2==0 for s in set(x))",
+      "expected": false
+    },
+    {
+      "input": "",
+      "expression": "all(x.count(s)%2==0 for s in set(x))",
+      "expected": true
+    }
+  ],
+  "mask-read": [
+    {
+      "input": 4,
+      "expression": "bool(x & 4)",
+      "expected": true
+    },
+    {
+      "input": 6,
+      "expression": "bool(x & 4)",
+      "expected": true
+    },
+    {
+      "input": 3,
+      "expression": "bool(x & 4)",
+      "expected": false
+    }
+  ],
+  "mask-enable": [
+    {
+      "input": 0,
+      "expression": "operator.or_(x,2)",
+      "expected": 2
+    },
+    {
+      "input": 2,
+      "expression": "operator.or_(x,2)",
+      "expected": 2
+    },
+    {
+      "input": 5,
+      "expression": "operator.or_(x,2)",
+      "expected": 7
+    }
+  ],
+  "mask-toggle": [
+    {
+      "input": 0,
+      "expression": "x ^ 8",
+      "expected": 8
+    },
+    {
+      "input": 8,
+      "expression": "x ^ 8",
+      "expected": 0
+    },
+    {
+      "input": 11,
+      "expression": "x ^ 8",
+      "expected": 3
+    }
+  ],
+  "nibble-id": [
+    {
+      "input": 31,
+      "expression": "x & 15",
+      "expected": 15
+    },
+    {
+      "input": 47,
+      "expression": "x & 15",
+      "expected": 15
+    },
+    {
+      "input": 160,
+      "expression": "x & 15",
+      "expected": 0
+    }
+  ],
+  "mid-sensor": [
+    {
+      "input": 12,
+      "expression": "(x>>2)&3",
+      "expected": 3
+    },
+    {
+      "input": 20,
+      "expression": "(x>>2)&3",
+      "expected": 1
+    },
+    {
+      "input": 255,
+      "expression": "(x>>2)&3",
+      "expected": 3
+    }
+  ],
+  "pack-colour": [
+    {
+      "input": [
+        1,
+        2
+      ],
+      "expression": "(x[0]<<4)+x[1]",
+      "expected": 18
+    },
+    {
+      "input": [
+        15,
+        0
+      ],
+      "expression": "(x[0]<<4)+x[1]",
+      "expected": 240
+    },
+    {
+      "input": [
+        0,
+        15
+      ],
+      "expression": "(x[0]<<4)+x[1]",
+      "expected": 15
+    }
+  ],
+  "unsigned-width": [
+    {
+      "input": 0,
+      "expression": "max(1,x.bit_length())",
+      "expected": 1
+    },
+    {
+      "input": 7,
+      "expression": "max(1,x.bit_length())",
+      "expected": 3
+    },
+    {
+      "input": 8,
+      "expression": "max(1,x.bit_length())",
+      "expected": 4
+    }
+  ],
+  "state-width": [
+    {
+      "input": 1,
+      "expression": "(x-1).bit_length()",
+      "expected": 0
+    },
+    {
+      "input": 8,
+      "expression": "(x-1).bit_length()",
+      "expected": 3
+    },
+    {
+      "input": 9,
+      "expression": "(x-1).bit_length()",
+      "expected": 4
+    }
+  ],
+  "unused-codes": [
+    {
+      "input": 5,
+      "expression": "2**((x-1).bit_length())-x",
+      "expected": 3
+    },
+    {
+      "input": 8,
+      "expression": "2**((x-1).bit_length())-x",
+      "expected": 0
+    },
+    {
+      "input": 9,
+      "expression": "2**((x-1).bit_length())-x",
+      "expected": 7
+    }
+  ],
+  "mix-signature": [
+    {
+      "input": [
+        6,
+        9
+      ],
+      "expression": "(x[0]//math.gcd(*x),x[1]//math.gcd(*x))",
+      "expected": [
+        2,
+        3
+      ]
+    },
+    {
+      "input": [
+        8,
+        12
+      ],
+      "expression": "(x[0]//math.gcd(*x),x[1]//math.gcd(*x))",
+      "expected": [
+        2,
+        3
+      ]
+    },
+    {
+      "input": [
+        9,
+        6
+      ],
+      "expression": "(x[0]//math.gcd(*x),x[1]//math.gcd(*x))",
+      "expected": [
+        3,
+        2
+      ]
+    }
+  ],
+  "mix-packets": [
+    {
+      "input": [
+        18,
+        24
+      ],
+      "expression": "math.gcd(*x)",
+      "expected": 6
+    },
+    {
+      "input": [
+        7,
+        11
+      ],
+      "expression": "math.gcd(*x)",
+      "expected": 1
+    },
+    {
+      "input": [
+        10,
+        10
+      ],
+      "expression": "math.gcd(*x)",
+      "expected": 10
+    }
+  ],
+  "recipe-fit": [
+    {
+      "input": [
+        6,
+        10
+      ],
+      "expression": "5*x[0]==3*x[1]",
+      "expected": true
+    },
+    {
+      "input": [
+        9,
+        14
+      ],
+      "expression": "5*x[0]==3*x[1]",
+      "expected": false
+    },
+    {
+      "input": [
+        3,
+        5
+      ],
+      "expression": "5*x[0]==3*x[1]",
+      "expected": true
+    }
+  ],
+  "tile-candidate": [
+    {
+      "input": [
+        6,
+        9
+      ],
+      "expression": "all(n%3==0 for n in x)",
+      "expected": true
+    },
+    {
+      "input": [
+        3,
+        4
+      ],
+      "expression": "all(n%3==0 for n in x)",
+      "expected": false
+    },
+    {
+      "input": [
+        2,
+        9
+      ],
+      "expression": "all(n%3==0 for n in x)",
+      "expected": false
+    }
+  ],
+  "tile-options": [
+    {
+      "input": [
+        6,
+        12
+      ],
+      "expression": "sum(x[0]%d==0 and x[1]%d==0 for d in range(1,min(x)+1))",
+      "expected": 4
+    },
+    {
+      "input": [
+        8,
+        12
+      ],
+      "expression": "sum(x[0]%d==0 and x[1]%d==0 for d in range(1,min(x)+1))",
+      "expected": 3
+    },
+    {
+      "input": [
+        5,
+        7
+      ],
+      "expression": "sum(x[0]%d==0 and x[1]%d==0 for d in range(1,min(x)+1))",
+      "expected": 1
+    }
+  ],
+  "tile-delivery": [
+    {
+      "input": [
+        6,
+        9
+      ],
+      "expression": "x[0]*x[1]//math.gcd(*x)**2",
+      "expected": 6
+    },
+    {
+      "input": [
+        8,
+        8
+      ],
+      "expression": "x[0]*x[1]//math.gcd(*x)**2",
+      "expected": 1
+    },
+    {
+      "input": [
+        3,
+        5
+      ],
+      "expression": "x[0]*x[1]//math.gcd(*x)**2",
+      "expected": 15
+    }
+  ],
+  "wheel-return": [
+    {
+      "input": [
+        12,
+        8
+      ],
+      "expression": "x[0]//math.gcd(*x)",
+      "expected": 3
+    },
+    {
+      "input": [
+        7,
+        3
+      ],
+      "expression": "x[0]//math.gcd(*x)",
+      "expected": 7
+    },
+    {
+      "input": [
+        8,
+        8
+      ],
+      "expression": "x[0]//math.gcd(*x)",
+      "expected": 1
+    }
+  ],
+  "wheel-reach": [
+    {
+      "input": [
+        4,
+        8
+      ],
+      "expression": "x[1]%math.gcd(12,x[0])==0",
+      "expected": true
+    },
+    {
+      "input": [
+        4,
+        6
+      ],
+      "expression": "x[1]%math.gcd(12,x[0])==0",
+      "expected": false
+    },
+    {
+      "input": [
+        5,
+        11
+      ],
+      "expression": "x[1]%math.gcd(12,x[0])==0",
+      "expected": true
+    }
+  ],
+  "wheel-laps": [
+    {
+      "input": [
+        12,
+        8
+      ],
+      "expression": "math.lcm(*x)//x[0]",
+      "expected": 2
+    },
+    {
+      "input": [
+        9,
+        3
+      ],
+      "expression": "math.lcm(*x)//x[0]",
+      "expected": 1
+    },
+    {
+      "input": [
+        5,
+        3
+      ],
+      "expression": "math.lcm(*x)//x[0]",
+      "expected": 3
+    }
+  ],
+  "square-stock": [
+    {
+      "input": 15,
+      "expression": "math.isqrt(x)",
+      "expected": 3
+    },
+    {
+      "input": 16,
+      "expression": "math.isqrt(x)",
+      "expected": 4
+    },
+    {
+      "input": 24,
+      "expression": "math.isqrt(x)",
+      "expected": 4
+    }
+  ],
+  "square-inspect": [
+    {
+      "input": 25,
+      "expression": "math.isqrt(x)**2==x",
+      "expected": true
+    },
+    {
+      "input": 26,
+      "expression": "math.isqrt(x)**2==x",
+      "expected": false
+    },
+    {
+      "input": 1,
+      "expression": "math.isqrt(x)**2==x",
+      "expected": true
+    }
+  ],
+  "square-upgrade": [
+    {
+      "input": 9,
+      "expression": "(math.isqrt(x)+1)**2-x",
+      "expected": 7
+    },
+    {
+      "input": 10,
+      "expression": "(math.isqrt(x)+1)**2-x",
+      "expected": 6
+    },
+    {
+      "input": 15,
+      "expression": "(math.isqrt(x)+1)**2-x",
+      "expected": 1
+    }
+  ],
+  "balance-location": [
+    {
+      "input": 8,
+      "expression": "3*x/4",
+      "expected": 6
+    },
+    {
+      "input": -4,
+      "expression": "3*x/4",
+      "expected": -3
+    },
+    {
+      "input": 0,
+      "expression": "3*x/4",
+      "expected": 0
+    }
+  ],
+  "balance-add": [
+    {
+      "input": [
+        3,
+        6
+      ],
+      "expression": "sum(x)/3",
+      "expected": 3
+    },
+    {
+      "input": [
+        -6,
+        3
+      ],
+      "expression": "sum(x)/3",
+      "expected": -1
+    },
+    {
+      "input": [
+        6,
+        -6
+      ],
+      "expression": "sum(x)/3",
+      "expected": 0
+    }
+  ],
+  "balance-inverse": [
+    {
+      "input": 6,
+      "expression": "-2*x/3",
+      "expected": -4
+    },
+    {
+      "input": -9,
+      "expression": "-2*x/3",
+      "expected": 6
+    },
+    {
+      "input": 0,
+      "expression": "-2*x/3",
+      "expected": 0
+    }
+  ],
+  "branch-current": [
+    {
+      "input": [
+        6,
+        12
+      ],
+      "expression": "12/x[0]+12/x[1]",
+      "expected": 3
+    },
+    {
+      "input": [
+        4,
+        4
+      ],
+      "expression": "12/x[0]+12/x[1]",
+      "expected": 6
+    },
+    {
+      "input": [
+        3,
+        6
+      ],
+      "expression": "12/x[0]+12/x[1]",
+      "expected": 6
+    }
+  ],
+  "parallel-pair": [
+    {
+      "input": [
+        6,
+        3
+      ],
+      "expression": "x[0]*x[1]/sum(x)",
+      "expected": 2
+    },
+    {
+      "input": [
+        8,
+        8
+      ],
+      "expression": "x[0]*x[1]/sum(x)",
+      "expected": 4
+    },
+    {
+      "input": [
+        10,
+        40
+      ],
+      "expression": "x[0]*x[1]/sum(x)",
+      "expected": 8
+    }
+  ],
+  "lost-branch": [
+    {
+      "input": 3,
+      "expression": "12/x",
+      "expected": 4
+    },
+    {
+      "input": 8,
+      "expression": "12/x",
+      "expected": 1.5
+    },
+    {
+      "input": 24,
+      "expression": "12/x",
+      "expected": 0.5
+    }
+  ],
+  "divider-low": [
+    {
+      "input": [
+        3,
+        1
+      ],
+      "expression": "12*x[1]/sum(x)",
+      "expected": 3
+    },
+    {
+      "input": [
+        1,
+        3
+      ],
+      "expression": "12*x[1]/sum(x)",
+      "expected": 9
+    },
+    {
+      "input": [
+        2,
+        2
+      ],
+      "expression": "12*x[1]/sum(x)",
+      "expected": 6
+    }
+  ],
+  "divider-target": [
+    {
+      "input": 3,
+      "expression": "2*(12/x-1)",
+      "expected": 6
+    },
+    {
+      "input": 6,
+      "expression": "2*(12/x-1)",
+      "expected": 2
+    },
+    {
+      "input": 8,
+      "expression": "2*(12/x-1)",
+      "expected": 1
+    }
+  ],
+  "divider-scale": [
+    {
+      "input": 1,
+      "expression": "12/(6*x)",
+      "expected": 2
+    },
+    {
+      "input": 2,
+      "expression": "12/(6*x)",
+      "expected": 1
+    },
+    {
+      "input": 4,
+      "expression": "12/(6*x)",
+      "expected": 0.5
+    }
+  ],
+  "duty-energy": [
+    {
+      "input": 0,
+      "expression": "(60*x+6*(60-x))/60",
+      "expected": 6
+    },
+    {
+      "input": 30,
+      "expression": "(60*x+6*(60-x))/60",
+      "expected": 33
+    },
+    {
+      "input": 60,
+      "expression": "(60*x+6*(60-x))/60",
+      "expected": 60
+    }
+  ],
+  "energy-duration": [
+    {
+      "input": 12,
+      "expression": "60*24/x",
+      "expected": 120
+    },
+    {
+      "input": 48,
+      "expression": "60*24/x",
+      "expected": 30
+    },
+    {
+      "input": 6,
+      "expression": "60*24/x",
+      "expected": 240
+    }
+  ],
+  "meter-mean": [
+    {
+      "input": [
+        9,
+        30
+      ],
+      "expression": "60*x[0]/x[1]",
+      "expected": 18
+    },
+    {
+      "input": [
+        9,
+        90
+      ],
+      "expression": "60*x[0]/x[1]",
+      "expected": 6
+    },
+    {
+      "input": [
+        0,
+        20
+      ],
+      "expression": "60*x[0]/x[1]",
+      "expected": 0
+    }
+  ],
+  "parallel-work": [
+    {
+      "input": 4,
+      "expression": "3*x",
+      "expected": 12
+    },
+    {
+      "input": -2,
+      "expression": "3*x",
+      "expected": -6
+    },
+    {
+      "input": 0,
+      "expression": "3*x",
+      "expected": 0
+    }
+  ],
+  "net-work": [
+    {
+      "input": [
+        6,
+        2
+      ],
+      "expression": "2*(x[0]-x[1])",
+      "expected": 8
+    },
+    {
+      "input": [
+        3,
+        3
+      ],
+      "expression": "2*(x[0]-x[1])",
+      "expected": 0
+    },
+    {
+      "input": [
+        2,
+        5
+      ],
+      "expression": "2*(x[0]-x[1])",
+      "expected": -6
+    }
+  ],
+  "work-recover": [
+    {
+      "input": [
+        15,
+        3
+      ],
+      "expression": "x[0]/x[1]",
+      "expected": 5
+    },
+    {
+      "input": [
+        -8,
+        4
+      ],
+      "expression": "x[0]/x[1]",
+      "expected": -2
+    },
+    {
+      "input": [
+        0,
+        2
+      ],
+      "expression": "x[0]/x[1]",
+      "expected": 0
+    }
+  ],
+  "crest-map": [
+    {
+      "input": [
+        5,
+        20
+      ],
+      "expression": "x[1]/(x[0]-1)",
+      "expected": 5
+    },
+    {
+      "input": [
+        2,
+        7
+      ],
+      "expression": "x[1]/(x[0]-1)",
+      "expected": 7
+    },
+    {
+      "input": [
+        7,
+        18
+      ],
+      "expression": "x[1]/(x[0]-1)",
+      "expected": 3
+    }
+  ],
+  "wave-speed": [
+    {
+      "input": [
+        2,
+        3
+      ],
+      "expression": "x[0]*x[1]",
+      "expected": 6
+    },
+    {
+      "input": [
+        0.5,
+        8
+      ],
+      "expression": "x[0]*x[1]",
+      "expected": 4
+    },
+    {
+      "input": [
+        4,
+        0.5
+      ],
+      "expression": "x[0]*x[1]",
+      "expected": 2
+    }
+  ],
+  "crest-arrival": [
+    {
+      "input": 1,
+      "expression": "(x-1)/4",
+      "expected": 0
+    },
+    {
+      "input": 5,
+      "expression": "(x-1)/4",
+      "expected": 1
+    },
+    {
+      "input": 7,
+      "expression": "(x-1)/4",
+      "expected": 1.5
+    }
+  ],
+  "cycle-period": [
+    {
+      "input": [
+        12,
+        8
+      ],
+      "expression": "x[0]/x[1]",
+      "expected": 1.5
+    },
+    {
+      "input": [
+        9,
+        3
+      ],
+      "expression": "x[0]/x[1]",
+      "expected": 3
+    },
+    {
+      "input": [
+        2,
+        8
+      ],
+      "expression": "x[0]/x[1]",
+      "expected": 0.25
+    }
+  ],
+  "frequency-ms": [
+    {
+      "input": 250,
+      "expression": "1000/x",
+      "expected": 4
+    },
+    {
+      "input": 40,
+      "expression": "1000/x",
+      "expected": 25
+    },
+    {
+      "input": 2000,
+      "expression": "1000/x",
+      "expected": 0.5
+    }
+  ],
+  "full-periods": [
+    {
+      "input": [
+        19,
+        5
+      ],
+      "expression": "x[0]//x[1]",
+      "expected": 3
+    },
+    {
+      "input": [
+        20,
+        5
+      ],
+      "expression": "x[0]//x[1]",
+      "expected": 4
+    },
+    {
+      "input": [
+        2,
+        3
+      ],
+      "expression": "x[0]//x[1]",
+      "expected": 0
+    }
+  ],
+  "round-trip-rate": [
+    {
+      "input": [
+        3,
+        6
+      ],
+      "expression": "2*x[0]*x[1]/sum(x)",
+      "expected": 4
+    },
+    {
+      "input": [
+        8,
+        8
+      ],
+      "expression": "2*x[0]*x[1]/sum(x)",
+      "expected": 8
+    },
+    {
+      "input": [
+        4,
+        12
+      ],
+      "expression": "2*x[0]*x[1]/sum(x)",
+      "expected": 6
+    }
+  ],
+  "time-share": [
+    {
+      "input": [
+        3,
+        9
+      ],
+      "expression": "100*x[1]/sum(x)",
+      "expected": 75
+    },
+    {
+      "input": [
+        6,
+        6
+      ],
+      "expression": "100*x[1]/sum(x)",
+      "expected": 50
+    },
+    {
+      "input": [
+        9,
+        3
+      ],
+      "expression": "100*x[1]/sum(x)",
+      "expected": 25
+    }
+  ],
+  "return-target": [
+    {
+      "input": 6,
+      "expression": "12/(3-12/x)",
+      "expected": 12
+    },
+    {
+      "input": 12,
+      "expression": "12/(3-12/x)",
+      "expected": 6
+    },
+    {
+      "input": 8,
+      "expression": "12/(3-12/x)",
+      "expected": 8
+    }
+  ],
+  "blend-equal": [
+    {
+      "input": 0,
+      "expression": "100*20/(100+x)",
+      "expected": 20
+    },
+    {
+      "input": 100,
+      "expression": "100*20/(100+x)",
+      "expected": 10
+    },
+    {
+      "input": 300,
+      "expression": "100*20/(100+x)",
+      "expected": 5
+    }
+  ],
+  "blend-pair": [
+    {
+      "input": [
+        1,
+        3
+      ],
+      "expression": "(10*x[0]+30*x[1])/sum(x)",
+      "expected": 25
+    },
+    {
+      "input": [
+        3,
+        1
+      ],
+      "expression": "(10*x[0]+30*x[1])/sum(x)",
+      "expected": 15
+    },
+    {
+      "input": [
+        2,
+        2
+      ],
+      "expression": "(10*x[0]+30*x[1])/sum(x)",
+      "expected": 20
+    }
+  ],
+  "blend-withdraw": [
+    {
+      "input": 25,
+      "expression": "40*x/200",
+      "expected": 5
+    },
+    {
+      "input": 100,
+      "expression": "40*x/200",
+      "expected": 20
+    },
+    {
+      "input": 200,
+      "expression": "40*x/200",
+      "expected": 40
+    }
+  ],
+  "two-yields": [
+    {
+      "input": 100,
+      "expression": "x*0.8*0.75",
+      "expected": 60
+    },
+    {
+      "input": 250,
+      "expression": "x*0.8*0.75",
+      "expected": 150
+    },
+    {
+      "input": 50,
+      "expression": "x*0.8*0.75",
+      "expected": 30
+    }
+  ],
+  "yield-reverse": [
+    {
+      "input": 40,
+      "expression": "x/0.8",
+      "expected": 50
+    },
+    {
+      "input": 120,
+      "expression": "x/0.8",
+      "expected": 150
+    },
+    {
+      "input": 10,
+      "expression": "x/0.8",
+      "expected": 12.5
+    }
+  ],
+  "reject-stage": [
+    {
+      "input": 100,
+      "expression": "x*0.9*0.2-x*0.1",
+      "expected": 8
+    },
+    {
+      "input": 50,
+      "expression": "x*0.9*0.2-x*0.1",
+      "expected": 4
+    },
+    {
+      "input": 200,
+      "expression": "x*0.9*0.2-x*0.1",
+      "expected": 16
+    }
+  ],
+  "missing-member": [
+    {
+      "input": [
+        8,
+        9,
+        11
+      ],
+      "expression": "4*10-sum(x)",
+      "expected": 12
+    },
+    {
+      "input": [
+        10,
+        10,
+        10
+      ],
+      "expression": "4*10-sum(x)",
+      "expected": 10
+    },
+    {
+      "input": [
+        5,
+        10,
+        20
+      ],
+      "expression": "4*10-sum(x)",
+      "expected": 5
+    }
+  ],
+  "remove-cohort": [
+    {
+      "input": [
+        9,
+        15
+      ],
+      "expression": "(8*12-sum(x))/6",
+      "expected": 12
+    },
+    {
+      "input": [
+        6,
+        6
+      ],
+      "expression": "(8*12-sum(x))/6",
+      "expected": 14
+    },
+    {
+      "input": [
+        18,
+        12
+      ],
+      "expression": "(8*12-sum(x))/6",
+      "expected": 11
+    }
+  ],
+  "target-last": [
+    {
+      "input": 12,
+      "expression": "6*15-4*x",
+      "expected": 42
+    },
+    {
+      "input": 15,
+      "expression": "6*15-4*x",
+      "expected": 30
+    },
+    {
+      "input": 18,
+      "expression": "6*15-4*x",
+      "expected": 18
+    }
+  ],
+  "ticket-weight": [
+    {
+      "input": [
+        1,
+        3
+      ],
+      "expression": "100*x[0]/sum(x)",
+      "expected": 25
+    },
+    {
+      "input": [
+        3,
+        2
+      ],
+      "expression": "100*x[0]/sum(x)",
+      "expected": 60
+    },
+    {
+      "input": [
+        0,
+        4
+      ],
+      "expression": "100*x[0]/sum(x)",
+      "expected": 0
+    }
+  ],
+  "weight-bonus": [
+    {
+      "input": 0,
+      "expression": "100*(1+x)/(4+x)",
+      "expected": 25
+    },
+    {
+      "input": 1,
+      "expression": "100*(1+x)/(4+x)",
+      "expected": 40
+    },
+    {
+      "input": 2,
+      "expression": "100*(1+x)/(4+x)",
+      "expected": 50
+    }
+  ],
+  "prize-mean": [
+    {
+      "input": 10,
+      "expression": "(3*2+x)/4",
+      "expected": 4
+    },
+    {
+      "input": 2,
+      "expression": "(3*2+x)/4",
+      "expected": 2
+    },
+    {
+      "input": 0,
+      "expression": "(3*2+x)/4",
+      "expected": 1.5
+    }
+  ],
+  "dice-total": [
+    {
+      "input": 2,
+      "expression": "sum(a+b==x for a in range(1,5) for b in range(1,5))",
+      "expected": 1
+    },
+    {
+      "input": 5,
+      "expression": "sum(a+b==x for a in range(1,5) for b in range(1,5))",
+      "expected": 4
+    },
+    {
+      "input": 8,
+      "expression": "sum(a+b==x for a in range(1,5) for b in range(1,5))",
+      "expected": 1
+    }
+  ],
+  "dice-distance": [
+    {
+      "input": 0,
+      "expression": "sum(abs(a-b)==x for a in range(1,4) for b in range(1,4))",
+      "expected": 3
+    },
+    {
+      "input": 1,
+      "expression": "sum(abs(a-b)==x for a in range(1,4) for b in range(1,4))",
+      "expected": 4
+    },
+    {
+      "input": 2,
+      "expression": "sum(abs(a-b)==x for a in range(1,4) for b in range(1,4))",
+      "expected": 2
+    }
+  ],
+  "dice-max": [
+    {
+      "input": 1,
+      "expression": "100*x*x/16",
+      "expected": 6.25
+    },
+    {
+      "input": 2,
+      "expression": "100*x*x/16",
+      "expected": 25
+    },
+    {
+      "input": 4,
+      "expression": "100*x*x/16",
+      "expected": 100
+    }
+  ],
+  "two-offices": [
+    {
+      "input": 2,
+      "expression": "x*(x-1)",
+      "expected": 2
+    },
+    {
+      "input": 4,
+      "expression": "x*(x-1)",
+      "expected": 12
+    },
+    {
+      "input": 5,
+      "expression": "x*(x-1)",
+      "expected": 20
+    }
+  ],
+  "pair-committee": [
+    {
+      "input": 2,
+      "expression": "x*(x-1)//2",
+      "expected": 1
+    },
+    {
+      "input": 4,
+      "expression": "x*(x-1)//2",
+      "expected": 6
+    },
+    {
+      "input": 6,
+      "expression": "x*(x-1)//2",
+      "expected": 15
+    }
+  ],
+  "fixed-chair": [
+    {
+      "input": 3,
+      "expression": "math.comb(x-1,2)",
+      "expected": 1
+    },
+    {
+      "input": 4,
+      "expression": "math.comb(x-1,2)",
+      "expected": 3
+    },
+    {
+      "input": 6,
+      "expression": "math.comb(x-1,2)",
+      "expected": 10
+    }
+  ],
+  "identical-pair": [
+    {
+      "input": 2,
+      "expression": "math.factorial(x)//2",
+      "expected": 1
+    },
+    {
+      "input": 3,
+      "expression": "math.factorial(x)//2",
+      "expected": 3
+    },
+    {
+      "input": 5,
+      "expression": "math.factorial(x)//2",
+      "expected": 60
+    }
+  ],
+  "two-colours-row": [
+    {
+      "input": [
+        2,
+        2
+      ],
+      "expression": "math.comb(sum(x),x[0])",
+      "expected": 6
+    },
+    {
+      "input": [
+        1,
+        3
+      ],
+      "expression": "math.comb(sum(x),x[0])",
+      "expected": 4
+    },
+    {
+      "input": [
+        0,
+        3
+      ],
+      "expression": "math.comb(sum(x),x[0])",
+      "expected": 1
+    }
+  ],
+  "anagram-stock": [
+    {
+      "input": "AABB",
+      "expression": "math.factorial(len(x))//math.prod(math.factorial(n) for n in Counter(x).values())",
+      "expected": 6
+    },
+    {
+      "input": "AAA",
+      "expression": "math.factorial(len(x))//math.prod(math.factorial(n) for n in Counter(x).values())",
+      "expected": 1
+    },
+    {
+      "input": "ABCD",
+      "expression": "math.factorial(len(x))//math.prod(math.factorial(n) for n in Counter(x).values())",
+      "expected": 24
+    }
+  ],
+  "force-pair": [
+    {
+      "input": 1,
+      "expression": "x+1",
+      "expected": 2
+    },
+    {
+      "input": 4,
+      "expression": "x+1",
+      "expected": 5
+    },
+    {
+      "input": 9,
+      "expression": "x+1",
+      "expected": 10
+    }
+  ],
+  "force-triple": [
+    {
+      "input": 2,
+      "expression": "2*x+1",
+      "expected": 5
+    },
+    {
+      "input": 5,
+      "expression": "2*x+1",
+      "expected": 11
+    },
+    {
+      "input": 8,
+      "expression": "2*x+1",
+      "expected": 17
+    }
+  ],
+  "largest-stack": [
+    {
+      "input": [
+        10,
+        3
+      ],
+      "expression": "(x[0]+x[1]-1)//x[1]",
+      "expected": 4
+    },
+    {
+      "input": [
+        12,
+        3
+      ],
+      "expression": "(x[0]+x[1]-1)//x[1]",
+      "expected": 4
+    },
+    {
+      "input": [
+        2,
+        5
+      ],
+      "expression": "(x[0]+x[1]-1)//x[1]",
+      "expected": 1
+    }
+  ],
+  "band-middle": [
+    {
+      "input": [
+        3,
+        9
+      ],
+      "expression": "x[1]-x[0]",
+      "expected": 6
+    },
+    {
+      "input": [
+        7,
+        7
+      ],
+      "expression": "x[1]-x[0]",
+      "expected": 0
+    },
+    {
+      "input": [
+        0,
+        5
+      ],
+      "expression": "x[1]-x[0]",
+      "expected": 5
+    }
+  ],
+  "band-audit": [
+    {
+      "input": [
+        0,
+        3,
+        3,
+        6
+      ],
+      "expression": "all(a<=b for a,b in zip(x,x[1:]))",
+      "expected": true
+    },
+    {
+      "input": [
+        2,
+        5,
+        4
+      ],
+      "expression": "all(a<=b for a,b in zip(x,x[1:]))",
+      "expected": false
+    },
+    {
+      "input": [
+        1
+      ],
+      "expression": "all(a<=b for a,b in zip(x,x[1:]))",
+      "expected": true
+    }
+  ],
+  "band-rank": [
+    {
+      "input": [
+        2,
+        5,
+        8,
+        9
+      ],
+      "expression": "1+sum(v<5 for v in x)",
+      "expected": 2
+    },
+    {
+      "input": [
+        0,
+        0,
+        4,
+        7
+      ],
+      "expression": "1+sum(v<5 for v in x)",
+      "expected": 4
+    },
+    {
+      "input": [
+        6,
+        6,
+        8,
+        9
+      ],
+      "expression": "1+sum(v<5 for v in x)",
+      "expected": 1
+    }
+  ],
+  "bin-index": [
+    {
+      "input": 9,
+      "expression": "x//10",
+      "expected": 0
+    },
+    {
+      "input": 10,
+      "expression": "x//10",
+      "expected": 1
+    },
+    {
+      "input": 29,
+      "expression": "x//10",
+      "expected": 2
+    }
+  ],
+  "bin-count": [
+    {
+      "input": [
+        4,
+        5,
+        9,
+        10
+      ],
+      "expression": "sum(5<=v<10 for v in x)",
+      "expected": 2
+    },
+    {
+      "input": [
+        10,
+        10
+      ],
+      "expression": "sum(5<=v<10 for v in x)",
+      "expected": 0
+    },
+    {
+      "input": [
+        5,
+        5,
+        6
+      ],
+      "expression": "sum(5<=v<10 for v in x)",
+      "expected": 3
+    }
+  ],
+  "bin-last": [
+    {
+      "input": 0,
+      "expression": "min(2,x//10)",
+      "expected": 0
+    },
+    {
+      "input": 20,
+      "expression": "min(2,x//10)",
+      "expected": 2
+    },
+    {
+      "input": 30,
+      "expression": "min(2,x//10)",
+      "expected": 2
+    }
+  ],
+  "slider-position": [
+    {
+      "input": 20,
+      "expression": "100*(x-20)/(60-20)",
+      "expected": 0
+    },
+    {
+      "input": 30,
+      "expression": "100*(x-20)/(60-20)",
+      "expected": 25
+    },
+    {
+      "input": 60,
+      "expression": "100*(x-20)/(60-20)",
+      "expected": 100
+    }
+  ],
+  "restore-slider": [
+    {
+      "input": 0,
+      "expression": "-10+40*x/100",
+      "expected": -10
+    },
+    {
+      "input": 25,
+      "expression": "-10+40*x/100",
+      "expected": 0
+    },
+    {
+      "input": 100,
+      "expression": "-10+40*x/100",
+      "expected": 30
+    }
+  ],
+  "clip-signal": [
+    {
+      "input": 6,
+      "expression": "min(100,max(0,100*(x-10)/20))",
+      "expected": 0
+    },
+    {
+      "input": 25,
+      "expression": "min(100,max(0,100*(x-10)/20))",
+      "expected": 75
+    },
+    {
+      "input": 40,
+      "expression": "min(100,max(0,100*(x-10)/20))",
+      "expected": 100
+    }
+  ],
+  "rank-location": [
+    {
+      "input": 4,
+      "expression": "(3*x+3)//4",
+      "expected": 3
+    },
+    {
+      "input": 5,
+      "expression": "(3*x+3)//4",
+      "expected": 4
+    },
+    {
+      "input": 10,
+      "expression": "(3*x+3)//4",
+      "expected": 8
+    }
+  ],
+  "quartile-card": [
+    {
+      "input": [
+        9,
+        2,
+        5,
+        1
+      ],
+      "expression": "sorted(x)[(len(x)+3)//4-1]",
+      "expected": 1
+    },
+    {
+      "input": [
+        9,
+        0,
+        8,
+        2,
+        4
+      ],
+      "expression": "sorted(x)[(len(x)+3)//4-1]",
+      "expected": 2
+    },
+    {
+      "input": [
+        7
+      ],
+      "expression": "sorted(x)[(len(x)+3)//4-1]",
+      "expected": 7
+    }
+  ],
+  "rank-ties": [
+    {
+      "input": [
+        2,
+        6,
+        6,
+        9
+      ],
+      "expression": "100*sum(v<=6 for v in x)/len(x)",
+      "expected": 75
+    },
+    {
+      "input": [
+        7,
+        8
+      ],
+      "expression": "100*sum(v<=6 for v in x)/len(x)",
+      "expected": 0
+    },
+    {
+      "input": [
+        6,
+        6
+      ],
+      "expression": "100*sum(v<=6 for v in x)/len(x)",
+      "expected": 100
+    }
+  ],
+  "grid-meter": [
+    {
+      "input": [
+        2,
+        -1
+      ],
+      "expression": "abs(x[0]-2)+abs(x[1]+1)",
+      "expected": 0
+    },
+    {
+      "input": [
+        -1,
+        3
+      ],
+      "expression": "abs(x[0]-2)+abs(x[1]+1)",
+      "expected": 7
+    },
+    {
+      "input": [
+        4,
+        -3
+      ],
+      "expression": "abs(x[0]-2)+abs(x[1]+1)",
+      "expected": 4
+    }
+  ],
+  "grid-radius": [
+    {
+      "input": [
+        2,
+        2
+      ],
+      "expression": "abs(x[0])+abs(x[1])<=4",
+      "expected": true
+    },
+    {
+      "input": [
+        3,
+        2
+      ],
+      "expression": "abs(x[0])+abs(x[1])<=4",
+      "expected": false
+    },
+    {
+      "input": [
+        -4,
+        0
+      ],
+      "expression": "abs(x[0])+abs(x[1])<=4",
+      "expected": true
+    }
+  ],
+  "exact-steps": [
+    {
+      "input": 2,
+      "expression": "x>=3 and (x-3)%2==0",
+      "expected": false
+    },
+    {
+      "input": 4,
+      "expression": "x>=3 and (x-3)%2==0",
+      "expected": false
+    },
+    {
+      "input": 7,
+      "expression": "x>=3 and (x-3)%2==0",
+      "expected": true
+    }
+  ],
+  "king-distance": [
+    {
+      "input": [
+        3,
+        3
+      ],
+      "expression": "max(abs(x[0]),abs(x[1]))",
+      "expected": 3
+    },
+    {
+      "input": [
+        2,
+        -5
+      ],
+      "expression": "max(abs(x[0]),abs(x[1]))",
+      "expected": 5
+    },
+    {
+      "input": [
+        0,
+        0
+      ],
+      "expression": "max(abs(x[0]),abs(x[1]))",
+      "expected": 0
+    }
+  ],
+  "diagonal-budget": [
+    {
+      "input": [
+        7,
+        3
+      ],
+      "expression": "min(abs(x[0]),abs(x[1]))",
+      "expected": 3
+    },
+    {
+      "input": [
+        -4,
+        4
+      ],
+      "expression": "min(abs(x[0]),abs(x[1]))",
+      "expected": 4
+    },
+    {
+      "input": [
+        0,
+        6
+      ],
+      "expression": "min(abs(x[0]),abs(x[1]))",
+      "expected": 0
+    }
+  ],
+  "square-reach": [
+    {
+      "input": 0,
+      "expression": "(2*x+1)**2",
+      "expected": 1
+    },
+    {
+      "input": 1,
+      "expression": "(2*x+1)**2",
+      "expected": 9
+    },
+    {
+      "input": 3,
+      "expression": "(2*x+1)**2",
+      "expected": 49
+    }
+  ],
+  "crop-width": [
+    {
+      "input": [
+        -3,
+        4
+      ],
+      "expression": "max(0,min(12,x[1])-max(0,x[0]))",
+      "expected": 4
+    },
+    {
+      "input": [
+        10,
+        16
+      ],
+      "expression": "max(0,min(12,x[1])-max(0,x[0]))",
+      "expected": 2
+    },
+    {
+      "input": [
+        12,
+        14
+      ],
+      "expression": "max(0,min(12,x[1])-max(0,x[0]))",
+      "expected": 0
+    }
+  ],
+  "crop-area": [
+    {
+      "input": [
+        0,
+        0
+      ],
+      "expression": "min(4,10-x[0])*min(3,8-x[1])",
+      "expected": 12
+    },
+    {
+      "input": [
+        8,
+        7
+      ],
+      "expression": "min(4,10-x[0])*min(3,8-x[1])",
+      "expected": 2
+    },
+    {
+      "input": [
+        10,
+        4
+      ],
+      "expression": "min(4,10-x[0])*min(3,8-x[1])",
+      "expected": 0
+    }
+  ],
+  "crop-padding": [
+    {
+      "input": [
+        6,
+        4
+      ],
+      "expression": "6*4-x[0]*x[1]",
+      "expected": 0
+    },
+    {
+      "input": [
+        3,
+        4
+      ],
+      "expression": "6*4-x[0]*x[1]",
+      "expected": 12
+    },
+    {
+      "input": [
+        5,
+        2
+      ],
+      "expression": "6*4-x[0]*x[1]",
+      "expected": 14
+    }
+  ],
+  "contain-ratio": [
+    {
+      "input": [
+        200,
+        80
+      ],
+      "expression": "min(x[0]/100,x[1]/50)",
+      "expected": 1.6
+    },
+    {
+      "input": [
+        50,
+        80
+      ],
+      "expression": "min(x[0]/100,x[1]/50)",
+      "expected": 0.5
+    },
+    {
+      "input": [
+        100,
+        50
+      ],
+      "expression": "min(x[0]/100,x[1]/50)",
+      "expected": 1
+    }
+  ],
+  "cover-ratio": [
+    {
+      "input": [
+        80,
+        80
+      ],
+      "expression": "max(x[0]/80,x[1]/40)",
+      "expected": 2
+    },
+    {
+      "input": [
+        160,
+        40
+      ],
+      "expression": "max(x[0]/80,x[1]/40)",
+      "expected": 2
+    },
+    {
+      "input": [
+        40,
+        20
+      ],
+      "expression": "max(x[0]/80,x[1]/40)",
+      "expected": 0.5
+    }
+  ],
+  "letterbox-bars": [
+    {
+      "input": 80,
+      "expression": "(x-80)/2",
+      "expected": 0
+    },
+    {
+      "input": 100,
+      "expression": "(x-80)/2",
+      "expected": 10
+    },
+    {
+      "input": 130,
+      "expression": "(x-80)/2",
+      "expected": 25
+    }
+  ],
+  "row-padding": [
+    {
+      "input": 1,
+      "expression": "(-3*x)%4",
+      "expected": 1
+    },
+    {
+      "input": 2,
+      "expression": "(-3*x)%4",
+      "expected": 2
+    },
+    {
+      "input": 4,
+      "expression": "(-3*x)%4",
+      "expected": 0
+    }
+  ],
+  "frame-bytes": [
+    {
+      "input": [
+        1,
+        3
+      ],
+      "expression": "((3*x[0]+3)//4)*4*x[1]",
+      "expected": 12
+    },
+    {
+      "input": [
+        4,
+        2
+      ],
+      "expression": "((3*x[0]+3)//4)*4*x[1]",
+      "expected": 24
+    },
+    {
+      "input": [
+        3,
+        2
+      ],
+      "expression": "((3*x[0]+3)//4)*4*x[1]",
+      "expected": 24
+    }
+  ],
+  "pixel-address": [
+    {
+      "input": [
+        0,
+        2
+      ],
+      "expression": "12*x[0]+3*x[1]",
+      "expected": 6
+    },
+    {
+      "input": [
+        1,
+        0
+      ],
+      "expression": "12*x[0]+3*x[1]",
+      "expected": 12
+    },
+    {
+      "input": [
+        2,
+        1
+      ],
+      "expression": "12*x[0]+3*x[1]",
+      "expected": 27
+    }
+  ],
+  "palette-bits": [
+    {
+      "input": 2,
+      "expression": "(x-1).bit_length()",
+      "expected": 1
+    },
+    {
+      "input": 16,
+      "expression": "(x-1).bit_length()",
+      "expected": 4
+    },
+    {
+      "input": 17,
+      "expression": "(x-1).bit_length()",
+      "expected": 5
+    }
+  ],
+  "palette-packed": [
+    {
+      "input": 3,
+      "expression": "(x+3)//4",
+      "expected": 1
+    },
+    {
+      "input": 4,
+      "expression": "(x+3)//4",
+      "expected": 1
+    },
+    {
+      "input": 9,
+      "expression": "(x+3)//4",
+      "expected": 3
+    }
+  ],
+  "palette-break": [
+    {
+      "input": 8,
+      "expression": "3*x-(x+24)",
+      "expected": -8
+    },
+    {
+      "input": 12,
+      "expression": "3*x-(x+24)",
+      "expected": 0
+    },
+    {
+      "input": 20,
+      "expression": "3*x-(x+24)",
+      "expected": 16
+    }
+  ],
+  "frame-start": [
+    {
+      "input": 1,
+      "expression": "(x-1)*1000/20",
+      "expected": 0
+    },
+    {
+      "input": 2,
+      "expression": "(x-1)*1000/20",
+      "expected": 50
+    },
+    {
+      "input": 21,
+      "expression": "(x-1)*1000/20",
+      "expected": 1000
+    }
+  ],
+  "clip-duration": [
+    {
+      "input": 1,
+      "expression": "x/25",
+      "expected": 0.04
+    },
+    {
+      "input": 25,
+      "expression": "x/25",
+      "expected": 1
+    },
+    {
+      "input": 75,
+      "expression": "x/25",
+      "expected": 3
+    }
+  ],
+  "frame-lookup": [
+    {
+      "input": 39,
+      "expression": "x//40+1",
+      "expected": 1
+    },
+    {
+      "input": 40,
+      "expression": "x//40+1",
+      "expected": 2
+    },
+    {
+      "input": 81,
+      "expression": "x//40+1",
+      "expected": 3
+    }
+  ],
+  "quant-code": [
+    {
+      "input": 1,
+      "expression": "(x+2)//4",
+      "expected": 0
+    },
+    {
+      "input": 2,
+      "expression": "(x+2)//4",
+      "expected": 1
+    },
+    {
+      "input": 11,
+      "expression": "(x+2)//4",
+      "expected": 3
+    }
+  ],
+  "quant-error": [
+    {
+      "input": 6,
+      "expression": "5*((x+2)//5)-x",
+      "expected": -1
+    },
+    {
+      "input": 8,
+      "expression": "5*((x+2)//5)-x",
+      "expected": 2
+    },
+    {
+      "input": 10,
+      "expression": "5*((x+2)//5)-x",
+      "expected": 0
+    }
+  ],
+  "saturate-level": [
+    {
+      "input": -2,
+      "expression": "max(0,min(7,x))",
+      "expected": 0
+    },
+    {
+      "input": 5,
+      "expression": "max(0,min(7,x))",
+      "expected": 5
+    },
+    {
+      "input": 10,
+      "expression": "max(0,min(7,x))",
+      "expected": 7
+    }
+  ],
+  "marquee-step": [
+    {
+      "input": "STOP",
+      "expression": "x[1:]+x[:1]",
+      "expected": "TOPS"
+    },
+    {
+      "input": "A",
+      "expression": "x[1:]+x[:1]",
+      "expected": "A"
+    },
+    {
+      "input": "",
+      "expression": "x[1:]+x[:1]",
+      "expected": ""
+    }
+  ],
+  "drum-offset": [
+    {
+      "input": 1,
+      "expression": "'ABCDE'[x%5:]+'ABCDE'[:x%5]",
+      "expected": "BCDEA"
+    },
+    {
+      "input": 5,
+      "expression": "'ABCDE'[x%5:]+'ABCDE'[:x%5]",
+      "expected": "ABCDE"
+    },
+    {
+      "input": 7,
+      "expression": "'ABCDE'[x%5:]+'ABCDE'[:x%5]",
+      "expected": "CDEAB"
+    }
+  ],
+  "rotation-check": [
+    {
+      "input": [
+        "ABCD",
+        "CDAB"
+      ],
+      "expression": "len(x[0])==len(x[1]) and x[1] in x[0]*2",
+      "expected": true
+    },
+    {
+      "input": [
+        "ABCD",
+        "DCBA"
+      ],
+      "expression": "len(x[0])==len(x[1]) and x[1] in x[0]*2",
+      "expected": false
+    },
+    {
+      "input": [
+        "ABA",
+        "AB"
+      ],
+      "expression": "len(x[0])==len(x[1]) and x[1] in x[0]*2",
+      "expected": false
+    }
+  ],
+  "mirror-exact": [
+    {
+      "input": "ABBA",
+      "expression": "x==x[::-1]",
+      "expected": true
+    },
+    {
+      "input": "aba!",
+      "expression": "x==x[::-1]",
+      "expected": false
+    },
+    {
+      "input": "X",
+      "expression": "x==x[::-1]",
+      "expected": true
+    }
+  ],
+  "mirror-repair": [
+    {
+      "input": "ABCA",
+      "expression": "sum(x[i]!=x[-1-i] for i in range(len(x)//2))",
+      "expected": 1
+    },
+    {
+      "input": "ABCD",
+      "expression": "sum(x[i]!=x[-1-i] for i in range(len(x)//2))",
+      "expected": 2
+    },
+    {
+      "input": "RADAR",
+      "expression": "sum(x[i]!=x[-1-i] for i in range(len(x)//2))",
+      "expected": 0
+    }
+  ],
+  "mirror-build": [
+    {
+      "input": "ABC",
+      "expression": "x+x[-2::-1]",
+      "expected": "ABCBA"
+    },
+    {
+      "input": "XY",
+      "expression": "x+x[-2::-1]",
+      "expected": "XYX"
+    },
+    {
+      "input": "K",
+      "expression": "x+x[-2::-1]",
+      "expected": "K"
+    }
+  ],
+  "edition-adds": [
+    {
+      "input": [
+        "AB",
+        "ABC"
+      ],
+      "expression": "len(set(x[1])-set(x[0]))",
+      "expected": 1
+    },
+    {
+      "input": [
+        "AAB",
+        "BA"
+      ],
+      "expression": "len(set(x[1])-set(x[0]))",
+      "expected": 0
+    },
+    {
+      "input": [
+        "",
+        "XY"
+      ],
+      "expression": "len(set(x[1])-set(x[0]))",
+      "expected": 2
+    }
+  ],
+  "edition-churn": [
+    {
+      "input": [
+        "AB",
+        "BC"
+      ],
+      "expression": "len(set(x[0])^set(x[1]))",
+      "expected": 2
+    },
+    {
+      "input": [
+        "ABC",
+        "CBA"
+      ],
+      "expression": "len(set(x[0])^set(x[1]))",
+      "expected": 0
+    },
+    {
+      "input": [
+        "A",
+        "BCD"
+      ],
+      "expression": "len(set(x[0])^set(x[1]))",
+      "expected": 4
+    }
+  ],
+  "edition-net": [
+    {
+      "input": [
+        "AB",
+        "CD"
+      ],
+      "expression": "len(set(x[1]))-len(set(x[0]))",
+      "expected": 0
+    },
+    {
+      "input": [
+        "ABC",
+        "C"
+      ],
+      "expression": "len(set(x[1]))-len(set(x[0]))",
+      "expected": -2
+    },
+    {
+      "input": [
+        "A",
+        "ABB"
+      ],
+      "expression": "len(set(x[1]))-len(set(x[0]))",
+      "expected": 1
+    }
+  ],
+  "order-short": [
+    {
+      "input": "AAA",
+      "expression": "sum((Counter(x)-Counter('AAB')).values())",
+      "expected": 1
+    },
+    {
+      "input": "AB",
+      "expression": "sum((Counter(x)-Counter('AAB')).values())",
+      "expected": 0
+    },
+    {
+      "input": "BBCC",
+      "expression": "sum((Counter(x)-Counter('AAB')).values())",
+      "expected": 3
+    }
+  ],
+  "kit-output": [
+    {
+      "input": "AAAABB",
+      "expression": "min(x.count('A')//2,x.count('B'))",
+      "expected": 2
+    },
+    {
+      "input": "AABBB",
+      "expression": "min(x.count('A')//2,x.count('B'))",
+      "expected": 1
+    },
+    {
+      "input": "BBB",
+      "expression": "min(x.count('A')//2,x.count('B'))",
+      "expected": 0
+    }
+  ],
+  "left-on-shelf": [
+    {
+      "input": "AAA",
+      "expression": "sum((Counter('AAABB')-Counter(x)).values())",
+      "expected": 2
+    },
+    {
+      "input": "BBBBC",
+      "expression": "sum((Counter('AAABB')-Counter(x)).values())",
+      "expected": 3
+    },
+    {
+      "input": "AB",
+      "expression": "sum((Counter('AAABB')-Counter(x)).values())",
+      "expected": 3
+    }
+  ],
+  "pair-window": [
+    {
+      "input": "AAA",
+      "expression": "sum(x[i:i+2]=='AA' for i in range(len(x)-1))",
+      "expected": 2
+    },
+    {
+      "input": "AAAA",
+      "expression": "sum(x[i:i+2]=='AA' for i in range(len(x)-1))",
+      "expected": 3
+    },
+    {
+      "input": "ABA",
+      "expression": "sum(x[i:i+2]=='AA' for i in range(len(x)-1))",
+      "expected": 0
+    }
+  ],
+  "triplet-vocab": [
+    {
+      "input": "ABABA",
+      "expression": "len({x[i:i+3] for i in range(len(x)-2)})",
+      "expected": 2
+    },
+    {
+      "input": "AAA",
+      "expression": "len({x[i:i+3] for i in range(len(x)-2)})",
+      "expected": 1
+    },
+    {
+      "input": "XY",
+      "expression": "len({x[i:i+3] for i in range(len(x)-2)})",
+      "expected": 0
+    }
+  ],
+  "window-coverage": [
+    {
+      "input": 0,
+      "expression": "sum(i<=x<i+3 for i in range(5))",
+      "expected": 1
+    },
+    {
+      "input": 3,
+      "expression": "sum(i<=x<i+3 for i in range(5))",
+      "expected": 3
+    },
+    {
+      "input": 6,
+      "expression": "sum(i<=x<i+3 for i in range(5))",
+      "expected": 1
+    }
+  ],
+  "column-load": [
+    {
+      "input": [
+        [
+          1,
+          2,
+          3
+        ],
+        [
+          4,
+          5,
+          6
+        ]
+      ],
+      "expression": "sum(row[1] for row in x)",
+      "expected": 7
+    },
+    {
+      "input": [
+        [
+          9,
+          0,
+          1
+        ]
+      ],
+      "expression": "sum(row[1] for row in x)",
+      "expected": 0
+    },
+    {
+      "input": [
+        [
+          2,
+          3,
+          4
+        ],
+        [
+          8,
+          3,
+          1
+        ]
+      ],
+      "expression": "sum(row[1] for row in x)",
+      "expected": 6
+    }
+  ],
+  "transpose-card": [
+    {
+      "input": [
+        [
+          1,
+          2
+        ],
+        [
+          3,
+          4
+        ]
+      ],
+      "expression": "list(zip(*x))",
+      "expected": [
+        [
+          1,
+          3
+        ],
+        [
+          2,
+          4
+        ]
+      ]
+    },
+    {
+      "input": [
+        [
+          5
+        ],
+        [
+          6
+        ]
+      ],
+      "expression": "list(zip(*x))",
+      "expected": [
+        [
+          5,
+          6
+        ]
+      ]
+    },
+    {
+      "input": [
+        [
+          0,
+          1,
+          2
+        ],
+        [
+          3,
+          4,
+          5
+        ]
+      ],
+      "expression": "list(zip(*x))",
+      "expected": [
+        [
+          0,
+          3
+        ],
+        [
+          1,
+          4
+        ],
+        [
+          2,
+          5
+        ]
+      ]
+    }
+  ],
+  "transpose-address": [
+    {
+      "input": [
+        0,
+        2
+      ],
+      "expression": "x[1]*2+x[0]",
+      "expected": 4
+    },
+    {
+      "input": [
+        1,
+        0
+      ],
+      "expression": "x[1]*2+x[0]",
+      "expected": 1
+    },
+    {
+      "input": [
+        1,
+        2
+      ],
+      "expression": "x[1]*2+x[0]",
+      "expected": 5
+    }
+  ],
+  "self-events": [
+    {
+      "input": [
+        [
+          1,
+          8
+        ],
+        [
+          2,
+          3
+        ]
+      ],
+      "expression": "sum(x[i][i] for i in range(len(x)))",
+      "expected": 4
+    },
+    {
+      "input": [
+        [
+          4
+        ]
+      ],
+      "expression": "sum(x[i][i] for i in range(len(x)))",
+      "expected": 4
+    },
+    {
+      "input": [
+        [
+          0,
+          2
+        ],
+        [
+          2,
+          0
+        ]
+      ],
+      "expression": "sum(x[i][i] for i in range(len(x)))",
+      "expected": 0
+    }
+  ],
+  "pair-once": [
+    {
+      "input": [
+        [
+          0,
+          2
+        ],
+        [
+          2,
+          0
+        ]
+      ],
+      "expression": "sum(x[i][j] for i in range(len(x)) for j in range(i+1,len(x)))",
+      "expected": 2
+    },
+    {
+      "input": [
+        [
+          0,
+          1,
+          3
+        ],
+        [
+          1,
+          0,
+          2
+        ],
+        [
+          3,
+          2,
+          0
+        ]
+      ],
+      "expression": "sum(x[i][j] for i in range(len(x)) for j in range(i+1,len(x)))",
+      "expected": 6
+    },
+    {
+      "input": [
+        [
+          0
+        ]
+      ],
+      "expression": "sum(x[i][j] for i in range(len(x)) for j in range(i+1,len(x)))",
+      "expected": 0
+    }
+  ],
+  "reciprocal-check": [
+    {
+      "input": [
+        [
+          0,
+          2
+        ],
+        [
+          2,
+          0
+        ]
+      ],
+      "expression": "all(x[i][j]==x[j][i] for i in range(len(x)) for j in range(i))",
+      "expected": true
+    },
+    {
+      "input": [
+        [
+          0,
+          2
+        ],
+        [
+          1,
+          0
+        ]
+      ],
+      "expression": "all(x[i][j]==x[j][i] for i in range(len(x)) for j in range(i))",
+      "expected": false
+    },
+    {
+      "input": [
+        [
+          5
+        ]
+      ],
+      "expression": "all(x[i][j]==x[j][i] for i in range(len(x)) for j in range(i))",
+      "expected": true
+    }
+  ],
+  "greedy-till": [
+    {
+      "input": 6,
+      "expression": "x//4+(x%4)//3+(x%4)%3",
+      "expected": 3
+    },
+    {
+      "input": 7,
+      "expression": "x//4+(x%4)//3+(x%4)%3",
+      "expected": 2
+    },
+    {
+      "input": 8,
+      "expression": "x//4+(x%4)//3+(x%4)%3",
+      "expected": 2
+    }
+  ],
+  "two-coin-test": [
+    {
+      "input": 6,
+      "expression": "any(a+b==x for a in (1,3,4) for b in (1,3,4))",
+      "expected": true
+    },
+    {
+      "input": 3,
+      "expression": "any(a+b==x for a in (1,3,4) for b in (1,3,4))",
+      "expected": false
+    },
+    {
+      "input": 8,
+      "expression": "any(a+b==x for a in (1,3,4) for b in (1,3,4))",
+      "expected": true
+    }
+  ],
+  "coin-lower-bound": [
+    {
+      "input": 6,
+      "expression": "(x+3)//4",
+      "expected": 2
+    },
+    {
+      "input": 8,
+      "expression": "(x+3)//4",
+      "expected": 2
+    },
+    {
+      "input": 9,
+      "expression": "(x+3)//4",
+      "expected": 3
+    }
+  ],
+  "weekday-shift": [
+    {
+      "input": 7,
+      "expression": "x%7",
+      "expected": 0
+    },
+    {
+      "input": 11,
+      "expression": "x%7",
+      "expected": 4
+    },
+    {
+      "input": -1,
+      "expression": "x%7",
+      "expected": 6
+    }
+  ],
+  "month-cross": [
+    {
+      "input": 1,
+      "expression": "(date(2024,3,x)-date(2024,2,27)).days",
+      "expected": 3
+    },
+    {
+      "input": 2,
+      "expression": "(date(2024,3,x)-date(2024,2,27)).days",
+      "expected": 4
+    },
+    {
+      "input": 5,
+      "expression": "(date(2024,3,x)-date(2024,2,27)).days",
+      "expected": 7
+    }
+  ],
+  "friday-count": [
+    {
+      "input": 1,
+      "expression": "sum((3+i)%7==4 for i in range(x))",
+      "expected": 0
+    },
+    {
+      "input": 2,
+      "expression": "sum((3+i)%7==4 for i in range(x))",
+      "expected": 1
+    },
+    {
+      "input": 10,
+      "expression": "sum((3+i)%7==4 for i in range(x))",
+      "expected": 2
+    }
+  ],
+  "free-minutes": [
+    {
+      "input": 7,
+      "expression": "max(0,x-10)",
+      "expected": 0
+    },
+    {
+      "input": 10,
+      "expression": "max(0,x-10)",
+      "expected": 0
+    },
+    {
+      "input": 24,
+      "expression": "max(0,x-10)",
+      "expected": 14
+    }
+  ],
+  "time-blocks": [
+    {
+      "input": 10,
+      "expression": "(max(0,x-10)+4)//5",
+      "expected": 0
+    },
+    {
+      "input": 15,
+      "expression": "(max(0,x-10)+4)//5",
+      "expected": 1
+    },
+    {
+      "input": 16,
+      "expression": "(max(0,x-10)+4)//5",
+      "expected": 2
+    }
+  ],
+  "cap-ledger": [
+    {
+      "input": 0,
+      "expression": "min(6,2*((x+14)//15))",
+      "expected": 0
+    },
+    {
+      "input": 16,
+      "expression": "min(6,2*((x+14)//15))",
+      "expected": 4
+    },
+    {
+      "input": 75,
+      "expression": "min(6,2*((x+14)//15))",
+      "expected": 6
+    }
+  ],
+  "batch-runtime": [
+    {
+      "input": 0,
+      "expression": "3*((x+3)//4)+x",
+      "expected": 0
+    },
+    {
+      "input": 4,
+      "expression": "3*((x+3)//4)+x",
+      "expected": 7
+    },
+    {
+      "input": 5,
+      "expression": "3*((x+3)//4)+x",
+      "expected": 11
+    }
+  ],
+  "batch-merge": [
+    {
+      "input": [
+        2,
+        3
+      ],
+      "expression": "4*((x[0]+5)//6+(x[1]+5)//6-(sum(x)+5)//6)",
+      "expected": 4
+    },
+    {
+      "input": [
+        6,
+        6
+      ],
+      "expression": "4*((x[0]+5)//6+(x[1]+5)//6-(sum(x)+5)//6)",
+      "expected": 0
+    },
+    {
+      "input": [
+        7,
+        5
+      ],
+      "expression": "4*((x[0]+5)//6+(x[1]+5)//6-(sum(x)+5)//6)",
+      "expected": 4
+    }
+  ],
+  "batch-capacity": [
+    {
+      "input": 7,
+      "expression": "3*(x//8)",
+      "expected": 0
+    },
+    {
+      "input": 8,
+      "expression": "3*(x//8)",
+      "expected": 3
+    },
+    {
+      "input": 25,
+      "expression": "3*(x//8)",
+      "expected": 9
+    }
+  ],
+  "parcel-class": [
+    {
+      "input": 2,
+      "expression": "5 if x<=2 else 8 if x<=5 else 12",
+      "expected": 5
+    },
+    {
+      "input": 5,
+      "expression": "5 if x<=2 else 8 if x<=5 else 12",
+      "expected": 8
+    },
+    {
+      "input": 6,
+      "expression": "5 if x<=2 else 8 if x<=5 else 12",
+      "expected": 12
+    }
+  ],
+  "marginal-units": [
+    {
+      "input": 2,
+      "expression": "4*min(x,3)+2*max(0,x-3)",
+      "expected": 8
+    },
+    {
+      "input": 3,
+      "expression": "4*min(x,3)+2*max(0,x-3)",
+      "expected": 12
+    },
+    {
+      "input": 5,
+      "expression": "4*min(x,3)+2*max(0,x-3)",
+      "expected": 16
+    }
+  ],
+  "threshold-rebate": [
+    {
+      "input": 19,
+      "expression": "x-(5 if x>=20 else 0)",
+      "expected": 19
+    },
+    {
+      "input": 20,
+      "expression": "x-(5 if x>=20 else 0)",
+      "expected": 15
+    },
+    {
+      "input": 26,
+      "expression": "x-(5 if x>=20 else 0)",
+      "expected": 21
+    }
+  ]
+}
