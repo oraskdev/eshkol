@@ -1,6 +1,6 @@
 {
-  "release": "29f1f31db9899fcefa6d0c687bca08e953956405",
-  "asOf": "2026-12-04T18:30:02.872658+00:00",
+  "release": "6f763beaf3b2672e72068a49f1915336da998281",
+  "asOf": "2026-12-04T19:30:06.298860+00:00",
   "site": "https://kitaalef.com",
   "requirement": "Ten distinct appropriate worksheets in each eligible age, subject, and named difficulty. All-level views deduplicate shared worksheets. Unmapped subjects require curriculum assessment.",
   "policy": "age-matched-source-v1",
@@ -33,11 +33,11 @@
   "eligiblePairCount": 435,
   "eligibleCoverage": {
     "total": 1740,
-    "passed": 285,
-    "below": 1455,
-    "empty": 1065
+    "passed": 292,
+    "below": 1448,
+    "empty": 1060
   },
-  "allLevelsMet": 123,
+  "allLevelsMet": 124,
   "snapshot": "worksheet-coverage-matrix.json",
   "liveCatalogue": "https://kitaalef.com/api/learning/worksheet-coverage",
   "publicSitemap": "https://kitaalef.com/sitemap.xml",
@@ -106,38 +106,40 @@
   ],
   "liveEditorialCounts": {
     "guides": 500,
-    "lessons": 526,
-    "worksheets": 1231,
+    "lessons": 527,
+    "worksheets": 1241,
     "games": 31,
     "toolsAndGames": 101,
     "calendarPages": 100,
     "institutions": 56,
     "healthyNewsSources": 114,
-    "publicPagesExcludingNews": 2477,
+    "publicPagesExcludingNews": 2488,
     "reviewedIntents": 824,
     "reviewedPhrases": 4739
   },
-  "uniquePublicCanonicals": 2904,
+  "uniquePublicCanonicals": 2915,
   "printRuntimeRelease": "29f1f31db9899fcefa6d0c687bca08e953956405",
   "latestBatch": {
-    "newArithmetic": 30,
-    "existingArithmeticPreviewsRepaired": 5,
-    "newLessons": 3,
-    "coloringSheets": 400,
-    "publicGamesVerified": 31
-  },
-  "nextArithmeticBatch": {
     "band": "ג",
     "subject": "חשבון",
+    "added": 10,
+    "gradedTasks": 40,
+    "newLessons": 1,
+    "verifiedPrintPages": 20,
+    "allLevelUnion": 11,
+    "receipts": "grade-three-arithmetic-live.json"
+  },
+  "nextArithmeticBatch": {
+    "band": "ד",
+    "subject": "חשבון",
+    "minimum": 10,
     "eligibleNamedLevelCounts": {
       "בסיס": 0,
-      "ביניים": 0,
-      "יישום": 1,
+      "ביניים": 2,
+      "יישום": 3,
       "העמקה": 0
     },
-    "minimum": 10,
-    "allLevelUnion": 1,
-    "candidateAgeSource": "https://pop.education.gov.il/sherutey-tiksuv-bachinuch/vod-broadcasts/brodcast-hebrew-12-5/math-2-3-grade-12-5-14/",
-    "handoff": "Author independent Grade 3 tasks with visible numbers and suitable extensions. Check every printed answer, preserve existing accepted resources, and re-read live coverage before choosing the count."
+    "allLevelUnion": 5,
+    "handoff": "Reconcile production before starting. Choose Grade 4-specific evidence and tasks, verify each answer, and review all four difficulties before publishing."
   }
 }
