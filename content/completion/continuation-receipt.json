@@ -1,31 +1,31 @@
 {
-  "asOf": "2026-12-04T11:24:04.666296+00:00",
-  "release": "d2f5227f997694364d704142efa15e580c6363e8",
-  "newsCycle": "2026-12-04T11:20:41.368Z",
+  "asOf": "2026-12-04T11:36:36.309149+00:00",
+  "release": "1aa87902d8d5b11fb0dcc76370b5adcd5f166508",
+  "newsCycle": "2026-12-04T11:33:13.600Z",
   "sourceCount": 114,
   "catalogue": {
     "guides": 500,
-    "lessons": 418,
-    "worksheets": 750,
+    "lessons": 421,
+    "worksheets": 759,
     "toolsAndGames": 101,
     "games": 31,
     "calendarPages": 100,
     "institutions": 56,
     "healthyNewsSources": 114,
-    "publicPagesExcludingNews": 1888,
+    "publicPagesExcludingNews": 1900,
     "reviewedIntents": 824,
     "reviewedPhrases": 4739
   },
   "remaining": {
     "guides": 0,
-    "lessons": 82,
-    "worksheets": 250,
+    "lessons": 79,
+    "worksheets": 241,
     "toolsAndGames": 0,
     "games": 0,
     "calendarPages": 0,
     "institutions": 0,
     "healthyNewsSources": 0,
-    "publicPagesExcludingNews": 312,
+    "publicPagesExcludingNews": 300,
     "reviewedIntents": 0,
     "reviewedPhrases": 0
   },
@@ -72,7 +72,8 @@
     "content/completion/learning-home-release.json",
     "content/completion/language-music-live.json",
     "content/completion/reading-science-live.json",
-    "content/completion/writing-craft-live.json"
+    "content/completion/writing-craft-live.json",
+    "content/completion/preschool-hands-on-live.json"
   ],
   "editorialMeteredUsd": 10.075326,
   "unsettledReservationsUsd": 0.381166,
@@ -88,7 +89,7 @@
     "resetsAt": "2026-12-05T00:00:00.000Z"
   },
   "sincePreviousObserved": {
-    "previousAsOf": "2026-12-04T11:12:11.032Z",
+    "previousAsOf": "2026-12-04T11:20:48.318Z",
     "lessons": 3,
     "worksheets": 9,
     "qualifyingPublicPages": 12
@@ -99,12 +100,9 @@
     "id": "Automation_e58f29f628588191a7618304ed85e1d5",
     "checkedStatus": "active",
     "timezone": "Asia/Jerusalem",
-    "localRunTimes": [
-      "04:10",
-      "10:10",
-      "16:10",
-      "22:10"
-    ]
+    "schedule": "FREQ=HOURLY;BYMINUTE=10;BYSECOND=0",
+    "nextRunAtVerification": "2026-12-04T14:10:00+02:00",
+    "stopCondition": "Pause only after all mandatory targets pass independent live verification."
   },
-  "providerStateAtCheck": "Live Render logs recorded budget pauses for worksheet and lesson authors. Atomic USD ceilings remain enabled. The worker retries and evaluates the next UTC spending window independently. News verification and public access continue."
+  "providerStateAtCheck": "Production meter sampled; the remaining daily allowance is below an author reservation. Included editorial runs can publish on the hourly schedule."
 }

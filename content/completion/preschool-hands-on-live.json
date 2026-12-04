@@ -1,0 +1,240 @@
+{
+  "release": "1aa87902d8d5b11fb0dcc76370b5adcd5f166508",
+  "checkedAt": "2026-12-04T11:33:35.197538+00:00",
+  "publicUrls": [
+    {
+      "url": "https://kitaalef.com/learn/kindergarten-one-place-one-guest",
+      "title": "שולחן הבובות: האם יש מקום לכל אורח גם כשהשורה מתפזרת?",
+      "http": 200,
+      "selfCanonical": true,
+      "category": "learning",
+      "primary": "https://ies.ed.gov/ncee/wwc/PracticeGuide/18",
+      "unauthenticatedDownloadStatus": null
+    },
+    {
+      "url": "https://kitaalef.com/learn/kindergarten-order-three-strips",
+      "title": "מה נכנס בין שני סרטים? מסדרים לפי אורך בגן",
+      "http": 200,
+      "selfCanonical": true,
+      "category": "learning",
+      "primary": "https://ies.ed.gov/ncee/wwc/PracticeGuide/18",
+      "unauthenticatedDownloadStatus": null
+    },
+    {
+      "url": "https://kitaalef.com/learn/kindergarten-story-word-from-action",
+      "title": "מה פירוש ״היסס״? מגלים מילה מתוך מעשה בסיפור",
+      "http": 200,
+      "selfCanonical": true,
+      "category": "learning",
+      "primary": "https://ies.ed.gov/ncee/wwc/PracticeGuide/30",
+      "unauthenticatedDownloadStatus": null
+    },
+    {
+      "url": "https://kitaalef.com/worksheets/kindergarten-seats-two-empty-ends",
+      "title": "למי חסר מקום? משחק שולחן בשלוש תמונות",
+      "http": 200,
+      "selfCanonical": true,
+      "category": "worksheets",
+      "primary": "https://ies.ed.gov/ncee/wwc/PracticeGuide/18",
+      "unauthenticatedDownloadStatus": 401
+    },
+    {
+      "url": "https://kitaalef.com/worksheets/kindergarten-plate-spacing",
+      "title": "צלחות מתרחקות: האם צריך להביא עוד מפית?",
+      "http": 200,
+      "selfCanonical": true,
+      "category": "worksheets",
+      "primary": "https://ies.ed.gov/ncee/wwc/PracticeGuide/18",
+      "unauthenticatedDownloadStatus": 401
+    },
+    {
+      "url": "https://kitaalef.com/worksheets/kindergarten-bus-swap-seats",
+      "title": "האוטובוס לא מתמלא כששני נוסעים מחליפים מקום",
+      "http": 200,
+      "selfCanonical": true,
+      "category": "worksheets",
+      "primary": "https://ies.ed.gov/ncee/wwc/PracticeGuide/18",
+      "unauthenticatedDownloadStatus": 401
+    },
+    {
+      "url": "https://kitaalef.com/worksheets/kindergarten-strip-start-line",
+      "title": "מתחילים באותו קו: איזה שביל נייר ארוך יותר?",
+      "http": 200,
+      "selfCanonical": true,
+      "category": "worksheets",
+      "primary": "https://ies.ed.gov/ncee/wwc/PracticeGuide/18",
+      "unauthenticatedDownloadStatus": 401
+    },
+    {
+      "url": "https://kitaalef.com/worksheets/kindergarten-between-two-strips",
+      "title": "מחפשים סרט ביניים לשלט",
+      "http": 200,
+      "selfCanonical": true,
+      "category": "worksheets",
+      "primary": "https://ies.ed.gov/ncee/wwc/PracticeGuide/18",
+      "unauthenticatedDownloadStatus": 401
+    },
+    {
+      "url": "https://kitaalef.com/worksheets/kindergarten-tied-ribbons",
+      "title": "שניים יכולים להיות באותו אורך: מצעד הסרטים",
+      "http": 200,
+      "selfCanonical": true,
+      "category": "worksheets",
+      "primary": "https://ies.ed.gov/ncee/wwc/PracticeGuide/18",
+      "unauthenticatedDownloadStatus": 401
+    },
+    {
+      "url": "https://kitaalef.com/worksheets/kindergarten-listen-hesitate",
+      "title": "שתי עצירות בדרך אל הספסל: מי עדיין בוחר?",
+      "http": 200,
+      "selfCanonical": true,
+      "category": "worksheets",
+      "primary": "https://ies.ed.gov/ncee/wwc/PracticeGuide/30",
+      "unauthenticatedDownloadStatus": 401
+    },
+    {
+      "url": "https://kitaalef.com/worksheets/kindergarten-whisper-or-call",
+      "title": "״לחשה״ ו״קראה בקול״: קול אחד לשתי סצנות",
+      "http": 200,
+      "selfCanonical": true,
+      "category": "worksheets",
+      "primary": "https://ies.ed.gov/ncee/wwc/PracticeGuide/30",
+      "unauthenticatedDownloadStatus": 401
+    },
+    {
+      "url": "https://kitaalef.com/worksheets/kindergarten-peek-or-watch",
+      "title": "״הציץ״ או ״התבונן״? בוחרים תיאור מדויק למחזה",
+      "http": 200,
+      "selfCanonical": true,
+      "category": "worksheets",
+      "primary": "https://ies.ed.gov/ncee/wwc/PracticeGuide/30",
+      "unauthenticatedDownloadStatus": 401
+    }
+  ],
+  "releaseSwitchPollFailures": {
+    "502": 15
+  },
+  "baselineAcceptance": {
+    "guides": 500,
+    "lessons": 418,
+    "worksheets": 750,
+    "games": 31,
+    "toolsAndGames": 101,
+    "calendarPages": 100,
+    "institutions": 56,
+    "healthyNewsSources": 114,
+    "publicPagesExcludingNews": 1888,
+    "reviewedIntents": 824,
+    "reviewedPhrases": 4739
+  },
+  "observedAcceptance": {
+    "guides": 500,
+    "lessons": 421,
+    "worksheets": 759,
+    "toolsAndGames": 101,
+    "games": 31,
+    "calendarPages": 100,
+    "institutions": 56,
+    "healthyNewsSources": 114,
+    "publicPagesExcludingNews": 1900,
+    "reviewedIntents": 824,
+    "reviewedPhrases": 4739
+  },
+  "submissionIndex": "https://kitaalef.com/sitemap.xml",
+  "sourceAndPdfReceipts": [
+    "preschool-hands-on-editorial.json",
+    "preschool-hands-on-print.json"
+  ],
+  "verifiedAt": "2026-12-04T11:36:36.309149+00:00",
+  "remaining": {
+    "guides": 0,
+    "lessons": 79,
+    "worksheets": 241,
+    "toolsAndGames": 0,
+    "games": 0,
+    "calendarPages": 0,
+    "institutions": 0,
+    "healthyNewsSources": 0,
+    "publicPagesExcludingNews": 300,
+    "reviewedIntents": 0,
+    "reviewedPhrases": 0
+  },
+  "targets": {
+    "guides": 500,
+    "lessons": 500,
+    "worksheets": 1000,
+    "toolsAndGames": 100,
+    "games": 30,
+    "calendarPages": 100,
+    "institutions": 40,
+    "healthyNewsSources": 100,
+    "publicPagesExcludingNews": 2200,
+    "reviewedIntents": 824,
+    "reviewedPhrases": 4739
+  },
+  "checks": {
+    "build": "passed",
+    "tsc": "passed",
+    "unitTests": 269,
+    "unitFiles": 19,
+    "allAnswerKeys": 27,
+    "authenticatedPrintIntegration": {
+      "worksheetPDFs": 9,
+      "studioPDFs": 6,
+      "verifiedPageFootersAndQRs": 30,
+      "crossAccountAndUnsignedRequests": "403"
+    },
+    "browserRegression": [
+      "Desktop, public SEO, all action guards, PDFs and classroom isolation passed.",
+      "Mobile email login, Google success and cancellation with selected rating, scroll, URL and consented conversion passed.",
+      "Standalone app window: anonymous browsing, dismissal, email resume, print continuation, session, service worker and offline fallback passed."
+    ],
+    "xmlSchemaDocuments": 15,
+    "sitemapCategoryCounts": {
+      "https://kitaalef.com/sitemaps/site.xml": 23,
+      "https://kitaalef.com/sitemaps/learning.xml": 422,
+      "https://kitaalef.com/sitemaps/worksheets.xml": 760,
+      "https://kitaalef.com/sitemaps/kindergarten.xml": 1,
+      "https://kitaalef.com/sitemaps/teachers.xml": 7,
+      "https://kitaalef.com/sitemaps/parents.xml": 1,
+      "https://kitaalef.com/sitemaps/students.xml": 1,
+      "https://kitaalef.com/sitemaps/exams.xml": 2,
+      "https://kitaalef.com/sitemaps/games.xml": 32,
+      "https://kitaalef.com/sitemaps/tools.xml": 72,
+      "https://kitaalef.com/sitemaps/calendar.xml": 101,
+      "https://kitaalef.com/sitemaps/magazine.xml": 501,
+      "https://kitaalef.com/sitemaps/news.xml": 2,
+      "https://kitaalef.com/sitemaps/recent-news.xml": 2
+    },
+    "allPublicCanonicalsFetched": 1925,
+    "sitemapUniqueUrls": 1925,
+    "siteCrawl": {
+      "duplicateTitles": 0,
+      "duplicateBodies": 0,
+      "blocked": 0,
+      "unreachableFromHome": 0
+    },
+    "printVisualSample": "The first paper strip page was rasterized: the real grid visibly contains three and four inked units, offset from one another, separate answer space, readable adult prompts, source footer and QR."
+  },
+  "operational": {
+    "renderDeployId": "dep-dc9a8g60tbcc73dck9j0",
+    "newsCycleAtCheck": "2026-12-04T11:33:13.600Z",
+    "editorialBilledUsd": 10.075326,
+    "unsettledEditorialReserveUsd": 0.381166,
+    "editorialProviderRequestDelta": 0,
+    "meteredRequestsForThisManuallyWrittenBatch": 0,
+    "currentUtcDayLedger": {
+      "utcDate": "2026-12-04",
+      "billed": 7.745735,
+      "unsettledReserve": 0.251914,
+      "availableAfterReservations": 0.002351,
+      "resetsAt": "2026-12-05T00:00:00.000Z"
+    },
+    "ceilingsUsd": {
+      "campaign": 35,
+      "daily": 8
+    },
+    "automationId": "Automation_e58f29f628588191a7618304ed85e1d5",
+    "continuation": "active"
+  }
+}
