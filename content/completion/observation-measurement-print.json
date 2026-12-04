@@ -1,0 +1,186 @@
+{
+  "checkedAt": "2026-12-04T12:27:05.789Z",
+  "scope": "Authenticated downloads on the isolated production build and synthetic local PostgreSQL. Public canonicals verified separately.",
+  "rows": [
+    {
+      "url": "https://kitaalef.com/worksheets/unit-train-joints",
+      "bytes": 99997,
+      "sha256": "b9718194826f083ce60fa1b066afc4c079a341e85316224d1d73dc7e62ec30fc",
+      "pages": 2,
+      "verifiedQrFooters": 2,
+      "reference": "https://ies.ed.gov/ncee/WWC/Docs/PracticeGuide/early_math_pg_111313.pdf",
+      "cacheControl": "private, no-store"
+    },
+    {
+      "url": "https://kitaalef.com/worksheets/unit-gap-and-overlap",
+      "bytes": 99112,
+      "sha256": "c1fed8afecf3ed3bfff84b916d536ad8eed579cd855334b72896ad18cceb039e",
+      "pages": 2,
+      "verifiedQrFooters": 2,
+      "reference": "https://ies.ed.gov/ncee/WWC/Docs/PracticeGuide/early_math_pg_111313.pdf",
+      "cacheControl": "private, no-store"
+    },
+    {
+      "url": "https://kitaalef.com/worksheets/unit-exchange-two-tickets",
+      "bytes": 98898,
+      "sha256": "1c4fe42c1020cf868fdcd12ef2af72d371416d8ddf675d9e0b18ca186c244305",
+      "pages": 2,
+      "verifiedQrFooters": 2,
+      "reference": "https://ies.ed.gov/ncee/WWC/Docs/PracticeGuide/early_math_pg_111313.pdf",
+      "cacheControl": "private, no-store"
+    },
+    {
+      "url": "https://kitaalef.com/worksheets/unit-last-piece-does-not-fit",
+      "bytes": 98528,
+      "sha256": "7d76e149b044de52dce7f30cb12b78e66d91d48f1486a1bf15a5faa491f201b1",
+      "pages": 2,
+      "verifiedQrFooters": 2,
+      "reference": "https://ies.ed.gov/ncee/WWC/Docs/PracticeGuide/early_math_pg_111313.pdf",
+      "cacheControl": "private, no-store"
+    },
+    {
+      "url": "https://kitaalef.com/worksheets/punctuation-key-return",
+      "bytes": 98974,
+      "sha256": "56fda5b2d07f1d3bab01bce3f9ed6f6401a1f1a37341a5e0e6395356c9d4b5fc",
+      "pages": 2,
+      "verifiedQrFooters": 2,
+      "reference": "https://hebrew-academy.org.il/topic/hahlatot/punctuation/",
+      "cacheControl": "private, no-store"
+    },
+    {
+      "url": "https://kitaalef.com/worksheets/punctuation-who-is-asking",
+      "bytes": 98426,
+      "sha256": "33be9bd92ad05d851d6784fc2654dc6d76d623d111d95d068462c0a7a8ce416b",
+      "pages": 2,
+      "verifiedQrFooters": 2,
+      "reference": "https://hebrew-academy.org.il/topic/hahlatot/punctuation/",
+      "cacheControl": "private, no-store"
+    },
+    {
+      "url": "https://kitaalef.com/worksheets/punctuation-stage-call",
+      "bytes": 99088,
+      "sha256": "81131156613f6f6302487032a790e14ab8d1639eaf9797447bd0c58cd1dc1e43",
+      "pages": 2,
+      "verifiedQrFooters": 2,
+      "reference": "https://hebrew-academy.org.il/topic/hahlatot/punctuation/",
+      "cacheControl": "private, no-store"
+    },
+    {
+      "url": "https://kitaalef.com/worksheets/punctuation-split-a-delivery-note",
+      "bytes": 100867,
+      "sha256": "81ec8c158145c44f8e550dcea2798d4be3805ecc6b639bf339e5a69c45207405",
+      "pages": 2,
+      "verifiedQrFooters": 2,
+      "reference": "https://hebrew-academy.org.il/topic/hahlatot/punctuation/",
+      "cacheControl": "private, no-store"
+    },
+    {
+      "url": "https://kitaalef.com/worksheets/weather-two-clocks",
+      "bytes": 98049,
+      "sha256": "e2915ea9987c41b76f8b09036c10bf57e26abe7c9ee4203e2e3964b4f402ac4b",
+      "pages": 2,
+      "verifiedQrFooters": 2,
+      "reference": "https://ims.gov.il/he/Forecasts",
+      "cacheControl": "private, no-store"
+    },
+    {
+      "url": "https://kitaalef.com/worksheets/weather-place-on-card",
+      "bytes": 98439,
+      "sha256": "e4136dc9b61cfa5ef691f75b9b4369e3376a73fb44f44e2b46bc8469dcedd687",
+      "pages": 2,
+      "verifiedQrFooters": 2,
+      "reference": "https://ims.gov.il/he/Forecasts",
+      "cacheControl": "private, no-store"
+    },
+    {
+      "url": "https://kitaalef.com/worksheets/weather-feeling-or-thermometer",
+      "bytes": 98414,
+      "sha256": "7bbd451cb484e68dd689abc1582a3ca711c9ae6019426f48b19305fccdd439d7",
+      "pages": 2,
+      "verifiedQrFooters": 2,
+      "reference": "https://ims.gov.il/he/Forecasts",
+      "cacheControl": "private, no-store"
+    },
+    {
+      "url": "https://kitaalef.com/worksheets/weather-missing-observer",
+      "bytes": 100078,
+      "sha256": "44f58b9fd9d5e6278170492848a33cfb682b9f7c4f6841f9234a7e260a866812",
+      "pages": 2,
+      "verifiedQrFooters": 2,
+      "reference": "https://ims.gov.il/he/Forecasts",
+      "cacheControl": "private, no-store"
+    },
+    {
+      "url": "https://kitaalef.com/worksheets/seed-diary-first-seen",
+      "bytes": 100197,
+      "sha256": "ecc3140fd58ad4ff5b999c3a3d8be55e35446c6e943ab43d79358b8dfcbcead2",
+      "pages": 2,
+      "verifiedQrFooters": 2,
+      "reference": "https://extension.umn.edu/garden-and-home/yard-and-garden/gardening-in-minnesota/starting-seeds-indoors",
+      "cacheControl": "private, no-store"
+    },
+    {
+      "url": "https://kitaalef.com/worksheets/seed-diary-gap-in-visits",
+      "bytes": 99701,
+      "sha256": "262b1d05954eb0c20b1f1dcc9036e3df6f5d00683074c288dec0047b4f7ae039",
+      "pages": 2,
+      "verifiedQrFooters": 2,
+      "reference": "https://extension.umn.edu/garden-and-home/yard-and-garden/gardening-in-minnesota/starting-seeds-indoors",
+      "cacheControl": "private, no-store"
+    },
+    {
+      "url": "https://kitaalef.com/worksheets/seed-trays-share-of-start",
+      "bytes": 99086,
+      "sha256": "6683904907bd6916e6c1e8d8547bc70acb21d401f5443ab67263b9b765799c09",
+      "pages": 2,
+      "verifiedQrFooters": 2,
+      "reference": "https://extension.umn.edu/garden-and-home/yard-and-garden/gardening-in-minnesota/starting-seeds-indoors",
+      "cacheControl": "private, no-store"
+    },
+    {
+      "url": "https://kitaalef.com/worksheets/seed-one-test-two-conditions",
+      "bytes": 99313,
+      "sha256": "30ecc9048348f6554784494b9f1578c3cbf6ef00a92ac064712674e15cdac592",
+      "pages": 2,
+      "verifiedQrFooters": 2,
+      "reference": "https://extension.umn.edu/garden-and-home/yard-and-garden/gardening-in-minnesota/starting-seeds-indoors",
+      "cacheControl": "private, no-store"
+    },
+    {
+      "url": "https://kitaalef.com/worksheets/alpha-poster-readout",
+      "bytes": 98753,
+      "sha256": "5c66a831eac966bb9b91f07d762cbdd1bffc9c4fb2d3f093e3eaafc2c8e8a0e5",
+      "pages": 2,
+      "verifiedQrFooters": 2,
+      "reference": "https://www.w3.org/TR/compositing-1/",
+      "cacheControl": "private, no-store"
+    },
+    {
+      "url": "https://kitaalef.com/worksheets/alpha-reverse-overlay-order",
+      "bytes": 98743,
+      "sha256": "ad38af866a7b3b31542ec08e6cee3820a30143b97777b266b620cf5f44b5fb7c",
+      "pages": 2,
+      "verifiedQrFooters": 2,
+      "reference": "https://www.w3.org/TR/compositing-1/",
+      "cacheControl": "private, no-store"
+    },
+    {
+      "url": "https://kitaalef.com/worksheets/alpha-coverage-not-a-sum",
+      "bytes": 98821,
+      "sha256": "c81f1eae1869f76375d78ea19e524ce48d685b40a6fb31ddcfd2cc3adca020e5",
+      "pages": 2,
+      "verifiedQrFooters": 2,
+      "reference": "https://www.w3.org/TR/compositing-1/",
+      "cacheControl": "private, no-store"
+    },
+    {
+      "url": "https://kitaalef.com/worksheets/alpha-premultiplied-input-ticket",
+      "bytes": 102148,
+      "sha256": "9d3855cc8d8d93a70d4e9a9bdb155bc2afb8c8d89a86147c6105eed014dc9819",
+      "pages": 2,
+      "verifiedQrFooters": 2,
+      "reference": "https://www.w3.org/TR/compositing-1/",
+      "cacheControl": "private, no-store"
+    }
+  ]
+}

@@ -632,5 +632,85 @@
     "url": "https://ies.ed.gov/ncee/wwc/PracticeGuide/30",
     "checkedAt": "2026-12-04",
     "sourceSha256": "654c07820980c73d8b2f0c1d4cb3516abc20776bbf41e1dfd4ba82411ed69c70"
+  },
+  {
+    "lesson": "grade-one-repeat-a-length-unit",
+    "sheets": [
+      "unit-train-joints",
+      "unit-gap-and-overlap",
+      "unit-exchange-two-tickets",
+      "unit-last-piece-does-not-fit"
+    ],
+    "issuer": "המכון למדעי החינוך בארצות הברית",
+    "title": "ללמד מתמטיקה בגיל הרך: מדידה ביחידות לא תקניות",
+    "scope": "ההמלצה על מדידה כוללת שימוש ביחידות לא תקניות. הכרטיסים, המשבצות והפתרונות נכתבו כאן לתרגול בכיתה א׳.",
+    "printLabel": "IES: early mathematics",
+    "url": "https://ies.ed.gov/ncee/WWC/Docs/PracticeGuide/early_math_pg_111313.pdf",
+    "checkedAt": "2026-12-04",
+    "sourceSha256": "2cb8b9d2e406c72107c435bbbecf6a6f7101cb1e07cefb1fd8dd96f59aeb03bf"
+  },
+  {
+    "lesson": "grade-two-punctuation-message-desk",
+    "sheets": [
+      "punctuation-key-return",
+      "punctuation-who-is-asking",
+      "punctuation-stage-call",
+      "punctuation-split-a-delivery-note"
+    ],
+    "issuer": "האקדמיה ללשון העברית",
+    "title": "כללי הפיסוק: נקודה, סימן שאלה וסימן קריאה",
+    "scope": "כללי האקדמיה מבחינים בין שאלה ישירה לעקיפה ומסבירים את סימני הסיום. הפתקים והוראות הביצוע נכתבו לשיעור.",
+    "printLabel": "Hebrew Academy: punctuation",
+    "url": "https://hebrew-academy.org.il/topic/hahlatot/punctuation/",
+    "checkedAt": "2026-12-04",
+    "sourceSha256": "c9b057d9ed0919c99870b13ca20fd61ddbb361122cafbf811a0af0a2419d8978"
+  },
+  {
+    "lesson": "grade-two-weather-record-versus-forecast",
+    "sheets": [
+      "weather-two-clocks",
+      "weather-place-on-card",
+      "weather-feeling-or-thermometer",
+      "weather-missing-observer"
+    ],
+    "issuer": "השירות המטאורולוגי הישראלי",
+    "title": "התחזית של השירות המטאורולוגי הישראלי",
+    "scope": "כאן אפשר לעיין בתחזית ליישוב. כל מזג האוויר, השעות והערכים המופיעים בתרגילים הם תרחישי לימוד מקוריים.",
+    "printLabel": "IMS: forecasts",
+    "url": "https://ims.gov.il/he/Forecasts",
+    "checkedAt": "2026-12-04",
+    "sourceSha256": "312592b50d70b5181b15cd84aa631aead381302a55d168f2baca038aed6fc565"
+  },
+  {
+    "lesson": "seed-diary-count-germination",
+    "sheets": [
+      "seed-diary-first-seen",
+      "seed-diary-gap-in-visits",
+      "seed-trays-share-of-start",
+      "seed-one-test-two-conditions"
+    ],
+    "issuer": "שירות ההדרכה של אוניברסיטת מינסוטה",
+    "title": "הנבטת זרעים וגידול שתילים",
+    "scope": "המקור מציג מעקב אחר הנבטה ושתילים. השורשון הנראה הוא סף התצפית שקבענו ביומני התרגול, והנתונים בדויים לצורך הלמידה.",
+    "printLabel": "UMN Extension: starting seeds",
+    "url": "https://extension.umn.edu/garden-and-home/yard-and-garden/gardening-in-minnesota/starting-seeds-indoors",
+    "checkedAt": "2026-12-04",
+    "sourceSha256": "fd18d2378fb59f5aa0822220ace1162a0a6b34a8550a4fdc8e10b7b67d456bf5"
+  },
+  {
+    "lesson": "source-over-opacity-pixel",
+    "sheets": [
+      "alpha-poster-readout",
+      "alpha-reverse-overlay-order",
+      "alpha-coverage-not-a-sum",
+      "alpha-premultiplied-input-ticket"
+    ],
+    "issuer": "W3C",
+    "title": "הרכבת שכבות צבע ושקיפות",
+    "scope": "המפרט מגדיר הרכבת מקור מעל רקע ותרומות צבע מוכפלות באלפא. ערכי הערוצים והתרגילים בשיעור מקוריים.",
+    "printLabel": "W3C: alpha compositing",
+    "url": "https://www.w3.org/TR/compositing-1/",
+    "checkedAt": "2026-12-04",
+    "sourceSha256": "0fb91119308e706a5e4df368a91fa3b43cd5fe8cd8f192418b2df0a30ba8a62b"
   }
 ]
