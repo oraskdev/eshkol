@@ -1,3 +1,4 @@
+import Link from "next/link";
 import { requireZone } from "@/lib/auth/session";
 import { prisma } from "@/lib/db";
 import { allPublicPaths } from "@/lib/public-site";
@@ -8,6 +9,13 @@ export const metadata = {
   title: "ביצועים בחיפוש",
   robots: { index: false, follow: false },
 };
+type GrowthRow = {name:string; impressions:number; clicks:number; ctr:number; position:number};
+function SearchRows({rows, pages=false}: {rows:GrowthRow[]; pages?:boolean}) {
+  if(!rows.length) return <p>אין עדיין נתונים זמינים בטווח הזה.</p>;
+  return <div className="overflow-x-auto"><table className="table-admin"><thead><tr><th>{pages?"עמוד":"ביטוי חיפוש"}</th><th>חשיפות</th><th>קליקים</th><th>CTR</th><th>מיקום ממוצע</th></tr></thead><tbody>
+    {rows.map(r=><tr key={r.name}><td dir="auto" className="break-all">{pages?<Link href={r.name} target="_blank" rel="noopener">{r.name}</Link>:r.name}</td><td>{r.impressions.toLocaleString("he-IL")}</td><td>{r.clicks.toLocaleString("he-IL")}</td><td>{r.ctr.toFixed(2)}%</td><td>{r.position.toFixed(1)}</td></tr>)}
+  </tbody></table></div>;
+}
 export default async function Page({
   searchParams,
 }: {
@@ -28,6 +36,7 @@ export default async function Page({
   return (
     <section>
       <h1>ביצועים בחיפוש Google</h1>
+      <p><Link href="/admin/growth">חזרה למרכז הצמיחה הארצי ←</Link></p>
       {report.status !== "available" ? (
         <p>
           {report.status === "unconfigured"
@@ -63,6 +72,14 @@ export default async function Page({
               ))}
             </tbody>
           </table>
+          <h2>ביטויי חיפוש שנמדדו בפועל</h2>
+          <p>חשיפות וקליקים מסכומי שורות עמוד וביטוי שהתקבלו מ־Google; הנתונים אינם הערכת נפח חיפוש בשוק.</p>
+          <SearchRows rows={report.topQueries}/>
+          <h2>עמודי נחיתה מובילים בחיפוש</h2>
+          <SearchRows rows={report.topPages} pages/>
+          <h2>הזדמנויות לשיפור מיקום ותוכן</h2>
+          <p>עמודים עם 20 חשיפות לפחות ומיקום ממוצע 4–20. זו הצעת תעדוף לבדיקה, לא תחזית דירוג; בדקו כוונה, כותרת, עומק וקישורים פנימיים.</p>
+          <SearchRows rows={report.opportunities} pages/>
           <h2>כוונות חיפוש משותפות למספר עמודים</h2>
           <p>
             ההתאמה מבוססת על ביטויים ברשימת המחקר. הופעה במספר עמודים מצדיקה
