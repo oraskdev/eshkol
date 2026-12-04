@@ -1,3 +1,4 @@
+import { classroomGame } from "@/lib/games/catalog-row";
 import Link from "next/link";
 import { notFound } from "next/navigation";
 import { prisma } from "@/lib/db";
@@ -17,7 +18,7 @@ export default async function GamePage({ params }: { params: Promise<{ slug: str
   const { auth, room, child } = await getWorldContext();
   const def = getGame(slug);
   if (!def) notFound();
-  const row = await prisma.game.findUnique({ where: { slug } });
+  const row = await classroomGame(def);
   if (!def.playable || !row?.isEnabled) {
     return (
       <EmptyState emoji={def.emoji} title={`${def.titleHe} — בקרוב!`} text="המשחק הזה עוד בהכנה. בינתיים יש עוד המון משחקים שמחכים לך.">
