@@ -1,3 +1,4 @@
+import { discoverFromGuide } from "./guide-learning-research";
 import { createHash } from "node:crypto";
 import { readFileSync } from "node:fs";
 import { z } from "zod";
@@ -29,7 +30,14 @@ const eligibleBands = [
 const brief = z.object({
   slug: z.string().regex(/^[a-z][a-z0-9-]{4,49}$/),
   title: z.string().min(6).max(110),
-  subject: z.enum([...quantitativeSubjects, ...literacySubjects]),
+  subject: z.string().min(3).max(65),
+  sourceGuide: z
+    .object({
+      slug: z.string().regex(/^[a-z0-9-]+$/),
+      title: z.string(),
+      version: z.string().startsWith("edition-"),
+    })
+    .optional(),
   band: z.enum(eligibleBands),
   fact: z.string().min(70).max(650),
 });
@@ -294,7 +302,8 @@ export async function replenishLearningBriefs(
         },
     );
   const slot = Math.floor(Date.now() / 180000);
-  const reading = slot % 2 === 1;
+  const guideResearch = slot % 3 === 0;
+  const reading = slot % 3 === 1;
   const focus = reading
     ? /עברית|כתיב|תחביר|מיל[הוי]|קריא[הת]|לשון|שפה|אנגלית|פועל|חרוז|סיפור|טקסט|טיעון|פסקה|אותיות|הבעה|ניסוח|סיכום|אוריינות/
     : /חשבון|כפל|חילוק|מספר|פונקצי|סדרה|הסתברות|סטטיסטי|שברים|משווא|גאומטר|ממוצע|נגזרת|חזקות|מדידה|פיזיקה|אלגברה|בעיות מילוליות/;
@@ -304,8 +313,13 @@ export async function replenishLearningBriefs(
       !d.canonical &&
       focus.test(d.primary),
   );
-  if (!pending.length) return;
-  const key = (reading ? "research-reading-" : "research-quantitative-") + slot;
+  if (!guideResearch && !pending.length) return;
+  const key =
+    (guideResearch
+      ? "research-primary-guide-"
+      : reading
+        ? "research-reading-"
+        : "research-quantitative-") + slot;
   const held = await db.editorialOpportunity.createMany({
     data: [
       {
@@ -338,6 +352,25 @@ export async function replenishLearningBriefs(
     schoolBands,
   });
   try {
+    if (guideResearch) {
+      const approved = await discoverFromGuide(
+        db,
+        key,
+        slot,
+        titles,
+        schoolBands,
+        decisions,
+      );
+      console.info("Verified guide-derived curriculum objectives", approved);
+      await db.editorialOpportunity.update({
+        where: { key },
+        data: {
+          state: "FINISHED",
+          reason: JSON.stringify({ mode: "source-guides", approved }),
+        },
+      });
+      return;
+    }
     if (reading) {
       await researchReading(
         db,

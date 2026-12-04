@@ -34,6 +34,9 @@ export default async function ResourcePage({ params }: Props) {
     inLanguage: "he",
     educationalLevel: r.band,
     teaches: r.subject,
+    ...(r.sourceGuide
+      ? { isBasedOn: SITE + "/magazine/" + r.sourceGuide.slug }
+      : {}),
     url: SITE + "/learn/" + r.slug,
   };
   return (
@@ -78,6 +81,14 @@ export default async function ResourcePage({ params }: Props) {
           </section>
         )}
         <DataCitation slug={r.slug} />
+        {r.sourceGuide && (
+          <p>
+            למדריך ההוראה הקשור ·{" "}
+            <Link href={"/magazine/" + r.sourceGuide.slug}>
+              {r.sourceGuide.title}
+            </Link>
+          </p>
+        )}
         <ResourceActions
           slug={r.slug}
           title={r.title}
