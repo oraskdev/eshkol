@@ -1,5 +1,25 @@
 # KitaAlef · Production, content and SEO acceptance
 
+## Measurement lessons and preview reporting
+
+Deployment `dep-dc9n7mq9lscs739phkh0` serves `102a6abdb64fb66e439c3f5130e0c11eb8818c5d` as of 2026-12-05T02:22:06.255093Z. Three original Hebrew measurement lessons now offer anonymous reading and actual printable previews. Each contains classroom instructions, a numerical example, three worked steps, a check, a reference and an interactive problem.
+
+| Canonical lesson | Independently calculated quiz answer | Signed print pages |
+| --- | --- | --- |
+| https://kitaalef.com/learn/mass-without-container | 250 גרם | 2 |
+| https://kitaalef.com/learn/paper-stack-thickness | 0.1 מילימטר | 2 |
+| https://kitaalef.com/learn/graduated-jug-intervals | 60 מיליליטר | 2 |
+
+The national administrator can rank consented preview image failures or manual enlargement events by public page, filter by section and UTC date, and export the displayed rows. The report suppresses totals below three for the selected event and shows up to 25 published pages. Counts refer to events on the host page. The dashboard and CSV both require national authorization. The screenshots of private views use a separate database with synthetic roles.
+
+The elementary lessons use the existing measurement subject. The secondary experiment uses science. The worksheet selection matrix was reconciled against its pre-release baseline. A dedicated secondary measurement subject remains an open curriculum review item.
+
+Production verification covered 16 public screens at five widths, installed PWA navigation, server-enforced action gates, live quiz answers, six signed print pages and six decoded canonical QR footers. A temporary HTTP 502 during the Render rollout affected the initial sitemap and authentication probes. Both passed after the release became healthy. All 2,966 canonical pages passed the current crawl. The build prepared 1,188 printable pairs. TypeScript, 299 automated tests and the local browser regression suite passed. GitHub's hosted browser job remained blocked by its account billing lock. Private Google and Bing metrics, real provider invoices and authenticated production dashboard captures were unavailable to this session.
+
+[Preview report](https://kitaalef.com/admin/growth/previews) · [Release evidence](evidence/KitaAlef-measurement-previews.zip)
+
+## Prior statistics and navigation release
+
 Render deployed commit `2a99f31a2717427c68751a582ae52e2af92d19e3` as `dep-dc9m96k9v7es73eusfc0` at 2026-12-05T01:16:43.18093Z. [Handoff PR 91](https://github.com/oraskdev/eshkol/pull/91) · [Production PR 92](https://github.com/oraskdev/eshkol/pull/92) · [Calculator copy fix 93](https://github.com/oraskdev/eshkol/pull/93) · [Production follow-up 94](https://github.com/oraskdev/eshkol/pull/94).
 
 ## Statistics and probability
@@ -81,18 +101,18 @@ Ten original Hebrew printables and an oral teaching lesson give children hands-o
 | Verified category | Accepted | Target | Outstanding |
 | --- | --- | --- | --- |
 | guides | 500 | 2000 | 1500 |
-| lessons | 531 | 2000 | 1469 |
+| lessons | 534 | 2000 | 1466 |
 | worksheets | 1281 | 5000 | 3719 |
 | toolsAndGames | 105 | 300 | 195 |
 | games | 31 | 30 | 0 |
 | calendarPages | 100 | 100 | 0 |
 | institutions | 56 | 40 | 0 |
 | healthyNewsSources | 113 | 100 | 0 |
-| publicPagesExcludingNews | 2536 | 9600 | 7064 |
+| publicPagesExcludingNews | 2539 | 9600 | 7061 |
 | reviewedIntents | 824 | 824 | 0 |
 | reviewedPhrases | 4739 | 4739 | 0 |
 | workedExercises | 1718 | 50000 | 48282 |
-| detailedExplanations | 10 | 1000 | 990 |
+| detailedExplanations | 13 | 1000 | 987 |
 | calendarAndInstitutionPages | 100 | 300 | 200 |
 
 The accepted exercise count uses independent answer and print receipts. Total raw prompts with solutions: 3811. Directory listings, all-level filter overlaps and lesson anchors do not increase the distinct page count.
@@ -243,12 +263,12 @@ PR #70 limits generation to subjects with curriculum evidence appropriate for th
 
 ## Search, sitemaps and search-engine reporting
 
-All fourteen sitemap categories and the root index passed XML schema validation. All 2,963 distinct canonical pages returned public HTML with matching canonicals and crawler permission. The crawl found zero duplicate titles, descriptions or identical visible bodies, and reached every canonical from the homepage. Search provider index membership requires separate evidence.
+All 14 child maps and the root passed XML schema validation. All 2,966 distinct public canonicals returned matching crawlable HTML and were reachable from home. The scan found zero duplicate titles, descriptions and identical visible bodies. Publication-backed news and magazine entries include stored modification dates. Static lesson entries currently omit the optional lastmod value. Index membership needs provider evidence.
 
 | Sitemap URL | Entries |
 | --- | --- |
 | https://kitaalef.com/sitemaps/site.xml | 23 |
-| https://kitaalef.com/sitemaps/learning.xml | 532 |
+| https://kitaalef.com/sitemaps/learning.xml | 535 |
 | https://kitaalef.com/sitemaps/worksheets.xml | 1283 |
 | https://kitaalef.com/sitemaps/kindergarten.xml | 402 |
 | https://kitaalef.com/sitemaps/teachers.xml | 7 |
@@ -5252,6 +5272,9 @@ Disposition · Optics, organic chemistry and evolution are different electives. 
 | מה משתנה כשמזיזים ספרה? סדנת מספרים עשרוניים לכיתה ה׳ · חשבון &#124; KitaAlef | https://kitaalef.com/learn/decimal-place-workshop |
 | איזה שלם בחרנו? מעבדת יחס ואחוזים לכיתה ו׳ · חשבון &#124; KitaAlef | https://kitaalef.com/learn/ratio-and-reference-whole |
 | מספר שאפשר להזיז: מעבדת כמויות בגן חובה · מתמטיקה &#124; KitaAlef | https://kitaalef.com/learn/numbers-you-can-move |
+| כמה שוקל התוכן בלי הקופסה? · מדידה &#124; KitaAlef | https://kitaalef.com/learn/mass-without-container |
+| איך מודדים עובי של גיליון בעזרת ערימה? · מדעים &#124; KitaAlef | https://kitaalef.com/learn/paper-stack-thickness |
+| קריאת נפח כשהמספר חסר על קו המדידה · מדידה &#124; KitaAlef | https://kitaalef.com/learn/graduated-jug-intervals |
 | לוח החופשות השנתי להדפסה · לוח שנה &#124; KitaAlef | https://kitaalef.com/learn/school-year |
 | חלון של אור לחנוכה · יצירה וחגים &#124; KitaAlef | https://kitaalef.com/learn/garden-lights |
 | תגי שם וסימנים בגן · סביבה אוריינית &#124; KitaAlef | https://kitaalef.com/learn/garden-labels |

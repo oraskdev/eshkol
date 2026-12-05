@@ -1,0 +1,344 @@
+{
+  "release": {
+    "id": "dep-dc9n7mq9lscs739phkh0",
+    "status": "live",
+    "commit": "102a6abdb64fb66e439c3f5130e0c11eb8818c5d",
+    "startedAt": "2026-12-05T02:15:55.9953Z",
+    "finishedAt": "2026-12-05T02:22:06.255093Z"
+  },
+  "verifiedAt": "2026-12-05T02:25:40.884104+00:00",
+  "newLessons": [
+    {
+      "canonical": "https://kitaalef.com/learn/mass-without-container",
+      "checkedAnswer": "250 גרם",
+      "answerVerified": true,
+      "anonymousSolve": 401,
+      "anonymousDownload": 401,
+      "signedPdfPages": 2,
+      "previewWidth": 839,
+      "previewDifference": 1.794,
+      "pdfSha256": "e260f47e995908433674aef5f886b9184e1e386b8dc0bb9abb51f1a0458be714",
+      "previewSha256": "69beb3430c441d4f24bc0bd991266ebd1a48b9466f501df797858fdc1d6ba979"
+    },
+    {
+      "canonical": "https://kitaalef.com/learn/paper-stack-thickness",
+      "checkedAnswer": "0.1 מילימטר",
+      "answerVerified": true,
+      "anonymousSolve": 401,
+      "anonymousDownload": 401,
+      "signedPdfPages": 2,
+      "previewWidth": 839,
+      "previewDifference": 1.873,
+      "pdfSha256": "27f2372d667158e4d23d1c7dd5e130c87b6639f052779a4d4f8d2edef5e1f880",
+      "previewSha256": "b92c165eda114a784319451dd36f4a625bd72a15aa8e332a69fd7658bf9b01ac"
+    },
+    {
+      "canonical": "https://kitaalef.com/learn/graduated-jug-intervals",
+      "checkedAnswer": "60 מיליליטר",
+      "answerVerified": true,
+      "anonymousSolve": 401,
+      "anonymousDownload": 401,
+      "signedPdfPages": 2,
+      "previewWidth": 839,
+      "previewDifference": 1.764,
+      "pdfSha256": "ad73d968f3981fc45358bd6fd8ab851912658b217e3d1a330b29d0828dedb3c4",
+      "previewSha256": "4c934396b12ed0bfc8ee1c208e21278ea1cef73c5b496b36b7c85e01267eb585"
+    }
+  ],
+  "authoredChecks": {
+    "mass-without-container": {
+      "existingStaticLessonsCompared": 219,
+      "maximumFiveWordJaccard": 0.002,
+      "independentlyComputedValues": [
+        225,
+        270,
+        264,
+        250
+      ]
+    },
+    "paper-stack-thickness": {
+      "existingStaticLessonsCompared": 219,
+      "maximumFiveWordJaccard": 0.0,
+      "independentlyComputedValues": [
+        0.1,
+        0.1125,
+        160,
+        0.1
+      ]
+    },
+    "graduated-jug-intervals": {
+      "existingStaticLessonsCompared": 219,
+      "maximumFiveWordJaccard": 0.0,
+      "independentlyComputedValues": [
+        52,
+        10,
+        30,
+        20,
+        60
+      ]
+    }
+  },
+  "sources": [
+    {
+      "url": "https://openstax.org/books/chemistry-2e/pages/1-4-measurements",
+      "status": 200,
+      "title": "1.4 Measurements - Chemistry 2e | OpenStax",
+      "sha256": "e468abe3c83f1068c059297470824a639e1c8cee47e1f7069fba93c487ed0bb7"
+    },
+    {
+      "url": "https://www.bipm.org/en/measurement-units/si-prefixes",
+      "status": 200,
+      "title": "SI prefixes - BIPM",
+      "sha256": "01d768b0c2e65debb0eac0572d62504ebde75550eea9b75d3f1989bf3e7c5d96"
+    }
+  ],
+  "taxonomyReview": {
+    "earlierRelease": {
+      "id": "dep-dc9n1ia9lscs739pb9b0",
+      "status": "live",
+      "commit": "3156864d47ad6fecba1bca4708ccc7acd0332899",
+      "startedAt": "2026-12-05T02:02:49.407728Z",
+      "finishedAt": "2026-12-05T02:08:18.291447Z"
+    },
+    "priorDuplicateLabel": "מדידות",
+    "elementaryCanonicalSubject": "מדידה",
+    "secondaryExperimentSubject": "מדעים",
+    "preservedEligibleGrid": {
+      "coveragePolicy": "age-matched-source-v1",
+      "eligiblePairs": 435,
+      "gradeSubjectsAdded": {},
+      "gradeSubjectsRemoved": {},
+      "before": {
+        "total": 1740,
+        "satisfied": 317,
+        "remaining": 1423,
+        "empty": 1048
+      },
+      "after": {
+        "total": 1740,
+        "satisfied": 317,
+        "remaining": 1423,
+        "empty": 1048
+      }
+    },
+    "nextReview": "Verify age-specific secondary-school measurement curriculum before creating a dedicated worksheet subject."
+  },
+  "decodedPrintCodes": [
+    {
+      "url": "https://kitaalef.com/learn/graduated-jug-intervals",
+      "page": 1
+    },
+    {
+      "url": "https://kitaalef.com/learn/graduated-jug-intervals",
+      "page": 2
+    },
+    {
+      "url": "https://kitaalef.com/learn/mass-without-container",
+      "page": 1
+    },
+    {
+      "url": "https://kitaalef.com/learn/mass-without-container",
+      "page": 2
+    },
+    {
+      "url": "https://kitaalef.com/learn/paper-stack-thickness",
+      "page": 1
+    },
+    {
+      "url": "https://kitaalef.com/learn/paper-stack-thickness",
+      "page": 2
+    }
+  ],
+  "catalogue": {
+    "guides": 500,
+    "lessons": 534,
+    "worksheets": 1281,
+    "workedExercises": 1718,
+    "detailedExplanations": 13,
+    "calendarAndInstitutionPages": 100,
+    "games": 31,
+    "toolsAndGames": 105,
+    "calendarPages": 100,
+    "institutions": 56,
+    "healthyNewsSources": 113,
+    "publicPagesExcludingNews": 2539,
+    "reviewedIntents": 824,
+    "reviewedPhrases": 4739
+  },
+  "worksheetEligibility": {
+    "total": 1740,
+    "satisfied": 317,
+    "remaining": 1423,
+    "empty": 1048
+  },
+  "sitemaps": {
+    "https://kitaalef.com/sitemaps/site.xml": 23,
+    "https://kitaalef.com/sitemaps/learning.xml": 535,
+    "https://kitaalef.com/sitemaps/worksheets.xml": 1283,
+    "https://kitaalef.com/sitemaps/kindergarten.xml": 402,
+    "https://kitaalef.com/sitemaps/teachers.xml": 7,
+    "https://kitaalef.com/sitemaps/parents.xml": 1,
+    "https://kitaalef.com/sitemaps/students.xml": 1,
+    "https://kitaalef.com/sitemaps/exams.xml": 2,
+    "https://kitaalef.com/sitemaps/games.xml": 32,
+    "https://kitaalef.com/sitemaps/tools.xml": 76,
+    "https://kitaalef.com/sitemaps/calendar.xml": 101,
+    "https://kitaalef.com/sitemaps/magazine.xml": 501,
+    "https://kitaalef.com/sitemaps/news.xml": 2,
+    "https://kitaalef.com/sitemaps/recent-news.xml": 2
+  },
+  "canonicalCrawl": {
+    "unique": 2966,
+    "totalEntries": 2968,
+    "duplicateTitles": [],
+    "duplicateDescriptions": [],
+    "duplicateBodies": [],
+    "unreachableFromHome": [],
+    "emptyDescription": [],
+    "blocked": []
+  },
+  "rolloutObservation": {
+    "initialPublicChecks": "Several requests, including the authentication route and sitemap, returned HTTP 502 during the Render transition.",
+    "postLiveChecks": "The public health, permission checks, schemas, quiz, signed download and preview checks were rerun after Render marked the release live."
+  },
+  "anonymousProductionBoundary": {
+    "/admin/growth": {
+      "http": 307,
+      "access": "sign-in required"
+    },
+    "/admin/growth/export": {
+      "http": 307,
+      "access": "sign-in required"
+    },
+    "/admin/growth/operations": {
+      "http": 307,
+      "access": "sign-in required"
+    },
+    "/admin/growth/previews": {
+      "http": 307,
+      "access": "sign-in required"
+    },
+    "/admin/growth/export?report=previews": {
+      "http": 307,
+      "access": "sign-in required"
+    },
+    "/api/editorial/progress": {
+      "http": 200,
+      "release": "102a6abdb64fb66e439c3f5130e0c11eb8818c5d",
+      "privateFieldsAbsent": true
+    },
+    "/api/health": {
+      "http": 200
+    },
+    "/robots.txt": {
+      "http": 200
+    },
+    "/rss/news.xml": {
+      "http": 200,
+      "bodyType": "application/xml; charset=utf-8"
+    },
+    "/rss/magazine.xml": {
+      "http": 200,
+      "bodyType": "application/xml; charset=utf-8"
+    }
+  },
+  "syntheticAdministrativeRoles": {
+    "roles": {
+      "guest": [
+        307,
+        307
+      ],
+      "classroom": [
+        404,
+        403
+      ],
+      "super": [
+        200,
+        200
+      ]
+    },
+    "widths": [
+      320,
+      390,
+      430,
+      768,
+      1440
+    ],
+    "privateSuppressed": true
+  },
+  "localValidation": {
+    "unitTests": 299,
+    "typecheck": "passed",
+    "build": "passed after freeing two completed local QA fixtures and limiting build concurrency",
+    "printablePairsPrepared": 1188,
+    "browser": "desktop, mobile, standalone, action gates, isolated OAuth fixture and classroom privacy passed"
+  },
+  "publicScreens": {
+    "coreScreens": 13,
+    "newLessons": 3,
+    "widths": [
+      320,
+      390,
+      430,
+      768,
+      1440
+    ],
+    "installedPWA": [
+      {
+        "name": "installed-pwa-navigation",
+        "url": "https://kitaalef.com/worksheets?band=%D7%92%D7%9F+5%E2%80%936&subject=%D7%9E%D7%AA%D7%9E%D7%98%D7%99%D7%A7%D7%94",
+        "width": 500,
+        "standalone": true
+      },
+      {
+        "name": "installed-pwa-worksheet",
+        "url": "https://kitaalef.com/worksheets/count-garden-button-repeat",
+        "width": 500,
+        "standalone": true
+      },
+      {
+        "name": "installed-pwa-registration",
+        "url": "https://kitaalef.com/worksheets/count-garden-button-repeat",
+        "width": 500,
+        "standalone": true
+      }
+    ]
+  },
+  "hostedCI": [
+    {
+      "message": "The job was not started because your account is locked due to a billing issue."
+    }
+  ],
+  "scheduleChecks": [
+    {
+      "id": "Automation_e58f29f628588191a7618304ed85e1d5",
+      "title": "Complete KitaAlef worksheet coverage",
+      "status": "active",
+      "next": "2026-12-05T04:10:00+02:00",
+      "recurrence": "RRULE:FREQ=HOURLY;BYMINUTE=10;BYSECOND=0"
+    },
+    {
+      "id": "Automation_129a876ce01081918ed3114a92204970",
+      "title": "Complete KitaAlef growth and platform requirements",
+      "status": "active",
+      "next": "2026-12-05T04:45:00+02:00",
+      "recurrence": "RRULE:FREQ=HOURLY;BYMINUTE=45;BYSECOND=0"
+    }
+  ],
+  "radarCheck": [
+    {
+      "timestamp": "2026-12-05T02:22:06.760165213Z",
+      "radar": true
+    },
+    {
+      "timestamp": "2026-12-05T02:22:06.954893515Z",
+      "radar": true
+    }
+  ],
+  "cost": {
+    "billedGenerationRequestsByThisRun": 0,
+    "newSubscriptions": 0,
+    "externalInvoiceReconciled": false
+  },
+  "evidence": "docs/evidence/KitaAlef-measurement-previews.zip"
+}
