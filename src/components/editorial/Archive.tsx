@@ -9,6 +9,7 @@ import {
   publicDate,
   type Channel,
 } from "@/lib/editorial/read";
+import { getT } from "@/lib/i18n/server";
 
 export async function Archive({
   channel,
@@ -19,9 +20,10 @@ export async function Archive({
   query?: string;
   category?: string;
 }) {
-  const title = category
-      ? categories[category as Category][0]
-      : channelName[channel],
+  const t = await getT();
+  const title = t(
+      category ? categories[category as Category][0] : channelName[channel],
+    ),
     q = (query || "").trim().slice(0, 100);
   const rows = await prisma.publication.findMany({
     where: {
@@ -58,7 +60,7 @@ export async function Archive({
               decoding="async"
             />
             <small>
-              {categoryName(r.category)} · {publicDate(r.publishedAt!)}
+              {t(categoryName(r.category))} · {publicDate(r.publishedAt!, t.locale)}
             </small>
             <strong>{r.title}</strong>
             <p>{r.intro}</p>
@@ -73,24 +75,24 @@ export async function Archive({
         <h1>{title}</h1>
         <p>
           {channel === "news"
-            ? "עדכונים ממקורות ראשוניים וקישורים להתנסות בכיתה."
-            : "מדריכים שאפשר לנסות בבית, בגן, בכיתה ובאקדמיה. בחרו מדור לפי קהל או נושא, או חפשו פעילות לפי שאלה."}
+            ? t("עדכונים ממקורות ראשוניים וקישורים להתנסות בכיתה.")
+            : t("מדריכים שאפשר לנסות בבית, בגן, בכיתה ובאקדמיה. בחרו מדור לפי קהל או נושא, או חפשו פעילות לפי שאלה.")}
         </p>
         {channel === "magazine" && (
-          <nav aria-label="מדורי המגזין" className="learn-buttons">
+          <nav aria-label={t("מדורי המגזין")} className="learn-buttons">
             {Object.entries(categories).map(([key, [name]]) => (
               <Link key={key} href={"/magazine/category/" + key}>
-                {name}
+                {t(name)}
               </Link>
             ))}
           </nav>
         )}
         <form className="library-filter">
           <label>
-            חיפוש {channel === "news" ? "בחדשות" : "במדריכים"}
+            {channel === "news" ? t("חיפוש בחדשות") : t("חיפוש במדריכים")}
             <input name="q" maxLength={100} defaultValue={q} />
           </label>
-          <button>חיפוש</button>
+          <button>{t("חיפוש")}</button>
         </form>
         {overview
           ? Object.entries(categories).map(([key, [name]]) => {
@@ -98,11 +100,11 @@ export async function Archive({
               return (
                 recent.length > 0 && (
                   <section key={key}>
-                    <h2>{name}</h2>
+                    <h2>{t(name)}</h2>
                     {cards(recent)}
                     <p>
                       <Link href={"/magazine/category/" + key}>
-                        לכל המדריכים במדור {name}
+                        {t("לכל המדריכים במדור")} {t(name)}
                       </Link>
                     </p>
                   </section>
@@ -113,12 +115,12 @@ export async function Archive({
         {!rows.length && (
           <p>
             {q
-              ? "לא נמצאו תוצאות לחיפוש הזה."
-              : "עדיין אין ידיעות שעברו את בדיקות הפרסום. הסריקה הבאה מתבצעת אוטומטית."}
+              ? t("לא נמצאו תוצאות לחיפוש הזה.")
+              : t("עדיין אין ידיעות שעברו את בדיקות הפרסום. הסריקה הבאה מתבצעת אוטומטית.")}
           </p>
         )}
-        <Link href={"/rss/" + channel + ".xml"}>עדכונים ב־RSS</Link> ·{" "}
-        <Link href="/news/editorial">מקורות, מדיניות ותיקונים</Link>
+        <Link href={"/rss/" + channel + ".xml"}>{t("עדכונים ב־RSS")}</Link> ·{" "}
+        <Link href="/news/editorial">{t("מקורות, מדיניות ותיקונים")}</Link>
       </section>
     </SiteFrame>
   );

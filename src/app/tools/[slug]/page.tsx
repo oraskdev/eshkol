@@ -5,6 +5,7 @@ import { findTool } from "@/lib/learning/tool-catalog";
 import { publicMetadata } from "@/lib/public-site";
 import { SiteFrame } from "@/components/marketing/SiteFrame";
 import { ResourceActions } from "@/components/learning/ResourceActions";
+import { getT } from "@/lib/i18n/server";
 type Props = { params: Promise<{ slug: string }> };
 async function lookup(params: Props["params"]) {
   const t = findTool("tool-" + (await params).slug);
@@ -21,19 +22,20 @@ export async function generateMetadata({ params }: Props) {
 }
 export default async function Page({ params }: Props) {
   const t = await lookup(params);
+  const tr = await getT();
   return (
     <SiteFrame>
       <article className="library resource-page">
         <nav>
-          <Link href="/">בית</Link> / <Link href="/tools">כלים</Link>
+          <Link href="/">{tr("בית")}</Link> / <Link href="/tools">{tr("כלים")}</Link>
         </nav>
         <p>{t.group}</p>
         <h1>{t.title}</h1>
         <p>{t.description}</p>
-        <section className="resource-preview public-sample" aria-label="תצוגה מקדימה">
-          <h2>איך מחשבים?</h2>
+        <section className="resource-preview public-sample" aria-label={tr("תצוגה מקדימה")}>
+          <h2>{tr("איך מחשבים?")}</h2>
           <p>{t.rule}</p>
-          <h3>דוגמה פתורה</h3>
+          <h3>{tr("דוגמה פתורה")}</h3>
           <dl>
             {t.fields.map(([label, example]) => (
               <div key={label}>
@@ -45,7 +47,7 @@ export default async function Page({ params }: Props) {
             ))}
           </dl>
           <p>
-            <strong>תוצאה · </strong>
+            <strong>{tr("תוצאה")} · </strong>
             <bdi>{t.calculate(t.fields.map((f) => Number(f[1])))}</bdi>
           </p>
         </section>
@@ -55,7 +57,7 @@ export default async function Page({ params }: Props) {
           available={["calculate", "share", "save", "report"]}
         />
         {t.lesson && <p><Link href={"/learn/" + t.lesson[0]}>{t.lesson[1]}</Link></p>}
-        <Link href="/calculators">למחשבונים נוספים ←</Link>
+        <Link href="/calculators">{tr("למחשבונים נוספים")} {tr.locale === "en" ? "→" : "←"}</Link>
       </article>
     </SiteFrame>
   );

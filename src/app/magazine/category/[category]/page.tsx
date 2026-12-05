@@ -2,6 +2,7 @@ import { notFound } from "next/navigation";
 import { Archive } from "@/components/editorial/Archive";
 import { categories, type Category } from "@/lib/editorial/categories";
 import { publicMetadata } from "@/lib/public-site";
+import { localizedMetadata } from "@/lib/i18n/metadata";
 type Props = {
   params: Promise<{ category: string }>;
   searchParams: Promise<{ q?: string }>;
@@ -13,11 +14,15 @@ async function which(p: Props["params"]) {
 }
 export async function generateMetadata({ params }: Props) {
   const c = await which(params);
-  return publicMetadata(
-    "/magazine/category/" + c,
-    categories[c][0] + " · מגזין KitaAlef",
-    "מדריכים מעשיים בנושא " + categories[c][0] + ", כולל דוגמאות ותרגול.",
-  );
+  const path = "/magazine/category/" + c;
+  return localizedMetadata(path, (t) => {
+    const name = t(categories[c][0]);
+    return publicMetadata(
+      path,
+      name + " · " + t("מגזין KitaAlef"),
+      t("מדריכים מעשיים בנושא") + " " + name + t(", כולל דוגמאות ותרגול."),
+    );
+  });
 }
 export default async function Page({ params, searchParams }: Props) {
   return (

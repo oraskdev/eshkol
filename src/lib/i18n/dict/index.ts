@@ -2,6 +2,8 @@
 import type { Dict } from "../config";
 import chromeAr from "./chrome.ar.json";
 import chromeEn from "./chrome.en.json";
+import editorialAr from "./editorial.ar.json";
+import editorialEn from "./editorial.en.json";
 import homeAr from "./home.ar.json";
 import homeEn from "./home.en.json";
 import lessonAr from "./lesson.ar.json";
@@ -13,5 +15,5 @@ import subjectsEn from "./subjects.en.json";
 export const CHROME_AR: Dict = chromeAr;
 export const CHROME_EN: Dict = chromeEn;
 /** Everything, for server rendering. */
-export const ALL_AR: Dict = { ...chromeAr, ...homeAr, ...subjectsAr, ...lessonAr };
-export const ALL_EN: Dict = { ...chromeEn, ...homeEn, ...subjectsEn, ...lessonEn };
+export const ALL_AR: Dict = { ...chromeAr, ...homeAr, ...subjectsAr, ...lessonAr, ...editorialAr };
+export const ALL_EN: Dict = { ...chromeEn, ...homeEn, ...subjectsEn, ...lessonEn, ...editorialEn };
