@@ -7,6 +7,9 @@ import { NikudProvider } from "@/components/ui/nikud";
 import { SitePreferences } from "@/components/ui/SitePreferences";
 import "./preferences.css";
 import { PageTracker } from "@/components/ui/PageTracker";
+import { dirOf, isTranslated, LOCALES, localePath } from "@/lib/i18n/config";
+import { CHROME, getLocale, getPath } from "@/lib/i18n/server";
+import { LocaleProvider } from "@/lib/i18n/client";
 
 export const dynamic = "force-dynamic";
 
@@ -26,10 +29,25 @@ export const viewport: Viewport = {
   viewportFit: "cover",
 };
 
-export default function RootLayout({ children }: { children: React.ReactNode }) {
+export default async function RootLayout({ children }: { children: React.ReactNode }) {
+  const [locale, path] = await Promise.all([getLocale(), getPath()]);
   return (
-    <html lang="he" dir="rtl">
+    <html lang={locale} dir={dirOf(locale)}>
+      <head>
+        {isTranslated(path) ? (
+          <>
+            {LOCALES.map((l) => (
+              <link key={l} rel="alternate" hrefLang={l} href={SITE + localePath(l, path)} />
+            ))}
+            <link rel="alternate" hrefLang="x-default" href={SITE + path} />
+          </>
+        ) : locale !== "he" ? (
+          // Served for readers, kept out of search until the page is translated.
+          <meta name="robots" content="noindex, follow" />
+        ) : null}
+      </head>
       <body>
+        <LocaleProvider locale={locale} dict={CHROME[locale]}>
         <NikudProvider defaultOn={process.env.NIKUD_DEFAULT !== "off"}>
           <SoundProvider>
             {children}
@@ -38,6 +56,7 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
         <ServiceWorkerRegister />
         <SitePreferences />
         <PageTracker />
+        </LocaleProvider>
       </body>
     </html>
   );

@@ -39,7 +39,7 @@ export default async function ResourcePage({ params }: Props) {
     "@type": "LearningResource",
     name: r.title,
     description: r.intro,
-    inLanguage: "he",
+    inLanguage: r.lang ?? "he",
     educationalLevel: r.band,
     teaches: r.subject,
     ...(revised ? { dateModified: revised } : {}),
@@ -50,7 +50,7 @@ export default async function ResourcePage({ params }: Props) {
   };
   return (
     <SiteFrame>
-      <article className="library resource-page">
+      <article className="library resource-page" lang={r.lang ?? "he"}>
         <script
           type="application/ld+json"
           dangerouslySetInnerHTML={{ __html: JSON.stringify(schema) }}

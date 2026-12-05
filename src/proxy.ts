@@ -1,21 +1,46 @@
 import { NextResponse, type NextRequest } from "next/server";
+import { isLocale, LOCALE_COOKIE, LOCALE_HEADER, PATH_HEADER, splitLocale } from "@/lib/i18n/config";
 
 /**
  * First line of defence for private zones: no session cookie → straight to
  * the login page with a real HTTP redirect, before anything renders.
  * (Real authorisation — session validity, roles, child ownership — is
  * enforced again in every layout, page and server action.)
+ *
+ * Also routes languages: /ar/... and /en/... serve the same pages in Arabic or English and
+ * remember the choice in a cookie, so unprefixed internal links keep the reader's language.
+ * /he/... returns to the Hebrew URLs and forgets the choice.
  */
 const PRIVATE = ["/world", "/parent", "/teacher", "/admin", "/onboarding/consent", "/onboarding/photo", "/onboarding/profile", "/onboarding/done"];
+const YEAR = 60 * 60 * 24 * 365;
 
 export function proxy(req: NextRequest) {
-  const { pathname } = req.nextUrl;
+  const [prefix, pathname] = splitLocale(req.nextUrl.pathname);
   if (PRIVATE.some((p) => pathname === p || pathname.startsWith(p + "/")) && !req.cookies.has("eshkol_session")) {
     return NextResponse.redirect(new URL("/login", req.url));
   }
-  return NextResponse.next();
+  if (prefix === "he") {
+    const url = req.nextUrl.clone();
+    url.pathname = pathname;
+    const res = NextResponse.redirect(url);
+    res.cookies.delete(LOCALE_COOKIE);
+    return res;
+  }
+  const saved = req.cookies.get(LOCALE_COOKIE)?.value;
+  const locale = prefix ?? (isLocale(saved) && saved !== "he" ? saved : null);
+  const h = new Headers(req.headers);
+  h.delete(LOCALE_HEADER);
+  h.set(PATH_HEADER, pathname);
+  if (locale) h.set(LOCALE_HEADER, locale);
+  if (!prefix) return NextResponse.next({ request: { headers: h } });
+  const url = req.nextUrl.clone();
+  url.pathname = pathname;
+  const res = NextResponse.rewrite(url, { request: { headers: h } });
+  if (saved !== prefix) res.cookies.set(LOCALE_COOKIE, prefix, { path: "/", maxAge: YEAR, sameSite: "lax" });
+  return res;
 }
 
 export const config = {
-  matcher: ["/world/:path*", "/parent/:path*", "/teacher/:path*", "/admin/:path*", "/onboarding/:path*"],
+  // Pages only: no API routes, framework assets, media or files with an extension.
+  matcher: ["/((?!api/|_next/|media/|rss/|sitemaps/|.*\\.[a-z0-9]+$).*)"],
 };

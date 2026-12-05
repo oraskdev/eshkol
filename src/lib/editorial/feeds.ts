@@ -1,3 +1,4 @@
+import { LOCALES, localePath, TRANSLATED_PATHS } from "@/lib/i18n/config";
 import { measurementRevisions } from "@/lib/learning/measurement-revisions";
 import { prisma } from "@/lib/db";
 import { allPublicPaths, SITE } from "@/lib/public-site";
@@ -16,6 +17,7 @@ export const maps = [
   "magazine",
   "news",
   "recent-news",
+  "languages",
 ];
 export const xml = (s: string) =>
   s
@@ -103,6 +105,7 @@ export async function indexXML(now = new Date()) {
     _count: { _all: true },
   });
   for (const r of publications) counts[r.channel] = r._count._all;
+  counts.languages = TRANSLATED_PATHS.size * (LOCALES.length - 1);
   return respondXML(
     '<sitemapindex xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">' +
       sitemapFiles(counts)
@@ -179,6 +182,16 @@ export async function mapXML(file: string, now = new Date()) {
           "</url>",
       )
       .join("");
+  } else if (map === "languages") {
+    // Arabic and English versions of fully translated pages, each listing every language.
+    const paths = [...TRANSLATED_PATHS];
+    const alternates = (path: string) =>
+      LOCALES.map((l) => '<xhtml:link rel="alternate" hreflang="' + l + '" href="' + xml(SITE + localePath(l, path)) + '"/>').join("") +
+      '<xhtml:link rel="alternate" hreflang="x-default" href="' + xml(SITE + path) + '"/>';
+    content = paths
+      .flatMap((path) => LOCALES.filter((l) => l !== "he").map((l) => "<url><loc>" + xml(SITE + localePath(l, path)) + "</loc>" + alternates(path) + "</url>"))
+      .slice(offset, offset + sitemapPageSize)
+      .join("");
   } else
     content = (publicGroups().get(map) ?? [])
       .slice(offset, offset + sitemapPageSize)
@@ -190,7 +203,7 @@ export async function mapXML(file: string, now = new Date()) {
       .join("");
   if (page > 1 && !content) return new Response(null, { status: 404 });
   return respondXML(
-    '<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">' +
+    '<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">' +
       content +
       "</urlset>",
   );

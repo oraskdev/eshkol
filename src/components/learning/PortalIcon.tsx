@@ -20,5 +20,5 @@ const glyphs = {
 } as const;
 
 export function PortalIcon({ name }: { name: keyof typeof glyphs }) {
-  return <i className="portal-icon" aria-hidden="true">{glyphs[name]}</i>;
+  return <i className="portal-icon" data-glyph={name} aria-hidden="true">{glyphs[name]}</i>;
 }

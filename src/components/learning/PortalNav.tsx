@@ -4,6 +4,8 @@ import { usePathname } from "next/navigation";
 import { useEffect, useRef, useState } from "react";
 import { Wordmark } from "@/components/brand/Wordmark";
 import { PortalIcon } from "./PortalIcon";
+import { stripLocale, useLocale, useT } from "@/lib/i18n/client";
+import { LOCALES, LOCALE_NAMES, localePath } from "@/lib/i18n/config";
 const destinations = [
   ["/", "בית", "house"],
   ["/learn", "למידה", "book-open"],
@@ -27,7 +29,9 @@ const more = [
 ];
 type InstallEvent = Event & { prompt: () => Promise<void> };
 export function PortalNav() {
-  const path = usePathname(),
+  const path = stripLocale(usePathname()),
+    t = useT(),
+    locale = useLocale(),
     menu = useRef<HTMLDialogElement>(null),
     [install, setInstall] = useState<InstallEvent | null>(null);
   useEffect(() => {
@@ -52,27 +56,27 @@ export function PortalNav() {
     <>
       <header className="portal-top">
         <div>
-          <Link href="/" aria-label="KitaAlef — דף הבית">
+          <Link href="/" aria-label={"KitaAlef — " + t("דף הבית")}>
             <Wordmark />
           </Link>
-          <nav aria-label="ניווט ראשי">
+          <nav aria-label={t("ניווט ראשי")}>
             {[
               ...destinations.slice(1, 4),
               ["/magazine", "מגזין"],
               ["/news", "חדשות"],
-            ].map(([u, t]) => (
+            ].map(([u, label]) => (
               <Link
                 key={u}
                 href={u}
                 aria-current={current(u) ? "page" : undefined}
               >
-                {t}
+                {t(label)}
               </Link>
             ))}
           </nav>
           <span className="top-tools">
             <button
-              aria-label="תפריט נגישות"
+              aria-label={t("תפריט נגישות")}
               aria-haspopup="dialog"
               onClick={() =>
                 window.dispatchEvent(new Event("kita-open-access"))
@@ -80,12 +84,12 @@ export function PortalNav() {
             >
               <PortalIcon name="accessibility" />
             </button>
-            <Link href="/learn#catalog-search" aria-label="חיפוש בספרייה">
+            <Link href="/learn#catalog-search" aria-label={t("חיפוש בספרייה")}>
               <PortalIcon name="search" />
             </Link>
             <button
               onClick={() => menu.current?.showModal()}
-              aria-label="פתיחת תפריט"
+              aria-label={t("פתיחת תפריט")}
               aria-haspopup="dialog"
             >
               <PortalIcon name="menu" />
@@ -93,38 +97,45 @@ export function PortalNav() {
           </span>
         </div>
       </header>
-      <nav className="portal-dock" aria-label="יעדים ראשיים">
-        {destinations.map(([u, t, i]) => (
+      <nav className="portal-dock" aria-label={t("יעדים ראשיים")}>
+        {destinations.map(([u, label, i]) => (
           <Link key={u} aria-current={current(u) ? "page" : undefined} href={u}>
             <PortalIcon name={i} />
-            {t}
+            {t(label)}
           </Link>
         ))}
       </nav>
       <dialog
         className="portal-dialog portal-directory"
         ref={menu}
-        aria-label="תפריט האתר"
+        aria-label={t("תפריט האתר")}
       >
         <button
           type="button"
           className="sheet-close"
           onClick={() => menu.current?.close()}
-          aria-label="סגירת התפריט"
+          aria-label={t("סגירת התפריט")}
         >
           ×
         </button>
-        <h2>גלו את KitaAlef</h2>
+        <h2>{t("גלו את KitaAlef")}</h2>
         <div>
-          {more.map(([u, t]) => (
+          {more.map(([u, label]) => (
             <Link href={u} key={u} onClick={() => menu.current?.close()}>
-              {t}
+              {t(label)}
             </Link>
           ))}
         </div>
-        <Link href="/dashboard">האזור האישי שלי ←</Link>
+        <nav className="language-switch" aria-label={t("שפת האתר")}>
+          {LOCALES.map((l) => (
+            <a key={l} href={localePath(l, path)} hrefLang={l} lang={l} aria-current={l === locale ? "true" : undefined}>
+              {LOCALE_NAMES[l]}
+            </a>
+          ))}
+        </nav>
+        <Link href="/dashboard">{t("האזור האישי שלי")} {locale === "en" ? "→" : "←"}</Link>
         <details>
-          <summary>הוספה למסך הבית</summary>
+          <summary>{t("הוספה למסך הבית")}</summary>
           {install ? (
             <button
               onClick={async () => {
@@ -132,13 +143,11 @@ export function PortalNav() {
                 setInstall(null);
               }}
             >
-              התקנת האפליקציה
+              {t("התקנת האפליקציה")}
             </button>
           ) : (
             <p>
-              ב־Safari באייפון בחרו שיתוף ואז ״הוסף למסך הבית״. ב־Chrome
-              באנדרואיד פתחו את תפריט הדפדפן ובחרו ״התקנה״ או ״הוספה למסך הבית״,
-              אם האפשרות זמינה.
+              {t("ב־Safari באייפון בחרו שיתוף ואז ״הוסף למסך הבית״. ב־Chrome באנדרואיד פתחו את תפריט הדפדפן ובחרו ״התקנה״ או ״הוספה למסך הבית״, אם האפשרות זמינה.")}
             </p>
           )}
         </details>

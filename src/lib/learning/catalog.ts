@@ -79,6 +79,8 @@ export type Resource = {
   method?: string;
   pitfall?: string;
   centers: Center[];
+  /** Language of the lesson text when it is not Hebrew (Arabic lessons for Arabic-speaking students). */
+  lang?: "ar";
 };
 function unit(
   slug: string,

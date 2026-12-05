@@ -84,7 +84,7 @@ it("assigns each static canonical to one ordinary child and repeats only recent 
       },
     ] as never);
   const files = sitemapFiles({}).filter(
-    (m) => !["magazine", "news", "recent-news"].includes(m),
+    (m) => !["magazine", "news", "recent-news", "languages"].includes(m),
   );
   const xml = await Promise.all(
     files.map(async (name) => (await mapXML(name)).text()),
@@ -114,4 +114,13 @@ it("exposes the editorial modification date for revised measurement material acr
       expect(body).toContain(path + "</loc><lastmod>2026-12-05</lastmod>");
     }
   }
+});
+
+it("lists the Arabic and English versions of translated pages with every hreflang alternate", async () => {
+  const xml = await (await mapXML("languages")).text();
+  expect(xml).toContain("<loc>https://kitaalef.com/ar</loc>");
+  expect(xml).toContain("<loc>https://kitaalef.com/en</loc>");
+  expect(xml).toContain('hreflang="he" href="https://kitaalef.com/"');
+  expect(xml).toContain('hreflang="x-default" href="https://kitaalef.com/"');
+  expect(xml).toContain('xmlns:xhtml="http://www.w3.org/1999/xhtml"');
 });

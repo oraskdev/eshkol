@@ -194,3 +194,9 @@ h1, h2, h3, .font-display {
   .finder-buttons button{flex:1}.finder-buttons a{padding:.45rem}
   .sheet-finder{margin-top:.4rem;background:linear-gradient(145deg,#dcf5e9,#e3edff 65%,#efe4fb)}
 }
+
+/* Left-pointing arrows point forward in right-to-left pages; flip them for English. */
+html[dir="ltr"] .portal-icon[data-glyph$="-left"] {
+  display: inline-block;
+  transform: scaleX(-1);
+}
