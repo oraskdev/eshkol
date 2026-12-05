@@ -1,0 +1,103 @@
+.puzzle-player {
+  margin: 1.5rem 0;
+  padding: 1.25rem;
+  border: 1px solid #c9d6e3;
+  border-radius: 1.1rem;
+  background: linear-gradient(160deg, #ffffff, #f1f5ff);
+  box-shadow: 0 6px 18px #14274610;
+  max-width: 46rem;
+}
+.puzzle-status {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.4rem 1rem;
+  justify-content: space-between;
+  align-items: baseline;
+  margin-bottom: 0.9rem;
+  font-size: 1.05rem;
+}
+.puzzle-win {
+  color: #1d7a4f;
+  font-size: 1.15rem;
+}
+.puzzle-board {
+  display: grid;
+  gap: 0.4rem;
+  padding: 1rem;
+  border-radius: 0.9rem;
+  background: #fffdf6;
+  border: 2px solid #e3d9bd;
+  font-size: 1.15rem;
+  line-height: 1.6;
+  overflow-x: auto;
+}
+.puzzle-row {
+  white-space: pre-wrap;
+}
+.puzzle-grid {
+  direction: ltr;
+  text-align: center;
+  white-space: pre;
+  font-family: ui-monospace, "SFMono-Regular", Menlo, Consolas, monospace;
+  font-size: 1.35rem;
+  letter-spacing: 0.04em;
+}
+.puzzle-moves {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(min(100%, 9.5rem), 1fr));
+  gap: 0.55rem;
+  margin: 1rem 0 0.4rem;
+}
+.puzzle-moves button,
+.puzzle-controls button {
+  min-height: 48px;
+  padding: 0.55rem 0.9rem;
+  border-radius: 0.8rem;
+  font: inherit;
+  font-weight: 700;
+  cursor: pointer;
+}
+.puzzle-moves button {
+  background: #1764d6;
+  color: white;
+  border: 0;
+}
+.puzzle-moves button:hover,
+.puzzle-moves button:focus-visible {
+  background: #0f4fae;
+}
+.puzzle-controls {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.6rem;
+  margin-top: 0.8rem;
+}
+.puzzle-controls button {
+  background: #f4f1ff;
+  color: #31204d;
+  border: 1px solid #aaa2c5;
+}
+.puzzle-controls button:disabled {
+  opacity: 0.5;
+  cursor: default;
+}
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme="light"]) .puzzle-player {
+    background: #172033;
+    border-color: #33425c;
+  }
+  :root:not([data-theme="light"]) .puzzle-board {
+    background: #101827;
+    border-color: #3a4a66;
+    color: #eef2ff;
+  }
+}
+:root[data-theme="dark"] .puzzle-player {
+  background: #172033;
+  border-color: #33425c;
+}
+:root[data-theme="dark"] .puzzle-board {
+  background: #101827;
+  border-color: #3a4a66;
+  color: #eef2ff;
+}

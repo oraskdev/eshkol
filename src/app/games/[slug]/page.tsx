@@ -5,7 +5,7 @@ import { puzzle } from "@/lib/learning/puzzle-index";
 import { publicMetadata } from "@/lib/public-site";
 import { SiteFrame } from "@/components/marketing/SiteFrame";
 import { ResourceActions } from "@/components/learning/ResourceActions";
-import { board, startPuzzle } from "@/lib/learning/puzzle-engine";
+import { PuzzlePlayer } from "@/components/learning/PuzzlePlayer";
 type Props = { params: Promise<{ slug: string }> };
 async function game(params: Props["params"]) {
   const p = puzzle((await params).slug);
@@ -31,11 +31,11 @@ export default async function Page({ params }: Props) {
         <p>{topic} · אתגר ליחיד</p>
         <h1>{title}</h1>
         <p>{desc}</p>
+        <PuzzlePlayer slug={k} title={title} />
         <ResourceActions
           slug={"game-" + k}
           title={title}
-          openingBoard={board(k, startPuzzle(k)).view}
-          available={["play", "share", "save", "report"]}
+          available={["share", "save", "report"]}
         />
         <Link href="/games">לכל המשחקים ←</Link>
       </article>
