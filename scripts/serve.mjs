@@ -1,7 +1,10 @@
 // Both children use the existing Render service. Restart a failed radar without interrupting HTTP traffic.
 import { spawn } from "node:child_process";
+// Two glibc malloc arenas instead of 8 per core: far less fragmentation on the 512 MB instance.
+const ARENAS = { MALLOC_ARENA_MAX: process.env.MALLOC_ARENA_MAX || "2" };
 const web = spawn("node", ["node_modules/next/dist/bin/next", "start"], {
   stdio: "inherit",
+  env: { ...process.env, ...ARENAS },
 });
 // Startup records capability only. No credentials or classroom data are logged.
 console.info(
@@ -34,6 +37,7 @@ function startRadar() {
       .filter((key) => process.env[key] !== undefined)
       .map((key) => [key, process.env[key]]),
   );
+  Object.assign(env, ARENAS);
   if (process.env.KITA_RADAR_DATABASE_URL)
     env.DATABASE_URL = process.env.KITA_RADAR_DATABASE_URL;
   radar = spawn("node", ["--import", "tsx", "scripts/editorial/runner.ts"], {
@@ -74,6 +78,7 @@ function startWriter() {
       .filter((k) => process.env[k] !== undefined)
       .map((k) => [k, process.env[k]]),
   );
+  Object.assign(env, ARENAS);
   if (process.env.KITA_RADAR_DATABASE_URL)
     env.DATABASE_URL = process.env.KITA_RADAR_DATABASE_URL;
   writer = spawn(
