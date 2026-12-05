@@ -1,5 +1,6 @@
 import { GrowthAssistant } from "./Assistant";
 import { Insights } from "./Insights";
+import { ProviderStatus } from "./ProviderStatus";
 import { growthPeriod, type GrowthSelection } from "@/lib/growth/period";
 import Link from "next/link";
 import { requireZone } from "@/lib/auth/session";
@@ -26,7 +27,9 @@ const sectionLabel: Record<string, string> = {
   studio: "סטודיו", bagrut: "בגרויות", psychometric: "פסיכומטרי",
 };
 const groupName = (path: string) => sectionLabel[path === "/" ? "/" : path.split("/")[1]] ?? "אחר";
-function Metric({label, value, hint}: {label: string; value: React.ReactNode; hint: string}) {
+function Metric({label, value, hint, href, cta}: {label: string; value: React.ReactNode; hint: string; href?: string; cta?: string}) {
+  // A drill-down card is one real link (keyboard + screen reader), never a decorative click target.
+  if(href) return <Link className="growth-metric growth-metric-link" href={href}><span>{label}</span><strong>{value}</strong><small>{hint}</small><em>{cta ?? "לפירוט ←"}</em></Link>;
   return <div className="growth-metric"><span>{label}</span><strong>{value}</strong><small>{hint}</small></div>;
 }
 function Panel({title,id,children}: {title:string; id?:string; children:React.ReactNode}) {
@@ -109,6 +112,8 @@ export default async function GrowthPage({searchParams}:{searchParams:Promise<Gr
   if(friction) recommendations.push({title:"לבדוק את מסלול ההרשמה",why:actionLabel(friction[0])+" · "+fmt(friction[1].prompt)+" פתיחות ו-"+fmt(friction[1].registered)+" הרשמות. יחס אירועים נמוך מ-20%; יש לבדוק את החוויה ולא להסיק סיבה אוטומטית.",href:"#growth-funnel"});
   const gap=cov.missing[0];
   if(gap) recommendations.push({title:"להשלים פער במקצוע ליבה או בנושא ממופה",why:gap.band+" · "+gap.subject+" · "+gap.level+" · חסרים "+(10-gap.count)+" דפים ליעד. עדיפות תוכן ראשונית, לא נתוני ביקוש.",href:"#growth-coverage"});
+  const circuit=await prisma.providerCircuit.findUnique({where:{provider:"openai"}});
+  if(circuit?.state==="open"&&circuit.category==="quota") recommendations.unshift({title:"כתיבת התוכן האוטומטית מושהית — נגמר האשראי",why:"ספק ה-AI מחזיר insufficient_quota. נדרשת טעינת אשראי בחשבון OpenAI; הכתיבה תתחדש מעצמה. האתר ממשיך לפעול.",href:"#ai-provider"});
   if(!gscConfigured) recommendations.push({title:"לחבר נתוני חיפוש אמיתיים",why:"אין תצורת Search Console. אי אפשר לדרג הזדמנויות לפי חשיפות ומיקומים אמיתיים עד לחיבור.",href:"/admin/analytics/search"});
   else recommendations.push({title:"לבדוק הזדמנויות אורגניות",why:"פתחו את דוח Google כדי לבדוק ביטויים ועמודים עם חשיפות ומיקום ממוצע 4–20.",href:"/admin/analytics/search"});
   if(!radar?.finishedAt || +now - +radar.finishedAt>60*60*1000) recommendations.push({title:"לבדוק את מנוע החדשות",why:"לא זוהתה סריקה שהסתיימה בשעה האחרונה. בדקו זמינות ותור עבודה.",href:"/admin/learning"});
@@ -122,8 +127,8 @@ export default async function GrowthPage({searchParams}:{searchParams:Promise<Gr
       <Metric label="פעילים באתר כעת" value={fmt(traffic.live)} hint="אותות פעילות בהסכמה, 5 דקות"/>
       <Metric label="צפיות בטווח" value={fmt(traffic.views)} hint={fmt(previousTraffic.views)+" צפיות בטווח ההשוואה הקודם"}/>
       <Metric label="מבקרים יומיים מצטברים" value={fmt(traffic.uniques)} hint="אומדן; אינו מספר אנשים ייחודיים לכל התקופה"/>
-      <Metric label="נרשמים חדשים" value={fmt(newAccounts)} hint={fmt(previousAccounts)+" בטווח הקודם באותו אורך"}/>
-      <Metric label="חשבונות למידה" value={fmt(totalAccounts)} hint={fmt(verified)+" עם אימייל מאומת"}/>
+      <Metric label="נרשמים חדשים" value={fmt(newAccounts)} hint={fmt(previousAccounts)+" בטווח הקודם באותו אורך"} href={"/admin/growth/accounts?scope=period&"+period.query} cta="לצפייה בנרשמים ←"/>
+      <Metric label="חשבונות למידה" value={fmt(totalAccounts)} hint={fmt(verified)+" עם אימייל מאומת"} href="/admin/growth/accounts" cta="לכל החשבונות ←"/>
       <Metric label="אירועי הורדה" value={fmt(events.download??0)} hint="בקשות שנרשמו, לא הוכחת שמירה למכשיר"/>
       <Metric label="אירועי שיתוף" value={fmt(events.share??0)} hint="פעולת שיתוף באתר, לא אישור מסירה"/>
       <Metric label="הרשמות מתוך בקשת התחברות" value={rate(registered,prompts)} hint="יחס ספירות; אינו משפך משתמשים ייחודיים"/>
@@ -155,6 +160,7 @@ export default async function GrowthPage({searchParams}:{searchParams:Promise<Gr
       <h3>הזדמנויות תוכן — עדיפות ראשונית למקצועות הליבה</h3><div className="growth-table"><table><thead><tr><th>גיל</th><th>מקצוע</th><th>רמה</th><th>דפים קיימים</th><th>השלמה</th></tr></thead><tbody>{cov.missing.map(c=><tr key={JSON.stringify([c.band,c.subject,c.level])}><td>{c.band}</td><td>{c.subject}</td><td>{c.level}</td><td>{c.count}</td><td><Link href={"/worksheets?"+new URLSearchParams({band:c.band,subject:c.subject,level:c.level}).toString()}>חסרים {10-c.count} ←</Link></td></tr>)}</tbody></table></div>
     </Panel></div>
     <Panel id="cost" title="עלויות ותפעול"><div className="growth-mini-metrics"><Metric label="הוצאות עריכה החודש" value={"$"+((spend._sum.billedMicros??0)/1e6).toFixed(2)} hint="ספר חיובים פנימי, UTC; לא חשבונית ספק"/><Metric label="חיובים שמורים שטרם נסגרו" value={"$"+((reserve._sum.reservedMicros??0)/1e6).toFixed(2)} hint="התחייבויות AI בעריכה בלבד"/></div><p className="growth-muted">לא כולל תשתית, חדשות ממקורות בתשלום או חיובי AI אחרים שאינם בספר העריכה.</p></Panel>
+    <ProviderStatus/>
     <GrowthAssistant/>
     <Insights period={period} live={traffic.active} gaps={cov.missing}/>
   </div>;

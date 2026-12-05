@@ -667,6 +667,16 @@ model LearningAccount {
   verifiedAt DateTime?
   consentVersion String?
   receiveResources Boolean @default(false)
+  /// How the account was ORIGINALLY created ("email" | "google"). Set once at creation,
+  /// never overwritten by later logins or linking. NULL = created before this was recorded.
+  signupMethod String?
+  /// The protected action that prompted the signup (download/print/save/...), when known.
+  signupAction String?
+  /// Public path where the signup started (pathname only, no query), when known.
+  signupPath String?
+  /// Explicit QA/test label set by the super admin (audited). Never inferred from the e-mail.
+  qaSynthetic Boolean @default(false)
+  qaMarkedAt DateTime?
   subscription LearningSubscription?
   links LearningAccountLink[]
   sessions LearningSession[]
@@ -975,4 +985,23 @@ model GrowthReport {
   collectedAt DateTime @default(now())
   metrics Json
   @@index([period, end])
+}
+
+/// Shared state of an external AI provider, read by every editorial track and process.
+/// One row per provider. Lets all tracks pause together and probe once.
+model ProviderCircuit {
+  provider       String    @id
+  /// "closed" | "open"
+  state          String    @default("closed")
+  /// "quota" (needs owner) | "auth" (needs owner) | "rate" | "transient" | null
+  category       String?
+  /// Sanitized provider error type/code only (e.g. insufficient_quota/credit_balance_exhausted).
+  code           String?
+  openedAt       DateTime?
+  retryAt        DateTime?
+  failures       Int       @default(0)
+  lastFailureAt  DateTime?
+  lastSuccessAt  DateTime?
+  lastProbeAt    DateTime?
+  updatedAt      DateTime  @updatedAt
 }

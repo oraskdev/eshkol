@@ -9,6 +9,7 @@ import {
 } from "@/lib/auth/google";
 import { countConversion, openLearningSession } from "./access";
 import { readContinuation } from "./continuation";
+import { signupFields } from "./signup-attribution";
 
 export async function finishLearningGoogle(req: Request) {
   const url = new URL(req.url),
@@ -42,6 +43,8 @@ export async function finishLearningGoogle(req: Request) {
             email: identity.email,
             verifiedAt: new Date(),
             consentVersion: "2026-12-03",
+            // Original signup provenance, recorded once; a later login never rewrites it.
+            ...signupFields("google", intent.action, intent.url),
           },
         });
       } catch (error) {

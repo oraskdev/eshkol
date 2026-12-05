@@ -8,6 +8,8 @@ afterAll(() => db.$disconnect());
 afterEach(async () => {
   vi.unstubAllGlobals();
   vi.unstubAllEnvs();
+  // Simulated provider failures open the shared breaker; each test starts with a closed one.
+  await db.providerCircuit.deleteMany();
   await db.editorialCharge.deleteMany({
     where: { task: { startsWith: "test-meter-" } },
   });
