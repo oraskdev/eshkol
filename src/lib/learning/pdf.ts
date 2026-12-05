@@ -18,6 +18,9 @@ import { schoolVacations } from "../school-vacations";
 import { SITE } from "../public-site";
 import { type Resource } from "./catalog";
 import { printable, question } from "./practice";
+import { translate } from "@/lib/i18n/config";
+import { ALL_AR } from "@/lib/i18n/dict";
+import { bandLabel } from "@/lib/i18n/grades";
 
 export async function worksheetPDF(
   r: Resource,
@@ -55,6 +58,8 @@ export async function worksheetPDF(
     },
   );
   const font = path.join(process.cwd(), "assets/learning/DejaVuSans.ttf");
+  // Arabic lessons and worksheets print with Arabic labels.
+  const L = (he: string) => (r.lang === "ar" ? translate(ALL_AR, he) : he);
   const teaching = findTeachingSource(
     canonicalPath?.replace(/^\/worksheets\//, "") ?? r.slug,
     r.subject,
@@ -120,7 +125,9 @@ export async function worksheetPDF(
       width: 500,
       align: "right",
     });
-    printText(pdf.fillColor("#333333").fontSize(14), label, 48, 154, {
+    // A title that wraps to two lines pushes the label down instead of overlapping it.
+    const titleBottom = 108 + pdf.fontSize(22).heightOfString(r.title, { width: 500 });
+    printText(pdf.fillColor("#333333").fontSize(14), label, 48, Math.max(154, titleBottom + 6), {
       width: 500,
       align: "right",
     });
@@ -175,7 +182,7 @@ export async function worksheetPDF(
   }
   const coloring = findColoring(r.slug);
   if (coloring) {
-    page("דף צביעה לגן");
+    page(L("דף צביעה לגן"));
     await drawColoring(pdf, coloring);
     return finish();
   }
@@ -184,7 +191,7 @@ export async function worksheetPDF(
     return finish();
   }
   if (exercises) {
-    page("דף תרגול");
+    page(L("דף תרגול"));
     let nextRow = 200;
     const sheetInstructions = canonicalPath?.startsWith("/worksheets/")
       ? r.method
@@ -269,7 +276,7 @@ export async function worksheetPDF(
       const height = pdf.fontSize(13).heightOfString(prompt, { width: 495 });
       const rowHeight = Math.max(61, height + 36);
       if (nextRow + rowHeight > 700) {
-        page("דף תרגול · המשך");
+        page(L("דף תרגול") + " · " + L("המשך"));
         nextRow = 200;
       }
       const y = nextRow;
@@ -288,7 +295,7 @@ export async function worksheetPDF(
       // Leave the QR footer clear even when the instructions wrap to another line.
       const diagramHeight = cards.diagram === "hundred-grids" ? 109 : 47;
       if (nextRow + diagramHeight > 713) {
-        page("דף תרגול · המשך");
+        page(L("דף תרגול") + " · " + L("המשך"));
         nextRow = 200;
       }
       pdf.save().strokeColor("#334155").fillColor("#152441");
@@ -322,13 +329,13 @@ export async function worksheetPDF(
       }
       pdf.restore();
     }
-    page("פתרונות ונימוקים");
+    page(L("פתרונות ונימוקים"));
     let answerY = 200;
     exercises.forEach((row, i) => {
       const solution = i + 1 + ". " + row.answer + " · " + row.why;
       const height = pdf.fontSize(13).heightOfString(solution, { width: 495 });
       if (answerY + height > 700) {
-        page("פתרונות ונימוקים · המשך");
+        page(L("פתרונות ונימוקים") + " · " + L("המשך"));
         answerY = 200;
       }
       printText(pdf.fontSize(13), solution, 48, answerY, {
@@ -349,7 +356,7 @@ export async function worksheetPDF(
       pdf.fontSize(13);
       const height = pdf.heightOfString(line, { width: 495 });
       if (y + height > 700) {
-        page("המשך");
+        page(L("המשך"));
         y = 190;
       }
       printText(pdf.fontSize(13), line, 48, y, { width: 495, align: "right" });
@@ -357,7 +364,7 @@ export async function worksheetPDF(
     }
     return finish();
   }
-  page("דף עבודה · " + r.band);
+  page(L("דף עבודה") + " · " + (r.lang === "ar" ? bandLabel(r.band, "ar") : r.band));
   if (r.slug === "school-year") {
     printText(
       pdf.fontSize(14),
@@ -445,7 +452,7 @@ export async function worksheetPDF(
         .strokeColor("#918b9a")
         .stroke();
     });
-  page("פתרונות והנחיות");
+  page(L("פתרונות והנחיות"));
   const q = question(r.slug);
   printText(pdf.fontSize(16), q.prompt, 48, 225, {
     align: "right",
@@ -457,7 +464,7 @@ export async function worksheetPDF(
   });
   printText(
     pdf,
-    "לשאלות הפתוחות יכולות להיות מספר תשובות. בדקו אם ההסבר מתאים לדוגמה והציעו דרך נוספת.",
+    L("לשאלות הפתוחות יכולות להיות מספר תשובות. בדקו אם ההסבר מתאים לדוגמה והציעו דרך נוספת."),
     48,
     415,
     { width: 494, align: "right" },

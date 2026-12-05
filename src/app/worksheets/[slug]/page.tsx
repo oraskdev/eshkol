@@ -13,6 +13,8 @@ import { SITE, publicMetadata } from "@/lib/public-site";
 import { SiteFrame } from "@/components/marketing/SiteFrame";
 import { ResourceActions } from "@/components/learning/ResourceActions";
 import { prisma } from "@/lib/db";
+import { getT, translatorFor } from "@/lib/i18n/server";
+import { bandLabel } from "@/lib/i18n/grades";
 type Props = { params: Promise<{ slug: string }> };
 async function lookup(params: Props["params"]) {
   const { slug } = await params;
@@ -24,7 +26,7 @@ export async function generateMetadata({ params }: Props) {
   const w = await lookup(params);
   return publicMetadata(
     "/worksheets/" + w.slug,
-    w.title + " · דף עבודה | KitaAlef",
+    w.title + " · " + (w.lang === "ar" ? "ورقة عمل" : "דף עבודה") + " | KitaAlef",
     w.intro,
   );
 }
@@ -32,6 +34,9 @@ export default async function Page({ params }: Props) {
   const w = await lookup(params),
     key = "ws-" + w.slug;
   const table = worksheetTable(w.slug);
+  // Labels follow the sheet's own language (Arabic sheets), else the reader's language.
+  const t = w.lang === "ar" ? translatorFor("ar") : await getT();
+  const arrow = t.locale === "en" ? "→" : "←";
   const [instructions, ...code] = w.method.split("\n");
   const firstTrail = trailIllustrations[w.slug]?.[0];
   const ratings = await prisma.learningItem.aggregate({
@@ -41,7 +46,7 @@ export default async function Page({ params }: Props) {
   });
   return (
     <SiteFrame>
-      <article className="library resource-page">
+      <article className="library resource-page" lang={w.lang ?? "he"}>
         <script
           type="application/ld+json"
           dangerouslySetInnerHTML={{
@@ -52,23 +57,23 @@ export default async function Page({ params }: Props) {
               description: w.intro,
               url: SITE + "/worksheets/" + w.slug,
               educationalLevel: w.band,
-              learningResourceType: "דף עבודה",
-              inLanguage: "he",
+              learningResourceType: t("דף עבודה"),
+              inLanguage: w.lang ?? "he",
               ...(w.subjects && { teaches: w.subjects }),
             }).replace(/</g, "\\u003c"),
           }}
         />
-        <nav aria-label="נתיב ניווט">
-          <Link href="/">בית</Link> / <Link href="/worksheets">דפי עבודה</Link>
+        <nav aria-label={t("נתיב ניווט")}>
+          <Link href="/">{t("בית")}</Link> / <Link href="/worksheets">{t("דפי עבודה")}</Link>
         </nav>
         <p>
-          {w.band} · {w.level} · PDF
+          {bandLabel(w.band, t.locale)} · {t(w.level)} · PDF
         </p>
         <h1>{w.title}</h1>
         <p>{w.intro}</p>
         <PrintPreview item={key} title={w.title} />
         <section className="resource-preview public-sample" id="worksheet-text-preview">
-          <h2>מתוך דף העבודה</h2>
+          <h2>{t("מתוך דף העבודה")}</h2>
           <p>{isolateMath(instructions)}</p>
           {code.length > 0 && (
             <pre dir="ltr" className="worksheet-program">
@@ -155,16 +160,16 @@ export default async function Page({ params }: Props) {
           )}
         </section>
         <p>
-          דפי A4 · {w.stages ? "ארבע משימות מדורגות" : "שלוש משימות"}{" "}
-          ועמוד פתרונות עם נימוקים · יצירה מקורית של KitaAlef
+          {t("דפי A4")} · {t(w.stages ? "ארבע משימות מדורגות" : "שלוש משימות")}{" "}
+          {t("ועמוד פתרונות עם נימוקים")} · {t("יצירה מקורית של KitaAlef")}
         </p>
         <p>
           {ratings._count.rating
             ? ratings._avg.rating?.toFixed(1) +
-              " מתוך 5 · " +
+              " " + t("מתוך 5") + " · " +
               ratings._count.rating +
-              " דירוגים"
-            : "טרם התקבלו דירוגים"}
+              " " + t("דירוגים")
+            : t("טרם התקבלו דירוגים")}
         </p>
         <DataCitation slug={w.slug} topic={w.topic} />
         <ResourceActions
@@ -182,14 +187,14 @@ export default async function Page({ params }: Props) {
         />
         {w.sourceGuide && (
           <p>
-            הרחבה במגזין ·{" "}
+            {t("הרחבה במגזין")} ·{" "}
             <Link href={"/magazine/" + w.sourceGuide.slug}>
               {w.sourceGuide.title}
             </Link>
           </p>
         )}
         <Link href={w.relatedPath ?? "/learn/" + w.topic}>
-          להסבר ולתרגול בנושא ←
+          {t("להסבר ולתרגול בנושא")} {arrow}
         </Link>
       </article>
     </SiteFrame>

@@ -20,3 +20,9 @@ export async function getT() {
   const dict = ALL[locale];
   return Object.assign((he: string) => translate(dict, he), { locale });
 }
+
+/** A translator for a fixed language, e.g. Arabic labels around an Arabic lesson. */
+export function translatorFor(locale: Locale) {
+  const dict = ALL[locale];
+  return Object.assign((he: string) => translate(dict, he), { locale });
+}

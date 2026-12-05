@@ -264,8 +264,9 @@ export function printable(r: Resource) {
   return [
     r.example,
     q.prompt + "  " + shuffle([q.correct, ...q.other]).join("   /   "),
-    "הסבירו את הבחירה במילים או בציור.",
-    "המציאו דוגמה נוספת ובדקו אותה עם שותף.",
+    ...(r.lang === "ar"
+      ? ["اشرحوا اختياركم بالكلمات أو بالرسم.", "اخترعوا مثالًا آخر وافحصوه مع زميل."]
+      : ["הסבירו את הבחירה במילים או בציור.", "המציאו דוגמה נוספת ובדקו אותה עם שותף."]),
   ];
 }
 export function recipe(r: Resource, mode: string) {

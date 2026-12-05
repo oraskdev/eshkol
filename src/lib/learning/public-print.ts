@@ -14,7 +14,7 @@ export async function publicPrint(key: string) {
   const resource = color ? { slug:key, title:coloringTitle(color), intro:coloringPrompt(color), subject:"ציור", example:"", centers:[], band:"גן" } : article
     ? { slug: key, title: article.title, intro: article.intro, subject: "", example: "", centers: [], band: "" }
     : sheet
-      ? { slug: key, title: sheet.title, intro: sheet.intro, method: sheet.method, subject: sheet.topic, example: sheet.preview, centers: [], band: sheet.band }
+      ? { slug: key, title: sheet.title, intro: sheet.intro, method: sheet.method, subject: sheet.topic, example: sheet.preview, centers: [], band: sheet.band, lang: sheet.lang }
       : findResource(key);
   const exercises = sheet
     ? answerBank[sheet.slug as keyof typeof answerBank] ?? editorialSolutions().answers[sheet.slug]

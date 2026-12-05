@@ -12,19 +12,25 @@ import { actions, findResource } from "@/lib/learning/catalog";
 import { publicMetadata, SITE } from "@/lib/public-site";
 import { allWorksheets } from "@/lib/learning/worksheet-catalog";
 import { prisma } from "@/lib/db";
+import { getT, translatorFor } from "@/lib/i18n/server";
+import { bandLabel } from "@/lib/i18n/grades";
 type Props = { params: Promise<{ slug: string }> };
 export async function generateMetadata({ params }: Props) {
   const r = findResource((await params).slug);
   if (!r) notFound();
-  return publicMetadata(
+  const meta = publicMetadata(
     "/learn/" + r.slug,
-    r.title + " · " + r.subject + " | KitaAlef",
+    r.title + " · " + (r.lang === "ar" ? translatorFor("ar")(r.subject) : r.subject) + " | KitaAlef",
     r.intro,
   );
+  return r.lang === "ar" ? { ...meta, openGraph: { ...meta.openGraph, locale: "ar_AR" } } : meta;
 }
 export default async function ResourcePage({ params }: Props) {
   const r = findResource((await params).slug);
   if (!r) notFound();
+  // Labels follow the lesson's own language (Arabic lessons), else the reader's language.
+  const t = r.lang === "ar" ? translatorFor("ar") : await getT();
+  const arrow = t.locale === "en" ? "→" : "←";
   const explanation=explanations[r.slug];
   const relatedCalculator = instruments.find(tool => tool.lesson?.[0] === r.slug);
   const relatedSheets = allWorksheets().filter((w) => w.topic === r.slug);
@@ -55,42 +61,42 @@ export default async function ResourcePage({ params }: Props) {
           type="application/ld+json"
           dangerouslySetInnerHTML={{ __html: JSON.stringify(schema) }}
         />
-        <nav aria-label="נתיב ניווט">
-          <Link href="/">בית</Link> / <Link href="/learn">ספריית הלמידה</Link>
+        <nav aria-label={t("נתיב ניווט")}>
+          <Link href="/">{t("בית")}</Link> / <Link href="/learn">{t("ספריית הלמידה")}</Link>
         </nav>
         <p>
-          {r.band} · {r.subject}
+          {bandLabel(r.band, t.locale)} · {t(r.subject)}
         </p>
         <h1>{r.title}</h1>
         <p>{r.intro}</p>
         <PrintPreview item={r.slug} title={r.title} />
         {r.method && (
           <section>
-            <h2>דרך עבודה</h2>
+            <h2>{t("דרך עבודה")}</h2>
             {r.method.split("\n\n").map((step, index) => <p key={index}>{step}</p>)}
           </section>
         )}
         <section id="example" className="resource-preview">
-          <h2>דוגמה מתוך הפעילות</h2>
+          <h2>{t("דוגמה מתוך הפעילות")}</h2>
           <p>{isolateMath(r.example)}</p>
         </section>
-        <p>קובץ ה־PDF נועד להדפסה על דף A4 וכולל עמוד הנחיות.</p>
+        <p>{t("קובץ ה־PDF נועד להדפסה על דף A4 וכולל עמוד הנחיות.")}</p>
         <p>
-          דירוג הקוראים ·{" "}
+          {t("דירוג הקוראים")} ·{" "}
           {ratings._count.rating
             ? ratings._avg.rating?.toFixed(1) +
-              " מתוך 5 (" +
+              " " + t("מתוך 5") + " (" +
               ratings._count.rating +
               ")"
-            : "טרם התקבלו דירוגים"}
+            : t("טרם התקבלו דירוגים")}
         </p>
         {r.pitfall && (
           <section>
-            <h2>נקודה לבדיקה</h2>
+            <h2>{t("נקודה לבדיקה")}</h2>
             <p>{r.pitfall}</p>
           </section>
         )}
-        {explanation && <section id="worked-explanation" className="resource-preview"><h2>{explanation.title}</h2><p>{explanation.problem}</p><ol>{explanation.steps.map(step=><li key={step}>{isolateMath(step)}</li>)}</ol><h3>בדיקה עצמית</h3><p>{isolateMath(explanation.check)}</p></section>}
+        {explanation && <section id="worked-explanation" className="resource-preview"><h2>{explanation.title}</h2><p>{explanation.problem}</p><ol>{explanation.steps.map(step=><li key={step}>{isolateMath(step)}</li>)}</ol><h3>{t("בדיקה עצמית")}</h3><p>{isolateMath(explanation.check)}</p></section>}
         {relatedCalculator && <p><Link href={"/tools/"+relatedCalculator.slug}>{relatedCalculator.title} ←</Link></p>}
         {r.slug === "volume-displacement" && <p><Link href="/learn/floating-solid-with-sinker">איך מודדים חפץ שנשאר על פני המים?</Link></p>}
         {r.slug === "floating-solid-with-sinker" && <p><Link href="/learn/floating-boat-payload">לניסוי המשך: כמה מטען תישא סירת דגם?</Link></p>}
@@ -111,7 +117,7 @@ export default async function ResourcePage({ params }: Props) {
         )}
         {r.sourceGuide && (
           <p>
-            למדריך ההוראה הקשור ·{" "}
+            {t("למדריך ההוראה הקשור")} ·{" "}
             <Link href={"/magazine/" + r.sourceGuide.slug}>
               {r.sourceGuide.title}
             </Link>
@@ -129,7 +135,7 @@ export default async function ResourcePage({ params }: Props) {
         />
         {relatedSheets.length > 0 && (
           <section>
-            <h2>תרגול על דף</h2>
+            <h2>{t("תרגול על דף")}</h2>
             <ul>
               {relatedSheets.map((w) => (
                 <li key={w.slug}>
@@ -141,7 +147,7 @@ export default async function ResourcePage({ params }: Props) {
         )}
         <p>
           <Link href={"/learn?subject=" + encodeURIComponent(r.subject)}>
-            עוד פעילויות בתחום {r.subject} ←
+            {t("עוד פעילויות בתחום")} {t(r.subject)} {arrow}
           </Link>
         </p>
       </article>
