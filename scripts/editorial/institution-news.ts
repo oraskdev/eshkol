@@ -29,6 +29,14 @@ const sources = registry.filter(
 );
 const focus =
   /סדנ[אהת]|סדנאות|תערוכ[הת]|משאב[י ]|ערכ[הת] הוראה|מרכז למידה|כנס הוראה|חומרי (?:הוראה|למידה)|פעילות למורים|למורים|לאנשי חינוך|השתלמו(?:ת|יות)|יום עיון|ערב עיון|מערך שיעור|אוסף (?:דיגיטלי|חדש)|workshops?|teaching module|teaching resources?|teaching with primary sources|open textbooks?|professional development|primary sources|lesson plans?|for (?:teaching|teachers|educators|the classroom)|classroom|learning resources?|educator guides?|simulations?|coloring pages|student challenge|open educational resources?|\bOER\b|open ebooks?|exhibit(?:ion)?s?\b/i;
+// Second tier: general education and learning news, tried only when no first-tier item is
+// left. The restricted filter and the model's accuracy, privacy and usefulness review still apply.
+const broad =
+  /חינוך|חינוכי|בית ספר|בתי ספר|בתי הספר|למידה|לימודי|הוראה|מורים|מורות|תוכנית לימודים|תכנית לימודים|מדעי?|מוזיאו|ספרי[יה]|אוניברסיט|אקדמי|מחקר|קורס|שנת הלימודים|מתמטיק|קריאה|כתיבה|אוריינות|מוזיק|אומנות|אמנות|היסטורי|גאוגרפ|טבע|סביבה|education|school|curricul|learning|teach|science|museum|librar|research|\bSTEM\b|literacy|math|reading|history|geograph|astronom|nature/i;
+const topical = (s: string) => focus.test(s) || broad.test(s);
+/** 2: teaching-resource item (first tier), 1: general education news, 0: not eligible. */
+export const newsTier = (title: string) =>
+  restricted.test(title) ? 0 : focus.test(title) ? 2 : broad.test(title) ? 1 : 0;
 const restricted =
   /מלחמ|טרור|בחירות|מפלג|פוליטי|אלימות|תקיפ|צבאי|חטופ|נפגע|שכול|מיני[תים]|רפוא|טראומ|אבחו|טיפול נפשי|דיכאון|חוק חדש|תקנות|תנאי קבלה|מועד בחינ|זכו בפרס|קטינ|שמות תלמיד|אובדנ|פצוע|קורב|הטרד|מדבק|תחלוא|ילד[הים]|תלמיד[הים]|נוער|hospital|clinical|politic|election|abuse|violence|deceased|patient|diagnos|mental health|student names|named children|warfare|weapon|under.age/i;
 const anonymous = /[\w.%+-]+@[\w.-]+\.[a-z]{2,}|\b0\d[- ]?\d{7,9}\b/i;
@@ -102,7 +110,7 @@ export function institutionEvidence(
     ) ?? "";
   if (
     !headline ||
-    !focus.test(headline) ||
+    !topical(headline) ||
     restricted.test(headline)
   )
     return null;
@@ -276,21 +284,23 @@ export async function publishInstitutionReport(
           (work.state === "RETRY" && +work.assessedAt < +now - 3600000)) &&
         JSON.stringify(r.stages) ===
           JSON.stringify(["FETCHED", "CLASSIFIED", "REVIEW_REQUIRED"]) &&
-        focus.test(r.title) &&
+        topical(r.title) &&
         !restricted.test(r.title) &&
         !notices.some((n) => urlIdentity(n.url) === urlIdentity(r.url))
       );
     })
     .sort(
       (a, b) =>
+        Number(focus.test(b.title)) - Number(focus.test(a.title)) ||
         Number(sources.find((s) => s.key === b.source)?.locality === "IL") -
-        Number(sources.find((s) => s.key === a.source)?.locality === "IL"),
+          Number(sources.find((s) => s.key === a.source)?.locality === "IL"),
     );
   const record = possible[0];
   if (!record)
     return idle("no-candidate", {
       eligible: eligible.length,
       inFocus: eligible.filter((r) => focus.test(r.title)).length,
+      topical: eligible.filter((r) => topical(r.title) && !restricted.test(r.title)).length,
       attempted: attempted.length,
     });
   const source = sources.find((s) => s.key === record.source)!;

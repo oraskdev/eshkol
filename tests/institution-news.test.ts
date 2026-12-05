@@ -234,3 +234,14 @@ it("never rechecks or publishes a notice whose event day has passed (Israel time
   expect(noticeEventPassed("", new Date())).toBe(false);
   expect(noticeEventPassed(undefined, new Date())).toBe(false);
 });
+
+it("widens news selection to general education topics but never past the restricted filter", async () => {
+  const { newsTier } = await import("../scripts/editorial/institution-news");
+  expect(newsTier("סדנה חדשה למורים במוזיאון")).toBe(2);
+  expect(newsTier("Open educational resources for the classroom")).toBe(2);
+  expect(newsTier("האוניברסיטה פותחת קורס מקוון באסטרונומיה")).toBe(1);
+  expect(newsTier("New research on reading fluency in primary school")).toBe(1);
+  expect(newsTier("תוצאות הבחירות לרשויות המקומיות")).toBe(0);
+  expect(newsTier("מחקר חדש על טראומה בבית הספר")).toBe(0);
+  expect(newsTier("Stock market closes higher")).toBe(0);
+});
