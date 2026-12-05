@@ -1,6 +1,7 @@
 "use client";
 import { useEffect, useMemo, useRef, useState } from "react";
 import { board, startPuzzle, type Position } from "@/lib/learning/puzzle-engine";
+import { ART_SLUGS, PuzzleArt } from "./PuzzleArt";
 import "./puzzle-player.css";
 
 // The puzzle engine is pure, so every game runs in the browser: no account, no network per move.
@@ -71,7 +72,12 @@ export function PuzzlePlayer({ slug, title }: { slug: string; title: string }) {
           <span>בחרו את המהלך הבא</span>
         )}
       </div>
-      <div className="puzzle-board">
+      {ART_SLUGS.has(slug) && (
+        <div className="puzzle-art" aria-hidden="true">
+          <PuzzleArt slug={slug} state={state} turns={b.won ? [] : b.turns} onPlay={play} />
+        </div>
+      )}
+      <div className={ART_SLUGS.has(slug) ? "puzzle-board puzzle-board-compact" : "puzzle-board"}>
         {lines.map((line, i) => (
           <div key={i} className={grid(line) ? "puzzle-row puzzle-grid" : "puzzle-row"}>
             {line}
