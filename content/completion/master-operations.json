@@ -1,7 +1,7 @@
 {
   "specification": "Master Completion, Growth Intelligence & Autonomous Operations, sections 1–26",
-  "verifiedAt": "2026-12-05T02:25:40.884104+00:00",
-  "verifiedRelease": "102a6abdb64fb66e439c3f5130e0c11eb8818c5d",
+  "verifiedAt": "2026-12-05T10:48:37.591Z",
+  "verifiedRelease": "b37a98f0afabc50919ab2bd90447e283cdd72047",
   "worksheetsAutomation": "Automation_e58f29f628588191a7618304ed85e1d5",
   "growthAutomation": "Automation_129a876ce01081918ed3114a92204970",
   "terms": "Coverage pairs without age-matched primary evidence are tracked separately. Public URLs, distinct worked prompts, explanation sections, computer capabilities and provider index membership are different measurements.",
@@ -348,23 +348,25 @@
   "content": {
     "guides": {
       "target": 2000,
-      "verifiedProductionCount": 500,
-      "remaining": 1500,
+      "verifiedProductionCount": 502,
+      "remaining": 1498,
       "qualityVerification": "Resource-level acceptance receipts and live catalogue; further review tracked separately",
       "dependencies": "Verified educational resources",
       "status": "in_progress",
       "productionEvidence": "https://kitaalef.com/api/editorial/progress",
-      "nextAction": "Verify current production and complete remaining educational scope"
+      "nextAction": "Verify current production and complete remaining educational scope",
+      "lastCheckedAt": "2026-12-05T10:48:37.591Z"
     },
     "lessons": {
       "target": 2000,
-      "verifiedProductionCount": 534,
-      "remaining": 1466,
+      "verifiedProductionCount": 544,
+      "remaining": 1456,
       "qualityVerification": "Resource-level acceptance receipts and live catalogue; further review tracked separately",
       "dependencies": "Verified educational resources",
       "status": "in_progress",
       "productionEvidence": "https://kitaalef.com/api/editorial/progress",
-      "nextAction": "Verify current production and complete remaining educational scope"
+      "nextAction": "Verify current production and complete remaining educational scope",
+      "lastCheckedAt": "2026-12-05T10:48:37.591Z"
     },
     "worksheets": {
       "target": 5000,
@@ -374,17 +376,19 @@
       "dependencies": "Verified educational resources",
       "status": "in_progress",
       "productionEvidence": "https://kitaalef.com/api/editorial/progress",
-      "nextAction": "Verify current production and complete remaining educational scope"
+      "nextAction": "Verify current production and complete remaining educational scope",
+      "lastCheckedAt": "2026-12-05T10:48:37.591Z"
     },
     "toolsAndGames": {
       "target": 300,
-      "verifiedProductionCount": 105,
-      "remaining": 195,
+      "verifiedProductionCount": 106,
+      "remaining": 194,
       "qualityVerification": "Resource-level acceptance receipts and live catalogue; further review tracked separately",
       "dependencies": "Verified educational resources",
       "status": "in_progress",
       "productionEvidence": "https://kitaalef.com/api/editorial/progress",
-      "nextAction": "Verify current production and complete remaining educational scope"
+      "nextAction": "Verify current production and complete remaining educational scope",
+      "lastCheckedAt": "2026-12-05T10:48:37.591Z"
     },
     "games": {
       "target": 30,
@@ -394,17 +398,19 @@
       "dependencies": "Verified educational resources",
       "status": "numeric_target_met",
       "productionEvidence": "https://kitaalef.com/api/editorial/progress",
-      "nextAction": "Verify current production and complete remaining educational scope"
+      "nextAction": "Verify current production and complete remaining educational scope",
+      "lastCheckedAt": "2026-12-05T10:48:37.591Z"
     },
     "calendarPages": {
       "target": 100,
-      "verifiedProductionCount": 100,
+      "verifiedProductionCount": 101,
       "remaining": 0,
       "qualityVerification": "Resource-level acceptance receipts and live catalogue; further review tracked separately",
       "dependencies": "Verified educational resources",
       "status": "numeric_target_met",
       "productionEvidence": "https://kitaalef.com/api/editorial/progress",
-      "nextAction": "Verify current production and complete remaining educational scope"
+      "nextAction": "Verify current production and complete remaining educational scope",
+      "lastCheckedAt": "2026-12-05T10:48:37.591Z"
     },
     "institutions": {
       "target": 40,
@@ -414,27 +420,30 @@
       "dependencies": "Verified educational resources",
       "status": "numeric_target_met",
       "productionEvidence": "https://kitaalef.com/api/editorial/progress",
-      "nextAction": "Verify current production and complete remaining educational scope"
+      "nextAction": "Verify current production and complete remaining educational scope",
+      "lastCheckedAt": "2026-12-05T10:48:37.591Z"
     },
     "healthyNewsSources": {
       "target": 100,
-      "verifiedProductionCount": 113,
+      "verifiedProductionCount": 123,
       "remaining": 0,
       "qualityVerification": "Resource-level acceptance receipts and live catalogue; further review tracked separately",
       "dependencies": "Verified educational resources",
       "status": "numeric_target_met",
       "productionEvidence": "https://kitaalef.com/api/editorial/progress",
-      "nextAction": "Verify current production and complete remaining educational scope"
+      "nextAction": "Verify current production and complete remaining educational scope",
+      "lastCheckedAt": "2026-12-05T10:48:37.591Z"
     },
     "publicPagesExcludingNews": {
       "target": 9600,
-      "verifiedProductionCount": 2539,
-      "remaining": 7061,
+      "verifiedProductionCount": 2974,
+      "remaining": 6626,
       "qualityVerification": "Resource-level acceptance receipts and live catalogue; further review tracked separately",
       "dependencies": "Verified educational resources",
       "status": "in_progress",
       "productionEvidence": "https://kitaalef.com/api/editorial/progress",
-      "nextAction": "Verify current production and complete remaining educational scope"
+      "nextAction": "Verify current production and complete remaining educational scope",
+      "lastCheckedAt": "2026-12-05T10:48:37.591Z"
     },
     "reviewedIntents": {
       "target": 824,
@@ -444,7 +453,8 @@
       "dependencies": "Verified educational resources",
       "status": "numeric_target_met",
       "productionEvidence": "https://kitaalef.com/api/editorial/progress",
-      "nextAction": "Verify current production and complete remaining educational scope"
+      "nextAction": "Verify current production and complete remaining educational scope",
+      "lastCheckedAt": "2026-12-05T10:48:37.591Z"
     },
     "reviewedPhrases": {
       "target": 4739,
@@ -454,27 +464,30 @@
       "dependencies": "Verified educational resources",
       "status": "numeric_target_met",
       "productionEvidence": "https://kitaalef.com/api/editorial/progress",
-      "nextAction": "Verify current production and complete remaining educational scope"
+      "nextAction": "Verify current production and complete remaining educational scope",
+      "lastCheckedAt": "2026-12-05T10:48:37.591Z"
     },
     "workedExercises": {
       "target": 50000,
-      "verifiedProductionCount": 1718,
-      "remaining": 48282,
+      "verifiedProductionCount": 3811,
+      "remaining": 46189,
       "qualityVerification": "Distinct normalized printed prompts with a checked independent answer receipt or an independently reviewed, proof-backed published printable. This is a lower bound.",
       "dependencies": "Verified educational resources",
       "status": "in_progress",
       "productionEvidence": "https://kitaalef.com/api/editorial/progress",
-      "nextAction": "Verify current production and complete remaining educational scope"
+      "nextAction": "Verify current production and complete remaining educational scope",
+      "lastCheckedAt": "2026-12-05T10:48:37.591Z"
     },
     "detailedExplanations": {
       "target": 1000,
-      "verifiedProductionCount": 13,
-      "remaining": 987,
+      "verifiedProductionCount": 16,
+      "remaining": 984,
       "qualityVerification": "Thirteen worked explanations embedded in public lessons verified over three releases, including three original measurement problems with checked extensions.",
       "dependencies": "Verified educational resources",
       "status": "in_progress",
       "productionEvidence": "https://kitaalef.com/api/editorial/progress",
-      "nextAction": "Verify current production and complete remaining educational scope"
+      "nextAction": "Verify current production and complete remaining educational scope",
+      "lastCheckedAt": "2026-12-05T10:48:37.591Z"
     },
     "calendarAndInstitutionPages": {
       "target": 300,
@@ -484,10 +497,11 @@
       "dependencies": "Verified educational resources",
       "status": "in_progress",
       "productionEvidence": "https://kitaalef.com/api/editorial/progress",
-      "nextAction": "Verify current production and complete remaining educational scope"
+      "nextAction": "Verify current production and complete remaining educational scope",
+      "lastCheckedAt": "2026-12-05T10:48:37.591Z"
     }
   },
-  "deployment": "dep-dc9n7mq9lscs739phkh0",
+  "deployment": "dep-dc9ukvss728c738c5kqg",
   "automationReceipts": [
     {
       "id": "Automation_e58f29f628588191a7618304ed85e1d5",
@@ -502,6 +516,48 @@
       "status": "active",
       "next": "2026-12-05T04:45:00+02:00",
       "recurrence": "RRULE:FREQ=HOURLY;BYMINUTE=45;BYSECOND=0"
+    }
+  ],
+  "contentPipeline": {
+    "status": "blocked_owner_action",
+    "blocker": "OpenAI API returns 429 insufficient_quota (credit balance exhausted). Not a rate limit; retries cannot succeed until credit is added.",
+    "ownerAction": "Add credit to the OpenAI account used by OPENAI_API_KEY on Render; the shared circuit breaker probes automatically (one half-open call) and resumes all editorial tracks.",
+    "safeguards": [
+      "ProviderCircuit table shared across processes",
+      "half-open single probe",
+      "exponential backoff with jitter and Retry-After",
+      "per-process concurrency limit",
+      "post-acquire breaker recheck (SKIPPED_CIRCUIT)",
+      "owner action surfaced at /admin/growth#ai-provider"
+    ],
+    "evidence": {
+      "before": "5 refused provider calls at each startup",
+      "after": "0 refused calls after release c592019; 6 tracks held by circuit-quota (Render logs 2026-12-05T10:30Z+)"
+    },
+    "fallback": "Repository-authored content batches continue while the provider is blocked.",
+    "lastCheckedAt": "2026-12-05T10:48:37.591Z"
+  },
+  "claudeReceipts": [
+    {
+      "pr": "https://github.com/oraskdev/eshkol/pull/105",
+      "merge": "ab12713",
+      "deploy": "dep-dc9u4u68bjmc738ld7a0",
+      "scope": "Registration KPI drill-down (super admin, masked emails, audited reveal, aggregate CSV), signup attribution for new accounts, provider circuit breaker, accessibility button no longer overlaps KPI cards",
+      "verified": "Live: card count equals report count for 7/30/365 days and all-time (9); historical method shown as unknown; 0 full emails in list HTML; non-super admin 404"
+    },
+    {
+      "pr": "https://github.com/oraskdev/eshkol/pull/106",
+      "merge": "c592019",
+      "deploy": "dep-dc9ucqrtqb8s73fepqug",
+      "scope": "Post-acquire breaker recheck; skip education notices whose event day passed",
+      "verified": "KitaRadar israeli-education failures: 19 in the 90 min before, 0 after; provider-429 at startup: 0"
+    },
+    {
+      "pr": "https://github.com/oraskdev/eshkol/pull/107",
+      "merge": "b37a98f",
+      "deploy": "dep-dc9ukvss728c738c5kqg",
+      "scope": "8 checked lessons: preschool corners and patterns, triangle angles and area, map scale, Eastern Arabic digits, Ohm's law, average speed",
+      "verified": "All 8 /learn pages 200 on kitaalef.com and present in sitemaps/learning.xml; tests 317/317 locally"
     }
   ]
 }
