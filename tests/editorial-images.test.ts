@@ -155,6 +155,7 @@ it("serves a unique cover until the illustration exists, then crops the illustra
 
 it("keeps the watermark revision in step between the renderer and the served URLs", async () => {
   const { WATERMARK_REVISION, storyImage } = await import("../src/lib/editorial/images");
+  // @ts-expect-error plain ESM script without types
   const renderer = await import("../scripts/editorial/render-image.mjs").catch(() => null);
   expect(renderer?.WATERMARK_REVISION).toBe(WATERMARK_REVISION);
   expect(storyImage("a-story", "wide", "abcdef123456")).toContain("v=abcdef123456-" + WATERMARK_REVISION);
