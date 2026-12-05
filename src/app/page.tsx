@@ -38,7 +38,7 @@ export default async function Home({
   searchParams: Promise<{ activity?: string }>;
 }) {
   const t = await getT();
-  const nf = new Intl.NumberFormat(t.locale === "ar" ? "ar-EG" : t.locale === "en" ? "en-US" : "he-IL");
+  const nf = new Intl.NumberFormat(t.locale === "ar" ? "ar-u-nu-latn" : t.locale === "en" ? "en-US" : "he-IL");
   // Article and lesson titles are Hebrew-only for now: other languages skip those rows.
   const hebrewContent = t.locale === "he";
   const arrow = t.locale === "en" ? "→" : "←";
