@@ -81,6 +81,9 @@ export function ResourceActions({
     [google, setGoogle] = useState(false);
   const [format, setFormat] = useState("pdf");
   const tool = findTool(slug);
+  function actionLabel(action: Action) {
+    return tool && action === "calculate" ? "חישוב עם הנתונים שלי" : labels[action];
+  }
   const [grades, setGrades] = useState(
     tool ? tool.fields.map((f) => f[1]) : ["80", "90", "60"],
   );
@@ -429,7 +432,7 @@ export function ResourceActions({
           disabled={busy}
           onClick={() => activate(primary)}
         >
-          {tool ? "חישוב עם הנתונים שלי" : labels[primary]}{" "}
+          {actionLabel(primary)}{" "}
           <span aria-hidden>←</span>
         </button>)}
         <div className="quick-actions">
@@ -630,7 +633,7 @@ export function ResourceActions({
         </button>
         <img src="/icons/icon.svg" width="46" height="46" alt="KitaAlef" />
         <h2 id={componentId + "-auth"}>
-          {pending ? labels[pending.action] : "כניסה"} · {title}
+          {pending ? actionLabel(pending.action) : "כניסה"} · {title}
         </h2>
         <p>
           חשבון למידה חינמי מאפשר להמשיך בדיוק מכאן. אפשר לסגור ולחזור לקריאה
