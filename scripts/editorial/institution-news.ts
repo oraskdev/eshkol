@@ -198,6 +198,13 @@ function eightWords(s: string) {
   return words.slice(7).map((_, i) => words.slice(i, i + 8).join(" "));
 }
 
+// One aggregate line per hour explaining an idle run (counts only, no titles or URLs).
+let lastIdleLog = 0;
+function idle(reason: string, counts: Record<string, number> = {}) {
+  if (Date.now() - lastIdleLog < 3600000) return;
+  lastIdleLog = Date.now();
+  console.info("Institution news idle", reason, JSON.stringify(counts));
+}
 export async function publishInstitutionReport(
   db: PrismaClient,
   now = new Date(),
@@ -206,7 +213,7 @@ export async function publishInstitutionReport(
     channel: "news",
     publishedAt: { gte: new Date(+now - day) },
   };
-  if ((await db.publication.count({ where: recent })) >= 2) return;
+  if ((await db.publication.count({ where: recent })) >= 2) return idle("daily-quota-met");
   const eligible = await db.newsRecord.findMany({
     where: {
       source: { in: sources.map((s) => s.key) },
@@ -245,7 +252,12 @@ export async function publishInstitutionReport(
         Number(sources.find((s) => s.key === a.source)?.locality === "IL"),
     );
   const record = possible[0];
-  if (!record) return;
+  if (!record)
+    return idle("no-candidate", {
+      eligible: eligible.length,
+      inFocus: eligible.filter((r) => focus.test(r.title)).length,
+      attempted: attempted.length,
+    });
   const source = sources.find((s) => s.key === record.source)!;
   const key = prefix + record.key,
     old = jobs.get(key);
