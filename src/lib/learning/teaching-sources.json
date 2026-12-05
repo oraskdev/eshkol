@@ -1888,5 +1888,93 @@
     "url": "https://openstax.org/books/college-physics-2e/pages/11-7-archimedes-principle",
     "checkedAt": "2026-12-05",
     "sourceSha256": "00b0c7410051c9b4ae74616db3fd3117f27bb6eb19ad138155c2fbbcf7ef1177"
+  },
+  {
+    "lesson": "kindergarten-shape-corners-count",
+    "sheets": [],
+    "issuer": "המכון למדעי החינוך בארצות הברית",
+    "title": "הוראת מתמטיקה בגיל הרך",
+    "scope": "המדריך ממליץ לפתח זיהוי צורות וספירה דרך פעילות מוחשית. הצורות והמספרים במשחק נכתבו לגן.",
+    "printLabel": "IES What Works Clearinghouse, Teaching Math to Young Children",
+    "url": "https://ies.ed.gov/ncee/wwc/PracticeGuide/18",
+    "checkedAt": "2026-12-05",
+    "sourceSha256": "56347cd0d9836b07ce7941c142e49837cc31fd5d359014ad617d497adb8b5ded"
+  },
+  {
+    "lesson": "kindergarten-bead-pattern-unit",
+    "sheets": [],
+    "issuer": "המכון למדעי החינוך בארצות הברית",
+    "title": "הוראת מתמטיקה בגיל הרך",
+    "scope": "המדריך כולל זיהוי והמשכה של תבניות כחלק מחשיבה מתמטית מוקדמת. צבעי השרשרת והשאלות נכתבו לגן.",
+    "printLabel": "IES What Works Clearinghouse, Teaching Math to Young Children",
+    "url": "https://ies.ed.gov/ncee/wwc/PracticeGuide/18",
+    "checkedAt": "2026-12-05",
+    "sourceSha256": "56347cd0d9836b07ce7941c142e49837cc31fd5d359014ad617d497adb8b5ded"
+  },
+  {
+    "lesson": "triangle-angle-sum-tear",
+    "sheets": [],
+    "issuer": "OpenStax",
+    "title": "תכונות של זוויות ומשולשים",
+    "scope": "המקור מציג את סכום הזוויות במשולש וחישוב זווית חסרה. המשולשים ומדידות הזווית נכתבו לתרגול.",
+    "printLabel": "OpenStax Prealgebra 2e, 9.3 Use Properties of Angles, Triangles",
+    "url": "https://openstax.org/books/prealgebra-2e/pages/9-3-use-properties-of-angles-triangles-and-the-pythagorean-theorem",
+    "checkedAt": "2026-12-05",
+    "sourceSha256": "4ebde5eb034da0591c3d6a63bb9efe113ae9e27ade8ac63d31e060c34fabed28"
+  },
+  {
+    "lesson": "triangle-area-half-rectangle",
+    "sheets": [],
+    "issuer": "OpenStax",
+    "title": "שטחים של מלבנים ומשולשים",
+    "scope": "המקור מפרט את נוסחת השטח של משולש כחצי בסיס כפול גובה. המידות בתרגיל הן נתונים לדוגמה.",
+    "printLabel": "OpenStax Prealgebra 2e, 9.4 Rectangles, Triangles and Trapezoids",
+    "url": "https://openstax.org/books/prealgebra-2e/pages/9-4-use-properties-of-rectangles-triangles-and-trapezoids",
+    "checkedAt": "2026-12-05",
+    "sourceSha256": "115cb1cd907b5ed8b61797d11cb1e7932103659b4a8b14e2570a642843fe7f6e"
+  },
+  {
+    "lesson": "map-scale-real-distance",
+    "sheets": [],
+    "issuer": "ויקיפדיה",
+    "title": "קנה מידה של מפה",
+    "scope": "הערך מסביר קנה מידה מספרי ואת היחס בין מרחק במפה למרחק בשטח. המפה והכפרים בתרגיל בדויים.",
+    "printLabel": "Wikipedia, Scale (map)",
+    "url": "https://en.wikipedia.org/wiki/Scale_(map)",
+    "checkedAt": "2026-12-05",
+    "sourceSha256": "b4e5c1b4e361fd56e56086a284b74cd8b2a7581684f9bf191f7f3a56e018609f"
+  },
+  {
+    "lesson": "arabic-eastern-digits",
+    "sheets": [],
+    "issuer": "ויקיפדיה",
+    "title": "ספרות ערביות וספרות ערביות־מזרחיות",
+    "scope": "הערך מציג את צורות הספרות הערביות־המזרחיות ואת ערכיהן. המחירים ומספרי החדרים בתרגיל נכתבו לתרגול.",
+    "printLabel": "Wikipedia, Arabic numerals",
+    "url": "https://en.wikipedia.org/wiki/Arabic_numerals",
+    "checkedAt": "2026-12-05",
+    "sourceSha256": "a5e7edc5ff912f96a18e52f0826cc21896bc3ddfecc8aca38976873d1f67295b"
+  },
+  {
+    "lesson": "ohms-law-current",
+    "sheets": [],
+    "issuer": "OpenStax",
+    "title": "חוק אוהם ומעגלים פשוטים",
+    "scope": "המקור מגדיר את הקשר בין מתח, זרם והתנגדות ואת התנאים לנגד אוהמי. ערכי הנגד והסוללה הם נתונים לדוגמה.",
+    "printLabel": "OpenStax College Physics 2e, 20.2 Ohm's Law",
+    "url": "https://openstax.org/books/college-physics-2e/pages/20-2-ohms-law-resistance-and-simple-circuits",
+    "checkedAt": "2026-12-05",
+    "sourceSha256": "c71b6ed8deef95c123d83dd7283376f309f1840e3947bf219268fde2c70d90a1"
+  },
+  {
+    "lesson": "average-speed-two-legs",
+    "sheets": [],
+    "issuer": "OpenStax",
+    "title": "זמן, מהירות ומהירות ממוצעת",
+    "scope": "המקור מגדיר מהירות ממוצעת כדרך כוללת חלקי זמן כולל. נתוני הרכיבה נכתבו לתרגול.",
+    "printLabel": "OpenStax College Physics 2e, 2.3 Time, Velocity, and Speed",
+    "url": "https://openstax.org/books/college-physics-2e/pages/2-3-time-velocity-and-speed",
+    "checkedAt": "2026-12-05",
+    "sourceSha256": "a66fb882da88696f9d1a394318a3a78f5fde5e98f9901270356554f4b8ca1dd1"
   }
 ]
