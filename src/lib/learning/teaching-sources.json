@@ -1855,5 +1855,38 @@
     "url": "https://openstax.org/books/chemistry-2e/pages/1-4-measurements",
     "checkedAt": "2026-12-05",
     "sourceSha256": "e468abe3c83f1068c059297470824a639e1c8cee47e1f7069fba93c487ed0bb7"
+  },
+  {
+    "lesson": "floating-solid-with-sinker",
+    "sheets": [],
+    "issuer": "OpenStax",
+    "title": "עקרון ארכימדס והנוזל הנדחה",
+    "scope": "המקור מסביר את הקשר בין החלק השקוע של גוף לנפח הנוזל שנדחה. נתוני המשורה והפקקים נכתבו לתרגול.",
+    "printLabel": "OpenStax College Physics 2e, Archimedes Principle",
+    "url": "https://openstax.org/books/college-physics-2e/pages/11-7-archimedes-principle",
+    "checkedAt": "2026-12-05",
+    "sourceSha256": "00b0c7410051c9b4ae74616db3fd3117f27bb6eb19ad138155c2fbbcf7ef1177"
+  },
+  {
+    "lesson": "floating-boat-payload",
+    "sheets": [],
+    "issuer": "OpenStax",
+    "title": "עקרון ארכימדס והנוזל הנדחה",
+    "scope": "המקור מסביר שכוח העילוי שווה למשקל הנוזל שנדחה. נפחי הסירה וצפיפות תמיסת המלח הם נתונים לדוגמה.",
+    "printLabel": "OpenStax College Physics 2e, Archimedes Principle",
+    "url": "https://openstax.org/books/college-physics-2e/pages/11-7-archimedes-principle",
+    "checkedAt": "2026-12-05",
+    "sourceSha256": "00b0c7410051c9b4ae74616db3fd3117f27bb6eb19ad138155c2fbbcf7ef1177"
+  },
+  {
+    "lesson": "volume-displacement",
+    "sheets": [],
+    "issuer": "OpenStax",
+    "title": "עקרון ארכימדס והנוזל הנדחה",
+    "scope": "המקור מפרט את הקשר בין נפח הגוף השקוע לנוזל שנדחה. מדידת החרוזים היא תרגיל מקורי.",
+    "printLabel": "OpenStax College Physics 2e, Archimedes Principle",
+    "url": "https://openstax.org/books/college-physics-2e/pages/11-7-archimedes-principle",
+    "checkedAt": "2026-12-05",
+    "sourceSha256": "00b0c7410051c9b4ae74616db3fd3117f27bb6eb19ad138155c2fbbcf7ef1177"
   }
 ]
