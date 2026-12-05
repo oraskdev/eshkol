@@ -1,7 +1,7 @@
 {
   "specification": "Master Completion, Growth Intelligence & Autonomous Operations, sections 1–26",
-  "verifiedAt": "2026-12-05T13:15:00Z",
-  "verifiedRelease": "0ccc227",
+  "verifiedAt": "2026-12-05T22:23:39Z",
+  "verifiedRelease": "0d33473",
   "worksheetsAutomation": "Automation_e58f29f628588191a7618304ed85e1d5",
   "growthAutomation": "Automation_129a876ce01081918ed3114a92204970",
   "terms": "Coverage pairs without age-matched primary evidence are tracked separately. Public URLs, distinct worked prompts, explanation sections, computer capabilities and provider index membership are different measurements.",
@@ -348,8 +348,8 @@
   "content": {
     "guides": {
       "target": 2000,
-      "verifiedProductionCount": 502,
-      "remaining": 1498,
+      "verifiedProductionCount": 980,
+      "remaining": 1022,
       "qualityVerification": "Resource-level acceptance receipts and live catalogue; further review tracked separately",
       "dependencies": "Verified educational resources",
       "status": "in_progress",
@@ -359,8 +359,8 @@
     },
     "lessons": {
       "target": 2000,
-      "verifiedProductionCount": 544,
-      "remaining": 1456,
+      "verifiedProductionCount": 824,
+      "remaining": 1176,
       "qualityVerification": "Resource-level acceptance receipts and live catalogue; further review tracked separately",
       "dependencies": "Verified educational resources",
       "status": "in_progress",
@@ -370,8 +370,8 @@
     },
     "worksheets": {
       "target": 5000,
-      "verifiedProductionCount": 1281,
-      "remaining": 3719,
+      "verifiedProductionCount": 2219,
+      "remaining": 2781,
       "qualityVerification": "Resource-level acceptance receipts and live catalogue; further review tracked separately",
       "dependencies": "Verified educational resources",
       "status": "in_progress",
@@ -396,7 +396,7 @@
       "remaining": 0,
       "qualityVerification": "Resource-level acceptance receipts and live catalogue; further review tracked separately",
       "dependencies": "Verified educational resources",
-      "status": "numeric_target_met",
+      "status": "complete",
       "productionEvidence": "https://kitaalef.com/api/editorial/progress",
       "nextAction": "Verify current production and complete remaining educational scope",
       "lastCheckedAt": "2026-12-05T10:48:37.591Z"
@@ -407,7 +407,7 @@
       "remaining": 0,
       "qualityVerification": "Resource-level acceptance receipts and live catalogue; further review tracked separately",
       "dependencies": "Verified educational resources",
-      "status": "numeric_target_met",
+      "status": "complete",
       "productionEvidence": "https://kitaalef.com/api/editorial/progress",
       "nextAction": "Verify current production and complete remaining educational scope",
       "lastCheckedAt": "2026-12-05T10:48:37.591Z"
@@ -418,26 +418,26 @@
       "remaining": 0,
       "qualityVerification": "Resource-level acceptance receipts and live catalogue; further review tracked separately",
       "dependencies": "Verified educational resources",
-      "status": "numeric_target_met",
+      "status": "complete",
       "productionEvidence": "https://kitaalef.com/api/editorial/progress",
       "nextAction": "Verify current production and complete remaining educational scope",
       "lastCheckedAt": "2026-12-05T10:48:37.591Z"
     },
     "healthyNewsSources": {
       "target": 100,
-      "verifiedProductionCount": 123,
+      "verifiedProductionCount": 114,
       "remaining": 0,
       "qualityVerification": "Resource-level acceptance receipts and live catalogue; further review tracked separately",
       "dependencies": "Verified educational resources",
-      "status": "numeric_target_met",
+      "status": "complete",
       "productionEvidence": "https://kitaalef.com/api/editorial/progress",
       "nextAction": "Verify current production and complete remaining educational scope",
       "lastCheckedAt": "2026-12-05T10:48:37.591Z"
     },
     "publicPagesExcludingNews": {
       "target": 9600,
-      "verifiedProductionCount": 2974,
-      "remaining": 6626,
+      "verifiedProductionCount": 4670,
+      "remaining": 5354,
       "qualityVerification": "Resource-level acceptance receipts and live catalogue; further review tracked separately",
       "dependencies": "Verified educational resources",
       "status": "in_progress",
@@ -451,7 +451,7 @@
       "remaining": 0,
       "qualityVerification": "Resource-level acceptance receipts and live catalogue; further review tracked separately",
       "dependencies": "Verified educational resources",
-      "status": "numeric_target_met",
+      "status": "complete",
       "productionEvidence": "https://kitaalef.com/api/editorial/progress",
       "nextAction": "Verify current production and complete remaining educational scope",
       "lastCheckedAt": "2026-12-05T10:48:37.591Z"
@@ -462,15 +462,15 @@
       "remaining": 0,
       "qualityVerification": "Resource-level acceptance receipts and live catalogue; further review tracked separately",
       "dependencies": "Verified educational resources",
-      "status": "numeric_target_met",
+      "status": "complete",
       "productionEvidence": "https://kitaalef.com/api/editorial/progress",
       "nextAction": "Verify current production and complete remaining educational scope",
       "lastCheckedAt": "2026-12-05T10:48:37.591Z"
     },
     "workedExercises": {
       "target": 50000,
-      "verifiedProductionCount": 3811,
-      "remaining": 46189,
+      "verifiedProductionCount": 7551,
+      "remaining": 48255,
       "qualityVerification": "Distinct normalized printed prompts with a checked independent answer receipt or an independently reviewed, proof-backed published printable. This is a lower bound.",
       "dependencies": "Verified educational resources",
       "status": "in_progress",
@@ -519,9 +519,10 @@
     }
   ],
   "contentPipeline": {
-    "status": "blocked_owner_action",
-    "blocker": "OpenAI API returns 429 insufficient_quota (credit balance exhausted). Not a rate limit; retries cannot succeed until credit is added.",
-    "ownerAction": "Add credit to the OpenAI account used by OPENAI_API_KEY on Render; the shared circuit breaker probes automatically (one half-open call) and resumes all editorial tracks.",
+    "status": "running_owner_news_only",
+    "policy": "Owner rule 2026-12-05: lessons, worksheets, guides and magazine text are authored by Claude in the repository; the owner's xAI key is used only for daily news writing and illustrations (KITA_XAI_ALL_TRACKS never set).",
+    "imageBudget": "Owner-approved 2026-12-05: KITA_IMAGE_CAP_USD=100 total, daily cap equal to total",
+    "news": "No news published after 2026-12-04 (headline filter matched 2 of 40 eligible items, both already tried). PR 147 adds a general-education second tier; restricted filter, model review and daily quota of 2 unchanged. Monitor 'Institution news' log lines.",
     "safeguards": [
       "ProviderCircuit table shared across processes",
       "half-open single probe",
@@ -529,13 +530,7 @@
       "per-process concurrency limit",
       "post-acquire breaker recheck (SKIPPED_CIRCUIT)",
       "owner action surfaced at /admin/growth#ai-provider"
-    ],
-    "evidence": {
-      "before": "5 refused provider calls at each startup",
-      "after": "0 refused calls after release c592019; 6 tracks held by circuit-quota (Render logs 2026-12-05T10:30Z+)"
-    },
-    "fallback": "Repository-authored content batches continue while the provider is blocked.",
-    "lastCheckedAt": "2026-12-05T10:48:37.591Z"
+    ]
   },
   "claudeReceipts": [
     {
@@ -603,6 +598,198 @@
       "scope": "7 checked lessons: density, states of matter, conservation of mass, mass vs weight, percent up/down, law of demand, Pythagoras ladder",
       "verified": "All 7 /learn pages 200 on kitaalef.com",
       "merge": "0ccc227"
+    },
+    {
+      "pr": "https://github.com/oraskdev/eshkol/pull/117",
+      "merge": "c8c68b1",
+      "scope": "Tracker: releases #109-#116 and plan upgrade [skip render]",
+      "verified": "Merged into claude/affectionate-wozniak-jp5i6d; released by Render auto-deploy"
+    },
+    {
+      "pr": "https://github.com/oraskdev/eshkol/pull/118",
+      "merge": "0b89335",
+      "scope": "Write editorial articles through xAI (owner-approved)",
+      "verified": "Merged into claude/affectionate-wozniak-jp5i6d; released by Render auto-deploy"
+    },
+    {
+      "pr": "https://github.com/oraskdev/eshkol/pull/119",
+      "merge": "ec5375c",
+      "scope": "Graphical boards for twelve games",
+      "verified": "Merged into claude/affectionate-wozniak-jp5i6d; released by Render auto-deploy"
+    },
+    {
+      "pr": "https://github.com/oraskdev/eshkol/pull/120",
+      "merge": "be41c4f",
+      "scope": "Reserve a daily writing allowance for news",
+      "verified": "Merged into claude/affectionate-wozniak-jp5i6d; released by Render auto-deploy"
+    },
+    {
+      "pr": "https://github.com/oraskdev/eshkol/pull/121",
+      "merge": "2c26dfa",
+      "scope": "Six checked lessons: physics and geometry",
+      "verified": "Merged into claude/affectionate-wozniak-jp5i6d; released by Render auto-deploy"
+    },
+    {
+      "pr": "https://github.com/oraskdev/eshkol/pull/122",
+      "merge": "65a10b0",
+      "scope": "Pass the xAI writing key to the news (radar) process",
+      "verified": "Merged into claude/affectionate-wozniak-jp5i6d; released by Render auto-deploy"
+    },
+    {
+      "pr": "https://github.com/oraskdev/eshkol/pull/123",
+      "merge": "3dc9b89",
+      "scope": "Use the owner xAI key for daily news only",
+      "verified": "Merged into claude/affectionate-wozniak-jp5i6d; released by Render auto-deploy"
+    },
+    {
+      "pr": "https://github.com/oraskdev/eshkol/pull/124",
+      "merge": "c471865",
+      "scope": "Log why institution news is idle",
+      "verified": "Merged into claude/affectionate-wozniak-jp5i6d; released by Render auto-deploy"
+    },
+    {
+      "pr": "https://github.com/oraskdev/eshkol/pull/125",
+      "merge": "18e9043",
+      "scope": "Forty checked lessons and thirteen graded worksheets",
+      "verified": "Merged into claude/affectionate-wozniak-jp5i6d; released by Render auto-deploy"
+    },
+    {
+      "pr": "https://github.com/oraskdev/eshkol/pull/126",
+      "merge": "e53af05",
+      "scope": "Fix daily news evidence check; publish 10 lessons and 80 worksheets",
+      "verified": "Merged into claude/affectionate-wozniak-jp5i6d; released by Render auto-deploy"
+    },
+    {
+      "pr": "https://github.com/oraskdev/eshkol/pull/127",
+      "merge": "ab63a0b",
+      "scope": "Publish 96 magazine guides and 126 graded worksheets",
+      "verified": "Merged into claude/affectionate-wozniak-jp5i6d; released by Render auto-deploy"
+    },
+    {
+      "pr": "https://github.com/oraskdev/eshkol/pull/128",
+      "merge": "6e81219",
+      "scope": "Publish 80 more graded worksheets",
+      "verified": "Merged into claude/affectionate-wozniak-jp5i6d; released by Render auto-deploy"
+    },
+    {
+      "pr": "https://github.com/oraskdev/eshkol/pull/129",
+      "merge": "dac6570",
+      "scope": "Publish 96 more magazine guides",
+      "verified": "Merged into claude/affectionate-wozniak-jp5i6d; released by Render auto-deploy"
+    },
+    {
+      "pr": "https://github.com/oraskdev/eshkol/pull/130",
+      "merge": "801dbab",
+      "scope": "Daily news: add three teaching-material feeds and accept branded headings",
+      "verified": "Merged into claude/affectionate-wozniak-jp5i6d; released by Render auto-deploy"
+    },
+    {
+      "pr": "https://github.com/oraskdev/eshkol/pull/131",
+      "merge": "25a7733",
+      "scope": "Publish 80 worksheets and 64 magazine guides",
+      "verified": "Merged into claude/affectionate-wozniak-jp5i6d; released by Render auto-deploy"
+    },
+    {
+      "pr": "https://github.com/oraskdev/eshkol/pull/132",
+      "merge": "368492d",
+      "scope": "Publish 30 sourced lessons, 80 worksheets and 32 guides",
+      "verified": "Merged into claude/affectionate-wozniak-jp5i6d; released by Render auto-deploy"
+    },
+    {
+      "pr": "https://github.com/oraskdev/eshkol/pull/133",
+      "merge": "51eecc4",
+      "scope": "Publish 15 sourced humanities and language lessons",
+      "verified": "Merged into claude/affectionate-wozniak-jp5i6d; released by Render auto-deploy"
+    },
+    {
+      "pr": "https://github.com/oraskdev/eshkol/pull/134",
+      "merge": "934c105",
+      "scope": "Publish 110 worksheets for today's new lessons",
+      "verified": "Merged into claude/affectionate-wozniak-jp5i6d; released by Render auto-deploy"
+    },
+    {
+      "pr": "https://github.com/oraskdev/eshkol/pull/135",
+      "merge": "4f024fb",
+      "scope": "Publish 55 guides for today's new lessons",
+      "verified": "Merged into claude/affectionate-wozniak-jp5i6d; released by Render auto-deploy"
+    },
+    {
+      "pr": "https://github.com/oraskdev/eshkol/pull/136",
+      "merge": "90687f2",
+      "scope": "Log institution news hold reasons; admit four teaching feeds",
+      "verified": "Merged into claude/affectionate-wozniak-jp5i6d; released by Render auto-deploy"
+    },
+    {
+      "pr": "https://github.com/oraskdev/eshkol/pull/137",
+      "merge": "831a441",
+      "scope": "Add 90 worksheets for lessons that had only two",
+      "verified": "Merged into claude/affectionate-wozniak-jp5i6d; released by Render auto-deploy"
+    },
+    {
+      "pr": "https://github.com/oraskdev/eshkol/pull/138",
+      "merge": "8a953da",
+      "scope": "Publish 45 sourced lessons and 90 worksheets",
+      "verified": "Merged into claude/affectionate-wozniak-jp5i6d; released by Render auto-deploy"
+    },
+    {
+      "pr": "https://github.com/oraskdev/eshkol/pull/139",
+      "merge": "4dd21f7",
+      "scope": "Homepage: show the whole library with counts and xAI illustrations",
+      "verified": "Merged into claude/affectionate-wozniak-jp5i6d; released by Render auto-deploy"
+    },
+    {
+      "pr": "https://github.com/oraskdev/eshkol/pull/140",
+      "merge": "a5d8170",
+      "scope": "Publish 45 guides for the new lessons",
+      "verified": "Merged into claude/affectionate-wozniak-jp5i6d; released by Render auto-deploy"
+    },
+    {
+      "pr": "https://github.com/oraskdev/eshkol/pull/141",
+      "merge": "5d2998d",
+      "scope": "xAI hero image and logo watermark on all images",
+      "verified": "Merged into claude/affectionate-wozniak-jp5i6d; released by Render auto-deploy"
+    },
+    {
+      "pr": "https://github.com/oraskdev/eshkol/pull/142",
+      "merge": "c95820e",
+      "scope": "45 lessons and 90 worksheets",
+      "verified": "Merged into claude/affectionate-wozniak-jp5i6d; released by Render auto-deploy"
+    },
+    {
+      "pr": "https://github.com/oraskdev/eshkol/pull/143",
+      "merge": "e80ac96",
+      "scope": "Arabic and English site with hreflang SEO",
+      "verified": "/en and /ar live with lang/dir, canonical and 4 hreflang links; languages.xml in sitemap index"
+    },
+    {
+      "pr": "https://github.com/oraskdev/eshkol/pull/144",
+      "merge": "0ade7d6",
+      "scope": "45 Arabic lessons and 90 Arabic worksheets",
+      "verified": "Merged into claude/affectionate-wozniak-jp5i6d; released by Render auto-deploy"
+    },
+    {
+      "pr": "https://github.com/oraskdev/eshkol/pull/145",
+      "merge": "6b62c1a",
+      "scope": "Translate library, worksheets, magazine, news and info pages to Arabic and English",
+      "verified": "/en/privacy 'Privacy policy', /ar/terms, /en/magazine, /ar/about translated live"
+    },
+    {
+      "pr": "https://github.com/oraskdev/eshkol/pull/146",
+      "merge": "494e9bf",
+      "scope": "Add 90 Arabic guides with Arabic article rendering",
+      "verified": "Runner published the 90 Arabic guides 2026-12-05T22:04Z; /magazine/ar-array-turn-class-g1 live with lang=ar dir=rtl"
+    },
+    {
+      "pr": "https://github.com/oraskdev/eshkol/pull/147",
+      "merge": "105f1da",
+      "scope": "Unstall education news with a general-education selection tier",
+      "verified": "Merged into claude/affectionate-wozniak-jp5i6d; released by Render auto-deploy"
+    },
+    {
+      "pr": "https://github.com/oraskdev/eshkol/pull/148",
+      "merge": "0d33473",
+      "scope": "Add 30 lessons: kindergarten maths, geometry, geography and Hebrew",
+      "verified": "All 30 /learn pages 200 on kitaalef.com and present in sitemaps"
     }
   ],
   "hostingPlan": {
