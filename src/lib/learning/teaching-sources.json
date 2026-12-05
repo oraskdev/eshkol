@@ -2053,5 +2053,71 @@
     "url": "https://openstax.org/books/prealgebra-2e/pages/9-3-use-properties-of-angles-triangles-and-the-pythagorean-theorem",
     "checkedAt": "2026-12-05",
     "sourceSha256": "4ebde5eb034da0591c3d6a63bb9efe113ae9e27ade8ac63d31e060c34fabed28"
+  },
+  {
+    "lesson": "newton-third-law-skaters",
+    "sheets": [],
+    "issuer": "OpenStax",
+    "title": "החוק השלישי של ניוטון",
+    "scope": "המקור מנסח את החוק השלישי: כוח שווה בגודלו והפוך בכיוונו. נתוני המחליקים נכתבו לתרגול.",
+    "printLabel": "OpenStax College Physics 2e, 4.4 Newton’s Third Law of Motion",
+    "url": "https://openstax.org/books/college-physics-2e/pages/4-4-newtons-third-law-of-motion-symmetry-in-forces",
+    "checkedAt": "2026-12-05",
+    "sourceSha256": "a61d74e71d1e3681f94f6605d3603b9a2acaf9cf590298b870f41e4f2e11b4d8"
+  },
+  {
+    "lesson": "lever-mechanical-advantage",
+    "sheets": [],
+    "issuer": "OpenStax",
+    "title": "יתרון מכני של מכונות פשוטות",
+    "scope": "המקור מגדיר יתרון מכני ומחשב אותו במנוף. נתוני האבן נכתבו לתרגול.",
+    "printLabel": "OpenStax College Physics 2e, 9.5 Simple Machines",
+    "url": "https://openstax.org/books/college-physics-2e/pages/9-5-simple-machines",
+    "checkedAt": "2026-12-05",
+    "sourceSha256": "15c76ec03f89a93f30aaa8de26871eb1b26d32b379d8f8ee33c06339a78f1f85"
+  },
+  {
+    "lesson": "trapezoid-area-two-triangles",
+    "sheets": [],
+    "issuer": "OpenStax",
+    "title": "שטח של טרפז",
+    "scope": "המקור מציג את נוסחת שטח הטרפז ומסביר אותה בעזרת משולשים. המידות נכתבו לתרגול.",
+    "printLabel": "OpenStax Prealgebra 2e, 9.4 Rectangles, Triangles and Trapezoids",
+    "url": "https://openstax.org/books/prealgebra-2e/pages/9-4-use-properties-of-rectangles-triangles-and-trapezoids",
+    "checkedAt": "2026-12-05",
+    "sourceSha256": "115cb1cd907b5ed8b61797d11cb1e7932103659b4a8b14e2570a642843fe7f6e"
+  },
+  {
+    "lesson": "wheel-circumference-distance",
+    "sheets": [],
+    "issuer": "OpenStax",
+    "title": "היקף המעגל",
+    "scope": "המקור מגדיר היקף מעגל ומחשב אותו בעזרת קירוב לפאי. נתוני הגלגל נכתבו לתרגול.",
+    "printLabel": "OpenStax Prealgebra 2e, 9.5 Circles and Irregular Figures",
+    "url": "https://openstax.org/books/prealgebra-2e/pages/9-5-solve-geometry-applications-circles-and-irregular-figures",
+    "checkedAt": "2026-12-05",
+    "sourceSha256": "8690ba486513f1d2f9446d754540d9d4cc1b41c4e5faed6048d6c0335e8f91cd"
+  },
+  {
+    "lesson": "box-surface-area-wrap",
+    "sheets": [],
+    "issuer": "OpenStax",
+    "title": "שטח פנים של תיבה",
+    "scope": "המקור מחשב שטח פנים של תיבה כסכום שטחי הפאות. מידות הקופסה נכתבו לתרגול.",
+    "printLabel": "OpenStax Prealgebra 2e, 9.6 Volume and Surface Area",
+    "url": "https://openstax.org/books/prealgebra-2e/pages/9-6-solve-geometry-applications-volume-and-surface-area",
+    "checkedAt": "2026-12-05",
+    "sourceSha256": "f3a478bd9e0cda74c691592eb717073bdd69b200cbdb0ab1d5d0c02841be1f18"
+  },
+  {
+    "lesson": "cube-edge-doubling",
+    "sheets": [],
+    "issuer": "OpenStax",
+    "title": "נפח ושטח פנים של קובייה",
+    "scope": "המקור מציג נפח ושטח פנים של קובייה. מידות הקוביות נכתבו לתרגול.",
+    "printLabel": "OpenStax Prealgebra 2e, 9.6 Volume and Surface Area",
+    "url": "https://openstax.org/books/prealgebra-2e/pages/9-6-solve-geometry-applications-volume-and-surface-area",
+    "checkedAt": "2026-12-05",
+    "sourceSha256": "f3a478bd9e0cda74c691592eb717073bdd69b200cbdb0ab1d5d0c02841be1f18"
   }
 ]
