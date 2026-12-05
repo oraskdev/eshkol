@@ -29,7 +29,7 @@ it("has an explicit editorial decision for each supplied group and original phra
       (r) => r.action && r.rationale && r.variantTreatment && r.evidence.length,
     ),
   ).toBe(true);
-  expect(maps).toHaveLength(14);
+  expect(maps).toHaveLength(15);
 });
 
 it("keeps the original worked guides and independently checks the new numerical keys", () => {

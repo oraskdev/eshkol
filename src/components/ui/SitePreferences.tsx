@@ -1,4 +1,5 @@
 "use client";
+import { useT } from "@/lib/i18n/client";
 import Link from "next/link";
 import { usePathname } from "next/navigation";
 import { useEffect, useRef, useState } from "react";
@@ -15,7 +16,7 @@ function apply(selected: Setting[]) {
 }
 
 export function CookieSettingsButton() {
-  return <button type="button" className="settings-link" onClick={() => window.dispatchEvent(new Event(settingsEvent))}>הגדרות עוגיות</button>;
+  return <button type="button" className="settings-link" onClick={() => window.dispatchEvent(new Event(settingsEvent))}><CookieLabel /></button>;
 }
 
 export function SitePreferences() {
@@ -75,4 +76,8 @@ export function SitePreferences() {
       </>}
     </dialog>
   </div>;
+}
+
+function CookieLabel() {
+  return <>{useT()("הגדרות עוגיות")}</>;
 }
