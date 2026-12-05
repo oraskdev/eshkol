@@ -347,7 +347,7 @@ export async function worksheetPDF(
     return finish();
   }
   if (article) {
-    page(article.channel === "news" ? "מערכת KitaNews" : "מגזין KitaAlef");
+    page(article.channel === "news" ? "מערכת KitaNews" : r.lang === "ar" ? "مجلة KitaAlef" : "מגזין KitaAlef");
     let y = 195;
     for (const line of [
       r.intro,
