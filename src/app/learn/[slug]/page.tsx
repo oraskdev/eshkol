@@ -1,3 +1,4 @@
+import { measurementRevisions } from "@/lib/learning/measurement-revisions";
 import { explanations } from "@/lib/learning/explanations";
 import { isolateMath } from "@/lib/learning/math-direction";
 import { PrintPreview } from "@/components/learning/PrintPreview";
@@ -6,7 +7,7 @@ import Link from "next/link";
 import { notFound } from "next/navigation";
 import { SiteFrame } from "@/components/marketing/SiteFrame";
 import { ResourceActions } from "@/components/learning/ResourceActions";
-import { statisticsTools } from "@/lib/learning/statistics-tools";
+import { instruments } from "@/lib/learning/tool-catalog";
 import { actions, findResource } from "@/lib/learning/catalog";
 import { publicMetadata, SITE } from "@/lib/public-site";
 import { allWorksheets } from "@/lib/learning/worksheet-catalog";
@@ -25,13 +26,14 @@ export default async function ResourcePage({ params }: Props) {
   const r = findResource((await params).slug);
   if (!r) notFound();
   const explanation=explanations[r.slug];
-  const relatedCalculator = statisticsTools.find(tool => tool.lesson?.[0] === r.slug);
+  const relatedCalculator = instruments.find(tool => tool.lesson?.[0] === r.slug);
   const relatedSheets = allWorksheets().filter((w) => w.topic === r.slug);
   const ratings = await prisma.learningItem.aggregate({
     where: { slug: r.slug, rating: { not: null } },
     _avg: { rating: true },
     _count: { rating: true },
   });
+  const revised = measurementRevisions["/learn/" + r.slug];
   const schema = {
     "@context": "https://schema.org",
     "@type": "LearningResource",
@@ -40,6 +42,7 @@ export default async function ResourcePage({ params }: Props) {
     inLanguage: "he",
     educationalLevel: r.band,
     teaches: r.subject,
+    ...(revised ? { dateModified: revised } : {}),
     ...(r.sourceGuide
       ? { isBasedOn: SITE + "/magazine/" + r.sourceGuide.slug }
       : {}),
@@ -89,6 +92,8 @@ export default async function ResourcePage({ params }: Props) {
         )}
         {explanation && <section id="worked-explanation" className="resource-preview"><h2>{explanation.title}</h2><p>{explanation.problem}</p><ol>{explanation.steps.map(step=><li key={step}>{isolateMath(step)}</li>)}</ol><h3>בדיקה עצמית</h3><p>{isolateMath(explanation.check)}</p></section>}
         {relatedCalculator && <p><Link href={"/tools/"+relatedCalculator.slug}>{relatedCalculator.title} ←</Link></p>}
+        {r.slug === "volume-displacement" && <p><Link href="/learn/floating-solid-with-sinker">איך מודדים חפץ שנשאר על פני המים?</Link></p>}
+        {r.slug === "floating-solid-with-sinker" && <p><Link href="/learn/floating-boat-payload">לניסוי המשך: כמה מטען תישא סירת דגם?</Link></p>}
         <DataCitation slug={r.slug} />
         {r.slug === "memory-board-evidence" && (
           <p>

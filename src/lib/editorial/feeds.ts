@@ -1,3 +1,4 @@
+import { measurementRevisions } from "@/lib/learning/measurement-revisions";
 import { prisma } from "@/lib/db";
 import { allPublicPaths, SITE } from "@/lib/public-site";
 export const maps = [
@@ -181,7 +182,11 @@ export async function mapXML(file: string, now = new Date()) {
   } else
     content = (publicGroups().get(map) ?? [])
       .slice(offset, offset + sitemapPageSize)
-      .map((p) => "<url><loc>" + xml(SITE + p) + "</loc></url>")
+      .map((path) => {
+        const revised = measurementRevisions[path];
+        return "<url><loc>" + xml(SITE + path) + "</loc>" +
+          (revised ? "<lastmod>" + revised + "</lastmod>" : "") + "</url>";
+      })
       .join("");
   if (page > 1 && !content) return new Response(null, { status: 404 });
   return respondXML(
