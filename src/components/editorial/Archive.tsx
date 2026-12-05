@@ -1,3 +1,4 @@
+import { arabicText } from "@/lib/i18n/config";
 import Link from "next/link";
 import { SiteFrame } from "@/components/marketing/SiteFrame";
 import { prisma } from "@/lib/db";
@@ -62,8 +63,8 @@ export async function Archive({
             <small>
               {t(categoryName(r.category))} · {publicDate(r.publishedAt!, t.locale)}
             </small>
-            <strong>{r.title}</strong>
-            <p>{r.intro}</p>
+            <strong lang={arabicText(r.title)}>{r.title}</strong>
+            <p lang={arabicText(r.title)}>{r.intro}</p>
           </Link>
         ))}
       </div>

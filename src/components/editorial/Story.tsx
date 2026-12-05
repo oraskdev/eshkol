@@ -17,7 +17,8 @@ import { publicMetadata, SITE, OPERATOR } from "@/lib/public-site";
 import { findResource } from "@/lib/learning/catalog";
 import { prisma } from "@/lib/db";
 import { storyImages } from "@/lib/editorial/images";
-import { getT } from "@/lib/i18n/server";
+import { getT, translatorFor } from "@/lib/i18n/server";
+import { arabicText } from "@/lib/i18n/config";
 export async function storyMeta(channel: Channel, slug: string) {
   const row = await getPublication(channel, slug);
   if (!row) notFound();
@@ -44,7 +45,9 @@ export async function Story({
 }) {
   const row = await getPublication(channel, slug);
   if (!row) notFound();
-  const t = await getT();
+  // An Arabic guide keeps Arabic labels, whatever the reader's site language.
+  const lang = arabicText(row.title);
+  const t = lang ? translatorFor("ar") : await getT();
   const path = "/" + channel + "/" + slug,
     key = channel + "-" + slug,
     source = evidenceOf(row.evidence);
@@ -95,7 +98,7 @@ export async function Story({
         logo: { "@type": "ImageObject", url: SITE + "/icons/icon-512.png" },
       },
       articleSection: categoryName(row.category),
-      inLanguage: "he",
+      inLanguage: lang ?? "he",
       mainEntityOfPage: canonical,
     },
     {
@@ -116,6 +119,8 @@ export async function Story({
     <SiteFrame>
       <article
         className={"library editorial-story " + channel + "-story"}
+        lang={lang}
+        dir={lang ? "rtl" : undefined}
         data-edition={channel === "magazine" ? row.version : undefined}
       >
         <script
@@ -155,7 +160,7 @@ export async function Story({
             fetchPriority="high"
           />
         </figure>
-        <PrintPreview item={key} title={row.title} />
+        <PrintPreview item={key} title={row.title} lang={lang} />
         {sectionsOf(row.sections).length > 3 && (
           <details>
             <summary>{t("תוכן המדריך")}</summary>
@@ -244,6 +249,7 @@ export async function Story({
           version={row.version}
           slug={key}
           title={row.title}
+          lang={lang}
           available={["download", "print", "share", "save", "rate", "report"]}
         />
         <Link href={"/news/editorial#corrections"}>{t("בקשת תיקון")}</Link>

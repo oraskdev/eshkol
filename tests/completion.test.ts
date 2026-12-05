@@ -87,4 +87,4 @@ it("resumes approved editions after a restart and leaves held, edited or conflic
   } finally {
     await clear();
   }
-});
+}, 120_000); // publishes every repository edition twice; grows with the guide library.
