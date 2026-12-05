@@ -140,6 +140,10 @@ export async function writeJson(
   const xai = provider === "xai";
   const key = (xai ? process.env.XAI_API_KEY : process.env.OPENAI_API_KEY)!;
   const breaker = xai ? XAI_TEXT_PROVIDER : PROVIDER;
+  // Owner's rule (2026-12-05): their xAI key writes daily news only. Lessons, worksheets, guides
+  // and the magazine are authored in the repository instead. KITA_XAI_ALL_TRACKS=on lifts this.
+  if (xai && !isNewsStage(stage) && process.env.KITA_XAI_ALL_TRACKS !== "on")
+    throw new ProviderPause(6 * 3600000, "owner-news-only");
   if (evidence.length > 45000 || limit > 7000 || limit < 100)
     throw new Error("Editorial request bounds");
   // The 403/404 fallback to the default model is part of the same (possibly probing) request.

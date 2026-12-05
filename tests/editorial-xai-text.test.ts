@@ -12,6 +12,7 @@ beforeEach(async () => {
   await clean();
   vi.stubEnv("XAI_API_KEY", "test-fixture");
   vi.stubEnv("OPENAI_API_KEY", "test-fixture");
+  vi.stubEnv("KITA_XAI_ALL_TRACKS", "on");
 });
 afterEach(async () => {
   vi.unstubAllGlobals();
@@ -96,4 +97,14 @@ it("keeps a news allowance after the other tracks used up their day", async () =
   expect(call).not.toHaveBeenCalled();
   await expect(writeJson(db, "test-xai-news", "news-author", "Return JSON", "Example", 300)).resolves.toEqual({ ok: true });
   expect(call).toHaveBeenCalledTimes(1);
+});
+
+it("by default spends the owner's xAI key on news only", async () => {
+  vi.stubEnv("KITA_XAI_ALL_TRACKS", "");
+  const call = vi.fn(async () => ok(1000));
+  vi.stubGlobal("fetch", call);
+  await expect(writeJson(db, "test-xai-lesson", "author", "Return JSON", "Example", 300)).rejects.toThrow("owner-news-only");
+  expect(call).not.toHaveBeenCalled();
+  expect(await db.editorialCharge.count({ where: { task: "test-xai-lesson" } })).toBe(0);
+  await expect(writeJson(db, "test-xai-news-ok", "news-author", "Return JSON", "Example", 300)).resolves.toEqual({ ok: true });
 });
