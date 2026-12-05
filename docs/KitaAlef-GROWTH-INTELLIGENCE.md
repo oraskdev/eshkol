@@ -47,3 +47,7 @@ Commit `d7c41f5596a750f39f66498715a0b9ef8f2da1cd` is live on Render in `dep-dc9l
 Available at https://kitaalef.com/admin/growth/navigation in release `2a99f31a2717427c68751a582ae52e2af92d19e3`. Select an inclusive UTC date range and the origin and destination sections. CSV exports use the same selection and visibility threshold as the screen. Repeated transitions can increase a pair's count. All published news and magazine entries are eligible on either side of a transition. A classroom administrator cannot read or export the national report.
 
 [Release evidence](evidence/KitaAlef-statistics-and-navigation.zip)
+
+## Preview diagnostics
+
+Release `102a6abdb64fb66e439c3f5130e0c11eb8818c5d` adds a private report at /admin/growth/previews under worksheet analytics. The last observation is a UTC day. A detail page can identify a specific resource, while a finder page can contain several thumbnails. Both event choices use the same minimum of three, limit of 25 and permission boundary in HTML and CSV. The public first-page images and signed originals have separate access policies. [Evidence](evidence/KitaAlef-measurement-previews.zip)

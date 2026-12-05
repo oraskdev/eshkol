@@ -1,8 +1,8 @@
 {
-  "crawlStartedAt": "2026-12-05T01:16:54.552906+00:00",
-  "verifiedAt": "2026-12-05T01:20:29.835573+00:00",
-  "productionRelease": "2a99f31a2717427c68751a582ae52e2af92d19e3",
-  "distinctPublicCanonicals": 2963,
+  "crawlStartedAt": "2026-12-05T02:22:08.830842+00:00",
+  "verifiedAt": "2026-12-05T02:25:40.884104+00:00",
+  "productionRelease": "102a6abdb64fb66e439c3f5130e0c11eb8818c5d",
+  "distinctPublicCanonicals": 2966,
   "currentRuntimeTracker": "https://kitaalef.com/api/editorial/progress",
   "snapshotBasis": "Latest release inventory reconciled with the public crawl, XML schema validation and catalogue API. Historical editorial and printable audits retain their own scopes.",
   "origin": "https://kitaalef.com",
@@ -14,8 +14,8 @@
     },
     "lessons": {
       "target": 2000,
-      "observed": 531,
-      "remaining": 1469
+      "observed": 534,
+      "remaining": 1466
     },
     "worksheets": {
       "target": 5000,
@@ -49,8 +49,8 @@
     },
     "publicPagesExcludingNews": {
       "target": 9600,
-      "observed": 2536,
-      "remaining": 7064
+      "observed": 2539,
+      "remaining": 7061
     },
     "reviewedIntents": {
       "target": 824,
@@ -69,8 +69,8 @@
     },
     "detailedExplanations": {
       "target": 1000,
-      "observed": 10,
-      "remaining": 990
+      "observed": 13,
+      "remaining": 987
     },
     "calendarAndInstitutionPages": {
       "target": 300,
@@ -79,8 +79,8 @@
     }
   },
   "live": {
-    "asOf": "2026-12-05T01:16:53.830Z",
-    "release": "2a99f31a2717427c68751a582ae52e2af92d19e3",
+    "asOf": "2026-12-05T02:22:08.151Z",
+    "release": "102a6abdb64fb66e439c3f5130e0c11eb8818c5d",
     "targets": {
       "guides": 2000,
       "lessons": 2000,
@@ -99,53 +99,53 @@
     },
     "counts": {
       "guides": 501,
-      "lessons": 531,
+      "lessons": 534,
       "worksheets": 1281,
       "workedExercises": 3811,
-      "detailedExplanations": 10,
+      "detailedExplanations": 13,
       "calendarAndInstitutionPages": 100,
       "games": 31,
       "toolsAndGames": 105,
       "calendarPages": 101,
       "institutions": 56,
       "healthyNewsSources": 124,
-      "publicPagesExcludingNews": 2959,
+      "publicPagesExcludingNews": 2962,
       "reviewedIntents": 824,
       "reviewedPhrases": 4739
     },
     "acceptanceCounts": {
       "guides": 500,
-      "lessons": 531,
+      "lessons": 534,
       "worksheets": 1281,
       "workedExercises": 1718,
-      "detailedExplanations": 10,
+      "detailedExplanations": 13,
       "calendarAndInstitutionPages": 100,
       "games": 31,
       "toolsAndGames": 105,
       "calendarPages": 100,
       "institutions": 56,
       "healthyNewsSources": 113,
-      "publicPagesExcludingNews": 2536,
+      "publicPagesExcludingNews": 2539,
       "reviewedIntents": 824,
       "reviewedPhrases": 4739
     },
     "remaining": {
       "guides": 1500,
-      "lessons": 1469,
+      "lessons": 1466,
       "worksheets": 3719,
       "toolsAndGames": 195,
       "games": 0,
       "calendarPages": 0,
       "institutions": 0,
       "healthyNewsSources": 0,
-      "publicPagesExcludingNews": 7064,
+      "publicPagesExcludingNews": 7061,
       "reviewedIntents": 0,
       "reviewedPhrases": 0,
       "workedExercises": 48282,
-      "detailedExplanations": 990,
+      "detailedExplanations": 987,
       "calendarAndInstitutionPages": 200
     },
-    "distinctPublicCanonicals": 2963,
+    "distinctPublicCanonicals": 2966,
     "reviewedEditionsLive": 500,
     "mappedIntents": 84,
     "registeredNewsSources": 143,
@@ -189,7 +189,7 @@
   },
   "sitemaps": {
     "https://kitaalef.com/sitemaps/site.xml": 23,
-    "https://kitaalef.com/sitemaps/learning.xml": 532,
+    "https://kitaalef.com/sitemaps/learning.xml": 535,
     "https://kitaalef.com/sitemaps/worksheets.xml": 1283,
     "https://kitaalef.com/sitemaps/kindergarten.xml": 402,
     "https://kitaalef.com/sitemaps/teachers.xml": 7,
@@ -254,7 +254,7 @@
     "id": "Automation_129a876ce01081918ed3114a92204970",
     "title": "Complete KitaAlef growth and platform requirements",
     "status": "active",
-    "next": "2026-12-05T03:45:00+02:00",
+    "next": "2026-12-05T04:45:00+02:00",
     "recurrence": "RRULE:FREQ=HOURLY;BYMINUTE=45;BYSECOND=0"
   }
 }
