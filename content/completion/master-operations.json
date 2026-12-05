@@ -1,7 +1,7 @@
 {
   "specification": "Master Completion, Growth Intelligence & Autonomous Operations, sections 1–26",
-  "verifiedAt": "2026-12-04T23:28:52.252Z",
-  "verifiedRelease": "8697eec0ca53f86a397cad04301c696a4fa8fa48",
+  "verifiedAt": "2026-12-05T00:10:53.967886+00:00",
+  "verifiedRelease": "d7c41f5596a750f39f66498715a0b9ef8f2da1cd",
   "worksheetsAutomation": "Automation_e58f29f628588191a7618304ed85e1d5",
   "growthAutomation": "Automation_129a876ce01081918ed3114a92204970",
   "terms": "Coverage pairs without age-matched primary evidence are tracked separately. Public URLs, distinct worked prompts, explanation sections, computer capabilities and provider index membership are different measurements.",
@@ -11,12 +11,13 @@
       "requirement": "Execution authority and reconciliation",
       "target": "Both active branches, PR 84 and subsequent approved PRs",
       "verifiedProductionCount": null,
-      "remaining": "Open until item-level acceptance",
-      "qualityVerification": "See linked release receipts and documented gaps",
+      "remaining": "Future independent authoring may create new pending changes",
+      "qualityVerification": "PR 84 and its follow-up PR 87 are ancestors of production PR 88.",
       "dependencies": "GitHub and Render deployment receipts",
-      "status": "in_progress",
-      "productionEvidence": "https://kitaalef.com/api/editorial/progress",
-      "nextAction": "Review ancestry, preserve publisher changes and merge tested work."
+      "status": "verified_release",
+      "productionEvidence": "docs/evidence/KitaAlef-growth-acceptance.zip",
+      "nextAction": "Review ancestry, preserve publisher changes and merge tested work.",
+      "lastCheckedAt": "2026-12-05T00:10:53.967886+00:00"
     },
     {
       "section": "2",
@@ -28,7 +29,8 @@
       "dependencies": "Production crawl, receipts, authored-content review",
       "status": "in_progress",
       "productionEvidence": "https://kitaalef.com/api/editorial/progress",
-      "nextAction": "Refresh counts and outstanding work from each validated release."
+      "nextAction": "Refresh counts and outstanding work from each validated release.",
+      "lastCheckedAt": "2026-12-05T00:10:53.967886+00:00"
     },
     {
       "section": "3",
@@ -40,7 +42,8 @@
       "dependencies": "Authenticated super-admin review",
       "status": "in_progress",
       "productionEvidence": "https://kitaalef.com/api/editorial/progress",
-      "nextAction": "Verify every section, date selector, drilldown, export, theme and access role."
+      "nextAction": "Verify every section, date selector, drilldown, export, theme and access role.",
+      "lastCheckedAt": "2026-12-05T00:10:53.967886+00:00"
     },
     {
       "section": "4",
@@ -52,7 +55,8 @@
       "dependencies": "First-party consented events",
       "status": "in_progress",
       "productionEvidence": "https://kitaalef.com/api/editorial/progress",
-      "nextAction": "Verify channel attribution, measurement coverage, retention and segmentation."
+      "nextAction": "Verify channel attribution, measurement coverage, retention and segmentation.",
+      "lastCheckedAt": "2026-12-05T00:10:53.967886+00:00"
     },
     {
       "section": "5",
@@ -64,7 +68,8 @@
       "dependencies": "Opted-in journeys and provider outcomes",
       "status": "in_progress",
       "productionEvidence": "https://kitaalef.com/api/editorial/progress",
-      "nextAction": "Separate attempts, verified completions, unknown and attribution."
+      "nextAction": "Separate attempts, verified completions, unknown and attribution.",
+      "lastCheckedAt": "2026-12-05T00:10:53.967886+00:00"
     },
     {
       "section": "6",
@@ -76,7 +81,8 @@
       "dependencies": "Property-authorized credentials and quotas",
       "status": "in_progress",
       "productionEvidence": "https://kitaalef.com/api/editorial/progress",
-      "nextAction": "Verify provider property permissions, dimensional sync, freshness and index inspection."
+      "nextAction": "Verify provider property permissions, dimensional sync, freshness and index inspection.",
+      "lastCheckedAt": "2026-12-05T00:10:53.967886+00:00"
     },
     {
       "section": "7",
@@ -88,7 +94,8 @@
       "dependencies": "Authorized metrics; priced model ledger",
       "status": "in_progress",
       "productionEvidence": "https://kitaalef.com/api/editorial/progress",
-      "nextAction": "Expand validated evidence sources, measure recommendation delivery and decision outcomes."
+      "nextAction": "Expand validated evidence sources, measure recommendation delivery and decision outcomes.",
+      "lastCheckedAt": "2026-12-05T00:10:53.967886+00:00"
     },
     {
       "section": "8",
@@ -100,7 +107,8 @@
       "dependencies": "Public pages and permitted research",
       "status": "in_progress",
       "productionEvidence": "https://kitaalef.com/api/editorial/progress",
-      "nextAction": "Add reviewed competitors, subject coverage and comparative workflows."
+      "nextAction": "Add reviewed competitors, subject coverage and comparative workflows.",
+      "lastCheckedAt": "2026-12-05T00:10:53.967886+00:00"
     },
     {
       "section": "9",
@@ -112,7 +120,8 @@
       "dependencies": "Curriculum, sources and editorial proof",
       "status": "in_progress",
       "productionEvidence": "https://kitaalef.com/api/editorial/progress",
-      "nextAction": "Publish, independently review and verify real learning resources."
+      "nextAction": "Publish, independently review and verify real learning resources.",
+      "lastCheckedAt": "2026-12-05T00:10:53.967886+00:00"
     },
     {
       "section": "10",
@@ -124,7 +133,8 @@
       "dependencies": "age-matched-source-v1 production API",
       "status": "in_progress",
       "productionEvidence": "https://kitaalef.com/api/learning/worksheet-coverage",
-      "nextAction": "Continue exact age/subject batches through hourly worksheet track."
+      "nextAction": "Continue exact age/subject batches through hourly worksheet track.",
+      "lastCheckedAt": "2026-12-05T00:10:53.967886+00:00"
     },
     {
       "section": "11",
@@ -136,7 +146,8 @@
       "dependencies": "Protected QA sessions and print receipts",
       "status": "in_progress",
       "productionEvidence": "https://kitaalef.com/api/editorial/progress",
-      "nextAction": "Continue historical and new resource-level checks on live files."
+      "nextAction": "Continue historical and new resource-level checks on live files.",
+      "lastCheckedAt": "2026-12-05T00:10:53.967886+00:00"
     },
     {
       "section": "12",
@@ -148,7 +159,8 @@
       "dependencies": "Per-file PDF and decoded QR evidence",
       "status": "in_progress",
       "productionEvidence": "https://kitaalef.com/api/editorial/progress",
-      "nextAction": "Extend live print evidence to remaining export types and old worksheets."
+      "nextAction": "Extend live print evidence to remaining export types and old worksheets.",
+      "lastCheckedAt": "2026-12-05T00:10:53.967886+00:00"
     },
     {
       "section": "13",
@@ -160,7 +172,8 @@
       "dependencies": "Interaction tests and production access",
       "status": "in_progress",
       "productionEvidence": "https://kitaalef.com/api/editorial/progress",
-      "nextAction": "Publish distinct play-tested activities with desktop and mobile acceptance."
+      "nextAction": "Publish distinct play-tested activities with desktop and mobile acceptance.",
+      "lastCheckedAt": "2026-12-05T00:10:53.967886+00:00"
     },
     {
       "section": "14",
@@ -172,7 +185,8 @@
       "dependencies": "Editorial proof, release verification",
       "status": "in_progress",
       "productionEvidence": "https://kitaalef.com/api/editorial/progress",
-      "nextAction": "Continue authoring and improving guides with distinct practical examples."
+      "nextAction": "Continue authoring and improving guides with distinct practical examples.",
+      "lastCheckedAt": "2026-12-05T00:10:53.967886+00:00"
     },
     {
       "section": "15",
@@ -184,7 +198,8 @@
       "dependencies": "Official sources and Render scheduler",
       "status": "in_progress",
       "productionEvidence": "https://kitaalef.com/api/editorial/progress",
-      "nextAction": "Monitor current workers, source freshness and corrections; review sensitive cases."
+      "nextAction": "Monitor current workers, source freshness and corrections; review sensitive cases.",
+      "lastCheckedAt": "2026-12-05T00:10:53.967886+00:00"
     },
     {
       "section": "16",
@@ -196,7 +211,8 @@
       "dependencies": "Official institution and authority publications",
       "status": "in_progress",
       "productionEvidence": "https://kitaalef.com/api/editorial/progress",
-      "nextAction": "Research dated primary announcements, reconcile terms, publish only supported pages."
+      "nextAction": "Research dated primary announcements, reconcile terms, publish only supported pages.",
+      "lastCheckedAt": "2026-12-05T00:10:53.967886+00:00"
     },
     {
       "section": "17",
@@ -208,19 +224,21 @@
       "dependencies": "Crawl, keyword review, authorized providers",
       "status": "in_progress",
       "productionEvidence": "https://kitaalef.com/api/editorial/progress",
-      "nextAction": "Review provider opportunity data when accessible and preserve canonical intent."
+      "nextAction": "Review provider opportunity data when accessible and preserve canonical intent.",
+      "lastCheckedAt": "2026-12-05T00:10:53.967886+00:00"
     },
     {
       "section": "18",
       "requirement": "Automatic sitemaps",
-      "target": "14 categories plus stable root, verified XML and discovery",
-      "verifiedProductionCount": null,
-      "remaining": "Open until item-level acceptance",
-      "qualityVerification": "See linked release receipts and documented gaps",
+      "target": 14,
+      "verifiedProductionCount": 14,
+      "remaining": "Provider read and index evidence requires authorized provider replies.",
+      "qualityVerification": "Root and all child maps validated against XML schemas. Deduplicated canonicals crawled.",
       "dependencies": "Root index and both provider properties",
       "status": "in_progress",
-      "productionEvidence": "https://kitaalef.com/api/editorial/progress",
-      "nextAction": "Repeat schema/canonical checks and expose available engine receipts."
+      "productionEvidence": "docs/evidence/KitaAlef-growth-acceptance.zip",
+      "nextAction": "Repeat schema/canonical checks and expose available engine receipts.",
+      "lastCheckedAt": "2026-12-05T00:10:53.967886+00:00"
     },
     {
       "section": "19",
@@ -232,7 +250,8 @@
       "dependencies": "Public approval criteria, authenticated screenshots",
       "status": "in_progress",
       "productionEvidence": "https://kitaalef.com/api/editorial/progress",
-      "nextAction": "Continue production screenshots and visual comparison on five viewport widths."
+      "nextAction": "Continue production screenshots and visual comparison on five viewport widths.",
+      "lastCheckedAt": "2026-12-05T00:10:53.967886+00:00"
     },
     {
       "section": "20",
@@ -244,7 +263,8 @@
       "dependencies": "Local fixtures, production allowed accounts",
       "status": "in_progress",
       "productionEvidence": "https://kitaalef.com/api/editorial/progress",
-      "nextAction": "Recheck accessibility, installed mode, offline boundaries and recovery flows."
+      "nextAction": "Recheck accessibility, installed mode, offline boundaries and recovery flows.",
+      "lastCheckedAt": "2026-12-05T00:10:53.967886+00:00"
     },
     {
       "section": "21",
@@ -256,7 +276,8 @@
       "dependencies": "Render worker heartbeat and scheduled run receipts",
       "status": "in_progress",
       "productionEvidence": "https://kitaalef.com/api/editorial/progress",
-      "nextAction": "Monitor the existing Render and hourly queues; prevent conflicting writes."
+      "nextAction": "Monitor the existing Render and hourly queues; prevent conflicting writes.",
+      "lastCheckedAt": "2026-12-05T00:10:53.967886+00:00"
     },
     {
       "section": "22",
@@ -268,7 +289,8 @@
       "dependencies": "Consent aggregates, provider status and worker heartbeat",
       "status": "in_progress",
       "productionEvidence": "https://kitaalef.com/api/editorial/progress",
-      "nextAction": "Verify closed-period reports, comparison thresholds and alert resolution."
+      "nextAction": "Verify closed-period reports, comparison thresholds and alert resolution.",
+      "lastCheckedAt": "2026-12-05T00:10:53.967886+00:00"
     },
     {
       "section": "23",
@@ -280,7 +302,8 @@
       "dependencies": "Provider billing and Render invoice access",
       "status": "in_progress",
       "productionEvidence": "https://kitaalef.com/api/editorial/progress",
-      "nextAction": "Reconcile remaining invoice-backed fields when authorized."
+      "nextAction": "Reconcile remaining invoice-backed fields when authorized.",
+      "lastCheckedAt": "2026-12-05T00:10:53.967886+00:00"
     },
     {
       "section": "24",
@@ -292,19 +315,21 @@
       "dependencies": "Authorised accounts and regression tests",
       "status": "in_progress",
       "productionEvidence": "https://kitaalef.com/api/editorial/progress",
-      "nextAction": "Verify all routes and exports under guest, classroom admin and super-admin roles."
+      "nextAction": "Verify all routes and exports under guest, classroom admin and super-admin roles.",
+      "lastCheckedAt": "2026-12-05T00:10:53.967886+00:00"
     },
     {
       "section": "25",
       "requirement": "Production acceptance",
       "target": "Build, tests, live captures, full crawler, PWA, admin and public evidence",
       "verifiedProductionCount": null,
-      "remaining": "Open until item-level acceptance",
+      "remaining": "Authorized production dashboard capture, provider outcomes, physical devices and unverified flows remain open.",
       "qualityVerification": "See linked release receipts and documented gaps",
       "dependencies": "Current release and authorized production session",
       "status": "in_progress",
-      "productionEvidence": "https://kitaalef.com/api/editorial/progress",
-      "nextAction": "Attach production receipts and identify credentials or environments still needed."
+      "productionEvidence": "docs/evidence/KitaAlef-growth-acceptance.zip",
+      "nextAction": "Attach production receipts and identify credentials or environments still needed.",
+      "lastCheckedAt": "2026-12-05T00:10:53.967886+00:00"
     },
     {
       "section": "26",
@@ -316,7 +341,8 @@
       "dependencies": "Verified schedules and durable repository state",
       "status": "in_progress",
       "productionEvidence": "https://kitaalef.com/api/editorial/progress",
-      "nextAction": "Continue live product work until remaining targets and quality criteria pass."
+      "nextAction": "Continue live product work until remaining targets and quality criteria pass.",
+      "lastCheckedAt": "2026-12-05T00:10:53.967886+00:00"
     }
   ],
   "content": {
@@ -432,21 +458,21 @@
     },
     "workedExercises": {
       "target": 50000,
-      "verifiedProductionCount": null,
-      "remaining": null,
-      "qualityVerification": "Resource-level acceptance receipts and live catalogue; further review tracked separately",
+      "verifiedProductionCount": 1718,
+      "remaining": 48282,
+      "qualityVerification": "Distinct normalized printed prompts with a checked independent answer receipt or an independently reviewed, proof-backed published printable. This is a lower bound.",
       "dependencies": "Verified educational resources",
-      "status": "awaiting_verification",
+      "status": "in_progress",
       "productionEvidence": "https://kitaalef.com/api/editorial/progress",
       "nextAction": "Verify current production and complete remaining educational scope"
     },
     "detailedExplanations": {
       "target": 1000,
-      "verifiedProductionCount": null,
-      "remaining": null,
-      "qualityVerification": "Resource-level acceptance receipts and live catalogue; further review tracked separately",
+      "verifiedProductionCount": 6,
+      "remaining": 994,
+      "qualityVerification": "Six individually verified three-step explanations embedded within their existing public lessons. Each includes a worked check.",
       "dependencies": "Verified educational resources",
-      "status": "awaiting_verification",
+      "status": "in_progress",
       "productionEvidence": "https://kitaalef.com/api/editorial/progress",
       "nextAction": "Verify current production and complete remaining educational scope"
     },
@@ -454,11 +480,28 @@
       "target": 300,
       "verifiedProductionCount": 100,
       "remaining": 200,
-      "qualityVerification": "Resource-level acceptance receipts and live catalogue; further review tracked separately",
+      "qualityVerification": "Count only verified public canonical pages. Directory records are tracked separately.",
       "dependencies": "Verified educational resources",
       "status": "in_progress",
       "productionEvidence": "https://kitaalef.com/api/editorial/progress",
       "nextAction": "Verify current production and complete remaining educational scope"
     }
-  }
+  },
+  "deployment": "dep-dc9l6nu8bjmc738d6qig",
+  "automationReceipts": [
+    {
+      "id": "Automation_e58f29f628588191a7618304ed85e1d5",
+      "title": "Complete KitaAlef worksheet coverage",
+      "status": "active",
+      "next": "2026-12-05T02:10:00+02:00",
+      "last": null
+    },
+    {
+      "id": "Automation_129a876ce01081918ed3114a92204970",
+      "title": "Complete KitaAlef growth and platform requirements",
+      "status": "active",
+      "next": "2026-12-05T02:45:00+02:00",
+      "last": null
+    }
+  ]
 }

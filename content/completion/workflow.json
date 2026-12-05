@@ -23,12 +23,12 @@
     "calendars": "Dated official source scoped to that institution, programme, stream and year. Directory entries do not count as calendars.",
     "sources": "Successful current registered publisher endpoint with permitted access. Discovery is distinct from published reporting; hold sensitive or uncorroborated material.",
     "keywordResearch": "Decision for every supplied id and actual variants. A mapped destination must exist. Volume and search-engine indexing need separate authorized evidence.",
-    "publicPages": "Count distinct reachable, self-canonical, indexable live public pages. The minimum of 2200 is tested excluding news.",
+    "publicPages": "Count distinct reachable self-canonical, index-eligible useful educational pages. The expansion target is 9,600. Report all live canonicals separately and preserve evidence for supported page families.",
     "visuals": "Capture live home, kindergarten, teacher and student centers, worksheet, guide, news, calendar, contextual registration, and installed navigation. Physical installation requires device or browser installation permission.",
     "regression": "Preserve legacy URLs, private classroom isolation, authenticated file and action boundaries, signed integrations and mobile PWA flows."
   },
   "spending": {
-    "renderPublication": "Provider requests use the pinned gpt-4o-mini-2024-07-18 snapshot. Reserve the upper-bound charge in the dedicated EditorialCharge table before each author and reviewer call. Lifetime cap USD 35, UTC daily cap USD 8. Store actual tokens and metered cost; uncertain responses retain their full reservations. See /api/editorial/progress. Set KITA_EDITORIAL_MODEL=off or pause automatic publication to stop.",
+    "renderPublication": "Provider requests use the pinned gpt-4o-mini-2024-07-18 snapshot. Reserve the upper-bound charge in the dedicated EditorialCharge table before each author and reviewer call. Lifetime cap USD 35, UTC daily cap USD 8. Store actual tokens and metered cost; uncertain responses retain their full reservations. Authorized super administrators can open /admin/growth/operations for ledger and reservation totals. Set KITA_EDITORIAL_MODEL=off or pause automatic publication to stop.",
     "scheduledEditing": "Uses the connected account's execution allowance. Do not provision subscriptions or paid API clients without per-request reservations, model prices, monthly caps and a separate editorial ledger. Existing learner AI is separate.",
     "blindReview": "Indexed answer checks and targeted revisions use the separately priced gpt-4.1-mini-2025-04-14 solver at USD 0.40/1.60 per million input/output tokens with the same atomic ledger and caps. If access to that model is unavailable the publisher uses the original priced model. Pricing source https://developers.openai.com/api/docs/models/gpt-4.1-mini"
   },
@@ -40,5 +40,6 @@
   },
   "draftRecovery": "Reviewed learning packs retain a private working copy in PostgreSQL between request phases. Rejected questions carry their sheet and task positions into revision. Independent reviewers solve the revised prompts without answer keys. Working copies do not enter any public catalogue.",
   "independentPublication": "When the full lesson and its quiz pass the independent checks, each standalone worksheet can publish after all three answers, the solution explanations and the actual PDF pass. Failed worksheets retain their private draft and can be repaired without changing live lessons or printables. The public tracker links to recent checked releases.",
-  "supplementalWorksheets": "The learning publisher can attach independently written and blind-checked papers to an existing course with separate opportunity and slot receipts, retaining the existing lesson, public URLs and quiz. Signed file rendering precedes publication."
+  "supplementalWorksheets": "The learning publisher can attach independently written and blind-checked papers to an existing course with separate opportunity and slot receipts, retaining the existing lesson, public URLs and quiz. Signed file rendering precedes publication.",
+  "masterRequirements": "content/completion/master-operations.json"
 }

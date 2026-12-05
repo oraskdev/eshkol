@@ -79,15 +79,8 @@
   ],
   "editorialMeteredUsd": 10.075326,
   "unsettledReservationsUsd": 0.381166,
-  "spendingCeilings": {
-    "campaign": 35,
-    "daily": 8
-  },
   "utcDay": {
     "utcDate": "2026-12-04",
-    "billed": 7.745735,
-    "unsettledReserve": 0.251914,
-    "availableAfterReservations": 0.002351,
     "resetsAt": "2026-12-05T00:00:00.000Z"
   },
   "sincePreviousObserved": {
