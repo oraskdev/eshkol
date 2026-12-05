@@ -1,0 +1,127 @@
+{
+  "release": {
+    "id": "dep-dc9l6nu8bjmc738d6qig",
+    "commit": "d7c41f5596a750f39f66498715a0b9ef8f2da1cd",
+    "status": "live",
+    "startedAt": "2026-12-04T23:57:20.012605Z",
+    "finishedAt": "2026-12-05T00:03:31.845431Z"
+  },
+  "catalogue": {
+    "guides": 500,
+    "lessons": 531,
+    "worksheets": 1281,
+    "workedExercises": 1718,
+    "detailedExplanations": 6,
+    "calendarAndInstitutionPages": 100,
+    "games": 31,
+    "toolsAndGames": 101,
+    "calendarPages": 100,
+    "institutions": 56,
+    "healthyNewsSources": 113,
+    "publicPagesExcludingNews": 2532,
+    "reviewedIntents": 824,
+    "reviewedPhrases": 4739
+  },
+  "rawWorkedExerciseCount": 3811,
+  "rootSitemap": "https://kitaalef.com/sitemap.xml",
+  "maps": {
+    "https://kitaalef.com/sitemaps/site.xml": 23,
+    "https://kitaalef.com/sitemaps/learning.xml": 532,
+    "https://kitaalef.com/sitemaps/worksheets.xml": 1283,
+    "https://kitaalef.com/sitemaps/kindergarten.xml": 402,
+    "https://kitaalef.com/sitemaps/teachers.xml": 7,
+    "https://kitaalef.com/sitemaps/parents.xml": 1,
+    "https://kitaalef.com/sitemaps/students.xml": 1,
+    "https://kitaalef.com/sitemaps/exams.xml": 2,
+    "https://kitaalef.com/sitemaps/games.xml": 32,
+    "https://kitaalef.com/sitemaps/tools.xml": 72,
+    "https://kitaalef.com/sitemaps/calendar.xml": 101,
+    "https://kitaalef.com/sitemaps/magazine.xml": 501,
+    "https://kitaalef.com/sitemaps/news.xml": 2,
+    "https://kitaalef.com/sitemaps/recent-news.xml": 2
+  },
+  "crawl": {
+    "checked": "2026-12-05T00:07:05.521762+00:00",
+    "unique": 2959,
+    "totalEntries": 2961,
+    "duplicateTitles": [],
+    "duplicateDescriptions": [],
+    "duplicateBodies": [],
+    "emptyDescription": [],
+    "unreachableFromHome": [],
+    "blocked": []
+  },
+  "worksheetCoverage": {
+    "passed": 317,
+    "below": 1423,
+    "empty": 1048,
+    "total": 1740,
+    "eligiblePairCount": 435
+  },
+  "publicUI": {
+    "screens": 13,
+    "viewports": [
+      320,
+      390,
+      430,
+      768,
+      1440
+    ],
+    "overflow": []
+  },
+  "privateDashboard": {
+    "productionGuest": "redirects to /login",
+    "signedInProduction": "Awaiting a super-administrator session",
+    "isolatedRoles": {
+      "guest": [
+        307,
+        307,
+        307
+      ],
+      "classroom": [
+        404,
+        403,
+        403
+      ],
+      "super": [
+        200,
+        200,
+        200
+      ]
+    }
+  },
+  "independentWorkerTest": {
+    "basis": "isolated local database",
+    "executions": 2,
+    "distinctReports": 2,
+    "persistedThresholdAlerts": 1,
+    "observedPreviewErrors": 9
+  },
+  "hostedCI": [
+    {
+      "name": "chromium",
+      "status": "completed",
+      "conclusion": "failure",
+      "url": "https://github.com/oraskdev/eshkol/actions/runs/47450336320/job/145450182169",
+      "notes": [
+        "The job was not started because your account is locked due to a billing issue."
+      ]
+    }
+  ],
+  "auto": [
+    {
+      "id": "Automation_e58f29f628588191a7618304ed85e1d5",
+      "title": "Complete KitaAlef worksheet coverage",
+      "status": "active",
+      "next": "2026-12-05T02:10:00+02:00",
+      "last": null
+    },
+    {
+      "id": "Automation_129a876ce01081918ed3114a92204970",
+      "title": "Complete KitaAlef growth and platform requirements",
+      "status": "active",
+      "next": "2026-12-05T02:45:00+02:00",
+      "last": null
+    }
+  ]
+}

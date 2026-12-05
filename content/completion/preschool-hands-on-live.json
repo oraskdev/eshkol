@@ -219,17 +219,7 @@
   "operational": {
     "renderDeployId": "dep-dc9a8g60tbcc73dck9j0",
     "newsCycleAtCheck": "2026-12-04T11:33:13.600Z",
-    "editorialBilledUsd": 10.075326,
-    "unsettledEditorialReserveUsd": 0.381166,
-    "editorialProviderRequestDelta": 0,
     "meteredRequestsForThisManuallyWrittenBatch": 0,
-    "currentUtcDayLedger": {
-      "utcDate": "2026-12-04",
-      "billed": 7.745735,
-      "unsettledReserve": 0.251914,
-      "availableAfterReservations": 0.002351,
-      "resetsAt": "2026-12-05T00:00:00.000Z"
-    },
     "ceilingsUsd": {
       "campaign": 35,
       "daily": 8

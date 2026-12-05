@@ -1,6 +1,27 @@
 # KitaAlef · Production, content and SEO acceptance
 
-Verified live release `8697eec0ca53f86a397cad04301c696a4fa8fa48` on 2026-12-04T23:28:56.219736+00:00. The public website lists 1,281 distinct worksheets. 317 of 1740 eligible named difficulty selections reach the ten-resource minimum. Content was merged in [PR 85](https://github.com/oraskdev/eshkol/pull/85) and Render marked deploy `dep-dc9kmpuk1f9s739l0k7g` live at 2026-12-04T23:28:47.420316Z. The production screenshots, PDF checks, source references and sitemap crawl for this release are in [the preschool evidence archive](evidence/KitaAlef-preschool-maths-proof.zip).
+Production release `d7c41f5596a750f39f66498715a0b9ef8f2da1cd` was marked live by Render in `dep-dc9l6nu8bjmc738d6qig` at 2026-12-05T00:03:31.845431Z. PRs [84](https://github.com/oraskdev/eshkol/pull/84), [87](https://github.com/oraskdev/eshkol/pull/87) and [88](https://github.com/oraskdev/eshkol/pull/88) are integrated.
+
+## National platform and evidence
+
+The super-administrator workspace has a separate RTL layout, twenty navigation destinations, aggregate CSV, custom date comparisons, consent-based traffic and preview measurement, editorial decisions, a capped recommendation assistant, and configurable alerts. The private classroom has its own administration. An anonymous production browser reached the login page. Three role tests on a matching local production build verified the page, export and operations endpoint. The signed-in production dashboard, provider traffic and external invoices await an authorized private review.
+
+Six new three-step mathematical explanations were checked on production, including the original problem, worked method and counterexample or answer check. They are part of their canonical lessons.
+
+| Worked explanation | Live lesson |
+| --- | --- |
+| numbers-you-can-move | https://kitaalef.com/learn/numbers-you-can-move#worked-explanation |
+| ratio-and-reference-whole | https://kitaalef.com/learn/ratio-and-reference-whole#worked-explanation |
+| decimal-place-workshop | https://kitaalef.com/learn/decimal-place-workshop#worked-explanation |
+| fraction-units-and-wholes | https://kitaalef.com/learn/fraction-units-and-wholes#worked-explanation |
+| groups-and-products | https://kitaalef.com/learn/groups-and-products#worked-explanation |
+| two-digit-strategies | https://kitaalef.com/learn/two-digit-strategies#worked-explanation |
+
+The current release passed a production build, TypeScript and 291 automated tests. It prepared 1,188 fixed printable original/preview pairs. Chromium tested the national dashboard at 320, 390, 430, 768 and 1440 pixels, the protected operations and CSV routes, daily report retries, consent, private path exclusion, OAuth fixture return, download resumption, offline browsing, account export and two-account moderation. The underlying database tests used isolated synthetic accounts. GitHub's hosted Chromium job was refused before execution due to its account billing lock.
+
+All 31 educational games accepted a first move or answer in production from a signed-in QA account. An individual completed game and a complete playthrough of all games are separate checks. The live acceptance pass covers 13 public screens at five widths, contextual registration, an installed Chromium PWA, 10 signed two-page PDFs, 20 QR codes and six worked lesson explanations. Dashboard screenshots marked local contain synthetic data. Public production overflow observations: 0. Full checks and image receipts are in the release archive.
+
+Both hourly schedules are enabled. Their schedule metadata is recorded in the evidence archive; execution receipts and completed publications are tracked separately. The Render worker handles eligible publishing and closed-period reports independently of visits. Index membership, provider invoices and external OAuth or mail delivery require their own evidence.
 
 ## Mathematics for preschool, ages five to six
 
@@ -31,21 +52,24 @@ Ten original Hebrew printables and an oral teaching lesson give children hands-o
 
 ## Product inventory
 
-| Product | Accepted catalogue count | Target |
-| --- | --- | --- |
-| guides | 500 | 500 |
-| lessons | 531 | 500 |
-| worksheets | 1281 | 1000 |
-| games | 31 | 30 |
-| toolsAndGames | 101 | 100 |
-| calendarPages | 100 | 100 |
-| institutions | 56 | 40 |
-| healthyNewsSources | 113 | 100 |
-| publicPagesExcludingNews | 2532 | 2200 |
-| reviewedIntents | 824 | 824 |
-| reviewedPhrases | 4739 | 4739 |
+| Verified category | Accepted | Target | Outstanding |
+| --- | --- | --- | --- |
+| guides | 500 | 2000 | 1500 |
+| lessons | 531 | 2000 | 1469 |
+| worksheets | 1281 | 5000 | 3719 |
+| toolsAndGames | 101 | 300 | 199 |
+| games | 31 | 30 | 0 |
+| calendarPages | 100 | 100 | 0 |
+| institutions | 56 | 40 | 0 |
+| healthyNewsSources | 113 | 100 | 0 |
+| publicPagesExcludingNews | 2532 | 9600 | 7068 |
+| reviewedIntents | 824 | 824 | 0 |
+| reviewedPhrases | 4739 | 4739 | 0 |
+| workedExercises | 1718 | 50000 | 48282 |
+| detailedExplanations | 6 | 1000 | 994 |
+| calendarAndInstitutionPages | 100 | 300 | 200 |
 
-The [live editorial API](https://kitaalef.com/api/editorial/progress) distinguishes catalogue counts, previously reviewed editions and actual verified print receipts. The total for tools includes games.
+The accepted exercise count uses independent answer and print receipts. Total raw prompts with solutions: 3811. Directory listings, all-level filter overlaps and lesson anchors do not increase the distinct page count.
 
 ## Grade 6 arithmetic
 
@@ -214,11 +238,11 @@ The master sitemap and all fourteen children passed XML schema validation. Reque
 
 [Master sitemap](https://kitaalef.com/sitemap.xml) · [Robots](https://kitaalef.com/robots.txt) · [Machine-readable discovery](https://kitaalef.com/llms.txt). No new external submissions were made for this batch. Historical IndexNow submission receipts are in Appendix E. Google and Bing index membership requires separate webmaster-property evidence.
 
-## Autonomous publishing and cost
+## Autonomous publishing
 
-The hourly schedule remains active under the age-matched curriculum policy. No paid provider calls were made for this batch. The separate editorial worker reported its latest completed news cycle at 2026-12-04T23:28:43.567Z, USD 10.075326 cumulative billed usage and USD 7.745735 billed on its UTC day. Daily and campaign ceilings remain USD 8 and USD 35. Hosting invoices are separate.
+The public catalogue and the age-matched coverage API are available online. The current release restricts operational, financial and worker details to authorized national administration.
 
-## Acceptance evidence
+## Historical preschool release evidence
 
 Type checking, the production build and 283 automated tests passed. The build prepared 1,188 fixed original/preview pairs. The signed-in planner and the two-account moderated group learning regression passed. GitHub reported that its hosted Chromium job could not start because of an account billing lock. The local browser regression exercised two-user access controls, desktop, mobile, email/Google test flows, standalone navigation and offline fallback. Live checks covered 320, 390, 430, 768 and 1440 px, keyboard interaction, focus return, anonymous previews, the contextual registration dialog and a real installed Chromium PWA. The finder, worksheet and lesson reported zero automated WCAG 2/2.1 A/AA violations in axe-core. Manual-review items are preserved separately. All ten production PDF originals passed signed-session checks, two-page layout, diagonal KitaAlef watermark on both pages, answer text, public-preview raster comparison and independently decoded canonical QR checks on both pages. Anonymous download returned 401; a signed-in request missing its ticket returned 403. The packaged evidence contains no protected originals or account credentials.
 

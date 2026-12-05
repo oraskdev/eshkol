@@ -1,31 +1,31 @@
 {
-  "crawlStartedAt": "2026-12-04T23:29:00.122317+00:00",
-  "verifiedAt": "2026-12-04T23:28:56.219736+00:00",
-  "productionRelease": "8697eec0ca53f86a397cad04301c696a4fa8fa48",
+  "crawlStartedAt": "2026-12-05T00:07:05.521762+00:00",
+  "verifiedAt": "2026-12-05T00:10:53.967886+00:00",
+  "productionRelease": "d7c41f5596a750f39f66498715a0b9ef8f2da1cd",
   "distinctPublicCanonicals": 2959,
   "currentRuntimeTracker": "https://kitaalef.com/api/editorial/progress",
   "snapshotBasis": "Latest release inventory reconciled with the public crawl, XML schema validation and catalogue API. Historical editorial and printable audits retain their own scopes.",
   "origin": "https://kitaalef.com",
   "inventory": {
     "guides": {
-      "target": 500,
+      "target": 2000,
       "observed": 500,
-      "remaining": 0
+      "remaining": 1500
     },
     "lessons": {
-      "target": 500,
+      "target": 2000,
       "observed": 531,
-      "remaining": 0
+      "remaining": 1469
     },
     "worksheets": {
-      "target": 1000,
+      "target": 5000,
       "observed": 1281,
-      "remaining": 0
+      "remaining": 3719
     },
     "toolsAndGames": {
-      "target": 100,
+      "target": 300,
       "observed": 101,
-      "remaining": 0
+      "remaining": 199
     },
     "games": {
       "target": 30,
@@ -48,9 +48,9 @@
       "remaining": 0
     },
     "publicPagesExcludingNews": {
-      "target": 2200,
+      "target": 9600,
       "observed": 2532,
-      "remaining": 0
+      "remaining": 7068
     },
     "reviewedIntents": {
       "target": 824,
@@ -61,28 +61,49 @@
       "target": 4739,
       "observed": 4739,
       "remaining": 0
+    },
+    "workedExercises": {
+      "target": 50000,
+      "observed": 1718,
+      "remaining": 48282
+    },
+    "detailedExplanations": {
+      "target": 1000,
+      "observed": 6,
+      "remaining": 994
+    },
+    "calendarAndInstitutionPages": {
+      "target": 300,
+      "observed": 100,
+      "remaining": 200
     }
   },
   "live": {
-    "asOf": "2026-12-04T23:28:52.252Z",
-    "release": "8697eec0ca53f86a397cad04301c696a4fa8fa48",
+    "asOf": "2026-12-05T00:03:40.947Z",
+    "release": "d7c41f5596a750f39f66498715a0b9ef8f2da1cd",
     "targets": {
-      "guides": 500,
-      "lessons": 500,
-      "worksheets": 1000,
-      "toolsAndGames": 100,
+      "guides": 2000,
+      "lessons": 2000,
+      "worksheets": 5000,
+      "toolsAndGames": 300,
       "games": 30,
       "calendarPages": 100,
       "institutions": 40,
       "healthyNewsSources": 100,
-      "publicPagesExcludingNews": 2200,
+      "publicPagesExcludingNews": 9600,
       "reviewedIntents": 824,
-      "reviewedPhrases": 4739
+      "reviewedPhrases": 4739,
+      "workedExercises": 50000,
+      "detailedExplanations": 1000,
+      "calendarAndInstitutionPages": 300
     },
     "counts": {
       "guides": 501,
       "lessons": 531,
       "worksheets": 1281,
+      "workedExercises": 3811,
+      "detailedExplanations": 6,
+      "calendarAndInstitutionPages": 100,
       "games": 31,
       "toolsAndGames": 101,
       "calendarPages": 101,
@@ -96,6 +117,9 @@
       "guides": 500,
       "lessons": 531,
       "worksheets": 1281,
+      "workedExercises": 1718,
+      "detailedExplanations": 6,
+      "calendarAndInstitutionPages": 100,
       "games": 31,
       "toolsAndGames": 101,
       "calendarPages": 100,
@@ -106,30 +130,30 @@
       "reviewedPhrases": 4739
     },
     "remaining": {
-      "guides": 0,
-      "lessons": 0,
-      "worksheets": 0,
-      "toolsAndGames": 0,
+      "guides": 1500,
+      "lessons": 1469,
+      "worksheets": 3719,
+      "toolsAndGames": 199,
       "games": 0,
       "calendarPages": 0,
       "institutions": 0,
       "healthyNewsSources": 0,
-      "publicPagesExcludingNews": 0,
+      "publicPagesExcludingNews": 7068,
       "reviewedIntents": 0,
-      "reviewedPhrases": 0
+      "reviewedPhrases": 0,
+      "workedExercises": 48282,
+      "detailedExplanations": 994,
+      "calendarAndInstitutionPages": 200
     },
     "distinctPublicCanonicals": 2959,
     "reviewedEditionsLive": 500,
     "mappedIntents": 84,
-    "lastCompletedNewsCycle": "2026-12-04T23:28:43.567Z",
     "registeredNewsSources": 143,
     "educationAndAcademicFeeds": {
       "registered": 132,
       "independentlyHealthy": 113,
       "freshnessHours": 48
     },
-    "editorialProviderRequests": 9005,
-    "editorialExternalProviderUsd": 10.075326,
     "independentlyCheckedLearning": {
       "lessons": 283,
       "standaloneCatalogueWorksheets": 251,
@@ -160,116 +184,6 @@
         }
       ]
     },
-    "additionalArithmeticChecks": [],
-    "spendingMode": "Separate editorial usage ledger with pre-request reservations and campaign and daily ceilings",
-    "editorialUnsettledReserveUsd": 0.381166,
-    "editorialSpendCeilingsUsd": {
-      "campaign": 35,
-      "daily": 8
-    },
-    "editorialTodayUsd": {
-      "utcDate": "2026-12-04",
-      "billed": 7.745735,
-      "unsettledReserve": 0.251914,
-      "availableAfterReservations": 0.002351,
-      "resetsAt": "2026-12-05T00:00:00.000Z"
-    },
-    "editorialTokens": {
-      "input": 16768728,
-      "output": 5226409
-    },
-    "editorialWorkflow": [
-      {
-        "kind": "assisted-learning",
-        "state": "REVISE",
-        "count": 20
-      },
-      {
-        "kind": "assisted-guides",
-        "state": "RUNNING",
-        "count": 1
-      },
-      {
-        "kind": "assisted-guides",
-        "state": "PUBLISHED",
-        "count": 465
-      },
-      {
-        "kind": "catalogue-printables",
-        "state": "REVISE",
-        "count": 4
-      },
-      {
-        "kind": "assisted-learning",
-        "state": "RUNNING",
-        "count": 7
-      },
-      {
-        "kind": "assisted-learning",
-        "state": "HOLD",
-        "count": 440
-      },
-      {
-        "kind": "assisted-guides",
-        "state": "REVISE",
-        "count": 1
-      },
-      {
-        "kind": "learning-research-runs",
-        "state": "FINISHED",
-        "count": 72
-      },
-      {
-        "kind": "assisted-learning",
-        "state": "PUBLISHED",
-        "count": 197
-      },
-      {
-        "kind": "historical-numerical-review",
-        "state": "VERIFIED",
-        "count": 35
-      },
-      {
-        "kind": "catalogue-printables",
-        "state": "HOLD",
-        "count": 627
-      },
-      {
-        "kind": "historical-numerical-review",
-        "state": "CORRECTED",
-        "count": 18
-      },
-      {
-        "kind": "catalogue-printables",
-        "state": "RUNNING",
-        "count": 9
-      },
-      {
-        "kind": "learning-research-runs",
-        "state": "HOLD",
-        "count": 31
-      },
-      {
-        "kind": "discovered-learning-briefs",
-        "state": "VERIFIED",
-        "count": 50
-      },
-      {
-        "kind": "institution-news",
-        "state": "RETRY",
-        "count": 1
-      },
-      {
-        "kind": "catalogue-printables",
-        "state": "PUBLISHED",
-        "count": 251
-      },
-      {
-        "kind": "assisted-guides",
-        "state": "HOLD",
-        "count": 35
-      }
-    ],
     "independentlyModelReviewedGuides": 465,
     "countBasis": "Catalogue and published rows. Content depth and actual search index membership require separate evidence."
   },
@@ -292,7 +206,7 @@
   "guideDepth": {
     "reviewedEditions": 500,
     "awaitingReview": 1,
-    "reviewedSubstantialGuidesStillNeeded": 0,
+    "reviewedSubstantialGuidesStillNeeded": 1500,
     "items": "guide-depth.jsonl",
     "verifiedAt": "2026-12-04T13:18:15.042845+00:00"
   },
@@ -331,8 +245,16 @@
     "status": "active",
     "enabled": true,
     "timezone": "Asia/Jerusalem",
-    "recordedAt": "2026-12-04T17:36:09.061779+00:00",
+    "recordedAt": "2026-12-05T00:10:53.967886+00:00",
     "stopCondition": "Every eligible exact cohort, subject and named difficulty meets ten independently verified printables, and every eligible all-level union passes."
   },
-  "worksheetCoverage": "worksheet-coverage-state.json"
+  "worksheetCoverage": "worksheet-coverage-state.json",
+  "masterOperations": "master-operations.json",
+  "growthAutomation": {
+    "id": "Automation_129a876ce01081918ed3114a92204970",
+    "title": "Complete KitaAlef growth and platform requirements",
+    "status": "active",
+    "next": "2026-12-05T02:45:00+02:00",
+    "last": null
+  }
 }
