@@ -106,3 +106,12 @@ it("assigns each static canonical to one ordinary child and repeats only recent 
     },
   });
 });
+
+it("exposes the editorial modification date for revised measurement material across builds", async () => {
+  for (const [map, path] of [["learning", "/learn/floating-boat-payload"], ["tools", "/tools/displaced-volume-per-object"]]) {
+    for (const day of ["2026-12-05", "2027-02-03"]) {
+      const body = await (await mapXML(map, new Date(day))).text();
+      expect(body).toContain(path + "</loc><lastmod>2026-12-05</lastmod>");
+    }
+  }
+});

@@ -37,6 +37,24 @@ function tool(
   return { slug, title, group, description, rule, fields, calculate };
 }
 export const instruments = [
+  {
+    slug: "displaced-volume-per-object",
+    title: "מחשבון נפח לפריט לפי עליית מפלס המים",
+    group: "מדעים",
+    description: "הזינו שתי קריאות משורה ואת מספר הפריטים שהוטבלו בה. קבלו את הנפח שנדחה ואת הנפח הממוצע לפריט בסמ״ק.",
+    rule: "קוראים את המפלס לפני הוספת הפריטים ואחרי טבילה מלאה. מחסרים את הקריאה הראשונה מהשנייה ומחלקים במספר הפריטים. אם נעזרים במשקולת, היא צריכה להיות שקועה כבר בקריאה הראשונה. השיטה מניחה שלא נשפכו מים.",
+    lesson: ["floating-solid-with-sinker", "לשיעור על מדידת חפץ שצף"],
+    fields: [["קריאה לפני ההוספה במיליליטרים", "92"], ["קריאה אחרי ההוספה במיליליטרים", "126"], ["מספר הפריטים ששקעו במלואם", "2"]],
+    calculate([before, after, count]) {
+      if (before <= 0 || after <= before)
+        throw Error("דרוש מפלס התחלתי חיובי. הקריאה אחרי הטבילה צריכה להיות גבוהה ממנו.");
+      if (!Number.isSafeInteger(count) || count < 1)
+        throw Error("הזינו מספר שלם וחיובי של פריטים.");
+      const volume = after - before;
+      const display = (value: number) => value.toLocaleString("he-IL", { maximumSignificantDigits: 8 });
+      return "הנפח שנדחה הוא " + display(volume) + " מיליליטר. הנפח הממוצע לפריט הוא " + display(volume / count) + " סמ״ק.";
+    },
+  } satisfies Tool,
   ...scienceTools,
   ...statisticsTools,
   tool(
