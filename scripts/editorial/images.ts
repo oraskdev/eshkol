@@ -6,6 +6,9 @@ import { classifyFailure, retryAfterMs, sanitizeProviderCode } from "../../src/l
 import { ProviderPause, circuitFailure, circuitGate, circuitSuccess } from "./model";
 
 // https://platform.openai.com/docs/pricing — image output tokens $40/M, text input $5/M.
+sharp.cache(false);
+sharp.concurrency(1);
+
 export const imageModel = process.env.KITA_IMAGE_MODEL || "gpt-image-1";
 const imageQuality = process.env.KITA_IMAGE_QUALITY === "low" ? "low" : "medium";
 // A 1536x1024 image is billed as a fixed number of output tokens per quality level.
