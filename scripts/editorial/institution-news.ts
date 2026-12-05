@@ -17,7 +17,7 @@ const sources = registry.filter(
     r.key === "press-open-ed-ac-uk",
 );
 const focus =
-  /סדנ[אהת]|סדנאות|תערוכ[הת]|משאב[י ]|ערכ[הת] הוראה|מרכז למידה|כנס הוראה|חומרי (?:הוראה|למידה)|פעילות למורים|workshops?|teaching module|teaching resources?|teaching with primary sources|open textbooks?/i;
+  /סדנ[אהת]|סדנאות|תערוכ[הת]|משאב[י ]|ערכ[הת] הוראה|מרכז למידה|כנס הוראה|חומרי (?:הוראה|למידה)|פעילות למורים|למורים|לאנשי חינוך|השתלמו(?:ת|יות)|יום עיון|ערב עיון|מערך שיעור|אוסף (?:דיגיטלי|חדש)|workshops?|teaching module|teaching resources?|teaching with primary sources|open textbooks?|professional development|primary sources|lesson plans?|for (?:teaching|teachers|educators|the classroom)|classroom|open educational resources?|\bOER\b|open ebooks?|exhibit(?:ion)?s?\b/i;
 const restricted =
   /מלחמ|טרור|בחירות|מפלג|פוליטי|אלימות|תקיפ|צבאי|חטופ|נפגע|שכול|מיני[תים]|רפוא|טראומ|אבחו|טיפול נפשי|דיכאון|חוק חדש|תקנות|תנאי קבלה|מועד בחינ|זכו בפרס|קטינ|שמות תלמיד|אובדנ|פצוע|קורב|הטרד|מדבק|תחלוא|ילד[הים]|תלמיד[הים]|נוער|hospital|clinical|politic|election|abuse|violence|deceased|patient|diagnos|mental health|student names|named children|warfare|weapon|under.age/i;
 const anonymous = /[\w.%+-]+@[\w.-]+\.[a-z]{2,}|\b0\d[- ]?\d{7,9}\b/i;
@@ -40,6 +40,27 @@ function allowedUrl(source: Source, url: string) {
     !/\.(?:pdf|xml|png|zip|jpe?g)$/i.test(target.pathname)
   );
 }
+// Publishers without article:published_time (for example the Library of Congress
+// teacher blog) still print a machine-readable day. Accept that day only when it
+// is the feed's own issue day; an explicit timestamp must still match exactly.
+function publishedOn(raw: string, meta: string | undefined, issued: string) {
+  const at = Date.parse(issued);
+  if (!Number.isFinite(at)) return false;
+  if (meta) return Date.parse(attribute(meta, "content") ?? "") === at;
+  const dcDate = raw
+    .match(/<meta\b[^>]+>/gi)
+    ?.find((t) => attribute(t, "name")?.toLowerCase() === "dc.date");
+  const stamp =
+    (dcDate && attribute(dcDate, "content")) ??
+    raw.match(/"datePublished"\s*:\s*"([^"]+)"/)?.[1] ??
+    raw.match(/<time\b[^>]*\bdatetime="(\d{4}-\d{2}-\d{2})[^"]*"/i)?.[1];
+  const printed = stamp?.match(/^(\d{4}-\d{2}-\d{2})/)?.[1];
+  if (!printed) return false;
+  const days = [0, 3 * 3600000].map((shift) =>
+    new Date(at + shift).toISOString().slice(0, 10),
+  );
+  return days.includes(printed);
+}
 export function institutionEvidence(
   url: string,
   title: string,
@@ -59,8 +80,7 @@ export function institutionEvidence(
     !body ||
     !canonical ||
     urlIdentity(attribute(canonical, "href")) !== urlIdentity(url) ||
-    !meta ||
-    Date.parse(attribute(meta, "content") ?? "") !== Date.parse(issued)
+    !publishedOn(raw, meta, issued)
   )
     return null;
   const headline = plain(raw.match(/<h1\b[^>]*>([^]*?)<\/h1>/i)?.[1] ?? "");

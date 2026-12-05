@@ -2559,5 +2559,115 @@
     "url": "https://en.wikipedia.org/wiki/Semitic_root",
     "checkedAt": "2026-12-05",
     "sourceSha256": "34cf644d09f8f383fc1434bf0bc6b13185d0d28a6b13ac691964a0a226d89fb9"
+  },
+  {
+    "lesson": "hebrew-root-and-pattern-mishkal",
+    "sheets": [],
+    "issuer": "ויקיפדיה",
+    "title": "משקל בדקדוק העברי",
+    "scope": "הערך מגדיר משקל כתבנית שאליה משבצים את אותיות השורש ומביא את המשקלים מַקְטֵל לכלים, מִקְטָל למקומות וקַטֶּלֶת למחלות. המילים הנוספות נכתבו לתרגול.",
+    "printLabel": "Wikipedia (Hebrew), משקל (בלשנות)",
+    "url": "https://he.wikipedia.org/wiki/%D7%9E%D7%A9%D7%A7%D7%9C_(%D7%91%D7%9C%D7%A9%D7%A0%D7%95%D7%AA)",
+    "checkedAt": "2026-12-05",
+    "sourceSha256": "f80bcf9e6c3359b1fbe59e42fb7658d6f5d9ae2255575fc99eafde1ddd2eb566"
+  },
+  {
+    "lesson": "hebrew-binyan-active-passive-pairs",
+    "sheets": [],
+    "issuer": "ויקיפדיה",
+    "title": "הבניינים בפועל העברי",
+    "scope": "הערך מציג את שבעת הבניינים ומסווג אותם לפעילים ולסבילים, כולל דוגמאות של נִפְעַל, פֻּעַל והֻפְעַל. המשפטים בתרגיל נכתבו לתרגול.",
+    "printLabel": "Wikipedia, Modern Hebrew verb conjugation",
+    "url": "https://en.wikipedia.org/wiki/Modern_Hebrew_verb_conjugation",
+    "checkedAt": "2026-12-05",
+    "sourceSha256": "99c38882520b70f118da5c55640770bf5a1948e329fcf931ce3855ba8df0db7f"
+  },
+  {
+    "lesson": "hebrew-cause-result-contrast-connectors",
+    "sheets": [],
+    "issuer": "ויקיפדיה",
+    "title": "מילות קישור בעברית",
+    "scope": "הערך מסביר שכל מילת קישור מבטאת קשר לוגי ומביא רשימות של מילות סיבה, תוצאה וניגוד עם דוגמאות. המשפטים בתרגיל נכתבו לתרגול.",
+    "printLabel": "Wikipedia (Hebrew), מילת קישור",
+    "url": "https://he.wikipedia.org/wiki/%D7%9E%D7%99%D7%9C%D7%AA_%D7%A7%D7%99%D7%A9%D7%95%D7%A8",
+    "checkedAt": "2026-12-05",
+    "sourceSha256": "4c82e996c05a2eca374bf6b27f0f2b1cc1be06869369bef9e2f3572503199cac"
+  },
+  {
+    "lesson": "hebrew-paragraph-topic-sentence",
+    "sheets": [],
+    "issuer": "ויקיפדיה",
+    "title": "מבנה הפסקה ומשפט הנושא",
+    "scope": "הערך מסביר שפסקה מפתחת רעיון אחד ושנושא הפסקה מוצג לרוב במשפט הפותח, ולעיתים באמצעה או בסופה. הפסקאות בתרגיל נכתבו לתרגול.",
+    "printLabel": "Wikipedia (Hebrew), פסקה",
+    "url": "https://he.wikipedia.org/wiki/%D7%A4%D7%A1%D7%A7%D7%94",
+    "checkedAt": "2026-12-05",
+    "sourceSha256": "fbe6289f345326219c314dfe814212fc0d6042b9a37872888b7ba56df22bcef2"
+  },
+  {
+    "lesson": "english-present-simple-vs-continuous",
+    "sheets": [],
+    "issuer": "הוצאת אוניברסיטת קיימברידג׳",
+    "title": "הווה פשוט מול הווה מתמשך",
+    "scope": "המקור משווה בין present simple לעובדות קבועות לבין present continuous לדברים זמניים ולמה שקורה עכשיו, ומזכיר פעלי מצב שאינם באים ב־ing. הדוגמאות נכתבו לתרגול.",
+    "printLabel": "Cambridge Grammar: present simple or present continuous?",
+    "url": "https://dictionary.cambridge.org/grammar/british-grammar/present-simple-or-present-continuous",
+    "checkedAt": "2026-12-05",
+    "sourceSha256": "d12b8c3477515e7d578066bd0ce80cb06ed4c0be5829f5552c32ba217dd2bf52"
+  },
+  {
+    "lesson": "english-plural-s-es-ies-spelling",
+    "sheets": [],
+    "issuer": "ויקיפדיה",
+    "title": "כללי יצירת הרבים באנגלית",
+    "scope": "הערך מפרט מתי מוסיפים es אחרי s, sh ו־ch, מתי y שלפניה עיצור הופכת ל־ies ומתי y שלפניה תנועה מקבלת רק s. המילים בתרגיל נבחרו לתרגול.",
+    "printLabel": "Wikipedia, English plurals",
+    "url": "https://en.wikipedia.org/wiki/English_plurals",
+    "checkedAt": "2026-12-05",
+    "sourceSha256": "50484faa5e67d8d21a87467cc1009546ea2ae17e1ca1d139d84c88b33ca3fc02"
+  },
+  {
+    "lesson": "english-articles-a-an-the",
+    "sheets": [],
+    "issuer": "הוצאת אוניברסיטת קיימברידג׳",
+    "title": "a, an ו־the באנגלית",
+    "scope": "המקור מסביר ש־a/an מציינות דבר שאינו ידוע עדיין ו־the דבר ידוע, ושהבחירה בין a ל־an תלויה בצליל, כמו an hour ו־a university. המשפטים בתרגיל נכתבו לתרגול.",
+    "printLabel": "Cambridge Grammar: a/an and the",
+    "url": "https://dictionary.cambridge.org/grammar/british-grammar/a-an-and-the",
+    "checkedAt": "2026-12-05",
+    "sourceSha256": "e0cd019b57954f5800646417714ca55794bf1c3f22fe38a2e12e813e8f716936"
+  },
+  {
+    "lesson": "timeline-bce-ce-no-year-zero",
+    "sheets": [],
+    "issuer": "ויקיפדיה",
+    "title": "שנת אפס בספירת השנים",
+    "scope": "הערך מסביר שבספירת השנים המקובלת השנה 1 לפנה״ס באה מיד לפני השנה 1 לספירה, ושבין 500 לפנה״ס ל־500 לספירה עברו 999 שנים. האירועים בתרגיל נבחרו לתרגול.",
+    "printLabel": "Wikipedia, Year zero",
+    "url": "https://en.wikipedia.org/wiki/Year_zero",
+    "checkedAt": "2026-12-05",
+    "sourceSha256": "4a9eccb469f99b78eb5714c7566984468ea7e0c6abb38803023660a86fa5afd6"
+  },
+  {
+    "lesson": "history-primary-vs-secondary-sources",
+    "sheets": [],
+    "issuer": "ויקיפדיה",
+    "title": "מקור ראשוני ומקור משני",
+    "scope": "הערך מגדיר מקור ראשוני כמסמך או חפץ שנוצר בתקופה הנחקרת ומבדיל אותו ממקור משני שמנתח ומפרש מקורות ראשוניים, עם ציור קיר מפומפיי כדוגמה. הפריטים בתרגיל נבחרו לתרגול.",
+    "printLabel": "Wikipedia (Hebrew), מקור ראשוני",
+    "url": "https://he.wikipedia.org/wiki/%D7%9E%D7%A7%D7%95%D7%A8_%D7%A8%D7%90%D7%A9%D7%95%D7%A0%D7%99",
+    "checkedAt": "2026-12-05",
+    "sourceSha256": "9edf42eb72bf7ea34dd0a77e349a11f68e1073285769b74cb48f2d8b6848430a"
+  },
+  {
+    "lesson": "israel-three-branches-of-government",
+    "sheets": [],
+    "issuer": "ויקיפדיה",
+    "title": "הפרדת הרשויות בישראל",
+    "scope": "הערך מציג את עקרון הפרדת הרשויות ומפרט שבישראל הכנסת היא הרשות המחוקקת, הממשלה היא הרשות המבצעת ובתי המשפט הם הרשות השופטת, כל אחת לפי חוק יסוד. התרחישים בתרגיל נכתבו לתרגול.",
+    "printLabel": "Wikipedia (Hebrew), הפרדת הרשויות",
+    "url": "https://he.wikipedia.org/wiki/%D7%94%D7%A4%D7%A8%D7%93%D7%AA_%D7%94%D7%A8%D7%A9%D7%95%D7%99%D7%95%D7%AA",
+    "checkedAt": "2026-12-05",
+    "sourceSha256": "7823fc0045055666c5543743cce0dd42eabd820f69872520c317e39a46bd7baf"
   }
 ]

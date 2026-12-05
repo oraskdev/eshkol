@@ -90,6 +90,27 @@ it("binds the publisher's canonical, dated headline and two distinct original pa
     )!.version,
   ).not.toBe(evidence.version);
 });
+it("accepts a publisher's printed issue day when no published_time meta exists", () => {
+  const dayOnly = article
+    .replace(
+      '<meta property="article:published_time" content="' + when + '">',
+      '<meta name="dc.date" content="2037-04-10">',
+    );
+  expect(institutionEvidence(url, title, when, dayOnly)!.excerpts).toEqual(paragraphs);
+  const timeOnly = article.replace(
+    '<meta property="article:published_time" content="' + when + '">',
+    '<time datetime="2037-04-10">April 10</time>',
+  );
+  expect(institutionEvidence(url, title, when, timeOnly)).not.toBeNull();
+  expect(
+    institutionEvidence(url, title, when, dayOnly.replace("2037-04-10", "2037-04-08")),
+  ).toBeNull();
+  const undated = article.replace(
+    '<meta property="article:published_time" content="' + when + '">',
+    "",
+  );
+  expect(institutionEvidence(url, title, when, undated)).toBeNull();
+});
 it("retries a missing article behind a successful HTML response and accepts explicit withdrawal", async () => {
   const responses = [
     new Response(""),
