@@ -201,3 +201,43 @@ it("keeps Arabic action labels on an Arabic page for a Hebrew reader", async () 
   expect(translate(CHROME_AR, "הדפסה")).not.toMatch(/[֐-׿]/);
   expect(translate(CHROME_AR, "תצוגה מקדימה")).not.toMatch(/[֐-׿]/);
 });
+
+it("translates the magazine, news, calendars, tools and info pages into both languages", () => {
+  const files = [
+    "src/app/magazine/page.tsx",
+    "src/app/magazine/[slug]/page.tsx",
+    "src/app/magazine/category/[category]/page.tsx",
+    "src/app/news/page.tsx",
+    "src/app/news/[slug]/page.tsx",
+    "src/app/news/editorial/page.tsx",
+    "src/components/editorial/Archive.tsx",
+    "src/components/editorial/Story.tsx",
+    "src/app/calendars/[slug]/page.tsx",
+    "src/app/tools/page.tsx",
+    "src/app/tools/[slug]/page.tsx",
+    "src/app/about/page.tsx",
+    "src/app/accessibility/page.tsx",
+    "src/app/cookies/page.tsx",
+    "src/app/privacy/page.tsx",
+    "src/app/terms/page.tsx",
+    "src/app/custom-apps/page.tsx",
+    // Category and channel names, rendered through t(variable).
+    "src/lib/editorial/categories.ts",
+    "src/lib/editorial/read.ts",
+  ];
+  // Hebrew structured data (schema.org JSON-LD, inLanguage "he") that readers never see.
+  const notVisible = new Set(["אפליקציה אישית לכיתה לוועדי הורים", "מרחב כיתתי דיגיטלי", "ועדי כיתה וצוותי חינוך"]);
+  const hebrew = /[֐-׿]/;
+  const strings = files.flatMap((f) => {
+    const src = readFileSync(f, "utf8");
+    // Every double-quoted literal: t("...") / tr("...") keys and data labels.
+    const literals = [...src.matchAll(/"((?:[^"\\\n]|\\.)*)"/g)].map((m) => m[1]);
+    // Bare Hebrew JSX text left outside t() would show up here and fail.
+    const jsxText = [...src.matchAll(/(?<![=-])>([^<>{}"]*)(?=[<{])/g)].map((m) => m[1].trim()).filter((s) => hebrew.test(s));
+    return [...literals, ...jsxText];
+  });
+  const missing = strings.filter((k) => hebrew.test(k) && !notVisible.has(k) && (!ALL_AR[k] || !ALL_EN[k]));
+  expect(missing).toEqual([]);
+  // The operator's name is rendered through t(OPERATOR).
+  expect(ALL_AR["כיתה אלף קום"] && ALL_EN["כיתה אלף קום"]).toBeTruthy();
+});

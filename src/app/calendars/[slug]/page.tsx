@@ -4,6 +4,8 @@ import { notFound } from "next/navigation";
 import { calendars } from "@/lib/learning/calendar-collections";
 import { SiteFrame } from "@/components/marketing/SiteFrame";
 import { publicMetadata } from "@/lib/public-site";
+import { getT } from "@/lib/i18n/server";
+import type { Locale } from "@/lib/i18n/config";
 type Props = { params: Promise<{ slug: string }> };
 async function collection(params: Props["params"]) {
   const { slug } = await params;
@@ -17,31 +19,33 @@ export async function generateMetadata({ params }: Props) {
     c.scope,
   );
 }
-const formatted = (iso: string) =>
-  new Intl.DateTimeFormat("he-IL", {
+const DATE_LOCALE: Record<Locale, string> = { he: "he-IL", ar: "ar-u-nu-latn", en: "en-GB" };
+const formatted = (iso: string, locale: Locale) =>
+  new Intl.DateTimeFormat(DATE_LOCALE[locale], {
     dateStyle: "medium",
     timeZone: "UTC",
   }).format(new Date(iso));
 export default async function Page({ params }: Props) {
   const c = await collection(params);
+  const t = await getT();
   return (
     <SiteFrame>
       <article className="library hub-calendars">
-        <nav aria-label="נתיב ניווט">
-          <Link href="/">בית</Link> / <Link href="/calendars">לוחות שנה</Link>
+        <nav aria-label={t("נתיב ניווט")}>
+          <Link href="/">{t("בית")}</Link> / <Link href="/calendars">{t("לוחות שנה")}</Link>
         </nav>
         <header className="hub-banner">
           <h1>{c.title}</h1>
           <p>{c.scope}</p>
         </header>
         <p>{c.note}</p>
-        <div className="public-sample" aria-label="תצוגה מקדימה של הלוח"><table>
-          <caption>מועדים נבחרים · {c.year ?? "תשפ״ז"}</caption>
+        <div className="public-sample" aria-label={t("תצוגה מקדימה של הלוח")}><table>
+          <caption>{t("מועדים נבחרים")} · {c.year ?? t("תשפ״ז")}</caption>
           <thead>
             <tr>
-              <th>מועד</th>
-              <th>התחלה</th>
-              <th>סיום</th>
+              <th>{t("מועד")}</th>
+              <th>{t("התחלה")}</th>
+              <th>{t("סיום")}</th>
             </tr>
           </thead>
           <tbody>
@@ -49,18 +53,18 @@ export default async function Page({ params }: Props) {
               <tr key={title}>
                 <th scope="row">{title}</th>
                 <td>
-                  <time dateTime={start}>{formatted(start)}</time>
+                  <time dateTime={start}>{formatted(start, t.locale)}</time>
                 </td>
                 <td>
-                  <time dateTime={end}>{formatted(end)}</time>
+                  <time dateTime={end}>{formatted(end, t.locale)}</time>
                 </td>
               </tr>
             ))}
           </tbody>
         </table></div>
         <p>
-          בדיקת מקור · 3 בדצמבר 2026.{" "}
-          <a href={c.source}>ללוח הרשמי המלא ולעדכונים</a>
+          {t("בדיקת מקור · 3 בדצמבר 2026.")}{" "}
+          <a href={c.source}>{t("ללוח הרשמי המלא ולעדכונים")}</a>
           {c.also && <> · <a href={c.also.url}>{c.also.label}</a></>}
         </p>
       </article>
