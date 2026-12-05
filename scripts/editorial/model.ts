@@ -159,7 +159,7 @@ export async function writeJson(
     const [row] = await tx.$queryRaw<{ life: bigint; day: bigint }[]>`
       SELECT COALESCE(sum(COALESCE("billedMicros", "reservedMicros")),0)::bigint AS life,
       COALESCE(sum(COALESCE("billedMicros", "reservedMicros")) FILTER (WHERE "createdAt" >= ${start}),0)::bigint AS day
-      FROM "EditorialCharge"`;
+      FROM "EditorialCharge" WHERE stage <> 'illustration'`; // illustrations have their own cap
     if (
       Number(row.life) + reserve > campaignCapMicros ||
       Number(row.day) + reserve > dailyCapMicros

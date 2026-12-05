@@ -200,3 +200,36 @@
     max-width: 100%;
   }
 }
+
+/* Editorial cards and article hero: one illustration per story. */
+.resource-grid a.story-card,
+.portal .resource-grid > a.story-card {
+  padding: 0 0 1rem;
+  overflow: hidden;
+}
+.resource-grid a.story-card > :not(img),
+.portal .resource-grid > a.story-card > :not(img) {
+  margin-inline: 1.25rem;
+}
+.resource-grid a.story-card img {
+  display: block;
+  width: 100%;
+  height: auto;
+  aspect-ratio: 16 / 9;
+  object-fit: cover;
+  margin-bottom: 0.9rem;
+  background: var(--surface-muted, #eef0f6);
+}
+.story-hero {
+  margin: 1.25rem 0;
+  max-width: 48rem;
+}
+.story-hero img {
+  display: block;
+  width: 100%;
+  height: auto;
+  aspect-ratio: 16 / 9;
+  object-fit: cover;
+  border-radius: 1rem;
+  background: var(--surface-muted, #eef0f6);
+}

@@ -1005,3 +1005,14 @@ model ProviderCircuit {
   lastProbeAt    DateTime?
   updatedAt      DateTime  @updatedAt
 }
+// One AI illustration per published article. Files live on the persistent disk (STORAGE_DIR).
+model EditorialImage {
+  slug      String   @id // Publication.slug
+  channel   String
+  path      String   // storage key of the 1536x1024 master
+  version   String   // short hash, used as a cache-busting URL parameter
+  model     String
+  width     Int
+  height    Int
+  createdAt DateTime @default(now())
+}
