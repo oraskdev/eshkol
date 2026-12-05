@@ -526,12 +526,8 @@
   },
   "operations": {
     "settledEditorialUsd": 10.075326,
-    "reservedEditorialUsd": 0.381166,
     "today": {
       "utcDate": "2026-12-04",
-      "billed": 7.745735,
-      "unsettledReserve": 0.251914,
-      "availableAfterReservations": 0.002351,
       "resetsAt": "2026-12-05T00:00:00.000Z"
     },
     "ceilings": {

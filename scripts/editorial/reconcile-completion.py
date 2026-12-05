@@ -159,6 +159,19 @@ def main():
                            "reviewedSubstantialGuidesStillNeeded":max(0,outcomes["guides"]-len(reviewed)),
                            "items":"guide-depth.jsonl"},
               "editorialDecisions":"../seo/assessments.jsonl","execution":"workflow.json"}
+    # Keep durable resource receipts and active work tracks across a fresh measurement.
+    previous = json.loads((OUT / "state.json").read_text())
+    for field in ("worksheetVerification", "editorialCompletionAutomation", "growthAutomation", "worksheetCoverage", "masterOperations"):
+        if field in previous:
+            report[field] = previous[field]
+    master = json.loads((OUT / "master-operations.json").read_text())
+    master.update(verifiedAt=report["verifiedAt"], verifiedRelease=health["release"])
+    for name, counts_for_target in scope.items():
+        row = master["content"][name]
+        row.update(target=counts_for_target["target"], verifiedProductionCount=counts_for_target["observed"],
+                   remaining=counts_for_target["remaining"],
+                   status="in_progress" if counts_for_target["remaining"] else "numeric_target_met")
+    write("master-operations.json", json.dumps(master, ensure_ascii=False, indent=2) + "\n")
     write("guide-depth.jsonl","".join(json.dumps(r,ensure_ascii=False)+"\n" for r in depth))
     write("state.json",json.dumps(report,ensure_ascii=False,indent=2)+"\n")
     print(json.dumps(scope))

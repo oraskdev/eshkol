@@ -37,3 +37,7 @@ The national workspace uses a dedicated RTL layout with twenty navigation destin
 Daily visitor estimates use an opt-in random daily browser cookie. Acquisition, approved campaign names, public navigation, preview loading, installation and foreground time use aggregate signals. Custom UTC date ranges compare equal elapsed periods. The assistant prioritizes observed candidates using the existing capped writer if available. Only validated eligible approved or prioritized gaps can influence the existing editorial worker. Daily and weekly reports use stable closed-period keys. Four configurable alert rules cover preview errors, source failures, ledger expenditure and traffic declines.
 
 The expanded target and requirement register lives at `content/completion/master-operations.json`. A worked explanation embedded in a canonical lesson counts towards explanations only. A directory listing alone does not count towards distinct institution pages. Independently checked exercises are a lower bound. Complete longitudinal attribution, provider coverage, additional competitor research, production privileged screenshots and invoice reconciliation remain item-level acceptance work.
+
+## Verified production release
+
+Commit `d7c41f5596a750f39f66498715a0b9ef8f2da1cd` is live on Render in `dep-dc9l6nu8bjmc738d6qig`. The acceptance archive contains production public screenshots, print and sitemap receipts, and isolated dashboard role checks. The authenticated national dashboard awaits access from an authorized administrator session.

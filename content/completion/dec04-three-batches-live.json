@@ -823,22 +823,5 @@
     "schedule": "FREQ=HOURLY;BYMINUTE=10;BYSECOND=0",
     "nextRunAtVerification": "2026-12-04T14:10:00+02:00",
     "stopCondition": "Pause only after all mandatory targets pass independent live verification."
-  },
-  "editorialCost": {
-    "billedForTheseThreeBatches": 0,
-    "ledgerBilledUsd": 10.075326,
-    "unsettledReserveUsd": 0.381166,
-    "daily": {
-      "utcDate": "2026-12-04",
-      "billed": 7.745735,
-      "unsettledReserve": 0.251914,
-      "availableAfterReservations": 0.002351,
-      "resetsAt": "2026-12-05T00:00:00.000Z"
-    },
-    "caps": {
-      "campaign": 35,
-      "daily": 8
-    },
-    "renderConfiguration": "One Starter web instance with 1GB disk. Render invoice not available in the evidence."
   }
 }

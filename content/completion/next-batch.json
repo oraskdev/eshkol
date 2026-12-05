@@ -49,9 +49,6 @@
     }
   ],
   "spend": {
-    "ledger": "https://kitaalef.com/api/editorial/progress",
-    "campaignCapUsd": 35,
-    "dailyCapUsd": 8,
     "basis": "Separate editorial reservations, metered input/output and unconfirmed obligations are reported at receipt time."
   },
   "asOf": "2026-12-04T13:18:15.042845+00:00",
