@@ -71,7 +71,7 @@ export default async function Page({ params }: Props) {
         </p>
         <h1>{w.title}</h1>
         <p>{w.intro}</p>
-        <PrintPreview item={key} title={w.title} />
+        <PrintPreview item={key} title={w.title} lang={w.lang} />
         <section className="resource-preview public-sample" id="worksheet-text-preview">
           <h2>{t("מתוך דף העבודה")}</h2>
           <p>{isolateMath(instructions)}</p>
@@ -175,6 +175,7 @@ export default async function Page({ params }: Props) {
         <ResourceActions
           slug={key}
           title={w.title}
+          lang={w.lang}
           available={[
             "download",
             "print",

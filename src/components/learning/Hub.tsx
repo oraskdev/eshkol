@@ -5,24 +5,26 @@ import { SiteFrame } from "@/components/marketing/SiteFrame";
 import { centers, type Center } from "@/lib/learning/catalog";
 import { publicMetadata } from "@/lib/public-site";
 import { Catalog } from "./Catalog";
+import { getT } from "@/lib/i18n/server";
 export function hubMeta(center: Center) {
   const [title, desc] = centers[center];
   return publicMetadata("/" + center, title + " | KitaAlef", desc);
 }
-export function Hub({
+export async function Hub({
   center,
   filters,
 }: {
   center: Center;
   filters: Record<string, string>;
 }) {
-  const [title, desc] = centers[center];
+  const t = await getT();
+  const [title, desc] = centers[center].map(t);
   const val = (s: unknown) => (typeof s === "string" ? s.slice(0, 100) : "");
   return (
     <SiteFrame>
       <section className={"library hub-" + center}>
-        <nav aria-label="נתיב ניווט">
-          <Link href="/">בית</Link> / {title}
+        <nav aria-label={t("נתיב ניווט")}>
+          <Link href="/">{t("בית")}</Link> / {title}
         </nav>
         {center !== "worksheets" && <header className="hub-banner">
           <h1>{title}</h1>

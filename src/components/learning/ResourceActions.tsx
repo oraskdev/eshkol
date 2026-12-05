@@ -8,6 +8,9 @@ import { accountRequest } from "./AccountPrivacy";
 import { useRouter } from "next/navigation";
 import { libraryVersion } from "@/lib/learning/versions";
 import type { Intent } from "@/lib/learning/intent";
+import { useLocale, useT } from "@/lib/i18n/client";
+import { translate } from "@/lib/i18n/config";
+import { CHROME_AR } from "@/lib/i18n/dict";
 
 type Result = {
   text?: string;
@@ -37,13 +40,20 @@ export function ResourceActions({
   version = libraryVersion,
   available,
   openingBoard,
+  lang,
 }: {
   slug: string;
   title: string;
   version?: string;
   available: readonly Action[];
   openingBoard?: string;
+  /** "ar" keeps the labels Arabic on an Arabic lesson or sheet, whatever the reader's site language. */
+  lang?: "ar";
 }) {
+  const siteT = useT(),
+    siteLocale = useLocale();
+  const t = lang === "ar" ? (he: string) => translate(CHROME_AR, he) : siteT;
+  const arrow = (lang ?? siteLocale) === "en" ? "→" : "←";
   const router = useRouter();
   const componentId = useId(),
     sheet = useRef<HTMLDialogElement>(null);
@@ -82,7 +92,7 @@ export function ResourceActions({
   const [format, setFormat] = useState("pdf");
   const tool = findTool(slug);
   function actionLabel(action: Action) {
-    return tool && action === "calculate" ? "חישוב עם הנתונים שלי" : labels[action];
+    return tool && action === "calculate" ? t("חישוב עם הנתונים שלי") : t(labels[action]);
   }
   const [grades, setGrades] = useState(
     tool ? tool.fields.map((f) => f[1]) : ["80", "90", "60"],
@@ -118,7 +128,7 @@ export function ResourceActions({
       return;
     }
     if (response.status !== 200)
-      throw new Error(response.data.error || "הפעולה לא הושלמה. נסו שוב.");
+      throw new Error(response.data.error || t("הפעולה לא הושלמה. נסו שוב."));
     if (response.data.dashboard) {
       location.reload();
       return;
@@ -151,7 +161,7 @@ export function ResourceActions({
     try {
       await fn();
     } catch (e) {
-      setError(e instanceof Error ? e.message : "החיבור נכשל. נסו שוב.");
+      setError(e instanceof Error ? e.message : t("החיבור נכשל. נסו שוב."));
     } finally {
       processing.current = false;
       setBusy(false);
@@ -204,7 +214,7 @@ export function ResourceActions({
       } else {
         setPending(i);
         setGoogle(true);
-        setError("הכניסה ב־Google לא הושלמה. אפשר להמשיך באימייל או לסגור.");
+        setError(t("הכניסה ב־Google לא הושלמה. אפשר להמשיך באימייל או לסגור."));
         modal.current?.showModal();
       }
     });
@@ -230,12 +240,12 @@ export function ResourceActions({
     if (action === "download" && findResource(slug))
       return (
         <label>
-          פורמט
+          {t("פורמט")}
           <select value={format} onChange={(e) => setFormat(e.target.value)}>
-            <option value="pdf">דף PDF</option>
-            <option value="pptx">מצגת לשיעור</option>
-            <option value="png">כרזה כתמונה</option>
-            {slug === "school-year" && <option value="ics">הוספה ליומן</option>}
+            <option value="pdf">{t("דף PDF")}</option>
+            <option value="pptx">{t("מצגת לשיעור")}</option>
+            <option value="png">{t("כרזה כתמונה")}</option>
+            {slug === "school-year" && <option value="ics">{t("הוספה ליומן")}</option>}
           </select>
         </label>
       );
@@ -244,7 +254,7 @@ export function ResourceActions({
         <div className="learn-buttons">
           {(tool
             ? tool.fields.map((f) => f[0])
-            : ["ציון מבחן", "ציון עבודה", "משקל המבחן באחוזים"]
+            : [t("ציון מבחן"), t("ציון עבודה"), t("משקל המבחן באחוזים")]
           ).map((name, index) => (
             <label key={name}>
               {name}
@@ -269,7 +279,7 @@ export function ResourceActions({
     if (action === "rate")
       return (
         <fieldset className="rating-stars">
-          <legend>עד כמה הפעילות עזרה לכם?</legend>
+          <legend>{t("עד כמה הפעילות עזרה לכם?")}</legend>
           {[1, 2, 3, 4, 5].map((n) => (
             <label key={n}>
               <input
@@ -278,7 +288,7 @@ export function ResourceActions({
                 checked={rating === String(n)}
                 onChange={() => setRating(String(n))}
                 value={n}
-                aria-label={n + " מתוך 5"}
+                aria-label={n + " " + t("מתוך 5")}
               />
               <span aria-hidden>{n <= Number(rating) ? "★" : "☆"}</span>
             </label>
@@ -288,7 +298,7 @@ export function ResourceActions({
     if (action === "send")
       return (
         <label>
-          קוד קבלה
+          {t("קוד קבלה")}
           <input
             maxLength={60}
             value={code}
@@ -299,11 +309,11 @@ export function ResourceActions({
     if (action === "generate" && findStudio(slug))
       return (
         <label>
-          נושא הערכה
+          {t("נושא הערכה")}
           <select value={recipe} onChange={(e) => setRecipe(e.target.value)}>
             {Object.entries(studioThemes).map(([id, name]) => (
               <option key={id} value={id}>
-                {name}
+                {t(name)}
               </option>
             ))}
           </select>
@@ -312,10 +322,10 @@ export function ResourceActions({
     if (action === "generate" && supportsSheet(slug))
       return (
         <label>
-          סוג פעילות
+          {t("סוג פעילות")}
           <select value={recipe} onChange={(e) => setRecipe(e.target.value)}>
             {["דף תרגול", "כרטיסי חזרה", "מערך שיעור"].map((m) => (
-              <option key={m}>{m}</option>
+              <option key={m} value={m}>{t(m)}</option>
             ))}
             {[1, 2, 3].map((level) =>
               [3, 5, 8].map((count) =>
@@ -324,7 +334,7 @@ export function ResourceActions({
                     key={[level, count, v].join()}
                     value={["math", level, count, v].join(":")}
                   >
-                    רמה {level} · {count} שאלות · גרסה {v}
+                    {t("רמה")} {level} · {count} {t("שאלות")} · {t("גרסה")} {v}
                   </option>
                 )),
               ),
@@ -335,7 +345,7 @@ export function ResourceActions({
     if (action === "generate")
       return (
         <label>
-          סוג פעילות
+          {t("סוג פעילות")}
           <select value={recipe} onChange={(e) => setRecipe(e.target.value)}>
             {[
               "דף תרגול",
@@ -352,7 +362,7 @@ export function ResourceActions({
                 ? ["הזמנה למשפחות", "פתיחה לסיפור", "שיר למפגש"]
                 : []),
             ].map((x) => (
-              <option key={x}>{x}</option>
+              <option key={x} value={x}>{t(x)}</option>
             ))}
           </select>
         </label>
@@ -405,17 +415,17 @@ export function ResourceActions({
     rate: "☆",
   };
   return (
-    <section className="learn-actions" aria-label={"פעולות עבור " + title}>
+    <section className="learn-actions" aria-label={t("פעולות עבור") + " " + title}>
       {available.includes("play") && (
-        <section className={"game-arena" + (round ? "" : " public-sample")} aria-label="לוח המשחק" aria-busy={busy}>
-          <h2>{round ? round.complete ? "המשחק הושלם" : "לוח המשחק" : "מצב הפתיחה"}</h2>
+        <section className={"game-arena" + (round ? "" : " public-sample")} aria-label={t("לוח המשחק")} aria-busy={busy}>
+          <h2>{t(round ? round.complete ? "המשחק הושלם" : "לוח המשחק" : "מצב הפתיחה")}</h2>
           <div className="game-position" aria-live="polite">
             {(round?.text ?? openingBoard)?.trim().split("\n").filter(Boolean).map((line, i) => <p key={i}>{line}</p>)}
           </div>
           {round?.cards && <div className="game-memory">
             {round.cards.map((card, i) => <button type="button" key={i}
               disabled={busy || round.complete || round.disabled?.includes(i)}
-              aria-label={card || "הפיכת קלף " + (i + 1)}
+              aria-label={card || t("הפיכת קלף") + " " + (i + 1)}
               onClick={() => request("play", String(i), round.challenge)}>{card || "?"}</button>)}
           </div>}
           {round?.prompt && <fieldset className="game-moves">
@@ -425,7 +435,7 @@ export function ResourceActions({
           </fieldset>}
           {active === "play" && error && !pending && <p role="alert">{error}</p>}
           <button type="button" className={round ? "game-restart" : "primary-action"} disabled={busy}
-            onClick={() => activate("play")}>{round ? "התחלת סיבוב חדש" : "התחלת משחק"}</button>
+            onClick={() => activate("play")}>{round ? t("התחלת סיבוב חדש") : t("התחלת משחק")}</button>
         </section>
       )}
       <div className="resource-tools">
@@ -435,18 +445,18 @@ export function ResourceActions({
           onClick={() => activate(primary)}
         >
           {actionLabel(primary)}{" "}
-          <span aria-hidden>←</span>
+          <span aria-hidden>{arrow}</span>
         </button>)}
         <div className="quick-actions">
           {direct.map((a) => (
             <button key={a} disabled={busy} onClick={() => activate(a)}>
               <span aria-hidden>{glyph[a]}</span>
-              {labels[a]}
+              {t(labels[a])}
             </button>
           ))}
           {extra.length > 0 && (
             <details className="extra-actions">
-              <summary>עוד פעולות</summary>
+              <summary>{t("עוד פעולות")}</summary>
               <div>
                 {extra.map((a) => (
                   <button
@@ -459,7 +469,7 @@ export function ResourceActions({
                       activate(a);
                     }}
                   >
-                    {labels[a]}
+                    {t(labels[a])}
                   </button>
                 ))}
               </div>
@@ -476,28 +486,27 @@ export function ResourceActions({
         <button
           className="sheet-close"
           onClick={closePanel}
-          aria-label="סגירת אפשרויות"
+          aria-label={t("סגירת אפשרויות")}
         >
           ×
         </button>
         {panel && (
           <>
             <h2 id={componentId + "-sheet"}>
-              {tool && panel === "calculate" ? tool.title : labels[panel]}
+              {tool && panel === "calculate" ? tool.title : t(labels[panel])}
             </h2>
             <p>{title}</p>
             {option(panel)}
             {panel === "ai" && (
               <p>
-                קבלו הסבר על הדוגמה שבפעילות. אם שירות הבינה המלאכותית אינו
-                זמין, יוצג רמז מהספרייה.
+                {t("קבלו הסבר על הדוגמה שבפעילות. אם שירות הבינה המלאכותית אינו זמין, יוצג רמז מהספרייה.")}
               </p>
             )}
             {panel === "report" && (
-              <p>אפשר להעביר לעיון המערכת דיווח על הפעילות הזו.</p>
+              <p>{t("אפשר להעביר לעיון המערכת דיווח על הפעילות הזו.")}</p>
             )}
             {panel === "share" && (
-              <p>אפשר לשתף קישור ציבורי בהודעה, באימייל או בהעתקה.</p>
+              <p>{t("אפשר לשתף קישור ציבורי בהודעה, באימייל או בהעתקה.")}</p>
             )}
             <button
               className="primary-action"
@@ -508,7 +517,7 @@ export function ResourceActions({
               }
               onClick={() => confirm(panel)}
             >
-              {panel === "download"
+              {t(panel === "download"
                 ? "המשך להורדה"
                 : panel === "share"
                   ? "הכנת קישור"
@@ -518,11 +527,11 @@ export function ResourceActions({
                       ? "שמירת הדירוג"
                       : tool && panel === "calculate"
                         ? "חישוב"
-                        : labels[panel]}
+                        : labels[panel])}
             </button>
             {panel === "share" && available.includes("send") && (
               <button onClick={() => setPanel("send")}>
-                שליחה ללומד עם קוד קבלה
+                {t("שליחה ללומד עם קוד קבלה")}
               </button>
             )}
           </>
@@ -532,7 +541,9 @@ export function ResourceActions({
         {confirmSend && (
           <div>
             <p>
-              לשלוח את {title} למקבל עם הקוד {confirmSend.value}?
+              {t("לשלוח את {title} למקבל עם הקוד {code}?")
+                .replace("{title}", title)
+                .replace("{code}", confirmSend.value ?? "")}
             </p>
             <button
               disabled={busy}
@@ -543,9 +554,9 @@ export function ResourceActions({
                 })
               }
             >
-              אישור שליחת המשאב
+              {t("אישור שליחת המשאב")}
             </button>
-            <button onClick={() => setConfirmSend(null)}>ביטול</button>
+            <button onClick={() => setConfirmSend(null)}>{t("ביטול")}</button>
           </div>
         )}
         {active !== "play" && error && !pending && <p role="alert">{error}</p>}
@@ -566,7 +577,7 @@ export function ResourceActions({
         )}
         {result.file && (
           <a href={result.file} target="_blank" rel="noopener">
-            {active === "print" ? "פתיחת הדף להדפסה" : "הורדה חוזרת של הקובץ"}
+            {active === "print" ? t("פתיחת הדף להדפסה") : t("הורדה חוזרת של הקובץ")}
           </a>
         )}
         {result.url && (
@@ -577,13 +588,13 @@ export function ResourceActions({
                   if (navigator.share)
                     await navigator.share({ title, url: result.url });
                   else await navigator.clipboard.writeText(result.url!);
-                  setResult({ ...result, text: "הקישור מוכן לשיתוף." });
+                  setResult({ ...result, text: t("הקישור מוכן לשיתוף.") });
                 } catch {
                   setResult({ ...result, text: result.url });
                 }
               }}
             >
-              שיתוף או העתקה
+              {t("שיתוף או העתקה")}
             </button>
             <a
               href={"https://wa.me/?text=" + encodeURIComponent(result.url)}
@@ -595,7 +606,7 @@ export function ResourceActions({
             {result.qr && (
               <img
                 src={result.qr}
-                alt="קוד QR לקישור הציבורי"
+                alt={t("קוד QR לקישור הציבורי")}
                 width="112"
                 height="112"
               />
@@ -608,10 +619,10 @@ export function ResourceActions({
                 encodeURIComponent(result.url)
               }
             >
-              שיתוף באימייל
+              {t("שיתוף באימייל")}
             </a>
             <input
-              aria-label="קישור ציבורי"
+              aria-label={t("קישור ציבורי")}
               readOnly
               value={result.url}
               onFocus={(e) => e.target.select()}
@@ -628,18 +639,17 @@ export function ResourceActions({
         <button
           className="learn-close"
           type="button"
-          aria-label="סגירה והמשך גלישה"
+          aria-label={t("סגירה והמשך גלישה")}
           onClick={dismiss}
         >
           ×
         </button>
         <img src="/icons/icon.svg" width="46" height="46" alt="KitaAlef" />
         <h2 id={componentId + "-auth"}>
-          {pending ? actionLabel(pending.action) : "כניסה"} · {title}
+          {pending ? actionLabel(pending.action) : t("כניסה")} · {title}
         </h2>
         <p>
-          חשבון למידה חינמי מאפשר להמשיך בדיוק מכאן. אפשר לסגור ולחזור לקריאה
-          בכל רגע.
+          {t("חשבון למידה חינמי מאפשר להמשיך בדיוק מכאן. אפשר לסגור ולחזור לקריאה בכל רגע.")}
         </p>
         <div className="learn-buttons">
           {(["register", "login"] as const).map((m) => (
@@ -652,7 +662,7 @@ export function ResourceActions({
                 setError("");
               }}
             >
-              {m === "register" ? "הרשמה חינם" : "כבר יש לי חשבון"}
+              {m === "register" ? t("הרשמה חינם") : t("כבר יש לי חשבון")}
             </button>
           ))}
         </div>
@@ -664,7 +674,7 @@ export function ResourceActions({
           }}
         >
           <label>
-            אימייל
+            {t("אימייל")}
             <input
               name="email"
               type="email"
@@ -675,7 +685,7 @@ export function ResourceActions({
             />
           </label>
           <label>
-            סיסמה · לפחות 8 תווים
+            {t("סיסמה · לפחות 8 תווים")}
             <input
               name="password"
               type="password"
@@ -690,11 +700,11 @@ export function ResourceActions({
           </label>
           {mode === "register" && (
             <label>
-              למי מיועדים החומרים? (רשות)
+              {t("למי מיועדים החומרים? (רשות)")}
               <select name="persona">
-                <option value="">בחירה בהמשך</option>
+                <option value="">{t("בחירה בהמשך")}</option>
                 {personas.map((p) => (
-                  <option key={p}>{p}</option>
+                  <option key={p} value={p}>{t(p)}</option>
                 ))}
               </select>
             </label>
@@ -707,21 +717,21 @@ export function ResourceActions({
                 required={mode === "register"}
                 onChange={(e) => setAdult(e.target.checked)}
               />
-              אני בגיר/ה ופותח/ת חשבון לעצמי או למשפחתי.
+              {t("אני בגיר/ה ופותח/ת חשבון לעצמי או למשפחתי.")}
             </label>
           )}
           <small>
-            פרטי הכניסה משמשים את כיתה אלף קום לניהול חשבון הלמידה.{" "}
+            {t("פרטי הכניסה משמשים את כיתה אלף קום לניהול חשבון הלמידה.")}{" "}
             <a href="/privacy" target="_blank" rel="noopener">
-              פרטיות
+              {t("פרטיות")}
             </a>{" "}
             ·{" "}
             <a href="/terms" target="_blank" rel="noopener">
-              תנאים
+              {t("תנאים")}
             </a>
           </small>
           <button disabled={busy} className="market-button">
-            {mode === "register" ? "הרשמה והמשך" : "כניסה והמשך"}
+            {mode === "register" ? t("הרשמה והמשך") : t("כניסה והמשך")}
           </button>
           {mode === "login" && (
             <button
@@ -733,7 +743,7 @@ export function ResourceActions({
                   ) as HTMLInputElement
                 )?.value;
                 if (!email) {
-                  setError("יש להזין אימייל לאיפוס הסיסמה.");
+                  setError(t("יש להזין אימייל לאיפוס הסיסמה."));
                   return;
                 }
                 try {
@@ -743,11 +753,11 @@ export function ResourceActions({
                   });
                   setError(r.text || r.error);
                 } catch {
-                  setError("נסו שוב מאוחר יותר.");
+                  setError(t("נסו שוב מאוחר יותר."));
                 }
               }}
             >
-              שכחתי סיסמה
+              {t("שכחתי סיסמה")}
             </button>
           )}
           {google && (
@@ -762,7 +772,7 @@ export function ResourceActions({
                 })
               }
             >
-              המשך עם Google
+              {t("המשך עם Google")}
             </button>
           )}
         </form>
