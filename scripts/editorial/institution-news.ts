@@ -10,14 +10,21 @@ import { ProviderPause, writeJson } from "./model";
 
 const day = 86400000;
 const digest = (s: string) => createHash("sha256").update(s).digest("hex");
+// International publishers admitted here are authoritative about their own
+// teaching materials; general news or opinion feeds stay out of this list.
+const teachingFeeds = new Set([
+  "press-blogs-loc-gov",
+  "press-open-ed-ac-uk",
+  "press-nasa-learning",
+  "press-natgeo-education",
+  "press-khanacademy-blog",
+]);
 const sources = registry.filter(
   (r) =>
-    r.locality === "IL" ||
-    r.key === "press-blogs-loc-gov" ||
-    r.key === "press-open-ed-ac-uk",
+    r.locality === "IL" || teachingFeeds.has(r.key),
 );
 const focus =
-  /סדנ[אהת]|סדנאות|תערוכ[הת]|משאב[י ]|ערכ[הת] הוראה|מרכז למידה|כנס הוראה|חומרי (?:הוראה|למידה)|פעילות למורים|למורים|לאנשי חינוך|השתלמו(?:ת|יות)|יום עיון|ערב עיון|מערך שיעור|אוסף (?:דיגיטלי|חדש)|workshops?|teaching module|teaching resources?|teaching with primary sources|open textbooks?|professional development|primary sources|lesson plans?|for (?:teaching|teachers|educators|the classroom)|classroom|open educational resources?|\bOER\b|open ebooks?|exhibit(?:ion)?s?\b/i;
+  /סדנ[אהת]|סדנאות|תערוכ[הת]|משאב[י ]|ערכ[הת] הוראה|מרכז למידה|כנס הוראה|חומרי (?:הוראה|למידה)|פעילות למורים|למורים|לאנשי חינוך|השתלמו(?:ת|יות)|יום עיון|ערב עיון|מערך שיעור|אוסף (?:דיגיטלי|חדש)|workshops?|teaching module|teaching resources?|teaching with primary sources|open textbooks?|professional development|primary sources|lesson plans?|for (?:teaching|teachers|educators|the classroom)|classroom|learning resources?|educator guides?|simulations?|coloring pages|student challenge|open educational resources?|\bOER\b|open ebooks?|exhibit(?:ion)?s?\b/i;
 const restricted =
   /מלחמ|טרור|בחירות|מפלג|פוליטי|אלימות|תקיפ|צבאי|חטופ|נפגע|שכול|מיני[תים]|רפוא|טראומ|אבחו|טיפול נפשי|דיכאון|חוק חדש|תקנות|תנאי קבלה|מועד בחינ|זכו בפרס|קטינ|שמות תלמיד|אובדנ|פצוע|קורב|הטרד|מדבק|תחלוא|ילד[הים]|תלמיד[הים]|נוער|hospital|clinical|politic|election|abuse|violence|deceased|patient|diagnos|mental health|student names|named children|warfare|weapon|under.age/i;
 const anonymous = /[\w.%+-]+@[\w.-]+\.[a-z]{2,}|\b0\d[- ]?\d{7,9}\b/i;
@@ -83,10 +90,14 @@ export function institutionEvidence(
     !publishedOn(raw, meta, issued)
   )
     return null;
-  const headline = plain(raw.match(/<h1\b[^>]*>([^]*?)<\/h1>/i)?.[1] ?? "");
+  // Some publishers put the site name in an earlier <h1>; the article headline
+  // must still appear verbatim as one of the page's own <h1> elements.
+  const headline =
+    Array.from(raw.matchAll(/<h1\b[^>]*>([^]*?)<\/h1>/gi), (m) => plain(m[1])).find(
+      (h) => h === plain(title),
+    ) ?? "";
   if (
     !headline ||
-    headline !== plain(title) ||
     !focus.test(headline) ||
     restricted.test(headline)
   )

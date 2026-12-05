@@ -111,6 +111,13 @@ it("accepts a publisher's printed issue day when no published_time meta exists",
   );
   expect(institutionEvidence(url, title, when, undated)).toBeNull();
 });
+it("finds the article headline after a site-name heading but never accepts a different headline", () => {
+  const branded = article.replace("<article>", "<header><h1>Publisher Blog</h1></header><article>");
+  expect(institutionEvidence(url, title, when, branded)).not.toBeNull();
+  expect(
+    institutionEvidence(url, title, when, branded.replace("<h1>" + title, "<h1>Another headline")),
+  ).toBeNull();
+});
 it("retries a missing article behind a successful HTML response and accepts explicit withdrawal", async () => {
   const responses = [
     new Response(""),

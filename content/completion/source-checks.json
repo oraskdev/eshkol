@@ -1362,5 +1362,38 @@
     "latestItemAt": "2026-11-26T13:14:51+00:00",
     "sampleTitleSha256": "3bc87d1e421ecf8c279416de843dd654c32da062dbff43609e33ce269c4ecab5",
     "locality": "international"
+  },
+  {
+    "label": "נאס״א · משאבי למידה",
+    "url": "https://www.nasa.gov/learning-resources/feed/",
+    "key": "press-nasa-learning",
+    "items": 10,
+    "checked": "2026-12-05T17:58:59.159858+00:00",
+    "recentItems": 3,
+    "latestItemAt": "2026-11-18T17:36:03+00:00",
+    "sampleTitleSha256": "6014701c1ab9cff6241c9aaecab2cf0579b32bd02211b75a6f62603467ac4594",
+    "locality": "international"
+  },
+  {
+    "label": "נשיונל ג׳יאוגרפיק · חינוך",
+    "url": "https://blog.education.nationalgeographic.org/feed/",
+    "key": "press-natgeo-education",
+    "items": 4,
+    "checked": "2026-12-05T17:58:59.159858+00:00",
+    "recentItems": 1,
+    "latestItemAt": "2026-11-18T18:42:54+00:00",
+    "sampleTitleSha256": "6a90fc9b57607eb4c6f982e83411b0d10f54aafc49e2afd38ed6a078ff143526",
+    "locality": "international"
+  },
+  {
+    "label": "האקדמיה של קהאן · בלוג",
+    "url": "https://blog.khanacademy.org/feed/",
+    "key": "press-khanacademy-blog",
+    "items": 10,
+    "checked": "2026-12-05T17:58:59.159858+00:00",
+    "recentItems": 4,
+    "latestItemAt": "2026-12-03T18:00:00+00:00",
+    "sampleTitleSha256": "d381a4b45c501aec919ef606fe8428771ea5edec7e6a76020707afc6396f2c2c",
+    "locality": "international"
   }
 ]
