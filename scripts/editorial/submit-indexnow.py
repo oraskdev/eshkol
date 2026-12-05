@@ -74,18 +74,43 @@ def batch():
 
 
 
+def everything():
+    """Every canonical URL listed in the sitemap index (IndexNow accepts up to 10,000 per request)."""
+    ns = {"s":"http://www.sitemaps.org/schemas/sitemap/0.9"}
+    index = ET.fromstring(get(SITE + "/sitemap.xml"))
+    urls = []
+    for loc in index.findall("s:sitemap/s:loc", ns):
+        xml = ET.fromstring(get(loc.text))
+        urls.extend(u.text for u in xml.findall("s:url/s:loc", ns) if u.text.startswith(SITE))
+    return list(dict.fromkeys(urls))[:10000]
+
+
+def tolerant(url):
+    """Drop a URL that fails the canonical/robots check instead of aborting the batch."""
+    try:
+        verify(url)
+        return url
+    except Exception:
+        return None
+
+
 if __name__ == "__main__":
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--submit", action="store_true")
+    parser.add_argument("--all", action="store_true", help="every sitemap URL, not the rotating batch of 100")
     args = parser.parse_args()
-    urls = batch()
+    urls = everything() if args.all else batch()
     if args.submit:
         key, = [p.stem for p in (ROOT / "public").glob("*.txt") if re.fullmatch("[a-f0-9]{32}",p.stem)]
         location = SITE + "/" + key + ".txt"
         if get(location, require_indexable=False).strip() != key:
             raise ValueError("Domain ownership file mismatch")
-        with ThreadPoolExecutor(max_workers=3) as pool:
-            list(pool.map(verify, urls))
+        if args.all:
+            with ThreadPoolExecutor(max_workers=6) as pool:
+                urls = [u for u in pool.map(tolerant, urls) if u]
+        else:
+            with ThreadPoolExecutor(max_workers=3) as pool:
+                list(pool.map(verify, urls))
         data = {"host":"kitaalef.com","key":key,"keyLocation":location,"urlList":urls}
         request = Request("https://www.bing.com/indexnow", data=json.dumps(data).encode(),
                           headers={"Content-Type":"application/json; charset=utf-8","User-Agent":"KitaAlef-Editorial/1.0"})
