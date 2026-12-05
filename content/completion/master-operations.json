@@ -1,7 +1,7 @@
 {
   "specification": "Master Completion, Growth Intelligence & Autonomous Operations, sections 1–26",
-  "verifiedAt": "2026-12-05T10:48:37.591Z",
-  "verifiedRelease": "b37a98f0afabc50919ab2bd90447e283cdd72047",
+  "verifiedAt": "2026-12-05T13:15:00Z",
+  "verifiedRelease": "0ccc227",
   "worksheetsAutomation": "Automation_e58f29f628588191a7618304ed85e1d5",
   "growthAutomation": "Automation_129a876ce01081918ed3114a92204970",
   "terms": "Coverage pairs without age-matched primary evidence are tracked separately. Public URLs, distinct worked prompts, explanation sections, computer capabilities and provider index membership are different measurements.",
@@ -558,6 +558,58 @@
       "deploy": "dep-dc9ukvss728c738c5kqg",
       "scope": "8 checked lessons: preschool corners and patterns, triangle angles and area, map scale, Eastern Arabic digits, Ohm's law, average speed",
       "verified": "All 8 /learn pages 200 on kitaalef.com and present in sitemaps/learning.xml; tests 317/317 locally"
+    },
+    {
+      "pr": "https://github.com/oraskdev/eshkol/pull/109",
+      "scope": "Editorial image infrastructure: EditorialImage table, per-ratio crops, og/JSON-LD/RSS media, card images",
+      "verified": "Images shown in lists, stories and RSS; robots allows /media/editorial/",
+      "merge": "e30db57"
+    },
+    {
+      "pr": "https://github.com/oraskdev/eshkol/pull/110",
+      "scope": "Serialize and cache crop renders",
+      "verified": "Stopped the 11:51 OOM caused by parallel renders"
+    },
+    {
+      "pr": "https://github.com/oraskdev/eshkol/pull/111",
+      "scope": "Image job as a regular runner track",
+      "verified": "Track started in production"
+    },
+    {
+      "pr": "https://github.com/oraskdev/eshkol/pull/112",
+      "scope": "Illustrations through the xAI API (owner-approved), $0.05 each, $40 lifetime / $15 daily caps, separate xai breaker",
+      "verified": "\"Editorial illustration stored\" in Render logs"
+    },
+    {
+      "pr": "https://github.com/oraskdev/eshkol/pull/113",
+      "scope": "Games playable without an account (client-side puzzle engine)",
+      "verified": "All 29 games winnable in tests; a game played to a win on the live site",
+      "merge": "42c3a8a"
+    },
+    {
+      "pr": "https://github.com/oraskdev/eshkol/pull/114",
+      "scope": "Runner env allowlist includes XAI_API_KEY and STORAGE_DIR",
+      "verified": "images-disabled cleared",
+      "merge": "b7b5863"
+    },
+    {
+      "pr": "https://github.com/oraskdev/eshkol/pull/115",
+      "scope": "All sharp work in a short-lived child process; MALLOC_ARENA_MAX=2",
+      "verified": "Illustrations still stored after 13:04 deploy; tests 354/354",
+      "merge": "da3f092"
+    },
+    {
+      "pr": "https://github.com/oraskdev/eshkol/pull/116",
+      "scope": "7 checked lessons: density, states of matter, conservation of mass, mass vs weight, percent up/down, law of demand, Pythagoras ladder",
+      "verified": "All 7 /learn pages 200 on kitaalef.com",
+      "merge": "0ccc227"
     }
-  ]
+  ],
+  "hostingPlan": {
+    "plan": "standard (2 GB)",
+    "from": "starter (512 MB)",
+    "changedAt": "2026-12-05T13:10:18Z",
+    "authorizedBy": "owner, in session",
+    "reason": "starter was OOM-killed 3 times on 2026-12-05 (memory 400-508 MB)"
+  }
 }
