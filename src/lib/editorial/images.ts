@@ -9,9 +9,11 @@ export const IMAGE_RATIOS = {
   card: [640, 360],
 } as const;
 export type ImageRatio = keyof typeof IMAGE_RATIOS;
+// Must match WATERMARK_REVISION in scripts/editorial/render-image.mjs; a bump re-crops with the logo.
+export const WATERMARK_REVISION = "w1";
 
 export function storyImage(slug: string, ratio: ImageRatio, version?: string | null) {
-  return "/media/editorial/" + encodeURIComponent(slug) + "/" + ratio + ".webp?v=" + (version || "cover");
+  return "/media/editorial/" + encodeURIComponent(slug) + "/" + ratio + ".webp?v=" + (version ? version + "-" + WATERMARK_REVISION : "cover");
 }
 
 export async function imageVersions(slugs: string[]) {

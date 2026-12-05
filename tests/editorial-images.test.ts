@@ -140,10 +140,24 @@ it("serves a unique cover until the illustration exists, then crops the illustra
 
   await imageCycle(db, vi.fn(async () => reply()) as unknown as typeof fetch);
   const { version } = await db.editorialImage.findUniqueOrThrow({ where: { slug: slugs[0] } });
-  const square = await get(slugs[0], "square.webp", version);
-  const meta = await sharp(Buffer.from(await square.arrayBuffer())).metadata();
+  const { WATERMARK_REVISION } = await import("../src/lib/editorial/images");
+  const square = await get(slugs[0], "square.webp", version + "-" + WATERMARK_REVISION);
+  const squareBytes = Buffer.from(await square.arrayBuffer());
+  const meta = await sharp(squareBytes).metadata();
   expect([meta.width, meta.height]).toEqual([1200, 1200]);
   expect(square.headers.get("cache-control")).toContain("immutable");
+  // The logo pill sits in the bottom-left corner: its padding is near-white.
+  const { data } = await sharp(squareBytes).extract({ left: 150, top: 1094, width: 4, height: 4 }).raw().toBuffer({ resolveWithObject: true });
+  expect(Math.min(...data)).toBeGreaterThan(200);
+  // A pre-watermark version string no longer earns the immutable cache.
+  expect((await get(slugs[0], "square.webp", version)).headers.get("cache-control")).not.toContain("immutable");
+});
+
+it("keeps the watermark revision in step between the renderer and the served URLs", async () => {
+  const { WATERMARK_REVISION, storyImage } = await import("../src/lib/editorial/images");
+  const renderer = await import("../scripts/editorial/render-image.mjs").catch(() => null);
+  expect(renderer?.WATERMARK_REVISION).toBe(WATERMARK_REVISION);
+  expect(storyImage("a-story", "wide", "abcdef123456")).toContain("v=abcdef123456-" + WATERMARK_REVISION);
 });
 
 it("keeps the child renderer's crop sizes in step with the served ratios", async () => {
