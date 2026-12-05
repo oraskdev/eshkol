@@ -19,7 +19,9 @@ export const RATIOS = {
   square: [1200, 1200],
   card: [640, 360],
 };
-export const COVER_REVISION = "c1";
+export const COVER_REVISION = "c2";
+// Bump with WATERMARK_REVISION in src/lib/editorial/images.ts so cached crops are replaced.
+export const WATERMARK_REVISION = "w1";
 const CATEGORIES = new Set([
   "elementary", "enrichment", "exams", "holidays", "kindergarten",
   "parents", "secondary", "students", "teachers", "technology",
@@ -37,9 +39,23 @@ async function put(key, data) {
   await mkdir(path.dirname(full), { recursive: true });
   await writeFile(full, data);
 }
+// The KitaAlef lockup on a soft white pill in the bottom-left corner of every served crop.
+async function watermark(image, w, h) {
+  const lw = Math.round(w * (w < 900 ? 0.24 : 0.18));
+  const logo = await sharp(path.join(process.cwd(), "public/icons/lockup.webp")).resize({ width: lw }).png().toBuffer();
+  const lh = (await sharp(logo).metadata()).height;
+  const pad = Math.round(lh * 0.28), margin = Math.round(w * 0.025);
+  const bw = lw + 2 * pad, bh = lh + 2 * pad;
+  const pill = Buffer.from(`<svg xmlns="http://www.w3.org/2000/svg" width="${bw}" height="${bh}"><rect width="${bw}" height="${bh}" rx="${bh / 2}" fill="#fff" fill-opacity="0.85"/></svg>`);
+  return sharp(image).composite([
+    { input: pill, left: margin, top: h - margin - bh },
+    { input: logo, left: margin + pad, top: h - margin - bh + pad },
+  ]);
+}
 async function crops(master, slug, tag) {
   for (const [ratio, [w, h]] of Object.entries(RATIOS)) {
-    const crop = await sharp(master).resize(w, h, { fit: "cover", position: sharp.strategy.attention }).webp({ quality: 80 }).toBuffer();
+    const fitted = await sharp(master).resize(w, h, { fit: "cover", position: sharp.strategy.attention }).toBuffer();
+    const crop = await (await watermark(fitted, w, h)).webp({ quality: 80 }).toBuffer();
     await put("editorial-crops/" + slug + "/" + ratio + "-" + tag + ".webp", crop);
   }
 }
@@ -53,7 +69,8 @@ async function cover(slug, category) {
   const dx = hash[3] % 120, dy = hash[4] % 60;
   const art = await sharp(base).extract({ left: dx, top: dy, width: 1280, height: 675 }).toBuffer();
   for (const [ratio, [w, h]] of Object.entries(RATIOS)) {
-    const out = await sharp(art).resize(w, h, { fit: "cover", position: "centre" }).webp({ quality: 80 }).toBuffer();
+    const fitted = await sharp(art).resize(w, h, { fit: "cover", position: "centre" }).toBuffer();
+    const out = await (await watermark(fitted, w, h)).webp({ quality: 80 }).toBuffer();
     await put("editorial-crops/" + slug + "/" + ratio + "-" + COVER_REVISION + ".webp", out);
   }
 }
@@ -65,10 +82,10 @@ try {
     const version = createHash("sha256").update(master).digest("hex").slice(0, 12);
     const key = "editorial-images/" + b + "/" + c + "-" + version + ".webp";
     await put(key, master);
-    await crops(master, c, version);
+    await crops(master, c, version + "-" + WATERMARK_REVISION);
     process.stdout.write(JSON.stringify({ path: key, version }));
   } else if (mode === "crops" && a && SLUG.test(b ?? "") && /^[a-f0-9]{12}$/.test(c ?? "")) {
-    await crops(await readFile(resolveKey(a)), b, c);
+    await crops(await readFile(resolveKey(a)), b, c + "-" + WATERMARK_REVISION);
     process.stdout.write("{}");
   } else if (mode === "cover" && SLUG.test(a ?? "") && /^[a-z]{1,30}$/.test(b ?? "")) {
     await cover(a, b);

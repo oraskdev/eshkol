@@ -102,7 +102,7 @@ export default async function Home({
           </div>
           <picture className="paper-art">
             <source media="(max-width: 700px)" srcSet="/learning-pop-up-small.webp" />
-            <img src="/learning-pop-up-wide.webp" width="1120" height="691" alt="" fetchPriority="high" />
+            <img src="/learning-pop-up-wide.webp" width="1120" height="693" alt="" fetchPriority="high" />
           </picture>
           <div className="paper-actions">
             <p>מהגן ועד האקדמיה, מוצאים כאן מה ללמוד, איך לתרגל ובמה לשחק.</p>

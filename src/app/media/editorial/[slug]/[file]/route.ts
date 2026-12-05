@@ -2,10 +2,10 @@ import { spawn } from "node:child_process";
 import path from "node:path";
 import { prisma } from "@/lib/db";
 import { storage } from "@/lib/storage";
-import { IMAGE_RATIOS, type ImageRatio } from "@/lib/editorial/images";
+import { IMAGE_RATIOS, WATERMARK_REVISION, type ImageRatio } from "@/lib/editorial/images";
 
 // Must match COVER_REVISION in scripts/editorial/render-image.mjs.
-const COVER_REVISION = "c1";
+const COVER_REVISION = "c2";
 // Image work never runs inside the web process: a short-lived child renders all crops of one
 // story and exits, returning its memory. Misses are queued one at a time.
 let queue: Promise<unknown> = Promise.resolve();
@@ -37,7 +37,7 @@ export async function GET(req: Request, { params }: { params: Promise<{ slug: st
   });
   if (!pub) return new Response(null, { status: 404 });
   const image = await prisma.editorialImage.findUnique({ where: { slug }, select: { path: true, version: true } });
-  const key = "editorial-crops/" + slug + "/" + ratio + "-" + (image ? image.version : COVER_REVISION) + ".webp";
+  const key = "editorial-crops/" + slug + "/" + ratio + "-" + (image ? image.version + "-" + WATERMARK_REVISION : COVER_REVISION) + ".webp";
   let body = await storage.get(key);
   if (!body) {
     await render(image ? ["crops", image.path, slug, image.version] : ["cover", slug, pub.category]).catch(() => undefined);
@@ -46,7 +46,7 @@ export async function GET(req: Request, { params }: { params: Promise<{ slug: st
   if (!body) return new Response(null, { status: 503, headers: { "Retry-After": "30" } });
   const requested = new URL(req.url).searchParams.get("v");
   // A versioned URL never changes content; the cover URL is replaced once the illustration exists.
-  const cache = image && requested === image.version
+  const cache = image && requested === image.version + "-" + WATERMARK_REVISION
     ? "public, max-age=31536000, immutable"
     : "public, max-age=3600, stale-while-revalidate=86400";
   return new Response(new Uint8Array(body), {
