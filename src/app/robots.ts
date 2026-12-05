@@ -13,6 +13,7 @@ export default function robots(): MetadataRoute.Robots {
     "/rss/",
     "/sitemaps/",
     "/editorial/",
+    "/media/editorial/",
     "/_next/static/",
     "/icons/",
     "/icon.svg",

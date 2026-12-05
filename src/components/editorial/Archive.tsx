@@ -1,6 +1,7 @@
 import Link from "next/link";
 import { SiteFrame } from "@/components/marketing/SiteFrame";
 import { prisma } from "@/lib/db";
+import { imageVersions, storyImage } from "@/lib/editorial/images";
 import { categories, type Category } from "@/lib/editorial/categories";
 import {
   channelName,
@@ -42,11 +43,20 @@ export async function Archive({
     },
   });
   const overview = channel === "magazine" && !category && !q;
+  const versions = await imageVersions(rows.map((r) => r.slug));
   function cards(group: typeof rows) {
     return (
       <div className="resource-grid">
         {group.map((r) => (
-          <Link key={r.slug} href={"/" + channel + "/" + r.slug}>
+          <Link key={r.slug} href={"/" + channel + "/" + r.slug} className="story-card">
+            <img
+              src={storyImage(r.slug, "card", versions.get(r.slug))}
+              width="640"
+              height="360"
+              alt=""
+              loading="lazy"
+              decoding="async"
+            />
             <small>
               {categoryName(r.category)} · {publicDate(r.publishedAt!)}
             </small>

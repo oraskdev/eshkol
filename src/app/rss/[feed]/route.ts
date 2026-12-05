@@ -1,6 +1,7 @@
 import { prisma } from "@/lib/db";
 import { respondXML, xml } from "@/lib/editorial/feeds";
 import { SITE } from "@/lib/public-site";
+import { imageVersions, storyImage } from "@/lib/editorial/images";
 export async function GET(
   _: Request,
   { params }: { params: Promise<{ feed: string }> },
@@ -13,9 +14,10 @@ export async function GET(
       where: { channel, status: "PUBLISHED", publishedAt: { lte: new Date() } },
       orderBy: { publishedAt: "desc" },
       take: 30,
-    });
+    }),
+    versions = await imageVersions(rows.map((r) => r.slug));
   return respondXML(
-    '<rss version="2.0"><channel><title>KitaAlef · ' +
+    '<rss version="2.0" xmlns:media="http://search.yahoo.com/mrss/"><channel><title>KitaAlef · ' +
       (channel === "news" ? "חדשות" : "מגזין") +
       "</title><link>" +
       SITE +
@@ -36,7 +38,10 @@ export async function GET(
             xml(r.intro) +
             "</description><pubDate>" +
             r.publishedAt!.toUTCString() +
-            "</pubDate></item>"
+            "</pubDate>" +
+            '<media:content medium="image" type="image/webp" width="1200" height="675" url="' +
+            xml(SITE + storyImage(r.slug, "wide", versions.get(r.slug))) +
+            '"/></item>'
           );
         })
         .join("") +

@@ -6,6 +6,7 @@ import { ProviderPause } from "./model";
 import { recheckOlderArithmetic } from "./numeric-backfill";
 import { repairEarlierPaper } from "./repair-print";
 import { printCycle } from "./print-author";
+import { imageCycle } from "./images";
 const db = new PrismaClient();
 // Independent leases share one transactional spend reservation and one publication lock.
 async function track(
@@ -76,6 +77,8 @@ Promise.all([
       (await printCycle(db)),
   ),
   auxiliary(85000, "workshop-application", (db) => printCycle(db, "workshop")),
+  // One illustration at a time, news first; sharp re-encoding needs the same headroom as a PDF.
+  auxiliary(30000, "editorial-images", imageCycle),
   track("worksheet-filter-coverage", (db) => printCycle(db, "coverage")),
   track("catalogue-printables", printCycle),
   track(

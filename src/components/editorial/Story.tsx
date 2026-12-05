@@ -16,18 +16,20 @@ import {
 import { publicMetadata, SITE, OPERATOR } from "@/lib/public-site";
 import { findResource } from "@/lib/learning/catalog";
 import { prisma } from "@/lib/db";
+import { storyImages } from "@/lib/editorial/images";
 export async function storyMeta(channel: Channel, slug: string) {
   const row = await getPublication(channel, slug);
   if (!row) notFound();
+  const images = await storyImages(slug);
   return publicMetadata(
     "/" + channel + "/" + slug,
     row.title + " | KitaAlef",
     row.intro,
     {
-      url: SITE + "/editorial/" + row.category + ".webp",
+      url: SITE + images.wide,
       width: 1200,
-      height: 630,
-      alt: categoryName(row.category) + " · איור",
+      height: 675,
+      alt: "איור לכתבה: " + row.title,
     },
   );
 }
@@ -44,7 +46,7 @@ export async function Story({
     key = channel + "-" + slug,
     source = evidenceOf(row.evidence);
   const canonical = SITE + path,
-    cover = "/editorial/" + row.category + ".webp";
+    images = await storyImages(slug);
   const [rating, related] = await Promise.all([
     prisma.learningItem.aggregate({
       where: { slug: key, rating: { not: null } },
@@ -75,7 +77,7 @@ export async function Story({
       "@type": channel === "news" ? "NewsArticle" : "BlogPosting",
       headline: row.title,
       description: row.intro,
-      image: SITE + cover,
+      image: images.schema,
       datePublished: row.publishedAt!.toISOString(),
       dateModified: row.updatedAt.toISOString(),
       author: {
@@ -141,13 +143,15 @@ export async function Story({
           {+row.updatedAt - +row.publishedAt! > 86400000 &&
             " · עודכן " + publicDate(row.updatedAt)}
         </p>
-        <img
-          src={cover}
-          width="1200"
-          height="630"
-          alt={"איור למדור " + categoryName(row.category)}
-          style={{ width: "min(100%,42rem)", borderRadius: "1rem" }}
-        />
+        <figure className="story-hero">
+          <img
+            src={images.wide}
+            width="1200"
+            height="675"
+            alt={"איור לכתבה: " + row.title}
+            fetchPriority="high"
+          />
+        </figure>
         <PrintPreview item={key} title={row.title} />
         {sectionsOf(row.sections).length > 3 && (
           <details>
