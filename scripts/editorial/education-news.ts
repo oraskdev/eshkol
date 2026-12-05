@@ -302,6 +302,12 @@ export async function checkNotice(url: string) {
     ? digest(version + JSON.stringify(agenda))
     : null;
 }
+/** True when the notice's event day (Israel time) is already over. Such notices are never published. */
+export function noticeEventPassed(eventDate: string | null | undefined, now: Date) {
+  if (!eventDate || !/^\d{4}-\d{2}-\d{2}$/.test(eventDate)) return false;
+  const today = new Intl.DateTimeFormat("en-CA", { timeZone: "Asia/Jerusalem" }).format(now);
+  return eventDate < today;
+}
 export async function publishEducationNotices(
   db: PrismaClient,
   now = new Date(),
@@ -311,6 +317,8 @@ export async function publishEducationNotices(
     try {
       const issued = new Date(n.announcedAt);
       if (+issued > +now || +now - +issued > 7 * day) continue;
+      // An event that already took place is not news any more; don't keep rechecking its source.
+      if (noticeEventPassed(n.eventDate, now)) continue;
       if (
         await db.publication.findUnique({
           where: { slug: n.slug },

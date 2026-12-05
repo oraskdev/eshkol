@@ -183,6 +183,14 @@ export async function writeJson(
   }) => db.editorialCharge.update({ where: { id: receipt.id }, data });
   let res: Response;
   await acquireProvider();
+  // Another track may have opened the breaker while this one waited for a slot.
+  const [circuit] = await db.$queryRaw<{ state: string; category: string | null; retryAt: Date | null }[]>`
+    SELECT state, category, "retryAt" FROM "ProviderCircuit" WHERE provider = ${PROVIDER}`;
+  if (circuit?.state === "open" && circuit.retryAt && +circuit.retryAt > Date.now() && !useDefaultModel) {
+    releaseProvider();
+    await update({ result: "SKIPPED_CIRCUIT", billedMicros: 0 });
+    throw new ProviderPause(Math.max(60_000, +circuit.retryAt - Date.now()), "circuit-" + (circuit.category ?? "open"));
+  }
   try {
     res = await fetch("https://api.openai.com/v1/chat/completions", {
       method: "POST",

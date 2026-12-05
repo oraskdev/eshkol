@@ -1,10 +1,12 @@
-import { afterAll, afterEach, expect, it, vi } from "vitest";
+import { afterAll, afterEach, beforeEach, expect, it, vi } from "vitest";
 import { PrismaClient } from "@prisma/client";
 import { writeJson, campaignCapMicros } from "../scripts/editorial/model";
 import { approveShape } from "../scripts/editorial/guide-author";
 import { readEditions } from "../scripts/editorial/editions";
 const db = new PrismaClient();
 afterAll(() => db.$disconnect());
+// Other test files may leave an open breaker behind; start every test with a closed one.
+beforeEach(() => db.providerCircuit.deleteMany());
 afterEach(async () => {
   vi.unstubAllGlobals();
   vi.unstubAllEnvs();
