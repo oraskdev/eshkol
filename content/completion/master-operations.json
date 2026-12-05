@@ -1,7 +1,7 @@
 {
   "specification": "Master Completion, Growth Intelligence & Autonomous Operations, sections 1–26",
-  "verifiedAt": "2026-12-05T01:20:29.835573+00:00",
-  "verifiedRelease": "2a99f31a2717427c68751a582ae52e2af92d19e3",
+  "verifiedAt": "2026-12-05T02:25:40.884104+00:00",
+  "verifiedRelease": "102a6abdb64fb66e439c3f5130e0c11eb8818c5d",
   "worksheetsAutomation": "Automation_e58f29f628588191a7618304ed85e1d5",
   "growthAutomation": "Automation_129a876ce01081918ed3114a92204970",
   "terms": "Coverage pairs without age-matched primary evidence are tracked separately. Public URLs, distinct worked prompts, explanation sections, computer capabilities and provider index membership are different measurements.",
@@ -12,12 +12,12 @@
       "target": "Both active branches, PR 84 and subsequent approved PRs",
       "verifiedProductionCount": null,
       "remaining": "Future independent authoring may create new pending changes",
-      "qualityVerification": "PR 84 is an ancestor of production. PRs 91–94 integrated the statistics release and the calculator registration follow-up.",
+      "qualityVerification": "PRs 97 and 98 delivered the lessons and the preview report. The follow-up taxonomy release retains their public URLs.",
       "dependencies": "GitHub and Render deployment receipts",
       "status": "verified_release",
-      "productionEvidence": "docs/evidence/KitaAlef-statistics-and-navigation.zip",
+      "productionEvidence": "docs/evidence/KitaAlef-measurement-previews.zip",
       "nextAction": "Review ancestry, preserve publisher changes and merge tested work.",
-      "lastCheckedAt": "2026-12-05T01:20:29.835573+00:00"
+      "lastCheckedAt": "2026-12-05T02:25:40.884104+00:00"
     },
     {
       "section": "2",
@@ -38,12 +38,12 @@
       "target": "20 useful actionable sections on desktop, tablet and mobile",
       "verifiedProductionCount": null,
       "remaining": "Open until item-level acceptance",
-      "qualityVerification": "National navigation report and aggregate CSV tested with guest, classroom administrator and national administrator. Authenticated screenshots use an isolated fixture.",
+      "qualityVerification": "National preview event drilldown with section, metric and UTC date controls. Isolated three-role checks and live sign-in boundary confirmed.",
       "dependencies": "Authenticated super-admin review",
       "status": "in_progress",
-      "productionEvidence": "docs/evidence/KitaAlef-statistics-and-navigation.zip",
+      "productionEvidence": "docs/evidence/KitaAlef-measurement-previews.zip",
       "nextAction": "Verify every section, date selector, drilldown, export, theme and access role.",
-      "lastCheckedAt": "2026-12-05T01:20:29.835573+00:00"
+      "lastCheckedAt": "2026-12-05T02:25:40.884104+00:00"
     },
     {
       "section": "4",
@@ -54,9 +54,9 @@
       "qualityVerification": "Published origin and destination, date filters, opt-in transitions, omitted small groups and private path exclusions verified.",
       "dependencies": "First-party consented events",
       "status": "in_progress",
-      "productionEvidence": "docs/evidence/KitaAlef-statistics-and-navigation.zip",
+      "productionEvidence": "docs/evidence/KitaAlef-measurement-previews.zip",
       "nextAction": "Drill down into aggregate acquisition and registration signals and validate attribution from real consented data.",
-      "lastCheckedAt": "2026-12-05T01:20:29.835573+00:00"
+      "lastCheckedAt": "2026-12-05T02:25:40.884104+00:00"
     },
     {
       "section": "5",
@@ -119,9 +119,9 @@
       "qualityVerification": "See linked release receipts and documented gaps",
       "dependencies": "Curriculum, sources and editorial proof",
       "status": "in_progress",
-      "productionEvidence": "docs/evidence/KitaAlef-statistics-and-navigation.zip",
-      "nextAction": "Publish, independently review and verify real learning resources.",
-      "lastCheckedAt": "2026-12-05T01:20:29.835573+00:00"
+      "productionEvidence": "docs/evidence/KitaAlef-measurement-previews.zip",
+      "nextAction": "Review existing volume-by-displacement lesson coverage and worked answers against the measurement reference. Expand the existing canonical where it already serves that intent. Independently solve any new practice problems before publication.",
+      "lastCheckedAt": "2026-12-05T02:25:40.884104+00:00"
     },
     {
       "section": "10",
@@ -132,9 +132,9 @@
       "qualityVerification": "See linked release receipts and documented gaps",
       "dependencies": "age-matched-source-v1 production API",
       "status": "in_progress",
-      "productionEvidence": "docs/evidence/KitaAlef-statistics-and-navigation.zip",
+      "productionEvidence": "docs/evidence/KitaAlef-measurement-previews.zip",
       "nextAction": "Continue exact age/subject batches through hourly worksheet track.",
-      "lastCheckedAt": "2026-12-05T01:20:29.835573+00:00"
+      "lastCheckedAt": "2026-12-05T02:25:40.884104+00:00"
     },
     {
       "section": "11",
@@ -142,12 +142,12 @@
       "target": "Every printable receives a usable preview, tasks and verified solutions",
       "verifiedProductionCount": null,
       "remaining": "Open until item-level acceptance",
-      "qualityVerification": "See linked release receipts and documented gaps",
+      "qualityVerification": "Three published lessons have working first-page previews, enlarged display, verified QR downloads and contextual action gates. Private reporting ranks observed preview errors and enlargement events separately.",
       "dependencies": "Protected QA sessions and print receipts",
       "status": "in_progress",
-      "productionEvidence": "https://kitaalef.com/api/editorial/progress",
-      "nextAction": "Continue historical and new resource-level checks on live files.",
-      "lastCheckedAt": "2026-12-05T00:10:53.967886+00:00"
+      "productionEvidence": "docs/evidence/KitaAlef-measurement-previews.zip",
+      "nextAction": "Identify and repair specific preview failures as consenting reports become available.",
+      "lastCheckedAt": "2026-12-05T02:25:40.884104+00:00"
     },
     {
       "section": "12",
@@ -158,9 +158,9 @@
       "qualityVerification": "See linked release receipts and documented gaps",
       "dependencies": "Per-file PDF and decoded QR evidence",
       "status": "in_progress",
-      "productionEvidence": "https://kitaalef.com/api/editorial/progress",
+      "productionEvidence": "docs/evidence/KitaAlef-measurement-previews.zip",
       "nextAction": "Extend live print evidence to remaining export types and old worksheets.",
-      "lastCheckedAt": "2026-12-05T00:10:53.967886+00:00"
+      "lastCheckedAt": "2026-12-05T02:25:40.884104+00:00"
     },
     {
       "section": "13",
@@ -232,13 +232,13 @@
       "requirement": "Automatic sitemaps",
       "target": 14,
       "verifiedProductionCount": 14,
-      "remaining": "Provider read and index evidence requires authorized provider replies.",
-      "qualityVerification": "Root and all child maps validated against XML schemas. Deduplicated canonicals crawled.",
+      "remaining": "Provider read and index evidence and reliable lastmod timestamps for versioned static resources remain open.",
+      "qualityVerification": "XML schemas, canonical response and homepage reachability checked again on the current release. Article maps have stored publication modification dates.",
       "dependencies": "Root index and both provider properties",
       "status": "in_progress",
-      "productionEvidence": "docs/evidence/KitaAlef-statistics-and-navigation.zip",
-      "nextAction": "Repeat schema/canonical checks and expose available engine receipts.",
-      "lastCheckedAt": "2026-12-05T01:20:29.835573+00:00"
+      "productionEvidence": "docs/evidence/KitaAlef-measurement-previews.zip",
+      "nextAction": "Attach verified modification metadata to changed static lessons and confirm provider read evidence when authorized.",
+      "lastCheckedAt": "2026-12-05T02:25:40.884104+00:00"
     },
     {
       "section": "19",
@@ -275,9 +275,9 @@
       "qualityVerification": "Both existing hourly schedules returned active. Render background execution receipts have their own timestamps.",
       "dependencies": "Render worker heartbeat and scheduled run receipts",
       "status": "in_progress",
-      "productionEvidence": "docs/evidence/KitaAlef-statistics-and-navigation.zip",
+      "productionEvidence": "docs/evidence/KitaAlef-measurement-previews.zip",
       "nextAction": "Monitor the existing Render and hourly queues; prevent conflicting writes.",
-      "lastCheckedAt": "2026-12-05T01:20:29.835573+00:00"
+      "lastCheckedAt": "2026-12-05T02:25:40.884104+00:00"
     },
     {
       "section": "22",
@@ -314,9 +314,9 @@
       "qualityVerification": "See linked release receipts and documented gaps",
       "dependencies": "Authorised accounts and regression tests",
       "status": "in_progress",
-      "productionEvidence": "docs/evidence/KitaAlef-statistics-and-navigation.zip",
+      "productionEvidence": "docs/evidence/KitaAlef-measurement-previews.zip",
       "nextAction": "Verify all routes and exports under guest, classroom admin and super-admin roles.",
-      "lastCheckedAt": "2026-12-05T01:20:29.835573+00:00"
+      "lastCheckedAt": "2026-12-05T02:25:40.884104+00:00"
     },
     {
       "section": "25",
@@ -327,9 +327,9 @@
       "qualityVerification": "See linked release receipts and documented gaps",
       "dependencies": "Current release and authorized production session",
       "status": "in_progress",
-      "productionEvidence": "docs/evidence/KitaAlef-statistics-and-navigation.zip",
+      "productionEvidence": "docs/evidence/KitaAlef-measurement-previews.zip",
       "nextAction": "Attach production receipts and identify credentials or environments still needed.",
-      "lastCheckedAt": "2026-12-05T01:20:29.835573+00:00"
+      "lastCheckedAt": "2026-12-05T02:25:40.884104+00:00"
     },
     {
       "section": "26",
@@ -340,9 +340,9 @@
       "qualityVerification": "See linked release receipts and documented gaps",
       "dependencies": "Verified schedules and durable repository state",
       "status": "in_progress",
-      "productionEvidence": "docs/evidence/KitaAlef-statistics-and-navigation.zip",
+      "productionEvidence": "docs/evidence/KitaAlef-measurement-previews.zip",
       "nextAction": "Continue live product work until remaining targets and quality criteria pass.",
-      "lastCheckedAt": "2026-12-05T01:20:29.835573+00:00"
+      "lastCheckedAt": "2026-12-05T02:25:40.884104+00:00"
     }
   ],
   "content": {
@@ -358,8 +358,8 @@
     },
     "lessons": {
       "target": 2000,
-      "verifiedProductionCount": 531,
-      "remaining": 1469,
+      "verifiedProductionCount": 534,
+      "remaining": 1466,
       "qualityVerification": "Resource-level acceptance receipts and live catalogue; further review tracked separately",
       "dependencies": "Verified educational resources",
       "status": "in_progress",
@@ -428,8 +428,8 @@
     },
     "publicPagesExcludingNews": {
       "target": 9600,
-      "verifiedProductionCount": 2536,
-      "remaining": 7064,
+      "verifiedProductionCount": 2539,
+      "remaining": 7061,
       "qualityVerification": "Resource-level acceptance receipts and live catalogue; further review tracked separately",
       "dependencies": "Verified educational resources",
       "status": "in_progress",
@@ -468,9 +468,9 @@
     },
     "detailedExplanations": {
       "target": 1000,
-      "verifiedProductionCount": 10,
-      "remaining": 990,
-      "qualityVerification": "Ten substantial embedded explanations verified across two releases. Four statistics lessons include an original problem, three worked steps and an independently checkable follow-up.",
+      "verifiedProductionCount": 13,
+      "remaining": 987,
+      "qualityVerification": "Thirteen worked explanations embedded in public lessons verified over three releases, including three original measurement problems with checked extensions.",
       "dependencies": "Verified educational resources",
       "status": "in_progress",
       "productionEvidence": "https://kitaalef.com/api/editorial/progress",
@@ -487,20 +487,20 @@
       "nextAction": "Verify current production and complete remaining educational scope"
     }
   },
-  "deployment": "dep-dc9m96k9v7es73eusfc0",
+  "deployment": "dep-dc9n7mq9lscs739phkh0",
   "automationReceipts": [
     {
       "id": "Automation_e58f29f628588191a7618304ed85e1d5",
       "title": "Complete KitaAlef worksheet coverage",
       "status": "active",
-      "next": "2026-12-05T03:10:00+02:00",
+      "next": "2026-12-05T04:10:00+02:00",
       "recurrence": "RRULE:FREQ=HOURLY;BYMINUTE=10;BYSECOND=0"
     },
     {
       "id": "Automation_129a876ce01081918ed3114a92204970",
       "title": "Complete KitaAlef growth and platform requirements",
       "status": "active",
-      "next": "2026-12-05T03:45:00+02:00",
+      "next": "2026-12-05T04:45:00+02:00",
       "recurrence": "RRULE:FREQ=HOURLY;BYMINUTE=45;BYSECOND=0"
     }
   ]
