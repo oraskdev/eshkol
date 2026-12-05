@@ -1,3 +1,4 @@
+import { navigationSection, publicNavigation } from "@/lib/growth/navigation";
 import { growthPeriod } from "@/lib/growth/period";
 import { requireZone } from "@/lib/auth/session";
 import { prisma } from "@/lib/db";
@@ -15,6 +16,11 @@ export async function GET(request: Request) {
   const period=growthPeriod(Object.fromEntries(q));
   const {days,since,until}=period;
   if(period.invalid)return new Response("Invalid date range",{status:400,headers:{"Cache-Control":"private, no-store"}});
+  if (q.get("report") === "navigation") {
+    const pairs = await publicNavigation(period, navigationSection(q.get("origin") ?? ""), navigationSection(q.get("destination") ?? ""));
+    return csv([["origin","destination","observed_transitions","first_utc_day","last_utc_day"],
+      ...pairs.map(p => [p.from,p.to,p.count,period.first,period.last])], "navigation-"+period.first+"-"+period.last);
+  }
   const [traffic, newAccounts, actions]=await Promise.all([
     visitorStats(days,period),
     prisma.learningAccount.count({where:{createdAt:{gte:since,lt:until}}}),
@@ -30,6 +36,10 @@ export async function GET(request: Request) {
     ...traffic.referrers.map(r=>["referrer",r.name,r.count,"",days]),
     ...actions.map(a=>["action events",a.kind,a._count._all,"",days]),
   ];
+  return csv(rows,days+"d");
+}
+
+function csv(rows:(string|number)[][], filename:string) {
   const body="\uFEFF"+rows.map(r=>r.map(field).join(",")).join("\r\n");
-  return new Response(body,{headers:{"Content-Type":"text/csv; charset=utf-8","Content-Disposition":'attachment; filename="kitaalef-growth-'+days+'d.csv"',"Cache-Control":"private, no-store","X-Content-Type-Options":"nosniff","X-Robots-Tag":"noindex"}});
+  return new Response(body,{headers:{"Content-Type":"text/csv; charset=utf-8","Content-Disposition":'attachment; filename="kitaalef-growth-'+filename+'.csv"',"Cache-Control":"private, no-store","X-Content-Type-Options":"nosniff","X-Robots-Tag":"noindex"}});
 }

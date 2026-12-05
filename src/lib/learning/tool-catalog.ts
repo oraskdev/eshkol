@@ -1,4 +1,5 @@
 import { scienceTools } from "./science-tools";
+import { statisticsTools } from "./statistics-tools";
 type Field = [label: string, example: string];
 export type Tool = {
   slug: string;
@@ -7,6 +8,7 @@ export type Tool = {
   description: string;
   rule: string;
   fields: Field[];
+  lesson?: [slug: string, label: string];
   calculate: (v: number[]) => string;
 };
 const format = (n: number) =>
@@ -36,6 +38,7 @@ function tool(
 }
 export const instruments = [
   ...scienceTools,
+  ...statisticsTools,
   tool(
     "credits-mean",
     "ממוצע לפי נקודות זכות",

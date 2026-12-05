@@ -54,6 +54,7 @@ export default async function Page({ params }: Props) {
           title={t.title}
           available={["calculate", "share", "save", "report"]}
         />
+        {t.lesson && <p><Link href={"/learn/" + t.lesson[0]}>{t.lesson[1]}</Link></p>}
         <Link href="/calculators">למחשבונים נוספים ←</Link>
       </article>
     </SiteFrame>
