@@ -2,14 +2,24 @@ import type { MetadataRoute } from "next";
 import { COVER_PATHS, allPublicPaths, SITE } from "@/lib/public-site";
 
 export default function robots(): MetadataRoute.Robots {
+  const pages = allPublicPaths().filter(
+    (p) => !p.startsWith("/learn/") && !p.startsWith("/worksheets/"),
+  );
+  const prefixes = ["/learn/", "/worksheets/", "/magazine/", "/news/"];
+  // /ar and /en serve the same public pages; untranslated ones carry noindex, which
+  // crawlers can only see if the page is not blocked.
+  const localized = ["/ar", "/en"].flatMap((l) => [
+    l + "$",
+    l + "?",
+    ...pages.filter((p) => p !== "/").flatMap((p) => [l + p + "$", l + p + "?"]),
+    ...prefixes.map((p) => l + p),
+  ]);
   const allow = [
-    ...allPublicPaths()
-      .filter((p) => !p.startsWith("/learn/") && !p.startsWith("/worksheets/"))
-      .flatMap((p) => [p + "$", p + "?"]),
-    "/learn/",
-    "/worksheets/",
-    "/magazine/",
-    "/news/",
+    ...localized,
+    ...pages.flatMap((p) => [p + "$", p + "?"]),
+    ...prefixes,
+    // Watermarked first-page previews shown on lesson and worksheet pages (image search).
+    "/api/learning/preview/",
     "/rss/",
     "/sitemaps/",
     "/editorial/",
