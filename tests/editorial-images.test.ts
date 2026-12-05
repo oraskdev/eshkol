@@ -29,8 +29,8 @@ async function fixture(slug: string, offsetMs: number) {
   });
 }
 const reply = async (status = 200, body?: unknown) => {
-  const png = await sharp({ create: { width: 1536, height: 1024, channels: 3, background: "#cc8844" } }).png().toBuffer();
-  return Response.json(body ?? { data: [{ b64_json: png.toString("base64") }], usage: { input_tokens: 300, output_tokens: 1568 } }, { status });
+  const jpg = await sharp({ create: { width: 1792, height: 1008, channels: 3, background: "#cc8844" } }).jpeg().toBuffer();
+  return Response.json(body ?? { data: [{ b64_json: jpg.toString("base64"), mime_type: "image/jpeg" }], usage: { cost_in_usd_ticks: 500000000 } }, { status });
 };
 async function cleanup() {
   await db.editorialImage.deleteMany({ where: { slug: { in: slugs } } });
@@ -44,7 +44,7 @@ beforeAll(() => {
 beforeEach(async () => {
   await cleanup();
   vi.stubEnv("STORAGE_DIR", dir);
-  vi.stubEnv("OPENAI_API_KEY", "test-fixture");
+  vi.stubEnv("XAI_API_KEY", "test-fixture");
   await fixture(slugs[0], 1000);
   await fixture(slugs[1], 2000);
 });
@@ -65,11 +65,11 @@ it("asks for a text-free, crop-safe illustration of the specific article", () =>
   expect(p).toMatch(/16:9, 4:3 and square/);
 });
 
-it("illustrates the newest news story first, meters the call and stores a 1536x1024 master", async () => {
+it("illustrates the newest news story first with xAI, meters the reported cost and stores a 1600x900 master", async () => {
   const fetcher = vi.fn(async (url: string, init?: RequestInit) => {
-    expect(url).toBe("https://api.openai.com/v1/images/generations");
+    expect(url).toBe("https://api.x.ai/v1/images/generations");
     const body = JSON.parse(String(init?.body));
-    expect(body).toMatchObject({ size: "1536x1024", n: 1 });
+    expect(body).toMatchObject({ model: "grok-imagine-image-2.0", aspect_ratio: "16:9", resolution: "1.5k", n: 1, response_format: "b64_json" });
     expect(await db.editorialCharge.count({ where: { stage: IMAGE_STAGE, result: "RESERVED" } })).toBe(1);
     return reply();
   });
@@ -77,22 +77,29 @@ it("illustrates the newest news story first, meters the call and stores a 1536x1
   const image = await db.editorialImage.findUniqueOrThrow({ where: { slug: slugs[0] } });
   expect(image.path).toMatch(/^editorial-images\/news\/test-img-news-a-[a-f0-9]{12}\.webp$/);
   const meta = await sharp(path.join(dir, image.path)).metadata();
-  expect([meta.format, meta.width, meta.height]).toEqual(["webp", 1536, 1024]);
+  expect([meta.format, meta.width, meta.height]).toEqual(["webp", 1600, 900]);
   const charge = await db.editorialCharge.findFirstOrThrow({ where: { task: "image-" + slugs[0] } });
   expect(charge.result).toBe("METERED");
-  expect(charge.billedMicros).toBe(5 * 300 + 40 * 1568);
+  expect(charge.billedMicros).toBe(50_000); // $0.05
 });
 
-it("opens the shared breaker on an exhausted balance and stores nothing", async () => {
-  const fetcher = vi.fn(async () =>
-    reply(429, { error: { code: "insufficient_quota", type: "insufficient_quota", message: "secret detail" } }),
-  );
-  await expect(imageCycle(db, fetcher as unknown as typeof fetch)).rejects.toThrow(/image-provider-429:insufficient_quota/);
+it("opens the xAI breaker on a refusal without touching the text provider, and stores nothing", async () => {
+  const fetcher = vi.fn(async () => reply(429, { code: "rate_limited", error: "secret detail" }));
+  await expect(imageCycle(db, fetcher as unknown as typeof fetch)).rejects.toThrow(/image-provider-429/);
   expect(await db.editorialImage.count({ where: { slug: { in: slugs } } })).toBe(0);
-  expect((await db.providerCircuit.findUniqueOrThrow({ where: { provider: "openai" } })).category).toBe("quota");
+  expect((await db.providerCircuit.findUniqueOrThrow({ where: { provider: "xai" } })).state).toBe("open");
+  expect(await db.providerCircuit.findUnique({ where: { provider: "openai" } })).toBeNull();
   // While the breaker is open no further request is sent.
-  await expect(imageCycle(db, fetcher as unknown as typeof fetch)).rejects.toThrow(/circuit-quota/);
+  await expect(imageCycle(db, fetcher as unknown as typeof fetch)).rejects.toThrow(/circuit-/);
   expect(fetcher).toHaveBeenCalledTimes(1);
+});
+
+it("does nothing without the xAI key, even when the text provider key exists", async () => {
+  vi.stubEnv("XAI_API_KEY", "");
+  vi.stubEnv("OPENAI_API_KEY", "test-fixture");
+  const fetcher = vi.fn();
+  await expect(imageCycle(db, fetcher as unknown as typeof fetch)).rejects.toThrow("images-disabled");
+  expect(fetcher).not.toHaveBeenCalled();
 });
 
 it("skips a refused prompt and moves on to the next story without touching the shared breaker", async () => {

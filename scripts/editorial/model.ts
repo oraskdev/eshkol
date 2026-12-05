@@ -35,10 +35,10 @@ const PROVIDER = "openai";
  * Shared circuit gate. While the breaker is open nobody calls the provider and no
  * spend is reserved. When the wait is over exactly one caller claims a probe.
  */
-export async function circuitGate(db: PrismaClient, now = Date.now()) {
+export async function circuitGate(db: PrismaClient, now = Date.now(), provider = PROVIDER) {
   const [c] = await db.$queryRaw<
     { state: string; category: string | null; retryAt: Date | null }[]
-  >`SELECT state, category, "retryAt" FROM "ProviderCircuit" WHERE provider = ${PROVIDER}`;
+  >`SELECT state, category, "retryAt" FROM "ProviderCircuit" WHERE provider = ${provider}`;
   if (!c || c.state !== "open") return;
   if (c.retryAt && +c.retryAt > now)
     throw new ProviderPause(
@@ -48,7 +48,7 @@ export async function circuitGate(db: PrismaClient, now = Date.now()) {
   const at = new Date(now);
   const claimed = await db.$executeRaw`UPDATE "ProviderCircuit"
     SET "retryAt" = ${new Date(now + 10 * 60_000)}, "lastProbeAt" = ${at}, "updatedAt" = ${at}
-    WHERE provider = ${PROVIDER} AND state = 'open' AND ("retryAt" IS NULL OR "retryAt" <= ${at})`;
+    WHERE provider = ${provider} AND state = 'open' AND ("retryAt" IS NULL OR "retryAt" <= ${at})`;
   if (claimed !== 1) throw new ProviderPause(60_000, "circuit-probe-in-progress");
 }
 
@@ -59,8 +59,9 @@ export async function circuitFailure(
   code: string | null,
   retryAfter: number | null,
   now = new Date(),
+  provider = PROVIDER,
 ) {
-  const prev = await db.providerCircuit.findUnique({ where: { provider: PROVIDER } });
+  const prev = await db.providerCircuit.findUnique({ where: { provider } });
   const failures =
     (prev?.state === "open" && prev.category === category ? prev.failures : 0) + 1;
   const delay = nextRetryDelay(category, failures, retryAfter);
@@ -74,17 +75,17 @@ export async function circuitFailure(
     lastFailureAt: now,
   };
   await db.providerCircuit.upsert({
-    where: { provider: PROVIDER },
-    create: { provider: PROVIDER, ...data },
+    where: { provider },
+    create: { provider, ...data },
     update: data,
   });
   return delay;
 }
 
-export async function circuitSuccess(db: PrismaClient, now = new Date()) {
+export async function circuitSuccess(db: PrismaClient, now = new Date(), provider = PROVIDER) {
   await db.providerCircuit.upsert({
-    where: { provider: PROVIDER },
-    create: { provider: PROVIDER, state: "closed", lastSuccessAt: now },
+    where: { provider },
+    create: { provider, state: "closed", lastSuccessAt: now },
     update: { state: "closed", category: null, code: null, retryAt: null, failures: 0, lastSuccessAt: now },
   });
 }

@@ -5,19 +5,20 @@ import { storage } from "../../src/lib/storage";
 import { classifyFailure, retryAfterMs, sanitizeProviderCode } from "../../src/lib/provider-circuit";
 import { ProviderPause, circuitFailure, circuitGate, circuitSuccess } from "./model";
 
-// https://platform.openai.com/docs/pricing — image output tokens $40/M, text input $5/M.
-sharp.cache(false);
-sharp.concurrency(1);
-
-export const imageModel = process.env.KITA_IMAGE_MODEL || "gpt-image-1";
-const imageQuality = process.env.KITA_IMAGE_QUALITY === "low" ? "low" : "medium";
-// A 1536x1024 image is billed as a fixed number of output tokens per quality level.
-const outputTokens = { low: 400, medium: 1568 } as const;
+// Illustrations come from xAI only (the owner's choice); the text tracks keep their own provider.
+// Prices from https://api.x.ai/v1/image-generation-models: grok-imagine-image-2.0 low 1.5k = $0.05.
+export const IMAGE_PROVIDER = "xai";
+export const imageModel = process.env.KITA_IMAGE_MODEL || "grok-imagine-image-2.0";
+const imageQuality = process.env.KITA_IMAGE_QUALITY || "low";
+const imageResolution = process.env.KITA_IMAGE_RESOLUTION || "1.5k";
+const expectedMicros = Math.round(Number(process.env.KITA_IMAGE_PRICE_USD || 0.05) * 1e6);
 // Separate from the text campaign: illustrations have their own lifetime and daily ceiling.
 export const imageCapMicros = Math.round(Number(process.env.KITA_IMAGE_CAP_USD || 40) * 1e6);
-export const imageDailyCapMicros = Math.round(Number(process.env.KITA_IMAGE_DAILY_CAP_USD || 5) * 1e6);
+export const imageDailyCapMicros = Math.round(Number(process.env.KITA_IMAGE_DAILY_CAP_USD || 15) * 1e6);
 export const IMAGE_STAGE = "illustration";
-export const imageCharge = (input: number, output: number) => 5 * input + 40 * output;
+// xAI reports cost in ticks of 1e-10 USD; 1 micro-dollar = 10,000 ticks.
+export const ticksToMicros = (ticks: number) => Math.ceil(ticks / 10_000);
+const MASTER = [1600, 900] as const;
 
 const STYLE =
   "Warm editorial illustration for an Israeli education magazine. Hand-made gouache and paper-cut texture, " +
@@ -85,21 +86,21 @@ async function reserveImage(db: PrismaClient, task: string, reserve: number) {
 
 /** Draws and stores one illustration. Returns false when every article already has one. */
 export async function imageCycle(db: PrismaClient, fetcher: typeof fetch = fetch): Promise<boolean> {
-  const key = process.env.OPENAI_API_KEY;
-  if (!key || process.env.KITA_EDITORIAL_MODEL === "off" || process.env.KITA_EDITORIAL_IMAGES === "off")
+  const key = process.env.XAI_API_KEY;
+  if (!key || process.env.KITA_EDITORIAL_IMAGES === "off")
     throw new ProviderPause(3600000, "images-disabled");
   const row = await nextUnillustrated(db);
   if (!row) return false;
-  // Same account and billing as the text tracks: a quota refusal there means images fail too.
-  await circuitGate(db);
+  await circuitGate(db, Date.now(), IMAGE_PROVIDER);
   const prompt = illustrationPrompt(row);
-  const reserve = imageCharge(Buffer.byteLength(prompt) + 64, Math.ceil(outputTokens[imageQuality]));
+  // Reserve a margin above the list price; the receipt settles at the reported cost.
+  const reserve = Math.ceil(expectedMicros * 1.2);
   const receipt = await reserveImage(db, "image-" + row.slug, reserve);
   const update = (data: { result: string; billedMicros?: number; inputTokens?: number; outputTokens?: number }) =>
     db.editorialCharge.update({ where: { id: receipt.id }, data });
   let res: Response;
   try {
-    res = await fetcher("https://api.openai.com/v1/images/generations", {
+    res = await fetcher("https://api.x.ai/v1/images/generations", {
       method: "POST",
       redirect: "error",
       signal: AbortSignal.timeout(180000),
@@ -107,26 +108,24 @@ export async function imageCycle(db: PrismaClient, fetcher: typeof fetch = fetch
       body: JSON.stringify({
         model: imageModel,
         prompt,
-        size: "1536x1024",
-        quality: imageQuality,
-        output_format: "webp",
-        output_compression: 82,
         n: 1,
+        response_format: "b64_json",
+        aspect_ratio: "16:9",
+        resolution: imageResolution,
+        quality: imageQuality,
       }),
     });
   } catch {
     await update({ result: "UNCONFIRMED" });
-    const delay = await circuitFailure(db, "transient", null, null);
+    const delay = await circuitFailure(db, "transient", null, null, new Date(), IMAGE_PROVIDER);
     throw new ProviderPause(delay, "image-transport");
   }
   if (!res.ok) {
     const code = sanitizeProviderCode(await res.json().catch(() => null));
     await update({ result: "HTTP_" + res.status + (code ? ":" + code : ""), billedMicros: 0 });
     const category = classifyFailure(res.status, code);
-    // Quota, rate and outages are account-wide; an image-only refusal (e.g. model access or a
-    // moderation rejection) must not stop the text tracks, so it pauses only this track.
-    if (category === "quota" || category === "rate" || category === "transient") {
-      const delay = await circuitFailure(db, category, code, retryAfterMs(res.headers.get("retry-after")));
+    if (category) {
+      const delay = await circuitFailure(db, category, code, retryAfterMs(res.headers.get("retry-after")), new Date(), IMAGE_PROVIDER);
       throw new ProviderPause(delay, "image-provider-" + res.status + (code ? ":" + code : ""));
     }
     if (res.status === 400) {
@@ -139,17 +138,16 @@ export async function imageCycle(db: PrismaClient, fetcher: typeof fetch = fetch
   }
   const body = await res.json();
   const b64 = body?.data?.[0]?.b64_json;
-  const inCount = body?.usage?.input_tokens,
-    outCount = body?.usage?.output_tokens;
-  if (typeof b64 !== "string" || !Number.isSafeInteger(inCount) || !Number.isSafeInteger(outCount)) {
+  const ticks = body?.usage?.cost_in_usd_ticks;
+  if (typeof b64 !== "string" || !Number.isSafeInteger(ticks) || ticks < 0) {
     await update({ result: "USAGE_UNKNOWN" });
     throw new ProviderPause(3600000, "image-unreported-usage");
   }
-  await circuitSuccess(db);
-  await update({ result: "METERED", inputTokens: inCount, outputTokens: outCount, billedMicros: imageCharge(inCount, outCount) });
-  // Re-encode: strips metadata and guarantees the stored master is a real 1536x1024 WebP.
+  await circuitSuccess(db, new Date(), IMAGE_PROVIDER);
+  await update({ result: "METERED", billedMicros: ticksToMicros(ticks) });
+  // Re-encode: strips metadata and guarantees the stored master is a real 1600x900 WebP.
   const master = await sharp(Buffer.from(b64, "base64"))
-    .resize(1536, 1024, { fit: "cover" })
+    .resize(MASTER[0], MASTER[1], { fit: "cover" })
     .webp({ quality: 82 })
     .toBuffer();
   const version = createHash("sha256").update(master).digest("hex").slice(0, 12);
@@ -157,8 +155,8 @@ export async function imageCycle(db: PrismaClient, fetcher: typeof fetch = fetch
   await storage.put(path, master);
   await db.editorialImage.upsert({
     where: { slug: row.slug },
-    create: { slug: row.slug, channel: row.channel, path, version, model: imageModel, width: 1536, height: 1024 },
-    update: { path, version, model: imageModel, width: 1536, height: 1024 },
+    create: { slug: row.slug, channel: row.channel, path, version, model: imageModel, width: MASTER[0], height: MASTER[1] },
+    update: { path, version, model: imageModel, width: MASTER[0], height: MASTER[1] },
   });
   console.info("Editorial illustration stored", row.channel, row.slug);
   return true;
