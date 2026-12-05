@@ -24,7 +24,7 @@ import {
   reviewPrintable,
   taskFormInstructions,
 } from "./print-author";
-import { ProviderPause, writeJson } from "./model";
+import { ProviderPause, writeJson, textModelEnabled } from "./model";
 
 type Task = { prompt: string; answer: string; why: string };
 type Evidence = {
@@ -53,7 +53,7 @@ async function readPaper(db: Prisma.TransactionClient, slug: string) {
 }
 
 export async function repairEarlierPaper(db: PrismaClient) {
-  if (!process.env.OPENAI_API_KEY || process.env.KITA_EDITORIAL_MODEL === "off")
+  if (!textModelEnabled())
     throw new ProviderPause(1800000, "disabled");
   const now = new Date();
   let audit = await db.editorialOpportunity.findFirst({

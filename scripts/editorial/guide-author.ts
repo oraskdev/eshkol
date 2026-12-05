@@ -3,7 +3,7 @@ import { createHash } from "node:crypto";
 import { PrismaClient } from "@prisma/client";
 import { z } from "zod";
 import { readCatalog } from "./catalog";
-import { ProviderPause, writeJson } from "./model";
+import { ProviderPause, textModelEnabled, writeJson } from "./model";
 import { resources, type Resource } from "../../src/lib/learning/catalog";
 import type { Section } from "../../src/lib/editorial/categories";
 
@@ -174,8 +174,7 @@ async function developShortDraft(
 }
 export async function guideCycle(db: PrismaClient) {
   if (
-    !process.env.OPENAI_API_KEY ||
-    process.env.KITA_EDITORIAL_MODEL === "off" ||
+    !textModelEnabled() ||
     process.env.KITA_GUIDE_QUEUE === "off"
   )
     throw new ProviderPause(1800000, "disabled");

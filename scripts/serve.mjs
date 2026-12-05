@@ -59,6 +59,10 @@ function startWriter() {
       "KITA_GUIDE_QUEUE",
       // Illustrations: xAI key, persistent disk for the stored images, and image ceilings.
       "XAI_API_KEY",
+      "KITA_TEXT_PROVIDER",
+      "KITA_XAI_TEXT_MODEL",
+      "KITA_XAI_TEXT_MONTHLY_CAP_USD",
+      "KITA_XAI_TEXT_DAILY_CAP_USD",
       "STORAGE_DIR",
       "KITA_EDITORIAL_IMAGES",
       "KITA_IMAGE_MODEL",
