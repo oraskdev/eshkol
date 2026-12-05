@@ -83,3 +83,17 @@ it("stops at the monthly xAI cap, ignoring OpenAI spend and earlier months", asy
   await expect(writeJson(db, "test-xai-capped", "review", "Return JSON", "Example", 300)).rejects.toThrow("budget");
   expect(call).not.toHaveBeenCalled();
 });
+
+it("keeps a news allowance after the other tracks used up their day", async () => {
+  const { xaiDailyCapMicros } = await import("../scripts/editorial/model");
+  const month = new Date().toISOString().slice(0, 7);
+  await db.editorialCharge.create({
+    data: { task: "test-xai-packs", stage: "author", model: "grok-x", month, reservedMicros: xaiDailyCapMicros },
+  });
+  const call = vi.fn(async () => ok(1000));
+  vi.stubGlobal("fetch", call);
+  await expect(writeJson(db, "test-xai-pack2", "author", "Return JSON", "Example", 300)).rejects.toThrow("budget");
+  expect(call).not.toHaveBeenCalled();
+  await expect(writeJson(db, "test-xai-news", "news-author", "Return JSON", "Example", 300)).resolves.toEqual({ ok: true });
+  expect(call).toHaveBeenCalledTimes(1);
+});

@@ -38,7 +38,12 @@ export const XAI_TEXT_PROVIDER = "xai-text";
 export const xaiTextModel = process.env.KITA_XAI_TEXT_MODEL || "grok-4.20-0309-non-reasoning";
 const xaiCharge = (input: number, output: number) => Math.ceil((125 * input + 250 * output) / 100);
 export const xaiMonthlyCapMicros = Math.round(Number(process.env.KITA_XAI_TEXT_MONTHLY_CAP_USD || 10) * 1e6);
-export const xaiDailyCapMicros = Math.round(Number(process.env.KITA_XAI_TEXT_DAILY_CAP_USD || 1.5) * 1e6);
+// Spread across the month: other tracks get ~$7 (≈$0.23/day); news keeps its own $3 reserve
+// (≈$0.10/day) so daily news never starves behind the large learning packs.
+export const xaiDailyCapMicros = Math.round(Number(process.env.KITA_XAI_TEXT_DAILY_CAP_USD || 0.23) * 1e6);
+export const xaiNewsDailyCapMicros = Math.round(Number(process.env.KITA_XAI_NEWS_DAILY_CAP_USD || 0.1) * 1e6);
+export const xaiNewsReserveMicros = Math.round(Number(process.env.KITA_XAI_NEWS_MONTHLY_RESERVE_USD || 3) * 1e6);
+export const isNewsStage = (stage: string) => stage.startsWith("news-");
 export function textProvider(): "xai" | "openai" | null {
   if (process.env.KITA_EDITORIAL_MODEL === "off") return null;
   if (process.env.XAI_API_KEY && process.env.KITA_TEXT_PROVIDER !== "openai") return "xai";
@@ -172,18 +177,23 @@ export async function writeJson(
     });
     if (enabled?.enabled === false) throw new ProviderPause(300000, "paused");
     const start = new Date(now.toISOString().slice(0, 10) + "T00:00:00Z");
-    const [row] = await tx.$queryRaw<{ life: bigint; day: bigint }[]>`
+    const news = xai && isNewsStage(stage);
+    const [row] = await tx.$queryRaw<{ life: bigint; lane: bigint; day: bigint }[]>`
       SELECT COALESCE(sum(COALESCE("billedMicros", "reservedMicros")),0)::bigint AS life,
-      COALESCE(sum(COALESCE("billedMicros", "reservedMicros")) FILTER (WHERE "createdAt" >= ${start}),0)::bigint AS day
+      COALESCE(sum(COALESCE("billedMicros", "reservedMicros")) FILTER (WHERE (stage LIKE 'news-%') = ${news}),0)::bigint AS lane,
+      COALESCE(sum(COALESCE("billedMicros", "reservedMicros")) FILTER (WHERE "createdAt" >= ${start}
+        AND (${!xai} OR (stage LIKE 'news-%') = ${news})),0)::bigint AS day
       FROM "EditorialCharge" WHERE stage <> 'illustration'
         AND (model LIKE 'grok%') = ${xai}
         AND (${!xai} OR month = ${now.toISOString().slice(0, 7)})`; // illustrations have their own cap
-    // OpenAI: lifetime campaign + daily cap. xAI: its own monthly + daily cap.
-    if (
-      Number(row.life) + reserve > (xai ? xaiMonthlyCapMicros : campaignCapMicros) ||
-      Number(row.day) + reserve > (xai ? xaiDailyCapMicros : dailyCapMicros)
-    )
-      throw new ProviderPause(3600000, "budget");
+    // OpenAI: lifetime campaign + daily cap. xAI: monthly cap with a news reserve, and a daily
+    // allowance per lane (news / everything else).
+    const over = xai
+      ? Number(row.life) + reserve > xaiMonthlyCapMicros ||
+        (!news && Number(row.lane) + reserve > xaiMonthlyCapMicros - xaiNewsReserveMicros) ||
+        Number(row.day) + reserve > (news ? xaiNewsDailyCapMicros : xaiDailyCapMicros)
+      : Number(row.life) + reserve > campaignCapMicros || Number(row.day) + reserve > dailyCapMicros;
+    if (over) throw new ProviderPause(3600000, "budget");
     return tx.editorialCharge.create({
       data: {
         task,
