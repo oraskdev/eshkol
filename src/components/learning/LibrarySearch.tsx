@@ -8,6 +8,8 @@ import {
   matchesLearningBand,
   normalizeSearch,
 } from "@/lib/learning/search";
+import { getT } from "@/lib/i18n/server";
+import { bandName, formatNumber } from "./Catalog";
 
 type Entry = {
   url: string;
@@ -56,20 +58,21 @@ const getEntries = (): Entry[] => {
     })),
   ];
 };
-export function LibrarySearch({
+export async function LibrarySearch({
   filters,
 }: {
   filters: Record<string, string>;
 }) {
+  const t = await getT();
   const entries = getEntries();
   const value = (key: string) =>
     typeof filters[key] === "string" ? filters[key].slice(0, 100) : "";
   const keys = ["band", "subject", "kind", "level"] as const;
   const labels = {
-    band: "גיל או שכבה",
-    subject: "מקצוע",
-    kind: "סוג הפעילות",
-    level: "רמת התרגול",
+    band: t("גיל או שכבה"),
+    subject: t("מקצוע"),
+    kind: t("סוג הפעילות"),
+    level: t("רמת התרגול"),
   };
   const q = value("q"),
     terms = normalizeSearch(q).split(" ").filter(Boolean);
@@ -101,12 +104,12 @@ export function LibrarySearch({
     <>
       <form action="/learn" className="library-filter">
         <label>
-          חיפוש
+          {t("חיפוש")}
           <input
             id="catalog-search"
             name="q"
             defaultValue={q}
-            placeholder="למשל חציון או רגשות"
+            placeholder={t("למשל חציון או רגשות")}
             maxLength={100}
           />
         </label>
@@ -114,7 +117,7 @@ export function LibrarySearch({
           <label key={key}>
             {labels[key]}
             <select name={key} defaultValue={value(key)}>
-              <option value="">הכול</option>
+              <option value="">{t("הכול")}</option>
               {Array.from(
                 new Set([
                   ...(key === "band" ? grades : []),
@@ -130,30 +133,39 @@ export function LibrarySearch({
                 ]),
               ).map((v) => (
                 <option key={v} value={v}>
-                  {key === "band" && grades.includes(v) ? "כיתה " + v : v}
+                  {key === "band" ? bandName(v, t, true) : t(v)}
                 </option>
               ))}
             </select>
           </label>
         ))}
-        <button>חיפוש</button>
+        <button>{t("חיפוש")}</button>
       </form>
       {(terms.length > 0 || keys.some((k) => value(k))) && (
         <p>
-          {list.length} תוצאות · <Link href="/learn">איפוס המסננים</Link>
+          {t("{n} תוצאות").replace("{n}", formatNumber(list.length, t.locale))} ·{" "}
+          <Link href="/learn">{t("איפוס המסננים")}</Link>
         </p>
       )}
       {!list.length && (
         <p>
-          נסו להסיר את רמת הקושי או לחפש נושא קצר כמו ״מספרים״. רמת קושי מופיעה
-          בדפים שעברו סיווג.
+          {t(
+            "נסו להסיר את רמת הקושי או לחפש נושא קצר כמו ״מספרים״. רמת קושי מופיעה בדפים שעברו סיווג.",
+          )}
         </p>
       )}
       <div className="resource-grid">
         {list.map((r) => (
           <Link key={r.url} href={r.url}>
             <small>
-              {[r.kind, r.subject, r.band, r.level].filter(Boolean).join(" · ")}
+              {[
+                t(r.kind),
+                t(r.subject),
+                r.band && bandName(r.band, t),
+                r.levels ? r.levels.map((l) => t(l)).join(" · ") : t(r.level),
+              ]
+                .filter(Boolean)
+                .join(" · ")}
             </small>
             <strong>{r.title}</strong>
             <p>{r.intro}</p>
