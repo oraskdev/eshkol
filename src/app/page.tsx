@@ -7,7 +7,10 @@ import { findGuide } from "@/lib/activity-guides";
 import { publicMetadata, SITE, OPERATOR, SALES } from "@/lib/public-site";
 import { PortalIcon } from "@/components/learning/PortalIcon";
 import { grades } from "@/lib/learning/search";
-import { resources } from "@/lib/learning/catalog";
+import { allResources, resources } from "@/lib/learning/catalog";
+import { allWorksheets } from "@/lib/learning/worksheet-catalog";
+import { coloringPages } from "@/lib/learning/coloring";
+import { GAMES } from "@/lib/games/registry";
 export const metadata = publicMetadata(
   "/",
   "KitaAlef – כל ישראל לומדת | ספריית למידה בעברית",
@@ -20,11 +23,12 @@ export const metadata = publicMetadata(
   },
 );
 const destinations = [
-  ["/kindergarten", "sprout", "לגן ולגננות", "משחק, צליל ותנועה"],
-  ["/teachers", "presentation", "למורות ולמורים", "רעיונות לשיעור הבא"],
-  ["/parents", "users-round", "להורים", "לומדים יחד בבית"],
-  ["/students", "graduation-cap", "לסטודנטים", "תרגול והכנה למבחן"],
+  ["/kindergarten", "sprout", "לגן ולגננות", "משחק, צליל ותנועה", "kindergarten", "פעילויות קצרות לפי נושאים, דפי צביעה, שירים ומשחקי קשב שמתאימים למפגש בוקר ולפינות הגן."],
+  ["/teachers", "presentation", "למורות ולמורים", "רעיונות לשיעור הבא", "teachers", "מערכי שיעור עם דוגמה פתורה וטעות נפוצה, דפי עבודה מדורגים ושאלת בדיקה לסוף השיעור."],
+  ["/parents", "users-round", "להורים", "לומדים יחד בבית", "parents", "רעיונות לעשר דקות של למידה משותפת, דפים להדפסה ותשובות שעוזרות להסביר בלי לחץ."],
+  ["/students", "graduation-cap", "לסטודנטים", "תרגול והכנה למבחן", "students", "סיכומים, תרגול מדורג והכנה לבגרות ולקורסים באקדמיה, עם הסבר לכל תשובה."],
 ] as const;
+const nf = new Intl.NumberFormat("he-IL");
 export default async function Home({
   searchParams,
 }: {
@@ -32,6 +36,28 @@ export default async function Home({
 }) {
   const old = findGuide((await searchParams).activity);
   if (old) redirect("/custom-apps?activity=" + old.slug + "#contact");
+  const guideCount = await prisma.publication
+    .count({ where: { channel: "magazine", status: "PUBLISHED" } })
+    .catch(() => 0);
+  const counts = {
+    lessons: allResources().length,
+    worksheets: allWorksheets().length,
+    games: GAMES.filter((g) => g.playable).length,
+    coloring: coloringPages.length,
+    guides: guideCount,
+  };
+  const offers = [
+    { href: "/learn", image: "lessons", title: "ספריית שיעורים", count: counts.lessons, unit: "שיעורים", text: "כל שיעור מסביר רעיון אחד: דוגמה פתורה, דרך עבודה בכיתה, טעות נפוצה ושאלת בדיקה עם הסבר. מהגן ועד האקדמיה." },
+    { href: "/worksheets", image: "worksheets", title: "דפי עבודה להדפסה", count: counts.worksheets, unit: "דפים", text: "דפים מדורגים בארבע רמות, מבסיס ועד העמקה, עם דף תשובות ונימוק לכל שאלה. מדפיסים ומתחילים." },
+    { href: "/games", image: "games", title: "משחקי למידה", count: counts.games, unit: "משחקים", text: "עולמות משחק צבעוניים לחשבון, לאותיות, לקשב ולזיכרון, שמתאימים לגן ולבית הספר היסודי." },
+    { href: "/coloring", image: "coloring", title: "דפי צביעה", count: counts.coloring, unit: "ציורים", text: "ציורים בקווי מתאר גדולים לפי נושאים, עם תצוגה מקדימה ופעילות קצרה שמלווה כל ציור." },
+    { href: "/magazine", image: "magazine", title: "מגזין ומדריכים", count: counts.guides, unit: "מדריכים", text: "מדריכים מעשיים להורים, לגננות ולמורים: פעילות מוכנה, מספרים לתרגול, טעויות שכדאי להכיר ובדיקת הבנה." },
+    { href: "/calendars", image: "calendar", title: "לוח שנה וחופשות", count: 0, unit: "", text: "חופשות, חגים ומועדי לימודים לכל השנה, כדי לתכנן מראש את הלמידה, המבחנים והחופש." },
+    { href: "/bagrut", image: "exams", title: "בגרויות ומחשבונים", count: 0, unit: "", text: "הכנה לבחינות הבגרות, מחשבוני ציונים ותרגול ממוקד לקראת מבחנים בתיכון ובאקדמיה." },
+    { href: "/custom-apps", image: "apps", title: "אפליקציות לכיתות ולגנים", count: 0, unit: "", text: "אפליקציה אישית לכיתה או לגן: חידון סוף שנה, לוח הודעות למשפחות, סיפור כיתתי ופעילויות גיבוש." },
+  ];
+  const samples = ["triangle-area", "number-bonds", "coding-loops", "map-scale"].filter((slug) => resources.some((r) => r.slug === slug));
+  const coloringSample = coloringPages.filter((_, i) => i % 50 === 0).slice(0, 8);
   const [latest, stories] = await Promise.all(
     ["news", "magazine"].map((channel) =>
       prisma.publication.findMany({
@@ -88,13 +114,48 @@ export default async function Home({
             </nav>
           </div>
         </section>
+        <section className="home-stats" aria-label="מה יש בספרייה">
+          {[
+            [counts.lessons, "שיעורים מוסברים"],
+            [counts.worksheets, "דפי עבודה עם תשובות"],
+            [counts.guides, "מדריכים במגזין"],
+            [counts.coloring, "דפי צביעה"],
+            [counts.games, "משחקי למידה"],
+          ]
+            .filter(([n]) => +n > 0)
+            .map(([n, label]) => (
+              <div key={label}>
+                <strong>{nf.format(+n)}</strong>
+                <span>{label}</span>
+              </div>
+            ))}
+        </section>
+        <section className="home-block" aria-labelledby="offers-title">
+          <div className="section-head">
+            <h2 id="offers-title">כל מה שמחכה לכם ב־KitaAlef</h2>
+          </div>
+          <div className="offer-grid">
+            {offers.map((o) => (
+              <Link key={o.href} href={o.href} className="offer-card">
+                <img src={"/home/" + o.image + ".webp"} width="960" height="540" alt="" loading="lazy" decoding="async" />
+                <div>
+                  <h3>{o.title}</h3>
+                  {o.count > 0 && <small>{nf.format(o.count) + " " + o.unit}</small>}
+                  <p>{o.text}</p>
+                  <span className="offer-go">לכניסה <PortalIcon name="arrow-left" /></span>
+                </div>
+              </Link>
+            ))}
+          </div>
+        </section>
         <section className="home-block pathways" aria-labelledby="pathways-title">
           <div className="section-head"><h2 id="pathways-title">מרכזי הלמידה</h2><Link href="/learn">לספרייה <PortalIcon name="arrow-left" /></Link></div>
           <div className="pathway-grid">
-            {destinations.map(([url, icon, title, detail]) => (
+            {destinations.map(([url, icon, title, detail, image, about]) => (
               <Link key={url} href={url} className={"pathway pathway-" + icon}>
+                <img className="pathway-art" src={"/home/" + image + ".webp"} width="960" height="540" alt="" loading="lazy" decoding="async" />
                 <span className="pathway-mark"><PortalIcon name={icon} /></span>
-                <div><strong>{title}</strong><small>{detail}</small></div>
+                <div><strong>{title}</strong><small>{detail}</small><p>{about}</p></div>
                 <PortalIcon name="chevron-left" />
               </Link>
             ))}
@@ -147,6 +208,31 @@ export default async function Home({
                 {subject} ←
               </Link>
             ))}
+          </div>
+        </section>
+        <section className="home-block" aria-labelledby="peek-title">
+          <div className="section-head">
+            <h2 id="peek-title">הצצה לדפים שמדפיסים מכאן</h2>
+            <Link href="/worksheets">לכל דפי העבודה ←</Link>
+          </div>
+          <div className="peek-grid">
+            {samples.map((slug) => {
+              const r = resources.find((x) => x.slug === slug)!;
+              return (
+                <Link key={slug} href={"/learn/" + slug} className="peek-page">
+                  <img src={"/api/learning/preview/" + slug} width="420" height="594" alt={"עמוד ראשון של דף העבודה: " + r.title} loading="lazy" decoding="async" />
+                  <span>{r.title}</span>
+                </Link>
+              );
+            })}
+          </div>
+          <div className="peek-coloring">
+            {coloringSample.map((p) => (
+              <Link key={p.slug} href={"/coloring/" + p.slug} prefetch={false}>
+                <img src={"/coloring-thumbs/" + p.slug + ".webp"} width="200" height="200" alt={"דף צביעה: " + p.name} loading="lazy" decoding="async" />
+              </Link>
+            ))}
+            <Link href="/coloring" className="peek-more">לכל {nf.format(counts.coloring)} דפי הצביעה ←</Link>
           </div>
         </section>
         <section className="home-block">
