@@ -6,6 +6,7 @@ import Link from "next/link";
 import { notFound } from "next/navigation";
 import { SiteFrame } from "@/components/marketing/SiteFrame";
 import { ResourceActions } from "@/components/learning/ResourceActions";
+import { statisticsTools } from "@/lib/learning/statistics-tools";
 import { actions, findResource } from "@/lib/learning/catalog";
 import { publicMetadata, SITE } from "@/lib/public-site";
 import { allWorksheets } from "@/lib/learning/worksheet-catalog";
@@ -24,6 +25,7 @@ export default async function ResourcePage({ params }: Props) {
   const r = findResource((await params).slug);
   if (!r) notFound();
   const explanation=explanations[r.slug];
+  const relatedCalculator = statisticsTools.find(tool => tool.lesson?.[0] === r.slug);
   const relatedSheets = allWorksheets().filter((w) => w.topic === r.slug);
   const ratings = await prisma.learningItem.aggregate({
     where: { slug: r.slug, rating: { not: null } },
@@ -86,6 +88,7 @@ export default async function ResourcePage({ params }: Props) {
           </section>
         )}
         {explanation && <section id="worked-explanation" className="resource-preview"><h2>{explanation.title}</h2><p>{explanation.problem}</p><ol>{explanation.steps.map(step=><li key={step}>{isolateMath(step)}</li>)}</ol><h3>בדיקה עצמית</h3><p>{isolateMath(explanation.check)}</p></section>}
+        {relatedCalculator && <p><Link href={"/tools/"+relatedCalculator.slug}>{relatedCalculator.title} ←</Link></p>}
         <DataCitation slug={r.slug} />
         {r.slug === "memory-board-evidence" && (
           <p>
