@@ -6,16 +6,20 @@ import {
   matchWorksheet,
 } from "@/lib/learning/worksheet-filters";
 import { SITE, publicMetadata } from "@/lib/public-site";
+import { getT } from "@/lib/i18n/server";
+import { localizedMetadata } from "@/lib/i18n/metadata";
 
 const title = "דפי עבודה באנגלית לכיתה א׳",
   description =
     "עשרה דפי קריאה באנגלית לכיתה א׳. מתחילים בהקשבה לטקסט קצר, מצביעים על רמז, ומתקדמים לתשובה עצמאית. בכל דף ארבע משימות ופתרונות להורה או למורה.";
-export const metadata = publicMetadata(
-  gradeOneEnglish,
-  title + " | KitaAlef",
-  description,
-);
-export default function Page() {
+export async function generateMetadata() {
+  return localizedMetadata(gradeOneEnglish, (t) =>
+    publicMetadata(gradeOneEnglish, t(title) + " | KitaAlef", t(description)),
+  );
+}
+export default async function Page() {
+  const t = await getT();
+  const arrow = t.locale === "en" ? "→" : "←";
   const rows = worksheetEntries()
     .filter(
       (w) =>
@@ -27,24 +31,20 @@ export default function Page() {
   return (
     <SiteFrame>
       <article className="library">
-        <nav aria-label="נתיב ניווט">
-          <Link href="/">בית</Link> / <Link href="/worksheets">דפי עבודה</Link>{" "}
-          / אנגלית לכיתה א׳
+        <nav aria-label={t("נתיב ניווט")}>
+          <Link href="/">{t("בית")}</Link> / <Link href="/worksheets">{t("דפי עבודה")}</Link>{" "}
+          / {t("אנגלית לכיתה א׳")}
         </nav>
         <header className="hub-banner">
-          <h1>{title}</h1>
-          <p>{description}</p>
+          <h1>{t(title)}</h1>
+          <p>{t(description)}</p>
         </header>
-        <h2>איך מתחילים?</h2>
+        <h2>{t("איך מתחילים?")}</h2>
         <p>
-          בחרו מצב שהילד מכיר, כמו חיפוש תיק או בחירת חטיף. קראו את הקטע באנגלית
-          בקול והזמינו את הילד להצביע על המילה ששמע. אפשר לענות בעברית. כשנוח
-          לקרוא, החליפו תפקידים ותנו לילד לבחור שאלה למבוגר.
+          {t("בחרו מצב שהילד מכיר, כמו חיפוש תיק או בחירת חטיף. קראו את הקטע באנגלית בקול והזמינו את הילד להצביע על המילה ששמע. אפשר לענות בעברית. כשנוח לקרוא, החליפו תפקידים ותנו לילד לבחור שאלה למבוגר.")}
         </p>
         <p>
-          לתרגול קצר בחרו משימה אחת. ברמת בסיס מזהים פרט, בביניים מחברים בין
-          רמזים וביישום מנסים להשתמש במה שקראנו. שאלת ההעמקה מזמינה להסביר בחירה
-          או לבדוק מה עוד אפשר לדעת.
+          {t("לתרגול קצר בחרו משימה אחת. ברמת בסיס מזהים פרט, בביניים מחברים בין רמזים וביישום מנסים להשתמש במה שקראנו. שאלת ההעמקה מזמינה להסביר בחירה או לבדוק מה עוד אפשר לדעת.")}
         </p>
         <div className="resource-grid">
           {rows.map((w) => (
@@ -60,7 +60,7 @@ export default function Page() {
             new URLSearchParams({ band: "א", subject: "אנגלית" })
           }
         >
-          לכל דפי האנגלית המתאימים לכיתה א׳ ←
+          {t("לכל דפי האנגלית המתאימים לכיתה א׳")} {arrow}
         </Link>
         <script
           type="application/ld+json"
@@ -68,9 +68,9 @@ export default function Page() {
             __html: JSON.stringify({
               "@context": "https://schema.org",
               "@type": "CollectionPage",
-              name: title,
+              name: t(title),
               url: SITE + gradeOneEnglish,
-              inLanguage: "he",
+              inLanguage: t.locale,
               mainEntity: {
                 "@type": "ItemList",
                 numberOfItems: rows.length,

@@ -1,40 +1,44 @@
 "use client";
 import { useState } from "react";
-import { grades } from "@/lib/learning/search";
+import { useT } from "@/lib/i18n/client";
 
 export function WorksheetAgeSubject({
-  bands, subjectsByBand, initialBand, initialSubject,
+  bands, subjectsByBand, initialBand, initialSubject, labels = {},
 }: {
   bands: string[];
   subjectsByBand: Record<string, string[]>;
   initialBand: string;
   initialSubject: string;
+  /** Display names for band and subject values, in the reader's language (values stay Hebrew). */
+  labels?: Record<string, string>;
 }) {
+  const t = useT();
   const [band, setBand] = useState(initialBand);
   const [subject, setSubject] = useState(initialSubject);
   const options = subjectsByBand[band] ?? [];
   const unsupported = !!subject && !options.includes(subject);
+  const label = (v: string) => labels[v] ?? v;
   return <>
     <label className="finder-band">
-      גיל או כיתה
+      {t("גיל או כיתה")}
       <select name="band" value={band} onChange={(event) => {
         const next = event.target.value;
         setBand(next);
         if (!(subjectsByBand[next] ?? []).includes(subject)) setSubject("");
       }}>
-        <option value="">כל הגילים</option>
-        {bands.map((b) => <option key={b} value={b}>{grades.includes(b) ? "כיתה " + b : b}</option>)}
+        <option value="">{t("כל הגילים")}</option>
+        {bands.map((b) => <option key={b} value={b}>{label(b)}</option>)}
       </select>
     </label>
     <label className="finder-subject">
-      מקצוע או נושא
+      {t("מקצוע או נושא")}
       <select name="subject" value={subject} onChange={(event) => setSubject(event.target.value)}>
-        <option value="">כל המקצועות</option>
-        {unsupported && <option value={subject} disabled>{subject} — לא נמצא מיפוי מתאים</option>}
-        {options.map((s) => <option key={s} value={s}>{s}</option>)}
+        <option value="">{t("כל המקצועות")}</option>
+        {unsupported && <option value={subject} disabled>{subject} — {t("לא נמצא מיפוי מתאים")}</option>}
+        {options.map((s) => <option key={s} value={s}>{label(s)}</option>)}
       </select>
       <small role="status" className="worksheet-filter-hint">
-        {band ? "מקצועות שיש להם תוכן או מקור לימודי מתאים לגיל שנבחר." : "בחרו גיל כדי לצמצם למקצועות המתאימים לו."}
+        {band ? t("מקצועות שיש להם תוכן או מקור לימודי מתאים לגיל שנבחר.") : t("בחרו גיל כדי לצמצם למקצועות המתאימים לו.")}
       </small>
     </label>
   </>;

@@ -244,28 +244,7 @@ export async function Catalog({
   }
   if (center === "calendars") return <Calendars institution={institution} />;
   if (center === "worksheets") return <WorksheetFinder selection={{band, subject, level, q}} />;
-  if (center === "games")
-    return (
-      <div className="resource-grid">
-        {puzzleIndex.map(([slug, title, desc, subject]) => (
-          <Link key={slug} href={"/games/" + slug}>
-            <small>{t(subject)}</small>
-            <strong>{title}</strong>
-            <p>{desc}</p>
-          </Link>
-        ))}
-        {guides
-          .filter((g) =>
-            ["first-grade-app", "sixth-grade-graduation-quiz"].includes(g.slug),
-          )
-          .map((g) => (
-            <Link key={g.slug} href={guidePath(g)}>
-              <strong>{g.title}</strong>
-              <p>{g.description}</p>
-            </Link>
-          ))}
-      </div>
-    );
+  if (center === "games") return <GameIndex />;
   const pool = allResources().filter(
     (r) => center === "learn" || r.centers.includes(center),
   );
@@ -403,5 +382,30 @@ export async function Catalog({
         </p>
       )}
     </>
+  );
+}
+/** The /games list; topic labels follow the reader's language, game titles stay as written. */
+async function GameIndex() {
+  const t = await getT();
+  return (
+    <div className="resource-grid">
+      {puzzleIndex.map(([slug, title, desc, subject]) => (
+        <Link key={slug} href={"/games/" + slug}>
+          <small>{t(subject)}</small>
+          <strong>{title}</strong>
+          <p>{desc}</p>
+        </Link>
+      ))}
+      {guides
+        .filter((g) =>
+          ["first-grade-app", "sixth-grade-graduation-quiz"].includes(g.slug),
+        )
+        .map((g) => (
+          <Link key={g.slug} href={guidePath(g)}>
+            <strong>{g.title}</strong>
+            <p>{g.description}</p>
+          </Link>
+        ))}
+    </div>
   );
 }

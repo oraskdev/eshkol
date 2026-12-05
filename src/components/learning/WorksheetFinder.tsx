@@ -11,9 +11,14 @@ import {
   matchWorksheet,
   type Selection,
 } from "@/lib/learning/worksheet-filters";
+import { getT } from "@/lib/i18n/server";
+import { bandLabel, gradeLabel } from "@/lib/i18n/grades";
 
 export const gradeOneEnglish = "/worksheets/collections/grade-1/english";
-export function WorksheetFinder({ selection }: { selection: Selection }) {
+export async function WorksheetFinder({ selection }: { selection: Selection }) {
+  const t = await getT();
+  const arrow = t.locale === "en" ? "→" : "←";
+  const nf = new Intl.NumberFormat(t.locale === "ar" ? "ar-u-nu-latn" : t.locale === "en" ? "en-US" : "he-IL");
   const entries = worksheetEntries(),
     options = worksheetOptions(entries);
   const lessons = allResources();
@@ -28,20 +33,31 @@ export function WorksheetFinder({ selection }: { selection: Selection }) {
   );
   const results = entries.filter((w) => matchWorksheet(w, selection));
   const active = Object.values(selection).some(Boolean);
-  const bandName = (b: string) => (grades.includes(b) ? "כיתה " + b : b);
+  // Hebrew keeps its short grade form; Arabic and English name grades and bands in full.
+  const bandName = (b: string) => {
+    if (t.locale === "he") return grades.includes(b) ? "כיתה " + b : b;
+    if (!b) return b;
+    const bare = b.replace(/[׳״'"]/g, "");
+    if (grades.includes(bare)) return gradeLabel(bare, t.locale);
+    const named = bandLabel(b, t.locale);
+    return named === b ? t(b) : named;
+  };
+  const labels: Record<string, string> = Object.fromEntries([
+    ...displayBands.map((b) => [b, bandName(b)]),
+    ...Object.values(subjectsByBand).flat().map((s) => [s, t(s)]),
+  ]);
   return (
     <>
       <form
         className="sheet-finder"
         action="/worksheets"
         role="search"
-        aria-label="התאמת דפי עבודה"
+        aria-label={t("התאמת דפי עבודה")}
       >
         <div className="finder-heading">
-          <h1>דפי עבודה להדפסה</h1>
+          <h1>{t("דפי עבודה להדפסה")}</h1>
           <p>
-            בחרו למי מיועד הדף ומה תרצו לתרגל. בכל תוצאה אפשר לפתוח דוגמה לפני
-            ההדפסה.
+            {t("בחרו למי מיועד הדף ומה תרצו לתרגל. בכל תוצאה אפשר לפתוח דוגמה לפני ההדפסה.")}
           </p>
         </div>
         <div className="finder-fields">
@@ -51,52 +67,53 @@ export function WorksheetFinder({ selection }: { selection: Selection }) {
             subjectsByBand={subjectsByBand}
             initialBand={displayBands.includes(band) ? band : ""}
             initialSubject={selection.subject || ""}
+            labels={labels}
           />
           <label className="finder-level">
-            רמת התרגול
+            {t("רמת התרגול")}
             <select name="level" defaultValue={selection.level}>
-              <option value="">כל הרמות</option>
-              {options.levels.map((v) => <option key={v} value={v}>{v}</option>)}
+              <option value="">{t("כל הרמות")}</option>
+              {options.levels.map((v) => <option key={v} value={v}>{t(v)}</option>)}
             </select>
           </label>
           <label className="finder-query">
-            מילות חיפוש
+            {t("מילות חיפוש")}
             <input
               name="q"
               id="catalog-search"
               maxLength={100}
               defaultValue={selection.q}
-              placeholder="למשל הוראות או שברים"
+              placeholder={t("למשל הוראות או שברים")}
             />
           </label>
         </div>
         <div className="finder-buttons">
-          <button>הצגת דפי עבודה ←</button>
-          {active && <Link href="/worksheets">ניקוי הבחירות</Link>}
+          <button>{t("הצגת דפי עבודה")} {arrow}</button>
+          {active && <Link href="/worksheets">{t("ניקוי הבחירות")}</Link>}
         </div>
       </form>
       <aside className="sheet-collection">
-        {(!band || band.startsWith("גן")) && <Link href="/coloring">דפי צביעה לגן ←</Link>}
-        {(!band || band === "א") && <Link href={"/worksheets?band="+encodeURIComponent("א")+"&subject="+encodeURIComponent("חשבון")}>חשבון לכיתה א׳ · תרגילים עם מספרים ←</Link>}
+        {(!band || band.startsWith("גן")) && <Link href="/coloring">{t("דפי צביעה לגן")} {arrow}</Link>}
+        {(!band || band === "א") && <Link href={"/worksheets?band="+encodeURIComponent("א")+"&subject="+encodeURIComponent("חשבון")}>{t("חשבון לכיתה א׳ · תרגילים עם מספרים")} {arrow}</Link>}
         <Link href={gradeOneEnglish}>
-          אנגלית לכיתה א׳ · עשרה דפים שאפשר להתחיל איתם ←
+          {t("אנגלית לכיתה א׳ · עשרה דפים שאפשר להתחיל איתם")} {arrow}
         </Link>
       </aside>
       <h2 className="finder-results" id="worksheet-results">
-        <span>{results.length.toLocaleString("he-IL")}</span> דפי עבודה
+        <span>{nf.format(results.length)}</span> {t("דפי עבודה")}
       </h2>
       <p>
         {[
-          bandName(selection.band || "") || "כל הגילים",
-          selection.subject || "כל המקצועות",
-          selection.level || "כל הרמות",
+          bandName(selection.band || "") || t("כל הגילים"),
+          selection.subject ? t(selection.subject) : t("כל המקצועות"),
+          selection.level ? t(selection.level) : t("כל הרמות"),
           selection.q,
         ]
           .filter(Boolean)
           .join(" · ")}
       </p>
       {!results.length && (
-        <p>עדיין אין דף שמתאים לבחירה הזאת. אפשר לשנות מסנן אחד ולהציג שוב.</p>
+        <p>{t("עדיין אין דף שמתאים לבחירה הזאת. אפשר לשנות מסנן אחד ולהציג שוב.")}</p>
       )}
       <div className="resource-grid">
         {results.map((w) => (
@@ -113,20 +130,20 @@ export function WorksheetFinder({ selection }: { selection: Selection }) {
             }
           >
             <small>
-              {bandName(w.band)} · {w.subjects[0]}
+              {bandName(w.band)} · {t(w.subjects[0])}
             </small>
             <strong>{w.title}</strong>
             <p>{w.intro}</p>
             <span className="worksheet-card-sample"><span dir="ltr" className="worksheet-mini-brand">KitaAlef</span><span>{isolateMath(w.sample)}</span></span>
             <small>
-              {w.levels.length > 1 ? "ארבע רמות תרגול" : w.levels[0]}
+              {w.levels.length > 1 ? t("ארבע רמות תרגול") : t(w.levels[0])}
             </small>
           </Link>
           <WorksheetPeek slug={w.slug} title={w.title} />
           </div>
         ))}
       </div>
-      <Link href="/learn">לשיעורים ולפעילויות נוספות ←</Link>
+      <Link href="/learn">{t("לשיעורים ולפעילויות נוספות")} {arrow}</Link>
     </>
   );
 }

@@ -69,7 +69,7 @@ export default async function ResourcePage({ params }: Props) {
         </p>
         <h1>{r.title}</h1>
         <p>{r.intro}</p>
-        <PrintPreview item={r.slug} title={r.title} />
+        <PrintPreview item={r.slug} title={r.title} lang={r.lang} />
         {r.method && (
           <section>
             <h2>{t("דרך עבודה")}</h2>
@@ -126,6 +126,7 @@ export default async function ResourcePage({ params }: Props) {
         <ResourceActions
           slug={r.slug}
           title={r.title}
+          lang={r.lang}
           available={actions.filter(
             (a) =>
               a !== "play" &&

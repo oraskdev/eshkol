@@ -118,3 +118,86 @@ it("names age bands in each language", async () => {
   expect(bandLabel("גן 5–6", "ar")).toBe("الروضة (5–6)");
   expect(bandLabel("א׳–ג׳", "he")).toBe("א׳–ג׳");
 });
+
+/** t("...") keys, quoted Hebrew literals and bare Hebrew JSX text in a source file. */
+function hebrewIn(file: string) {
+  const src = readFileSync(file, "utf8");
+  const he = (s: string) => /[֐-׿]/.test(s);
+  return {
+    keys: [...src.matchAll(/\bt\("((?:[^"\\]|\\.)*)"\)/g)].map((m) => m[1]).filter(he),
+    literals: [...src.matchAll(/"([^"\n]*[֐-׿][^"\n]*)"/g)].map((m) => m[1]),
+    jsxText: [...src.matchAll(/>([^<>{}"]*[֐-׿][^<>{}"]*)</g)].map((m) => m[1].trim()),
+  };
+}
+
+it("translates the worksheet catalogue, coloring and games pages into both languages", async () => {
+  const { worksheetEntries, worksheetOptions, worksheetSubjectsForBand } = await import("../src/lib/learning/worksheet-filters");
+  const { allResources, centers } = await import("../src/lib/learning/catalog");
+  const { coloringCategories } = await import("../src/lib/learning/coloring");
+  const { puzzleIndex } = await import("../src/lib/learning/puzzle-index");
+  const { bandLabel } = await import("../src/lib/i18n/grades");
+  // Pages whose every visible Hebrew string is translated.
+  const full = [
+    "src/app/worksheets/page.tsx",
+    "src/app/worksheets/collections/grade-1/english/page.tsx",
+    "src/app/coloring/page.tsx",
+    "src/app/coloring/[slug]/page.tsx",
+    "src/app/games/page.tsx",
+    "src/app/games/[slug]/page.tsx",
+    "src/components/learning/WorksheetFinder.tsx",
+  ];
+  // Shared components where only the worksheet and games parts are translated here.
+  const partial = ["src/components/learning/Hub.tsx", "src/components/learning/Catalog.tsx"];
+  // Hebrew that Arabic and English readers never see: filter values in URLs and comparisons,
+  // the Hebrew-only grade prefix, and schema.org fields describing the Hebrew coloring sheet.
+  const notShown = new Set(["א", "אנגלית", "חשבון", "גן", "כיתה ", "דף צביעה"]);
+  const entries = worksheetEntries();
+  const options = worksheetOptions(entries);
+  // Data rendered through t(variable): subjects, levels, topics, categories, hub titles and
+  // the bands that bandLabel cannot name ("גן", "אקדמיה"); single grades go through gradeLabel.
+  const data = [
+    ...entries.flatMap((w) => [...w.subjects, ...w.levels]),
+    ...["", ...options.bands].flatMap((b) => worksheetSubjectsForBand(entries, b, allResources())),
+    ...options.levels,
+    ...allResources().map((r) => r.subject),
+    ...coloringCategories,
+    ...puzzleIndex.map((p) => p[3]),
+    ...centers.worksheets,
+    ...centers.games,
+    ...options.bands.filter((b) => !/^[א-ת]{1,2}[׳״]?$/.test(b) && bandLabel(b, "en") === b),
+  ];
+  const all = [
+    ...full.map(hebrewIn).flatMap((f) => [...f.keys, ...f.literals, ...f.jsxText]),
+    ...partial.flatMap((f) => hebrewIn(f).keys),
+    ...data,
+  ].filter((k) => !notShown.has(k));
+  const missing = [...new Set(all)].filter((k) => !ALL_AR[k] || !ALL_EN[k]);
+  expect(missing).toEqual([]);
+});
+
+it("ships the print, preview and action labels in the chrome dictionary", async () => {
+  const { labels, personas } = await import("../src/lib/learning/catalog");
+  const { studioThemes } = await import("../src/lib/learning/studio");
+  const files = [
+    "src/components/learning/ResourceActions.tsx",
+    "src/components/learning/PrintPreview.tsx",
+    "src/components/learning/PreviewImage.tsx",
+    "src/components/learning/WorksheetPeek.tsx",
+    "src/components/learning/WorksheetAgeSubject.tsx",
+  ];
+  const all = [
+    ...files.map(hebrewIn).flatMap((f) => [...f.keys, ...f.literals, ...f.jsxText]),
+    // Action names, personas and studio themes are rendered through t(variable).
+    ...Object.values(labels),
+    ...personas,
+    ...Object.values(studioThemes),
+  ];
+  const missing = [...new Set(all)].filter((k) => !CHROME_AR[k] || !CHROME_EN[k]);
+  expect(missing).toEqual([]);
+});
+
+it("keeps Arabic action labels on an Arabic page for a Hebrew reader", async () => {
+  const { translate } = await import("../src/lib/i18n/config");
+  expect(translate(CHROME_AR, "הדפסה")).not.toMatch(/[֐-׿]/);
+  expect(translate(CHROME_AR, "תצוגה מקדימה")).not.toMatch(/[֐-׿]/);
+});

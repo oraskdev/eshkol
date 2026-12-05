@@ -10,10 +10,11 @@ import libraryAr from "./library.ar.json";
 import libraryEn from "./library.en.json";
 import subjectsAr from "./subjects.ar.json";
 import subjectsEn from "./subjects.en.json";
+import worksheetsAr from "./worksheets.ar.json";
+import worksheetsEn from "./worksheets.en.json";
 
-/** Strings client components need: shipped with every page. Keep this small. */
-export const CHROME_AR: Dict = chromeAr;
-export const CHROME_EN: Dict = chromeEn;
+/** Strings client components need (shipped with every page): see ./chrome.ts. */
+export { CHROME_AR, CHROME_EN } from "./chrome";
 /** Everything, for server rendering. */
-export const ALL_AR: Dict = { ...chromeAr, ...homeAr, ...subjectsAr, ...lessonAr, ...libraryAr };
-export const ALL_EN: Dict = { ...chromeEn, ...homeEn, ...subjectsEn, ...lessonEn, ...libraryEn };
+export const ALL_AR: Dict = { ...chromeAr, ...homeAr, ...subjectsAr, ...lessonAr, ...libraryAr, ...worksheetsAr };
+export const ALL_EN: Dict = { ...chromeEn, ...homeEn, ...subjectsEn, ...lessonEn, ...libraryEn, ...worksheetsEn };
