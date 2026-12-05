@@ -1,4 +1,4 @@
-import { navigationSection, publicNavigation } from "@/lib/growth/navigation";
+import { navigationSection, publicNavigation, previewMetric, publicPreviewEvents } from "@/lib/growth/navigation";
 import { growthPeriod } from "@/lib/growth/period";
 import { requireZone } from "@/lib/auth/session";
 import { prisma } from "@/lib/db";
@@ -16,6 +16,13 @@ export async function GET(request: Request) {
   const period=growthPeriod(Object.fromEntries(q));
   const {days,since,until}=period;
   if(period.invalid)return new Response("Invalid date range",{status:400,headers:{"Cache-Control":"private, no-store"}});
+  if (q.get("report") === "previews") {
+    const metric = previewMetric(q.get("metric"));
+    const items = await publicPreviewEvents(period, navigationSection(q.get("section") ?? ""), metric);
+    return csv([["public_page", "event", "observed_count", "last_observed_utc_day", "from_utc", "through_utc"],
+      ...items.map(item => [item.path, metric === "opens" ? "preview-open" : "preview-error",
+        item.count, item.lastDay, period.first, period.last])], "previews-"+metric+"-"+period.first+"-"+period.last);
+  }
   if (q.get("report") === "navigation") {
     const pairs = await publicNavigation(period, navigationSection(q.get("origin") ?? ""), navigationSection(q.get("destination") ?? ""));
     return csv([["origin","destination","observed_transitions","first_utc_day","last_utc_day"],
