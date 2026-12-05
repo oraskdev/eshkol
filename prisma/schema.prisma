@@ -1009,7 +1009,7 @@ model ProviderCircuit {
 model EditorialImage {
   slug      String   @id // Publication.slug
   channel   String
-  path      String   // storage key of the 1536x1024 master
+  path      String   // storage key of the 1600x900 WebP master
   version   String   // short hash, used as a cache-busting URL parameter
   model     String
   width     Int
