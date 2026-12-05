@@ -12,6 +12,8 @@ export const arithmeticCards: Record<string, { cells: string[]; label: string; d
   "count-hand-five": { cells: ["1", "2", "3", "4", "5"], label: "געו בכל פעם במספר אחד והרימו עוד אצבע עד כף יד מלאה." },
   "count-beat-counter": { cells: ["1", "2", "3", "4"], label: "הקשיבו למחיאות. געו בספרה שבה נעצרתם." },
   "count-ten-frame": { cells: ["● ● ● ● ●", "● ○ ○ ○ ○"], label: "כל קבוצה היא שורה של חמש. צבעו את המקומות החסרים לעשר." },
+  "count-on-dice-race-sheet": { cells: ["7", "8", "9", "10", "11", "12"], label: "התחילו ב־7 וציירו שתי קשתות של צעד אחד קדימה." },
+  "count-on-library-shelf-sheet": { cells: ["9", "+", "4", "=", "□"], label: "התחילו במספר הגדול וספרו קדימה ארבעה צעדים." },
   "count-number-jumps": { cells: ["2", "3", "4", "5", "6", "7"], label: "ציירו קשת של צעד אחד שמסתיימת במספר 5." },
   "count-coin-kiosk": { cells: ["2", "+", "1", "=", "□"], label: "חשבו את הסכום בשקלים וכתבו אותו בתיבה." },
   "count-bus-stops": { cells: ["6", "+", "2", "=", "□"], label: "כמה נוסעים באוטובוס אחרי התחנה הראשונה?" },
