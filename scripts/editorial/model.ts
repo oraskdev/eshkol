@@ -1,4 +1,11 @@
 import type { PrismaClient } from "@prisma/client";
+import {
+  classifyFailure,
+  nextRetryDelay,
+  retryAfterMs,
+  sanitizeProviderCode,
+  type FailureCategory,
+} from "../../src/lib/provider-circuit";
 
 // USD per million tokens. Pin the priced snapshot, including for the independent review.
 export const editorialModel = "gpt-4o-mini-2024-07-18";
@@ -22,6 +29,80 @@ export class ProviderPause extends Error {
   }
 }
 
+const PROVIDER = "openai";
+
+/**
+ * Shared circuit gate. While the breaker is open nobody calls the provider and no
+ * spend is reserved. When the wait is over exactly one caller claims a probe.
+ */
+export async function circuitGate(db: PrismaClient, now = Date.now()) {
+  const [c] = await db.$queryRaw<
+    { state: string; category: string | null; retryAt: Date | null }[]
+  >`SELECT state, category, "retryAt" FROM "ProviderCircuit" WHERE provider = ${PROVIDER}`;
+  if (!c || c.state !== "open") return;
+  if (c.retryAt && +c.retryAt > now)
+    throw new ProviderPause(
+      Math.max(60_000, +c.retryAt - now),
+      "circuit-" + (c.category ?? "open"),
+    );
+  const at = new Date(now);
+  const claimed = await db.$executeRaw`UPDATE "ProviderCircuit"
+    SET "retryAt" = ${new Date(now + 10 * 60_000)}, "lastProbeAt" = ${at}, "updatedAt" = ${at}
+    WHERE provider = ${PROVIDER} AND state = 'open' AND ("retryAt" IS NULL OR "retryAt" <= ${at})`;
+  if (claimed !== 1) throw new ProviderPause(60_000, "circuit-probe-in-progress");
+}
+
+/** Records a provider failure for every track and returns how long all of them should wait. */
+export async function circuitFailure(
+  db: PrismaClient,
+  category: FailureCategory,
+  code: string | null,
+  retryAfter: number | null,
+  now = new Date(),
+) {
+  const prev = await db.providerCircuit.findUnique({ where: { provider: PROVIDER } });
+  const failures =
+    (prev?.state === "open" && prev.category === category ? prev.failures : 0) + 1;
+  const delay = nextRetryDelay(category, failures, retryAfter);
+  const data = {
+    state: "open",
+    category,
+    code,
+    openedAt: prev?.state === "open" && prev.openedAt ? prev.openedAt : now,
+    retryAt: new Date(+now + delay),
+    failures,
+    lastFailureAt: now,
+  };
+  await db.providerCircuit.upsert({
+    where: { provider: PROVIDER },
+    create: { provider: PROVIDER, ...data },
+    update: data,
+  });
+  return delay;
+}
+
+export async function circuitSuccess(db: PrismaClient, now = new Date()) {
+  await db.providerCircuit.upsert({
+    where: { provider: PROVIDER },
+    create: { provider: PROVIDER, state: "closed", lastSuccessAt: now },
+    update: { state: "closed", category: null, code: null, retryAt: null, failures: 0, lastSuccessAt: now },
+  });
+}
+
+// At most N concurrent provider requests per process across all tracks.
+const providerLimit = Math.max(1, Number(process.env.KITA_PROVIDER_CONCURRENCY || 2));
+let providerActive = 0;
+const providerWaiters: (() => void)[] = [];
+async function acquireProvider() {
+  if (providerActive >= providerLimit)
+    await new Promise<void>((resolve) => providerWaiters.push(resolve));
+  providerActive++;
+}
+function releaseProvider() {
+  providerActive--;
+  providerWaiters.shift()?.();
+}
+
 export async function writeJson(
   db: PrismaClient,
   task: string,
@@ -37,6 +118,8 @@ export async function writeJson(
     throw new ProviderPause(3600000, "disabled");
   if (evidence.length > 45000 || limit > 7000 || limit < 100)
     throw new Error("Editorial request bounds");
+  // The 403/404 fallback to the default model is part of the same (possibly probing) request.
+  if (!useDefaultModel) await circuitGate(db);
   const messages = [
     { role: "system", content: instructions },
     { role: "user", content: evidence },
@@ -99,6 +182,7 @@ export async function writeJson(
     outputTokens?: number;
   }) => db.editorialCharge.update({ where: { id: receipt.id }, data });
   let res: Response;
+  await acquireProvider();
   try {
     res = await fetch("https://api.openai.com/v1/chat/completions", {
       method: "POST",
@@ -117,13 +201,18 @@ export async function writeJson(
       }),
     });
   } catch {
+    releaseProvider();
     await update({ result: "UNCONFIRMED" }); // The provider might have processed the request.
-    throw new ProviderPause(300000, "transport");
+    const delay = await circuitFailure(db, "transient", null, null);
+    throw new ProviderPause(delay, "transport");
   }
+  releaseProvider();
   if (!res.ok) {
     const refused = [400, 401, 403, 404, 429].includes(res.status);
+    // Sanitized machine code only (e.g. insufficient_quota/credit_balance_exhausted), never the message.
+    const code = sanitizeProviderCode(await res.json().catch(() => null));
     await update({
-      result: "HTTP_" + res.status,
+      result: "HTTP_" + res.status + (code ? ":" + code : ""),
       ...(refused ? { billedMicros: 0 } : {}),
     });
     if (
@@ -141,8 +230,18 @@ export async function writeJson(
         schema,
         true,
       );
+    const category = classifyFailure(res.status, code);
+    if (category) {
+      const delay = await circuitFailure(
+        db,
+        category,
+        code,
+        retryAfterMs(res.headers.get("retry-after")),
+      );
+      throw new ProviderPause(delay, "provider-" + res.status + (code ? ":" + code : ""));
+    }
     throw new ProviderPause(
-      [401, 403, 404].includes(res.status) ? 86400000 : 900000,
+      res.status === 404 ? 86400000 : 900000,
       "provider-" + res.status,
     );
   }
@@ -158,6 +257,7 @@ export async function writeJson(
     await update({ result: "USAGE_UNKNOWN" });
     throw new ProviderPause(3600000, "unreported-usage");
   }
+  await circuitSuccess(db);
   await update({
     result: "METERED",
     inputTokens: inCount,

@@ -217,6 +217,8 @@ export function ResourceActions({
       mode,
       adult,
       action: pending.action,
+      // Public pathname only (no query/fragment); the server re-validates it.
+      path: location.pathname,
     });
     if (response.status !== 200) throw new Error(response.data.error);
     if (!modal.current?.open) return;

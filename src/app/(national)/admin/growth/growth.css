@@ -31,3 +31,24 @@
 .growth-paths bdi{overflow-wrap:anywhere}
 .growth-period select{max-width:100%;background:var(--paper);color:var(--text);border:1px solid var(--line);border-radius:.5rem;padding:.55rem}
 @media(max-width:640px){.growth-paths li{grid-template-columns:minmax(0,1fr);gap:.25rem}}
+
+/* Drill-down KPI cards and the account report */
+.growth-metric-link{text-decoration:none;color:inherit;border-color:#9fc0e6;position:relative;min-height:44px;transition:border-color .15s,box-shadow .15s}
+.growth-metric-link:hover{border-color:#1763db;box-shadow:0 4px 14px #1763db22}
+.growth-metric-link:focus-visible{outline:3px solid #1763db;outline-offset:3px}
+.growth-metric-link>em{font-style:normal;font-weight:800;font-size:.85rem;color:var(--link,#1457bd);margin-top:auto;padding-top:.2rem}
+.growth-tag{display:inline-block;margin-inline-start:.4rem;padding:.05rem .45rem;border-radius:99px;background:#fff1c7;color:#6b4b00;font-size:.72rem;font-weight:700}
+.growth-row-link{display:inline-flex;align-items:center;min-height:44px;font-weight:700;white-space:nowrap}
+.growth-period select{border:1px solid var(--line);background:var(--paper);color:inherit;padding:.5rem;border-radius:.5rem;min-height:44px;max-width:100%}
+.growth-period input[type=search]{border:1px solid var(--line);background:var(--paper);color:inherit;padding:.5rem;border-radius:.5rem;min-height:44px}
+.growth-panel table tbody th{font-weight:700;color:var(--muted,#475b73);width:42%;background:transparent}
+@media(max-width:700px){
+  .growth-accounts table,.growth-accounts tbody,.growth-accounts tr,.growth-accounts td{display:block;width:100%}
+  .growth-accounts thead{position:absolute;inset-inline-start:-300vw}
+  .growth-accounts tr{border:1px solid var(--line,#dce5ef);border-radius:.8rem;padding:.5rem .7rem;margin-bottom:.6rem;background:var(--paper,white)}
+  .growth-accounts td{border:0;padding:.25rem 0;display:flex;gap:.6rem;justify-content:space-between}
+  .growth-accounts td[data-label]::before{content:attr(data-label);font-weight:700;color:var(--muted,#475b73);flex-shrink:0}
+}
+
+/* Accessibility: the floating launcher overlapped KPI cards; the workspace uses an in-flow sidebar button instead. */
+body:has(.growth-workspace) .access-launch{display:none}

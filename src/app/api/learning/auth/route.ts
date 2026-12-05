@@ -16,6 +16,7 @@ import {
 import { clientIp } from "@/lib/request";
 import { isValidEmail } from "@/lib/inbox";
 import { personas } from "@/lib/learning/catalog";
+import { signupFields } from "@/lib/learning/signup-attribution";
 import {
   countConversion,
   json,
@@ -98,6 +99,8 @@ export async function POST(req: Request) {
             email,
             passwordHash: await hashPassword(password),
             persona: personas.includes(b.persona) ? b.persona : null,
+            // Original signup provenance, recorded once here and never overwritten.
+            ...signupFields("email", b.action, b.path),
           },
         })
       ).id;

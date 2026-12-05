@@ -25,6 +25,9 @@ const nextConfig: NextConfig = {
         source, headers: [{ key: "X-Robots-Tag", value: "index, follow, max-image-preview:large" }],
       })),
       { source: "/sw.js", headers: [{ key: "Cache-Control", value: "no-cache" }] },
+      // Operational and personal data: never stored by browsers or shared caches.
+      { source: "/admin/:path*", headers: [{ key: "Cache-Control", value: "private, no-store, max-age=0" }] },
+      { source: "/admin", headers: [{ key: "Cache-Control", value: "private, no-store, max-age=0" }] },
     ];
   },
 };
