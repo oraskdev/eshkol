@@ -17,10 +17,12 @@ import { publicMetadata, SITE, OPERATOR } from "@/lib/public-site";
 import { findResource } from "@/lib/learning/catalog";
 import { prisma } from "@/lib/db";
 import { storyImages } from "@/lib/editorial/images";
+import { getT } from "@/lib/i18n/server";
 export async function storyMeta(channel: Channel, slug: string) {
   const row = await getPublication(channel, slug);
   if (!row) notFound();
   const images = await storyImages(slug);
+  const t = await getT();
   return publicMetadata(
     "/" + channel + "/" + slug,
     row.title + " | KitaAlef",
@@ -29,7 +31,7 @@ export async function storyMeta(channel: Channel, slug: string) {
       url: SITE + images.wide,
       width: 1200,
       height: 675,
-      alt: "איור לכתבה: " + row.title,
+      alt: t("איור לכתבה:") + " " + row.title,
     },
   );
 }
@@ -42,6 +44,7 @@ export async function Story({
 }) {
   const row = await getPublication(channel, slug);
   if (!row) notFound();
+  const t = await getT();
   const path = "/" + channel + "/" + slug,
     key = channel + "-" + slug,
     source = evidenceOf(row.evidence);
@@ -122,13 +125,13 @@ export async function Story({
           }}
         />
         <nav>
-          <Link href={"/" + channel}>{channelName[channel]}</Link>
+          <Link href={"/" + channel}>{t(channelName[channel])}</Link>
           {channel === "magazine" && (
             <>
               {" "}
               /{" "}
               <Link href={"/magazine/category/" + row.category}>
-                {categoryName(row.category)}
+                {t(categoryName(row.category))}
               </Link>
             </>
           )}
@@ -138,24 +141,24 @@ export async function Story({
         <p>
           <Link href="/news/editorial">{row.origin}</Link> ·{" "}
           <time dateTime={row.publishedAt!.toISOString()}>
-            {publicDate(row.publishedAt!)}
+            {publicDate(row.publishedAt!, t.locale)}
           </time>
           {+row.updatedAt - +row.publishedAt! > 86400000 &&
-            " · עודכן " + publicDate(row.updatedAt)}
+            " · " + t("עודכן") + " " + publicDate(row.updatedAt, t.locale)}
         </p>
         <figure className="story-hero">
           <img
             src={images.wide}
             width="1200"
             height="675"
-            alt={"איור לכתבה: " + row.title}
+            alt={t("איור לכתבה:") + " " + row.title}
             fetchPriority="high"
           />
         </figure>
         <PrintPreview item={key} title={row.title} />
         {sectionsOf(row.sections).length > 3 && (
           <details>
-            <summary>תוכן המדריך</summary>
+            <summary>{t("תוכן המדריך")}</summary>
             <ol>
               {sectionsOf(row.sections).map((s, i) => (
                 <li key={i}>
@@ -173,23 +176,23 @@ export async function Story({
         ))}
         {(channel === "news" || source.length > 0) && (
           <section>
-            <h2>מקורות ואימות</h2>
+            <h2>{t("מקורות ואימות")}</h2>
             <p>
               {channel === "magazine"
-                ? "המקורות ששימשו לכתיבת הפעילות."
+                ? t("המקורות ששימשו לכתיבת הפעילות.")
                 : slug.startsWith("skywatch-")
-                  ? "העדכון האוטומטי נבדק מול מדריך נאס״א והרשומה שלו בסדרה החודשית."
+                  ? t("העדכון האוטומטי נבדק מול מדריך נאס״א והרשומה שלו בסדרה החודשית.")
                   : slug.startsWith("brief-")
-                    ? "כתבה שנערכה ונבדקה בידי עורך על בסיס המקורות המפורטים להלן."
+                    ? t("כתבה שנערכה ונבדקה בידי עורך על בסיס המקורות המפורטים להלן.")
                     : slug.startsWith("release-")
-                      ? "עדכון אוטומטי על בסיס רשומת ההפצה והתג הרשמי."
-                      : "פרטי העדכון נבדקו מול הפרסומים הרשמיים המופיעים כאן."}{" "}
-              האיור נועד להמחשה.
+                      ? t("עדכון אוטומטי על בסיס רשומת ההפצה והתג הרשמי.")
+                      : t("פרטי העדכון נבדקו מול הפרסומים הרשמיים המופיעים כאן.")}{" "}
+              {t("האיור נועד להמחשה.")}
             </p>
             {source.map((s, i) => (
               <p key={s.url}>
                 <a href={s.url}>
-                  מקור {i + 1} · {new URL(s.url).hostname}
+                  {t("מקור")} {i + 1} · {new URL(s.url).hostname}
                 </a>
               </p>
             ))}
@@ -197,15 +200,15 @@ export async function Story({
         )}
         {revisions.length > 0 && (
           <section>
-            <h2>היסטוריית תיקונים</h2>
+            <h2>{t("היסטוריית תיקונים")}</h2>
             {revisions.map((x) => (
               <p key={x.at.toISOString()}>
-                {publicDate(x.at)} · {x.note}
+                {publicDate(x.at, t.locale)} · {x.note}
               </p>
             ))}
           </section>
         )}
-        <h2>להמשך למידה</h2>
+        <h2>{t("להמשך למידה")}</h2>
         <Link href={"/learn/" + row.resource}>
           {findResource(row.resource)?.title}
         </Link>
@@ -215,7 +218,7 @@ export async function Story({
             .map((w) => (
               <p key={w.slug}>
                 <Link href={"/worksheets/" + w.slug}>
-                  דף העבודה למדריך · {w.title}
+                  {t("דף העבודה למדריך")} · {w.title}
                 </Link>
               </p>
             ))}
@@ -227,13 +230,15 @@ export async function Story({
           ))}
         </ul>
         <p>
-          דירוג השימושיות ·{" "}
+          {t("דירוג השימושיות")} ·{" "}
           {rating._count.rating
             ? rating._avg.rating?.toFixed(1) +
-              " מתוך 5 (" +
+              " " +
+              t("מתוך 5") +
+              " (" +
               rating._count.rating +
               ")"
-            : "טרם התקבלו דירוגים"}
+            : t("טרם התקבלו דירוגים")}
         </p>
         <ResourceActions
           version={row.version}
@@ -241,7 +246,7 @@ export async function Story({
           title={row.title}
           available={["download", "print", "share", "save", "rate", "report"]}
         />
-        <Link href={"/news/editorial#corrections"}>בקשת תיקון</Link>
+        <Link href={"/news/editorial#corrections"}>{t("בקשת תיקון")}</Link>
       </article>
     </SiteFrame>
   );

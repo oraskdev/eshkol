@@ -49,6 +49,53 @@ it("translates every visible homepage, menu and footer string into both language
   expect(missing).toEqual([]);
 });
 
+it("translates every visible string of the lesson library and the section pages into both languages", async () => {
+  const { allResources, centers } = await import("../src/lib/learning/catalog");
+  const { instruments } = await import("../src/lib/learning/tool-catalog");
+  const { worksheetEntries } = await import("../src/lib/learning/worksheet-filters");
+  const { puzzleIndex } = await import("../src/lib/learning/puzzle-index");
+  const { schoolVacations } = await import("../src/lib/school-vacations");
+  const directory = (await import("../src/lib/learning/council-directory.json")).default;
+  const files = [
+    "src/app/learn/page.tsx",
+    "src/app/[section]/page.tsx",
+    "src/components/learning/Hub.tsx",
+    "src/components/learning/LibrarySearch.tsx",
+    "src/components/learning/Catalog.tsx",
+  ];
+  const src = files.map((f) => readFileSync(f, "utf8"));
+  // t("…") literals, including ones Prettier splits over several lines.
+  const keys = src.flatMap((s) => [...s.matchAll(/\bt\(\s*"((?:[^"\\]|\\.)*)",?\s*\)/g)].map((m) => m[1]));
+  const literals = src.flatMap((s) => [...s.matchAll(/"([^"]*[֐-׿][^"]*)"/g)].map((m) => m[1]));
+  // Hebrew literals that readers of another language never see: link URLs with Hebrew paths
+  // and the grade prefix used only on the Hebrew branch of bandName().
+  const notShown = new Set([
+    "https://www.perach.org.il/על-המלגה",
+    "https://www.perach.org.il/איתור-מסגרת-למלגה",
+    "https://academic-secretary.huji.ac.il/לוח-שנה-אקדמי",
+    "כיתה ",
+  ]);
+  // Data the pages render through t(value): section names, filter values, breaks and regions.
+  // Age bands and grades go through bandLabel()/gradeLabel() instead.
+  const data = [
+    ...Object.values(centers).flat(),
+    ...allResources().map((r) => r.subject),
+    ...worksheetEntries().flatMap((w) => [...w.subjects, ...w.levels]),
+    ...instruments.map((tool) => tool.group),
+    ...puzzleIndex.map((p) => p[3]),
+    ...schoolVacations.map((v) => v.name),
+    ...directory.map((r) => r.region),
+    "אקדמיה",
+    "גן",
+  ];
+  const missing = [...new Set([...keys, ...literals, ...data])].filter(
+    (k) => /[֐-׿]/.test(k) && !notShown.has(k) && (!ALL_AR[k] || !ALL_EN[k]),
+  );
+  expect(missing).toEqual([]);
+  for (const k of Object.keys(ALL_AR).filter((k) => k.includes("{")))
+    for (const ph of k.match(/\{\w+\}/g) ?? []) expect(ALL_AR[k] + ALL_EN[k]).toContain(ph);
+});
+
 it("ships client strings in the chrome dictionary and never leaves Hebrew in a translation", () => {
   for (const k of ["תפריט האתר", "שפת האתר", "הגדרות עוגיות"]) expect(CHROME_AR[k] && CHROME_EN[k]).toBeTruthy();
   const hebrew = Object.values({ ...ALL_AR, ...ALL_EN }).filter((v) => /[֐-׿]/.test(v));
@@ -70,4 +117,127 @@ it("names age bands in each language", async () => {
   expect(bandLabel("ז׳–ט׳", "en")).toBe("Grades 7–9");
   expect(bandLabel("גן 5–6", "ar")).toBe("الروضة (5–6)");
   expect(bandLabel("א׳–ג׳", "he")).toBe("א׳–ג׳");
+});
+
+/** t("...") keys, quoted Hebrew literals and bare Hebrew JSX text in a source file. */
+function hebrewIn(file: string) {
+  const src = readFileSync(file, "utf8");
+  const he = (s: string) => /[֐-׿]/.test(s);
+  return {
+    keys: [...src.matchAll(/\bt\("((?:[^"\\]|\\.)*)"\)/g)].map((m) => m[1]).filter(he),
+    literals: [...src.matchAll(/"([^"\n]*[֐-׿][^"\n]*)"/g)].map((m) => m[1]),
+    jsxText: [...src.matchAll(/>([^<>{}"]*[֐-׿][^<>{}"]*)</g)].map((m) => m[1].trim()),
+  };
+}
+
+it("translates the worksheet catalogue, coloring and games pages into both languages", async () => {
+  const { worksheetEntries, worksheetOptions, worksheetSubjectsForBand } = await import("../src/lib/learning/worksheet-filters");
+  const { allResources, centers } = await import("../src/lib/learning/catalog");
+  const { coloringCategories } = await import("../src/lib/learning/coloring");
+  const { puzzleIndex } = await import("../src/lib/learning/puzzle-index");
+  const { bandLabel } = await import("../src/lib/i18n/grades");
+  // Pages whose every visible Hebrew string is translated.
+  const full = [
+    "src/app/worksheets/page.tsx",
+    "src/app/worksheets/collections/grade-1/english/page.tsx",
+    "src/app/coloring/page.tsx",
+    "src/app/coloring/[slug]/page.tsx",
+    "src/app/games/page.tsx",
+    "src/app/games/[slug]/page.tsx",
+    "src/components/learning/WorksheetFinder.tsx",
+  ];
+  // Shared components where only the worksheet and games parts are translated here.
+  const partial = ["src/components/learning/Hub.tsx", "src/components/learning/Catalog.tsx"];
+  // Hebrew that Arabic and English readers never see: filter values in URLs and comparisons,
+  // the Hebrew-only grade prefix, and schema.org fields describing the Hebrew coloring sheet.
+  const notShown = new Set(["א", "אנגלית", "חשבון", "גן", "כיתה ", "דף צביעה"]);
+  const entries = worksheetEntries();
+  const options = worksheetOptions(entries);
+  // Data rendered through t(variable): subjects, levels, topics, categories, hub titles and
+  // the bands that bandLabel cannot name ("גן", "אקדמיה"); single grades go through gradeLabel.
+  const data = [
+    ...entries.flatMap((w) => [...w.subjects, ...w.levels]),
+    ...["", ...options.bands].flatMap((b) => worksheetSubjectsForBand(entries, b, allResources())),
+    ...options.levels,
+    ...allResources().map((r) => r.subject),
+    ...coloringCategories,
+    ...puzzleIndex.map((p) => p[3]),
+    ...centers.worksheets,
+    ...centers.games,
+    ...options.bands.filter((b) => !/^[א-ת]{1,2}[׳״]?$/.test(b) && bandLabel(b, "en") === b),
+  ];
+  const all = [
+    ...full.map(hebrewIn).flatMap((f) => [...f.keys, ...f.literals, ...f.jsxText]),
+    ...partial.flatMap((f) => hebrewIn(f).keys),
+    ...data,
+  ].filter((k) => !notShown.has(k));
+  const missing = [...new Set(all)].filter((k) => !ALL_AR[k] || !ALL_EN[k]);
+  expect(missing).toEqual([]);
+});
+
+it("ships the print, preview and action labels in the chrome dictionary", async () => {
+  const { labels, personas } = await import("../src/lib/learning/catalog");
+  const { studioThemes } = await import("../src/lib/learning/studio");
+  const files = [
+    "src/components/learning/ResourceActions.tsx",
+    "src/components/learning/PrintPreview.tsx",
+    "src/components/learning/PreviewImage.tsx",
+    "src/components/learning/WorksheetPeek.tsx",
+    "src/components/learning/WorksheetAgeSubject.tsx",
+  ];
+  const all = [
+    ...files.map(hebrewIn).flatMap((f) => [...f.keys, ...f.literals, ...f.jsxText]),
+    // Action names, personas and studio themes are rendered through t(variable).
+    ...Object.values(labels),
+    ...personas,
+    ...Object.values(studioThemes),
+  ];
+  const missing = [...new Set(all)].filter((k) => !CHROME_AR[k] || !CHROME_EN[k]);
+  expect(missing).toEqual([]);
+});
+
+it("keeps Arabic action labels on an Arabic page for a Hebrew reader", async () => {
+  const { translate } = await import("../src/lib/i18n/config");
+  expect(translate(CHROME_AR, "הדפסה")).not.toMatch(/[֐-׿]/);
+  expect(translate(CHROME_AR, "תצוגה מקדימה")).not.toMatch(/[֐-׿]/);
+});
+
+it("translates the magazine, news, calendars, tools and info pages into both languages", () => {
+  const files = [
+    "src/app/magazine/page.tsx",
+    "src/app/magazine/[slug]/page.tsx",
+    "src/app/magazine/category/[category]/page.tsx",
+    "src/app/news/page.tsx",
+    "src/app/news/[slug]/page.tsx",
+    "src/app/news/editorial/page.tsx",
+    "src/components/editorial/Archive.tsx",
+    "src/components/editorial/Story.tsx",
+    "src/app/calendars/[slug]/page.tsx",
+    "src/app/tools/page.tsx",
+    "src/app/tools/[slug]/page.tsx",
+    "src/app/about/page.tsx",
+    "src/app/accessibility/page.tsx",
+    "src/app/cookies/page.tsx",
+    "src/app/privacy/page.tsx",
+    "src/app/terms/page.tsx",
+    "src/app/custom-apps/page.tsx",
+    // Category and channel names, rendered through t(variable).
+    "src/lib/editorial/categories.ts",
+    "src/lib/editorial/read.ts",
+  ];
+  // Hebrew structured data (schema.org JSON-LD, inLanguage "he") that readers never see.
+  const notVisible = new Set(["אפליקציה אישית לכיתה לוועדי הורים", "מרחב כיתתי דיגיטלי", "ועדי כיתה וצוותי חינוך"]);
+  const hebrew = /[֐-׿]/;
+  const strings = files.flatMap((f) => {
+    const src = readFileSync(f, "utf8");
+    // Every double-quoted literal: t("...") / tr("...") keys and data labels.
+    const literals = [...src.matchAll(/"((?:[^"\\\n]|\\.)*)"/g)].map((m) => m[1]);
+    // Bare Hebrew JSX text left outside t() would show up here and fail.
+    const jsxText = [...src.matchAll(/(?<![=-])>([^<>{}"]*)(?=[<{])/g)].map((m) => m[1].trim()).filter((s) => hebrew.test(s));
+    return [...literals, ...jsxText];
+  });
+  const missing = strings.filter((k) => hebrew.test(k) && !notVisible.has(k) && (!ALL_AR[k] || !ALL_EN[k]));
+  expect(missing).toEqual([]);
+  // The operator's name is rendered through t(OPERATOR).
+  expect(ALL_AR["כיתה אלף קום"] && ALL_EN["כיתה אלף קום"]).toBeTruthy();
 });

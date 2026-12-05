@@ -6,6 +6,7 @@ import { publicMetadata } from "@/lib/public-site";
 import { SiteFrame } from "@/components/marketing/SiteFrame";
 import { ResourceActions } from "@/components/learning/ResourceActions";
 import { PuzzlePlayer } from "@/components/learning/PuzzlePlayer";
+import { getT } from "@/lib/i18n/server";
 type Props = { params: Promise<{ slug: string }> };
 async function game(params: Props["params"]) {
   const p = puzzle((await params).slug);
@@ -14,21 +15,24 @@ async function game(params: Props["params"]) {
 }
 export async function generateMetadata({ params }: Props) {
   const [k, title, desc] = await game(params);
+  const t = await getT();
   return publicMetadata(
     "/games/" + k,
-    title + " · משחק למידה | KitaAlef",
+    title + " · " + t("משחק למידה") + " | KitaAlef",
     desc,
   );
 }
 export default async function Page({ params }: Props) {
   const [k, title, desc, topic] = await game(params);
+  const t = await getT();
+  const arrow = t.locale === "en" ? "→" : "←";
   return (
     <SiteFrame>
       <article className="library resource-page">
         <nav>
-          <Link href="/">בית</Link> / <Link href="/games">משחקי למידה</Link>
+          <Link href="/">{t("בית")}</Link> / <Link href="/games">{t("משחקי למידה")}</Link>
         </nav>
-        <p>{topic} · אתגר ליחיד</p>
+        <p>{t(topic)} · {t("אתגר ליחיד")}</p>
         <h1>{title}</h1>
         <p>{desc}</p>
         <PuzzlePlayer slug={k} title={title} />
@@ -37,7 +41,7 @@ export default async function Page({ params }: Props) {
           title={title}
           available={["share", "save", "report"]}
         />
-        <Link href="/games">לכל המשחקים ←</Link>
+        <Link href="/games">{t("לכל המשחקים")} {arrow}</Link>
       </article>
     </SiteFrame>
   );

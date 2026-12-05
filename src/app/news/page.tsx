@@ -1,10 +1,14 @@
 import { Archive } from "@/components/editorial/Archive";
 import { publicMetadata } from "@/lib/public-site";
-export const metadata = publicMetadata(
-  "/news",
-  "חדשות החינוך והלמידה | KitaAlef",
-  "חדשות החינוך והלמידה · קריאה פתוחה בעברית.",
-);
+import { localizedMetadata } from "@/lib/i18n/metadata";
+export const generateMetadata = () =>
+  localizedMetadata("/news", (t) =>
+    publicMetadata(
+      "/news",
+      t("חדשות החינוך והלמידה | KitaAlef"),
+      t("חדשות החינוך והלמידה · קריאה פתוחה בעברית."),
+    ),
+  );
 export default async function Page({
   searchParams,
 }: {
