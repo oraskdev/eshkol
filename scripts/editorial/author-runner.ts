@@ -77,8 +77,9 @@ Promise.all([
       (await printCycle(db)),
   ),
   auxiliary(85000, "workshop-application", (db) => printCycle(db, "workshop")),
-  // One illustration at a time, news first; sharp re-encoding needs the same headroom as a PDF.
-  auxiliary(30000, "editorial-images", imageCycle),
+  // One illustration at a time, news first. A single 1536x1024 re-encode needs ~30 MB, far
+  // less than a PDF render, so it is not held behind the PDF headroom check.
+  track("editorial-images", imageCycle),
   track("worksheet-filter-coverage", (db) => printCycle(db, "coverage")),
   track("catalogue-printables", printCycle),
   track(
