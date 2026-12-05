@@ -1822,5 +1822,38 @@
     "url": "https://openstax.org/books/elementary-algebra-2e/pages/2-4-use-a-general-strategy-to-solve-linear-equations",
     "checkedAt": "2026-12-04",
     "sourceSha256": "463a9b7c25cff46da2f1eec080664c9d3cf5f3420109fe243366a474461da851"
+  },
+  {
+    "lesson": "mass-without-container",
+    "sheets": [],
+    "issuer": "OpenStax",
+    "title": "מדידות מסה ונפח",
+    "scope": "בפרק של OpenStax מוסברות מסה והיחידות המשמשות למדידתה. נתוני הקופסאות נבחרו לצורך התרגיל.",
+    "printLabel": "OpenStax Chemistry 2e, Measurements",
+    "url": "https://openstax.org/books/chemistry-2e/pages/1-4-measurements",
+    "checkedAt": "2026-12-05",
+    "sourceSha256": "e468abe3c83f1068c059297470824a639e1c8cee47e1f7069fba93c487ed0bb7"
+  },
+  {
+    "lesson": "paper-stack-thickness",
+    "sheets": [],
+    "issuer": "הלשכה הבין־לאומית למידות ולמשקלות",
+    "title": "תחיליות ביחידות מידה",
+    "scope": "טבלת התחיליות של BIPM מגדירה את מילי כאלפית של יחידה. דוגמאות הערימה הן מדידות מדומות לצורך תרגול.",
+    "printLabel": "BIPM, SI prefixes",
+    "url": "https://www.bipm.org/en/measurement-units/si-prefixes",
+    "checkedAt": "2026-12-05",
+    "sourceSha256": "01d768b0c2e65debb0eac0572d62504ebde75550eea9b75d3f1989bf3e7c5d96"
+  },
+  {
+    "lesson": "graduated-jug-intervals",
+    "sheets": [],
+    "issuer": "OpenStax",
+    "title": "מדידות מסה ונפח",
+    "scope": "OpenStax מתאר נפח ואת הקשר בין ליטר למיליליטר. סולמות הכלים בשיעור תוכננו במיוחד לתרגול הקריאה.",
+    "printLabel": "OpenStax Chemistry 2e, Measurements",
+    "url": "https://openstax.org/books/chemistry-2e/pages/1-4-measurements",
+    "checkedAt": "2026-12-05",
+    "sourceSha256": "e468abe3c83f1068c059297470824a639e1c8cee47e1f7069fba93c487ed0bb7"
   }
 ]
