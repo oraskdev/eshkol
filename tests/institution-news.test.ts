@@ -1,4 +1,4 @@
-import { afterAll, afterEach, expect, it, vi } from "vitest";
+import { afterAll, afterEach, beforeEach, expect, it, vi } from "vitest";
 import { PrismaClient } from "@prisma/client";
 import {
   institutionEvidence,
@@ -40,6 +40,8 @@ const channel =
   "</pubDate></item></channel></rss>";
 
 afterAll(() => db.$disconnect());
+// Other test files may leave an open breaker behind; start every test with a closed one.
+beforeEach(() => db.providerCircuit.deleteMany());
 afterEach(async () => {
   vi.unstubAllGlobals();
   vi.unstubAllEnvs();
@@ -193,4 +195,14 @@ it("publishes one verified, twice-metered report from an official record and sch
   await publishInstitutionReport(db, new Date(when));
   expect(new Set(models).size).toBe(2);
   expect(models.length).toBe(2);
+});
+
+it("never rechecks or publishes a notice whose event day has passed (Israel time)", async () => {
+  const { noticeEventPassed } = await import("../scripts/editorial/education-news");
+  expect(noticeEventPassed("2026-12-03", new Date("2026-12-05T08:00:00Z"))).toBe(true);
+  expect(noticeEventPassed("2026-12-05", new Date("2026-12-05T08:00:00Z"))).toBe(false);
+  // 23:30 UTC on Dec 4 is already Dec 5 in Israel, so a Dec 4 event is over.
+  expect(noticeEventPassed("2026-12-04", new Date("2026-12-04T23:30:00Z"))).toBe(true);
+  expect(noticeEventPassed("", new Date())).toBe(false);
+  expect(noticeEventPassed(undefined, new Date())).toBe(false);
 });
