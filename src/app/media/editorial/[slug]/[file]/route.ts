@@ -6,6 +6,18 @@ import { prisma } from "@/lib/db";
 import { storage } from "@/lib/storage";
 import { IMAGE_RATIOS, type ImageRatio } from "@/lib/editorial/images";
 
+// The web instance has 512 MB. Render each crop once, one at a time, and keep it on disk:
+// a list page asks for dozens of images at once and parallel decodes exhausted memory.
+sharp.cache(false);
+sharp.concurrency(1);
+let queue: Promise<unknown> = Promise.resolve();
+function serial<T>(job: () => Promise<T>): Promise<T> {
+  const run = queue.then(job, job);
+  queue = run.catch(() => undefined);
+  return run;
+}
+const COVER_REVISION = "c1";
+
 const CATEGORIES = new Set([
   "elementary", "enrichment", "exams", "holidays", "kindergarten",
   "parents", "secondary", "students", "teachers", "technology",
@@ -38,10 +50,19 @@ export async function GET(req: Request, { params }: { params: Promise<{ slug: st
   });
   if (!pub) return new Response(null, { status: 404 });
   const image = await prisma.editorialImage.findUnique({ where: { slug }, select: { path: true, version: true } });
-  const master = image ? await storage.get(image.path) : null;
-  const body = master
-    ? await sharp(master).resize(w, h, { fit: "cover", position: sharp.strategy.attention }).webp({ quality: 80 }).toBuffer()
-    : await fallbackCover(slug, pub.category, w, h);
+  const cached = "editorial-crops/" + slug + "/" + ratio + "-" + (image ? image.version : COVER_REVISION) + ".webp";
+  let body = await storage.get(cached);
+  if (!body)
+    body = await serial(async () => {
+      const again = await storage.get(cached);
+      if (again) return again;
+      const master = image ? await storage.get(image.path) : null;
+      const out = master
+        ? await sharp(master).resize(w, h, { fit: "cover", position: sharp.strategy.attention }).webp({ quality: 80 }).toBuffer()
+        : await fallbackCover(slug, pub.category, w, h);
+      await storage.put(cached, out);
+      return out;
+    });
   const requested = new URL(req.url).searchParams.get("v");
   // A versioned URL never changes content; the cover URL is replaced once the illustration exists.
   const cache = image && requested === image.version
