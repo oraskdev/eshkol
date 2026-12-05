@@ -18,7 +18,30 @@ import { prisma } from "@/lib/db";
 import directory from "@/lib/learning/council-directory.json";
 import { institutions } from "@/lib/learning/academic";
 import { ResourceActions } from "./ResourceActions";
+import { getT } from "@/lib/i18n/server";
+import { bandLabel, gradeLabel } from "@/lib/i18n/grades";
+import type { Locale } from "@/lib/i18n/config";
+
+type T = ((he: string) => string) & { locale: Locale };
+/** Hebrew counts stay plain; Arabic uses Western digits. */
+export function formatNumber(n: number, locale: Locale) {
+  if (locale === "he") return String(n);
+  return new Intl.NumberFormat(locale === "ar" ? "ar-u-nu-latn" : "en-US").format(n);
+}
+/**
+ * An age band or grade in the reader's language. Hebrew is shown as stored; `heGrade`
+ * keeps the Hebrew grade prefix of the filter menus for bare grade letters.
+ */
+export function bandName(b: string, t: T, heGrade = false) {
+  if (t.locale === "he") return heGrade && grades.includes(b) ? "כיתה " + b : b;
+  const label = bandLabel(b, t.locale);
+  if (label !== b) return label;
+  const g = b.replace(/[׳״]/g, "");
+  return grades.includes(g) ? gradeLabel(g, t.locale) : t(b);
+}
+const DATE_LOCALE: Record<Locale, string> = { he: "he-IL", ar: "ar-u-nu-latn", en: "en-GB" };
 export async function Calendars({ institution }: { institution?: string }) {
+  const t = await getT();
   const periods = await prisma.academicPeriod.findMany({
     where: institution ? { institution } : undefined,
     orderBy: { startsOn: "asc" },
@@ -27,34 +50,39 @@ export async function Calendars({ institution }: { institution?: string }) {
     next = schoolVacations.find((v) => v.end >= today);
   return (
     <>
-      <h2 id="schools">חופשות בית הספר · תשפ״ז</h2>
+      <h2 id="schools">{t("חופשות בית הספר · תשפ״ז")}</h2>
       {next && (
         <p>
           {next.start <= today
-            ? "עכשיו בחופשת " + next.name
-            : "עוד " +
-              Math.round((Date.parse(next.start) - Date.parse(today)) / 864e5) +
-              " ימים עד " +
-              next.name}
+            ? t("עכשיו בחופשת {name}").replace("{name}", t(next.name))
+            : t("עוד {n} ימים עד {name}")
+                .replace(
+                  "{n}",
+                  formatNumber(
+                    Math.round((Date.parse(next.start) - Date.parse(today)) / 864e5),
+                    t.locale,
+                  ),
+                )
+                .replace("{name}", t(next.name))}
         </p>
       )}
       <table>
-        <caption>תאריכי התחלה, סיום וחזרה ללימודים בלוח היסודי</caption>
+        <caption>{t("תאריכי התחלה, סיום וחזרה ללימודים בלוח היסודי")}</caption>
         <thead>
           <tr>
             {["חופשה", "מתחילה", "מסתיימת", "חזרה"].map((v) => (
-              <th key={v}>{v}</th>
+              <th key={v}>{t(v)}</th>
             ))}
           </tr>
         </thead>
         <tbody>
           {schoolVacations.map((v) => (
             <tr key={v.start}>
-              <th>{v.name}</th>
+              <th>{t(v.name)}</th>
               {[v.start, v.end, v.back].map((d, i) => (
                 <td key={i}>
                   <time dateTime={d}>
-                    {new Intl.DateTimeFormat("he-IL", {
+                    {new Intl.DateTimeFormat(DATE_LOCALE[t.locale], {
                       day: "numeric",
                       month: "numeric",
                       year: "2-digit",
@@ -68,14 +96,14 @@ export async function Calendars({ institution }: { institution?: string }) {
         </tbody>
       </table>
       <a href="https://apps.education.gov.il/mankal/Hodaa.aspx?siduri=362">
-        מקור לוח החופשות במשרד החינוך
+        {t("מקור לוח החופשות במשרד החינוך")}
       </a>
       <ResourceActions
         slug="school-year"
-        title="לוח חופשות תשפ״ז"
+        title={t("לוח חופשות תשפ״ז")}
         available={["download", "print"]}
       />
-      <h2>לוחות ייעודיים לפי מוסד ומסגרת</h2>
+      <h2>{t("לוחות ייעודיים לפי מוסד ומסגרת")}</h2>
       <div className="resource-grid">
         {calendars.map((c) => (
           <Link key={c.slug} href={"/calendars/" + c.slug}>
@@ -84,16 +112,17 @@ export async function Calendars({ institution }: { institution?: string }) {
           </Link>
         ))}
       </div>
-      <h2 id="universities">לוחות שנה אקדמיים לפי מוסד</h2>
+      <h2 id="universities">{t("לוחות שנה אקדמיים לפי מוסד")}</h2>
       <p>
-        לכל אוניברסיטה מועדי סמסטר, חופשות ותקופות בחינות משלה. מועד הבחינה
-        בקורס נקבע גם לפי הפקולטה. בחרו מוסד ועיינו בלוח תשפ״ז המעודכן אצלו.
+        {t(
+          "לכל אוניברסיטה מועדי סמסטר, חופשות ותקופות בחינות משלה. מועד הבחינה בקורס נקבע גם לפי הפקולטה. בחרו מוסד ועיינו בלוח תשפ״ז המעודכן אצלו.",
+        )}
       </p>
       <form action="/calendars">
         <label>
-          בחירת מוסד{" "}
+          {t("בחירת מוסד")}{" "}
           <select name="institution" defaultValue={institution || ""}>
-            <option value="">כל המוסדות</option>
+            <option value="">{t("כל המוסדות")}</option>
             {institutions.map((u) => (
               <option key={u.id} value={u.id}>
                 {u.name}
@@ -101,40 +130,40 @@ export async function Calendars({ institution }: { institution?: string }) {
             ))}
           </select>
         </label>{" "}
-        <button>הצגת מועדים</button>
+        <button>{t("הצגת מועדים")}</button>
       </form>
       {periods.map((p) => (
         <p key={p.id}>
           {institutions.find((u) => u.id === p.institution)?.name} · {p.kind} ·{" "}
           {p.title} · {p.startsOn} – {p.endsOn} ·{" "}
-          <a href={p.source}>מקור רשמי</a> · עודכן{" "}
+          <a href={p.source}>{t("מקור רשמי")}</a> · {t("עודכן")}{" "}
           {p.updatedAt.toISOString().slice(0, 10)}
         </p>
       ))}
       <ul>
         <li>
           <a href="https://www.tau.ac.il/calendar?tab=1">
-            אוניברסיטת תל אביב · לוח שנת הלימודים
+            {t("אוניברסיטת תל אביב · לוח שנת הלימודים")}
           </a>
         </li>
         <li>
           <a href="https://academic-secretary.huji.ac.il/לוח-שנה-אקדמי">
-            האוניברסיטה העברית · הלוח האקדמי
+            {t("האוניברסיטה העברית · הלוח האקדמי")}
           </a>
         </li>
       </ul>
       <section aria-labelledby="council-directory">
-        <h2 id="council-directory">מוסדות להשכלה גבוהה לפי אזור</h2>
+        <h2 id="council-directory">{t("מוסדות להשכלה גבוהה לפי אזור")}</h2>
         <p>
-          מחפשים מכללה או אוניברסיטה? בחרו אזור ופתחו את הרשומה ברשימת המועצה
-          להשכלה גבוהה. מועדי הלימודים מופיעים בנפרד למעלה כאשר יש לנו לוח רשמי
-          מאומת.
+          {t(
+            "מחפשים מכללה או אוניברסיטה? בחרו אזור ופתחו את הרשומה ברשימת המועצה להשכלה גבוהה. מועדי הלימודים מופיעים בנפרד למעלה כאשר יש לנו לוח רשמי מאומת.",
+          )}
         </p>
         {Array.from(new Set(directory.map((row) => row.region)))
           .sort()
           .map((region) => (
             <details key={region}>
-              <summary>{region}</summary>
+              <summary>{t(region)}</summary>
               <ul>
                 {directory
                   .filter((row) => row.region === region)
@@ -150,7 +179,7 @@ export async function Calendars({ institution }: { institution?: string }) {
     </>
   );
 }
-export function Catalog({
+export async function Catalog({
   center,
   q = "",
   band = "",
@@ -166,9 +195,11 @@ export function Catalog({
   subject?: string;
 }) {
   if (center === "tools") return <ToolDirectory query={q} />;
+  const t = await getT();
+  const arrow = t.locale === "en" ? "→" : "←";
   if (center === "calculators") {
-    const list = instruments.filter((t) =>
-      normalizeSearch(t.title + " " + t.description + " " + t.group).includes(
+    const list = instruments.filter((tool) =>
+      normalizeSearch(tool.title + " " + tool.description + " " + tool.group).includes(
         normalizeSearch(q),
       ),
     );
@@ -176,36 +207,38 @@ export function Catalog({
       <>
         <form className="library-filter">
           <label>
-            חיפוש כלי
+            {t("חיפוש כלי")}
             <input id="catalog-search" name="q" defaultValue={q} />
           </label>
-          <button>חיפוש</button>
+          <button>{t("חיפוש")}</button>
         </form>
         <div className="resource-grid">
           {normalizeSearch("מחשבון ציון משוקלל").includes(
             normalizeSearch(q),
           ) && (
             <Link href="/learn/weighted-grade">
-              <small>סטודנטים</small>
-              <strong>מחשבון ציון משוקלל</strong>
-              <p>חישוב לפי משקל העבודה והמבחן.</p>
+              <small>{t("סטודנטים")}</small>
+              <strong>{t("מחשבון ציון משוקלל")}</strong>
+              <p>{t("חישוב לפי משקל העבודה והמבחן.")}</p>
             </Link>
           )}
-          {list.map((t) => (
-            <Link key={t.slug} href={"/tools/" + t.slug}>
-              <small>{t.group}</small>
-              <strong>{t.title}</strong>
-              <p>{t.description}</p>
+          {list.map((tool) => (
+            <Link key={tool.slug} href={"/tools/" + tool.slug}>
+              <small>{t(tool.group)}</small>
+              <strong>{tool.title}</strong>
+              <p>{tool.description}</p>
             </Link>
           ))}
         </div>
         {!list.length && (
           <p>
-            לא נמצאו כלים נוספים לחיפוש הזה.{" "}
-            <Link href="/calculators">כל המחשבונים</Link>
+            {t("לא נמצאו כלים נוספים לחיפוש הזה.")}{" "}
+            <Link href="/calculators">{t("כל המחשבונים")}</Link>
           </p>
         )}
-        <Link href="/worksheets">דפי עבודה ומחוללי תרגול ←</Link>
+        <Link href="/worksheets">
+          {t("דפי עבודה ומחוללי תרגול")} {arrow}
+        </Link>
       </>
     );
   }
@@ -216,7 +249,7 @@ export function Catalog({
       <div className="resource-grid">
         {puzzleIndex.map(([slug, title, desc, subject]) => (
           <Link key={slug} href={"/games/" + slug}>
-            <small>{subject}</small>
+            <small>{t(subject)}</small>
             <strong>{title}</strong>
             <p>{desc}</p>
           </Link>
@@ -253,88 +286,93 @@ export function Catalog({
     <>
       <form className="library-filter" action={"/" + center}>
         <label>
-          חיפוש
+          {t("חיפוש")}
           <input
             id="catalog-search"
             name="q"
             defaultValue={q}
             maxLength={100}
-            placeholder="למשל חציון או רגשות"
+            placeholder={t("למשל חציון או רגשות")}
           />
         </label>
         <label>
-          גיל או שכבה
+          {t("גיל או שכבה")}
           <select name="band" defaultValue={band}>
-            <option value="">כל הגילים</option>
+            <option value="">{t("כל הגילים")}</option>
             {[...new Set([...bands, ...grades, ...pool.map((r) => r.band)])]
               .filter((b) => pool.some((r) => matchesLearningBand(r.band, b)))
               .map((b) => (
-                <option key={b} value={b}>{grades.includes(b) ? "כיתה " + b : b}</option>
+                <option key={b} value={b}>{bandName(b, t, true)}</option>
               ))}
           </select>
         </label>
         <label>
-          מקצוע
+          {t("מקצוע")}
           <select name="subject" defaultValue={subject}>
-            <option value="">כל המקצועות</option>
+            <option value="">{t("כל המקצועות")}</option>
             {Array.from(new Set(pool.map((r) => r.subject))).map((s) => (
-              <option key={s}>{s}</option>
+              <option key={s} value={s}>
+                {t(s)}
+              </option>
             ))}
           </select>
         </label>
-        <button>חיפוש</button>
+        <button>{t("חיפוש")}</button>
       </form>
       {center === "parents" && !q && !band && !subject && (
         <section>
-          <h2>מה אפשר לנסות בבית השבוע?</h2>
+          <h2>{t("מה אפשר לנסות בבית השבוע?")}</h2>
           <div className="resource-grid">
             <Link href="/learn/memory-board-evidence">
-              <strong>בגן · משחק זיכרון עם חפצים מהבית</strong>
+              <strong>{t("בגן · משחק זיכרון עם חפצים מהבית")}</strong>
               <p>
-                הניחו שלושה חפצים על מגבת. הילדה בוחרת מה לכסות ואתם מנחשים מה
-                השתנה. החליפו תפקידים ובקשו רמז אחד על המקום.
+                {t(
+                  "הניחו שלושה חפצים על מגבת. הילדה בוחרת מה לכסות ואתם מנחשים מה השתנה. החליפו תפקידים ובקשו רמז אחד על המקום.",
+                )}
               </p>
             </Link>
             <Link href="/learn/offset-ruler-length">
-              <strong>ביסודי · כמה ארוך העיפרון?</strong>
+              <strong>{t("ביסודי · כמה ארוך העיפרון?")}</strong>
               <p>
-                התחילו למדוד בסימון 3 ושוב בסימון 5. השוו את שתי הקריאות ובקשו
-                מהילד להראות באצבע את המרווח שמייצג סנטימטר אחד.
+                {t(
+                  "התחילו למדוד בסימון 3 ושוב בסימון 5. השוו את שתי הקריאות ובקשו מהילד להראות באצבע את המרווח שמייצג סנטימטר אחד.",
+                )}
               </p>
             </Link>
             <Link href="/learn/cash-calendar-commitments">
-              <strong>בחטיבה · מתכננים ערב משחקים</strong>
+              <strong>{t("בחטיבה · מתכננים ערב משחקים")}</strong>
               <p>
-                רשמו על פתקים שלושה דברים שאפשר להכין ומה כבר הוזמן. בחרו יחד מה
-                אפשר להוסיף לתכנון בעזרת תקציב דמיוני. את פרטי התקציב המשפחתי
-                אפשר להשאיר מחוץ למשחק.
+                {t(
+                  "רשמו על פתקים שלושה דברים שאפשר להכין ומה כבר הוזמן. בחרו יחד מה אפשר להוסיף לתכנון בעזרת תקציב דמיוני. את פרטי התקציב המשפחתי אפשר להשאיר מחוץ למשחק.",
+                )}
               </p>
             </Link>
           </div>
-          <h2>עוד פעילויות לפי גיל ומקצוע</h2>
+          <h2>{t("עוד פעילויות לפי גיל ומקצוע")}</h2>
         </section>
       )}
       {showHelperExample && (
         <section className="resource-preview">
-          <h2>נסו להסביר לפני שמבקשים רמז</h2>
+          <h2>{t("נסו להסביר לפני שמבקשים רמז")}</h2>
           <p>
-            מי גדול יותר, 0.7 או 0.68? נסו לכתוב את שני המספרים במאיות. אם
-            נתקעתם במעבר מעשיריות למאיות, בקשו הסבר על הדוגמה הזאת.
+            {t(
+              "מי גדול יותר, 0.7 או 0.68? נסו לכתוב את שני המספרים במאיות. אם נתקעתם במעבר מעשיריות למאיות, בקשו הסבר על הדוגמה הזאת.",
+            )}
           </p>
           <ResourceActions
             slug="decimal-comparison"
-            title="השוואת מספרים עשרוניים לפי ערך המקום"
+            title={t("השוואת מספרים עשרוניים לפי ערך המקום")}
             available={["ai"]}
           />
           <p>
-            אחרי ההסבר, בדקו בעצמכם אם אותה שיטה עובדת עבור 0.6 ו־0.57.{" "}
+            {t("אחרי ההסבר, בדקו בעצמכם אם אותה שיטה עובדת עבור 0.6 ו־0.57.")}{" "}
             <Link href="/learn/decimal-comparison">
-              לדוגמה הפתורה ולדף התרגול
+              {t("לדוגמה הפתורה ולדף התרגול")}
             </Link>
           </p>
         </section>
       )}
-      {showHelperExample && <h2>דוגמאות נוספות שאפשר לברר עם העוזר</h2>}
+      {showHelperExample && <h2>{t("דוגמאות נוספות שאפשר לברר עם העוזר")}</h2>}
       <div className="resource-grid">
         {(showHelperExample
           ? filtered.filter((r) =>
@@ -351,7 +389,7 @@ export function Catalog({
         ).map((r) => (
           <Link key={r.slug} href={"/learn/" + r.slug}>
             <small>
-              {r.band} · {r.subject}
+              {bandName(r.band, t)} · {t(r.subject)}
             </small>
             <strong>{r.title}</strong>
             {(center !== "parents" || q || band || subject) && <p>{r.intro}</p>}
@@ -360,8 +398,8 @@ export function Catalog({
       </div>
       {!filtered.length && (
         <p>
-          לא נמצאו יחידות מתאימות.{" "}
-          <Link href={"/" + center}>לכל החומרים בקטגוריה</Link>
+          {t("לא נמצאו יחידות מתאימות.")}{" "}
+          <Link href={"/" + center}>{t("לכל החומרים בקטגוריה")}</Link>
         </p>
       )}
     </>

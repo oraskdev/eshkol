@@ -5,24 +5,27 @@ import { SiteFrame } from "@/components/marketing/SiteFrame";
 import { centers, type Center } from "@/lib/learning/catalog";
 import { publicMetadata } from "@/lib/public-site";
 import { Catalog } from "./Catalog";
-export function hubMeta(center: Center) {
+import { getT } from "@/lib/i18n/server";
+/** Pass the page's translator to localize the title and description; Hebrew without one. */
+export function hubMeta(center: Center, t: (he: string) => string = (he) => he) {
   const [title, desc] = centers[center];
-  return publicMetadata("/" + center, title + " | KitaAlef", desc);
+  return publicMetadata("/" + center, t(title) + " | KitaAlef", t(desc));
 }
-export function Hub({
+export async function Hub({
   center,
   filters,
 }: {
   center: Center;
   filters: Record<string, string>;
 }) {
-  const [title, desc] = centers[center];
+  const t = await getT();
+  const [title, desc] = centers[center].map((s) => t(s));
   const val = (s: unknown) => (typeof s === "string" ? s.slice(0, 100) : "");
   return (
     <SiteFrame>
       <section className={"library hub-" + center}>
-        <nav aria-label="נתיב ניווט">
-          <Link href="/">בית</Link> / {title}
+        <nav aria-label={t("נתיב ניווט")}>
+          <Link href="/">{t("בית")}</Link> / {title}
         </nav>
         {center !== "worksheets" && <header className="hub-banner">
           <h1>{title}</h1>
@@ -31,7 +34,7 @@ export function Hub({
         {["kindergarten", "teachers", "students", "parents"].includes(
           center,
         ) && (
-          <nav className="hub-shortcuts" aria-label="קיצורי דרך">
+          <nav className="hub-shortcuts" aria-label={t("קיצורי דרך")}>
             {(
               {
                 kindergarten: [
@@ -62,14 +65,14 @@ export function Hub({
               } as Record<string, string[][]>
             )[center].map(([url, label]) => (
               <Link key={url} href={url}>
-                {label}
+                {t(label)}
               </Link>
             ))}
           </nav>
         )}
         {(center === "teachers" || center === "kindergarten") && (
           <section>
-            <h2>סטודיו ליצירת ערכות</h2>
+            <h2>{t("סטודיו ליצירת ערכות")}</h2>
             <div className="resource-grid">
               {studioItems.map((s) => (
                 <Link key={s.slug} href={"/studio/" + s.slug}>
@@ -82,19 +85,19 @@ export function Hub({
         )}
         {center === "students" && (
           <section>
-            <h2>בדיקת התאמה למלגת חונכות</h2>
+            <h2>{t("בדיקת התאמה למלגת חונכות")}</h2>
             <p>
-              לפני הרשמה השוו בין שעות החונכות, הנסיעות והמערכת שלכם. רשמו מי
-              איש הקשר, מה נדרש לדווח ובאילו תאריכים מתחייבים לפעילות. סכום
-              המלגה ותנאי הזכאות נקבעים על ידי המפעיל לשנה ולמסלול הנבחרים.
+              {t(
+                "לפני הרשמה השוו בין שעות החונכות, הנסיעות והמערכת שלכם. רשמו מי איש הקשר, מה נדרש לדווח ובאילו תאריכים מתחייבים לפעילות. סכום המלגה ותנאי הזכאות נקבעים על ידי המפעיל לשנה ולמסלול הנבחרים.",
+              )}
             </p>
             <p>
               <a href="https://www.perach.org.il/על-המלגה">
-                תנאי מלגת פר״ח באתר התוכנית
+                {t("תנאי מלגת פר״ח באתר התוכנית")}
               </a>{" "}
               ·{" "}
               <a href="https://www.perach.org.il/איתור-מסגרת-למלגה">
-                איתור מסגרת חונכות לפי אזור
+                {t("איתור מסגרת חונכות לפי אזור")}
               </a>
             </p>
           </section>
@@ -102,17 +105,17 @@ export function Hub({
         {center === "bagrut" && (
           <p>
             <a href="https://meyda.education.gov.il/sheeloney_bagrut/">
-              למאגר שאלוני הבגרות של משרד החינוך
+              {t("למאגר שאלוני הבגרות של משרד החינוך")}
             </a>{" "}
-            · <Link href="/magazine/category/exams">שיטות פתרון</Link>
+            · <Link href="/magazine/category/exams">{t("שיטות פתרון")}</Link>
           </p>
         )}
         {center === "psychometric" && (
           <p>
             <a href="https://www.nite.org.il/psychometric-entrance-test/preparation/">
-              הכנה רשמית של המרכז הארצי לבחינות ולהערכה
+              {t("הכנה רשמית של המרכז הארצי לבחינות ולהערכה")}
             </a>{" "}
-            · <Link href="/magazine/analogy-direction">תרגול אנלוגיות</Link>
+            · <Link href="/magazine/analogy-direction">{t("תרגול אנלוגיות")}</Link>
           </p>
         )}
         {center === "learn" ? (

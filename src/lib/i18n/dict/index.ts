@@ -6,6 +6,8 @@ import homeAr from "./home.ar.json";
 import homeEn from "./home.en.json";
 import lessonAr from "./lesson.ar.json";
 import lessonEn from "./lesson.en.json";
+import libraryAr from "./library.ar.json";
+import libraryEn from "./library.en.json";
 import subjectsAr from "./subjects.ar.json";
 import subjectsEn from "./subjects.en.json";
 
@@ -13,5 +15,5 @@ import subjectsEn from "./subjects.en.json";
 export const CHROME_AR: Dict = chromeAr;
 export const CHROME_EN: Dict = chromeEn;
 /** Everything, for server rendering. */
-export const ALL_AR: Dict = { ...chromeAr, ...homeAr, ...subjectsAr, ...lessonAr };
-export const ALL_EN: Dict = { ...chromeEn, ...homeEn, ...subjectsEn, ...lessonEn };
+export const ALL_AR: Dict = { ...chromeAr, ...homeAr, ...subjectsAr, ...lessonAr, ...libraryAr };
+export const ALL_EN: Dict = { ...chromeEn, ...homeEn, ...subjectsEn, ...lessonEn, ...libraryEn };
