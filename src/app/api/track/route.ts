@@ -5,7 +5,7 @@ import { rateLimit } from "@/lib/rate-limit";
 import { israelDate } from "@/lib/dates";
 import { clientIp } from "@/lib/request";
 import { cleanReferrer, deviceOf, isBot } from "@/lib/visitors";
-import { allPublicPaths, publicBrowsingPath } from "@/lib/public-site";
+import { isMeasuredPublicPath } from "@/lib/growth/public-measurement";
 import { consentCookie } from "@/lib/site-preferences";
 
 export const dynamic = "force-dynamic";
@@ -16,11 +16,7 @@ export async function POST(req: NextRequest) {
   const ip = await clientIp();
   if (!rateLimit(`track:${ip}`, 1500, 60_000)) return empty();
   const body = await req.json().catch(() => null);
-  if (!body || !publicBrowsingPath(body.path) || !["view","presence"].includes(body.kind)) return empty();
-  if(!allPublicPaths().includes(body.path)){
-    const match=/^\/(news|magazine)\/([a-z0-9-]{1,80})$/.exec(body.path);
-    if(!match || !await prisma.publication.findFirst({where:{channel:match[1],slug:match[2],status:"PUBLISHED",publishedAt:{lte:new Date()}},select:{slug:true}}))return empty();
-  }
+  if (!body || !["view","presence"].includes(body.kind) || !await isMeasuredPublicPath(body.path)) return empty();
   const now = new Date();
   const day=israelDate(now).toISOString().slice(0,10);
   const dailyCookie=req.cookies.get("kita_public_day")?.value;
