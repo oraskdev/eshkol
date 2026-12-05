@@ -1976,5 +1976,82 @@
     "url": "https://openstax.org/books/college-physics-2e/pages/2-3-time-velocity-and-speed",
     "checkedAt": "2026-12-05",
     "sourceSha256": "a66fb882da88696f9d1a394318a3a78f5fde5e98f9901270356554f4b8ca1dd1"
+  },
+  {
+    "lesson": "density-float-or-sink",
+    "sheets": [],
+    "issuer": "OpenStax",
+    "title": "צפיפות",
+    "scope": "המקור מגדיר צפיפות כמסה חלקי נפח ומסביר מתי גוף צף בנוזל. נתוני הקובייה והמסמר נכתבו לתרגול.",
+    "printLabel": "OpenStax College Physics 2e, 11.2 Density",
+    "url": "https://openstax.org/books/college-physics-2e/pages/11-2-density",
+    "checkedAt": "2026-12-05",
+    "sourceSha256": "ef841f796f8f0e50ee9e7a534771d0e18bacbac5888c6861b939287abeab8a43"
+  },
+  {
+    "lesson": "solid-liquid-gas-container",
+    "sheets": [],
+    "issuer": "OpenStax",
+    "title": "מצבי צבירה",
+    "scope": "המקור מתאר את תכונות המוצק, הנוזל והגז מבחינת צורה ונפח. הדוגמאות נכתבו לתרגול.",
+    "printLabel": "OpenStax Chemistry 2e, 1.2 Phases and Classification of Matter",
+    "url": "https://openstax.org/books/chemistry-2e/pages/1-2-phases-and-classification-of-matter",
+    "checkedAt": "2026-12-05",
+    "sourceSha256": "155fb087346a4a6fa21c950704c134084cbb84a7d856f277b2020d5f4b54bd73"
+  },
+  {
+    "lesson": "mass-conserved-closed-bottle",
+    "sheets": [],
+    "issuer": "OpenStax",
+    "title": "שימור החומר",
+    "scope": "המקור מציג את חוק שימור החומר. נתוני השקילה נכתבו לתרגול.",
+    "printLabel": "OpenStax Chemistry 2e, 1.2 Phases and Classification of Matter",
+    "url": "https://openstax.org/books/chemistry-2e/pages/1-2-phases-and-classification-of-matter",
+    "checkedAt": "2026-12-05",
+    "sourceSha256": "155fb087346a4a6fa21c950704c134084cbb84a7d856f277b2020d5f4b54bd73"
+  },
+  {
+    "lesson": "mass-versus-weight-moon",
+    "sheets": [],
+    "issuer": "OpenStax",
+    "title": "מסה ומשקל",
+    "scope": "המקור מבחין בין מסה למשקל. נתוני האסטרונאוטית נכתבו לתרגול, ויחס הכבידה על הירח מעוגל.",
+    "printLabel": "OpenStax Chemistry 2e, 1.2 Phases and Classification of Matter",
+    "url": "https://openstax.org/books/chemistry-2e/pages/1-2-phases-and-classification-of-matter",
+    "checkedAt": "2026-12-05",
+    "sourceSha256": "155fb087346a4a6fa21c950704c134084cbb84a7d856f277b2020d5f4b54bd73"
+  },
+  {
+    "lesson": "percent-up-then-down",
+    "sheets": [],
+    "issuer": "OpenStax",
+    "title": "אחוז עלייה וירידה",
+    "scope": "המקור מציג חישוב של עלייה וירידה באחוזים ביחס לכמות המקורית. המחירים נכתבו לתרגול.",
+    "printLabel": "OpenStax Prealgebra 2e, 6.2 Solve General Applications of Percent",
+    "url": "https://openstax.org/books/prealgebra-2e/pages/6-2-solve-general-applications-of-percent",
+    "checkedAt": "2026-12-05",
+    "sourceSha256": "0a3bdc71f6b0b09798e577317b733657163faac9cda1a0fc5774d78a06ab93b2"
+  },
+  {
+    "lesson": "demand-price-quantity",
+    "sheets": [],
+    "issuer": "OpenStax",
+    "title": "חוק הביקוש",
+    "scope": "המקור מגדיר את חוק הביקוש ומבחין בין ביקוש לבין כמות מבוקשת. נתוני הקפיטריה נכתבו לתרגול.",
+    "printLabel": "OpenStax Principles of Economics 3e, 3.1 Demand, Supply, and Equilibrium",
+    "url": "https://openstax.org/books/principles-economics-3e/pages/3-1-demand-supply-and-equilibrium-in-markets-for-goods-and-services",
+    "checkedAt": "2026-12-05",
+    "sourceSha256": "d87aac1b5451a422ccbefd0ba69dad68cbdebbcfdacac6354664200f76fb493c"
+  },
+  {
+    "lesson": "pythagoras-ladder-wall",
+    "sheets": [],
+    "issuer": "OpenStax",
+    "title": "משפט פיתגורס",
+    "scope": "המקור מציג את משפט פיתגורס ושימושיו במשולש ישר זווית. נתוני הסולם נכתבו לתרגול.",
+    "printLabel": "OpenStax Prealgebra 2e, 9.3 Angles, Triangles and the Pythagorean Theorem",
+    "url": "https://openstax.org/books/prealgebra-2e/pages/9-3-use-properties-of-angles-triangles-and-the-pythagorean-theorem",
+    "checkedAt": "2026-12-05",
+    "sourceSha256": "4ebde5eb034da0591c3d6a63bb9efe113ae9e27ade8ac63d31e060c34fabed28"
   }
 ]
