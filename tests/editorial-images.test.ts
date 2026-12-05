@@ -145,3 +145,13 @@ it("serves a unique cover until the illustration exists, then crops the illustra
   expect([meta.width, meta.height]).toEqual([1200, 1200]);
   expect(square.headers.get("cache-control")).toContain("immutable");
 });
+
+it("keeps the child renderer's crop sizes in step with the served ratios", async () => {
+  const { IMAGE_RATIOS } = await import("../src/lib/editorial/images");
+  // @ts-expect-error plain ESM script without types
+  const { RATIOS } = await import("../scripts/editorial/render-image.mjs").catch(() => ({ RATIOS: null }));
+  expect(RATIOS ?? null).not.toBeNull();
+  expect(Object.fromEntries(Object.entries(RATIOS).map(([k, v]) => [k, [...(v as number[])]]))).toEqual(
+    Object.fromEntries(Object.entries(IMAGE_RATIOS).map(([k, v]) => [k, [...v]])),
+  );
+});

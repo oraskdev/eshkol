@@ -1,7 +1,8 @@
-import { createHash } from "node:crypto";
 import type { PrismaClient } from "@prisma/client";
-import sharp from "sharp";
-import { storage } from "../../src/lib/storage";
+import { spawn } from "node:child_process";
+import { mkdtemp, rm, writeFile } from "node:fs/promises";
+import { tmpdir } from "node:os";
+import { join } from "node:path";
 import { classifyFailure, retryAfterMs, sanitizeProviderCode } from "../../src/lib/provider-circuit";
 import { ProviderPause, circuitFailure, circuitGate, circuitSuccess } from "./model";
 
@@ -84,6 +85,35 @@ async function reserveImage(db: PrismaClient, task: string, reserve: number) {
   });
 }
 
+function childEnv(): NodeJS.ProcessEnv {
+  const env: Record<string, string> = { MALLOC_ARENA_MAX: "2" };
+  for (const k of ["PATH", "NODE_ENV", "STORAGE_DIR"]) if (process.env[k]) env[k] = process.env[k]!;
+  return env as unknown as NodeJS.ProcessEnv;
+}
+
+async function renderInChild(image: Buffer, channel: string, slug: string) {
+  const dir = await mkdtemp(join(tmpdir(), "kita-img-"));
+  const input = join(dir, "in");
+  try {
+    await writeFile(input, image);
+    const out = await new Promise<string>((resolve, reject) => {
+      const child = spawn(process.execPath, [join(process.cwd(), "scripts/editorial/render-image.mjs"), "master", input, channel, slug], {
+        env: childEnv(),
+        stdio: ["ignore", "pipe", "inherit"],
+      });
+      let text = "";
+      child.stdout!.on("data", (d: Buffer) => (text += d));
+      child.on("error", reject);
+      child.on("exit", (code) => (code === 0 ? resolve(text) : reject(new Error("render-image exit " + code))));
+    });
+    const parsed = JSON.parse(out) as { path: string; version: string };
+    if (!/^[a-f0-9]{12}$/.test(parsed.version)) throw new Error("render-image output");
+    return parsed;
+  } finally {
+    await rm(dir, { recursive: true, force: true });
+  }
+}
+
 /** Draws and stores one illustration. Returns false when every article already has one. */
 export async function imageCycle(db: PrismaClient, fetcher: typeof fetch = fetch): Promise<boolean> {
   const key = process.env.XAI_API_KEY;
@@ -145,14 +175,9 @@ export async function imageCycle(db: PrismaClient, fetcher: typeof fetch = fetch
   }
   await circuitSuccess(db, new Date(), IMAGE_PROVIDER);
   await update({ result: "METERED", billedMicros: ticksToMicros(ticks) });
-  // Re-encode: strips metadata and guarantees the stored master is a real 1600x900 WebP.
-  const master = await sharp(Buffer.from(b64, "base64"))
-    .resize(MASTER[0], MASTER[1], { fit: "cover" })
-    .webp({ quality: 82 })
-    .toBuffer();
-  const version = createHash("sha256").update(master).digest("hex").slice(0, 12);
-  const path = "editorial-images/" + row.channel + "/" + row.slug + "-" + version + ".webp";
-  await storage.put(path, master);
+  // Decode/resize in a short-lived child process: it writes the master and every served crop,
+  // then exits and returns its memory. The shared 512 MB container was OOM-killed otherwise.
+  const { path, version } = await renderInChild(Buffer.from(b64, "base64"), row.channel, row.slug);
   await db.editorialImage.upsert({
     where: { slug: row.slug },
     create: { slug: row.slug, channel: row.channel, path, version, model: imageModel, width: MASTER[0], height: MASTER[1] },
