@@ -121,6 +121,11 @@ try {
   });
   const page = await context.newPage(),
     req = context.request;
+  await page.goto(base + "/tools/survey-overlap");
+  await page.getByRole("button", { name: /חישוב עם הנתונים שלי/ }).click();
+  await page.getByRole("button", { name: "חישוב", exact: true }).click();
+  await page.getByRole("dialog", { name: /^חישוב עם הנתונים שלי · כמה משתתפים/ }).waitFor();
+  await page.keyboard.press("Escape");
   const post = (action, value, slug = "median") =>
     req.post(base + "/api/learning/action", { data: { slug, action, value } });
   for (const action of actions)
