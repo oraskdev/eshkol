@@ -62,3 +62,12 @@ it("names grades in each language", () => {
   expect(gradeLabel("יא", "ar")).toBe("الصف 11");
   expect(gradeLabel("ב", "en")).toBe("Grade 2");
 });
+
+it("names age bands in each language", async () => {
+  const { bandLabel } = await import("../src/lib/i18n/grades");
+  expect(bandLabel("א׳–ג׳", "ar")).toBe("الصفوف 1–3");
+  expect(bandLabel("י׳–י״ב", "en")).toBe("Grades 10–12");
+  expect(bandLabel("ז׳–ט׳", "en")).toBe("Grades 7–9");
+  expect(bandLabel("גן 5–6", "ar")).toBe("الروضة (5–6)");
+  expect(bandLabel("א׳–ג׳", "he")).toBe("א׳–ג׳");
+});
