@@ -17,7 +17,7 @@ import {
   norm,
   worksheetDraft,
 } from "./learning-author";
-import { ProviderPause, writeJson } from "./model";
+import { ProviderPause, writeJson, textModelEnabled } from "./model";
 
 import { coverageCandidate } from "./worksheet-coverage";
 import { matchWorksheet, worksheetEntries } from "../../src/lib/learning/worksheet-filters";
@@ -256,7 +256,7 @@ export async function printCycle(
   db: PrismaClient,
   mode: "lesson" | "workshop" | "coverage" = "lesson",
 ) {
-  if (!process.env.OPENAI_API_KEY || process.env.KITA_EDITORIAL_MODEL === "off")
+  if (!textModelEnabled())
     throw new ProviderPause(1800000, "disabled");
   const [independent, units, jobs] = await Promise.all([
     db.editorialPrintable.findMany({ select: { worksheet: true } }),

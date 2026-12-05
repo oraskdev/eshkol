@@ -7,7 +7,7 @@ import {
   numericInstructions,
   verifiedCalculation,
 } from "./numeric-proof";
-import { ProviderPause, writeJson } from "./model";
+import { ProviderPause, writeJson, textModelEnabled } from "./model";
 
 type Task = { prompt: string; answer: string; why: string };
 type Paper = { worksheet: Worksheet; tasks: Task[] };
@@ -61,7 +61,7 @@ const checks = z.object({
     .max(15),
 });
 export async function recheckOlderArithmetic(db: PrismaClient) {
-  if (!process.env.OPENAI_API_KEY || process.env.KITA_EDITORIAL_MODEL === "off")
+  if (!textModelEnabled())
     throw new ProviderPause(1800000, "disabled");
   const [units, singles, receipts] = await Promise.all([
     db.editorialLearningUnit.findMany({

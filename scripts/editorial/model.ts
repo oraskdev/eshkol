@@ -31,6 +31,22 @@ export class ProviderPause extends Error {
 
 const PROVIDER = "openai";
 
+// The owner moved article writing to xAI (2026-12-05) while the OpenAI account has no credit.
+// xAI is used whenever its key exists, unless KITA_TEXT_PROVIDER=openai.
+// Prices from https://api.x.ai/v1/language-models: grok-4.20 non-reasoning $1.25 in / $2.50 out per 1M tokens.
+export const XAI_TEXT_PROVIDER = "xai-text";
+export const xaiTextModel = process.env.KITA_XAI_TEXT_MODEL || "grok-4.20-0309-non-reasoning";
+const xaiCharge = (input: number, output: number) => Math.ceil((125 * input + 250 * output) / 100);
+export const xaiMonthlyCapMicros = Math.round(Number(process.env.KITA_XAI_TEXT_MONTHLY_CAP_USD || 10) * 1e6);
+export const xaiDailyCapMicros = Math.round(Number(process.env.KITA_XAI_TEXT_DAILY_CAP_USD || 1.5) * 1e6);
+export function textProvider(): "xai" | "openai" | null {
+  if (process.env.KITA_EDITORIAL_MODEL === "off") return null;
+  if (process.env.XAI_API_KEY && process.env.KITA_TEXT_PROVIDER !== "openai") return "xai";
+  return process.env.OPENAI_API_KEY ? "openai" : null;
+}
+/** True when some text provider is configured for the editorial tracks. */
+export const textModelEnabled = () => textProvider() !== null;
+
 /**
  * Shared circuit gate. While the breaker is open nobody calls the provider and no
  * spend is reserved. When the wait is over exactly one caller claims a probe.
@@ -114,18 +130,20 @@ export async function writeJson(
   schema?: Record<string, unknown>,
   useDefaultModel = false,
 ): Promise<unknown> {
-  const key = process.env.OPENAI_API_KEY;
-  if (!key || process.env.KITA_EDITORIAL_MODEL === "off")
-    throw new ProviderPause(3600000, "disabled");
+  const provider = textProvider();
+  if (!provider) throw new ProviderPause(3600000, "disabled");
+  const xai = provider === "xai";
+  const key = (xai ? process.env.XAI_API_KEY : process.env.OPENAI_API_KEY)!;
+  const breaker = xai ? XAI_TEXT_PROVIDER : PROVIDER;
   if (evidence.length > 45000 || limit > 7000 || limit < 100)
     throw new Error("Editorial request bounds");
   // The 403/404 fallback to the default model is part of the same (possibly probing) request.
-  if (!useDefaultModel) await circuitGate(db);
+  if (!useDefaultModel) await circuitGate(db, Date.now(), breaker);
   const messages = [
     { role: "system", content: instructions },
     { role: "user", content: evidence },
   ];
-  const model =
+  const model = xai ? xaiTextModel :
     [
       "blind-indexed",
       "blind-layered",
@@ -144,11 +162,8 @@ export async function writeJson(
         json_schema: { name: "educational_review", strict: true, schema },
       }
     : { type: "json_object" };
-  const reserve = charge(
-    model,
-    Buffer.byteLength(JSON.stringify({ messages, format })) + 512,
-    limit,
-  );
+  const inputBound = Buffer.byteLength(JSON.stringify({ messages, format })) + 512;
+  const reserve = xai ? xaiCharge(inputBound, limit) : charge(model, inputBound, limit);
   const now = new Date();
   const receipt = await db.$transaction(async (tx) => {
     await tx.$queryRaw`SELECT pg_advisory_xact_lock(649051)::text`;
@@ -160,10 +175,13 @@ export async function writeJson(
     const [row] = await tx.$queryRaw<{ life: bigint; day: bigint }[]>`
       SELECT COALESCE(sum(COALESCE("billedMicros", "reservedMicros")),0)::bigint AS life,
       COALESCE(sum(COALESCE("billedMicros", "reservedMicros")) FILTER (WHERE "createdAt" >= ${start}),0)::bigint AS day
-      FROM "EditorialCharge" WHERE stage <> 'illustration'`; // illustrations have their own cap
+      FROM "EditorialCharge" WHERE stage <> 'illustration'
+        AND (model LIKE 'grok%') = ${xai}
+        AND (${!xai} OR month = ${now.toISOString().slice(0, 7)})`; // illustrations have their own cap
+    // OpenAI: lifetime campaign + daily cap. xAI: its own monthly + daily cap.
     if (
-      Number(row.life) + reserve > campaignCapMicros ||
-      Number(row.day) + reserve > dailyCapMicros
+      Number(row.life) + reserve > (xai ? xaiMonthlyCapMicros : campaignCapMicros) ||
+      Number(row.day) + reserve > (xai ? xaiDailyCapMicros : dailyCapMicros)
     )
       throw new ProviderPause(3600000, "budget");
     return tx.editorialCharge.create({
@@ -186,14 +204,14 @@ export async function writeJson(
   await acquireProvider();
   // Another track may have opened the breaker while this one waited for a slot.
   const [circuit] = await db.$queryRaw<{ state: string; category: string | null; retryAt: Date | null }[]>`
-    SELECT state, category, "retryAt" FROM "ProviderCircuit" WHERE provider = ${PROVIDER}`;
+    SELECT state, category, "retryAt" FROM "ProviderCircuit" WHERE provider = ${breaker}`;
   if (circuit?.state === "open" && circuit.retryAt && +circuit.retryAt > Date.now() && !useDefaultModel) {
     releaseProvider();
     await update({ result: "SKIPPED_CIRCUIT", billedMicros: 0 });
     throw new ProviderPause(Math.max(60_000, +circuit.retryAt - Date.now()), "circuit-" + (circuit.category ?? "open"));
   }
   try {
-    res = await fetch("https://api.openai.com/v1/chat/completions", {
+    res = await fetch(xai ? "https://api.x.ai/v1/chat/completions" : "https://api.openai.com/v1/chat/completions", {
       method: "POST",
       redirect: "error",
       signal: AbortSignal.timeout(100000),
@@ -212,7 +230,7 @@ export async function writeJson(
   } catch {
     releaseProvider();
     await update({ result: "UNCONFIRMED" }); // The provider might have processed the request.
-    const delay = await circuitFailure(db, "transient", null, null);
+    const delay = await circuitFailure(db, "transient", null, null, new Date(), breaker);
     throw new ProviderPause(delay, "transport");
   }
   releaseProvider();
@@ -225,6 +243,7 @@ export async function writeJson(
       ...(refused ? { billedMicros: 0 } : {}),
     });
     if (
+      !xai &&
       model === solvingModel &&
       stage !== "news-independent-review" &&
       [403, 404].includes(res.status)
@@ -246,6 +265,8 @@ export async function writeJson(
         category,
         code,
         retryAfterMs(res.headers.get("retry-after")),
+        new Date(),
+        breaker,
       );
       throw new ProviderPause(delay, "provider-" + res.status + (code ? ":" + code : ""));
     }
@@ -266,12 +287,16 @@ export async function writeJson(
     await update({ result: "USAGE_UNKNOWN" });
     throw new ProviderPause(3600000, "unreported-usage");
   }
-  await circuitSuccess(db);
+  await circuitSuccess(db, new Date(), breaker);
+  // xAI reports the exact cost in 1e-10 USD ticks; fall back to the list price.
+  const ticks = body.usage?.cost_in_usd_ticks;
   await update({
     result: "METERED",
     inputTokens: inCount,
     outputTokens: outCount,
-    billedMicros: charge(model, inCount, outCount),
+    billedMicros: xai
+      ? Number.isSafeInteger(ticks) && ticks >= 0 ? Math.ceil(ticks / 10_000) : xaiCharge(inCount, outCount)
+      : charge(model, inCount, outCount),
   });
   if (body.choices?.[0]?.finish_reason !== "stop")
     throw Error("Incomplete provider output");

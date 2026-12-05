@@ -16,7 +16,7 @@ import {
 } from "../../src/lib/learning/catalog";
 import { worksheets } from "../../src/lib/learning/worksheet-catalog";
 import { worksheetPDF } from "../../src/lib/learning/pdf";
-import { writeJson, ProviderPause } from "./model";
+import { writeJson, ProviderPause, textModelEnabled } from "./model";
 
 const field = (min: number, max: number) => z.string().trim().min(min).max(max);
 const literalAnswer = (max: number) =>
@@ -283,7 +283,7 @@ export async function learningCycle(
   db: PrismaClient,
   mode: "pack" | "lesson" = "pack",
 ) {
-  if (!process.env.OPENAI_API_KEY || process.env.KITA_EDITORIAL_MODEL === "off")
+  if (!textModelEnabled())
     throw new ProviderPause(1800000, "disabled");
   const [existing, receipts, independent] = await Promise.all([
     db.editorialLearningUnit.findMany({
