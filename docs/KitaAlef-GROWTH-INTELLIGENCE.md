@@ -41,3 +41,9 @@ The expanded target and requirement register lives at `content/completion/master
 ## Verified production release
 
 Commit `d7c41f5596a750f39f66498715a0b9ef8f2da1cd` is live on Render in `dep-dc9l6nu8bjmc738d6qig`. The acceptance archive contains production public screenshots, print and sitemap receipts, and isolated dashboard role checks. The authenticated national dashboard awaits access from an authorized administrator session.
+
+## Production navigation drill-down
+
+Available at https://kitaalef.com/admin/growth/navigation in release `2a99f31a2717427c68751a582ae52e2af92d19e3`. Select an inclusive UTC date range and the origin and destination sections. CSV exports use the same selection and visibility threshold as the screen. Repeated transitions can increase a pair's count. All published news and magazine entries are eligible on either side of a transition. A classroom administrator cannot read or export the national report.
+
+[Release evidence](evidence/KitaAlef-statistics-and-navigation.zip)

@@ -1,8 +1,34 @@
 # KitaAlef · Production, content and SEO acceptance
 
-Production release `d7c41f5596a750f39f66498715a0b9ef8f2da1cd` was marked live by Render in `dep-dc9l6nu8bjmc738d6qig` at 2026-12-05T00:03:31.845431Z. PRs [84](https://github.com/oraskdev/eshkol/pull/84), [87](https://github.com/oraskdev/eshkol/pull/87) and [88](https://github.com/oraskdev/eshkol/pull/88) are integrated.
+Render deployed commit `2a99f31a2717427c68751a582ae52e2af92d19e3` as `dep-dc9m96k9v7es73eusfc0` at 2026-12-05T01:16:43.18093Z. [Handoff PR 91](https://github.com/oraskdev/eshkol/pull/91) · [Production PR 92](https://github.com/oraskdev/eshkol/pull/92) · [Calculator copy fix 93](https://github.com/oraskdev/eshkol/pull/93) · [Production follow-up 94](https://github.com/oraskdev/eshkol/pull/94).
 
-## National platform and evidence
+## Statistics and probability
+
+Four public calculators now cover median absolute deviation, pooled group rates, survey overlap and two draws without replacement. Each contains a worked example that anyone can read. An authenticated QA account supplied its own inputs to the production service and checked each answer. Each calculator returned HTTP 401 for anonymous calculations and HTTP 400 for malformed authenticated inputs.
+
+| Calculator | Verified input | Production answer |
+| --- | --- | --- |
+| https://kitaalef.com/tools/absolute-median-spread | 2,4,8,12,14 | חציון המדידות 8. המרחקים בסדר עולה: 0, 4, 4, 6, 6. חציון הסטיות המוחלטות הוא 4. |
+| https://kitaalef.com/tools/combined-group-rate | 3,5,7,15 | בקבוצה א׳ 60%, בקבוצה ב׳ 46.667%. יחד יש 10 מקרים מתוך 20, שהם 50%. |
+| https://kitaalef.com/tools/survey-overlap | 30,18,11,6 | רק א׳: 12, רק ב׳: 5, שתיהן: 6. לפחות אחת: 23 (76.667%). אף אחת: 7. |
+| https://kitaalef.com/tools/two-draws-without-replacement | 6,2 | מסומן כבר בהגרלה הראשונה: 33.333%. רגיל ואחריו מסומן: 26.667%. הסיכוי הכולל: 60%. |
+
+The following existing lessons gained original problems, three worked steps and a checked extension. They retain their canonical URLs.
+
+- https://kitaalef.com/learn/median#worked-explanation
+- https://kitaalef.com/learn/median-absolute-deviation#worked-explanation
+- https://kitaalef.com/learn/sample-bias#worked-explanation
+- https://kitaalef.com/learn/weighted-picks#worked-explanation
+
+## Private navigation report
+
+The national administrator can filter measured page-to-page transitions by period, source section and destination section, and export the visible rows at https://kitaalef.com/admin/growth/navigation. The report counts opt-in transitions between published catalogue pages and shows up to 25 pairs with at least three events. Role, CSV, empty-state and visibility checks used a separate database. Actual production requests verified the sign-in boundary.
+
+The local production build prepared 1,188 printable pairs. TypeScript, 299 tests and the browser suite passed. In production, 13 public screens and the new calculator were checked at five widths. An installed PWA passed the finder, printable preview and registration journeys. Ten protected two-page worksheets were retrieved and each of their twenty QR codes decoded correctly. The UI checks covered widths of 320, 390, 430, 768 and 1440 pixels. GitHub's hosted browser job was blocked by the account billing lock. This release made zero billed editorial requests. Confirmed search index membership, provider invoices and private production analytics require separate provider or administrator evidence.
+
+[Download release evidence](evidence/KitaAlef-statistics-and-navigation.zip)
+
+## Previous national platform release
 
 The super-administrator workspace has a separate RTL layout, twenty navigation destinations, aggregate CSV, custom date comparisons, consent-based traffic and preview measurement, editorial decisions, a capped recommendation assistant, and configurable alerts. The private classroom has its own administration. An anonymous production browser reached the login page. Three role tests on a matching local production build verified the page, export and operations endpoint. The signed-in production dashboard, provider traffic and external invoices await an authorized private review.
 
@@ -57,16 +83,16 @@ Ten original Hebrew printables and an oral teaching lesson give children hands-o
 | guides | 500 | 2000 | 1500 |
 | lessons | 531 | 2000 | 1469 |
 | worksheets | 1281 | 5000 | 3719 |
-| toolsAndGames | 101 | 300 | 199 |
+| toolsAndGames | 105 | 300 | 195 |
 | games | 31 | 30 | 0 |
 | calendarPages | 100 | 100 | 0 |
 | institutions | 56 | 40 | 0 |
 | healthyNewsSources | 113 | 100 | 0 |
-| publicPagesExcludingNews | 2532 | 9600 | 7068 |
+| publicPagesExcludingNews | 2536 | 9600 | 7064 |
 | reviewedIntents | 824 | 824 | 0 |
 | reviewedPhrases | 4739 | 4739 | 0 |
 | workedExercises | 1718 | 50000 | 48282 |
-| detailedExplanations | 6 | 1000 | 994 |
+| detailedExplanations | 10 | 1000 | 990 |
 | calendarAndInstitutionPages | 100 | 300 | 200 |
 
 The accepted exercise count uses independent answer and print receipts. Total raw prompts with solutions: 3811. Directory listings, all-level filter overlaps and lesson anchors do not increase the distinct page count.
@@ -217,7 +243,7 @@ PR #70 limits generation to subjects with curriculum evidence appropriate for th
 
 ## Search, sitemaps and search-engine reporting
 
-The master sitemap and all fourteen children passed XML schema validation. Requests to each of the 2,959 canonical pages returned public HTML, a matching canonical and permitted robots directives. Googlebot, Bingbot and OAI-SearchBot were allowed to crawl these URLs. The audit found 0 duplicate-title groups, 0 duplicate-description groups, 0 identical visible-body groups and 0 canonicals unreachable from the homepage. This batch did not repeat the historical fuzzy-match audit of coloring pages.
+All fourteen sitemap categories and the root index passed XML schema validation. All 2,963 distinct canonical pages returned public HTML with matching canonicals and crawler permission. The crawl found zero duplicate titles, descriptions or identical visible bodies, and reached every canonical from the homepage. Search provider index membership requires separate evidence.
 
 | Sitemap URL | Entries |
 | --- | --- |
@@ -230,7 +256,7 @@ The master sitemap and all fourteen children passed XML schema validation. Reque
 | https://kitaalef.com/sitemaps/students.xml | 1 |
 | https://kitaalef.com/sitemaps/exams.xml | 2 |
 | https://kitaalef.com/sitemaps/games.xml | 32 |
-| https://kitaalef.com/sitemaps/tools.xml | 72 |
+| https://kitaalef.com/sitemaps/tools.xml | 76 |
 | https://kitaalef.com/sitemaps/calendar.xml | 101 |
 | https://kitaalef.com/sitemaps/magazine.xml | 501 |
 | https://kitaalef.com/sitemaps/news.xml | 2 |
@@ -7311,6 +7337,10 @@ Disposition · Optics, organic chemistry and evolution are different electives. 
 | זמן עבודה בתחנת למידה &#124; KitaAlef | https://kitaalef.com/tools/station-time |
 | קצב קריאה עד מועד הגשה &#124; KitaAlef | https://kitaalef.com/tools/reading-plan |
 | תקציב זמן לפי ניקוד &#124; KitaAlef | https://kitaalef.com/tools/exam-minutes |
+| מחשבון חציון הסטיות המוחלטות &#124; KitaAlef | https://kitaalef.com/tools/absolute-median-spread |
+| מחשבון שיעור משותף לשתי קבוצות &#124; KitaAlef | https://kitaalef.com/tools/combined-group-rate |
+| כמה משתתפים בחרו לפחות אחת משתי אפשרויות? &#124; KitaAlef | https://kitaalef.com/tools/survey-overlap |
+| הסיכוי להוציא לפחות כרטיס מסומן אחד בשתי הגרלות &#124; KitaAlef | https://kitaalef.com/tools/two-draws-without-replacement |
 | ממוצע לפי נקודות זכות &#124; KitaAlef | https://kitaalef.com/tools/credits-mean |
 | איזה ציון דרוש במבחן? &#124; KitaAlef | https://kitaalef.com/tools/required-final |
 | שינוי באחוזים &#124; KitaAlef | https://kitaalef.com/tools/percent-change |
