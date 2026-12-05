@@ -138,7 +138,14 @@
 @media(max-width:660px) {
   .home-stats {grid-template-columns: repeat(2,minmax(0,1fr)); gap: 8px}
   .home-stats > div {padding: 12px 8px}
-  .offer-grid {grid-template-columns: minmax(0,1fr); gap: 12px}
+  .offer-grid {grid-template-columns: minmax(0,1fr); gap: 10px}
+  .offer-card {display: grid; grid-template-columns: 38% minmax(0,1fr); border-radius: 16px}
+  .offer-card img {height: 100%; aspect-ratio: auto; min-height: 132px}
+  .offer-card > div {padding: 11px 12px 12px}
+  .offer-card h3 {font-size: 17px}
+  .offer-card p {font-size: 13.5px; margin: 5px 0 8px; line-height: 1.45}
+  .offer-go {font-size: 14px}
+  .home-stats > div:last-child:nth-child(odd) {grid-column: 1 / -1}
   .peek-grid {grid-template-columns: repeat(2,minmax(0,1fr)); gap: 10px}
   .pathway-art {width: calc(100% + 26px); margin: -13px -13px 0; border-radius: 16px 16px 0 0}
   .peek-coloring a:not(.peek-more) {width: 68px; height: 68px}

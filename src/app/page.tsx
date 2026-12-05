@@ -56,7 +56,11 @@ export default async function Home({
     { href: "/bagrut", image: "exams", title: "בגרויות ומחשבונים", count: 0, unit: "", text: "הכנה לבחינות הבגרות, מחשבוני ציונים ותרגול ממוקד לקראת מבחנים בתיכון ובאקדמיה." },
     { href: "/custom-apps", image: "apps", title: "אפליקציות לכיתות ולגנים", count: 0, unit: "", text: "אפליקציה אישית לכיתה או לגן: חידון סוף שנה, לוח הודעות למשפחות, סיפור כיתתי ופעילויות גיבוש." },
   ];
-  const samples = ["triangle-area", "number-bonds", "coding-loops", "map-scale"].filter((slug) => resources.some((r) => r.slug === slug));
+  // Prebuilt "ws-" previews are served from the print cache without rendering.
+  const sheets = allWorksheets();
+  const samples = ["triangle-altitudes", "number-line-jumps", "nested-loop-trace", "route-map-units"]
+    .map((slug) => sheets.find((w) => w.slug === slug))
+    .filter((w) => w !== undefined);
   const coloringSample = coloringPages.filter((_, i) => i % 50 === 0).slice(0, 8);
   const [latest, stories] = await Promise.all(
     ["news", "magazine"].map((channel) =>
@@ -216,15 +220,12 @@ export default async function Home({
             <Link href="/worksheets">לכל דפי העבודה ←</Link>
           </div>
           <div className="peek-grid">
-            {samples.map((slug) => {
-              const r = resources.find((x) => x.slug === slug)!;
-              return (
-                <Link key={slug} href={"/learn/" + slug} className="peek-page">
-                  <img src={"/api/learning/preview/" + slug} width="420" height="594" alt={"עמוד ראשון של דף העבודה: " + r.title} loading="lazy" decoding="async" />
-                  <span>{r.title}</span>
-                </Link>
-              );
-            })}
+            {samples.map((w) => (
+              <Link key={w.slug} href={"/worksheets/" + w.slug} className="peek-page">
+                <img src={"/api/learning/preview/ws-" + w.slug} width="420" height="594" alt={"עמוד ראשון של דף העבודה: " + w.title} loading="lazy" decoding="async" />
+                <span>{w.title}</span>
+              </Link>
+            ))}
           </div>
           <div className="peek-coloring">
             {coloringSample.map((p) => (
