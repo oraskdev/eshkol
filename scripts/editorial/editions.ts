@@ -24,6 +24,8 @@ const header = z
       )
       .max(8)
       .optional(),
+    // Arabic guides for Arabic-speaking students and their teachers and parents.
+    lang: z.literal("ar").optional(),
   })
   .strict();
 const digest = (s: string) =>
@@ -67,7 +69,7 @@ export function readEditions() {
         const heading = lines[i],
           body = lines[i + 1];
         if (
-          !/[א-ת]/.test(heading) ||
+          !(h.lang === "ar" ? /[\u0621-\u064A]/ : /[א-ת]/).test(heading) ||
           sections.some((s) => s.heading === heading) ||
           body.split(/\s+/).length < 25 ||
           paragraphs.has(body)

@@ -34,3 +34,7 @@ export const translate = (dict: Dict, he: string) => dict[he] ?? he;
 export const TRANSLATED_PATHS: ReadonlySet<string> = new Set(["/"]);
 export const isTranslated = (path: string) => TRANSLATED_PATHS.has(path);
 export const OG_LOCALE: Record<Locale, string> = { he: "he_IL", ar: "ar_AR", en: "en_US" };
+
+/** "ar" for text written in Arabic script with no Hebrew letters (Arabic guides), else undefined. */
+export const arabicText = (s: string): "ar" | undefined =>
+  /[ء-ي]/.test(s) && !/[א-ת]/.test(s) ? "ar" : undefined;
