@@ -18,6 +18,10 @@ const teachingFeeds = new Set([
   "press-nasa-learning",
   "press-natgeo-education",
   "press-khanacademy-blog",
+  "press-snexplores-org",
+  "press-eso-org",
+  "press-maa-org",
+  "press-ras-ac-uk",
 ]);
 const sources = registry.filter(
   (r) =>
@@ -316,6 +320,8 @@ export async function publishInstitutionReport(
       where: lease,
       data: { state, reason, assessedAt: new Date() },
     });
+    // Fixed reason strings and the registry key only: no article text or reader data.
+    if (state === "HOLD") console.info("Institution news hold", source.key, reason);
   }
   try {
     const primary = await obtain(
