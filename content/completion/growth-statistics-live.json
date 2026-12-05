@@ -1,0 +1,315 @@
+{
+  "publicScreenCount": 13,
+  "physicalHandsetVerified": false,
+  "installedPWA": [
+    {
+      "name": "installed-pwa-navigation",
+      "url": "https://kitaalef.com/worksheets?band=%D7%92%D7%9F+5%E2%80%936&subject=%D7%9E%D7%AA%D7%9E%D7%98%D7%99%D7%A7%D7%94",
+      "width": 500,
+      "standalone": true
+    },
+    {
+      "name": "installed-pwa-worksheet",
+      "url": "https://kitaalef.com/worksheets/count-garden-button-repeat",
+      "width": 500,
+      "standalone": true
+    },
+    {
+      "name": "installed-pwa-registration",
+      "url": "https://kitaalef.com/worksheets/count-garden-button-repeat",
+      "width": 500,
+      "standalone": true
+    }
+  ],
+  "signedPrintableRegression": {
+    "worksheets": 10,
+    "pages": 20,
+    "decodedQRFooters": 20
+  },
+  "checkedAt": "2026-12-05T01:20:29.835573+00:00",
+  "release": {
+    "id": "dep-dc9m96k9v7es73eusfc0",
+    "status": "live",
+    "commit": "2a99f31a2717427c68751a582ae52e2af92d19e3",
+    "startedAt": "2026-12-05T01:10:50.213129Z",
+    "finishedAt": "2026-12-05T01:16:43.18093Z"
+  },
+  "calculationAndExplanationReceipts": {
+    "calculators": [
+      {
+        "url": "https://kitaalef.com/tools/absolute-median-spread",
+        "input": "2,4,8,12,14",
+        "result": "חציון המדידות 8. המרחקים בסדר עולה: 0, 4, 4, 6, 6. חציון הסטיות המוחלטות הוא 4.",
+        "anonymous": 401,
+        "invalidInput": 400
+      },
+      {
+        "url": "https://kitaalef.com/tools/combined-group-rate",
+        "input": "3,5,7,15",
+        "result": "בקבוצה א׳ 60%, בקבוצה ב׳ 46.667%. יחד יש 10 מקרים מתוך 20, שהם 50%.",
+        "anonymous": 401,
+        "invalidInput": 400
+      },
+      {
+        "url": "https://kitaalef.com/tools/survey-overlap",
+        "input": "30,18,11,6",
+        "result": "רק א׳: 12, רק ב׳: 5, שתיהן: 6. לפחות אחת: 23 (76.667%). אף אחת: 7.",
+        "anonymous": 401,
+        "invalidInput": 400
+      },
+      {
+        "url": "https://kitaalef.com/tools/two-draws-without-replacement",
+        "input": "6,2",
+        "result": "מסומן כבר בהגרלה הראשונה: 33.333%. רגיל ואחריו מסומן: 26.667%. הסיכוי הכולל: 60%.",
+        "anonymous": 401,
+        "invalidInput": 400
+      }
+    ],
+    "workedLessons": [
+      "https://kitaalef.com/learn/median#worked-explanation",
+      "https://kitaalef.com/learn/median-absolute-deviation#worked-explanation",
+      "https://kitaalef.com/learn/sample-bias#worked-explanation",
+      "https://kitaalef.com/learn/weighted-picks#worked-explanation"
+    ]
+  },
+  "firstRelease": {
+    "id": "dep-dc9m2vbtqb8s73f77ikg",
+    "status": "live",
+    "commit": "0c0f371784cf231703931a634c75dfec5f7164b5",
+    "startedAt": "2026-12-05T00:57:33.795397Z",
+    "finishedAt": "2026-12-05T01:03:57.165069Z"
+  },
+  "sources": [
+    {
+      "url": "https://stat.ethz.ch/R-manual/R-devel/library/stats/html/mad.html",
+      "status": 200,
+      "sha256": "9fac30bcfb71e8f8c997a805782c9e8afbbe9d8d38c50c018a5573ccbf9628b7"
+    },
+    {
+      "url": "https://openstax.org/books/introductory-statistics-2e/pages/3-3-two-basic-rules-of-probability",
+      "status": 200,
+      "sha256": "25a76fd7b1409ac08777776b813af5db6b1fb28681cc14fe56048d49fb488db0"
+    },
+    {
+      "url": "https://openstax.org/books/introductory-statistics-2e/pages/1-2-data-sampling-and-variation-in-data-and-sampling",
+      "status": 200,
+      "sha256": "6f095cf37392498d9b4b8503b33886d84cf76c817d0c7a29c2845c0ca788c2c5"
+    }
+  ],
+  "learningCatalogue": {
+    "guides": 500,
+    "lessons": 531,
+    "worksheets": 1281,
+    "workedExercises": 1718,
+    "detailedExplanations": 10,
+    "calendarAndInstitutionPages": 100,
+    "games": 31,
+    "toolsAndGames": 105,
+    "calendarPages": 100,
+    "institutions": 56,
+    "healthyNewsSources": 113,
+    "publicPagesExcludingNews": 2536,
+    "reviewedIntents": 824,
+    "reviewedPhrases": 4739
+  },
+  "coverage": {
+    "total": 1740,
+    "satisfied": 317,
+    "remaining": 1423,
+    "empty": 1048
+  },
+  "publicViewportTests": [
+    {
+      "width": 320,
+      "publicExample": true,
+      "authOnCalculation": true,
+      "workedSteps": 3,
+      "overflow": 0
+    },
+    {
+      "width": 390,
+      "publicExample": true,
+      "authOnCalculation": true,
+      "workedSteps": 3,
+      "overflow": 0
+    },
+    {
+      "width": 430,
+      "publicExample": true,
+      "authOnCalculation": true,
+      "workedSteps": 3,
+      "overflow": 0
+    },
+    {
+      "width": 768,
+      "publicExample": true,
+      "authOnCalculation": true,
+      "workedSteps": 3,
+      "overflow": 0
+    },
+    {
+      "width": 1440,
+      "publicExample": true,
+      "authOnCalculation": true,
+      "workedSteps": 3,
+      "overflow": 0
+    }
+  ],
+  "privateRoleTests": {
+    "environment": "isolated database with synthetic roles",
+    "results": {
+      "roles": {
+        "guest": [
+          307,
+          307
+        ],
+        "classroom": [
+          404,
+          403
+        ],
+        "super": [
+          200,
+          200
+        ]
+      },
+      "widths": [
+        320,
+        390,
+        430,
+        768,
+        1440
+      ],
+      "privateSuppressed": true
+    }
+  },
+  "publicAccess": {
+    "/admin/growth": {
+      "http": 307,
+      "access": "sign-in required"
+    },
+    "/admin/growth/export": {
+      "http": 307,
+      "access": "sign-in required"
+    },
+    "/admin/growth/operations": {
+      "http": 307,
+      "access": "sign-in required"
+    },
+    "/admin/growth/navigation": {
+      "http": 307,
+      "access": "sign-in required"
+    },
+    "/admin/growth/export?report=navigation": {
+      "http": 307,
+      "access": "sign-in required"
+    },
+    "/api/editorial/progress": {
+      "http": 200,
+      "release": "2a99f31a2717427c68751a582ae52e2af92d19e3",
+      "privateFieldsAbsent": true
+    },
+    "/api/health": {
+      "http": 200
+    },
+    "/robots.txt": {
+      "http": 200
+    },
+    "/rss/news.xml": {
+      "http": 200,
+      "bodyType": "application/xml; charset=utf-8"
+    },
+    "/rss/magazine.xml": {
+      "http": 200,
+      "bodyType": "application/xml; charset=utf-8"
+    }
+  },
+  "consentTests": {
+    "environment": "isolated",
+    "publishedSourceAccepted": true,
+    "publishedDestinationAccepted": true,
+    "unpublishedSourceExcluded": true,
+    "privateDestinationExcluded": true,
+    "selfTransitionExcluded": true,
+    "withoutConsentExcluded": true,
+    "crossSiteExcluded": true
+  },
+  "localTests": {
+    "vitest": 299,
+    "types": "passed",
+    "build": "passed",
+    "printablePairsPrepared": 1188,
+    "browsing": "desktop, email and OAuth fixture, contextual actions, private isolation, service worker and offline tests passed"
+  },
+  "crawl": {
+    "unique": 2963,
+    "totalEntries": 2965,
+    "maps": {
+      "https://kitaalef.com/sitemaps/site.xml": 23,
+      "https://kitaalef.com/sitemaps/learning.xml": 532,
+      "https://kitaalef.com/sitemaps/worksheets.xml": 1283,
+      "https://kitaalef.com/sitemaps/kindergarten.xml": 402,
+      "https://kitaalef.com/sitemaps/teachers.xml": 7,
+      "https://kitaalef.com/sitemaps/parents.xml": 1,
+      "https://kitaalef.com/sitemaps/students.xml": 1,
+      "https://kitaalef.com/sitemaps/exams.xml": 2,
+      "https://kitaalef.com/sitemaps/games.xml": 32,
+      "https://kitaalef.com/sitemaps/tools.xml": 76,
+      "https://kitaalef.com/sitemaps/calendar.xml": 101,
+      "https://kitaalef.com/sitemaps/magazine.xml": 501,
+      "https://kitaalef.com/sitemaps/news.xml": 2,
+      "https://kitaalef.com/sitemaps/recent-news.xml": 2
+    },
+    "duplicateTitles": [],
+    "duplicateDescriptions": [],
+    "duplicateBodies": [],
+    "unreachableFromHome": [],
+    "emptyDescription": [],
+    "blocked": []
+  },
+  "automation": [
+    {
+      "id": "Automation_e58f29f628588191a7618304ed85e1d5",
+      "title": "Complete KitaAlef worksheet coverage",
+      "status": "active",
+      "next": "2026-12-05T03:10:00+02:00",
+      "recurrence": "RRULE:FREQ=HOURLY;BYMINUTE=10;BYSECOND=0"
+    },
+    {
+      "id": "Automation_129a876ce01081918ed3114a92204970",
+      "title": "Complete KitaAlef growth and platform requirements",
+      "status": "active",
+      "next": "2026-12-05T03:45:00+02:00",
+      "recurrence": "RRULE:FREQ=HOURLY;BYMINUTE=45;BYSECOND=0"
+    }
+  ],
+  "renderRadarReceipts": [
+    {
+      "at": "2026-12-05T01:15:03.636530353Z",
+      "radar": true
+    },
+    {
+      "at": "2026-12-05T01:16:43.795019721Z",
+      "radar": true
+    },
+    {
+      "at": "2026-12-05T01:16:44.320438215Z",
+      "radar": true
+    },
+    {
+      "at": "2026-12-05T01:16:44.397801689Z",
+      "radar": true
+    }
+  ],
+  "hostedCI": [
+    {
+      "message": "The job was not started because your account is locked due to a billing issue.",
+      "checkId": 145480029002
+    }
+  ],
+  "providerUsage": {
+    "billedContentCallsMadeByThisRun": 0,
+    "newSubscriptions": 0,
+    "verifiedInfrastructureInvoice": false
+  },
+  "screenshotArchive": "docs/evidence/KitaAlef-statistics-and-navigation.zip"
+}
