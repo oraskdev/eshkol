@@ -53,6 +53,17 @@ function startWriter() {
       "OPENAI_API_KEY",
       "KITA_EDITORIAL_MODEL",
       "KITA_GUIDE_QUEUE",
+      // Illustrations: xAI key, persistent disk for the stored images, and image ceilings.
+      "XAI_API_KEY",
+      "STORAGE_DIR",
+      "KITA_EDITORIAL_IMAGES",
+      "KITA_IMAGE_MODEL",
+      "KITA_IMAGE_QUALITY",
+      "KITA_IMAGE_RESOLUTION",
+      "KITA_IMAGE_PRICE_USD",
+      "KITA_IMAGE_CAP_USD",
+      "KITA_IMAGE_DAILY_CAP_USD",
+      "KITA_PROVIDER_CONCURRENCY",
       "NODE_EXTRA_CA_CERTS",
       "NODE_USE_SYSTEM_CA",
       "NODE_USE_ENV_PROXY",
@@ -81,7 +92,10 @@ function startWriter() {
 }
 if (process.env.KITA_RADAR_ENABLED !== "off") {
   startRadar();
-  if (process.env.OPENAI_API_KEY && process.env.KITA_EDITORIAL_MODEL !== "off")
+  if (
+    (process.env.OPENAI_API_KEY && process.env.KITA_EDITORIAL_MODEL !== "off") ||
+    process.env.XAI_API_KEY
+  )
     startWriter();
 }
 for (const signal of ["SIGTERM", "SIGINT"])
