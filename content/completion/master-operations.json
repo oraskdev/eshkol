@@ -1,7 +1,7 @@
 {
   "specification": "Master Completion, Growth Intelligence & Autonomous Operations, sections 1–26",
-  "verifiedAt": "2026-12-06T05:25:00Z",
-  "verifiedRelease": "6483851",
+  "verifiedAt": "2026-12-06T07:30:00Z",
+  "verifiedRelease": "24e3f3a",
   "worksheetsAutomation": "Automation_e58f29f628588191a7618304ed85e1d5",
   "growthAutomation": "Automation_129a876ce01081918ed3114a92204970",
   "terms": "Coverage pairs without age-matched primary evidence are tracked separately. Public URLs, distinct worked prompts, explanation sections, computer capabilities and provider index membership are different measurements.",
@@ -348,36 +348,36 @@
   "content": {
     "guides": {
       "target": 2000,
-      "verifiedProductionCount": 980,
-      "remaining": 1020,
+      "verifiedProductionCount": 1161,
+      "remaining": 839,
       "qualityVerification": "Resource-level acceptance receipts and live catalogue; further review tracked separately",
       "dependencies": "Verified educational resources",
       "status": "in_progress",
       "productionEvidence": "https://kitaalef.com/api/editorial/progress",
       "nextAction": "Verify current production and complete remaining educational scope",
-      "lastCheckedAt": "2026-12-06T05:24:00Z"
+      "lastCheckedAt": "2026-12-06T07:29:00Z"
     },
     "lessons": {
       "target": 2000,
-      "verifiedProductionCount": 899,
-      "remaining": 1101,
+      "verifiedProductionCount": 989,
+      "remaining": 1011,
       "qualityVerification": "Resource-level acceptance receipts and live catalogue; further review tracked separately",
       "dependencies": "Verified educational resources",
       "status": "in_progress",
       "productionEvidence": "https://kitaalef.com/api/editorial/progress",
       "nextAction": "Verify current production and complete remaining educational scope",
-      "lastCheckedAt": "2026-12-06T05:24:00Z"
+      "lastCheckedAt": "2026-12-06T07:29:00Z"
     },
     "worksheets": {
       "target": 5000,
-      "verifiedProductionCount": 2409,
-      "remaining": 2591,
+      "verifiedProductionCount": 2589,
+      "remaining": 2411,
       "qualityVerification": "Resource-level acceptance receipts and live catalogue; further review tracked separately",
       "dependencies": "Verified educational resources",
       "status": "in_progress",
       "productionEvidence": "https://kitaalef.com/api/editorial/progress",
       "nextAction": "Verify current production and complete remaining educational scope",
-      "lastCheckedAt": "2026-12-06T05:24:00Z"
+      "lastCheckedAt": "2026-12-06T07:29:00Z"
     },
     "toolsAndGames": {
       "target": 300,
@@ -844,6 +844,54 @@
       "merge": "6483851",
       "scope": "Add 90 worksheets for the 45 new lessons; IndexNow waits out switchover 502s",
       "verified": "90 of 90 /worksheets pages 200 and in sitemaps; auto-submitted {urls:90, known:5031} with no job failure"
+    },
+    {
+      "pr": "https://github.com/oraskdev/eshkol/pull/162",
+      "merge": "b8087e7",
+      "scope": "Add 45 lessons: math, earth science, computing, Tanakh and literature",
+      "verified": "45 of 45 /learn pages 200 and in sitemaps"
+    },
+    {
+      "pr": "https://github.com/oraskdev/eshkol/pull/163",
+      "merge": "ba54ca7",
+      "scope": "Add 90 worksheets for 45 lessons",
+      "verified": "90 of 90 /worksheets pages 200 and in sitemaps"
+    },
+    {
+      "pr": "https://github.com/oraskdev/eshkol/pull/164",
+      "merge": "ebfe038",
+      "scope": "IndexNow skips a cycle on 5xx during deploy switchover",
+      "verified": "No IndexNow job failures on following releases"
+    },
+    {
+      "pr": "https://github.com/oraskdev/eshkol/pull/165",
+      "merge": "7a62174",
+      "scope": "Add 45 lessons: early childhood, high-school math, Arabic math and science",
+      "verified": "45 of 45 /learn pages 200 and in sitemaps"
+    },
+    {
+      "pr": "https://github.com/oraskdev/eshkol/pull/166",
+      "merge": "ef45bf0",
+      "scope": "Add 90 worksheets (early childhood, high-school math, Arabic)",
+      "verified": "90 of 90 /worksheets pages 200 and in sitemaps"
+    },
+    {
+      "pr": "https://github.com/oraskdev/eshkol/pull/167",
+      "merge": "b307a0b",
+      "scope": "Add 90 Hebrew guides; fix ten-plagues mnemonic letter count",
+      "verified": "90 of 90 /magazine pages 200 and in sitemaps; correction live"
+    },
+    {
+      "pr": "https://github.com/oraskdev/eshkol/pull/168",
+      "merge": "bb41f8f",
+      "scope": "Index grade landing pages by pattern",
+      "verified": "kindergarten/hebrew serves index header; release-crawl failures stopped"
+    },
+    {
+      "pr": "https://github.com/oraskdev/eshkol/pull/169",
+      "merge": "24e3f3a",
+      "scope": "Add 90 more Hebrew guides",
+      "verified": "90 of 90 /magazine pages 200 and in sitemaps"
     }
   ],
   "hostingPlan": {
@@ -861,5 +909,8 @@
       "Submit sitemap and request indexing in Google Search Console",
       "Share grade and Hanukkah pages in parent/teacher groups"
     ]
+  },
+  "blockers": {
+    "xai": "xAI account out of credits / monthly limit since 2026-12-06T01:09Z; illustrations paused (owner action: top up or raise limit)"
   }
 }
