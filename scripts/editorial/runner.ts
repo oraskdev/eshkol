@@ -14,6 +14,7 @@ import { refreshCalendarLab } from "./calendar-lab";
 import { weeklyDigest } from "./digest";
 import { recheckPublished } from "./recheck";
 import { scan } from "./radar";
+import { submitIndexNow } from "./indexnow";
 const db = new PrismaClient();
 async function run() {
   do {
@@ -39,6 +40,7 @@ async function run() {
       ["digest", () => weeklyDigest(db)],
       ["links", () => auditPublicLinks(db)],
       ["release-crawl", () => verifyEditionRelease(db)],
+      ["indexnow", () => submitIndexNow(db)],
     ] as const;
     let failed = false;
     for (const [name, job] of jobs) {
