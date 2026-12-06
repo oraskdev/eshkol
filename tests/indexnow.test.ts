@@ -34,6 +34,12 @@ it("sends each sitemap URL once per release, only after the release serves traff
   const switching = (async () => new Response("", { status: 502 })) as unknown as typeof fetch;
   expect(await submitIndexNow(db, switching, commit)).toBeNull(); // switchover 502 is not a failure
 
+  const flaky = site(a);
+  const sitemap502 = (async (url: string, init?: RequestInit) =>
+    url.endsWith("/sitemap.xml") ? new Response("", { status: 502 }) : flaky.fetcher(url, init)) as typeof fetch;
+  expect(await submitIndexNow(db, sitemap502, commit)).toBeNull(); // sitemap 502 mid-switchover: retry later
+  expect(flaky.posts).toEqual([]);
+
   const first = site(a);
   expect(await submitIndexNow(db, first.fetcher, commit)).toBe(2);
   expect(first.posts[0].urlList).toEqual(a);

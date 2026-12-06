@@ -13,6 +13,13 @@ const LIMIT = 10000; // IndexNow maximum per request.
 const parser = new XMLParser({ isArray: (n) => n === "sitemap" || n === "url" });
 const digest = (url: string) => createHash("sha256").update(url).digest("hex").slice(0, 12);
 
+// 5xx while Render switches instances: skip this cycle quietly; release-crawl reports lasting outages.
+class Transient extends Error {
+  constructor(status: number) {
+    super("HTTP " + status);
+  }
+}
+
 async function read(url: string, fetcher: typeof fetch) {
   if (new URL(url).origin !== SITE) throw Error("Foreign destination");
   const res = await fetcher(url, {
@@ -20,6 +27,7 @@ async function read(url: string, fetcher: typeof fetch) {
     redirect: "error",
     signal: AbortSignal.timeout(15000),
   });
+  if (res.status >= 500) throw new Transient(res.status);
   if (!res.ok) throw Error("IndexNow read failed " + new URL(url).pathname + " HTTP " + res.status);
   return res.text();
 }
@@ -48,7 +56,12 @@ export async function submitIndexNow(db: PrismaClient, fetcher: typeof fetch = f
   const progress = await read(SITE + "/api/editorial/progress", fetcher).then(JSON.parse, () => null);
   if (progress?.release !== commit) return null; // Traffic has not switched to this release yet.
   const sent = new Set<string>(prior ? JSON.parse(prior.reason) : []);
-  const fresh = (await sitemapUrls(fetcher)).filter((u) => !sent.has(digest(u))).slice(0, LIMIT);
+  const all = await sitemapUrls(fetcher).catch((e) => {
+    if (e instanceof Transient) return null;
+    throw e;
+  });
+  if (!all) return null;
+  const fresh = all.filter((u) => !sent.has(digest(u))).slice(0, LIMIT);
   if (fresh.length) {
     const res = await fetcher(ENDPOINT, {
       method: "POST",
