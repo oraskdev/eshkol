@@ -1,7 +1,7 @@
 {
   "specification": "Master Completion, Growth Intelligence & Autonomous Operations, sections 1–26",
-  "verifiedAt": "2026-12-06T07:30:00Z",
-  "verifiedRelease": "24e3f3a",
+  "verifiedAt": "2026-12-06T09:30Z",
+  "verifiedRelease": "123d883",
   "worksheetsAutomation": "Automation_e58f29f628588191a7618304ed85e1d5",
   "growthAutomation": "Automation_129a876ce01081918ed3114a92204970",
   "terms": "Coverage pairs without age-matched primary evidence are tracked separately. Public URLs, distinct worked prompts, explanation sections, computer capabilities and provider index membership are different measurements.",
@@ -892,6 +892,36 @@
       "merge": "24e3f3a",
       "scope": "Add 90 more Hebrew guides",
       "verified": "90 of 90 /magazine pages 200 and in sitemaps"
+    },
+    {
+      "pr": "https://github.com/oraskdev/eshkol/pull/171",
+      "merge": "875690f",
+      "scope": "Add 90 guides",
+      "verified": "90 of 90 /magazine pages 200 and in sitemaps"
+    },
+    {
+      "pr": "https://github.com/oraskdev/eshkol/pull/172",
+      "merge": "9df6aa4",
+      "scope": "Add 90 guides",
+      "verified": "90 of 90 /magazine pages 200 and in sitemaps"
+    },
+    {
+      "pr": "https://github.com/oraskdev/eshkol/pull/173",
+      "merge": "7a4c8fa",
+      "scope": "Add final 120 guides (Hebrew g13-g14, Arabic ga4-ga5)",
+      "verified": "120 of 120 /magazine pages 200 and in sitemaps; guides 1461"
+    },
+    {
+      "pr": "https://github.com/oraskdev/eshkol/pull/174",
+      "merge": "6df24b1",
+      "scope": "Add 60 lessons: primary maths, English, science, Arabic",
+      "verified": "60 of 60 /learn pages 200 and in sitemaps; lessons 1049"
+    },
+    {
+      "pr": "https://github.com/oraskdev/eshkol/pull/175",
+      "merge": "123d883",
+      "scope": "Add 30 lessons and 120 guides",
+      "verified": "150 of 150 pages 200 and in sitemaps; lessons 1079, guides 1581, public pages 5989"
     }
   ],
   "hostingPlan": {
