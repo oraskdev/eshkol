@@ -9,6 +9,7 @@ import { categories } from "./editorial/categories";
 import type { Metadata } from "next";
 import { resources, centers } from "./learning/catalog";
 import { guides, guidePath, coverPath } from "./activity-guides";
+import { GRADE_PAGES, gradePath } from "./learning/grade-pages";
 
 export const SITE = "https://kitaalef.com";
 export const SALES = "Sales@kitaalef.com";
@@ -17,6 +18,8 @@ export const PUBLIC_PATHS = [
   "/coloring",
   ...coloringPages.map(p => "/coloring/" + p.slug),
   "/worksheets/collections/grade-1/english",
+  ...GRADE_PAGES.map(gradePath),
+  "/hanukkah",
   ...studioItems.map((s) => "/studio/" + s.slug),
   ...calendars.map((c) => "/calendars/" + c.slug),
   ...instruments.map((t) => "/tools/" + t.slug),

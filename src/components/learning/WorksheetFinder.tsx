@@ -13,6 +13,7 @@ import {
 } from "@/lib/learning/worksheet-filters";
 import { getT } from "@/lib/i18n/server";
 import { bandLabel, gradeLabel } from "@/lib/i18n/grades";
+import { GRADE_PAGES, gradePath } from "@/lib/learning/grade-pages";
 
 export const gradeOneEnglish = "/worksheets/collections/grade-1/english";
 export async function WorksheetFinder({ selection }: { selection: Selection }) {
@@ -99,6 +100,16 @@ export async function WorksheetFinder({ selection }: { selection: Selection }) {
           {t("אנגלית לכיתה א׳ · עשרה דפים שאפשר להתחיל איתם")} {arrow}
         </Link>
       </aside>
+      {!active && t.locale === "he" && (
+        <nav className="grade-links" aria-label={t("דפי עבודה לפי כיתה")}>
+          {GRADE_PAGES.map((g) => (
+            <Link key={g.slug} href={gradePath(g)}>
+              דפי עבודה {g.name}
+            </Link>
+          ))}
+          <Link href="/hanukkah">{t("דפי עבודה לחנוכה")}</Link>
+        </nav>
+      )}
       <h2 className="finder-results" id="worksheet-results">
         <span>{nf.format(results.length)}</span> {t("דפי עבודה")}
       </h2>
