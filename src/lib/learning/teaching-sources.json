@@ -10094,5 +10094,170 @@
     "url": "https://en.wikipedia.org/wiki/Five_Ws",
     "checkedAt": "2026-12-06",
     "sourceSha256": "2a26b1c4ef5386dd5aedb765a3a1929a5082d4aa4c36081a4002c53c6cb9f17e"
+  },
+  {
+    "lesson": "isotopes-average-atomic-mass",
+    "sheets": [],
+    "issuer": "ויקיפדיה",
+    "title": "Isotopes of chlorine",
+    "scope": "הערך מציין שלכלור שני איזוטופים יציבים, כלור־35 (75.8%) וכלור־37 (24.2%), ושהמסה האטומית התקנית שלו היא 35.45. פעילות השעועית ותרגיל הבור נכתבו לתרגול.",
+    "printLabel": "Wikipedia (English), Isotopes of chlorine",
+    "url": "https://en.wikipedia.org/wiki/Isotopes_of_chlorine",
+    "checkedAt": "2026-12-06",
+    "sourceSha256": "6ab3fedd4097aa84dd0177b5d83d1fa4fe22adc1994c84c7d4eed7dc6de50127"
+  },
+  {
+    "lesson": "ion-formation-electron-transfer",
+    "sheets": [],
+    "issuer": "ויקיפדיה",
+    "title": "Ion",
+    "scope": "הערך מגדיר יון כחלקיק בעל מטען חשמלי, מסביר שאניון הוא יון שיש בו יותר אלקטרונים מפרוטונים, ונותן דוגמאות כמו Na⁺ ו־Cl⁻. פעילות הדסקיות ותרגיל יון החמצן נכתבו לתרגול.",
+    "printLabel": "Wikipedia (English), Ion",
+    "url": "https://en.wikipedia.org/wiki/Ion",
+    "checkedAt": "2026-12-06",
+    "sourceSha256": "140d625135ba8f14bab5f46db86a7bd666d69365038b2c36238a604ad9409d5b"
+  },
+  {
+    "lesson": "ionic-compound-formula-charges",
+    "sheets": [],
+    "issuer": "ויקיפדיה",
+    "title": "Ionic compound",
+    "scope": "הערך מתאר תרכובת יונית כתרכובת הבנויה מיונים חיוביים ושליליים שמוחזקים בכוחות חשמליים, ומציין שהיא נייטרלית מבחינה חשמלית. פאזל היונים ותרגיל המגנזיום ניטריד נכתבו לתרגול.",
+    "printLabel": "Wikipedia (English), Ionic compound",
+    "url": "https://en.wikipedia.org/wiki/Ionic_compound",
+    "checkedAt": "2026-12-06",
+    "sourceSha256": "b27739fadaf1bb4b4c89da3fded4c08ce8407d3f8137139f62df87aa744c10f8"
+  },
+  {
+    "lesson": "covalent-bonds-shared-pairs",
+    "sheets": [],
+    "issuer": "ויקיפדיה",
+    "title": "Covalent bond",
+    "scope": "הערך מגדיר קשר קוולנטי כקשר שנוצר משיתוף זוגות אלקטרונים, מזכיר קשרים כפולים ומשולשים ומסביר את כלל האוקטט. בניית המודלים ותרגיל הפחמן הדו־חמצני נכתבו לתרגול.",
+    "printLabel": "Wikipedia (English), Covalent bond",
+    "url": "https://en.wikipedia.org/wiki/Covalent_bond",
+    "checkedAt": "2026-12-06",
+    "sourceSha256": "068a46f46bf73087f3144520a83ac12249818d5f447e2a758bba46b48056ca22"
+  },
+  {
+    "lesson": "percent-composition-by-mass",
+    "sheets": [],
+    "issuer": "ויקיפדיה",
+    "title": "Mass fraction (chemistry)",
+    "scope": "הערך מגדיר שבר מסה ואחוז מסה, ומציין שהמונח יכול לתאר את היחס בין מסת יסוד למסה הכוללת של דגימה. חישובי החומרים הביתיים ותרגיל הסידן הפחמתי נכתבו לתרגול.",
+    "printLabel": "Wikipedia (English), Mass fraction (chemistry)",
+    "url": "https://en.wikipedia.org/wiki/Mass_fraction_(chemistry)",
+    "checkedAt": "2026-12-06",
+    "sourceSha256": "e8a12fb5726f2c25fab8ae3cc336368ec888ce2102da187de1fe9b4883c307d7"
+  },
+  {
+    "lesson": "gas-molar-volume-stp",
+    "sheets": [],
+    "issuer": "ויקיפדיה",
+    "title": "Molar volume",
+    "scope": "הערך מסביר שהנפח המולרי זהה לכל הגזים האידיאליים בטמפרטורה ובלחץ נתונים, ונותן את הערכים 0.02271 מ״ק למול ב־0 מעלות וב־100 קילופסקל ו־0.02479 מ״ק למול ב־25 מעלות. פעילות השקים ותרגיל הפחמן הדו־חמצני נכתבו לתרגול.",
+    "printLabel": "Wikipedia (English), Molar volume",
+    "url": "https://en.wikipedia.org/wiki/Molar_volume",
+    "checkedAt": "2026-12-06",
+    "sourceSha256": "772a28a4ec3c72aa1676c92803f6ece7781ae6d3c04cfa3f165c7fc92115531d"
+  },
+  {
+    "lesson": "titration-unknown-concentration",
+    "sheets": [],
+    "issuer": "ויקיפדיה",
+    "title": "Titration",
+    "scope": "הערך מתאר טיטרציה כשיטה כמותית לקביעת ריכוז של חומר, מסביר את השימוש בבירטה ובמחוון ומבחין בין נקודת הסיום לנקודת השקילות. החישובים, הסימולציה והטיטרציה הביתית נכתבו לתרגול.",
+    "printLabel": "Wikipedia (English), Titration",
+    "url": "https://en.wikipedia.org/wiki/Titration",
+    "checkedAt": "2026-12-06",
+    "sourceSha256": "a828dac27c4a1889b43db4d8f8da43fa42c5860c28f83c83f064bbc1ff180532"
+  },
+  {
+    "lesson": "oxidation-numbers-rules",
+    "sheets": [],
+    "issuer": "ויקיפדיה",
+    "title": "Oxidation state",
+    "scope": "הערך מפרט את הכללים לקביעת דרגת חמצון: ליסוד חופשי 0, למימן +1, לחמצן −2, וסכום דרגות החמצון שווה למטען הכולל. משחק הכרטיסים ותרגיל המנגן נכתבו לתרגול.",
+    "printLabel": "Wikipedia (English), Oxidation state",
+    "url": "https://en.wikipedia.org/wiki/Oxidation_state",
+    "checkedAt": "2026-12-06",
+    "sourceSha256": "1485412ebc811194fd9ca2f52d04becf4aa0f1607c67705087f307aae724d627"
+  },
+  {
+    "lesson": "metal-reactivity-series-displacement",
+    "sheets": [],
+    "issuer": "ויקיפדיה",
+    "title": "Reactivity series",
+    "scope": "הערך מציג את סדרת הפעילות של המתכות, ובה מגנזיום, אבץ, ברזל, נחושת וכסף לפי סדר יורד של פעילות, ומסביר שהיא משמשת לחיזוי תגובות דחיקה. טבלת התצפיות ותרגיל הכסף נכתבו לתרגול.",
+    "printLabel": "Wikipedia (English), Reactivity series",
+    "url": "https://en.wikipedia.org/wiki/Reactivity_series",
+    "checkedAt": "2026-12-06",
+    "sourceSha256": "8fb001495d057e652cad47133a4623add77899835d18e82036ecfd28a7017b11"
+  },
+  {
+    "lesson": "catalyst-activation-energy",
+    "sheets": [],
+    "issuer": "ויקיפדיה",
+    "title": "Activation energy",
+    "scope": "הערך מגדיר אנרגיית שפעול כאנרגיה המינימלית הדרושה כדי שתגובה תתרחש, ומציין שחומר שמוריד אותה נקרא זרז. מסלול הגולות, דיאגרמות האנרגיה והמספרים בתרגילים נכתבו לתרגול.",
+    "printLabel": "Wikipedia (English), Activation energy",
+    "url": "https://en.wikipedia.org/wiki/Activation_energy",
+    "checkedAt": "2026-12-06",
+    "sourceSha256": "d5776c18fc21e23e5bdbe9df25be44384faba40ab9ae677d2a790023c156001f"
+  },
+  {
+    "lesson": "bond-energy-enthalpy-change",
+    "sheets": [],
+    "issuer": "OpenStax, אוניברסיטת רייס",
+    "title": "7.5 Strengths of Ionic and Covalent Bonds",
+    "scope": "הפרק מסביר ששבירת קשר דורשת אנרגיה ויצירתו משחררת אנרגיה, נותן את הנוסחה ΔH = ΣD(נשברים) − ΣD(נוצרים) וטבלת אנרגיות קשר שממנה נלקחו הערכים. תרגיל המים, תרגיל הברום ופעילות המודלים נכתבו לתרגול.",
+    "printLabel": "OpenStax, Chemistry 2e, 7.5",
+    "url": "https://openstax.org/books/chemistry-2e/pages/7-5-strengths-of-ionic-and-covalent-bonds",
+    "checkedAt": "2026-12-06",
+    "sourceSha256": "9040af66944e6b6d404c0b57a3788b2903e771eb42f7d11bea875d5cf948da00"
+  },
+  {
+    "lesson": "alkanes-homologous-series-formula",
+    "sheets": [],
+    "issuer": "ויקיפדיה",
+    "title": "Alkane",
+    "scope": "הערך מגדיר אלקאנים כפחמימנים רוויים עם קשרים יחידים בלבד, נותן את הנוסחה הכללית CₙH₂ₙ₊₂ ומתאר אותם כטור הומולוגי שחבריו נבדלים ביחידות CH₂. בניית המודלים ותרגיל הנוסחה נכתבו לתרגול.",
+    "printLabel": "Wikipedia (English), Alkane",
+    "url": "https://en.wikipedia.org/wiki/Alkane",
+    "checkedAt": "2026-12-06",
+    "sourceSha256": "09d170893ff2bfc176b9ce02c90031d4c6f01117f1bf3b119c0e705a56878024"
+  },
+  {
+    "lesson": "structural-isomers-pentane",
+    "sheets": [],
+    "issuer": "ויקיפדיה",
+    "title": "Structural isomer",
+    "scope": "הערך מגדיר איזומרים מבניים ומציין שלפנטאן שלושה איזומרי שלד: נורמל־פנטאן, איזופנטאן (2־מתילבוטאן) וניאופנטאן (דימתילפרופאן). פעילות הבנייה ותרגיל השרשרת נכתבו לתרגול.",
+    "printLabel": "Wikipedia (English), Structural isomer",
+    "url": "https://en.wikipedia.org/wiki/Structural_isomer",
+    "checkedAt": "2026-12-06",
+    "sourceSha256": "476de015730ff2aecd863efed480852bbcaca7e098b349b966009b06b5f93a67"
+  },
+  {
+    "lesson": "addition-polymer-polyethylene",
+    "sheets": [],
+    "issuer": "ויקיפדיה",
+    "title": "Polyethylene",
+    "scope": "הערך מציין שהמונומר של פוליאתילן הוא אתילן, C₂H₄, ומציג את משוואת הפולימריזציה שבה n מולקולות CH₂=CH₂ הופכות לשרשרת עם היחידה החוזרת –CH₂–CH₂–. פעילות השרשרת האנושית ותרגיל מספר היחידות נכתבו לתרגול.",
+    "printLabel": "Wikipedia (English), Polyethylene",
+    "url": "https://en.wikipedia.org/wiki/Polyethylene",
+    "checkedAt": "2026-12-06",
+    "sourceSha256": "db5e2cc3479b54a8fc46761ad1af2d672123d2ed3cb2908ad89b0e353db41e26"
+  },
+  {
+    "lesson": "lab-safety-ghs-pictograms",
+    "sheets": [],
+    "issuer": "המנהל האמריקאי לבטיחות ובריאות בתעסוקה (OSHA)",
+    "title": "Hazard Communication Pictograms",
+    "scope": "הדף מציין שסמל הסכנה הוא ריבוע העומד על אחד מקודקודיו, עם סמל שחור על רקע לבן ומסגרת אדומה, ומציג את הסמלים, ובהם להבה, קורוזיה, גולגולת וסמל הסביבה. התוויות, כרטיס הבטיחות וכללי המעבדה נכתבו לתרגול.",
+    "printLabel": "OSHA, Hazard Communication Pictograms",
+    "url": "https://www.osha.gov/hazcom/pictograms",
+    "checkedAt": "2026-12-06",
+    "sourceSha256": "485c218f8a24529b2a1cfed1c2f2e62e2ffef234ddbf02709959d255919ceb54"
   }
 ]
