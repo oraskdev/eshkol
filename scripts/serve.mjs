@@ -2,9 +2,20 @@
 import { spawn } from "node:child_process";
 // Two glibc malloc arenas instead of 8 per core: far less fragmentation on the 512 MB instance.
 const ARENAS = { MALLOC_ARENA_MAX: process.env.MALLOC_ARENA_MAX || "2" };
+// Cap each process's Prisma pool so the three processes together stay well
+// inside what the small Postgres plan can serve (the default is 2×CPUs+1 per
+// process). An explicit connection_limit in the URL is kept as it is.
+function withPool(url, limit) {
+  if (!url || /[?&]connection_limit=/.test(url)) return url;
+  return url + (url.includes("?") ? "&" : "?") + "connection_limit=" + limit + "&pool_timeout=20";
+}
 const web = spawn("node", ["node_modules/next/dist/bin/next", "start"], {
   stdio: "inherit",
-  env: { ...process.env, ...ARENAS },
+  env: {
+    ...process.env,
+    ...ARENAS,
+    ...(process.env.DATABASE_URL && { DATABASE_URL: withPool(process.env.DATABASE_URL, 8) }),
+  },
 });
 // Startup records capability only. No credentials or classroom data are logged.
 console.info(
@@ -48,6 +59,7 @@ function startRadar() {
   Object.assign(env, ARENAS);
   if (process.env.KITA_RADAR_DATABASE_URL)
     env.DATABASE_URL = process.env.KITA_RADAR_DATABASE_URL;
+  if (env.DATABASE_URL) env.DATABASE_URL = withPool(env.DATABASE_URL, 3);
   radar = spawn("node", ["--import", "tsx", "scripts/editorial/runner.ts"], {
     stdio: "inherit",
     env,
@@ -96,6 +108,7 @@ function startWriter() {
   Object.assign(env, ARENAS);
   if (process.env.KITA_RADAR_DATABASE_URL)
     env.DATABASE_URL = process.env.KITA_RADAR_DATABASE_URL;
+  if (env.DATABASE_URL) env.DATABASE_URL = withPool(env.DATABASE_URL, 2);
   writer = spawn(
     "node",
     [

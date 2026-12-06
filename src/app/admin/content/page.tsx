@@ -26,9 +26,9 @@ export default async function ContentPage({ searchParams }: { searchParams: Prom
     <div className="flex flex-col gap-4">
       <h1 className="text-3xl font-bold text-grape-800">📚 תוכן ומשחקים</h1>
       <div className="flex flex-wrap gap-2">
-        <Link href="/teacher/missions" className="chip">🎯 ניהול משימות</Link>
-        <Link href="/teacher/announcements" className="chip">📣 ניהול הודעות</Link>
-        <Link href="/admin/ai" className="chip">✨ יצירה עם AI</Link>
+        <Link prefetch={false} href="/teacher/missions" className="chip">🎯 ניהול משימות</Link>
+        <Link prefetch={false} href="/teacher/announcements" className="chip">📣 ניהול הודעות</Link>
+        <Link prefetch={false} href="/admin/ai" className="chip">✨ יצירה עם AI</Link>
       </div>
       <div className="grid gap-4 lg:grid-cols-[minmax(0,1fr)_minmax(0,1.1fr)]">
         <Panel title={editing ? "✏️ עריכת סיפור" : "➕ סיפור חדש"}>
@@ -48,7 +48,7 @@ export default async function ContentPage({ searchParams }: { searchParams: Prom
             <label className="flex items-center gap-2 font-semibold"><input type="checkbox" name="publish" defaultChecked={editing ? editing.status === "PUBLISHED" : true} className="size-5" /> לפרסם לילדים</label>
             <label className="flex items-center gap-2 text-sm text-ink/70"><input type="checkbox" name="force" className="size-4" /> לפרסם בכל זאת אם בדיקת ההתאמה לילדים מתריעה</label>
           </ActionForm>
-          {editing && <Link href="/admin/content" className="mt-2 inline-block text-sm underline">ביטול עריכה</Link>}
+          {editing && <Link prefetch={false} href="/admin/content" className="mt-2 inline-block text-sm underline">ביטול עריכה</Link>}
         </Panel>
         <Panel title={`📖 סיפורים (${stories.length})`}>
           {stories.length === 0 ? <p className="text-ink/60">עוד אין סיפורים. אפשר להוסיף תוכן דוגמה ב״נתוני דוגמה״.</p> : (
@@ -64,7 +64,7 @@ export default async function ContentPage({ searchParams }: { searchParams: Prom
                     <p className="text-xs text-ink/45">{STORY_TYPE_HE[s.type]} · {s._count.views} צפיות</p>
                   </div>
                   <div className="flex shrink-0 flex-col gap-1">
-                    <Link href={`/admin/content?edit=${s.id}`} className="chip">עריכה</Link>
+                    <Link prefetch={false} href={`/admin/content?edit=${s.id}`} className="chip">עריכה</Link>
                     <form action={toggleStoryAction}><input type="hidden" name="id" value={s.id} /><button className="chip w-full cursor-pointer">{s.status === "PUBLISHED" ? "הסתרה" : "פרסום"}</button></form>
                     <form action={deleteStoryAction}><input type="hidden" name="id" value={s.id} /><ConfirmButton message="למחוק את הסיפור?" className="chip w-full cursor-pointer text-rose-600">מחיקה</ConfirmButton></form>
                   </div>

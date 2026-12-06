@@ -19,13 +19,13 @@ export function StaffShell({ brandName, zoneLabel, nav, userName, children, extr
           <div className="flex flex-wrap items-center gap-1.5 text-sm">
             <span className="hidden text-ink/60 sm:inline">{userName}</span>
             <NikudToggle />
-            {extra?.map((e) => <Link key={e.href} href={e.href} className="chip">{e.emoji} {e.label}</Link>)}
+            {extra?.map((e) => <Link prefetch={false} key={e.href} href={e.href} className="chip">{e.emoji} {e.label}</Link>)}
             <form action={logoutAction}><button className="chip cursor-pointer">יציאה</button></form>
           </div>
         </div>
         <nav className="mx-auto flex max-w-6xl gap-1 overflow-x-auto px-3 pb-2" aria-label="ניווט">
           {nav.map((n) => (
-            <Link key={n.href} href={n.href} className="whitespace-nowrap rounded-xl bg-grape-50 px-3 py-1.5 text-sm font-bold text-grape-800 hover:bg-grape-100">
+            <Link prefetch={false} key={n.href} href={n.href} className="whitespace-nowrap rounded-xl bg-grape-50 px-3 py-1.5 text-sm font-bold text-grape-800 hover:bg-grape-100">
               {n.emoji} {n.label}
             </Link>
           ))}

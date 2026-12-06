@@ -54,7 +54,7 @@ export default async function AccountsReport({ searchParams }: { searchParams: P
           <h1>חשבונות למידה</h1>
           <p>{scopeText}</p>
         </div>
-        <Link className="growth-export" href={"/admin/growth" + (f.scope === "period" ? "?" + f.period.query : "")}>→ חזרה למרכז הצמיחה</Link>
+        <Link prefetch={false} className="growth-export" href={"/admin/growth" + (f.scope === "period" ? "?" + f.period.query : "")}>→ חזרה למרכז הצמיחה</Link>
       </header>
 
       <div className="growth-metrics" aria-label="סיכום">
@@ -77,8 +77,8 @@ export default async function AccountsReport({ searchParams }: { searchParams: P
         </form>
         <p className="growth-muted">
           {f.scope === "period"
-            ? <Link href={"/admin/growth/accounts"}>להצגת כל החשבונות</Link>
-            : <Link href={"/admin/growth/accounts?scope=period&d=7"}>להצגת נרשמים חדשים (7 ימים)</Link>}
+            ? <Link prefetch={false} href={"/admin/growth/accounts"}>להצגת כל החשבונות</Link>
+            : <Link prefetch={false} href={"/admin/growth/accounts?scope=period&d=7"}>להצגת נרשמים חדשים (7 ימים)</Link>}
           {" · "}<a href={"/admin/growth/accounts/export?" + back}>ייצוא סיכום מצטבר (CSV, ללא כתובות)</a>
         </p>
       </section>
@@ -104,7 +104,7 @@ export default async function AccountsReport({ searchParams }: { searchParams: P
                       <td data-label="פעולה">{r.signupAction ? labels[r.signupAction as Action] ?? r.signupAction : "לא ידוע"}</td>
                       <td data-label="קהל">{r.persona ?? "לא נבחר"}</td>
                       <td data-label="פעילות">{a ? `${fmt(a._count._all)} פעולות · אחרונה ${israelTime(a._max.at!)}` : "אין פעולות רשומות"}</td>
-                      <td><Link className="growth-row-link" href={`/admin/growth/accounts/${r.id}?back=${encodeURIComponent(back)}`}>פרטים ←</Link></td>
+                      <td><Link prefetch={false} className="growth-row-link" href={`/admin/growth/accounts/${r.id}?back=${encodeURIComponent(back)}`}>פרטים ←</Link></td>
                     </tr>
                   );
                 })}
@@ -114,8 +114,8 @@ export default async function AccountsReport({ searchParams }: { searchParams: P
         )}
         {pages > 1 && (
           <nav className="growth-ranges" aria-label="עמודים">
-            {f.page > 1 && <Link href={"/admin/growth/accounts?" + accountQueryString(f, { page: String(f.page - 1) })}>→ הקודם</Link>}
-            {f.page < pages && <Link href={"/admin/growth/accounts?" + accountQueryString(f, { page: String(f.page + 1) })}>הבא ←</Link>}
+            {f.page > 1 && <Link prefetch={false} href={"/admin/growth/accounts?" + accountQueryString(f, { page: String(f.page - 1) })}>→ הקודם</Link>}
+            {f.page < pages && <Link prefetch={false} href={"/admin/growth/accounts?" + accountQueryString(f, { page: String(f.page + 1) })}>הבא ←</Link>}
           </nav>
         )}
         <p className="growth-muted">

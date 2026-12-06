@@ -33,11 +33,11 @@ export default async function AdminHome({searchParams}:{searchParams:Promise<{vi
         </div>
         <div className="flex items-center gap-2 rounded-3xl bg-white p-2 pe-4 shadow-soft">
           <HeroFigure hero={room.heroChild} hasImage={!!room.heroImageKey} uniform={room} size={52} />
-          <span className="text-sm"><b>{room.heroTitle}</b><br />{room.heroChild ? childName(room.heroChild) : <Link href="/admin/settings" className="underline">לא נבחר</Link>}</span>
+          <span className="text-sm"><b>{room.heroTitle}</b><br />{room.heroChild ? childName(room.heroChild) : <Link prefetch={false} href="/admin/settings" className="underline">לא נבחר</Link>}</span>
         </div>
       </div>
       {o.pendingDeletions > 0 && (
-        <Link href="/admin/privacy" className="rounded-2xl border-2 border-rose-200 bg-rose-50 px-4 py-3 font-semibold text-rose-700">🛡️ {o.pendingDeletions} בקשות מחיקה ממתינות לטיפול ←</Link>
+        <Link prefetch={false} href="/admin/privacy" className="rounded-2xl border-2 border-rose-200 bg-rose-50 px-4 py-3 font-semibold text-rose-700">🛡️ {o.pendingDeletions} בקשות מחיקה ממתינות לטיפול ←</Link>
       )}
       <div className="grid grid-cols-2 gap-3 md:grid-cols-4">
         <Metric emoji="🎟️" label="הוזמנו" value={o.invited} hint="ילדים ברשימת הכיתה" />
@@ -65,10 +65,10 @@ export default async function AdminHome({searchParams}:{searchParams:Promise<{vi
         </Panel>
         <Panel title="⚡ פעולות מהירות">
           <div className="flex flex-col gap-2">
-            <Link href="/admin/students" className="btn3d btn-sm">🧒 ייבוא רשימת תלמידים</Link>
-            <Link href="/admin/invites" className="btn3d btn-sun btn-sm">🎟️ הדפסת קודי הזמנה</Link>
-            <Link href="/admin/content" className="btn3d btn-sky btn-sm">📚 סיפור חדש</Link>
-            <Link href="/teacher/missions" className="btn3d btn-leaf btn-sm">🎯 משימה חדשה</Link>
+            <Link prefetch={false} href="/admin/students" className="btn3d btn-sm">🧒 ייבוא רשימת תלמידים</Link>
+            <Link prefetch={false} href="/admin/invites" className="btn3d btn-sun btn-sm">🎟️ הדפסת קודי הזמנה</Link>
+            <Link prefetch={false} href="/admin/content" className="btn3d btn-sky btn-sm">📚 סיפור חדש</Link>
+            <Link prefetch={false} href="/teacher/missions" className="btn3d btn-leaf btn-sm">🎯 משימה חדשה</Link>
           </div>
         </Panel>
       </div>

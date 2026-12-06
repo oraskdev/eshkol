@@ -21,7 +21,7 @@ export default async function PreviewReport({ searchParams }: { searchParams: Pr
   csv.set("metric", metric);
   csv.set("section", section);
   return <div className="growth">
-    <Link href={"/admin/growth?" + period.query + "#worksheets"}>חזרה לסקירת דפי העבודה</Link>
+    <Link prefetch={false} href={"/admin/growth?" + period.query + "#worksheets"}>חזרה לסקירת דפי העבודה</Link>
     <header className="growth-header"><div><h1>תצוגות מקדימות לפי עמוד</h1>
       <p>בחרו מדד כדי למצוא חומר שקוראים הגדילו או עמוד שכדאי לבדוק בו את טעינת התמונה.</p>
     </div></header>

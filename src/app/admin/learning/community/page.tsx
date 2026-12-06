@@ -45,7 +45,7 @@ export default async function Page() {
             <p>{m.method}</p>
             <p>{m.example}</p>
             <p>{m.check}</p>
-            <Link href={"/learn/" + m.resource}>משאב מקושר</Link>
+            <Link prefetch={false} href={"/learn/" + m.resource}>משאב מקושר</Link>
             <form action={decide}>
               <input type="hidden" name="id" value={c.id} />
               <label>
