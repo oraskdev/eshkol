@@ -40,7 +40,7 @@ export default async function VisitorsPage({ searchParams }: { searchParams: Pro
         <h1 className="text-3xl font-bold text-grape-800">תנועה באתר הציבורי</h1>
         <div className="flex gap-1">
           {RANGES.map(([n, label]) => (
-            <Link key={n} href={`/admin/visitors?d=${n}`} className={`chip ${n === days ? "bg-grape-500! text-white" : ""}`}>{label}</Link>
+            <Link prefetch={false} key={n} href={`/admin/visitors?d=${n}`} className={`chip ${n === days ? "bg-grape-500! text-white" : ""}`}>{label}</Link>
           ))}
         </div>
       </div>

@@ -13,7 +13,7 @@ type GrowthRow = {name:string; impressions:number; clicks:number; ctr:number; po
 function SearchRows({rows, pages=false}: {rows:GrowthRow[]; pages?:boolean}) {
   if(!rows.length) return <p>אין עדיין נתונים זמינים בטווח הזה.</p>;
   return <div className="overflow-x-auto"><table className="table-admin"><thead><tr><th>{pages?"עמוד":"ביטוי חיפוש"}</th><th>חשיפות</th><th>קליקים</th><th>CTR</th><th>מיקום ממוצע</th></tr></thead><tbody>
-    {rows.map(r=><tr key={r.name}><td dir="auto" className="break-all">{pages?<Link href={r.name} target="_blank" rel="noopener">{r.name}</Link>:r.name}</td><td>{r.impressions.toLocaleString("he-IL")}</td><td>{r.clicks.toLocaleString("he-IL")}</td><td>{r.ctr.toFixed(2)}%</td><td>{r.position.toFixed(1)}</td></tr>)}
+    {rows.map(r=><tr key={r.name}><td dir="auto" className="break-all">{pages?<Link prefetch={false} href={r.name} target="_blank" rel="noopener">{r.name}</Link>:r.name}</td><td>{r.impressions.toLocaleString("he-IL")}</td><td>{r.clicks.toLocaleString("he-IL")}</td><td>{r.ctr.toFixed(2)}%</td><td>{r.position.toFixed(1)}</td></tr>)}
   </tbody></table></div>;
 }
 export default async function Page({
@@ -36,7 +36,7 @@ export default async function Page({
   return (
     <section>
       <h1>ביצועים בחיפוש Google</h1>
-      <p><Link href="/admin/growth">חזרה למרכז הצמיחה הארצי ←</Link></p>
+      <p><Link prefetch={false} href="/admin/growth">חזרה למרכז הצמיחה הארצי ←</Link></p>
       {report.status !== "available" ? (
         <p>
           {report.status === "unconfigured"

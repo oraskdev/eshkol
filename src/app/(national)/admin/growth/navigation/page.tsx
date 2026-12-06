@@ -17,7 +17,7 @@ export default async function NavigationReport({searchParams}:{searchParams:Prom
   const csv = new URLSearchParams(period.query);
   csv.set("report","navigation"); csv.set("origin",origin); csv.set("destination",destination);
   return <div className="growth">
-    <Link href={"/admin/growth?" + period.query + "#behavior"}>חזרה לסקירת הצמיחה</Link>
+    <Link prefetch={false} href={"/admin/growth?" + period.query + "#behavior"}>חזרה לסקירת הצמיחה</Link>
     <header className="growth-header"><div><h1>מעברים בין דפים ציבוריים</h1><p>מאילו דפים ממשיכים המבקרים, ולאיזה תוכן הם מגיעים?</p></div></header>
     <form className="growth-period" action="/admin/growth/navigation">
       <label>מתאריך<input type="date" name="from" defaultValue={query.from ?? period.first} required/></label>
