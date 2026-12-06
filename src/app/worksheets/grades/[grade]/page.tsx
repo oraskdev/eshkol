@@ -6,6 +6,7 @@ import { allResources } from "@/lib/learning/catalog";
 import { matchesLearningBand } from "@/lib/learning/search";
 import { GRADE_PAGES, findGradePage, gradePath } from "@/lib/learning/grade-pages";
 import { SITE, publicMetadata } from "@/lib/public-site";
+import { gradeSubjectPages } from "@/lib/learning/grade-subjects";
 
 // Hebrew landing pages for "דפי עבודה לכיתה …" searches. Untranslated: /ar and /en get noindex from the layout.
 export const generateStaticParams = () => GRADE_PAGES.map((g) => ({ grade: g.slug }));
@@ -59,6 +60,15 @@ export default async function Page({ params }: Props) {
             עם הכיתה.
           </p>
         </header>
+        <nav className="grade-links" aria-label="דפי עבודה לפי מקצוע">
+          {gradeSubjectPages()
+            .filter((p) => p.grade.slug === g.slug)
+            .map((p) => (
+              <Link key={p.path} href={p.path}>
+                {p.subject.label} {g.name}
+              </Link>
+            ))}
+        </nav>
         <nav aria-label="מקצועות">
           {subjects.map(([subject, list]) => (
             <a key={subject} href={"#" + encodeURIComponent(subject)}>
