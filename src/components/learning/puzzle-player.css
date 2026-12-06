@@ -145,3 +145,12 @@
     background: #f4f1e8;
   }
 }
+/* Keep undo/restart clear of the fixed phone dock (portal.css, max-width 840px). */
+@media (max-width: 840px) {
+  .puzzle-player {
+    margin-bottom: calc(80px + env(safe-area-inset-bottom));
+  }
+  .puzzle-controls {
+    scroll-margin-bottom: calc(96px + env(safe-area-inset-bottom));
+  }
+}
