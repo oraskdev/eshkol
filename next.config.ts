@@ -15,7 +15,9 @@ const nextConfig: NextConfig = {
   serverExternalPackages: ["sharp","pdfkit","@hyzyla/pdfium"],
   outputFileTracingIncludes: { "/api/learning/preview/*": ["./assets/learning/*","./assets/coloring/*.svg","./public/icons/icon-192.png","./public/icons/print-mark.png","./node_modules/pdfkit/js/data/*","./node_modules/@hyzyla/pdfium/dist/pdfium.wasm"], "/api/learning/file": ["./assets/learning/*","./assets/coloring/*.svg","./public/icons/icon-192.png","./public/icons/print-mark.png","./node_modules/pdfkit/js/data/*"] },
   // Uploads: photos (6 MB) and the intro video (up to 25 MB).
-  experimental: { serverActions: { bodySizeLimit: "30mb" }, proxyClientMaxBodySize: "30mb" },
+  // Render builders expose ~48 cores; one page-data worker per core loads the content JSON
+  // in each worker and exceeded the 8 GiB build memory. Cap the build workers.
+  experimental: { serverActions: { bodySizeLimit: "30mb" }, proxyClientMaxBodySize: "30mb", cpus: 4 },
   async redirects(){
     return Object.entries({"/generators":"/tools","/ai-help":"/ai-helper","/calendar/schools":"/calendars#schools","/calendar/universities":"/calendars#universities","/saved":"/dashboard#saved","/shared-with-me":"/dashboard#received","/downloads":"/dashboard#downloads","/settings":"/dashboard#account"}).map(([source,destination])=>({source,destination,permanent:false}));
   },
