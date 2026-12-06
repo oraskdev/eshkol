@@ -1,43 +1,39 @@
 "use client";
 import { useEffect } from "react";
-import { usePathname } from "next/navigation";
-import { publicBrowsingPath } from "@/lib/public-site";
-import { consentEvent, readTrafficChoice } from "@/lib/site-preferences";
+import { consentEvent, consentCookie, readTrafficChoice } from "@/lib/site-preferences";
 
 export const GTM_ID = "GTM-P2L3XQ69";
+
+/**
+ * Inline head snippet for public pages. Consent Mode v2 defaults to denied for every storage
+ * type; analytics storage is granted only when the visitor already chose "allow". Advertising
+ * storage is always denied. Rendered on the server so Google's tag checker finds the container.
+ */
+export function gtmHeadSnippet() {
+  return (
+    "window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}" +
+    `var a=/(?:^|; )${consentCookie}=allow(?:;|$)/.test(document.cookie);` +
+    "gtag('consent','default',{ad_storage:'denied',ad_user_data:'denied',ad_personalization:'denied',analytics_storage:a?'granted':'denied'});" +
+    "(function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({'gtm.start':new Date().getTime(),event:'gtm.js'});" +
+    "var f=d.getElementsByTagName(s)[0],j=d.createElement(s);j.async=true;j.src='https://www.googletagmanager.com/gtm.js?id='+i;" +
+    `f.parentNode.insertBefore(j,f);})(window,document,'script','dataLayer','${GTM_ID}');`
+  );
+}
 
 type Layer = unknown[];
 declare global { interface Window { dataLayer?: Layer } }
 
-/**
- * Google Tag Manager, loaded only after the visitor chose "allow" for measurement and only
- * from a public page (never admin, account, reset or share pages). Consent Mode v2 starts
- * denied and is granted for analytics only; advertising storage stays denied.
- */
+/** Passes later consent changes (allow / essential only) to Google Consent Mode. */
 export function GoogleTagManager() {
-  const path = usePathname();
   useEffect(() => {
-    function gtag(..._args: unknown[]) { (window.dataLayer = window.dataLayer || []).push(arguments); }
-    function apply() {
-      const allowed = readTrafficChoice() === "allow";
-      const loaded = !!document.getElementById("kita-gtm");
-      if (loaded) {
-        gtag("consent", "update", { analytics_storage: allowed ? "granted" : "denied" });
-        return;
-      }
-      if (!allowed || !publicBrowsingPath(path)) return;
-      gtag("consent", "default", { ad_storage: "denied", ad_user_data: "denied", ad_personalization: "denied", analytics_storage: "denied" });
-      gtag("consent", "update", { analytics_storage: "granted" });
-      window.dataLayer!.push({ "gtm.start": Date.now(), event: "gtm.js" });
-      const s = document.createElement("script");
-      s.id = "kita-gtm";
-      s.async = true;
-      s.src = "https://www.googletagmanager.com/gtm.js?id=" + GTM_ID;
-      document.head.appendChild(s);
+    function update() {
+      if (!window.dataLayer) return;
+      // gtag() must push the Arguments object, not an array.
+      (function gtag(..._a: unknown[]) { window.dataLayer!.push(arguments); })(
+        "consent", "update", { analytics_storage: readTrafficChoice() === "allow" ? "granted" : "denied" });
     }
-    apply();
-    window.addEventListener(consentEvent, apply);
-    return () => window.removeEventListener(consentEvent, apply);
-  }, [path]);
+    window.addEventListener(consentEvent, update);
+    return () => window.removeEventListener(consentEvent, update);
+  }, []);
   return null;
 }
