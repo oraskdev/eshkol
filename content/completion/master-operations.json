@@ -1,7 +1,7 @@
 {
   "specification": "Master Completion, Growth Intelligence & Autonomous Operations, sections 1–26",
-  "verifiedAt": "2026-12-05T22:23:39Z",
-  "verifiedRelease": "0d33473",
+  "verifiedAt": "2026-12-06T01:51:25Z",
+  "verifiedRelease": "257c56f",
   "worksheetsAutomation": "Automation_e58f29f628588191a7618304ed85e1d5",
   "growthAutomation": "Automation_129a876ce01081918ed3114a92204970",
   "terms": "Coverage pairs without age-matched primary evidence are tracked separately. Public URLs, distinct worked prompts, explanation sections, computer capabilities and provider index membership are different measurements.",
@@ -359,8 +359,8 @@
     },
     "lessons": {
       "target": 2000,
-      "verifiedProductionCount": 824,
-      "remaining": 1176,
+      "verifiedProductionCount": 854,
+      "remaining": 1146,
       "qualityVerification": "Resource-level acceptance receipts and live catalogue; further review tracked separately",
       "dependencies": "Verified educational resources",
       "status": "in_progress",
@@ -370,8 +370,8 @@
     },
     "worksheets": {
       "target": 5000,
-      "verifiedProductionCount": 2219,
-      "remaining": 2781,
+      "verifiedProductionCount": 2235,
+      "remaining": 2765,
       "qualityVerification": "Resource-level acceptance receipts and live catalogue; further review tracked separately",
       "dependencies": "Verified educational resources",
       "status": "in_progress",
@@ -436,8 +436,8 @@
     },
     "publicPagesExcludingNews": {
       "target": 9600,
-      "verifiedProductionCount": 4670,
-      "remaining": 5354,
+      "verifiedProductionCount": 4806,
+      "remaining": 5308,
       "qualityVerification": "Resource-level acceptance receipts and live catalogue; further review tracked separately",
       "dependencies": "Verified educational resources",
       "status": "in_progress",
@@ -469,7 +469,7 @@
     },
     "workedExercises": {
       "target": 50000,
-      "verifiedProductionCount": 7551,
+      "verifiedProductionCount": 7615,
       "remaining": 48255,
       "qualityVerification": "Distinct normalized printed prompts with a checked independent answer receipt or an independently reviewed, proof-backed published printable. This is a lower bound.",
       "dependencies": "Verified educational resources",
@@ -790,6 +790,36 @@
       "merge": "0d33473",
       "scope": "Add 30 lessons: kindergarten maths, geometry, geography and Hebrew",
       "verified": "All 30 /learn pages 200 on kitaalef.com and present in sitemaps"
+    },
+    {
+      "pr": "https://github.com/oraskdev/eshkol/pull/150",
+      "merge": "1df0a52",
+      "scope": "SEO: allow crawling of /ar, /en and preview images; IndexNow for all URLs",
+      "verified": "Live robots.txt allows /ar, /en and /api/learning/preview/; 4,673 URLs accepted by Bing IndexNow (HTTP 200)"
+    },
+    {
+      "pr": "https://github.com/oraskdev/eshkol/pull/151",
+      "merge": "05d3a4b",
+      "scope": "SEO: grade landing pages, Hanukkah hub and 16 Hanukkah worksheets",
+      "verified": "/hanukkah, 13 grade pages and 16 Hanukkah worksheets 200 live; 29 URLs accepted by IndexNow"
+    },
+    {
+      "pr": "https://github.com/oraskdev/eshkol/pull/152",
+      "merge": "7a78f7c",
+      "scope": "SEO: automatic IndexNow submission of new URLs on each release",
+      "verified": "Runner log 'IndexNow submitted {urls:4706}' then {urls:76} after the next release"
+    },
+    {
+      "pr": "https://github.com/oraskdev/eshkol/pull/153",
+      "merge": "de9cd3a",
+      "scope": "SEO: 74 subject-by-grade worksheet landing pages",
+      "verified": "/worksheets/grades/2/math live with the expected title; 76 new URLs auto-submitted"
+    },
+    {
+      "pr": "https://github.com/oraskdev/eshkol/pull/154",
+      "merge": "257c56f",
+      "scope": "Add 30 lessons: Arabic-language, secondary physics and science",
+      "verified": "All 30 /learn pages 200 and in sitemaps; auto-submitted {urls:30}"
     }
   ],
   "hostingPlan": {
@@ -798,5 +828,14 @@
     "changedAt": "2026-12-05T13:10:18Z",
     "authorizedBy": "owner, in session",
     "reason": "starter was OOM-killed 3 times on 2026-12-05 (memory 400-508 MB)"
+  },
+  "seo": {
+    "domainRegistered": "2026-11-29",
+    "indexNow": "automatic per release (runner job 'indexnow'); full inventory submitted 2026-12-06",
+    "landingPages": "13 grade pages, 74 subject-by-grade pages, /hanukkah seasonal hub",
+    "ownerActions": [
+      "Submit sitemap and request indexing in Google Search Console",
+      "Share grade and Hanukkah pages in parent/teacher groups"
+    ]
   }
 }
