@@ -1,3 +1,4 @@
+import type { ContentLang } from "../i18n/config";
 import { editorialPublic } from "./editorial-supplement";
 import additionalLessons from "./additional-lessons.json";
 import sequences from "./lesson-sequences.json";
@@ -79,8 +80,11 @@ export type Resource = {
   method?: string;
   pitfall?: string;
   centers: Center[];
-  /** Language of the lesson text when it is not Hebrew (Arabic lessons for Arabic-speaking students). */
-  lang?: "ar";
+  /**
+   * Language of the lesson text when it is not Hebrew: Arabic lessons for Arabic-speaking
+   * students, Russian lessons for Russian-speaking students and new immigrants.
+   */
+  lang?: ContentLang;
 };
 function unit(
   slug: string,

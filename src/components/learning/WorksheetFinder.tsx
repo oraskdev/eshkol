@@ -14,12 +14,13 @@ import {
 import { getT } from "@/lib/i18n/server";
 import { bandLabel, gradeLabel } from "@/lib/i18n/grades";
 import { GRADE_PAGES, gradePath } from "@/lib/learning/grade-pages";
+import { arrowOf, NUMBER_LOCALE } from "@/lib/i18n/config";
 
 export const gradeOneEnglish = "/worksheets/collections/grade-1/english";
 export async function WorksheetFinder({ selection }: { selection: Selection }) {
   const t = await getT();
-  const arrow = t.locale === "en" ? "→" : "←";
-  const nf = new Intl.NumberFormat(t.locale === "ar" ? "ar-u-nu-latn" : t.locale === "en" ? "en-US" : "he-IL");
+  const arrow = arrowOf(t.locale);
+  const nf = new Intl.NumberFormat(NUMBER_LOCALE[t.locale]);
   const entries = worksheetEntries(),
     options = worksheetOptions(entries);
   const lessons = allResources();

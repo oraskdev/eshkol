@@ -50,7 +50,7 @@ export default async function Page({ params }: Props) {
         </header>
         <div className="resource-grid">
           {sheets.slice(0, 60).map((w) => (
-            <Link key={w.slug} href={"/worksheets/" + w.slug} lang={/[ء-ي]/.test(w.title) ? "ar" : undefined}>
+            <Link key={w.slug} href={"/worksheets/" + w.slug} lang={w.lang}>
               <strong>{w.title}</strong>
               <p>{w.intro}</p>
             </Link>

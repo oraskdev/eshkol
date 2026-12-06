@@ -120,6 +120,12 @@ it("lists the Arabic and English versions of translated pages with every hreflan
   const xml = await (await mapXML("languages")).text();
   expect(xml).toContain("<loc>https://kitaalef.com/ar</loc>");
   expect(xml).toContain("<loc>https://kitaalef.com/en</loc>");
+  expect(xml).toContain("<loc>https://kitaalef.com/ru</loc>");
+  expect(xml).toContain('hreflang="ru" href="https://kitaalef.com/ru"');
+  // The Russian hub for new immigrants is fully translated, so it is listed in every language.
+  expect(xml).toContain("<loc>https://kitaalef.com/ru/russian</loc>");
+  expect(xml).toContain('hreflang="ru" href="https://kitaalef.com/ru/russian"');
+  expect(xml).toContain('hreflang="he" href="https://kitaalef.com/russian"');
   expect(xml).toContain('hreflang="he" href="https://kitaalef.com/"');
   expect(xml).toContain('hreflang="x-default" href="https://kitaalef.com/"');
   expect(xml).toContain('xmlns:xhtml="http://www.w3.org/1999/xhtml"');

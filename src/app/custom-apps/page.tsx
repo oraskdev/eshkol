@@ -9,6 +9,7 @@ import { publicMetadata, SALES, SITE, OPERATOR } from "@/lib/public-site";
 import { sendInquiry } from "../sales-actions";
 import { getT } from "@/lib/i18n/server";
 import { localizedMetadata } from "@/lib/i18n/metadata";
+import { arrowOf } from "@/lib/i18n/config";
 
 export const generateMetadata = () =>
   localizedMetadata("/custom-apps", (t) =>
@@ -32,7 +33,7 @@ export default async function Landing({
 }) {
   const selected = findGuide((await searchParams).activity);
   const t = await getT();
-  const arrow = t.locale === "en" ? "→" : "←";
+  const arrow = arrowOf(t.locale);
   return (
     <SiteFrame>
       <script

@@ -14,6 +14,7 @@ import { GAMES } from "@/lib/games/registry";
 import { getT } from "@/lib/i18n/server";
 import { gradeLabel } from "@/lib/i18n/grades";
 import { localizedMetadata } from "@/lib/i18n/metadata";
+import { arrowOf, NUMBER_LOCALE } from "@/lib/i18n/config";
 const homeMetadata = (t: (s: string) => string) => publicMetadata(
   "/",
   t("KitaAlef – כל ישראל לומדת | ספריית למידה בעברית"),
@@ -38,10 +39,10 @@ export default async function Home({
   searchParams: Promise<{ activity?: string }>;
 }) {
   const t = await getT();
-  const nf = new Intl.NumberFormat(t.locale === "ar" ? "ar-u-nu-latn" : t.locale === "en" ? "en-US" : "he-IL");
+  const nf = new Intl.NumberFormat(NUMBER_LOCALE[t.locale]);
   // Article and lesson titles are Hebrew-only for now: other languages skip those rows.
   const hebrewContent = t.locale === "he";
-  const arrow = t.locale === "en" ? "→" : "←";
+  const arrow = arrowOf(t.locale);
   const old = findGuide((await searchParams).activity);
   if (old) redirect("/custom-apps?activity=" + old.slug + "#contact");
   const guideCount = await prisma.publication
@@ -125,6 +126,9 @@ export default async function Home({
               <Link href="/bagrut"><PortalIcon name="notebook-pen" />{t("בגרויות")}</Link>
               {t.locale === "he" && Date.now() < Date.parse("2026-12-14T00:00:00+02:00") && (
                 <Link href="/hanukkah"><PortalIcon name="calendar-days" />{t("חנוכה")}</Link>
+              )}
+              {t.locale === "ru" && (
+                <Link href="/russian"><PortalIcon name="users-round" />{t("מדריך לעולים חדשים ולתלמידים דוברי רוסית")}</Link>
               )}
             </nav>
           </div>

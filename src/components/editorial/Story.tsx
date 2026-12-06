@@ -18,7 +18,7 @@ import { findResource } from "@/lib/learning/catalog";
 import { prisma } from "@/lib/db";
 import { storyImages } from "@/lib/editorial/images";
 import { getT, translatorFor } from "@/lib/i18n/server";
-import { arabicText } from "@/lib/i18n/config";
+import { dirOfLang, textLang } from "@/lib/i18n/config";
 export async function storyMeta(channel: Channel, slug: string) {
   const row = await getPublication(channel, slug);
   if (!row) notFound();
@@ -45,9 +45,9 @@ export async function Story({
 }) {
   const row = await getPublication(channel, slug);
   if (!row) notFound();
-  // An Arabic guide keeps Arabic labels, whatever the reader's site language.
-  const lang = arabicText(row.title);
-  const t = lang ? translatorFor("ar") : await getT();
+  // An Arabic or Russian guide keeps labels in its own language, whatever the reader's site language.
+  const lang = textLang(row.title);
+  const t = lang ? translatorFor(lang) : await getT();
   const path = "/" + channel + "/" + slug,
     key = channel + "-" + slug,
     source = evidenceOf(row.evidence);
@@ -120,7 +120,7 @@ export async function Story({
       <article
         className={"library editorial-story " + channel + "-story"}
         lang={lang}
-        dir={lang ? "rtl" : undefined}
+        dir={lang ? dirOfLang(lang) : undefined}
         data-edition={channel === "magazine" ? row.version : undefined}
       >
         <script

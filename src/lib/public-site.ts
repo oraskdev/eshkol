@@ -36,6 +36,8 @@ export const PUBLIC_PATHS = [
   ...Object.keys(centers).map((s) => "/" + s),
   ...resources.map((r) => "/learn/" + r.slug),
   "/about",
+  // Guide for new immigrants (olim) and Russian-speaking students, with Russian materials.
+  "/russian",
   "/class-committee-ideas",
   "/accessibility",
   "/cookies",

@@ -1,12 +1,12 @@
 import { worksheetEntries, matchWorksheet } from "./worksheet-filters";
 import { GRADE_PAGES, GRADE_SUBJECTS, MIN_SUBJECT_SHEETS, gradePath } from "./grade-pages";
 
-const hebrewSheet = (title: string) => !/[ء-ي]/.test(title);
-// Arabic-language worksheets belong on the Arabic subject page only.
+// Arabic-language worksheets belong on the Arabic subject page only; Russian ones never appear
+// on the Hebrew grade pages (they are listed on the Russian hub).
 export function gradeSubjectSheets(band: string, label: string) {
   return worksheetEntries().filter(
     (w) =>
-      (label === "ערבית" || hebrewSheet(w.title)) &&
+      (!w.lang || (w.lang === "ar" && label === "ערבית")) &&
       w.subjects.includes(label) &&
       matchWorksheet(w, { band }),
   );
