@@ -92,7 +92,11 @@ it("keeps Russian worksheets off the Hebrew grade pages and lists them on the Ru
   // The grade landing page keeps only Hebrew sheets (`!w.lang`).
   const gradeSheets = entries.filter((w) => !w.lang && matchWorksheet(w, { band: pick.w.band })).map((w) => w.slug);
   expect(gradeSheets).not.toContain(russian.slug);
-  expect(russianMaterials().sheets.map((w) => w.slug)).toEqual([russian.slug]);
+  // The hub lists Russian sheets only (the repository now ships its own Russian sheets too).
+  const hub = russianMaterials().sheets;
+  expect(hub.map((w) => w.slug)).toContain(russian.slug);
+  expect(hub.map((w) => w.slug)).not.toContain(base.slug);
+  expect(hub.every((w) => w.slug.startsWith("ru"))).toBe(true);
   expect(readFileSync("src/app/worksheets/grades/[grade]/page.tsx", "utf8")).toContain("(w) => !w.lang && matchWorksheet");
 });
 
