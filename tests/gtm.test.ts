@@ -1,6 +1,6 @@
 import { describe, expect, it } from "vitest";
 import vm from "node:vm";
-import { gtmHeadSnippet, GTM_ID } from "@/components/ui/GoogleTagManager";
+import { gtmHeadSnippet, GTM_ID } from "@/lib/gtm";
 
 function run(cookie: string) {
   const inserted: { src?: string }[] = [];
