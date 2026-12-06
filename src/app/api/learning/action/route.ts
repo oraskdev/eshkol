@@ -28,15 +28,24 @@ import { rateLimit } from "@/lib/rate-limit";
 import { SITE } from "@/lib/public-site";
 import { sign, unsign } from "@/lib/auth/tokens";
 
+const GUEST_PLAY = ["first-grade-app", "sixth-grade-graduation-quiz"];
+const clientKey = (req: Request) =>
+  (req.headers.get("x-forwarded-for") || "").split(",")[0].trim() || "unknown";
+
 export async function POST(req: Request) {
   if (!sameSiteJSON(req)) return json({}, 403);
-  const account = await learner();
-  if (!account) return json({ error: "authentication_required" }, 401);
-  if (!rateLimit("learning-action:" + account.id, 150, 60000))
-    return json({ error: "יותר מדי פעולות. נסו שוב בעוד דקה." }, 429);
+  const signedIn = await learner();
   const b = await req.json().catch(() => null);
   if (!b || typeof b.slug !== "string" || !actions.includes(b.action))
-    return json({}, 400);
+    return signedIn ? json({}, 400) : json({ error: "authentication_required" }, 401);
+  // The two public activity games can be played without an account: rounds are signed tokens,
+  // nothing is stored for guests, and guests share one per-IP rate bucket.
+  const guest = !signedIn && b.action === "play" && GUEST_PLAY.includes(b.slug);
+  if (!signedIn && !guest) return json({ error: "authentication_required" }, 401);
+  const account = signedIn || { id: "guest", verifiedAt: null };
+  const bucket = signedIn ? signedIn.id : "guest:" + clientKey(req);
+  if (!rateLimit("learning-action:" + bucket, guest ? 60 : 150, 60000))
+    return json({ error: "יותר מדי פעולות. נסו שוב בעוד דקה." }, 429);
   if (b.action === "account" && b.slug === "dashboard")
     return json({ dashboard: true });
   const { slug, action } = b,
@@ -75,8 +84,17 @@ export async function POST(req: Request) {
   if (!color && !studio && !tool && !game && !sheet && !article && !contentTitle(slug))
     return json({}, 404);
   const id = { accountId: account.id, slug };
-  const log = (kind: string) =>
-    prisma.learningEvent.create({ data: { ...id, kind } });
+  const log = async (kind: string) => {
+    if (!guest) await prisma.learningEvent.create({ data: { ...id, kind } });
+  };
+  const complete = async () => {
+    if (!guest)
+      await prisma.learningItem.upsert({
+        where: { accountId_slug: id },
+        create: { ...id, completed: true },
+        update: { completed: true },
+      });
+  };
   if (studio && action === "generate") {
     if (!validTheme(b.value))
       return json({ error: "בחרו נושא מתוך הרשימה." }, 400);
@@ -126,11 +144,7 @@ export async function POST(req: Request) {
       if (!next) return json({ error: "סיבוב לא תקין. התחילו משחק חדש." }, 400);
       if (!b.challenge) await log("play");
       if (next.complete)
-        await prisma.learningItem.upsert({
-          where: { accountId_slug: id },
-          create: { ...id, completed: true },
-          update: { completed: true },
-        });
+        await complete();
       return json(next);
     }
     let round = 0,
@@ -154,11 +168,7 @@ export async function POST(req: Request) {
       round = c.round + 1;
       score = c.score + Number(correct);
       if (round === (quiz ? trip.length : 1)) {
-        await prisma.learningItem.upsert({
-          where: { accountId_slug: id },
-          create: { ...id, completed: true },
-          update: { completed: true },
-        });
+        await complete();
         return json({
           complete: true,
           text:
