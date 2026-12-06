@@ -8,6 +8,7 @@ import {
 import { SITE, publicMetadata } from "@/lib/public-site";
 import { getT } from "@/lib/i18n/server";
 import { localizedMetadata } from "@/lib/i18n/metadata";
+import { arrowOf } from "@/lib/i18n/config";
 
 const title = "דפי עבודה באנגלית לכיתה א׳",
   description =
@@ -19,7 +20,7 @@ export async function generateMetadata() {
 }
 export default async function Page() {
   const t = await getT();
-  const arrow = t.locale === "en" ? "→" : "←";
+  const arrow = arrowOf(t.locale);
   const rows = worksheetEntries()
     .filter(
       (w) =>

@@ -6,6 +6,7 @@ import { publicMetadata } from "@/lib/public-site";
 import { SiteFrame } from "@/components/marketing/SiteFrame";
 import { ResourceActions } from "@/components/learning/ResourceActions";
 import { getT } from "@/lib/i18n/server";
+import { arrowOf } from "@/lib/i18n/config";
 type Props = { params: Promise<{ slug: string }> };
 async function lookup(params: Props["params"]) {
   const t = findTool("tool-" + (await params).slug);
@@ -57,7 +58,7 @@ export default async function Page({ params }: Props) {
           available={["calculate", "share", "save", "report"]}
         />
         {t.lesson && <p><Link href={"/learn/" + t.lesson[0]}>{t.lesson[1]}</Link></p>}
-        <Link href="/calculators">{tr("למחשבונים נוספים")} {tr.locale === "en" ? "→" : "←"}</Link>
+        <Link href="/calculators">{tr("למחשבונים נוספים")} {arrowOf(tr.locale)}</Link>
       </article>
     </SiteFrame>
   );

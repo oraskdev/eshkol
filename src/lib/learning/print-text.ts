@@ -28,7 +28,7 @@ export function printText(
   value: string,
   x: number,
   y: number,
-  options: { width: number; align: "center" | "right" },
+  options: { width: number; align: "center" | "right" | "left" },
 ) {
   if (!/[\p{Script=Hebrew}\p{Script=Arabic}]/u.test(value))
     return pdf.text(value, x, y, options);
@@ -76,7 +76,7 @@ export function printText(
     }
     const widths = runs.map((glyph) => pdf.widthOfString(glyph));
     const remaining = options.width - widths.reduce((sum, w) => sum + w, 0);
-    let left = x + (options.align === "center" ? remaining / 2 : remaining);
+    let left = x + (options.align === "center" ? remaining / 2 : options.align === "left" ? 0 : remaining);
     pdf.markContent("Span", { actual: line });
     for (const [i, glyph] of runs.entries()) {
       if (glyph !== " ") pdf.text(glyph, left, y, { lineBreak: false });

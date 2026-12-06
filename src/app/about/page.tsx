@@ -3,12 +3,13 @@ import { SiteFrame } from "@/components/marketing/SiteFrame";
 import { publicMetadata, SALES } from "@/lib/public-site";
 import { getT } from "@/lib/i18n/server";
 import { localizedMetadata } from "@/lib/i18n/metadata";
+import { arrowOf } from "@/lib/i18n/config";
 
 export const generateMetadata = () => localizedMetadata("/about", (t) => publicMetadata("/about", t("איך מקימים מרחב דיגיטלי פרטי לכיתה? | KitaAlef"), t("מדריך לוועד הכיתה על בחירת פעילות, הזמנת המשפחות ושמירה על פרטיות הילדים. כך מתחילים לתכנן את האפליקציה הכיתתית שלכם.")));
 
 export default async function About() {
   const t = await getT();
-  const arrow = t.locale === "en" ? "→" : "←";
+  const arrow = arrowOf(t.locale);
   return <SiteFrame><article className="market-article">
     <h1>{t("איך מקימים מרחב דיגיטלי לכיתה?")}</h1>
     <p className="market-lead">{t("מתחילים במה שהייתם רוצים שיקרה בין הילדים. לכיתה חדשה זו יכולה להיות היכרות עם החברים. בכיתה שכבר מכירה, אפשר לבחור משימה משותפת או מסורת לימי הולדת.")}</p>

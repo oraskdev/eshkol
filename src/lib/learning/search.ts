@@ -27,7 +27,9 @@ export function normalizeSearch(value: string) {
     .normalize("NFKD")
     .replace(/[\u0591-\u05C7]/g, "")
     .replace(/[׳״'"]/g, "")
-    .toLowerCase();
+    .toLowerCase()
+    // Russian: ё is commonly written as е (NFKD splits it into е + U+0308).
+    .replace(/ё/g, "е");
   for (const [variant, canonical] of Object.entries(variants))
     s = s.split(variant).join(canonical);
   return s

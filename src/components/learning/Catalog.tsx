@@ -20,13 +20,13 @@ import { institutions } from "@/lib/learning/academic";
 import { ResourceActions } from "./ResourceActions";
 import { getT } from "@/lib/i18n/server";
 import { bandLabel, gradeLabel } from "@/lib/i18n/grades";
-import type { Locale } from "@/lib/i18n/config";
+import { arrowOf, DATE_LOCALE, NUMBER_LOCALE, type Locale } from "@/lib/i18n/config";
 
 type T = ((he: string) => string) & { locale: Locale };
 /** Hebrew counts stay plain; Arabic uses Western digits. */
 export function formatNumber(n: number, locale: Locale) {
   if (locale === "he") return String(n);
-  return new Intl.NumberFormat(locale === "ar" ? "ar-u-nu-latn" : "en-US").format(n);
+  return new Intl.NumberFormat(NUMBER_LOCALE[locale]).format(n);
 }
 /**
  * An age band or grade in the reader's language. Hebrew is shown as stored; `heGrade`
@@ -39,7 +39,6 @@ export function bandName(b: string, t: T, heGrade = false) {
   const g = b.replace(/[׳״]/g, "");
   return grades.includes(g) ? gradeLabel(g, t.locale) : t(b);
 }
-const DATE_LOCALE: Record<Locale, string> = { he: "he-IL", ar: "ar-u-nu-latn", en: "en-GB" };
 export async function Calendars({ institution }: { institution?: string }) {
   const t = await getT();
   const periods = await prisma.academicPeriod.findMany({
@@ -196,7 +195,7 @@ export async function Catalog({
 }) {
   if (center === "tools") return <ToolDirectory query={q} />;
   const t = await getT();
-  const arrow = t.locale === "en" ? "→" : "←";
+  const arrow = arrowOf(t.locale);
   if (center === "calculators") {
     const list = instruments.filter((tool) =>
       normalizeSearch(tool.title + " " + tool.description + " " + tool.group).includes(

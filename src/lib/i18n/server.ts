@@ -1,10 +1,10 @@
 import "server-only";
 import { headers } from "next/headers";
 import { DEFAULT_LOCALE, isLocale, LOCALE_HEADER, PATH_HEADER, translate, type Dict, type Locale } from "./config";
-import { ALL_AR, ALL_EN, CHROME_AR, CHROME_EN } from "./dict";
+import { ALL_AR, ALL_EN, ALL_RU, CHROME_AR, CHROME_EN, CHROME_RU } from "./dict";
 
-export const CHROME: Record<Locale, Dict> = { he: {}, ar: CHROME_AR, en: CHROME_EN };
-const ALL: Record<Locale, Dict> = { he: {}, ar: ALL_AR, en: ALL_EN };
+export const CHROME: Record<Locale, Dict> = { he: {}, ar: CHROME_AR, en: CHROME_EN, ru: CHROME_RU };
+const ALL: Record<Locale, Dict> = { he: {}, ar: ALL_AR, en: ALL_EN, ru: ALL_RU };
 
 export async function getLocale(): Promise<Locale> {
   const v = (await headers()).get(LOCALE_HEADER);
@@ -21,7 +21,7 @@ export async function getT() {
   return Object.assign((he: string) => translate(dict, he), { locale });
 }
 
-/** A translator for a fixed language, e.g. Arabic labels around an Arabic lesson. */
+/** A translator for a fixed language, e.g. Arabic or Russian labels around a lesson in that language. */
 export function translatorFor(locale: Locale) {
   const dict = ALL[locale];
   return Object.assign((he: string) => translate(dict, he), { locale });

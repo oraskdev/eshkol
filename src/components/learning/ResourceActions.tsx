@@ -9,8 +9,8 @@ import { useRouter } from "next/navigation";
 import { libraryVersion } from "@/lib/learning/versions";
 import type { Intent } from "@/lib/learning/intent";
 import { useLocale, useT } from "@/lib/i18n/client";
-import { translate } from "@/lib/i18n/config";
-import { CHROME_AR } from "@/lib/i18n/dict/chrome";
+import { dirOf, dirOfLang, translate, type ContentLang } from "@/lib/i18n/config";
+import { CONTENT_CHROME } from "@/lib/i18n/dict/chrome";
 
 type Result = {
   text?: string;
@@ -47,13 +47,13 @@ export function ResourceActions({
   version?: string;
   available: readonly Action[];
   openingBoard?: string;
-  /** "ar" keeps the labels Arabic on an Arabic lesson or sheet, whatever the reader's site language. */
-  lang?: "ar";
+  /** Keeps the labels in the lesson's or sheet's own language (Arabic, Russian), whatever the reader's site language. */
+  lang?: ContentLang;
 }) {
   const siteT = useT(),
     siteLocale = useLocale();
-  const t = lang === "ar" ? (he: string) => translate(CHROME_AR, he) : siteT;
-  const arrow = (lang ?? siteLocale) === "en" ? "→" : "←";
+  const t = lang ? (he: string) => translate(CONTENT_CHROME[lang], he) : siteT;
+  const arrow = (lang ? dirOfLang(lang) : dirOf(siteLocale)) === "ltr" ? "→" : "←";
   const router = useRouter();
   const componentId = useId(),
     sheet = useRef<HTMLDialogElement>(null);

@@ -20,11 +20,11 @@ function allowed(path: string) {
 }
 
 it("lets search engines crawl the Arabic and English pages and the preview images", () => {
-  for (const p of ["/", "/ar", "/en", "/ar/learn", "/en/worksheets", "/ar/learn/prism-net-area", "/en/magazine/x", "/api/learning/preview/learning-x", "/learn/x", "/sitemaps/learning.xml"])
+  for (const p of ["/", "/ar", "/en", "/ru", "/ru/learn", "/ru/russian", "/russian", "/ru/learn/x", "/ar/learn", "/en/worksheets", "/ar/learn/prism-net-area", "/en/magazine/x", "/api/learning/preview/learning-x", "/learn/x", "/sitemaps/learning.xml"])
     expect(allowed(p), p).toBe(true);
 });
 
 it("keeps private and API areas blocked, in every language", () => {
-  for (const p of ["/dashboard", "/admin", "/ar/admin", "/en/dashboard", "/api/auth/session", "/teacher", "/ar/teacher/x"])
+  for (const p of ["/dashboard", "/admin", "/ar/admin", "/en/dashboard", "/ru/admin", "/ru/dashboard", "/api/auth/session", "/teacher", "/ar/teacher/x"])
     expect(allowed(p), p).toBe(false);
 });

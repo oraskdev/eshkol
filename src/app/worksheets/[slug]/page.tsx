@@ -15,6 +15,7 @@ import { ResourceActions } from "@/components/learning/ResourceActions";
 import { prisma } from "@/lib/db";
 import { getT, translatorFor } from "@/lib/i18n/server";
 import { bandLabel } from "@/lib/i18n/grades";
+import { arrowOf, contentAttrs } from "@/lib/i18n/config";
 type Props = { params: Promise<{ slug: string }> };
 async function lookup(params: Props["params"]) {
   const { slug } = await params;
@@ -26,7 +27,7 @@ export async function generateMetadata({ params }: Props) {
   const w = await lookup(params);
   return publicMetadata(
     "/worksheets/" + w.slug,
-    w.title + " · " + (w.lang === "ar" ? "ورقة عمل" : "דף עבודה") + " | KitaAlef",
+    w.title + " · " + (w.lang ? translatorFor(w.lang)("דף עבודה") : "דף עבודה") + " | KitaAlef",
     w.intro,
   );
 }
@@ -34,9 +35,9 @@ export default async function Page({ params }: Props) {
   const w = await lookup(params),
     key = "ws-" + w.slug;
   const table = worksheetTable(w.slug);
-  // Labels follow the sheet's own language (Arabic sheets), else the reader's language.
-  const t = w.lang === "ar" ? translatorFor("ar") : await getT();
-  const arrow = t.locale === "en" ? "→" : "←";
+  // Labels follow the sheet's own language (Arabic, Russian), else the reader's language.
+  const t = w.lang ? translatorFor(w.lang) : await getT();
+  const arrow = arrowOf(t.locale);
   const [instructions, ...code] = w.method.split("\n");
   const firstTrail = trailIllustrations[w.slug]?.[0];
   const ratings = await prisma.learningItem.aggregate({
@@ -46,7 +47,7 @@ export default async function Page({ params }: Props) {
   });
   return (
     <SiteFrame>
-      <article className="library resource-page" lang={w.lang ?? "he"}>
+      <article className="library resource-page" {...contentAttrs(w.lang)}>
         <script
           type="application/ld+json"
           dangerouslySetInnerHTML={{

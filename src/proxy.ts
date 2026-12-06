@@ -7,7 +7,7 @@ import { isLocale, LOCALE_COOKIE, LOCALE_HEADER, PATH_HEADER, splitLocale } from
  * (Real authorisation — session validity, roles, child ownership — is
  * enforced again in every layout, page and server action.)
  *
- * Also routes languages: /ar/... and /en/... serve the same pages in Arabic or English and
+ * Also routes languages: /ar/..., /en/... and /ru/... serve the same pages in Arabic, English or Russian and
  * remember the choice in a cookie, so unprefixed internal links keep the reader's language.
  * /he/... returns to the Hebrew URLs and forgets the choice.
  */

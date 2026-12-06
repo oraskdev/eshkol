@@ -5,7 +5,7 @@ import { calendars } from "@/lib/learning/calendar-collections";
 import { SiteFrame } from "@/components/marketing/SiteFrame";
 import { publicMetadata } from "@/lib/public-site";
 import { getT } from "@/lib/i18n/server";
-import type { Locale } from "@/lib/i18n/config";
+import { DATE_LOCALE, type Locale } from "@/lib/i18n/config";
 type Props = { params: Promise<{ slug: string }> };
 async function collection(params: Props["params"]) {
   const { slug } = await params;
@@ -19,7 +19,6 @@ export async function generateMetadata({ params }: Props) {
     c.scope,
   );
 }
-const DATE_LOCALE: Record<Locale, string> = { he: "he-IL", ar: "ar-u-nu-latn", en: "en-GB" };
 const formatted = (iso: string, locale: Locale) =>
   new Intl.DateTimeFormat(DATE_LOCALE[locale], {
     dateStyle: "medium",

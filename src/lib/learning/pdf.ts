@@ -18,9 +18,13 @@ import { schoolVacations } from "../school-vacations";
 import { SITE } from "../public-site";
 import { type Resource } from "./catalog";
 import { printable, question } from "./practice";
-import { translate } from "@/lib/i18n/config";
-import { ALL_AR } from "@/lib/i18n/dict";
+import { translate, type ContentLang } from "@/lib/i18n/config";
+import { ALL_AR, ALL_RU } from "@/lib/i18n/dict";
 import { bandLabel } from "@/lib/i18n/grades";
+
+const PRINT_DICT: Record<ContentLang, Record<string, string>> = { ar: ALL_AR, ru: ALL_RU };
+/** Where a printed line of text starts: the right margin for Hebrew and Arabic, the left for Russian. */
+export const textAlign = (lang: ContentLang | undefined): "left" | "right" => (lang === "ru" ? "left" : "right");
 
 export async function worksheetPDF(
   r: Resource,
@@ -58,8 +62,10 @@ export async function worksheetPDF(
     },
   );
   const font = path.join(process.cwd(), "assets/learning/DejaVuSans.ttf");
-  // Arabic lessons and worksheets print with Arabic labels.
-  const L = (he: string) => (r.lang === "ar" ? translate(ALL_AR, he) : he);
+  // Arabic and Russian lessons and worksheets print with labels in their own language.
+  const L = (he: string) => (r.lang ? translate(PRINT_DICT[r.lang], he) : he);
+  // Russian reads left to right, so its lines start at the left margin.
+  const align = textAlign(r.lang);
   const teaching = findTeachingSource(
     canonicalPath?.replace(/^\/worksheets\//, "") ?? r.slug,
     r.subject,
@@ -123,13 +129,13 @@ export async function worksheetPDF(
       .text("KitaAlef", 95, 52, { lineBreak: false });
     printText(pdf.fontSize(22), r.title, 48, 108, {
       width: 500,
-      align: "right",
+      align,
     });
     // A title that wraps to two lines pushes the label down instead of overlapping it.
     const titleBottom = 108 + pdf.fontSize(22).heightOfString(r.title, { width: 500 });
     printText(pdf.fillColor("#333333").fontSize(14), label, 48, Math.max(154, titleBottom + 6), {
       width: 500,
-      align: "right",
+      align,
     });
     if (source) {
       pdf
@@ -199,7 +205,7 @@ export async function worksheetPDF(
     if (sheetInstructions) {
       printText(pdf.fontSize(13), sheetInstructions, 48, nextRow, {
         width: 495,
-        align: "right",
+        align,
       });
       nextRow = pdf.y + 20;
     }
@@ -212,7 +218,7 @@ export async function worksheetPDF(
         pdf.roundedRect(x, nextRow, width, 44, 6).lineWidth(1).stroke("#737e90");
         pdf.fillColor("#152441").fontSize(24).text(value, x, nextRow + 6, { width, align: "center", lineBreak: false });
       });
-      printText(pdf.fontSize(11), cards.label, 48, nextRow + 51, { width: 494, align: "right" });
+      printText(pdf.fontSize(11), cards.label, 48, nextRow + 51, { width: 494, align });
       nextRow = pdf.y + 14;
     }
     const table = worksheetTable(
@@ -221,7 +227,7 @@ export async function worksheetPDF(
     if (table) {
       printText(pdf.fontSize(12), table.caption, 48, nextRow, {
         width: 495,
-        align: "right",
+        align,
       });
       nextRow = pdf.y + 7;
       const width = 495 / table.headers.length,
@@ -282,7 +288,7 @@ export async function worksheetPDF(
       const y = nextRow;
       nextRow += rowHeight;
       printText(pdf.fontSize(13), prompt, 48, y, {
-        align: "right",
+        align,
         width: 495,
       });
       pdf
@@ -339,7 +345,7 @@ export async function worksheetPDF(
         answerY = 200;
       }
       printText(pdf.fontSize(13), solution, 48, answerY, {
-        align: "right",
+        align,
         width: 495,
       });
       answerY = Math.max(answerY + 60, pdf.y + 14);
@@ -347,7 +353,7 @@ export async function worksheetPDF(
     return finish();
   }
   if (article) {
-    page(article.channel === "news" ? "מערכת KitaNews" : r.lang === "ar" ? "مجلة KitaAlef" : "מגזין KitaAlef");
+    page(article.channel === "news" ? "מערכת KitaNews" : L("מגזין KitaAlef"));
     let y = 195;
     for (const line of [
       r.intro,
@@ -359,12 +365,12 @@ export async function worksheetPDF(
         page(L("המשך"));
         y = 190;
       }
-      printText(pdf.fontSize(13), line, 48, y, { width: 495, align: "right" });
+      printText(pdf.fontSize(13), line, 48, y, { width: 495, align });
       y += height + 12;
     }
     return finish();
   }
-  page(L("דף עבודה") + " · " + (r.lang === "ar" ? bandLabel(r.band, "ar") : r.band));
+  page(L("דף עבודה") + " · " + (r.lang ? bandLabel(r.band, r.lang) : r.band));
   if (r.slug === "school-year") {
     printText(
       pdf.fontSize(14),
@@ -372,7 +378,7 @@ export async function worksheetPDF(
       48,
       188,
       {
-        align: "right",
+        align,
         width: 490,
       },
     );
@@ -380,7 +386,7 @@ export async function worksheetPDF(
       const y = 228 + i * 53;
       printText(pdf.fontSize(14), vacation.name, 335, y, {
         width: 204,
-        align: "right",
+        align,
       });
       pdf.fontSize(11).text(vacation.start + " – " + vacation.end, 148, y, {
         width: 175,
@@ -412,7 +418,7 @@ export async function worksheetPDF(
   } else if (r.slug === "garden-week") {
     ["ראשון", "שני", "שלישי", "רביעי", "חמישי", "שישי"].forEach((name, i) => {
       const y = 220 + i * 76;
-      printText(pdf.fontSize(14), name, 420, y, { align: "right", width: 115 });
+      printText(pdf.fontSize(14), name, 420, y, { align, width: 115 });
       pdf
         .moveTo(54, y + 28)
         .lineTo(540, y + 28)
@@ -445,7 +451,7 @@ export async function worksheetPDF(
   } else
     printable(r).forEach((line, i) => {
       const y = 215 + i * 122;
-      printText(pdf.fontSize(15), line, 48, y, { align: "right", width: 494 });
+      printText(pdf.fontSize(15), line, 48, y, { align, width: 494 });
       pdf
         .moveTo(52, y + 71)
         .lineTo(541, y + 71)
@@ -455,11 +461,11 @@ export async function worksheetPDF(
   page(L("פתרונות והנחיות"));
   const q = question(r.slug);
   printText(pdf.fontSize(16), q.prompt, 48, 225, {
-    align: "right",
+    align,
     width: 500,
   });
   printText(pdf, q.correct + " — " + q.why, 48, 300, {
-    align: "right",
+    align,
     width: 500,
   });
   printText(
@@ -467,7 +473,7 @@ export async function worksheetPDF(
     L("לשאלות הפתוחות יכולות להיות מספר תשובות. בדקו אם ההסבר מתאים לדוגמה והציעו דרך נוספת."),
     48,
     415,
-    { width: 494, align: "right" },
+    { width: 494, align },
   );
   return finish();
 }

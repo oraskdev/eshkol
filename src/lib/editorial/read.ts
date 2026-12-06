@@ -2,7 +2,7 @@ import "server-only";
 import { cache } from "react";
 import { prisma } from "@/lib/db";
 import { categories, type Category, type Section } from "./categories";
-import type { Locale } from "@/lib/i18n/config";
+import { DATE_LOCALE, type Locale } from "@/lib/i18n/config";
 export type Channel = "magazine" | "news";
 export const channelName = {
   magazine: "מגזין הלמידה",
@@ -40,7 +40,7 @@ export const evidenceOf = (data: unknown) =>
       )
     : [];
 /** Intl locale tags for dates; Arabic keeps Latin digits like the rest of the site. */
-export const DATE_LOCALE: Record<Locale, string> = { he: "he-IL", ar: "ar-u-nu-latn", en: "en-GB" };
+export { DATE_LOCALE };
 export const publicDate = (d: Date, locale: Locale = "he") =>
   new Intl.DateTimeFormat(DATE_LOCALE[locale], {
     dateStyle: "long",

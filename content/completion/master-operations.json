@@ -343,6 +343,19 @@
       "productionEvidence": "docs/evidence/KitaAlef-measurement-previews.zip",
       "nextAction": "Continue live product work until remaining targets and quality criteria pass.",
       "lastCheckedAt": "2026-12-05T02:25:40.884104+00:00"
+    },
+    {
+      "section": "27",
+      "requirement": "Russian language support for new immigrants (olim) and Russian-speaking students",
+      "target": "Russian site language (/ru) with complete interface translation, a Russian hub for olim (/russian) explaining the Israeli school system, and Russian lessons, worksheets and guides rendered left-to-right with Russian labels and print",
+      "verifiedProductionCount": null,
+      "remaining": "Russian lessons, worksheets and magazine guides are not yet authored; hub lists them automatically once published with lang ru",
+      "qualityVerification": "Owner request: many Russian-speaking students and olim hadashim in Israel need guidance too. Code, UI dictionaries (same keys as Arabic), hreflang, languages.xml, robots and LTR rendering covered by tests on branch claude/russian-support",
+      "dependencies": "Authored Russian content (editions with lang ru, lessons and worksheets with lang ru); native-speaker review of interface strings",
+      "status": "in_progress",
+      "productionEvidence": "https://kitaalef.com/ru/russian",
+      "nextAction": "Merge the Russian support branch, then author Russian lessons, worksheets and guides for olim and Russian-speaking students and verify /ru pages live.",
+      "lastCheckedAt": "2026-12-06T00:00:00+00:00"
     }
   ],
   "content": {

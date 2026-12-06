@@ -5,6 +5,7 @@ import { publicMetadata } from "@/lib/public-site";
 import { getT } from "@/lib/i18n/server";
 import { localizedMetadata } from "@/lib/i18n/metadata";
 import "./coloring.css";
+import { NUMBER_LOCALE } from "@/lib/i18n/config";
 
 export async function generateMetadata({ searchParams }: { searchParams: Promise<{topic?:string;q?:string}> }) {
   const base = await localizedMetadata("/coloring", (t) => publicMetadata("/coloring",t("דפי צביעה לגן להדפסה")+" | KitaAlef",t("ציורים בקווי מתאר גדולים, עם תצוגה מקדימה ופעילות קצרה לגן. בחרו לפי נושא או חפשו ציור מסוים.")));
@@ -13,7 +14,7 @@ export async function generateMetadata({ searchParams }: { searchParams: Promise
 export default async function Coloring({ searchParams }: { searchParams: Promise<{topic?:string;q?:string}> }) {
   const { topic, q = "" } = await searchParams;
   const t = await getT();
-  const nf = new Intl.NumberFormat(t.locale === "ar" ? "ar-u-nu-latn" : t.locale === "en" ? "en-US" : "he-IL", { useGrouping: false });
+  const nf = new Intl.NumberFormat(NUMBER_LOCALE[t.locale], { useGrouping: false });
   const query = typeof q === "string" ? q.trim().slice(0,100) : "";
   const matches = coloringPages.filter(p => (!topic || p.category === topic) && (p.name+" "+p.category).includes(query));
   return <SiteFrame><article className="library coloring-library">
