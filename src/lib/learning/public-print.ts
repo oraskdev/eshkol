@@ -5,7 +5,7 @@ import { findResource } from "./catalog";
 import { editorialSolutions } from "./editorial-solutions";
 import { findWorksheet } from "./worksheet-catalog";
 import answerBank from "./worksheet-answers.json";
-import { arabicText } from "@/lib/i18n/config";
+import { textLang } from "@/lib/i18n/config";
 
 // Both the protected original and its thumbnail use the public publication catalogue.
 export async function publicPrint(key: string) {
@@ -13,7 +13,7 @@ export async function publicPrint(key: string) {
   const article = await publicationAction(key);
   const color = findColoring(key);
   const resource = color ? { slug:key, title:coloringTitle(color), intro:coloringPrompt(color), subject:"ציור", example:"", centers:[], band:"גן" } : article
-    ? { slug: key, title: article.title, intro: article.intro, subject: "", example: "", centers: [], band: "", lang: arabicText(article.title) }
+    ? { slug: key, title: article.title, intro: article.intro, subject: "", example: "", centers: [], band: "", lang: textLang(article.title) }
     : sheet
       ? { slug: key, title: sheet.title, intro: sheet.intro, method: sheet.method, subject: sheet.topic, example: sheet.preview, centers: [], band: sheet.band, lang: sheet.lang }
       : findResource(key);

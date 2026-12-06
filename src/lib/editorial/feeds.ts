@@ -183,7 +183,7 @@ export async function mapXML(file: string, now = new Date()) {
       )
       .join("");
   } else if (map === "languages") {
-    // Arabic and English versions of fully translated pages, each listing every language.
+    // Arabic, English and Russian versions of fully translated pages, each listing every language.
     const paths = [...TRANSLATED_PATHS];
     const alternates = (path: string) =>
       LOCALES.map((l) => '<xhtml:link rel="alternate" hreflang="' + l + '" href="' + xml(SITE + localePath(l, path)) + '"/>').join("") +

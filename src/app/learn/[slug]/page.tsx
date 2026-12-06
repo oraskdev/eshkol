@@ -14,23 +14,24 @@ import { allWorksheets } from "@/lib/learning/worksheet-catalog";
 import { prisma } from "@/lib/db";
 import { getT, translatorFor } from "@/lib/i18n/server";
 import { bandLabel } from "@/lib/i18n/grades";
+import { arrowOf, contentAttrs, OG_LOCALE } from "@/lib/i18n/config";
 type Props = { params: Promise<{ slug: string }> };
 export async function generateMetadata({ params }: Props) {
   const r = findResource((await params).slug);
   if (!r) notFound();
   const meta = publicMetadata(
     "/learn/" + r.slug,
-    r.title + " · " + (r.lang === "ar" ? translatorFor("ar")(r.subject) : r.subject) + " | KitaAlef",
+    r.title + " · " + (r.lang ? translatorFor(r.lang)(r.subject) : r.subject) + " | KitaAlef",
     r.intro,
   );
-  return r.lang === "ar" ? { ...meta, openGraph: { ...meta.openGraph, locale: "ar_AR" } } : meta;
+  return r.lang ? { ...meta, openGraph: { ...meta.openGraph, locale: OG_LOCALE[r.lang] } } : meta;
 }
 export default async function ResourcePage({ params }: Props) {
   const r = findResource((await params).slug);
   if (!r) notFound();
-  // Labels follow the lesson's own language (Arabic lessons), else the reader's language.
-  const t = r.lang === "ar" ? translatorFor("ar") : await getT();
-  const arrow = t.locale === "en" ? "→" : "←";
+  // Labels follow the lesson's own language (Arabic, Russian), else the reader's language.
+  const t = r.lang ? translatorFor(r.lang) : await getT();
+  const arrow = arrowOf(t.locale);
   const explanation=explanations[r.slug];
   const relatedCalculator = instruments.find(tool => tool.lesson?.[0] === r.slug);
   const relatedSheets = allWorksheets().filter((w) => w.topic === r.slug);
@@ -56,7 +57,7 @@ export default async function ResourcePage({ params }: Props) {
   };
   return (
     <SiteFrame>
-      <article className="library resource-page" lang={r.lang ?? "he"}>
+      <article className="library resource-page" {...contentAttrs(r.lang)}>
         <script
           type="application/ld+json"
           dangerouslySetInnerHTML={{ __html: JSON.stringify(schema) }}

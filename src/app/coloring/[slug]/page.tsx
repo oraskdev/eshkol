@@ -6,6 +6,7 @@ import {ResourceActions} from "@/components/learning/ResourceActions";
 import {findColoring,coloringPrompt,coloringPages} from "@/lib/learning/coloring";
 import {publicMetadata,SITE} from "@/lib/public-site";
 import {getT} from "@/lib/i18n/server";
+import { arrowOf } from "@/lib/i18n/config";
 
 type Props={params:Promise<{slug:string}>};
 async function item(params:Props["params"]){return findColoring("color-"+(await params).slug) ?? notFound();}
@@ -17,7 +18,7 @@ export async function generateMetadata({params}:Props){
 }
 export default async function Page({params}:Props){
   const p=await item(params), t=await getT(), key="color-"+p.slug, title=titleOf(p,t);
-  const arrow=t.locale==="en"?"→":"←";
+  const arrow=arrowOf(t.locale);
   const peers=coloringPages.filter(q=>q.category===p.category), pos=peers.findIndex(q=>q.slug===p.slug);
   const source="https://github.com/hfg-gmuend/openmoji/blob/d638d9896acc2c850af92ad85ffeaab9d3f8c398/black/svg/"+p.code+".svg";
   return <SiteFrame><article className="library resource-page">

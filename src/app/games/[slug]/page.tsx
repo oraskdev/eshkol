@@ -7,6 +7,7 @@ import { SiteFrame } from "@/components/marketing/SiteFrame";
 import { ResourceActions } from "@/components/learning/ResourceActions";
 import { PuzzlePlayer } from "@/components/learning/PuzzlePlayer";
 import { getT } from "@/lib/i18n/server";
+import { arrowOf } from "@/lib/i18n/config";
 type Props = { params: Promise<{ slug: string }> };
 async function game(params: Props["params"]) {
   const p = puzzle((await params).slug);
@@ -25,7 +26,7 @@ export async function generateMetadata({ params }: Props) {
 export default async function Page({ params }: Props) {
   const [k, title, desc, topic] = await game(params);
   const t = await getT();
-  const arrow = t.locale === "en" ? "→" : "←";
+  const arrow = arrowOf(t.locale);
   return (
     <SiteFrame>
       <article className="library resource-page">

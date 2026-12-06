@@ -18,7 +18,7 @@ function collect(slug: string) {
   const g = findGradePage(slug);
   if (!g) notFound();
   const sheets = worksheetEntries().filter(
-    (w) => !/[ء-ي]/.test(w.title) && matchWorksheet(w, { band: g.band }),
+    (w) => !w.lang && matchWorksheet(w, { band: g.band }),
   );
   const bySubject = new Map<string, typeof sheets>();
   for (const w of sheets) {

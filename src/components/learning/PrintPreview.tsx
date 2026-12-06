@@ -3,15 +3,15 @@
 import { signal } from "@/lib/growth/client";
 import { useRef, useState } from "react";
 import { useT } from "@/lib/i18n/client";
-import { translate } from "@/lib/i18n/config";
-import { CHROME_AR } from "@/lib/i18n/dict/chrome";
+import { translate, type ContentLang } from "@/lib/i18n/config";
+import { CONTENT_CHROME } from "@/lib/i18n/dict/chrome";
 import "./public-preview.css";
 import { PreviewImage } from "./PreviewImage";
 
-/** `lang="ar"` keeps the labels Arabic on an Arabic sheet, whatever the reader's site language. */
-export function PrintPreview({ item, title, lang }: { item: string; title: string; lang?: "ar" }) {
+/** `lang` keeps the labels in the sheet's own language (Arabic, Russian), whatever the reader's site language. */
+export function PrintPreview({ item, title, lang }: { item: string; title: string; lang?: ContentLang }) {
   const siteT = useT();
-  const t = lang === "ar" ? (he: string) => translate(CHROME_AR, he) : siteT;
+  const t = lang ? (he: string) => translate(CONTENT_CHROME[lang], he) : siteT;
   const dialog = useRef<HTMLDialogElement>(null);
   const [fitPage, setFitPage] = useState(false);
   const src = "/api/learning/preview/" + encodeURIComponent(item);

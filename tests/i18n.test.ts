@@ -3,7 +3,7 @@ import { expect, it } from "vitest";
 import { NextRequest } from "next/server";
 import { proxy } from "../src/proxy";
 import { localePath, splitLocale } from "../src/lib/i18n/config";
-import { ALL_AR, ALL_EN, CHROME_AR, CHROME_EN } from "../src/lib/i18n/dict";
+import { ALL_AR, ALL_EN, ALL_RU, CHROME_AR, CHROME_EN, CHROME_RU } from "../src/lib/i18n/dict";
 import { gradeLabel } from "../src/lib/i18n/grades";
 
 const req = (path: string, cookie?: string) =>
@@ -13,6 +13,10 @@ it("splits and builds language paths", () => {
   expect(splitLocale("/ar/learn/x")).toEqual(["ar", "/learn/x"]);
   expect(splitLocale("/en")).toEqual(["en", "/"]);
   expect(splitLocale("/arabic")).toEqual([null, "/arabic"]);
+  expect(splitLocale("/ru/x")).toEqual(["ru", "/x"]);
+  expect(splitLocale("/ru")).toEqual(["ru", "/"]);
+  expect(splitLocale("/russian")).toEqual([null, "/russian"]);
+  expect(localePath("ru", "/russian")).toBe("/ru/russian");
   expect(localePath("en", "/")).toBe("/en");
   expect(localePath("ar", "/learn")).toBe("/ar/learn");
   expect(localePath("he", "/learn")).toBe("/learn");
@@ -24,6 +28,38 @@ it("serves /ar pages from the Hebrew routes, tells the page its language and rem
   expect(res.headers.get("x-middleware-request-x-kita-locale")).toBe("ar");
   expect(res.headers.get("x-middleware-request-x-kita-path")).toBe("/learn");
   expect(res.cookies.get("kita_locale")?.value).toBe("ar");
+});
+
+it("serves /ru pages from the Hebrew routes in Russian, left to right", async () => {
+  const res = proxy(req("/ru/learn"));
+  expect(res.headers.get("x-middleware-rewrite")).toBe("https://kitaalef.com/learn");
+  expect(res.headers.get("x-middleware-request-x-kita-locale")).toBe("ru");
+  expect(res.cookies.get("kita_locale")?.value).toBe("ru");
+  const remembered = proxy(req("/worksheets", "kita_locale=ru"));
+  expect(remembered.headers.get("x-middleware-request-x-kita-locale")).toBe("ru");
+  expect(proxy(req("/ru/admin")).headers.get("location")).toBe("https://kitaalef.com/login");
+  const { dirOf, OG_LOCALE, LOCALE_NAMES, isTranslated } = await import("../src/lib/i18n/config");
+  expect(dirOf("ru")).toBe("ltr");
+  expect(OG_LOCALE.ru).toBe("ru_RU");
+  expect(LOCALE_NAMES.ru).toBe("Русский");
+  expect(isTranslated("/russian")).toBe(true);
+});
+
+it("translates every Arabic string into Russian too, with the same placeholders and no Hebrew", () => {
+  expect(Object.keys(ALL_RU).sort()).toEqual(Object.keys(ALL_AR).sort());
+  expect(Object.keys(CHROME_RU).sort()).toEqual(Object.keys(CHROME_AR).sort());
+  expect(Object.values(ALL_RU).filter((v) => !v.trim() || /[֐-׿]/.test(v))).toEqual([]);
+  for (const k of Object.keys(ALL_RU)) for (const ph of k.match(/\{\w+\}/g) ?? []) expect(ALL_RU[k], k).toContain(ph);
+  // Most strings are written in Cyrillic (a few are names such as "KitaAlef" or dates).
+  const cyrillic = Object.values(ALL_RU).filter((v) => /[А-Яа-яЁё]/.test(v)).length;
+  expect(cyrillic / Object.keys(ALL_RU).length).toBeGreaterThan(0.97);
+});
+
+it("translates the Russian hub for new immigrants into every language", () => {
+  const src = readFileSync("src/app/russian/page.tsx", "utf8");
+  const keys = [...src.matchAll(/"([^"\n]*[֐-׿][^"\n]*)"/g)].map((m) => m[1]);
+  expect(keys.length).toBeGreaterThan(15);
+  expect(keys.filter((k) => !ALL_AR[k] || !ALL_EN[k] || !ALL_RU[k])).toEqual([]);
 });
 
 it("keeps the remembered language on unprefixed links and ignores a forged header", () => {
@@ -108,6 +144,7 @@ it("names grades in each language", () => {
   expect(gradeLabel("יא", "he")).toBe("כיתה י״א");
   expect(gradeLabel("יא", "ar")).toBe("الصف 11");
   expect(gradeLabel("ב", "en")).toBe("Grade 2");
+  expect(gradeLabel("יב", "ru")).toBe("Класс 12");
 });
 
 it("names age bands in each language", async () => {
@@ -117,6 +154,8 @@ it("names age bands in each language", async () => {
   expect(bandLabel("ז׳–ט׳", "en")).toBe("Grades 7–9");
   expect(bandLabel("גן 5–6", "ar")).toBe("الروضة (5–6)");
   expect(bandLabel("א׳–ג׳", "he")).toBe("א׳–ג׳");
+  expect(bandLabel("ד׳–ו׳", "ru")).toBe("Классы 4–6");
+  expect(bandLabel("גן 3–4", "ru")).toBe("Детский сад (3–4)");
 });
 
 /** t("...") keys, quoted Hebrew literals and bare Hebrew JSX text in a source file. */

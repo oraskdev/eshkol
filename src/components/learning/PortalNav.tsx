@@ -5,7 +5,7 @@ import { useEffect, useRef, useState } from "react";
 import { Wordmark } from "@/components/brand/Wordmark";
 import { PortalIcon } from "./PortalIcon";
 import { stripLocale, useLocale, useT } from "@/lib/i18n/client";
-import { LOCALES, LOCALE_NAMES, localePath } from "@/lib/i18n/config";
+import { arrowOf, LOCALES, LOCALE_NAMES, localePath } from "@/lib/i18n/config";
 const destinations = [
   ["/", "בית", "house"],
   ["/learn", "למידה", "book-open"],
@@ -133,7 +133,7 @@ export function PortalNav() {
             </a>
           ))}
         </nav>
-        <Link href="/dashboard">{t("האזור האישי שלי")} {locale === "en" ? "→" : "←"}</Link>
+        <Link href="/dashboard">{t("האזור האישי שלי")} {arrowOf(locale)}</Link>
         <details>
           <summary>{t("הוספה למסך הבית")}</summary>
           {install ? (

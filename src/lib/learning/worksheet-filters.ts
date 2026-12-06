@@ -4,6 +4,7 @@ import { allResources, type Resource } from "./catalog";
 import type { Worksheet } from "./editorial-supplement";
 import { matchesLearningBand, normalizeSearch } from "./search";
 import { allWorksheets } from "./worksheet-catalog";
+import { textLang } from "../i18n/config";
 
 // Broader disciplines are one-way. A mathematics paper never inherits every maths specialty.
 function withBroaderSubjects(specific: string[]) {
@@ -37,6 +38,8 @@ export function worksheetEntries(
       w.subjects ?? [topics.get(w.topic) ?? ""].filter(Boolean),
     ),
     levels: w.stages?.map((stage) => stage.level) ?? [w.level],
+    /** Sheet language when not Hebrew; older Arabic sheets are recognised by their title. */
+    lang: w.lang ?? (/[ء-ي]/.test(w.title) ? ("ar" as const) : textLang(w.title)),
   }));
 }
 export type WorksheetEntry = ReturnType<typeof worksheetEntries>[number];

@@ -2,12 +2,12 @@
 import { signal } from "@/lib/growth/client";
 import { useEffect, useRef, useState } from "react";
 import { useT } from "@/lib/i18n/client";
-import { translate } from "@/lib/i18n/config";
-import { CHROME_AR } from "@/lib/i18n/dict/chrome";
+import { translate, type ContentLang } from "@/lib/i18n/config";
+import { CONTENT_CHROME } from "@/lib/i18n/dict/chrome";
 
-export function PreviewImage({ src, alt, lazy, lang }: { src: string; alt: string; lazy?: boolean; lang?: "ar" }) {
+export function PreviewImage({ src, alt, lazy, lang }: { src: string; alt: string; lazy?: boolean; lang?: ContentLang }) {
   const siteT = useT();
-  const t = lang === "ar" ? (he: string) => translate(CHROME_AR, he) : siteT;
+  const t = lang ? (he: string) => translate(CONTENT_CHROME[lang], he) : siteT;
   const image = useRef<HTMLImageElement>(null);
   const reported=useRef("");
   function failure(){

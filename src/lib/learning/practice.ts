@@ -3,6 +3,7 @@ import "server-only";
 import authoredQuestions from "./additional-questions.json";
 import { randomInt } from "node:crypto";
 import { findResource, type Resource } from "./catalog";
+import type { ContentLang } from "../i18n/config";
 import { guides } from "../activity-guides";
 
 type Question = {
@@ -259,14 +260,17 @@ export function shuffle<T>(items: T[]) {
   }
   return copy;
 }
+/** The two closing tasks of a printed sheet, in the sheet's own language. */
+const CLOSING: Record<ContentLang, string[]> = {
+  ar: ["اشرحوا اختياركم بالكلمات أو بالرسم.", "اخترعوا مثالًا آخر وافحصوه مع زميل."],
+  ru: ["Объясните свой выбор словами или рисунком.", "Придумайте ещё один пример и проверьте его вместе с партнёром."],
+};
 export function printable(r: Resource) {
   const q = question(r.slug);
   return [
     r.example,
     q.prompt + "  " + shuffle([q.correct, ...q.other]).join("   /   "),
-    ...(r.lang === "ar"
-      ? ["اشرحوا اختياركم بالكلمات أو بالرسم.", "اخترعوا مثالًا آخر وافحصوه مع زميل."]
-      : ["הסבירו את הבחירה במילים או בציור.", "המציאו דוגמה נוספת ובדקו אותה עם שותף."]),
+    ...(r.lang ? CLOSING[r.lang] : ["הסבירו את הבחירה במילים או בציור.", "המציאו דוגמה נוספת ובדקו אותה עם שותף."]),
   ];
 }
 export function recipe(r: Resource, mode: string) {

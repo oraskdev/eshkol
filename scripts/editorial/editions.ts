@@ -5,6 +5,7 @@ import { z } from "zod";
 import { categories, type Section } from "../../src/lib/editorial/categories";
 import { findResource } from "../../src/lib/learning/catalog";
 import { readCatalog } from "./catalog";
+import { CONTENT_LANGS, CONTENT_SCRIPT } from "../../src/lib/i18n/config";
 
 const folder = "content/magazine/editions";
 const header = z
@@ -24,14 +25,15 @@ const header = z
       )
       .max(8)
       .optional(),
-    // Arabic guides for Arabic-speaking students and their teachers and parents.
-    lang: z.literal("ar").optional(),
+    // Arabic guides for Arabic-speaking students, Russian guides for Russian-speaking students
+    // and new immigrants (olim), and their teachers and parents.
+    lang: z.enum(CONTENT_LANGS).optional(),
   })
   .strict();
 const digest = (s: string) =>
   createHash("sha256").update(s).digest("hex").slice(0, 16);
 
-export function readEditions() {
+export function readEditions(dir = folder) {
   const catalog = new Map(readCatalog().map((r) => [r.slug, r]));
   const titles = new Set([...catalog.values()].map((r) => r.title));
   const paragraphs = new Set(
@@ -40,11 +42,11 @@ export function readEditions() {
       ...r.sections.map((s) => s.text),
     ]),
   );
-  return readdirSync(folder)
+  return readdirSync(dir)
     .filter((f) => f.endsWith(".txt"))
     .sort()
     .map((file) => {
-      const text = readFileSync(folder + "/" + file, "utf8").trim();
+      const text = readFileSync(dir + "/" + file, "utf8").trim();
       const [first, ...lines] = text.split(/\r?\n/);
       const h = header.parse(JSON.parse(first));
       const base = catalog.get(h.slug);
@@ -69,7 +71,9 @@ export function readEditions() {
         const heading = lines[i],
           body = lines[i + 1];
         if (
-          !(h.lang === "ar" ? /[\u0621-\u064A]/ : /[א-ת]/).test(heading) ||
+          // Headings are written in the edition's language, never in Hebrew for another language.
+          !(h.lang ? CONTENT_SCRIPT[h.lang] : /[א-ת]/).test(heading) ||
+          (h.lang && /[א-ת]/.test(heading)) ||
           sections.some((s) => s.heading === heading) ||
           body.split(/\s+/).length < 25 ||
           paragraphs.has(body)

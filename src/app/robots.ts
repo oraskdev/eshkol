@@ -1,14 +1,15 @@
 import type { MetadataRoute } from "next";
 import { COVER_PATHS, allPublicPaths, SITE } from "@/lib/public-site";
+import { LOCALE_PREFIXES } from "@/lib/i18n/config";
 
 export default function robots(): MetadataRoute.Robots {
   const pages = allPublicPaths().filter(
     (p) => !p.startsWith("/learn/") && !p.startsWith("/worksheets/"),
   );
   const prefixes = ["/learn/", "/worksheets/", "/magazine/", "/news/"];
-  // /ar and /en serve the same public pages; untranslated ones carry noindex, which
+  // /ar, /en and /ru serve the same public pages; untranslated ones carry noindex, which
   // crawlers can only see if the page is not blocked.
-  const localized = ["/ar", "/en"].flatMap((l) => [
+  const localized = LOCALE_PREFIXES.flatMap((l) => [
     l + "$",
     l + "?",
     ...pages.filter((p) => p !== "/").flatMap((p) => [l + p + "$", l + p + "?"]),
