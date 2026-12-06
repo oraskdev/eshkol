@@ -200,3 +200,7 @@ html[dir="ltr"] .portal-icon[data-glyph$="-left"] {
   display: inline-block;
   transform: scaleX(-1);
 }
+
+/* Grade landing-page links under the worksheet finder. */
+.grade-links { display: flex; flex-wrap: wrap; gap: .5rem; margin: 1rem 0; }
+.grade-links a { padding: .35rem .75rem; border: 1px solid currentColor; border-radius: 999px; font-size: .9rem; text-decoration: none; }
