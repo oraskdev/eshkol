@@ -7,6 +7,12 @@ import { SITE } from "../../src/lib/public-site";
 const headers = {
   "User-Agent": "KitaAlef-Public-QA (+https://kitaalef.com/news/editorial)",
 };
+// 5xx while Render switches instances: skip this run quietly; the next run resumes from the saved cursor.
+class Transient extends Error {
+  constructor(path: string, status: number) {
+    super("Transient public route " + path + " HTTP " + status);
+  }
+}
 async function publicRead(url: string) {
   if (new URL(url).origin !== SITE) throw Error("Foreign destination");
   const response = await fetch(url, {
@@ -14,6 +20,8 @@ async function publicRead(url: string) {
     redirect: "error",
     signal: AbortSignal.timeout(12000),
   });
+  if (response.status >= 500)
+    throw new Transient(new URL(url).pathname, response.status);
   if (
     !response.ok ||
     (/noindex/i.test(response.headers.get("x-robots-tag") ?? "") &&
@@ -36,9 +44,14 @@ export async function verifyEditionRelease(db: PrismaClient) {
   const key = "release-crawl-" + commit;
   const state = await db.editorialOpportunity.findUnique({ where: { key } });
   if (state?.state === "VERIFIED") return;
-  const progress = JSON.parse(
-    await publicRead(SITE + "/api/editorial/progress"),
+  const body = await publicRead(SITE + "/api/editorial/progress").catch(
+    (error) => {
+      if (error instanceof Transient) return null;
+      throw error;
+    },
   );
+  if (body === null) return;
+  const progress = JSON.parse(body);
   if (progress.release !== commit) return; // Deployment may be starting before traffic switches.
   // The publisher can add pages during a crawl. Pin this revision's actual
   // sitemap inventory once so a growing catalogue cannot invalidate the cursor.
@@ -48,7 +61,11 @@ export async function verifyEditionRelease(db: PrismaClient) {
     select: { reason: true },
   });
   if (!manifest) {
-    const paths = await snapshotPaths();
+    const paths = await snapshotPaths().catch((error) => {
+      if (error instanceof Transient) return null;
+      throw error;
+    });
+    if (!paths) return;
     await db.editorialOpportunity.createMany({
       data: [
         {
