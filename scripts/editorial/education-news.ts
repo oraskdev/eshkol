@@ -1,4 +1,5 @@
 import { parseFeed } from "./discovery";
+import { announcePublication } from "./indexnow";
 import { createHash } from "node:crypto";
 import type { PrismaClient } from "@prisma/client";
 import robotsParser from "robots-parser";
@@ -432,6 +433,7 @@ export async function publishEducationNotices(
             : "ערוץ ההודעות של המוסד מאשר את הכותרת ואת מועד פרסום המקור.",
         },
       ];
+      let announce = "";
       await db.$transaction(async (tx) => {
         await tx.$queryRaw`SELECT pg_advisory_xact_lock(648722)::text`;
         if (
@@ -500,7 +502,9 @@ export async function publishEducationNotices(
           where: { slot: new Date(Math.floor(+now / 600000) * 600000) },
           data: { published: { increment: 1 } },
         });
+        announce = n.slug;
       });
+      if (announce) await announcePublication("news", announce);
     } catch (error) {
       failures.push(error);
       console.info(

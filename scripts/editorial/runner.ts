@@ -14,7 +14,7 @@ import { refreshCalendarLab } from "./calendar-lab";
 import { weeklyDigest } from "./digest";
 import { recheckPublished } from "./recheck";
 import { scan } from "./radar";
-import { submitIndexNow } from "./indexnow";
+import { announcePublication, submitIndexNow } from "./indexnow";
 const db = new PrismaClient();
 async function run() {
   do {
@@ -34,7 +34,10 @@ async function run() {
         "magazine",
         async () => {
           const next = await publishDailyGuide(db);
-          if (next) console.log("KitaMagazine published", next);
+          if (next) {
+            console.log("KitaMagazine published", next);
+            await announcePublication("magazine", next);
+          }
         },
       ],
       ["digest", () => weeklyDigest(db)],

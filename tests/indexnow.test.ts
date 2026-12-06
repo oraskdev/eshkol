@@ -52,3 +52,28 @@ it("sends each sitemap URL once per release, only after the release serves traff
   expect(live.posts[0].urlList).toEqual(["https://kitaalef.com/worksheets/grades/1"]);
   await db.editorialOpportunity.deleteMany({ where: { key: "indexnow-sent" } });
 });
+
+it("announces one freshly published URL right away and never throws", async () => {
+  const { announceUrl, announcePublication } = await import("../scripts/editorial/indexnow");
+  const posts: { urlList: string[]; key: string; host: string }[] = [];
+  const ok = (async (url: string, init?: RequestInit) => {
+    expect(url).toBe("https://www.bing.com/indexnow");
+    posts.push(JSON.parse(String(init?.body)));
+    return new Response("", { status: 202 });
+  }) as typeof fetch;
+  expect(await announceUrl("/news/education-abc", ok, commit)).toBe(true);
+  expect(posts[0].urlList).toEqual(["https://kitaalef.com/news/education-abc"]);
+  expect(posts[0].host).toBe("kitaalef.com");
+  expect(posts[0].key).toBe(indexNowKey());
+  expect(await announceUrl("/news/x", ok, undefined)).toBe(false); // not a release build
+  expect(await announceUrl("https://example.org/news/x", ok, commit)).toBe(false); // foreign host
+  const down = (async () => {
+    throw Error("network down");
+  }) as unknown as typeof fetch;
+  expect(await announceUrl("/news/x", down, commit)).toBe(false);
+  const refused = (async () => new Response("", { status: 403 })) as unknown as typeof fetch;
+  expect(await announceUrl("/news/x", refused, commit)).toBe(false);
+  expect(posts.length).toBe(1);
+  // Without a release commit in the environment the publish hook is a no-op.
+  expect(await announcePublication("news", "education-abc", ok)).toBe(false);
+});
