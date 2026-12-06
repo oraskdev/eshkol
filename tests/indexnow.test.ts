@@ -31,6 +31,9 @@ it("sends each sitemap URL once per release, only after the release serves traff
   expect(await submitIndexNow(db, early.fetcher, commit)).toBeNull();
   expect(early.posts).toEqual([]);
 
+  const switching = (async () => new Response("", { status: 502 })) as unknown as typeof fetch;
+  expect(await submitIndexNow(db, switching, commit)).toBeNull(); // switchover 502 is not a failure
+
   const first = site(a);
   expect(await submitIndexNow(db, first.fetcher, commit)).toBe(2);
   expect(first.posts[0].urlList).toEqual(a);
