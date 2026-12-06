@@ -44,8 +44,9 @@ export async function submitIndexNow(db: PrismaClient, fetcher: typeof fetch = f
   if (!key) return null;
   const prior = await db.editorialOpportunity.findUnique({ where: { key: STATE } });
   if (prior?.query === commit) return null; // Already done for this release.
-  const progress = JSON.parse(await read(SITE + "/api/editorial/progress", fetcher));
-  if (progress.release !== commit) return null; // Traffic has not switched to this release yet.
+  // During the deploy switchover the old instance can answer 502; that just means "not yet".
+  const progress = await read(SITE + "/api/editorial/progress", fetcher).then(JSON.parse, () => null);
+  if (progress?.release !== commit) return null; // Traffic has not switched to this release yet.
   const sent = new Set<string>(prior ? JSON.parse(prior.reason) : []);
   const fresh = (await sitemapUrls(fetcher)).filter((u) => !sent.has(digest(u))).slice(0, LIMIT);
   if (fresh.length) {
