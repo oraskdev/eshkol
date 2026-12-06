@@ -51,7 +51,7 @@ async function run() {
         console.error(
           "KitaRadar job failed",
           name,
-          name === "release-crawl" && error instanceof Error
+          (name === "release-crawl" || name === "indexnow") && error instanceof Error
             ? error.message.slice(0, 180)
             : error instanceof Error
               ? error.name
