@@ -1,7 +1,7 @@
 {
   "specification": "Master Completion, Growth Intelligence & Autonomous Operations, sections 1–26",
-  "verifiedAt": "2026-12-06T04:26:00Z",
-  "verifiedRelease": "39d8e3c",
+  "verifiedAt": "2026-12-06T05:25:00Z",
+  "verifiedRelease": "6483851",
   "worksheetsAutomation": "Automation_e58f29f628588191a7618304ed85e1d5",
   "growthAutomation": "Automation_129a876ce01081918ed3114a92204970",
   "terms": "Coverage pairs without age-matched primary evidence are tracked separately. Public URLs, distinct worked prompts, explanation sections, computer capabilities and provider index membership are different measurements.",
@@ -355,29 +355,29 @@
       "status": "in_progress",
       "productionEvidence": "https://kitaalef.com/api/editorial/progress",
       "nextAction": "Verify current production and complete remaining educational scope",
-      "lastCheckedAt": "2026-12-06T04:25:26.272Z"
+      "lastCheckedAt": "2026-12-06T05:24:00Z"
     },
     "lessons": {
       "target": 2000,
-      "verifiedProductionCount": 854,
-      "remaining": 1146,
+      "verifiedProductionCount": 899,
+      "remaining": 1101,
       "qualityVerification": "Resource-level acceptance receipts and live catalogue; further review tracked separately",
       "dependencies": "Verified educational resources",
       "status": "in_progress",
       "productionEvidence": "https://kitaalef.com/api/editorial/progress",
       "nextAction": "Verify current production and complete remaining educational scope",
-      "lastCheckedAt": "2026-12-06T04:25:26.272Z"
+      "lastCheckedAt": "2026-12-06T05:24:00Z"
     },
     "worksheets": {
       "target": 5000,
-      "verifiedProductionCount": 2319,
-      "remaining": 2681,
+      "verifiedProductionCount": 2409,
+      "remaining": 2591,
       "qualityVerification": "Resource-level acceptance receipts and live catalogue; further review tracked separately",
       "dependencies": "Verified educational resources",
       "status": "in_progress",
       "productionEvidence": "https://kitaalef.com/api/editorial/progress",
       "nextAction": "Verify current production and complete remaining educational scope",
-      "lastCheckedAt": "2026-12-06T04:25:26.272Z"
+      "lastCheckedAt": "2026-12-06T05:24:00Z"
     },
     "toolsAndGames": {
       "target": 300,
@@ -832,6 +832,18 @@
       "merge": "39d8e3c",
       "scope": "Add 84 worksheets for 42 new lessons",
       "verified": "84 of 84 /worksheets pages 200 and in sitemaps"
+    },
+    {
+      "pr": "https://github.com/oraskdev/eshkol/pull/159",
+      "merge": "5dcd86e",
+      "scope": "Add 45 lessons: chemistry, biology, history, civics, English and Hebrew; log IndexNow failure reasons",
+      "verified": "45 of 45 /learn pages 200 and in sitemaps"
+    },
+    {
+      "pr": "https://github.com/oraskdev/eshkol/pull/160",
+      "merge": "6483851",
+      "scope": "Add 90 worksheets for the 45 new lessons; IndexNow waits out switchover 502s",
+      "verified": "90 of 90 /worksheets pages 200 and in sitemaps; auto-submitted {urls:90, known:5031} with no job failure"
     }
   ],
   "hostingPlan": {
