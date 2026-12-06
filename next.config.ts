@@ -1,5 +1,6 @@
 import type { NextConfig } from "next";
 import { COVER_PATHS, PUBLIC_PATHS } from "./src/lib/public-site";
+import { TRANSLATED_PATHS } from "./src/lib/i18n/config";
 
 const securityHeaders = [
   { key: "X-Content-Type-Options", value: "nosniff" },
@@ -21,9 +22,18 @@ const nextConfig: NextConfig = {
   async headers() {
     return [
       { source: "/:path*", headers: securityHeaders },
-      ...[...PUBLIC_PATHS.filter(path => !/^\/(?:learn|worksheets|coloring)\/[^/]+$/.test(path)), "/coloring/:slug", "/learn/:slug", "/worksheets/:slug", "/magazine/:slug","/news/:slug","/editorial/:asset","/coloring-thumbs/:asset","/sitemaps/:map","/rss/:feed", "/sitemap.xml", "/robots.txt", "/class-adventure.webp", "/class-studio.webp", "/class-medal.webp", "/kita-prism.webp", "/learning-studio.webp", "/class-islands.webp", "/llms.txt", "/icon.svg", "/icons/:asset*", "/favicon.ico", "/favicon.png", ...COVER_PATHS].map((source) => ({
+      ...[...PUBLIC_PATHS.filter(path => !/^\/(?:learn|worksheets|coloring)\/[^/]+$/.test(path)), "/coloring/:slug", "/learn/:slug", "/api/learning/preview/:item", "/worksheets/:slug", "/magazine/:slug","/news/:slug","/editorial/:asset","/coloring-thumbs/:asset","/sitemaps/:map","/rss/:feed", "/sitemap.xml", "/robots.txt", "/class-adventure.webp", "/class-studio.webp", "/class-medal.webp", "/kita-prism.webp", "/learning-studio.webp", "/class-islands.webp", "/llms.txt", "/icon.svg", "/icons/:asset*", "/favicon.ico", "/favicon.png", ...COVER_PATHS].map((source) => ({
         source, headers: [{ key: "X-Robots-Tag", value: "index, follow, max-image-preview:large" }],
       })),
+      // Arabic and English: untranslated pages stay out of the index but pass links on;
+      // fully translated pages (hreflang alternates in languages.xml) are indexable.
+      ...["/ar", "/en"].flatMap((l) => [
+        { source: l + "/:path*", headers: [{ key: "X-Robots-Tag", value: "noindex, follow" }] },
+        ...[...TRANSLATED_PATHS].map((p) => ({
+          source: l + (p === "/" ? "" : p),
+          headers: [{ key: "X-Robots-Tag", value: "index, follow, max-image-preview:large" }],
+        })),
+      ]),
       { source: "/sw.js", headers: [{ key: "Cache-Control", value: "no-cache" }] },
       // Operational and personal data: never stored by browsers or shared caches.
       { source: "/admin/:path*", headers: [{ key: "Cache-Control", value: "private, no-store, max-age=0" }] },
