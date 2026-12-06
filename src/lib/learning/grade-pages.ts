@@ -20,3 +20,16 @@ export const findGradePage = (slug: string) => GRADE_PAGES.find((g) => g.slug ==
 
 /** Hanukkah hub: anything whose title or intro is about the holiday. */
 export const HANUKKAH = /חנוכ|סביבון|סופגני|מכבי|חשמונא|פך השמן|פך שמן/;
+
+/** Subject-by-grade pages: "/worksheets/grades/<grade>/<subject>", only where enough sheets exist. */
+export const GRADE_SUBJECTS = [
+  { slug: "math", label: "מתמטיקה", phrase: (g: string) => (/^(גן|[א-ו])$/.test(g) ? "בחשבון" : "במתמטיקה") },
+  { slug: "hebrew", label: "עברית", phrase: () => "בעברית" },
+  { slug: "english", label: "אנגלית", phrase: () => "באנגלית" },
+  { slug: "science", label: "מדעים", phrase: () => "במדעים" },
+  { slug: "geometry", label: "גאומטריה", phrase: () => "בגאומטריה" },
+  { slug: "geography", label: "גאוגרפיה", phrase: () => "בגאוגרפיה" },
+  { slug: "physics", label: "פיזיקה", phrase: () => "בפיזיקה" },
+  { slug: "arabic", label: "ערבית", phrase: () => "בערבית" },
+] as const;
+export const MIN_SUBJECT_SHEETS = 8;

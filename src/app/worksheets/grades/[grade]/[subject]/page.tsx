@@ -1,0 +1,125 @@
+import Link from "next/link";
+import { notFound } from "next/navigation";
+import { SiteFrame } from "@/components/marketing/SiteFrame";
+import { gradePath } from "@/lib/learning/grade-pages";
+import { gradeSubjectPages, gradeSubjectSheets } from "@/lib/learning/grade-subjects";
+import { SITE, publicMetadata } from "@/lib/public-site";
+
+// Hebrew landing pages for "דפי עבודה בחשבון לכיתה ב׳" style searches.
+export const generateStaticParams = () =>
+  gradeSubjectPages().map((p) => ({ grade: p.grade.slug, subject: p.subject.slug }));
+export const dynamicParams = false;
+
+type Props = { params: Promise<{ grade: string; subject: string }> };
+
+async function load(params: Props["params"]) {
+  const { grade, subject } = await params;
+  const page = gradeSubjectPages().find((p) => p.grade.slug === grade && p.subject.slug === subject);
+  if (!page) notFound();
+  const sheets = gradeSubjectSheets(page.grade.band, page.subject.label);
+  const heading = `דפי עבודה ${page.subject.phrase(page.grade.band)} ${page.grade.name}`;
+  return { ...page, sheets, heading };
+}
+
+export async function generateMetadata({ params }: Props) {
+  const { path, sheets, heading } = await load(params);
+  return publicMetadata(
+    path,
+    `${heading} להדפסה – חינם, עם פתרונות | KitaAlef`,
+    `${sheets.length} ${heading} להדפסה. כל דף בארבע רמות קושי, מבסיסי ועד העמקה, עם פתרונות מלאים להורה ולמורה. חינם, מוכן ל-PDF.`,
+  );
+}
+
+export default async function Page({ params }: Props) {
+  const { grade, subject, path, sheets, heading } = await load(params);
+  const siblings = gradeSubjectPages().filter((p) => p.grade.slug === grade.slug && p.subject.slug !== subject.slug);
+  const sameSubject = gradeSubjectPages().filter((p) => p.subject.slug === subject.slug && p.grade.slug !== grade.slug);
+  return (
+    <SiteFrame>
+      <article className="library">
+        <nav aria-label="נתיב ניווט">
+          <Link href="/">בית</Link> / <Link href="/worksheets">דפי עבודה</Link> /{" "}
+          <Link href={gradePath(grade)}>{grade.name.replace(/^ל/, "")}</Link> / {subject.label}
+        </nav>
+        <header className="hub-banner">
+          <h1>{heading} להדפסה</h1>
+          <p>
+            {sheets.length} דפים חינמיים. בכל דף ארבע רמות: בסיסי, ביניים, יישום והעמקה, כך שאפשר להתחיל מהקל
+            ולהתקדם, או לתת לכל ילד את הרמה המתאימה לו. לכל דף יש פתרונות מלאים, תצוגה מקדימה והורדה כ-PDF.
+          </p>
+        </header>
+        <div className="resource-grid">
+          {sheets.slice(0, 60).map((w) => (
+            <Link key={w.slug} href={"/worksheets/" + w.slug} lang={/[ء-ي]/.test(w.title) ? "ar" : undefined}>
+              <strong>{w.title}</strong>
+              <p>{w.intro}</p>
+            </Link>
+          ))}
+        </div>
+        {sheets.length > 60 && (
+          <Link href={"/worksheets?" + new URLSearchParams({ band: grade.band, subject: subject.label })}>
+            לכל {sheets.length} הדפים ←
+          </Link>
+        )}
+        {siblings.length > 0 && (
+          <>
+            <h2>מקצועות נוספים {grade.name}</h2>
+            <p className="grade-links">
+              {siblings.map((p) => (
+                <Link key={p.path} href={p.path}>
+                  {p.subject.label}
+                </Link>
+              ))}
+            </p>
+          </>
+        )}
+        {sameSubject.length > 0 && (
+          <>
+            <h2>{subject.label} בכיתות אחרות</h2>
+            <p className="grade-links">
+              {sameSubject.map((p) => (
+                <Link key={p.path} href={p.path}>
+                  {p.grade.name.replace(/^ל/, "")}
+                </Link>
+              ))}
+            </p>
+          </>
+        )}
+        <script
+          type="application/ld+json"
+          dangerouslySetInnerHTML={{
+            __html: JSON.stringify([
+              {
+                "@context": "https://schema.org",
+                "@type": "CollectionPage",
+                name: heading + " להדפסה",
+                url: SITE + path,
+                inLanguage: "he",
+                isAccessibleForFree: true,
+                mainEntity: {
+                  "@type": "ItemList",
+                  numberOfItems: Math.min(sheets.length, 60),
+                  itemListElement: sheets.slice(0, 60).map((w, n) => ({
+                    "@type": "ListItem",
+                    position: n + 1,
+                    name: w.title,
+                    url: SITE + "/worksheets/" + w.slug,
+                  })),
+                },
+              },
+              {
+                "@context": "https://schema.org",
+                "@type": "BreadcrumbList",
+                itemListElement: [
+                  { "@type": "ListItem", position: 1, name: "דפי עבודה", item: SITE + "/worksheets" },
+                  { "@type": "ListItem", position: 2, name: grade.name.replace(/^ל/, ""), item: SITE + gradePath(grade) },
+                  { "@type": "ListItem", position: 3, name: subject.label, item: SITE + path },
+                ],
+              },
+            ]).replace(/</g, "\\u003c"),
+          }}
+        />
+      </article>
+    </SiteFrame>
+  );
+}
