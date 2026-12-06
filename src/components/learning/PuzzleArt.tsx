@@ -94,7 +94,7 @@ export function PuzzleArt({ slug, state: s, turns, onPlay }: Props) {
         return (
           <g>
             <rect x={x} y={top} width={110} height={h} rx={14} fill="#eef6ff" stroke={INK} strokeWidth={3} />
-            <rect x={x + 3} y={200 - v * 34} width={104} height={v * 34 - 3} rx={10} fill="#4aa3df" opacity={0.85} />
+            <rect x={x + 3} y={200 - v * 34} width={104} height={Math.max(0, v * 34 - 3)} rx={10} fill="#4aa3df" opacity={0.85} />
             {Array.from({ length: cap - 1 }, (_, i) => (
               <line key={i} x1={x} x2={x + 18} y1={200 - (i + 1) * 34} y2={200 - (i + 1) * 34} stroke={INK} strokeOpacity={0.4} />
             ))}
