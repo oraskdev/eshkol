@@ -1,6 +1,7 @@
 import { createHash } from "node:crypto";
 import type { PrismaClient } from "@prisma/client";
 import robotsParser from "robots-parser";
+import { announcePublication } from "./indexnow";
 
 export const skyBranch = "nasa-skywatch",
   series = "https://science.nasa.gov/skywatching/whats-up/";
@@ -147,6 +148,7 @@ export async function publishSkyCandidate(db: PrismaClient, now: Date) {
     const fact = await verifiedSky(item.url, item.eventAt, true);
     if (!fact) continue;
     const slug = "skywatch-" + fact.event;
+    let announce = "";
     await db.$transaction(async (tx) => {
       await tx.$queryRaw`SELECT pg_advisory_xact_lock(648722)::text`;
       const pause = await tx.editorialSetting.findUnique({
@@ -254,6 +256,8 @@ export async function publishSkyCandidate(db: PrismaClient, now: Date) {
         data: { published: { increment: 1 } },
       });
       console.log("KitaNews published verified skywatch guide", slug);
+      announce = slug;
     });
+    if (announce) await announcePublication("news", announce);
   }
 }

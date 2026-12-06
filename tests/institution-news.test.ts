@@ -245,3 +245,140 @@ it("widens news selection to general education topics but never past the restric
   expect(newsTier("מחקר חדש על טראומה בבית הספר")).toBe(0);
   expect(newsTier("Stock market closes higher")).toBe(0);
 });
+
+it("allows ordinary Hebrew headlines about pupils and youth but blocks harm to minors", async () => {
+  const { newsTier } = await import("../scripts/editorial/institution-news");
+  for (const allowed of [
+    "משרד החינוך מפרסם חומרי למידה חדשים לתלמידים לקראת בחינות הבגרות במתמטיקה",
+    "סדנה חדשה למורים: פעילויות מדע לילדים בגן",
+    "תוכנית קריאה חדשה לבני נוער בספריות הציבוריות",
+    "תלמידי כיתות ו׳ משתתפים בתערוכת מדע במוזיאון",
+    "Crash course in teaching fractions for primary school teachers",
+  ])
+    expect(newsTier(allowed), allowed).toBeGreaterThan(0);
+  for (const blocked of [
+    "תלמיד נפצע בתאונה בדרך לבית הספר",
+    "חשד להתעללות בילדים בגן ילדים",
+    "נער נעצר בחשד לאלימות בבית הספר",
+    "ילדה נעדרת מאז אתמול, המשטרה מחפשת",
+    "מורה נחקר בחשד לפגיעה מינית בתלמידה",
+    "ירי ליד בית ספר בעיר",
+    "Student killed in school bus crash",
+    "Teen suicide prevention in schools",
+    "Missing child found near school",
+    "School shooting leaves pupils injured",
+  ])
+    expect(newsTier(blocked), blocked).toBe(0);
+});
+
+it("admits healthy international education feeds and keeps stale ones quarantined", async () => {
+  const { institutionFeedKeys, healthyFeed } = await import("../scripts/editorial/institution-news");
+  const keys = institutionFeedKeys();
+  expect(keys.length).toBeGreaterThan(50);
+  for (const k of ["press-ncte-org", "press-educ-ubc-ca", "press-geography-org-uk", "press-blogs-loc-gov"])
+    expect(keys).toContain(k);
+  expect(keys).not.toContain("press-ras-ac-uk"); // newest item three months before the check
+  expect(keys).not.toContain("press-news-cancerresearchuk-org"); // not an education publisher
+  expect(healthyFeed({ checked: "2026-12-03T00:00:00Z", recentItems: 0, latestItemAt: "2026-12-02T00:00:00Z" })).toBe(false);
+  expect(healthyFeed({ checked: "2026-12-03T00:00:00Z", recentItems: 4, latestItemAt: "2026-12-02T00:00:00Z" })).toBe(true);
+});
+
+it("corroborates ordinary publisher differences but rejects mismatched or foreign pages", async () => {
+  const { headlineSimilarity, sameArticleUrl } = await import("../scripts/editorial/institution-news");
+  const u = new URL(url);
+  const wwwSlashless = "http://www." + u.host + u.pathname.replace(/\/$/, "");
+  const withCanonical = (href: string) => article.replace('href="' + url + '"', 'href="' + href + '"');
+  // Canonical without trailing slash and with www.
+  expect(institutionEvidence(url, title, when, withCanonical(wwwSlashless))).not.toBeNull();
+  // No canonical at all: the page fetched from the feed's own origin is its own address.
+  expect(institutionEvidence(url, title, when, article.replace(/<link[^>]+>/, ""))).not.toBeNull();
+  // Heading with a site-name suffix.
+  expect(
+    institutionEvidence(url, title, when, article.replace("<h1>" + title, "<h1>" + title + " | Teaching with the Library")),
+  ).not.toBeNull();
+  // Timestamp a few hours off (publisher time zone).
+  expect(institutionEvidence(url, title, when, article.replace(when, "2037-04-10T13:00:00+00:00"))).not.toBeNull();
+  // Timestamp a day off, canonical to another article or site, unrelated headline: rejected.
+  expect(institutionEvidence(url, title, when, article.replace(when, "2037-04-11T10:00:00Z"))).toBeNull();
+  expect(institutionEvidence(url, title, when, withCanonical(url + "other-post/"))).toBeNull();
+  expect(institutionEvidence(url, title, when, withCanonical("https://example.org" + u.pathname))).toBeNull();
+  expect(
+    institutionEvidence(url, title, when, article.replace("<h1>" + title, "<h1>Annual budget report for trustees")),
+  ).toBeNull();
+  expect(headlineSimilarity("Workshop for educators on reading maps", "Workshop for Educators on Reading Maps!")).toBe(1);
+  expect(headlineSimilarity("Workshop for educators on reading maps", "Library budget news")).toBeLessThan(0.8);
+  expect(sameArticleUrl("https://example.org/a/", "https://www.example.org/a")).toBe(true);
+  expect(sameArticleUrl("https://example.net/a/", "https://example.org/a")).toBe(false);
+});
+
+it("retries a corroboration hold once after a 12-hour cool-down", async () => {
+  const now = new Date(Date.parse(when) + 3600000);
+  await db.newsRecord.create({
+    data: {
+      key,
+      source: source.key,
+      url,
+      title,
+      eventAt: new Date(when),
+      status: "REVIEW_REQUIRED",
+      stages: ["FETCHED", "CLASSIFIED", "REVIEW_REQUIRED"],
+      evidence: [],
+    },
+  });
+  const reason = "Official text, publication time, rights-safe scope or feed could not be corroborated";
+  await db.editorialOpportunity.create({
+    data: {
+      key: wire,
+      cluster: "institution-news",
+      query: title,
+      state: "HOLD",
+      reason,
+      source: url,
+      assessedAt: new Date(+now - 3600000),
+    },
+  });
+  // The feed no longer lists the item, so the retry holds again.
+  vi.stubGlobal(
+    "fetch",
+    vi.fn(async (target: string) =>
+      target.endsWith("/robots.txt")
+        ? new Response("User-agent: *\nAllow: /")
+        : new Response("<rss><channel><item><link>" + url + "elsewhere/</link><title>Other</title><pubDate>" + when + "</pubDate></item></channel></rss>"),
+    ),
+  );
+  const job = () => db.editorialOpportunity.findUniqueOrThrow({ where: { key: wire } });
+  await publishInstitutionReport(db, now);
+  expect((await job()).reason).toBe(reason); // still cooling down
+  const cooled = new Date(+now - 13 * 3600000);
+  await db.editorialOpportunity.update({ where: { key: wire }, data: { assessedAt: cooled } });
+  await publishInstitutionReport(db, now);
+  const retried = await job();
+  expect(retried.state).toBe("HOLD");
+  expect(retried.reason).toBe("Retried: " + reason);
+  await db.editorialOpportunity.update({ where: { key: wire }, data: { assessedAt: cooled } });
+  await publishInstitutionReport(db, now);
+  expect(+(await job()).assessedAt).toBe(+cooled); // never a second retry
+});
+
+it("reports staleness when no news story has been published for 24 hours", async () => {
+  const { warnIfNewsStale } = await import("../scripts/editorial/institution-news");
+  const now = new Date("2099-01-01T00:00:00Z");
+  expect(await warnIfNewsStale(db, now)).toBe(true);
+  await db.publication.create({
+    data: {
+      slug,
+      channel: "news",
+      category: "enrichment",
+      title: "t",
+      intro: "i",
+      sections: [],
+      resource: resources[0].slug,
+      origin: "test",
+      evidence: [],
+      status: "PUBLISHED",
+      version: "v",
+      publishedAt: new Date(+now - 3600000),
+    },
+  });
+  expect(await warnIfNewsStale(db, now)).toBe(false);
+});

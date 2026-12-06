@@ -6,6 +6,7 @@ import notices from "../../content/news/education-notices.json";
 import { resources } from "../../src/lib/learning/catalog";
 import { parseFeed } from "./discovery";
 import { attribute, permittedPage, plain, urlIdentity } from "./education-news";
+import { announcePublication } from "./indexnow";
 import { ProviderPause, writeJson } from "./model";
 
 const day = 86400000;
@@ -22,11 +23,54 @@ const teachingFeeds = new Set([
   "press-eso-org",
   "press-maa-org",
   "press-ras-ac-uk",
+  // Education faculties, teacher associations, education-policy bodies and
+  // library special collections with their own verified feeds.
+  "press-ecs-org",
+  "press-ncte-org",
+  "press-hechingerreport-org",
+  "press-chartered-college",
+  "press-historians-org",
+  "press-education-wisc-edu",
+  "press-theeducationhub-org-nz",
+  "press-nasbe-org",
+  "press-naeducation-org",
+  "press-blogs-ucl-ac-uk",
+  "press-geography-org-uk",
+  "press-musicmark-org-uk",
+  "press-ced-ncsu-edu",
+  "press-education-jhu-edu",
+  "press-educ-ubc-ca",
+  "press-cehd-udel-edu",
+  "press-tll-mit-edu",
+  "press-asta-edu-au",
+  "press-societyforscience-org",
+  "press-libraries-mit-edu",
+  "press-specialcollections-blog-lib-cam-ac-uk",
+  "press-update-lib-berkeley-edu",
+  "press-leedsunilibrary-wordpress-com",
+  "press-blogs-library-duke-edu",
+  "press-americanfolkloresociety-org",
 ]);
+// A feed is healthy when its last registry check found recent dated items and its
+// newest item is no older than 60 days; stale or empty feeds stay quarantined.
+export const healthyFeed = (r: {
+  checked?: string;
+  recentItems?: number;
+  latestItemAt?: string;
+}) => {
+  const checked = Date.parse(r.checked ?? ""),
+    latest = Date.parse(r.latestItemAt ?? "");
+  return (
+    (r.recentItems ?? 0) > 0 &&
+    Number.isFinite(checked) &&
+    Number.isFinite(latest) &&
+    checked - latest <= 60 * day
+  );
+};
 const sources = registry.filter(
-  (r) =>
-    r.locality === "IL" || teachingFeeds.has(r.key),
+  (r) => r.locality === "IL" || (teachingFeeds.has(r.key) && healthyFeed(r)),
 );
+export const institutionFeedKeys = () => sources.map((s) => s.key);
 const focus =
   /סדנ[אהת]|סדנאות|תערוכ[הת]|משאב[י ]|ערכ[הת] הוראה|מרכז למידה|כנס הוראה|חומרי (?:הוראה|למידה)|פעילות למורים|למורים|לאנשי חינוך|השתלמו(?:ת|יות)|יום עיון|ערב עיון|מערך שיעור|אוסף (?:דיגיטלי|חדש)|workshops?|teaching module|teaching resources?|teaching with primary sources|open textbooks?|professional development|primary sources|lesson plans?|for (?:teaching|teachers|educators|the classroom)|classroom|learning resources?|educator guides?|simulations?|coloring pages|student challenge|open educational resources?|\bOER\b|open ebooks?|exhibit(?:ion)?s?\b/i;
 // Second tier: general education and learning news, tried only when no first-tier item is
@@ -37,8 +81,12 @@ const topical = (s: string) => focus.test(s) || broad.test(s);
 /** 2: teaching-resource item (first tier), 1: general education news, 0: not eligible. */
 export const newsTier = (title: string) =>
   restricted.test(title) ? 0 : focus.test(title) ? 2 : broad.test(title) ? 1 : 0;
+// Sensitive subjects are never reported. Generic words for children, pupils or youth
+// are allowed on their own (most Hebrew education headlines contain them); harm
+// contexts (abuse, violence, death, injury, accidents, crime, arrests, suicide,
+// sexual content, missing or abducted children, war casualties) stay blocked.
 const restricted =
-  /מלחמ|טרור|בחירות|מפלג|פוליטי|אלימות|תקיפ|צבאי|חטופ|נפגע|שכול|מיני[תים]|רפוא|טראומ|אבחו|טיפול נפשי|דיכאון|חוק חדש|תקנות|תנאי קבלה|מועד בחינ|זכו בפרס|קטינ|שמות תלמיד|אובדנ|פצוע|קורב|הטרד|מדבק|תחלוא|ילד[הים]|תלמיד[הים]|נוער|hospital|clinical|politic|election|abuse|violence|deceased|patient|diagnos|mental health|student names|named children|warfare|weapon|under.age/i;
+  /מלחמ|טרור|פיגוע|בחירות|מפלג|פוליטי|אלימ|תקיפ|צבאי|חטופ|חטיפ|נפגע|פגיעה|שכול|מיני[תים]|מגונ|אונס|נאנס|התעלל|התעמר|רצח|נרצח|נהרג|הרוג|הריגה|מוות|נפטר|הלוויה|הלווית|תאונ|דריס|שריפ|פשע|פשיע|עבריי|נעצר|מעצר|חשוד|כתב אישום|משטר|שוטר|התאבד|בריונות|חרם חברתי|נעדר|סמים|(?<!\p{L})ירי(?!\p{L})|רפוא|טראומ|אבחו|טיפול נפשי|דיכאון|חוק חדש|תקנות|תנאי קבלה|מועד בחינ|זכו בפרס|קטינ|שמות תלמיד|אובדנ|פצוע|קורב|הטרד|מדבק|תחלוא|hospital|clinical|politic|election|abuse|violen|assault|murder|\bkill|\bdeaths?\b|\bdead\b|\bdie[sd]?\b|fatal|injur|accident|\bcrash(?!\s+course)|\bcrime|criminal|arrest|police|shooting|stabb|suicid|self.harm|sexual|\brap(?:e|ed|ist)\b|molest|kidnap|abduct|missing (?:child|children|student|pupil|girl|boy|teen)|casualt|bully|overdose|traffick|deceased|patient|diagnos|mental health|student names|named children|warfare|\bwar\b|weapon|under.age/iu;
 const anonymous = /[\w.%+-]+@[\w.-]+\.[a-z]{2,}|\b0\d[- ]?\d{7,9}\b/i;
 const prefix = "education-wire-";
 export const institutionalSource = (key: string) =>
@@ -59,26 +107,64 @@ function allowedUrl(source: Source, url: string) {
     !/\.(?:pdf|xml|png|zip|jpe?g)$/i.test(target.pathname)
   );
 }
-// Publishers without article:published_time (for example the Library of Congress
-// teacher blog) still print a machine-readable day. Accept that day only when it
-// is the feed's own issue day; an explicit timestamp must still match exactly.
-function publishedOn(raw: string, meta: string | undefined, issued: string) {
+// Corroboration tolerates ordinary publisher differences (time zones, trailing
+// slashes, "www.", a site-name suffix or typographic quotes in the headline) but
+// never accepts a page about something else, on another site, or from another day.
+const TIME_TOLERANCE = 18 * 3600000;
+const words = (s: string) =>
+  plain(s)
+    .toLowerCase()
+    .replace(/[\u2018\u2019\u201c\u201d\u05f3\u05f4'"]/g, "")
+    .match(/[\p{L}\p{N}]+/gu) ?? [];
+/** Dice similarity of two headlines' word sets, 0..1, after normalization. */
+export function headlineSimilarity(a: string, b: string) {
+  const x = new Set(words(a)),
+    y = new Set(words(b));
+  if (!x.size || !y.size) return 0;
+  const shared = [...x].filter((w) => y.has(w)).length;
+  // A page heading may add a site-name suffix: containment of the whole shorter headline counts.
+  const small = Math.min(x.size, y.size);
+  if (shared === small && small >= 3 && small >= 0.6 * Math.max(x.size, y.size)) return 1;
+  return (2 * shared) / (x.size + y.size);
+}
+const sameHeadline = (a: string, b: string) => headlineSimilarity(a, b) >= 0.8;
+/** Same article address, ignoring scheme, "www.", letter case and a trailing slash. */
+export function sameArticleUrl(a: string | undefined, b: string, base = b) {
+  if (!a || !URL.canParse(a, base) || !URL.canParse(b)) return false;
+  const norm = (u: URL) =>
+    u.hostname.toLowerCase().replace(/^www\./, "") +
+    decodeURI(u.pathname).replace(/\/+$/, "").toLowerCase();
+  return norm(new URL(a, base)) === norm(new URL(b));
+}
+function stamps(raw: string) {
+  const metas = raw.match(/<meta\b[^>]+>/gi) ?? [];
+  const meta = (k: string) =>
+    metas
+      .filter(
+        (t) =>
+          (attribute(t, "property") ?? attribute(t, "name") ?? "").toLowerCase() === k,
+      )
+      .map((t) => attribute(t, "content") ?? "");
+  const explicit = [
+    ...meta("article:published_time"),
+    ...Array.from(raw.matchAll(/"datePublished"\s*:\s*"([^"]+)"/g), (m) => m[1]),
+    ...Array.from(raw.matchAll(/<time\b[^>]*\bdatetime="([^"]+)"/gi), (m) => m[1]),
+    ...meta("dc.date"),
+  ];
+  return explicit.filter(Boolean);
+}
+// An explicit timestamp must be within 18 hours of the feed's issue time; a printed
+// day alone (for example the Library of Congress teacher blog) must be the issue day
+// or an adjacent day, to absorb publisher time zones.
+function publishedOn(raw: string, issued: string) {
   const at = Date.parse(issued);
   if (!Number.isFinite(at)) return false;
-  if (meta) return Date.parse(attribute(meta, "content") ?? "") === at;
-  const dcDate = raw
-    .match(/<meta\b[^>]+>/gi)
-    ?.find((t) => attribute(t, "name")?.toLowerCase() === "dc.date");
-  const stamp =
-    (dcDate && attribute(dcDate, "content")) ??
-    raw.match(/"datePublished"\s*:\s*"([^"]+)"/)?.[1] ??
-    raw.match(/<time\b[^>]*\bdatetime="(\d{4}-\d{2}-\d{2})[^"]*"/i)?.[1];
-  const printed = stamp?.match(/^(\d{4}-\d{2}-\d{2})/)?.[1];
-  if (!printed) return false;
-  const days = [0, 3 * 3600000].map((shift) =>
-    new Date(at + shift).toISOString().slice(0, 10),
-  );
-  return days.includes(printed);
+  const all = stamps(raw);
+  const timed = all.filter((s) => /\d{4}-\d{2}-\d{2}[T ]\d{2}:\d{2}/.test(s));
+  if (timed.length)
+    return timed.some((s) => Math.abs(Date.parse(s) - at) <= TIME_TOLERANCE);
+  const days = [-1, 0, 1].map((d) => new Date(at + d * day).toISOString().slice(0, 10));
+  return all.some((s) => days.includes(s.match(/^(\d{4}-\d{2}-\d{2})/)?.[1] ?? ""));
 }
 export function institutionEvidence(
   url: string,
@@ -88,30 +174,45 @@ export function institutionEvidence(
 ) {
   const canonical = raw
     .match(/<link\b[^>]+>/gi)
-    ?.find((t) => attribute(t, "rel") === "canonical");
-  const meta = raw
+    ?.find((t) => attribute(t, "rel")?.toLowerCase() === "canonical");
+  const ogUrl = raw
     .match(/<meta\b[^>]+>/gi)
-    ?.find((t) => attribute(t, "property") === "article:published_time");
+    ?.find((t) => attribute(t, "property") === "og:url");
+  // The page was fetched from the feed's own origin. A declared canonical (or og:url)
+  // must name this same article; a page without either is accepted as its own address.
+  const declared = canonical
+    ? attribute(canonical, "href")
+    : ogUrl
+      ? attribute(ogUrl, "content")
+      : null;
   const body =
     raw.match(/<article\b[^>]*>([^]*?)<\/article>/i)?.[1] ??
-    raw.match(/<main\b[^>]*>([^]*?)<\/main>/i)?.[1];
+    raw.match(/<main\b[^>]*>([^]*?)<\/main>/i)?.[1] ??
+    raw.match(/<body\b[^>]*>([^]*?)<\/body>/i)?.[1];
   if (
     !body ||
-    !canonical ||
-    urlIdentity(attribute(canonical, "href")) !== urlIdentity(url) ||
-    !publishedOn(raw, meta, issued)
+    (declared !== null && !sameArticleUrl(declared, url)) ||
+    !publishedOn(raw, issued)
   )
     return null;
-  // Some publishers put the site name in an earlier <h1>; the article headline
-  // must still appear verbatim as one of the page's own <h1> elements.
+  // Some publishers put the site name in an earlier <h1>; one of the page's <h1>
+  // elements (or its og:title) must still be the feed's headline.
+  const ogTitle = raw
+    .match(/<meta\b[^>]+>/gi)
+    ?.find((t) => attribute(t, "property") === "og:title");
+  const headings = [
+    ...Array.from(raw.matchAll(/<h1\b[^>]*>([^]*?)<\/h1>/gi), (m) => plain(m[1])),
+    ...(ogTitle ? [plain(attribute(ogTitle, "content") ?? "")] : []),
+  ];
   const headline =
-    Array.from(raw.matchAll(/<h1\b[^>]*>([^]*?)<\/h1>/gi), (m) => plain(m[1])).find(
-      (h) => h === plain(title),
-    ) ?? "";
+    headings.find((h) => h === plain(title)) ??
+    headings.find((h) => sameHeadline(h, title)) ??
+    "";
   if (
     !headline ||
-    !topical(headline) ||
-    restricted.test(headline)
+    !(topical(headline) || topical(title)) ||
+    restricted.test(headline) ||
+    restricted.test(title)
   )
     return null;
   const paragraphs = [
@@ -147,25 +248,21 @@ async function obtain(
   if (requireFeed) {
     const xml = await permittedPage(source.url);
     if (!xml) return null;
-    const entries = parseFeed(xml).items.filter(
-      (i: { link?: string }) => urlIdentity(i.link) === urlIdentity(url),
+    const entry = parseFeed(xml).items.find(
+      (i: { link?: string }) => typeof i.link === "string" && sameArticleUrl(i.link, url),
     );
     if (
-      entries.length !== 1 ||
-      typeof entries[0].title !== "string" ||
-      plain(entries[0].title) !== plain(title) ||
-      Date.parse(entries[0].pubDate) !== Date.parse(issued)
+      !entry ||
+      typeof entry.title !== "string" ||
+      !sameHeadline(entry.title, title) ||
+      !(Math.abs(Date.parse(entry.pubDate) - Date.parse(issued)) <= TIME_TOLERANCE)
     )
       return null;
   }
   const raw = await permittedPage(url);
   if (!raw) return null; // The publisher explicitly returned 404 or 410.
-  if (
-    !/<(?:article|main)\b/i.test(raw) ||
-    !/<h1\b/i.test(raw) ||
-    !/<link\b[^>]*\bcanonical\b/i.test(raw) ||
-    !/article:published_time/i.test(raw)
-  )
+  // A page with no headline and no article body is a transient error page: retry later.
+  if (!/<(?:article|main)\b/i.test(raw) && !/<h1\b/i.test(raw))
     throw Error("Primary article markup temporarily unavailable");
   return institutionEvidence(url, title, issued, raw);
 }
@@ -248,10 +345,35 @@ function idle(reason: string, counts: Record<string, number> = {}) {
   lastIdleLog = Date.now();
   console.info("Institution news idle", reason, JSON.stringify(counts));
 }
+// Monitoring: one warning per hour while no news story has been published for 24h.
+let lastStaleLog = 0;
+export async function warnIfNewsStale(db: PrismaClient, now = new Date()) {
+  const latest = await db.publication.findFirst({
+    where: { channel: "news", status: "PUBLISHED", publishedAt: { not: null } },
+    orderBy: { publishedAt: "desc" },
+    select: { publishedAt: true },
+  });
+  const hours = latest?.publishedAt
+    ? Math.floor((+now - +latest.publishedAt) / 3600000)
+    : null;
+  if (hours !== null && hours < 24) return false;
+  if (Date.now() - lastStaleLog < 3600000) return true;
+  lastStaleLog = Date.now();
+  console.warn(
+    "KitaNews stale: no news published for 24h",
+    JSON.stringify({ hoursSinceLast: hours }),
+  );
+  return true;
+}
+const CORROBORATION_HOLD =
+  "Official text, publication time, rights-safe scope or feed could not be corroborated";
+const RETRIED = "Retried: ";
+const HOLD_COOLDOWN = 12 * 3600000;
 export async function publishInstitutionReport(
   db: PrismaClient,
   now = new Date(),
 ) {
+  await warnIfNewsStale(db, now).catch(() => false);
   const recent = {
     channel: "news",
     publishedAt: { gte: new Date(+now - day) },
@@ -271,7 +393,7 @@ export async function publishInstitutionReport(
       cluster: "institution-news",
       key: { in: eligible.map((r) => prefix + r.key) },
     },
-    select: { key: true, state: true, assessedAt: true },
+    select: { key: true, state: true, assessedAt: true, reason: true },
   });
   const jobs = new Map(attempted.map((j) => [j.key, j]));
   const possible = eligible
@@ -281,7 +403,12 @@ export async function publishInstitutionReport(
       return (
         (!work ||
           (work.state === "RUNNING" && +work.assessedAt < +now - 900000) ||
-          (work.state === "RETRY" && +work.assessedAt < +now - 3600000)) &&
+          (work.state === "RETRY" && +work.assessedAt < +now - 3600000) ||
+          // One more attempt for a record held before the model was reached (the
+          // publisher's page could not be corroborated), after a 12-hour cool-down.
+          (work.state === "HOLD" &&
+            work.reason === CORROBORATION_HOLD &&
+            +work.assessedAt < +now - HOLD_COOLDOWN)) &&
         JSON.stringify(r.stages) ===
           JSON.stringify(["FETCHED", "CLASSIFIED", "REVIEW_REQUIRED"]) &&
         topical(r.title) &&
@@ -302,6 +429,7 @@ export async function publishInstitutionReport(
       inFocus: eligible.filter((r) => focus.test(r.title)).length,
       topical: eligible.filter((r) => topical(r.title) && !restricted.test(r.title)).length,
       attempted: attempted.length,
+      held: attempted.filter((j) => j.state === "HOLD").length,
     });
   const source = sources.find((s) => s.key === record.source)!;
   const key = prefix + record.key,
@@ -326,6 +454,8 @@ export async function publishInstitutionReport(
       });
   if (!claim.count) return;
   async function finish(state: string, reason: string) {
+    // A retried hold is final: the marker keeps it from being picked up again.
+    if (state === "HOLD" && old?.state === "HOLD") reason = RETRIED + reason;
     await db.editorialOpportunity.updateMany({
       where: lease,
       data: { state, reason, assessedAt: new Date() },
@@ -342,10 +472,7 @@ export async function publishInstitutionReport(
       true,
     );
     if (!primary) {
-      await finish(
-        "HOLD",
-        "Official text, publication time, rights-safe scope or feed could not be corroborated",
-      );
+      await finish("HOLD", CORROBORATION_HOLD);
       return;
     }
     // Bound metered retries if a competing publisher takes the last slot.
@@ -483,6 +610,7 @@ export async function publishInstitutionReport(
         scope: "ערוץ ההודעות הרשמי של המוסד מאמת את זהות הפרסום ומועדו.",
       },
     ];
+    let announce = "";
     await db.$transaction(async (tx) => {
       await tx.$queryRaw`SELECT pg_advisory_xact_lock(648722)::text`;
       if (!(await tx.editorialOpportunity.findFirst({ where: lease }))) return;
@@ -597,7 +725,10 @@ export async function publishInstitutionReport(
         where: { slot: new Date(Math.floor(+now / 600000) * 600000) },
         data: { published: { increment: 1 } },
       });
+      announce = slug;
     });
+    // After commit; announcePublication logs and never throws.
+    if (announce) await announcePublication("news", announce);
   } catch (e) {
     const temporary =
       e instanceof ProviderPause ||

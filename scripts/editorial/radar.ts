@@ -1,6 +1,7 @@
 import { Prisma, PrismaClient } from "@prisma/client";
 import { createHash, randomUUID } from "node:crypto";
 import { discover } from "./discovery";
+import { announcePublication } from "./indexnow";
 import { sources, type Source } from "./sources";
 import { policyVersion } from "../../src/lib/editorial/categories";
 
@@ -164,6 +165,7 @@ export async function scan(db: PrismaClient, now = new Date()) {
           s.key +
           "-" +
           version.replace(/[^\da-z]+/gi, "-").toLowerCase();
+        let announce = "";
         await db.$transaction(async (tx) => {
           await tx.$queryRaw`SELECT pg_advisory_xact_lock(648722)::text`;
           const prior = await tx.newsRecord.findUnique({ where: { key } });
@@ -237,6 +239,7 @@ export async function scan(db: PrismaClient, now = new Date()) {
             });
             status = "PUBLISHED";
             published++;
+            announce = slug;
           }
           const stages = [
             "FETCHED",
@@ -277,6 +280,7 @@ export async function scan(db: PrismaClient, now = new Date()) {
             });
           }
         });
+        if (announce) await announcePublication("news", announce);
       }
       await db.newsSource.updateMany({
         where: { key: s.key, leaseId },

@@ -78,3 +78,42 @@ export async function submitIndexNow(db: PrismaClient, fetcher: typeof fetch = f
   console.info("IndexNow submitted", JSON.stringify({ urls: fresh.length, known: sent.size }));
   return fresh.length;
 }
+
+/**
+ * Announces one freshly published page to IndexNow right away instead of waiting for the next
+ * deploy. Same key, host and release checks as the per-release batch. Never throws: a failed
+ * ping is logged and the next deploy's batch submission still covers the URL.
+ */
+export async function announceUrl(
+  pathname: string,
+  fetcher: typeof fetch = fetch,
+  commit = process.env.RENDER_GIT_COMMIT,
+  keyDir?: string,
+) {
+  try {
+    if (process.env.KITA_INDEXNOW === "off" || !commit || !/^[a-f0-9]{40}$/.test(commit)) return false;
+    const key = indexNowKey(keyDir);
+    if (!key) return false;
+    const url = new URL(pathname, SITE);
+    if (url.origin !== SITE || url.search || url.hash) return false;
+    const res = await fetcher(ENDPOINT, {
+      method: "POST",
+      headers: { "Content-Type": "application/json; charset=utf-8", "User-Agent": "KitaAlef-IndexNow/1.0" },
+      body: JSON.stringify({ host: new URL(SITE).host, key, keyLocation: SITE + "/" + key + ".txt", urlList: [url.href] }),
+      signal: AbortSignal.timeout(15000),
+    });
+    if (res.status !== 200 && res.status !== 202) {
+      console.warn("IndexNow publish ping failed", url.pathname, "HTTP " + res.status);
+      return false;
+    }
+    console.info("IndexNow publish ping", url.pathname);
+    return true;
+  } catch (e) {
+    console.warn("IndexNow publish ping failed", e instanceof Error ? e.message.slice(0, 120) : "error");
+    return false;
+  }
+}
+
+/** Public path of a Publication row: /news/<slug> or /magazine/<slug>. */
+export const announcePublication = (channel: string, slug: string, fetcher?: typeof fetch) =>
+  announceUrl("/" + channel + "/" + encodeURIComponent(slug), fetcher);
