@@ -7,6 +7,7 @@ import { NikudProvider } from "@/components/ui/nikud";
 import { SitePreferences } from "@/components/ui/SitePreferences";
 import "./preferences.css";
 import { PageTracker } from "@/components/ui/PageTracker";
+import { GoogleTagManager } from "@/components/ui/GoogleTagManager";
 import { dirOf, isTranslated, LOCALES, localePath } from "@/lib/i18n/config";
 import { CHROME, getLocale, getPath } from "@/lib/i18n/server";
 import { LocaleProvider } from "@/lib/i18n/client";
@@ -56,6 +57,7 @@ export default async function RootLayout({ children }: { children: React.ReactNo
         <ServiceWorkerRegister />
         <SitePreferences />
         <PageTracker />
+        <GoogleTagManager />
         </LocaleProvider>
       </body>
     </html>
