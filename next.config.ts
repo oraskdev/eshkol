@@ -22,7 +22,7 @@ const nextConfig: NextConfig = {
   async headers() {
     return [
       { source: "/:path*", headers: securityHeaders },
-      ...[...PUBLIC_PATHS.filter(path => !/^\/(?:learn|worksheets|coloring)\/[^/]+$/.test(path)), "/coloring/:slug", "/learn/:slug", "/api/learning/preview/:item", "/worksheets/:slug", "/magazine/:slug","/news/:slug","/editorial/:asset","/coloring-thumbs/:asset","/sitemaps/:map","/rss/:feed", "/sitemap.xml", "/robots.txt", "/class-adventure.webp", "/class-studio.webp", "/class-medal.webp", "/kita-prism.webp", "/learning-studio.webp", "/class-islands.webp", "/llms.txt", "/icon.svg", "/icons/:asset*", "/favicon.ico", "/favicon.png", ...COVER_PATHS].map((source) => ({
+      ...[...PUBLIC_PATHS.filter(path => !/^\/(?:learn|worksheets|coloring)\/[^/]+$/.test(path) && !path.startsWith("/worksheets/grades/")), "/worksheets/grades/:grade", "/worksheets/grades/:grade/:subject", "/coloring/:slug", "/learn/:slug", "/api/learning/preview/:item", "/worksheets/:slug", "/magazine/:slug","/news/:slug","/editorial/:asset","/coloring-thumbs/:asset","/sitemaps/:map","/rss/:feed", "/sitemap.xml", "/robots.txt", "/class-adventure.webp", "/class-studio.webp", "/class-medal.webp", "/kita-prism.webp", "/learning-studio.webp", "/class-islands.webp", "/llms.txt", "/icon.svg", "/icons/:asset*", "/favicon.ico", "/favicon.png", ...COVER_PATHS].map((source) => ({
         source, headers: [{ key: "X-Robots-Tag", value: "index, follow, max-image-preview:large" }],
       })),
       // Arabic and English: untranslated pages stay out of the index but pass links on;
