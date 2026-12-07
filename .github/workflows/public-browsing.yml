@@ -36,6 +36,8 @@ jobs:
       - uses: actions/setup-node@v4
         with: { node-version: "24", cache: npm }
       - run: npm ci --include=dev
+      # The journey test reads the generated PDFs back with pdftotext (poppler).
+      - run: command -v pdftotext || (sudo apt-get update -qq && sudo apt-get install -y -qq poppler-utils)
       - run: npx prisma migrate deploy && npm run build && npx tsx scripts/editorial/publish-guides.ts
       - name: Run desktop, mobile and installed app journeys
         shell: bash
