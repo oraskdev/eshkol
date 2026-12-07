@@ -61,7 +61,9 @@ export function PortalNav() {
           </Link>
           <nav aria-label={t("ניווט ראשי")}>
             {[
-              ...destinations.slice(1, 4),
+              destinations[1],
+              ["/games", "משחקים"],
+              ...destinations.slice(2, 4),
               ["/magazine", "מגזין"],
               ["/news", "חדשות"],
             ].map(([u, label]) => (
