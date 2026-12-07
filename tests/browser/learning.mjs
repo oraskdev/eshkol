@@ -3,7 +3,7 @@ import jsQR from "jsqr";
 import sharp from "sharp";
 import { execFileSync } from "node:child_process";
 import { randomUUID } from "node:crypto";
-import { chromium, devices } from "playwright-core";
+import { chromium, devices, request } from "playwright-core";
 import { PrismaClient } from "@prisma/client";
 
 const base = process.env.APP_URL || "http://127.0.0.1:3191";
@@ -135,9 +135,12 @@ try {
       (await req.get(base + pdfPath + "&mode=" + mode)).status(),
       401,
     );
+  // The sitemap crawl uses its own cookie jar: opening /ru/... or /ar/... remembers that
+  // language (kita_locale), which would otherwise switch the browsing session below.
+  const crawl = await request.newContext();
   const locations = async (path) =>
     [
-      ...(await (await req.get(base + path)).text()).matchAll(
+      ...(await (await crawl.get(base + path)).text()).matchAll(
         /<loc>(.*?)<\/loc>/g,
       ),
     ].map((m) => new URL(m[1]).pathname);
@@ -156,7 +159,7 @@ try {
     }),
   );
   for (const path of paths) {
-    const row = await req.get(base + path);
+    const row = await crawl.get(base + path);
     assert.equal(row.status(), 200, path);
     assert.match(row.headers()["x-robots-tag"] || "", /^index/);
     const html = await row.text();
@@ -173,6 +176,7 @@ try {
     }
     await row.dispose();
   }
+  await crawl.dispose();
   assert.ok(
     paths.size > 290 &&
       ![...paths].some((p) => /^\/(admin|world|api|dashboard)/.test(p)),
