@@ -404,6 +404,12 @@ try {
   if (installed) {
     const cdp = await profile.newCDPSession(tab);
     await cdp.send("PWA.install", { manifestId: base + "/" });
+    // Recent Chrome opens a CDP-installed app in a browser tab unless the user setting says
+    // otherwise; a real home-screen install opens standalone, so ask for that explicitly.
+    await cdp.send("PWA.changeAppUserSettings", {
+      manifestId: base + "/",
+      displayMode: "standalone",
+    });
     const opened = profile.waitForEvent("page");
     await cdp.send("PWA.launch", { manifestId: base + "/" });
     app = await opened;
