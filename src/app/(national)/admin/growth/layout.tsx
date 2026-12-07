@@ -13,7 +13,7 @@ export default async function GrowthLayout({children}:{children:React.ReactNode}
     <aside className="growth-sidebar"><img src="/icons/lockup-light.webp" width="148" height="43" alt="KitaAlef"/>
     <nav aria-label="ניהול ארצי">{Object.entries({
       "סקירת הנהלה":"#overview","תנועה בזמן אמת":"#live","מגמות תנועה":"#trends","מקורות כניסה":"#acquisition","Google SEO":"/admin/analytics/search","Bing SEO":"#bing","חיפוש בבינה מלאכותית":"#ai-discovery","התנהגות באתר":"#behavior","משפך הרשמה":"#growth-funnel","חשבונות ונרשמים":"/admin/growth/accounts","ביצועי תוכן":"#content","דפי עבודה":"#worksheets","כיסוי לימודי":"#growth-coverage","מערכת החדשות":"#news","מחקר מתחרים":"#research","הזדמנויות צמיחה":"#opportunities","בריאות האתר":"#health","עלויות":"#cost","ניהול אוטומציה":"#automation","דוחות וייצוא":"#reports","התראות ומשימות":"#tasks"
-    }).map(([name,url])=><Link key={url} href={url.startsWith("#")?"/admin/growth"+url:url}>{name}</Link>)}</nav>
-    <Theme/><AccessButton/><Link href="/admin?view=classroom">ניהול הכיתה הפרטית</Link></aside>
+    }).map(([name,url])=><Link prefetch={false} key={url} href={url.startsWith("#")?"/admin/growth"+url:url}>{name}</Link>)}</nav>
+    <Theme/><AccessButton/><Link prefetch={false} href="/admin?view=classroom">ניהול הכיתה הפרטית</Link></aside>
     <main id="growth-main" className="growth-main">{children}</main></div>;
 }

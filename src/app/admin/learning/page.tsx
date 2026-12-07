@@ -33,7 +33,7 @@ export default async function AdminLearning() {
       <h1 className="text-3xl">למידה ציבורית</h1>
       <p>חשבונות למידה: {accounts}</p>
       <p>
-        <Link href="/admin/learning/community">בדיקת פעילויות מהקהילה</Link>
+        <Link prefetch={false} href="/admin/learning/community">בדיקת פעילויות מהקהילה</Link>
       </p>
       <h2>הרשמה לפי פעולה</h2>
       <p>ספירות מצטברות ממבקרים שאישרו מדידה.</p>
@@ -64,7 +64,7 @@ export default async function AdminLearning() {
       <h2>דיווחים אחרונים לבדיקה</h2>
       {reports.map((r) => (
         <p key={r.id}>
-          <Link href={"/learn/" + r.slug}>{findResource(r.slug)?.title}</Link> ·{" "}
+          <Link prefetch={false} href={"/learn/" + r.slug}>{findResource(r.slug)?.title}</Link> ·{" "}
           {r.at.toISOString().slice(0, 10)}
         </p>
       ))}

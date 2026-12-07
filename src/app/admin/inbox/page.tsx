@@ -42,7 +42,7 @@ export default async function InboxPage({ searchParams }: { searchParams: Promis
     <div className="flex flex-col gap-4" data-no-nikud>
       <div className="flex flex-wrap items-center justify-between gap-2">
         <h1 className="text-3xl font-bold text-grape-800">📬 תיבת דואר</h1>
-        <Link href="/admin/inbox?new=1" className="btn3d btn-sm">✏️ הודעה חדשה</Link>
+        <Link prefetch={false} href="/admin/inbox?new=1" className="btn3d btn-sm">✏️ הודעה חדשה</Link>
       </div>
       {!emailEnabled() || !receiving ? (
         <p className="rounded-2xl border-2 border-amber-200 bg-amber-50 px-4 py-3 text-amber-900">
@@ -68,7 +68,7 @@ export default async function InboxPage({ searchParams }: { searchParams: Promis
                 const who = m.direction === "IN" ? m.fromName || m.fromAddr : `אל: ${m.toAddr}`;
                 return (
                   <li key={m.id}>
-                    <Link href={`/admin/inbox?t=${encodeURIComponent(m.threadKey)}`} className={`block rounded-2xl border p-3 ${sp.t === m.threadKey ? "border-grape-500 bg-grape-50" : "border-grape-100 hover:bg-grape-50/60"}`}>
+                    <Link prefetch={false} href={`/admin/inbox?t=${encodeURIComponent(m.threadKey)}`} className={`block rounded-2xl border p-3 ${sp.t === m.threadKey ? "border-grape-500 bg-grape-50" : "border-grape-100 hover:bg-grape-50/60"}`}>
                       <div className="flex items-center justify-between gap-2">
                         <span className={`truncate ${n ? "font-bold text-ink" : "font-semibold text-ink/80"}`} dir="auto">{who}</span>
                         {n > 0 && <span className="shrink-0 rounded-full bg-candy px-2 text-xs font-bold text-white">{n}</span>}
@@ -86,7 +86,7 @@ export default async function InboxPage({ searchParams }: { searchParams: Promis
         <div className="min-w-0">
           {sp.new ? (
             <Panel title="✏️ הודעה חדשה">
-              <Link href="/admin/inbox" className="mb-3 inline-block text-sm underline lg:hidden">→ חזרה לתיבה</Link>
+              <Link prefetch={false} href="/admin/inbox" className="mb-3 inline-block text-sm underline lg:hidden">→ חזרה לתיבה</Link>
               <ActionForm action={composeAction} submit="שליחה ✉️">
                 <div className="flex items-center gap-1" dir="ltr">
                   <input name="fromLocal" defaultValue="sales" maxLength={40} aria-label="כתובת השולח" className="field max-w-40 text-end" /><span className="text-ink/60">@{domain ?? "…"}</span>
@@ -102,7 +102,7 @@ export default async function InboxPage({ searchParams }: { searchParams: Promis
             <Panel>
               <div className="mb-3 flex flex-wrap items-start justify-between gap-2">
                 <div className="min-w-0">
-                  <Link href="/admin/inbox" className="mb-1 inline-block text-sm underline lg:hidden">→ חזרה לתיבה</Link>
+                  <Link prefetch={false} href="/admin/inbox" className="mb-1 inline-block text-sm underline lg:hidden">→ חזרה לתיבה</Link>
                   <h2 className="text-xl font-bold text-grape-800" dir="auto">{baseSubject(thread[0].subject)}</h2>
                   <p className="truncate text-sm text-ink/60" dir="ltr">{counterpart.direction === "IN" ? `${counterpart.fromName ?? ""} <${counterpart.fromAddr}>` : counterpart.toAddr}</p>
                 </div>
@@ -133,7 +133,7 @@ export default async function InboxPage({ searchParams }: { searchParams: Promis
                       </form>}
                       {files.length > 0 && <p className="mt-2 text-xs text-ink/60">📎 {files.map((f) => f.filename).join(", ")} <span className="text-ink/40">(קבצים מצורפים לא נשמרים באפליקציה)</span></p>}
                       {m.html && m.direction === "IN" && (
-                        <Link href={`/admin/inbox?t=${encodeURIComponent(m.threadKey)}${showHtml ? "" : `&html=${m.id}`}`} className="mt-2 inline-block text-xs text-grape-600 underline">{showHtml ? "תצוגת טקסט" : "הצגת העיצוב המקורי (מבודד, בלי תמונות חיצוניות)"}</Link>
+                        <Link prefetch={false} href={`/admin/inbox?t=${encodeURIComponent(m.threadKey)}${showHtml ? "" : `&html=${m.id}`}`} className="mt-2 inline-block text-xs text-grape-600 underline">{showHtml ? "תצוגת טקסט" : "הצגת העיצוב המקורי (מבודד, בלי תמונות חיצוניות)"}</Link>
                       )}
                     </li>
                   );

@@ -59,7 +59,7 @@ export default async function AccountDetail({ params, searchParams }: { params: 
           <h1 dir="ltr" style={{ textAlign: "right" }}>{reveal ? a.email : maskEmail(a.email)}</h1>
           <p>{a.qaSynthetic ? "מסומן כחשבון בדיקה" : "חשבון למידה ציבורי"}</p>
         </div>
-        <Link className="growth-export" href={listHref}>→ חזרה לרשימה</Link>
+        <Link prefetch={false} className="growth-export" href={listHref}>→ חזרה לרשימה</Link>
       </header>
 
       <div className="growth-grid">
@@ -68,7 +68,7 @@ export default async function AccountDetail({ params, searchParams }: { params: 
           <div className="growth-table"><table><tbody>
             <Row k="אימייל" v={reveal
               ? <span dir="ltr">{a.email}</span>
-              : <><span dir="ltr">{maskEmail(a.email)}</span> · <Link href={self + (back ? "&" : "?") + "reveal=1"}>הצגת הכתובת (נרשם ביומן)</Link></>} />
+              : <><span dir="ltr">{maskEmail(a.email)}</span> · <Link prefetch={false} href={self + (back ? "&" : "?") + "reveal=1"}>הצגת הכתובת (נרשם ביומן)</Link></>} />
             <Row k="נוצר" v={israelTime(a.createdAt) + " (שעון ישראל)"} />
             <Row k="אימות אימייל" v={a.verifiedAt ? "מאומת · " + israelTime(a.verifiedAt) : "לא מאומת"} />
             <Row k="קהל (בחירה עצמית)" v={a.persona ?? "לא נבחר"} />
@@ -82,7 +82,7 @@ export default async function AccountDetail({ params, searchParams }: { params: 
           <div className="growth-table"><table><tbody>
             <Row k="שיטת הרשמה מקורית" v={a.signupMethod ? METHOD_HE[a.signupMethod] ?? a.signupMethod : UNKNOWN} />
             <Row k="פעולה שהובילה להרשמה" v={a.signupAction ? labels[a.signupAction as Action] ?? a.signupAction : "לא ידוע"} />
-            <Row k="דף שבו התחילה ההרשמה" v={a.signupPath ? <Link href={a.signupPath} dir="ltr">{a.signupPath}</Link> : UNKNOWN} />
+            <Row k="דף שבו התחילה ההרשמה" v={a.signupPath ? <Link prefetch={false} href={a.signupPath} dir="ltr">{a.signupPath}</Link> : UNKNOWN} />
             <Row k="אתר מפנה / קמפיין" v="לא נאסף לחשבונות (לא נשמר)" />
             <Row k="שיטות כניסה מחוברות כיום" v={[google && "Google", password && "אימייל וסיסמה"].filter(Boolean).join(" + ") || "—"} />
           </tbody></table></div>

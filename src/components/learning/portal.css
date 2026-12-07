@@ -560,3 +560,26 @@ body:has(.portal) .consent-notice {
 .game-memory {display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:.5rem;margin:1rem 0}
 .game-memory button {min-height:60px;font-size:1.5rem}
 .game-restart {margin-top:.6rem}
+
+/* Phones: search on its own row, filters two per row, so results start on the first screen. */
+@media (max-width: 640px) {
+  .portal .library-filter {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 8px 10px;
+    padding: 14px;
+    margin: 12px 0;
+  }
+  .portal .library-filter label {
+    gap: 4px;
+    font-size: 0.85rem;
+  }
+  .portal .library-filter label:first-child,
+  .portal .library-filter button {
+    grid-column: 1 / -1;
+  }
+  .portal .library-filter select {
+    width: 100%;
+    font-size: 0.9rem;
+  }
+}
