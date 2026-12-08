@@ -1,7 +1,7 @@
 {
   "specification": "Master Completion, Growth Intelligence & Autonomous Operations, sections 1–26",
-  "verifiedAt": "2026-12-08T19:55Z",
-  "verifiedRelease": "a8a1147",
+  "verifiedAt": "2026-12-08T22:55Z",
+  "verifiedRelease": "8c67bfc",
   "worksheetsAutomation": "Automation_e58f29f628588191a7618304ed85e1d5",
   "growthAutomation": "Automation_129a876ce01081918ed3114a92204970",
   "terms": "Coverage pairs without age-matched primary evidence are tracked separately. Public URLs, distinct worked prompts, explanation sections, computer capabilities and provider index membership are different measurements.",
@@ -394,14 +394,14 @@
     },
     "toolsAndGames": {
       "target": 300,
-      "verifiedProductionCount": 226,
-      "remaining": 74,
+      "verifiedProductionCount": 241,
+      "remaining": 59,
       "qualityVerification": "Resource-level acceptance receipts and live catalogue; further review tracked separately",
       "dependencies": "Verified educational resources",
       "status": "in_progress",
       "productionEvidence": "https://kitaalef.com/api/editorial/progress",
       "nextAction": "Verify current production and complete remaining educational scope",
-      "lastCheckedAt": "2026-12-08T19:55Z"
+      "lastCheckedAt": "2026-12-08T22:55Z"
     },
     "games": {
       "target": 30,
@@ -493,14 +493,14 @@
     },
     "detailedExplanations": {
       "target": 1000,
-      "verifiedProductionCount": 396,
-      "remaining": 604,
+      "verifiedProductionCount": 496,
+      "remaining": 504,
       "qualityVerification": "Thirteen worked explanations embedded in public lessons verified over three releases, including three original measurement problems with checked extensions.",
       "dependencies": "Verified educational resources",
       "status": "in_progress",
       "productionEvidence": "https://kitaalef.com/api/editorial/progress",
       "nextAction": "Verify current production and complete remaining educational scope",
-      "lastCheckedAt": "2026-12-08T19:55Z"
+      "lastCheckedAt": "2026-12-08T22:55Z"
     },
     "calendarAndInstitutionPages": {
       "target": 300,
@@ -1013,6 +1013,24 @@
       "merge": "a8a1147",
       "scope": "100 worked lesson explanations batch 4 (proportional to uncovered subjects)",
       "verified": "/learn/rosetta-stone-three-scripts and /learn/magna-carta-reissues-1215-1297 200, explanation rendered; detailedExplanations remaining 604"
+    },
+    {
+      "pr": "https://github.com/oraskdev/eshkol/pull/205",
+      "merge": "7e147b5",
+      "scope": "News option 1 (owner choice 2026-12-08): ORT Israel and SPNI feeds added under the same strict checks; utm_* tracking parameters dropped from feed links; scheme-less own-host canonical accepted",
+      "verified": "Live 7e147b5; production picked an ORT item at 22:10Z (held at corroboration); KitaRadar sources HEALTHY 130"
+    },
+    {
+      "pr": "https://github.com/oraskdev/eshkol/pull/206",
+      "merge": "8e57433",
+      "scope": "15 formula tools batch 4 (geometry, trigonometry, analytic geometry, physics, computer science, tiles)",
+      "verified": "/tools/regular-polygon-area, /tools/pendulum-period, /tools/tiles-needed, /tools/bits-for-values 200 and in sitemaps/tools.xml; toolsAndGames remaining 59"
+    },
+    {
+      "pr": "https://github.com/oraskdev/eshkol/pull/207",
+      "merge": "8c67bfc",
+      "scope": "100 worked lesson explanations batch 5 (preschool and early maths, geometry 4-6, geography, Hebrew, Arabic, science, physics)",
+      "verified": "/learn/vertical-circle-minimum-speed, /learn/kite-diagonals-perpendicular, /learn/israel-watershed-line, /learn/change-from-fifty-count-up 200 with explanation rendered; detailedExplanations remaining 504"
     }
   ],
   "hostingPlan": {
@@ -1032,9 +1050,9 @@
     ]
   },
   "blockers": {
-    "xai": "New key live in Render since 168b519; owner asked to rotate it because it was pasted in chat.",
+    "xai": "Closed per owner 2026-12-08; not tracked.",
     "github_ci": "Resolved: GitHub Actions running and green on #194–#197.",
-    "news": "No news published for over 100 h: institution candidates exhausted (all topical attempted or held) and Israeli education notices fail article-markup checks. Awaiting owner choice on adding Israeli sources.",
-    "deploy_downtime": "Each deploy returns 502 for ~15 min (persistent disk prevents zero-downtime deploys). Fix requires an infrastructure change; awaiting owner approval."
+    "news": "Owner chose option 1 (2026-12-08): Israeli sources added in #205 with strict rules unchanged. First ORT item was held at corroboration on 22:10Z; other ORT items pass the evidence check locally and are queued for the next runs. No news published for 113 h at 22:28Z.",
+    "deploy_downtime": "Accepted by owner 2026-12-08: not an issue once building stops."
   }
 }
