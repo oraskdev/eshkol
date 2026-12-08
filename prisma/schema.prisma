@@ -104,18 +104,18 @@ model User {
 }
 
 model Session {
-  id        String   @id @default(cuid())
-  tokenHash String   @unique
-  userId    String
-  user      User     @relation(fields: [userId], references: [id], onDelete: Cascade)
+  id          String   @id @default(cuid())
+  tokenHash   String   @unique
+  userId      String
+  user        User     @relation(fields: [userId], references: [id], onDelete: Cascade)
   /// true = the device is in the child's hands; parent/admin zones are locked.
-  childView Boolean  @default(false)
+  childView   Boolean  @default(false)
   /// The child's own device, signed in with the second use of the invite code.
   /// Such a session can never leave child mode.
-  childDevice Boolean @default(false)
-  userAgent String?
-  expiresAt DateTime
-  createdAt DateTime @default(now())
+  childDevice Boolean  @default(false)
+  userAgent   String?
+  expiresAt   DateTime
+  createdAt   DateTime @default(now())
 
   @@index([userId])
 }
@@ -151,12 +151,12 @@ model ClassRoom {
   /// false (default) = signed-in class members only. true = also on the public landing page.
   introPublic    Boolean @default(false)
 
-  galleryEnabled Boolean @default(false)
+  galleryEnabled Boolean  @default(false)
   createdAt      DateTime @default(now())
   updatedAt      DateTime @updatedAt
 
   teachers      TeacherProfile[]
-  children      ChildProfile[]    @relation("ClassChildren")
+  children      ChildProfile[]     @relation("ClassChildren")
   missions      Mission[]
   announcements Announcement[]
   stories       Story[]
@@ -191,9 +191,9 @@ model ParentProfile {
 }
 
 model ChildProfile {
-  id          String    @id @default(cuid())
+  id          String     @id @default(cuid())
   classRoomId String
-  classRoom   ClassRoom @relation("ClassChildren", fields: [classRoomId], references: [id], onDelete: Cascade)
+  classRoom   ClassRoom  @relation("ClassChildren", fields: [classRoomId], references: [id], onDelete: Cascade)
   heroOf      ClassRoom? @relation("ClassHero")
 
   firstName String
@@ -243,18 +243,18 @@ model ChildProfile {
 }
 
 model InviteCode {
-  id             String       @id @default(cuid())
-  code           String       @unique
-  childId        String       @unique
-  child          ChildProfile @relation(fields: [childId], references: [id], onDelete: Cascade)
-  status         InviteStatus @default(ACTIVE)
-  failedAttempts Int          @default(0)
+  id                String       @id @default(cuid())
+  code              String       @unique
+  childId           String       @unique
+  child             ChildProfile @relation(fields: [childId], references: [id], onDelete: Cascade)
+  status            InviteStatus @default(ACTIVE)
+  failedAttempts    Int          @default(0)
   /// Second (and last) use of the code: connecting the child's own device.
   childDeviceUsedAt DateTime?
-  usedAt         DateTime?
-  usedByUserId   String?
-  expiresAt      DateTime?
-  createdAt      DateTime     @default(now())
+  usedAt            DateTime?
+  usedByUserId      String?
+  expiresAt         DateTime?
+  createdAt         DateTime     @default(now())
 }
 
 model ConsentRecord {
@@ -626,24 +626,24 @@ model PageView {
 
 /// In-app mailbox: mail received at the class domain and the replies sent.
 model InboxMessage {
-  id         String   @id @default(cuid())
-  direction  String // "IN" | "OUT"
-  providerId String?  @unique
-  salesTopic String?
-  orderedAt  DateTime?
-  threadKey  String
-  fromAddr   String
-  fromName   String?
-  toAddr     String
-  subject    String
-  text       String
-  html       String?
-  messageId  String?
-  inReplyTo  String?
+  id          String    @id @default(cuid())
+  direction   String // "IN" | "OUT"
+  providerId  String?   @unique
+  salesTopic  String?
+  orderedAt   DateTime?
+  threadKey   String
+  fromAddr    String
+  fromName    String?
+  toAddr      String
+  subject     String
+  text        String
+  html        String?
+  messageId   String?
+  inReplyTo   String?
   attachments Json?
-  isRead     Boolean  @default(false)
-  sentById   String?
-  createdAt  DateTime @default(now())
+  isRead      Boolean   @default(false)
+  sentById    String?
+  createdAt   DateTime  @default(now())
 
   @@index([threadKey, createdAt])
   @@index([createdAt])
@@ -653,289 +653,337 @@ model VisitorPresence {
   visitor  String   @id
   path     String
   lastSeen DateTime
+
   @@index([lastSeen])
 }
 
 model LearningAccount {
-  id String @id @default(cuid())
-  email String @unique
-  passwordHash String?
-  googleSub String? @unique
-  persona String?
-  shareCode String @unique @default(cuid())
-  createdAt DateTime @default(now())
-  verifiedAt DateTime?
-  consentVersion String?
-  receiveResources Boolean @default(false)
+  id               String                 @id @default(cuid())
+  email            String                 @unique
+  passwordHash     String?
+  googleSub        String?                @unique
+  persona          String?
+  shareCode        String                 @unique @default(cuid())
+  createdAt        DateTime               @default(now())
+  verifiedAt       DateTime?
+  consentVersion   String?
+  receiveResources Boolean                @default(false)
   /// How the account was ORIGINALLY created ("email" | "google"). Set once at creation,
   /// never overwritten by later logins or linking. NULL = created before this was recorded.
-  signupMethod String?
+  signupMethod     String?
   /// The protected action that prompted the signup (download/print/save/...), when known.
-  signupAction String?
+  signupAction     String?
   /// Public path where the signup started (pathname only, no query), when known.
-  signupPath String?
+  signupPath       String?
+  /// First-touch acquisition (only for visitors who allowed measurement; NULL otherwise or before 2026-12-08):
+  /// channel bucket, sanitized utm_source / utm_campaign, and the public landing path of that first visit.
+  signupChannel    String?
+  signupSource     String?
+  signupCampaign   String?
+  signupLanding    String?
+  /// Device class and site language at signup time (from the request; no identifiers).
+  signupDevice     String?
+  signupLocale     String?
   /// Explicit QA/test label set by the super admin (audited). Never inferred from the e-mail.
-  qaSynthetic Boolean @default(false)
-  qaMarkedAt DateTime?
-  subscription LearningSubscription?
-  links LearningAccountLink[]
-  sessions LearningSession[]
-  contributions LearningContribution[]
-  assigned LearningAssignment[]
-  attempts LearningAttempt[]
-  plan LearningPlan?
-  items LearningItem[]
-  events LearningEvent[]
-  received LearningDelivery[]
+  qaSynthetic      Boolean                @default(false)
+  qaMarkedAt       DateTime?
+  subscription     LearningSubscription?
+  links            LearningAccountLink[]
+  sessions         LearningSession[]
+  contributions    LearningContribution[]
+  assigned         LearningAssignment[]
+  attempts         LearningAttempt[]
+  plan             LearningPlan?
+  items            LearningItem[]
+  events           LearningEvent[]
+  received         LearningDelivery[]
+
+  @@index([createdAt])
 }
+
 model LearningContribution {
- id String @id @default(cuid())
- ownerId String
- owner LearningAccount @relation(fields:[ownerId],references:[id],onDelete:Cascade)
- material Json
- consent String
- status String @default("PENDING")
- createdAt DateTime @default(now())
- @@index([status,createdAt])
- @@index([ownerId])
+  id        String          @id @default(cuid())
+  ownerId   String
+  owner     LearningAccount @relation(fields: [ownerId], references: [id], onDelete: Cascade)
+  material  Json
+  consent   String
+  status    String          @default("PENDING")
+  createdAt DateTime        @default(now())
+
+  @@index([status, createdAt])
+  @@index([ownerId])
 }
+
 model LearningAssignment {
-  code String @id
-  ownerId String
-  owner LearningAccount @relation(fields:[ownerId],references:[id],onDelete:Cascade)
-  title String
+  code      String            @id
+  ownerId   String
+  owner     LearningAccount   @relation(fields: [ownerId], references: [id], onDelete: Cascade)
+  title     String
   questions Json
-  createdAt DateTime @default(now())
+  createdAt DateTime          @default(now())
   expiresAt DateTime
-  attempts LearningAttempt[]
-  @@index([ownerId,createdAt])
+  attempts  LearningAttempt[]
+
+  @@index([ownerId, createdAt])
 }
+
 model LearningAttempt {
   assignmentCode String
-  assignment LearningAssignment @relation(fields:[assignmentCode],references:[code],onDelete:Cascade)
-  accountId String
-  account LearningAccount @relation(fields:[accountId],references:[id],onDelete:Cascade)
-  score Int
-  total Int
-  at DateTime @default(now())
-  @@id([assignmentCode,accountId])
+  assignment     LearningAssignment @relation(fields: [assignmentCode], references: [code], onDelete: Cascade)
+  accountId      String
+  account        LearningAccount    @relation(fields: [accountId], references: [id], onDelete: Cascade)
+  score          Int
+  total          Int
+  at             DateTime           @default(now())
+
+  @@id([assignmentCode, accountId])
 }
+
 model LearningPlan {
-  accountId String @id
-  account LearningAccount @relation(fields:[accountId],references:[id],onDelete:Cascade)
-  data Json
+  accountId String          @id
+  account   LearningAccount @relation(fields: [accountId], references: [id], onDelete: Cascade)
+  data      Json
 }
+
 model LearningSession {
-  token String @id
+  token     String          @id
   accountId String
-  account LearningAccount @relation(fields:[accountId], references:[id], onDelete:Cascade)
+  account   LearningAccount @relation(fields: [accountId], references: [id], onDelete: Cascade)
   expiresAt DateTime
+
   @@index([expiresAt])
 }
+
 model LearningItem {
   accountId String
-  account LearningAccount @relation(fields:[accountId],references:[id],onDelete:Cascade)
-  slug String
-  saved Boolean @default(false)
-  rating Int?
-  completed Boolean @default(false)
-  @@id([accountId,slug])
+  account   LearningAccount @relation(fields: [accountId], references: [id], onDelete: Cascade)
+  slug      String
+  saved     Boolean         @default(false)
+  rating    Int?
+  completed Boolean         @default(false)
+
+  @@id([accountId, slug])
   @@index([slug])
 }
+
 model LearningEvent {
-  id String @id @default(cuid())
+  id        String          @id @default(cuid())
   accountId String
-  account LearningAccount @relation(fields:[accountId],references:[id],onDelete:Cascade)
-  slug String
-  kind String
-  at DateTime @default(now())
-  @@index([accountId,at])
+  account   LearningAccount @relation(fields: [accountId], references: [id], onDelete: Cascade)
+  slug      String
+  kind      String
+  at        DateTime        @default(now())
+
+  @@index([accountId, at])
 }
+
 model LearningDelivery {
   recipientId String
-  recipient LearningAccount @relation(fields:[recipientId],references:[id],onDelete:Cascade)
-  slug String
-  at DateTime @default(now())
-  @@id([recipientId,slug])
+  recipient   LearningAccount @relation(fields: [recipientId], references: [id], onDelete: Cascade)
+  slug        String
+  at          DateTime        @default(now())
+
+  @@id([recipientId, slug])
 }
+
 model LearningConversion {
-  day String
+  day    String
   action String
-  stage String
-  count Int @default(0)
-  @@id([day,action,stage])
+  stage  String
+  count  Int    @default(0)
+
+  @@id([day, action, stage])
 }
 
 /// Short-lived, browser-bound continuation. The browser receives only opaque keys.
 model LearningAuthAttempt {
-  key String @id
+  key         String   @id
   browserHash String
-  intent Json
-  expiresAt DateTime
-  phase String @default("pending")
+  intent      Json
+  expiresAt   DateTime
+  phase       String   @default("pending")
+
   @@index([expiresAt])
 }
+
 model AcademicPeriod {
-  id String @id @default(cuid())
+  id          String   @id @default(cuid())
   institution String
-  kind String
-  title String
-  startsOn String
-  endsOn String
-  source String
-  updatedAt DateTime @updatedAt
+  kind        String
+  title       String
+  startsOn    String
+  endsOn      String
+  source      String
+  updatedAt   DateTime @updatedAt
+
   @@index([institution, startsOn])
 }
 
 model Publication {
-  slug String @id
-  channel String
-  category String
-  title String
-  intro String
-  sections Json
-  resource String
-  origin String
-  evidence Json
-  status String
-  version String
+  slug        String    @id
+  channel     String
+  category    String
+  title       String
+  intro       String
+  sections    Json
+  resource    String
+  origin      String
+  evidence    Json
+  status      String
+  version     String
   publishedAt DateTime?
-  updatedAt DateTime @updatedAt
-  @@index([channel,status,publishedAt])
+  updatedAt   DateTime  @updatedAt
+
+  @@index([channel, status, publishedAt])
 }
+
 model NewsSource {
-  key String @id
-  label String
-  url String
-  etag String?
+  key          String    @id
+  label        String
+  url          String
+  etag         String?
   lastModified String?
-  checkedAt DateTime?
-  succeededAt DateTime?
-  nextAt DateTime
-  leaseUntil DateTime?
-  leaseId String?
-  failures Int @default(0)
-  state String
-  detail String?
+  checkedAt    DateTime?
+  succeededAt  DateTime?
+  nextAt       DateTime
+  leaseUntil   DateTime?
+  leaseId      String?
+  failures     Int       @default(0)
+  state        String
+  detail       String?
+
   @@index([nextAt])
 }
+
 model NewsRecord {
   verification ReleaseEvidenceCheck?
-  key String @id
-  source String
-  url String
-  title String
-  eventAt DateTime
-  fetchedAt DateTime @default(now())
-  status String
-  stages Json
-  evidence Json
-  @@index([status,eventAt])
+  key          String                @id
+  source       String
+  url          String
+  title        String
+  eventAt      DateTime
+  fetchedAt    DateTime              @default(now())
+  status       String
+  stages       Json
+  evidence     Json
+
+  @@index([status, eventAt])
 }
+
 model RadarRun {
-  slot DateTime @id
-  startedAt DateTime @default(now())
+  slot       DateTime  @id
+  startedAt  DateTime  @default(now())
   finishedAt DateTime?
-  checked Int @default(0)
-  published Int @default(0)
+  checked    Int       @default(0)
+  published  Int       @default(0)
 }
 
 model LearningAccountLink {
-  token String @id
+  token     String          @id
   accountId String
-  account LearningAccount @relation(fields:[accountId],references:[id],onDelete:Cascade)
-  kind String
+  account   LearningAccount @relation(fields: [accountId], references: [id], onDelete: Cascade)
+  kind      String
   expiresAt DateTime
-  @@index([accountId,kind])
+
+  @@index([accountId, kind])
 }
 
 model EditorialSetting {
-  key String @id
-  enabled Boolean
+  key       String   @id
+  enabled   Boolean
   updatedAt DateTime @updatedAt
 }
+
 model EditorialRevision {
-  id String @id @default(cuid())
-  slug String
-  at DateTime @default(now())
+  id        String   @id @default(cuid())
+  slug      String
+  at        DateTime @default(now())
   operation String
-  note String
-  previous Json
-  @@index([slug,at])
+  note      String
+  previous  Json
+
+  @@index([slug, at])
 }
+
 model LearningBudget {
-  month String @id
-  reservedMicros Int @default(0)
+  month          String @id
+  reservedMicros Int    @default(0)
 }
+
 model LearningHint {
-  key String @id
+  key  String   @id
   text String
-  at DateTime @default(now())
+  at   DateTime @default(now())
 }
 
 model LearningSubscription {
-  accountId String @id
-  account LearningAccount @relation(fields:[accountId],references:[id],onDelete:Cascade)
-  stopCode String @unique
-  consentAt DateTime @default(now())
-  version String
+  accountId  String           @id
+  account    LearningAccount  @relation(fields: [accountId], references: [id], onDelete: Cascade)
+  stopCode   String           @unique
+  consentAt  DateTime         @default(now())
+  version    String
   deliveries DigestDelivery[]
 }
+
 model DigestDelivery {
-  accountId String
-  subscription LearningSubscription @relation(fields:[accountId],references:[accountId],onDelete:Cascade)
-  week String
-  state String
-  leaseUntil DateTime
-  attempts Int @default(0)
-  sentAt DateTime?
-  @@id([accountId,week])
+  accountId    String
+  subscription LearningSubscription @relation(fields: [accountId], references: [accountId], onDelete: Cascade)
+  week         String
+  state        String
+  leaseUntil   DateTime
+  attempts     Int                  @default(0)
+  sentAt       DateTime?
+
+  @@id([accountId, week])
 }
 
 model ReleaseEvidenceCheck {
-  slug String @id
-  recordKey String @unique
-  record NewsRecord @relation(fields:[recordKey],references:[key],onDelete:Cascade,onUpdate:NoAction)
-  source String
+  slug      String     @id
+  recordKey String     @unique
+  record    NewsRecord @relation(fields: [recordKey], references: [key], onDelete: Cascade, onUpdate: NoAction)
+  source    String
   releaseId String
-  tag String
-  eventAt DateTime
-  nextAt DateTime
-  lease String?
-  lastState String @default("VERIFIED")
+  tag       String
+  eventAt   DateTime
+  nextAt    DateTime
+  lease     String?
+  lastState String     @default("VERIFIED")
+
   @@index([nextAt])
 }
 
 model EditorialOpportunity {
-  key String @id
-  cluster String
-  query String
-  state String
-  canonical String?
-  reason String
-  source String
-  owner String @default("KitaAlef")
+  key        String   @id
+  cluster    String
+  query      String
+  state      String
+  canonical  String?
+  reason     String
+  source     String
+  owner      String   @default("KitaAlef")
   assessedAt DateTime @default(now())
+
   @@index([state, cluster])
 }
 
 model EditorialCharge {
-  id              String   @id @default(cuid())
-  month           String
-  task            String
-  stage           String
-  model           String
-  reservedMicros  Int
-  billedMicros    Int?
-  inputTokens     Int?
-  outputTokens    Int?
-  result          String   @default("RESERVED")
-  createdAt       DateTime @default(now())
+  id             String   @id @default(cuid())
+  month          String
+  task           String
+  stage          String
+  model          String
+  reservedMicros Int
+  billedMicros   Int?
+  inputTokens    Int?
+  outputTokens   Int?
+  result         String   @default("RESERVED")
+  createdAt      DateTime @default(now())
+
   @@index([month, createdAt])
 }
 
 model EditorialLearningUnit {
-  slug        String @id
+  slug        String   @id
   lesson      Json
   practice    Json
   worksheets  Json
@@ -943,16 +991,16 @@ model EditorialLearningUnit {
   proof       Json
   publishedAt DateTime @default(now())
   updatedAt   DateTime @updatedAt
+
   @@index([updatedAt])
 }
 
-
 // Server-only resumable working copy. No public reader uses unpublished drafts.
 model EditorialLearningDraft {
-  key       String @id
+  key        String  @id
   sheetCount Int
-  draft     Json
-  feedback  String?
+  draft      Json
+  feedback   String?
 }
 
 // Independently reviewed supplements to existing catalogue lessons.
@@ -964,53 +1012,58 @@ model EditorialPrintable {
   answers     Json
   proof       Json
   publishedAt DateTime @default(now())
+
   @@unique([topic, purpose])
 }
 
 /// Consented public-site counters. No person, account, raw query or network identifier.
 model GrowthSignal {
-  day String
-  path String
-  kind String
+  day    String
+  path   String
+  kind   String
   bucket String
-  count Int @default(0)
+  count  Int    @default(0)
+
   @@id([day, path, kind, bucket])
   @@index([kind, day])
 }
+
 model GrowthReport {
-  key String @id
-  period String
-  start DateTime
-  end DateTime
+  key         String   @id
+  period      String
+  start       DateTime
+  end         DateTime
   collectedAt DateTime @default(now())
-  metrics Json
+  metrics     Json
+
   @@index([period, end])
 }
 
 /// Shared state of an external AI provider, read by every editorial track and process.
 /// One row per provider. Lets all tracks pause together and probe once.
 model ProviderCircuit {
-  provider       String    @id
+  provider      String    @id
   /// "closed" | "open"
-  state          String    @default("closed")
+  state         String    @default("closed")
   /// "quota" (needs owner) | "auth" (needs owner) | "rate" | "transient" | null
-  category       String?
+  category      String?
   /// Sanitized provider error type/code only (e.g. insufficient_quota/credit_balance_exhausted).
-  code           String?
-  openedAt       DateTime?
-  retryAt        DateTime?
-  failures       Int       @default(0)
-  lastFailureAt  DateTime?
-  lastSuccessAt  DateTime?
-  lastProbeAt    DateTime?
-  updatedAt      DateTime  @updatedAt
+  code          String?
+  openedAt      DateTime?
+  retryAt       DateTime?
+  failures      Int       @default(0)
+  lastFailureAt DateTime?
+  lastSuccessAt DateTime?
+  lastProbeAt   DateTime?
+  updatedAt     DateTime  @updatedAt
 }
+
 // One AI illustration per published article. Files live on the persistent disk (STORAGE_DIR).
 model EditorialImage {
   slug      String   @id // Publication.slug
   channel   String
-  path      String   // storage key of the 1600x900 WebP master
-  version   String   // short hash, used as a cache-busting URL parameter
+  path      String // storage key of the 1600x900 WebP master
+  version   String // short hash, used as a cache-busting URL parameter
   model     String
   width     Int
   height    Int

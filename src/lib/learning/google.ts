@@ -10,6 +10,7 @@ import {
 import { countConversion, openLearningSession } from "./access";
 import { readContinuation } from "./continuation";
 import { signupFields } from "./signup-attribution";
+import { headerCookies, signupEntryFields } from "@/lib/growth/entry";
 
 export async function finishLearningGoogle(req: Request) {
   const url = new URL(req.url),
@@ -45,6 +46,7 @@ export async function finishLearningGoogle(req: Request) {
             consentVersion: "2026-12-03",
             // Original signup provenance, recorded once; a later login never rewrites it.
             ...signupFields("google", intent.action, intent.url),
+            ...signupEntryFields(headerCookies(req.headers.get("cookie")), req.headers.get("user-agent") ?? ""),
           },
         });
       } catch (error) {
