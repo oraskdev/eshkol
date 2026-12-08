@@ -18,7 +18,7 @@ const expected: [slug: string, result: string][] = [
   ["binomial-exact", "37.5 %"], // C(4,2)/2⁴ = 6/16
   ["expected-trials-until-success", "5 ניסיונות בממוצע"], // 1/0.2
   ["factorial-trailing-zeros", "31 אפסים"], // 25 + 5 + 1
-  ["prime-count", "25 מספרים ראשוניים"], // primes up to 100
+  ["prime-count", "25 (כמות הראשוניים)"], // primes up to 100
   ["fraction-of-amount", "90"], // 120/4·3
   ["inscribed-angle", "50 מעלות"], // 100/2
   ["polygon-sides-from-angle", "9 צלעות"], // 360/(180−140)
@@ -125,8 +125,8 @@ it("handles edge cases with exact results", () => {
   expect(run("time-zone", "10,0,2,5.5")).toBe("במקום השני השעה 13:30, באותו יום.");
   expect(run("loan-monthly-payment", "12000,0,12")).toBe("1,000 ₪ לחודש");
   expect(run("factorial-trailing-zeros", "4")).toBe("0 אפסים");
-  expect(run("prime-count", "1")).toBe("0 מספרים ראשוניים");
-  expect(run("prime-count", "2")).toBe("1 מספרים ראשוניים");
+  expect(run("prime-count", "1")).toBe("0 (כמות הראשוניים)");
+  expect(run("prime-count", "2")).toBe("1 (כמות הראשוניים)");
   expect(run("polygon-sides-from-angle", "60")).toBe("3 צלעות");
   expect(run("binomial-exact", "3,3,50")).toBe("12.5 %");
   expect(run("spring-force", "200,-0.05")).toBe("10 ניוטון");
