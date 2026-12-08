@@ -1,7 +1,7 @@
 {
   "specification": "Master Completion, Growth Intelligence & Autonomous Operations, sections 1–26",
-  "verifiedAt": "2026-12-08T15:10Z",
-  "verifiedRelease": "6917a0a",
+  "verifiedAt": "2026-12-08T16:50Z",
+  "verifiedRelease": "bee32fd",
   "worksheetsAutomation": "Automation_e58f29f628588191a7618304ed85e1d5",
   "growthAutomation": "Automation_129a876ce01081918ed3114a92204970",
   "terms": "Coverage pairs without age-matched primary evidence are tracked separately. Public URLs, distinct worked prompts, explanation sections, computer capabilities and provider index membership are different measurements.",
@@ -368,7 +368,7 @@
       "status": "met",
       "productionEvidence": "https://kitaalef.com/api/editorial/progress",
       "nextAction": "Verify current production and complete remaining educational scope",
-      "lastCheckedAt": "2026-12-08T15:10Z"
+      "lastCheckedAt": "2026-12-08T16:50Z"
     },
     "lessons": {
       "target": 2000,
@@ -379,7 +379,7 @@
       "status": "met",
       "productionEvidence": "https://kitaalef.com/api/editorial/progress",
       "nextAction": "Verify current production and complete remaining educational scope",
-      "lastCheckedAt": "2026-12-08T15:10Z"
+      "lastCheckedAt": "2026-12-08T16:50Z"
     },
     "worksheets": {
       "target": 5000,
@@ -390,18 +390,18 @@
       "status": "met",
       "productionEvidence": "https://kitaalef.com/api/editorial/progress",
       "nextAction": "Verify current production and complete remaining educational scope",
-      "lastCheckedAt": "2026-12-08T15:10Z"
+      "lastCheckedAt": "2026-12-08T16:50Z"
     },
     "toolsAndGames": {
       "target": 300,
-      "verifiedProductionCount": 146,
-      "remaining": 154,
+      "verifiedProductionCount": 186,
+      "remaining": 114,
       "qualityVerification": "Resource-level acceptance receipts and live catalogue; further review tracked separately",
       "dependencies": "Verified educational resources",
       "status": "in_progress",
       "productionEvidence": "https://kitaalef.com/api/editorial/progress",
       "nextAction": "Verify current production and complete remaining educational scope",
-      "lastCheckedAt": "2026-12-08T15:10Z"
+      "lastCheckedAt": "2026-12-08T16:50Z"
     },
     "games": {
       "target": 30,
@@ -412,7 +412,7 @@
       "status": "complete",
       "productionEvidence": "https://kitaalef.com/api/editorial/progress",
       "nextAction": "Verify current production and complete remaining educational scope",
-      "lastCheckedAt": "2026-12-08T15:10Z"
+      "lastCheckedAt": "2026-12-08T16:50Z"
     },
     "calendarPages": {
       "target": 100,
@@ -423,7 +423,7 @@
       "status": "complete",
       "productionEvidence": "https://kitaalef.com/api/editorial/progress",
       "nextAction": "Verify current production and complete remaining educational scope",
-      "lastCheckedAt": "2026-12-08T15:10Z"
+      "lastCheckedAt": "2026-12-08T16:50Z"
     },
     "institutions": {
       "target": 40,
@@ -434,7 +434,7 @@
       "status": "complete",
       "productionEvidence": "https://kitaalef.com/api/editorial/progress",
       "nextAction": "Verify current production and complete remaining educational scope",
-      "lastCheckedAt": "2026-12-08T15:10Z"
+      "lastCheckedAt": "2026-12-08T16:50Z"
     },
     "healthyNewsSources": {
       "target": 100,
@@ -445,18 +445,18 @@
       "status": "complete",
       "productionEvidence": "https://kitaalef.com/api/editorial/progress",
       "nextAction": "Verify current production and complete remaining educational scope",
-      "lastCheckedAt": "2026-12-08T15:10Z"
+      "lastCheckedAt": "2026-12-08T16:50Z"
     },
     "publicPagesExcludingNews": {
       "target": 9600,
-      "verifiedProductionCount": 10023,
+      "verifiedProductionCount": 10063,
       "remaining": 0,
       "qualityVerification": "Resource-level acceptance receipts and live catalogue; further review tracked separately",
       "dependencies": "Verified educational resources",
       "status": "in_progress",
       "productionEvidence": "https://kitaalef.com/api/editorial/progress",
       "nextAction": "Verify current production and complete remaining educational scope",
-      "lastCheckedAt": "2026-12-08T15:10Z"
+      "lastCheckedAt": "2026-12-08T16:50Z"
     },
     "reviewedIntents": {
       "target": 824,
@@ -467,7 +467,7 @@
       "status": "complete",
       "productionEvidence": "https://kitaalef.com/api/editorial/progress",
       "nextAction": "Verify current production and complete remaining educational scope",
-      "lastCheckedAt": "2026-12-08T15:10Z"
+      "lastCheckedAt": "2026-12-08T16:50Z"
     },
     "reviewedPhrases": {
       "target": 4739,
@@ -478,7 +478,7 @@
       "status": "complete",
       "productionEvidence": "https://kitaalef.com/api/editorial/progress",
       "nextAction": "Verify current production and complete remaining educational scope",
-      "lastCheckedAt": "2026-12-08T15:10Z"
+      "lastCheckedAt": "2026-12-08T16:50Z"
     },
     "workedExercises": {
       "target": 50000,
@@ -489,18 +489,18 @@
       "status": "in_progress",
       "productionEvidence": "https://kitaalef.com/api/editorial/progress",
       "nextAction": "Verify current production and complete remaining educational scope",
-      "lastCheckedAt": "2026-12-08T15:10Z"
+      "lastCheckedAt": "2026-12-08T16:50Z"
     },
     "detailedExplanations": {
       "target": 1000,
-      "verifiedProductionCount": 196,
-      "remaining": 804,
+      "verifiedProductionCount": 296,
+      "remaining": 704,
       "qualityVerification": "Thirteen worked explanations embedded in public lessons verified over three releases, including three original measurement problems with checked extensions.",
       "dependencies": "Verified educational resources",
       "status": "in_progress",
       "productionEvidence": "https://kitaalef.com/api/editorial/progress",
       "nextAction": "Verify current production and complete remaining educational scope",
-      "lastCheckedAt": "2026-12-08T15:10Z"
+      "lastCheckedAt": "2026-12-08T16:50Z"
     },
     "calendarAndInstitutionPages": {
       "target": 300,
@@ -511,7 +511,7 @@
       "status": "in_progress",
       "productionEvidence": "https://kitaalef.com/api/editorial/progress",
       "nextAction": "Verify current production and complete remaining educational scope",
-      "lastCheckedAt": "2026-12-08T15:10Z"
+      "lastCheckedAt": "2026-12-08T16:50Z"
     }
   },
   "deployment": "dep-dc9ukvss728c738c5kqg",
@@ -983,6 +983,18 @@
       "merge": "f201b3d",
       "scope": "Tracker 2026-12-07 plus browser CI fixes (separate crawl cookie jar, poppler, standalone PWA)",
       "verified": "CI chromium green on #194–#197"
+    },
+    {
+      "pr": "https://github.com/oraskdev/eshkol/pull/199",
+      "merge": "e80246d",
+      "scope": "40 school-life calculator tools (grades, bagrut weighting, chemistry, physics, conversions)",
+      "verified": "/tools/molarity and /tools/bagrut-units-average 200; molarity in sitemaps/tools.xml; toolsAndGames remaining 114"
+    },
+    {
+      "pr": "https://github.com/oraskdev/eshkol/pull/200",
+      "merge": "bee32fd",
+      "scope": "100 worked lesson explanations (batch 3: preschool maths, geometry, history, civics, languages, science)",
+      "verified": "/learn/knesset-electoral-threshold-votes 200 with explanation rendered; detailedExplanations remaining 704"
     }
   ],
   "hostingPlan": {
