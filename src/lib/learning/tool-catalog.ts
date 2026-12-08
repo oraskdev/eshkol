@@ -1,5 +1,6 @@
 import { scienceTools } from "./science-tools";
 import { statisticsTools } from "./statistics-tools";
+import { everydayMathTools } from "./everyday-math-tools";
 type Field = [label: string, example: string];
 export type Tool = {
   slug: string;
@@ -57,6 +58,7 @@ export const instruments = [
   } satisfies Tool,
   ...scienceTools,
   ...statisticsTools,
+  ...everydayMathTools,
   tool(
     "credits-mean",
     "ממוצע לפי נקודות זכות",

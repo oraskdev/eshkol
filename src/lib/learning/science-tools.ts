@@ -1,8 +1,13 @@
 import type { Tool } from "./tool-catalog";
-type Constraint =
-  "value" | "positive" | "nonnegative" | "whole" | "count" | "percent";
-type Input = [label: string, example: number, constraint: Constraint];
-type Formula = [
+export type Constraint =
+  | "value"
+  | "positive"
+  | "nonnegative"
+  | "whole"
+  | "count"
+  | "percent";
+export type Input = [label: string, example: number, constraint: Constraint];
+export type Formula = [
   slug: string,
   title: string,
   group: string,
@@ -634,8 +639,8 @@ const formulas: Formula[] = [
     },
   ],
 ];
-export const scienceTools: Tool[] = formulas.map(
-  ([slug, title, group, description, rule, inputs, unit, solve]) => ({
+export const formulaTools = (list: Formula[]): Tool[] =>
+  list.map(([slug, title, group, description, rule, inputs, unit, solve]) => ({
     slug,
     title,
     group,
@@ -663,10 +668,8 @@ export const scienceTools: Tool[] = formulas.map(
       return (
         new Intl.NumberFormat("he-IL", { maximumFractionDigits: 6 }).format(
           result,
-        ) +
-        " " +
-        unit
+        ) + (unit ? " " + unit : "")
       );
     },
-  }),
-);
+  }));
+export const scienceTools: Tool[] = formulaTools(formulas);
