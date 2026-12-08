@@ -9,8 +9,8 @@ const entries = Object.entries(lessonExplanations);
 const lessonSlugs = new Set(allResources().map((r) => r.slug));
 
 describe("lesson explanations batch", () => {
-  it("adds 280 worked explanations", () => {
-    expect(entries).toHaveLength(280);
+  it("adds 380 worked explanations", () => {
+    expect(entries).toHaveLength(380);
   });
 
   it("only uses keys that are existing lesson slugs", () => {
@@ -43,6 +43,6 @@ describe("lesson explanations batch", () => {
 
   it("is counted in the merged explanations by lesson slug", () => {
     const counted = allResources().filter((r) => Object.hasOwn(explanations, r.slug)).length;
-    expect(counted).toBeGreaterThanOrEqual(280 + 15);
+    expect(counted).toBeGreaterThanOrEqual(380 + 15);
   });
 });
