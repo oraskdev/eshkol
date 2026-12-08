@@ -128,6 +128,7 @@ export default async function GrowthPage({searchParams}:{searchParams:Promise<Gr
       <Metric label="צפיות בטווח" value={fmt(traffic.views)} hint={fmt(previousTraffic.views)+" צפיות בטווח ההשוואה הקודם"}/>
       <Metric label="מבקרים יומיים מצטברים" value={fmt(traffic.uniques)} hint="אומדן; אינו מספר אנשים ייחודיים לכל התקופה"/>
       <Metric label="נרשמים חדשים" value={fmt(newAccounts)} hint={fmt(previousAccounts)+" בטווח הקודם באותו אורך"} href={"/admin/growth/accounts?scope=period&"+period.query} cta="לצפייה בנרשמים ←"/>
+      <Metric label="מי מצטרף ומאיפה" value={fmt(newAccounts)} hint="ערוץ, קמפיין, דף נחיתה, מכשיר ושפה של הנרשמים" href={"/admin/growth/joiners?"+period.query} cta="לניתוח המצטרפים ←"/>
       <Metric label="חשבונות למידה" value={fmt(totalAccounts)} hint={fmt(verified)+" עם אימייל מאומת"} href="/admin/growth/accounts" cta="לכל החשבונות ←"/>
       <Metric label="אירועי הורדה" value={fmt(events.download??0)} hint="בקשות שנרשמו, לא הוכחת שמירה למכשיר"/>
       <Metric label="אירועי שיתוף" value={fmt(events.share??0)} hint="פעולת שיתוף באתר, לא אישור מסירה"/>

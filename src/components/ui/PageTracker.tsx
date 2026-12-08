@@ -35,7 +35,7 @@ export function PageTracker() {
       try { if (!leftEntry.current && kind === "view" && document.referrer) ref = new URL(document.referrer).origin; } catch {}
       if(kind==="view"){
         const prev=previousPublic.current;
-        if(!prev && !leftEntry.current){const q=new URLSearchParams(location.search);signal("entry",{ref,medium:q.get("utm_medium")??"",campaign:q.get("utm_campaign")??""});}
+        if(!prev && !leftEntry.current){const q=new URLSearchParams(location.search);signal("entry",{ref,medium:q.get("utm_medium")??"",source:q.get("utm_source")??"",campaign:q.get("utm_campaign")??""});}
         else if(prev && prev!==path)signal("navigation",{previous:prev});
         previousPublic.current=path;
       }
