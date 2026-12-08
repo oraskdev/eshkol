@@ -1,5 +1,6 @@
 import { afterAll, afterEach, beforeEach, expect, it, vi } from "vitest";
 import { PrismaClient } from "@prisma/client";
+import { parseFeed } from "../scripts/editorial/discovery";
 import {
   institutionEvidence,
   publishInstitutionReport,
@@ -381,4 +382,27 @@ it("reports staleness when no news story has been published for 24 hours", async
     },
   });
   expect(await warnIfNewsStale(db, now)).toBe(false);
+});
+it("reads a scheme-less canonical of the article's own host but never another host's", () => {
+  const bare = url.replace(/^https:\/\//, "");
+  const page = article.replace('href="' + url + '"', 'href="' + bare + '"');
+  expect(institutionEvidence(url, title, when, page)).not.toBeNull();
+  const foreign = article.replace('href="' + url + '"', 'href="evil.example.org/teachers/museum-workshop-test/"');
+  expect(institutionEvidence(url, title, when, foreign)).toBeNull();
+});
+it("drops WordPress utm tracking parameters from feed links and keeps any other query", () => {
+  const { items } = parseFeed(
+    "<rss><channel><item><title>A</title><link>https://www.ort.org.il/a/?utm_source=rss&#038;utm_medium=rss&#038;utm_campaign=a</link></item>" +
+      "<item><title>B</title><link>https://www.ort.org.il/b/?p=1&amp;utm_source=rss</link></item>" +
+      "<item><title>C</title><link>https://www.ort.org.il/c/?p=2</link></item></channel></rss>",
+  );
+  expect(items.map((i) => i.link)).toEqual([
+    "https://www.ort.org.il/a/",
+    "https://www.ort.org.il/b/?p=1",
+    "https://www.ort.org.il/c/?p=2",
+  ]);
+});
+it("registers the verified Israeli education sources", () => {
+  for (const k of ["press-ort-org-il", "press-teva-org-il"])
+    expect(registry.find((r) => r.key === k)?.locality).toBe("IL");
 });

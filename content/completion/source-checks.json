@@ -1395,5 +1395,27 @@
     "latestItemAt": "2026-12-03T18:00:00+00:00",
     "sampleTitleSha256": "d381a4b45c501aec919ef606fe8428771ea5edec7e6a76020707afc6396f2c2c",
     "locality": "international"
+  },
+  {
+    "label": "רשת אורט ישראל",
+    "url": "https://www.ort.org.il/feed/",
+    "key": "press-ort-org-il",
+    "items": 10,
+    "checked": "2026-12-08T20:57:54.959642+00:00",
+    "recentItems": 8,
+    "latestItemAt": "2026-12-08T12:06:21+00:00",
+    "sampleTitleSha256": "31f2997010bbd056d260c44395b284dfd6ffddab3ecd2518108a13c07d1050bc",
+    "locality": "IL"
+  },
+  {
+    "label": "החברה להגנת הטבע",
+    "url": "https://www.teva.org.il/feed",
+    "key": "press-teva-org-il",
+    "items": 10,
+    "checked": "2026-12-08T20:57:54.959642+00:00",
+    "recentItems": 6,
+    "latestItemAt": "2026-12-03T14:35:26+00:00",
+    "sampleTitleSha256": "978a1208896176e8320eb5812afefddfbde294506e59111b9dbdee4c5e998e57",
+    "locality": "IL"
   }
 ]
