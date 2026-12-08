@@ -1,7 +1,7 @@
 {
   "specification": "Master Completion, Growth Intelligence & Autonomous Operations, sections 1–26",
-  "verifiedAt": "2026-12-06T09:30Z",
-  "verifiedRelease": "123d883",
+  "verifiedAt": "2026-12-07T20:35Z",
+  "verifiedRelease": "168b519",
   "worksheetsAutomation": "Automation_e58f29f628588191a7618304ed85e1d5",
   "growthAutomation": "Automation_129a876ce01081918ed3114a92204970",
   "terms": "Coverage pairs without age-matched primary evidence are tracked separately. Public URLs, distinct worked prompts, explanation sections, computer capabilities and provider index membership are different measurements.",
@@ -361,33 +361,33 @@
   "content": {
     "guides": {
       "target": 2000,
-      "verifiedProductionCount": 1161,
-      "remaining": 839,
+      "verifiedProductionCount": 2242,
+      "remaining": 0,
       "qualityVerification": "Resource-level acceptance receipts and live catalogue; further review tracked separately",
       "dependencies": "Verified educational resources",
-      "status": "in_progress",
+      "status": "met",
       "productionEvidence": "https://kitaalef.com/api/editorial/progress",
       "nextAction": "Verify current production and complete remaining educational scope",
       "lastCheckedAt": "2026-12-06T07:29:00Z"
     },
     "lessons": {
       "target": 2000,
-      "verifiedProductionCount": 989,
-      "remaining": 1011,
+      "verifiedProductionCount": 2009,
+      "remaining": 0,
       "qualityVerification": "Resource-level acceptance receipts and live catalogue; further review tracked separately",
       "dependencies": "Verified educational resources",
-      "status": "in_progress",
+      "status": "met",
       "productionEvidence": "https://kitaalef.com/api/editorial/progress",
       "nextAction": "Verify current production and complete remaining educational scope",
       "lastCheckedAt": "2026-12-06T07:29:00Z"
     },
     "worksheets": {
       "target": 5000,
-      "verifiedProductionCount": 2589,
-      "remaining": 2411,
+      "verifiedProductionCount": 5511,
+      "remaining": 0,
       "qualityVerification": "Resource-level acceptance receipts and live catalogue; further review tracked separately",
       "dependencies": "Verified educational resources",
-      "status": "in_progress",
+      "status": "met",
       "productionEvidence": "https://kitaalef.com/api/editorial/progress",
       "nextAction": "Verify current production and complete remaining educational scope",
       "lastCheckedAt": "2026-12-06T07:29:00Z"
@@ -935,6 +935,24 @@
       "merge": "123d883",
       "scope": "Add 30 lessons and 120 guides",
       "verified": "150 of 150 pages 200 and in sitemaps; lessons 1079, guides 1581, public pages 5989"
+    },
+    {
+      "pr": "https://github.com/oraskdev/eshkol/pull/192",
+      "merge": "37d881f",
+      "scope": "Health check as liveness, per-process DB pool caps, admin links without prefetch (outage fix); Clarity after consent; robots.txt reduced from ~338 KB allowlist to a short private-area disallow list; Games in top nav; compact mobile library filters",
+      "verified": "live 168b519: /api/health ok, robots.txt 3,626 bytes, top nav includes /games"
+    },
+    {
+      "pr": "https://github.com/oraskdev/eshkol/pull/190",
+      "merge": "e32a1b1",
+      "scope": "Content round r23 (lessons, worksheets, guides)",
+      "verified": "r23+r24: 915 of 915 pages 200 and in sitemaps"
+    },
+    {
+      "pr": "https://github.com/oraskdev/eshkol/pull/191",
+      "merge": "168b519",
+      "scope": "Content round r24 (lessons, worksheets, guides)",
+      "verified": "live counts lessons 2009, worksheets 5511, guides 2242"
     }
   ],
   "hostingPlan": {
@@ -954,6 +972,7 @@
     ]
   },
   "blockers": {
-    "xai": "xAI account out of credits / monthly limit since 2026-12-06T01:09Z; illustrations paused (owner action: top up or raise limit)"
+    "xai": "Owner supplied a new xAI key (new team) on 2026-12-07; set in Render and live with 168b519. News and illustrations wait for the auth circuit's scheduled probe (at most 6 h) and then resume automatically.",
+    "github_ci": "GitHub Actions blocked by account billing"
   }
 }
