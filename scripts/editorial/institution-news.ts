@@ -464,7 +464,7 @@ export async function publishInstitutionReport(
         ],
         skipDuplicates: true,
       });
-  if (!claim.count) return;
+  if (!claim.count) return idle("claim-lost");
   async function finish(state: string, reason: string) {
     // A retried hold is final: the marker keeps it from being picked up again.
     if (state === "HOLD" && old?.state === "HOLD") reason = RETRIED + reason;
@@ -474,6 +474,10 @@ export async function publishInstitutionReport(
     });
     // Fixed reason strings and the registry key only: no article text or reader data.
     if (state === "HOLD") console.info("Institution news hold", source.key, reason);
+    // A temporary failure (provider pause or status, transport) is retried after an hour;
+    // log its fixed reason so a silent stall is visible. No article text or reader data.
+    if (state === "RETRY")
+      console.info("Institution news retry", source.key, reason.slice(0, 80));
   }
   try {
     const primary = await obtain(
