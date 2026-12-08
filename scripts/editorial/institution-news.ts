@@ -166,6 +166,15 @@ function publishedOn(raw: string, issued: string) {
   const days = [-1, 0, 1].map((d) => new Date(at + d * day).toISOString().slice(0, 10));
   return all.some((s) => days.includes(s.match(/^(\d{4}-\d{2}-\d{2})/)?.[1] ?? ""));
 }
+// Some page builders print the canonical without its scheme ("www.example.org/a/").
+// Only an address that starts with the article's own host is read as https; anything
+// else is compared exactly as declared.
+export function schemeless<T extends string | null | undefined>(declared: T, url: string) {
+  if (typeof declared !== "string" || !URL.canParse(url)) return declared;
+  const host = new URL(url).hostname.toLowerCase();
+  const value = declared.trim();
+  return (value.toLowerCase().startsWith(host + "/") ? "https://" + value : declared) as T;
+}
 export function institutionEvidence(
   url: string,
   title: string,
@@ -180,11 +189,14 @@ export function institutionEvidence(
     ?.find((t) => attribute(t, "property") === "og:url");
   // The page was fetched from the feed's own origin. A declared canonical (or og:url)
   // must name this same article; a page without either is accepted as its own address.
-  const declared = canonical
-    ? attribute(canonical, "href")
-    : ogUrl
-      ? attribute(ogUrl, "content")
-      : null;
+  const declared = schemeless(
+    canonical
+      ? attribute(canonical, "href")
+      : ogUrl
+        ? attribute(ogUrl, "content")
+        : null,
+    url,
+  );
   const body =
     raw.match(/<article\b[^>]*>([^]*?)<\/article>/i)?.[1] ??
     raw.match(/<main\b[^>]*>([^]*?)<\/main>/i)?.[1] ??

@@ -46,6 +46,19 @@ export const feeds = [
   },
   ...verifiedFeeds.map(({ key, label, url }) => ({ key, label, url })),
 ];
+// WordPress tracking plugins append utm_* campaign parameters to every feed link.
+// They never change the article, so they are removed; any other query string is
+// kept, and the strict article-address check downstream still rejects it.
+export function cleanLink(link: unknown) {
+  if (typeof link !== "string") return link;
+  const decoded = link.trim().replace(/&(?:#0*38|amp);/g, "&");
+  if (!URL.canParse(decoded)) return link;
+  const u = new URL(decoded);
+  const keys = [...u.searchParams.keys()];
+  if (!keys.some((k) => /^utm_/i.test(k))) return link;
+  for (const k of keys) if (/^utm_/i.test(k)) u.searchParams.delete(k);
+  return u.href.replace(/\?$/, "");
+}
 export function parseFeed(raw: string) {
   if (/<!DOCTYPE|<!ENTITY/i.test(raw))
     throw new Error("Unsupported feed declarations");
@@ -58,15 +71,19 @@ export function parseFeed(raw: string) {
   if (parsed.rss?.channel)
     return {
       ttl: Number(parsed.rss.channel.ttl) || 0,
-      items: list(parsed.rss.channel.item),
+      items: list(parsed.rss.channel.item).map((item) =>
+        item && typeof item === "object" ? { ...item, link: cleanLink(item.link) } : item,
+      ),
     };
   if (parsed.feed) {
     const items = list(parsed.feed.entry).map((item) => ({
       title:
         typeof item.title === "string" ? item.title : item.title?.["#text"],
-      link: list(item.link).find(
-        (link) => !link["@_rel"] || link["@_rel"] === "alternate",
-      )?.["@_href"],
+      link: cleanLink(
+        list(item.link).find(
+          (link) => !link["@_rel"] || link["@_rel"] === "alternate",
+        )?.["@_href"],
+      ),
       pubDate: item.published ?? item.updated,
     }));
     return { ttl: 0, items };
