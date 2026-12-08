@@ -1,7 +1,7 @@
 {
   "specification": "Master Completion, Growth Intelligence & Autonomous Operations, sections 1–26",
-  "verifiedAt": "2026-12-07T20:35Z",
-  "verifiedRelease": "168b519",
+  "verifiedAt": "2026-12-08T15:10Z",
+  "verifiedRelease": "6917a0a",
   "worksheetsAutomation": "Automation_e58f29f628588191a7618304ed85e1d5",
   "growthAutomation": "Automation_129a876ce01081918ed3114a92204970",
   "terms": "Coverage pairs without age-matched primary evidence are tracked separately. Public URLs, distinct worked prompts, explanation sections, computer capabilities and provider index membership are different measurements.",
@@ -361,14 +361,14 @@
   "content": {
     "guides": {
       "target": 2000,
-      "verifiedProductionCount": 2242,
+      "verifiedProductionCount": 2238,
       "remaining": 0,
       "qualityVerification": "Resource-level acceptance receipts and live catalogue; further review tracked separately",
       "dependencies": "Verified educational resources",
       "status": "met",
       "productionEvidence": "https://kitaalef.com/api/editorial/progress",
       "nextAction": "Verify current production and complete remaining educational scope",
-      "lastCheckedAt": "2026-12-06T07:29:00Z"
+      "lastCheckedAt": "2026-12-08T15:10Z"
     },
     "lessons": {
       "target": 2000,
@@ -379,7 +379,7 @@
       "status": "met",
       "productionEvidence": "https://kitaalef.com/api/editorial/progress",
       "nextAction": "Verify current production and complete remaining educational scope",
-      "lastCheckedAt": "2026-12-06T07:29:00Z"
+      "lastCheckedAt": "2026-12-08T15:10Z"
     },
     "worksheets": {
       "target": 5000,
@@ -390,18 +390,18 @@
       "status": "met",
       "productionEvidence": "https://kitaalef.com/api/editorial/progress",
       "nextAction": "Verify current production and complete remaining educational scope",
-      "lastCheckedAt": "2026-12-06T07:29:00Z"
+      "lastCheckedAt": "2026-12-08T15:10Z"
     },
     "toolsAndGames": {
       "target": 300,
-      "verifiedProductionCount": 106,
-      "remaining": 194,
+      "verifiedProductionCount": 146,
+      "remaining": 154,
       "qualityVerification": "Resource-level acceptance receipts and live catalogue; further review tracked separately",
       "dependencies": "Verified educational resources",
       "status": "in_progress",
       "productionEvidence": "https://kitaalef.com/api/editorial/progress",
       "nextAction": "Verify current production and complete remaining educational scope",
-      "lastCheckedAt": "2026-12-05T10:48:37.591Z"
+      "lastCheckedAt": "2026-12-08T15:10Z"
     },
     "games": {
       "target": 30,
@@ -412,18 +412,18 @@
       "status": "complete",
       "productionEvidence": "https://kitaalef.com/api/editorial/progress",
       "nextAction": "Verify current production and complete remaining educational scope",
-      "lastCheckedAt": "2026-12-05T10:48:37.591Z"
+      "lastCheckedAt": "2026-12-08T15:10Z"
     },
     "calendarPages": {
       "target": 100,
-      "verifiedProductionCount": 101,
+      "verifiedProductionCount": 100,
       "remaining": 0,
       "qualityVerification": "Resource-level acceptance receipts and live catalogue; further review tracked separately",
       "dependencies": "Verified educational resources",
       "status": "complete",
       "productionEvidence": "https://kitaalef.com/api/editorial/progress",
       "nextAction": "Verify current production and complete remaining educational scope",
-      "lastCheckedAt": "2026-12-05T10:48:37.591Z"
+      "lastCheckedAt": "2026-12-08T15:10Z"
     },
     "institutions": {
       "target": 40,
@@ -434,29 +434,29 @@
       "status": "complete",
       "productionEvidence": "https://kitaalef.com/api/editorial/progress",
       "nextAction": "Verify current production and complete remaining educational scope",
-      "lastCheckedAt": "2026-12-05T10:48:37.591Z"
+      "lastCheckedAt": "2026-12-08T15:10Z"
     },
     "healthyNewsSources": {
       "target": 100,
-      "verifiedProductionCount": 114,
+      "verifiedProductionCount": 102,
       "remaining": 0,
       "qualityVerification": "Resource-level acceptance receipts and live catalogue; further review tracked separately",
       "dependencies": "Verified educational resources",
       "status": "complete",
       "productionEvidence": "https://kitaalef.com/api/editorial/progress",
       "nextAction": "Verify current production and complete remaining educational scope",
-      "lastCheckedAt": "2026-12-05T10:48:37.591Z"
+      "lastCheckedAt": "2026-12-08T15:10Z"
     },
     "publicPagesExcludingNews": {
       "target": 9600,
-      "verifiedProductionCount": 4806,
-      "remaining": 5308,
+      "verifiedProductionCount": 10023,
+      "remaining": 0,
       "qualityVerification": "Resource-level acceptance receipts and live catalogue; further review tracked separately",
       "dependencies": "Verified educational resources",
       "status": "in_progress",
       "productionEvidence": "https://kitaalef.com/api/editorial/progress",
       "nextAction": "Verify current production and complete remaining educational scope",
-      "lastCheckedAt": "2026-12-05T10:48:37.591Z"
+      "lastCheckedAt": "2026-12-08T15:10Z"
     },
     "reviewedIntents": {
       "target": 824,
@@ -467,7 +467,7 @@
       "status": "complete",
       "productionEvidence": "https://kitaalef.com/api/editorial/progress",
       "nextAction": "Verify current production and complete remaining educational scope",
-      "lastCheckedAt": "2026-12-05T10:48:37.591Z"
+      "lastCheckedAt": "2026-12-08T15:10Z"
     },
     "reviewedPhrases": {
       "target": 4739,
@@ -478,29 +478,29 @@
       "status": "complete",
       "productionEvidence": "https://kitaalef.com/api/editorial/progress",
       "nextAction": "Verify current production and complete remaining educational scope",
-      "lastCheckedAt": "2026-12-05T10:48:37.591Z"
+      "lastCheckedAt": "2026-12-08T15:10Z"
     },
     "workedExercises": {
       "target": 50000,
-      "verifiedProductionCount": 7615,
+      "verifiedProductionCount": 1745,
       "remaining": 48255,
       "qualityVerification": "Distinct normalized printed prompts with a checked independent answer receipt or an independently reviewed, proof-backed published printable. This is a lower bound.",
       "dependencies": "Verified educational resources",
       "status": "in_progress",
       "productionEvidence": "https://kitaalef.com/api/editorial/progress",
       "nextAction": "Verify current production and complete remaining educational scope",
-      "lastCheckedAt": "2026-12-05T10:48:37.591Z"
+      "lastCheckedAt": "2026-12-08T15:10Z"
     },
     "detailedExplanations": {
       "target": 1000,
-      "verifiedProductionCount": 16,
-      "remaining": 984,
+      "verifiedProductionCount": 196,
+      "remaining": 804,
       "qualityVerification": "Thirteen worked explanations embedded in public lessons verified over three releases, including three original measurement problems with checked extensions.",
       "dependencies": "Verified educational resources",
       "status": "in_progress",
       "productionEvidence": "https://kitaalef.com/api/editorial/progress",
       "nextAction": "Verify current production and complete remaining educational scope",
-      "lastCheckedAt": "2026-12-05T10:48:37.591Z"
+      "lastCheckedAt": "2026-12-08T15:10Z"
     },
     "calendarAndInstitutionPages": {
       "target": 300,
@@ -511,7 +511,7 @@
       "status": "in_progress",
       "productionEvidence": "https://kitaalef.com/api/editorial/progress",
       "nextAction": "Verify current production and complete remaining educational scope",
-      "lastCheckedAt": "2026-12-05T10:48:37.591Z"
+      "lastCheckedAt": "2026-12-08T15:10Z"
     }
   },
   "deployment": "dep-dc9ukvss728c738c5kqg",
@@ -953,6 +953,36 @@
       "merge": "168b519",
       "scope": "Content round r24 (lessons, worksheets, guides)",
       "verified": "live counts lessons 2009, worksheets 5511, guides 2242"
+    },
+    {
+      "pr": "https://github.com/oraskdev/eshkol/pull/194",
+      "merge": "84c1a20",
+      "scope": "Joiner insights: first-touch entry capture, signup source fields (additive migration 20261208100000_signup_entry), /admin/growth/joiners",
+      "verified": "migration applied on deploy; /admin/growth/joiners redirects anonymous users to /login; /cookies discloses kita_entry"
+    },
+    {
+      "pr": "https://github.com/oraskdev/eshkol/pull/195",
+      "merge": "6202689",
+      "scope": "40 everyday maths and science calculator tools",
+      "verified": "/tools/vat-price and /tools/thunder-distance 200 and in sitemaps/tools.xml; toolsAndGames remaining 154"
+    },
+    {
+      "pr": "https://github.com/oraskdev/eshkol/pull/196",
+      "merge": "2c69f6f",
+      "scope": "80 worked lesson explanations",
+      "verified": "/learn/two-equations-elimination 200"
+    },
+    {
+      "pr": "https://github.com/oraskdev/eshkol/pull/197",
+      "merge": "6917a0a",
+      "scope": "100 more worked lesson explanations (batch 2)",
+      "verified": "/learn/rule-of-72-doubling-time 200, explanation rendered, in sitemaps/learning.xml; detailedExplanations remaining 804"
+    },
+    {
+      "pr": "https://github.com/oraskdev/eshkol/pull/193",
+      "merge": "f201b3d",
+      "scope": "Tracker 2026-12-07 plus browser CI fixes (separate crawl cookie jar, poppler, standalone PWA)",
+      "verified": "CI chromium green on #194–#197"
     }
   ],
   "hostingPlan": {
@@ -972,7 +1002,8 @@
     ]
   },
   "blockers": {
-    "xai": "Owner supplied a new xAI key (new team) on 2026-12-07; set in Render and live with 168b519. News and illustrations wait for the auth circuit's scheduled probe (at most 6 h) and then resume automatically.",
-    "github_ci": "GitHub Actions blocked by account billing"
+    "xai": "New key live in Render since 168b519; owner asked to rotate it because it was pasted in chat.",
+    "github_ci": "Resolved: GitHub Actions running and green on #194–#197.",
+    "news": "No news published for over 100 h: institution candidates exhausted (all topical attempted or held) and Israeli education notices fail article-markup checks. Awaiting owner choice on adding Israeli sources."
   }
 }
