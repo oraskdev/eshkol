@@ -1,7 +1,7 @@
 {
   "specification": "Master Completion, Growth Intelligence & Autonomous Operations, sections 1–26",
-  "verifiedAt": "2026-12-09T14:40Z",
-  "verifiedRelease": "cbb5190",
+  "verifiedAt": "2026-12-09T16:50Z",
+  "verifiedRelease": "4a991c8",
   "worksheetsAutomation": "Automation_e58f29f628588191a7618304ed85e1d5",
   "growthAutomation": "Automation_129a876ce01081918ed3114a92204970",
   "terms": "Coverage pairs without age-matched primary evidence are tracked separately. Public URLs, distinct worked prompts, explanation sections, computer capabilities and provider index membership are different measurements.",
@@ -504,14 +504,14 @@
     },
     "calendarAndInstitutionPages": {
       "target": 300,
-      "verifiedProductionCount": 100,
-      "remaining": 200,
+      "verifiedProductionCount": 121,
+      "remaining": 179,
       "qualityVerification": "Count only verified public canonical pages. Directory records are tracked separately.",
       "dependencies": "Verified educational resources",
       "status": "in_progress",
       "productionEvidence": "https://kitaalef.com/api/editorial/progress",
       "nextAction": "Verify current production and complete remaining educational scope",
-      "lastCheckedAt": "2026-12-08T19:55Z"
+      "lastCheckedAt": "2026-12-09T16:50Z"
     }
   },
   "deployment": "dep-dc9ukvss728c738c5kqg",
@@ -1115,6 +1115,18 @@
       "merge": "cbb5190",
       "scope": "105 worked lesson explanations batch 10 (final): 30 Russian (olim), 20 Arabic, 55 Hebrew; detailedExplanations target 1000 reached",
       "verified": "/learn/ru-vieta-theorem-roots, /learn/iqr-outlier-fences, /learn/ar-gcd-times-lcm-equals-product 200 with explanation text; progress API detailedExplanations 1001, remaining 0 on release cbb5190"
+    },
+    {
+      "pr": "https://github.com/oraskdev/eshkol/pull/228",
+      "merge": "a1b0163",
+      "scope": "SEO coverage job defers quietly on a 5xx during the deploy switchover instead of logging a failure",
+      "verified": "Render log 'SEO coverage done 150 inspected 151 IndexNow 86/10717 indexed' at 15:53 on release a1b0163"
+    },
+    {
+      "pr": "https://github.com/oraskdev/eshkol/pull/230",
+      "merge": "4a991c8",
+      "scope": "21 official 5787 calendars: bagrut winter/summer 2027 and accommodation deadlines, Jewish daycare holidays (Ministry of Education), Colman, Ono (9 programmes), Tel Aviv University (4 programmes); per-page verification date",
+      "verified": "/calendars/bagrut-winter-2027, /calendars/colman-academic-year-5787, /calendars/tau-conflict-resolution-5787, /calendars/ono-nursing-5787 200 and in sitemaps/calendar.xml; calendarAndInstitutionPages remaining 179 on release 4a991c8"
     }
   ],
   "hostingPlan": {
