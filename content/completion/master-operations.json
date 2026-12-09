@@ -1,7 +1,7 @@
 {
   "specification": "Master Completion, Growth Intelligence & Autonomous Operations, sections 1–26",
-  "verifiedAt": "2026-12-09T11:05Z",
-  "verifiedRelease": "986d70c",
+  "verifiedAt": "2026-12-09T14:40Z",
+  "verifiedRelease": "cbb5190",
   "worksheetsAutomation": "Automation_e58f29f628588191a7618304ed85e1d5",
   "growthAutomation": "Automation_129a876ce01081918ed3114a92204970",
   "terms": "Coverage pairs without age-matched primary evidence are tracked separately. Public URLs, distinct worked prompts, explanation sections, computer capabilities and provider index membership are different measurements.",
@@ -493,14 +493,14 @@
     },
     "detailedExplanations": {
       "target": 1000,
-      "verifiedProductionCount": 896,
-      "remaining": 104,
+      "verifiedProductionCount": 1001,
+      "remaining": 0,
       "qualityVerification": "Thirteen worked explanations embedded in public lessons verified over three releases, including three original measurement problems with checked extensions.",
       "dependencies": "Verified educational resources",
-      "status": "in_progress",
+      "status": "complete",
       "productionEvidence": "https://kitaalef.com/api/editorial/progress",
       "nextAction": "Verify current production and complete remaining educational scope",
-      "lastCheckedAt": "2026-12-09T11:05Z"
+      "lastCheckedAt": "2026-12-09T14:40Z"
     },
     "calendarAndInstitutionPages": {
       "target": 300,
@@ -1091,6 +1091,30 @@
       "merge": "986d70c",
       "scope": "100 worked lesson explanations batch 9: 30 Russian-language lessons in Russian (olim), 20 Arabic in Arabic, 50 Hebrew (earth science, astronomy, science, maths, geometry, Hebrew language)",
       "verified": "/learn/ru-pythagoras-missing-leg (Russian explanation text rendered), /learn/ru-phys-mass-weight-moon, /learn/ar-sound-faster-in-iron-than-air, /learn/earth-rotation-fifteen-degrees, /learn/isosceles-trapezoid-height-then-area 200; detailedExplanations remaining 104"
+    },
+    {
+      "pr": "https://github.com/oraskdev/eshkol/pull/224",
+      "merge": "bca6df3",
+      "scope": "SEO autopilot: Search Console URL Inspection coverage job (1,200/day), IndexNow for not-indexed URLs, daily coverage snapshot, discovery links block, admin 'כיסוי אינדקס ואוטופילוט' section",
+      "verified": "Admin search analytics renders the coverage section; migration seo_autopilot applied on release bca6df3"
+    },
+    {
+      "pr": "https://github.com/oraskdev/eshkol/pull/225",
+      "merge": "e1a9497",
+      "scope": "Pass GSC_SERVICE_ACCOUNT_JSON/GSC_SITE_URL to the radar process so the coverage job and daily sitemap resubmit run in production",
+      "verified": "Render log 'SEO coverage …' from the radar process on releases e1a9497 and cbb5190 (configured; first runs hit the deploy switchover, see #228)"
+    },
+    {
+      "pr": "https://github.com/oraskdev/eshkol/pull/226",
+      "merge": "8b984b0",
+      "scope": "Full-disk incident: stop the image retry storm (storage pause, free-space precheck, 3 paid attempts per story per 7 days), storage GC of unreferenced masters and stale crops, disk usage panel on /admin/growth",
+      "verified": "Render logs: 'paused editorial-images storage-full low_space' at 13:50 with no further ENOSPC; Storage GC deleted 2000+2000+1294 files (~130 MB) with 0 remaining; disk resize pending owner decision"
+    },
+    {
+      "pr": "https://github.com/oraskdev/eshkol/pull/227",
+      "merge": "cbb5190",
+      "scope": "105 worked lesson explanations batch 10 (final): 30 Russian (olim), 20 Arabic, 55 Hebrew; detailedExplanations target 1000 reached",
+      "verified": "/learn/ru-vieta-theorem-roots, /learn/iqr-outlier-fences, /learn/ar-gcd-times-lcm-equals-product 200 with explanation text; progress API detailedExplanations 1001, remaining 0 on release cbb5190"
     }
   ],
   "hostingPlan": {
