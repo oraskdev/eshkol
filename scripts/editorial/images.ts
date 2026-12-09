@@ -4,6 +4,7 @@ import { mkdtemp, rm, writeFile } from "node:fs/promises";
 import { tmpdir } from "node:os";
 import { join } from "node:path";
 import { classifyFailure, retryAfterMs, sanitizeProviderCode } from "../../src/lib/provider-circuit";
+import { diskSpace, storageRoot } from "../../src/lib/storage-usage";
 import { ProviderPause, circuitFailure, circuitGate, circuitSuccess } from "./model";
 
 // Illustrations come from xAI only (the owner's choice); the text tracks keep their own provider.
@@ -20,6 +21,17 @@ export const IMAGE_STAGE = "illustration";
 // xAI reports cost in ticks of 1e-10 USD; 1 micro-dollar = 10,000 ticks.
 export const ticksToMicros = (ticks: number) => Math.ceil(ticks / 10_000);
 const MASTER = [1600, 900] as const;
+// Persisted like the provider breakers (one ProviderCircuit row), but for the local disk: when
+// STORAGE_DIR cannot take a write, image rendering stops for 6 hours instead of buying a new
+// illustration every cycle and failing to store it.
+export const STORAGE_CIRCUIT = "editorial-storage";
+export const STORAGE_PAUSE_MS = 6 * 3600000;
+// Keep this much free for user uploads; illustrations are optional, uploads are not.
+export const minFreeBytes = () => Math.max(1, Number(process.env.KITA_STORAGE_MIN_FREE_MB || 64)) * 1024 * 1024;
+// Paid attempts per story per 7 days that ended without a stored image. A story that keeps
+// failing is skipped instead of being re-bought forever.
+export const maxImageAttempts = () => Math.max(1, Number(process.env.KITA_IMAGE_MAX_ATTEMPTS || 3));
+export const LOST_RESULTS = ["METERED", "STORAGE_FAILED", "RENDER_FAILED"];
 
 const STYLE =
   "Warm editorial illustration for an Israeli education magazine. Hand-made gouache and paper-cut texture, " +
@@ -61,6 +73,9 @@ export async function nextUnillustrated(db: PrismaClient) {
     WHERE p.status = 'PUBLISHED' AND p."publishedAt" <= now() AND i.slug IS NULL
       AND NOT EXISTS (SELECT 1 FROM "EditorialCharge" c WHERE c.task = 'image-' || p.slug
         AND c.result = 'REJECTED_PROMPT' AND c."createdAt" > now() - interval '7 days')
+      AND (SELECT count(*) FROM "EditorialCharge" c WHERE c.task = 'image-' || p.slug
+        AND c.stage = ${IMAGE_STAGE} AND c.result = ANY(${LOST_RESULTS})
+        AND c."createdAt" > now() - interval '7 days') < ${maxImageAttempts()}
     ORDER BY (p.channel = 'news') DESC, p."publishedAt" DESC, p.slug
     LIMIT 1`;
   return row ?? null;
@@ -91,6 +106,36 @@ function childEnv(): NodeJS.ProcessEnv {
   return env as unknown as NodeJS.ProcessEnv;
 }
 
+class StorageWriteFailure extends Error {}
+function storageCode(out: string) {
+  try {
+    const code = (JSON.parse(out) as { storageError?: unknown }).storageError;
+    return typeof code === "string" ? code : "write_failed";
+  } catch {
+    return "write_failed";
+  }
+}
+
+/** Opens the storage breaker for 6 hours and returns the pause to throw (one log line per pause). */
+export async function pauseForStorage(db: PrismaClient, code: string, now = new Date()) {
+  const retryAt = new Date(+now + STORAGE_PAUSE_MS);
+  const prev = await db.providerCircuit.findUnique({ where: { provider: STORAGE_CIRCUIT } });
+  const data = {
+    state: "open",
+    category: "storage-full",
+    code: code.toLowerCase().replace(/[^a-z0-9_]/g, "").slice(0, 40) || "write_failed",
+    openedAt: prev?.state === "open" && prev.openedAt ? prev.openedAt : now,
+    retryAt,
+    failures: (prev?.state === "open" ? prev.failures : 0) + 1,
+    lastFailureAt: now,
+  };
+  await db.providerCircuit.upsert({ where: { provider: STORAGE_CIRCUIT }, create: { provider: STORAGE_CIRCUIT, ...data }, update: data });
+  return new ProviderPause(
+    STORAGE_PAUSE_MS,
+    "storage-full " + data.code + ": STORAGE_DIR cannot take new images; image rendering paused 6h until " + retryAt.toISOString(),
+  );
+}
+
 async function renderInChild(image: Buffer, channel: string, slug: string) {
   const dir = await mkdtemp(join(tmpdir(), "kita-img-"));
   const input = join(dir, "in");
@@ -104,7 +149,9 @@ async function renderInChild(image: Buffer, channel: string, slug: string) {
       let text = "";
       child.stdout!.on("data", (d: Buffer) => (text += d));
       child.on("error", reject);
-      child.on("exit", (code) => (code === 0 ? resolve(text) : reject(new Error("render-image exit " + code))));
+      child.on("exit", (code) =>
+        code === 0 ? resolve(text) : reject(code === 3 ? new StorageWriteFailure(storageCode(text)) : new Error("render-image exit " + code)),
+      );
     });
     const parsed = JSON.parse(out) as { path: string; version: string };
     if (!/^[a-f0-9]{12}$/.test(parsed.version)) throw new Error("render-image output");
@@ -119,8 +166,12 @@ export async function imageCycle(db: PrismaClient, fetcher: typeof fetch = fetch
   const key = process.env.XAI_API_KEY;
   if (!key || process.env.KITA_EDITORIAL_IMAGES === "off")
     throw new ProviderPause(3600000, "images-disabled");
+  // A full disk pauses the track before anything is bought.
+  await circuitGate(db, Date.now(), STORAGE_CIRCUIT);
   const row = await nextUnillustrated(db);
   if (!row) return false;
+  const space = await diskSpace(storageRoot()).catch(() => null);
+  if (space && space.available < minFreeBytes()) throw await pauseForStorage(db, "low_space");
   await circuitGate(db, Date.now(), IMAGE_PROVIDER);
   const prompt = illustrationPrompt(row);
   // Reserve a margin above the list price; the receipt settles at the reported cost.
@@ -177,11 +228,28 @@ export async function imageCycle(db: PrismaClient, fetcher: typeof fetch = fetch
   await update({ result: "METERED", billedMicros: ticksToMicros(ticks) });
   // Decode/resize in a short-lived child process: it writes the master and every served crop,
   // then exits and returns its memory. The shared 512 MB container was OOM-killed otherwise.
-  const { path, version } = await renderInChild(Buffer.from(b64, "base64"), row.channel, row.slug);
+  let rendered: { path: string; version: string };
+  try {
+    rendered = await renderInChild(Buffer.from(b64, "base64"), row.channel, row.slug);
+  } catch (e) {
+    // The image is paid for but could not be stored. Record it (it counts towards the per-story
+    // attempt cap) and back off; never loop straight into buying another one.
+    if (e instanceof StorageWriteFailure) {
+      await update({ result: "STORAGE_FAILED" });
+      throw await pauseForStorage(db, e.message);
+    }
+    await update({ result: "RENDER_FAILED" });
+    throw new ProviderPause(15 * 60000, "image-render-failed");
+  }
+  const { path, version } = rendered;
   await db.editorialImage.upsert({
     where: { slug: row.slug },
     create: { slug: row.slug, channel: row.channel, path, version, model: imageModel, width: MASTER[0], height: MASTER[1] },
     update: { path, version, model: imageModel, width: MASTER[0], height: MASTER[1] },
+  });
+  await db.providerCircuit.updateMany({
+    where: { provider: STORAGE_CIRCUIT, state: "open" },
+    data: { state: "closed", category: null, code: null, retryAt: null, failures: 0, lastSuccessAt: new Date() },
   });
   console.info("Editorial illustration stored", row.channel, row.slug);
   return true;

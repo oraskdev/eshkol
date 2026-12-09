@@ -1,6 +1,8 @@
 import { GrowthAssistant } from "./Assistant";
 import { Insights } from "./Insights";
 import { ProviderStatus } from "./ProviderStatus";
+import { StorageStatus } from "./StorageStatus";
+import { cachedStorageUsage } from "@/lib/storage-usage";
 import { growthPeriod, type GrowthSelection } from "@/lib/growth/period";
 import Link from "next/link";
 import { requireZone } from "@/lib/auth/session";
@@ -115,6 +117,8 @@ export default async function GrowthPage({searchParams}:{searchParams:Promise<Gr
   if(gap) recommendations.push({title:"להשלים פער במקצוע ליבה או בנושא ממופה",why:gap.band+" · "+gap.subject+" · "+gap.level+" · חסרים "+(10-gap.count)+" דפים ליעד. עדיפות תוכן ראשונית, לא נתוני ביקוש.",href:"#growth-coverage"});
   const circuit=await prisma.providerCircuit.findUnique({where:{provider:"openai"}});
   if(circuit?.state==="open"&&circuit.category==="quota") recommendations.unshift({title:"כתיבת התוכן האוטומטית מושהית — נגמר האשראי",why:"ספק ה-AI מחזיר insufficient_quota. נדרשת טעינת אשראי בחשבון OpenAI; הכתיבה תתחדש מעצמה. האתר ממשיך לפעול.",href:"#ai-provider"});
+  const disk=await cachedStorageUsage();
+  if(disk.total&&disk.used/disk.total>=0.85) recommendations.unshift({title:"דיסק האחסון כמעט מלא",why:"בשימוש "+Math.round(100*disk.used/disk.total)+"% מהדיסק הקבוע. כשהוא מתמלא, איורים חדשים וקבצים שמועלים נכשלים. יש להגדיל את הדיסק ב-Render.",href:"#storage"});
   if(!gscConfigured) recommendations.push({title:"לחבר נתוני חיפוש אמיתיים",why:"אין תצורת Search Console. אי אפשר לדרג הזדמנויות לפי חשיפות ומיקומים אמיתיים עד לחיבור.",href:"/admin/analytics/search"});
   else recommendations.push({title:"לבדוק הזדמנויות אורגניות",why:"פתחו את דוח Google כדי לבדוק ביטויים ועמודים עם חשיפות ומיקום ממוצע 4–20.",href:"/admin/analytics/search"});
   if(!radar?.finishedAt || +now - +radar.finishedAt>60*60*1000) recommendations.push({title:"לבדוק את מנוע החדשות",why:"לא זוהתה סריקה שהסתיימה בשעה האחרונה. בדקו זמינות ותור עבודה.",href:"/admin/learning"});
@@ -163,6 +167,7 @@ export default async function GrowthPage({searchParams}:{searchParams:Promise<Gr
     </Panel></div>
     <Panel id="cost" title="עלויות ותפעול"><div className="growth-mini-metrics"><Metric label="הוצאות עריכה החודש" value={"$"+((spend._sum.billedMicros??0)/1e6).toFixed(2)} hint="ספר חיובים פנימי, UTC; לא חשבונית ספק"/><Metric label="חיובים שמורים שטרם נסגרו" value={"$"+((reserve._sum.reservedMicros??0)/1e6).toFixed(2)} hint="התחייבויות AI בעריכה בלבד"/></div><p className="growth-muted">לא כולל תשתית, חדשות ממקורות בתשלום או חיובי AI אחרים שאינם בספר העריכה.</p></Panel>
     <ProviderStatus/>
+    <StorageStatus/>
     <GrowthAssistant/>
     <Insights period={period} live={traffic.active} gaps={cov.missing}/>
   </div>;

@@ -7,6 +7,7 @@ import { recheckOlderArithmetic } from "./numeric-backfill";
 import { repairEarlierPaper } from "./repair-print";
 import { printCycle } from "./print-author";
 import { imageCycle } from "./images";
+import { storageGcCycle } from "./storage-gc";
 const db = new PrismaClient();
 // Independent leases share one transactional spend reservation and one publication lock.
 async function track(
@@ -59,7 +60,23 @@ async function auxiliary(
     return cycle(db);
   });
 }
+// Storage housekeeping on the persistent disk (only this process has STORAGE_DIR besides the
+// web server). Every 6 hours, or every 10 minutes while a capped run left work behind.
+async function storageHousekeeping() {
+  await new Promise((resolve) => setTimeout(resolve, 120000));
+  for (;;) {
+    let delay = 6 * 3600000;
+    try {
+      const r = await storageGcCycle(db);
+      if (r.remaining > 0 && !r.refused && r.deleted > 0) delay = 600000;
+    } catch (e) {
+      console.info("Storage GC failed", (e as NodeJS.ErrnoException)?.code ?? "database");
+    }
+    await new Promise((resolve) => setTimeout(resolve, delay));
+  }
+}
 Promise.all([
+  storageHousekeeping(),
   auxiliary(
     10000,
     "historical-arithmetic",

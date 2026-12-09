@@ -9,7 +9,11 @@ const COVER_REVISION = "c2";
 // Image work never runs inside the web process: a short-lived child renders all crops of one
 // story and exits, returning its memory. Misses are queued one at a time.
 let queue: Promise<unknown> = Promise.resolve();
+// When the disk is full (renderer exit 3) skip new renders for a while instead of spawning a
+// child for every image request; misses answer 503 + Retry-After until then.
+let storageBlockedUntil = 0;
 function render(args: string[]) {
+  if (Date.now() < storageBlockedUntil) return Promise.reject(new Error("storage full"));
   const job = () =>
     new Promise<void>((resolve, reject) => {
       const env: Record<string, string> = { MALLOC_ARENA_MAX: "2" };
@@ -20,7 +24,11 @@ function render(args: string[]) {
         { env: env as unknown as NodeJS.ProcessEnv, stdio: ["ignore", "ignore", "inherit"] },
       );
       child.on("error", reject);
-      child.on("exit", (code) => (code === 0 ? resolve() : reject(new Error("render-image exit " + code))));
+      child.on("exit", (code) => {
+        if (code === 0) return resolve();
+        if (code === 3) storageBlockedUntil = Date.now() + 5 * 60_000;
+        reject(new Error("render-image exit " + code));
+      });
     });
   const run = queue.then(job, job);
   queue = run.catch(() => undefined);
