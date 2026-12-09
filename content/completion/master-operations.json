@@ -1,7 +1,7 @@
 {
   "specification": "Master Completion, Growth Intelligence & Autonomous Operations, sections 1–26",
-  "verifiedAt": "2026-12-08T22:55Z",
-  "verifiedRelease": "8c67bfc",
+  "verifiedAt": "2026-12-09T02:05Z",
+  "verifiedRelease": "18eeb7d",
   "worksheetsAutomation": "Automation_e58f29f628588191a7618304ed85e1d5",
   "growthAutomation": "Automation_129a876ce01081918ed3114a92204970",
   "terms": "Coverage pairs without age-matched primary evidence are tracked separately. Public URLs, distinct worked prompts, explanation sections, computer capabilities and provider index membership are different measurements.",
@@ -394,14 +394,14 @@
     },
     "toolsAndGames": {
       "target": 300,
-      "verifiedProductionCount": 241,
-      "remaining": 59,
+      "verifiedProductionCount": 256,
+      "remaining": 44,
       "qualityVerification": "Resource-level acceptance receipts and live catalogue; further review tracked separately",
       "dependencies": "Verified educational resources",
       "status": "in_progress",
       "productionEvidence": "https://kitaalef.com/api/editorial/progress",
       "nextAction": "Verify current production and complete remaining educational scope",
-      "lastCheckedAt": "2026-12-08T22:55Z"
+      "lastCheckedAt": "2026-12-09T02:05Z"
     },
     "games": {
       "target": 30,
@@ -493,14 +493,14 @@
     },
     "detailedExplanations": {
       "target": 1000,
-      "verifiedProductionCount": 496,
-      "remaining": 504,
+      "verifiedProductionCount": 596,
+      "remaining": 404,
       "qualityVerification": "Thirteen worked explanations embedded in public lessons verified over three releases, including three original measurement problems with checked extensions.",
       "dependencies": "Verified educational resources",
       "status": "in_progress",
       "productionEvidence": "https://kitaalef.com/api/editorial/progress",
       "nextAction": "Verify current production and complete remaining educational scope",
-      "lastCheckedAt": "2026-12-08T22:55Z"
+      "lastCheckedAt": "2026-12-09T02:05Z"
     },
     "calendarAndInstitutionPages": {
       "target": 300,
@@ -1031,6 +1031,24 @@
       "merge": "8c67bfc",
       "scope": "100 worked lesson explanations batch 5 (preschool and early maths, geometry 4-6, geography, Hebrew, Arabic, science, physics)",
       "verified": "/learn/vertical-circle-minimum-speed, /learn/kite-diagonals-perpendicular, /learn/israel-watershed-line, /learn/change-from-fifty-count-up 200 with explanation rendered; detailedExplanations remaining 504"
+    },
+    {
+      "pr": "https://github.com/oraskdev/eshkol/pull/209",
+      "merge": "c8a72a2",
+      "scope": "Log institution-news retries and lost claims (fixed reason strings only)",
+      "verified": "Live: logs show 'Institution news retry <source> circuit-auth' — the news provider rejects the configured credential (401/403)"
+    },
+    {
+      "pr": "https://github.com/oraskdev/eshkol/pull/210",
+      "merge": "fe38827",
+      "scope": "15 formula tools batch 5 (science, analytic geometry, trigonometry, physics, finance)",
+      "verified": "/tools/projectile-range, /tools/snell-refraction-angle, /tools/punnett-dominant-share, /tools/triangle-area-vertices 200 and in sitemaps/tools.xml; toolsAndGames remaining 44"
+    },
+    {
+      "pr": "https://github.com/oraskdev/eshkol/pull/211",
+      "merge": "18eeb7d",
+      "scope": "100 worked lesson explanations batch 6 (English, history, civics, computer science, Bible, chemistry, biology, literature, middle-school maths)",
+      "verified": "/learn/hasmonean-revolt-temple-rededication, /learn/knesset-term-and-early-elections, /learn/titration-unknown-concentration, /learn/food-web-count-chains 200 with explanation rendered; detailedExplanations remaining 404"
     }
   ],
   "hostingPlan": {
@@ -1052,7 +1070,7 @@
   "blockers": {
     "xai": "Closed per owner 2026-12-08; not tracked.",
     "github_ci": "Resolved: GitHub Actions running and green on #194–#197.",
-    "news": "Owner chose option 1 (2026-12-08): Israeli sources added in #205 with strict rules unchanged. First ORT item was held at corroboration on 22:10Z; other ORT items pass the evidence check locally and are queued for the next runs. No news published for 113 h at 22:28Z.",
+    "news": "Sources flow (#205), but every institution-news attempt since 2026-12-08T23:48Z stops at circuit-auth: the news-writing provider rejects the credential configured in Render (401/403). News resumes automatically once the provider accepts it; owner action in the Render/provider dashboard.",
     "deploy_downtime": "Accepted by owner 2026-12-08: not an issue once building stops."
   }
 }
