@@ -18,6 +18,7 @@ import { announcePublication, submitIndexNow } from "./indexnow";
 import { dailySitemapResubmit } from "../../src/lib/gsc/sitemaps";
 import { seoCoverage } from "./seo-coverage";
 const db = new PrismaClient();
+let gscWarned = false;
 async function run() {
   do {
     const jobs = [
@@ -61,6 +62,11 @@ async function run() {
         // not-indexed URLs (weekly per URL) and today's coverage snapshot. Never throws.
         async () => {
           const result = await seoCoverage(db);
+          // Say once per process when Search Console is not configured, so a missing key is never silent.
+          if ((result.status === "unconfigured" || result.status === "invalid") && !gscWarned) {
+            gscWarned = true;
+            console.warn("SEO coverage skipped: Search Console", result.status);
+          }
           if (result.inspected || result.indexNow || result.status === "failed" || result.status === "quota")
             console.log("SEO coverage", result.status, result.inspected ?? 0, "inspected", result.indexNow ?? 0, "IndexNow", result.detail ?? "");
         },
