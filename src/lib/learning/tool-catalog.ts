@@ -6,6 +6,7 @@ import { moreTools } from "./more-tools";
 import { extraTools } from "./extra-tools";
 import { bonusTools } from "./bonus-tools";
 import { curriculumTools } from "./curriculum-tools";
+import { curriculumTools2 } from "./curriculum-tools-2";
 type Field = [label: string, example: string];
 export type Tool = {
   slug: string;
@@ -69,6 +70,7 @@ export const instruments = [
   ...extraTools,
   ...bonusTools,
   ...curriculumTools,
+  ...curriculumTools2,
   tool(
     "credits-mean",
     "ממוצע לפי נקודות זכות",
