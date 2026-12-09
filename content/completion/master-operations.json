@@ -1,7 +1,7 @@
 {
   "specification": "Master Completion, Growth Intelligence & Autonomous Operations, sections 1–26",
-  "verifiedAt": "2026-12-09T08:05Z",
-  "verifiedRelease": "09eeb0a",
+  "verifiedAt": "2026-12-09T11:05Z",
+  "verifiedRelease": "986d70c",
   "worksheetsAutomation": "Automation_e58f29f628588191a7618304ed85e1d5",
   "growthAutomation": "Automation_129a876ce01081918ed3114a92204970",
   "terms": "Coverage pairs without age-matched primary evidence are tracked separately. Public URLs, distinct worked prompts, explanation sections, computer capabilities and provider index membership are different measurements.",
@@ -394,14 +394,14 @@
     },
     "toolsAndGames": {
       "target": 300,
-      "verifiedProductionCount": 286,
-      "remaining": 14,
+      "verifiedProductionCount": 300,
+      "remaining": 0,
       "qualityVerification": "Resource-level acceptance receipts and live catalogue; further review tracked separately",
       "dependencies": "Verified educational resources",
-      "status": "in_progress",
+      "status": "complete",
       "productionEvidence": "https://kitaalef.com/api/editorial/progress",
       "nextAction": "Verify current production and complete remaining educational scope",
-      "lastCheckedAt": "2026-12-09T08:05Z"
+      "lastCheckedAt": "2026-12-09T11:05Z"
     },
     "games": {
       "target": 30,
@@ -493,14 +493,14 @@
     },
     "detailedExplanations": {
       "target": 1000,
-      "verifiedProductionCount": 796,
-      "remaining": 204,
+      "verifiedProductionCount": 896,
+      "remaining": 104,
       "qualityVerification": "Thirteen worked explanations embedded in public lessons verified over three releases, including three original measurement problems with checked extensions.",
       "dependencies": "Verified educational resources",
       "status": "in_progress",
       "productionEvidence": "https://kitaalef.com/api/editorial/progress",
       "nextAction": "Verify current production and complete remaining educational scope",
-      "lastCheckedAt": "2026-12-09T08:05Z"
+      "lastCheckedAt": "2026-12-09T11:05Z"
     },
     "calendarAndInstitutionPages": {
       "target": 300,
@@ -1079,6 +1079,18 @@
       "merge": "09eeb0a",
       "scope": "100 worked lesson explanations batch 8 (geography and maps, Arabic, Hebrew, geometry, preschool science and maths, physics; Arabic-language lessons in Arabic)",
       "verified": "/learn/ar-composite-area-house-facade, /learn/ar-mariana-trench-deeper-than-everest, /learn/hebrew-yod-for-hiriq-full-spelling, /learn/block-elevations, /learn/ar-tamyiz-after-numbers 200, explanation text rendered on /learn/block-elevations; detailedExplanations remaining 204"
+    },
+    {
+      "pr": "https://github.com/oraskdev/eshkol/pull/221",
+      "merge": "d05031f",
+      "scope": "Final 14 curriculum formula tools batch 8 (preschool counting, coins, clock-hands angle, geometric mean, depreciation, centripetal acceleration, friction, latent heat, light travel time, ideal-gas pressure, pH from OH-, latitude distance, population doubling time, annual temperature range); toolsAndGames target 300 reached",
+      "verified": "/tools/animal-legs-count, /tools/clock-hands-angle, /tools/population-doubling-time 200 on release 986d70c and in the tools sitemap; chromium check green; toolsAndGames 300/300"
+    },
+    {
+      "pr": "https://github.com/oraskdev/eshkol/pull/222",
+      "merge": "986d70c",
+      "scope": "100 worked lesson explanations batch 9: 30 Russian-language lessons in Russian (olim), 20 Arabic in Arabic, 50 Hebrew (earth science, astronomy, science, maths, geometry, Hebrew language)",
+      "verified": "/learn/ru-pythagoras-missing-leg (Russian explanation text rendered), /learn/ru-phys-mass-weight-moon, /learn/ar-sound-faster-in-iron-than-air, /learn/earth-rotation-fifteen-degrees, /learn/isosceles-trapezoid-height-then-area 200; detailedExplanations remaining 104"
     }
   ],
   "hostingPlan": {
