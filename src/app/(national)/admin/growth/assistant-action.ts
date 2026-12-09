@@ -2,6 +2,7 @@
 import { requireZone } from "@/lib/auth/session";
 import { prisma } from "@/lib/db";
 import { rateLimit } from "@/lib/rate-limit";
+import { gscConfigured } from "@/lib/gsc/config";
 import { writeJson } from "../../../../../scripts/editorial/model";
 export type Advice={action:string;evidence:string;url:string;benefit:string;limit:string;effort:string};
 export async function askGrowth(_previous:{mode:string;cards:Advice[]},form:FormData){
@@ -21,7 +22,7 @@ export async function askGrowth(_previous:{mode:string;cards:Advice[]},form:Form
   if(errors.length)cards.health={action:"בדיקת העמוד עם שגיאות התצוגה",evidence:(errors[0]._sum.count??0)+" אירועי כשל טעינת תמונה בתקופה.",url:errors[0].path,benefit:"להחזיר את התצוגה לפני בקשת הורדה",limit:"כשל רשת במכשיר עשוי לגרום לאותו אירוע.",effort:"בדיקת דפדפן וקובץ"};
   const prompts=stages.find(s=>s.stage==="prompt")?._sum.count??0,registered=stages.find(s=>s.stage==="registered")?._sum.count??0;
   cards.conversion={action:"השוואת פתיחות טופס והרשמות",evidence:prompts+" פתיחות ו־"+registered+" אירועי הרשמה מדווחים מאז "+day+" UTC.",url:"#growth-funnel",benefit:"לזהות באיזו פעולה כדאי לבדוק את טופס ההרשמה",limit:"אפשר לפתוח טופס יותר מפעם אחת. הספירות אינן מזהות סיבת נטישה.",effort:"בדיקת מסלול במובייל"};
-  cards.search={action:"בדיקת הזדמנויות לפי נתוני בעלות על הנכס",evidence:process.env.KITA_SEARCH_CONSOLE_SERVICE_ACCOUNT?"קיימת תצורת Google. בדוח אפשר לראות אם הספק החזיר נתונים.":"חסר חשבון שירות מורשה לקריאת הנכס.",url:"/admin/analytics/search",benefit:"לבחור ביטוי ועמוד לפי חשיפות ומיקום מדודים",limit:"לפני תשובת הספק אין ראיה לדירוג.",effort:"בדיקת דוח הספק"};
+  cards.search={action:"בדיקת הזדמנויות לפי נתוני בעלות על הנכס",evidence:gscConfigured()?"קיימת תצורת Google. בדוח אפשר לראות אם הספק החזיר נתונים.":"חסר חשבון שירות מורשה לקריאת הנכס.",url:"/admin/analytics/search",benefit:"לבחור ביטוי ועמוד לפי חשיפות ומיקום מדודים",limit:"לפני תשובת הספק אין ראיה לדירוג.",effort:"בדיקת דוח הספק"};
   cards.spend={action:"בדיקת קמפיינים לפני הקצאת תקציב",evidence:(campaigns._sum.count??0)+" כניסות סווגו כממומנות מאז "+day+" UTC.",url:"#acquisition",benefit:"להעריך אם נאספו מספיק נתוני מקור",limit:"עלות מדיה והכנסות אינן נמדדות כאן. אין בסיס להצעת סכום השקעה.",effort:"סקירת מקורות"};
   const intent=/תקציב|קמפיין|הוצאה|marketing/i.test(question)?"spend":/גוגל|ביטוי|חיפוש|google/i.test(question)?"search":/הרשמ|המרה|convert/i.test(question)?"conversion":/טכני|שגיא|תקלה/i.test(question)&&cards.health?"health":"content";
   let order=[intent,...Object.keys(cards).filter(k=>k!==intent)],mode="תעדוף לפי נתוני האתר";

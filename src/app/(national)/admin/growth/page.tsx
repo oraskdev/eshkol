@@ -11,6 +11,7 @@ import { allWorksheets } from "@/lib/learning/worksheet-catalog";
 import { worksheetEntries, worksheetSourcesForBand, matchWorksheet, worksheetOptions } from "@/lib/learning/worksheet-filters";
 import { grades } from "@/lib/learning/search";
 import { LiveRefresh } from "@/app/admin/visitors/LiveRefresh";
+import { gscConfigured as isGscConfigured } from "@/lib/gsc/config";
 import "./growth.css";
 
 export const dynamic = "force-dynamic";
@@ -101,7 +102,7 @@ export default async function GrowthPage({searchParams}:{searchParams:Promise<Gr
   const peak=Math.max(1,...traffic.byDay.map(d=>d.views));
   const guides=published.find(r=>r.channel==="magazine")?._count._all??0;
   const newsTotal=published.find(r=>r.channel==="news")?._count._all??0;
-  const gscConfigured=Boolean(process.env.KITA_SEARCH_CONSOLE_SERVICE_ACCOUNT);
+  const gscConfigured=isGscConfigured();
   const recommendations: {title:string; why:string; href:string}[]=[];
   const popular=topSheets.find(r=>sheetBySlug.has(r.slug));
   if(popular){

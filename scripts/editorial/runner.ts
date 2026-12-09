@@ -15,6 +15,7 @@ import { weeklyDigest } from "./digest";
 import { recheckPublished } from "./recheck";
 import { scan } from "./radar";
 import { announcePublication, submitIndexNow } from "./indexnow";
+import { dailySitemapResubmit } from "../../src/lib/gsc/sitemaps";
 const db = new PrismaClient();
 async function run() {
   do {
@@ -44,6 +45,15 @@ async function run() {
       ["links", () => auditPublicLinks(db)],
       ["release-crawl", () => verifyEditionRelease(db)],
       ["indexnow", () => submitIndexNow(db)],
+      [
+        "search-console-sitemaps",
+        // Once a day at most (guarded inside); never throws, so it cannot fail the cycle.
+        async () => {
+          const result = await dailySitemapResubmit();
+          if (result.status === "submitted" || result.status === "failed")
+            console.log("Search Console sitemap resubmit", result.status, result.detail ?? "");
+        },
+      ],
     ] as const;
     let failed = false;
     for (const [name, job] of jobs) {
