@@ -117,3 +117,33 @@ export async function announceUrl(
 /** Public path of a Publication row: /news/<slug> or /magazine/<slug>. */
 export const announcePublication = (channel: string, slug: string, fetcher?: typeof fetch) =>
   announceUrl("/" + channel + "/" + encodeURIComponent(slug), fetcher);
+
+/**
+ * Sends a batch of this site's own URLs to IndexNow (used by the SEO autopilot for pages Google
+ * has not indexed yet). Same key, host and production-release checks as the other senders.
+ * Never throws: returns "skipped" when IndexNow is off or not configured here (dev, tests).
+ */
+export async function submitIndexNowUrls(
+  urls: string[],
+  fetcher: typeof fetch = fetch,
+  commit = process.env.RENDER_GIT_COMMIT,
+  keyDir?: string,
+): Promise<{ status: "skipped" | "sent" | "failed"; detail: string }> {
+  try {
+    if (process.env.KITA_INDEXNOW === "off" || !commit || !/^[a-f0-9]{40}$/.test(commit)) return { status: "skipped", detail: "IndexNow off outside production" };
+    const key = indexNowKey(keyDir);
+    if (!key) return { status: "skipped", detail: "no IndexNow key file" };
+    const own = [...new Set(urls)].filter((u) => URL.canParse(u) && new URL(u).origin === SITE && !new URL(u).search && !new URL(u).hash).slice(0, LIMIT);
+    if (!own.length) return { status: "skipped", detail: "no URLs" };
+    const res = await fetcher(ENDPOINT, {
+      method: "POST",
+      headers: { "Content-Type": "application/json; charset=utf-8", "User-Agent": "KitaAlef-IndexNow/1.0" },
+      body: JSON.stringify({ host: new URL(SITE).host, key, keyLocation: SITE + "/" + key + ".txt", urlList: own }),
+      signal: AbortSignal.timeout(30000),
+    });
+    if (res.status !== 200 && res.status !== 202) return { status: "failed", detail: "HTTP " + res.status };
+    return { status: "sent", detail: own.length + " URLs, HTTP " + res.status };
+  } catch (e) {
+    return { status: "failed", detail: e instanceof Error ? e.message.slice(0, 120) : "error" };
+  }
+}

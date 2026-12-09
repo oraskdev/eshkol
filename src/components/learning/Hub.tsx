@@ -6,6 +6,7 @@ import { centers, type Center } from "@/lib/learning/catalog";
 import { publicMetadata } from "@/lib/public-site";
 import { Catalog } from "./Catalog";
 import { getT } from "@/lib/i18n/server";
+import { DiscoveryLinks } from "@/components/seo/DiscoveryLinks";
 /** Pass the page's translator to localize the title and description; Hebrew without one. */
 export function hubMeta(center: Center, t: (he: string) => string = (he) => he) {
   const [title, desc] = centers[center];
@@ -130,6 +131,7 @@ export async function Hub({
             subject={val(filters.subject)}
           />
         )}
+        {t.locale === "he" && <DiscoveryLinks />}
       </section>
     </SiteFrame>
   );
