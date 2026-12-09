@@ -44,6 +44,9 @@ function startRadar() {
     "KITA_XAI_NEWS_MONTHLY_RESERVE_USD",
     "RESEND_API_KEY",
     "EMAIL_FROM",
+    // Search Console (sitemap resubmit + SEO autopilot coverage jobs run in this process).
+    "GSC_SERVICE_ACCOUNT_JSON",
+    "GSC_SITE_URL",
     "NODE_EXTRA_CA_CERTS",
     "NODE_USE_SYSTEM_CA",
     "NODE_USE_ENV_PROXY",
