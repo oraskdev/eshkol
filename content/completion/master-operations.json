@@ -1,7 +1,7 @@
 {
   "specification": "Master Completion, Growth Intelligence & Autonomous Operations, sections 1–26",
-  "verifiedAt": "2026-12-09T20:35Z",
-  "verifiedRelease": "f48e84f",
+  "verifiedAt": "2026-12-09T23:20Z",
+  "verifiedRelease": "e0d067b",
   "worksheetsAutomation": "Automation_e58f29f628588191a7618304ed85e1d5",
   "growthAutomation": "Automation_129a876ce01081918ed3114a92204970",
   "terms": "Coverage pairs without age-matched primary evidence are tracked separately. Public URLs, distinct worked prompts, explanation sections, computer capabilities and provider index membership are different measurements.",
@@ -504,14 +504,14 @@
     },
     "calendarAndInstitutionPages": {
       "target": 300,
-      "verifiedProductionCount": 146,
-      "remaining": 154,
+      "verifiedProductionCount": 171,
+      "remaining": 129,
       "qualityVerification": "Count only verified public canonical pages. Directory records are tracked separately.",
       "dependencies": "Verified educational resources",
       "status": "in_progress",
       "productionEvidence": "https://kitaalef.com/api/editorial/progress",
       "nextAction": "Verify current production and complete remaining educational scope",
-      "lastCheckedAt": "2026-12-09T20:35Z"
+      "lastCheckedAt": "2026-12-09T23:20Z"
     }
   },
   "deployment": "dep-dc9ukvss728c738c5kqg",
@@ -1133,6 +1133,12 @@
       "merge": "f48e84f",
       "scope": "25 official calendars: Technion (holidays, ceremonies, spring admissions), Hebrew University (holidays, admissions 2027, 5788), Haifa (5788, design admissions, spring entry), TAU (dentistry, language exams), Bar-Ilan (pre-academic, certificate studies), Open University staff holidays, Rothberg (4), Azrieli/JCE, Shalem, Ramat Gan college, HIT, Touro, Ministry technological colleges",
       "verified": "/calendars/technion-holidays-5787, /calendars/haifa-5788, /calendars/azrieli-jce-academic-5787, /calendars/rothberg-graduate-5788 200 and in sitemaps/calendar.xml; calendarAndInstitutionPages remaining 154 on release f48e84f"
+    },
+    {
+      "pr": "https://github.com/oraskdev/eshkol/pull/234",
+      "merge": "e0d067b",
+      "scope": "25 official calendars (Afeka, Peres x2, TAU faith holidays and girls' science programme, Open University autumn enrollment and final exams, Technion pre-academic/placement/Yael/Ofek/medicine admissions, HUJI Alpha and IDEA, Haifa entrance exams and 5 registration calendars, Ministry bagrut simulations and oral language exams, Weizmann x3); openu-summer-enrollment-2027 late-registration end corrected to 2027-07-02 (footnote marker misread)",
+      "verified": "/calendars/afeka-5787, /calendars/weizmann-md-phd-admissions-2027, /calendars/haifa-entrance-exams-5787, /calendars/openu-summer-enrollment-2027 200 and in sitemaps/calendar.xml; '2 ביולי 2027' rendered; calendarAndInstitutionPages remaining 129 on release e0d067b"
     }
   ],
   "hostingPlan": {
