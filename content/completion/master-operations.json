@@ -1,7 +1,7 @@
 {
   "specification": "Master Completion, Growth Intelligence & Autonomous Operations, sections 1–26",
-  "verifiedAt": "2026-12-09T16:50Z",
-  "verifiedRelease": "4a991c8",
+  "verifiedAt": "2026-12-09T20:35Z",
+  "verifiedRelease": "f48e84f",
   "worksheetsAutomation": "Automation_e58f29f628588191a7618304ed85e1d5",
   "growthAutomation": "Automation_129a876ce01081918ed3114a92204970",
   "terms": "Coverage pairs without age-matched primary evidence are tracked separately. Public URLs, distinct worked prompts, explanation sections, computer capabilities and provider index membership are different measurements.",
@@ -504,14 +504,14 @@
     },
     "calendarAndInstitutionPages": {
       "target": 300,
-      "verifiedProductionCount": 121,
-      "remaining": 179,
+      "verifiedProductionCount": 146,
+      "remaining": 154,
       "qualityVerification": "Count only verified public canonical pages. Directory records are tracked separately.",
       "dependencies": "Verified educational resources",
       "status": "in_progress",
       "productionEvidence": "https://kitaalef.com/api/editorial/progress",
       "nextAction": "Verify current production and complete remaining educational scope",
-      "lastCheckedAt": "2026-12-09T16:50Z"
+      "lastCheckedAt": "2026-12-09T20:35Z"
     }
   },
   "deployment": "dep-dc9ukvss728c738c5kqg",
@@ -1127,6 +1127,12 @@
       "merge": "4a991c8",
       "scope": "21 official 5787 calendars: bagrut winter/summer 2027 and accommodation deadlines, Jewish daycare holidays (Ministry of Education), Colman, Ono (9 programmes), Tel Aviv University (4 programmes); per-page verification date",
       "verified": "/calendars/bagrut-winter-2027, /calendars/colman-academic-year-5787, /calendars/tau-conflict-resolution-5787, /calendars/ono-nursing-5787 200 and in sitemaps/calendar.xml; calendarAndInstitutionPages remaining 179 on release 4a991c8"
+    },
+    {
+      "pr": "https://github.com/oraskdev/eshkol/pull/232",
+      "merge": "f48e84f",
+      "scope": "25 official calendars: Technion (holidays, ceremonies, spring admissions), Hebrew University (holidays, admissions 2027, 5788), Haifa (5788, design admissions, spring entry), TAU (dentistry, language exams), Bar-Ilan (pre-academic, certificate studies), Open University staff holidays, Rothberg (4), Azrieli/JCE, Shalem, Ramat Gan college, HIT, Touro, Ministry technological colleges",
+      "verified": "/calendars/technion-holidays-5787, /calendars/haifa-5788, /calendars/azrieli-jce-academic-5787, /calendars/rothberg-graduate-5788 200 and in sitemaps/calendar.xml; calendarAndInstitutionPages remaining 154 on release f48e84f"
     }
   ],
   "hostingPlan": {
