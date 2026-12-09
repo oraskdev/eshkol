@@ -15,7 +15,7 @@ import {
   startOfDay,
   type KnownRow,
 } from "../../src/lib/seo/autopilot";
-import { sitemapUrls, submitIndexNowUrls } from "./indexnow";
+import { sitemapUrls, submitIndexNowUrls, Transient } from "./indexnow";
 
 // Daily "seo-coverage" job of the editorial runner. Every 5-minute cycle it inspects a small
 // chunk of sitemap URLs with the Search Console URL Inspection API until the day's budget
@@ -42,7 +42,7 @@ export type SeoCoverageOptions = {
 };
 
 export type SeoCoverageResult = {
-  status: "unconfigured" | "invalid" | "throttled" | "busy" | "done" | "quota" | "failed";
+  status: "unconfigured" | "invalid" | "throttled" | "busy" | "deferred" | "done" | "quota" | "failed";
   inspected?: number;
   indexNow?: number;
   detail?: string;
@@ -102,6 +102,12 @@ async function cycle(
   try {
     sitemap = await (options.sitemap ?? (() => sitemapUrls(fetcher as typeof fetch)))();
   } catch (error) {
+    // A 5xx while Render switches instances after a deploy is not a failure: skip quietly and
+    // let the next radar cycle (5 minutes) try again instead of waiting out the 10-minute gap.
+    if (error instanceof Transient) {
+      lastRun = 0;
+      return { status: "deferred", detail: "site switching instances" };
+    }
     await log(db, "sitemap-read", "קריאת מפת האתר נכשלה: " + short(error), false);
     return { status: "failed", detail: "sitemap unavailable" };
   }
