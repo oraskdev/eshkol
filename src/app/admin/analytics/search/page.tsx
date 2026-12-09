@@ -10,6 +10,7 @@ import { formatHeDateTime } from "@/lib/dates";
 import { Metric, Panel } from "@/components/staff/StaffShell";
 import { ActionForm } from "@/components/ui/ActionForm";
 import { refreshGscAction, resubmitSitemapsAction } from "./actions";
+import { CoverageSection } from "./Coverage";
 
 export const dynamic = "force-dynamic";
 export const metadata = { title: "ביצועים בחיפוש", robots: { index: false, follow: false } };
@@ -93,7 +94,7 @@ function Trend({ daily }: { daily: (Totals & { date: string })[] }) {
 
 const RefreshButton = () => <ActionForm action={refreshGscAction} submit="רענון נתונים מ־Google" submitClass="btn3d btn-ghost btn-sm self-start" className="flex flex-col gap-2">{null}</ActionForm>;
 
-export default async function Page({ searchParams }: { searchParams: Promise<{ inspect?: string }> }) {
+export default async function Page({ searchParams }: { searchParams: Promise<{ inspect?: string; coverage?: string }> }) {
   const auth = await requireZone("admin");
   if (!auth.isSuperAdmin) return <p>הדוח זמין למנהל הראשי בלבד.</p>;
   const published = await prisma.publication.findMany({
@@ -101,8 +102,9 @@ export default async function Page({ searchParams }: { searchParams: Promise<{ i
     select: { slug: true, channel: true },
   });
   const paths = new Set([...allPublicPaths(), ...published.map((v) => "/" + v.channel + "/" + v.slug)]);
-  const { inspect } = await searchParams;
+  const { inspect, coverage } = await searchParams;
   const data = await getGscData();
+  const coverageSection = <CoverageSection configured={data.status !== "unconfigured" && data.status !== "invalid"} filter={coverage} />;
   const header = (
     <>
       <h1 className="text-3xl font-bold text-grape-800">🔎 Google Search Console</h1>
@@ -121,6 +123,7 @@ export default async function Page({ searchParams }: { searchParams: Promise<{ i
           </p>
           <p className="mt-2 text-sm text-ink/60">האתר ממשיך לפעול כרגיל; הדוח יופיע אוטומטית אחרי ההגדרה.</p>
         </Panel>
+        {coverageSection}
       </div>
     );
   if (data.status === "error")
@@ -132,6 +135,7 @@ export default async function Page({ searchParams }: { searchParams: Promise<{ i
           <p className="mt-2 text-sm text-ink/60">ניסיון אחרון: {when(data.fetchedAt)}. ננסה שוב אוטומטית בעוד כמה דקות. בדקו שלחשבון השירות יש הרשאה לנכס.</p>
           <div className="mt-3"><RefreshButton /></div>
         </Panel>
+        {coverageSection}
       </div>
     );
 
@@ -148,6 +152,8 @@ export default async function Page({ searchParams }: { searchParams: Promise<{ i
         נכס <bdi dir="ltr">{data.siteUrl}</bdi> · 28 ימים: {data.windows.current.start} עד {data.windows.current.end} לעומת {data.windows.previous.start} עד {data.windows.previous.end} (הנתונים של Google מתעכבים ב־2–3 ימים) · עודכן לאחרונה {when(data.fetchedAt)}
       </p>
       <Kpis current={view.current} previous={view.previous} />
+
+      {coverageSection}
 
       <Panel title="מגמה יומית">
         <Trend daily={view.daily} />

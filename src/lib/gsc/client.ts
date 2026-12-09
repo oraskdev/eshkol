@@ -156,15 +156,45 @@ export async function submitSitemap(auth: GscAuth, feedpath: string, fetcher: Fe
   await call(auth, API + encodeURIComponent(auth.siteUrl) + "/sitemaps/" + encodeURIComponent(feedpath), { method: "PUT" }, fetcher);
 }
 
-export type Inspection = { verdict: string; coverage: string; lastCrawl?: string };
+export type Inspection = {
+  verdict: string;
+  coverage: string;
+  lastCrawl?: string;
+  googleCanonical?: string;
+  userCanonical?: string;
+  pageFetchState?: string;
+  robotsTxtState?: string;
+};
 
-export async function inspectUrl(auth: GscAuth, inspectionUrl: string, fetcher: Fetcher = fetch): Promise<Inspection> {
-  const body = await call<{ inspectionResult?: { indexStatusResult?: { verdict?: string; coverageState?: string; lastCrawlTime?: string } } }>(
+type IndexStatusResult = {
+  verdict?: string;
+  coverageState?: string;
+  lastCrawlTime?: string;
+  googleCanonical?: string;
+  userCanonical?: string;
+  pageFetchState?: string;
+  robotsTxtState?: string;
+};
+
+/**
+ * URL Inspection API (read-only; 2,000/day and 600/min per property). The autopilot passes
+ * languageCode "en-US" so coverageState strings are stable for classification.
+ */
+export async function inspectUrl(auth: GscAuth, inspectionUrl: string, fetcher: Fetcher = fetch, languageCode = "he-IL"): Promise<Inspection> {
+  const body = await call<{ inspectionResult?: { indexStatusResult?: IndexStatusResult } }>(
     auth,
     INSPECT,
-    { method: "POST", body: JSON.stringify({ inspectionUrl, siteUrl: auth.siteUrl, languageCode: "he-IL" }) },
+    { method: "POST", body: JSON.stringify({ inspectionUrl, siteUrl: auth.siteUrl, languageCode }) },
     fetcher,
   );
   const r = body?.inspectionResult?.indexStatusResult;
-  return { verdict: r?.verdict ?? "UNAVAILABLE", coverage: r?.coverageState ?? "", lastCrawl: r?.lastCrawlTime };
+  return {
+    verdict: r?.verdict ?? "UNAVAILABLE",
+    coverage: r?.coverageState ?? "",
+    lastCrawl: r?.lastCrawlTime,
+    googleCanonical: r?.googleCanonical,
+    userCanonical: r?.userCanonical,
+    pageFetchState: r?.pageFetchState,
+    robotsTxtState: r?.robotsTxtState,
+  };
 }

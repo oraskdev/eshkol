@@ -1069,3 +1069,62 @@ model EditorialImage {
   height    Int
   createdAt DateTime @default(now())
 }
+
+// SEO autopilot (Search Console URL Inspection). Only public site URLs and Google's index
+// status are stored here: no personal data, no tokens.
+
+/// Latest URL Inspection result per public sitemap URL.
+model SeoUrlStatus {
+  url             String    @id
+  path            String
+  /// learn | tools | worksheets | news | magazine | games | other (derived from the path)
+  section         String
+  /// Google's coverageState text, e.g. "Discovered - currently not indexed".
+  coverageState   String?   @map("coverage_state")
+  /// PASS | NEUTRAL | FAIL | PARTIAL | VERDICT_UNSPECIFIED
+  verdict         String?
+  lastCrawlAt     DateTime? @map("last_crawl_at")
+  googleCanonical String?   @map("google_canonical")
+  userCanonical   String?   @map("user_canonical")
+  pageFetchState  String?   @map("page_fetch_state")
+  robotsState     String?   @map("robots_state")
+  inspectedAt     DateTime? @map("inspected_at")
+  firstIndexedAt  DateTime? @map("first_indexed_at")
+  lastIndexnowAt  DateTime? @map("last_indexnow_at")
+  /// False once the URL is no longer listed in the live sitemap (kept for history, never linked).
+  inSitemap       Boolean   @default(true) @map("in_sitemap")
+
+  @@index([section, verdict])
+  @@index([inspectedAt])
+  @@map("seo_url_status")
+}
+
+/// One row per UTC day: coverage counts by state and by section.
+model SeoCoverageSnapshot {
+  /// YYYY-MM-DD (UTC)
+  date      String   @id
+  totalUrls Int      @map("total_urls")
+  inspected Int
+  indexed   Int
+  /// { [state]: count } with the state keys of src/lib/seo/autopilot.ts
+  byState   Json     @map("by_state")
+  /// { [section]: { total, inspected, indexed } }
+  bySection Json     @map("by_section")
+  updatedAt DateTime @updatedAt @map("updated_at")
+
+  @@map("seo_coverage_snapshot")
+}
+
+/// Every automatic SEO action (inspection runs, IndexNow batches, quota stops, canonical conflicts).
+model SeoAutopilotLog {
+  id     String   @id @default(cuid())
+  at     DateTime @default(now())
+  action String
+  url    String?
+  detail String
+  ok     Boolean
+
+  @@index([at])
+  @@index([action, at])
+  @@map("seo_autopilot_log")
+}

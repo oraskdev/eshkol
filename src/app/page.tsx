@@ -12,6 +12,7 @@ import { allWorksheets } from "@/lib/learning/worksheet-catalog";
 import { coloringPages } from "@/lib/learning/coloring";
 import { GAMES } from "@/lib/games/registry";
 import { getT } from "@/lib/i18n/server";
+import { DiscoveryLinks } from "@/components/seo/DiscoveryLinks";
 import { gradeLabel } from "@/lib/i18n/grades";
 import { localizedMetadata } from "@/lib/i18n/metadata";
 import { arrowOf, NUMBER_LOCALE } from "@/lib/i18n/config";
@@ -317,6 +318,7 @@ export default async function Home({
             )}
           </section>
         )}
+        {hebrewContent && <DiscoveryLinks />}
       </div>
     </SiteFrame>
   );

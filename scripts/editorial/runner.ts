@@ -16,6 +16,7 @@ import { recheckPublished } from "./recheck";
 import { scan } from "./radar";
 import { announcePublication, submitIndexNow } from "./indexnow";
 import { dailySitemapResubmit } from "../../src/lib/gsc/sitemaps";
+import { seoCoverage } from "./seo-coverage";
 const db = new PrismaClient();
 async function run() {
   do {
@@ -52,6 +53,16 @@ async function run() {
           const result = await dailySitemapResubmit();
           if (result.status === "submitted" || result.status === "failed")
             console.log("Search Console sitemap resubmit", result.status, result.detail ?? "");
+        },
+      ],
+      [
+        "seo-coverage",
+        // SEO autopilot: URL Inspection (at most 1,200/day, in chunks of 150), IndexNow for
+        // not-indexed URLs (weekly per URL) and today's coverage snapshot. Never throws.
+        async () => {
+          const result = await seoCoverage(db);
+          if (result.inspected || result.indexNow || result.status === "failed" || result.status === "quota")
+            console.log("SEO coverage", result.status, result.inspected ?? 0, "inspected", result.indexNow ?? 0, "IndexNow", result.detail ?? "");
         },
       ],
     ] as const;
