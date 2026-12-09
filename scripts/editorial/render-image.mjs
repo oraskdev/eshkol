@@ -5,7 +5,7 @@
 //   crops  <master-key> <slug> <version>   -> every served crop of an existing master
 //   cover  <slug> <category>               -> every served crop of the per-story fallback cover
 import { createHash } from "node:crypto";
-import { mkdir, readFile, writeFile } from "node:fs/promises";
+import { mkdir, readFile, rename, rm, writeFile } from "node:fs/promises";
 import path from "node:path";
 import sharp from "sharp";
 
@@ -34,10 +34,31 @@ function resolveKey(key) {
   if (!full.startsWith(root + path.sep)) throw new Error("bad key");
   return full;
 }
+// Exit code for a failed write to STORAGE_DIR (ENOSPC, EDQUOT, EROFS, EIO, ...). The caller backs
+// off instead of retrying: a full disk does not clear by itself.
+export const STORAGE_EXIT = 3;
+class StorageWriteError extends Error {
+  constructor(cause) {
+    super((cause && cause.code) || "write failed");
+    this.code = cause && cause.code;
+  }
+}
+// Keys written by this run, removed again if the run fails so no orphan or half-written file stays.
+const written = [];
+// Atomic: write a temp file next to the target and rename it, so a reader or the storage GC never
+// sees a truncated .webp. A temp file left by a crash is named *.tmp-<pid> and is collected later.
 async function put(key, data) {
   const full = resolveKey(key);
-  await mkdir(path.dirname(full), { recursive: true });
-  await writeFile(full, data);
+  const tmp = full + ".tmp-" + process.pid;
+  try {
+    await mkdir(path.dirname(full), { recursive: true });
+    await writeFile(tmp, data);
+    await rename(tmp, full);
+  } catch (e) {
+    await rm(tmp, { force: true }).catch(() => {});
+    throw new StorageWriteError(e);
+  }
+  written.push(full);
 }
 // The KitaAlef lockup on a soft white pill in the bottom-left corner of every served crop.
 async function watermark(image, w, h) {
@@ -95,6 +116,15 @@ try {
     process.exitCode = 2;
   }
 } catch (e) {
-  console.error("render-image failed", e instanceof Error ? e.message : "");
-  process.exitCode = 1;
+  // A failed master render leaves nothing behind; crops/covers are regenerable caches, but a
+  // partial set is removed too so the next request renders a complete one.
+  for (const full of written) await rm(full, { force: true }).catch(() => {});
+  if (e instanceof StorageWriteError) {
+    console.error("render-image storage write failed", e.code || "");
+    process.stdout.write(JSON.stringify({ storageError: e.code || "write_failed" }));
+    process.exitCode = STORAGE_EXIT;
+  } else {
+    console.error("render-image failed", e instanceof Error ? e.message : "");
+    process.exitCode = 1;
+  }
 }

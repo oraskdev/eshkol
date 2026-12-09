@@ -1,10 +1,11 @@
-import { mkdtempSync, rmSync } from "node:fs";
+import { mkdtempSync, readdirSync, rmSync, writeFileSync } from "node:fs";
 import { tmpdir } from "node:os";
 import path from "node:path";
-import { afterAll, afterEach, beforeAll, beforeEach, expect, it, vi } from "vitest";
+import { afterAll, afterEach, beforeAll, beforeEach, describe, expect, it, vi } from "vitest";
 import { PrismaClient } from "@prisma/client";
 import sharp from "sharp";
-import { illustrationPrompt, imageCycle, IMAGE_STAGE } from "../scripts/editorial/images";
+import { illustrationPrompt, imageCycle, IMAGE_STAGE, nextUnillustrated, STORAGE_CIRCUIT, STORAGE_PAUSE_MS } from "../scripts/editorial/images";
+import { ProviderPause } from "../scripts/editorial/model";
 
 const db = new PrismaClient();
 const dir = mkdtempSync(path.join(tmpdir(), "kita-img-"));
@@ -169,4 +170,68 @@ it("keeps the child renderer's crop sizes in step with the served ratios", async
   expect(Object.fromEntries(Object.entries(RATIOS).map(([k, v]) => [k, [...(v as number[])]]))).toEqual(
     Object.fromEntries(Object.entries(IMAGE_RATIOS).map(([k, v]) => [k, [...v]])),
   );
+});
+
+describe("a full or broken STORAGE_DIR", () => {
+  let broken: string;
+  beforeEach(() => {
+    broken = mkdtempSync(path.join(tmpdir(), "kita-img-full-"));
+    vi.stubEnv("STORAGE_DIR", broken);
+  });
+  afterEach(() => rmSync(broken, { recursive: true, force: true }));
+
+  it("pauses image rendering for 6 hours on a storage write error, persists it, and buys nothing more", async () => {
+    // A file where the masters folder should be: every write fails (ENOTDIR here; ENOSPC in
+    // production) and the renderer exits 3 with the errno code.
+    writeFileSync(path.join(broken, "editorial-images"), "");
+    const fetcher = vi.fn(async () => reply());
+    const err = await imageCycle(db, fetcher as unknown as typeof fetch).catch((e) => e);
+    expect(err).toBeInstanceOf(ProviderPause);
+    expect(err.message).toMatch(/^storage-full enotdir: STORAGE_DIR cannot take new images; image rendering paused 6h until /);
+    expect(err.delayMs).toBe(STORAGE_PAUSE_MS);
+    const circuit = await db.providerCircuit.findUniqueOrThrow({ where: { provider: STORAGE_CIRCUIT } });
+    expect([circuit.state, circuit.category, circuit.code]).toEqual(["open", "storage-full", "enotdir"]);
+    expect(+circuit.retryAt! - Date.now()).toBeGreaterThan(STORAGE_PAUSE_MS - 60000);
+    // The paid image is recorded as lost, and nothing is left on disk.
+    const charge = await db.editorialCharge.findFirstOrThrow({ where: { task: "image-" + slugs[0] } });
+    expect([charge.result, charge.billedMicros]).toEqual(["STORAGE_FAILED", 50_000]);
+    expect(await db.editorialImage.count({ where: { slug: { in: slugs } } })).toBe(0);
+    // While paused: no new request, no new hash, one short reason.
+    await expect(imageCycle(db, fetcher as unknown as typeof fetch)).rejects.toThrow("circuit-storage-full");
+    expect(fetcher).toHaveBeenCalledTimes(1);
+    // The xAI breaker is untouched by a disk problem.
+    expect(await db.providerCircuit.findUnique({ where: { provider: "xai" } })).toMatchObject({ state: "closed" });
+  });
+
+  it("removes the master again when its crops cannot be written, so no orphan stays behind", async () => {
+    writeFileSync(path.join(broken, "editorial-crops"), "");
+    await expect(imageCycle(db, vi.fn(async () => reply()) as unknown as typeof fetch)).rejects.toThrow(/storage-full/);
+    expect(readdirSync(path.join(broken, "editorial-images", "news"))).toEqual([]);
+  });
+
+  it("checks free space before buying an illustration", async () => {
+    vi.stubEnv("KITA_STORAGE_MIN_FREE_MB", String(1024 * 1024 * 1024)); // 1 PB
+    const fetcher = vi.fn();
+    await expect(imageCycle(db, fetcher as unknown as typeof fetch)).rejects.toThrow(/^storage-full low_space/);
+    expect(fetcher).not.toHaveBeenCalled();
+    expect(await db.editorialCharge.count({ where: { stage: IMAGE_STAGE } })).toBe(0);
+    expect((await db.providerCircuit.findUniqueOrThrow({ where: { provider: STORAGE_CIRCUIT } })).state).toBe("open");
+  });
+
+  it("resumes after the pause once the disk has room, and closes the storage breaker", async () => {
+    await db.providerCircuit.create({
+      data: { provider: STORAGE_CIRCUIT, state: "open", category: "storage-full", code: "enospc", retryAt: new Date(Date.now() - 1000), failures: 1 },
+    });
+    expect(await imageCycle(db, vi.fn(async () => reply()) as unknown as typeof fetch)).toBe(true);
+    expect((await db.providerCircuit.findUniqueOrThrow({ where: { provider: STORAGE_CIRCUIT } })).state).toBe("closed");
+  });
+});
+
+it("stops buying images for a story after 3 lost attempts in 7 days", async () => {
+  for (const result of ["METERED", "STORAGE_FAILED", "RENDER_FAILED"])
+    await db.editorialCharge.create({
+      data: { task: "image-" + slugs[0], stage: IMAGE_STAGE, model: "m", month: "2026-12", reservedMicros: 60000, billedMicros: 50000, result },
+    });
+  const next = await nextUnillustrated(db);
+  expect(next?.slug).toBe(slugs[1]);
 });

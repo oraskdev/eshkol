@@ -1,0 +1,193 @@
+import type { PrismaClient } from "@prisma/client";
+import { lstat, readdir, rmdir, unlink } from "node:fs/promises";
+import path from "node:path";
+import { storageRoot } from "../../src/lib/storage-usage";
+
+/**
+ * Storage garbage collector for the persistent disk (STORAGE_DIR).
+ *
+ * It only ever looks inside two prefixes, both holding derived editorial images:
+ *   editorial-images/<news|magazine>/<slug>-<12hex>.webp   paid xAI masters
+ *   editorial-crops/<slug>/<ratio>-<tag>.webp             served crops (a regenerable cache)
+ * and deletes only:
+ *   - masters whose key is not the path the database references for that story
+ *   - crops that are not the current set of their story (old master version, old watermark
+ *     revision, old cover revision, a cover once the story is illustrated, a cover of a story
+ *     that is no longer published)
+ *   - stale temp/partial files (*.tmp-*, *.partial*) left by an interrupted write
+ * Everything else under the root (.pre-v2-* checkpoint, photos, avatars, branding/intro/hero
+ * uploads, lost+found, ...) is never listed, let alone deleted. Names it does not recognise
+ * inside the two prefixes are kept and counted. Symlinks are never followed or removed.
+ * Files younger than the grace period are kept, so an in-flight render is never raced.
+ * Idempotent: a second run on the same state plans nothing.
+ */
+
+// Must match render-image.mjs / src/lib/editorial/images.ts / the media route.
+export const GC_WATERMARK_REVISION = "w1";
+export const GC_COVER_REVISION = "c2";
+const RATIOS = new Set(["wide", "standard", "square", "card"]);
+const CHANNELS = new Set(["news", "magazine"]);
+const SLUG = /^[a-z0-9-]{1,120}$/;
+const MASTER = /^([a-z0-9-]{1,120})-([a-f0-9]{12})\.webp$/;
+// <ratio>-<12hex>.webp (pre-watermark), <ratio>-<12hex>-w<n>.webp, <ratio>-c<n>.webp
+const CROP = /^(wide|standard|square|card)-((?:[a-f0-9]{12}(?:-w\d+)?)|c\d+)\.webp$/;
+const TEMP = /\.(tmp-\d+|partial[a-z0-9-]*)$/;
+export const GC_PREFIXES = ["editorial-images", "editorial-crops"] as const;
+
+export type GcRefs = {
+  /** EditorialImage rows: slug -> referenced master key and version. */
+  images: Map<string, { path: string; version: string }>;
+  /** Slugs of published stories (their covers are kept until they are illustrated). */
+  published: Set<string>;
+};
+export type GcCandidate = { key: string; bytes: number; kind: "master" | "crop" | "temp" };
+export type GcPlan = { candidates: GcCandidate[]; scanned: number; kept: number; unknown: number; young: number; masters: number };
+export type GcResult = GcPlan & { deleted: number; deletedBytes: number; remaining: number; failed: number; dirsRemoved: number; refused?: string };
+
+async function entries(dir: string) {
+  try {
+    return await readdir(dir, { withFileTypes: true });
+  } catch {
+    return [];
+  }
+}
+
+/** Dry run: lists what would be deleted. Reads the disk, writes nothing. */
+export async function planStorageGc(root: string, refs: GcRefs, opts: { now?: number; graceMs?: number } = {}): Promise<GcPlan> {
+  const now = opts.now ?? Date.now();
+  const grace = opts.graceMs ?? 2 * 3600000;
+  const referenced = new Set([...refs.images.values()].map((i) => i.path));
+  const plan: GcPlan = { candidates: [], scanned: 0, kept: 0, unknown: 0, young: 0, masters: 0 };
+  // Only regular files; returns null for symlinks, directories and vanished entries.
+  const file = async (full: string) => {
+    const st = await lstat(full).catch(() => null);
+    return st && st.isFile() ? st : null;
+  };
+  const consider = async (key: string, kind: GcCandidate["kind"] | null) => {
+    plan.scanned++;
+    const st = await file(path.join(root, key));
+    if (!st) return;
+    if (kind === null) {
+      plan.kept++;
+      return;
+    }
+    if (now - st.mtimeMs < grace) {
+      plan.young++;
+      return;
+    }
+    plan.candidates.push({ key, bytes: st.size, kind });
+  };
+
+  for (const channel of await entries(path.join(root, "editorial-images"))) {
+    if (!channel.isDirectory() || !CHANNELS.has(channel.name)) continue;
+    for (const e of await entries(path.join(root, "editorial-images", channel.name))) {
+      if (!e.isFile()) continue;
+      const key = "editorial-images/" + channel.name + "/" + e.name;
+      if (TEMP.test(e.name)) await consider(key, "temp");
+      else if (MASTER.test(e.name)) {
+        plan.masters++;
+        await consider(key, referenced.has(key) ? null : "master");
+      } else {
+        plan.unknown++;
+        plan.scanned++;
+      }
+    }
+  }
+
+  for (const dir of await entries(path.join(root, "editorial-crops"))) {
+    if (!dir.isDirectory() || !SLUG.test(dir.name)) continue;
+    const slug = dir.name;
+    const image = refs.images.get(slug);
+    const current = image
+      ? image.version + "-" + GC_WATERMARK_REVISION
+      : refs.published.has(slug)
+        ? GC_COVER_REVISION
+        : null;
+    for (const e of await entries(path.join(root, "editorial-crops", slug))) {
+      if (!e.isFile()) continue;
+      const key = "editorial-crops/" + slug + "/" + e.name;
+      const m = CROP.exec(e.name);
+      if (TEMP.test(e.name)) await consider(key, "temp");
+      else if (m && RATIOS.has(m[1])) await consider(key, m[2] === current ? null : "crop");
+      else {
+        plan.unknown++;
+        plan.scanned++;
+      }
+    }
+  }
+  // Temp files first (pure waste), then crops (regenerable), masters last.
+  const order = { temp: 0, crop: 1, master: 2 };
+  plan.candidates.sort((a, b) => order[a.kind] - order[b.kind] || a.key.localeCompare(b.key));
+  return plan;
+}
+
+function inPrefix(root: string, key: string) {
+  const full = path.resolve(root, key);
+  return GC_PREFIXES.some((p) => full.startsWith(path.join(root, p) + path.sep)) && !key.includes("..") ? full : null;
+}
+
+/** Plans, then deletes at most `maxDeletes` files. `dryRun` only plans. */
+export async function runStorageGc(
+  root: string,
+  refs: GcRefs,
+  opts: { now?: number; graceMs?: number; maxDeletes?: number; dryRun?: boolean } = {},
+): Promise<GcResult> {
+  root = path.resolve(root);
+  const plan = await planStorageGc(root, refs, opts);
+  const result: GcResult = { ...plan, deleted: 0, deletedBytes: 0, remaining: plan.candidates.length, failed: 0, dirsRemoved: 0 };
+  // A database that references no image while masters exist on disk looks like the wrong
+  // database (or an empty restore): masters are paid for and not regenerable, so stop.
+  if (refs.images.size === 0 && plan.masters > 0) return { ...result, refused: "no-image-rows" };
+  if (opts.dryRun) return result;
+  const max = Math.max(0, opts.maxDeletes ?? 2000);
+  const touched = new Set<string>();
+  for (const c of plan.candidates.slice(0, max)) {
+    const full = inPrefix(root, c.key);
+    if (!full) continue;
+    // Re-check right before deleting: still a regular file, still old enough.
+    const st = await lstat(full).catch(() => null);
+    if (!st || !st.isFile()) continue;
+    try {
+      await unlink(full);
+      result.deleted++;
+      result.deletedBytes += st.size;
+      touched.add(path.dirname(full));
+    } catch {
+      result.failed++;
+    }
+  }
+  // Drop now-empty per-story crop directories (rmdir refuses non-empty ones).
+  for (const dir of touched) {
+    if (path.dirname(dir) !== path.join(root, "editorial-crops")) continue;
+    if (await rmdir(dir).then(() => true, () => false)) result.dirsRemoved++;
+  }
+  result.remaining = plan.candidates.length - result.deleted;
+  return result;
+}
+
+const mb = (n: number) => (n / 1048576).toFixed(1) + " MB";
+
+/** One scheduled run from the writer: references from the database, totals in one log line. */
+export async function storageGcCycle(db: PrismaClient, opts: { maxDeletes?: number; dryRun?: boolean } = {}) {
+  const [images, published] = await Promise.all([
+    db.editorialImage.findMany({ select: { slug: true, path: true, version: true } }),
+    db.publication.findMany({ where: { status: "PUBLISHED" }, select: { slug: true } }),
+  ]);
+  const refs: GcRefs = {
+    images: new Map(images.map((i) => [i.slug, { path: i.path, version: i.version }])),
+    published: new Set(published.map((p) => p.slug)),
+  };
+  const r = await runStorageGc(storageRoot(), refs, { maxDeletes: opts.maxDeletes ?? Number(process.env.KITA_STORAGE_GC_MAX || 2000), dryRun: opts.dryRun });
+  const kinds = { master: 0, crop: 0, temp: 0 };
+  for (const c of r.candidates) kinds[c.kind]++;
+  const planned = r.candidates.reduce((a, c) => a + c.bytes, 0);
+  console.info(
+    "Storage GC" + (r.refused ? " refused (" + r.refused + ")" : opts.dryRun ? " dry-run" : ""),
+    "planned", r.candidates.length, "files", mb(planned),
+    "(masters " + kinds.master + ", crops " + kinds.crop + ", temp " + kinds.temp + ")",
+    "deleted", r.deleted, mb(r.deletedBytes),
+    "remaining", r.remaining,
+    "kept", r.kept, "unrecognised", r.unknown, "recent", r.young,
+  );
+  return r;
+}
