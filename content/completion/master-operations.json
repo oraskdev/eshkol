@@ -1,7 +1,7 @@
 {
   "specification": "Master Completion, Growth Intelligence & Autonomous Operations, sections 1–26",
-  "verifiedAt": "2026-12-09T04:50Z",
-  "verifiedRelease": "b9dabde",
+  "verifiedAt": "2026-12-09T08:05Z",
+  "verifiedRelease": "09eeb0a",
   "worksheetsAutomation": "Automation_e58f29f628588191a7618304ed85e1d5",
   "growthAutomation": "Automation_129a876ce01081918ed3114a92204970",
   "terms": "Coverage pairs without age-matched primary evidence are tracked separately. Public URLs, distinct worked prompts, explanation sections, computer capabilities and provider index membership are different measurements.",
@@ -394,14 +394,14 @@
     },
     "toolsAndGames": {
       "target": 300,
-      "verifiedProductionCount": 271,
-      "remaining": 29,
+      "verifiedProductionCount": 286,
+      "remaining": 14,
       "qualityVerification": "Resource-level acceptance receipts and live catalogue; further review tracked separately",
       "dependencies": "Verified educational resources",
       "status": "in_progress",
       "productionEvidence": "https://kitaalef.com/api/editorial/progress",
       "nextAction": "Verify current production and complete remaining educational scope",
-      "lastCheckedAt": "2026-12-09T04:50Z"
+      "lastCheckedAt": "2026-12-09T08:05Z"
     },
     "games": {
       "target": 30,
@@ -493,14 +493,14 @@
     },
     "detailedExplanations": {
       "target": 1000,
-      "verifiedProductionCount": 696,
-      "remaining": 304,
+      "verifiedProductionCount": 796,
+      "remaining": 204,
       "qualityVerification": "Thirteen worked explanations embedded in public lessons verified over three releases, including three original measurement problems with checked extensions.",
       "dependencies": "Verified educational resources",
       "status": "in_progress",
       "productionEvidence": "https://kitaalef.com/api/editorial/progress",
       "nextAction": "Verify current production and complete remaining educational scope",
-      "lastCheckedAt": "2026-12-09T04:50Z"
+      "lastCheckedAt": "2026-12-09T08:05Z"
     },
     "calendarAndInstitutionPages": {
       "target": 300,
@@ -1067,6 +1067,18 @@
       "merge": "b9dabde",
       "scope": "100 worked lesson explanations batch 7 (Hebrew, physics 6-12, preschool maths, geography and maps, science, geometry 4-6, Arabic-language lessons in Arabic)",
       "verified": "/learn/kg-bag-which-colour, /learn/triangle-sides-angles-combinations, /learn/ar-inna-and-sisters, /learn/string-telephone-taut-string, /learn/spring-launcher-elastic-energy 200 with explanation rendered; detailedExplanations remaining 304"
+    },
+    {
+      "pr": "https://github.com/oraskdev/eshkol/pull/218",
+      "merge": "532553e",
+      "scope": "15 curriculum formula tools batch 7 (complementary and exterior angles, triangle height, scaled area, speed, wave speed, echo, lever, moles from particles, percent yield, element mass percent, natural increase, map area, contour gradient, whole from percent)",
+      "verified": "/tools/complementary-angle, /tools/wave-speed, /tools/contour-map-gradient, /tools/whole-from-percent-part, /tools/moles-from-particles 200 on release 09eeb0a and present in the tools sitemap; chromium check green; toolsAndGames remaining 14"
+    },
+    {
+      "pr": "https://github.com/oraskdev/eshkol/pull/219",
+      "merge": "09eeb0a",
+      "scope": "100 worked lesson explanations batch 8 (geography and maps, Arabic, Hebrew, geometry, preschool science and maths, physics; Arabic-language lessons in Arabic)",
+      "verified": "/learn/ar-composite-area-house-facade, /learn/ar-mariana-trench-deeper-than-everest, /learn/hebrew-yod-for-hiriq-full-spelling, /learn/block-elevations, /learn/ar-tamyiz-after-numbers 200, explanation text rendered on /learn/block-elevations; detailedExplanations remaining 204"
     }
   ],
   "hostingPlan": {
