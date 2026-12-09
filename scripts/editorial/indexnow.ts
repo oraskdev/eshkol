@@ -14,7 +14,7 @@ const parser = new XMLParser({ isArray: (n) => n === "sitemap" || n === "url" })
 const digest = (url: string) => createHash("sha256").update(url).digest("hex").slice(0, 12);
 
 // 5xx while Render switches instances: skip this cycle quietly; release-crawl reports lasting outages.
-class Transient extends Error {
+export class Transient extends Error {
   constructor(status: number) {
     super("HTTP " + status);
   }

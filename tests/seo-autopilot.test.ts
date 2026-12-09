@@ -23,7 +23,7 @@ import {
 } from "../src/lib/seo/autopilot";
 import { DiscoveryList } from "../src/components/seo/DiscoveryLinks";
 import { resetSeoCoverageGuard, seoCoverage } from "../scripts/editorial/seo-coverage";
-import { submitIndexNowUrls } from "../scripts/editorial/indexnow";
+import { submitIndexNowUrls, Transient } from "../scripts/editorial/indexnow";
 
 // All Google and IndexNow calls are mocked: no network in these tests.
 const S = "https://kitaalef.com";
@@ -314,6 +314,23 @@ describe("seo-coverage job (database, mocked Google)", () => {
     const later = await seoCoverage(db, { ...opts, fetcher: google().fetcher, now: NOW + 8 * DAY, indexNow });
     expect(later.indexNow).toBe(2);
     expect(await db.seoCoverageSnapshot.count()).toBe(3);
+  });
+
+  it("defers quietly when the site answers 5xx during a deploy switchover, then retries next cycle", async () => {
+    const g = google();
+    const deferred = await seoCoverage(db, { ...opts, fetcher: g.fetcher, now: NOW, sitemap: async () => { throw new Transient(502); } });
+    expect(deferred).toEqual({ status: "deferred", detail: "site switching instances" });
+    expect(await db.seoAutopilotLog.count()).toBe(0);
+    expect(g.inspected).toEqual([]);
+    // No 10-minute throttle after a deferral: the next 5-minute cycle runs.
+    const next = await seoCoverage(db, { ...opts, fetcher: g.fetcher, now: NOW + 5 * 60_000, indexNow: async () => ({ status: "skipped", detail: "" }) });
+    expect(next).toMatchObject({ status: "done", inspected: 5 });
+  });
+
+  it("still logs a non-transient sitemap failure", async () => {
+    const result = await seoCoverage(db, { ...opts, now: NOW, sitemap: async () => { throw new Error("IndexNow read failed /sitemap.xml HTTP 404"); } });
+    expect(result).toEqual({ status: "failed", detail: "sitemap unavailable" });
+    expect((await db.seoAutopilotLog.findFirstOrThrow()).action).toBe("sitemap-read");
   });
 
   it("stops on Google's quota answer, logs it and pauses for the rest of the day", async () => {
