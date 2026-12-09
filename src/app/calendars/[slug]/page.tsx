@@ -62,7 +62,13 @@ export default async function Page({ params }: Props) {
           </tbody>
         </table></div>
         <p>
-          {t("בדיקת מקור · 3 בדצמבר 2026.")}{" "}
+          {c.checked ? (
+            <>
+              {t("בדיקת מקור ·")} <time dateTime={c.checked}>{formatted(c.checked, t.locale)}</time>.
+            </>
+          ) : (
+            t("בדיקת מקור · 3 בדצמבר 2026.")
+          )}{" "}
           <a href={c.source}>{t("ללוח הרשמי המלא ולעדכונים")}</a>
           {c.also && <> · <a href={c.also.url}>{c.also.label}</a></>}
         </p>

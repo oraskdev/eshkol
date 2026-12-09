@@ -8,6 +8,8 @@ type Calendar = {
   note: string;
   year?: string;
   source: string;
+  /** ISO date on which the official source was last read, when it differs from the collection default. */
+  checked?: string;
   also?: { label: string; url: string };
   dates: Period[];
 };
