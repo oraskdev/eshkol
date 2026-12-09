@@ -58,7 +58,7 @@ const more: [slug: string, input: string, result: string][] = [
 it("adds fifteen new tools once each and keeps tool slugs unique", () => {
   expect(extraTools).toHaveLength(15);
   expect(extraTools.map((t) => t.slug)).toEqual(expected.map(([slug]) => slug));
-  expect(instruments).toHaveLength(254);
+  expect(instruments).toHaveLength(268);
   const slugs = instruments.map((t) => t.slug);
   expect(new Set(slugs).size).toBe(slugs.length);
   const titles = instruments.map((t) => t.title);
