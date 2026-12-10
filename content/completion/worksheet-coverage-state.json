@@ -1,6 +1,6 @@
 {
-  "release": "3eefbeb6f5438c6689259bb8bac993c5fa2b11bd",
-  "asOf": "2026-12-10T10:17:55.653043+00:00",
+  "release": "4cd98c0ff7cd128594dddb2e2fb07d18b162d209",
+  "asOf": "2026-12-10T17:33:46.415450+00:00",
   "site": "https://kitaalef.com",
   "requirement": "Ten distinct appropriate worksheets in each eligible age, subject, and named difficulty. All-level views deduplicate shared worksheets. Unmapped subjects require curriculum assessment.",
   "policy": "age-matched-source-v1",
@@ -33,8 +33,8 @@
   "eligiblePairCount": 637,
   "eligibleCoverage": {
     "total": 2548,
-    "satisfied": 1182,
-    "remaining": 1366,
+    "satisfied": 1188,
+    "remaining": 1360,
     "empty": 364
   },
   "allLevelsMet": 321,
@@ -132,40 +132,30 @@
         "יישום": 20,
         "העמקה": 8
       }
-    },
-    {
-      "band": "גן 5–6",
-      "subject": "גאומטריה",
-      "counts": {
-        "בסיס": 8,
-        "ביניים": 8,
-        "יישום": 11,
-        "העמקה": 8
-      }
     }
   ],
   "liveEditorialCounts": {
     "guides": 2238,
     "lessons": 2010,
-    "worksheets": 5517,
-    "workedExercises": 1745,
+    "worksheets": 5523,
+    "workedExercises": 1769,
     "detailedExplanations": 1002,
-    "calendarAndInstitutionPages": 238,
+    "calendarAndInstitutionPages": 243,
     "games": 31,
     "toolsAndGames": 300,
-    "calendarPages": 238,
+    "calendarPages": 243,
     "institutions": 56,
-    "healthyNewsSources": 103,
-    "publicPagesExcludingNews": 10322,
+    "healthyNewsSources": 104,
+    "publicPagesExcludingNews": 10333,
     "reviewedIntents": 824,
     "reviewedPhrases": 4739
   },
-  "uniquePublicCanonicals": 10863,
-  "printRuntimeRelease": "3eefbeb6f5438c6689259bb8bac993c5fa2b11bd",
+  "uniquePublicCanonicals": 10868,
+  "printRuntimeRelease": "4cd98c0ff7cd128594dddb2e2fb07d18b162d209",
   "latestBatch": {
-    "cohort": "גן 3–4",
+    "cohort": "גן 5–6",
     "subject": "גאומטריה",
-    "receipt": "preschool-geometry-34-live.json",
+    "receipt": "preschool-geometry-56-live.json",
     "acceptedDistinct": 10,
     "byLevel": [
       10,
