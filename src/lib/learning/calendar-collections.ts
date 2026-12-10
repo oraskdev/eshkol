@@ -159,3 +159,16 @@ export function findCalendarPeriods(collection: Calendar[], query: string, day: 
   }
   return { invalidDate, results };
 }
+
+// Calendar dates are inclusive ISO days. Source tables can list simultaneous
+// deadlines and overlapping periods in a non-chronological order.
+export function calendarOutlook(dates: Period[], day: string) {
+  const active: number[] = [];
+  let nextStart: string | undefined;
+  dates.forEach(([, start, end], index) => {
+    if (start <= day && day <= end) active.push(index);
+    if (start > day && (!nextStart || start < nextStart)) nextStart = start;
+  });
+  const next = dates.flatMap(([, start], index) => start === nextStart ? [index] : []);
+  return { active, next, nextStart };
+}

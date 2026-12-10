@@ -37,3 +37,19 @@
 .worksheet-preview-error {display:grid;justify-items:center;gap:.6rem;padding:1rem;text-align:center;line-height:1.6}
 .worksheet-preview-error button {min-height:44px;padding:.5rem 1rem;border:1px solid #bdd1cd;background:white;border-radius:.6rem;color:#07575b;cursor:pointer;font:inherit}
 @media(max-width:430px){.print-preview figcaption{flex-wrap:wrap;padding:.45rem .75rem}.print-preview-desk{padding:.65rem}.print-preview-toolbar{padding:.6rem;gap:.5rem}.print-preview-toolbar strong{font-size:.9rem}}
+
+.calendar-outlook {
+  margin-block: 1.5rem;
+  padding: 1rem 1.25rem;
+  border-inline-start: 4px solid #1763ad;
+  background: #f1f6fb;
+}
+.library .calendar-outlook h2 { margin: 0; }
+.calendar-outlook h3 { margin-block: 0.8rem 0.25rem; }
+.calendar-outlook ul { list-style: disc; padding-inline-start: 1.4rem; }
+.calendar-outlook a { text-decoration: underline; }
+.public-sample tr[id^="calendar-period-"] { scroll-margin-block-start: 6rem; }
+.public-sample tr:target { background: #fff1c7; }
+@media print {
+  .calendar-outlook { display: none; }
+}
