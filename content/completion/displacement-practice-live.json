@@ -1,0 +1,504 @@
+{
+  "verifiedAt": "2026-12-10T12:29:19.844107+00:00",
+  "release": "c4132d907bd75181deea4d27066cdc9029c4a2cc",
+  "render": {
+    "id": "dep-dcd9e1t9fdbs73f1p5kg",
+    "status": "live",
+    "release": "c4132d907bd75181deea4d27066cdc9029c4a2cc",
+    "finishedAt": "2026-12-10T12:28:40.184907Z"
+  },
+  "releasePR": "https://github.com/oraskdev/eshkol/pull/258",
+  "handoffCI": {
+    "checks": [
+      {
+        "conclusion": "SUCCESS",
+        "detailsUrl": "https://github.com/oraskdev/eshkol/actions/runs/48540079944/job/149129591795",
+        "status": "COMPLETED"
+      }
+    ],
+    "pr": "https://github.com/oraskdev/eshkol/pull/257"
+  },
+  "previousRelease": "fcf09d2e7c076220e1a48fcc0536f6199f469c1b",
+  "priorAcceptedExercises": 1745,
+  "acceptanceCounts": {
+    "guides": 2238,
+    "lessons": 2010,
+    "worksheets": 5517,
+    "workedExercises": 1757,
+    "detailedExplanations": 1002,
+    "calendarAndInstitutionPages": 240,
+    "games": 31,
+    "toolsAndGames": 300,
+    "calendarPages": 240,
+    "institutions": 56,
+    "healthyNewsSources": 103,
+    "publicPagesExcludingNews": 10324,
+    "reviewedIntents": 824,
+    "reviewedPhrases": 4739
+  },
+  "source": {
+    "url": "https://openstax.org/books/college-physics-2e/pages/11-7-archimedes-principle",
+    "publisher": "OpenStax, Rice University",
+    "title": "11.7 Archimedes’ Principle",
+    "checked": "2026-12-10",
+    "sha256": "00b0c7410051c9b4ae74616db3fd3117f27bb6eb19ad138155c2fbbcf7ef1177",
+    "scope": "Full and partial immersion; buoyant force equals the weight of displaced fluid. All exercise measurements are original examples.",
+    "volumeUnitReference": {
+      "title": "SI Units – Volume",
+      "publisher": "National Institute of Standards and Technology",
+      "url": "https://www.nist.gov/pml/owm/si-units-volume",
+      "verifiedRelation": "1 mL = 1 cm³",
+      "sha256": "85b27a04b1f63fce5fbf63e1902bb0996f60b8b99468ef277d574a1a5dbb6a0a"
+    }
+  },
+  "printedLessons": [
+    {
+      "url": "https://kitaalef.com/learn/volume-displacement",
+      "answers": [
+        "18 סמ״ק",
+        "52 מ״ל",
+        "83 מ״ל",
+        "12 סמ״ק"
+      ],
+      "pages": 4,
+      "verifiedPrompts": 4,
+      "verifiedSolutions": 4,
+      "anonymousDownload": 401,
+      "anonymousSignedURL": 401,
+      "firstPageWebpDifference": 1.777,
+      "pdfSHA256": "7b8f081e131fc7bdff10078fdc45a5361f4b280411f14b6f952c9783584e58fb",
+      "previewSHA256": "3f10de3721f61616d54795b46d7b50b532ebed284bdb1e0110e75c5cd64e473d"
+    },
+    {
+      "url": "https://kitaalef.com/learn/floating-solid-with-sinker",
+      "answers": [
+        "20 סמ״ק",
+        "133 מ״ל",
+        "15.5 סמ״ק",
+        "25 סמ״ק"
+      ],
+      "pages": 4,
+      "verifiedPrompts": 4,
+      "verifiedSolutions": 4,
+      "anonymousDownload": 401,
+      "anonymousSignedURL": 401,
+      "firstPageWebpDifference": 1.956,
+      "pdfSHA256": "08460b7d50d7de94bb513d3f75f521618a06b0166958a062b9859127c6352678",
+      "previewSHA256": "08365b72eb561275388282bc8ce9f718104fba8d50ec471acadc6e1ea98478f6"
+    },
+    {
+      "url": "https://kitaalef.com/learn/floating-boat-payload",
+      "answers": [
+        "25 גרם",
+        "18 גרם",
+        "6 משקולות",
+        "9 מ״ל"
+      ],
+      "pages": 4,
+      "verifiedPrompts": 4,
+      "verifiedSolutions": 4,
+      "anonymousDownload": 401,
+      "anonymousSignedURL": 401,
+      "firstPageWebpDifference": 2.064,
+      "pdfSHA256": "d6ca577f86ffaf881bb15fdc95a50bead38ecd79affe6c270f84817073954a62",
+      "previewSHA256": "461338dd5804adff98a93b756a5094761aefbf8a25d264e7ec86720f2e8d94dc"
+    }
+  ],
+  "independentArithmetic": [
+    "83 − 65 = 18",
+    "40 + 4 × ((58 − 40) / 6) = 52",
+    "71 + 12 = 83",
+    "3 × (70 − 50) / 5 = 12",
+    "(157 − 120) − (137 − 120) = 20",
+    "149 − 16 = 133",
+    "(122 − 91) / 2 = 15.5",
+    "28 − 3 = 25",
+    "118 − (82 + 11) = 25",
+    "1.2 × 15 = 18",
+    "6 × 4 ≤ 27 < 7 × 4",
+    "2 × 7 − 5 = 9"
+  ],
+  "decodedQR": [
+    {
+      "url": "https://kitaalef.com/learn/floating-boat-payload",
+      "page": 1
+    },
+    {
+      "url": "https://kitaalef.com/learn/floating-boat-payload",
+      "page": 2
+    },
+    {
+      "url": "https://kitaalef.com/learn/floating-boat-payload",
+      "page": 3
+    },
+    {
+      "url": "https://kitaalef.com/learn/floating-boat-payload",
+      "page": 4
+    },
+    {
+      "url": "https://kitaalef.com/learn/floating-solid-with-sinker",
+      "page": 1
+    },
+    {
+      "url": "https://kitaalef.com/learn/floating-solid-with-sinker",
+      "page": 2
+    },
+    {
+      "url": "https://kitaalef.com/learn/floating-solid-with-sinker",
+      "page": 3
+    },
+    {
+      "url": "https://kitaalef.com/learn/floating-solid-with-sinker",
+      "page": 4
+    },
+    {
+      "url": "https://kitaalef.com/learn/volume-displacement",
+      "page": 1
+    },
+    {
+      "url": "https://kitaalef.com/learn/volume-displacement",
+      "page": 2
+    },
+    {
+      "url": "https://kitaalef.com/learn/volume-displacement",
+      "page": 3
+    },
+    {
+      "url": "https://kitaalef.com/learn/volume-displacement",
+      "page": 4
+    }
+  ],
+  "verifiedCanonicals": [
+    {
+      "url": "https://kitaalef.com/learn/volume-displacement",
+      "modified": "2026-12-10",
+      "band": "ד׳–ו׳",
+      "subject": "מתמטיקה",
+      "problems": 4
+    },
+    {
+      "url": "https://kitaalef.com/learn/floating-solid-with-sinker",
+      "modified": "2026-12-10",
+      "band": "ז׳–ט׳",
+      "subject": "מדעים",
+      "problems": 4
+    },
+    {
+      "url": "https://kitaalef.com/learn/floating-boat-payload",
+      "modified": "2026-12-10",
+      "band": "ז׳–ט׳",
+      "subject": "מדעים",
+      "problems": 4
+    }
+  ],
+  "publicUI": {
+    "checks": [
+      {
+        "slug": "volume-displacement",
+        "width": 320,
+        "publicQuestions": 4
+      },
+      {
+        "slug": "volume-displacement",
+        "width": 390,
+        "publicQuestions": 4
+      },
+      {
+        "slug": "volume-displacement",
+        "width": 430,
+        "publicQuestions": 4
+      },
+      {
+        "slug": "volume-displacement",
+        "width": 768,
+        "publicQuestions": 4
+      },
+      {
+        "slug": "volume-displacement",
+        "width": 1440,
+        "publicQuestions": 4
+      },
+      {
+        "slug": "floating-solid-with-sinker",
+        "width": 320,
+        "publicQuestions": 4
+      },
+      {
+        "slug": "floating-solid-with-sinker",
+        "width": 390,
+        "publicQuestions": 4
+      },
+      {
+        "slug": "floating-solid-with-sinker",
+        "width": 430,
+        "publicQuestions": 4
+      },
+      {
+        "slug": "floating-solid-with-sinker",
+        "width": 768,
+        "publicQuestions": 4
+      },
+      {
+        "slug": "floating-solid-with-sinker",
+        "width": 1440,
+        "publicQuestions": 4
+      },
+      {
+        "slug": "floating-boat-payload",
+        "width": 320,
+        "publicQuestions": 4
+      },
+      {
+        "slug": "floating-boat-payload",
+        "width": 390,
+        "publicQuestions": 4
+      },
+      {
+        "slug": "floating-boat-payload",
+        "width": 430,
+        "publicQuestions": 4
+      },
+      {
+        "slug": "floating-boat-payload",
+        "width": 768,
+        "publicQuestions": 4
+      },
+      {
+        "slug": "floating-boat-payload",
+        "width": 1440,
+        "publicQuestions": 4
+      }
+    ],
+    "audits": [
+      {
+        "slug": "volume-displacement",
+        "passes": 4,
+        "violations": []
+      },
+      {
+        "slug": "floating-solid-with-sinker",
+        "passes": 4,
+        "violations": []
+      },
+      {
+        "slug": "floating-boat-payload",
+        "passes": 4,
+        "violations": []
+      }
+    ]
+  },
+  "installedPublicPages": [
+    {
+      "name": "installed-measurement-lesson",
+      "url": "https://kitaalef.com/learn/volume-displacement",
+      "width": 500,
+      "standalone": true
+    },
+    {
+      "name": "installed-sinker-lesson",
+      "url": "https://kitaalef.com/learn/floating-solid-with-sinker",
+      "width": 500,
+      "standalone": true
+    }
+  ],
+  "localAuthentication": {
+    "roles": {
+      "guest": [
+        307,
+        307
+      ],
+      "classroom": [
+        404,
+        403
+      ],
+      "super": [
+        200,
+        200
+      ]
+    },
+    "widths": [
+      320,
+      390,
+      430,
+      768,
+      1440
+    ],
+    "privateSuppressed": true
+  },
+  "productionGuest": {
+    "/admin/analytics/search": {
+      "http": 307,
+      "access": "sign-in required"
+    },
+    "/admin/growth": {
+      "http": 307,
+      "access": "sign-in required"
+    },
+    "/admin/growth/export": {
+      "http": 307,
+      "access": "sign-in required"
+    },
+    "/admin/growth/operations": {
+      "http": 307,
+      "access": "sign-in required"
+    },
+    "/admin/growth/previews": {
+      "http": 307,
+      "access": "sign-in required"
+    },
+    "/admin/growth/export?report=previews": {
+      "http": 307,
+      "access": "sign-in required"
+    },
+    "/api/editorial/progress": {
+      "http": 200,
+      "release": "c4132d907bd75181deea4d27066cdc9029c4a2cc",
+      "privateFieldsAbsent": true
+    },
+    "/api/health": {
+      "http": 200
+    },
+    "/robots.txt": {
+      "http": 200
+    },
+    "/rss/news.xml": {
+      "http": 200,
+      "bodyType": "application/xml; charset=utf-8"
+    },
+    "/rss/magazine.xml": {
+      "http": 200,
+      "bodyType": "application/xml; charset=utf-8"
+    },
+    "googlePropertyFile": {
+      "http": 200,
+      "matchesPublishedVerificationFile": true,
+      "urlIndexing": "unverified"
+    },
+    "indexNowOwnershipFile": {
+      "http": 200,
+      "matchesPublishedVerificationFile": true,
+      "urlIndexing": "unverified"
+    }
+  },
+  "sitemaps": [
+    {
+      "url": "https://kitaalef.com/sitemap.xml",
+      "schema": "siteindex.xsd",
+      "result": "pass"
+    },
+    {
+      "url": "https://kitaalef.com/sitemaps/site.xml",
+      "entries": 25,
+      "result": "pass",
+      "schema": "sitemap.xsd + news + XHTML alternate links"
+    },
+    {
+      "url": "https://kitaalef.com/sitemaps/learning.xml",
+      "entries": 2011,
+      "result": "pass",
+      "schema": "sitemap.xsd + news + XHTML alternate links"
+    },
+    {
+      "url": "https://kitaalef.com/sitemaps/worksheets.xml",
+      "entries": 5619,
+      "result": "pass",
+      "schema": "sitemap.xsd + news + XHTML alternate links"
+    },
+    {
+      "url": "https://kitaalef.com/sitemaps/kindergarten.xml",
+      "entries": 402,
+      "result": "pass",
+      "schema": "sitemap.xsd + news + XHTML alternate links"
+    },
+    {
+      "url": "https://kitaalef.com/sitemaps/teachers.xml",
+      "entries": 7,
+      "result": "pass",
+      "schema": "sitemap.xsd + news + XHTML alternate links"
+    },
+    {
+      "url": "https://kitaalef.com/sitemaps/parents.xml",
+      "entries": 1,
+      "result": "pass",
+      "schema": "sitemap.xsd + news + XHTML alternate links"
+    },
+    {
+      "url": "https://kitaalef.com/sitemaps/students.xml",
+      "entries": 1,
+      "result": "pass",
+      "schema": "sitemap.xsd + news + XHTML alternate links"
+    },
+    {
+      "url": "https://kitaalef.com/sitemaps/exams.xml",
+      "entries": 2,
+      "result": "pass",
+      "schema": "sitemap.xsd + news + XHTML alternate links"
+    },
+    {
+      "url": "https://kitaalef.com/sitemaps/games.xml",
+      "entries": 32,
+      "result": "pass",
+      "schema": "sitemap.xsd + news + XHTML alternate links"
+    },
+    {
+      "url": "https://kitaalef.com/sitemaps/tools.xml",
+      "entries": 271,
+      "result": "pass",
+      "schema": "sitemap.xsd + news + XHTML alternate links"
+    },
+    {
+      "url": "https://kitaalef.com/sitemaps/calendar.xml",
+      "entries": 241,
+      "result": "pass",
+      "schema": "sitemap.xsd + news + XHTML alternate links"
+    },
+    {
+      "url": "https://kitaalef.com/sitemaps/magazine.xml",
+      "entries": 2245,
+      "result": "pass",
+      "schema": "sitemap.xsd + news + XHTML alternate links"
+    },
+    {
+      "url": "https://kitaalef.com/sitemaps/news.xml",
+      "entries": 2,
+      "result": "pass",
+      "schema": "sitemap.xsd + news + XHTML alternate links"
+    },
+    {
+      "url": "https://kitaalef.com/sitemaps/recent-news.xml",
+      "entries": 0,
+      "result": "empty news sitemap",
+      "schema": "urlset requires one URL",
+      "newestRssDate": "2026-12-04T04:30:05+00:00",
+      "providerGuidance": "https://developers.google.com/search/docs/crawling-indexing/sitemaps/news-sitemap"
+    },
+    {
+      "url": "https://kitaalef.com/sitemaps/languages.xml",
+      "entries": 6,
+      "result": "pass",
+      "schema": "sitemap.xsd + news + XHTML alternate links"
+    }
+  ],
+  "sitemapURLs": 10865,
+  "distinctPublicCanonicals": 10859,
+  "worksheetReference": {
+    "policy": "age-matched-source-v1",
+    "total": 2548,
+    "passed": 1182,
+    "below": 1366,
+    "empty": 364,
+    "eligiblePairCount": 637,
+    "allLevelUnionsChecked": 637,
+    "allLevelUnionsAtMinimum": 321
+  },
+  "searchIndexing": "Unverified for the three revised URLs",
+  "isolatedTests": {
+    "suites": 53,
+    "passed": 1141,
+    "typecheck": "passed",
+    "optimisedNextBuild": "passed",
+    "mobileAuth": "passed",
+    "installedOfflineFallback": "passed"
+  },
+  "evidenceArchive": "docs/evidence/KitaAlef-displacement-practice-2026-12-10.zip"
+}
