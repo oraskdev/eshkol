@@ -1,11 +1,11 @@
 {
-  "verifiedAt": "2026-12-10T08:57:48.654433+00:00",
-  "release": "cbbd6143bcd8bd3a8431265538068164c61135fa",
+  "verifiedAt": "2026-12-10T09:20:53.383155+00:00",
+  "release": "d07777d69f48f13dc5156c031e9268e080fc96c9",
   "render": {
-    "id": "dep-dcd6aj97lnhs73ap3a80",
-    "commit": "cbbd6143bcd8bd3a8431265538068164c61135fa",
+    "commit": "d07777d69f48f13dc5156c031e9268e080fc96c9",
     "status": "live",
-    "finishedAt": "2026-12-10T08:57:34.175352Z"
+    "id": "dep-dcd6lqa9lscs73did8s0",
+    "finishedAt": "2026-12-10T09:20:35.322774Z"
   },
   "canonicalInventoryCount": 10861,
   "mapCounts": {
@@ -53,9 +53,6 @@
         "nursery-hidden-sound-test",
         "nursery-three-nesting-bowls",
         "nursery-touch-press-release",
-        "practice-big-small-nest-59051d6a4e38",
-        "practice-big-small-nest-a7615378ab26",
-        "practice-measuring-drip-rate-18ac1ce7e7f0",
         "senses-five-match-tb",
         "senses-which-organ-tb",
         "snail-trail-after-rain-n24",
@@ -143,9 +140,6 @@
         "fish-gill-covers-watch-n24",
         "mystery-bag-guess-game-t1",
         "nursery-find-source-of-sound",
-        "practice-big-small-nest-59051d6a4e38",
-        "practice-big-small-nest-a7615378ab26",
-        "practice-measuring-drip-rate-18ac1ce7e7f0",
         "senses-five-match-tb",
         "senses-which-organ-tb",
         "snail-trail-after-rain-n24",
@@ -200,7 +194,7 @@
       "tasks": 4,
       "pages": 2,
       "canonical": "https://kitaalef.com/worksheets/senses-which-organ-tb",
-      "signedContentHash": "2a7b7197684ff0bd1ee6fabe2ba066dd516a3f2b5d208d97e970740b9fd8e05b",
+      "signedContentHash": "c1df86c4a2af2ba1171745681ba438fffaa60f02655703b45497bfcf7401173e",
       "previewHash": "875dd24af73683153d027b5dcb0e779d55da43e027679d0aa81c83d87f0f6fbe",
       "bodyPixelDifference": 0.455
     },
@@ -210,7 +204,7 @@
       "tasks": 4,
       "pages": 2,
       "canonical": "https://kitaalef.com/worksheets/senses-five-match-tb",
-      "signedContentHash": "23f23de11a5ddee0db6692c5afac963feea10d59cf1994be7a1b526026cf71e8",
+      "signedContentHash": "843415e75a7476e9308b20a14bc1631b49974b7f5b93683d1d89676359ccfd23",
       "previewHash": "1851ee5f638e54c07572ef6bd55b76d948451b7eef1e8e4f9b335a0980067f4c",
       "bodyPixelDifference": 0.593
     },
@@ -220,7 +214,7 @@
       "tasks": 4,
       "pages": 2,
       "canonical": "https://kitaalef.com/worksheets/mystery-bag-guess-game-t1",
-      "signedContentHash": "38c35a64af67170654b8863135dfac35c9c7c6fc62e5723f5e892edb7b5c8544",
+      "signedContentHash": "88bdfca7fa8887aea65526226371bc45b9f0b77ba4d7c8e0ab96fc620c9a5502",
       "previewHash": "a4103b7112b441ef90e0ddedc158756a4f34dca0c183329e789f34f8ca31b402",
       "bodyPixelDifference": 0.505
     },
@@ -230,7 +224,7 @@
       "tasks": 4,
       "pages": 2,
       "canonical": "https://kitaalef.com/worksheets/big-small-animals-order-n4",
-      "signedContentHash": "33048450dc0f172562d7a61488ee68a01b959eb8672f59e4b51977b02ee93008",
+      "signedContentHash": "a4223e436473dd78d7bafc425bccc3d8fa3d4e6a837154ace7ee17fdf565b091",
       "previewHash": "58bcefb793eba8ae6ff27f08d2d21aa68d294e74665e18c2275689f95fc56ed7",
       "bodyPixelDifference": 0.495
     },
@@ -240,7 +234,7 @@
       "tasks": 4,
       "pages": 2,
       "canonical": "https://kitaalef.com/worksheets/big-small-balls-shoes-n4",
-      "signedContentHash": "bc72ecc2f3145a7bfd2c241b7d37c0f799d84d40521aaf075830815d9bfc7efc",
+      "signedContentHash": "feeec18bbe340d7655a1c5ba10b69e71660f289ab650cd9350ac13a3009483aa",
       "previewHash": "bb43e2be8c2ce4db5ee5b16c1ce446fdb5517da2bef690ed98bb8eac27b292b3",
       "bodyPixelDifference": 0.514
     },
@@ -250,7 +244,7 @@
       "tasks": 4,
       "pages": 2,
       "canonical": "https://kitaalef.com/worksheets/snail-trail-after-rain-n24",
-      "signedContentHash": "59a23712d03a3212fd0e30c6c732c0615ae27a59fa9063ee433b885da30dcc93",
+      "signedContentHash": "c1fc21e21197e9b3dd3eb9d12b33f75d6ba04bc95e6a5a6fddb235bda27e013e",
       "previewHash": "ec9731b16fd7ec7bbf5a0a2c6d91567a5d127ba41b5bf7b6372c7d98913a0fc8",
       "bodyPixelDifference": 0.685
     },
@@ -260,7 +254,7 @@
       "tasks": 4,
       "pages": 2,
       "canonical": "https://kitaalef.com/worksheets/where-snails-hide-dry-day-n24",
-      "signedContentHash": "87f2ee1e9e719141133f58d6076532e50f1f9ba353aa6efb7d41b16b49282d0c",
+      "signedContentHash": "f067c0dcb17d6c9c79901aaf0ed407ade2c220ac077059541b85b707f53642c2",
       "previewHash": "6285a41e662ae9697d1dc5560edeacbc758a586e55a631486a63476346b302bb",
       "bodyPixelDifference": 0.563
     },
@@ -270,7 +264,7 @@
       "tasks": 4,
       "pages": 2,
       "canonical": "https://kitaalef.com/worksheets/fish-gill-covers-watch-n24",
-      "signedContentHash": "2dd3488617ac029f79be62ff98be48fd73a5d56330c64c2a4c55d5ac982ad472",
+      "signedContentHash": "ff7a83d7f1b629a5fc5be156770ac94e6359d517501040a17e2b764b2a2211fa",
       "previewHash": "a5c277dcdfa1a6e2dc886099d639c6a74010a50127ccf77e2d14b11ebf5ecf7b",
       "bodyPixelDifference": 0.532
     },
@@ -280,7 +274,7 @@
       "tasks": 4,
       "pages": 2,
       "canonical": "https://kitaalef.com/worksheets/breathe-like-a-fish-game-n24",
-      "signedContentHash": "942aab8adb21e198ddb8ee84065151de86fee58ee8a38c7259e39cd03f746cbb",
+      "signedContentHash": "6fb220b653b1384724ea655b6a4905a4f0d567850512b12c6eaa1ab7ba11a701",
       "previewHash": "5fc0e8fe8d1e4a02486a2540ac3963cac74fa5322f12f63e08123150706b332f",
       "bodyPixelDifference": 0.512
     },
@@ -290,7 +284,7 @@
       "tasks": 3,
       "pages": 2,
       "canonical": "https://kitaalef.com/worksheets/nursery-touch-press-release",
-      "signedContentHash": "f7f57394d6a4e4b547777e4d17668e9767bd9e5989cdbd892bbd35c6ca7707e0",
+      "signedContentHash": "2bb47843dd444e7ceebeb7d42da6ab4aedb6c1023c85f52afd3cf8022f82e6b0",
       "previewHash": "7c902590941cb196c3f0ac70014864063efece77a5daf85bc28d88e70a95ef24",
       "bodyPixelDifference": 0.669
     },
@@ -300,7 +294,7 @@
       "tasks": 3,
       "pages": 2,
       "canonical": "https://kitaalef.com/worksheets/nursery-three-nesting-bowls",
-      "signedContentHash": "2e1529a49a3cb13a56a2db88e2381b2d83db4514e261596cca0132902f83b676",
+      "signedContentHash": "1d0d901dc5040b42dbe7d453dfa3bd2cd55754b4b461acb8031e9dedb2fc160f",
       "previewHash": "a8b336f1b8445065ada912aa60f879337d94beac15d0b27d13a352154e261af0",
       "bodyPixelDifference": 0.704
     },
@@ -310,7 +304,7 @@
       "tasks": 3,
       "pages": 2,
       "canonical": "https://kitaalef.com/worksheets/nursery-hidden-sound-test",
-      "signedContentHash": "5788ee64f068c52b26fd62274907c73079e89641c39b7b418f0a9d714fb15bbc",
+      "signedContentHash": "027e61254525e0b26f3692fe1f090dd67d7fb1d75666015cbaefbf008d90f56e",
       "previewHash": "b8446562b1ace0cddd03eb07ace5c981eb913e3f1d04d91c9bcd0c199e6619e7",
       "bodyPixelDifference": 0.75
     },
@@ -320,7 +314,7 @@
       "tasks": 3,
       "pages": 2,
       "canonical": "https://kitaalef.com/worksheets/nursery-find-source-of-sound",
-      "signedContentHash": "027753d29481e61d7f9a5deb42383f852b52e8821a6a2f35416737b178d18895",
+      "signedContentHash": "21b3950fd0a8e2639ede59a94f665c45cda44374b1ad721b6809fc67b115dd61",
       "previewHash": "b5408e2db1629b6db571b7cc7cc376afa1182666c348257eaa904cfe7dfeac83",
       "bodyPixelDifference": 0.785
     }
@@ -436,7 +430,7 @@
   "mobile": [
     {
       "width": 320,
-      "results": 16,
+      "results": 13,
       "rtl": true,
       "anonymousPreview": true,
       "keyboardZoomAndFocus": true,
@@ -444,7 +438,7 @@
     },
     {
       "width": 390,
-      "results": 16,
+      "results": 13,
       "rtl": true,
       "anonymousPreview": true,
       "keyboardZoomAndFocus": true,
@@ -452,7 +446,7 @@
     },
     {
       "width": 430,
-      "results": 16,
+      "results": 13,
       "rtl": true,
       "anonymousPreview": true,
       "keyboardZoomAndFocus": true,
@@ -460,7 +454,7 @@
     },
     {
       "width": 768,
-      "results": 16,
+      "results": 13,
       "rtl": true,
       "anonymousPreview": true,
       "keyboardZoomAndFocus": true,
@@ -468,7 +462,7 @@
     },
     {
       "width": 1440,
-      "results": 16,
+      "results": 13,
       "rtl": true,
       "anonymousPreview": true,
       "keyboardZoomAndFocus": true,
@@ -617,7 +611,7 @@
     },
     "/api/editorial/progress": {
       "http": 200,
-      "release": "cbbd6143bcd8bd3a8431265538068164c61135fa",
+      "release": "d07777d69f48f13dc5156c031e9268e080fc96c9",
       "privateFieldsAbsent": true
     },
     "/api/health": {
@@ -636,5 +630,7 @@
     }
   },
   "indexing": "unconfirmed",
-  "fundedProviderCallsByThisRun": 0
+  "fundedProviderCallsByThisRun": 0,
+  "priorContentRelease": "cbbd6143bcd8bd3a8431265538068164c61135fa",
+  "curriculumReviewStatus": "Three existing URLs retained, excluded from all age-specific recommendations for the disputed preschool assignment."
 }
