@@ -1,53 +1,57 @@
 # KitaAlef production verification · 10 December 2026
 
-Checked 2026-12-10T08:57:48.654433+00:00. Render deployment `dep-dcd6aj97lnhs73ap3a80` served `cbbd6143bcd8bd3a8431265538068164c61135fa`. Four original preschool science printables, four revised papers and one new observation lesson were verified in production.
+Render deployment `dep-dcd6lqa9lscs73did8s0` served commit `d07777d69f48f13dc5156c031e9268e080fc96c9`. The site and the independent audit were checked at 2026-12-10T09:20:53.383155+00:00.
 
-| Science, ages 3–4 | Filtered public URLs | Age-reviewed distinct printables |
-| --- | --- | --- |
-| All levels | 16 | 13 |
+## Preschool science, ages three to four
+
+| Difficulty | Public filter | Independently accepted printables |
+| --- | ---: | ---: |
+| All levels | 13 | 13 |
 | בסיס | 10 | 10 |
 | ביניים | 10 | 10 |
-| יישום | 13 | 10 |
+| יישום | 10 | 10 |
 | העמקה | 10 | 10 |
 
-Each named level has ten independently reviewed printables. Their union has thirteen unique URLs. Nine graded worksheets have tasks at all four levels. Four new standalone worksheets each target one level. Children can respond by pointing, showing, touching or speaking.
+The four new Hebrew worksheets target one difficulty each. Nine existing printables include four levels. Their union has thirteen canonical URLs. Forty-eight tasks and solutions passed review. All thirteen signed PDFs were opened, compared to the public watermarked preview and checked for an on-page QR code. All 26 QR codes resolved to the intended canonical. The anonymous download returned 401 and presenting another test account's ticket returned 403.
 
-The public application filter also returns three papers with timed counts or numerical box dimensions. Their age assignments require editorial reassessment. They receive no credit in the reviewed totals.
+Three earlier application papers required elementary-school measurement skills. Their public canonical URLs still return HTML and now display an age-review label. The preschool finder, its application results and the public API exclude these papers from the age-specific counts.
 
 - https://kitaalef.com/worksheets/practice-measuring-drip-rate-18ac1ce7e7f0
 - https://kitaalef.com/worksheets/practice-big-small-nest-59051d6a4e38
 - https://kitaalef.com/worksheets/practice-big-small-nest-a7615378ab26
 
-The public worksheet sitemap and coverage API agree on 5,515 standalone worksheet URLs. The worksheet sitemap also lists 102 grade and collection URLs, which are excluded from worksheet totals. Under `age-matched-source-v1`, 1,170 of 2,548 eligible cells reach ten catalogued URLs. 1,378 cells are below ten and 364 are empty. The independent audit verified the exact union of named levels for all 637 eligible subject/cohort pairs. 318 unions contain ten or more URLs. 2,287 unmapped subject/cohort pairs are recorded separately in the matrix. Nationwide individual print and curriculum acceptance remains open.
+## National coverage
 
-The root and all 15 child maps were checked. 14 child maps passed schema validation, including the language sitemap and its alternate links. Empty recent-news maps are recorded separately in the XML receipt. The standard URL-set schema requires an entry, but Google explicitly permits a News sitemap to be empty when nothing was published in the past 48 hours. The maps contained 10,861 distinct published URLs at crawl time. Google and Bing indexing remains unconfirmed.
+There are 5,515 standalone worksheet URLs. The API and worksheet sitemap agree. The worksheet map also contains 102 grade and collection URLs. Under `age-matched-source-v1`, 1,170 of 2,548 eligible difficulty cells reach ten catalogued URLs. 1,378 still fall short and 364 are empty. The union of named levels exactly matched the unfiltered URL set in all 637 eligible age/subject pairs. 318 pairs had ten or more URLs in that union. The matrix lists 2,287 unmapped pairs separately. Nationwide pedagogical and print acceptance remains open.
 
-All 48 tasks and solutions in the thirteen reviewed science printables passed the content and rendered-text checks. The first-page WebP images matched the protected originals. Each of the 26 PDF pages had a diagonal watermark and a decodable QR footer pointing to its public worksheet. Anonymous file access returned 401 and a ticket presented by another signed-in test account returned 403.
+## Search and usability
 
-The public finder and worksheet passed at widths 320, 390, 430, 768 and 1440. Keyboard enlargement, Escape and focus return passed. The installed PWA opened the finder, preview and registration prompt. The automated WCAG checks recorded zero violations on the six tested pages. The local production build and 1,138 regression tests passed.
+The root index lists 15 child sitemaps, including the language sitemap. They contain 10,861 distinct URLs. The index and 14 child maps passed XML schema checks. Any empty recent-news sitemap is recorded with its XML schema outcome and the newest actual RSS date. Google permits a temporarily empty News sitemap. Google and Bing index status remains unconfirmed.
 
-## Live library
+The finder and worksheet were verified at 320, 390, 430, 768 and 1440 pixels. Keyboard preview enlargement and focus return passed. The installed PWA was tested on the finder, worksheet and sign-up dialog. Automated WCAG checks found zero violations on the six tested pages. A production-mode build generated 5,413 protected PDF/preview pairs and all 1,139 regression tests passed. The public national dashboard and export required sign-in.
 
-| Category | Reported acceptance | Target |
-| --- | --- | --- |
-| guides | 2238 | 2000 |
-| lessons | 2010 | 2000 |
-| worksheets | 5515 | 5000 |
+## Library totals
+
+| Category | API acceptance count | Target |
+| --- | ---: | ---: |
+| guides | 2,238 | 2,000 |
+| lessons | 2,010 | 2,000 |
+| worksheets | 5,515 | 5,000 |
 | toolsAndGames | 300 | 300 |
 | games | 31 | 30 |
 | calendarPages | 238 | 100 |
 | institutions | 56 | 40 |
 | healthyNewsSources | 102 | 100 |
-| publicPagesExcludingNews | 10320 | 9600 |
+| publicPagesExcludingNews | 10,320 | 9,600 |
 | reviewedIntents | 824 | 824 |
-| reviewedPhrases | 4739 | 4739 |
-| workedExercises | 1745 | 50000 |
-| detailedExplanations | 1002 | 1000 |
+| reviewedPhrases | 4,739 | 4,739 |
+| workedExercises | 1,745 | 50,000 |
+| detailedExplanations | 1,002 | 1,000 |
 | calendarAndInstitutionPages | 238 | 300 |
 
-Counts are those returned by the production API. The 48 exercise checks for this cohort overlap existing material and are reported separately. Provider spending, impressions and confirmed search indexing are outside this receipt.
+The counts above come directly from the release API. The 48 reviewed tasks include existing material and are reported separately.
 
-## Public pages
+## Published pages
 
 - https://kitaalef.com/worksheets/nursery-touch-press-release
 - https://kitaalef.com/worksheets/nursery-three-nesting-bowls
@@ -55,6 +59,4 @@ Counts are those returned by the production API. The 48 exercise checks for this
 - https://kitaalef.com/worksheets/nursery-find-source-of-sound
 - https://kitaalef.com/learn/nursery-touch-and-colour
 
-## Evidence
-
-[Production verification archive](evidence/KitaAlef-preschool-science-2026-12-10.zip) · [Coverage API](https://kitaalef.com/api/learning/worksheet-coverage) · [Sitemap](https://kitaalef.com/sitemap.xml) · [Curriculum reference](https://www.gov.uk/government/publications/development-matters--2/development-matters)
+[Coverage API](https://kitaalef.com/api/learning/worksheet-coverage) · [Evidence archive](evidence/KitaAlef-preschool-science-2026-12-10.zip) · [Primary curriculum source](https://www.gov.uk/government/publications/development-matters--2/development-matters) · [Sitemap index](https://kitaalef.com/sitemap.xml) · [Google News sitemap guidance](https://developers.google.com/search/docs/crawling-indexing/sitemaps/news-sitemap)
