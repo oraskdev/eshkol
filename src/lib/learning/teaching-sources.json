@@ -1,5 +1,21 @@
 [
   {
+    "lesson": "nursery-touch-and-colour",
+    "sheets": [
+      "nursery-touch-press-release",
+      "nursery-three-nesting-bowls",
+      "nursery-hidden-sound-test",
+      "nursery-find-source-of-sound"
+    ],
+    "issuer": "משרד החינוך של אנגליה",
+    "title": "Development Matters — Understanding the world",
+    "scope": "ההנחיות לגילי שלוש וארבע מציעות חקירת חומרים בחושים, התבוננות בהבדלים ושיחה על מה שהילדים מגלים. המשחקים, השאלות והדוגמאות בעברית נכתבו עבור ילדי הגן.",
+    "printLabel": "Department for Education · Development Matters",
+    "url": "https://www.gov.uk/government/publications/development-matters--2/development-matters",
+    "checkedAt": "2026-12-10",
+    "sourceSha256": "03d7714de5ac1cbfe9afce627c511c4bf0b69adcdf5dda54dcbf561f32989f83"
+  },
+  {
     "lesson": "cash-calendar-commitments",
     "sheets": [
       "commitment-double-entry",
