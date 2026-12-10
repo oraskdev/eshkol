@@ -3370,14 +3370,17 @@
   },
   {
     "lesson": "wash-hands-twenty-seconds",
-    "sheets": [],
+    "sheets": [
+      "puppet-sink-three-stations",
+      "tissue-sink-and-snack"
+    ],
     "issuer": "שירות הבריאות הלאומי של בריטניה (NHS)",
     "title": "Best way to wash your hands",
     "scope": "הדף מתאר את שלבי רחיצת הידיים, את משך הרחיצה של כעשרים שניות (שירת ״יום הולדת שמח״ פעמיים) ואת הזמנים שבהם רוחצים ידיים. משחק הצבע והתמונות ליד הכיור נכתבו לתרגול בגן.",
     "printLabel": "NHS, Best way to wash your hands",
     "url": "https://www.nhs.uk/live-well/healthy-body/best-way-to-wash-your-hands/",
-    "checkedAt": "2026-12-05",
-    "sourceSha256": "8660fa2fd155896cc6419dfff1c272f4976a453d09ed59d8bda5331f4b0a3f6b"
+    "checkedAt": "2026-12-10",
+    "sourceSha256": "c2493ee990c10267ff4c18dec63f2ab2f80bad9acacecdc53cdeed78e8dab29c"
   },
   {
     "lesson": "mystery-bag-five-senses",
@@ -10813,14 +10816,18 @@
   },
   {
     "lesson": "feelings-faces-names",
-    "sheets": [],
-    "issuer": "ויקיפדיה",
-    "title": "Emotion",
-    "scope": "הערך מתאר רגשות ומביא רשימה מקובלת של רגשות: כעס, גועל, פחד, שמחה, עצב והפתעה. משחק הפרצופים, הסיפורים והשאלה נכתבו לתרגול בגן.",
-    "printLabel": "Wikipedia (English), Emotion",
-    "url": "https://en.wikipedia.org/wiki/Emotion",
-    "checkedAt": "2026-12-06",
-    "sourceSha256": "4a84c159f35d4d67581bc4f7d509f14e4b2a7b5b9a105e5db8f841e7a2ae9a2b"
+    "sheets": [
+      "ask-the-quiet-puppet",
+      "my-turn-help-card",
+      "two-puppets-one-rainy-window"
+    ],
+    "issuer": "Department for Education",
+    "title": "Development Matters: personal, social and emotional development at ages 3 and 4",
+    "scope": "תוכנית הגן עוסקת במתן שם לרגשות ובהבנה הדרגתית של רגשות הזולת בגילי שלוש וארבע. סיפורי הבובות, הבקשות והפתרונות הם תרגול מקורי.",
+    "printLabel": "DfE, Development Matters, ages 3 and 4",
+    "url": "https://www.gov.uk/government/publications/development-matters--2/development-matters",
+    "checkedAt": "2026-12-10",
+    "sourceSha256": "466a50d3c903627af56fadb9a4a160ce62b3f6177833fe1215270446c8422310"
   },
   {
     "lesson": "elephant-mouse-big-small",
