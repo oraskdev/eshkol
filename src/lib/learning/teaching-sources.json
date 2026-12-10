@@ -7672,13 +7672,13 @@
   {
     "lesson": "teddy-above-below-beside",
     "sheets": [],
-    "issuer": "ויקיפדיה",
-    "title": "Preposition and postposition",
-    "scope": "הערך מסביר שמילות יחס משמשות לתיאור יחסים במקום ובזמן, ומביא דוגמאות כמו in, on ו־under. משחק הדובי, תרגילי הגוף ושאלת הבלון נכתבו לתרגול בעברית.",
-    "printLabel": "Wikipedia (English), Preposition and postposition",
-    "url": "https://en.wikipedia.org/wiki/Preposition_and_postposition",
-    "checkedAt": "2026-12-06",
-    "sourceSha256": "ff1411de127ea706ce7c6e580ed2e13f7d186d59195dc505a24eeb0b9557c1f0"
+    "issuer": "משרד החינוך של אנגליה",
+    "title": "Development Matters — Mathematics, 3 and 4-year-olds",
+    "scope": "תוכנית הגיל מתארת משחק ושיחה על צורות, השוואת תכונות והבנת מקום באמצעות מילים ותנועה. הצורות והמשימות בעברית נכתבו עבור משחק מודרך בגן.",
+    "printLabel": "Department for Education · Development Matters",
+    "url": "https://www.gov.uk/government/publications/development-matters--2/development-matters",
+    "checkedAt": "2026-12-10",
+    "sourceSha256": "03d7714de5ac1cbfe9afce627c511c4bf0b69adcdf5dda54dcbf561f32989f83"
   },
   {
     "lesson": "nesting-dolls-big-to-small",
@@ -10773,14 +10773,16 @@
   },
   {
     "lesson": "circle-hunt-round-things",
-    "sheets": [],
-    "issuer": "ויקיפדיה",
-    "title": "עיגול",
-    "scope": "הערך מגדיר מעגל כאוסף הנקודות שמרחקן מהמרכז קבוע, ואת השטח שהוא תוחם כעיגול. ציד העיגולים בגן, המיון והשאלה נכתבו לתרגול.",
-    "printLabel": "ויקיפדיה, עיגול",
-    "url": "https://he.wikipedia.org/wiki/%D7%A2%D7%99%D7%92%D7%95%D7%9C",
-    "checkedAt": "2026-12-06",
-    "sourceSha256": "f14691000ca967d5b8a59ea4c573b4344b3a0a9228f1819a46e45af05fbd92f3"
+    "sheets": [
+      "nursery-wheel-repair-shop"
+    ],
+    "issuer": "משרד החינוך של אנגליה",
+    "title": "Development Matters — Mathematics, 3 and 4-year-olds",
+    "scope": "תוכנית הגיל מתארת משחק ושיחה על צורות, השוואת תכונות והבנת מקום באמצעות מילים ותנועה. הצורות והמשימות בעברית נכתבו עבור משחק מודרך בגן.",
+    "printLabel": "Department for Education · Development Matters",
+    "url": "https://www.gov.uk/government/publications/development-matters--2/development-matters",
+    "checkedAt": "2026-12-10",
+    "sourceSha256": "03d7714de5ac1cbfe9afce627c511c4bf0b69adcdf5dda54dcbf561f32989f83"
   },
   {
     "lesson": "feelings-faces-names",
@@ -14769,13 +14771,13 @@
   {
     "lesson": "oval-shape-longer-one-way",
     "sheets": [],
-    "issuer": "ויקיפדיה",
-    "title": "Oval",
-    "scope": "הערך מסביר שאליפסה (oval) היא עקומה סגורה הדומה לקווי המתאר של ביצה, ושהשם בא מהמילה הלטינית ovum. משחק המעגל, החיפוש בגן והשאלה נכתבו לתרגול.",
-    "printLabel": "Wikipedia (English), Oval",
-    "url": "https://en.wikipedia.org/wiki/Oval",
-    "checkedAt": "2026-12-06",
-    "sourceSha256": "5590402e03be37667ef877dd393dce520baa230296f2023ad1ce6398a4d71db9"
+    "issuer": "משרד החינוך של אנגליה",
+    "title": "Development Matters — Mathematics, 3 and 4-year-olds",
+    "scope": "תוכנית הגיל מתארת משחק ושיחה על צורות, השוואת תכונות והבנת מקום באמצעות מילים ותנועה. הצורות והמשימות בעברית נכתבו עבור משחק מודרך בגן.",
+    "printLabel": "Department for Education · Development Matters",
+    "url": "https://www.gov.uk/government/publications/development-matters--2/development-matters",
+    "checkedAt": "2026-12-10",
+    "sourceSha256": "03d7714de5ac1cbfe9afce627c511c4bf0b69adcdf5dda54dcbf561f32989f83"
   },
   {
     "lesson": "torch-and-teddy-shadow",
