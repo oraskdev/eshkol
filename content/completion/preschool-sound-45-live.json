@@ -1,0 +1,637 @@
+{
+  "verifiedAt": "2026-12-10T15:53:29.150456+00:00",
+  "release": "32eac680d56010de8e41cb3e9a2c513efb6a1c03",
+  "render": {
+    "id": "dep-dcdce4tg1s2s73dfo1tg",
+    "commit": "32eac680d56010de8e41cb3e9a2c513efb6a1c03",
+    "status": "live",
+    "finishedAt": "2026-12-10T15:53:10.576002Z"
+  },
+  "cohort": "גן 4–5",
+  "subject": "מודעות לצליל",
+  "primarySource": "https://www.gov.uk/government/publications/development-matters--2/development-matters",
+  "newWorksheets": [
+    "kindergarten-puppet-name-parcels",
+    "kindergarten-word-echo-kitchen",
+    "kindergarten-sound-lost-property",
+    "kindergarten-sound-orchestra-conductor"
+  ],
+  "filters": [
+    {
+      "url": "https://kitaalef.com/worksheets?band=%D7%92%D7%9F+4%E2%80%935&subject=%D7%9E%D7%95%D7%93%D7%A2%D7%95%D7%AA+%D7%9C%D7%A6%D7%9C%D7%99%D7%9C&level=",
+      "level": "",
+      "slugs": [
+        "clap-for-rhyme-q3",
+        "first-sound-odd-one-out-t18",
+        "first-sound-pairs-n4",
+        "first-sound-train-n4",
+        "kindergarten-puppet-name-parcels",
+        "kindergarten-sound-lost-property",
+        "kindergarten-sound-orchestra-conductor",
+        "kindergarten-word-echo-kitchen",
+        "repair-the-rhyme",
+        "rhyme-basket-game-q3",
+        "rhyme-picnic",
+        "syllable-claps-compare-tb",
+        "syllable-claps-count-tb",
+        "syllable-hoops-jump-game-t1"
+      ],
+      "acceptedSlugs": [
+        "first-sound-odd-one-out-t18",
+        "first-sound-pairs-n4",
+        "first-sound-train-n4",
+        "kindergarten-puppet-name-parcels",
+        "kindergarten-sound-lost-property",
+        "kindergarten-sound-orchestra-conductor",
+        "kindergarten-word-echo-kitchen",
+        "syllable-claps-compare-tb",
+        "syllable-claps-count-tb",
+        "syllable-hoops-jump-game-t1"
+      ]
+    },
+    {
+      "url": "https://kitaalef.com/worksheets?band=%D7%92%D7%9F+4%E2%80%935&subject=%D7%9E%D7%95%D7%93%D7%A2%D7%95%D7%AA+%D7%9C%D7%A6%D7%9C%D7%99%D7%9C&level=%D7%91%D7%A1%D7%99%D7%A1",
+      "level": "בסיס",
+      "slugs": [
+        "clap-for-rhyme-q3",
+        "first-sound-odd-one-out-t18",
+        "first-sound-pairs-n4",
+        "first-sound-train-n4",
+        "kindergarten-puppet-name-parcels",
+        "kindergarten-sound-lost-property",
+        "kindergarten-sound-orchestra-conductor",
+        "kindergarten-word-echo-kitchen",
+        "rhyme-basket-game-q3",
+        "syllable-claps-compare-tb",
+        "syllable-claps-count-tb",
+        "syllable-hoops-jump-game-t1"
+      ],
+      "acceptedSlugs": [
+        "first-sound-odd-one-out-t18",
+        "first-sound-pairs-n4",
+        "first-sound-train-n4",
+        "kindergarten-puppet-name-parcels",
+        "kindergarten-sound-lost-property",
+        "kindergarten-sound-orchestra-conductor",
+        "kindergarten-word-echo-kitchen",
+        "syllable-claps-compare-tb",
+        "syllable-claps-count-tb",
+        "syllable-hoops-jump-game-t1"
+      ]
+    },
+    {
+      "url": "https://kitaalef.com/worksheets?band=%D7%92%D7%9F+4%E2%80%935&subject=%D7%9E%D7%95%D7%93%D7%A2%D7%95%D7%AA+%D7%9C%D7%A6%D7%9C%D7%99%D7%9C&level=%D7%91%D7%99%D7%A0%D7%99%D7%99%D7%9D",
+      "level": "ביניים",
+      "slugs": [
+        "clap-for-rhyme-q3",
+        "first-sound-odd-one-out-t18",
+        "first-sound-pairs-n4",
+        "first-sound-train-n4",
+        "kindergarten-puppet-name-parcels",
+        "kindergarten-sound-lost-property",
+        "kindergarten-sound-orchestra-conductor",
+        "kindergarten-word-echo-kitchen",
+        "rhyme-basket-game-q3",
+        "syllable-claps-compare-tb",
+        "syllable-claps-count-tb",
+        "syllable-hoops-jump-game-t1"
+      ],
+      "acceptedSlugs": [
+        "first-sound-odd-one-out-t18",
+        "first-sound-pairs-n4",
+        "first-sound-train-n4",
+        "kindergarten-puppet-name-parcels",
+        "kindergarten-sound-lost-property",
+        "kindergarten-sound-orchestra-conductor",
+        "kindergarten-word-echo-kitchen",
+        "syllable-claps-compare-tb",
+        "syllable-claps-count-tb",
+        "syllable-hoops-jump-game-t1"
+      ]
+    },
+    {
+      "url": "https://kitaalef.com/worksheets?band=%D7%92%D7%9F+4%E2%80%935&subject=%D7%9E%D7%95%D7%93%D7%A2%D7%95%D7%AA+%D7%9C%D7%A6%D7%9C%D7%99%D7%9C&level=%D7%99%D7%99%D7%A9%D7%95%D7%9D",
+      "level": "יישום",
+      "slugs": [
+        "clap-for-rhyme-q3",
+        "first-sound-odd-one-out-t18",
+        "first-sound-pairs-n4",
+        "first-sound-train-n4",
+        "kindergarten-puppet-name-parcels",
+        "kindergarten-sound-lost-property",
+        "kindergarten-sound-orchestra-conductor",
+        "kindergarten-word-echo-kitchen",
+        "repair-the-rhyme",
+        "rhyme-basket-game-q3",
+        "rhyme-picnic",
+        "syllable-claps-compare-tb",
+        "syllable-claps-count-tb",
+        "syllable-hoops-jump-game-t1"
+      ],
+      "acceptedSlugs": [
+        "first-sound-odd-one-out-t18",
+        "first-sound-pairs-n4",
+        "first-sound-train-n4",
+        "kindergarten-puppet-name-parcels",
+        "kindergarten-sound-lost-property",
+        "kindergarten-sound-orchestra-conductor",
+        "kindergarten-word-echo-kitchen",
+        "syllable-claps-compare-tb",
+        "syllable-claps-count-tb",
+        "syllable-hoops-jump-game-t1"
+      ]
+    },
+    {
+      "url": "https://kitaalef.com/worksheets?band=%D7%92%D7%9F+4%E2%80%935&subject=%D7%9E%D7%95%D7%93%D7%A2%D7%95%D7%AA+%D7%9C%D7%A6%D7%9C%D7%99%D7%9C&level=%D7%94%D7%A2%D7%9E%D7%A7%D7%94",
+      "level": "העמקה",
+      "slugs": [
+        "clap-for-rhyme-q3",
+        "first-sound-odd-one-out-t18",
+        "first-sound-pairs-n4",
+        "first-sound-train-n4",
+        "kindergarten-puppet-name-parcels",
+        "kindergarten-sound-lost-property",
+        "kindergarten-sound-orchestra-conductor",
+        "kindergarten-word-echo-kitchen",
+        "rhyme-basket-game-q3",
+        "syllable-claps-compare-tb",
+        "syllable-claps-count-tb",
+        "syllable-hoops-jump-game-t1"
+      ],
+      "acceptedSlugs": [
+        "first-sound-odd-one-out-t18",
+        "first-sound-pairs-n4",
+        "first-sound-train-n4",
+        "kindergarten-puppet-name-parcels",
+        "kindergarten-sound-lost-property",
+        "kindergarten-sound-orchestra-conductor",
+        "kindergarten-word-echo-kitchen",
+        "syllable-claps-compare-tb",
+        "syllable-claps-count-tb",
+        "syllable-hoops-jump-game-t1"
+      ]
+    }
+  ],
+  "worksheets": [
+    {
+      "slug": "syllable-claps-count-tb",
+      "level": "מדורג",
+      "tasks": 4,
+      "pages": 2,
+      "canonical": "https://kitaalef.com/worksheets/syllable-claps-count-tb",
+      "expectedConcepts": [
+        "2",
+        "3",
+        "מטריה",
+        "פרפר"
+      ],
+      "signedContentHash": "e1cc1400d807d602618fa167133f21f55edb2ab5b2eea40620abeea99d766f12",
+      "previewHash": "ec46a2d4122df0a7f554d8475dbfa621c0b737a9dd11f0c90519f46e9b153654",
+      "bodyPixelDifference": 0.41
+    },
+    {
+      "slug": "syllable-claps-compare-tb",
+      "level": "מדורג",
+      "tasks": 4,
+      "pages": 2,
+      "canonical": "https://kitaalef.com/worksheets/syllable-claps-compare-tb",
+      "expectedConcepts": [
+        "1",
+        "3",
+        "עגבניה",
+        "2"
+      ],
+      "signedContentHash": "26d4add8bf5a35b78a0821e134e27793263a53d3b2ae477a2cf770fc0fa8cb45",
+      "previewHash": "dc94defd9f002d7120a8d4bd41071f689afd30d095b1b1b0f03dbfaf555a8141",
+      "bodyPixelDifference": 0.409
+    },
+    {
+      "slug": "syllable-hoops-jump-game-t1",
+      "level": "מדורג",
+      "tasks": 4,
+      "pages": 2,
+      "canonical": "https://kitaalef.com/worksheets/syllable-hoops-jump-game-t1",
+      "expectedConcepts": [
+        "2",
+        "3",
+        "פרח",
+        "ארבע מחיאות"
+      ],
+      "signedContentHash": "4173a5e7064a1499cdd490e5818f58af6bde16981f98d7e3d9ed707a6bc6e8a0",
+      "previewHash": "52c1a57952b7e4ba2b79a853880d49ff49cd66e719b945397c1af8ea9725f93b",
+      "bodyPixelDifference": 0.494
+    },
+    {
+      "slug": "first-sound-pairs-n4",
+      "level": "מדורג",
+      "tasks": 4,
+      "pages": 2,
+      "canonical": "https://kitaalef.com/worksheets/first-sound-pairs-n4",
+      "expectedConcepts": [
+        "ממם",
+        "ספר",
+        "דג עם דלי, שמש עם שולחן",
+        "ששש"
+      ],
+      "signedContentHash": "0589ca989dd15dd55891928164c07c082e8266e77e3761df8c500306429ec5c1",
+      "previewHash": "59c958fcde9c2d71c12a5c73a710163561df9e9afc79352c89d9d8fe3cf52b44",
+      "bodyPixelDifference": 0.698
+    },
+    {
+      "slug": "first-sound-train-n4",
+      "level": "מדורג",
+      "tasks": 4,
+      "pages": 2,
+      "canonical": "https://kitaalef.com/worksheets/first-sound-train-n4",
+      "expectedConcepts": [
+        "סבתא",
+        "3",
+        "שמש",
+        "מלון"
+      ],
+      "signedContentHash": "4992560633d26b048ce819f38b103a4887056fd5a049d4e7a8f2066893c3a6dd",
+      "previewHash": "a88d031375881fb52155c608b4f8120f14e909cc771619b48c799356ea76a8d2",
+      "bodyPixelDifference": 0.57
+    },
+    {
+      "slug": "first-sound-odd-one-out-t18",
+      "level": "מדורג",
+      "tasks": 4,
+      "pages": 2,
+      "canonical": "https://kitaalef.com/worksheets/first-sound-odd-one-out-t18",
+      "expectedConcepts": [
+        "ססס",
+        "שעון",
+        "ספה",
+        "3"
+      ],
+      "signedContentHash": "4d3590a521958755477153e9b7c01cdba6a58211ffec1902ae3fd6c40db61875",
+      "previewHash": "e7d92fd68d0b9cbd076fe06e1892b5c4bef7c216590b124bf69d7f5a7e9ef091",
+      "bodyPixelDifference": 0.56
+    },
+    {
+      "slug": "kindergarten-puppet-name-parcels",
+      "level": "מדורג",
+      "tasks": 4,
+      "pages": 2,
+      "canonical": "https://kitaalef.com/worksheets/kindergarten-puppet-name-parcels",
+      "expectedConcepts": [
+        "נקודה אחת",
+        "נועה בבית עם שתי נקודות",
+        "יונתן",
+        "גם שי מגיע"
+      ],
+      "signedContentHash": "f9ec42c9474a77ce98bc788b25ca2c128c136de6ec7b869eb5cd23ea33abc22c",
+      "previewHash": "99c48994574b7f2bb0bea6331bcf76e7eef3c51f36fddcdc0d4868b50bd1b288",
+      "bodyPixelDifference": 0.801
+    },
+    {
+      "slug": "kindergarten-word-echo-kitchen",
+      "level": "מדורג",
+      "tasks": 4,
+      "pages": 2,
+      "canonical": "https://kitaalef.com/worksheets/kindergarten-word-echo-kitchen",
+      "expectedConcepts": [
+        "לחם",
+        "למזוג חלב",
+        "בננה",
+        "ההזמנה היא מלח"
+      ],
+      "signedContentHash": "6a4009fd9a548061cf0bbbe105c0a9286ef2cc0a1f5ebdbf6e0ea40fb0e88f12",
+      "previewHash": "6d72943ec541f5793b6c8259bfcbf1882e0704aad19bf36ee87ffbaee5a87c8f",
+      "bodyPixelDifference": 0.771
+    },
+    {
+      "slug": "kindergarten-sound-lost-property",
+      "level": "מדורג",
+      "tasks": 4,
+      "pages": 2,
+      "canonical": "https://kitaalef.com/worksheets/kindergarten-sound-lost-property",
+      "expectedConcepts": [
+        "ספל",
+        "מסרק ומפתח",
+        "מחזירים מפתח",
+        "ס אחרי מ"
+      ],
+      "signedContentHash": "94cfc28109771acfff100e9e08e51fb2bd611d5d97f7141aa80948b6988084e1",
+      "previewHash": "17fe47caad27743fb470b461fd1506ec541ee0cfa72261123cb160dcfd74c34f",
+      "bodyPixelDifference": 0.856
+    },
+    {
+      "slug": "kindergarten-sound-orchestra-conductor",
+      "level": "מדורג",
+      "tasks": 4,
+      "pages": 2,
+      "canonical": "https://kitaalef.com/worksheets/kindergarten-sound-orchestra-conductor",
+      "expectedConcepts": [
+        "בשיר ובשוק",
+        "מקישים בלוח ובלימון",
+        "בלב מרימים יד, בשק מקישים ובגג מחכים",
+        "שמש, לחם, דג"
+      ],
+      "signedContentHash": "2c714992d6b6959c96bd4ec0fc2bd37d7e0ce83d6daf777609a949f39e801e81",
+      "previewHash": "3ab32f39800bef7947b6965e0b1caddab2a3b2e78946712f1e58373bcb76099e",
+      "bodyPixelDifference": 0.816
+    }
+  ],
+  "guest": 401,
+  "crossAccount": 403,
+  "qr": [
+    {
+      "url": "https://kitaalef.com/worksheets/first-sound-odd-one-out-t18",
+      "page": 1
+    },
+    {
+      "url": "https://kitaalef.com/worksheets/first-sound-odd-one-out-t18",
+      "page": 2
+    },
+    {
+      "url": "https://kitaalef.com/worksheets/first-sound-pairs-n4",
+      "page": 1
+    },
+    {
+      "url": "https://kitaalef.com/worksheets/first-sound-pairs-n4",
+      "page": 2
+    },
+    {
+      "url": "https://kitaalef.com/worksheets/first-sound-train-n4",
+      "page": 1
+    },
+    {
+      "url": "https://kitaalef.com/worksheets/first-sound-train-n4",
+      "page": 2
+    },
+    {
+      "url": "https://kitaalef.com/worksheets/kindergarten-puppet-name-parcels",
+      "page": 1
+    },
+    {
+      "url": "https://kitaalef.com/worksheets/kindergarten-puppet-name-parcels",
+      "page": 2
+    },
+    {
+      "url": "https://kitaalef.com/worksheets/kindergarten-sound-lost-property",
+      "page": 1
+    },
+    {
+      "url": "https://kitaalef.com/worksheets/kindergarten-sound-lost-property",
+      "page": 2
+    },
+    {
+      "url": "https://kitaalef.com/worksheets/kindergarten-sound-orchestra-conductor",
+      "page": 1
+    },
+    {
+      "url": "https://kitaalef.com/worksheets/kindergarten-sound-orchestra-conductor",
+      "page": 2
+    },
+    {
+      "url": "https://kitaalef.com/worksheets/kindergarten-word-echo-kitchen",
+      "page": 1
+    },
+    {
+      "url": "https://kitaalef.com/worksheets/kindergarten-word-echo-kitchen",
+      "page": 2
+    },
+    {
+      "url": "https://kitaalef.com/worksheets/syllable-claps-compare-tb",
+      "page": 1
+    },
+    {
+      "url": "https://kitaalef.com/worksheets/syllable-claps-compare-tb",
+      "page": 2
+    },
+    {
+      "url": "https://kitaalef.com/worksheets/syllable-claps-count-tb",
+      "page": 1
+    },
+    {
+      "url": "https://kitaalef.com/worksheets/syllable-claps-count-tb",
+      "page": 2
+    },
+    {
+      "url": "https://kitaalef.com/worksheets/syllable-hoops-jump-game-t1",
+      "page": 1
+    },
+    {
+      "url": "https://kitaalef.com/worksheets/syllable-hoops-jump-game-t1",
+      "page": 2
+    }
+  ],
+  "viewports": [
+    {
+      "width": 320,
+      "results": 14,
+      "rtl": true,
+      "anonymousPreview": true,
+      "keyboardZoomAndFocus": true,
+      "saveRequiresAuth": true,
+      "keyboardRetry": true
+    },
+    {
+      "width": 390,
+      "results": 14,
+      "rtl": true,
+      "anonymousPreview": true,
+      "keyboardZoomAndFocus": true,
+      "saveRequiresAuth": true
+    },
+    {
+      "width": 430,
+      "results": 14,
+      "rtl": true,
+      "anonymousPreview": true,
+      "keyboardZoomAndFocus": true,
+      "saveRequiresAuth": true
+    },
+    {
+      "width": 768,
+      "results": 14,
+      "rtl": true,
+      "anonymousPreview": true,
+      "keyboardZoomAndFocus": true,
+      "saveRequiresAuth": true
+    },
+    {
+      "width": 1440,
+      "results": 14,
+      "rtl": true,
+      "anonymousPreview": true,
+      "keyboardZoomAndFocus": true,
+      "saveRequiresAuth": true
+    }
+  ],
+  "axe": [
+    {
+      "path": "/worksheets?band=%D7%92%D7%9F+4%E2%80%935&subject=%D7%9E%D7%95%D7%93%D7%A2%D7%95%D7%AA+%D7%9C%D7%A6%D7%9C%D7%99%D7%9C",
+      "engine": {
+        "name": "axe-core",
+        "version": "4.14.1"
+      },
+      "passed": 28,
+      "violations": [],
+      "manualReview": [
+        "color-contrast",
+        "label-content-name-mismatch"
+      ]
+    },
+    {
+      "path": "/worksheets/kindergarten-puppet-name-parcels",
+      "engine": {
+        "name": "axe-core",
+        "version": "4.14.1"
+      },
+      "passed": 26,
+      "violations": [],
+      "manualReview": [
+        "color-contrast",
+        "label-content-name-mismatch"
+      ]
+    },
+    {
+      "path": "/learn/clap-syllables-in-names",
+      "engine": {
+        "name": "axe-core",
+        "version": "4.14.1"
+      },
+      "passed": 26,
+      "violations": [],
+      "manualReview": [
+        "color-contrast",
+        "label-content-name-mismatch"
+      ]
+    }
+  ],
+  "standalone": [
+    {
+      "name": "installed-pwa-navigation",
+      "url": "https://kitaalef.com/worksheets?band=%D7%92%D7%9F+4%E2%80%935&subject=%D7%9E%D7%95%D7%93%D7%A2%D7%95%D7%AA+%D7%9C%D7%A6%D7%9C%D7%99%D7%9C",
+      "width": 500,
+      "standalone": true
+    },
+    {
+      "name": "installed-pwa-worksheet",
+      "url": "https://kitaalef.com/worksheets/kindergarten-puppet-name-parcels",
+      "width": 500,
+      "standalone": true
+    },
+    {
+      "name": "installed-pwa-registration",
+      "url": "https://kitaalef.com/worksheets/kindergarten-puppet-name-parcels",
+      "width": 500,
+      "standalone": true
+    }
+  ],
+  "offlineFallback": true,
+  "sitemaps": {
+    "checkedUTC": "2026-12-10T15:53:21.578883+00:00",
+    "validated": [
+      {
+        "url": "https://kitaalef.com/sitemap.xml",
+        "schema": "siteindex.xsd",
+        "result": "pass"
+      },
+      {
+        "url": "https://kitaalef.com/sitemaps/site.xml",
+        "entries": 25,
+        "result": "pass",
+        "schema": "sitemap.xsd + news + XHTML alternate links"
+      },
+      {
+        "url": "https://kitaalef.com/sitemaps/learning.xml",
+        "entries": 2011,
+        "result": "pass",
+        "schema": "sitemap.xsd + news + XHTML alternate links"
+      },
+      {
+        "url": "https://kitaalef.com/sitemaps/worksheets.xml",
+        "entries": 5623,
+        "result": "pass",
+        "schema": "sitemap.xsd + news + XHTML alternate links"
+      },
+      {
+        "url": "https://kitaalef.com/sitemaps/kindergarten.xml",
+        "entries": 402,
+        "result": "pass",
+        "schema": "sitemap.xsd + news + XHTML alternate links"
+      },
+      {
+        "url": "https://kitaalef.com/sitemaps/teachers.xml",
+        "entries": 7,
+        "result": "pass",
+        "schema": "sitemap.xsd + news + XHTML alternate links"
+      },
+      {
+        "url": "https://kitaalef.com/sitemaps/parents.xml",
+        "entries": 1,
+        "result": "pass",
+        "schema": "sitemap.xsd + news + XHTML alternate links"
+      },
+      {
+        "url": "https://kitaalef.com/sitemaps/students.xml",
+        "entries": 1,
+        "result": "pass",
+        "schema": "sitemap.xsd + news + XHTML alternate links"
+      },
+      {
+        "url": "https://kitaalef.com/sitemaps/exams.xml",
+        "entries": 2,
+        "result": "pass",
+        "schema": "sitemap.xsd + news + XHTML alternate links"
+      },
+      {
+        "url": "https://kitaalef.com/sitemaps/games.xml",
+        "entries": 32,
+        "result": "pass",
+        "schema": "sitemap.xsd + news + XHTML alternate links"
+      },
+      {
+        "url": "https://kitaalef.com/sitemaps/tools.xml",
+        "entries": 271,
+        "result": "pass",
+        "schema": "sitemap.xsd + news + XHTML alternate links"
+      },
+      {
+        "url": "https://kitaalef.com/sitemaps/calendar.xml",
+        "entries": 244,
+        "result": "pass",
+        "schema": "sitemap.xsd + news + XHTML alternate links"
+      },
+      {
+        "url": "https://kitaalef.com/sitemaps/magazine.xml",
+        "entries": 2245,
+        "result": "pass",
+        "schema": "sitemap.xsd + news + XHTML alternate links"
+      },
+      {
+        "url": "https://kitaalef.com/sitemaps/news.xml",
+        "entries": 2,
+        "result": "pass",
+        "schema": "sitemap.xsd + news + XHTML alternate links"
+      },
+      {
+        "url": "https://kitaalef.com/sitemaps/recent-news.xml",
+        "entries": 0,
+        "result": "empty news sitemap",
+        "schema": "urlset requires one URL",
+        "newestRssDate": "2026-12-04T04:30:05+00:00",
+        "providerGuidance": "https://developers.google.com/search/docs/crawling-indexing/sitemaps/news-sitemap"
+      },
+      {
+        "url": "https://kitaalef.com/sitemaps/languages.xml",
+        "entries": 6,
+        "result": "pass",
+        "schema": "sitemap.xsd + news + XHTML alternate links"
+      }
+    ]
+  },
+  "coverage": {
+    "total": 2548,
+    "satisfied": 1185,
+    "remaining": 1363,
+    "empty": 364
+  },
+  "allLevelUnionsChecked": 637,
+  "unionsAtMinimum": 321,
+  "awaitingCurriculumReview": 2287
+}
