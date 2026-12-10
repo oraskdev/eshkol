@@ -504,14 +504,14 @@
     },
     "calendarAndInstitutionPages": {
       "target": 300,
-      "verifiedProductionCount": 216,
-      "remaining": 84,
+      "verifiedProductionCount": 238,
+      "remaining": 62,
       "qualityVerification": "Count only verified public canonical pages. Directory records are tracked separately.",
       "dependencies": "Verified educational resources",
       "status": "in_progress",
       "productionEvidence": "https://kitaalef.com/api/editorial/progress",
       "nextAction": "Verify current production and complete remaining educational scope",
-      "lastCheckedAt": "2026-12-10T05:00Z"
+      "lastCheckedAt": "2026-12-10T08:10Z"
     }
   },
   "deployment": "dep-dc9ukvss728c738c5kqg",
@@ -1163,6 +1163,18 @@
       "merge": "16e2b5e",
       "scope": "22 official calendars: ten Mahat (technician/practical-engineer) state exam schedules for spring 2027, Yemin Orde youth village (academic, summer groups, ceremonies), Pardes beit midrash 5787/5788, Lookstein Mekorot, TAU international degrees and Name-Your-Hero essay contest, Fulbright Israel postdoc 2027, Azrieli international postdoc 2027, Rothberg Hebrew housing, Aardvark gap year; three entries dropped (Rothberg payment deadlines on unconfirmed Saturdays; Rothberg MA admissions and Fulbright master's rounds already past). DB maintenance restart at 02:20Z recovered by 02:27Z without intervention",
       "verified": "/calendars/mahat-software-engineering-spring-2027 (exam dates cross-checked against the gov.il PDF), /calendars/yvc-5787, /calendars/pardes-beit-midrash-5787, /calendars/fulbright-israel-postdoc-2027, /calendars/aardvark-gap-year-5787 200 and in sitemaps/calendar.xml; dropped slug 404; calendarAndInstitutionPages remaining 84 on release 16e2b5e"
+    },
+    {
+      "pr": "https://github.com/oraskdev/eshkol/pull/239",
+      "merge": "0094a9f",
+      "scope": "Tracker: calendar pages 216/300",
+      "verified": "merged after chromium CI success"
+    },
+    {
+      "pr": "https://github.com/oraskdev/eshkol/pull/240",
+      "merge": "ce3f9c3",
+      "scope": "22 official calendars: Ministry science olympiads (biology/chemistry, CS/math, physics/young team, biotech), StartCup, Star Challenge, middle-school science-tech events, RAMA Tnufa assessments (elementary, grade 9) and surveys, gifted identification and retest, Ron Vardi gifted centre grades 4/6, Bar-Ilan security-forces cohorts (3), Technion math placement courses, BGU Haredi mechina, Mahat HVAC/chemical/sound spring 2027, TAU medical innovation, Bloomfield Young Scientists; three entries dropped (Hebrew/Gregorian deadline contradiction, estimated-only exam dates, near-duplicate cohort)",
+      "verified": "/calendars/moe-olympiad-physics-young-team-2027, /calendars/rama-tnufa-elementary-5787, /calendars/moe-gifted-identification-5787, /calendars/young-scientists-bloomfield-2027, /calendars/bgu-haredi-mechina-5787 200 and in sitemaps/calendar.xml; dropped slug 404; calendarAndInstitutionPages remaining 62 on release ce3f9c3"
     }
   ],
   "hostingPlan": {
