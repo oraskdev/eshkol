@@ -9,7 +9,7 @@ import { categories } from "./editorial/categories";
 import type { Metadata } from "next";
 import { resources, centers } from "./learning/catalog";
 import { guides, guidePath, coverPath } from "./activity-guides";
-import { GRADE_PAGES, gradePath } from "./learning/grade-pages";
+import { GRADE_PAGES, GRADE_SUBJECTS, gradePath } from "./learning/grade-pages";
 import { gradeSubjectPages } from "./learning/grade-subjects";
 
 export const SITE = "https://kitaalef.com";
@@ -90,9 +90,15 @@ export function publicMetadata(
   };
 }
 
+// The browser's static catalogue can predate a grade hub enabled by published worksheets.
+const gradeSubjectRoutes = new Set(GRADE_PAGES.flatMap(grade =>
+  GRADE_SUBJECTS.map(subject => gradePath(grade) + "/" + subject.slug)
+));
+
 export function publicBrowsingPath(path: string) {
   return (
     PUBLIC_PATHS.includes(path) ||
+    gradeSubjectRoutes.has(path) ||
     /^\/(magazine|news|learn|worksheets)\/[a-z0-9-]{1,68}$/.test(path)
   );
 }
