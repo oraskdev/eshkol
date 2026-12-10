@@ -1,6 +1,6 @@
 """Verify age-matched, source-backed coverage against distinct canonical worksheet URLs."""
 import argparse
-from collections import Counter
+from collections import defaultdict
 from datetime import datetime, timezone
 import json
 from pathlib import Path
@@ -47,17 +47,30 @@ def reconcile(origin):
     eligible = inventory["eligibleSubjectsByBand"]
     levels = inventory["levels"]
     assert levels and all(levels) and len(set(levels)) == len(levels)
-    counts = Counter()
+    cell_urls = defaultdict(set)
+    pair_urls = defaultdict(set)
     for row in rows:
+        url = SITE + "/worksheets/" + row["slug"]
         for band, subjects in eligible.items():
             if age_matches(row["band"], band):
                 for subject in set(subjects).intersection(row["subjects"]):
-                    for level in {"", *row["levels"]}:
-                        counts[band, subject, level] += 1
-    cells = [[band, subject, level, counts[band, subject, level]]
-             for band, subjects in eligible.items() for subject in subjects for level in levels]
-    all_levels = [[band, subject, counts[band, subject, ""]]
-                  for band, subjects in eligible.items() for subject in subjects]
+                    pair_urls[band, subject].add(url)
+                    for level in set(row["levels"]).intersection(levels):
+                        cell_urls[band, subject, level].add(url)
+
+    cells = []
+    all_levels = []
+    for band, subjects in eligible.items():
+        for subject in subjects:
+            union = set()
+            for level in levels:
+                urls = cell_urls[band, subject, level]
+                cells.append([band, subject, level, len(urls)])
+                union.update(urls)
+            direct = pair_urls[band, subject]
+            if union != direct:
+                raise RuntimeError(f"All-level URL mismatch for {band}/{subject}: {sorted(direct ^ union)}")
+            all_levels.append([band, subject, len(union)])
     passed = sum(cell[3] >= inventory["minimum"] for cell in cells)
     empty = sum(cell[3] == 0 for cell in cells)
     assert len(all_levels) == inventory["eligiblePairCount"]
@@ -70,6 +83,8 @@ def reconcile(origin):
         "uniqueWorksheets": len(slugs), "total": len(cells), "passed": passed,
         "below": len(cells) - passed, "empty": empty,
         "bands": list(eligible), "subjects": inventory["subjects"], "levels": levels,
+        "allLevelUnionsChecked": len(all_levels),
+        "allLevelUnionsAtMinimum": sum(row[2] >= inventory["minimum"] for row in all_levels),
         "eligiblePairCount": len(all_levels), "eligibleSubjectsByBand": eligible,
         "fields": ["band", "subject", "level", "uniqueWorksheets"], "cells": cells,
         "allLevelsFields": ["band", "subject", "uniqueWorksheets"], "allLevels": all_levels,
