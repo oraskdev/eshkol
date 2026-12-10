@@ -3,6 +3,7 @@ import { useT } from "@/lib/i18n/client";
 import Link from "next/link";
 import { usePathname } from "next/navigation";
 import { useEffect, useRef, useState } from "react";
+import { splitLocale } from "@/lib/i18n/config";
 import { publicBrowsingPath } from "@/lib/public-site";
 import { consentCookie, consentEvent, readTrafficChoice, settingsEvent, type TrafficChoice } from "@/lib/site-preferences";
 
@@ -20,6 +21,7 @@ export function CookieSettingsButton() {
 }
 
 export function SitePreferences() {
+  const t = useT();
   const path = usePathname();
   const dialog = useRef<HTMLDialogElement>(null);
   const [selected, setSelected] = useState<Setting[]>([]);
@@ -53,26 +55,26 @@ export function SitePreferences() {
     setChoice(next); window.dispatchEvent(new Event(consentEvent)); dialog.current?.close();
   }
   const actions = <div className="consent-actions">
-    <button onClick={() => saveConsent("essential")}>חיוניות בלבד</button>
-    <button onClick={() => saveConsent("allow")}>אישור מדידת תנועה</button>
+    <button onClick={() => saveConsent("essential")}>{t("חיוניות בלבד")}</button>
+    <button onClick={() => saveConsent("allow")}>{t("אישור מדידת תנועה")}</button>
   </div>;
   return <div data-no-nikud>
-    <button className="access-launch" onClick={() => open("access")} aria-haspopup="dialog" aria-label="תפריט נגישות והגדרות עוגיות"><span aria-hidden>◐</span> נגישות</button>
-    {ready && !choice && publicBrowsingPath(path) && <aside className="consent-notice" aria-label="בחירה בעוגיות">
-      <strong>הבחירה שלכם בעוגיות</strong>
-      <p>עוגיות חיוניות מאפשרות כניסה ושמירת העדפות. באישורכם נמדוד ביקורים בדפים הציבוריים כדי לשפר אותם. <Link href="/cookies">פרטי המדידה</Link></p>
+    <button className="access-launch" onClick={() => open("access")} aria-haspopup="dialog" aria-label={t("תפריט נגישות והגדרות עוגיות")}><span aria-hidden>◐</span> {t("נגישות")}</button>
+    {ready && !choice && publicBrowsingPath(splitLocale(path)[1]) && <aside className="consent-notice" aria-label={t("בחירה בעוגיות")}>
+      <strong>{t("הבחירה שלכם בעוגיות")}</strong>
+      <p>{t("עוגיות חיוניות מאפשרות כניסה ושמירת העדפות. באישורכם נמדוד ביקורים בדפים הציבוריים כדי לשפר אותם.")} <Link href="/cookies">{t("פרטי המדידה")}</Link></p>
       {actions}
     </aside>}
     <dialog className="site-prefs" ref={dialog} aria-labelledby="prefs-title">
-      <div className="prefs-head"><h2 id="prefs-title">{tab === "access" ? "תפריט נגישות" : "הגדרות עוגיות"}</h2><button aria-label="סגירה" onClick={() => dialog.current?.close()}>×</button></div>
+      <div className="prefs-head"><h2 id="prefs-title">{t(tab === "access" ? "תפריט נגישות" : "הגדרות עוגיות")}</h2><button aria-label={t("סגירה")} onClick={() => dialog.current?.close()}>×</button></div>
       {tab === "access" ? <>
-        {options.map(([key,label]) => <label key={key}><input type="checkbox" checked={selected.includes(key)} onChange={e => saveSettings(e.target.checked ? [...selected,key] : selected.filter(k => k !== key))} />{label}</label>)}
-        <button className="settings-link" onClick={() => saveSettings([])}>איפוס ההתאמות</button>
-        <Link href="/accessibility" onClick={() => dialog.current?.close()}>הצהרת נגישות ופנייה לעזרה</Link>
-        <button className="settings-link" onClick={() => setTab("cookies")}>הגדרות עוגיות</button>
+        {options.map(([key,label]) => <label key={key}><input type="checkbox" checked={selected.includes(key)} onChange={e => saveSettings(e.target.checked ? [...selected,key] : selected.filter(k => k !== key))} />{t(label)}</label>)}
+        <button className="settings-link" onClick={() => saveSettings([])}>{t("איפוס ההתאמות")}</button>
+        <Link href="/accessibility" onClick={() => dialog.current?.close()}>{t("הצהרת נגישות ופנייה לעזרה")}</Link>
+        <button className="settings-link" onClick={() => setTab("cookies")}>{t("הגדרות עוגיות")}</button>
       </> : <>
-        <p>העדפה נוכחית: {choice === "allow" ? "מדידת תנועה מאושרת" : "חיוניות בלבד"}. אפשר לשנות את הבחירה בכל עת.</p>
-        <Link href="/cookies" onClick={() => dialog.current?.close()}>מדיניות העוגיות</Link>{actions}
+        <p>{t("העדפה נוכחית")}: {t(choice === "allow" ? "מדידת תנועה מאושרת" : "חיוניות בלבד")}. {t("אפשר לשנות את הבחירה בכל עת.")}</p>
+        <Link href="/cookies" onClick={() => dialog.current?.close()}>{t("מדיניות העוגיות")}</Link>{actions}
       </>}
     </dialog>
   </div>;
