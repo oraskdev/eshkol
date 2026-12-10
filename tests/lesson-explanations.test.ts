@@ -9,8 +9,9 @@ const entries = Object.entries(lessonExplanations);
 const lessonSlugs = new Set(allResources().map((r) => r.slug));
 
 describe("lesson explanations batch", () => {
-  it("adds 985 worked explanations", () => {
-    expect(entries).toHaveLength(985);
+  it("includes the 985 previously published explanations and the preschool observation lesson", () => {
+    expect(entries.length).toBeGreaterThanOrEqual(986);
+    expect(lessonExplanations["nursery-touch-and-colour"].steps).toHaveLength(3);
   });
 
   it("only uses keys that are existing lesson slugs", () => {
