@@ -63,3 +63,7 @@ The live directory contains 240 institutional and calendar pages. Event and date
 ## Measurement practice
 
 Three existing measurement lessons now contain twelve additional worked exercises. The signed lesson PDFs include questions and reasoned solutions. [Production report and verification](KitaAlef-DISPLACEMENT-PRACTICE-2026-12-10.md)
+
+## Current and next institutional dates
+
+Three source-verified university calendars bring the published inventory to 243. All 243 pages support current and next periods. National calendar counts use published dates. [Production measurements and evidence](KitaAlef-CALENDAR-OUTLOOK-2026-12-10.md)
