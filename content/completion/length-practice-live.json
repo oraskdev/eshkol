@@ -1,0 +1,461 @@
+{
+  "release": "c8a6cfcc45f0bf6225485d4175f914c4def0c38d",
+  "verifiedAt": "2026-12-10T19:24:59.417741+00:00",
+  "deployment": {
+    "release": "c8a6cfcc45f0bf6225485d4175f914c4def0c38d",
+    "status": "live",
+    "id": "dep-dcdfgvoae00c73a6h2ag"
+  },
+  "productPR": "https://github.com/oraskdev/eshkol/pull/276",
+  "handoffPR": "https://github.com/oraskdev/eshkol/pull/275",
+  "ciRun": "https://github.com/oraskdev/eshkol/actions/runs/48621427300/job/149420449021",
+  "unitTests": 1149,
+  "testSuites": 55,
+  "typeCheck": "passed",
+  "sources": [
+    {
+      "url": "https://ies.ed.gov/ncee/WWC/Docs/PracticeGuide/early_math_pg_111313.pdf",
+      "sha256": "2cb8b9d2e406c72107c435bbbecf6a6f7101cb1e07cefb1fd8dd96f59aeb03bf",
+      "excerpt": "nderstanding of measurement by teaching them to make direct comparisons and to use both informal or nonstandard (e.g., the child’s hand or foot) and formal or standard (e.g., a ruler) units and tools. • Help children to collect and organize information, and then teach them to represent that informat"
+    },
+    {
+      "url": "https://www.gov.uk/government/publications/national-curriculum-in-england-mathematics-programmes-of-study/national-curriculum-in-england-mathematics-programmes-of-study",
+      "sha256": "016a903fb3bf0c067abfd7c541831eaeff551c972dd2079e3e148d7d06920aa1",
+      "excerpt": "ection (m/cm); mass (kg/g); temperature (°C); capacity (litres/ml) to the nearest appropriate unit, using rulers, scales, thermometers and measuring vessels\\u003c/li\\u003e\\n \\u003cli\\u003ecompare and order lengths, mass, volume/capacity and record the results using \\u0026gt;, \\u0026lt; and =\\u003c/"
+    }
+  ],
+  "signedPrintChecks": [
+    {
+      "url": "https://kitaalef.com/learn/grade-one-repeat-a-length-unit",
+      "answers": [
+        "8 משבצות",
+        "6 כרטיסים",
+        "8 משבצות",
+        "3 כרטיסים גדולים"
+      ],
+      "pages": 4,
+      "watermarkOpacity": 0.09,
+      "watermarkRegionDifference": 4.733,
+      "verifiedPrompts": 4,
+      "verifiedSolutions": 4,
+      "anonymousDownload": 401,
+      "anonymousSignedURL": 401,
+      "firstPageWebpDifference": 2.198,
+      "pdfSHA256": "d36ea77e6e92bd5dbe911ff3d29288323b9626e5a2f56b70bf4a0b45188a0bc6",
+      "previewSHA256": "4b83f9ed87f12c22eaef3df74956d49b864788eb002f777d59dd2bbb5a959ada"
+    },
+    {
+      "url": "https://kitaalef.com/learn/offset-ruler-length",
+      "answers": [
+        "7 ס״מ",
+        "סימון 3",
+        "2 ס״מ",
+        "4 ס״מ"
+      ],
+      "pages": 4,
+      "watermarkOpacity": 0.09,
+      "watermarkRegionDifference": 3.046,
+      "verifiedPrompts": 4,
+      "verifiedSolutions": 4,
+      "anonymousDownload": 401,
+      "anonymousSignedURL": 401,
+      "firstPageWebpDifference": 1.975,
+      "pdfSHA256": "bf47a6a3d4f3b4a6505ec082816fdad0cfad366a51238ce60f9e5337dc40b78d",
+      "previewSHA256": "438719be6d027051e2cfa8ac6b724c8488116522d2e29a2e70e83cda5ae7eaec"
+    }
+  ],
+  "decodedFooters": [
+    {
+      "url": "https://kitaalef.com/learn/grade-one-repeat-a-length-unit",
+      "page": 1
+    },
+    {
+      "url": "https://kitaalef.com/learn/grade-one-repeat-a-length-unit",
+      "page": 2
+    },
+    {
+      "url": "https://kitaalef.com/learn/grade-one-repeat-a-length-unit",
+      "page": 3
+    },
+    {
+      "url": "https://kitaalef.com/learn/grade-one-repeat-a-length-unit",
+      "page": 4
+    },
+    {
+      "url": "https://kitaalef.com/learn/offset-ruler-length",
+      "page": 1
+    },
+    {
+      "url": "https://kitaalef.com/learn/offset-ruler-length",
+      "page": 2
+    },
+    {
+      "url": "https://kitaalef.com/learn/offset-ruler-length",
+      "page": 3
+    },
+    {
+      "url": "https://kitaalef.com/learn/offset-ruler-length",
+      "page": 4
+    }
+  ],
+  "publicLessons": {
+    "checks": [
+      {
+        "slug": "grade-one-repeat-a-length-unit",
+        "width": 320,
+        "publicQuestions": 4,
+        "readableAtViewportCenter": 4
+      },
+      {
+        "slug": "grade-one-repeat-a-length-unit",
+        "width": 390,
+        "publicQuestions": 4,
+        "readableAtViewportCenter": 4
+      },
+      {
+        "slug": "grade-one-repeat-a-length-unit",
+        "width": 430,
+        "publicQuestions": 4,
+        "readableAtViewportCenter": 4
+      },
+      {
+        "slug": "grade-one-repeat-a-length-unit",
+        "width": 768,
+        "publicQuestions": 4,
+        "readableAtViewportCenter": 4
+      },
+      {
+        "slug": "grade-one-repeat-a-length-unit",
+        "width": 1440,
+        "publicQuestions": 4,
+        "readableAtViewportCenter": 4
+      },
+      {
+        "slug": "offset-ruler-length",
+        "width": 320,
+        "publicQuestions": 4,
+        "readableAtViewportCenter": 4
+      },
+      {
+        "slug": "offset-ruler-length",
+        "width": 390,
+        "publicQuestions": 4,
+        "readableAtViewportCenter": 4
+      },
+      {
+        "slug": "offset-ruler-length",
+        "width": 430,
+        "publicQuestions": 4,
+        "readableAtViewportCenter": 4
+      },
+      {
+        "slug": "offset-ruler-length",
+        "width": 768,
+        "publicQuestions": 4,
+        "readableAtViewportCenter": 4
+      },
+      {
+        "slug": "offset-ruler-length",
+        "width": 1440,
+        "publicQuestions": 4,
+        "readableAtViewportCenter": 4
+      }
+    ],
+    "audits": [
+      {
+        "slug": "grade-one-repeat-a-length-unit",
+        "passes": 4,
+        "violations": []
+      },
+      {
+        "slug": "offset-ruler-length",
+        "passes": 4,
+        "violations": []
+      }
+    ]
+  },
+  "publicTool": {
+    "widths": [
+      320,
+      390,
+      430,
+      768,
+      1440
+    ],
+    "violations": 0,
+    "exampleCorrect": true,
+    "signedInMobileCalculation": true
+  },
+  "calculatorActions": {
+    "authenticatedExamples": {
+      "12,5,10": "אורך הרצועה 7 ס״מ. הקצה השני יגיע לסימון 3 ס״מ.",
+      "3,9,7": "אורך הרצועה 6 ס״מ. הקצה השני יגיע לסימון 13 ס״מ.",
+      "9,2,7": "אורך הרצועה 7 ס״מ. הקצה השני יגיע לסימון 0 ס״מ."
+    },
+    "guest": 401,
+    "zeroLength": 400,
+    "outsideScaleExplained": true
+  },
+  "publicGates": {
+    "/admin/analytics/search": {
+      "http": 307,
+      "access": "sign-in required"
+    },
+    "/admin/growth": {
+      "http": 307,
+      "access": "sign-in required"
+    },
+    "/admin/growth/export": {
+      "http": 307,
+      "access": "sign-in required"
+    },
+    "/admin/growth/operations": {
+      "http": 307,
+      "access": "sign-in required"
+    },
+    "/admin/growth/previews": {
+      "http": 307,
+      "access": "sign-in required"
+    },
+    "/admin/growth/export?report=previews": {
+      "http": 307,
+      "access": "sign-in required"
+    },
+    "/api/editorial/progress": {
+      "http": 200,
+      "release": "c8a6cfcc45f0bf6225485d4175f914c4def0c38d",
+      "privateFieldsAbsent": true
+    },
+    "/api/health": {
+      "http": 200
+    },
+    "/robots.txt": {
+      "http": 200
+    },
+    "/rss/news.xml": {
+      "http": 200,
+      "bodyType": "application/xml; charset=utf-8"
+    },
+    "/rss/magazine.xml": {
+      "http": 200,
+      "bodyType": "application/xml; charset=utf-8"
+    },
+    "googlePropertyFile": {
+      "http": 200,
+      "matchesPublishedVerificationFile": true,
+      "urlIndexing": "unverified"
+    },
+    "indexNowOwnershipFile": {
+      "http": 200,
+      "matchesPublishedVerificationFile": true,
+      "urlIndexing": "unverified"
+    }
+  },
+  "ordinaryAccountBoundary": {
+    "context": "ordinary signed-in learning QA account",
+    "status": {
+      "/admin/growth": {
+        "http": 307,
+        "loginRequired": true
+      },
+      "/admin/growth/export?report=previews": {
+        "http": 307,
+        "loginRequired": true
+      }
+    }
+  },
+  "isolatedDashboardAndExport": {
+    "roles": {
+      "guest": [
+        307,
+        307
+      ],
+      "classroom": [
+        404,
+        403
+      ],
+      "super": [
+        200,
+        200
+      ]
+    },
+    "widths": [
+      320,
+      390,
+      430,
+      768,
+      1440
+    ],
+    "privateSuppressed": true
+  },
+  "installedApp": {
+    "release": "c8a6cfcc45f0bf6225485d4175f914c4def0c38d",
+    "manifestId": "https://kitaalef.com/",
+    "registration": {
+      "badgeCount": 0,
+      "fileHandlers": []
+    },
+    "pages": [
+      {
+        "name": "lesson",
+        "url": "https://kitaalef.com/learn/offset-ruler-length",
+        "width": 500,
+        "standalone": true
+      },
+      {
+        "name": "ruler",
+        "url": "https://kitaalef.com/tools/slide-a-ruler-strip",
+        "width": 500,
+        "standalone": true
+      },
+      {
+        "name": "sign-in",
+        "url": "https://kitaalef.com/tools/slide-a-ruler-strip",
+        "width": 500,
+        "standalone": true
+      }
+    ]
+  },
+  "sitemaps": [
+    {
+      "url": "https://kitaalef.com/sitemap.xml",
+      "schema": "siteindex.xsd",
+      "result": "pass"
+    },
+    {
+      "url": "https://kitaalef.com/sitemaps/site.xml",
+      "entries": 25,
+      "result": "pass",
+      "schema": "sitemap.xsd + news + XHTML alternate links"
+    },
+    {
+      "url": "https://kitaalef.com/sitemaps/learning.xml",
+      "entries": 2011,
+      "result": "pass",
+      "schema": "sitemap.xsd + news + XHTML alternate links"
+    },
+    {
+      "url": "https://kitaalef.com/sitemaps/worksheets.xml",
+      "entries": 5626,
+      "result": "pass",
+      "schema": "sitemap.xsd + news + XHTML alternate links"
+    },
+    {
+      "url": "https://kitaalef.com/sitemaps/kindergarten.xml",
+      "entries": 402,
+      "result": "pass",
+      "schema": "sitemap.xsd + news + XHTML alternate links"
+    },
+    {
+      "url": "https://kitaalef.com/sitemaps/teachers.xml",
+      "entries": 7,
+      "result": "pass",
+      "schema": "sitemap.xsd + news + XHTML alternate links"
+    },
+    {
+      "url": "https://kitaalef.com/sitemaps/parents.xml",
+      "entries": 1,
+      "result": "pass",
+      "schema": "sitemap.xsd + news + XHTML alternate links"
+    },
+    {
+      "url": "https://kitaalef.com/sitemaps/students.xml",
+      "entries": 1,
+      "result": "pass",
+      "schema": "sitemap.xsd + news + XHTML alternate links"
+    },
+    {
+      "url": "https://kitaalef.com/sitemaps/exams.xml",
+      "entries": 2,
+      "result": "pass",
+      "schema": "sitemap.xsd + news + XHTML alternate links"
+    },
+    {
+      "url": "https://kitaalef.com/sitemaps/games.xml",
+      "entries": 32,
+      "result": "pass",
+      "schema": "sitemap.xsd + news + XHTML alternate links"
+    },
+    {
+      "url": "https://kitaalef.com/sitemaps/tools.xml",
+      "entries": 272,
+      "result": "pass",
+      "schema": "sitemap.xsd + news + XHTML alternate links"
+    },
+    {
+      "url": "https://kitaalef.com/sitemaps/calendar.xml",
+      "entries": 244,
+      "result": "pass",
+      "schema": "sitemap.xsd + news + XHTML alternate links"
+    },
+    {
+      "url": "https://kitaalef.com/sitemaps/magazine.xml",
+      "entries": 2245,
+      "result": "pass",
+      "schema": "sitemap.xsd + news + XHTML alternate links"
+    },
+    {
+      "url": "https://kitaalef.com/sitemaps/news.xml",
+      "entries": 2,
+      "result": "pass",
+      "schema": "sitemap.xsd + news + XHTML alternate links"
+    },
+    {
+      "url": "https://kitaalef.com/sitemaps/recent-news.xml",
+      "entries": 0,
+      "result": "empty news sitemap",
+      "schema": "urlset requires one URL",
+      "newestRssDate": "2026-12-04T04:30:05+00:00",
+      "providerGuidance": "https://developers.google.com/search/docs/crawling-indexing/sitemaps/news-sitemap"
+    },
+    {
+      "url": "https://kitaalef.com/sitemaps/languages.xml",
+      "entries": 6,
+      "result": "pass",
+      "schema": "sitemap.xsd + news + XHTML alternate links"
+    }
+  ],
+  "canonicals": {
+    "distinctPublicUrls": 10870,
+    "tool": 1,
+    "lessons": 2,
+    "indexing": "unverified"
+  },
+  "counts": {
+    "guides": 2238,
+    "lessons": 2010,
+    "worksheets": 5524,
+    "workedExercises": 1777,
+    "detailedExplanations": 1002,
+    "calendarAndInstitutionPages": 243,
+    "games": 31,
+    "toolsAndGames": 301,
+    "calendarPages": 243,
+    "institutions": 56,
+    "healthyNewsSources": 105,
+    "publicPagesExcludingNews": 10335,
+    "reviewedIntents": 824,
+    "reviewedPhrases": 4739
+  },
+  "startingCounts": {
+    "guides": 2238,
+    "lessons": 2010,
+    "worksheets": 5524,
+    "workedExercises": 1769,
+    "detailedExplanations": 1002,
+    "calendarAndInstitutionPages": 243,
+    "games": 31,
+    "toolsAndGames": 300,
+    "calendarPages": 243,
+    "institutions": 56,
+    "healthyNewsSources": 105,
+    "publicPagesExcludingNews": 10334,
+    "reviewedIntents": 824,
+    "reviewedPhrases": 4739
+  },
+  "searchIndexing": "unverified",
+  "screenshots": [
+    "docs/evidence/length-practice-320.png",
+    "docs/evidence/length-practice-1440.png"
+  ]
+}
