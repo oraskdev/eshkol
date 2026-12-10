@@ -121,9 +121,11 @@ try {
     ["/ar", "السماح بإحصاءات الزيارات", "الملفات الضرورية فقط"],
     ["/ru", "Разрешить статистику посещений", "Только необходимые"],
   ]) {
-    const visit = await browser.newContext({ ...devices["Desktop Chrome"] });
+    const visit = await browser.newContext({ ...devices["Desktop Chrome"], serviceWorkers: "block" });
     try {
       const tab = await visit.newPage();
+      // Keep this first-party consent check independent of external tag services.
+      await tab.route(/^https:\/\//, route => route.abort());
       const requests = [];
       tab.on("request", req => {
         if (new URL(req.url()).pathname === "/api/track") requests.push(req.postDataJSON());
@@ -131,8 +133,7 @@ try {
       await tab.goto(base + path);
       await tab.getByRole("button", { name: essential, exact: true }).click();
       await tab.reload();
-      await tab.locator(".access-launch").click();
-      await tab.locator(".site-prefs .settings-link").last().click();
+      await tab.locator(".market-footer .settings-link").click();
       assert.equal(requests.length, 0);
       const recorded = tab.waitForResponse(res => new URL(res.url()).pathname === "/api/track" &&
         res.request().postDataJSON()?.kind === "view");
