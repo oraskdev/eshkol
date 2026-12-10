@@ -1,7 +1,7 @@
 {
   "specification": "Master Completion, Growth Intelligence & Autonomous Operations, sections 1–26",
-  "verifiedAt": "2026-12-10T09:39:19.415892+00:00",
-  "verifiedRelease": "6c3a5de92a0c589f32620913156dc4e302eacaec",
+  "verifiedAt": "2026-12-10T10:17:55.653043+00:00",
+  "verifiedRelease": "3eefbeb6f5438c6689259bb8bac993c5fa2b11bd",
   "worksheetsAutomation": "Automation_e58f29f628588191a7618304ed85e1d5",
   "growthAutomation": "Automation_129a876ce01081918ed3114a92204970",
   "terms": "Coverage pairs without age-matched primary evidence are tracked separately. Public URLs, distinct worked prompts, explanation sections, computer capabilities and provider index membership are different measurements.",
@@ -127,14 +127,14 @@
       "section": "10",
       "requirement": "Worksheet coverage",
       "target": 2548,
-      "verifiedProductionCount": 1174,
-      "remaining": 1374,
-      "qualityVerification": "Ten catalogued URLs in 1174 of 2548 eligible cells. Preschool health and habits (4–5) and preschool science (3–4) have individually verified prints and answer keys.",
+      "verifiedProductionCount": 1182,
+      "remaining": 1366,
+      "qualityVerification": "Ten catalogued URLs in 1182 of 2548 eligible cells. Preschool geometry (3–4), health and habits (4–5) and science (3–4) have individually verified prints and answer keys.",
       "dependencies": "age-matched-source-v1 production API",
       "status": "in_progress",
-      "productionEvidence": "content/completion/preschool-health-45-live.json",
+      "productionEvidence": "content/completion/preschool-geometry-34-live.json",
       "nextAction": "Continue exact age/subject batches through hourly worksheet track.",
-      "lastCheckedAt": "2026-12-10T09:39:19.415892+00:00"
+      "lastCheckedAt": "2026-12-10T10:17:55.653043+00:00"
     },
     {
       "section": "11",
@@ -368,7 +368,7 @@
       "status": "met",
       "productionEvidence": "https://kitaalef.com/api/editorial/progress",
       "nextAction": "Verify current production and complete remaining educational scope",
-      "lastCheckedAt": "2026-12-10T09:39:19.415892+00:00"
+      "lastCheckedAt": "2026-12-10T10:17:55.653043+00:00"
     },
     "lessons": {
       "target": 2000,
@@ -379,18 +379,18 @@
       "status": "met",
       "productionEvidence": "https://kitaalef.com/api/editorial/progress",
       "nextAction": "Verify current production and complete remaining educational scope",
-      "lastCheckedAt": "2026-12-10T09:39:19.415892+00:00"
+      "lastCheckedAt": "2026-12-10T10:17:55.653043+00:00"
     },
     "worksheets": {
       "target": 5000,
-      "verifiedProductionCount": 5516,
+      "verifiedProductionCount": 5517,
       "remaining": 0,
       "qualityVerification": "Resource-level acceptance receipts and live catalogue; further review tracked separately",
       "dependencies": "Verified educational resources",
       "status": "met",
       "productionEvidence": "https://kitaalef.com/api/editorial/progress",
       "nextAction": "Verify current production and complete remaining educational scope",
-      "lastCheckedAt": "2026-12-10T09:39:19.415892+00:00"
+      "lastCheckedAt": "2026-12-10T10:17:55.653043+00:00"
     },
     "toolsAndGames": {
       "target": 300,
@@ -401,7 +401,7 @@
       "status": "complete",
       "productionEvidence": "https://kitaalef.com/api/editorial/progress",
       "nextAction": "Verify current production and complete remaining educational scope",
-      "lastCheckedAt": "2026-12-10T09:39:19.415892+00:00"
+      "lastCheckedAt": "2026-12-10T10:17:55.653043+00:00"
     },
     "games": {
       "target": 30,
@@ -412,7 +412,7 @@
       "status": "complete",
       "productionEvidence": "https://kitaalef.com/api/editorial/progress",
       "nextAction": "Verify current production and complete remaining educational scope",
-      "lastCheckedAt": "2026-12-10T09:39:19.415892+00:00"
+      "lastCheckedAt": "2026-12-10T10:17:55.653043+00:00"
     },
     "calendarPages": {
       "target": 100,
@@ -423,7 +423,7 @@
       "status": "complete",
       "productionEvidence": "https://kitaalef.com/api/editorial/progress",
       "nextAction": "Verify current production and complete remaining educational scope",
-      "lastCheckedAt": "2026-12-10T09:39:19.415892+00:00"
+      "lastCheckedAt": "2026-12-10T10:17:55.653043+00:00"
     },
     "institutions": {
       "target": 40,
@@ -434,7 +434,7 @@
       "status": "complete",
       "productionEvidence": "https://kitaalef.com/api/editorial/progress",
       "nextAction": "Verify current production and complete remaining educational scope",
-      "lastCheckedAt": "2026-12-10T09:39:19.415892+00:00"
+      "lastCheckedAt": "2026-12-10T10:17:55.653043+00:00"
     },
     "healthyNewsSources": {
       "target": 100,
@@ -445,18 +445,18 @@
       "status": "complete",
       "productionEvidence": "https://kitaalef.com/api/editorial/progress",
       "nextAction": "Verify current production and complete remaining educational scope",
-      "lastCheckedAt": "2026-12-10T09:39:19.415892+00:00"
+      "lastCheckedAt": "2026-12-10T10:17:55.653043+00:00"
     },
     "publicPagesExcludingNews": {
       "target": 9600,
-      "verifiedProductionCount": 10321,
+      "verifiedProductionCount": 10322,
       "remaining": 0,
       "qualityVerification": "Resource-level acceptance receipts and live catalogue; further review tracked separately",
       "dependencies": "Verified educational resources",
       "status": "met",
       "productionEvidence": "https://kitaalef.com/api/editorial/progress",
       "nextAction": "Verify current production and complete remaining educational scope",
-      "lastCheckedAt": "2026-12-10T09:39:19.415892+00:00"
+      "lastCheckedAt": "2026-12-10T10:17:55.653043+00:00"
     },
     "reviewedIntents": {
       "target": 824,
@@ -467,7 +467,7 @@
       "status": "complete",
       "productionEvidence": "https://kitaalef.com/api/editorial/progress",
       "nextAction": "Verify current production and complete remaining educational scope",
-      "lastCheckedAt": "2026-12-10T09:39:19.415892+00:00"
+      "lastCheckedAt": "2026-12-10T10:17:55.653043+00:00"
     },
     "reviewedPhrases": {
       "target": 4739,
@@ -478,7 +478,7 @@
       "status": "complete",
       "productionEvidence": "https://kitaalef.com/api/editorial/progress",
       "nextAction": "Verify current production and complete remaining educational scope",
-      "lastCheckedAt": "2026-12-10T09:39:19.415892+00:00"
+      "lastCheckedAt": "2026-12-10T10:17:55.653043+00:00"
     },
     "workedExercises": {
       "target": 50000,
@@ -489,7 +489,7 @@
       "status": "in_progress",
       "productionEvidence": "https://kitaalef.com/api/editorial/progress",
       "nextAction": "Verify current production and complete remaining educational scope",
-      "lastCheckedAt": "2026-12-10T09:39:19.415892+00:00"
+      "lastCheckedAt": "2026-12-10T10:17:55.653043+00:00"
     },
     "detailedExplanations": {
       "target": 1000,
@@ -500,7 +500,7 @@
       "status": "complete",
       "productionEvidence": "https://kitaalef.com/api/editorial/progress",
       "nextAction": "Verify current production and complete remaining educational scope",
-      "lastCheckedAt": "2026-12-10T09:39:19.415892+00:00"
+      "lastCheckedAt": "2026-12-10T10:17:55.653043+00:00"
     },
     "calendarAndInstitutionPages": {
       "target": 300,
@@ -511,10 +511,10 @@
       "status": "in_progress",
       "productionEvidence": "https://kitaalef.com/api/editorial/progress",
       "nextAction": "Verify current production and complete remaining educational scope",
-      "lastCheckedAt": "2026-12-10T09:39:19.415892+00:00"
+      "lastCheckedAt": "2026-12-10T10:17:55.653043+00:00"
     }
   },
-  "deployment": "dep-dcd6um0m7kps739pt2hg",
+  "deployment": "dep-dcd7gbnb9u1s739977c0",
   "automationReceipts": [
     {
       "id": "Automation_e58f29f628588191a7618304ed85e1d5",
@@ -1236,6 +1236,17 @@
       "total": 2548,
       "satisfied": 1174,
       "remaining": 1374,
+      "empty": 364
+    }
+  },
+  "preschoolGeometryVerification": {
+    "receipt": "content/completion/preschool-geometry-34-live.json",
+    "verifiedAt": "2026-12-10T10:17:55.653043+00:00",
+    "release": "3eefbeb6f5438c6689259bb8bac993c5fa2b11bd",
+    "worksheetCoverage": {
+      "total": 2548,
+      "satisfied": 1182,
+      "remaining": 1366,
       "empty": 364
     }
   }
