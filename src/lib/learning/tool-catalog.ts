@@ -46,6 +46,25 @@ function tool(
 }
 export const instruments = [
   {
+    slug: "slide-a-ruler-strip",
+    title: "לאן יגיע קצה הרצועה על הסרגל?",
+    group: "מדידה",
+    description: "בחרו שני קצוות לרצועה על סרגל סנטימטרים. נחשו לאן יגיע הקצה השני כשתזיזו את הראשון ובדקו את הניחוש.",
+    rule: "משאירים את הרצועה באותו כיוון. שני הקצוות זזים באותו מספר סנטימטרים ולאותו צד. אם הקצה השני התחיל משמאל לראשון, הוא יישאר משמאלו גם אחרי ההזזה.",
+    fields: [["סימון הקצה הראשון בס״מ", "12"], ["סימון הקצה השני בס״מ", "5"], ["הסימון החדש של הקצה הראשון בס״מ", "10"]],
+    lesson: ["offset-ruler-length", "לשיעור על מדידה בסרגל שבור"],
+    calculate: ([first, second, moved]: number[]) => {
+      integers(first, second, moved);
+      if (Math.min(first, second, moved) < 0) throw Error("בחרו סימונים מאפס ומעלה.");
+      if (first === second) throw Error("בחרו שני קצוות שונים לרצועה.");
+      const length = Math.abs(second - first);
+      const end = moved + (second - first);
+      const measured = "אורך הרצועה " + format(length) + " ס״מ. ";
+      if (end < 0) return measured + "הקצה השני יעבור את האפס. כדי ששניהם יהיו על הסרגל, הניחו את הקצה הראשון בסימון " + format(length) + " או ימינה ממנו.";
+      return measured + "הקצה השני יגיע לסימון " + format(end) + " ס״מ.";
+    },
+  } satisfies Tool,
+  {
     slug: "displaced-volume-per-object",
     title: "מחשבון נפח לפריט לפי עליית מפלס המים",
     group: "מדעים",
