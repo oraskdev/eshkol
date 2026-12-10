@@ -1,7 +1,7 @@
 {
   "specification": "Master Completion, Growth Intelligence & Autonomous Operations, sections 1–26",
-  "verifiedAt": "2026-12-10T11:29:24.500002+00:00",
-  "verifiedRelease": "fcf09d2e7c076220e1a48fcc0536f6199f469c1b",
+  "verifiedAt": "2026-12-10T12:29:19.844107+00:00",
+  "verifiedRelease": "c4132d907bd75181deea4d27066cdc9029c4a2cc",
   "worksheetsAutomation": "Automation_e58f29f628588191a7618304ed85e1d5",
   "growthAutomation": "Automation_129a876ce01081918ed3114a92204970",
   "terms": "Coverage pairs without age-matched primary evidence are tracked separately. Public URLs, distinct worked prompts, explanation sections, computer capabilities and provider index membership are different measurements.",
@@ -116,12 +116,12 @@
       "target": "See numerical targets",
       "verifiedProductionCount": null,
       "remaining": "Open until item-level acceptance",
-      "qualityVerification": "See linked release receipts and documented gaps",
+      "qualityVerification": "Twelve new age-matched questions and worked keys verified on three live lesson pages and in the three signed PDFs.",
       "dependencies": "Curriculum, sources and editorial proof",
       "status": "in_progress",
-      "productionEvidence": "docs/evidence/KitaAlef-measurement-previews.zip",
-      "nextAction": "Review existing volume-by-displacement lesson coverage and worked answers against the measurement reference. Expand the existing canonical where it already serves that intent. Independently solve any new practice problems before publication.",
-      "lastCheckedAt": "2026-12-05T02:25:40.884104+00:00"
+      "productionEvidence": "content/completion/displacement-practice-live.json",
+      "nextAction": "Continue adding original practice to existing lessons with a documented learning gap. Check each numerical result independently and verify the signed print output.",
+      "lastCheckedAt": "2026-12-10T12:29:19.844107+00:00"
     },
     {
       "section": "10",
@@ -368,7 +368,7 @@
       "status": "met",
       "productionEvidence": "https://kitaalef.com/api/editorial/progress",
       "nextAction": "Verify current production and complete remaining educational scope",
-      "lastCheckedAt": "2026-12-10T11:29:24.500002+00:00"
+      "lastCheckedAt": "2026-12-10T12:29:19.844107+00:00"
     },
     "lessons": {
       "target": 2000,
@@ -379,7 +379,7 @@
       "status": "met",
       "productionEvidence": "https://kitaalef.com/api/editorial/progress",
       "nextAction": "Verify current production and complete remaining educational scope",
-      "lastCheckedAt": "2026-12-10T11:29:24.500002+00:00"
+      "lastCheckedAt": "2026-12-10T12:29:19.844107+00:00"
     },
     "worksheets": {
       "target": 5000,
@@ -390,7 +390,7 @@
       "status": "met",
       "productionEvidence": "https://kitaalef.com/api/editorial/progress",
       "nextAction": "Verify current production and complete remaining educational scope",
-      "lastCheckedAt": "2026-12-10T11:29:24.500002+00:00"
+      "lastCheckedAt": "2026-12-10T12:29:19.844107+00:00"
     },
     "toolsAndGames": {
       "target": 300,
@@ -401,7 +401,7 @@
       "status": "complete",
       "productionEvidence": "https://kitaalef.com/api/editorial/progress",
       "nextAction": "Verify current production and complete remaining educational scope",
-      "lastCheckedAt": "2026-12-10T11:29:24.500002+00:00"
+      "lastCheckedAt": "2026-12-10T12:29:19.844107+00:00"
     },
     "games": {
       "target": 30,
@@ -412,7 +412,7 @@
       "status": "complete",
       "productionEvidence": "https://kitaalef.com/api/editorial/progress",
       "nextAction": "Verify current production and complete remaining educational scope",
-      "lastCheckedAt": "2026-12-10T11:29:24.500002+00:00"
+      "lastCheckedAt": "2026-12-10T12:29:19.844107+00:00"
     },
     "calendarPages": {
       "target": 100,
@@ -423,7 +423,7 @@
       "status": "complete",
       "productionEvidence": "https://kitaalef.com/api/editorial/progress",
       "nextAction": "Verify current production and complete remaining educational scope",
-      "lastCheckedAt": "2026-12-10T11:29:24.500002+00:00"
+      "lastCheckedAt": "2026-12-10T12:29:19.844107+00:00"
     },
     "institutions": {
       "target": 40,
@@ -434,7 +434,7 @@
       "status": "complete",
       "productionEvidence": "https://kitaalef.com/api/editorial/progress",
       "nextAction": "Verify current production and complete remaining educational scope",
-      "lastCheckedAt": "2026-12-10T11:29:24.500002+00:00"
+      "lastCheckedAt": "2026-12-10T12:29:19.844107+00:00"
     },
     "healthyNewsSources": {
       "target": 100,
@@ -445,7 +445,7 @@
       "status": "complete",
       "productionEvidence": "https://kitaalef.com/api/editorial/progress",
       "nextAction": "Verify current production and complete remaining educational scope",
-      "lastCheckedAt": "2026-12-10T11:29:24.500002+00:00"
+      "lastCheckedAt": "2026-12-10T12:29:19.844107+00:00"
     },
     "publicPagesExcludingNews": {
       "target": 9600,
@@ -456,7 +456,7 @@
       "status": "met",
       "productionEvidence": "https://kitaalef.com/api/editorial/progress",
       "nextAction": "Verify current production and complete remaining educational scope",
-      "lastCheckedAt": "2026-12-10T11:29:24.500002+00:00"
+      "lastCheckedAt": "2026-12-10T12:29:19.844107+00:00"
     },
     "reviewedIntents": {
       "target": 824,
@@ -467,7 +467,7 @@
       "status": "complete",
       "productionEvidence": "https://kitaalef.com/api/editorial/progress",
       "nextAction": "Verify current production and complete remaining educational scope",
-      "lastCheckedAt": "2026-12-10T11:29:24.500002+00:00"
+      "lastCheckedAt": "2026-12-10T12:29:19.844107+00:00"
     },
     "reviewedPhrases": {
       "target": 4739,
@@ -478,18 +478,18 @@
       "status": "complete",
       "productionEvidence": "https://kitaalef.com/api/editorial/progress",
       "nextAction": "Verify current production and complete remaining educational scope",
-      "lastCheckedAt": "2026-12-10T11:29:24.500002+00:00"
+      "lastCheckedAt": "2026-12-10T12:29:19.844107+00:00"
     },
     "workedExercises": {
       "target": 50000,
-      "verifiedProductionCount": 1745,
-      "remaining": 48255,
-      "qualityVerification": "Distinct normalized printed prompts with a checked independent answer receipt or an independently reviewed, proof-backed published printable. This is a lower bound.",
+      "verifiedProductionCount": 1757,
+      "remaining": 48243,
+      "qualityVerification": "Distinct normalized prompts with answers and explanations checked against independent receipts. Includes twelve measurement problems with content hashes and signed PDF verification.",
       "dependencies": "Verified educational resources",
       "status": "in_progress",
-      "productionEvidence": "https://kitaalef.com/api/editorial/progress",
+      "productionEvidence": "content/completion/displacement-practice-live.json",
       "nextAction": "Verify current production and complete remaining educational scope",
-      "lastCheckedAt": "2026-12-10T11:29:24.500002+00:00"
+      "lastCheckedAt": "2026-12-10T12:29:19.844107+00:00"
     },
     "detailedExplanations": {
       "target": 1000,
@@ -500,7 +500,7 @@
       "status": "complete",
       "productionEvidence": "https://kitaalef.com/api/editorial/progress",
       "nextAction": "Verify current production and complete remaining educational scope",
-      "lastCheckedAt": "2026-12-10T11:29:24.500002+00:00"
+      "lastCheckedAt": "2026-12-10T12:29:19.844107+00:00"
     },
     "calendarAndInstitutionPages": {
       "target": 300,
@@ -511,10 +511,10 @@
       "status": "in_progress",
       "productionEvidence": "https://kitaalef.com/api/editorial/progress",
       "nextAction": "Verify current production and complete remaining educational scope",
-      "lastCheckedAt": "2026-12-10T11:29:24.500002+00:00"
+      "lastCheckedAt": "2026-12-10T12:29:19.844107+00:00"
     }
   },
-  "deployment": "dep-dcd8hl3m8hqs73e49310",
+  "deployment": "dep-dcd9e1t9fdbs73f1p5kg",
   "automationReceipts": [
     {
       "id": "Automation_e58f29f628588191a7618304ed85e1d5",
@@ -1255,5 +1255,11 @@
     "verifiedAt": "2026-12-10T11:29:24.500002+00:00",
     "publicCalendarCount": 240,
     "remaining": 60
+  },
+  "measurementPracticeVerification": {
+    "receipt": "content/completion/displacement-practice-live.json",
+    "newExercises": 12,
+    "verifiedAt": "2026-12-10T12:29:19.844107+00:00",
+    "release": "c4132d907bd75181deea4d27066cdc9029c4a2cc"
   }
 }

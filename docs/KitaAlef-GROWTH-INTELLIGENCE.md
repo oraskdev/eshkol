@@ -59,3 +59,7 @@ The preschool science lesson includes a worked example and a checked interactive
 ## Institutional calendar search
 
 The live directory contains 240 institutional and calendar pages. Event and date search covers registration deadlines and overlapping periods. The two additions contain ten source-checked periods. [Public release and verification](KitaAlef-CALENDAR-FINDER-2026-12-10.md)
+
+## Measurement practice
+
+Three existing measurement lessons now contain twelve additional worked exercises. The signed lesson PDFs include questions and reasoned solutions. [Production report and verification](KitaAlef-DISPLACEMENT-PRACTICE-2026-12-10.md)

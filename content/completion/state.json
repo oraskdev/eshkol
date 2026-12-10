@@ -1,7 +1,7 @@
 {
   "crawlStartedAt": "2026-12-05T02:22:08.830842+00:00",
-  "verifiedAt": "2026-12-10T11:29:24.500002+00:00",
-  "productionRelease": "fcf09d2e7c076220e1a48fcc0536f6199f469c1b",
+  "verifiedAt": "2026-12-10T12:29:19.844107+00:00",
+  "productionRelease": "c4132d907bd75181deea4d27066cdc9029c4a2cc",
   "distinctPublicCanonicals": 10859,
   "currentRuntimeTracker": "https://kitaalef.com/api/editorial/progress",
   "snapshotBasis": "Latest release inventory reconciled with the public crawl, XML schema validation and catalogue API. Historical editorial and printable audits retain their own scopes.",
@@ -64,8 +64,8 @@
     },
     "workedExercises": {
       "target": 50000,
-      "observed": 1745,
-      "remaining": 48255
+      "observed": 1757,
+      "remaining": 48243
     },
     "detailedExplanations": {
       "target": 1000,
@@ -79,8 +79,8 @@
     }
   },
   "live": {
-    "asOf": "2026-12-10T11:28:17.917Z",
-    "release": "fcf09d2e7c076220e1a48fcc0536f6199f469c1b",
+    "asOf": "2026-12-10T12:28:54.886Z",
+    "release": "c4132d907bd75181deea4d27066cdc9029c4a2cc",
     "targets": {
       "guides": 2000,
       "lessons": 2000,
@@ -101,7 +101,7 @@
       "guides": 2245,
       "lessons": 2010,
       "worksheets": 5517,
-      "workedExercises": 20738,
+      "workedExercises": 20750,
       "detailedExplanations": 1002,
       "calendarAndInstitutionPages": 240,
       "games": 31,
@@ -117,7 +117,7 @@
       "guides": 2238,
       "lessons": 2010,
       "worksheets": 5517,
-      "workedExercises": 1745,
+      "workedExercises": 1757,
       "detailedExplanations": 1002,
       "calendarAndInstitutionPages": 240,
       "games": 31,
@@ -141,7 +141,7 @@
       "publicPagesExcludingNews": 0,
       "reviewedIntents": 0,
       "reviewedPhrases": 0,
-      "workedExercises": 48255,
+      "workedExercises": 48243,
       "detailedExplanations": 0,
       "calendarAndInstitutionPages": 60
     },
