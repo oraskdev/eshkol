@@ -4374,14 +4374,16 @@
   },
   {
     "lesson": "ar-kg-rhyming-words",
-    "sheets": [],
-    "issuer": "ويكيبيديا",
-    "title": "Rhyme",
-    "scope": "يعرّف المقال القافية بأنها تكرار أصوات متشابهة في المقاطع الأخيرة من كلمتين أو أكثر، ويذكر أنها تُستعمل في أواخر أسطر القصائد والأغاني، وأن الكلمة تُطلق أيضًا على أناشيد الأطفال القصيرة. الكلمات والألعاب كُتبت للتدريب.",
-    "printLabel": "Wikipedia, Rhyme",
-    "url": "https://en.wikipedia.org/wiki/Rhyme",
-    "checkedAt": "2026-12-05",
-    "sourceSha256": "2ca37b0ad773120d7320b6df1df4af8948a1c8e7428c006d466f2ab7eb239d57"
+    "sheets": [
+      "kindergarten-rhyme-luggage-arabic"
+    ],
+    "issuer": "Australian Curriculum, Assessment and Reporting Authority",
+    "title": "Australian Curriculum Version 9.0 — Foundation Arabic",
+    "scope": "תוכנית הערבית לשנת הכניסה לבית הספר מציעה השתתפות בחרוזים ובשירים תוך הקשה או מחיאת כף. דף המזוודות מבקש להאזין לסיומי מילים בערבית בהגייה בסוף משפט. הדוגמאות והמשחק נכתבו עבור הגן.",
+    "printLabel": "ACARA · Foundation Arabic · AC9LAF01",
+    "url": "https://www.australiancurriculum.edu.au/content/dam/en/curriculum/ac-version-9/downloads/curriculum-workbook.xlsx",
+    "checkedAt": "2026-12-10",
+    "sourceSha256": "db446882d2c00cf7c085a03e250e2442fda6c44011fc114680c46c1dc7a822c3"
   },
   {
     "lesson": "ar-en-capital-small-letters",
