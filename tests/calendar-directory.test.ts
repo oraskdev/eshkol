@@ -1,5 +1,5 @@
 import { describe, expect, it } from "vitest";
-import { findCalendarPeriods } from "@/lib/learning/calendar-collections";
+import { calendarOutlook, findCalendarPeriods } from "@/lib/learning/calendar-collections";
 
 const calendar = {
   slug: "example",
@@ -27,4 +27,14 @@ describe("institution calendar search", () => {
     expect(findCalendarPeriods([calendar], "", "2027-02-29")).toEqual({ invalidDate: true, results: [] });
     expect(findCalendarPeriods([calendar], "", "").results).toEqual([{ calendar, periods: [] }]);
   });
+});
+
+it("keeps all active and tied next periods, even when the calendar is unsorted", () => {
+  const dates: Parameters<typeof calendarOutlook>[0] = [
+    ["late", "2027-03-15", "2027-03-19"], ["ends today", "2027-03-01", "2027-03-05"],
+    ["next", "2027-03-08", "2027-03-10"], ["today", "2027-03-05", "2027-03-05"],
+    ["also next", "2027-03-08", "2027-03-08"],
+  ];
+  expect(calendarOutlook(dates, "2027-03-05")).toEqual({ active: [1, 3], next: [2, 4], nextStart: "2027-03-08" });
+  expect(calendarOutlook(dates, "2027-03-20")).toEqual({ active: [], next: [], nextStart: undefined });
 });

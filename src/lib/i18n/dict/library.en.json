@@ -163,5 +163,9 @@
  "ניקוי החיפוש": "Clear search",
  "יש לבחור תאריך תקין.": "Choose a valid date.",
  "לוחות שנמצאו: {n}": "Calendars found: {n}",
- "לא נמצאו לוחות מתאימים. נסו תאריך אחר או חיפוש קצר יותר.": "No matching calendars. Try a different date or a shorter search."
+ "לא נמצאו לוחות מתאימים. נסו תאריך אחר או חיפוש קצר יותר.": "No matching calendars. Try a different date or a shorter search.",
+ "מצב הלוח ליום": "Calendar as of",
+ "פעיל היום": "Current today",
+ "המועד הבא בלוח": "Next start date",
+ "אין ברשימה מועד נוסף שמתחיל אחרי היום.": "No later start date is listed."
 }

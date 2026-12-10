@@ -1,3 +1,5 @@
+import { calendarOutlook, calendars } from "@/lib/learning/calendar-collections";
+import { israelDate, toDateInput } from "@/lib/dates";
 import { GrowthAssistant } from "./Assistant";
 import { Insights } from "./Insights";
 import { ProviderStatus } from "./ProviderStatus";
@@ -37,6 +39,25 @@ function Metric({label, value, hint, href, cta}: {label: string; value: React.Re
 }
 function Panel({title,id,children}: {title:string; id?:string; children:React.ReactNode}) {
   return <section id={id} className="growth-panel"><h2>{title}</h2>{children}</section>;
+}
+function CalendarInventory() {
+  const today = toDateInput(israelDate());
+  let active = 0;
+  let upcoming = 0;
+  for (const calendar of calendars) {
+    const outlook = calendarOutlook(calendar.dates, today);
+    if (outlook.active.length) active++;
+    else if (outlook.next.length) upcoming++;
+  }
+  return <Panel id="growth-calendar-inventory" title="מועדים בלוחות שפורסמו">
+    <p>מצב {fmt(calendars.length)} הלוחות ביום <time dateTime={today}>{today}</time> לפי שעון ישראל. כל לוח נספר פעם אחת.</p>
+    <div className="growth-mini-metrics">
+      <Metric label="פעילים היום" value={fmt(active)} hint="לפחות תקופה אחת חלה היום"/>
+      <Metric label="מתחילים בהמשך" value={fmt(upcoming)} hint="מועד עתידי רשום ואין תקופה פעילה היום"/>
+      <Metric label="ללא מועד פעיל או עתידי" value={fmt(calendars.length - active - upcoming)} hint="כדאי לבדוק אם המוסד פרסם מועדים חדשים"/>
+    </div>
+    <Link href={"/calendars?on=" + today + "#calendar-directory"}>הלוחות הפעילים היום באתר</Link>
+  </Panel>;
 }
 function Empty(){return <p className="growth-muted">אין עדיין נתונים נמדדים בטווח שנבחר.</p>}
 function Rows({rows}: {rows: {name:string; count:number}[]}) {
@@ -158,6 +179,7 @@ export default async function GrowthPage({searchParams}:{searchParams:Promise<Gr
       <Panel id="news" title="מלאי תוכן והפקה"><div className="growth-mini-metrics"><Metric label="דפי עבודה" value={fmt(sheets.length)} hint="קטלוג ציבורי"/><Metric label="שיעורים" value={fmt(lessons.length)} hint="קטלוג ציבורי"/><Metric label="מדריכי מגזין" value={fmt(guides)} hint="פורסמו"/><Metric label="חדשות" value={fmt(newsTotal)} hint={fmt(news)+" בטווח"}/></div><p>סריקת חדשות אחרונה שהושלמה: {radar?.finishedAt?radar.finishedAt.toLocaleString("he-IL",{timeZone:"Asia/Jerusalem"}):"אין נתון"}.</p><Link prefetch={false} href="/admin/learning">לניהול התוכן והמערכת ←</Link></Panel>
       <Panel title="SEO ומנועי חיפוש"><p>Google Search Console: {gscConfigured?"הוגדרה תצורה; יש לאמת קבלת נתונים בפועל.":"חיבור טרם הוגדר."}</p><p>מפת האתר: <a href="/sitemap.xml" target="_blank" rel="noopener">sitemap.xml</a></p><p className="growth-muted">עמודים שפורסמו אינם בהכרח עמודים מאונדקסים. דוח Google מציג נתוני ספק רק לאחר חיבור תקין.</p><Link prefetch={false} href="/admin/analytics/search">ביצועי Google, בדיקת אינדוקס ומפות ←</Link><p><a href="https://www.bing.com/webmasters/" target="_blank" rel="noopener">Bing Webmaster Tools ←</a></p></Panel>
     </div>
+    <CalendarInventory/>
     <div id="growth-coverage"><Panel title="לאן לכוון עכשיו — פערי תוכן">
       <div className="growth-coverage"><strong>{rate(cov.passed,cov.total)}</strong><span>{fmt(cov.passed)} מתוך {fmt(cov.total)} שילובי גיל, מקצוע ורמה עם לפחות עשרה דפים</span></div>
       <div className="growth-bar"><i style={{width:cov.total?100*cov.passed/cov.total+"%":"0%"}}/></div>
