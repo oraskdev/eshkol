@@ -1,3 +1,4 @@
+import { ageReviewLabel, reviewedWorksheetBand } from "./worksheet-age-review";
 import subjectParents from "./worksheet-subject-parents.json";
 import facets from "./catalogue-facets.json";
 import { allResources, type Resource } from "./catalog";
@@ -30,7 +31,7 @@ export function worksheetEntries(
     slug: w.slug,
     title: w.title,
     intro: w.intro,
-    band: w.band,
+    band: reviewedWorksheetBand(w),
     method: w.method,
     topic: w.topic,
     sample: w.stages?.[0]?.prompt ?? w.preview,
@@ -100,7 +101,7 @@ export function worksheetSourcesForBand(
 export function worksheetOptions(entries: WorksheetEntry[]) {
   const union = (values: string[]) => [...new Set(values.filter(Boolean))];
   return {
-    bands: union([...facets.bands, ...entries.map((w) => w.band)]),
+    bands: union([...facets.bands, ...entries.map((w) => w.band)]).filter((b) => b !== ageReviewLabel),
     subjects: union([
       ...facets.subjects.map((s) => s.label),
       ...allResources().map((r) => r.subject),
