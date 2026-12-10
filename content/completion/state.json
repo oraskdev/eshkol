@@ -1,8 +1,8 @@
 {
   "crawlStartedAt": "2026-12-05T02:22:08.830842+00:00",
-  "verifiedAt": "2026-12-10T10:17:55.653043+00:00",
-  "productionRelease": "3eefbeb6f5438c6689259bb8bac993c5fa2b11bd",
-  "distinctPublicCanonicals": 10857,
+  "verifiedAt": "2026-12-10T11:29:24.500002+00:00",
+  "productionRelease": "fcf09d2e7c076220e1a48fcc0536f6199f469c1b",
+  "distinctPublicCanonicals": 10859,
   "currentRuntimeTracker": "https://kitaalef.com/api/editorial/progress",
   "snapshotBasis": "Latest release inventory reconciled with the public crawl, XML schema validation and catalogue API. Historical editorial and printable audits retain their own scopes.",
   "origin": "https://kitaalef.com",
@@ -34,7 +34,7 @@
     },
     "calendarPages": {
       "target": 100,
-      "observed": 238,
+      "observed": 240,
       "remaining": 0
     },
     "institutions": {
@@ -49,7 +49,7 @@
     },
     "publicPagesExcludingNews": {
       "target": 9600,
-      "observed": 10322,
+      "observed": 10324,
       "remaining": 0
     },
     "reviewedIntents": {
@@ -74,13 +74,13 @@
     },
     "calendarAndInstitutionPages": {
       "target": 300,
-      "observed": 238,
-      "remaining": 62
+      "observed": 240,
+      "remaining": 60
     }
   },
   "live": {
-    "asOf": "2026-12-10T10:17:46.132Z",
-    "release": "3eefbeb6f5438c6689259bb8bac993c5fa2b11bd",
+    "asOf": "2026-12-10T11:28:17.917Z",
+    "release": "fcf09d2e7c076220e1a48fcc0536f6199f469c1b",
     "targets": {
       "guides": 2000,
       "lessons": 2000,
@@ -103,13 +103,13 @@
       "worksheets": 5517,
       "workedExercises": 20738,
       "detailedExplanations": 1002,
-      "calendarAndInstitutionPages": 238,
+      "calendarAndInstitutionPages": 240,
       "games": 31,
       "toolsAndGames": 300,
-      "calendarPages": 239,
+      "calendarPages": 241,
       "institutions": 56,
       "healthyNewsSources": 114,
-      "publicPagesExcludingNews": 10853,
+      "publicPagesExcludingNews": 10855,
       "reviewedIntents": 824,
       "reviewedPhrases": 4739
     },
@@ -119,13 +119,13 @@
       "worksheets": 5517,
       "workedExercises": 1745,
       "detailedExplanations": 1002,
-      "calendarAndInstitutionPages": 238,
+      "calendarAndInstitutionPages": 240,
       "games": 31,
       "toolsAndGames": 300,
-      "calendarPages": 238,
+      "calendarPages": 240,
       "institutions": 56,
       "healthyNewsSources": 103,
-      "publicPagesExcludingNews": 10322,
+      "publicPagesExcludingNews": 10324,
       "reviewedIntents": 824,
       "reviewedPhrases": 4739
     },
@@ -143,9 +143,9 @@
       "reviewedPhrases": 0,
       "workedExercises": 48255,
       "detailedExplanations": 0,
-      "calendarAndInstitutionPages": 62
+      "calendarAndInstitutionPages": 60
     },
-    "distinctPublicCanonicals": 10857,
+    "distinctPublicCanonicals": 10859,
     "reviewedEditionsLive": 2238,
     "mappedIntents": 84,
     "registeredNewsSources": 148,
@@ -185,21 +185,21 @@
     "countBasis": "Catalogue and published rows. Content depth and actual search index membership require separate evidence."
   },
   "sitemaps": {
-    "https://kitaalef.com/sitemaps/calendar.xml": 239,
+    "https://kitaalef.com/sitemaps/site.xml": 25,
+    "https://kitaalef.com/sitemaps/learning.xml": 2011,
+    "https://kitaalef.com/sitemaps/worksheets.xml": 5619,
+    "https://kitaalef.com/sitemaps/kindergarten.xml": 402,
+    "https://kitaalef.com/sitemaps/teachers.xml": 7,
+    "https://kitaalef.com/sitemaps/parents.xml": 1,
+    "https://kitaalef.com/sitemaps/students.xml": 1,
     "https://kitaalef.com/sitemaps/exams.xml": 2,
     "https://kitaalef.com/sitemaps/games.xml": 32,
-    "https://kitaalef.com/sitemaps/kindergarten.xml": 402,
-    "https://kitaalef.com/sitemaps/languages.xml": 6,
-    "https://kitaalef.com/sitemaps/learning.xml": 2011,
+    "https://kitaalef.com/sitemaps/tools.xml": 271,
+    "https://kitaalef.com/sitemaps/calendar.xml": 241,
     "https://kitaalef.com/sitemaps/magazine.xml": 2245,
     "https://kitaalef.com/sitemaps/news.xml": 2,
-    "https://kitaalef.com/sitemaps/parents.xml": 1,
     "https://kitaalef.com/sitemaps/recent-news.xml": 0,
-    "https://kitaalef.com/sitemaps/site.xml": 25,
-    "https://kitaalef.com/sitemaps/students.xml": 1,
-    "https://kitaalef.com/sitemaps/teachers.xml": 7,
-    "https://kitaalef.com/sitemaps/tools.xml": 271,
-    "https://kitaalef.com/sitemaps/worksheets.xml": 5619
+    "https://kitaalef.com/sitemaps/languages.xml": 6
   },
   "guideDepth": {
     "reviewedEditions": 500,
