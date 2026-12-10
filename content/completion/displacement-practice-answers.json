@@ -1,0 +1,56 @@
+{
+  "volume-displacement": [
+    {
+      "sha256": "879398365f5c4d541f1f96df3c3212c19cabe637f5a4b4b1aec0fa1e366c7b0a",
+      "answer": "18 סמ״ק"
+    },
+    {
+      "sha256": "5d6137af9bc00ed09e85beae6f3b493d445cb056a452e21177ce07333f87feea",
+      "answer": "52 מ״ל"
+    },
+    {
+      "sha256": "54e35a423fd785bef66e1809127bba8dd615c109786ff9e0114a3809fbd869c6",
+      "answer": "83 מ״ל"
+    },
+    {
+      "sha256": "3acca9efcacbf92077a9e4791f808574aa48d08d383a427ffb8f5edb2266d411",
+      "answer": "12 סמ״ק"
+    }
+  ],
+  "floating-solid-with-sinker": [
+    {
+      "sha256": "ebc4a9f6f31987da547199e5e1b51187d9873ad679c954d62134d32e5b02df6d",
+      "answer": "20 סמ״ק"
+    },
+    {
+      "sha256": "d473e4d1a7aced49f832be2b4bedcc90301c904a9e4483a3448a18eff6b537db",
+      "answer": "133 מ״ל"
+    },
+    {
+      "sha256": "6262a0e357470cb2d144e9ca911eb99f55d98bc4fda13fd5889c92849f8223ee",
+      "answer": "15.5 סמ״ק"
+    },
+    {
+      "sha256": "39b7e48f78cf26b488ecbcac36b1240b19ef18d90330e179d01b8b457f03af24",
+      "answer": "25 סמ״ק"
+    }
+  ],
+  "floating-boat-payload": [
+    {
+      "sha256": "5a7b2b2084cf39f47ec34a14f20d994a5957266a02e219b1bf733e13c04df896",
+      "answer": "25 גרם"
+    },
+    {
+      "sha256": "2f77149fd2c2dc577395e38e65946f0952830c6ad497171beabc30ed13e3c06c",
+      "answer": "18 גרם"
+    },
+    {
+      "sha256": "5e2c35886780bc7076aa56b47ba23f15e834ec42700395dd0274480583f36918",
+      "answer": "6 משקולות"
+    },
+    {
+      "sha256": "da187169fded3b464e256f26e84573bd6912ee2360c81b51f784cba460c3fc72",
+      "answer": "9 מ״ל"
+    }
+  ]
+}

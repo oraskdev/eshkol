@@ -1,3 +1,6 @@
+import { createHash } from "node:crypto";
+import { displacementPractice } from "@/lib/learning/displacement-practice";
+import displacementChecks from "../../../content/completion/displacement-practice-answers.json";
 import { explanations } from "@/lib/learning/explanations";
 import "server-only";
 import fixedKeys from "@/lib/learning/worksheet-answers.json";
@@ -192,6 +195,17 @@ export async function editorialProgress() {
         prompts.add(normalized);
         if(reviewedSheets.has(worksheet.slug)||reviewedAnswers.get(worksheet.slug)?.[index]===task.answer.trim())verifiedPrompts.add(normalized);
       }
+    }
+  }
+  const publishedLessons = new Set(allResources().map(lesson => lesson.slug));
+  for (const [slug, checks] of Object.entries(displacementChecks)) {
+    if (!publishedLessons.has(slug)) continue;
+    const accepted = new Set(checks.map(check => check.sha256));
+    for (const { prompt, answer, why } of displacementPractice(slug)) {
+      const normalized = prompt.normalize("NFC").replace(/\s+/g, " ").trim();
+      prompts.add(normalized);
+      const digest = createHash("sha256").update(JSON.stringify([prompt, answer, why])).digest("hex");
+      if (accepted.has(digest)) verifiedPrompts.add(normalized);
     }
   }
   const counts = {
