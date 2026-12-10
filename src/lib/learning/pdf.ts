@@ -1,4 +1,4 @@
-import { displacementPractice } from "./displacement-practice";
+import { measurementPractice } from "./measurement-practice";
 import { arithmeticCards } from "./arithmetic-cards";
 import { findColoring } from "./coloring";
 import { drawColoring } from "./coloring-pdf";
@@ -476,7 +476,7 @@ export async function worksheetPDF(
     415,
     { width: 494, align },
   );
-  const practice = displacementPractice(r.slug);
+  const practice = measurementPractice(r.slug);
   if (practice.length) {
     page("תרגול במדידה");
     practice.forEach(({ prompt }, index) => {
