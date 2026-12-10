@@ -1,8 +1,8 @@
 {
   "crawlStartedAt": "2026-12-05T02:22:08.830842+00:00",
-  "verifiedAt": "2026-12-10T12:29:19.844107+00:00",
-  "productionRelease": "c4132d907bd75181deea4d27066cdc9029c4a2cc",
-  "distinctPublicCanonicals": 10859,
+  "verifiedAt": "2026-12-10T13:25:26.805656+00:00",
+  "productionRelease": "cf327009e4d5be896aad41c37f1bd6a2326aa008",
+  "distinctPublicCanonicals": 10862,
   "currentRuntimeTracker": "https://kitaalef.com/api/editorial/progress",
   "snapshotBasis": "Latest release inventory reconciled with the public crawl, XML schema validation and catalogue API. Historical editorial and printable audits retain their own scopes.",
   "origin": "https://kitaalef.com",
@@ -34,7 +34,7 @@
     },
     "calendarPages": {
       "target": 100,
-      "observed": 240,
+      "observed": 243,
       "remaining": 0
     },
     "institutions": {
@@ -49,7 +49,7 @@
     },
     "publicPagesExcludingNews": {
       "target": 9600,
-      "observed": 10324,
+      "observed": 10327,
       "remaining": 0
     },
     "reviewedIntents": {
@@ -74,13 +74,13 @@
     },
     "calendarAndInstitutionPages": {
       "target": 300,
-      "observed": 240,
-      "remaining": 60
+      "observed": 243,
+      "remaining": 57
     }
   },
   "live": {
-    "asOf": "2026-12-10T12:28:54.886Z",
-    "release": "c4132d907bd75181deea4d27066cdc9029c4a2cc",
+    "asOf": "2026-12-10T13:24:41.842Z",
+    "release": "cf327009e4d5be896aad41c37f1bd6a2326aa008",
     "targets": {
       "guides": 2000,
       "lessons": 2000,
@@ -103,13 +103,13 @@
       "worksheets": 5517,
       "workedExercises": 20750,
       "detailedExplanations": 1002,
-      "calendarAndInstitutionPages": 240,
+      "calendarAndInstitutionPages": 243,
       "games": 31,
       "toolsAndGames": 300,
-      "calendarPages": 241,
+      "calendarPages": 244,
       "institutions": 56,
       "healthyNewsSources": 114,
-      "publicPagesExcludingNews": 10855,
+      "publicPagesExcludingNews": 10858,
       "reviewedIntents": 824,
       "reviewedPhrases": 4739
     },
@@ -119,13 +119,13 @@
       "worksheets": 5517,
       "workedExercises": 1757,
       "detailedExplanations": 1002,
-      "calendarAndInstitutionPages": 240,
+      "calendarAndInstitutionPages": 243,
       "games": 31,
       "toolsAndGames": 300,
-      "calendarPages": 240,
+      "calendarPages": 243,
       "institutions": 56,
       "healthyNewsSources": 103,
-      "publicPagesExcludingNews": 10324,
+      "publicPagesExcludingNews": 10327,
       "reviewedIntents": 824,
       "reviewedPhrases": 4739
     },
@@ -143,9 +143,9 @@
       "reviewedPhrases": 0,
       "workedExercises": 48243,
       "detailedExplanations": 0,
-      "calendarAndInstitutionPages": 60
+      "calendarAndInstitutionPages": 57
     },
-    "distinctPublicCanonicals": 10859,
+    "distinctPublicCanonicals": 10862,
     "reviewedEditionsLive": 2238,
     "mappedIntents": 84,
     "registeredNewsSources": 148,
@@ -195,7 +195,7 @@
     "https://kitaalef.com/sitemaps/exams.xml": 2,
     "https://kitaalef.com/sitemaps/games.xml": 32,
     "https://kitaalef.com/sitemaps/tools.xml": 271,
-    "https://kitaalef.com/sitemaps/calendar.xml": 241,
+    "https://kitaalef.com/sitemaps/calendar.xml": 244,
     "https://kitaalef.com/sitemaps/magazine.xml": 2245,
     "https://kitaalef.com/sitemaps/news.xml": 2,
     "https://kitaalef.com/sitemaps/recent-news.xml": 0,
