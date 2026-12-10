@@ -116,6 +116,38 @@ async function entry(
 const existing = suffix + "@example.invalid";
 let profile;
 try {
+  for (const [path, accept, essential] of [
+    ["/en", "Allow visitor analytics", "Essential only"],
+    ["/ar", "السماح بإحصاءات الزيارات", "الملفات الضرورية فقط"],
+    ["/ru", "Разрешить статистику посещений", "Только необходимые"],
+  ]) {
+    const visit = await browser.newContext({ ...devices["Desktop Chrome"], serviceWorkers: "block" });
+    try {
+      const tab = await visit.newPage();
+      // Keep this first-party consent check independent of external tag services.
+      await tab.route(/^https:\/\//, route => route.abort());
+      const requests = [];
+      tab.on("request", req => {
+        if (new URL(req.url()).pathname === "/api/track") requests.push(req.postDataJSON());
+      });
+      assert.equal((await tab.goto(base + path)).status(), 200);
+      assert.equal(await tab.locator("html").getAttribute("lang"), path.slice(1));
+      await tab.getByRole("button", { name: essential, exact: true }).click();
+      await tab.reload();
+      await tab.locator(".market-footer .settings-link").click();
+      assert.equal(requests.length, 0);
+      const recorded = tab.waitForResponse(res => new URL(res.url()).pathname === "/api/track" &&
+        res.request().postDataJSON()?.kind === "view");
+      await tab.getByRole("button", { name: accept, exact: true }).click();
+      assert.equal((await recorded).status(), 204);
+      assert.deepEqual(requests.filter(r => r.kind === "view").map(r => r.path), [path]);
+      const cookie = (await visit.cookies()).find(c => c.name === "kita_public_day");
+      assert.ok(cookie);
+      assert.equal(await db.pageView.count({where:{visitor:cookie.value,path}}), 1);
+    } finally {
+      await visit.close();
+    }
+  }
   const context = await browser.newContext({
     viewport: { width: 1280, height: 800 },
   });
