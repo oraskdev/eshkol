@@ -1,6 +1,6 @@
 {
-  "release": "d07777d69f48f13dc5156c031e9268e080fc96c9",
-  "asOf": "2026-12-10T09:20:53.383155+00:00",
+  "release": "6c3a5de92a0c589f32620913156dc4e302eacaec",
+  "asOf": "2026-12-10T09:39:19.415892+00:00",
   "site": "https://kitaalef.com",
   "requirement": "Ten distinct appropriate worksheets in each eligible age, subject, and named difficulty. All-level views deduplicate shared worksheets. Unmapped subjects require curriculum assessment.",
   "policy": "age-matched-source-v1",
@@ -33,11 +33,11 @@
   "eligiblePairCount": 637,
   "eligibleCoverage": {
     "total": 2548,
-    "satisfied": 1170,
-    "remaining": 1378,
+    "satisfied": 1174,
+    "remaining": 1374,
     "empty": 364
   },
-  "allLevelsMet": 318,
+  "allLevelsMet": 319,
   "snapshot": "worksheet-coverage-matrix.json",
   "liveCatalogue": "https://kitaalef.com/api/learning/worksheet-coverage",
   "publicSitemap": "https://kitaalef.com/sitemap.xml",
@@ -104,16 +104,6 @@
       }
     },
     {
-      "band": "גן 4–5",
-      "subject": "בריאות והרגלים",
-      "counts": {
-        "בסיס": 9,
-        "ביניים": 9,
-        "יישום": 9,
-        "העמקה": 9
-      }
-    },
-    {
       "band": "ז",
       "subject": "תנ״ך וספרות",
       "counts": {
@@ -152,52 +142,12 @@
         "יישום": 20,
         "העמקה": 8
       }
-    },
-    {
-      "band": "יב",
-      "subject": "מתמטיקה בדידה",
-      "counts": {
-        "בסיס": 8,
-        "ביניים": 8,
-        "יישום": 20,
-        "העמקה": 8
-      }
-    },
-    {
-      "band": "גן 5–6",
-      "subject": "גאומטריה",
-      "counts": {
-        "בסיס": 8,
-        "ביניים": 8,
-        "יישום": 11,
-        "העמקה": 8
-      }
-    },
-    {
-      "band": "גן 4–5",
-      "subject": "מודעות לצליל",
-      "counts": {
-        "בסיס": 8,
-        "ביניים": 8,
-        "יישום": 10,
-        "העמקה": 8
-      }
-    },
-    {
-      "band": "ד",
-      "subject": "היסטוריה",
-      "counts": {
-        "בסיס": 8,
-        "ביניים": 8,
-        "יישום": 8,
-        "העמקה": 8
-      }
     }
   ],
   "liveEditorialCounts": {
     "guides": 2238,
     "lessons": 2010,
-    "worksheets": 5515,
+    "worksheets": 5516,
     "workedExercises": 1745,
     "detailedExplanations": 1002,
     "calendarAndInstitutionPages": 238,
@@ -205,18 +155,18 @@
     "toolsAndGames": 300,
     "calendarPages": 238,
     "institutions": 56,
-    "healthyNewsSources": 102,
-    "publicPagesExcludingNews": 10320,
+    "healthyNewsSources": 103,
+    "publicPagesExcludingNews": 10321,
     "reviewedIntents": 824,
     "reviewedPhrases": 4739
   },
-  "uniquePublicCanonicals": 10861,
-  "printRuntimeRelease": "d07777d69f48f13dc5156c031e9268e080fc96c9",
+  "uniquePublicCanonicals": 10862,
+  "printRuntimeRelease": "6c3a5de92a0c589f32620913156dc4e302eacaec",
   "latestBatch": {
-    "cohort": "גן 3–4",
-    "subject": "מדעים",
-    "receipt": "preschool-science-34-live.json",
-    "acceptedDistinct": 13,
+    "cohort": "גן 4–5",
+    "subject": "בריאות והרגלים",
+    "receipt": "preschool-health-45-live.json",
+    "acceptedDistinct": 10,
     "byLevel": [
       10,
       10,
