@@ -67,3 +67,7 @@ Three existing measurement lessons now contain twelve additional worked exercise
 ## Current and next institutional dates
 
 Three source-verified university calendars bring the published inventory to 243. All 243 pages support current and next periods. National calendar counts use published dates. [Production measurements and evidence](KitaAlef-CALENDAR-OUTLOOK-2026-12-10.md)
+
+## Scale reading and measurement practice
+
+Twelve additional worked problems across three existing lessons brought the accepted exercise inventory to 1,769. Signed PDF checks covered all twelve solutions and page QR codes. [Production evidence](KitaAlef-SCALE-PRACTICE-2026-12-10.md)

@@ -1,0 +1,615 @@
+{
+  "verifiedAt": "2026-12-10T14:20:21.445707+00:00",
+  "release": "eae20259b7b13b9a6e432fae0ac2d0cc5c2f8d30",
+  "render": {
+    "id": "dep-dcdb1v5bedkc73cp8eug",
+    "release": "eae20259b7b13b9a6e432fae0ac2d0cc5c2f8d30",
+    "status": "live",
+    "finishedAt": "2026-12-10T14:19:09.796954Z"
+  },
+  "releasePR": "https://github.com/oraskdev/eshkol/pull/264",
+  "handoffCI": {
+    "checks": [
+      {
+        "conclusion": "SUCCESS",
+        "detailsUrl": "https://github.com/oraskdev/eshkol/actions/runs/48560429676/job/149200980126",
+        "status": "COMPLETED"
+      }
+    ],
+    "pr": "https://github.com/oraskdev/eshkol/pull/263"
+  },
+  "previousRelease": "cf327009e4d5be896aad41c37f1bd6a2326aa008",
+  "priorAcceptedExercises": 1757,
+  "acceptanceCounts": {
+    "guides": 2238,
+    "lessons": 2010,
+    "worksheets": 5517,
+    "workedExercises": 1769,
+    "detailedExplanations": 1002,
+    "calendarAndInstitutionPages": 243,
+    "games": 31,
+    "toolsAndGames": 300,
+    "calendarPages": 243,
+    "institutions": 56,
+    "healthyNewsSources": 103,
+    "publicPagesExcludingNews": 10327,
+    "reviewedIntents": 824,
+    "reviewedPhrases": 4739
+  },
+  "source": [
+    {
+      "url": "https://www.nist.gov/pml/owm/si-units-mass",
+      "publisher": "National Institute of Standards and Technology",
+      "title": "SI Units - Mass",
+      "sha256": "e40523580f005bba025b7bc1e6e15598d513144fa9386df31fa152e885193055",
+      "scope": "mass"
+    },
+    {
+      "url": "https://www.nist.gov/pml/owm/si-units-length",
+      "publisher": "National Institute of Standards and Technology",
+      "title": "SI Units – Length",
+      "sha256": "3c30f78273f30324a007da797db0bd894bf5e4b5ad41c8ccb52645c15e662411",
+      "scope": "length"
+    },
+    {
+      "url": "https://www.nist.gov/pml/owm/si-units-volume",
+      "publisher": "National Institute of Standards and Technology",
+      "title": "SI Units - Volume",
+      "sha256": "cc6d7bd2a878b4b7c647028a4878fb541d264bafa0bc8baa687502afa03cd83f",
+      "scope": "volume"
+    }
+  ],
+  "printedLessons": [
+    {
+      "url": "https://kitaalef.com/learn/mass-without-container",
+      "answers": [
+        "6 גרם",
+        "135 גרם",
+        "236 גרם",
+        "230 גרם"
+      ],
+      "pages": 4,
+      "watermarkOpacity": 0.09,
+      "watermarkRegionDifference": 3.581,
+      "verifiedPrompts": 4,
+      "verifiedSolutions": 4,
+      "anonymousDownload": 401,
+      "anonymousSignedURL": 401,
+      "firstPageWebpDifference": 1.825,
+      "pdfSHA256": "949d883273b5dc5fafe9e925854849d19c65502f433f8005ca51fde22219bb80",
+      "previewSHA256": "69beb3430c441d4f24bc0bd991266ebd1a48b9466f501df797858fdc1d6ba979"
+    },
+    {
+      "url": "https://kitaalef.com/learn/paper-stack-thickness",
+      "answers": [
+        "0.1 מ״מ",
+        "75 גיליונות",
+        "0.05 מ״מ",
+        "0.005 מ״מ"
+      ],
+      "pages": 4,
+      "watermarkOpacity": 0.09,
+      "watermarkRegionDifference": 5.93,
+      "verifiedPrompts": 4,
+      "verifiedSolutions": 4,
+      "anonymousDownload": 401,
+      "anonymousSignedURL": 401,
+      "firstPageWebpDifference": 1.965,
+      "pdfSHA256": "ec3af81883bc199b971b91a7026466f81477ea157b1f9c1b3892cc36edaa4e05",
+      "previewSHA256": "6310f8ec88a31a9f967b7a0e797749adca095dbd468033c97058c0369f9c0df0"
+    },
+    {
+      "url": "https://kitaalef.com/learn/graduated-jug-intervals",
+      "answers": [
+        "240 מ״ל",
+        "290 מ״ל",
+        "75 מ״ל",
+        "50 מ״ל"
+      ],
+      "pages": 4,
+      "watermarkOpacity": 0.09,
+      "watermarkRegionDifference": 3.567,
+      "verifiedPrompts": 4,
+      "verifiedSolutions": 4,
+      "anonymousDownload": 401,
+      "anonymousSignedURL": 401,
+      "firstPageWebpDifference": 1.765,
+      "pdfSHA256": "2f6642259da3e974d5a2caed18556ea6c190c5b0cb3a336e1981c422761181b2",
+      "previewSHA256": "581720242cad3b9fcd5e1bcd4bcbac9c40c35b38c32e6813fb69d59186fb8cea"
+    }
+  ],
+  "independentArithmetic": [
+    "(84 − 12) / 12 = 6",
+    "560 − 425 = 135",
+    "326 − 180 / 2 = 236",
+    "610 − 380 = 230",
+    "(18 − 3) / 150 = 0.1",
+    "9 / 0.12 = 75",
+    "6 / 40 − 10 / 100 = 0.05",
+    "1 / 200 = 0.005",
+    "200 + 2 × (300 − 200) / 5 = 240",
+    "450 − 2 × 80 = 290",
+    "650 − (600 − 25) = 75",
+    "(350 − 200) / 3 = 50"
+  ],
+  "decodedQR": [
+    {
+      "url": "https://kitaalef.com/learn/graduated-jug-intervals",
+      "page": 1
+    },
+    {
+      "url": "https://kitaalef.com/learn/graduated-jug-intervals",
+      "page": 2
+    },
+    {
+      "url": "https://kitaalef.com/learn/graduated-jug-intervals",
+      "page": 3
+    },
+    {
+      "url": "https://kitaalef.com/learn/graduated-jug-intervals",
+      "page": 4
+    },
+    {
+      "url": "https://kitaalef.com/learn/mass-without-container",
+      "page": 1
+    },
+    {
+      "url": "https://kitaalef.com/learn/mass-without-container",
+      "page": 2
+    },
+    {
+      "url": "https://kitaalef.com/learn/mass-without-container",
+      "page": 3
+    },
+    {
+      "url": "https://kitaalef.com/learn/mass-without-container",
+      "page": 4
+    },
+    {
+      "url": "https://kitaalef.com/learn/paper-stack-thickness",
+      "page": 1
+    },
+    {
+      "url": "https://kitaalef.com/learn/paper-stack-thickness",
+      "page": 2
+    },
+    {
+      "url": "https://kitaalef.com/learn/paper-stack-thickness",
+      "page": 3
+    },
+    {
+      "url": "https://kitaalef.com/learn/paper-stack-thickness",
+      "page": 4
+    }
+  ],
+  "verifiedCanonicals": [
+    {
+      "url": "https://kitaalef.com/learn/mass-without-container",
+      "modified": "2026-12-10",
+      "band": "ד׳–ו׳",
+      "subject": "מדידה",
+      "problems": 4
+    },
+    {
+      "url": "https://kitaalef.com/learn/paper-stack-thickness",
+      "modified": "2026-12-10",
+      "band": "ז׳–ט׳",
+      "subject": "מדעים",
+      "problems": 4
+    },
+    {
+      "url": "https://kitaalef.com/learn/graduated-jug-intervals",
+      "modified": "2026-12-10",
+      "band": "ד׳–ו׳",
+      "subject": "מדידה",
+      "problems": 4
+    }
+  ],
+  "publicUI": {
+    "checks": [
+      {
+        "slug": "mass-without-container",
+        "width": 320,
+        "publicQuestions": 4,
+        "readableAtViewportCenter": 4
+      },
+      {
+        "slug": "mass-without-container",
+        "width": 390,
+        "publicQuestions": 4,
+        "readableAtViewportCenter": 4
+      },
+      {
+        "slug": "mass-without-container",
+        "width": 430,
+        "publicQuestions": 4,
+        "readableAtViewportCenter": 4
+      },
+      {
+        "slug": "mass-without-container",
+        "width": 768,
+        "publicQuestions": 4,
+        "readableAtViewportCenter": 4
+      },
+      {
+        "slug": "mass-without-container",
+        "width": 1440,
+        "publicQuestions": 4,
+        "readableAtViewportCenter": 4
+      },
+      {
+        "slug": "paper-stack-thickness",
+        "width": 320,
+        "publicQuestions": 4,
+        "readableAtViewportCenter": 4
+      },
+      {
+        "slug": "paper-stack-thickness",
+        "width": 390,
+        "publicQuestions": 4,
+        "readableAtViewportCenter": 4
+      },
+      {
+        "slug": "paper-stack-thickness",
+        "width": 430,
+        "publicQuestions": 4,
+        "readableAtViewportCenter": 4
+      },
+      {
+        "slug": "paper-stack-thickness",
+        "width": 768,
+        "publicQuestions": 4,
+        "readableAtViewportCenter": 4
+      },
+      {
+        "slug": "paper-stack-thickness",
+        "width": 1440,
+        "publicQuestions": 4,
+        "readableAtViewportCenter": 4
+      },
+      {
+        "slug": "graduated-jug-intervals",
+        "width": 320,
+        "publicQuestions": 4,
+        "readableAtViewportCenter": 4
+      },
+      {
+        "slug": "graduated-jug-intervals",
+        "width": 390,
+        "publicQuestions": 4,
+        "readableAtViewportCenter": 4
+      },
+      {
+        "slug": "graduated-jug-intervals",
+        "width": 430,
+        "publicQuestions": 4,
+        "readableAtViewportCenter": 4
+      },
+      {
+        "slug": "graduated-jug-intervals",
+        "width": 768,
+        "publicQuestions": 4,
+        "readableAtViewportCenter": 4
+      },
+      {
+        "slug": "graduated-jug-intervals",
+        "width": 1440,
+        "publicQuestions": 4,
+        "readableAtViewportCenter": 4
+      }
+    ],
+    "audits": [
+      {
+        "slug": "mass-without-container",
+        "passes": 4,
+        "violations": []
+      },
+      {
+        "slug": "paper-stack-thickness",
+        "passes": 4,
+        "violations": []
+      },
+      {
+        "slug": "graduated-jug-intervals",
+        "passes": 4,
+        "violations": []
+      }
+    ]
+  },
+  "installedPublicPages": [
+    {
+      "name": "installed-mass-without-container",
+      "url": "https://kitaalef.com/learn/mass-without-container",
+      "width": 500,
+      "standalone": true
+    },
+    {
+      "name": "installed-paper-stack-thickness",
+      "url": "https://kitaalef.com/learn/paper-stack-thickness",
+      "width": 500,
+      "standalone": true
+    },
+    {
+      "name": "installed-graduated-jug-intervals",
+      "url": "https://kitaalef.com/learn/graduated-jug-intervals",
+      "width": 500,
+      "standalone": true
+    }
+  ],
+  "localAuthentication": {
+    "roles": {
+      "guest": [
+        307,
+        307
+      ],
+      "classroom": [
+        404,
+        403
+      ],
+      "super": [
+        200,
+        200
+      ]
+    },
+    "widths": [
+      320,
+      390,
+      430,
+      768,
+      1440
+    ],
+    "privateSuppressed": true
+  },
+  "productionGuest": {
+    "/admin/analytics/search": {
+      "http": 307,
+      "access": "sign-in required"
+    },
+    "/admin/growth": {
+      "http": 307,
+      "access": "sign-in required"
+    },
+    "/admin/growth/export": {
+      "http": 307,
+      "access": "sign-in required"
+    },
+    "/admin/growth/operations": {
+      "http": 307,
+      "access": "sign-in required"
+    },
+    "/admin/growth/previews": {
+      "http": 307,
+      "access": "sign-in required"
+    },
+    "/admin/growth/export?report=previews": {
+      "http": 307,
+      "access": "sign-in required"
+    },
+    "/api/editorial/progress": {
+      "http": 200,
+      "release": "eae20259b7b13b9a6e432fae0ac2d0cc5c2f8d30",
+      "privateFieldsAbsent": true
+    },
+    "/api/health": {
+      "http": 200
+    },
+    "/robots.txt": {
+      "http": 200
+    },
+    "/rss/news.xml": {
+      "http": 200,
+      "bodyType": "application/xml; charset=utf-8"
+    },
+    "/rss/magazine.xml": {
+      "http": 200,
+      "bodyType": "application/xml; charset=utf-8"
+    },
+    "googlePropertyFile": {
+      "http": 200,
+      "matchesPublishedVerificationFile": true,
+      "urlIndexing": "unverified"
+    },
+    "indexNowOwnershipFile": {
+      "http": 200,
+      "matchesPublishedVerificationFile": true,
+      "urlIndexing": "unverified"
+    }
+  },
+  "sitemaps": [
+    {
+      "url": "https://kitaalef.com/sitemap.xml",
+      "schema": "siteindex.xsd",
+      "result": "pass"
+    },
+    {
+      "url": "https://kitaalef.com/sitemaps/site.xml",
+      "entries": 25,
+      "result": "pass",
+      "schema": "sitemap.xsd + news + XHTML alternate links"
+    },
+    {
+      "url": "https://kitaalef.com/sitemaps/learning.xml",
+      "entries": 2011,
+      "result": "pass",
+      "schema": "sitemap.xsd + news + XHTML alternate links"
+    },
+    {
+      "url": "https://kitaalef.com/sitemaps/worksheets.xml",
+      "entries": 5619,
+      "result": "pass",
+      "schema": "sitemap.xsd + news + XHTML alternate links"
+    },
+    {
+      "url": "https://kitaalef.com/sitemaps/kindergarten.xml",
+      "entries": 402,
+      "result": "pass",
+      "schema": "sitemap.xsd + news + XHTML alternate links"
+    },
+    {
+      "url": "https://kitaalef.com/sitemaps/teachers.xml",
+      "entries": 7,
+      "result": "pass",
+      "schema": "sitemap.xsd + news + XHTML alternate links"
+    },
+    {
+      "url": "https://kitaalef.com/sitemaps/parents.xml",
+      "entries": 1,
+      "result": "pass",
+      "schema": "sitemap.xsd + news + XHTML alternate links"
+    },
+    {
+      "url": "https://kitaalef.com/sitemaps/students.xml",
+      "entries": 1,
+      "result": "pass",
+      "schema": "sitemap.xsd + news + XHTML alternate links"
+    },
+    {
+      "url": "https://kitaalef.com/sitemaps/exams.xml",
+      "entries": 2,
+      "result": "pass",
+      "schema": "sitemap.xsd + news + XHTML alternate links"
+    },
+    {
+      "url": "https://kitaalef.com/sitemaps/games.xml",
+      "entries": 32,
+      "result": "pass",
+      "schema": "sitemap.xsd + news + XHTML alternate links"
+    },
+    {
+      "url": "https://kitaalef.com/sitemaps/tools.xml",
+      "entries": 271,
+      "result": "pass",
+      "schema": "sitemap.xsd + news + XHTML alternate links"
+    },
+    {
+      "url": "https://kitaalef.com/sitemaps/calendar.xml",
+      "entries": 244,
+      "result": "pass",
+      "schema": "sitemap.xsd + news + XHTML alternate links"
+    },
+    {
+      "url": "https://kitaalef.com/sitemaps/magazine.xml",
+      "entries": 2245,
+      "result": "pass",
+      "schema": "sitemap.xsd + news + XHTML alternate links"
+    },
+    {
+      "url": "https://kitaalef.com/sitemaps/news.xml",
+      "entries": 2,
+      "result": "pass",
+      "schema": "sitemap.xsd + news + XHTML alternate links"
+    },
+    {
+      "url": "https://kitaalef.com/sitemaps/recent-news.xml",
+      "entries": 0,
+      "result": "empty news sitemap",
+      "schema": "urlset requires one URL",
+      "newestRssDate": "2026-12-04T04:30:05+00:00",
+      "providerGuidance": "https://developers.google.com/search/docs/crawling-indexing/sitemaps/news-sitemap"
+    },
+    {
+      "url": "https://kitaalef.com/sitemaps/languages.xml",
+      "entries": 6,
+      "result": "pass",
+      "schema": "sitemap.xsd + news + XHTML alternate links"
+    }
+  ],
+  "sitemapURLs": 10868,
+  "distinctPublicCanonicals": 10862,
+  "worksheetReference": {
+    "policy": "age-matched-source-v1",
+    "total": 2548,
+    "passed": 1182,
+    "below": 1366,
+    "empty": 364,
+    "eligiblePairCount": 637,
+    "allLevelUnionsChecked": 637,
+    "allLevelUnionsAtMinimum": 321
+  },
+  "searchIndexing": "Unverified for the three revised URLs",
+  "isolatedTests": {
+    "suites": 54,
+    "passed": 1144,
+    "typecheck": "passed",
+    "optimisedNextBuild": "passed",
+    "mobileAuth": "passed",
+    "installedOfflineFallback": "passed"
+  },
+  "evidenceArchive": "docs/evidence/KitaAlef-scale-practice-2026-12-10.zip",
+  "existingLessonContinuity": {
+    "before": {
+      "release": "cf327009e4d5be896aad41c37f1bd6a2326aa008",
+      "checks": [
+        {
+          "url": "https://kitaalef.com/learn/volume-displacement",
+          "questions": 4,
+          "digest": "7bfc123d09d012bfa16ae0d1b9eff9ecd0e50f0f8f72b0a264da88cee080d091"
+        },
+        {
+          "url": "https://kitaalef.com/learn/floating-solid-with-sinker",
+          "questions": 4,
+          "digest": "902ede8a1b6e32311bfe9c6a4e81b1bc91bd4cfaa58bcda120004b865c5cae46"
+        },
+        {
+          "url": "https://kitaalef.com/learn/floating-boat-payload",
+          "questions": 4,
+          "digest": "45002fb8b33651b454f082319b74004e9bb1f279f78f8aae25f46f1419b1b0bf"
+        }
+      ]
+    },
+    "after": {
+      "release": "eae20259b7b13b9a6e432fae0ac2d0cc5c2f8d30",
+      "checks": [
+        {
+          "url": "https://kitaalef.com/learn/volume-displacement",
+          "questions": 4,
+          "digest": "7bfc123d09d012bfa16ae0d1b9eff9ecd0e50f0f8f72b0a264da88cee080d091"
+        },
+        {
+          "url": "https://kitaalef.com/learn/floating-solid-with-sinker",
+          "questions": 4,
+          "digest": "902ede8a1b6e32311bfe9c6a4e81b1bc91bd4cfaa58bcda120004b865c5cae46"
+        },
+        {
+          "url": "https://kitaalef.com/learn/floating-boat-payload",
+          "questions": 4,
+          "digest": "45002fb8b33651b454f082319b74004e9bb1f279f78f8aae25f46f1419b1b0bf"
+        }
+      ]
+    }
+  },
+  "liveSignedInLearningAccount": {
+    "context": "ordinary signed-in learning QA account",
+    "status": {
+      "/admin/growth": {
+        "http": 307,
+        "loginRequired": true
+      },
+      "/admin/growth/export?report=previews": {
+        "http": 307,
+        "loginRequired": true
+      }
+    }
+  },
+  "lessonSources": [
+    {
+      "url": "https://openstax.org/books/chemistry-2e/pages/1-4-measurements",
+      "title": "1.4 Measurements - Chemistry 2e | OpenStax",
+      "sha256": "e468abe3c83f1068c059297470824a639e1c8cee47e1f7069fba93c487ed0bb7",
+      "lessons": [
+        "mass-without-container",
+        "graduated-jug-intervals"
+      ]
+    },
+    {
+      "url": "https://www.bipm.org/en/measurement-units/si-prefixes",
+      "title": "SI prefixes - BIPM",
+      "sha256": "e0ea3e461e84ee33f5634fc84928ff184b20bcbf384d2445bebbc6966595b414",
+      "lessons": [
+        "paper-stack-thickness"
+      ]
+    }
+  ],
+  "localBuildConfiguration": "Optimized Next build with local build persistence disabled to conserve disk. Genuine production build on GitHub and Render.",
+  "protectedPrintablePairsBuiltInCI": 5415
+}
