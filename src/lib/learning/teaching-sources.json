@@ -10839,14 +10839,16 @@
   },
   {
     "lesson": "cough-sneeze-into-elbow",
-    "sheets": [],
-    "issuer": "ויקיפדיה",
-    "title": "Cough etiquette",
-    "scope": "הערך מתאר את ההמלצה להשתעל ולהתעטש לתוך הזרוע, השרוול או המרפק כחלק מהיגיינה נשימתית. ההדגמה בבקבוק הריסוס, השימוש בממחטה והשאלה נכתבו לתרגול בגן.",
-    "printLabel": "Wikipedia (English), Cough etiquette",
-    "url": "https://en.wikipedia.org/wiki/Cough_etiquette",
-    "checkedAt": "2026-12-06",
-    "sourceSha256": "c4fa8ff95b57930869a2e544823b0d0192f9d609ee9d4f1ffd97e5ff1ab3ad57"
+    "sheets": [
+      "nursery-tissue-station"
+    ],
+    "issuer": "המרכזים האמריקאיים לבקרת מחלות ולמניעתן",
+    "title": "Healthy Habits: Coughing and Sneezing",
+    "scope": "ההנחיות מתארות כיסוי אף ופה בממחטה או במרפק, השלכת ממחטה משומשת ורחיצת ידיים. המשחקים והדוגמאות בעברית נכתבו לילדי הגן.",
+    "printLabel": "CDC · Healthy Habits: Coughing and Sneezing",
+    "url": "https://www.cdc.gov/hygiene/about/coughing-and-sneezing.html",
+    "checkedAt": "2026-12-10",
+    "sourceSha256": "e3014bb6d0e32f5a5e5b137a33fd00bae1275d53651f3745ba3d76657e73a477"
   },
   {
     "lesson": "first-sound-match-pictures",
