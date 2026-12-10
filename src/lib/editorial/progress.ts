@@ -1,5 +1,6 @@
 import { createHash } from "node:crypto";
-import { displacementPractice } from "@/lib/learning/displacement-practice";
+import { measurementPractice } from "@/lib/learning/measurement-practice";
+import scaleChecks from "../../../content/completion/scale-practice-answers.json";
 import displacementChecks from "../../../content/completion/displacement-practice-answers.json";
 import { explanations } from "@/lib/learning/explanations";
 import "server-only";
@@ -198,10 +199,10 @@ export async function editorialProgress() {
     }
   }
   const publishedLessons = new Set(allResources().map(lesson => lesson.slug));
-  for (const [slug, checks] of Object.entries(displacementChecks)) {
+  for (const [slug, checks] of Object.entries({ ...displacementChecks, ...scaleChecks })) {
     if (!publishedLessons.has(slug)) continue;
     const accepted = new Set(checks.map(check => check.sha256));
-    for (const { prompt, answer, why } of displacementPractice(slug)) {
+    for (const { prompt, answer, why } of measurementPractice(slug)) {
       const normalized = prompt.normalize("NFC").replace(/\s+/g, " ").trim();
       prompts.add(normalized);
       const digest = createHash("sha256").update(JSON.stringify([prompt, answer, why])).digest("hex");
