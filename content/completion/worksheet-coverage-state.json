@@ -1,6 +1,6 @@
 {
-  "release": "d7c41f5596a750f39f66498715a0b9ef8f2da1cd",
-  "asOf": "2026-12-05T00:03:44.255058+00:00",
+  "release": "cbbd6143bcd8bd3a8431265538068164c61135fa",
+  "asOf": "2026-12-10T08:57:48.654433+00:00",
   "site": "https://kitaalef.com",
   "requirement": "Ten distinct appropriate worksheets in each eligible age, subject, and named difficulty. All-level views deduplicate shared worksheets. Unmapped subjects require curriculum assessment.",
   "policy": "age-matched-source-v1",
@@ -30,109 +30,202 @@
     "יישום",
     "העמקה"
   ],
-  "eligiblePairCount": 435,
+  "eligiblePairCount": 637,
   "eligibleCoverage": {
-    "total": 1740,
-    "passed": 317,
-    "below": 1423,
-    "empty": 1048
+    "total": 2548,
+    "satisfied": 1170,
+    "remaining": 1378,
+    "empty": 364
   },
-  "allLevelsMet": 128,
+  "allLevelsMet": 318,
   "snapshot": "worksheet-coverage-matrix.json",
   "liveCatalogue": "https://kitaalef.com/api/learning/worksheet-coverage",
   "publicSitemap": "https://kitaalef.com/sitemap.xml",
   "continuation": "Active hourly. Continue the lowest eligible coverage; unsupported pairs require source and age review. Hourly progress is conditional on available editorial capacity and configured spending.",
   "nextEditorialBatches": [
-    [
-      "ד",
-      "גאומטריה",
-      9
-    ],
-    [
-      "ה",
-      "גאומטריה",
-      9
-    ],
-    [
-      "ו",
-      "גאומטריה",
-      9
-    ],
-    [
-      "יא",
-      "מדעים",
-      9
-    ],
-    [
-      "יא",
-      "פיזיקה",
-      9
-    ],
-    [
-      "יב",
-      "מדעים",
-      9
-    ],
-    [
-      "יב",
-      "פיזיקה",
-      9
-    ],
-    [
-      "ד",
-      "גאוגרפיה וקריאת מפות",
-      8
-    ],
-    [
-      "ד",
-      "ערבית",
-      8
-    ],
-    [
-      "ד",
-      "ערבית ותקשורת רב־לשונית",
-      8
-    ],
-    [
-      "ה",
-      "גאוגרפיה וקריאת מפות",
-      8
-    ],
-    [
-      "ה",
-      "ערבית",
-      8
-    ]
+    {
+      "band": "א",
+      "subject": "גאומטריה",
+      "counts": {
+        "בסיס": 9,
+        "ביניים": 9,
+        "יישום": 9,
+        "העמקה": 9
+      }
+    },
+    {
+      "band": "ב",
+      "subject": "גאומטריה",
+      "counts": {
+        "בסיס": 9,
+        "ביניים": 9,
+        "יישום": 9,
+        "העמקה": 9
+      }
+    },
+    {
+      "band": "ד",
+      "subject": "חגים ומועדים",
+      "counts": {
+        "בסיס": 9,
+        "ביניים": 9,
+        "יישום": 9,
+        "העמקה": 9
+      }
+    },
+    {
+      "band": "גן 5–6",
+      "subject": "ערבית",
+      "counts": {
+        "בסיס": 9,
+        "ביניים": 9,
+        "יישום": 9,
+        "העמקה": 9
+      }
+    },
+    {
+      "band": "גן 3–4",
+      "subject": "גאומטריה",
+      "counts": {
+        "בסיס": 9,
+        "ביניים": 9,
+        "יישום": 9,
+        "העמקה": 9
+      }
+    },
+    {
+      "band": "גן 3–4",
+      "subject": "ראייה מרחבית וגאומטריה",
+      "counts": {
+        "בסיס": 9,
+        "ביניים": 9,
+        "יישום": 9,
+        "העמקה": 9
+      }
+    },
+    {
+      "band": "גן 4–5",
+      "subject": "בריאות והרגלים",
+      "counts": {
+        "בסיס": 9,
+        "ביניים": 9,
+        "יישום": 9,
+        "העמקה": 9
+      }
+    },
+    {
+      "band": "ז",
+      "subject": "תנ״ך וספרות",
+      "counts": {
+        "בסיס": 8,
+        "ביניים": 8,
+        "יישום": 10,
+        "העמקה": 8
+      }
+    },
+    {
+      "band": "ח",
+      "subject": "תנ״ך וספרות",
+      "counts": {
+        "בסיס": 8,
+        "ביניים": 8,
+        "יישום": 10,
+        "העמקה": 8
+      }
+    },
+    {
+      "band": "י",
+      "subject": "מתמטיקה בדידה",
+      "counts": {
+        "בסיס": 8,
+        "ביניים": 8,
+        "יישום": 20,
+        "העמקה": 8
+      }
+    },
+    {
+      "band": "יא",
+      "subject": "מתמטיקה בדידה",
+      "counts": {
+        "בסיס": 8,
+        "ביניים": 8,
+        "יישום": 20,
+        "העמקה": 8
+      }
+    },
+    {
+      "band": "יב",
+      "subject": "מתמטיקה בדידה",
+      "counts": {
+        "בסיס": 8,
+        "ביניים": 8,
+        "יישום": 20,
+        "העמקה": 8
+      }
+    },
+    {
+      "band": "גן 5–6",
+      "subject": "גאומטריה",
+      "counts": {
+        "בסיס": 8,
+        "ביניים": 8,
+        "יישום": 11,
+        "העמקה": 8
+      }
+    },
+    {
+      "band": "גן 4–5",
+      "subject": "מודעות לצליל",
+      "counts": {
+        "בסיס": 8,
+        "ביניים": 8,
+        "יישום": 10,
+        "העמקה": 8
+      }
+    },
+    {
+      "band": "ד",
+      "subject": "היסטוריה",
+      "counts": {
+        "בסיס": 8,
+        "ביניים": 8,
+        "יישום": 8,
+        "העמקה": 8
+      }
+    }
   ],
   "liveEditorialCounts": {
-    "guides": 500,
-    "lessons": 531,
-    "worksheets": 1281,
-    "workedExercises": 1718,
-    "detailedExplanations": 6,
-    "calendarAndInstitutionPages": 100,
+    "guides": 2238,
+    "lessons": 2010,
+    "worksheets": 5515,
+    "workedExercises": 1745,
+    "detailedExplanations": 1002,
+    "calendarAndInstitutionPages": 238,
     "games": 31,
-    "toolsAndGames": 101,
-    "calendarPages": 100,
+    "toolsAndGames": 300,
+    "calendarPages": 238,
     "institutions": 56,
-    "healthyNewsSources": 113,
-    "publicPagesExcludingNews": 2532,
+    "healthyNewsSources": 102,
+    "publicPagesExcludingNews": 10320,
     "reviewedIntents": 824,
     "reviewedPhrases": 4739
   },
-  "uniquePublicCanonicals": 2959,
-  "printRuntimeRelease": "d7c41f5596a750f39f66498715a0b9ef8f2da1cd",
+  "uniquePublicCanonicals": 10861,
+  "printRuntimeRelease": "cbbd6143bcd8bd3a8431265538068164c61135fa",
   "latestBatch": {
-    "band": "גן 5–6",
-    "subject": "מתמטיקה",
-    "added": 10,
-    "gradedTasks": 40,
-    "newLessons": 1,
-    "verifiedPrintPages": 20,
-    "allLevelUnion": 19,
-    "receipts": "preschool-maths-56-live.json"
+    "cohort": "גן 3–4",
+    "subject": "מדעים",
+    "receipt": "preschool-science-34-live.json",
+    "acceptedDistinct": 13,
+    "byLevel": [
+      10,
+      10,
+      10,
+      10
+    ]
   },
-  "nextArithmeticBatch": {
+  "curriculumReviewList": "worksheet-coverage-matrix.json#curriculumReviewByBand",
+  "earlierArithmeticHandoff": {
     "band": "גן 5–6",
     "subject": "חשיבה מתמטית",
     "minimum": 10,

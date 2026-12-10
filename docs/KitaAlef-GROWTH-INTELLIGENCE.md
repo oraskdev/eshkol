@@ -51,3 +51,7 @@ Available at https://kitaalef.com/admin/growth/navigation in release `2a99f31a27
 ## Preview diagnostics
 
 Release `102a6abdb64fb66e439c3f5130e0c11eb8818c5d` adds a private report at /admin/growth/previews under worksheet analytics. The last observation is a UTC day. A detail page can identify a specific resource, while a finder page can contain several thumbnails. Both event choices use the same minimum of three, limit of 25 and permission boundary in HTML and CSV. The public first-page images and signed originals have separate access policies. [Evidence](evidence/KitaAlef-measurement-previews.zip)
+
+## Observation lesson and current library receipt
+
+The preschool science lesson includes a worked example and a checked interactive question. Current production totals and remaining curriculum gaps are in the [10 December report](KitaAlef-PRESCHOOL-SCIENCE-2026-12-10.md).
