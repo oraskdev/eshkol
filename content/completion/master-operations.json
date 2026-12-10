@@ -504,14 +504,14 @@
     },
     "calendarAndInstitutionPages": {
       "target": 300,
-      "verifiedProductionCount": 171,
-      "remaining": 129,
+      "verifiedProductionCount": 194,
+      "remaining": 106,
       "qualityVerification": "Count only verified public canonical pages. Directory records are tracked separately.",
       "dependencies": "Verified educational resources",
       "status": "in_progress",
       "productionEvidence": "https://kitaalef.com/api/editorial/progress",
       "nextAction": "Verify current production and complete remaining educational scope",
-      "lastCheckedAt": "2026-12-09T23:20Z"
+      "lastCheckedAt": "2026-12-10T02:00Z"
     }
   },
   "deployment": "dep-dc9ukvss728c738c5kqg",
@@ -1139,6 +1139,18 @@
       "merge": "e0d067b",
       "scope": "25 official calendars (Afeka, Peres x2, TAU faith holidays and girls' science programme, Open University autumn enrollment and final exams, Technion pre-academic/placement/Yael/Ofek/medicine admissions, HUJI Alpha and IDEA, Haifa entrance exams and 5 registration calendars, Ministry bagrut simulations and oral language exams, Weizmann x3); openu-summer-enrollment-2027 late-registration end corrected to 2027-07-02 (footnote marker misread)",
       "verified": "/calendars/afeka-5787, /calendars/weizmann-md-phd-admissions-2027, /calendars/haifa-entrance-exams-5787, /calendars/openu-summer-enrollment-2027 200 and in sitemaps/calendar.xml; '2 ביולי 2027' rendered; calendarAndInstitutionPages remaining 129 on release e0d067b"
+    },
+    {
+      "pr": "https://github.com/oraskdev/eshkol/pull/235",
+      "merge": "71517e3",
+      "scope": "Tracker: calendar pages 171/300",
+      "verified": "merged after chromium CI success"
+    },
+    {
+      "pr": "https://github.com/oraskdev/eshkol/pull/236",
+      "merge": "d159f2e",
+      "scope": "23 official calendars: Civil Service Commission 2027 holiday circular (Jewish, Druze, Muslim, Catholic/Protestant, Orthodox/Armenian), Technion international semesters and staff holidays, BGU semester and summer programmes, TAU summer research and Hebrew ulpans, Ministry bagrut school reporting and translated papers for olim (winter 2027), Rothberg preparatory 5787/5788 and summer courses, Weizmann Kupcinet-Getz, Rabbinate exams, HUJI conflict-research MA, Coller MBA exchange, JUC fall 2026, Student Authority TAKA, accessibility professional exams; Samaritan and civic choice-day entries dropped because the source table's weekdays contradict its dates",
+      "verified": "/calendars/csc-jewish-holidays-2027, /calendars/bagrut-olim-translated-winter-2027, /calendars/tau-hebrew-ulpans-2027, /calendars/student-authority-taka-5787, /calendars/professional-accessibility-exams-2027 200 and in sitemaps/calendar.xml; dropped slug 404; calendarAndInstitutionPages remaining 106 on release d159f2e"
     }
   ],
   "hostingPlan": {
