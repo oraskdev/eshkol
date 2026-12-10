@@ -14899,14 +14899,18 @@
   },
   {
     "lesson": "jigsaw-corner-and-edge-pieces",
-    "sheets": [],
-    "issuer": "ויקיפדיה",
-    "title": "Jigsaw puzzle",
-    "scope": "הערך מציין שרוב הפאזלים ריבועיים או מלבניים, עם חלקי שוליים שלהם צד ישר אחד ועם ארבעה חלקי פינה. המיון, בניית המסגרת והשאלה נכתבו לתרגול.",
-    "printLabel": "Wikipedia (English), Jigsaw puzzle",
-    "url": "https://en.wikipedia.org/wiki/Jigsaw_puzzle",
-    "checkedAt": "2026-12-06",
-    "sourceSha256": "41b98cdbef77a15e3ab87b9932db188daff790796db034538d7fe5e175bbbd4f"
+    "sheets": [
+      "two-triangles-one-paper-square",
+      "three-dominoes-cover-a-frame",
+      "bend-and-finish-a-picture-road"
+    ],
+    "issuer": "Department for Education",
+    "title": "Development Matters: mathematics in Reception",
+    "scope": "ההנחיות לגיל הגן מציעות בחירה וסיבוב של צורות והרכבה ופירוק של צורות. הפאזלים והפתרונות בדפים נכתבו לתרגול.",
+    "printLabel": "DfE, Development Matters: Reception mathematics",
+    "url": "https://www.gov.uk/government/publications/development-matters--2/development-matters",
+    "checkedAt": "2026-12-10",
+    "sourceSha256": "cca30f0a809352bcab2174a274b2448fae167eec6c4fae7b30c19647d2f8f31e"
   },
   {
     "lesson": "birds-that-cannot-fly",
