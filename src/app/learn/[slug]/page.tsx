@@ -1,4 +1,4 @@
-import { displacementPractice } from "@/lib/learning/displacement-practice";
+import { measurementPractice } from "@/lib/learning/measurement-practice";
 import { measurementRevisions } from "@/lib/learning/measurement-revisions";
 import { explanations } from "@/lib/learning/explanations";
 import { isolateMath } from "@/lib/learning/math-direction";
@@ -33,7 +33,7 @@ export default async function ResourcePage({ params }: Props) {
   // Labels follow the lesson's own language (Arabic, Russian), else the reader's language.
   const t = r.lang ? translatorFor(r.lang) : await getT();
   const arrow = arrowOf(t.locale);
-  const practice = displacementPractice(r.slug);
+  const practice = measurementPractice(r.slug);
   const explanation=explanations[r.slug];
   const relatedCalculator = instruments.find(tool => tool.lesson?.[0] === r.slug);
   const relatedSheets = allWorksheets().filter((w) => w.topic === r.slug);

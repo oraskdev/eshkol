@@ -1,0 +1,56 @@
+{
+  "mass-without-container": [
+    {
+      "sha256": "604fc3355fa9ab74e02b8a718494ca714c5865eb82ba3bb9113468c84c93436e",
+      "answer": "6 גרם"
+    },
+    {
+      "sha256": "8f6dd1cbb7509ecdc5d7b5a2668a92f1ee3d2e35c844b0aacf8ced2eb5f02b32",
+      "answer": "135 גרם"
+    },
+    {
+      "sha256": "baa8bb9686337a76217c98a94bf1173430bcf9bacdba9b925e7a5e1847ed428d",
+      "answer": "236 גרם"
+    },
+    {
+      "sha256": "70459e6edfa0c10846cc54969bfca577b36fd2546f7d43c2fefa938fa917a348",
+      "answer": "230 גרם"
+    }
+  ],
+  "paper-stack-thickness": [
+    {
+      "sha256": "ecaa6e6271c518907041b5b0188609026994fefd906f4d99624274e19a19280b",
+      "answer": "0.1 מ״מ"
+    },
+    {
+      "sha256": "cc5e578f03c0de70d3e300ecc1a4c3631ecc0d4e88f65e413fa3474c8cccca6a",
+      "answer": "75 גיליונות"
+    },
+    {
+      "sha256": "b8c09f5ccd5da20c25aef522a4bf72982f4ad1037f4ba2698264ecffd404a773",
+      "answer": "0.05 מ״מ"
+    },
+    {
+      "sha256": "6e05353d7f3ba2ef237e6136eb537c15086b560f5d11c37fe64ffa8654a1157d",
+      "answer": "0.005 מ״מ"
+    }
+  ],
+  "graduated-jug-intervals": [
+    {
+      "sha256": "cee9f8a989bdc44768941c6216b03fc79b9982544f16c1cea253facc580d78d4",
+      "answer": "240 מ״ל"
+    },
+    {
+      "sha256": "e9ac322d7cb754acb893588e800d16fe313b9e69ff897c899c0c0fef01cbc7b9",
+      "answer": "290 מ״ל"
+    },
+    {
+      "sha256": "62dd46e86c10793e2fd0ea9515490ff4d3e869c98a5835f91bd47b8aeac4b584",
+      "answer": "75 מ״ל"
+    },
+    {
+      "sha256": "9dd179c2cff52941a9304d7776bb9487c6950c1091fc7e59cca7223698bb0567",
+      "answer": "50 מ״ל"
+    }
+  ]
+}
