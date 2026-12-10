@@ -1,0 +1,768 @@
+{
+  "verifiedAt": "2026-12-10T21:21:40.323932+00:00",
+  "deployment": {
+    "release": "ad2e278a7016575c32fab0f32b11cb9fc6507fda",
+    "id": "dep-dcdh75fb9u1s73b4onb0",
+    "status": "live"
+  },
+  "release": "ad2e278a7016575c32fab0f32b11cb9fc6507fda",
+  "productPR": "https://github.com/oraskdev/eshkol/pull/282",
+  "handoffPR": "https://github.com/oraskdev/eshkol/pull/281",
+  "ci": "https://github.com/oraskdev/eshkol/actions/runs/48644249772/job/149501851470",
+  "unitTests": 1149,
+  "typeCheck": "passed",
+  "validationNotes": [
+    "The initial print verifier assumed all PDF text strings were UTF-16. Verification was rerun with a PDF content-stream parser that reads both PDF string encodings. Printed clock times were also independently extracted from the rendered page text."
+  ],
+  "lessonSource": {
+    "url": "https://www.gov.uk/government/publications/national-curriculum-in-england-mathematics-programmes-of-study/national-curriculum-in-england-mathematics-programmes-of-study",
+    "sha256": "dc744ea15f2b2b05fbb4cacabb1aee4bf3abdb7274e4a507885a296f47198f25",
+    "objectives": [
+      "tell the time to the hour and half past the hour and draw the hands on a clock face to show these times",
+      "tell and write the time to five minutes, including quarter past/to the hour and draw the hands on a clock face to show these times",
+      "compare durations of events [for example, to calculate the time taken by particular events or tasks]",
+      "solve problems involving converting from hours to minutes, minutes to seconds, years to months, weeks to days"
+    ]
+  },
+  "previousPublishedLessons": [
+    {
+      "slug": "clock-hour-half-hour",
+      "grade": "א׳–ב׳",
+      "priorPracticeItems": 0,
+      "canonical": "https://kitaalef.com/learn/clock-hour-half-hour"
+    },
+    {
+      "slug": "clock-five-minute-steps",
+      "grade": "א׳–ג׳",
+      "priorPracticeItems": 0,
+      "canonical": "https://kitaalef.com/learn/clock-five-minute-steps"
+    },
+    {
+      "slug": "clock-midnight",
+      "grade": "ד׳–ו׳",
+      "priorPracticeItems": 0,
+      "canonical": "https://kitaalef.com/learn/clock-midnight"
+    },
+    {
+      "slug": "hourglass-events",
+      "grade": "ד׳–ו׳",
+      "priorPracticeItems": 0,
+      "canonical": "https://kitaalef.com/learn/hourglass-events"
+    }
+  ],
+  "workedAnswers": {
+    "clock-hour-half-hour": [
+      {
+        "sha256": "061b2d740861329c9e0e76cf66d2b0df6a87fed0ee4f532f826e760d0adc61c7",
+        "answer": "שמונה וחצי"
+      },
+      {
+        "sha256": "b94af13afa1af8bd11823b3ee056d40e90f340182368040b3d6b6436b74b52a2",
+        "answer": "שתיים וחצי"
+      },
+      {
+        "sha256": "cae0b7e0ef91fc81d1dcf01a7578df2bf4d54817109be6db0dd98214f8dac00e",
+        "answer": "3 חצאי שעה"
+      },
+      {
+        "sha256": "824536d40895799abceb186b236f218702d853899b788627c735c7b490adee05",
+        "answer": "המחוג הקצר באמצע בין 6 ל־7"
+      }
+    ],
+    "clock-five-minute-steps": [
+      {
+        "sha256": "661a818e143578475cb746e3c9a519dd1e593c817556a63d35404b3b546c1b6f",
+        "answer": "45 דקות עברו, 15 דקות נשארו"
+      },
+      {
+        "sha256": "da16190cd3027a509f2f5deeba06de56659ff2c65126c0f680047954a7a46a64",
+        "answer": "על המספר 6"
+      },
+      {
+        "sha256": "a52e3073ca219b9031afe10f822c2d14b845c5220212a00007f46fdb10860b36",
+        "answer": "שתיים וחמישים וחמש"
+      },
+      {
+        "sha256": "1be4a4c25e48a5607b565033f6daddd2bad1d967dd61a37f9a7a068c43298822",
+        "answer": "20 דקות"
+      }
+    ],
+    "clock-midnight": [
+      {
+        "sha256": "4538630d3770a61a426f126b8500a0c3829b8f211d71e07ec91f8f225f937b78",
+        "answer": "39 דקות"
+      },
+      {
+        "sha256": "95a96140078cabd0c95c57ef65f658dd979902f925d13b1187cea0a6ce0341f7",
+        "answer": "יום שלישי בשעה 23:31"
+      },
+      {
+        "sha256": "a334502e339edcbe6fc4a6668502fdf7c0f669c799cd8c0d66171c7dc3f9f13c",
+        "answer": "85 דקות"
+      },
+      {
+        "sha256": "39d11678497805f9cc4010622838e5349242c5d8904fd1b4c1e727a9c91018ca",
+        "answer": "28 דקות"
+      }
+    ],
+    "hourglass-events": [
+      {
+        "sha256": "1987c0d34033c298bbf7d83b36776b0b3e3819f397bc276b318341e6cc8db91f",
+        "answer": "3 דקות"
+      },
+      {
+        "sha256": "95d4b63998f41b73649ae6b8ed10a27beb7a1765709358fa8042f2a617e44ee1",
+        "answer": "4 דקות"
+      },
+      {
+        "sha256": "f497df462023535661662dc28ec57a40fa945c32602abe838ec52c4449e7bd8e",
+        "answer": "15 דקות"
+      },
+      {
+        "sha256": "8643c71e67e4c042df62cfde92d2e615db045bb57c5e6447a3ecd3420d11c0db",
+        "answer": "שלוש דקות אינן אפשריות. שתי דקות עוברות מדקה 10 עד דקה 12."
+      }
+    ]
+  },
+  "answerChecks": [
+    "Computed angular positions at whole and half hours and counted half-hour intervals.",
+    "Mapped five-minute steps to dial positions, including the wrap from 10 through 12 to 2.",
+    "Subtracted calendar datetimes across adjacent days, accounted for the break and intersected two observation windows.",
+    "Compared emptying times, calculated the first common multiple, and checked parity of all events over a full cycle."
+  ],
+  "productionPDFs": [
+    {
+      "educationalLevel": "א׳–ב׳",
+      "dateModified": "2026-12-10",
+      "workedSolutionsAbsentFromPublicHTML": true,
+      "layout": [
+        {
+          "page": 3,
+          "linesPerRow": [
+            2,
+            2,
+            2,
+            2
+          ],
+          "printedTimes": 0
+        },
+        {
+          "page": 4,
+          "linesPerRow": [
+            3,
+            3,
+            3,
+            3
+          ],
+          "printedTimes": 0
+        }
+      ],
+      "url": "https://kitaalef.com/learn/clock-hour-half-hour",
+      "answers": [
+        "שמונה וחצי",
+        "שתיים וחצי",
+        "3 חצאי שעה",
+        "המחוג הקצר באמצע בין 6 ל־7"
+      ],
+      "pages": 4,
+      "watermarkOpacity": 0.09,
+      "watermarkRegionDifference": 2.599,
+      "verifiedPrompts": 4,
+      "verifiedSolutions": 4,
+      "anonymousDownload": 401,
+      "anonymousSignedURL": 401,
+      "firstPageWebpDifference": 1.605,
+      "pdfSHA256": "5f6cc44a1fa550071668458d48c4e31dc14fdc148c71fa909dba337b1aea7465",
+      "previewSHA256": "1f0c94a26b26afe162b6aac800683210ade4124d4334718b3d677b5d98149e7d"
+    },
+    {
+      "educationalLevel": "א׳–ג׳",
+      "dateModified": "2026-12-10",
+      "workedSolutionsAbsentFromPublicHTML": true,
+      "layout": [
+        {
+          "page": 3,
+          "linesPerRow": [
+            2,
+            2,
+            3,
+            3
+          ],
+          "printedTimes": 0
+        },
+        {
+          "page": 4,
+          "linesPerRow": [
+            3,
+            3,
+            3,
+            3
+          ],
+          "printedTimes": 0
+        }
+      ],
+      "url": "https://kitaalef.com/learn/clock-five-minute-steps",
+      "answers": [
+        "45 דקות עברו, 15 דקות נשארו",
+        "על המספר 6",
+        "שתיים וחמישים וחמש",
+        "20 דקות"
+      ],
+      "pages": 4,
+      "watermarkOpacity": 0.09,
+      "watermarkRegionDifference": 2.687,
+      "verifiedPrompts": 4,
+      "verifiedSolutions": 4,
+      "anonymousDownload": 401,
+      "anonymousSignedURL": 401,
+      "firstPageWebpDifference": 1.652,
+      "pdfSHA256": "b10f506b357ee10dea5426d37711a381afa2ecd632989731c0dc638c6d3f4c4b",
+      "previewSHA256": "a142b38312604e3d1c436fd23520fae9cd3362be30c80fa73b852ba0a41727f0"
+    },
+    {
+      "educationalLevel": "ד׳–ו׳",
+      "dateModified": "2026-12-10",
+      "workedSolutionsAbsentFromPublicHTML": true,
+      "layout": [
+        {
+          "page": 3,
+          "linesPerRow": [
+            2,
+            2,
+            2,
+            2
+          ],
+          "printedTimes": 9
+        },
+        {
+          "page": 4,
+          "linesPerRow": [
+            3,
+            3,
+            3,
+            3
+          ],
+          "printedTimes": 3
+        }
+      ],
+      "url": "https://kitaalef.com/learn/clock-midnight",
+      "answers": [
+        "39 דקות",
+        "יום שלישי בשעה 23:31",
+        "85 דקות",
+        "28 דקות"
+      ],
+      "pages": 4,
+      "watermarkOpacity": 0.09,
+      "watermarkRegionDifference": 2.607,
+      "verifiedPrompts": 4,
+      "verifiedSolutions": 4,
+      "anonymousDownload": 401,
+      "anonymousSignedURL": 401,
+      "firstPageWebpDifference": 1.238,
+      "pdfSHA256": "04815e746b66ad65d070312c5f307ba9dd261c86c1513aba53571aa325937c40",
+      "previewSHA256": "332af049c2fbe9c48d7c74f5c6e414ddeccf802c30468bb3af01a0be78b3f216"
+    },
+    {
+      "educationalLevel": "ד׳–ו׳",
+      "dateModified": "2026-12-10",
+      "workedSolutionsAbsentFromPublicHTML": true,
+      "layout": [
+        {
+          "page": 3,
+          "linesPerRow": [
+            3,
+            3,
+            3,
+            3
+          ],
+          "printedTimes": 0
+        },
+        {
+          "page": 4,
+          "linesPerRow": [
+            3,
+            3,
+            3,
+            4
+          ],
+          "printedTimes": 0
+        }
+      ],
+      "url": "https://kitaalef.com/learn/hourglass-events",
+      "answers": [
+        "3 דקות",
+        "4 דקות",
+        "15 דקות",
+        "שלוש דקות אינן אפשריות. שתי דקות עוברות מדקה 10 עד דקה 12."
+      ],
+      "pages": 4,
+      "watermarkOpacity": 0.09,
+      "watermarkRegionDifference": 4.066,
+      "verifiedPrompts": 4,
+      "verifiedSolutions": 4,
+      "anonymousDownload": 401,
+      "anonymousSignedURL": 401,
+      "firstPageWebpDifference": 1.909,
+      "pdfSHA256": "163f9d88c32f23cd588e2d41da5bb99600ec020a0c1b00087f88b2679175dde1",
+      "previewSHA256": "431e270f66534e943794e45ce4d6c6f47cb0a8904dbf63fe81cc9214f647480a"
+    }
+  ],
+  "decodedFooters": [
+    {
+      "url": "https://kitaalef.com/learn/clock-five-minute-steps",
+      "page": 1
+    },
+    {
+      "url": "https://kitaalef.com/learn/clock-five-minute-steps",
+      "page": 2
+    },
+    {
+      "url": "https://kitaalef.com/learn/clock-five-minute-steps",
+      "page": 3
+    },
+    {
+      "url": "https://kitaalef.com/learn/clock-five-minute-steps",
+      "page": 4
+    },
+    {
+      "url": "https://kitaalef.com/learn/clock-hour-half-hour",
+      "page": 1
+    },
+    {
+      "url": "https://kitaalef.com/learn/clock-hour-half-hour",
+      "page": 2
+    },
+    {
+      "url": "https://kitaalef.com/learn/clock-hour-half-hour",
+      "page": 3
+    },
+    {
+      "url": "https://kitaalef.com/learn/clock-hour-half-hour",
+      "page": 4
+    },
+    {
+      "url": "https://kitaalef.com/learn/clock-midnight",
+      "page": 1
+    },
+    {
+      "url": "https://kitaalef.com/learn/clock-midnight",
+      "page": 2
+    },
+    {
+      "url": "https://kitaalef.com/learn/clock-midnight",
+      "page": 3
+    },
+    {
+      "url": "https://kitaalef.com/learn/clock-midnight",
+      "page": 4
+    },
+    {
+      "url": "https://kitaalef.com/learn/hourglass-events",
+      "page": 1
+    },
+    {
+      "url": "https://kitaalef.com/learn/hourglass-events",
+      "page": 2
+    },
+    {
+      "url": "https://kitaalef.com/learn/hourglass-events",
+      "page": 3
+    },
+    {
+      "url": "https://kitaalef.com/learn/hourglass-events",
+      "page": 4
+    }
+  ],
+  "publicLayouts": {
+    "checks": [
+      {
+        "slug": "clock-hour-half-hour",
+        "width": 320,
+        "publicQuestions": 4,
+        "readableAtViewportCenter": 4
+      },
+      {
+        "slug": "clock-hour-half-hour",
+        "width": 390,
+        "publicQuestions": 4,
+        "readableAtViewportCenter": 4
+      },
+      {
+        "slug": "clock-hour-half-hour",
+        "width": 430,
+        "publicQuestions": 4,
+        "readableAtViewportCenter": 4
+      },
+      {
+        "slug": "clock-hour-half-hour",
+        "width": 768,
+        "publicQuestions": 4,
+        "readableAtViewportCenter": 4
+      },
+      {
+        "slug": "clock-hour-half-hour",
+        "width": 1440,
+        "publicQuestions": 4,
+        "readableAtViewportCenter": 4
+      },
+      {
+        "slug": "clock-five-minute-steps",
+        "width": 320,
+        "publicQuestions": 4,
+        "readableAtViewportCenter": 4
+      },
+      {
+        "slug": "clock-five-minute-steps",
+        "width": 390,
+        "publicQuestions": 4,
+        "readableAtViewportCenter": 4
+      },
+      {
+        "slug": "clock-five-minute-steps",
+        "width": 430,
+        "publicQuestions": 4,
+        "readableAtViewportCenter": 4
+      },
+      {
+        "slug": "clock-five-minute-steps",
+        "width": 768,
+        "publicQuestions": 4,
+        "readableAtViewportCenter": 4
+      },
+      {
+        "slug": "clock-five-minute-steps",
+        "width": 1440,
+        "publicQuestions": 4,
+        "readableAtViewportCenter": 4
+      },
+      {
+        "slug": "clock-midnight",
+        "width": 320,
+        "publicQuestions": 4,
+        "readableAtViewportCenter": 4
+      },
+      {
+        "slug": "clock-midnight",
+        "width": 390,
+        "publicQuestions": 4,
+        "readableAtViewportCenter": 4
+      },
+      {
+        "slug": "clock-midnight",
+        "width": 430,
+        "publicQuestions": 4,
+        "readableAtViewportCenter": 4
+      },
+      {
+        "slug": "clock-midnight",
+        "width": 768,
+        "publicQuestions": 4,
+        "readableAtViewportCenter": 4
+      },
+      {
+        "slug": "clock-midnight",
+        "width": 1440,
+        "publicQuestions": 4,
+        "readableAtViewportCenter": 4
+      },
+      {
+        "slug": "hourglass-events",
+        "width": 320,
+        "publicQuestions": 4,
+        "readableAtViewportCenter": 4
+      },
+      {
+        "slug": "hourglass-events",
+        "width": 390,
+        "publicQuestions": 4,
+        "readableAtViewportCenter": 4
+      },
+      {
+        "slug": "hourglass-events",
+        "width": 430,
+        "publicQuestions": 4,
+        "readableAtViewportCenter": 4
+      },
+      {
+        "slug": "hourglass-events",
+        "width": 768,
+        "publicQuestions": 4,
+        "readableAtViewportCenter": 4
+      },
+      {
+        "slug": "hourglass-events",
+        "width": 1440,
+        "publicQuestions": 4,
+        "readableAtViewportCenter": 4
+      }
+    ],
+    "audits": [
+      {
+        "slug": "clock-hour-half-hour",
+        "passes": 4,
+        "violations": []
+      },
+      {
+        "slug": "clock-five-minute-steps",
+        "passes": 4,
+        "violations": []
+      },
+      {
+        "slug": "clock-midnight",
+        "passes": 4,
+        "violations": []
+      },
+      {
+        "slug": "hourglass-events",
+        "passes": 4,
+        "violations": []
+      }
+    ]
+  },
+  "installedApp": {
+    "release": "ad2e278a7016575c32fab0f32b11cb9fc6507fda",
+    "manifestId": "https://kitaalef.com/",
+    "registration": {
+      "badgeCount": 0,
+      "fileHandlers": []
+    },
+    "pages": [
+      {
+        "name": "practice",
+        "url": "https://kitaalef.com/learn/clock-midnight",
+        "width": 500,
+        "standalone": true
+      },
+      {
+        "name": "choose-file",
+        "url": "https://kitaalef.com/learn/clock-midnight",
+        "width": 500,
+        "standalone": true
+      },
+      {
+        "name": "sign-in",
+        "url": "https://kitaalef.com/learn/clock-midnight",
+        "width": 500,
+        "standalone": true
+      }
+    ]
+  },
+  "authBoundary": {
+    "ordinaryAccount": {
+      "context": "ordinary signed-in learning QA account",
+      "status": {
+        "/admin/growth": {
+          "http": 307,
+          "loginRequired": true
+        },
+        "/admin/growth/export?report=previews": {
+          "http": 307,
+          "loginRequired": true
+        }
+      }
+    },
+    "guest": {
+      "/admin/analytics/search": {
+        "http": 307,
+        "access": "sign-in required"
+      },
+      "/admin/growth": {
+        "http": 307,
+        "access": "sign-in required"
+      },
+      "/admin/growth/export": {
+        "http": 307,
+        "access": "sign-in required"
+      },
+      "/admin/growth/operations": {
+        "http": 307,
+        "access": "sign-in required"
+      },
+      "/admin/growth/previews": {
+        "http": 307,
+        "access": "sign-in required"
+      },
+      "/admin/growth/export?report=previews": {
+        "http": 307,
+        "access": "sign-in required"
+      },
+      "/api/editorial/progress": {
+        "http": 200,
+        "release": "ad2e278a7016575c32fab0f32b11cb9fc6507fda",
+        "privateFieldsAbsent": true
+      },
+      "/api/health": {
+        "http": 200
+      },
+      "/robots.txt": {
+        "http": 200
+      },
+      "/rss/news.xml": {
+        "http": 200,
+        "bodyType": "application/xml; charset=utf-8"
+      },
+      "/rss/magazine.xml": {
+        "http": 200,
+        "bodyType": "application/xml; charset=utf-8"
+      },
+      "googlePropertyFile": {
+        "http": 200,
+        "matchesPublishedVerificationFile": true,
+        "urlIndexing": "unverified"
+      },
+      "indexNowOwnershipFile": {
+        "http": 200,
+        "matchesPublishedVerificationFile": true,
+        "urlIndexing": "unverified"
+      }
+    },
+    "isolatedRoles": {
+      "roles": {
+        "guest": [
+          307,
+          307
+        ],
+        "classroom": [
+          404,
+          403
+        ],
+        "super": [
+          200,
+          200
+        ]
+      },
+      "widths": [
+        320,
+        390,
+        430,
+        768,
+        1440
+      ],
+      "privateSuppressed": true
+    }
+  },
+  "sitemaps": [
+    {
+      "url": "https://kitaalef.com/sitemap.xml",
+      "schema": "siteindex.xsd",
+      "result": "pass"
+    },
+    {
+      "url": "https://kitaalef.com/sitemaps/site.xml",
+      "entries": 25,
+      "result": "pass",
+      "schema": "sitemap.xsd + news + XHTML alternate links"
+    },
+    {
+      "url": "https://kitaalef.com/sitemaps/learning.xml",
+      "entries": 2011,
+      "result": "pass",
+      "schema": "sitemap.xsd + news + XHTML alternate links"
+    },
+    {
+      "url": "https://kitaalef.com/sitemaps/worksheets.xml",
+      "entries": 5626,
+      "result": "pass",
+      "schema": "sitemap.xsd + news + XHTML alternate links"
+    },
+    {
+      "url": "https://kitaalef.com/sitemaps/kindergarten.xml",
+      "entries": 402,
+      "result": "pass",
+      "schema": "sitemap.xsd + news + XHTML alternate links"
+    },
+    {
+      "url": "https://kitaalef.com/sitemaps/teachers.xml",
+      "entries": 7,
+      "result": "pass",
+      "schema": "sitemap.xsd + news + XHTML alternate links"
+    },
+    {
+      "url": "https://kitaalef.com/sitemaps/parents.xml",
+      "entries": 1,
+      "result": "pass",
+      "schema": "sitemap.xsd + news + XHTML alternate links"
+    },
+    {
+      "url": "https://kitaalef.com/sitemaps/students.xml",
+      "entries": 1,
+      "result": "pass",
+      "schema": "sitemap.xsd + news + XHTML alternate links"
+    },
+    {
+      "url": "https://kitaalef.com/sitemaps/exams.xml",
+      "entries": 2,
+      "result": "pass",
+      "schema": "sitemap.xsd + news + XHTML alternate links"
+    },
+    {
+      "url": "https://kitaalef.com/sitemaps/games.xml",
+      "entries": 32,
+      "result": "pass",
+      "schema": "sitemap.xsd + news + XHTML alternate links"
+    },
+    {
+      "url": "https://kitaalef.com/sitemaps/tools.xml",
+      "entries": 272,
+      "result": "pass",
+      "schema": "sitemap.xsd + news + XHTML alternate links"
+    },
+    {
+      "url": "https://kitaalef.com/sitemaps/calendar.xml",
+      "entries": 250,
+      "result": "pass",
+      "schema": "sitemap.xsd + news + XHTML alternate links"
+    },
+    {
+      "url": "https://kitaalef.com/sitemaps/magazine.xml",
+      "entries": 2245,
+      "result": "pass",
+      "schema": "sitemap.xsd + news + XHTML alternate links"
+    },
+    {
+      "url": "https://kitaalef.com/sitemaps/news.xml",
+      "entries": 2,
+      "result": "pass",
+      "schema": "sitemap.xsd + news + XHTML alternate links"
+    },
+    {
+      "url": "https://kitaalef.com/sitemaps/recent-news.xml",
+      "entries": 0,
+      "result": "empty news sitemap",
+      "schema": "urlset requires one URL",
+      "newestRssDate": "2026-12-04T04:30:05+00:00",
+      "providerGuidance": "https://developers.google.com/search/docs/crawling-indexing/sitemaps/news-sitemap"
+    },
+    {
+      "url": "https://kitaalef.com/sitemaps/languages.xml",
+      "entries": 6,
+      "result": "pass",
+      "schema": "sitemap.xsd + news + XHTML alternate links"
+    }
+  ],
+  "lessonSitemapDates": {
+    "clock-hour-half-hour": "2026-12-10",
+    "clock-five-minute-steps": "2026-12-10",
+    "clock-midnight": "2026-12-10",
+    "hourglass-events": "2026-12-10"
+  },
+  "canonicalCount": 10876,
+  "acceptanceCounts": {
+    "guides": 2238,
+    "lessons": 2010,
+    "worksheets": 5524,
+    "workedExercises": 1793,
+    "detailedExplanations": 1002,
+    "calendarAndInstitutionPages": 249,
+    "games": 31,
+    "toolsAndGames": 301,
+    "calendarPages": 249,
+    "institutions": 56,
+    "healthyNewsSources": 115,
+    "publicPagesExcludingNews": 10341,
+    "reviewedIntents": 824,
+    "reviewedPhrases": 4739
+  },
+  "searchIndexing": "unverified"
+}

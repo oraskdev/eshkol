@@ -1,7 +1,7 @@
 {
   "specification": "Master Completion, Growth Intelligence & Autonomous Operations, sections 1–26",
-  "verifiedAt": "2026-12-10T20:19:56.801357+00:00",
-  "verifiedRelease": "c5f3714c536d5982348f61b7e0f93ad5dea6e3c2",
+  "verifiedAt": "2026-12-10T21:21:40.323932+00:00",
+  "verifiedRelease": "ad2e278a7016575c32fab0f32b11cb9fc6507fda",
   "worksheetsAutomation": "Automation_e58f29f628588191a7618304ed85e1d5",
   "growthAutomation": "Automation_129a876ce01081918ed3114a92204970",
   "terms": "Coverage pairs without age-matched primary evidence are tracked separately. Public URLs, distinct worked prompts, explanation sections, computer capabilities and provider index membership are different measurements.",
@@ -117,12 +117,12 @@
       "target": "See numerical targets",
       "verifiedProductionCount": null,
       "remaining": "Open until item-level acceptance",
-      "qualityVerification": "Eight new Hebrew length problems and worked answers checked in two protected lesson PDFs. Checked age metadata, first-page previews and all eight QR footers.",
+      "qualityVerification": "Four existing Hebrew time lessons now cover clock positions, elapsed time and event timing. Sixteen new worked problems were checked in the served PDFs.",
       "dependencies": "Curriculum, sources and editorial proof",
       "status": "in_progress",
-      "productionEvidence": "content/completion/length-practice-live.json",
+      "productionEvidence": "content/completion/time-measurement-live.json",
       "nextAction": "Continue adding original practice to existing lessons with a documented learning gap. Check each numerical result independently and verify the signed print output.",
-      "lastCheckedAt": "2026-12-10T19:24:59.417741+00:00"
+      "lastCheckedAt": "2026-12-10T21:21:40.323932+00:00"
     },
     {
       "section": "10",
@@ -369,7 +369,7 @@
       "status": "met",
       "productionEvidence": "https://kitaalef.com/api/editorial/progress",
       "nextAction": "Verify current production and complete remaining educational scope",
-      "lastCheckedAt": "2026-12-10T20:19:56.801357+00:00"
+      "lastCheckedAt": "2026-12-10T21:21:40.323932+00:00"
     },
     "lessons": {
       "target": 2000,
@@ -380,7 +380,7 @@
       "status": "met",
       "productionEvidence": "https://kitaalef.com/api/editorial/progress",
       "nextAction": "Verify current production and complete remaining educational scope",
-      "lastCheckedAt": "2026-12-10T20:19:56.801357+00:00"
+      "lastCheckedAt": "2026-12-10T21:21:40.323932+00:00"
     },
     "worksheets": {
       "target": 5000,
@@ -391,7 +391,7 @@
       "status": "met",
       "productionEvidence": "https://kitaalef.com/api/editorial/progress",
       "nextAction": "Verify current production and complete remaining educational scope",
-      "lastCheckedAt": "2026-12-10T20:19:56.801357+00:00"
+      "lastCheckedAt": "2026-12-10T21:21:40.323932+00:00"
     },
     "toolsAndGames": {
       "target": 300,
@@ -402,7 +402,7 @@
       "status": "complete",
       "productionEvidence": "content/completion/length-practice-live.json",
       "nextAction": "Verify current production and complete remaining educational scope",
-      "lastCheckedAt": "2026-12-10T20:19:56.801357+00:00"
+      "lastCheckedAt": "2026-12-10T21:21:40.323932+00:00"
     },
     "games": {
       "target": 30,
@@ -413,7 +413,7 @@
       "status": "complete",
       "productionEvidence": "https://kitaalef.com/api/editorial/progress",
       "nextAction": "Verify current production and complete remaining educational scope",
-      "lastCheckedAt": "2026-12-10T20:19:56.801357+00:00"
+      "lastCheckedAt": "2026-12-10T21:21:40.323932+00:00"
     },
     "calendarPages": {
       "target": 100,
@@ -424,7 +424,7 @@
       "status": "complete",
       "productionEvidence": "https://kitaalef.com/api/editorial/progress",
       "nextAction": "Verify current production and complete remaining educational scope",
-      "lastCheckedAt": "2026-12-10T20:19:56.801357+00:00"
+      "lastCheckedAt": "2026-12-10T21:21:40.323932+00:00"
     },
     "institutions": {
       "target": 40,
@@ -435,18 +435,18 @@
       "status": "complete",
       "productionEvidence": "https://kitaalef.com/api/editorial/progress",
       "nextAction": "Verify current production and complete remaining educational scope",
-      "lastCheckedAt": "2026-12-10T20:19:56.801357+00:00"
+      "lastCheckedAt": "2026-12-10T21:21:40.323932+00:00"
     },
     "healthyNewsSources": {
       "target": 100,
-      "verifiedProductionCount": 113,
+      "verifiedProductionCount": 115,
       "remaining": 0,
       "qualityVerification": "Resource-level acceptance receipts and live catalogue; further review tracked separately",
       "dependencies": "Verified educational resources",
       "status": "complete",
       "productionEvidence": "https://kitaalef.com/api/editorial/progress",
       "nextAction": "Verify current production and complete remaining educational scope",
-      "lastCheckedAt": "2026-12-10T20:19:56.801357+00:00"
+      "lastCheckedAt": "2026-12-10T21:21:40.323932+00:00"
     },
     "publicPagesExcludingNews": {
       "target": 9600,
@@ -457,7 +457,7 @@
       "status": "met",
       "productionEvidence": "https://kitaalef.com/api/editorial/progress",
       "nextAction": "Verify current production and complete remaining educational scope",
-      "lastCheckedAt": "2026-12-10T20:19:56.801357+00:00"
+      "lastCheckedAt": "2026-12-10T21:21:40.323932+00:00"
     },
     "reviewedIntents": {
       "target": 824,
@@ -468,7 +468,7 @@
       "status": "complete",
       "productionEvidence": "https://kitaalef.com/api/editorial/progress",
       "nextAction": "Verify current production and complete remaining educational scope",
-      "lastCheckedAt": "2026-12-10T20:19:56.801357+00:00"
+      "lastCheckedAt": "2026-12-10T21:21:40.323932+00:00"
     },
     "reviewedPhrases": {
       "target": 4739,
@@ -479,18 +479,18 @@
       "status": "complete",
       "productionEvidence": "https://kitaalef.com/api/editorial/progress",
       "nextAction": "Verify current production and complete remaining educational scope",
-      "lastCheckedAt": "2026-12-10T20:19:56.801357+00:00"
+      "lastCheckedAt": "2026-12-10T21:21:40.323932+00:00"
     },
     "workedExercises": {
       "target": 50000,
-      "verifiedProductionCount": 1777,
-      "remaining": 48223,
-      "qualityVerification": "Distinct normalized prompts with answers and explanations checked against independent receipts. Includes twelve measurement problems with content hashes and signed PDF verification.",
+      "verifiedProductionCount": 1793,
+      "remaining": 48207,
+      "qualityVerification": "Sixteen distinct lesson problems with independently checked time calculations. All sixteen prompts and reasoned answers were verified in signed production PDFs.",
       "dependencies": "Verified educational resources",
       "status": "in_progress",
-      "productionEvidence": "content/completion/length-practice-live.json",
+      "productionEvidence": "content/completion/time-measurement-live.json",
       "nextAction": "Verify current production and complete remaining educational scope",
-      "lastCheckedAt": "2026-12-10T20:19:56.801357+00:00"
+      "lastCheckedAt": "2026-12-10T21:21:40.323932+00:00"
     },
     "detailedExplanations": {
       "target": 1000,
@@ -501,7 +501,7 @@
       "status": "complete",
       "productionEvidence": "https://kitaalef.com/api/editorial/progress",
       "nextAction": "Verify current production and complete remaining educational scope",
-      "lastCheckedAt": "2026-12-10T20:19:56.801357+00:00"
+      "lastCheckedAt": "2026-12-10T21:21:40.323932+00:00"
     },
     "calendarAndInstitutionPages": {
       "target": 300,
@@ -512,10 +512,10 @@
       "status": "in_progress",
       "productionEvidence": "content/completion/uk-university-terms-live.json",
       "nextAction": "Verify current production and complete remaining educational scope",
-      "lastCheckedAt": "2026-12-10T20:19:56.801357+00:00"
+      "lastCheckedAt": "2026-12-10T21:21:40.323932+00:00"
     }
   },
-  "deployment": "dep-dcdganlg1s2s73bf6m70",
+  "deployment": "dep-dcdh75fb9u1s73b4onb0",
   "automationReceipts": [
     {
       "id": "Automation_e58f29f628588191a7618304ed85e1d5",
@@ -1285,5 +1285,10 @@
     "pages": 6,
     "periods": 37,
     "printedDateCells": 74
+  },
+  "timeMeasurementVerification": {
+    "receipt": "content/completion/time-measurement-live.json",
+    "newExercises": 16,
+    "updatedLessons": 4
   }
 }
