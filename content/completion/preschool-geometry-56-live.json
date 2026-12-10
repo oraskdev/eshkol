@@ -1,0 +1,639 @@
+{
+  "release": "4cd98c0ff7cd128594dddb2e2fb07d18b162d209",
+  "render": {
+    "id": "dep-dcddt5u7bikc73c3rvng",
+    "status": "live",
+    "commit": "4cd98c0ff7cd128594dddb2e2fb07d18b162d209"
+  },
+  "verifiedAt": "2026-12-10T17:33:46.415450+00:00",
+  "policy": "age-matched-source-v1",
+  "age": "גן 5–6",
+  "subject": "גאומטריה",
+  "primarySources": [
+    "https://www.gov.uk/government/publications/national-curriculum-in-england-mathematics-programmes-of-study/national-curriculum-in-england-mathematics-programmes-of-study#year-1-programme-of-study",
+    "https://www.gov.uk/national-curriculum",
+    "https://www.gov.uk/government/publications/development-matters--2/development-matters"
+  ],
+  "new": [
+    "kindergarten-fence-for-two-gardens",
+    "kindergarten-turn-a-window-corner"
+  ],
+  "publicFilters": [
+    {
+      "url": "https://kitaalef.com/worksheets?band=%D7%92%D7%9F+5%E2%80%936&subject=%D7%92%D7%90%D7%95%D7%9E%D7%98%D7%A8%D7%99%D7%94&level=",
+      "level": "",
+      "slugs": [
+        "craft-sticks-loop-q4",
+        "jigsaw-frame-first-farm-n24",
+        "jigsaw-piece-hunt-game-t20",
+        "jigsaw-sort-three-piles-n24",
+        "kindergarten-fence-for-two-gardens",
+        "kindergarten-turn-a-window-corner",
+        "practice-path-endpoints-8f71eeb11777",
+        "repair-the-loop",
+        "stop-sign-count-sides-n4",
+        "stop-sign-octagon-sticker-game-t22",
+        "stop-sign-walk-n4",
+        "string-ends-touch-q4",
+        "trace-the-two-ends"
+      ],
+      "acceptedSlugs": [
+        "craft-sticks-loop-q4",
+        "jigsaw-frame-first-farm-n24",
+        "jigsaw-piece-hunt-game-t20",
+        "jigsaw-sort-three-piles-n24",
+        "kindergarten-fence-for-two-gardens",
+        "kindergarten-turn-a-window-corner",
+        "stop-sign-count-sides-n4",
+        "stop-sign-octagon-sticker-game-t22",
+        "stop-sign-walk-n4",
+        "string-ends-touch-q4"
+      ]
+    },
+    {
+      "url": "https://kitaalef.com/worksheets?band=%D7%92%D7%9F+5%E2%80%936&subject=%D7%92%D7%90%D7%95%D7%9E%D7%98%D7%A8%D7%99%D7%94&level=%D7%91%D7%A1%D7%99%D7%A1",
+      "level": "בסיס",
+      "slugs": [
+        "craft-sticks-loop-q4",
+        "jigsaw-frame-first-farm-n24",
+        "jigsaw-piece-hunt-game-t20",
+        "jigsaw-sort-three-piles-n24",
+        "kindergarten-fence-for-two-gardens",
+        "kindergarten-turn-a-window-corner",
+        "stop-sign-count-sides-n4",
+        "stop-sign-octagon-sticker-game-t22",
+        "stop-sign-walk-n4",
+        "string-ends-touch-q4"
+      ],
+      "acceptedSlugs": [
+        "craft-sticks-loop-q4",
+        "jigsaw-frame-first-farm-n24",
+        "jigsaw-piece-hunt-game-t20",
+        "jigsaw-sort-three-piles-n24",
+        "kindergarten-fence-for-two-gardens",
+        "kindergarten-turn-a-window-corner",
+        "stop-sign-count-sides-n4",
+        "stop-sign-octagon-sticker-game-t22",
+        "stop-sign-walk-n4",
+        "string-ends-touch-q4"
+      ]
+    },
+    {
+      "url": "https://kitaalef.com/worksheets?band=%D7%92%D7%9F+5%E2%80%936&subject=%D7%92%D7%90%D7%95%D7%9E%D7%98%D7%A8%D7%99%D7%94&level=%D7%91%D7%99%D7%A0%D7%99%D7%99%D7%9D",
+      "level": "ביניים",
+      "slugs": [
+        "craft-sticks-loop-q4",
+        "jigsaw-frame-first-farm-n24",
+        "jigsaw-piece-hunt-game-t20",
+        "jigsaw-sort-three-piles-n24",
+        "kindergarten-fence-for-two-gardens",
+        "kindergarten-turn-a-window-corner",
+        "stop-sign-count-sides-n4",
+        "stop-sign-octagon-sticker-game-t22",
+        "stop-sign-walk-n4",
+        "string-ends-touch-q4"
+      ],
+      "acceptedSlugs": [
+        "craft-sticks-loop-q4",
+        "jigsaw-frame-first-farm-n24",
+        "jigsaw-piece-hunt-game-t20",
+        "jigsaw-sort-three-piles-n24",
+        "kindergarten-fence-for-two-gardens",
+        "kindergarten-turn-a-window-corner",
+        "stop-sign-count-sides-n4",
+        "stop-sign-octagon-sticker-game-t22",
+        "stop-sign-walk-n4",
+        "string-ends-touch-q4"
+      ]
+    },
+    {
+      "url": "https://kitaalef.com/worksheets?band=%D7%92%D7%9F+5%E2%80%936&subject=%D7%92%D7%90%D7%95%D7%9E%D7%98%D7%A8%D7%99%D7%94&level=%D7%99%D7%99%D7%A9%D7%95%D7%9D",
+      "level": "יישום",
+      "slugs": [
+        "craft-sticks-loop-q4",
+        "jigsaw-frame-first-farm-n24",
+        "jigsaw-piece-hunt-game-t20",
+        "jigsaw-sort-three-piles-n24",
+        "kindergarten-fence-for-two-gardens",
+        "kindergarten-turn-a-window-corner",
+        "practice-path-endpoints-8f71eeb11777",
+        "repair-the-loop",
+        "stop-sign-count-sides-n4",
+        "stop-sign-octagon-sticker-game-t22",
+        "stop-sign-walk-n4",
+        "string-ends-touch-q4",
+        "trace-the-two-ends"
+      ],
+      "acceptedSlugs": [
+        "craft-sticks-loop-q4",
+        "jigsaw-frame-first-farm-n24",
+        "jigsaw-piece-hunt-game-t20",
+        "jigsaw-sort-three-piles-n24",
+        "kindergarten-fence-for-two-gardens",
+        "kindergarten-turn-a-window-corner",
+        "stop-sign-count-sides-n4",
+        "stop-sign-octagon-sticker-game-t22",
+        "stop-sign-walk-n4",
+        "string-ends-touch-q4"
+      ]
+    },
+    {
+      "url": "https://kitaalef.com/worksheets?band=%D7%92%D7%9F+5%E2%80%936&subject=%D7%92%D7%90%D7%95%D7%9E%D7%98%D7%A8%D7%99%D7%94&level=%D7%94%D7%A2%D7%9E%D7%A7%D7%94",
+      "level": "העמקה",
+      "slugs": [
+        "craft-sticks-loop-q4",
+        "jigsaw-frame-first-farm-n24",
+        "jigsaw-piece-hunt-game-t20",
+        "jigsaw-sort-three-piles-n24",
+        "kindergarten-fence-for-two-gardens",
+        "kindergarten-turn-a-window-corner",
+        "stop-sign-count-sides-n4",
+        "stop-sign-octagon-sticker-game-t22",
+        "stop-sign-walk-n4",
+        "string-ends-touch-q4"
+      ],
+      "acceptedSlugs": [
+        "craft-sticks-loop-q4",
+        "jigsaw-frame-first-farm-n24",
+        "jigsaw-piece-hunt-game-t20",
+        "jigsaw-sort-three-piles-n24",
+        "kindergarten-fence-for-two-gardens",
+        "kindergarten-turn-a-window-corner",
+        "stop-sign-count-sides-n4",
+        "stop-sign-octagon-sticker-game-t22",
+        "stop-sign-walk-n4",
+        "string-ends-touch-q4"
+      ]
+    }
+  ],
+  "protectedPrintables": [
+    {
+      "slug": "string-ends-touch-q4",
+      "level": "מדורג",
+      "tasks": 4,
+      "pages": 2,
+      "canonical": "https://kitaalef.com/worksheets/string-ends-touch-q4",
+      "expectedConcepts": [
+        "שני",
+        "אפס",
+        "כן",
+        "שני"
+      ],
+      "signedContentHash": "52cdae5d33e940c17c86b7cd8e493bee9a912b13a67c774184264b613accc553",
+      "previewHash": "578e3215a0fe28fbef9b738e41bb61a9134be085b291152138e614b1b3fd6d7c",
+      "bodyPixelDifference": 0.752
+    },
+    {
+      "slug": "craft-sticks-loop-q4",
+      "level": "מדורג",
+      "tasks": 4,
+      "pages": 2,
+      "canonical": "https://kitaalef.com/worksheets/craft-sticks-loop-q4",
+      "expectedConcepts": [
+        "פתוח",
+        "סגור",
+        "פתוח",
+        "אחד"
+      ],
+      "signedContentHash": "25b261ea2ebed014bc22a869fed7f59a44a73f218162103ff98f7c7bf8006aa9",
+      "previewHash": "5f84a69a816b2279bf30e731913bc535f27c7f6bc3c528678b83a1ced2c21932",
+      "bodyPixelDifference": 0.648
+    },
+    {
+      "slug": "stop-sign-count-sides-n4",
+      "level": "מדורג",
+      "tasks": 4,
+      "pages": 2,
+      "canonical": "https://kitaalef.com/worksheets/stop-sign-count-sides-n4",
+      "expectedConcepts": [
+        "8",
+        "3, לריבוע 4",
+        "4",
+        "פעמיים"
+      ],
+      "signedContentHash": "dfd839bc72a79226c968fc2f31e3ba5f29737a66eb531f076224112e14f995c8",
+      "previewHash": "7c53bd6264c81eaf8fa235bb652b262ff2573fd04f8f3b86c43240188a17e01a",
+      "bodyPixelDifference": 0.476
+    },
+    {
+      "slug": "stop-sign-walk-n4",
+      "level": "מדורג",
+      "tasks": 4,
+      "pages": 2,
+      "canonical": "https://kitaalef.com/worksheets/stop-sign-walk-n4",
+      "expectedConcepts": [
+        "בפינות",
+        "ארבע",
+        "ארבע",
+        "שמונה"
+      ],
+      "signedContentHash": "2bdae7b9a0a196efdb47d9bed941d14752fd3930683feada241bad7603bea33c",
+      "previewHash": "d81b8e10b84b6bc2efde79e6e5b3b7144d35dc43a2fda9c4937f9af0d07485b0",
+      "bodyPixelDifference": 0.801
+    },
+    {
+      "slug": "jigsaw-sort-three-piles-n24",
+      "level": "מדורג",
+      "tasks": 4,
+      "pages": 2,
+      "canonical": "https://kitaalef.com/worksheets/jigsaw-sort-three-piles-n24",
+      "expectedConcepts": [
+        "פינות",
+        "4",
+        "3",
+        "בלי צד ישר"
+      ],
+      "signedContentHash": "d17333bd2d3d936f431a68778943f4e7101b7237df6ccd4e3da405ed971b84f7",
+      "previewHash": "abdfab4c07fb4db4d41919b710333ee2d497a1833b385e1b068f89039e370878",
+      "bodyPixelDifference": 0.702
+    },
+    {
+      "slug": "jigsaw-frame-first-farm-n24",
+      "level": "מדורג",
+      "tasks": 4,
+      "pages": 2,
+      "canonical": "https://kitaalef.com/worksheets/jigsaw-frame-first-farm-n24",
+      "expectedConcepts": [
+        "עליונה",
+        "3",
+        "לא לוחצים",
+        "צד ישר"
+      ],
+      "signedContentHash": "5303d55c6aa1da36384eab44d04a0486f90bf44c582194b6c75e9813178a11c6",
+      "previewHash": "0eb771c9c4ad6d5c8238c05d13d204d610a7913d8b471f5c5a7deb6d26841062",
+      "bodyPixelDifference": 0.686
+    },
+    {
+      "slug": "jigsaw-piece-hunt-game-t20",
+      "level": "מדורג",
+      "tasks": 4,
+      "pages": 2,
+      "canonical": "https://kitaalef.com/worksheets/jigsaw-piece-hunt-game-t20",
+      "expectedConcepts": [
+        "אמצע",
+        "אחד",
+        "תחתונה",
+        "4 פינות, 2 באמצע"
+      ],
+      "signedContentHash": "f8dec2588eaff3e8ce2b2db9cc14a968b63d6050e89588730fe410cbf4fd5726",
+      "previewHash": "c22534ca48ff094262dbf51054113c1b3c51ab66affef92bd64f23123d53efad",
+      "bodyPixelDifference": 0.817
+    },
+    {
+      "slug": "stop-sign-octagon-sticker-game-t22",
+      "level": "מדורג",
+      "tasks": 4,
+      "pages": 2,
+      "canonical": "https://kitaalef.com/worksheets/stop-sign-octagon-sticker-game-t22",
+      "expectedConcepts": [
+        "3",
+        "תמרור עצור",
+        "2",
+        "תמרור עצור"
+      ],
+      "signedContentHash": "68a5adee3ce2d9bb5ee872de70a83337b1b1cec6c423a3dd6e35373f29365662",
+      "previewHash": "055074d0f171a3d5ebce94d4df6a413b1b3c7d9d8be304da19c4fc609352e878",
+      "bodyPixelDifference": 0.647
+    },
+    {
+      "slug": "kindergarten-fence-for-two-gardens",
+      "level": "מדורג",
+      "tasks": 4,
+      "pages": 2,
+      "canonical": "https://kitaalef.com/worksheets/kindergarten-fence-for-two-gardens",
+      "expectedConcepts": [
+        "ארבע",
+        "באמצע",
+        "אחד",
+        "שמאלית"
+      ],
+      "signedContentHash": "5dce5f6367db6c72ea42215b9d5dfb0f5bf2a605fdfc96059ccd9c52425a0800",
+      "previewHash": "31a20570ee351db648995c1c130222af0e13099f326cae86b8b2ba8ad7f6c0f5",
+      "bodyPixelDifference": 0.732
+    },
+    {
+      "slug": "kindergarten-turn-a-window-corner",
+      "level": "מדורג",
+      "tasks": 4,
+      "pages": 2,
+      "canonical": "https://kitaalef.com/worksheets/kindergarten-turn-a-window-corner",
+      "expectedConcepts": [
+        "ימני",
+        "עליון",
+        "משמאל",
+        "חצי סיבוב"
+      ],
+      "signedContentHash": "505621f64982fd1b2e8d63123cf0a25b87db3b175c0d5d900e3af9518f43fede",
+      "previewHash": "1419bb3146ca27890da3a42e4b554db39a6b139bfeb0402a80115edd09fc10cd",
+      "bodyPixelDifference": 0.826
+    }
+  ],
+  "decodedFooters": [
+    {
+      "url": "https://kitaalef.com/worksheets/craft-sticks-loop-q4",
+      "page": 1
+    },
+    {
+      "url": "https://kitaalef.com/worksheets/craft-sticks-loop-q4",
+      "page": 2
+    },
+    {
+      "url": "https://kitaalef.com/worksheets/jigsaw-frame-first-farm-n24",
+      "page": 1
+    },
+    {
+      "url": "https://kitaalef.com/worksheets/jigsaw-frame-first-farm-n24",
+      "page": 2
+    },
+    {
+      "url": "https://kitaalef.com/worksheets/jigsaw-piece-hunt-game-t20",
+      "page": 1
+    },
+    {
+      "url": "https://kitaalef.com/worksheets/jigsaw-piece-hunt-game-t20",
+      "page": 2
+    },
+    {
+      "url": "https://kitaalef.com/worksheets/jigsaw-sort-three-piles-n24",
+      "page": 1
+    },
+    {
+      "url": "https://kitaalef.com/worksheets/jigsaw-sort-three-piles-n24",
+      "page": 2
+    },
+    {
+      "url": "https://kitaalef.com/worksheets/kindergarten-fence-for-two-gardens",
+      "page": 1
+    },
+    {
+      "url": "https://kitaalef.com/worksheets/kindergarten-fence-for-two-gardens",
+      "page": 2
+    },
+    {
+      "url": "https://kitaalef.com/worksheets/kindergarten-turn-a-window-corner",
+      "page": 1
+    },
+    {
+      "url": "https://kitaalef.com/worksheets/kindergarten-turn-a-window-corner",
+      "page": 2
+    },
+    {
+      "url": "https://kitaalef.com/worksheets/stop-sign-count-sides-n4",
+      "page": 1
+    },
+    {
+      "url": "https://kitaalef.com/worksheets/stop-sign-count-sides-n4",
+      "page": 2
+    },
+    {
+      "url": "https://kitaalef.com/worksheets/stop-sign-octagon-sticker-game-t22",
+      "page": 1
+    },
+    {
+      "url": "https://kitaalef.com/worksheets/stop-sign-octagon-sticker-game-t22",
+      "page": 2
+    },
+    {
+      "url": "https://kitaalef.com/worksheets/stop-sign-walk-n4",
+      "page": 1
+    },
+    {
+      "url": "https://kitaalef.com/worksheets/stop-sign-walk-n4",
+      "page": 2
+    },
+    {
+      "url": "https://kitaalef.com/worksheets/string-ends-touch-q4",
+      "page": 1
+    },
+    {
+      "url": "https://kitaalef.com/worksheets/string-ends-touch-q4",
+      "page": 2
+    }
+  ],
+  "anonymousDownloadStatus": 401,
+  "crossAccountSignedFileStatus": 403,
+  "previewRetry": {
+    "path": "/worksheets/kindergarten-turn-a-window-corner",
+    "width": 320,
+    "announcedFailure": true,
+    "keyboardRetry": true,
+    "imageDimensions": [
+      839,
+      1186
+    ]
+  },
+  "viewports": [
+    {
+      "width": 320,
+      "results": 13,
+      "rtl": true,
+      "anonymousPreview": true,
+      "keyboardZoomAndFocus": true,
+      "saveRequiresAuth": true
+    },
+    {
+      "width": 390,
+      "results": 13,
+      "rtl": true,
+      "anonymousPreview": true,
+      "keyboardZoomAndFocus": true,
+      "saveRequiresAuth": true
+    },
+    {
+      "width": 430,
+      "results": 13,
+      "rtl": true,
+      "anonymousPreview": true,
+      "keyboardZoomAndFocus": true,
+      "saveRequiresAuth": true
+    },
+    {
+      "width": 768,
+      "results": 13,
+      "rtl": true,
+      "anonymousPreview": true,
+      "keyboardZoomAndFocus": true,
+      "saveRequiresAuth": true
+    },
+    {
+      "width": 1440,
+      "results": 13,
+      "rtl": true,
+      "anonymousPreview": true,
+      "keyboardZoomAndFocus": true,
+      "saveRequiresAuth": true
+    }
+  ],
+  "accessibility": [
+    {
+      "path": "/worksheets?band=%D7%92%D7%9F+5%E2%80%936&subject=%D7%92%D7%90%D7%95%D7%9E%D7%98%D7%A8%D7%99%D7%94",
+      "engine": {
+        "name": "axe-core",
+        "version": "4.14.1"
+      },
+      "passed": 28,
+      "violations": [],
+      "manualReview": [
+        "color-contrast",
+        "label-content-name-mismatch"
+      ]
+    },
+    {
+      "path": "/worksheets/kindergarten-fence-for-two-gardens",
+      "engine": {
+        "name": "axe-core",
+        "version": "4.14.1"
+      },
+      "passed": 26,
+      "violations": [],
+      "manualReview": [
+        "color-contrast",
+        "label-content-name-mismatch"
+      ]
+    },
+    {
+      "path": "/learn/path-endpoints",
+      "engine": {
+        "name": "axe-core",
+        "version": "4.14.1"
+      },
+      "passed": 26,
+      "violations": [],
+      "manualReview": [
+        "color-contrast",
+        "label-content-name-mismatch"
+      ]
+    }
+  ],
+  "installedApp": [
+    {
+      "name": "installed-pwa-navigation",
+      "url": "https://kitaalef.com/worksheets?band=%D7%92%D7%9F+5%E2%80%936&subject=%D7%92%D7%90%D7%95%D7%9E%D7%98%D7%A8%D7%99%D7%94",
+      "width": 500,
+      "standalone": true
+    },
+    {
+      "name": "installed-pwa-worksheet",
+      "url": "https://kitaalef.com/worksheets/kindergarten-fence-for-two-gardens",
+      "width": 500,
+      "standalone": true
+    },
+    {
+      "name": "installed-pwa-registration",
+      "url": "https://kitaalef.com/worksheets/kindergarten-fence-for-two-gardens",
+      "width": 500,
+      "standalone": true
+    }
+  ],
+  "sitemaps": [
+    {
+      "url": "https://kitaalef.com/sitemap.xml",
+      "schema": "siteindex.xsd",
+      "result": "pass"
+    },
+    {
+      "url": "https://kitaalef.com/sitemaps/site.xml",
+      "entries": 25,
+      "result": "pass",
+      "schema": "sitemap.xsd + news + XHTML alternate links"
+    },
+    {
+      "url": "https://kitaalef.com/sitemaps/learning.xml",
+      "entries": 2011,
+      "result": "pass",
+      "schema": "sitemap.xsd + news + XHTML alternate links"
+    },
+    {
+      "url": "https://kitaalef.com/sitemaps/worksheets.xml",
+      "entries": 5625,
+      "result": "pass",
+      "schema": "sitemap.xsd + news + XHTML alternate links"
+    },
+    {
+      "url": "https://kitaalef.com/sitemaps/kindergarten.xml",
+      "entries": 402,
+      "result": "pass",
+      "schema": "sitemap.xsd + news + XHTML alternate links"
+    },
+    {
+      "url": "https://kitaalef.com/sitemaps/teachers.xml",
+      "entries": 7,
+      "result": "pass",
+      "schema": "sitemap.xsd + news + XHTML alternate links"
+    },
+    {
+      "url": "https://kitaalef.com/sitemaps/parents.xml",
+      "entries": 1,
+      "result": "pass",
+      "schema": "sitemap.xsd + news + XHTML alternate links"
+    },
+    {
+      "url": "https://kitaalef.com/sitemaps/students.xml",
+      "entries": 1,
+      "result": "pass",
+      "schema": "sitemap.xsd + news + XHTML alternate links"
+    },
+    {
+      "url": "https://kitaalef.com/sitemaps/exams.xml",
+      "entries": 2,
+      "result": "pass",
+      "schema": "sitemap.xsd + news + XHTML alternate links"
+    },
+    {
+      "url": "https://kitaalef.com/sitemaps/games.xml",
+      "entries": 32,
+      "result": "pass",
+      "schema": "sitemap.xsd + news + XHTML alternate links"
+    },
+    {
+      "url": "https://kitaalef.com/sitemaps/tools.xml",
+      "entries": 271,
+      "result": "pass",
+      "schema": "sitemap.xsd + news + XHTML alternate links"
+    },
+    {
+      "url": "https://kitaalef.com/sitemaps/calendar.xml",
+      "entries": 244,
+      "result": "pass",
+      "schema": "sitemap.xsd + news + XHTML alternate links"
+    },
+    {
+      "url": "https://kitaalef.com/sitemaps/magazine.xml",
+      "entries": 2245,
+      "result": "pass",
+      "schema": "sitemap.xsd + news + XHTML alternate links"
+    },
+    {
+      "url": "https://kitaalef.com/sitemaps/news.xml",
+      "entries": 2,
+      "result": "pass",
+      "schema": "sitemap.xsd + news + XHTML alternate links"
+    },
+    {
+      "url": "https://kitaalef.com/sitemaps/recent-news.xml",
+      "entries": 0,
+      "result": "empty news sitemap",
+      "schema": "urlset requires one URL",
+      "newestRssDate": "2026-12-04T04:30:05+00:00",
+      "providerGuidance": "https://developers.google.com/search/docs/crawling-indexing/sitemaps/news-sitemap"
+    },
+    {
+      "url": "https://kitaalef.com/sitemaps/languages.xml",
+      "entries": 6,
+      "result": "pass",
+      "schema": "sitemap.xsd + news + XHTML alternate links"
+    }
+  ],
+  "siteWideEligibleCoverage": {
+    "total": 2548,
+    "satisfied": 1188,
+    "remaining": 1360,
+    "empty": 364
+  },
+  "allLevelUnionsChecked": 637,
+  "allLevelUnionsAtMinimum": 321,
+  "pairsForCurriculumReview": 2287,
+  "indexing": "unverified",
+  "localSuite": "1146 passed in 55 suites",
+  "optimizedBuildPrintables": 5421
+}
