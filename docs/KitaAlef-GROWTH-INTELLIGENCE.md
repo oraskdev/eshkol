@@ -79,3 +79,7 @@ Eight printable exercises and a linked ruler tool are live. [Production measurem
 ## Institutional teaching and assessment periods
 
 Six UK university calendars bring the verified inventory to 249 pages. Active periods show their closing dates across the directory. [Source, print and release verification](KitaAlef-UNIVERSITY-TERMS-2026-12-10.md)
+
+## Clock reading and elapsed time
+
+Sixteen checked exercises across four lessons cover clock hands, midnight and hourglass events. [Production report and signed print verification](KitaAlef-TIME-PRACTICE-2026-12-10.md)
