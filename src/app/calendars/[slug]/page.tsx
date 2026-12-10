@@ -45,7 +45,10 @@ export default async function Page({ params }: Props) {
           <h2 id="calendar-outlook-title">{t("מצב הלוח ליום")} <time dateTime={day}>{formatted(day, t.locale)}</time></h2>
           {active.length > 0 && <div>
             <h3>{t("פעיל היום")}</h3>
-            <ul>{active.map(i => <li key={i}><a href={`#calendar-period-${i + 1}`}>{c.dates[i][0]}</a></li>)}</ul>
+            <ul>{active.map(i => <li key={i}>
+              <a href={`#calendar-period-${i + 1}`}>{c.dates[i][0]}</a>
+              {" · "}{t("סיום")} <time dateTime={c.dates[i][2]}>{formatted(c.dates[i][2], t.locale)}</time>
+            </li>)}</ul>
           </div>}
           {nextStart && <div>
             <h3>{t("המועד הבא בלוח")} · <time dateTime={nextStart}>{formatted(nextStart, t.locale)}</time></h3>
