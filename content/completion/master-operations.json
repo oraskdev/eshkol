@@ -1,7 +1,7 @@
 {
   "specification": "Master Completion, Growth Intelligence & Autonomous Operations, sections 1–26",
-  "verifiedAt": "2026-12-10T10:17:55.653043+00:00",
-  "verifiedRelease": "3eefbeb6f5438c6689259bb8bac993c5fa2b11bd",
+  "verifiedAt": "2026-12-10T11:29:24.500002+00:00",
+  "verifiedRelease": "fcf09d2e7c076220e1a48fcc0536f6199f469c1b",
   "worksheetsAutomation": "Automation_e58f29f628588191a7618304ed85e1d5",
   "growthAutomation": "Automation_129a876ce01081918ed3114a92204970",
   "terms": "Coverage pairs without age-matched primary evidence are tracked separately. Public URLs, distinct worked prompts, explanation sections, computer capabilities and provider index membership are different measurements.",
@@ -205,14 +205,14 @@
       "section": "16",
       "requirement": "Calendars and institutions",
       "target": "300 useful calendar/institution pages",
-      "verifiedProductionCount": null,
-      "remaining": "Open until item-level acceptance",
-      "qualityVerification": "See linked release receipts and documented gaps",
+      "verifiedProductionCount": 240,
+      "remaining": 60,
+      "qualityVerification": "240 public calendar records reconciled. Two additions checked against primary sources and both printed pages, including 20 date cells.",
       "dependencies": "Official institution and authority publications",
       "status": "in_progress",
-      "productionEvidence": "https://kitaalef.com/api/editorial/progress",
-      "nextAction": "Research dated primary announcements, reconcile terms, publish only supported pages.",
-      "lastCheckedAt": "2026-12-05T00:10:53.967886+00:00"
+      "productionEvidence": "content/completion/calendar-finder-live.json",
+      "nextAction": "Verify additional distinct institutional dates against current official schedules and check the resulting public and printed pages.",
+      "lastCheckedAt": "2026-12-10T11:29:24.500002+00:00"
     },
     {
       "section": "17",
@@ -368,7 +368,7 @@
       "status": "met",
       "productionEvidence": "https://kitaalef.com/api/editorial/progress",
       "nextAction": "Verify current production and complete remaining educational scope",
-      "lastCheckedAt": "2026-12-10T10:17:55.653043+00:00"
+      "lastCheckedAt": "2026-12-10T11:29:24.500002+00:00"
     },
     "lessons": {
       "target": 2000,
@@ -379,7 +379,7 @@
       "status": "met",
       "productionEvidence": "https://kitaalef.com/api/editorial/progress",
       "nextAction": "Verify current production and complete remaining educational scope",
-      "lastCheckedAt": "2026-12-10T10:17:55.653043+00:00"
+      "lastCheckedAt": "2026-12-10T11:29:24.500002+00:00"
     },
     "worksheets": {
       "target": 5000,
@@ -390,7 +390,7 @@
       "status": "met",
       "productionEvidence": "https://kitaalef.com/api/editorial/progress",
       "nextAction": "Verify current production and complete remaining educational scope",
-      "lastCheckedAt": "2026-12-10T10:17:55.653043+00:00"
+      "lastCheckedAt": "2026-12-10T11:29:24.500002+00:00"
     },
     "toolsAndGames": {
       "target": 300,
@@ -401,7 +401,7 @@
       "status": "complete",
       "productionEvidence": "https://kitaalef.com/api/editorial/progress",
       "nextAction": "Verify current production and complete remaining educational scope",
-      "lastCheckedAt": "2026-12-10T10:17:55.653043+00:00"
+      "lastCheckedAt": "2026-12-10T11:29:24.500002+00:00"
     },
     "games": {
       "target": 30,
@@ -412,18 +412,18 @@
       "status": "complete",
       "productionEvidence": "https://kitaalef.com/api/editorial/progress",
       "nextAction": "Verify current production and complete remaining educational scope",
-      "lastCheckedAt": "2026-12-10T10:17:55.653043+00:00"
+      "lastCheckedAt": "2026-12-10T11:29:24.500002+00:00"
     },
     "calendarPages": {
       "target": 100,
-      "verifiedProductionCount": 238,
+      "verifiedProductionCount": 240,
       "remaining": 0,
       "qualityVerification": "Resource-level acceptance receipts and live catalogue; further review tracked separately",
       "dependencies": "Verified educational resources",
       "status": "complete",
       "productionEvidence": "https://kitaalef.com/api/editorial/progress",
       "nextAction": "Verify current production and complete remaining educational scope",
-      "lastCheckedAt": "2026-12-10T10:17:55.653043+00:00"
+      "lastCheckedAt": "2026-12-10T11:29:24.500002+00:00"
     },
     "institutions": {
       "target": 40,
@@ -434,7 +434,7 @@
       "status": "complete",
       "productionEvidence": "https://kitaalef.com/api/editorial/progress",
       "nextAction": "Verify current production and complete remaining educational scope",
-      "lastCheckedAt": "2026-12-10T10:17:55.653043+00:00"
+      "lastCheckedAt": "2026-12-10T11:29:24.500002+00:00"
     },
     "healthyNewsSources": {
       "target": 100,
@@ -445,18 +445,18 @@
       "status": "complete",
       "productionEvidence": "https://kitaalef.com/api/editorial/progress",
       "nextAction": "Verify current production and complete remaining educational scope",
-      "lastCheckedAt": "2026-12-10T10:17:55.653043+00:00"
+      "lastCheckedAt": "2026-12-10T11:29:24.500002+00:00"
     },
     "publicPagesExcludingNews": {
       "target": 9600,
-      "verifiedProductionCount": 10322,
+      "verifiedProductionCount": 10324,
       "remaining": 0,
       "qualityVerification": "Resource-level acceptance receipts and live catalogue; further review tracked separately",
       "dependencies": "Verified educational resources",
       "status": "met",
       "productionEvidence": "https://kitaalef.com/api/editorial/progress",
       "nextAction": "Verify current production and complete remaining educational scope",
-      "lastCheckedAt": "2026-12-10T10:17:55.653043+00:00"
+      "lastCheckedAt": "2026-12-10T11:29:24.500002+00:00"
     },
     "reviewedIntents": {
       "target": 824,
@@ -467,7 +467,7 @@
       "status": "complete",
       "productionEvidence": "https://kitaalef.com/api/editorial/progress",
       "nextAction": "Verify current production and complete remaining educational scope",
-      "lastCheckedAt": "2026-12-10T10:17:55.653043+00:00"
+      "lastCheckedAt": "2026-12-10T11:29:24.500002+00:00"
     },
     "reviewedPhrases": {
       "target": 4739,
@@ -478,7 +478,7 @@
       "status": "complete",
       "productionEvidence": "https://kitaalef.com/api/editorial/progress",
       "nextAction": "Verify current production and complete remaining educational scope",
-      "lastCheckedAt": "2026-12-10T10:17:55.653043+00:00"
+      "lastCheckedAt": "2026-12-10T11:29:24.500002+00:00"
     },
     "workedExercises": {
       "target": 50000,
@@ -489,7 +489,7 @@
       "status": "in_progress",
       "productionEvidence": "https://kitaalef.com/api/editorial/progress",
       "nextAction": "Verify current production and complete remaining educational scope",
-      "lastCheckedAt": "2026-12-10T10:17:55.653043+00:00"
+      "lastCheckedAt": "2026-12-10T11:29:24.500002+00:00"
     },
     "detailedExplanations": {
       "target": 1000,
@@ -500,21 +500,21 @@
       "status": "complete",
       "productionEvidence": "https://kitaalef.com/api/editorial/progress",
       "nextAction": "Verify current production and complete remaining educational scope",
-      "lastCheckedAt": "2026-12-10T10:17:55.653043+00:00"
+      "lastCheckedAt": "2026-12-10T11:29:24.500002+00:00"
     },
     "calendarAndInstitutionPages": {
       "target": 300,
-      "verifiedProductionCount": 238,
-      "remaining": 62,
+      "verifiedProductionCount": 240,
+      "remaining": 60,
       "qualityVerification": "Count only verified public canonical pages. Directory records are tracked separately.",
       "dependencies": "Verified educational resources",
       "status": "in_progress",
       "productionEvidence": "https://kitaalef.com/api/editorial/progress",
       "nextAction": "Verify current production and complete remaining educational scope",
-      "lastCheckedAt": "2026-12-10T10:17:55.653043+00:00"
+      "lastCheckedAt": "2026-12-10T11:29:24.500002+00:00"
     }
   },
-  "deployment": "dep-dcd7gbnb9u1s739977c0",
+  "deployment": "dep-dcd8hl3m8hqs73e49310",
   "automationReceipts": [
     {
       "id": "Automation_e58f29f628588191a7618304ed85e1d5",
@@ -1249,5 +1249,11 @@
       "remaining": 1366,
       "empty": 364
     }
+  },
+  "calendarFinderVerification": {
+    "receipt": "content/completion/calendar-finder-live.json",
+    "verifiedAt": "2026-12-10T11:29:24.500002+00:00",
+    "publicCalendarCount": 240,
+    "remaining": 60
   }
 }

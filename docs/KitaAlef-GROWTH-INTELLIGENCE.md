@@ -55,3 +55,7 @@ Release `102a6abdb64fb66e439c3f5130e0c11eb8818c5d` adds a private report at /adm
 ## Observation lesson and current library receipt
 
 The preschool science lesson includes a worked example and a checked interactive question. Current production totals and remaining curriculum gaps are in the [10 December report](KitaAlef-PRESCHOOL-SCIENCE-2026-12-10.md).
+
+## Institutional calendar search
+
+The live directory contains 240 institutional and calendar pages. Event and date search covers registration deadlines and overlapping periods. The two additions contain ten source-checked periods. [Public release and verification](KitaAlef-CALENDAR-FINDER-2026-12-10.md)
