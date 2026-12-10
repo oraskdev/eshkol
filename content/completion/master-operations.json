@@ -504,14 +504,14 @@
     },
     "calendarAndInstitutionPages": {
       "target": 300,
-      "verifiedProductionCount": 194,
-      "remaining": 106,
+      "verifiedProductionCount": 216,
+      "remaining": 84,
       "qualityVerification": "Count only verified public canonical pages. Directory records are tracked separately.",
       "dependencies": "Verified educational resources",
       "status": "in_progress",
       "productionEvidence": "https://kitaalef.com/api/editorial/progress",
       "nextAction": "Verify current production and complete remaining educational scope",
-      "lastCheckedAt": "2026-12-10T02:00Z"
+      "lastCheckedAt": "2026-12-10T05:00Z"
     }
   },
   "deployment": "dep-dc9ukvss728c738c5kqg",
@@ -1151,6 +1151,18 @@
       "merge": "d159f2e",
       "scope": "23 official calendars: Civil Service Commission 2027 holiday circular (Jewish, Druze, Muslim, Catholic/Protestant, Orthodox/Armenian), Technion international semesters and staff holidays, BGU semester and summer programmes, TAU summer research and Hebrew ulpans, Ministry bagrut school reporting and translated papers for olim (winter 2027), Rothberg preparatory 5787/5788 and summer courses, Weizmann Kupcinet-Getz, Rabbinate exams, HUJI conflict-research MA, Coller MBA exchange, JUC fall 2026, Student Authority TAKA, accessibility professional exams; Samaritan and civic choice-day entries dropped because the source table's weekdays contradict its dates",
       "verified": "/calendars/csc-jewish-holidays-2027, /calendars/bagrut-olim-translated-winter-2027, /calendars/tau-hebrew-ulpans-2027, /calendars/student-authority-taka-5787, /calendars/professional-accessibility-exams-2027 200 and in sitemaps/calendar.xml; dropped slug 404; calendarAndInstitutionPages remaining 106 on release d159f2e"
+    },
+    {
+      "pr": "https://github.com/oraskdev/eshkol/pull/237",
+      "merge": "3027cf9",
+      "scope": "Tracker: calendar pages 194/300",
+      "verified": "merged after chromium CI success"
+    },
+    {
+      "pr": "https://github.com/oraskdev/eshkol/pull/238",
+      "merge": "16e2b5e",
+      "scope": "22 official calendars: ten Mahat (technician/practical-engineer) state exam schedules for spring 2027, Yemin Orde youth village (academic, summer groups, ceremonies), Pardes beit midrash 5787/5788, Lookstein Mekorot, TAU international degrees and Name-Your-Hero essay contest, Fulbright Israel postdoc 2027, Azrieli international postdoc 2027, Rothberg Hebrew housing, Aardvark gap year; three entries dropped (Rothberg payment deadlines on unconfirmed Saturdays; Rothberg MA admissions and Fulbright master's rounds already past). DB maintenance restart at 02:20Z recovered by 02:27Z without intervention",
+      "verified": "/calendars/mahat-software-engineering-spring-2027 (exam dates cross-checked against the gov.il PDF), /calendars/yvc-5787, /calendars/pardes-beit-midrash-5787, /calendars/fulbright-israel-postdoc-2027, /calendars/aardvark-gap-year-5787 200 and in sitemaps/calendar.xml; dropped slug 404; calendarAndInstitutionPages remaining 84 on release 16e2b5e"
     }
   ],
   "hostingPlan": {
