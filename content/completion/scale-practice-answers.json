@@ -52,5 +52,41 @@
       "sha256": "9dd179c2cff52941a9304d7776bb9487c6950c1091fc7e59cca7223698bb0567",
       "answer": "50 מ״ל"
     }
+  ],
+  "grade-one-repeat-a-length-unit": [
+    {
+      "sha256": "1458f8940796a40d5ce09bb7dcce2a64d9f30cb237b6a9b86a15478f4ca18055",
+      "answer": "8 משבצות"
+    },
+    {
+      "sha256": "895b824b1ef152f231d2c4384b6880e92e877a8b2bc070fe7d821ca1f58011a2",
+      "answer": "6 כרטיסים"
+    },
+    {
+      "sha256": "c8e33f533f213e35efa393d5903f99c831f33e9edd7f53c5c04c1ad71228c684",
+      "answer": "8 משבצות"
+    },
+    {
+      "sha256": "bd8db89ff9d6fb8ff77a1444f19cf1a165d8dc438487bae48bc2c2d1400d8991",
+      "answer": "3 כרטיסים גדולים"
+    }
+  ],
+  "offset-ruler-length": [
+    {
+      "sha256": "9cdc115e4951e1af95f09cc4d09d287dbed9fd193197aab3d0d5929b9fa26ce7",
+      "answer": "7 ס״מ"
+    },
+    {
+      "sha256": "dbaf58e587d76a0ca8dce461747b4d687575d73d912cf167b2b3ddbe66eb93a0",
+      "answer": "סימון 3"
+    },
+    {
+      "sha256": "70dc0c57e9599cb268b03f9274d68a0ace1befbc9eac489aa271e8cd3c5316bf",
+      "answer": "2 ס״מ"
+    },
+    {
+      "sha256": "3293846701985b214fb6090ca4e03c35a8a426891229ef41bd02c04a4b70fefd",
+      "answer": "4 ס״מ"
+    }
   ]
 }

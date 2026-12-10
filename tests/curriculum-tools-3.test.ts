@@ -104,7 +104,7 @@ it("adds fourteen new tools once each and keeps tool slugs unique", () => {
   expect(curriculumTools3.map((t) => t.slug)).toEqual(
     expected.map(([slug]) => slug),
   );
-  expect(instruments).toHaveLength(268);
+  expect(instruments).toHaveLength(269);
   const slugs = instruments.map((t) => t.slug);
   expect(new Set(slugs).size).toBe(slugs.length);
   const titles = instruments.map((t) => t.title);

@@ -1,5 +1,8 @@
 // UTC date of the most recent substantive lesson or tool edit, retained across builds.
 export const measurementRevisions: Readonly<Partial<Record<string, string>>> = {
+  "/learn/grade-one-repeat-a-length-unit": "2026-12-10",
+  "/learn/offset-ruler-length": "2026-12-10",
+  "/tools/slide-a-ruler-strip": "2026-12-10",
   "/learn/volume-displacement": "2026-12-10",
   "/learn/floating-solid-with-sinker": "2026-12-10",
   "/learn/floating-boat-payload": "2026-12-10",
