@@ -1,6 +1,6 @@
 import { Prisma } from "@prisma/client";
 import { prisma } from "@/lib/db";
-import { allPublicPaths } from "@/lib/public-site";
+import { publishedMeasurementPaths } from "@/lib/growth/public-measurement";
 
 export async function visitorStats(days: number, bounds?: { since:Date; until:Date }) {
   const since = bounds?.since ?? new Date(Date.now() - days * 864e5);
@@ -8,11 +8,7 @@ export async function visitorStats(days: number, bounds?: { since:Date; until:Da
   const timezone = bounds ? "UTC" : "Asia/Jerusalem";
   // Include real published news/magazine pages; never include arbitrary public-looking
   // paths supplied by the tracking client or private classroom paths.
-  const articles = await prisma.publication.findMany({
-    where: {status: "PUBLISHED", publishedAt: {lte: new Date()}, channel: {in: ["news", "magazine"]}},
-    select: {channel: true, slug: true},
-  });
-  const paths = [...new Set([...allPublicPaths(), ...articles.map(a => "/" + a.channel + "/" + a.slug)])];
+  const paths = await publishedMeasurementPaths();
   const where = { createdAt: { gte: since, lt:until }, path: { in: paths } };
   const filter = Prisma.sql`"createdAt" >= ${since} AND "createdAt" < ${until} AND path IN (${Prisma.join(paths)})`;
   const [byDay, pages, referrers, devices, audiences, countries, active, recent] = await Promise.all([

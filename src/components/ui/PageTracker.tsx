@@ -2,6 +2,7 @@
 import { signal } from "@/lib/growth/client";
 import { useEffect, useRef } from "react";
 import { usePathname } from "next/navigation";
+import { splitLocale } from "@/lib/i18n/config";
 import { publicBrowsingPath } from "@/lib/public-site";
 import { consentEvent, readTrafficChoice } from "@/lib/site-preferences";
 
@@ -13,7 +14,7 @@ export function PageTracker() {
   const leftEntry = useRef(false);
   useEffect(() => {
     if (path !== firstPath.current) leftEntry.current = true;
-    if (!publicBrowsingPath(path)) {previousPublic.current=null;return;}
+    if (!publicBrowsingPath(splitLocale(path)[1])) {previousPublic.current=null;return;}
     let viewed = false;
     let visibleSince: number|null = null;
     function flush(){

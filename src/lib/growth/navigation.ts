@@ -1,6 +1,6 @@
 import "server-only";
 import { prisma } from "@/lib/db";
-import { allPublicPaths } from "@/lib/public-site";
+import { publishedMeasurementPaths } from "@/lib/growth/public-measurement";
 import type { growthPeriod } from "./period";
 
 export const navigationSections = {
@@ -11,18 +11,10 @@ export type NavigationSection = keyof typeof navigationSections;
 export function navigationSection(input?: string): NavigationSection {
   return input && Object.hasOwn(navigationSections, input) ? input as NavigationSection : "all";
 }
-async function publishedPaths() {
-  const articles = await prisma.publication.findMany({
-    where: { channel: { in: ["news","magazine"] }, status: "PUBLISHED", publishedAt: { lte: new Date() } },
-    select: { channel: true, slug: true },
-  });
-  return [...new Set([...allPublicPaths(), ...articles.map(a => "/" + a.channel + "/" + a.slug)])];
-}
-
 export async function publicNavigation(
   period: ReturnType<typeof growthPeriod>, from: NavigationSection, to: NavigationSection,
 ) {
-  const paths = await publishedPaths();
+  const paths = await publishedMeasurementPaths();
   function selectPaths(section: NavigationSection) {
     return section === "all" ? paths : paths.filter(p => p === "/" + section || p.startsWith("/" + section + "/"));
   }
@@ -45,7 +37,7 @@ export async function publicPreviewEvents(
   section: NavigationSection,
   metric: ReturnType<typeof previewMetric>,
 ) {
-  const paths = (await publishedPaths()).filter(path =>
+  const paths = (await publishedMeasurementPaths()).filter(path =>
     section === "all" || path === "/" + section || path.startsWith("/" + section + "/")
   );
   const rows = await prisma.growthSignal.groupBy({
