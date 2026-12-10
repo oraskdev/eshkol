@@ -1,7 +1,7 @@
 {
   "specification": "Master Completion, Growth Intelligence & Autonomous Operations, sections 1–26",
-  "verifiedAt": "2026-12-10T13:25:26.805656+00:00",
-  "verifiedRelease": "cf327009e4d5be896aad41c37f1bd6a2326aa008",
+  "verifiedAt": "2026-12-10T14:20:21.445707+00:00",
+  "verifiedRelease": "eae20259b7b13b9a6e432fae0ac2d0cc5c2f8d30",
   "worksheetsAutomation": "Automation_e58f29f628588191a7618304ed85e1d5",
   "growthAutomation": "Automation_129a876ce01081918ed3114a92204970",
   "terms": "Coverage pairs without age-matched primary evidence are tracked separately. Public URLs, distinct worked prompts, explanation sections, computer capabilities and provider index membership are different measurements.",
@@ -120,9 +120,9 @@
       "qualityVerification": "Twelve new age-matched questions and worked keys verified on three live lesson pages and in the three signed PDFs.",
       "dependencies": "Curriculum, sources and editorial proof",
       "status": "in_progress",
-      "productionEvidence": "content/completion/displacement-practice-live.json",
+      "productionEvidence": "content/completion/scale-practice-live.json",
       "nextAction": "Continue adding original practice to existing lessons with a documented learning gap. Check each numerical result independently and verify the signed print output.",
-      "lastCheckedAt": "2026-12-10T12:29:19.844107+00:00"
+      "lastCheckedAt": "2026-12-10T14:20:21.445707+00:00"
     },
     {
       "section": "10",
@@ -369,7 +369,7 @@
       "status": "met",
       "productionEvidence": "https://kitaalef.com/api/editorial/progress",
       "nextAction": "Verify current production and complete remaining educational scope",
-      "lastCheckedAt": "2026-12-10T13:25:26.805656+00:00"
+      "lastCheckedAt": "2026-12-10T14:20:21.445707+00:00"
     },
     "lessons": {
       "target": 2000,
@@ -380,7 +380,7 @@
       "status": "met",
       "productionEvidence": "https://kitaalef.com/api/editorial/progress",
       "nextAction": "Verify current production and complete remaining educational scope",
-      "lastCheckedAt": "2026-12-10T13:25:26.805656+00:00"
+      "lastCheckedAt": "2026-12-10T14:20:21.445707+00:00"
     },
     "worksheets": {
       "target": 5000,
@@ -391,7 +391,7 @@
       "status": "met",
       "productionEvidence": "https://kitaalef.com/api/editorial/progress",
       "nextAction": "Verify current production and complete remaining educational scope",
-      "lastCheckedAt": "2026-12-10T13:25:26.805656+00:00"
+      "lastCheckedAt": "2026-12-10T14:20:21.445707+00:00"
     },
     "toolsAndGames": {
       "target": 300,
@@ -402,7 +402,7 @@
       "status": "complete",
       "productionEvidence": "https://kitaalef.com/api/editorial/progress",
       "nextAction": "Verify current production and complete remaining educational scope",
-      "lastCheckedAt": "2026-12-10T13:25:26.805656+00:00"
+      "lastCheckedAt": "2026-12-10T14:20:21.445707+00:00"
     },
     "games": {
       "target": 30,
@@ -413,7 +413,7 @@
       "status": "complete",
       "productionEvidence": "https://kitaalef.com/api/editorial/progress",
       "nextAction": "Verify current production and complete remaining educational scope",
-      "lastCheckedAt": "2026-12-10T13:25:26.805656+00:00"
+      "lastCheckedAt": "2026-12-10T14:20:21.445707+00:00"
     },
     "calendarPages": {
       "target": 100,
@@ -424,7 +424,7 @@
       "status": "complete",
       "productionEvidence": "https://kitaalef.com/api/editorial/progress",
       "nextAction": "Verify current production and complete remaining educational scope",
-      "lastCheckedAt": "2026-12-10T13:25:26.805656+00:00"
+      "lastCheckedAt": "2026-12-10T14:20:21.445707+00:00"
     },
     "institutions": {
       "target": 40,
@@ -435,7 +435,7 @@
       "status": "complete",
       "productionEvidence": "https://kitaalef.com/api/editorial/progress",
       "nextAction": "Verify current production and complete remaining educational scope",
-      "lastCheckedAt": "2026-12-10T13:25:26.805656+00:00"
+      "lastCheckedAt": "2026-12-10T14:20:21.445707+00:00"
     },
     "healthyNewsSources": {
       "target": 100,
@@ -446,7 +446,7 @@
       "status": "complete",
       "productionEvidence": "https://kitaalef.com/api/editorial/progress",
       "nextAction": "Verify current production and complete remaining educational scope",
-      "lastCheckedAt": "2026-12-10T13:25:26.805656+00:00"
+      "lastCheckedAt": "2026-12-10T14:20:21.445707+00:00"
     },
     "publicPagesExcludingNews": {
       "target": 9600,
@@ -457,7 +457,7 @@
       "status": "met",
       "productionEvidence": "https://kitaalef.com/api/editorial/progress",
       "nextAction": "Verify current production and complete remaining educational scope",
-      "lastCheckedAt": "2026-12-10T13:25:26.805656+00:00"
+      "lastCheckedAt": "2026-12-10T14:20:21.445707+00:00"
     },
     "reviewedIntents": {
       "target": 824,
@@ -468,7 +468,7 @@
       "status": "complete",
       "productionEvidence": "https://kitaalef.com/api/editorial/progress",
       "nextAction": "Verify current production and complete remaining educational scope",
-      "lastCheckedAt": "2026-12-10T13:25:26.805656+00:00"
+      "lastCheckedAt": "2026-12-10T14:20:21.445707+00:00"
     },
     "reviewedPhrases": {
       "target": 4739,
@@ -479,18 +479,18 @@
       "status": "complete",
       "productionEvidence": "https://kitaalef.com/api/editorial/progress",
       "nextAction": "Verify current production and complete remaining educational scope",
-      "lastCheckedAt": "2026-12-10T13:25:26.805656+00:00"
+      "lastCheckedAt": "2026-12-10T14:20:21.445707+00:00"
     },
     "workedExercises": {
       "target": 50000,
-      "verifiedProductionCount": 1757,
-      "remaining": 48243,
+      "verifiedProductionCount": 1769,
+      "remaining": 48231,
       "qualityVerification": "Distinct normalized prompts with answers and explanations checked against independent receipts. Includes twelve measurement problems with content hashes and signed PDF verification.",
       "dependencies": "Verified educational resources",
       "status": "in_progress",
-      "productionEvidence": "content/completion/displacement-practice-live.json",
+      "productionEvidence": "content/completion/scale-practice-live.json",
       "nextAction": "Verify current production and complete remaining educational scope",
-      "lastCheckedAt": "2026-12-10T13:25:26.805656+00:00"
+      "lastCheckedAt": "2026-12-10T14:20:21.445707+00:00"
     },
     "detailedExplanations": {
       "target": 1000,
@@ -501,7 +501,7 @@
       "status": "complete",
       "productionEvidence": "https://kitaalef.com/api/editorial/progress",
       "nextAction": "Verify current production and complete remaining educational scope",
-      "lastCheckedAt": "2026-12-10T13:25:26.805656+00:00"
+      "lastCheckedAt": "2026-12-10T14:20:21.445707+00:00"
     },
     "calendarAndInstitutionPages": {
       "target": 300,
@@ -512,10 +512,10 @@
       "status": "in_progress",
       "productionEvidence": "https://kitaalef.com/api/editorial/progress",
       "nextAction": "Verify current production and complete remaining educational scope",
-      "lastCheckedAt": "2026-12-10T13:25:26.805656+00:00"
+      "lastCheckedAt": "2026-12-10T14:20:21.445707+00:00"
     }
   },
-  "deployment": "dep-dcda8blbedkc73cnsh2g",
+  "deployment": "dep-dcdb1v5bedkc73cp8eug",
   "automationReceipts": [
     {
       "id": "Automation_e58f29f628588191a7618304ed85e1d5",
@@ -1266,5 +1266,11 @@
   "calendarOutlookVerification": {
     "productionEvidence": "content/completion/calendar-outlook-live.json",
     "remaining": 57
+  },
+  "scalePracticeVerification": {
+    "receipt": "content/completion/scale-practice-live.json",
+    "newExercises": 12,
+    "verifiedAt": "2026-12-10T14:20:21.445707+00:00",
+    "release": "eae20259b7b13b9a6e432fae0ac2d0cc5c2f8d30"
   }
 }
