@@ -1,5 +1,5 @@
 import { ToolDirectory } from "./ToolDirectory";
-import { calendars } from "@/lib/learning/calendar-collections";
+import { calendars, findCalendarPeriods } from "@/lib/learning/calendar-collections";
 import { instruments } from "@/lib/learning/tool-catalog";
 import { puzzleIndex } from "@/lib/learning/puzzle-index";
 import { WorksheetFinder } from "./WorksheetFinder";
@@ -20,7 +20,7 @@ import { institutions } from "@/lib/learning/academic";
 import { ResourceActions } from "./ResourceActions";
 import { getT } from "@/lib/i18n/server";
 import { bandLabel, gradeLabel } from "@/lib/i18n/grades";
-import { arrowOf, DATE_LOCALE, NUMBER_LOCALE, type Locale } from "@/lib/i18n/config";
+import { arrowOf, localePath, DATE_LOCALE, NUMBER_LOCALE, type Locale } from "@/lib/i18n/config";
 
 type T = ((he: string) => string) & { locale: Locale };
 /** Hebrew counts stay plain; Arabic uses Western digits. */
@@ -39,8 +39,13 @@ export function bandName(b: string, t: T, heGrade = false) {
   const g = b.replace(/[׳״]/g, "");
   return grades.includes(g) ? gradeLabel(g, t.locale) : t(b);
 }
-export async function Calendars({ institution }: { institution?: string }) {
+export async function Calendars({ institution, q, on }: { institution?: string; q: string; on: string }) {
   const t = await getT();
+  const { results, invalidDate } = findCalendarPeriods(calendars, q, on);
+  const filtered = Boolean(q.trim() || on);
+  const calendarPath = localePath(t.locale, "/calendars");
+  const directoryPath = calendarPath + (institution ? "?" + new URLSearchParams({ institution }) : "") + "#calendar-directory";
+  const formatter = new Intl.DateTimeFormat(DATE_LOCALE[t.locale], { dateStyle: "medium", timeZone: "UTC" });
   const periods = await prisma.academicPeriod.findMany({
     where: institution ? { institution } : undefined,
     orderBy: { startsOn: "asc" },
@@ -49,6 +54,7 @@ export async function Calendars({ institution }: { institution?: string }) {
     next = schoolVacations.find((v) => v.end >= today);
   return (
     <>
+      <a href="#calendar-directory">{t("לוחות ייעודיים לפי מוסד ומסגרת")}</a>
       <h2 id="schools">{t("חופשות בית הספר · תשפ״ז")}</h2>
       {next && (
         <p>
@@ -102,12 +108,27 @@ export async function Calendars({ institution }: { institution?: string }) {
         title={t("לוח חופשות תשפ״ז")}
         available={["download", "print"]}
       />
-      <h2>{t("לוחות ייעודיים לפי מוסד ומסגרת")}</h2>
+      <h2 id="calendar-directory">{t("לוחות ייעודיים לפי מוסד ומסגרת")}</h2>
+      <form className="calendar-search" action={calendarPath + "#calendar-directory"} role="search" aria-labelledby="calendar-directory">
+        {institution && <input type="hidden" name="institution" value={institution} />}
+        <label>{t("שם מוסד או מועד")}<input name="q" type="search" maxLength={100} defaultValue={q} /></label>
+        <label>{t("מועדים החלים בתאריך")}<input name="on" type="date" defaultValue={invalidDate ? "" : on} /></label>
+        <button type="submit">{t("חיפוש")}</button>
+        {filtered && <Link href={directoryPath}>{t("ניקוי החיפוש")}</Link>}
+      </form>
+      {invalidDate ? <p>{t("יש לבחור תאריך תקין.")}</p> : filtered && (
+        <p role="status">{results.length ? t("לוחות שנמצאו: {n}").replace("{n}", formatNumber(results.length, t.locale)) : t("לא נמצאו לוחות מתאימים. נסו תאריך אחר או חיפוש קצר יותר.")}</p>
+      )}
       <div className="resource-grid">
-        {calendars.map((c) => (
-          <Link key={c.slug} href={"/calendars/" + c.slug}>
+        {results.map(({ calendar: c, periods: matches }) => (
+          <Link key={c.slug} href={localePath(t.locale, "/calendars/" + c.slug)}>
             <strong>{c.title}</strong>
             <p>{c.scope}</p>
+            {matches.length > 0 && <ul>{matches.map(([name, start, end]) => (
+              <li key={name + start + end}>{name} · <time dateTime={start}>{formatter.format(Date.parse(start))}</time>
+                {end !== start && <> – <time dateTime={end}>{formatter.format(Date.parse(end))}</time></>}
+              </li>
+            ))}</ul>}
           </Link>
         ))}
       </div>
@@ -117,7 +138,9 @@ export async function Calendars({ institution }: { institution?: string }) {
           "לכל אוניברסיטה מועדי סמסטר, חופשות ותקופות בחינות משלה. מועד הבחינה בקורס נקבע גם לפי הפקולטה. בחרו מוסד ועיינו בלוח תשפ״ז המעודכן אצלו.",
         )}
       </p>
-      <form action="/calendars">
+      <form action={calendarPath + "#universities"}>
+        {q && <input type="hidden" name="q" value={q} />}
+        {on && <input type="hidden" name="on" value={on} />}
         <label>
           {t("בחירת מוסד")}{" "}
           <select name="institution" defaultValue={institution || ""}>
@@ -184,9 +207,11 @@ export async function Catalog({
   band = "",
   subject = "",
   institution,
+  on = "",
   level = "",
 }: {
   institution?: string;
+  on?: string;
   level?: string;
   center: Center;
   q?: string;
@@ -241,7 +266,7 @@ export async function Catalog({
       </>
     );
   }
-  if (center === "calendars") return <Calendars institution={institution} />;
+  if (center === "calendars") return <Calendars institution={institution} q={q} on={on} />;
   if (center === "worksheets") return <WorksheetFinder selection={{band, subject, level, q}} />;
   if (center === "games") return <GameIndex />;
   const pool = allResources().filter(

@@ -11,9 +11,14 @@ async function section(params: Props["params"]) {
   if (!Object.hasOwn(centers, section)) notFound();
   return section as Center;
 }
-export async function generateMetadata({ params }: Props) {
+export async function generateMetadata({ params, searchParams }: Props) {
   const center = await section(params);
-  return localizedMetadata("/" + center, (t) => hubMeta(center, t));
+  const metadata = await localizedMetadata("/" + center, (t) => hubMeta(center, t));
+  if (center === "calendars") {
+    const filters = await searchParams;
+    if (filters.q || filters.on) return { ...metadata, robots: { index: false, follow: true } };
+  }
+  return metadata;
 }
 export default async function CenterPage({ params, searchParams }: Props) {
   return <Hub center={await section(params)} filters={await searchParams} />;

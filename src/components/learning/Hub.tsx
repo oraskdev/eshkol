@@ -125,6 +125,7 @@ export async function Hub({
           <Catalog
             level={val(filters.level)}
             institution={val(filters.institution)}
+            on={val(filters.on)}
             center={center}
             q={val(filters.q)}
             band={val(filters.band)}

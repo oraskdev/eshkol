@@ -233,3 +233,14 @@
   border-radius: 1rem;
   background: var(--surface-muted, #eef0f6);
 }
+
+.calendar-search {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: end;
+  gap: .75rem;
+  margin-block: 1rem;
+}
+.calendar-search label { display: grid; gap: .35rem; min-width: 0; }
+.calendar-search input { max-width: 100%; min-height: 44px; }
+#calendar-directory, #universities { scroll-margin-top: 6rem; }
