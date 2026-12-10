@@ -1,3 +1,4 @@
+import { normalizeSearch } from "./search";
 import verifiedTermDates from "./institution-calendars.json";
 
 type Period = [title: string, start: string, end: string];
@@ -138,3 +139,23 @@ export const calendars: Calendar[] = [
     ],
   },
 ];
+
+/** Dates published in these calendars include both the opening and closing day. */
+export function findCalendarPeriods(collection: Calendar[], query: string, day: string) {
+  const instant = Date.parse(day + "T00:00:00Z");
+  const invalidDate = Boolean(day) && (!/^\d{4}-\d{2}-\d{2}$/.test(day) ||
+    !Number.isFinite(instant) || new Date(instant).toISOString().slice(0, 10) !== day);
+  const results: { calendar: Calendar; periods: Period[] }[] = [];
+  if (invalidDate) return { invalidDate, results };
+  const words = normalizeSearch(query).split(" ").filter(Boolean);
+  for (const calendar of collection) {
+    const details = normalizeSearch([calendar.title, calendar.scope, calendar.year ?? "תשפ״ז"].join(" "));
+    const otherWords = words.filter(word => !details.includes(word));
+    const periods = day || otherWords.length ? calendar.dates.filter(([name, start, end]) => {
+      const title = normalizeSearch(name);
+      return (!day || (start <= day && day <= end)) && otherWords.every(word => title.includes(word));
+    }) : [];
+    if (periods.length || (!day && !otherWords.length)) results.push({ calendar, periods });
+  }
+  return { invalidDate, results };
+}
