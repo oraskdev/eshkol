@@ -10,4 +10,8 @@ export const measurementRevisions: Readonly<Partial<Record<string, string>>> = {
   "/learn/paper-stack-thickness": "2026-12-10",
   "/learn/graduated-jug-intervals": "2026-12-10",
   "/tools/displaced-volume-per-object": "2026-12-05",
+  "/learn/clock-hour-half-hour": "2026-12-10",
+  "/learn/clock-five-minute-steps": "2026-12-10",
+  "/learn/clock-midnight": "2026-12-10",
+  "/learn/hourglass-events": "2026-12-10",
 };

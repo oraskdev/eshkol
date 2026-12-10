@@ -1,5 +1,6 @@
 import { createHash } from "node:crypto";
 import { measurementPractice } from "@/lib/learning/measurement-practice";
+import timeChecks from "../../../content/completion/time-practice-answers.json";
 import scaleChecks from "../../../content/completion/scale-practice-answers.json";
 import displacementChecks from "../../../content/completion/displacement-practice-answers.json";
 import { explanations } from "@/lib/learning/explanations";
@@ -199,7 +200,7 @@ export async function editorialProgress() {
     }
   }
   const publishedLessons = new Set(allResources().map(lesson => lesson.slug));
-  for (const [slug, checks] of Object.entries({ ...displacementChecks, ...scaleChecks })) {
+  for (const [slug, checks] of Object.entries({ ...displacementChecks, ...scaleChecks, ...timeChecks })) {
     if (!publishedLessons.has(slug)) continue;
     const accepted = new Set(checks.map(check => check.sha256));
     for (const { prompt, answer, why } of measurementPractice(slug)) {
