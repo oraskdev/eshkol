@@ -1,3 +1,4 @@
+import { displacementPractice } from "./displacement-practice";
 import { arithmeticCards } from "./arithmetic-cards";
 import { findColoring } from "./coloring";
 import { drawColoring } from "./coloring-pdf";
@@ -475,5 +476,20 @@ export async function worksheetPDF(
     415,
     { width: 494, align },
   );
+  const practice = displacementPractice(r.slug);
+  if (practice.length) {
+    page("תרגול במדידה");
+    practice.forEach(({ prompt }, index) => {
+      const y = 208 + index * 120;
+      printText(pdf.fontSize(14), (index + 1) + ". " + prompt, 48, y, { width: 494, align });
+      pdf.moveTo(52, y + 85).lineTo(541, y + 85).strokeColor("#918b9a").stroke();
+    });
+    page("פתרונות לתרגול במדידה");
+    practice.forEach(({ answer, why }, index) => {
+      const y = 208 + index * 120;
+      printText(pdf.fontSize(16), (index + 1) + ". " + answer, 48, y, { width: 494, align });
+      printText(pdf.fontSize(13), why, 48, y + 32, { width: 494, align });
+    });
+  }
   return finish();
 }
