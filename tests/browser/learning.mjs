@@ -130,7 +130,8 @@ try {
       tab.on("request", req => {
         if (new URL(req.url()).pathname === "/api/track") requests.push(req.postDataJSON());
       });
-      await tab.goto(base + path);
+      assert.equal((await tab.goto(base + path)).status(), 200);
+      assert.equal(await tab.locator("html").getAttribute("lang"), path.slice(1));
       await tab.getByRole("button", { name: essential, exact: true }).click();
       await tab.reload();
       await tab.locator(".market-footer .settings-link").click();

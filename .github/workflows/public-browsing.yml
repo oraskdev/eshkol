@@ -42,7 +42,8 @@ jobs:
       - name: Run desktop, mobile and installed app journeys
         shell: bash
         run: |
-          NODE_OPTIONS='--require ./tests/browser/google-fixture.cjs' npm start -- -H 127.0.0.1 -p 3191 > /tmp/learning-server.log 2>&1 &
+          # Next normalizes locale rewrite URLs to localhost. Bind that name on IPv4 so the rewrite stays internal.
+          NODE_OPTIONS='--dns-result-order=ipv4first --require ./tests/browser/google-fixture.cjs' npm start -- -H localhost -p 3191 > /tmp/learning-server.log 2>&1 &
           for i in {1..30}; do curl -fsS "$APP_URL/api/learning/auth" && break; sleep 1; done
           export CHROMIUM_PATH="$(command -v google-chrome)"
           xvfb-run -a npm run test:browsing
