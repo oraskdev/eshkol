@@ -1,0 +1,640 @@
+{
+  "verifiedAt": "2026-12-10T08:57:48.654433+00:00",
+  "release": "cbbd6143bcd8bd3a8431265538068164c61135fa",
+  "render": {
+    "id": "dep-dcd6aj97lnhs73ap3a80",
+    "commit": "cbbd6143bcd8bd3a8431265538068164c61135fa",
+    "status": "live",
+    "finishedAt": "2026-12-10T08:57:34.175352Z"
+  },
+  "canonicalInventoryCount": 10861,
+  "mapCounts": {
+    "calendar": 239,
+    "exams": 2,
+    "games": 32,
+    "kindergarten": 402,
+    "languages": 6,
+    "learning": 2011,
+    "magazine": 2245,
+    "news": 2,
+    "parents": 1,
+    "recent-news": 0,
+    "site": 25,
+    "students": 1,
+    "teachers": 7,
+    "tools": 271,
+    "worksheets": 5617
+  },
+  "policy": "age-matched-source-v1",
+  "eligiblePairs": 637,
+  "totalCells": 2548,
+  "atMinimum": 1170,
+  "belowMinimum": 1378,
+  "empty": 364,
+  "unmappedPairs": 2287,
+  "allLevelUnionsChecked": 637,
+  "allLevelUnionsAtMinimum": 318,
+  "excludedFromPreschoolAcceptance": [
+    "https://kitaalef.com/worksheets/practice-measuring-drip-rate-18ac1ce7e7f0",
+    "https://kitaalef.com/worksheets/practice-big-small-nest-59051d6a4e38",
+    "https://kitaalef.com/worksheets/practice-big-small-nest-a7615378ab26"
+  ],
+  "filters": [
+    {
+      "url": "https://kitaalef.com/worksheets?band=%D7%92%D7%9F+3%E2%80%934&subject=%D7%9E%D7%93%D7%A2%D7%99%D7%9D&level=",
+      "level": "",
+      "slugs": [
+        "big-small-animals-order-n4",
+        "big-small-balls-shoes-n4",
+        "breathe-like-a-fish-game-n24",
+        "fish-gill-covers-watch-n24",
+        "mystery-bag-guess-game-t1",
+        "nursery-find-source-of-sound",
+        "nursery-hidden-sound-test",
+        "nursery-three-nesting-bowls",
+        "nursery-touch-press-release",
+        "practice-big-small-nest-59051d6a4e38",
+        "practice-big-small-nest-a7615378ab26",
+        "practice-measuring-drip-rate-18ac1ce7e7f0",
+        "senses-five-match-tb",
+        "senses-which-organ-tb",
+        "snail-trail-after-rain-n24",
+        "where-snails-hide-dry-day-n24"
+      ],
+      "acceptedSlugs": [
+        "big-small-animals-order-n4",
+        "big-small-balls-shoes-n4",
+        "breathe-like-a-fish-game-n24",
+        "fish-gill-covers-watch-n24",
+        "mystery-bag-guess-game-t1",
+        "nursery-find-source-of-sound",
+        "nursery-hidden-sound-test",
+        "nursery-three-nesting-bowls",
+        "nursery-touch-press-release",
+        "senses-five-match-tb",
+        "senses-which-organ-tb",
+        "snail-trail-after-rain-n24",
+        "where-snails-hide-dry-day-n24"
+      ]
+    },
+    {
+      "url": "https://kitaalef.com/worksheets?band=%D7%92%D7%9F+3%E2%80%934&subject=%D7%9E%D7%93%D7%A2%D7%99%D7%9D&level=%D7%91%D7%A1%D7%99%D7%A1",
+      "level": "בסיס",
+      "slugs": [
+        "big-small-animals-order-n4",
+        "big-small-balls-shoes-n4",
+        "breathe-like-a-fish-game-n24",
+        "fish-gill-covers-watch-n24",
+        "mystery-bag-guess-game-t1",
+        "nursery-touch-press-release",
+        "senses-five-match-tb",
+        "senses-which-organ-tb",
+        "snail-trail-after-rain-n24",
+        "where-snails-hide-dry-day-n24"
+      ],
+      "acceptedSlugs": [
+        "big-small-animals-order-n4",
+        "big-small-balls-shoes-n4",
+        "breathe-like-a-fish-game-n24",
+        "fish-gill-covers-watch-n24",
+        "mystery-bag-guess-game-t1",
+        "nursery-touch-press-release",
+        "senses-five-match-tb",
+        "senses-which-organ-tb",
+        "snail-trail-after-rain-n24",
+        "where-snails-hide-dry-day-n24"
+      ]
+    },
+    {
+      "url": "https://kitaalef.com/worksheets?band=%D7%92%D7%9F+3%E2%80%934&subject=%D7%9E%D7%93%D7%A2%D7%99%D7%9D&level=%D7%91%D7%99%D7%A0%D7%99%D7%99%D7%9D",
+      "level": "ביניים",
+      "slugs": [
+        "big-small-animals-order-n4",
+        "big-small-balls-shoes-n4",
+        "breathe-like-a-fish-game-n24",
+        "fish-gill-covers-watch-n24",
+        "mystery-bag-guess-game-t1",
+        "nursery-three-nesting-bowls",
+        "senses-five-match-tb",
+        "senses-which-organ-tb",
+        "snail-trail-after-rain-n24",
+        "where-snails-hide-dry-day-n24"
+      ],
+      "acceptedSlugs": [
+        "big-small-animals-order-n4",
+        "big-small-balls-shoes-n4",
+        "breathe-like-a-fish-game-n24",
+        "fish-gill-covers-watch-n24",
+        "mystery-bag-guess-game-t1",
+        "nursery-three-nesting-bowls",
+        "senses-five-match-tb",
+        "senses-which-organ-tb",
+        "snail-trail-after-rain-n24",
+        "where-snails-hide-dry-day-n24"
+      ]
+    },
+    {
+      "url": "https://kitaalef.com/worksheets?band=%D7%92%D7%9F+3%E2%80%934&subject=%D7%9E%D7%93%D7%A2%D7%99%D7%9D&level=%D7%99%D7%99%D7%A9%D7%95%D7%9D",
+      "level": "יישום",
+      "slugs": [
+        "big-small-animals-order-n4",
+        "big-small-balls-shoes-n4",
+        "breathe-like-a-fish-game-n24",
+        "fish-gill-covers-watch-n24",
+        "mystery-bag-guess-game-t1",
+        "nursery-find-source-of-sound",
+        "practice-big-small-nest-59051d6a4e38",
+        "practice-big-small-nest-a7615378ab26",
+        "practice-measuring-drip-rate-18ac1ce7e7f0",
+        "senses-five-match-tb",
+        "senses-which-organ-tb",
+        "snail-trail-after-rain-n24",
+        "where-snails-hide-dry-day-n24"
+      ],
+      "acceptedSlugs": [
+        "big-small-animals-order-n4",
+        "big-small-balls-shoes-n4",
+        "breathe-like-a-fish-game-n24",
+        "fish-gill-covers-watch-n24",
+        "mystery-bag-guess-game-t1",
+        "nursery-find-source-of-sound",
+        "senses-five-match-tb",
+        "senses-which-organ-tb",
+        "snail-trail-after-rain-n24",
+        "where-snails-hide-dry-day-n24"
+      ]
+    },
+    {
+      "url": "https://kitaalef.com/worksheets?band=%D7%92%D7%9F+3%E2%80%934&subject=%D7%9E%D7%93%D7%A2%D7%99%D7%9D&level=%D7%94%D7%A2%D7%9E%D7%A7%D7%94",
+      "level": "העמקה",
+      "slugs": [
+        "big-small-animals-order-n4",
+        "big-small-balls-shoes-n4",
+        "breathe-like-a-fish-game-n24",
+        "fish-gill-covers-watch-n24",
+        "mystery-bag-guess-game-t1",
+        "nursery-hidden-sound-test",
+        "senses-five-match-tb",
+        "senses-which-organ-tb",
+        "snail-trail-after-rain-n24",
+        "where-snails-hide-dry-day-n24"
+      ],
+      "acceptedSlugs": [
+        "big-small-animals-order-n4",
+        "big-small-balls-shoes-n4",
+        "breathe-like-a-fish-game-n24",
+        "fish-gill-covers-watch-n24",
+        "mystery-bag-guess-game-t1",
+        "nursery-hidden-sound-test",
+        "senses-five-match-tb",
+        "senses-which-organ-tb",
+        "snail-trail-after-rain-n24",
+        "where-snails-hide-dry-day-n24"
+      ]
+    }
+  ],
+  "worksheets": [
+    {
+      "slug": "senses-which-organ-tb",
+      "level": "מדורג",
+      "tasks": 4,
+      "pages": 2,
+      "canonical": "https://kitaalef.com/worksheets/senses-which-organ-tb",
+      "signedContentHash": "2a7b7197684ff0bd1ee6fabe2ba066dd516a3f2b5d208d97e970740b9fd8e05b",
+      "previewHash": "875dd24af73683153d027b5dcb0e779d55da43e027679d0aa81c83d87f0f6fbe",
+      "bodyPixelDifference": 0.455
+    },
+    {
+      "slug": "senses-five-match-tb",
+      "level": "מדורג",
+      "tasks": 4,
+      "pages": 2,
+      "canonical": "https://kitaalef.com/worksheets/senses-five-match-tb",
+      "signedContentHash": "23f23de11a5ddee0db6692c5afac963feea10d59cf1994be7a1b526026cf71e8",
+      "previewHash": "1851ee5f638e54c07572ef6bd55b76d948451b7eef1e8e4f9b335a0980067f4c",
+      "bodyPixelDifference": 0.593
+    },
+    {
+      "slug": "mystery-bag-guess-game-t1",
+      "level": "מדורג",
+      "tasks": 4,
+      "pages": 2,
+      "canonical": "https://kitaalef.com/worksheets/mystery-bag-guess-game-t1",
+      "signedContentHash": "38c35a64af67170654b8863135dfac35c9c7c6fc62e5723f5e892edb7b5c8544",
+      "previewHash": "a4103b7112b441ef90e0ddedc158756a4f34dca0c183329e789f34f8ca31b402",
+      "bodyPixelDifference": 0.505
+    },
+    {
+      "slug": "big-small-animals-order-n4",
+      "level": "מדורג",
+      "tasks": 4,
+      "pages": 2,
+      "canonical": "https://kitaalef.com/worksheets/big-small-animals-order-n4",
+      "signedContentHash": "33048450dc0f172562d7a61488ee68a01b959eb8672f59e4b51977b02ee93008",
+      "previewHash": "58bcefb793eba8ae6ff27f08d2d21aa68d294e74665e18c2275689f95fc56ed7",
+      "bodyPixelDifference": 0.495
+    },
+    {
+      "slug": "big-small-balls-shoes-n4",
+      "level": "מדורג",
+      "tasks": 4,
+      "pages": 2,
+      "canonical": "https://kitaalef.com/worksheets/big-small-balls-shoes-n4",
+      "signedContentHash": "bc72ecc2f3145a7bfd2c241b7d37c0f799d84d40521aaf075830815d9bfc7efc",
+      "previewHash": "bb43e2be8c2ce4db5ee5b16c1ce446fdb5517da2bef690ed98bb8eac27b292b3",
+      "bodyPixelDifference": 0.514
+    },
+    {
+      "slug": "snail-trail-after-rain-n24",
+      "level": "מדורג",
+      "tasks": 4,
+      "pages": 2,
+      "canonical": "https://kitaalef.com/worksheets/snail-trail-after-rain-n24",
+      "signedContentHash": "59a23712d03a3212fd0e30c6c732c0615ae27a59fa9063ee433b885da30dcc93",
+      "previewHash": "ec9731b16fd7ec7bbf5a0a2c6d91567a5d127ba41b5bf7b6372c7d98913a0fc8",
+      "bodyPixelDifference": 0.685
+    },
+    {
+      "slug": "where-snails-hide-dry-day-n24",
+      "level": "מדורג",
+      "tasks": 4,
+      "pages": 2,
+      "canonical": "https://kitaalef.com/worksheets/where-snails-hide-dry-day-n24",
+      "signedContentHash": "87f2ee1e9e719141133f58d6076532e50f1f9ba353aa6efb7d41b16b49282d0c",
+      "previewHash": "6285a41e662ae9697d1dc5560edeacbc758a586e55a631486a63476346b302bb",
+      "bodyPixelDifference": 0.563
+    },
+    {
+      "slug": "fish-gill-covers-watch-n24",
+      "level": "מדורג",
+      "tasks": 4,
+      "pages": 2,
+      "canonical": "https://kitaalef.com/worksheets/fish-gill-covers-watch-n24",
+      "signedContentHash": "2dd3488617ac029f79be62ff98be48fd73a5d56330c64c2a4c55d5ac982ad472",
+      "previewHash": "a5c277dcdfa1a6e2dc886099d639c6a74010a50127ccf77e2d14b11ebf5ecf7b",
+      "bodyPixelDifference": 0.532
+    },
+    {
+      "slug": "breathe-like-a-fish-game-n24",
+      "level": "מדורג",
+      "tasks": 4,
+      "pages": 2,
+      "canonical": "https://kitaalef.com/worksheets/breathe-like-a-fish-game-n24",
+      "signedContentHash": "942aab8adb21e198ddb8ee84065151de86fee58ee8a38c7259e39cd03f746cbb",
+      "previewHash": "5fc0e8fe8d1e4a02486a2540ac3963cac74fa5322f12f63e08123150706b332f",
+      "bodyPixelDifference": 0.512
+    },
+    {
+      "slug": "nursery-touch-press-release",
+      "level": "בסיס",
+      "tasks": 3,
+      "pages": 2,
+      "canonical": "https://kitaalef.com/worksheets/nursery-touch-press-release",
+      "signedContentHash": "f7f57394d6a4e4b547777e4d17668e9767bd9e5989cdbd892bbd35c6ca7707e0",
+      "previewHash": "7c902590941cb196c3f0ac70014864063efece77a5daf85bc28d88e70a95ef24",
+      "bodyPixelDifference": 0.669
+    },
+    {
+      "slug": "nursery-three-nesting-bowls",
+      "level": "ביניים",
+      "tasks": 3,
+      "pages": 2,
+      "canonical": "https://kitaalef.com/worksheets/nursery-three-nesting-bowls",
+      "signedContentHash": "2e1529a49a3cb13a56a2db88e2381b2d83db4514e261596cca0132902f83b676",
+      "previewHash": "a8b336f1b8445065ada912aa60f879337d94beac15d0b27d13a352154e261af0",
+      "bodyPixelDifference": 0.704
+    },
+    {
+      "slug": "nursery-hidden-sound-test",
+      "level": "העמקה",
+      "tasks": 3,
+      "pages": 2,
+      "canonical": "https://kitaalef.com/worksheets/nursery-hidden-sound-test",
+      "signedContentHash": "5788ee64f068c52b26fd62274907c73079e89641c39b7b418f0a9d714fb15bbc",
+      "previewHash": "b8446562b1ace0cddd03eb07ace5c981eb913e3f1d04d91c9bcd0c199e6619e7",
+      "bodyPixelDifference": 0.75
+    },
+    {
+      "slug": "nursery-find-source-of-sound",
+      "level": "יישום",
+      "tasks": 3,
+      "pages": 2,
+      "canonical": "https://kitaalef.com/worksheets/nursery-find-source-of-sound",
+      "signedContentHash": "027753d29481e61d7f9a5deb42383f852b52e8821a6a2f35416737b178d18895",
+      "previewHash": "b5408e2db1629b6db571b7cc7cc376afa1182666c348257eaa904cfe7dfeac83",
+      "bodyPixelDifference": 0.785
+    }
+  ],
+  "qr": [
+    {
+      "url": "https://kitaalef.com/worksheets/big-small-animals-order-n4",
+      "page": 1
+    },
+    {
+      "url": "https://kitaalef.com/worksheets/big-small-animals-order-n4",
+      "page": 2
+    },
+    {
+      "url": "https://kitaalef.com/worksheets/big-small-balls-shoes-n4",
+      "page": 1
+    },
+    {
+      "url": "https://kitaalef.com/worksheets/big-small-balls-shoes-n4",
+      "page": 2
+    },
+    {
+      "url": "https://kitaalef.com/worksheets/breathe-like-a-fish-game-n24",
+      "page": 1
+    },
+    {
+      "url": "https://kitaalef.com/worksheets/breathe-like-a-fish-game-n24",
+      "page": 2
+    },
+    {
+      "url": "https://kitaalef.com/worksheets/fish-gill-covers-watch-n24",
+      "page": 1
+    },
+    {
+      "url": "https://kitaalef.com/worksheets/fish-gill-covers-watch-n24",
+      "page": 2
+    },
+    {
+      "url": "https://kitaalef.com/worksheets/mystery-bag-guess-game-t1",
+      "page": 1
+    },
+    {
+      "url": "https://kitaalef.com/worksheets/mystery-bag-guess-game-t1",
+      "page": 2
+    },
+    {
+      "url": "https://kitaalef.com/worksheets/nursery-find-source-of-sound",
+      "page": 1
+    },
+    {
+      "url": "https://kitaalef.com/worksheets/nursery-find-source-of-sound",
+      "page": 2
+    },
+    {
+      "url": "https://kitaalef.com/worksheets/nursery-hidden-sound-test",
+      "page": 1
+    },
+    {
+      "url": "https://kitaalef.com/worksheets/nursery-hidden-sound-test",
+      "page": 2
+    },
+    {
+      "url": "https://kitaalef.com/worksheets/nursery-three-nesting-bowls",
+      "page": 1
+    },
+    {
+      "url": "https://kitaalef.com/worksheets/nursery-three-nesting-bowls",
+      "page": 2
+    },
+    {
+      "url": "https://kitaalef.com/worksheets/nursery-touch-press-release",
+      "page": 1
+    },
+    {
+      "url": "https://kitaalef.com/worksheets/nursery-touch-press-release",
+      "page": 2
+    },
+    {
+      "url": "https://kitaalef.com/worksheets/senses-five-match-tb",
+      "page": 1
+    },
+    {
+      "url": "https://kitaalef.com/worksheets/senses-five-match-tb",
+      "page": 2
+    },
+    {
+      "url": "https://kitaalef.com/worksheets/senses-which-organ-tb",
+      "page": 1
+    },
+    {
+      "url": "https://kitaalef.com/worksheets/senses-which-organ-tb",
+      "page": 2
+    },
+    {
+      "url": "https://kitaalef.com/worksheets/snail-trail-after-rain-n24",
+      "page": 1
+    },
+    {
+      "url": "https://kitaalef.com/worksheets/snail-trail-after-rain-n24",
+      "page": 2
+    },
+    {
+      "url": "https://kitaalef.com/worksheets/where-snails-hide-dry-day-n24",
+      "page": 1
+    },
+    {
+      "url": "https://kitaalef.com/worksheets/where-snails-hide-dry-day-n24",
+      "page": 2
+    }
+  ],
+  "guest": 401,
+  "crossAccount": 403,
+  "mobile": [
+    {
+      "width": 320,
+      "results": 16,
+      "rtl": true,
+      "anonymousPreview": true,
+      "keyboardZoomAndFocus": true,
+      "saveRequiresAuth": true
+    },
+    {
+      "width": 390,
+      "results": 16,
+      "rtl": true,
+      "anonymousPreview": true,
+      "keyboardZoomAndFocus": true,
+      "saveRequiresAuth": true
+    },
+    {
+      "width": 430,
+      "results": 16,
+      "rtl": true,
+      "anonymousPreview": true,
+      "keyboardZoomAndFocus": true,
+      "saveRequiresAuth": true
+    },
+    {
+      "width": 768,
+      "results": 16,
+      "rtl": true,
+      "anonymousPreview": true,
+      "keyboardZoomAndFocus": true,
+      "saveRequiresAuth": true
+    },
+    {
+      "width": 1440,
+      "results": 16,
+      "rtl": true,
+      "anonymousPreview": true,
+      "keyboardZoomAndFocus": true,
+      "saveRequiresAuth": true
+    }
+  ],
+  "automatedAccessibility": [
+    {
+      "path": "/worksheets?band=%D7%92%D7%9F+3%E2%80%934&subject=%D7%9E%D7%93%D7%A2%D7%99%D7%9D",
+      "engine": {
+        "name": "axe-core",
+        "version": "4.14.1"
+      },
+      "passed": 28,
+      "violations": [],
+      "manualReview": [
+        "color-contrast",
+        "label-content-name-mismatch"
+      ]
+    },
+    {
+      "path": "/worksheets/nursery-three-nesting-bowls",
+      "engine": {
+        "name": "axe-core",
+        "version": "4.14.1"
+      },
+      "passed": 24,
+      "violations": [],
+      "manualReview": [
+        "color-contrast",
+        "label-content-name-mismatch"
+      ]
+    },
+    {
+      "path": "/worksheets/nursery-touch-press-release",
+      "engine": {
+        "name": "axe-core",
+        "version": "4.14.1"
+      },
+      "passed": 24,
+      "violations": [],
+      "manualReview": [
+        "color-contrast",
+        "label-content-name-mismatch"
+      ]
+    },
+    {
+      "path": "/worksheets/nursery-hidden-sound-test",
+      "engine": {
+        "name": "axe-core",
+        "version": "4.14.1"
+      },
+      "passed": 24,
+      "violations": [],
+      "manualReview": [
+        "color-contrast",
+        "label-content-name-mismatch"
+      ]
+    },
+    {
+      "path": "/worksheets/nursery-find-source-of-sound",
+      "engine": {
+        "name": "axe-core",
+        "version": "4.14.1"
+      },
+      "passed": 24,
+      "violations": [],
+      "manualReview": [
+        "color-contrast",
+        "label-content-name-mismatch"
+      ]
+    },
+    {
+      "path": "/learn/nursery-touch-and-colour",
+      "engine": {
+        "name": "axe-core",
+        "version": "4.14.1"
+      },
+      "passed": 26,
+      "violations": [],
+      "manualReview": [
+        "color-contrast",
+        "label-content-name-mismatch"
+      ]
+    }
+  ],
+  "installed": [
+    {
+      "name": "installed-pwa-navigation",
+      "url": "https://kitaalef.com/worksheets?band=%D7%92%D7%9F+3%E2%80%934&subject=%D7%9E%D7%93%D7%A2%D7%99%D7%9D",
+      "width": 500,
+      "standalone": true
+    },
+    {
+      "name": "installed-pwa-worksheet",
+      "url": "https://kitaalef.com/worksheets/nursery-three-nesting-bowls",
+      "width": 500,
+      "standalone": true
+    },
+    {
+      "name": "installed-pwa-registration",
+      "url": "https://kitaalef.com/worksheets/nursery-three-nesting-bowls",
+      "width": 500,
+      "standalone": true
+    }
+  ],
+  "isolatedRoleStatuses": {
+    "guest": [
+      307,
+      307
+    ],
+    "classroom": [
+      404,
+      403
+    ],
+    "super": [
+      200,
+      200
+    ]
+  },
+  "localBrowserRegression": "Desktop and mobile acceptance, authentication resumption, cross-classroom isolation and installed offline fallback passed.",
+  "newLesson": "https://kitaalef.com/learn/nursery-touch-and-colour",
+  "reference": "https://www.gov.uk/government/publications/development-matters--2/development-matters",
+  "referenceSection": "Understanding the world, 3 and 4-year-olds",
+  "retainedCoveragePolicy": "age-matched-source-v1",
+  "nationalGuest": {
+    "/admin/growth": {
+      "http": 307,
+      "access": "sign-in required"
+    },
+    "/admin/growth/export": {
+      "http": 307,
+      "access": "sign-in required"
+    },
+    "/admin/growth/operations": {
+      "http": 307,
+      "access": "sign-in required"
+    },
+    "/admin/growth/previews": {
+      "http": 307,
+      "access": "sign-in required"
+    },
+    "/admin/growth/export?report=previews": {
+      "http": 307,
+      "access": "sign-in required"
+    },
+    "/api/editorial/progress": {
+      "http": 200,
+      "release": "cbbd6143bcd8bd3a8431265538068164c61135fa",
+      "privateFieldsAbsent": true
+    },
+    "/api/health": {
+      "http": 200
+    },
+    "/robots.txt": {
+      "http": 200
+    },
+    "/rss/news.xml": {
+      "http": 200,
+      "bodyType": "application/xml; charset=utf-8"
+    },
+    "/rss/magazine.xml": {
+      "http": 200,
+      "bodyType": "application/xml; charset=utf-8"
+    }
+  },
+  "indexing": "unconfirmed",
+  "fundedProviderCallsByThisRun": 0
+}
