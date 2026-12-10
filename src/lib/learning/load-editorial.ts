@@ -2,6 +2,7 @@ import "server-only";
 import { prisma } from "../db";
 import { installPublicCatalogue, type Worksheet } from "./editorial-supplement";
 import { installSolutions, type Exercise } from "./editorial-solutions";
+import { reviewedWorksheetBand } from "./worksheet-age-review";
 import type { Resource } from "./catalog";
 let fingerprint = "";
 export async function refreshEditorialLibrary() {
@@ -59,7 +60,10 @@ export async function refreshEditorialLibrary() {
   // Both snapshots are installed synchronously. Only the public metadata goes into the browser-facing catalogue.
   installPublicCatalogue({
     lessons,
-    sheets,
+    sheets: sheets.map((sheet) => {
+      const band = reviewedWorksheetBand(sheet);
+      return band === sheet.band ? sheet : { ...sheet, band };
+    }),
     canonicals: [
       ...lessons.map((r) => "/learn/" + r.slug),
       ...sheets.map((s) => "/worksheets/" + s.slug),

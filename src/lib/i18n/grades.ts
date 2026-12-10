@@ -1,3 +1,4 @@
+import { ageReviewLabel } from "../learning/worksheet-age-review";
 import type { Locale } from "./config";
 
 const KINDERGARTEN: Record<Locale, string> = { he: "גן", ar: "الروضة", en: "Kindergarten", ru: "Детский сад" };
@@ -17,6 +18,9 @@ export function gradeLabel(g: string, locale: Locale) {
  */
 export function bandLabel(band: string, locale: Locale) {
   if (locale === "he") return band;
+  if (band === ageReviewLabel) {
+    return { en: "Age suitability under review", ar: "ملاءمة العمر قيد المراجعة", ru: "Возрастная группа уточняется" }[locale];
+  }
   const kg = /^גן (\d+)–(\d+)$/.exec(band);
   if (kg) return KINDERGARTEN[locale] + " (" + kg[1] + "–" + kg[2] + ")";
   const g = /^([א-ת]+)[׳״]?–([א-ת]+?)[׳״]?([א-ת]?)$/.exec(band.replace(/״(.)$/, "$1"));
