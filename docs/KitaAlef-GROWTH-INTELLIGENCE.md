@@ -71,3 +71,7 @@ Three source-verified university calendars bring the published inventory to 243.
 ## Scale reading and measurement practice
 
 Twelve additional worked problems across three existing lessons brought the accepted exercise inventory to 1,769. Signed PDF checks covered all twelve solutions and page QR codes. [Production evidence](KitaAlef-SCALE-PRACTICE-2026-12-10.md)
+
+## Measuring length with repeated units and ruler marks
+
+Eight printable exercises and a linked ruler tool are live. [Production measurements and verification](KitaAlef-LENGTH-PRACTICE-2026-12-10.md)
