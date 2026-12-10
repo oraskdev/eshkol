@@ -1,6 +1,6 @@
 {
-  "release": "4cd98c0ff7cd128594dddb2e2fb07d18b162d209",
-  "asOf": "2026-12-10T17:33:46.415450+00:00",
+  "release": "f1a98d4a005421d43f678c6a81bd8491a41febb2",
+  "asOf": "2026-12-10T18:12:49.169086+00:00",
   "site": "https://kitaalef.com",
   "requirement": "Ten distinct appropriate worksheets in each eligible age, subject, and named difficulty. All-level views deduplicate shared worksheets. Unmapped subjects require curriculum assessment.",
   "policy": "age-matched-source-v1",
@@ -33,11 +33,11 @@
   "eligiblePairCount": 637,
   "eligibleCoverage": {
     "total": 2548,
-    "satisfied": 1188,
-    "remaining": 1360,
+    "satisfied": 1192,
+    "remaining": 1356,
     "empty": 364
   },
-  "allLevelsMet": 321,
+  "allLevelsMet": 322,
   "snapshot": "worksheet-coverage-matrix.json",
   "liveCatalogue": "https://kitaalef.com/api/learning/worksheet-coverage",
   "publicSitemap": "https://kitaalef.com/sitemap.xml",
@@ -66,16 +66,6 @@
     {
       "band": "ד",
       "subject": "חגים ומועדים",
-      "counts": {
-        "בסיס": 9,
-        "ביניים": 9,
-        "יישום": 9,
-        "העמקה": 9
-      }
-    },
-    {
-      "band": "גן 5–6",
-      "subject": "ערבית",
       "counts": {
         "בסיס": 9,
         "ביניים": 9,
@@ -137,7 +127,7 @@
   "liveEditorialCounts": {
     "guides": 2238,
     "lessons": 2010,
-    "worksheets": 5523,
+    "worksheets": 5524,
     "workedExercises": 1769,
     "detailedExplanations": 1002,
     "calendarAndInstitutionPages": 243,
@@ -145,17 +135,17 @@
     "toolsAndGames": 300,
     "calendarPages": 243,
     "institutions": 56,
-    "healthyNewsSources": 104,
-    "publicPagesExcludingNews": 10333,
+    "healthyNewsSources": 105,
+    "publicPagesExcludingNews": 10334,
     "reviewedIntents": 824,
     "reviewedPhrases": 4739
   },
-  "uniquePublicCanonicals": 10868,
-  "printRuntimeRelease": "4cd98c0ff7cd128594dddb2e2fb07d18b162d209",
+  "uniquePublicCanonicals": 10869,
+  "printRuntimeRelease": "f1a98d4a005421d43f678c6a81bd8491a41febb2",
   "latestBatch": {
     "cohort": "גן 5–6",
-    "subject": "גאומטריה",
-    "receipt": "preschool-geometry-56-live.json",
+    "subject": "ערבית",
+    "receipt": "preschool-arabic-56-live.json",
     "acceptedDistinct": 10,
     "byLevel": [
       10,
