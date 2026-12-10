@@ -1,3 +1,4 @@
+import { displacementPractice } from "@/lib/learning/displacement-practice";
 import { measurementRevisions } from "@/lib/learning/measurement-revisions";
 import { explanations } from "@/lib/learning/explanations";
 import { isolateMath } from "@/lib/learning/math-direction";
@@ -32,6 +33,7 @@ export default async function ResourcePage({ params }: Props) {
   // Labels follow the lesson's own language (Arabic, Russian), else the reader's language.
   const t = r.lang ? translatorFor(r.lang) : await getT();
   const arrow = arrowOf(t.locale);
+  const practice = displacementPractice(r.slug);
   const explanation=explanations[r.slug];
   const relatedCalculator = instruments.find(tool => tool.lesson?.[0] === r.slug);
   const relatedSheets = allWorksheets().filter((w) => w.topic === r.slug);
@@ -98,6 +100,13 @@ export default async function ResourcePage({ params }: Props) {
           </section>
         )}
         {explanation && <section id="worked-explanation" className="resource-preview"><h2>{explanation.title}</h2><p>{explanation.problem}</p><ol>{explanation.steps.map(step=><li key={step}>{isolateMath(step)}</li>)}</ol><h3>{t("בדיקה עצמית")}</h3><p>{isolateMath(explanation.check)}</p></section>}
+        {practice.length > 0 && (
+          <section id="measurement-practice" lang="he" dir="rtl">
+            <h2>תרגול במדידה</h2>
+            <p>פתרו כל שאלה וכתבו את יחידת המידה. הפתרונות המנומקים נמצאים בעמוד האחרון של קובץ השיעור.</p>
+            <ol>{practice.map(task => <li key={task.prompt}>{isolateMath(task.prompt)}</li>)}</ol>
+          </section>
+        )}
         {relatedCalculator && <p><Link href={"/tools/"+relatedCalculator.slug}>{relatedCalculator.title} ←</Link></p>}
         {r.slug === "volume-displacement" && <p><Link href="/learn/floating-solid-with-sinker">איך מודדים חפץ שנשאר על פני המים?</Link></p>}
         {r.slug === "floating-solid-with-sinker" && <p><Link href="/learn/floating-boat-payload">לניסוי המשך: כמה מטען תישא סירת דגם?</Link></p>}
