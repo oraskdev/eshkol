@@ -1,6 +1,6 @@
 {
-  "release": "6c3a5de92a0c589f32620913156dc4e302eacaec",
-  "asOf": "2026-12-10T09:39:19.415892+00:00",
+  "release": "3eefbeb6f5438c6689259bb8bac993c5fa2b11bd",
+  "asOf": "2026-12-10T10:17:55.653043+00:00",
   "site": "https://kitaalef.com",
   "requirement": "Ten distinct appropriate worksheets in each eligible age, subject, and named difficulty. All-level views deduplicate shared worksheets. Unmapped subjects require curriculum assessment.",
   "policy": "age-matched-source-v1",
@@ -33,11 +33,11 @@
   "eligiblePairCount": 637,
   "eligibleCoverage": {
     "total": 2548,
-    "satisfied": 1174,
-    "remaining": 1374,
+    "satisfied": 1182,
+    "remaining": 1366,
     "empty": 364
   },
-  "allLevelsMet": 319,
+  "allLevelsMet": 321,
   "snapshot": "worksheet-coverage-matrix.json",
   "liveCatalogue": "https://kitaalef.com/api/learning/worksheet-coverage",
   "publicSitemap": "https://kitaalef.com/sitemap.xml",
@@ -84,26 +84,6 @@
       }
     },
     {
-      "band": "גן 3–4",
-      "subject": "גאומטריה",
-      "counts": {
-        "בסיס": 9,
-        "ביניים": 9,
-        "יישום": 9,
-        "העמקה": 9
-      }
-    },
-    {
-      "band": "גן 3–4",
-      "subject": "ראייה מרחבית וגאומטריה",
-      "counts": {
-        "בסיס": 9,
-        "ביניים": 9,
-        "יישום": 9,
-        "העמקה": 9
-      }
-    },
-    {
       "band": "ז",
       "subject": "תנ״ך וספרות",
       "counts": {
@@ -142,12 +122,32 @@
         "יישום": 20,
         "העמקה": 8
       }
+    },
+    {
+      "band": "יב",
+      "subject": "מתמטיקה בדידה",
+      "counts": {
+        "בסיס": 8,
+        "ביניים": 8,
+        "יישום": 20,
+        "העמקה": 8
+      }
+    },
+    {
+      "band": "גן 5–6",
+      "subject": "גאומטריה",
+      "counts": {
+        "בסיס": 8,
+        "ביניים": 8,
+        "יישום": 11,
+        "העמקה": 8
+      }
     }
   ],
   "liveEditorialCounts": {
     "guides": 2238,
     "lessons": 2010,
-    "worksheets": 5516,
+    "worksheets": 5517,
     "workedExercises": 1745,
     "detailedExplanations": 1002,
     "calendarAndInstitutionPages": 238,
@@ -156,16 +156,16 @@
     "calendarPages": 238,
     "institutions": 56,
     "healthyNewsSources": 103,
-    "publicPagesExcludingNews": 10321,
+    "publicPagesExcludingNews": 10322,
     "reviewedIntents": 824,
     "reviewedPhrases": 4739
   },
-  "uniquePublicCanonicals": 10862,
-  "printRuntimeRelease": "6c3a5de92a0c589f32620913156dc4e302eacaec",
+  "uniquePublicCanonicals": 10863,
+  "printRuntimeRelease": "3eefbeb6f5438c6689259bb8bac993c5fa2b11bd",
   "latestBatch": {
-    "cohort": "גן 4–5",
-    "subject": "בריאות והרגלים",
-    "receipt": "preschool-health-45-live.json",
+    "cohort": "גן 3–4",
+    "subject": "גאומטריה",
+    "receipt": "preschool-geometry-34-live.json",
     "acceptedDistinct": 10,
     "byLevel": [
       10,
