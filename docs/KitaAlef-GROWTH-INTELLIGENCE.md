@@ -97,3 +97,7 @@ The calendar directory carries a selected date into each institution's schedule.
 ## December 11 institution date picker
 
 Readers can change dates directly on each institution calendar. The production report records the Southampton and St Andrews schedules, the total measured against the 300-page target, A4 checks and outstanding exercise coverage. [Calendar release and acceptance report](KitaAlef-INSTITUTION-DATE-PICKER-2026-12-11.md)
+
+## December 11 academic schedule changes
+
+Readers can jump to the next change in the active periods on an institution calendar. The production report records the Queen Mary and Leicester schedules, the total measured against the 300-page target, A4 checks and outstanding exercise coverage. [Calendar release and acceptance report](KitaAlef-CALENDAR-NEXT-CHANGE-2026-12-11.md)

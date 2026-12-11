@@ -1,0 +1,736 @@
+{
+  "release": "90ffa71df4dfd47c355e78e43bf8d9bb8c8c5c38",
+  "checkedAt": "2026-12-11T07:27:24.145921+00:00",
+  "deployFinished": "2026-12-11T07:26:07.146869Z",
+  "featurePR": "https://github.com/oraskdev/eshkol/pull/321",
+  "releasePR": "https://github.com/oraskdev/eshkol/pull/322",
+  "build": "https://github.com/oraskdev/eshkol/actions/runs/48731765555/job/149802537764",
+  "unitTests": 1156,
+  "dateSourceChecks": [
+    {
+      "slug": "queen-mary-study-and-examination-periods-2026-27",
+      "source": "https://www.qmul.ac.uk/about/calendar/",
+      "sha256": "cbe6a9f58bdde8d961d685c7d9df3f4dbeca8599cd74141ed5566ea84e525e62",
+      "checked": [
+        {
+          "sourceSection": "Term 1",
+          "sourceRow": "Welcome Week: 14 September - 18 September 2026",
+          "title": "שבוע קבלת פנים",
+          "start": "2026-09-14",
+          "end": "2026-09-18"
+        },
+        {
+          "sourceSection": "Term 1",
+          "sourceRow": "Teaching: 21 September – 11 December 2026",
+          "title": "הוראה בתקופה הראשונה",
+          "start": "2026-09-21",
+          "end": "2026-12-11"
+        },
+        {
+          "sourceSection": "Term 1",
+          "sourceRow": "Study period: 14 December – 16 December 2026",
+          "title": "ימי הכנה בדצמבר",
+          "start": "2026-12-14",
+          "end": "2026-12-16"
+        },
+        {
+          "sourceSection": "Vacation Period",
+          "sourceRow": "17 December 2026 - 3 January 2027",
+          "title": "חופשת החורף",
+          "start": "2026-12-17",
+          "end": "2027-01-03"
+        },
+        {
+          "sourceSection": "Term 1 - Examination Period",
+          "sourceRow": "Study period: 4 January – 6 January 2027",
+          "title": "ימי הכנה בינואר",
+          "start": "2027-01-04",
+          "end": "2027-01-06"
+        },
+        {
+          "sourceSection": "Term 1 - Examination Period",
+          "sourceRow": "Examinations: 7 January – 22 January 2027",
+          "title": "בחינות התקופה הראשונה",
+          "start": "2027-01-07",
+          "end": "2027-01-22"
+        },
+        {
+          "sourceSection": "Term 2",
+          "sourceRow": "25 January – 16 April 2027",
+          "title": "התקופה השנייה",
+          "start": "2027-01-25",
+          "end": "2027-04-16"
+        },
+        {
+          "sourceSection": "Vacation Period",
+          "sourceRow": "17 April 2027 - 3 May 2027",
+          "title": "חופשת האביב",
+          "start": "2027-04-17",
+          "end": "2027-05-03"
+        },
+        {
+          "sourceSection": "Term 3 - Examination period for Semester 2 & Year Long Modules",
+          "sourceRow": "Study period: 4 May – 5 May 2027",
+          "title": "ימי הכנה במאי",
+          "start": "2027-05-04",
+          "end": "2027-05-05"
+        },
+        {
+          "sourceSection": "Term 3 - Examination period for Semester 2 & Year Long Modules",
+          "sourceRow": "Examinations: 6 May – 4 June 2027",
+          "title": "בחינות סמסטר ב׳ וקורסים שנתיים",
+          "start": "2027-05-06",
+          "end": "2027-06-04"
+        },
+        {
+          "sourceSection": "Late Summer Resit Period",
+          "sourceRow": "2 August – 13 August 2027",
+          "title": "בחינות חוזרות בסוף הקיץ",
+          "start": "2027-08-02",
+          "end": "2027-08-13"
+        }
+      ]
+    },
+    {
+      "slug": "leicester-undergraduate-terms-and-semesters-2026-27",
+      "source": "https://le.ac.uk/about/info/term-semester-dates",
+      "sha256": "3119b32d783084ae605f965171b5b3303e27432c056fd3ad73cb3413969a9e9b",
+      "checked": [
+        {
+          "sourceSection": "Term one",
+          "sourceRow": "21 September 2026 - 11 December 2026",
+          "title": "תקופת לימוד ראשונה",
+          "start": "2026-09-21",
+          "end": "2026-12-11"
+        },
+        {
+          "sourceSection": "Semester one",
+          "sourceRow": "21 September 2026 - 10 January 2027",
+          "title": "סמסטר ראשון",
+          "start": "2026-09-21",
+          "end": "2027-01-10"
+        },
+        {
+          "sourceSection": "Term two",
+          "sourceRow": "4 January 2027 - 24 March 2027 (Wed)",
+          "title": "תקופת לימוד שנייה",
+          "start": "2027-01-04",
+          "end": "2027-03-24"
+        },
+        {
+          "sourceSection": "Semester two",
+          "sourceRow": "11 January 2027 - 4 June 2027",
+          "title": "סמסטר שני",
+          "start": "2027-01-11",
+          "end": "2027-06-04"
+        },
+        {
+          "sourceSection": "Term three",
+          "sourceRow": "26 April 2027 - 4 June 2027",
+          "title": "תקופת לימוד שלישית",
+          "start": "2027-04-26",
+          "end": "2027-06-04"
+        }
+      ]
+    }
+  ],
+  "calendarsChecked": 259,
+  "outlooks": {
+    "active": 109,
+    "upcomingOnly": 142,
+    "noActiveOrFuture": 8
+  },
+  "directorySearches": [
+    {
+      "query": "קווין מרי",
+      "on": "2027-01-07",
+      "match": "queen-mary-study-and-examination-periods-2026-27",
+      "activePeriods": [
+        "בחינות התקופה הראשונה"
+      ]
+    },
+    {
+      "query": "לסטר",
+      "on": "2027-01-06",
+      "match": "leicester-undergraduate-terms-and-semesters-2026-27",
+      "activePeriods": [
+        "סמסטר ראשון",
+        "תקופת לימוד שנייה"
+      ]
+    }
+  ],
+  "fullBoundaryWalk": [
+    {
+      "slug": "queen-mary-study-and-examination-periods-2026-27",
+      "days": [
+        {
+          "day": "2026-09-01",
+          "active": [],
+          "nextChange": "2026-09-14"
+        },
+        {
+          "day": "2026-09-14",
+          "active": [
+            "שבוע קבלת פנים"
+          ],
+          "nextChange": "2026-09-19"
+        },
+        {
+          "day": "2026-09-19",
+          "active": [],
+          "nextChange": "2026-09-21"
+        },
+        {
+          "day": "2026-09-21",
+          "active": [
+            "הוראה בתקופה הראשונה"
+          ],
+          "nextChange": "2026-12-12"
+        },
+        {
+          "day": "2026-12-12",
+          "active": [],
+          "nextChange": "2026-12-14"
+        },
+        {
+          "day": "2026-12-14",
+          "active": [
+            "ימי הכנה בדצמבר"
+          ],
+          "nextChange": "2026-12-17"
+        },
+        {
+          "day": "2026-12-17",
+          "active": [
+            "חופשת החורף"
+          ],
+          "nextChange": "2027-01-04"
+        },
+        {
+          "day": "2027-01-04",
+          "active": [
+            "ימי הכנה בינואר"
+          ],
+          "nextChange": "2027-01-07"
+        },
+        {
+          "day": "2027-01-07",
+          "active": [
+            "בחינות התקופה הראשונה"
+          ],
+          "nextChange": "2027-01-23"
+        },
+        {
+          "day": "2027-01-23",
+          "active": [],
+          "nextChange": "2027-01-25"
+        },
+        {
+          "day": "2027-01-25",
+          "active": [
+            "התקופה השנייה"
+          ],
+          "nextChange": "2027-04-17"
+        },
+        {
+          "day": "2027-04-17",
+          "active": [
+            "חופשת האביב"
+          ],
+          "nextChange": "2027-05-04"
+        },
+        {
+          "day": "2027-05-04",
+          "active": [
+            "ימי הכנה במאי"
+          ],
+          "nextChange": "2027-05-06"
+        },
+        {
+          "day": "2027-05-06",
+          "active": [
+            "בחינות סמסטר ב׳ וקורסים שנתיים"
+          ],
+          "nextChange": "2027-06-05"
+        },
+        {
+          "day": "2027-06-05",
+          "active": [],
+          "nextChange": "2027-08-02"
+        },
+        {
+          "day": "2027-08-02",
+          "active": [
+            "בחינות חוזרות בסוף הקיץ"
+          ],
+          "nextChange": "2027-08-14"
+        },
+        {
+          "day": "2027-08-14",
+          "active": [],
+          "nextChange": null
+        }
+      ]
+    },
+    {
+      "slug": "leicester-undergraduate-terms-and-semesters-2026-27",
+      "days": [
+        {
+          "day": "2026-09-01",
+          "active": [],
+          "nextChange": "2026-09-21"
+        },
+        {
+          "day": "2026-09-21",
+          "active": [
+            "תקופת לימוד ראשונה",
+            "סמסטר ראשון"
+          ],
+          "nextChange": "2026-12-12"
+        },
+        {
+          "day": "2026-12-12",
+          "active": [
+            "סמסטר ראשון"
+          ],
+          "nextChange": "2027-01-04"
+        },
+        {
+          "day": "2027-01-04",
+          "active": [
+            "סמסטר ראשון",
+            "תקופת לימוד שנייה"
+          ],
+          "nextChange": "2027-01-11"
+        },
+        {
+          "day": "2027-01-11",
+          "active": [
+            "תקופת לימוד שנייה",
+            "סמסטר שני"
+          ],
+          "nextChange": "2027-03-25"
+        },
+        {
+          "day": "2027-03-25",
+          "active": [
+            "סמסטר שני"
+          ],
+          "nextChange": "2027-04-26"
+        },
+        {
+          "day": "2027-04-26",
+          "active": [
+            "סמסטר שני",
+            "תקופת לימוד שלישית"
+          ],
+          "nextChange": "2027-06-05"
+        },
+        {
+          "day": "2027-06-05",
+          "active": [],
+          "nextChange": null
+        }
+      ]
+    }
+  ],
+  "nativeBrowser": [
+    {
+      "locale": "he",
+      "width": 320,
+      "endDay": "2027-01-22",
+      "changeDay": "2027-01-23",
+      "nextStart": "2027-01-25",
+      "reset": true,
+      "javaScript": false
+    },
+    {
+      "locale": "en",
+      "width": 390,
+      "endDay": "2027-01-22",
+      "changeDay": "2027-01-23",
+      "nextStart": "2027-01-25",
+      "reset": true,
+      "javaScript": false
+    },
+    {
+      "locale": "ar",
+      "width": 768,
+      "endDay": "2027-01-22",
+      "changeDay": "2027-01-23",
+      "nextStart": "2027-01-25",
+      "reset": true,
+      "javaScript": false
+    },
+    {
+      "locale": "ru",
+      "width": 1440,
+      "endDay": "2027-01-22",
+      "changeDay": "2027-01-23",
+      "nextStart": "2027-01-25",
+      "reset": true,
+      "javaScript": false
+    }
+  ],
+  "viewportChecks": [
+    {
+      "slug": "queen-mary-study-and-examination-periods-2026-27",
+      "width": 320,
+      "keyboardPeriod": "#calendar-period-6"
+    },
+    {
+      "slug": "queen-mary-study-and-examination-periods-2026-27",
+      "width": 390,
+      "keyboardPeriod": "#calendar-period-6"
+    },
+    {
+      "slug": "queen-mary-study-and-examination-periods-2026-27",
+      "width": 430,
+      "keyboardPeriod": "#calendar-period-6"
+    },
+    {
+      "slug": "queen-mary-study-and-examination-periods-2026-27",
+      "width": 768,
+      "keyboardPeriod": "#calendar-period-6"
+    },
+    {
+      "slug": "queen-mary-study-and-examination-periods-2026-27",
+      "width": 1440,
+      "keyboardPeriod": "#calendar-period-6"
+    },
+    {
+      "slug": "leicester-undergraduate-terms-and-semesters-2026-27",
+      "width": 320,
+      "keyboardPeriod": "#calendar-period-2"
+    },
+    {
+      "slug": "leicester-undergraduate-terms-and-semesters-2026-27",
+      "width": 390,
+      "keyboardPeriod": "#calendar-period-2"
+    },
+    {
+      "slug": "leicester-undergraduate-terms-and-semesters-2026-27",
+      "width": 430,
+      "keyboardPeriod": "#calendar-period-2"
+    },
+    {
+      "slug": "leicester-undergraduate-terms-and-semesters-2026-27",
+      "width": 768,
+      "keyboardPeriod": "#calendar-period-2"
+    },
+    {
+      "slug": "leicester-undergraduate-terms-and-semesters-2026-27",
+      "width": 1440,
+      "keyboardPeriod": "#calendar-period-2"
+    }
+  ],
+  "accessibility": [
+    {
+      "slug": "queen-mary-study-and-examination-periods-2026-27",
+      "passed": 17,
+      "violations": []
+    },
+    {
+      "slug": "leicester-undergraduate-terms-and-semesters-2026-27",
+      "passed": 17,
+      "violations": []
+    }
+  ],
+  "livePrints": [
+    {
+      "url": "https://kitaalef.com/calendars/queen-mary-study-and-examination-periods-2026-27",
+      "pages": 1,
+      "paperSize": "A4",
+      "textWithinPaper": true,
+      "verifiedDateCells": 22,
+      "officialSourceLink": true,
+      "sha256": "f183dc841b39f49ae417e3d7a80b69418e0b688f45e82305f5464804fa77e40a"
+    },
+    {
+      "url": "https://kitaalef.com/calendars/leicester-undergraduate-terms-and-semesters-2026-27",
+      "pages": 1,
+      "paperSize": "A4",
+      "textWithinPaper": true,
+      "verifiedDateCells": 10,
+      "officialSourceLink": true,
+      "sha256": "c6db378650ba19feaf34804c79a005088021e8a652d3640be0c4ce49764a4af7"
+    }
+  ],
+  "dateCases": [
+    {
+      "query": "",
+      "shown": "2026-12-11",
+      "active": 1,
+      "noindex": false
+    },
+    {
+      "query": "?on=2027-01-29",
+      "shown": "2027-01-29",
+      "active": 2,
+      "noindex": true
+    },
+    {
+      "query": "?on=2027-01-30",
+      "shown": "2027-01-30",
+      "active": 1,
+      "noindex": true
+    },
+    {
+      "query": "?on=2027-08-28",
+      "shown": "2027-08-28",
+      "active": 0,
+      "noindex": true
+    },
+    {
+      "query": "?on=2028-02-29",
+      "shown": "2028-02-29",
+      "active": 0,
+      "noindex": true
+    },
+    {
+      "query": "?on=2027-02-29",
+      "shown": "2026-12-11",
+      "active": 1,
+      "noindex": true
+    },
+    {
+      "query": "?on=2027-01-29&on=2027-01-30",
+      "shown": "2026-12-11",
+      "active": 1,
+      "noindex": true
+    },
+    {
+      "query": "?on=",
+      "shown": "2026-12-11",
+      "active": 1,
+      "noindex": true
+    },
+    {
+      "locale": "en",
+      "selected": "2027-01-29",
+      "returnToTodayLabel": "Show today’s dates"
+    },
+    {
+      "locale": "ar",
+      "selected": "2027-01-29",
+      "returnToTodayLabel": "عرض مواعيد اليوم"
+    },
+    {
+      "locale": "ru",
+      "selected": "2027-01-29",
+      "returnToTodayLabel": "Показать периоды на сегодня"
+    }
+  ],
+  "anonymousProductionChecks": {
+    "/admin/analytics/search": {
+      "http": 307,
+      "access": "sign-in required"
+    },
+    "/admin/growth": {
+      "http": 307,
+      "access": "sign-in required"
+    },
+    "/admin/growth/export": {
+      "http": 307,
+      "access": "sign-in required"
+    },
+    "/admin/growth/operations": {
+      "http": 307,
+      "access": "sign-in required"
+    },
+    "/admin/growth/previews": {
+      "http": 307,
+      "access": "sign-in required"
+    },
+    "/admin/growth/export?report=previews": {
+      "http": 307,
+      "access": "sign-in required"
+    },
+    "/api/editorial/progress": {
+      "http": 200,
+      "release": "90ffa71df4dfd47c355e78e43bf8d9bb8c8c5c38",
+      "privateFieldsAbsent": true
+    },
+    "/api/health": {
+      "http": 200
+    },
+    "/robots.txt": {
+      "http": 200
+    },
+    "/rss/news.xml": {
+      "http": 200,
+      "bodyType": "application/xml; charset=utf-8"
+    },
+    "/rss/magazine.xml": {
+      "http": 200,
+      "bodyType": "application/xml; charset=utf-8"
+    },
+    "googlePropertyFile": {
+      "http": 200,
+      "matchesPublishedVerificationFile": true,
+      "urlIndexing": "unverified"
+    },
+    "indexNowOwnershipFile": {
+      "http": 200,
+      "matchesPublishedVerificationFile": true,
+      "urlIndexing": "unverified"
+    }
+  },
+  "isolatedRoleChecks": {
+    "roles": {
+      "guest": [
+        307,
+        307
+      ],
+      "classroom": [
+        404,
+        403
+      ],
+      "super": [
+        200,
+        200
+      ]
+    },
+    "widths": [
+      320,
+      390,
+      430,
+      768,
+      1440
+    ],
+    "privateSuppressed": true
+  },
+  "sitemaps": [
+    {
+      "url": "https://kitaalef.com/sitemap.xml",
+      "schema": "siteindex.xsd",
+      "result": "pass"
+    },
+    {
+      "url": "https://kitaalef.com/sitemaps/site.xml",
+      "entries": 25,
+      "result": "pass",
+      "schema": "sitemap.xsd + news + XHTML alternate links"
+    },
+    {
+      "url": "https://kitaalef.com/sitemaps/learning.xml",
+      "entries": 2015,
+      "result": "pass",
+      "schema": "sitemap.xsd + news + XHTML alternate links"
+    },
+    {
+      "url": "https://kitaalef.com/sitemaps/worksheets.xml",
+      "entries": 5667,
+      "result": "pass",
+      "schema": "sitemap.xsd + news + XHTML alternate links"
+    },
+    {
+      "url": "https://kitaalef.com/sitemaps/kindergarten.xml",
+      "entries": 402,
+      "result": "pass",
+      "schema": "sitemap.xsd + news + XHTML alternate links"
+    },
+    {
+      "url": "https://kitaalef.com/sitemaps/teachers.xml",
+      "entries": 7,
+      "result": "pass",
+      "schema": "sitemap.xsd + news + XHTML alternate links"
+    },
+    {
+      "url": "https://kitaalef.com/sitemaps/parents.xml",
+      "entries": 1,
+      "result": "pass",
+      "schema": "sitemap.xsd + news + XHTML alternate links"
+    },
+    {
+      "url": "https://kitaalef.com/sitemaps/students.xml",
+      "entries": 1,
+      "result": "pass",
+      "schema": "sitemap.xsd + news + XHTML alternate links"
+    },
+    {
+      "url": "https://kitaalef.com/sitemaps/exams.xml",
+      "entries": 2,
+      "result": "pass",
+      "schema": "sitemap.xsd + news + XHTML alternate links"
+    },
+    {
+      "url": "https://kitaalef.com/sitemaps/games.xml",
+      "entries": 32,
+      "result": "pass",
+      "schema": "sitemap.xsd + news + XHTML alternate links"
+    },
+    {
+      "url": "https://kitaalef.com/sitemaps/tools.xml",
+      "entries": 272,
+      "result": "pass",
+      "schema": "sitemap.xsd + news + XHTML alternate links"
+    },
+    {
+      "url": "https://kitaalef.com/sitemaps/calendar.xml",
+      "entries": 260,
+      "result": "pass",
+      "schema": "sitemap.xsd + news + XHTML alternate links"
+    },
+    {
+      "url": "https://kitaalef.com/sitemaps/magazine.xml",
+      "entries": 2246,
+      "result": "pass",
+      "schema": "sitemap.xsd + news + XHTML alternate links"
+    },
+    {
+      "url": "https://kitaalef.com/sitemaps/news.xml",
+      "entries": 2,
+      "result": "pass",
+      "schema": "sitemap.xsd + news + XHTML alternate links"
+    },
+    {
+      "url": "https://kitaalef.com/sitemaps/recent-news.xml",
+      "entries": 0,
+      "result": "empty news sitemap",
+      "schema": "urlset requires one URL",
+      "newestRssDate": "2026-12-04T04:30:05+00:00",
+      "providerGuidance": "https://developers.google.com/search/docs/crawling-indexing/sitemaps/news-sitemap"
+    },
+    {
+      "url": "https://kitaalef.com/sitemaps/languages.xml",
+      "entries": 6,
+      "result": "pass",
+      "schema": "sitemap.xsd + news + XHTML alternate links"
+    }
+  ],
+  "accepted": {
+    "guides": 2238,
+    "lessons": 2014,
+    "worksheets": 5563,
+    "workedExercises": 2041,
+    "detailedExplanations": 1006,
+    "calendarAndInstitutionPages": 259,
+    "games": 31,
+    "toolsAndGames": 301,
+    "calendarPages": 259,
+    "institutions": 56,
+    "healthyNewsSources": 116,
+    "publicPagesExcludingNews": 10394,
+    "reviewedIntents": 824,
+    "reviewedPhrases": 4739
+  },
+  "remaining": {
+    "guides": 0,
+    "lessons": 0,
+    "worksheets": 0,
+    "toolsAndGames": 0,
+    "games": 0,
+    "calendarPages": 0,
+    "institutions": 0,
+    "healthyNewsSources": 0,
+    "publicPagesExcludingNews": 0,
+    "reviewedIntents": 0,
+    "reviewedPhrases": 0,
+    "workedExercises": 47959,
+    "detailedExplanations": 0,
+    "calendarAndInstitutionPages": 41
+  },
+  "indexing": "Provider confirmation unavailable",
+  "nationalProductionRole": "Authenticated production role checks pending"
+}
