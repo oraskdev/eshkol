@@ -140,11 +140,15 @@ export const calendars: Calendar[] = [
   },
 ];
 
+export function validCalendarDay(value: unknown): value is string {
+  if (typeof value !== "string" || !/^\d{4}-\d{2}-\d{2}$/.test(value)) return false;
+  const instant = Date.parse(value + "T00:00:00Z");
+  return Number.isFinite(instant) && new Date(instant).toISOString().slice(0, 10) === value;
+}
+
 /** Dates published in these calendars include both the opening and closing day. */
 export function findCalendarPeriods(collection: Calendar[], query: string, day: string) {
-  const instant = Date.parse(day + "T00:00:00Z");
-  const invalidDate = Boolean(day) && (!/^\d{4}-\d{2}-\d{2}$/.test(day) ||
-    !Number.isFinite(instant) || new Date(instant).toISOString().slice(0, 10) !== day);
+  const invalidDate = Boolean(day) && !validCalendarDay(day);
   const results: { calendar: Calendar; periods: Period[] }[] = [];
   if (invalidDate) return { invalidDate, results };
   const words = normalizeSearch(query).split(" ").filter(Boolean);
