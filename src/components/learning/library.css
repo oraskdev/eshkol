@@ -333,4 +333,11 @@
 .scaled-graph-axis { position: relative; height: 1.9em; border-top: 1px solid currentColor; display: flex; justify-content: space-between; }
 .scaled-graph-axis span { position: relative; width: 0; display: flex; justify-content: center; padding-top: .25em; }
 .scaled-graph-axis span::before { content: ""; position: absolute; top: 0; height: .25em; border-left: 1px solid; }
+.scaled-graph-data table { border-collapse: collapse; margin-block: .25rem .75rem; }
+.scaled-graph-data caption { text-align: start; font-weight: 600; }
+.scaled-graph-data :is(th, td) {
+  text-align: start;
+  padding: .35rem .5rem;
+  border-bottom: 1px solid var(--border, #c8d0cc);
+}
 .scaled-graph summary { cursor: pointer; padding-block: .5rem; font-weight: 700; }
