@@ -185,7 +185,7 @@ export async function writeJson(
     const [row] = await tx.$queryRaw<{ life: bigint; lane: bigint; day: bigint }[]>`
       SELECT COALESCE(sum(COALESCE("billedMicros", "reservedMicros")),0)::bigint AS life,
       COALESCE(sum(COALESCE("billedMicros", "reservedMicros")) FILTER (WHERE (stage LIKE 'news-%') = ${news}),0)::bigint AS lane,
-      COALESCE(sum(COALESCE("billedMicros", "reservedMicros")) FILTER (WHERE "createdAt" >= ${start}
+      COALESCE(sum(COALESCE("billedMicros", "reservedMicros")) FILTER (WHERE "createdAt" >= (${start}::timestamptz AT TIME ZONE 'UTC')
         AND (${!xai} OR (stage LIKE 'news-%') = ${news})),0)::bigint AS day
       FROM "EditorialCharge" WHERE stage <> 'illustration'
         AND (model LIKE 'grok%') = ${xai}

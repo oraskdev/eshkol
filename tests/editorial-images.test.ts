@@ -1,3 +1,4 @@
+import { withJerusalemSession } from "./editorial-charge-zone";
 import { mkdtempSync, readdirSync, rmSync, writeFileSync } from "node:fs";
 import { tmpdir } from "node:os";
 import path from "node:path";
@@ -56,6 +57,19 @@ afterEach(async () => {
 afterAll(async () => {
   await db.$disconnect();
   rmSync(dir, { recursive: true, force: true });
+});
+
+it("counts an image reservation at UTC midnight in a non-UTC database session", async () => {
+  const { imageDailyCapMicros, imageCycle } = await import("../scripts/editorial/images");
+  const provider = vi.fn();
+  await withJerusalemSession(async (session, midnight) => {
+    await session.editorialCharge.create({ data: {
+      task: "test-image-midnight", stage: IMAGE_STAGE, model: "grok-image",
+      month: midnight.toISOString().slice(0, 7), createdAt: midnight, reservedMicros: imageDailyCapMicros,
+    } });
+    await expect(imageCycle(session, provider as unknown as typeof fetch)).rejects.toThrow("image-daily-budget");
+    expect(provider).not.toHaveBeenCalled();
+  });
 });
 
 it("asks for a text-free, crop-safe illustration of the specific article", () => {
