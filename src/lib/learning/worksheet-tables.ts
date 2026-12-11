@@ -3,11 +3,11 @@ type ResourceTable = { caption: string; headers: string[]; rows: string[][] };
 const tables: Record<string, ResourceTable> = {
   "missing-mosaic-row": {
     caption: "פסיפס בן שלוש שורות. א מציינת אריח ריבועי שווה בגודלו לאחרים.",
-    headers: ["טור א", "טור ב", "טור ג", "טור ד"],
+    headers: ["שורה", "טור א", "טור ב", "טור ג", "טור ד"],
     rows: [
-      ["א", "א", "א", "א"],
-      ["א", "חסר", "חסר", "א"],
-      ["א", "א", "א", "א"],
+      ["עליונה", "א", "א", "א", "א"],
+      ["אמצעית", "א", "חסר", "חסר", "א"],
+      ["תחתונה", "א", "א", "א", "א"],
     ],
   },
   "unit-train-joints": {
