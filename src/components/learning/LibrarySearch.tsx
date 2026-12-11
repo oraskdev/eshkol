@@ -1,3 +1,6 @@
+import { notFound } from "next/navigation";
+import { resultPage } from "@/lib/learning/result-pages";
+import { ResultPages } from "./ResultPages";
 import Link from "next/link";
 import { allResources } from "@/lib/learning/catalog";
 import { instruments } from "@/lib/learning/tool-catalog";
@@ -5,6 +8,7 @@ import { worksheetEntries } from "@/lib/learning/worksheet-filters";
 import { puzzleIndex } from "@/lib/learning/puzzle-index";
 import {
   grades,
+  libraryQuery,
   matchesLearningBand,
   normalizeSearch,
 } from "@/lib/learning/search";
@@ -75,9 +79,13 @@ export async function LibrarySearch({
     level: t("רמת התרגול"),
   };
   const q = value("q"),
-    terms = normalizeSearch(q).split(" ").filter(Boolean);
+    query = libraryQuery(q),
+    terms = normalizeSearch(query.text).split(" ").filter(Boolean);
   const list = entries.filter(
     (row) =>
+      (!query.sheetsOnly || row.kind === "דף עבודה") &&
+      matchesLearningBand(row.band, query.band) &&
+      (!query.subject || (row.subjects ?? [row.subject]).includes(query.subject)) &&
       keys.every((key) =>
         key === "band"
           ? matchesLearningBand(row.band, value(key))
@@ -100,6 +108,10 @@ export async function LibrarySearch({
         ).includes(term),
       ),
   );
+  const { current, pages, items } = resultPage(list, filters.page);
+  if (current > pages) notFound();
+  const selection = Object.fromEntries(keys.map(key => [key, value(key)]));
+  const pager = <ResultPages path="/learn" filters={{ q, ...selection }} current={current} pages={pages} />;
   return (
     <>
       <form action="/learn" className="library-filter">
@@ -141,12 +153,15 @@ export async function LibrarySearch({
         ))}
         <button>{t("חיפוש")}</button>
       </form>
-      {(terms.length > 0 || keys.some((k) => value(k))) && (
-        <p>
-          {t("{n} תוצאות").replace("{n}", formatNumber(list.length, t.locale))} ·{" "}
-          <Link href="/learn">{t("איפוס המסננים")}</Link>
-        </p>
-      )}
+      <div id="results">
+        {(q.trim() || keys.some((k) => value(k))) && (
+          <p>
+            {t("{n} תוצאות").replace("{n}", formatNumber(list.length, t.locale))} ·{" "}
+            <Link href="/learn">{t("איפוס המסננים")}</Link>
+          </p>
+        )}
+        {pager}
+      </div>
       {!list.length && (
         <p>
           {t(
@@ -155,8 +170,8 @@ export async function LibrarySearch({
         </p>
       )}
       <div className="resource-grid">
-        {list.map((r) => (
-          <Link key={r.url} href={r.url}>
+        {items.map((r) => (
+          <Link prefetch={false} key={r.url} href={r.url}>
             <small>
               {[
                 t(r.kind),
@@ -172,6 +187,7 @@ export async function LibrarySearch({
           </Link>
         ))}
       </div>
+      {pager}
     </>
   );
 }

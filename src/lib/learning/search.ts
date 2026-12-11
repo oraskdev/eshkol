@@ -56,3 +56,24 @@ export function matchesLearningBand(actual: string, selected?: string) {
     b = schoolRange(selected);
   return !!a && !!b && a[0] <= b[1] && b[0] <= a[1];
 }
+
+// Read the exact grade before normalizeSearch expands it into an age range.
+export function libraryQuery(query: string) {
+  const text = query.replace(/[\u0591-\u05bd\u05bf-\u05c7׳״'"]/g, "").trim();
+  const grade = /(?:^|\s)[לב]?כיתה\s+(יא|יב|[א-י]|1[0-2]|[1-9])(?=\s|$)/u.exec(text);
+  const token = grade?.[1] ?? "";
+  const band = grades[Number(token) - 1] ?? token;
+  const worksheet = /(?:^|\s)(?:דפי|דף)\s+עבודה(?=\s|$)/u;
+  const sheetsOnly = worksheet.test(text);
+  let rest = text.replace(worksheet, " ");
+  if (grade) rest = rest.replace(grade[0].trim(), " ");
+  if (sheetsOnly) rest = rest.replace(/(?:^|\s)להדפסה(?=\s|$)/u, " ");
+  const subject = /(?:^|\s)ב?(חשבון|מתמטיקה|אנגלית|עברית|מדעים|גאומטריה|גיאומטריה|גאוגרפיה|פיזיקה|ערבית)(?=\s|$)/u;
+  const match = band || sheetsOnly ? subject.exec(rest) : null;
+  return {
+    band,
+    sheetsOnly,
+    subject: match ? normalizeSearch(match[1]) : "",
+    text: (match ? rest.replace(subject, " ") : rest).trim(),
+  };
+}

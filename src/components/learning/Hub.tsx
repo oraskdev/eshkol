@@ -123,6 +123,7 @@ export async function Hub({
           <LibrarySearch filters={filters} />
         ) : (
           <Catalog
+            page={val(filters.page)}
             level={val(filters.level)}
             institution={val(filters.institution)}
             on={val(filters.on)}
