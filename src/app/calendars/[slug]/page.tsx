@@ -34,7 +34,7 @@ export default async function Page({ params, searchParams }: Props) {
   const day = validCalendarDay(on) ? on : today;
   const directory = localePath(t.locale, "/calendars");
   const calendarPath = localePath(t.locale, "/calendars/" + c.slug);
-  const { active, next, nextStart, nextChange } = calendarOutlook(c.dates, day);
+  const { active, next, nextStart, nextChange, previousChange } = calendarOutlook(c.dates, day);
   return (
     <SiteFrame>
       <article className="library hub-calendars">
@@ -66,6 +66,11 @@ export default async function Page({ params, searchParams }: Props) {
             <ul>{next.map(i => <li key={i}><a href={`#calendar-period-${i + 1}`}>{c.dates[i][0]}</a></li>)}</ul>
           </div>}
           {!nextStart && <p>{day === today ? t("אין ברשימה מועד נוסף שמתחיל אחרי היום.") : t("אין מועד נוסף אחרי התאריך שנבחר.")}</p>}
+          {previousChange && <div className="calendar-previous-change">
+            <Link href={calendarPath + "?on=" + previousChange + "#calendar-outlook"}>
+              {t("מעבר ליום השינוי הקודם בלוח")} · <time dateTime={previousChange}>{formatted(previousChange, t.locale)}</time>
+            </Link>
+          </div>}
           {nextChange && <div className="calendar-next-change">
             <Link href={calendarPath + "?on=" + nextChange + "#calendar-outlook"}>
               {t("מעבר ליום הבא שבו משתנה הלוח")} · <time dateTime={nextChange}>{formatted(nextChange, t.locale)}</time>
