@@ -1,0 +1,38 @@
+{
+  "grade-three-balance-a-parcel": [
+    {
+      "sha256": "3f08aa1bf7561eb3f7752196a6f7ebff2dd48ab8681b7c7bfa9ccda2faaa4e5f",
+      "answer": "155 גרם"
+    },
+    {
+      "sha256": "74fcd8b53cecfba7805877649b2571ca08df159416094879105f6efcf3a12308",
+      "answer": "75 גרם"
+    },
+    {
+      "sha256": "c4b2c93b5ff242a1b79368e477293219401783ae40d909ac42e2188738e4cc76",
+      "answer": "300 גרם"
+    },
+    {
+      "sha256": "759d665981fd236a78802dd3683d99701c95a28edc839525f2b2c1178491772e",
+      "answer": "90 גרם"
+    }
+  ],
+  "grade-three-water-deliveries": [
+    {
+      "sha256": "229ca35353c0e836be9244b168bd035a818a5643744f418db45bd8107c9ac6d8",
+      "answer": "25 ליטרים"
+    },
+    {
+      "sha256": "37acc8b50c7cdaca9572b13d35c35981a4265b9b1f39f712bcafd27ba0f8cabc",
+      "answer": "13 ליטרים"
+    },
+    {
+      "sha256": "4c9e4466700aac71695832567a6722fb68597626df1b538b442b7c50e6a0c226",
+      "answer": "21 ליטרים"
+    },
+    {
+      "sha256": "14586816e4da8058c79c264b92560013ee4f6d061d9060893308d7c9fb3a1b13",
+      "answer": "7 ליטרים"
+    }
+  ]
+}

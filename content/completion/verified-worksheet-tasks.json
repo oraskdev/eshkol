@@ -262,5 +262,137 @@
         "34086fcfeab29f5f162c3e544bf4daff0ed8d19dc81bc9030735a17db417d52d"
       ]
     }
+  },
+  {
+    "receipt": "grade-one-paper-geometry-live.json",
+    "release": "d5c83c1fe3ee83bcfde717d51aa574fa907cfd87",
+    "worksheets": {
+      "triangle-repair-bench": [
+        "016653e84332fcb305699991213f64c82a08e75eef9a2679f93a769f974b27e7",
+        "d56c16a97c3d1df3cedc8a43fe540da5f4a89f59f55fb7d63278be8d5935891b",
+        "0fedc69ef2f69ddffe2d98d3b59fe228251e28b66d424f6d50e2941cf9a60853",
+        "1316228ff5ad18baf6dac32b791deb819d2fb284f02a734dd6e1c5b6ca885bec"
+      ],
+      "turn-the-square-card": [
+        "2472ddaa02daf1e8f0c07bbba0bf21d0907e7af2d7f2b9369f74284de06c4b82",
+        "cb7043e61394059413dd5e8f99798b4c284a3c047db7bd7c707c62d533355a9f",
+        "2e347e8466f98ba53981badf3a20f8e28cf12a7f4345f7684c9c5ce0e8abdd2e",
+        "3e90240ad14e6f391d220482a586e62fbfb2acb886c1d6986ad7d9b6e73f4195"
+      ],
+      "paper-corner-rectangle-test": [
+        "ed5a60a618fb63bb61cb4d150ad3f69135a8949a036d017fbde38753366a0802",
+        "8da4550cf75c80ca422c1e5510ecc26e645ea9c4ef25ddb65bf491797c306423",
+        "ab02a09f8f616ab2186472f89fbab00d7634f96f0132cbd3b0f06a834774dfe2",
+        "46c33fea6d5486196766da46109ffa6cb18fd3543ef596ed60257fd0db433d12"
+      ],
+      "two-square-seam": [
+        "5d738db6af444279e7f43bea404e2d8a0dafc76fe4cbbf08276ab1780bd359db",
+        "9ca018e7dfe28beba9da4ed154d621fe47893c92e04a319ad034c00013d4723d",
+        "2d278bed08e1afc977ab7085aa8f1bab4d208672a50223d455be2162262063d8",
+        "f8148cb78455940c3d69a4297a7c35b6d21043c6f7c053e1dbae7c7baa3f9a6f"
+      ],
+      "diagonal-square-puzzle": [
+        "62b568e79dd91272f4f45133049045f2d82b252e805307212aa9b103cf77763e",
+        "0b653e6b1fc13006ce8fe3a492ff5e2339dacbd2922353fca62576d379c2e8f9",
+        "53dc68901e6c8fee9a87b61f466b6144d2acd1be3265d631d8a2eb7cc6ee8874",
+        "5258888ea56e3f6ff5d89d271ada56b9fc47251abad9a48ebf2347e9427c222d"
+      ],
+      "four-tiles-turn-a-corner": [
+        "77b1e70ba9f0e78f2ad3e7f298d7fa05d995e60c5169fe9e31fbd8808e4194b8",
+        "164ec650b77fd71bf62c1a9a1545e02938dc95f8efe496f4a92ecbd1ada66a06",
+        "1c9f209d63b1ddec6c3642a722a7b7d7c15c12276afc497a21b9511c5271799b",
+        "e5289e902015a8be3925cc15df99ff702d965a55f2cc9e99dc8e6e0fdf56b166"
+      ],
+      "half-strip-folding-test": [
+        "5f080e52e28466d5ef6783a8173207d60a75c2333e18a247fd30cbdbbc78cbdf",
+        "7ef315ac7a6a03f1586c183eb89346d3755695b6b7d9bdc31e8925d9436f081f",
+        "727e600c4ddeafb7709d87181795832495cb46824f079afe2aa7f5493975c1df",
+        "219b6f6701c08ffa5d6753023f2186e01d51659103b8f42736dcd1d2085efc4c"
+      ],
+      "four-window-quarters": [
+        "69e218c9c156956c4b2b9ae89e5a520c9712c78ac6b82b212596ced374aa1b2d",
+        "3ad8c02af2574423c4399737ec19e409094676cd0f3db7702043f23dcad302be",
+        "35a9a8b5613c77c48a99fba2ed93e768279cb6c0b33552b1fed040df387f83b1",
+        "c50e263dc321627cec7c0ead4cf1ee85e2b49b1c299dfa1b6b23f02ab43da8a9"
+      ],
+      "circle-fan-pieces": [
+        "a56d66fced37c9e76a3d9150e7e3e37b2cf88757678bbb7b819a113b8d7ea160",
+        "5f8cfbffd0fe6be19b7f265763b963fe67ca4c3ef048060c8f9fa7a2721658c8",
+        "f97990e8c7a43f54361b6b0607eb51b212770c4b423ecde64e81a8d8b91b493c",
+        "50b9b84113b3b3f42ec548ccc8fdc9e2ccd6ce894bdbe136cb8021d1b7a8b3c6"
+      ],
+      "shape-clue-envelope": [
+        "86729ebe4061648539357b40c3ffa877d2997cd43e37422510d5717cb4dae4fa",
+        "003a29c0524ff5d8631c2cc28f813068f2929a53f8bcf5fadb06e95f975f18cf",
+        "1727d3b0e5d2302c4344e88fd37935a0d8eac11d8671a90add1098fd50ec3a6e",
+        "d236a7ca80b5c26cfd91a439b720cec211ba308e42c157a142829b6cf9f84f64"
+      ]
+    }
+  },
+  {
+    "receipt": "grade-two-array-geometry-live.json",
+    "release": "298a673d29e1c97174cb71c167a6987bba70f469",
+    "worksheets": {
+      "missing-mosaic-row": [
+        "606fbd1c997e74077ee9017615fc2747ec74d4ac0257981f30e25a933fab2982",
+        "2b20f7d6318a3df83014c39286834ce797f41c6c3f403840d0ccc0590723b7ec",
+        "eda6e9e98a5e0fd79a14756e9fe393ed833fea46e0bcdd197c2fd101b9b89511",
+        "5e529b4e5a6c3cd42738ea26d8267a359715b9a4d8d1a7d52d521fabe7d5e1fc"
+      ],
+      "rectangle-fence-lines": [
+        "9145cf6c19b0f4db4ee8d6668a8b156bdad6a2291001ebc2b95a6bc87398227d",
+        "f6d55021361d9c6dfb28dbf3711fef8eb313400c1dc272742a3bea168559d95f",
+        "be7ec0abcbb105649930a7a55170393fe37bb97d106cafd2577eacff9b027f80",
+        "57a3be3267bfd3e6afa6203c4997d8e32ec4a29c47c001038299bb715ef30d89"
+      ],
+      "rotating-tile-tray": [
+        "3465a8c36cfb712262c4871c33e2ffa3963d185c11d53568936b4539326027a4",
+        "f56b3fbf4d5dd5743157de63902a20d7292ad4a43a969bfe274c51a3c4f05634",
+        "791e1c8f2ec2c10170b2c1750dcde9f7d015812a7c488af84965aa17a421ad05",
+        "5e374a7b5aaa932308c273d0cf8fbd2a7b8f48746599bcf59713b0d63db4ea7b"
+      ],
+      "join-garden-plots": [
+        "1bfe1b97b3d7ebddc45aece7aa5813af0f1878093e438d79463256a674c7e813",
+        "2dc83054a0faf459172d36521cc04cca5db4c2b6794a6425c9317663d145a2d3",
+        "43388c4cf9bfd2e252fbadddbb482e971e01ebe8871246cc3a0b857015a8f8ce",
+        "8d92299ee921ff762cc196d0da92dea44887b744296e86eddb68b22d2f93f321"
+      ],
+      "fair-thirds-picnic-mat": [
+        "25584aea7d2e813cede1a6f074f464b60db4f9dbd2f3f45c38fbc325c110a0c9",
+        "7f302b4b2fed612a39841c473d4e741fde901e5cca5430faa99bdd37b682bd4e",
+        "f25e7d827626914acc44faccc1959f0258c09d10e60133cbdac12f2e8db10302",
+        "3fd8a07ffb364ffc98a2600b1c1b1ab800b944e53df5cba700f6a35b1da9d477"
+      ],
+      "one-half-two-outlines": [
+        "636b76c1be3fc34135705616f0e9beeb8ff9e919fad0248049eb15320f785af2",
+        "568292df2903fd0ae61a8afda52bdd19d8857709bf5aced89a7ecf31404c6fb0",
+        "18c005ae3ff20fea1b10b14fc38dad725463cce32a65daf0cab500b5eda105db",
+        "743daaa12c9beda8521dd77cd7690597e003620775598556c76065c5ff7770c5"
+      ],
+      "quarter-window-repair": [
+        "7e4d0f4d2d06deee3903a5e15b23d861b7a19e327e3cc9d6ccb263bf350c6f1b",
+        "dd08b7d4d411c6fecceae6010676d4730591e33696496f9b0184358fba96ae20",
+        "f00ed3cf83eb8aa1b549798ec4da9d1b133d695f6981e313622f9af7b987a5f8",
+        "4949eb57a22bafdfa440a7cef288c454014e55d460b72f7c362c8696ddef3bbb"
+      ],
+      "hidden-poster-corners": [
+        "52cd71a8775429d68ca4d271c925fa06e67aa2dcd2e2b0f8b48cd8601af21b11",
+        "ef4bb3345e4aa3b3424f5cc5b0da688484efb471a94aa2a01abeb047fe0df7d2",
+        "a710547c67cc72d537f368bc886f48bf9b0be08e118adf3965a604a2e9340a63",
+        "6251a0f8a59737db3bdb419bf41be87d56b9a2b6cc43f584ede57d25666c82c5"
+      ],
+      "tile-rectangle-catalogue": [
+        "d50cf951c69a93ccf83a630b2cfcf9111fcac230827309c1fc2d606071692dc0",
+        "225ea4d867a3404c551414e83939273dac71f32148b1673dd512baf1d9f0f6e9",
+        "d911fb3173820718c0a0741e8e61d56619ef8018ce9f34e59a9aecf8a6741c11",
+        "f69aac6fc8c102638719c89ed47489eeb3f25f8e474e0968e60f9c1cba6fd50c"
+      ],
+      "compare-piece-sizes": [
+        "8e20d98575ea32b81119b4464f5a8e99d522e535dd4df44bab563061670b83f2",
+        "65dbeeeb9808be57d13c2060a4f8dac279ae041879455e1156641d95ee803d74",
+        "463b1363a2fac09da960574ef34b968d00a4af1da67f3d673a92d4b0d4cb2c19",
+        "ab363d4a9de4548d6b0af09eb7b6bff1f8a032490fca2347da8418e65f615e6c"
+      ]
+    }
   }
 ]
