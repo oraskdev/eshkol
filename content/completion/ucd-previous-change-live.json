@@ -1,0 +1,653 @@
+{
+  "deployment": "dep-dcdtlpmq1p3s738n3j90",
+  "worksheetCoverage": {
+    "coveragePolicy": "age-matched-source-v1",
+    "eligiblePairCount": 637,
+    "eligibleCoverage": {
+      "total": 2548,
+      "satisfied": 1216,
+      "remaining": 1332,
+      "empty": 364
+    },
+    "minimum": 10
+  },
+  "baseline": {
+    "release": "d612a4210d5cfd62bb258ecfec1c3ccd97b25f5b",
+    "acceptanceCounts": {
+      "guides": 2238,
+      "lessons": 2020,
+      "worksheets": 5563,
+      "workedExercises": 2065,
+      "detailedExplanations": 1012,
+      "calendarAndInstitutionPages": 259,
+      "games": 31,
+      "toolsAndGames": 301,
+      "calendarPages": 259,
+      "institutions": 56,
+      "healthyNewsSources": 116,
+      "publicPagesExcludingNews": 10400,
+      "reviewedIntents": 824,
+      "reviewedPhrases": 4739
+    },
+    "remaining": {
+      "guides": 0,
+      "lessons": 0,
+      "worksheets": 0,
+      "toolsAndGames": 0,
+      "games": 0,
+      "calendarPages": 0,
+      "institutions": 0,
+      "healthyNewsSources": 0,
+      "publicPagesExcludingNews": 0,
+      "reviewedIntents": 0,
+      "reviewedPhrases": 0,
+      "workedExercises": 47935,
+      "detailedExplanations": 0,
+      "calendarAndInstitutionPages": 41
+    }
+  },
+  "ordinaryLearner": {
+    "context": "ordinary signed-in learning QA account",
+    "status": {
+      "/admin/growth": {
+        "http": 307,
+        "loginRequired": true
+      },
+      "/admin/growth/export?report=previews": {
+        "http": 307,
+        "loginRequired": true
+      }
+    }
+  },
+  "release": "e0a757a5b44a7f895cf763feb0f0cc0e6293f59e",
+  "checkedAt": "2026-12-11T11:31:55.297999+00:00",
+  "deployFinished": "2026-12-11T11:30:50.501366Z",
+  "featurePR": "https://github.com/oraskdev/eshkol/pull/333",
+  "releasePR": "https://github.com/oraskdev/eshkol/pull/334",
+  "build": "https://github.com/oraskdev/eshkol/actions/runs/48768389700/job/149925916187",
+  "unitTests": 1157,
+  "dateSourceChecks": [
+    {
+      "slug": "ucd-spring-module-registration-2027",
+      "source": "https://www.ucd.ie/students/keydates/",
+      "sha256": "40e08d53c850dc99fffd9e875cc4f9f6363a32805095171b92b8d567ded6b69e",
+      "checked": [
+        {
+          "title": "שלב 1 בתואר ראשון · פתיחת בחירת קורסי בחירה לפי שעת כניסה אישית",
+          "start": "2027-01-04",
+          "end": "2027-01-04",
+          "sourceDate": "Monday, 4 January 2027",
+          "sourceActivity": "Stage 1 Undergraduate Elective Module Registration. A start time will be allocated and sent to your UCD Connect email address.",
+          "evidence": "allocated"
+        },
+        {
+          "title": "שלב 1 · סגירה להקצאת קורסי בחירה בשעה 09:00",
+          "start": "2027-01-07",
+          "end": "2027-01-07",
+          "sourceDate": "Thursday, 7 January 2027",
+          "sourceActivity": "Online module registration closes at 9am for Stage 1 UG Elective allocation.",
+          "evidence": "9am"
+        },
+        {
+          "title": "שלב 1 · בחירה מחדש מ־09:00 ועדכון קורסי אביב מ־12:00",
+          "start": "2027-01-08",
+          "end": "2027-01-08",
+          "sourceDate": "Friday, 8 January 2027 - from 9 am",
+          "sourceActivity": "Online module registration reopens on a phased basis for Stage 1 Undergraduates.",
+          "evidence": "From noon"
+        },
+        {
+          "title": "שלבים 2 ומעלה בתואר ראשון · פתיחה מדורגת מ־10:00 לפי שלב ופקולטה",
+          "start": "2027-01-11",
+          "end": "2027-01-11",
+          "sourceDate": "Monday, 11 January 2027 - from 10 am",
+          "sourceActivity": "Online module registration opens for Undergraduate students in Stage 2 onwards.",
+          "evidence": "From 10 am"
+        },
+        {
+          "title": "תלמידי תארים מחקריים · פתיחת בחירת קורסים לפי הנחיות בית הספר",
+          "start": "2027-01-12",
+          "end": "2027-01-12",
+          "sourceDate": "Tuesday, 12 January 2027",
+          "sourceActivity": "Module registration opens for Graduate Research Students. You will receive an email from UCD Graduate Studies telling you if you need to register to modules online via SISWeb or if you need to fill out a form to record your module choices.",
+          "evidence": "SISWeb"
+        },
+        {
+          "title": "סטודנטים במעמד אורח באמנויות, מדעי הרוח, מדעי החברה ומשפטים · פתיחה ב־10:00",
+          "start": "2027-01-13",
+          "end": "2027-01-13",
+          "sourceDate": "Wednesday, 13 January 2027 - 10am",
+          "sourceActivity": "Online module registration opens for specific Occasional students.",
+          "evidence": "10am"
+        },
+        {
+          "title": "תוכניות מוסמך נלמדות בבית הספר סמרפיט · סגירת הרשמה ב־17:00",
+          "start": "2027-01-24",
+          "end": "2027-01-24",
+          "sourceDate": "Sunday, 24 January 2027 - 5pm",
+          "sourceActivity": "Online module registration closes at 5pm for Smurfit Graduate Taught programmes.",
+          "evidence": "5pm"
+        },
+        {
+          "title": "רישום חוזר לקורס או לבחינה לפי זכאות · מ־12:00 ביום הפתיחה עד 17:00 ביום הסיום",
+          "start": "2027-01-29",
+          "end": "2027-02-05",
+          "sourceDate": "Friday, 29 January 2027 - 12 noon",
+          "sourceActivity": "Online Repeat/Resit/Withdrawn module registration opens.",
+          "evidence": "Closes at 5 pm on Friday, 5 February"
+        },
+        {
+          "title": "סגירת הרישום המקוון ב־17:00 למי שלא חל עליו מועד מוקדם יותר",
+          "start": "2027-02-05",
+          "end": "2027-02-05",
+          "sourceDate": "Friday, 5 February 2027 - 5pm",
+          "sourceActivity": "Online module registration closes at 5pm.",
+          "evidence": "5pm"
+        }
+      ]
+    }
+  ],
+  "calendarsChecked": 260,
+  "outlooks": {
+    "active": 109,
+    "upcomingOnly": 143,
+    "noActiveOrFuture": 8
+  },
+  "directorySearches": [
+    {
+      "query": "דבלין",
+      "on": "2027-02-05",
+      "match": "ucd-spring-module-registration-2027",
+      "activePeriods": [
+        "רישום חוזר לקורס או לבחינה לפי זכאות · מ־12:00 ביום הפתיחה עד 17:00 ביום הסיום",
+        "סגירת הרישום המקוון ב־17:00 למי שלא חל עליו מועד מוקדם יותר"
+      ]
+    }
+  ],
+  "fullBoundaryWalk": [
+    {
+      "slug": "ucd-spring-module-registration-2027",
+      "days": [
+        {
+          "day": "2026-09-01",
+          "active": [],
+          "nextChange": "2027-01-04",
+          "previousChange": null
+        },
+        {
+          "day": "2027-01-04",
+          "active": [
+            "שלב 1 בתואר ראשון · פתיחת בחירת קורסי בחירה לפי שעת כניסה אישית"
+          ],
+          "nextChange": "2027-01-05",
+          "previousChange": null
+        },
+        {
+          "day": "2027-01-05",
+          "active": [],
+          "nextChange": "2027-01-07",
+          "previousChange": "2027-01-04"
+        },
+        {
+          "day": "2027-01-07",
+          "active": [
+            "שלב 1 · סגירה להקצאת קורסי בחירה בשעה 09:00"
+          ],
+          "nextChange": "2027-01-08",
+          "previousChange": "2027-01-05"
+        },
+        {
+          "day": "2027-01-08",
+          "active": [
+            "שלב 1 · בחירה מחדש מ־09:00 ועדכון קורסי אביב מ־12:00"
+          ],
+          "nextChange": "2027-01-09",
+          "previousChange": "2027-01-07"
+        },
+        {
+          "day": "2027-01-09",
+          "active": [],
+          "nextChange": "2027-01-11",
+          "previousChange": "2027-01-08"
+        },
+        {
+          "day": "2027-01-11",
+          "active": [
+            "שלבים 2 ומעלה בתואר ראשון · פתיחה מדורגת מ־10:00 לפי שלב ופקולטה"
+          ],
+          "nextChange": "2027-01-12",
+          "previousChange": "2027-01-09"
+        },
+        {
+          "day": "2027-01-12",
+          "active": [
+            "תלמידי תארים מחקריים · פתיחת בחירת קורסים לפי הנחיות בית הספר"
+          ],
+          "nextChange": "2027-01-13",
+          "previousChange": "2027-01-11"
+        },
+        {
+          "day": "2027-01-13",
+          "active": [
+            "סטודנטים במעמד אורח באמנויות, מדעי הרוח, מדעי החברה ומשפטים · פתיחה ב־10:00"
+          ],
+          "nextChange": "2027-01-14",
+          "previousChange": "2027-01-12"
+        },
+        {
+          "day": "2027-01-14",
+          "active": [],
+          "nextChange": "2027-01-24",
+          "previousChange": "2027-01-13"
+        },
+        {
+          "day": "2027-01-24",
+          "active": [
+            "תוכניות מוסמך נלמדות בבית הספר סמרפיט · סגירת הרשמה ב־17:00"
+          ],
+          "nextChange": "2027-01-25",
+          "previousChange": "2027-01-14"
+        },
+        {
+          "day": "2027-01-25",
+          "active": [],
+          "nextChange": "2027-01-29",
+          "previousChange": "2027-01-24"
+        },
+        {
+          "day": "2027-01-29",
+          "active": [
+            "רישום חוזר לקורס או לבחינה לפי זכאות · מ־12:00 ביום הפתיחה עד 17:00 ביום הסיום"
+          ],
+          "nextChange": "2027-02-05",
+          "previousChange": "2027-01-25"
+        },
+        {
+          "day": "2027-02-05",
+          "active": [
+            "רישום חוזר לקורס או לבחינה לפי זכאות · מ־12:00 ביום הפתיחה עד 17:00 ביום הסיום",
+            "סגירת הרישום המקוון ב־17:00 למי שלא חל עליו מועד מוקדם יותר"
+          ],
+          "nextChange": "2027-02-06",
+          "previousChange": "2027-01-29"
+        },
+        {
+          "day": "2027-02-06",
+          "active": [],
+          "nextChange": null,
+          "previousChange": "2027-02-05"
+        }
+      ]
+    }
+  ],
+  "nativeBrowser": [
+    {
+      "locale": "he",
+      "width": 320,
+      "endDay": "2027-01-22",
+      "changeDay": "2027-01-23",
+      "nextStart": "2027-01-25",
+      "previousDay": "2027-01-07",
+      "reset": true,
+      "javaScript": false
+    },
+    {
+      "locale": "en",
+      "width": 390,
+      "endDay": "2027-01-22",
+      "changeDay": "2027-01-23",
+      "nextStart": "2027-01-25",
+      "previousDay": "2027-01-07",
+      "reset": true,
+      "javaScript": false
+    },
+    {
+      "locale": "ar",
+      "width": 768,
+      "endDay": "2027-01-22",
+      "changeDay": "2027-01-23",
+      "nextStart": "2027-01-25",
+      "previousDay": "2027-01-07",
+      "reset": true,
+      "javaScript": false
+    },
+    {
+      "locale": "ru",
+      "width": 1440,
+      "endDay": "2027-01-22",
+      "changeDay": "2027-01-23",
+      "nextStart": "2027-01-25",
+      "previousDay": "2027-01-07",
+      "reset": true,
+      "javaScript": false
+    }
+  ],
+  "viewportChecks": [
+    {
+      "slug": "ucd-spring-module-registration-2027",
+      "width": 320,
+      "keyboardPeriod": "#calendar-period-8"
+    },
+    {
+      "slug": "ucd-spring-module-registration-2027",
+      "width": 390,
+      "keyboardPeriod": "#calendar-period-8"
+    },
+    {
+      "slug": "ucd-spring-module-registration-2027",
+      "width": 430,
+      "keyboardPeriod": "#calendar-period-8"
+    },
+    {
+      "slug": "ucd-spring-module-registration-2027",
+      "width": 768,
+      "keyboardPeriod": "#calendar-period-8"
+    },
+    {
+      "slug": "ucd-spring-module-registration-2027",
+      "width": 1440,
+      "keyboardPeriod": "#calendar-period-8"
+    }
+  ],
+  "accessibility": [
+    {
+      "slug": "ucd-spring-module-registration-2027",
+      "passed": 17,
+      "violations": []
+    }
+  ],
+  "livePrints": [
+    {
+      "clockTimes": {
+        "09:00": 2,
+        "12:00": 2,
+        "10:00": 2,
+        "17:00": 3
+      },
+      "url": "https://kitaalef.com/calendars/ucd-spring-module-registration-2027",
+      "pages": 1,
+      "paperSize": "A4",
+      "textWithinPaper": true,
+      "verifiedDateCells": 18,
+      "officialSourceLink": true,
+      "sha256": "92fa958521b4bac7f80b21e88a452c4b40373d63cca0a67fb82d36a6a2d1b206"
+    }
+  ],
+  "dateCases": [
+    {
+      "query": "",
+      "shown": "2026-12-11",
+      "active": 1,
+      "noindex": false
+    },
+    {
+      "query": "?on=2027-01-29",
+      "shown": "2027-01-29",
+      "active": 2,
+      "noindex": true
+    },
+    {
+      "query": "?on=2027-01-30",
+      "shown": "2027-01-30",
+      "active": 1,
+      "noindex": true
+    },
+    {
+      "query": "?on=2027-08-28",
+      "shown": "2027-08-28",
+      "active": 0,
+      "noindex": true
+    },
+    {
+      "query": "?on=2028-02-29",
+      "shown": "2028-02-29",
+      "active": 0,
+      "noindex": true
+    },
+    {
+      "query": "?on=2027-02-29",
+      "shown": "2026-12-11",
+      "active": 1,
+      "noindex": true
+    },
+    {
+      "query": "?on=2027-01-29&on=2027-01-30",
+      "shown": "2026-12-11",
+      "active": 1,
+      "noindex": true
+    },
+    {
+      "query": "?on=",
+      "shown": "2026-12-11",
+      "active": 1,
+      "noindex": true
+    },
+    {
+      "locale": "en",
+      "selected": "2027-01-29",
+      "returnToTodayLabel": "Show today’s dates"
+    },
+    {
+      "locale": "ar",
+      "selected": "2027-01-29",
+      "returnToTodayLabel": "عرض مواعيد اليوم"
+    },
+    {
+      "locale": "ru",
+      "selected": "2027-01-29",
+      "returnToTodayLabel": "Показать периоды на сегодня"
+    }
+  ],
+  "anonymousProductionChecks": {
+    "/admin/analytics/search": {
+      "http": 307,
+      "access": "sign-in required"
+    },
+    "/admin/growth": {
+      "http": 307,
+      "access": "sign-in required"
+    },
+    "/admin/growth/export": {
+      "http": 307,
+      "access": "sign-in required"
+    },
+    "/admin/growth/operations": {
+      "http": 307,
+      "access": "sign-in required"
+    },
+    "/admin/growth/previews": {
+      "http": 307,
+      "access": "sign-in required"
+    },
+    "/admin/growth/export?report=previews": {
+      "http": 307,
+      "access": "sign-in required"
+    },
+    "/api/editorial/progress": {
+      "http": 200,
+      "release": "e0a757a5b44a7f895cf763feb0f0cc0e6293f59e",
+      "privateFieldsAbsent": true
+    },
+    "/api/health": {
+      "http": 200
+    },
+    "/robots.txt": {
+      "http": 200
+    },
+    "/rss/news.xml": {
+      "http": 200,
+      "bodyType": "application/xml; charset=utf-8"
+    },
+    "/rss/magazine.xml": {
+      "http": 200,
+      "bodyType": "application/xml; charset=utf-8"
+    },
+    "googlePropertyFile": {
+      "http": 200,
+      "matchesPublishedVerificationFile": true,
+      "urlIndexing": "unverified"
+    },
+    "indexNowOwnershipFile": {
+      "http": 200,
+      "matchesPublishedVerificationFile": true,
+      "urlIndexing": "unverified"
+    }
+  },
+  "isolatedRoleChecks": {
+    "roles": {
+      "guest": [
+        307,
+        307
+      ],
+      "classroom": [
+        404,
+        403
+      ],
+      "super": [
+        200,
+        200
+      ]
+    },
+    "widths": [
+      320,
+      390,
+      430,
+      768,
+      1440
+    ],
+    "privateSuppressed": true
+  },
+  "sitemaps": [
+    {
+      "url": "https://kitaalef.com/sitemap.xml",
+      "schema": "siteindex.xsd",
+      "result": "pass"
+    },
+    {
+      "url": "https://kitaalef.com/sitemaps/site.xml",
+      "entries": 25,
+      "result": "pass",
+      "schema": "sitemap.xsd + news + XHTML alternate links"
+    },
+    {
+      "url": "https://kitaalef.com/sitemaps/learning.xml",
+      "entries": 2021,
+      "result": "pass",
+      "schema": "sitemap.xsd + news + XHTML alternate links"
+    },
+    {
+      "url": "https://kitaalef.com/sitemaps/worksheets.xml",
+      "entries": 5667,
+      "result": "pass",
+      "schema": "sitemap.xsd + news + XHTML alternate links"
+    },
+    {
+      "url": "https://kitaalef.com/sitemaps/kindergarten.xml",
+      "entries": 402,
+      "result": "pass",
+      "schema": "sitemap.xsd + news + XHTML alternate links"
+    },
+    {
+      "url": "https://kitaalef.com/sitemaps/teachers.xml",
+      "entries": 7,
+      "result": "pass",
+      "schema": "sitemap.xsd + news + XHTML alternate links"
+    },
+    {
+      "url": "https://kitaalef.com/sitemaps/parents.xml",
+      "entries": 1,
+      "result": "pass",
+      "schema": "sitemap.xsd + news + XHTML alternate links"
+    },
+    {
+      "url": "https://kitaalef.com/sitemaps/students.xml",
+      "entries": 1,
+      "result": "pass",
+      "schema": "sitemap.xsd + news + XHTML alternate links"
+    },
+    {
+      "url": "https://kitaalef.com/sitemaps/exams.xml",
+      "entries": 2,
+      "result": "pass",
+      "schema": "sitemap.xsd + news + XHTML alternate links"
+    },
+    {
+      "url": "https://kitaalef.com/sitemaps/games.xml",
+      "entries": 32,
+      "result": "pass",
+      "schema": "sitemap.xsd + news + XHTML alternate links"
+    },
+    {
+      "url": "https://kitaalef.com/sitemaps/tools.xml",
+      "entries": 272,
+      "result": "pass",
+      "schema": "sitemap.xsd + news + XHTML alternate links"
+    },
+    {
+      "url": "https://kitaalef.com/sitemaps/calendar.xml",
+      "entries": 261,
+      "result": "pass",
+      "schema": "sitemap.xsd + news + XHTML alternate links"
+    },
+    {
+      "url": "https://kitaalef.com/sitemaps/magazine.xml",
+      "entries": 2246,
+      "result": "pass",
+      "schema": "sitemap.xsd + news + XHTML alternate links"
+    },
+    {
+      "url": "https://kitaalef.com/sitemaps/news.xml",
+      "entries": 2,
+      "result": "pass",
+      "schema": "sitemap.xsd + news + XHTML alternate links"
+    },
+    {
+      "url": "https://kitaalef.com/sitemaps/recent-news.xml",
+      "entries": 0,
+      "result": "empty news sitemap",
+      "schema": "urlset requires one URL",
+      "newestRssDate": "2026-12-04T04:30:05+00:00",
+      "providerGuidance": "https://developers.google.com/search/docs/crawling-indexing/sitemaps/news-sitemap"
+    },
+    {
+      "url": "https://kitaalef.com/sitemaps/languages.xml",
+      "entries": 6,
+      "result": "pass",
+      "schema": "sitemap.xsd + news + XHTML alternate links"
+    }
+  ],
+  "accepted": {
+    "guides": 2238,
+    "lessons": 2020,
+    "worksheets": 5563,
+    "workedExercises": 2065,
+    "detailedExplanations": 1012,
+    "calendarAndInstitutionPages": 260,
+    "games": 31,
+    "toolsAndGames": 301,
+    "calendarPages": 260,
+    "institutions": 56,
+    "healthyNewsSources": 116,
+    "publicPagesExcludingNews": 10401,
+    "reviewedIntents": 824,
+    "reviewedPhrases": 4739
+  },
+  "remaining": {
+    "guides": 0,
+    "lessons": 0,
+    "worksheets": 0,
+    "toolsAndGames": 0,
+    "games": 0,
+    "calendarPages": 0,
+    "institutions": 0,
+    "healthyNewsSources": 0,
+    "publicPagesExcludingNews": 0,
+    "reviewedIntents": 0,
+    "reviewedPhrases": 0,
+    "workedExercises": 47935,
+    "detailedExplanations": 0,
+    "calendarAndInstitutionPages": 40
+  },
+  "indexing": "Provider confirmation unavailable",
+  "nationalProductionRole": "Authenticated production super-admin session unavailable"
+}

@@ -113,3 +113,7 @@ The two perimeter lessons include eight independently checked problems, signed A
 ## December 11 Grade 3 scaled graph lessons
 
 The two graph lessons include eight independently checked problems, signed A4 answer pages and accessible scaled graphs. [Grade 3 scaled graph release and verification](KitaAlef-GRADE-THREE-GRAPHS-2026-12-11.md)
+
+## December 11 UCD spring registration
+
+Readers can jump to the previous change in the active periods on an institution calendar. The production report records the University College Dublin registration dates, the total measured against the 300-page target, A4 checks and outstanding exercise coverage. [Calendar release and acceptance report](KitaAlef-UCD-REGISTRATION-2026-12-11.md)
