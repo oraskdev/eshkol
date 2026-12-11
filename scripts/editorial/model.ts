@@ -56,7 +56,7 @@ export const textModelEnabled = () => textProvider() !== null;
  * Shared circuit gate. While the breaker is open nobody calls the provider and no
  * spend is reserved. When the wait is over exactly one caller claims a probe.
  */
-export async function circuitGate(db: PrismaClient, now = Date.now(), provider = PROVIDER) {
+export async function circuitGate(db: PrismaClient, now = Date.now(), provider = PROVIDER, claimProbe = true) {
   const [c] = await db.$queryRaw<
     { state: string; category: string | null; retryAt: Date | null }[]
   >`SELECT state, category, "retryAt" FROM "ProviderCircuit" WHERE provider = ${provider}`;
@@ -66,11 +66,13 @@ export async function circuitGate(db: PrismaClient, now = Date.now(), provider =
       Math.max(60_000, +c.retryAt - now),
       "circuit-" + (c.category ?? "open"),
     );
+  if (!claimProbe) return;
   const at = new Date(now);
   const claimed = await db.$executeRaw`UPDATE "ProviderCircuit"
     SET "retryAt" = ${new Date(now + 10 * 60_000)}, "lastProbeAt" = ${at}, "updatedAt" = ${at}
     WHERE provider = ${provider} AND state = 'open' AND ("retryAt" IS NULL OR "retryAt" <= ${at})`;
   if (claimed !== 1) throw new ProviderPause(60_000, "circuit-probe-in-progress");
+  return true;
 }
 
 /** Records a provider failure for every track and returns how long all of them should wait. */
@@ -147,7 +149,8 @@ export async function writeJson(
   if (evidence.length > 45000 || limit > 7000 || limit < 100)
     throw new Error("Editorial request bounds");
   // The 403/404 fallback to the default model is part of the same (possibly probing) request.
-  if (!useDefaultModel) await circuitGate(db, Date.now(), breaker);
+  // Check the cooldown before reserving funds. Only claim the retry when ready to send.
+  if (!useDefaultModel) await circuitGate(db, Date.now(), breaker, false);
   const messages = [
     { role: "system", content: instructions },
     { role: "user", content: evidence },
@@ -216,13 +219,13 @@ export async function writeJson(
   }) => db.editorialCharge.update({ where: { id: receipt.id }, data });
   let res: Response;
   await acquireProvider();
-  // Another track may have opened the breaker while this one waited for a slot.
-  const [circuit] = await db.$queryRaw<{ state: string; category: string | null; retryAt: Date | null }[]>`
-    SELECT state, category, "retryAt" FROM "ProviderCircuit" WHERE provider = ${breaker}`;
-  if (circuit?.state === "open" && circuit.retryAt && +circuit.retryAt > Date.now() && !useDefaultModel) {
+  let recoveryProbe = false;
+  try {
+    if (!useDefaultModel) recoveryProbe = Boolean(await circuitGate(db, Date.now(), breaker));
+  } catch (error) {
     releaseProvider();
     await update({ result: "SKIPPED_CIRCUIT", billedMicros: 0 });
-    throw new ProviderPause(Math.max(60_000, +circuit.retryAt - Date.now()), "circuit-" + (circuit.category ?? "open"));
+    throw error;
   }
   try {
     res = await fetch(xai ? "https://api.x.ai/v1/chat/completions" : "https://api.openai.com/v1/chat/completions", {
@@ -312,6 +315,7 @@ export async function writeJson(
       ? Number.isSafeInteger(ticks) && ticks >= 0 ? Math.ceil(ticks / 10_000) : xaiCharge(inCount, outCount)
       : charge(model, inCount, outCount),
   });
+  if (recoveryProbe) console.info("Provider recovery receipt", provider, "METERED");
   if (isNewsStage(stage)) console.info("News model receipt", provider, stage, "METERED");
   if (body.choices?.[0]?.finish_reason !== "stop")
     throw Error("Incomplete provider output");
