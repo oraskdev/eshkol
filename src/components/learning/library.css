@@ -289,12 +289,13 @@
 }
 .perimeter-sides {
   display: grid;
-  grid-template: "corner top ." auto "left field right" 3rem ". bottom ." auto / 2rem minmax(0, 7rem) 2rem;
+  grid-template: ". top ." auto "left field right" 4rem ". bottom ." auto / 2rem minmax(0, 6rem) 2rem;
   justify-content: center;
   align-items: center;
   text-align: center;
   font-weight: 700;
 }
+.perimeter-sides[data-length="8"] { grid-template-columns: 2rem minmax(0, 8rem) 2rem; }
 .perimeter-sides::before {
   content: "";
   grid-area: field;

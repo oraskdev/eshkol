@@ -18,7 +18,7 @@ export function PerimeterModel({ slug }: { slug: string }) {
   const model = models[slug as keyof typeof models];
   return (
     <figure className="perimeter-model" lang="he" dir="rtl">
-      <div className="perimeter-sides" aria-hidden="true" dir="ltr">
+      <div className="perimeter-sides" data-length={model.sides[0]} aria-hidden="true" dir="ltr">
         {model.sides.map((side, index) => <span key={index}>{side}</span>)}
       </div>
       <figcaption>{model.caption}</figcaption>
