@@ -1,0 +1,429 @@
+{
+  "homepageDestinations": [
+    {
+      "path": "/worksheets/grades/1/math",
+      "status": 200,
+      "canonical": true,
+      "robots": [
+        "index, follow, max-image-preview:large"
+      ],
+      "inSitemap": true,
+      "title": "דפי עבודה בחשבון לכיתה א׳ להדפסה – חינם, עם פתרונות | KitaAlef",
+      "bytes": 91884
+    },
+    {
+      "path": "/worksheets/grades/1/hebrew",
+      "status": 200,
+      "canonical": true,
+      "robots": [
+        "index, follow, max-image-preview:large"
+      ],
+      "inSitemap": true,
+      "title": "דפי עבודה בעברית לכיתה א׳ להדפסה – חינם, עם פתרונות | KitaAlef",
+      "bytes": 94337
+    },
+    {
+      "path": "/worksheets/grades/2/english",
+      "status": 200,
+      "canonical": true,
+      "robots": [
+        "index, follow, max-image-preview:large"
+      ],
+      "inSitemap": true,
+      "title": "דפי עבודה באנגלית לכיתה ב׳ להדפסה – חינם, עם פתרונות | KitaAlef",
+      "bytes": 48843
+    },
+    {
+      "path": "/worksheets/grades/3/math",
+      "status": 200,
+      "canonical": true,
+      "robots": [
+        "index, follow, max-image-preview:large"
+      ],
+      "inSitemap": true,
+      "title": "דפי עבודה בחשבון לכיתה ג׳ להדפסה – חינם, עם פתרונות | KitaAlef",
+      "bytes": 96846
+    },
+    {
+      "path": "/worksheets/grades/4/science",
+      "status": 200,
+      "canonical": true,
+      "robots": [
+        "index, follow, max-image-preview:large"
+      ],
+      "inSitemap": true,
+      "title": "דפי עבודה במדעים לכיתה ד׳ להדפסה – חינם, עם פתרונות | KitaAlef",
+      "bytes": 90874
+    }
+  ],
+  "verifiedUTC": "2026-12-11T22:27:18.509199+00:00",
+  "release": "468c96d95706c5a35158592b5c5842137b9cd86c",
+  "productionMerge": "https://github.com/oraskdev/eshkol/pull/368",
+  "build": "https://github.com/oraskdev/eshkol/actions/runs/48885519888/job/150338166485",
+  "handoff": "https://github.com/oraskdev/eshkol/actions/runs/48882995156/job/150329211604",
+  "unitTests": 1170,
+  "directories": {
+    "/worksheets": {
+      "beforeHtml": 12304257,
+      "afterHtml": 221645,
+      "beforeGzip": 1664680,
+      "afterGzip": 31833
+    },
+    "/learn": {
+      "beforeHtml": 8510441,
+      "afterHtml": 134889,
+      "beforeGzip": 1750928,
+      "afterGzip": 30629
+    },
+    "/parents": {
+      "beforeHtml": 416791,
+      "afterHtml": 82596,
+      "beforeGzip": 91366,
+      "afterGzip": 18543
+    },
+    "/teachers": {
+      "beforeHtml": 2617395,
+      "afterHtml": 129626,
+      "beforeGzip": 668724,
+      "afterGzip": 30860
+    },
+    "/kindergarten": {
+      "beforeHtml": 233057,
+      "afterHtml": 103544,
+      "beforeGzip": 55463,
+      "afterGzip": 26914
+    },
+    "/students": {
+      "beforeHtml": 2043091,
+      "afterHtml": 117780,
+      "beforeGzip": 541331,
+      "afterGzip": 30100
+    },
+    "/bagrut": {
+      "beforeHtml": 189634,
+      "afterHtml": 107998,
+      "beforeGzip": 50455,
+      "afterGzip": 29183
+    },
+    "/psychometric": {
+      "beforeHtml": 41562,
+      "afterHtml": 41684,
+      "beforeGzip": 9106,
+      "afterGzip": 9149
+    }
+  },
+  "originalLinkPosition": {
+    "/worksheets": {
+      "bytes": 12304257,
+      "allDistinctCards": 5563,
+      "withinFirst2MiB": 2246,
+      "beyondFirst2MiB": 3317
+    },
+    "/learn": {
+      "bytes": 8510441,
+      "allDistinctCards": 7881,
+      "withinFirst2MiB": 4418,
+      "beyondFirst2MiB": 3463
+    },
+    "/teachers": {
+      "bytes": 2617395,
+      "allDistinctCards": 2010,
+      "withinFirst2MiB": 2010,
+      "beyondFirst2MiB": 0
+    },
+    "/students": {
+      "bytes": 2043091,
+      "allDistinctCards": 1559,
+      "withinFirst2MiB": 1559,
+      "beyondFirst2MiB": 0
+    }
+  },
+  "linkTraversal": {
+    "worksheets": {
+      "pages": 116,
+      "maxHtmlBytes": 259725,
+      "uniqueLinks": 5563,
+      "sitemapDetailUrls": 5563,
+      "sitemapUrlsMissing": 0,
+      "linksSha256": "4187e97ba3a50cc291d55f07270635797a9c6ed353d98a5e4fbd37d07e031c03",
+      "verifiedAt": "2026-12-11T22:25:10.907891+00:00"
+    },
+    "learn": {
+      "pages": 165,
+      "maxHtmlBytes": 157889,
+      "uniqueLinks": 7881,
+      "sitemapDetailUrls": 2020,
+      "sitemapUrlsMissing": 0,
+      "linksSha256": "87ef3edc4b6e66e03c75ea5edd220d7a1cc6bde113c481404e476c0f852e5d2a",
+      "verifiedAt": "2026-12-11T22:27:04.640529+00:00"
+    }
+  },
+  "liveBrowser": {
+    "queries": [
+      {
+        "path": "/learn",
+        "q": "דפי עבודה בחשבון לכיתה א",
+        "firstPageCards": 48,
+        "label": "167 תוצאות · איפוס המסננים"
+      },
+      {
+        "path": "/learn",
+        "q": "דפי עבודה באנגלית לכיתה ב",
+        "firstPageCards": 18,
+        "label": "18 תוצאות · איפוס המסננים"
+      },
+      {
+        "path": "/worksheets",
+        "q": "דפי עבודה לכיתה א",
+        "firstPageCards": 48,
+        "label": "406 דפי עבודה"
+      },
+      {
+        "path": "/worksheets",
+        "q": "חשבון לכיתה א",
+        "firstPageCards": 48,
+        "label": "167 דפי עבודה"
+      },
+      {
+        "path": "/learn",
+        "q": "שברים לכיתה ד",
+        "firstPageCards": 20,
+        "label": "20 תוצאות · איפוס המסננים"
+      }
+    ],
+    "widths": [
+      {
+        "path": "/learn",
+        "width": 320
+      },
+      {
+        "path": "/learn",
+        "width": 390
+      },
+      {
+        "path": "/learn",
+        "width": 430
+      },
+      {
+        "path": "/learn",
+        "width": 768
+      },
+      {
+        "path": "/learn",
+        "width": 1440
+      },
+      {
+        "path": "/worksheets",
+        "width": 320
+      },
+      {
+        "path": "/worksheets",
+        "width": 390
+      },
+      {
+        "path": "/worksheets",
+        "width": 430
+      },
+      {
+        "path": "/worksheets",
+        "width": 768
+      },
+      {
+        "path": "/worksheets",
+        "width": 1440
+      }
+    ],
+    "pagination": [
+      {
+        "path": "/learn",
+        "last": "/learn?page=165#results",
+        "final": 9,
+        "uniqueFirstTwo": 96,
+        "keyboard": true,
+        "issues": []
+      },
+      {
+        "path": "/worksheets",
+        "last": "/worksheets?page=116#results",
+        "final": 43,
+        "uniqueFirstTwo": 96,
+        "keyboard": true,
+        "issues": []
+      }
+    ],
+    "language": [
+      "Страницы результатов",
+      "صفحات النتائج",
+      "Result pages"
+    ],
+    "collections": [
+      "/worksheets/grades/1/math",
+      "/worksheets/grades/1/hebrew",
+      "/worksheets/grades/2/english",
+      "/worksheets/grades/3/math",
+      "/worksheets/grades/4/science"
+    ],
+    "previewLoaded": true,
+    "filtersRetained": true
+  },
+  "installedApp": {
+    "mobileWidth": 390,
+    "manifestDisplay": "standalone",
+    "serviceWorkerControlled": true,
+    "offlineFallback": true,
+    "restoredWorksheetPage": true,
+    "privateDataAbsentFromCache": true
+  },
+  "sitemaps": [
+    {
+      "url": "https://kitaalef.com/sitemap.xml",
+      "schema": "siteindex.xsd",
+      "result": "pass"
+    },
+    {
+      "url": "https://kitaalef.com/sitemaps/site.xml",
+      "entries": 25,
+      "result": "pass",
+      "schema": "sitemap.xsd + news + XHTML alternate links"
+    },
+    {
+      "url": "https://kitaalef.com/sitemaps/learning.xml",
+      "entries": 2021,
+      "result": "pass",
+      "schema": "sitemap.xsd + news + XHTML alternate links"
+    },
+    {
+      "url": "https://kitaalef.com/sitemaps/worksheets.xml",
+      "entries": 5667,
+      "result": "pass",
+      "schema": "sitemap.xsd + news + XHTML alternate links"
+    },
+    {
+      "url": "https://kitaalef.com/sitemaps/kindergarten.xml",
+      "entries": 402,
+      "result": "pass",
+      "schema": "sitemap.xsd + news + XHTML alternate links"
+    },
+    {
+      "url": "https://kitaalef.com/sitemaps/teachers.xml",
+      "entries": 7,
+      "result": "pass",
+      "schema": "sitemap.xsd + news + XHTML alternate links"
+    },
+    {
+      "url": "https://kitaalef.com/sitemaps/parents.xml",
+      "entries": 1,
+      "result": "pass",
+      "schema": "sitemap.xsd + news + XHTML alternate links"
+    },
+    {
+      "url": "https://kitaalef.com/sitemaps/students.xml",
+      "entries": 1,
+      "result": "pass",
+      "schema": "sitemap.xsd + news + XHTML alternate links"
+    },
+    {
+      "url": "https://kitaalef.com/sitemaps/exams.xml",
+      "entries": 2,
+      "result": "pass",
+      "schema": "sitemap.xsd + news + XHTML alternate links"
+    },
+    {
+      "url": "https://kitaalef.com/sitemaps/games.xml",
+      "entries": 32,
+      "result": "pass",
+      "schema": "sitemap.xsd + news + XHTML alternate links"
+    },
+    {
+      "url": "https://kitaalef.com/sitemaps/tools.xml",
+      "entries": 272,
+      "result": "pass",
+      "schema": "sitemap.xsd + news + XHTML alternate links"
+    },
+    {
+      "url": "https://kitaalef.com/sitemaps/calendar.xml",
+      "entries": 272,
+      "result": "pass",
+      "schema": "sitemap.xsd + news + XHTML alternate links"
+    },
+    {
+      "url": "https://kitaalef.com/sitemaps/magazine.xml",
+      "entries": 2246,
+      "result": "pass",
+      "schema": "sitemap.xsd + news + XHTML alternate links"
+    },
+    {
+      "url": "https://kitaalef.com/sitemaps/news.xml",
+      "entries": 3,
+      "result": "pass",
+      "schema": "sitemap.xsd + news + XHTML alternate links"
+    },
+    {
+      "url": "https://kitaalef.com/sitemaps/recent-news.xml",
+      "entries": 1,
+      "result": "pass",
+      "schema": "sitemap.xsd + news + XHTML alternate links"
+    },
+    {
+      "url": "https://kitaalef.com/sitemaps/languages.xml",
+      "entries": 6,
+      "result": "pass",
+      "schema": "sitemap.xsd + news + XHTML alternate links"
+    }
+  ],
+  "publicChecks": {
+    "/admin/analytics/search": {
+      "http": 307,
+      "access": "sign-in required"
+    },
+    "/admin/growth": {
+      "http": 307,
+      "access": "sign-in required"
+    },
+    "/admin/growth/export": {
+      "http": 307,
+      "access": "sign-in required"
+    },
+    "/admin/growth/operations": {
+      "http": 307,
+      "access": "sign-in required"
+    },
+    "/admin/growth/previews": {
+      "http": 307,
+      "access": "sign-in required"
+    },
+    "/admin/growth/export?report=previews": {
+      "http": 307,
+      "access": "sign-in required"
+    },
+    "/api/editorial/progress": {
+      "http": 200,
+      "release": "468c96d95706c5a35158592b5c5842137b9cd86c",
+      "privateFieldsAbsent": true
+    },
+    "/api/health": {
+      "http": 200
+    },
+    "/robots.txt": {
+      "http": 200
+    },
+    "/rss/news.xml": {
+      "http": 200,
+      "bodyType": "application/xml; charset=utf-8"
+    },
+    "/rss/magazine.xml": {
+      "http": 200,
+      "bodyType": "application/xml; charset=utf-8"
+    },
+    "googlePropertyFile": {
+      "http": 200,
+      "matchesPublishedVerificationFile": true,
+      "urlIndexing": "unverified"
+    },
+    "indexNowOwnershipFile": {
+      "http": 200,
+      "matchesPublishedVerificationFile": true,
+      "urlIndexing": "unverified"
+    }
+  }
+}

@@ -157,3 +157,7 @@ Sixteen additional exercises extend two published lessons to twelve questions ea
 ## December 11 Grade 3 graph challenges
 
 Eight additional exercises extend two published lessons to twelve questions each, with accessible scale conversion tables, comparisons of combined categories, and worked solutions checked against the protected print files. [Release, print checks and current inventory](KitaAlef-GRADE-THREE-GRAPH-TABLES-2026-12-11.md)
+
+## December 11 library discovery
+
+The public directories use linked pages of up to 48 cards. Hebrew searches recognize grade, subject and worksheet intent. [Before and after measurements, live search checks and sitemap comparison](KitaAlef-LIBRARY-DISCOVERY-2026-12-11.md)
