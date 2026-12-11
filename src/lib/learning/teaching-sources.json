@@ -2204,14 +2204,21 @@
   },
   {
     "lesson": "tall-glass-same-water",
-    "sheets": [],
-    "issuer": "ויקיפדיה",
-    "title": "שימור כמות נוזל",
-    "scope": "הערך מתאר ילדים צעירים שחושבים שבכוס גבוהה יש יותר נוזל משום שהם מסתכלים רק על הגובה. הכלים והכמויות נכתבו לתרגול.",
-    "printLabel": "Wikipedia, Conservation (psychology)",
-    "url": "https://en.wikipedia.org/wiki/Conservation_(psychology)",
-    "checkedAt": "2026-12-05",
-    "sourceSha256": "1df4489ff211ba3162802250373135dbe72d464c34f3bede44fdb9aeb209286b"
+    "sheets": [
+      "mark-a-water-ladder",
+      "one-container-two-scoops",
+      "pour-for-three-puppets",
+      "order-three-fill-lines",
+      "dots-record-the-pours",
+      "rescue-the-last-cupful"
+    ],
+    "issuer": "Department for Education",
+    "title": "Development Matters: mathematics in Reception",
+    "scope": "ההנחיות בגיל הכניסה לבית הספר כוללות השוואת קיבול. הכמויות, הכלים והפתרונות בפעילויות נבחרו לתרגול מעשי.",
+    "printLabel": "DfE, Development Matters: comparing capacity",
+    "url": "https://www.gov.uk/government/publications/development-matters--2/development-matters",
+    "checkedAt": "2026-12-11",
+    "sourceSha256": "0adcf1e9b67502178c7e4c2fe68c98c327dbbada23568bbeb2371c1360fbaf3c"
   },
   {
     "lesson": "ordinal-place-in-line",
