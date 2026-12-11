@@ -1,0 +1,38 @@
+{
+  "grade-three-ribbon-perimeter": [
+    {
+      "sha256": "0428fd531ad3735cc31fb86e9016be5dad99ae21dcd88b630726d897c8173a8c",
+      "answer": "23 סנטימטרים"
+    },
+    {
+      "sha256": "12bbcc1b4203758246812a063af66cb3a1bfab47d11d1c6fa4a55cdeaba64e87",
+      "answer": "23 מטרים"
+    },
+    {
+      "sha256": "ea5d505136641e3096dc4ae24ecb922659f6794e77887124989782ba0e0e09a0",
+      "answer": "2 סנטימטרים"
+    },
+    {
+      "sha256": "e3175d2b6c7366803779d22149e864e0a6292047ca4ac94b653f3c6068b1d3dc",
+      "answer": "2 סנטימטרים"
+    }
+  ],
+  "grade-three-missing-side": [
+    {
+      "sha256": "f879907ef6650600fd728c8328598113917022440e38ee466081ebdf9ab38640",
+      "answer": "8 סנטימטרים"
+    },
+    {
+      "sha256": "ae2ec3f32d386c9c4dee38539dac2b5a065d2db5a25729dc0503f43f4a782f90",
+      "answer": "9 מטרים"
+    },
+    {
+      "sha256": "bd8b0d100fbc32d6b11f686504122cb370389ea2dd4cfee20f43480c774ce245",
+      "answer": "7 סנטימטרים"
+    },
+    {
+      "sha256": "f0ae96fda7e68b7dc7f375ca5592172e94541bef6d1ec0e33c41e558e22d5c93",
+      "answer": "2 מטרים"
+    }
+  ]
+}

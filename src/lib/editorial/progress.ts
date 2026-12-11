@@ -1,3 +1,4 @@
+import perimeterChecks from "../../../content/completion/grade-three-perimeter-answers.json";
 import areaChecks from "../../../content/completion/grade-three-area-answers.json";
 import gradeThreeChecks from "../../../content/completion/grade-three-measurement-answers.json";
 import { hasVerifiedWorksheetTask, workedTaskDigest } from "./verified-worksheet-tasks";
@@ -206,7 +207,7 @@ export async function editorialProgress() {
     }
   }
   const publishedLessons = new Set(allResources().map(lesson => lesson.slug));
-  for (const [slug, checks] of Object.entries({ ...displacementChecks, ...scaleChecks, ...timeChecks, ...gradeThreeChecks, ...areaChecks })) {
+  for (const [slug, checks] of Object.entries({ ...displacementChecks, ...scaleChecks, ...timeChecks, ...gradeThreeChecks, ...areaChecks, ...perimeterChecks })) {
     if (!publishedLessons.has(slug)) continue;
     const accepted = new Set(checks.map(check => check.sha256));
     for (const { prompt, answer, why } of measurementPractice(slug)) {
