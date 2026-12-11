@@ -1,0 +1,155 @@
+{
+  "release": "a216b3acad98a5e840f7482c232ee3ce949de5aa",
+  "checkedUTC": "2026-12-11T04:26:09.251269+00:00",
+  "releasePR": "https://github.com/oraskdev/eshkol/pull/313",
+  "releaseProviderStatus": "live",
+  "curriculumURL": "https://corestandards.org/wp-content/uploads/2023/09/Math_Standards1.pdf#page=25",
+  "curriculumSHA256": "2d28ded26c7394f55525550e32bb96786da2e9a3276ccca8873e80ebcdebab11",
+  "newLessons": 2,
+  "newExercises": 8,
+  "newWorkedExamples": 2,
+  "previouslyReviewedExercisesRecognized": 80,
+  "geometryReviewFiles": [
+    "grade-one-paper-geometry-live.json",
+    "grade-two-array-geometry-live.json"
+  ],
+  "verifiedExerciseCountBefore": 1953,
+  "verifiedExerciseCountAfter": 2041,
+  "remainingExercises": 47959,
+  "catalogueCounts": {
+    "guides": 2238,
+    "lessons": 2014,
+    "workedExercises": 2041,
+    "detailedExplanations": 1006,
+    "calendarAndInstitutionPages": 252,
+    "toolsAndGames": 301,
+    "publicPagesExcludingNews": 10387,
+    "worksheets": 5563
+  },
+  "calendarPagesRemaining": 48,
+  "worksheetCatalogue": {
+    "worksheetCoveragePolicy": "age-matched-source-v1",
+    "eligibleDifficultyCells": {
+      "total": 2548,
+      "satisfied": 1216,
+      "remaining": 1332,
+      "empty": 364
+    },
+    "eligiblePairs": 637,
+    "calendarInventoryReceipt": "paper-task-counts-and-university-calendars-live.json"
+  },
+  "lessonPrintVerification": [
+    {
+      "url": "https://kitaalef.com/learn/grade-three-balance-a-parcel",
+      "answers": [
+        "155 גרם",
+        "75 גרם",
+        "300 גרם",
+        "90 גרם"
+      ],
+      "quizAnswer": "30 גרם",
+      "pages": 4,
+      "verifiedPrompts": 4,
+      "verifiedSolutions": 4,
+      "authenticatedServerGrading": true,
+      "watermarkOpacity": 0.09,
+      "firstPageWebpDifference": 1.902,
+      "pdfSHA256": "62064fb22ab57a4539fcc24f4532bc632965f4e194f852ead4bd115334971eff",
+      "previewSHA256": "90e33294d703b21779aaf2f8bc1dbd0cd16d4579532819783534e0a9bae56369"
+    },
+    {
+      "url": "https://kitaalef.com/learn/grade-three-water-deliveries",
+      "answers": [
+        "25 ליטרים",
+        "13 ליטרים",
+        "21 ליטרים",
+        "7 ליטרים"
+      ],
+      "quizAnswer": "9 ליטרים",
+      "pages": 4,
+      "verifiedPrompts": 4,
+      "verifiedSolutions": 4,
+      "authenticatedServerGrading": true,
+      "watermarkOpacity": 0.09,
+      "firstPageWebpDifference": 1.702,
+      "pdfSHA256": "a41d760ac4470a5415d4e5667d50a8c98c8dafd841dd71501c3faf85c54b39d4",
+      "previewSHA256": "54d35e221acb9d3397fcd37393b4b0d5b198ea10518d7cb856ecc9a8643a96b3"
+    }
+  ],
+  "qrDestinations": [
+    {
+      "url": "https://kitaalef.com/learn/grade-three-balance-a-parcel",
+      "page": 1
+    },
+    {
+      "url": "https://kitaalef.com/learn/grade-three-balance-a-parcel",
+      "page": 2
+    },
+    {
+      "url": "https://kitaalef.com/learn/grade-three-balance-a-parcel",
+      "page": 3
+    },
+    {
+      "url": "https://kitaalef.com/learn/grade-three-balance-a-parcel",
+      "page": 4
+    },
+    {
+      "url": "https://kitaalef.com/learn/grade-three-water-deliveries",
+      "page": 1
+    },
+    {
+      "url": "https://kitaalef.com/learn/grade-three-water-deliveries",
+      "page": 2
+    },
+    {
+      "url": "https://kitaalef.com/learn/grade-three-water-deliveries",
+      "page": 3
+    },
+    {
+      "url": "https://kitaalef.com/learn/grade-three-water-deliveries",
+      "page": 4
+    }
+  ],
+  "widthsChecked": [
+    320,
+    390,
+    430,
+    768,
+    1440
+  ],
+  "publicLessonAccessibilityViolations": [
+    [],
+    []
+  ],
+  "contentSitemapsChecked": 14,
+  "additionalSitemapsChecked": [
+    "index",
+    "languages"
+  ],
+  "sitemapExceptions": [
+    {
+      "url": "https://kitaalef.com/sitemaps/recent-news.xml",
+      "result": "empty news sitemap"
+    }
+  ],
+  "providerIndexing": "unverified",
+  "builds": [
+    "https://github.com/oraskdev/eshkol/actions/runs/48708043295",
+    "https://github.com/oraskdev/eshkol/actions/runs/48708929890"
+  ],
+  "testedProductSuite": {
+    "passedTests": 1155,
+    "testFiles": 57
+  },
+  "bingVerification": {
+    "sourcePR": "https://github.com/oraskdev/eshkol/pull/312",
+    "sourceDocumentation": [
+      "https://learn.microsoft.com/en-us/dotnet/api/microsoft.bing.webmaster.api.interfaces.iwebmasterapi.getrankandtrafficstats?view=bing-webmaster-dotnet",
+      "https://learn.microsoft.com/en-us/dotnet/api/microsoft.bing.webmaster.api.interfaces.iwebmasterapi.getcrawlstats?view=bing-webmaster-dotnet"
+    ],
+    "trafficWhenCrawlUnavailable": "Local fixture preserved 0 clicks and 21 impressions.",
+    "crawlWhenTrafficUnavailable": "Local fixture preserved 8 indexed pages with no reported crawl error count.",
+    "localRoleTests": "Guest redirected, classroom administrator denied report and export, national administrator allowed.",
+    "productionRead": "Guest and ordinary learning account required sign-in. Authenticated national provider measurements remain unverified."
+  }
+}
