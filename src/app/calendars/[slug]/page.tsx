@@ -33,6 +33,7 @@ export default async function Page({ params, searchParams }: Props) {
   const { on } = await searchParams;
   const day = validCalendarDay(on) ? on : today;
   const directory = localePath(t.locale, "/calendars");
+  const calendarPath = localePath(t.locale, "/calendars/" + c.slug);
   const { active, next, nextStart } = calendarOutlook(c.dates, day);
   return (
     <SiteFrame>
@@ -45,8 +46,14 @@ export default async function Page({ params, searchParams }: Props) {
           <p>{c.scope}</p>
         </header>
         <p>{c.note}</p>
-        <section className="calendar-outlook" aria-labelledby="calendar-outlook-title">
+        <section id="calendar-outlook" className="calendar-outlook" aria-labelledby="calendar-outlook-title">
           <h2 id="calendar-outlook-title">{t("מצב הלוח ליום")} <time dateTime={day}>{formatted(day, t.locale)}</time></h2>
+          <form className="calendar-search" action={calendarPath + "#calendar-outlook"}>
+            <label>{t("בחירת תאריך בלוח זה")}
+              <input type="date" name="on" defaultValue={day} required />
+            </label>
+            <button type="submit">{t("הצגת מועדים")}</button>
+          </form>
           {active.length > 0 && <div>
             <h3>{day === today ? t("פעיל היום") : t("מועדים החלים בתאריך")}</h3>
             <ul>{active.map(i => <li key={i}>
@@ -59,7 +66,7 @@ export default async function Page({ params, searchParams }: Props) {
             <ul>{next.map(i => <li key={i}><a href={`#calendar-period-${i + 1}`}>{c.dates[i][0]}</a></li>)}</ul>
           </div>}
           {!nextStart && <p>{day === today ? t("אין ברשימה מועד נוסף שמתחיל אחרי היום.") : t("אין מועד נוסף אחרי התאריך שנבחר.")}</p>}
-          {day !== today && <Link href={localePath(t.locale, "/calendars/" + c.slug)}>{t("הצגת המצב להיום")}</Link>}
+          {day !== today && <Link href={calendarPath}>{t("הצגת המצב להיום")}</Link>}
         </section>
         <div className="public-sample" aria-label={t("תצוגה מקדימה של הלוח")}><table>
           <caption>{t("מועדים נבחרים")} · {c.year ?? t("תשפ״ז")}</caption>

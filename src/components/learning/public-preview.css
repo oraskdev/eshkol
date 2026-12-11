@@ -39,6 +39,7 @@
 @media(max-width:430px){.print-preview figcaption{flex-wrap:wrap;padding:.45rem .75rem}.print-preview-desk{padding:.65rem}.print-preview-toolbar{padding:.6rem;gap:.5rem}.print-preview-toolbar strong{font-size:.9rem}}
 
 .calendar-outlook {
+  scroll-margin-block-start: 6rem;
   margin-block: 1.5rem;
   padding: 1rem 1.25rem;
   border-inline-start: 4px solid #1763ad;
