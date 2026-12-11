@@ -15,6 +15,38 @@
     {
       "sha256": "b0f9463178ec051bbd012de180b4fbe0d24e98e6e656ca442c3cda98f16fa173",
       "answer": "2 יחידות ריבועיות"
+    },
+    {
+      "sha256": "d5aeb6a7356e18d680846b0bd522d1618d59ab6df3864ba536f04d9d71c2ca3b",
+      "answer": "18 יחידות ריבועיות"
+    },
+    {
+      "sha256": "0749eeca2cae72af70472cf2375cf0f734b1af3d423be68fbb8a08bae2b4acfa",
+      "answer": "16 יחידות ריבועיות"
+    },
+    {
+      "sha256": "cdf275973c85c2bac1812f4e0c45a147459ec5bf12b202de8dbc54c853c44e6f",
+      "answer": "4 אריחים"
+    },
+    {
+      "sha256": "f166e00cb26f5360cda2acf6bbb52b169d845bafb20bcfe01e877e5c3cc99c0e",
+      "answer": "15 יחידות ריבועיות"
+    },
+    {
+      "sha256": "8681a8cfb927e574060218be7ef81fddb696bdd2c70bf934ab84efc195d07018",
+      "answer": "1 משבצת"
+    },
+    {
+      "sha256": "716157f7ef8e05e6d7bf28f1a47e6b300bdc015c82cf682fbc47d4f88c83e0fc",
+      "answer": "6 אריחים"
+    },
+    {
+      "sha256": "c5c564aab1302975dc1d8c2ecbf8a8f163dce70dd21f1acacdea2b3a7e5112a4",
+      "answer": "16 יחידות ריבועיות"
+    },
+    {
+      "sha256": "b3fd3942478666672e16b9b8b39cb2e65b81b777e86a1cdcaa37d4ed612831d1",
+      "answer": "19 יחידות ריבועיות"
     }
   ],
   "grade-three-divide-a-floor": [
@@ -33,6 +65,38 @@
     {
       "sha256": "7f8a1ff86f910009a011e1ba33276fcb2462a9e1e1567acff2f8e151eeed78ac",
       "answer": "2 משבצות"
+    },
+    {
+      "sha256": "445f2545ae2641fdbca0f8fa59b602e6142ab5315dd242a5b7143ae5de459e87",
+      "answer": "29 מטרים רבועים"
+    },
+    {
+      "sha256": "6df414f738918de6402b69b3c6363b5d11d2dc5f60f944c73ce5f6385072aa4a",
+      "answer": "18 סנטימטרים רבועים"
+    },
+    {
+      "sha256": "6a87a432cb4f5341821825dac528d9fecc55286b21775383cbb290b943bde533",
+      "answer": "10 יחידות ריבועיות"
+    },
+    {
+      "sha256": "2f58588db5f58831bb8db1307fd68437dace239101b45e915555e1d45691c638",
+      "answer": "5 מטרים"
+    },
+    {
+      "sha256": "778d3e21622ca81f725b36537e8b55d4a2195e706f8314651a6a581369ce96cf",
+      "answer": "32 מטרים רבועים"
+    },
+    {
+      "sha256": "eafc3f79f39c181fa29bb3992b443179357ada2ea5615646692b60b8365bb306",
+      "answer": "6 מטרים רבועים"
+    },
+    {
+      "sha256": "b3c7fe6d712fda482504a707616040e088f1485a2157c418349b91f40ab3f5ed",
+      "answer": "1 מטר רבוע"
+    },
+    {
+      "sha256": "c0d8d776a7bbdc3cf611837e47ff98143ae13128db49cb67927fce19a932ab93",
+      "answer": "4 מטרים"
     }
   ]
 }

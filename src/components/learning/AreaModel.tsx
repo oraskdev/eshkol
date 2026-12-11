@@ -17,7 +17,7 @@ export function AreaModel({ slug }: { slug: string }) {
   if (!Object.hasOwn(models, slug)) return null;
   const model = models[slug as keyof typeof models];
   return (
-    <figure className="area-model" lang="he" dir="rtl">
+    <figure className="area-model" data-model={slug} lang="he" dir="rtl">
       <div className="area-model-grid" dir="ltr" aria-hidden="true">
         {model.rows.map((length, row) => (
           <div className="area-model-row" key={row}>
