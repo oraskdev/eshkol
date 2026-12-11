@@ -145,3 +145,7 @@ Two new Hebrew calendars detail twenty verified date ranges, including MIT’s s
 ## December 11 course planning and private AI status
 
 Four Hebrew calendars cover forty registrar-verified date ranges. The private operations panel now identifies the source of each AI status timestamp. [Release, print checks and current inventory](KitaAlef-CAMPUS-PLANNING-CALENDARS-2026-12-11.md)
+
+## December 11 Grade 3 perimeter challenges
+
+Sixteen additional exercises extend two published lessons to twelve questions each, with missing-side problems, comparisons between area and perimeter, and worked solutions checked against the protected print files. [Release, print checks and current inventory](KitaAlef-GRADE-THREE-PERIMETER-EXTENSION-2026-12-11.md)
