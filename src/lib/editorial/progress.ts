@@ -1,4 +1,4 @@
-import { createHash } from "node:crypto";
+import { hasVerifiedWorksheetTask, workedTaskDigest } from "./verified-worksheet-tasks";
 import { measurementPractice } from "@/lib/learning/measurement-practice";
 import timeChecks from "../../../content/completion/time-practice-answers.json";
 import scaleChecks from "../../../content/completion/scale-practice-answers.json";
@@ -195,7 +195,11 @@ export async function editorialProgress() {
       if (task.prompt?.trim() && task.answer?.trim() && task.why?.trim()) {
         const normalized=task.prompt.normalize("NFC").replace(/^(בסיס|ביניים|יישום|העמקה) · /, "").replace(/\s+/g," ").trim();
         prompts.add(normalized);
-        if(reviewedSheets.has(worksheet.slug)||reviewedAnswers.get(worksheet.slug)?.[index]===task.answer.trim())verifiedPrompts.add(normalized);
+        if (
+          reviewedSheets.has(worksheet.slug) ||
+          reviewedAnswers.get(worksheet.slug)?.[index] === task.answer.trim() ||
+          hasVerifiedWorksheetTask(worksheet.slug, task)
+        ) verifiedPrompts.add(normalized);
       }
     }
   }
@@ -206,7 +210,7 @@ export async function editorialProgress() {
     for (const { prompt, answer, why } of measurementPractice(slug)) {
       const normalized = prompt.normalize("NFC").replace(/\s+/g, " ").trim();
       prompts.add(normalized);
-      const digest = createHash("sha256").update(JSON.stringify([prompt, answer, why])).digest("hex");
+      const digest = workedTaskDigest({ prompt, answer, why });
       if (accepted.has(digest)) verifiedPrompts.add(normalized);
     }
   }
