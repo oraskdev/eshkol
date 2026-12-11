@@ -161,3 +161,7 @@ Eight additional exercises extend two published lessons to twelve questions each
 ## December 11 library discovery
 
 The public directories use linked pages of up to 48 cards. Hebrew searches recognize grade, subject and worksheet intent. [Before and after measurements, live search checks and sitemap comparison](KitaAlef-LIBRARY-DISCOVERY-2026-12-11.md)
+
+## December 11 clock reading challenges
+
+Sixteen additional exercises cover analog clock readings and elapsed time. Both lessons offer an illustrated example with a keyboard-operated solution. [Release, print checks and current inventory](KitaAlef-CLOCK-READING-2026-12-11.md)
