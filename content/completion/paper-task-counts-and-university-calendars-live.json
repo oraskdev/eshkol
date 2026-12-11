@@ -1,0 +1,2223 @@
+{
+  "release": "268586b1320ec48d9f5c3237ac4cbf7c862f0378",
+  "render": {
+    "release": "268586b1320ec48d9f5c3237ac4cbf7c862f0378",
+    "id": "dep-dcdm3ls9v7es73a8b5eg",
+    "status": "live",
+    "finishedAt": "2026-12-11T02:53:20.327793Z",
+    "trigger": "new_commit"
+  },
+  "checkedUTC": "2026-12-11T02:54:06.472464+00:00",
+  "productionPR": "https://github.com/oraskdev/eshkol/pull/305",
+  "countPR": "https://github.com/oraskdev/eshkol/pull/301",
+  "calendarPR": "https://github.com/oraskdev/eshkol/pull/302",
+  "ci": [
+    {
+      "headRefOid": "6b55bace5f6e56c36f9901637ecc5237080af9eb",
+      "statusCheckRollup": [
+        {
+          "__typename": "CheckRun",
+          "completedAt": "2026-12-11T02:23:31Z",
+          "conclusion": "SUCCESS",
+          "detailsUrl": "https://github.com/oraskdev/eshkol/actions/runs/48695566527/job/149681681182",
+          "name": "chromium",
+          "startedAt": "2026-12-11T02:06:53Z",
+          "status": "COMPLETED",
+          "workflowName": "Public browsing and installed PWA"
+        }
+      ]
+    },
+    {
+      "headRefOid": "765da70fe9b09e2564b94d576dbc5dbd3beccec5",
+      "statusCheckRollup": [
+        {
+          "__typename": "CheckRun",
+          "completedAt": "2026-12-11T02:36:37Z",
+          "conclusion": "SUCCESS",
+          "detailsUrl": "https://github.com/oraskdev/eshkol/actions/runs/48697322333/job/149687768700",
+          "name": "chromium",
+          "startedAt": "2026-12-11T02:20:23Z",
+          "status": "COMPLETED",
+          "workflowName": "Public browsing and installed PWA"
+        }
+      ]
+    }
+  ],
+  "countsBefore": {
+    "guides": 2238,
+    "lessons": 2011,
+    "worksheets": 5553,
+    "workedExercises": 1793,
+    "detailedExplanations": 1003,
+    "calendarAndInstitutionPages": 249,
+    "games": 31,
+    "toolsAndGames": 301,
+    "calendarPages": 249,
+    "institutions": 56,
+    "healthyNewsSources": 115,
+    "publicPagesExcludingNews": 10371,
+    "reviewedIntents": 824,
+    "reviewedPhrases": 4739
+  },
+  "countsAfter": {
+    "guides": 2238,
+    "lessons": 2011,
+    "worksheets": 5553,
+    "workedExercises": 1953,
+    "detailedExplanations": 1003,
+    "calendarAndInstitutionPages": 252,
+    "games": 31,
+    "toolsAndGames": 301,
+    "calendarPages": 252,
+    "institutions": 56,
+    "healthyNewsSources": 115,
+    "publicPagesExcludingNews": 10374,
+    "reviewedIntents": 824,
+    "reviewedPhrases": 4739
+  },
+  "distinctPublicCanonicals": 10910,
+  "independentlyVerifiedTaskDigests": 160,
+  "verifiedWorksheets": 40,
+  "changeInDistinctVerifiedExercises": 160,
+  "taskReceiptManifest": "verified-worksheet-tasks.json",
+  "calendarPrimarySources": [
+    {
+      "slug": "edinburgh-teaching-blocks-exams-2026-27",
+      "officialPage": "https://semester-dates.ed.ac.uk/202627",
+      "sha256": "ed53036d741e06390bb553b44ca2a98c532b5a8926752b264721ca4ecb2a0366",
+      "periods": [
+        [
+          "2026-09-21",
+          "2026-10-23"
+        ],
+        [
+          "2026-10-26",
+          "2026-12-04"
+        ],
+        [
+          "2026-12-07",
+          "2026-12-08"
+        ],
+        [
+          "2026-12-09",
+          "2026-12-21"
+        ],
+        [
+          "2027-01-11",
+          "2027-02-12"
+        ],
+        [
+          "2027-02-15",
+          "2027-02-19"
+        ],
+        [
+          "2027-02-22",
+          "2027-04-02"
+        ],
+        [
+          "2027-04-05",
+          "2027-04-16"
+        ],
+        [
+          "2027-04-19",
+          "2027-04-23"
+        ],
+        [
+          "2027-04-26",
+          "2027-05-21"
+        ]
+      ]
+    },
+    {
+      "slug": "kings-london-teaching-assessments-2026-27",
+      "officialPage": "https://self-service.kcl.ac.uk/article/KA-01913/en-us",
+      "sha256": "e890ba4d0a65bfb438a2eaaa3a498543f7427df401a8de69d3d5e17d1a4a203b",
+      "periods": [
+        [
+          "2026-09-28",
+          "2026-12-11"
+        ],
+        [
+          "2026-12-14",
+          "2026-12-18"
+        ],
+        [
+          "2027-01-08",
+          "2027-01-22"
+        ],
+        [
+          "2027-01-22",
+          "2027-03-25"
+        ],
+        [
+          "2027-04-19",
+          "2027-05-07"
+        ],
+        [
+          "2027-05-10",
+          "2027-06-04"
+        ],
+        [
+          "2027-08-09",
+          "2027-08-20"
+        ]
+      ]
+    },
+    {
+      "slug": "sheffield-standard-semesters-2026-27",
+      "officialPage": "https://sheffield.ac.uk/about/dates/current-and-future-semester",
+      "sha256": "5113efb14a31f8ec7d99ed4ed015006dc2507a811acf6e15ade897303b03383f",
+      "periods": [
+        [
+          "2026-09-21",
+          "2026-09-26"
+        ],
+        [
+          "2026-09-28",
+          "2026-12-19"
+        ],
+        [
+          "2027-01-18",
+          "2027-02-06"
+        ],
+        [
+          "2027-02-08",
+          "2027-03-20"
+        ],
+        [
+          "2027-04-12",
+          "2027-06-12"
+        ]
+      ]
+    }
+  ],
+  "calendarDirectory": {
+    "day": "2026-12-11",
+    "release": "268586b1320ec48d9f5c3237ac4cbf7c862f0378",
+    "groups": {
+      "active": 102,
+      "upcomingOnly": 142,
+      "noActiveOrFuture": 8
+    },
+    "pages": [
+      {
+        "url": "https://kitaalef.com/calendars/edinburgh-teaching-blocks-exams-2026-27",
+        "dates": [
+          [
+            "2026-09-21",
+            "2026-10-23"
+          ],
+          [
+            "2026-10-26",
+            "2026-12-04"
+          ],
+          [
+            "2026-12-07",
+            "2026-12-08"
+          ],
+          [
+            "2026-12-09",
+            "2026-12-21"
+          ],
+          [
+            "2027-01-11",
+            "2027-02-12"
+          ],
+          [
+            "2027-02-15",
+            "2027-02-19"
+          ],
+          [
+            "2027-02-22",
+            "2027-04-02"
+          ],
+          [
+            "2027-04-05",
+            "2027-04-16"
+          ],
+          [
+            "2027-04-19",
+            "2027-04-23"
+          ],
+          [
+            "2027-04-26",
+            "2027-05-21"
+          ]
+        ],
+        "source": "https://semester-dates.ed.ac.uk/202627",
+        "sha256": "ed53036d741e06390bb553b44ca2a98c532b5a8926752b264721ca4ecb2a0366"
+      },
+      {
+        "url": "https://kitaalef.com/calendars/kings-london-teaching-assessments-2026-27",
+        "dates": [
+          [
+            "2026-09-28",
+            "2026-12-11"
+          ],
+          [
+            "2026-12-14",
+            "2026-12-18"
+          ],
+          [
+            "2027-01-08",
+            "2027-01-22"
+          ],
+          [
+            "2027-01-22",
+            "2027-03-25"
+          ],
+          [
+            "2027-04-19",
+            "2027-05-07"
+          ],
+          [
+            "2027-05-10",
+            "2027-06-04"
+          ],
+          [
+            "2027-08-09",
+            "2027-08-20"
+          ]
+        ],
+        "source": "https://self-service.kcl.ac.uk/article/KA-01913/en-us",
+        "sha256": "e890ba4d0a65bfb438a2eaaa3a498543f7427df401a8de69d3d5e17d1a4a203b"
+      },
+      {
+        "url": "https://kitaalef.com/calendars/sheffield-standard-semesters-2026-27",
+        "dates": [
+          [
+            "2026-09-21",
+            "2026-09-26"
+          ],
+          [
+            "2026-09-28",
+            "2026-12-19"
+          ],
+          [
+            "2027-01-18",
+            "2027-02-06"
+          ],
+          [
+            "2027-02-08",
+            "2027-03-20"
+          ],
+          [
+            "2027-04-12",
+            "2027-06-12"
+          ]
+        ],
+        "source": "https://sheffield.ac.uk/about/dates/current-and-future-semester",
+        "sha256": "5113efb14a31f8ec7d99ed4ed015006dc2507a811acf6e15ade897303b03383f"
+      }
+    ],
+    "checkedCalendars": 252,
+    "sitemapEntries": 253,
+    "allOutlooks": [
+      {
+        "slug": "huji-5787",
+        "active": 2,
+        "next": 1,
+        "nextStart": "2026-12-25"
+      },
+      {
+        "slug": "haifa-5787",
+        "active": 1,
+        "next": 1,
+        "nextStart": "2027-01-11"
+      },
+      {
+        "slug": "openu-5787",
+        "active": 1,
+        "next": 1,
+        "nextStart": "2027-01-22"
+      },
+      {
+        "slug": "mta-5787",
+        "active": 1,
+        "next": 1,
+        "nextStart": "2027-01-17"
+      },
+      {
+        "slug": "gordon-preparatory-30-5787",
+        "active": 0,
+        "next": 1,
+        "nextStart": "2027-01-21"
+      },
+      {
+        "slug": "gordon-semester-preparatory-5787",
+        "active": 0,
+        "next": 1,
+        "nextStart": "2027-01-13"
+      },
+      {
+        "slug": "shenkar-5787",
+        "active": 1,
+        "next": 1,
+        "nextStart": "2027-02-22"
+      },
+      {
+        "slug": "netanya-5787",
+        "active": 1,
+        "next": 1,
+        "nextStart": "2027-03-01"
+      },
+      {
+        "slug": "braude-5787",
+        "active": 1,
+        "next": 1,
+        "nextStart": "2027-02-02"
+      },
+      {
+        "slug": "west-galilee-5787",
+        "active": 1,
+        "next": 1,
+        "nextStart": "2027-02-08"
+      },
+      {
+        "slug": "oggen-core-5787",
+        "active": 0,
+        "next": 1,
+        "nextStart": "2027-01-19"
+      },
+      {
+        "slug": "smkb-practicum-5787",
+        "active": 0,
+        "next": 1,
+        "nextStart": "2026-12-27"
+      },
+      {
+        "slug": "bezalel-5787",
+        "active": 1,
+        "next": 1,
+        "nextStart": "2027-01-29"
+      },
+      {
+        "slug": "gordon-teaching-practice-5787",
+        "active": 0,
+        "next": 1,
+        "nextStart": "2026-12-13"
+      },
+      {
+        "slug": "oranim-5787",
+        "active": 0,
+        "next": 1,
+        "nextStart": "2027-01-15"
+      },
+      {
+        "slug": "hit-special-exams-5787",
+        "active": 0,
+        "next": 1,
+        "nextStart": "2027-03-22"
+      },
+      {
+        "slug": "tel-hai-5787",
+        "active": 0,
+        "next": 1,
+        "nextStart": "2027-01-26"
+      },
+      {
+        "slug": "colman-academic-5787",
+        "active": 1,
+        "next": 1,
+        "nextStart": "2027-01-31"
+      },
+      {
+        "slug": "achva-5787",
+        "active": 1,
+        "next": 1,
+        "nextStart": "2026-12-20"
+      },
+      {
+        "slug": "psychometric-test-2027",
+        "active": 0,
+        "next": 1,
+        "nextStart": "2027-02-10"
+      },
+      {
+        "slug": "ariel-5787",
+        "active": 1,
+        "next": 1,
+        "nextStart": "2027-01-10"
+      },
+      {
+        "slug": "ariel-preacademic-5787",
+        "active": 5,
+        "next": 2,
+        "nextStart": "2027-05-02"
+      },
+      {
+        "slug": "ruppin-5787",
+        "active": 1,
+        "next": 1,
+        "nextStart": "2027-01-18"
+      },
+      {
+        "slug": "ashkelon-5787",
+        "active": 0,
+        "next": 1,
+        "nextStart": "2027-01-22"
+      },
+      {
+        "slug": "biu-torah-institute-5787",
+        "active": 1,
+        "next": 1,
+        "nextStart": "2027-01-18"
+      },
+      {
+        "slug": "tau-study-abroad-5787",
+        "active": 1,
+        "next": 1,
+        "nextStart": "2026-12-20"
+      },
+      {
+        "slug": "rothberg-undergraduate-5787",
+        "active": 0,
+        "next": 1,
+        "nextStart": "2027-02-02"
+      },
+      {
+        "slug": "rothberg-graduate-5787",
+        "active": 0,
+        "next": 1,
+        "nextStart": "2027-01-17"
+      },
+      {
+        "slug": "rothberg-spring-housing-5787",
+        "active": 0,
+        "next": 1,
+        "nextStart": "2027-01-02"
+      },
+      {
+        "slug": "ganei-tikva-aftercare-5787",
+        "active": 0,
+        "next": 1,
+        "nextStart": "2027-03-23"
+      },
+      {
+        "slug": "bgu-5787",
+        "active": 0,
+        "next": 1,
+        "nextStart": "2027-01-17"
+      },
+      {
+        "slug": "bgu-5788",
+        "active": 0,
+        "next": 1,
+        "nextStart": "2027-10-31"
+      },
+      {
+        "slug": "reichman-5787",
+        "active": 1,
+        "next": 1,
+        "nextStart": "2027-01-17"
+      },
+      {
+        "slug": "reichman-exchange-5787",
+        "active": 0,
+        "next": 1,
+        "nextStart": "2027-01-17"
+      },
+      {
+        "slug": "reichman-summer-programs-5787",
+        "active": 0,
+        "next": 3,
+        "nextStart": "2027-07-25"
+      },
+      {
+        "slug": "technion-5787",
+        "active": 1,
+        "next": 1,
+        "nextStart": "2027-02-02"
+      },
+      {
+        "slug": "ginot-hair-gardens-5787",
+        "active": 0,
+        "next": 1,
+        "nextStart": "2027-03-23"
+      },
+      {
+        "slug": "weizmann-5787",
+        "active": 1,
+        "next": 1,
+        "nextStart": "2027-01-17"
+      },
+      {
+        "slug": "weizmann-physics-first-year-5787",
+        "active": 1,
+        "next": 1,
+        "nextStart": "2027-01-17"
+      },
+      {
+        "slug": "weizmann-laboratory-rotations-5787",
+        "active": 1,
+        "next": 1,
+        "nextStart": "2027-01-03"
+      },
+      {
+        "slug": "rothschild-weizmann-5787",
+        "active": 1,
+        "next": 1,
+        "nextStart": "2027-02-02"
+      },
+      {
+        "slug": "aisj-5787",
+        "active": 0,
+        "next": 1,
+        "nextStart": "2026-12-18"
+      },
+      {
+        "slug": "rosh-haayin-aftercare-5787",
+        "active": 0,
+        "next": 1,
+        "nextStart": "2027-03-23"
+      },
+      {
+        "slug": "levinsky-wingate-5787",
+        "active": 0,
+        "next": 1,
+        "nextStart": "2026-12-20"
+      },
+      {
+        "slug": "herzog-undergraduate-5787",
+        "active": 0,
+        "next": 1,
+        "nextStart": "2026-12-13"
+      },
+      {
+        "slug": "herzog-oral-law-sundays-5787",
+        "active": 0,
+        "next": 1,
+        "nextStart": "2026-12-27"
+      },
+      {
+        "slug": "herzog-special-education-sundays-5787",
+        "active": 0,
+        "next": 1,
+        "nextStart": "2027-01-10"
+      },
+      {
+        "slug": "west-galilee-management-economics-5787",
+        "active": 1,
+        "next": 1,
+        "nextStart": "2027-02-08"
+      },
+      {
+        "slug": "tau-spring-bidding-5787",
+        "active": 0,
+        "next": 1,
+        "nextStart": "2027-02-10"
+      },
+      {
+        "slug": "tau-arts-course-changes-5787",
+        "active": 0,
+        "next": 1,
+        "nextStart": "2027-03-09"
+      },
+      {
+        "slug": "idea-tau-selection-2027",
+        "active": 0,
+        "next": 1,
+        "nextStart": "2027-01-17"
+      },
+      {
+        "slug": "odyssey-bgu-selection-2027",
+        "active": 0,
+        "next": 1,
+        "nextStart": "2027-01-10"
+      },
+      {
+        "slug": "odyssey-tau-registration-2027",
+        "active": 0,
+        "next": 1,
+        "nextStart": "2026-12-13"
+      },
+      {
+        "slug": "tabeetha-jaffa-5787",
+        "active": 0,
+        "next": 1,
+        "nextStart": "2026-12-23"
+      },
+      {
+        "slug": "jerusalem-american-international-5787",
+        "active": 0,
+        "next": 1,
+        "nextStart": "2026-12-21"
+      },
+      {
+        "slug": "odyssey-technion-selection-2027",
+        "active": 1,
+        "next": 1,
+        "nextStart": "2027-01-22"
+      },
+      {
+        "slug": "odyssey-huji-selection-2027",
+        "active": 1,
+        "next": 1,
+        "nextStart": "2026-12-21"
+      },
+      {
+        "slug": "azrieli-mahar-5787",
+        "active": 0,
+        "next": 1,
+        "nextStart": "2027-01-13"
+      },
+      {
+        "slug": "openu-spring-enrollment-2027",
+        "active": 1,
+        "next": 1,
+        "nextStart": "2026-12-30"
+      },
+      {
+        "slug": "openu-summer-enrollment-2027",
+        "active": 0,
+        "next": 2,
+        "nextStart": "2027-03-21"
+      },
+      {
+        "slug": "marc-chagall-school-5787",
+        "active": 0,
+        "next": 1,
+        "nextStart": "2026-12-18"
+      },
+      {
+        "slug": "alpha-technion-milestones-2027",
+        "active": 1,
+        "next": 1,
+        "nextStart": "2027-01-22"
+      },
+      {
+        "slug": "first-lego-challenge-2027",
+        "active": 0,
+        "next": 1,
+        "nextStart": "2027-01-25"
+      },
+      {
+        "slug": "first-tech-challenge-2027",
+        "active": 0,
+        "next": 1,
+        "nextStart": "2026-12-21"
+      },
+      {
+        "slug": "first-district-robotics-2027",
+        "active": 0,
+        "next": 1,
+        "nextStart": "2027-03-01"
+      },
+      {
+        "slug": "physics-safe-tournament-5787",
+        "active": 0,
+        "next": 1,
+        "nextStart": "2027-04-14"
+      },
+      {
+        "slug": "haifa-international-study-2027",
+        "active": 0,
+        "next": 1,
+        "nextStart": "2027-02-28"
+      },
+      {
+        "slug": "haifa-hebrew-intensives-2027",
+        "active": 0,
+        "next": 1,
+        "nextStart": "2027-02-01"
+      },
+      {
+        "slug": "professional-bookkeeping-exams-2027",
+        "active": 0,
+        "next": 1,
+        "nextStart": "2027-03-01"
+      },
+      {
+        "slug": "professional-wage-auditor-exams-2027",
+        "active": 0,
+        "next": 1,
+        "nextStart": "2027-03-16"
+      },
+      {
+        "slug": "professional-chef-exams-2027",
+        "active": 0,
+        "next": 1,
+        "nextStart": "2027-06-08"
+      },
+      {
+        "slug": "professional-chief-electrician-exams-2027",
+        "active": 0,
+        "next": 1,
+        "nextStart": "2027-03-07"
+      },
+      {
+        "slug": "professional-driving-teacher-exams-2027",
+        "active": 0,
+        "next": 1,
+        "nextStart": "2027-02-03"
+      },
+      {
+        "slug": "tel-aviv-aftercare-5787",
+        "active": 0,
+        "next": 1,
+        "nextStart": "2027-03-23"
+      },
+      {
+        "slug": "adler-parent-education-5787",
+        "active": 1,
+        "next": 1,
+        "nextStart": "2027-03-23"
+      },
+      {
+        "slug": "jerusalem-seminary-academic-5787",
+        "active": 1,
+        "next": 1,
+        "nextStart": "2027-01-10"
+      },
+      {
+        "slug": "jerusalem-music-dance-5787",
+        "active": 0,
+        "next": 1,
+        "nextStart": "2027-01-24"
+      },
+      {
+        "slug": "jamd-eastern-music-5787",
+        "active": 0,
+        "next": 1,
+        "nextStart": "2026-12-24"
+      },
+      {
+        "slug": "david-yellin-teacher-training-5787",
+        "active": 0,
+        "next": 1,
+        "nextStart": "2027-03-23"
+      },
+      {
+        "slug": "sapir-academic-year-5787",
+        "active": 0,
+        "next": 1,
+        "nextStart": "2027-01-15"
+      },
+      {
+        "slug": "sapir-practical-engineers-5787",
+        "active": 0,
+        "next": 1,
+        "nextStart": "2027-01-22"
+      },
+      {
+        "slug": "sce-engineering-cohorts-5787",
+        "active": 1,
+        "next": 1,
+        "nextStart": "2027-01-17"
+      },
+      {
+        "slug": "gordon-graduate-departments-5787",
+        "active": 0,
+        "next": 1,
+        "nextStart": "2027-01-10"
+      },
+      {
+        "slug": "smkb-advanced-learning-5787",
+        "active": 0,
+        "next": 1,
+        "nextStart": "2027-01-15"
+      },
+      {
+        "slug": "arab-college-haifa-5787",
+        "active": 0,
+        "next": 1,
+        "nextStart": "2027-01-10"
+      },
+      {
+        "slug": "kaye-college-education-5787",
+        "active": 0,
+        "next": 1,
+        "nextStart": "2027-01-10"
+      },
+      {
+        "slug": "shaarei-mada-mishpat-5787",
+        "active": 1,
+        "next": 1,
+        "nextStart": "2027-02-07"
+      },
+      {
+        "slug": "byu-jerusalem-study-2027",
+        "active": 0,
+        "next": 1,
+        "nextStart": "2027-01-04"
+      },
+      {
+        "slug": "hemdat-academic-education-5787",
+        "active": 1,
+        "next": 1,
+        "nextStart": "2027-01-24"
+      },
+      {
+        "slug": "shaanan-academic-5787",
+        "active": 0,
+        "next": 1,
+        "nextStart": "2027-01-03"
+      },
+      {
+        "slug": "rishon-aftercare-operating-year-5787",
+        "active": 0,
+        "next": 1,
+        "nextStart": "2027-04-20"
+      },
+      {
+        "slug": "south-netanya-aftercare-5787",
+        "active": 0,
+        "next": 1,
+        "nextStart": "2027-04-29"
+      },
+      {
+        "slug": "colman-academic-year-5787",
+        "active": 1,
+        "next": 1,
+        "nextStart": "2027-01-31"
+      },
+      {
+        "slug": "colman-bnei-brak-5787",
+        "active": 1,
+        "next": 1,
+        "nextStart": "2027-03-07"
+      },
+      {
+        "slug": "jewish-daycare-5787",
+        "active": 1,
+        "next": 1,
+        "nextStart": "2027-03-23"
+      },
+      {
+        "slug": "bagrut-winter-2027",
+        "active": 0,
+        "next": 1,
+        "nextStart": "2026-12-28"
+      },
+      {
+        "slug": "bagrut-summer-2027-humanities",
+        "active": 0,
+        "next": 1,
+        "nextStart": "2027-05-05"
+      },
+      {
+        "slug": "bagrut-summer-2027-math-science",
+        "active": 0,
+        "next": 1,
+        "nextStart": "2027-05-26"
+      },
+      {
+        "slug": "bagrut-summer-2027-moed-b",
+        "active": 0,
+        "next": 1,
+        "nextStart": "2027-07-01"
+      },
+      {
+        "slug": "bagrut-accommodations-deadlines-5787",
+        "active": 0,
+        "next": 1,
+        "nextStart": "2026-12-20"
+      },
+      {
+        "slug": "ono-nursing-5787",
+        "active": 1,
+        "next": 1,
+        "nextStart": "2027-02-07"
+      },
+      {
+        "slug": "ono-communication-disorders-5787",
+        "active": 3,
+        "next": 1,
+        "nextStart": "2027-01-31"
+      },
+      {
+        "slug": "ono-occupational-therapy-5787",
+        "active": 3,
+        "next": 2,
+        "nextStart": "2027-01-17"
+      },
+      {
+        "slug": "ono-sports-therapy-5787",
+        "active": 1,
+        "next": 1,
+        "nextStart": "2027-01-31"
+      },
+      {
+        "slug": "ono-mba-trimesters-5787",
+        "active": 1,
+        "next": 1,
+        "nextStart": "2027-01-10"
+      },
+      {
+        "slug": "ono-msc-data-analysis-5787",
+        "active": 1,
+        "next": 1,
+        "nextStart": "2027-02-07"
+      },
+      {
+        "slug": "ono-rehabilitation-health-ma-5787",
+        "active": 1,
+        "next": 1,
+        "nextStart": "2027-01-31"
+      },
+      {
+        "slug": "ono-business-law-education-5787",
+        "active": 1,
+        "next": 1,
+        "nextStart": "2027-01-31"
+      },
+      {
+        "slug": "ono-art-therapy-5787",
+        "active": 2,
+        "next": 1,
+        "nextStart": "2027-01-31"
+      },
+      {
+        "slug": "tau-liberal-arts-5787",
+        "active": 1,
+        "next": 1,
+        "nextStart": "2027-01-20"
+      },
+      {
+        "slug": "tau-cyber-politics-5787",
+        "active": 1,
+        "next": 1,
+        "nextStart": "2027-03-04"
+      },
+      {
+        "slug": "tau-security-diplomacy-5787",
+        "active": 1,
+        "next": 1,
+        "nextStart": "2027-02-22"
+      },
+      {
+        "slug": "tau-conflict-resolution-5787",
+        "active": 1,
+        "next": 1,
+        "nextStart": "2027-01-18"
+      },
+      {
+        "slug": "azrieli-jce-academic-5787",
+        "active": 0,
+        "next": 1,
+        "nextStart": "2026-12-25"
+      },
+      {
+        "slug": "shalem-academic-5787",
+        "active": 0,
+        "next": 1,
+        "nextStart": "2027-01-12"
+      },
+      {
+        "slug": "ramat-gan-college-5787",
+        "active": 0,
+        "next": 1,
+        "nextStart": "2027-01-22"
+      },
+      {
+        "slug": "biu-preacademic-5787",
+        "active": 1,
+        "next": 1,
+        "nextStart": "2026-12-20"
+      },
+      {
+        "slug": "biu-certificate-studies-5787",
+        "active": 0,
+        "next": 1,
+        "nextStart": "2026-12-20"
+      },
+      {
+        "slug": "touro-israel-spring-2027",
+        "active": 0,
+        "next": 2,
+        "nextStart": "2027-01-10"
+      },
+      {
+        "slug": "huji-holidays-fasts-5787",
+        "active": 0,
+        "next": 1,
+        "nextStart": "2026-12-20"
+      },
+      {
+        "slug": "hit-academic-5787",
+        "active": 0,
+        "next": 1,
+        "nextStart": "2027-01-17"
+      },
+      {
+        "slug": "technion-holidays-5787",
+        "active": 1,
+        "next": 1,
+        "nextStart": "2026-12-20"
+      },
+      {
+        "slug": "moe-technological-colleges-5787",
+        "active": 0,
+        "next": 1,
+        "nextStart": "2027-03-15"
+      },
+      {
+        "slug": "technion-ceremonies-5787",
+        "active": 0,
+        "next": 1,
+        "nextStart": "2027-01-25"
+      },
+      {
+        "slug": "huji-admissions-2027",
+        "active": 0,
+        "next": 1,
+        "nextStart": "2027-01-03"
+      },
+      {
+        "slug": "technion-spring-admissions-2027",
+        "active": 0,
+        "next": 1,
+        "nextStart": "2027-01-28"
+      },
+      {
+        "slug": "haifa-design-admissions-2027",
+        "active": 0,
+        "next": 1,
+        "nextStart": "2027-02-23"
+      },
+      {
+        "slug": "haifa-spring-entry-2027",
+        "active": 0,
+        "next": 1,
+        "nextStart": "2027-02-22"
+      },
+      {
+        "slug": "tau-dentistry-year3-5787",
+        "active": 1,
+        "next": 1,
+        "nextStart": "2027-01-17"
+      },
+      {
+        "slug": "tau-dentistry-clinical-5787",
+        "active": 1,
+        "next": 1,
+        "nextStart": "2027-01-24"
+      },
+      {
+        "slug": "tau-language-exams-5787",
+        "active": 0,
+        "next": 2,
+        "nextStart": "2027-01-15"
+      },
+      {
+        "slug": "rothberg-international-ba-5787",
+        "active": 2,
+        "next": 1,
+        "nextStart": "2026-12-25"
+      },
+      {
+        "slug": "huji-5788",
+        "active": 0,
+        "next": 1,
+        "nextStart": "2027-10-26"
+      },
+      {
+        "slug": "haifa-5788",
+        "active": 0,
+        "next": 1,
+        "nextStart": "2027-10-31"
+      },
+      {
+        "slug": "rothberg-international-ba-5788",
+        "active": 0,
+        "next": 1,
+        "nextStart": "2027-09-13"
+      },
+      {
+        "slug": "rothberg-undergraduate-5788",
+        "active": 0,
+        "next": 1,
+        "nextStart": "2027-07-26"
+      },
+      {
+        "slug": "rothberg-graduate-5788",
+        "active": 0,
+        "next": 1,
+        "nextStart": "2027-06-14"
+      },
+      {
+        "slug": "openu-admin-staff-holidays-2027",
+        "active": 0,
+        "next": 1,
+        "nextStart": "2027-03-08"
+      },
+      {
+        "slug": "afeka-5787",
+        "active": 1,
+        "next": 1,
+        "nextStart": "2027-01-24"
+      },
+      {
+        "slug": "peres-5787",
+        "active": 0,
+        "next": 1,
+        "nextStart": "2027-01-24"
+      },
+      {
+        "slug": "peres-nutrition-5787",
+        "active": 0,
+        "next": 1,
+        "nextStart": "2027-01-24"
+      },
+      {
+        "slug": "tau-faith-holidays-5787",
+        "active": 0,
+        "next": 1,
+        "nextStart": "2026-12-24"
+      },
+      {
+        "slug": "openu-autumn-enrollment-2027",
+        "active": 0,
+        "next": 1,
+        "nextStart": "2027-01-22"
+      },
+      {
+        "slug": "tau-girls-science-excellence-2027",
+        "active": 0,
+        "next": 1,
+        "nextStart": "2026-12-27"
+      },
+      {
+        "slug": "openu-final-exams-5787",
+        "active": 0,
+        "next": 1,
+        "nextStart": "2027-01-26"
+      },
+      {
+        "slug": "technion-mechina-5787",
+        "active": 0,
+        "next": 1,
+        "nextStart": "2027-05-19"
+      },
+      {
+        "slug": "technion-mechanics-placement-5787",
+        "active": 1,
+        "next": 1,
+        "nextStart": "2027-01-07"
+      },
+      {
+        "slug": "technion-yael-course-2027",
+        "active": 0,
+        "next": 1,
+        "nextStart": "2027-05-23"
+      },
+      {
+        "slug": "technion-ofek-5787",
+        "active": 0,
+        "next": 1,
+        "nextStart": "2026-12-22"
+      },
+      {
+        "slug": "huji-alpha-selection-2027",
+        "active": 0,
+        "next": 1,
+        "nextStart": "2027-01-03"
+      },
+      {
+        "slug": "huji-idea-selection-2027",
+        "active": 0,
+        "next": 1,
+        "nextStart": "2027-01-03"
+      },
+      {
+        "slug": "technion-medicine-admissions-5787",
+        "active": 0,
+        "next": 0,
+        "nextStart": null
+      },
+      {
+        "slug": "haifa-entrance-exams-5787",
+        "active": 0,
+        "next": 0,
+        "nextStart": null
+      },
+      {
+        "slug": "haifa-health-welfare-registration-5787",
+        "active": 0,
+        "next": 0,
+        "nextStart": null
+      },
+      {
+        "slug": "haifa-undergraduate-registration-5787",
+        "active": 0,
+        "next": 0,
+        "nextStart": null
+      },
+      {
+        "slug": "haifa-graduate-social-sciences-registration-5787",
+        "active": 0,
+        "next": 0,
+        "nextStart": null
+      },
+      {
+        "slug": "haifa-graduate-education-registration-5787",
+        "active": 0,
+        "next": 0,
+        "nextStart": null
+      },
+      {
+        "slug": "haifa-graduate-health-welfare-registration-5787",
+        "active": 0,
+        "next": 0,
+        "nextStart": null
+      },
+      {
+        "slug": "bagrut-simulations-5787",
+        "active": 0,
+        "next": 1,
+        "nextStart": "2027-01-26"
+      },
+      {
+        "slug": "bagrut-oral-languages-5787",
+        "active": 2,
+        "next": 1,
+        "nextStart": "2027-02-24"
+      },
+      {
+        "slug": "weizmann-msc-applications-2027",
+        "active": 0,
+        "next": 1,
+        "nextStart": "2027-02-28"
+      },
+      {
+        "slug": "weizmann-life-sciences-phd-interviews-5787",
+        "active": 0,
+        "next": 1,
+        "nextStart": "2026-12-31"
+      },
+      {
+        "slug": "weizmann-md-phd-admissions-2027",
+        "active": 0,
+        "next": 1,
+        "nextStart": "2027-01-03"
+      },
+      {
+        "slug": "csc-jewish-holidays-2027",
+        "active": 0,
+        "next": 1,
+        "nextStart": "2027-03-23"
+      },
+      {
+        "slug": "csc-druze-holidays-2027",
+        "active": 0,
+        "next": 1,
+        "nextStart": "2027-01-24"
+      },
+      {
+        "slug": "csc-muslim-holidays-2027",
+        "active": 0,
+        "next": 1,
+        "nextStart": "2027-01-06"
+      },
+      {
+        "slug": "csc-catholic-protestant-holidays-2027",
+        "active": 0,
+        "next": 1,
+        "nextStart": "2027-01-01"
+      },
+      {
+        "slug": "csc-orthodox-armenian-holidays-2027",
+        "active": 0,
+        "next": 1,
+        "nextStart": "2027-01-06"
+      },
+      {
+        "slug": "technion-international-semesters-5787",
+        "active": 1,
+        "next": 1,
+        "nextStart": "2027-02-05"
+      },
+      {
+        "slug": "bgu-semester-program-5787",
+        "active": 1,
+        "next": 1,
+        "nextStart": "2027-01-17"
+      },
+      {
+        "slug": "bgu-summer-programs-2027",
+        "active": 0,
+        "next": 1,
+        "nextStart": "2027-05-15"
+      },
+      {
+        "slug": "tau-summer-research-internship-2027",
+        "active": 0,
+        "next": 1,
+        "nextStart": "2027-06-02"
+      },
+      {
+        "slug": "tau-hebrew-ulpans-2027",
+        "active": 1,
+        "next": 1,
+        "nextStart": "2026-12-20"
+      },
+      {
+        "slug": "bagrut-school-reporting-5787",
+        "active": 4,
+        "next": 1,
+        "nextStart": "2026-12-13"
+      },
+      {
+        "slug": "bagrut-olim-translated-winter-2027",
+        "active": 0,
+        "next": 1,
+        "nextStart": "2026-12-28"
+      },
+      {
+        "slug": "rothberg-preparatory-5787",
+        "active": 1,
+        "next": 1,
+        "nextStart": "2026-12-25"
+      },
+      {
+        "slug": "rothberg-preparatory-5788",
+        "active": 0,
+        "next": 1,
+        "nextStart": "2027-07-26"
+      },
+      {
+        "slug": "rothberg-summer-courses-2027",
+        "active": 0,
+        "next": 1,
+        "nextStart": "2027-06-14"
+      },
+      {
+        "slug": "weizmann-kupcinet-getz-2027",
+        "active": 0,
+        "next": 1,
+        "nextStart": "2026-12-20"
+      },
+      {
+        "slug": "technion-staff-holidays-5787",
+        "active": 0,
+        "next": 1,
+        "nextStart": "2027-03-23"
+      },
+      {
+        "slug": "rabbinate-exams-cheshvan-5787",
+        "active": 0,
+        "next": 0,
+        "nextStart": null
+      },
+      {
+        "slug": "huji-conflict-research-ma-5787",
+        "active": 1,
+        "next": 1,
+        "nextStart": "2026-12-25"
+      },
+      {
+        "slug": "coller-mba-exchange-5787",
+        "active": 1,
+        "next": 2,
+        "nextStart": "2027-03-09"
+      },
+      {
+        "slug": "juc-fall-2026",
+        "active": 1,
+        "next": 0,
+        "nextStart": null
+      },
+      {
+        "slug": "student-authority-taka-5787",
+        "active": 2,
+        "next": 1,
+        "nextStart": "2027-01-24"
+      },
+      {
+        "slug": "professional-accessibility-exams-2027",
+        "active": 0,
+        "next": 2,
+        "nextStart": "2027-06-15"
+      },
+      {
+        "slug": "mahat-software-engineering-spring-2027",
+        "active": 1,
+        "next": 1,
+        "nextStart": "2027-02-07"
+      },
+      {
+        "slug": "mahat-civil-engineering-spring-2027",
+        "active": 1,
+        "next": 1,
+        "nextStart": "2027-02-07"
+      },
+      {
+        "slug": "mahat-control-automation-spring-2027",
+        "active": 1,
+        "next": 1,
+        "nextStart": "2027-02-07"
+      },
+      {
+        "slug": "mahat-mechanical-engineering-spring-2027",
+        "active": 1,
+        "next": 1,
+        "nextStart": "2027-02-07"
+      },
+      {
+        "slug": "mahat-automotive-engineering-spring-2027",
+        "active": 1,
+        "next": 1,
+        "nextStart": "2027-02-07"
+      },
+      {
+        "slug": "mahat-electrical-engineering-spring-2027",
+        "active": 1,
+        "next": 1,
+        "nextStart": "2027-02-07"
+      },
+      {
+        "slug": "mahat-industrial-management-spring-2027",
+        "active": 1,
+        "next": 1,
+        "nextStart": "2027-02-07"
+      },
+      {
+        "slug": "mahat-architecture-interior-design-spring-2027",
+        "active": 1,
+        "next": 1,
+        "nextStart": "2027-02-07"
+      },
+      {
+        "slug": "mahat-electronics-engineering-spring-2027",
+        "active": 1,
+        "next": 1,
+        "nextStart": "2027-02-07"
+      },
+      {
+        "slug": "mahat-technological-mechina-spring-2027",
+        "active": 1,
+        "next": 1,
+        "nextStart": "2027-02-07"
+      },
+      {
+        "slug": "yvc-5787",
+        "active": 0,
+        "next": 1,
+        "nextStart": "2027-01-10"
+      },
+      {
+        "slug": "yvc-summer-groups-5787",
+        "active": 0,
+        "next": 1,
+        "nextStart": "2027-07-08"
+      },
+      {
+        "slug": "yvc-ceremonies-5787",
+        "active": 0,
+        "next": 1,
+        "nextStart": "2027-03-08"
+      },
+      {
+        "slug": "pardes-beit-midrash-5787",
+        "active": 1,
+        "next": 1,
+        "nextStart": "2026-12-28"
+      },
+      {
+        "slug": "pardes-beit-midrash-5788",
+        "active": 0,
+        "next": 1,
+        "nextStart": "2027-08-15"
+      },
+      {
+        "slug": "lookstein-mekorot-5787",
+        "active": 1,
+        "next": 1,
+        "nextStart": "2027-02-28"
+      },
+      {
+        "slug": "tau-international-degrees-5787",
+        "active": 0,
+        "next": 1,
+        "nextStart": "2027-01-17"
+      },
+      {
+        "slug": "tau-name-your-hero-essay-contest-5787",
+        "active": 1,
+        "next": 1,
+        "nextStart": "2027-02-22"
+      },
+      {
+        "slug": "fulbright-israel-postdoc-2027",
+        "active": 0,
+        "next": 1,
+        "nextStart": "2027-02-16"
+      },
+      {
+        "slug": "azrieli-international-postdoc-2027",
+        "active": 0,
+        "next": 1,
+        "nextStart": "2027-03-31"
+      },
+      {
+        "slug": "rothberg-hebrew-housing-5787",
+        "active": 0,
+        "next": 1,
+        "nextStart": "2027-01-17"
+      },
+      {
+        "slug": "aardvark-gap-year-5787",
+        "active": 0,
+        "next": 2,
+        "nextStart": "2026-12-24"
+      },
+      {
+        "slug": "moe-olympiad-biology-chemistry-2027",
+        "active": 0,
+        "next": 1,
+        "nextStart": "2027-02-18"
+      },
+      {
+        "slug": "moe-olympiad-cs-math-2027",
+        "active": 0,
+        "next": 1,
+        "nextStart": "2027-02-08"
+      },
+      {
+        "slug": "moe-olympiad-physics-young-team-2027",
+        "active": 0,
+        "next": 1,
+        "nextStart": "2027-02-11"
+      },
+      {
+        "slug": "biu-security-mashan-yr1-5787",
+        "active": 1,
+        "next": 1,
+        "nextStart": "2026-12-27"
+      },
+      {
+        "slug": "biu-security-nitzavim-yr2-5787",
+        "active": 1,
+        "next": 1,
+        "nextStart": "2027-01-20"
+      },
+      {
+        "slug": "biu-security-tzofen-yr1-5787",
+        "active": 1,
+        "next": 1,
+        "nextStart": "2026-12-27"
+      },
+      {
+        "slug": "ron-vardi-gifted-grade6-5787",
+        "active": 0,
+        "next": 1,
+        "nextStart": "2026-12-15"
+      },
+      {
+        "slug": "ron-vardi-gifted-grade4-5787",
+        "active": 1,
+        "next": 1,
+        "nextStart": "2026-12-17"
+      },
+      {
+        "slug": "technion-math-placement-courses-5787",
+        "active": 0,
+        "next": 1,
+        "nextStart": "2026-12-30"
+      },
+      {
+        "slug": "bgu-haredi-mechina-5787",
+        "active": 1,
+        "next": 1,
+        "nextStart": "2027-01-15"
+      },
+      {
+        "slug": "rama-tnufa-elementary-5787",
+        "active": 0,
+        "next": 1,
+        "nextStart": "2026-12-16"
+      },
+      {
+        "slug": "rama-tnufa-grade9-5787",
+        "active": 0,
+        "next": 1,
+        "nextStart": "2027-01-12"
+      },
+      {
+        "slug": "rama-surveys-5787",
+        "active": 2,
+        "next": 1,
+        "nextStart": "2027-01-03"
+      },
+      {
+        "slug": "moe-gifted-identification-5787",
+        "active": 0,
+        "next": 1,
+        "nextStart": "2026-12-22"
+      },
+      {
+        "slug": "moe-gifted-retest-5787",
+        "active": 1,
+        "next": 1,
+        "nextStart": "2027-02-03"
+      },
+      {
+        "slug": "mahat-hvac-chemical-sound-spring-2027",
+        "active": 1,
+        "next": 1,
+        "nextStart": "2027-02-07"
+      },
+      {
+        "slug": "moe-startcup-2027",
+        "active": 1,
+        "next": 1,
+        "nextStart": "2026-12-14"
+      },
+      {
+        "slug": "moe-star-challenge-math-5787",
+        "active": 0,
+        "next": 1,
+        "nextStart": "2027-01-18"
+      },
+      {
+        "slug": "moe-biotech-olympiad-2027",
+        "active": 0,
+        "next": 1,
+        "nextStart": "2026-12-15"
+      },
+      {
+        "slug": "moe-science-tech-middle-school-events-5787",
+        "active": 0,
+        "next": 1,
+        "nextStart": "2027-01-15"
+      },
+      {
+        "slug": "tau-medical-innovation-technology-5787",
+        "active": 1,
+        "next": 1,
+        "nextStart": "2027-03-03"
+      },
+      {
+        "slug": "young-scientists-bloomfield-2027",
+        "active": 0,
+        "next": 1,
+        "nextStart": "2026-12-31"
+      },
+      {
+        "slug": "nite-mitam-2027",
+        "active": 0,
+        "next": 2,
+        "nextStart": "2027-09-01"
+      },
+      {
+        "slug": "openu-preparation-workshops-5787",
+        "active": 2,
+        "next": 1,
+        "nextStart": "2027-03-07"
+      },
+      {
+        "slug": "cambridge-undergraduate-terms-2026-27",
+        "active": 1,
+        "next": 1,
+        "nextStart": "2027-01-05"
+      },
+      {
+        "slug": "warwick-campus-terms-2026-27",
+        "active": 1,
+        "next": 1,
+        "nextStart": "2027-01-11"
+      },
+      {
+        "slug": "bath-january-masters-2027",
+        "active": 0,
+        "next": 1,
+        "nextStart": "2027-01-29"
+      },
+      {
+        "slug": "oxford-full-term-2026-27",
+        "active": 1,
+        "next": 1,
+        "nextStart": "2027-01-07"
+      },
+      {
+        "slug": "ucl-teaching-terms-2026-27",
+        "active": 1,
+        "next": 1,
+        "nextStart": "2027-01-11"
+      },
+      {
+        "slug": "york-semesters-and-vacations-2026-27",
+        "active": 1,
+        "next": 1,
+        "nextStart": "2026-12-19"
+      },
+      {
+        "slug": "lse-terms-and-january-exams-2026-27",
+        "active": 1,
+        "next": 1,
+        "nextStart": "2026-12-14"
+      },
+      {
+        "slug": "leeds-teaching-and-assessments-2026-27",
+        "active": 1,
+        "next": 1,
+        "nextStart": "2027-01-11"
+      },
+      {
+        "slug": "bristol-assessment-and-reassessment-2026-27",
+        "active": 1,
+        "next": 1,
+        "nextStart": "2026-12-14"
+      },
+      {
+        "slug": "tau-5787",
+        "active": 1,
+        "next": 1,
+        "nextStart": "2027-01-19"
+      },
+      {
+        "slug": "tau-5788",
+        "active": 0,
+        "next": 1,
+        "nextStart": "2027-10-31"
+      },
+      {
+        "slug": "bar-ilan-5787",
+        "active": 1,
+        "next": 1,
+        "nextStart": "2027-01-18"
+      },
+      {
+        "slug": "technion-graduate-5787",
+        "active": 0,
+        "next": 1,
+        "nextStart": "2027-01-26"
+      },
+      {
+        "slug": "druze-daycare-5787",
+        "active": 0,
+        "next": 1,
+        "nextStart": "2027-01-25"
+      },
+      {
+        "slug": "muslim-daycare-5787",
+        "active": 0,
+        "next": 1,
+        "nextStart": "2027-01-05"
+      },
+      {
+        "slug": "christian-daycare-5787",
+        "active": 0,
+        "next": 1,
+        "nextStart": "2026-12-25"
+      },
+      {
+        "slug": "haredi-daycare-5787",
+        "active": 0,
+        "next": 1,
+        "nextStart": "2027-03-23"
+      },
+      {
+        "slug": "edinburgh-teaching-blocks-exams-2026-27",
+        "active": 1,
+        "next": 1,
+        "nextStart": "2027-01-11"
+      },
+      {
+        "slug": "kings-london-teaching-assessments-2026-27",
+        "active": 1,
+        "next": 1,
+        "nextStart": "2026-12-14"
+      },
+      {
+        "slug": "sheffield-standard-semesters-2026-27",
+        "active": 1,
+        "next": 1,
+        "nextStart": "2027-01-18"
+      }
+    ],
+    "searchFilters": [
+      {
+        "query": "אדינבורו",
+        "on": "2026-12-15",
+        "match": "edinburgh-teaching-blocks-exams-2026-27"
+      },
+      {
+        "query": "קינגס",
+        "on": "2027-05-14",
+        "match": "kings-london-teaching-assessments-2026-27"
+      },
+      {
+        "query": "שפילד",
+        "on": "2027-01-25",
+        "match": "sheffield-standard-semesters-2026-27"
+      }
+    ]
+  },
+  "prints": [
+    {
+      "url": "https://kitaalef.com/calendars/edinburgh-teaching-blocks-exams-2026-27",
+      "pages": 1,
+      "paperSize": "A4",
+      "textWithinPaper": true,
+      "verifiedDateCells": 20,
+      "officialSourceLink": true,
+      "sha256": "485e8c9116dd92782dfeba6f117545ee9353f4dc29348eda892e3bb968203681"
+    },
+    {
+      "url": "https://kitaalef.com/calendars/kings-london-teaching-assessments-2026-27",
+      "pages": 1,
+      "paperSize": "A4",
+      "textWithinPaper": true,
+      "verifiedDateCells": 14,
+      "officialSourceLink": true,
+      "sha256": "5cf5b7fb19df22fdf4d98ddbb394fc338915e2a3d82934e36e02a3e03a4660a3"
+    },
+    {
+      "url": "https://kitaalef.com/calendars/sheffield-standard-semesters-2026-27",
+      "pages": 1,
+      "paperSize": "A4",
+      "textWithinPaper": true,
+      "verifiedDateCells": 10,
+      "officialSourceLink": true,
+      "sha256": "f5bc9ef854a4a421bafea34a2ab6616d40892f4b695dcf5fca51978d197b1268"
+    }
+  ],
+  "viewports": {
+    "checks": [
+      {
+        "slug": "edinburgh-teaching-blocks-exams-2026-27",
+        "width": 320,
+        "keyboardPeriod": "#calendar-period-4"
+      },
+      {
+        "slug": "edinburgh-teaching-blocks-exams-2026-27",
+        "width": 390,
+        "keyboardPeriod": "#calendar-period-4"
+      },
+      {
+        "slug": "edinburgh-teaching-blocks-exams-2026-27",
+        "width": 430,
+        "keyboardPeriod": "#calendar-period-4"
+      },
+      {
+        "slug": "edinburgh-teaching-blocks-exams-2026-27",
+        "width": 768,
+        "keyboardPeriod": "#calendar-period-4"
+      },
+      {
+        "slug": "edinburgh-teaching-blocks-exams-2026-27",
+        "width": 1440,
+        "keyboardPeriod": "#calendar-period-4"
+      },
+      {
+        "slug": "kings-london-teaching-assessments-2026-27",
+        "width": 320,
+        "keyboardPeriod": "#calendar-period-1"
+      },
+      {
+        "slug": "kings-london-teaching-assessments-2026-27",
+        "width": 390,
+        "keyboardPeriod": "#calendar-period-1"
+      },
+      {
+        "slug": "kings-london-teaching-assessments-2026-27",
+        "width": 430,
+        "keyboardPeriod": "#calendar-period-1"
+      },
+      {
+        "slug": "kings-london-teaching-assessments-2026-27",
+        "width": 768,
+        "keyboardPeriod": "#calendar-period-1"
+      },
+      {
+        "slug": "kings-london-teaching-assessments-2026-27",
+        "width": 1440,
+        "keyboardPeriod": "#calendar-period-1"
+      },
+      {
+        "slug": "sheffield-standard-semesters-2026-27",
+        "width": 320,
+        "keyboardPeriod": "#calendar-period-2"
+      },
+      {
+        "slug": "sheffield-standard-semesters-2026-27",
+        "width": 390,
+        "keyboardPeriod": "#calendar-period-2"
+      },
+      {
+        "slug": "sheffield-standard-semesters-2026-27",
+        "width": 430,
+        "keyboardPeriod": "#calendar-period-2"
+      },
+      {
+        "slug": "sheffield-standard-semesters-2026-27",
+        "width": 768,
+        "keyboardPeriod": "#calendar-period-2"
+      },
+      {
+        "slug": "sheffield-standard-semesters-2026-27",
+        "width": 1440,
+        "keyboardPeriod": "#calendar-period-2"
+      }
+    ],
+    "audits": [
+      {
+        "slug": "edinburgh-teaching-blocks-exams-2026-27",
+        "passed": 13,
+        "violations": []
+      },
+      {
+        "slug": "kings-london-teaching-assessments-2026-27",
+        "passed": 13,
+        "violations": []
+      },
+      {
+        "slug": "sheffield-standard-semesters-2026-27",
+        "passed": 13,
+        "violations": []
+      }
+    ]
+  },
+  "access": {
+    "/admin/analytics/search": {
+      "http": 307,
+      "access": "sign-in required"
+    },
+    "/admin/growth": {
+      "http": 307,
+      "access": "sign-in required"
+    },
+    "/admin/growth/export": {
+      "http": 307,
+      "access": "sign-in required"
+    },
+    "/admin/growth/operations": {
+      "http": 307,
+      "access": "sign-in required"
+    },
+    "/admin/growth/previews": {
+      "http": 307,
+      "access": "sign-in required"
+    },
+    "/admin/growth/export?report=previews": {
+      "http": 307,
+      "access": "sign-in required"
+    },
+    "/api/editorial/progress": {
+      "http": 200,
+      "release": "268586b1320ec48d9f5c3237ac4cbf7c862f0378",
+      "privateFieldsAbsent": true
+    },
+    "/api/health": {
+      "http": 200
+    },
+    "/robots.txt": {
+      "http": 200
+    },
+    "/rss/news.xml": {
+      "http": 200,
+      "bodyType": "application/xml; charset=utf-8"
+    },
+    "/rss/magazine.xml": {
+      "http": 200,
+      "bodyType": "application/xml; charset=utf-8"
+    },
+    "googlePropertyFile": {
+      "http": 200,
+      "matchesPublishedVerificationFile": true,
+      "urlIndexing": "unverified"
+    },
+    "indexNowOwnershipFile": {
+      "http": 200,
+      "matchesPublishedVerificationFile": true,
+      "urlIndexing": "unverified"
+    }
+  },
+  "sitemaps": {
+    "checkedUTC": "2026-12-11T02:53:43.285523+00:00",
+    "validated": [
+      {
+        "url": "https://kitaalef.com/sitemap.xml",
+        "schema": "siteindex.xsd",
+        "result": "pass"
+      },
+      {
+        "url": "https://kitaalef.com/sitemaps/site.xml",
+        "entries": 25,
+        "result": "pass",
+        "schema": "sitemap.xsd + news + XHTML alternate links"
+      },
+      {
+        "url": "https://kitaalef.com/sitemaps/learning.xml",
+        "entries": 2012,
+        "result": "pass",
+        "schema": "sitemap.xsd + news + XHTML alternate links"
+      },
+      {
+        "url": "https://kitaalef.com/sitemaps/worksheets.xml",
+        "entries": 5656,
+        "result": "pass",
+        "schema": "sitemap.xsd + news + XHTML alternate links"
+      },
+      {
+        "url": "https://kitaalef.com/sitemaps/kindergarten.xml",
+        "entries": 402,
+        "result": "pass",
+        "schema": "sitemap.xsd + news + XHTML alternate links"
+      },
+      {
+        "url": "https://kitaalef.com/sitemaps/teachers.xml",
+        "entries": 7,
+        "result": "pass",
+        "schema": "sitemap.xsd + news + XHTML alternate links"
+      },
+      {
+        "url": "https://kitaalef.com/sitemaps/parents.xml",
+        "entries": 1,
+        "result": "pass",
+        "schema": "sitemap.xsd + news + XHTML alternate links"
+      },
+      {
+        "url": "https://kitaalef.com/sitemaps/students.xml",
+        "entries": 1,
+        "result": "pass",
+        "schema": "sitemap.xsd + news + XHTML alternate links"
+      },
+      {
+        "url": "https://kitaalef.com/sitemaps/exams.xml",
+        "entries": 2,
+        "result": "pass",
+        "schema": "sitemap.xsd + news + XHTML alternate links"
+      },
+      {
+        "url": "https://kitaalef.com/sitemaps/games.xml",
+        "entries": 32,
+        "result": "pass",
+        "schema": "sitemap.xsd + news + XHTML alternate links"
+      },
+      {
+        "url": "https://kitaalef.com/sitemaps/tools.xml",
+        "entries": 272,
+        "result": "pass",
+        "schema": "sitemap.xsd + news + XHTML alternate links"
+      },
+      {
+        "url": "https://kitaalef.com/sitemaps/calendar.xml",
+        "entries": 253,
+        "result": "pass",
+        "schema": "sitemap.xsd + news + XHTML alternate links"
+      },
+      {
+        "url": "https://kitaalef.com/sitemaps/magazine.xml",
+        "entries": 2245,
+        "result": "pass",
+        "schema": "sitemap.xsd + news + XHTML alternate links"
+      },
+      {
+        "url": "https://kitaalef.com/sitemaps/news.xml",
+        "entries": 2,
+        "result": "pass",
+        "schema": "sitemap.xsd + news + XHTML alternate links"
+      },
+      {
+        "url": "https://kitaalef.com/sitemaps/recent-news.xml",
+        "entries": 0,
+        "result": "empty news sitemap",
+        "schema": "urlset requires one URL",
+        "newestRssDate": "2026-12-04T04:30:05+00:00",
+        "providerGuidance": "https://developers.google.com/search/docs/crawling-indexing/sitemaps/news-sitemap"
+      },
+      {
+        "url": "https://kitaalef.com/sitemaps/languages.xml",
+        "entries": 6,
+        "result": "pass",
+        "schema": "sitemap.xsd + news + XHTML alternate links"
+      }
+    ]
+  },
+  "providerIndexing": "unverified",
+  "previouslyVerifiedCohortsReconciled": {
+    "catalogueRelease": "d5c83c1fe3ee83bcfde717d51aa574fa907cfd87",
+    "cohorts": [
+      {
+        "band": "גן 5–6",
+        "subject": "ראייה מרחבית וגאומטריה",
+        "receipt": "preschool-spatial-56-live.json",
+        "releaseTestedForPDFs": "9f45b924744103cad0665245881c728f334d8bee",
+        "acceptedDistinct": 10,
+        "acceptedTasks": 40,
+        "checkedQRFooters": 20,
+        "currentlyVisibleByFilter": {
+          "all": 10,
+          "בסיס": 10,
+          "ביניים": 10,
+          "יישום": 10,
+          "העמקה": 10
+        }
+      },
+      {
+        "band": "גן 3–4",
+        "subject": "בריאות והרגלים",
+        "receipt": "preschool-health-34-live.json",
+        "releaseTestedForPDFs": "a1abbe821652c23933e1b9629205e2bd69d98bbe",
+        "acceptedDistinct": 10,
+        "acceptedTasks": 40,
+        "checkedQRFooters": 20,
+        "currentlyVisibleByFilter": {
+          "all": 10,
+          "בסיס": 10,
+          "ביניים": 10,
+          "יישום": 10,
+          "העמקה": 10
+        }
+      },
+      {
+        "band": "גן 5–6",
+        "subject": "מדידה",
+        "receipt": "preschool-capacity-56-live.json",
+        "releaseTestedForPDFs": "deb28cead81b8ec0fe1887ad22e0baf7b6c8d45d",
+        "acceptedDistinct": 10,
+        "acceptedTasks": 40,
+        "checkedQRFooters": 20,
+        "currentlyVisibleByFilter": {
+          "all": 10,
+          "בסיס": 10,
+          "ביניים": 10,
+          "יישום": 10,
+          "העמקה": 10
+        }
+      },
+      {
+        "band": "גן 3–4",
+        "subject": "עברית",
+        "receipt": "preschool-hebrew-34-live.json",
+        "releaseTestedForPDFs": "6f3eb9f8478d7c9f121b7c9f341ff0e2ba1cc31f",
+        "acceptedDistinct": 10,
+        "acceptedTasks": 40,
+        "checkedQRFooters": 20,
+        "currentlyVisibleByFilter": {
+          "all": 10,
+          "בסיס": 10,
+          "ביניים": 10,
+          "יישום": 10,
+          "העמקה": 10
+        }
+      },
+      {
+        "band": "א",
+        "subject": "גאומטריה",
+        "receipt": "grade-one-paper-geometry-live.json",
+        "releaseTestedForPDFs": "d5c83c1fe3ee83bcfde717d51aa574fa907cfd87",
+        "acceptedDistinct": 10,
+        "acceptedTasks": 40,
+        "checkedQRFooters": 20,
+        "currentlyVisibleByFilter": {
+          "all": 19,
+          "בסיס": 19,
+          "ביניים": 19,
+          "יישום": 19,
+          "העמקה": 19
+        }
+      }
+    ],
+    "levels": [
+      "בסיס",
+      "ביניים",
+      "יישום",
+      "העמקה"
+    ],
+    "acceptedDistinct": 50,
+    "currentFilters": 25
+  }
+}
