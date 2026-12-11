@@ -29,14 +29,30 @@ export async function Insights({period,live,gaps}:{period:ReturnType<typeof grow
   ]);
   const alertNames:Record<string,string>={"preview-errors":"אירועי כשל תצוגה ביום","ledger-usd":"חיובי עריכה יומיים בדולר","traffic-drop-pct":"ירידת צפיות באחוזים","failed-sources":"מקורות שנכשלו שלוש פעמים"};
   const tally=(kind:string):[string,number][]=>signals.filter(s=>s.kind===kind).map(s=>[s.bucket,s._sum.count??0] as [string,number]).sort((a,b)=>b[1]-a[1]);
-  const distinctInRange=bing.traffic.filter(r=>r.Date>=period.first&&r.Date<=period.last);
-  const indexEvidence=bing.crawl.filter(r=>r.Date<=period.last).sort((a,b)=>b.Date.localeCompare(a.Date))[0];
+  const distinctInRange=bing.status==="configured" ? bing.traffic.rows.filter(r=>r.Date>=period.first&&r.Date<=period.last) : [];
+  const indexEvidence=bing.status==="configured" ? bing.crawl.rows.filter(r=>r.Date<=period.last).sort((a,b)=>b.Date.localeCompare(a.Date))[0] : undefined;
   return <div className="growth-grid">
     <Box id="live" title="איפה מבקרים עכשיו"><List items={live.map(r=>[r.name,r.count])}/><small>פעילות בחמש הדקות האחרונות בדפים ציבוריים.</small></Box>
     <Box title="כניסות לפי ערוץ וקמפיין"><List items={tally("entry")}/><h3>קמפיינים מזוהים</h3><List items={tally("campaign")}/><small>החל מהפעלת המדידה ובהסכמה. שמות קמפיינים נשמרים רק מרשימה מאושרת.</small></Box>
     <Box title="מערכות הפעלה ודפדפנים"><List items={tally("os")}/><h3>דפדפנים</h3><List items={tally("browser")}/></Box>
     <Box title="שימוש בתצוגות ובאפליקציה"><List items={signals.filter(s=>["installed","preview-open","preview-error","engaged-seconds"].includes(s.kind)).map(s=>[({"installed":"אירועי התקנה מאושרים בדפדפן","preview-open":"פתיחות הגדלה","preview-error":"שגיאות טעינת תמונה","engaged-seconds":"שניות שבהן דפים היו גלויים"} as Record<string,string>)[s.kind],s._sum.count??0])}/></Box>
-    <Box id="bing" title="ביצועי Bing">{bing.status==="available"?<><p>נתונים מ־Bing Webmaster Tools לנכס kitaalef.com. בדיקה אחרונה {bing.at.slice(0,16)} UTC.</p><List items={distinctInRange.filter(r=>typeof r.Clicks==="number").map(r=>[r.Date+" · קליקים",r.Clicks!])}/>{indexEvidence&&<p>מדד InIndex של Bing בתאריך {indexEvidence.Date}: {indexEvidence.InIndex??"לא נמסר"}. שגיאות סריקה: {indexEvidence.CrawlErrors??"לא נמסר"}.</p>}</>:<p>{bing.status==="unconfigured"?"נדרש BING_WEBMASTER_API_KEY של משתמש מורשה לנכס https://kitaalef.com/.":"לא התקבלה תשובה תקינה מ־Bing. בדקו את הרשאת הגישה לנכס."}</p>}</Box>
+    <Box id="bing" title="ביצועי Bing">
+      {bing.status === "unconfigured" ? <p>נדרש BING_WEBMASTER_API_KEY של משתמש מורשה לנכס https://kitaalef.com/.</p> : <>
+        <p>נתונים מ־Bing Webmaster Tools לנכס kitaalef.com. בדיקה אחרונה {bing.at.slice(0,16)} UTC.</p>
+        <h3>תנועה מתוצאות החיפוש</h3>
+        {bing.traffic.status === "unavailable" ? <p>דוח תנועת החיפוש של Bing אינו זמין.</p> :
+          <List items={distinctInRange.flatMap(row => {
+            const metrics: [string, number][] = [];
+            if (row.Clicks !== undefined) metrics.push([row.Date + " · קליקים", row.Clicks]);
+            if (row.Impressions !== undefined) metrics.push([row.Date + " · חשיפות", row.Impressions]);
+            return metrics;
+          })} />}
+        <h3>סריקה ואינדוקס</h3>
+        {bing.crawl.status === "unavailable" ? <p>דוח הסריקה של Bing אינו זמין.</p> :
+          indexEvidence ? <p>מדד InIndex של Bing בתאריך {indexEvidence.Date}: {indexEvidence.InIndex ?? "לא נמסר"}. שגיאות סריקה: {indexEvidence.CrawlErrors ?? "לא נמסר"}.</p> :
+          <p>אין מדידת סריקה עד סוף התקופה שנבחרה.</p>}
+      </>}
+    </Box>
     <Box id="ai-discovery" title="הפניות מחיפוש AI"><List items={leadingAi.map(r=>[r.path,r._sum.count??0])}/><p className="growth-muted">נספרת כניסה עם מקור מפנה מזוהה. מידע על הופעה בתשובה של מנוע חיפוש דורש עדות נפרדת.</p></Box>
     <Box id="research" title="מחקר אתרי חינוך בישראל"><p><a href="https://school.kotar.cet.ac.il/KotarApp/Index/Alphabetical.aspx">כותר ספרי לימוד</a> מאפשר לעבור בין כותרים, נושאים והוצאות. עבור KitaAlef כדאי לבדוק אם מורים מצליחים לעבור ממטרת שיעור לדף תרגול מתאים בחיפוש אחד.</p><p><a href="https://itu.cet.ac.il/אירועים-ורגשות/">בין הצלצולים</a> משלב בכרטיס פעילות שכבת גיל והנחיות למנחה. הזדמנות לבדיקה אצלנו היא קישור מפעילות שיתופית להתאמה למשפחה.</p><small>תצפיות בדפים ציבוריים, 4 בדצמבר 2026. אין מדידת תנועה או נתח שוק של האתרים.</small></Box>
     <Box id="health" title="בריאות מפות האתר"><Link prefetch={false} href="/sitemap.xml">פתיחת האינדקס הראשי</Link><ul>{maps.map(m=><li key={m}><a href={"/sitemaps/"+m+".xml"}>{m}</a></li>)}</ul><Link prefetch={false} href="/admin/analytics/search">סטטוס המפות וקריאה אחרונה לפי Google</Link></Box>
