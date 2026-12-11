@@ -1,5 +1,7 @@
 # KitaAlef Growth Intelligence — implementation and acceptance
 
+Three new institutional calendars contain 22 checked date ranges. The exercise counter now reads release-bound task reviews for four published preschool cohorts. [Production counts, print checks and protected-route receipts](KitaAlef-CALENDAR-AND-EXERCISE-COUNTS-2026-12-11.md)
+
 The public first-grade geometry lesson includes three paper activities, a worked explanation and links to ten exact-grade printables. [Live release and receipts](KitaAlef-GRADE-ONE-GEOMETRY-2026-12-11.md)
 
 Owner request, 5 December 2026. This branch adds a real super-admin-only national growth dashboard at /admin/growth, links it in the existing staff navigation, expands the existing Google search report, and includes aggregate CSV export. Preserve the classroom, private data boundaries, public catalogue, current editorial batches, and the Portfolio Pulse read-only API.
