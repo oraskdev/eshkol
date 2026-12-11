@@ -16,4 +16,6 @@ export const measurementRevisions: Readonly<Partial<Record<string, string>>> = {
   "/learn/hourglass-events": "2026-12-10",
   "/learn/grade-three-ribbon-perimeter": "2026-12-11",
   "/learn/grade-three-missing-side": "2026-12-11",
+  "/learn/grade-three-mosaic-area": "2026-12-11",
+  "/learn/grade-three-divide-a-floor": "2026-12-11",
 };

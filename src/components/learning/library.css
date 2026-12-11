@@ -279,6 +279,10 @@
 .area-model:has(details[open]) .area-model-row:nth-child(n + 3) span {
   background: repeating-linear-gradient(135deg, #ffe6b2 0 5px, #a87933 5px 6px);
 }
+.area-model[data-model="grade-three-divide-a-floor"]:has(details[open]) .area-model-row:nth-child(3) {
+  border-top: 3px dashed currentColor;
+  width: fit-content;
+}
 .area-model summary { cursor: pointer; font-weight: 600; padding-block: .65rem; }
 
 .perimeter-model {
