@@ -1,6 +1,15 @@
 type ResourceTable = { caption: string; headers: string[]; rows: string[][] };
 
 const tables: Record<string, ResourceTable> = {
+  "missing-mosaic-row": {
+    caption: "פסיפס בן שלוש שורות. א מציינת אריח ריבועי שווה בגודלו לאחרים.",
+    headers: ["שורה", "טור א", "טור ב", "טור ג", "טור ד"],
+    rows: [
+      ["עליונה", "א", "א", "א", "א"],
+      ["אמצעית", "א", "חסר", "חסר", "א"],
+      ["תחתונה", "א", "א", "א", "א"],
+    ],
+  },
   "unit-train-joints": {
     caption: "שש משבצות רצופות ושלושה כרטיסים. כל אות חוזרת על פני אותו כרטיס.",
     headers: ["1", "2", "3", "4", "5", "6"],
