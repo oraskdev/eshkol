@@ -15,6 +15,38 @@
     {
       "sha256": "759d665981fd236a78802dd3683d99701c95a28edc839525f2b2c1178491772e",
       "answer": "90 גרם"
+    },
+    {
+      "sha256": "0f1434e41a268325d0575076f1821c8bb61f0e877663747af537a04508a69ed1",
+      "answer": "120 גרם"
+    },
+    {
+      "sha256": "c0da31646ceedf4f0701eae340c68fa465a3dd30e343d462cac4104d86b3643e",
+      "answer": "15 גרם"
+    },
+    {
+      "sha256": "6dfdc9b066145fd71f7aa1c2b62e9c9276bd8eb5b1df8505180c3c9c66fc8aae",
+      "answer": "4 ארגזים"
+    },
+    {
+      "sha256": "782b9dda88999af9aef1f0e38ac8a7b681bfc2a8eda8cdd2187d07222fd4e95b",
+      "answer": "275 גרם"
+    },
+    {
+      "sha256": "a8c31efe1b138aee209a4d7f52d86a767ea2b0c0a16e66383b28086e818ff06d",
+      "answer": "58 גרם"
+    },
+    {
+      "sha256": "f8938e75903149c3f21227d13b5aaadaf5bff3fd0ce048ff8ee7a1ac2a5d97b8",
+      "answer": "6 משקולות"
+    },
+    {
+      "sha256": "6dc4fa444d5c7b37ab0517e2925db94b84712770aae2ac8b75be17e3161d9eff",
+      "answer": "225 גרם"
+    },
+    {
+      "sha256": "af3a5845b44f6cbcaae02c2c318d5843c97a8880ee7128221669fd05fdb87488",
+      "answer": "375 גרם"
     }
   ],
   "grade-three-water-deliveries": [
@@ -33,6 +65,38 @@
     {
       "sha256": "14586816e4da8058c79c264b92560013ee4f6d061d9060893308d7c9fb3a1b13",
       "answer": "7 ליטרים"
+    },
+    {
+      "sha256": "dbb4d260732240d3b102e2842643ee445ce730727b8235229af31fb0d805cce5",
+      "answer": "16 ליטרים"
+    },
+    {
+      "sha256": "3097fa1c25569093cbcf03651f1b512b13dcd3674aba00d5b8000abe151d3900",
+      "answer": "26 ליטרים"
+    },
+    {
+      "sha256": "5856b9e21eeac0687f24349ab3d727f22e50841cc83d02fed8f0a966f2ce8bac",
+      "answer": "רוני, בהפרש של 2 ליטרים"
+    },
+    {
+      "sha256": "4b94eea09809e8b8fa2b4cd2a7cf0b33ff9d49a5e2bb62a385ef8685e55bdd04",
+      "answer": "6 דקות"
+    },
+    {
+      "sha256": "a4ec5aee9a94113e2a5c36fbb79454f9ec53f30b87083c0687d0a1fd3e3aff3d",
+      "answer": "34 ליטרים"
+    },
+    {
+      "sha256": "fde80ff37e62eb3382f41aa64482378102e515ee09e68d8915aaf71add035660",
+      "answer": "30 ליטרים"
+    },
+    {
+      "sha256": "91ea866e3c00c8dcf50583a2d6be8f7f6027934f2da1630d2e2d2053a7d40fd0",
+      "answer": "ליטר אחד"
+    },
+    {
+      "sha256": "00c8a7294fe1edfba12e7ecf163f9d40f583e977bece91493bae0cd91d040638",
+      "answer": "4 נסיעות"
     }
   ]
 }
