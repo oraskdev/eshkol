@@ -1,0 +1,66 @@
+{
+  "checkedAt": "2026-12-11T01:33:48.636875+00:00",
+  "release": "3e95d76eba21751f472c1f2379e8ad858c0f6d1c",
+  "render": {
+    "release": "3e95d76eba21751f472c1f2379e8ad858c0f6d1c",
+    "id": "dep-dcdkturtqb8s739cekmg",
+    "status": "live",
+    "finishedAt": "2026-12-11T01:33:09.869814Z",
+    "trigger": "new_commit"
+  },
+  "health": {
+    "http": 200,
+    "database": "ok"
+  },
+  "anonymousGrowthAccess": [
+    {
+      "path": "/admin/growth",
+      "status": 307,
+      "redirectPath": "/login"
+    },
+    {
+      "path": "/admin/growth/export",
+      "status": 307,
+      "redirectPath": "/login"
+    },
+    {
+      "path": "/admin/growth/accounts/export",
+      "status": 307,
+      "redirectPath": "/login"
+    },
+    {
+      "path": "/admin/growth/operations",
+      "status": 307,
+      "redirectPath": "/login"
+    }
+  ],
+  "localLedgerCheck": {
+    "databaseTimeZone": "Asia/Jerusalem",
+    "syntheticRow": "00:44 UTC at a UTC midnight boundary",
+    "originalComparisonIncludedReservation": false,
+    "correctedComparisonIncludedReservation": true,
+    "fullTestsPassed": 1151,
+    "secondClusterTimeZone": "UTC",
+    "targetedTestsPassed": 23,
+    "mockedProviderCallsAtCap": 0
+  },
+  "releasePR": "https://github.com/oraskdev/eshkol/pull/295",
+  "sourcePR": "https://github.com/oraskdev/eshkol/pull/291",
+  "productionProviderTest": "No billable generation requested",
+  "counts": {
+    "guides": 2238,
+    "lessons": 2010,
+    "worksheets": 5538,
+    "workedExercises": 1793,
+    "detailedExplanations": 1002,
+    "calendarAndInstitutionPages": 249,
+    "games": 31,
+    "toolsAndGames": 301,
+    "calendarPages": 249,
+    "institutions": 56,
+    "healthyNewsSources": 115,
+    "publicPagesExcludingNews": 10355,
+    "reviewedIntents": 824,
+    "reviewedPhrases": 4739
+  }
+}
