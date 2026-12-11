@@ -2,7 +2,7 @@ import "@/components/learning/public-preview.css";
 import Link from "next/link";
 import { notFound } from "next/navigation";
 import { israelDate, toDateInput } from "@/lib/dates";
-import { calendars, calendarOutlook, validCalendarDay } from "@/lib/learning/calendar-collections";
+import { calendars, calendarOutlook, calendarPeriodDays, validCalendarDay } from "@/lib/learning/calendar-collections";
 import { SiteFrame } from "@/components/marketing/SiteFrame";
 import { publicMetadata } from "@/lib/public-site";
 import { getT } from "@/lib/i18n/server";
@@ -79,12 +79,13 @@ export default async function Page({ params, searchParams }: Props) {
           {day !== today && <Link href={calendarPath}>{t("הצגת המצב להיום")}</Link>}
         </section>
         <div className="public-sample" aria-label={t("תצוגה מקדימה של הלוח")}><table>
-          <caption>{t("מועדים נבחרים")} · {c.year ?? t("תשפ״ז")}</caption>
+          <caption>{t("מועדים נבחרים")} · {c.year ?? t("תשפ״ז")}<br />{t("משך כל תקופה כולל את יום ההתחלה ואת יום הסיום.")}</caption>
           <thead>
             <tr>
               <th>{t("מועד")}</th>
               <th>{t("התחלה")}</th>
               <th>{t("סיום")}</th>
+              <th scope="col">{t("ימים קלנדריים")}</th>
             </tr>
           </thead>
           <tbody>
@@ -97,6 +98,7 @@ export default async function Page({ params, searchParams }: Props) {
                 <td>
                   <time dateTime={end}>{formatted(end, t.locale)}</time>
                 </td>
+                <td className="calendar-duration">{calendarPeriodDays(start, end)}</td>
               </tr>
             ))}
           </tbody>
