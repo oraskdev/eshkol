@@ -236,12 +236,12 @@ export default async function Home({
             <Link href="/worksheets">{t("לכל דפי העבודה") + " " + arrow}</Link>
           </div>
           {hebrewContent && (
-            <nav className="browse-links" aria-label="דפי עבודה לפי כיתה ומקצוע">
-              <Link prefetch={false} href="/worksheets/grades/1/math">חשבון לכיתה א׳</Link>
-              <Link prefetch={false} href="/worksheets/grades/1/hebrew">עברית לכיתה א׳</Link>
-              <Link prefetch={false} href="/worksheets/grades/2/english">אנגלית לכיתה ב׳</Link>
-              <Link prefetch={false} href="/worksheets/grades/3/math">חשבון לכיתה ג׳</Link>
-              <Link prefetch={false} href="/worksheets/grades/4/science">מדעים לכיתה ד׳</Link>
+            <nav className="browse-links" aria-label={t("דפי עבודה לפי כיתה ומקצוע")}>
+              <Link prefetch={false} href="/worksheets/grades/1/math">{t("חשבון לכיתה א׳")}</Link>
+              <Link prefetch={false} href="/worksheets/grades/1/hebrew">{t("עברית לכיתה א׳")}</Link>
+              <Link prefetch={false} href="/worksheets/grades/2/english">{t("אנגלית לכיתה ב׳")}</Link>
+              <Link prefetch={false} href="/worksheets/grades/3/math">{t("חשבון לכיתה ג׳")}</Link>
+              <Link prefetch={false} href="/worksheets/grades/4/science">{t("מדעים לכיתה ד׳")}</Link>
             </nav>
           )}
           <div className="peek-grid">
