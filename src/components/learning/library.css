@@ -280,3 +280,30 @@
   background: repeating-linear-gradient(135deg, #ffe6b2 0 5px, #a87933 5px 6px);
 }
 .area-model summary { cursor: pointer; font-weight: 600; padding-block: .65rem; }
+
+.perimeter-model {
+  margin: 1rem 0;
+  padding: 1rem;
+  border: 1px solid currentColor;
+  border-radius: .5rem;
+}
+.perimeter-sides {
+  display: grid;
+  grid-template: "corner top ." auto "left field right" 3rem ". bottom ." auto / 2rem minmax(0, 7rem) 2rem;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+  font-weight: 700;
+}
+.perimeter-sides::before {
+  content: "";
+  grid-area: field;
+  align-self: stretch;
+  border: 3px solid currentColor;
+}
+.perimeter-sides > :nth-child(1) { grid-area: top; }
+.perimeter-sides > :nth-child(2) { grid-area: right; }
+.perimeter-sides > :nth-child(3) { grid-area: bottom; }
+.perimeter-sides > :nth-child(4) { grid-area: left; }
+.perimeter-model figcaption { margin-block: .75rem; }
+.perimeter-model summary { cursor: pointer; font-weight: 700; padding-block: .5rem; }
