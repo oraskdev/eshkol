@@ -1,0 +1,38 @@
+{
+  "grade-three-mosaic-area": [
+    {
+      "sha256": "f3ae41087bb47f10a8dca731016c68a1c47eadc9ef3f0ac0c6406773362b8143",
+      "answer": "9 יחידות ריבועיות"
+    },
+    {
+      "sha256": "df165911253bba591ea9cd9b49b35d5cb85bedef978eb13d43d6dc4ebc5ac56e",
+      "answer": "17 יחידות ריבועיות"
+    },
+    {
+      "sha256": "2fc5d6ba19e6dd3b9861d1fb631f1c864d72124531cf6a0e8cda6233514c35fa",
+      "answer": "3 אריחים"
+    },
+    {
+      "sha256": "b0f9463178ec051bbd012de180b4fbe0d24e98e6e656ca442c3cda98f16fa173",
+      "answer": "2 יחידות ריבועיות"
+    }
+  ],
+  "grade-three-divide-a-floor": [
+    {
+      "sha256": "9775cdaa924fb4e78a00a34583e7f0be33b595f480a1469f2e6ce73abbdcb7c5",
+      "answer": "18 מטרים רבועים"
+    },
+    {
+      "sha256": "5a733a37732af489d85721abcf1e1983cd9720ee17bfb223b30a2e1ef0e26392",
+      "answer": "20 יחידות ריבועיות"
+    },
+    {
+      "sha256": "a437e72f69f1cce70bdc046eea516ad17ceedcef9797623d4a5a399002994b36",
+      "answer": "8 מטרים רבועים"
+    },
+    {
+      "sha256": "7f8a1ff86f910009a011e1ba33276fcb2462a9e1e1567acff2f8e151eeed78ac",
+      "answer": "2 משבצות"
+    }
+  ]
+}
