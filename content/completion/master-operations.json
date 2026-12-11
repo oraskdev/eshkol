@@ -304,7 +304,8 @@
       "status": "in_progress",
       "productionEvidence": "https://kitaalef.com/api/editorial/progress",
       "nextAction": "Reconcile remaining invoice-backed fields when authorized.",
-      "lastCheckedAt": "2026-12-05T00:10:53.967886+00:00"
+      "lastCheckedAt": "2026-12-11T01:33:48.636875+00:00",
+      "dailyReservationEvidence": "editorial-charge-utc-live.json"
     },
     {
       "section": "24",
