@@ -9,7 +9,7 @@ export async function ProviderStatus() {
   const dayAgo = new Date(Date.now() - 86_400_000);
   const [circuit, lastOk, results, drafts] = await Promise.all([
     prisma.providerCircuit.findUnique({ where: { provider: "openai" } }),
-    prisma.editorialCharge.findFirst({ where: { result: "METERED" }, orderBy: { createdAt: "desc" }, select: { createdAt: true, task: true } }),
+    prisma.editorialCharge.findFirst({ where: { result: "METERED" }, orderBy: { createdAt: "desc" }, select: { createdAt: true, task: true, model: true } }),
     prisma.editorialCharge.groupBy({ by: ["result"], where: { createdAt: { gte: dayAgo } }, _count: { _all: true } }),
     prisma.editorialLearningDraft.count(),
   ]);
@@ -21,9 +21,9 @@ export async function ProviderStatus() {
       <h2>ניהול אוטומציה — כתיבת תוכן בעזרת AI</h2>
       <div className="growth-mini-metrics">
         <div className="growth-metric">
-          <span>מצב</span>
-          <strong>{open ? (needsOwner ? "מושהה — נדרשת פעולה" : "מושהה זמנית") : circuit ? "פעיל" : "טרם נבדק"}</strong>
-          <small>{open && category ? CATEGORY_HE[category] : "כל מסלולי הכתיבה משתמשים במפסק משותף אחד"}</small>
+          <span>מצב הכתיבה ב־OpenAI</span>
+          <strong>{open ? (needsOwner ? "מושהה — נדרשת פעולה" : "מושהה זמנית") : circuit?.lastSuccessAt ? "זמין בבדיקה האחרונה" : "טרם נרשמה הצלחה"}</strong>
+          <small>{open && category ? CATEGORY_HE[category] : "לפי הבדיקה האחרונה של מסלולי הכתיבה ב־OpenAI"}</small>
         </div>
         <div className="growth-metric">
           <span>ניסיון בדיקה הבא</span>
@@ -31,9 +31,13 @@ export async function ProviderStatus() {
           <small>{open ? `${circuit?.failures ?? 0} כשלים רצופים · נפתח ${when(circuit?.openedAt)}` : "בקשה אחת בודקת את הספק כשמגיע הזמן"}</small>
         </div>
         <div className="growth-metric">
-          <span>בקשה מוצלחת אחרונה</span>
-          <strong>{when(circuit?.lastSuccessAt ?? lastOk?.createdAt)}</strong>
-          <small>{lastOk ? "מסלול: " + lastOk.task : "אין רישום"}</small>
+          <span>הצלחה אחרונה ב־OpenAI</span>
+          <strong>{when(circuit?.lastSuccessAt)}</strong>
+        </div>
+        <div className="growth-metric">
+          <span>מועד פתיחת הבקשה האחרונה שנמדדה (כל הספקים)</span>
+          <strong>{when(lastOk?.createdAt)}</strong>
+          <small>{lastOk ? <><bdi>{lastOk.model}</bdi> · <bdi>{lastOk.task}</bdi></> : "אין רישום"}</small>
         </div>
         <div className="growth-metric">
           <span>טיוטות בתור</span>
@@ -43,17 +47,17 @@ export async function ProviderStatus() {
       </div>
       {open && circuit?.code && <p className="growth-muted">קוד מהספק: <code dir="ltr">{circuit.code}</code></p>}
       {needsOwner && category === "quota" && (
-        <p role="status"><b>מה צריך לעשות:</b> לטעון אשראי בחשבון OpenAI של הארגון (Settings → Billing). אין צורך לשנות דבר באתר — הכתיבה תתחדש מעצמה בבדיקה הבאה שתצליח. האתר, החדשות והגלישה ממשיכים לפעול כרגיל.</p>
+        <p role="status"><b>מה צריך לעשות:</b> לטעון אשראי בחשבון OpenAI של הארגון (Settings → Billing). אין צורך לשנות דבר באתר — הכתיבה תתחדש מעצמה בבדיקה הבאה שתצליח.</p>
       )}
       {needsOwner && category === "auth" && <p role="status"><b>מה צריך לעשות:</b> להחליף את מפתח ה-API במשתני הסביבה של השרת.</p>}
-      <h3>תוצאות בקשות ב-24 השעות האחרונות</h3>
+      <h3>רישומי הבקשות מכלל הספקים ב־24 השעות האחרונות</h3>
       {results.length ? (
         <ul className="growth-bars">
           {results.sort((a, b) => b._count._all - a._count._all).map((r) => (
             <li key={r.result}><div><span dir="ltr">{r.result}</span><b>{r._count._all.toLocaleString("he-IL")}</b></div></li>
           ))}
         </ul>
-      ) : <p className="growth-muted">לא נשלחו בקשות ב-24 השעות האחרונות.</p>}
+      ) : <p className="growth-muted">אין רישומי בקשות בטווח זה.</p>}
       <p className="growth-muted">מקור: ספר החיובים הפנימי וטבלת מצב הספק. בקשות שנדחו בגלל יתרה אינן מחויבות. זה אינו חשבון ספק ואינו כולל תשתית.</p>
     </section>
   );
