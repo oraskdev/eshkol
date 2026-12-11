@@ -1,6 +1,6 @@
 {
-  "release": "9f45b924744103cad0665245881c728f334d8bee",
-  "asOf": "2026-12-10T22:07:43.454230+00:00",
+  "release": "a1abbe821652c23933e1b9629205e2bd69d98bbe",
+  "asOf": "2026-12-10T22:25:33.968752+00:00",
   "site": "https://kitaalef.com",
   "requirement": "Ten distinct appropriate worksheets in each eligible age, subject, and named difficulty. All-level views deduplicate shared worksheets. Unmapped subjects require curriculum assessment.",
   "policy": "age-matched-source-v1",
@@ -33,11 +33,11 @@
   "eligiblePairCount": 637,
   "eligibleCoverage": {
     "total": 2548,
-    "satisfied": 1196,
-    "remaining": 1352,
+    "satisfied": 1200,
+    "remaining": 1348,
     "empty": 364
   },
-  "allLevelsMet": 323,
+  "allLevelsMet": 324,
   "snapshot": "worksheet-coverage-matrix.json",
   "liveCatalogue": "https://kitaalef.com/api/learning/worksheet-coverage",
   "publicSitemap": "https://kitaalef.com/sitemap.xml",
@@ -127,7 +127,7 @@
   "liveEditorialCounts": {
     "guides": 2238,
     "lessons": 2010,
-    "worksheets": 5527,
+    "worksheets": 5532,
     "workedExercises": 1793,
     "detailedExplanations": 1002,
     "calendarAndInstitutionPages": 249,
@@ -136,18 +136,18 @@
     "calendarPages": 249,
     "institutions": 56,
     "healthyNewsSources": 115,
-    "publicPagesExcludingNews": 10344,
+    "publicPagesExcludingNews": 10349,
     "reviewedIntents": 824,
     "reviewedPhrases": 4739
   },
-  "uniquePublicCanonicals": 10879,
-  "printRuntimeRelease": "9f45b924744103cad0665245881c728f334d8bee",
+  "uniquePublicCanonicals": 10884,
+  "printRuntimeRelease": "a1abbe821652c23933e1b9629205e2bd69d98bbe",
   "latestBatch": {
-    "cohort": "גן 5–6",
-    "subject": "ראייה מרחבית וגאומטריה",
-    "receipt": "preschool-spatial-56-live.json",
+    "cohort": "גן 3–4",
+    "subject": "בריאות והרגלים",
+    "receipt": "preschool-health-34-live.json",
     "acceptedDistinct": 10,
-    "newDistinct": 3,
+    "newDistinct": 5,
     "byLevel": [
       10,
       10,
