@@ -312,6 +312,7 @@ export async function writeJson(
       ? Number.isSafeInteger(ticks) && ticks >= 0 ? Math.ceil(ticks / 10_000) : xaiCharge(inCount, outCount)
       : charge(model, inCount, outCount),
   });
+  if (isNewsStage(stage)) console.info("News model receipt", provider, stage, "METERED");
   if (body.choices?.[0]?.finish_reason !== "stop")
     throw Error("Incomplete provider output");
   return JSON.parse(body.choices[0].message.content);

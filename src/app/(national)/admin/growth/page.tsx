@@ -2,6 +2,7 @@ import { calendarOutlook, calendars } from "@/lib/learning/calendar-collections"
 import { israelDate, toDateInput } from "@/lib/dates";
 import { GrowthAssistant } from "./Assistant";
 import { Insights } from "./Insights";
+import { AnalyticsComparison } from "./AnalyticsComparison";
 import { ProviderStatus } from "./ProviderStatus";
 import { StorageStatus } from "./StorageStatus";
 import { cachedStorageUsage } from "@/lib/storage-usage";
@@ -164,7 +165,7 @@ export default async function GrowthPage({searchParams}:{searchParams:Promise<Gr
       <div className="growth-recommendations">{recommendations.map(r=><Link prefetch={false} key={r.title} href={r.href}><strong>{r.title}</strong><span>{r.why}</span><small>לבדיקה ←</small></Link>)}</div>
       <p className="growth-muted">המלצות מבוססות כללים ונתונים זמינים. הן אינן מבטיחות תנועה או דירוג, ואין שינוי אוטומטי בתוכן מכאן.</p>
     </Panel>
-    <Panel id="trends" title="מגמת התנועה">
+    <Panel id="trends" title="צפיות יומיות לפי המדידה המקומית">
       {traffic.byDay.length?<><div className="growth-chart" dir="ltr" role="group" aria-label="צפיות יומיות. בחרו יום להצגת הדוח שלו">{traffic.byDay.map(d=><div key={d.day} title={d.day+": "+d.views}><a className="growth-chart-track" aria-label={d.day+" · "+d.views+" צפיות"} href={"/admin/growth?from="+d.day+"&to="+d.day}><i style={{height:100*d.views/peak+"%"}}/></a><small>{traffic.byDay.length<=31?d.day.slice(5):""}</small></div>)}</div><details><summary>טבלת הנתונים המדויקת</summary><div className="growth-table"><table><thead><tr><th>תאריך</th><th>צפיות</th><th>מבקרים יומיים</th></tr></thead><tbody>{traffic.byDay.map(d=><tr key={d.day}><td>{d.day}</td><td>{fmt(d.views)}</td><td>{fmt(d.visitors)}</td></tr>)}</tbody></table></div></details></>:<Empty/>}
       <Link prefetch={false} href="/admin/visitors">לתנועה בזמן אמת, מקורות, מכשירים ומדינות ←</Link>
     </Panel>
@@ -188,6 +189,7 @@ export default async function GrowthPage({searchParams}:{searchParams:Promise<Gr
       <h3>הזדמנויות תוכן — עדיפות ראשונית למקצועות הליבה</h3><div className="growth-table"><table><thead><tr><th>גיל</th><th>מקצוע</th><th>רמה</th><th>דפים קיימים</th><th>השלמה</th></tr></thead><tbody>{cov.missing.map(c=><tr key={JSON.stringify([c.band,c.subject,c.level])}><td>{c.band}</td><td>{c.subject}</td><td>{c.level}</td><td>{c.count}</td><td><Link prefetch={false} href={"/worksheets?"+new URLSearchParams({band:c.band,subject:c.subject,level:c.level}).toString()}>חסרים {10-c.count} ←</Link></td></tr>)}</tbody></table></div>
     </Panel></div>
     <Panel id="cost" title="עלויות ותפעול"><div className="growth-mini-metrics"><Metric label="הוצאות עריכה החודש" value={"$"+((spend._sum.billedMicros??0)/1e6).toFixed(2)} hint="ספר חיובים פנימי, UTC; לא חשבונית ספק"/><Metric label="חיובים שמורים שטרם נסגרו" value={"$"+((reserve._sum.reservedMicros??0)/1e6).toFixed(2)} hint="התחייבויות AI בעריכה בלבד"/></div><p className="growth-muted">לא כולל תשתית, חדשות ממקורות בתשלום או חיובי AI אחרים שאינם בספר העריכה.</p></Panel>
+    <AnalyticsComparison first={period.first} last={period.last}/>
     <ProviderStatus/>
     <StorageStatus/>
     <GrowthAssistant/>

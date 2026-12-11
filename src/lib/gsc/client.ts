@@ -25,18 +25,18 @@ export class GscError extends Error {
 
 const b64url = (value: unknown) => Buffer.from(JSON.stringify(value)).toString("base64url");
 
-export function jwtClaims(account: ServiceAccount, nowSeconds: number) {
+export function jwtClaims(account: ServiceAccount, nowSeconds: number, scope = GSC_SCOPE) {
   return {
     iss: account.client_email,
-    scope: GSC_SCOPE,
+    scope,
     aud: account.token_uri,
     iat: nowSeconds,
     exp: nowSeconds + 3600,
   };
 }
 
-export function signJwt(account: ServiceAccount, nowSeconds: number): string {
-  const unsigned = b64url({ alg: "RS256", typ: "JWT" }) + "." + b64url(jwtClaims(account, nowSeconds));
+export function signJwt(account: ServiceAccount, nowSeconds: number, scope = GSC_SCOPE): string {
+  const unsigned = b64url({ alg: "RS256", typ: "JWT" }) + "." + b64url(jwtClaims(account, nowSeconds, scope));
   const signature = createSign("RSA-SHA256").update(unsigned).sign(account.private_key, "base64url");
   return unsigned + "." + signature;
 }
@@ -73,8 +73,8 @@ export const resetGscTokenCache = () => {
   cachedToken = null;
 };
 
-export async function accessToken(account: ServiceAccount, fetcher: Fetcher = fetch, now = Date.now()): Promise<string> {
-  const key = account.client_email + " " + account.token_uri;
+export async function accessToken(account: ServiceAccount, fetcher: Fetcher = fetch, now = Date.now(), scope = GSC_SCOPE): Promise<string> {
+  const key = account.client_email + " " + account.token_uri + " " + scope;
   if (cachedToken && cachedToken.key === key && now < cachedToken.expiresAt - 5 * 60_000) return cachedToken.token;
   try {
     const res = await fetcher(account.token_uri, {
@@ -82,7 +82,7 @@ export async function accessToken(account: ServiceAccount, fetcher: Fetcher = fe
       headers: { "Content-Type": "application/x-www-form-urlencoded" },
       body: new URLSearchParams({
         grant_type: "urn:ietf:params:oauth:grant-type:jwt-bearer",
-        assertion: signJwt(account, Math.floor(now / 1000)),
+        assertion: signJwt(account, Math.floor(now / 1000), scope),
       }),
       cache: "no-store",
       redirect: "error",
