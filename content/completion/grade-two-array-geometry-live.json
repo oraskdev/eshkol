@@ -1,0 +1,1245 @@
+{
+  "release": "298a673d29e1c97174cb71c167a6987bba70f469",
+  "render": {
+    "release": "298a673d29e1c97174cb71c167a6987bba70f469",
+    "id": "dep-dcdmgk3tqb8s739ea9u0",
+    "status": "live",
+    "finishedAt": "2026-12-11T03:21:20.691269Z",
+    "trigger": "new_commit"
+  },
+  "checkedUTC": "2026-12-11T03:21:41.545239+00:00",
+  "lessonURL": "https://kitaalef.com/learn/grade-two-rectangle-rows-and-shares",
+  "lessonPR": "https://github.com/oraskdev/eshkol/pull/306",
+  "worksheetPR": "https://github.com/oraskdev/eshkol/pull/307",
+  "productionPR": "https://github.com/oraskdev/eshkol/pull/309",
+  "primaryCurriculumSource": {
+    "url": "https://corestandards.org/wp-content/uploads/2023/09/Math_Standards1.pdf#page=20",
+    "sourcePage": 20,
+    "sha256": "2d28ded26c7394f55525550e32bb96786da2e9a3276ccca8873e80ebcdebab11",
+    "directExcerpt": "Recognize and draw shapes having specified attributes, such as a given number of angles or a given number of equal faces.5 Identify triangles, quadrilaterals, pentagons, hexagons, and cubes. 2. Partition a rectangle into rows and columns of same-size squares and count to find the total number of them. 3. Partition circles and rectangles into two, three, or four equal shares, describe the shares using the words halves, thirds, half of, a third of, etc., and describe the whole as two halves, three thirds, four fourths. Recognize that equal shares of identical wholes need not have the same shape. 4See Glossary, Table 1. 5Sizes are compared directly or visually, not compared by measuring."
+  },
+  "grade": "ב",
+  "subject": "גאומטריה",
+  "accepted": [
+    "compare-piece-sizes",
+    "fair-thirds-picnic-mat",
+    "hidden-poster-corners",
+    "join-garden-plots",
+    "missing-mosaic-row",
+    "one-half-two-outlines",
+    "quarter-window-repair",
+    "rectangle-fence-lines",
+    "rotating-tile-tray",
+    "tile-rectangle-catalogue"
+  ],
+  "broaderURLsRequiringSeparateAssessment": [
+    "cube-count-v12",
+    "cube-riddle-ta3",
+    "cube-sticks-v12",
+    "draw-shapes-grid-area-w1",
+    "grid-area-halves-count-w1",
+    "grid-half-squares-puzzles-t9",
+    "right-angle-checker-w1",
+    "right-angle-hunt-home-w1",
+    "right-angle-sorting-game-t9"
+  ],
+  "independentAnswers": {
+    "checkedDistinctPrompts": 40,
+    "expectedAnswers": {
+      "missing-mosaic-row": [
+        "ארבעה מקומות וארבעה אריחים",
+        "שני אריחים",
+        "שנים עשר אריחים",
+        "עשרה אריחים"
+      ],
+      "rectangle-fence-lines": [
+        "חמש נקודות וחמישה טורים",
+        "ארבעה קווים",
+        "שני קווים אופקיים וחמש עשרה",
+        "חמש עשרה"
+      ],
+      "rotating-tile-tray": [
+        "שישה בשורה ושנים עשר במגש",
+        "שש שורות",
+        "שתיים, ארבע, שש, שמונה, עשר, שתים עשרה",
+        "אין אריח חדש"
+      ],
+      "join-garden-plots": [
+        "שש בראשונה וארבע בשנייה",
+        "חמש משבצות",
+        "עשר משבצות",
+        "עשר משבצות אינן מתחלקות לשלוש"
+      ],
+      "fair-thirds-picnic-mat": [
+        "ארבע משבצות",
+        "שני שלישים",
+        "שלוש משבצות וחסרה עוד משבצת אחת",
+        "שני ריבועים של שתיים על שתיים"
+      ],
+      "one-half-two-outlines": [
+        "ארבע צבועות וארבע לבנות",
+        "ריבוע של ארבע",
+        "ארבע משבצות",
+        "שלוש משבצות צמודות למעלה ואחת מתחת"
+      ],
+      "quarter-window-repair": [
+        "ארבע משבצות שהן רבע",
+        "ארבע בכל שמשה",
+        "שתיים בקטנה ושש בגדולה",
+        "בין הטור השני לשלישי"
+      ],
+      "hidden-poster-corners": [
+        "חמש בשורה העליונה וארבע בטור השמאלי",
+        "שש משבצות",
+        "ארבע עשרה",
+        "ארבע משבצות הפינה"
+      ],
+      "tile-rectangle-catalogue": [
+        "שנים עשר אריחים",
+        "שישה בכל אחת משתי השורות וארבעה בכל אחת משלוש",
+        "נשארים שניים",
+        "שלושה דגמים שונים"
+      ],
+      "compare-piece-sizes": [
+        "שמונה בקטן ושש עשרה בגדול",
+        "חצי מהכרטיס הקטן",
+        "בכרטיס הגדול הן רבע מהשלם",
+        "חצי הקטן ורבע הגדול שווים כאן בארבע משבצות"
+      ]
+    },
+    "independentResults": {
+      "mosaicAfterRepair": 12,
+      "mosaicBeforeRepair": 10,
+      "fenceInternalLines": [
+        4,
+        2
+      ],
+      "rotatedTraySize": 12,
+      "joinedPlots": 10,
+      "thirds": [
+        4,
+        4,
+        4
+      ],
+      "threeHalvesOfEight": [
+        4,
+        4,
+        4
+      ],
+      "unequalWindowAreas": [
+        2,
+        2,
+        6,
+        6
+      ],
+      "hiddenTiles": 6,
+      "visibleTiles": 14,
+      "cornerOvercount": 4,
+      "rectanglesFromTwelve": [
+        [
+          1,
+          12
+        ],
+        [
+          2,
+          6
+        ],
+        [
+          3,
+          4
+        ]
+      ],
+      "equalAbsoluteShare": 4
+    }
+  },
+  "localChecks": {
+    "passedTests": 1152,
+    "testFiles": 56,
+    "localPrintables": 10
+  },
+  "ci": [
+    {
+      "headRefOid": "97ac1c820383d2dad13f6feb5e2893e0ee3044e9",
+      "statusCheckRollup": [
+        {
+          "__typename": "CheckRun",
+          "completedAt": "2026-12-11T02:56:06Z",
+          "conclusion": "SUCCESS",
+          "detailsUrl": "https://github.com/oraskdev/eshkol/actions/runs/48699831320/job/149696335977",
+          "name": "chromium",
+          "startedAt": "2026-12-11T02:39:29Z",
+          "status": "COMPLETED",
+          "workflowName": "Public browsing and installed PWA"
+        }
+      ]
+    },
+    {
+      "headRefOid": "bc41e0d4c60511286edbdf2051b76aa726a3c4c9",
+      "statusCheckRollup": [
+        {
+          "__typename": "CheckRun",
+          "completedAt": "2026-12-11T03:04:10Z",
+          "conclusion": "SUCCESS",
+          "detailsUrl": "https://github.com/oraskdev/eshkol/actions/runs/48701392359/job/149701599936",
+          "name": "chromium",
+          "startedAt": "2026-12-11T02:51:33Z",
+          "status": "COMPLETED",
+          "workflowName": "Public browsing and installed PWA"
+        }
+      ]
+    }
+  ],
+  "publicFilters": [
+    {
+      "url": "https://kitaalef.com/worksheets?band=%D7%91&subject=%D7%92%D7%90%D7%95%D7%9E%D7%98%D7%A8%D7%99%D7%94&level=",
+      "level": "",
+      "slugs": [
+        "compare-piece-sizes",
+        "cube-count-v12",
+        "cube-riddle-ta3",
+        "cube-sticks-v12",
+        "draw-shapes-grid-area-w1",
+        "fair-thirds-picnic-mat",
+        "grid-area-halves-count-w1",
+        "grid-half-squares-puzzles-t9",
+        "hidden-poster-corners",
+        "join-garden-plots",
+        "missing-mosaic-row",
+        "one-half-two-outlines",
+        "quarter-window-repair",
+        "rectangle-fence-lines",
+        "right-angle-checker-w1",
+        "right-angle-hunt-home-w1",
+        "right-angle-sorting-game-t9",
+        "rotating-tile-tray",
+        "tile-rectangle-catalogue"
+      ],
+      "acceptedSlugs": [
+        "compare-piece-sizes",
+        "fair-thirds-picnic-mat",
+        "hidden-poster-corners",
+        "join-garden-plots",
+        "missing-mosaic-row",
+        "one-half-two-outlines",
+        "quarter-window-repair",
+        "rectangle-fence-lines",
+        "rotating-tile-tray",
+        "tile-rectangle-catalogue"
+      ]
+    },
+    {
+      "url": "https://kitaalef.com/worksheets?band=%D7%91&subject=%D7%92%D7%90%D7%95%D7%9E%D7%98%D7%A8%D7%99%D7%94&level=%D7%91%D7%A1%D7%99%D7%A1",
+      "level": "בסיס",
+      "slugs": [
+        "compare-piece-sizes",
+        "cube-count-v12",
+        "cube-riddle-ta3",
+        "cube-sticks-v12",
+        "draw-shapes-grid-area-w1",
+        "fair-thirds-picnic-mat",
+        "grid-area-halves-count-w1",
+        "grid-half-squares-puzzles-t9",
+        "hidden-poster-corners",
+        "join-garden-plots",
+        "missing-mosaic-row",
+        "one-half-two-outlines",
+        "quarter-window-repair",
+        "rectangle-fence-lines",
+        "right-angle-checker-w1",
+        "right-angle-hunt-home-w1",
+        "right-angle-sorting-game-t9",
+        "rotating-tile-tray",
+        "tile-rectangle-catalogue"
+      ],
+      "acceptedSlugs": [
+        "compare-piece-sizes",
+        "fair-thirds-picnic-mat",
+        "hidden-poster-corners",
+        "join-garden-plots",
+        "missing-mosaic-row",
+        "one-half-two-outlines",
+        "quarter-window-repair",
+        "rectangle-fence-lines",
+        "rotating-tile-tray",
+        "tile-rectangle-catalogue"
+      ]
+    },
+    {
+      "url": "https://kitaalef.com/worksheets?band=%D7%91&subject=%D7%92%D7%90%D7%95%D7%9E%D7%98%D7%A8%D7%99%D7%94&level=%D7%91%D7%99%D7%A0%D7%99%D7%99%D7%9D",
+      "level": "ביניים",
+      "slugs": [
+        "compare-piece-sizes",
+        "cube-count-v12",
+        "cube-riddle-ta3",
+        "cube-sticks-v12",
+        "draw-shapes-grid-area-w1",
+        "fair-thirds-picnic-mat",
+        "grid-area-halves-count-w1",
+        "grid-half-squares-puzzles-t9",
+        "hidden-poster-corners",
+        "join-garden-plots",
+        "missing-mosaic-row",
+        "one-half-two-outlines",
+        "quarter-window-repair",
+        "rectangle-fence-lines",
+        "right-angle-checker-w1",
+        "right-angle-hunt-home-w1",
+        "right-angle-sorting-game-t9",
+        "rotating-tile-tray",
+        "tile-rectangle-catalogue"
+      ],
+      "acceptedSlugs": [
+        "compare-piece-sizes",
+        "fair-thirds-picnic-mat",
+        "hidden-poster-corners",
+        "join-garden-plots",
+        "missing-mosaic-row",
+        "one-half-two-outlines",
+        "quarter-window-repair",
+        "rectangle-fence-lines",
+        "rotating-tile-tray",
+        "tile-rectangle-catalogue"
+      ]
+    },
+    {
+      "url": "https://kitaalef.com/worksheets?band=%D7%91&subject=%D7%92%D7%90%D7%95%D7%9E%D7%98%D7%A8%D7%99%D7%94&level=%D7%99%D7%99%D7%A9%D7%95%D7%9D",
+      "level": "יישום",
+      "slugs": [
+        "compare-piece-sizes",
+        "cube-count-v12",
+        "cube-riddle-ta3",
+        "cube-sticks-v12",
+        "draw-shapes-grid-area-w1",
+        "fair-thirds-picnic-mat",
+        "grid-area-halves-count-w1",
+        "grid-half-squares-puzzles-t9",
+        "hidden-poster-corners",
+        "join-garden-plots",
+        "missing-mosaic-row",
+        "one-half-two-outlines",
+        "quarter-window-repair",
+        "rectangle-fence-lines",
+        "right-angle-checker-w1",
+        "right-angle-hunt-home-w1",
+        "right-angle-sorting-game-t9",
+        "rotating-tile-tray",
+        "tile-rectangle-catalogue"
+      ],
+      "acceptedSlugs": [
+        "compare-piece-sizes",
+        "fair-thirds-picnic-mat",
+        "hidden-poster-corners",
+        "join-garden-plots",
+        "missing-mosaic-row",
+        "one-half-two-outlines",
+        "quarter-window-repair",
+        "rectangle-fence-lines",
+        "rotating-tile-tray",
+        "tile-rectangle-catalogue"
+      ]
+    },
+    {
+      "url": "https://kitaalef.com/worksheets?band=%D7%91&subject=%D7%92%D7%90%D7%95%D7%9E%D7%98%D7%A8%D7%99%D7%94&level=%D7%94%D7%A2%D7%9E%D7%A7%D7%94",
+      "level": "העמקה",
+      "slugs": [
+        "compare-piece-sizes",
+        "cube-count-v12",
+        "cube-riddle-ta3",
+        "cube-sticks-v12",
+        "draw-shapes-grid-area-w1",
+        "fair-thirds-picnic-mat",
+        "grid-area-halves-count-w1",
+        "grid-half-squares-puzzles-t9",
+        "hidden-poster-corners",
+        "join-garden-plots",
+        "missing-mosaic-row",
+        "one-half-two-outlines",
+        "quarter-window-repair",
+        "rectangle-fence-lines",
+        "right-angle-checker-w1",
+        "right-angle-hunt-home-w1",
+        "right-angle-sorting-game-t9",
+        "rotating-tile-tray",
+        "tile-rectangle-catalogue"
+      ],
+      "acceptedSlugs": [
+        "compare-piece-sizes",
+        "fair-thirds-picnic-mat",
+        "hidden-poster-corners",
+        "join-garden-plots",
+        "missing-mosaic-row",
+        "one-half-two-outlines",
+        "quarter-window-repair",
+        "rectangle-fence-lines",
+        "rotating-tile-tray",
+        "tile-rectangle-catalogue"
+      ]
+    }
+  ],
+  "prints": [
+    {
+      "slug": "missing-mosaic-row",
+      "level": "מדורג",
+      "tasks": 4,
+      "pages": 2,
+      "canonical": "https://kitaalef.com/worksheets/missing-mosaic-row",
+      "expectedConcepts": [
+        "ארבעה מקומות וארבעה אריחים",
+        "שני אריחים",
+        "שנים עשר אריחים",
+        "עשרה אריחים"
+      ],
+      "signedContentHash": "777c235401ca161131d8dc0d8ccd44670786426eded5a9dfa35a1eaaeabbec3f",
+      "previewHash": "714e0fdc9d3c622ea454c11368446719c6cdd527706a811492edebc5532cc19d",
+      "bodyPixelDifference": 1.158
+    },
+    {
+      "slug": "rectangle-fence-lines",
+      "level": "מדורג",
+      "tasks": 4,
+      "pages": 2,
+      "canonical": "https://kitaalef.com/worksheets/rectangle-fence-lines",
+      "expectedConcepts": [
+        "חמש נקודות וחמישה טורים",
+        "ארבעה קווים",
+        "שני קווים אופקיים וחמש עשרה",
+        "חמש עשרה"
+      ],
+      "signedContentHash": "d12d580c61888e0266c0bbcb215c1ea4bb57801bb01423e4b0e1682cd328d20a",
+      "previewHash": "bdf628be5032b7c29b79e93577567027f2026f472d615cd19d2bd82873d7dae2",
+      "bodyPixelDifference": 0.76
+    },
+    {
+      "slug": "rotating-tile-tray",
+      "level": "מדורג",
+      "tasks": 4,
+      "pages": 2,
+      "canonical": "https://kitaalef.com/worksheets/rotating-tile-tray",
+      "expectedConcepts": [
+        "שישה בשורה ושנים עשר במגש",
+        "שש שורות",
+        "שתיים, ארבע, שש, שמונה, עשר, שתים עשרה",
+        "אין אריח חדש"
+      ],
+      "signedContentHash": "105582c7399cb54ea51eb27466c7277b2dfa13ae3247d24803755c606e241b3e",
+      "previewHash": "7571aa23c15a0f4945f9d80c87051bef33874d91cdacea8d441679f0f18db3b7",
+      "bodyPixelDifference": 0.692
+    },
+    {
+      "slug": "join-garden-plots",
+      "level": "מדורג",
+      "tasks": 4,
+      "pages": 2,
+      "canonical": "https://kitaalef.com/worksheets/join-garden-plots",
+      "expectedConcepts": [
+        "שש בראשונה וארבע בשנייה",
+        "חמש משבצות",
+        "עשר משבצות",
+        "עשר משבצות אינן מתחלקות לשלוש"
+      ],
+      "signedContentHash": "6b822f5f296369992c1830493325d5f1fcba4b5f389d845929e084a10a63df42",
+      "previewHash": "99d29a39f7fe8ee21a8af40c2f81bc50505d6d8e4e41d3393f9ff8f3ffd085f8",
+      "bodyPixelDifference": 0.773
+    },
+    {
+      "slug": "fair-thirds-picnic-mat",
+      "level": "מדורג",
+      "tasks": 4,
+      "pages": 2,
+      "canonical": "https://kitaalef.com/worksheets/fair-thirds-picnic-mat",
+      "expectedConcepts": [
+        "ארבע משבצות",
+        "שני שלישים",
+        "שלוש משבצות וחסרה עוד משבצת אחת",
+        "שני ריבועים של שתיים על שתיים"
+      ],
+      "signedContentHash": "c9110db2df1b007992e89b64e64268d37c5fd0ee67690891ee144c6cfec8bd51",
+      "previewHash": "87a7ecb3cbd37c11f5e035f4b03c084f1fedf360ac59bf1a20cf82fa9b211d56",
+      "bodyPixelDifference": 0.752
+    },
+    {
+      "slug": "one-half-two-outlines",
+      "level": "מדורג",
+      "tasks": 4,
+      "pages": 2,
+      "canonical": "https://kitaalef.com/worksheets/one-half-two-outlines",
+      "expectedConcepts": [
+        "ארבע צבועות וארבע לבנות",
+        "ריבוע של ארבע",
+        "ארבע משבצות",
+        "שלוש משבצות צמודות למעלה ואחת מתחת"
+      ],
+      "signedContentHash": "b968180e846ff34bfe8c90268f9304d80a5a7b732a4967cf7a9f82f0654049da",
+      "previewHash": "dcceec333c095553a72f0dea874e16c115dd85d99af10c4cdc151fa3df95acdf",
+      "bodyPixelDifference": 0.659
+    },
+    {
+      "slug": "quarter-window-repair",
+      "level": "מדורג",
+      "tasks": 4,
+      "pages": 2,
+      "canonical": "https://kitaalef.com/worksheets/quarter-window-repair",
+      "expectedConcepts": [
+        "ארבע משבצות שהן רבע",
+        "ארבע בכל שמשה",
+        "שתיים בקטנה ושש בגדולה",
+        "בין הטור השני לשלישי"
+      ],
+      "signedContentHash": "bce57a4e69c0b3d7864ae2b1981038ddff95bad4eeaf385d598a75778de9e60f",
+      "previewHash": "ab5f6fe454039cfa51ca7ff35d66dcb66b253b7834fd423bde4d91504bfcf0af",
+      "bodyPixelDifference": 0.74
+    },
+    {
+      "slug": "hidden-poster-corners",
+      "level": "מדורג",
+      "tasks": 4,
+      "pages": 2,
+      "canonical": "https://kitaalef.com/worksheets/hidden-poster-corners",
+      "expectedConcepts": [
+        "חמש בשורה העליונה וארבע בטור השמאלי",
+        "שש משבצות",
+        "ארבע עשרה",
+        "ארבע משבצות הפינה"
+      ],
+      "signedContentHash": "4feb6057fb5cb37c197391c042b721083f24891bc703b1902d85c3755eca986c",
+      "previewHash": "95513c2fa4a05612f7c326419bf8499b6582abcbed441ec6790ca6208047e7e9",
+      "bodyPixelDifference": 0.773
+    },
+    {
+      "slug": "tile-rectangle-catalogue",
+      "level": "מדורג",
+      "tasks": 4,
+      "pages": 2,
+      "canonical": "https://kitaalef.com/worksheets/tile-rectangle-catalogue",
+      "expectedConcepts": [
+        "שנים עשר אריחים",
+        "שישה בכל אחת משתי השורות וארבעה בכל אחת משלוש",
+        "נשארים שניים",
+        "שלושה דגמים שונים"
+      ],
+      "signedContentHash": "ce5df244615de444e09128b63fe9665832f4e1f02a45cdd24df1f1348ef647e9",
+      "previewHash": "570c5440006e639ff7599c42b04b86bec999165684b7b86ccdc84241c4138dde",
+      "bodyPixelDifference": 0.722
+    },
+    {
+      "slug": "compare-piece-sizes",
+      "level": "מדורג",
+      "tasks": 4,
+      "pages": 2,
+      "canonical": "https://kitaalef.com/worksheets/compare-piece-sizes",
+      "expectedConcepts": [
+        "שמונה בקטן ושש עשרה בגדול",
+        "חצי מהכרטיס הקטן",
+        "בכרטיס הגדול הן רבע מהשלם",
+        "חצי הקטן ורבע הגדול שווים כאן בארבע משבצות"
+      ],
+      "signedContentHash": "9a6bfd237bec544bdf1a99a5f2a11245e2bb61e4abf7081f9491732b585c6bc1",
+      "previewHash": "25aadd8ca7d64dfb9ac2f4be5da83b823d9e0bb02310679bdcda0c8c0f093c39",
+      "bodyPixelDifference": 0.685
+    }
+  ],
+  "qrFooters": [
+    {
+      "url": "https://kitaalef.com/worksheets/compare-piece-sizes",
+      "page": 1
+    },
+    {
+      "url": "https://kitaalef.com/worksheets/compare-piece-sizes",
+      "page": 2
+    },
+    {
+      "url": "https://kitaalef.com/worksheets/fair-thirds-picnic-mat",
+      "page": 1
+    },
+    {
+      "url": "https://kitaalef.com/worksheets/fair-thirds-picnic-mat",
+      "page": 2
+    },
+    {
+      "url": "https://kitaalef.com/worksheets/hidden-poster-corners",
+      "page": 1
+    },
+    {
+      "url": "https://kitaalef.com/worksheets/hidden-poster-corners",
+      "page": 2
+    },
+    {
+      "url": "https://kitaalef.com/worksheets/join-garden-plots",
+      "page": 1
+    },
+    {
+      "url": "https://kitaalef.com/worksheets/join-garden-plots",
+      "page": 2
+    },
+    {
+      "url": "https://kitaalef.com/worksheets/missing-mosaic-row",
+      "page": 1
+    },
+    {
+      "url": "https://kitaalef.com/worksheets/missing-mosaic-row",
+      "page": 2
+    },
+    {
+      "url": "https://kitaalef.com/worksheets/one-half-two-outlines",
+      "page": 1
+    },
+    {
+      "url": "https://kitaalef.com/worksheets/one-half-two-outlines",
+      "page": 2
+    },
+    {
+      "url": "https://kitaalef.com/worksheets/quarter-window-repair",
+      "page": 1
+    },
+    {
+      "url": "https://kitaalef.com/worksheets/quarter-window-repair",
+      "page": 2
+    },
+    {
+      "url": "https://kitaalef.com/worksheets/rectangle-fence-lines",
+      "page": 1
+    },
+    {
+      "url": "https://kitaalef.com/worksheets/rectangle-fence-lines",
+      "page": 2
+    },
+    {
+      "url": "https://kitaalef.com/worksheets/rotating-tile-tray",
+      "page": 1
+    },
+    {
+      "url": "https://kitaalef.com/worksheets/rotating-tile-tray",
+      "page": 2
+    },
+    {
+      "url": "https://kitaalef.com/worksheets/tile-rectangle-catalogue",
+      "page": 1
+    },
+    {
+      "url": "https://kitaalef.com/worksheets/tile-rectangle-catalogue",
+      "page": 2
+    }
+  ],
+  "gates": {
+    "guest": 401,
+    "differentAccount": 403
+  },
+  "responsive": [
+    {
+      "width": 320,
+      "results": 19,
+      "rtl": true,
+      "anonymousPreview": true,
+      "keyboardZoomAndFocus": true,
+      "saveRequiresAuth": true
+    },
+    {
+      "width": 390,
+      "results": 19,
+      "rtl": true,
+      "anonymousPreview": true,
+      "keyboardZoomAndFocus": true,
+      "saveRequiresAuth": true
+    },
+    {
+      "width": 430,
+      "results": 19,
+      "rtl": true,
+      "anonymousPreview": true,
+      "keyboardZoomAndFocus": true,
+      "saveRequiresAuth": true
+    },
+    {
+      "width": 768,
+      "results": 19,
+      "rtl": true,
+      "anonymousPreview": true,
+      "keyboardZoomAndFocus": true,
+      "saveRequiresAuth": true
+    },
+    {
+      "width": 1440,
+      "results": 19,
+      "rtl": true,
+      "anonymousPreview": true,
+      "keyboardZoomAndFocus": true,
+      "saveRequiresAuth": true
+    }
+  ],
+  "accessibility": {
+    "origin": "https://kitaalef.com",
+    "results": [
+      {
+        "path": "/worksheets?band=%D7%91&subject=%D7%92%D7%90%D7%95%D7%9E%D7%98%D7%A8%D7%99%D7%94",
+        "engine": {
+          "name": "axe-core",
+          "version": "4.14.1"
+        },
+        "passed": 28,
+        "violations": [],
+        "manualReview": [
+          "color-contrast",
+          "label-content-name-mismatch"
+        ]
+      },
+      {
+        "path": "/worksheets/missing-mosaic-row",
+        "engine": {
+          "name": "axe-core",
+          "version": "4.14.1"
+        },
+        "passed": 28,
+        "violations": [],
+        "manualReview": [
+          "color-contrast",
+          "label-content-name-mismatch"
+        ]
+      },
+      {
+        "path": "/learn/grade-two-rectangle-rows-and-shares",
+        "engine": {
+          "name": "axe-core",
+          "version": "4.14.1"
+        },
+        "passed": 26,
+        "violations": [],
+        "manualReview": [
+          "color-contrast",
+          "label-content-name-mismatch"
+        ]
+      }
+    ]
+  },
+  "previewRetry": {
+    "path": "/worksheets/missing-mosaic-row",
+    "width": 320,
+    "announcedFailure": true,
+    "keyboardRetry": true,
+    "imageDimensions": [
+      839,
+      1186
+    ]
+  },
+  "installed": {
+    "release": "298a673d29e1c97174cb71c167a6987bba70f469",
+    "manifestId": "https://kitaalef.com/",
+    "registration": {
+      "badgeCount": 0,
+      "fileHandlers": []
+    },
+    "pages": [
+      {
+        "name": "installed-pwa-navigation",
+        "url": "https://kitaalef.com/worksheets?band=%D7%91&subject=%D7%92%D7%90%D7%95%D7%9E%D7%98%D7%A8%D7%99%D7%94",
+        "width": 500,
+        "standalone": true
+      },
+      {
+        "name": "installed-pwa-worksheet",
+        "url": "https://kitaalef.com/worksheets/missing-mosaic-row",
+        "width": 500,
+        "standalone": true
+      },
+      {
+        "name": "installed-pwa-registration",
+        "url": "https://kitaalef.com/worksheets/missing-mosaic-row",
+        "width": 500,
+        "standalone": true
+      }
+    ]
+  },
+  "sitemaps": {
+    "checkedUTC": "2026-12-11T03:21:32.583075+00:00",
+    "validated": [
+      {
+        "url": "https://kitaalef.com/sitemap.xml",
+        "schema": "siteindex.xsd",
+        "result": "pass"
+      },
+      {
+        "url": "https://kitaalef.com/sitemaps/site.xml",
+        "entries": 25,
+        "result": "pass",
+        "schema": "sitemap.xsd + news + XHTML alternate links"
+      },
+      {
+        "url": "https://kitaalef.com/sitemaps/learning.xml",
+        "entries": 2013,
+        "result": "pass",
+        "schema": "sitemap.xsd + news + XHTML alternate links"
+      },
+      {
+        "url": "https://kitaalef.com/sitemaps/worksheets.xml",
+        "entries": 5667,
+        "result": "pass",
+        "schema": "sitemap.xsd + news + XHTML alternate links"
+      },
+      {
+        "url": "https://kitaalef.com/sitemaps/kindergarten.xml",
+        "entries": 402,
+        "result": "pass",
+        "schema": "sitemap.xsd + news + XHTML alternate links"
+      },
+      {
+        "url": "https://kitaalef.com/sitemaps/teachers.xml",
+        "entries": 7,
+        "result": "pass",
+        "schema": "sitemap.xsd + news + XHTML alternate links"
+      },
+      {
+        "url": "https://kitaalef.com/sitemaps/parents.xml",
+        "entries": 1,
+        "result": "pass",
+        "schema": "sitemap.xsd + news + XHTML alternate links"
+      },
+      {
+        "url": "https://kitaalef.com/sitemaps/students.xml",
+        "entries": 1,
+        "result": "pass",
+        "schema": "sitemap.xsd + news + XHTML alternate links"
+      },
+      {
+        "url": "https://kitaalef.com/sitemaps/exams.xml",
+        "entries": 2,
+        "result": "pass",
+        "schema": "sitemap.xsd + news + XHTML alternate links"
+      },
+      {
+        "url": "https://kitaalef.com/sitemaps/games.xml",
+        "entries": 32,
+        "result": "pass",
+        "schema": "sitemap.xsd + news + XHTML alternate links"
+      },
+      {
+        "url": "https://kitaalef.com/sitemaps/tools.xml",
+        "entries": 272,
+        "result": "pass",
+        "schema": "sitemap.xsd + news + XHTML alternate links"
+      },
+      {
+        "url": "https://kitaalef.com/sitemaps/calendar.xml",
+        "entries": 253,
+        "result": "pass",
+        "schema": "sitemap.xsd + news + XHTML alternate links"
+      },
+      {
+        "url": "https://kitaalef.com/sitemaps/magazine.xml",
+        "entries": 2245,
+        "result": "pass",
+        "schema": "sitemap.xsd + news + XHTML alternate links"
+      },
+      {
+        "url": "https://kitaalef.com/sitemaps/news.xml",
+        "entries": 2,
+        "result": "pass",
+        "schema": "sitemap.xsd + news + XHTML alternate links"
+      },
+      {
+        "url": "https://kitaalef.com/sitemaps/recent-news.xml",
+        "entries": 0,
+        "result": "empty news sitemap",
+        "schema": "urlset requires one URL",
+        "newestRssDate": "2026-12-04T04:30:05+00:00",
+        "providerGuidance": "https://developers.google.com/search/docs/crawling-indexing/sitemaps/news-sitemap"
+      },
+      {
+        "url": "https://kitaalef.com/sitemaps/languages.xml",
+        "entries": 6,
+        "result": "pass",
+        "schema": "sitemap.xsd + news + XHTML alternate links"
+      }
+    ]
+  },
+  "policy": "age-matched-source-v1",
+  "eligibleCoverage": {
+    "total": 2548,
+    "satisfied": 1216,
+    "remaining": 1332,
+    "empty": 364
+  },
+  "allLevelUnionsChecked": 637,
+  "unionsAtMinimum": 328,
+  "eligiblePairs": 637,
+  "curriculumAssessmentPairs": 2287,
+  "uniqueWorksheets": 5563,
+  "catalogueProgress": {
+    "guides": 2238,
+    "lessons": 2012,
+    "worksheets": 5563,
+    "workedExercises": 1953,
+    "detailedExplanations": 1004,
+    "calendarAndInstitutionPages": 252,
+    "games": 31,
+    "toolsAndGames": 301,
+    "calendarPages": 252,
+    "institutions": 56,
+    "healthyNewsSources": 116,
+    "publicPagesExcludingNews": 10385,
+    "reviewedIntents": 824,
+    "reviewedPhrases": 4739
+  },
+  "indexing": "unverified",
+  "nextCurriculumReview": {
+    "grade": "ד",
+    "subject": "חגים ומועדים",
+    "eligibleInProduction": true,
+    "broaderBandWorksheets": [
+      {
+        "slug": "pilgrim-festivals-y3",
+        "band": "ד׳–ו׳",
+        "levels": [
+          "בסיס",
+          "ביניים",
+          "יישום",
+          "העמקה"
+        ]
+      },
+      {
+        "slug": "omer-count-dates-y3",
+        "band": "ד׳–ו׳",
+        "levels": [
+          "בסיס",
+          "ביניים",
+          "יישום",
+          "העמקה"
+        ]
+      },
+      {
+        "slug": "pilgrim-festivals-review-t8",
+        "band": "ד׳–ו׳",
+        "levels": [
+          "בסיס",
+          "ביניים",
+          "יישום",
+          "העמקה"
+        ]
+      },
+      {
+        "slug": "omer-weeks-and-days-drill-n35",
+        "band": "ג׳–ה׳",
+        "levels": [
+          "בסיס",
+          "ביניים",
+          "יישום",
+          "העמקה"
+        ]
+      },
+      {
+        "slug": "omer-count-hebrew-calendar-n35",
+        "band": "ג׳–ה׳",
+        "levels": [
+          "בסיס",
+          "ביניים",
+          "יישום",
+          "העמקה"
+        ]
+      },
+      {
+        "slug": "hanukkah-candles-total-practice-n35",
+        "band": "ג׳–ו׳",
+        "levels": [
+          "בסיס",
+          "ביניים",
+          "יישום",
+          "העמקה"
+        ]
+      },
+      {
+        "slug": "hanukkah-menorah-word-problems-n35",
+        "band": "ג׳–ו׳",
+        "levels": [
+          "בסיס",
+          "ביניים",
+          "יישום",
+          "העמקה"
+        ]
+      },
+      {
+        "slug": "hanukkah-candle-riddles-t19",
+        "band": "ג׳–ו׳",
+        "levels": [
+          "בסיס",
+          "ביניים",
+          "יישום",
+          "העמקה"
+        ]
+      },
+      {
+        "slug": "omer-count-riddles-t21",
+        "band": "ג׳–ה׳",
+        "levels": [
+          "בסיס",
+          "ביניים",
+          "יישום",
+          "העמקה"
+        ]
+      }
+    ],
+    "primaryText": {
+      "url": "https://github.com/openscriptures/morphhb/blob/db6c5c9b46b8f39346f10915ddb1a70dcd429901/wlc/Exod.xml",
+      "ref": "db6c5c9b46b8f39346f10915ddb1a70dcd429901",
+      "sha256": "04868367cdacb6ccdc61488e923e20f918172042e6437842a0621f63ac5b847f",
+      "verses": {
+        "Exod.23.14": "שלש רגלים תחג לי בשנה",
+        "Exod.23.15": "את חג המצות תשמר שבעת ימים תאכל מצות כאשר צויתך למועד חדש האביב כי בו יצאת ממצרים ולא יראו פני ריקם",
+        "Exod.23.16": "וחג הקציר בכורי מעשיך אשר תזרע בשדה וחג האסף בצאת השנה באספך את מעשיך מן השדה",
+        "Exod.23.17": "שלש פעמים בשנה יראה כל זכורך אל פני האדן יהוה"
+      },
+      "gradeMatch": "Grade 4 listing verified separately against the state Bible teaching site",
+      "reason": "The Hebrew primary text supports the names and seasons. The grade listing and unit references are in grade-sources.json."
+    },
+    "gradeEvidence": {
+      "issuer": "אתר תנ״ך ממלכתי",
+      "grade": "ד",
+      "gradeListing": "https://edu.929.org.il/age_group/%D7%93/",
+      "listingSha256": "a3cc6bcb5c75fb3815eacb346aafd66b3756e4fe67c8a6174bf51a7c4ac24373",
+      "units": [
+        {
+          "title": "פסח דורות – אתר תנ\"ך ממלכתי",
+          "url": "https://edu.929.org.il/unit/%d7%a4%d7%a1%d7%97-%d7%93%d7%95%d7%a8%d7%95%d7%aa/",
+          "sha256": "a58e10c9ae5f33259e58b03068025209cac36e7fe01d04eddd4397aae40d8cc7",
+          "grade4Listing": "יחידה פסח דורות שמות יב פסח דורות נעסוק בליל יציאת מצרים. נלמד על ההכנות ליציאה, ובהן אכילת... שמות"
+        },
+        {
+          "title": "משפטים – אתר תנ\"ך ממלכתי",
+          "url": "https://edu.929.org.il/unit/%d7%9e%d7%a9%d7%a4%d7%98%d7%99%d7%9d/",
+          "sha256": "0be5e85473fc662d3c184e397335e0610eaee7470ff96b788f1ec9cb7449579c",
+          "grade4Listing": "יחידה משפטים שמות כג משפטים פרשת משפטים מלאה ציוויים של אלוהים לעם ישראל במגוון נושאים,... שמות"
+        }
+      ]
+    },
+    "ageMatchedEvidence": "Grade 4 state Bible curriculum lists the Passover and Exodus 23 units. Acceptance of the nine older multi-grade sheets remains pending.",
+    "acceptedInThisRun": 0,
+    "arithmeticPrecheck": {
+      "calculatedAnswers": {
+        "omer-count-dates-y3": [
+          15,
+          6,
+          7,
+          177
+        ],
+        "omer-weeks-and-days-drill-n35": [
+          [
+            2,
+            0
+          ],
+          [
+            4,
+            3
+          ],
+          41,
+          4
+        ],
+        "omer-count-hebrew-calendar-n35": [
+          5,
+          [
+            15,
+            [
+              2,
+              1
+            ]
+          ],
+          [
+            18,
+            [
+              4,
+              5
+            ]
+          ],
+          [
+            48,
+            2
+          ]
+        ],
+        "omer-count-riddles-t21": [
+          [
+            3,
+            0
+          ],
+          [
+            5,
+            5
+          ],
+          44,
+          [
+            2,
+            4
+          ]
+        ],
+        "hanukkah-candles-total-practice-n35": [
+          6,
+          36,
+          44,
+          [
+            2,
+            2
+          ]
+        ],
+        "hanukkah-menorah-word-problems-n35": [
+          7,
+          30,
+          [
+            37,
+            44
+          ],
+          35
+        ],
+        "hanukkah-candle-riddles-t19": [
+          6,
+          [
+            11,
+            4,
+            44
+          ],
+          [
+            8,
+            36
+          ],
+          [
+            24,
+            24
+          ]
+        ]
+      },
+      "verifiedArithmeticTasks": 28,
+      "acceptanceCredit": 0,
+      "reviewNotes": [
+        "The candle model specifies one new attendant candle per lamp each evening.",
+        "Dates use the modern fixed Hebrew calendar and the stated traditional count.",
+        "A numerical check does not certify the age/subject assignment or the printable."
+      ]
+    },
+    "calendarPracticeSources": [
+      {
+        "topic": "omer",
+        "title": "שולחן ערוך אורח חיים תפט א",
+        "url": "https://he.wikisource.org/wiki/%D7%A9%D7%95%D7%9C%D7%97%D7%9F_%D7%A2%D7%A8%D7%95%D7%9A_%D7%90%D7%95%D7%A8%D7%97_%D7%97%D7%99%D7%99%D7%9D_%D7%AA%D7%A4%D7%98_%D7%90",
+        "sha256": "6af8d5bcf9afc7b3f4c83f514dd9451046aded07fe68d58ea08a0f282faa4323",
+        "excerpt": "סופר כל הלילה ומצוה על כל אחד לספור לעצמו וצריך לספור מעומד ולברך תחלה וסופר הימים והשבועות כיצד ביום הראשון אומר היום יום אחד (בעומר) עד שמגיע לשבעה ימים ואז יאמר היום שבעה ימים שהם שבוע אחד (בעומר) וביום שמיני יאמר היום שמונה ימים שה"
+      },
+      {
+        "topic": "add-candle",
+        "title": "שולחן ערוך אורח חיים תרעא ב",
+        "url": "https://he.wikisource.org/wiki/%D7%A9%D7%95%D7%9C%D7%97%D7%9F_%D7%A2%D7%A8%D7%95%D7%9A_%D7%90%D7%95%D7%A8%D7%97_%D7%97%D7%99%D7%99%D7%9D_%D7%AA%D7%A8%D7%A2%D7%90_%D7%91",
+        "sha256": "3567813bdcb239ba3891838751c9abed50c77d6cb4d54ca09d63cdb550e05f52",
+        "excerpt": " · באר הגולה שולחן ערוך עריכה כמה נרות מדליק? * בלילה הראשון מדליק אחד, ד מכאן ואילך מוסיף והולך ה אחד בכל לילה, ו עד שבליל אחרון ז יהיו שמונה. ואפילו אם רבים בני הבית ח * לא ידליקו יותר. הגה: ט * ויש אומרים דכל אחד מבני הבית י ידליק ("
+      },
+      {
+        "topic": "extra-light",
+        "title": "שולחן ערוך אורח חיים תרעג א",
+        "url": "https://he.wikisource.org/wiki/%D7%A9%D7%95%D7%9C%D7%97%D7%9F_%D7%A2%D7%A8%D7%95%D7%9A_%D7%90%D7%95%D7%A8%D7%97_%D7%97%D7%99%D7%99%D7%9D_%D7%AA%D7%A8%D7%A2%D7%92_%D7%90",
+        "sha256": "223792693a37f5364be6a3969d8bb85292ee5b82a63c1d297c7e15f8bf300898",
+        "excerpt": "נו מרחוק קצת משאר נרות מצוה: הגה: ובמדינות אלו אין נוהגים להוסיף רק יז מניח אצלן יח השמש שבו מדליק הנרות והוא יט עדיף טפי ויש לעשותו כ יותר ארוך משאר נרות שאם בא להשתמש ישתמש לאותו נר. (מרדכי) כא אם נתערב נר חנוכה האסור בהנאה בשאר נרות"
+      }
+    ]
+  },
+  "previouslyAcceptedCohortsRechecked": {
+    "catalogueRelease": "298a673d29e1c97174cb71c167a6987bba70f469",
+    "cohorts": [
+      {
+        "band": "גן 5–6",
+        "subject": "ראייה מרחבית וגאומטריה",
+        "receipt": "preschool-spatial-56-live.json",
+        "releaseTestedForPDFs": "9f45b924744103cad0665245881c728f334d8bee",
+        "acceptedDistinct": 10,
+        "acceptedTasks": 40,
+        "checkedQRFooters": 20,
+        "currentlyVisibleByFilter": {
+          "all": 10,
+          "בסיס": 10,
+          "ביניים": 10,
+          "יישום": 10,
+          "העמקה": 10
+        }
+      },
+      {
+        "band": "גן 3–4",
+        "subject": "בריאות והרגלים",
+        "receipt": "preschool-health-34-live.json",
+        "releaseTestedForPDFs": "a1abbe821652c23933e1b9629205e2bd69d98bbe",
+        "acceptedDistinct": 10,
+        "acceptedTasks": 40,
+        "checkedQRFooters": 20,
+        "currentlyVisibleByFilter": {
+          "all": 10,
+          "בסיס": 10,
+          "ביניים": 10,
+          "יישום": 10,
+          "העמקה": 10
+        }
+      },
+      {
+        "band": "גן 5–6",
+        "subject": "מדידה",
+        "receipt": "preschool-capacity-56-live.json",
+        "releaseTestedForPDFs": "deb28cead81b8ec0fe1887ad22e0baf7b6c8d45d",
+        "acceptedDistinct": 10,
+        "acceptedTasks": 40,
+        "checkedQRFooters": 20,
+        "currentlyVisibleByFilter": {
+          "all": 10,
+          "בסיס": 10,
+          "ביניים": 10,
+          "יישום": 10,
+          "העמקה": 10
+        }
+      },
+      {
+        "band": "גן 3–4",
+        "subject": "עברית",
+        "receipt": "preschool-hebrew-34-live.json",
+        "releaseTestedForPDFs": "6f3eb9f8478d7c9f121b7c9f341ff0e2ba1cc31f",
+        "acceptedDistinct": 10,
+        "acceptedTasks": 40,
+        "checkedQRFooters": 20,
+        "currentlyVisibleByFilter": {
+          "all": 10,
+          "בסיס": 10,
+          "ביניים": 10,
+          "יישום": 10,
+          "העמקה": 10
+        }
+      },
+      {
+        "band": "א",
+        "subject": "גאומטריה",
+        "receipt": "grade-one-paper-geometry-live.json",
+        "releaseTestedForPDFs": "d5c83c1fe3ee83bcfde717d51aa574fa907cfd87",
+        "acceptedDistinct": 10,
+        "acceptedTasks": 40,
+        "checkedQRFooters": 20,
+        "currentlyVisibleByFilter": {
+          "all": 19,
+          "בסיס": 19,
+          "ביניים": 19,
+          "יישום": 19,
+          "העמקה": 19
+        }
+      },
+      {
+        "band": "ב",
+        "subject": "גאומטריה",
+        "receipt": "grade-two-array-geometry-live.json",
+        "releaseTestedForPDFs": "298a673d29e1c97174cb71c167a6987bba70f469",
+        "acceptedDistinct": 10,
+        "acceptedTasks": 40,
+        "checkedQRFooters": 20,
+        "currentlyVisibleByFilter": {
+          "all": 19,
+          "בסיס": 19,
+          "ביניים": 19,
+          "יישום": 19,
+          "העמקה": 19
+        }
+      }
+    ],
+    "levels": [
+      "בסיס",
+      "ביניים",
+      "יישום",
+      "העמקה"
+    ],
+    "acceptedDistinct": 60,
+    "currentFilters": 30
+  }
+}

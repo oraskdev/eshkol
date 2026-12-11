@@ -1,6 +1,6 @@
 {
-  "release": "d5c83c1fe3ee83bcfde717d51aa574fa907cfd87",
-  "asOf": "2026-12-11T02:33:16.459657+00:00",
+  "release": "298a673d29e1c97174cb71c167a6987bba70f469",
+  "asOf": "2026-12-11T03:21:41.545239+00:00",
   "site": "https://kitaalef.com",
   "requirement": "Ten distinct appropriate worksheets in each eligible age, subject, and named difficulty. All-level views deduplicate shared worksheets. Unmapped subjects require curriculum assessment.",
   "policy": "age-matched-source-v1",
@@ -33,26 +33,16 @@
   "eligiblePairCount": 637,
   "eligibleCoverage": {
     "total": 2548,
-    "satisfied": 1212,
-    "remaining": 1336,
+    "satisfied": 1216,
+    "remaining": 1332,
     "empty": 364
   },
-  "allLevelsMet": 327,
+  "allLevelsMet": 328,
   "snapshot": "worksheet-coverage-matrix.json",
   "liveCatalogue": "https://kitaalef.com/api/learning/worksheet-coverage",
   "publicSitemap": "https://kitaalef.com/sitemap.xml",
   "continuation": "Active hourly. Continue the lowest eligible coverage; unsupported pairs require source and age review. Hourly progress is conditional on available editorial capacity and configured spending.",
   "nextEditorialBatches": [
-    {
-      "band": "ב",
-      "subject": "גאומטריה",
-      "counts": {
-        "בסיס": 9,
-        "ביניים": 9,
-        "יישום": 9,
-        "העמקה": 9
-      }
-    },
     {
       "band": "ד",
       "subject": "חגים ומועדים",
@@ -116,26 +106,26 @@
   ],
   "liveEditorialCounts": {
     "guides": 2238,
-    "lessons": 2011,
-    "worksheets": 5553,
-    "workedExercises": 1793,
-    "detailedExplanations": 1003,
-    "calendarAndInstitutionPages": 249,
+    "lessons": 2012,
+    "worksheets": 5563,
+    "workedExercises": 1953,
+    "detailedExplanations": 1004,
+    "calendarAndInstitutionPages": 252,
     "games": 31,
     "toolsAndGames": 301,
-    "calendarPages": 249,
+    "calendarPages": 252,
     "institutions": 56,
-    "healthyNewsSources": 115,
-    "publicPagesExcludingNews": 10371,
+    "healthyNewsSources": 116,
+    "publicPagesExcludingNews": 10385,
     "reviewedIntents": 824,
     "reviewedPhrases": 4739
   },
-  "uniquePublicCanonicals": 10907,
-  "printRuntimeRelease": "d5c83c1fe3ee83bcfde717d51aa574fa907cfd87",
+  "uniquePublicCanonicals": 10922,
+  "printRuntimeRelease": "298a673d29e1c97174cb71c167a6987bba70f469",
   "latestBatch": {
-    "cohort": "א",
+    "cohort": "ב",
     "subject": "גאומטריה",
-    "receipt": "grade-one-paper-geometry-live.json",
+    "receipt": "grade-two-array-geometry-live.json",
     "acceptedDistinct": 10,
     "newDistinct": 10,
     "byLevel": [

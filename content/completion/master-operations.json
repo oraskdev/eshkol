@@ -1323,5 +1323,30 @@
     "independentlyCheckedPeriods": 22,
     "previouslyVerifiedWorksheetTasksRecognized": 160,
     "newExercisesPublishedByThisCountingChange": 0
+  },
+  "gradeTwoGeometryVerification": {
+    "receipt": "grade-two-array-geometry-live.json",
+    "checkedUTC": "2026-12-11T03:21:41.545239+00:00",
+    "release": "298a673d29e1c97174cb71c167a6987bba70f469",
+    "newLesson": "https://kitaalef.com/learn/grade-two-rectangle-rows-and-shares",
+    "newVerifiedWorksheets": 10,
+    "verifiedWorksheetTasks": 40,
+    "catalogueCounts": {
+      "guides": 2238,
+      "lessons": 2012,
+      "worksheets": 5563,
+      "workedExercises": 1953,
+      "detailedExplanations": 1004,
+      "calendarAndInstitutionPages": 252,
+      "games": 31,
+      "toolsAndGames": 301,
+      "calendarPages": 252,
+      "institutions": 56,
+      "healthyNewsSources": 116,
+      "publicPagesExcludingNews": 10385,
+      "reviewedIntents": 824,
+      "reviewedPhrases": 4739
+    },
+    "distinctPublicCanonicals": 10922
   }
 }
