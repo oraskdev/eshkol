@@ -51,5 +51,9 @@
 .public-sample tr[id^="calendar-period-"] { scroll-margin-block-start: 6rem; }
 .public-sample tr:target { background: #fff1c7; }
 @media print {
-  .calendar-outlook { display: none; }
+  .portal:has(article.hub-calendars) :is(.portal-top, .portal-dock, .market-footer),
+  article.hub-calendars > nav,
+  .calendar-outlook {
+    display: none;
+  }
 }
