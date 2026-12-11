@@ -486,17 +486,20 @@ export async function worksheetPDF(
     printText(pdf.fontSize(14), graph.answer, 48, 555, { width: 494, align });
   }
   const practice = measurementPractice(r.slug);
-  if (practice.length) {
+  const rowsPerPage = 4;
+  for (let start = 0; start < practice.length; start += rowsPerPage) {
     page(graph ? "תרגול בקריאת תרשימים" : "תרגול במדידה");
-    practice.forEach(({ prompt }, index) => {
-      const y = 208 + index * 120;
-      printText(pdf.fontSize(14), (index + 1) + ". " + prompt, 48, y, { width: 494, align });
+    practice.slice(start, start + rowsPerPage).forEach(({ prompt }, row) => {
+      const y = 208 + row * 120;
+      printText(pdf.fontSize(14), (start + row + 1) + ". " + prompt, 48, y, { width: 494, align });
       pdf.moveTo(52, y + 85).lineTo(541, y + 85).strokeColor("#918b9a").stroke();
     });
+  }
+  for (let start = 0; start < practice.length; start += rowsPerPage) {
     page(graph ? "פתרונות לתרגול בתרשימים" : "פתרונות לתרגול במדידה");
-    practice.forEach(({ answer, why }, index) => {
-      const y = 208 + index * 120;
-      printText(pdf.fontSize(16), (index + 1) + ". " + answer, 48, y, { width: 494, align });
+    practice.slice(start, start + rowsPerPage).forEach(({ answer, why }, row) => {
+      const y = 208 + row * 120;
+      printText(pdf.fontSize(16), (start + row + 1) + ". " + answer, 48, y, { width: 494, align });
       printText(pdf.fontSize(13), why, 48, y + 32, { width: 494, align });
     });
   }
