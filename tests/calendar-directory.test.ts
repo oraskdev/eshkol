@@ -35,6 +35,13 @@ it("keeps all active and tied next periods, even when the calendar is unsorted",
     ["next", "2027-03-08", "2027-03-10"], ["today", "2027-03-05", "2027-03-05"],
     ["also next", "2027-03-08", "2027-03-08"],
   ];
-  expect(calendarOutlook(dates, "2027-03-05")).toEqual({ active: [1, 3], next: [2, 4], nextStart: "2027-03-08" });
-  expect(calendarOutlook(dates, "2027-03-20")).toEqual({ active: [], next: [], nextStart: undefined });
+  expect(calendarOutlook(dates, "2027-03-05")).toEqual({ active: [1, 3], next: [2, 4], nextStart: "2027-03-08", nextChange: "2027-03-06" });
+  expect(calendarOutlook(dates, "2027-03-20")).toEqual({ active: [], next: [], nextStart: undefined, nextChange: undefined });
+});
+
+it("moves from the inclusive last day to the first change, including across a leap day", () => {
+  expect(calendarOutlook(calendar.dates, "2028-02-27").nextChange).toBe("2028-02-28");
+  expect(calendarOutlook(calendar.dates, "2028-02-29").nextChange).toBe("2028-03-01");
+  expect(calendarOutlook(calendar.dates, "2028-03-03").nextChange).toBe("2028-03-04");
+  expect(calendarOutlook(calendar.dates, "2028-03-04").nextChange).toBeUndefined();
 });
