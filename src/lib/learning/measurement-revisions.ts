@@ -18,4 +18,6 @@ export const measurementRevisions: Readonly<Partial<Record<string, string>>> = {
   "/learn/grade-three-missing-side": "2026-12-11",
   "/learn/grade-three-mosaic-area": "2026-12-11",
   "/learn/grade-three-divide-a-floor": "2026-12-11",
+  "/learn/grade-three-picture-graph-key": "2026-12-11",
+  "/learn/grade-three-scaled-bar-comparison": "2026-12-11",
 };
