@@ -129,3 +129,7 @@ The two graph lessons now contain sixteen independently checked problems in tota
 ## December 11 news and analytics operations
 
 The operations release adds a property-level GA4 comparison for national administrators and repairs provider selection in the existing news worker. The release report records production checks and outstanding dependencies. [News, analytics and storage report](KitaAlef-NEWS-ANALYTICS-STORAGE-2026-12-11.md)
+
+## December 11 university exam calendars
+
+Four Hebrew institution pages cover 36 verified teaching, study and examination periods at UCLA, Washington, Cornell and Yale College. [Release, print checks and current inventory](KitaAlef-UNIVERSITY-EXAM-CALENDARS-2026-12-11.md)
