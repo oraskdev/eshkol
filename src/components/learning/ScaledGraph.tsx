@@ -25,6 +25,28 @@ export function ScaledGraph({ graph }: { graph: GraphExample }) {
           {Array.from({length: maximum / graph.unit + 1}, (_, n) => <span key={n}>{n * graph.unit}</span>)}
         </div>
       </div>}
+      <details className="scaled-graph-data">
+        <summary>בדיקת הקריאה בעזרת טבלת נתונים</summary>
+        <table>
+          <caption>{graph.title}</caption>
+          <thead>
+            <tr>
+              <th scope="col">{graph.category}</th>
+              <th scope="col">{bars ? "מרווחים מהאפס" : "מספר עיגולים"}</th>
+              <th scope="col">{graph.measure}</th>
+            </tr>
+          </thead>
+          <tbody>
+            {graph.labels.map((label, index) => (
+              <tr key={label}>
+                <th scope="row">{label}</th>
+                <td>{graph.values[index] / graph.unit}</td>
+                <td>{graph.values[index]}</td>
+              </tr>
+            ))}
+          </tbody>
+        </table>
+      </details>
       <details><summary>{graph.question}</summary><p>{graph.answer}</p></details>
     </figure>
   );
