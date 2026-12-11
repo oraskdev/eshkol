@@ -164,6 +164,10 @@ export function findCalendarPeriods(collection: Calendar[], query: string, day: 
   return { invalidDate, results };
 }
 
+export function calendarPeriodDays(start: string, end: string) {
+  return (Date.parse(end + "T00:00:00Z") - Date.parse(start + "T00:00:00Z")) / 86_400_000 + 1;
+}
+
 // Calendar dates are inclusive ISO days. Source tables can list simultaneous
 // deadlines and overlapping periods in a non-chronological order.
 export function calendarOutlook(dates: Period[], day: string) {

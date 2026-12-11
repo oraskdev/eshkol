@@ -1,5 +1,5 @@
 import { describe, expect, it } from "vitest";
-import { calendarOutlook, findCalendarPeriods } from "@/lib/learning/calendar-collections";
+import { calendarOutlook, calendarPeriodDays, findCalendarPeriods } from "@/lib/learning/calendar-collections";
 
 const calendar = {
   slug: "example",
@@ -51,4 +51,10 @@ it("moves back across a leap day and stops at the first boundary", () => {
   expect(calendarOutlook(calendar.dates, "2028-03-04").previousChange).toBe("2028-03-03");
   expect(calendarOutlook(calendar.dates, "2028-03-01").previousChange).toBe("2028-02-28");
   expect(calendarOutlook(calendar.dates, "2028-02-28").previousChange).toBeUndefined();
+});
+
+it("counts both ends of the published period, including leap days and clock changes", () => {
+  expect(calendarPeriodDays("2027-01-04", "2027-01-04")).toBe(1);
+  expect(calendarPeriodDays("2028-02-28", "2028-03-01")).toBe(3);
+  expect(calendarPeriodDays("2027-03-25", "2027-03-29")).toBe(5);
 });
