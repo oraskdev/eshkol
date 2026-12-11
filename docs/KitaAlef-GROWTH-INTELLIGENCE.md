@@ -137,3 +137,7 @@ Four Hebrew institution pages cover 36 verified teaching, study and examination 
 ## December 11 Grade 3 mass and liquid-volume exercises
 
 Sixteen additional exercises extend two published lessons to twelve questions each, with measured quantities, worked solutions and live print checks. The national dashboard also links a super-admin to Google’s API activation page when Google reports the service is disabled. [Release, print checks and current inventory](KitaAlef-GRADE-THREE-MASS-VOLUME-EXTENSION-2026-12-11.md)
+
+## December 11 MIT and Duke calendars
+
+Two new Hebrew calendars detail twenty verified date ranges, including MIT’s split May examination period and Duke’s overlapping reading periods. [Release, print checks and current inventory](KitaAlef-MIT-DUKE-CALENDARS-2026-12-11.md)

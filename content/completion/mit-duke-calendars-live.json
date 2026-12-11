@@ -1,0 +1,357 @@
+{
+  "verifiedAt": "2026-12-11T17:20:04.739363+00:00",
+  "release": {
+    "release": "1c6dade7fc1281da8848958de6071a456f14a2a0",
+    "id": "dep-dce2osuq1p3s73f121ag",
+    "status": "live",
+    "finishedAt": "2026-12-11T17:18:35.173142Z"
+  },
+  "prodPR": "https://github.com/oraskdev/eshkol/pull/353",
+  "buildAndJourneys": "https://github.com/oraskdev/eshkol/actions/runs/48831593371/job/150147157085",
+  "unitTests": 1166,
+  "periodsComparedToSources": [
+    {
+      "slug": "mit-january-activities-and-half-term-exams-2026-27",
+      "source": "https://registrar.mit.edu/calendar",
+      "sourceSha256": "7e50e5f6cc9bbfa95aae3542eb2d00b247448415a686b4f4d22011f2d022b849",
+      "periods": 10
+    },
+    {
+      "slug": "duke-reading-periods-and-spring-registration-2026-27",
+      "source": "https://registrar.duke.edu/2026-2027-academic-calendar/",
+      "sourceSha256": "25d69c356df825dd9ba49f26e15db68c6f8dd49c9003b7bbedf255a1b5e9e8b7",
+      "periods": 10
+    }
+  ],
+  "pages": [
+    {
+      "url": "https://kitaalef.com/calendars/mit-january-activities-and-half-term-exams-2026-27",
+      "source": "https://registrar.mit.edu/calendar",
+      "periods": 10,
+      "sitemap": true,
+      "selfCanonical": true,
+      "allowsIndexing": true
+    },
+    {
+      "url": "https://kitaalef.com/calendars/duke-reading-periods-and-spring-registration-2026-27",
+      "source": "https://registrar.duke.edu/2026-2027-academic-calendar/",
+      "periods": 10,
+      "sitemap": true,
+      "selfCanonical": true,
+      "allowsIndexing": true
+    }
+  ],
+  "prints": [
+    {
+      "url": "https://kitaalef.com/calendars/mit-january-activities-and-half-term-exams-2026-27",
+      "pages": 1,
+      "paperSize": "A4",
+      "textWithinPaper": true,
+      "verifiedDateCells": 20,
+      "officialSourceLink": true,
+      "sha256": "4ab3ad1c303c6f452a7999ceb198f9e89947172b0c06d1d31d1da49016d60cfd"
+    },
+    {
+      "url": "https://kitaalef.com/calendars/duke-reading-periods-and-spring-registration-2026-27",
+      "pages": 1,
+      "paperSize": "A4",
+      "textWithinPaper": true,
+      "verifiedDateCells": 20,
+      "officialSourceLink": true,
+      "sha256": "1fa8c110edea1f6278591b9abb8761f81350cf1d59b2c91fa4e61d717c9c014e"
+    }
+  ],
+  "liveBrowser": {
+    "checks": [
+      {
+        "slug": "mit-january-activities-and-half-term-exams-2026-27",
+        "width": 320,
+        "keyboardPeriod": "#calendar-period-6"
+      },
+      {
+        "slug": "mit-january-activities-and-half-term-exams-2026-27",
+        "width": 390,
+        "keyboardPeriod": "#calendar-period-6"
+      },
+      {
+        "slug": "mit-january-activities-and-half-term-exams-2026-27",
+        "width": 430,
+        "keyboardPeriod": "#calendar-period-6"
+      },
+      {
+        "slug": "mit-january-activities-and-half-term-exams-2026-27",
+        "width": 768,
+        "keyboardPeriod": "#calendar-period-6"
+      },
+      {
+        "slug": "mit-january-activities-and-half-term-exams-2026-27",
+        "width": 1440,
+        "keyboardPeriod": "#calendar-period-6"
+      },
+      {
+        "slug": "duke-reading-periods-and-spring-registration-2026-27",
+        "width": 320,
+        "keyboardPeriod": "#calendar-period-8"
+      },
+      {
+        "slug": "duke-reading-periods-and-spring-registration-2026-27",
+        "width": 390,
+        "keyboardPeriod": "#calendar-period-8"
+      },
+      {
+        "slug": "duke-reading-periods-and-spring-registration-2026-27",
+        "width": 430,
+        "keyboardPeriod": "#calendar-period-8"
+      },
+      {
+        "slug": "duke-reading-periods-and-spring-registration-2026-27",
+        "width": 768,
+        "keyboardPeriod": "#calendar-period-8"
+      },
+      {
+        "slug": "duke-reading-periods-and-spring-registration-2026-27",
+        "width": 1440,
+        "keyboardPeriod": "#calendar-period-8"
+      }
+    ],
+    "audits": [
+      {
+        "slug": "mit-january-activities-and-half-term-exams-2026-27",
+        "passed": 17,
+        "violations": []
+      },
+      {
+        "slug": "duke-reading-periods-and-spring-registration-2026-27",
+        "passed": 17,
+        "violations": []
+      }
+    ]
+  },
+  "livePwa": {
+    "mobileWidth": 390,
+    "manifestDisplay": "standalone",
+    "serviceWorkerControlled": true,
+    "offlineFallback": true,
+    "restoredCalendar": true,
+    "privateDataAbsentFromCache": true
+  },
+  "isolatedRoleChecks": {
+    "roles": {
+      "guest": [
+        307,
+        307
+      ],
+      "classroom": [
+        404,
+        403
+      ],
+      "super": [
+        200,
+        200
+      ]
+    },
+    "widths": [
+      320,
+      390,
+      430,
+      768,
+      1440
+    ],
+    "privateSuppressed": true
+  },
+  "signedInProductionLearner": {
+    "context": "ordinary signed-in learning QA account",
+    "status": {
+      "/admin/growth": {
+        "http": 307,
+        "loginRequired": true
+      },
+      "/admin/growth/export?report=previews": {
+        "http": 307,
+        "loginRequired": true
+      }
+    }
+  },
+  "guestProductionAccess": {
+    "/admin/analytics/search": {
+      "http": 307,
+      "access": "sign-in required"
+    },
+    "/admin/growth": {
+      "http": 307,
+      "access": "sign-in required"
+    },
+    "/admin/growth/export": {
+      "http": 307,
+      "access": "sign-in required"
+    },
+    "/admin/growth/operations": {
+      "http": 307,
+      "access": "sign-in required"
+    },
+    "/admin/growth/previews": {
+      "http": 307,
+      "access": "sign-in required"
+    },
+    "/admin/growth/export?report=previews": {
+      "http": 307,
+      "access": "sign-in required"
+    }
+  },
+  "sitemaps": [
+    {
+      "url": "https://kitaalef.com/sitemap.xml",
+      "schema": "siteindex.xsd",
+      "result": "pass"
+    },
+    {
+      "url": "https://kitaalef.com/sitemaps/site.xml",
+      "entries": 25,
+      "result": "pass",
+      "schema": "sitemap.xsd + news + XHTML alternate links"
+    },
+    {
+      "url": "https://kitaalef.com/sitemaps/learning.xml",
+      "entries": 2021,
+      "result": "pass",
+      "schema": "sitemap.xsd + news + XHTML alternate links"
+    },
+    {
+      "url": "https://kitaalef.com/sitemaps/worksheets.xml",
+      "entries": 5667,
+      "result": "pass",
+      "schema": "sitemap.xsd + news + XHTML alternate links"
+    },
+    {
+      "url": "https://kitaalef.com/sitemaps/kindergarten.xml",
+      "entries": 402,
+      "result": "pass",
+      "schema": "sitemap.xsd + news + XHTML alternate links"
+    },
+    {
+      "url": "https://kitaalef.com/sitemaps/teachers.xml",
+      "entries": 7,
+      "result": "pass",
+      "schema": "sitemap.xsd + news + XHTML alternate links"
+    },
+    {
+      "url": "https://kitaalef.com/sitemaps/parents.xml",
+      "entries": 1,
+      "result": "pass",
+      "schema": "sitemap.xsd + news + XHTML alternate links"
+    },
+    {
+      "url": "https://kitaalef.com/sitemaps/students.xml",
+      "entries": 1,
+      "result": "pass",
+      "schema": "sitemap.xsd + news + XHTML alternate links"
+    },
+    {
+      "url": "https://kitaalef.com/sitemaps/exams.xml",
+      "entries": 2,
+      "result": "pass",
+      "schema": "sitemap.xsd + news + XHTML alternate links"
+    },
+    {
+      "url": "https://kitaalef.com/sitemaps/games.xml",
+      "entries": 32,
+      "result": "pass",
+      "schema": "sitemap.xsd + news + XHTML alternate links"
+    },
+    {
+      "url": "https://kitaalef.com/sitemaps/tools.xml",
+      "entries": 272,
+      "result": "pass",
+      "schema": "sitemap.xsd + news + XHTML alternate links"
+    },
+    {
+      "url": "https://kitaalef.com/sitemaps/calendar.xml",
+      "entries": 268,
+      "result": "pass",
+      "schema": "sitemap.xsd + news + XHTML alternate links"
+    },
+    {
+      "url": "https://kitaalef.com/sitemaps/magazine.xml",
+      "entries": 2246,
+      "result": "pass",
+      "schema": "sitemap.xsd + news + XHTML alternate links"
+    },
+    {
+      "url": "https://kitaalef.com/sitemaps/news.xml",
+      "entries": 3,
+      "result": "pass",
+      "schema": "sitemap.xsd + news + XHTML alternate links"
+    },
+    {
+      "url": "https://kitaalef.com/sitemaps/recent-news.xml",
+      "entries": 1,
+      "result": "pass",
+      "schema": "sitemap.xsd + news + XHTML alternate links"
+    },
+    {
+      "url": "https://kitaalef.com/sitemaps/languages.xml",
+      "entries": 6,
+      "result": "pass",
+      "schema": "sitemap.xsd + news + XHTML alternate links"
+    }
+  ],
+  "worksheetCoverage": {
+    "eligiblePairs": 637,
+    "eligibleCoverage": {
+      "total": 2548,
+      "satisfied": 1216,
+      "remaining": 1332,
+      "empty": 364
+    },
+    "minimum": 10
+  },
+  "before": {
+    "guides": 2238,
+    "lessons": 2020,
+    "worksheets": 5563,
+    "workedExercises": 2089,
+    "detailedExplanations": 1012,
+    "calendarAndInstitutionPages": 265,
+    "games": 31,
+    "toolsAndGames": 301,
+    "calendarPages": 265,
+    "institutions": 56,
+    "healthyNewsSources": 116,
+    "publicPagesExcludingNews": 10406,
+    "reviewedIntents": 824,
+    "reviewedPhrases": 4739
+  },
+  "accepted": {
+    "guides": 2238,
+    "lessons": 2020,
+    "worksheets": 5563,
+    "workedExercises": 2089,
+    "detailedExplanations": 1012,
+    "calendarAndInstitutionPages": 267,
+    "games": 31,
+    "toolsAndGames": 301,
+    "calendarPages": 267,
+    "institutions": 56,
+    "healthyNewsSources": 116,
+    "publicPagesExcludingNews": 10408,
+    "reviewedIntents": 824,
+    "reviewedPhrases": 4739
+  },
+  "remaining": {
+    "guides": 0,
+    "lessons": 0,
+    "worksheets": 0,
+    "toolsAndGames": 0,
+    "games": 0,
+    "calendarPages": 0,
+    "institutions": 0,
+    "healthyNewsSources": 0,
+    "publicPagesExcludingNews": 0,
+    "reviewedIntents": 0,
+    "reviewedPhrases": 0,
+    "workedExercises": 47911,
+    "detailedExplanations": 0,
+    "calendarAndInstitutionPages": 33
+  },
+  "searchIndexing": "unverified"
+}
