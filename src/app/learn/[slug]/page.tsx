@@ -111,7 +111,7 @@ export default async function ResourcePage({ params }: Props) {
         {practice.length > 0 && (
           <section id="measurement-practice" lang="he" dir="rtl">
             <h2>{graph ? "תרגול בקריאת תרשימים" : "תרגול במדידה"}</h2>
-            <p>פתרו כל שאלה וכתבו את יחידת המידה. הפתרונות המנומקים נמצאים בעמוד האחרון של קובץ השיעור.</p>
+            <p>פתרו כל שאלה וציינו מה מייצג המספר שקיבלתם. הפתרונות המנומקים נמצאים בסוף קובץ השיעור.</p>
             <ol>{practice.map(task => <li key={task.prompt}>{isolateMath(task.prompt)}</li>)}</ol>
           </section>
         )}
