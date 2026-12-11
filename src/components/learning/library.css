@@ -308,3 +308,25 @@
 .perimeter-sides > :nth-child(4) { grid-area: left; }
 .perimeter-model figcaption { margin-block: .75rem; }
 .perimeter-model summary { cursor: pointer; font-weight: 700; padding-block: .5rem; }
+
+.scaled-graph {
+  margin: 1rem 0;
+  padding: 1rem;
+  border: 1px solid currentColor;
+  border-radius: .5rem;
+}
+.scaled-graph figcaption { margin-block-end: .75rem; }
+.scaled-graph-row {
+  display: grid;
+  grid-template-columns: 3.5em minmax(0, 16rem);
+  align-items: center;
+  gap: .5rem;
+  margin-block: .25rem;
+}
+.scaled-graph-track { display: flex; align-items: center; gap: .25rem; min-height: 1.5rem; }
+.scaled-graph-dot { width: .9rem; height: .9rem; border-radius: 50%; background: currentColor; }
+.scaled-graph-bar { height: 1rem; background: currentColor; }
+.scaled-graph-axis { position: relative; height: 1.9em; border-top: 1px solid currentColor; display: flex; justify-content: space-between; }
+.scaled-graph-axis span { position: relative; width: 0; display: flex; justify-content: center; padding-top: .25em; }
+.scaled-graph-axis span::before { content: ""; position: absolute; top: 0; height: .25em; border-left: 1px solid; }
+.scaled-graph summary { cursor: pointer; padding-block: .5rem; font-weight: 700; }
