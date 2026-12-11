@@ -89,3 +89,7 @@ Six UK university calendars bring the verified inventory to 249 pages. Active pe
 ## Clock reading and elapsed time
 
 Sixteen checked exercises across four lessons cover clock hands, midnight and hourglass events. [Production report and signed print verification](KitaAlef-TIME-PRACTICE-2026-12-10.md)
+
+## December 11 calendar verification
+
+The calendar directory carries a selected date into each institution's schedule. The production report records the three new source-checked university schedules, the total measured against the 300-page target, A4 checks and outstanding exercise coverage. [Calendar release and acceptance report](KitaAlef-CALENDAR-SELECTED-DAY-2026-12-11.md)
