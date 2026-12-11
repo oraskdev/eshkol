@@ -361,3 +361,9 @@
   border-radius: .6rem;
 }
 .result-pages b { background: #184d52; color: white; }
+
+.clock-reading svg { display: block; width: min(100%, 15rem); margin: 1rem auto; }
+.clock-reading details { margin-block: 1rem; }
+.clock-reading summary { padding: .8rem; border: 1px solid currentColor; border-radius: .65rem; cursor: pointer; font-weight: 700; }
+.clock-reading summary:focus-visible { outline: 3px solid currentColor; outline-offset: 3px; }
+.clock-reading bdi { font-weight: 700; font-variant-numeric: tabular-nums; }
