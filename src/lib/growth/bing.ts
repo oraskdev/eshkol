@@ -1,28 +1,59 @@
 import "server-only";
-type Row={Date:string; Clicks?:number; Impressions?:number; CrawledPages?:number; InIndex?:number; CrawlErrors?:number};
-type Result={status:"available"|"unconfigured"|"unavailable";at:string;traffic:Row[];crawl:Row[]};
-let cache: {at:number; data:Promise<Result>}|undefined;
-export function bingMetrics():Promise<Result>{
-  const at=new Date().toISOString(),empty={at,traffic:[],crawl:[]};
-  const key=process.env.BING_WEBMASTER_API_KEY;
-  if(!key)return Promise.resolve({...empty,status:"unconfigured"});
-  if(cache && Date.now()-cache.at<15*60000)return cache.data;
-  async function read(method:string){
-    const url=new URL("https://ssl.bing.com/webmaster/api.svc/json/"+method);
-    url.search=new URLSearchParams({siteUrl:"https://kitaalef.com/",apikey:key!}).toString();
-    const response=await fetch(url,{cache:"no-store",redirect:"error",signal:AbortSignal.timeout(7000)});
-    if(!response.ok)throw Error("Bing report unavailable");
-    const data=await response.json();
-    if(!Array.isArray(data.d))throw Error("Unexpected Bing report");
-    return data.d.map((item:Row)=>{
-      const match=/\/Date\((\d+)(?:[+-]\d+)?\)\//.exec(String(item.Date));
-      const date=new Date(match?Number(match[1]):item.Date);
-      if(!Number.isFinite(+date))throw Error("Invalid provider date");
-      const result:Row={Date:date.toISOString().slice(0,10)};
-      for(const k of ["Clicks","Impressions","CrawledPages","InIndex","CrawlErrors"] as const)if(typeof item[k]==="number")result[k]=item[k];
-      return result;
+
+type Row = {
+  Date: string;
+  Clicks?: number;
+  Impressions?: number;
+  CrawledPages?: number;
+  InIndex?: number;
+  CrawlErrors?: number;
+};
+type Report = { status: "available" | "unavailable"; rows: Row[] };
+type Result =
+  | { status: "unconfigured" }
+  | { status: "configured"; at: string; traffic: Report; crawl: Report };
+
+let cache: { at: number; data: Promise<Result> } | undefined;
+
+async function read(method: string, key: string): Promise<Report> {
+  const url = new URL("https://ssl.bing.com/webmaster/api.svc/json/" + method);
+  url.search = new URLSearchParams({ siteUrl: "https://kitaalef.com/", apikey: key }).toString();
+  try {
+    const response = await fetch(url, {
+      cache: "no-store",
+      redirect: "error",
+      signal: AbortSignal.timeout(7000),
     });
+    if (!response.ok) return { status: "unavailable", rows: [] };
+    const body = await response.json();
+    if (!Array.isArray(body?.d)) return { status: "unavailable", rows: [] };
+    const rows: Row[] = [];
+    for (const item of body.d) {
+      if (typeof item?.Date !== "string") return { status: "unavailable", rows: [] };
+      const match = /^\/Date\((\d+)(?:[+-]\d+)?\)\/$/.exec(item.Date);
+      const date = new Date(match ? Number(match[1]) : item.Date);
+      if (!Number.isFinite(date.getTime())) return { status: "unavailable", rows: [] };
+      const row: Row = { Date: date.toISOString().slice(0, 10) };
+      for (const field of ["Clicks", "Impressions", "CrawledPages", "InIndex", "CrawlErrors"] as const) {
+        if (Number.isSafeInteger(item[field]) && item[field] >= 0) row[field] = item[field];
+      }
+      rows.push(row);
+    }
+    return { status: "available", rows };
+  } catch {
+    return { status: "unavailable", rows: [] };
   }
-  const data=Promise.all([read("GetRankAndTrafficStats"),read("GetCrawlStats")]).then(([traffic,crawl]):Result=>({...empty,status:"available",traffic,crawl})).catch(():Result=>({...empty,status:"unavailable"}));
-  cache={at:Date.now(),data};return data;
+}
+
+export function bingMetrics(): Promise<Result> {
+  const key = process.env.BING_WEBMASTER_API_KEY;
+  if (!key) return Promise.resolve({ status: "unconfigured" });
+  const at = Date.now();
+  if (cache && at - cache.at < 15 * 60_000) return cache.data;
+  const data = Promise.all([read("GetRankAndTrafficStats", key), read("GetCrawlStats", key)])
+    .then(([traffic, crawl]): Result => ({
+      status: "configured", at: new Date(at).toISOString(), traffic, crawl,
+    }));
+  cache = { at, data };
+  return data;
 }
