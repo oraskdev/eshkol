@@ -1,3 +1,6 @@
+import { notFound } from "next/navigation";
+import { resultPage } from "@/lib/learning/result-pages";
+import { ResultPages } from "./ResultPages";
 import { ToolDirectory } from "./ToolDirectory";
 import { calendars, findCalendarPeriods } from "@/lib/learning/calendar-collections";
 import { instruments } from "@/lib/learning/tool-catalog";
@@ -203,6 +206,7 @@ export async function Calendars({ institution, q, on }: { institution?: string; 
 }
 export async function Catalog({
   center,
+  page,
   q = "",
   band = "",
   subject = "",
@@ -210,6 +214,7 @@ export async function Catalog({
   on = "",
   level = "",
 }: {
+  page?: string;
   institution?: string;
   on?: string;
   level?: string;
@@ -267,7 +272,7 @@ export async function Catalog({
     );
   }
   if (center === "calendars") return <Calendars institution={institution} q={q} on={on} />;
-  if (center === "worksheets") return <WorksheetFinder selection={{band, subject, level, q}} />;
+  if (center === "worksheets") return <WorksheetFinder page={page} selection={{band, subject, level, q}} />;
   if (center === "games") return <GameIndex />;
   const pool = allResources().filter(
     (r) => center === "learn" || r.centers.includes(center),
@@ -285,6 +290,21 @@ export async function Catalog({
           ).includes(w),
         ),
   );
+  const rows = showHelperExample
+    ? filtered.filter((r) =>
+        [
+          "fair-share",
+          "axis-baseline",
+          "hebrew-construct",
+          "linear-equations",
+          "citation-paraphrase",
+          "row-combination",
+        ].includes(r.slug),
+      )
+    : filtered;
+  const { current, pages, items } = resultPage(rows, page);
+  if (current > pages) notFound();
+  const pager = <ResultPages path={"/" + center} filters={{ q, band, subject }} current={current} pages={pages} />;
   return (
     <>
       <form className="library-filter" action={"/" + center}>
@@ -376,20 +396,9 @@ export async function Catalog({
         </section>
       )}
       {showHelperExample && <h2>{t("דוגמאות נוספות שאפשר לברר עם העוזר")}</h2>}
+      <div id="results">{pager}</div>
       <div className="resource-grid">
-        {(showHelperExample
-          ? filtered.filter((r) =>
-              [
-                "fair-share",
-                "axis-baseline",
-                "hebrew-construct",
-                "linear-equations",
-                "citation-paraphrase",
-                "row-combination",
-              ].includes(r.slug),
-            )
-          : filtered
-        ).map((r) => (
+        {items.map((r) => (
           <Link key={r.slug} href={"/learn/" + r.slug}>
             <small>
               {bandName(r.band, t)} · {t(r.subject)}
@@ -399,6 +408,7 @@ export async function Catalog({
           </Link>
         ))}
       </div>
+      {pager}
       {!filtered.length && (
         <p>
           {t("לא נמצאו יחידות מתאימות.")}{" "}
