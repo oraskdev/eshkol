@@ -109,3 +109,7 @@ The two area lessons include eight independently checked problems, signed A4 ans
 ## December 11 Grade 3 perimeter lessons
 
 The two perimeter lessons include eight independently checked problems, signed A4 answer pages and accessible boundary diagrams. [Grade 3 perimeter release and verification](KitaAlef-GRADE-THREE-PERIMETER-2026-12-11.md)
+
+## December 11 Grade 3 scaled graph lessons
+
+The two graph lessons include eight independently checked problems, signed A4 answer pages and accessible scaled graphs. [Grade 3 scaled graph release and verification](KitaAlef-GRADE-THREE-GRAPHS-2026-12-11.md)
