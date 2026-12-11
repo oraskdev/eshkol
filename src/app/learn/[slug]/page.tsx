@@ -1,3 +1,4 @@
+import { PerimeterModel } from "@/components/learning/PerimeterModel";
 import { AreaModel } from "@/components/learning/AreaModel";
 import { measurementPractice } from "@/lib/learning/measurement-practice";
 import { measurementRevisions } from "@/lib/learning/measurement-revisions";
@@ -85,6 +86,7 @@ export default async function ResourcePage({ params }: Props) {
           <p>{isolateMath(r.example)}</p>
         </section>
         <AreaModel slug={r.slug} />
+        <PerimeterModel slug={r.slug} />
         <p>{t("קובץ ה־PDF נועד להדפסה על דף A4 וכולל עמוד הנחיות.")}</p>
         <p>
           {t("דירוג הקוראים")} ·{" "}
