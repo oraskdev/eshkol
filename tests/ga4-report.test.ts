@@ -29,3 +29,15 @@ it.each([
   property(Response.json(body,{status:Number(status)}));
   expect(await readGa4Report("2026-12-01","2026-12-10")).toEqual({state});
 });
+
+it("identifies the affected Analytics Data API project from Google's disabled-service response", async () => {
+  for (const [consumer, expected] of [
+    ["projects/123456", { state: "api-disabled", projectNumber: "123456" }],
+    ["https://example.invalid/projects/123456", { state: "api-disabled" }],
+  ] as const) {
+    property(Response.json({ error: { details: [{
+      reason: "SERVICE_DISABLED", metadata: { service: "analyticsdata.googleapis.com", consumer },
+    }] } }, { status: 403 }));
+    expect(await readGa4Report("2026-12-01", "2026-12-10")).toEqual(expected);
+  }
+});
