@@ -101,3 +101,7 @@ Readers can change dates directly on each institution calendar. The production r
 ## December 11 academic schedule changes
 
 Readers can jump to the next change in the active periods on an institution calendar. The production report records the Queen Mary and Leicester schedules, the total measured against the 300-page target, A4 checks and outstanding exercise coverage. [Calendar release and acceptance report](KitaAlef-CALENDAR-NEXT-CHANGE-2026-12-11.md)
+
+## December 11 Grade 3 area lessons
+
+The two area lessons include eight independently checked problems, signed A4 answer pages and accessible tile diagrams. [Grade 3 area release and verification](KitaAlef-GRADE-THREE-AREA-2026-12-11.md)
