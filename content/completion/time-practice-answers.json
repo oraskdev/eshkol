@@ -15,6 +15,38 @@
     {
       "sha256": "824536d40895799abceb186b236f218702d853899b788627c735c7b490adee05",
       "answer": "המחוג הקצר באמצע בין 6 ל־7"
+    },
+    {
+      "sha256": "2301bdf3ce2068a049e1778f8ad34a72f659c90223b85844fa15936857bd43b3",
+      "answer": "שתים עשרה בדיוק"
+    },
+    {
+      "sha256": "9fb00bd86e650333aedf0a22d4b982c3b742326b9d8590abd763ef2f88910fcf",
+      "answer": "למספר 8"
+    },
+    {
+      "sha256": "a0266066220f712e6d7267f199142011316ac0090d8ca5c05f060a5667bb8cb0",
+      "answer": "השעון השני, בחצי שעה"
+    },
+    {
+      "sha256": "ed2411f6492d3594237b2dbdf9ee8c22b725dbe554c447c2adedf3b26052dc3c",
+      "answer": "שתים עשרה בדיוק, המחוגים חופפים"
+    },
+    {
+      "sha256": "d21848cffe97887ea1c0e762a2e0e4210373ad7c58e477c22bc8713b7b650d14",
+      "answer": "חמש בדיוק"
+    },
+    {
+      "sha256": "965a4cbda9d1133a3483eab1b2e7da76d6ed3c0a1c94d25fa2d7f593bf9ecf21",
+      "answer": "שתיים וחצי"
+    },
+    {
+      "sha256": "18bc2abb4714784a1737d933b5b47c2358d2c9ba2fdbfebcab259b51896d6ba3",
+      "answer": "עשר וחצי, על 6"
+    },
+    {
+      "sha256": "f553b413958548d94c784f28b8c0167168e77e84e7af1828dc8df2b5a9f71910",
+      "answer": "שש וחצי, המחוג הארוך על 6"
     }
   ],
   "clock-five-minute-steps": [
@@ -33,6 +65,38 @@
     {
       "sha256": "1be4a4c25e48a5607b565033f6daddd2bad1d967dd61a37f9a7a068c43298822",
       "answer": "20 דקות"
+    },
+    {
+      "sha256": "1c789a5f923e33bf6cbc5903395956d51d954f64ea3967a8e10089ab8b68e586",
+      "answer": "4 מרווחים, המחוג על 4"
+    },
+    {
+      "sha256": "ae436a2cc72659fc058962f4e080c7bf5d03820aa614267902225d17a38690fb",
+      "answer": "25 דקות"
+    },
+    {
+      "sha256": "e8d604eb5db0271c6ca12cbc35484a84736a810a04dd104fcd52a65394924c7b",
+      "answer": "שתים עשרה וחמש דקות"
+    },
+    {
+      "sha256": "9f4c2b8f3aec31c71125fb005982e7f3af4e7d994d68870f0116114c8b180824",
+      "answer": "שלוש וחמישים וחמש"
+    },
+    {
+      "sha256": "101eeeca8663b62b74e11fcc9d50f680a2de80c50282493653825d1a1e3c0306",
+      "answer": "עשר וארבעים, נותרו 20 דקות"
+    },
+    {
+      "sha256": "54eef35b17b82bdcf2a5e647cd88c8ec6bbc7a75a30116d5b7b189eb7f603a09",
+      "answer": "25 דקות"
+    },
+    {
+      "sha256": "5076f15508096cad780ff1435d322d57dbab76b442a2ab66f6385fbc7e7c0cb2",
+      "answer": "15 דקות"
+    },
+    {
+      "sha256": "09210dd0bb4130d8952c1f30dc40e11ed8e146d4a902d3980ad8e46e5db43a03",
+      "answer": "שבע וחמישים"
     }
   ],
   "clock-midnight": [

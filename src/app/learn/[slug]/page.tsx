@@ -1,3 +1,4 @@
+import { ClockReading } from "@/components/learning/ClockReading";
 import { scaledGraph } from "@/lib/learning/scaled-graphs";
 import { ScaledGraph } from "@/components/learning/ScaledGraph";
 import { PerimeterModel } from "@/components/learning/PerimeterModel";
@@ -89,6 +90,7 @@ export default async function ResourcePage({ params }: Props) {
           <p>{isolateMath(r.example)}</p>
         </section>
         <AreaModel slug={r.slug} />
+        <ClockReading slug={r.slug} />
         <PerimeterModel slug={r.slug} />
         {graph && <ScaledGraph graph={graph} />}
         <p>{t("קובץ ה־PDF נועד להדפסה על דף A4 וכולל עמוד הנחיות.")}</p>
