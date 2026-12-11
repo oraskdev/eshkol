@@ -93,3 +93,7 @@ Sixteen checked exercises across four lessons cover clock hands, midnight and ho
 ## December 11 calendar verification
 
 The calendar directory carries a selected date into each institution's schedule. The production report records the three new source-checked university schedules, the total measured against the 300-page target, A4 checks and outstanding exercise coverage. [Calendar release and acceptance report](KitaAlef-CALENDAR-SELECTED-DAY-2026-12-11.md)
+
+## December 11 institution date picker
+
+Readers can change dates directly on each institution calendar. The production report records the Southampton and St Andrews schedules, the total measured against the 300-page target, A4 checks and outstanding exercise coverage. [Calendar release and acceptance report](KitaAlef-INSTITUTION-DATE-PICKER-2026-12-11.md)
