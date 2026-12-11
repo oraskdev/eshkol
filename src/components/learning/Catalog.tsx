@@ -121,7 +121,7 @@ export async function Calendars({ institution, q, on }: { institution?: string; 
       )}
       <div className="resource-grid">
         {results.map(({ calendar: c, periods: matches }) => (
-          <Link key={c.slug} href={localePath(t.locale, "/calendars/" + c.slug)}>
+          <Link key={c.slug} href={localePath(t.locale, "/calendars/" + c.slug) + (on ? "?on=" + encodeURIComponent(on) : "")}>
             <strong>{c.title}</strong>
             <p>{c.scope}</p>
             {matches.length > 0 && <ul>{matches.map(([name, start, end]) => (
