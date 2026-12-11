@@ -1,3 +1,5 @@
+import { scaledGraph } from "./scaled-graphs";
+import { drawScaledGraph } from "./scaled-graph-pdf";
 import { measurementPractice } from "./measurement-practice";
 import { arithmeticCards } from "./arithmetic-cards";
 import { findColoring } from "./coloring";
@@ -372,7 +374,10 @@ export async function worksheetPDF(
     return finish();
   }
   page(L("דף עבודה") + " · " + (r.lang ? bandLabel(r.band, r.lang) : r.band));
-  if (r.slug === "school-year") {
+  const graph = scaledGraph(r.slug);
+  if (graph) {
+    drawScaledGraph(pdf, graph);
+  } else if (r.slug === "school-year") {
     printText(
       pdf.fontSize(14),
       "בתי ספר יסודיים · החינוך העברי · תשפ״ז",
@@ -476,15 +481,19 @@ export async function worksheetPDF(
     415,
     { width: 494, align },
   );
+  if (graph) {
+    printText(pdf.fontSize(15), graph.question, 48, 490, { width: 494, align });
+    printText(pdf.fontSize(14), graph.answer, 48, 555, { width: 494, align });
+  }
   const practice = measurementPractice(r.slug);
   if (practice.length) {
-    page("תרגול במדידה");
+    page(graph ? "תרגול בקריאת תרשימים" : "תרגול במדידה");
     practice.forEach(({ prompt }, index) => {
       const y = 208 + index * 120;
       printText(pdf.fontSize(14), (index + 1) + ". " + prompt, 48, y, { width: 494, align });
       pdf.moveTo(52, y + 85).lineTo(541, y + 85).strokeColor("#918b9a").stroke();
     });
-    page("פתרונות לתרגול במדידה");
+    page(graph ? "פתרונות לתרגול בתרשימים" : "פתרונות לתרגול במדידה");
     practice.forEach(({ answer, why }, index) => {
       const y = 208 + index * 120;
       printText(pdf.fontSize(16), (index + 1) + ". " + answer, 48, y, { width: 494, align });
