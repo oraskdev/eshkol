@@ -169,19 +169,19 @@ export function findCalendarPeriods(collection: Calendar[], query: string, day: 
 export function calendarOutlook(dates: Period[], day: string) {
   const active: number[] = [];
   let nextStart: string | undefined;
+  let previousChange: string | undefined;
+  let nextChange: string | undefined;
   dates.forEach(([, start, end], index) => {
     if (start <= day && day <= end) active.push(index);
     if (start > day && (!nextStart || start < nextStart)) nextStart = start;
+    // The closing date is inclusive. The active set changes on the following UTC day.
+    const followingDay = new Date(end + "T00:00:00Z");
+    followingDay.setUTCDate(followingDay.getUTCDate() + 1);
+    for (const boundary of [start, followingDay.toISOString().slice(0, 10)]) {
+      if (boundary < day && (!previousChange || boundary > previousChange)) previousChange = boundary;
+      if (boundary > day && (!nextChange || boundary < nextChange)) nextChange = boundary;
+    }
   });
   const next = dates.flatMap(([, start], index) => start === nextStart ? [index] : []);
-  let nextChange = nextStart;
-  if (active.length) {
-    const firstEnd = active.map(i => dates[i][2]).sort()[0];
-    // A period still applies on its end date. Advance in UTC across month and year boundaries.
-    const followingDay = new Date(firstEnd + "T00:00:00Z");
-    followingDay.setUTCDate(followingDay.getUTCDate() + 1);
-    const afterEnd = followingDay.toISOString().slice(0, 10);
-    if (!nextChange || afterEnd < nextChange) nextChange = afterEnd;
-  }
-  return { active, next, nextStart, nextChange };
+  return { active, next, nextStart, nextChange, previousChange };
 }
