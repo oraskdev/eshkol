@@ -1,3 +1,4 @@
+import { withJerusalemSession } from "./editorial-charge-zone";
 import { afterAll, afterEach, beforeEach, expect, it, vi } from "vitest";
 import { PrismaClient } from "@prisma/client";
 import { writeJson, xaiMonthlyCapMicros, textProvider } from "../scripts/editorial/model";
@@ -24,6 +25,21 @@ const ok = (ticks?: number) =>
     choices: [{ finish_reason: "stop", message: { content: '{"ok":true}' } }],
     usage: { prompt_tokens: 1000, completion_tokens: 200, ...(ticks === undefined ? {} : { cost_in_usd_ticks: ticks }) },
   });
+
+it("counts a text reservation at UTC midnight in a non-UTC database session", async () => {
+  const { xaiDailyCapMicros } = await import("../scripts/editorial/model");
+  const provider = vi.fn();
+  vi.stubGlobal("fetch", provider);
+  await withJerusalemSession(async (session, midnight) => {
+    await session.editorialCharge.create({ data: {
+      task: "test-xai-midnight", stage: "author", model: "grok-x",
+      month: midnight.toISOString().slice(0, 7), createdAt: midnight, reservedMicros: xaiDailyCapMicros,
+    } });
+    await expect(writeJson(session, "test-xai-next", "author", "Return JSON", "Example", 300))
+      .rejects.toThrow("budget");
+    expect(provider).not.toHaveBeenCalled();
+  });
+});
 
 it("prefers xAI when its key exists and can be switched back to OpenAI", () => {
   expect(textProvider()).toBe("xai");
