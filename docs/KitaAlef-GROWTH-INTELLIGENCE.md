@@ -149,3 +149,7 @@ Four Hebrew calendars cover forty registrar-verified date ranges. The private op
 ## December 11 Grade 3 perimeter challenges
 
 Sixteen additional exercises extend two published lessons to twelve questions each, with missing-side problems, comparisons between area and perimeter, and worked solutions checked against the protected print files. [Release, print checks and current inventory](KitaAlef-GRADE-THREE-PERIMETER-EXTENSION-2026-12-11.md)
+
+## December 11 Grade 3 area challenges
+
+Sixteen additional exercises extend two published lessons to twelve questions each, with unit-square mosaics, floor partitions, comparisons of overlapping and disjoint regions, and worked solutions checked against the protected print files. [Release, print checks and current inventory](KitaAlef-GRADE-THREE-AREA-EXTENSION-2026-12-11.md)
