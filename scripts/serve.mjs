@@ -34,7 +34,8 @@ function startRadar() {
     "KITA_DIGEST",
     "KITA_GUIDE_QUEUE",
     "KITA_NEWS_AUTOPUBLISH",
-    // Institution news is written in this process (owner-approved xAI writing, its own news budget).
+    // The news process uses the same priced, transactional model ledger as the writer.
+    "OPENAI_API_KEY",
     "XAI_API_KEY",
     "KITA_EDITORIAL_MODEL",
     "KITA_TEXT_PROVIDER",
@@ -47,6 +48,8 @@ function startRadar() {
     // Search Console (sitemap resubmit + SEO autopilot coverage jobs run in this process).
     "GSC_SERVICE_ACCOUNT_JSON",
     "GSC_SITE_URL",
+    "GA4_PROPERTY_ID",
+    "GA4_SERVICE_ACCOUNT_JSON",
     "NODE_EXTRA_CA_CERTS",
     "NODE_USE_SYSTEM_CA",
     "NODE_USE_ENV_PROXY",
@@ -59,6 +62,7 @@ function startRadar() {
       .filter((key) => process.env[key] !== undefined)
       .map((key) => [key, process.env[key]]),
   );
+  if (!env.KITA_TEXT_PROVIDER && env.OPENAI_API_KEY) env.KITA_TEXT_PROVIDER = "openai";
   Object.assign(env, ARENAS);
   if (process.env.KITA_RADAR_DATABASE_URL)
     env.DATABASE_URL = process.env.KITA_RADAR_DATABASE_URL;

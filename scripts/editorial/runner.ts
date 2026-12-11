@@ -1,3 +1,4 @@
+import { readGa4Report } from "../../src/lib/growth/ga4";
 import { growthAlerts } from "./growth-alerts";
 import { growthReports } from "./growth-reports";
 import { publishInstitutionReport } from "./institution-news";
@@ -20,6 +21,13 @@ import { seoCoverage } from "./seo-coverage";
 const db = new PrismaClient();
 let gscWarned = false;
 async function run() {
+  if (process.env.GA4_PROPERTY_ID) {
+    const yesterday = new Date(Date.now() - 86400000).toISOString().slice(0, 10);
+    // Report provider availability only. Audience and event counts stay in the private dashboard.
+    void readGa4Report(yesterday, yesterday)
+      .then(report => console.info("GA4 property report status", report.state))
+      .catch(() => console.info("GA4 property report status unavailable"));
+  }
   do {
     const jobs = [
       ["growth-alerts", () => growthAlerts(db)],

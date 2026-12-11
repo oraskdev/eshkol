@@ -1,7 +1,7 @@
 import type { PrismaClient } from "@prisma/client";
 import { lstat, readdir, rmdir, unlink } from "node:fs/promises";
 import path from "node:path";
-import { storageRoot } from "../../src/lib/storage-usage";
+import { diskSpace, storageRoot } from "../../src/lib/storage-usage";
 
 /**
  * Storage garbage collector for the persistent disk (STORAGE_DIR).
@@ -19,7 +19,7 @@ import { storageRoot } from "../../src/lib/storage-usage";
  * uploads, lost+found, ...) is never listed, let alone deleted. Names it does not recognise
  * inside the two prefixes are kept and counted. Symlinks are never followed or removed.
  * Files younger than the grace period are kept, so an in-flight render is never raced.
- * Idempotent: a second run on the same state plans nothing.
+ * When free space is low, current generated category covers can also be evicted within a byte budget.
  */
 
 // Must match render-image.mjs / src/lib/editorial/images.ts / the media route.
@@ -53,9 +53,10 @@ async function entries(dir: string) {
 }
 
 /** Dry run: lists what would be deleted. Reads the disk, writes nothing. */
-export async function planStorageGc(root: string, refs: GcRefs, opts: { now?: number; graceMs?: number } = {}): Promise<GcPlan> {
+export async function planStorageGc(root: string, refs: GcRefs, opts: { now?: number; graceMs?: number; coverBytesToReclaim?: number } = {}): Promise<GcPlan> {
   const now = opts.now ?? Date.now();
   const grace = opts.graceMs ?? 2 * 3600000;
+  const covers: { key: string; bytes: number; modified: number }[] = [];
   const referenced = new Set([...refs.images.values()].map((i) => i.path));
   const plan: GcPlan = { candidates: [], scanned: 0, kept: 0, unknown: 0, young: 0, masters: 0 };
   // Only regular files; returns null for symlinks, directories and vanished entries.
@@ -108,12 +109,26 @@ export async function planStorageGc(root: string, refs: GcRefs, opts: { now?: nu
       const key = "editorial-crops/" + slug + "/" + e.name;
       const m = CROP.exec(e.name);
       if (TEMP.test(e.name)) await consider(key, "temp");
+      else if (opts.coverBytesToReclaim && current === GC_COVER_REVISION && m?.[2] === current) {
+        const st = await file(path.join(root, key));
+        plan.scanned++;
+        if (!st) continue;
+        plan.kept++;
+        if (now - st.mtimeMs >= grace) covers.push({ key, bytes: st.size, modified: st.mtimeMs });
+      }
       else if (m && RATIOS.has(m[1])) await consider(key, m[2] === current ? null : "crop");
       else {
         plan.unknown++;
         plan.scanned++;
       }
     }
+  }
+  let needed = (opts.coverBytesToReclaim ?? 0) - plan.candidates.reduce((bytes, c) => bytes + c.bytes, 0);
+  for (const cover of covers.sort((a, b) => a.modified - b.modified)) {
+    if (needed <= 0) break;
+    plan.candidates.push({ key: cover.key, bytes: cover.bytes, kind: "crop" });
+    plan.kept--;
+    needed -= cover.bytes;
   }
   // Temp files first (pure waste), then crops (regenerable), masters last.
   const order = { temp: 0, crop: 1, master: 2 };
@@ -130,7 +145,7 @@ function inPrefix(root: string, key: string) {
 export async function runStorageGc(
   root: string,
   refs: GcRefs,
-  opts: { now?: number; graceMs?: number; maxDeletes?: number; dryRun?: boolean } = {},
+  opts: { now?: number; graceMs?: number; coverBytesToReclaim?: number; maxDeletes?: number; dryRun?: boolean } = {},
 ): Promise<GcResult> {
   root = path.resolve(root);
   const plan = await planStorageGc(root, refs, opts);
@@ -177,7 +192,11 @@ export async function storageGcCycle(db: PrismaClient, opts: { maxDeletes?: numb
     images: new Map(images.map((i) => [i.slug, { path: i.path, version: i.version }])),
     published: new Set(published.map((p) => p.slug)),
   };
-  const r = await runStorageGc(storageRoot(), refs, { maxDeletes: opts.maxDeletes ?? Number(process.env.KITA_STORAGE_GC_MAX || 2000), dryRun: opts.dryRun });
+  const root = storageRoot();
+  const before = await diskSpace(root);
+  const reserve = Math.max(64, Number(process.env.KITA_STORAGE_MIN_FREE_MB) || 64) * 1024 ** 2;
+  const coverBytesToReclaim = before.available < reserve ? 2 * reserve - before.available : 0;
+  const r = await runStorageGc(root, refs, { coverBytesToReclaim, maxDeletes: opts.maxDeletes ?? Number(process.env.KITA_STORAGE_GC_MAX || 2000), dryRun: opts.dryRun });
   const kinds = { master: 0, crop: 0, temp: 0 };
   for (const c of r.candidates) kinds[c.kind]++;
   const planned = r.candidates.reduce((a, c) => a + c.bytes, 0);
@@ -189,5 +208,10 @@ export async function storageGcCycle(db: PrismaClient, opts: { maxDeletes?: numb
     "remaining", r.remaining,
     "kept", r.kept, "unrecognised", r.unknown, "recent", r.young,
   );
+  const after = await diskSpace(root);
+  const [database] = await db.$queryRaw<{ bytes: bigint }[]>`SELECT pg_database_size(current_database()) AS bytes`;
+  console.info("Storage capacity bytes", JSON.stringify({
+    diskAvailable: after.available, diskTotal: after.total, databaseUsed: String(database.bytes),
+  }));
   return r;
 }

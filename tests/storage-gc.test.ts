@@ -149,3 +149,13 @@ it("measures the volume and every top-level folder", async () => {
   expect(pre).toMatchObject({ bytes: 5100, files: 2, truncated: false });
   expect(u.dirs.map((d) => d.name)).toEqual(expect.arrayContaining(["editorial-images", "editorial-crops", "photos", "avatars", "branding"]));
 });
+
+it("reclaims current regenerable covers under disk pressure after stale files are gone", async () => {
+  await runStorageGc(root, refs());
+  const plan = await planStorageGc(root, refs(), { coverBytesToReclaim: 1 });
+  expect(plan.candidates).toHaveLength(1);
+  expect(plan.candidates[0].key).toMatch(/^editorial-crops\/cover-only\/.*-c2\.webp$/);
+  const result = await runStorageGc(root, refs(), { coverBytesToReclaim: 1 });
+  expect(result.deleted).toBe(1);
+  expect(existsSync(path.join(root, "editorial-images/magazine/illustrated-aaaaaaaaaaaa.webp"))).toBe(true);
+});
