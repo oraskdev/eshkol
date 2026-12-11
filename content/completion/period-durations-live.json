@@ -1,0 +1,724 @@
+{
+  "publicBrowserConsentTest": {
+    "release": "fa6af50341ebe0519eb26c6b44d3bfe40db5296b",
+    "checkedAt": "2026-12-11T12:18:45.677Z",
+    "publicPath": "/calendars",
+    "viewport": 390,
+    "beforeConsent": 0,
+    "afterOptIn": 1,
+    "afterRevocationAndReload": 0,
+    "productionWrites": 0,
+    "method": "Observed the client request and intercepted it before transmission. Production visitor totals and server-side ingestion remain unverified."
+  },
+  "trafficCountCheck": {
+    "utcInterval": "2026-12-04 through 2026-12-10",
+    "scope": "consented public page views",
+    "status": "unavailable",
+    "reason": "database restricts external read-only connections"
+  },
+  "verifiedDurationCells": 2403,
+  "deployment": "dep-dcdudsou01pc73blrq90",
+  "worksheetCoverage": {
+    "coveragePolicy": "age-matched-source-v1",
+    "eligiblePairCount": 637,
+    "eligibleCoverage": {
+      "total": 2548,
+      "satisfied": 1216,
+      "remaining": 1332,
+      "empty": 364
+    },
+    "minimum": 10
+  },
+  "baseline": {
+    "release": "e0a757a5b44a7f895cf763feb0f0cc0e6293f59e",
+    "acceptanceCounts": {
+      "guides": 2238,
+      "lessons": 2020,
+      "worksheets": 5563,
+      "workedExercises": 2065,
+      "detailedExplanations": 1012,
+      "calendarAndInstitutionPages": 260,
+      "games": 31,
+      "toolsAndGames": 301,
+      "calendarPages": 260,
+      "institutions": 56,
+      "healthyNewsSources": 116,
+      "publicPagesExcludingNews": 10401,
+      "reviewedIntents": 824,
+      "reviewedPhrases": 4739
+    },
+    "remaining": {
+      "guides": 0,
+      "lessons": 0,
+      "worksheets": 0,
+      "toolsAndGames": 0,
+      "games": 0,
+      "calendarPages": 0,
+      "institutions": 0,
+      "healthyNewsSources": 0,
+      "publicPagesExcludingNews": 0,
+      "reviewedIntents": 0,
+      "reviewedPhrases": 0,
+      "workedExercises": 47935,
+      "detailedExplanations": 0,
+      "calendarAndInstitutionPages": 40
+    }
+  },
+  "ordinaryLearner": {
+    "context": "ordinary signed-in learning QA account",
+    "status": {
+      "/admin/growth": {
+        "http": 307,
+        "loginRequired": true
+      },
+      "/admin/growth/export?report=previews": {
+        "http": 307,
+        "loginRequired": true
+      }
+    }
+  },
+  "release": "fa6af50341ebe0519eb26c6b44d3bfe40db5296b",
+  "checkedAt": "2026-12-11T12:22:09.499328+00:00",
+  "deployFinished": "2026-12-11T12:18:17.066387Z",
+  "featurePR": "https://github.com/oraskdev/eshkol/pull/336",
+  "releasePR": "https://github.com/oraskdev/eshkol/pull/337",
+  "build": "https://github.com/oraskdev/eshkol/actions/runs/48776404927/job/149953287102",
+  "unitTests": 1158,
+  "dateSourceChecks": [
+    {
+      "slug": "ucd-teaching-revision-and-exams-2026-27",
+      "source": "https://www.ucd.ie/students/t4media/Academic_dates2026_27.pdf",
+      "sha256": "f47765e83e6e8e2049212aec992b78e1b28f0cf27122e7e506cdb80619b3ee4b",
+      "checked": [
+        {
+          "title": "פעילויות היכרות בסתיו",
+          "start": "2026-08-31",
+          "end": "2026-09-04",
+          "days": 5,
+          "sourceRow": "Student Orientation Activities                     Monday, 31 August – Friday, 4 September                    Days varies depending on course"
+        },
+        {
+          "title": "הוראה בטרימסטר הסתיו",
+          "start": "2026-09-07",
+          "end": "2026-11-27",
+          "days": 82,
+          "sourceRow": "Teaching term                                      Monday, 7 September – Friday, 27 November1                 12 weeks"
+        },
+        {
+          "title": "חזרה לקראת בחינות הסתיו",
+          "start": "2026-11-28",
+          "end": "2026-12-04",
+          "days": 7,
+          "sourceRow": "Revision                                           Saturday, 28 November – Friday, 4 December                 1 week"
+        },
+        {
+          "title": "בחינות הסתיו",
+          "start": "2026-12-05",
+          "end": "2026-12-19",
+          "days": 15,
+          "sourceRow": "Exams                                              Saturday, 5 December – Saturday, 19 December2              2 weeks"
+        },
+        {
+          "title": "הוראה באביב לפני תקופת עבודת השדה",
+          "start": "2027-01-18",
+          "end": "2027-03-05",
+          "days": 47,
+          "sourceRow": "Teaching term                                      Monday, 18 January – Friday, 5 March 3                     7 weeks"
+        },
+        {
+          "title": "עבודת שדה או לימוד עצמי באביב",
+          "start": "2027-03-08",
+          "end": "2027-03-21",
+          "days": 14,
+          "sourceRow": "Fieldwork/Study period                             Monday, 8 March – Sunday, 21 March 4                       2 weeks"
+        },
+        {
+          "title": "המשך הוראה באביב אחרי עבודת השדה",
+          "start": "2027-03-22",
+          "end": "2027-04-23",
+          "days": 33,
+          "sourceRow": "Teaching term                                      Monday, 22 March – Friday, 23 April5                       5 weeks"
+        },
+        {
+          "title": "חזרה לקראת בחינות האביב",
+          "start": "2027-04-24",
+          "end": "2027-04-30",
+          "days": 7,
+          "sourceRow": "Revision                                           Saturday, 24 April – Friday, 30 April6                     1 week"
+        },
+        {
+          "title": "בחינות האביב",
+          "start": "2027-05-01",
+          "end": "2027-05-15",
+          "days": 15,
+          "sourceRow": "Exams                                              Saturday, 1 May – Saturday, 15 May                         2 weeks"
+        },
+        {
+          "title": "הוראה בטרימסטר הקיץ",
+          "start": "2027-05-17",
+          "end": "2027-08-06",
+          "days": 82,
+          "sourceRow": "Teaching term                                      Monday, 17 May – Friday, 6 August7                         12 weeks"
+        },
+        {
+          "title": "חזרה לקראת בחינות הקיץ",
+          "start": "2027-08-07",
+          "end": "2027-08-13",
+          "days": 7,
+          "sourceRow": "Revision                                           Saturday, 7 August – Friday, 13 August                     1 week"
+        },
+        {
+          "title": "בחינות הקיץ",
+          "start": "2027-08-14",
+          "end": "2027-08-21",
+          "days": 8,
+          "sourceRow": "Exams                                              Saturday, 14 August –Saturday, 21 August                   1 week"
+        }
+      ]
+    }
+  ],
+  "calendarsChecked": 261,
+  "outlooks": {
+    "active": 110,
+    "upcomingOnly": 143,
+    "noActiveOrFuture": 8
+  },
+  "directorySearches": [
+    {
+      "query": "דבלין",
+      "on": "2027-03-10",
+      "match": "ucd-teaching-revision-and-exams-2026-27",
+      "activePeriods": [
+        "עבודת שדה או לימוד עצמי באביב"
+      ]
+    }
+  ],
+  "fullBoundaryWalk": [
+    {
+      "slug": "ucd-teaching-revision-and-exams-2026-27",
+      "days": [
+        {
+          "day": "2026-08-01",
+          "active": [],
+          "nextChange": "2026-08-31",
+          "previousChange": null
+        },
+        {
+          "day": "2026-08-31",
+          "active": [
+            "פעילויות היכרות בסתיו"
+          ],
+          "nextChange": "2026-09-05",
+          "previousChange": null
+        },
+        {
+          "day": "2026-09-05",
+          "active": [],
+          "nextChange": "2026-09-07",
+          "previousChange": "2026-08-31"
+        },
+        {
+          "day": "2026-09-07",
+          "active": [
+            "הוראה בטרימסטר הסתיו"
+          ],
+          "nextChange": "2026-11-28",
+          "previousChange": "2026-09-05"
+        },
+        {
+          "day": "2026-11-28",
+          "active": [
+            "חזרה לקראת בחינות הסתיו"
+          ],
+          "nextChange": "2026-12-05",
+          "previousChange": "2026-09-07"
+        },
+        {
+          "day": "2026-12-05",
+          "active": [
+            "בחינות הסתיו"
+          ],
+          "nextChange": "2026-12-20",
+          "previousChange": "2026-11-28"
+        },
+        {
+          "day": "2026-12-20",
+          "active": [],
+          "nextChange": "2027-01-18",
+          "previousChange": "2026-12-05"
+        },
+        {
+          "day": "2027-01-18",
+          "active": [
+            "הוראה באביב לפני תקופת עבודת השדה"
+          ],
+          "nextChange": "2027-03-06",
+          "previousChange": "2026-12-20"
+        },
+        {
+          "day": "2027-03-06",
+          "active": [],
+          "nextChange": "2027-03-08",
+          "previousChange": "2027-01-18"
+        },
+        {
+          "day": "2027-03-08",
+          "active": [
+            "עבודת שדה או לימוד עצמי באביב"
+          ],
+          "nextChange": "2027-03-22",
+          "previousChange": "2027-03-06"
+        },
+        {
+          "day": "2027-03-22",
+          "active": [
+            "המשך הוראה באביב אחרי עבודת השדה"
+          ],
+          "nextChange": "2027-04-24",
+          "previousChange": "2027-03-08"
+        },
+        {
+          "day": "2027-04-24",
+          "active": [
+            "חזרה לקראת בחינות האביב"
+          ],
+          "nextChange": "2027-05-01",
+          "previousChange": "2027-03-22"
+        },
+        {
+          "day": "2027-05-01",
+          "active": [
+            "בחינות האביב"
+          ],
+          "nextChange": "2027-05-16",
+          "previousChange": "2027-04-24"
+        },
+        {
+          "day": "2027-05-16",
+          "active": [],
+          "nextChange": "2027-05-17",
+          "previousChange": "2027-05-01"
+        },
+        {
+          "day": "2027-05-17",
+          "active": [
+            "הוראה בטרימסטר הקיץ"
+          ],
+          "nextChange": "2027-08-07",
+          "previousChange": "2027-05-16"
+        },
+        {
+          "day": "2027-08-07",
+          "active": [
+            "חזרה לקראת בחינות הקיץ"
+          ],
+          "nextChange": "2027-08-14",
+          "previousChange": "2027-05-17"
+        },
+        {
+          "day": "2027-08-14",
+          "active": [
+            "בחינות הקיץ"
+          ],
+          "nextChange": "2027-08-22",
+          "previousChange": "2027-08-07"
+        },
+        {
+          "day": "2027-08-22",
+          "active": [],
+          "nextChange": null,
+          "previousChange": "2027-08-14"
+        }
+      ]
+    }
+  ],
+  "nativeBrowser": [
+    {
+      "locale": "he",
+      "width": 320,
+      "endDay": "2027-01-22",
+      "changeDay": "2027-01-23",
+      "nextStart": "2027-01-25",
+      "previousDay": "2027-01-07",
+      "colName": "ימים קלנדריים",
+      "reset": true,
+      "javaScript": false
+    },
+    {
+      "locale": "en",
+      "width": 390,
+      "endDay": "2027-01-22",
+      "changeDay": "2027-01-23",
+      "nextStart": "2027-01-25",
+      "previousDay": "2027-01-07",
+      "colName": "Calendar days",
+      "reset": true,
+      "javaScript": false
+    },
+    {
+      "locale": "ar",
+      "width": 768,
+      "endDay": "2027-01-22",
+      "changeDay": "2027-01-23",
+      "nextStart": "2027-01-25",
+      "previousDay": "2027-01-07",
+      "colName": "الأيام التقويمية",
+      "reset": true,
+      "javaScript": false
+    },
+    {
+      "locale": "ru",
+      "width": 1440,
+      "endDay": "2027-01-22",
+      "changeDay": "2027-01-23",
+      "nextStart": "2027-01-25",
+      "previousDay": "2027-01-07",
+      "colName": "Календарные дни",
+      "reset": true,
+      "javaScript": false
+    }
+  ],
+  "viewportChecks": [
+    {
+      "slug": "ucd-teaching-revision-and-exams-2026-27",
+      "width": 320,
+      "keyboardPeriod": "#calendar-period-6"
+    },
+    {
+      "slug": "ucd-teaching-revision-and-exams-2026-27",
+      "width": 390,
+      "keyboardPeriod": "#calendar-period-6"
+    },
+    {
+      "slug": "ucd-teaching-revision-and-exams-2026-27",
+      "width": 430,
+      "keyboardPeriod": "#calendar-period-6"
+    },
+    {
+      "slug": "ucd-teaching-revision-and-exams-2026-27",
+      "width": 768,
+      "keyboardPeriod": "#calendar-period-6"
+    },
+    {
+      "slug": "ucd-teaching-revision-and-exams-2026-27",
+      "width": 1440,
+      "keyboardPeriod": "#calendar-period-6"
+    }
+  ],
+  "accessibility": [
+    {
+      "slug": "ucd-teaching-revision-and-exams-2026-27",
+      "passed": 17,
+      "violations": []
+    }
+  ],
+  "livePrints": [
+    {
+      "durations": [
+        5,
+        82,
+        7,
+        15,
+        47,
+        14,
+        33,
+        7,
+        15,
+        82,
+        7,
+        8
+      ],
+      "url": "https://kitaalef.com/calendars/ucd-teaching-revision-and-exams-2026-27",
+      "pages": 1,
+      "paperSize": "A4",
+      "textWithinPaper": true,
+      "verifiedDateCells": 24,
+      "officialSourceLink": true,
+      "sha256": "09a220fa2b307086175b19eedf0d811b3230488a7786f57a0fdf3764fc007409"
+    }
+  ],
+  "dateCases": [
+    {
+      "query": "",
+      "shown": "2026-12-11",
+      "active": 1,
+      "noindex": false
+    },
+    {
+      "query": "?on=2027-01-29",
+      "shown": "2027-01-29",
+      "active": 2,
+      "noindex": true
+    },
+    {
+      "query": "?on=2027-01-30",
+      "shown": "2027-01-30",
+      "active": 1,
+      "noindex": true
+    },
+    {
+      "query": "?on=2027-08-28",
+      "shown": "2027-08-28",
+      "active": 0,
+      "noindex": true
+    },
+    {
+      "query": "?on=2028-02-29",
+      "shown": "2028-02-29",
+      "active": 0,
+      "noindex": true
+    },
+    {
+      "query": "?on=2027-02-29",
+      "shown": "2026-12-11",
+      "active": 1,
+      "noindex": true
+    },
+    {
+      "query": "?on=2027-01-29&on=2027-01-30",
+      "shown": "2026-12-11",
+      "active": 1,
+      "noindex": true
+    },
+    {
+      "query": "?on=",
+      "shown": "2026-12-11",
+      "active": 1,
+      "noindex": true
+    },
+    {
+      "locale": "en",
+      "selected": "2027-01-29",
+      "returnToTodayLabel": "Show today’s dates"
+    },
+    {
+      "locale": "ar",
+      "selected": "2027-01-29",
+      "returnToTodayLabel": "عرض مواعيد اليوم"
+    },
+    {
+      "locale": "ru",
+      "selected": "2027-01-29",
+      "returnToTodayLabel": "Показать периоды на сегодня"
+    }
+  ],
+  "anonymousProductionChecks": {
+    "/admin/analytics/search": {
+      "http": 307,
+      "access": "sign-in required"
+    },
+    "/admin/growth": {
+      "http": 307,
+      "access": "sign-in required"
+    },
+    "/admin/growth/export": {
+      "http": 307,
+      "access": "sign-in required"
+    },
+    "/admin/growth/operations": {
+      "http": 307,
+      "access": "sign-in required"
+    },
+    "/admin/growth/previews": {
+      "http": 307,
+      "access": "sign-in required"
+    },
+    "/admin/growth/export?report=previews": {
+      "http": 307,
+      "access": "sign-in required"
+    },
+    "/api/editorial/progress": {
+      "http": 200,
+      "release": "fa6af50341ebe0519eb26c6b44d3bfe40db5296b",
+      "privateFieldsAbsent": true
+    },
+    "/api/health": {
+      "http": 200
+    },
+    "/robots.txt": {
+      "http": 200
+    },
+    "/rss/news.xml": {
+      "http": 200,
+      "bodyType": "application/xml; charset=utf-8"
+    },
+    "/rss/magazine.xml": {
+      "http": 200,
+      "bodyType": "application/xml; charset=utf-8"
+    },
+    "googlePropertyFile": {
+      "http": 200,
+      "matchesPublishedVerificationFile": true,
+      "urlIndexing": "unverified"
+    },
+    "indexNowOwnershipFile": {
+      "http": 200,
+      "matchesPublishedVerificationFile": true,
+      "urlIndexing": "unverified"
+    }
+  },
+  "isolatedRoleChecks": {
+    "roles": {
+      "guest": [
+        307,
+        307
+      ],
+      "classroom": [
+        404,
+        403
+      ],
+      "super": [
+        200,
+        200
+      ]
+    },
+    "widths": [
+      320,
+      390,
+      430,
+      768,
+      1440
+    ],
+    "privateSuppressed": true
+  },
+  "sitemaps": [
+    {
+      "url": "https://kitaalef.com/sitemap.xml",
+      "schema": "siteindex.xsd",
+      "result": "pass"
+    },
+    {
+      "url": "https://kitaalef.com/sitemaps/site.xml",
+      "entries": 25,
+      "result": "pass",
+      "schema": "sitemap.xsd + news + XHTML alternate links"
+    },
+    {
+      "url": "https://kitaalef.com/sitemaps/learning.xml",
+      "entries": 2021,
+      "result": "pass",
+      "schema": "sitemap.xsd + news + XHTML alternate links"
+    },
+    {
+      "url": "https://kitaalef.com/sitemaps/worksheets.xml",
+      "entries": 5667,
+      "result": "pass",
+      "schema": "sitemap.xsd + news + XHTML alternate links"
+    },
+    {
+      "url": "https://kitaalef.com/sitemaps/kindergarten.xml",
+      "entries": 402,
+      "result": "pass",
+      "schema": "sitemap.xsd + news + XHTML alternate links"
+    },
+    {
+      "url": "https://kitaalef.com/sitemaps/teachers.xml",
+      "entries": 7,
+      "result": "pass",
+      "schema": "sitemap.xsd + news + XHTML alternate links"
+    },
+    {
+      "url": "https://kitaalef.com/sitemaps/parents.xml",
+      "entries": 1,
+      "result": "pass",
+      "schema": "sitemap.xsd + news + XHTML alternate links"
+    },
+    {
+      "url": "https://kitaalef.com/sitemaps/students.xml",
+      "entries": 1,
+      "result": "pass",
+      "schema": "sitemap.xsd + news + XHTML alternate links"
+    },
+    {
+      "url": "https://kitaalef.com/sitemaps/exams.xml",
+      "entries": 2,
+      "result": "pass",
+      "schema": "sitemap.xsd + news + XHTML alternate links"
+    },
+    {
+      "url": "https://kitaalef.com/sitemaps/games.xml",
+      "entries": 32,
+      "result": "pass",
+      "schema": "sitemap.xsd + news + XHTML alternate links"
+    },
+    {
+      "url": "https://kitaalef.com/sitemaps/tools.xml",
+      "entries": 272,
+      "result": "pass",
+      "schema": "sitemap.xsd + news + XHTML alternate links"
+    },
+    {
+      "url": "https://kitaalef.com/sitemaps/calendar.xml",
+      "entries": 262,
+      "result": "pass",
+      "schema": "sitemap.xsd + news + XHTML alternate links"
+    },
+    {
+      "url": "https://kitaalef.com/sitemaps/magazine.xml",
+      "entries": 2246,
+      "result": "pass",
+      "schema": "sitemap.xsd + news + XHTML alternate links"
+    },
+    {
+      "url": "https://kitaalef.com/sitemaps/news.xml",
+      "entries": 2,
+      "result": "pass",
+      "schema": "sitemap.xsd + news + XHTML alternate links"
+    },
+    {
+      "url": "https://kitaalef.com/sitemaps/recent-news.xml",
+      "entries": 0,
+      "result": "empty news sitemap",
+      "schema": "urlset requires one URL",
+      "newestRssDate": "2026-12-04T04:30:05+00:00",
+      "providerGuidance": "https://developers.google.com/search/docs/crawling-indexing/sitemaps/news-sitemap"
+    },
+    {
+      "url": "https://kitaalef.com/sitemaps/languages.xml",
+      "entries": 6,
+      "result": "pass",
+      "schema": "sitemap.xsd + news + XHTML alternate links"
+    }
+  ],
+  "accepted": {
+    "guides": 2238,
+    "lessons": 2020,
+    "worksheets": 5563,
+    "workedExercises": 2065,
+    "detailedExplanations": 1012,
+    "calendarAndInstitutionPages": 261,
+    "games": 31,
+    "toolsAndGames": 301,
+    "calendarPages": 261,
+    "institutions": 56,
+    "healthyNewsSources": 116,
+    "publicPagesExcludingNews": 10402,
+    "reviewedIntents": 824,
+    "reviewedPhrases": 4739
+  },
+  "remaining": {
+    "guides": 0,
+    "lessons": 0,
+    "worksheets": 0,
+    "toolsAndGames": 0,
+    "games": 0,
+    "calendarPages": 0,
+    "institutions": 0,
+    "healthyNewsSources": 0,
+    "publicPagesExcludingNews": 0,
+    "reviewedIntents": 0,
+    "reviewedPhrases": 0,
+    "workedExercises": 47935,
+    "detailedExplanations": 0,
+    "calendarAndInstitutionPages": 39
+  },
+  "indexing": "Provider confirmation unavailable",
+  "nationalProductionRole": "Authenticated production super-admin session unavailable",
+  "productionPullRequestChecks": {
+    "conclusion": "success",
+    "headSha": "3cf88342c3f590fb130d7af3c0e0de015024da61",
+    "status": "completed",
+    "updatedAt": "2026-12-11T12:21:22Z",
+    "url": "https://github.com/oraskdev/eshkol/actions/runs/48779026926"
+  }
+}
