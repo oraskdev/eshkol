@@ -2,7 +2,8 @@ import { accessToken } from "../gsc/client";
 import { parseServiceAccount } from "../gsc/config";
 
 type Report = { state: "ok"; activeUsers: number; views: number; timeZone?: string }
-  | { state: "property" | "credentials" | "permission" | "api-disabled" | "unavailable" };
+  | { state: "api-disabled"; projectNumber?: string }
+  | { state: "property" | "credentials" | "permission" | "unavailable" };
 
 export async function readGa4Report(first: string, last: string): Promise<Report> {
   const property = process.env.GA4_PROPERTY_ID?.trim();
@@ -19,7 +20,14 @@ export async function readGa4Report(first: string, last: string): Promise<Report
     });
     if ([401, 403].includes(result.status)) {
       const body = await result.json().catch(() => null);
-      return { state: body?.error?.details?.some?.((d: { reason?: string }) => d.reason === "SERVICE_DISABLED") ? "api-disabled" : "permission" };
+      const details = body?.error?.details;
+      const disabled = Array.isArray(details) && details.find(detail =>
+        detail?.reason === "SERVICE_DISABLED" &&
+        (!detail.metadata?.service || detail.metadata.service === "analyticsdata.googleapis.com"));
+      if (!disabled) return { state: "permission" };
+      const consumer = disabled.metadata?.consumer;
+      const project = typeof consumer === "string" && /^projects\/([0-9]+)$/.exec(consumer);
+      return project ? { state: "api-disabled", projectNumber: project[1] } : { state: "api-disabled" };
     }
     if (!result.ok) return { state: "unavailable" };
     const report = await result.json();
