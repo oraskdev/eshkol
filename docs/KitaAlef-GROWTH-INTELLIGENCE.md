@@ -141,3 +141,7 @@ Sixteen additional exercises extend two published lessons to twelve questions ea
 ## December 11 MIT and Duke calendars
 
 Two new Hebrew calendars detail twenty verified date ranges, including MIT’s split May examination period and Duke’s overlapping reading periods. [Release, print checks and current inventory](KitaAlef-MIT-DUKE-CALENDARS-2026-12-11.md)
+
+## December 11 course planning and private AI status
+
+Four Hebrew calendars cover forty registrar-verified date ranges. The private operations panel now identifies the source of each AI status timestamp. [Release, print checks and current inventory](KitaAlef-CAMPUS-PLANNING-CALENDARS-2026-12-11.md)
