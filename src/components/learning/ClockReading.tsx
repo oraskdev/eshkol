@@ -18,7 +18,7 @@ export function ClockReading({ slug }: { slug: string }) {
     <section className="resource-preview clock-reading" lang="he" dir="rtl">
       <h2>מה השעה בשעון?</h2>
       <p>בדקו איזה מספר עבר המחוג הקצר. ספרו את הדקות לפי המחוג הארוך וכתבו את השעה בספרות.</p>
-      <svg viewBox="-110 -110 220 220" role="img" aria-label={description} dir="ltr">
+      <svg viewBox="-110 -110 220 220" role="img" aria-label={description} direction="ltr">
         <circle r="106" fill="#fff" stroke="#14545c" strokeWidth="4" />
         {Array.from({ length: 60 }, (_, i) => (
           <line key={i} transform={`rotate(${6 * i})`} y1="-100" y2={i % 5 ? -96 : -91}
