@@ -260,3 +260,23 @@
 #measurement-practice li::marker {
   font-weight: 700;
 }
+
+.area-model {
+  margin: 1.25rem 0;
+  padding: 1rem;
+  border: 1px solid var(--border, #c8d0cc);
+  border-radius: .6rem;
+}
+.area-model-grid { width: fit-content; margin: .25rem auto 1rem; }
+.area-model-row { display: flex; }
+.area-model-row span {
+  box-sizing: border-box;
+  width: 1.8rem;
+  aspect-ratio: 1;
+  border: 1px solid #225358;
+  background: #b9e4df;
+}
+.area-model:has(details[open]) .area-model-row:nth-child(n + 3) span {
+  background: repeating-linear-gradient(135deg, #ffe6b2 0 5px, #a87933 5px 6px);
+}
+.area-model summary { cursor: pointer; font-weight: 600; padding-block: .65rem; }

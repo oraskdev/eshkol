@@ -1,3 +1,4 @@
+import { AreaModel } from "@/components/learning/AreaModel";
 import { measurementPractice } from "@/lib/learning/measurement-practice";
 import { measurementRevisions } from "@/lib/learning/measurement-revisions";
 import { explanations } from "@/lib/learning/explanations";
@@ -83,6 +84,7 @@ export default async function ResourcePage({ params }: Props) {
           <h2>{t("דוגמה מתוך הפעילות")}</h2>
           <p>{isolateMath(r.example)}</p>
         </section>
+        <AreaModel slug={r.slug} />
         <p>{t("קובץ ה־PDF נועד להדפסה על דף A4 וכולל עמוד הנחיות.")}</p>
         <p>
           {t("דירוג הקוראים")} ·{" "}
