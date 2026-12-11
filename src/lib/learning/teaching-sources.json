@@ -14803,14 +14803,20 @@
   },
   {
     "lesson": "opposite-word-pairs",
-    "sheets": [],
-    "issuer": "ויקיפדיה (אנגלית פשוטה)",
-    "title": "Antonym",
-    "scope": "הערך מגדיר מילה הפוכה כמילה שמשמעותה מנוגדת למילה אחרת, ומביא דוגמאות כמו hot ו־cold, up ו־down, wet ו־dry. המשחקים והשאלה נכתבו לתרגול בעברית.",
-    "printLabel": "Simple English Wikipedia, Antonym",
-    "url": "https://simple.wikipedia.org/wiki/Antonym",
-    "checkedAt": "2026-12-06",
-    "sourceSha256": "332730bee8fc67aefcab7a53d2b3afc8bdeb6cd3eeabbb29e7dcfe014d5eb7cf"
+    "sheets": [
+      "puppet-door-words",
+      "near-and-far-from-the-nest",
+      "slow-and-fast-story-lines",
+      "inside-outside-picture-hoop",
+      "find-the-whole-and-torn-note"
+    ],
+    "issuer": "Department for Education",
+    "title": "Development Matters: communication and language for 3 and 4-year-olds",
+    "scope": "ההנחיות לגילי שלוש וארבע עוסקות בהרחבת אוצר מילים ובהבנת הוראות בנות שני חלקים. הדוגמאות בעברית והמשחקים נכתבו באתר.",
+    "printLabel": "DfE, Development Matters: language at ages 3–4",
+    "url": "https://www.gov.uk/government/publications/development-matters--2/development-matters",
+    "checkedAt": "2026-12-11",
+    "sourceSha256": "0aff81d55d60309720e1add48b74605c514616b51b43be138bc2991475890707"
   },
   {
     "lesson": "oval-shape-longer-one-way",
