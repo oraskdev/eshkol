@@ -1291,5 +1291,30 @@
     "receipt": "content/completion/time-measurement-live.json",
     "newExercises": 16,
     "updatedLessons": 4
+  },
+  "gradeOneGeometryVerification": {
+    "receipt": "grade-one-paper-geometry-live.json",
+    "checkedUTC": "2026-12-11T02:33:16.459657+00:00",
+    "release": "d5c83c1fe3ee83bcfde717d51aa574fa907cfd87",
+    "newLesson": "https://kitaalef.com/learn/grade-one-shapes-on-the-paper-table",
+    "newVerifiedWorksheets": 10,
+    "verifiedWorksheetTasks": 40,
+    "catalogueCounts": {
+      "guides": 2238,
+      "lessons": 2011,
+      "worksheets": 5553,
+      "workedExercises": 1793,
+      "detailedExplanations": 1003,
+      "calendarAndInstitutionPages": 249,
+      "games": 31,
+      "toolsAndGames": 301,
+      "calendarPages": 249,
+      "institutions": 56,
+      "healthyNewsSources": 115,
+      "publicPagesExcludingNews": 10371,
+      "reviewedIntents": 824,
+      "reviewedPhrases": 4739
+    },
+    "distinctPublicCanonicals": 10907
   }
 }
