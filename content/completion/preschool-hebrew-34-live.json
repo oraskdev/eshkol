@@ -1,0 +1,829 @@
+{
+  "release": "6f3eb9f8478d7c9f121b7c9f341ff0e2ba1cc31f",
+  "render": {
+    "release": "6f3eb9f8478d7c9f121b7c9f341ff0e2ba1cc31f",
+    "id": "dep-dcdl6knlot8c73bpin3g",
+    "status": "live",
+    "finishedAt": "2026-12-11T01:51:16.710819Z",
+    "trigger": "new_commit"
+  },
+  "verifiedAt": "2026-12-11T01:51:39.915652+00:00",
+  "handoffPR": "https://github.com/oraskdev/eshkol/pull/293",
+  "productionPR": "https://github.com/oraskdev/eshkol/pull/297",
+  "ci": "https://github.com/oraskdev/eshkol/actions/runs/48686711620/job/149651269556",
+  "policy": "age-matched-source-v1",
+  "age": "גן 3–4",
+  "subject": "עברית",
+  "newWorksheets": [
+    "puppet-door-words",
+    "near-and-far-from-the-nest",
+    "slow-and-fast-story-lines",
+    "inside-outside-picture-hoop",
+    "find-the-whole-and-torn-note"
+  ],
+  "ageMatchedLesson": "https://kitaalef.com/learn/opposite-word-pairs",
+  "curriculumSource": {
+    "url": "https://www.gov.uk/government/publications/development-matters--2/development-matters",
+    "sha256": "0aff81d55d60309720e1add48b74605c514616b51b43be138bc2991475890707",
+    "excerpts": [
+      "use a wider range of vocabulary",
+      "understand a question or instruction that has 2 parts, such as: “Get your coat and wait at the door”"
+    ]
+  },
+  "independentSolutions": {
+    "checkedDistinctPrompts": 40,
+    "tasksPerLevel": {
+      "בסיס": 10,
+      "ביניים": 10,
+      "יישום": 10,
+      "העמקה": 10
+    },
+    "independentExpectedConcepts": {
+      "baby-names-v5": [
+        "עגל",
+        "הכבשה",
+        "חתלתול",
+        "הסוסה"
+      ],
+      "farm-memory-v5": [
+        "טלה",
+        "גדי",
+        "6 כרטיסים",
+        "הגור של הפרה"
+      ],
+      "baby-animals-call-game-t11": [
+        "העגל",
+        "טלה",
+        "הסוסה",
+        "הגור של הכבשה הוא טלה"
+      ],
+      "opposite-words-body-game-n24": [
+        "למטה",
+        "קטן",
+        "לאט",
+        "קטן"
+      ],
+      "opposite-picture-card-pairs-n24": [
+        "ריקה",
+        "2",
+        "קרה",
+        "סגורה"
+      ],
+      "puppet-door-words": [
+        "פתוחה",
+        "סגורה",
+        "פותחים ואחר כך",
+        "הדלת סגורה"
+      ],
+      "near-and-far-from-the-nest": [
+        "לקן",
+        "רחוקה מהקן",
+        "בציפור שליד העץ",
+        "קרובה לעץ ורחוקה מהקן"
+      ],
+      "slow-and-fast-story-lines": [
+        "לאט",
+        "מהר",
+        "לכוכב לאט",
+        "לאט ולהראות"
+      ],
+      "inside-outside-picture-hoop": [
+        "בתוך העיגול",
+        "מחוץ לעיגול",
+        "על הקו",
+        "תעביר את הדמות פנימה"
+      ],
+      "find-the-whole-and-torn-note": [
+        "שלם",
+        "פתק קרוע",
+        "מרימים את השלם",
+        "שני חלקים שאפשר להפריד"
+      ]
+    },
+    "lexicalSources": {
+      "עגל": {
+        "url": "https://he.wiktionary.org/wiki/%D7%A2%D7%92%D7%9C",
+        "sha256": "e9f4f0990e18f393b3efa04823e5afc9ef1871b5c0562685be583200494caa3f",
+        "definition": "לשון המקרא בן בקר. צאצאה של הפרה או מין בקר אחר."
+      },
+      "טלה": {
+        "url": "https://he.wiktionary.org/wiki/%D7%98%D7%9C%D7%94",
+        "sha256": "b1d4eae01a00e4f185232c64509e4cee1cc0815d001403d1c38be31c2db2b9e4",
+        "definition": "כֶּבֶשֹ צעיר, אשר גילו קטן משנה."
+      },
+      "גדי": {
+        "url": "https://he.wiktionary.org/wiki/%D7%92%D7%93%D7%99",
+        "sha256": "c4bd1d9807eeecd23b157340d23b9098480a0627957e8c459291dead77d39a54",
+        "definition": "לשון המקרא ולד העז."
+      },
+      "סייח": {
+        "url": "https://he.wiktionary.org/wiki/%D7%A1%D7%99%D7%99%D7%97",
+        "sha256": "069dfad0877275d069a243c3682e6d3453d477b41ea72f978abb2f8cdc885fc3",
+        "definition": "סוס צעיר."
+      },
+      "חתלתול": {
+        "url": "https://he.wiktionary.org/wiki/%D7%97%D7%AA%D7%9C%D7%AA%D7%95%D7%9C",
+        "sha256": "52ffc94f9b3e6cd81c1b37ec8643597c9ab4fe1d745c99c95f00104a9f4a1593",
+        "definition": "גור חתולים."
+      }
+    },
+    "directions": {
+      "nearFar": "bird at tree is near the tree and far from the nest",
+      "insideOutside": "figure inside, second finger on boundary",
+      "pace": "outward slowly, return quickly",
+      "door": "open, then greet",
+      "tornPaper": "placing pieces together does not reattach them"
+    }
+  },
+  "publicFilters": [
+    {
+      "url": "https://kitaalef.com/worksheets?band=%D7%92%D7%9F+3%E2%80%934&subject=%D7%A2%D7%91%D7%A8%D7%99%D7%AA&level=",
+      "level": "",
+      "slugs": [
+        "baby-animals-call-game-t11",
+        "baby-names-v5",
+        "farm-memory-v5",
+        "find-the-whole-and-torn-note",
+        "inside-outside-picture-hoop",
+        "near-and-far-from-the-nest",
+        "opposite-picture-card-pairs-n24",
+        "opposite-words-body-game-n24",
+        "puppet-door-words",
+        "slow-and-fast-story-lines"
+      ],
+      "acceptedSlugs": [
+        "baby-animals-call-game-t11",
+        "baby-names-v5",
+        "farm-memory-v5",
+        "find-the-whole-and-torn-note",
+        "inside-outside-picture-hoop",
+        "near-and-far-from-the-nest",
+        "opposite-picture-card-pairs-n24",
+        "opposite-words-body-game-n24",
+        "puppet-door-words",
+        "slow-and-fast-story-lines"
+      ]
+    },
+    {
+      "url": "https://kitaalef.com/worksheets?band=%D7%92%D7%9F+3%E2%80%934&subject=%D7%A2%D7%91%D7%A8%D7%99%D7%AA&level=%D7%91%D7%A1%D7%99%D7%A1",
+      "level": "בסיס",
+      "slugs": [
+        "baby-animals-call-game-t11",
+        "baby-names-v5",
+        "farm-memory-v5",
+        "find-the-whole-and-torn-note",
+        "inside-outside-picture-hoop",
+        "near-and-far-from-the-nest",
+        "opposite-picture-card-pairs-n24",
+        "opposite-words-body-game-n24",
+        "puppet-door-words",
+        "slow-and-fast-story-lines"
+      ],
+      "acceptedSlugs": [
+        "baby-animals-call-game-t11",
+        "baby-names-v5",
+        "farm-memory-v5",
+        "find-the-whole-and-torn-note",
+        "inside-outside-picture-hoop",
+        "near-and-far-from-the-nest",
+        "opposite-picture-card-pairs-n24",
+        "opposite-words-body-game-n24",
+        "puppet-door-words",
+        "slow-and-fast-story-lines"
+      ]
+    },
+    {
+      "url": "https://kitaalef.com/worksheets?band=%D7%92%D7%9F+3%E2%80%934&subject=%D7%A2%D7%91%D7%A8%D7%99%D7%AA&level=%D7%91%D7%99%D7%A0%D7%99%D7%99%D7%9D",
+      "level": "ביניים",
+      "slugs": [
+        "baby-animals-call-game-t11",
+        "baby-names-v5",
+        "farm-memory-v5",
+        "find-the-whole-and-torn-note",
+        "inside-outside-picture-hoop",
+        "near-and-far-from-the-nest",
+        "opposite-picture-card-pairs-n24",
+        "opposite-words-body-game-n24",
+        "puppet-door-words",
+        "slow-and-fast-story-lines"
+      ],
+      "acceptedSlugs": [
+        "baby-animals-call-game-t11",
+        "baby-names-v5",
+        "farm-memory-v5",
+        "find-the-whole-and-torn-note",
+        "inside-outside-picture-hoop",
+        "near-and-far-from-the-nest",
+        "opposite-picture-card-pairs-n24",
+        "opposite-words-body-game-n24",
+        "puppet-door-words",
+        "slow-and-fast-story-lines"
+      ]
+    },
+    {
+      "url": "https://kitaalef.com/worksheets?band=%D7%92%D7%9F+3%E2%80%934&subject=%D7%A2%D7%91%D7%A8%D7%99%D7%AA&level=%D7%99%D7%99%D7%A9%D7%95%D7%9D",
+      "level": "יישום",
+      "slugs": [
+        "baby-animals-call-game-t11",
+        "baby-names-v5",
+        "farm-memory-v5",
+        "find-the-whole-and-torn-note",
+        "inside-outside-picture-hoop",
+        "near-and-far-from-the-nest",
+        "opposite-picture-card-pairs-n24",
+        "opposite-words-body-game-n24",
+        "puppet-door-words",
+        "slow-and-fast-story-lines"
+      ],
+      "acceptedSlugs": [
+        "baby-animals-call-game-t11",
+        "baby-names-v5",
+        "farm-memory-v5",
+        "find-the-whole-and-torn-note",
+        "inside-outside-picture-hoop",
+        "near-and-far-from-the-nest",
+        "opposite-picture-card-pairs-n24",
+        "opposite-words-body-game-n24",
+        "puppet-door-words",
+        "slow-and-fast-story-lines"
+      ]
+    },
+    {
+      "url": "https://kitaalef.com/worksheets?band=%D7%92%D7%9F+3%E2%80%934&subject=%D7%A2%D7%91%D7%A8%D7%99%D7%AA&level=%D7%94%D7%A2%D7%9E%D7%A7%D7%94",
+      "level": "העמקה",
+      "slugs": [
+        "baby-animals-call-game-t11",
+        "baby-names-v5",
+        "farm-memory-v5",
+        "find-the-whole-and-torn-note",
+        "inside-outside-picture-hoop",
+        "near-and-far-from-the-nest",
+        "opposite-picture-card-pairs-n24",
+        "opposite-words-body-game-n24",
+        "puppet-door-words",
+        "slow-and-fast-story-lines"
+      ],
+      "acceptedSlugs": [
+        "baby-animals-call-game-t11",
+        "baby-names-v5",
+        "farm-memory-v5",
+        "find-the-whole-and-torn-note",
+        "inside-outside-picture-hoop",
+        "near-and-far-from-the-nest",
+        "opposite-picture-card-pairs-n24",
+        "opposite-words-body-game-n24",
+        "puppet-door-words",
+        "slow-and-fast-story-lines"
+      ]
+    }
+  ],
+  "signedPDFs": [
+    {
+      "slug": "baby-names-v5",
+      "level": "מדורג",
+      "tasks": 4,
+      "pages": 2,
+      "canonical": "https://kitaalef.com/worksheets/baby-names-v5",
+      "expectedConcepts": [
+        "עגל",
+        "הכבשה",
+        "חתלתול",
+        "הסוסה"
+      ],
+      "signedContentHash": "128438a8358560ab998fbfbc04bc8695078c846ad4245c32efda9ddf4d37e1fb",
+      "previewHash": "ab650ac5e9f3898c94214173239b32909a804c4d74ee161c790b03752de0741c",
+      "bodyPixelDifference": 0.486
+    },
+    {
+      "slug": "farm-memory-v5",
+      "level": "מדורג",
+      "tasks": 4,
+      "pages": 2,
+      "canonical": "https://kitaalef.com/worksheets/farm-memory-v5",
+      "expectedConcepts": [
+        "טלה",
+        "גדי",
+        "6 כרטיסים",
+        "הגור של הפרה"
+      ],
+      "signedContentHash": "a02945c544b0f687b3ce5e36915abfdcd0f6203875826521d9ddc99fd33f72d3",
+      "previewHash": "4e9e5abca21870f8ca5594416af259b7df1c9064d63238f76e5bb5b7269366cf",
+      "bodyPixelDifference": 0.549
+    },
+    {
+      "slug": "baby-animals-call-game-t11",
+      "level": "מדורג",
+      "tasks": 4,
+      "pages": 2,
+      "canonical": "https://kitaalef.com/worksheets/baby-animals-call-game-t11",
+      "expectedConcepts": [
+        "העגל",
+        "טלה",
+        "הסוסה",
+        "הגור של הכבשה הוא טלה"
+      ],
+      "signedContentHash": "0dbb61f6ea8d4025226aacc063b34b169a3b519fa5648769012fc3d8f106c768",
+      "previewHash": "e37a79a23249c24e63a0963f911f0cb6eb14cef6686d1c0882189c2c1a912c7a",
+      "bodyPixelDifference": 0.483
+    },
+    {
+      "slug": "opposite-words-body-game-n24",
+      "level": "מדורג",
+      "tasks": 4,
+      "pages": 2,
+      "canonical": "https://kitaalef.com/worksheets/opposite-words-body-game-n24",
+      "expectedConcepts": [
+        "למטה",
+        "קטן",
+        "לאט",
+        "קטן"
+      ],
+      "signedContentHash": "640a764a3e58a3eff1ef5c5e739f447f1cba19cbd939f1c2a0ab43b01803a14c",
+      "previewHash": "51bcd18d231b9f8e6ee91148685b20d36cdb99b8e8ef8e202d47715c55a5ba47",
+      "bodyPixelDifference": 0.49
+    },
+    {
+      "slug": "opposite-picture-card-pairs-n24",
+      "level": "מדורג",
+      "tasks": 4,
+      "pages": 2,
+      "canonical": "https://kitaalef.com/worksheets/opposite-picture-card-pairs-n24",
+      "expectedConcepts": [
+        "ריקה",
+        "2",
+        "קרה",
+        "סגורה"
+      ],
+      "signedContentHash": "53b15fcc34ed8c232b19f4d1214ec19988b61c43d1c06c5c923aade188805b22",
+      "previewHash": "7daa28282f3fe462bd95940bc978d8d28e1834a8c355d0b81878da5f2965c84a",
+      "bodyPixelDifference": 0.496
+    },
+    {
+      "slug": "puppet-door-words",
+      "level": "מדורג",
+      "tasks": 4,
+      "pages": 2,
+      "canonical": "https://kitaalef.com/worksheets/puppet-door-words",
+      "expectedConcepts": [
+        "פתוחה",
+        "סגורה",
+        "פותחים ואחר כך",
+        "הדלת סגורה"
+      ],
+      "signedContentHash": "57d289e010daf586ece872260fcaae6fab151e3990ab59ac72eb6d7a39c3ceb3",
+      "previewHash": "c261e9181c502b7ca525e7e08146d3fc758c0ad59d209cebfe3ebe49f22c60c9",
+      "bodyPixelDifference": 0.701
+    },
+    {
+      "slug": "near-and-far-from-the-nest",
+      "level": "מדורג",
+      "tasks": 4,
+      "pages": 2,
+      "canonical": "https://kitaalef.com/worksheets/near-and-far-from-the-nest",
+      "expectedConcepts": [
+        "לקן",
+        "רחוקה מהקן",
+        "בציפור שליד העץ",
+        "קרובה לעץ ורחוקה מהקן"
+      ],
+      "signedContentHash": "cf58130e137c30643913fda2e85b4c3e7456effa0d8a6f5e774bbc8237cfd340",
+      "previewHash": "df1ce45b24002e023dfbdabe4fd9da1bd1a5a1d1b029600cc7585204d11f8a56",
+      "bodyPixelDifference": 0.74
+    },
+    {
+      "slug": "slow-and-fast-story-lines",
+      "level": "מדורג",
+      "tasks": 4,
+      "pages": 2,
+      "canonical": "https://kitaalef.com/worksheets/slow-and-fast-story-lines",
+      "expectedConcepts": [
+        "לאט",
+        "מהר",
+        "לכוכב לאט",
+        "לאט ולהראות"
+      ],
+      "signedContentHash": "804fc45b8caa235a0267f036368b8fa2a6967b8ced3721d9f8d5a1afd294ba1a",
+      "previewHash": "1bebf0bbd5c42bde33f21abd41c9b7ce9fafbbf5c59bae32ea4eef998293a882",
+      "bodyPixelDifference": 0.782
+    },
+    {
+      "slug": "inside-outside-picture-hoop",
+      "level": "מדורג",
+      "tasks": 4,
+      "pages": 2,
+      "canonical": "https://kitaalef.com/worksheets/inside-outside-picture-hoop",
+      "expectedConcepts": [
+        "בתוך העיגול",
+        "מחוץ לעיגול",
+        "על הקו",
+        "תעביר את הדמות פנימה"
+      ],
+      "signedContentHash": "0d0f71e7a64084fc1eac6869ab5da06b9cd61cc4f465c44dfe1905c72b4568cd",
+      "previewHash": "c8e07c56cc10011925a3961e6f4eecbbb222c4cc0c62017e1b22fa0414cce9ed",
+      "bodyPixelDifference": 0.758
+    },
+    {
+      "slug": "find-the-whole-and-torn-note",
+      "level": "מדורג",
+      "tasks": 4,
+      "pages": 2,
+      "canonical": "https://kitaalef.com/worksheets/find-the-whole-and-torn-note",
+      "expectedConcepts": [
+        "שלם",
+        "פתק קרוע",
+        "מרימים את השלם",
+        "שני חלקים שאפשר להפריד"
+      ],
+      "signedContentHash": "6eb89d9622bbfb4423176bc54e8b0e069f5ed5dd1c90fcc56687a5243351c65f",
+      "previewHash": "2cbeeef598220e08a14bf734f391e2a044165026c9bf357e17cd1d044cae065f",
+      "bodyPixelDifference": 0.744
+    }
+  ],
+  "qrFooters": [
+    {
+      "url": "https://kitaalef.com/worksheets/baby-animals-call-game-t11",
+      "page": 1
+    },
+    {
+      "url": "https://kitaalef.com/worksheets/baby-animals-call-game-t11",
+      "page": 2
+    },
+    {
+      "url": "https://kitaalef.com/worksheets/baby-names-v5",
+      "page": 1
+    },
+    {
+      "url": "https://kitaalef.com/worksheets/baby-names-v5",
+      "page": 2
+    },
+    {
+      "url": "https://kitaalef.com/worksheets/farm-memory-v5",
+      "page": 1
+    },
+    {
+      "url": "https://kitaalef.com/worksheets/farm-memory-v5",
+      "page": 2
+    },
+    {
+      "url": "https://kitaalef.com/worksheets/find-the-whole-and-torn-note",
+      "page": 1
+    },
+    {
+      "url": "https://kitaalef.com/worksheets/find-the-whole-and-torn-note",
+      "page": 2
+    },
+    {
+      "url": "https://kitaalef.com/worksheets/inside-outside-picture-hoop",
+      "page": 1
+    },
+    {
+      "url": "https://kitaalef.com/worksheets/inside-outside-picture-hoop",
+      "page": 2
+    },
+    {
+      "url": "https://kitaalef.com/worksheets/near-and-far-from-the-nest",
+      "page": 1
+    },
+    {
+      "url": "https://kitaalef.com/worksheets/near-and-far-from-the-nest",
+      "page": 2
+    },
+    {
+      "url": "https://kitaalef.com/worksheets/opposite-picture-card-pairs-n24",
+      "page": 1
+    },
+    {
+      "url": "https://kitaalef.com/worksheets/opposite-picture-card-pairs-n24",
+      "page": 2
+    },
+    {
+      "url": "https://kitaalef.com/worksheets/opposite-words-body-game-n24",
+      "page": 1
+    },
+    {
+      "url": "https://kitaalef.com/worksheets/opposite-words-body-game-n24",
+      "page": 2
+    },
+    {
+      "url": "https://kitaalef.com/worksheets/puppet-door-words",
+      "page": 1
+    },
+    {
+      "url": "https://kitaalef.com/worksheets/puppet-door-words",
+      "page": 2
+    },
+    {
+      "url": "https://kitaalef.com/worksheets/slow-and-fast-story-lines",
+      "page": 1
+    },
+    {
+      "url": "https://kitaalef.com/worksheets/slow-and-fast-story-lines",
+      "page": 2
+    }
+  ],
+  "gates": {
+    "guest": 401,
+    "differentAccount": 403
+  },
+  "browser": [
+    {
+      "width": 320,
+      "results": 10,
+      "rtl": true,
+      "anonymousPreview": true,
+      "keyboardZoomAndFocus": true,
+      "saveRequiresAuth": true
+    },
+    {
+      "width": 390,
+      "results": 10,
+      "rtl": true,
+      "anonymousPreview": true,
+      "keyboardZoomAndFocus": true,
+      "saveRequiresAuth": true
+    },
+    {
+      "width": 430,
+      "results": 10,
+      "rtl": true,
+      "anonymousPreview": true,
+      "keyboardZoomAndFocus": true,
+      "saveRequiresAuth": true
+    },
+    {
+      "width": 768,
+      "results": 10,
+      "rtl": true,
+      "anonymousPreview": true,
+      "keyboardZoomAndFocus": true,
+      "saveRequiresAuth": true
+    },
+    {
+      "width": 1440,
+      "results": 10,
+      "rtl": true,
+      "anonymousPreview": true,
+      "keyboardZoomAndFocus": true,
+      "saveRequiresAuth": true
+    }
+  ],
+  "accessibility": {
+    "origin": "https://kitaalef.com",
+    "results": [
+      {
+        "path": "/worksheets?band=%D7%92%D7%9F+3%E2%80%934&subject=%D7%A2%D7%91%D7%A8%D7%99%D7%AA",
+        "engine": {
+          "name": "axe-core",
+          "version": "4.14.1"
+        },
+        "passed": 28,
+        "violations": [],
+        "manualReview": [
+          "color-contrast",
+          "label-content-name-mismatch"
+        ]
+      },
+      {
+        "path": "/worksheets/near-and-far-from-the-nest",
+        "engine": {
+          "name": "axe-core",
+          "version": "4.14.1"
+        },
+        "passed": 26,
+        "violations": [],
+        "manualReview": [
+          "color-contrast",
+          "label-content-name-mismatch"
+        ]
+      },
+      {
+        "path": "/learn/opposite-word-pairs",
+        "engine": {
+          "name": "axe-core",
+          "version": "4.14.1"
+        },
+        "passed": 26,
+        "violations": [],
+        "manualReview": [
+          "color-contrast",
+          "label-content-name-mismatch"
+        ]
+      }
+    ]
+  },
+  "previewRetry": {
+    "path": "/worksheets/near-and-far-from-the-nest",
+    "width": 320,
+    "announcedFailure": true,
+    "keyboardRetry": true,
+    "imageDimensions": [
+      839,
+      1186
+    ]
+  },
+  "installed": {
+    "release": "6f3eb9f8478d7c9f121b7c9f341ff0e2ba1cc31f",
+    "manifestId": "https://kitaalef.com/",
+    "registration": {
+      "badgeCount": 0,
+      "fileHandlers": []
+    },
+    "pages": [
+      {
+        "name": "installed-pwa-navigation",
+        "url": "https://kitaalef.com/worksheets?band=%D7%92%D7%9F+3%E2%80%934&subject=%D7%A2%D7%91%D7%A8%D7%99%D7%AA",
+        "width": 500,
+        "standalone": true
+      },
+      {
+        "name": "installed-pwa-worksheet",
+        "url": "https://kitaalef.com/worksheets/near-and-far-from-the-nest",
+        "width": 500,
+        "standalone": true
+      },
+      {
+        "name": "installed-pwa-registration",
+        "url": "https://kitaalef.com/worksheets/near-and-far-from-the-nest",
+        "width": 500,
+        "standalone": true
+      }
+    ]
+  },
+  "sitemaps": [
+    {
+      "url": "https://kitaalef.com/sitemap.xml",
+      "schema": "siteindex.xsd",
+      "result": "pass"
+    },
+    {
+      "url": "https://kitaalef.com/sitemaps/site.xml",
+      "entries": 25,
+      "result": "pass",
+      "schema": "sitemap.xsd + news + XHTML alternate links"
+    },
+    {
+      "url": "https://kitaalef.com/sitemaps/learning.xml",
+      "entries": 2011,
+      "result": "pass",
+      "schema": "sitemap.xsd + news + XHTML alternate links"
+    },
+    {
+      "url": "https://kitaalef.com/sitemaps/worksheets.xml",
+      "entries": 5645,
+      "result": "pass",
+      "schema": "sitemap.xsd + news + XHTML alternate links"
+    },
+    {
+      "url": "https://kitaalef.com/sitemaps/kindergarten.xml",
+      "entries": 402,
+      "result": "pass",
+      "schema": "sitemap.xsd + news + XHTML alternate links"
+    },
+    {
+      "url": "https://kitaalef.com/sitemaps/teachers.xml",
+      "entries": 7,
+      "result": "pass",
+      "schema": "sitemap.xsd + news + XHTML alternate links"
+    },
+    {
+      "url": "https://kitaalef.com/sitemaps/parents.xml",
+      "entries": 1,
+      "result": "pass",
+      "schema": "sitemap.xsd + news + XHTML alternate links"
+    },
+    {
+      "url": "https://kitaalef.com/sitemaps/students.xml",
+      "entries": 1,
+      "result": "pass",
+      "schema": "sitemap.xsd + news + XHTML alternate links"
+    },
+    {
+      "url": "https://kitaalef.com/sitemaps/exams.xml",
+      "entries": 2,
+      "result": "pass",
+      "schema": "sitemap.xsd + news + XHTML alternate links"
+    },
+    {
+      "url": "https://kitaalef.com/sitemaps/games.xml",
+      "entries": 32,
+      "result": "pass",
+      "schema": "sitemap.xsd + news + XHTML alternate links"
+    },
+    {
+      "url": "https://kitaalef.com/sitemaps/tools.xml",
+      "entries": 272,
+      "result": "pass",
+      "schema": "sitemap.xsd + news + XHTML alternate links"
+    },
+    {
+      "url": "https://kitaalef.com/sitemaps/calendar.xml",
+      "entries": 250,
+      "result": "pass",
+      "schema": "sitemap.xsd + news + XHTML alternate links"
+    },
+    {
+      "url": "https://kitaalef.com/sitemaps/magazine.xml",
+      "entries": 2245,
+      "result": "pass",
+      "schema": "sitemap.xsd + news + XHTML alternate links"
+    },
+    {
+      "url": "https://kitaalef.com/sitemaps/news.xml",
+      "entries": 2,
+      "result": "pass",
+      "schema": "sitemap.xsd + news + XHTML alternate links"
+    },
+    {
+      "url": "https://kitaalef.com/sitemaps/recent-news.xml",
+      "entries": 0,
+      "result": "empty news sitemap",
+      "schema": "urlset requires one URL",
+      "newestRssDate": "2026-12-04T04:30:05+00:00",
+      "providerGuidance": "https://developers.google.com/search/docs/crawling-indexing/sitemaps/news-sitemap"
+    },
+    {
+      "url": "https://kitaalef.com/sitemaps/languages.xml",
+      "entries": 6,
+      "result": "pass",
+      "schema": "sitemap.xsd + news + XHTML alternate links"
+    }
+  ],
+  "national": {
+    "total": 2548,
+    "satisfied": 1208,
+    "remaining": 1340,
+    "empty": 364
+  },
+  "eligiblePairs": 637,
+  "unionsChecked": 637,
+  "unionsAtMinimum": 326,
+  "distinctWorksheetURLs": 5543,
+  "curriculumAssessmentPairs": 2287,
+  "curriculumAssessmentList": "worksheet-coverage-matrix.json#curriculumReviewByBand",
+  "indexing": "unverified",
+  "previousFilters": [
+    {
+      "level": "",
+      "slugs": [
+        "baby-names-v5",
+        "farm-memory-v5",
+        "baby-animals-call-game-t11",
+        "opposite-words-body-game-n24",
+        "opposite-picture-card-pairs-n24"
+      ]
+    },
+    {
+      "level": "בסיס",
+      "slugs": [
+        "baby-names-v5",
+        "farm-memory-v5",
+        "baby-animals-call-game-t11",
+        "opposite-words-body-game-n24",
+        "opposite-picture-card-pairs-n24"
+      ]
+    },
+    {
+      "level": "ביניים",
+      "slugs": [
+        "baby-names-v5",
+        "farm-memory-v5",
+        "baby-animals-call-game-t11",
+        "opposite-words-body-game-n24",
+        "opposite-picture-card-pairs-n24"
+      ]
+    },
+    {
+      "level": "יישום",
+      "slugs": [
+        "baby-names-v5",
+        "farm-memory-v5",
+        "baby-animals-call-game-t11",
+        "opposite-words-body-game-n24",
+        "opposite-picture-card-pairs-n24"
+      ]
+    },
+    {
+      "level": "העמקה",
+      "slugs": [
+        "baby-names-v5",
+        "farm-memory-v5",
+        "baby-animals-call-game-t11",
+        "opposite-words-body-game-n24",
+        "opposite-picture-card-pairs-n24"
+      ]
+    }
+  ],
+  "gradeOneGeometryReview": {
+    "eligible": true,
+    "broaderBandURLsReviewed": 9,
+    "broaderBand": "א׳–ג׳",
+    "exactGradeAcceptedInThisBatch": 0,
+    "source": {
+      "url": "https://corestandards.org/wp-content/uploads/2023/09/Math_Standards1.pdf",
+      "sha256": "2d28ded26c7394f55525550e32bb96786da2e9a3276ccca8873e80ebcdebab11",
+      "sourcePage": 16,
+      "excerpt": "Distinguish between defining attributes (e.g., triangles are closed and three-sided) versus non-defining attributes (e.g., color, orientation, overall size); build and draw shapes to possess defining attributes. 2. Compose two-dimensional shapes (rectangles, squares, trapezoids, triangles, half-circles, and quarter-circles) or three-dimensional shapes (cubes, right rectangular prisms, right circular cones, and right circular cylinders) to create a composite shape, and compose new shapes from the composite shape.4 3. Partition circles and rectangles into two and four equal shares, describe the shares using the words halves, fourths, and quarters, and use the phrases half of, fourth of, and quarter of. Describe the whole as two of, or four of the shares. Understand for these examples that decomposing into more equal shares creates smaller shares. 4Students do not need to learn formal names such as “right rectangular prism.”"
+    },
+    "assessment": "Grade 1 supports defining shape attributes, composition and equal shares. The nine broader-band catalogue entries also cover area with half-squares, angle measures and cube counts. This run did not accept these nine for all four grade 1 difficulty cells."
+  }
+}
