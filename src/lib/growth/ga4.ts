@@ -1,9 +1,8 @@
-import { unstable_cache } from "next/cache";
 import { accessToken } from "../gsc/client";
 import { parseServiceAccount } from "../gsc/config";
 
 type Report = { state: "ok"; activeUsers: number; views: number; timeZone?: string }
-  | { state: "property" | "credentials" | "permission" | "unavailable" };
+  | { state: "property" | "credentials" | "permission" | "api-disabled" | "unavailable" };
 
 export async function readGa4Report(first: string, last: string): Promise<Report> {
   const property = process.env.GA4_PROPERTY_ID?.trim();
@@ -18,7 +17,10 @@ export async function readGa4Report(first: string, last: string): Promise<Report
         metrics: [{ name: "activeUsers" }, { name: "screenPageViews" }] }),
       redirect: "error", cache: "no-store", signal: AbortSignal.timeout(8000),
     });
-    if ([401, 403].includes(result.status)) return { state: "permission" };
+    if ([401, 403].includes(result.status)) {
+      const body = await result.json().catch(() => null);
+      return { state: body?.error?.details?.some?.((d: { reason?: string }) => d.reason === "SERVICE_DISABLED") ? "api-disabled" : "permission" };
+    }
     if (!result.ok) return { state: "unavailable" };
     const report = await result.json();
     const values = report.rows?.[0]?.metricValues;
@@ -32,5 +34,3 @@ export async function readGa4Report(first: string, last: string): Promise<Report
     return { state: "unavailable" };
   }
 }
-
-export const ga4Report = unstable_cache(readGa4Report, ["national-ga4-report-v1"], { revalidate: 300 });

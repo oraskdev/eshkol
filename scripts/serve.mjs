@@ -48,6 +48,8 @@ function startRadar() {
     // Search Console (sitemap resubmit + SEO autopilot coverage jobs run in this process).
     "GSC_SERVICE_ACCOUNT_JSON",
     "GSC_SITE_URL",
+    "GA4_PROPERTY_ID",
+    "GA4_SERVICE_ACCOUNT_JSON",
     "NODE_EXTRA_CA_CERTS",
     "NODE_USE_SYSTEM_CA",
     "NODE_USE_ENV_PROXY",

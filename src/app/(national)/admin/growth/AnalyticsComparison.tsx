@@ -1,10 +1,14 @@
-import { ga4Report } from "@/lib/growth/ga4";
+import { unstable_cache } from "next/cache";
+import { readGa4Report } from "@/lib/growth/ga4";
+
+const ga4Report = unstable_cache(readGa4Report, ["national-ga4-report-v1"], { revalidate: 300 });
 
 export async function AnalyticsComparison({ first, last }: { first: string; last: string }) {
   const report = await ga4Report(first, last);
   const messages = {
     property: "להצגת נתוני Google יש להגדיר את מספר הנכס GA4_PROPERTY_ID.",
     credentials: "חסרים פרטי חשבון שירות לקריאת הנתונים מ־Google Analytics.",
+    "api-disabled": "יש להפעיל את Google Analytics Data API בפרויקט של חשבון השירות.",
     permission: "Google דחתה את הבקשה. בדקו הרשאת צפייה בנכס והפעלה של Analytics Data API.",
     unavailable: "לא התקבל דוח מדידה מ־Google לטווח שנבחר.",
   };

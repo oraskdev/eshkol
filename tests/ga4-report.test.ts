@@ -1,0 +1,31 @@
+import { afterEach, expect, it, vi } from "vitest";
+import { readGa4Report } from "../src/lib/growth/ga4";
+import { accessToken } from "../src/lib/gsc/client";
+
+vi.mock("../src/lib/gsc/client", () => ({ accessToken: vi.fn(async () => "fixture-token") }));
+afterEach(() => { vi.unstubAllGlobals(); vi.unstubAllEnvs(); vi.clearAllMocks(); });
+
+function property(response: Response) {
+  vi.stubEnv("GA4_PROPERTY_ID", "12345");
+  vi.stubEnv("GA4_SERVICE_ACCOUNT_JSON", JSON.stringify({client_email:"reader@example.invalid",private_key:"PRIVATE KEY fixture"}));
+  const request = vi.fn(async () => response);
+  vi.stubGlobal("fetch",request);
+  return request;
+}
+
+it("keeps an explicit zero, selects the requested dates and requests only analytics read access", async () => {
+  const request=property(Response.json({rows:[{metricValues:[{value:"0"},{value:"12"}]}],metadata:{timeZone:"Asia/Jerusalem"}}));
+  expect(await readGa4Report("2026-12-01","2026-12-10")).toEqual({state:"ok",activeUsers:0,views:12,timeZone:"Asia/Jerusalem"});
+  expect(vi.mocked(accessToken).mock.calls[0][3]).toBe("https://www.googleapis.com/auth/analytics.readonly");
+  expect(request).toHaveBeenCalledWith("https://analyticsdata.googleapis.com/v1beta/properties/12345:runReport",expect.objectContaining({
+    body:JSON.stringify({dateRanges:[{startDate:"2026-12-01",endDate:"2026-12-10"}],metrics:[{name:"activeUsers"},{name:"screenPageViews"}]}),
+  }));
+});
+
+it.each([
+  [403, {error:{details:[{reason:"SERVICE_DISABLED"}]}}, "api-disabled"],
+  [403, {}, "permission"], [200, {}, "unavailable"], [429, {}, "unavailable"],
+])("handles report HTTP %s without creating a visitor count", async (status, body, state) => {
+  property(Response.json(body,{status:Number(status)}));
+  expect(await readGa4Report("2026-12-01","2026-12-10")).toEqual({state});
+});
