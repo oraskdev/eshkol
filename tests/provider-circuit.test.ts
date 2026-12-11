@@ -1,7 +1,7 @@
-import { afterAll, beforeEach, describe, expect, it } from "vitest";
+import { afterAll, beforeEach, describe, expect, it, vi } from "vitest";
 import { prisma, resetDb } from "./helpers";
 import { classifyFailure, nextRetryDelay, retryAfterMs, sanitizeProviderCode } from "@/lib/provider-circuit";
-import { circuitFailure, circuitGate, circuitSuccess, ProviderPause } from "../scripts/editorial/model";
+import { circuitFailure, circuitGate, circuitSuccess, ProviderPause, writeJson } from "../scripts/editorial/model";
 
 beforeEach(resetDb);
 afterAll(() => prisma.$disconnect());
@@ -65,6 +65,33 @@ describe("shared circuit across tracks", () => {
     await circuitSuccess(prisma);
     await circuitGate(prisma);
     expect(await prisma.providerCircuit.findUniqueOrThrow({ where: { provider: "openai" } })).toMatchObject({ state: "closed", failures: 0, category: null });
+  });
+  it("sends one metered recovery request after a quota cooldown", async () => {
+    vi.stubEnv("KITA_TEXT_PROVIDER", "openai");
+    vi.stubEnv("KITA_EDITORIAL_MODEL", "gpt-4o-mini");
+    vi.stubEnv("OPENAI_API_KEY", "test-key");
+    const provider = vi.fn().mockResolvedValue(Response.json({
+      usage: { prompt_tokens: 30, completion_tokens: 12 },
+      choices: [{ finish_reason: "stop", message: { content: '{"ok":true}' } }],
+    }));
+    vi.stubGlobal("fetch", provider);
+    try {
+      await circuitFailure(prisma, "quota", "insufficient_quota", null);
+      const write = () => writeJson(prisma, "test-recovery", "news-author", "fixture", "fixture", 100);
+      await expect(write()).rejects.toThrow(/circuit-quota/);
+      expect(await prisma.editorialCharge.count()).toBe(0);
+      expect(provider).not.toHaveBeenCalled();
+      await prisma.providerCircuit.update({ where: { provider: "openai" }, data: { retryAt: new Date(0) } });
+      await expect(write()).resolves.toEqual({ ok: true });
+      expect(provider).toHaveBeenCalledTimes(1);
+      const receipt = await prisma.editorialCharge.findFirstOrThrow();
+      expect(receipt.result).toBe("METERED");
+      expect(receipt.billedMicros).toBeGreaterThan(0);
+      expect((await prisma.providerCircuit.findUniqueOrThrow({ where: { provider: "openai" } })).state).toBe("closed");
+    } finally {
+      vi.unstubAllGlobals();
+      vi.unstubAllEnvs();
+    }
   });
   it("a different failure category restarts the backoff", async () => {
     await circuitFailure(prisma, "rate", null, null);
