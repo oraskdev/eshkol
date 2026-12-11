@@ -121,3 +121,11 @@ Readers can jump to the previous change in the active periods on an institution 
 ## December 11 institutional period durations
 
 Each published institution calendar shows inclusive period lengths in calendar days. The production report records the University College Dublin teaching and examination dates, the total measured against the 300-page target, A4 checks and outstanding exercise coverage. [Calendar release and acceptance report](KitaAlef-CALENDAR-PERIOD-DURATIONS-2026-12-11.md)
+
+## December 11 Grade 3 graph practice extension
+
+The two graph lessons now contain sixteen independently checked problems in total. Each six-page A4 original keeps the numbered practice pages together and the solutions at the end. [Grade 3 scaled graph release and verification](KitaAlef-GRADE-THREE-GRAPH-EXTENSION-2026-12-11.md)
+
+## December 11 news and analytics operations
+
+The operations release adds a property-level GA4 comparison for national administrators and repairs provider selection in the existing news worker. The release report records production checks and outstanding dependencies. [News, analytics and storage report](KitaAlef-NEWS-ANALYTICS-STORAGE-2026-12-11.md)
