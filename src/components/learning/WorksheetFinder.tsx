@@ -1,9 +1,12 @@
+import { notFound } from "next/navigation";
+import { resultPage } from "@/lib/learning/result-pages";
+import { ResultPages } from "./ResultPages";
 import { isolateMath } from "@/lib/learning/math-direction";
 import { WorksheetPeek } from "./WorksheetPeek";
 import Link from "next/link";
 import { WorksheetAgeSubject } from "./WorksheetAgeSubject";
 import { allResources } from "@/lib/learning/catalog";
-import { grades } from "@/lib/learning/search";
+import { grades, libraryQuery, matchesLearningBand } from "@/lib/learning/search";
 import {
   worksheetEntries,
   worksheetOptions,
@@ -17,7 +20,7 @@ import { GRADE_PAGES, gradePath } from "@/lib/learning/grade-pages";
 import { arrowOf, NUMBER_LOCALE } from "@/lib/i18n/config";
 
 export const gradeOneEnglish = "/worksheets/collections/grade-1/english";
-export async function WorksheetFinder({ selection }: { selection: Selection }) {
+export async function WorksheetFinder({ selection, page }: { selection: Selection; page?: string }) {
   const t = await getT();
   const arrow = arrowOf(t.locale);
   const nf = new Intl.NumberFormat(NUMBER_LOCALE[t.locale]);
@@ -33,7 +36,15 @@ export async function WorksheetFinder({ selection }: { selection: Selection }) {
   const subjectsByBand = Object.fromEntries(
     ["", ...displayBands].map((b) => [b, worksheetSubjectsForBand(entries, b, lessons)]),
   );
-  const results = entries.filter((w) => matchWorksheet(w, selection));
+  const query = libraryQuery(selection.q || "");
+  const results = entries.filter((w) =>
+    matchesLearningBand(w.band, query.band) &&
+    (!query.subject || w.subjects.includes(query.subject)) &&
+    matchWorksheet(w, { ...selection, q: query.text }),
+  );
+  const { current, pages, items } = resultPage(results, page);
+  if (current > pages) notFound();
+  const pager = <ResultPages path="/worksheets" filters={selection} current={current} pages={pages} />;
   const active = Object.values(selection).some(Boolean);
   // Hebrew keeps its short grade form; Arabic and English name grades and bands in full.
   const bandName = (b: string) => {
@@ -111,24 +122,27 @@ export async function WorksheetFinder({ selection }: { selection: Selection }) {
           <Link href="/hanukkah">{t("דפי עבודה לחנוכה")}</Link>
         </nav>
       )}
-      <h2 className="finder-results" id="worksheet-results">
-        <span>{nf.format(results.length)}</span> {t("דפי עבודה")}
-      </h2>
-      <p>
-        {[
-          bandName(selection.band || "") || t("כל הגילים"),
-          selection.subject ? t(selection.subject) : t("כל המקצועות"),
-          selection.level ? t(selection.level) : t("כל הרמות"),
-          selection.q,
-        ]
-          .filter(Boolean)
-          .join(" · ")}
-      </p>
+      <div id="results">
+        <h2 className="finder-results" id="worksheet-results">
+          <span>{nf.format(results.length)}</span> {t("דפי עבודה")}
+        </h2>
+        <p>
+          {[
+            bandName(selection.band || "") || t("כל הגילים"),
+            selection.subject ? t(selection.subject) : t("כל המקצועות"),
+            selection.level ? t(selection.level) : t("כל הרמות"),
+            selection.q,
+          ]
+            .filter(Boolean)
+            .join(" · ")}
+        </p>
+        {pager}
+      </div>
       {!results.length && (
         <p>{t("עדיין אין דף שמתאים לבחירה הזאת. אפשר לשנות מסנן אחד ולהציג שוב.")}</p>
       )}
       <div className="resource-grid">
-        {results.map((w) => (
+        {items.map((w) => (
           <div className="worksheet-result" key={w.slug}>
           <Link
             prefetch={false}
@@ -155,6 +169,7 @@ export async function WorksheetFinder({ selection }: { selection: Selection }) {
           </div>
         ))}
       </div>
+      {pager}
       <Link href="/learn">{t("לשיעורים ולפעילויות נוספות")} {arrow}</Link>
     </>
   );

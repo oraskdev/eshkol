@@ -235,6 +235,15 @@ export default async function Home({
             <h2 id="peek-title">{t("הצצה לדפים שמדפיסים מכאן")}</h2>
             <Link href="/worksheets">{t("לכל דפי העבודה") + " " + arrow}</Link>
           </div>
+          {hebrewContent && (
+            <nav className="browse-links" aria-label={t("דפי עבודה לפי כיתה ומקצוע")}>
+              <Link prefetch={false} href="/worksheets/grades/1/math">{t("חשבון לכיתה א׳")}</Link>
+              <Link prefetch={false} href="/worksheets/grades/1/hebrew">{t("עברית לכיתה א׳")}</Link>
+              <Link prefetch={false} href="/worksheets/grades/2/english">{t("אנגלית לכיתה ב׳")}</Link>
+              <Link prefetch={false} href="/worksheets/grades/3/math">{t("חשבון לכיתה ג׳")}</Link>
+              <Link prefetch={false} href="/worksheets/grades/4/science">{t("מדעים לכיתה ד׳")}</Link>
+            </nav>
+          )}
           <div className="peek-grid">
             {samples.map((w) => (
               <Link key={w.slug} href={"/worksheets/" + w.slug} className="peek-page">

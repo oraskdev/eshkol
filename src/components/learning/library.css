@@ -341,3 +341,23 @@
   border-bottom: 1px solid var(--border, #c8d0cc);
 }
 .scaled-graph summary { cursor: pointer; padding-block: .5rem; font-weight: 700; }
+
+.library #results { scroll-margin-block-start: 6rem; }
+.library .result-pages {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: center;
+  gap: .25rem;
+  margin-block: 1rem;
+}
+.result-pages > span { display: inline-flex; align-items: center; gap: .25rem; }
+.result-pages :is(a, b) {
+  display: inline-grid;
+  place-items: center;
+  min-width: 2.75rem;
+  min-height: 2.75rem;
+  border: 1px solid currentColor;
+  border-radius: .6rem;
+}
+.result-pages b { background: #184d52; color: white; }
