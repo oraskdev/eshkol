@@ -1,0 +1,20 @@
+import { ga4Report } from "@/lib/growth/ga4";
+
+export async function AnalyticsComparison({ first, last }: { first: string; last: string }) {
+  const report = await ga4Report(first, last);
+  const messages = {
+    property: "להצגת נתוני Google יש להגדיר את מספר הנכס GA4_PROPERTY_ID.",
+    credentials: "חסרים פרטי חשבון שירות לקריאת הנתונים מ־Google Analytics.",
+    permission: "Google דחתה את הבקשה. בדקו הרשאת צפייה בנכס והפעלה של Analytics Data API.",
+    unavailable: "לא התקבל דוח מדידה מ־Google לטווח שנבחר.",
+  };
+  const count = (n: number) => n > 0 && n < 5 ? "פחות מ־5" : n.toLocaleString("he-IL");
+  return <section className="growth-panel" aria-labelledby="ga4-heading">
+    <h2 id="ga4-heading">Google Analytics 4</h2>
+    <p>הגרף של כיתה א׳ מציג צפיות בדפים ציבוריים לאחר הסכמה, לפי ימי UTC. מזהה המבקר המקומי מתחלף מדי יום. Google מחשבת משתמשים פעילים לכל התקופה לפי כללי הנכס ואזור הזמן שלו.</p>
+    {report.state === "ok" ? <>
+      <p><b>משתמשים פעילים</b> {count(report.activeUsers)} · <b>צפיות</b> {count(report.views)}</p>
+      <p><time>{first}</time> – <time>{last}</time> {report.timeZone && <>· {report.timeZone}</>}</p>
+    </> : <p role="status">{messages[report.state]}</p>}
+  </section>;
+}
