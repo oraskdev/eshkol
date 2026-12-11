@@ -2,39 +2,43 @@ import "@/components/learning/public-preview.css";
 import Link from "next/link";
 import { notFound } from "next/navigation";
 import { israelDate, toDateInput } from "@/lib/dates";
-import { calendars, calendarOutlook } from "@/lib/learning/calendar-collections";
+import { calendars, calendarOutlook, validCalendarDay } from "@/lib/learning/calendar-collections";
 import { SiteFrame } from "@/components/marketing/SiteFrame";
 import { publicMetadata } from "@/lib/public-site";
 import { getT } from "@/lib/i18n/server";
-import { DATE_LOCALE, type Locale } from "@/lib/i18n/config";
-type Props = { params: Promise<{ slug: string }> };
+import { DATE_LOCALE, localePath, type Locale } from "@/lib/i18n/config";
+type Props = { params: Promise<{ slug: string }>; searchParams: Promise<{ on?: string | string[] }> };
 async function collection(params: Props["params"]) {
   const { slug } = await params;
   return calendars.find((c) => c.slug === slug) ?? notFound();
 }
-export async function generateMetadata({ params }: Props) {
+export async function generateMetadata({ params, searchParams }: Props) {
   const c = await collection(params);
-  return publicMetadata(
+  const metadata = publicMetadata(
     "/calendars/" + c.slug,
     c.title + " | KitaAlef",
     c.scope,
   );
+  return (await searchParams).on === undefined ? metadata : { ...metadata, robots: { index: false, follow: true } };
 }
 const formatted = (iso: string, locale: Locale) =>
   new Intl.DateTimeFormat(DATE_LOCALE[locale], {
     dateStyle: "medium",
     timeZone: "UTC",
   }).format(new Date(iso));
-export default async function Page({ params }: Props) {
+export default async function Page({ params, searchParams }: Props) {
   const c = await collection(params);
   const t = await getT();
-  const day = toDateInput(israelDate());
+  const today = toDateInput(israelDate());
+  const { on } = await searchParams;
+  const day = validCalendarDay(on) ? on : today;
+  const directory = localePath(t.locale, "/calendars");
   const { active, next, nextStart } = calendarOutlook(c.dates, day);
   return (
     <SiteFrame>
       <article className="library hub-calendars">
         <nav aria-label={t("נתיב ניווט")}>
-          <Link href="/">{t("בית")}</Link> / <Link href="/calendars">{t("לוחות שנה")}</Link>
+          <Link href={localePath(t.locale, "/")}>{t("בית")}</Link> / <Link href={directory + (validCalendarDay(on) ? "?on=" + on + "#calendar-directory" : "")}>{t("לוחות שנה")}</Link>
         </nav>
         <header className="hub-banner">
           <h1>{c.title}</h1>
@@ -44,7 +48,7 @@ export default async function Page({ params }: Props) {
         <section className="calendar-outlook" aria-labelledby="calendar-outlook-title">
           <h2 id="calendar-outlook-title">{t("מצב הלוח ליום")} <time dateTime={day}>{formatted(day, t.locale)}</time></h2>
           {active.length > 0 && <div>
-            <h3>{t("פעיל היום")}</h3>
+            <h3>{day === today ? t("פעיל היום") : t("מועדים החלים בתאריך")}</h3>
             <ul>{active.map(i => <li key={i}>
               <a href={`#calendar-period-${i + 1}`}>{c.dates[i][0]}</a>
               {" · "}{t("סיום")} <time dateTime={c.dates[i][2]}>{formatted(c.dates[i][2], t.locale)}</time>
@@ -54,7 +58,8 @@ export default async function Page({ params }: Props) {
             <h3>{t("המועד הבא בלוח")} · <time dateTime={nextStart}>{formatted(nextStart, t.locale)}</time></h3>
             <ul>{next.map(i => <li key={i}><a href={`#calendar-period-${i + 1}`}>{c.dates[i][0]}</a></li>)}</ul>
           </div>}
-          {!nextStart && <p>{t("אין ברשימה מועד נוסף שמתחיל אחרי היום.")}</p>}
+          {!nextStart && <p>{day === today ? t("אין ברשימה מועד נוסף שמתחיל אחרי היום.") : t("אין מועד נוסף אחרי התאריך שנבחר.")}</p>}
+          {day !== today && <Link href={localePath(t.locale, "/calendars/" + c.slug)}>{t("הצגת המצב להיום")}</Link>}
         </section>
         <div className="public-sample" aria-label={t("תצוגה מקדימה של הלוח")}><table>
           <caption>{t("מועדים נבחרים")} · {c.year ?? t("תשפ״ז")}</caption>
