@@ -1,6 +1,6 @@
 {
-  "release": "6f3eb9f8478d7c9f121b7c9f341ff0e2ba1cc31f",
-  "asOf": "2026-12-11T01:51:39.915652+00:00",
+  "release": "d5c83c1fe3ee83bcfde717d51aa574fa907cfd87",
+  "asOf": "2026-12-11T02:33:16.459657+00:00",
   "site": "https://kitaalef.com",
   "requirement": "Ten distinct appropriate worksheets in each eligible age, subject, and named difficulty. All-level views deduplicate shared worksheets. Unmapped subjects require curriculum assessment.",
   "policy": "age-matched-source-v1",
@@ -33,26 +33,16 @@
   "eligiblePairCount": 637,
   "eligibleCoverage": {
     "total": 2548,
-    "satisfied": 1208,
-    "remaining": 1340,
+    "satisfied": 1212,
+    "remaining": 1336,
     "empty": 364
   },
-  "allLevelsMet": 326,
+  "allLevelsMet": 327,
   "snapshot": "worksheet-coverage-matrix.json",
   "liveCatalogue": "https://kitaalef.com/api/learning/worksheet-coverage",
   "publicSitemap": "https://kitaalef.com/sitemap.xml",
   "continuation": "Active hourly. Continue the lowest eligible coverage; unsupported pairs require source and age review. Hourly progress is conditional on available editorial capacity and configured spending.",
   "nextEditorialBatches": [
-    {
-      "band": "א",
-      "subject": "גאומטריה",
-      "counts": {
-        "בסיס": 9,
-        "ביניים": 9,
-        "יישום": 9,
-        "העמקה": 9
-      }
-    },
     {
       "band": "ב",
       "subject": "גאומטריה",
@@ -126,33 +116,39 @@
   ],
   "liveEditorialCounts": {
     "guides": 2238,
-    "lessons": 2010,
-    "worksheets": 5543,
+    "lessons": 2011,
+    "worksheets": 5553,
     "workedExercises": 1793,
-    "detailedExplanations": 1002,
+    "detailedExplanations": 1003,
     "calendarAndInstitutionPages": 249,
     "games": 31,
     "toolsAndGames": 301,
     "calendarPages": 249,
     "institutions": 56,
     "healthyNewsSources": 115,
-    "publicPagesExcludingNews": 10360,
+    "publicPagesExcludingNews": 10371,
     "reviewedIntents": 824,
     "reviewedPhrases": 4739
   },
-  "uniquePublicCanonicals": 10895,
-  "printRuntimeRelease": "6f3eb9f8478d7c9f121b7c9f341ff0e2ba1cc31f",
+  "uniquePublicCanonicals": 10907,
+  "printRuntimeRelease": "d5c83c1fe3ee83bcfde717d51aa574fa907cfd87",
   "latestBatch": {
-    "cohort": "גן 3–4",
-    "subject": "עברית",
-    "receipt": "preschool-hebrew-34-live.json",
+    "cohort": "א",
+    "subject": "גאומטריה",
+    "receipt": "grade-one-paper-geometry-live.json",
     "acceptedDistinct": 10,
-    "newDistinct": 5,
+    "newDistinct": 10,
     "byLevel": [
       10,
       10,
       10,
       10
+    ],
+    "allVisibleByLevel": [
+      19,
+      19,
+      19,
+      19
     ]
   },
   "curriculumReviewList": "worksheet-coverage-matrix.json#curriculumReviewByBand",

@@ -1,0 +1,872 @@
+{
+  "release": "d5c83c1fe3ee83bcfde717d51aa574fa907cfd87",
+  "render": {
+    "release": "d5c83c1fe3ee83bcfde717d51aa574fa907cfd87",
+    "id": "dep-dcdlq9eq1p3s738dlbg0",
+    "status": "live",
+    "finishedAt": "2026-12-11T02:33:03.290496Z",
+    "trigger": "new_commit"
+  },
+  "checkedUTC": "2026-12-11T02:33:16.459657+00:00",
+  "lessonURL": "https://kitaalef.com/learn/grade-one-shapes-on-the-paper-table",
+  "lessonPR": "https://github.com/oraskdev/eshkol/pull/299",
+  "worksheetPR": "https://github.com/oraskdev/eshkol/pull/300",
+  "productionPR": "https://github.com/oraskdev/eshkol/pull/303",
+  "primaryCurriculumSource": {
+    "url": "https://corestandards.org/wp-content/uploads/2023/09/Math_Standards1.pdf",
+    "sha256": "2d28ded26c7394f55525550e32bb96786da2e9a3276ccca8873e80ebcdebab11",
+    "sourcePage": 16,
+    "excerpt": "Distinguish between defining attributes (e.g., triangles are closed and three-sided) versus non-defining attributes (e.g., color, orientation, overall size); build and draw shapes to possess defining attributes. 2. Compose two-dimensional shapes (rectangles, squares, trapezoids, triangles, half-circles, and quarter-circles) or three-dimensional shapes (cubes, right rectangular prisms, right circular cones, and right circular cylinders) to create a composite shape, and compose new shapes from the composite shape.4 3. Partition circles and rectangles into two and four equal shares, describe the shares using the words halves, fourths, and quarters, and use the phrases half of, fourth of, and quarter of. Describe the whole as two of, or four of the shares. Understand for these examples that decomposing into more equal shares creates smaller shares. 4Students do not need to learn formal names such as “right rectangular prism.”"
+  },
+  "grade": "א",
+  "subject": "גאומטריה",
+  "accepted": [
+    "circle-fan-pieces",
+    "diagonal-square-puzzle",
+    "four-tiles-turn-a-corner",
+    "four-window-quarters",
+    "half-strip-folding-test",
+    "paper-corner-rectangle-test",
+    "shape-clue-envelope",
+    "triangle-repair-bench",
+    "turn-the-square-card",
+    "two-square-seam"
+  ],
+  "broaderURLsRequiringSeparateAssessment": [
+    "cube-count-v12",
+    "cube-riddle-ta3",
+    "cube-sticks-v12",
+    "draw-shapes-grid-area-w1",
+    "grid-area-halves-count-w1",
+    "grid-half-squares-puzzles-t9",
+    "right-angle-checker-w1",
+    "right-angle-hunt-home-w1",
+    "right-angle-sorting-game-t9"
+  ],
+  "independentAnswers": {
+    "checkedDistinctPrompts": 40,
+    "expectedAnswersByWorksheet": {
+      "triangle-repair-bench": [
+        "מהנקודה השלישית",
+        "הקשת בקטע ישר",
+        "שלוש צלעות ישרות",
+        "מחוץ לישר"
+      ],
+      "turn-the-square-card": [
+        "ארבע צלעות וארבע פינות",
+        "הכיוון השתנה",
+        "ארבע הפינות מתלכדות",
+        "משולש"
+      ],
+      "paper-corner-rectangle-test": [
+        "שתי השפות",
+        "כל ארבע הפינות",
+        "צלע נטויה",
+        "השמאלית התחתונה"
+      ],
+      "two-square-seam": [
+        "מלבן",
+        "התפר נמצא בתוך המלבן",
+        "המסגרת הקודמת עדיין מתאימה",
+        "משאיר חלק מהמסגרת ריק"
+      ],
+      "diagonal-square-puzzle": [
+        "שני משולשים זהים",
+        "הצלעות הארוכות",
+        "משולש גדול",
+        "אותה כמות נייר"
+      ],
+      "four-tiles-turn-a-corner": [
+        "ריבוע גדול",
+        "ארבע צלעות קטנות",
+        "הצד הפנימי",
+        "מתחת לאמצע השורה"
+      ],
+      "half-strip-folding-test": [
+        "שני חצאים",
+        "רק חלק קטן",
+        "הקפל האמצעי",
+        "שתי השפות הארוכות"
+      ],
+      "four-window-quarters": [
+        "רבע",
+        "חצי",
+        "חצי מהחלון",
+        "אינם שווים בשטחם"
+      ],
+      "circle-fan-pieces": [
+        "התפר שבין החצאים ישר",
+        "שני רבעים",
+        "רבע אחד חסר",
+        "מכסה שני רבעים"
+      ],
+      "shape-clue-envelope": [
+        "המשולש",
+        "הריבוע והמלבן הארוך",
+        "שתי צלעות ארוכות ושתי צלעות קצרות",
+        "ארבע פינות ישרות וארבע צלעות שוות"
+      ]
+    },
+    "independentChecks": [
+      "triangle closure and collinearity",
+      "edge lengths after rotation",
+      "perpendicular corners under vertex displacement",
+      "rectangle tiling and internal seam",
+      "areas of two diagonal halves and their composition",
+      "single tile move from tetromino to square",
+      "midpoint and unequal partitions",
+      "diagonal quarter-window areas",
+      "circle halves and quarters",
+      "classification using rectangle and equal-side predicates"
+    ]
+  },
+  "localChecks": {
+    "passedTests": 1151,
+    "testFiles": 55,
+    "localPrintables": 10
+  },
+  "ci": [
+    {
+      "headRefOid": "3c3c197d4ff9fa995a8c8cb98ee764a8d79c072c",
+      "statusCheckRollup": [
+        {
+          "__typename": "CheckRun",
+          "completedAt": "2026-12-11T02:13:04Z",
+          "conclusion": "SUCCESS",
+          "detailsUrl": "https://github.com/oraskdev/eshkol/actions/runs/48694194736/job/149677009266",
+          "name": "chromium",
+          "startedAt": "2026-12-11T01:56:39Z",
+          "status": "COMPLETED",
+          "workflowName": "Public browsing and installed PWA"
+        }
+      ]
+    },
+    {
+      "headRefOid": "de8b6aa00ae9dead204abe2c5e23621d563ab8dc",
+      "statusCheckRollup": [
+        {
+          "__typename": "CheckRun",
+          "completedAt": "2026-12-11T02:16:40Z",
+          "conclusion": "SUCCESS",
+          "detailsUrl": "https://github.com/oraskdev/eshkol/actions/runs/48694654672/job/149678599372",
+          "name": "chromium",
+          "startedAt": "2026-12-11T02:00:15Z",
+          "status": "COMPLETED",
+          "workflowName": "Public browsing and installed PWA"
+        }
+      ]
+    }
+  ],
+  "publicFilters": [
+    {
+      "url": "https://kitaalef.com/worksheets?band=%D7%90&subject=%D7%92%D7%90%D7%95%D7%9E%D7%98%D7%A8%D7%99%D7%94&level=",
+      "level": "",
+      "slugs": [
+        "circle-fan-pieces",
+        "cube-count-v12",
+        "cube-riddle-ta3",
+        "cube-sticks-v12",
+        "diagonal-square-puzzle",
+        "draw-shapes-grid-area-w1",
+        "four-tiles-turn-a-corner",
+        "four-window-quarters",
+        "grid-area-halves-count-w1",
+        "grid-half-squares-puzzles-t9",
+        "half-strip-folding-test",
+        "paper-corner-rectangle-test",
+        "right-angle-checker-w1",
+        "right-angle-hunt-home-w1",
+        "right-angle-sorting-game-t9",
+        "shape-clue-envelope",
+        "triangle-repair-bench",
+        "turn-the-square-card",
+        "two-square-seam"
+      ],
+      "acceptedSlugs": [
+        "circle-fan-pieces",
+        "diagonal-square-puzzle",
+        "four-tiles-turn-a-corner",
+        "four-window-quarters",
+        "half-strip-folding-test",
+        "paper-corner-rectangle-test",
+        "shape-clue-envelope",
+        "triangle-repair-bench",
+        "turn-the-square-card",
+        "two-square-seam"
+      ]
+    },
+    {
+      "url": "https://kitaalef.com/worksheets?band=%D7%90&subject=%D7%92%D7%90%D7%95%D7%9E%D7%98%D7%A8%D7%99%D7%94&level=%D7%91%D7%A1%D7%99%D7%A1",
+      "level": "בסיס",
+      "slugs": [
+        "circle-fan-pieces",
+        "cube-count-v12",
+        "cube-riddle-ta3",
+        "cube-sticks-v12",
+        "diagonal-square-puzzle",
+        "draw-shapes-grid-area-w1",
+        "four-tiles-turn-a-corner",
+        "four-window-quarters",
+        "grid-area-halves-count-w1",
+        "grid-half-squares-puzzles-t9",
+        "half-strip-folding-test",
+        "paper-corner-rectangle-test",
+        "right-angle-checker-w1",
+        "right-angle-hunt-home-w1",
+        "right-angle-sorting-game-t9",
+        "shape-clue-envelope",
+        "triangle-repair-bench",
+        "turn-the-square-card",
+        "two-square-seam"
+      ],
+      "acceptedSlugs": [
+        "circle-fan-pieces",
+        "diagonal-square-puzzle",
+        "four-tiles-turn-a-corner",
+        "four-window-quarters",
+        "half-strip-folding-test",
+        "paper-corner-rectangle-test",
+        "shape-clue-envelope",
+        "triangle-repair-bench",
+        "turn-the-square-card",
+        "two-square-seam"
+      ]
+    },
+    {
+      "url": "https://kitaalef.com/worksheets?band=%D7%90&subject=%D7%92%D7%90%D7%95%D7%9E%D7%98%D7%A8%D7%99%D7%94&level=%D7%91%D7%99%D7%A0%D7%99%D7%99%D7%9D",
+      "level": "ביניים",
+      "slugs": [
+        "circle-fan-pieces",
+        "cube-count-v12",
+        "cube-riddle-ta3",
+        "cube-sticks-v12",
+        "diagonal-square-puzzle",
+        "draw-shapes-grid-area-w1",
+        "four-tiles-turn-a-corner",
+        "four-window-quarters",
+        "grid-area-halves-count-w1",
+        "grid-half-squares-puzzles-t9",
+        "half-strip-folding-test",
+        "paper-corner-rectangle-test",
+        "right-angle-checker-w1",
+        "right-angle-hunt-home-w1",
+        "right-angle-sorting-game-t9",
+        "shape-clue-envelope",
+        "triangle-repair-bench",
+        "turn-the-square-card",
+        "two-square-seam"
+      ],
+      "acceptedSlugs": [
+        "circle-fan-pieces",
+        "diagonal-square-puzzle",
+        "four-tiles-turn-a-corner",
+        "four-window-quarters",
+        "half-strip-folding-test",
+        "paper-corner-rectangle-test",
+        "shape-clue-envelope",
+        "triangle-repair-bench",
+        "turn-the-square-card",
+        "two-square-seam"
+      ]
+    },
+    {
+      "url": "https://kitaalef.com/worksheets?band=%D7%90&subject=%D7%92%D7%90%D7%95%D7%9E%D7%98%D7%A8%D7%99%D7%94&level=%D7%99%D7%99%D7%A9%D7%95%D7%9D",
+      "level": "יישום",
+      "slugs": [
+        "circle-fan-pieces",
+        "cube-count-v12",
+        "cube-riddle-ta3",
+        "cube-sticks-v12",
+        "diagonal-square-puzzle",
+        "draw-shapes-grid-area-w1",
+        "four-tiles-turn-a-corner",
+        "four-window-quarters",
+        "grid-area-halves-count-w1",
+        "grid-half-squares-puzzles-t9",
+        "half-strip-folding-test",
+        "paper-corner-rectangle-test",
+        "right-angle-checker-w1",
+        "right-angle-hunt-home-w1",
+        "right-angle-sorting-game-t9",
+        "shape-clue-envelope",
+        "triangle-repair-bench",
+        "turn-the-square-card",
+        "two-square-seam"
+      ],
+      "acceptedSlugs": [
+        "circle-fan-pieces",
+        "diagonal-square-puzzle",
+        "four-tiles-turn-a-corner",
+        "four-window-quarters",
+        "half-strip-folding-test",
+        "paper-corner-rectangle-test",
+        "shape-clue-envelope",
+        "triangle-repair-bench",
+        "turn-the-square-card",
+        "two-square-seam"
+      ]
+    },
+    {
+      "url": "https://kitaalef.com/worksheets?band=%D7%90&subject=%D7%92%D7%90%D7%95%D7%9E%D7%98%D7%A8%D7%99%D7%94&level=%D7%94%D7%A2%D7%9E%D7%A7%D7%94",
+      "level": "העמקה",
+      "slugs": [
+        "circle-fan-pieces",
+        "cube-count-v12",
+        "cube-riddle-ta3",
+        "cube-sticks-v12",
+        "diagonal-square-puzzle",
+        "draw-shapes-grid-area-w1",
+        "four-tiles-turn-a-corner",
+        "four-window-quarters",
+        "grid-area-halves-count-w1",
+        "grid-half-squares-puzzles-t9",
+        "half-strip-folding-test",
+        "paper-corner-rectangle-test",
+        "right-angle-checker-w1",
+        "right-angle-hunt-home-w1",
+        "right-angle-sorting-game-t9",
+        "shape-clue-envelope",
+        "triangle-repair-bench",
+        "turn-the-square-card",
+        "two-square-seam"
+      ],
+      "acceptedSlugs": [
+        "circle-fan-pieces",
+        "diagonal-square-puzzle",
+        "four-tiles-turn-a-corner",
+        "four-window-quarters",
+        "half-strip-folding-test",
+        "paper-corner-rectangle-test",
+        "shape-clue-envelope",
+        "triangle-repair-bench",
+        "turn-the-square-card",
+        "two-square-seam"
+      ]
+    }
+  ],
+  "prints": [
+    {
+      "slug": "triangle-repair-bench",
+      "level": "מדורג",
+      "tasks": 4,
+      "pages": 2,
+      "canonical": "https://kitaalef.com/worksheets/triangle-repair-bench",
+      "expectedConcepts": [
+        "מהנקודה השלישית",
+        "הקשת בקטע ישר",
+        "שלוש צלעות ישרות",
+        "מחוץ לישר"
+      ],
+      "signedContentHash": "92f972b1f4ffa9ab46b7e5e0b9f306ef28d46631c5e41ff251ef4626916db160",
+      "previewHash": "78d5c1d3658313f5fc3ca639e82818a4be1b147b5caf0e1f80592dd60c0641e2",
+      "bodyPixelDifference": 0.737
+    },
+    {
+      "slug": "turn-the-square-card",
+      "level": "מדורג",
+      "tasks": 4,
+      "pages": 2,
+      "canonical": "https://kitaalef.com/worksheets/turn-the-square-card",
+      "expectedConcepts": [
+        "ארבע צלעות וארבע פינות",
+        "הכיוון השתנה",
+        "ארבע הפינות מתלכדות",
+        "משולש"
+      ],
+      "signedContentHash": "aa13593aa41be2602a7beeac50f5bdf614a9961a8ff7f8b5a06a6b802f2214d4",
+      "previewHash": "63bd5dbc31c4078a8f5f8cecb29617b00e4f56f4d12bdc19eecfffb3f2d2a561",
+      "bodyPixelDifference": 0.718
+    },
+    {
+      "slug": "paper-corner-rectangle-test",
+      "level": "מדורג",
+      "tasks": 4,
+      "pages": 2,
+      "canonical": "https://kitaalef.com/worksheets/paper-corner-rectangle-test",
+      "expectedConcepts": [
+        "שתי השפות",
+        "כל ארבע הפינות",
+        "צלע נטויה",
+        "השמאלית התחתונה"
+      ],
+      "signedContentHash": "ab7d8237cfcdb69e0ec1affbaa9c5ed6ac4e6b42e4f0e238378ea7d5b2e6bd63",
+      "previewHash": "abd775a42a4a7eec2b26450ac3e2d20b58c8c9fd5e100f40e4d13f01e95a2647",
+      "bodyPixelDifference": 0.714
+    },
+    {
+      "slug": "two-square-seam",
+      "level": "מדורג",
+      "tasks": 4,
+      "pages": 2,
+      "canonical": "https://kitaalef.com/worksheets/two-square-seam",
+      "expectedConcepts": [
+        "מלבן",
+        "התפר נמצא בתוך המלבן",
+        "המסגרת הקודמת עדיין מתאימה",
+        "משאיר חלק מהמסגרת ריק"
+      ],
+      "signedContentHash": "78052e07292b697055db315d3484bdb56adca6c74545f73626df9f234a7cb1ac",
+      "previewHash": "73bb6e20d894774ff79c8336402d61b57b11d14b84a058de8611f4c41802bf74",
+      "bodyPixelDifference": 0.736
+    },
+    {
+      "slug": "diagonal-square-puzzle",
+      "level": "מדורג",
+      "tasks": 4,
+      "pages": 2,
+      "canonical": "https://kitaalef.com/worksheets/diagonal-square-puzzle",
+      "expectedConcepts": [
+        "שני משולשים זהים",
+        "הצלעות הארוכות",
+        "משולש גדול",
+        "אותה כמות נייר"
+      ],
+      "signedContentHash": "26cdee8d05170a1812f4787f632db837dd9767ce8bd02fa8c6b4aec38e3ee94a",
+      "previewHash": "97c5a05deebf112d59dbf1d49085793d9d6052e42e3492b74b585308525d9508",
+      "bodyPixelDifference": 0.707
+    },
+    {
+      "slug": "four-tiles-turn-a-corner",
+      "level": "מדורג",
+      "tasks": 4,
+      "pages": 2,
+      "canonical": "https://kitaalef.com/worksheets/four-tiles-turn-a-corner",
+      "expectedConcepts": [
+        "ריבוע גדול",
+        "ארבע צלעות קטנות",
+        "הצד הפנימי",
+        "מתחת לאמצע השורה"
+      ],
+      "signedContentHash": "1b776e9e2dc012d8ce3a943b958782c6c93739c57235270cc536ceb8ed7ad17b",
+      "previewHash": "b461323ae598f2a613d8381bce59f0ed967a66e49bc4fcc839f2a547ab45c778",
+      "bodyPixelDifference": 0.707
+    },
+    {
+      "slug": "half-strip-folding-test",
+      "level": "מדורג",
+      "tasks": 4,
+      "pages": 2,
+      "canonical": "https://kitaalef.com/worksheets/half-strip-folding-test",
+      "expectedConcepts": [
+        "שני חצאים",
+        "רק חלק קטן",
+        "הקפל האמצעי",
+        "שתי השפות הארוכות"
+      ],
+      "signedContentHash": "94df17684f75988d0ee5f884093eb0343e527c087a2ac50dae88f89541eb38f1",
+      "previewHash": "236f2e314edacaebc8e52855f9cafdc22e59d706cd0a62cc3cfb7b724b2a9874",
+      "bodyPixelDifference": 0.727
+    },
+    {
+      "slug": "four-window-quarters",
+      "level": "מדורג",
+      "tasks": 4,
+      "pages": 2,
+      "canonical": "https://kitaalef.com/worksheets/four-window-quarters",
+      "expectedConcepts": [
+        "רבע",
+        "חצי",
+        "חצי מהחלון",
+        "אינם שווים בשטחם"
+      ],
+      "signedContentHash": "25761140e18ae16656a4c675b76be6ba3096452fe1ae157a7dfd226136bf362b",
+      "previewHash": "89d668fbdc9cac9f81151f2395afe2058facb861c1c7e784fd4e93f03bd945f1",
+      "bodyPixelDifference": 0.72
+    },
+    {
+      "slug": "circle-fan-pieces",
+      "level": "מדורג",
+      "tasks": 4,
+      "pages": 2,
+      "canonical": "https://kitaalef.com/worksheets/circle-fan-pieces",
+      "expectedConcepts": [
+        "התפר שבין החצאים ישר",
+        "שני רבעים",
+        "רבע אחד חסר",
+        "מכסה שני רבעים"
+      ],
+      "signedContentHash": "5421c4ea4b0508829b3a3f032689534abc174fb4a56dd20c700b829ec591526d",
+      "previewHash": "0c693d37530713d9a0ab2fc445c9df6d1b49b682cb250f26f074128ebbf7b794",
+      "bodyPixelDifference": 0.779
+    },
+    {
+      "slug": "shape-clue-envelope",
+      "level": "מדורג",
+      "tasks": 4,
+      "pages": 2,
+      "canonical": "https://kitaalef.com/worksheets/shape-clue-envelope",
+      "expectedConcepts": [
+        "המשולש",
+        "הריבוע והמלבן הארוך",
+        "שתי צלעות ארוכות ושתי צלעות קצרות",
+        "ארבע פינות ישרות וארבע צלעות שוות"
+      ],
+      "signedContentHash": "d97bd66d19673d04c6f2aeb5075bcaff7ed422f22337698c31f1682d4b0370bd",
+      "previewHash": "b0f3c97c71da009e80a908b9fbd8f5358bee9feb6fa2fadc75c930b12ff5ab26",
+      "bodyPixelDifference": 0.7
+    }
+  ],
+  "qrFooters": [
+    {
+      "url": "https://kitaalef.com/worksheets/circle-fan-pieces",
+      "page": 1
+    },
+    {
+      "url": "https://kitaalef.com/worksheets/circle-fan-pieces",
+      "page": 2
+    },
+    {
+      "url": "https://kitaalef.com/worksheets/diagonal-square-puzzle",
+      "page": 1
+    },
+    {
+      "url": "https://kitaalef.com/worksheets/diagonal-square-puzzle",
+      "page": 2
+    },
+    {
+      "url": "https://kitaalef.com/worksheets/four-tiles-turn-a-corner",
+      "page": 1
+    },
+    {
+      "url": "https://kitaalef.com/worksheets/four-tiles-turn-a-corner",
+      "page": 2
+    },
+    {
+      "url": "https://kitaalef.com/worksheets/four-window-quarters",
+      "page": 1
+    },
+    {
+      "url": "https://kitaalef.com/worksheets/four-window-quarters",
+      "page": 2
+    },
+    {
+      "url": "https://kitaalef.com/worksheets/half-strip-folding-test",
+      "page": 1
+    },
+    {
+      "url": "https://kitaalef.com/worksheets/half-strip-folding-test",
+      "page": 2
+    },
+    {
+      "url": "https://kitaalef.com/worksheets/paper-corner-rectangle-test",
+      "page": 1
+    },
+    {
+      "url": "https://kitaalef.com/worksheets/paper-corner-rectangle-test",
+      "page": 2
+    },
+    {
+      "url": "https://kitaalef.com/worksheets/shape-clue-envelope",
+      "page": 1
+    },
+    {
+      "url": "https://kitaalef.com/worksheets/shape-clue-envelope",
+      "page": 2
+    },
+    {
+      "url": "https://kitaalef.com/worksheets/triangle-repair-bench",
+      "page": 1
+    },
+    {
+      "url": "https://kitaalef.com/worksheets/triangle-repair-bench",
+      "page": 2
+    },
+    {
+      "url": "https://kitaalef.com/worksheets/turn-the-square-card",
+      "page": 1
+    },
+    {
+      "url": "https://kitaalef.com/worksheets/turn-the-square-card",
+      "page": 2
+    },
+    {
+      "url": "https://kitaalef.com/worksheets/two-square-seam",
+      "page": 1
+    },
+    {
+      "url": "https://kitaalef.com/worksheets/two-square-seam",
+      "page": 2
+    }
+  ],
+  "gates": {
+    "guest": 401,
+    "differentAccount": 403
+  },
+  "responsive": [
+    {
+      "width": 320,
+      "results": 19,
+      "rtl": true,
+      "anonymousPreview": true,
+      "keyboardZoomAndFocus": true,
+      "saveRequiresAuth": true
+    },
+    {
+      "width": 390,
+      "results": 19,
+      "rtl": true,
+      "anonymousPreview": true,
+      "keyboardZoomAndFocus": true,
+      "saveRequiresAuth": true
+    },
+    {
+      "width": 430,
+      "results": 19,
+      "rtl": true,
+      "anonymousPreview": true,
+      "keyboardZoomAndFocus": true,
+      "saveRequiresAuth": true
+    },
+    {
+      "width": 768,
+      "results": 19,
+      "rtl": true,
+      "anonymousPreview": true,
+      "keyboardZoomAndFocus": true,
+      "saveRequiresAuth": true
+    },
+    {
+      "width": 1440,
+      "results": 19,
+      "rtl": true,
+      "anonymousPreview": true,
+      "keyboardZoomAndFocus": true,
+      "saveRequiresAuth": true
+    }
+  ],
+  "accessibility": {
+    "origin": "https://kitaalef.com",
+    "results": [
+      {
+        "path": "/worksheets?band=%D7%90&subject=%D7%92%D7%90%D7%95%D7%9E%D7%98%D7%A8%D7%99%D7%94",
+        "engine": {
+          "name": "axe-core",
+          "version": "4.14.1"
+        },
+        "passed": 28,
+        "violations": [],
+        "manualReview": [
+          "color-contrast",
+          "label-content-name-mismatch"
+        ]
+      },
+      {
+        "path": "/worksheets/four-window-quarters",
+        "engine": {
+          "name": "axe-core",
+          "version": "4.14.1"
+        },
+        "passed": 26,
+        "violations": [],
+        "manualReview": [
+          "color-contrast",
+          "label-content-name-mismatch"
+        ]
+      },
+      {
+        "path": "/learn/grade-one-shapes-on-the-paper-table",
+        "engine": {
+          "name": "axe-core",
+          "version": "4.14.1"
+        },
+        "passed": 26,
+        "violations": [],
+        "manualReview": [
+          "color-contrast",
+          "label-content-name-mismatch"
+        ]
+      }
+    ]
+  },
+  "previewRetry": {
+    "path": "/worksheets/four-window-quarters",
+    "width": 320,
+    "announcedFailure": true,
+    "keyboardRetry": true,
+    "imageDimensions": [
+      839,
+      1186
+    ]
+  },
+  "installed": {
+    "release": "d5c83c1fe3ee83bcfde717d51aa574fa907cfd87",
+    "manifestId": "https://kitaalef.com/",
+    "registration": {
+      "badgeCount": 0,
+      "fileHandlers": []
+    },
+    "pages": [
+      {
+        "name": "installed-pwa-navigation",
+        "url": "https://kitaalef.com/worksheets?band=%D7%90&subject=%D7%92%D7%90%D7%95%D7%9E%D7%98%D7%A8%D7%99%D7%94",
+        "width": 500,
+        "standalone": true
+      },
+      {
+        "name": "installed-pwa-worksheet",
+        "url": "https://kitaalef.com/worksheets/four-window-quarters",
+        "width": 500,
+        "standalone": true
+      },
+      {
+        "name": "installed-pwa-registration",
+        "url": "https://kitaalef.com/worksheets/four-window-quarters",
+        "width": 500,
+        "standalone": true
+      }
+    ]
+  },
+  "sitemaps": {
+    "checkedUTC": "2026-12-11T02:33:08.895448+00:00",
+    "validated": [
+      {
+        "url": "https://kitaalef.com/sitemap.xml",
+        "schema": "siteindex.xsd",
+        "result": "pass"
+      },
+      {
+        "url": "https://kitaalef.com/sitemaps/site.xml",
+        "entries": 25,
+        "result": "pass",
+        "schema": "sitemap.xsd + news + XHTML alternate links"
+      },
+      {
+        "url": "https://kitaalef.com/sitemaps/learning.xml",
+        "entries": 2012,
+        "result": "pass",
+        "schema": "sitemap.xsd + news + XHTML alternate links"
+      },
+      {
+        "url": "https://kitaalef.com/sitemaps/worksheets.xml",
+        "entries": 5656,
+        "result": "pass",
+        "schema": "sitemap.xsd + news + XHTML alternate links"
+      },
+      {
+        "url": "https://kitaalef.com/sitemaps/kindergarten.xml",
+        "entries": 402,
+        "result": "pass",
+        "schema": "sitemap.xsd + news + XHTML alternate links"
+      },
+      {
+        "url": "https://kitaalef.com/sitemaps/teachers.xml",
+        "entries": 7,
+        "result": "pass",
+        "schema": "sitemap.xsd + news + XHTML alternate links"
+      },
+      {
+        "url": "https://kitaalef.com/sitemaps/parents.xml",
+        "entries": 1,
+        "result": "pass",
+        "schema": "sitemap.xsd + news + XHTML alternate links"
+      },
+      {
+        "url": "https://kitaalef.com/sitemaps/students.xml",
+        "entries": 1,
+        "result": "pass",
+        "schema": "sitemap.xsd + news + XHTML alternate links"
+      },
+      {
+        "url": "https://kitaalef.com/sitemaps/exams.xml",
+        "entries": 2,
+        "result": "pass",
+        "schema": "sitemap.xsd + news + XHTML alternate links"
+      },
+      {
+        "url": "https://kitaalef.com/sitemaps/games.xml",
+        "entries": 32,
+        "result": "pass",
+        "schema": "sitemap.xsd + news + XHTML alternate links"
+      },
+      {
+        "url": "https://kitaalef.com/sitemaps/tools.xml",
+        "entries": 272,
+        "result": "pass",
+        "schema": "sitemap.xsd + news + XHTML alternate links"
+      },
+      {
+        "url": "https://kitaalef.com/sitemaps/calendar.xml",
+        "entries": 250,
+        "result": "pass",
+        "schema": "sitemap.xsd + news + XHTML alternate links"
+      },
+      {
+        "url": "https://kitaalef.com/sitemaps/magazine.xml",
+        "entries": 2245,
+        "result": "pass",
+        "schema": "sitemap.xsd + news + XHTML alternate links"
+      },
+      {
+        "url": "https://kitaalef.com/sitemaps/news.xml",
+        "entries": 2,
+        "result": "pass",
+        "schema": "sitemap.xsd + news + XHTML alternate links"
+      },
+      {
+        "url": "https://kitaalef.com/sitemaps/recent-news.xml",
+        "entries": 0,
+        "result": "empty news sitemap",
+        "schema": "urlset requires one URL",
+        "newestRssDate": "2026-12-04T04:30:05+00:00",
+        "providerGuidance": "https://developers.google.com/search/docs/crawling-indexing/sitemaps/news-sitemap"
+      },
+      {
+        "url": "https://kitaalef.com/sitemaps/languages.xml",
+        "entries": 6,
+        "result": "pass",
+        "schema": "sitemap.xsd + news + XHTML alternate links"
+      }
+    ]
+  },
+  "policy": "age-matched-source-v1",
+  "eligibleCoverage": {
+    "total": 2548,
+    "satisfied": 1212,
+    "remaining": 1336,
+    "empty": 364
+  },
+  "allLevelUnionsChecked": 637,
+  "unionsAtMinimum": 327,
+  "eligiblePairs": 637,
+  "curriculumAssessmentPairs": 2287,
+  "uniqueWorksheets": 5553,
+  "catalogueProgress": {
+    "guides": 2238,
+    "lessons": 2011,
+    "worksheets": 5553,
+    "workedExercises": 1793,
+    "detailedExplanations": 1003,
+    "calendarAndInstitutionPages": 249,
+    "games": 31,
+    "toolsAndGames": 301,
+    "calendarPages": 249,
+    "institutions": 56,
+    "healthyNewsSources": 115,
+    "publicPagesExcludingNews": 10371,
+    "reviewedIntents": 824,
+    "reviewedPhrases": 4739
+  },
+  "indexing": "unverified",
+  "nextGradeGeometryAssessment": {
+    "grade": "ב",
+    "subject": "גאומטריה",
+    "source": {
+      "url": "https://corestandards.org/wp-content/uploads/2023/09/Math_Standards1.pdf#page=20",
+      "sourcePage": 20,
+      "sha256": "2d28ded26c7394f55525550e32bb96786da2e9a3276ccca8873e80ebcdebab11",
+      "directExcerpt": "Recognize and draw shapes having specified attributes, such as a given number of angles or a given number of equal faces.5 Identify triangles, quadrilaterals, pentagons, hexagons, and cubes. 2. Partition a rectangle into rows and columns of same-size squares and count to find the total number of them. 3. Partition circles and rectangles into two, three, or four equal shares, describe the shares using the words halves, thirds, half of, a third of, etc., and describe the whole as two halves, three thirds, four fourths. Recognize that equal shares of identical wholes need not have the same shape. 4See Glossary, Table 1. 5Sizes are compared directly or visually, not compared by measuring."
+    },
+    "broaderBandExistingEntries": [
+      "grid-area-halves-count-w1",
+      "draw-shapes-grid-area-w1",
+      "right-angle-checker-w1",
+      "right-angle-hunt-home-w1",
+      "cube-count-v12",
+      "cube-sticks-v12",
+      "grid-half-squares-puzzles-t9",
+      "right-angle-sorting-game-t9",
+      "cube-riddle-ta3"
+    ],
+    "exactGradeAcceptedInThisRun": 0
+  }
+}
