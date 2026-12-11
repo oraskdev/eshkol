@@ -105,3 +105,7 @@ Readers can jump to the next change in the active periods on an institution cale
 ## December 11 Grade 3 area lessons
 
 The two area lessons include eight independently checked problems, signed A4 answer pages and accessible tile diagrams. [Grade 3 area release and verification](KitaAlef-GRADE-THREE-AREA-2026-12-11.md)
+
+## December 11 Grade 3 perimeter lessons
+
+The two perimeter lessons include eight independently checked problems, signed A4 answer pages and accessible boundary diagrams. [Grade 3 perimeter release and verification](KitaAlef-GRADE-THREE-PERIMETER-2026-12-11.md)
