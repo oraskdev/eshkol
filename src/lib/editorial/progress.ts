@@ -1,3 +1,4 @@
+import gradeThreeChecks from "../../../content/completion/grade-three-measurement-answers.json";
 import { hasVerifiedWorksheetTask, workedTaskDigest } from "./verified-worksheet-tasks";
 import { measurementPractice } from "@/lib/learning/measurement-practice";
 import timeChecks from "../../../content/completion/time-practice-answers.json";
@@ -204,7 +205,7 @@ export async function editorialProgress() {
     }
   }
   const publishedLessons = new Set(allResources().map(lesson => lesson.slug));
-  for (const [slug, checks] of Object.entries({ ...displacementChecks, ...scaleChecks, ...timeChecks })) {
+  for (const [slug, checks] of Object.entries({ ...displacementChecks, ...scaleChecks, ...timeChecks, ...gradeThreeChecks })) {
     if (!publishedLessons.has(slug)) continue;
     const accepted = new Set(checks.map(check => check.sha256));
     for (const { prompt, answer, why } of measurementPractice(slug)) {
