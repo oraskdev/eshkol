@@ -1,0 +1,586 @@
+{
+  "verifiedAt": "2026-12-11T16:24:09.326651+00:00",
+  "deployment": {
+    "release": "848c7fda07436e1cbc9e446bd3a4c1b638b5cbb2",
+    "id": "dep-dce1uivlk1mc73dfgflg",
+    "status": "live",
+    "finishedAt": "2026-12-11T16:22:25.099507Z"
+  },
+  "merge": "https://github.com/oraskdev/eshkol/pull/350",
+  "CI": "https://github.com/oraskdev/eshkol/actions/runs/48820981108/job/150109408881",
+  "unitTests": 1166,
+  "source": "https://corestandards.org/wp-content/uploads/2023/09/Math_Standards1.pdf",
+  "standards": [
+    "3.MD.A.2",
+    "3.OA.D.8"
+  ],
+  "sourceSha256": "2d28ded26c7394f55525550e32bb96786da2e9a3276ccca8873e80ebcdebab11",
+  "answerDigests": {
+    "grade-three-balance-a-parcel": [
+      "3f08aa1bf7561eb3f7752196a6f7ebff2dd48ab8681b7c7bfa9ccda2faaa4e5f",
+      "74fcd8b53cecfba7805877649b2571ca08df159416094879105f6efcf3a12308",
+      "c4b2c93b5ff242a1b79368e477293219401783ae40d909ac42e2188738e4cc76",
+      "759d665981fd236a78802dd3683d99701c95a28edc839525f2b2c1178491772e",
+      "0f1434e41a268325d0575076f1821c8bb61f0e877663747af537a04508a69ed1",
+      "c0da31646ceedf4f0701eae340c68fa465a3dd30e343d462cac4104d86b3643e",
+      "6dfdc9b066145fd71f7aa1c2b62e9c9276bd8eb5b1df8505180c3c9c66fc8aae",
+      "782b9dda88999af9aef1f0e38ac8a7b681bfc2a8eda8cdd2187d07222fd4e95b",
+      "a8c31efe1b138aee209a4d7f52d86a767ea2b0c0a16e66383b28086e818ff06d",
+      "f8938e75903149c3f21227d13b5aaadaf5bff3fd0ce048ff8ee7a1ac2a5d97b8",
+      "6dc4fa444d5c7b37ab0517e2925db94b84712770aae2ac8b75be17e3161d9eff",
+      "af3a5845b44f6cbcaae02c2c318d5843c97a8880ee7128221669fd05fdb87488"
+    ],
+    "grade-three-water-deliveries": [
+      "229ca35353c0e836be9244b168bd035a818a5643744f418db45bd8107c9ac6d8",
+      "37acc8b50c7cdaca9572b13d35c35981a4265b9b1f39f712bcafd27ba0f8cabc",
+      "4c9e4466700aac71695832567a6722fb68597626df1b538b442b7c50e6a0c226",
+      "14586816e4da8058c79c264b92560013ee4f6d061d9060893308d7c9fb3a1b13",
+      "dbb4d260732240d3b102e2842643ee445ce730727b8235229af31fb0d805cce5",
+      "3097fa1c25569093cbcf03651f1b512b13dcd3674aba00d5b8000abe151d3900",
+      "5856b9e21eeac0687f24349ab3d727f22e50841cc83d02fed8f0a966f2ce8bac",
+      "4b94eea09809e8b8fa2b4cd2a7cf0b33ff9d49a5e2bb62a385ef8685e55bdd04",
+      "a4ec5aee9a94113e2a5c36fbb79454f9ec53f30b87083c0687d0a1fd3e3aff3d",
+      "fde80ff37e62eb3382f41aa64482378102e515ee09e68d8915aaf71add035660",
+      "91ea866e3c00c8dcf50583a2d6be8f7f6027934f2da1630d2e2d2053a7d40fd0",
+      "00c8a7294fe1edfba12e7ecf163f9d40f583e977bece91493bae0cd91d040638"
+    ]
+  },
+  "authenticatedPrints": [
+    {
+      "url": "https://kitaalef.com/learn/grade-three-balance-a-parcel",
+      "authenticatedServerGrading": true,
+      "pages": 8,
+      "printBounds": [
+        {
+          "page": 1,
+          "lastBodyTextPt": 598.5,
+          "allWordsInsideA4": true
+        },
+        {
+          "page": 2,
+          "lastBodyTextPt": 529.6,
+          "allWordsInsideA4": true
+        },
+        {
+          "page": 3,
+          "lastBodyTextPt": 600.6,
+          "allWordsInsideA4": true
+        },
+        {
+          "page": 4,
+          "lastBodyTextPt": 600.6,
+          "allWordsInsideA4": true
+        },
+        {
+          "page": 5,
+          "lastBodyTextPt": 600.6,
+          "allWordsInsideA4": true
+        },
+        {
+          "page": 6,
+          "lastBodyTextPt": 630.3,
+          "allWordsInsideA4": true
+        },
+        {
+          "page": 7,
+          "lastBodyTextPt": 630.3,
+          "allWordsInsideA4": true
+        },
+        {
+          "page": 8,
+          "lastBodyTextPt": 630.3,
+          "allWordsInsideA4": true
+        }
+      ],
+      "watermarkOpacity": 0.09,
+      "watermarkRegionDifference": 3.6,
+      "verifiedPrompts": 12,
+      "verifiedSolutions": 12,
+      "anonymousDownload": 401,
+      "anonymousSignedURL": 401,
+      "firstPageWebpDifference": 1.765,
+      "pdfSHA256": "b4ef0337bbab5e07bc47915530497ba68782000fa5ba3d302144e2ee731e661b",
+      "previewSHA256": "eb747219f22c604f90fa64f4f38cd47b9dd5796c7174e89fa2394c1cf8149ef8"
+    },
+    {
+      "url": "https://kitaalef.com/learn/grade-three-water-deliveries",
+      "authenticatedServerGrading": true,
+      "pages": 8,
+      "printBounds": [
+        {
+          "page": 1,
+          "lastBodyTextPt": 598.5,
+          "allWordsInsideA4": true
+        },
+        {
+          "page": 2,
+          "lastBodyTextPt": 529.6,
+          "allWordsInsideA4": true
+        },
+        {
+          "page": 3,
+          "lastBodyTextPt": 600.6,
+          "allWordsInsideA4": true
+        },
+        {
+          "page": 4,
+          "lastBodyTextPt": 600.6,
+          "allWordsInsideA4": true
+        },
+        {
+          "page": 5,
+          "lastBodyTextPt": 600.6,
+          "allWordsInsideA4": true
+        },
+        {
+          "page": 6,
+          "lastBodyTextPt": 630.3,
+          "allWordsInsideA4": true
+        },
+        {
+          "page": 7,
+          "lastBodyTextPt": 630.3,
+          "allWordsInsideA4": true
+        },
+        {
+          "page": 8,
+          "lastBodyTextPt": 630.3,
+          "allWordsInsideA4": true
+        }
+      ],
+      "watermarkOpacity": 0.09,
+      "watermarkRegionDifference": 4.46,
+      "verifiedPrompts": 12,
+      "verifiedSolutions": 12,
+      "anonymousDownload": 401,
+      "anonymousSignedURL": 401,
+      "firstPageWebpDifference": 1.727,
+      "pdfSHA256": "d877e858cc579b7e53c286e623886b6d685714403dd97f20ea815a11ff2fd3d9",
+      "previewSHA256": "86c70655fa8005f426c00a51bbf02bf460951b9c4c477f12d7d2710a9a669ae5"
+    }
+  ],
+  "footerQRCodes": [
+    {
+      "url": "https://kitaalef.com/learn/grade-three-balance-a-parcel",
+      "page": 1
+    },
+    {
+      "url": "https://kitaalef.com/learn/grade-three-balance-a-parcel",
+      "page": 2
+    },
+    {
+      "url": "https://kitaalef.com/learn/grade-three-balance-a-parcel",
+      "page": 3
+    },
+    {
+      "url": "https://kitaalef.com/learn/grade-three-balance-a-parcel",
+      "page": 4
+    },
+    {
+      "url": "https://kitaalef.com/learn/grade-three-balance-a-parcel",
+      "page": 5
+    },
+    {
+      "url": "https://kitaalef.com/learn/grade-three-balance-a-parcel",
+      "page": 6
+    },
+    {
+      "url": "https://kitaalef.com/learn/grade-three-balance-a-parcel",
+      "page": 7
+    },
+    {
+      "url": "https://kitaalef.com/learn/grade-three-balance-a-parcel",
+      "page": 8
+    },
+    {
+      "url": "https://kitaalef.com/learn/grade-three-water-deliveries",
+      "page": 1
+    },
+    {
+      "url": "https://kitaalef.com/learn/grade-three-water-deliveries",
+      "page": 2
+    },
+    {
+      "url": "https://kitaalef.com/learn/grade-three-water-deliveries",
+      "page": 3
+    },
+    {
+      "url": "https://kitaalef.com/learn/grade-three-water-deliveries",
+      "page": 4
+    },
+    {
+      "url": "https://kitaalef.com/learn/grade-three-water-deliveries",
+      "page": 5
+    },
+    {
+      "url": "https://kitaalef.com/learn/grade-three-water-deliveries",
+      "page": 6
+    },
+    {
+      "url": "https://kitaalef.com/learn/grade-three-water-deliveries",
+      "page": 7
+    },
+    {
+      "url": "https://kitaalef.com/learn/grade-three-water-deliveries",
+      "page": 8
+    }
+  ],
+  "liveUserInterface": {
+    "checks": [
+      {
+        "slug": "grade-three-balance-a-parcel",
+        "width": 320,
+        "publicQuestions": 12,
+        "readableAtViewportCenter": 12
+      },
+      {
+        "slug": "grade-three-balance-a-parcel",
+        "width": 390,
+        "publicQuestions": 12,
+        "readableAtViewportCenter": 12
+      },
+      {
+        "slug": "grade-three-balance-a-parcel",
+        "width": 430,
+        "publicQuestions": 12,
+        "readableAtViewportCenter": 12
+      },
+      {
+        "slug": "grade-three-balance-a-parcel",
+        "width": 768,
+        "publicQuestions": 12,
+        "readableAtViewportCenter": 12
+      },
+      {
+        "slug": "grade-three-balance-a-parcel",
+        "width": 1440,
+        "publicQuestions": 12,
+        "readableAtViewportCenter": 12
+      },
+      {
+        "slug": "grade-three-water-deliveries",
+        "width": 320,
+        "publicQuestions": 12,
+        "readableAtViewportCenter": 12
+      },
+      {
+        "slug": "grade-three-water-deliveries",
+        "width": 390,
+        "publicQuestions": 12,
+        "readableAtViewportCenter": 12
+      },
+      {
+        "slug": "grade-three-water-deliveries",
+        "width": 430,
+        "publicQuestions": 12,
+        "readableAtViewportCenter": 12
+      },
+      {
+        "slug": "grade-three-water-deliveries",
+        "width": 768,
+        "publicQuestions": 12,
+        "readableAtViewportCenter": 12
+      },
+      {
+        "slug": "grade-three-water-deliveries",
+        "width": 1440,
+        "publicQuestions": 12,
+        "readableAtViewportCenter": 12
+      }
+    ],
+    "audits": [
+      {
+        "slug": "grade-three-balance-a-parcel",
+        "passes": 4,
+        "violations": []
+      },
+      {
+        "slug": "grade-three-water-deliveries",
+        "passes": 4,
+        "violations": []
+      }
+    ]
+  },
+  "lessonCanonicals": [
+    "https://kitaalef.com/learn/grade-three-balance-a-parcel",
+    "https://kitaalef.com/learn/grade-three-water-deliveries"
+  ],
+  "sitemaps": [
+    {
+      "url": "https://kitaalef.com/sitemap.xml",
+      "schema": "siteindex.xsd",
+      "result": "pass"
+    },
+    {
+      "url": "https://kitaalef.com/sitemaps/site.xml",
+      "entries": 25,
+      "result": "pass",
+      "schema": "sitemap.xsd + news + XHTML alternate links"
+    },
+    {
+      "url": "https://kitaalef.com/sitemaps/learning.xml",
+      "entries": 2021,
+      "result": "pass",
+      "schema": "sitemap.xsd + news + XHTML alternate links"
+    },
+    {
+      "url": "https://kitaalef.com/sitemaps/worksheets.xml",
+      "entries": 5667,
+      "result": "pass",
+      "schema": "sitemap.xsd + news + XHTML alternate links"
+    },
+    {
+      "url": "https://kitaalef.com/sitemaps/kindergarten.xml",
+      "entries": 402,
+      "result": "pass",
+      "schema": "sitemap.xsd + news + XHTML alternate links"
+    },
+    {
+      "url": "https://kitaalef.com/sitemaps/teachers.xml",
+      "entries": 7,
+      "result": "pass",
+      "schema": "sitemap.xsd + news + XHTML alternate links"
+    },
+    {
+      "url": "https://kitaalef.com/sitemaps/parents.xml",
+      "entries": 1,
+      "result": "pass",
+      "schema": "sitemap.xsd + news + XHTML alternate links"
+    },
+    {
+      "url": "https://kitaalef.com/sitemaps/students.xml",
+      "entries": 1,
+      "result": "pass",
+      "schema": "sitemap.xsd + news + XHTML alternate links"
+    },
+    {
+      "url": "https://kitaalef.com/sitemaps/exams.xml",
+      "entries": 2,
+      "result": "pass",
+      "schema": "sitemap.xsd + news + XHTML alternate links"
+    },
+    {
+      "url": "https://kitaalef.com/sitemaps/games.xml",
+      "entries": 32,
+      "result": "pass",
+      "schema": "sitemap.xsd + news + XHTML alternate links"
+    },
+    {
+      "url": "https://kitaalef.com/sitemaps/tools.xml",
+      "entries": 272,
+      "result": "pass",
+      "schema": "sitemap.xsd + news + XHTML alternate links"
+    },
+    {
+      "url": "https://kitaalef.com/sitemaps/calendar.xml",
+      "entries": 266,
+      "result": "pass",
+      "schema": "sitemap.xsd + news + XHTML alternate links"
+    },
+    {
+      "url": "https://kitaalef.com/sitemaps/magazine.xml",
+      "entries": 2246,
+      "result": "pass",
+      "schema": "sitemap.xsd + news + XHTML alternate links"
+    },
+    {
+      "url": "https://kitaalef.com/sitemaps/news.xml",
+      "entries": 3,
+      "result": "pass",
+      "schema": "sitemap.xsd + news + XHTML alternate links"
+    },
+    {
+      "url": "https://kitaalef.com/sitemaps/recent-news.xml",
+      "entries": 1,
+      "result": "pass",
+      "schema": "sitemap.xsd + news + XHTML alternate links"
+    },
+    {
+      "url": "https://kitaalef.com/sitemaps/languages.xml",
+      "entries": 6,
+      "result": "pass",
+      "schema": "sitemap.xsd + news + XHTML alternate links"
+    }
+  ],
+  "liveGuestChecks": {
+    "/admin/analytics/search": {
+      "http": 307,
+      "access": "sign-in required"
+    },
+    "/admin/growth": {
+      "http": 307,
+      "access": "sign-in required"
+    },
+    "/admin/growth/export": {
+      "http": 307,
+      "access": "sign-in required"
+    },
+    "/admin/growth/operations": {
+      "http": 307,
+      "access": "sign-in required"
+    },
+    "/admin/growth/previews": {
+      "http": 307,
+      "access": "sign-in required"
+    },
+    "/admin/growth/export?report=previews": {
+      "http": 307,
+      "access": "sign-in required"
+    },
+    "/api/editorial/progress": {
+      "http": 200,
+      "release": "848c7fda07436e1cbc9e446bd3a4c1b638b5cbb2",
+      "privateFieldsAbsent": true
+    },
+    "/api/health": {
+      "http": 200
+    },
+    "/robots.txt": {
+      "http": 200
+    },
+    "/rss/news.xml": {
+      "http": 200,
+      "bodyType": "application/xml; charset=utf-8"
+    },
+    "/rss/magazine.xml": {
+      "http": 200,
+      "bodyType": "application/xml; charset=utf-8"
+    },
+    "googlePropertyFile": {
+      "http": 200,
+      "matchesPublishedVerificationFile": true,
+      "urlIndexing": "unverified"
+    },
+    "indexNowOwnershipFile": {
+      "http": 200,
+      "matchesPublishedVerificationFile": true,
+      "urlIndexing": "unverified"
+    }
+  },
+  "liveLearnerChecks": {
+    "context": "ordinary signed-in learning QA account",
+    "status": {
+      "/admin/growth": {
+        "http": 307,
+        "loginRequired": true
+      },
+      "/admin/growth/export?report=previews": {
+        "http": 307,
+        "loginRequired": true
+      }
+    }
+  },
+  "isolatedRoleChecks": {
+    "roles": {
+      "guest": [
+        307,
+        307
+      ],
+      "classroom": [
+        404,
+        403
+      ],
+      "super": [
+        200,
+        200
+      ]
+    },
+    "widths": [
+      320,
+      390,
+      430,
+      768,
+      1440
+    ],
+    "privateSuppressed": true
+  },
+  "ga4DisabledStateVerification": {
+    "roles": {
+      "guest": [
+        307,
+        307
+      ],
+      "classroom": [
+        404,
+        403
+      ],
+      "super": [
+        200,
+        200
+      ]
+    },
+    "widths": [
+      320,
+      390,
+      430,
+      768,
+      1440
+    ],
+    "privateSuppressed": true,
+    "projectActivation": true
+  },
+  "liveGa4Provider": {
+    "timestamp": "2026-12-11T16:22:19.208572739Z",
+    "status": "api-disabled"
+  },
+  "before": {
+    "guides": 2238,
+    "lessons": 2020,
+    "worksheets": 5563,
+    "workedExercises": 2073,
+    "detailedExplanations": 1012,
+    "calendarAndInstitutionPages": 265,
+    "games": 31,
+    "toolsAndGames": 301,
+    "calendarPages": 265,
+    "institutions": 56,
+    "healthyNewsSources": 116,
+    "publicPagesExcludingNews": 10406,
+    "reviewedIntents": 824,
+    "reviewedPhrases": 4739
+  },
+  "accepted": {
+    "guides": 2238,
+    "lessons": 2020,
+    "worksheets": 5563,
+    "workedExercises": 2089,
+    "detailedExplanations": 1012,
+    "calendarAndInstitutionPages": 265,
+    "games": 31,
+    "toolsAndGames": 301,
+    "calendarPages": 265,
+    "institutions": 56,
+    "healthyNewsSources": 116,
+    "publicPagesExcludingNews": 10406,
+    "reviewedIntents": 824,
+    "reviewedPhrases": 4739
+  },
+  "remaining": {
+    "guides": 0,
+    "lessons": 0,
+    "worksheets": 0,
+    "toolsAndGames": 0,
+    "games": 0,
+    "calendarPages": 0,
+    "institutions": 0,
+    "healthyNewsSources": 0,
+    "publicPagesExcludingNews": 0,
+    "reviewedIntents": 0,
+    "reviewedPhrases": 0,
+    "workedExercises": 47911,
+    "detailedExplanations": 0,
+    "calendarAndInstitutionPages": 35
+  },
+  "worksheetCoverage": {
+    "eligibleCoverage": {
+      "total": 2548,
+      "satisfied": 1216,
+      "remaining": 1332,
+      "empty": 364
+    },
+    "eligiblePairCount": 637,
+    "minimum": 10,
+    "coveragePolicy": "age-matched-source-v1"
+  },
+  "searchIndexing": "unverified"
+}

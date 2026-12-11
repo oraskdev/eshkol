@@ -133,3 +133,7 @@ The operations release adds a property-level GA4 comparison for national adminis
 ## December 11 university exam calendars
 
 Four Hebrew institution pages cover 36 verified teaching, study and examination periods at UCLA, Washington, Cornell and Yale College. [Release, print checks and current inventory](KitaAlef-UNIVERSITY-EXAM-CALENDARS-2026-12-11.md)
+
+## December 11 Grade 3 mass and liquid-volume exercises
+
+Sixteen additional exercises extend two published lessons to twelve questions each, with measured quantities, worked solutions and live print checks. The national dashboard also links a super-admin to Google’s API activation page when Google reports the service is disabled. [Release, print checks and current inventory](KitaAlef-GRADE-THREE-MASS-VOLUME-EXTENSION-2026-12-11.md)
