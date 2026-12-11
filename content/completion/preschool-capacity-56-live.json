@@ -1,0 +1,821 @@
+{
+  "release": "deb28cead81b8ec0fe1887ad22e0baf7b6c8d45d",
+  "render": {
+    "release": "deb28cead81b8ec0fe1887ad22e0baf7b6c8d45d",
+    "id": "dep-dcdklf6q1p3s738c9130",
+    "status": "live",
+    "finishedAt": "2026-12-11T01:14:24.163047Z",
+    "trigger": "new_commit"
+  },
+  "verifiedAt": "2026-12-11T01:14:51.782144+00:00",
+  "handoffPR": "https://github.com/oraskdev/eshkol/pull/290",
+  "productionPR": "https://github.com/oraskdev/eshkol/pull/292",
+  "ci": "https://github.com/oraskdev/eshkol/actions/runs/48683785171/job/149641151553",
+  "policy": "age-matched-source-v1",
+  "age": "גן 5–6",
+  "subject": "מדידה",
+  "newWorksheets": [
+    "mark-a-water-ladder",
+    "one-container-two-scoops",
+    "pour-for-three-puppets",
+    "order-three-fill-lines",
+    "dots-record-the-pours",
+    "rescue-the-last-cupful"
+  ],
+  "ageMatchedLesson": "https://kitaalef.com/learn/tall-glass-same-water",
+  "curriculumSource": {
+    "url": "https://www.gov.uk/government/publications/development-matters--2/development-matters",
+    "sha256": "0adcf1e9b67502178c7e4c2fe68c98c327dbbada23568bbeb2371c1360fbaf3c",
+    "excerpts": [
+      "compare length, weight and capacity"
+    ]
+  },
+  "independentSolutions": {
+    "checkedDistinctPrompts": 40,
+    "expectedConcepts": {
+      "same-water-jar-tray-sheet": [
+        "3",
+        "אותה כמות",
+        "2 כוסות",
+        "7"
+      ],
+      "same-water-bottle-pot-sheet": [
+        "אותה כמות",
+        "2",
+        "מהגובה בלבד אי אפשר לדעת",
+        "3 כוסות"
+      ],
+      "same-water-cup-bottle-q6": [
+        "מפלס המים",
+        "באותו גובה",
+        "אין צורך להזיז",
+        "שנשארו בקערה"
+      ],
+      "same-juice-vase-bowl-q6": [
+        "ליד האגרטל",
+        "לא נשאר",
+        "בשתי כוסיות",
+        "שלוש כוסיות"
+      ],
+      "mark-a-water-ladder": [
+        "כוסית אחת",
+        "שלוש נקודות",
+        "שתי כוסיות נוספות",
+        "שהמים הגיעו אליו בפועל"
+      ],
+      "one-container-two-scoops": [
+        "שתי כוסיות",
+        "ארבע מזיגות",
+        "שתי מזיגות",
+        "עוד שתי כוסיות"
+      ],
+      "pour-for-three-puppets": [
+        "שלוש כוסיות",
+        "שתי כוסיות",
+        "נשארה כוסית אחת",
+        "מהגביע שיש בו שלוש"
+      ],
+      "order-three-fill-lines": [
+        "שתי כוסיות",
+        "כוכב, שמש, עלה",
+        "בכוכב",
+        "העלה"
+      ],
+      "dots-record-the-pours": [
+        "שתי נקודות",
+        "בתחתונה אחת",
+        "חסרה נקודה אחת",
+        "שלוש נקודות גלויות"
+      ],
+      "rescue-the-last-cupful": [
+        "כוסית אחת",
+        "כוסית אחת",
+        "מוציאים כוסית אחת",
+        "נשארת כוסית אחת"
+      ]
+    },
+    "tasksPerLevel": {
+      "בסיס": 10,
+      "ביניים": 10,
+      "יישום": 10,
+      "העמקה": 10
+    },
+    "equalSharePossibleTransfers": [
+      [
+        3,
+        1,
+        [
+          2,
+          2,
+          2
+        ]
+      ]
+    ],
+    "juiceOrderPossibleTransfers": [
+      [
+        1,
+        2,
+        [
+          3,
+          3
+        ]
+      ]
+    ],
+    "fillLimitAndRemainder": {
+      "3+2": [
+        4,
+        1
+      ],
+      "2+3": [
+        4,
+        1
+      ]
+    },
+    "ladder": [
+      1,
+      2,
+      3,
+      4
+    ],
+    "capacityOrder": [
+      2,
+      3,
+      4
+    ],
+    "mismatchedTally": 1,
+    "sameHeightCounterexample": "Equal heights need not mean equal volumes. For example, two straight-sided vessels with base areas 1 and 2 have different volumes at the same height. Measure with the same cup."
+  },
+  "publicFilters": [
+    {
+      "url": "https://kitaalef.com/worksheets?band=%D7%92%D7%9F+5%E2%80%936&subject=%D7%9E%D7%93%D7%99%D7%93%D7%94&level=",
+      "level": "",
+      "slugs": [
+        "dots-record-the-pours",
+        "mark-a-water-ladder",
+        "one-container-two-scoops",
+        "order-three-fill-lines",
+        "pour-for-three-puppets",
+        "rescue-the-last-cupful",
+        "same-juice-vase-bowl-q6",
+        "same-water-bottle-pot-sheet",
+        "same-water-cup-bottle-q6",
+        "same-water-jar-tray-sheet"
+      ],
+      "acceptedSlugs": [
+        "dots-record-the-pours",
+        "mark-a-water-ladder",
+        "one-container-two-scoops",
+        "order-three-fill-lines",
+        "pour-for-three-puppets",
+        "rescue-the-last-cupful",
+        "same-juice-vase-bowl-q6",
+        "same-water-bottle-pot-sheet",
+        "same-water-cup-bottle-q6",
+        "same-water-jar-tray-sheet"
+      ]
+    },
+    {
+      "url": "https://kitaalef.com/worksheets?band=%D7%92%D7%9F+5%E2%80%936&subject=%D7%9E%D7%93%D7%99%D7%93%D7%94&level=%D7%91%D7%A1%D7%99%D7%A1",
+      "level": "בסיס",
+      "slugs": [
+        "dots-record-the-pours",
+        "mark-a-water-ladder",
+        "one-container-two-scoops",
+        "order-three-fill-lines",
+        "pour-for-three-puppets",
+        "rescue-the-last-cupful",
+        "same-juice-vase-bowl-q6",
+        "same-water-bottle-pot-sheet",
+        "same-water-cup-bottle-q6",
+        "same-water-jar-tray-sheet"
+      ],
+      "acceptedSlugs": [
+        "dots-record-the-pours",
+        "mark-a-water-ladder",
+        "one-container-two-scoops",
+        "order-three-fill-lines",
+        "pour-for-three-puppets",
+        "rescue-the-last-cupful",
+        "same-juice-vase-bowl-q6",
+        "same-water-bottle-pot-sheet",
+        "same-water-cup-bottle-q6",
+        "same-water-jar-tray-sheet"
+      ]
+    },
+    {
+      "url": "https://kitaalef.com/worksheets?band=%D7%92%D7%9F+5%E2%80%936&subject=%D7%9E%D7%93%D7%99%D7%93%D7%94&level=%D7%91%D7%99%D7%A0%D7%99%D7%99%D7%9D",
+      "level": "ביניים",
+      "slugs": [
+        "dots-record-the-pours",
+        "mark-a-water-ladder",
+        "one-container-two-scoops",
+        "order-three-fill-lines",
+        "pour-for-three-puppets",
+        "rescue-the-last-cupful",
+        "same-juice-vase-bowl-q6",
+        "same-water-bottle-pot-sheet",
+        "same-water-cup-bottle-q6",
+        "same-water-jar-tray-sheet"
+      ],
+      "acceptedSlugs": [
+        "dots-record-the-pours",
+        "mark-a-water-ladder",
+        "one-container-two-scoops",
+        "order-three-fill-lines",
+        "pour-for-three-puppets",
+        "rescue-the-last-cupful",
+        "same-juice-vase-bowl-q6",
+        "same-water-bottle-pot-sheet",
+        "same-water-cup-bottle-q6",
+        "same-water-jar-tray-sheet"
+      ]
+    },
+    {
+      "url": "https://kitaalef.com/worksheets?band=%D7%92%D7%9F+5%E2%80%936&subject=%D7%9E%D7%93%D7%99%D7%93%D7%94&level=%D7%99%D7%99%D7%A9%D7%95%D7%9D",
+      "level": "יישום",
+      "slugs": [
+        "dots-record-the-pours",
+        "mark-a-water-ladder",
+        "one-container-two-scoops",
+        "order-three-fill-lines",
+        "pour-for-three-puppets",
+        "rescue-the-last-cupful",
+        "same-juice-vase-bowl-q6",
+        "same-water-bottle-pot-sheet",
+        "same-water-cup-bottle-q6",
+        "same-water-jar-tray-sheet"
+      ],
+      "acceptedSlugs": [
+        "dots-record-the-pours",
+        "mark-a-water-ladder",
+        "one-container-two-scoops",
+        "order-three-fill-lines",
+        "pour-for-three-puppets",
+        "rescue-the-last-cupful",
+        "same-juice-vase-bowl-q6",
+        "same-water-bottle-pot-sheet",
+        "same-water-cup-bottle-q6",
+        "same-water-jar-tray-sheet"
+      ]
+    },
+    {
+      "url": "https://kitaalef.com/worksheets?band=%D7%92%D7%9F+5%E2%80%936&subject=%D7%9E%D7%93%D7%99%D7%93%D7%94&level=%D7%94%D7%A2%D7%9E%D7%A7%D7%94",
+      "level": "העמקה",
+      "slugs": [
+        "dots-record-the-pours",
+        "mark-a-water-ladder",
+        "one-container-two-scoops",
+        "order-three-fill-lines",
+        "pour-for-three-puppets",
+        "rescue-the-last-cupful",
+        "same-juice-vase-bowl-q6",
+        "same-water-bottle-pot-sheet",
+        "same-water-cup-bottle-q6",
+        "same-water-jar-tray-sheet"
+      ],
+      "acceptedSlugs": [
+        "dots-record-the-pours",
+        "mark-a-water-ladder",
+        "one-container-two-scoops",
+        "order-three-fill-lines",
+        "pour-for-three-puppets",
+        "rescue-the-last-cupful",
+        "same-juice-vase-bowl-q6",
+        "same-water-bottle-pot-sheet",
+        "same-water-cup-bottle-q6",
+        "same-water-jar-tray-sheet"
+      ]
+    }
+  ],
+  "signedPDFs": [
+    {
+      "slug": "same-water-jar-tray-sheet",
+      "level": "מדורג",
+      "tasks": 4,
+      "pages": 2,
+      "canonical": "https://kitaalef.com/worksheets/same-water-jar-tray-sheet",
+      "expectedConcepts": [
+        "3",
+        "אותה כמות",
+        "2 כוסות",
+        "7"
+      ],
+      "signedContentHash": "bb44f4199b82bad745efbe3e19d611a3a7927506f22d8f79e9b5a3be71ab7121",
+      "previewHash": "df5d063498089c1416ad53ff11004ba39b45742aabf5e85822fa52a993a63e6c",
+      "bodyPixelDifference": 0.817
+    },
+    {
+      "slug": "same-water-bottle-pot-sheet",
+      "level": "מדורג",
+      "tasks": 4,
+      "pages": 2,
+      "canonical": "https://kitaalef.com/worksheets/same-water-bottle-pot-sheet",
+      "expectedConcepts": [
+        "אותה כמות",
+        "2",
+        "מהגובה בלבד אי אפשר לדעת",
+        "3 כוסות"
+      ],
+      "signedContentHash": "264a96a77fa40d73c766b0c324b17d6485dd2d332fac96d22fa54f1418290146",
+      "previewHash": "4ef40270a9f90f6db0e04cb63bdb57c534b35f51571a82b2ee566426a24fd32e",
+      "bodyPixelDifference": 0.752
+    },
+    {
+      "slug": "same-water-cup-bottle-q6",
+      "level": "מדורג",
+      "tasks": 4,
+      "pages": 2,
+      "canonical": "https://kitaalef.com/worksheets/same-water-cup-bottle-q6",
+      "expectedConcepts": [
+        "מפלס המים",
+        "באותו גובה",
+        "אין צורך להזיז",
+        "שנשארו בקערה"
+      ],
+      "signedContentHash": "76224cc8b34e429ea483b9f095ba2b331738987a3e51e26bb48e38814fcfbcb5",
+      "previewHash": "3055d4212788d93f95abea37d3d76ec8fae911dbf31e4cdd2c863eff77aa2561",
+      "bodyPixelDifference": 0.875
+    },
+    {
+      "slug": "same-juice-vase-bowl-q6",
+      "level": "מדורג",
+      "tasks": 4,
+      "pages": 2,
+      "canonical": "https://kitaalef.com/worksheets/same-juice-vase-bowl-q6",
+      "expectedConcepts": [
+        "ליד האגרטל",
+        "לא נשאר",
+        "בשתי כוסיות",
+        "שלוש כוסיות"
+      ],
+      "signedContentHash": "d99a7ab5358894086b03fccf08e76a68215c0483d84d684dbbfe09a752fb73af",
+      "previewHash": "8dc41c06202ba574a9118633da5f45d6c0275cf53a6b8aa95c80ab5ec033e92b",
+      "bodyPixelDifference": 0.875
+    },
+    {
+      "slug": "mark-a-water-ladder",
+      "level": "מדורג",
+      "tasks": 4,
+      "pages": 2,
+      "canonical": "https://kitaalef.com/worksheets/mark-a-water-ladder",
+      "expectedConcepts": [
+        "כוסית אחת",
+        "שלוש נקודות",
+        "שתי כוסיות נוספות",
+        "שהמים הגיעו אליו בפועל"
+      ],
+      "signedContentHash": "d05e10fb665e05f56764c8c81192ac62bffea056e53372529ab4c59ed1501470",
+      "previewHash": "ef55ed6e76532686421e61b1fd40ddc66f97d7764b0d9ed11ad3e11d34804024",
+      "bodyPixelDifference": 0.842
+    },
+    {
+      "slug": "one-container-two-scoops",
+      "level": "מדורג",
+      "tasks": 4,
+      "pages": 2,
+      "canonical": "https://kitaalef.com/worksheets/one-container-two-scoops",
+      "expectedConcepts": [
+        "שתי כוסיות",
+        "ארבע מזיגות",
+        "שתי מזיגות",
+        "עוד שתי כוסיות"
+      ],
+      "signedContentHash": "c224c43f78744c55ee1fa39da290aea6853da01449d2f5f370a39c49152f4f33",
+      "previewHash": "6b5fb8a18e89a81f9b954e01d980a769dd5f68d02b41a876fd875648a5f53129",
+      "bodyPixelDifference": 0.82
+    },
+    {
+      "slug": "pour-for-three-puppets",
+      "level": "מדורג",
+      "tasks": 4,
+      "pages": 2,
+      "canonical": "https://kitaalef.com/worksheets/pour-for-three-puppets",
+      "expectedConcepts": [
+        "שלוש כוסיות",
+        "שתי כוסיות",
+        "נשארה כוסית אחת",
+        "מהגביע שיש בו שלוש"
+      ],
+      "signedContentHash": "676ff95a5802bf50e487213131b4006f4dd43570bb1918733091dfab8c6d3121",
+      "previewHash": "fe2aa4b4f6f3a7b799f221e9256e8a70dea2fce2043e3ac0ec42a02acc19d5cd",
+      "bodyPixelDifference": 0.793
+    },
+    {
+      "slug": "order-three-fill-lines",
+      "level": "מדורג",
+      "tasks": 4,
+      "pages": 2,
+      "canonical": "https://kitaalef.com/worksheets/order-three-fill-lines",
+      "expectedConcepts": [
+        "שתי כוסיות",
+        "כוכב, שמש, עלה",
+        "בכוכב",
+        "העלה"
+      ],
+      "signedContentHash": "df691b66f95c4ba4bb53bb0981a9729479efa22ab265a7427d823443625a7955",
+      "previewHash": "38332e21de556eb26c17ff95c7ac5c29141c432b5ba54fd148b33aae5e865c70",
+      "bodyPixelDifference": 0.783
+    },
+    {
+      "slug": "dots-record-the-pours",
+      "level": "מדורג",
+      "tasks": 4,
+      "pages": 2,
+      "canonical": "https://kitaalef.com/worksheets/dots-record-the-pours",
+      "expectedConcepts": [
+        "שתי נקודות",
+        "בתחתונה אחת",
+        "חסרה נקודה אחת",
+        "שלוש נקודות גלויות"
+      ],
+      "signedContentHash": "90e53448d3ec676a4df65bd084349a4b13d206886dcae1dc5a2b4dd943fda9ef",
+      "previewHash": "856d693410089d86a36ce04e62c3b76063edfabe9ff889809f819e04f552c107",
+      "bodyPixelDifference": 0.833
+    },
+    {
+      "slug": "rescue-the-last-cupful",
+      "level": "מדורג",
+      "tasks": 4,
+      "pages": 2,
+      "canonical": "https://kitaalef.com/worksheets/rescue-the-last-cupful",
+      "expectedConcepts": [
+        "כוסית אחת",
+        "כוסית אחת",
+        "מוציאים כוסית אחת",
+        "נשארת כוסית אחת"
+      ],
+      "signedContentHash": "a211e4b6b723e26dc211b3cb7e6a6c74bc50a35cd2974c0f6643baea2790b1c5",
+      "previewHash": "afe1482878153b5296a20f095175aefd5166bc63c5449d2e8bcf6f51d6918e23",
+      "bodyPixelDifference": 0.828
+    }
+  ],
+  "qrFooters": [
+    {
+      "url": "https://kitaalef.com/worksheets/dots-record-the-pours",
+      "page": 1
+    },
+    {
+      "url": "https://kitaalef.com/worksheets/dots-record-the-pours",
+      "page": 2
+    },
+    {
+      "url": "https://kitaalef.com/worksheets/mark-a-water-ladder",
+      "page": 1
+    },
+    {
+      "url": "https://kitaalef.com/worksheets/mark-a-water-ladder",
+      "page": 2
+    },
+    {
+      "url": "https://kitaalef.com/worksheets/one-container-two-scoops",
+      "page": 1
+    },
+    {
+      "url": "https://kitaalef.com/worksheets/one-container-two-scoops",
+      "page": 2
+    },
+    {
+      "url": "https://kitaalef.com/worksheets/order-three-fill-lines",
+      "page": 1
+    },
+    {
+      "url": "https://kitaalef.com/worksheets/order-three-fill-lines",
+      "page": 2
+    },
+    {
+      "url": "https://kitaalef.com/worksheets/pour-for-three-puppets",
+      "page": 1
+    },
+    {
+      "url": "https://kitaalef.com/worksheets/pour-for-three-puppets",
+      "page": 2
+    },
+    {
+      "url": "https://kitaalef.com/worksheets/rescue-the-last-cupful",
+      "page": 1
+    },
+    {
+      "url": "https://kitaalef.com/worksheets/rescue-the-last-cupful",
+      "page": 2
+    },
+    {
+      "url": "https://kitaalef.com/worksheets/same-juice-vase-bowl-q6",
+      "page": 1
+    },
+    {
+      "url": "https://kitaalef.com/worksheets/same-juice-vase-bowl-q6",
+      "page": 2
+    },
+    {
+      "url": "https://kitaalef.com/worksheets/same-water-bottle-pot-sheet",
+      "page": 1
+    },
+    {
+      "url": "https://kitaalef.com/worksheets/same-water-bottle-pot-sheet",
+      "page": 2
+    },
+    {
+      "url": "https://kitaalef.com/worksheets/same-water-cup-bottle-q6",
+      "page": 1
+    },
+    {
+      "url": "https://kitaalef.com/worksheets/same-water-cup-bottle-q6",
+      "page": 2
+    },
+    {
+      "url": "https://kitaalef.com/worksheets/same-water-jar-tray-sheet",
+      "page": 1
+    },
+    {
+      "url": "https://kitaalef.com/worksheets/same-water-jar-tray-sheet",
+      "page": 2
+    }
+  ],
+  "gates": {
+    "guest": 401,
+    "differentAccount": 403
+  },
+  "browser": [
+    {
+      "width": 320,
+      "results": 10,
+      "rtl": true,
+      "anonymousPreview": true,
+      "keyboardZoomAndFocus": true,
+      "saveRequiresAuth": true
+    },
+    {
+      "width": 390,
+      "results": 10,
+      "rtl": true,
+      "anonymousPreview": true,
+      "keyboardZoomAndFocus": true,
+      "saveRequiresAuth": true
+    },
+    {
+      "width": 430,
+      "results": 10,
+      "rtl": true,
+      "anonymousPreview": true,
+      "keyboardZoomAndFocus": true,
+      "saveRequiresAuth": true
+    },
+    {
+      "width": 768,
+      "results": 10,
+      "rtl": true,
+      "anonymousPreview": true,
+      "keyboardZoomAndFocus": true,
+      "saveRequiresAuth": true
+    },
+    {
+      "width": 1440,
+      "results": 10,
+      "rtl": true,
+      "anonymousPreview": true,
+      "keyboardZoomAndFocus": true,
+      "saveRequiresAuth": true
+    }
+  ],
+  "accessibility": {
+    "origin": "https://kitaalef.com",
+    "results": [
+      {
+        "path": "/worksheets?band=%D7%92%D7%9F+5%E2%80%936&subject=%D7%9E%D7%93%D7%99%D7%93%D7%94",
+        "engine": {
+          "name": "axe-core",
+          "version": "4.14.1"
+        },
+        "passed": 28,
+        "violations": [],
+        "manualReview": [
+          "color-contrast",
+          "label-content-name-mismatch"
+        ]
+      },
+      {
+        "path": "/worksheets/one-container-two-scoops",
+        "engine": {
+          "name": "axe-core",
+          "version": "4.14.1"
+        },
+        "passed": 26,
+        "violations": [],
+        "manualReview": [
+          "color-contrast",
+          "label-content-name-mismatch"
+        ]
+      },
+      {
+        "path": "/learn/tall-glass-same-water",
+        "engine": {
+          "name": "axe-core",
+          "version": "4.14.1"
+        },
+        "passed": 26,
+        "violations": [],
+        "manualReview": [
+          "color-contrast",
+          "label-content-name-mismatch"
+        ]
+      }
+    ]
+  },
+  "previewRetry": {
+    "path": "/worksheets/one-container-two-scoops",
+    "width": 320,
+    "announcedFailure": true,
+    "keyboardRetry": true,
+    "imageDimensions": [
+      839,
+      1186
+    ]
+  },
+  "installed": {
+    "release": "deb28cead81b8ec0fe1887ad22e0baf7b6c8d45d",
+    "manifestId": "https://kitaalef.com/",
+    "registration": {
+      "badgeCount": 0,
+      "fileHandlers": []
+    },
+    "pages": [
+      {
+        "name": "installed-pwa-navigation",
+        "url": "https://kitaalef.com/worksheets?band=%D7%92%D7%9F+5%E2%80%936&subject=%D7%9E%D7%93%D7%99%D7%93%D7%94",
+        "width": 500,
+        "standalone": true
+      },
+      {
+        "name": "installed-pwa-worksheet",
+        "url": "https://kitaalef.com/worksheets/one-container-two-scoops",
+        "width": 500,
+        "standalone": true
+      },
+      {
+        "name": "installed-pwa-registration",
+        "url": "https://kitaalef.com/worksheets/one-container-two-scoops",
+        "width": 500,
+        "standalone": true
+      }
+    ]
+  },
+  "sitemaps": [
+    {
+      "url": "https://kitaalef.com/sitemap.xml",
+      "schema": "siteindex.xsd",
+      "result": "pass"
+    },
+    {
+      "url": "https://kitaalef.com/sitemaps/site.xml",
+      "entries": 25,
+      "result": "pass",
+      "schema": "sitemap.xsd + news + XHTML alternate links"
+    },
+    {
+      "url": "https://kitaalef.com/sitemaps/learning.xml",
+      "entries": 2011,
+      "result": "pass",
+      "schema": "sitemap.xsd + news + XHTML alternate links"
+    },
+    {
+      "url": "https://kitaalef.com/sitemaps/worksheets.xml",
+      "entries": 5640,
+      "result": "pass",
+      "schema": "sitemap.xsd + news + XHTML alternate links"
+    },
+    {
+      "url": "https://kitaalef.com/sitemaps/kindergarten.xml",
+      "entries": 402,
+      "result": "pass",
+      "schema": "sitemap.xsd + news + XHTML alternate links"
+    },
+    {
+      "url": "https://kitaalef.com/sitemaps/teachers.xml",
+      "entries": 7,
+      "result": "pass",
+      "schema": "sitemap.xsd + news + XHTML alternate links"
+    },
+    {
+      "url": "https://kitaalef.com/sitemaps/parents.xml",
+      "entries": 1,
+      "result": "pass",
+      "schema": "sitemap.xsd + news + XHTML alternate links"
+    },
+    {
+      "url": "https://kitaalef.com/sitemaps/students.xml",
+      "entries": 1,
+      "result": "pass",
+      "schema": "sitemap.xsd + news + XHTML alternate links"
+    },
+    {
+      "url": "https://kitaalef.com/sitemaps/exams.xml",
+      "entries": 2,
+      "result": "pass",
+      "schema": "sitemap.xsd + news + XHTML alternate links"
+    },
+    {
+      "url": "https://kitaalef.com/sitemaps/games.xml",
+      "entries": 32,
+      "result": "pass",
+      "schema": "sitemap.xsd + news + XHTML alternate links"
+    },
+    {
+      "url": "https://kitaalef.com/sitemaps/tools.xml",
+      "entries": 272,
+      "result": "pass",
+      "schema": "sitemap.xsd + news + XHTML alternate links"
+    },
+    {
+      "url": "https://kitaalef.com/sitemaps/calendar.xml",
+      "entries": 250,
+      "result": "pass",
+      "schema": "sitemap.xsd + news + XHTML alternate links"
+    },
+    {
+      "url": "https://kitaalef.com/sitemaps/magazine.xml",
+      "entries": 2245,
+      "result": "pass",
+      "schema": "sitemap.xsd + news + XHTML alternate links"
+    },
+    {
+      "url": "https://kitaalef.com/sitemaps/news.xml",
+      "entries": 2,
+      "result": "pass",
+      "schema": "sitemap.xsd + news + XHTML alternate links"
+    },
+    {
+      "url": "https://kitaalef.com/sitemaps/recent-news.xml",
+      "entries": 0,
+      "result": "empty news sitemap",
+      "schema": "urlset requires one URL",
+      "newestRssDate": "2026-12-04T04:30:05+00:00",
+      "providerGuidance": "https://developers.google.com/search/docs/crawling-indexing/sitemaps/news-sitemap"
+    },
+    {
+      "url": "https://kitaalef.com/sitemaps/languages.xml",
+      "entries": 6,
+      "result": "pass",
+      "schema": "sitemap.xsd + news + XHTML alternate links"
+    }
+  ],
+  "national": {
+    "total": 2548,
+    "satisfied": 1204,
+    "remaining": 1344,
+    "empty": 364
+  },
+  "eligiblePairs": 637,
+  "unionsChecked": 637,
+  "unionsAtMinimum": 325,
+  "distinctWorksheetURLs": 5538,
+  "curriculumAssessmentPairs": 2287,
+  "curriculumAssessmentList": "worksheet-coverage-matrix.json#curriculumReviewByBand",
+  "indexing": "unverified",
+  "previousFilters": [
+    {
+      "level": "",
+      "slugs": [
+        "same-water-jar-tray-sheet",
+        "same-water-bottle-pot-sheet",
+        "same-water-cup-bottle-q6",
+        "same-juice-vase-bowl-q6"
+      ]
+    },
+    {
+      "level": "בסיס",
+      "slugs": [
+        "same-water-jar-tray-sheet",
+        "same-water-bottle-pot-sheet",
+        "same-water-cup-bottle-q6",
+        "same-juice-vase-bowl-q6"
+      ]
+    },
+    {
+      "level": "ביניים",
+      "slugs": [
+        "same-water-jar-tray-sheet",
+        "same-water-bottle-pot-sheet",
+        "same-water-cup-bottle-q6",
+        "same-juice-vase-bowl-q6"
+      ]
+    },
+    {
+      "level": "יישום",
+      "slugs": [
+        "same-water-jar-tray-sheet",
+        "same-water-bottle-pot-sheet",
+        "same-water-cup-bottle-q6",
+        "same-juice-vase-bowl-q6"
+      ]
+    },
+    {
+      "level": "העמקה",
+      "slugs": [
+        "same-water-jar-tray-sheet",
+        "same-water-bottle-pot-sheet",
+        "same-water-cup-bottle-q6",
+        "same-juice-vase-bowl-q6"
+      ]
+    }
+  ]
+}
