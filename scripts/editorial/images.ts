@@ -90,7 +90,7 @@ async function reserveImage(db: PrismaClient, task: string, reserve: number) {
     const start = new Date(now.toISOString().slice(0, 10) + "T00:00:00Z");
     const [row] = await tx.$queryRaw<{ life: bigint; day: bigint }[]>`
       SELECT COALESCE(sum(COALESCE("billedMicros", "reservedMicros")),0)::bigint AS life,
-      COALESCE(sum(COALESCE("billedMicros", "reservedMicros")) FILTER (WHERE "createdAt" >= ${start}),0)::bigint AS day
+      COALESCE(sum(COALESCE("billedMicros", "reservedMicros")) FILTER (WHERE "createdAt" >= (${start}::timestamptz AT TIME ZONE 'UTC')),0)::bigint AS day
       FROM "EditorialCharge" WHERE stage = ${IMAGE_STAGE}`;
     if (Number(row.life) + reserve > imageCapMicros) throw new ProviderPause(86400000, "image-budget");
     if (Number(row.day) + reserve > imageDailyCapMicros) throw new ProviderPause(3600000, "image-daily-budget");
