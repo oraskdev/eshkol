@@ -174,5 +174,14 @@ export function calendarOutlook(dates: Period[], day: string) {
     if (start > day && (!nextStart || start < nextStart)) nextStart = start;
   });
   const next = dates.flatMap(([, start], index) => start === nextStart ? [index] : []);
-  return { active, next, nextStart };
+  let nextChange = nextStart;
+  if (active.length) {
+    const firstEnd = active.map(i => dates[i][2]).sort()[0];
+    // A period still applies on its end date. Advance in UTC across month and year boundaries.
+    const followingDay = new Date(firstEnd + "T00:00:00Z");
+    followingDay.setUTCDate(followingDay.getUTCDate() + 1);
+    const afterEnd = followingDay.toISOString().slice(0, 10);
+    if (!nextChange || afterEnd < nextChange) nextChange = afterEnd;
+  }
+  return { active, next, nextStart, nextChange };
 }
