@@ -117,3 +117,7 @@ The two graph lessons include eight independently checked problems, signed A4 an
 ## December 11 UCD spring registration
 
 Readers can jump to the previous change in the active periods on an institution calendar. The production report records the University College Dublin registration dates, the total measured against the 300-page target, A4 checks and outstanding exercise coverage. [Calendar release and acceptance report](KitaAlef-UCD-REGISTRATION-2026-12-11.md)
+
+## December 11 institutional period durations
+
+Each published institution calendar shows inclusive period lengths in calendar days. The production report records the University College Dublin teaching and examination dates, the total measured against the 300-page target, A4 checks and outstanding exercise coverage. [Calendar release and acceptance report](KitaAlef-CALENDAR-PERIOD-DURATIONS-2026-12-11.md)
