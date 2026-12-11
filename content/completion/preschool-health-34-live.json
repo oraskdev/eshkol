@@ -1,0 +1,811 @@
+{
+  "release": "a1abbe821652c23933e1b9629205e2bd69d98bbe",
+  "render": {
+    "release": "a1abbe821652c23933e1b9629205e2bd69d98bbe",
+    "id": "dep-dcdi61bm8hqs73ddvlvg",
+    "status": "live",
+    "finishedAt": "2026-12-10T22:25:18.332684Z",
+    "trigger": "new_commit"
+  },
+  "verifiedAt": "2026-12-10T22:25:33.968752+00:00",
+  "handoffPR": "https://github.com/oraskdev/eshkol/pull/286",
+  "productionPR": "https://github.com/oraskdev/eshkol/pull/288",
+  "ci": "https://github.com/oraskdev/eshkol/actions/runs/48653158012/job/149533712115",
+  "policy": "age-matched-source-v1",
+  "age": "גן 3–4",
+  "subject": "בריאות והרגלים",
+  "newWorksheets": [
+    "puppet-sink-three-stations",
+    "tissue-sink-and-snack",
+    "ask-the-quiet-puppet",
+    "my-turn-help-card",
+    "two-puppets-one-rainy-window"
+  ],
+  "ageMatchedLessons": [
+    "https://kitaalef.com/learn/feelings-faces-names",
+    "https://kitaalef.com/learn/wash-hands-twenty-seconds"
+  ],
+  "curriculumSource": [
+    {
+      "url": "https://www.gov.uk/government/publications/development-matters--2/development-matters",
+      "sha256": "466a50d3c903627af56fadb9a4a160ce62b3f6177833fe1215270446c8422310",
+      "excerpts": [
+        "talk about their feelings using words like ‘happy’, ‘sad’, ‘angry’ or ‘worried’",
+        "understand gradually how others might be feeling",
+        "be increasingly independent in meeting their own care needs, for example, brushing teeth, using the toilet, washing and drying their hands thoroughly"
+      ]
+    },
+    {
+      "url": "https://www.nhs.uk/live-well/healthy-body/best-way-to-wash-your-hands/",
+      "sha256": "c2493ee990c10267ff4c18dec63f2ab2f80bad9acacecdc53cdeed78e8dab29c",
+      "excerpts": []
+    }
+  ],
+  "independentSolutions": {
+    "checkedDistinctPrompts": 40,
+    "independentExpectedConcepts": {
+      "handwash-step-order-ta": [
+        "מרטיבים",
+        "במגבת",
+        "לשפשף",
+        "מנגבים"
+      ],
+      "handwash-when-where-ta": [
+        "מים ובסבון",
+        "לא",
+        "ברכיים",
+        "פעמיים"
+      ],
+      "handwash-bunny-mistakes-t1": [
+        "פעמיים",
+        "בין האצבעות",
+        "משפשף שוב",
+        "5 שלבים"
+      ],
+      "feelings-faces-match-n4": [
+        "שמחה",
+        "הפתעה",
+        "איך אתה מרגיש",
+        "למטה"
+      ],
+      "feelings-stories-gan-n4": [
+        "עצב או כעס",
+        "שמחה",
+        "לבקש עזרה",
+        "2"
+      ],
+      "puppet-sink-three-stations": [
+        "מרטיבה",
+        "בין האצבעות",
+        "יבשות",
+        "חסר לי סבון"
+      ],
+      "tissue-sink-and-snack": [
+        "אל הכיור",
+        "מסבנים ומשפשפים",
+        "עוצרים בכיור",
+        "מהממחטה חוזרים לכיור"
+      ],
+      "ask-the-quiet-puppet": [
+        "שמחה",
+        "איך את מרגישה",
+        "עצובה כי החבר הלך",
+        "תרצי שנצייר"
+      ],
+      "my-turn-help-card": [
+        "כועסת",
+        "לעזור לי לחכות",
+        "משאירים מרווח",
+        "שעדיין כועסת"
+      ],
+      "two-puppets-one-rainy-window": [
+        "שמחה",
+        "לשחק בחוץ בכדור",
+        "לקפוץ בשלולית",
+        "נשב יחד ליד החלון"
+      ]
+    },
+    "hygieneOrder": [
+      "wet",
+      "soap",
+      "rub",
+      "rinse",
+      "dry"
+    ],
+    "returnToSinkAfterNoseBlow": true,
+    "feelingsAssessment": "Accept self-reported feelings and reasoned observations. Facial expression alone does not identify an emotion.",
+    "tasksPerLevel": {
+      "בסיס": 10,
+      "ביניים": 10,
+      "יישום": 10,
+      "העמקה": 10
+    }
+  },
+  "publicFilters": [
+    {
+      "url": "https://kitaalef.com/worksheets?band=%D7%92%D7%9F+3%E2%80%934&subject=%D7%91%D7%A8%D7%99%D7%90%D7%95%D7%AA+%D7%95%D7%94%D7%A8%D7%92%D7%9C%D7%99%D7%9D&level=",
+      "level": "",
+      "slugs": [
+        "ask-the-quiet-puppet",
+        "feelings-faces-match-n4",
+        "feelings-stories-gan-n4",
+        "handwash-bunny-mistakes-t1",
+        "handwash-step-order-ta",
+        "handwash-when-where-ta",
+        "my-turn-help-card",
+        "puppet-sink-three-stations",
+        "tissue-sink-and-snack",
+        "two-puppets-one-rainy-window"
+      ],
+      "acceptedSlugs": [
+        "ask-the-quiet-puppet",
+        "feelings-faces-match-n4",
+        "feelings-stories-gan-n4",
+        "handwash-bunny-mistakes-t1",
+        "handwash-step-order-ta",
+        "handwash-when-where-ta",
+        "my-turn-help-card",
+        "puppet-sink-three-stations",
+        "tissue-sink-and-snack",
+        "two-puppets-one-rainy-window"
+      ]
+    },
+    {
+      "url": "https://kitaalef.com/worksheets?band=%D7%92%D7%9F+3%E2%80%934&subject=%D7%91%D7%A8%D7%99%D7%90%D7%95%D7%AA+%D7%95%D7%94%D7%A8%D7%92%D7%9C%D7%99%D7%9D&level=%D7%91%D7%A1%D7%99%D7%A1",
+      "level": "בסיס",
+      "slugs": [
+        "ask-the-quiet-puppet",
+        "feelings-faces-match-n4",
+        "feelings-stories-gan-n4",
+        "handwash-bunny-mistakes-t1",
+        "handwash-step-order-ta",
+        "handwash-when-where-ta",
+        "my-turn-help-card",
+        "puppet-sink-three-stations",
+        "tissue-sink-and-snack",
+        "two-puppets-one-rainy-window"
+      ],
+      "acceptedSlugs": [
+        "ask-the-quiet-puppet",
+        "feelings-faces-match-n4",
+        "feelings-stories-gan-n4",
+        "handwash-bunny-mistakes-t1",
+        "handwash-step-order-ta",
+        "handwash-when-where-ta",
+        "my-turn-help-card",
+        "puppet-sink-three-stations",
+        "tissue-sink-and-snack",
+        "two-puppets-one-rainy-window"
+      ]
+    },
+    {
+      "url": "https://kitaalef.com/worksheets?band=%D7%92%D7%9F+3%E2%80%934&subject=%D7%91%D7%A8%D7%99%D7%90%D7%95%D7%AA+%D7%95%D7%94%D7%A8%D7%92%D7%9C%D7%99%D7%9D&level=%D7%91%D7%99%D7%A0%D7%99%D7%99%D7%9D",
+      "level": "ביניים",
+      "slugs": [
+        "ask-the-quiet-puppet",
+        "feelings-faces-match-n4",
+        "feelings-stories-gan-n4",
+        "handwash-bunny-mistakes-t1",
+        "handwash-step-order-ta",
+        "handwash-when-where-ta",
+        "my-turn-help-card",
+        "puppet-sink-three-stations",
+        "tissue-sink-and-snack",
+        "two-puppets-one-rainy-window"
+      ],
+      "acceptedSlugs": [
+        "ask-the-quiet-puppet",
+        "feelings-faces-match-n4",
+        "feelings-stories-gan-n4",
+        "handwash-bunny-mistakes-t1",
+        "handwash-step-order-ta",
+        "handwash-when-where-ta",
+        "my-turn-help-card",
+        "puppet-sink-three-stations",
+        "tissue-sink-and-snack",
+        "two-puppets-one-rainy-window"
+      ]
+    },
+    {
+      "url": "https://kitaalef.com/worksheets?band=%D7%92%D7%9F+3%E2%80%934&subject=%D7%91%D7%A8%D7%99%D7%90%D7%95%D7%AA+%D7%95%D7%94%D7%A8%D7%92%D7%9C%D7%99%D7%9D&level=%D7%99%D7%99%D7%A9%D7%95%D7%9D",
+      "level": "יישום",
+      "slugs": [
+        "ask-the-quiet-puppet",
+        "feelings-faces-match-n4",
+        "feelings-stories-gan-n4",
+        "handwash-bunny-mistakes-t1",
+        "handwash-step-order-ta",
+        "handwash-when-where-ta",
+        "my-turn-help-card",
+        "puppet-sink-three-stations",
+        "tissue-sink-and-snack",
+        "two-puppets-one-rainy-window"
+      ],
+      "acceptedSlugs": [
+        "ask-the-quiet-puppet",
+        "feelings-faces-match-n4",
+        "feelings-stories-gan-n4",
+        "handwash-bunny-mistakes-t1",
+        "handwash-step-order-ta",
+        "handwash-when-where-ta",
+        "my-turn-help-card",
+        "puppet-sink-three-stations",
+        "tissue-sink-and-snack",
+        "two-puppets-one-rainy-window"
+      ]
+    },
+    {
+      "url": "https://kitaalef.com/worksheets?band=%D7%92%D7%9F+3%E2%80%934&subject=%D7%91%D7%A8%D7%99%D7%90%D7%95%D7%AA+%D7%95%D7%94%D7%A8%D7%92%D7%9C%D7%99%D7%9D&level=%D7%94%D7%A2%D7%9E%D7%A7%D7%94",
+      "level": "העמקה",
+      "slugs": [
+        "ask-the-quiet-puppet",
+        "feelings-faces-match-n4",
+        "feelings-stories-gan-n4",
+        "handwash-bunny-mistakes-t1",
+        "handwash-step-order-ta",
+        "handwash-when-where-ta",
+        "my-turn-help-card",
+        "puppet-sink-three-stations",
+        "tissue-sink-and-snack",
+        "two-puppets-one-rainy-window"
+      ],
+      "acceptedSlugs": [
+        "ask-the-quiet-puppet",
+        "feelings-faces-match-n4",
+        "feelings-stories-gan-n4",
+        "handwash-bunny-mistakes-t1",
+        "handwash-step-order-ta",
+        "handwash-when-where-ta",
+        "my-turn-help-card",
+        "puppet-sink-three-stations",
+        "tissue-sink-and-snack",
+        "two-puppets-one-rainy-window"
+      ]
+    }
+  ],
+  "signedPDFs": [
+    {
+      "slug": "handwash-step-order-ta",
+      "level": "מדורג",
+      "tasks": 4,
+      "pages": 2,
+      "canonical": "https://kitaalef.com/worksheets/handwash-step-order-ta",
+      "expectedConcepts": [
+        "מרטיבים",
+        "במגבת",
+        "לשפשף",
+        "מנגבים"
+      ],
+      "signedContentHash": "4fc24f54a752ce4bc25fc16aaf74451591007e083675495265808ae895d4e9d1",
+      "previewHash": "1cc7eef03ec7138e36b2a7890077ee7333658fbae4af4d7a105247c60bff818c",
+      "bodyPixelDifference": 0.454
+    },
+    {
+      "slug": "handwash-when-where-ta",
+      "level": "מדורג",
+      "tasks": 4,
+      "pages": 2,
+      "canonical": "https://kitaalef.com/worksheets/handwash-when-where-ta",
+      "expectedConcepts": [
+        "מים ובסבון",
+        "לא",
+        "ברכיים",
+        "פעמיים"
+      ],
+      "signedContentHash": "43f938c8228e535acca4839fd2cb5f4618b6d8e0b50585aa578ae770762d23a6",
+      "previewHash": "883a8f6bc3b4abcb82c0eb5cfacf6b64678f8c771695e6e7e86adda2c8679028",
+      "bodyPixelDifference": 0.455
+    },
+    {
+      "slug": "handwash-bunny-mistakes-t1",
+      "level": "מדורג",
+      "tasks": 4,
+      "pages": 2,
+      "canonical": "https://kitaalef.com/worksheets/handwash-bunny-mistakes-t1",
+      "expectedConcepts": [
+        "פעמיים",
+        "בין האצבעות",
+        "משפשף שוב",
+        "5 שלבים"
+      ],
+      "signedContentHash": "772eceba3dc1614f7c49e9c5054441e462adfaaca49460ed4fbc073e6d8d2fe7",
+      "previewHash": "6283b70f0a871cbbc3e9ccad0e18a138030919db380871917d294402da046182",
+      "bodyPixelDifference": 0.616
+    },
+    {
+      "slug": "feelings-faces-match-n4",
+      "level": "מדורג",
+      "tasks": 4,
+      "pages": 2,
+      "canonical": "https://kitaalef.com/worksheets/feelings-faces-match-n4",
+      "expectedConcepts": [
+        "שמחה",
+        "הפתעה",
+        "איך אתה מרגיש",
+        "למטה"
+      ],
+      "signedContentHash": "7ea889592d1f46b4ded4a632a020b15a1474d7f2c80ffcc42be4222f5223f1b2",
+      "previewHash": "ec9107c3f919a0f5430ba6e8f5877b11c96bc92c4ad04a3134ed0cc9ab29633d",
+      "bodyPixelDifference": 0.708
+    },
+    {
+      "slug": "feelings-stories-gan-n4",
+      "level": "מדורג",
+      "tasks": 4,
+      "pages": 2,
+      "canonical": "https://kitaalef.com/worksheets/feelings-stories-gan-n4",
+      "expectedConcepts": [
+        "עצב או כעס",
+        "שמחה",
+        "לבקש עזרה",
+        "2"
+      ],
+      "signedContentHash": "7b001f962e07540b0423c6d7675152be93b448661e92fb3ac41a8319e64eca8b",
+      "previewHash": "98f6376061c5af824d03723c5a4a6580a248d730e7c14ade77253c87affd8d33",
+      "bodyPixelDifference": 0.575
+    },
+    {
+      "slug": "puppet-sink-three-stations",
+      "level": "מדורג",
+      "tasks": 4,
+      "pages": 2,
+      "canonical": "https://kitaalef.com/worksheets/puppet-sink-three-stations",
+      "expectedConcepts": [
+        "מרטיבה",
+        "בין האצבעות",
+        "יבשות",
+        "חסר לי סבון"
+      ],
+      "signedContentHash": "3c44b0182f37f8eb8b782384ba9fb0e41ee45292220145561e04c9827cddae9e",
+      "previewHash": "a0b92499535dfd8906acdcddbfe733a5cedc52e77bd719bad2a98318f4c49e4a",
+      "bodyPixelDifference": 0.804
+    },
+    {
+      "slug": "tissue-sink-and-snack",
+      "level": "מדורג",
+      "tasks": 4,
+      "pages": 2,
+      "canonical": "https://kitaalef.com/worksheets/tissue-sink-and-snack",
+      "expectedConcepts": [
+        "אל הכיור",
+        "מסבנים ומשפשפים",
+        "עוצרים בכיור",
+        "מהממחטה חוזרים לכיור"
+      ],
+      "signedContentHash": "3ec8ef872e4ed0559de91363d3e8f09f95f1f17857550b93a673705bf898b575",
+      "previewHash": "31be7b613ef40279da602373a361f4e095f063702075d5d414daf6b4d0bca874",
+      "bodyPixelDifference": 0.768
+    },
+    {
+      "slug": "ask-the-quiet-puppet",
+      "level": "מדורג",
+      "tasks": 4,
+      "pages": 2,
+      "canonical": "https://kitaalef.com/worksheets/ask-the-quiet-puppet",
+      "expectedConcepts": [
+        "שמחה",
+        "איך את מרגישה",
+        "עצובה כי החבר הלך",
+        "תרצי שנצייר"
+      ],
+      "signedContentHash": "8b8c23df7a549301b902ac2966f807adf80488b4331ea8484752baa354b52549",
+      "previewHash": "8a5e74ea7d8f3d4caee26bc1c1b72fae429df860d0856b612f1aa125b56af926",
+      "bodyPixelDifference": 0.744
+    },
+    {
+      "slug": "my-turn-help-card",
+      "level": "מדורג",
+      "tasks": 4,
+      "pages": 2,
+      "canonical": "https://kitaalef.com/worksheets/my-turn-help-card",
+      "expectedConcepts": [
+        "כועסת",
+        "לעזור לי לחכות",
+        "משאירים מרווח",
+        "שעדיין כועסת"
+      ],
+      "signedContentHash": "a1a73b955f3d2cea6c5283ff2172e8929649a78619b90937884b80728b0521be",
+      "previewHash": "e89c0cbb88741d27ac9eb5be94dfa005e07552eec074d867d9e774e1ab2a001f",
+      "bodyPixelDifference": 0.785
+    },
+    {
+      "slug": "two-puppets-one-rainy-window",
+      "level": "מדורג",
+      "tasks": 4,
+      "pages": 2,
+      "canonical": "https://kitaalef.com/worksheets/two-puppets-one-rainy-window",
+      "expectedConcepts": [
+        "שמחה",
+        "לשחק בחוץ בכדור",
+        "לקפוץ בשלולית",
+        "נשב יחד ליד החלון"
+      ],
+      "signedContentHash": "f494dd49aa201eaafbe0ffcbf05eed1dd04ccf50c7c3f622379d44b1dbd6f25b",
+      "previewHash": "16e3580a80b8c14b83bfc60481c9cf13ed7aa0f4d19b843df469da1e92780dbe",
+      "bodyPixelDifference": 0.794
+    }
+  ],
+  "qrFooters": [
+    {
+      "url": "https://kitaalef.com/worksheets/ask-the-quiet-puppet",
+      "page": 1
+    },
+    {
+      "url": "https://kitaalef.com/worksheets/ask-the-quiet-puppet",
+      "page": 2
+    },
+    {
+      "url": "https://kitaalef.com/worksheets/feelings-faces-match-n4",
+      "page": 1
+    },
+    {
+      "url": "https://kitaalef.com/worksheets/feelings-faces-match-n4",
+      "page": 2
+    },
+    {
+      "url": "https://kitaalef.com/worksheets/feelings-stories-gan-n4",
+      "page": 1
+    },
+    {
+      "url": "https://kitaalef.com/worksheets/feelings-stories-gan-n4",
+      "page": 2
+    },
+    {
+      "url": "https://kitaalef.com/worksheets/handwash-bunny-mistakes-t1",
+      "page": 1
+    },
+    {
+      "url": "https://kitaalef.com/worksheets/handwash-bunny-mistakes-t1",
+      "page": 2
+    },
+    {
+      "url": "https://kitaalef.com/worksheets/handwash-step-order-ta",
+      "page": 1
+    },
+    {
+      "url": "https://kitaalef.com/worksheets/handwash-step-order-ta",
+      "page": 2
+    },
+    {
+      "url": "https://kitaalef.com/worksheets/handwash-when-where-ta",
+      "page": 1
+    },
+    {
+      "url": "https://kitaalef.com/worksheets/handwash-when-where-ta",
+      "page": 2
+    },
+    {
+      "url": "https://kitaalef.com/worksheets/my-turn-help-card",
+      "page": 1
+    },
+    {
+      "url": "https://kitaalef.com/worksheets/my-turn-help-card",
+      "page": 2
+    },
+    {
+      "url": "https://kitaalef.com/worksheets/puppet-sink-three-stations",
+      "page": 1
+    },
+    {
+      "url": "https://kitaalef.com/worksheets/puppet-sink-three-stations",
+      "page": 2
+    },
+    {
+      "url": "https://kitaalef.com/worksheets/tissue-sink-and-snack",
+      "page": 1
+    },
+    {
+      "url": "https://kitaalef.com/worksheets/tissue-sink-and-snack",
+      "page": 2
+    },
+    {
+      "url": "https://kitaalef.com/worksheets/two-puppets-one-rainy-window",
+      "page": 1
+    },
+    {
+      "url": "https://kitaalef.com/worksheets/two-puppets-one-rainy-window",
+      "page": 2
+    }
+  ],
+  "gates": {
+    "guest": 401,
+    "differentAccount": 403
+  },
+  "browser": [
+    {
+      "width": 320,
+      "results": 10,
+      "rtl": true,
+      "anonymousPreview": true,
+      "keyboardZoomAndFocus": true,
+      "saveRequiresAuth": true
+    },
+    {
+      "width": 390,
+      "results": 10,
+      "rtl": true,
+      "anonymousPreview": true,
+      "keyboardZoomAndFocus": true,
+      "saveRequiresAuth": true
+    },
+    {
+      "width": 430,
+      "results": 10,
+      "rtl": true,
+      "anonymousPreview": true,
+      "keyboardZoomAndFocus": true,
+      "saveRequiresAuth": true
+    },
+    {
+      "width": 768,
+      "results": 10,
+      "rtl": true,
+      "anonymousPreview": true,
+      "keyboardZoomAndFocus": true,
+      "saveRequiresAuth": true
+    },
+    {
+      "width": 1440,
+      "results": 10,
+      "rtl": true,
+      "anonymousPreview": true,
+      "keyboardZoomAndFocus": true,
+      "saveRequiresAuth": true
+    }
+  ],
+  "accessibility": {
+    "origin": "https://kitaalef.com",
+    "results": [
+      {
+        "path": "/worksheets?band=%D7%92%D7%9F+3%E2%80%934&subject=%D7%91%D7%A8%D7%99%D7%90%D7%95%D7%AA+%D7%95%D7%94%D7%A8%D7%92%D7%9C%D7%99%D7%9D",
+        "engine": {
+          "name": "axe-core",
+          "version": "4.14.1"
+        },
+        "passed": 28,
+        "violations": [],
+        "manualReview": [
+          "color-contrast",
+          "label-content-name-mismatch"
+        ]
+      },
+      {
+        "path": "/worksheets/ask-the-quiet-puppet",
+        "engine": {
+          "name": "axe-core",
+          "version": "4.14.1"
+        },
+        "passed": 26,
+        "violations": [],
+        "manualReview": [
+          "color-contrast",
+          "label-content-name-mismatch"
+        ]
+      },
+      {
+        "path": "/learn/feelings-faces-names",
+        "engine": {
+          "name": "axe-core",
+          "version": "4.14.1"
+        },
+        "passed": 26,
+        "violations": [],
+        "manualReview": [
+          "color-contrast",
+          "label-content-name-mismatch"
+        ]
+      }
+    ]
+  },
+  "previewRetry": {
+    "path": "/worksheets/ask-the-quiet-puppet",
+    "width": 320,
+    "announcedFailure": true,
+    "keyboardRetry": true,
+    "imageDimensions": [
+      839,
+      1186
+    ]
+  },
+  "installed": {
+    "release": "a1abbe821652c23933e1b9629205e2bd69d98bbe",
+    "manifestId": "https://kitaalef.com/",
+    "registration": {
+      "badgeCount": 0,
+      "fileHandlers": []
+    },
+    "pages": [
+      {
+        "name": "installed-pwa-navigation",
+        "url": "https://kitaalef.com/worksheets?band=%D7%92%D7%9F+3%E2%80%934&subject=%D7%91%D7%A8%D7%99%D7%90%D7%95%D7%AA+%D7%95%D7%94%D7%A8%D7%92%D7%9C%D7%99%D7%9D",
+        "width": 500,
+        "standalone": true
+      },
+      {
+        "name": "installed-pwa-worksheet",
+        "url": "https://kitaalef.com/worksheets/ask-the-quiet-puppet",
+        "width": 500,
+        "standalone": true
+      },
+      {
+        "name": "installed-pwa-registration",
+        "url": "https://kitaalef.com/worksheets/ask-the-quiet-puppet",
+        "width": 500,
+        "standalone": true
+      }
+    ]
+  },
+  "sitemaps": [
+    {
+      "url": "https://kitaalef.com/sitemap.xml",
+      "schema": "siteindex.xsd",
+      "result": "pass"
+    },
+    {
+      "url": "https://kitaalef.com/sitemaps/site.xml",
+      "entries": 25,
+      "result": "pass",
+      "schema": "sitemap.xsd + news + XHTML alternate links"
+    },
+    {
+      "url": "https://kitaalef.com/sitemaps/learning.xml",
+      "entries": 2011,
+      "result": "pass",
+      "schema": "sitemap.xsd + news + XHTML alternate links"
+    },
+    {
+      "url": "https://kitaalef.com/sitemaps/worksheets.xml",
+      "entries": 5634,
+      "result": "pass",
+      "schema": "sitemap.xsd + news + XHTML alternate links"
+    },
+    {
+      "url": "https://kitaalef.com/sitemaps/kindergarten.xml",
+      "entries": 402,
+      "result": "pass",
+      "schema": "sitemap.xsd + news + XHTML alternate links"
+    },
+    {
+      "url": "https://kitaalef.com/sitemaps/teachers.xml",
+      "entries": 7,
+      "result": "pass",
+      "schema": "sitemap.xsd + news + XHTML alternate links"
+    },
+    {
+      "url": "https://kitaalef.com/sitemaps/parents.xml",
+      "entries": 1,
+      "result": "pass",
+      "schema": "sitemap.xsd + news + XHTML alternate links"
+    },
+    {
+      "url": "https://kitaalef.com/sitemaps/students.xml",
+      "entries": 1,
+      "result": "pass",
+      "schema": "sitemap.xsd + news + XHTML alternate links"
+    },
+    {
+      "url": "https://kitaalef.com/sitemaps/exams.xml",
+      "entries": 2,
+      "result": "pass",
+      "schema": "sitemap.xsd + news + XHTML alternate links"
+    },
+    {
+      "url": "https://kitaalef.com/sitemaps/games.xml",
+      "entries": 32,
+      "result": "pass",
+      "schema": "sitemap.xsd + news + XHTML alternate links"
+    },
+    {
+      "url": "https://kitaalef.com/sitemaps/tools.xml",
+      "entries": 272,
+      "result": "pass",
+      "schema": "sitemap.xsd + news + XHTML alternate links"
+    },
+    {
+      "url": "https://kitaalef.com/sitemaps/calendar.xml",
+      "entries": 250,
+      "result": "pass",
+      "schema": "sitemap.xsd + news + XHTML alternate links"
+    },
+    {
+      "url": "https://kitaalef.com/sitemaps/magazine.xml",
+      "entries": 2245,
+      "result": "pass",
+      "schema": "sitemap.xsd + news + XHTML alternate links"
+    },
+    {
+      "url": "https://kitaalef.com/sitemaps/news.xml",
+      "entries": 2,
+      "result": "pass",
+      "schema": "sitemap.xsd + news + XHTML alternate links"
+    },
+    {
+      "url": "https://kitaalef.com/sitemaps/recent-news.xml",
+      "entries": 0,
+      "result": "empty news sitemap",
+      "schema": "urlset requires one URL",
+      "newestRssDate": "2026-12-04T04:30:05+00:00",
+      "providerGuidance": "https://developers.google.com/search/docs/crawling-indexing/sitemaps/news-sitemap"
+    },
+    {
+      "url": "https://kitaalef.com/sitemaps/languages.xml",
+      "entries": 6,
+      "result": "pass",
+      "schema": "sitemap.xsd + news + XHTML alternate links"
+    }
+  ],
+  "national": {
+    "total": 2548,
+    "satisfied": 1200,
+    "remaining": 1348,
+    "empty": 364
+  },
+  "eligiblePairs": 637,
+  "unionsChecked": 637,
+  "unionsAtMinimum": 324,
+  "distinctWorksheetURLs": 5532,
+  "curriculumAssessmentPairs": 2287,
+  "curriculumAssessmentList": "worksheet-coverage-matrix.json#curriculumReviewByBand",
+  "indexing": "unverified",
+  "previousFilteredHTML": {
+    "checkedAt": "2026-12-10T21:58:27.756621+00:00",
+    "release": "ad2e278a7016575c32fab0f32b11cb9fc6507fda",
+    "filters": [
+      {
+        "level": "",
+        "unique": 5,
+        "slugs": [
+          "feelings-faces-match-n4",
+          "feelings-stories-gan-n4",
+          "handwash-bunny-mistakes-t1",
+          "handwash-step-order-ta",
+          "handwash-when-where-ta"
+        ]
+      },
+      {
+        "level": "בסיס",
+        "unique": 5,
+        "slugs": [
+          "feelings-faces-match-n4",
+          "feelings-stories-gan-n4",
+          "handwash-bunny-mistakes-t1",
+          "handwash-step-order-ta",
+          "handwash-when-where-ta"
+        ]
+      },
+      {
+        "level": "ביניים",
+        "unique": 5,
+        "slugs": [
+          "feelings-faces-match-n4",
+          "feelings-stories-gan-n4",
+          "handwash-bunny-mistakes-t1",
+          "handwash-step-order-ta",
+          "handwash-when-where-ta"
+        ]
+      },
+      {
+        "level": "יישום",
+        "unique": 5,
+        "slugs": [
+          "feelings-faces-match-n4",
+          "feelings-stories-gan-n4",
+          "handwash-bunny-mistakes-t1",
+          "handwash-step-order-ta",
+          "handwash-when-where-ta"
+        ]
+      },
+      {
+        "level": "העמקה",
+        "unique": 5,
+        "slugs": [
+          "feelings-faces-match-n4",
+          "feelings-stories-gan-n4",
+          "handwash-bunny-mistakes-t1",
+          "handwash-step-order-ta",
+          "handwash-when-where-ta"
+        ]
+      }
+    ]
+  }
+}
