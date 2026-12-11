@@ -1,3 +1,4 @@
+import { ScaledGraph } from "@/components/learning/ScaledGraph";
 import { PerimeterModel } from "@/components/learning/PerimeterModel";
 import { AreaModel } from "@/components/learning/AreaModel";
 import { measurementPractice } from "@/lib/learning/measurement-practice";
@@ -87,6 +88,7 @@ export default async function ResourcePage({ params }: Props) {
         </section>
         <AreaModel slug={r.slug} />
         <PerimeterModel slug={r.slug} />
+        <ScaledGraph slug={r.slug} />
         <p>{t("קובץ ה־PDF נועד להדפסה על דף A4 וכולל עמוד הנחיות.")}</p>
         <p>
           {t("דירוג הקוראים")} ·{" "}
