@@ -1,0 +1,566 @@
+{
+  "verifiedAt": "2026-12-11T19:25:15.954123+00:00",
+  "deployment": {
+    "release": "7593a841acfcb3b799a99dd463da84e52a679ca3",
+    "id": "dep-dce4kbbtqb8s73eqdgu0",
+    "status": "live",
+    "finishedAt": "2026-12-11T19:21:15.156428Z"
+  },
+  "merge": "https://github.com/oraskdev/eshkol/pull/359",
+  "CI": "https://github.com/oraskdev/eshkol/actions/runs/48854971586/job/150230157993",
+  "unitTests": 1168,
+  "source": "https://corestandards.org/wp-content/uploads/2023/09/Math_Standards1.pdf",
+  "standards": [
+    "3.MD.D.8"
+  ],
+  "sourceSha256": "2d28ded26c7394f55525550e32bb96786da2e9a3276ccca8873e80ebcdebab11",
+  "answerDigests": {
+    "grade-three-ribbon-perimeter": [
+      "0428fd531ad3735cc31fb86e9016be5dad99ae21dcd88b630726d897c8173a8c",
+      "12bbcc1b4203758246812a063af66cb3a1bfab47d11d1c6fa4a55cdeaba64e87",
+      "ea5d505136641e3096dc4ae24ecb922659f6794e77887124989782ba0e0e09a0",
+      "e3175d2b6c7366803779d22149e864e0a6292047ca4ac94b653f3c6068b1d3dc",
+      "80741b96aab7f664d63c6e6c60c89ec573b05e2f1a0c481fb86cb93299f1b3b8",
+      "3d6444ced1cad7d2c41404ca10d6238b4643ba16adf6f586d7b6af951b04a44f",
+      "58a94fa4e43eb8f7153a5c98fbd2426f19698b0f02874a60310a07d032ea4f1a",
+      "862b0ec02b21653a2c44cd93797d08d28121a7da4e3f4fb58a3dbb1d451c16a1",
+      "9da0c58caeb1d6857de50bc81027759a91fa654a1323a6b38160e4c3b9d3d009",
+      "49cbacd87b9d38a156fcde112412bc62d88af329a4d94c73d15341c84847520f",
+      "469a5afb192eac290b27e007b7c80930ca3bf4bc5c405887b6d92233dd2c47c8",
+      "16758420186163c6850ba23d92b23b5b5cef0a96cd165d6cf0e1757bf5caa982"
+    ],
+    "grade-three-missing-side": [
+      "f879907ef6650600fd728c8328598113917022440e38ee466081ebdf9ab38640",
+      "ae2ec3f32d386c9c4dee38539dac2b5a065d2db5a25729dc0503f43f4a782f90",
+      "bd8b0d100fbc32d6b11f686504122cb370389ea2dd4cfee20f43480c774ce245",
+      "f0ae96fda7e68b7dc7f375ca5592172e94541bef6d1ec0e33c41e558e22d5c93",
+      "92f779961e3b9e61c94fefe2ee2e1df8ce3f43e0d26216d6a977739cd07378ec",
+      "39ae2a9a881c8dfdba014e7196d7a3560cb4c3fa55b02b6ce63c300f3f1c7543",
+      "7ab0d8eeb679d79ba689cf4d2f49f4f43726589b4941e04564e0ddfeb1fac7b4",
+      "118e4a943909932a410ca1bb963db6f21bea9a53047ea1885889ac9f64b13875",
+      "e387a2162b55cce1f7f20875c8e96b3bf8ce459e8ccecf7c10b8e90cda2ab0bc",
+      "577737d44ebd35d5a5c60867028d964d3f91f3d7facdb0592e5e9feccad2c48d",
+      "f03e27f52e5b12882cbe4d21ccefa9f75535244c6031e94d7fa1c855f2c0413c",
+      "3c065e254e2ae096983303d69de2346a59e76934b87ae84b7f38c57c33306370"
+    ]
+  },
+  "authenticatedPrints": [
+    {
+      "url": "https://kitaalef.com/learn/grade-three-ribbon-perimeter",
+      "authenticatedServerGrading": true,
+      "pages": 8,
+      "printBounds": [
+        {
+          "page": 1,
+          "lastBodyTextPt": 598.5,
+          "allWordsInsideA4": true
+        },
+        {
+          "page": 2,
+          "lastBodyTextPt": 529.6,
+          "allWordsInsideA4": true
+        },
+        {
+          "page": 3,
+          "lastBodyTextPt": 616.9,
+          "allWordsInsideA4": true
+        },
+        {
+          "page": 4,
+          "lastBodyTextPt": 600.6,
+          "allWordsInsideA4": true
+        },
+        {
+          "page": 5,
+          "lastBodyTextPt": 600.6,
+          "allWordsInsideA4": true
+        },
+        {
+          "page": 6,
+          "lastBodyTextPt": 630.3,
+          "allWordsInsideA4": true
+        },
+        {
+          "page": 7,
+          "lastBodyTextPt": 630.3,
+          "allWordsInsideA4": true
+        },
+        {
+          "page": 8,
+          "lastBodyTextPt": 630.3,
+          "allWordsInsideA4": true
+        }
+      ],
+      "watermarkOpacity": 0.09,
+      "watermarkRegionDifference": 3.755,
+      "verifiedPrompts": 12,
+      "verifiedSolutions": 12,
+      "anonymousDownload": 401,
+      "anonymousSignedURL": 401,
+      "firstPageWebpDifference": 1.858,
+      "pdfSHA256": "187be1880d854985518f35663ffddc9db9a9b4b7b761a4b0e989e01062e94705",
+      "previewSHA256": "3976a137d58c46b8f019e9ab800e1132f233f85a2bb1edf7857abec77c875052"
+    },
+    {
+      "url": "https://kitaalef.com/learn/grade-three-missing-side",
+      "authenticatedServerGrading": true,
+      "pages": 8,
+      "printBounds": [
+        {
+          "page": 1,
+          "lastBodyTextPt": 598.5,
+          "allWordsInsideA4": true
+        },
+        {
+          "page": 2,
+          "lastBodyTextPt": 529.6,
+          "allWordsInsideA4": true
+        },
+        {
+          "page": 3,
+          "lastBodyTextPt": 616.9,
+          "allWordsInsideA4": true
+        },
+        {
+          "page": 4,
+          "lastBodyTextPt": 600.6,
+          "allWordsInsideA4": true
+        },
+        {
+          "page": 5,
+          "lastBodyTextPt": 600.6,
+          "allWordsInsideA4": true
+        },
+        {
+          "page": 6,
+          "lastBodyTextPt": 630.3,
+          "allWordsInsideA4": true
+        },
+        {
+          "page": 7,
+          "lastBodyTextPt": 630.3,
+          "allWordsInsideA4": true
+        },
+        {
+          "page": 8,
+          "lastBodyTextPt": 630.3,
+          "allWordsInsideA4": true
+        }
+      ],
+      "watermarkOpacity": 0.09,
+      "watermarkRegionDifference": 3.601,
+      "verifiedPrompts": 12,
+      "verifiedSolutions": 12,
+      "anonymousDownload": 401,
+      "anonymousSignedURL": 401,
+      "firstPageWebpDifference": 1.796,
+      "pdfSHA256": "a90b7e1dec72ac5d99aaea825fd4c1725d177c0d30e3aea8d01e873846efc77a",
+      "previewSHA256": "1c9de20dd52e8d8e23f42306fdc542e3b6c6d4b117a7095d422fd1302ea42824"
+    }
+  ],
+  "footerQRCodes": [
+    {
+      "url": "https://kitaalef.com/learn/grade-three-missing-side",
+      "page": 1
+    },
+    {
+      "url": "https://kitaalef.com/learn/grade-three-missing-side",
+      "page": 2
+    },
+    {
+      "url": "https://kitaalef.com/learn/grade-three-missing-side",
+      "page": 3
+    },
+    {
+      "url": "https://kitaalef.com/learn/grade-three-missing-side",
+      "page": 4
+    },
+    {
+      "url": "https://kitaalef.com/learn/grade-three-missing-side",
+      "page": 5
+    },
+    {
+      "url": "https://kitaalef.com/learn/grade-three-missing-side",
+      "page": 6
+    },
+    {
+      "url": "https://kitaalef.com/learn/grade-three-missing-side",
+      "page": 7
+    },
+    {
+      "url": "https://kitaalef.com/learn/grade-three-missing-side",
+      "page": 8
+    },
+    {
+      "url": "https://kitaalef.com/learn/grade-three-ribbon-perimeter",
+      "page": 1
+    },
+    {
+      "url": "https://kitaalef.com/learn/grade-three-ribbon-perimeter",
+      "page": 2
+    },
+    {
+      "url": "https://kitaalef.com/learn/grade-three-ribbon-perimeter",
+      "page": 3
+    },
+    {
+      "url": "https://kitaalef.com/learn/grade-three-ribbon-perimeter",
+      "page": 4
+    },
+    {
+      "url": "https://kitaalef.com/learn/grade-three-ribbon-perimeter",
+      "page": 5
+    },
+    {
+      "url": "https://kitaalef.com/learn/grade-three-ribbon-perimeter",
+      "page": 6
+    },
+    {
+      "url": "https://kitaalef.com/learn/grade-three-ribbon-perimeter",
+      "page": 7
+    },
+    {
+      "url": "https://kitaalef.com/learn/grade-three-ribbon-perimeter",
+      "page": 8
+    }
+  ],
+  "liveUserInterface": {
+    "checks": [
+      {
+        "slug": "grade-three-ribbon-perimeter",
+        "width": 320,
+        "publicQuestions": 12,
+        "readableAtViewportCenter": 12
+      },
+      {
+        "slug": "grade-three-ribbon-perimeter",
+        "width": 390,
+        "publicQuestions": 12,
+        "readableAtViewportCenter": 12
+      },
+      {
+        "slug": "grade-three-ribbon-perimeter",
+        "width": 430,
+        "publicQuestions": 12,
+        "readableAtViewportCenter": 12
+      },
+      {
+        "slug": "grade-three-ribbon-perimeter",
+        "width": 768,
+        "publicQuestions": 12,
+        "readableAtViewportCenter": 12
+      },
+      {
+        "slug": "grade-three-ribbon-perimeter",
+        "width": 1440,
+        "publicQuestions": 12,
+        "readableAtViewportCenter": 12
+      },
+      {
+        "slug": "grade-three-missing-side",
+        "width": 320,
+        "publicQuestions": 12,
+        "readableAtViewportCenter": 12
+      },
+      {
+        "slug": "grade-three-missing-side",
+        "width": 390,
+        "publicQuestions": 12,
+        "readableAtViewportCenter": 12
+      },
+      {
+        "slug": "grade-three-missing-side",
+        "width": 430,
+        "publicQuestions": 12,
+        "readableAtViewportCenter": 12
+      },
+      {
+        "slug": "grade-three-missing-side",
+        "width": 768,
+        "publicQuestions": 12,
+        "readableAtViewportCenter": 12
+      },
+      {
+        "slug": "grade-three-missing-side",
+        "width": 1440,
+        "publicQuestions": 12,
+        "readableAtViewportCenter": 12
+      }
+    ],
+    "audits": [
+      {
+        "slug": "grade-three-ribbon-perimeter",
+        "passes": 4,
+        "violations": []
+      },
+      {
+        "slug": "grade-three-missing-side",
+        "passes": 4,
+        "violations": []
+      }
+    ]
+  },
+  "lessonCanonicals": [
+    "https://kitaalef.com/learn/grade-three-ribbon-perimeter",
+    "https://kitaalef.com/learn/grade-three-missing-side"
+  ],
+  "sitemaps": [
+    {
+      "url": "https://kitaalef.com/sitemap.xml",
+      "schema": "siteindex.xsd",
+      "result": "pass"
+    },
+    {
+      "url": "https://kitaalef.com/sitemaps/site.xml",
+      "entries": 25,
+      "result": "pass",
+      "schema": "sitemap.xsd + news + XHTML alternate links"
+    },
+    {
+      "url": "https://kitaalef.com/sitemaps/learning.xml",
+      "entries": 2021,
+      "result": "pass",
+      "schema": "sitemap.xsd + news + XHTML alternate links"
+    },
+    {
+      "url": "https://kitaalef.com/sitemaps/worksheets.xml",
+      "entries": 5667,
+      "result": "pass",
+      "schema": "sitemap.xsd + news + XHTML alternate links"
+    },
+    {
+      "url": "https://kitaalef.com/sitemaps/kindergarten.xml",
+      "entries": 402,
+      "result": "pass",
+      "schema": "sitemap.xsd + news + XHTML alternate links"
+    },
+    {
+      "url": "https://kitaalef.com/sitemaps/teachers.xml",
+      "entries": 7,
+      "result": "pass",
+      "schema": "sitemap.xsd + news + XHTML alternate links"
+    },
+    {
+      "url": "https://kitaalef.com/sitemaps/parents.xml",
+      "entries": 1,
+      "result": "pass",
+      "schema": "sitemap.xsd + news + XHTML alternate links"
+    },
+    {
+      "url": "https://kitaalef.com/sitemaps/students.xml",
+      "entries": 1,
+      "result": "pass",
+      "schema": "sitemap.xsd + news + XHTML alternate links"
+    },
+    {
+      "url": "https://kitaalef.com/sitemaps/exams.xml",
+      "entries": 2,
+      "result": "pass",
+      "schema": "sitemap.xsd + news + XHTML alternate links"
+    },
+    {
+      "url": "https://kitaalef.com/sitemaps/games.xml",
+      "entries": 32,
+      "result": "pass",
+      "schema": "sitemap.xsd + news + XHTML alternate links"
+    },
+    {
+      "url": "https://kitaalef.com/sitemaps/tools.xml",
+      "entries": 272,
+      "result": "pass",
+      "schema": "sitemap.xsd + news + XHTML alternate links"
+    },
+    {
+      "url": "https://kitaalef.com/sitemaps/calendar.xml",
+      "entries": 272,
+      "result": "pass",
+      "schema": "sitemap.xsd + news + XHTML alternate links"
+    },
+    {
+      "url": "https://kitaalef.com/sitemaps/magazine.xml",
+      "entries": 2246,
+      "result": "pass",
+      "schema": "sitemap.xsd + news + XHTML alternate links"
+    },
+    {
+      "url": "https://kitaalef.com/sitemaps/news.xml",
+      "entries": 3,
+      "result": "pass",
+      "schema": "sitemap.xsd + news + XHTML alternate links"
+    },
+    {
+      "url": "https://kitaalef.com/sitemaps/recent-news.xml",
+      "entries": 1,
+      "result": "pass",
+      "schema": "sitemap.xsd + news + XHTML alternate links"
+    },
+    {
+      "url": "https://kitaalef.com/sitemaps/languages.xml",
+      "entries": 6,
+      "result": "pass",
+      "schema": "sitemap.xsd + news + XHTML alternate links"
+    }
+  ],
+  "liveGuestChecks": {
+    "/admin/analytics/search": {
+      "http": 307,
+      "access": "sign-in required"
+    },
+    "/admin/growth": {
+      "http": 307,
+      "access": "sign-in required"
+    },
+    "/admin/growth/export": {
+      "http": 307,
+      "access": "sign-in required"
+    },
+    "/admin/growth/operations": {
+      "http": 307,
+      "access": "sign-in required"
+    },
+    "/admin/growth/previews": {
+      "http": 307,
+      "access": "sign-in required"
+    },
+    "/admin/growth/export?report=previews": {
+      "http": 307,
+      "access": "sign-in required"
+    },
+    "/api/editorial/progress": {
+      "http": 200,
+      "release": "7593a841acfcb3b799a99dd463da84e52a679ca3",
+      "privateFieldsAbsent": true
+    },
+    "/api/health": {
+      "http": 200
+    },
+    "/robots.txt": {
+      "http": 200
+    },
+    "/rss/news.xml": {
+      "http": 200,
+      "bodyType": "application/xml; charset=utf-8"
+    },
+    "/rss/magazine.xml": {
+      "http": 200,
+      "bodyType": "application/xml; charset=utf-8"
+    },
+    "googlePropertyFile": {
+      "http": 200,
+      "matchesPublishedVerificationFile": true,
+      "urlIndexing": "unverified"
+    },
+    "indexNowOwnershipFile": {
+      "http": 200,
+      "matchesPublishedVerificationFile": true,
+      "urlIndexing": "unverified"
+    }
+  },
+  "liveLearnerChecks": {
+    "context": "ordinary signed-in learning QA account",
+    "status": {
+      "/admin/growth": {
+        "http": 307,
+        "loginRequired": true
+      },
+      "/admin/growth/export?report=previews": {
+        "http": 307,
+        "loginRequired": true
+      }
+    }
+  },
+  "isolatedRoleChecks": {
+    "roles": {
+      "guest": [
+        307,
+        307
+      ],
+      "classroom": [
+        404,
+        403
+      ],
+      "super": [
+        200,
+        200
+      ]
+    },
+    "widths": [
+      320,
+      390,
+      430,
+      768,
+      1440
+    ],
+    "privateSuppressed": true,
+    "providerAttribution": true
+  },
+  "liveMobileApp": {
+    "mobileWidth": 390,
+    "manifestDisplay": "standalone",
+    "serviceWorkerControlled": true,
+    "offlineFallback": true,
+    "restoredLesson": true,
+    "privateDataAbsentFromCache": true
+  },
+  "verifiedDateModified": "2026-12-11",
+  "before": {
+    "guides": 2238,
+    "lessons": 2020,
+    "worksheets": 5563,
+    "workedExercises": 2089,
+    "detailedExplanations": 1012,
+    "calendarAndInstitutionPages": 271,
+    "games": 31,
+    "toolsAndGames": 301,
+    "calendarPages": 271,
+    "institutions": 56,
+    "healthyNewsSources": 116,
+    "publicPagesExcludingNews": 10412,
+    "reviewedIntents": 824,
+    "reviewedPhrases": 4739
+  },
+  "accepted": {
+    "guides": 2238,
+    "lessons": 2020,
+    "worksheets": 5563,
+    "workedExercises": 2105,
+    "detailedExplanations": 1012,
+    "calendarAndInstitutionPages": 271,
+    "games": 31,
+    "toolsAndGames": 301,
+    "calendarPages": 271,
+    "institutions": 56,
+    "healthyNewsSources": 116,
+    "publicPagesExcludingNews": 10412,
+    "reviewedIntents": 824,
+    "reviewedPhrases": 4739
+  },
+  "remaining": {
+    "guides": 0,
+    "lessons": 0,
+    "worksheets": 0,
+    "toolsAndGames": 0,
+    "games": 0,
+    "calendarPages": 0,
+    "institutions": 0,
+    "healthyNewsSources": 0,
+    "publicPagesExcludingNews": 0,
+    "reviewedIntents": 0,
+    "reviewedPhrases": 0,
+    "workedExercises": 47895,
+    "detailedExplanations": 0,
+    "calendarAndInstitutionPages": 29
+  },
+  "worksheetCoverage": {
+    "eligibleCoverage": {
+      "total": 2548,
+      "satisfied": 1216,
+      "remaining": 1332,
+      "empty": 364
+    },
+    "eligiblePairCount": 637,
+    "minimum": 10,
+    "coveragePolicy": "age-matched-source-v1"
+  },
+  "searchIndexing": "unverified"
+}
