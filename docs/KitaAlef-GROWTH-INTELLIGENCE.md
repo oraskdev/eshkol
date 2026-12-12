@@ -185,3 +185,7 @@ Two linked Hebrew lessons use interactive number lines to teach equivalence and 
 ## December 12 fraction group challenges
 
 The daily traffic chart distinguishes incomplete dates, gaps and suppressed groups. Two linked lessons explore a fraction of a set and how to reconstruct the whole. Each lesson adds twelve original problems and a printable answer key. [Release, print checks and current inventory](KitaAlef-FRACTION-GROUPS-2026-12-12.md)
+
+## December 12 fraction strip challenges
+
+National traffic exports now apply the chart’s small-group rule, distinguish missing days and flag partial days. Two linked lessons teach mixed numbers and adding fractions with unlike denominators. [Release, print checks and current inventory](KitaAlef-FRACTION-STRIPS-2026-12-12.md)
