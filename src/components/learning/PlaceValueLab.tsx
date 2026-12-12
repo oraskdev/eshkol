@@ -12,7 +12,7 @@ function Places({value}: {value: number}) {
   const cells = String(value).padStart(6,"0");
   return <div dir="ltr" style={{display:"grid",gridTemplateColumns:"repeat(6,minmax(0,1fr))",textAlign:"center",gap:2}}>
     {digits.map((name,i)=><div key={name} style={{background:i<3?"#e6f2ff":"#d5f4ee",color:"#12365d",borderInlineEnd:i===2?"2px solid #12365d":"none"}}>
-      <div style={{fontSize:".72rem",paddingBlock:5}}>{name}</div>
+      <div style={{fontSize:"clamp(0.64rem, 3.2vw, 0.84rem)",paddingBlock:5}}>{name}</div>
       <strong style={{display:"block",fontSize:"1.25rem"}}>{cells[i]}</strong>
     </div>)}
   </div>;
@@ -38,7 +38,7 @@ export function PlaceValueLab({round}: {round: boolean}) {
       </label>)}
     </fieldset>
     {round ? <>
-      <svg viewBox="0 0 320 96" aria-hidden="true" dir="ltr">
+      <svg viewBox="0 0 320 96" aria-hidden="true" direction="ltr">
         <path d="M24 50H296" stroke="#163b62" strokeWidth={3}/>
         {Array.from({length:11},(_,i)=><path key={i} d={`M${24+i*27.2} 43v14`} stroke="#163b62" strokeWidth="2"/>)}
         <g fill="#163b62" fontSize="18" textAnchor="middle">
