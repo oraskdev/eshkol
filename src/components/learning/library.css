@@ -367,3 +367,13 @@
 .clock-reading summary { padding: .8rem; border: 1px solid currentColor; border-radius: .65rem; cursor: pointer; font-weight: 700; }
 .clock-reading summary:focus-visible { outline: 3px solid currentColor; outline-offset: 3px; }
 .clock-reading bdi { font-weight: 700; font-variant-numeric: tabular-nums; }
+
+.length-explorer fieldset { border: 0; padding: 0; margin: 1rem 0; min-width: 0; }
+.length-explorer legend { font-weight: 700; margin-bottom: .5rem; }
+.length-explorer label { display: inline-flex; align-items: center; justify-content: center; gap: .35rem; min-width: 3.6rem; min-height: 2.8rem; margin-inline-end: .4rem; cursor: pointer; border: 1px solid currentColor; border-radius: .6rem; }
+.length-explorer input[type=radio] { width: 1.1rem; height: 1.1rem; margin: 0; accent-color: #12575c; }
+.length-explorer label:has(:checked) { background: #d9f5ef; color: #103e43; font-weight: 700; }
+.length-explorer label:focus-within, .length-explorer summary:focus-visible { outline: 3px solid currentColor; outline-offset: 2px; }
+.length-explorer svg { display: block; width: min(100%, 30rem); margin: 0 auto; background: #fff; border-radius: .5rem; }
+.length-explorer summary { padding-block: .8rem; font-weight: 700; cursor: pointer; }
+.length-explorer details { margin-bottom: .6rem; }

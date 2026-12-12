@@ -1,3 +1,5 @@
+import { workedTaskDigest } from "../src/lib/editorial/verified-worksheet-tasks";
+import lengthChecks from "../content/completion/scale-practice-answers.json";
 import { expect, it } from "vitest";
 import { evaluateTool, findTool } from "../src/lib/learning/tool-catalog";
 import { measurementPractice } from "../src/lib/learning/measurement-practice";
@@ -27,10 +29,24 @@ it("recovers the twelve measurement answers from the given quantities", () => {
 it("checks length units, uncovered intervals, overlaps and reversed ruler readings", () => {
   expect(measurementPractice("grade-one-repeat-a-length-unit").map(row => row.answer)).toEqual([
     (4 * 2) + " משבצות", (5 + 1) + " כרטיסים", (3 * 3 - 1) + " משבצות", (6 / 2) + " כרטיסים גדולים",
+    (7 - 3) + " כרטיסים", (10 / 2) + " פעמים", (6 - 4) + " עלים", (3 + 2) + " כרטיסים קצרים",
+    (4 + 1) + " נקודות", (8 - 2 * 3) + " משבצות", (4 + 4) + " קוביות", (3 * 2) + " כרטיסים",
   ]);
   expect(measurementPractice("offset-ruler-length").map(row => row.answer)).toEqual([
     (11 - 4) + " ס״מ", "סימון " + (6 + 12 - 15), ((12 - 2) - (16 - 8)) + " ס״מ", ((17 - 8) - (8 - 3)) + " ס״מ",
+    "סימון " + (7 + 9), "סימון " + (13 - 4),
+    "הקיסם של יוסף ארוך ב־" + ((9 - 2) - (14 - 8)) + " ס״מ", "סימון " + (5 + 19) / 2,
+    (16 - 4 - 1) + " קווים", ((10 - 3) + (15 - 8) - (10 - 8)) + " ס״מ",
+    (2 * (12 - 2) + (7 - 2)) + " ס״מ", "סימונים " + [1, 2].map(i => 6 + i * (18 - 6) / 3).join(" ו־"),
   ]);
+});
+
+it("matches the checked length prompts, explanations and answers in print order", () => {
+  for (const slug of ["grade-one-repeat-a-length-unit", "offset-ruler-length"] as const) {
+    const rows = measurementPractice(slug);
+    expect(new Set(rows.map(r => r.prompt)).size).toBe(12);
+    expect(rows.map(row => ({ sha256: workedTaskDigest(row), answer: row.answer }))).toEqual(lengthChecks[slug]);
+  }
 });
 
 it("slides either end of the strip while preserving orientation and length", () => {
