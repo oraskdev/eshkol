@@ -1,3 +1,4 @@
+import { MeasureLab } from "@/components/learning/MeasureLab";
 import { LengthExplorer } from "@/components/learning/LengthExplorer";
 import { ClockReading } from "@/components/learning/ClockReading";
 import { scaledGraph } from "@/lib/learning/scaled-graphs";
@@ -92,6 +93,9 @@ export default async function ResourcePage({ params }: Props) {
         </section>
         <AreaModel slug={r.slug} />
         <ClockReading slug={r.slug} />
+        {(r.slug === "mass-without-container" || r.slug === "graduated-jug-intervals") && (
+          <MeasureLab key={r.slug} jug={r.slug === "graduated-jug-intervals"} />
+        )}
         {(r.slug === "grade-one-repeat-a-length-unit" || r.slug === "offset-ruler-length") && (
           <LengthExplorer key={r.slug} ruler={r.slug === "offset-ruler-length"} />
         )}
