@@ -1,7 +1,15 @@
 import { accessToken } from "../gsc/client";
 import { parseServiceAccount } from "../gsc/config";
 
-type Report = { state: "ok"; activeUsers: number; views: number; timeZone?: string; sampled?: true; thresholded?: true }
+import { MIN_DAILY_VISITORS } from "./traffic-days";
+
+type Counts = { activeUsers: number; views: number };
+export type GaDay = { date: string } & (
+  | { state: "visible"; counts: Counts }
+  | { state: "suppressed" | "missing" }
+);
+
+type Report = { state: "ok"; totals: Counts | null; daily: GaDay[] | null; timeZone?: string; sampled?: true; thresholded?: true }
   | { state: "api-disabled"; projectNumber?: string }
   | { state: "property" | "credentials" | "permission" | "unavailable" };
 
@@ -12,10 +20,14 @@ export async function readGa4Report(first: string, last: string): Promise<Report
   if (!account) return { state: "credentials" };
   try {
     const token = await accessToken(account, fetch, Date.now(), "https://www.googleapis.com/auth/analytics.readonly");
-    const result = await fetch("https://analyticsdata.googleapis.com/v1beta/properties/" + property + ":runReport", {
+    const query = {
+      dateRanges: [{ startDate: first, endDate: last }],
+      metrics: [{ name: "activeUsers" }, { name: "screenPageViews" }],
+    };
+    // Ask for the unique period population separately. Daily audiences overlap.
+    const result = await fetch("https://analyticsdata.googleapis.com/v1beta/properties/" + property + ":batchRunReports", {
       method: "POST", headers: { Authorization: "Bearer " + token, "Content-Type": "application/json" },
-      body: JSON.stringify({ dateRanges: [{ startDate: first, endDate: last }],
-        metrics: [{ name: "activeUsers" }, { name: "screenPageViews" }] }),
+      body: JSON.stringify({ requests: [query, { ...query, dimensions: [{ name: "date" }] }] }),
       redirect: "error", cache: "no-store", signal: AbortSignal.timeout(8000),
     });
     if ([401, 403].includes(result.status)) {
@@ -30,16 +42,21 @@ export async function readGa4Report(first: string, last: string): Promise<Report
       return project ? { state: "api-disabled", projectNumber: project[1] } : { state: "api-disabled" };
     }
     if (!result.ok) return { state: "unavailable" };
-    const report = await result.json();
-    const values = report.rows?.[0]?.metricValues;
-    if (!Array.isArray(values) || values.length !== 2 ||
-      !values.every(v => typeof v?.value === "string" && /^\d+$/.test(v.value) && Number.isSafeInteger(Number(v.value)))) {
-      return { state: "unavailable" };
-    }
-    return { state: "ok", activeUsers: Number(values[0].value), views: Number(values[1].value),
-      ...(report.metadata?.subjectToThresholding === true ? { thresholded: true } : {}),
-      ...(Array.isArray(report.metadata?.samplingMetadatas) && report.metadata.samplingMetadatas.length > 0 ? { sampled: true } : {}),
-      timeZone: typeof report.metadata?.timeZone === "string" ? report.metadata.timeZone : undefined };
+    const { reports } = await result.json();
+    if (!Array.isArray(reports) || reports.length !== 2) return { state: "unavailable" };
+    const [period, breakdown] = reports;
+    const totals = period?.rows?.length === 1 && !period.rows[0]?.dimensionValues?.length
+      ? readCounts(period.rows[0]?.metricValues) : null;
+    if (!totals) return { state: "unavailable" };
+    const zone = period.metadata?.timeZone;
+    const daily = breakdown?.metadata?.timeZone && zone !== breakdown.metadata.timeZone
+      ? null : dailyCounts(breakdown?.rows, first, last);
+    // An exact total minus all visible dates could disclose a small day's traffic.
+    const hideTotal = privateCounts(totals) || daily?.some(d => d.state === "suppressed");
+    return { state: "ok", totals: hideTotal ? null : totals, daily,
+      ...(reports.some(r => r?.metadata?.subjectToThresholding === true) ? { thresholded: true } : {}),
+      ...(reports.some(r => Array.isArray(r?.metadata?.samplingMetadatas) && r.metadata.samplingMetadatas.length) ? { sampled: true } : {}),
+      timeZone: typeof zone === "string" ? zone : undefined };
   } catch {
     return { state: "unavailable" };
   }
@@ -57,4 +74,35 @@ export function ga4EndDay(last: string, checkedAt: string, timeZone?: string) {
   } catch {
     return "unknown";
   }
+}
+
+function readCounts(values: unknown): Counts | null {
+  if (!Array.isArray(values) || values.length !== 2 ||
+    !values.every(v => typeof v?.value === "string" && /^\d+$/.test(v.value) && Number.isSafeInteger(Number(v.value)))) return null;
+  return { activeUsers: Number(values[0].value), views: Number(values[1].value) };
+}
+
+function privateCounts({ activeUsers, views }: Counts) {
+  return (activeUsers < MIN_DAILY_VISITORS && (activeUsers > 0 || views > 0)) ||
+    (views > 0 && views < MIN_DAILY_VISITORS);
+}
+
+function dailyCounts(rows: unknown, first: string, last: string): GaDay[] | null {
+  if (!Array.isArray(rows) || rows.length === 0) return null;
+  const observed = new Map<string, GaDay>();
+  for (const row of rows) {
+    const raw = row?.dimensionValues?.[0]?.value;
+    const counts = readCounts(row?.metricValues);
+    if (!counts || row.dimensionValues?.length !== 1 || typeof raw !== "string" || !/^\d{8}$/.test(raw)) return null;
+    const date = raw.slice(0, 4) + "-" + raw.slice(4, 6) + "-" + raw.slice(6);
+    if (date < first || date > last || observed.has(date) || !Number.isFinite(Date.parse(date)) ||
+        new Date(date).toISOString().slice(0, 10) !== date) return null;
+    observed.set(date, privateCounts(counts) ? { date, state: "suppressed" } : { date, state: "visible", counts });
+  }
+  const days: GaDay[] = [];
+  for (let t = Date.parse(first); t <= Date.parse(last); t += 86400000) {
+    const date = new Date(t).toISOString().slice(0, 10);
+    days.push(observed.get(date) ?? { date, state: "missing" });
+  }
+  return days;
 }
