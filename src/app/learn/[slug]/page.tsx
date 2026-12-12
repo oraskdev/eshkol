@@ -31,6 +31,7 @@ import { SortingLab } from "@/components/learning/SortingLab";
 import { lessonNeighbours } from "@/lib/learning/lesson-neighbours";
 import { actions, allResources, findResource } from "@/lib/learning/catalog";
 import { publicMetadata, SITE } from "@/lib/public-site";
+import { lessonBreadcrumbs, lessonDescription, lessonTitle } from "@/lib/learning/lesson-seo";
 import { allWorksheets } from "@/lib/learning/worksheet-catalog";
 import { prisma } from "@/lib/db";
 import { getT, translatorFor } from "@/lib/i18n/server";
@@ -40,10 +41,11 @@ type Props = { params: Promise<{ slug: string }> };
 export async function generateMetadata({ params }: Props) {
   const r = findResource((await params).slug);
   if (!r) notFound();
+  const lang = r.lang ?? "he";
   const meta = publicMetadata(
     "/learn/" + r.slug,
-    r.title + " · " + (r.lang ? translatorFor(r.lang)(r.subject) : r.subject) + " | KitaAlef",
-    r.intro,
+    lessonTitle(r, r.lang ? translatorFor(r.lang)(r.subject) : r.subject, lang),
+    lessonDescription(r, lang),
   );
   return r.lang ? { ...meta, openGraph: { ...meta.openGraph, locale: OG_LOCALE[r.lang] } } : meta;
 }
@@ -73,6 +75,9 @@ export default async function ResourcePage({ params }: Props) {
     inLanguage: r.lang ?? "he",
     educationalLevel: r.band,
     teaches: r.subject,
+    learningResourceType: "lesson",
+    isAccessibleForFree: true,
+    publisher: { "@type": "Organization", name: "KitaAlef", url: SITE },
     ...(revised ? { dateModified: revised } : {}),
     ...(r.sourceGuide
       ? { isBasedOn: SITE + "/magazine/" + r.sourceGuide.slug }
@@ -85,6 +90,12 @@ export default async function ResourcePage({ params }: Props) {
         <script
           type="application/ld+json"
           dangerouslySetInnerHTML={{ __html: JSON.stringify(schema) }}
+        />
+        <script
+          type="application/ld+json"
+          dangerouslySetInnerHTML={{
+            __html: JSON.stringify(lessonBreadcrumbs(SITE, r.slug, r.title, t("בית"), t("ספריית הלמידה"))),
+          }}
         />
         <nav aria-label={t("נתיב ניווט")}>
           <Link href="/">{t("בית")}</Link> / <Link href="/learn">{t("ספריית הלמידה")}</Link>
