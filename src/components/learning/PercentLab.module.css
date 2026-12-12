@@ -1,0 +1,18 @@
+.lab { margin-block:1.5rem; padding:clamp(.85rem,3vw,1.5rem); background:#f5fafb; color:#143456; border:1px solid #c5dae3; border-radius:1rem }
+.lab h2 { margin-top:0 }
+.lab label { font-weight:700 }
+.lab input { margin:0; display:block; height:44px; width:100%; accent-color:#00625c; cursor:pointer }
+.lab :focus-visible { outline:3px solid #884499; outline-offset:3px }
+.blocks { display:grid; grid-template-columns:repeat(10,1fr); gap:.25rem; direction:ltr }
+.blocks span { height:1.1rem; border-radius:.25rem }
+.on { background:#00625c }
+.off { border:1px solid #874513; background:repeating-linear-gradient(135deg,#fff5e1 0 4px,#b55c1b 4px 6px) }
+.axis { position:relative; margin:1rem .55rem; height:.75rem; background:#d7e5ed; border-radius:.3rem }
+.axis::before { position:absolute; left:50%; transform:translateX(-50%); top:-.5rem; height:1.75rem; width:3px; background:#143456; content:"" }
+.axis span { position:absolute; height:100%; background:#96501b }
+.axis i { position:absolute; top:50%; transform:translate(-50%,-50%); width:1.1rem; height:1.1rem; border:2px solid white; background:#00625c; border-radius:50% }
+.lab output { display:grid; gap:.4rem; margin-block:1.2rem; padding:.85rem; background:#e1eef7; border-radius:.65rem }
+.actions { display:flex; flex-wrap:wrap; gap:.6rem }
+.actions button { font:inherit; font-weight:700; color:#153958; background:white; border:1px solid #477590; padding:.45rem .8rem; min-height:44px; border-radius:.65rem; cursor:pointer }
+.lab output strong { display:flex; flex-wrap:wrap; gap:.15rem .45rem; align-items:baseline }
+.lab output bdi { display:inline-block; text-align:left }
