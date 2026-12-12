@@ -13,7 +13,7 @@ const trees = [
 const product = (values: number[]) => values.reduce((a,b) => a*b, 1);
 const roots = trees.map(([left,right]) => product(left)*product(right));
 
-function Screen({ stage }: { stage: number }) {
+function SieveSteps({ stage }: { stage: number }) {
   const divisors = stages.slice(0, stage+1);
   const remains = grid.filter(n => n > 1 && !divisors.some(d => n > d && n%d === 0));
   return <>
@@ -51,8 +51,11 @@ function FactorSteps({ choice }: { choice: number }) {
           {factors.length===1 ? <div dir="rtl">ראשוני</div> : <div>↓<br/>{factors.join(" × ")}</div>}
         </div>)}
       </div>
-      <p>{choice===0 ? "שבע כבר ראשוני. רק את ארבע צריך לפצל." :
-        "את שני הענפים ממשיכים לפרק. סופרים גם גורמים שחוזרים יותר מפעם אחת."}</p>
+      <p>{branches.filter(factors=>factors.length===1).map(factors=>
+        <span key={product(factors)}>{product(factors)} כבר ראשוני ולכן אין מפצלים אותו. </span>
+      )}{branches.filter(factors=>factors.length>1).map(factors=>
+        <span key={product(factors)}>מפרקים את {product(factors)} ל־{factors.length} גורמים ראשוניים. </span>
+      )}סופרים גם גורמים שחוזרים יותר מפעם אחת.</p>
       <p>בדיקת העלים <bdi dir="ltr">{branches.flat().join(" × ")} = {roots[choice]}</bdi></p>
     </details>
   </>;
@@ -71,7 +74,7 @@ export function PrimeLab({ sieve }: { sieve: boolean }) {
         {n}
       </label>)}
     </fieldset>
-    {sieve ? <Screen stage={choice}/> : <FactorSteps choice={choice}/>}
+    {sieve ? <SieveSteps stage={choice}/> : <FactorSteps choice={choice}/>}
     <p>{sieve ? <Link href="/learn/prime-factor-tree">כיצד מפרקים מספר שנמחק בנפה?</Link> :
       <Link href="/learn/sieve-primes-to-fifty">איך מזהים את הראשוניים בלוח עד חמישים?</Link>}</p>
     <a href="https://corestandards.org/wp-content/uploads/2023/09/Math_Standards1.pdf#page=29">יעד הלמידה בגורמים ובראשוניים (באנגלית)</a>
