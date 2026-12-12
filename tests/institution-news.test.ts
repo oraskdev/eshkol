@@ -460,3 +460,23 @@ it("joins topical records to their own holds without logging titles, keys or raw
     topical: 0, topicalHeld: 0, topicalUnattempted: 0, topicalOtherState: 0,
   });
 });
+
+it("uses only the Geographical Association post widget, never the related-story cards", () => {
+  const address = "https://geography.org.uk/teaching-maps/";
+  const headline = article.slice(0, article.indexOf("<article>")).replace(url, address) + "<h1>" + title + "</h1>";
+  const card = "<article>" + paragraphs.map(p=>"<p>Related card " + p + "</p>").join("") + "</article>";
+  const widget = '<div data-widget_type="theme-post-content.default"><div><div>' +
+    paragraphs.map(p=>"<p>" + p + "</p>").join("") + "</div></div></div>";
+  const evidence = (html: string) => institutionEvidence(address, title, when, headline + html);
+  const result = evidence(card + widget + card);
+  expect(result?.excerpts).toEqual(paragraphs);
+  expect(evidence(widget)?.version).toBe(result?.version);
+  expect(evidence(widget.replace("paper town", "printed city"))?.version).not.toBe(result?.version);
+  expect(evidence(card)).toBeNull();
+  expect(evidence(widget + widget)).toBeNull();
+  expect(evidence(widget.slice(0, -6) + card)).toBeNull();
+  expect(evidence("<script>" + widget + "</script>" + card)).toBeNull();
+  expect(evidence(widget.replace(paragraphs[1], "") + card)).toBeNull();
+  expect(evidence(widget.replace("paper town", "contact@example.org"))).toBeNull();
+  expect(institutionEvidence(address, title, "2037-05-01", headline + widget)).toBeNull();
+});

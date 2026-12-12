@@ -176,6 +176,28 @@ export function schemeless<T extends string | null | undefined>(declared: T, url
   const value = declared.trim();
   return (value.toLowerCase().startsWith(host + "/") ? "https://" + value : declared) as T;
 }
+// The Geographical Association puts the story inside an Elementor widget.
+// Its <article> tags are cards for *other* stories. Never use them as evidence.
+function geographyPost(raw: string) {
+  const page = raw.replace(/<!--[^]*?-->|<(script|style|template)\b[^>]*>[^]*?<\/\1\s*>/gi, "");
+  let depth = 0;
+  let start = -1;
+  let content: string | undefined;
+  for (const match of page.matchAll(/<\/?div\b[^>]*>/gi)) {
+    const tag = match[0];
+    if (tag.startsWith("</")) {
+      if (depth > 0 && --depth === 0) content = page.slice(start, match.index);
+    } else if (attribute(tag, "data-widget_type") === "theme-post-content.default") {
+      if (start !== -1) return; // Ambiguous main story.
+      start = match.index + tag.length;
+      depth = 1;
+    } else if (depth > 0) {
+      depth++;
+    }
+  }
+  if (content && !/<(?:article|aside|nav)\b/i.test(content)) return content;
+}
+
 export function institutionEvidence(
   url: string,
   title: string,
@@ -198,10 +220,11 @@ export function institutionEvidence(
         : null,
     url,
   );
-  const body =
-    raw.match(/<article\b[^>]*>([^]*?)<\/article>/i)?.[1] ??
-    raw.match(/<main\b[^>]*>([^]*?)<\/main>/i)?.[1] ??
-    raw.match(/<body\b[^>]*>([^]*?)<\/body>/i)?.[1];
+  const body = URL.canParse(url) && new URL(url).origin === "https://geography.org.uk"
+    ? geographyPost(raw)
+    : (raw.match(/<article\b[^>]*>([^]*?)<\/article>/i)?.[1] ??
+       raw.match(/<main\b[^>]*>([^]*?)<\/main>/i)?.[1] ??
+       raw.match(/<body\b[^>]*>([^]*?)<\/body>/i)?.[1]);
   if (
     !body ||
     (declared !== null && !sameArticleUrl(declared, url)) ||
