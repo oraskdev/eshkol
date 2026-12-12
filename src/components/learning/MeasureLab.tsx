@@ -14,7 +14,7 @@ function Jug({ volume }: { volume: number }) {
       {Array.from({ length: 21 }, (_, i) => (
         <g key={i} transform={`translate(80 ${228 - i * 10})`}>
           <path d={i % 4 ? "M0 0 h12" : "M0 0 h30"} stroke="#112b40" strokeWidth="2" />
-          {i % 4 === 0 && <text x="-9" y="5" textAnchor="end" fontSize="16" fill="#112b40">{i * 25}</text>}
+          {i % 4 === 0 && <text x="-19" y="5" textAnchor="end" fontSize="16" fill="#112b40">{i * 25}</text>}
         </g>
       ))}
     </svg>
