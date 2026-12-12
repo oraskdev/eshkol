@@ -1,6 +1,6 @@
 import { expect, it } from "vitest";
 import { growthPeriod } from "../src/lib/growth/period";
-import { trafficDays } from "../src/lib/growth/traffic-days";
+import { dailyTrafficRows, trafficDays } from "../src/lib/growth/traffic-days";
 
 const now = new Date("2026-03-02T08:00:00Z");
 const range = growthPeriod({from:"2026-02-26", to:"2026-03-02"}, now);
@@ -24,4 +24,16 @@ it("requires at least two visible complete days and never treats a gap as zero",
   expect(trafficDays(yesterday, [count("2026-03-01",37)]).peaks).toEqual([]);
   expect(trafficDays(yesterday, []).days[0]).toMatchObject({views:null,partial:false});
   expect(trafficDays(growthPeriod({d:"1"},now), []).days[0].partial).toBe(true);
+});
+
+it("exports the same UTC slots as the chart, including gaps but no small counts", () => {
+  expect(dailyTrafficRows(range, [
+    count("2026-02-26", 23, 4), count("2026-03-01", 7), count("2026-03-02", 6, 2),
+  ])).toEqual([
+    ["daily","2026-02-26","","",5,"suppressed","closed"],
+    ["daily","2026-02-27","","",5,"missing","closed"],
+    ["daily","2026-02-28","","",5,"missing","closed"],
+    ["daily","2026-03-01",7,5,5,"visible","closed"],
+    ["daily","2026-03-02","","",5,"suppressed","partial"],
+  ]);
 });

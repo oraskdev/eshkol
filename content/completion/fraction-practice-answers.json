@@ -198,5 +198,105 @@
       "sha256": "8903e873d8f8a38576713591c045d0c21dd638c3ddc315a3fd82fd5676493328",
       "answer": "5 מקומות"
     }
+  ],
+  "add-fractions-unlike-denominators": [
+    {
+      "sha256": "ba4392fe2f93efb080416ec8f207317987a9521bfc7bf5cce9ddaef3b01b54ee",
+      "answer": "שלושה רבעי ליטר"
+    },
+    {
+      "sha256": "c3dfbdf554ad13d8e1994fb1edd2d6da1e859d65b5f23cf366f591f903189634",
+      "answer": "חצי קילומטר"
+    },
+    {
+      "sha256": "abd3bc8af0fc86bd97271f037cb39b2c6a38c8e0e144abc829c5398f653a5576",
+      "answer": "שבע עשיריות"
+    },
+    {
+      "sha256": "525784dec0372b6704ff9b030d6e732e26d76e4048a9c8a1319669b59b5a6499",
+      "answer": "שלוש שמיניות שעה"
+    },
+    {
+      "sha256": "97c14c80bcd986663a0811dfca57d757b6d1e25879cc2e1b917c2552e3acf255",
+      "answer": "7 חלקים מתוך 12"
+    },
+    {
+      "sha256": "148b955e1a5128ba663a0756a05200597ff79e3937dc825df9dadade69b05b9e",
+      "answer": "כוס ורבע"
+    },
+    {
+      "sha256": "80c5d5b1381245e8c56419902e1a53bb6a718202f320d5f2e4252dd6c61665e2",
+      "answer": "עשירית אחת"
+    },
+    {
+      "sha256": "6e2d5aff426af87b96f61a0f0ccdd3d80ea1299d457ac32674a9554580a2da70",
+      "answer": "חלק אחד מתוך 12"
+    },
+    {
+      "sha256": "7b7929499646d13d02a9493182de042d7dbd457d1067560b29c2e70ca6b9db31",
+      "answer": "הראשונה בחלק אחד מתוך 12 של מטר"
+    },
+    {
+      "sha256": "5758abf630dbb1f1c834fe03c4ef5f0d97dca4387b9964c48240ee35af7bd7a0",
+      "answer": "5 חלקים מתוך 12"
+    },
+    {
+      "sha256": "78ebd7fa43dbae8c7d3d360a0b4799741f64facef2ffd9dc5cb7175fed2f76b2",
+      "answer": "שק אחד"
+    },
+    {
+      "sha256": "5f064993641b6b6ec6a1b67dc37f6cf61f53624b5098164d48cb5d70e5080dae",
+      "answer": "50 גרם"
+    }
+  ],
+  "mixed-number-improper-fraction": [
+    {
+      "sha256": "912a382868ae44fcbdcbdd0fabde2d2d6ac45b9413545bcff3fdd7a6c9f0e502",
+      "answer": "7 שלישים"
+    },
+    {
+      "sha256": "5b46d4004f3447894c77157aadf27da2ea2141d95c7230d1d261b21ed10a2232",
+      "answer": "2 אריחים ו־3 רבעים"
+    },
+    {
+      "sha256": "30ae7a0c968ce39e85a6db8ae18aacd5c6151d6f151fd32404dea9d8c3526918",
+      "answer": "3 ליטרים ללא שארית"
+    },
+    {
+      "sha256": "92884f0c1a46b0a1a3093fbab5cfda0b1c3ff80fe248bbd0f98899c229a9c90e",
+      "answer": "9 קפיצות"
+    },
+    {
+      "sha256": "0c3aa1aeeba7866ce4b9e4414c488a855dcd9ae914a23ab7119d57cd32d1fdf7",
+      "answer": "13 חמישיות"
+    },
+    {
+      "sha256": "18a3a03a1170a4f8f6bd675e3504f039f1169fe8e2037544517d06d13965c176",
+      "answer": "צעד אחד"
+    },
+    {
+      "sha256": "4eea6cb1a60a392ea00915f875ad00d2f92b8a429ab87d40318776602c206aab",
+      "answer": "פיצה אחת ו־3 שמיניות"
+    },
+    {
+      "sha256": "a2d81ebcf0327cd0ed0a244dae0c51c56493f1143c853bae99a977d119ea9472",
+      "answer": "4 מטרים וחצי"
+    },
+    {
+      "sha256": "fa2017b2bcf51c3c48800432a063cfbb0593f3b55fd16a0c9b1f10542184a2fa",
+      "answer": "2 ליטרים ושתי חמישיות"
+    },
+    {
+      "sha256": "df64a074a107e17c63edfae3e0d2202a33c97348f73053f84dd8665b6c4608ca",
+      "answer": "רמי בשליש קילומטר"
+    },
+    {
+      "sha256": "33c3d3046d0d861de5a49b2305c77a88b1c232b8ca4dcb8b19193e401b2855ea",
+      "answer": "המונה הוא 29"
+    },
+    {
+      "sha256": "5d7c950327d1d36d8b119afd0e9f711b711667b6ff4284f8c0a21275c19eea6a",
+      "answer": "7 גיליונות"
+    }
   ]
 }

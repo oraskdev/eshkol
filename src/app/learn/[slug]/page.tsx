@@ -1,3 +1,4 @@
+import { FractionStrips } from "@/components/learning/FractionStrips";
 import { FractionGroups } from "@/components/learning/FractionGroups";
 import { FractionLines } from "@/components/learning/FractionLines";
 import { TimeIntervals } from "@/components/learning/TimeIntervals";
@@ -99,6 +100,9 @@ export default async function ResourcePage({ params }: Props) {
         )}
         {(r.slug === "whole-from-unit-fraction" || r.slug === "fraction-of-a-set-counters") && (
           <FractionGroups key={r.slug} inverse={r.slug === "whole-from-unit-fraction"} />
+        )}
+        {(r.slug === "add-fractions-unlike-denominators" || r.slug === "mixed-number-improper-fraction") && (
+          <FractionStrips key={r.slug} sum={r.slug === "add-fractions-unlike-denominators"} />
         )}
         <AreaModel slug={r.slug} />
         <ClockReading slug={r.slug} />
