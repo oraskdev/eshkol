@@ -201,3 +201,7 @@ The national dashboard now reconciles inspection results by section and sitewide
 ## December 12 news review and division challenges
 
 The national dashboard groups held news by reason. Discovery now recognizes more student inquiry headlines. Two linked Hebrew lessons explore interpreting remainders and carrying digits in long division. [Release, print checks and current inventory](KitaAlef-DIVISION-NEWS-2026-12-12.md)
+
+## December 12 draft checks and prime numbers
+
+Draft checks now distinguish eight causes and require evidence from different paragraphs in the writing instructions. Two linked lessons explore the sieve of Eratosthenes and factor trees. [Release, print checks and current inventory](KitaAlef-PRIMES-DRAFT-2026-12-12.md)
