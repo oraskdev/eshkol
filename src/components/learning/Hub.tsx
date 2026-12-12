@@ -126,8 +126,8 @@ export async function Hub({
             page={val(filters.page)}
             level={val(filters.level)}
             institution={val(filters.institution)}
-            on={val(filters.on)}
-            through={val(filters.through)}
+            on={Array.isArray(filters.on) ? "invalid" : val(filters.on)}
+            through={Array.isArray(filters.through) ? "invalid" : val(filters.through)}
             center={center}
             q={val(filters.q)}
             band={val(filters.band)}
