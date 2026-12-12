@@ -1,0 +1,829 @@
+{
+  "verifiedAt": "2026-12-12T13:18:45.246576+00:00",
+  "deployment": {
+    "id": "dep-dcekap5g1s2s738snkj0",
+    "finishedAt": "2026-12-12T13:17:58.261154Z",
+    "status": "live",
+    "release": "cd51bd389e2e4bce668a3f95127177fc24f517a7"
+  },
+  "merge": "https://github.com/oraskdev/eshkol/pull/413",
+  "CI": "https://github.com/oraskdev/eshkol/actions/runs/48977200864/job/150641323716",
+  "handoffCI": "https://github.com/oraskdev/eshkol/actions/runs/48975946029/job/150637325623",
+  "unitTests": 1228,
+  "sources": [
+    {
+      "url": "https://docs.python.org/3/library/functions.html#divmod",
+      "sha256": "a471cc4e7a3c8353a0d843c00a4f91ac79be34cb1696cc54ce816aa4d8932c74"
+    },
+    {
+      "url": "https://docs.python.org/3/library/functions.html#bin",
+      "sha256": "a471cc4e7a3c8353a0d843c00a4f91ac79be34cb1696cc54ce816aa4d8932c74"
+    }
+  ],
+  "answerDigests": {
+    "decimal-to-binary": [
+      "d4cda496049e08b1bb8756ba88543108e1ec00d67164809cc47207f43a414048",
+      "86c4bbf2e17dc12c17e1e34301dc79be86cc24cd200c20d532a6befc9700181b",
+      "5d160825cf5ac87affabb07a98634618271cd5bc29a9463ddae5c4744183661b",
+      "64fbf2b2ffc57e472f1cbe5cb26ff1b70778605a74934cbe0db72ffd6e62bd91",
+      "8dbbaa43b2460fc3d160e36c292a5dedd3a51c189ace5968cbbe5adfbbf4a5c1",
+      "55c7861359338a3183e942329f30c6226b18555d8a1200085f02f3dcfd60cb7f",
+      "0b7dba333efdddc543c0c5475ea12b9b7f127460999941efbd0ede64f85f9662",
+      "40000b890955ce4920b6915569ce8bac37c355cd79748adb5d035009e65bbc8f",
+      "87b8031ef0868396bbb7c19184bfc31e70ba1392b6e9b2b5fff4d938bc479dd0",
+      "7be5d3b171114d48f343f16034fc4e1d57d02c40d67252a412ee4a5967080dc1",
+      "c7beda354ecc3be5601e3ad3d2eb9de500e475759e5ae7edbd800591218d0173",
+      "717198fc21acee1ff17f983a0905d1c1c12fb0eb1db2949db5c7d27827acf3aa"
+    ],
+    "binary-add-carry": [
+      "b61979b0ffef909bc5e22e4b465574c8459566e978d53b05f76ed3a50fbf4997",
+      "9ecd95baa8bd7c06b355209fe0db144cf21b3ff8fbc9b3a214e50a6ec17e8ee4",
+      "dabbcbdac06bc30acf22ee6bc63392ea8a600bd4632d42a2158bc281a7b7d756",
+      "641743cefae922acc08425b1945bc916a4b0fa489afefc6e4125efb119d93d23",
+      "28915e0bd55c84b893acc75fdbfb2216fedcd0121e1a468c114543a0f6a32d4b",
+      "8e4c55b10aa8252361d386b9c72f3e7da9e59c5ce7a7b570c8ef516fccc47be2",
+      "c594c370cdc6a272d209d2e2b40228fc4b3a41adcbeccfc1e89179c0b556d25c",
+      "b5aa7a9e958d6fad034c0be673c554f7906103b6700442cdfa3991fe84fce20e",
+      "2fad3ed7bd4ab92bc6d105f1d44364860f018a1b728d3b53ad3356ed7e852942",
+      "e10b503a2ad7b1e80f54bf3f53c19f47609d2cab59bde159e4f84c22c5de211f",
+      "3a80fbcc6840b54f70d917b52614c35a61b6638a9b414d1e8724f089d4d26eed",
+      "b90b3de99c9311e60395ca407bdb5f70533ffb4a75aae08fa6e28064b5e03173"
+    ]
+  },
+  "authenticatedPrints": [
+    {
+      "url": "https://kitaalef.com/learn/decimal-to-binary",
+      "equationsInVisualOrder": [
+        "13",
+        "1101",
+        "37",
+        "100101"
+      ],
+      "authenticatedServerGrading": true,
+      "pages": 8,
+      "printBounds": [
+        {
+          "page": 1,
+          "lastBodyTextPt": 598.5,
+          "allWordsInsideA4": true
+        },
+        {
+          "page": 2,
+          "lastBodyTextPt": 529.6,
+          "allWordsInsideA4": true
+        },
+        {
+          "page": 3,
+          "lastBodyTextPt": 584.3,
+          "allWordsInsideA4": true
+        },
+        {
+          "page": 4,
+          "lastBodyTextPt": 584.3,
+          "allWordsInsideA4": true
+        },
+        {
+          "page": 5,
+          "lastBodyTextPt": 584.3,
+          "allWordsInsideA4": true
+        },
+        {
+          "page": 6,
+          "lastBodyTextPt": 615.1,
+          "allWordsInsideA4": true
+        },
+        {
+          "page": 7,
+          "lastBodyTextPt": 630.3,
+          "allWordsInsideA4": true
+        },
+        {
+          "page": 8,
+          "lastBodyTextPt": 615.1,
+          "allWordsInsideA4": true
+        }
+      ],
+      "watermarkOpacity": 0.09,
+      "watermarkRegionDifference": 3.136,
+      "verifiedPrompts": 12,
+      "verifiedSolutions": 12,
+      "anonymousDownload": 401,
+      "anonymousSignedURL": 401,
+      "firstPageWebpDifference": 1.711,
+      "pdfSHA256": "72ab9bb31fe2f02d76e8b1e8eaf6662fe161f4d35dafaa4ec724671db68338b4",
+      "previewSHA256": "944175165c8996ac04dc4da78646dc14325661a592a0e2c85c4aab61369fec34"
+    },
+    {
+      "url": "https://kitaalef.com/learn/binary-add-carry",
+      "equationsInVisualOrder": [
+        "0101",
+        "0011",
+        "1000",
+        "1011",
+        "10001"
+      ],
+      "authenticatedServerGrading": true,
+      "pages": 8,
+      "printBounds": [
+        {
+          "page": 1,
+          "lastBodyTextPt": 598.5,
+          "allWordsInsideA4": true
+        },
+        {
+          "page": 2,
+          "lastBodyTextPt": 529.6,
+          "allWordsInsideA4": true
+        },
+        {
+          "page": 3,
+          "lastBodyTextPt": 584.3,
+          "allWordsInsideA4": true
+        },
+        {
+          "page": 4,
+          "lastBodyTextPt": 600.6,
+          "allWordsInsideA4": true
+        },
+        {
+          "page": 5,
+          "lastBodyTextPt": 584.3,
+          "allWordsInsideA4": true
+        },
+        {
+          "page": 6,
+          "lastBodyTextPt": 630.3,
+          "allWordsInsideA4": true
+        },
+        {
+          "page": 7,
+          "lastBodyTextPt": 630.3,
+          "allWordsInsideA4": true
+        },
+        {
+          "page": 8,
+          "lastBodyTextPt": 630.3,
+          "allWordsInsideA4": true
+        }
+      ],
+      "watermarkOpacity": 0.09,
+      "watermarkRegionDifference": 2.613,
+      "verifiedPrompts": 12,
+      "verifiedSolutions": 12,
+      "anonymousDownload": 401,
+      "anonymousSignedURL": 401,
+      "firstPageWebpDifference": 1.66,
+      "pdfSHA256": "b4f775a2150029207d36469c726f9782805e0bf7a286c03d6e6d33c6c5709978",
+      "previewSHA256": "14b7e03c25c7aa0b52fd6ebf3b53ef2cbaa205a35e2f23d22f470a982e2ce769"
+    }
+  ],
+  "footerQRCodes": [
+    {
+      "url": "https://kitaalef.com/learn/binary-add-carry",
+      "page": 1
+    },
+    {
+      "url": "https://kitaalef.com/learn/binary-add-carry",
+      "page": 2
+    },
+    {
+      "url": "https://kitaalef.com/learn/binary-add-carry",
+      "page": 3
+    },
+    {
+      "url": "https://kitaalef.com/learn/binary-add-carry",
+      "page": 4
+    },
+    {
+      "url": "https://kitaalef.com/learn/binary-add-carry",
+      "page": 5
+    },
+    {
+      "url": "https://kitaalef.com/learn/binary-add-carry",
+      "page": 6
+    },
+    {
+      "url": "https://kitaalef.com/learn/binary-add-carry",
+      "page": 7
+    },
+    {
+      "url": "https://kitaalef.com/learn/binary-add-carry",
+      "page": 8
+    },
+    {
+      "url": "https://kitaalef.com/learn/decimal-to-binary",
+      "page": 1
+    },
+    {
+      "url": "https://kitaalef.com/learn/decimal-to-binary",
+      "page": 2
+    },
+    {
+      "url": "https://kitaalef.com/learn/decimal-to-binary",
+      "page": 3
+    },
+    {
+      "url": "https://kitaalef.com/learn/decimal-to-binary",
+      "page": 4
+    },
+    {
+      "url": "https://kitaalef.com/learn/decimal-to-binary",
+      "page": 5
+    },
+    {
+      "url": "https://kitaalef.com/learn/decimal-to-binary",
+      "page": 6
+    },
+    {
+      "url": "https://kitaalef.com/learn/decimal-to-binary",
+      "page": 7
+    },
+    {
+      "url": "https://kitaalef.com/learn/decimal-to-binary",
+      "page": 8
+    }
+  ],
+  "liveUserInterface": {
+    "checks": [
+      {
+        "slug": "decimal-to-binary",
+        "width": 320,
+        "publicQuestions": 12,
+        "readableAtViewportCenter": 12,
+        "settingsTested": [
+          18,
+          25,
+          32
+        ],
+        "keyboardReveal": true
+      },
+      {
+        "slug": "decimal-to-binary",
+        "width": 390,
+        "publicQuestions": 12,
+        "readableAtViewportCenter": 12,
+        "settingsTested": [
+          18,
+          25,
+          32
+        ],
+        "keyboardReveal": true
+      },
+      {
+        "slug": "decimal-to-binary",
+        "width": 430,
+        "publicQuestions": 12,
+        "readableAtViewportCenter": 12,
+        "settingsTested": [
+          18,
+          25,
+          32
+        ],
+        "keyboardReveal": true
+      },
+      {
+        "slug": "decimal-to-binary",
+        "width": 768,
+        "publicQuestions": 12,
+        "readableAtViewportCenter": 12,
+        "settingsTested": [
+          18,
+          25,
+          32
+        ],
+        "keyboardReveal": true
+      },
+      {
+        "slug": "decimal-to-binary",
+        "width": 1440,
+        "publicQuestions": 12,
+        "readableAtViewportCenter": 12,
+        "settingsTested": [
+          18,
+          25,
+          32
+        ],
+        "keyboardReveal": true
+      },
+      {
+        "slug": "binary-add-carry",
+        "width": 320,
+        "publicQuestions": 12,
+        "readableAtViewportCenter": 12,
+        "settingsTested": [
+          8,
+          12,
+          24
+        ],
+        "keyboardReveal": true
+      },
+      {
+        "slug": "binary-add-carry",
+        "width": 390,
+        "publicQuestions": 12,
+        "readableAtViewportCenter": 12,
+        "settingsTested": [
+          8,
+          12,
+          24
+        ],
+        "keyboardReveal": true
+      },
+      {
+        "slug": "binary-add-carry",
+        "width": 430,
+        "publicQuestions": 12,
+        "readableAtViewportCenter": 12,
+        "settingsTested": [
+          8,
+          12,
+          24
+        ],
+        "keyboardReveal": true
+      },
+      {
+        "slug": "binary-add-carry",
+        "width": 768,
+        "publicQuestions": 12,
+        "readableAtViewportCenter": 12,
+        "settingsTested": [
+          8,
+          12,
+          24
+        ],
+        "keyboardReveal": true
+      },
+      {
+        "slug": "binary-add-carry",
+        "width": 1440,
+        "publicQuestions": 12,
+        "readableAtViewportCenter": 12,
+        "settingsTested": [
+          8,
+          12,
+          24
+        ],
+        "keyboardReveal": true
+      }
+    ],
+    "audits": [
+      {
+        "slug": "decimal-to-binary",
+        "passes": 17,
+        "violations": []
+      },
+      {
+        "slug": "binary-add-carry",
+        "passes": 17,
+        "violations": []
+      }
+    ]
+  },
+  "lessonCanonicals": [
+    "https://kitaalef.com/learn/decimal-to-binary",
+    "https://kitaalef.com/learn/binary-add-carry"
+  ],
+  "sitemaps": [
+    {
+      "url": "https://kitaalef.com/sitemap.xml",
+      "schema": "siteindex.xsd",
+      "result": "pass"
+    },
+    {
+      "url": "https://kitaalef.com/sitemaps/site.xml",
+      "entries": 25,
+      "result": "pass",
+      "schema": "sitemap.xsd + news + XHTML alternate links"
+    },
+    {
+      "url": "https://kitaalef.com/sitemaps/learning.xml",
+      "entries": 2021,
+      "result": "pass",
+      "schema": "sitemap.xsd + news + XHTML alternate links"
+    },
+    {
+      "url": "https://kitaalef.com/sitemaps/worksheets.xml",
+      "entries": 5667,
+      "result": "pass",
+      "schema": "sitemap.xsd + news + XHTML alternate links"
+    },
+    {
+      "url": "https://kitaalef.com/sitemaps/kindergarten.xml",
+      "entries": 402,
+      "result": "pass",
+      "schema": "sitemap.xsd + news + XHTML alternate links"
+    },
+    {
+      "url": "https://kitaalef.com/sitemaps/teachers.xml",
+      "entries": 7,
+      "result": "pass",
+      "schema": "sitemap.xsd + news + XHTML alternate links"
+    },
+    {
+      "url": "https://kitaalef.com/sitemaps/parents.xml",
+      "entries": 1,
+      "result": "pass",
+      "schema": "sitemap.xsd + news + XHTML alternate links"
+    },
+    {
+      "url": "https://kitaalef.com/sitemaps/students.xml",
+      "entries": 1,
+      "result": "pass",
+      "schema": "sitemap.xsd + news + XHTML alternate links"
+    },
+    {
+      "url": "https://kitaalef.com/sitemaps/exams.xml",
+      "entries": 2,
+      "result": "pass",
+      "schema": "sitemap.xsd + news + XHTML alternate links"
+    },
+    {
+      "url": "https://kitaalef.com/sitemaps/games.xml",
+      "entries": 32,
+      "result": "pass",
+      "schema": "sitemap.xsd + news + XHTML alternate links"
+    },
+    {
+      "url": "https://kitaalef.com/sitemaps/tools.xml",
+      "entries": 272,
+      "result": "pass",
+      "schema": "sitemap.xsd + news + XHTML alternate links"
+    },
+    {
+      "url": "https://kitaalef.com/sitemaps/calendar.xml",
+      "entries": 277,
+      "result": "pass",
+      "schema": "sitemap.xsd + news + XHTML alternate links"
+    },
+    {
+      "url": "https://kitaalef.com/sitemaps/magazine.xml",
+      "entries": 2247,
+      "result": "pass",
+      "schema": "sitemap.xsd + news + XHTML alternate links"
+    },
+    {
+      "url": "https://kitaalef.com/sitemaps/news.xml",
+      "entries": 3,
+      "result": "pass",
+      "schema": "sitemap.xsd + news + XHTML alternate links"
+    },
+    {
+      "url": "https://kitaalef.com/sitemaps/recent-news.xml",
+      "entries": 1,
+      "result": "pass",
+      "schema": "sitemap.xsd + news + XHTML alternate links"
+    },
+    {
+      "url": "https://kitaalef.com/sitemaps/languages.xml",
+      "entries": 6,
+      "result": "pass",
+      "schema": "sitemap.xsd + news + XHTML alternate links"
+    }
+  ],
+  "liveGuestChecks": {
+    "/admin/analytics/search": {
+      "http": 307,
+      "access": "sign-in required"
+    },
+    "/admin/growth": {
+      "http": 307,
+      "access": "sign-in required"
+    },
+    "/admin/growth/export": {
+      "http": 307,
+      "access": "sign-in required"
+    },
+    "/admin/growth/operations": {
+      "http": 307,
+      "access": "sign-in required"
+    },
+    "/admin/growth/previews": {
+      "http": 307,
+      "access": "sign-in required"
+    },
+    "/admin/growth/export?report=previews": {
+      "http": 307,
+      "access": "sign-in required"
+    },
+    "/api/editorial/progress": {
+      "http": 200,
+      "release": "cd51bd389e2e4bce668a3f95127177fc24f517a7",
+      "privateFieldsAbsent": true
+    },
+    "/api/health": {
+      "http": 200
+    },
+    "/robots.txt": {
+      "http": 200
+    },
+    "/rss/news.xml": {
+      "http": 200,
+      "bodyType": "application/xml; charset=utf-8"
+    },
+    "/rss/magazine.xml": {
+      "http": 200,
+      "bodyType": "application/xml; charset=utf-8"
+    },
+    "googlePropertyFile": {
+      "http": 200,
+      "matchesPublishedVerificationFile": true,
+      "urlIndexing": "unverified"
+    },
+    "indexNowOwnershipFile": {
+      "http": 200,
+      "matchesPublishedVerificationFile": true,
+      "urlIndexing": "unverified"
+    }
+  },
+  "liveLearnerChecks": {
+    "context": "ordinary signed-in learning QA account",
+    "status": {
+      "/admin/growth": {
+        "http": 307,
+        "loginRequired": true
+      },
+      "/admin/growth/export?report=previews": {
+        "http": 307,
+        "loginRequired": true
+      }
+    }
+  },
+  "isolatedRoleChecks": {
+    "roles": {
+      "guest": [
+        307,
+        307
+      ],
+      "classroom": [
+        404,
+        403
+      ],
+      "super": [
+        200,
+        200
+      ]
+    },
+    "widths": [
+      320,
+      390,
+      430,
+      768,
+      1440
+    ],
+    "privateSuppressed": true,
+    "trafficCSV": {
+      "redacted": true,
+      "hiddenDayExcluded": true,
+      "gaps": true,
+      "smallSourceExcluded": true,
+      "noPrivatePaths": true
+    },
+    "trendChecks": {
+      "days": 4,
+      "visible": 2,
+      "empty": 1,
+      "suppressed": 1,
+      "peakDrilldown": true,
+      "partialDayMarked": true
+    },
+    "newsHolds": {
+      "keyboard": true,
+      "groups": 7,
+      "total": 9,
+      "excluded": 3,
+      "rawNotesAbsent": true
+    },
+    "inspectionSections": {
+      "checkedTotals": true,
+      "unknownSeparate": true,
+      "statesIndependent": true,
+      "keyboard": true
+    },
+    "indexingHistory": {
+      "missingProvider": true,
+      "ageWarning": true,
+      "distinguishesUnknownAndZero": true,
+      "rows": 7,
+      "checkedWidths": [
+        320,
+        390,
+        430,
+        768,
+        1440
+      ]
+    },
+    "unavailableGa4HasCheckTimeAndNoCounts": true,
+    "measuredStorageThreshold": true,
+    "providerAttribution": true
+  },
+  "liveMobileApp": {
+    "mobileWidth": 390,
+    "manifestDisplay": "standalone",
+    "serviceWorkerControlled": true,
+    "offlineFallback": true,
+    "restoredLesson": true,
+    "privateDataAbsentFromCache": true
+  },
+  "verifiedDateModified": "2026-12-12",
+  "before": {
+    "guides": 2238,
+    "lessons": 2020,
+    "worksheets": 5563,
+    "workedExercises": 2409,
+    "detailedExplanations": 1012,
+    "calendarAndInstitutionPages": 276,
+    "games": 31,
+    "toolsAndGames": 301,
+    "calendarPages": 276,
+    "institutions": 56,
+    "healthyNewsSources": 117,
+    "publicPagesExcludingNews": 10417,
+    "reviewedIntents": 824,
+    "reviewedPhrases": 4739
+  },
+  "accepted": {
+    "guides": 2238,
+    "lessons": 2020,
+    "worksheets": 5563,
+    "workedExercises": 2433,
+    "detailedExplanations": 1012,
+    "calendarAndInstitutionPages": 276,
+    "games": 31,
+    "toolsAndGames": 301,
+    "calendarPages": 276,
+    "institutions": 56,
+    "healthyNewsSources": 117,
+    "publicPagesExcludingNews": 10417,
+    "reviewedIntents": 824,
+    "reviewedPhrases": 4739
+  },
+  "remaining": {
+    "guides": 0,
+    "lessons": 0,
+    "worksheets": 0,
+    "toolsAndGames": 0,
+    "games": 0,
+    "calendarPages": 0,
+    "institutions": 0,
+    "healthyNewsSources": 0,
+    "publicPagesExcludingNews": 0,
+    "reviewedIntents": 0,
+    "reviewedPhrases": 0,
+    "workedExercises": 47567,
+    "detailedExplanations": 0,
+    "calendarAndInstitutionPages": 24
+  },
+  "worksheetCoverage": {
+    "eligibleCoverage": {
+      "total": 2548,
+      "satisfied": 1216,
+      "remaining": 1332,
+      "empty": 364
+    },
+    "eligiblePairCount": 637,
+    "minimum": 10,
+    "coveragePolicy": "age-matched-source-v1",
+    "serviceCatalogue": {
+      "generalPreschoolUrls": 19,
+      "thresholdChanges": [
+        {
+          "band": "גן 2–3",
+          "subject": "חשיבה מתמטית",
+          "level": "יישום",
+          "apiEntries": 10,
+          "specificEntries": 0
+        },
+        {
+          "band": "גן 2–3",
+          "subject": "מתמטיקה",
+          "level": "יישום",
+          "apiEntries": 15,
+          "specificEntries": 5
+        },
+        {
+          "band": "גן 3–4",
+          "subject": "חשיבה מתמטית",
+          "level": "יישום",
+          "apiEntries": 13,
+          "specificEntries": 3
+        },
+        {
+          "band": "גן 4–5",
+          "subject": "חשיבה מתמטית",
+          "level": "יישום",
+          "apiEntries": 10,
+          "specificEntries": 0
+        }
+      ],
+      "preschoolPolicy": "service",
+      "eligiblePairs": 637,
+      "uniqueUrls": 5563,
+      "unionMatches": 637,
+      "unionsAtLeastTen": 328,
+      "pairsWithTenAtEveryLevel": 296,
+      "difficultyCounts": {
+        "total": 2548,
+        "satisfied": 1216,
+        "remaining": 1332,
+        "empty": 364
+      },
+      "scope": "Catalogue and canonical URL audit only. Individual print acceptance is tracked separately."
+    },
+    "exactCohortComparison": {
+      "generalPreschoolUrls": 19,
+      "thresholdChanges": [],
+      "preschoolPolicy": "exact cohort only",
+      "eligiblePairs": 637,
+      "uniqueUrls": 5563,
+      "unionMatches": 637,
+      "unionsAtLeastTen": 324,
+      "pairsWithTenAtEveryLevel": 296,
+      "difficultyCounts": {
+        "total": 2548,
+        "satisfied": 1212,
+        "remaining": 1336,
+        "empty": 391
+      },
+      "scope": "Catalogue and canonical URL audit only. Individual print acceptance is tracked separately."
+    }
+  },
+  "searchIndexing": "unverified",
+  "links": {
+    "before": [
+      {
+        "path": "/learn/decimal-to-binary",
+        "canonical": [
+          "https://kitaalef.com/learn/decimal-to-binary"
+        ],
+        "robots": [
+          "index, follow, max-image-preview:large"
+        ],
+        "header": "index, follow, max-image-preview:large",
+        "h1count": 1,
+        "directLinksToBinaryLessons": [
+          "/learn/decimal-to-binary"
+        ],
+        "relatedLessons": [
+          "/learn/decimal-to-binary"
+        ]
+      },
+      {
+        "path": "/learn/binary-add-carry",
+        "canonical": [
+          "https://kitaalef.com/learn/binary-add-carry"
+        ],
+        "robots": [
+          "index, follow, max-image-preview:large"
+        ],
+        "header": "index, follow, max-image-preview:large",
+        "h1count": 1,
+        "directLinksToBinaryLessons": [
+          "/learn/binary-add-carry"
+        ],
+        "relatedLessons": [
+          "/learn/binary-add-carry"
+        ]
+      }
+    ],
+    "after": [
+      {
+        "path": "/learn/decimal-to-binary",
+        "canonical": [
+          "https://kitaalef.com/learn/decimal-to-binary"
+        ],
+        "robots": [
+          "index, follow, max-image-preview:large"
+        ],
+        "header": "index, follow, max-image-preview:large",
+        "h1count": 1,
+        "directLinksToBinaryLessons": [
+          "/learn/binary-add-carry",
+          "/learn/decimal-to-binary"
+        ],
+        "relatedLessons": [
+          "/learn/binary-add-carry",
+          "/learn/decimal-to-binary"
+        ]
+      },
+      {
+        "path": "/learn/binary-add-carry",
+        "canonical": [
+          "https://kitaalef.com/learn/binary-add-carry"
+        ],
+        "robots": [
+          "index, follow, max-image-preview:large"
+        ],
+        "header": "index, follow, max-image-preview:large",
+        "h1count": 1,
+        "directLinksToBinaryLessons": [
+          "/learn/binary-add-carry",
+          "/learn/decimal-to-binary"
+        ],
+        "relatedLessons": [
+          "/learn/binary-add-carry",
+          "/learn/decimal-to-binary"
+        ]
+      }
+    ]
+  }
+}

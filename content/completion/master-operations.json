@@ -1,7 +1,7 @@
 {
   "specification": "Master Completion, Growth Intelligence & Autonomous Operations, sections 1–26",
-  "verifiedAt": "2026-12-12T12:31:24.982699+00:00",
-  "verifiedRelease": "ae0cf67b94f135a315be624f9004d03b096301a3",
+  "verifiedAt": "2026-12-12T13:18:45.246576+00:00",
+  "verifiedRelease": "cd51bd389e2e4bce668a3f95127177fc24f517a7",
   "worksheetsAutomation": "Automation_e58f29f628588191a7618304ed85e1d5",
   "growthAutomation": "Automation_129a876ce01081918ed3114a92204970",
   "terms": "Coverage pairs without age-matched primary evidence are tracked separately. Public URLs, distinct worked prompts, explanation sections, computer capabilities and provider index membership are different measurements.",
@@ -136,13 +136,13 @@
       "requirement": "Educational library",
       "target": "See numerical targets",
       "verifiedProductionCount": null,
-      "remaining": "47,591 worked exercises remain against the 50,000 target.",
-      "qualityVerification": "The weighted mean and cumulative frequency lessons each gained twelve worked problems. Checked 24 added answers independently, then verified both protected prints including all 24 questions, solutions and footer codes.",
+      "remaining": "47,567 worked exercises remain against the 50,000 target.",
+      "qualityVerification": "The binary conversion and addition lessons each gained twelve worked problems. Checked 24 added answers independently, then verified both protected prints including all 24 questions, solutions and footer codes.",
       "dependencies": "Curriculum, sources and editorial proof",
       "status": "in_progress",
       "productionEvidence": "content/completion/time-measurement-live.json",
       "nextAction": "Continue adding original practice to existing lessons with a documented learning gap. Check each numerical result independently and verify the signed print output.",
-      "lastCheckedAt": "2026-12-12T12:31:24.982699+00:00",
+      "lastCheckedAt": "2026-12-12T13:18:45.246576+00:00",
       "clockReadingEvidence": "content/completion/clock-reading-live.json",
       "lengthExplorerEvidence": "content/completion/length-explorer-live.json",
       "massVolumeLabEvidence": "content/completion/mass-volume-lab-live.json",
@@ -155,7 +155,8 @@
       "divisionNewsEvidence": "content/completion/division-news-live.json",
       "primeDraftEvidence": "content/completion/primes-draft-live.json",
       "ratioNewsEvidence": "content/completion/ratios-news-live.json",
-      "groupStatisticsEvidence": "content/completion/group-statistics-live.json"
+      "groupStatisticsEvidence": "content/completion/group-statistics-live.json",
+      "binaryStorageEvidence": "content/completion/binary-storage-live.json"
     },
     {
       "section": "10",
@@ -168,10 +169,10 @@
       "status": "in_progress",
       "productionEvidence": "content/completion/preschool-geometry-34-live.json",
       "nextAction": "Continue exact age/subject batches through hourly worksheet track.",
-      "lastCheckedAt": "2026-12-12T12:31:24.982699+00:00",
-      "inventoryEvidence": "content/completion/group-statistics-live.json",
+      "lastCheckedAt": "2026-12-12T13:18:45.246576+00:00",
+      "inventoryEvidence": "content/completion/binary-storage-live.json",
       "preschoolAudit": {
-        "evidence": "content/completion/group-statistics-live.json",
+        "evidence": "content/completion/binary-storage-live.json",
         "decision": "Retain the service denominator. Require cohort evidence for general preschool entries before acceptance.",
         "thresholdChanges": [
           {
@@ -248,8 +249,8 @@
       "status": "in_progress",
       "productionEvidence": "content/completion/length-practice-live.json",
       "nextAction": "Retain individual play checks separately from the live tools and games inventory. Review the remaining untested interactions and accessibility.",
-      "lastCheckedAt": "2026-12-12T12:31:24.982699+00:00",
-      "inventoryEvidence": "content/completion/group-statistics-live.json"
+      "lastCheckedAt": "2026-12-12T13:18:45.246576+00:00",
+      "inventoryEvidence": "content/completion/binary-storage-live.json"
     },
     {
       "section": "14",
@@ -296,8 +297,8 @@
       "status": "in_progress",
       "productionEvidence": "content/completion/uk-university-terms-live.json",
       "nextAction": "Publish and verify the remaining 24 distinct calendar or institution pages from primary sources.",
-      "lastCheckedAt": "2026-12-12T12:31:24.982699+00:00",
-      "inventoryEvidence": "content/completion/group-statistics-live.json"
+      "lastCheckedAt": "2026-12-12T13:18:45.246576+00:00",
+      "inventoryEvidence": "content/completion/binary-storage-live.json"
     },
     {
       "section": "17",
@@ -405,7 +406,10 @@
       "productionEvidence": "https://kitaalef.com/api/editorial/progress",
       "nextAction": "Reconcile remaining invoice-backed fields when authorized.",
       "lastCheckedAt": "2026-12-11T01:33:48.636875+00:00",
-      "dailyReservationEvidence": "editorial-charge-utc-live.json"
+      "dailyReservationEvidence": "editorial-charge-utc-live.json",
+      "storageEvidence": "content/completion/binary-storage-live.json",
+      "storageCheck": "The owner panel compares free disk space against the illustration reserve. Isolated role checks passed. Live privileged confirmation and actual infrastructure invoices remain open.",
+      "lastStorageCheck": "2026-12-12T13:18:45.246576+00:00"
     },
     {
       "section": "24",
@@ -472,7 +476,7 @@
       "status": "met",
       "productionEvidence": "https://kitaalef.com/api/editorial/progress",
       "nextAction": "Verify current production and complete remaining educational scope",
-      "lastCheckedAt": "2026-12-12T12:31:24.982699+00:00"
+      "lastCheckedAt": "2026-12-12T13:18:45.246576+00:00"
     },
     "lessons": {
       "target": 2000,
@@ -483,7 +487,7 @@
       "status": "met",
       "productionEvidence": "https://kitaalef.com/api/editorial/progress",
       "nextAction": "Verify current production and complete remaining educational scope",
-      "lastCheckedAt": "2026-12-12T12:31:24.982699+00:00"
+      "lastCheckedAt": "2026-12-12T13:18:45.246576+00:00"
     },
     "worksheets": {
       "target": 5000,
@@ -494,7 +498,7 @@
       "status": "met",
       "productionEvidence": "https://kitaalef.com/api/editorial/progress",
       "nextAction": "Verify current production and complete remaining educational scope",
-      "lastCheckedAt": "2026-12-12T12:31:24.982699+00:00"
+      "lastCheckedAt": "2026-12-12T13:18:45.246576+00:00"
     },
     "toolsAndGames": {
       "target": 300,
@@ -505,7 +509,7 @@
       "status": "complete",
       "productionEvidence": "content/completion/length-practice-live.json",
       "nextAction": "Verify current production and complete remaining educational scope",
-      "lastCheckedAt": "2026-12-12T12:31:24.982699+00:00"
+      "lastCheckedAt": "2026-12-12T13:18:45.246576+00:00"
     },
     "games": {
       "target": 30,
@@ -516,7 +520,7 @@
       "status": "complete",
       "productionEvidence": "https://kitaalef.com/api/editorial/progress",
       "nextAction": "Verify current production and complete remaining educational scope",
-      "lastCheckedAt": "2026-12-12T12:31:24.982699+00:00"
+      "lastCheckedAt": "2026-12-12T13:18:45.246576+00:00"
     },
     "calendarPages": {
       "target": 100,
@@ -527,7 +531,7 @@
       "status": "complete",
       "productionEvidence": "https://kitaalef.com/api/editorial/progress",
       "nextAction": "Verify current production and complete remaining educational scope",
-      "lastCheckedAt": "2026-12-12T12:31:24.982699+00:00"
+      "lastCheckedAt": "2026-12-12T13:18:45.246576+00:00"
     },
     "institutions": {
       "target": 40,
@@ -538,7 +542,7 @@
       "status": "complete",
       "productionEvidence": "https://kitaalef.com/api/editorial/progress",
       "nextAction": "Verify current production and complete remaining educational scope",
-      "lastCheckedAt": "2026-12-12T12:31:24.982699+00:00"
+      "lastCheckedAt": "2026-12-12T13:18:45.246576+00:00"
     },
     "healthyNewsSources": {
       "target": 100,
@@ -549,7 +553,7 @@
       "status": "complete",
       "productionEvidence": "https://kitaalef.com/api/editorial/progress",
       "nextAction": "Verify current production and complete remaining educational scope",
-      "lastCheckedAt": "2026-12-12T12:31:24.982699+00:00"
+      "lastCheckedAt": "2026-12-12T13:18:45.246576+00:00"
     },
     "publicPagesExcludingNews": {
       "target": 9600,
@@ -560,7 +564,7 @@
       "status": "met",
       "productionEvidence": "https://kitaalef.com/api/editorial/progress",
       "nextAction": "Verify current production and complete remaining educational scope",
-      "lastCheckedAt": "2026-12-12T12:31:24.982699+00:00"
+      "lastCheckedAt": "2026-12-12T13:18:45.246576+00:00"
     },
     "reviewedIntents": {
       "target": 824,
@@ -571,7 +575,7 @@
       "status": "complete",
       "productionEvidence": "https://kitaalef.com/api/editorial/progress",
       "nextAction": "Verify current production and complete remaining educational scope",
-      "lastCheckedAt": "2026-12-12T12:31:24.982699+00:00"
+      "lastCheckedAt": "2026-12-12T13:18:45.246576+00:00"
     },
     "reviewedPhrases": {
       "target": 4739,
@@ -582,18 +586,18 @@
       "status": "complete",
       "productionEvidence": "https://kitaalef.com/api/editorial/progress",
       "nextAction": "Verify current production and complete remaining educational scope",
-      "lastCheckedAt": "2026-12-12T12:31:24.982699+00:00"
+      "lastCheckedAt": "2026-12-12T13:18:45.246576+00:00"
     },
     "workedExercises": {
       "target": 50000,
-      "verifiedProductionCount": 2409,
-      "remaining": 47591,
-      "qualityVerification": "The weighted mean and cumulative frequency lessons each gained twelve worked problems. Checked 24 added answers independently, then verified both protected prints including all 24 questions, solutions and footer codes.",
+      "verifiedProductionCount": 2433,
+      "remaining": 47567,
+      "qualityVerification": "The binary conversion and addition lessons each gained twelve worked problems. Checked 24 added answers independently, then verified both protected prints including all 24 questions, solutions and footer codes.",
       "dependencies": "Verified educational resources",
       "status": "in_progress",
-      "productionEvidence": "content/completion/group-statistics-live.json",
+      "productionEvidence": "content/completion/binary-storage-live.json",
       "nextAction": "Verify current production and complete remaining educational scope",
-      "lastCheckedAt": "2026-12-12T12:31:24.982699+00:00"
+      "lastCheckedAt": "2026-12-12T13:18:45.246576+00:00"
     },
     "detailedExplanations": {
       "target": 1000,
@@ -604,7 +608,7 @@
       "status": "complete",
       "productionEvidence": "https://kitaalef.com/api/editorial/progress",
       "nextAction": "Verify current production and complete remaining educational scope",
-      "lastCheckedAt": "2026-12-12T12:31:24.982699+00:00"
+      "lastCheckedAt": "2026-12-12T13:18:45.246576+00:00"
     },
     "calendarAndInstitutionPages": {
       "target": 300,
@@ -615,10 +619,10 @@
       "status": "in_progress",
       "productionEvidence": "content/completion/calendar-ranges-live.json",
       "nextAction": "Verify current production and complete remaining educational scope",
-      "lastCheckedAt": "2026-12-12T12:31:24.982699+00:00"
+      "lastCheckedAt": "2026-12-12T13:18:45.246576+00:00"
     }
   },
-  "deployment": "dep-dcejk40u01pc73davrpg",
+  "deployment": "dep-dcekap5g1s2s738snkj0",
   "automationReceipts": [
     {
       "id": "Automation_e58f29f628588191a7618304ed85e1d5",
@@ -1807,6 +1811,32 @@
       "lessons": 2020,
       "worksheets": 5563,
       "workedExercises": 2409,
+      "detailedExplanations": 1012,
+      "calendarAndInstitutionPages": 276,
+      "games": 31,
+      "toolsAndGames": 301,
+      "calendarPages": 276,
+      "institutions": 56,
+      "healthyNewsSources": 117,
+      "publicPagesExcludingNews": 10417,
+      "reviewedIntents": 824,
+      "reviewedPhrases": 4739
+    }
+  },
+  "binaryStorageVerification": {
+    "receipt": "binary-storage-live.json",
+    "checkedUTC": "2026-12-12T13:18:45.246576+00:00",
+    "release": "cd51bd389e2e4bce668a3f95127177fc24f517a7",
+    "addedExercises": 24,
+    "lessons": [
+      "https://kitaalef.com/learn/decimal-to-binary",
+      "https://kitaalef.com/learn/binary-add-carry"
+    ],
+    "catalogueCounts": {
+      "guides": 2238,
+      "lessons": 2020,
+      "worksheets": 5563,
+      "workedExercises": 2433,
       "detailedExplanations": 1012,
       "calendarAndInstitutionPages": 276,
       "games": 31,
