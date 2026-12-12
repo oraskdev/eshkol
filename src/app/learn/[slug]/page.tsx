@@ -1,3 +1,4 @@
+import { DivisionLab } from "@/components/learning/DivisionLab";
 import { PlaceValueLab } from "@/components/learning/PlaceValueLab";
 import { DecimalGrids } from "@/components/learning/DecimalGrids";
 import { FractionStrips } from "@/components/learning/FractionStrips";
@@ -111,6 +112,9 @@ export default async function ResourcePage({ params }: Props) {
         )}
         {(r.slug === "rounding-estimate-sum" || r.slug === "decimal-times-ten-hundred-thousand") && (
           <PlaceValueLab key={r.slug} round={r.slug === "rounding-estimate-sum"} />
+        )}
+        {(r.slug === "fair-division-remainders" || r.slug === "long-division-with-remainder") && (
+          <DivisionLab key={r.slug} long={r.slug === "long-division-with-remainder"} />
         )}
         <AreaModel slug={r.slug} />
         <ClockReading slug={r.slug} />

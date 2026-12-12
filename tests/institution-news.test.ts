@@ -406,3 +406,11 @@ it("registers the verified Israeli education sources", () => {
   for (const k of ["press-ort-org-il", "press-teva-org-il"])
     expect(registry.find((r) => r.key === k)?.locality).toBe("IL");
 });
+
+it("recognizes source-based student inquiry lessons without admitting generic or sensitive headlines", async () => {
+  const { newsTier } = await import("../scripts/editorial/institution-news");
+  expect(newsTier("Helping Students Investigate Data and Democracy with Hollerith’s Punch Cards and Census Visualizations")).toBe(2);
+  expect(newsTier("Inviting students to compare two maps")).toBe(2);
+  expect(newsTier("Helping students investigate political campaigns")).toBe(0);
+  expect(newsTier("Helping students with registration")).toBe(0);
+});
