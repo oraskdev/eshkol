@@ -39,7 +39,7 @@ const labels = {
   processing: "אימות או עיבוד לא היו זמינים",
   other: "סיבה אחרת",
 };
-function category(reason: string): keyof typeof labels {
+export function newsHoldCategory(reason: string): keyof typeof labels {
   const repeated = reason.startsWith(newsReview.retried);
   switch (repeated ? reason.slice(newsReview.retried.length) : reason) {
     case newsReview.evidence: return repeated ? "exhausted" : "evidence";
@@ -65,7 +65,7 @@ function category(reason: string): keyof typeof labels {
 export function summarizeNewsHolds(groups: Group[]) {
   const counts = new Map<string,number>();
   for (const {reason,_count} of groups) {
-    const label = labels[category(reason)];
+    const label = labels[newsHoldCategory(reason)];
     counts.set(label, (counts.get(label) ?? 0) + _count);
   }
   return Array.from(counts,([label,count])=>({label,count})).sort((a,b)=>b.count-a.count || a.label.localeCompare(b.label,"he"));

@@ -1,3 +1,4 @@
+import { RatioLab } from "@/components/learning/RatioLab";
 import { PrimeLab } from "@/components/learning/PrimeLab";
 import { DivisionLab } from "@/components/learning/DivisionLab";
 import { PlaceValueLab } from "@/components/learning/PlaceValueLab";
@@ -119,6 +120,9 @@ export default async function ResourcePage({ params }: Props) {
         )}
         {(r.slug === "sieve-primes-to-fifty" || r.slug === "prime-factor-tree") && (
           <PrimeLab key={r.slug} sieve={r.slug === "sieve-primes-to-fifty"} />
+        )}
+        {(r.slug === "reduced-ratio" || r.slug === "aspect-fit") && (
+          <RatioLab key={r.slug} image={r.slug === "aspect-fit"} />
         )}
         <AreaModel slug={r.slug} />
         <ClockReading slug={r.slug} />

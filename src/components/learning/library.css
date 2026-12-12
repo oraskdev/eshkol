@@ -381,3 +381,4 @@
 .measure-lab fieldset label { margin: 0; min-width: 3.25rem; }
 .measure-lab svg { display: block; width: min(100%, 21rem); margin-inline: auto; background: white; border-radius: .75rem; }
 .measure-lab details { margin-block: .8rem; }
+.measure-lab.ratio-lab fieldset label { padding-inline: .65rem; }

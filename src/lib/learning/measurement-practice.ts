@@ -1,3 +1,4 @@
+import ratios from "./ratio-practice.json";
 import primes from "./prime-practice.json";
 import division from "./division-practice.json";
 import place from "./place-practice.json";
@@ -11,13 +12,14 @@ import displacement from "./displacement-practice.json";
 import scales from "./scale-practice.json";
 import time from "./time-practice.json";
 
-const lessons = { ...primes, ...division, ...place, ...decimals, ...fractions, ...displacement, ...scales, ...time, ...gradeThree, ...area, ...perimeter, ...graphs };
+const lessons = { ...ratios, ...primes, ...division, ...place, ...decimals, ...fractions, ...displacement, ...scales, ...time, ...gradeThree, ...area, ...perimeter, ...graphs };
 
 export function measurementPractice(slug: string) {
   return Object.hasOwn(lessons, slug) ? lessons[slug as keyof typeof lessons] : [];
 }
 
 export function practiceHeadings(slug: string, graph: boolean) {
+  if (Object.hasOwn(ratios, slug)) return { questions: "תרגול ביחס ובקנה מידה", solutions: "פתרונות לתרגול ביחס ובקנה מידה" };
   if (Object.hasOwn(primes, slug)) return { questions: "תרגול בגורמים ובמספרים ראשוניים", solutions: "פתרונות לתרגול בגורמים ובמספרים ראשוניים" };
   if (Object.hasOwn(division, slug)) return { questions: "תרגול בחילוק עם שארית", solutions: "פתרונות לתרגול בחילוק עם שארית" };
   if (Object.hasOwn(place, slug)) {
