@@ -1,4 +1,4 @@
-import { newsReview } from "../../src/lib/growth/news-review";
+import { newsHoldCategory, newsReview } from "../../src/lib/growth/news-review";
 import { createHash } from "node:crypto";
 import type { PrismaClient } from "@prisma/client";
 import { z } from "zod";
@@ -424,6 +424,30 @@ const CORROBORATION_HOLD =
   newsReview.evidence;
 const RETRIED = newsReview.retried;
 const HOLD_COOLDOWN = 12 * 3600000;
+// An older attempt can still exist after the headline or eligibility rules change.
+// Join by record key before counting so unrelated holds cannot explain a topical gap.
+export function topicalNewsCounts(
+  eligible: ReadonlyArray<{ key: string; title: string }>,
+  jobs: ReadonlyMap<string, { state: string; reason: string }>,
+) {
+  const counts: Record<string, number> = {
+    topical: 0, topicalHeld: 0, topicalUnattempted: 0, topicalOtherState: 0,
+  };
+  for (const record of eligible) {
+    if (!newsTier(record.title)) continue;
+    counts.topical++;
+    const job = jobs.get(prefix + record.key);
+    if (!job) counts.topicalUnattempted++;
+    else if (job.state !== "HOLD") counts.topicalOtherState++;
+    else {
+      counts.topicalHeld++;
+      const field = "topicalHold_" + newsHoldCategory(job.reason);
+      counts[field] = (counts[field] ?? 0) + 1;
+    }
+  }
+  return counts;
+}
+
 export async function publishInstitutionReport(
   db: PrismaClient,
   now = new Date(),
@@ -482,7 +506,7 @@ export async function publishInstitutionReport(
     return idle("no-candidate", {
       eligible: eligible.length,
       inFocus: eligible.filter((r) => focus.test(r.title)).length,
-      topical: eligible.filter((r) => topical(r.title) && !restricted.test(r.title)).length,
+      ...topicalNewsCounts(eligible, jobs),
       attempted: attempted.length,
       held: attempted.filter((j) => j.state === "HOLD").length,
     });

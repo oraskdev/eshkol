@@ -437,3 +437,26 @@ it("distinguishes draft failures without returning the draft in the hold reason"
   expect(check({ eventDate: "tomorrow" })).toBe(newsReview.date);
   expect(checkNewsDraft(draft, paragraphs, [draft]).hold).toBe(newsReview.originality);
 });
+
+it("joins topical records to their own holds without logging titles, keys or raw reasons", async () => {
+  const { topicalNewsCounts } = await import("../scripts/editorial/institution-news");
+  const titles = ["School library", "Research", "Teacher workshop", "STEM classroom",
+    "Curriculum", "Stock market", "School violence"];
+  const records = titles.map((title, i) => ({ title, key: "internal-" + i }));
+  const jobs = new Map([
+    ["education-wire-internal-0", { state: "HOLD", reason: newsReview.evidence }],
+    ["education-wire-internal-1", { state: "HOLD", reason: newsReview.retried + newsReview.evidence }],
+    ["education-wire-internal-2", { state: "HOLD", reason: "private note" }],
+    ["education-wire-internal-3", { state: "RETRY", reason: "delayed" }],
+    ["education-wire-internal-5", { state: "HOLD", reason: newsReview.draft }],
+    ["education-wire-internal-6", { state: "HOLD", reason: newsReview.declined }],
+  ]);
+  // Five holds and five topical titles, but only three records belong to both groups.
+  expect(topicalNewsCounts(records, jobs)).toEqual({
+    topical: 5, topicalHeld: 3, topicalUnattempted: 1, topicalOtherState: 1,
+    topicalHold_evidence: 1, topicalHold_exhausted: 1, topicalHold_other: 1,
+  });
+  expect(topicalNewsCounts([], jobs)).toEqual({
+    topical: 0, topicalHeld: 0, topicalUnattempted: 0, topicalOtherState: 0,
+  });
+});
