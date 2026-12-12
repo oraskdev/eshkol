@@ -14,6 +14,9 @@ export function measurementPractice(slug: string) {
 }
 
 export function practiceHeadings(slug: string, graph: boolean) {
+  if (slug === "add-fractions-unlike-denominators") {
+    return { questions: "תרגול בשברים לכיתות ה׳–ו׳", solutions: "פתרונות לתרגול בשברים" };
+  }
   if (Object.hasOwn(fractions, slug)) {
     return { questions: "תרגול בשברים", solutions: "פתרונות לתרגול בשברים" };
   }

@@ -14,6 +14,8 @@ export const measurementRevisions: Readonly<Partial<Record<string, string>>> = {
   "/learn/clock-five-minute-steps": "2026-12-11",
   "/learn/fraction-of-a-set-counters": "2026-12-12",
   "/learn/whole-from-unit-fraction": "2026-12-12",
+  "/learn/add-fractions-unlike-denominators": "2026-12-12",
+  "/learn/mixed-number-improper-fraction": "2026-12-12",
   "/learn/fraction-benchmark": "2026-12-12",
   "/learn/equivalent-fractions-number-line": "2026-12-12",
   "/learn/clock-midnight": "2026-12-12",

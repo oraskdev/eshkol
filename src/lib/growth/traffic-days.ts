@@ -1,5 +1,7 @@
 import type { growthPeriod } from "./period";
 
+export const MIN_DAILY_VISITORS = 5;
+
 type DailyCount = { day: string; views: number; visitors: number };
 
 export function trafficDays(period: ReturnType<typeof growthPeriod>, counts: DailyCount[]) {
@@ -9,7 +11,7 @@ export function trafficDays(period: ReturnType<typeof growthPeriod>, counts: Dai
     const day = new Date(start).toISOString().slice(0, 10);
     const partial = start + 86400000 > +period.until;
     const row = observed.get(day);
-    const visible = row && row.visitors >= 5;
+    const visible = row && row.visitors >= MIN_DAILY_VISITORS;
     return {
       day, partial,
       status: !row ? "missing" : visible ? "visible" : "suppressed",
@@ -24,4 +26,10 @@ export function trafficDays(period: ReturnType<typeof growthPeriod>, counts: Dai
     scale: Math.max(1, ...days.map(d => d.views ?? 0)),
     peaks: closed.length >= 2 ? closed.filter(d => d.views === maximum) : [],
   };
+}
+
+export function dailyTrafficRows(period: ReturnType<typeof growthPeriod>, counts: DailyCount[]) {
+  return trafficDays(period, counts).days.map(d => [
+    "daily", d.day, d.views ?? "", d.visitors ?? "", period.days, d.status, d.partial ? "partial" : "closed",
+  ]);
 }
