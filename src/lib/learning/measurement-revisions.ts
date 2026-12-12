@@ -1,5 +1,17 @@
 // UTC date of the most recent substantive learning resource edit, retained across builds.
 export const measurementRevisions: Readonly<Partial<Record<string, string>>> = {
+  "/calendars/ucsd-quarter-openings-2026-27": "2026-12-12",
+  "/calendars/uci-grade-and-transcript-dates-2026-27": "2026-12-12",
+  "/calendars/uva-reading-and-january-term-2026-27": "2026-12-12",
+  "/calendars/uga-course-changes-and-finals-2026-27": "2026-12-12",
+  "/calendars/caltech-term-add-drop-2026-27": "2026-12-12",
+  "/calendars/asu-sessions-a-b-c-2026-27": "2026-12-12",
+  "/calendars/notre-dame-saint-marys-reading-days-2026-27": "2026-12-12",
+  "/calendars/sussex-assessments-and-resits-2026-27": "2026-12-12",
+  "/calendars/aberystwyth-semester-overlap-2026-27": "2026-12-12",
+  "/calendars/portsmouth-september-assessments-2026-27": "2026-12-12",
+  "/calendars/royal-holloway-terms-graduation-2026-27": "2026-12-12",
+  "/calendars/exeter-campus-online-terms-2026-27": "2026-12-12",
   "/learn/bubble-sort-comparisons-count": "2026-12-12",
   "/learn/selection-sort-swaps": "2026-12-12",
   "/learn/decimal-to-binary": "2026-12-12",
