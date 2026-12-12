@@ -1,5 +1,9 @@
 # KitaAlef · Production, content and SEO acceptance
 
+## חגים ומועדים לכיתה ד׳
+
+דף חדש ותשעה דפים קיימים עברו אימות בכל ארבע הרמות. [דוח וקבלות](KitaAlef-GRADE-FOUR-HOLIDAYS-2026-12-12.md)
+
 ## מדידת אורך לכיתה ג׳
 
 עשרה דפים עברו אימות בכל ארבע הרמות. חמש כתובות ותיקות נשמרו לבדיקה נפרדת. [דוח וקבלות](KitaAlef-GRADE-THREE-MEASUREMENT-2026-12-12.md)

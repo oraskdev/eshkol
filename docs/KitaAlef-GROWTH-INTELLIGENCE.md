@@ -1,5 +1,7 @@
 # KitaAlef Growth Intelligence — implementation and acceptance
 
+[Grade four holidays](KitaAlef-GRADE-FOUR-HOLIDAYS-2026-12-12.md) adds one standalone printable with four tasks. All nine existing sheets were checked with the new one.
+
 [Grade three length measurement](KitaAlef-GRADE-THREE-MEASUREMENT-2026-12-12.md) adds ten verified standalone printables and forty solved tasks. Catalogue thresholds still need individual print review elsewhere.
 
 [Grade two length measurement](KitaAlef-GRADE-TWO-MEASUREMENT-2026-12-12.md) adds ten verified standalone printables and forty staged tasks. Catalogue thresholds still need individual print review elsewhere.

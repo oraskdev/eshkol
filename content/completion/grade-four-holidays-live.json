@@ -1,0 +1,944 @@
+{
+  "release": "b42dd3bd686943888a53fe572688030e419f36fc",
+  "render": {
+    "release": "b42dd3bd686943888a53fe572688030e419f36fc",
+    "id": "dep-dceqkuflk1mc73c8uv0g",
+    "status": "live",
+    "finishedAt": "2026-12-12T20:28:35.07543Z"
+  },
+  "checkedUTC": "2026-12-12T20:29:43.737269+00:00",
+  "lessonURL": "https://kitaalef.com/learn/pilgrim-festivals-farm-seasons",
+  "linksFromLesson": [
+    "sukkot-invitation-evidence",
+    "pilgrim-festivals-review-t8",
+    "omer-count-dates-y3",
+    "pilgrim-festivals-y3"
+  ],
+  "worksheetPR": "https://github.com/oraskdev/eshkol/pull/434",
+  "productionPR": "https://github.com/oraskdev/eshkol/pull/435",
+  "checks": [
+    "https://github.com/oraskdev/eshkol/actions/runs/49019526335/job/150777571192",
+    "https://github.com/oraskdev/eshkol/actions/runs/49020714976/job/150781425566"
+  ],
+  "grade": "ד",
+  "subject": "חגים ומועדים",
+  "sources": [
+    {
+      "url": "https://www.sefaria.org/Deuteronomy.16.13-15",
+      "apiResponseSHA256": "4fd5100ef0bcfe9162c5f760824fa3de137aa5db084a6914af75fcb523a0ff98"
+    },
+    {
+      "url": "https://www.sefaria.org/Exodus.34.22",
+      "apiResponseSHA256": "93d5ea4544119efbebbf79ce2248e6cab08c6f021d7de556ab1457aabfefa228"
+    },
+    {
+      "url": "https://www.sefaria.org/Leviticus.23.15-16",
+      "apiResponseSHA256": "304c81cd38592471966baafcbff053d713b788bc849f6e2a46515408e86b1511"
+    },
+    {
+      "url": "https://www.sefaria.org/Leviticus.23.42-43",
+      "apiResponseSHA256": "19b6d2a23994364921d0837cb0ef81591f67f08b15886f14bf01acdc885a4e70"
+    },
+    {
+      "url": "https://www.sefaria.org/Shabbat.21b.5",
+      "apiResponseSHA256": "1aa82b5247076a62e7aff0ed5e0c08f012a19e5cb929e78e6bdbd9493c90870c"
+    }
+  ],
+  "ageEvidence": "The existing age-matched curriculum includes grade four holidays. The new text builds on the grades four to six pilgrimage festival lesson. Each of the other nine ranges includes grade four.",
+  "answerReview": "Checked excerpts against Deuteronomy, distinguished textual facts from creative choices and checked the agricultural references. Reviewed customary scroll readings as customs. Recalculated Omer dates, division by seven, helpers and daily candle totals.",
+  "newDistinct": 1,
+  "newTasks": 4,
+  "distinctAccepted": 10,
+  "acceptedTasks": 40,
+  "publicFilters": [
+    {
+      "url": "https://kitaalef.com/worksheets?band=%D7%93&subject=%D7%97%D7%92%D7%99%D7%9D+%D7%95%D7%9E%D7%95%D7%A2%D7%93%D7%99%D7%9D&level=",
+      "level": "",
+      "slugs": [
+        "hanukkah-candle-riddles-t19",
+        "hanukkah-candles-total-practice-n35",
+        "hanukkah-menorah-word-problems-n35",
+        "omer-count-dates-y3",
+        "omer-count-hebrew-calendar-n35",
+        "omer-count-riddles-t21",
+        "omer-weeks-and-days-drill-n35",
+        "pilgrim-festivals-review-t8",
+        "pilgrim-festivals-y3",
+        "sukkot-invitation-evidence"
+      ],
+      "acceptedSlugs": [
+        "sukkot-invitation-evidence",
+        "omer-count-riddles-t21",
+        "hanukkah-candle-riddles-t19",
+        "hanukkah-menorah-word-problems-n35",
+        "hanukkah-candles-total-practice-n35",
+        "omer-count-hebrew-calendar-n35",
+        "omer-weeks-and-days-drill-n35",
+        "pilgrim-festivals-review-t8",
+        "omer-count-dates-y3",
+        "pilgrim-festivals-y3"
+      ]
+    },
+    {
+      "url": "https://kitaalef.com/worksheets?band=%D7%93&subject=%D7%97%D7%92%D7%99%D7%9D+%D7%95%D7%9E%D7%95%D7%A2%D7%93%D7%99%D7%9D&level=%D7%91%D7%A1%D7%99%D7%A1",
+      "level": "בסיס",
+      "slugs": [
+        "hanukkah-candle-riddles-t19",
+        "hanukkah-candles-total-practice-n35",
+        "hanukkah-menorah-word-problems-n35",
+        "omer-count-dates-y3",
+        "omer-count-hebrew-calendar-n35",
+        "omer-count-riddles-t21",
+        "omer-weeks-and-days-drill-n35",
+        "pilgrim-festivals-review-t8",
+        "pilgrim-festivals-y3",
+        "sukkot-invitation-evidence"
+      ],
+      "acceptedSlugs": [
+        "sukkot-invitation-evidence",
+        "omer-count-riddles-t21",
+        "hanukkah-candle-riddles-t19",
+        "hanukkah-menorah-word-problems-n35",
+        "hanukkah-candles-total-practice-n35",
+        "omer-count-hebrew-calendar-n35",
+        "omer-weeks-and-days-drill-n35",
+        "pilgrim-festivals-review-t8",
+        "omer-count-dates-y3",
+        "pilgrim-festivals-y3"
+      ]
+    },
+    {
+      "url": "https://kitaalef.com/worksheets?band=%D7%93&subject=%D7%97%D7%92%D7%99%D7%9D+%D7%95%D7%9E%D7%95%D7%A2%D7%93%D7%99%D7%9D&level=%D7%91%D7%99%D7%A0%D7%99%D7%99%D7%9D",
+      "level": "ביניים",
+      "slugs": [
+        "hanukkah-candle-riddles-t19",
+        "hanukkah-candles-total-practice-n35",
+        "hanukkah-menorah-word-problems-n35",
+        "omer-count-dates-y3",
+        "omer-count-hebrew-calendar-n35",
+        "omer-count-riddles-t21",
+        "omer-weeks-and-days-drill-n35",
+        "pilgrim-festivals-review-t8",
+        "pilgrim-festivals-y3",
+        "sukkot-invitation-evidence"
+      ],
+      "acceptedSlugs": [
+        "sukkot-invitation-evidence",
+        "omer-count-riddles-t21",
+        "hanukkah-candle-riddles-t19",
+        "hanukkah-menorah-word-problems-n35",
+        "hanukkah-candles-total-practice-n35",
+        "omer-count-hebrew-calendar-n35",
+        "omer-weeks-and-days-drill-n35",
+        "pilgrim-festivals-review-t8",
+        "omer-count-dates-y3",
+        "pilgrim-festivals-y3"
+      ]
+    },
+    {
+      "url": "https://kitaalef.com/worksheets?band=%D7%93&subject=%D7%97%D7%92%D7%99%D7%9D+%D7%95%D7%9E%D7%95%D7%A2%D7%93%D7%99%D7%9D&level=%D7%99%D7%99%D7%A9%D7%95%D7%9D",
+      "level": "יישום",
+      "slugs": [
+        "hanukkah-candle-riddles-t19",
+        "hanukkah-candles-total-practice-n35",
+        "hanukkah-menorah-word-problems-n35",
+        "omer-count-dates-y3",
+        "omer-count-hebrew-calendar-n35",
+        "omer-count-riddles-t21",
+        "omer-weeks-and-days-drill-n35",
+        "pilgrim-festivals-review-t8",
+        "pilgrim-festivals-y3",
+        "sukkot-invitation-evidence"
+      ],
+      "acceptedSlugs": [
+        "sukkot-invitation-evidence",
+        "omer-count-riddles-t21",
+        "hanukkah-candle-riddles-t19",
+        "hanukkah-menorah-word-problems-n35",
+        "hanukkah-candles-total-practice-n35",
+        "omer-count-hebrew-calendar-n35",
+        "omer-weeks-and-days-drill-n35",
+        "pilgrim-festivals-review-t8",
+        "omer-count-dates-y3",
+        "pilgrim-festivals-y3"
+      ]
+    },
+    {
+      "url": "https://kitaalef.com/worksheets?band=%D7%93&subject=%D7%97%D7%92%D7%99%D7%9D+%D7%95%D7%9E%D7%95%D7%A2%D7%93%D7%99%D7%9D&level=%D7%94%D7%A2%D7%9E%D7%A7%D7%94",
+      "level": "העמקה",
+      "slugs": [
+        "hanukkah-candle-riddles-t19",
+        "hanukkah-candles-total-practice-n35",
+        "hanukkah-menorah-word-problems-n35",
+        "omer-count-dates-y3",
+        "omer-count-hebrew-calendar-n35",
+        "omer-count-riddles-t21",
+        "omer-weeks-and-days-drill-n35",
+        "pilgrim-festivals-review-t8",
+        "pilgrim-festivals-y3",
+        "sukkot-invitation-evidence"
+      ],
+      "acceptedSlugs": [
+        "sukkot-invitation-evidence",
+        "omer-count-riddles-t21",
+        "hanukkah-candle-riddles-t19",
+        "hanukkah-menorah-word-problems-n35",
+        "hanukkah-candles-total-practice-n35",
+        "omer-count-hebrew-calendar-n35",
+        "omer-weeks-and-days-drill-n35",
+        "pilgrim-festivals-review-t8",
+        "omer-count-dates-y3",
+        "pilgrim-festivals-y3"
+      ]
+    }
+  ],
+  "assignments": {
+    "sukkot-invitation-evidence": "ד",
+    "omer-count-riddles-t21": "ג׳–ה׳",
+    "hanukkah-candle-riddles-t19": "ג׳–ו׳",
+    "hanukkah-menorah-word-problems-n35": "ג׳–ו׳",
+    "hanukkah-candles-total-practice-n35": "ג׳–ו׳",
+    "omer-count-hebrew-calendar-n35": "ג׳–ה׳",
+    "omer-weeks-and-days-drill-n35": "ג׳–ה׳",
+    "pilgrim-festivals-review-t8": "ד׳–ו׳",
+    "omer-count-dates-y3": "ד׳–ו׳",
+    "pilgrim-festivals-y3": "ד׳–ו׳"
+  },
+  "signedPDFs": [
+    {
+      "slug": "sukkot-invitation-evidence",
+      "tasks": 4,
+      "pages": 2,
+      "signedContentHash": "92380100246d39b8c7762e750c9ee7c6018135d744b8b35e949c5af4ccb0da3f",
+      "previewHash": "d9659805967a511d60df5040e5f9a5fc2f56f92bf0c6200bc035657079325dfe",
+      "bodyPixelDifference": 1.162,
+      "watermarks": 2
+    },
+    {
+      "slug": "omer-count-riddles-t21",
+      "tasks": 4,
+      "pages": 2,
+      "signedContentHash": "75f91d782b88438c418497f3b6122e34435113f5068928b9a1b1221ccdefe18e",
+      "previewHash": "80bd5771395dc09ab5648938e297711d09031feef530a910067b4612ecc02af0",
+      "bodyPixelDifference": 0.595,
+      "watermarks": 2
+    },
+    {
+      "slug": "hanukkah-candle-riddles-t19",
+      "tasks": 4,
+      "pages": 2,
+      "signedContentHash": "7c7c32ca2cd8447237d7b6555bf06848f7efef93ed3256c940cd5ce0458ee8ca",
+      "previewHash": "0113051c6f952f85b4516b2210ec1d3f70467972afe37d8e96490ae4e46a5bdb",
+      "bodyPixelDifference": 0.726,
+      "watermarks": 2
+    },
+    {
+      "slug": "hanukkah-menorah-word-problems-n35",
+      "tasks": 4,
+      "pages": 2,
+      "signedContentHash": "1af74626dfb9f7fb62449c94472b9cc9f7c42060ed47c91b69603b5e539becb8",
+      "previewHash": "6c4a072c88d9409976d3d327ee3c2990ec96a6746c8d510e214cbf010d35651e",
+      "bodyPixelDifference": 0.668,
+      "watermarks": 2
+    },
+    {
+      "slug": "hanukkah-candles-total-practice-n35",
+      "tasks": 4,
+      "pages": 2,
+      "signedContentHash": "042f0c2a39db08d675db653d125d457516a715e4131866aa99c0e332bf2bfcba",
+      "previewHash": "45ef721d92b8192f69168b051f20d877878fbabecec1796c9938ee2517c44b2d",
+      "bodyPixelDifference": 0.594,
+      "watermarks": 2
+    },
+    {
+      "slug": "omer-count-hebrew-calendar-n35",
+      "tasks": 4,
+      "pages": 2,
+      "signedContentHash": "cfbe603eb68a38489ace8c84a60b6881201390d794d1b560cf48ba65d310fee4",
+      "previewHash": "228638e0965ea9f8d886ec7f972f8f3b37ccdb78f4a0b0dd946de0fa1a14fb56",
+      "bodyPixelDifference": 0.701,
+      "watermarks": 2
+    },
+    {
+      "slug": "omer-weeks-and-days-drill-n35",
+      "tasks": 4,
+      "pages": 2,
+      "signedContentHash": "e9ff2265846d9a8af530d63729d37a10fa9c957394e2ab07464344f6ba3ede0a",
+      "previewHash": "f6a965fe1e45379d17aa02aa2496bd4e524549a2622a32797bf2a63f4b9a9363",
+      "bodyPixelDifference": 0.589,
+      "watermarks": 2
+    },
+    {
+      "slug": "pilgrim-festivals-review-t8",
+      "tasks": 4,
+      "pages": 2,
+      "signedContentHash": "be8f9df73f7d5d270e92ba6b5fe3419feecc259e3c5fb582e80d92782cd9528b",
+      "previewHash": "6b637b86e8842f5447479c89deb06e9ab9b50a885d8d8a748c526baea9d968fc",
+      "bodyPixelDifference": 0.704,
+      "watermarks": 2
+    },
+    {
+      "slug": "omer-count-dates-y3",
+      "tasks": 4,
+      "pages": 2,
+      "signedContentHash": "2add7247e5790ab63c329f27520009572a9e5db7c9b5fba702e45082abac7dc1",
+      "previewHash": "520f12a1e7f6fe855fff844b938d371e933145088d739ea1bbea1494c1a1db79",
+      "bodyPixelDifference": 0.7,
+      "watermarks": 2
+    },
+    {
+      "slug": "pilgrim-festivals-y3",
+      "tasks": 4,
+      "pages": 2,
+      "signedContentHash": "5e43366a4dca7e85cae5c537bb89a400132a402de609d353dc01af58ab1712b7",
+      "previewHash": "c0e57789cdf241d621597f2bf0dab9aa378ce8b18e095b71a18e8e374ee0ade1",
+      "bodyPixelDifference": 0.645,
+      "watermarks": 2
+    }
+  ],
+  "qrFooters": [
+    {
+      "page": 1,
+      "url": "https://kitaalef.com/worksheets/sukkot-invitation-evidence"
+    },
+    {
+      "page": 2,
+      "url": "https://kitaalef.com/worksheets/sukkot-invitation-evidence"
+    },
+    {
+      "page": 1,
+      "url": "https://kitaalef.com/worksheets/omer-count-riddles-t21"
+    },
+    {
+      "page": 2,
+      "url": "https://kitaalef.com/worksheets/omer-count-riddles-t21"
+    },
+    {
+      "page": 1,
+      "url": "https://kitaalef.com/worksheets/hanukkah-candle-riddles-t19"
+    },
+    {
+      "page": 2,
+      "url": "https://kitaalef.com/worksheets/hanukkah-candle-riddles-t19"
+    },
+    {
+      "page": 1,
+      "url": "https://kitaalef.com/worksheets/hanukkah-menorah-word-problems-n35"
+    },
+    {
+      "page": 2,
+      "url": "https://kitaalef.com/worksheets/hanukkah-menorah-word-problems-n35"
+    },
+    {
+      "page": 1,
+      "url": "https://kitaalef.com/worksheets/hanukkah-candles-total-practice-n35"
+    },
+    {
+      "page": 2,
+      "url": "https://kitaalef.com/worksheets/hanukkah-candles-total-practice-n35"
+    },
+    {
+      "page": 1,
+      "url": "https://kitaalef.com/worksheets/omer-count-hebrew-calendar-n35"
+    },
+    {
+      "page": 2,
+      "url": "https://kitaalef.com/worksheets/omer-count-hebrew-calendar-n35"
+    },
+    {
+      "page": 1,
+      "url": "https://kitaalef.com/worksheets/omer-weeks-and-days-drill-n35"
+    },
+    {
+      "page": 2,
+      "url": "https://kitaalef.com/worksheets/omer-weeks-and-days-drill-n35"
+    },
+    {
+      "page": 1,
+      "url": "https://kitaalef.com/worksheets/pilgrim-festivals-review-t8"
+    },
+    {
+      "page": 2,
+      "url": "https://kitaalef.com/worksheets/pilgrim-festivals-review-t8"
+    },
+    {
+      "page": 1,
+      "url": "https://kitaalef.com/worksheets/omer-count-dates-y3"
+    },
+    {
+      "page": 2,
+      "url": "https://kitaalef.com/worksheets/omer-count-dates-y3"
+    },
+    {
+      "page": 1,
+      "url": "https://kitaalef.com/worksheets/pilgrim-festivals-y3"
+    },
+    {
+      "page": 2,
+      "url": "https://kitaalef.com/worksheets/pilgrim-festivals-y3"
+    }
+  ],
+  "guestDenied": 401,
+  "crossAccountDenied": 403,
+  "accessibilityAndMobile": {
+    "rows": [
+      {
+        "width": 320,
+        "tables": [],
+        "rtl": true,
+        "card": true,
+        "detail": true,
+        "keyboardZoomFocus": true,
+        "saveGated": true,
+        "retryTested": true
+      },
+      {
+        "width": 390,
+        "tables": [],
+        "rtl": true,
+        "card": true,
+        "detail": true,
+        "keyboardZoomFocus": true,
+        "saveGated": true,
+        "retryTested": false
+      },
+      {
+        "width": 430,
+        "tables": [],
+        "rtl": true,
+        "card": true,
+        "detail": true,
+        "keyboardZoomFocus": true,
+        "saveGated": true,
+        "retryTested": false
+      },
+      {
+        "width": 768,
+        "tables": [],
+        "rtl": true,
+        "card": true,
+        "detail": true,
+        "keyboardZoomFocus": true,
+        "saveGated": true,
+        "retryTested": false
+      },
+      {
+        "width": 1440,
+        "tables": [],
+        "rtl": true,
+        "card": true,
+        "detail": true,
+        "keyboardZoomFocus": true,
+        "saveGated": true,
+        "retryTested": false
+      }
+    ],
+    "axe": [
+      {
+        "url": "https://kitaalef.com/worksheets?band=%D7%93&subject=%D7%97%D7%92%D7%99%D7%9D+%D7%95%D7%9E%D7%95%D7%A2%D7%93%D7%99%D7%9D",
+        "passed": 28,
+        "violations": [],
+        "manual": [
+          "color-contrast",
+          "label-content-name-mismatch"
+        ]
+      },
+      {
+        "url": "https://kitaalef.com/worksheets/sukkot-invitation-evidence",
+        "passed": 26,
+        "violations": [],
+        "manual": [
+          "color-contrast",
+          "label-content-name-mismatch"
+        ]
+      },
+      {
+        "url": "https://kitaalef.com/learn/pilgrim-festivals-farm-seasons",
+        "passed": 26,
+        "violations": [],
+        "manual": [
+          "color-contrast",
+          "label-content-name-mismatch"
+        ]
+      }
+    ]
+  },
+  "installedPWA": {
+    "release": "b42dd3bd686943888a53fe572688030e419f36fc",
+    "manifestId": "https://kitaalef.com/",
+    "registration": {
+      "badgeCount": 0,
+      "fileHandlers": []
+    },
+    "pages": [
+      {
+        "name": "installed-pwa-navigation",
+        "url": "https://kitaalef.com/worksheets?band=%D7%93&subject=%D7%97%D7%92%D7%99%D7%9D+%D7%95%D7%9E%D7%95%D7%A2%D7%93%D7%99%D7%9D",
+        "width": 420,
+        "standalone": true
+      },
+      {
+        "name": "installed-pwa-worksheet",
+        "url": "https://kitaalef.com/worksheets/sukkot-invitation-evidence",
+        "width": 420,
+        "standalone": true
+      },
+      {
+        "name": "installed-pwa-registration",
+        "url": "https://kitaalef.com/worksheets/sukkot-invitation-evidence",
+        "width": 420,
+        "standalone": true
+      }
+    ]
+  },
+  "sitemaps": [
+    {
+      "url": "https://kitaalef.com/sitemap.xml",
+      "result": "pass"
+    },
+    {
+      "url": "https://kitaalef.com/sitemaps/site.xml",
+      "entries": 25,
+      "result": "pass"
+    },
+    {
+      "url": "https://kitaalef.com/sitemaps/learning.xml",
+      "entries": 2021,
+      "result": "pass"
+    },
+    {
+      "url": "https://kitaalef.com/sitemaps/worksheets.xml",
+      "entries": 5698,
+      "result": "pass"
+    },
+    {
+      "url": "https://kitaalef.com/sitemaps/kindergarten.xml",
+      "entries": 402,
+      "result": "pass"
+    },
+    {
+      "url": "https://kitaalef.com/sitemaps/teachers.xml",
+      "entries": 7,
+      "result": "pass"
+    },
+    {
+      "url": "https://kitaalef.com/sitemaps/parents.xml",
+      "entries": 1,
+      "result": "pass"
+    },
+    {
+      "url": "https://kitaalef.com/sitemaps/students.xml",
+      "entries": 1,
+      "result": "pass"
+    },
+    {
+      "url": "https://kitaalef.com/sitemaps/exams.xml",
+      "entries": 2,
+      "result": "pass"
+    },
+    {
+      "url": "https://kitaalef.com/sitemaps/games.xml",
+      "entries": 32,
+      "result": "pass"
+    },
+    {
+      "url": "https://kitaalef.com/sitemaps/tools.xml",
+      "entries": 272,
+      "result": "pass"
+    },
+    {
+      "url": "https://kitaalef.com/sitemaps/calendar.xml",
+      "entries": 301,
+      "result": "pass"
+    },
+    {
+      "url": "https://kitaalef.com/sitemaps/magazine.xml",
+      "entries": 2247,
+      "result": "pass"
+    },
+    {
+      "url": "https://kitaalef.com/sitemaps/news.xml",
+      "entries": 3,
+      "result": "pass"
+    },
+    {
+      "url": "https://kitaalef.com/sitemaps/recent-news.xml",
+      "entries": 1,
+      "result": "pass"
+    },
+    {
+      "url": "https://kitaalef.com/sitemaps/languages.xml",
+      "entries": 6,
+      "result": "pass"
+    }
+  ],
+  "baselineRelease": "f0f07dca0806ae30569688f72b9a1f74991bb21f",
+  "policy": "age-matched-source-v1",
+  "catalogue": {
+    "eligibleCoverage": {
+      "total": 2548,
+      "satisfied": 1232,
+      "remaining": 1316,
+      "empty": 355
+    },
+    "before": {
+      "total": 2548,
+      "satisfied": 1228,
+      "remaining": 1320,
+      "empty": 355
+    },
+    "eligiblePairs": 637,
+    "unionsChecked": 637,
+    "unionsAtTen": 332,
+    "pairsAllFourAtTen": 300,
+    "distinctWorksheets": 5594,
+    "curriculumAssessment": 2287,
+    "generalPreschoolURLs": 19,
+    "thresholdsDependingOnGeneralPreschool": [
+      {
+        "band": "גן 3–4",
+        "subject": "חשיבה מתמטית",
+        "level": "יישום",
+        "matching": 13,
+        "cohortSpecific": 3
+      },
+      {
+        "band": "גן 4–5",
+        "subject": "חשיבה מתמטית",
+        "level": "יישום",
+        "matching": 10,
+        "cohortSpecific": 0
+      },
+      {
+        "band": "גן 2–3",
+        "subject": "חשיבה מתמטית",
+        "level": "יישום",
+        "matching": 10,
+        "cohortSpecific": 0
+      },
+      {
+        "band": "גן 2–3",
+        "subject": "מתמטיקה",
+        "level": "יישום",
+        "matching": 15,
+        "cohortSpecific": 5
+      }
+    ]
+  },
+  "previouslyAcceptedCohortsRechecked": [
+    {
+      "receipt": "preschool-spatial-56-live.json",
+      "printRelease": "9f45b924744103cad0665245881c728f334d8bee",
+      "unchangedAnswers": 40,
+      "uniqueURLs": 10,
+      "visibleByFilter": {
+        "all": 10,
+        "בסיס": 10,
+        "ביניים": 10,
+        "יישום": 10,
+        "העמקה": 10
+      }
+    },
+    {
+      "receipt": "preschool-health-34-live.json",
+      "printRelease": "a1abbe821652c23933e1b9629205e2bd69d98bbe",
+      "unchangedAnswers": 40,
+      "uniqueURLs": 10,
+      "visibleByFilter": {
+        "all": 10,
+        "בסיס": 10,
+        "ביניים": 10,
+        "יישום": 10,
+        "העמקה": 10
+      }
+    },
+    {
+      "receipt": "preschool-capacity-56-live.json",
+      "printRelease": "deb28cead81b8ec0fe1887ad22e0baf7b6c8d45d",
+      "unchangedAnswers": 40,
+      "uniqueURLs": 10,
+      "visibleByFilter": {
+        "all": 10,
+        "בסיס": 10,
+        "ביניים": 10,
+        "יישום": 10,
+        "העמקה": 10
+      }
+    },
+    {
+      "receipt": "preschool-hebrew-34-live.json",
+      "printRelease": "6f3eb9f8478d7c9f121b7c9f341ff0e2ba1cc31f",
+      "unchangedAnswers": 40,
+      "uniqueURLs": 10,
+      "visibleByFilter": {
+        "all": 10,
+        "בסיס": 10,
+        "ביניים": 10,
+        "יישום": 10,
+        "העמקה": 10
+      }
+    },
+    {
+      "receipt": "grade-one-paper-geometry-live.json",
+      "printRelease": "d5c83c1fe3ee83bcfde717d51aa574fa907cfd87",
+      "unchangedAnswers": 40,
+      "uniqueURLs": 10,
+      "visibleByFilter": {
+        "all": 19,
+        "בסיס": 19,
+        "ביניים": 19,
+        "יישום": 19,
+        "העמקה": 19
+      }
+    },
+    {
+      "receipt": "grade-two-array-geometry-live.json",
+      "printRelease": "298a673d29e1c97174cb71c167a6987bba70f469",
+      "unchangedAnswers": 40,
+      "uniqueURLs": 10,
+      "visibleByFilter": {
+        "all": 19,
+        "בסיס": 19,
+        "ביניים": 19,
+        "יישום": 19,
+        "העמקה": 19
+      }
+    },
+    {
+      "receipt": "grade-one-length-measurement-live.json",
+      "printRelease": "ae77d3534e542f2a83d6eab9ea72fb3bde896e59",
+      "unchangedAnswers": 40,
+      "uniqueURLs": 10,
+      "visibleByFilter": {
+        "all": 15,
+        "בסיס": 10,
+        "ביניים": 10,
+        "יישום": 15,
+        "העמקה": 10
+      }
+    },
+    {
+      "receipt": "grade-two-length-measurement-live.json",
+      "printRelease": "abad8962fa6534ca424ddc43ad8c066274d05ae3",
+      "unchangedAnswers": 40,
+      "uniqueURLs": 10,
+      "visibleByFilter": {
+        "all": 15,
+        "בסיס": 10,
+        "ביניים": 10,
+        "יישום": 15,
+        "העמקה": 10
+      }
+    },
+    {
+      "receipt": "grade-three-length-measurement-live.json",
+      "printRelease": "f0f07dca0806ae30569688f72b9a1f74991bb21f",
+      "unchangedAnswers": 40,
+      "uniqueURLs": 10,
+      "visibleByFilter": {
+        "all": 15,
+        "בסיס": 10,
+        "ביניים": 10,
+        "יישום": 15,
+        "העמקה": 10
+      }
+    }
+  ],
+  "searchIndexing": "Unconfirmed",
+  "verificationNotes": [
+    "The hosted builds and browser suites passed on both pull requests. Local checks covered 1244 tests, static types, ten rendered prints, previews, QR footers and five viewport widths.",
+    "Two existing .invalid accounts were used for download checks. Exclude test activity when interpreting engagement.",
+    "The only new worksheet is sukkot-invitation-evidence. Nine previously published worksheets were reviewed again.",
+    "General preschool assignments affect four thresholds and require exact-cohort review.",
+    "Automated accessibility checks report zero violations. Manual checks for color contrast and label matching remain open.",
+    "At 320 px the ten pages passed text contrast sampling on the heading, task text and tables where present. Visible zoom and save labels matched accessible names and both targets measured at least 44 by 44 CSS pixels. Other page elements still need manual review.",
+    "Local browser used only same-origin resources. Live testing included the public site and installed app."
+  ],
+  "answerChecks": {
+    "verifiedPrompts": 40,
+    "modelDigest": "3e1ad449cc3b1e74da685b0c82dd343f293303de74f6e6b4cc235f11e5822f0f"
+  },
+  "rollout502Polls": 7,
+  "detailChecks320": [
+    {
+      "slug": "sukkot-invitation-evidence",
+      "controls": [
+        {
+          "width": 64.625,
+          "height": 44,
+          "label": "הגדלה"
+        },
+        {
+          "width": 112.140625,
+          "height": 44,
+          "label": "שמירה באוסף"
+        }
+      ],
+      "minimumContrast": 14.02,
+      "textSamples": 5,
+      "horizontalOverflow": 0
+    },
+    {
+      "slug": "omer-count-riddles-t21",
+      "controls": [
+        {
+          "width": 64.625,
+          "height": 44,
+          "label": "הגדלה"
+        },
+        {
+          "width": 112.140625,
+          "height": 44,
+          "label": "שמירה באוסף"
+        }
+      ],
+      "minimumContrast": 14.02,
+      "textSamples": 5,
+      "horizontalOverflow": 0
+    },
+    {
+      "slug": "hanukkah-candle-riddles-t19",
+      "controls": [
+        {
+          "width": 64.625,
+          "height": 44,
+          "label": "הגדלה"
+        },
+        {
+          "width": 112.140625,
+          "height": 44,
+          "label": "שמירה באוסף"
+        }
+      ],
+      "minimumContrast": 14.02,
+      "textSamples": 5,
+      "horizontalOverflow": 0
+    },
+    {
+      "slug": "hanukkah-menorah-word-problems-n35",
+      "controls": [
+        {
+          "width": 64.625,
+          "height": 44,
+          "label": "הגדלה"
+        },
+        {
+          "width": 112.140625,
+          "height": 44,
+          "label": "שמירה באוסף"
+        }
+      ],
+      "minimumContrast": 14.02,
+      "textSamples": 5,
+      "horizontalOverflow": 0
+    },
+    {
+      "slug": "hanukkah-candles-total-practice-n35",
+      "controls": [
+        {
+          "width": 64.625,
+          "height": 44,
+          "label": "הגדלה"
+        },
+        {
+          "width": 112.140625,
+          "height": 44,
+          "label": "שמירה באוסף"
+        }
+      ],
+      "minimumContrast": 14.02,
+      "textSamples": 5,
+      "horizontalOverflow": 0
+    },
+    {
+      "slug": "omer-count-hebrew-calendar-n35",
+      "controls": [
+        {
+          "width": 64.625,
+          "height": 44,
+          "label": "הגדלה"
+        },
+        {
+          "width": 112.140625,
+          "height": 44,
+          "label": "שמירה באוסף"
+        }
+      ],
+      "minimumContrast": 14.02,
+      "textSamples": 5,
+      "horizontalOverflow": 0
+    },
+    {
+      "slug": "omer-weeks-and-days-drill-n35",
+      "controls": [
+        {
+          "width": 64.625,
+          "height": 44,
+          "label": "הגדלה"
+        },
+        {
+          "width": 112.140625,
+          "height": 44,
+          "label": "שמירה באוסף"
+        }
+      ],
+      "minimumContrast": 14.02,
+      "textSamples": 5,
+      "horizontalOverflow": 0
+    },
+    {
+      "slug": "pilgrim-festivals-review-t8",
+      "controls": [
+        {
+          "width": 64.625,
+          "height": 44,
+          "label": "הגדלה"
+        },
+        {
+          "width": 112.140625,
+          "height": 44,
+          "label": "שמירה באוסף"
+        }
+      ],
+      "minimumContrast": 14.02,
+      "textSamples": 5,
+      "horizontalOverflow": 0
+    },
+    {
+      "slug": "omer-count-dates-y3",
+      "controls": [
+        {
+          "width": 64.625,
+          "height": 44,
+          "label": "הגדלה"
+        },
+        {
+          "width": 112.140625,
+          "height": 44,
+          "label": "שמירה באוסף"
+        }
+      ],
+      "minimumContrast": 14.02,
+      "textSamples": 5,
+      "horizontalOverflow": 0
+    },
+    {
+      "slug": "pilgrim-festivals-y3",
+      "controls": [
+        {
+          "width": 64.625,
+          "height": 44,
+          "label": "הגדלה"
+        },
+        {
+          "width": 112.140625,
+          "height": 44,
+          "label": "שמירה באוסף"
+        }
+      ],
+      "minimumContrast": 14.02,
+      "textSamples": 5,
+      "horizontalOverflow": 0
+    }
+  ]
+}
