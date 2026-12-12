@@ -1,3 +1,4 @@
+import { TimeIntervals } from "@/components/learning/TimeIntervals";
 import { MeasureLab } from "@/components/learning/MeasureLab";
 import { LengthExplorer } from "@/components/learning/LengthExplorer";
 import { ClockReading } from "@/components/learning/ClockReading";
@@ -93,6 +94,9 @@ export default async function ResourcePage({ params }: Props) {
         </section>
         <AreaModel slug={r.slug} />
         <ClockReading slug={r.slug} />
+        {(r.slug === "clock-midnight" || r.slug === "hourglass-events") && (
+          <TimeIntervals key={r.slug} night={r.slug === "clock-midnight"} />
+        )}
         {(r.slug === "mass-without-container" || r.slug === "graduated-jug-intervals") && (
           <MeasureLab key={r.slug} jug={r.slug === "graduated-jug-intervals"} />
         )}
