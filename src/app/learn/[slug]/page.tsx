@@ -27,7 +27,9 @@ import { notFound } from "next/navigation";
 import { SiteFrame } from "@/components/marketing/SiteFrame";
 import { ResourceActions } from "@/components/learning/ResourceActions";
 import { instruments } from "@/lib/learning/tool-catalog";
-import { actions, findResource } from "@/lib/learning/catalog";
+import { SortingLab } from "@/components/learning/SortingLab";
+import { lessonNeighbours } from "@/lib/learning/lesson-neighbours";
+import { actions, allResources, findResource } from "@/lib/learning/catalog";
 import { publicMetadata, SITE } from "@/lib/public-site";
 import { allWorksheets } from "@/lib/learning/worksheet-catalog";
 import { prisma } from "@/lib/db";
@@ -55,6 +57,7 @@ export default async function ResourcePage({ params }: Props) {
   const practice = measurementPractice(r.slug);
   const explanation=explanations[r.slug];
   const relatedCalculator = instruments.find(tool => tool.lesson?.[0] === r.slug);
+  const neighbours = lessonNeighbours(r, allResources());
   const relatedSheets = allWorksheets().filter((w) => w.topic === r.slug);
   const ratings = await prisma.learningItem.aggregate({
     where: { slug: r.slug, rating: { not: null } },
@@ -125,6 +128,9 @@ export default async function ResourcePage({ params }: Props) {
         )}
         {(r.slug === "reduced-ratio" || r.slug === "aspect-fit") && (
           <RatioLab key={r.slug} image={r.slug === "aspect-fit"} />
+        )}
+        {(r.slug === "bubble-sort-comparisons-count" || r.slug === "selection-sort-swaps") && (
+          <SortingLab key={r.slug} selection={r.slug === "selection-sort-swaps"} />
         )}
         {(r.slug === "decimal-to-binary" || r.slug === "binary-add-carry") && (
           <BinarySteps key={r.slug} add={r.slug === "binary-add-carry"} />
@@ -213,6 +219,20 @@ export default async function ResourcePage({ params }: Props) {
               {relatedSheets.map((w) => (
                 <li key={w.slug}>
                   <Link href={"/worksheets/" + w.slug}>{w.title}</Link>
+                </li>
+              ))}
+            </ul>
+          </section>
+        )}
+        {neighbours.length > 0 && (
+          <section className="lesson-neighbours" aria-labelledby="more-lessons">
+            <h2 id="more-lessons">{t("עוד פעילויות בתחום")} {t(r.subject)} · {bandLabel(r.band, t.locale)}</h2>
+            <ul>
+              {neighbours.map(lesson => (
+                <li key={lesson.slug}>
+                  <Link prefetch={false} href={"/learn/" + lesson.slug}>
+                    <bdi>{lesson.title}</bdi><span aria-hidden="true">{arrow}</span>
+                  </Link>
                 </li>
               ))}
             </ul>
