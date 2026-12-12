@@ -1,3 +1,4 @@
+import { PlaceValueLab } from "@/components/learning/PlaceValueLab";
 import { DecimalGrids } from "@/components/learning/DecimalGrids";
 import { FractionStrips } from "@/components/learning/FractionStrips";
 import { FractionGroups } from "@/components/learning/FractionGroups";
@@ -107,6 +108,9 @@ export default async function ResourcePage({ params }: Props) {
         )}
         {(r.slug === "decimal-comparison" || r.slug === "decimal-place-workshop") && (
           <DecimalGrids key={r.slug} add={r.slug === "decimal-place-workshop"} />
+        )}
+        {(r.slug === "rounding-estimate-sum" || r.slug === "decimal-times-ten-hundred-thousand") && (
+          <PlaceValueLab key={r.slug} round={r.slug === "rounding-estimate-sum"} />
         )}
         <AreaModel slug={r.slug} />
         <ClockReading slug={r.slug} />
