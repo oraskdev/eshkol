@@ -1,4 +1,8 @@
+import { SECTIONS, SECTION_LABEL, STATE_INFO, STATE_KEYS } from "../seo/autopilot";
+
 type Snapshot = {
+  bySection?: unknown;
+  byState?: unknown;
   date: string;
   totalUrls: number;
   inspected: number;
@@ -33,4 +37,55 @@ export function indexingTrend(rows: Snapshot[], now: Date) {
     };
   });
   return { days, updatedAt: last.updatedAt, stale: +now - +last.updatedAt >= 48 * 3600000 };
+}
+
+// Stored breakdowns can predate the current section taxonomy. Only publish a
+// breakdown if it reconciles exactly with the selected day's three totals.
+
+type Totals = Pick<Snapshot, "totalUrls" | "indexed" | "inspected">;
+function record(value: unknown): value is Record<string, unknown> {
+  return typeof value === "object" && value !== null && !Array.isArray(value);
+}
+function validCount(value: unknown): value is number {
+  return typeof value === "number" && Number.isSafeInteger(value) && value >= 0;
+}
+
+export function sectionCoverage(data: unknown, totals: Totals) {
+  if (!record(data) || Object.keys(data).length !== SECTIONS.length) return null;
+  const result = [];
+  let urls = 0, checked = 0, confirmed = 0;
+  for (const section of SECTIONS) {
+    const row = data[section];
+    if (!record(row)) return null;
+    const { total, inspected, indexed } = row;
+    if (!validCount(total) || !validCount(inspected) || !validCount(indexed) ||
+        inspected > total || indexed > inspected) return null;
+    urls += total;
+    checked += inspected;
+    confirmed += indexed;
+    if (total) result.push({
+      label: SECTION_LABEL[section], total, inspected, indexed: inspected ? indexed : null,
+      pending: total - inspected, unconfirmed: inspected ? inspected - indexed : null,
+    });
+  }
+  if (urls !== totals.totalUrls || checked !== totals.inspected || confirmed !== totals.indexed) return null;
+  return result.sort((a,b) => (b.unconfirmed ?? -1) - (a.unconfirmed ?? -1) || b.pending - a.pending);
+}
+
+export function inspectionStates(data: unknown, totals: Totals) {
+  if (!record(data) || Object.keys(data).some(key => !Object.hasOwn(STATE_INFO,key))) return null;
+  let sum = 0;
+  const rows = [];
+  for (const key of STATE_KEYS) {
+    if (!Object.hasOwn(data,key)) continue;
+    const n = data[key];
+    if (!validCount(n)) return null;
+    sum += n;
+    if (key !== "uninspected" && key !== "indexed" && n > 0) {
+      rows.push({label: STATE_INFO[key].label, count: n});
+    }
+  }
+  if (sum !== totals.totalUrls || (data.indexed ?? 0) !== totals.indexed ||
+      (data.uninspected ?? 0) !== totals.totalUrls - totals.inspected) return null;
+  return rows.sort((a,b) => b.count - a.count);
 }

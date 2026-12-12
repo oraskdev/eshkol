@@ -72,3 +72,5 @@ body:has(.growth-workspace) .access-launch{display:none}
 .indexing-days dl div {background:#f3f7fb;border-radius:.5rem;padding:.4rem .55rem}
 .indexing-days dt {color:#42566e}
 .indexing-days dd {margin:0;font-weight:700;font-size:1.05rem;color:#153958;white-space:nowrap}
+#indexing-sections summary {cursor:pointer;color:#153958;font-weight:700;padding:.75rem;background:#eef5ff;border-radius:.5rem}
+#indexing-sections summary:focus-visible {outline:3px solid #1763db;outline-offset:3px}

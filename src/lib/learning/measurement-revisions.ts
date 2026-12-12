@@ -1,5 +1,7 @@
 // UTC date of the most recent substantive lesson or tool edit, retained across builds.
 export const measurementRevisions: Readonly<Partial<Record<string, string>>> = {
+  "/learn/rounding-estimate-sum": "2026-12-12",
+  "/learn/decimal-times-ten-hundred-thousand": "2026-12-12",
   "/learn/decimal-comparison": "2026-12-12",
   "/learn/decimal-place-workshop": "2026-12-12",
   "/learn/grade-one-repeat-a-length-unit": "2026-12-11",
