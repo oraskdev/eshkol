@@ -1,7 +1,7 @@
 {
   "specification": "Master Completion, Growth Intelligence & Autonomous Operations, sections 1–26",
-  "verifiedAt": "2026-12-12T04:25:15.448533+00:00",
-  "verifiedRelease": "f2baeb077931b630ea4c648a8b0d26121b6091eb",
+  "verifiedAt": "2026-12-12T05:21:41.737214+00:00",
+  "verifiedRelease": "9699d90a718ab7cc3abb3a475a60fbd394f4f0ff",
   "worksheetsAutomation": "Automation_e58f29f628588191a7618304ed85e1d5",
   "growthAutomation": "Automation_129a876ce01081918ed3114a92204970",
   "terms": "Coverage pairs without age-matched primary evidence are tracked separately. Public URLs, distinct worked prompts, explanation sections, computer capabilities and provider index membership are different measurements.",
@@ -57,11 +57,13 @@
       "status": "in_progress",
       "productionEvidence": "docs/evidence/KitaAlef-measurement-previews.zip",
       "nextAction": "Drill down into aggregate acquisition and registration signals and validate attribution from real consented data.",
-      "lastCheckedAt": "2026-12-12T04:25:15.448533+00:00",
+      "lastCheckedAt": "2026-12-12T05:21:41.737214+00:00",
       "ga4TimingEvidence": "content/completion/time-intervals-live.json",
       "ga4TimingVerification": "Report check timestamp, time-zone boundary checks and sampling and threshold flags tested locally. Live GA4 data remains unverified.",
       "dailyChartEvidence": "content/completion/fraction-groups-live.json",
-      "dailyChartVerification": "Isolated super-admin browser test verified missing, partial and suppressed days and a peak-day acquisition link. Live privileged review pending."
+      "dailyChartVerification": "Isolated super-admin browser test verified missing, partial and suppressed days and a peak-day acquisition link. Live privileged review pending.",
+      "trafficCsvEvidence": "content/completion/fraction-strips-live.json",
+      "trafficCsvVerification": "Isolated database and browser tests verified date gaps, suppression in CSV, source exclusion, access and visible-day totals. Live privileged review pending."
     },
     {
       "section": "5",
@@ -120,19 +122,20 @@
       "requirement": "Educational library",
       "target": "See numerical targets",
       "verifiedProductionCount": null,
-      "remaining": "47,759 worked exercises remain against the 50,000 target.",
-      "qualityVerification": "Two fraction group lessons now have twelve problems each. Checked 24 added answers independently, then verified both protected prints including all 24 questions, solutions and footer codes.",
+      "remaining": "47,735 worked exercises remain against the 50,000 target.",
+      "qualityVerification": "Two fraction strip lessons now have twelve problems each. Checked 24 added answers independently, then verified both protected prints including all 24 questions, solutions and footer codes.",
       "dependencies": "Curriculum, sources and editorial proof",
       "status": "in_progress",
       "productionEvidence": "content/completion/time-measurement-live.json",
       "nextAction": "Continue adding original practice to existing lessons with a documented learning gap. Check each numerical result independently and verify the signed print output.",
-      "lastCheckedAt": "2026-12-12T04:25:15.448533+00:00",
+      "lastCheckedAt": "2026-12-12T05:21:41.737214+00:00",
       "clockReadingEvidence": "content/completion/clock-reading-live.json",
       "lengthExplorerEvidence": "content/completion/length-explorer-live.json",
       "massVolumeLabEvidence": "content/completion/mass-volume-lab-live.json",
       "timeIntervalsEvidence": "content/completion/time-intervals-live.json",
       "fractionLinesEvidence": "content/completion/fraction-lines-live.json",
-      "fractionGroupsEvidence": "content/completion/fraction-groups-live.json"
+      "fractionGroupsEvidence": "content/completion/fraction-groups-live.json",
+      "fractionStripsEvidence": "content/completion/fraction-strips-live.json"
     },
     {
       "section": "10",
@@ -145,8 +148,8 @@
       "status": "in_progress",
       "productionEvidence": "content/completion/preschool-geometry-34-live.json",
       "nextAction": "Continue exact age/subject batches through hourly worksheet track.",
-      "lastCheckedAt": "2026-12-12T04:25:15.448533+00:00",
-      "inventoryEvidence": "content/completion/fraction-groups-live.json"
+      "lastCheckedAt": "2026-12-12T05:21:41.737214+00:00",
+      "inventoryEvidence": "content/completion/fraction-strips-live.json"
     },
     {
       "section": "11",
@@ -185,8 +188,8 @@
       "status": "in_progress",
       "productionEvidence": "content/completion/length-practice-live.json",
       "nextAction": "Retain individual play checks separately from the live tools and games inventory. Review the remaining untested interactions and accessibility.",
-      "lastCheckedAt": "2026-12-12T04:25:15.448533+00:00",
-      "inventoryEvidence": "content/completion/fraction-groups-live.json"
+      "lastCheckedAt": "2026-12-12T05:21:41.737214+00:00",
+      "inventoryEvidence": "content/completion/fraction-strips-live.json"
     },
     {
       "section": "14",
@@ -225,8 +228,8 @@
       "status": "in_progress",
       "productionEvidence": "content/completion/uk-university-terms-live.json",
       "nextAction": "Publish and verify the remaining 29 distinct calendar or institution pages from primary sources.",
-      "lastCheckedAt": "2026-12-12T04:25:15.448533+00:00",
-      "inventoryEvidence": "content/completion/fraction-groups-live.json"
+      "lastCheckedAt": "2026-12-12T05:21:41.737214+00:00",
+      "inventoryEvidence": "content/completion/fraction-strips-live.json"
     },
     {
       "section": "17",
@@ -383,7 +386,7 @@
       "status": "met",
       "productionEvidence": "https://kitaalef.com/api/editorial/progress",
       "nextAction": "Verify current production and complete remaining educational scope",
-      "lastCheckedAt": "2026-12-12T04:25:15.448533+00:00"
+      "lastCheckedAt": "2026-12-12T05:21:41.737214+00:00"
     },
     "lessons": {
       "target": 2000,
@@ -394,7 +397,7 @@
       "status": "met",
       "productionEvidence": "https://kitaalef.com/api/editorial/progress",
       "nextAction": "Verify current production and complete remaining educational scope",
-      "lastCheckedAt": "2026-12-12T04:25:15.448533+00:00"
+      "lastCheckedAt": "2026-12-12T05:21:41.737214+00:00"
     },
     "worksheets": {
       "target": 5000,
@@ -405,7 +408,7 @@
       "status": "met",
       "productionEvidence": "https://kitaalef.com/api/editorial/progress",
       "nextAction": "Verify current production and complete remaining educational scope",
-      "lastCheckedAt": "2026-12-12T04:25:15.448533+00:00"
+      "lastCheckedAt": "2026-12-12T05:21:41.737214+00:00"
     },
     "toolsAndGames": {
       "target": 300,
@@ -416,7 +419,7 @@
       "status": "complete",
       "productionEvidence": "content/completion/length-practice-live.json",
       "nextAction": "Verify current production and complete remaining educational scope",
-      "lastCheckedAt": "2026-12-12T04:25:15.448533+00:00"
+      "lastCheckedAt": "2026-12-12T05:21:41.737214+00:00"
     },
     "games": {
       "target": 30,
@@ -427,7 +430,7 @@
       "status": "complete",
       "productionEvidence": "https://kitaalef.com/api/editorial/progress",
       "nextAction": "Verify current production and complete remaining educational scope",
-      "lastCheckedAt": "2026-12-12T04:25:15.448533+00:00"
+      "lastCheckedAt": "2026-12-12T05:21:41.737214+00:00"
     },
     "calendarPages": {
       "target": 100,
@@ -438,7 +441,7 @@
       "status": "complete",
       "productionEvidence": "https://kitaalef.com/api/editorial/progress",
       "nextAction": "Verify current production and complete remaining educational scope",
-      "lastCheckedAt": "2026-12-12T04:25:15.448533+00:00"
+      "lastCheckedAt": "2026-12-12T05:21:41.737214+00:00"
     },
     "institutions": {
       "target": 40,
@@ -449,18 +452,18 @@
       "status": "complete",
       "productionEvidence": "https://kitaalef.com/api/editorial/progress",
       "nextAction": "Verify current production and complete remaining educational scope",
-      "lastCheckedAt": "2026-12-12T04:25:15.448533+00:00"
+      "lastCheckedAt": "2026-12-12T05:21:41.737214+00:00"
     },
     "healthyNewsSources": {
       "target": 100,
-      "verifiedProductionCount": 117,
+      "verifiedProductionCount": 116,
       "remaining": 0,
       "qualityVerification": "Resource-level acceptance receipts and live catalogue; further review tracked separately",
       "dependencies": "Verified educational resources",
       "status": "complete",
       "productionEvidence": "https://kitaalef.com/api/editorial/progress",
       "nextAction": "Verify current production and complete remaining educational scope",
-      "lastCheckedAt": "2026-12-12T04:25:15.448533+00:00"
+      "lastCheckedAt": "2026-12-12T05:21:41.737214+00:00"
     },
     "publicPagesExcludingNews": {
       "target": 9600,
@@ -471,7 +474,7 @@
       "status": "met",
       "productionEvidence": "https://kitaalef.com/api/editorial/progress",
       "nextAction": "Verify current production and complete remaining educational scope",
-      "lastCheckedAt": "2026-12-12T04:25:15.448533+00:00"
+      "lastCheckedAt": "2026-12-12T05:21:41.737214+00:00"
     },
     "reviewedIntents": {
       "target": 824,
@@ -482,7 +485,7 @@
       "status": "complete",
       "productionEvidence": "https://kitaalef.com/api/editorial/progress",
       "nextAction": "Verify current production and complete remaining educational scope",
-      "lastCheckedAt": "2026-12-12T04:25:15.448533+00:00"
+      "lastCheckedAt": "2026-12-12T05:21:41.737214+00:00"
     },
     "reviewedPhrases": {
       "target": 4739,
@@ -493,18 +496,18 @@
       "status": "complete",
       "productionEvidence": "https://kitaalef.com/api/editorial/progress",
       "nextAction": "Verify current production and complete remaining educational scope",
-      "lastCheckedAt": "2026-12-12T04:25:15.448533+00:00"
+      "lastCheckedAt": "2026-12-12T05:21:41.737214+00:00"
     },
     "workedExercises": {
       "target": 50000,
-      "verifiedProductionCount": 2241,
-      "remaining": 47759,
-      "qualityVerification": "Two fraction group lessons now have twelve problems each. Checked 24 added answers independently, then verified both protected prints including all 24 questions, solutions and footer codes.",
+      "verifiedProductionCount": 2265,
+      "remaining": 47735,
+      "qualityVerification": "Two fraction strip lessons now have twelve problems each. Checked 24 added answers independently, then verified both protected prints including all 24 questions, solutions and footer codes.",
       "dependencies": "Verified educational resources",
       "status": "in_progress",
-      "productionEvidence": "content/completion/fraction-groups-live.json",
+      "productionEvidence": "content/completion/fraction-strips-live.json",
       "nextAction": "Verify current production and complete remaining educational scope",
-      "lastCheckedAt": "2026-12-12T04:25:15.448533+00:00"
+      "lastCheckedAt": "2026-12-12T05:21:41.737214+00:00"
     },
     "detailedExplanations": {
       "target": 1000,
@@ -515,7 +518,7 @@
       "status": "complete",
       "productionEvidence": "https://kitaalef.com/api/editorial/progress",
       "nextAction": "Verify current production and complete remaining educational scope",
-      "lastCheckedAt": "2026-12-12T04:25:15.448533+00:00"
+      "lastCheckedAt": "2026-12-12T05:21:41.737214+00:00"
     },
     "calendarAndInstitutionPages": {
       "target": 300,
@@ -526,10 +529,10 @@
       "status": "in_progress",
       "productionEvidence": "content/completion/uk-university-terms-live.json",
       "nextAction": "Verify current production and complete remaining educational scope",
-      "lastCheckedAt": "2026-12-12T04:25:15.448533+00:00"
+      "lastCheckedAt": "2026-12-12T05:21:41.737214+00:00"
     }
   },
-  "deployment": "dep-dcecgoojo6nc73btbnpg",
+  "deployment": "dep-dcedbam8bjmc73fv13rg",
   "automationReceipts": [
     {
       "id": "Automation_e58f29f628588191a7618304ed85e1d5",
@@ -1513,6 +1516,32 @@
       "calendarPages": 271,
       "institutions": 56,
       "healthyNewsSources": 117,
+      "publicPagesExcludingNews": 10412,
+      "reviewedIntents": 824,
+      "reviewedPhrases": 4739
+    }
+  },
+  "fractionStripsVerification": {
+    "receipt": "fraction-strips-live.json",
+    "checkedUTC": "2026-12-12T05:21:41.737214+00:00",
+    "release": "9699d90a718ab7cc3abb3a475a60fbd394f4f0ff",
+    "addedExercises": 24,
+    "lessons": [
+      "https://kitaalef.com/learn/add-fractions-unlike-denominators",
+      "https://kitaalef.com/learn/mixed-number-improper-fraction"
+    ],
+    "catalogueCounts": {
+      "guides": 2238,
+      "lessons": 2020,
+      "worksheets": 5563,
+      "workedExercises": 2265,
+      "detailedExplanations": 1012,
+      "calendarAndInstitutionPages": 271,
+      "games": 31,
+      "toolsAndGames": 301,
+      "calendarPages": 271,
+      "institutions": 56,
+      "healthyNewsSources": 116,
       "publicPagesExcludingNews": 10412,
       "reviewedIntents": 824,
       "reviewedPhrases": 4739

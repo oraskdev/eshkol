@@ -1,0 +1,793 @@
+{
+  "verifiedAt": "2026-12-12T05:21:41.737214+00:00",
+  "deployment": {
+    "id": "dep-dcedbam8bjmc73fv13rg",
+    "finishedAt": "2026-12-12T05:20:13.160988Z",
+    "status": "live",
+    "release": "9699d90a718ab7cc3abb3a475a60fbd394f4f0ff"
+  },
+  "merge": "https://github.com/oraskdev/eshkol/pull/389",
+  "CI": "https://github.com/oraskdev/eshkol/actions/runs/48934122012/job/150503201296",
+  "handoffCI": "https://github.com/oraskdev/eshkol/actions/runs/48932850716/job/150499089536",
+  "unitTests": 1192,
+  "source": "https://corestandards.org/wp-content/uploads/2023/09/Math_Standards1.pdf",
+  "standards": [
+    "4.NF.B.3",
+    "5.NF.A.1",
+    "5.NF.A.2"
+  ],
+  "sourceSha256": "2d28ded26c7394f55525550e32bb96786da2e9a3276ccca8873e80ebcdebab11",
+  "answerDigests": {
+    "add-fractions-unlike-denominators": [
+      "ba4392fe2f93efb080416ec8f207317987a9521bfc7bf5cce9ddaef3b01b54ee",
+      "c3dfbdf554ad13d8e1994fb1edd2d6da1e859d65b5f23cf366f591f903189634",
+      "abd3bc8af0fc86bd97271f037cb39b2c6a38c8e0e144abc829c5398f653a5576",
+      "525784dec0372b6704ff9b030d6e732e26d76e4048a9c8a1319669b59b5a6499",
+      "97c14c80bcd986663a0811dfca57d757b6d1e25879cc2e1b917c2552e3acf255",
+      "148b955e1a5128ba663a0756a05200597ff79e3937dc825df9dadade69b05b9e",
+      "80c5d5b1381245e8c56419902e1a53bb6a718202f320d5f2e4252dd6c61665e2",
+      "6e2d5aff426af87b96f61a0f0ccdd3d80ea1299d457ac32674a9554580a2da70",
+      "7b7929499646d13d02a9493182de042d7dbd457d1067560b29c2e70ca6b9db31",
+      "5758abf630dbb1f1c834fe03c4ef5f0d97dca4387b9964c48240ee35af7bd7a0",
+      "78ebd7fa43dbae8c7d3d360a0b4799741f64facef2ffd9dc5cb7175fed2f76b2",
+      "5f064993641b6b6ec6a1b67dc37f6cf61f53624b5098164d48cb5d70e5080dae"
+    ],
+    "mixed-number-improper-fraction": [
+      "912a382868ae44fcbdcbdd0fabde2d2d6ac45b9413545bcff3fdd7a6c9f0e502",
+      "5b46d4004f3447894c77157aadf27da2ea2141d95c7230d1d261b21ed10a2232",
+      "30ae7a0c968ce39e85a6db8ae18aacd5c6151d6f151fd32404dea9d8c3526918",
+      "92884f0c1a46b0a1a3093fbab5cfda0b1c3ff80fe248bbd0f98899c229a9c90e",
+      "0c3aa1aeeba7866ce4b9e4414c488a855dcd9ae914a23ab7119d57cd32d1fdf7",
+      "18a3a03a1170a4f8f6bd675e3504f039f1169fe8e2037544517d06d13965c176",
+      "4eea6cb1a60a392ea00915f875ad00d2f92b8a429ab87d40318776602c206aab",
+      "a2d81ebcf0327cd0ed0a244dae0c51c56493f1143c853bae99a977d119ea9472",
+      "fa2017b2bcf51c3c48800432a063cfbb0593f3b55fd16a0c9b1f10542184a2fa",
+      "df64a074a107e17c63edfae3e0d2202a33c97348f73053f84dd8665b6c4608ca",
+      "33c3d3046d0d861de5a49b2305c77a88b1c232b8ca4dcb8b19193e401b2855ea",
+      "5d7c950327d1d36d8b119afd0e9f711b711667b6ff4284f8c0a21275c19eea6a"
+    ]
+  },
+  "authenticatedPrints": [
+    {
+      "url": "https://kitaalef.com/learn/add-fractions-unlike-denominators",
+      "equationsInVisualOrder": [
+        "2/3+1/4",
+        "2/3=8/12",
+        "1/4=3/12",
+        "8/12+3/12=11/12",
+        "3/4+2/5",
+        "3/4=15/20",
+        "2/5=8/20"
+      ],
+      "authenticatedServerGrading": true,
+      "pages": 8,
+      "printBounds": [
+        {
+          "page": 1,
+          "lastBodyTextPt": 598.5,
+          "allWordsInsideA4": true
+        },
+        {
+          "page": 2,
+          "lastBodyTextPt": 529.6,
+          "allWordsInsideA4": true
+        },
+        {
+          "page": 3,
+          "lastBodyTextPt": 600.6,
+          "allWordsInsideA4": true
+        },
+        {
+          "page": 4,
+          "lastBodyTextPt": 600.6,
+          "allWordsInsideA4": true
+        },
+        {
+          "page": 5,
+          "lastBodyTextPt": 600.6,
+          "allWordsInsideA4": true
+        },
+        {
+          "page": 6,
+          "lastBodyTextPt": 630.3,
+          "allWordsInsideA4": true
+        },
+        {
+          "page": 7,
+          "lastBodyTextPt": 630.3,
+          "allWordsInsideA4": true
+        },
+        {
+          "page": 8,
+          "lastBodyTextPt": 630.3,
+          "allWordsInsideA4": true
+        }
+      ],
+      "watermarkOpacity": 0.09,
+      "watermarkRegionDifference": 3.164,
+      "verifiedPrompts": 12,
+      "verifiedSolutions": 12,
+      "anonymousDownload": 401,
+      "anonymousSignedURL": 401,
+      "firstPageWebpDifference": 1.745,
+      "pdfSHA256": "a9217704f1f36219d919da3b36a645220cf3d7ba302b7ad6d305c3618cedf970",
+      "previewSHA256": "6d21af5ff1067f09dc1098857a6d011328f2bc4a43c995992e63ddf0a317e9a6"
+    },
+    {
+      "url": "https://kitaalef.com/learn/mixed-number-improper-fraction",
+      "equationsInVisualOrder": [
+        "2×4=8",
+        "14/3"
+      ],
+      "authenticatedServerGrading": true,
+      "pages": 8,
+      "printBounds": [
+        {
+          "page": 1,
+          "lastBodyTextPt": 598.5,
+          "allWordsInsideA4": true
+        },
+        {
+          "page": 2,
+          "lastBodyTextPt": 529.6,
+          "allWordsInsideA4": true
+        },
+        {
+          "page": 3,
+          "lastBodyTextPt": 600.6,
+          "allWordsInsideA4": true
+        },
+        {
+          "page": 4,
+          "lastBodyTextPt": 600.6,
+          "allWordsInsideA4": true
+        },
+        {
+          "page": 5,
+          "lastBodyTextPt": 600.6,
+          "allWordsInsideA4": true
+        },
+        {
+          "page": 6,
+          "lastBodyTextPt": 630.3,
+          "allWordsInsideA4": true
+        },
+        {
+          "page": 7,
+          "lastBodyTextPt": 630.3,
+          "allWordsInsideA4": true
+        },
+        {
+          "page": 8,
+          "lastBodyTextPt": 630.3,
+          "allWordsInsideA4": true
+        }
+      ],
+      "watermarkOpacity": 0.09,
+      "watermarkRegionDifference": 3.488,
+      "verifiedPrompts": 12,
+      "verifiedSolutions": 12,
+      "anonymousDownload": 401,
+      "anonymousSignedURL": 401,
+      "firstPageWebpDifference": 1.743,
+      "pdfSHA256": "a073d12750fb77f62add3aabee4ff90a62ae5c11468dcf9ccbba7dbf318130a7",
+      "previewSHA256": "b5a6282e87c1082dbeb5d695722c1a8c86450f04260a1c5134a373aaa7a96092"
+    }
+  ],
+  "footerQRCodes": [
+    {
+      "url": "https://kitaalef.com/learn/add-fractions-unlike-denominators",
+      "page": 1
+    },
+    {
+      "url": "https://kitaalef.com/learn/add-fractions-unlike-denominators",
+      "page": 2
+    },
+    {
+      "url": "https://kitaalef.com/learn/add-fractions-unlike-denominators",
+      "page": 3
+    },
+    {
+      "url": "https://kitaalef.com/learn/add-fractions-unlike-denominators",
+      "page": 4
+    },
+    {
+      "url": "https://kitaalef.com/learn/add-fractions-unlike-denominators",
+      "page": 5
+    },
+    {
+      "url": "https://kitaalef.com/learn/add-fractions-unlike-denominators",
+      "page": 6
+    },
+    {
+      "url": "https://kitaalef.com/learn/add-fractions-unlike-denominators",
+      "page": 7
+    },
+    {
+      "url": "https://kitaalef.com/learn/add-fractions-unlike-denominators",
+      "page": 8
+    },
+    {
+      "url": "https://kitaalef.com/learn/mixed-number-improper-fraction",
+      "page": 1
+    },
+    {
+      "url": "https://kitaalef.com/learn/mixed-number-improper-fraction",
+      "page": 2
+    },
+    {
+      "url": "https://kitaalef.com/learn/mixed-number-improper-fraction",
+      "page": 3
+    },
+    {
+      "url": "https://kitaalef.com/learn/mixed-number-improper-fraction",
+      "page": 4
+    },
+    {
+      "url": "https://kitaalef.com/learn/mixed-number-improper-fraction",
+      "page": 5
+    },
+    {
+      "url": "https://kitaalef.com/learn/mixed-number-improper-fraction",
+      "page": 6
+    },
+    {
+      "url": "https://kitaalef.com/learn/mixed-number-improper-fraction",
+      "page": 7
+    },
+    {
+      "url": "https://kitaalef.com/learn/mixed-number-improper-fraction",
+      "page": 8
+    }
+  ],
+  "liveUserInterface": {
+    "checks": [
+      {
+        "slug": "add-fractions-unlike-denominators",
+        "width": 320,
+        "publicQuestions": 12,
+        "readableAtViewportCenter": 12,
+        "settingsTested": [
+          [
+            1,
+            2,
+            1,
+            3,
+            6
+          ],
+          [
+            1,
+            4,
+            3,
+            8,
+            8
+          ],
+          [
+            2,
+            5,
+            3,
+            10,
+            10
+          ]
+        ],
+        "keyboardReveal": true
+      },
+      {
+        "slug": "add-fractions-unlike-denominators",
+        "width": 390,
+        "publicQuestions": 12,
+        "readableAtViewportCenter": 12,
+        "settingsTested": [
+          [
+            1,
+            2,
+            1,
+            3,
+            6
+          ],
+          [
+            1,
+            4,
+            3,
+            8,
+            8
+          ],
+          [
+            2,
+            5,
+            3,
+            10,
+            10
+          ]
+        ],
+        "keyboardReveal": true
+      },
+      {
+        "slug": "add-fractions-unlike-denominators",
+        "width": 430,
+        "publicQuestions": 12,
+        "readableAtViewportCenter": 12,
+        "settingsTested": [
+          [
+            1,
+            2,
+            1,
+            3,
+            6
+          ],
+          [
+            1,
+            4,
+            3,
+            8,
+            8
+          ],
+          [
+            2,
+            5,
+            3,
+            10,
+            10
+          ]
+        ],
+        "keyboardReveal": true
+      },
+      {
+        "slug": "add-fractions-unlike-denominators",
+        "width": 768,
+        "publicQuestions": 12,
+        "readableAtViewportCenter": 12,
+        "settingsTested": [
+          [
+            1,
+            2,
+            1,
+            3,
+            6
+          ],
+          [
+            1,
+            4,
+            3,
+            8,
+            8
+          ],
+          [
+            2,
+            5,
+            3,
+            10,
+            10
+          ]
+        ],
+        "keyboardReveal": true
+      },
+      {
+        "slug": "add-fractions-unlike-denominators",
+        "width": 1440,
+        "publicQuestions": 12,
+        "readableAtViewportCenter": 12,
+        "settingsTested": [
+          [
+            1,
+            2,
+            1,
+            3,
+            6
+          ],
+          [
+            1,
+            4,
+            3,
+            8,
+            8
+          ],
+          [
+            2,
+            5,
+            3,
+            10,
+            10
+          ]
+        ],
+        "keyboardReveal": true
+      },
+      {
+        "slug": "mixed-number-improper-fraction",
+        "width": 320,
+        "publicQuestions": 12,
+        "readableAtViewportCenter": 12,
+        "settingsTested": [
+          [
+            7,
+            3
+          ],
+          [
+            11,
+            4
+          ],
+          [
+            13,
+            5
+          ]
+        ],
+        "keyboardReveal": true
+      },
+      {
+        "slug": "mixed-number-improper-fraction",
+        "width": 390,
+        "publicQuestions": 12,
+        "readableAtViewportCenter": 12,
+        "settingsTested": [
+          [
+            7,
+            3
+          ],
+          [
+            11,
+            4
+          ],
+          [
+            13,
+            5
+          ]
+        ],
+        "keyboardReveal": true
+      },
+      {
+        "slug": "mixed-number-improper-fraction",
+        "width": 430,
+        "publicQuestions": 12,
+        "readableAtViewportCenter": 12,
+        "settingsTested": [
+          [
+            7,
+            3
+          ],
+          [
+            11,
+            4
+          ],
+          [
+            13,
+            5
+          ]
+        ],
+        "keyboardReveal": true
+      },
+      {
+        "slug": "mixed-number-improper-fraction",
+        "width": 768,
+        "publicQuestions": 12,
+        "readableAtViewportCenter": 12,
+        "settingsTested": [
+          [
+            7,
+            3
+          ],
+          [
+            11,
+            4
+          ],
+          [
+            13,
+            5
+          ]
+        ],
+        "keyboardReveal": true
+      },
+      {
+        "slug": "mixed-number-improper-fraction",
+        "width": 1440,
+        "publicQuestions": 12,
+        "readableAtViewportCenter": 12,
+        "settingsTested": [
+          [
+            7,
+            3
+          ],
+          [
+            11,
+            4
+          ],
+          [
+            13,
+            5
+          ]
+        ],
+        "keyboardReveal": true
+      }
+    ],
+    "audits": [
+      {
+        "slug": "add-fractions-unlike-denominators",
+        "passes": 13,
+        "violations": []
+      },
+      {
+        "slug": "mixed-number-improper-fraction",
+        "passes": 13,
+        "violations": []
+      }
+    ]
+  },
+  "lessonCanonicals": [
+    "https://kitaalef.com/learn/add-fractions-unlike-denominators",
+    "https://kitaalef.com/learn/mixed-number-improper-fraction"
+  ],
+  "sitemaps": [
+    {
+      "url": "https://kitaalef.com/sitemap.xml",
+      "schema": "siteindex.xsd",
+      "result": "pass"
+    },
+    {
+      "url": "https://kitaalef.com/sitemaps/site.xml",
+      "entries": 25,
+      "result": "pass",
+      "schema": "sitemap.xsd + news + XHTML alternate links"
+    },
+    {
+      "url": "https://kitaalef.com/sitemaps/learning.xml",
+      "entries": 2021,
+      "result": "pass",
+      "schema": "sitemap.xsd + news + XHTML alternate links"
+    },
+    {
+      "url": "https://kitaalef.com/sitemaps/worksheets.xml",
+      "entries": 5667,
+      "result": "pass",
+      "schema": "sitemap.xsd + news + XHTML alternate links"
+    },
+    {
+      "url": "https://kitaalef.com/sitemaps/kindergarten.xml",
+      "entries": 402,
+      "result": "pass",
+      "schema": "sitemap.xsd + news + XHTML alternate links"
+    },
+    {
+      "url": "https://kitaalef.com/sitemaps/teachers.xml",
+      "entries": 7,
+      "result": "pass",
+      "schema": "sitemap.xsd + news + XHTML alternate links"
+    },
+    {
+      "url": "https://kitaalef.com/sitemaps/parents.xml",
+      "entries": 1,
+      "result": "pass",
+      "schema": "sitemap.xsd + news + XHTML alternate links"
+    },
+    {
+      "url": "https://kitaalef.com/sitemaps/students.xml",
+      "entries": 1,
+      "result": "pass",
+      "schema": "sitemap.xsd + news + XHTML alternate links"
+    },
+    {
+      "url": "https://kitaalef.com/sitemaps/exams.xml",
+      "entries": 2,
+      "result": "pass",
+      "schema": "sitemap.xsd + news + XHTML alternate links"
+    },
+    {
+      "url": "https://kitaalef.com/sitemaps/games.xml",
+      "entries": 32,
+      "result": "pass",
+      "schema": "sitemap.xsd + news + XHTML alternate links"
+    },
+    {
+      "url": "https://kitaalef.com/sitemaps/tools.xml",
+      "entries": 272,
+      "result": "pass",
+      "schema": "sitemap.xsd + news + XHTML alternate links"
+    },
+    {
+      "url": "https://kitaalef.com/sitemaps/calendar.xml",
+      "entries": 272,
+      "result": "pass",
+      "schema": "sitemap.xsd + news + XHTML alternate links"
+    },
+    {
+      "url": "https://kitaalef.com/sitemaps/magazine.xml",
+      "entries": 2246,
+      "result": "pass",
+      "schema": "sitemap.xsd + news + XHTML alternate links"
+    },
+    {
+      "url": "https://kitaalef.com/sitemaps/news.xml",
+      "entries": 3,
+      "result": "pass",
+      "schema": "sitemap.xsd + news + XHTML alternate links"
+    },
+    {
+      "url": "https://kitaalef.com/sitemaps/recent-news.xml",
+      "entries": 1,
+      "result": "pass",
+      "schema": "sitemap.xsd + news + XHTML alternate links"
+    },
+    {
+      "url": "https://kitaalef.com/sitemaps/languages.xml",
+      "entries": 6,
+      "result": "pass",
+      "schema": "sitemap.xsd + news + XHTML alternate links"
+    }
+  ],
+  "liveGuestChecks": {
+    "/admin/analytics/search": {
+      "http": 307,
+      "access": "sign-in required"
+    },
+    "/admin/growth": {
+      "http": 307,
+      "access": "sign-in required"
+    },
+    "/admin/growth/export": {
+      "http": 307,
+      "access": "sign-in required"
+    },
+    "/admin/growth/operations": {
+      "http": 307,
+      "access": "sign-in required"
+    },
+    "/admin/growth/previews": {
+      "http": 307,
+      "access": "sign-in required"
+    },
+    "/admin/growth/export?report=previews": {
+      "http": 307,
+      "access": "sign-in required"
+    },
+    "/api/editorial/progress": {
+      "http": 200,
+      "release": "9699d90a718ab7cc3abb3a475a60fbd394f4f0ff",
+      "privateFieldsAbsent": true
+    },
+    "/api/health": {
+      "http": 200
+    },
+    "/robots.txt": {
+      "http": 200
+    },
+    "/rss/news.xml": {
+      "http": 200,
+      "bodyType": "application/xml; charset=utf-8"
+    },
+    "/rss/magazine.xml": {
+      "http": 200,
+      "bodyType": "application/xml; charset=utf-8"
+    },
+    "googlePropertyFile": {
+      "http": 200,
+      "matchesPublishedVerificationFile": true,
+      "urlIndexing": "unverified"
+    },
+    "indexNowOwnershipFile": {
+      "http": 200,
+      "matchesPublishedVerificationFile": true,
+      "urlIndexing": "unverified"
+    }
+  },
+  "liveLearnerChecks": {
+    "context": "ordinary signed-in learning QA account",
+    "status": {
+      "/admin/growth": {
+        "http": 307,
+        "loginRequired": true
+      },
+      "/admin/growth/export?report=previews": {
+        "http": 307,
+        "loginRequired": true
+      }
+    }
+  },
+  "isolatedRoleChecks": {
+    "roles": {
+      "guest": [
+        307,
+        307
+      ],
+      "classroom": [
+        404,
+        403
+      ],
+      "super": [
+        200,
+        200
+      ]
+    },
+    "widths": [
+      320,
+      390,
+      430,
+      768,
+      1440
+    ],
+    "privateSuppressed": true,
+    "trafficCSV": {
+      "redacted": true,
+      "hiddenDayExcluded": true,
+      "gaps": true,
+      "smallSourceExcluded": true,
+      "noPrivatePaths": true
+    },
+    "trendChecks": {
+      "days": 4,
+      "visible": 2,
+      "empty": 1,
+      "suppressed": 1,
+      "peakDrilldown": true,
+      "partialDayMarked": true
+    },
+    "unavailableGa4HasCheckTimeAndNoCounts": true,
+    "providerAttribution": true
+  },
+  "liveMobileApp": {
+    "mobileWidth": 390,
+    "manifestDisplay": "standalone",
+    "serviceWorkerControlled": true,
+    "offlineFallback": true,
+    "restoredLesson": true,
+    "privateDataAbsentFromCache": true
+  },
+  "verifiedDateModified": "2026-12-12",
+  "before": {
+    "guides": 2238,
+    "lessons": 2020,
+    "worksheets": 5563,
+    "workedExercises": 2241,
+    "detailedExplanations": 1012,
+    "calendarAndInstitutionPages": 271,
+    "games": 31,
+    "toolsAndGames": 301,
+    "calendarPages": 271,
+    "institutions": 56,
+    "healthyNewsSources": 117,
+    "publicPagesExcludingNews": 10412,
+    "reviewedIntents": 824,
+    "reviewedPhrases": 4739
+  },
+  "accepted": {
+    "guides": 2238,
+    "lessons": 2020,
+    "worksheets": 5563,
+    "workedExercises": 2265,
+    "detailedExplanations": 1012,
+    "calendarAndInstitutionPages": 271,
+    "games": 31,
+    "toolsAndGames": 301,
+    "calendarPages": 271,
+    "institutions": 56,
+    "healthyNewsSources": 116,
+    "publicPagesExcludingNews": 10412,
+    "reviewedIntents": 824,
+    "reviewedPhrases": 4739
+  },
+  "remaining": {
+    "guides": 0,
+    "lessons": 0,
+    "worksheets": 0,
+    "toolsAndGames": 0,
+    "games": 0,
+    "calendarPages": 0,
+    "institutions": 0,
+    "healthyNewsSources": 0,
+    "publicPagesExcludingNews": 0,
+    "reviewedIntents": 0,
+    "reviewedPhrases": 0,
+    "workedExercises": 47735,
+    "detailedExplanations": 0,
+    "calendarAndInstitutionPages": 29
+  },
+  "worksheetCoverage": {
+    "eligibleCoverage": {
+      "total": 2548,
+      "satisfied": 1216,
+      "remaining": 1332,
+      "empty": 364
+    },
+    "eligiblePairCount": 637,
+    "minimum": 10,
+    "coveragePolicy": "age-matched-source-v1"
+  },
+  "searchIndexing": "unverified"
+}
