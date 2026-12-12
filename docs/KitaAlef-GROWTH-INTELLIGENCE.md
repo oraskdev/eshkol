@@ -225,3 +225,7 @@ The private national panel compares available space with the illustration worker
 ## December 12 sorting practice and lesson discovery
 
 The lesson library links directly to pages with the same language, subject and age band. Two sorting activities compare exchanges and comparisons one step at a time. Numeric sequences retain their order in RTL practice and PDFs. [Release, print checks and current inventory](KitaAlef-SORTING-LINKS-2026-12-12.md)
+
+## December 12 academic calendar search
+
+The institution directory accepts inclusive date ranges. Twelve new Hebrew calendars cover term dates, exam windows, course registration and graduation. [Official sources, live print checks and current totals](KitaAlef-ACADEMIC-TERMS-2026-12-12.md)
