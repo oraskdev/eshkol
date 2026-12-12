@@ -1,0 +1,377 @@
+{
+  "asOf": "2026-12-12T22:23:49.898Z",
+  "previousRelease": "ba7d7ed5e97affcff9b0188fc42259f481d5089d",
+  "render": {
+    "id": "dep-dcesaerbc2fs73cglk3g",
+    "status": "live",
+    "release": "6e6e75076a1095b091269540edca9b344ad79744",
+    "finishedAt": "2026-12-12T22:22:43.297744Z"
+  },
+  "source": "cc45aeab6b69f519bae7abcaab931ce45796a9c8",
+  "handoff": "https://github.com/oraskdev/eshkol/pull/440",
+  "production": "https://github.com/oraskdev/eshkol/pull/441",
+  "hostedChecks": [
+    "https://github.com/oraskdev/eshkol/actions/runs/49030520735/job/150813153884",
+    "https://github.com/oraskdev/eshkol/actions/runs/49032219036/job/150818648175"
+  ],
+  "localTests": 1252,
+  "localTypecheck": true,
+  "isolatedAuthAndFixture": {
+    "guest": {
+      "page": 307,
+      "csv": 307,
+      "cache": "private, no-store, max-age=0",
+      "csvCache": "private, no-store, max-age=0",
+      "robots": "noindex, nofollow, noarchive",
+      "ga": false
+    },
+    "admin": {
+      "page": 404,
+      "csv": 403,
+      "cache": "no-store",
+      "csvCache": "private, no-store, max-age=0",
+      "robots": "noindex, nofollow, noarchive",
+      "ga": false
+    },
+    "national": {
+      "page": 200,
+      "csv": 200,
+      "cache": "no-store",
+      "csvCache": "private, no-store, max-age=0",
+      "robots": "noindex, nofollow, noarchive",
+      "ga": true
+    },
+    "sectionChecks": true,
+    "widths": [
+      320,
+      390,
+      430,
+      768,
+      1440
+    ],
+    "unavailable": true
+  },
+  "liveGuest": [
+    {
+      "path": "/admin/growth",
+      "status": 307,
+      "cache": "private, no-store, max-age=0",
+      "robots": "noindex, nofollow, noarchive"
+    },
+    {
+      "path": "/admin/growth/export",
+      "status": 307,
+      "cache": "private, no-store, max-age=0",
+      "robots": "noindex, nofollow, noarchive"
+    }
+  ],
+  "publicLessons": [
+    {
+      "url": "https://kitaalef.com/learn/two-way-table-denominator",
+      "canonical": true,
+      "crawlAllowed": true,
+      "questions": 12
+    },
+    {
+      "url": "https://kitaalef.com/learn/table-event-independence",
+      "canonical": true,
+      "crawlAllowed": true,
+      "questions": 12
+    }
+  ],
+  "lessonViewportChecks": [
+    {
+      "slug": "two-way-table-denominator",
+      "width": 320,
+      "overflow": 0,
+      "keyboard": true,
+      "reset": true
+    },
+    {
+      "slug": "two-way-table-denominator",
+      "width": 390,
+      "overflow": 0,
+      "keyboard": true,
+      "reset": true,
+      "axe": []
+    },
+    {
+      "slug": "two-way-table-denominator",
+      "width": 430,
+      "overflow": 0,
+      "keyboard": true,
+      "reset": true
+    },
+    {
+      "slug": "two-way-table-denominator",
+      "width": 768,
+      "overflow": 0,
+      "keyboard": true,
+      "reset": true
+    },
+    {
+      "slug": "two-way-table-denominator",
+      "width": 1440,
+      "overflow": 0,
+      "keyboard": true,
+      "reset": true
+    },
+    {
+      "slug": "table-event-independence",
+      "width": 320,
+      "overflow": 0,
+      "keyboard": true,
+      "reset": true
+    },
+    {
+      "slug": "table-event-independence",
+      "width": 390,
+      "overflow": 0,
+      "keyboard": true,
+      "reset": true,
+      "axe": []
+    },
+    {
+      "slug": "table-event-independence",
+      "width": 430,
+      "overflow": 0,
+      "keyboard": true,
+      "reset": true
+    },
+    {
+      "slug": "table-event-independence",
+      "width": 768,
+      "overflow": 0,
+      "keyboard": true,
+      "reset": true
+    },
+    {
+      "slug": "table-event-independence",
+      "width": 1440,
+      "overflow": 0,
+      "keyboard": true,
+      "reset": true
+    }
+  ],
+  "protectedLessonChecks": [
+    {
+      "slug": "two-way-table-denominator",
+      "tasks": 12,
+      "pages": 8,
+      "qr": [
+        {
+          "page": 1,
+          "url": "https://kitaalef.com/learn/two-way-table-denominator"
+        },
+        {
+          "page": 2,
+          "url": "https://kitaalef.com/learn/two-way-table-denominator"
+        },
+        {
+          "page": 3,
+          "url": "https://kitaalef.com/learn/two-way-table-denominator"
+        },
+        {
+          "page": 4,
+          "url": "https://kitaalef.com/learn/two-way-table-denominator"
+        },
+        {
+          "page": 5,
+          "url": "https://kitaalef.com/learn/two-way-table-denominator"
+        },
+        {
+          "page": 6,
+          "url": "https://kitaalef.com/learn/two-way-table-denominator"
+        },
+        {
+          "page": 7,
+          "url": "https://kitaalef.com/learn/two-way-table-denominator"
+        },
+        {
+          "page": 8,
+          "url": "https://kitaalef.com/learn/two-way-table-denominator"
+        }
+      ],
+      "sha256": "e45c63325178131ca0dd41cbe42e5c0ca36184151316c5617ae554ff672c81b4",
+      "previewSHA256": "c2b8360fa5aa0a5ef48bcfdef2a14bb0fc49b2d9667d3768d91241b7c9b7d0d1",
+      "previewDifference": 0.874,
+      "watermarks": 8,
+      "quiz": true,
+      "guest": 401,
+      "otherAccount": 403
+    },
+    {
+      "slug": "table-event-independence",
+      "tasks": 12,
+      "pages": 8,
+      "qr": [
+        {
+          "page": 1,
+          "url": "https://kitaalef.com/learn/table-event-independence"
+        },
+        {
+          "page": 2,
+          "url": "https://kitaalef.com/learn/table-event-independence"
+        },
+        {
+          "page": 3,
+          "url": "https://kitaalef.com/learn/table-event-independence"
+        },
+        {
+          "page": 4,
+          "url": "https://kitaalef.com/learn/table-event-independence"
+        },
+        {
+          "page": 5,
+          "url": "https://kitaalef.com/learn/table-event-independence"
+        },
+        {
+          "page": 6,
+          "url": "https://kitaalef.com/learn/table-event-independence"
+        },
+        {
+          "page": 7,
+          "url": "https://kitaalef.com/learn/table-event-independence"
+        },
+        {
+          "page": 8,
+          "url": "https://kitaalef.com/learn/table-event-independence"
+        }
+      ],
+      "sha256": "3568085821178ac47727836ed5765739d7486e5ecafd2f7994e16c1bdb91ecb7",
+      "previewSHA256": "01eb3840ef12aa53625370218902769b51963aebde22079464d6d2643483c13b",
+      "previewDifference": 1.016,
+      "watermarks": 8,
+      "quiz": true,
+      "guest": 401,
+      "otherAccount": 403
+    }
+  ],
+  "sitemaps": [
+    {
+      "url": "https://kitaalef.com/sitemap.xml",
+      "result": "pass"
+    },
+    {
+      "url": "https://kitaalef.com/sitemaps/site.xml",
+      "entries": 25,
+      "result": "pass"
+    },
+    {
+      "url": "https://kitaalef.com/sitemaps/learning.xml",
+      "entries": 2025,
+      "result": "pass"
+    },
+    {
+      "url": "https://kitaalef.com/sitemaps/worksheets.xml",
+      "entries": 5698,
+      "result": "pass"
+    },
+    {
+      "url": "https://kitaalef.com/sitemaps/kindergarten.xml",
+      "entries": 402,
+      "result": "pass"
+    },
+    {
+      "url": "https://kitaalef.com/sitemaps/teachers.xml",
+      "entries": 7,
+      "result": "pass"
+    },
+    {
+      "url": "https://kitaalef.com/sitemaps/parents.xml",
+      "entries": 1,
+      "result": "pass"
+    },
+    {
+      "url": "https://kitaalef.com/sitemaps/students.xml",
+      "entries": 1,
+      "result": "pass"
+    },
+    {
+      "url": "https://kitaalef.com/sitemaps/exams.xml",
+      "entries": 2,
+      "result": "pass"
+    },
+    {
+      "url": "https://kitaalef.com/sitemaps/games.xml",
+      "entries": 32,
+      "result": "pass"
+    },
+    {
+      "url": "https://kitaalef.com/sitemaps/tools.xml",
+      "entries": 272,
+      "result": "pass"
+    },
+    {
+      "url": "https://kitaalef.com/sitemaps/calendar.xml",
+      "entries": 301,
+      "result": "pass"
+    },
+    {
+      "url": "https://kitaalef.com/sitemaps/magazine.xml",
+      "entries": 2247,
+      "result": "pass"
+    },
+    {
+      "url": "https://kitaalef.com/sitemaps/news.xml",
+      "entries": 3,
+      "result": "pass"
+    },
+    {
+      "url": "https://kitaalef.com/sitemaps/recent-news.xml",
+      "entries": 1,
+      "result": "pass"
+    },
+    {
+      "url": "https://kitaalef.com/sitemaps/languages.xml",
+      "entries": 6,
+      "result": "pass"
+    }
+  ],
+  "eligibleInventory": {
+    "eligibleCoverage": {
+      "total": 2548,
+      "satisfied": 1232,
+      "remaining": 1316,
+      "empty": 355
+    },
+    "eligiblePairs": 637,
+    "policy": "age-matched-source-v1"
+  },
+  "counts": {
+    "guides": 2238,
+    "lessons": 2024,
+    "worksheets": 5594,
+    "workedExercises": 2505,
+    "detailedExplanations": 1016,
+    "calendarAndInstitutionPages": 300,
+    "games": 31,
+    "toolsAndGames": 301,
+    "calendarPages": 300,
+    "institutions": 56,
+    "healthyNewsSources": 105,
+    "publicPagesExcludingNews": 10476,
+    "reviewedIntents": 824,
+    "reviewedPhrases": 4739
+  },
+  "distinctPublicCanonicals": 11016,
+  "newsFeed": {
+    "items": 3,
+    "latest": "2026-12-11T14:00:02+00:00"
+  },
+  "non200ProgressPolls": [
+    "2026-12-12T22:20:56Z 502",
+    "2026-12-12T22:21:12Z 502",
+    "2026-12-12T22:21:28Z 502",
+    "2026-12-12T22:21:44Z 502",
+    "2026-12-12T22:22:01Z 502",
+    "2026-12-12T22:22:17Z 502",
+    "2026-12-12T22:22:33Z 502"
+  ],
+  "limitations": [
+    "Google, Bing and signed-in production admin outcomes are unconfirmed. Per-section breakdowns were tested with isolated data. The next scheduled snapshot must populate them in production.",
+    "QA learner downloads and quizzes used two existing test accounts. Exclude this activity from interpretation of traffic.",
+    "Do not infer indexed URLs or increased audience from sitemap or crawl checks.",
+    "No subscription, limit or network changes."
+  ]
+}

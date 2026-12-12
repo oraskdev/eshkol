@@ -1,7 +1,7 @@
 {
   "specification": "Master Completion, Growth Intelligence & Autonomous Operations, sections 1–26",
-  "verifiedAt": "2026-12-12T21:21:32.657Z",
-  "verifiedRelease": "ba7d7ed5e97affcff9b0188fc42259f481d5089d",
+  "verifiedAt": "2026-12-12T22:23:49.898Z",
+  "verifiedRelease": "6e6e75076a1095b091269540edca9b344ad79744",
   "worksheetsAutomation": "Automation_e58f29f628588191a7618304ed85e1d5",
   "growthAutomation": "Automation_129a876ce01081918ed3114a92204970",
   "terms": "Coverage pairs without age-matched primary evidence are tracked separately. Public URLs, distinct worked prompts, explanation sections, computer capabilities and provider index membership are different measurements.",
@@ -99,11 +99,13 @@
       "status": "in_progress",
       "productionEvidence": "https://kitaalef.com/api/editorial/progress",
       "nextAction": "Verify provider property permissions, dimensional sync, freshness and index inspection.",
-      "lastCheckedAt": "2026-12-12T07:27:11.733235+00:00",
+      "lastCheckedAt": "2026-12-12T22:23:49.898Z",
       "indexingHistoryEvidence": "content/completion/decimal-grids-live.json",
       "indexingHistoryVerification": "Stored Google snapshots separate indexed, inspected and unchecked URLs. Verified missing dates, empty history, stale totals, zero and unknown counts on an isolated database. Live privileged verification remains pending.",
       "inspectionSectionsEvidence": "content/completion/place-value-live.json",
-      "inspectionSectionsVerification": "Verified the latest section totals and independent sitewide outcomes on an isolated database. Missing or inconsistent data is unavailable. Live privileged verification remains pending."
+      "inspectionSectionsVerification": "Verified the latest section totals and independent sitewide outcomes on an isolated database. Missing or inconsistent data is unavailable. Live privileged verification remains pending.",
+      "inspectionSectionEvidence": "content/completion/two-way-inspection-live.json",
+      "inspectionSectionChecks": "The saved inspection snapshot now records state counts by section. The dashboard validates both margins before showing issue-specific steps. Verified in isolation with browser and database tests. Await scheduled provider data and a production national-admin comparison."
     },
     {
       "section": "7",
@@ -136,13 +138,13 @@
       "requirement": "Educational library",
       "target": "See numerical targets",
       "verifiedProductionCount": null,
-      "remaining": "47,519 worked exercises remain against the 50,000 target.",
-      "qualityVerification": "Two new high-school lessons with 24 worked tasks. Independent roster and probability calculations passed. Both protected prints, all 16 footers and both quizzes passed.",
+      "remaining": "47,495 worked exercises remain against the 50,000 target.",
+      "qualityVerification": "Two new high-school lessons with 24 worked tasks. Independent marginal totals and cross-product calculations passed. Both protected prints, all 16 footers and both quizzes passed.",
       "dependencies": "Curriculum, sources and editorial proof",
       "status": "in_progress",
-      "productionEvidence": "content/completion/daily-ga4-union-live.json",
+      "productionEvidence": "content/completion/two-way-inspection-live.json",
       "nextAction": "Continue adding original practice to existing lessons with a documented learning gap. Check each numerical result independently and verify the signed print output.",
-      "lastCheckedAt": "2026-12-12T21:21:32.657Z",
+      "lastCheckedAt": "2026-12-12T22:23:49.898Z",
       "clockReadingEvidence": "content/completion/clock-reading-live.json",
       "lengthExplorerEvidence": "content/completion/length-explorer-live.json",
       "massVolumeLabEvidence": "content/completion/mass-volume-lab-live.json",
@@ -165,13 +167,13 @@
       "target": 2548,
       "verifiedProductionCount": 1232,
       "remaining": 1316,
-      "qualityVerification": "Live catalogue thresholds reached in 1,232 of 2,548 age-matched cells. Print acceptance and cohort audits remain with the worksheet automation.",
+      "qualityVerification": "Catalogue thresholds reached in 1,232 of 2,548 eligible cells. Print acceptance and cohort audits remain with the worksheet automation.",
       "dependencies": "age-matched-source-v1 production API",
       "status": "in_progress",
       "productionEvidence": "content/completion/preschool-geometry-34-live.json",
       "nextAction": "Continue exact age/subject batches through hourly worksheet track.",
-      "lastCheckedAt": "2026-12-12T21:21:32.657Z",
-      "inventoryEvidence": "content/completion/daily-ga4-union-live.json",
+      "lastCheckedAt": "2026-12-12T22:23:49.898Z",
+      "inventoryEvidence": "content/completion/two-way-inspection-live.json",
       "preschoolAudit": {
         "evidence": "content/completion/campus-planning-live.json",
         "decision": "Retain the service denominator. Require cohort evidence for general preschool entries before acceptance.",
@@ -478,20 +480,20 @@
       "qualityVerification": "Resource-level acceptance receipts and live catalogue; further review tracked separately",
       "dependencies": "Verified educational resources",
       "status": "met",
-      "productionEvidence": "content/completion/daily-ga4-union-live.json",
+      "productionEvidence": "content/completion/two-way-inspection-live.json",
       "nextAction": "Verify current production and complete remaining educational scope",
-      "lastCheckedAt": "2026-12-12T21:21:32.657Z"
+      "lastCheckedAt": "2026-12-12T22:23:49.898Z"
     },
     "lessons": {
       "target": 2000,
-      "verifiedProductionCount": 2022,
+      "verifiedProductionCount": 2024,
       "remaining": 0,
       "qualityVerification": "Resource-level acceptance receipts and live catalogue; further review tracked separately",
       "dependencies": "Verified educational resources",
       "status": "met",
-      "productionEvidence": "content/completion/daily-ga4-union-live.json",
+      "productionEvidence": "content/completion/two-way-inspection-live.json",
       "nextAction": "Verify current production and complete remaining educational scope",
-      "lastCheckedAt": "2026-12-12T21:21:32.657Z"
+      "lastCheckedAt": "2026-12-12T22:23:49.898Z"
     },
     "worksheets": {
       "target": 5000,
@@ -500,9 +502,9 @@
       "qualityVerification": "Resource-level acceptance receipts and live catalogue; further review tracked separately",
       "dependencies": "Verified educational resources",
       "status": "met",
-      "productionEvidence": "content/completion/daily-ga4-union-live.json",
+      "productionEvidence": "content/completion/two-way-inspection-live.json",
       "nextAction": "Verify current production and complete remaining educational scope",
-      "lastCheckedAt": "2026-12-12T21:21:32.657Z"
+      "lastCheckedAt": "2026-12-12T22:23:49.898Z"
     },
     "toolsAndGames": {
       "target": 300,
@@ -511,9 +513,9 @@
       "qualityVerification": "Resource-level acceptance receipts and live catalogue; further review tracked separately",
       "dependencies": "Verified educational resources",
       "status": "complete",
-      "productionEvidence": "content/completion/daily-ga4-union-live.json",
+      "productionEvidence": "content/completion/two-way-inspection-live.json",
       "nextAction": "Verify current production and complete remaining educational scope",
-      "lastCheckedAt": "2026-12-12T21:21:32.657Z"
+      "lastCheckedAt": "2026-12-12T22:23:49.898Z"
     },
     "games": {
       "target": 30,
@@ -522,9 +524,9 @@
       "qualityVerification": "Resource-level acceptance receipts and live catalogue; further review tracked separately",
       "dependencies": "Verified educational resources",
       "status": "complete",
-      "productionEvidence": "content/completion/daily-ga4-union-live.json",
+      "productionEvidence": "content/completion/two-way-inspection-live.json",
       "nextAction": "Verify current production and complete remaining educational scope",
-      "lastCheckedAt": "2026-12-12T21:21:32.657Z"
+      "lastCheckedAt": "2026-12-12T22:23:49.898Z"
     },
     "calendarPages": {
       "target": 100,
@@ -533,9 +535,9 @@
       "qualityVerification": "Resource-level acceptance receipts and live catalogue; further review tracked separately",
       "dependencies": "Verified educational resources",
       "status": "complete",
-      "productionEvidence": "content/completion/daily-ga4-union-live.json",
+      "productionEvidence": "content/completion/two-way-inspection-live.json",
       "nextAction": "Verify current production and complete remaining educational scope",
-      "lastCheckedAt": "2026-12-12T21:21:32.657Z"
+      "lastCheckedAt": "2026-12-12T22:23:49.898Z"
     },
     "institutions": {
       "target": 40,
@@ -544,9 +546,9 @@
       "qualityVerification": "Resource-level acceptance receipts and live catalogue; further review tracked separately",
       "dependencies": "Verified educational resources",
       "status": "complete",
-      "productionEvidence": "content/completion/daily-ga4-union-live.json",
+      "productionEvidence": "content/completion/two-way-inspection-live.json",
       "nextAction": "Verify current production and complete remaining educational scope",
-      "lastCheckedAt": "2026-12-12T21:21:32.657Z"
+      "lastCheckedAt": "2026-12-12T22:23:49.898Z"
     },
     "healthyNewsSources": {
       "target": 100,
@@ -555,20 +557,20 @@
       "qualityVerification": "Resource-level acceptance receipts and live catalogue; further review tracked separately",
       "dependencies": "Verified educational resources",
       "status": "complete",
-      "productionEvidence": "content/completion/daily-ga4-union-live.json",
+      "productionEvidence": "content/completion/two-way-inspection-live.json",
       "nextAction": "Verify current production and complete remaining educational scope",
-      "lastCheckedAt": "2026-12-12T21:21:32.657Z"
+      "lastCheckedAt": "2026-12-12T22:23:49.898Z"
     },
     "publicPagesExcludingNews": {
       "target": 9600,
-      "verifiedProductionCount": 10474,
+      "verifiedProductionCount": 10476,
       "remaining": 0,
       "qualityVerification": "Resource-level acceptance receipts and live catalogue; further review tracked separately",
       "dependencies": "Verified educational resources",
       "status": "met",
-      "productionEvidence": "content/completion/daily-ga4-union-live.json",
+      "productionEvidence": "content/completion/two-way-inspection-live.json",
       "nextAction": "Verify current production and complete remaining educational scope",
-      "lastCheckedAt": "2026-12-12T21:21:32.657Z"
+      "lastCheckedAt": "2026-12-12T22:23:49.898Z"
     },
     "reviewedIntents": {
       "target": 824,
@@ -577,9 +579,9 @@
       "qualityVerification": "Resource-level acceptance receipts and live catalogue; further review tracked separately",
       "dependencies": "Verified educational resources",
       "status": "complete",
-      "productionEvidence": "content/completion/daily-ga4-union-live.json",
+      "productionEvidence": "content/completion/two-way-inspection-live.json",
       "nextAction": "Verify current production and complete remaining educational scope",
-      "lastCheckedAt": "2026-12-12T21:21:32.657Z"
+      "lastCheckedAt": "2026-12-12T22:23:49.898Z"
     },
     "reviewedPhrases": {
       "target": 4739,
@@ -588,31 +590,31 @@
       "qualityVerification": "Resource-level acceptance receipts and live catalogue; further review tracked separately",
       "dependencies": "Verified educational resources",
       "status": "complete",
-      "productionEvidence": "content/completion/daily-ga4-union-live.json",
+      "productionEvidence": "content/completion/two-way-inspection-live.json",
       "nextAction": "Verify current production and complete remaining educational scope",
-      "lastCheckedAt": "2026-12-12T21:21:32.657Z"
+      "lastCheckedAt": "2026-12-12T22:23:49.898Z"
     },
     "workedExercises": {
       "target": 50000,
-      "verifiedProductionCount": 2481,
-      "remaining": 47519,
-      "qualityVerification": "Two new high-school lessons with 24 worked tasks. Independent roster and probability calculations passed. Both protected prints, all 16 footers and both quizzes passed.",
+      "verifiedProductionCount": 2505,
+      "remaining": 47495,
+      "qualityVerification": "Two new high-school lessons with 24 worked tasks. Independent marginal totals and cross-product calculations passed. Both protected prints, all 16 footers and both quizzes passed.",
       "dependencies": "Verified educational resources",
       "status": "in_progress",
-      "productionEvidence": "content/completion/daily-ga4-union-live.json",
+      "productionEvidence": "content/completion/two-way-inspection-live.json",
       "nextAction": "Verify current production and complete remaining educational scope",
-      "lastCheckedAt": "2026-12-12T21:21:32.657Z"
+      "lastCheckedAt": "2026-12-12T22:23:49.898Z"
     },
     "detailedExplanations": {
       "target": 1000,
-      "verifiedProductionCount": 1014,
+      "verifiedProductionCount": 1016,
       "remaining": 0,
       "qualityVerification": "Thirteen worked explanations embedded in public lessons verified over three releases, including three original measurement problems with checked extensions.",
       "dependencies": "Verified educational resources",
       "status": "complete",
-      "productionEvidence": "content/completion/daily-ga4-union-live.json",
+      "productionEvidence": "content/completion/two-way-inspection-live.json",
       "nextAction": "Verify current production and complete remaining educational scope",
-      "lastCheckedAt": "2026-12-12T21:21:32.657Z"
+      "lastCheckedAt": "2026-12-12T22:23:49.898Z"
     },
     "calendarAndInstitutionPages": {
       "target": 300,
@@ -621,12 +623,12 @@
       "qualityVerification": "300 unique sets of dates and titles. Checked the canonical, caption, official links and all 2,885 rows against the live release. For the twelve additions, verified 168 rows against 13 source publications and checked all twelve A4 prints.",
       "dependencies": "Verified educational resources",
       "status": "met",
-      "productionEvidence": "content/completion/daily-ga4-union-live.json",
+      "productionEvidence": "content/completion/two-way-inspection-live.json",
       "nextAction": "Review changed schedules and source failures. Keep the current 300 distinct calendars useful and revisit expired entries.",
-      "lastCheckedAt": "2026-12-12T21:21:32.657Z"
+      "lastCheckedAt": "2026-12-12T22:23:49.898Z"
     }
   },
-  "deployment": "dep-dcercs3bc2fs73cfirj0",
+  "deployment": "dep-dcesaerbc2fs73cglk3g",
   "automationReceipts": [
     {
       "id": "Automation_e58f29f628588191a7618304ed85e1d5",
@@ -2032,6 +2034,15 @@
     "receipt": "content/completion/daily-ga4-union-live.json",
     "release": "ba7d7ed5e97affcff9b0188fc42259f481d5089d",
     "checkedUTC": "2026-12-12T21:21:32.657Z",
+    "newLessons": 2,
+    "verifiedAddedExercises": 24,
+    "liveGA4Confirmed": false,
+    "liveSuperAdminConfirmed": false
+  },
+  "inspectionAndTablesVerification": {
+    "receipt": "content/completion/two-way-inspection-live.json",
+    "release": "6e6e75076a1095b091269540edca9b344ad79744",
+    "checkedUTC": "2026-12-12T22:23:49.898Z",
     "newLessons": 2,
     "verifiedAddedExercises": 24,
     "liveGA4Confirmed": false,
