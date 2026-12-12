@@ -197,3 +197,7 @@ The private national dashboard distinguishes known indexed URLs from uninspected
 ## December 12 place value model challenges
 
 The national dashboard now reconciles inspection results by section and sitewide outcome. Two linked Hebrew lessons explore rounding and multiplication by powers of ten. [Release, print checks and current inventory](KitaAlef-PLACE-VALUE-2026-12-12.md)
+
+## December 12 news review and division challenges
+
+The national dashboard groups held news by reason. Discovery now recognizes more student inquiry headlines. Two linked Hebrew lessons explore interpreting remainders and carrying digits in long division. [Release, print checks and current inventory](KitaAlef-DIVISION-NEWS-2026-12-12.md)
