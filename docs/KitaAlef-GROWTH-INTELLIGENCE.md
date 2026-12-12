@@ -177,3 +177,7 @@ Sixteen new problems cover net mass and liquid volume. The scale and measuring j
 ## December 12 time interval challenges
 
 The private GA4 comparison distinguishes the report check time from data freshness. Two lessons now show midnight crossings and recurring hourglass events with sixteen new worked problems. [Release, print checks and current inventory](KitaAlef-TIME-INTERVALS-2026-12-12.md)
+
+## December 12 fraction number line challenges
+
+Two linked Hebrew lessons use interactive number lines to teach equivalence and comparison to one half. Each lesson adds twelve original problems and a printable answer key. [Release, print checks and current inventory](KitaAlef-FRACTION-LINES-2026-12-12.md)
