@@ -1,3 +1,4 @@
+import { newsReview } from "../../src/lib/growth/news-review";
 import { createHash } from "node:crypto";
 import type { PrismaClient } from "@prisma/client";
 import { z } from "zod";
@@ -72,7 +73,7 @@ const sources = registry.filter(
 );
 export const institutionFeedKeys = () => sources.map((s) => s.key);
 const focus =
-  /סדנ[אהת]|סדנאות|תערוכ[הת]|משאב[י ]|ערכ[הת] הוראה|מרכז למידה|כנס הוראה|חומרי (?:הוראה|למידה)|פעילות למורים|למורים|לאנשי חינוך|השתלמו(?:ת|יות)|יום עיון|ערב עיון|מערך שיעור|אוסף (?:דיגיטלי|חדש)|workshops?|teaching module|teaching resources?|teaching with primary sources|open textbooks?|professional development|primary sources|lesson plans?|for (?:teaching|teachers|educators|the classroom)|classroom|learning resources?|educator guides?|simulations?|coloring pages|student challenge|open educational resources?|\bOER\b|open ebooks?|exhibit(?:ion)?s?\b/i;
+  /סדנ[אהת]|סדנאות|תערוכ[הת]|משאב[י ]|ערכ[הת] הוראה|מרכז למידה|כנס הוראה|חומרי (?:הוראה|למידה)|פעילות למורים|למורים|לאנשי חינוך|השתלמו(?:ת|יות)|יום עיון|ערב עיון|מערך שיעור|אוסף (?:דיגיטלי|חדש)|\b(?:helping|inviting|encouraging) students (?:to )?(?:investigate|explore|analyze|compare|interpret)\b|workshops?|teaching module|teaching resources?|teaching with primary sources|open textbooks?|professional development|primary sources|lesson plans?|for (?:teaching|teachers|educators|the classroom)|classroom|learning resources?|educator guides?|simulations?|coloring pages|student challenge|open educational resources?|\bOER\b|open ebooks?|exhibit(?:ion)?s?\b/i;
 // Second tier: general education and learning news, tried only when no first-tier item is
 // left. The restricted filter and the model's accuracy, privacy and usefulness review still apply.
 const broad =
@@ -378,8 +379,8 @@ export async function warnIfNewsStale(db: PrismaClient, now = new Date()) {
   return true;
 }
 const CORROBORATION_HOLD =
-  "Official text, publication time, rights-safe scope or feed could not be corroborated";
-const RETRIED = "Retried: ";
+  newsReview.evidence;
+const RETRIED = newsReview.retried;
 const HOLD_COOLDOWN = 12 * 3600000;
 export async function publishInstitutionReport(
   db: PrismaClient,
@@ -499,7 +500,7 @@ export async function publishInstitutionReport(
     ) {
       await finish(
         "HOLD",
-        "Completed draft attempt limit reached; editorial review required",
+        newsReview.attempts,
       );
       return;
     }
@@ -571,7 +572,7 @@ export async function publishInstitutionReport(
     ) {
       await finish(
         "HOLD",
-        "No publishable, distinct, sourced routine news report",
+        newsReview.draft,
       );
       return;
     }
@@ -593,7 +594,7 @@ export async function publishInstitutionReport(
     ) {
       await finish(
         "HOLD",
-        "Independent editorial review requires further evidence",
+        newsReview.review,
       );
       return;
     }
@@ -605,7 +606,7 @@ export async function publishInstitutionReport(
       false,
     );
     if (confirmed?.version !== primary.version) {
-      await finish("HOLD", "Source changed during editing");
+      await finish("HOLD", newsReview.changed);
       return;
     }
     const slug = "education-" + record.key.slice(0, 18);
@@ -665,7 +666,7 @@ export async function publishInstitutionReport(
           where: lease,
           data: {
             state: "HOLD",
-            reason: "Already covered by a published story",
+            reason: newsReview.duplicate,
             assessedAt: published,
           },
         });
@@ -695,7 +696,7 @@ export async function publishInstitutionReport(
           where: lease,
           data: {
             state: "HOLD",
-            reason: "Editorial record changed during independent review",
+            reason: newsReview.record,
             assessedAt: published,
           },
         });
@@ -754,7 +755,7 @@ export async function publishInstitutionReport(
       temporary ? "RETRY" : "HOLD",
       e instanceof ProviderPause
         ? e.message
-        : "Evidence or editorial processing unavailable",
+        : newsReview.processing,
     );
     if (!temporary)
       console.info(
