@@ -1,3 +1,4 @@
+import tables from "./two-way-practice.json";
 import unions from "./union-practice.json";
 import sorting from "./sorting-practice.json";
 import binary from "./binary-practice.json";
@@ -16,13 +17,14 @@ import displacement from "./displacement-practice.json";
 import scales from "./scale-practice.json";
 import time from "./time-practice.json";
 
-const lessons = { ...unions, ...sorting, ...binary, ...groups, ...ratios, ...primes, ...division, ...place, ...decimals, ...fractions, ...displacement, ...scales, ...time, ...gradeThree, ...area, ...perimeter, ...graphs };
+const lessons = { ...tables, ...unions, ...sorting, ...binary, ...groups, ...ratios, ...primes, ...division, ...place, ...decimals, ...fractions, ...displacement, ...scales, ...time, ...gradeThree, ...area, ...perimeter, ...graphs };
 
 export function measurementPractice(slug: string) {
   return Object.hasOwn(lessons, slug) ? lessons[slug as keyof typeof lessons] : [];
 }
 
 export function practiceHeadings(slug: string, graph: boolean) {
+  if (Object.hasOwn(tables, slug)) return { questions: "תרגול בטבלאות שכיחות", solutions: "פתרונות לתרגול בטבלאות שכיחות" };
   if (Object.hasOwn(unions, slug)) return { questions: "תרגול באיחוד וחיתוך", solutions: "פתרונות לתרגול באיחוד וחיתוך" };
   if (Object.hasOwn(sorting, slug)) return { questions: "תרגול באלגוריתמים למיון", solutions: "פתרונות לתרגול באלגוריתמים למיון" };
   if (Object.hasOwn(binary, slug)) return { questions: "תרגול במספרים בינאריים", solutions: "פתרונות לתרגול במספרים בינאריים" };

@@ -25,3 +25,24 @@ it("rejects incomplete and inconsistent breakdowns independently",()=>{
     expect(inspectionStates(invalid,totals)).toBeNull();
   expect(inspectionStates({indexed:70,uninspected:30},{...totals,indexed:70})).toEqual([]);
 });
+
+it("only assigns states reconciled with both section totals and the global histogram", () => {
+  const nested = {
+    ...sections,
+    learn: {total:4, inspected:3, indexed:1, states:{indexed:1, discovered:2, uninspected:1}},
+    tools: {total:2, inspected:1, indexed:0, states:{error:1, uninspected:1}},
+  };
+  const data = Object.fromEntries(Object.keys(sections).map(key => [key,
+    key === "learn" ? nested.learn : key === "tools" ? nested.tools : {total:0, inspected:0, indexed:0}]));
+  const summary = {totalUrls:6, inspected:4, indexed:1};
+  const all = {indexed:1, discovered:2, error:1, uninspected:2};
+  const rows = sectionCoverage(data, summary, all)!;
+  expect(rows.map(row => row.states?.map(state => state.count))).toEqual([[2],[1]]);
+  expect(rows[0].states?.[0].hint).toBeTruthy();
+  const wrong = {...all, discovered:1, error:2};
+  expect(sectionCoverage(data, summary, wrong)?.every(row => row.states === null)).toBe(true);
+  for (const states of [undefined, {error:-1}, {uninspected:2}, {unknownKey:1,uninspected:1}]) {
+    const bad = {...data, tools:{...nested.tools, states}};
+    expect(sectionCoverage(bad, summary, all)?.map(row => row.states)).toEqual([null,null]);
+  }
+});
