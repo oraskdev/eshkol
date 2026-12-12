@@ -63,3 +63,12 @@ body:has(.growth-workspace) .access-launch{display:none}
 .growth-chart [data-partial="true"] i {
   background:repeating-linear-gradient(135deg,#265ea9 0 5px,#84b0dc 5px 8px);
 }
+
+.indexing-days {list-style:none;margin:1rem 0;padding:0;font-size:.88rem;font-variant-numeric:tabular-nums}
+.indexing-days li {border-block-start:1px solid #d6e2ed;padding:.75rem 0}
+.indexing-days time {font-weight:700;white-space:nowrap}
+.indexing-days span {margin-inline-start:.75rem;color:#475b73}
+.indexing-days dl {display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,6rem),1fr));gap:.5rem;margin:.5rem 0 0}
+.indexing-days dl div {background:#f3f7fb;border-radius:.5rem;padding:.4rem .55rem}
+.indexing-days dt {color:#42566e}
+.indexing-days dd {margin:0;font-weight:700;font-size:1.05rem;color:#153958;white-space:nowrap}
