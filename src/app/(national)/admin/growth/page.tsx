@@ -1,3 +1,4 @@
+import { IndexingTrend } from "./IndexingTrend";
 import { calendarOutlook, calendars } from "@/lib/learning/calendar-collections";
 import { israelDate, toDateInput } from "@/lib/dates";
 import { GrowthAssistant } from "./Assistant";
@@ -181,7 +182,7 @@ export default async function GrowthPage({searchParams}:{searchParams:Promise<Gr
     <div id="growth-funnel"><Panel title="הרשמה לפי פעולה"><p className="growth-muted">ספירות ממבקרים שאישרו מדידה. היחס בין אירועים אינו שיעור המרה של אנשים ייחודיים. הטווח לפי ימי המדידה.</p><div className="growth-table"><table><thead><tr><th>פעולה</th><th>פתיחת טופס</th><th>הרשמות</th><th>כניסות</th><th>יחס הרשמות/פתיחות</th></tr></thead><tbody>{sortedFunnel.map(([a,v])=><tr key={a}><td>{actionLabel(a)}</td><td>{fmt(v.prompt)}</td><td>{fmt(v.registered)}</td><td>{fmt(v.login)}</td><td>{rate(v.registered,v.prompt)}</td></tr>)}</tbody></table>{!sortedFunnel.length&&<Empty/>}</div></Panel></div>
     <div className="growth-grid">
       <Panel id="news" title="מלאי תוכן והפקה"><div className="growth-mini-metrics"><Metric label="דפי עבודה" value={fmt(sheets.length)} hint="קטלוג ציבורי"/><Metric label="שיעורים" value={fmt(lessons.length)} hint="קטלוג ציבורי"/><Metric label="מדריכי מגזין" value={fmt(guides)} hint="פורסמו"/><Metric label="חדשות" value={fmt(newsTotal)} hint={fmt(news)+" בטווח"}/></div><p>סריקת חדשות אחרונה שהושלמה: {radar?.finishedAt?radar.finishedAt.toLocaleString("he-IL",{timeZone:"Asia/Jerusalem"}):"אין נתון"}.</p><Link prefetch={false} href="/admin/learning">לניהול התוכן והמערכת ←</Link></Panel>
-      <Panel title="SEO ומנועי חיפוש"><p>Google Search Console: {gscConfigured?"הוגדרה תצורה; יש לאמת קבלת נתונים בפועל.":"חיבור טרם הוגדר."}</p><p>מפת האתר: <a href="/sitemap.xml" target="_blank" rel="noopener">sitemap.xml</a></p><p className="growth-muted">עמודים שפורסמו אינם בהכרח עמודים מאונדקסים. דוח Google מציג נתוני ספק רק לאחר חיבור תקין.</p><Link prefetch={false} href="/admin/analytics/search">ביצועי Google, בדיקת אינדוקס ומפות ←</Link><p><a href="https://www.bing.com/webmasters/" target="_blank" rel="noopener">Bing Webmaster Tools ←</a></p></Panel>
+      <Panel title="SEO ומנועי חיפוש"><p>Google Search Console: {gscConfigured?"קיימת תצורה. הסיכומים השמורים מוצגים גם כשהחיבור אינו זמין.":"אין חיבור מוגדר כעת. סיכומים קודמים עשויים להישאר זמינים."}</p><p>מפת האתר: <a href="/sitemap.xml" target="_blank" rel="noopener">sitemap.xml</a></p><IndexingTrend/><Link prefetch={false} href="/admin/analytics/search">ביצועי Google, בדיקת אינדוקס ומפות ←</Link><p><a href="https://www.bing.com/webmasters/" target="_blank" rel="noopener">Bing Webmaster Tools ←</a></p></Panel>
     </div>
     <CalendarInventory/>
     <div id="growth-coverage"><Panel title="לאן לכוון עכשיו — פערי תוכן">
