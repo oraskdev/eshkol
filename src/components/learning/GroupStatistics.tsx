@@ -12,7 +12,7 @@ function CombinedMean({ index }: { index: number }) {
   const mean = (sumA + sumB) / 10;
   return <>
     <p role="status">בקבוצה א׳ {a} תלמידים שקראו בממוצע 12 דקות. בקבוצה ב׳ {b} תלמידים שקראו בממוצע 22 דקות. כמה דקות קרא תלמיד בממוצע בשתי הקבוצות יחד?</p>
-    <svg viewBox="0 0 300 52" aria-hidden="true" dir="ltr">
+    <svg viewBox="0 0 300 52" aria-hidden="true" direction="ltr">
       {Array.from({length:10}, (_,i) =>
         <g key={i} transform={`translate(${271-30*i},3)`}>
           <rect width="28" height="46" rx="5" fill={i<a ? "#145968" : "#903e1a"}/>
