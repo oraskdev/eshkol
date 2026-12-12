@@ -3,7 +3,7 @@ import { tmpdir } from "node:os";
 import path from "node:path";
 import { afterEach, beforeEach, expect, it } from "vitest";
 import { planStorageGc, runStorageGc, type GcRefs } from "../scripts/editorial/storage-gc";
-import { measureStorage } from "../src/lib/storage-usage";
+import { measureStorage, illustrationSpace } from "../src/lib/storage-usage";
 
 let root: string;
 const OLD = Date.now() - 3 * 86400000;
@@ -158,4 +158,19 @@ it("reclaims current regenerable covers under disk pressure after stale files ar
   const result = await runStorageGc(root, refs(), { coverBytesToReclaim: 1 });
   expect(result.deleted).toBe(1);
   expect(existsSync(path.join(root, "editorial-images/magazine/illustrated-aaaaaaaaaaaa.webp"))).toBe(true);
+});
+
+it("distinguishes a storage shortfall from zero headroom and unknown thresholds", () => {
+  expect(illustrationSpace(47, 48)).toEqual({ reserve: 48, margin: -1, below: true });
+  expect(illustrationSpace(48, 48)).toEqual({ reserve: 48, margin: 0, below: false });
+  expect(illustrationSpace(63, 48)?.margin).toBe(15);
+  expect(illustrationSpace(63, NaN)).toBeNull();
+});
+
+it("counts only recognised editorial bytes before collection even under disk pressure", async () => {
+  for (const coverBytesToReclaim of [0, 10000]) {
+    const plan = await planStorageGc(root, refs(), { coverBytesToReclaim });
+    expect(plan.scannedMasterBytes).toBe(3000);
+    expect(plan.scannedCropBytes).toBe(2800);
+  }
 });

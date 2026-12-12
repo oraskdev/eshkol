@@ -390,3 +390,13 @@
 .running-track span { display: block; height: 1rem; background: #145968; }
 .measure-lab:has(.group-equation) summary { margin-block-end: .65rem; }
 .measure-lab .group-equation { text-align: center; font-weight: 700; margin-block: .65rem; }
+
+.binary-lab [role="status"] { padding: 1rem; background: #edf6fa; color: #142f48; border-radius: .8rem; margin-block: 1rem; }
+.binary-lab [role="status"] p { color: inherit; margin-block: .55rem; }
+.binary-lab [role="status"] div { font-weight: 700; text-align: center; font-variant-numeric: tabular-nums; }
+.binary-lab .binary-digits { font-size: 1.5rem; letter-spacing: .18em; }
+.binary-lab .binary-digits b { background: #145968; color: white; padding-inline-start: .2em; border-radius: .2em; }
+.binary-controls { display: flex; gap: .6rem; flex-wrap: wrap; }
+.binary-controls button { padding: .55rem .75rem; min-height: 44px; border: 1px solid #145968; border-radius: .55rem; background: #145968; color: white; font: inherit; cursor: pointer; }
+.binary-controls button:disabled { background: #eee; color: #535353; cursor: default; }
+.binary-controls button:focus-visible { outline: 3px solid #a3490d; outline-offset: 3px; }
