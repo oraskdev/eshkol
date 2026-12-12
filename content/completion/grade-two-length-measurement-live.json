@@ -1,0 +1,1282 @@
+{
+  "release": "abad8962fa6534ca424ddc43ad8c066274d05ae3",
+  "render": {
+    "release": "abad8962fa6534ca424ddc43ad8c066274d05ae3",
+    "id": "dep-dcepaastdqbc739i45mg",
+    "status": "live",
+    "finishedAt": "2026-12-12T19:07:43.793761Z"
+  },
+  "checkedUTC": "2026-12-12T19:08:00.397984+00:00",
+  "lessonURL": "https://kitaalef.com/learn/offset-ruler-length",
+  "linksFromLesson": [
+    "bean-height-journal",
+    "three-paper-gliders",
+    "cut-a-kite-tail",
+    "measure-curved-track",
+    "hall-metre-or-strip",
+    "library-route-choice",
+    "eraser-wear-log",
+    "estimate-the-folder",
+    "posters-on-a-rail",
+    "overlapping-bridge-planks"
+  ],
+  "worksheetPR": "https://github.com/oraskdev/eshkol/pull/427",
+  "productionPR": "https://github.com/oraskdev/eshkol/pull/429",
+  "checks": [
+    "https://github.com/oraskdev/eshkol/actions/runs/49009286678/job/150744252538",
+    "https://github.com/oraskdev/eshkol/actions/runs/49010696700/job/150748918869"
+  ],
+  "grade": "ב",
+  "subject": "מדידה",
+  "sources": [
+    {
+      "url": "https://corestandards.org/wp-content/uploads/2023/09/Math_Standards1.pdf#page=20",
+      "sha256": "2d28ded26c7394f55525550e32bb96786da2e9a3276ccca8873e80ebcdebab11"
+    },
+    {
+      "url": "https://www.nist.gov/pml/owm/si-units-length",
+      "sha256": "4c814312ab0fad78a3dc6e69601c7affef8856aa2a097d13a4980778c091b542"
+    }
+  ],
+  "standard": "2.MD.A.1–4 and 2.MD.B.5, page 20. Measurement, estimation, comparison, addition and subtraction in the same unit.",
+  "answerReview": "Independently checked differences, positions, route lengths, estimation errors, unit counts, symmetric spacing and overlapping segments. Reviewed reasoning and units for each task.",
+  "distinctAccepted": 10,
+  "acceptedTasks": 40,
+  "publicFilters": [
+    {
+      "url": "https://kitaalef.com/worksheets?band=%D7%91&subject=%D7%9E%D7%93%D7%99%D7%93%D7%94&level=",
+      "level": "",
+      "slugs": [
+        "bean-height-journal",
+        "cut-a-kite-tail",
+        "eraser-wear-log",
+        "estimate-the-folder",
+        "hall-metre-or-strip",
+        "instruction-audience-action-requests",
+        "instruction-audience-misconception-check",
+        "instruction-audience-misconception-investigation",
+        "library-route-choice",
+        "measure-curved-track",
+        "overlapping-bridge-planks",
+        "posters-on-a-rail",
+        "practice-sequence-vs-checklist-55d8ac524921",
+        "three-paper-gliders",
+        "tile-pattern-seam-extend-pattern"
+      ],
+      "acceptedSlugs": [
+        "bean-height-journal",
+        "three-paper-gliders",
+        "cut-a-kite-tail",
+        "measure-curved-track",
+        "hall-metre-or-strip",
+        "library-route-choice",
+        "eraser-wear-log",
+        "estimate-the-folder",
+        "posters-on-a-rail",
+        "overlapping-bridge-planks"
+      ]
+    },
+    {
+      "url": "https://kitaalef.com/worksheets?band=%D7%91&subject=%D7%9E%D7%93%D7%99%D7%93%D7%94&level=%D7%91%D7%A1%D7%99%D7%A1",
+      "level": "בסיס",
+      "slugs": [
+        "bean-height-journal",
+        "cut-a-kite-tail",
+        "eraser-wear-log",
+        "estimate-the-folder",
+        "hall-metre-or-strip",
+        "library-route-choice",
+        "measure-curved-track",
+        "overlapping-bridge-planks",
+        "posters-on-a-rail",
+        "three-paper-gliders"
+      ],
+      "acceptedSlugs": [
+        "bean-height-journal",
+        "three-paper-gliders",
+        "cut-a-kite-tail",
+        "measure-curved-track",
+        "hall-metre-or-strip",
+        "library-route-choice",
+        "eraser-wear-log",
+        "estimate-the-folder",
+        "posters-on-a-rail",
+        "overlapping-bridge-planks"
+      ]
+    },
+    {
+      "url": "https://kitaalef.com/worksheets?band=%D7%91&subject=%D7%9E%D7%93%D7%99%D7%93%D7%94&level=%D7%91%D7%99%D7%A0%D7%99%D7%99%D7%9D",
+      "level": "ביניים",
+      "slugs": [
+        "bean-height-journal",
+        "cut-a-kite-tail",
+        "eraser-wear-log",
+        "estimate-the-folder",
+        "hall-metre-or-strip",
+        "library-route-choice",
+        "measure-curved-track",
+        "overlapping-bridge-planks",
+        "posters-on-a-rail",
+        "three-paper-gliders"
+      ],
+      "acceptedSlugs": [
+        "bean-height-journal",
+        "three-paper-gliders",
+        "cut-a-kite-tail",
+        "measure-curved-track",
+        "hall-metre-or-strip",
+        "library-route-choice",
+        "eraser-wear-log",
+        "estimate-the-folder",
+        "posters-on-a-rail",
+        "overlapping-bridge-planks"
+      ]
+    },
+    {
+      "url": "https://kitaalef.com/worksheets?band=%D7%91&subject=%D7%9E%D7%93%D7%99%D7%93%D7%94&level=%D7%99%D7%99%D7%A9%D7%95%D7%9D",
+      "level": "יישום",
+      "slugs": [
+        "bean-height-journal",
+        "cut-a-kite-tail",
+        "eraser-wear-log",
+        "estimate-the-folder",
+        "hall-metre-or-strip",
+        "instruction-audience-action-requests",
+        "instruction-audience-misconception-check",
+        "instruction-audience-misconception-investigation",
+        "library-route-choice",
+        "measure-curved-track",
+        "overlapping-bridge-planks",
+        "posters-on-a-rail",
+        "practice-sequence-vs-checklist-55d8ac524921",
+        "three-paper-gliders",
+        "tile-pattern-seam-extend-pattern"
+      ],
+      "acceptedSlugs": [
+        "bean-height-journal",
+        "three-paper-gliders",
+        "cut-a-kite-tail",
+        "measure-curved-track",
+        "hall-metre-or-strip",
+        "library-route-choice",
+        "eraser-wear-log",
+        "estimate-the-folder",
+        "posters-on-a-rail",
+        "overlapping-bridge-planks"
+      ]
+    },
+    {
+      "url": "https://kitaalef.com/worksheets?band=%D7%91&subject=%D7%9E%D7%93%D7%99%D7%93%D7%94&level=%D7%94%D7%A2%D7%9E%D7%A7%D7%94",
+      "level": "העמקה",
+      "slugs": [
+        "bean-height-journal",
+        "cut-a-kite-tail",
+        "eraser-wear-log",
+        "estimate-the-folder",
+        "hall-metre-or-strip",
+        "library-route-choice",
+        "measure-curved-track",
+        "overlapping-bridge-planks",
+        "posters-on-a-rail",
+        "three-paper-gliders"
+      ],
+      "acceptedSlugs": [
+        "bean-height-journal",
+        "three-paper-gliders",
+        "cut-a-kite-tail",
+        "measure-curved-track",
+        "hall-metre-or-strip",
+        "library-route-choice",
+        "eraser-wear-log",
+        "estimate-the-folder",
+        "posters-on-a-rail",
+        "overlapping-bridge-planks"
+      ]
+    }
+  ],
+  "olderUnaccepted": [
+    "instruction-audience-action-requests",
+    "instruction-audience-misconception-check",
+    "instruction-audience-misconception-investigation",
+    "practice-sequence-vs-checklist-55d8ac524921",
+    "tile-pattern-seam-extend-pattern"
+  ],
+  "olderReview": "Inherited measurement from a composite discipline. Messages, packing and pattern prompts do not establish length measurement. Excluded from print acceptance.",
+  "signedPDFs": [
+    {
+      "slug": "bean-height-journal",
+      "tasks": 4,
+      "pages": 2,
+      "signedContentHash": "7ba5dd7f2191b7d30cf5f1a334725db6275a48f3289d2a8e234568b65725be26",
+      "previewHash": "84807bca215d3caf275ff704b929d4563ec1ca960cc100732b56d35987489e00",
+      "bodyPixelDifference": 0.967,
+      "watermarks": 2
+    },
+    {
+      "slug": "three-paper-gliders",
+      "tasks": 4,
+      "pages": 2,
+      "signedContentHash": "1981feec28236ce35f18ad4cf7e5195e4ffd9e6a69b541e38f831b3dfbb8ae1f",
+      "previewHash": "d8079093fc6bc76639ddd2b17826ae7452eed2cd223fd73a3b9b1c89dd48a51f",
+      "bodyPixelDifference": 0.953,
+      "watermarks": 2
+    },
+    {
+      "slug": "cut-a-kite-tail",
+      "tasks": 4,
+      "pages": 2,
+      "signedContentHash": "0204c969983d92dea6acb6a1baccb36520ffdc0a0f5ceeb939b9123467aab1e3",
+      "previewHash": "1b32c65251953291ac4861441ac016c8c3aee2d9d065acc83d93c52902a2bd07",
+      "bodyPixelDifference": 0.737,
+      "watermarks": 2
+    },
+    {
+      "slug": "measure-curved-track",
+      "tasks": 4,
+      "pages": 2,
+      "signedContentHash": "949b1c473ab594da9a579aa8ed478cfc7fb6f4bbb03cfddc47fd29b60fc7c41c",
+      "previewHash": "7bccec35fa02238d78e4ac57ac63d252e3ea696d13f225564f9e2d3628633f11",
+      "bodyPixelDifference": 0.824,
+      "watermarks": 2
+    },
+    {
+      "slug": "hall-metre-or-strip",
+      "tasks": 4,
+      "pages": 2,
+      "signedContentHash": "9ff1bfd983a13da032212f1e9f84acd2064672bb08dd079ba915c74f8a1fb4a9",
+      "previewHash": "411442a5622aae0ec0bfaba6f6cfe92ce7c7ca78dcb94a1c987b3b7ab4243139",
+      "bodyPixelDifference": 0.752,
+      "watermarks": 2
+    },
+    {
+      "slug": "library-route-choice",
+      "tasks": 4,
+      "pages": 2,
+      "signedContentHash": "2c09f39db9377daf88e9b850a1a1999ef39a7eb6d730cafa488b074b431566b0",
+      "previewHash": "05bff3acd782efcf1d63b5f1a72fbeaed715fb35e61a8120c57730a4bdf4bd82",
+      "bodyPixelDifference": 0.794,
+      "watermarks": 2
+    },
+    {
+      "slug": "eraser-wear-log",
+      "tasks": 4,
+      "pages": 2,
+      "signedContentHash": "74cc513956793d3d6d8a5e7377b0e81792219daac885174cd4fd3c9df400c598",
+      "previewHash": "96ceffbbaf7112d2e11c3245cd8b5f17eb24dc8cca5c8f32369e3c5edceb340d",
+      "bodyPixelDifference": 0.75,
+      "watermarks": 2
+    },
+    {
+      "slug": "estimate-the-folder",
+      "tasks": 4,
+      "pages": 2,
+      "signedContentHash": "ab4af658a7121dd18cb9e1415e6fecba721e57232be6b9ca8474841056f78195",
+      "previewHash": "ce21afd4babcce4c7968305873d273ad9293aba4c914eff2b3ab57e3329b3cd8",
+      "bodyPixelDifference": 0.755,
+      "watermarks": 2
+    },
+    {
+      "slug": "posters-on-a-rail",
+      "tasks": 4,
+      "pages": 2,
+      "signedContentHash": "c72b9fb954fa73ba16a48cd035d2dcb0b5297b94281a65a19f71db3025139e25",
+      "previewHash": "4381b01108d2dd5aa9fcd611614a0c69404a12b6477bd0d68dbbeeb109e265cf",
+      "bodyPixelDifference": 0.723,
+      "watermarks": 2
+    },
+    {
+      "slug": "overlapping-bridge-planks",
+      "tasks": 4,
+      "pages": 2,
+      "signedContentHash": "dc9b461ffd0a4a2df11ac7683dc2ae119fa4ca77c80185817643f3812298edff",
+      "previewHash": "7637485fdbd21f6d14be89ee017262cb69ecbdaa6202290c2c05bcd04ad41145",
+      "bodyPixelDifference": 0.747,
+      "watermarks": 2
+    }
+  ],
+  "qrFooters": [
+    {
+      "page": 1,
+      "url": "https://kitaalef.com/worksheets/bean-height-journal"
+    },
+    {
+      "page": 2,
+      "url": "https://kitaalef.com/worksheets/bean-height-journal"
+    },
+    {
+      "page": 1,
+      "url": "https://kitaalef.com/worksheets/three-paper-gliders"
+    },
+    {
+      "page": 2,
+      "url": "https://kitaalef.com/worksheets/three-paper-gliders"
+    },
+    {
+      "page": 1,
+      "url": "https://kitaalef.com/worksheets/cut-a-kite-tail"
+    },
+    {
+      "page": 2,
+      "url": "https://kitaalef.com/worksheets/cut-a-kite-tail"
+    },
+    {
+      "page": 1,
+      "url": "https://kitaalef.com/worksheets/measure-curved-track"
+    },
+    {
+      "page": 2,
+      "url": "https://kitaalef.com/worksheets/measure-curved-track"
+    },
+    {
+      "page": 1,
+      "url": "https://kitaalef.com/worksheets/hall-metre-or-strip"
+    },
+    {
+      "page": 2,
+      "url": "https://kitaalef.com/worksheets/hall-metre-or-strip"
+    },
+    {
+      "page": 1,
+      "url": "https://kitaalef.com/worksheets/library-route-choice"
+    },
+    {
+      "page": 2,
+      "url": "https://kitaalef.com/worksheets/library-route-choice"
+    },
+    {
+      "page": 1,
+      "url": "https://kitaalef.com/worksheets/eraser-wear-log"
+    },
+    {
+      "page": 2,
+      "url": "https://kitaalef.com/worksheets/eraser-wear-log"
+    },
+    {
+      "page": 1,
+      "url": "https://kitaalef.com/worksheets/estimate-the-folder"
+    },
+    {
+      "page": 2,
+      "url": "https://kitaalef.com/worksheets/estimate-the-folder"
+    },
+    {
+      "page": 1,
+      "url": "https://kitaalef.com/worksheets/posters-on-a-rail"
+    },
+    {
+      "page": 2,
+      "url": "https://kitaalef.com/worksheets/posters-on-a-rail"
+    },
+    {
+      "page": 1,
+      "url": "https://kitaalef.com/worksheets/overlapping-bridge-planks"
+    },
+    {
+      "page": 2,
+      "url": "https://kitaalef.com/worksheets/overlapping-bridge-planks"
+    }
+  ],
+  "guestDenied": 401,
+  "crossAccountDenied": 403,
+  "accessibilityAndMobile": {
+    "rows": [
+      {
+        "width": 320,
+        "tables": [
+          {
+            "id": "bean-height-journal",
+            "scrollWidth": 246,
+            "clientWidth": 246,
+            "overflow": "auto",
+            "focus": 0,
+            "caption": "גובה השתילים בסנטימטרים"
+          },
+          {
+            "id": "three-paper-gliders",
+            "scrollWidth": 246,
+            "clientWidth": 246,
+            "overflow": "auto",
+            "focus": 0,
+            "caption": "סימוני ההמראה והנחיתה בסנטימטרים"
+          }
+        ],
+        "rtl": true,
+        "card": true,
+        "detail": true,
+        "keyboardZoomFocus": true,
+        "saveGated": true,
+        "retryTested": true
+      },
+      {
+        "width": 390,
+        "tables": [
+          {
+            "id": "bean-height-journal",
+            "scrollWidth": 316,
+            "clientWidth": 316,
+            "overflow": "auto",
+            "focus": 0,
+            "caption": "גובה השתילים בסנטימטרים"
+          },
+          {
+            "id": "three-paper-gliders",
+            "scrollWidth": 316,
+            "clientWidth": 316,
+            "overflow": "auto",
+            "focus": 0,
+            "caption": "סימוני ההמראה והנחיתה בסנטימטרים"
+          }
+        ],
+        "rtl": true,
+        "card": true,
+        "detail": true,
+        "keyboardZoomFocus": true,
+        "saveGated": true,
+        "retryTested": false
+      },
+      {
+        "width": 430,
+        "tables": [
+          {
+            "id": "bean-height-journal",
+            "scrollWidth": 356,
+            "clientWidth": 356,
+            "overflow": "auto",
+            "focus": 0,
+            "caption": "גובה השתילים בסנטימטרים"
+          },
+          {
+            "id": "three-paper-gliders",
+            "scrollWidth": 356,
+            "clientWidth": 356,
+            "overflow": "auto",
+            "focus": 0,
+            "caption": "סימוני ההמראה והנחיתה בסנטימטרים"
+          }
+        ],
+        "rtl": true,
+        "card": true,
+        "detail": true,
+        "keyboardZoomFocus": true,
+        "saveGated": true,
+        "retryTested": false
+      },
+      {
+        "width": 768,
+        "tables": [
+          {
+            "id": "bean-height-journal",
+            "scrollWidth": 694,
+            "clientWidth": 694,
+            "overflow": "auto",
+            "focus": 0,
+            "caption": "גובה השתילים בסנטימטרים"
+          },
+          {
+            "id": "three-paper-gliders",
+            "scrollWidth": 694,
+            "clientWidth": 694,
+            "overflow": "auto",
+            "focus": 0,
+            "caption": "סימוני ההמראה והנחיתה בסנטימטרים"
+          }
+        ],
+        "rtl": true,
+        "card": true,
+        "detail": true,
+        "keyboardZoomFocus": true,
+        "saveGated": true,
+        "retryTested": false
+      },
+      {
+        "width": 1440,
+        "tables": [
+          {
+            "id": "bean-height-journal",
+            "scrollWidth": 718,
+            "clientWidth": 718,
+            "overflow": "auto",
+            "focus": 0,
+            "caption": "גובה השתילים בסנטימטרים"
+          },
+          {
+            "id": "three-paper-gliders",
+            "scrollWidth": 718,
+            "clientWidth": 718,
+            "overflow": "auto",
+            "focus": 0,
+            "caption": "סימוני ההמראה והנחיתה בסנטימטרים"
+          }
+        ],
+        "rtl": true,
+        "card": true,
+        "detail": true,
+        "keyboardZoomFocus": true,
+        "saveGated": true,
+        "retryTested": false
+      }
+    ],
+    "axe": [
+      {
+        "url": "https://kitaalef.com/worksheets?band=%D7%91&subject=%D7%9E%D7%93%D7%99%D7%93%D7%94",
+        "passed": 28,
+        "violations": [],
+        "manual": [
+          "color-contrast",
+          "label-content-name-mismatch"
+        ]
+      },
+      {
+        "url": "https://kitaalef.com/worksheets/bean-height-journal",
+        "passed": 28,
+        "violations": [],
+        "manual": [
+          "color-contrast",
+          "label-content-name-mismatch"
+        ]
+      },
+      {
+        "url": "https://kitaalef.com/learn/offset-ruler-length",
+        "passed": 28,
+        "violations": [],
+        "manual": [
+          "color-contrast",
+          "label-content-name-mismatch"
+        ]
+      }
+    ]
+  },
+  "installedPWA": {
+    "release": "abad8962fa6534ca424ddc43ad8c066274d05ae3",
+    "manifestId": "https://kitaalef.com/",
+    "registration": {
+      "badgeCount": 0,
+      "fileHandlers": []
+    },
+    "pages": [
+      {
+        "name": "installed-pwa-navigation",
+        "url": "https://kitaalef.com/worksheets?band=%D7%91&subject=%D7%9E%D7%93%D7%99%D7%93%D7%94",
+        "width": 420,
+        "standalone": true
+      },
+      {
+        "name": "installed-pwa-worksheet",
+        "url": "https://kitaalef.com/worksheets/bean-height-journal",
+        "width": 420,
+        "standalone": true
+      },
+      {
+        "name": "installed-pwa-registration",
+        "url": "https://kitaalef.com/worksheets/bean-height-journal",
+        "width": 420,
+        "standalone": true
+      }
+    ]
+  },
+  "sitemaps": [
+    {
+      "url": "https://kitaalef.com/sitemap.xml",
+      "result": "pass"
+    },
+    {
+      "url": "https://kitaalef.com/sitemaps/site.xml",
+      "entries": 25,
+      "result": "pass"
+    },
+    {
+      "url": "https://kitaalef.com/sitemaps/learning.xml",
+      "entries": 2021,
+      "result": "pass"
+    },
+    {
+      "url": "https://kitaalef.com/sitemaps/worksheets.xml",
+      "entries": 5687,
+      "result": "pass"
+    },
+    {
+      "url": "https://kitaalef.com/sitemaps/kindergarten.xml",
+      "entries": 402,
+      "result": "pass"
+    },
+    {
+      "url": "https://kitaalef.com/sitemaps/teachers.xml",
+      "entries": 7,
+      "result": "pass"
+    },
+    {
+      "url": "https://kitaalef.com/sitemaps/parents.xml",
+      "entries": 1,
+      "result": "pass"
+    },
+    {
+      "url": "https://kitaalef.com/sitemaps/students.xml",
+      "entries": 1,
+      "result": "pass"
+    },
+    {
+      "url": "https://kitaalef.com/sitemaps/exams.xml",
+      "entries": 2,
+      "result": "pass"
+    },
+    {
+      "url": "https://kitaalef.com/sitemaps/games.xml",
+      "entries": 32,
+      "result": "pass"
+    },
+    {
+      "url": "https://kitaalef.com/sitemaps/tools.xml",
+      "entries": 272,
+      "result": "pass"
+    },
+    {
+      "url": "https://kitaalef.com/sitemaps/calendar.xml",
+      "entries": 301,
+      "result": "pass"
+    },
+    {
+      "url": "https://kitaalef.com/sitemaps/magazine.xml",
+      "entries": 2247,
+      "result": "pass"
+    },
+    {
+      "url": "https://kitaalef.com/sitemaps/news.xml",
+      "entries": 3,
+      "result": "pass"
+    },
+    {
+      "url": "https://kitaalef.com/sitemaps/recent-news.xml",
+      "entries": 1,
+      "result": "pass"
+    },
+    {
+      "url": "https://kitaalef.com/sitemaps/languages.xml",
+      "entries": 6,
+      "result": "pass"
+    }
+  ],
+  "baselineRelease": "ae77d3534e542f2a83d6eab9ea72fb3bde896e59",
+  "policy": "age-matched-source-v1",
+  "catalogue": {
+    "eligibleCoverage": {
+      "total": 2548,
+      "satisfied": 1224,
+      "remaining": 1324,
+      "empty": 358
+    },
+    "before": {
+      "total": 2548,
+      "satisfied": 1220,
+      "remaining": 1328,
+      "empty": 361
+    },
+    "eligiblePairs": 637,
+    "unionsChecked": 637,
+    "unionsAtTen": 330,
+    "pairsAllFourAtTen": 298,
+    "distinctWorksheets": 5583,
+    "curriculumAssessment": 2287,
+    "generalPreschoolURLs": 19,
+    "thresholdsDependingOnGeneralPreschool": [
+      {
+        "band": "גן 3–4",
+        "subject": "חשיבה מתמטית",
+        "level": "יישום",
+        "matching": 13,
+        "cohortSpecific": 3
+      },
+      {
+        "band": "גן 4–5",
+        "subject": "חשיבה מתמטית",
+        "level": "יישום",
+        "matching": 10,
+        "cohortSpecific": 0
+      },
+      {
+        "band": "גן 2–3",
+        "subject": "חשיבה מתמטית",
+        "level": "יישום",
+        "matching": 10,
+        "cohortSpecific": 0
+      },
+      {
+        "band": "גן 2–3",
+        "subject": "מתמטיקה",
+        "level": "יישום",
+        "matching": 15,
+        "cohortSpecific": 5
+      }
+    ]
+  },
+  "previouslyAcceptedCohortsRechecked": [
+    {
+      "receipt": "preschool-spatial-56-live.json",
+      "printRelease": "9f45b924744103cad0665245881c728f334d8bee",
+      "unchangedAnswers": 40,
+      "uniqueURLs": 10,
+      "visibleByFilter": {
+        "all": 10,
+        "בסיס": 10,
+        "ביניים": 10,
+        "יישום": 10,
+        "העמקה": 10
+      }
+    },
+    {
+      "receipt": "preschool-health-34-live.json",
+      "printRelease": "a1abbe821652c23933e1b9629205e2bd69d98bbe",
+      "unchangedAnswers": 40,
+      "uniqueURLs": 10,
+      "visibleByFilter": {
+        "all": 10,
+        "בסיס": 10,
+        "ביניים": 10,
+        "יישום": 10,
+        "העמקה": 10
+      }
+    },
+    {
+      "receipt": "preschool-capacity-56-live.json",
+      "printRelease": "deb28cead81b8ec0fe1887ad22e0baf7b6c8d45d",
+      "unchangedAnswers": 40,
+      "uniqueURLs": 10,
+      "visibleByFilter": {
+        "all": 10,
+        "בסיס": 10,
+        "ביניים": 10,
+        "יישום": 10,
+        "העמקה": 10
+      }
+    },
+    {
+      "receipt": "preschool-hebrew-34-live.json",
+      "printRelease": "6f3eb9f8478d7c9f121b7c9f341ff0e2ba1cc31f",
+      "unchangedAnswers": 40,
+      "uniqueURLs": 10,
+      "visibleByFilter": {
+        "all": 10,
+        "בסיס": 10,
+        "ביניים": 10,
+        "יישום": 10,
+        "העמקה": 10
+      }
+    },
+    {
+      "receipt": "grade-one-paper-geometry-live.json",
+      "printRelease": "d5c83c1fe3ee83bcfde717d51aa574fa907cfd87",
+      "unchangedAnswers": 40,
+      "uniqueURLs": 10,
+      "visibleByFilter": {
+        "all": 19,
+        "בסיס": 19,
+        "ביניים": 19,
+        "יישום": 19,
+        "העמקה": 19
+      }
+    },
+    {
+      "receipt": "grade-two-array-geometry-live.json",
+      "printRelease": "298a673d29e1c97174cb71c167a6987bba70f469",
+      "unchangedAnswers": 40,
+      "uniqueURLs": 10,
+      "visibleByFilter": {
+        "all": 19,
+        "בסיס": 19,
+        "ביניים": 19,
+        "יישום": 19,
+        "העמקה": 19
+      }
+    },
+    {
+      "receipt": "grade-one-length-measurement-live.json",
+      "printRelease": "ae77d3534e542f2a83d6eab9ea72fb3bde896e59",
+      "unchangedAnswers": 40,
+      "uniqueURLs": 10,
+      "visibleByFilter": {
+        "all": 15,
+        "בסיס": 10,
+        "ביניים": 10,
+        "יישום": 15,
+        "העמקה": 10
+      }
+    }
+  ],
+  "searchIndexing": "Unconfirmed",
+  "verificationNotes": [
+    "The hosted builds and browser suites passed on both pull requests. Local checks covered 1237 tests, static types, ten rendered prints, previews, QR footers and five viewport widths.",
+    "Two existing .invalid accounts were used for download checks. Exclude test activity when interpreting engagement.",
+    "The application presents five broader results under measurement. Their primary topics require reassessment.",
+    "General preschool assignments affect four thresholds and require exact-cohort review.",
+    "Automated accessibility checks report zero violations. Manual checks for color contrast and label matching remain open.",
+    "The first finder attempt during the initial deployment did not establish RTL layout. A second deployment returned a temporary HTTP 502 on the first browser request. On retry the finder returned HTTP 200 at all five widths and the full UI checks passed. Both deployments retain separate print receipts."
+  ],
+  "answerChecks": {
+    "verifiedPrompts": 40,
+    "modelDigest": "929316d416fb26c847c2ca55ae9db6bd839a6f4b14a03dd19614a042e9114da1"
+  },
+  "verifiedDataTables": [
+    "bean-height-journal",
+    "three-paper-gliders"
+  ],
+  "worksheetReleaseChecks": {
+    "render": {
+      "release": "2e2001fdd7b6d11d9fffafdc269229e4e6acb217",
+      "id": "dep-dcep72c9v7es73bqc4eg",
+      "status": "live",
+      "finishedAt": "2026-12-12T18:50:53.658939Z"
+    },
+    "checkedUTC": "2026-12-12T18:51:08.360043+00:00",
+    "signedPDFs": [
+      {
+        "slug": "bean-height-journal",
+        "tasks": 4,
+        "pages": 2,
+        "signedContentHash": "1029a58e25363bdd02b46281fee3d7321b180e799547532599a98ddc5638cce3",
+        "previewHash": "84807bca215d3caf275ff704b929d4563ec1ca960cc100732b56d35987489e00",
+        "bodyPixelDifference": 0.967,
+        "watermarks": 2
+      },
+      {
+        "slug": "three-paper-gliders",
+        "tasks": 4,
+        "pages": 2,
+        "signedContentHash": "394c3e7a820b62271f9aa0c0df9dc5113fcbf409c39fde7bc79c7767b77d463f",
+        "previewHash": "d8079093fc6bc76639ddd2b17826ae7452eed2cd223fd73a3b9b1c89dd48a51f",
+        "bodyPixelDifference": 0.953,
+        "watermarks": 2
+      },
+      {
+        "slug": "cut-a-kite-tail",
+        "tasks": 4,
+        "pages": 2,
+        "signedContentHash": "000b6bef5abeed6dba951ed9b23e7a4da8a2709852f638b0293012f0658b2479",
+        "previewHash": "1b32c65251953291ac4861441ac016c8c3aee2d9d065acc83d93c52902a2bd07",
+        "bodyPixelDifference": 0.737,
+        "watermarks": 2
+      },
+      {
+        "slug": "measure-curved-track",
+        "tasks": 4,
+        "pages": 2,
+        "signedContentHash": "4c07ec79e9cfdb798b43d614653853e1f26ee08133a56b7ada66bd0ed5b777f7",
+        "previewHash": "7bccec35fa02238d78e4ac57ac63d252e3ea696d13f225564f9e2d3628633f11",
+        "bodyPixelDifference": 0.824,
+        "watermarks": 2
+      },
+      {
+        "slug": "hall-metre-or-strip",
+        "tasks": 4,
+        "pages": 2,
+        "signedContentHash": "d9db5af3e14268e00165f1060c4c7f649fe56d10e2147dd0706f998b6856c2f6",
+        "previewHash": "411442a5622aae0ec0bfaba6f6cfe92ce7c7ca78dcb94a1c987b3b7ab4243139",
+        "bodyPixelDifference": 0.752,
+        "watermarks": 2
+      },
+      {
+        "slug": "library-route-choice",
+        "tasks": 4,
+        "pages": 2,
+        "signedContentHash": "dca81539f9e2da302b9e7674c01ddc45becf93bc40f78e142041e117c8edf952",
+        "previewHash": "05bff3acd782efcf1d63b5f1a72fbeaed715fb35e61a8120c57730a4bdf4bd82",
+        "bodyPixelDifference": 0.794,
+        "watermarks": 2
+      },
+      {
+        "slug": "eraser-wear-log",
+        "tasks": 4,
+        "pages": 2,
+        "signedContentHash": "7f9a8db1418d39126a1f9da20a5f4dbcaf088101cc34e8684c0e701749d8cdb9",
+        "previewHash": "96ceffbbaf7112d2e11c3245cd8b5f17eb24dc8cca5c8f32369e3c5edceb340d",
+        "bodyPixelDifference": 0.75,
+        "watermarks": 2
+      },
+      {
+        "slug": "estimate-the-folder",
+        "tasks": 4,
+        "pages": 2,
+        "signedContentHash": "07ac7c50c7546c282713084e34707835283c70a1da846648871a35a0f83abb5e",
+        "previewHash": "ce21afd4babcce4c7968305873d273ad9293aba4c914eff2b3ab57e3329b3cd8",
+        "bodyPixelDifference": 0.755,
+        "watermarks": 2
+      },
+      {
+        "slug": "posters-on-a-rail",
+        "tasks": 4,
+        "pages": 2,
+        "signedContentHash": "63db7d10659c94c5bfad51b7117c6653c8cf976c05d178564f9e0948e6e53ec9",
+        "previewHash": "4381b01108d2dd5aa9fcd611614a0c69404a12b6477bd0d68dbbeeb109e265cf",
+        "bodyPixelDifference": 0.723,
+        "watermarks": 2
+      },
+      {
+        "slug": "overlapping-bridge-planks",
+        "tasks": 4,
+        "pages": 2,
+        "signedContentHash": "69c2decba0eeb0b64989d0ba37cf18c304b9f6daa03c1c14e3f2bb2c63a1c3c8",
+        "previewHash": "7637485fdbd21f6d14be89ee017262cb69ecbdaa6202290c2c05bcd04ad41145",
+        "bodyPixelDifference": 0.747,
+        "watermarks": 2
+      }
+    ],
+    "qrFooters": [
+      {
+        "page": 1,
+        "url": "https://kitaalef.com/worksheets/bean-height-journal"
+      },
+      {
+        "page": 2,
+        "url": "https://kitaalef.com/worksheets/bean-height-journal"
+      },
+      {
+        "page": 1,
+        "url": "https://kitaalef.com/worksheets/three-paper-gliders"
+      },
+      {
+        "page": 2,
+        "url": "https://kitaalef.com/worksheets/three-paper-gliders"
+      },
+      {
+        "page": 1,
+        "url": "https://kitaalef.com/worksheets/cut-a-kite-tail"
+      },
+      {
+        "page": 2,
+        "url": "https://kitaalef.com/worksheets/cut-a-kite-tail"
+      },
+      {
+        "page": 1,
+        "url": "https://kitaalef.com/worksheets/measure-curved-track"
+      },
+      {
+        "page": 2,
+        "url": "https://kitaalef.com/worksheets/measure-curved-track"
+      },
+      {
+        "page": 1,
+        "url": "https://kitaalef.com/worksheets/hall-metre-or-strip"
+      },
+      {
+        "page": 2,
+        "url": "https://kitaalef.com/worksheets/hall-metre-or-strip"
+      },
+      {
+        "page": 1,
+        "url": "https://kitaalef.com/worksheets/library-route-choice"
+      },
+      {
+        "page": 2,
+        "url": "https://kitaalef.com/worksheets/library-route-choice"
+      },
+      {
+        "page": 1,
+        "url": "https://kitaalef.com/worksheets/eraser-wear-log"
+      },
+      {
+        "page": 2,
+        "url": "https://kitaalef.com/worksheets/eraser-wear-log"
+      },
+      {
+        "page": 1,
+        "url": "https://kitaalef.com/worksheets/estimate-the-folder"
+      },
+      {
+        "page": 2,
+        "url": "https://kitaalef.com/worksheets/estimate-the-folder"
+      },
+      {
+        "page": 1,
+        "url": "https://kitaalef.com/worksheets/posters-on-a-rail"
+      },
+      {
+        "page": 2,
+        "url": "https://kitaalef.com/worksheets/posters-on-a-rail"
+      },
+      {
+        "page": 1,
+        "url": "https://kitaalef.com/worksheets/overlapping-bridge-planks"
+      },
+      {
+        "page": 2,
+        "url": "https://kitaalef.com/worksheets/overlapping-bridge-planks"
+      }
+    ],
+    "accessibilityAndMobile": {
+      "rows": [
+        {
+          "width": 320,
+          "tables": [
+            {
+              "id": "bean-height-journal",
+              "scrollWidth": 246,
+              "clientWidth": 246,
+              "overflow": "auto",
+              "focus": 0,
+              "caption": "גובה השתילים בסנטימטרים"
+            },
+            {
+              "id": "three-paper-gliders",
+              "scrollWidth": 246,
+              "clientWidth": 246,
+              "overflow": "auto",
+              "focus": 0,
+              "caption": "סימוני ההמראה והנחיתה בסנטימטרים"
+            }
+          ],
+          "rtl": true,
+          "card": true,
+          "detail": true,
+          "keyboardZoomFocus": true,
+          "saveGated": true,
+          "retryTested": true
+        },
+        {
+          "width": 390,
+          "tables": [
+            {
+              "id": "bean-height-journal",
+              "scrollWidth": 316,
+              "clientWidth": 316,
+              "overflow": "auto",
+              "focus": 0,
+              "caption": "גובה השתילים בסנטימטרים"
+            },
+            {
+              "id": "three-paper-gliders",
+              "scrollWidth": 316,
+              "clientWidth": 316,
+              "overflow": "auto",
+              "focus": 0,
+              "caption": "סימוני ההמראה והנחיתה בסנטימטרים"
+            }
+          ],
+          "rtl": true,
+          "card": true,
+          "detail": true,
+          "keyboardZoomFocus": true,
+          "saveGated": true,
+          "retryTested": false
+        },
+        {
+          "width": 430,
+          "tables": [
+            {
+              "id": "bean-height-journal",
+              "scrollWidth": 356,
+              "clientWidth": 356,
+              "overflow": "auto",
+              "focus": 0,
+              "caption": "גובה השתילים בסנטימטרים"
+            },
+            {
+              "id": "three-paper-gliders",
+              "scrollWidth": 356,
+              "clientWidth": 356,
+              "overflow": "auto",
+              "focus": 0,
+              "caption": "סימוני ההמראה והנחיתה בסנטימטרים"
+            }
+          ],
+          "rtl": true,
+          "card": true,
+          "detail": true,
+          "keyboardZoomFocus": true,
+          "saveGated": true,
+          "retryTested": false
+        },
+        {
+          "width": 768,
+          "tables": [
+            {
+              "id": "bean-height-journal",
+              "scrollWidth": 694,
+              "clientWidth": 694,
+              "overflow": "auto",
+              "focus": 0,
+              "caption": "גובה השתילים בסנטימטרים"
+            },
+            {
+              "id": "three-paper-gliders",
+              "scrollWidth": 694,
+              "clientWidth": 694,
+              "overflow": "auto",
+              "focus": 0,
+              "caption": "סימוני ההמראה והנחיתה בסנטימטרים"
+            }
+          ],
+          "rtl": true,
+          "card": true,
+          "detail": true,
+          "keyboardZoomFocus": true,
+          "saveGated": true,
+          "retryTested": false
+        },
+        {
+          "width": 1440,
+          "tables": [
+            {
+              "id": "bean-height-journal",
+              "scrollWidth": 718,
+              "clientWidth": 718,
+              "overflow": "auto",
+              "focus": 0,
+              "caption": "גובה השתילים בסנטימטרים"
+            },
+            {
+              "id": "three-paper-gliders",
+              "scrollWidth": 718,
+              "clientWidth": 718,
+              "overflow": "auto",
+              "focus": 0,
+              "caption": "סימוני ההמראה והנחיתה בסנטימטרים"
+            }
+          ],
+          "rtl": true,
+          "card": true,
+          "detail": true,
+          "keyboardZoomFocus": true,
+          "saveGated": true,
+          "retryTested": false
+        }
+      ],
+      "axe": [
+        {
+          "url": "https://kitaalef.com/worksheets?band=%D7%91&subject=%D7%9E%D7%93%D7%99%D7%93%D7%94",
+          "passed": 28,
+          "violations": [],
+          "manual": [
+            "color-contrast",
+            "label-content-name-mismatch"
+          ]
+        },
+        {
+          "url": "https://kitaalef.com/worksheets/bean-height-journal",
+          "passed": 28,
+          "violations": [],
+          "manual": [
+            "color-contrast",
+            "label-content-name-mismatch"
+          ]
+        },
+        {
+          "url": "https://kitaalef.com/learn/offset-ruler-length",
+          "passed": 28,
+          "violations": [],
+          "manual": [
+            "color-contrast",
+            "label-content-name-mismatch"
+          ]
+        }
+      ]
+    },
+    "installedPWA": {
+      "release": "2e2001fdd7b6d11d9fffafdc269229e4e6acb217",
+      "manifestId": "https://kitaalef.com/",
+      "registration": {
+        "badgeCount": 0,
+        "fileHandlers": []
+      },
+      "pages": [
+        {
+          "name": "installed-pwa-navigation",
+          "url": "https://kitaalef.com/worksheets?band=%D7%91&subject=%D7%9E%D7%93%D7%99%D7%93%D7%94",
+          "width": 420,
+          "standalone": true
+        },
+        {
+          "name": "installed-pwa-worksheet",
+          "url": "https://kitaalef.com/worksheets/bean-height-journal",
+          "width": 420,
+          "standalone": true
+        },
+        {
+          "name": "installed-pwa-registration",
+          "url": "https://kitaalef.com/worksheets/bean-height-journal",
+          "width": 420,
+          "standalone": true
+        }
+      ]
+    },
+    "sitemaps": [
+      {
+        "url": "https://kitaalef.com/sitemap.xml",
+        "result": "pass"
+      },
+      {
+        "url": "https://kitaalef.com/sitemaps/site.xml",
+        "entries": 25,
+        "result": "pass"
+      },
+      {
+        "url": "https://kitaalef.com/sitemaps/learning.xml",
+        "entries": 2021,
+        "result": "pass"
+      },
+      {
+        "url": "https://kitaalef.com/sitemaps/worksheets.xml",
+        "entries": 5687,
+        "result": "pass"
+      },
+      {
+        "url": "https://kitaalef.com/sitemaps/kindergarten.xml",
+        "entries": 402,
+        "result": "pass"
+      },
+      {
+        "url": "https://kitaalef.com/sitemaps/teachers.xml",
+        "entries": 7,
+        "result": "pass"
+      },
+      {
+        "url": "https://kitaalef.com/sitemaps/parents.xml",
+        "entries": 1,
+        "result": "pass"
+      },
+      {
+        "url": "https://kitaalef.com/sitemaps/students.xml",
+        "entries": 1,
+        "result": "pass"
+      },
+      {
+        "url": "https://kitaalef.com/sitemaps/exams.xml",
+        "entries": 2,
+        "result": "pass"
+      },
+      {
+        "url": "https://kitaalef.com/sitemaps/games.xml",
+        "entries": 32,
+        "result": "pass"
+      },
+      {
+        "url": "https://kitaalef.com/sitemaps/tools.xml",
+        "entries": 272,
+        "result": "pass"
+      },
+      {
+        "url": "https://kitaalef.com/sitemaps/calendar.xml",
+        "entries": 301,
+        "result": "pass"
+      },
+      {
+        "url": "https://kitaalef.com/sitemaps/magazine.xml",
+        "entries": 2247,
+        "result": "pass"
+      },
+      {
+        "url": "https://kitaalef.com/sitemaps/news.xml",
+        "entries": 3,
+        "result": "pass"
+      },
+      {
+        "url": "https://kitaalef.com/sitemaps/recent-news.xml",
+        "entries": 1,
+        "result": "pass"
+      },
+      {
+        "url": "https://kitaalef.com/sitemaps/languages.xml",
+        "entries": 6,
+        "result": "pass"
+      }
+    ]
+  },
+  "followUpReleasePR": "https://github.com/oraskdev/eshkol/pull/428"
+}
