@@ -221,3 +221,7 @@ The institutional news worker reads the Geographical Association’s primary sto
 ## December 12 binary practice and storage
 
 The private national panel compares available space with the illustration worker’s reserve. The scheduled disk scan also measures editorial image and crop sizes. Two Hebrew computer science lessons show place values and carries with step-by-step controls. [Release, print checks and current inventory](KitaAlef-BINARY-STORAGE-2026-12-12.md)
+
+## December 12 sorting practice and lesson discovery
+
+The lesson library links directly to pages with the same language, subject and age band. Two sorting activities compare exchanges and comparisons one step at a time. Numeric sequences retain their order in RTL practice and PDFs. [Release, print checks and current inventory](KitaAlef-SORTING-LINKS-2026-12-12.md)

@@ -1,0 +1,1057 @@
+{
+  "verifiedAt": "2026-12-12T14:28:51.605237+00:00",
+  "deployment": {
+    "id": "dep-dcelbstg1s2s738tt6pg",
+    "finishedAt": "2026-12-12T14:27:50.559729Z",
+    "status": "live",
+    "release": "9152b793aa5f84b1ba821e01f43f7ec0305360b0"
+  },
+  "merge": "https://github.com/oraskdev/eshkol/pull/416",
+  "CI": "https://github.com/oraskdev/eshkol/actions/runs/48983886380/job/150662787098",
+  "handoffCI": "https://github.com/oraskdev/eshkol/actions/runs/48982241120/job/150657557764",
+  "unitTests": 1232,
+  "sources": [
+    {
+      "url": "https://xlinux.nist.gov/dads/HTML/bubblesort.html",
+      "sha256": "efc42716f9b82d48dad6af94baeb4be37472f3f8fb0aad589843b55f354d1637"
+    },
+    {
+      "url": "https://xlinux.nist.gov/dads/HTML/selectionSort.html",
+      "sha256": "dc0359943fca584f58fef2331400163055e70daa46b81711639f7ea5329bf487"
+    }
+  ],
+  "answerDigests": {
+    "bubble-sort-comparisons-count": [
+      "bf250db2ba8038d2201d2906ce497bfa12318504da9908ed2f79d256d5528703",
+      "7b2538c02f4c4fd012ec2b6bbf9e905537cccd4bf2d6d14592fd5661486e81a0",
+      "de82c569cd37175f11a30d92c8d26df829552e65a508ed4c847fd68272a5ed75",
+      "12bd6f11ede8b0ad9cc73793b8b6a93a53336d7078172759c34e74ee749a6d35",
+      "60282273d11e105e04c99bb20c03068cd9c4ee7db9be2b13ec389526a1ef7394",
+      "12c9effb386e1e61566788d0f6dcb2f8cf69f7ea50de93efd963e5ffab521b8d",
+      "1f53d7a5038ca3d49a17f312abba937c7d74a17ca296fe62b29a4a20dd475dc1",
+      "38f817287504b60f4887ec26597e505ee497ebb6210ad9b784c7f82327165a2d",
+      "ec8821550488ec4a49524692db05b5b15f11ad1b4a6124dd2efa2e9ec8318263",
+      "0341dba3298aaab3c9ffcb17019a38ec9fff8eef5a4aafb26f10e7b22fc78a64",
+      "9a2f14a59955f9ca7d2bff339519ab2b3b4788ecd0e4631b4ac6fe01ae94f7bc",
+      "755e5fbaf1074f5d3cd57d960e87963ceb1daa1a783cc74ea61e52955561c65e"
+    ],
+    "selection-sort-swaps": [
+      "7b04e11774739d443daddac3a755c42566aafa99c9e4248628948bcf69af7185",
+      "ab8542e14efbfc3c5d46e76330cc2197af2678e32064602ce77edb735a3cda91",
+      "4281fb68c05236ad6ad68c0190a95dc8f0b9a931912a1a4c9046d03a0bef4e5b",
+      "880f393bf247daa6cd6492db0bd96008b8c08dd4a924e9aaa651cb1c517da973",
+      "df5463a4bdc0bc32b5e656215d73726128c4f711485ef2068cdf81157cd504a7",
+      "5a3053e3fa8fe712424bd5857bd8da66bd1ebe9c8a12f54dcfd83c327553abbd",
+      "aa68f12a14b0db3bc8a0c2a22909da80d6962959ce6d7adf89f6194904b409ff",
+      "eb6484183d5168790bdaa8502df2a998bd08a43f76c10a03bf2a64f58ffa67f2",
+      "b1d219346a17a38b6b2ffb63bf23c8fbcd4baa075321d50e40924257f0231cd8",
+      "16ed1d8bae06d2f78f3a0f5fdaa8bb533c54668daac96c55533bd58a46af80ba",
+      "50e3fba5957d244b3eec8e425096ebf39a4881cac4bdf08514354cdc077219af",
+      "25f157ab9722c69cd352c71af614ebe6f8d42445cf7c7aac95271c96d7f7ef54"
+    ]
+  },
+  "authenticatedPrints": [
+    {
+      "url": "https://kitaalef.com/learn/bubble-sort-comparisons-count",
+      "equationsInVisualOrder": [
+        "4,2,5,1,3",
+        "2,4,1,3,5",
+        "7,3,8,6,2",
+        "3,7,6,2,8",
+        "6,1,4,2,7",
+        "3,6,2,5,1",
+        "2,3,4,5,1",
+        "1,3,2,4,5,6",
+        "4,1,3,2",
+        "4,4,1,2"
+      ],
+      "authenticatedServerGrading": true,
+      "pages": 8,
+      "printBounds": [
+        {
+          "page": 1,
+          "lastBodyTextPt": 598.5,
+          "allWordsInsideA4": true
+        },
+        {
+          "page": 2,
+          "lastBodyTextPt": 529.6,
+          "allWordsInsideA4": true
+        },
+        {
+          "page": 3,
+          "lastBodyTextPt": 600.6,
+          "allWordsInsideA4": true
+        },
+        {
+          "page": 4,
+          "lastBodyTextPt": 600.6,
+          "allWordsInsideA4": true
+        },
+        {
+          "page": 5,
+          "lastBodyTextPt": 600.6,
+          "allWordsInsideA4": true
+        },
+        {
+          "page": 6,
+          "lastBodyTextPt": 630.3,
+          "allWordsInsideA4": true
+        },
+        {
+          "page": 7,
+          "lastBodyTextPt": 630.3,
+          "allWordsInsideA4": true
+        },
+        {
+          "page": 8,
+          "lastBodyTextPt": 630.3,
+          "allWordsInsideA4": true
+        }
+      ],
+      "watermarkOpacity": 0.09,
+      "watermarkRegionDifference": 3.223,
+      "verifiedPrompts": 12,
+      "verifiedSolutions": 12,
+      "anonymousDownload": 401,
+      "anonymousSignedURL": 401,
+      "firstPageWebpDifference": 1.841,
+      "pdfSHA256": "2a2b1f591a48019b9a5ff85500cdac04330271ef4dd2638fa82a788099574f40",
+      "previewSHA256": "34e15736fb3554e23a19f0bc9102e73846baaf833ca1dcd8c46f798803a04b05"
+    },
+    {
+      "url": "https://kitaalef.com/learn/selection-sort-swaps",
+      "equationsInVisualOrder": [
+        "5,2,8,1,6",
+        "1,2,5,6,8",
+        "21",
+        "6,3,8,1,4",
+        "2,5,1,4,3",
+        "1,4,3,2,5",
+        "2,3,4,5,6,7,1",
+        "4,3,2,1"
+      ],
+      "authenticatedServerGrading": true,
+      "pages": 8,
+      "printBounds": [
+        {
+          "page": 1,
+          "lastBodyTextPt": 598.5,
+          "allWordsInsideA4": true
+        },
+        {
+          "page": 2,
+          "lastBodyTextPt": 529.6,
+          "allWordsInsideA4": true
+        },
+        {
+          "page": 3,
+          "lastBodyTextPt": 600.6,
+          "allWordsInsideA4": true
+        },
+        {
+          "page": 4,
+          "lastBodyTextPt": 584.3,
+          "allWordsInsideA4": true
+        },
+        {
+          "page": 5,
+          "lastBodyTextPt": 600.6,
+          "allWordsInsideA4": true
+        },
+        {
+          "page": 6,
+          "lastBodyTextPt": 630.3,
+          "allWordsInsideA4": true
+        },
+        {
+          "page": 7,
+          "lastBodyTextPt": 630.3,
+          "allWordsInsideA4": true
+        },
+        {
+          "page": 8,
+          "lastBodyTextPt": 630.3,
+          "allWordsInsideA4": true
+        }
+      ],
+      "watermarkOpacity": 0.09,
+      "watermarkRegionDifference": 2.584,
+      "verifiedPrompts": 12,
+      "verifiedSolutions": 12,
+      "anonymousDownload": 401,
+      "anonymousSignedURL": 401,
+      "firstPageWebpDifference": 1.934,
+      "pdfSHA256": "ff26dfa0eb6c02e569233cc839b695c832bd2901206e1f87a61bba477b7f6390",
+      "previewSHA256": "6e63d7e3a1bd49edfd6d4ef8ea85cfa24a8f370369eff6d493f2f396e63ad310"
+    }
+  ],
+  "footerQRCodes": [
+    {
+      "url": "https://kitaalef.com/learn/bubble-sort-comparisons-count",
+      "page": 1
+    },
+    {
+      "url": "https://kitaalef.com/learn/bubble-sort-comparisons-count",
+      "page": 2
+    },
+    {
+      "url": "https://kitaalef.com/learn/bubble-sort-comparisons-count",
+      "page": 3
+    },
+    {
+      "url": "https://kitaalef.com/learn/bubble-sort-comparisons-count",
+      "page": 4
+    },
+    {
+      "url": "https://kitaalef.com/learn/bubble-sort-comparisons-count",
+      "page": 5
+    },
+    {
+      "url": "https://kitaalef.com/learn/bubble-sort-comparisons-count",
+      "page": 6
+    },
+    {
+      "url": "https://kitaalef.com/learn/bubble-sort-comparisons-count",
+      "page": 7
+    },
+    {
+      "url": "https://kitaalef.com/learn/bubble-sort-comparisons-count",
+      "page": 8
+    },
+    {
+      "url": "https://kitaalef.com/learn/selection-sort-swaps",
+      "page": 1
+    },
+    {
+      "url": "https://kitaalef.com/learn/selection-sort-swaps",
+      "page": 2
+    },
+    {
+      "url": "https://kitaalef.com/learn/selection-sort-swaps",
+      "page": 3
+    },
+    {
+      "url": "https://kitaalef.com/learn/selection-sort-swaps",
+      "page": 4
+    },
+    {
+      "url": "https://kitaalef.com/learn/selection-sort-swaps",
+      "page": 5
+    },
+    {
+      "url": "https://kitaalef.com/learn/selection-sort-swaps",
+      "page": 6
+    },
+    {
+      "url": "https://kitaalef.com/learn/selection-sort-swaps",
+      "page": 7
+    },
+    {
+      "url": "https://kitaalef.com/learn/selection-sort-swaps",
+      "page": 8
+    }
+  ],
+  "liveUserInterface": {
+    "checks": [
+      {
+        "slug": "bubble-sort-comparisons-count",
+        "width": 320,
+        "orderedLists": 6,
+        "publicQuestions": 12,
+        "readableAtViewportCenter": 12,
+        "settingsTested": [
+          [
+            10,
+            6
+          ],
+          [
+            4,
+            0
+          ],
+          [
+            10,
+            10
+          ]
+        ],
+        "keyboardReveal": true
+      },
+      {
+        "slug": "bubble-sort-comparisons-count",
+        "width": 390,
+        "orderedLists": 6,
+        "publicQuestions": 12,
+        "readableAtViewportCenter": 12,
+        "settingsTested": [
+          [
+            10,
+            6
+          ],
+          [
+            4,
+            0
+          ],
+          [
+            10,
+            10
+          ]
+        ],
+        "keyboardReveal": true
+      },
+      {
+        "slug": "bubble-sort-comparisons-count",
+        "width": 430,
+        "orderedLists": 6,
+        "publicQuestions": 12,
+        "readableAtViewportCenter": 12,
+        "settingsTested": [
+          [
+            10,
+            6
+          ],
+          [
+            4,
+            0
+          ],
+          [
+            10,
+            10
+          ]
+        ],
+        "keyboardReveal": true
+      },
+      {
+        "slug": "bubble-sort-comparisons-count",
+        "width": 768,
+        "orderedLists": 6,
+        "publicQuestions": 12,
+        "readableAtViewportCenter": 12,
+        "settingsTested": [
+          [
+            10,
+            6
+          ],
+          [
+            4,
+            0
+          ],
+          [
+            10,
+            10
+          ]
+        ],
+        "keyboardReveal": true
+      },
+      {
+        "slug": "bubble-sort-comparisons-count",
+        "width": 1440,
+        "orderedLists": 6,
+        "publicQuestions": 12,
+        "readableAtViewportCenter": 12,
+        "settingsTested": [
+          [
+            10,
+            6
+          ],
+          [
+            4,
+            0
+          ],
+          [
+            10,
+            10
+          ]
+        ],
+        "keyboardReveal": true
+      },
+      {
+        "slug": "selection-sort-swaps",
+        "width": 320,
+        "orderedLists": 5,
+        "publicQuestions": 12,
+        "readableAtViewportCenter": 12,
+        "settingsTested": [
+          [
+            10,
+            2
+          ],
+          [
+            10,
+            0
+          ],
+          [
+            10,
+            2
+          ]
+        ],
+        "keyboardReveal": true
+      },
+      {
+        "slug": "selection-sort-swaps",
+        "width": 390,
+        "orderedLists": 5,
+        "publicQuestions": 12,
+        "readableAtViewportCenter": 12,
+        "settingsTested": [
+          [
+            10,
+            2
+          ],
+          [
+            10,
+            0
+          ],
+          [
+            10,
+            2
+          ]
+        ],
+        "keyboardReveal": true
+      },
+      {
+        "slug": "selection-sort-swaps",
+        "width": 430,
+        "orderedLists": 5,
+        "publicQuestions": 12,
+        "readableAtViewportCenter": 12,
+        "settingsTested": [
+          [
+            10,
+            2
+          ],
+          [
+            10,
+            0
+          ],
+          [
+            10,
+            2
+          ]
+        ],
+        "keyboardReveal": true
+      },
+      {
+        "slug": "selection-sort-swaps",
+        "width": 768,
+        "orderedLists": 5,
+        "publicQuestions": 12,
+        "readableAtViewportCenter": 12,
+        "settingsTested": [
+          [
+            10,
+            2
+          ],
+          [
+            10,
+            0
+          ],
+          [
+            10,
+            2
+          ]
+        ],
+        "keyboardReveal": true
+      },
+      {
+        "slug": "selection-sort-swaps",
+        "width": 1440,
+        "orderedLists": 5,
+        "publicQuestions": 12,
+        "readableAtViewportCenter": 12,
+        "settingsTested": [
+          [
+            10,
+            2
+          ],
+          [
+            10,
+            0
+          ],
+          [
+            10,
+            2
+          ]
+        ],
+        "keyboardReveal": true
+      }
+    ],
+    "audits": [
+      {
+        "slug": "bubble-sort-comparisons-count",
+        "passes": 19,
+        "violations": []
+      },
+      {
+        "slug": "selection-sort-swaps",
+        "passes": 19,
+        "violations": []
+      }
+    ]
+  },
+  "lessonCanonicals": [
+    "https://kitaalef.com/learn/bubble-sort-comparisons-count",
+    "https://kitaalef.com/learn/selection-sort-swaps"
+  ],
+  "sitemaps": [
+    {
+      "url": "https://kitaalef.com/sitemap.xml",
+      "schema": "siteindex.xsd",
+      "result": "pass"
+    },
+    {
+      "url": "https://kitaalef.com/sitemaps/site.xml",
+      "entries": 25,
+      "result": "pass",
+      "schema": "sitemap.xsd + news + XHTML alternate links"
+    },
+    {
+      "url": "https://kitaalef.com/sitemaps/learning.xml",
+      "entries": 2021,
+      "result": "pass",
+      "schema": "sitemap.xsd + news + XHTML alternate links"
+    },
+    {
+      "url": "https://kitaalef.com/sitemaps/worksheets.xml",
+      "entries": 5667,
+      "result": "pass",
+      "schema": "sitemap.xsd + news + XHTML alternate links"
+    },
+    {
+      "url": "https://kitaalef.com/sitemaps/kindergarten.xml",
+      "entries": 402,
+      "result": "pass",
+      "schema": "sitemap.xsd + news + XHTML alternate links"
+    },
+    {
+      "url": "https://kitaalef.com/sitemaps/teachers.xml",
+      "entries": 7,
+      "result": "pass",
+      "schema": "sitemap.xsd + news + XHTML alternate links"
+    },
+    {
+      "url": "https://kitaalef.com/sitemaps/parents.xml",
+      "entries": 1,
+      "result": "pass",
+      "schema": "sitemap.xsd + news + XHTML alternate links"
+    },
+    {
+      "url": "https://kitaalef.com/sitemaps/students.xml",
+      "entries": 1,
+      "result": "pass",
+      "schema": "sitemap.xsd + news + XHTML alternate links"
+    },
+    {
+      "url": "https://kitaalef.com/sitemaps/exams.xml",
+      "entries": 2,
+      "result": "pass",
+      "schema": "sitemap.xsd + news + XHTML alternate links"
+    },
+    {
+      "url": "https://kitaalef.com/sitemaps/games.xml",
+      "entries": 32,
+      "result": "pass",
+      "schema": "sitemap.xsd + news + XHTML alternate links"
+    },
+    {
+      "url": "https://kitaalef.com/sitemaps/tools.xml",
+      "entries": 272,
+      "result": "pass",
+      "schema": "sitemap.xsd + news + XHTML alternate links"
+    },
+    {
+      "url": "https://kitaalef.com/sitemaps/calendar.xml",
+      "entries": 277,
+      "result": "pass",
+      "schema": "sitemap.xsd + news + XHTML alternate links"
+    },
+    {
+      "url": "https://kitaalef.com/sitemaps/magazine.xml",
+      "entries": 2247,
+      "result": "pass",
+      "schema": "sitemap.xsd + news + XHTML alternate links"
+    },
+    {
+      "url": "https://kitaalef.com/sitemaps/news.xml",
+      "entries": 3,
+      "result": "pass",
+      "schema": "sitemap.xsd + news + XHTML alternate links"
+    },
+    {
+      "url": "https://kitaalef.com/sitemaps/recent-news.xml",
+      "entries": 1,
+      "result": "pass",
+      "schema": "sitemap.xsd + news + XHTML alternate links"
+    },
+    {
+      "url": "https://kitaalef.com/sitemaps/languages.xml",
+      "entries": 6,
+      "result": "pass",
+      "schema": "sitemap.xsd + news + XHTML alternate links"
+    }
+  ],
+  "liveGuestChecks": {
+    "/admin/analytics/search": {
+      "http": 307,
+      "access": "sign-in required"
+    },
+    "/admin/growth": {
+      "http": 307,
+      "access": "sign-in required"
+    },
+    "/admin/growth/export": {
+      "http": 307,
+      "access": "sign-in required"
+    },
+    "/admin/growth/operations": {
+      "http": 307,
+      "access": "sign-in required"
+    },
+    "/admin/growth/previews": {
+      "http": 307,
+      "access": "sign-in required"
+    },
+    "/admin/growth/export?report=previews": {
+      "http": 307,
+      "access": "sign-in required"
+    },
+    "/api/editorial/progress": {
+      "http": 200,
+      "release": "9152b793aa5f84b1ba821e01f43f7ec0305360b0",
+      "privateFieldsAbsent": true
+    },
+    "/api/health": {
+      "http": 200
+    },
+    "/robots.txt": {
+      "http": 200
+    },
+    "/rss/news.xml": {
+      "http": 200,
+      "bodyType": "application/xml; charset=utf-8"
+    },
+    "/rss/magazine.xml": {
+      "http": 200,
+      "bodyType": "application/xml; charset=utf-8"
+    },
+    "googlePropertyFile": {
+      "http": 200,
+      "matchesPublishedVerificationFile": true,
+      "urlIndexing": "unverified"
+    },
+    "indexNowOwnershipFile": {
+      "http": 200,
+      "matchesPublishedVerificationFile": true,
+      "urlIndexing": "unverified"
+    }
+  },
+  "liveLearnerChecks": {
+    "context": "ordinary signed-in learning QA account",
+    "status": {
+      "/admin/growth": {
+        "http": 307,
+        "loginRequired": true
+      },
+      "/admin/growth/export?report=previews": {
+        "http": 307,
+        "loginRequired": true
+      }
+    }
+  },
+  "isolatedRoleChecks": {
+    "roles": {
+      "guest": [
+        307,
+        307
+      ],
+      "classroom": [
+        404,
+        403
+      ],
+      "super": [
+        200,
+        200
+      ]
+    },
+    "widths": [
+      320,
+      390,
+      430,
+      768,
+      1440
+    ],
+    "privateSuppressed": true,
+    "trafficCSV": {
+      "redacted": true,
+      "hiddenDayExcluded": true,
+      "gaps": true,
+      "smallSourceExcluded": true,
+      "noPrivatePaths": true
+    },
+    "trendChecks": {
+      "days": 4,
+      "visible": 2,
+      "empty": 1,
+      "suppressed": 1,
+      "peakDrilldown": true,
+      "partialDayMarked": true
+    },
+    "newsHolds": {
+      "keyboard": true,
+      "groups": 7,
+      "total": 9,
+      "excluded": 3,
+      "rawNotesAbsent": true
+    },
+    "inspectionSections": {
+      "checkedTotals": true,
+      "unknownSeparate": true,
+      "statesIndependent": true,
+      "keyboard": true
+    },
+    "indexingHistory": {
+      "missingProvider": true,
+      "ageWarning": true,
+      "distinguishesUnknownAndZero": true,
+      "rows": 7,
+      "checkedWidths": [
+        320,
+        390,
+        430,
+        768,
+        1440
+      ]
+    },
+    "unavailableGa4HasCheckTimeAndNoCounts": true,
+    "measuredStorageThreshold": true,
+    "providerAttribution": true
+  },
+  "liveMobileApp": {
+    "mobileWidth": 390,
+    "manifestDisplay": "standalone",
+    "serviceWorkerControlled": true,
+    "offlineFallback": true,
+    "restoredLesson": true,
+    "privateDataAbsentFromCache": true
+  },
+  "verifiedDateModified": "2026-12-12",
+  "before": {
+    "guides": 2238,
+    "lessons": 2020,
+    "worksheets": 5563,
+    "workedExercises": 2433,
+    "detailedExplanations": 1012,
+    "calendarAndInstitutionPages": 276,
+    "games": 31,
+    "toolsAndGames": 301,
+    "calendarPages": 276,
+    "institutions": 56,
+    "healthyNewsSources": 117,
+    "publicPagesExcludingNews": 10417,
+    "reviewedIntents": 824,
+    "reviewedPhrases": 4739
+  },
+  "accepted": {
+    "guides": 2238,
+    "lessons": 2020,
+    "worksheets": 5563,
+    "workedExercises": 2457,
+    "detailedExplanations": 1012,
+    "calendarAndInstitutionPages": 276,
+    "games": 31,
+    "toolsAndGames": 301,
+    "calendarPages": 276,
+    "institutions": 56,
+    "healthyNewsSources": 117,
+    "publicPagesExcludingNews": 10417,
+    "reviewedIntents": 824,
+    "reviewedPhrases": 4739
+  },
+  "remaining": {
+    "guides": 0,
+    "lessons": 0,
+    "worksheets": 0,
+    "toolsAndGames": 0,
+    "games": 0,
+    "calendarPages": 0,
+    "institutions": 0,
+    "healthyNewsSources": 0,
+    "publicPagesExcludingNews": 0,
+    "reviewedIntents": 0,
+    "reviewedPhrases": 0,
+    "workedExercises": 47543,
+    "detailedExplanations": 0,
+    "calendarAndInstitutionPages": 24
+  },
+  "worksheetCoverage": {
+    "eligibleCoverage": {
+      "total": 2548,
+      "satisfied": 1216,
+      "remaining": 1332,
+      "empty": 364
+    },
+    "eligiblePairCount": 637,
+    "minimum": 10,
+    "coveragePolicy": "age-matched-source-v1",
+    "serviceCatalogue": {
+      "generalPreschoolUrls": 19,
+      "thresholdChanges": [
+        {
+          "band": "גן 2–3",
+          "subject": "חשיבה מתמטית",
+          "level": "יישום",
+          "apiEntries": 10,
+          "specificEntries": 0
+        },
+        {
+          "band": "גן 2–3",
+          "subject": "מתמטיקה",
+          "level": "יישום",
+          "apiEntries": 15,
+          "specificEntries": 5
+        },
+        {
+          "band": "גן 3–4",
+          "subject": "חשיבה מתמטית",
+          "level": "יישום",
+          "apiEntries": 13,
+          "specificEntries": 3
+        },
+        {
+          "band": "גן 4–5",
+          "subject": "חשיבה מתמטית",
+          "level": "יישום",
+          "apiEntries": 10,
+          "specificEntries": 0
+        }
+      ],
+      "preschoolPolicy": "service",
+      "eligiblePairs": 637,
+      "uniqueUrls": 5563,
+      "unionMatches": 637,
+      "unionsAtLeastTen": 328,
+      "pairsWithTenAtEveryLevel": 296,
+      "difficultyCounts": {
+        "total": 2548,
+        "satisfied": 1216,
+        "remaining": 1332,
+        "empty": 364
+      },
+      "scope": "Catalogue and canonical URL audit only. Individual print acceptance is tracked separately."
+    },
+    "exactCohortComparison": {
+      "generalPreschoolUrls": 19,
+      "thresholdChanges": [],
+      "preschoolPolicy": "exact cohort only",
+      "eligiblePairs": 637,
+      "uniqueUrls": 5563,
+      "unionMatches": 637,
+      "unionsAtLeastTen": 324,
+      "pairsWithTenAtEveryLevel": 296,
+      "difficultyCounts": {
+        "total": 2548,
+        "satisfied": 1212,
+        "remaining": 1336,
+        "empty": 391
+      },
+      "scope": "Catalogue and canonical URL audit only. Individual print acceptance is tracked separately."
+    }
+  },
+  "searchIndexing": "unverified",
+  "links": {
+    "before": [
+      {
+        "path": "/learn/bubble-sort-comparisons-count",
+        "canonical": [
+          "https://kitaalef.com/learn/bubble-sort-comparisons-count"
+        ],
+        "robots": [
+          "index, follow, max-image-preview:large"
+        ],
+        "header": "index, follow, max-image-preview:large",
+        "h1count": 1,
+        "directLinksToSortingLessons": [
+          "/learn/bubble-sort-comparisons-count"
+        ],
+        "relatedLessons": [
+          "/learn/bubble-sort-comparisons-count"
+        ]
+      },
+      {
+        "path": "/learn/selection-sort-swaps",
+        "canonical": [
+          "https://kitaalef.com/learn/selection-sort-swaps"
+        ],
+        "robots": [
+          "index, follow, max-image-preview:large"
+        ],
+        "header": "index, follow, max-image-preview:large",
+        "h1count": 1,
+        "directLinksToSortingLessons": [
+          "/learn/selection-sort-swaps"
+        ],
+        "relatedLessons": [
+          "/learn/selection-sort-swaps"
+        ]
+      }
+    ],
+    "after": [
+      {
+        "path": "/learn/bubble-sort-comparisons-count",
+        "canonical": [
+          "https://kitaalef.com/learn/bubble-sort-comparisons-count"
+        ],
+        "robots": [
+          "index, follow, max-image-preview:large"
+        ],
+        "header": "index, follow, max-image-preview:large",
+        "h1count": 1,
+        "directLinksToSortingLessons": [
+          "/learn/bubble-sort-comparisons-count",
+          "/learn/selection-sort-swaps"
+        ],
+        "relatedLessons": [
+          "/learn/binary-search-interval",
+          "/learn/bubble-sort-comparisons-count",
+          "/learn/caesar-cipher-shift",
+          "/learn/insertion-sort-hand",
+          "/learn/selection-sort-swaps"
+        ]
+      },
+      {
+        "path": "/learn/selection-sort-swaps",
+        "canonical": [
+          "https://kitaalef.com/learn/selection-sort-swaps"
+        ],
+        "robots": [
+          "index, follow, max-image-preview:large"
+        ],
+        "header": "index, follow, max-image-preview:large",
+        "h1count": 1,
+        "directLinksToSortingLessons": [
+          "/learn/bubble-sort-comparisons-count",
+          "/learn/selection-sort-swaps"
+        ],
+        "relatedLessons": [
+          "/learn/bubble-sort-comparisons-count",
+          "/learn/insertion-sort-hand",
+          "/learn/rle-image",
+          "/learn/selection-sort-swaps",
+          "/learn/spreadsheet-absolute-reference"
+        ]
+      }
+    ],
+    "catalogue": {
+      "staticLessons": 1730,
+      "staticWithPeers": 1537,
+      "staticLinkCount": 2962,
+      "liveChecks": [
+        {
+          "slug": "bubble-sort-comparisons-count",
+          "inLanguage": "he",
+          "educationalLevel": "ז׳–ט׳",
+          "teaches": "מדעי המחשב",
+          "linked": [
+            "selection-sort-swaps",
+            "insertion-sort-hand",
+            "caesar-cipher-shift",
+            "binary-search-interval"
+          ]
+        },
+        {
+          "slug": "selection-sort-swaps",
+          "inLanguage": "he",
+          "educationalLevel": "ז׳–ט׳",
+          "teaches": "מדעי המחשב",
+          "linked": [
+            "bubble-sort-comparisons-count",
+            "insertion-sort-hand",
+            "spreadsheet-absolute-reference",
+            "rle-image"
+          ]
+        },
+        {
+          "slug": "insertion-sort-hand",
+          "inLanguage": "he",
+          "educationalLevel": "ז׳–ט׳",
+          "teaches": "מדעי המחשב",
+          "linked": [
+            "bubble-sort-comparisons-count",
+            "selection-sort-swaps",
+            "ipv4-address-four-bytes",
+            "hex-color-codes-rgb"
+          ]
+        },
+        {
+          "slug": "ar-kg-tally-marks-five",
+          "inLanguage": "ar",
+          "educationalLevel": "גן 5–6",
+          "teaches": "מתמטיקה",
+          "linked": [
+            "ar-kg-zero-empty-plate",
+            "ar-kg-fold-symmetry-halves"
+          ]
+        },
+        {
+          "slug": "ru-hundreds-tens-ones-place",
+          "inLanguage": "ru",
+          "educationalLevel": "א׳–ג׳",
+          "teaches": "חשבון",
+          "linked": [
+            "ru-shekel-agorot-coins",
+            "ru-even-odd-pairs"
+          ]
+        },
+        {
+          "slug": "numbers-you-can-move",
+          "inLanguage": "he",
+          "educationalLevel": "גן 5–6",
+          "teaches": "מתמטיקה",
+          "linked": [
+            "square-or-rectangle-sides",
+            "kindergarten-shape-corners-count"
+          ]
+        },
+        {
+          "slug": "tied-observations-midrank",
+          "inLanguage": "he",
+          "educationalLevel": "אקדמיה",
+          "teaches": "סטטיסטיקה",
+          "linked": [
+            "empirical-cdf-threshold",
+            "median-absolute-deviation"
+          ]
+        },
+        {
+          "slug": "fair-share",
+          "inLanguage": "he",
+          "educationalLevel": "א׳–ג׳",
+          "teaches": "חשבון",
+          "linked": [
+            "subtraction-borrow-across-zero",
+            "division-fact-family-missing-factor"
+          ]
+        },
+        {
+          "slug": "clock-midnight",
+          "inLanguage": "he",
+          "educationalLevel": "ד׳–ו׳",
+          "teaches": "מדידה",
+          "linked": [
+            "graduated-jug-intervals",
+            "mass-without-container"
+          ]
+        },
+        {
+          "slug": "slice-stop",
+          "inLanguage": "he",
+          "educationalLevel": "ט׳–י״ב",
+          "teaches": "חשיבה חישובית",
+          "linked": [
+            "sliding-substrings",
+            "set-symmetric"
+          ]
+        }
+      ]
+    }
+  }
+}
