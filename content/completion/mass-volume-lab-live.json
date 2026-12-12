@@ -1,0 +1,632 @@
+{
+  "verifiedAt": "2026-12-12T01:26:36.834984+00:00",
+  "deployment": {
+    "id": "dep-dce9tj6q1p3s73c94nf0",
+    "finishedAt": "2026-12-12T01:22:38.540857Z",
+    "status": "live",
+    "release": "4f40275e62afccaf1edb0e7a3c61a889e50cc748"
+  },
+  "merge": "https://github.com/oraskdev/eshkol/pull/377",
+  "CI": "https://github.com/oraskdev/eshkol/actions/runs/48910893512/job/150425676035",
+  "handoffCI": "https://github.com/oraskdev/eshkol/actions/runs/48909310117/job/150420275846",
+  "unitTests": 1174,
+  "source": "https://corestandards.org/wp-content/uploads/2023/09/Math_Standards1.pdf",
+  "standards": [
+    "4.MD.A.2"
+  ],
+  "sourceSha256": "2d28ded26c7394f55525550e32bb96786da2e9a3276ccca8873e80ebcdebab11",
+  "answerDigests": {
+    "mass-without-container": [
+      "604fc3355fa9ab74e02b8a718494ca714c5865eb82ba3bb9113468c84c93436e",
+      "8f6dd1cbb7509ecdc5d7b5a2668a92f1ee3d2e35c844b0aacf8ced2eb5f02b32",
+      "baa8bb9686337a76217c98a94bf1173430bcf9bacdba9b925e7a5e1847ed428d",
+      "70459e6edfa0c10846cc54969bfca577b36fd2546f7d43c2fefa938fa917a348",
+      "ba37adfc08ae6e788e9057bf598dcc365a8390fba7822617b6f9ef295832ed86",
+      "cff813dbd1808b7802a1638cb66be190bf53c733159ab77a3a5caf8c6c92974e",
+      "f8c8cdfa62663eef0f04eaf8704cc1519157980e95ef1c677f2c700e28ab3059",
+      "e909a8fd8a0414027583a78c6301a9317c8a3f5fadd7006c836c6f432823b598",
+      "12bbe97db056441ebce4fcab1229400c0d3dbaf9a0e84dda5f944821d5f17e0e",
+      "e1238bee7ee75d85bd0637eb491bafe1aee000855204d5ee22a87418b52b9d3c",
+      "633c1045df4ae884587734236bf77223d6e390d48618d0bf5d2a9b2729808f46",
+      "454791b1d7aec3f78aed9cf1adfd12e7728d8da161c55ee56d74acf6d28a0609"
+    ],
+    "graduated-jug-intervals": [
+      "cee9f8a989bdc44768941c6216b03fc79b9982544f16c1cea253facc580d78d4",
+      "e9ac322d7cb754acb893588e800d16fe313b9e69ff897c899c0c0fef01cbc7b9",
+      "62dd46e86c10793e2fd0ea9515490ff4d3e869c98a5835f91bd47b8aeac4b584",
+      "9dd179c2cff52941a9304d7776bb9487c6950c1091fc7e59cca7223698bb0567",
+      "72425903f5845e3001341adcefb088cbc690939be3d8a27d8bc02188bcbeb3ac",
+      "50f0d579ab0ba36725a9143c4ef0577ca6343b3e83a6fa5e699af93368feb9b8",
+      "ab8214eccaab3f6f02709919282b7a85048315969b8abe452b575aaf1196d35f",
+      "3cf026d4e6efebc696939394da73a813a77560202d2243c1d2e599f2bc4d312e",
+      "3abda1ab0a21fd80d7bce42c5538fd0b6bcaf77bc0481d966aa8b57ccf9374a0",
+      "b188587c45aebdc227952b1d1bc638e1a0bfb39e4566f4eeaaf12b08fcaf9b38",
+      "4fc1f71d2b2b9510b4cac82e439863dab1626e652c9eb5a58455051f9591b432",
+      "8c9d075d1191b51ee9caa7c921cbf0a8d766b4649a19f108c8aa79ac075d531a"
+    ]
+  },
+  "authenticatedPrints": [
+    {
+      "url": "https://kitaalef.com/learn/mass-without-container",
+      "authenticatedServerGrading": true,
+      "pages": 8,
+      "printBounds": [
+        {
+          "page": 1,
+          "lastBodyTextPt": 598.5,
+          "allWordsInsideA4": true
+        },
+        {
+          "page": 2,
+          "lastBodyTextPt": 529.6,
+          "allWordsInsideA4": true
+        },
+        {
+          "page": 3,
+          "lastBodyTextPt": 616.9,
+          "allWordsInsideA4": true
+        },
+        {
+          "page": 4,
+          "lastBodyTextPt": 600.6,
+          "allWordsInsideA4": true
+        },
+        {
+          "page": 5,
+          "lastBodyTextPt": 616.9,
+          "allWordsInsideA4": true
+        },
+        {
+          "page": 6,
+          "lastBodyTextPt": 630.3,
+          "allWordsInsideA4": true
+        },
+        {
+          "page": 7,
+          "lastBodyTextPt": 630.3,
+          "allWordsInsideA4": true
+        },
+        {
+          "page": 8,
+          "lastBodyTextPt": 630.3,
+          "allWordsInsideA4": true
+        }
+      ],
+      "watermarkOpacity": 0.09,
+      "watermarkRegionDifference": 3.587,
+      "verifiedPrompts": 12,
+      "verifiedSolutions": 12,
+      "anonymousDownload": 401,
+      "anonymousSignedURL": 401,
+      "firstPageWebpDifference": 1.823,
+      "pdfSHA256": "27b20418268c388a97b5b0a4d4233add293ad5a2a6e9c71f26eb4c1bdf576a30",
+      "previewSHA256": "d99bad2e97a2d50f7f5bed28ed8e801c03bff6304d81a52067a8538f4e7129ea"
+    },
+    {
+      "url": "https://kitaalef.com/learn/graduated-jug-intervals",
+      "authenticatedServerGrading": true,
+      "pages": 8,
+      "printBounds": [
+        {
+          "page": 1,
+          "lastBodyTextPt": 598.5,
+          "allWordsInsideA4": true
+        },
+        {
+          "page": 2,
+          "lastBodyTextPt": 529.6,
+          "allWordsInsideA4": true
+        },
+        {
+          "page": 3,
+          "lastBodyTextPt": 616.9,
+          "allWordsInsideA4": true
+        },
+        {
+          "page": 4,
+          "lastBodyTextPt": 600.6,
+          "allWordsInsideA4": true
+        },
+        {
+          "page": 5,
+          "lastBodyTextPt": 600.6,
+          "allWordsInsideA4": true
+        },
+        {
+          "page": 6,
+          "lastBodyTextPt": 630.3,
+          "allWordsInsideA4": true
+        },
+        {
+          "page": 7,
+          "lastBodyTextPt": 630.3,
+          "allWordsInsideA4": true
+        },
+        {
+          "page": 8,
+          "lastBodyTextPt": 630.3,
+          "allWordsInsideA4": true
+        }
+      ],
+      "watermarkOpacity": 0.09,
+      "watermarkRegionDifference": 3.601,
+      "verifiedPrompts": 12,
+      "verifiedSolutions": 12,
+      "anonymousDownload": 401,
+      "anonymousSignedURL": 401,
+      "firstPageWebpDifference": 1.763,
+      "pdfSHA256": "71c31ccd4278b38b5bf186fa23babb7de7dcfbb6956caaf89cb88dbc1d9a07c0",
+      "previewSHA256": "0901c7bd0984a416f69537fc839f55f7aed1c65a6ab31ea6837cca06a8a51231"
+    }
+  ],
+  "footerQRCodes": [
+    {
+      "url": "https://kitaalef.com/learn/graduated-jug-intervals",
+      "page": 1
+    },
+    {
+      "url": "https://kitaalef.com/learn/graduated-jug-intervals",
+      "page": 2
+    },
+    {
+      "url": "https://kitaalef.com/learn/graduated-jug-intervals",
+      "page": 3
+    },
+    {
+      "url": "https://kitaalef.com/learn/graduated-jug-intervals",
+      "page": 4
+    },
+    {
+      "url": "https://kitaalef.com/learn/graduated-jug-intervals",
+      "page": 5
+    },
+    {
+      "url": "https://kitaalef.com/learn/graduated-jug-intervals",
+      "page": 6
+    },
+    {
+      "url": "https://kitaalef.com/learn/graduated-jug-intervals",
+      "page": 7
+    },
+    {
+      "url": "https://kitaalef.com/learn/graduated-jug-intervals",
+      "page": 8
+    },
+    {
+      "url": "https://kitaalef.com/learn/mass-without-container",
+      "page": 1
+    },
+    {
+      "url": "https://kitaalef.com/learn/mass-without-container",
+      "page": 2
+    },
+    {
+      "url": "https://kitaalef.com/learn/mass-without-container",
+      "page": 3
+    },
+    {
+      "url": "https://kitaalef.com/learn/mass-without-container",
+      "page": 4
+    },
+    {
+      "url": "https://kitaalef.com/learn/mass-without-container",
+      "page": 5
+    },
+    {
+      "url": "https://kitaalef.com/learn/mass-without-container",
+      "page": 6
+    },
+    {
+      "url": "https://kitaalef.com/learn/mass-without-container",
+      "page": 7
+    },
+    {
+      "url": "https://kitaalef.com/learn/mass-without-container",
+      "page": 8
+    }
+  ],
+  "liveUserInterface": {
+    "checks": [
+      {
+        "slug": "mass-without-container",
+        "width": 320,
+        "publicQuestions": 12,
+        "readableAtViewportCenter": 12,
+        "settingsTested": [
+          120,
+          165,
+          255,
+          345
+        ],
+        "keyboardReveal": true
+      },
+      {
+        "slug": "mass-without-container",
+        "width": 390,
+        "publicQuestions": 12,
+        "readableAtViewportCenter": 12,
+        "settingsTested": [
+          120,
+          165,
+          255,
+          345
+        ],
+        "keyboardReveal": true
+      },
+      {
+        "slug": "mass-without-container",
+        "width": 430,
+        "publicQuestions": 12,
+        "readableAtViewportCenter": 12,
+        "settingsTested": [
+          120,
+          165,
+          255,
+          345
+        ],
+        "keyboardReveal": true
+      },
+      {
+        "slug": "mass-without-container",
+        "width": 768,
+        "publicQuestions": 12,
+        "readableAtViewportCenter": 12,
+        "settingsTested": [
+          120,
+          165,
+          255,
+          345
+        ],
+        "keyboardReveal": true
+      },
+      {
+        "slug": "mass-without-container",
+        "width": 1440,
+        "publicQuestions": 12,
+        "readableAtViewportCenter": 12,
+        "settingsTested": [
+          120,
+          165,
+          255,
+          345
+        ],
+        "keyboardReveal": true
+      },
+      {
+        "slug": "graduated-jug-intervals",
+        "width": 320,
+        "publicQuestions": 12,
+        "readableAtViewportCenter": 12,
+        "settingsTested": [
+          125,
+          275,
+          425
+        ],
+        "keyboardReveal": true
+      },
+      {
+        "slug": "graduated-jug-intervals",
+        "width": 390,
+        "publicQuestions": 12,
+        "readableAtViewportCenter": 12,
+        "settingsTested": [
+          125,
+          275,
+          425
+        ],
+        "keyboardReveal": true
+      },
+      {
+        "slug": "graduated-jug-intervals",
+        "width": 430,
+        "publicQuestions": 12,
+        "readableAtViewportCenter": 12,
+        "settingsTested": [
+          125,
+          275,
+          425
+        ],
+        "keyboardReveal": true
+      },
+      {
+        "slug": "graduated-jug-intervals",
+        "width": 768,
+        "publicQuestions": 12,
+        "readableAtViewportCenter": 12,
+        "settingsTested": [
+          125,
+          275,
+          425
+        ],
+        "keyboardReveal": true
+      },
+      {
+        "slug": "graduated-jug-intervals",
+        "width": 1440,
+        "publicQuestions": 12,
+        "readableAtViewportCenter": 12,
+        "settingsTested": [
+          125,
+          275,
+          425
+        ],
+        "keyboardReveal": true
+      }
+    ],
+    "audits": [
+      {
+        "slug": "mass-without-container",
+        "passes": 18,
+        "violations": []
+      },
+      {
+        "slug": "graduated-jug-intervals",
+        "passes": 18,
+        "violations": []
+      }
+    ]
+  },
+  "lessonCanonicals": [
+    "https://kitaalef.com/learn/mass-without-container",
+    "https://kitaalef.com/learn/graduated-jug-intervals"
+  ],
+  "sitemaps": [
+    {
+      "url": "https://kitaalef.com/sitemap.xml",
+      "schema": "siteindex.xsd",
+      "result": "pass"
+    },
+    {
+      "url": "https://kitaalef.com/sitemaps/site.xml",
+      "entries": 25,
+      "result": "pass",
+      "schema": "sitemap.xsd + news + XHTML alternate links"
+    },
+    {
+      "url": "https://kitaalef.com/sitemaps/learning.xml",
+      "entries": 2021,
+      "result": "pass",
+      "schema": "sitemap.xsd + news + XHTML alternate links"
+    },
+    {
+      "url": "https://kitaalef.com/sitemaps/worksheets.xml",
+      "entries": 5667,
+      "result": "pass",
+      "schema": "sitemap.xsd + news + XHTML alternate links"
+    },
+    {
+      "url": "https://kitaalef.com/sitemaps/kindergarten.xml",
+      "entries": 402,
+      "result": "pass",
+      "schema": "sitemap.xsd + news + XHTML alternate links"
+    },
+    {
+      "url": "https://kitaalef.com/sitemaps/teachers.xml",
+      "entries": 7,
+      "result": "pass",
+      "schema": "sitemap.xsd + news + XHTML alternate links"
+    },
+    {
+      "url": "https://kitaalef.com/sitemaps/parents.xml",
+      "entries": 1,
+      "result": "pass",
+      "schema": "sitemap.xsd + news + XHTML alternate links"
+    },
+    {
+      "url": "https://kitaalef.com/sitemaps/students.xml",
+      "entries": 1,
+      "result": "pass",
+      "schema": "sitemap.xsd + news + XHTML alternate links"
+    },
+    {
+      "url": "https://kitaalef.com/sitemaps/exams.xml",
+      "entries": 2,
+      "result": "pass",
+      "schema": "sitemap.xsd + news + XHTML alternate links"
+    },
+    {
+      "url": "https://kitaalef.com/sitemaps/games.xml",
+      "entries": 32,
+      "result": "pass",
+      "schema": "sitemap.xsd + news + XHTML alternate links"
+    },
+    {
+      "url": "https://kitaalef.com/sitemaps/tools.xml",
+      "entries": 272,
+      "result": "pass",
+      "schema": "sitemap.xsd + news + XHTML alternate links"
+    },
+    {
+      "url": "https://kitaalef.com/sitemaps/calendar.xml",
+      "entries": 272,
+      "result": "pass",
+      "schema": "sitemap.xsd + news + XHTML alternate links"
+    },
+    {
+      "url": "https://kitaalef.com/sitemaps/magazine.xml",
+      "entries": 2246,
+      "result": "pass",
+      "schema": "sitemap.xsd + news + XHTML alternate links"
+    },
+    {
+      "url": "https://kitaalef.com/sitemaps/news.xml",
+      "entries": 3,
+      "result": "pass",
+      "schema": "sitemap.xsd + news + XHTML alternate links"
+    },
+    {
+      "url": "https://kitaalef.com/sitemaps/recent-news.xml",
+      "entries": 1,
+      "result": "pass",
+      "schema": "sitemap.xsd + news + XHTML alternate links"
+    },
+    {
+      "url": "https://kitaalef.com/sitemaps/languages.xml",
+      "entries": 6,
+      "result": "pass",
+      "schema": "sitemap.xsd + news + XHTML alternate links"
+    }
+  ],
+  "liveGuestChecks": {
+    "/admin/analytics/search": {
+      "http": 307,
+      "access": "sign-in required"
+    },
+    "/admin/growth": {
+      "http": 307,
+      "access": "sign-in required"
+    },
+    "/admin/growth/export": {
+      "http": 307,
+      "access": "sign-in required"
+    },
+    "/admin/growth/operations": {
+      "http": 307,
+      "access": "sign-in required"
+    },
+    "/admin/growth/previews": {
+      "http": 307,
+      "access": "sign-in required"
+    },
+    "/admin/growth/export?report=previews": {
+      "http": 307,
+      "access": "sign-in required"
+    },
+    "/api/editorial/progress": {
+      "http": 200,
+      "release": "4f40275e62afccaf1edb0e7a3c61a889e50cc748",
+      "privateFieldsAbsent": true
+    },
+    "/api/health": {
+      "http": 200
+    },
+    "/robots.txt": {
+      "http": 200
+    },
+    "/rss/news.xml": {
+      "http": 200,
+      "bodyType": "application/xml; charset=utf-8"
+    },
+    "/rss/magazine.xml": {
+      "http": 200,
+      "bodyType": "application/xml; charset=utf-8"
+    },
+    "googlePropertyFile": {
+      "http": 200,
+      "matchesPublishedVerificationFile": true,
+      "urlIndexing": "unverified"
+    },
+    "indexNowOwnershipFile": {
+      "http": 200,
+      "matchesPublishedVerificationFile": true,
+      "urlIndexing": "unverified"
+    }
+  },
+  "liveLearnerChecks": {
+    "context": "ordinary signed-in learning QA account",
+    "status": {
+      "/admin/growth": {
+        "http": 307,
+        "loginRequired": true
+      },
+      "/admin/growth/export?report=previews": {
+        "http": 307,
+        "loginRequired": true
+      }
+    }
+  },
+  "isolatedRoleChecks": {
+    "roles": {
+      "guest": [
+        307,
+        307
+      ],
+      "classroom": [
+        404,
+        403
+      ],
+      "super": [
+        200,
+        200
+      ]
+    },
+    "widths": [
+      320,
+      390,
+      430,
+      768,
+      1440
+    ],
+    "privateSuppressed": true,
+    "providerAttribution": true
+  },
+  "liveMobileApp": {
+    "mobileWidth": 390,
+    "manifestDisplay": "standalone",
+    "serviceWorkerControlled": true,
+    "offlineFallback": true,
+    "restoredLesson": true,
+    "privateDataAbsentFromCache": true
+  },
+  "verifiedDateModified": "2026-12-12",
+  "before": {
+    "guides": 2238,
+    "lessons": 2020,
+    "worksheets": 5563,
+    "workedExercises": 2161,
+    "detailedExplanations": 1012,
+    "calendarAndInstitutionPages": 271,
+    "games": 31,
+    "toolsAndGames": 301,
+    "calendarPages": 271,
+    "institutions": 56,
+    "healthyNewsSources": 116,
+    "publicPagesExcludingNews": 10412,
+    "reviewedIntents": 824,
+    "reviewedPhrases": 4739
+  },
+  "accepted": {
+    "guides": 2238,
+    "lessons": 2020,
+    "worksheets": 5563,
+    "workedExercises": 2177,
+    "detailedExplanations": 1012,
+    "calendarAndInstitutionPages": 271,
+    "games": 31,
+    "toolsAndGames": 301,
+    "calendarPages": 271,
+    "institutions": 56,
+    "healthyNewsSources": 114,
+    "publicPagesExcludingNews": 10412,
+    "reviewedIntents": 824,
+    "reviewedPhrases": 4739
+  },
+  "remaining": {
+    "guides": 0,
+    "lessons": 0,
+    "worksheets": 0,
+    "toolsAndGames": 0,
+    "games": 0,
+    "calendarPages": 0,
+    "institutions": 0,
+    "healthyNewsSources": 0,
+    "publicPagesExcludingNews": 0,
+    "reviewedIntents": 0,
+    "reviewedPhrases": 0,
+    "workedExercises": 47823,
+    "detailedExplanations": 0,
+    "calendarAndInstitutionPages": 29
+  },
+  "worksheetCoverage": {
+    "eligibleCoverage": {
+      "total": 2548,
+      "satisfied": 1216,
+      "remaining": 1332,
+      "empty": 364
+    },
+    "eligiblePairCount": 637,
+    "minimum": 10,
+    "coveragePolicy": "age-matched-source-v1"
+  },
+  "searchIndexing": "unverified"
+}
