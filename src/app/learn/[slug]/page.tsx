@@ -1,3 +1,4 @@
+import { DecimalGrids } from "@/components/learning/DecimalGrids";
 import { FractionStrips } from "@/components/learning/FractionStrips";
 import { FractionGroups } from "@/components/learning/FractionGroups";
 import { FractionLines } from "@/components/learning/FractionLines";
@@ -103,6 +104,9 @@ export default async function ResourcePage({ params }: Props) {
         )}
         {(r.slug === "add-fractions-unlike-denominators" || r.slug === "mixed-number-improper-fraction") && (
           <FractionStrips key={r.slug} sum={r.slug === "add-fractions-unlike-denominators"} />
+        )}
+        {(r.slug === "decimal-comparison" || r.slug === "decimal-place-workshop") && (
+          <DecimalGrids key={r.slug} add={r.slug === "decimal-place-workshop"} />
         )}
         <AreaModel slug={r.slug} />
         <ClockReading slug={r.slug} />
