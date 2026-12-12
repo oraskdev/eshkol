@@ -115,6 +115,38 @@
     {
       "sha256": "39d11678497805f9cc4010622838e5349242c5d8904fd1b4c1e727a9c91018ca",
       "answer": "28 דקות"
+    },
+    {
+      "sha256": "6317a9fbe303915e172e5b2a43c275d2d46185bb416141dfbad094ad4fe989dd",
+      "answer": "46 דקות"
+    },
+    {
+      "sha256": "a4ba64bbac361c8feeaec05cd977fb850698a0c1eac2614dab19b7964c4dca7d",
+      "answer": "144 דקות"
+    },
+    {
+      "sha256": "6e91632082948e2c95d60cfdb032648f614aeb008e6fba000b0fc0bf562f641d",
+      "answer": "63 דקות"
+    },
+    {
+      "sha256": "9390f4b16835fd95edf9c1bd2e10080a081c1ad5e8ec385af057bfa75ab284ef",
+      "answer": "45 דקות"
+    },
+    {
+      "sha256": "34d8baddde3f0f4a32738d40ceb50a4b40835fc20d63b13d81e139274e4b2ba6",
+      "answer": "43 דקות"
+    },
+    {
+      "sha256": "db1ad6cc9f07c0a97150a571965b92e8ee2542a4f36ade90a05b141cab2dbfd1",
+      "answer": "6 דקות"
+    },
+    {
+      "sha256": "7cda637b325a75129602aba0c5e03771137d9d0279ace35e44959c2915e349d8",
+      "answer": "53 דקות"
+    },
+    {
+      "sha256": "ec951bcf4e7e4ce6995ef816d353e96cd53854648610000c2000a6d0548d8d16",
+      "answer": "36 דקות"
     }
   ],
   "hourglass-events": [
@@ -133,6 +165,38 @@
     {
       "sha256": "8643c71e67e4c042df62cfde92d2e615db045bb57c5e6447a3ecd3420d11c0db",
       "answer": "שלוש דקות אינן אפשריות. שתי דקות עוברות מדקה 10 עד דקה 12."
+    },
+    {
+      "sha256": "53323915b49c6265ba3bcf1167b3e408740dd87edd9215b8c2fd9b13568e95e4",
+      "answer": "2 דקות"
+    },
+    {
+      "sha256": "ae34d02d24cc526f1892f33b361098e81936d17744f9681ab2e13662e1265a4e",
+      "answer": "12 דקות"
+    },
+    {
+      "sha256": "6486e2f5def4bc3219112ce26ce9018436183da3b0f8eac3a42e3f10ae1ec650",
+      "answer": "13 דקות"
+    },
+    {
+      "sha256": "59cd2a669e897e1df9c6db5ae9541fa86a30881214ffaf567a3195bcdaabaaf3",
+      "answer": "11 דקות"
+    },
+    {
+      "sha256": "20950d85f64ac798952ce5da2e06e93d02229aaf416d000cf7dddcbd4960fa5e",
+      "answer": "9 דקות"
+    },
+    {
+      "sha256": "3509512f80d9bc356ed547c841891fc58bbb2f33dee26464a80c96cf703c18cd",
+      "answer": "דקה אחת"
+    },
+    {
+      "sha256": "76712b0103c8e3526c80b4eca65152d52ba3fa324baf2bd2ea57fc6e9356b7b5",
+      "answer": "20 דקות"
+    },
+    {
+      "sha256": "a627be580b6ee1ebcf9b2f30c8a70e54989c4968389c1b655c6ffb5cd36c515a",
+      "answer": "4 דקות"
     }
   ]
 }
