@@ -209,3 +209,7 @@ Draft checks now distinguish eight causes and require evidence from different pa
 ## December 12 university calendars and date ranges
 
 Five new calendars add 69 dates and periods. The range search counts days once even when deadlines overlap. The national dashboard links to schedules whose last listed date has passed. [Release, print checks and current inventory](KitaAlef-CALENDAR-RANGES-2026-12-12.md)
+
+## December 12 topical news counts and ratios
+
+The existing news worker now reports holds matched directly to topical records. Two linked lessons explore equivalent ratios and image fitting. [Release, print checks and current inventory](KitaAlef-RATIOS-NEWS-2026-12-12.md)
