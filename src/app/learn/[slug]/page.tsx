@@ -1,3 +1,4 @@
+import { FractionLines } from "@/components/learning/FractionLines";
 import { TimeIntervals } from "@/components/learning/TimeIntervals";
 import { MeasureLab } from "@/components/learning/MeasureLab";
 import { LengthExplorer } from "@/components/learning/LengthExplorer";
@@ -92,6 +93,9 @@ export default async function ResourcePage({ params }: Props) {
           <h2>{t("דוגמה מתוך הפעילות")}</h2>
           <p>{isolateMath(r.example)}</p>
         </section>
+        {(r.slug === "fraction-benchmark" || r.slug === "equivalent-fractions-number-line") && (
+          <FractionLines key={r.slug} compare={r.slug === "fraction-benchmark"} />
+        )}
         <AreaModel slug={r.slug} />
         <ClockReading slug={r.slug} />
         {(r.slug === "clock-midnight" || r.slug === "hourglass-events") && (
