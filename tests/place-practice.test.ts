@@ -28,13 +28,13 @@ it("checks estimates against exact totals and enumerates the inverse rounding ra
 
 it("checks powers of ten using integer thousandths and independent unit conversions", ()=>{
   const scaled = (n:number,factor:number)=>n*factor/1000;
-  const result=scaled(407,100)+1/10;
+  const resultTenths=407*100/100+1;
   expect(answers("decimal-times-ten-hundred-thousand")).toEqual([
     scaled(340,10)+" קילוגרמים",scaled(2080,100)+" סנטימטרים",scaled(75,1000)+" מילימטרים",
     "המכפלה היא "+scaled(4060,10),scaled(9,100)+" ליטר","גורם הכפל הוא "+520000/520,
     "המספר הוא "+37.5/100,scaled(26,10*100)+" ליטרים",
     "השנייה ב־"+(scaled(125,100)-scaled(1200,10))+" מטר",(803-80)+" גרם",
-    "התוצאה היא "+result+" וספרת העשיריות היא "+(result*10%10),325/10+" סנטימטרים",
+    "התוצאה היא "+resultTenths/10+" וספרת העשיריות היא "+(resultTenths%10),325/10+" סנטימטרים",
   ]);
 });
 
