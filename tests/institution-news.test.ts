@@ -1,7 +1,9 @@
+import { newsReview } from "../src/lib/growth/news-review";
 import { afterAll, afterEach, beforeEach, expect, it, vi } from "vitest";
 import { PrismaClient } from "@prisma/client";
 import { parseFeed } from "../scripts/editorial/discovery";
 import {
+  checkNewsDraft,
   institutionEvidence,
   publishInstitutionReport,
   recheckInstitution,
@@ -153,33 +155,8 @@ it("publishes one verified, twice-metered report from an official record and sch
       evidence: [],
     },
   });
-  const intro =
-    "בתרחיש ההוראה הבדוי משמשות שתי מפות דמיוניות לתרגול קריאת מקרא ולהשוואת מסלולים בחדר המורים.";
-  const teaching =
-    "סמנו שתי תחנות במפה ונסחו הוראות בכתב לקבוצה שעוד לא ראתה אותה. בקשו מהקוראים לסמן בעיפרון את הדרך ואת המקום שבו נדרשו להכריע בין פירושים. השוו את שתי הגרסאות לפי ההוראות שהובנו והציעו שינוי אחד בסמל.";
-  const draft = {
-    eligible: true,
-    title: "תרגיל בדיקה מקומי לקריאת מפות",
-    intro,
-    eventDate: "",
-    resource: resources[0].slug,
-    sections: [
-      {
-        heading: "מקרא המפה",
-        text:
-          teaching +
-          " הכינו גרסה בלי שמות רחובות וגרסה שיש בה שמות. הציגו אותן בנפרד וראו באיזו מהן אפשר להסביר את הדרך גם למי שנכנס לבניין מכניסה אחרת. החזירו את המקרא רק בסוף והשוו את הסימונים למסלול שבחרה הקבוצה הראשונה. שמרו על אותו קנה מידה בשתי הגרסאות.",
-      },
-      {
-        heading: "השוואת תוצרים",
-        text: "בחרו זוג סמלים שעלול להיראות דומה בדפוס שחור ולבן. הציעו לאחד מהם צורה חדשה ושמרו את מיקומו בדף. בקשו מצוות אחר לזהות תחנת איסוף ומעבר הולכי רגל בעזרת המקרא המעודכן. בקשו הסבר למקרה שבו שתי אפשרויות המסלול מובילות לאותה נקודה אך רק אחת עוברת בתחנת האיסוף. רשמו אילו מילים בהוראה עזרו להכריע ומה צריך להוסיף לפני שמדפיסים מפה לשימוש חוזר. אפשר לסכם באמצעות פתק יציאה ובו תיאור של סימן אחד ושל הפעולה שהוא מציע לקורא לבצע.",
-      },
-    ],
-    anchors: [
-      "measuring paths across a paper town map",
-      "two anonymous map legends",
-    ],
-  };
+  const draft = validDraft();
+
   const verdict = {
     accurate: true,
     routine: true,
@@ -413,4 +390,50 @@ it("recognizes source-based student inquiry lessons without admitting generic or
   expect(newsTier("Inviting students to compare two maps")).toBe(2);
   expect(newsTier("Helping students investigate political campaigns")).toBe(0);
   expect(newsTier("Helping students with registration")).toBe(0);
+});
+
+function validDraft() {
+  const intro =
+    "בתרחיש ההוראה הבדוי משמשות שתי מפות דמיוניות לתרגול קריאת מקרא ולהשוואת מסלולים בחדר המורים.";
+  const teaching =
+    "סמנו שתי תחנות במפה ונסחו הוראות בכתב לקבוצה שעוד לא ראתה אותה. בקשו מהקוראים לסמן בעיפרון את הדרך ואת המקום שבו נדרשו להכריע בין פירושים. השוו את שתי הגרסאות לפי ההוראות שהובנו והציעו שינוי אחד בסמל.";
+  return {
+    eligible: true,
+    title: "תרגיל בדיקה מקומי לקריאת מפות",
+    intro,
+    eventDate: "",
+    resource: resources[0].slug,
+    sections: [
+      {
+        heading: "מקרא המפה",
+        text:
+          teaching +
+          " הכינו גרסה בלי שמות רחובות וגרסה שיש בה שמות. הציגו אותן בנפרד וראו באיזו מהן אפשר להסביר את הדרך גם למי שנכנס לבניין מכניסה אחרת. החזירו את המקרא רק בסוף והשוו את הסימונים למסלול שבחרה הקבוצה הראשונה. שמרו על אותו קנה מידה בשתי הגרסאות.",
+      },
+      {
+        heading: "השוואת תוצרים",
+        text: "בחרו זוג סמלים שעלול להיראות דומה בדפוס שחור ולבן. הציעו לאחד מהם צורה חדשה ושמרו את מיקומו בדף. בקשו מצוות אחר לזהות תחנת איסוף ומעבר הולכי רגל בעזרת המקרא המעודכן. בקשו הסבר למקרה שבו שתי אפשרויות המסלול מובילות לאותה נקודה אך רק אחת עוברת בתחנת האיסוף. רשמו אילו מילים בהוראה עזרו להכריע ומה צריך להוסיף לפני שמדפיסים מפה לשימוש חוזר. אפשר לסכם באמצעות פתק יציאה ובו תיאור של סימן אחד ושל הפעולה שהוא מציע לקורא לבצע.",
+      },
+    ],
+    anchors: [
+      "measuring paths across a paper town map",
+      "two anonymous map legends",
+    ],
+  };
+}
+
+it("distinguishes draft failures without returning the draft in the hold reason", () => {
+  const draft = validDraft();
+  const check = (patch: Partial<typeof draft>) => checkNewsDraft({...draft, ...patch}, paragraphs, []).hold;
+  expect(check({})).toBeNull();
+  expect(check({ eligible: false, sections: [] })).toBe(newsReview.declined);
+  expect(check({ intro: "short" })).toBe(newsReview.structure);
+  expect(check({ sections: draft.sections.slice(1) })).toBe(newsReview.structure);
+  expect(check({ resource: "no-such-resource" })).toBe(newsReview.resource);
+  expect(check({ title: "private@example.org" })).toBe(newsReview.safety);
+  expect(check({ anchors: [draft.anchors[0], "unmatched excerpt"] })).toBe(newsReview.missing);
+  expect(check({ anchors: [draft.anchors[0], draft.anchors[0]] })).toBe(newsReview.support);
+  expect(check({ anchors: [] })).toBe(newsReview.support);
+  expect(check({ eventDate: "tomorrow" })).toBe(newsReview.date);
+  expect(checkNewsDraft(draft, paragraphs, [draft]).hold).toBe(newsReview.originality);
 });

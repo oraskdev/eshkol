@@ -1,3 +1,4 @@
+import { PrimeLab } from "@/components/learning/PrimeLab";
 import { DivisionLab } from "@/components/learning/DivisionLab";
 import { PlaceValueLab } from "@/components/learning/PlaceValueLab";
 import { DecimalGrids } from "@/components/learning/DecimalGrids";
@@ -115,6 +116,9 @@ export default async function ResourcePage({ params }: Props) {
         )}
         {(r.slug === "fair-division-remainders" || r.slug === "long-division-with-remainder") && (
           <DivisionLab key={r.slug} long={r.slug === "long-division-with-remainder"} />
+        )}
+        {(r.slug === "sieve-primes-to-fifty" || r.slug === "prime-factor-tree") && (
+          <PrimeLab key={r.slug} sieve={r.slug === "sieve-primes-to-fifty"} />
         )}
         <AreaModel slug={r.slug} />
         <ClockReading slug={r.slug} />
