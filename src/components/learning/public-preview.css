@@ -52,6 +52,8 @@
 .public-sample tr[id^="calendar-period-"] { scroll-margin-block-start: 6rem; }
 .public-sample tr:target { background: #fff1c7; }
 @media print {
+  .portal article.hub-calendars { padding-block: 0; }
+  .portal article.hub-calendars > p { margin-block: 4pt; line-height: 1.35; }
   .hub-calendars .public-sample td time { white-space: nowrap; }
   .portal article.hub-calendars .public-sample :is(td, th) { padding: 3pt 4pt; }
   article.hub-calendars .public-sample tr { break-inside: avoid; }
@@ -72,4 +74,17 @@
   .hub-calendars .public-sample :is(th, td, caption) { overflow-wrap: anywhere; }
   .hub-calendars .public-sample thead th:first-child { width: 32%; }
   .hub-calendars .public-sample thead th:last-child { width: 20%; }
+}
+.calendar-gaps {
+  margin-block: 1rem;
+  padding-inline: .85rem;
+  background: #fff;
+  border: 1px solid #698697;
+  border-radius: .625rem;
+}
+.calendar-gaps summary { cursor: pointer; padding-block: .75rem; font-weight: 700; }
+.calendar-gaps a { display: inline-flex; flex-wrap: wrap; align-items: center; gap: .3rem; min-height: 44px; }
+.calendar-gaps :focus-visible { outline: 3px solid #2563eb; outline-offset: 2px; }
+@media screen and (max-width: 540px) {
+  .hub-calendars:lang(ru) .public-sample thead th { padding-inline: .1rem; font-size: .875rem; }
 }

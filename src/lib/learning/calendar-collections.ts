@@ -191,6 +191,10 @@ export function calendarOutlook(dates: Period[], day: string) {
   return { active, next, nextStart, nextChange, previousChange };
 }
 
+function adjacentDay(iso: string, offset: -1 | 1) {
+  return new Date(Date.parse(iso + "T00:00:00Z") + offset * 86_400_000).toISOString().slice(0, 10);
+}
+
 // Clip to the requested interval, keeping the original index for table links.
 // Count the union in calendar days without expanding it into individual dates.
 export function calendarWindow(dates: Period[], from: unknown, through: unknown) {
@@ -200,12 +204,18 @@ export function calendarWindow(dates: Period[], from: unknown, through: unknown)
       index, start: start < from ? from : start, end: end > through ? through : end,
     }],
   ).sort((a,b) => a.start.localeCompare(b.start) || a.index-b.index);
-  let covered = 0;
-  let last = "";
-  for (const {start, end} of periods) {
-    if (end <= last) continue;
-    covered += start > last ? calendarPeriodDays(start,end) : calendarPeriodDays(last,end)-1;
-    last = end;
+  // Cursor is the first day not yet accounted for. A nested event must
+  // never move it backwards, and adjacent periods leave no gap.
+  const gaps: { start: string; end: string }[] = [];
+  let cursor: string | null = from;
+  for (const { start, end } of periods) {
+    if (cursor === null) break;
+    if (end < cursor) continue;
+    if (start > cursor) gaps.push({ start: cursor, end: adjacentDay(start, -1) });
+    cursor = end === through ? null : adjacentDay(end, 1);
   }
-  return { from, through, periods, covered, days: calendarPeriodDays(from, through) };
+  if (cursor !== null) gaps.push({ start: cursor, end: through });
+  const days = calendarPeriodDays(from, through);
+  const unlisted = gaps.reduce((sum, gap) => sum + calendarPeriodDays(gap.start, gap.end), 0);
+  return { from, through, periods, gaps, covered: days - unlisted, days };
 }
