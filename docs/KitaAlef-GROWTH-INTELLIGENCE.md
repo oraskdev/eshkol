@@ -193,3 +193,7 @@ National traffic exports now apply the chart’s small-group rule, distinguish m
 ## December 12 decimal grid challenges
 
 The private national dashboard distinguishes known indexed URLs from uninspected URLs, stale summaries and missing dates. Two linked Hebrew lessons use hundred grids to teach decimal comparison and regrouping. [Release, print checks and current inventory](KitaAlef-DECIMAL-GRIDS-2026-12-12.md)
+
+## December 12 place value model challenges
+
+The national dashboard now reconciles inspection results by section and sitewide outcome. Two linked Hebrew lessons explore rounding and multiplication by powers of ten. [Release, print checks and current inventory](KitaAlef-PLACE-VALUE-2026-12-12.md)
