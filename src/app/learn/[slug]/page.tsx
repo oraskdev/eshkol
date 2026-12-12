@@ -1,3 +1,4 @@
+import { BinarySteps } from "@/components/learning/BinarySteps";
 import { GroupStatistics } from "@/components/learning/GroupStatistics";
 import { RatioLab } from "@/components/learning/RatioLab";
 import { PrimeLab } from "@/components/learning/PrimeLab";
@@ -124,6 +125,9 @@ export default async function ResourcePage({ params }: Props) {
         )}
         {(r.slug === "reduced-ratio" || r.slug === "aspect-fit") && (
           <RatioLab key={r.slug} image={r.slug === "aspect-fit"} />
+        )}
+        {(r.slug === "decimal-to-binary" || r.slug === "binary-add-carry") && (
+          <BinarySteps key={r.slug} add={r.slug === "binary-add-carry"} />
         )}
         {(r.slug === "population-merge" || r.slug === "cumulative-bands") && (
           <GroupStatistics key={r.slug} cumulative={r.slug === "cumulative-bands"} />

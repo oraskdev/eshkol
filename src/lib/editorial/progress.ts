@@ -1,3 +1,4 @@
+import binaryChecks from "../../../content/completion/binary-practice-answers.json";
 import groupChecks from "../../../content/completion/group-statistics-practice-answers.json";
 import ratioChecks from "../../../content/completion/ratio-practice-answers.json";
 import primeChecks from "../../../content/completion/prime-practice-answers.json";
@@ -215,7 +216,7 @@ export async function editorialProgress() {
     }
   }
   const publishedLessons = new Set(allResources().map(lesson => lesson.slug));
-  for (const [slug, checks] of Object.entries({ ...groupChecks, ...ratioChecks, ...primeChecks, ...divisionChecks, ...placeChecks, ...decimalChecks, ...fractionChecks, ...displacementChecks, ...scaleChecks, ...timeChecks, ...gradeThreeChecks, ...areaChecks, ...perimeterChecks, ...graphChecks })) {
+  for (const [slug, checks] of Object.entries({ ...binaryChecks, ...groupChecks, ...ratioChecks, ...primeChecks, ...divisionChecks, ...placeChecks, ...decimalChecks, ...fractionChecks, ...displacementChecks, ...scaleChecks, ...timeChecks, ...gradeThreeChecks, ...areaChecks, ...perimeterChecks, ...graphChecks })) {
     if (!publishedLessons.has(slug)) continue;
     const accepted = new Set(checks.map(check => check.sha256));
     for (const { prompt, answer, why } of measurementPractice(slug)) {

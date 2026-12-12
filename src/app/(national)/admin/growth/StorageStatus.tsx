@@ -1,8 +1,8 @@
 import { prisma } from "@/lib/db";
-import { cachedStorageUsage } from "@/lib/storage-usage";
+import { cachedStorageUsage, illustrationSpace } from "@/lib/storage-usage";
 
 const fmtBytes = (n: number) =>
-  n >= 1024 ** 3 ? (n / 1024 ** 3).toFixed(2) + " GB" : n >= 1024 ** 2 ? (n / 1024 ** 2).toFixed(1) + " MB" : Math.round(n / 1024) + " KB";
+  n >= 1024 ** 3 ? (n / 1024 ** 3).toFixed(2) + " GiB" : n >= 1024 ** 2 ? (n / 1024 ** 2).toFixed(1) + " MiB" : n >= 1024 ? (n / 1024).toFixed(1) + " KiB" : n + " B";
 const when = (d: Date | null | undefined) =>
   d ? new Intl.DateTimeFormat("he-IL", { timeZone: "Asia/Jerusalem", dateStyle: "short", timeStyle: "short" }).format(d) : "—";
 // What each top-level folder on the persistent disk holds (names only; never file contents).
@@ -20,11 +20,12 @@ const label = (name: string) => (name.startsWith(".pre-") ? "גיבוי מוצפ
 export async function StorageStatus() {
   const [usage, circuit, database] = await Promise.all([
     cachedStorageUsage(),
-    prisma.providerCircuit.findUnique({ where: { provider: "editorial-storage" } }),
+    prisma.providerCircuit.findUnique({ where: { provider: "editorial-storage" } }).catch(() => undefined),
     prisma.$queryRaw<{ bytes: bigint }[]>`SELECT pg_database_size(current_database()) AS bytes`.catch(() => []),
   ]);
   const pct = usage.total ? (100 * usage.used) / usage.total : 0;
   const level = pct >= 95 ? "מלא כמעט לגמרי" : pct >= 85 ? "מתקרב למלא" : "תקין";
+  const space = illustrationSpace(usage.available);
   const paused = circuit?.state === "open";
   const max = Math.max(1, ...usage.dirs.map((d) => d.bytes));
   return (
@@ -47,14 +48,19 @@ export async function StorageStatus() {
               <small>פנוי לכתיבה: <span dir="ltr">{fmtBytes(usage.available)}</span></small>
             </div>
             <div className="growth-metric">
-              <span>יצירת איורים</span>
-              <strong>{paused ? "מושהית — אין מקום" : "פעילה"}</strong>
-              <small>{paused ? "ניסיון הבא " + when(circuit?.retryAt) + " · קוד " + (circuit?.code ?? "") : "נעצרת אוטומטית כשנשארים פחות מ-64MB"}</small>
+              <span>בדיקת מקום לאיורים</span>
+              <strong>{paused ? "השהיית אחסון" : !space || circuit === undefined ? "מצב לא זמין" : space.below ? "מתחת לסף" : "עומד בסף"}</strong>
+              {space && <small>
+                סף פנוי <bdi dir="ltr">{fmtBytes(space.reserve)}</bdi>
+                <br />{space.below ? "חסר לסף" : "מרווח מעל הסף"} <bdi dir="ltr">{fmtBytes(Math.abs(space.margin))}</bdi>
+              </small>}
+              {paused && <small>בדיקה חוזרת {when(circuit.retryAt)}</small>}
             </div>
           </div>
           <div className="growth-bar" aria-hidden="true"><i style={{ width: Math.min(100, pct) + "%", background: pct >= 85 ? "#c0392b" : undefined }} /></div>
-          {pct >= 85 && (
-            <p role="status"><b>מה צריך לעשות:</b> להגדיל את הדיסק הקבוע של השירות ב-Render. ניקוי אוטומטי מוחק רק גרסאות ישנות וחיתוכים שאינם בשימוש; את האיורים הנוכחיים ואת הקבצים שהועלו הוא לא מוחק.</p>
+          <p>בדיקת המקום מתייחסת לדיסק בלבד. יצירת איור תלויה גם בזמינות הספק ובתקציב.</p>
+          {(pct >= 85 || space?.below) && (
+            <p role="status"><b>מה צריך לעשות:</b> לבדוק את התיקיות הגדולות לפני החלטה על הגדלת הדיסק הקבוע ב־Render. ניקוי אוטומטי מוחק רק גרסאות ישנות וחיתוכים שאינם בשימוש; את האיורים הנוכחיים ואת הקבצים שהועלו הוא לא מוחק.</p>
           )}
           <h3>תיקיות ראשיות</h3>
           <ul className="growth-bars">

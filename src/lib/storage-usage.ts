@@ -96,3 +96,12 @@ export function cachedStorageUsage(now = Date.now()): Promise<StorageUsage> {
   }
   return cached.value;
 }
+
+// Shared with the illustration preflight. This is a disk threshold, independent of billing.
+export const minFreeBytes = () => Math.max(1, Number(process.env.KITA_STORAGE_MIN_FREE_MB || 64)) * 1024 * 1024;
+
+export function illustrationSpace(available: number, reserve = minFreeBytes()) {
+  if (!Number.isFinite(reserve) || !Number.isFinite(available)) return null;
+  const margin = available - reserve;
+  return { reserve, margin, below: margin < 0 };
+}
