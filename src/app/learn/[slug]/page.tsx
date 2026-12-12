@@ -98,7 +98,7 @@ export default async function ResourcePage({ params }: Props) {
         {r.method && (
           <section>
             <h2>{t("דרך עבודה")}</h2>
-            {r.method.split("\n\n").map((step, index) => <p key={index}>{step}</p>)}
+            {r.method.split("\n\n").map((step, index) => <p key={index}>{isolateMath(step)}</p>)}
           </section>
         )}
         <section id="example" className="resource-preview">
@@ -167,7 +167,7 @@ export default async function ResourcePage({ params }: Props) {
             <p>{r.pitfall}</p>
           </section>
         )}
-        {explanation && <section id="worked-explanation" className="resource-preview"><h2>{explanation.title}</h2><p>{explanation.problem}</p><ol>{explanation.steps.map(step=><li key={step}>{isolateMath(step)}</li>)}</ol><h3>{t("בדיקה עצמית")}</h3><p>{isolateMath(explanation.check)}</p></section>}
+        {explanation && <section id="worked-explanation" className="resource-preview"><h2>{isolateMath(explanation.title)}</h2><p>{isolateMath(explanation.problem)}</p><ol>{explanation.steps.map(step=><li key={step}>{isolateMath(step)}</li>)}</ol><h3>{t("בדיקה עצמית")}</h3><p>{isolateMath(explanation.check)}</p></section>}
         {practice.length > 0 && (
           <section id="measurement-practice" lang="he" dir="rtl">
             <h2>{practiceHeadings(r.slug, !!graph).questions}</h2>

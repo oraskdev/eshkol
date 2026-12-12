@@ -1,4 +1,5 @@
 "use client";
+import { isolateMath } from "@/lib/learning/math-direction";
 import { useEffect, useId, useRef, useState } from "react";
 import { actions, labels, personas, type Action } from "@/lib/learning/catalog";
 import { supportsSheet, findResource } from "@/lib/learning/catalog";
@@ -560,17 +561,17 @@ export function ResourceActions({
           </div>
         )}
         {active !== "play" && error && !pending && <p role="alert">{error}</p>}
-        {result.text && <p style={{ whiteSpace: "pre-line" }}>{result.text}</p>}
+        {result.text && <p style={{ whiteSpace: "pre-line" }}>{isolateMath(result.text)}</p>}
         {result.prompt && (
           <fieldset>
-            <legend>{result.prompt}</legend>
+            <legend>{isolateMath(result.prompt)}</legend>
             {result.options?.map((o) => (
               <button
                 key={o}
                 disabled={busy}
                 onClick={() => request(active, o, result.challenge)}
               >
-                {o}
+                {isolateMath(o)}
               </button>
             ))}
           </fieldset>

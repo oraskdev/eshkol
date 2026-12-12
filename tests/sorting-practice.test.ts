@@ -1,3 +1,4 @@
+import { isolateMath } from "../src/lib/learning/math-direction";
 import { expect, it } from "vitest";
 import { workedTaskDigest } from "../src/lib/editorial/verified-worksheet-tasks";
 import { measurementPractice } from "../src/lib/learning/measurement-practice";
@@ -105,4 +106,11 @@ it("keeps public lessons linked only within a matching age band, language and su
   const peer={...lesson,slug:"peer"};
   expect(lessonNeighbours(lesson,[lesson,peer,{...peer,slug:"other",lang:"ar"}])).toEqual([peer]);
   expect(lessonNeighbours(lesson,[lesson])).toEqual([]);
+});
+
+it("keeps ordered card sequences readable in RTL prompts without altering the data",()=>{
+  expect(isolateMath("סדרו 6, 1, 4, 2, 7.")).toBe("סדרו \u20666, 1, 4, 2, 7\u2069.");
+  expect(isolateMath("7, 3, 8 וגם 3, 7, 8")).toBe("\u20667, 3, 8\u2069 וגם \u20663, 7, 8\u2069");
+  expect(isolateMath("1,000, 2,000, 3,000")).toBe("1,000, 2,000, 3,000");
+  expect(isolateMath("1, 2/3, 4")).toBe("1, 2/3, 4");
 });
