@@ -1,3 +1,4 @@
+import place from "./place-practice.json";
 import decimals from "./decimal-practice.json";
 import fractions from "./fraction-practice.json";
 import graphs from "./grade-three-graph-practice.json";
@@ -8,13 +9,16 @@ import displacement from "./displacement-practice.json";
 import scales from "./scale-practice.json";
 import time from "./time-practice.json";
 
-const lessons = { ...decimals, ...fractions, ...displacement, ...scales, ...time, ...gradeThree, ...area, ...perimeter, ...graphs };
+const lessons = { ...place, ...decimals, ...fractions, ...displacement, ...scales, ...time, ...gradeThree, ...area, ...perimeter, ...graphs };
 
 export function measurementPractice(slug: string) {
   return Object.hasOwn(lessons, slug) ? lessons[slug as keyof typeof lessons] : [];
 }
 
 export function practiceHeadings(slug: string, graph: boolean) {
+  if (Object.hasOwn(place, slug)) {
+    return { questions: slug === "rounding-estimate-sum" ? "תרגול בערך המקום ובעיגול" : "תרגול בערך המקום ובכפל לכיתות ה׳–ו׳", solutions: "פתרונות לתרגול בערך המקום" };
+  }
   if (Object.hasOwn(decimals, slug)) {
     return { questions: "תרגול במספרים עשרוניים", solutions: "פתרונות לתרגול במספרים עשרוניים" };
   }
