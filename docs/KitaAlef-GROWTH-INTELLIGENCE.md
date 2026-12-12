@@ -169,3 +169,7 @@ Sixteen additional exercises cover analog clock readings and elapsed time. Both 
 ## December 12 length measurement challenges
 
 Sixteen added exercises explore measuring with equal cards and reading a ruler from different starting marks. The models support keyboard selection and explain the results in words. [Release, print checks and current inventory](KitaAlef-LENGTH-EXPLORER-2026-12-12.md)
+
+## December 12 mass and volume challenges
+
+Sixteen new problems cover net mass and liquid volume. The scale and measuring jug have seven settings in total. Each change updates the reading and hides the previous solution. [Release, print checks and current inventory](KitaAlef-MASS-VOLUME-LAB-2026-12-12.md)
