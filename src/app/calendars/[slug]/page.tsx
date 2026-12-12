@@ -43,7 +43,7 @@ export default async function Page({ params, searchParams }: Props) {
     <SiteFrame>
       <article className="library hub-calendars">
         <nav aria-label={t("נתיב ניווט")}>
-          <Link href={localePath(t.locale, "/")}>{t("בית")}</Link> / <Link href={directory + (validCalendarDay(on) ? "?on=" + on + "#calendar-directory" : "")}>{t("לוחות שנה")}</Link>
+          <Link href={localePath(t.locale, "/")}>{t("בית")}</Link> / <Link href={directory + (validCalendarDay(on) ? "?on=" + on + (range ? "&through=" + range.through : "") + "#calendar-directory" : "")}>{t("לוחות שנה")}</Link>
         </nav>
         <header className="hub-banner">
           <h1>{c.title}</h1>

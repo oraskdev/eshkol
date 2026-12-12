@@ -242,7 +242,34 @@
   margin-block: 1rem;
 }
 .calendar-search label { display: grid; gap: .35rem; min-width: 0; }
-.calendar-search input { max-width: 100%; min-height: 44px; }
+.calendar-search input,
+.calendar-search button {
+  min-height: 44px;
+  padding: .5rem .75rem;
+  border-radius: .625rem;
+  font: inherit;
+}
+.calendar-search input {
+  width: 100%;
+  min-width: 0;
+  border: 1px solid #677889;
+  background: #fff;
+  color: #11294a;
+}
+.calendar-search button {
+  background: #07575b;
+  color: #fff;
+  font-weight: 700;
+  padding-inline: 1.25rem;
+  cursor: pointer;
+}
+.calendar-search button:hover { background: #063f42; }
+.calendar-search :focus-visible { outline: 3px solid #2563eb; outline-offset: 3px; }
+.calendar-search > a { display: inline-flex; align-items: center; min-height: 44px; }
+@media (max-width: 36rem) {
+  .calendar-search label { width: 100%; }
+  .calendar-search button { flex: 1; }
+}
 #calendar-directory, #universities { scroll-margin-top: 6rem; }
 
 #measurement-practice {

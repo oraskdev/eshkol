@@ -147,8 +147,9 @@ export function validCalendarDay(value: unknown): value is string {
 }
 
 /** Dates published in these calendars include both the opening and closing day. */
-export function findCalendarPeriods(collection: Calendar[], query: string, day: string) {
-  const invalidDate = Boolean(day) && !validCalendarDay(day);
+export function findCalendarPeriods(collection: Calendar[], query: string, day: string, through = "") {
+  const invalidDate = (Boolean(day) && !validCalendarDay(day)) ||
+    (Boolean(through) && (!day || !validCalendarDay(through) || through < day));
   const results: { calendar: Calendar; periods: Period[] }[] = [];
   if (invalidDate) return { invalidDate, results };
   const words = normalizeSearch(query).split(" ").filter(Boolean);
@@ -157,7 +158,7 @@ export function findCalendarPeriods(collection: Calendar[], query: string, day: 
     const otherWords = words.filter(word => !details.includes(word));
     const periods = day || otherWords.length ? calendar.dates.filter(([name, start, end]) => {
       const title = normalizeSearch(name);
-      return (!day || (start <= day && day <= end)) && otherWords.every(word => title.includes(word));
+      return (!day || (start <= (through || day) && day <= end)) && otherWords.every(word => title.includes(word));
     }) : [];
     if (periods.length || (!day && !otherWords.length)) results.push({ calendar, periods });
   }

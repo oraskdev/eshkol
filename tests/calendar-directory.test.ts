@@ -95,3 +95,18 @@ it("preserves exam gaps, overlapping breaks and different registration deadlines
   expect(at("upenn-","2027-02-02").covered).toBe(1);
   expect(at("rice-undergraduate-","2027-04-24","2027-04-27").covered).toBe(4);
 });
+
+it("finds directory periods touching either edge, spanning the window or inside it", () => {
+  const search = (start: string, end: string, q = "") =>
+    findCalendarPeriods([calendar], q, start, end).results[0]?.periods;
+  expect(search("2028-02-29", "2028-03-03")).toEqual(calendar.dates);
+  expect(search("2028-02-27", "2028-03-04", "אמנות פתיחת")).toEqual([calendar.dates[1]]);
+  expect(search("2028-02-29", "2028-02-29")).toEqual([calendar.dates[0]]);
+  expect(search("2028-03-01", "2028-03-02")).toBeUndefined();
+});
+
+it("rejects missing, reversed and impossible directory dates", () => {
+  for (const [start, end] of [["", "2028-03-01"], ["2028-03-02", "2028-03-01"], ["2028-02-28", "2028-02-30"]]) {
+    expect(findCalendarPeriods([calendar], "", start, end)).toEqual({ invalidDate: true, results: [] });
+  }
+});
