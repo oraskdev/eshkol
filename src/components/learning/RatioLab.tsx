@@ -26,7 +26,7 @@ function Groups({ counts: [circles, squares] }: { counts: number[] }) {
         </g>)}
       </svg>
       <p>כל שורה מייצגת שקית. היחס בין עיגולים לריבועים הוא <bdi dir="ltr">{a}:{b}</bdi>. בדקו בכפל</p>
-      <div dir="ltr">{a} × {bags} = {circles} · {b} × {bags} = {squares}</div>
+      <div dir="ltr">{a} × {bags} = {circles}<br/>{b} × {bags} = {squares}</div>
     </details>
   </>;
 }
