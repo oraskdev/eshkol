@@ -1,5 +1,9 @@
 // UTC date of the most recent substantive learning resource edit, retained across builds.
 export const measurementRevisions: Readonly<Partial<Record<string, string>>> = {
+  "/calendars/rothberg-international-ba-5787": "2026-12-12",
+  "/calendars/rothberg-international-ba-5788": "2026-12-12",
+  "/calendars/rothberg-preparatory-5787": "2026-12-12",
+  "/calendars/rothberg-preparatory-5788": "2026-12-12",
   "/calendars/york-university-undergraduate-exams-2026-27": "2026-12-12",
   "/calendars/waterloo-quest-and-online-exams-2026-27": "2026-12-12",
   "/calendars/virginia-tech-winter-session-2026-27": "2026-12-12",

@@ -143,3 +143,10 @@ it("partitions every published calendar window into listed and unlisted days", (
     expect(window.covered).toBe(listed);
   }
 });
+
+it("distinguishes academic years in search results and schedule captions", () => {
+  expect(new Set(calendars.map(c => c.title)).size).toBe(calendars.length);
+  for (const c of calendars.filter(c => c.slug.endsWith("-5788"))) {
+    expect(c.year, c.slug).toMatch(/תשפ״ח|2027.2028/);
+  }
+});
