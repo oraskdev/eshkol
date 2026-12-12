@@ -388,4 +388,5 @@
 .running-counts li[aria-current] { border-color: currentColor; font-weight: bold; }
 .running-track { background: #d9e6ec; }
 .running-track span { display: block; height: 1rem; background: #145968; }
-.measure-lab .group-equation { text-align: center; font-weight: 700; }
+.measure-lab:has(.group-equation) summary { margin-block-end: .65rem; }
+.measure-lab .group-equation { text-align: center; font-weight: 700; margin-block: .65rem; }

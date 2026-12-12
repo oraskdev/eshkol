@@ -23,7 +23,9 @@ function CombinedMean({ index }: { index: number }) {
     <p>כל משבצת מייצגת תלמיד אחד עם ממוצע הקבוצה שלו. זמני הקריאה האישיים יכולים להיות שונים.</p>
     <details key={index}>
       <summary>שחזור הסכומים ובדיקת הממוצע</summary>
-      <p>סך דקות הקריאה של קבוצה א׳ הוא <bdi dir="ltr">{a} × 12 = {sumA}</bdi> ושל קבוצה ב׳ <bdi dir="ltr">{b} × 22 = {sumB}</bdi>.</p>
+      <p>סך דקות הקריאה בכל קבוצה</p>
+      <div>קבוצה א׳ <bdi dir="ltr">{a} × 12 = {sumA}</bdi></div>
+      <div>קבוצה ב׳ <bdi dir="ltr">{b} × 22 = {sumB}</bdi></div>
       <div dir="ltr" className="group-equation">({sumA} + {sumB}) ÷ 10 = {mean}</div>
       <p>הממוצע הוא {mean} דקות. {a===b ? "רק כאן שתי הקבוצות שוות בגודלן ולכן גם הממוצע הפשוט של 12 ו־22 מתאים." : <>לקבוצה {a>b ? "א׳" : "ב׳"} יש יותר תלמידים ולכן הממוצע המשולב קרוב יותר ל־{a>b ? 12 : 22}.</>}</p>
     </details>
