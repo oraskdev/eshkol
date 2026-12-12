@@ -78,3 +78,7 @@ it("matches the reviewed answers for each group model without reusing prompts", 
   }
   expect(prompts.size).toBe(24);
 });
+
+it("keeps spaced division signs inside equations without interpreting clock times as division", () => {
+  expect(isolateMath("בשעה 12:30 חישבנו 24 : 3 = 8.")).toBe("בשעה 12:30 חישבנו \u206624 : 3 = 8\u2069.");
+});

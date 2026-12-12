@@ -16,7 +16,7 @@ export function TrafficTrend({ period, counts }: {
     {peak && <p data-traffic-peak>
       שיא בין הימים המלאים המוצגים בלבד — {format(peak.views!)} צפיות
       {peaks.length > 1 && <> ב־{peaks.length} ימים</>}.{" "}
-      <a href={report(peak.day)}>בדיקת מקורות הכניסה ב־<bdi>{peak.day}</bdi> ←</a>
+      <a href={report(peak.day)}>בדיקת מקורות הכניסה ב־<bdi style={{ whiteSpace: "nowrap" }}>{peak.day}</bdi> ←</a>
     </p>}
     <div className="growth-chart" dir="ltr" role="group" aria-label="צפיות יומיות. בחרו יום להצגת מקורות הכניסה">
       {days.map(d => {
