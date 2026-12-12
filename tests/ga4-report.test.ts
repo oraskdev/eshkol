@@ -13,13 +13,46 @@ function property(response: Response) {
   return request;
 }
 
-it("keeps an explicit zero, selects the requested dates and requests only analytics read access", async () => {
-  const request=property(Response.json({rows:[{metricValues:[{value:"0"},{value:"12"}]}],metadata:{timeZone:"Asia/Jerusalem"}}));
-  expect(await readGa4Report("2026-12-01","2026-12-10")).toEqual({state:"ok",activeUsers:0,views:12,timeZone:"Asia/Jerusalem"});
+function row(date: string, users: number, views: number) {
+  return { dimensionValues: [{ value: date }], metricValues: [{value:String(users)}, {value:String(views)}] };
+}
+function batch(rows: unknown[], activeUsers=11, views=29) {
+  return Response.json({reports:[
+    {rows:[{metricValues:row("",activeUsers,views).metricValues}],metadata:{timeZone:"Asia/Jerusalem"}},
+    {rows,metadata:{timeZone:"Asia/Jerusalem"}}
+  ]});
+}
+
+it("keeps period users separate, preserves a measured zero and leaves missing days blank", async () => {
+  const request=property(batch([row("20261204",9,17),row("20261201",7,12),row("20261203",0,0)]));
+  expect(await readGa4Report("2026-12-01","2026-12-04")).toEqual({state:"ok",totals:{activeUsers:11,views:29},timeZone:"Asia/Jerusalem",daily:[
+    {date:"2026-12-01",state:"visible",counts:{activeUsers:7,views:12}},
+    {date:"2026-12-02",state:"missing"},
+    {date:"2026-12-03",state:"visible",counts:{activeUsers:0,views:0}},
+    {date:"2026-12-04",state:"visible",counts:{activeUsers:9,views:17}},
+  ]});
   expect(vi.mocked(accessToken).mock.calls[0][3]).toBe("https://www.googleapis.com/auth/analytics.readonly");
-  expect(request).toHaveBeenCalledWith("https://analyticsdata.googleapis.com/v1beta/properties/12345:runReport",expect.objectContaining({
-    body:JSON.stringify({dateRanges:[{startDate:"2026-12-01",endDate:"2026-12-10"}],metrics:[{name:"activeUsers"},{name:"screenPageViews"}]}),
+  const query={dateRanges:[{startDate:"2026-12-01",endDate:"2026-12-04"}],metrics:[{name:"activeUsers"},{name:"screenPageViews"}]};
+  expect(request).toHaveBeenCalledTimes(1);
+  expect(request).toHaveBeenCalledWith("https://analyticsdata.googleapis.com/v1beta/properties/12345:batchRunReports",expect.objectContaining({
+    body:JSON.stringify({requests:[query,{...query,dimensions:[{name:"date"}]}]}),
   }));
+});
+
+it("removes small groups and the total that could disclose them by subtraction",async()=>{
+  property(batch([row("20261201",4,17),row("20261202",7,12)]));
+  expect(await readGa4Report("2026-12-01","2026-12-02")).toEqual({state:"ok",totals:null,timeZone:"Asia/Jerusalem",daily:[
+    {date:"2026-12-01",state:"suppressed"},
+    {date:"2026-12-02",state:"visible",counts:{activeUsers:7,views:12}},
+  ]});
+});
+
+it("keeps valid totals separate from malformed or unavailable daily data",async()=>{
+  const d=row("20261201",10,14);
+  for(const rows of [[d,d],[],[row("20261131",8,19)],[row("20261203",7,12)],[row("20261201",6,-1)]]){
+    property(batch(rows));
+    expect(await readGa4Report("2026-12-01","2026-12-02")).toMatchObject({state:"ok",daily:null,totals:{activeUsers:11,views:29}});
+  }
 });
 
 it.each([
@@ -54,10 +87,10 @@ it("uses the property time zone at the cached check instant across midnight", ()
 
 it("flags sampling and privacy thresholds only when indicated by Google", async () => {
   const rows = [{metricValues:[{value:"30"},{value:"96"}]}];
-  property(Response.json({rows,metadata:{subjectToThresholding:true,samplingMetadatas:[{samplesReadCount:"75",samplingSpaceSize:"100"}]}}));
+  property(Response.json({reports:[{rows,metadata:{subjectToThresholding:true}},{metadata:{samplingMetadatas:[{samplesReadCount:"75",samplingSpaceSize:"100"}]}}]}));
   expect(await readGa4Report("2026-12-01","2026-12-10")).toEqual({
-    state:"ok", activeUsers:30, views:96, sampled:true, thresholded:true,
+    state:"ok", totals:{activeUsers:30, views:96}, daily:null, sampled:true, thresholded:true,
   });
-  property(Response.json({rows,metadata:{subjectToThresholding:false,samplingMetadatas:[]}}));
-  expect(await readGa4Report("2026-12-01","2026-12-10")).toEqual({state:"ok",activeUsers:30,views:96});
+  property(Response.json({reports:[{rows,metadata:{subjectToThresholding:false,samplingMetadatas:[]}},{rows:[]}]}));
+  expect(await readGa4Report("2026-12-01","2026-12-10")).toEqual({state:"ok",totals:{activeUsers:30,views:96},daily:null});
 });

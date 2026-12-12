@@ -27,6 +27,7 @@ import { notFound } from "next/navigation";
 import { SiteFrame } from "@/components/marketing/SiteFrame";
 import { ResourceActions } from "@/components/learning/ResourceActions";
 import { instruments } from "@/lib/learning/tool-catalog";
+import { UnionLab } from "@/components/learning/UnionLab";
 import { SortingLab } from "@/components/learning/SortingLab";
 import { lessonNeighbours } from "@/lib/learning/lesson-neighbours";
 import { actions, allResources, findResource } from "@/lib/learning/catalog";
@@ -139,6 +140,9 @@ export default async function ResourcePage({ params }: Props) {
         )}
         {(r.slug === "reduced-ratio" || r.slug === "aspect-fit") && (
           <RatioLab key={r.slug} image={r.slug === "aspect-fit"} />
+        )}
+        {(r.slug === "set-union-unique-visitors" || r.slug === "set-union-probability") && (
+          <UnionLab key={r.slug} probability={r.slug === "set-union-probability"} />
         )}
         {(r.slug === "bubble-sort-comparisons-count" || r.slug === "selection-sort-swaps") && (
           <SortingLab key={r.slug} selection={r.slug === "selection-sort-swaps"} />
