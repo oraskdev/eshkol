@@ -1,0 +1,102 @@
+{
+  "fair-division-remainders": [
+    {
+      "sha256": "770c122df97cc02a1a20889223ea098c49f8537ee22f9e92b14db6fe34d10627",
+      "answer": "7 גולות לכל ילד וגולה אחת בקופסה"
+    },
+    {
+      "sha256": "12e45d8e15fd8df7972ee0a68a08ba99085af30bd40cd4384e5c1246c28af60e",
+      "answer": "8 ארגזים"
+    },
+    {
+      "sha256": "178891bc31d154a16dfebd797f9e42bdd4ade0e41026edff26534b0f9e93a61e",
+      "answer": "7 שרשראות וחסרים 3 חרוזים"
+    },
+    {
+      "sha256": "f2865051b722a71201af4389f1d16cd327dc3d16ee881afc4773a5c18a53716f",
+      "answer": "8 מחברות ועודף של 4 שקלים"
+    },
+    {
+      "sha256": "df8f212e110707606082f6f329de98a7efdd8bb43b8da0825435db6acb160825",
+      "answer": "6 מושבים"
+    },
+    {
+      "sha256": "5eb33fb7bbb9c8b1d92517086b68c4a1e52f1859c335e382f640279b094d5766",
+      "answer": "2 מקומות פנויים"
+    },
+    {
+      "sha256": "0ae01f3b9ca4ae41b7067d8dec6323ae1d96bacbe0792ad740a65c4a3af3b532",
+      "answer": "במדבקה אחת לכל קבוצה"
+    },
+    {
+      "sha256": "6899d98603de3f50ef136dfd18ca437cf302dcd6a3268018cc15c4a3175d99a3",
+      "answer": "מקום 2 בעמוד 9"
+    },
+    {
+      "sha256": "7415e1b1724da6fe5ccfada47f576fc13160ec3ab2a3049f3567e6c665e6002a",
+      "answer": "בשורות של שישה נשאר שתיל אחד פחות"
+    },
+    {
+      "sha256": "155e1bc5299d78b0eacc45a9816fff405740bb2fef509edae4320fd6f5e31ec8",
+      "answer": "לא חוסכים קלמרים"
+    },
+    {
+      "sha256": "2b4d49ad099c3c436db48efb2595628b38c110ffd7f22ffa2a83bd1ce94d5604",
+      "answer": "2 כרטיסים"
+    },
+    {
+      "sha256": "67906e32af10cb1a50f0c1d889f375cc74e15d60e9fc21e42eec37713b7e2607",
+      "answer": "62 קלפים"
+    }
+  ],
+  "long-division-with-remainder": [
+    {
+      "sha256": "7f3611b84a19c2198b13a111b9aacbad3131374e83ca18ccda99e281838a03b0",
+      "answer": "המנה 159 והשארית 2"
+    },
+    {
+      "sha256": "2e0e34d81ad66c883bbf607159767fa63aab262c692a61dacdead13b154d5639",
+      "answer": "המנה 103 והשארית 0"
+    },
+    {
+      "sha256": "2693657f1d18fa333ee255d099b8e9525615c8af7bacd15fb5dcc91056da8fce",
+      "answer": "המנה 137 והשארית 4"
+    },
+    {
+      "sha256": "bac6e78d8fab43dde6d4f52564090fb14d4ad694eca76526e6adb548c2a80ab8",
+      "answer": "המנה 147 והשארית 0"
+    },
+    {
+      "sha256": "be564cd4b9f56c59e3c0b1b700edcd75df0399fa16f909495adbf38599eda258",
+      "answer": "המנה 150 והשארית 5"
+    },
+    {
+      "sha256": "6519216a4b852ab407d5d594a1c695338964ec8f53716ff94bb4522588001713",
+      "answer": "המנה 419 והשארית 2"
+    },
+    {
+      "sha256": "f91338bcde6a614b8b1abe7a7c0cc17f179e6c3744b9bf6dc60bb4aab7326ac3",
+      "answer": "המנה 123 והשארית 4"
+    },
+    {
+      "sha256": "3270b51c25b897ca3f68c9f88adac909e9b0467bc9a83bf2bd90cf6b770b5a7a",
+      "answer": "המחולק הוא 1879"
+    },
+    {
+      "sha256": "1f7d0d29301ab1d1a133b48808d2e93b48513784f3efc9b9c099460dadf06f20",
+      "answer": "המנה 603 והשארית 2"
+    },
+    {
+      "sha256": "62fcfc15e59ae53e850a5a443d9467b0027bc0a3dfe6b7f7838787d0433d4ff2",
+      "answer": "המנה 217 והשארית 0"
+    },
+    {
+      "sha256": "5230b4787b974c4063659be1a1a93684cb0f4b6e1cb3a446c31aef509bbb7883",
+      "answer": "המחלק הוא 8"
+    },
+    {
+      "sha256": "fb0c6afe2098054d8bed6c625f5949f7b13086f2d3e6dd29bb9a04f6abda592c",
+      "answer": "המספר הוא 2134"
+    }
+  ]
+}
