@@ -1,0 +1,796 @@
+{
+  "verifiedAt": "2026-12-12T08:26:53.795909+00:00",
+  "deployment": {
+    "id": "dep-dceg1p8jo6nc73c0pb9g",
+    "finishedAt": "2026-12-12T08:25:02.313565Z",
+    "status": "live",
+    "release": "c2a8e62bc875e10b6ada7ea4541995355f09e20d"
+  },
+  "merge": "https://github.com/oraskdev/eshkol/pull/398",
+  "CI": "https://github.com/oraskdev/eshkol/actions/runs/48950595337/job/150556600095",
+  "handoffCI": "https://github.com/oraskdev/eshkol/actions/runs/48949095600/job/150551787436",
+  "unitTests": 1207,
+  "source": "https://corestandards.org/wp-content/uploads/2023/09/Math_Standards1.pdf",
+  "standards": [
+    "4.OA.A.3",
+    "4.NBT.B.6"
+  ],
+  "sourceSha256": "2d28ded26c7394f55525550e32bb96786da2e9a3276ccca8873e80ebcdebab11",
+  "answerDigests": {
+    "fair-division-remainders": [
+      "770c122df97cc02a1a20889223ea098c49f8537ee22f9e92b14db6fe34d10627",
+      "12e45d8e15fd8df7972ee0a68a08ba99085af30bd40cd4384e5c1246c28af60e",
+      "178891bc31d154a16dfebd797f9e42bdd4ade0e41026edff26534b0f9e93a61e",
+      "f2865051b722a71201af4389f1d16cd327dc3d16ee881afc4773a5c18a53716f",
+      "df8f212e110707606082f6f329de98a7efdd8bb43b8da0825435db6acb160825",
+      "5eb33fb7bbb9c8b1d92517086b68c4a1e52f1859c335e382f640279b094d5766",
+      "0ae01f3b9ca4ae41b7067d8dec6323ae1d96bacbe0792ad740a65c4a3af3b532",
+      "6899d98603de3f50ef136dfd18ca437cf302dcd6a3268018cc15c4a3175d99a3",
+      "7415e1b1724da6fe5ccfada47f576fc13160ec3ab2a3049f3567e6c665e6002a",
+      "155e1bc5299d78b0eacc45a9816fff405740bb2fef509edae4320fd6f5e31ec8",
+      "2b4d49ad099c3c436db48efb2595628b38c110ffd7f22ffa2a83bd1ce94d5604",
+      "67906e32af10cb1a50f0c1d889f375cc74e15d60e9fc21e42eec37713b7e2607"
+    ],
+    "long-division-with-remainder": [
+      "7f3611b84a19c2198b13a111b9aacbad3131374e83ca18ccda99e281838a03b0",
+      "2e0e34d81ad66c883bbf607159767fa63aab262c692a61dacdead13b154d5639",
+      "2693657f1d18fa333ee255d099b8e9525615c8af7bacd15fb5dcc91056da8fce",
+      "bac6e78d8fab43dde6d4f52564090fb14d4ad694eca76526e6adb548c2a80ab8",
+      "be564cd4b9f56c59e3c0b1b700edcd75df0399fa16f909495adbf38599eda258",
+      "6519216a4b852ab407d5d594a1c695338964ec8f53716ff94bb4522588001713",
+      "f91338bcde6a614b8b1abe7a7c0cc17f179e6c3744b9bf6dc60bb4aab7326ac3",
+      "3270b51c25b897ca3f68c9f88adac909e9b0467bc9a83bf2bd90cf6b770b5a7a",
+      "1f7d0d29301ab1d1a133b48808d2e93b48513784f3efc9b9c099460dadf06f20",
+      "62fcfc15e59ae53e850a5a443d9467b0027bc0a3dfe6b7f7838787d0433d4ff2",
+      "5230b4787b974c4063659be1a1a93684cb0f4b6e1cb3a446c31aef509bbb7883",
+      "fb0c6afe2098054d8bed6c625f5949f7b13086f2d3e6dd29bb9a04f6abda592c"
+    ]
+  },
+  "authenticatedPrints": [
+    {
+      "url": "https://kitaalef.com/learn/fair-division-remainders",
+      "equationsInVisualOrder": [
+        "29",
+        "28",
+        "26",
+        "24"
+      ],
+      "authenticatedServerGrading": true,
+      "pages": 8,
+      "printBounds": [
+        {
+          "page": 1,
+          "lastBodyTextPt": 598.5,
+          "allWordsInsideA4": true
+        },
+        {
+          "page": 2,
+          "lastBodyTextPt": 529.6,
+          "allWordsInsideA4": true
+        },
+        {
+          "page": 3,
+          "lastBodyTextPt": 600.6,
+          "allWordsInsideA4": true
+        },
+        {
+          "page": 4,
+          "lastBodyTextPt": 600.6,
+          "allWordsInsideA4": true
+        },
+        {
+          "page": 5,
+          "lastBodyTextPt": 616.9,
+          "allWordsInsideA4": true
+        },
+        {
+          "page": 6,
+          "lastBodyTextPt": 630.3,
+          "allWordsInsideA4": true
+        },
+        {
+          "page": 7,
+          "lastBodyTextPt": 630.3,
+          "allWordsInsideA4": true
+        },
+        {
+          "page": 8,
+          "lastBodyTextPt": 630.3,
+          "allWordsInsideA4": true
+        }
+      ],
+      "watermarkOpacity": 0.09,
+      "watermarkRegionDifference": 2.999,
+      "verifiedPrompts": 12,
+      "verifiedSolutions": 12,
+      "anonymousDownload": 401,
+      "anonymousSignedURL": 401,
+      "firstPageWebpDifference": 1.659,
+      "pdfSHA256": "c012444d50068d5c34af24e6f52e4d47c3b9ae15c49aca5a913fb73d35a58063",
+      "previewSHA256": "69d5594d2867ad1ba0762820f380c2d0da00133b93a48f632f9f1ae7c75a4e28"
+    },
+    {
+      "url": "https://kitaalef.com/learn/long-division-with-remainder",
+      "equationsInVisualOrder": [
+        "157×6+5=942+5=947",
+        "119×7+2=835"
+      ],
+      "authenticatedServerGrading": true,
+      "pages": 8,
+      "printBounds": [
+        {
+          "page": 1,
+          "lastBodyTextPt": 598.5,
+          "allWordsInsideA4": true
+        },
+        {
+          "page": 2,
+          "lastBodyTextPt": 529.6,
+          "allWordsInsideA4": true
+        },
+        {
+          "page": 3,
+          "lastBodyTextPt": 600.6,
+          "allWordsInsideA4": true
+        },
+        {
+          "page": 4,
+          "lastBodyTextPt": 600.6,
+          "allWordsInsideA4": true
+        },
+        {
+          "page": 5,
+          "lastBodyTextPt": 600.6,
+          "allWordsInsideA4": true
+        },
+        {
+          "page": 6,
+          "lastBodyTextPt": 630.3,
+          "allWordsInsideA4": true
+        },
+        {
+          "page": 7,
+          "lastBodyTextPt": 630.3,
+          "allWordsInsideA4": true
+        },
+        {
+          "page": 8,
+          "lastBodyTextPt": 630.3,
+          "allWordsInsideA4": true
+        }
+      ],
+      "watermarkOpacity": 0.09,
+      "watermarkRegionDifference": 2.661,
+      "verifiedPrompts": 12,
+      "verifiedSolutions": 12,
+      "anonymousDownload": 401,
+      "anonymousSignedURL": 401,
+      "firstPageWebpDifference": 1.847,
+      "pdfSHA256": "942308cc1ffcf460836c345881b82ae1afe5d66807ce79519fee663ae4469154",
+      "previewSHA256": "bd36505aa5f754489d0106d649c8444f52d490dcbf8e8d65df56d34559cfd686"
+    }
+  ],
+  "footerQRCodes": [
+    {
+      "url": "https://kitaalef.com/learn/fair-division-remainders",
+      "page": 1
+    },
+    {
+      "url": "https://kitaalef.com/learn/fair-division-remainders",
+      "page": 2
+    },
+    {
+      "url": "https://kitaalef.com/learn/fair-division-remainders",
+      "page": 3
+    },
+    {
+      "url": "https://kitaalef.com/learn/fair-division-remainders",
+      "page": 4
+    },
+    {
+      "url": "https://kitaalef.com/learn/fair-division-remainders",
+      "page": 5
+    },
+    {
+      "url": "https://kitaalef.com/learn/fair-division-remainders",
+      "page": 6
+    },
+    {
+      "url": "https://kitaalef.com/learn/fair-division-remainders",
+      "page": 7
+    },
+    {
+      "url": "https://kitaalef.com/learn/fair-division-remainders",
+      "page": 8
+    },
+    {
+      "url": "https://kitaalef.com/learn/long-division-with-remainder",
+      "page": 1
+    },
+    {
+      "url": "https://kitaalef.com/learn/long-division-with-remainder",
+      "page": 2
+    },
+    {
+      "url": "https://kitaalef.com/learn/long-division-with-remainder",
+      "page": 3
+    },
+    {
+      "url": "https://kitaalef.com/learn/long-division-with-remainder",
+      "page": 4
+    },
+    {
+      "url": "https://kitaalef.com/learn/long-division-with-remainder",
+      "page": 5
+    },
+    {
+      "url": "https://kitaalef.com/learn/long-division-with-remainder",
+      "page": 6
+    },
+    {
+      "url": "https://kitaalef.com/learn/long-division-with-remainder",
+      "page": 7
+    },
+    {
+      "url": "https://kitaalef.com/learn/long-division-with-remainder",
+      "page": 8
+    }
+  ],
+  "liveUserInterface": {
+    "checks": [
+      {
+        "slug": "fair-division-remainders",
+        "width": 320,
+        "publicQuestions": 12,
+        "readableAtViewportCenter": 12,
+        "settingsTested": [
+          [
+            17,
+            5
+          ],
+          [
+            20,
+            5
+          ],
+          [
+            21,
+            5
+          ]
+        ],
+        "keyboardReveal": true
+      },
+      {
+        "slug": "fair-division-remainders",
+        "width": 390,
+        "publicQuestions": 12,
+        "readableAtViewportCenter": 12,
+        "settingsTested": [
+          [
+            17,
+            5
+          ],
+          [
+            20,
+            5
+          ],
+          [
+            21,
+            5
+          ]
+        ],
+        "keyboardReveal": true
+      },
+      {
+        "slug": "fair-division-remainders",
+        "width": 430,
+        "publicQuestions": 12,
+        "readableAtViewportCenter": 12,
+        "settingsTested": [
+          [
+            17,
+            5
+          ],
+          [
+            20,
+            5
+          ],
+          [
+            21,
+            5
+          ]
+        ],
+        "keyboardReveal": true
+      },
+      {
+        "slug": "fair-division-remainders",
+        "width": 768,
+        "publicQuestions": 12,
+        "readableAtViewportCenter": 12,
+        "settingsTested": [
+          [
+            17,
+            5
+          ],
+          [
+            20,
+            5
+          ],
+          [
+            21,
+            5
+          ]
+        ],
+        "keyboardReveal": true
+      },
+      {
+        "slug": "fair-division-remainders",
+        "width": 1440,
+        "publicQuestions": 12,
+        "readableAtViewportCenter": 12,
+        "settingsTested": [
+          [
+            17,
+            5
+          ],
+          [
+            20,
+            5
+          ],
+          [
+            21,
+            5
+          ]
+        ],
+        "keyboardReveal": true
+      },
+      {
+        "slug": "long-division-with-remainder",
+        "width": 320,
+        "publicQuestions": 12,
+        "readableAtViewportCenter": 12,
+        "settingsTested": [
+          [
+            638,
+            4
+          ],
+          [
+            824,
+            8
+          ],
+          [
+            905,
+            6
+          ]
+        ],
+        "keyboardReveal": true
+      },
+      {
+        "slug": "long-division-with-remainder",
+        "width": 390,
+        "publicQuestions": 12,
+        "readableAtViewportCenter": 12,
+        "settingsTested": [
+          [
+            638,
+            4
+          ],
+          [
+            824,
+            8
+          ],
+          [
+            905,
+            6
+          ]
+        ],
+        "keyboardReveal": true
+      },
+      {
+        "slug": "long-division-with-remainder",
+        "width": 430,
+        "publicQuestions": 12,
+        "readableAtViewportCenter": 12,
+        "settingsTested": [
+          [
+            638,
+            4
+          ],
+          [
+            824,
+            8
+          ],
+          [
+            905,
+            6
+          ]
+        ],
+        "keyboardReveal": true
+      },
+      {
+        "slug": "long-division-with-remainder",
+        "width": 768,
+        "publicQuestions": 12,
+        "readableAtViewportCenter": 12,
+        "settingsTested": [
+          [
+            638,
+            4
+          ],
+          [
+            824,
+            8
+          ],
+          [
+            905,
+            6
+          ]
+        ],
+        "keyboardReveal": true
+      },
+      {
+        "slug": "long-division-with-remainder",
+        "width": 1440,
+        "publicQuestions": 12,
+        "readableAtViewportCenter": 12,
+        "settingsTested": [
+          [
+            638,
+            4
+          ],
+          [
+            824,
+            8
+          ],
+          [
+            905,
+            6
+          ]
+        ],
+        "keyboardReveal": true
+      }
+    ],
+    "audits": [
+      {
+        "slug": "fair-division-remainders",
+        "passes": 13,
+        "violations": []
+      },
+      {
+        "slug": "long-division-with-remainder",
+        "passes": 15,
+        "violations": []
+      }
+    ]
+  },
+  "lessonCanonicals": [
+    "https://kitaalef.com/learn/fair-division-remainders",
+    "https://kitaalef.com/learn/long-division-with-remainder"
+  ],
+  "sitemaps": [
+    {
+      "url": "https://kitaalef.com/sitemap.xml",
+      "schema": "siteindex.xsd",
+      "result": "pass"
+    },
+    {
+      "url": "https://kitaalef.com/sitemaps/site.xml",
+      "entries": 25,
+      "result": "pass",
+      "schema": "sitemap.xsd + news + XHTML alternate links"
+    },
+    {
+      "url": "https://kitaalef.com/sitemaps/learning.xml",
+      "entries": 2021,
+      "result": "pass",
+      "schema": "sitemap.xsd + news + XHTML alternate links"
+    },
+    {
+      "url": "https://kitaalef.com/sitemaps/worksheets.xml",
+      "entries": 5667,
+      "result": "pass",
+      "schema": "sitemap.xsd + news + XHTML alternate links"
+    },
+    {
+      "url": "https://kitaalef.com/sitemaps/kindergarten.xml",
+      "entries": 402,
+      "result": "pass",
+      "schema": "sitemap.xsd + news + XHTML alternate links"
+    },
+    {
+      "url": "https://kitaalef.com/sitemaps/teachers.xml",
+      "entries": 7,
+      "result": "pass",
+      "schema": "sitemap.xsd + news + XHTML alternate links"
+    },
+    {
+      "url": "https://kitaalef.com/sitemaps/parents.xml",
+      "entries": 1,
+      "result": "pass",
+      "schema": "sitemap.xsd + news + XHTML alternate links"
+    },
+    {
+      "url": "https://kitaalef.com/sitemaps/students.xml",
+      "entries": 1,
+      "result": "pass",
+      "schema": "sitemap.xsd + news + XHTML alternate links"
+    },
+    {
+      "url": "https://kitaalef.com/sitemaps/exams.xml",
+      "entries": 2,
+      "result": "pass",
+      "schema": "sitemap.xsd + news + XHTML alternate links"
+    },
+    {
+      "url": "https://kitaalef.com/sitemaps/games.xml",
+      "entries": 32,
+      "result": "pass",
+      "schema": "sitemap.xsd + news + XHTML alternate links"
+    },
+    {
+      "url": "https://kitaalef.com/sitemaps/tools.xml",
+      "entries": 272,
+      "result": "pass",
+      "schema": "sitemap.xsd + news + XHTML alternate links"
+    },
+    {
+      "url": "https://kitaalef.com/sitemaps/calendar.xml",
+      "entries": 272,
+      "result": "pass",
+      "schema": "sitemap.xsd + news + XHTML alternate links"
+    },
+    {
+      "url": "https://kitaalef.com/sitemaps/magazine.xml",
+      "entries": 2247,
+      "result": "pass",
+      "schema": "sitemap.xsd + news + XHTML alternate links"
+    },
+    {
+      "url": "https://kitaalef.com/sitemaps/news.xml",
+      "entries": 3,
+      "result": "pass",
+      "schema": "sitemap.xsd + news + XHTML alternate links"
+    },
+    {
+      "url": "https://kitaalef.com/sitemaps/recent-news.xml",
+      "entries": 1,
+      "result": "pass",
+      "schema": "sitemap.xsd + news + XHTML alternate links"
+    },
+    {
+      "url": "https://kitaalef.com/sitemaps/languages.xml",
+      "entries": 6,
+      "result": "pass",
+      "schema": "sitemap.xsd + news + XHTML alternate links"
+    }
+  ],
+  "liveGuestChecks": {
+    "/admin/analytics/search": {
+      "http": 307,
+      "access": "sign-in required"
+    },
+    "/admin/growth": {
+      "http": 307,
+      "access": "sign-in required"
+    },
+    "/admin/growth/export": {
+      "http": 307,
+      "access": "sign-in required"
+    },
+    "/admin/growth/operations": {
+      "http": 307,
+      "access": "sign-in required"
+    },
+    "/admin/growth/previews": {
+      "http": 307,
+      "access": "sign-in required"
+    },
+    "/admin/growth/export?report=previews": {
+      "http": 307,
+      "access": "sign-in required"
+    },
+    "/api/editorial/progress": {
+      "http": 200,
+      "release": "c2a8e62bc875e10b6ada7ea4541995355f09e20d",
+      "privateFieldsAbsent": true
+    },
+    "/api/health": {
+      "http": 200
+    },
+    "/robots.txt": {
+      "http": 200
+    },
+    "/rss/news.xml": {
+      "http": 200,
+      "bodyType": "application/xml; charset=utf-8"
+    },
+    "/rss/magazine.xml": {
+      "http": 200,
+      "bodyType": "application/xml; charset=utf-8"
+    },
+    "googlePropertyFile": {
+      "http": 200,
+      "matchesPublishedVerificationFile": true,
+      "urlIndexing": "unverified"
+    },
+    "indexNowOwnershipFile": {
+      "http": 200,
+      "matchesPublishedVerificationFile": true,
+      "urlIndexing": "unverified"
+    }
+  },
+  "liveLearnerChecks": {
+    "context": "ordinary signed-in learning QA account",
+    "status": {
+      "/admin/growth": {
+        "http": 307,
+        "loginRequired": true
+      },
+      "/admin/growth/export?report=previews": {
+        "http": 307,
+        "loginRequired": true
+      }
+    }
+  },
+  "isolatedRoleChecks": {
+    "roles": {
+      "guest": [
+        307,
+        307
+      ],
+      "classroom": [
+        404,
+        403
+      ],
+      "super": [
+        200,
+        200
+      ]
+    },
+    "widths": [
+      320,
+      390,
+      430,
+      768,
+      1440
+    ],
+    "privateSuppressed": true,
+    "trafficCSV": {
+      "redacted": true,
+      "hiddenDayExcluded": true,
+      "gaps": true,
+      "smallSourceExcluded": true,
+      "noPrivatePaths": true
+    },
+    "trendChecks": {
+      "days": 4,
+      "visible": 2,
+      "empty": 1,
+      "suppressed": 1,
+      "peakDrilldown": true,
+      "partialDayMarked": true
+    },
+    "newsHolds": {
+      "keyboard": true,
+      "groups": 4,
+      "total": 5,
+      "excluded": 3,
+      "rawNotesAbsent": true
+    },
+    "inspectionSections": {
+      "checkedTotals": true,
+      "unknownSeparate": true,
+      "statesIndependent": true,
+      "keyboard": true
+    },
+    "indexingHistory": {
+      "missingProvider": true,
+      "ageWarning": true,
+      "distinguishesUnknownAndZero": true,
+      "rows": 7,
+      "checkedWidths": [
+        320,
+        390,
+        430,
+        768,
+        1440
+      ]
+    },
+    "unavailableGa4HasCheckTimeAndNoCounts": true,
+    "providerAttribution": true
+  },
+  "liveMobileApp": {
+    "mobileWidth": 390,
+    "manifestDisplay": "standalone",
+    "serviceWorkerControlled": true,
+    "offlineFallback": true,
+    "restoredLesson": true,
+    "privateDataAbsentFromCache": true
+  },
+  "verifiedDateModified": "2026-12-12",
+  "before": {
+    "guides": 2238,
+    "lessons": 2020,
+    "worksheets": 5563,
+    "workedExercises": 2313,
+    "detailedExplanations": 1012,
+    "calendarAndInstitutionPages": 271,
+    "games": 31,
+    "toolsAndGames": 301,
+    "calendarPages": 271,
+    "institutions": 56,
+    "healthyNewsSources": 117,
+    "publicPagesExcludingNews": 10412,
+    "reviewedIntents": 824,
+    "reviewedPhrases": 4739
+  },
+  "accepted": {
+    "guides": 2238,
+    "lessons": 2020,
+    "worksheets": 5563,
+    "workedExercises": 2337,
+    "detailedExplanations": 1012,
+    "calendarAndInstitutionPages": 271,
+    "games": 31,
+    "toolsAndGames": 301,
+    "calendarPages": 271,
+    "institutions": 56,
+    "healthyNewsSources": 117,
+    "publicPagesExcludingNews": 10412,
+    "reviewedIntents": 824,
+    "reviewedPhrases": 4739
+  },
+  "remaining": {
+    "guides": 0,
+    "lessons": 0,
+    "worksheets": 0,
+    "toolsAndGames": 0,
+    "games": 0,
+    "calendarPages": 0,
+    "institutions": 0,
+    "healthyNewsSources": 0,
+    "publicPagesExcludingNews": 0,
+    "reviewedIntents": 0,
+    "reviewedPhrases": 0,
+    "workedExercises": 47663,
+    "detailedExplanations": 0,
+    "calendarAndInstitutionPages": 29
+  },
+  "worksheetCoverage": {
+    "eligibleCoverage": {
+      "total": 2548,
+      "satisfied": 1216,
+      "remaining": 1332,
+      "empty": 364
+    },
+    "eligiblePairCount": 637,
+    "minimum": 10,
+    "coveragePolicy": "age-matched-source-v1"
+  },
+  "searchIndexing": "unverified",
+  "newsSourceCheck": {
+    "primarySource": {
+      "key": "press-blogs-loc-gov",
+      "url": "https://blogs.loc.gov/teachers/2026/12/helping-students-investigate-data-and-democracy-with-holleriths-punch-cards-and-census-visualizations/",
+      "title": "Helping Students Investigate Data and Democracy with Hollerith’s Punch Cards and Census Visualizations",
+      "issued": "2026-12-08T16:00:20+00:00",
+      "feedHash": "602e103a76efbd31bfebc9874557ccc4d8b5b8e0c543eff2ef91494f2f0bfd63",
+      "articleHash": "ae14c6acb589b30b84d185df2d8e81110a12488b31d9896f0a6afc9d7a33f6bf"
+    },
+    "before": {
+      "key": "press-blogs-loc-gov",
+      "feed": true,
+      "tier": 0,
+      "match": true,
+      "evidence": false
+    },
+    "after": {
+      "key": "press-blogs-loc-gov",
+      "feed": true,
+      "tier": 2,
+      "match": true,
+      "evidence": true,
+      "excerpts": 4
+    },
+    "scope": "First-party article and feed checked locally. No publication credit."
+  }
+}
