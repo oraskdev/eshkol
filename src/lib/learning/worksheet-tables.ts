@@ -1,6 +1,24 @@
 type ResourceTable = { caption: string; headers: string[]; rows: string[][] };
 
 const tables: Record<string, ResourceTable> = {
+  "bean-height-journal": {
+    caption: "גובה השתילים בסנטימטרים",
+    headers: ["שתיל", "תחילת השבוע", "סוף השבוע"],
+    rows: [
+      ["א", "9", "17"],
+      ["ב", "16", "20"],
+      ["ג", "12", "22"],
+    ],
+  },
+  "three-paper-gliders": {
+    caption: "סימוני ההמראה והנחיתה בסנטימטרים",
+    headers: ["דאון", "המראה", "נחיתה"],
+    rows: [
+      ["כוכב", "0", "42"],
+      ["ענן", "15", "52"],
+      ["שמש", "8", "53"],
+    ],
+  },
   "missing-mosaic-row": {
     caption: "פסיפס בן שלוש שורות. א מציינת אריח ריבועי שווה בגודלו לאחרים.",
     headers: ["שורה", "טור א", "טור ב", "טור ג", "טור ד"],
