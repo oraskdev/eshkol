@@ -368,12 +368,16 @@
 .clock-reading summary:focus-visible { outline: 3px solid currentColor; outline-offset: 3px; }
 .clock-reading bdi { font-weight: 700; font-variant-numeric: tabular-nums; }
 
-.length-explorer fieldset { border: 0; padding: 0; margin: 1rem 0; min-width: 0; }
-.length-explorer legend { font-weight: 700; margin-bottom: .5rem; }
-.length-explorer label { display: inline-flex; align-items: center; justify-content: center; gap: .35rem; min-width: 3.6rem; min-height: 2.8rem; margin-inline-end: .4rem; cursor: pointer; border: 1px solid currentColor; border-radius: .6rem; }
-.length-explorer input[type=radio] { width: 1.1rem; height: 1.1rem; margin: 0; accent-color: #12575c; }
-.length-explorer label:has(:checked) { background: #d9f5ef; color: #103e43; font-weight: 700; }
-.length-explorer label:focus-within, .length-explorer summary:focus-visible { outline: 3px solid currentColor; outline-offset: 2px; }
-.length-explorer svg { display: block; width: min(100%, 30rem); margin: 0 auto; background: #fff; border-radius: .5rem; }
-.length-explorer summary { padding-block: .8rem; font-weight: 700; cursor: pointer; }
-.length-explorer details { margin-bottom: .6rem; }
+:is(.length-explorer, .measure-lab) fieldset { border: 0; padding: 0; margin: 1rem 0; min-width: 0; }
+:is(.length-explorer, .measure-lab) legend { font-weight: 700; margin-bottom: .5rem; }
+:is(.length-explorer, .measure-lab) label { display: inline-flex; align-items: center; justify-content: center; gap: .35rem; min-width: 3.6rem; min-height: 2.8rem; margin-inline-end: .4rem; cursor: pointer; border: 1px solid currentColor; border-radius: .6rem; }
+:is(.length-explorer, .measure-lab) input[type=radio] { width: 1.1rem; height: 1.1rem; margin: 0; accent-color: #12575c; }
+:is(.length-explorer, .measure-lab) label:has(:checked) { background: #d9f5ef; color: #103e43; font-weight: 700; }
+:is(.length-explorer, .measure-lab) label:focus-within, :is(.length-explorer, .measure-lab) summary:focus-visible { outline: 3px solid currentColor; outline-offset: 2px; }
+:is(.length-explorer, .measure-lab) svg { display: block; width: min(100%, 30rem); margin: 0 auto; background: #fff; border-radius: .5rem; }
+:is(.length-explorer, .measure-lab) summary { padding-block: .8rem; font-weight: 700; cursor: pointer; }
+:is(.length-explorer, .measure-lab) details { margin-bottom: .6rem; }
+.measure-lab fieldset { display: flex; flex-wrap: wrap; gap: .5rem; }
+.measure-lab fieldset label { margin: 0; min-width: 3.25rem; }
+.measure-lab svg { display: block; width: min(100%, 21rem); margin-inline: auto; background: white; border-radius: .75rem; }
+.measure-lab details { margin-block: .8rem; }
