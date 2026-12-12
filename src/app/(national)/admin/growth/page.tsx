@@ -6,6 +6,7 @@ import { AnalyticsComparison } from "./AnalyticsComparison";
 import { ProviderStatus } from "./ProviderStatus";
 import { StorageStatus } from "./StorageStatus";
 import { cachedStorageUsage } from "@/lib/storage-usage";
+import { TrafficTrend } from "./TrafficTrend";
 import { growthPeriod, type GrowthSelection } from "@/lib/growth/period";
 import Link from "next/link";
 import { requireZone } from "@/lib/auth/session";
@@ -123,7 +124,6 @@ export default async function GrowthPage({searchParams}:{searchParams:Promise<Gr
   const sortedFunnel=[...stages].sort((a,b)=>b[1].prompt-a[1].prompt);
   const prompts=sortedFunnel.reduce((a,[,v])=>a+v.prompt,0), registered=sortedFunnel.reduce((a,[,v])=>a+v.registered,0);
   const previousTraffic=await visitorStats(days,{since:prior,until:priorUntil});
-  const peak=Math.max(1,...traffic.byDay.map(d=>d.views));
   const guides=published.find(r=>r.channel==="magazine")?._count._all??0;
   const newsTotal=published.find(r=>r.channel==="news")?._count._all??0;
   const gscConfigured=isGscConfigured();
@@ -166,7 +166,7 @@ export default async function GrowthPage({searchParams}:{searchParams:Promise<Gr
       <p className="growth-muted">המלצות מבוססות כללים ונתונים זמינים. הן אינן מבטיחות תנועה או דירוג, ואין שינוי אוטומטי בתוכן מכאן.</p>
     </Panel>
     <Panel id="trends" title="צפיות יומיות לפי המדידה המקומית">
-      {traffic.byDay.length?<><div className="growth-chart" dir="ltr" role="group" aria-label="צפיות יומיות. בחרו יום להצגת הדוח שלו">{traffic.byDay.map(d=><div key={d.day} title={d.day+": "+d.views}><a className="growth-chart-track" aria-label={d.day+" · "+d.views+" צפיות"} href={"/admin/growth?from="+d.day+"&to="+d.day}><i style={{height:100*d.views/peak+"%"}}/></a><small>{traffic.byDay.length<=31?d.day.slice(5):""}</small></div>)}</div><details><summary>טבלת הנתונים המדויקת</summary><div className="growth-table"><table><thead><tr><th>תאריך</th><th>צפיות</th><th>מבקרים יומיים</th></tr></thead><tbody>{traffic.byDay.map(d=><tr key={d.day}><td>{d.day}</td><td>{fmt(d.views)}</td><td>{fmt(d.visitors)}</td></tr>)}</tbody></table></div></details></>:<Empty/>}
+      <TrafficTrend period={period} counts={traffic.byDay} />
       <Link prefetch={false} href="/admin/visitors">לתנועה בזמן אמת, מקורות, מכשירים ומדינות ←</Link>
     </Panel>
     <div className="growth-grid">

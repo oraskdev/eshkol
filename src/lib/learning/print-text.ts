@@ -9,7 +9,15 @@ function wrappedLines(pdf: PDFKit.PDFDocument, value: string, width: number) {
     const lines: string[] = [];
     let line = "";
     // A sequence of spaces inside an example string is part of its input.
-    for (const part of paragraph.trim().match(/\S+|\s+/g) ?? []) {
+    // Keep equations on one line when they fit. Strip temporary isolates before
+    // measuring or writing ActualText. Visual direction is applied after wrapping.
+    const chunks = isolateMath(paragraph.trim()).match(/(?:\u2066[^\u2069]*\u2069|[^\s\u2066])+|\s+/gu) ?? [];
+    const parts = chunks.flatMap(chunk => {
+      if (!chunk.includes("\u2066")) return [chunk];
+      const raw = chunk.replace(/[\u2066\u2069]/gu, "");
+      return pdf.widthOfString(raw) <= width ? [raw] : raw.match(/\S+|\s+/g) ?? [];
+    });
+    for (const part of parts) {
       if (/\S/u.test(part) && line && pdf.widthOfString(line + part) > width) {
         lines.push(line.trimEnd());
         line = "";

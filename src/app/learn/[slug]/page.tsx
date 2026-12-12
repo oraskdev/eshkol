@@ -1,3 +1,4 @@
+import { FractionGroups } from "@/components/learning/FractionGroups";
 import { FractionLines } from "@/components/learning/FractionLines";
 import { TimeIntervals } from "@/components/learning/TimeIntervals";
 import { MeasureLab } from "@/components/learning/MeasureLab";
@@ -95,6 +96,9 @@ export default async function ResourcePage({ params }: Props) {
         </section>
         {(r.slug === "fraction-benchmark" || r.slug === "equivalent-fractions-number-line") && (
           <FractionLines key={r.slug} compare={r.slug === "fraction-benchmark"} />
+        )}
+        {(r.slug === "whole-from-unit-fraction" || r.slug === "fraction-of-a-set-counters") && (
+          <FractionGroups key={r.slug} inverse={r.slug === "whole-from-unit-fraction"} />
         )}
         <AreaModel slug={r.slug} />
         <ClockReading slug={r.slug} />
