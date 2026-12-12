@@ -110,3 +110,36 @@ it("rejects missing, reversed and impossible directory dates", () => {
     expect(findCalendarPeriods([calendar], "", start, end)).toEqual({ invalidDate: true, results: [] });
   }
 });
+
+it("returns exact unlisted runs before, between and after overlapping events", () => {
+  const window = calendarWindow([
+    ["B", "2028-03-03", "2028-03-03"],
+    ["A", "2028-02-27", "2028-02-28"],
+    ["part", "2028-02-27", "2028-02-27"],
+    ["C", "2028-03-04", "2028-03-04"],
+  ], "2028-02-26", "2028-03-05")!;
+  expect(window.gaps).toEqual([
+    { start: "2028-02-26", end: "2028-02-26" },
+    { start: "2028-02-29", end: "2028-03-02" },
+    { start: "2028-03-05", end: "2028-03-05" },
+  ]);
+  expect(window.covered).toBe(4);
+  expect(calendarWindow([], "2026-12-31", "2027-01-02")?.gaps)
+    .toEqual([{ start: "2026-12-31", end: "2027-01-02" }]);
+  expect(calendarWindow(calendar.dates, "2028-02-28", "2028-02-29")?.gaps).toEqual([]);
+});
+
+it("partitions every published calendar window into listed and unlisted days", () => {
+  for (const { dates } of calendars) {
+    const window = calendarWindow(dates, "2026-12-01", "2027-01-31")!;
+    let listed = 0;
+    for (let i = 0; i < window.days; i++) {
+      const day = new Date(Date.UTC(2026, 11, i + 1)).toISOString().slice(0, 10);
+      const active = dates.some(([, start, end]) => start <= day && day <= end);
+      if (active) listed++;
+      const gaps = window.gaps.filter(g => g.start <= day && day <= g.end);
+      if (gaps.length !== Number(!active)) throw new Error("Unexpected gap on " + day);
+    }
+    expect(window.covered).toBe(listed);
+  }
+});

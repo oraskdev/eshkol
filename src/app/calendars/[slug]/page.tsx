@@ -77,6 +77,19 @@ export default async function Page({ params, searchParams }: Props) {
                 {end !== start && <>{" – "}<time dateTime={end}>{formatted(end, t.locale)}</time></>}
               </li>
             )}</ul> : <p>{t("אין מועדים רשומים בטווח שנבחר.")}</p>}
+            {range.gaps.length > 0 && <details className="calendar-gaps">
+              <summary>{t("ימים ללא מועד רשום בלוח זה")} ({range.days - range.covered})</summary>
+              <p>{t("הלוח מציג מועדים נבחרים בלבד. ייתכנו לימודים או בחינות גם בימים האלה.")}</p>
+              <p>{t("בחרו תקופה כדי לבדוק אותה בכל הלוחות.")}</p>
+              <ul>{range.gaps.map(({ start, end }) => (
+                <li key={start}>
+                  <Link prefetch={false} href={directory + "?on=" + start + "&through=" + end + "#calendar-directory"}>
+                    <time dateTime={start}>{formatted(start, t.locale)}</time>
+                    {start !== end && <>{" – "}<time dateTime={end}>{formatted(end, t.locale)}</time></>}
+                  </Link>
+                </li>
+              ))}</ul>
+            </details>}
             <Link href={calendarPath + "?on=" + day + "#calendar-outlook"}>{t("הצגת יום ההתחלה בלבד")}</Link>
           </div> : <>
           {active.length > 0 && <div>
@@ -110,8 +123,8 @@ export default async function Page({ params, searchParams }: Props) {
             <tr>
               <th>{t("מועד")}</th>
               <th>{t("התחלה")}</th>
-              <th>{t("סיום")}</th>
-              <th scope="col">{t("ימים קלנדריים")}</th>
+              <th>{t.locale === "ru" ? t("סוף התקופה") : t("סיום")}</th>
+              <th scope="col" aria-label={t("ימים קלנדריים")}>{t.locale === "ru" ? t("מספר ימים") : t("ימים קלנדריים")}</th>
             </tr>
           </thead>
           <tbody>

@@ -1,5 +1,17 @@
 // UTC date of the most recent substantive learning resource edit, retained across builds.
 export const measurementRevisions: Readonly<Partial<Record<string, string>>> = {
+  "/calendars/york-university-undergraduate-exams-2026-27": "2026-12-12",
+  "/calendars/waterloo-quest-and-online-exams-2026-27": "2026-12-12",
+  "/calendars/virginia-tech-winter-session-2026-27": "2026-12-12",
+  "/calendars/florida-one-uf-graduation-2026-27": "2026-12-12",
+  "/calendars/kansas-credit-options-stop-days-2026-27": "2026-12-12",
+  "/calendars/texas-am-reading-and-preregistration-2026-27": "2026-12-12",
+  "/calendars/texas-tech-residence-moves-2026-27": "2026-12-12",
+  "/calendars/princeton-independent-work-and-majors-2026-27": "2026-12-12",
+  "/calendars/smith-college-workday-interterm-2026-27": "2026-12-12",
+  "/calendars/boston-college-half-term-courses-2026-27": "2026-12-12",
+  "/calendars/carnegie-mellon-heinz-mini-courses-2026-27": "2026-12-12",
+  "/calendars/oregon-winter-waitlist-and-transcripts-2026-27": "2026-12-12",
   "/calendars/ucsd-quarter-openings-2026-27": "2026-12-12",
   "/calendars/uci-grade-and-transcript-dates-2026-27": "2026-12-12",
   "/calendars/uva-reading-and-january-term-2026-27": "2026-12-12",
