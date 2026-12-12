@@ -1,3 +1,4 @@
+import { LengthExplorer } from "@/components/learning/LengthExplorer";
 import { ClockReading } from "@/components/learning/ClockReading";
 import { scaledGraph } from "@/lib/learning/scaled-graphs";
 import { ScaledGraph } from "@/components/learning/ScaledGraph";
@@ -91,6 +92,9 @@ export default async function ResourcePage({ params }: Props) {
         </section>
         <AreaModel slug={r.slug} />
         <ClockReading slug={r.slug} />
+        {(r.slug === "grade-one-repeat-a-length-unit" || r.slug === "offset-ruler-length") && (
+          <LengthExplorer key={r.slug} ruler={r.slug === "offset-ruler-length"} />
+        )}
         <PerimeterModel slug={r.slug} />
         {graph && <ScaledGraph graph={graph} />}
         <p>{t("קובץ ה־PDF נועד להדפסה על דף A4 וכולל עמוד הנחיות.")}</p>
