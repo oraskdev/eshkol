@@ -1,0 +1,1180 @@
+{
+  "verifiedAt": "2026-12-12T09:21:35.300699+00:00",
+  "deployment": {
+    "id": "dep-dcegrvp5efls738qha30",
+    "finishedAt": "2026-12-12T09:20:35.984689Z",
+    "status": "live",
+    "release": "bc9f53cde8691c56a295d7939660a7326a7e532d"
+  },
+  "merge": "https://github.com/oraskdev/eshkol/pull/401",
+  "CI": "https://github.com/oraskdev/eshkol/actions/runs/48955624887/job/150572809055",
+  "handoffCI": "https://github.com/oraskdev/eshkol/actions/runs/48954396950/job/150568861624",
+  "unitTests": 1212,
+  "source": "https://corestandards.org/wp-content/uploads/2023/09/Math_Standards1.pdf",
+  "standards": [
+    "4.OA.B.4"
+  ],
+  "sourceSha256": "2d28ded26c7394f55525550e32bb96786da2e9a3276ccca8873e80ebcdebab11",
+  "answerDigests": {
+    "sieve-primes-to-fifty": [
+      "aa6bd9411e83d8d9c0443f99558833c5eb088aee548ce82334c6f821af4d2acb",
+      "911c11fa4d72d3e947632fff04adb1c559bee9593fe906b80c7a0de313b8961e",
+      "e6ede97c15fe013e8b3f7ccc6c6d5fb2bbd992b781bf43c1f5f52f73d6f760b7",
+      "bd1f9c0c21dca16eaf21a7dc8178462485a85d1f0e58ec019c2f737cc5939839",
+      "f4155c6d8776b375ab4799dffc2a785830200edf170eeb35c8a8d77164670563",
+      "312e44b904756f22013a573d66b0b88c4d807a2e6ef0cdbab5dd8d6da1159df1",
+      "cf12bd309bfadb0af490634d6dbaedffdc2fd200b85b84f0b009dbaff1644922",
+      "7b6055a9155fdcf03e52b18d8c4e852c0866f085cac9dce9c5cfbe47ac2d3503",
+      "5d787b67c7dc4f3ba12ea3493064b09c30c37d6f9f6b7c8ffa9f94c440b90ca3",
+      "7c7fb014a547568e4a72fbd019436208b5132c7d4105b040e48c0d4f818e108e",
+      "50c3199eda9511c5945e5f5fab1808238bcacf1af6d8a54fec9b99259831a95c",
+      "67f50bb7caac0eeba0966843f35f3eccf78a377eb11a1e85e7eec5949b950ed8"
+    ],
+    "prime-factor-tree": [
+      "02ae0ab7d8890d550b88e11f30df8724343cb98e5c6fa0a1e8a60d6660f6aabb",
+      "868a071c1cbde502936d6315dd83ccf4abb6034a0b0bfaf3a7ccd86179d30360",
+      "403fefbf58d8850a8a4ec721776c7cc620a0f9ef3c9e60374f7f74b609d79259",
+      "26747215303f0e260a9fab4d8c84b1291842d414414d443170345af7185f85ce",
+      "5d11f8f0e40c6318e70d097d90b2fec05424d2f0a2cfcb09cc240fdf0480427a",
+      "f6346bce9e4807b5879ae83dbcd7d234fcba11a8bc477ad7763ef507817e0677",
+      "800bdfd35348f87b4de232fedb4120e9885c61a0877c78544ac7d9b054686096",
+      "f30677f4eaf8fb8c073217cb4dec4ce17c713404e2841c5977eeed59ed6039d2",
+      "f72ecd26eed2ec1fea3926f1317f4fe05083d1f95756eb1297d5a7a5672d55cc",
+      "6480b7c2b74c9e669c741d97bd629fce76e6eb78dfcd38622f8385da1c1627f6",
+      "04898bebcb9ed8093552816c2203c856f3002bce4ecec3642f1da8235672c9b7",
+      "5e95f35e9f8ae14f866c88cd6904fd6b794791ff8a8f087bd1dfb98b3531ea27"
+    ]
+  },
+  "authenticatedPrints": [
+    {
+      "url": "https://kitaalef.com/learn/sieve-primes-to-fifty",
+      "equationsInVisualOrder": [
+        "6×6=36",
+        "29",
+        "31",
+        "47"
+      ],
+      "authenticatedServerGrading": true,
+      "pages": 8,
+      "printBounds": [
+        {
+          "page": 1,
+          "lastBodyTextPt": 598.5,
+          "allWordsInsideA4": true
+        },
+        {
+          "page": 2,
+          "lastBodyTextPt": 529.6,
+          "allWordsInsideA4": true
+        },
+        {
+          "page": 3,
+          "lastBodyTextPt": 600.6,
+          "allWordsInsideA4": true
+        },
+        {
+          "page": 4,
+          "lastBodyTextPt": 600.6,
+          "allWordsInsideA4": true
+        },
+        {
+          "page": 5,
+          "lastBodyTextPt": 600.6,
+          "allWordsInsideA4": true
+        },
+        {
+          "page": 6,
+          "lastBodyTextPt": 630.3,
+          "allWordsInsideA4": true
+        },
+        {
+          "page": 7,
+          "lastBodyTextPt": 630.3,
+          "allWordsInsideA4": true
+        },
+        {
+          "page": 8,
+          "lastBodyTextPt": 630.3,
+          "allWordsInsideA4": true
+        }
+      ],
+      "watermarkOpacity": 0.09,
+      "watermarkRegionDifference": 2.449,
+      "verifiedPrompts": 12,
+      "verifiedSolutions": 12,
+      "anonymousDownload": 401,
+      "anonymousSignedURL": 401,
+      "firstPageWebpDifference": 1.734,
+      "pdfSHA256": "8aedf55f58e29be380eb869eff9674c15e3d5d7127494d874fe142f0b98f6989",
+      "previewSHA256": "683ae587afd58579adcb11f2f3f2534729aeaef537943fccb2284ba971ed38de"
+    },
+    {
+      "url": "https://kitaalef.com/learn/prime-factor-tree",
+      "equationsInVisualOrder": [
+        "360=36×10",
+        "6×6",
+        "2×2×3×7"
+      ],
+      "authenticatedServerGrading": true,
+      "pages": 8,
+      "printBounds": [
+        {
+          "page": 1,
+          "lastBodyTextPt": 598.5,
+          "allWordsInsideA4": true
+        },
+        {
+          "page": 2,
+          "lastBodyTextPt": 529.6,
+          "allWordsInsideA4": true
+        },
+        {
+          "page": 3,
+          "lastBodyTextPt": 600.6,
+          "allWordsInsideA4": true
+        },
+        {
+          "page": 4,
+          "lastBodyTextPt": 600.6,
+          "allWordsInsideA4": true
+        },
+        {
+          "page": 5,
+          "lastBodyTextPt": 616.9,
+          "allWordsInsideA4": true
+        },
+        {
+          "page": 6,
+          "lastBodyTextPt": 630.3,
+          "allWordsInsideA4": true
+        },
+        {
+          "page": 7,
+          "lastBodyTextPt": 630.3,
+          "allWordsInsideA4": true
+        },
+        {
+          "page": 8,
+          "lastBodyTextPt": 630.3,
+          "allWordsInsideA4": true
+        }
+      ],
+      "watermarkOpacity": 0.09,
+      "watermarkRegionDifference": 2.518,
+      "verifiedPrompts": 12,
+      "verifiedSolutions": 12,
+      "anonymousDownload": 401,
+      "anonymousSignedURL": 401,
+      "firstPageWebpDifference": 1.802,
+      "pdfSHA256": "931ed91b6b06b700ea61800cc2c3d550102ce8185d9b4f8c935205de8e1a922d",
+      "previewSHA256": "b3ca352da93dff6ec5dd7d4d3669eb3857988e8e0d0452d75701bca49bb58818"
+    }
+  ],
+  "footerQRCodes": [
+    {
+      "url": "https://kitaalef.com/learn/prime-factor-tree",
+      "page": 1
+    },
+    {
+      "url": "https://kitaalef.com/learn/prime-factor-tree",
+      "page": 2
+    },
+    {
+      "url": "https://kitaalef.com/learn/prime-factor-tree",
+      "page": 3
+    },
+    {
+      "url": "https://kitaalef.com/learn/prime-factor-tree",
+      "page": 4
+    },
+    {
+      "url": "https://kitaalef.com/learn/prime-factor-tree",
+      "page": 5
+    },
+    {
+      "url": "https://kitaalef.com/learn/prime-factor-tree",
+      "page": 6
+    },
+    {
+      "url": "https://kitaalef.com/learn/prime-factor-tree",
+      "page": 7
+    },
+    {
+      "url": "https://kitaalef.com/learn/prime-factor-tree",
+      "page": 8
+    },
+    {
+      "url": "https://kitaalef.com/learn/sieve-primes-to-fifty",
+      "page": 1
+    },
+    {
+      "url": "https://kitaalef.com/learn/sieve-primes-to-fifty",
+      "page": 2
+    },
+    {
+      "url": "https://kitaalef.com/learn/sieve-primes-to-fifty",
+      "page": 3
+    },
+    {
+      "url": "https://kitaalef.com/learn/sieve-primes-to-fifty",
+      "page": 4
+    },
+    {
+      "url": "https://kitaalef.com/learn/sieve-primes-to-fifty",
+      "page": 5
+    },
+    {
+      "url": "https://kitaalef.com/learn/sieve-primes-to-fifty",
+      "page": 6
+    },
+    {
+      "url": "https://kitaalef.com/learn/sieve-primes-to-fifty",
+      "page": 7
+    },
+    {
+      "url": "https://kitaalef.com/learn/sieve-primes-to-fifty",
+      "page": 8
+    }
+  ],
+  "liveUserInterface": {
+    "checks": [
+      {
+        "slug": "sieve-primes-to-fifty",
+        "width": 320,
+        "publicQuestions": 12,
+        "readableAtViewportCenter": 12,
+        "settingsTested": [
+          [
+            2,
+            [
+              2,
+              3,
+              5,
+              7,
+              9,
+              11,
+              13,
+              15,
+              17,
+              19,
+              21,
+              23,
+              25,
+              27,
+              29,
+              31,
+              33,
+              35,
+              37,
+              39,
+              41,
+              43,
+              45,
+              47,
+              49
+            ]
+          ],
+          [
+            3,
+            [
+              2,
+              3,
+              5,
+              7,
+              11,
+              13,
+              17,
+              19,
+              23,
+              25,
+              29,
+              31,
+              35,
+              37,
+              41,
+              43,
+              47,
+              49
+            ]
+          ],
+          [
+            5,
+            [
+              2,
+              3,
+              5,
+              7,
+              11,
+              13,
+              17,
+              19,
+              23,
+              29,
+              31,
+              37,
+              41,
+              43,
+              47,
+              49
+            ]
+          ],
+          [
+            7,
+            [
+              2,
+              3,
+              5,
+              7,
+              11,
+              13,
+              17,
+              19,
+              23,
+              29,
+              31,
+              37,
+              41,
+              43,
+              47
+            ]
+          ]
+        ],
+        "keyboardReveal": true
+      },
+      {
+        "slug": "sieve-primes-to-fifty",
+        "width": 390,
+        "publicQuestions": 12,
+        "readableAtViewportCenter": 12,
+        "settingsTested": [
+          [
+            2,
+            [
+              2,
+              3,
+              5,
+              7,
+              9,
+              11,
+              13,
+              15,
+              17,
+              19,
+              21,
+              23,
+              25,
+              27,
+              29,
+              31,
+              33,
+              35,
+              37,
+              39,
+              41,
+              43,
+              45,
+              47,
+              49
+            ]
+          ],
+          [
+            3,
+            [
+              2,
+              3,
+              5,
+              7,
+              11,
+              13,
+              17,
+              19,
+              23,
+              25,
+              29,
+              31,
+              35,
+              37,
+              41,
+              43,
+              47,
+              49
+            ]
+          ],
+          [
+            5,
+            [
+              2,
+              3,
+              5,
+              7,
+              11,
+              13,
+              17,
+              19,
+              23,
+              29,
+              31,
+              37,
+              41,
+              43,
+              47,
+              49
+            ]
+          ],
+          [
+            7,
+            [
+              2,
+              3,
+              5,
+              7,
+              11,
+              13,
+              17,
+              19,
+              23,
+              29,
+              31,
+              37,
+              41,
+              43,
+              47
+            ]
+          ]
+        ],
+        "keyboardReveal": true
+      },
+      {
+        "slug": "sieve-primes-to-fifty",
+        "width": 430,
+        "publicQuestions": 12,
+        "readableAtViewportCenter": 12,
+        "settingsTested": [
+          [
+            2,
+            [
+              2,
+              3,
+              5,
+              7,
+              9,
+              11,
+              13,
+              15,
+              17,
+              19,
+              21,
+              23,
+              25,
+              27,
+              29,
+              31,
+              33,
+              35,
+              37,
+              39,
+              41,
+              43,
+              45,
+              47,
+              49
+            ]
+          ],
+          [
+            3,
+            [
+              2,
+              3,
+              5,
+              7,
+              11,
+              13,
+              17,
+              19,
+              23,
+              25,
+              29,
+              31,
+              35,
+              37,
+              41,
+              43,
+              47,
+              49
+            ]
+          ],
+          [
+            5,
+            [
+              2,
+              3,
+              5,
+              7,
+              11,
+              13,
+              17,
+              19,
+              23,
+              29,
+              31,
+              37,
+              41,
+              43,
+              47,
+              49
+            ]
+          ],
+          [
+            7,
+            [
+              2,
+              3,
+              5,
+              7,
+              11,
+              13,
+              17,
+              19,
+              23,
+              29,
+              31,
+              37,
+              41,
+              43,
+              47
+            ]
+          ]
+        ],
+        "keyboardReveal": true
+      },
+      {
+        "slug": "sieve-primes-to-fifty",
+        "width": 768,
+        "publicQuestions": 12,
+        "readableAtViewportCenter": 12,
+        "settingsTested": [
+          [
+            2,
+            [
+              2,
+              3,
+              5,
+              7,
+              9,
+              11,
+              13,
+              15,
+              17,
+              19,
+              21,
+              23,
+              25,
+              27,
+              29,
+              31,
+              33,
+              35,
+              37,
+              39,
+              41,
+              43,
+              45,
+              47,
+              49
+            ]
+          ],
+          [
+            3,
+            [
+              2,
+              3,
+              5,
+              7,
+              11,
+              13,
+              17,
+              19,
+              23,
+              25,
+              29,
+              31,
+              35,
+              37,
+              41,
+              43,
+              47,
+              49
+            ]
+          ],
+          [
+            5,
+            [
+              2,
+              3,
+              5,
+              7,
+              11,
+              13,
+              17,
+              19,
+              23,
+              29,
+              31,
+              37,
+              41,
+              43,
+              47,
+              49
+            ]
+          ],
+          [
+            7,
+            [
+              2,
+              3,
+              5,
+              7,
+              11,
+              13,
+              17,
+              19,
+              23,
+              29,
+              31,
+              37,
+              41,
+              43,
+              47
+            ]
+          ]
+        ],
+        "keyboardReveal": true
+      },
+      {
+        "slug": "sieve-primes-to-fifty",
+        "width": 1440,
+        "publicQuestions": 12,
+        "readableAtViewportCenter": 12,
+        "settingsTested": [
+          [
+            2,
+            [
+              2,
+              3,
+              5,
+              7,
+              9,
+              11,
+              13,
+              15,
+              17,
+              19,
+              21,
+              23,
+              25,
+              27,
+              29,
+              31,
+              33,
+              35,
+              37,
+              39,
+              41,
+              43,
+              45,
+              47,
+              49
+            ]
+          ],
+          [
+            3,
+            [
+              2,
+              3,
+              5,
+              7,
+              11,
+              13,
+              17,
+              19,
+              23,
+              25,
+              29,
+              31,
+              35,
+              37,
+              41,
+              43,
+              47,
+              49
+            ]
+          ],
+          [
+            5,
+            [
+              2,
+              3,
+              5,
+              7,
+              11,
+              13,
+              17,
+              19,
+              23,
+              29,
+              31,
+              37,
+              41,
+              43,
+              47,
+              49
+            ]
+          ],
+          [
+            7,
+            [
+              2,
+              3,
+              5,
+              7,
+              11,
+              13,
+              17,
+              19,
+              23,
+              29,
+              31,
+              37,
+              41,
+              43,
+              47
+            ]
+          ]
+        ],
+        "keyboardReveal": true
+      },
+      {
+        "slug": "prime-factor-tree",
+        "width": 320,
+        "publicQuestions": 12,
+        "readableAtViewportCenter": 12,
+        "settingsTested": [
+          [
+            28,
+            "2 × 2 × 7"
+          ],
+          [
+            45,
+            "3 × 3 × 5"
+          ],
+          [
+            72,
+            "2 × 2 × 2 × 3 × 3"
+          ]
+        ],
+        "keyboardReveal": true
+      },
+      {
+        "slug": "prime-factor-tree",
+        "width": 390,
+        "publicQuestions": 12,
+        "readableAtViewportCenter": 12,
+        "settingsTested": [
+          [
+            28,
+            "2 × 2 × 7"
+          ],
+          [
+            45,
+            "3 × 3 × 5"
+          ],
+          [
+            72,
+            "2 × 2 × 2 × 3 × 3"
+          ]
+        ],
+        "keyboardReveal": true
+      },
+      {
+        "slug": "prime-factor-tree",
+        "width": 430,
+        "publicQuestions": 12,
+        "readableAtViewportCenter": 12,
+        "settingsTested": [
+          [
+            28,
+            "2 × 2 × 7"
+          ],
+          [
+            45,
+            "3 × 3 × 5"
+          ],
+          [
+            72,
+            "2 × 2 × 2 × 3 × 3"
+          ]
+        ],
+        "keyboardReveal": true
+      },
+      {
+        "slug": "prime-factor-tree",
+        "width": 768,
+        "publicQuestions": 12,
+        "readableAtViewportCenter": 12,
+        "settingsTested": [
+          [
+            28,
+            "2 × 2 × 7"
+          ],
+          [
+            45,
+            "3 × 3 × 5"
+          ],
+          [
+            72,
+            "2 × 2 × 2 × 3 × 3"
+          ]
+        ],
+        "keyboardReveal": true
+      },
+      {
+        "slug": "prime-factor-tree",
+        "width": 1440,
+        "publicQuestions": 12,
+        "readableAtViewportCenter": 12,
+        "settingsTested": [
+          [
+            28,
+            "2 × 2 × 7"
+          ],
+          [
+            45,
+            "3 × 3 × 5"
+          ],
+          [
+            72,
+            "2 × 2 × 2 × 3 × 3"
+          ]
+        ],
+        "keyboardReveal": true
+      }
+    ],
+    "audits": [
+      {
+        "slug": "sieve-primes-to-fifty",
+        "passes": 13,
+        "violations": []
+      },
+      {
+        "slug": "prime-factor-tree",
+        "passes": 13,
+        "violations": []
+      }
+    ]
+  },
+  "lessonCanonicals": [
+    "https://kitaalef.com/learn/sieve-primes-to-fifty",
+    "https://kitaalef.com/learn/prime-factor-tree"
+  ],
+  "sitemaps": [
+    {
+      "url": "https://kitaalef.com/sitemap.xml",
+      "schema": "siteindex.xsd",
+      "result": "pass"
+    },
+    {
+      "url": "https://kitaalef.com/sitemaps/site.xml",
+      "entries": 25,
+      "result": "pass",
+      "schema": "sitemap.xsd + news + XHTML alternate links"
+    },
+    {
+      "url": "https://kitaalef.com/sitemaps/learning.xml",
+      "entries": 2021,
+      "result": "pass",
+      "schema": "sitemap.xsd + news + XHTML alternate links"
+    },
+    {
+      "url": "https://kitaalef.com/sitemaps/worksheets.xml",
+      "entries": 5667,
+      "result": "pass",
+      "schema": "sitemap.xsd + news + XHTML alternate links"
+    },
+    {
+      "url": "https://kitaalef.com/sitemaps/kindergarten.xml",
+      "entries": 402,
+      "result": "pass",
+      "schema": "sitemap.xsd + news + XHTML alternate links"
+    },
+    {
+      "url": "https://kitaalef.com/sitemaps/teachers.xml",
+      "entries": 7,
+      "result": "pass",
+      "schema": "sitemap.xsd + news + XHTML alternate links"
+    },
+    {
+      "url": "https://kitaalef.com/sitemaps/parents.xml",
+      "entries": 1,
+      "result": "pass",
+      "schema": "sitemap.xsd + news + XHTML alternate links"
+    },
+    {
+      "url": "https://kitaalef.com/sitemaps/students.xml",
+      "entries": 1,
+      "result": "pass",
+      "schema": "sitemap.xsd + news + XHTML alternate links"
+    },
+    {
+      "url": "https://kitaalef.com/sitemaps/exams.xml",
+      "entries": 2,
+      "result": "pass",
+      "schema": "sitemap.xsd + news + XHTML alternate links"
+    },
+    {
+      "url": "https://kitaalef.com/sitemaps/games.xml",
+      "entries": 32,
+      "result": "pass",
+      "schema": "sitemap.xsd + news + XHTML alternate links"
+    },
+    {
+      "url": "https://kitaalef.com/sitemaps/tools.xml",
+      "entries": 272,
+      "result": "pass",
+      "schema": "sitemap.xsd + news + XHTML alternate links"
+    },
+    {
+      "url": "https://kitaalef.com/sitemaps/calendar.xml",
+      "entries": 272,
+      "result": "pass",
+      "schema": "sitemap.xsd + news + XHTML alternate links"
+    },
+    {
+      "url": "https://kitaalef.com/sitemaps/magazine.xml",
+      "entries": 2247,
+      "result": "pass",
+      "schema": "sitemap.xsd + news + XHTML alternate links"
+    },
+    {
+      "url": "https://kitaalef.com/sitemaps/news.xml",
+      "entries": 3,
+      "result": "pass",
+      "schema": "sitemap.xsd + news + XHTML alternate links"
+    },
+    {
+      "url": "https://kitaalef.com/sitemaps/recent-news.xml",
+      "entries": 1,
+      "result": "pass",
+      "schema": "sitemap.xsd + news + XHTML alternate links"
+    },
+    {
+      "url": "https://kitaalef.com/sitemaps/languages.xml",
+      "entries": 6,
+      "result": "pass",
+      "schema": "sitemap.xsd + news + XHTML alternate links"
+    }
+  ],
+  "liveGuestChecks": {
+    "/admin/analytics/search": {
+      "http": 307,
+      "access": "sign-in required"
+    },
+    "/admin/growth": {
+      "http": 307,
+      "access": "sign-in required"
+    },
+    "/admin/growth/export": {
+      "http": 307,
+      "access": "sign-in required"
+    },
+    "/admin/growth/operations": {
+      "http": 307,
+      "access": "sign-in required"
+    },
+    "/admin/growth/previews": {
+      "http": 307,
+      "access": "sign-in required"
+    },
+    "/admin/growth/export?report=previews": {
+      "http": 307,
+      "access": "sign-in required"
+    },
+    "/api/editorial/progress": {
+      "http": 200,
+      "release": "bc9f53cde8691c56a295d7939660a7326a7e532d",
+      "privateFieldsAbsent": true
+    },
+    "/api/health": {
+      "http": 200
+    },
+    "/robots.txt": {
+      "http": 200
+    },
+    "/rss/news.xml": {
+      "http": 200,
+      "bodyType": "application/xml; charset=utf-8"
+    },
+    "/rss/magazine.xml": {
+      "http": 200,
+      "bodyType": "application/xml; charset=utf-8"
+    },
+    "googlePropertyFile": {
+      "http": 200,
+      "matchesPublishedVerificationFile": true,
+      "urlIndexing": "unverified"
+    },
+    "indexNowOwnershipFile": {
+      "http": 200,
+      "matchesPublishedVerificationFile": true,
+      "urlIndexing": "unverified"
+    }
+  },
+  "liveLearnerChecks": {
+    "context": "ordinary signed-in learning QA account",
+    "status": {
+      "/admin/growth": {
+        "http": 307,
+        "loginRequired": true
+      },
+      "/admin/growth/export?report=previews": {
+        "http": 307,
+        "loginRequired": true
+      }
+    }
+  },
+  "isolatedRoleChecks": {
+    "roles": {
+      "guest": [
+        307,
+        307
+      ],
+      "classroom": [
+        404,
+        403
+      ],
+      "super": [
+        200,
+        200
+      ]
+    },
+    "widths": [
+      320,
+      390,
+      430,
+      768,
+      1440
+    ],
+    "privateSuppressed": true,
+    "trafficCSV": {
+      "redacted": true,
+      "hiddenDayExcluded": true,
+      "gaps": true,
+      "smallSourceExcluded": true,
+      "noPrivatePaths": true
+    },
+    "trendChecks": {
+      "days": 4,
+      "visible": 2,
+      "empty": 1,
+      "suppressed": 1,
+      "peakDrilldown": true,
+      "partialDayMarked": true
+    },
+    "newsHolds": {
+      "keyboard": true,
+      "groups": 7,
+      "total": 9,
+      "excluded": 3,
+      "rawNotesAbsent": true
+    },
+    "inspectionSections": {
+      "checkedTotals": true,
+      "unknownSeparate": true,
+      "statesIndependent": true,
+      "keyboard": true
+    },
+    "indexingHistory": {
+      "missingProvider": true,
+      "ageWarning": true,
+      "distinguishesUnknownAndZero": true,
+      "rows": 7,
+      "checkedWidths": [
+        320,
+        390,
+        430,
+        768,
+        1440
+      ]
+    },
+    "unavailableGa4HasCheckTimeAndNoCounts": true,
+    "providerAttribution": true
+  },
+  "liveMobileApp": {
+    "mobileWidth": 390,
+    "manifestDisplay": "standalone",
+    "serviceWorkerControlled": true,
+    "offlineFallback": true,
+    "restoredLesson": true,
+    "privateDataAbsentFromCache": true
+  },
+  "verifiedDateModified": "2026-12-12",
+  "before": {
+    "guides": 2238,
+    "lessons": 2020,
+    "worksheets": 5563,
+    "workedExercises": 2337,
+    "detailedExplanations": 1012,
+    "calendarAndInstitutionPages": 271,
+    "games": 31,
+    "toolsAndGames": 301,
+    "calendarPages": 271,
+    "institutions": 56,
+    "healthyNewsSources": 117,
+    "publicPagesExcludingNews": 10412,
+    "reviewedIntents": 824,
+    "reviewedPhrases": 4739
+  },
+  "accepted": {
+    "guides": 2238,
+    "lessons": 2020,
+    "worksheets": 5563,
+    "workedExercises": 2361,
+    "detailedExplanations": 1012,
+    "calendarAndInstitutionPages": 271,
+    "games": 31,
+    "toolsAndGames": 301,
+    "calendarPages": 271,
+    "institutions": 56,
+    "healthyNewsSources": 117,
+    "publicPagesExcludingNews": 10412,
+    "reviewedIntents": 824,
+    "reviewedPhrases": 4739
+  },
+  "remaining": {
+    "guides": 0,
+    "lessons": 0,
+    "worksheets": 0,
+    "toolsAndGames": 0,
+    "games": 0,
+    "calendarPages": 0,
+    "institutions": 0,
+    "healthyNewsSources": 0,
+    "publicPagesExcludingNews": 0,
+    "reviewedIntents": 0,
+    "reviewedPhrases": 0,
+    "workedExercises": 47639,
+    "detailedExplanations": 0,
+    "calendarAndInstitutionPages": 29
+  },
+  "worksheetCoverage": {
+    "eligibleCoverage": {
+      "total": 2548,
+      "satisfied": 1216,
+      "remaining": 1332,
+      "empty": 364
+    },
+    "eligiblePairCount": 637,
+    "minimum": 10,
+    "coveragePolicy": "age-matched-source-v1"
+  },
+  "searchIndexing": "unverified"
+}
