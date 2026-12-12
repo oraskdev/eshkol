@@ -1,0 +1,790 @@
+{
+  "verifiedAt": "2026-12-12T06:22:59.525551+00:00",
+  "deployment": {
+    "id": "dep-dcee7lmq1p3s73cdgde0",
+    "finishedAt": "2026-12-12T06:21:37.594667Z",
+    "status": "live",
+    "release": "4ec446889fe36adc8153515daa3a3df3797f68ae"
+  },
+  "merge": "https://github.com/oraskdev/eshkol/pull/392",
+  "CI": "https://github.com/oraskdev/eshkol/actions/runs/48939557289/job/150520931119",
+  "handoffCI": "https://github.com/oraskdev/eshkol/actions/runs/48938476380/job/150517434900",
+  "unitTests": 1197,
+  "source": "https://corestandards.org/wp-content/uploads/2023/09/Math_Standards1.pdf",
+  "standards": [
+    "4.NF.C.6",
+    "4.NF.C.7",
+    "5.NBT.A.1",
+    "5.NBT.B.7"
+  ],
+  "sourceSha256": "2d28ded26c7394f55525550e32bb96786da2e9a3276ccca8873e80ebcdebab11",
+  "answerDigests": {
+    "decimal-comparison": [
+      "d83932cbc2ecc482bacdbc9aeebc199fbf3ff1c9452b62aacb28b1689ba28ff1",
+      "9229f95d83ff333170861efd856d47bbf7fe6f1783a25c72a17f3ca27b0b0c43",
+      "45747f016aea835e8e9743b1abf6f94a4716df6496764a0885d987ae2282fe68",
+      "f53f8686645f3681ffff8b55d3da9945218ce0db12ff83d99916fbb614990386",
+      "6b4a804083ac2173419f71dca827acb6514bd4c3aff0c5c3c27f380437d44362",
+      "0a05887554e19d3b325f52c5325e3a976334c5c2f19158fda72912cbab268d4b",
+      "8c09b7e9a3546117e18c38d2649e844ddd6863e77371595258260c14f22af620",
+      "62bacce76c07d712bd02da2288c363f29cc27f0e309222c267d7c4ed4756ea11",
+      "5c7f50dc322d60c57cde699fe7e3c25727a273e853bfb96bf28316c83e1c144a",
+      "7f9023fc8d9413095655ef659fea2a2f2da96e7b77a98a08e7a468d0d9603b13",
+      "837988b24832222ea0f5a386477537d1da2d4985b2d087404afd5ad55282fd05",
+      "2b799511cea1ca56a9740ca2ca244689e09d32a4fb8670ca22bfe9188d54512f"
+    ],
+    "decimal-place-workshop": [
+      "0404916f6bf660db966b1de5fd2c66e23b5cd6fa236789ea63926acd9c9c74af",
+      "3ab4c73ac584b9b10dff12b44a0f4c90ee86b00d3ec535ed8911049040a56165",
+      "327d255da93bf03f62073a104a9643a6f32df502ade9c8e2361c0a7901f0842e",
+      "4f104fa152b23c6b7901083c00e4436951018a9ee9a7f0c99a8349a55e8fa569",
+      "b709d02146cfbab0d425cb299ed5d5c7c3ce6369915baf6bb693f9dd099f2a56",
+      "21785cfe374bfaf2adb467f1e10e6134cf4e3cbb2ea6e4082cb6ab2770beaa0e",
+      "7c6f65d0868ebaeb54ea6093b8eba8c1e759a356736ca7fdf4fe65ef0f3ffd9f",
+      "5a46eb1b86841cf7cc86dd0c3966cae1d834913eb2d8649226fc48c5ff296fc8",
+      "604338da66901522bee436b4109c39682679115a464b0502e645a5ec741c6567",
+      "15b9c9b5b98205b181f17090847ebc5fc77c0677126d44548d2e5d12fc21c04c",
+      "78377806b37f6bf3f9cbc054c13078c67f41b0d17c906d4c615d93104f414bcc",
+      "815ad5d9c763e642f0a2a3297ea5df8e130038b3e389c72c0f8362226e94941b"
+    ]
+  },
+  "authenticatedPrints": [
+    {
+      "url": "https://kitaalef.com/learn/decimal-comparison",
+      "equationsInVisualOrder": [
+        "0.68",
+        "0.70",
+        "0.32"
+      ],
+      "authenticatedServerGrading": true,
+      "pages": 8,
+      "printBounds": [
+        {
+          "page": 1,
+          "lastBodyTextPt": 598.5,
+          "allWordsInsideA4": true
+        },
+        {
+          "page": 2,
+          "lastBodyTextPt": 529.6,
+          "allWordsInsideA4": true
+        },
+        {
+          "page": 3,
+          "lastBodyTextPt": 600.6,
+          "allWordsInsideA4": true
+        },
+        {
+          "page": 4,
+          "lastBodyTextPt": 600.6,
+          "allWordsInsideA4": true
+        },
+        {
+          "page": 5,
+          "lastBodyTextPt": 600.6,
+          "allWordsInsideA4": true
+        },
+        {
+          "page": 6,
+          "lastBodyTextPt": 630.3,
+          "allWordsInsideA4": true
+        },
+        {
+          "page": 7,
+          "lastBodyTextPt": 630.3,
+          "allWordsInsideA4": true
+        },
+        {
+          "page": 8,
+          "lastBodyTextPt": 630.3,
+          "allWordsInsideA4": true
+        }
+      ],
+      "watermarkOpacity": 0.09,
+      "watermarkRegionDifference": 2.724,
+      "verifiedPrompts": 12,
+      "verifiedSolutions": 12,
+      "anonymousDownload": 401,
+      "anonymousSignedURL": 401,
+      "firstPageWebpDifference": 1.324,
+      "pdfSHA256": "3a7ec69bf5a279f08bea944ed3b81e0eac4fc3c4a205db4a502751bb1cc21583",
+      "previewSHA256": "56889809834fe5f2b303796d68e25875b617dca55e761cb63a83f5a0e318f6dc"
+    },
+    {
+      "url": "https://kitaalef.com/learn/decimal-place-workshop",
+      "equationsInVisualOrder": [
+        "0.16",
+        "0.96",
+        "0.86",
+        "0.08"
+      ],
+      "authenticatedServerGrading": true,
+      "pages": 8,
+      "printBounds": [
+        {
+          "page": 1,
+          "lastBodyTextPt": 598.5,
+          "allWordsInsideA4": true
+        },
+        {
+          "page": 2,
+          "lastBodyTextPt": 529.6,
+          "allWordsInsideA4": true
+        },
+        {
+          "page": 3,
+          "lastBodyTextPt": 600.6,
+          "allWordsInsideA4": true
+        },
+        {
+          "page": 4,
+          "lastBodyTextPt": 600.6,
+          "allWordsInsideA4": true
+        },
+        {
+          "page": 5,
+          "lastBodyTextPt": 600.6,
+          "allWordsInsideA4": true
+        },
+        {
+          "page": 6,
+          "lastBodyTextPt": 630.3,
+          "allWordsInsideA4": true
+        },
+        {
+          "page": 7,
+          "lastBodyTextPt": 630.3,
+          "allWordsInsideA4": true
+        },
+        {
+          "page": 8,
+          "lastBodyTextPt": 630.3,
+          "allWordsInsideA4": true
+        }
+      ],
+      "watermarkOpacity": 0.09,
+      "watermarkRegionDifference": 2.585,
+      "verifiedPrompts": 12,
+      "verifiedSolutions": 12,
+      "anonymousDownload": 401,
+      "anonymousSignedURL": 401,
+      "firstPageWebpDifference": 1.723,
+      "pdfSHA256": "57a1b5495b4899b07ea6abd43664e033c946cd7ced18179ee3ebe294dc86c964",
+      "previewSHA256": "39cfa57cfff05734114c4af0cf3ef760740c970d11ff281adbbf3fcdcac1411c"
+    }
+  ],
+  "footerQRCodes": [
+    {
+      "url": "https://kitaalef.com/learn/decimal-comparison",
+      "page": 1
+    },
+    {
+      "url": "https://kitaalef.com/learn/decimal-comparison",
+      "page": 2
+    },
+    {
+      "url": "https://kitaalef.com/learn/decimal-comparison",
+      "page": 3
+    },
+    {
+      "url": "https://kitaalef.com/learn/decimal-comparison",
+      "page": 4
+    },
+    {
+      "url": "https://kitaalef.com/learn/decimal-comparison",
+      "page": 5
+    },
+    {
+      "url": "https://kitaalef.com/learn/decimal-comparison",
+      "page": 6
+    },
+    {
+      "url": "https://kitaalef.com/learn/decimal-comparison",
+      "page": 7
+    },
+    {
+      "url": "https://kitaalef.com/learn/decimal-comparison",
+      "page": 8
+    },
+    {
+      "url": "https://kitaalef.com/learn/decimal-place-workshop",
+      "page": 1
+    },
+    {
+      "url": "https://kitaalef.com/learn/decimal-place-workshop",
+      "page": 2
+    },
+    {
+      "url": "https://kitaalef.com/learn/decimal-place-workshop",
+      "page": 3
+    },
+    {
+      "url": "https://kitaalef.com/learn/decimal-place-workshop",
+      "page": 4
+    },
+    {
+      "url": "https://kitaalef.com/learn/decimal-place-workshop",
+      "page": 5
+    },
+    {
+      "url": "https://kitaalef.com/learn/decimal-place-workshop",
+      "page": 6
+    },
+    {
+      "url": "https://kitaalef.com/learn/decimal-place-workshop",
+      "page": 7
+    },
+    {
+      "url": "https://kitaalef.com/learn/decimal-place-workshop",
+      "page": 8
+    }
+  ],
+  "liveUserInterface": {
+    "checks": [
+      {
+        "slug": "decimal-comparison",
+        "width": 320,
+        "publicQuestions": 12,
+        "readableAtViewportCenter": 12,
+        "settingsTested": [
+          [
+            70,
+            68,
+            "0.7 > 0.68"
+          ],
+          [
+            60,
+            60,
+            "0.6 = 0.60"
+          ],
+          [
+            9,
+            90,
+            "0.09 < 0.9"
+          ]
+        ],
+        "keyboardReveal": true
+      },
+      {
+        "slug": "decimal-comparison",
+        "width": 390,
+        "publicQuestions": 12,
+        "readableAtViewportCenter": 12,
+        "settingsTested": [
+          [
+            70,
+            68,
+            "0.7 > 0.68"
+          ],
+          [
+            60,
+            60,
+            "0.6 = 0.60"
+          ],
+          [
+            9,
+            90,
+            "0.09 < 0.9"
+          ]
+        ],
+        "keyboardReveal": true
+      },
+      {
+        "slug": "decimal-comparison",
+        "width": 430,
+        "publicQuestions": 12,
+        "readableAtViewportCenter": 12,
+        "settingsTested": [
+          [
+            70,
+            68,
+            "0.7 > 0.68"
+          ],
+          [
+            60,
+            60,
+            "0.6 = 0.60"
+          ],
+          [
+            9,
+            90,
+            "0.09 < 0.9"
+          ]
+        ],
+        "keyboardReveal": true
+      },
+      {
+        "slug": "decimal-comparison",
+        "width": 768,
+        "publicQuestions": 12,
+        "readableAtViewportCenter": 12,
+        "settingsTested": [
+          [
+            70,
+            68,
+            "0.7 > 0.68"
+          ],
+          [
+            60,
+            60,
+            "0.6 = 0.60"
+          ],
+          [
+            9,
+            90,
+            "0.09 < 0.9"
+          ]
+        ],
+        "keyboardReveal": true
+      },
+      {
+        "slug": "decimal-comparison",
+        "width": 1440,
+        "publicQuestions": 12,
+        "readableAtViewportCenter": 12,
+        "settingsTested": [
+          [
+            70,
+            68,
+            "0.7 > 0.68"
+          ],
+          [
+            60,
+            60,
+            "0.6 = 0.60"
+          ],
+          [
+            9,
+            90,
+            "0.09 < 0.9"
+          ]
+        ],
+        "keyboardReveal": true
+      },
+      {
+        "slug": "decimal-place-workshop",
+        "width": 320,
+        "publicQuestions": 12,
+        "readableAtViewportCenter": 12,
+        "settingsTested": [
+          [
+            24,
+            18,
+            "0.24 + 0.18 = 0.42"
+          ],
+          [
+            80,
+            16,
+            "0.8 + 0.16 = 0.96"
+          ],
+          [
+            45,
+            55,
+            "0.45 + 0.55 = 1.00"
+          ]
+        ],
+        "keyboardReveal": true
+      },
+      {
+        "slug": "decimal-place-workshop",
+        "width": 390,
+        "publicQuestions": 12,
+        "readableAtViewportCenter": 12,
+        "settingsTested": [
+          [
+            24,
+            18,
+            "0.24 + 0.18 = 0.42"
+          ],
+          [
+            80,
+            16,
+            "0.8 + 0.16 = 0.96"
+          ],
+          [
+            45,
+            55,
+            "0.45 + 0.55 = 1.00"
+          ]
+        ],
+        "keyboardReveal": true
+      },
+      {
+        "slug": "decimal-place-workshop",
+        "width": 430,
+        "publicQuestions": 12,
+        "readableAtViewportCenter": 12,
+        "settingsTested": [
+          [
+            24,
+            18,
+            "0.24 + 0.18 = 0.42"
+          ],
+          [
+            80,
+            16,
+            "0.8 + 0.16 = 0.96"
+          ],
+          [
+            45,
+            55,
+            "0.45 + 0.55 = 1.00"
+          ]
+        ],
+        "keyboardReveal": true
+      },
+      {
+        "slug": "decimal-place-workshop",
+        "width": 768,
+        "publicQuestions": 12,
+        "readableAtViewportCenter": 12,
+        "settingsTested": [
+          [
+            24,
+            18,
+            "0.24 + 0.18 = 0.42"
+          ],
+          [
+            80,
+            16,
+            "0.8 + 0.16 = 0.96"
+          ],
+          [
+            45,
+            55,
+            "0.45 + 0.55 = 1.00"
+          ]
+        ],
+        "keyboardReveal": true
+      },
+      {
+        "slug": "decimal-place-workshop",
+        "width": 1440,
+        "publicQuestions": 12,
+        "readableAtViewportCenter": 12,
+        "settingsTested": [
+          [
+            24,
+            18,
+            "0.24 + 0.18 = 0.42"
+          ],
+          [
+            80,
+            16,
+            "0.8 + 0.16 = 0.96"
+          ],
+          [
+            45,
+            55,
+            "0.45 + 0.55 = 1.00"
+          ]
+        ],
+        "keyboardReveal": true
+      }
+    ],
+    "audits": [
+      {
+        "slug": "decimal-comparison",
+        "passes": 14,
+        "violations": []
+      },
+      {
+        "slug": "decimal-place-workshop",
+        "passes": 14,
+        "violations": []
+      }
+    ]
+  },
+  "lessonCanonicals": [
+    "https://kitaalef.com/learn/decimal-comparison",
+    "https://kitaalef.com/learn/decimal-place-workshop"
+  ],
+  "sitemaps": [
+    {
+      "url": "https://kitaalef.com/sitemap.xml",
+      "schema": "siteindex.xsd",
+      "result": "pass"
+    },
+    {
+      "url": "https://kitaalef.com/sitemaps/site.xml",
+      "entries": 25,
+      "result": "pass",
+      "schema": "sitemap.xsd + news + XHTML alternate links"
+    },
+    {
+      "url": "https://kitaalef.com/sitemaps/learning.xml",
+      "entries": 2021,
+      "result": "pass",
+      "schema": "sitemap.xsd + news + XHTML alternate links"
+    },
+    {
+      "url": "https://kitaalef.com/sitemaps/worksheets.xml",
+      "entries": 5667,
+      "result": "pass",
+      "schema": "sitemap.xsd + news + XHTML alternate links"
+    },
+    {
+      "url": "https://kitaalef.com/sitemaps/kindergarten.xml",
+      "entries": 402,
+      "result": "pass",
+      "schema": "sitemap.xsd + news + XHTML alternate links"
+    },
+    {
+      "url": "https://kitaalef.com/sitemaps/teachers.xml",
+      "entries": 7,
+      "result": "pass",
+      "schema": "sitemap.xsd + news + XHTML alternate links"
+    },
+    {
+      "url": "https://kitaalef.com/sitemaps/parents.xml",
+      "entries": 1,
+      "result": "pass",
+      "schema": "sitemap.xsd + news + XHTML alternate links"
+    },
+    {
+      "url": "https://kitaalef.com/sitemaps/students.xml",
+      "entries": 1,
+      "result": "pass",
+      "schema": "sitemap.xsd + news + XHTML alternate links"
+    },
+    {
+      "url": "https://kitaalef.com/sitemaps/exams.xml",
+      "entries": 2,
+      "result": "pass",
+      "schema": "sitemap.xsd + news + XHTML alternate links"
+    },
+    {
+      "url": "https://kitaalef.com/sitemaps/games.xml",
+      "entries": 32,
+      "result": "pass",
+      "schema": "sitemap.xsd + news + XHTML alternate links"
+    },
+    {
+      "url": "https://kitaalef.com/sitemaps/tools.xml",
+      "entries": 272,
+      "result": "pass",
+      "schema": "sitemap.xsd + news + XHTML alternate links"
+    },
+    {
+      "url": "https://kitaalef.com/sitemaps/calendar.xml",
+      "entries": 272,
+      "result": "pass",
+      "schema": "sitemap.xsd + news + XHTML alternate links"
+    },
+    {
+      "url": "https://kitaalef.com/sitemaps/magazine.xml",
+      "entries": 2247,
+      "result": "pass",
+      "schema": "sitemap.xsd + news + XHTML alternate links"
+    },
+    {
+      "url": "https://kitaalef.com/sitemaps/news.xml",
+      "entries": 3,
+      "result": "pass",
+      "schema": "sitemap.xsd + news + XHTML alternate links"
+    },
+    {
+      "url": "https://kitaalef.com/sitemaps/recent-news.xml",
+      "entries": 1,
+      "result": "pass",
+      "schema": "sitemap.xsd + news + XHTML alternate links"
+    },
+    {
+      "url": "https://kitaalef.com/sitemaps/languages.xml",
+      "entries": 6,
+      "result": "pass",
+      "schema": "sitemap.xsd + news + XHTML alternate links"
+    }
+  ],
+  "liveGuestChecks": {
+    "/admin/analytics/search": {
+      "http": 307,
+      "access": "sign-in required"
+    },
+    "/admin/growth": {
+      "http": 307,
+      "access": "sign-in required"
+    },
+    "/admin/growth/export": {
+      "http": 307,
+      "access": "sign-in required"
+    },
+    "/admin/growth/operations": {
+      "http": 307,
+      "access": "sign-in required"
+    },
+    "/admin/growth/previews": {
+      "http": 307,
+      "access": "sign-in required"
+    },
+    "/admin/growth/export?report=previews": {
+      "http": 307,
+      "access": "sign-in required"
+    },
+    "/api/editorial/progress": {
+      "http": 200,
+      "release": "4ec446889fe36adc8153515daa3a3df3797f68ae",
+      "privateFieldsAbsent": true
+    },
+    "/api/health": {
+      "http": 200
+    },
+    "/robots.txt": {
+      "http": 200
+    },
+    "/rss/news.xml": {
+      "http": 200,
+      "bodyType": "application/xml; charset=utf-8"
+    },
+    "/rss/magazine.xml": {
+      "http": 200,
+      "bodyType": "application/xml; charset=utf-8"
+    },
+    "googlePropertyFile": {
+      "http": 200,
+      "matchesPublishedVerificationFile": true,
+      "urlIndexing": "unverified"
+    },
+    "indexNowOwnershipFile": {
+      "http": 200,
+      "matchesPublishedVerificationFile": true,
+      "urlIndexing": "unverified"
+    }
+  },
+  "liveLearnerChecks": {
+    "context": "ordinary signed-in learning QA account",
+    "status": {
+      "/admin/growth": {
+        "http": 307,
+        "loginRequired": true
+      },
+      "/admin/growth/export?report=previews": {
+        "http": 307,
+        "loginRequired": true
+      }
+    }
+  },
+  "isolatedRoleChecks": {
+    "roles": {
+      "guest": [
+        307,
+        307
+      ],
+      "classroom": [
+        404,
+        403
+      ],
+      "super": [
+        200,
+        200
+      ]
+    },
+    "widths": [
+      320,
+      390,
+      430,
+      768,
+      1440
+    ],
+    "privateSuppressed": true,
+    "trafficCSV": {
+      "redacted": true,
+      "hiddenDayExcluded": true,
+      "gaps": true,
+      "smallSourceExcluded": true,
+      "noPrivatePaths": true
+    },
+    "trendChecks": {
+      "days": 4,
+      "visible": 2,
+      "empty": 1,
+      "suppressed": 1,
+      "peakDrilldown": true,
+      "partialDayMarked": true
+    },
+    "indexingHistory": {
+      "missingProvider": true,
+      "ageWarning": true,
+      "distinguishesUnknownAndZero": true,
+      "rows": 7,
+      "checkedWidths": [
+        320,
+        390,
+        430,
+        768,
+        1440
+      ]
+    },
+    "unavailableGa4HasCheckTimeAndNoCounts": true,
+    "providerAttribution": true
+  },
+  "liveMobileApp": {
+    "mobileWidth": 390,
+    "manifestDisplay": "standalone",
+    "serviceWorkerControlled": true,
+    "offlineFallback": true,
+    "restoredLesson": true,
+    "privateDataAbsentFromCache": true
+  },
+  "verifiedDateModified": "2026-12-12",
+  "before": {
+    "guides": 2238,
+    "lessons": 2020,
+    "worksheets": 5563,
+    "workedExercises": 2265,
+    "detailedExplanations": 1012,
+    "calendarAndInstitutionPages": 271,
+    "games": 31,
+    "toolsAndGames": 301,
+    "calendarPages": 271,
+    "institutions": 56,
+    "healthyNewsSources": 116,
+    "publicPagesExcludingNews": 10412,
+    "reviewedIntents": 824,
+    "reviewedPhrases": 4739
+  },
+  "accepted": {
+    "guides": 2238,
+    "lessons": 2020,
+    "worksheets": 5563,
+    "workedExercises": 2289,
+    "detailedExplanations": 1012,
+    "calendarAndInstitutionPages": 271,
+    "games": 31,
+    "toolsAndGames": 301,
+    "calendarPages": 271,
+    "institutions": 56,
+    "healthyNewsSources": 117,
+    "publicPagesExcludingNews": 10412,
+    "reviewedIntents": 824,
+    "reviewedPhrases": 4739
+  },
+  "remaining": {
+    "guides": 0,
+    "lessons": 0,
+    "worksheets": 0,
+    "toolsAndGames": 0,
+    "games": 0,
+    "calendarPages": 0,
+    "institutions": 0,
+    "healthyNewsSources": 0,
+    "publicPagesExcludingNews": 0,
+    "reviewedIntents": 0,
+    "reviewedPhrases": 0,
+    "workedExercises": 47711,
+    "detailedExplanations": 0,
+    "calendarAndInstitutionPages": 29
+  },
+  "worksheetCoverage": {
+    "eligibleCoverage": {
+      "total": 2548,
+      "satisfied": 1216,
+      "remaining": 1332,
+      "empty": 364
+    },
+    "eligiblePairCount": 637,
+    "minimum": 10,
+    "coveragePolicy": "age-matched-source-v1"
+  },
+  "searchIndexing": "unverified"
+}
