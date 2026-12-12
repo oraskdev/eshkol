@@ -1,0 +1,810 @@
+{
+  "verifiedAt": "2026-12-12T07:27:11.733235+00:00",
+  "deployment": {
+    "id": "dep-dcef6gflk1mc73brllcg",
+    "finishedAt": "2026-12-12T07:26:12.011852Z",
+    "status": "live",
+    "release": "c05bfa4960b45b28b1167717919cf39c3a648ffa"
+  },
+  "merge": "https://github.com/oraskdev/eshkol/pull/395",
+  "CI": "https://github.com/oraskdev/eshkol/actions/runs/48945439031/job/150540044345",
+  "handoffCI": "https://github.com/oraskdev/eshkol/actions/runs/48944244796/job/150536187219",
+  "unitTests": 1202,
+  "source": "https://corestandards.org/wp-content/uploads/2023/09/Math_Standards1.pdf",
+  "standards": [
+    "4.NBT.A.3",
+    "5.NBT.A.2"
+  ],
+  "sourceSha256": "2d28ded26c7394f55525550e32bb96786da2e9a3276ccca8873e80ebcdebab11",
+  "answerDigests": {
+    "rounding-estimate-sum": [
+      "d9dfe153cea4a5514a1af1ae958f584425350bb924ed142ec5cbcab9327c642d",
+      "e251a1ccca7f0b9e33e401fca4c925a83b5daf5de9d7223beda24fcb57fcacc5",
+      "d070a2198d061a650faa337c158f3b1cb41843ac7b1b4e10cc9a455e1f245b3c",
+      "ebaf71baac0365042b51980b0cf4f414bad2bc08dbf033fad7ff31930fe8c623",
+      "c286e1dff7cc0edc0efe9d691e47d6f3286255cc23120e6ee384dd740f8cf534",
+      "7137a6ff5216f324b0365a5ea8cded47513fa1347d7a4433f20da5fe74780cf5",
+      "ed8fd0da4c344a30ed584e0b481a050b20fe26767225d51a9613007933a672b5",
+      "6cf642c14138a64aae39fc1169214f14ae8426704fcc12d90d77609ee91f4daa",
+      "294415b226597dbf7f90f3406c2bbbf44751c749bc45823df0d5273ba65543e8",
+      "99376bb35de80864dbba187c0507d55e6fdf9f3f029c39e265f3744cc9f22bf2",
+      "0e4ca79577950c3f33283a7f59e9459b0945366431643f3d0483c096c4702868",
+      "20adddd5af3149069364b4af676b04ceac8071f99173c117d92bd92395e385dc"
+    ],
+    "decimal-times-ten-hundred-thousand": [
+      "cfc995de9def20d30970b443e7c4d4475f5a30e828e62424a4d173838b5fe17c",
+      "5a2490dc4c4587bda0301dcca292546884fbfd19447bfb1aff3362bb362b3f0e",
+      "d620cdaaaec7b96ce9f245f7cbfe337ef2892954af63d07fd9c44b1343d93319",
+      "24ac56741c0ce3013be81d302e5b6c77a5a664234456b11a203dcda304cdb3a5",
+      "55d70c066dd09baf63db77e6a0fdeeba126e82db754f7520f691f0841e53381c",
+      "015a3c6e7d8f218cac6285965126a0e2dcf94b9b62aa76228b29ca0b152fcf13",
+      "8fc99c03c899ea3e5d4e5bc895cb03ab55e8f6f45320b24a91fe03039c9497a6",
+      "a6b0475cee941295f2acdbba1455c31b974c45e4f4c9a006d3e188dcdf396249",
+      "b7be669767a84b85c07680cc6e96466e95954270b20313a325834c39fd0627f9",
+      "0841ff25a8748f54ff8b498a0ad97f711f6adb06fec7c005f5c731e409646b5c",
+      "1132a273b04e37d01388b157637bcb79190b0a00569fdf3a63bbdb21d719fe69",
+      "0ed84322057a0aa0055ede5f3b9b8732b39c4f9c147979c4f0f9d72279636b4f"
+    ]
+  },
+  "authenticatedPrints": [
+    {
+      "url": "https://kitaalef.com/learn/rounding-estimate-sum",
+      "equationsInVisualOrder": [
+        "487+312+198",
+        "997",
+        "2,649",
+        "2,600"
+      ],
+      "authenticatedServerGrading": true,
+      "pages": 8,
+      "printBounds": [
+        {
+          "page": 1,
+          "lastBodyTextPt": 598.5,
+          "allWordsInsideA4": true
+        },
+        {
+          "page": 2,
+          "lastBodyTextPt": 529.6,
+          "allWordsInsideA4": true
+        },
+        {
+          "page": 3,
+          "lastBodyTextPt": 600.6,
+          "allWordsInsideA4": true
+        },
+        {
+          "page": 4,
+          "lastBodyTextPt": 600.6,
+          "allWordsInsideA4": true
+        },
+        {
+          "page": 5,
+          "lastBodyTextPt": 616.9,
+          "allWordsInsideA4": true
+        },
+        {
+          "page": 6,
+          "lastBodyTextPt": 630.3,
+          "allWordsInsideA4": true
+        },
+        {
+          "page": 7,
+          "lastBodyTextPt": 630.3,
+          "allWordsInsideA4": true
+        },
+        {
+          "page": 8,
+          "lastBodyTextPt": 630.3,
+          "allWordsInsideA4": true
+        }
+      ],
+      "watermarkOpacity": 0.09,
+      "watermarkRegionDifference": 2.788,
+      "verifiedPrompts": 12,
+      "verifiedSolutions": 12,
+      "anonymousDownload": 401,
+      "anonymousSignedURL": 401,
+      "firstPageWebpDifference": 1.785,
+      "pdfSHA256": "d4c659267c0bd0958169fd0ed593bdaa04c707d3e1f160cbea24c0d0ee959486",
+      "previewSHA256": "01e3bcd243c1a82864ea785e58d444448dc2dceba7c832f4d748ba95ca2980de"
+    },
+    {
+      "url": "https://kitaalef.com/learn/decimal-times-ten-hundred-thousand",
+      "equationsInVisualOrder": [
+        "0.065×100=6.5",
+        "2.35×100=235",
+        "0.408×1000",
+        "408"
+      ],
+      "authenticatedServerGrading": true,
+      "pages": 8,
+      "printBounds": [
+        {
+          "page": 1,
+          "lastBodyTextPt": 598.5,
+          "allWordsInsideA4": true
+        },
+        {
+          "page": 2,
+          "lastBodyTextPt": 529.6,
+          "allWordsInsideA4": true
+        },
+        {
+          "page": 3,
+          "lastBodyTextPt": 600.6,
+          "allWordsInsideA4": true
+        },
+        {
+          "page": 4,
+          "lastBodyTextPt": 600.6,
+          "allWordsInsideA4": true
+        },
+        {
+          "page": 5,
+          "lastBodyTextPt": 600.6,
+          "allWordsInsideA4": true
+        },
+        {
+          "page": 6,
+          "lastBodyTextPt": 630.3,
+          "allWordsInsideA4": true
+        },
+        {
+          "page": 7,
+          "lastBodyTextPt": 630.3,
+          "allWordsInsideA4": true
+        },
+        {
+          "page": 8,
+          "lastBodyTextPt": 630.3,
+          "allWordsInsideA4": true
+        }
+      ],
+      "watermarkOpacity": 0.09,
+      "watermarkRegionDifference": 4.318,
+      "verifiedPrompts": 12,
+      "verifiedSolutions": 12,
+      "anonymousDownload": 401,
+      "anonymousSignedURL": 401,
+      "firstPageWebpDifference": 1.856,
+      "pdfSHA256": "6488f0c0b3534cbe75f646c19e501f5a066e4860543caa8e8127490966ed2c41",
+      "previewSHA256": "1c27777dff3f06c6fe3012386c258f2e9f29be77b308917a34b007cc24b4bb43"
+    }
+  ],
+  "footerQRCodes": [
+    {
+      "url": "https://kitaalef.com/learn/decimal-times-ten-hundred-thousand",
+      "page": 1
+    },
+    {
+      "url": "https://kitaalef.com/learn/decimal-times-ten-hundred-thousand",
+      "page": 2
+    },
+    {
+      "url": "https://kitaalef.com/learn/decimal-times-ten-hundred-thousand",
+      "page": 3
+    },
+    {
+      "url": "https://kitaalef.com/learn/decimal-times-ten-hundred-thousand",
+      "page": 4
+    },
+    {
+      "url": "https://kitaalef.com/learn/decimal-times-ten-hundred-thousand",
+      "page": 5
+    },
+    {
+      "url": "https://kitaalef.com/learn/decimal-times-ten-hundred-thousand",
+      "page": 6
+    },
+    {
+      "url": "https://kitaalef.com/learn/decimal-times-ten-hundred-thousand",
+      "page": 7
+    },
+    {
+      "url": "https://kitaalef.com/learn/decimal-times-ten-hundred-thousand",
+      "page": 8
+    },
+    {
+      "url": "https://kitaalef.com/learn/rounding-estimate-sum",
+      "page": 1
+    },
+    {
+      "url": "https://kitaalef.com/learn/rounding-estimate-sum",
+      "page": 2
+    },
+    {
+      "url": "https://kitaalef.com/learn/rounding-estimate-sum",
+      "page": 3
+    },
+    {
+      "url": "https://kitaalef.com/learn/rounding-estimate-sum",
+      "page": 4
+    },
+    {
+      "url": "https://kitaalef.com/learn/rounding-estimate-sum",
+      "page": 5
+    },
+    {
+      "url": "https://kitaalef.com/learn/rounding-estimate-sum",
+      "page": 6
+    },
+    {
+      "url": "https://kitaalef.com/learn/rounding-estimate-sum",
+      "page": 7
+    },
+    {
+      "url": "https://kitaalef.com/learn/rounding-estimate-sum",
+      "page": 8
+    }
+  ],
+  "liveUserInterface": {
+    "checks": [
+      {
+        "slug": "rounding-estimate-sum",
+        "width": 320,
+        "publicQuestions": 12,
+        "readableAtViewportCenter": 12,
+        "settingsTested": [
+          [
+            344,
+            340,
+            350,
+            340
+          ],
+          [
+            750,
+            700,
+            800,
+            800
+          ],
+          [
+            946,
+            900,
+            1000,
+            900
+          ]
+        ],
+        "keyboardReveal": true
+      },
+      {
+        "slug": "rounding-estimate-sum",
+        "width": 390,
+        "publicQuestions": 12,
+        "readableAtViewportCenter": 12,
+        "settingsTested": [
+          [
+            344,
+            340,
+            350,
+            340
+          ],
+          [
+            750,
+            700,
+            800,
+            800
+          ],
+          [
+            946,
+            900,
+            1000,
+            900
+          ]
+        ],
+        "keyboardReveal": true
+      },
+      {
+        "slug": "rounding-estimate-sum",
+        "width": 430,
+        "publicQuestions": 12,
+        "readableAtViewportCenter": 12,
+        "settingsTested": [
+          [
+            344,
+            340,
+            350,
+            340
+          ],
+          [
+            750,
+            700,
+            800,
+            800
+          ],
+          [
+            946,
+            900,
+            1000,
+            900
+          ]
+        ],
+        "keyboardReveal": true
+      },
+      {
+        "slug": "rounding-estimate-sum",
+        "width": 768,
+        "publicQuestions": 12,
+        "readableAtViewportCenter": 12,
+        "settingsTested": [
+          [
+            344,
+            340,
+            350,
+            340
+          ],
+          [
+            750,
+            700,
+            800,
+            800
+          ],
+          [
+            946,
+            900,
+            1000,
+            900
+          ]
+        ],
+        "keyboardReveal": true
+      },
+      {
+        "slug": "rounding-estimate-sum",
+        "width": 1440,
+        "publicQuestions": 12,
+        "readableAtViewportCenter": 12,
+        "settingsTested": [
+          [
+            344,
+            340,
+            350,
+            340
+          ],
+          [
+            750,
+            700,
+            800,
+            800
+          ],
+          [
+            946,
+            900,
+            1000,
+            900
+          ]
+        ],
+        "keyboardReveal": true
+      },
+      {
+        "slug": "decimal-times-ten-hundred-thousand",
+        "width": 320,
+        "publicQuestions": 12,
+        "readableAtViewportCenter": 12,
+        "settingsTested": [
+          [
+            10,
+            "003060",
+            "3.06"
+          ],
+          [
+            100,
+            "030600",
+            "30.6"
+          ],
+          [
+            1000,
+            "306000",
+            "306"
+          ]
+        ],
+        "keyboardReveal": true
+      },
+      {
+        "slug": "decimal-times-ten-hundred-thousand",
+        "width": 390,
+        "publicQuestions": 12,
+        "readableAtViewportCenter": 12,
+        "settingsTested": [
+          [
+            10,
+            "003060",
+            "3.06"
+          ],
+          [
+            100,
+            "030600",
+            "30.6"
+          ],
+          [
+            1000,
+            "306000",
+            "306"
+          ]
+        ],
+        "keyboardReveal": true
+      },
+      {
+        "slug": "decimal-times-ten-hundred-thousand",
+        "width": 430,
+        "publicQuestions": 12,
+        "readableAtViewportCenter": 12,
+        "settingsTested": [
+          [
+            10,
+            "003060",
+            "3.06"
+          ],
+          [
+            100,
+            "030600",
+            "30.6"
+          ],
+          [
+            1000,
+            "306000",
+            "306"
+          ]
+        ],
+        "keyboardReveal": true
+      },
+      {
+        "slug": "decimal-times-ten-hundred-thousand",
+        "width": 768,
+        "publicQuestions": 12,
+        "readableAtViewportCenter": 12,
+        "settingsTested": [
+          [
+            10,
+            "003060",
+            "3.06"
+          ],
+          [
+            100,
+            "030600",
+            "30.6"
+          ],
+          [
+            1000,
+            "306000",
+            "306"
+          ]
+        ],
+        "keyboardReveal": true
+      },
+      {
+        "slug": "decimal-times-ten-hundred-thousand",
+        "width": 1440,
+        "publicQuestions": 12,
+        "readableAtViewportCenter": 12,
+        "settingsTested": [
+          [
+            10,
+            "003060",
+            "3.06"
+          ],
+          [
+            100,
+            "030600",
+            "30.6"
+          ],
+          [
+            1000,
+            "306000",
+            "306"
+          ]
+        ],
+        "keyboardReveal": true
+      }
+    ],
+    "audits": [
+      {
+        "slug": "rounding-estimate-sum",
+        "passes": 13,
+        "violations": []
+      },
+      {
+        "slug": "decimal-times-ten-hundred-thousand",
+        "passes": 13,
+        "violations": []
+      }
+    ]
+  },
+  "lessonCanonicals": [
+    "https://kitaalef.com/learn/rounding-estimate-sum",
+    "https://kitaalef.com/learn/decimal-times-ten-hundred-thousand"
+  ],
+  "sitemaps": [
+    {
+      "url": "https://kitaalef.com/sitemap.xml",
+      "schema": "siteindex.xsd",
+      "result": "pass"
+    },
+    {
+      "url": "https://kitaalef.com/sitemaps/site.xml",
+      "entries": 25,
+      "result": "pass",
+      "schema": "sitemap.xsd + news + XHTML alternate links"
+    },
+    {
+      "url": "https://kitaalef.com/sitemaps/learning.xml",
+      "entries": 2021,
+      "result": "pass",
+      "schema": "sitemap.xsd + news + XHTML alternate links"
+    },
+    {
+      "url": "https://kitaalef.com/sitemaps/worksheets.xml",
+      "entries": 5667,
+      "result": "pass",
+      "schema": "sitemap.xsd + news + XHTML alternate links"
+    },
+    {
+      "url": "https://kitaalef.com/sitemaps/kindergarten.xml",
+      "entries": 402,
+      "result": "pass",
+      "schema": "sitemap.xsd + news + XHTML alternate links"
+    },
+    {
+      "url": "https://kitaalef.com/sitemaps/teachers.xml",
+      "entries": 7,
+      "result": "pass",
+      "schema": "sitemap.xsd + news + XHTML alternate links"
+    },
+    {
+      "url": "https://kitaalef.com/sitemaps/parents.xml",
+      "entries": 1,
+      "result": "pass",
+      "schema": "sitemap.xsd + news + XHTML alternate links"
+    },
+    {
+      "url": "https://kitaalef.com/sitemaps/students.xml",
+      "entries": 1,
+      "result": "pass",
+      "schema": "sitemap.xsd + news + XHTML alternate links"
+    },
+    {
+      "url": "https://kitaalef.com/sitemaps/exams.xml",
+      "entries": 2,
+      "result": "pass",
+      "schema": "sitemap.xsd + news + XHTML alternate links"
+    },
+    {
+      "url": "https://kitaalef.com/sitemaps/games.xml",
+      "entries": 32,
+      "result": "pass",
+      "schema": "sitemap.xsd + news + XHTML alternate links"
+    },
+    {
+      "url": "https://kitaalef.com/sitemaps/tools.xml",
+      "entries": 272,
+      "result": "pass",
+      "schema": "sitemap.xsd + news + XHTML alternate links"
+    },
+    {
+      "url": "https://kitaalef.com/sitemaps/calendar.xml",
+      "entries": 272,
+      "result": "pass",
+      "schema": "sitemap.xsd + news + XHTML alternate links"
+    },
+    {
+      "url": "https://kitaalef.com/sitemaps/magazine.xml",
+      "entries": 2247,
+      "result": "pass",
+      "schema": "sitemap.xsd + news + XHTML alternate links"
+    },
+    {
+      "url": "https://kitaalef.com/sitemaps/news.xml",
+      "entries": 3,
+      "result": "pass",
+      "schema": "sitemap.xsd + news + XHTML alternate links"
+    },
+    {
+      "url": "https://kitaalef.com/sitemaps/recent-news.xml",
+      "entries": 1,
+      "result": "pass",
+      "schema": "sitemap.xsd + news + XHTML alternate links"
+    },
+    {
+      "url": "https://kitaalef.com/sitemaps/languages.xml",
+      "entries": 6,
+      "result": "pass",
+      "schema": "sitemap.xsd + news + XHTML alternate links"
+    }
+  ],
+  "liveGuestChecks": {
+    "/admin/analytics/search": {
+      "http": 307,
+      "access": "sign-in required"
+    },
+    "/admin/growth": {
+      "http": 307,
+      "access": "sign-in required"
+    },
+    "/admin/growth/export": {
+      "http": 307,
+      "access": "sign-in required"
+    },
+    "/admin/growth/operations": {
+      "http": 307,
+      "access": "sign-in required"
+    },
+    "/admin/growth/previews": {
+      "http": 307,
+      "access": "sign-in required"
+    },
+    "/admin/growth/export?report=previews": {
+      "http": 307,
+      "access": "sign-in required"
+    },
+    "/api/editorial/progress": {
+      "http": 200,
+      "release": "c05bfa4960b45b28b1167717919cf39c3a648ffa",
+      "privateFieldsAbsent": true
+    },
+    "/api/health": {
+      "http": 200
+    },
+    "/robots.txt": {
+      "http": 200
+    },
+    "/rss/news.xml": {
+      "http": 200,
+      "bodyType": "application/xml; charset=utf-8"
+    },
+    "/rss/magazine.xml": {
+      "http": 200,
+      "bodyType": "application/xml; charset=utf-8"
+    },
+    "googlePropertyFile": {
+      "http": 200,
+      "matchesPublishedVerificationFile": true,
+      "urlIndexing": "unverified"
+    },
+    "indexNowOwnershipFile": {
+      "http": 200,
+      "matchesPublishedVerificationFile": true,
+      "urlIndexing": "unverified"
+    }
+  },
+  "liveLearnerChecks": {
+    "context": "ordinary signed-in learning QA account",
+    "status": {
+      "/admin/growth": {
+        "http": 307,
+        "loginRequired": true
+      },
+      "/admin/growth/export?report=previews": {
+        "http": 307,
+        "loginRequired": true
+      }
+    }
+  },
+  "isolatedRoleChecks": {
+    "roles": {
+      "guest": [
+        307,
+        307
+      ],
+      "classroom": [
+        404,
+        403
+      ],
+      "super": [
+        200,
+        200
+      ]
+    },
+    "widths": [
+      320,
+      390,
+      430,
+      768,
+      1440
+    ],
+    "privateSuppressed": true,
+    "trafficCSV": {
+      "redacted": true,
+      "hiddenDayExcluded": true,
+      "gaps": true,
+      "smallSourceExcluded": true,
+      "noPrivatePaths": true
+    },
+    "trendChecks": {
+      "days": 4,
+      "visible": 2,
+      "empty": 1,
+      "suppressed": 1,
+      "peakDrilldown": true,
+      "partialDayMarked": true
+    },
+    "inspectionSections": {
+      "checkedTotals": true,
+      "unknownSeparate": true,
+      "statesIndependent": true,
+      "keyboard": true
+    },
+    "indexingHistory": {
+      "missingProvider": true,
+      "ageWarning": true,
+      "distinguishesUnknownAndZero": true,
+      "rows": 7,
+      "checkedWidths": [
+        320,
+        390,
+        430,
+        768,
+        1440
+      ]
+    },
+    "unavailableGa4HasCheckTimeAndNoCounts": true,
+    "providerAttribution": true
+  },
+  "liveMobileApp": {
+    "mobileWidth": 390,
+    "manifestDisplay": "standalone",
+    "serviceWorkerControlled": true,
+    "offlineFallback": true,
+    "restoredLesson": true,
+    "privateDataAbsentFromCache": true
+  },
+  "verifiedDateModified": "2026-12-12",
+  "before": {
+    "guides": 2238,
+    "lessons": 2020,
+    "worksheets": 5563,
+    "workedExercises": 2289,
+    "detailedExplanations": 1012,
+    "calendarAndInstitutionPages": 271,
+    "games": 31,
+    "toolsAndGames": 301,
+    "calendarPages": 271,
+    "institutions": 56,
+    "healthyNewsSources": 117,
+    "publicPagesExcludingNews": 10412,
+    "reviewedIntents": 824,
+    "reviewedPhrases": 4739
+  },
+  "accepted": {
+    "guides": 2238,
+    "lessons": 2020,
+    "worksheets": 5563,
+    "workedExercises": 2313,
+    "detailedExplanations": 1012,
+    "calendarAndInstitutionPages": 271,
+    "games": 31,
+    "toolsAndGames": 301,
+    "calendarPages": 271,
+    "institutions": 56,
+    "healthyNewsSources": 117,
+    "publicPagesExcludingNews": 10412,
+    "reviewedIntents": 824,
+    "reviewedPhrases": 4739
+  },
+  "remaining": {
+    "guides": 0,
+    "lessons": 0,
+    "worksheets": 0,
+    "toolsAndGames": 0,
+    "games": 0,
+    "calendarPages": 0,
+    "institutions": 0,
+    "healthyNewsSources": 0,
+    "publicPagesExcludingNews": 0,
+    "reviewedIntents": 0,
+    "reviewedPhrases": 0,
+    "workedExercises": 47687,
+    "detailedExplanations": 0,
+    "calendarAndInstitutionPages": 29
+  },
+  "worksheetCoverage": {
+    "eligibleCoverage": {
+      "total": 2548,
+      "satisfied": 1216,
+      "remaining": 1332,
+      "empty": 364
+    },
+    "eligiblePairCount": 637,
+    "minimum": 10,
+    "coveragePolicy": "age-matched-source-v1"
+  },
+  "searchIndexing": "unverified"
+}
