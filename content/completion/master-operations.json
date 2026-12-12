@@ -1,7 +1,7 @@
 {
   "specification": "Master Completion, Growth Intelligence & Autonomous Operations, sections 1–26",
-  "verifiedAt": "2026-12-12T16:40:29.006433+00:00",
-  "verifiedRelease": "64479bd199dbc2b63eee12cd69afa2aa51933628",
+  "verifiedAt": "2026-12-12T21:21:32.657Z",
+  "verifiedRelease": "ba7d7ed5e97affcff9b0188fc42259f481d5089d",
   "worksheetsAutomation": "Automation_e58f29f628588191a7618304ed85e1d5",
   "growthAutomation": "Automation_129a876ce01081918ed3114a92204970",
   "terms": "Coverage pairs without age-matched primary evidence are tracked separately. Public URLs, distinct worked prompts, explanation sections, computer capabilities and provider index membership are different measurements.",
@@ -61,13 +61,13 @@
       "requirement": "Traffic intelligence",
       "target": "Consented aggregates across supported dimensions and periods",
       "verifiedProductionCount": null,
-      "remaining": "Open until item-level acceptance",
-      "qualityVerification": "Published origin and destination, date filters, opt-in transitions, omitted small groups and private path exclusions verified.",
+      "remaining": "Verify the real GA4 property and dashboard under a production super-admin account. Reconcile timezone, attribution and consent coverage.",
+      "qualityVerification": "GA4 batch for period and daily measures. Isolated role checks, privacy suppression, explicit zero, missing date and permission denial tested. Guest denied live. Existing source and consent restrictions retained.",
       "dependencies": "First-party consented events",
       "status": "in_progress",
-      "productionEvidence": "docs/evidence/KitaAlef-measurement-previews.zip",
+      "productionEvidence": "content/completion/daily-ga4-union-live.json",
       "nextAction": "Drill down into aggregate acquisition and registration signals and validate attribution from real consented data.",
-      "lastCheckedAt": "2026-12-12T05:21:41.737214+00:00",
+      "lastCheckedAt": "2026-12-12T21:21:32.657Z",
       "ga4TimingEvidence": "content/completion/time-intervals-live.json",
       "ga4TimingVerification": "Report check timestamp, time-zone boundary checks and sampling and threshold flags tested locally. Live GA4 data remains unverified.",
       "dailyChartEvidence": "content/completion/fraction-groups-live.json",
@@ -136,13 +136,13 @@
       "requirement": "Educational library",
       "target": "See numerical targets",
       "verifiedProductionCount": null,
-      "remaining": "47,543 worked exercises remain against the 50,000 target.",
-      "qualityVerification": "The bubble sort and selection sort lessons each gained twelve worked problems. Checked 24 added answers independently, then verified both protected prints including all 24 questions, solutions and footer codes.",
+      "remaining": "47,519 worked exercises remain against the 50,000 target.",
+      "qualityVerification": "Two new high-school lessons with 24 worked tasks. Independent roster and probability calculations passed. Both protected prints, all 16 footers and both quizzes passed.",
       "dependencies": "Curriculum, sources and editorial proof",
       "status": "in_progress",
-      "productionEvidence": "content/completion/time-measurement-live.json",
+      "productionEvidence": "content/completion/daily-ga4-union-live.json",
       "nextAction": "Continue adding original practice to existing lessons with a documented learning gap. Check each numerical result independently and verify the signed print output.",
-      "lastCheckedAt": "2026-12-12T14:28:51.605237+00:00",
+      "lastCheckedAt": "2026-12-12T21:21:32.657Z",
       "clockReadingEvidence": "content/completion/clock-reading-live.json",
       "lengthExplorerEvidence": "content/completion/length-explorer-live.json",
       "massVolumeLabEvidence": "content/completion/mass-volume-lab-live.json",
@@ -163,15 +163,15 @@
       "section": "10",
       "requirement": "Worksheet coverage",
       "target": 2548,
-      "verifiedProductionCount": 1216,
-      "remaining": 1332,
-      "qualityVerification": "Live coverage reports at least ten catalogue entries for 1,216 of 2,548 eligible difficulty cells. Separate print and all-level acceptance remains with the worksheet track. Earlier preschool print evidence is retained.",
+      "verifiedProductionCount": 1232,
+      "remaining": 1316,
+      "qualityVerification": "Live catalogue thresholds reached in 1,232 of 2,548 age-matched cells. Print acceptance and cohort audits remain with the worksheet automation.",
       "dependencies": "age-matched-source-v1 production API",
       "status": "in_progress",
       "productionEvidence": "content/completion/preschool-geometry-34-live.json",
       "nextAction": "Continue exact age/subject batches through hourly worksheet track.",
-      "lastCheckedAt": "2026-12-12T16:40:29.006433+00:00",
-      "inventoryEvidence": "content/completion/campus-planning-live.json",
+      "lastCheckedAt": "2026-12-12T21:21:32.657Z",
+      "inventoryEvidence": "content/completion/daily-ga4-union-live.json",
       "preschoolAudit": {
         "evidence": "content/completion/campus-planning-live.json",
         "decision": "Retain the service denominator. Require cohort evidence for general preschool entries before acceptance.",
@@ -271,13 +271,13 @@
       "requirement": "News engine",
       "target": "Independent verified discovery, publishing, corrections and retractions",
       "verifiedProductionCount": null,
-      "remaining": "Open until item-level acceptance",
+      "remaining": "Confirm ongoing scheduled publication and provider receipts beyond the latest public feed date.",
       "qualityVerification": "See linked release receipts and documented gaps",
       "dependencies": "Official sources and Render scheduler",
       "status": "in_progress",
-      "productionEvidence": "https://kitaalef.com/api/editorial/progress",
+      "productionEvidence": "content/completion/daily-ga4-union-live.json",
       "nextAction": "Review repeated evidence failures from official sources. Verify a new report against its publisher and RSS feed when a fresh eligible record passes the existing review.",
-      "lastCheckedAt": "2026-12-12T12:31:24.982699+00:00",
+      "lastCheckedAt": "2026-12-12T21:21:32.657Z",
       "newsHoldsEvidence": "content/completion/division-news-live.json",
       "newsHoldsVerification": "Verified a previously missed Library of Congress teaching article against the first-party feed. Five isolated holds grouped by four reasons without free text. Live privileged verification remains pending.",
       "draftChecksEvidence": "content/completion/primes-draft-live.json",
@@ -478,31 +478,31 @@
       "qualityVerification": "Resource-level acceptance receipts and live catalogue; further review tracked separately",
       "dependencies": "Verified educational resources",
       "status": "met",
-      "productionEvidence": "https://kitaalef.com/api/editorial/progress",
+      "productionEvidence": "content/completion/daily-ga4-union-live.json",
       "nextAction": "Verify current production and complete remaining educational scope",
-      "lastCheckedAt": "2026-12-12T16:40:29.006433+00:00"
+      "lastCheckedAt": "2026-12-12T21:21:32.657Z"
     },
     "lessons": {
       "target": 2000,
-      "verifiedProductionCount": 2020,
+      "verifiedProductionCount": 2022,
       "remaining": 0,
       "qualityVerification": "Resource-level acceptance receipts and live catalogue; further review tracked separately",
       "dependencies": "Verified educational resources",
       "status": "met",
-      "productionEvidence": "https://kitaalef.com/api/editorial/progress",
+      "productionEvidence": "content/completion/daily-ga4-union-live.json",
       "nextAction": "Verify current production and complete remaining educational scope",
-      "lastCheckedAt": "2026-12-12T16:40:29.006433+00:00"
+      "lastCheckedAt": "2026-12-12T21:21:32.657Z"
     },
     "worksheets": {
       "target": 5000,
-      "verifiedProductionCount": 5563,
+      "verifiedProductionCount": 5594,
       "remaining": 0,
       "qualityVerification": "Resource-level acceptance receipts and live catalogue; further review tracked separately",
       "dependencies": "Verified educational resources",
       "status": "met",
-      "productionEvidence": "https://kitaalef.com/api/editorial/progress",
+      "productionEvidence": "content/completion/daily-ga4-union-live.json",
       "nextAction": "Verify current production and complete remaining educational scope",
-      "lastCheckedAt": "2026-12-12T16:40:29.006433+00:00"
+      "lastCheckedAt": "2026-12-12T21:21:32.657Z"
     },
     "toolsAndGames": {
       "target": 300,
@@ -511,9 +511,9 @@
       "qualityVerification": "Resource-level acceptance receipts and live catalogue; further review tracked separately",
       "dependencies": "Verified educational resources",
       "status": "complete",
-      "productionEvidence": "content/completion/length-practice-live.json",
+      "productionEvidence": "content/completion/daily-ga4-union-live.json",
       "nextAction": "Verify current production and complete remaining educational scope",
-      "lastCheckedAt": "2026-12-12T16:40:29.006433+00:00"
+      "lastCheckedAt": "2026-12-12T21:21:32.657Z"
     },
     "games": {
       "target": 30,
@@ -522,9 +522,9 @@
       "qualityVerification": "Resource-level acceptance receipts and live catalogue; further review tracked separately",
       "dependencies": "Verified educational resources",
       "status": "complete",
-      "productionEvidence": "https://kitaalef.com/api/editorial/progress",
+      "productionEvidence": "content/completion/daily-ga4-union-live.json",
       "nextAction": "Verify current production and complete remaining educational scope",
-      "lastCheckedAt": "2026-12-12T16:40:29.006433+00:00"
+      "lastCheckedAt": "2026-12-12T21:21:32.657Z"
     },
     "calendarPages": {
       "target": 100,
@@ -533,9 +533,9 @@
       "qualityVerification": "Resource-level acceptance receipts and live catalogue; further review tracked separately",
       "dependencies": "Verified educational resources",
       "status": "complete",
-      "productionEvidence": "https://kitaalef.com/api/editorial/progress",
+      "productionEvidence": "content/completion/daily-ga4-union-live.json",
       "nextAction": "Verify current production and complete remaining educational scope",
-      "lastCheckedAt": "2026-12-12T16:40:29.006433+00:00"
+      "lastCheckedAt": "2026-12-12T21:21:32.657Z"
     },
     "institutions": {
       "target": 40,
@@ -544,31 +544,31 @@
       "qualityVerification": "Resource-level acceptance receipts and live catalogue; further review tracked separately",
       "dependencies": "Verified educational resources",
       "status": "complete",
-      "productionEvidence": "https://kitaalef.com/api/editorial/progress",
+      "productionEvidence": "content/completion/daily-ga4-union-live.json",
       "nextAction": "Verify current production and complete remaining educational scope",
-      "lastCheckedAt": "2026-12-12T16:40:29.006433+00:00"
+      "lastCheckedAt": "2026-12-12T21:21:32.657Z"
     },
     "healthyNewsSources": {
       "target": 100,
-      "verifiedProductionCount": 117,
+      "verifiedProductionCount": 105,
       "remaining": 0,
       "qualityVerification": "Resource-level acceptance receipts and live catalogue; further review tracked separately",
       "dependencies": "Verified educational resources",
       "status": "complete",
-      "productionEvidence": "https://kitaalef.com/api/editorial/progress",
+      "productionEvidence": "content/completion/daily-ga4-union-live.json",
       "nextAction": "Verify current production and complete remaining educational scope",
-      "lastCheckedAt": "2026-12-12T16:40:29.006433+00:00"
+      "lastCheckedAt": "2026-12-12T21:21:32.657Z"
     },
     "publicPagesExcludingNews": {
       "target": 9600,
-      "verifiedProductionCount": 10441,
+      "verifiedProductionCount": 10474,
       "remaining": 0,
       "qualityVerification": "Resource-level acceptance receipts and live catalogue; further review tracked separately",
       "dependencies": "Verified educational resources",
       "status": "met",
-      "productionEvidence": "https://kitaalef.com/api/editorial/progress",
+      "productionEvidence": "content/completion/daily-ga4-union-live.json",
       "nextAction": "Verify current production and complete remaining educational scope",
-      "lastCheckedAt": "2026-12-12T16:40:29.006433+00:00"
+      "lastCheckedAt": "2026-12-12T21:21:32.657Z"
     },
     "reviewedIntents": {
       "target": 824,
@@ -577,9 +577,9 @@
       "qualityVerification": "Resource-level acceptance receipts and live catalogue; further review tracked separately",
       "dependencies": "Verified educational resources",
       "status": "complete",
-      "productionEvidence": "https://kitaalef.com/api/editorial/progress",
+      "productionEvidence": "content/completion/daily-ga4-union-live.json",
       "nextAction": "Verify current production and complete remaining educational scope",
-      "lastCheckedAt": "2026-12-12T16:40:29.006433+00:00"
+      "lastCheckedAt": "2026-12-12T21:21:32.657Z"
     },
     "reviewedPhrases": {
       "target": 4739,
@@ -588,31 +588,31 @@
       "qualityVerification": "Resource-level acceptance receipts and live catalogue; further review tracked separately",
       "dependencies": "Verified educational resources",
       "status": "complete",
-      "productionEvidence": "https://kitaalef.com/api/editorial/progress",
+      "productionEvidence": "content/completion/daily-ga4-union-live.json",
       "nextAction": "Verify current production and complete remaining educational scope",
-      "lastCheckedAt": "2026-12-12T16:40:29.006433+00:00"
+      "lastCheckedAt": "2026-12-12T21:21:32.657Z"
     },
     "workedExercises": {
       "target": 50000,
-      "verifiedProductionCount": 2457,
-      "remaining": 47543,
-      "qualityVerification": "The bubble sort and selection sort lessons each gained twelve worked problems. Checked 24 added answers independently, then verified both protected prints including all 24 questions, solutions and footer codes.",
+      "verifiedProductionCount": 2481,
+      "remaining": 47519,
+      "qualityVerification": "Two new high-school lessons with 24 worked tasks. Independent roster and probability calculations passed. Both protected prints, all 16 footers and both quizzes passed.",
       "dependencies": "Verified educational resources",
       "status": "in_progress",
-      "productionEvidence": "content/completion/sorting-links-live.json",
+      "productionEvidence": "content/completion/daily-ga4-union-live.json",
       "nextAction": "Verify current production and complete remaining educational scope",
-      "lastCheckedAt": "2026-12-12T16:40:29.006433+00:00"
+      "lastCheckedAt": "2026-12-12T21:21:32.657Z"
     },
     "detailedExplanations": {
       "target": 1000,
-      "verifiedProductionCount": 1012,
+      "verifiedProductionCount": 1014,
       "remaining": 0,
       "qualityVerification": "Thirteen worked explanations embedded in public lessons verified over three releases, including three original measurement problems with checked extensions.",
       "dependencies": "Verified educational resources",
       "status": "complete",
-      "productionEvidence": "https://kitaalef.com/api/editorial/progress",
+      "productionEvidence": "content/completion/daily-ga4-union-live.json",
       "nextAction": "Verify current production and complete remaining educational scope",
-      "lastCheckedAt": "2026-12-12T16:40:29.006433+00:00"
+      "lastCheckedAt": "2026-12-12T21:21:32.657Z"
     },
     "calendarAndInstitutionPages": {
       "target": 300,
@@ -621,12 +621,12 @@
       "qualityVerification": "300 unique sets of dates and titles. Checked the canonical, caption, official links and all 2,885 rows against the live release. For the twelve additions, verified 168 rows against 13 source publications and checked all twelve A4 prints.",
       "dependencies": "Verified educational resources",
       "status": "met",
-      "productionEvidence": "content/completion/campus-planning-live.json",
+      "productionEvidence": "content/completion/daily-ga4-union-live.json",
       "nextAction": "Review changed schedules and source failures. Keep the current 300 distinct calendars useful and revisit expired entries.",
-      "lastCheckedAt": "2026-12-12T16:40:29.006433+00:00"
+      "lastCheckedAt": "2026-12-12T21:21:32.657Z"
     }
   },
-  "deployment": "dep-dcen6i0jo6nc73c8mpd0",
+  "deployment": "dep-dcercs3bc2fs73cfirj0",
   "automationReceipts": [
     {
       "id": "Automation_e58f29f628588191a7618304ed85e1d5",
@@ -1308,7 +1308,7 @@
   "blockers": {
     "xai": "Closed per owner 2026-12-08; not tracked.",
     "github_ci": "Resolved: GitHub Actions running and green on #194–#197.",
-    "news": "Sources flow (#205), but every institution-news attempt stops at circuit-auth; last news published 2026-12-04. The provider reports the key as valid but the account's team as blocked (checked 2026-12-09). News resumes automatically once the provider account is unblocked; owner action on the provider account.",
+    "news": "The feed includes a newer publication at 2026-12-11T14:00:02+00:00. The prior December 4 cutoff is obsolete. Ongoing worker and provider status require separate evidence.",
     "deploy_downtime": "Accepted by owner 2026-12-08: not an issue once building stops."
   },
   "preschoolScienceVerification": {
@@ -2027,5 +2027,14 @@
       "reviewedPhrases": 4739
     },
     "distinctPublicCanonicals": 11012
+  },
+  "dailyAnalyticsAndUnionVerification": {
+    "receipt": "content/completion/daily-ga4-union-live.json",
+    "release": "ba7d7ed5e97affcff9b0188fc42259f481d5089d",
+    "checkedUTC": "2026-12-12T21:21:32.657Z",
+    "newLessons": 2,
+    "verifiedAddedExercises": 24,
+    "liveGA4Confirmed": false,
+    "liveSuperAdminConfirmed": false
   }
 }
