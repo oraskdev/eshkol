@@ -1,7 +1,7 @@
 {
   "specification": "Master Completion, Growth Intelligence & Autonomous Operations, sections 1–26",
-  "verifiedAt": "2026-12-12T10:30:33.407347+00:00",
-  "verifiedRelease": "8b2fd511b8242bc4e1223941b4fb9dbfa5729a18",
+  "verifiedAt": "2026-12-12T11:33:47.765182+00:00",
+  "verifiedRelease": "078181ba536ed97b1df1f2d97c94a1c93770d21e",
   "worksheetsAutomation": "Automation_e58f29f628588191a7618304ed85e1d5",
   "growthAutomation": "Automation_129a876ce01081918ed3114a92204970",
   "terms": "Coverage pairs without age-matched primary evidence are tracked separately. Public URLs, distinct worked prompts, explanation sections, computer capabilities and provider index membership are different measurements.",
@@ -136,13 +136,13 @@
       "requirement": "Educational library",
       "target": "See numerical targets",
       "verifiedProductionCount": null,
-      "remaining": "47,639 worked exercises remain against the 50,000 target.",
-      "qualityVerification": "The prime number sieve and factor trees each gained twelve worked problems. Checked 24 added answers independently, then verified both protected prints including all 24 questions, solutions and footer codes.",
+      "remaining": "47,615 worked exercises remain against the 50,000 target.",
+      "qualityVerification": "The equal group and image sizing lessons each gained twelve worked problems. Checked 24 added answers independently, then verified both protected prints including all 24 questions, solutions and footer codes.",
       "dependencies": "Curriculum, sources and editorial proof",
       "status": "in_progress",
       "productionEvidence": "content/completion/time-measurement-live.json",
       "nextAction": "Continue adding original practice to existing lessons with a documented learning gap. Check each numerical result independently and verify the signed print output.",
-      "lastCheckedAt": "2026-12-12T09:21:35.300699+00:00",
+      "lastCheckedAt": "2026-12-12T11:33:47.765182+00:00",
       "clockReadingEvidence": "content/completion/clock-reading-live.json",
       "lengthExplorerEvidence": "content/completion/length-explorer-live.json",
       "massVolumeLabEvidence": "content/completion/mass-volume-lab-live.json",
@@ -153,7 +153,8 @@
       "decimalGridsEvidence": "content/completion/decimal-grids-live.json",
       "placeValueEvidence": "content/completion/place-value-live.json",
       "divisionNewsEvidence": "content/completion/division-news-live.json",
-      "primeDraftEvidence": "content/completion/primes-draft-live.json"
+      "primeDraftEvidence": "content/completion/primes-draft-live.json",
+      "ratioNewsEvidence": "content/completion/ratios-news-live.json"
     },
     {
       "section": "10",
@@ -166,8 +167,8 @@
       "status": "in_progress",
       "productionEvidence": "content/completion/preschool-geometry-34-live.json",
       "nextAction": "Continue exact age/subject batches through hourly worksheet track.",
-      "lastCheckedAt": "2026-12-12T10:30:33.407347+00:00",
-      "inventoryEvidence": "content/completion/calendar-ranges-live.json"
+      "lastCheckedAt": "2026-12-12T11:33:47.765182+00:00",
+      "inventoryEvidence": "content/completion/ratios-news-live.json"
     },
     {
       "section": "11",
@@ -206,8 +207,8 @@
       "status": "in_progress",
       "productionEvidence": "content/completion/length-practice-live.json",
       "nextAction": "Retain individual play checks separately from the live tools and games inventory. Review the remaining untested interactions and accessibility.",
-      "lastCheckedAt": "2026-12-12T10:30:33.407347+00:00",
-      "inventoryEvidence": "content/completion/calendar-ranges-live.json"
+      "lastCheckedAt": "2026-12-12T11:33:47.765182+00:00",
+      "inventoryEvidence": "content/completion/ratios-news-live.json"
     },
     {
       "section": "14",
@@ -232,12 +233,14 @@
       "dependencies": "Official sources and Render scheduler",
       "status": "in_progress",
       "productionEvidence": "https://kitaalef.com/api/editorial/progress",
-      "nextAction": "Verify the first new draft outcome on the existing scheduled worker. Verify the seven-day breakdown with national access.",
-      "lastCheckedAt": "2026-12-12T09:21:35.300699+00:00",
+      "nextAction": "Review repeated evidence failures from official sources. Verify a new report against its publisher and RSS feed when a fresh eligible record passes the existing review.",
+      "lastCheckedAt": "2026-12-12T11:33:47.765182+00:00",
       "newsHoldsEvidence": "content/completion/division-news-live.json",
       "newsHoldsVerification": "Verified a previously missed Library of Congress teaching article against the first-party feed. Five isolated holds grouped by four reasons without free text. Live privileged verification remains pending.",
       "draftChecksEvidence": "content/completion/primes-draft-live.json",
-      "draftChecksVerification": "Verified eight fixed categories for draft failures and corrected author instructions. Nine isolated holds grouped by seven reasons without free text. Live privileged verification remains pending."
+      "draftChecksVerification": "Verified eight fixed categories for draft failures and corrected author instructions. Nine isolated holds grouped by seven reasons without free text. Live privileged verification remains pending.",
+      "topicalHoldsEvidence": "content/completion/ratios-news-live.json",
+      "topicalHoldsVerification": "Verified intersection counts and fixed categories, including unrelated historical holds. No publication is attributed to diagnostics."
     },
     {
       "section": "16",
@@ -245,13 +248,13 @@
       "target": "300 useful calendar/institution pages",
       "verifiedProductionCount": 276,
       "remaining": 24,
-      "qualityVerification": "Five additional schedules from six official pages. Checked 69 entries against source calendars, interval overlaps and five A4 prints.",
+      "qualityVerification": "Live accepted inventory from the editorial progress API. Earlier page-level calendar reviews are retained separately.",
       "dependencies": "Official institution and authority publications",
       "status": "in_progress",
       "productionEvidence": "content/completion/uk-university-terms-live.json",
       "nextAction": "Publish and verify the remaining 24 distinct calendar or institution pages from primary sources.",
-      "lastCheckedAt": "2026-12-12T10:30:33.407347+00:00",
-      "inventoryEvidence": "content/completion/calendar-ranges-live.json"
+      "lastCheckedAt": "2026-12-12T11:33:47.765182+00:00",
+      "inventoryEvidence": "content/completion/ratios-news-live.json"
     },
     {
       "section": "17",
@@ -324,11 +327,13 @@
       "status": "in_progress",
       "productionEvidence": "docs/evidence/KitaAlef-measurement-previews.zip",
       "nextAction": "Monitor the existing Render and hourly queues; prevent conflicting writes.",
-      "lastCheckedAt": "2026-12-12T09:21:35.300699+00:00",
+      "lastCheckedAt": "2026-12-12T11:33:47.765182+00:00",
       "newsHoldsEvidence": "content/completion/division-news-live.json",
       "newsHoldsVerification": "Verified a previously missed Library of Congress teaching article against the first-party feed. Five isolated holds grouped by four reasons without free text. Live privileged verification remains pending.",
       "draftChecksEvidence": "content/completion/primes-draft-live.json",
-      "draftChecksVerification": "Verified eight fixed categories for draft failures and corrected author instructions. Nine isolated holds grouped by seven reasons without free text. Live privileged verification remains pending."
+      "draftChecksVerification": "Verified eight fixed categories for draft failures and corrected author instructions. Nine isolated holds grouped by seven reasons without free text. Live privileged verification remains pending.",
+      "topicalHoldsEvidence": "content/completion/ratios-news-live.json",
+      "topicalHoldsVerification": "Verified intersection counts and fixed categories, including unrelated historical holds. No publication is attributed to diagnostics."
     },
     {
       "section": "22",
@@ -422,7 +427,7 @@
       "status": "met",
       "productionEvidence": "https://kitaalef.com/api/editorial/progress",
       "nextAction": "Verify current production and complete remaining educational scope",
-      "lastCheckedAt": "2026-12-12T10:30:33.407347+00:00"
+      "lastCheckedAt": "2026-12-12T11:33:47.765182+00:00"
     },
     "lessons": {
       "target": 2000,
@@ -433,7 +438,7 @@
       "status": "met",
       "productionEvidence": "https://kitaalef.com/api/editorial/progress",
       "nextAction": "Verify current production and complete remaining educational scope",
-      "lastCheckedAt": "2026-12-12T10:30:33.407347+00:00"
+      "lastCheckedAt": "2026-12-12T11:33:47.765182+00:00"
     },
     "worksheets": {
       "target": 5000,
@@ -444,7 +449,7 @@
       "status": "met",
       "productionEvidence": "https://kitaalef.com/api/editorial/progress",
       "nextAction": "Verify current production and complete remaining educational scope",
-      "lastCheckedAt": "2026-12-12T10:30:33.407347+00:00"
+      "lastCheckedAt": "2026-12-12T11:33:47.765182+00:00"
     },
     "toolsAndGames": {
       "target": 300,
@@ -455,7 +460,7 @@
       "status": "complete",
       "productionEvidence": "content/completion/length-practice-live.json",
       "nextAction": "Verify current production and complete remaining educational scope",
-      "lastCheckedAt": "2026-12-12T10:30:33.407347+00:00"
+      "lastCheckedAt": "2026-12-12T11:33:47.765182+00:00"
     },
     "games": {
       "target": 30,
@@ -466,7 +471,7 @@
       "status": "complete",
       "productionEvidence": "https://kitaalef.com/api/editorial/progress",
       "nextAction": "Verify current production and complete remaining educational scope",
-      "lastCheckedAt": "2026-12-12T10:30:33.407347+00:00"
+      "lastCheckedAt": "2026-12-12T11:33:47.765182+00:00"
     },
     "calendarPages": {
       "target": 100,
@@ -477,7 +482,7 @@
       "status": "complete",
       "productionEvidence": "https://kitaalef.com/api/editorial/progress",
       "nextAction": "Verify current production and complete remaining educational scope",
-      "lastCheckedAt": "2026-12-12T10:30:33.407347+00:00"
+      "lastCheckedAt": "2026-12-12T11:33:47.765182+00:00"
     },
     "institutions": {
       "target": 40,
@@ -488,7 +493,7 @@
       "status": "complete",
       "productionEvidence": "https://kitaalef.com/api/editorial/progress",
       "nextAction": "Verify current production and complete remaining educational scope",
-      "lastCheckedAt": "2026-12-12T10:30:33.407347+00:00"
+      "lastCheckedAt": "2026-12-12T11:33:47.765182+00:00"
     },
     "healthyNewsSources": {
       "target": 100,
@@ -499,7 +504,7 @@
       "status": "complete",
       "productionEvidence": "https://kitaalef.com/api/editorial/progress",
       "nextAction": "Verify current production and complete remaining educational scope",
-      "lastCheckedAt": "2026-12-12T10:30:33.407347+00:00"
+      "lastCheckedAt": "2026-12-12T11:33:47.765182+00:00"
     },
     "publicPagesExcludingNews": {
       "target": 9600,
@@ -510,7 +515,7 @@
       "status": "met",
       "productionEvidence": "https://kitaalef.com/api/editorial/progress",
       "nextAction": "Verify current production and complete remaining educational scope",
-      "lastCheckedAt": "2026-12-12T10:30:33.407347+00:00"
+      "lastCheckedAt": "2026-12-12T11:33:47.765182+00:00"
     },
     "reviewedIntents": {
       "target": 824,
@@ -521,7 +526,7 @@
       "status": "complete",
       "productionEvidence": "https://kitaalef.com/api/editorial/progress",
       "nextAction": "Verify current production and complete remaining educational scope",
-      "lastCheckedAt": "2026-12-12T10:30:33.407347+00:00"
+      "lastCheckedAt": "2026-12-12T11:33:47.765182+00:00"
     },
     "reviewedPhrases": {
       "target": 4739,
@@ -532,18 +537,18 @@
       "status": "complete",
       "productionEvidence": "https://kitaalef.com/api/editorial/progress",
       "nextAction": "Verify current production and complete remaining educational scope",
-      "lastCheckedAt": "2026-12-12T10:30:33.407347+00:00"
+      "lastCheckedAt": "2026-12-12T11:33:47.765182+00:00"
     },
     "workedExercises": {
       "target": 50000,
-      "verifiedProductionCount": 2361,
-      "remaining": 47639,
-      "qualityVerification": "The prime number sieve and factor trees each gained twelve worked problems. Checked 24 added answers independently, then verified both protected prints including all 24 questions, solutions and footer codes.",
+      "verifiedProductionCount": 2385,
+      "remaining": 47615,
+      "qualityVerification": "The equal group and image sizing lessons each gained twelve worked problems. Checked 24 added answers independently, then verified both protected prints including all 24 questions, solutions and footer codes.",
       "dependencies": "Verified educational resources",
       "status": "in_progress",
-      "productionEvidence": "content/completion/primes-draft-live.json",
+      "productionEvidence": "content/completion/ratios-news-live.json",
       "nextAction": "Verify current production and complete remaining educational scope",
-      "lastCheckedAt": "2026-12-12T10:30:33.407347+00:00"
+      "lastCheckedAt": "2026-12-12T11:33:47.765182+00:00"
     },
     "detailedExplanations": {
       "target": 1000,
@@ -554,7 +559,7 @@
       "status": "complete",
       "productionEvidence": "https://kitaalef.com/api/editorial/progress",
       "nextAction": "Verify current production and complete remaining educational scope",
-      "lastCheckedAt": "2026-12-12T10:30:33.407347+00:00"
+      "lastCheckedAt": "2026-12-12T11:33:47.765182+00:00"
     },
     "calendarAndInstitutionPages": {
       "target": 300,
@@ -565,10 +570,10 @@
       "status": "in_progress",
       "productionEvidence": "content/completion/calendar-ranges-live.json",
       "nextAction": "Verify current production and complete remaining educational scope",
-      "lastCheckedAt": "2026-12-12T10:30:33.407347+00:00"
+      "lastCheckedAt": "2026-12-12T11:33:47.765182+00:00"
     }
   },
-  "deployment": "dep-dcehrf5bedkc73br3ok0",
+  "deployment": "dep-dceipcdbedkc73bs2730",
   "automationReceipts": [
     {
       "id": "Automation_e58f29f628588191a7618304ed85e1d5",
@@ -1705,6 +1710,32 @@
       "lessons": 2020,
       "worksheets": 5563,
       "workedExercises": 2361,
+      "detailedExplanations": 1012,
+      "calendarAndInstitutionPages": 276,
+      "games": 31,
+      "toolsAndGames": 301,
+      "calendarPages": 276,
+      "institutions": 56,
+      "healthyNewsSources": 117,
+      "publicPagesExcludingNews": 10417,
+      "reviewedIntents": 824,
+      "reviewedPhrases": 4739
+    }
+  },
+  "ratioNewsVerification": {
+    "receipt": "ratios-news-live.json",
+    "checkedUTC": "2026-12-12T11:33:47.765182+00:00",
+    "release": "078181ba536ed97b1df1f2d97c94a1c93770d21e",
+    "addedExercises": 24,
+    "lessons": [
+      "https://kitaalef.com/learn/reduced-ratio",
+      "https://kitaalef.com/learn/aspect-fit"
+    ],
+    "catalogueCounts": {
+      "guides": 2238,
+      "lessons": 2020,
+      "worksheets": 5563,
+      "workedExercises": 2385,
       "detailedExplanations": 1012,
       "calendarAndInstitutionPages": 276,
       "games": 31,
