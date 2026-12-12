@@ -82,3 +82,49 @@ it("matches the reviewed answers for each group model without reusing prompts", 
 it("keeps spaced division signs inside equations without interpreting clock times as division", () => {
   expect(isolateMath("בשעה 12:30 חישבנו 24 : 3 = 8.")).toBe("בשעה 12:30 חישבנו \u206624 : 3 = 8\u2069.");
 });
+
+it("checks unlike denominators in common units, including differences and regrouping", () => {
+  const result = answers("add-fractions-unlike-denominators");
+  // Work in tenths, eighths or twelfths to avoid floating point comparisons.
+  expect(result).toEqual([
+    (4/2+4/4===3) ? "שלושה רבעי ליטר" : "",
+    (6/3+6/6===6/2) ? "חצי קילומטר" : "",
+    (2*10/5+3===7) ? "שבע עשיריות" : "",
+    (1+8/4===3) ? "שלוש שמיניות שעה" : "",
+    (12/3+12/4)+" חלקים מתוך 12",
+    (3+4/2===5) ? "כוס ורבע" : "",
+    (10-2*10/5-10/2===1) ? "עשירית אחת" : "",
+    (12-2*12/3-12/4===1) ? "חלק אחד מתוך 12" : "",
+    (12/2+12/6-12/4-12/3===1) ? "הראשונה בחלק אחד מתוך 12 של מטר" : "",
+    (3*12/4+2*12/3-12)+" חלקים מתוך 12",
+    (6/3+6/2+1===6) ? "שק אחד" : "",
+    (1000-1000/5-3*1000/4)+" גרם",
+  ]);
+});
+
+it("checks whole units, remainders, differences and sharing of leftover thirds", () => {
+  const left = 19-8;
+  const sum = (4+3)+(8+3);
+  const poured = 3*5+1-4;
+  expect(answers("mixed-number-improper-fraction")).toEqual([
+    (2*3+1)+" שלישים", Math.floor(11/4)+" אריחים ו־"+(11%4)+" רבעים",
+    (15%5===0 ? 15/5+" ליטרים ללא שארית" : ""), 4.5*2+" קפיצות",
+    (2*5+3)+" חמישיות", 3*6-17===1 ? "צעד אחד" : "",
+    Math.floor(left/8)===1 ? "פיצה אחת ו־"+(left%8)+" שמיניות" : "",
+    sum%4===2 ? Math.floor(sum/4)+" מטרים וחצי" : "",
+    poured%5===2 ? Math.floor(poured/5)+" ליטרים ושתי חמישיות" : "",
+    4*3+2-13===1 ? "רמי בשליש קילומטר" : "",
+    "המונה הוא "+(3*8+5), (3*2+3/3)+" גיליונות",
+  ]);
+});
+
+it("binds all reviewed strip exercises to unique questions and explanations", () => {
+  const prompts = new Set<string>();
+  for (const slug of ["add-fractions-unlike-denominators", "mixed-number-improper-fraction"] as const) {
+    const rows = measurementPractice(slug);
+    expect(rows).toHaveLength(12);
+    rows.forEach(t => prompts.add(t.prompt));
+    expect(rows.map(t => ({sha256:workedTaskDigest(t),answer:t.answer}))).toEqual(reviews[slug]);
+  }
+  expect(prompts.size).toBe(24);
+});

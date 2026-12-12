@@ -2,7 +2,8 @@ import { navigationSection, publicNavigation, previewMetric, publicPreviewEvents
 import { growthPeriod } from "@/lib/growth/period";
 import { requireZone } from "@/lib/auth/session";
 import { prisma } from "@/lib/db";
-import { visitorStats } from "@/lib/services/visitor-stats";
+import { nationalTraffic } from "@/lib/growth/national-traffic";
+import { dailyTrafficRows } from "@/lib/growth/traffic-days";
 export const dynamic="force-dynamic";
 function field(value: string|number) {
   let text=String(value);
@@ -29,21 +30,21 @@ export async function GET(request: Request) {
       ...pairs.map(p => [p.from,p.to,p.count,period.first,period.last])], "navigation-"+period.first+"-"+period.last);
   }
   const [traffic, newAccounts, actions]=await Promise.all([
-    visitorStats(days,period),
+    nationalTraffic(period),
     prisma.learningAccount.count({where:{createdAt:{gte:since,lt:until}}}),
     prisma.learningEvent.groupBy({by:["kind"],where:{at:{gte:since,lt:until}},_count:{_all:true}})
   ]);
   const rows:(string|number)[][]=[
-    ["section","key","count","secondary","period_days"],
-    ["summary","consented page views",traffic.views,"",days],
-    ["summary","sum of daily visitor estimates",traffic.uniques,"",days],
-    ["summary","new public learning accounts",newAccounts,"",days],
-    ...traffic.byDay.map(r=>["daily",r.day,r.views,r.visitors,days]),
-    ...traffic.pages.map(r=>["top public page",r.path,r.views,r.visitors,days]),
-    ...traffic.referrers.map(r=>["referrer",r.name,r.count,"",days]),
-    ...actions.map(a=>["action events",a.kind,a._count._all,"",days]),
+    ["section","key","count","secondary","period_days","visibility","utc_day_state"],
+    ["summary","consented page views",traffic.views ?? "","",days,"visible days only",""],
+    ["summary","sum of daily visitor estimates",traffic.uniques ?? "","",days,"visible days only",""],
+    ["summary","new public learning accounts",newAccounts,"",days,"",""],
+    ...dailyTrafficRows(period,traffic.byDay),
+    ...traffic.pages.map(r=>["top public page",r.path,r.views,r.visitors,days,"visible days only",""]),
+    ...traffic.referrers.map(r=>["referrer",r.name,r.count,"",days,"visible days only",""]),
+    ...actions.map(a=>["action events",a.kind,a._count._all,"",days,"",""]),
   ];
-  return csv(rows,days+"d");
+  return csv(rows,period.first+"-"+period.last);
 }
 
 function csv(rows:(string|number)[][], filename:string) {

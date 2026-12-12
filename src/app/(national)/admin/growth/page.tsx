@@ -11,7 +11,7 @@ import { growthPeriod, type GrowthSelection } from "@/lib/growth/period";
 import Link from "next/link";
 import { requireZone } from "@/lib/auth/session";
 import { prisma } from "@/lib/db";
-import { visitorStats } from "@/lib/services/visitor-stats";
+import { nationalTraffic, nationalPresence } from "@/lib/growth/national-traffic";
 import { allResources, labels, type Action } from "@/lib/learning/catalog";
 import { allWorksheets } from "@/lib/learning/worksheet-catalog";
 import { worksheetEntries, worksheetSourcesForBand, matchWorksheet, worksheetOptions } from "@/lib/learning/worksheet-filters";
@@ -97,7 +97,7 @@ export default async function GrowthPage({searchParams}:{searchParams:Promise<Gr
   const {days,since,until,prior,priorUntil}=period;
   const monthStart=new Date(Date.UTC(now.getUTCFullYear(),now.getUTCMonth(),1));
   const [traffic, totalAccounts, newAccounts, previousAccounts, verified, personas, activity, funnel, topSheets, news, radar, spend, reserve, published] = await Promise.all([
-    visitorStats(days,period),
+    nationalTraffic(period),
     prisma.learningAccount.count(),
     prisma.learningAccount.count({where:{createdAt:{gte:since,lt:until}}}),
     prisma.learningAccount.count({where:{createdAt:{gte:prior,lt:priorUntil}}}),
@@ -123,7 +123,9 @@ export default async function GrowthPage({searchParams}:{searchParams:Promise<Gr
   }
   const sortedFunnel=[...stages].sort((a,b)=>b[1].prompt-a[1].prompt);
   const prompts=sortedFunnel.reduce((a,[,v])=>a+v.prompt,0), registered=sortedFunnel.reduce((a,[,v])=>a+v.registered,0);
-  const previousTraffic=await visitorStats(days,{since:prior,until:priorUntil});
+  const [previousTraffic, presence] = await Promise.all([
+    nationalTraffic({since: prior, until: priorUntil}, true), nationalPresence(now),
+  ]);
   const guides=published.find(r=>r.channel==="magazine")?._count._all??0;
   const newsTotal=published.find(r=>r.channel==="news")?._count._all??0;
   const gscConfigured=isGscConfigured();
@@ -150,10 +152,11 @@ export default async function GrowthPage({searchParams}:{searchParams:Promise<Gr
       <nav className="growth-ranges" aria-label="טווח הדוח">{["1","yesterday","7","30","90","365"].map(d=><Link prefetch={false} href={"/admin/growth?d="+d} aria-current={period.label===d?"page":undefined} key={d}>{d==="1"?"היום":d==="yesterday"?"אתמול":d==="365"?"שנה":d+" ימים"}</Link>)}</nav>
     </header>
     <form className="growth-period" action="/admin/growth"><label>מתאריך<input type="date" required name="from" defaultValue={period.first}/></label><label>עד תאריך<input type="date" required name="to" defaultValue={period.last}/></label><button>הצגת הטווח</button><small>ימי הדוח לפי UTC · נתוני צפייה גולמיים נשמרים עד 180 יום</small></form>{period.invalid && <p role="alert">בחרו טווח תקין של עד שנה שמסתיים היום או לפניו. מוצגים שבעת הימים האחרונים.</p>}<div id="reports" className="growth-utility"><a className="growth-export" href={"/admin/growth/export?"+period.query}>ייצוא CSV</a><LiveRefresh defaultAuto={false} intervalMs={60000} updated={new Intl.DateTimeFormat("he-IL",{timeZone:"Asia/Jerusalem",hour:"2-digit",minute:"2-digit",second:"2-digit"}).format(now)}/></div>
+    <p className="growth-muted" id="traffic-coverage">סיכומי הצפיות והמבקרים, הפירוט לפי מקור ועמוד וקובץ הייצוא כוללים רק ימים עם חמישה מבקרים לפחות. קבוצות קטנות מוסתרות. מקף מציין נתון חסר או מוסתר.</p>
     <div className="growth-metrics">
-      <Metric label="פעילים באתר כעת" value={fmt(traffic.live)} hint="אותות פעילות בהסכמה, 5 דקות"/>
-      <Metric label="צפיות בטווח" value={fmt(traffic.views)} hint={fmt(previousTraffic.views)+" צפיות בטווח ההשוואה הקודם"}/>
-      <Metric label="מבקרים יומיים מצטברים" value={fmt(traffic.uniques)} hint="אומדן; אינו מספר אנשים ייחודיים לכל התקופה"/>
+      <Metric label="פעילים באתר כעת" value={presence.live === null ? "—" : fmt(presence.live)} hint="אותות פעילות בהסכמה, 5 דקות"/>
+      <Metric label="צפיות בטווח" value={traffic.views === null ? "—" : fmt(traffic.views)} hint={previousTraffic.views === null ? "אין נתון זמין בטווח הקודם" : fmt(previousTraffic.views)+" צפיות בטווח ההשוואה הקודם"}/>
+      <Metric label="מבקרים יומיים מצטברים" value={traffic.uniques === null ? "—" : fmt(traffic.uniques)} hint="אומדן; אינו מספר אנשים ייחודיים לכל התקופה"/>
       <Metric label="נרשמים חדשים" value={fmt(newAccounts)} hint={fmt(previousAccounts)+" בטווח הקודם באותו אורך"} href={"/admin/growth/accounts?scope=period&"+period.query} cta="לצפייה בנרשמים ←"/>
       <Metric label="מי מצטרף ומאיפה" value={fmt(newAccounts)} hint="ערוץ, קמפיין, דף נחיתה, מכשיר ושפה של הנרשמים" href={"/admin/growth/joiners?"+period.query} cta="לניתוח המצטרפים ←"/>
       <Metric label="חשבונות למידה" value={fmt(totalAccounts)} hint={fmt(verified)+" עם אימייל מאומת"} href="/admin/growth/accounts" cta="לכל החשבונות ←"/>
@@ -193,6 +196,6 @@ export default async function GrowthPage({searchParams}:{searchParams:Promise<Gr
     <ProviderStatus/>
     <StorageStatus/>
     <GrowthAssistant/>
-    <Insights period={period} live={traffic.active} gaps={cov.missing}/>
+    <Insights period={period} live={presence.active} gaps={cov.missing}/>
   </div>;
 }
