@@ -1,5 +1,7 @@
 # KitaAlef Growth Intelligence — implementation and acceptance
 
+[Grade three length measurement](KitaAlef-GRADE-THREE-MEASUREMENT-2026-12-12.md) adds ten verified standalone printables and forty solved tasks. Catalogue thresholds still need individual print review elsewhere.
+
 [Grade two length measurement](KitaAlef-GRADE-TWO-MEASUREMENT-2026-12-12.md) adds ten verified standalone printables and forty staged tasks. Catalogue thresholds still need individual print review elsewhere.
 
 [Grade one length measurement](KitaAlef-GRADE-ONE-MEASUREMENT-2026-12-12.md) adds ten verified standalone printables and forty staged tasks. Catalogue thresholds still need individual print review elsewhere.
