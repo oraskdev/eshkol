@@ -52,3 +52,14 @@
 
 /* Accessibility: the floating launcher overlapped KPI cards; the workspace uses an in-flow sidebar button instead. */
 body:has(.growth-workspace) .access-launch{display:none}
+
+/* Keep daily links readable even for long date selections. */
+.growth-chart { overflow-x:auto; padding: .3rem .25rem .4rem; }
+.growth-chart > div { min-width:2.35rem; }
+.growth-chart span.growth-chart-track { align-items:center; justify-content:center; }
+.growth-chart [data-partial="true"] .growth-chart-track {
+  background-image:repeating-linear-gradient(135deg,transparent 0 5px,#7f93a94d 5px 8px);
+}
+.growth-chart [data-partial="true"] i {
+  background:repeating-linear-gradient(135deg,#265ea9 0 5px,#84b0dc 5px 8px);
+}

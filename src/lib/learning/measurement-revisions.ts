@@ -12,6 +12,8 @@ export const measurementRevisions: Readonly<Partial<Record<string, string>>> = {
   "/tools/displaced-volume-per-object": "2026-12-05",
   "/learn/clock-hour-half-hour": "2026-12-11",
   "/learn/clock-five-minute-steps": "2026-12-11",
+  "/learn/fraction-of-a-set-counters": "2026-12-12",
+  "/learn/whole-from-unit-fraction": "2026-12-12",
   "/learn/fraction-benchmark": "2026-12-12",
   "/learn/equivalent-fractions-number-line": "2026-12-12",
   "/learn/clock-midnight": "2026-12-12",
