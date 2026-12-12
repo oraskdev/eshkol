@@ -245,3 +245,7 @@ The directory reached 300 distinct schedules. A date-range check shows consecuti
 ## December 12 daily GA4 comparison and set overlap
 
 [Release evidence and remaining checks](KitaAlef-DAILY-GA4-UNION-2026-12-12.md) cover daily GA4 activity alongside local consented views and 24 verified exercises in two Hebrew lessons.
+
+## December 12 inspection issues by section
+
+[Release checks and limitations](KitaAlef-SECTION-INSPECTIONS-2026-12-12.md) cover reconciled Google inspection issues by section and two interactive lessons on probability tables with 24 worked exercises.
