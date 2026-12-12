@@ -1,5 +1,6 @@
 import { describe, expect, it } from "vitest";
-import { calendarOutlook, calendarPeriodDays, findCalendarPeriods } from "@/lib/learning/calendar-collections";
+import { calendarReview } from "@/lib/growth/calendar-review";
+import { calendars, calendarWindow, calendarOutlook, calendarPeriodDays, findCalendarPeriods } from "@/lib/learning/calendar-collections";
 
 const calendar = {
   slug: "example",
@@ -57,4 +58,40 @@ it("counts both ends of the published period, including leap days and clock chan
   expect(calendarPeriodDays("2027-01-04", "2027-01-04")).toBe(1);
   expect(calendarPeriodDays("2028-02-28", "2028-03-01")).toBe(3);
   expect(calendarPeriodDays("2027-03-25", "2027-03-29")).toBe(5);
+});
+
+
+it("clips overlapping periods, preserves table links and counts shared days once",()=>{
+  const dates: Parameters<typeof calendarWindow>[0]=[
+    ["later","2028-03-03","2028-03-07"], ["early","2028-02-24","2028-02-29"],
+    ["leap","2028-02-29","2028-03-01"], ["same","2028-02-29","2028-02-29"],
+  ];
+  const window=calendarWindow(dates,"2028-02-28","2028-03-04")!;
+  expect(window.days).toBe(6);
+  expect(window.covered).toBe(5);
+  expect(window.periods.map(p=>p.index)).toEqual([1,2,3,0]);
+  expect(window.periods[0].start).toBe("2028-02-28");
+  expect(window.periods[3].end).toBe("2028-03-04");
+  expect(calendarWindow(dates,"2028-03-02","2028-03-02")?.covered).toBe(0);
+  expect(calendarWindow(dates,"2028-02-29","2028-02-29")?.covered).toBe(1);
+  expect(calendarWindow(dates,"2028-03-04","2028-02-28")).toBeNull();
+  expect(calendarWindow(dates,"2027-02-29","2028-02-28")).toBeNull();
+  expect(calendarWindow(dates,["2027-02-28"],"2028-02-28")).toBeNull();
+});
+
+it("keeps active and upcoming calendars off the review list and sorts by actual last end",()=>{
+  const copy = {...calendar,slug:"earlier",dates:calendar.dates.slice(0,1)};
+  const unsorted = {...calendar,dates:[...calendar.dates].reverse()};
+  expect(calendarReview([copy,unsorted],"2028-02-29").active).toBe(2);
+  expect(calendarReview([copy,unsorted],"2028-03-01").upcoming).toBe(1);
+  expect(calendarReview([copy,unsorted],"2028-03-04").past.map(row=>row.end)).toEqual(["2028-03-03","2028-02-29"]);
+});
+
+it("preserves exam gaps, overlapping breaks and different registration deadlines in the US schedules",()=>{
+  const at=(prefix:string,start:string,end=start)=>calendarWindow(calendars.find(c=>c.slug.startsWith(prefix))!.dates,start,end)!;
+  expect(at("uw-madison-","2026-12-13").periods.map(p=>p.index)).toEqual([4]);
+  expect(at("ut-austin-","2027-05-02").covered).toBe(0);
+  expect(at("penn-state-","2027-03-06","2027-03-08")).toMatchObject({covered:3,periods:[{index:8},{index:9}]});
+  expect(at("upenn-","2027-02-02").covered).toBe(1);
+  expect(at("rice-undergraduate-","2027-04-24","2027-04-27").covered).toBe(4);
 });
