@@ -2,7 +2,7 @@ import { notFound } from "next/navigation";
 import { resultPage } from "@/lib/learning/result-pages";
 import { ResultPages } from "./ResultPages";
 import { ToolDirectory } from "./ToolDirectory";
-import { calendars, findCalendarPeriods } from "@/lib/learning/calendar-collections";
+import { calendars, findCalendarPeriods, validCalendarDay } from "@/lib/learning/calendar-collections";
 import { instruments } from "@/lib/learning/tool-catalog";
 import { puzzleIndex } from "@/lib/learning/puzzle-index";
 import { WorksheetFinder } from "./WorksheetFinder";
@@ -42,10 +42,11 @@ export function bandName(b: string, t: T, heGrade = false) {
   const g = b.replace(/[׳״]/g, "");
   return grades.includes(g) ? gradeLabel(g, t.locale) : t(b);
 }
-export async function Calendars({ institution, q, on }: { institution?: string; q: string; on: string }) {
+export async function Calendars({ institution, q, on, through }: { institution?: string; q: string; on: string; through: string }) {
   const t = await getT();
-  const { results, invalidDate } = findCalendarPeriods(calendars, q, on);
-  const filtered = Boolean(q.trim() || on);
+  const { results, invalidDate } = findCalendarPeriods(calendars, q, on, through);
+  const selection = on && !invalidDate ? "?" + new URLSearchParams(through ? { on, through } : { on }) + "#calendar-outlook" : "";
+  const filtered = Boolean(q.trim() || on || through);
   const calendarPath = localePath(t.locale, "/calendars");
   const directoryPath = calendarPath + (institution ? "?" + new URLSearchParams({ institution }) : "") + "#calendar-directory";
   const formatter = new Intl.DateTimeFormat(DATE_LOCALE[t.locale], { dateStyle: "medium", timeZone: "UTC" });
@@ -112,19 +113,20 @@ export async function Calendars({ institution, q, on }: { institution?: string; 
         available={["download", "print"]}
       />
       <h2 id="calendar-directory">{t("לוחות ייעודיים לפי מוסד ומסגרת")}</h2>
-      <form className="calendar-search" action={calendarPath + "#calendar-directory"} role="search" aria-labelledby="calendar-directory">
+      <form key={JSON.stringify([q, on, through])} className="calendar-search" action={calendarPath + "#calendar-directory"} role="search" aria-labelledby="calendar-directory">
         {institution && <input type="hidden" name="institution" value={institution} />}
         <label>{t("שם מוסד או מועד")}<input name="q" type="search" maxLength={100} defaultValue={q} /></label>
-        <label>{t("מועדים החלים בתאריך")}<input name="on" type="date" defaultValue={invalidDate ? "" : on} /></label>
+        <label>{t("מועדים החלים בתאריך")}<input name="on" type="date" defaultValue={validCalendarDay(on) ? on : ""} /></label>
+        <label>{t("עד תאריך (לא חובה)")}<input name="through" type="date" defaultValue={validCalendarDay(through) ? through : ""} /></label>
         <button type="submit">{t("חיפוש")}</button>
         {filtered && <Link href={directoryPath}>{t("ניקוי החיפוש")}</Link>}
       </form>
-      {invalidDate ? <p>{t("יש לבחור תאריך תקין.")}</p> : filtered && (
+      {invalidDate ? <p role="alert">{through ? t("בחרו תאריכים תקינים. תאריך הסיום צריך לחול ביום ההתחלה או אחריו.") : t("יש לבחור תאריך תקין.")}</p> : filtered && (
         <p role="status">{results.length ? t("לוחות שנמצאו: {n}").replace("{n}", formatNumber(results.length, t.locale)) : t("לא נמצאו לוחות מתאימים. נסו תאריך אחר או חיפוש קצר יותר.")}</p>
       )}
       <div className="resource-grid">
         {results.map(({ calendar: c, periods: matches }) => (
-          <Link key={c.slug} href={localePath(t.locale, "/calendars/" + c.slug) + (on ? "?on=" + encodeURIComponent(on) : "")}>
+          <Link key={c.slug} href={localePath(t.locale, "/calendars/" + c.slug) + selection}>
             <strong>{c.title}</strong>
             <p>{c.scope}</p>
             {matches.length > 0 && <ul>{matches.map(([name, start, end]) => (
@@ -144,6 +146,7 @@ export async function Calendars({ institution, q, on }: { institution?: string; 
       <form action={calendarPath + "#universities"}>
         {q && <input type="hidden" name="q" value={q} />}
         {on && <input type="hidden" name="on" value={on} />}
+        {through && <input type="hidden" name="through" value={through} />}
         <label>
           {t("בחירת מוסד")}{" "}
           <select name="institution" defaultValue={institution || ""}>
@@ -212,11 +215,13 @@ export async function Catalog({
   subject = "",
   institution,
   on = "",
+  through = "",
   level = "",
 }: {
   page?: string;
   institution?: string;
   on?: string;
+  through?: string;
   level?: string;
   center: Center;
   q?: string;
@@ -271,7 +276,7 @@ export async function Catalog({
       </>
     );
   }
-  if (center === "calendars") return <Calendars institution={institution} q={q} on={on} />;
+  if (center === "calendars") return <Calendars institution={institution} q={q} on={on} through={through} />;
   if (center === "worksheets") return <WorksheetFinder page={page} selection={{band, subject, level, q}} />;
   if (center === "games") return <GameIndex />;
   const pool = allResources().filter(

@@ -17,7 +17,7 @@ export async function generateMetadata({ params, searchParams }: Props) {
   const metadata = await localizedMetadata("/" + center, (t) => hubMeta(center, t));
   if (center === "calendars") {
     const filters = await searchParams;
-    if (filters.q || filters.on) return { ...metadata, robots: { index: false, follow: true } };
+    if (filters.q || filters.on || filters.through) return { ...metadata, robots: { index: false, follow: true } };
   }
   if (["calendars", "tools", "calculators", "games"].includes(center)) return metadata;
   return resultMetadata(metadata, "/" + center, await searchParams);
