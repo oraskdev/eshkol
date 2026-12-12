@@ -229,3 +229,7 @@ The lesson library links directly to pages with the same language, subject and a
 ## December 12 academic calendar search
 
 The institution directory accepts inclusive date ranges. Twelve new Hebrew calendars cover term dates, exam windows, course registration and graduation. [Official sources, live print checks and current totals](KitaAlef-ACADEMIC-TERMS-2026-12-12.md)
+
+## December 12 calendar planning and coverage
+
+The directory reached 300 distinct schedules. A date-range check shows consecutive days without a listed event and links each interval to the full directory. [Live inventory and primary sources](KitaAlef-CAMPUS-PLANNING-2026-12-12.md)
