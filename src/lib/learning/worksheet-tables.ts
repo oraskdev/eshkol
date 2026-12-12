@@ -1,6 +1,24 @@
 type ResourceTable = { caption: string; headers: string[]; rows: string[][] };
 
 const tables: Record<string, ResourceTable> = {
+  "crayons-half-step-chart": {
+    caption: "מדידת צבעים בחצאי סנטימטרים",
+    headers: ["צבע", "מספר מרווחי חצי"],
+    rows: [
+      ["כחול", "8"],
+      ["אדום", "11"],
+      ["ירוק", "10"],
+    ],
+  },
+  "paper-boats-quarter-marks": {
+    caption: "מדידת הסירות ברבעי סנטימטרים",
+    headers: ["סירה", "מספר מרווחי רבע"],
+    rows: [
+      ["גל", "24"],
+      ["ים", "25"],
+      ["רוח", "30"],
+    ],
+  },
   "bean-height-journal": {
     caption: "גובה השתילים בסנטימטרים",
     headers: ["שתיל", "תחילת השבוע", "סוף השבוע"],
