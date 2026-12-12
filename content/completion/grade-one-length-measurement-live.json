@@ -1,0 +1,710 @@
+{
+  "release": "ae77d3534e542f2a83d6eab9ea72fb3bde896e59",
+  "render": {
+    "status": "live",
+    "id": "dep-dceoc7mq1p3s73coo3r0",
+    "release": "ae77d3534e542f2a83d6eab9ea72fb3bde896e59",
+    "trigger": "new_commit",
+    "finishedAt": "2026-12-12T17:53:15.842134Z"
+  },
+  "checkedUTC": "2026-12-12T17:53:43.143215+00:00",
+  "lessonURL": "https://kitaalef.com/learn/grade-one-repeat-a-length-unit",
+  "linksFromLesson": [
+    "ribbons-at-the-pin",
+    "paper-gauge-for-a-shelf",
+    "pencils-in-two-rooms",
+    "bookmark-clip-chain",
+    "snail-between-flags",
+    "stamp-strip-window",
+    "two-sizes-one-bench",
+    "border-with-corner-gap",
+    "walk-one-block-at-a-time",
+    "train-bridges-and-cars"
+  ],
+  "worksheetPR": "https://github.com/oraskdev/eshkol/pull/424",
+  "productionPR": "https://github.com/oraskdev/eshkol/pull/425",
+  "checks": [
+    "https://github.com/oraskdev/eshkol/actions/runs/49003001154/job/150723948370",
+    "https://github.com/oraskdev/eshkol/actions/runs/49004785255/job/150729688002"
+  ],
+  "grade": "א",
+  "subject": "מדידה",
+  "sources": [
+    {
+      "url": "https://corestandards.org/wp-content/uploads/2023/09/Math_Standards1.pdf#page=16",
+      "sha256": "2d28ded26c7394f55525550e32bb96786da2e9a3276ccca8873e80ebcdebab11"
+    },
+    {
+      "url": "https://ies.ed.gov/ncee/WWC/Docs/PracticeGuide/early_math_pg_111313.pdf",
+      "sha256": "2cb8b9d2e406c72107c435bbbecf6a6f7101cb1e07cefb1fd8dd96f59aeb03bf"
+    }
+  ],
+  "standard": "1.MD.A.1–2, page 16. Indirect length comparisons and iterating equal units.",
+  "answerReview": "Checked ordered endpoints, counterexamples, numbered intervals, shifted coverage sets, unit exchange and exhaustive car combinations independently. Reviewed reasoning and units for each task.",
+  "distinctAccepted": 10,
+  "acceptedTasks": 40,
+  "publicFilters": [
+    {
+      "url": "https://kitaalef.com/worksheets?band=%D7%90&subject=%D7%9E%D7%93%D7%99%D7%93%D7%94&level=",
+      "level": "",
+      "slugs": [
+        "bookmark-clip-chain",
+        "border-with-corner-gap",
+        "instruction-audience-action-requests",
+        "instruction-audience-misconception-check",
+        "instruction-audience-misconception-investigation",
+        "paper-gauge-for-a-shelf",
+        "pencils-in-two-rooms",
+        "practice-sequence-vs-checklist-55d8ac524921",
+        "ribbons-at-the-pin",
+        "snail-between-flags",
+        "stamp-strip-window",
+        "tile-pattern-seam-extend-pattern",
+        "train-bridges-and-cars",
+        "two-sizes-one-bench",
+        "walk-one-block-at-a-time"
+      ],
+      "acceptedSlugs": [
+        "ribbons-at-the-pin",
+        "paper-gauge-for-a-shelf",
+        "pencils-in-two-rooms",
+        "bookmark-clip-chain",
+        "snail-between-flags",
+        "stamp-strip-window",
+        "two-sizes-one-bench",
+        "border-with-corner-gap",
+        "walk-one-block-at-a-time",
+        "train-bridges-and-cars"
+      ]
+    },
+    {
+      "url": "https://kitaalef.com/worksheets?band=%D7%90&subject=%D7%9E%D7%93%D7%99%D7%93%D7%94&level=%D7%91%D7%A1%D7%99%D7%A1",
+      "level": "בסיס",
+      "slugs": [
+        "bookmark-clip-chain",
+        "border-with-corner-gap",
+        "paper-gauge-for-a-shelf",
+        "pencils-in-two-rooms",
+        "ribbons-at-the-pin",
+        "snail-between-flags",
+        "stamp-strip-window",
+        "train-bridges-and-cars",
+        "two-sizes-one-bench",
+        "walk-one-block-at-a-time"
+      ],
+      "acceptedSlugs": [
+        "ribbons-at-the-pin",
+        "paper-gauge-for-a-shelf",
+        "pencils-in-two-rooms",
+        "bookmark-clip-chain",
+        "snail-between-flags",
+        "stamp-strip-window",
+        "two-sizes-one-bench",
+        "border-with-corner-gap",
+        "walk-one-block-at-a-time",
+        "train-bridges-and-cars"
+      ]
+    },
+    {
+      "url": "https://kitaalef.com/worksheets?band=%D7%90&subject=%D7%9E%D7%93%D7%99%D7%93%D7%94&level=%D7%91%D7%99%D7%A0%D7%99%D7%99%D7%9D",
+      "level": "ביניים",
+      "slugs": [
+        "bookmark-clip-chain",
+        "border-with-corner-gap",
+        "paper-gauge-for-a-shelf",
+        "pencils-in-two-rooms",
+        "ribbons-at-the-pin",
+        "snail-between-flags",
+        "stamp-strip-window",
+        "train-bridges-and-cars",
+        "two-sizes-one-bench",
+        "walk-one-block-at-a-time"
+      ],
+      "acceptedSlugs": [
+        "ribbons-at-the-pin",
+        "paper-gauge-for-a-shelf",
+        "pencils-in-two-rooms",
+        "bookmark-clip-chain",
+        "snail-between-flags",
+        "stamp-strip-window",
+        "two-sizes-one-bench",
+        "border-with-corner-gap",
+        "walk-one-block-at-a-time",
+        "train-bridges-and-cars"
+      ]
+    },
+    {
+      "url": "https://kitaalef.com/worksheets?band=%D7%90&subject=%D7%9E%D7%93%D7%99%D7%93%D7%94&level=%D7%99%D7%99%D7%A9%D7%95%D7%9D",
+      "level": "יישום",
+      "slugs": [
+        "bookmark-clip-chain",
+        "border-with-corner-gap",
+        "instruction-audience-action-requests",
+        "instruction-audience-misconception-check",
+        "instruction-audience-misconception-investigation",
+        "paper-gauge-for-a-shelf",
+        "pencils-in-two-rooms",
+        "practice-sequence-vs-checklist-55d8ac524921",
+        "ribbons-at-the-pin",
+        "snail-between-flags",
+        "stamp-strip-window",
+        "tile-pattern-seam-extend-pattern",
+        "train-bridges-and-cars",
+        "two-sizes-one-bench",
+        "walk-one-block-at-a-time"
+      ],
+      "acceptedSlugs": [
+        "ribbons-at-the-pin",
+        "paper-gauge-for-a-shelf",
+        "pencils-in-two-rooms",
+        "bookmark-clip-chain",
+        "snail-between-flags",
+        "stamp-strip-window",
+        "two-sizes-one-bench",
+        "border-with-corner-gap",
+        "walk-one-block-at-a-time",
+        "train-bridges-and-cars"
+      ]
+    },
+    {
+      "url": "https://kitaalef.com/worksheets?band=%D7%90&subject=%D7%9E%D7%93%D7%99%D7%93%D7%94&level=%D7%94%D7%A2%D7%9E%D7%A7%D7%94",
+      "level": "העמקה",
+      "slugs": [
+        "bookmark-clip-chain",
+        "border-with-corner-gap",
+        "paper-gauge-for-a-shelf",
+        "pencils-in-two-rooms",
+        "ribbons-at-the-pin",
+        "snail-between-flags",
+        "stamp-strip-window",
+        "train-bridges-and-cars",
+        "two-sizes-one-bench",
+        "walk-one-block-at-a-time"
+      ],
+      "acceptedSlugs": [
+        "ribbons-at-the-pin",
+        "paper-gauge-for-a-shelf",
+        "pencils-in-two-rooms",
+        "bookmark-clip-chain",
+        "snail-between-flags",
+        "stamp-strip-window",
+        "two-sizes-one-bench",
+        "border-with-corner-gap",
+        "walk-one-block-at-a-time",
+        "train-bridges-and-cars"
+      ]
+    }
+  ],
+  "olderUnaccepted": [
+    "instruction-audience-action-requests",
+    "instruction-audience-misconception-check",
+    "instruction-audience-misconception-investigation",
+    "practice-sequence-vs-checklist-55d8ac524921",
+    "tile-pattern-seam-extend-pattern"
+  ],
+  "olderReview": "Inherited measurement from a composite discipline. Messages, packing and pattern prompts do not establish length measurement. Excluded from print acceptance.",
+  "signedPDFs": [
+    {
+      "slug": "ribbons-at-the-pin",
+      "tasks": 4,
+      "pages": 2,
+      "signedContentHash": "16cf7bd7198c4593345d202f8c190a89880603959ff8be0884cacd8477135e4f",
+      "previewHash": "d90f5288d51b39d29eca7e9c64f0511b9ea1ba38131e7ec3e690c44b82c8d0f8",
+      "bodyPixelDifference": 0.695,
+      "watermarks": 2
+    },
+    {
+      "slug": "paper-gauge-for-a-shelf",
+      "tasks": 4,
+      "pages": 2,
+      "signedContentHash": "642c5a2909e084c5fca3a3012f3e45a7ed1cca60b709aa0ae5ee8fd0edf16afa",
+      "previewHash": "074a00ecdec5f3b1d62964d8a7e90e2b39e4b6dba33299bde89491992b93e4a5",
+      "bodyPixelDifference": 0.584,
+      "watermarks": 2
+    },
+    {
+      "slug": "pencils-in-two-rooms",
+      "tasks": 4,
+      "pages": 2,
+      "signedContentHash": "ccf055af642e565babc6fbeb476fef7c131a703f34f182c702d5d8a833e59683",
+      "previewHash": "9e8be9d26ff592444ad3da46950af90b6fb069fee863ac1b2274b4a6caa02289",
+      "bodyPixelDifference": 0.725,
+      "watermarks": 2
+    },
+    {
+      "slug": "bookmark-clip-chain",
+      "tasks": 4,
+      "pages": 2,
+      "signedContentHash": "0c026fdc0554bad1049957a10eb664d236ca4ab3201be931f82ee65b575775e8",
+      "previewHash": "a2e4a683fda04d4ab9e5822b289454bc93c9c63a3ebbeddb1d28fe33c35fb501",
+      "bodyPixelDifference": 0.7,
+      "watermarks": 2
+    },
+    {
+      "slug": "snail-between-flags",
+      "tasks": 4,
+      "pages": 2,
+      "signedContentHash": "16c639dccb3e813736128491dbc492e9a2dcbda4c2d5cdc85c929a9a1a5a54da",
+      "previewHash": "caf0982479cef3a05ea34f5693eb1981bbf4f93ac27a5fc37e8e64c4ce858d1b",
+      "bodyPixelDifference": 0.712,
+      "watermarks": 2
+    },
+    {
+      "slug": "stamp-strip-window",
+      "tasks": 4,
+      "pages": 2,
+      "signedContentHash": "8937e9620b3026255ccd073fcb41a735a4719b8d1bb90c0ce8a3f7f2649838c3",
+      "previewHash": "fd83a1cd5d94a67052c75b0d9cc1b982c3eb39d17e9900344005f3f2949653d3",
+      "bodyPixelDifference": 0.725,
+      "watermarks": 2
+    },
+    {
+      "slug": "two-sizes-one-bench",
+      "tasks": 4,
+      "pages": 2,
+      "signedContentHash": "97e1defa443cf009794435e19e0768af3416c2563947b200ae815033deda79b5",
+      "previewHash": "eaa97349f48de9efb0c0bf9e811cada788379353e921690d8ca6aa95bfc2548b",
+      "bodyPixelDifference": 0.775,
+      "watermarks": 2
+    },
+    {
+      "slug": "border-with-corner-gap",
+      "tasks": 4,
+      "pages": 2,
+      "signedContentHash": "72914ffea05cada96981af970f431aa454553cc00e011ef424b70f6887150d17",
+      "previewHash": "3b0e30651f3f3f7a7e7c1ef43e2e2ec5b8b18aba1467508ec27e0027fca4fa8a",
+      "bodyPixelDifference": 0.801,
+      "watermarks": 2
+    },
+    {
+      "slug": "walk-one-block-at-a-time",
+      "tasks": 4,
+      "pages": 2,
+      "signedContentHash": "8771bf3e68b2fe66b19308aa9f6968a045fdf5a6ac6a1231ea9fd9be9a8769f5",
+      "previewHash": "dd14a3e03ba00cdf7fe998df5ad060643b2b158484edf5d65e231fe078e368ee",
+      "bodyPixelDifference": 0.766,
+      "watermarks": 2
+    },
+    {
+      "slug": "train-bridges-and-cars",
+      "tasks": 4,
+      "pages": 2,
+      "signedContentHash": "85f95e04cbaee90319fc2b4937a2deba17e2bad9295cb5f6a4a568a02148f343",
+      "previewHash": "79acc184bc21dd5be6541ea246b43ee6c2a3b023dd171173ce219c941d75ac05",
+      "bodyPixelDifference": 0.707,
+      "watermarks": 2
+    }
+  ],
+  "qrFooters": [
+    {
+      "page": 1,
+      "url": "https://kitaalef.com/worksheets/ribbons-at-the-pin"
+    },
+    {
+      "page": 2,
+      "url": "https://kitaalef.com/worksheets/ribbons-at-the-pin"
+    },
+    {
+      "page": 1,
+      "url": "https://kitaalef.com/worksheets/paper-gauge-for-a-shelf"
+    },
+    {
+      "page": 2,
+      "url": "https://kitaalef.com/worksheets/paper-gauge-for-a-shelf"
+    },
+    {
+      "page": 1,
+      "url": "https://kitaalef.com/worksheets/pencils-in-two-rooms"
+    },
+    {
+      "page": 2,
+      "url": "https://kitaalef.com/worksheets/pencils-in-two-rooms"
+    },
+    {
+      "page": 1,
+      "url": "https://kitaalef.com/worksheets/bookmark-clip-chain"
+    },
+    {
+      "page": 2,
+      "url": "https://kitaalef.com/worksheets/bookmark-clip-chain"
+    },
+    {
+      "page": 1,
+      "url": "https://kitaalef.com/worksheets/snail-between-flags"
+    },
+    {
+      "page": 2,
+      "url": "https://kitaalef.com/worksheets/snail-between-flags"
+    },
+    {
+      "page": 1,
+      "url": "https://kitaalef.com/worksheets/stamp-strip-window"
+    },
+    {
+      "page": 2,
+      "url": "https://kitaalef.com/worksheets/stamp-strip-window"
+    },
+    {
+      "page": 1,
+      "url": "https://kitaalef.com/worksheets/two-sizes-one-bench"
+    },
+    {
+      "page": 2,
+      "url": "https://kitaalef.com/worksheets/two-sizes-one-bench"
+    },
+    {
+      "page": 1,
+      "url": "https://kitaalef.com/worksheets/border-with-corner-gap"
+    },
+    {
+      "page": 2,
+      "url": "https://kitaalef.com/worksheets/border-with-corner-gap"
+    },
+    {
+      "page": 1,
+      "url": "https://kitaalef.com/worksheets/walk-one-block-at-a-time"
+    },
+    {
+      "page": 2,
+      "url": "https://kitaalef.com/worksheets/walk-one-block-at-a-time"
+    },
+    {
+      "page": 1,
+      "url": "https://kitaalef.com/worksheets/train-bridges-and-cars"
+    },
+    {
+      "page": 2,
+      "url": "https://kitaalef.com/worksheets/train-bridges-and-cars"
+    }
+  ],
+  "guestDenied": 401,
+  "crossAccountDenied": 403,
+  "accessibilityAndMobile": {
+    "rows": [
+      {
+        "width": 320,
+        "rtl": true,
+        "card": true,
+        "detail": true,
+        "keyboardZoomFocus": true,
+        "saveGated": true,
+        "retryTested": true
+      },
+      {
+        "width": 390,
+        "rtl": true,
+        "card": true,
+        "detail": true,
+        "keyboardZoomFocus": true,
+        "saveGated": true,
+        "retryTested": false
+      },
+      {
+        "width": 430,
+        "rtl": true,
+        "card": true,
+        "detail": true,
+        "keyboardZoomFocus": true,
+        "saveGated": true,
+        "retryTested": false
+      },
+      {
+        "width": 768,
+        "rtl": true,
+        "card": true,
+        "detail": true,
+        "keyboardZoomFocus": true,
+        "saveGated": true,
+        "retryTested": false
+      },
+      {
+        "width": 1440,
+        "rtl": true,
+        "card": true,
+        "detail": true,
+        "keyboardZoomFocus": true,
+        "saveGated": true,
+        "retryTested": false
+      }
+    ],
+    "axe": [
+      {
+        "url": "https://kitaalef.com/worksheets?band=%D7%90&subject=%D7%9E%D7%93%D7%99%D7%93%D7%94",
+        "passed": 28,
+        "violations": [],
+        "manual": [
+          "color-contrast",
+          "label-content-name-mismatch"
+        ]
+      },
+      {
+        "url": "https://kitaalef.com/worksheets/ribbons-at-the-pin",
+        "passed": 26,
+        "violations": [],
+        "manual": [
+          "color-contrast",
+          "label-content-name-mismatch"
+        ]
+      },
+      {
+        "url": "https://kitaalef.com/learn/grade-one-repeat-a-length-unit",
+        "passed": 28,
+        "violations": [],
+        "manual": [
+          "color-contrast",
+          "label-content-name-mismatch"
+        ]
+      }
+    ]
+  },
+  "installedPWA": {
+    "release": "ae77d3534e542f2a83d6eab9ea72fb3bde896e59",
+    "manifestId": "https://kitaalef.com/",
+    "registration": {
+      "badgeCount": 0,
+      "fileHandlers": []
+    },
+    "pages": [
+      {
+        "name": "installed-pwa-navigation",
+        "url": "https://kitaalef.com/worksheets?band=%D7%90&subject=%D7%9E%D7%93%D7%99%D7%93%D7%94",
+        "width": 420,
+        "standalone": true
+      },
+      {
+        "name": "installed-pwa-worksheet",
+        "url": "https://kitaalef.com/worksheets/ribbons-at-the-pin",
+        "width": 420,
+        "standalone": true
+      },
+      {
+        "name": "installed-pwa-registration",
+        "url": "https://kitaalef.com/worksheets/ribbons-at-the-pin",
+        "width": 420,
+        "standalone": true
+      }
+    ]
+  },
+  "sitemaps": [
+    {
+      "url": "https://kitaalef.com/sitemap.xml",
+      "result": "pass"
+    },
+    {
+      "url": "https://kitaalef.com/sitemaps/site.xml",
+      "entries": 25,
+      "result": "pass"
+    },
+    {
+      "url": "https://kitaalef.com/sitemaps/learning.xml",
+      "entries": 2021,
+      "result": "pass"
+    },
+    {
+      "url": "https://kitaalef.com/sitemaps/worksheets.xml",
+      "entries": 5677,
+      "result": "pass"
+    },
+    {
+      "url": "https://kitaalef.com/sitemaps/kindergarten.xml",
+      "entries": 402,
+      "result": "pass"
+    },
+    {
+      "url": "https://kitaalef.com/sitemaps/teachers.xml",
+      "entries": 7,
+      "result": "pass"
+    },
+    {
+      "url": "https://kitaalef.com/sitemaps/parents.xml",
+      "entries": 1,
+      "result": "pass"
+    },
+    {
+      "url": "https://kitaalef.com/sitemaps/students.xml",
+      "entries": 1,
+      "result": "pass"
+    },
+    {
+      "url": "https://kitaalef.com/sitemaps/exams.xml",
+      "entries": 2,
+      "result": "pass"
+    },
+    {
+      "url": "https://kitaalef.com/sitemaps/games.xml",
+      "entries": 32,
+      "result": "pass"
+    },
+    {
+      "url": "https://kitaalef.com/sitemaps/tools.xml",
+      "entries": 272,
+      "result": "pass"
+    },
+    {
+      "url": "https://kitaalef.com/sitemaps/calendar.xml",
+      "entries": 301,
+      "result": "pass"
+    },
+    {
+      "url": "https://kitaalef.com/sitemaps/magazine.xml",
+      "entries": 2247,
+      "result": "pass"
+    },
+    {
+      "url": "https://kitaalef.com/sitemaps/news.xml",
+      "entries": 3,
+      "result": "pass"
+    },
+    {
+      "url": "https://kitaalef.com/sitemaps/recent-news.xml",
+      "entries": 1,
+      "result": "pass"
+    },
+    {
+      "url": "https://kitaalef.com/sitemaps/languages.xml",
+      "entries": 6,
+      "result": "pass"
+    }
+  ],
+  "baselineRelease": "64479bd199dbc2b63eee12cd69afa2aa51933628",
+  "policy": "age-matched-source-v1",
+  "catalogue": {
+    "eligibleCoverage": {
+      "total": 2548,
+      "satisfied": 1220,
+      "remaining": 1328,
+      "empty": 361
+    },
+    "before": {
+      "total": 2548,
+      "satisfied": 1216,
+      "remaining": 1332,
+      "empty": 364
+    },
+    "eligiblePairs": 637,
+    "unionsChecked": 637,
+    "unionsAtTen": 329,
+    "pairsAllFourAtTen": 297,
+    "distinctWorksheets": 5573,
+    "curriculumAssessment": 2287,
+    "generalPreschoolURLs": 19,
+    "thresholdsDependingOnGeneralPreschool": [
+      {
+        "band": "גן 3–4",
+        "subject": "חשיבה מתמטית",
+        "level": "יישום",
+        "matching": 13,
+        "cohortSpecific": 3
+      },
+      {
+        "band": "גן 4–5",
+        "subject": "חשיבה מתמטית",
+        "level": "יישום",
+        "matching": 10,
+        "cohortSpecific": 0
+      },
+      {
+        "band": "גן 2–3",
+        "subject": "חשיבה מתמטית",
+        "level": "יישום",
+        "matching": 10,
+        "cohortSpecific": 0
+      },
+      {
+        "band": "גן 2–3",
+        "subject": "מתמטיקה",
+        "level": "יישום",
+        "matching": 15,
+        "cohortSpecific": 5
+      }
+    ]
+  },
+  "previouslyAcceptedCohortsRechecked": [
+    {
+      "receipt": "preschool-spatial-56-live.json",
+      "printRelease": "9f45b924744103cad0665245881c728f334d8bee",
+      "unchangedAnswers": 40,
+      "uniqueURLs": 10,
+      "visibleByFilter": {
+        "all": 10,
+        "בסיס": 10,
+        "ביניים": 10,
+        "יישום": 10,
+        "העמקה": 10
+      }
+    },
+    {
+      "receipt": "preschool-health-34-live.json",
+      "printRelease": "a1abbe821652c23933e1b9629205e2bd69d98bbe",
+      "unchangedAnswers": 40,
+      "uniqueURLs": 10,
+      "visibleByFilter": {
+        "all": 10,
+        "בסיס": 10,
+        "ביניים": 10,
+        "יישום": 10,
+        "העמקה": 10
+      }
+    },
+    {
+      "receipt": "preschool-capacity-56-live.json",
+      "printRelease": "deb28cead81b8ec0fe1887ad22e0baf7b6c8d45d",
+      "unchangedAnswers": 40,
+      "uniqueURLs": 10,
+      "visibleByFilter": {
+        "all": 10,
+        "בסיס": 10,
+        "ביניים": 10,
+        "יישום": 10,
+        "העמקה": 10
+      }
+    },
+    {
+      "receipt": "preschool-hebrew-34-live.json",
+      "printRelease": "6f3eb9f8478d7c9f121b7c9f341ff0e2ba1cc31f",
+      "unchangedAnswers": 40,
+      "uniqueURLs": 10,
+      "visibleByFilter": {
+        "all": 10,
+        "בסיס": 10,
+        "ביניים": 10,
+        "יישום": 10,
+        "העמקה": 10
+      }
+    },
+    {
+      "receipt": "grade-one-paper-geometry-live.json",
+      "printRelease": "d5c83c1fe3ee83bcfde717d51aa574fa907cfd87",
+      "unchangedAnswers": 40,
+      "uniqueURLs": 10,
+      "visibleByFilter": {
+        "all": 19,
+        "בסיס": 19,
+        "ביניים": 19,
+        "יישום": 19,
+        "העמקה": 19
+      }
+    },
+    {
+      "receipt": "grade-two-array-geometry-live.json",
+      "printRelease": "298a673d29e1c97174cb71c167a6987bba70f469",
+      "unchangedAnswers": 40,
+      "uniqueURLs": 10,
+      "visibleByFilter": {
+        "all": 19,
+        "בסיס": 19,
+        "ביניים": 19,
+        "יישום": 19,
+        "העמקה": 19
+      }
+    }
+  ],
+  "searchIndexing": "Unconfirmed",
+  "verificationNotes": [
+    "The local suite passed 1237 tests in 74 files and TypeScript completed without errors. Local print QA used a disposable webpack configuration after temporary storage filled. The GitHub builds used the repository configuration.",
+    "After an environment restart the live checks used two isolated .invalid test accounts. No email is sent to that reserved domain. Exclude QA actions when interpreting engagement.",
+    "The live site returned temporary HTTP 502 errors during deployment. All reported checks used the new release after recovery.",
+    "Automated accessibility checks flagged no violations. They leave contrast and label-name checks for manual review.",
+    "4 preschool thresholds depend on generic preschool pages. Verify exact ages before accepting them."
+  ]
+}
