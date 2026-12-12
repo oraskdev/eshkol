@@ -1,3 +1,4 @@
+import decimals from "./decimal-practice.json";
 import fractions from "./fraction-practice.json";
 import graphs from "./grade-three-graph-practice.json";
 import perimeter from "./grade-three-perimeter-practice.json";
@@ -7,13 +8,16 @@ import displacement from "./displacement-practice.json";
 import scales from "./scale-practice.json";
 import time from "./time-practice.json";
 
-const lessons = { ...fractions, ...displacement, ...scales, ...time, ...gradeThree, ...area, ...perimeter, ...graphs };
+const lessons = { ...decimals, ...fractions, ...displacement, ...scales, ...time, ...gradeThree, ...area, ...perimeter, ...graphs };
 
 export function measurementPractice(slug: string) {
   return Object.hasOwn(lessons, slug) ? lessons[slug as keyof typeof lessons] : [];
 }
 
 export function practiceHeadings(slug: string, graph: boolean) {
+  if (Object.hasOwn(decimals, slug)) {
+    return { questions: "תרגול במספרים עשרוניים", solutions: "פתרונות לתרגול במספרים עשרוניים" };
+  }
   if (slug === "add-fractions-unlike-denominators") {
     return { questions: "תרגול בשברים לכיתות ה׳–ו׳", solutions: "פתרונות לתרגול בשברים" };
   }
