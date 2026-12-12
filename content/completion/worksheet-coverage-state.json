@@ -1,6 +1,6 @@
 {
-  "release": "abad8962fa6534ca424ddc43ad8c066274d05ae3",
-  "asOf": "2026-12-12T19:08:00.397984+00:00",
+  "release": "f0f07dca0806ae30569688f72b9a1f74991bb21f",
+  "asOf": "2026-12-12T19:55:43.144622+00:00",
   "site": "https://kitaalef.com",
   "requirement": "Ten distinct appropriate worksheets in each eligible age, subject, and named difficulty. All-level views deduplicate shared worksheets. Unmapped subjects require curriculum assessment.",
   "policy": "age-matched-source-v1",
@@ -33,11 +33,11 @@
   "eligiblePairCount": 637,
   "eligibleCoverage": {
     "total": 2548,
-    "satisfied": 1224,
-    "remaining": 1324,
-    "empty": 358
+    "satisfied": 1228,
+    "remaining": 1320,
+    "empty": 355
   },
-  "allLevelsMet": 330,
+  "allLevelsMet": 331,
   "snapshot": "worksheet-coverage-matrix.json",
   "liveCatalogue": "https://kitaalef.com/api/learning/worksheet-coverage",
   "publicSitemap": "https://kitaalef.com/sitemap.xml",
@@ -107,7 +107,7 @@
   "liveEditorialCounts": {
     "guides": 2238,
     "lessons": 2020,
-    "worksheets": 5583,
+    "worksheets": 5593,
     "workedExercises": 2457,
     "detailedExplanations": 1012,
     "calendarAndInstitutionPages": 300,
@@ -116,16 +116,16 @@
     "calendarPages": 300,
     "institutions": 56,
     "healthyNewsSources": 115,
-    "publicPagesExcludingNews": 10461,
+    "publicPagesExcludingNews": 10471,
     "reviewedIntents": 824,
     "reviewedPhrases": 4739
   },
-  "uniquePublicCanonicals": 11001,
-  "printRuntimeRelease": "abad8962fa6534ca424ddc43ad8c066274d05ae3",
+  "uniquePublicCanonicals": 11011,
+  "printRuntimeRelease": "f0f07dca0806ae30569688f72b9a1f74991bb21f",
   "latestBatch": {
-    "cohort": "ב",
+    "cohort": "ג",
     "subject": "מדידה",
-    "receipt": "grade-two-length-measurement-live.json",
+    "receipt": "grade-three-length-measurement-live.json",
     "acceptedDistinct": 10,
     "newDistinct": 10,
     "byLevel": [

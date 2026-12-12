@@ -1,0 +1,1018 @@
+{
+  "release": "f0f07dca0806ae30569688f72b9a1f74991bb21f",
+  "render": {
+    "release": "f0f07dca0806ae30569688f72b9a1f74991bb21f",
+    "id": "dep-dceq4tmq1p3s73cr6480",
+    "status": "live",
+    "finishedAt": "2026-12-12T19:54:32.182175Z"
+  },
+  "checkedUTC": "2026-12-12T19:55:43.144622+00:00",
+  "lessonURL": "https://kitaalef.com/learn/offset-ruler-length",
+  "linksFromLesson": [
+    "crayons-half-step-chart",
+    "paper-boats-quarter-marks",
+    "frog-jumps-between-halves",
+    "thread-folds-and-quarters",
+    "leaf-plot-empty-column",
+    "missing-labels-on-a-scale",
+    "mat-pairs-same-span",
+    "bead-string-space",
+    "workshop-half-mark-test",
+    "two-rulers-one-sample"
+  ],
+  "worksheetPR": "https://github.com/oraskdev/eshkol/pull/431",
+  "productionPR": "https://github.com/oraskdev/eshkol/pull/432",
+  "checks": [
+    "https://github.com/oraskdev/eshkol/actions/runs/49015420377/job/150764291722",
+    "https://github.com/oraskdev/eshkol/actions/runs/49017238088/job/150770135496"
+  ],
+  "grade": "ג",
+  "subject": "מדידה",
+  "sources": [
+    {
+      "url": "https://corestandards.org/wp-content/uploads/2023/09/Math_Standards1.pdf#page=25",
+      "sha256": "2d28ded26c7394f55525550e32bb96786da2e9a3276ccca8873e80ebcdebab11"
+    },
+    {
+      "url": "https://www.nist.gov/pml/owm/si-units-length",
+      "sha256": "b74bc290f5059b48b7c9658a11df9177b7eb5114159ed0be99c61cd0a3aa92b0"
+    }
+  ],
+  "standard": "3.MD.B.4, page 25. Ruler readings and line plots. The original uses halves and fourths of an inch. These tasks adapt the subdivisions to centimeters using metric length units.",
+  "answerReview": "Independently checked frequencies, scale divisions, jump differences, repeated folding, all strip pairs, bead combinations, rod adjustments and measurement precision. Reviewed reasoning and units for each task.",
+  "distinctAccepted": 10,
+  "acceptedTasks": 40,
+  "publicFilters": [
+    {
+      "url": "https://kitaalef.com/worksheets?band=%D7%92&subject=%D7%9E%D7%93%D7%99%D7%93%D7%94&level=",
+      "level": "",
+      "slugs": [
+        "bead-string-space",
+        "crayons-half-step-chart",
+        "frog-jumps-between-halves",
+        "instruction-audience-action-requests",
+        "instruction-audience-misconception-check",
+        "instruction-audience-misconception-investigation",
+        "leaf-plot-empty-column",
+        "mat-pairs-same-span",
+        "missing-labels-on-a-scale",
+        "paper-boats-quarter-marks",
+        "practice-sequence-vs-checklist-55d8ac524921",
+        "thread-folds-and-quarters",
+        "tile-pattern-seam-extend-pattern",
+        "two-rulers-one-sample",
+        "workshop-half-mark-test"
+      ],
+      "acceptedSlugs": [
+        "crayons-half-step-chart",
+        "paper-boats-quarter-marks",
+        "frog-jumps-between-halves",
+        "thread-folds-and-quarters",
+        "leaf-plot-empty-column",
+        "missing-labels-on-a-scale",
+        "mat-pairs-same-span",
+        "bead-string-space",
+        "workshop-half-mark-test",
+        "two-rulers-one-sample"
+      ]
+    },
+    {
+      "url": "https://kitaalef.com/worksheets?band=%D7%92&subject=%D7%9E%D7%93%D7%99%D7%93%D7%94&level=%D7%91%D7%A1%D7%99%D7%A1",
+      "level": "בסיס",
+      "slugs": [
+        "bead-string-space",
+        "crayons-half-step-chart",
+        "frog-jumps-between-halves",
+        "leaf-plot-empty-column",
+        "mat-pairs-same-span",
+        "missing-labels-on-a-scale",
+        "paper-boats-quarter-marks",
+        "thread-folds-and-quarters",
+        "two-rulers-one-sample",
+        "workshop-half-mark-test"
+      ],
+      "acceptedSlugs": [
+        "crayons-half-step-chart",
+        "paper-boats-quarter-marks",
+        "frog-jumps-between-halves",
+        "thread-folds-and-quarters",
+        "leaf-plot-empty-column",
+        "missing-labels-on-a-scale",
+        "mat-pairs-same-span",
+        "bead-string-space",
+        "workshop-half-mark-test",
+        "two-rulers-one-sample"
+      ]
+    },
+    {
+      "url": "https://kitaalef.com/worksheets?band=%D7%92&subject=%D7%9E%D7%93%D7%99%D7%93%D7%94&level=%D7%91%D7%99%D7%A0%D7%99%D7%99%D7%9D",
+      "level": "ביניים",
+      "slugs": [
+        "bead-string-space",
+        "crayons-half-step-chart",
+        "frog-jumps-between-halves",
+        "leaf-plot-empty-column",
+        "mat-pairs-same-span",
+        "missing-labels-on-a-scale",
+        "paper-boats-quarter-marks",
+        "thread-folds-and-quarters",
+        "two-rulers-one-sample",
+        "workshop-half-mark-test"
+      ],
+      "acceptedSlugs": [
+        "crayons-half-step-chart",
+        "paper-boats-quarter-marks",
+        "frog-jumps-between-halves",
+        "thread-folds-and-quarters",
+        "leaf-plot-empty-column",
+        "missing-labels-on-a-scale",
+        "mat-pairs-same-span",
+        "bead-string-space",
+        "workshop-half-mark-test",
+        "two-rulers-one-sample"
+      ]
+    },
+    {
+      "url": "https://kitaalef.com/worksheets?band=%D7%92&subject=%D7%9E%D7%93%D7%99%D7%93%D7%94&level=%D7%99%D7%99%D7%A9%D7%95%D7%9D",
+      "level": "יישום",
+      "slugs": [
+        "bead-string-space",
+        "crayons-half-step-chart",
+        "frog-jumps-between-halves",
+        "instruction-audience-action-requests",
+        "instruction-audience-misconception-check",
+        "instruction-audience-misconception-investigation",
+        "leaf-plot-empty-column",
+        "mat-pairs-same-span",
+        "missing-labels-on-a-scale",
+        "paper-boats-quarter-marks",
+        "practice-sequence-vs-checklist-55d8ac524921",
+        "thread-folds-and-quarters",
+        "tile-pattern-seam-extend-pattern",
+        "two-rulers-one-sample",
+        "workshop-half-mark-test"
+      ],
+      "acceptedSlugs": [
+        "crayons-half-step-chart",
+        "paper-boats-quarter-marks",
+        "frog-jumps-between-halves",
+        "thread-folds-and-quarters",
+        "leaf-plot-empty-column",
+        "missing-labels-on-a-scale",
+        "mat-pairs-same-span",
+        "bead-string-space",
+        "workshop-half-mark-test",
+        "two-rulers-one-sample"
+      ]
+    },
+    {
+      "url": "https://kitaalef.com/worksheets?band=%D7%92&subject=%D7%9E%D7%93%D7%99%D7%93%D7%94&level=%D7%94%D7%A2%D7%9E%D7%A7%D7%94",
+      "level": "העמקה",
+      "slugs": [
+        "bead-string-space",
+        "crayons-half-step-chart",
+        "frog-jumps-between-halves",
+        "leaf-plot-empty-column",
+        "mat-pairs-same-span",
+        "missing-labels-on-a-scale",
+        "paper-boats-quarter-marks",
+        "thread-folds-and-quarters",
+        "two-rulers-one-sample",
+        "workshop-half-mark-test"
+      ],
+      "acceptedSlugs": [
+        "crayons-half-step-chart",
+        "paper-boats-quarter-marks",
+        "frog-jumps-between-halves",
+        "thread-folds-and-quarters",
+        "leaf-plot-empty-column",
+        "missing-labels-on-a-scale",
+        "mat-pairs-same-span",
+        "bead-string-space",
+        "workshop-half-mark-test",
+        "two-rulers-one-sample"
+      ]
+    }
+  ],
+  "olderUnaccepted": [
+    "instruction-audience-action-requests",
+    "instruction-audience-misconception-check",
+    "instruction-audience-misconception-investigation",
+    "practice-sequence-vs-checklist-55d8ac524921",
+    "tile-pattern-seam-extend-pattern"
+  ],
+  "olderReview": "Inherited measurement from a composite discipline. Messages, packing and pattern prompts do not establish length measurement. Excluded from print acceptance.",
+  "signedPDFs": [
+    {
+      "slug": "crayons-half-step-chart",
+      "tasks": 4,
+      "pages": 2,
+      "signedContentHash": "b9c9422c0858cfc8b49e500bd5dd8a8387982a5f496c2a3f997f0ea1c1ecba0e",
+      "previewHash": "83aaf1896d2ca7d9ab081bd5e94d933e190fde5d84e85515eb4aac516dd4056a",
+      "bodyPixelDifference": 1.07,
+      "watermarks": 2
+    },
+    {
+      "slug": "paper-boats-quarter-marks",
+      "tasks": 4,
+      "pages": 2,
+      "signedContentHash": "3812e1e6b6c3f80694d576d4cba78ddd59302617565dcb9ea8eeb931cacd4e02",
+      "previewHash": "cd52d9fb5de49a3a2b932192159a2e293bca1636975dcabc7e62c2954cc294f2",
+      "bodyPixelDifference": 1.154,
+      "watermarks": 2
+    },
+    {
+      "slug": "frog-jumps-between-halves",
+      "tasks": 4,
+      "pages": 2,
+      "signedContentHash": "73f2a900d6100f73b7b6d1c85da2d4d585c6b63576b8a434e7203e445c2f3cb6",
+      "previewHash": "8af8fa0fb6fa034a4fa872e36d65c316f991cf391c574da601290246f6d8b390",
+      "bodyPixelDifference": 0.772,
+      "watermarks": 2
+    },
+    {
+      "slug": "thread-folds-and-quarters",
+      "tasks": 4,
+      "pages": 2,
+      "signedContentHash": "e0202538e3de1482951013eeb8a9903813436686d868ee16dd57dad55a12cf3a",
+      "previewHash": "902c67fa0a208bd8b0bf69927f12119181427af4373a6ffd168c66b6145cb728",
+      "bodyPixelDifference": 0.808,
+      "watermarks": 2
+    },
+    {
+      "slug": "leaf-plot-empty-column",
+      "tasks": 4,
+      "pages": 2,
+      "signedContentHash": "3b0d809ba3691556ef3bc38041e808f75eb73f0a0050e118c43015e5ff8372d3",
+      "previewHash": "2e2be8c566a1cc80e05289af10805c381d4bcc16182bfe2710e8c4ae05a4a17b",
+      "bodyPixelDifference": 0.909,
+      "watermarks": 2
+    },
+    {
+      "slug": "missing-labels-on-a-scale",
+      "tasks": 4,
+      "pages": 2,
+      "signedContentHash": "84fb34cf7d82fc0e0ad3085c28822476efa051705927a8edf4962f44a85f96af",
+      "previewHash": "968cf40604c92834df3dd5fb81e3276b5108a5f4b4556acb698e51c3018a06dd",
+      "bodyPixelDifference": 0.787,
+      "watermarks": 2
+    },
+    {
+      "slug": "mat-pairs-same-span",
+      "tasks": 4,
+      "pages": 2,
+      "signedContentHash": "42d1203b2bf101ba0258cdb1fa09739b9e0b925d52671d5342f82947b7f3b320",
+      "previewHash": "72b1816efe74021d5d2f864d91a9b6ac4cd3d1036468e5e23d6967a76ef768d8",
+      "bodyPixelDifference": 0.848,
+      "watermarks": 2
+    },
+    {
+      "slug": "bead-string-space",
+      "tasks": 4,
+      "pages": 2,
+      "signedContentHash": "df070a2861348647f29365454a855d38a78ab74254334ffecd7c5529d350c64b",
+      "previewHash": "c158ba8805991a81a536f327865caf422b4eee57ed44f42b766d5781750355df",
+      "bodyPixelDifference": 0.764,
+      "watermarks": 2
+    },
+    {
+      "slug": "workshop-half-mark-test",
+      "tasks": 4,
+      "pages": 2,
+      "signedContentHash": "676c883799fb9f5bb93c991c1657d36ac2fdfc228c6d8b4d7fff027ea4daf8f5",
+      "previewHash": "0ba52e8b601ef4e5282c75306b8a37e75250a849ccf81f3bccede83730dac4c0",
+      "bodyPixelDifference": 0.806,
+      "watermarks": 2
+    },
+    {
+      "slug": "two-rulers-one-sample",
+      "tasks": 4,
+      "pages": 2,
+      "signedContentHash": "092c0daeaf2d0dcaa5438bd1f98d1c8dba47e142d81548e1419a0ac77d2b7f92",
+      "previewHash": "0d55aba431d1759a79ad4fec54c2d1a562455b55ad644ae81c0b1a5721f6c94a",
+      "bodyPixelDifference": 0.929,
+      "watermarks": 2
+    }
+  ],
+  "qrFooters": [
+    {
+      "page": 1,
+      "url": "https://kitaalef.com/worksheets/crayons-half-step-chart"
+    },
+    {
+      "page": 2,
+      "url": "https://kitaalef.com/worksheets/crayons-half-step-chart"
+    },
+    {
+      "page": 1,
+      "url": "https://kitaalef.com/worksheets/paper-boats-quarter-marks"
+    },
+    {
+      "page": 2,
+      "url": "https://kitaalef.com/worksheets/paper-boats-quarter-marks"
+    },
+    {
+      "page": 1,
+      "url": "https://kitaalef.com/worksheets/frog-jumps-between-halves"
+    },
+    {
+      "page": 2,
+      "url": "https://kitaalef.com/worksheets/frog-jumps-between-halves"
+    },
+    {
+      "page": 1,
+      "url": "https://kitaalef.com/worksheets/thread-folds-and-quarters"
+    },
+    {
+      "page": 2,
+      "url": "https://kitaalef.com/worksheets/thread-folds-and-quarters"
+    },
+    {
+      "page": 1,
+      "url": "https://kitaalef.com/worksheets/leaf-plot-empty-column"
+    },
+    {
+      "page": 2,
+      "url": "https://kitaalef.com/worksheets/leaf-plot-empty-column"
+    },
+    {
+      "page": 1,
+      "url": "https://kitaalef.com/worksheets/missing-labels-on-a-scale"
+    },
+    {
+      "page": 2,
+      "url": "https://kitaalef.com/worksheets/missing-labels-on-a-scale"
+    },
+    {
+      "page": 1,
+      "url": "https://kitaalef.com/worksheets/mat-pairs-same-span"
+    },
+    {
+      "page": 2,
+      "url": "https://kitaalef.com/worksheets/mat-pairs-same-span"
+    },
+    {
+      "page": 1,
+      "url": "https://kitaalef.com/worksheets/bead-string-space"
+    },
+    {
+      "page": 2,
+      "url": "https://kitaalef.com/worksheets/bead-string-space"
+    },
+    {
+      "page": 1,
+      "url": "https://kitaalef.com/worksheets/workshop-half-mark-test"
+    },
+    {
+      "page": 2,
+      "url": "https://kitaalef.com/worksheets/workshop-half-mark-test"
+    },
+    {
+      "page": 1,
+      "url": "https://kitaalef.com/worksheets/two-rulers-one-sample"
+    },
+    {
+      "page": 2,
+      "url": "https://kitaalef.com/worksheets/two-rulers-one-sample"
+    }
+  ],
+  "guestDenied": 401,
+  "crossAccountDenied": 403,
+  "accessibilityAndMobile": {
+    "rows": [
+      {
+        "width": 320,
+        "tables": [
+          {
+            "id": "crayons-half-step-chart",
+            "scrollWidth": 246,
+            "clientWidth": 246,
+            "overflow": "auto",
+            "focus": 0,
+            "caption": "מדידת צבעים בחצאי סנטימטרים"
+          },
+          {
+            "id": "paper-boats-quarter-marks",
+            "scrollWidth": 246,
+            "clientWidth": 246,
+            "overflow": "auto",
+            "focus": 0,
+            "caption": "מדידת הסירות ברבעי סנטימטרים"
+          }
+        ],
+        "rtl": true,
+        "card": true,
+        "detail": true,
+        "keyboardZoomFocus": true,
+        "saveGated": true,
+        "retryTested": true
+      },
+      {
+        "width": 390,
+        "tables": [
+          {
+            "id": "crayons-half-step-chart",
+            "scrollWidth": 316,
+            "clientWidth": 316,
+            "overflow": "auto",
+            "focus": 0,
+            "caption": "מדידת צבעים בחצאי סנטימטרים"
+          },
+          {
+            "id": "paper-boats-quarter-marks",
+            "scrollWidth": 316,
+            "clientWidth": 316,
+            "overflow": "auto",
+            "focus": 0,
+            "caption": "מדידת הסירות ברבעי סנטימטרים"
+          }
+        ],
+        "rtl": true,
+        "card": true,
+        "detail": true,
+        "keyboardZoomFocus": true,
+        "saveGated": true,
+        "retryTested": false
+      },
+      {
+        "width": 430,
+        "tables": [
+          {
+            "id": "crayons-half-step-chart",
+            "scrollWidth": 356,
+            "clientWidth": 356,
+            "overflow": "auto",
+            "focus": 0,
+            "caption": "מדידת צבעים בחצאי סנטימטרים"
+          },
+          {
+            "id": "paper-boats-quarter-marks",
+            "scrollWidth": 356,
+            "clientWidth": 356,
+            "overflow": "auto",
+            "focus": 0,
+            "caption": "מדידת הסירות ברבעי סנטימטרים"
+          }
+        ],
+        "rtl": true,
+        "card": true,
+        "detail": true,
+        "keyboardZoomFocus": true,
+        "saveGated": true,
+        "retryTested": false
+      },
+      {
+        "width": 768,
+        "tables": [
+          {
+            "id": "crayons-half-step-chart",
+            "scrollWidth": 694,
+            "clientWidth": 694,
+            "overflow": "auto",
+            "focus": 0,
+            "caption": "מדידת צבעים בחצאי סנטימטרים"
+          },
+          {
+            "id": "paper-boats-quarter-marks",
+            "scrollWidth": 694,
+            "clientWidth": 694,
+            "overflow": "auto",
+            "focus": 0,
+            "caption": "מדידת הסירות ברבעי סנטימטרים"
+          }
+        ],
+        "rtl": true,
+        "card": true,
+        "detail": true,
+        "keyboardZoomFocus": true,
+        "saveGated": true,
+        "retryTested": false
+      },
+      {
+        "width": 1440,
+        "tables": [
+          {
+            "id": "crayons-half-step-chart",
+            "scrollWidth": 718,
+            "clientWidth": 718,
+            "overflow": "auto",
+            "focus": 0,
+            "caption": "מדידת צבעים בחצאי סנטימטרים"
+          },
+          {
+            "id": "paper-boats-quarter-marks",
+            "scrollWidth": 718,
+            "clientWidth": 718,
+            "overflow": "auto",
+            "focus": 0,
+            "caption": "מדידת הסירות ברבעי סנטימטרים"
+          }
+        ],
+        "rtl": true,
+        "card": true,
+        "detail": true,
+        "keyboardZoomFocus": true,
+        "saveGated": true,
+        "retryTested": false
+      }
+    ],
+    "axe": [
+      {
+        "url": "https://kitaalef.com/worksheets?band=%D7%92&subject=%D7%9E%D7%93%D7%99%D7%93%D7%94",
+        "passed": 28,
+        "violations": [],
+        "manual": [
+          "color-contrast",
+          "label-content-name-mismatch"
+        ]
+      },
+      {
+        "url": "https://kitaalef.com/worksheets/crayons-half-step-chart",
+        "passed": 28,
+        "violations": [],
+        "manual": [
+          "color-contrast",
+          "label-content-name-mismatch"
+        ]
+      },
+      {
+        "url": "https://kitaalef.com/learn/offset-ruler-length",
+        "passed": 28,
+        "violations": [],
+        "manual": [
+          "color-contrast",
+          "label-content-name-mismatch"
+        ]
+      }
+    ]
+  },
+  "installedPWA": {
+    "release": "f0f07dca0806ae30569688f72b9a1f74991bb21f",
+    "manifestId": "https://kitaalef.com/",
+    "registration": {
+      "badgeCount": 0,
+      "fileHandlers": []
+    },
+    "pages": [
+      {
+        "name": "installed-pwa-navigation",
+        "url": "https://kitaalef.com/worksheets?band=%D7%92&subject=%D7%9E%D7%93%D7%99%D7%93%D7%94",
+        "width": 420,
+        "standalone": true
+      },
+      {
+        "name": "installed-pwa-worksheet",
+        "url": "https://kitaalef.com/worksheets/crayons-half-step-chart",
+        "width": 420,
+        "standalone": true
+      },
+      {
+        "name": "installed-pwa-registration",
+        "url": "https://kitaalef.com/worksheets/crayons-half-step-chart",
+        "width": 420,
+        "standalone": true
+      }
+    ]
+  },
+  "sitemaps": [
+    {
+      "url": "https://kitaalef.com/sitemap.xml",
+      "result": "pass"
+    },
+    {
+      "url": "https://kitaalef.com/sitemaps/site.xml",
+      "entries": 25,
+      "result": "pass"
+    },
+    {
+      "url": "https://kitaalef.com/sitemaps/learning.xml",
+      "entries": 2021,
+      "result": "pass"
+    },
+    {
+      "url": "https://kitaalef.com/sitemaps/worksheets.xml",
+      "entries": 5697,
+      "result": "pass"
+    },
+    {
+      "url": "https://kitaalef.com/sitemaps/kindergarten.xml",
+      "entries": 402,
+      "result": "pass"
+    },
+    {
+      "url": "https://kitaalef.com/sitemaps/teachers.xml",
+      "entries": 7,
+      "result": "pass"
+    },
+    {
+      "url": "https://kitaalef.com/sitemaps/parents.xml",
+      "entries": 1,
+      "result": "pass"
+    },
+    {
+      "url": "https://kitaalef.com/sitemaps/students.xml",
+      "entries": 1,
+      "result": "pass"
+    },
+    {
+      "url": "https://kitaalef.com/sitemaps/exams.xml",
+      "entries": 2,
+      "result": "pass"
+    },
+    {
+      "url": "https://kitaalef.com/sitemaps/games.xml",
+      "entries": 32,
+      "result": "pass"
+    },
+    {
+      "url": "https://kitaalef.com/sitemaps/tools.xml",
+      "entries": 272,
+      "result": "pass"
+    },
+    {
+      "url": "https://kitaalef.com/sitemaps/calendar.xml",
+      "entries": 301,
+      "result": "pass"
+    },
+    {
+      "url": "https://kitaalef.com/sitemaps/magazine.xml",
+      "entries": 2247,
+      "result": "pass"
+    },
+    {
+      "url": "https://kitaalef.com/sitemaps/news.xml",
+      "entries": 3,
+      "result": "pass"
+    },
+    {
+      "url": "https://kitaalef.com/sitemaps/recent-news.xml",
+      "entries": 1,
+      "result": "pass"
+    },
+    {
+      "url": "https://kitaalef.com/sitemaps/languages.xml",
+      "entries": 6,
+      "result": "pass"
+    }
+  ],
+  "baselineRelease": "abad8962fa6534ca424ddc43ad8c066274d05ae3",
+  "policy": "age-matched-source-v1",
+  "catalogue": {
+    "eligibleCoverage": {
+      "total": 2548,
+      "satisfied": 1228,
+      "remaining": 1320,
+      "empty": 355
+    },
+    "before": {
+      "total": 2548,
+      "satisfied": 1224,
+      "remaining": 1324,
+      "empty": 358
+    },
+    "eligiblePairs": 637,
+    "unionsChecked": 637,
+    "unionsAtTen": 331,
+    "pairsAllFourAtTen": 299,
+    "distinctWorksheets": 5593,
+    "curriculumAssessment": 2287,
+    "generalPreschoolURLs": 19,
+    "thresholdsDependingOnGeneralPreschool": [
+      {
+        "band": "גן 3–4",
+        "subject": "חשיבה מתמטית",
+        "level": "יישום",
+        "matching": 13,
+        "cohortSpecific": 3
+      },
+      {
+        "band": "גן 4–5",
+        "subject": "חשיבה מתמטית",
+        "level": "יישום",
+        "matching": 10,
+        "cohortSpecific": 0
+      },
+      {
+        "band": "גן 2–3",
+        "subject": "חשיבה מתמטית",
+        "level": "יישום",
+        "matching": 10,
+        "cohortSpecific": 0
+      },
+      {
+        "band": "גן 2–3",
+        "subject": "מתמטיקה",
+        "level": "יישום",
+        "matching": 15,
+        "cohortSpecific": 5
+      }
+    ]
+  },
+  "previouslyAcceptedCohortsRechecked": [
+    {
+      "receipt": "preschool-spatial-56-live.json",
+      "printRelease": "9f45b924744103cad0665245881c728f334d8bee",
+      "unchangedAnswers": 40,
+      "uniqueURLs": 10,
+      "visibleByFilter": {
+        "all": 10,
+        "בסיס": 10,
+        "ביניים": 10,
+        "יישום": 10,
+        "העמקה": 10
+      }
+    },
+    {
+      "receipt": "preschool-health-34-live.json",
+      "printRelease": "a1abbe821652c23933e1b9629205e2bd69d98bbe",
+      "unchangedAnswers": 40,
+      "uniqueURLs": 10,
+      "visibleByFilter": {
+        "all": 10,
+        "בסיס": 10,
+        "ביניים": 10,
+        "יישום": 10,
+        "העמקה": 10
+      }
+    },
+    {
+      "receipt": "preschool-capacity-56-live.json",
+      "printRelease": "deb28cead81b8ec0fe1887ad22e0baf7b6c8d45d",
+      "unchangedAnswers": 40,
+      "uniqueURLs": 10,
+      "visibleByFilter": {
+        "all": 10,
+        "בסיס": 10,
+        "ביניים": 10,
+        "יישום": 10,
+        "העמקה": 10
+      }
+    },
+    {
+      "receipt": "preschool-hebrew-34-live.json",
+      "printRelease": "6f3eb9f8478d7c9f121b7c9f341ff0e2ba1cc31f",
+      "unchangedAnswers": 40,
+      "uniqueURLs": 10,
+      "visibleByFilter": {
+        "all": 10,
+        "בסיס": 10,
+        "ביניים": 10,
+        "יישום": 10,
+        "העמקה": 10
+      }
+    },
+    {
+      "receipt": "grade-one-paper-geometry-live.json",
+      "printRelease": "d5c83c1fe3ee83bcfde717d51aa574fa907cfd87",
+      "unchangedAnswers": 40,
+      "uniqueURLs": 10,
+      "visibleByFilter": {
+        "all": 19,
+        "בסיס": 19,
+        "ביניים": 19,
+        "יישום": 19,
+        "העמקה": 19
+      }
+    },
+    {
+      "receipt": "grade-two-array-geometry-live.json",
+      "printRelease": "298a673d29e1c97174cb71c167a6987bba70f469",
+      "unchangedAnswers": 40,
+      "uniqueURLs": 10,
+      "visibleByFilter": {
+        "all": 19,
+        "בסיס": 19,
+        "ביניים": 19,
+        "יישום": 19,
+        "העמקה": 19
+      }
+    },
+    {
+      "receipt": "grade-one-length-measurement-live.json",
+      "printRelease": "ae77d3534e542f2a83d6eab9ea72fb3bde896e59",
+      "unchangedAnswers": 40,
+      "uniqueURLs": 10,
+      "visibleByFilter": {
+        "all": 15,
+        "בסיס": 10,
+        "ביניים": 10,
+        "יישום": 15,
+        "העמקה": 10
+      }
+    },
+    {
+      "receipt": "grade-two-length-measurement-live.json",
+      "printRelease": "abad8962fa6534ca424ddc43ad8c066274d05ae3",
+      "unchangedAnswers": 40,
+      "uniqueURLs": 10,
+      "visibleByFilter": {
+        "all": 15,
+        "בסיס": 10,
+        "ביניים": 10,
+        "יישום": 15,
+        "העמקה": 10
+      }
+    }
+  ],
+  "searchIndexing": "Unconfirmed",
+  "verificationNotes": [
+    "The hosted builds and browser suites passed on both pull requests. Local checks covered 1244 tests, static types, ten rendered prints, previews, QR footers and five viewport widths.",
+    "Two existing .invalid accounts were used for download checks. Exclude test activity when interpreting engagement.",
+    "The application presents five broader results under measurement. Their primary topics require reassessment.",
+    "General preschool assignments affect four thresholds and require exact-cohort review.",
+    "Automated accessibility checks report zero violations. Manual checks for color contrast and label matching remain open.",
+    "At 320 px the ten new pages passed text contrast sampling on the heading, task text and tables where present. Visible zoom and save labels matched accessible names and both targets measured at least 44 by 44 CSS pixels. Other page elements still need manual review.",
+    "Local first navigation timed out. Retried with external resources blocked and a longer timeout. Production browser tests ran separately.",
+    "The public progress endpoint returned HTTP 502 on six polls during rollout. Release and filter checks passed after recovery."
+  ],
+  "answerChecks": {
+    "verifiedPrompts": 40,
+    "modelDigest": "12981a7433483c4f0497152f01ba82f5ba977d24eb48c485ec4eaabc0f8f993d"
+  },
+  "verifiedDataTables": [
+    "crayons-half-step-chart",
+    "paper-boats-quarter-marks"
+  ],
+  "detailChecks320": [
+    {
+      "slug": "crayons-half-step-chart",
+      "controls": [
+        {
+          "width": 64.625,
+          "height": 44,
+          "label": "הגדלה"
+        },
+        {
+          "width": 112.140625,
+          "height": 44,
+          "label": "שמירה באוסף"
+        }
+      ],
+      "minimumContrast": 14.02,
+      "textSamples": 14,
+      "horizontalOverflow": 0
+    },
+    {
+      "slug": "paper-boats-quarter-marks",
+      "controls": [
+        {
+          "width": 64.625,
+          "height": 44,
+          "label": "הגדלה"
+        },
+        {
+          "width": 112.140625,
+          "height": 44,
+          "label": "שמירה באוסף"
+        }
+      ],
+      "minimumContrast": 14.02,
+      "textSamples": 14,
+      "horizontalOverflow": 0
+    },
+    {
+      "slug": "frog-jumps-between-halves",
+      "controls": [
+        {
+          "width": 64.625,
+          "height": 44,
+          "label": "הגדלה"
+        },
+        {
+          "width": 112.140625,
+          "height": 44,
+          "label": "שמירה באוסף"
+        }
+      ],
+      "minimumContrast": 14.02,
+      "textSamples": 5,
+      "horizontalOverflow": 0
+    },
+    {
+      "slug": "thread-folds-and-quarters",
+      "controls": [
+        {
+          "width": 64.625,
+          "height": 44,
+          "label": "הגדלה"
+        },
+        {
+          "width": 112.140625,
+          "height": 44,
+          "label": "שמירה באוסף"
+        }
+      ],
+      "minimumContrast": 14.02,
+      "textSamples": 5,
+      "horizontalOverflow": 0
+    },
+    {
+      "slug": "leaf-plot-empty-column",
+      "controls": [
+        {
+          "width": 64.625,
+          "height": 44,
+          "label": "הגדלה"
+        },
+        {
+          "width": 112.140625,
+          "height": 44,
+          "label": "שמירה באוסף"
+        }
+      ],
+      "minimumContrast": 14.02,
+      "textSamples": 5,
+      "horizontalOverflow": 0
+    },
+    {
+      "slug": "missing-labels-on-a-scale",
+      "controls": [
+        {
+          "width": 64.625,
+          "height": 44,
+          "label": "הגדלה"
+        },
+        {
+          "width": 112.140625,
+          "height": 44,
+          "label": "שמירה באוסף"
+        }
+      ],
+      "minimumContrast": 14.02,
+      "textSamples": 5,
+      "horizontalOverflow": 0
+    },
+    {
+      "slug": "mat-pairs-same-span",
+      "controls": [
+        {
+          "width": 64.625,
+          "height": 44,
+          "label": "הגדלה"
+        },
+        {
+          "width": 112.140625,
+          "height": 44,
+          "label": "שמירה באוסף"
+        }
+      ],
+      "minimumContrast": 14.02,
+      "textSamples": 5,
+      "horizontalOverflow": 0
+    },
+    {
+      "slug": "bead-string-space",
+      "controls": [
+        {
+          "width": 64.625,
+          "height": 44,
+          "label": "הגדלה"
+        },
+        {
+          "width": 112.140625,
+          "height": 44,
+          "label": "שמירה באוסף"
+        }
+      ],
+      "minimumContrast": 14.02,
+      "textSamples": 5,
+      "horizontalOverflow": 0
+    },
+    {
+      "slug": "workshop-half-mark-test",
+      "controls": [
+        {
+          "width": 64.625,
+          "height": 44,
+          "label": "הגדלה"
+        },
+        {
+          "width": 112.140625,
+          "height": 44,
+          "label": "שמירה באוסף"
+        }
+      ],
+      "minimumContrast": 14.02,
+      "textSamples": 5,
+      "horizontalOverflow": 0
+    },
+    {
+      "slug": "two-rulers-one-sample",
+      "controls": [
+        {
+          "width": 64.625,
+          "height": 44,
+          "label": "הגדלה"
+        },
+        {
+          "width": 112.140625,
+          "height": 44,
+          "label": "שמירה באוסף"
+        }
+      ],
+      "minimumContrast": 14.02,
+      "textSamples": 5,
+      "horizontalOverflow": 0
+    }
+  ]
+}
