@@ -1,0 +1,16 @@
+.lab { margin-block:1.5rem; padding:clamp(.7rem,3vw,1.5rem); background:#f6fbfc; color:#153958; border:1px solid #bad4dd; border-radius:1rem; }
+.lab h2 { margin-top:0; }
+.lab div { display:flex; flex-wrap:wrap; gap:.4rem; }
+.lab button { border:1px solid #43758d; background:white; color:#163456; border-radius:.6rem; min-height:44px; padding:.35rem .75rem; font:inherit; font-weight:700; cursor:pointer; }
+.lab button[aria-pressed=true] { color:white; background:#075c65; text-decoration:underline; text-underline-offset:.25em; }
+.lab :focus-visible { outline:3px solid #8749aa; outline-offset:2px; }
+.lab input { display:block; width:100%; height:44px; accent-color:#075c65; margin:0; }
+.lab table { width:100%; table-layout:fixed; border-spacing:3px; border-collapse:separate; margin-block:.75rem; }
+.lab caption { font-weight:700; padding-bottom:.4rem; }
+.lab th, .lab td { text-align:center; border-radius:.35rem; padding:.45rem .08rem; overflow-wrap:anywhere; line-height:1.3; }
+.lab th { font-size:.9rem; }
+.lab td { background:white; border:1px solid #c7dde5; }
+.lab td:empty { background:transparent; border:none; }
+.lab td.group { background:#c8ebed; }
+.lab td.both { color:white; background:#075c65; font-weight:800; }
+.lab output { display:grid; gap:.35rem; padding:.85rem; background:#e2edf8; border-radius:.5rem; margin-block:1rem; }

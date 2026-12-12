@@ -15,7 +15,7 @@ export async function IndexingTrend() {
   const iso = trend.updatedAt.toISOString();
   const latest = trend.days[0].counts!;
   const totals = { ...latest, indexed: latest.indexed ?? 0 };
-  const sections = sectionCoverage(latest.bySection, totals);
+  const sections = sectionCoverage(latest.bySection, totals, latest.byState);
   const states = inspectionStates(latest.byState, totals);
   return <section id="indexing-history" aria-labelledby="indexing-heading">
     <h3 id="indexing-heading">כמה כתובות מופיעות באינדקס של Google?</h3>
@@ -35,6 +35,13 @@ export async function IndexingTrend() {
             <div><dt>ללא אישור</dt><dd>{count(row.unconfirmed)}</dd></div>
             <div><dt>טרם נבדקו</dt><dd>{count(row.pending)}</dd></div>
           </dl>
+          {row.states && row.states.length > 0 && <details>
+            <summary>מה כדאי לבדוק בתחום {row.label}?</summary>
+            <ul>{row.states.map(state => <li key={state.label}>
+              <b>{state.label} · {count(state.count)}</b>
+              <p>{state.hint}</p>
+            </li>)}</ul>
+          </details>}
         </li>)}
       </ul> : <p>אין פירוט תואם לפי תחום לסיכום זה.</p>}
       <h4>תוצאות ללא אישור אינדוקס בכל האתר</h4>
@@ -42,7 +49,9 @@ export async function IndexingTrend() {
         !latest.inspected ? <p>עדיין אין תוצאות בדיקה.</p> :
         !states.length ? <p>כל הכתובות שנבדקו קיבלו אישור אינדוקס.</p> :
         <ul>{states.map(row => <li key={row.label}>{row.label} · <b>{count(row.count)}</b></li>)}</ul>}
-      <p>בדוח הבדיקות אפשר לברר מה קרה לכל כתובת. אי אפשר להסיק מהסיכום הכללי איזה מצב חל על תחום מסוים.</p>
+      {sections?.some(row => row.states === null) &&
+        <p>אין בסיכום זה פירוט מאומת של מצבי הבדיקה לכל תחום. מוצגים רק הסכומים הזמינים.</p>}
+      <p>בדוח הבדיקות אפשר לברר מה קרה לכל כתובת. ההמלצות מתייחסות לבדיקה האחרונה ואינן מבטיחות הכללה באינדקס.</p>
     </details>
     <p>שבעת הימים עד הסיכום האחרון, ללא תלות בטווח הביקורים</p>
     <ol className="indexing-days" role="list">

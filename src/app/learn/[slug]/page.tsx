@@ -27,6 +27,7 @@ import { notFound } from "next/navigation";
 import { SiteFrame } from "@/components/marketing/SiteFrame";
 import { ResourceActions } from "@/components/learning/ResourceActions";
 import { instruments } from "@/lib/learning/tool-catalog";
+import { FrequencyTable } from "@/components/learning/FrequencyTable";
 import { UnionLab } from "@/components/learning/UnionLab";
 import { SortingLab } from "@/components/learning/SortingLab";
 import { lessonNeighbours } from "@/lib/learning/lesson-neighbours";
@@ -140,6 +141,9 @@ export default async function ResourcePage({ params }: Props) {
         )}
         {(r.slug === "reduced-ratio" || r.slug === "aspect-fit") && (
           <RatioLab key={r.slug} image={r.slug === "aspect-fit"} />
+        )}
+        {(r.slug === "two-way-table-denominator" || r.slug === "table-event-independence") && (
+          <FrequencyTable key={r.slug} independence={r.slug === "table-event-independence"} />
         )}
         {(r.slug === "set-union-unique-visitors" || r.slug === "set-union-probability") && (
           <UnionLab key={r.slug} probability={r.slug === "set-union-probability"} />

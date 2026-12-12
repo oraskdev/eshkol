@@ -219,10 +219,10 @@ describe("snapshot aggregation", () => {
     const snap = aggregateSnapshot(sitemap, rows, NOW);
     expect(snap).toMatchObject({ date: "2026-12-09", totalUrls: 5, inspected: 4, indexed: 2 });
     expect(snap.byState).toEqual({ indexed: 2, discovered: 1, unknown: 1, uninspected: 1 });
-    expect(snap.bySection.learn).toEqual({ total: 2, inspected: 2, indexed: 1 });
-    expect(snap.bySection.tools).toEqual({ total: 1, inspected: 1, indexed: 0 });
-    expect(snap.bySection.news).toEqual({ total: 1, inspected: 0, indexed: 0 });
-    expect(snap.bySection.other).toEqual({ total: 1, inspected: 1, indexed: 1 });
+    expect(snap.bySection.learn).toEqual({ states: { indexed: 1, discovered: 1 }, total: 2, inspected: 2, indexed: 1 });
+    expect(snap.bySection.tools).toEqual({ states: { unknown: 1 }, total: 1, inspected: 1, indexed: 0 });
+    expect(snap.bySection.news).toEqual({ states: { uninspected: 1 }, total: 1, inspected: 0, indexed: 0 });
+    expect(snap.bySection.other).toEqual({ states: { indexed: 1 }, total: 1, inspected: 1, indexed: 1 });
   });
 });
 
