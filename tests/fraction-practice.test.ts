@@ -48,3 +48,33 @@ it("keeps numerators and denominators together in RTL equations without grouping
   expect(isolateMath("2/3 = 8/12 וגם 1/2 + 1/2 = 1")).toBe("\u20662/3 = 8/12\u2069 וגם \u20661/2 + 1/2 = 1\u2069");
   expect(isolateMath("8/12  /  6/12  /  9/12")).toBe("8/12  /  6/12  /  9/12");
 });
+
+it("checks selected groups, complements, changing totals and target differences", () => {
+  expect(answers("fraction-of-a-set-counters")).toEqual([
+    16*3/4+" חרוזים", (35-35*2/5)+" שתילים", 48*5/6+" דקות",
+    (27*2/3-27/3)+" ילדים", (32*3/8-5)+" קלפים", (60/2-60*4/10)+" תמונות",
+    "אורי קרא "+(45*2/3-36*3/4)+" עמודים יותר", (40-40*2/5-40/4)+" קוביות",
+    (54*2/3/(54/6))+" מעטפות", (36-36/3)*(1-3/4)+" כוסות",
+    "ב־"+(30*3/5-10), (72*2/3-72*7/12)+" תחנות",
+  ]);
+});
+
+it("rebuilds each whole and checks what changes after the initial grouping", () => {
+  expect(answers("whole-from-unit-fraction")).toEqual([
+    7*2+" פרחים", 5*3+" פירות", 6*4+" אבנים", (4*6-4)+" דפים",
+    3*8/2+" קלפים", (8*3+5)+" סנטימטרים",
+    7*3-5*4===1 ? "המקהלה השנייה גדולה בילד אחד" : "", 9*3+" סנטימטרים",
+    (8*4-10)+" תפוחים", 5*6*2+" גולות", 12*2/4+" מדבקות", (5*8-26-9)+" מקומות",
+  ]);
+});
+
+it("matches the reviewed answers for each group model without reusing prompts", () => {
+  const prompts = new Set<string>();
+  for (const slug of ["fraction-of-a-set-counters", "whole-from-unit-fraction"] as const) {
+    const rows = measurementPractice(slug);
+    expect(rows).toHaveLength(12);
+    rows.forEach(t => prompts.add(t.prompt));
+    expect(rows.map(t => ({sha256:workedTaskDigest(t),answer:t.answer}))).toEqual(reviews[slug]);
+  }
+  expect(prompts.size).toBe(24);
+});

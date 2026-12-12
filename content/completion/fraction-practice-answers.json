@@ -98,5 +98,105 @@
       "sha256": "5f33eb6e12c96dd64ad362d611550d42f3dffd7849c8447ffa9ff4911d805b42",
       "answer": "3 קטעים"
     }
+  ],
+  "fraction-of-a-set-counters": [
+    {
+      "sha256": "987e6b91fa3682de839ad46f753a4006036c773d43f55c9db595ab3884089430",
+      "answer": "12 חרוזים"
+    },
+    {
+      "sha256": "2623e6ae3705861590fed348ef37f55dba799b38cce2da92384ef1147933a9e9",
+      "answer": "21 שתילים"
+    },
+    {
+      "sha256": "2a8a6ff5e4646f9500efe32713b04c65dd5f124ae62079d827991421ee412244",
+      "answer": "40 דקות"
+    },
+    {
+      "sha256": "5dbaad50246dd354682c3c3e3ccb7461e0363425bd9b2d8edf4fbbdebcb0a8bf",
+      "answer": "9 ילדים"
+    },
+    {
+      "sha256": "1b394ca42f38d628661dc11a9ebc9ee45a9e1a9bd911af5988b4ec5b033e40f0",
+      "answer": "7 קלפים"
+    },
+    {
+      "sha256": "a72e6372aa147a5d1f28bb30d915db5d471e1d054e403708312efec0bc8e2750",
+      "answer": "6 תמונות"
+    },
+    {
+      "sha256": "4d53f86ac3caed1349cee1cd95c26ac74771bffb7ead15892b0ac9d540822d0a",
+      "answer": "אורי קרא 3 עמודים יותר"
+    },
+    {
+      "sha256": "d29c3bf68d9c8f1910a0d31a91abd015688f1e2bb955660bd198bc5c35c3856e",
+      "answer": "14 קוביות"
+    },
+    {
+      "sha256": "53bff54c189a18cac95461a9197c2121a5f016bc1ddedc9efd31fe7cd9cd6e4b",
+      "answer": "4 מעטפות"
+    },
+    {
+      "sha256": "be24481769d68f508984c299f5050b8ac96f64bb812f668c28d2d8bf0fc22273",
+      "answer": "6 כוסות"
+    },
+    {
+      "sha256": "c295df7b61581154b2fb74c62f03f5082485af96b27ff402a6ffaffe64a69a9b",
+      "answer": "ב־8"
+    },
+    {
+      "sha256": "e6943663246d97af24f0f78c4c8a8ceec9f442dc99c99fd46e86f906718d76dc",
+      "answer": "6 תחנות"
+    }
+  ],
+  "whole-from-unit-fraction": [
+    {
+      "sha256": "c1251f090d09c8096d8312da3acd6d671853108ec53b3e775746bda7add5aa6d",
+      "answer": "14 פרחים"
+    },
+    {
+      "sha256": "e169540772119fbeb8341423b719adf25dd5f68b298d4d064f9a9b2ff599b66c",
+      "answer": "15 פירות"
+    },
+    {
+      "sha256": "a4d95c7cb34a005ff79fc3b30b2e3e4d45c2c5f8aadb7137c6fc1edf0d70887f",
+      "answer": "24 אבנים"
+    },
+    {
+      "sha256": "abb97ac6855ddcb97a2e40572dd6118b2b074f7bedf64c79d2ceab0f18110a4b",
+      "answer": "20 דפים"
+    },
+    {
+      "sha256": "71b388cad5385dcb9e70e62a56aa9e298235ef233d49fdd01c1bcaaaddb71f48",
+      "answer": "12 קלפים"
+    },
+    {
+      "sha256": "6b53c3de8398997e84bc25e48c69d75f5d5508f641850940bed01173767fe243",
+      "answer": "29 סנטימטרים"
+    },
+    {
+      "sha256": "3f61b1752179c3638de8f298392e7de0ea88211be7e0d695e10159c5c2435647",
+      "answer": "המקהלה השנייה גדולה בילד אחד"
+    },
+    {
+      "sha256": "a3a46b872cc882092b3ba5eb310848a305844c1282f765de1bc04b1e53b5ed62",
+      "answer": "27 סנטימטרים"
+    },
+    {
+      "sha256": "1e67128ad856230b20d56356ef425a507eb35bed6c8e86fa4d56c55bb645f558",
+      "answer": "22 תפוחים"
+    },
+    {
+      "sha256": "f27196c37db513a4853a9616dfe7280b0bcd0d9c12506c125277fd24d15da96a",
+      "answer": "60 גולות"
+    },
+    {
+      "sha256": "fc95cc285e2d46646baac939a89eac5f706a7ddce8e93406ece560f0e15ef3d4",
+      "answer": "6 מדבקות"
+    },
+    {
+      "sha256": "8903e873d8f8a38576713591c045d0c21dd638c3ddc315a3fd82fd5676493328",
+      "answer": "5 מקומות"
+    }
   ]
 }
