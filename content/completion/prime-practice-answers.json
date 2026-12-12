@@ -1,0 +1,102 @@
+{
+  "sieve-primes-to-fifty": [
+    {
+      "sha256": "aa6bd9411e83d8d9c0443f99558833c5eb088aee548ce82334c6f821af4d2acb",
+      "answer": "למספר 1 יש מחלק אחד בלבד"
+    },
+    {
+      "sha256": "911c11fa4d72d3e947632fff04adb1c559bee9593fe906b80c7a0de313b8961e",
+      "answer": "נמחקו 24 מספרים"
+    },
+    {
+      "sha256": "e6ede97c15fe013e8b3f7ccc6c6d5fb2bbd992b781bf43c1f5f52f73d6f760b7",
+      "answer": "נשאר רק 17"
+    },
+    {
+      "sha256": "bd1f9c0c21dca16eaf21a7dc8178462485a85d1f0e58ec019c2f737cc5939839",
+      "answer": "ארבע מחיקות חדשות"
+    },
+    {
+      "sha256": "f4155c6d8776b375ab4799dffc2a785830200edf170eeb35c8a8d77164670563",
+      "answer": "בצעד של 5"
+    },
+    {
+      "sha256": "312e44b904756f22013a573d66b0b88c4d807a2e6ef0cdbab5dd8d6da1159df1",
+      "answer": "המספר הוא 49"
+    },
+    {
+      "sha256": "cf12bd309bfadb0af490634d6dbaedffdc2fd200b85b84f0b009dbaff1644922",
+      "answer": "הדוגמה היא 21"
+    },
+    {
+      "sha256": "7b6055a9155fdcf03e52b18d8c4e852c0866f085cac9dce9c5cfbe47ac2d3503",
+      "answer": "הסכום הוא 60"
+    },
+    {
+      "sha256": "5d787b67c7dc4f3ba12ea3493064b09c30c37d6f9f6b7c8ffa9f94c440b90ca3",
+      "answer": "זוג אחד בלבד"
+    },
+    {
+      "sha256": "7c7fb014a547568e4a72fbd019436208b5132c7d4105b040e48c0d4f818e108e",
+      "answer": "אין זוג מתאים"
+    },
+    {
+      "sha256": "50c3199eda9511c5945e5f5fab1808238bcacf1af6d8a54fec9b99259831a95c",
+      "answer": "שני מספרים, 25 ו־35"
+    },
+    {
+      "sha256": "67f50bb7caac0eeba0966843f35f3eccf78a377eb11a1e85e7eec5949b950ed8",
+      "answer": "חמישה מספרים רצופים"
+    }
+  ],
+  "prime-factor-tree": [
+    {
+      "sha256": "02ae0ab7d8890d550b88e11f30df8724343cb98e5c6fa0a1e8a60d6660f6aabb",
+      "answer": "שלושה זוגות"
+    },
+    {
+      "sha256": "868a071c1cbde502936d6315dd83ccf4abb6034a0b0bfaf3a7ccd86179d30360",
+      "answer": "מפצלים את 4 ומקבלים 3 עלים"
+    },
+    {
+      "sha256": "403fefbf58d8850a8a4ec721776c7cc620a0f9ef3c9e60374f7f74b609d79259",
+      "answer": "שלוש מופיע פעמיים"
+    },
+    {
+      "sha256": "26747215303f0e260a9fab4d8c84b1291842d414414d443170345af7185f85ce",
+      "answer": "העלה החסר הוא 2"
+    },
+    {
+      "sha256": "5d11f8f0e40c6318e70d097d90b2fec05424d2f0a2cfcb09cc240fdf0480427a",
+      "answer": "עלה אחד"
+    },
+    {
+      "sha256": "f6346bce9e4807b5879ae83dbcd7d234fcba11a8bc477ad7763ef507817e0677",
+      "answer": "בשורש היה 81"
+    },
+    {
+      "sha256": "800bdfd35348f87b4de232fedb4120e9885c61a0877c78544ac7d9b054686096",
+      "answer": "שני זוגות"
+    },
+    {
+      "sha256": "f30677f4eaf8fb8c073217cb4dec4ce17c713404e2841c5977eeed59ed6039d2",
+      "answer": "בעלה אחד"
+    },
+    {
+      "sha256": "f72ecd26eed2ec1fea3926f1317f4fe05083d1f95756eb1297d5a7a5672d55cc",
+      "answer": "שבעה כרטיסים בכל אחת משש הקבוצות"
+    },
+    {
+      "sha256": "6480b7c2b74c9e669c741d97bd629fce76e6eb78dfcd38622f8385da1c1627f6",
+      "answer": "הערך המרבי הוא 30"
+    },
+    {
+      "sha256": "04898bebcb9ed8093552816c2203c856f3002bce4ecec3642f1da8235672c9b7",
+      "answer": "צריך להכפיל ב־6"
+    },
+    {
+      "sha256": "5e95f35e9f8ae14f866c88cd6904fd6b794791ff8a8f087bd1dfb98b3531ea27",
+      "answer": "המכפלה היא 16"
+    }
+  ]
+}

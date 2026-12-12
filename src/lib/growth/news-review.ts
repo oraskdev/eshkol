@@ -4,6 +4,14 @@ export const newsReview = {
   evidence: "Official text, publication time, rights-safe scope or feed could not be corroborated",
   retried: "Retried: ",
   draft: "No publishable, distinct, sourced routine news report",
+  declined: "News draft: declined",
+  structure: "News draft: incomplete",
+  resource: "News draft: unknown resource",
+  safety: "News draft: content restriction",
+  missing: "News draft: source mismatch",
+  support: "News draft: insufficient independent paragraphs",
+  originality: "News draft: repetition or overlap",
+  date: "News draft: invalid date format",
   review: "Independent editorial review requires further evidence",
   duplicate: "Already covered by a published story",
   changed: "Source changed during editing",
@@ -16,7 +24,15 @@ type Group = { reason: string; _count: number };
 const labels = {
   evidence: "ממתינים לאימות המקור לפני ניסיון חוזר",
   exhausted: "המקור לא אומת גם בניסיון החוזר",
-  draft: "אין טיוטה חדשה ומבוססת שעברה את הבדיקות",
+  draft: "טיוטה שלא עברה בדיקה ללא פירוט הסיבה",
+  declined: "הכותב לא מצא ידיעה מתאימה לפרסום",
+  structure: "חסרים מבנה או היקף נדרשים לכתבה",
+  resource: "לא נמצא חומר לימוד תואם בקטלוג",
+  safety: "נדרש בירור של תוכן מוגבל או פרטים מזהים",
+  missing: "קטע ראיה לא נמצא במקור כלשונו",
+  support: "חסרות ראיות משתי פסקאות שונות במקור",
+  originality: "נמצאה חזרה או חפיפה לנוסח קיים",
+  date: "תאריך האירוע אינו בתבנית הנדרשת",
   review: "נדרשת בדיקה מערכתית או ראיה נוספת",
   duplicate: "הנושא כבר פורסם",
   changed: "המקור או הרשומה השתנו בזמן העריכה",
@@ -28,6 +44,14 @@ function category(reason: string): keyof typeof labels {
   switch (repeated ? reason.slice(newsReview.retried.length) : reason) {
     case newsReview.evidence: return repeated ? "exhausted" : "evidence";
     case newsReview.draft: return "draft";
+    case newsReview.declined: return "declined";
+    case newsReview.structure: return "structure";
+    case newsReview.resource: return "resource";
+    case newsReview.safety: return "safety";
+    case newsReview.missing: return "missing";
+    case newsReview.support: return "support";
+    case newsReview.originality: return "originality";
+    case newsReview.date: return "date";
     case newsReview.review:
     case newsReview.attempts: return "review";
     case newsReview.duplicate: return "duplicate";
