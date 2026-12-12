@@ -1,5 +1,7 @@
 # KitaAlef Growth Intelligence — implementation and acceptance
 
+[Grade two length measurement](KitaAlef-GRADE-TWO-MEASUREMENT-2026-12-12.md) adds ten verified standalone printables and forty staged tasks. Catalogue thresholds still need individual print review elsewhere.
+
 [Grade one length measurement](KitaAlef-GRADE-ONE-MEASUREMENT-2026-12-12.md) adds ten verified standalone printables and forty staged tasks. Catalogue thresholds still need individual print review elsewhere.
 
 The public second-grade geometry lesson includes rectangular arrays and equal shares, a worked explanation and links to ten exact-grade printables. [Live release and receipts](KitaAlef-GRADE-TWO-GEOMETRY-2026-12-11.md)
