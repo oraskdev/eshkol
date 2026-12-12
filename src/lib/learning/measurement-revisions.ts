@@ -1,5 +1,7 @@
 // UTC date of the most recent substantive learning resource edit, retained across builds.
 export const measurementRevisions: Readonly<Partial<Record<string, string>>> = {
+  "/learn/percent-error-reference": "2026-12-12",
+  "/learn/uptime-percent": "2026-12-12",
   "/learn/two-way-table-denominator": "2026-12-12",
   "/learn/table-event-independence": "2026-12-12",
   "/learn/set-union-unique-visitors": "2026-12-12",
