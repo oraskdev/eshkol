@@ -217,3 +217,7 @@ The existing news worker now reports holds matched directly to topical records. 
 ## December 12 group statistics and news extraction
 
 The institutional news worker reads the Geographical Association’s primary story separately from related articles. Two Hebrew lessons explore weighted means and cumulative counts. [Release, print checks and current inventory](KitaAlef-GROUP-STATISTICS-2026-12-12.md)
+
+## December 12 binary practice and storage
+
+The private national panel compares available space with the illustration worker’s reserve. The scheduled disk scan also measures editorial image and crop sizes. Two Hebrew computer science lessons show place values and carries with step-by-step controls. [Release, print checks and current inventory](KitaAlef-BINARY-STORAGE-2026-12-12.md)
