@@ -27,6 +27,7 @@ import { notFound } from "next/navigation";
 import { SiteFrame } from "@/components/marketing/SiteFrame";
 import { ResourceActions } from "@/components/learning/ResourceActions";
 import { instruments } from "@/lib/learning/tool-catalog";
+import { SampleLab } from "@/components/learning/SampleLab";
 import { PercentLab } from "@/components/learning/PercentLab";
 import { FrequencyTable } from "@/components/learning/FrequencyTable";
 import { UnionLab } from "@/components/learning/UnionLab";
@@ -142,6 +143,9 @@ export default async function ResourcePage({ params }: Props) {
         )}
         {(r.slug === "reduced-ratio" || r.slug === "aspect-fit") && (
           <RatioLab key={r.slug} image={r.slug === "aspect-fit"} />
+        )}
+        {(r.slug === "sample-count-projection" || r.slug === "repeated-sample-range") && (
+          <SampleLab key={r.slug} repeated={r.slug === "repeated-sample-range"} />
         )}
         {(r.slug === "percent-error-reference" || r.slug === "uptime-percent") && (
           <PercentLab key={r.slug} uptime={r.slug === "uptime-percent"} />
