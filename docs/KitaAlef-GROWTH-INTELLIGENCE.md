@@ -213,3 +213,7 @@ Five new calendars add 69 dates and periods. The range search counts days once e
 ## December 12 topical news counts and ratios
 
 The existing news worker now reports holds matched directly to topical records. Two linked lessons explore equivalent ratios and image fitting. [Release, print checks and current inventory](KitaAlef-RATIOS-NEWS-2026-12-12.md)
+
+## December 12 group statistics and news extraction
+
+The institutional news worker reads the Geographical Association’s primary story separately from related articles. Two Hebrew lessons explore weighted means and cumulative counts. [Release, print checks and current inventory](KitaAlef-GROUP-STATISTICS-2026-12-12.md)
