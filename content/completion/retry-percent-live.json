@@ -1,0 +1,434 @@
+{
+  "asOf": "2026-12-12T23:23:58.078Z",
+  "previousRelease": "6e6e75076a1095b091269540edca9b344ad79744",
+  "render": {
+    "id": "dep-dcet6d59el5s739ok7g0",
+    "status": "live",
+    "release": "44a4dcdd1eece189dd758ceeae1ae4ccdb2b069a",
+    "finishedAt": "2026-12-12T23:23:12.206493Z"
+  },
+  "source": "7a62caff62246f7ff50573692c25c3f08770b253",
+  "handoff": "https://github.com/oraskdev/eshkol/pull/443",
+  "production": "https://github.com/oraskdev/eshkol/pull/444",
+  "hostedChecks": [
+    "https://github.com/oraskdev/eshkol/actions/runs/49036413683/job/150832220231",
+    "https://github.com/oraskdev/eshkol/actions/runs/49038069522/job/150837572873"
+  ],
+  "localTests": 1257,
+  "localTypecheck": true,
+  "isolatedAuthAndFixture": {
+    "guest": {
+      "page": 307,
+      "csv": 307,
+      "cache": "private, no-store, max-age=0",
+      "csvCache": "private, no-store, max-age=0",
+      "robots": "noindex, nofollow, noarchive",
+      "ga": false
+    },
+    "admin": {
+      "page": 404,
+      "csv": 403,
+      "cache": "no-store",
+      "csvCache": "private, no-store, max-age=0",
+      "robots": "noindex, nofollow, noarchive",
+      "ga": false
+    },
+    "national": {
+      "page": 200,
+      "csv": 200,
+      "cache": "no-store",
+      "csvCache": "private, no-store, max-age=0",
+      "robots": "noindex, nofollow, noarchive",
+      "ga": true
+    },
+    "sectionChecks": true,
+    "widths": [
+      320,
+      390,
+      430,
+      768,
+      1440
+    ],
+    "unavailable": true
+  },
+  "liveGuest": [
+    {
+      "path": "/admin/growth",
+      "status": 307,
+      "cache": "private, no-store, max-age=0",
+      "robots": "noindex, nofollow, noarchive"
+    },
+    {
+      "path": "/admin/growth/export",
+      "status": 307,
+      "cache": "private, no-store, max-age=0",
+      "robots": "noindex, nofollow, noarchive"
+    }
+  ],
+  "publicLessons": [
+    {
+      "url": "https://kitaalef.com/learn/percent-error-reference",
+      "canonical": true,
+      "crawlAllowed": true,
+      "questions": 12
+    },
+    {
+      "url": "https://kitaalef.com/learn/uptime-percent",
+      "canonical": true,
+      "crawlAllowed": true,
+      "questions": 12
+    }
+  ],
+  "lessonViewportChecks": [
+    {
+      "slug": "percent-error-reference",
+      "width": 320,
+      "overflow": 0,
+      "keyboard": true,
+      "reset": true
+    },
+    {
+      "slug": "percent-error-reference",
+      "width": 390,
+      "overflow": 0,
+      "keyboard": true,
+      "reset": true,
+      "axe": []
+    },
+    {
+      "slug": "percent-error-reference",
+      "width": 430,
+      "overflow": 0,
+      "keyboard": true,
+      "reset": true
+    },
+    {
+      "slug": "percent-error-reference",
+      "width": 768,
+      "overflow": 0,
+      "keyboard": true,
+      "reset": true
+    },
+    {
+      "slug": "percent-error-reference",
+      "width": 1440,
+      "overflow": 0,
+      "keyboard": true,
+      "reset": true
+    },
+    {
+      "slug": "uptime-percent",
+      "width": 320,
+      "overflow": 0,
+      "keyboard": true,
+      "reset": true
+    },
+    {
+      "slug": "uptime-percent",
+      "width": 390,
+      "overflow": 0,
+      "keyboard": true,
+      "reset": true,
+      "axe": []
+    },
+    {
+      "slug": "uptime-percent",
+      "width": 430,
+      "overflow": 0,
+      "keyboard": true,
+      "reset": true
+    },
+    {
+      "slug": "uptime-percent",
+      "width": 768,
+      "overflow": 0,
+      "keyboard": true,
+      "reset": true
+    },
+    {
+      "slug": "uptime-percent",
+      "width": 1440,
+      "overflow": 0,
+      "keyboard": true,
+      "reset": true
+    }
+  ],
+  "protectedLessonChecks": [
+    {
+      "slug": "percent-error-reference",
+      "tasks": 12,
+      "pages": 8,
+      "qr": [
+        {
+          "page": 1,
+          "url": "https://kitaalef.com/learn/percent-error-reference"
+        },
+        {
+          "page": 2,
+          "url": "https://kitaalef.com/learn/percent-error-reference"
+        },
+        {
+          "page": 3,
+          "url": "https://kitaalef.com/learn/percent-error-reference"
+        },
+        {
+          "page": 4,
+          "url": "https://kitaalef.com/learn/percent-error-reference"
+        },
+        {
+          "page": 5,
+          "url": "https://kitaalef.com/learn/percent-error-reference"
+        },
+        {
+          "page": 6,
+          "url": "https://kitaalef.com/learn/percent-error-reference"
+        },
+        {
+          "page": 7,
+          "url": "https://kitaalef.com/learn/percent-error-reference"
+        },
+        {
+          "page": 8,
+          "url": "https://kitaalef.com/learn/percent-error-reference"
+        }
+      ],
+      "sha256": "5758b5ea194fd933d88dd7c3fed7c04b3e8ea0c449ed9338b5b9db58a94d8324",
+      "previewSHA256": "b848219c2b805c4379ae5de51f481e1836d188d3b7d5f71847c0c0d99e345e10",
+      "previewDifference": 0.681,
+      "watermarks": 8,
+      "quiz": true,
+      "guest": 401,
+      "otherAccount": 403
+    },
+    {
+      "slug": "uptime-percent",
+      "tasks": 12,
+      "pages": 8,
+      "qr": [
+        {
+          "page": 1,
+          "url": "https://kitaalef.com/learn/uptime-percent"
+        },
+        {
+          "page": 2,
+          "url": "https://kitaalef.com/learn/uptime-percent"
+        },
+        {
+          "page": 3,
+          "url": "https://kitaalef.com/learn/uptime-percent"
+        },
+        {
+          "page": 4,
+          "url": "https://kitaalef.com/learn/uptime-percent"
+        },
+        {
+          "page": 5,
+          "url": "https://kitaalef.com/learn/uptime-percent"
+        },
+        {
+          "page": 6,
+          "url": "https://kitaalef.com/learn/uptime-percent"
+        },
+        {
+          "page": 7,
+          "url": "https://kitaalef.com/learn/uptime-percent"
+        },
+        {
+          "page": 8,
+          "url": "https://kitaalef.com/learn/uptime-percent"
+        }
+      ],
+      "sha256": "6ac53de2b791631f78035cc843b4e7655708520b08bf1f42b79dbae08044d297",
+      "previewSHA256": "c140a86f911b85fe768dffc958b6b1ed7d6ac4a076c0f253f25a015875edcf4a",
+      "previewDifference": 0.856,
+      "watermarks": 8,
+      "quiz": true,
+      "guest": 401,
+      "otherAccount": 403
+    }
+  ],
+  "sitemaps": [
+    {
+      "url": "https://kitaalef.com/sitemap.xml",
+      "result": "pass"
+    },
+    {
+      "url": "https://kitaalef.com/sitemaps/site.xml",
+      "entries": 25,
+      "result": "pass"
+    },
+    {
+      "url": "https://kitaalef.com/sitemaps/learning.xml",
+      "entries": 2027,
+      "result": "pass"
+    },
+    {
+      "url": "https://kitaalef.com/sitemaps/worksheets.xml",
+      "entries": 5698,
+      "result": "pass"
+    },
+    {
+      "url": "https://kitaalef.com/sitemaps/kindergarten.xml",
+      "entries": 402,
+      "result": "pass"
+    },
+    {
+      "url": "https://kitaalef.com/sitemaps/teachers.xml",
+      "entries": 7,
+      "result": "pass"
+    },
+    {
+      "url": "https://kitaalef.com/sitemaps/parents.xml",
+      "entries": 1,
+      "result": "pass"
+    },
+    {
+      "url": "https://kitaalef.com/sitemaps/students.xml",
+      "entries": 1,
+      "result": "pass"
+    },
+    {
+      "url": "https://kitaalef.com/sitemaps/exams.xml",
+      "entries": 2,
+      "result": "pass"
+    },
+    {
+      "url": "https://kitaalef.com/sitemaps/games.xml",
+      "entries": 32,
+      "result": "pass"
+    },
+    {
+      "url": "https://kitaalef.com/sitemaps/tools.xml",
+      "entries": 272,
+      "result": "pass"
+    },
+    {
+      "url": "https://kitaalef.com/sitemaps/calendar.xml",
+      "entries": 301,
+      "result": "pass"
+    },
+    {
+      "url": "https://kitaalef.com/sitemaps/magazine.xml",
+      "entries": 2247,
+      "result": "pass"
+    },
+    {
+      "url": "https://kitaalef.com/sitemaps/news.xml",
+      "entries": 3,
+      "result": "pass"
+    },
+    {
+      "url": "https://kitaalef.com/sitemaps/recent-news.xml",
+      "entries": 1,
+      "result": "pass"
+    },
+    {
+      "url": "https://kitaalef.com/sitemaps/languages.xml",
+      "entries": 6,
+      "result": "pass"
+    }
+  ],
+  "eligibleInventory": {
+    "eligibleCoverage": {
+      "total": 2548,
+      "satisfied": 1232,
+      "remaining": 1316,
+      "empty": 355
+    },
+    "eligiblePairs": 637,
+    "policy": "age-matched-source-v1"
+  },
+  "counts": {
+    "guides": 2238,
+    "lessons": 2026,
+    "worksheets": 5594,
+    "workedExercises": 2529,
+    "detailedExplanations": 1018,
+    "calendarAndInstitutionPages": 300,
+    "games": 31,
+    "toolsAndGames": 301,
+    "calendarPages": 300,
+    "institutions": 56,
+    "healthyNewsSources": 105,
+    "publicPagesExcludingNews": 10478,
+    "reviewedIntents": 824,
+    "reviewedPhrases": 4739
+  },
+  "distinctPublicCanonicals": 11018,
+  "newsFeed": {
+    "items": 3,
+    "latest": "2026-12-11T14:00:02+00:00"
+  },
+  "non200ProgressPolls": [
+    "2026-12-12T23:20:48Z 502",
+    "2026-12-12T23:21:04Z 502",
+    "2026-12-12T23:21:21Z 502",
+    "2026-12-12T23:21:37Z 502",
+    "2026-12-12T23:21:53Z 502",
+    "2026-12-12T23:22:09Z 502",
+    "2026-12-12T23:22:25Z 502",
+    "2026-12-12T23:22:42Z 502",
+    "2026-12-12T23:22:58Z 502"
+  ],
+  "limitations": [
+    "Google, Bing and signed-in production admin outcomes are unconfirmed. Gateway errors were simulated in isolated Chromium using the deployed service worker. First visits can still see errors.",
+    "QA learner downloads and quizzes used two existing test accounts. Exclude this activity from interpretation of traffic.",
+    "Do not infer indexed URLs or increased audience from sitemap or crawl checks.",
+    "No subscription, limit or network changes."
+  ],
+  "isolatedGatewayTest": {
+    "isolated": true,
+    "result": [
+      {
+        "path": "/",
+        "status": 502,
+        "recovered": true,
+        "widths": [
+          320,
+          390,
+          430,
+          768,
+          1440
+        ]
+      },
+      {
+        "path": "/learn/uptime-percent?demo=23",
+        "status": 503,
+        "recovered": true,
+        "widths": [
+          320,
+          390,
+          430,
+          768,
+          1440
+        ]
+      },
+      {
+        "path": "/learn/uptime-percent?demo=23",
+        "status": 504,
+        "recovered": true,
+        "widths": [
+          320,
+          390,
+          430,
+          768,
+          1440
+        ]
+      }
+    ],
+    "unchangedRoutes": 4,
+    "keys": [
+      "/icons/icon-192.png",
+      "/icons/icon-512.png",
+      "/offline"
+    ],
+    "workerSha256": "391bce6d4bea4dadc32200312409752311abfe193b32a3650c5f8c9c3b59ac09"
+  },
+  "productionRegistration": {
+    "current": "https://kitaalef.com/sw.js",
+    "cache": true,
+    "offline": true,
+    "controlled": true,
+    "offlineAndBack": true
+  }
+}
