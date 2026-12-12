@@ -2,12 +2,12 @@ import "@/components/learning/public-preview.css";
 import Link from "next/link";
 import { notFound } from "next/navigation";
 import { israelDate, toDateInput } from "@/lib/dates";
-import { calendars, calendarOutlook, calendarPeriodDays, validCalendarDay } from "@/lib/learning/calendar-collections";
+import { calendars, calendarWindow, calendarOutlook, calendarPeriodDays, validCalendarDay } from "@/lib/learning/calendar-collections";
 import { SiteFrame } from "@/components/marketing/SiteFrame";
 import { publicMetadata } from "@/lib/public-site";
 import { getT } from "@/lib/i18n/server";
 import { DATE_LOCALE, localePath, type Locale } from "@/lib/i18n/config";
-type Props = { params: Promise<{ slug: string }>; searchParams: Promise<{ on?: string | string[] }> };
+type Props = { params: Promise<{ slug: string }>; searchParams: Promise<{ on?: string | string[]; through?: string | string[] }> };
 async function collection(params: Props["params"]) {
   const { slug } = await params;
   return calendars.find((c) => c.slug === slug) ?? notFound();
@@ -19,7 +19,8 @@ export async function generateMetadata({ params, searchParams }: Props) {
     c.title + " | KitaAlef",
     c.scope,
   );
-  return (await searchParams).on === undefined ? metadata : { ...metadata, robots: { index: false, follow: true } };
+  const { on, through } = await searchParams;
+  return on === undefined && through === undefined ? metadata : { ...metadata, robots: { index: false, follow: true } };
 }
 const formatted = (iso: string, locale: Locale) =>
   new Intl.DateTimeFormat(DATE_LOCALE[locale], {
@@ -30,7 +31,10 @@ export default async function Page({ params, searchParams }: Props) {
   const c = await collection(params);
   const t = await getT();
   const today = toDateInput(israelDate());
-  const { on } = await searchParams;
+  const { on, through } = await searchParams;
+  const selectingRange = through !== undefined && through !== "";
+  const range = selectingRange ? calendarWindow(c.dates, on, through) : null;
+  const invalid = (on !== undefined && !validCalendarDay(on)) || (selectingRange && !range);
   const day = validCalendarDay(on) ? on : today;
   const directory = localePath(t.locale, "/calendars");
   const calendarPath = localePath(t.locale, "/calendars/" + c.slug);
@@ -47,13 +51,34 @@ export default async function Page({ params, searchParams }: Props) {
         </header>
         <p>{c.note}</p>
         <section id="calendar-outlook" className="calendar-outlook" aria-labelledby="calendar-outlook-title">
-          <h2 id="calendar-outlook-title">{t("מצב הלוח ליום")} <time dateTime={day}>{formatted(day, t.locale)}</time></h2>
-          <form className="calendar-search" action={calendarPath + "#calendar-outlook"}>
+          <h2 id="calendar-outlook-title">
+            {invalid ? t("בדיקת מועדים בלוח") : range ? <>
+              {t("מועדים בטווח שנבחר")} · <time dateTime={day}>{formatted(day, t.locale)}</time>
+              {" – "}<time dateTime={range.through}>{formatted(range.through, t.locale)}</time>
+            </> : <>{t("מצב הלוח ליום")} <time dateTime={day}>{formatted(day, t.locale)}</time></>}
+          </h2>
+          <form key={day + ":" + through} className="calendar-search" action={calendarPath + "#calendar-outlook"}>
             <label>{t("בחירת תאריך בלוח זה")}
               <input type="date" name="on" defaultValue={day} required />
             </label>
+            <label>{t("עד תאריך (לא חובה)")}
+              <input type="date" name="through" defaultValue={validCalendarDay(through) ? through : ""} />
+            </label>
             <button type="submit">{t("הצגת מועדים")}</button>
           </form>
+          {invalid ? <p role="alert">{t("בחרו תאריכים תקינים. תאריך הסיום צריך לחול ביום ההתחלה או אחריו.")}</p> :
+          range ? <div className="calendar-range">
+            <p>{t("ימים בטווח שבהם חל לפחות מועד אחד")} <strong>{range.covered} {t("מתוך")} {range.days}</strong></p>
+            <p>{t("כל יום נספר פעם אחת. מוצגים רק החלקים החופפים לטווח שנבחר.")}</p>
+            {range.periods.length ? <ul>{range.periods.map(({index,start,end}) =>
+              <li key={index}>
+                <a href={"#calendar-period-" + (index + 1)}>{c.dates[index][0]}</a>
+                {" · "}<time dateTime={start}>{formatted(start, t.locale)}</time>
+                {end !== start && <>{" – "}<time dateTime={end}>{formatted(end, t.locale)}</time></>}
+              </li>
+            )}</ul> : <p>{t("אין מועדים רשומים בטווח שנבחר.")}</p>}
+            <Link href={calendarPath + "?on=" + day + "#calendar-outlook"}>{t("הצגת יום ההתחלה בלבד")}</Link>
+          </div> : <>
           {active.length > 0 && <div>
             <h3>{day === today ? t("פעיל היום") : t("מועדים החלים בתאריך")}</h3>
             <ul>{active.map(i => <li key={i}>
@@ -76,7 +101,8 @@ export default async function Page({ params, searchParams }: Props) {
               {t("מעבר ליום הבא שבו משתנה הלוח")} · <time dateTime={nextChange}>{formatted(nextChange, t.locale)}</time>
             </Link>
           </div>}
-          {day !== today && <Link href={calendarPath}>{t("הצגת המצב להיום")}</Link>}
+          </>}
+          {(day !== today || selectingRange || invalid) && <Link href={calendarPath}>{t("הצגת המצב להיום")}</Link>}
         </section>
         <div className="public-sample" aria-label={t("תצוגה מקדימה של הלוח")}><table>
           <caption>{t("מועדים נבחרים")} · {c.year ?? t("תשפ״ז")}<br />{t("משך כל תקופה כולל את יום ההתחלה ואת יום הסיום.")}</caption>

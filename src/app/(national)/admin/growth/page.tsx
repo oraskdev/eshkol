@@ -1,5 +1,6 @@
 import { IndexingTrend } from "./IndexingTrend";
-import { calendarOutlook, calendars } from "@/lib/learning/calendar-collections";
+import { calendarReview } from "@/lib/growth/calendar-review";
+import { calendars } from "@/lib/learning/calendar-collections";
 import { israelDate, toDateInput } from "@/lib/dates";
 import { GrowthAssistant } from "./Assistant";
 import { Insights } from "./Insights";
@@ -45,20 +46,23 @@ function Panel({title,id,children}: {title:string; id?:string; children:React.Re
 }
 function CalendarInventory() {
   const today = toDateInput(israelDate());
-  let active = 0;
-  let upcoming = 0;
-  for (const calendar of calendars) {
-    const outlook = calendarOutlook(calendar.dates, today);
-    if (outlook.active.length) active++;
-    else if (outlook.next.length) upcoming++;
-  }
+  const {active, upcoming, past} = calendarReview(calendars, today);
   return <Panel id="growth-calendar-inventory" title="מועדים בלוחות שפורסמו">
     <p>מצב {fmt(calendars.length)} הלוחות ביום <time dateTime={today}>{today}</time> לפי שעון ישראל. כל לוח נספר פעם אחת.</p>
     <div className="growth-mini-metrics">
       <Metric label="פעילים היום" value={fmt(active)} hint="לפחות תקופה אחת חלה היום"/>
       <Metric label="מתחילים בהמשך" value={fmt(upcoming)} hint="מועד עתידי רשום ואין תקופה פעילה היום"/>
-      <Metric label="ללא מועד פעיל או עתידי" value={fmt(calendars.length - active - upcoming)} hint="כדאי לבדוק אם המוסד פרסם מועדים חדשים"/>
+      <Metric label="ללא מועד פעיל או עתידי" value={fmt(past.length)} hint="כדאי לבדוק אם המוסד פרסם מועדים חדשים"/>
     </div>
+    {past.length > 0 && <details id="calendar-review">
+      <summary>לוחות לבדיקת המשך ({fmt(past.length)})</summary>
+      <p>לפי סוף התקופה האחרונה שברשימה, מהחדש לישן. ייתכן שהמוסד כבר פרסם עדכון במקור הרשמי.</p>
+      <ol>{past.map(({calendar, end}) => <li key={calendar.slug}>
+        <Link prefetch={false} href={"/calendars/" + calendar.slug}>{calendar.title}</Link>
+        {" · "}{end ? <time dateTime={end}>{end}</time> : "ללא תאריך"}
+        {" · "}<a href={calendar.source} aria-label={"מקור רשמי · " + calendar.title}>מקור רשמי</a>
+      </li>)}</ol>
+    </details>}
     <Link href={"/calendars?on=" + today + "#calendar-directory"}>הלוחות הפעילים היום באתר</Link>
   </Panel>;
 }

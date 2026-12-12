@@ -53,9 +53,23 @@
 .public-sample tr:target { background: #fff1c7; }
 @media print {
   .hub-calendars .public-sample td time { white-space: nowrap; }
+  .portal article.hub-calendars .public-sample :is(td, th) { padding: 3pt 4pt; }
+  article.hub-calendars .public-sample tr { break-inside: avoid; }
+  .portal article.hub-calendars .public-sample table { margin-block: 5pt; }
+  .portal article.hub-calendars .hub-banner { padding: 6pt; }
   .portal:has(article.hub-calendars) :is(.portal-top, .portal-dock, .market-footer),
   article.hub-calendars > nav,
   .calendar-outlook {
     display: none;
   }
+}
+.calendar-range { margin-block-end: 1rem; }
+.calendar-range li { margin-block: .6rem; }
+.calendar-outlook .calendar-search label { max-width: 100%; }
+.calendar-outlook .calendar-search input { min-width: 0; width: 100%; }
+@media screen and (max-width: 540px) {
+  .hub-calendars .public-sample table { table-layout: fixed; }
+  .hub-calendars .public-sample :is(th, td, caption) { overflow-wrap: anywhere; }
+  .hub-calendars .public-sample thead th:first-child { width: 32%; }
+  .hub-calendars .public-sample thead th:last-child { width: 20%; }
 }

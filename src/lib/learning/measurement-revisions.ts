@@ -1,5 +1,10 @@
-// UTC date of the most recent substantive lesson or tool edit, retained across builds.
+// UTC date of the most recent substantive learning resource edit, retained across builds.
 export const measurementRevisions: Readonly<Partial<Record<string, string>>> = {
+  "/calendars/upenn-course-selection-and-reading-days-2026-27": "2026-12-12",
+  "/calendars/penn-state-exam-conflicts-2026-27": "2026-12-12",
+  "/calendars/uw-madison-study-and-exam-days-2026-27": "2026-12-12",
+  "/calendars/ut-austin-residence-and-registration-2026-27": "2026-12-12",
+  "/calendars/rice-undergraduate-exam-preparation-2026-27": "2026-12-12",
   "/learn/sieve-primes-to-fifty": "2026-12-12",
   "/learn/prime-factor-tree": "2026-12-12",
   "/learn/fair-division-remainders": "2026-12-12",
