@@ -1,0 +1,784 @@
+{
+  "verifiedAt": "2026-12-12T03:28:26.010661+00:00",
+  "deployment": {
+    "id": "dep-dcebms5bedkc73bl2k90",
+    "finishedAt": "2026-12-12T03:27:36.13479Z",
+    "status": "live",
+    "release": "f5d9bc01f7fe6018aca315617921f0c674b581d8"
+  },
+  "merge": "https://github.com/oraskdev/eshkol/pull/383",
+  "CI": "https://github.com/oraskdev/eshkol/actions/runs/48923664095/job/150468731691",
+  "handoffCI": "https://github.com/oraskdev/eshkol/actions/runs/48922319755/job/150464280090",
+  "unitTests": 1182,
+  "source": "https://corestandards.org/wp-content/uploads/2023/09/Math_Standards1.pdf",
+  "standards": [
+    "4.NF.A.1",
+    "4.NF.A.2"
+  ],
+  "sourceSha256": "2d28ded26c7394f55525550e32bb96786da2e9a3276ccca8873e80ebcdebab11",
+  "answerDigests": {
+    "fraction-benchmark": [
+      "bf72870132f7726bb7d69493b5a596f861b744bfb755585f23a54939223f11c6",
+      "2cc316d42dd9d52a5a49512bd3d96a16907b7e5aa634e615be388305750087f1",
+      "6a4998eb95a82945b89b283f0c58f5a360721cd2f7f648fc026c239ee1cc7603",
+      "25cae7530f3fbab2633f9068c9a637c66d84f0be4c35d8fdc0dc969757f0db75",
+      "414e8fabe85624b8ae519b63287dae77e961c37bf5c0322d6e2d3119ead835d4",
+      "629b1a8686f6137e122d5580ac0141c224fe438b1ed19c91b0da36bfc2f4f405",
+      "98a443dfec857da6fc2e460699cf8316b64da26b379998f875eec4b34e604daf",
+      "6e92c26d2ce41774b27802d748cfdcf06f85484dd5b2f83eda1f510b3882c04d",
+      "1319e1e594ffd55cc02782e4a244828fee5fe27462d399070ad5e3010755012c",
+      "a00df27df58ac610fa46edde5d0642f014c4b36d4bdb791c5599623dfea5abb5",
+      "a8cb7d219d63edc818a01d2b9bc92b50c1ecf693621ee47c0d54f54745742643",
+      "b0677812a80e0c605322946bef7b629e3797722ba43545ecf9e0d50d889c90ea"
+    ],
+    "equivalent-fractions-number-line": [
+      "11daf006a619c5284993042be8d7a88c247c491580bea9aeaabd1c5ca8e3c98b",
+      "c27395636bd1174e0e9c35ade615fb27596795bbe74ad8332bed694f1bc335aa",
+      "3b30bc1b341690af5b41ca09d645335faa11761171c56c507548645aa3857458",
+      "685ddfcd0a6a2d3c4a62b84c20387e4c310dc5659d0610b7edba994337a6720b",
+      "4a8dfabf2116bc4697e15be98ecc931e431ea84a236bb82f54a345e135d74b6f",
+      "6a29636438b62d9f981e2b0dc6471d95f953e2d548cf0a3ab0d11a9d4ce25c2d",
+      "434e03c1fb0b37560d9e9ab1ae90cdbbb0170c12418b4b9e00b61d2de8a2d7c2",
+      "f79bd95a3dca24bf134b8ca19252dbdae0a1a7f09804317eb9b92ffea3288c64",
+      "6e5ed4e191abdf5c6593e138c42cad3a0275238bec7890f10d63606e1472409f",
+      "3b2feea50c187732375bb00ae1ad5316a1ea16cde36f5450ca07e79ee6fcaeed",
+      "81f87128ccd9a206c6110cc2d03ff4a4c2d87da9cb790d5680b7071f1e6acbbe",
+      "5f33eb6e12c96dd64ad362d611550d42f3dffd7849c8447ffa9ff4911d805b42"
+    ]
+  },
+  "authenticatedPrints": [
+    {
+      "url": "https://kitaalef.com/learn/fraction-benchmark",
+      "equationsInVisualOrder": [],
+      "authenticatedServerGrading": true,
+      "pages": 8,
+      "printBounds": [
+        {
+          "page": 1,
+          "lastBodyTextPt": 598.5,
+          "allWordsInsideA4": true
+        },
+        {
+          "page": 2,
+          "lastBodyTextPt": 529.6,
+          "allWordsInsideA4": true
+        },
+        {
+          "page": 3,
+          "lastBodyTextPt": 600.6,
+          "allWordsInsideA4": true
+        },
+        {
+          "page": 4,
+          "lastBodyTextPt": 600.6,
+          "allWordsInsideA4": true
+        },
+        {
+          "page": 5,
+          "lastBodyTextPt": 600.6,
+          "allWordsInsideA4": true
+        },
+        {
+          "page": 6,
+          "lastBodyTextPt": 630.3,
+          "allWordsInsideA4": true
+        },
+        {
+          "page": 7,
+          "lastBodyTextPt": 630.3,
+          "allWordsInsideA4": true
+        },
+        {
+          "page": 8,
+          "lastBodyTextPt": 630.3,
+          "allWordsInsideA4": true
+        }
+      ],
+      "watermarkOpacity": 0.09,
+      "watermarkRegionDifference": 4.151,
+      "verifiedPrompts": 12,
+      "verifiedSolutions": 12,
+      "anonymousDownload": 401,
+      "anonymousSignedURL": 401,
+      "firstPageWebpDifference": 1.644,
+      "pdfSHA256": "707baefb7b4c59f4bcab897a30d5462a7efa7a36421d97ba71fe670fa2a6e349",
+      "previewSHA256": "29f7b171daf26d9624aafd2a1dda20616836d184fad83f591a6d50ece17a7fda"
+    },
+    {
+      "url": "https://kitaalef.com/learn/equivalent-fractions-number-line",
+      "equationsInVisualOrder": [
+        "3/4=6/8",
+        "2/3=8/12"
+      ],
+      "authenticatedServerGrading": true,
+      "pages": 8,
+      "printBounds": [
+        {
+          "page": 1,
+          "lastBodyTextPt": 598.5,
+          "allWordsInsideA4": true
+        },
+        {
+          "page": 2,
+          "lastBodyTextPt": 529.6,
+          "allWordsInsideA4": true
+        },
+        {
+          "page": 3,
+          "lastBodyTextPt": 600.6,
+          "allWordsInsideA4": true
+        },
+        {
+          "page": 4,
+          "lastBodyTextPt": 600.6,
+          "allWordsInsideA4": true
+        },
+        {
+          "page": 5,
+          "lastBodyTextPt": 600.6,
+          "allWordsInsideA4": true
+        },
+        {
+          "page": 6,
+          "lastBodyTextPt": 615.1,
+          "allWordsInsideA4": true
+        },
+        {
+          "page": 7,
+          "lastBodyTextPt": 615.1,
+          "allWordsInsideA4": true
+        },
+        {
+          "page": 8,
+          "lastBodyTextPt": 630.3,
+          "allWordsInsideA4": true
+        }
+      ],
+      "watermarkOpacity": 0.09,
+      "watermarkRegionDifference": 3.288,
+      "verifiedPrompts": 12,
+      "verifiedSolutions": 12,
+      "anonymousDownload": 401,
+      "anonymousSignedURL": 401,
+      "firstPageWebpDifference": 1.861,
+      "pdfSHA256": "709f8c2249761de15571b7a8fb94918213563923d423a4009f95d9a1c3cf90b9",
+      "previewSHA256": "d741cee12add787b3e85ba08b7d64a551ddab18971ba2e39fe68cea316772b6d"
+    }
+  ],
+  "footerQRCodes": [
+    {
+      "url": "https://kitaalef.com/learn/equivalent-fractions-number-line",
+      "page": 1
+    },
+    {
+      "url": "https://kitaalef.com/learn/equivalent-fractions-number-line",
+      "page": 2
+    },
+    {
+      "url": "https://kitaalef.com/learn/equivalent-fractions-number-line",
+      "page": 3
+    },
+    {
+      "url": "https://kitaalef.com/learn/equivalent-fractions-number-line",
+      "page": 4
+    },
+    {
+      "url": "https://kitaalef.com/learn/equivalent-fractions-number-line",
+      "page": 5
+    },
+    {
+      "url": "https://kitaalef.com/learn/equivalent-fractions-number-line",
+      "page": 6
+    },
+    {
+      "url": "https://kitaalef.com/learn/equivalent-fractions-number-line",
+      "page": 7
+    },
+    {
+      "url": "https://kitaalef.com/learn/equivalent-fractions-number-line",
+      "page": 8
+    },
+    {
+      "url": "https://kitaalef.com/learn/fraction-benchmark",
+      "page": 1
+    },
+    {
+      "url": "https://kitaalef.com/learn/fraction-benchmark",
+      "page": 2
+    },
+    {
+      "url": "https://kitaalef.com/learn/fraction-benchmark",
+      "page": 3
+    },
+    {
+      "url": "https://kitaalef.com/learn/fraction-benchmark",
+      "page": 4
+    },
+    {
+      "url": "https://kitaalef.com/learn/fraction-benchmark",
+      "page": 5
+    },
+    {
+      "url": "https://kitaalef.com/learn/fraction-benchmark",
+      "page": 6
+    },
+    {
+      "url": "https://kitaalef.com/learn/fraction-benchmark",
+      "page": 7
+    },
+    {
+      "url": "https://kitaalef.com/learn/fraction-benchmark",
+      "page": 8
+    }
+  ],
+  "liveUserInterface": {
+    "checks": [
+      {
+        "slug": "fraction-benchmark",
+        "width": 320,
+        "publicQuestions": 12,
+        "readableAtViewportCenter": 12,
+        "settingsTested": [
+          [
+            2,
+            5,
+            1,
+            2
+          ],
+          [
+            3,
+            6,
+            1,
+            2
+          ],
+          [
+            5,
+            8,
+            1,
+            2
+          ]
+        ],
+        "keyboardReveal": true
+      },
+      {
+        "slug": "fraction-benchmark",
+        "width": 390,
+        "publicQuestions": 12,
+        "readableAtViewportCenter": 12,
+        "settingsTested": [
+          [
+            2,
+            5,
+            1,
+            2
+          ],
+          [
+            3,
+            6,
+            1,
+            2
+          ],
+          [
+            5,
+            8,
+            1,
+            2
+          ]
+        ],
+        "keyboardReveal": true
+      },
+      {
+        "slug": "fraction-benchmark",
+        "width": 430,
+        "publicQuestions": 12,
+        "readableAtViewportCenter": 12,
+        "settingsTested": [
+          [
+            2,
+            5,
+            1,
+            2
+          ],
+          [
+            3,
+            6,
+            1,
+            2
+          ],
+          [
+            5,
+            8,
+            1,
+            2
+          ]
+        ],
+        "keyboardReveal": true
+      },
+      {
+        "slug": "fraction-benchmark",
+        "width": 768,
+        "publicQuestions": 12,
+        "readableAtViewportCenter": 12,
+        "settingsTested": [
+          [
+            2,
+            5,
+            1,
+            2
+          ],
+          [
+            3,
+            6,
+            1,
+            2
+          ],
+          [
+            5,
+            8,
+            1,
+            2
+          ]
+        ],
+        "keyboardReveal": true
+      },
+      {
+        "slug": "fraction-benchmark",
+        "width": 1440,
+        "publicQuestions": 12,
+        "readableAtViewportCenter": 12,
+        "settingsTested": [
+          [
+            2,
+            5,
+            1,
+            2
+          ],
+          [
+            3,
+            6,
+            1,
+            2
+          ],
+          [
+            5,
+            8,
+            1,
+            2
+          ]
+        ],
+        "keyboardReveal": true
+      },
+      {
+        "slug": "equivalent-fractions-number-line",
+        "width": 320,
+        "publicQuestions": 12,
+        "readableAtViewportCenter": 12,
+        "settingsTested": [
+          [
+            1,
+            3,
+            2,
+            6
+          ],
+          [
+            3,
+            4,
+            6,
+            8
+          ],
+          [
+            4,
+            5,
+            8,
+            10
+          ]
+        ],
+        "keyboardReveal": true
+      },
+      {
+        "slug": "equivalent-fractions-number-line",
+        "width": 390,
+        "publicQuestions": 12,
+        "readableAtViewportCenter": 12,
+        "settingsTested": [
+          [
+            1,
+            3,
+            2,
+            6
+          ],
+          [
+            3,
+            4,
+            6,
+            8
+          ],
+          [
+            4,
+            5,
+            8,
+            10
+          ]
+        ],
+        "keyboardReveal": true
+      },
+      {
+        "slug": "equivalent-fractions-number-line",
+        "width": 430,
+        "publicQuestions": 12,
+        "readableAtViewportCenter": 12,
+        "settingsTested": [
+          [
+            1,
+            3,
+            2,
+            6
+          ],
+          [
+            3,
+            4,
+            6,
+            8
+          ],
+          [
+            4,
+            5,
+            8,
+            10
+          ]
+        ],
+        "keyboardReveal": true
+      },
+      {
+        "slug": "equivalent-fractions-number-line",
+        "width": 768,
+        "publicQuestions": 12,
+        "readableAtViewportCenter": 12,
+        "settingsTested": [
+          [
+            1,
+            3,
+            2,
+            6
+          ],
+          [
+            3,
+            4,
+            6,
+            8
+          ],
+          [
+            4,
+            5,
+            8,
+            10
+          ]
+        ],
+        "keyboardReveal": true
+      },
+      {
+        "slug": "equivalent-fractions-number-line",
+        "width": 1440,
+        "publicQuestions": 12,
+        "readableAtViewportCenter": 12,
+        "settingsTested": [
+          [
+            1,
+            3,
+            2,
+            6
+          ],
+          [
+            3,
+            4,
+            6,
+            8
+          ],
+          [
+            4,
+            5,
+            8,
+            10
+          ]
+        ],
+        "keyboardReveal": true
+      }
+    ],
+    "audits": [
+      {
+        "slug": "fraction-benchmark",
+        "passes": 13,
+        "violations": []
+      },
+      {
+        "slug": "equivalent-fractions-number-line",
+        "passes": 13,
+        "violations": []
+      }
+    ]
+  },
+  "lessonCanonicals": [
+    "https://kitaalef.com/learn/fraction-benchmark",
+    "https://kitaalef.com/learn/equivalent-fractions-number-line"
+  ],
+  "sitemaps": [
+    {
+      "url": "https://kitaalef.com/sitemap.xml",
+      "schema": "siteindex.xsd",
+      "result": "pass"
+    },
+    {
+      "url": "https://kitaalef.com/sitemaps/site.xml",
+      "entries": 25,
+      "result": "pass",
+      "schema": "sitemap.xsd + news + XHTML alternate links"
+    },
+    {
+      "url": "https://kitaalef.com/sitemaps/learning.xml",
+      "entries": 2021,
+      "result": "pass",
+      "schema": "sitemap.xsd + news + XHTML alternate links"
+    },
+    {
+      "url": "https://kitaalef.com/sitemaps/worksheets.xml",
+      "entries": 5667,
+      "result": "pass",
+      "schema": "sitemap.xsd + news + XHTML alternate links"
+    },
+    {
+      "url": "https://kitaalef.com/sitemaps/kindergarten.xml",
+      "entries": 402,
+      "result": "pass",
+      "schema": "sitemap.xsd + news + XHTML alternate links"
+    },
+    {
+      "url": "https://kitaalef.com/sitemaps/teachers.xml",
+      "entries": 7,
+      "result": "pass",
+      "schema": "sitemap.xsd + news + XHTML alternate links"
+    },
+    {
+      "url": "https://kitaalef.com/sitemaps/parents.xml",
+      "entries": 1,
+      "result": "pass",
+      "schema": "sitemap.xsd + news + XHTML alternate links"
+    },
+    {
+      "url": "https://kitaalef.com/sitemaps/students.xml",
+      "entries": 1,
+      "result": "pass",
+      "schema": "sitemap.xsd + news + XHTML alternate links"
+    },
+    {
+      "url": "https://kitaalef.com/sitemaps/exams.xml",
+      "entries": 2,
+      "result": "pass",
+      "schema": "sitemap.xsd + news + XHTML alternate links"
+    },
+    {
+      "url": "https://kitaalef.com/sitemaps/games.xml",
+      "entries": 32,
+      "result": "pass",
+      "schema": "sitemap.xsd + news + XHTML alternate links"
+    },
+    {
+      "url": "https://kitaalef.com/sitemaps/tools.xml",
+      "entries": 272,
+      "result": "pass",
+      "schema": "sitemap.xsd + news + XHTML alternate links"
+    },
+    {
+      "url": "https://kitaalef.com/sitemaps/calendar.xml",
+      "entries": 272,
+      "result": "pass",
+      "schema": "sitemap.xsd + news + XHTML alternate links"
+    },
+    {
+      "url": "https://kitaalef.com/sitemaps/magazine.xml",
+      "entries": 2246,
+      "result": "pass",
+      "schema": "sitemap.xsd + news + XHTML alternate links"
+    },
+    {
+      "url": "https://kitaalef.com/sitemaps/news.xml",
+      "entries": 3,
+      "result": "pass",
+      "schema": "sitemap.xsd + news + XHTML alternate links"
+    },
+    {
+      "url": "https://kitaalef.com/sitemaps/recent-news.xml",
+      "entries": 1,
+      "result": "pass",
+      "schema": "sitemap.xsd + news + XHTML alternate links"
+    },
+    {
+      "url": "https://kitaalef.com/sitemaps/languages.xml",
+      "entries": 6,
+      "result": "pass",
+      "schema": "sitemap.xsd + news + XHTML alternate links"
+    }
+  ],
+  "liveGuestChecks": {
+    "/admin/analytics/search": {
+      "http": 307,
+      "access": "sign-in required"
+    },
+    "/admin/growth": {
+      "http": 307,
+      "access": "sign-in required"
+    },
+    "/admin/growth/export": {
+      "http": 307,
+      "access": "sign-in required"
+    },
+    "/admin/growth/operations": {
+      "http": 307,
+      "access": "sign-in required"
+    },
+    "/admin/growth/previews": {
+      "http": 307,
+      "access": "sign-in required"
+    },
+    "/admin/growth/export?report=previews": {
+      "http": 307,
+      "access": "sign-in required"
+    },
+    "/api/editorial/progress": {
+      "http": 200,
+      "release": "f5d9bc01f7fe6018aca315617921f0c674b581d8",
+      "privateFieldsAbsent": true
+    },
+    "/api/health": {
+      "http": 200
+    },
+    "/robots.txt": {
+      "http": 200
+    },
+    "/rss/news.xml": {
+      "http": 200,
+      "bodyType": "application/xml; charset=utf-8"
+    },
+    "/rss/magazine.xml": {
+      "http": 200,
+      "bodyType": "application/xml; charset=utf-8"
+    },
+    "googlePropertyFile": {
+      "http": 200,
+      "matchesPublishedVerificationFile": true,
+      "urlIndexing": "unverified"
+    },
+    "indexNowOwnershipFile": {
+      "http": 200,
+      "matchesPublishedVerificationFile": true,
+      "urlIndexing": "unverified"
+    }
+  },
+  "liveLearnerChecks": {
+    "context": "ordinary signed-in learning QA account",
+    "status": {
+      "/admin/growth": {
+        "http": 307,
+        "loginRequired": true
+      },
+      "/admin/growth/export?report=previews": {
+        "http": 307,
+        "loginRequired": true
+      }
+    }
+  },
+  "isolatedRoleChecks": {
+    "roles": {
+      "guest": [
+        307,
+        307
+      ],
+      "classroom": [
+        404,
+        403
+      ],
+      "super": [
+        200,
+        200
+      ]
+    },
+    "widths": [
+      320,
+      390,
+      430,
+      768,
+      1440
+    ],
+    "privateSuppressed": true,
+    "unavailableGa4HasCheckTimeAndNoCounts": true,
+    "providerAttribution": true
+  },
+  "liveMobileApp": {
+    "mobileWidth": 390,
+    "manifestDisplay": "standalone",
+    "serviceWorkerControlled": true,
+    "offlineFallback": true,
+    "restoredLesson": true,
+    "privateDataAbsentFromCache": true
+  },
+  "verifiedDateModified": "2026-12-12",
+  "before": {
+    "guides": 2238,
+    "lessons": 2020,
+    "worksheets": 5563,
+    "workedExercises": 2193,
+    "detailedExplanations": 1012,
+    "calendarAndInstitutionPages": 271,
+    "games": 31,
+    "toolsAndGames": 301,
+    "calendarPages": 271,
+    "institutions": 56,
+    "healthyNewsSources": 117,
+    "publicPagesExcludingNews": 10412,
+    "reviewedIntents": 824,
+    "reviewedPhrases": 4739
+  },
+  "accepted": {
+    "guides": 2238,
+    "lessons": 2020,
+    "worksheets": 5563,
+    "workedExercises": 2217,
+    "detailedExplanations": 1012,
+    "calendarAndInstitutionPages": 271,
+    "games": 31,
+    "toolsAndGames": 301,
+    "calendarPages": 271,
+    "institutions": 56,
+    "healthyNewsSources": 117,
+    "publicPagesExcludingNews": 10412,
+    "reviewedIntents": 824,
+    "reviewedPhrases": 4739
+  },
+  "remaining": {
+    "guides": 0,
+    "lessons": 0,
+    "worksheets": 0,
+    "toolsAndGames": 0,
+    "games": 0,
+    "calendarPages": 0,
+    "institutions": 0,
+    "healthyNewsSources": 0,
+    "publicPagesExcludingNews": 0,
+    "reviewedIntents": 0,
+    "reviewedPhrases": 0,
+    "workedExercises": 47783,
+    "detailedExplanations": 0,
+    "calendarAndInstitutionPages": 29
+  },
+  "worksheetCoverage": {
+    "eligibleCoverage": {
+      "total": 2548,
+      "satisfied": 1216,
+      "remaining": 1332,
+      "empty": 364
+    },
+    "eligiblePairCount": 637,
+    "minimum": 10,
+    "coveragePolicy": "age-matched-source-v1"
+  },
+  "searchIndexing": "unverified"
+}
