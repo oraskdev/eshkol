@@ -1,0 +1,377 @@
+{
+  "asOf": "2026-12-12T21:21:32.657Z",
+  "previousRelease": "b42dd3bd686943888a53fe572688030e419f36fc",
+  "render": {
+    "release": "ba7d7ed5e97affcff9b0188fc42259f481d5089d",
+    "id": "dep-dcercs3bc2fs73cfirj0",
+    "status": "live",
+    "finishedAt": "2026-12-12T21:20:16.531593Z"
+  },
+  "source": "9d3c41a73e791bc3a12402dc35e3b1d38a29e469",
+  "handoff": "https://github.com/oraskdev/eshkol/pull/437",
+  "production": "https://github.com/oraskdev/eshkol/pull/438",
+  "hostedChecks": [
+    "https://github.com/oraskdev/eshkol/actions/runs/49024749102/job/150794530729",
+    "https://github.com/oraskdev/eshkol/actions/runs/49025896312/job/150798181451"
+  ],
+  "localTests": 1249,
+  "localTypecheck": true,
+  "isolatedAuthAndFixture": {
+    "guest": {
+      "page": 307,
+      "csv": 307,
+      "cache": "private, no-store, max-age=0",
+      "csvCache": "private, no-store, max-age=0",
+      "robots": "noindex, nofollow, noarchive",
+      "ga": false
+    },
+    "admin": {
+      "page": 404,
+      "csv": 403,
+      "cache": "no-store",
+      "csvCache": "private, no-store, max-age=0",
+      "robots": "noindex, nofollow, noarchive",
+      "ga": false
+    },
+    "national": {
+      "page": 200,
+      "csv": 200,
+      "cache": "no-store",
+      "csvCache": "private, no-store, max-age=0",
+      "robots": "noindex, nofollow, noarchive",
+      "ga": true
+    },
+    "widths": [
+      320,
+      390,
+      430,
+      768,
+      1440
+    ],
+    "unavailable": true
+  },
+  "liveGuest": [
+    {
+      "path": "/admin/growth",
+      "status": 307,
+      "cache": "private, no-store, max-age=0",
+      "robots": "noindex, nofollow, noarchive"
+    },
+    {
+      "path": "/admin/growth/export",
+      "status": 307,
+      "cache": "private, no-store, max-age=0",
+      "robots": "noindex, nofollow, noarchive"
+    }
+  ],
+  "publicLessons": [
+    {
+      "url": "https://kitaalef.com/learn/set-union-unique-visitors",
+      "canonical": true,
+      "crawlAllowed": true,
+      "questions": 12
+    },
+    {
+      "url": "https://kitaalef.com/learn/set-union-probability",
+      "canonical": true,
+      "crawlAllowed": true,
+      "questions": 12
+    }
+  ],
+  "lessonViewportChecks": [
+    {
+      "slug": "set-union-unique-visitors",
+      "width": 320,
+      "overflow": 0,
+      "keyboard": true,
+      "reset": true
+    },
+    {
+      "slug": "set-union-unique-visitors",
+      "width": 390,
+      "overflow": 0,
+      "keyboard": true,
+      "reset": true,
+      "axe": []
+    },
+    {
+      "slug": "set-union-unique-visitors",
+      "width": 430,
+      "overflow": 0,
+      "keyboard": true,
+      "reset": true
+    },
+    {
+      "slug": "set-union-unique-visitors",
+      "width": 768,
+      "overflow": 0,
+      "keyboard": true,
+      "reset": true
+    },
+    {
+      "slug": "set-union-unique-visitors",
+      "width": 1440,
+      "overflow": 0,
+      "keyboard": true,
+      "reset": true
+    },
+    {
+      "slug": "set-union-probability",
+      "width": 320,
+      "overflow": 0,
+      "keyboard": true,
+      "reset": true
+    },
+    {
+      "slug": "set-union-probability",
+      "width": 390,
+      "overflow": 0,
+      "keyboard": true,
+      "reset": true,
+      "axe": []
+    },
+    {
+      "slug": "set-union-probability",
+      "width": 430,
+      "overflow": 0,
+      "keyboard": true,
+      "reset": true
+    },
+    {
+      "slug": "set-union-probability",
+      "width": 768,
+      "overflow": 0,
+      "keyboard": true,
+      "reset": true
+    },
+    {
+      "slug": "set-union-probability",
+      "width": 1440,
+      "overflow": 0,
+      "keyboard": true,
+      "reset": true
+    }
+  ],
+  "protectedLessonChecks": [
+    {
+      "slug": "set-union-unique-visitors",
+      "tasks": 12,
+      "pages": 8,
+      "qr": [
+        {
+          "page": 1,
+          "url": "https://kitaalef.com/learn/set-union-unique-visitors"
+        },
+        {
+          "page": 2,
+          "url": "https://kitaalef.com/learn/set-union-unique-visitors"
+        },
+        {
+          "page": 3,
+          "url": "https://kitaalef.com/learn/set-union-unique-visitors"
+        },
+        {
+          "page": 4,
+          "url": "https://kitaalef.com/learn/set-union-unique-visitors"
+        },
+        {
+          "page": 5,
+          "url": "https://kitaalef.com/learn/set-union-unique-visitors"
+        },
+        {
+          "page": 6,
+          "url": "https://kitaalef.com/learn/set-union-unique-visitors"
+        },
+        {
+          "page": 7,
+          "url": "https://kitaalef.com/learn/set-union-unique-visitors"
+        },
+        {
+          "page": 8,
+          "url": "https://kitaalef.com/learn/set-union-unique-visitors"
+        }
+      ],
+      "sha256": "3c123245e5f80cc44572ed0f74a2f2d9fcade8a86816742b26668480af27c270",
+      "previewSHA256": "85f967d2f747c2fff64f31520e088193c8829965cf5bc4d5f0ca738ca2779670",
+      "previewDifference": 0.791,
+      "watermarks": 8,
+      "quiz": true,
+      "guest": 401,
+      "otherAccount": 403
+    },
+    {
+      "slug": "set-union-probability",
+      "tasks": 12,
+      "pages": 8,
+      "qr": [
+        {
+          "page": 1,
+          "url": "https://kitaalef.com/learn/set-union-probability"
+        },
+        {
+          "page": 2,
+          "url": "https://kitaalef.com/learn/set-union-probability"
+        },
+        {
+          "page": 3,
+          "url": "https://kitaalef.com/learn/set-union-probability"
+        },
+        {
+          "page": 4,
+          "url": "https://kitaalef.com/learn/set-union-probability"
+        },
+        {
+          "page": 5,
+          "url": "https://kitaalef.com/learn/set-union-probability"
+        },
+        {
+          "page": 6,
+          "url": "https://kitaalef.com/learn/set-union-probability"
+        },
+        {
+          "page": 7,
+          "url": "https://kitaalef.com/learn/set-union-probability"
+        },
+        {
+          "page": 8,
+          "url": "https://kitaalef.com/learn/set-union-probability"
+        }
+      ],
+      "sha256": "05e48dc68eaab8db762ddaa56722311cbea712ba979abf61e238cee77ebc5696",
+      "previewSHA256": "a6e1f3d8015b1e81020e2358f3a56823742ea24950a8e4540fa9b8d3b7c54625",
+      "previewDifference": 0.732,
+      "watermarks": 8,
+      "quiz": true,
+      "guest": 401,
+      "otherAccount": 403
+    }
+  ],
+  "sitemaps": [
+    {
+      "url": "https://kitaalef.com/sitemap.xml",
+      "result": "pass"
+    },
+    {
+      "url": "https://kitaalef.com/sitemaps/site.xml",
+      "entries": 25,
+      "result": "pass"
+    },
+    {
+      "url": "https://kitaalef.com/sitemaps/learning.xml",
+      "entries": 2023,
+      "result": "pass"
+    },
+    {
+      "url": "https://kitaalef.com/sitemaps/worksheets.xml",
+      "entries": 5698,
+      "result": "pass"
+    },
+    {
+      "url": "https://kitaalef.com/sitemaps/kindergarten.xml",
+      "entries": 402,
+      "result": "pass"
+    },
+    {
+      "url": "https://kitaalef.com/sitemaps/teachers.xml",
+      "entries": 7,
+      "result": "pass"
+    },
+    {
+      "url": "https://kitaalef.com/sitemaps/parents.xml",
+      "entries": 1,
+      "result": "pass"
+    },
+    {
+      "url": "https://kitaalef.com/sitemaps/students.xml",
+      "entries": 1,
+      "result": "pass"
+    },
+    {
+      "url": "https://kitaalef.com/sitemaps/exams.xml",
+      "entries": 2,
+      "result": "pass"
+    },
+    {
+      "url": "https://kitaalef.com/sitemaps/games.xml",
+      "entries": 32,
+      "result": "pass"
+    },
+    {
+      "url": "https://kitaalef.com/sitemaps/tools.xml",
+      "entries": 272,
+      "result": "pass"
+    },
+    {
+      "url": "https://kitaalef.com/sitemaps/calendar.xml",
+      "entries": 301,
+      "result": "pass"
+    },
+    {
+      "url": "https://kitaalef.com/sitemaps/magazine.xml",
+      "entries": 2247,
+      "result": "pass"
+    },
+    {
+      "url": "https://kitaalef.com/sitemaps/news.xml",
+      "entries": 3,
+      "result": "pass"
+    },
+    {
+      "url": "https://kitaalef.com/sitemaps/recent-news.xml",
+      "entries": 1,
+      "result": "pass"
+    },
+    {
+      "url": "https://kitaalef.com/sitemaps/languages.xml",
+      "entries": 6,
+      "result": "pass"
+    }
+  ],
+  "eligibleInventory": {
+    "eligibleCoverage": {
+      "total": 2548,
+      "satisfied": 1232,
+      "remaining": 1316,
+      "empty": 355
+    },
+    "eligiblePairs": 637,
+    "policy": "age-matched-source-v1"
+  },
+  "counts": {
+    "guides": 2238,
+    "lessons": 2022,
+    "worksheets": 5594,
+    "workedExercises": 2481,
+    "detailedExplanations": 1014,
+    "calendarAndInstitutionPages": 300,
+    "games": 31,
+    "toolsAndGames": 301,
+    "calendarPages": 300,
+    "institutions": 56,
+    "healthyNewsSources": 105,
+    "publicPagesExcludingNews": 10474,
+    "reviewedIntents": 824,
+    "reviewedPhrases": 4739
+  },
+  "distinctPublicCanonicals": 11014,
+  "newsFeed": {
+    "items": 3,
+    "latest": "2026-12-11T14:00:02+00:00"
+  },
+  "non200ProgressPolls": [
+    "2026-12-12T21:18:20Z 502",
+    "2026-12-12T21:18:36Z 502",
+    "2026-12-12T21:18:52Z 502",
+    "2026-12-12T21:19:08Z 502",
+    "2026-12-12T21:19:24Z 502",
+    "2026-12-12T21:19:41Z 502",
+    "2026-12-12T21:19:57Z 502",
+    "2026-12-12T21:20:14Z 502"
+  ],
+  "limitations": [
+    "Google, Bing and signed-in production admin outcomes are unconfirmed. GA4 comparisons used synthetic data on an isolated installation.",
+    "QA learner downloads and quizzes used two existing test accounts. Exclude this activity from interpretation of traffic.",
+    "Do not infer indexed URLs or increased audience from sitemap or crawl checks.",
+    "Database external connections were disabled. Disk utilization was not verified. No subscription, limit or network changes."
+  ]
+}

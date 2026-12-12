@@ -241,3 +241,7 @@ The institution directory accepts inclusive date ranges. Twelve new Hebrew calen
 ## December 12 calendar planning and coverage
 
 The directory reached 300 distinct schedules. A date-range check shows consecutive days without a listed event and links each interval to the full directory. [Live inventory and primary sources](KitaAlef-CAMPUS-PLANNING-2026-12-12.md)
+
+## December 12 daily GA4 comparison and set overlap
+
+[Release evidence and remaining checks](KitaAlef-DAILY-GA4-UNION-2026-12-12.md) cover daily GA4 activity alongside local consented views and 24 verified exercises in two Hebrew lessons.
