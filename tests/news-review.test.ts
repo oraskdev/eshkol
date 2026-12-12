@@ -15,3 +15,13 @@ it("separates the two corroboration outcomes and hides all free text",()=>{
   expect(JSON.stringify(rows)).not.toContain("private");
   expect(summarizeNewsHolds([])).toEqual([]);
 });
+
+it("keeps historical unknowns separate from each new failure and its retry",()=>{
+  const reasons = [newsReview.declined,newsReview.structure,newsReview.resource,newsReview.safety,
+    newsReview.missing,newsReview.support,newsReview.originality,newsReview.date,newsReview.draft];
+  const rows = summarizeNewsHolds(reasons.flatMap(reason=>[
+    {reason,_count:1},{reason:newsReview.retried+reason,_count:2},
+  ]));
+  expect(rows).toHaveLength(reasons.length);
+  expect(rows.every(row=>row.count===3 && /[א-ת]/.test(row.label))).toBe(true);
+});
