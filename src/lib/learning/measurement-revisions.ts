@@ -5,6 +5,8 @@ export const measurementRevisions: Readonly<Partial<Record<string, string>>> = {
   "/calendars/uw-madison-study-and-exam-days-2026-27": "2026-12-12",
   "/calendars/ut-austin-residence-and-registration-2026-27": "2026-12-12",
   "/calendars/rice-undergraduate-exam-preparation-2026-27": "2026-12-12",
+  "/learn/population-merge": "2026-12-12",
+  "/learn/cumulative-bands": "2026-12-12",
   "/learn/reduced-ratio": "2026-12-12",
   "/learn/aspect-fit": "2026-12-12",
   "/learn/sieve-primes-to-fifty": "2026-12-12",
