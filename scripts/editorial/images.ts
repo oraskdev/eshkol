@@ -4,7 +4,7 @@ import { mkdtemp, rm, writeFile } from "node:fs/promises";
 import { tmpdir } from "node:os";
 import { join } from "node:path";
 import { classifyFailure, retryAfterMs, sanitizeProviderCode } from "../../src/lib/provider-circuit";
-import { diskSpace, storageRoot } from "../../src/lib/storage-usage";
+import { diskSpace, storageRoot, minFreeBytes } from "../../src/lib/storage-usage";
 import { ProviderPause, circuitFailure, circuitGate, circuitSuccess } from "./model";
 
 // Illustrations come from xAI only (the owner's choice); the text tracks keep their own provider.
@@ -27,7 +27,7 @@ const MASTER = [1600, 900] as const;
 export const STORAGE_CIRCUIT = "editorial-storage";
 export const STORAGE_PAUSE_MS = 6 * 3600000;
 // Keep this much free for user uploads; illustrations are optional, uploads are not.
-export const minFreeBytes = () => Math.max(1, Number(process.env.KITA_STORAGE_MIN_FREE_MB || 64)) * 1024 * 1024;
+export { minFreeBytes };
 // Paid attempts per story per 7 days that ended without a stored image. A story that keeps
 // failing is skipped instead of being re-bought forever.
 export const maxImageAttempts = () => Math.max(1, Number(process.env.KITA_IMAGE_MAX_ATTEMPTS || 3));

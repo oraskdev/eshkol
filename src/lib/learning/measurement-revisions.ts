@@ -1,5 +1,7 @@
 // UTC date of the most recent substantive learning resource edit, retained across builds.
 export const measurementRevisions: Readonly<Partial<Record<string, string>>> = {
+  "/learn/decimal-to-binary": "2026-12-12",
+  "/learn/binary-add-carry": "2026-12-12",
   "/calendars/upenn-course-selection-and-reading-days-2026-27": "2026-12-12",
   "/calendars/penn-state-exam-conflicts-2026-27": "2026-12-12",
   "/calendars/uw-madison-study-and-exam-days-2026-27": "2026-12-12",

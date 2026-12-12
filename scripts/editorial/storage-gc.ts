@@ -1,7 +1,7 @@
 import type { PrismaClient } from "@prisma/client";
 import { lstat, readdir, rmdir, unlink } from "node:fs/promises";
 import path from "node:path";
-import { diskSpace, storageRoot } from "../../src/lib/storage-usage";
+import { diskSpace, storageRoot, illustrationSpace } from "../../src/lib/storage-usage";
 
 /**
  * Storage garbage collector for the persistent disk (STORAGE_DIR).
@@ -41,7 +41,7 @@ export type GcRefs = {
   published: Set<string>;
 };
 export type GcCandidate = { key: string; bytes: number; kind: "master" | "crop" | "temp" };
-export type GcPlan = { candidates: GcCandidate[]; scanned: number; kept: number; unknown: number; young: number; masters: number };
+export type GcPlan = { scannedMasterBytes: number; scannedCropBytes: number; candidates: GcCandidate[]; scanned: number; kept: number; unknown: number; young: number; masters: number };
 export type GcResult = GcPlan & { deleted: number; deletedBytes: number; remaining: number; failed: number; dirsRemoved: number; refused?: string };
 
 async function entries(dir: string) {
@@ -58,7 +58,7 @@ export async function planStorageGc(root: string, refs: GcRefs, opts: { now?: nu
   const grace = opts.graceMs ?? 2 * 3600000;
   const covers: { key: string; bytes: number; modified: number }[] = [];
   const referenced = new Set([...refs.images.values()].map((i) => i.path));
-  const plan: GcPlan = { candidates: [], scanned: 0, kept: 0, unknown: 0, young: 0, masters: 0 };
+  const plan: GcPlan = { scannedMasterBytes: 0, scannedCropBytes: 0, candidates: [], scanned: 0, kept: 0, unknown: 0, young: 0, masters: 0 };
   // Only regular files; returns null for symlinks, directories and vanished entries.
   const file = async (full: string) => {
     const st = await lstat(full).catch(() => null);
@@ -68,6 +68,11 @@ export async function planStorageGc(root: string, refs: GcRefs, opts: { now?: nu
     plan.scanned++;
     const st = await file(path.join(root, key));
     if (!st) return;
+    // Sum recognised files during the existing scan, before deletion. Exclude temp files.
+    if (kind !== "temp") {
+      if (key.startsWith("editorial-images/")) plan.scannedMasterBytes += st.size;
+      else plan.scannedCropBytes += st.size;
+    }
     if (kind === null) {
       plan.kept++;
       return;
@@ -113,6 +118,7 @@ export async function planStorageGc(root: string, refs: GcRefs, opts: { now?: nu
         const st = await file(path.join(root, key));
         plan.scanned++;
         if (!st) continue;
+        plan.scannedCropBytes += st.size;
         plan.kept++;
         if (now - st.mtimeMs >= grace) covers.push({ key, bytes: st.size, modified: st.mtimeMs });
       }
@@ -212,6 +218,8 @@ export async function storageGcCycle(db: PrismaClient, opts: { maxDeletes?: numb
   const [database] = await db.$queryRaw<{ bytes: bigint }[]>`SELECT pg_database_size(current_database()) AS bytes`;
   console.info("Storage capacity bytes", JSON.stringify({
     diskAvailable: after.available, diskTotal: after.total, databaseUsed: String(database.bytes),
+    illustrationSpace: illustrationSpace(after.available),
+    scannedMasterBytes: r.scannedMasterBytes, scannedCropBytes: r.scannedCropBytes,
   }));
   return r;
 }
