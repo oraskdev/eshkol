@@ -189,3 +189,22 @@ export function calendarOutlook(dates: Period[], day: string) {
   const next = dates.flatMap(([, start], index) => start === nextStart ? [index] : []);
   return { active, next, nextStart, nextChange, previousChange };
 }
+
+// Clip to the requested interval, keeping the original index for table links.
+// Count the union in calendar days without expanding it into individual dates.
+export function calendarWindow(dates: Period[], from: unknown, through: unknown) {
+  if (!validCalendarDay(from) || !validCalendarDay(through) || from > through) return null;
+  const periods = dates.flatMap(([, start, end], index) =>
+    end < from || start > through ? [] : [{
+      index, start: start < from ? from : start, end: end > through ? through : end,
+    }],
+  ).sort((a,b) => a.start.localeCompare(b.start) || a.index-b.index);
+  let covered = 0;
+  let last = "";
+  for (const {start, end} of periods) {
+    if (end <= last) continue;
+    covered += start > last ? calendarPeriodDays(start,end) : calendarPeriodDays(last,end)-1;
+    last = end;
+  }
+  return { from, through, periods, covered, days: calendarPeriodDays(from, through) };
+}

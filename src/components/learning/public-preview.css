@@ -59,3 +59,7 @@
     display: none;
   }
 }
+.calendar-range { margin-block-end: 1rem; }
+.calendar-range li { margin-block: .6rem; }
+.calendar-outlook .calendar-search label { max-width: 100%; }
+.calendar-outlook .calendar-search input { min-width: 0; width: 100%; }
