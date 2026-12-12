@@ -1,0 +1,102 @@
+{
+  "fraction-benchmark": [
+    {
+      "sha256": "bf72870132f7726bb7d69493b5a596f861b744bfb755585f23a54939223f11c6",
+      "answer": "פחות מחצי"
+    },
+    {
+      "sha256": "2cc316d42dd9d52a5a49512bd3d96a16907b7e5aa634e615be388305750087f1",
+      "answer": "יותר מחצי"
+    },
+    {
+      "sha256": "6a4998eb95a82945b89b283f0c58f5a360721cd2f7f648fc026c239ee1cc7603",
+      "answer": "בדיוק חצי"
+    },
+    {
+      "sha256": "25cae7530f3fbab2633f9068c9a637c66d84f0be4c35d8fdc0dc969757f0db75",
+      "answer": "אחרי האמצע"
+    },
+    {
+      "sha256": "414e8fabe85624b8ae519b63287dae77e961c37bf5c0322d6e2d3119ead835d4",
+      "answer": "חלקה אחת"
+    },
+    {
+      "sha256": "629b1a8686f6137e122d5580ac0141c224fe438b1ed19c91b0da36bfc2f4f405",
+      "answer": "3 עמודים"
+    },
+    {
+      "sha256": "98a443dfec857da6fc2e460699cf8316b64da26b379998f875eec4b34e604daf",
+      "answer": "גל"
+    },
+    {
+      "sha256": "6e92c26d2ce41774b27802d748cfdcf06f85484dd5b2f83eda1f510b3882c04d",
+      "answer": "המונה 5"
+    },
+    {
+      "sha256": "1319e1e594ffd55cc02782e4a244828fee5fe27462d399070ad5e3010755012c",
+      "answer": "0 פלחים"
+    },
+    {
+      "sha256": "a00df27df58ac610fa46edde5d0642f014c4b36d4bdb791c5599623dfea5abb5",
+      "answer": "בכד השני יש 2 כוסות יותר"
+    },
+    {
+      "sha256": "a8cb7d219d63edc818a01d2b9bc92b50c1ecf693621ee47c0d54f54745742643",
+      "answer": "ארבע עשיריות"
+    },
+    {
+      "sha256": "b0677812a80e0c605322946bef7b629e3797722ba43545ecf9e0d50d889c90ea",
+      "answer": "2 תאים"
+    }
+  ],
+  "equivalent-fractions-number-line": [
+    {
+      "sha256": "11daf006a619c5284993042be8d7a88c247c491580bea9aeaabd1c5ca8e3c98b",
+      "answer": "2 קטעים"
+    },
+    {
+      "sha256": "c27395636bd1174e0e9c35ade615fb27596795bbe74ad8332bed694f1bc335aa",
+      "answer": "2 שישיות"
+    },
+    {
+      "sha256": "3b30bc1b341690af5b41ca09d645335faa11761171c56c507548645aa3857458",
+      "answer": "3 רבעים"
+    },
+    {
+      "sha256": "685ddfcd0a6a2d3c4a62b84c20387e4c310dc5659d0610b7edba994337a6720b",
+      "answer": "4 חלקים"
+    },
+    {
+      "sha256": "4a8dfabf2116bc4697e15be98ecc931e431ea84a236bb82f54a345e135d74b6f",
+      "answer": "8 קטעים"
+    },
+    {
+      "sha256": "6a29636438b62d9f981e2b0dc6471d95f953e2d548cf0a3ab0d11a9d4ce25c2d",
+      "answer": "ארבע חמישיות"
+    },
+    {
+      "sha256": "434e03c1fb0b37560d9e9ab1ae90cdbbb0170c12418b4b9e00b61d2de8a2d7c2",
+      "answer": "2 שלישים"
+    },
+    {
+      "sha256": "f79bd95a3dca24bf134b8ca19252dbdae0a1a7f09804317eb9b92ffea3288c64",
+      "answer": "12 קטעים"
+    },
+    {
+      "sha256": "6e5ed4e191abdf5c6593e138c42cad3a0275238bec7890f10d63606e1472409f",
+      "answer": "3 חמישיות"
+    },
+    {
+      "sha256": "3b2feea50c187732375bb00ae1ad5316a1ea16cde36f5450ca07e79ee6fcaeed",
+      "answer": "3 קטעים"
+    },
+    {
+      "sha256": "81f87128ccd9a206c6110cc2d03ff4a4c2d87da9cb790d5680b7071f1e6acbbe",
+      "answer": "נקודה אחת"
+    },
+    {
+      "sha256": "5f33eb6e12c96dd64ad362d611550d42f3dffd7849c8447ffa9ff4911d805b42",
+      "answer": "3 קטעים"
+    }
+  ]
+}
