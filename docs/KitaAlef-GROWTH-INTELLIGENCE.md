@@ -173,3 +173,7 @@ Sixteen added exercises explore measuring with equal cards and reading a ruler f
 ## December 12 mass and volume challenges
 
 Sixteen new problems cover net mass and liquid volume. The scale and measuring jug have seven settings in total. Each change updates the reading and hides the previous solution. [Release, print checks and current inventory](KitaAlef-MASS-VOLUME-LAB-2026-12-12.md)
+
+## December 12 time interval challenges
+
+The private GA4 comparison distinguishes the report check time from data freshness. Two lessons now show midnight crossings and recurring hourglass events with sixteen new worked problems. [Release, print checks and current inventory](KitaAlef-TIME-INTERVALS-2026-12-12.md)

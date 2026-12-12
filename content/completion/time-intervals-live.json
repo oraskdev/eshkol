@@ -1,0 +1,629 @@
+{
+  "verifiedAt": "2026-12-12T02:25:04.416673+00:00",
+  "deployment": {
+    "id": "dep-dceaooh5efls738ku2k0",
+    "finishedAt": "2026-12-12T02:24:04.846796Z",
+    "status": "live",
+    "release": "5f5e90da129ea37d81021bb97c672183b0bb0a0e"
+  },
+  "merge": "https://github.com/oraskdev/eshkol/pull/380",
+  "CI": "https://github.com/oraskdev/eshkol/actions/runs/48917210159/job/150447081032",
+  "handoffCI": "https://github.com/oraskdev/eshkol/actions/runs/48915730601/job/150442108686",
+  "unitTests": 1178,
+  "source": "https://corestandards.org/wp-content/uploads/2023/09/Math_Standards1.pdf",
+  "standards": [
+    "4.MD.A.2",
+    "6.NS.B.4"
+  ],
+  "sourceSha256": "2d28ded26c7394f55525550e32bb96786da2e9a3276ccca8873e80ebcdebab11",
+  "answerDigests": {
+    "clock-midnight": [
+      "4538630d3770a61a426f126b8500a0c3829b8f211d71e07ec91f8f225f937b78",
+      "95a96140078cabd0c95c57ef65f658dd979902f925d13b1187cea0a6ce0341f7",
+      "a334502e339edcbe6fc4a6668502fdf7c0f669c799cd8c0d66171c7dc3f9f13c",
+      "39d11678497805f9cc4010622838e5349242c5d8904fd1b4c1e727a9c91018ca",
+      "6317a9fbe303915e172e5b2a43c275d2d46185bb416141dfbad094ad4fe989dd",
+      "a4ba64bbac361c8feeaec05cd977fb850698a0c1eac2614dab19b7964c4dca7d",
+      "6e91632082948e2c95d60cfdb032648f614aeb008e6fba000b0fc0bf562f641d",
+      "9390f4b16835fd95edf9c1bd2e10080a081c1ad5e8ec385af057bfa75ab284ef",
+      "34d8baddde3f0f4a32738d40ceb50a4b40835fc20d63b13d81e139274e4b2ba6",
+      "db1ad6cc9f07c0a97150a571965b92e8ee2542a4f36ade90a05b141cab2dbfd1",
+      "7cda637b325a75129602aba0c5e03771137d9d0279ace35e44959c2915e349d8",
+      "ec951bcf4e7e4ce6995ef816d353e96cd53854648610000c2000a6d0548d8d16"
+    ],
+    "hourglass-events": [
+      "1987c0d34033c298bbf7d83b36776b0b3e3819f397bc276b318341e6cc8db91f",
+      "95d4b63998f41b73649ae6b8ed10a27beb7a1765709358fa8042f2a617e44ee1",
+      "f497df462023535661662dc28ec57a40fa945c32602abe838ec52c4449e7bd8e",
+      "8643c71e67e4c042df62cfde92d2e615db045bb57c5e6447a3ecd3420d11c0db",
+      "53323915b49c6265ba3bcf1167b3e408740dd87edd9215b8c2fd9b13568e95e4",
+      "ae34d02d24cc526f1892f33b361098e81936d17744f9681ab2e13662e1265a4e",
+      "6486e2f5def4bc3219112ce26ce9018436183da3b0f8eac3a42e3f10ae1ec650",
+      "59cd2a669e897e1df9c6db5ae9541fa86a30881214ffaf567a3195bcdaabaaf3",
+      "20950d85f64ac798952ce5da2e06e93d02229aaf416d000cf7dddcbd4960fa5e",
+      "3509512f80d9bc356ed547c841891fc58bbb2f33dee26464a80c96cf703c18cd",
+      "76712b0103c8e3526c80b4eca65152d52ba3fa324baf2bd2ea57fc6e9356b7b5",
+      "a627be580b6ee1ebcf9b2f30c8a70e54989c4968389c1b655c6ffb5cd36c515a"
+    ]
+  },
+  "authenticatedPrints": [
+    {
+      "url": "https://kitaalef.com/learn/clock-midnight",
+      "authenticatedServerGrading": true,
+      "pages": 8,
+      "printBounds": [
+        {
+          "page": 1,
+          "lastBodyTextPt": 598.5,
+          "allWordsInsideA4": true
+        },
+        {
+          "page": 2,
+          "lastBodyTextPt": 529.6,
+          "allWordsInsideA4": true
+        },
+        {
+          "page": 3,
+          "lastBodyTextPt": 600.6,
+          "allWordsInsideA4": true
+        },
+        {
+          "page": 4,
+          "lastBodyTextPt": 600.6,
+          "allWordsInsideA4": true
+        },
+        {
+          "page": 5,
+          "lastBodyTextPt": 616.9,
+          "allWordsInsideA4": true
+        },
+        {
+          "page": 6,
+          "lastBodyTextPt": 630.3,
+          "allWordsInsideA4": true
+        },
+        {
+          "page": 7,
+          "lastBodyTextPt": 630.3,
+          "allWordsInsideA4": true
+        },
+        {
+          "page": 8,
+          "lastBodyTextPt": 630.3,
+          "allWordsInsideA4": true
+        }
+      ],
+      "watermarkOpacity": 0.09,
+      "watermarkRegionDifference": 2.385,
+      "verifiedPrompts": 12,
+      "verifiedSolutions": 12,
+      "anonymousDownload": 401,
+      "anonymousSignedURL": 401,
+      "firstPageWebpDifference": 1.222,
+      "pdfSHA256": "d3ce07d3b17f475999da8149376fa88b62334bed1b56b6725ebf732acb9b034f",
+      "previewSHA256": "332af049c2fbe9c48d7c74f5c6e414ddeccf802c30468bb3af01a0be78b3f216"
+    },
+    {
+      "url": "https://kitaalef.com/learn/hourglass-events",
+      "authenticatedServerGrading": true,
+      "pages": 8,
+      "printBounds": [
+        {
+          "page": 1,
+          "lastBodyTextPt": 598.5,
+          "allWordsInsideA4": true
+        },
+        {
+          "page": 2,
+          "lastBodyTextPt": 529.6,
+          "allWordsInsideA4": true
+        },
+        {
+          "page": 3,
+          "lastBodyTextPt": 616.9,
+          "allWordsInsideA4": true
+        },
+        {
+          "page": 4,
+          "lastBodyTextPt": 616.9,
+          "allWordsInsideA4": true
+        },
+        {
+          "page": 5,
+          "lastBodyTextPt": 616.9,
+          "allWordsInsideA4": true
+        },
+        {
+          "page": 6,
+          "lastBodyTextPt": 645.4,
+          "allWordsInsideA4": true
+        },
+        {
+          "page": 7,
+          "lastBodyTextPt": 630.3,
+          "allWordsInsideA4": true
+        },
+        {
+          "page": 8,
+          "lastBodyTextPt": 630.3,
+          "allWordsInsideA4": true
+        }
+      ],
+      "watermarkOpacity": 0.09,
+      "watermarkRegionDifference": 3.509,
+      "verifiedPrompts": 12,
+      "verifiedSolutions": 12,
+      "anonymousDownload": 401,
+      "anonymousSignedURL": 401,
+      "firstPageWebpDifference": 1.868,
+      "pdfSHA256": "a394a3578d761e1b31fa84771eea8517ae3e6cead43c1eae8c92c4ad5793a8c5",
+      "previewSHA256": "c944dfe2350f7dbe9e3a2ec0f7ccaf2ea9e28d65a0cd82eccd060750bc05eb6a"
+    }
+  ],
+  "footerQRCodes": [
+    {
+      "url": "https://kitaalef.com/learn/clock-midnight",
+      "page": 1
+    },
+    {
+      "url": "https://kitaalef.com/learn/clock-midnight",
+      "page": 2
+    },
+    {
+      "url": "https://kitaalef.com/learn/clock-midnight",
+      "page": 3
+    },
+    {
+      "url": "https://kitaalef.com/learn/clock-midnight",
+      "page": 4
+    },
+    {
+      "url": "https://kitaalef.com/learn/clock-midnight",
+      "page": 5
+    },
+    {
+      "url": "https://kitaalef.com/learn/clock-midnight",
+      "page": 6
+    },
+    {
+      "url": "https://kitaalef.com/learn/clock-midnight",
+      "page": 7
+    },
+    {
+      "url": "https://kitaalef.com/learn/clock-midnight",
+      "page": 8
+    },
+    {
+      "url": "https://kitaalef.com/learn/hourglass-events",
+      "page": 1
+    },
+    {
+      "url": "https://kitaalef.com/learn/hourglass-events",
+      "page": 2
+    },
+    {
+      "url": "https://kitaalef.com/learn/hourglass-events",
+      "page": 3
+    },
+    {
+      "url": "https://kitaalef.com/learn/hourglass-events",
+      "page": 4
+    },
+    {
+      "url": "https://kitaalef.com/learn/hourglass-events",
+      "page": 5
+    },
+    {
+      "url": "https://kitaalef.com/learn/hourglass-events",
+      "page": 6
+    },
+    {
+      "url": "https://kitaalef.com/learn/hourglass-events",
+      "page": 7
+    },
+    {
+      "url": "https://kitaalef.com/learn/hourglass-events",
+      "page": 8
+    }
+  ],
+  "liveUserInterface": {
+    "checks": [
+      {
+        "slug": "clock-midnight",
+        "width": 320,
+        "publicQuestions": 12,
+        "readableAtViewportCenter": 12,
+        "settingsTested": [
+          30,
+          60,
+          75
+        ],
+        "keyboardReveal": true
+      },
+      {
+        "slug": "clock-midnight",
+        "width": 390,
+        "publicQuestions": 12,
+        "readableAtViewportCenter": 12,
+        "settingsTested": [
+          30,
+          60,
+          75
+        ],
+        "keyboardReveal": true
+      },
+      {
+        "slug": "clock-midnight",
+        "width": 430,
+        "publicQuestions": 12,
+        "readableAtViewportCenter": 12,
+        "settingsTested": [
+          30,
+          60,
+          75
+        ],
+        "keyboardReveal": true
+      },
+      {
+        "slug": "clock-midnight",
+        "width": 768,
+        "publicQuestions": 12,
+        "readableAtViewportCenter": 12,
+        "settingsTested": [
+          30,
+          60,
+          75
+        ],
+        "keyboardReveal": true
+      },
+      {
+        "slug": "clock-midnight",
+        "width": 1440,
+        "publicQuestions": 12,
+        "readableAtViewportCenter": 12,
+        "settingsTested": [
+          30,
+          60,
+          75
+        ],
+        "keyboardReveal": true
+      },
+      {
+        "slug": "hourglass-events",
+        "width": 320,
+        "publicQuestions": 12,
+        "readableAtViewportCenter": 12,
+        "settingsTested": [
+          15,
+          12,
+          30
+        ],
+        "keyboardReveal": true
+      },
+      {
+        "slug": "hourglass-events",
+        "width": 390,
+        "publicQuestions": 12,
+        "readableAtViewportCenter": 12,
+        "settingsTested": [
+          15,
+          12,
+          30
+        ],
+        "keyboardReveal": true
+      },
+      {
+        "slug": "hourglass-events",
+        "width": 430,
+        "publicQuestions": 12,
+        "readableAtViewportCenter": 12,
+        "settingsTested": [
+          15,
+          12,
+          30
+        ],
+        "keyboardReveal": true
+      },
+      {
+        "slug": "hourglass-events",
+        "width": 768,
+        "publicQuestions": 12,
+        "readableAtViewportCenter": 12,
+        "settingsTested": [
+          15,
+          12,
+          30
+        ],
+        "keyboardReveal": true
+      },
+      {
+        "slug": "hourglass-events",
+        "width": 1440,
+        "publicQuestions": 12,
+        "readableAtViewportCenter": 12,
+        "settingsTested": [
+          15,
+          12,
+          30
+        ],
+        "keyboardReveal": true
+      }
+    ],
+    "audits": [
+      {
+        "slug": "clock-midnight",
+        "passes": 13,
+        "violations": []
+      },
+      {
+        "slug": "hourglass-events",
+        "passes": 13,
+        "violations": []
+      }
+    ]
+  },
+  "lessonCanonicals": [
+    "https://kitaalef.com/learn/clock-midnight",
+    "https://kitaalef.com/learn/hourglass-events"
+  ],
+  "sitemaps": [
+    {
+      "url": "https://kitaalef.com/sitemap.xml",
+      "schema": "siteindex.xsd",
+      "result": "pass"
+    },
+    {
+      "url": "https://kitaalef.com/sitemaps/site.xml",
+      "entries": 25,
+      "result": "pass",
+      "schema": "sitemap.xsd + news + XHTML alternate links"
+    },
+    {
+      "url": "https://kitaalef.com/sitemaps/learning.xml",
+      "entries": 2021,
+      "result": "pass",
+      "schema": "sitemap.xsd + news + XHTML alternate links"
+    },
+    {
+      "url": "https://kitaalef.com/sitemaps/worksheets.xml",
+      "entries": 5667,
+      "result": "pass",
+      "schema": "sitemap.xsd + news + XHTML alternate links"
+    },
+    {
+      "url": "https://kitaalef.com/sitemaps/kindergarten.xml",
+      "entries": 402,
+      "result": "pass",
+      "schema": "sitemap.xsd + news + XHTML alternate links"
+    },
+    {
+      "url": "https://kitaalef.com/sitemaps/teachers.xml",
+      "entries": 7,
+      "result": "pass",
+      "schema": "sitemap.xsd + news + XHTML alternate links"
+    },
+    {
+      "url": "https://kitaalef.com/sitemaps/parents.xml",
+      "entries": 1,
+      "result": "pass",
+      "schema": "sitemap.xsd + news + XHTML alternate links"
+    },
+    {
+      "url": "https://kitaalef.com/sitemaps/students.xml",
+      "entries": 1,
+      "result": "pass",
+      "schema": "sitemap.xsd + news + XHTML alternate links"
+    },
+    {
+      "url": "https://kitaalef.com/sitemaps/exams.xml",
+      "entries": 2,
+      "result": "pass",
+      "schema": "sitemap.xsd + news + XHTML alternate links"
+    },
+    {
+      "url": "https://kitaalef.com/sitemaps/games.xml",
+      "entries": 32,
+      "result": "pass",
+      "schema": "sitemap.xsd + news + XHTML alternate links"
+    },
+    {
+      "url": "https://kitaalef.com/sitemaps/tools.xml",
+      "entries": 272,
+      "result": "pass",
+      "schema": "sitemap.xsd + news + XHTML alternate links"
+    },
+    {
+      "url": "https://kitaalef.com/sitemaps/calendar.xml",
+      "entries": 272,
+      "result": "pass",
+      "schema": "sitemap.xsd + news + XHTML alternate links"
+    },
+    {
+      "url": "https://kitaalef.com/sitemaps/magazine.xml",
+      "entries": 2246,
+      "result": "pass",
+      "schema": "sitemap.xsd + news + XHTML alternate links"
+    },
+    {
+      "url": "https://kitaalef.com/sitemaps/news.xml",
+      "entries": 3,
+      "result": "pass",
+      "schema": "sitemap.xsd + news + XHTML alternate links"
+    },
+    {
+      "url": "https://kitaalef.com/sitemaps/recent-news.xml",
+      "entries": 1,
+      "result": "pass",
+      "schema": "sitemap.xsd + news + XHTML alternate links"
+    },
+    {
+      "url": "https://kitaalef.com/sitemaps/languages.xml",
+      "entries": 6,
+      "result": "pass",
+      "schema": "sitemap.xsd + news + XHTML alternate links"
+    }
+  ],
+  "liveGuestChecks": {
+    "/admin/analytics/search": {
+      "http": 307,
+      "access": "sign-in required"
+    },
+    "/admin/growth": {
+      "http": 307,
+      "access": "sign-in required"
+    },
+    "/admin/growth/export": {
+      "http": 307,
+      "access": "sign-in required"
+    },
+    "/admin/growth/operations": {
+      "http": 307,
+      "access": "sign-in required"
+    },
+    "/admin/growth/previews": {
+      "http": 307,
+      "access": "sign-in required"
+    },
+    "/admin/growth/export?report=previews": {
+      "http": 307,
+      "access": "sign-in required"
+    },
+    "/api/editorial/progress": {
+      "http": 200,
+      "release": "5f5e90da129ea37d81021bb97c672183b0bb0a0e",
+      "privateFieldsAbsent": true
+    },
+    "/api/health": {
+      "http": 200
+    },
+    "/robots.txt": {
+      "http": 200
+    },
+    "/rss/news.xml": {
+      "http": 200,
+      "bodyType": "application/xml; charset=utf-8"
+    },
+    "/rss/magazine.xml": {
+      "http": 200,
+      "bodyType": "application/xml; charset=utf-8"
+    },
+    "googlePropertyFile": {
+      "http": 200,
+      "matchesPublishedVerificationFile": true,
+      "urlIndexing": "unverified"
+    },
+    "indexNowOwnershipFile": {
+      "http": 200,
+      "matchesPublishedVerificationFile": true,
+      "urlIndexing": "unverified"
+    }
+  },
+  "liveLearnerChecks": {
+    "context": "ordinary signed-in learning QA account",
+    "status": {
+      "/admin/growth": {
+        "http": 307,
+        "loginRequired": true
+      },
+      "/admin/growth/export?report=previews": {
+        "http": 307,
+        "loginRequired": true
+      }
+    }
+  },
+  "isolatedRoleChecks": {
+    "roles": {
+      "guest": [
+        307,
+        307
+      ],
+      "classroom": [
+        404,
+        403
+      ],
+      "super": [
+        200,
+        200
+      ]
+    },
+    "widths": [
+      320,
+      390,
+      430,
+      768,
+      1440
+    ],
+    "privateSuppressed": true,
+    "unavailableGa4HasCheckTimeAndNoCounts": true,
+    "providerAttribution": true
+  },
+  "liveMobileApp": {
+    "mobileWidth": 390,
+    "manifestDisplay": "standalone",
+    "serviceWorkerControlled": true,
+    "offlineFallback": true,
+    "restoredLesson": true,
+    "privateDataAbsentFromCache": true
+  },
+  "verifiedDateModified": "2026-12-12",
+  "before": {
+    "guides": 2238,
+    "lessons": 2020,
+    "worksheets": 5563,
+    "workedExercises": 2177,
+    "detailedExplanations": 1012,
+    "calendarAndInstitutionPages": 271,
+    "games": 31,
+    "toolsAndGames": 301,
+    "calendarPages": 271,
+    "institutions": 56,
+    "healthyNewsSources": 114,
+    "publicPagesExcludingNews": 10412,
+    "reviewedIntents": 824,
+    "reviewedPhrases": 4739
+  },
+  "accepted": {
+    "guides": 2238,
+    "lessons": 2020,
+    "worksheets": 5563,
+    "workedExercises": 2193,
+    "detailedExplanations": 1012,
+    "calendarAndInstitutionPages": 271,
+    "games": 31,
+    "toolsAndGames": 301,
+    "calendarPages": 271,
+    "institutions": 56,
+    "healthyNewsSources": 117,
+    "publicPagesExcludingNews": 10412,
+    "reviewedIntents": 824,
+    "reviewedPhrases": 4739
+  },
+  "remaining": {
+    "guides": 0,
+    "lessons": 0,
+    "worksheets": 0,
+    "toolsAndGames": 0,
+    "games": 0,
+    "calendarPages": 0,
+    "institutions": 0,
+    "healthyNewsSources": 0,
+    "publicPagesExcludingNews": 0,
+    "reviewedIntents": 0,
+    "reviewedPhrases": 0,
+    "workedExercises": 47807,
+    "detailedExplanations": 0,
+    "calendarAndInstitutionPages": 29
+  },
+  "worksheetCoverage": {
+    "eligibleCoverage": {
+      "total": 2548,
+      "satisfied": 1216,
+      "remaining": 1332,
+      "empty": 364
+    },
+    "eligiblePairCount": 637,
+    "minimum": 10,
+    "coveragePolicy": "age-matched-source-v1"
+  },
+  "searchIndexing": "unverified"
+}
