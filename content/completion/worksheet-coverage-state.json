@@ -1,6 +1,6 @@
 {
-  "release": "298a673d29e1c97174cb71c167a6987bba70f469",
-  "asOf": "2026-12-11T03:21:41.545239+00:00",
+  "release": "ae77d3534e542f2a83d6eab9ea72fb3bde896e59",
+  "asOf": "2026-12-12T17:53:43.143215+00:00",
   "site": "https://kitaalef.com",
   "requirement": "Ten distinct appropriate worksheets in each eligible age, subject, and named difficulty. All-level views deduplicate shared worksheets. Unmapped subjects require curriculum assessment.",
   "policy": "age-matched-source-v1",
@@ -33,11 +33,11 @@
   "eligiblePairCount": 637,
   "eligibleCoverage": {
     "total": 2548,
-    "satisfied": 1216,
-    "remaining": 1332,
-    "empty": 364
+    "satisfied": 1220,
+    "remaining": 1328,
+    "empty": 361
   },
-  "allLevelsMet": 328,
+  "allLevelsMet": 329,
   "snapshot": "worksheet-coverage-matrix.json",
   "liveCatalogue": "https://kitaalef.com/api/learning/worksheet-coverage",
   "publicSitemap": "https://kitaalef.com/sitemap.xml",
@@ -106,26 +106,26 @@
   ],
   "liveEditorialCounts": {
     "guides": 2238,
-    "lessons": 2012,
-    "worksheets": 5563,
-    "workedExercises": 1953,
-    "detailedExplanations": 1004,
-    "calendarAndInstitutionPages": 252,
+    "lessons": 2020,
+    "worksheets": 5573,
+    "workedExercises": 2457,
+    "detailedExplanations": 1012,
+    "calendarAndInstitutionPages": 300,
     "games": 31,
     "toolsAndGames": 301,
-    "calendarPages": 252,
+    "calendarPages": 300,
     "institutions": 56,
-    "healthyNewsSources": 116,
-    "publicPagesExcludingNews": 10385,
+    "healthyNewsSources": 117,
+    "publicPagesExcludingNews": 10451,
     "reviewedIntents": 824,
     "reviewedPhrases": 4739
   },
-  "uniquePublicCanonicals": 10922,
-  "printRuntimeRelease": "298a673d29e1c97174cb71c167a6987bba70f469",
+  "uniquePublicCanonicals": 10991,
+  "printRuntimeRelease": "ae77d3534e542f2a83d6eab9ea72fb3bde896e59",
   "latestBatch": {
-    "cohort": "ב",
-    "subject": "גאומטריה",
-    "receipt": "grade-two-array-geometry-live.json",
+    "cohort": "א",
+    "subject": "מדידה",
+    "receipt": "grade-one-length-measurement-live.json",
     "acceptedDistinct": 10,
     "newDistinct": 10,
     "byLevel": [
@@ -135,11 +135,12 @@
       10
     ],
     "allVisibleByLevel": [
-      19,
-      19,
-      19,
-      19
-    ]
+      10,
+      10,
+      15,
+      10
+    ],
+    "visibleUnion": 15
   },
   "curriculumReviewList": "worksheet-coverage-matrix.json#curriculumReviewByBand",
   "earlierArithmeticHandoff": {
