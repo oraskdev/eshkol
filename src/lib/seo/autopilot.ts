@@ -314,7 +314,13 @@ export function canonicalHint(row: { url: string; googleCanonical: string; userC
 
 // --- Snapshot ----------------------------------------------------------------------------------------
 
-export type SectionCounts = { total: number; inspected: number; indexed: number };
+export type SectionCounts = {
+  total: number;
+  inspected: number;
+  indexed: number;
+  // Earlier snapshots have section totals only.
+  states?: Partial<Record<StateKey, number>>;
+};
 export type Snapshot = {
   date: string;
   totalUrls: number;
@@ -341,6 +347,8 @@ export function aggregateSnapshot(
     const state = row ? classifyState(row.verdict, row.coverageState) : "uninspected";
     const section = bySection[sectionOf(url)];
     byState[state] = (byState[state] ?? 0) + 1;
+    const states = section.states ??= {};
+    states[state] = (states[state] ?? 0) + 1;
     section.total++;
     if (state !== "uninspected") {
       section.inspected++;

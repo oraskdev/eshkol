@@ -50,9 +50,11 @@ function validCount(value: unknown): value is number {
   return typeof value === "number" && Number.isSafeInteger(value) && value >= 0;
 }
 
-export function sectionCoverage(data: unknown, totals: Totals) {
+export function sectionCoverage(data: unknown, totals: Totals, siteStates?: unknown) {
   if (!record(data) || Object.keys(data).length !== SECTIONS.length) return null;
   const result = [];
+  const combined = new Map<string, number>();
+  let complete = record(siteStates) && inspectionStates(siteStates, totals) !== null;
   let urls = 0, checked = 0, confirmed = 0;
   for (const section of SECTIONS) {
     const row = data[section];
@@ -63,12 +65,24 @@ export function sectionCoverage(data: unknown, totals: Totals) {
     urls += total;
     checked += inspected;
     confirmed += indexed;
+    // Check both margins before attributing a Google result to a section.
+    const states = inspectionStates(row.states, { totalUrls: total, inspected, indexed });
+    if (total && !states) complete = false;
+    if (states && record(row.states)) {
+      for (const [key, n] of Object.entries(row.states))
+        combined.set(key, (combined.get(key) ?? 0) + Number(n));
+    }
     if (total) result.push({
+      states,
       label: SECTION_LABEL[section], total, inspected, indexed: inspected ? indexed : null,
       pending: total - inspected, unconfirmed: inspected ? inspected - indexed : null,
     });
   }
   if (urls !== totals.totalUrls || checked !== totals.inspected || confirmed !== totals.indexed) return null;
+  if (!complete || !record(siteStates) ||
+      STATE_KEYS.some(key => (combined.get(key) ?? 0) !== (siteStates[key] ?? 0))) {
+    for (const row of result) row.states = null;
+  }
   return result.sort((a,b) => (b.unconfirmed ?? -1) - (a.unconfirmed ?? -1) || b.pending - a.pending);
 }
 
@@ -82,7 +96,7 @@ export function inspectionStates(data: unknown, totals: Totals) {
     if (!validCount(n)) return null;
     sum += n;
     if (key !== "uninspected" && key !== "indexed" && n > 0) {
-      rows.push({label: STATE_INFO[key].label, count: n});
+      rows.push({label: STATE_INFO[key].label, hint: STATE_INFO[key].hint, count: n});
     }
   }
   if (sum !== totals.totalUrls || (data.indexed ?? 0) !== totals.indexed ||
