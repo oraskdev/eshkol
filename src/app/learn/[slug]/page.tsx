@@ -1,3 +1,4 @@
+import { GroupStatistics } from "@/components/learning/GroupStatistics";
 import { RatioLab } from "@/components/learning/RatioLab";
 import { PrimeLab } from "@/components/learning/PrimeLab";
 import { DivisionLab } from "@/components/learning/DivisionLab";
@@ -123,6 +124,9 @@ export default async function ResourcePage({ params }: Props) {
         )}
         {(r.slug === "reduced-ratio" || r.slug === "aspect-fit") && (
           <RatioLab key={r.slug} image={r.slug === "aspect-fit"} />
+        )}
+        {(r.slug === "population-merge" || r.slug === "cumulative-bands") && (
+          <GroupStatistics key={r.slug} cumulative={r.slug === "cumulative-bands"} />
         )}
         <AreaModel slug={r.slug} />
         <ClockReading slug={r.slug} />

@@ -382,3 +382,10 @@
 .measure-lab svg { display: block; width: min(100%, 21rem); margin-inline: auto; background: white; border-radius: .75rem; }
 .measure-lab details { margin-block: .8rem; }
 .measure-lab.ratio-lab fieldset label { padding-inline: .65rem; }
+
+.measure-lab .running-counts { padding: 0; list-style: none; }
+.running-counts li { display: grid; grid-template-columns: auto 1fr 2ch; align-items: center; gap: .6rem; padding: .45rem; border: 2px solid transparent; border-radius: .5rem; }
+.running-counts li[aria-current] { border-color: currentColor; font-weight: bold; }
+.running-track { background: #d9e6ec; }
+.running-track span { display: block; height: 1rem; background: #145968; }
+.measure-lab .group-equation { text-align: center; font-weight: 700; }
