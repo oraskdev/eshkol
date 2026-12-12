@@ -1,13 +1,18 @@
+import { Ga4Days } from "./Ga4Days";
+import { trafficDays } from "@/lib/growth/traffic-days";
 import { unstable_cache } from "next/cache";
 import { ga4EndDay, readGa4Report } from "@/lib/growth/ga4";
 
-const ga4Report = unstable_cache(async (first: string, last: string) => {
+const ga4Report = unstable_cache(async (first: string, last: string, _property: string) => {
   const report = await readGa4Report(first, last);
   return { report, checkedAt: new Date().toISOString() };
-}, ["national-ga4-report-v3"], { revalidate: 300 });
+}, ["national-ga4-daily-v1"], { revalidate: 300 });
 
-export async function AnalyticsComparison({ first, last }: { first: string; last: string }) {
-  const { report, checkedAt } = await ga4Report(first, last);
+export async function AnalyticsComparison({ period, counts }: {
+  period: Parameters<typeof trafficDays>[0]; counts: Parameters<typeof trafficDays>[1];
+}) {
+  const { first, last } = period;
+  const { report, checkedAt } = await ga4Report(first, last, process.env.GA4_PROPERTY_ID?.trim() ?? "");
   const endDay = report.state === "ok" ? ga4EndDay(last, checkedAt, report.timeZone) : "unknown";
   const messages = {
     property: "להצגת נתוני Google יש להגדיר את מספר הנכס GA4_PROPERTY_ID.",
@@ -28,7 +33,10 @@ export async function AnalyticsComparison({ first, last }: { first: string; last
     </p>
     <p>בדיקת החיבור והדוח <time dir="ltr" dateTime={checkedAt}>{checkedAt.slice(0, 16).replace("T", " ")} UTC</time></p>
     {report.state === "ok" ? <>
-      <p><b>משתמשים פעילים</b> {count(report.activeUsers)} · <b>צפיות</b> {count(report.views)}</p>
+      {report.totals ? <p><b>משתמשים פעילים בתקופה</b> {count(report.totals.activeUsers)} · <b>צפיות</b> {count(report.totals.views)}</p> :
+        <p>הסיכום מוסתר כדי לשמור על פרטיות בקבוצות קטנות.</p>}
+      {report.daily ? <Ga4Days days={report.daily} local={trafficDays(period, counts).days} checkedAt={checkedAt} timeZone={report.timeZone} /> :
+        <p role="status">אין פירוט יומי תקין להשוואה.</p>}
       {endDay === "partial" && <p>בעת הבדיקה היום האחרון עדיין נמשך לפי שעון הנכס. להשוואת ימים מלאים בחרו טווח שמסתיים אתמול או קודם.</p>}
       {endDay === "future" && <p>תאריך הסיום עוד לא התחיל לפי שעון הנכס. הדוח אינו מכסה את כל הטווח.</p>}
       {endDay === "unknown" && <p>לא ניתן לוודא את גבולות היום לפי אזור הזמן של הנכס.</p>}
