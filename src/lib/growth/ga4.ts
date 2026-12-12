@@ -1,7 +1,7 @@
 import { accessToken } from "../gsc/client";
 import { parseServiceAccount } from "../gsc/config";
 
-type Report = { state: "ok"; activeUsers: number; views: number; timeZone?: string }
+type Report = { state: "ok"; activeUsers: number; views: number; timeZone?: string; sampled?: true; thresholded?: true }
   | { state: "api-disabled"; projectNumber?: string }
   | { state: "property" | "credentials" | "permission" | "unavailable" };
 
@@ -37,8 +37,24 @@ export async function readGa4Report(first: string, last: string): Promise<Report
       return { state: "unavailable" };
     }
     return { state: "ok", activeUsers: Number(values[0].value), views: Number(values[1].value),
+      ...(report.metadata?.subjectToThresholding === true ? { thresholded: true } : {}),
+      ...(Array.isArray(report.metadata?.samplingMetadatas) && report.metadata.samplingMetadatas.length > 0 ? { sampled: true } : {}),
       timeZone: typeof report.metadata?.timeZone === "string" ? report.metadata.timeZone : undefined };
   } catch {
     return { state: "unavailable" };
+  }
+}
+
+// Classify the requested end date at fetch time. A cached result can cross midnight.
+export function ga4EndDay(last: string, checkedAt: string, timeZone?: string) {
+  if (!timeZone) return "unknown";
+  try {
+    const local = new Intl.DateTimeFormat("sv-SE", {
+      timeZone, year: "numeric", month: "2-digit", day: "2-digit",
+    }).format(new Date(checkedAt));
+    if (last > local) return "future";
+    return last === local ? "partial" : "closed";
+  } catch {
+    return "unknown";
   }
 }

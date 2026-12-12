@@ -1,5 +1,5 @@
 import { afterEach, expect, it, vi } from "vitest";
-import { readGa4Report } from "../src/lib/growth/ga4";
+import { ga4EndDay, readGa4Report } from "../src/lib/growth/ga4";
 import { accessToken } from "../src/lib/gsc/client";
 
 vi.mock("../src/lib/gsc/client", () => ({ accessToken: vi.fn(async () => "fixture-token") }));
@@ -40,4 +40,24 @@ it("identifies the affected Analytics Data API project from Google's disabled-se
     }] } }, { status: 403 }));
     expect(await readGa4Report("2026-12-01", "2026-12-10")).toEqual(expected);
   }
+});
+
+it("uses the property time zone at the cached check instant across midnight", () => {
+  const checkedAt = "2026-12-11T22:30:00Z";
+  expect(ga4EndDay("2026-12-11", checkedAt, "Asia/Jerusalem")).toBe("closed");
+  expect(ga4EndDay("2026-12-12", checkedAt, "Asia/Jerusalem")).toBe("partial");
+  expect(ga4EndDay("2026-12-12", checkedAt, "America/New_York")).toBe("future");
+  expect(ga4EndDay("2026-12-11", checkedAt, "America/New_York")).toBe("partial");
+  expect(ga4EndDay("2026-12-11", checkedAt, "bad-zone")).toBe("unknown");
+  expect(ga4EndDay("2026-12-11", checkedAt)).toBe("unknown");
+});
+
+it("flags sampling and privacy thresholds only when indicated by Google", async () => {
+  const rows = [{metricValues:[{value:"30"},{value:"96"}]}];
+  property(Response.json({rows,metadata:{subjectToThresholding:true,samplingMetadatas:[{samplesReadCount:"75",samplingSpaceSize:"100"}]}}));
+  expect(await readGa4Report("2026-12-01","2026-12-10")).toEqual({
+    state:"ok", activeUsers:30, views:96, sampled:true, thresholded:true,
+  });
+  property(Response.json({rows,metadata:{subjectToThresholding:false,samplingMetadatas:[]}}));
+  expect(await readGa4Report("2026-12-01","2026-12-10")).toEqual({state:"ok",activeUsers:30,views:96});
 });
