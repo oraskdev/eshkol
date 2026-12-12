@@ -12,3 +12,12 @@ const lessons = { ...fractions, ...displacement, ...scales, ...time, ...gradeThr
 export function measurementPractice(slug: string) {
   return Object.hasOwn(lessons, slug) ? lessons[slug as keyof typeof lessons] : [];
 }
+
+export function practiceHeadings(slug: string, graph: boolean) {
+  if (Object.hasOwn(fractions, slug)) {
+    return { questions: "תרגול בשברים", solutions: "פתרונות לתרגול בשברים" };
+  }
+  return graph
+    ? { questions: "תרגול בקריאת תרשימים", solutions: "פתרונות לתרגול בתרשימים" }
+    : { questions: "תרגול במדידה", solutions: "פתרונות לתרגול במדידה" };
+}

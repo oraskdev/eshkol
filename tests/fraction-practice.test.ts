@@ -24,7 +24,7 @@ it("checks the half boundary, strict inequalities, distances and changes in the 
   expect(answers(half)).toEqual([
     compare(3/8), compare((2+2)/6), compare(5/10), 3/5 > 0.5 ? "אחרי האמצע" : "לפני האמצע",
     12/2 - (2+3) === 1 ? "חלקה אחת" : "", minExtra(8,20) + " עמודים",
-    2/5 < 3/4 - 1/4 ? "גל" : "אלון", String(Math.ceil(12/2)-1),
+    2/5 < 3/4 - 1/4 ? "גל" : "אלון", "המונה " + (Math.ceil(12/2)-1),
     (7-3-8/2) + " פלחים", "בכד השני יש " + (24/3-12/2) + " כוסות יותר",
     Math.abs(3/8-.5) > Math.abs(4/10-.5) ? "ארבע עשיריות" : "שלוש שמיניות",
     (6/.5 - (6+4)) + " תאים",

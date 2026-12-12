@@ -1,6 +1,6 @@
 import { scaledGraph } from "./scaled-graphs";
 import { drawScaledGraph } from "./scaled-graph-pdf";
-import { measurementPractice } from "./measurement-practice";
+import { measurementPractice, practiceHeadings } from "./measurement-practice";
 import { arithmeticCards } from "./arithmetic-cards";
 import { findColoring } from "./coloring";
 import { drawColoring } from "./coloring-pdf";
@@ -488,7 +488,7 @@ export async function worksheetPDF(
   const practice = measurementPractice(r.slug);
   const rowsPerPage = 4;
   for (let start = 0; start < practice.length; start += rowsPerPage) {
-    page(graph ? "תרגול בקריאת תרשימים" : "תרגול במדידה");
+    page(practiceHeadings(r.slug, !!graph).questions);
     practice.slice(start, start + rowsPerPage).forEach(({ prompt }, row) => {
       const y = 208 + row * 120;
       printText(pdf.fontSize(14), (start + row + 1) + ". " + prompt, 48, y, { width: 494, align });
@@ -496,7 +496,7 @@ export async function worksheetPDF(
     });
   }
   for (let start = 0; start < practice.length; start += rowsPerPage) {
-    page(graph ? "פתרונות לתרגול בתרשימים" : "פתרונות לתרגול במדידה");
+    page(practiceHeadings(r.slug, !!graph).solutions);
     practice.slice(start, start + rowsPerPage).forEach(({ answer, why }, row) => {
       const y = 208 + row * 120;
       printText(pdf.fontSize(16), (start + row + 1) + ". " + answer, 48, y, { width: 494, align });

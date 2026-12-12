@@ -7,7 +7,7 @@ import { scaledGraph } from "@/lib/learning/scaled-graphs";
 import { ScaledGraph } from "@/components/learning/ScaledGraph";
 import { PerimeterModel } from "@/components/learning/PerimeterModel";
 import { AreaModel } from "@/components/learning/AreaModel";
-import { measurementPractice } from "@/lib/learning/measurement-practice";
+import { measurementPractice, practiceHeadings } from "@/lib/learning/measurement-practice";
 import { measurementRevisions } from "@/lib/learning/measurement-revisions";
 import { explanations } from "@/lib/learning/explanations";
 import { isolateMath } from "@/lib/learning/math-direction";
@@ -128,7 +128,7 @@ export default async function ResourcePage({ params }: Props) {
         {explanation && <section id="worked-explanation" className="resource-preview"><h2>{explanation.title}</h2><p>{explanation.problem}</p><ol>{explanation.steps.map(step=><li key={step}>{isolateMath(step)}</li>)}</ol><h3>{t("בדיקה עצמית")}</h3><p>{isolateMath(explanation.check)}</p></section>}
         {practice.length > 0 && (
           <section id="measurement-practice" lang="he" dir="rtl">
-            <h2>{graph ? "תרגול בקריאת תרשימים" : "תרגול במדידה"}</h2>
+            <h2>{practiceHeadings(r.slug, !!graph).questions}</h2>
             <p>פתרו כל שאלה וציינו מה מייצג המספר שקיבלתם. הפתרונות המנומקים נמצאים בסוף קובץ השיעור.</p>
             <ol>{practice.map(task => <li key={task.prompt}>{isolateMath(task.prompt)}</li>)}</ol>
           </section>
