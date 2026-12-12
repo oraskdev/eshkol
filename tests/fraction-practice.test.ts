@@ -1,3 +1,4 @@
+import { isolateMath } from "../src/lib/learning/math-direction";
 import { expect, it } from "vitest";
 import { workedTaskDigest } from "../src/lib/editorial/verified-worksheet-tasks";
 import { measurementPractice } from "../src/lib/learning/measurement-practice";
@@ -40,4 +41,10 @@ it("checks equivalent positions by scaling unit lengths and intersecting interio
     ((3/4-1/2)*12) + " קטעים", common.length === 1 ? "נקודה אחת" : "",
     (9/.75-9) + " קטעים",
   ]);
+});
+
+it("keeps numerators and denominators together in RTL equations without grouping quiz alternatives", () => {
+  expect(isolateMath("ולכן 3/4 = 6/8.")).toBe("ולכן \u20663/4 = 6/8\u2069.");
+  expect(isolateMath("2/3 = 8/12 וגם 1/2 + 1/2 = 1")).toBe("\u20662/3 = 8/12\u2069 וגם \u20661/2 + 1/2 = 1\u2069");
+  expect(isolateMath("8/12  /  6/12  /  9/12")).toBe("8/12  /  6/12  /  9/12");
 });
