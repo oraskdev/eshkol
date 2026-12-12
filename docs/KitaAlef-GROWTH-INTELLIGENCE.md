@@ -165,3 +165,7 @@ The public directories use linked pages of up to 48 cards. Hebrew searches recog
 ## December 11 clock reading challenges
 
 Sixteen additional exercises cover analog clock readings and elapsed time. Both lessons offer an illustrated example with a keyboard-operated solution. [Release, print checks and current inventory](KitaAlef-CLOCK-READING-2026-12-11.md)
+
+## December 12 length measurement challenges
+
+Sixteen added exercises explore measuring with equal cards and reading a ruler from different starting marks. The models support keyboard selection and explain the results in words. [Release, print checks and current inventory](KitaAlef-LENGTH-EXPLORER-2026-12-12.md)
