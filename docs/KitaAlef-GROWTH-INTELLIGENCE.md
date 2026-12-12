@@ -249,3 +249,7 @@ The directory reached 300 distinct schedules. A date-range check shows consecuti
 ## December 12 inspection issues by section
 
 [Release checks and limitations](KitaAlef-SECTION-INSPECTIONS-2026-12-12.md) cover reconciled Google inspection issues by section and two interactive lessons on probability tables with 24 worked exercises.
+
+## December 12 public page recovery
+
+[Deployment evidence and limitations](KitaAlef-RETRY-PERCENT-2026-12-12.md) cover manual recovery for public lesson gateway errors, two interactive percentage lessons and 24 checked exercises.
