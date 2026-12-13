@@ -7,6 +7,7 @@ import { findFamilyStage, familyPath } from "@/lib/learning/family-stages";
 import { publicMetadata, SITE } from "@/lib/public-site";
 import { prisma } from "@/lib/db";
 import { getPublication, publicDate } from "@/lib/editorial/read";
+import { FirstGradePlay } from "./FirstGradePlay";
 import { Checklist } from "./Checklist";
 
 type Props = { params: Promise<{ stage: string }> };
@@ -54,18 +55,26 @@ export default async function Page({ params }: Props) {
         <nav className="familyTrail" aria-label="נתיב ניווט">
           <Link href="/">בית</Link> / <Link href="/parents">הורים</Link> / {entry.label}
         </nav>
-        <header>
+        <header className={entry.grade === "1" ? "familyPlayHeader" : undefined}>
           <div>
             <h1>{entry.title}</h1>
             <p>{entry.intro}</p>
             <div className="familyActions">
+              {entry.grade === "1" && <a href="#play">למשחקים</a>}
               <a href="#try">{entry.grade ? "לתרגול המשותף" : "לפעילות"}</a>
               <a href="#list">לרשימת הבדיקה</a>
               {entry.grade && <Link href={"/worksheets/grades/" + entry.grade}>דפי עבודה ל{entry.label}</Link>}
             </div>
           </div>
-          <img src={"/home/" + entry.image + ".webp"} width="420" height="320" alt="" />
+          {entry.grade === "1" ? <FirstGradePlay /> : <img src={"/home/" + entry.image + ".webp"} width="420" height="320" alt="" />}
         </header>
+        {entry.grade === "1" && (
+          <nav className="familyActions" aria-label="תרגול נוסף לכיתה א׳">
+            <Link href="/worksheets/grades/1/hebrew">דפי עבודה בעברית</Link>
+            <Link href="/worksheets/grades/1/math">דפי עבודה בחשבון</Link>
+            <Link href="/parents/gan-hova">הכנה לכיתה א׳ בגן חובה</Link>
+          </nav>
+        )}
         <div className="familyPair">
           <section id="list">
             <h2>{entry.checklist}</h2>

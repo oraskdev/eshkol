@@ -29,3 +29,9 @@ Local checks covered the sitemap index and 15 children (14 content maps and lang
 2. Confirm the edition receipts, actual public pages and absence of duplicates in the sitemap set. Record the real publication dates. Leave any disabled or held edition alone. Only count reviewed, live content.
 3. Inspect each exact URL in Search Console. Record Google's selected canonical and verdict. Compare two complete 28-day Google Web periods after recrawl by Israel, device and query group. Include common Hebrew quotation and spelling variants. Use property-level totals for each group and page-level data to identify competition with existing worksheet routes.
 4. Distinguish low visibility, low click-through at comparable positions and low lesson use. Review page titles against actual queries before changing copy. Keep the grade worksheet and library routes intact. A first-place result cannot be guaranteed.
+
+## Grade one mobile follow-up
+
+Keep the same /parents/kita-alef canonical. A family can start with letters, short reading tasks or arithmetic to ten. Each game has five rounds with hints, explanations, replay and a subject link. The first prompt is server rendered. Buttons wait for hydration. A no-script link points at the hands-on activity. Answers stay in memory. There are no child identifiers, new analytics events or changes to gated downloads.
+
+Local Chromium completed all fifteen prompts including an incorrect attempt, a correct answer and replay at 320, 390, 768 and 1440 CSS pixels. The home, games and grade-one worksheet pages linked to the same destination. The homepage passed nine viewport checks. The game is part of the parent page. Do not count it as three new catalog URLs. Repeat the mobile journeys on the production release before crediting any live change.

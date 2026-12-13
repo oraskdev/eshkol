@@ -124,6 +124,7 @@ export default async function Home({
             </form>
             <nav className="paper-shortcuts" aria-label={t("קיצורי דרך ללמידה")}>
               <Link href="/games"><PortalIcon name="gamepad-2" />{t("משחקים")}</Link>
+              {hebrewContent && <Link href="/parents/kita-alef">משחקים לכיתה א׳</Link>}
               <Link href="/coloring"><PortalIcon name="shapes" />{t("דפי צביעה לגן")}</Link>
               <Link href="/bagrut"><PortalIcon name="notebook-pen" />{t("בגרויות")}</Link>
               {t.locale === "he" && Date.now() < Date.parse("2026-12-14T00:00:00+02:00") && (

@@ -74,3 +74,12 @@
   .familyPage *:focus-visible {outline:none!important}
   .familyPage summary {list-style:none}
 }
+@media screen and (min-width:761px) {
+  .familyPage>header.familyPlayHeader {grid-template-columns:minmax(0,1fr) minmax(0,1.1fr)}
+}
+@media screen and (max-width:760px) {
+  .familyPage>.familyPlayHeader>div {padding:1rem 1rem .6rem}
+  .portal .familyPlayHeader h1 {font-size:1.5rem}
+  .familyPlayHeader p {font-size:1rem;line-height:1.45;margin-bottom:0}
+  .familyPlayHeader .familyActions {display:none}
+}
