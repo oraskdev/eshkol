@@ -1446,7 +1446,17 @@
     "sheets": [
       "dice-total",
       "dice-distance",
-      "dice-max"
+      "dice-max",
+      "studio-light-pairs",
+      "library-display-draw",
+      "rover-distance-draw",
+      "garden-seed-trays",
+      "paired-spinner-sums",
+      "relay-order-lottery",
+      "museum-audio-choices",
+      "tile-bag-protocol",
+      "fairness-of-two-wheels",
+      "weather-station-simulation"
     ],
     "issuer": "OpenStax",
     "title": "3.1 Terminology - Introductory Statistics 2e",
