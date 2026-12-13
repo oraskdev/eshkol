@@ -1,7 +1,7 @@
 {
   "specification": "Master Completion, Growth Intelligence & Autonomous Operations, sections 1–26",
-  "verifiedAt": "2026-12-13T08:30:15.692Z",
-  "verifiedRelease": "ba84aa9de086f91e35c11f51bf03932c907950a0",
+  "verifiedAt": "2026-12-13T09:58:43.725863+00:00",
+  "verifiedRelease": "64985bf87617b8ca5700bf471b02668c995dc03f",
   "worksheetsAutomation": "Automation_e58f29f628588191a7618304ed85e1d5",
   "growthAutomation": "Automation_129a876ce01081918ed3114a92204970",
   "terms": "Coverage pairs without age-matched primary evidence are tracked separately. Public URLs, distinct worked prompts, explanation sections, computer capabilities and provider index membership are different measurements.",
@@ -171,17 +171,17 @@
       "section": "10",
       "requirement": "Worksheet coverage",
       "target": 2548,
-      "verifiedProductionCount": 1240,
-      "remaining": 1308,
-      "qualityVerification": "Catalogue thresholds reached in 1,240 of 2,548 eligible cells. All 637 URL unions matched. Individual acceptance remains in progress.",
+      "verifiedProductionCount": 1244,
+      "remaining": 1304,
+      "qualityVerification": "Catalogue thresholds reached in 1,244 of 2,548 eligible cells. All 637 URL unions matched. Individual acceptance remains in progress.",
       "dependencies": "age-matched-source-v1 production API",
       "status": "in_progress",
-      "productionEvidence": "content/completion/grade-four-budget-live.json",
+      "productionEvidence": "content/completion/grade-five-area-live.json",
       "nextAction": "Continue exact age/subject batches through hourly worksheet track.",
-      "lastCheckedAt": "2026-12-13T05:53:39.422422+00:00",
-      "inventoryEvidence": "content/completion/grade-four-budget-live.json",
+      "lastCheckedAt": "2026-12-13T09:58:43.725863+00:00",
+      "inventoryEvidence": "content/completion/grade-five-area-live.json",
       "preschoolAudit": {
-        "evidence": "content/completion/grade-four-budget-live.json",
+        "evidence": "content/completion/grade-five-area-live.json",
         "decision": "Retain the service denominator. Require cohort evidence for general preschool entries before acceptance.",
         "thresholdChanges": [
           {
@@ -215,8 +215,8 @@
         ],
         "excludingGeneral": {
           "total": 2548,
-          "satisfied": 1236,
-          "remaining": 1312,
+          "satisfied": 1240,
+          "remaining": 1308,
           "empty": 382
         }
       }
@@ -227,12 +227,12 @@
       "target": "Every printable receives a usable preview, tasks and verified solutions",
       "verifiedProductionCount": null,
       "remaining": "Open until item-level acceptance",
-      "qualityVerification": "Verified ten Grade 4 budget previews, signed originals, forty prompts and solutions, and twenty QR footers. Rechecked URLs and answer content for 203 earlier worksheets. National acceptance is incomplete.",
+      "qualityVerification": "Verified ten Grade 5 measurement previews, signed originals, forty prompts and solutions, and twenty QR footers. Rechecked URLs and answer content for 213 earlier worksheets. National acceptance is incomplete.",
       "dependencies": "Protected QA sessions and print receipts",
       "status": "in_progress",
-      "productionEvidence": "content/completion/grade-four-budget-live.json",
+      "productionEvidence": "content/completion/grade-five-area-live.json",
       "nextAction": "Review the next eligible cohort, including individual print checks and worked answers.",
-      "lastCheckedAt": "2026-12-13T05:53:39.422422+00:00"
+      "lastCheckedAt": "2026-12-13T09:58:43.725863+00:00"
     },
     {
       "section": "12",
@@ -525,14 +525,14 @@
     },
     "worksheets": {
       "target": 5000,
-      "verifiedProductionCount": 5614,
+      "verifiedProductionCount": 5624,
       "remaining": 0,
       "qualityVerification": "Catalogue count from the canonical sitemap and coverage API. Ten new printables passed item review. National review continues.",
       "dependencies": "Verified educational resources",
       "status": "met",
-      "productionEvidence": "content/completion/grade-four-budget-live.json",
+      "productionEvidence": "content/completion/grade-five-area-live.json",
       "nextAction": "Verify current production and complete remaining educational scope",
-      "lastCheckedAt": "2026-12-13T05:53:39.422422+00:00"
+      "lastCheckedAt": "2026-12-13T09:58:43.725863+00:00"
     },
     "toolsAndGames": {
       "target": 300,
@@ -2205,5 +2205,35 @@
     "newExercises": 24,
     "liveGA4Confirmed": false,
     "liveSuperAdminConfirmed": false
+  },
+  "gradeFiveAreaVerification": {
+    "receipt": "grade-five-area-live.json",
+    "release": "64985bf87617b8ca5700bf471b02668c995dc03f",
+    "checkedUTC": "2026-12-13T09:58:43.725863+00:00",
+    "newVerifiedWorksheets": 10,
+    "verifiedWorksheetTasks": 40,
+    "eligibleCoverage": {
+      "total": 2548,
+      "satisfied": 1244,
+      "remaining": 1304,
+      "empty": 355
+    },
+    "catalogueCounts": {
+      "guides": 2238,
+      "lessons": 2030,
+      "worksheets": 5624,
+      "workedExercises": 2925,
+      "detailedExplanations": 1025,
+      "calendarAndInstitutionPages": 300,
+      "games": 31,
+      "toolsAndGames": 301,
+      "calendarPages": 300,
+      "institutions": 56,
+      "healthyNewsSources": 103,
+      "publicPagesExcludingNews": 10512,
+      "reviewedIntents": 824,
+      "reviewedPhrases": 4739
+    },
+    "distinctPublicCanonicals": 11054
   }
 }

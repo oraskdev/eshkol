@@ -1,6 +1,6 @@
 {
-  "release": "40e6a86f06856815572cfb07701e1ff33ab5fc74",
-  "asOf": "2026-12-13T05:53:39.422422+00:00",
+  "release": "64985bf87617b8ca5700bf471b02668c995dc03f",
+  "asOf": "2026-12-13T09:58:43.725863+00:00",
   "site": "https://kitaalef.com",
   "requirement": "Ten distinct appropriate worksheets in each eligible age, subject, and named difficulty. All-level views deduplicate shared worksheets. Unmapped subjects require curriculum assessment.",
   "policy": "age-matched-source-v1",
@@ -33,11 +33,11 @@
   "eligiblePairCount": 637,
   "eligibleCoverage": {
     "total": 2548,
-    "satisfied": 1240,
-    "remaining": 1308,
+    "satisfied": 1244,
+    "remaining": 1304,
     "empty": 355
   },
-  "allLevelsMet": 334,
+  "allLevelsMet": 335,
   "snapshot": "worksheet-coverage-matrix.json",
   "liveCatalogue": "https://kitaalef.com/api/learning/worksheet-coverage",
   "publicSitemap": "https://kitaalef.com/sitemap.xml",
@@ -97,8 +97,8 @@
   "liveEditorialCounts": {
     "guides": 2238,
     "lessons": 2030,
-    "worksheets": 5614,
-    "workedExercises": 2637,
+    "worksheets": 5624,
+    "workedExercises": 2925,
     "detailedExplanations": 1025,
     "calendarAndInstitutionPages": 300,
     "games": 31,
@@ -106,16 +106,16 @@
     "calendarPages": 300,
     "institutions": 56,
     "healthyNewsSources": 103,
-    "publicPagesExcludingNews": 10502,
+    "publicPagesExcludingNews": 10512,
     "reviewedIntents": 824,
     "reviewedPhrases": 4739
   },
-  "uniquePublicCanonicals": 11043,
-  "printRuntimeRelease": "40e6a86f06856815572cfb07701e1ff33ab5fc74",
+  "uniquePublicCanonicals": 11054,
+  "printRuntimeRelease": "64985bf87617b8ca5700bf471b02668c995dc03f",
   "latestBatch": {
-    "cohort": "ד",
-    "subject": "אוריינות פיננסית",
-    "receipt": "grade-four-budget-live.json",
+    "cohort": "ה",
+    "subject": "מתמטיקה ומדידה",
+    "receipt": "grade-five-area-live.json",
     "acceptedDistinct": 10,
     "newDistinct": 10,
     "byLevel": [
@@ -125,12 +125,12 @@
       10
     ],
     "allVisibleByLevel": [
-      17,
-      16,
-      16,
-      16
+      12,
+      12,
+      15,
+      12
     ],
-    "visibleUnion": 17
+    "visibleUnion": 15
   },
   "curriculumReviewList": "worksheet-coverage-matrix.json#curriculumReviewByBand",
   "earlierArithmeticHandoff": {
