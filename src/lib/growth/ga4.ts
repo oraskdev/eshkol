@@ -13,10 +13,33 @@ type Report = { state: "ok"; totals: Counts | null; daily: GaDay[] | null; timeZ
   | { state: "api-disabled"; projectNumber?: string }
   | { state: "property" | "credentials" | "permission" | "unavailable" };
 
+function searchAccountJson() {
+  return process.env.GSC_SERVICE_ACCOUNT_JSON || process.env.KITA_SEARCH_CONSOLE_SERVICE_ACCOUNT;
+}
+
+function analyticsAccount() {
+  return parseServiceAccount(process.env.GA4_SERVICE_ACCOUNT_JSON || searchAccountJson());
+}
+
+// Only for the server-rendered national admin page. Never project arbitrary input
+// or include configuration in a cached report, log or export.
+export function googleReportingIdentities() {
+  function address(account: ReturnType<typeof parseServiceAccount>) {
+    const email = account?.client_email;
+    return email && /^[a-z0-9._+-]{1,64}@[a-z0-9-]{1,63}\.iam\.gserviceaccount\.com$/i.test(email) ? email : null;
+  }
+  const property = process.env.GA4_PROPERTY_ID?.trim();
+  return {
+    analytics: address(analyticsAccount()),
+    search: address(parseServiceAccount(searchAccountJson())),
+    property: property && /^\d+$/.test(property) ? property : null,
+  };
+}
+
 export async function readGa4Report(first: string, last: string): Promise<Report> {
   const property = process.env.GA4_PROPERTY_ID?.trim();
   if (!property || !/^\d+$/.test(property)) return { state: "property" };
-  const account = parseServiceAccount(process.env.GA4_SERVICE_ACCOUNT_JSON || process.env.GSC_SERVICE_ACCOUNT_JSON || process.env.KITA_SEARCH_CONSOLE_SERVICE_ACCOUNT);
+  const account = analyticsAccount();
   if (!account) return { state: "credentials" };
   try {
     const token = await accessToken(account, fetch, Date.now(), "https://www.googleapis.com/auth/analytics.readonly");
