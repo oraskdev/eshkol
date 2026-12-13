@@ -7,6 +7,9 @@ import { workedTaskDigest } from "../src/lib/editorial/verified-worksheet-tasks"
 import reviews from "../content/completion/primary-practice-answers.json";
 
 const checks = {
+  "grade-one-shapes-on-the-paper-table": ["א", [3, 4, 0+1, 1, 3*2, 1+0, 2, 4-1, 2+1, 2, 2*4, 3+1]],
+  "grade-two-rectangle-rows-and-shares": ["ב", [3*5, 16/4, 2*6-9, 12/3, 2*8/2, 18/3, 4*5*3/4, 2*7-3*4, 4*4-4, 2*(5+1), 18/2-18/3, 4*(4-1)]],
+  "ratio-and-reference-whole": ["ו", [1200/(12+8), (12-8)*100/8, 6/2*5, 32*3/(3+5), 9*3, 1400/20-1800/30, (50-40)*100/50, 12*7/3, 10-5, 24/3, Math.floor(Math.min(22/4,18/3)), 80*3/4/2]],
   "first-number-notebook": ["א", [4+3, 9-2, 10-6, 2*5, 8-5, 7+4, 13-10, 12-2, 14+0, 9+6, 16-7, 8+5-3]],
   "two-digit-strategies": ["ב", [32+24, 47+8, 60-17, 61-38, 41-16, 28+29, 100-64, 72-26, 18+27-9, 80-53, 36-(84-74), 52-90/2]],
   "groups-and-products": ["ג", [6*4, 32/8, 27/3, 8*5, 7*3-2, 4*8/4, (8-5)*3, 35%4, Math.ceil(34/8), 6*4/3, 3*4*2, (40-4*8)/4]],
@@ -26,10 +29,10 @@ for (const slug of Object.keys(checks) as (keyof typeof checks)[]) {
   });
 }
 
-it("keeps all 48 primary prompts, hints and solution explanations distinct", () => {
+it("keeps all 84 primary prompts, hints and solution explanations distinct", () => {
   const tasks = Object.values(primary).flat();
   for (const key of ["prompt", "hint", "why"] as const) {
-    expect(new Set(tasks.map(t => t[key].normalize("NFC"))).size).toBe(48);
+    expect(new Set(tasks.map(t => t[key].normalize("NFC"))).size).toBe(84);
     expect(tasks.every(t => t[key].length >= 20)).toBe(true);
   }
 });

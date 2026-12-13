@@ -33,6 +33,9 @@ export function measurementPractice(slug: string) {
 }
 
 const primaryTopics = {
+  "grade-one-shapes-on-the-paper-table": "צורות וקיפולי נייר",
+  "grade-two-rectangle-rows-and-shares": "שורות וחלקים שווים",
+  "ratio-and-reference-whole": "יחס ואחוזים",
   "first-number-notebook": "חיבור וחיסור עד 20",
   "two-digit-strategies": "חישובים עד 100",
   "groups-and-products": "קבוצות שוות ושארית",

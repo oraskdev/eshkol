@@ -1,6 +1,6 @@
 import { trendReader, trendScore } from "./news-trends";
 import { dailyNewsTarget, newsDay } from "../../src/lib/growth/news-day";
-import { newsReview } from "../../src/lib/growth/news-review";
+import { canRetryEvidence, evidenceReason, type EvidenceCheck, newsReview } from "../../src/lib/growth/news-review";
 import { createHash } from "node:crypto";
 import type { PrismaClient } from "@prisma/client";
 import { z } from "zod";
@@ -129,6 +129,7 @@ export function institutionEvidence(
   title: string,
   issued: string,
   raw: string,
+  fail: (check: EvidenceCheck) => null = () => null,
 ) {
   const canonical = raw
     .match(/<link\b[^>]+>/gi)
@@ -151,12 +152,9 @@ export function institutionEvidence(
     : (raw.match(/<article\b[^>]*>([^]*?)<\/article>/i)?.[1] ??
        raw.match(/<main\b[^>]*>([^]*?)<\/main>/i)?.[1] ??
        raw.match(/<body\b[^>]*>([^]*?)<\/body>/i)?.[1]);
-  if (
-    !body ||
-    (declared !== null && !sameArticleUrl(declared, url)) ||
-    !publishedOn(raw, issued)
-  )
-    return null;
+  if (!body) return fail("body");
+  if (declared !== null && !sameArticleUrl(declared, url)) return fail("canonical");
+  if (!publishedOn(raw, issued)) return fail("published");
   // Some publishers put the site name in an earlier <h1>; one of the page's <h1>
   // elements (or its og:title) must still be the feed's headline.
   const ogTitle = raw
@@ -170,13 +168,9 @@ export function institutionEvidence(
     headings.find((h) => h === plain(title)) ??
     headings.find((h) => sameHeadline(h, title)) ??
     "";
-  if (
-    !headline ||
-    !(topical(headline) || topical(title)) ||
-    restricted.test(headline) ||
-    restricted.test(title)
-  )
-    return null;
+  if (!headline) return fail("headline");
+  if (!(topical(headline) || topical(title)) || restricted.test(headline) || restricted.test(title))
+    return fail("scope");
   const paragraphs = [
     ...new Set(
       Array.from(body.matchAll(/<p\b[^>]*>([^]*?)<\/p>/gi), (p) =>
@@ -185,13 +179,8 @@ export function institutionEvidence(
     ),
   ].slice(0, 8);
   const article = paragraphs.join(" ");
-  if (
-    paragraphs.length < 2 ||
-    article.length < 190 ||
-    restricted.test(article) ||
-    anonymous.test(article)
-  )
-    return null;
+  if (paragraphs.length < 2 || article.length < 190) return fail("text");
+  if (restricted.test(article) || anonymous.test(article)) return fail("scope");
   const excerpts = paragraphs.slice(0, 4).map((p) => p.slice(0, 640));
   return {
     headline,
@@ -205,28 +194,26 @@ async function obtain(
   title: string,
   issued: string,
   requireFeed: boolean,
+  fail: (check: EvidenceCheck) => null = () => null,
 ) {
-  if (!allowedUrl(source, url)) return null;
+  if (!allowedUrl(source, url)) return fail("address");
   if (requireFeed) {
     const xml = await permittedPage(source.url);
-    if (!xml) return null;
+    if (!xml) return fail("feed");
     const entry = parseFeed(xml).items.find(
       (i: { link?: string }) => typeof i.link === "string" && sameArticleUrl(i.link, url),
     );
-    if (
-      !entry ||
-      typeof entry.title !== "string" ||
-      !sameHeadline(entry.title, title) ||
-      !(Math.abs(Date.parse(entry.pubDate) - Date.parse(issued)) <= TIME_TOLERANCE)
-    )
-      return null;
+    if (!entry) return fail("item");
+    if (typeof entry.title !== "string" || !sameHeadline(entry.title, title)) return fail("feedTitle");
+    if (!(Math.abs(Date.parse(entry.pubDate) - Date.parse(issued)) <= TIME_TOLERANCE))
+      return fail("feedDate");
   }
   const raw = await permittedPage(url);
-  if (!raw) return null; // The publisher explicitly returned 404 or 410.
+  if (!raw) return fail("article"); // Explicit 404 or 410.
   // A page with no headline and no article body is a transient error page: retry later.
   if (!/<(?:article|main)\b/i.test(raw) && !/<h1\b/i.test(raw))
     throw Error("Primary article markup temporarily unavailable");
-  return institutionEvidence(url, title, issued, raw);
+  return institutionEvidence(url, title, issued, raw, fail);
 }
 export async function recheckInstitution(
   key: string,
@@ -369,8 +356,6 @@ export async function warnIfNewsStale(db: PrismaClient, now = new Date()) {
   );
   return true;
 }
-const CORROBORATION_HOLD =
-  newsReview.evidence;
 const RETRIED = newsReview.retried;
 const HOLD_COOLDOWN = 12 * 3600000;
 const readTrends = trendReader((url, init) => fetch(url, init));
@@ -404,7 +389,7 @@ export async function publishInstitutionReport(
           // One more attempt for a record held before the model was reached (the
           // publisher's page could not be corroborated), after a 12-hour cool-down.
           (work.state === "HOLD" &&
-            work.reason === CORROBORATION_HOLD &&
+            canRetryEvidence(work.reason) &&
             +work.assessedAt < +now - HOLD_COOLDOWN)) &&
         JSON.stringify(r.stages) ===
           JSON.stringify(["FETCHED", "CLASSIFIED", "REVIEW_REQUIRED"]) &&
@@ -469,15 +454,17 @@ export async function publishInstitutionReport(
       console.info("Institution news retry", source.key, reason.slice(0, 80));
   }
   try {
+    let reason: string = newsReview.evidence;
     const primary = await obtain(
       source,
       record.url,
       record.title,
       record.eventAt.toISOString(),
       true,
+      check => { reason = evidenceReason(check); return null; },
     );
     if (!primary) {
-      await finish("HOLD", CORROBORATION_HOLD);
+      await finish("HOLD", reason);
       return;
     }
     // Bound metered retries if a competing publisher takes the last slot.

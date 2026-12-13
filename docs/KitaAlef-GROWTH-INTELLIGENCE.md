@@ -1,5 +1,7 @@
 # KitaAlef Growth Intelligence — implementation and acceptance
 
+[Geometry, ratios and source checks for held news](KitaAlef-GEOMETRY-NEWS-2026-12-13.md) adds 36 worked problems and identifies failed source checks on the national news panel. Both changes await deployment.
+
 [Primary arithmetic and Search Console report quality](KitaAlef-PRIMARY-PRACTICE-2026-12-13.md) adds 48 worked problems and reports incomplete search comparisons. Both changes await deployment.
 
 [Grade 2 calendar intervals](KitaAlef-GRADE-TWO-CALENDAR-2026-12-13.md) adds ten locally verified investigations and a lesson. Production has no matches yet. Four Grade 6 control sheets passed live checks. All sixty worksheets in the six pending batches remain outside production totals.

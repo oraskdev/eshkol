@@ -20,6 +20,50 @@ export const newsReview = {
   processing: "Evidence or editorial processing unavailable",
 } as const;
 
+// Only these fixed codes may cross the worker/dashboard boundary. Older holds
+// have no diagnostic detail. Never infer a specific failure from their age.
+const evidenceLabels = {
+  address: "כתובת מחוץ לתחום המקור",
+  feed: "העדכון מהמקור אינו זמין",
+  item: "הידיעה לא נמצאה ברשימת העדכונים",
+  feedTitle: "כותרת העדכון אינה תואמת לרשומה",
+  feedDate: "זמן הפרסום בעדכון חסר או אינו תואם",
+  article: "עמוד הידיעה לא נמצא",
+  body: "לא זוהה גוף הכתבה",
+  canonical: "העמוד מצביע על כתובת אחרת",
+  published: "מועד הפרסום בעמוד לא אומת",
+  headline: "כותרת העמוד לא אומתה",
+  scope: "התוכן מחוץ לכללי הסיקור",
+  text: "אין מספיק פסקאות מתאימות לאימות",
+} as const;
+export type EvidenceCheck = keyof typeof evidenceLabels;
+export function evidenceReason(check: EvidenceCheck) {
+  return newsReview.evidence + " · " + check;
+}
+
+function evidenceCheck(reason: string) {
+  if (reason === newsReview.evidence) return "legacy";
+  return (Object.keys(evidenceLabels) as EvidenceCheck[]).find(k => reason === evidenceReason(k));
+}
+
+// The literal retry prefix intentionally prevents a further attempt.
+export function canRetryEvidence(reason: string) {
+  return evidenceCheck(reason) !== undefined;
+}
+function unprefixed(reason: string) {
+  return reason.startsWith(newsReview.retried) ? reason.slice(newsReview.retried.length) : reason;
+}
+export function heldCheck(reason: string) {
+  return evidenceCheck(unprefixed(reason));
+}
+
+export function evidenceRows(counts: Record<string, number>) {
+  return Object.entries({ ...evidenceLabels, legacy: "בעת הבדיקה לא נשמר פירוט" })
+    .map(([key, label]) => ({ label, count: counts["evidenceCheck_" + key] ?? 0 }))
+    .filter(row => row.count > 0)
+    .sort((a, b) => b.count - a.count);
+}
+
 type Group = { reason: string; _count: number };
 const labels = {
   evidence: "ממתינים לאימות המקור לפני ניסיון חוזר",
@@ -41,8 +85,8 @@ const labels = {
 };
 export function newsHoldCategory(reason: string): keyof typeof labels {
   const repeated = reason.startsWith(newsReview.retried);
-  switch (repeated ? reason.slice(newsReview.retried.length) : reason) {
-    case newsReview.evidence: return repeated ? "exhausted" : "evidence";
+  if (heldCheck(reason)) return repeated ? "exhausted" : "evidence";
+  switch (unprefixed(reason)) {
     case newsReview.draft: return "draft";
     case newsReview.declined: return "declined";
     case newsReview.structure: return "structure";
