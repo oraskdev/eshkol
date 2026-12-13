@@ -108,6 +108,16 @@ describe("CTR curve and opportunities", () => {
     expect(thresholds(1000, 100)).toEqual({ minImpressions: 20, minDecayClicks: 10 });
     expect(thresholds(1_000_000, 50_000)).toEqual({ minImpressions: 5000, minDecayClicks: 250 });
   });
+  it("keeps missing ranks out of CTR and shared-query estimates, while preserving measured zero clicks", () => {
+    const row = { page: "/a", clicks: 0, impressions: 110, position: 2, query: "math" };
+    const suggestions = findOpportunities({
+      totalImpressions: 600,
+      queryPage: [row, ...[0, -1, NaN, Infinity].map((position, i) => ({...row, page: "/b" + i, position}))],
+      previousPages: [{ ...row, clicks: 25 }, { ...row, page: "/missing", clicks: 33 }],
+      pages: [row],
+    });
+    expect(suggestions.map(o => [o.kind, o.page, o.gain])).toEqual([["decay", "/a", 25], ["low-ctr", "/a", 16.5]]);
+  });
   it("finds each kind of opportunity and sorts by estimated gain", () => {
     const out = findOpportunities({
       totalImpressions: 2000,
@@ -122,7 +132,7 @@ describe("CTR curve and opportunities", () => {
       pages: [{ page: "/g", clicks: 20, impressions: 900, position: 6 }],
       previousPages: [
         { page: "/g", clicks: 60, impressions: 1000, position: 5 }, // -67%
-        { page: "/h", clicks: 15, impressions: 300, position: 5 }, // vanished, -100%
+        { page: "/h", clicks: 15, impressions: 300, position: 5 }, // omitted this period
         { page: "/i", clicks: 5, impressions: 100, position: 5 }, // too small
       ],
     });
@@ -130,7 +140,7 @@ describe("CTR curve and opportunities", () => {
     expect(kinds).toContain("striking:/a");
     expect(kinds).toContain("low-ctr:/b");
     expect(kinds).toContain("decay:/g");
-    expect(kinds).toContain("decay:/h");
+    expect(kinds).not.toContain("decay:/h");
     expect(kinds).toContain("cannibal:/d");
     expect(kinds.some((k) => k.endsWith(":/c") || k.endsWith(":/f") || k.endsWith(":/i"))).toBe(false);
     expect(out.map((o) => o.gain)).toEqual([...out.map((o) => o.gain)].sort((a, b) => b - a));
@@ -191,6 +201,10 @@ describe("cached report", () => {
     expect(view.topQueries.map((q) => q.name)).toEqual(["חשבון"]);
     expect(view.topPages.map((p) => p.name)).toEqual(["/learn/a"]);
     expect(view.opportunities.map((o) => o.kind).sort()).toEqual(["decay", "striking"]);
+    expect(view.opportunityCoverage).toEqual({ queryPageRows: 1, unrankedRows: 0, previousPages: 1, unmatchedPages: 0 });
+    const partial = summarizeGsc({ ...data, pages: [], pageQuery: data.pageQuery.map(r => ({...r, position: 0})) }, new Set(["/learn/a"]));
+    expect(partial.opportunityCoverage).toEqual({ queryPageRows: 1, unrankedRows: 1, previousPages: 1, unmatchedPages: 1 });
+    expect(partial.opportunities).toEqual([]);
     expect(JSON.stringify(data)).not.toContain("fixture-token");
   });
   it("turns Google failures into a short error state", async () => {
