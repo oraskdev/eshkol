@@ -1,7 +1,7 @@
 import { Ga4Days } from "./Ga4Days";
 import { trafficDays } from "@/lib/growth/traffic-days";
 import { unstable_cache } from "next/cache";
-import { ga4EndDay, readGa4Report } from "@/lib/growth/ga4";
+import { ga4EndDay, googleReportingIdentities, readGa4Report } from "@/lib/growth/ga4";
 
 const ga4Report = unstable_cache(async (first: string, last: string, _property: string) => {
   const report = await readGa4Report(first, last);
@@ -21,6 +21,7 @@ export async function AnalyticsComparison({ period, counts }: {
     permission: "Google דחתה את הבקשה. בדקו הרשאת צפייה בנכס והפעלה של Analytics Data API.",
     unavailable: "לא התקבל דוח מדידה מ־Google לטווח שנבחר.",
   };
+  const identity = googleReportingIdentities();
   const activationPage = new URL("https://console.cloud.google.com/apis/library/analyticsdata.googleapis.com");
   if (report.state === "api-disabled" && report.projectNumber)
     activationPage.searchParams.set("project", report.projectNumber);
@@ -49,5 +50,16 @@ export async function AnalyticsComparison({ period, counts }: {
         <a href={activationPage.href} referrerPolicy="no-referrer">פתיחת דף ההפעלה של Analytics Data API ב־Google Cloud</a>
       </p>}
     </>}
+    <details id="google-reporting-access" open={report.state === "api-disabled" || report.state === "permission"}>
+      <summary>כתובות חשבונות השירות והרשאות Google</summary>
+      <p>ב־GA4 בחרו בנכס {identity.property && <bdi>{identity.property}</bdi>} ובניהול הרשאות הגישה לנכס הוסיפו את הכתובת הבאה כצופה (Viewer).</p>
+      {identity.analytics ? <bdi className="growth-google-address" dir="ltr">{identity.analytics}</bdi> :
+        <p>לא נמצאה כתובת חשבון שירות תקינה ל־GA4. יש לבדוק את הגדרות השרת.</p>}
+      {identity.search && (identity.search === identity.analytics ?
+        <p>אותה כתובת משמשת גם את Search Console.</p> :
+        <><p>חשבון השירות של Search Console</p><bdi className="growth-google-address" dir="ltr">{identity.search}</bdi></>)}
+      {identity.search && <p>ב־Search Console בדקו בהגדרות הנכס תחת משתמשים והרשאות אם לחשבון כבר יש גישה כמשתמש מלא (Full). אין צורך להוסיף אותו שוב אם החיבור פועל.</p>}
+      <p>הכתובות נלקחות מהגדרות השרת. רק תשובה מוצלחת מ־Google מאשרת גישה לדוח.</p>
+    </details>
   </section>;
 }

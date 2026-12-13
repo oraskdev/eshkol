@@ -81,3 +81,12 @@ body:has(.growth-workspace) .access-launch{display:none}
 #calendar-review { margin-block: 1rem; overflow-wrap: anywhere; }
 #calendar-review li { margin-block: .6rem; }
 #calendar-review a { text-decoration: underline; }
+
+.growth-workspace .growth-google-address {
+  display: block;
+  overflow-wrap: anywhere;
+  user-select: all;
+  -webkit-user-select: all;
+  font-family: monospace;
+  text-align: left;
+}
