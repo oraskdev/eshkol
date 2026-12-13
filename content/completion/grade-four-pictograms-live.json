@@ -1,0 +1,1073 @@
+{
+  "release": "c64736f7f77c85984780e83b8a95adc0832e8d80",
+  "render": {
+    "id": "dep-dcf20k942hec73fre2e0",
+    "status": "live",
+    "release": "c64736f7f77c85984780e83b8a95adc0832e8d80",
+    "finishedAt": "2026-12-13T04:51:04.746225Z"
+  },
+  "checkedUTC": "2026-12-13T04:52:14.313629+00:00",
+  "lessonURL": "https://kitaalef.com/learn/pictogram-legend",
+  "linksFromLesson": [
+    "library-returns-pictogram",
+    "orchard-half-baskets",
+    "club-vote-missing-key",
+    "garden-signs-rescale",
+    "festival-ticket-correction",
+    "recycling-weigh-in",
+    "bus-pictogram-capacity",
+    "bakery-trays-two-keys",
+    "bird-count-repeated-visits",
+    "park-trail-symbols"
+  ],
+  "worksheetPR": "https://github.com/oraskdev/eshkol/pull/458",
+  "productionPR": "https://github.com/oraskdev/eshkol/pull/459",
+  "checks": [
+    "https://github.com/oraskdev/eshkol/actions/runs/49065798212/job/150927698312",
+    "https://github.com/oraskdev/eshkol/actions/runs/49067267856/job/150932415355"
+  ],
+  "grade": "ד",
+  "subject": "חשבון וקריאת נתונים",
+  "sources": [
+    {
+      "url": "https://www.gov.uk/government/publications/national-curriculum-in-england-mathematics-programmes-of-study/national-curriculum-in-england-mathematics-programmes-of-study",
+      "sha256": "f7c04194264a6610d9e17ec8b075f3cdfd037ee9d5482754e154315ed26b9a68"
+    }
+  ],
+  "ageEvidence": "England Department for Education, Year 4 statistics. Solve comparison, sum and difference problems using information in bar charts, pictograms, tables and other graphs. The problems and data are original examples in Hebrew.",
+  "answerReview": "Recomputed each row from the symbol key and checked totals, half symbols, missing keys, scale changes, transfers, remainders and all valid route combinations against forty solutions. See tests/grade-four-pictograms.test.ts.",
+  "newDistinct": 10,
+  "newTasks": 40,
+  "distinctAccepted": 10,
+  "acceptedTasks": 40,
+  "publicFilters": [
+    {
+      "url": "https://kitaalef.com/worksheets?band=%D7%93&subject=%D7%97%D7%A9%D7%91%D7%95%D7%9F+%D7%95%D7%A7%D7%A8%D7%99%D7%90%D7%AA+%D7%A0%D7%AA%D7%95%D7%A0%D7%99%D7%9D&level=",
+      "level": "",
+      "slugs": [
+        "bakery-trays-two-keys",
+        "bird-count-repeated-visits",
+        "bus-pictogram-capacity",
+        "choose-symbol-value-q4",
+        "club-vote-missing-key",
+        "festival-ticket-correction",
+        "garden-signs-rescale",
+        "legend-value-reading-q4",
+        "library-half-symbol",
+        "library-returns-pictogram",
+        "orchard-half-baskets",
+        "park-trail-symbols",
+        "recycling-weigh-in",
+        "two-poster-legends"
+      ],
+      "acceptedSlugs": [
+        "library-returns-pictogram",
+        "orchard-half-baskets",
+        "club-vote-missing-key",
+        "garden-signs-rescale",
+        "festival-ticket-correction",
+        "recycling-weigh-in",
+        "bus-pictogram-capacity",
+        "bakery-trays-two-keys",
+        "bird-count-repeated-visits",
+        "park-trail-symbols"
+      ]
+    },
+    {
+      "url": "https://kitaalef.com/worksheets?band=%D7%93&subject=%D7%97%D7%A9%D7%91%D7%95%D7%9F+%D7%95%D7%A7%D7%A8%D7%99%D7%90%D7%AA+%D7%A0%D7%AA%D7%95%D7%A0%D7%99%D7%9D&level=%D7%91%D7%A1%D7%99%D7%A1",
+      "level": "בסיס",
+      "slugs": [
+        "bakery-trays-two-keys",
+        "bird-count-repeated-visits",
+        "bus-pictogram-capacity",
+        "choose-symbol-value-q4",
+        "club-vote-missing-key",
+        "festival-ticket-correction",
+        "garden-signs-rescale",
+        "legend-value-reading-q4",
+        "library-returns-pictogram",
+        "orchard-half-baskets",
+        "park-trail-symbols",
+        "recycling-weigh-in"
+      ],
+      "acceptedSlugs": [
+        "library-returns-pictogram",
+        "orchard-half-baskets",
+        "club-vote-missing-key",
+        "garden-signs-rescale",
+        "festival-ticket-correction",
+        "recycling-weigh-in",
+        "bus-pictogram-capacity",
+        "bakery-trays-two-keys",
+        "bird-count-repeated-visits",
+        "park-trail-symbols"
+      ]
+    },
+    {
+      "url": "https://kitaalef.com/worksheets?band=%D7%93&subject=%D7%97%D7%A9%D7%91%D7%95%D7%9F+%D7%95%D7%A7%D7%A8%D7%99%D7%90%D7%AA+%D7%A0%D7%AA%D7%95%D7%A0%D7%99%D7%9D&level=%D7%91%D7%99%D7%A0%D7%99%D7%99%D7%9D",
+      "level": "ביניים",
+      "slugs": [
+        "bakery-trays-two-keys",
+        "bird-count-repeated-visits",
+        "bus-pictogram-capacity",
+        "choose-symbol-value-q4",
+        "club-vote-missing-key",
+        "festival-ticket-correction",
+        "garden-signs-rescale",
+        "legend-value-reading-q4",
+        "library-returns-pictogram",
+        "orchard-half-baskets",
+        "park-trail-symbols",
+        "recycling-weigh-in"
+      ],
+      "acceptedSlugs": [
+        "library-returns-pictogram",
+        "orchard-half-baskets",
+        "club-vote-missing-key",
+        "garden-signs-rescale",
+        "festival-ticket-correction",
+        "recycling-weigh-in",
+        "bus-pictogram-capacity",
+        "bakery-trays-two-keys",
+        "bird-count-repeated-visits",
+        "park-trail-symbols"
+      ]
+    },
+    {
+      "url": "https://kitaalef.com/worksheets?band=%D7%93&subject=%D7%97%D7%A9%D7%91%D7%95%D7%9F+%D7%95%D7%A7%D7%A8%D7%99%D7%90%D7%AA+%D7%A0%D7%AA%D7%95%D7%A0%D7%99%D7%9D&level=%D7%99%D7%99%D7%A9%D7%95%D7%9D",
+      "level": "יישום",
+      "slugs": [
+        "bakery-trays-two-keys",
+        "bird-count-repeated-visits",
+        "bus-pictogram-capacity",
+        "choose-symbol-value-q4",
+        "club-vote-missing-key",
+        "festival-ticket-correction",
+        "garden-signs-rescale",
+        "legend-value-reading-q4",
+        "library-half-symbol",
+        "library-returns-pictogram",
+        "orchard-half-baskets",
+        "park-trail-symbols",
+        "recycling-weigh-in",
+        "two-poster-legends"
+      ],
+      "acceptedSlugs": [
+        "library-returns-pictogram",
+        "orchard-half-baskets",
+        "club-vote-missing-key",
+        "garden-signs-rescale",
+        "festival-ticket-correction",
+        "recycling-weigh-in",
+        "bus-pictogram-capacity",
+        "bakery-trays-two-keys",
+        "bird-count-repeated-visits",
+        "park-trail-symbols"
+      ]
+    },
+    {
+      "url": "https://kitaalef.com/worksheets?band=%D7%93&subject=%D7%97%D7%A9%D7%91%D7%95%D7%9F+%D7%95%D7%A7%D7%A8%D7%99%D7%90%D7%AA+%D7%A0%D7%AA%D7%95%D7%A0%D7%99%D7%9D&level=%D7%94%D7%A2%D7%9E%D7%A7%D7%94",
+      "level": "העמקה",
+      "slugs": [
+        "bakery-trays-two-keys",
+        "bird-count-repeated-visits",
+        "bus-pictogram-capacity",
+        "choose-symbol-value-q4",
+        "club-vote-missing-key",
+        "festival-ticket-correction",
+        "garden-signs-rescale",
+        "legend-value-reading-q4",
+        "library-returns-pictogram",
+        "orchard-half-baskets",
+        "park-trail-symbols",
+        "recycling-weigh-in"
+      ],
+      "acceptedSlugs": [
+        "library-returns-pictogram",
+        "orchard-half-baskets",
+        "club-vote-missing-key",
+        "garden-signs-rescale",
+        "festival-ticket-correction",
+        "recycling-weigh-in",
+        "bus-pictogram-capacity",
+        "bakery-trays-two-keys",
+        "bird-count-repeated-visits",
+        "park-trail-symbols"
+      ]
+    }
+  ],
+  "otherVisibleURLs": [
+    "choose-symbol-value-q4",
+    "legend-value-reading-q4",
+    "library-half-symbol",
+    "two-poster-legends"
+  ],
+  "olderReview": "Four broader grade-range entries were retained outside this exact-grade print review.",
+  "signedPDFs": [
+    {
+      "slug": "library-returns-pictogram",
+      "tasks": 4,
+      "pages": 2,
+      "signedContentHash": "611c3838de24964001823cb5df6d304fd5913738a5e23bf86cc4fcbca5f1fa05",
+      "previewHash": "95ce9cf713cc118ef6ba7bc0b1aa1d0b22e1e172dbc36840cfbc163bdcc79e86",
+      "bodyPixelDifference": 0.824,
+      "watermarks": 2
+    },
+    {
+      "slug": "orchard-half-baskets",
+      "tasks": 4,
+      "pages": 2,
+      "signedContentHash": "7ff66a1bfce9b388f7845bb6267e6fa9eca52f62d2287721be8e5694fe1af256",
+      "previewHash": "2ab717d1dc83a32e45785d8b5aa4b819aec7444358def625d2fab63eb540f0ac",
+      "bodyPixelDifference": 0.842,
+      "watermarks": 2
+    },
+    {
+      "slug": "club-vote-missing-key",
+      "tasks": 4,
+      "pages": 2,
+      "signedContentHash": "885927bebfd91d1db4a3a98f2b1661691728f80120ec574faa495a7494d6b6a8",
+      "previewHash": "60fddc3e2dd42175b628ba5dc9ef2f7e4a05ba938bfe8e89452e2881084760b3",
+      "bodyPixelDifference": 0.87,
+      "watermarks": 2
+    },
+    {
+      "slug": "garden-signs-rescale",
+      "tasks": 4,
+      "pages": 2,
+      "signedContentHash": "c424915a7633f0c99fc65ba6ee880237452b52d850df9f862f2e7aeddb50918f",
+      "previewHash": "d9cdc3d80cb212817f3baac4e26af88e65b5f2c5a1c6488f68a5674aa3c902d5",
+      "bodyPixelDifference": 0.91,
+      "watermarks": 2
+    },
+    {
+      "slug": "festival-ticket-correction",
+      "tasks": 4,
+      "pages": 2,
+      "signedContentHash": "691398b73f55d00560d23e9671a702e4acb8e3a654643313fd081a94e538daad",
+      "previewHash": "c01a0647e2ad38d3875f6900fbe31bbe9c29b13007dd7597e73e456add26aba9",
+      "bodyPixelDifference": 0.947,
+      "watermarks": 2
+    },
+    {
+      "slug": "recycling-weigh-in",
+      "tasks": 4,
+      "pages": 2,
+      "signedContentHash": "24df4b1e801ff7a81fa8725ebf4b550e8bb5b09f9fe03ebd9643132fdd588c6f",
+      "previewHash": "fdfc06f33b35d9b6abf707d15a96cdf3838787cc56d1463f72de01675d5e123b",
+      "bodyPixelDifference": 0.972,
+      "watermarks": 2
+    },
+    {
+      "slug": "bus-pictogram-capacity",
+      "tasks": 4,
+      "pages": 2,
+      "signedContentHash": "1a9a6f58522f1df65acbcdefcc05d140441afc1dd03cbb8865c206a96b683b86",
+      "previewHash": "44990859bf127c1cd0ac1c4d280f801017a89c39c54f01d25a77d3e8b6285164",
+      "bodyPixelDifference": 0.975,
+      "watermarks": 2
+    },
+    {
+      "slug": "bakery-trays-two-keys",
+      "tasks": 4,
+      "pages": 2,
+      "signedContentHash": "3a9541c4ed4e3449268699d64aa1b415c79d19f0e0083446a7a910c284f7e9e8",
+      "previewHash": "32070a5f6bcd96c25256b70e4b5dc6da5df5d55699908f79390711454472034e",
+      "bodyPixelDifference": 1.154,
+      "watermarks": 2
+    },
+    {
+      "slug": "bird-count-repeated-visits",
+      "tasks": 4,
+      "pages": 2,
+      "signedContentHash": "3037e53262ffffcca3a9bdf2333db605a965e4500d8ac8c7c0c0c445d4e2447e",
+      "previewHash": "0db3d863f581e5170be12d9ac99bee8acba42248b06877088c963de7d6642850",
+      "bodyPixelDifference": 0.91,
+      "watermarks": 2
+    },
+    {
+      "slug": "park-trail-symbols",
+      "tasks": 4,
+      "pages": 2,
+      "signedContentHash": "fcd727a9a857f5fb3b7a00931aacba54e69ae6a75084c040ce72dfa1ee008d2d",
+      "previewHash": "2d0b76b10023317429e257e82f69f65f85af7b8e954d03bb808c283d9238295a",
+      "bodyPixelDifference": 0.98,
+      "watermarks": 2
+    }
+  ],
+  "qrFooters": [
+    {
+      "page": 1,
+      "url": "https://kitaalef.com/worksheets/library-returns-pictogram"
+    },
+    {
+      "page": 2,
+      "url": "https://kitaalef.com/worksheets/library-returns-pictogram"
+    },
+    {
+      "page": 1,
+      "url": "https://kitaalef.com/worksheets/orchard-half-baskets"
+    },
+    {
+      "page": 2,
+      "url": "https://kitaalef.com/worksheets/orchard-half-baskets"
+    },
+    {
+      "page": 1,
+      "url": "https://kitaalef.com/worksheets/club-vote-missing-key"
+    },
+    {
+      "page": 2,
+      "url": "https://kitaalef.com/worksheets/club-vote-missing-key"
+    },
+    {
+      "page": 1,
+      "url": "https://kitaalef.com/worksheets/garden-signs-rescale"
+    },
+    {
+      "page": 2,
+      "url": "https://kitaalef.com/worksheets/garden-signs-rescale"
+    },
+    {
+      "page": 1,
+      "url": "https://kitaalef.com/worksheets/festival-ticket-correction"
+    },
+    {
+      "page": 2,
+      "url": "https://kitaalef.com/worksheets/festival-ticket-correction"
+    },
+    {
+      "page": 1,
+      "url": "https://kitaalef.com/worksheets/recycling-weigh-in"
+    },
+    {
+      "page": 2,
+      "url": "https://kitaalef.com/worksheets/recycling-weigh-in"
+    },
+    {
+      "page": 1,
+      "url": "https://kitaalef.com/worksheets/bus-pictogram-capacity"
+    },
+    {
+      "page": 2,
+      "url": "https://kitaalef.com/worksheets/bus-pictogram-capacity"
+    },
+    {
+      "page": 1,
+      "url": "https://kitaalef.com/worksheets/bakery-trays-two-keys"
+    },
+    {
+      "page": 2,
+      "url": "https://kitaalef.com/worksheets/bakery-trays-two-keys"
+    },
+    {
+      "page": 1,
+      "url": "https://kitaalef.com/worksheets/bird-count-repeated-visits"
+    },
+    {
+      "page": 2,
+      "url": "https://kitaalef.com/worksheets/bird-count-repeated-visits"
+    },
+    {
+      "page": 1,
+      "url": "https://kitaalef.com/worksheets/park-trail-symbols"
+    },
+    {
+      "page": 2,
+      "url": "https://kitaalef.com/worksheets/park-trail-symbols"
+    }
+  ],
+  "guestDenied": 401,
+  "crossAccountDenied": 403,
+  "accessibilityAndMobile": {
+    "rows": [
+      {
+        "width": 320,
+        "tables": [
+          {
+            "id": "library-returns-pictogram",
+            "scrollWidth": 246,
+            "clientWidth": 246,
+            "overflow": "auto",
+            "focus": 0,
+            "caption": "החזרות בבוקר"
+          },
+          {
+            "id": "orchard-half-baskets",
+            "scrollWidth": 246,
+            "clientWidth": 246,
+            "overflow": "auto",
+            "focus": 0,
+            "caption": "איסוף תפוחים"
+          }
+        ],
+        "rtl": true,
+        "card": true,
+        "detail": true,
+        "keyboardZoomFocus": true,
+        "saveGated": true,
+        "retryTested": true
+      },
+      {
+        "width": 390,
+        "tables": [
+          {
+            "id": "library-returns-pictogram",
+            "scrollWidth": 316,
+            "clientWidth": 316,
+            "overflow": "auto",
+            "focus": 0,
+            "caption": "החזרות בבוקר"
+          },
+          {
+            "id": "orchard-half-baskets",
+            "scrollWidth": 316,
+            "clientWidth": 316,
+            "overflow": "auto",
+            "focus": 0,
+            "caption": "איסוף תפוחים"
+          }
+        ],
+        "rtl": true,
+        "card": true,
+        "detail": true,
+        "keyboardZoomFocus": true,
+        "saveGated": true,
+        "retryTested": false
+      },
+      {
+        "width": 430,
+        "tables": [
+          {
+            "id": "library-returns-pictogram",
+            "scrollWidth": 356,
+            "clientWidth": 356,
+            "overflow": "auto",
+            "focus": 0,
+            "caption": "החזרות בבוקר"
+          },
+          {
+            "id": "orchard-half-baskets",
+            "scrollWidth": 356,
+            "clientWidth": 356,
+            "overflow": "auto",
+            "focus": 0,
+            "caption": "איסוף תפוחים"
+          }
+        ],
+        "rtl": true,
+        "card": true,
+        "detail": true,
+        "keyboardZoomFocus": true,
+        "saveGated": true,
+        "retryTested": false
+      },
+      {
+        "width": 768,
+        "tables": [
+          {
+            "id": "library-returns-pictogram",
+            "scrollWidth": 694,
+            "clientWidth": 694,
+            "overflow": "auto",
+            "focus": 0,
+            "caption": "החזרות בבוקר"
+          },
+          {
+            "id": "orchard-half-baskets",
+            "scrollWidth": 694,
+            "clientWidth": 694,
+            "overflow": "auto",
+            "focus": 0,
+            "caption": "איסוף תפוחים"
+          }
+        ],
+        "rtl": true,
+        "card": true,
+        "detail": true,
+        "keyboardZoomFocus": true,
+        "saveGated": true,
+        "retryTested": false
+      },
+      {
+        "width": 1440,
+        "tables": [
+          {
+            "id": "library-returns-pictogram",
+            "scrollWidth": 718,
+            "clientWidth": 718,
+            "overflow": "auto",
+            "focus": 0,
+            "caption": "החזרות בבוקר"
+          },
+          {
+            "id": "orchard-half-baskets",
+            "scrollWidth": 718,
+            "clientWidth": 718,
+            "overflow": "auto",
+            "focus": 0,
+            "caption": "איסוף תפוחים"
+          }
+        ],
+        "rtl": true,
+        "card": true,
+        "detail": true,
+        "keyboardZoomFocus": true,
+        "saveGated": true,
+        "retryTested": false
+      }
+    ],
+    "axe": [
+      {
+        "url": "https://kitaalef.com/worksheets?band=%D7%93&subject=%D7%97%D7%A9%D7%91%D7%95%D7%9F+%D7%95%D7%A7%D7%A8%D7%99%D7%90%D7%AA+%D7%A0%D7%AA%D7%95%D7%A0%D7%99%D7%9D",
+        "passed": 28,
+        "violations": [],
+        "manual": [
+          "color-contrast",
+          "label-content-name-mismatch"
+        ]
+      },
+      {
+        "url": "https://kitaalef.com/worksheets/library-returns-pictogram",
+        "passed": 29,
+        "violations": [],
+        "manual": [
+          "color-contrast",
+          "label-content-name-mismatch"
+        ]
+      },
+      {
+        "url": "https://kitaalef.com/learn/pictogram-legend",
+        "passed": 26,
+        "violations": [],
+        "manual": [
+          "color-contrast",
+          "label-content-name-mismatch"
+        ]
+      }
+    ]
+  },
+  "installedPWA": {
+    "release": "c64736f7f77c85984780e83b8a95adc0832e8d80",
+    "manifestId": "https://kitaalef.com/",
+    "registration": {
+      "badgeCount": 0,
+      "fileHandlers": []
+    },
+    "pages": [
+      {
+        "name": "installed-pwa-navigation",
+        "url": "https://kitaalef.com/worksheets?band=%D7%93&subject=%D7%97%D7%A9%D7%91%D7%95%D7%9F+%D7%95%D7%A7%D7%A8%D7%99%D7%90%D7%AA+%D7%A0%D7%AA%D7%95%D7%A0%D7%99%D7%9D",
+        "width": 420,
+        "standalone": true
+      },
+      {
+        "name": "installed-pwa-worksheet",
+        "url": "https://kitaalef.com/worksheets/library-returns-pictogram",
+        "width": 420,
+        "standalone": true
+      },
+      {
+        "name": "installed-pwa-registration",
+        "url": "https://kitaalef.com/worksheets/library-returns-pictogram",
+        "width": 420,
+        "standalone": true
+      }
+    ]
+  },
+  "sitemaps": [
+    {
+      "url": "https://kitaalef.com/sitemap.xml",
+      "result": "pass"
+    },
+    {
+      "url": "https://kitaalef.com/sitemaps/site.xml",
+      "entries": 25,
+      "result": "pass"
+    },
+    {
+      "url": "https://kitaalef.com/sitemaps/learning.xml",
+      "entries": 2031,
+      "result": "pass"
+    },
+    {
+      "url": "https://kitaalef.com/sitemaps/worksheets.xml",
+      "entries": 5708,
+      "result": "pass"
+    },
+    {
+      "url": "https://kitaalef.com/sitemaps/kindergarten.xml",
+      "entries": 402,
+      "result": "pass"
+    },
+    {
+      "url": "https://kitaalef.com/sitemaps/teachers.xml",
+      "entries": 7,
+      "result": "pass"
+    },
+    {
+      "url": "https://kitaalef.com/sitemaps/parents.xml",
+      "entries": 1,
+      "result": "pass"
+    },
+    {
+      "url": "https://kitaalef.com/sitemaps/students.xml",
+      "entries": 1,
+      "result": "pass"
+    },
+    {
+      "url": "https://kitaalef.com/sitemaps/exams.xml",
+      "entries": 2,
+      "result": "pass"
+    },
+    {
+      "url": "https://kitaalef.com/sitemaps/games.xml",
+      "entries": 32,
+      "result": "pass"
+    },
+    {
+      "url": "https://kitaalef.com/sitemaps/tools.xml",
+      "entries": 272,
+      "result": "pass"
+    },
+    {
+      "url": "https://kitaalef.com/sitemaps/calendar.xml",
+      "entries": 301,
+      "result": "pass"
+    },
+    {
+      "url": "https://kitaalef.com/sitemaps/magazine.xml",
+      "entries": 2247,
+      "result": "pass"
+    },
+    {
+      "url": "https://kitaalef.com/sitemaps/news.xml",
+      "entries": 4,
+      "result": "pass"
+    },
+    {
+      "url": "https://kitaalef.com/sitemaps/recent-news.xml",
+      "entries": 2,
+      "result": "pass"
+    },
+    {
+      "url": "https://kitaalef.com/sitemaps/languages.xml",
+      "entries": 6,
+      "result": "pass"
+    }
+  ],
+  "baselineRelease": "e24e77d922a140909077fb4fd98605b3a7cb2fcb",
+  "policy": "age-matched-source-v1",
+  "catalogue": {
+    "eligibleCoverage": {
+      "total": 2548,
+      "satisfied": 1236,
+      "remaining": 1312,
+      "empty": 355
+    },
+    "before": {
+      "total": 2548,
+      "satisfied": 1232,
+      "remaining": 1316,
+      "empty": 355
+    },
+    "eligiblePairs": 637,
+    "unionsChecked": 637,
+    "unionsAtTen": 333,
+    "pairsAllFourAtTen": 301,
+    "distinctWorksheets": 5604,
+    "curriculumAssessment": 2287,
+    "generalPreschoolURLs": 19,
+    "thresholdsDependingOnGeneralPreschool": [
+      {
+        "band": "גן 3–4",
+        "subject": "חשיבה מתמטית",
+        "level": "יישום",
+        "matching": 13,
+        "cohortSpecific": 3
+      },
+      {
+        "band": "גן 4–5",
+        "subject": "חשיבה מתמטית",
+        "level": "יישום",
+        "matching": 10,
+        "cohortSpecific": 0
+      },
+      {
+        "band": "גן 2–3",
+        "subject": "חשיבה מתמטית",
+        "level": "יישום",
+        "matching": 10,
+        "cohortSpecific": 0
+      },
+      {
+        "band": "גן 2–3",
+        "subject": "מתמטיקה",
+        "level": "יישום",
+        "matching": 15,
+        "cohortSpecific": 5
+      }
+    ],
+    "excludingGeneralPreschool": {
+      "total": 2548,
+      "satisfied": 1232,
+      "remaining": 1316,
+      "empty": 382
+    }
+  },
+  "previouslyAcceptedCohortsRechecked": [
+    {
+      "receipt": "preschool-spatial-56-live.json",
+      "printRelease": "9f45b924744103cad0665245881c728f334d8bee",
+      "unchangedAnswers": 40,
+      "uniqueURLs": 10,
+      "visibleByFilter": {
+        "all": 10,
+        "בסיס": 10,
+        "ביניים": 10,
+        "יישום": 10,
+        "העמקה": 10
+      }
+    },
+    {
+      "receipt": "preschool-health-34-live.json",
+      "printRelease": "a1abbe821652c23933e1b9629205e2bd69d98bbe",
+      "unchangedAnswers": 40,
+      "uniqueURLs": 10,
+      "visibleByFilter": {
+        "all": 10,
+        "בסיס": 10,
+        "ביניים": 10,
+        "יישום": 10,
+        "העמקה": 10
+      }
+    },
+    {
+      "receipt": "preschool-capacity-56-live.json",
+      "printRelease": "deb28cead81b8ec0fe1887ad22e0baf7b6c8d45d",
+      "unchangedAnswers": 40,
+      "uniqueURLs": 10,
+      "visibleByFilter": {
+        "all": 10,
+        "בסיס": 10,
+        "ביניים": 10,
+        "יישום": 10,
+        "העמקה": 10
+      }
+    },
+    {
+      "receipt": "preschool-hebrew-34-live.json",
+      "printRelease": "6f3eb9f8478d7c9f121b7c9f341ff0e2ba1cc31f",
+      "unchangedAnswers": 40,
+      "uniqueURLs": 10,
+      "visibleByFilter": {
+        "all": 10,
+        "בסיס": 10,
+        "ביניים": 10,
+        "יישום": 10,
+        "העמקה": 10
+      }
+    },
+    {
+      "receipt": "grade-one-paper-geometry-live.json",
+      "printRelease": "d5c83c1fe3ee83bcfde717d51aa574fa907cfd87",
+      "unchangedAnswers": 40,
+      "uniqueURLs": 10,
+      "visibleByFilter": {
+        "all": 19,
+        "בסיס": 19,
+        "ביניים": 19,
+        "יישום": 19,
+        "העמקה": 19
+      }
+    },
+    {
+      "receipt": "grade-two-array-geometry-live.json",
+      "printRelease": "298a673d29e1c97174cb71c167a6987bba70f469",
+      "unchangedAnswers": 40,
+      "uniqueURLs": 10,
+      "visibleByFilter": {
+        "all": 19,
+        "בסיס": 19,
+        "ביניים": 19,
+        "יישום": 19,
+        "העמקה": 19
+      }
+    },
+    {
+      "receipt": "grade-one-length-measurement-live.json",
+      "printRelease": "ae77d3534e542f2a83d6eab9ea72fb3bde896e59",
+      "unchangedAnswers": 40,
+      "uniqueURLs": 10,
+      "visibleByFilter": {
+        "all": 15,
+        "בסיס": 10,
+        "ביניים": 10,
+        "יישום": 15,
+        "העמקה": 10
+      }
+    },
+    {
+      "receipt": "grade-two-length-measurement-live.json",
+      "printRelease": "abad8962fa6534ca424ddc43ad8c066274d05ae3",
+      "unchangedAnswers": 40,
+      "uniqueURLs": 10,
+      "visibleByFilter": {
+        "all": 15,
+        "בסיס": 10,
+        "ביניים": 10,
+        "יישום": 15,
+        "העמקה": 10
+      }
+    },
+    {
+      "receipt": "grade-three-length-measurement-live.json",
+      "printRelease": "f0f07dca0806ae30569688f72b9a1f74991bb21f",
+      "unchangedAnswers": 40,
+      "uniqueURLs": 10,
+      "visibleByFilter": {
+        "all": 15,
+        "בסיס": 10,
+        "ביניים": 10,
+        "יישום": 15,
+        "העמקה": 10
+      }
+    },
+    {
+      "receipt": "grade-four-holidays-live.json",
+      "printRelease": "b42dd3bd686943888a53fe572688030e419f36fc",
+      "unchangedAnswers": 40,
+      "uniqueURLs": 10,
+      "visibleByFilter": {
+        "all": 10,
+        "בסיס": 10,
+        "ביניים": 10,
+        "יישום": 10,
+        "העמקה": 10
+      }
+    }
+  ],
+  "searchIndexing": "Unconfirmed",
+  "verificationNotes": [
+    "The hosted builds and browser suites passed on both pull requests. Local checks covered 1276 tests, static types, ten rendered prints, previews, QR footers and five viewport widths.",
+    "Two existing test accounts were used for download checks. Exclude test activity when interpreting engagement.",
+    "General preschool assignments require exact-cohort review.",
+    "At 320 px the ten pages passed contrast sampling on headings, tasks and tables. Visible zoom and save labels matched accessible names and both targets measured at least 44 by 44 CSS pixels. Other elements still need manual review."
+  ],
+  "answerChecks": {
+    "verifiedPrompts": 40,
+    "modelDigest": "70269045a3380eccc0e94dc19da4f5a7d356cbd332a7c16c07047242772c8827"
+  },
+  "verifiedDataTables": [
+    "library-returns-pictogram",
+    "orchard-half-baskets",
+    "club-vote-missing-key",
+    "garden-signs-rescale",
+    "festival-ticket-correction",
+    "recycling-weigh-in",
+    "bus-pictogram-capacity",
+    "bakery-trays-two-keys",
+    "bird-count-repeated-visits",
+    "park-trail-symbols"
+  ],
+  "rollout502Polls": 7,
+  "detailChecks320": [
+    {
+      "slug": "library-returns-pictogram",
+      "controls": [
+        {
+          "width": 64.625,
+          "height": 44,
+          "label": "הגדלה"
+        },
+        {
+          "width": 112.140625,
+          "height": 44,
+          "label": "שמירה באוסף"
+        }
+      ],
+      "minimumContrast": 14.02,
+      "textSamples": 15,
+      "horizontalOverflow": 0
+    },
+    {
+      "slug": "orchard-half-baskets",
+      "controls": [
+        {
+          "width": 64.625,
+          "height": 44,
+          "label": "הגדלה"
+        },
+        {
+          "width": 112.140625,
+          "height": 44,
+          "label": "שמירה באוסף"
+        }
+      ],
+      "minimumContrast": 14.02,
+      "textSamples": 15,
+      "horizontalOverflow": 0
+    },
+    {
+      "slug": "club-vote-missing-key",
+      "controls": [
+        {
+          "width": 64.625,
+          "height": 44,
+          "label": "הגדלה"
+        },
+        {
+          "width": 112.140625,
+          "height": 44,
+          "label": "שמירה באוסף"
+        }
+      ],
+      "minimumContrast": 14.02,
+      "textSamples": 15,
+      "horizontalOverflow": 0
+    },
+    {
+      "slug": "garden-signs-rescale",
+      "controls": [
+        {
+          "width": 64.625,
+          "height": 44,
+          "label": "הגדלה"
+        },
+        {
+          "width": 112.140625,
+          "height": 44,
+          "label": "שמירה באוסף"
+        }
+      ],
+      "minimumContrast": 14.02,
+      "textSamples": 15,
+      "horizontalOverflow": 0
+    },
+    {
+      "slug": "festival-ticket-correction",
+      "controls": [
+        {
+          "width": 64.625,
+          "height": 44,
+          "label": "הגדלה"
+        },
+        {
+          "width": 112.140625,
+          "height": 44,
+          "label": "שמירה באוסף"
+        }
+      ],
+      "minimumContrast": 14.02,
+      "textSamples": 15,
+      "horizontalOverflow": 0
+    },
+    {
+      "slug": "recycling-weigh-in",
+      "controls": [
+        {
+          "width": 64.625,
+          "height": 44,
+          "label": "הגדלה"
+        },
+        {
+          "width": 112.140625,
+          "height": 44,
+          "label": "שמירה באוסף"
+        }
+      ],
+      "minimumContrast": 14.02,
+      "textSamples": 15,
+      "horizontalOverflow": 0
+    },
+    {
+      "slug": "bus-pictogram-capacity",
+      "controls": [
+        {
+          "width": 64.625,
+          "height": 44,
+          "label": "הגדלה"
+        },
+        {
+          "width": 112.140625,
+          "height": 44,
+          "label": "שמירה באוסף"
+        }
+      ],
+      "minimumContrast": 14.02,
+      "textSamples": 15,
+      "horizontalOverflow": 0
+    },
+    {
+      "slug": "bakery-trays-two-keys",
+      "controls": [
+        {
+          "width": 64.625,
+          "height": 44,
+          "label": "הגדלה"
+        },
+        {
+          "width": 112.140625,
+          "height": 44,
+          "label": "שמירה באוסף"
+        }
+      ],
+      "minimumContrast": 14.02,
+      "textSamples": 17,
+      "horizontalOverflow": 0
+    },
+    {
+      "slug": "bird-count-repeated-visits",
+      "controls": [
+        {
+          "width": 64.625,
+          "height": 44,
+          "label": "הגדלה"
+        },
+        {
+          "width": 112.140625,
+          "height": 44,
+          "label": "שמירה באוסף"
+        }
+      ],
+      "minimumContrast": 14.02,
+      "textSamples": 15,
+      "horizontalOverflow": 0
+    },
+    {
+      "slug": "park-trail-symbols",
+      "controls": [
+        {
+          "width": 64.625,
+          "height": 44,
+          "label": "הגדלה"
+        },
+        {
+          "width": 112.140625,
+          "height": 44,
+          "label": "שמירה באוסף"
+        }
+      ],
+      "minimumContrast": 14.02,
+      "textSamples": 15,
+      "horizontalOverflow": 0
+    }
+  ],
+  "catalogueCounts": {
+    "guides": 2238,
+    "lessons": 2030,
+    "worksheets": 5604,
+    "workedExercises": 2637,
+    "detailedExplanations": 1025,
+    "calendarAndInstitutionPages": 300,
+    "games": 31,
+    "toolsAndGames": 301,
+    "calendarPages": 300,
+    "institutions": 56,
+    "healthyNewsSources": 103,
+    "publicPagesExcludingNews": 10492,
+    "reviewedIntents": 824,
+    "reviewedPhrases": 4739
+  },
+  "distinctPublicCanonicals": 11033
+}
