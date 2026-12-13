@@ -1,0 +1,781 @@
+{
+  "checkedUTC": "2026-12-13T15:14:48.315208+00:00",
+  "productionRelease": "63c26ee93e4a2a3fd12abeda298bddc5e61b3f3c",
+  "deployment": "dep-dcf80md9el5s73a2nc1g",
+  "catalogue": {
+    "eligibleCoverage": {
+      "total": 2548,
+      "satisfied": 1244,
+      "remaining": 1304,
+      "empty": 355
+    },
+    "eligiblePairs": 637,
+    "unionsChecked": 637,
+    "unionsAtTen": 335,
+    "pairsAllFourAtTen": 303,
+    "distinctWorksheets": 5624,
+    "curriculumAssessment": 2287,
+    "generalPreschoolURLs": 19,
+    "thresholdsDependingOnGeneralPreschool": [
+      {
+        "band": "גן 3–4",
+        "subject": "חשיבה מתמטית",
+        "level": "יישום",
+        "matching": 13,
+        "cohortSpecific": 3
+      },
+      {
+        "band": "גן 4–5",
+        "subject": "חשיבה מתמטית",
+        "level": "יישום",
+        "matching": 10,
+        "cohortSpecific": 0
+      },
+      {
+        "band": "גן 2–3",
+        "subject": "חשיבה מתמטית",
+        "level": "יישום",
+        "matching": 10,
+        "cohortSpecific": 0
+      },
+      {
+        "band": "גן 2–3",
+        "subject": "מתמטיקה",
+        "level": "יישום",
+        "matching": 15,
+        "cohortSpecific": 5
+      }
+    ]
+  },
+  "policy": "age-matched-source-v1",
+  "excludingGeneralPreschool": {
+    "total": 2548,
+    "satisfied": 1240,
+    "remaining": 1308,
+    "empty": 382
+  },
+  "sitemaps": [
+    {
+      "url": "https://kitaalef.com/sitemap.xml",
+      "result": "pass"
+    },
+    {
+      "url": "https://kitaalef.com/sitemaps/site.xml",
+      "entries": 25,
+      "result": "pass"
+    },
+    {
+      "url": "https://kitaalef.com/sitemaps/learning.xml",
+      "entries": 2031,
+      "result": "pass"
+    },
+    {
+      "url": "https://kitaalef.com/sitemaps/worksheets.xml",
+      "entries": 5728,
+      "result": "pass"
+    },
+    {
+      "url": "https://kitaalef.com/sitemaps/kindergarten.xml",
+      "entries": 402,
+      "result": "pass"
+    },
+    {
+      "url": "https://kitaalef.com/sitemaps/teachers.xml",
+      "entries": 7,
+      "result": "pass"
+    },
+    {
+      "url": "https://kitaalef.com/sitemaps/parents.xml",
+      "entries": 1,
+      "result": "pass"
+    },
+    {
+      "url": "https://kitaalef.com/sitemaps/students.xml",
+      "entries": 1,
+      "result": "pass"
+    },
+    {
+      "url": "https://kitaalef.com/sitemaps/exams.xml",
+      "entries": 2,
+      "result": "pass"
+    },
+    {
+      "url": "https://kitaalef.com/sitemaps/games.xml",
+      "entries": 32,
+      "result": "pass"
+    },
+    {
+      "url": "https://kitaalef.com/sitemaps/tools.xml",
+      "entries": 272,
+      "result": "pass"
+    },
+    {
+      "url": "https://kitaalef.com/sitemaps/calendar.xml",
+      "entries": 301,
+      "result": "pass"
+    },
+    {
+      "url": "https://kitaalef.com/sitemaps/magazine.xml",
+      "entries": 2248,
+      "result": "pass"
+    },
+    {
+      "url": "https://kitaalef.com/sitemaps/news.xml",
+      "entries": 4,
+      "result": "pass"
+    },
+    {
+      "url": "https://kitaalef.com/sitemaps/recent-news.xml",
+      "entries": 1,
+      "result": "pass"
+    },
+    {
+      "url": "https://kitaalef.com/sitemaps/languages.xml",
+      "entries": 6,
+      "result": "pass"
+    }
+  ],
+  "indexingConfirmed": false,
+  "liveFilters": [
+    {
+      "filter": "",
+      "url": "https://kitaalef.com/worksheets?band=%D7%95&subject=%D7%9E%D7%AA%D7%9E%D7%98%D7%99%D7%A7%D7%94+%D7%95%D7%9E%D7%93%D7%99%D7%93%D7%94&level=",
+      "matching": 5,
+      "slugs": [
+        "equal-area-different-edges",
+        "missing-shelf-width",
+        "square-meter-cover-q9",
+        "square-unit-carpet-q9",
+        "tile-order-unit-audit"
+      ]
+    },
+    {
+      "filter": "בסיס",
+      "url": "https://kitaalef.com/worksheets?band=%D7%95&subject=%D7%9E%D7%AA%D7%9E%D7%98%D7%99%D7%A7%D7%94+%D7%95%D7%9E%D7%93%D7%99%D7%93%D7%94&level=%D7%91%D7%A1%D7%99%D7%A1",
+      "matching": 2,
+      "slugs": [
+        "square-meter-cover-q9",
+        "square-unit-carpet-q9"
+      ]
+    },
+    {
+      "filter": "ביניים",
+      "url": "https://kitaalef.com/worksheets?band=%D7%95&subject=%D7%9E%D7%AA%D7%9E%D7%98%D7%99%D7%A7%D7%94+%D7%95%D7%9E%D7%93%D7%99%D7%93%D7%94&level=%D7%91%D7%99%D7%A0%D7%99%D7%99%D7%9D",
+      "matching": 2,
+      "slugs": [
+        "square-meter-cover-q9",
+        "square-unit-carpet-q9"
+      ]
+    },
+    {
+      "filter": "יישום",
+      "url": "https://kitaalef.com/worksheets?band=%D7%95&subject=%D7%9E%D7%AA%D7%9E%D7%98%D7%99%D7%A7%D7%94+%D7%95%D7%9E%D7%93%D7%99%D7%93%D7%94&level=%D7%99%D7%99%D7%A9%D7%95%D7%9D",
+      "matching": 5,
+      "slugs": [
+        "equal-area-different-edges",
+        "missing-shelf-width",
+        "square-meter-cover-q9",
+        "square-unit-carpet-q9",
+        "tile-order-unit-audit"
+      ]
+    },
+    {
+      "filter": "העמקה",
+      "url": "https://kitaalef.com/worksheets?band=%D7%95&subject=%D7%9E%D7%AA%D7%9E%D7%98%D7%99%D7%A7%D7%94+%D7%95%D7%9E%D7%93%D7%99%D7%93%D7%94&level=%D7%94%D7%A2%D7%9E%D7%A7%D7%94",
+      "matching": 2,
+      "slugs": [
+        "square-meter-cover-q9",
+        "square-unit-carpet-q9"
+      ]
+    }
+  ],
+  "existingLivePrintChecks": [
+    {
+      "slug": "equal-area-different-edges",
+      "tasks": 3,
+      "pages": 2,
+      "qr": [
+        {
+          "page": 1,
+          "url": "https://kitaalef.com/worksheets/equal-area-different-edges"
+        },
+        {
+          "page": 2,
+          "url": "https://kitaalef.com/worksheets/equal-area-different-edges"
+        }
+      ],
+      "signedContentHash": "89d08065959c2f95ef6cc5c268255aecfd5c335cb3534d60a58f904f27f67dd4",
+      "previewHash": "6ad84ecec0857a4e69c850f2aef09eab906b880ac5af37c0d43d49103c108f9b",
+      "bodyPixelDifference": 0.57,
+      "watermarks": 2
+    },
+    {
+      "slug": "missing-shelf-width",
+      "tasks": 3,
+      "pages": 2,
+      "qr": [
+        {
+          "page": 1,
+          "url": "https://kitaalef.com/worksheets/missing-shelf-width"
+        },
+        {
+          "page": 2,
+          "url": "https://kitaalef.com/worksheets/missing-shelf-width"
+        }
+      ],
+      "signedContentHash": "07d2664c8b11b67e26c89ee382cd370403cd4cb4235baf4f70db63d0d6524e40",
+      "previewHash": "66194345db7bc76f29d7bd82e3cac0dc9e546a59360a67bf8951f1aba3e85a34",
+      "bodyPixelDifference": 0.559,
+      "watermarks": 2
+    },
+    {
+      "slug": "square-meter-cover-q9",
+      "tasks": 4,
+      "pages": 2,
+      "qr": [
+        {
+          "page": 1,
+          "url": "https://kitaalef.com/worksheets/square-meter-cover-q9"
+        },
+        {
+          "page": 2,
+          "url": "https://kitaalef.com/worksheets/square-meter-cover-q9"
+        }
+      ],
+      "signedContentHash": "10202aa207117f4a95261814f5c291a4a096a92cd600e4239a7dfc775bc11ef0",
+      "previewHash": "2f7faf05b9df1d58c4f8437492b0040b1ab2195173677783b6ddd52eb0de0bf6",
+      "bodyPixelDifference": 0.47,
+      "watermarks": 2
+    },
+    {
+      "slug": "square-unit-carpet-q9",
+      "tasks": 4,
+      "pages": 2,
+      "qr": [
+        {
+          "page": 1,
+          "url": "https://kitaalef.com/worksheets/square-unit-carpet-q9"
+        },
+        {
+          "page": 2,
+          "url": "https://kitaalef.com/worksheets/square-unit-carpet-q9"
+        }
+      ],
+      "signedContentHash": "ac3c3f47850e3a6a147558d7343fa636642ce8fa5bdf883339f93700c0a8599b",
+      "previewHash": "848802aea1379ef1d215ecb7988d9e0cde2bbdc839b62649a35118ef15439e9d",
+      "bodyPixelDifference": 0.481,
+      "watermarks": 2
+    },
+    {
+      "slug": "tile-order-unit-audit",
+      "tasks": 3,
+      "pages": 2,
+      "qr": [
+        {
+          "page": 1,
+          "url": "https://kitaalef.com/worksheets/tile-order-unit-audit"
+        },
+        {
+          "page": 2,
+          "url": "https://kitaalef.com/worksheets/tile-order-unit-audit"
+        }
+      ],
+      "signedContentHash": "8e74a3573bcf25bdce86f15007dbe404212d48e6a089251866f3f18320ba07fd",
+      "previewHash": "88a0bdff824876ca398ebbcd60ed6f8bfabcf0bad404e554c1aad57b1009b695",
+      "bodyPixelDifference": 0.617,
+      "watermarks": 2
+    }
+  ],
+  "liveInstalledApp": {
+    "release": "63c26ee93e4a2a3fd12abeda298bddc5e61b3f3c",
+    "manifestId": "https://kitaalef.com/",
+    "registration": {
+      "badgeCount": 0,
+      "fileHandlers": []
+    },
+    "pages": [
+      {
+        "name": "installed-pwa-navigation",
+        "url": "https://kitaalef.com/worksheets?band=%D7%95&subject=%D7%9E%D7%AA%D7%9E%D7%98%D7%99%D7%A7%D7%94+%D7%95%D7%9E%D7%93%D7%99%D7%93%D7%94",
+        "width": 420,
+        "standalone": true
+      },
+      {
+        "name": "installed-pwa-worksheet",
+        "url": "https://kitaalef.com/worksheets/square-unit-carpet-q9",
+        "width": 420,
+        "standalone": true
+      },
+      {
+        "name": "installed-pwa-registration",
+        "url": "https://kitaalef.com/worksheets/square-unit-carpet-q9",
+        "width": 420,
+        "standalone": true
+      }
+    ]
+  },
+  "signedChecks": {
+    "anonymousAction": 401,
+    "anonymousFile": 401,
+    "otherAccountFile": 403,
+    "authorizedFile": 200,
+    "cache": "no-store",
+    "pageSize": "A4",
+    "qr": "each footer resolves to the intended canonical address when decoded",
+    "scope": "Five existing on production, ten new on isolated local server"
+  },
+  "pending": {
+    "commit": "f9edac73281b31ca97dfc0f0b84c72fe44ea2001",
+    "pullRequest": 483,
+    "acceptedNewOnProduction": 0,
+    "source": "https://curriculum.gov.bc.ca/curriculum/mathematics/6/core",
+    "sourceSha256": "d4a0a8781e7ada87238bbc5df5f6fdee993ec7b4ac892b8d529a9bfc252a2885",
+    "localOnlyFilters": {
+      "filters": [
+        {
+          "url": "http://127.0.0.1:3526/worksheets?band=%D7%95&subject=%D7%9E%D7%AA%D7%9E%D7%98%D7%99%D7%A7%D7%94+%D7%95%D7%9E%D7%93%D7%99%D7%93%D7%94&level=",
+          "level": "",
+          "slugs": [
+            "aquarium-fill-line",
+            "equal-area-different-edges",
+            "garden-drip-test",
+            "kiln-clay-cutting",
+            "layered-cube-exhibit",
+            "missing-box-height",
+            "missing-shelf-width",
+            "orchard-crate-packing",
+            "packing-same-volume",
+            "picnic-drink-station",
+            "rain-barrel-transfer",
+            "square-meter-cover-q9",
+            "square-unit-carpet-q9",
+            "stairs-of-unit-blocks",
+            "tile-order-unit-audit"
+          ],
+          "acceptedSlugs": [
+            "layered-cube-exhibit",
+            "picnic-drink-station",
+            "missing-box-height",
+            "aquarium-fill-line",
+            "stairs-of-unit-blocks",
+            "orchard-crate-packing",
+            "kiln-clay-cutting",
+            "garden-drip-test",
+            "packing-same-volume",
+            "rain-barrel-transfer"
+          ]
+        },
+        {
+          "url": "http://127.0.0.1:3526/worksheets?band=%D7%95&subject=%D7%9E%D7%AA%D7%9E%D7%98%D7%99%D7%A7%D7%94+%D7%95%D7%9E%D7%93%D7%99%D7%93%D7%94&level=%D7%91%D7%A1%D7%99%D7%A1",
+          "level": "בסיס",
+          "slugs": [
+            "aquarium-fill-line",
+            "garden-drip-test",
+            "kiln-clay-cutting",
+            "layered-cube-exhibit",
+            "missing-box-height",
+            "orchard-crate-packing",
+            "packing-same-volume",
+            "picnic-drink-station",
+            "rain-barrel-transfer",
+            "square-meter-cover-q9",
+            "square-unit-carpet-q9",
+            "stairs-of-unit-blocks"
+          ],
+          "acceptedSlugs": [
+            "layered-cube-exhibit",
+            "picnic-drink-station",
+            "missing-box-height",
+            "aquarium-fill-line",
+            "stairs-of-unit-blocks",
+            "orchard-crate-packing",
+            "kiln-clay-cutting",
+            "garden-drip-test",
+            "packing-same-volume",
+            "rain-barrel-transfer"
+          ]
+        },
+        {
+          "url": "http://127.0.0.1:3526/worksheets?band=%D7%95&subject=%D7%9E%D7%AA%D7%9E%D7%98%D7%99%D7%A7%D7%94+%D7%95%D7%9E%D7%93%D7%99%D7%93%D7%94&level=%D7%91%D7%99%D7%A0%D7%99%D7%99%D7%9D",
+          "level": "ביניים",
+          "slugs": [
+            "aquarium-fill-line",
+            "garden-drip-test",
+            "kiln-clay-cutting",
+            "layered-cube-exhibit",
+            "missing-box-height",
+            "orchard-crate-packing",
+            "packing-same-volume",
+            "picnic-drink-station",
+            "rain-barrel-transfer",
+            "square-meter-cover-q9",
+            "square-unit-carpet-q9",
+            "stairs-of-unit-blocks"
+          ],
+          "acceptedSlugs": [
+            "layered-cube-exhibit",
+            "picnic-drink-station",
+            "missing-box-height",
+            "aquarium-fill-line",
+            "stairs-of-unit-blocks",
+            "orchard-crate-packing",
+            "kiln-clay-cutting",
+            "garden-drip-test",
+            "packing-same-volume",
+            "rain-barrel-transfer"
+          ]
+        },
+        {
+          "url": "http://127.0.0.1:3526/worksheets?band=%D7%95&subject=%D7%9E%D7%AA%D7%9E%D7%98%D7%99%D7%A7%D7%94+%D7%95%D7%9E%D7%93%D7%99%D7%93%D7%94&level=%D7%99%D7%99%D7%A9%D7%95%D7%9D",
+          "level": "יישום",
+          "slugs": [
+            "aquarium-fill-line",
+            "equal-area-different-edges",
+            "garden-drip-test",
+            "kiln-clay-cutting",
+            "layered-cube-exhibit",
+            "missing-box-height",
+            "missing-shelf-width",
+            "orchard-crate-packing",
+            "packing-same-volume",
+            "picnic-drink-station",
+            "rain-barrel-transfer",
+            "square-meter-cover-q9",
+            "square-unit-carpet-q9",
+            "stairs-of-unit-blocks",
+            "tile-order-unit-audit"
+          ],
+          "acceptedSlugs": [
+            "layered-cube-exhibit",
+            "picnic-drink-station",
+            "missing-box-height",
+            "aquarium-fill-line",
+            "stairs-of-unit-blocks",
+            "orchard-crate-packing",
+            "kiln-clay-cutting",
+            "garden-drip-test",
+            "packing-same-volume",
+            "rain-barrel-transfer"
+          ]
+        },
+        {
+          "url": "http://127.0.0.1:3526/worksheets?band=%D7%95&subject=%D7%9E%D7%AA%D7%9E%D7%98%D7%99%D7%A7%D7%94+%D7%95%D7%9E%D7%93%D7%99%D7%93%D7%94&level=%D7%94%D7%A2%D7%9E%D7%A7%D7%94",
+          "level": "העמקה",
+          "slugs": [
+            "aquarium-fill-line",
+            "garden-drip-test",
+            "kiln-clay-cutting",
+            "layered-cube-exhibit",
+            "missing-box-height",
+            "orchard-crate-packing",
+            "packing-same-volume",
+            "picnic-drink-station",
+            "rain-barrel-transfer",
+            "square-meter-cover-q9",
+            "square-unit-carpet-q9",
+            "stairs-of-unit-blocks"
+          ],
+          "acceptedSlugs": [
+            "layered-cube-exhibit",
+            "picnic-drink-station",
+            "missing-box-height",
+            "aquarium-fill-line",
+            "stairs-of-unit-blocks",
+            "orchard-crate-packing",
+            "kiln-clay-cutting",
+            "garden-drip-test",
+            "packing-same-volume",
+            "rain-barrel-transfer"
+          ]
+        }
+      ],
+      "lesson": "http://127.0.0.1:3526/learn/same-volume-cube-boxes",
+      "linksFromLesson": [
+        "layered-cube-exhibit",
+        "picnic-drink-station",
+        "missing-box-height",
+        "aquarium-fill-line",
+        "stairs-of-unit-blocks",
+        "orchard-crate-packing",
+        "kiln-clay-cutting",
+        "garden-drip-test",
+        "packing-same-volume",
+        "rain-barrel-transfer"
+      ]
+    },
+    "localOnlyPrintChecks": [
+      {
+        "slug": "layered-cube-exhibit",
+        "tasks": 4,
+        "pages": 2,
+        "qr": [
+          {
+            "page": 1,
+            "url": "https://kitaalef.com/worksheets/layered-cube-exhibit"
+          },
+          {
+            "page": 2,
+            "url": "https://kitaalef.com/worksheets/layered-cube-exhibit"
+          }
+        ],
+        "signedContentHash": "b537e9320903cb724aefeb153446235d954e9df1e9fea7d9be13810ec42e7f05",
+        "previewHash": "472b34b91b96e5ec42d38ac22c29258d792b91317b5d4340c6ef7a07716836db",
+        "bodyPixelDifference": 0.885,
+        "watermarks": 2
+      },
+      {
+        "slug": "picnic-drink-station",
+        "tasks": 4,
+        "pages": 2,
+        "qr": [
+          {
+            "page": 1,
+            "url": "https://kitaalef.com/worksheets/picnic-drink-station"
+          },
+          {
+            "page": 2,
+            "url": "https://kitaalef.com/worksheets/picnic-drink-station"
+          }
+        ],
+        "signedContentHash": "370f44186f8e25de4a559e306f12aa1f9fea6af1e5007bc7e0d377253523ae52",
+        "previewHash": "aac17b526032822d0e923877ff75f1c704c37c27e2530f6ea8a5b5d17c4d8faf",
+        "bodyPixelDifference": 0.971,
+        "watermarks": 2
+      },
+      {
+        "slug": "missing-box-height",
+        "tasks": 4,
+        "pages": 2,
+        "qr": [
+          {
+            "page": 1,
+            "url": "https://kitaalef.com/worksheets/missing-box-height"
+          },
+          {
+            "page": 2,
+            "url": "https://kitaalef.com/worksheets/missing-box-height"
+          }
+        ],
+        "signedContentHash": "9ac67a107bcea77f9c3c70c88ee95794b1b9543ff35e59d1a350d495da304c4d",
+        "previewHash": "e6cdee5545cfe5ff390a701f8272f97018122ac76aa89bdf84f3b8c72ec931c5",
+        "bodyPixelDifference": 0.968,
+        "watermarks": 2
+      },
+      {
+        "slug": "aquarium-fill-line",
+        "tasks": 4,
+        "pages": 2,
+        "qr": [
+          {
+            "page": 1,
+            "url": "https://kitaalef.com/worksheets/aquarium-fill-line"
+          },
+          {
+            "page": 2,
+            "url": "https://kitaalef.com/worksheets/aquarium-fill-line"
+          }
+        ],
+        "signedContentHash": "ebb330716b05046728041495f8a1e1d493d2303d7312300b24d6edadb85c1206",
+        "previewHash": "e4e876f7698a2969a7bbfe0acdb28177e35795e7f7d5af516075d091a163aa44",
+        "bodyPixelDifference": 1.067,
+        "watermarks": 2
+      },
+      {
+        "slug": "stairs-of-unit-blocks",
+        "tasks": 4,
+        "pages": 2,
+        "qr": [
+          {
+            "page": 1,
+            "url": "https://kitaalef.com/worksheets/stairs-of-unit-blocks"
+          },
+          {
+            "page": 2,
+            "url": "https://kitaalef.com/worksheets/stairs-of-unit-blocks"
+          }
+        ],
+        "signedContentHash": "df8ca78859dd72a87c0c190f6f333294ce32db70b49757b918e4c1b1b59e0a67",
+        "previewHash": "4fa861c9efed705bcdcc8ab944afb37ef0622d2477d2ae8628c2c3e8a0d63e05",
+        "bodyPixelDifference": 0.933,
+        "watermarks": 2
+      },
+      {
+        "slug": "orchard-crate-packing",
+        "tasks": 4,
+        "pages": 2,
+        "qr": [
+          {
+            "page": 1,
+            "url": "https://kitaalef.com/worksheets/orchard-crate-packing"
+          },
+          {
+            "page": 2,
+            "url": "https://kitaalef.com/worksheets/orchard-crate-packing"
+          }
+        ],
+        "signedContentHash": "5f51314e7ca305cc49fca680dd86d6e5b0089bc72a5febcf78ef4b11b1a1c7a8",
+        "previewHash": "5c53c1f56f11b947aa6e9d901353852e20d9f1680aa59d6141724ca11c901ec7",
+        "bodyPixelDifference": 1.084,
+        "watermarks": 2
+      },
+      {
+        "slug": "kiln-clay-cutting",
+        "tasks": 4,
+        "pages": 2,
+        "qr": [
+          {
+            "page": 1,
+            "url": "https://kitaalef.com/worksheets/kiln-clay-cutting"
+          },
+          {
+            "page": 2,
+            "url": "https://kitaalef.com/worksheets/kiln-clay-cutting"
+          }
+        ],
+        "signedContentHash": "85d24ed4323b298363f2ace36a63050e0669d71ae6af70d0a7ab6c74eabbcf5c",
+        "previewHash": "69f791e60d058006c87ae18bf83491f6d0815c15e6f7947d71c941b8e68f30cf",
+        "bodyPixelDifference": 0.981,
+        "watermarks": 2
+      },
+      {
+        "slug": "garden-drip-test",
+        "tasks": 4,
+        "pages": 2,
+        "qr": [
+          {
+            "page": 1,
+            "url": "https://kitaalef.com/worksheets/garden-drip-test"
+          },
+          {
+            "page": 2,
+            "url": "https://kitaalef.com/worksheets/garden-drip-test"
+          }
+        ],
+        "signedContentHash": "d0e956122b9147e2fa0b30c942f7b3ec83c8f72d1d7017901cc39346b92bc11e",
+        "previewHash": "83aa053a3abf38d73af5cb1388f1a550428edad89f12bcf702ea1e1ab5283d64",
+        "bodyPixelDifference": 0.963,
+        "watermarks": 2
+      },
+      {
+        "slug": "packing-same-volume",
+        "tasks": 4,
+        "pages": 2,
+        "qr": [
+          {
+            "page": 1,
+            "url": "https://kitaalef.com/worksheets/packing-same-volume"
+          },
+          {
+            "page": 2,
+            "url": "https://kitaalef.com/worksheets/packing-same-volume"
+          }
+        ],
+        "signedContentHash": "f7b036a7bcb5a582c73e9de2ceee6cef5b51b476151d4aba395b6b55ed5a44db",
+        "previewHash": "ee248d15578e17872d6d9607184fd7bea3332a65e8f826769db32d2e7c468929",
+        "bodyPixelDifference": 0.933,
+        "watermarks": 2
+      },
+      {
+        "slug": "rain-barrel-transfer",
+        "tasks": 4,
+        "pages": 2,
+        "qr": [
+          {
+            "page": 1,
+            "url": "https://kitaalef.com/worksheets/rain-barrel-transfer"
+          },
+          {
+            "page": 2,
+            "url": "https://kitaalef.com/worksheets/rain-barrel-transfer"
+          }
+        ],
+        "signedContentHash": "d3a3f65e63bbf113c59ff63fe59e200cffe59725bcd0df030eb4536f5a49866a",
+        "previewHash": "b727523a53b5998ed3c1a94604db55080f47bbc1c7800c9b08735438ccfc3347",
+        "bodyPixelDifference": 1.182,
+        "watermarks": 2
+      }
+    ],
+    "localOnlyBrowser": {
+      "rows": [
+        {
+          "width": 320,
+          "rtl": true,
+          "card": true,
+          "detail": true,
+          "keyboardZoomFocus": true,
+          "saveGated": true,
+          "retryTested": true
+        },
+        {
+          "width": 390,
+          "rtl": true,
+          "card": true,
+          "detail": true,
+          "keyboardZoomFocus": true,
+          "saveGated": true,
+          "retryTested": false
+        },
+        {
+          "width": 430,
+          "rtl": true,
+          "card": true,
+          "detail": true,
+          "keyboardZoomFocus": true,
+          "saveGated": true,
+          "retryTested": false
+        },
+        {
+          "width": 768,
+          "rtl": true,
+          "card": true,
+          "detail": true,
+          "keyboardZoomFocus": true,
+          "saveGated": true,
+          "retryTested": false
+        },
+        {
+          "width": 1440,
+          "rtl": true,
+          "card": true,
+          "detail": true,
+          "keyboardZoomFocus": true,
+          "saveGated": true,
+          "retryTested": false
+        }
+      ],
+      "axe": [
+        {
+          "url": "http://127.0.0.1:3526/worksheets?band=%D7%95&subject=%D7%9E%D7%AA%D7%9E%D7%98%D7%99%D7%A7%D7%94+%D7%95%D7%9E%D7%93%D7%99%D7%93%D7%94",
+          "passed": 26,
+          "violations": [],
+          "manual": [
+            "color-contrast",
+            "label-content-name-mismatch"
+          ]
+        },
+        {
+          "url": "http://127.0.0.1:3526/worksheets/layered-cube-exhibit",
+          "passed": 28,
+          "violations": [],
+          "manual": [
+            "color-contrast",
+            "label-content-name-mismatch"
+          ]
+        },
+        {
+          "url": "http://127.0.0.1:3526/learn/same-volume-cube-boxes",
+          "passed": 22,
+          "violations": [],
+          "manual": [
+            "color-contrast",
+            "label-content-name-mismatch"
+          ]
+        }
+      ]
+    },
+    "tests": 1315,
+    "typecheck": "pass",
+    "notice": "Local database omits 502 editorial supplements. All national counts use production. Retry live verification after a release containing the feature."
+  },
+  "blocker": "Render deploy dep-dcf8eumk1f9s73aj3di0 canceled because included pipeline minutes were exhausted. Existing queue and spending constraints preserved."
+}

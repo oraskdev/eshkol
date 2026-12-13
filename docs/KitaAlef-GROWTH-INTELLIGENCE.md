@@ -1,5 +1,7 @@
 # KitaAlef Growth Intelligence — implementation and acceptance
 
+[Grade six volume and capacity](KitaAlef-GRADE-SIX-VOLUME-2026-12-13.md) has ten locally tested worksheets. Production has five earlier matches. Render build minutes are exhausted.
+
 [Hebrew family pages](KitaAlef-FAMILY-STAGES-2026-12-13.md) pairs eight parent guides with eight magazine editions and recent, published education news. Production verification is pending Render capacity. Live totals remain unchanged.
 
 [Grade five area and perimeter](KitaAlef-GRADE-FIVE-AREA-2026-12-13.md) adds ten verified Hebrew printables and forty solved tasks. Five earlier grade-range URLs remain visible.

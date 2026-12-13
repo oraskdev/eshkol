@@ -1,6 +1,6 @@
 {
-  "release": "64985bf87617b8ca5700bf471b02668c995dc03f",
-  "asOf": "2026-12-13T09:58:43.725863+00:00",
+  "release": "63c26ee93e4a2a3fd12abeda298bddc5e61b3f3c",
+  "asOf": "2026-12-13T15:14:48.315208+00:00",
   "site": "https://kitaalef.com",
   "requirement": "Ten distinct appropriate worksheets in each eligible age, subject, and named difficulty. All-level views deduplicate shared worksheets. Unmapped subjects require curriculum assessment.",
   "policy": "age-matched-source-v1",
@@ -98,7 +98,7 @@
     "guides": 2238,
     "lessons": 2030,
     "worksheets": 5624,
-    "workedExercises": 2925,
+    "workedExercises": 2989,
     "detailedExplanations": 1025,
     "calendarAndInstitutionPages": 300,
     "games": 31,
@@ -111,7 +111,7 @@
     "reviewedPhrases": 4739
   },
   "uniquePublicCanonicals": 11054,
-  "printRuntimeRelease": "64985bf87617b8ca5700bf471b02668c995dc03f",
+  "printRuntimeRelease": "63c26ee93e4a2a3fd12abeda298bddc5e61b3f3c",
   "latestBatch": {
     "cohort": "ה",
     "subject": "מתמטיקה ומדידה",
@@ -146,5 +146,26 @@
     },
     "source": "https://meyda.education.gov.il/files/Tochniyot_Limudim/KdamYesodi/Math2.pdf#page=8",
     "handoff": "Reconcile current URLs and inspect existing prompts. Prioritize logic, sorting by a stated property and explaining alternative solutions with manipulatives. Check age-specific primary evidence for each proposed activity."
+  },
+  "pendingGradeSixVolume": {
+    "cohort": "ו",
+    "subject": "מתמטיקה ומדידה",
+    "receipt": "grade-six-volume-pending.json",
+    "liveNewDistinct": 0,
+    "localNewDistinct": 10,
+    "liveCounts": [
+      2,
+      2,
+      5,
+      2
+    ],
+    "localCounts": [
+      12,
+      12,
+      15,
+      12
+    ],
+    "liveUnion": 5,
+    "localUnion": 15
   }
 }
