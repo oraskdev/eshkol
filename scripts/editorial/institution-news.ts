@@ -1,8 +1,9 @@
-import { newsHoldCategory, newsReview } from "../../src/lib/growth/news-review";
+import { newsReview } from "../../src/lib/growth/news-review";
 import { createHash } from "node:crypto";
 import type { PrismaClient } from "@prisma/client";
 import { z } from "zod";
-import registry from "../../content/completion/source-checks.json";
+import { focus, newsWindow, prefix, restricted, sources, topical, topicalNewsCounts } from "../../src/lib/growth/news-window";
+export { healthyFeed, institutionFeedKeys, newsTier, topicalNewsCounts } from "../../src/lib/growth/news-window";
 import notices from "../../content/news/education-notices.json";
 import { resources } from "../../src/lib/learning/catalog";
 import { parseFeed } from "./discovery";
@@ -12,84 +13,7 @@ import { ProviderPause, writeJson } from "./model";
 
 const day = 86400000;
 const digest = (s: string) => createHash("sha256").update(s).digest("hex");
-// International publishers admitted here are authoritative about their own
-// teaching materials; general news or opinion feeds stay out of this list.
-const teachingFeeds = new Set([
-  "press-blogs-loc-gov",
-  "press-open-ed-ac-uk",
-  "press-nasa-learning",
-  "press-natgeo-education",
-  "press-khanacademy-blog",
-  "press-snexplores-org",
-  "press-eso-org",
-  "press-maa-org",
-  "press-ras-ac-uk",
-  // Education faculties, teacher associations, education-policy bodies and
-  // library special collections with their own verified feeds.
-  "press-ecs-org",
-  "press-ncte-org",
-  "press-hechingerreport-org",
-  "press-chartered-college",
-  "press-historians-org",
-  "press-education-wisc-edu",
-  "press-theeducationhub-org-nz",
-  "press-nasbe-org",
-  "press-naeducation-org",
-  "press-blogs-ucl-ac-uk",
-  "press-geography-org-uk",
-  "press-musicmark-org-uk",
-  "press-ced-ncsu-edu",
-  "press-education-jhu-edu",
-  "press-educ-ubc-ca",
-  "press-cehd-udel-edu",
-  "press-tll-mit-edu",
-  "press-asta-edu-au",
-  "press-societyforscience-org",
-  "press-libraries-mit-edu",
-  "press-specialcollections-blog-lib-cam-ac-uk",
-  "press-update-lib-berkeley-edu",
-  "press-leedsunilibrary-wordpress-com",
-  "press-blogs-library-duke-edu",
-  "press-americanfolkloresociety-org",
-]);
-// A feed is healthy when its last registry check found recent dated items and its
-// newest item is no older than 60 days; stale or empty feeds stay quarantined.
-export const healthyFeed = (r: {
-  checked?: string;
-  recentItems?: number;
-  latestItemAt?: string;
-}) => {
-  const checked = Date.parse(r.checked ?? ""),
-    latest = Date.parse(r.latestItemAt ?? "");
-  return (
-    (r.recentItems ?? 0) > 0 &&
-    Number.isFinite(checked) &&
-    Number.isFinite(latest) &&
-    checked - latest <= 60 * day
-  );
-};
-const sources = registry.filter(
-  (r) => r.locality === "IL" || (teachingFeeds.has(r.key) && healthyFeed(r)),
-);
-export const institutionFeedKeys = () => sources.map((s) => s.key);
-const focus =
-  /סדנ[אהת]|סדנאות|תערוכ[הת]|משאב[י ]|ערכ[הת] הוראה|מרכז למידה|כנס הוראה|חומרי (?:הוראה|למידה)|פעילות למורים|למורים|לאנשי חינוך|השתלמו(?:ת|יות)|יום עיון|ערב עיון|מערך שיעור|אוסף (?:דיגיטלי|חדש)|\b(?:helping|inviting|encouraging) students (?:to )?(?:investigate|explore|analyze|compare|interpret)\b|workshops?|teaching module|teaching resources?|teaching with primary sources|open textbooks?|professional development|primary sources|lesson plans?|for (?:teaching|teachers|educators|the classroom)|classroom|learning resources?|educator guides?|simulations?|coloring pages|student challenge|open educational resources?|\bOER\b|open ebooks?|exhibit(?:ion)?s?\b/i;
-// Second tier: general education and learning news, tried only when no first-tier item is
-// left. The restricted filter and the model's accuracy, privacy and usefulness review still apply.
-const broad =
-  /חינוך|חינוכי|בית ספר|בתי ספר|בתי הספר|למידה|לימודי|הוראה|מורים|מורות|תוכנית לימודים|תכנית לימודים|מדעי?|מוזיאו|ספרי[יה]|אוניברסיט|אקדמי|מחקר|קורס|שנת הלימודים|מתמטיק|קריאה|כתיבה|אוריינות|מוזיק|אומנות|אמנות|היסטורי|גאוגרפ|טבע|סביבה|education|school|curricul|learning|teach|science|museum|librar|research|\bSTEM\b|literacy|math|reading|history|geograph|astronom|nature/i;
-const topical = (s: string) => focus.test(s) || broad.test(s);
-/** 2: teaching-resource item (first tier), 1: general education news, 0: not eligible. */
-export const newsTier = (title: string) =>
-  restricted.test(title) ? 0 : focus.test(title) ? 2 : broad.test(title) ? 1 : 0;
-// Sensitive subjects are never reported. Generic words for children, pupils or youth
-// are allowed on their own (most Hebrew education headlines contain them); harm
-// contexts (abuse, violence, death, injury, accidents, crime, arrests, suicide,
-// sexual content, missing or abducted children, war casualties) stay blocked.
-const restricted =
-  /מלחמ|טרור|פיגוע|בחירות|מפלג|פוליטי|אלימ|תקיפ|צבאי|חטופ|חטיפ|נפגע|פגיעה|שכול|מיני[תים]|מגונ|אונס|נאנס|התעלל|התעמר|רצח|נרצח|נהרג|הרוג|הריגה|מוות|נפטר|הלוויה|הלווית|תאונ|דריס|שריפ|פשע|פשיע|עבריי|נעצר|מעצר|חשוד|כתב אישום|משטר|שוטר|התאבד|בריונות|חרם חברתי|נעדר|סמים|(?<!\p{L})ירי(?!\p{L})|רפוא|טראומ|אבחו|טיפול נפשי|דיכאון|חוק חדש|תקנות|תנאי קבלה|מועד בחינ|זכו בפרס|קטינ|שמות תלמיד|אובדנ|פצוע|קורב|הטרד|מדבק|תחלוא|hospital|clinical|politic|election|abuse|violen|assault|murder|\bkill|\bdeaths?\b|\bdead\b|\bdie[sd]?\b|fatal|injur|accident|\bcrash(?!\s+course)|\bcrime|criminal|arrest|police|shooting|stabb|suicid|self.harm|sexual|\brap(?:e|ed|ist)\b|molest|kidnap|abduct|missing (?:child|children|student|pupil|girl|boy|teen)|casualt|bully|overdose|traffick|deceased|patient|diagnos|mental health|student names|named children|warfare|\bwar\b|weapon|under.age/iu;
 const anonymous = /[\w.%+-]+@[\w.-]+\.[a-z]{2,}|\b0\d[- ]?\d{7,9}\b/i;
-const prefix = "education-wire-";
 export const institutionalSource = (key: string) =>
   key.startsWith(prefix) && sources.some((s) => prefix + s.key === key);
 type Source = (typeof sources)[number];
@@ -447,30 +371,6 @@ const CORROBORATION_HOLD =
   newsReview.evidence;
 const RETRIED = newsReview.retried;
 const HOLD_COOLDOWN = 12 * 3600000;
-// An older attempt can still exist after the headline or eligibility rules change.
-// Join by record key before counting so unrelated holds cannot explain a topical gap.
-export function topicalNewsCounts(
-  eligible: ReadonlyArray<{ key: string; title: string }>,
-  jobs: ReadonlyMap<string, { state: string; reason: string }>,
-) {
-  const counts: Record<string, number> = {
-    topical: 0, topicalHeld: 0, topicalUnattempted: 0, topicalOtherState: 0,
-  };
-  for (const record of eligible) {
-    if (!newsTier(record.title)) continue;
-    counts.topical++;
-    const job = jobs.get(prefix + record.key);
-    if (!job) counts.topicalUnattempted++;
-    else if (job.state !== "HOLD") counts.topicalOtherState++;
-    else {
-      counts.topicalHeld++;
-      const field = "topicalHold_" + newsHoldCategory(job.reason);
-      counts[field] = (counts[field] ?? 0) + 1;
-    }
-  }
-  return counts;
-}
-
 export async function publishInstitutionReport(
   db: PrismaClient,
   now = new Date(),
@@ -482,13 +382,7 @@ export async function publishInstitutionReport(
   };
   if ((await db.publication.count({ where: recent })) >= 2) return idle("daily-quota-met");
   const eligible = await db.newsRecord.findMany({
-    where: {
-      source: { in: sources.map((s) => s.key) },
-      status: "REVIEW_REQUIRED",
-      eventAt: { gte: new Date(+now - 7 * day), lte: now },
-    },
-    orderBy: { eventAt: "desc" },
-    take: 250,
+    ...newsWindow(now),
   });
   const attempted = await db.editorialOpportunity.findMany({
     where: {

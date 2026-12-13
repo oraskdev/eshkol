@@ -29,6 +29,7 @@ import { ResourceActions } from "@/components/learning/ResourceActions";
 import { instruments } from "@/lib/learning/tool-catalog";
 import { SpreadLab } from "@/components/learning/SpreadLab";
 import { FrequencyLab } from "@/components/learning/FrequencyLab";
+import { PriceLab } from "@/components/learning/PriceLab";
 import { MoneyLab } from "@/components/learning/MoneyLab";
 import { ImageSizeLab } from "@/components/learning/ImageSizeLab";
 import { StatisticsPath } from "@/components/learning/StatisticsPath";
@@ -148,6 +149,9 @@ export default async function ResourcePage({ params }: Props) {
         )}
         {(r.slug === "reduced-ratio" || r.slug === "aspect-fit") && (
           <RatioLab key={r.slug} image={r.slug === "aspect-fit"} />
+        )}
+        {(r.slug === "unit-price-best-buy" || r.slug === "reverse-percentage-original-price") && (
+          <PriceLab key={r.slug} unit={r.slug === "unit-price-best-buy"} />
         )}
         {(r.slug === "pocket-money-savings-goal" || r.slug === "needs-versus-wants") && (
           <MoneyLab key={r.slug} saving={r.slug === "pocket-money-savings-goal"} />

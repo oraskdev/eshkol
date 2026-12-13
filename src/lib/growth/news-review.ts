@@ -70,3 +70,10 @@ export function summarizeNewsHolds(groups: Group[]) {
   }
   return Array.from(counts,([label,count])=>({label,count})).sort((a,b)=>b.count-a.count || a.label.localeCompare(b.label,"he"));
 }
+
+export function topicalHoldRows(counts: Record<string,number>) {
+  return Object.entries(labels)
+    .map(([key,label]) => ({label,count:counts["topicalHold_"+key] ?? 0}))
+    .filter(row=>row.count>0)
+    .sort((a,b)=>b.count-a.count);
+}

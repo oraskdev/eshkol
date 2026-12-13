@@ -1,0 +1,4 @@
+.row { margin-block: .5rem; font-size: .95rem }
+.row div { background: #d7e4ed; margin-top: .3rem; border-radius: .2rem; overflow: hidden }
+.row i { display: block; height: .85rem; background: #00655e }
+.row + .row i { background: repeating-linear-gradient(45deg,#984610 0 5px,#fff 5px 7px) }
