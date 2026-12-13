@@ -1,0 +1,1538 @@
+{
+  "worksheetSitemap": {
+    "links": 5728,
+    "matched": 5624,
+    "excludedGradePages": 102,
+    "excludedCollections": 1,
+    "excludedIndex": 1
+  },
+  "checkedUTC": "2026-12-13T20:35:03.241404+00:00",
+  "productionRelease": "63c26ee93e4a2a3fd12abeda298bddc5e61b3f3c",
+  "deployment": "dep-dcf80md9el5s73a2nc1g",
+  "catalogue": {
+    "eligibleCoverage": {
+      "total": 2548,
+      "satisfied": 1244,
+      "remaining": 1304,
+      "empty": 355
+    },
+    "eligiblePairs": 637,
+    "unionsChecked": 637,
+    "unionsAtTen": 335,
+    "pairsAllFourAtTen": 303,
+    "distinctWorksheets": 5624,
+    "curriculumAssessment": 2287,
+    "generalPreschoolURLs": 19,
+    "thresholdsDependingOnGeneralPreschool": [
+      {
+        "band": "גן 3–4",
+        "subject": "חשיבה מתמטית",
+        "level": "יישום",
+        "matching": 13,
+        "cohortSpecific": 3
+      },
+      {
+        "band": "גן 4–5",
+        "subject": "חשיבה מתמטית",
+        "level": "יישום",
+        "matching": 10,
+        "cohortSpecific": 0
+      },
+      {
+        "band": "גן 2–3",
+        "subject": "חשיבה מתמטית",
+        "level": "יישום",
+        "matching": 10,
+        "cohortSpecific": 0
+      },
+      {
+        "band": "גן 2–3",
+        "subject": "מתמטיקה",
+        "level": "יישום",
+        "matching": 15,
+        "cohortSpecific": 5
+      }
+    ]
+  },
+  "policy": "age-matched-source-v1",
+  "excludingGeneralPreschool": {
+    "total": 2548,
+    "satisfied": 1240,
+    "remaining": 1308,
+    "empty": 382
+  },
+  "sitemaps": [
+    {
+      "url": "https://kitaalef.com/sitemap.xml",
+      "result": "pass"
+    },
+    {
+      "url": "https://kitaalef.com/sitemaps/site.xml",
+      "entries": 25,
+      "result": "pass"
+    },
+    {
+      "url": "https://kitaalef.com/sitemaps/learning.xml",
+      "entries": 2031,
+      "result": "pass"
+    },
+    {
+      "url": "https://kitaalef.com/sitemaps/worksheets.xml",
+      "entries": 5728,
+      "result": "pass"
+    },
+    {
+      "url": "https://kitaalef.com/sitemaps/kindergarten.xml",
+      "entries": 402,
+      "result": "pass"
+    },
+    {
+      "url": "https://kitaalef.com/sitemaps/teachers.xml",
+      "entries": 7,
+      "result": "pass"
+    },
+    {
+      "url": "https://kitaalef.com/sitemaps/parents.xml",
+      "entries": 1,
+      "result": "pass"
+    },
+    {
+      "url": "https://kitaalef.com/sitemaps/students.xml",
+      "entries": 1,
+      "result": "pass"
+    },
+    {
+      "url": "https://kitaalef.com/sitemaps/exams.xml",
+      "entries": 2,
+      "result": "pass"
+    },
+    {
+      "url": "https://kitaalef.com/sitemaps/games.xml",
+      "entries": 32,
+      "result": "pass"
+    },
+    {
+      "url": "https://kitaalef.com/sitemaps/tools.xml",
+      "entries": 272,
+      "result": "pass"
+    },
+    {
+      "url": "https://kitaalef.com/sitemaps/calendar.xml",
+      "entries": 301,
+      "result": "pass"
+    },
+    {
+      "url": "https://kitaalef.com/sitemaps/magazine.xml",
+      "entries": 2248,
+      "result": "pass"
+    },
+    {
+      "url": "https://kitaalef.com/sitemaps/news.xml",
+      "entries": 4,
+      "result": "pass"
+    },
+    {
+      "url": "https://kitaalef.com/sitemaps/recent-news.xml",
+      "entries": 1,
+      "result": "pass"
+    },
+    {
+      "url": "https://kitaalef.com/sitemaps/languages.xml",
+      "entries": 6,
+      "result": "pass"
+    }
+  ],
+  "indexingConfirmed": false,
+  "liveFilters": [
+    {
+      "level": "",
+      "url": "https://kitaalef.com/worksheets?band=%D7%95&subject=%D7%97%D7%A9%D7%91%D7%95%D7%9F+%D7%95%D7%A7%D7%A8%D7%99%D7%90%D7%AA+%D7%A0%D7%AA%D7%95%D7%A0%D7%99%D7%9D&level=",
+      "slugs": [
+        "choose-symbol-value-q4",
+        "legend-value-reading-q4",
+        "library-half-symbol",
+        "two-poster-legends"
+      ]
+    },
+    {
+      "level": "בסיס",
+      "url": "https://kitaalef.com/worksheets?band=%D7%95&subject=%D7%97%D7%A9%D7%91%D7%95%D7%9F+%D7%95%D7%A7%D7%A8%D7%99%D7%90%D7%AA+%D7%A0%D7%AA%D7%95%D7%A0%D7%99%D7%9D&level=%D7%91%D7%A1%D7%99%D7%A1",
+      "slugs": [
+        "choose-symbol-value-q4",
+        "legend-value-reading-q4"
+      ]
+    },
+    {
+      "level": "ביניים",
+      "url": "https://kitaalef.com/worksheets?band=%D7%95&subject=%D7%97%D7%A9%D7%91%D7%95%D7%9F+%D7%95%D7%A7%D7%A8%D7%99%D7%90%D7%AA+%D7%A0%D7%AA%D7%95%D7%A0%D7%99%D7%9D&level=%D7%91%D7%99%D7%A0%D7%99%D7%99%D7%9D",
+      "slugs": [
+        "choose-symbol-value-q4",
+        "legend-value-reading-q4"
+      ]
+    },
+    {
+      "level": "יישום",
+      "url": "https://kitaalef.com/worksheets?band=%D7%95&subject=%D7%97%D7%A9%D7%91%D7%95%D7%9F+%D7%95%D7%A7%D7%A8%D7%99%D7%90%D7%AA+%D7%A0%D7%AA%D7%95%D7%A0%D7%99%D7%9D&level=%D7%99%D7%99%D7%A9%D7%95%D7%9D",
+      "slugs": [
+        "choose-symbol-value-q4",
+        "legend-value-reading-q4",
+        "library-half-symbol",
+        "two-poster-legends"
+      ]
+    },
+    {
+      "level": "העמקה",
+      "url": "https://kitaalef.com/worksheets?band=%D7%95&subject=%D7%97%D7%A9%D7%91%D7%95%D7%9F+%D7%95%D7%A7%D7%A8%D7%99%D7%90%D7%AA+%D7%A0%D7%AA%D7%95%D7%A0%D7%99%D7%9D&level=%D7%94%D7%A2%D7%9E%D7%A7%D7%94",
+      "slugs": [
+        "choose-symbol-value-q4",
+        "legend-value-reading-q4"
+      ]
+    }
+  ],
+  "existingLivePrintChecks": [
+    {
+      "slug": "library-half-symbol",
+      "tasks": 3,
+      "pages": 2,
+      "qr": [
+        {
+          "page": 1,
+          "url": "https://kitaalef.com/worksheets/library-half-symbol"
+        },
+        {
+          "page": 2,
+          "url": "https://kitaalef.com/worksheets/library-half-symbol"
+        }
+      ],
+      "signedContentHash": "1b4c734047564c1e292f3667ddcd644f3db7fd6782c8718bcd0544820972313d",
+      "previewHash": "219449eacedc7d288409947fe19298d6c93c650178e48d20d5c00090ecec5a62",
+      "bodyPixelDifference": 0.747,
+      "watermarks": 2
+    },
+    {
+      "slug": "two-poster-legends",
+      "tasks": 3,
+      "pages": 2,
+      "qr": [
+        {
+          "page": 1,
+          "url": "https://kitaalef.com/worksheets/two-poster-legends"
+        },
+        {
+          "page": 2,
+          "url": "https://kitaalef.com/worksheets/two-poster-legends"
+        }
+      ],
+      "signedContentHash": "2737522a5d8599e72d60b1fb352847a206699294a12d02667ed7d2e569ea9d2b",
+      "previewHash": "311bc0b6d3901469c69c06e72ece3fc0921f7a93ee8fb3741e75568790ee49f3",
+      "bodyPixelDifference": 0.872,
+      "watermarks": 2
+    },
+    {
+      "slug": "legend-value-reading-q4",
+      "tasks": 4,
+      "pages": 2,
+      "qr": [
+        {
+          "page": 1,
+          "url": "https://kitaalef.com/worksheets/legend-value-reading-q4"
+        },
+        {
+          "page": 2,
+          "url": "https://kitaalef.com/worksheets/legend-value-reading-q4"
+        }
+      ],
+      "signedContentHash": "46a5634c627b57fa2297772208ef69d76641d5cf6cfeebdf0526829fe3704fd2",
+      "previewHash": "5ea0d73676b954263bfcc8954b227d19f26d174f4bbee30af38183f650a89735",
+      "bodyPixelDifference": 0.685,
+      "watermarks": 2
+    },
+    {
+      "slug": "choose-symbol-value-q4",
+      "tasks": 4,
+      "pages": 2,
+      "qr": [
+        {
+          "page": 1,
+          "url": "https://kitaalef.com/worksheets/choose-symbol-value-q4"
+        },
+        {
+          "page": 2,
+          "url": "https://kitaalef.com/worksheets/choose-symbol-value-q4"
+        }
+      ],
+      "signedContentHash": "cb9dec3c15c5448c4d6839f0f2367a39807aed2f7e648a2015220e05fa57b892",
+      "previewHash": "39885254ee0b81bfa4f8376ef78af1d4a727212dd54747bd8207702df1c1ac76",
+      "bodyPixelDifference": 0.743,
+      "watermarks": 2
+    }
+  ],
+  "liveBrowser": {
+    "rows": [
+      {
+        "width": 320,
+        "rtl": true,
+        "card": true,
+        "detail": true,
+        "keyboardZoomFocus": true,
+        "saveGated": true,
+        "retryTested": true
+      },
+      {
+        "width": 390,
+        "rtl": true,
+        "card": true,
+        "detail": true,
+        "keyboardZoomFocus": true,
+        "saveGated": true,
+        "retryTested": false
+      },
+      {
+        "width": 430,
+        "rtl": true,
+        "card": true,
+        "detail": true,
+        "keyboardZoomFocus": true,
+        "saveGated": true,
+        "retryTested": false
+      },
+      {
+        "width": 768,
+        "rtl": true,
+        "card": true,
+        "detail": true,
+        "keyboardZoomFocus": true,
+        "saveGated": true,
+        "retryTested": false
+      },
+      {
+        "width": 1440,
+        "rtl": true,
+        "card": true,
+        "detail": true,
+        "keyboardZoomFocus": true,
+        "saveGated": true,
+        "retryTested": false
+      }
+    ],
+    "axe": [
+      {
+        "url": "https://kitaalef.com/worksheets?band=%D7%95&subject=%D7%97%D7%A9%D7%91%D7%95%D7%9F+%D7%95%D7%A7%D7%A8%D7%99%D7%90%D7%AA+%D7%A0%D7%AA%D7%95%D7%A0%D7%99%D7%9D",
+        "passed": 28,
+        "violations": [],
+        "manual": [
+          "color-contrast",
+          "label-content-name-mismatch"
+        ]
+      },
+      {
+        "url": "https://kitaalef.com/worksheets/library-half-symbol",
+        "passed": 27,
+        "violations": [],
+        "manual": [
+          "color-contrast",
+          "label-content-name-mismatch"
+        ]
+      },
+      {
+        "url": "https://kitaalef.com/learn/pictogram-legend",
+        "passed": 26,
+        "violations": [],
+        "manual": [
+          "color-contrast",
+          "label-content-name-mismatch"
+        ]
+      }
+    ]
+  },
+  "liveInstalledApp": {
+    "release": "63c26ee93e4a2a3fd12abeda298bddc5e61b3f3c",
+    "manifestId": "https://kitaalef.com/",
+    "registration": {
+      "badgeCount": 0,
+      "fileHandlers": []
+    },
+    "pages": [
+      {
+        "name": "installed-pwa-navigation",
+        "url": "https://kitaalef.com/worksheets?band=%D7%95&subject=%D7%97%D7%A9%D7%91%D7%95%D7%9F+%D7%95%D7%A7%D7%A8%D7%99%D7%90%D7%AA+%D7%A0%D7%AA%D7%95%D7%A0%D7%99%D7%9D",
+        "width": 420,
+        "standalone": true
+      },
+      {
+        "name": "installed-pwa-worksheet",
+        "url": "https://kitaalef.com/worksheets/library-half-symbol",
+        "width": 420,
+        "standalone": true
+      },
+      {
+        "name": "installed-pwa-registration",
+        "url": "https://kitaalef.com/worksheets/library-half-symbol",
+        "width": 420,
+        "standalone": true
+      }
+    ]
+  },
+  "signedChecks": {
+    "anonymousAction": 401,
+    "anonymousFile": 401,
+    "otherAccountFile": 403,
+    "authorizedFile": 200,
+    "cache": "no-store",
+    "pageSize": "A4",
+    "qr": "Both canonical footers decoded on every PDF",
+    "scope": "Four live, ten local. No private URLs or account details included."
+  },
+  "deploymentAttempt": {
+    "id": "dep-dcfbmq0u01pc73b65se0",
+    "sha": "464d5ae3736064fc58177429fe6768ddf4e1ad35",
+    "at": "2026-12-13T15:36:09.410289732Z",
+    "status": "build_failed",
+    "message": "==> Build canceled: your workspace has run out of build pipeline minutes for the current billing period."
+  },
+  "recheck": {
+    "at": "2026-12-13T20:35:01.753651+00:00",
+    "release": "63c26ee93e4a2a3fd12abeda298bddc5e61b3f3c",
+    "API_sha256": "8f031f87460dd0a925d14831e3169fdf9ec0889cf051fe5bff9076e51f3e136c",
+    "sitemap_sha256": "e647e01388fa1e8d1399236944b4d6013f2e9812aacea8d14ac787fe27506ea6",
+    "newPageStatus": {
+      "mean-reading-club": 404,
+      "mean-seed-trays": 404,
+      "mean-missing-walk": 404,
+      "mean-relay-jumps": 404,
+      "mean-scale-check": 404,
+      "mean-archive-boxes": 404,
+      "mean-choir-groups": 404,
+      "mean-weather-log": 404,
+      "mean-parcel-edit": 404,
+      "mean-courtyard": 404
+    }
+  },
+  "pendingBatches": {
+    "grade-six-volume-pending": {
+      "distinct": 10,
+      "inCatalogue": 0,
+      "inSitemap": 0,
+      "slugs": [
+        "layered-cube-exhibit",
+        "picnic-drink-station",
+        "missing-box-height",
+        "aquarium-fill-line",
+        "stairs-of-unit-blocks",
+        "orchard-crate-packing",
+        "kiln-clay-cutting",
+        "garden-drip-test",
+        "packing-same-volume",
+        "rain-barrel-transfer"
+      ]
+    },
+    "grade-nine-probability-pending": {
+      "distinct": 10,
+      "inCatalogue": 0,
+      "inSitemap": 0,
+      "slugs": [
+        "studio-light-pairs",
+        "library-display-draw",
+        "rover-distance-draw",
+        "garden-seed-trays",
+        "paired-spinner-sums",
+        "relay-order-lottery",
+        "museum-audio-choices",
+        "tile-bag-protocol",
+        "fairness-of-two-wheels",
+        "weather-station-simulation"
+      ]
+    },
+    "grade-five-map-grid-pending": {
+      "distinct": 10,
+      "inCatalogue": 0,
+      "inSitemap": 0,
+      "slugs": [
+        "grid-harbour-beacons",
+        "grid-orchard-fence",
+        "grid-lake-fold",
+        "grid-park-inset",
+        "grid-river-crossing",
+        "grid-picnic-plots",
+        "grid-bike-meeting",
+        "grid-festival-shift",
+        "grid-trail-scale",
+        "grid-market-detour"
+      ]
+    },
+    "grade-five-timetables-pending": {
+      "distinct": 10,
+      "inCatalogue": 0,
+      "inSitemap": 0,
+      "slugs": [
+        "time-museum-buses",
+        "time-theatre-reset",
+        "time-oven-batches",
+        "time-relay-clock",
+        "time-studio-overlap",
+        "time-water-turns",
+        "time-library-desk",
+        "time-ferry-connection",
+        "time-mobile-library",
+        "time-clock-repair"
+      ]
+    },
+    "grade-six-data-mean-pending": {
+      "distinct": 10,
+      "inCatalogue": 0,
+      "inSitemap": 0,
+      "slugs": [
+        "mean-reading-club",
+        "mean-seed-trays",
+        "mean-missing-walk",
+        "mean-relay-jumps",
+        "mean-scale-check",
+        "mean-archive-boxes",
+        "mean-choir-groups",
+        "mean-weather-log",
+        "mean-parcel-edit",
+        "mean-courtyard"
+      ]
+    }
+  },
+  "handoffBuild": {
+    "baseRefName": "kitaalef-v2-handoff",
+    "headRefOid": "38f0668e13bc0d970c2bf3c0e2c0072af46597c8",
+    "mergeable": "MERGEABLE",
+    "state": "OPEN",
+    "statusCheckRollup": [
+      {
+        "__typename": "CheckRun",
+        "completedAt": "2026-12-13T20:34:32Z",
+        "conclusion": "SUCCESS",
+        "detailsUrl": "https://github.com/oraskdev/eshkol/actions/runs/49158635020/job/151222028452",
+        "name": "chromium",
+        "startedAt": "2026-12-13T20:17:45Z",
+        "status": "COMPLETED",
+        "workflowName": "Public browsing and installed PWA"
+      }
+    ]
+  },
+  "pending": {
+    "commit": "38f0668e13bc0d970c2bf3c0e2c0072af46597c8",
+    "pullRequest": 498,
+    "handoffCommit": "1dd01ab9659ab21edcc44dcab82fa85fd5380892",
+    "acceptedNewOnProduction": 0,
+    "source": "https://www.gov.uk/government/publications/national-curriculum-in-england-mathematics-programmes-of-study/national-curriculum-in-england-mathematics-programmes-of-study",
+    "standard": "Year 6 Statistics, calculating and interpreting the mean",
+    "sourceSha256": "722f9ae081dd8341b73aff500f2f356f066fe5cce19c749213f3b6902213eae9",
+    "localOnlyFilters": {
+      "filters": [
+        {
+          "url": "http://127.0.0.1:3534/worksheets?band=%D7%95&subject=%D7%97%D7%A9%D7%91%D7%95%D7%9F+%D7%95%D7%A7%D7%A8%D7%99%D7%90%D7%AA+%D7%A0%D7%AA%D7%95%D7%A0%D7%99%D7%9D&level=",
+          "level": "",
+          "slugs": [
+            "choose-symbol-value-q4",
+            "legend-value-reading-q4",
+            "library-half-symbol",
+            "mean-archive-boxes",
+            "mean-choir-groups",
+            "mean-courtyard",
+            "mean-missing-walk",
+            "mean-parcel-edit",
+            "mean-reading-club",
+            "mean-relay-jumps",
+            "mean-scale-check",
+            "mean-seed-trays",
+            "mean-weather-log",
+            "two-poster-legends"
+          ],
+          "acceptedSlugs": [
+            "mean-reading-club",
+            "mean-seed-trays",
+            "mean-missing-walk",
+            "mean-relay-jumps",
+            "mean-scale-check",
+            "mean-archive-boxes",
+            "mean-choir-groups",
+            "mean-weather-log",
+            "mean-parcel-edit",
+            "mean-courtyard"
+          ]
+        },
+        {
+          "url": "http://127.0.0.1:3534/worksheets?band=%D7%95&subject=%D7%97%D7%A9%D7%91%D7%95%D7%9F+%D7%95%D7%A7%D7%A8%D7%99%D7%90%D7%AA+%D7%A0%D7%AA%D7%95%D7%A0%D7%99%D7%9D&level=%D7%91%D7%A1%D7%99%D7%A1",
+          "level": "בסיס",
+          "slugs": [
+            "choose-symbol-value-q4",
+            "legend-value-reading-q4",
+            "mean-archive-boxes",
+            "mean-choir-groups",
+            "mean-courtyard",
+            "mean-missing-walk",
+            "mean-parcel-edit",
+            "mean-reading-club",
+            "mean-relay-jumps",
+            "mean-scale-check",
+            "mean-seed-trays",
+            "mean-weather-log"
+          ],
+          "acceptedSlugs": [
+            "mean-reading-club",
+            "mean-seed-trays",
+            "mean-missing-walk",
+            "mean-relay-jumps",
+            "mean-scale-check",
+            "mean-archive-boxes",
+            "mean-choir-groups",
+            "mean-weather-log",
+            "mean-parcel-edit",
+            "mean-courtyard"
+          ]
+        },
+        {
+          "url": "http://127.0.0.1:3534/worksheets?band=%D7%95&subject=%D7%97%D7%A9%D7%91%D7%95%D7%9F+%D7%95%D7%A7%D7%A8%D7%99%D7%90%D7%AA+%D7%A0%D7%AA%D7%95%D7%A0%D7%99%D7%9D&level=%D7%91%D7%99%D7%A0%D7%99%D7%99%D7%9D",
+          "level": "ביניים",
+          "slugs": [
+            "choose-symbol-value-q4",
+            "legend-value-reading-q4",
+            "mean-archive-boxes",
+            "mean-choir-groups",
+            "mean-courtyard",
+            "mean-missing-walk",
+            "mean-parcel-edit",
+            "mean-reading-club",
+            "mean-relay-jumps",
+            "mean-scale-check",
+            "mean-seed-trays",
+            "mean-weather-log"
+          ],
+          "acceptedSlugs": [
+            "mean-reading-club",
+            "mean-seed-trays",
+            "mean-missing-walk",
+            "mean-relay-jumps",
+            "mean-scale-check",
+            "mean-archive-boxes",
+            "mean-choir-groups",
+            "mean-weather-log",
+            "mean-parcel-edit",
+            "mean-courtyard"
+          ]
+        },
+        {
+          "url": "http://127.0.0.1:3534/worksheets?band=%D7%95&subject=%D7%97%D7%A9%D7%91%D7%95%D7%9F+%D7%95%D7%A7%D7%A8%D7%99%D7%90%D7%AA+%D7%A0%D7%AA%D7%95%D7%A0%D7%99%D7%9D&level=%D7%99%D7%99%D7%A9%D7%95%D7%9D",
+          "level": "יישום",
+          "slugs": [
+            "choose-symbol-value-q4",
+            "legend-value-reading-q4",
+            "library-half-symbol",
+            "mean-archive-boxes",
+            "mean-choir-groups",
+            "mean-courtyard",
+            "mean-missing-walk",
+            "mean-parcel-edit",
+            "mean-reading-club",
+            "mean-relay-jumps",
+            "mean-scale-check",
+            "mean-seed-trays",
+            "mean-weather-log",
+            "two-poster-legends"
+          ],
+          "acceptedSlugs": [
+            "mean-reading-club",
+            "mean-seed-trays",
+            "mean-missing-walk",
+            "mean-relay-jumps",
+            "mean-scale-check",
+            "mean-archive-boxes",
+            "mean-choir-groups",
+            "mean-weather-log",
+            "mean-parcel-edit",
+            "mean-courtyard"
+          ]
+        },
+        {
+          "url": "http://127.0.0.1:3534/worksheets?band=%D7%95&subject=%D7%97%D7%A9%D7%91%D7%95%D7%9F+%D7%95%D7%A7%D7%A8%D7%99%D7%90%D7%AA+%D7%A0%D7%AA%D7%95%D7%A0%D7%99%D7%9D&level=%D7%94%D7%A2%D7%9E%D7%A7%D7%94",
+          "level": "העמקה",
+          "slugs": [
+            "choose-symbol-value-q4",
+            "legend-value-reading-q4",
+            "mean-archive-boxes",
+            "mean-choir-groups",
+            "mean-courtyard",
+            "mean-missing-walk",
+            "mean-parcel-edit",
+            "mean-reading-club",
+            "mean-relay-jumps",
+            "mean-scale-check",
+            "mean-seed-trays",
+            "mean-weather-log"
+          ],
+          "acceptedSlugs": [
+            "mean-reading-club",
+            "mean-seed-trays",
+            "mean-missing-walk",
+            "mean-relay-jumps",
+            "mean-scale-check",
+            "mean-archive-boxes",
+            "mean-choir-groups",
+            "mean-weather-log",
+            "mean-parcel-edit",
+            "mean-courtyard"
+          ]
+        }
+      ],
+      "lesson": "http://127.0.0.1:3534/learn/mean-from-data-tables",
+      "linksFromLesson": [
+        "mean-reading-club",
+        "mean-seed-trays",
+        "mean-missing-walk",
+        "mean-relay-jumps",
+        "mean-scale-check",
+        "mean-archive-boxes",
+        "mean-choir-groups",
+        "mean-weather-log",
+        "mean-parcel-edit",
+        "mean-courtyard"
+      ]
+    },
+    "localOnlyPrintChecks": [
+      {
+        "slug": "mean-reading-club",
+        "tasks": 4,
+        "pages": 2,
+        "qr": [
+          {
+            "page": 1,
+            "url": "https://kitaalef.com/worksheets/mean-reading-club"
+          },
+          {
+            "page": 2,
+            "url": "https://kitaalef.com/worksheets/mean-reading-club"
+          }
+        ],
+        "signedContentHash": "2c37578dcbaa5b2922642882ac720d713e761e46addc9d6648f7ac0a50ea823a",
+        "previewHash": "c1d09b89bc3c3e592bb845ef717e0456ac4bf7e433eb66011fe44cc3cad17b22",
+        "bodyPixelDifference": 0.969,
+        "watermarks": 2
+      },
+      {
+        "slug": "mean-seed-trays",
+        "tasks": 4,
+        "pages": 2,
+        "qr": [
+          {
+            "page": 1,
+            "url": "https://kitaalef.com/worksheets/mean-seed-trays"
+          },
+          {
+            "page": 2,
+            "url": "https://kitaalef.com/worksheets/mean-seed-trays"
+          }
+        ],
+        "signedContentHash": "7478f55de64b9fbb5f62cd8f1714927fb30999f772c62166a554856d50d5e665",
+        "previewHash": "de7b158424784bf19c5ad014611797d732569523756ef586278168ec4ed536f2",
+        "bodyPixelDifference": 1.031,
+        "watermarks": 2
+      },
+      {
+        "slug": "mean-missing-walk",
+        "tasks": 4,
+        "pages": 2,
+        "qr": [
+          {
+            "page": 1,
+            "url": "https://kitaalef.com/worksheets/mean-missing-walk"
+          },
+          {
+            "page": 2,
+            "url": "https://kitaalef.com/worksheets/mean-missing-walk"
+          }
+        ],
+        "signedContentHash": "6b57daf6ecd4ce55000cc8073cbc4002fb905d09edfaf07871a5216d8dc80afa",
+        "previewHash": "745c0721fe64a7a261872ce0e500fb018363624f16f2e580725c337858897214",
+        "bodyPixelDifference": 0.924,
+        "watermarks": 2
+      },
+      {
+        "slug": "mean-relay-jumps",
+        "tasks": 4,
+        "pages": 2,
+        "qr": [
+          {
+            "page": 1,
+            "url": "https://kitaalef.com/worksheets/mean-relay-jumps"
+          },
+          {
+            "page": 2,
+            "url": "https://kitaalef.com/worksheets/mean-relay-jumps"
+          }
+        ],
+        "signedContentHash": "b7d77d6ef087999c5548a1125e1b6d1d1cfad56846fbec00b1d156f07623173d",
+        "previewHash": "563350a86766a2812925f8a244c370f4fc44a672ed5f4805ff99444f9b1f577f",
+        "bodyPixelDifference": 1.032,
+        "watermarks": 2
+      },
+      {
+        "slug": "mean-scale-check",
+        "tasks": 4,
+        "pages": 2,
+        "qr": [
+          {
+            "page": 1,
+            "url": "https://kitaalef.com/worksheets/mean-scale-check"
+          },
+          {
+            "page": 2,
+            "url": "https://kitaalef.com/worksheets/mean-scale-check"
+          }
+        ],
+        "signedContentHash": "ef0cbcdbb6042ad8667d20e15d080e53f112327773881ed21b159fdc5eda9a98",
+        "previewHash": "d139762d4d09a13532b8d6ea29df5b963d88e48615a82e83b41fdd1d3ad3d786",
+        "bodyPixelDifference": 0.951,
+        "watermarks": 2
+      },
+      {
+        "slug": "mean-archive-boxes",
+        "tasks": 4,
+        "pages": 2,
+        "qr": [
+          {
+            "page": 1,
+            "url": "https://kitaalef.com/worksheets/mean-archive-boxes"
+          },
+          {
+            "page": 2,
+            "url": "https://kitaalef.com/worksheets/mean-archive-boxes"
+          }
+        ],
+        "signedContentHash": "d48702ad8540c6fd8581597845003300c3616de7293cc15e5267e573fef62605",
+        "previewHash": "18f60ffdfe6b363a06674605fdceb233f90cd8ba088855d038455b3558cd6f72",
+        "bodyPixelDifference": 0.915,
+        "watermarks": 2
+      },
+      {
+        "slug": "mean-choir-groups",
+        "tasks": 4,
+        "pages": 2,
+        "qr": [
+          {
+            "page": 1,
+            "url": "https://kitaalef.com/worksheets/mean-choir-groups"
+          },
+          {
+            "page": 2,
+            "url": "https://kitaalef.com/worksheets/mean-choir-groups"
+          }
+        ],
+        "signedContentHash": "7a52deba05c349cab792e9b746a8c4b3878352884d6596978628cfd8105e89c8",
+        "previewHash": "2100d1f480c615bd4b861bc2f95824ca6dfa0eefe7792c87e7f2b179a8075262",
+        "bodyPixelDifference": 0.964,
+        "watermarks": 2
+      },
+      {
+        "slug": "mean-weather-log",
+        "tasks": 4,
+        "pages": 2,
+        "qr": [
+          {
+            "page": 1,
+            "url": "https://kitaalef.com/worksheets/mean-weather-log"
+          },
+          {
+            "page": 2,
+            "url": "https://kitaalef.com/worksheets/mean-weather-log"
+          }
+        ],
+        "signedContentHash": "9f4b9cfdda64a3cee8e3adfded29ab60f45236b123218913e0ed660b6f762049",
+        "previewHash": "330ad7f4dc1abf06649888238efcbfa7d66b73aba72b8bfcf5907add28b6f51e",
+        "bodyPixelDifference": 0.998,
+        "watermarks": 2
+      },
+      {
+        "slug": "mean-parcel-edit",
+        "tasks": 4,
+        "pages": 2,
+        "qr": [
+          {
+            "page": 1,
+            "url": "https://kitaalef.com/worksheets/mean-parcel-edit"
+          },
+          {
+            "page": 2,
+            "url": "https://kitaalef.com/worksheets/mean-parcel-edit"
+          }
+        ],
+        "signedContentHash": "3a6f770f2a52f94a56754babf9fe074db95abce79d6e45abcc3337606e4f6223",
+        "previewHash": "8c8b3026e198c31820d04b0548ad56ce1890b65ec390e0f19b670cf218d7d5c8",
+        "bodyPixelDifference": 1.169,
+        "watermarks": 2
+      },
+      {
+        "slug": "mean-courtyard",
+        "tasks": 4,
+        "pages": 2,
+        "qr": [
+          {
+            "page": 1,
+            "url": "https://kitaalef.com/worksheets/mean-courtyard"
+          },
+          {
+            "page": 2,
+            "url": "https://kitaalef.com/worksheets/mean-courtyard"
+          }
+        ],
+        "signedContentHash": "4067b14a7470aee2e9691020d4efe71d0e85c1a83cd76325c9defae8393e5e33",
+        "previewHash": "19bfc64896ff21c938b97b59b88a0dc5b33a4887a9ca191c82e8ddfe043dab32",
+        "bodyPixelDifference": 1.231,
+        "watermarks": 2
+      }
+    ],
+    "localOnlySitemap": {
+      "canonicals": [
+        "https://kitaalef.com/worksheets/mean-reading-club",
+        "https://kitaalef.com/worksheets/mean-seed-trays",
+        "https://kitaalef.com/worksheets/mean-missing-walk",
+        "https://kitaalef.com/worksheets/mean-relay-jumps",
+        "https://kitaalef.com/worksheets/mean-scale-check",
+        "https://kitaalef.com/worksheets/mean-archive-boxes",
+        "https://kitaalef.com/worksheets/mean-choir-groups",
+        "https://kitaalef.com/worksheets/mean-weather-log",
+        "https://kitaalef.com/worksheets/mean-parcel-edit",
+        "https://kitaalef.com/worksheets/mean-courtyard"
+      ],
+      "lesson": "https://kitaalef.com/learn/mean-from-data-tables",
+      "indexingConfirmed": false,
+      "eligibilityPolicy": "age-matched-source-v1"
+    },
+    "localOnlyTables": {
+      "mean-reading-club": {
+        "caption": "נתוני תרגול · יעד הקריאה של המועדון",
+        "headers": [
+          "יום",
+          "סיפור",
+          "מידע"
+        ],
+        "rows": [
+          [
+            "ראשון",
+            "12",
+            "6"
+          ],
+          [
+            "שני",
+            "9",
+            "5"
+          ],
+          [
+            "שלישי",
+            "16",
+            "9"
+          ]
+        ]
+      },
+      "mean-seed-trays": {
+        "caption": "נתוני תרגול · המגש שנשאר ריק",
+        "headers": [
+          "מגש",
+          "קבוצה א",
+          "קבוצה ב"
+        ],
+        "rows": [
+          [
+            "עליון",
+            "8",
+            "5"
+          ],
+          [
+            "אמצעי",
+            "0",
+            "4"
+          ],
+          [
+            "תחתון",
+            "7",
+            "6"
+          ]
+        ]
+      },
+      "mean-missing-walk": {
+        "caption": "נתוני תרגול · ההליכה שלא נרשמה",
+        "headers": [
+          "יום",
+          "הלוך",
+          "חזור"
+        ],
+        "rows": [
+          [
+            "ראשון",
+            "17",
+            "20"
+          ],
+          [
+            "שלישי",
+            "?",
+            "22"
+          ],
+          [
+            "חמישי",
+            "16",
+            "18"
+          ]
+        ]
+      },
+      "mean-relay-jumps": {
+        "caption": "נתוני תרגול · אותו ממוצע במגרש",
+        "headers": [
+          "ניסיון",
+          "טל",
+          "גל"
+        ],
+        "rows": [
+          [
+            "ראשון",
+            "110",
+            "90"
+          ],
+          [
+            "שני",
+            "112",
+            "112"
+          ],
+          [
+            "שלישי",
+            "114",
+            "134"
+          ]
+        ]
+      },
+      "mean-scale-check": {
+        "caption": "נתוני תרגול · תיקון במשקל המטבח",
+        "headers": [
+          "סימון",
+          "משקל",
+          "קריאה בגרם"
+        ],
+        "rows": [
+          [
+            "ירח",
+            "א",
+            "96"
+          ],
+          [
+            "כוכב",
+            "ב",
+            "102"
+          ],
+          [
+            "שמש",
+            "א",
+            "108"
+          ]
+        ]
+      },
+      "mean-archive-boxes": {
+        "caption": "נתוני תרגול · איזון ארגזי הארכיון",
+        "headers": [
+          "ארגז",
+          "מפות",
+          "תצלומים"
+        ],
+        "rows": [
+          [
+            "כחול",
+            "9",
+            "7"
+          ],
+          [
+            "ירוק",
+            "5",
+            "3"
+          ],
+          [
+            "צהוב",
+            "6",
+            "6"
+          ]
+        ]
+      },
+      "mean-choir-groups": {
+        "caption": "נתוני תרגול · חזרות בהרכבים שונים",
+        "headers": [
+          "הרכב",
+          "ילדים",
+          "דקות לילד"
+        ],
+        "rows": [
+          [
+            "חליל",
+            "2",
+            "12"
+          ],
+          [
+            "תוף",
+            "3",
+            "18"
+          ],
+          [
+            "שירה",
+            "5",
+            "24"
+          ]
+        ]
+      },
+      "mean-weather-log": {
+        "caption": "נתוני תרגול · מד הגשם של בית הספר",
+        "headers": [
+          "זוג ימים",
+          "יום ראשון בזוג",
+          "יום שני בזוג"
+        ],
+        "rows": [
+          [
+            "א",
+            "0",
+            "3"
+          ],
+          [
+            "ב",
+            "6",
+            "0"
+          ],
+          [
+            "ג",
+            "9",
+            "0"
+          ]
+        ]
+      },
+      "mean-parcel-edit": {
+        "caption": "נתוני תרגול · חבילה נספרה פעמיים",
+        "headers": [
+          "יום",
+          "סריקות",
+          "גלויות שנספרו"
+        ],
+        "rows": [
+          [
+            "ראשון",
+            "3",
+            "18"
+          ],
+          [
+            "שני",
+            "4",
+            "28"
+          ],
+          [
+            "שלישי",
+            "2",
+            "17"
+          ]
+        ]
+      },
+      "mean-courtyard": {
+        "caption": "נתוני תרגול · שתי הפסקות בחצר",
+        "headers": [
+          "משחק",
+          "הפסקה א",
+          "הפסקה ב"
+        ],
+        "rows": [
+          [
+            "דילוג",
+            "14",
+            "8"
+          ],
+          [
+            "כדור",
+            "10",
+            "18"
+          ],
+          [
+            "קליעה",
+            "6",
+            "10"
+          ]
+        ]
+      }
+    },
+    "localOnlyPreviewQR": [
+      {
+        "slug": "mean-reading-club",
+        "dimensions": [
+          839,
+          1186
+        ],
+        "previewURL": "https://kitaalef.com/worksheets/mean-reading-club"
+      },
+      {
+        "slug": "mean-seed-trays",
+        "dimensions": [
+          839,
+          1186
+        ],
+        "previewURL": "https://kitaalef.com/worksheets/mean-seed-trays"
+      },
+      {
+        "slug": "mean-missing-walk",
+        "dimensions": [
+          839,
+          1186
+        ],
+        "previewURL": "https://kitaalef.com/worksheets/mean-missing-walk"
+      },
+      {
+        "slug": "mean-relay-jumps",
+        "dimensions": [
+          839,
+          1186
+        ],
+        "previewURL": "https://kitaalef.com/worksheets/mean-relay-jumps"
+      },
+      {
+        "slug": "mean-scale-check",
+        "dimensions": [
+          839,
+          1186
+        ],
+        "previewURL": "https://kitaalef.com/worksheets/mean-scale-check"
+      },
+      {
+        "slug": "mean-archive-boxes",
+        "dimensions": [
+          839,
+          1186
+        ],
+        "previewURL": "https://kitaalef.com/worksheets/mean-archive-boxes"
+      },
+      {
+        "slug": "mean-choir-groups",
+        "dimensions": [
+          839,
+          1186
+        ],
+        "previewURL": "https://kitaalef.com/worksheets/mean-choir-groups"
+      },
+      {
+        "slug": "mean-weather-log",
+        "dimensions": [
+          839,
+          1186
+        ],
+        "previewURL": "https://kitaalef.com/worksheets/mean-weather-log"
+      },
+      {
+        "slug": "mean-parcel-edit",
+        "dimensions": [
+          839,
+          1186
+        ],
+        "previewURL": "https://kitaalef.com/worksheets/mean-parcel-edit"
+      },
+      {
+        "slug": "mean-courtyard",
+        "dimensions": [
+          839,
+          1186
+        ],
+        "previewURL": "https://kitaalef.com/worksheets/mean-courtyard"
+      }
+    ],
+    "localOnlyAccess": [
+      {
+        "slug": "mean-reading-club",
+        "guest": 401,
+        "other": 403,
+        "owner": 200
+      },
+      {
+        "slug": "mean-seed-trays",
+        "guest": 401,
+        "other": 403,
+        "owner": 200
+      },
+      {
+        "slug": "mean-missing-walk",
+        "guest": 401,
+        "other": 403,
+        "owner": 200
+      },
+      {
+        "slug": "mean-relay-jumps",
+        "guest": 401,
+        "other": 403,
+        "owner": 200
+      },
+      {
+        "slug": "mean-scale-check",
+        "guest": 401,
+        "other": 403,
+        "owner": 200
+      },
+      {
+        "slug": "mean-archive-boxes",
+        "guest": 401,
+        "other": 403,
+        "owner": 200
+      },
+      {
+        "slug": "mean-choir-groups",
+        "guest": 401,
+        "other": 403,
+        "owner": 200
+      },
+      {
+        "slug": "mean-weather-log",
+        "guest": 401,
+        "other": 403,
+        "owner": 200
+      },
+      {
+        "slug": "mean-parcel-edit",
+        "guest": 401,
+        "other": 403,
+        "owner": 200
+      },
+      {
+        "slug": "mean-courtyard",
+        "guest": 401,
+        "other": 403,
+        "owner": 200
+      }
+    ],
+    "localOnlyBrowser": {
+      "rows": [
+        {
+          "width": 320,
+          "rtl": true,
+          "card": true,
+          "detail": true,
+          "keyboardZoomFocus": true,
+          "saveGated": true,
+          "retryTested": true
+        },
+        {
+          "width": 390,
+          "rtl": true,
+          "card": true,
+          "detail": true,
+          "keyboardZoomFocus": true,
+          "saveGated": true,
+          "retryTested": false
+        },
+        {
+          "width": 430,
+          "rtl": true,
+          "card": true,
+          "detail": true,
+          "keyboardZoomFocus": true,
+          "saveGated": true,
+          "retryTested": false
+        },
+        {
+          "width": 768,
+          "rtl": true,
+          "card": true,
+          "detail": true,
+          "keyboardZoomFocus": true,
+          "saveGated": true,
+          "retryTested": false
+        },
+        {
+          "width": 1440,
+          "rtl": true,
+          "card": true,
+          "detail": true,
+          "keyboardZoomFocus": true,
+          "saveGated": true,
+          "retryTested": false
+        }
+      ],
+      "axe": [
+        {
+          "url": "http://127.0.0.1:3534/worksheets?band=%D7%95&subject=%D7%97%D7%A9%D7%91%D7%95%D7%9F+%D7%95%D7%A7%D7%A8%D7%99%D7%90%D7%AA+%D7%A0%D7%AA%D7%95%D7%A0%D7%99%D7%9D",
+          "passed": 26,
+          "violations": [],
+          "manual": [
+            "color-contrast",
+            "label-content-name-mismatch"
+          ]
+        },
+        {
+          "url": "http://127.0.0.1:3534/worksheets/mean-reading-club",
+          "passed": 28,
+          "violations": [],
+          "manual": [
+            "color-contrast",
+            "label-content-name-mismatch"
+          ]
+        },
+        {
+          "url": "http://127.0.0.1:3534/learn/mean-from-data-tables",
+          "passed": 26,
+          "violations": [],
+          "manual": [
+            "color-contrast",
+            "label-content-name-mismatch"
+          ]
+        }
+      ]
+    },
+    "localOnlyMobile": [
+      {
+        "slug": "mean-reading-club",
+        "keyboardZoomAndFocus": true,
+        "title": "יעד הקריאה של המועדון",
+        "width": 320,
+        "alt": "העמוד הראשון של יעד הקריאה של המועדון עם סימן המים של KitaAlef",
+        "violations": [],
+        "manual": [
+          "color-contrast",
+          "label-content-name-mismatch"
+        ]
+      },
+      {
+        "slug": "mean-seed-trays",
+        "keyboardZoomAndFocus": true,
+        "title": "המגש שנשאר ריק",
+        "width": 320,
+        "alt": "העמוד הראשון של המגש שנשאר ריק עם סימן המים של KitaAlef",
+        "violations": [],
+        "manual": [
+          "color-contrast",
+          "label-content-name-mismatch"
+        ]
+      },
+      {
+        "slug": "mean-missing-walk",
+        "keyboardZoomAndFocus": true,
+        "title": "ההליכה שלא נרשמה",
+        "width": 320,
+        "alt": "העמוד הראשון של ההליכה שלא נרשמה עם סימן המים של KitaAlef",
+        "violations": [],
+        "manual": [
+          "color-contrast",
+          "label-content-name-mismatch"
+        ]
+      },
+      {
+        "slug": "mean-relay-jumps",
+        "keyboardZoomAndFocus": true,
+        "title": "אותו ממוצע במגרש",
+        "width": 320,
+        "alt": "העמוד הראשון של אותו ממוצע במגרש עם סימן המים של KitaAlef",
+        "violations": [],
+        "manual": [
+          "color-contrast",
+          "label-content-name-mismatch"
+        ]
+      },
+      {
+        "slug": "mean-scale-check",
+        "keyboardZoomAndFocus": true,
+        "title": "תיקון במשקל המטבח",
+        "width": 320,
+        "alt": "העמוד הראשון של תיקון במשקל המטבח עם סימן המים של KitaAlef",
+        "violations": [],
+        "manual": [
+          "color-contrast",
+          "label-content-name-mismatch"
+        ]
+      },
+      {
+        "slug": "mean-archive-boxes",
+        "keyboardZoomAndFocus": true,
+        "title": "איזון ארגזי הארכיון",
+        "width": 320,
+        "alt": "העמוד הראשון של איזון ארגזי הארכיון עם סימן המים של KitaAlef",
+        "violations": [],
+        "manual": [
+          "color-contrast",
+          "label-content-name-mismatch"
+        ]
+      },
+      {
+        "slug": "mean-choir-groups",
+        "keyboardZoomAndFocus": true,
+        "title": "חזרות בהרכבים שונים",
+        "width": 320,
+        "alt": "העמוד הראשון של חזרות בהרכבים שונים עם סימן המים של KitaAlef",
+        "violations": [],
+        "manual": [
+          "color-contrast",
+          "label-content-name-mismatch"
+        ]
+      },
+      {
+        "slug": "mean-weather-log",
+        "keyboardZoomAndFocus": true,
+        "title": "מד הגשם של בית הספר",
+        "width": 320,
+        "alt": "העמוד הראשון של מד הגשם של בית הספר עם סימן המים של KitaAlef",
+        "violations": [],
+        "manual": [
+          "color-contrast",
+          "label-content-name-mismatch"
+        ]
+      },
+      {
+        "slug": "mean-parcel-edit",
+        "keyboardZoomAndFocus": true,
+        "title": "חבילה נספרה פעמיים",
+        "width": 320,
+        "alt": "העמוד הראשון של חבילה נספרה פעמיים עם סימן המים של KitaAlef",
+        "violations": [],
+        "manual": [
+          "color-contrast",
+          "label-content-name-mismatch"
+        ]
+      },
+      {
+        "slug": "mean-courtyard",
+        "keyboardZoomAndFocus": true,
+        "title": "שתי הפסקות בחצר",
+        "width": 320,
+        "alt": "העמוד הראשון של שתי הפסקות בחצר עם סימן המים של KitaAlef",
+        "violations": [],
+        "manual": [
+          "color-contrast",
+          "label-content-name-mismatch"
+        ]
+      }
+    ],
+    "localOnlyContrast": {
+      "elements": 34,
+      "lowestRatio": 5.46,
+      "scope": "Reading club at 320px"
+    },
+    "localOnlyInstalledApp": {
+      "manifestId": "http://127.0.0.1:3534/",
+      "registration": {
+        "badgeCount": 0,
+        "fileHandlers": []
+      },
+      "pages": [
+        {
+          "name": "installed-pwa-navigation",
+          "url": "http://127.0.0.1:3534/worksheets?band=%D7%95&subject=%D7%97%D7%A9%D7%91%D7%95%D7%9F+%D7%95%D7%A7%D7%A8%D7%99%D7%90%D7%AA+%D7%A0%D7%AA%D7%95%D7%A0%D7%99%D7%9D",
+          "width": 420,
+          "standalone": true
+        },
+        {
+          "name": "installed-pwa-worksheet",
+          "url": "http://127.0.0.1:3534/worksheets/mean-reading-club",
+          "width": 420,
+          "standalone": true
+        },
+        {
+          "name": "installed-pwa-registration",
+          "url": "http://127.0.0.1:3534/worksheets/mean-reading-club",
+          "width": 420,
+          "standalone": true
+        }
+      ]
+    },
+    "productionModeLocalBuild": "next build passed. Ten files separately rendered by the production print pipeline.",
+    "tests": 1349,
+    "typecheck": "pass",
+    "notice": "The isolated test database excludes additional editorial material. National counts use only production."
+  },
+  "blocker": "Render canceled the previous deployment because included build minutes were exhausted. Full acceptance requires a new release."
+}

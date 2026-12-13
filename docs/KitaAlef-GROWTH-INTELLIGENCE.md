@@ -1,5 +1,7 @@
 # KitaAlef Growth Intelligence — implementation and acceptance
 
+[Grade 6 arithmetic mean](KitaAlef-GRADE-SIX-DATA-MEAN-2026-12-13.md) adds ten locally verified investigations and a lesson. Four existing worksheets passed live checks. All fifty worksheets in the five pending batches remain outside production totals.
+
 [Grade 5 timetables](KitaAlef-GRADE-FIVE-TIMETABLES-2026-12-13.md) adds ten locally verified investigations and a lesson. Four existing worksheets passed live checks. All forty worksheets in the four pending batches remain outside production totals.
 
 [Kindergarten games and news delivery](KitaAlef-PRESCHOOL-NEWS-2026-12-13.md) adds 30 Hebrew questions and seven completed Israel dates to the national news report. Both changes await deployment. Live totals are unchanged.
