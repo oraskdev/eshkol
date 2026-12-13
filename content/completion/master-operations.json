@@ -179,12 +179,12 @@
       "target": 2548,
       "verifiedProductionCount": 1244,
       "remaining": 1304,
-      "qualityVerification": "1,244 cells at catalogue minimum, including four dependent on broad preschool labels. Independent acceptance remains open. No credit for pending additions.",
+      "qualityVerification": "1,244 of 2,548 cells at catalogue minimum. Four rely on broad preschool labels. 335 of 637 unions at ten. No credit for pending additions.",
       "dependencies": "age-matched-source-v1 production API",
       "status": "in_progress",
-      "productionEvidence": "content/completion/grade-nine-probability-pending.json",
+      "productionEvidence": "content/completion/grade-five-map-grid-pending.json",
       "nextAction": "Continue exact age/subject batches through hourly worksheet track.",
-      "lastCheckedAt": "2026-12-13T16:48:45.521864+00:00",
+      "lastCheckedAt": "2026-12-13T17:24:27.521505+00:00",
       "inventoryEvidence": "content/completion/grade-five-area-live.json",
       "preschoolAudit": {
         "evidence": "content/completion/grade-five-area-live.json",
@@ -541,12 +541,12 @@
       "target": 5000,
       "verifiedProductionCount": 5624,
       "remaining": 0,
-      "qualityVerification": "5,624 catalogue URLs. One live Grade 9 probability match. Grade 6 volume and Grade 9 probability batches each have ten more awaiting rollout.",
+      "qualityVerification": "5,624 live catalogue URLs. Five existing Grade 5 map matches checked on production. Thirty unique additions in three batches await deployment.",
       "dependencies": "Verified educational resources",
       "status": "met",
-      "productionEvidence": "content/completion/grade-nine-probability-pending.json",
+      "productionEvidence": "content/completion/grade-five-map-grid-pending.json",
       "nextAction": "Verify current production and complete remaining educational scope",
-      "lastCheckedAt": "2026-12-13T16:48:45.521864+00:00"
+      "lastCheckedAt": "2026-12-13T17:24:27.521505+00:00"
     },
     "toolsAndGames": {
       "target": 300,
@@ -2337,5 +2337,26 @@
     "liveNewDistinct": 0,
     "release": "63c26ee93e4a2a3fd12abeda298bddc5e61b3f3c",
     "testedTree": "889dd5a96d3583b93def0dc3fc0f2d9dcb614a3b"
+  },
+  "pendingGradeFiveMapGrid": {
+    "cohort": "ה",
+    "subject": "גאוגרפיה ומתמטיקה",
+    "receipt": "grade-five-map-grid-pending.json",
+    "liveNewDistinct": 0,
+    "localNewDistinct": 10,
+    "liveCounts": [
+      2,
+      2,
+      5,
+      2
+    ],
+    "localCounts": [
+      12,
+      12,
+      15,
+      12
+    ],
+    "liveUnion": 5,
+    "localUnion": 15
   }
 }
