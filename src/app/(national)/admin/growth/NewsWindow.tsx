@@ -1,4 +1,4 @@
-import { dailyNewsTarget, newsDay } from "@/lib/growth/news-day";
+import { dailyNewsTarget, publicationPace, publicationWindow } from "@/lib/growth/news-day";
 import { prisma } from "@/lib/db";
 import { newsWindow, prefix, topicalNewsCounts } from "@/lib/growth/news-window";
 import { topicalHoldRows } from "@/lib/growth/news-review";
@@ -19,20 +19,49 @@ async function currentCandidates(now: Date) {
   };
 }
 
+function PublishedNews({ pace }: { pace: ReturnType<typeof publicationPace> | null }) {
+  if (!pace) return <p role="status">נתוני הפרסום להיום ולשבעת הימים הקודמים אינם זמינים כרגע.</p>;
+  const { today, completed, met, shortfall } = pace;
+  return <>
+    <p>היום משעה 00:00 לפי שעון ישראל פורסמו {today.count} כתבות מתוך יעד של {dailyNewsTarget}. נותרו {Math.max(0, dailyNewsTarget - today.count)} ליעד.</p>
+    <details>
+      <summary>בשבעת הימים המלאים האחרונים הושג היעד היומי ב־{met} מתוך 7 ימים</summary>
+      <p>בסך הכול חסרו {shortfall} כתבות ליעדים היומיים. כתבות מעבר ליעד ביום אחד אינן מקזזות חוסרים ביום אחר.</p>
+      <ul className="growth-bars" aria-label="כתבות חדשות שפורסמו לפי יום בישראל">
+        {completed.map(({ date, count }) => <li key={date}>
+          <div>
+            <time dateTime={date} dir="ltr">{date.split("-").reverse().join("/")}</time>
+            <span>פורסמו {count} · {count >= dailyNewsTarget ? "היעד הושג" : "פער של " + (dailyNewsTarget - count)}</span>
+          </div>
+          <div aria-hidden="true" className="growth-bar">
+            <i style={{width: Math.min(100, 100 * count / dailyNewsTarget) + "%"}} />
+          </div>
+        </li>)}
+      </ul>
+      <p className="growth-muted">נספרות כתבות חדשות שעדיין מפורסמות באתר לפי מועד הפרסום. טיוטות וכתבות מתוזמנות אינן נספרות.</p>
+    </details>
+  </>;
+}
+
 export async function NewsWindow() {
   const now = new Date();
-  const period = newsDay(now);
-  const [result, published] = await Promise.all([
+  const [result, pace] = await Promise.all([
     currentCandidates(now).catch(() => null),
-    prisma.publication.count({ where: { ...period, publishedAt: { ...period.publishedAt, lte: now } } }).catch(() => null),
+    prisma.publication.findMany({ where: publicationWindow(now), select: { publishedAt: true } })
+      .then(rows => publicationPace(now, rows)).catch(() => null),
   ]);
-  if (!result) return <p role="status">נתוני המועמדות לחדשות אינם זמינים כרגע.</p>;
+  return <section id="news-window" aria-labelledby="news-window-title">
+    <h3 id="news-window-title">פרסום חדשות ובדיקת מועמדות</h3>
+    <PublishedNews pace={pace} />
+    <h4>אילו ידיעות ממתינות לבדיקה כעת?</h4>
+    {result ? <Candidates result={result} /> : <p role="status">נתוני המועמדות לחדשות אינם זמינים כרגע.</p>}
+  </section>;
+}
+
+function Candidates({ result }: { result: Awaited<ReturnType<typeof currentCandidates>> }) {
   const {scanned,atLimit,counts} = result;
   const holds = topicalHoldRows(counts);
-  return <section id="news-window" aria-labelledby="news-window-title">
-    <h3 id="news-window-title">אילו ידיעות ממתינות לבדיקה כעת?</h3>
-    <p>{published === null ? "מספר הכתבות שפורסמו היום אינו זמין." :
-      `היום משעה 00:00 לפי שעון ישראל פורסמו ${published} כתבות מתוך יעד של ${dailyNewsTarget}. נותרו ${Math.max(0, dailyNewsTarget - published)} ליעד.`}</p>
+  return <>
     <p>מתוך {scanned} רשומות לבדיקה משבעת הימים האחרונים, {counts.topical} מתאימות לפי הכותרת וכללי התוכן.
       {atLimit && " הבדיקה מוגבלת ל־250 הרשומות האחרונות."} עדיין נדרשים אימות מקור ובדיקת פרסום.</p>
     {counts.topical > 0 && <>
@@ -44,5 +73,5 @@ export async function NewsWindow() {
       </ul>}
     </>}
     <p className="growth-muted">הספירה לפי מועד הידיעה. בפירוט שלהלן מוצגים כלל העיכובים לפי מועד ההחלטה, גם אם הידיעה כבר אינה מועמדת.</p>
-  </section>;
+  </>;
 }

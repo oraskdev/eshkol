@@ -2358,5 +2358,16 @@
     ],
     "liveUnion": 5,
     "localUnion": 15
+  },
+  "pendingPreschoolNews": {
+    "status": "awaiting-deployment",
+    "base": "75500c69147d66294ae2d0534683b6d015aa34e1",
+    "observedRelease": "63c26ee93e4a2a3fd12abeda298bddc5e61b3f3c",
+    "receipt": "preschool-news-pending.json",
+    "report": "docs/KitaAlef-PRESCHOOL-NEWS-2026-12-13.md",
+    "localPracticeQuestions": 30,
+    "creditedExercises": 0,
+    "remainingExercises": 47011,
+    "blocker": "Render build minutes exhausted. Recheck live games, national reports and actual news delivery after rollout."
   }
 }

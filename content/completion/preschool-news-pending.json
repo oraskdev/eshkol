@@ -1,0 +1,322 @@
+{
+  "status": "pending deployment",
+  "productCommit": "8d7951014a0f21e4a2acd6b1a20ba690010fefb7",
+  "base": "75500c69147d66294ae2d0534683b6d015aa34e1",
+  "handoff": "ddd69be83db36fe5bd98c30ece567d30426e350a",
+  "pr": "https://github.com/oraskdev/eshkol/pull/494",
+  "ci": "https://github.com/oraskdev/eshkol/actions/runs/49143894732/job/151174949930",
+  "live": {
+    "time": "2026-12-13T18:13:59.137213+00:00",
+    "public": {
+      "/": {
+        "status": 200,
+        "selfCanonical": true,
+        "play": false,
+        "noindex": false
+      },
+      "/parents": {
+        "status": 200,
+        "selfCanonical": true,
+        "play": false,
+        "noindex": false
+      },
+      "/parents/gan-hova": {
+        "status": 404,
+        "selfCanonical": false,
+        "play": false,
+        "noindex": true
+      },
+      "/parents/gan-trom-hova": {
+        "status": 404,
+        "selfCanonical": false,
+        "play": false,
+        "noindex": true
+      },
+      "/parents/kita-alef": {
+        "status": 404,
+        "selfCanonical": false,
+        "play": false,
+        "noindex": true
+      },
+      "/parents/kita-bet": {
+        "status": 404,
+        "selfCanonical": false,
+        "play": false,
+        "noindex": true
+      },
+      "/parents/kita-gimel": {
+        "status": 404,
+        "selfCanonical": false,
+        "play": false,
+        "noindex": true
+      },
+      "/worksheets/grades/2/math": {
+        "status": 200,
+        "selfCanonical": true,
+        "play": false,
+        "noindex": false
+      },
+      "/worksheets/grades/2/hebrew": {
+        "status": 200,
+        "selfCanonical": true,
+        "play": false,
+        "noindex": false
+      },
+      "/worksheets/grades/3/math": {
+        "status": 200,
+        "selfCanonical": true,
+        "play": false,
+        "noindex": false
+      },
+      "/worksheets/grades/3/hebrew": {
+        "status": 200,
+        "selfCanonical": true,
+        "play": false,
+        "noindex": false
+      }
+    },
+    "guest": {
+      "/admin/analytics/search": {
+        "status": 307,
+        "robots": "noindex, nofollow, noarchive",
+        "cache": "private, no-store, max-age=0"
+      },
+      "/admin/growth": {
+        "status": 307,
+        "robots": "noindex, nofollow, noarchive",
+        "cache": "private, no-store, max-age=0"
+      },
+      "/admin/growth/export": {
+        "status": 307,
+        "robots": "noindex, nofollow, noarchive",
+        "cache": "private, no-store, max-age=0"
+      },
+      "/admin/growth/operations": {
+        "status": 307,
+        "robots": "noindex, nofollow, noarchive",
+        "cache": "private, no-store, max-age=0"
+      },
+      "/admin/growth/accounts/export": {
+        "status": 307,
+        "robots": "noindex, nofollow, noarchive",
+        "cache": "private, no-store, max-age=0"
+      }
+    },
+    "asOf": "2026-12-13T18:14:02.716Z",
+    "release": "63c26ee93e4a2a3fd12abeda298bddc5e61b3f3c",
+    "acceptanceCounts": {
+      "guides": 2238,
+      "lessons": 2030,
+      "worksheets": 5624,
+      "workedExercises": 2989,
+      "detailedExplanations": 1025,
+      "calendarAndInstitutionPages": 300,
+      "games": 31,
+      "toolsAndGames": 301,
+      "calendarPages": 300,
+      "institutions": 56,
+      "healthyNewsSources": 103,
+      "publicPagesExcludingNews": 10512,
+      "reviewedIntents": 824,
+      "reviewedPhrases": 4739
+    }
+  },
+  "deployment": {
+    "id": "dep-dcfbmq0u01pc73b65se0",
+    "sha": "464d5ae3736064fc58177429fe6768ddf4e1ad35",
+    "at": "2026-12-13T15:36:09.410289732Z",
+    "status": "build_failed",
+    "message": "==> Build canceled: your workspace has run out of build pipeline minutes for the current billing period."
+  },
+  "sitemaps": [
+    {
+      "url": "https://kitaalef.com/sitemap.xml",
+      "result": "pass"
+    },
+    {
+      "url": "https://kitaalef.com/sitemaps/site.xml",
+      "entries": 25,
+      "result": "pass"
+    },
+    {
+      "url": "https://kitaalef.com/sitemaps/learning.xml",
+      "entries": 2031,
+      "result": "pass"
+    },
+    {
+      "url": "https://kitaalef.com/sitemaps/worksheets.xml",
+      "entries": 5728,
+      "result": "pass"
+    },
+    {
+      "url": "https://kitaalef.com/sitemaps/kindergarten.xml",
+      "entries": 402,
+      "result": "pass"
+    },
+    {
+      "url": "https://kitaalef.com/sitemaps/teachers.xml",
+      "entries": 7,
+      "result": "pass"
+    },
+    {
+      "url": "https://kitaalef.com/sitemaps/parents.xml",
+      "entries": 1,
+      "result": "pass"
+    },
+    {
+      "url": "https://kitaalef.com/sitemaps/students.xml",
+      "entries": 1,
+      "result": "pass"
+    },
+    {
+      "url": "https://kitaalef.com/sitemaps/exams.xml",
+      "entries": 2,
+      "result": "pass"
+    },
+    {
+      "url": "https://kitaalef.com/sitemaps/games.xml",
+      "entries": 32,
+      "result": "pass"
+    },
+    {
+      "url": "https://kitaalef.com/sitemaps/tools.xml",
+      "entries": 272,
+      "result": "pass"
+    },
+    {
+      "url": "https://kitaalef.com/sitemaps/calendar.xml",
+      "entries": 301,
+      "result": "pass"
+    },
+    {
+      "url": "https://kitaalef.com/sitemaps/magazine.xml",
+      "entries": 2248,
+      "result": "pass"
+    },
+    {
+      "url": "https://kitaalef.com/sitemaps/news.xml",
+      "entries": 4,
+      "result": "pass"
+    },
+    {
+      "url": "https://kitaalef.com/sitemaps/recent-news.xml",
+      "entries": 1,
+      "result": "pass"
+    },
+    {
+      "url": "https://kitaalef.com/sitemaps/languages.xml",
+      "entries": 6,
+      "result": "pass"
+    }
+  ],
+  "publicNewsRssIsraelDates": [
+    "2026-12-13",
+    "2026-12-11",
+    "2026-12-04",
+    "2026-12-03"
+  ],
+  "coverage": {
+    "checkedUTC": "2026-12-13T18:13:59.030374+00:00",
+    "origin": "https://kitaalef.com",
+    "policy": "age-matched-source-v1",
+    "target": 10,
+    "uniqueWorksheets": 5624,
+    "total": 2548,
+    "passed": 1244,
+    "below": 1304,
+    "empty": 355,
+    "allLevelUnionsChecked": 637,
+    "allLevelUnionsAtMinimum": 335,
+    "eligiblePairCount": 637
+  },
+  "qa": {
+    "tests": 1341,
+    "suites": 104,
+    "checks": {
+      "journeys": {
+        "widths": [
+          320,
+          390,
+          430,
+          768,
+          1440
+        ],
+        "exercisesPlayed": 150,
+        "retries": 150,
+        "scopedAxeFindings": 0
+      },
+      "regression": {
+        "widths": [
+          320,
+          390,
+          430,
+          768,
+          1440
+        ],
+        "exercisesPlayed": 225,
+        "retries": 225,
+        "scopedAxeFindings": 0
+      },
+      "standalone": {
+        "widths": [
+          320,
+          768,
+          1440
+        ],
+        "exercisesPlayed": 90,
+        "retries": 90,
+        "scopedAxeFindings": 0
+      }
+    },
+    "localAuthFixture": {
+      "guest": {
+        "page": 307,
+        "csv": 307,
+        "cache": "private, no-store, max-age=0",
+        "csvCache": "private, no-store, max-age=0",
+        "robots": "noindex, nofollow, noarchive",
+        "ga": false,
+        "search": 307,
+        "providerUnavailable": false
+      },
+      "admin": {
+        "page": 404,
+        "csv": 403,
+        "cache": "private, no-store, max-age=0",
+        "csvCache": "private, no-store, max-age=0",
+        "robots": "noindex, nofollow, noarchive",
+        "ga": false,
+        "search": 200,
+        "providerUnavailable": false
+      },
+      "national": {
+        "page": 200,
+        "csv": 200,
+        "cache": "private, no-store, max-age=0",
+        "csvCache": "private, no-store, max-age=0",
+        "robots": "noindex, nofollow, noarchive",
+        "ga": true,
+        "search": 200,
+        "providerUnavailable": true,
+        "newsFixture": {
+          "count": 2,
+          "totalDaysMet": 2,
+          "shortfall": 37,
+          "widths": [
+            320,
+            390,
+            430,
+            768,
+            1440
+          ]
+        }
+      }
+    },
+    "printPages": [
+      1,
+      1
+    ],
+    "independentAnswerChecks": 30,
+    "liveExerciseCredit": 0
+  }
+}

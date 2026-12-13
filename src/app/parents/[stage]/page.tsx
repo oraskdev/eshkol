@@ -10,6 +10,7 @@ import { getPublication, publicDate } from "@/lib/editorial/read";
 import { GradePlay } from "./GradePlay";
 import { firstGradeTracks } from "@/lib/learning/first-grade-play";
 import { secondGradeTracks, thirdGradeTracks } from "@/lib/learning/family-practice";
+import { preschoolGames } from "@/lib/learning/preschool-play";
 import { Checklist } from "./Checklist";
 
 const games = { "1": firstGradeTracks, "2": secondGradeTracks, "3": thirdGradeTracks };
@@ -29,6 +30,8 @@ export async function generateMetadata({ params }: Props) {
 
 export default async function Page({ params }: Props) {
   const entry = await resolveStage(params);
+  const tracks = entry.grade ? games[entry.grade]
+    : entry.slug === "gan-hova" || entry.slug === "gan-trom-hova" ? preschoolGames[entry.slug] : undefined;
   const now = new Date();
   const [guide, news] = await Promise.all([
     getPublication("magazine", entry.edition).catch(() => undefined),
@@ -59,18 +62,18 @@ export default async function Page({ params }: Props) {
         <nav className="familyTrail" aria-label="נתיב ניווט">
           <Link href="/">בית</Link> / <Link href="/parents">הורים</Link> / {entry.label}
         </nav>
-        <header className={entry.grade ? "familyPlayHeader" : undefined}>
+        <header className={tracks ? "familyPlayHeader" : undefined}>
           <div>
             <h1>{entry.title}</h1>
             <p>{entry.intro}</p>
             <div className="familyActions">
-              {entry.grade && <a href="#play">למשחקים</a>}
+              {tracks && <a href="#play">למשחקים</a>}
               <a href="#try">{entry.grade ? "לתרגול המשותף" : "לפעילות"}</a>
               <a href="#list">לרשימת הבדיקה</a>
               {entry.grade && <Link href={"/worksheets/grades/" + entry.grade}>דפי עבודה ל{entry.label}</Link>}
             </div>
           </div>
-          {entry.grade ? <GradePlay key={entry.slug} label={entry.label} grade={entry.grade} tracks={games[entry.grade]} /> : <img src={"/home/" + entry.image + ".webp"} width="420" height="320" alt="" />}
+          {tracks ? <GradePlay key={entry.slug} label={entry.label} grade={entry.grade} tracks={tracks} /> : <img src={"/home/" + entry.image + ".webp"} width="420" height="320" alt="" />}
         </header>
         {entry.grade && (
           <nav className="familyActions" aria-label={"תרגול נוסף ל" + entry.label}>

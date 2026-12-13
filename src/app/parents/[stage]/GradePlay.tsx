@@ -23,7 +23,13 @@ function Diagram({ model }: { model: NonNullable<Track["rounds"][number]["diagra
   );
 }
 
-export function GradePlay({ grade, label, tracks }: { grade: string; label: string; tracks: Track[] }) {
+const shapeNames = new Map([["●","עיגול"],["▲","משולש"],["■","ריבוע"],["?","סימן שאלה"]]);
+
+function Shape({ symbol }: { symbol: string }) {
+  return <span className={styles.shape} aria-hidden="true" data-shape={symbol}>{symbol}</span>;
+}
+
+export function GradePlay({ grade, label, tracks }: { grade?: string; label: string; tracks: Track[] }) {
   // Don't accept taps until the click handlers can respond.
   const [ready, setReady] = useState(false);
   useEffect(() => setReady(true), []);
@@ -45,6 +51,7 @@ export function GradePlay({ grade, label, tracks }: { grade: string; label: stri
   return (
     <section className={styles.play} id="play" aria-label={"משחקים ל" + label}>
       <noscript>למשחק הפעילו JavaScript או עברו <a href="#try">לתרגול המשותף</a>.</noscript>
+      {!grade && <p className={styles.read}>למבוגרים · הקריאו את השאלה ואת האפשרויות. תנו לילדים להצביע ולבחור.</p>}
       <div className={styles.row} role="group" aria-label="בחירת משחק">
         {tracks.map((item, i) => (
           <button type="button" disabled={!ready} key={item.name} aria-pressed={i === track}
@@ -54,6 +61,10 @@ export function GradePlay({ grade, label, tracks }: { grade: string; label: stri
       <div aria-live="polite" aria-atomic="true">
         <span>{name} · שאלה {index + 1} מתוך {rounds.length}</span>
         <h2 id="challenge" ref={question} tabIndex={-1}>{round.prompt}</h2>
+        {round.shapes && <div className={styles.ribbon} dir="rtl" role="img"
+          aria-label={"מימין לשמאל: " + Array.from(round.shapes, s => shapeNames.get(s)).join(", ")}>
+          {Array.from(round.shapes, (s, i) => <Shape key={i} symbol={s} />)}
+        </div>}
         {round.diagram && <Diagram model={round.diagram} />}
         {dots > 0 && <div dir="ltr" className={styles.frame} role="img"
           aria-label={Array.from({ length: 10 }, (_, i) => i < dots ? "מלא" : "ריק").join(", ")}>
@@ -62,20 +73,21 @@ export function GradePlay({ grade, label, tracks }: { grade: string; label: stri
       </div>
       <div className={styles.answers} role="group" aria-labelledby="challenge">
         {round.options.map(option => (
-          <button type="button" disabled={!ready} key={option} aria-disabled={solved}
+          <button type="button" disabled={!ready} key={option} aria-disabled={solved} aria-label={shapeNames.get(option)}
             data-result={option === pick ? (solved ? "right" : "retry") : undefined}
-            onClick={() => { if (!solved) setPick(option); }}>{option}</button>
+            onClick={() => { if (!solved) setPick(option); }}>{shapeNames.has(option) ? <Shape symbol={option} /> : option}</button>
         ))}
       </div>
       <div role="status" aria-atomic="true">
-        {pick && <p>{solved ? "נָכוֹן! " + round.why : pick + " — נְנַסֶּה שׁוּב. " + round.hint}</p>}
+        {pick && <p>{solved ? "נָכוֹן! " + round.why : (shapeNames.get(pick) ?? pick) + " — נְנַסֶּה שׁוּב. " + round.hint}</p>}
         {solved && last && <strong>סיימתם את כל חמש השאלות!</strong>}
       </div>
       {solved && <div className={styles.more}>
         <button type="button" onClick={() => start(track, last ? 0 : index + 1)}>
           {last ? "לשחק שוב" : "לשאלה הבאה"}
         </button>
-        {last && <Link href={"/worksheets/grades/" + grade + "/" + subject}>
+        {last && !grade && <a href="#try">לפעילות בלי מסך</a>}
+        {last && grade && <Link href={"/worksheets/grades/" + grade + "/" + subject}>
           {subject === "math" ? "לדפי עבודה בחשבון" : "לדפי עבודה בעברית"}
         </Link>}
       </div>}

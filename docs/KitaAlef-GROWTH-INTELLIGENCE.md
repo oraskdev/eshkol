@@ -1,5 +1,7 @@
 # KitaAlef Growth Intelligence — implementation and acceptance
 
+[Kindergarten games and news delivery](KitaAlef-PRESCHOOL-NEWS-2026-12-13.md) adds 30 Hebrew questions and seven completed Israel dates to the national news report. Both changes await deployment. Live totals are unchanged.
+
 [Grade 5 map grids](KitaAlef-GRADE-FIVE-MAP-GRID-2026-12-13.md) adds ten locally verified investigations. Grade 6 volume and Grade 9 probability also await deployment. All thirty are excluded from live totals.
 
 [Stock market for children](KitaAlef-KIDS-MARKET-2026-12-13.md) has two illustrated lessons in each of four languages. All eight pages await rollout. No increase to public totals.

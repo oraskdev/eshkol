@@ -17,3 +17,33 @@ export function newsDay(now: Date) {
     publishedAt: { gte: midnight(label), lt: midnight(label + 24 * hour) },
   };
 }
+
+// Seven completed civil days plus today so far. Only timestamps leave the DB.
+export function publicationWindow(now: Date) {
+  const firstDay = +israelDate(now) - 7 * 24 * hour;
+  return {
+    channel: "news",
+    status: "PUBLISHED",
+    publishedAt: { gte: midnight(firstDay), lte: now },
+  };
+}
+
+export function publicationPace(now: Date, rows: { publishedAt: Date | null }[]) {
+  const { gte } = publicationWindow(now).publishedAt;
+  const label = +israelDate(now);
+  const days = Array.from({ length: 8 }, (_, i) => ({
+    date: new Date(label - i * 24 * hour).toISOString().slice(0, 10),
+    count: 0,
+  }));
+  for (const { publishedAt } of rows) {
+    if (!publishedAt || publishedAt < gte || publishedAt > now) continue;
+    const index = (label - +israelDate(publishedAt)) / (24 * hour);
+    days[index].count++;
+  }
+  const [today, ...completed] = days;
+  return {
+    today, completed,
+    met: completed.filter(day => day.count >= dailyNewsTarget).length,
+    shortfall: completed.reduce((sum, d) => sum + Math.max(0, dailyNewsTarget - d.count), 0),
+  };
+}
