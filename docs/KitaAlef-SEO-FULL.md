@@ -1,5 +1,9 @@
 # KitaAlef · Production, content and SEO acceptance
 
+## חשבון וקריאת נתונים לכיתה ד׳
+
+עשרה דפים חדשים וארבעים פתרונות נבדקו בכל ארבע הרמות. [דוח וקבלות](KitaAlef-GRADE-FOUR-PICTOGRAMS-2026-12-13.md)
+
 ## חגים ומועדים לכיתה ד׳
 
 דף חדש ותשעה דפים קיימים עברו אימות בכל ארבע הרמות. [דוח וקבלות](KitaAlef-GRADE-FOUR-HOLIDAYS-2026-12-12.md)

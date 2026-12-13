@@ -1,7 +1,7 @@
 {
   "specification": "Master Completion, Growth Intelligence & Autonomous Operations, sections 1–26",
-  "verifiedAt": "2026-12-13T03:31:28.397Z",
-  "verifiedRelease": "e24e77d922a140909077fb4fd98605b3a7cb2fcb",
+  "verifiedAt": "2026-12-13T04:52:14.313629+00:00",
+  "verifiedRelease": "c64736f7f77c85984780e83b8a95adc0832e8d80",
   "worksheetsAutomation": "Automation_e58f29f628588191a7618304ed85e1d5",
   "growthAutomation": "Automation_129a876ce01081918ed3114a92204970",
   "terms": "Coverage pairs without age-matched primary evidence are tracked separately. Public URLs, distinct worked prompts, explanation sections, computer capabilities and provider index membership are different measurements.",
@@ -165,17 +165,17 @@
       "section": "10",
       "requirement": "Worksheet coverage",
       "target": 2548,
-      "verifiedProductionCount": 1232,
-      "remaining": 1316,
-      "qualityVerification": "Catalogue thresholds reached in 1,232 of 2,548 eligible cells. Print acceptance and cohort audits remain with the worksheet automation.",
+      "verifiedProductionCount": 1236,
+      "remaining": 1312,
+      "qualityVerification": "Catalogue thresholds reached in 1,236 of 2,548 eligible cells. All 637 URL unions matched. Individual acceptance remains in progress.",
       "dependencies": "age-matched-source-v1 production API",
       "status": "in_progress",
-      "productionEvidence": "content/completion/preschool-geometry-34-live.json",
+      "productionEvidence": "content/completion/grade-four-pictograms-live.json",
       "nextAction": "Continue exact age/subject batches through hourly worksheet track.",
-      "lastCheckedAt": "2026-12-13T03:31:28.397Z",
-      "inventoryEvidence": "content/completion/image-sizing-live.json",
+      "lastCheckedAt": "2026-12-13T04:52:14.313629+00:00",
+      "inventoryEvidence": "content/completion/grade-four-pictograms-live.json",
       "preschoolAudit": {
-        "evidence": "content/completion/campus-planning-live.json",
+        "evidence": "content/completion/grade-four-pictograms-live.json",
         "decision": "Retain the service denominator. Require cohort evidence for general preschool entries before acceptance.",
         "thresholdChanges": [
           {
@@ -209,9 +209,9 @@
         ],
         "excludingGeneral": {
           "total": 2548,
-          "satisfied": 1212,
-          "remaining": 1336,
-          "empty": 391
+          "satisfied": 1232,
+          "remaining": 1316,
+          "empty": 382
         }
       }
     },
@@ -221,12 +221,12 @@
       "target": "Every printable receives a usable preview, tasks and verified solutions",
       "verifiedProductionCount": null,
       "remaining": "Open until item-level acceptance",
-      "qualityVerification": "Three published lessons have working first-page previews, enlarged display, verified QR downloads and contextual action gates. Private reporting ranks observed preview errors and enlargement events separately.",
+      "qualityVerification": "Verified ten Grade 4 pictogram previews, signed originals, forty prompts and solutions, and twenty QR footers. Rechecked URLs and answer content for one hundred earlier worksheets. National acceptance is incomplete.",
       "dependencies": "Protected QA sessions and print receipts",
       "status": "in_progress",
-      "productionEvidence": "docs/evidence/KitaAlef-measurement-previews.zip",
-      "nextAction": "Identify and repair specific preview failures as consenting reports become available.",
-      "lastCheckedAt": "2026-12-05T02:25:40.884104+00:00"
+      "productionEvidence": "content/completion/grade-four-pictograms-live.json",
+      "nextAction": "Review the next eligible cohort, including individual print checks and worked answers.",
+      "lastCheckedAt": "2026-12-13T04:52:14.313629+00:00"
     },
     {
       "section": "12",
@@ -503,14 +503,14 @@
     },
     "worksheets": {
       "target": 5000,
-      "verifiedProductionCount": 5594,
+      "verifiedProductionCount": 5604,
       "remaining": 0,
-      "qualityVerification": "Resource-level acceptance receipts and live catalogue; further review tracked separately",
+      "qualityVerification": "Catalogue count from the canonical sitemap and coverage API. Ten new printables passed item review. National review continues.",
       "dependencies": "Verified educational resources",
       "status": "met",
-      "productionEvidence": "content/completion/image-sizing-live.json",
+      "productionEvidence": "content/completion/grade-four-pictograms-live.json",
       "nextAction": "Verify current production and complete remaining educational scope",
-      "lastCheckedAt": "2026-12-13T03:31:28.397Z"
+      "lastCheckedAt": "2026-12-13T04:52:14.313629+00:00"
     },
     "toolsAndGames": {
       "target": 300,
@@ -2102,5 +2102,35 @@
     "addedWorkedExplanations": 2,
     "liveGA4Confirmed": false,
     "liveSuperAdminConfirmed": false
+  },
+  "gradeFourPictogramsVerification": {
+    "receipt": "grade-four-pictograms-live.json",
+    "release": "c64736f7f77c85984780e83b8a95adc0832e8d80",
+    "checkedUTC": "2026-12-13T04:52:14.313629+00:00",
+    "newVerifiedWorksheets": 10,
+    "verifiedWorksheetTasks": 40,
+    "eligibleCoverage": {
+      "total": 2548,
+      "satisfied": 1236,
+      "remaining": 1312,
+      "empty": 355
+    },
+    "catalogueCounts": {
+      "guides": 2238,
+      "lessons": 2030,
+      "worksheets": 5604,
+      "workedExercises": 2637,
+      "detailedExplanations": 1025,
+      "calendarAndInstitutionPages": 300,
+      "games": 31,
+      "toolsAndGames": 301,
+      "calendarPages": 300,
+      "institutions": 56,
+      "healthyNewsSources": 103,
+      "publicPagesExcludingNews": 10492,
+      "reviewedIntents": 824,
+      "reviewedPhrases": 4739
+    },
+    "distinctPublicCanonicals": 11033
   }
 }

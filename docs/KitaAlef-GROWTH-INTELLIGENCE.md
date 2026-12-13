@@ -1,5 +1,7 @@
 # KitaAlef Growth Intelligence — implementation and acceptance
 
+[Grade four pictograms](KitaAlef-GRADE-FOUR-PICTOGRAMS-2026-12-13.md) adds ten verified Hebrew printables and forty solved tasks. Four earlier grade-range URLs remain visible.
+
 [Grade four holidays](KitaAlef-GRADE-FOUR-HOLIDAYS-2026-12-12.md) adds one standalone printable with four tasks. All nine existing sheets were checked with the new one.
 
 [Grade three length measurement](KitaAlef-GRADE-THREE-MEASUREMENT-2026-12-12.md) adds ten verified standalone printables and forty solved tasks. Catalogue thresholds still need individual print review elsewhere.
