@@ -233,7 +233,24 @@ export async function worksheetPDF(
         align,
       });
       nextRow = pdf.y + 7;
-      const width = 495 / table.headers.length,
+      // Keep the blank student grid beside its data. Both axes count from
+      // the top left, independent of the reading direction of the table.
+      const grid = table.mapGrid;
+      const tableTop = nextRow;
+      if (grid) {
+        const left = 62, side = 120, step = side / grid;
+        pdf.save().fontSize(10).fillColor("#182244").lineWidth(0.7);
+        for (let i = 0; i <= grid; i++) {
+          const x = left + i * step, y = tableTop + i * step;
+          pdf.moveTo(x, tableTop).lineTo(x, tableTop + side).stroke("#718296");
+          pdf.moveTo(left, y).lineTo(left + side, y).stroke("#718296");
+          const label = { width: 12, align: "center" as const, lineBreak: false };
+          pdf.text(String(i), x - 6, tableTop - 14, label);
+          pdf.text(String(i), left - 14, y - 6, label);
+        }
+        pdf.restore();
+      }
+      const width = (grid ? 340 : 495) / table.headers.length,
         height = 25;
       for (const [index, row] of [table.headers, ...table.rows].entries()) {
         for (const [col, value] of row.entries()) {
@@ -251,6 +268,7 @@ export async function worksheetPDF(
         }
         nextRow += height;
       }
+      if (grid) nextRow = Math.max(nextRow, tableTop + 120);
       nextRow += 14;
     }
     const trails =
