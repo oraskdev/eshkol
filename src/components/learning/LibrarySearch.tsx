@@ -1,3 +1,4 @@
+import { StatisticsPath } from "./StatisticsPath";
 import { notFound } from "next/navigation";
 import { resultPage } from "@/lib/learning/result-pages";
 import { ResultPages } from "./ResultPages";
@@ -153,6 +154,7 @@ export async function LibrarySearch({
         ))}
         <button>{t("חיפוש")}</button>
       </form>
+      {t.locale === "he" && current === 1 && !q.trim() && !keys.some(key=>value(key)) && <StatisticsPath />}
       <div id="results">
         {(q.trim() || keys.some((k) => value(k))) && (
           <p>
