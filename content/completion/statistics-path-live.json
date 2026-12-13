@@ -1,0 +1,530 @@
+{
+  "asOf": "2026-12-13T01:25:08.420Z",
+  "previousRelease": "9ff083b3393b69120004749b3dfe4719030232a6",
+  "render": {
+    "id": "dep-dceuv6rbc2fs73cjdu3g",
+    "status": "live",
+    "release": "27b84edbd37f9cd4ebff14539d0697902d3ed735",
+    "finishedAt": "2026-12-13T01:24:06.739252Z"
+  },
+  "source": "77f422192b5718a8339d89d4a3ad249ab11d3f44",
+  "handoff": "https://github.com/oraskdev/eshkol/pull/449",
+  "production": "https://github.com/oraskdev/eshkol/pull/450",
+  "hostedChecks": [
+    "https://github.com/oraskdev/eshkol/actions/runs/49048054060/job/150870153544",
+    "https://github.com/oraskdev/eshkol/actions/runs/49049295650/job/150874201634"
+  ],
+  "localTests": 1263,
+  "localTypecheck": true,
+  "isolatedAuthAndFixture": {
+    "guest": {
+      "page": 307,
+      "csv": 307,
+      "cache": "private, no-store, max-age=0",
+      "csvCache": "private, no-store, max-age=0",
+      "robots": "noindex, nofollow, noarchive",
+      "ga": false
+    },
+    "admin": {
+      "page": 404,
+      "csv": 403,
+      "cache": "no-store",
+      "csvCache": "private, no-store, max-age=0",
+      "robots": "noindex, nofollow, noarchive",
+      "ga": false
+    },
+    "national": {
+      "page": 200,
+      "csv": 200,
+      "cache": "no-store",
+      "csvCache": "private, no-store, max-age=0",
+      "robots": "noindex, nofollow, noarchive",
+      "ga": true
+    },
+    "newsAge": true,
+    "sectionChecks": true,
+    "widths": [
+      320,
+      390,
+      430,
+      768,
+      1440
+    ],
+    "fresh": true,
+    "unavailable": true,
+    "none": true,
+    "pageErrors": []
+  },
+  "liveGuest": [
+    {
+      "path": "/admin/growth",
+      "status": 307,
+      "cache": "private, no-store, max-age=0",
+      "robots": "noindex, nofollow, noarchive"
+    },
+    {
+      "path": "/admin/growth/export",
+      "status": 307,
+      "cache": "private, no-store, max-age=0",
+      "robots": "noindex, nofollow, noarchive"
+    }
+  ],
+  "publicLessons": [
+    {
+      "url": "https://kitaalef.com/learn/mean-absolute-distance",
+      "canonical": true,
+      "crawlAllowed": true,
+      "questions": 12
+    },
+    {
+      "url": "https://kitaalef.com/learn/compare-means-by-spread",
+      "canonical": true,
+      "crawlAllowed": true,
+      "questions": 12
+    }
+  ],
+  "lessonViewportChecks": [
+    {
+      "slug": "mean-absolute-distance",
+      "width": 320,
+      "overflow": 0,
+      "keyboard": true,
+      "reset": true,
+      "path": true
+    },
+    {
+      "slug": "mean-absolute-distance",
+      "width": 390,
+      "overflow": 0,
+      "keyboard": true,
+      "reset": true,
+      "axe": [],
+      "path": true
+    },
+    {
+      "slug": "mean-absolute-distance",
+      "width": 430,
+      "overflow": 0,
+      "keyboard": true,
+      "reset": true,
+      "path": true
+    },
+    {
+      "slug": "mean-absolute-distance",
+      "width": 768,
+      "overflow": 0,
+      "keyboard": true,
+      "reset": true,
+      "path": true
+    },
+    {
+      "slug": "mean-absolute-distance",
+      "width": 1440,
+      "overflow": 0,
+      "keyboard": true,
+      "reset": true,
+      "path": true
+    },
+    {
+      "slug": "compare-means-by-spread",
+      "width": 320,
+      "overflow": 0,
+      "keyboard": true,
+      "reset": true,
+      "path": true
+    },
+    {
+      "slug": "compare-means-by-spread",
+      "width": 390,
+      "overflow": 0,
+      "keyboard": true,
+      "reset": true,
+      "axe": [],
+      "path": true
+    },
+    {
+      "slug": "compare-means-by-spread",
+      "width": 430,
+      "overflow": 0,
+      "keyboard": true,
+      "reset": true,
+      "path": true
+    },
+    {
+      "slug": "compare-means-by-spread",
+      "width": 768,
+      "overflow": 0,
+      "keyboard": true,
+      "reset": true,
+      "path": true
+    },
+    {
+      "slug": "compare-means-by-spread",
+      "width": 1440,
+      "overflow": 0,
+      "keyboard": true,
+      "reset": true,
+      "path": true
+    }
+  ],
+  "protectedLessonChecks": [
+    {
+      "slug": "mean-absolute-distance",
+      "tasks": 12,
+      "pages": 8,
+      "qr": [
+        {
+          "page": 1,
+          "url": "https://kitaalef.com/learn/mean-absolute-distance"
+        },
+        {
+          "page": 2,
+          "url": "https://kitaalef.com/learn/mean-absolute-distance"
+        },
+        {
+          "page": 3,
+          "url": "https://kitaalef.com/learn/mean-absolute-distance"
+        },
+        {
+          "page": 4,
+          "url": "https://kitaalef.com/learn/mean-absolute-distance"
+        },
+        {
+          "page": 5,
+          "url": "https://kitaalef.com/learn/mean-absolute-distance"
+        },
+        {
+          "page": 6,
+          "url": "https://kitaalef.com/learn/mean-absolute-distance"
+        },
+        {
+          "page": 7,
+          "url": "https://kitaalef.com/learn/mean-absolute-distance"
+        },
+        {
+          "page": 8,
+          "url": "https://kitaalef.com/learn/mean-absolute-distance"
+        }
+      ],
+      "sha256": "e8109d1c53b86096b5e9a407dfcc68fb195dc3bed76a34798bbc03cd162db94b",
+      "previewSHA256": "3142cd78875443d17d3a6259b790953b973ab9bd1f1e052b2bf6cf2caf6353a6",
+      "previewDifference": 0.81,
+      "watermarks": 8,
+      "quiz": true,
+      "guest": 401,
+      "otherAccount": 403
+    },
+    {
+      "slug": "compare-means-by-spread",
+      "tasks": 12,
+      "pages": 8,
+      "qr": [
+        {
+          "page": 1,
+          "url": "https://kitaalef.com/learn/compare-means-by-spread"
+        },
+        {
+          "page": 2,
+          "url": "https://kitaalef.com/learn/compare-means-by-spread"
+        },
+        {
+          "page": 3,
+          "url": "https://kitaalef.com/learn/compare-means-by-spread"
+        },
+        {
+          "page": 4,
+          "url": "https://kitaalef.com/learn/compare-means-by-spread"
+        },
+        {
+          "page": 5,
+          "url": "https://kitaalef.com/learn/compare-means-by-spread"
+        },
+        {
+          "page": 6,
+          "url": "https://kitaalef.com/learn/compare-means-by-spread"
+        },
+        {
+          "page": 7,
+          "url": "https://kitaalef.com/learn/compare-means-by-spread"
+        },
+        {
+          "page": 8,
+          "url": "https://kitaalef.com/learn/compare-means-by-spread"
+        }
+      ],
+      "sha256": "fae5b6e211b10ae17ca6c926147a121746302fcc35c6ae522f7c2459800f3cd0",
+      "previewSHA256": "04f2058a894d8ba69e7890f2498f11feb583002cf34191b22176be6930305a3a",
+      "previewDifference": 0.932,
+      "watermarks": 8,
+      "quiz": true,
+      "guest": 401,
+      "otherAccount": 403
+    }
+  ],
+  "sitemaps": [
+    {
+      "url": "https://kitaalef.com/sitemap.xml",
+      "result": "pass"
+    },
+    {
+      "url": "https://kitaalef.com/sitemaps/site.xml",
+      "entries": 25,
+      "result": "pass"
+    },
+    {
+      "url": "https://kitaalef.com/sitemaps/learning.xml",
+      "entries": 2031,
+      "result": "pass"
+    },
+    {
+      "url": "https://kitaalef.com/sitemaps/worksheets.xml",
+      "entries": 5698,
+      "result": "pass"
+    },
+    {
+      "url": "https://kitaalef.com/sitemaps/kindergarten.xml",
+      "entries": 402,
+      "result": "pass"
+    },
+    {
+      "url": "https://kitaalef.com/sitemaps/teachers.xml",
+      "entries": 7,
+      "result": "pass"
+    },
+    {
+      "url": "https://kitaalef.com/sitemaps/parents.xml",
+      "entries": 1,
+      "result": "pass"
+    },
+    {
+      "url": "https://kitaalef.com/sitemaps/students.xml",
+      "entries": 1,
+      "result": "pass"
+    },
+    {
+      "url": "https://kitaalef.com/sitemaps/exams.xml",
+      "entries": 2,
+      "result": "pass"
+    },
+    {
+      "url": "https://kitaalef.com/sitemaps/games.xml",
+      "entries": 32,
+      "result": "pass"
+    },
+    {
+      "url": "https://kitaalef.com/sitemaps/tools.xml",
+      "entries": 272,
+      "result": "pass"
+    },
+    {
+      "url": "https://kitaalef.com/sitemaps/calendar.xml",
+      "entries": 301,
+      "result": "pass"
+    },
+    {
+      "url": "https://kitaalef.com/sitemaps/magazine.xml",
+      "entries": 2247,
+      "result": "pass"
+    },
+    {
+      "url": "https://kitaalef.com/sitemaps/news.xml",
+      "entries": 4,
+      "result": "pass"
+    },
+    {
+      "url": "https://kitaalef.com/sitemaps/recent-news.xml",
+      "entries": 2,
+      "result": "pass"
+    },
+    {
+      "url": "https://kitaalef.com/sitemaps/languages.xml",
+      "entries": 6,
+      "result": "pass"
+    }
+  ],
+  "eligibleInventory": {
+    "eligibleCoverage": {
+      "total": 2548,
+      "satisfied": 1232,
+      "remaining": 1316,
+      "empty": 355
+    },
+    "eligiblePairs": 637,
+    "policy": "age-matched-source-v1"
+  },
+  "counts": {
+    "guides": 2238,
+    "lessons": 2030,
+    "worksheets": 5594,
+    "workedExercises": 2577,
+    "detailedExplanations": 1022,
+    "calendarAndInstitutionPages": 300,
+    "games": 31,
+    "toolsAndGames": 301,
+    "calendarPages": 300,
+    "institutions": 56,
+    "healthyNewsSources": 105,
+    "publicPagesExcludingNews": 10482,
+    "reviewedIntents": 824,
+    "reviewedPhrases": 4739
+  },
+  "distinctPublicCanonicals": 11023,
+  "newsFeed": {
+    "items": 4,
+    "latest": "2026-12-13T00:28:32+00:00"
+  },
+  "non200ProgressPolls": [
+    "2026-12-13T01:21:43Z 502",
+    "2026-12-13T01:21:59Z 502",
+    "2026-12-13T01:22:16Z 502",
+    "2026-12-13T01:22:32Z 502",
+    "2026-12-13T01:22:48Z 502",
+    "2026-12-13T01:23:04Z 502",
+    "2026-12-13T01:23:21Z 502",
+    "2026-12-13T01:23:37Z 502",
+    "2026-12-13T01:23:53Z 502",
+    "2026-12-13T01:24:09Z 502"
+  ],
+  "limitations": [
+    "Google, Bing and signed-in production admin outcomes are unconfirmed. Signed-in role checks used isolated fixtures.",
+    "QA learner downloads and quizzes used two existing test accounts. Exclude this activity from interpretation of traffic.",
+    "Do not infer indexed URLs or increased audience from sitemap or crawl checks.",
+    "No subscription, limit or network changes."
+  ],
+  "statisticsPath": {
+    "slugs": [
+      "/learn/simple-random-sample-lottery",
+      "/learn/sample-count-projection",
+      "/learn/repeated-sample-range",
+      "/learn/mean-from-frequency-table",
+      "/learn/median-from-frequency-table",
+      "/learn/mean-absolute-distance",
+      "/learn/compare-means-by-spread"
+    ],
+    "axe": [],
+    "opened": true,
+    "filtered": true,
+    "errors": []
+  },
+  "liveNavigation": [
+    {
+      "path": "/learn",
+      "links": [
+        "/learn/simple-random-sample-lottery",
+        "/learn/sample-count-projection",
+        "/learn/repeated-sample-range",
+        "/learn/mean-from-frequency-table",
+        "/learn/median-from-frequency-table",
+        "/learn/mean-absolute-distance",
+        "/learn/compare-means-by-spread"
+      ],
+      "current": 0,
+      "nextStep": [
+        "/learn/simple-random-sample-lottery"
+      ]
+    },
+    {
+      "path": "/learn/simple-random-sample-lottery",
+      "links": [
+        "/learn/sample-count-projection",
+        "/learn/repeated-sample-range",
+        "/learn/mean-from-frequency-table",
+        "/learn/median-from-frequency-table",
+        "/learn/mean-absolute-distance",
+        "/learn/compare-means-by-spread"
+      ],
+      "current": 1,
+      "nextStep": [
+        "/learn/sample-count-projection"
+      ]
+    },
+    {
+      "path": "/learn/sample-count-projection",
+      "links": [
+        "/learn/simple-random-sample-lottery",
+        "/learn/repeated-sample-range",
+        "/learn/mean-from-frequency-table",
+        "/learn/median-from-frequency-table",
+        "/learn/mean-absolute-distance",
+        "/learn/compare-means-by-spread"
+      ],
+      "current": 1,
+      "nextStep": [
+        "/learn/repeated-sample-range"
+      ]
+    },
+    {
+      "path": "/learn/repeated-sample-range",
+      "links": [
+        "/learn/simple-random-sample-lottery",
+        "/learn/sample-count-projection",
+        "/learn/mean-from-frequency-table",
+        "/learn/median-from-frequency-table",
+        "/learn/mean-absolute-distance",
+        "/learn/compare-means-by-spread"
+      ],
+      "current": 1,
+      "nextStep": [
+        "/learn/mean-from-frequency-table"
+      ]
+    },
+    {
+      "path": "/learn/mean-from-frequency-table",
+      "links": [
+        "/learn/simple-random-sample-lottery",
+        "/learn/sample-count-projection",
+        "/learn/repeated-sample-range",
+        "/learn/median-from-frequency-table",
+        "/learn/mean-absolute-distance",
+        "/learn/compare-means-by-spread"
+      ],
+      "current": 1,
+      "nextStep": [
+        "/learn/median-from-frequency-table"
+      ]
+    },
+    {
+      "path": "/learn/median-from-frequency-table",
+      "links": [
+        "/learn/simple-random-sample-lottery",
+        "/learn/sample-count-projection",
+        "/learn/repeated-sample-range",
+        "/learn/mean-from-frequency-table",
+        "/learn/mean-absolute-distance",
+        "/learn/compare-means-by-spread"
+      ],
+      "current": 1,
+      "nextStep": [
+        "/learn/mean-absolute-distance"
+      ]
+    },
+    {
+      "path": "/learn/mean-absolute-distance",
+      "links": [
+        "/learn/simple-random-sample-lottery",
+        "/learn/sample-count-projection",
+        "/learn/repeated-sample-range",
+        "/learn/mean-from-frequency-table",
+        "/learn/median-from-frequency-table",
+        "/learn/compare-means-by-spread"
+      ],
+      "current": 1,
+      "nextStep": [
+        "/learn/compare-means-by-spread"
+      ]
+    },
+    {
+      "path": "/learn/compare-means-by-spread",
+      "links": [
+        "/learn/simple-random-sample-lottery",
+        "/learn/sample-count-projection",
+        "/learn/repeated-sample-range",
+        "/learn/mean-from-frequency-table",
+        "/learn/median-from-frequency-table",
+        "/learn/mean-absolute-distance"
+      ],
+      "current": 1,
+      "nextStep": []
+    }
+  ]
+}
