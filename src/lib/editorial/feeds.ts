@@ -52,6 +52,7 @@ export function sitemapGroup(path: string) {
   if (path.startsWith("/magazine/") && !allPublicPaths().includes(path))
     return "magazine";
   if (path === "/learn" || path.startsWith("/learn/")) return "learning";
+  if (path.startsWith("/parents/")) return "parents";
   if (path.startsWith("/calendars/")) return "calendar";
   if (path === "/coloring" || path.startsWith("/coloring/")) return "kindergarten";
   if (path.startsWith("/studio/")) return "teachers";

@@ -1,3 +1,4 @@
+import { FamilyLinks } from "@/components/learning/FamilyLinks";
 import { titleAttrs } from "@/lib/i18n/config";
 import Link from "next/link";
 import { SiteFrame } from "@/components/marketing/SiteFrame";
@@ -95,6 +96,7 @@ export async function Archive({
           </label>
           <button>{t("חיפוש")}</button>
         </form>
+        {t.locale === "he" && !q && !category && <FamilyLinks />}
         {overview
           ? Object.entries(categories).map(([key, [name]]) => {
               const recent = rows.filter((r) => r.category === key).slice(0, 3);

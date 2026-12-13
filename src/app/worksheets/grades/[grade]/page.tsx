@@ -60,6 +60,7 @@ export default async function Page({ params }: Props) {
             עם הכיתה.
           </p>
         </header>
+        {g.slug === "1" && <Link href="/parents/kita-alef">למשחקי אותיות, קריאה וחשבון לכיתה א׳</Link>}
         <nav className="grade-links" aria-label="דפי עבודה לפי מקצוע">
           {gradeSubjectPages()
             .filter((p) => p.grade.slug === g.slug)

@@ -1,3 +1,4 @@
+import { FamilyLinks } from "@/components/learning/FamilyLinks";
 import Link from "next/link";
 import { redirect } from "next/navigation";
 import { prisma } from "@/lib/db";
@@ -123,6 +124,7 @@ export default async function Home({
             </form>
             <nav className="paper-shortcuts" aria-label={t("קיצורי דרך ללמידה")}>
               <Link href="/games"><PortalIcon name="gamepad-2" />{t("משחקים")}</Link>
+              {hebrewContent && <Link href="/parents/kita-alef">{t("משחקים לכיתה א׳")}</Link>}
               <Link href="/coloring"><PortalIcon name="shapes" />{t("דפי צביעה לגן")}</Link>
               <Link href="/bagrut"><PortalIcon name="notebook-pen" />{t("בגרויות")}</Link>
               {t.locale === "he" && Date.now() < Date.parse("2026-12-14T00:00:00+02:00") && (
@@ -181,6 +183,7 @@ export default async function Home({
             ))}
           </div>
         </section>
+        {hebrewContent && <FamilyLinks />}
         <section className="home-block browse-band">
           <h2>{t("למידה לפי גיל ושכבה")}</h2>
           <div>
