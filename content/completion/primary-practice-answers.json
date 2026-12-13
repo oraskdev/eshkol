@@ -348,5 +348,205 @@
       "sha256": "a15c788773d1d1e211cef6c060134e69329ce5b05be850277b6cf95d94461d3d",
       "answer": "30 מטרים"
     }
+  ],
+  "halve-tens-and-ones-separately": [
+    {
+      "sha256": "fed8e0c9dfb53371d33de8208b9bcf527684f0b7abd354463a359819a6d85074",
+      "answer": "24 מדבקות"
+    },
+    {
+      "sha256": "111f27a0ce1ea426ff74df5a7dc657ed7a74b8d49e7db0ce10f09e18dab65ecc",
+      "answer": "18 כדורים"
+    },
+    {
+      "sha256": "b80f5e1735021c67b3615270ff6a365fca91b715980c5ab607923dcdcd60362b",
+      "answer": "37 סנטימטרים"
+    },
+    {
+      "sha256": "c5d447af409a80f08e927aad1bafe91070e21919f551c8a502f4e475c403a153",
+      "answer": "31 יחידות"
+    },
+    {
+      "sha256": "4957da0a8f759a255e03da77152bb4eb9520272c7fce15d3cd67436dc778ebf9",
+      "answer": "45 כרטיסים"
+    },
+    {
+      "sha256": "705f91d125dca0321db18abc86cfa81c1c36b7f3eaced9339a03c6c8f4a82734",
+      "answer": "24 כוסות"
+    },
+    {
+      "sha256": "0aac93c0fe5c5723afb5fcb898746cfd75333199b05d9db881de8fed9ff4f3a2",
+      "answer": "37 עמודים"
+    },
+    {
+      "sha256": "fec0103c0a60695e81553737f727adc66d36a237183113cc62f6caabbfa2d9f2",
+      "answer": "35 עפרונות"
+    },
+    {
+      "sha256": "a76462f483e8d494886be35fc139ece9bc5c24ccbd69d6003cf04eaf9e5c844e",
+      "answer": "27 צדפים"
+    },
+    {
+      "sha256": "4bf22f62e61609dfa3332a76bdc260ff573c25fd52705b92b0e89fc2e8ed314c",
+      "answer": "39 יחידות"
+    },
+    {
+      "sha256": "c1ec0311edb8560bd1c01e8ef958dbb36705d7ef3899fddacb3d27f848169bc5",
+      "answer": "46 קוביות"
+    },
+    {
+      "sha256": "1ac692ce10dbe65ee21823e7e14576437a9b84f0d448df9630864038256c002a",
+      "answer": "24 פרחים"
+    }
+  ],
+  "hundreds-regroup-as-tens": [
+    {
+      "sha256": "4dda38b25a9b8a4e0ddc3ce76912ff7a0db39383718c688ac0dd3ee19ce8e8ca",
+      "answer": "23 חבילות"
+    },
+    {
+      "sha256": "a565232428dbb70dd36d9c0e0d30923ebe9a4fc82eba8326ea881821d01a3773",
+      "answer": "470 קשיות"
+    },
+    {
+      "sha256": "7500dc55e7fc9ff354ca4f0a9be3ea434ceec4e08cf1b8d00526c7cc3d37f78e",
+      "answer": "50 קופסאות"
+    },
+    {
+      "sha256": "7ca4acfe77fc91c8bbc55995feee29f82b5d566b0fea523fbfa807a8cf11562d",
+      "answer": "16 מקלות"
+    },
+    {
+      "sha256": "7a9f6b7963dbf66cb2fd75a2663ab50f0172ebed3950bfce8d7fea7d9014113c",
+      "answer": "78 עשרות"
+    },
+    {
+      "sha256": "2774084224671bc906815884207de21dcb14cd3a016bd21a803238a87e9039ee",
+      "answer": "350 שקלים"
+    },
+    {
+      "sha256": "d2ec7395d27d0b484f4d69d26c8f691d55d5ba459f30c4c6aa2f864428e949c6",
+      "answer": "5 חרוזים"
+    },
+    {
+      "sha256": "25718073fc199fbdc0793b09bfa9e80412cb90841a6f77725e8ecd62fd0ddf1f",
+      "answer": "6 חבילות"
+    },
+    {
+      "sha256": "c3dc308043c468c57e34366f2b6630ac80c1ca21a3e753094d6fad00f97fd179",
+      "answer": "408 כרטיסים"
+    },
+    {
+      "sha256": "e2fc17a1978595c6bd25669b08358ba0d11349d957e3d6b2d749eb5f9d525b1b",
+      "answer": "654 יחידות"
+    },
+    {
+      "sha256": "66f484f04a9c67bcd92dac7d19031ac871c0ac4b777d6c07016e3531f233ee0d",
+      "answer": "13 מקלות"
+    },
+    {
+      "sha256": "d4dd68898155778b5ad691f0124bb528c69d0be568730380c84bb6384848d3ca",
+      "answer": "4 חבילות"
+    }
+  ],
+  "double-one-halve-other": [
+    {
+      "sha256": "cdb30aac2bf9141a7bf328240b1503bf5708224e9e4372702f18510dc64a777f",
+      "answer": "90 מפיות"
+    },
+    {
+      "sha256": "4151da7aabdc574bde749cba92ae6c304d18c485b2531ab6520070c79ffe422b",
+      "answer": "180 כיסאות"
+    },
+    {
+      "sha256": "067412fb233c45aecb796fb3720e0ff58fcd40b74faec3ea7d7790c2273e8f2a",
+      "answer": "100 גולות"
+    },
+    {
+      "sha256": "353cf682003e14fec78adc36556f586d06bd38fa0ddd407eb944fd2862811f33",
+      "answer": "18 תמרים"
+    },
+    {
+      "sha256": "687a7e077be0f78b517c47615d16324b35064eea5a5c903fc60817147171179c",
+      "answer": "210 ספרים"
+    },
+    {
+      "sha256": "bd541d71c5df714e048447eb8eda7027e9a30c1dc32e1eb11778599da40b774a",
+      "answer": "60 יחידות"
+    },
+    {
+      "sha256": "57bb90bb575ebc7059a18e231c21a5f48c48bedbf8df98742a06fd6d2af0b18d",
+      "answer": "4 מגשים"
+    },
+    {
+      "sha256": "c5760b40950861d0faed59e76468aadefc03b7e62637fbaf95c7e39d28255cd9",
+      "answer": "12 יחידות"
+    },
+    {
+      "sha256": "1fd161fa227827b0e833953aedea74abe5858e57d421636c6cd1a4fd1857eda5",
+      "answer": "78 מדבקות"
+    },
+    {
+      "sha256": "f2ebb3ffd070402b376cf82945ac742572824942bd8995550514ba075bedf61d",
+      "answer": "432 משבצות"
+    },
+    {
+      "sha256": "12ce2e81d9347dfe18d4a8d95e6fb10e8567bf8ffd06d1b9ca81a495c952ce09",
+      "answer": "8 עפרונות"
+    },
+    {
+      "sha256": "09487d090efd31754d21f542349afd59e19cecb5106f37c6fe3cf1c02fe30cf7",
+      "answer": "140 יחידות"
+    }
+  ],
+  "same-numerator-compare": [
+    {
+      "sha256": "e8f1520a771f6d7eca93e34adeed340c7f52f29ff201cfd371149f08c23e9c71",
+      "answer": "9 סנטימטרים"
+    },
+    {
+      "sha256": "0f3b2544f03b26a255406ddd27eacfc10329c3fdea4403c27ca97a5d986b7629",
+      "answer": "8 משבצות"
+    },
+    {
+      "sha256": "e2e9eb17412c14e479266a8099c37d997b412ffe865589ae4ee3367c22380ae3",
+      "answer": "5 מטרים"
+    },
+    {
+      "sha256": "6e82280ca3916bdbf86c5c50c5c4db7ad863fe4b2c7c9d2f87743302bf8e075e",
+      "answer": "27 צדפים"
+    },
+    {
+      "sha256": "bdd76adef55c6434159ec86e3d81c53914f1c2d0dd12c9d548a0a93583de04c1",
+      "answer": "0 עוגיות"
+    },
+    {
+      "sha256": "438089a919826b5d9d9303bdea6f9d5bf6ac225116afd85fd39ce79083fc4253",
+      "answer": "9 סנטימטרים"
+    },
+    {
+      "sha256": "ac654b49201204c9d5fa35450900c7b1a0418d7b89a2b9b724531fdc312a4cf6",
+      "answer": "5 הוא המכנה"
+    },
+    {
+      "sha256": "9447b5eab966e3d8d876daee50922abd3c1f50ae4c0b3320d1a0c23b9d7e1e8d",
+      "answer": "9 קלפים"
+    },
+    {
+      "sha256": "ad06dd807d332b0a12624ac6def0836109eb9633f89ecff2556b5a86417ff98c",
+      "answer": "4 עציצים"
+    },
+    {
+      "sha256": "4370d88ed990e1b3cac67dd9eef2b5da9b69f50d74f4ffea83f18abeb02c6bfa",
+      "answer": "5 עמודים"
+    },
+    {
+      "sha256": "951a892968d21760136075d9bbf8f5d7824d7c4abc169a2db08244f48d95ee9b",
+      "answer": "3 משבצות"
+    },
+    {
+      "sha256": "f4d971475355d37debfd3d7c68bb8d9b865bf73d002fadebc5f8e32a28cafc77",
+      "answer": "8 קוביות"
+    }
   ]
 }

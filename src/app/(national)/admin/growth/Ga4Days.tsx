@@ -67,6 +67,22 @@ export function Ga4Days({ days, local, checkedAt, timeZone }: {
         <p>תאריכים עם נתונים גלויים בשני הדוחות · <strong>{paired.included} מתוך {days.length}</strong></p>
         <p>צפיות לפי Google · <strong>{paired.google.toLocaleString("he-IL")}</strong>
           {" · "}צפיות באתר לאחר הסכמה · <strong>{paired.site.toLocaleString("he-IL")}</strong></p>
+        <div id="view-differences">
+          {paired.different === 0 ? <p>מספר הצפיות זהה בשני הדוחות בכל התאריכים שנכללו בהשוואה.</p> : <>
+            <h4>באילו תאריכים נמדד הפער הגדול ביותר?</h4>
+            <p>נמצא פער ב־{paired.different} מתוך {paired.included} תאריכים שנכללו בהשוואה.
+              {paired.google === paired.site && " בסיכום התקופה הפערים מתקזזים."}
+              {paired.different > paired.largest.length && " מוצגים שלושת הפערים הגדולים ביותר."}</p>
+            <ol>
+              {paired.largest.map(row => <li key={row.date}>
+                <time dir="ltr" dateTime={row.date}>{row.date}</time>
+                {" · "}Google מדדה <strong>{Math.abs(row.delta).toLocaleString("he-IL")} צפיות {row.delta > 0 ? "יותר" : "פחות"}</strong>
+                {" "}ממדידת האתר ({row.google.toLocaleString("he-IL")} לעומת {row.site.toLocaleString("he-IL")}).
+              </li>)}
+            </ol>
+            <p className="growth-muted">כדי לבדוק את הפער, השוו תחילה את אזורי הזמן ואת הדפים הנכללים בכל דוח. באתר נמדדים רק דפים ציבוריים לאחר הסכמה. הפער לבדו אינו מעיד על תקלה.</p>
+          </>}
+        </div>
         <p className="growth-muted">אלו צפיות בדפים. ביקור אחד יכול לכלול כמה צפיות.
           תאריכי Google נקבעים לפי שעון הנכס ותאריכי האתר לפי UTC. גם באותו תאריך שעות המדידה עשויות להיות שונות.
           ייתכנו עדכונים מאוחרים בדוח של Google.</p>

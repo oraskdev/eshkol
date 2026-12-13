@@ -1,5 +1,9 @@
 // UTC date of the most recent substantive learning resource edit, retained across builds.
 export const measurementRevisions: Readonly<Partial<Record<string, string>>> = {
+  "/learn/halve-tens-and-ones-separately": "2026-12-13",
+  "/learn/hundreds-regroup-as-tens": "2026-12-13",
+  "/learn/double-one-halve-other": "2026-12-13",
+  "/learn/same-numerator-compare": "2026-12-13",
   "/learn/grade-one-shapes-on-the-paper-table": "2026-12-13",
   "/learn/grade-two-rectangle-rows-and-shares": "2026-12-13",
   "/learn/ratio-and-reference-whole": "2026-12-13",
