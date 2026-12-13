@@ -163,6 +163,11 @@ export async function LibrarySearch({
           <Link prefetch={false} href="/learn/unit-price-best-buy">{t("איזו אריזה משתלמת לפי המחיר ליחידה?")}</Link>
           <Link prefetch={false} href="/learn/reverse-percentage-original-price">{t("מה היה המחיר לפני המבצע?")}</Link>
         </nav>
+        <nav className={pathStyles.path} id="geometry-practice" aria-labelledby="geometry-label">
+          <strong id="geometry-label">{t("שטח והיקף לכיתות ד׳–ו׳")}</strong>
+          <Link prefetch={false} href="/learn/rectangle-fixed-perimeter">{t("איך משתנה השטח כשההיקף נשאר קבוע?")}</Link>
+          <Link prefetch={false} href="/learn/picture-frame-area-subtract">{t("כמה קרטון נשאר אחרי חיתוך המסגרת?")}</Link>
+        </nav>
       </>}
       <div id="results">
         {(q.trim() || keys.some((k) => value(k))) && (

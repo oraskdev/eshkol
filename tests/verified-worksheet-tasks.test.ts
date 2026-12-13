@@ -13,10 +13,10 @@ it("binds each print review to the exact worksheet, prompt, solution and reasoni
   }
 });
 
-it("matches the six newer reviews to 60 distinct print receipts and their current tasks", async()=>{
+it("matches the seven newer reviews to 70 distinct print receipts and their current tasks", async()=>{
   const {readFileSync}=await import("node:fs");
   const {default:reviews}=await import("../content/completion/verified-worksheet-tasks.json");
-  const files=["one-length-measurement","two-length-measurement","three-length-measurement","four-holidays","four-pictograms","four-budget"];
+  const files=["one-length-measurement","two-length-measurement","three-length-measurement","four-holidays","four-pictograms","four-budget","five-area"];
   const seen=new Set<string>();
   for(const name of files){
     const file="grade-"+name+"-live.json";
@@ -33,5 +33,5 @@ it("matches the six newer reviews to 60 distinct print receipts and their curren
       seen.add(slug);
     }
   }
-  expect(seen.size).toBe(60);
+  expect(seen.size).toBe(70);
 });
