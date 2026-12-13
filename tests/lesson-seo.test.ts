@@ -57,3 +57,18 @@ describe("lesson search snippets", () => {
     ]);
   });
 });
+
+it("keeps reviewed descriptions intact in both lesson languages without adding a second promise", () => {
+  const curated = allResources().filter(r => r.searchDescription);
+  expect(curated.map(r => r.slug)).toEqual(expect.arrayContaining([
+    "ar-litmus-paper-acid-base", "israel-president-election-term", "phishing-message-red-flags",
+  ]));
+  for (const r of curated) {
+    const lang = r.lang ?? "he";
+    const title = lessonTitle(r, r.subject, lang);
+    expect(title).toBe(r.title + " | KitaAlef");
+    expect(title.length).toBeLessThanOrEqual(65);
+    expect(lessonDescription(r, lang)).toBe(r.searchDescription);
+    expect(r.searchDescription).not.toContain("…");
+  }
+});

@@ -8,6 +8,7 @@ type Calendar = {
   scope: string;
   note: string;
   year?: string;
+  adjacentYear?: string;
   source: string;
   /** ISO date on which the official source was last read, when it differs from the collection default. */
   checked?: string;

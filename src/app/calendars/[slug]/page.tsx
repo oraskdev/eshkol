@@ -1,3 +1,4 @@
+import { CalendarText } from "@/components/learning/CalendarText";
 import "@/components/learning/public-preview.css";
 import Link from "next/link";
 import { notFound } from "next/navigation";
@@ -30,6 +31,7 @@ const formatted = (iso: string, locale: Locale) =>
 export default async function Page({ params, searchParams }: Props) {
   const c = await collection(params);
   const t = await getT();
+  const adjacent = c.adjacentYear && calendars.find(item => item.slug === c.adjacentYear);
   const today = toDateInput(israelDate());
   const { on, through } = await searchParams;
   const selectingRange = through !== undefined && through !== "";
@@ -46,9 +48,16 @@ export default async function Page({ params, searchParams }: Props) {
           <Link href={localePath(t.locale, "/")}>{t("בית")}</Link> / <Link href={directory + (validCalendarDay(on) ? "?on=" + on + (range ? "&through=" + range.through : "") + "#calendar-directory" : "")}>{t("לוחות שנה")}</Link>
         </nav>
         <header className="hub-banner">
-          <h1>{c.title}</h1>
-          <p>{c.scope}</p>
+          <h1><CalendarText>{c.title}</CalendarText></h1>
+          <p><CalendarText>{c.scope}</CalendarText></p>
         </header>
+        {adjacent && (
+          <p lang="he" dir="rtl">
+            <Link href={localePath(t.locale, "/calendars/" + adjacent.slug)} prefetch={false}>
+              <CalendarText>{adjacent.title}</CalendarText>
+            </Link>
+          </p>
+        )}
         <p>{c.note}</p>
         <section id="calendar-outlook" className="calendar-outlook" aria-labelledby="calendar-outlook-title">
           <h2 id="calendar-outlook-title">

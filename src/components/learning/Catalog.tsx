@@ -1,3 +1,4 @@
+import { CalendarText } from "@/components/learning/CalendarText";
 import { notFound } from "next/navigation";
 import { resultPage } from "@/lib/learning/result-pages";
 import { ResultPages } from "./ResultPages";
@@ -127,8 +128,8 @@ export async function Calendars({ institution, q, on, through }: { institution?:
       <div className="resource-grid">
         {results.map(({ calendar: c, periods: matches }) => (
           <Link key={c.slug} href={localePath(t.locale, "/calendars/" + c.slug) + selection}>
-            <strong>{c.title}</strong>
-            <p>{c.scope}</p>
+            <strong><CalendarText>{c.title}</CalendarText></strong>
+            <p><CalendarText>{c.scope}</CalendarText></p>
             {matches.length > 0 && <ul>{matches.map(([name, start, end]) => (
               <li key={name + start + end}>{name} · <time dateTime={start}>{formatter.format(Date.parse(start))}</time>
                 {end !== start && <> – <time dateTime={end}>{formatter.format(Date.parse(end))}</time></>}
