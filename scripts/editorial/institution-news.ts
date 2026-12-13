@@ -1,3 +1,5 @@
+import { trendReader, trendScore } from "./news-trends";
+import { dailyNewsTarget, newsDay } from "../../src/lib/growth/news-day";
 import { newsReview } from "../../src/lib/growth/news-review";
 import { createHash } from "node:crypto";
 import type { PrismaClient } from "@prisma/client";
@@ -371,16 +373,14 @@ const CORROBORATION_HOLD =
   newsReview.evidence;
 const RETRIED = newsReview.retried;
 const HOLD_COOLDOWN = 12 * 3600000;
+const readTrends = trendReader((url, init) => fetch(url, init));
 export async function publishInstitutionReport(
   db: PrismaClient,
   now = new Date(),
 ) {
   await warnIfNewsStale(db, now).catch(() => false);
-  const recent = {
-    channel: "news",
-    publishedAt: { gte: new Date(+now - day) },
-  };
-  if ((await db.publication.count({ where: recent })) >= 2) return idle("daily-quota-met");
+  const publishedToday = await db.publication.count({ where: newsDay(now) });
+  if (publishedToday >= dailyNewsTarget) return idle("daily-quota-met");
   const eligible = await db.newsRecord.findMany({
     ...newsWindow(now),
   });
@@ -392,6 +392,7 @@ export async function publishInstitutionReport(
     select: { key: true, state: true, assessedAt: true, reason: true },
   });
   const jobs = new Map(attempted.map((j) => [j.key, j]));
+  const terms = await readTrends(now);
   const possible = eligible
     .filter((r) => {
       const key = prefix + r.key,
@@ -414,13 +415,17 @@ export async function publishInstitutionReport(
     })
     .sort(
       (a, b) =>
+        trendScore(b.title, terms) - trendScore(a.title, terms) ||
         Number(focus.test(b.title)) - Number(focus.test(a.title)) ||
         Number(sources.find((s) => s.key === b.source)?.locality === "IL") -
           Number(sources.find((s) => s.key === a.source)?.locality === "IL"),
     );
+  const matched = possible.filter(item => trendScore(item.title, terms) > 0).length;
+  if (possible.length) console.info("News candidate counts", { publishedToday, matched, ready: possible.length });
   const record = possible[0];
   if (!record)
     return idle("no-candidate", {
+      publishedToday, matched,
       eligible: eligible.length,
       inFocus: eligible.filter((r) => focus.test(r.title)).length,
       ...topicalNewsCounts(eligible, jobs),
@@ -584,7 +589,7 @@ export async function publishInstitutionReport(
             where: { key: "auto-publish" },
           })
         )?.enabled === false ||
-        (await tx.publication.count({ where: recent })) >= 2
+        (await tx.publication.count({ where: newsDay(published) })) >= dailyNewsTarget
       ) {
         await tx.editorialOpportunity.updateMany({
           where: lease,
