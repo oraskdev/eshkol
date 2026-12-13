@@ -324,6 +324,48 @@
     "qr": "each footer resolves to the intended canonical address when decoded",
     "scope": "Five existing on production, ten new on isolated local server"
   },
+  "deploymentAttempt": {
+    "id": "dep-dcfbmq0u01pc73b65se0",
+    "sha": "464d5ae3736064fc58177429fe6768ddf4e1ad35",
+    "at": "2026-12-13T15:36:09.410289732Z",
+    "status": "build_failed",
+    "message": "==> Build canceled: your workspace has run out of build pipeline minutes for the current billing period."
+  },
+  "recheck": {
+    "checked": "2026-12-13T15:36:28.419071+00:00",
+    "production": "63c26ee93e4a2a3fd12abeda298bddc5e61b3f3c",
+    "unchangedCatalogue": true,
+    "pending": [
+      "layered-cube-exhibit",
+      "picnic-drink-station",
+      "missing-box-height",
+      "aquarium-fill-line",
+      "stairs-of-unit-blocks",
+      "orchard-crate-packing",
+      "kiln-clay-cutting",
+      "garden-drip-test",
+      "packing-same-volume",
+      "rain-barrel-transfer"
+    ]
+  },
+  "handoffBuild": {
+    "headRefOid": "f9edac73281b31ca97dfc0f0b84c72fe44ea2001",
+    "mergeable": "MERGEABLE",
+    "state": "OPEN",
+    "statusCheckRollup": [
+      {
+        "__typename": "CheckRun",
+        "completedAt": "2026-12-13T15:35:12Z",
+        "conclusion": "SUCCESS",
+        "detailsUrl": "https://github.com/oraskdev/eshkol/actions/runs/49127132522/job/151121410829",
+        "name": "chromium",
+        "startedAt": "2026-12-13T15:21:13Z",
+        "status": "COMPLETED",
+        "workflowName": "Public browsing and installed PWA"
+      }
+    ]
+  },
+  "productionPullRequest": 484,
   "pending": {
     "commit": "f9edac73281b31ca97dfc0f0b84c72fe44ea2001",
     "pullRequest": 483,
@@ -806,5 +848,5 @@
     "typecheck": "pass",
     "notice": "Local database omits 502 editorial supplements. All national counts use production. Retry live verification after a release containing the feature."
   },
-  "blocker": "Render deploy dep-dcf8eumk1f9s73aj3di0 canceled because included pipeline minutes were exhausted. Existing queue and spending constraints preserved."
+  "blocker": "Render deploy dep-dcfbmq0u01pc73b65se0 canceled because included pipeline minutes were exhausted. Existing queue and spending constraints preserved."
 }
