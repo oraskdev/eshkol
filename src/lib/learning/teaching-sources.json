@@ -8226,13 +8226,13 @@
   {
     "lesson": "pocket-money-savings-goal",
     "sheets": [],
-    "issuer": "ויקיפדיה",
-    "title": "Allowance (money)",
-    "scope": "הערך מגדיר דמי כיס כסכום שהורים נותנים לילדים בקביעות להוצאות אישיות, בין השאר כדי ללמד אותם לנהל כסף. תוכנית החיסכון, הסכומים והשאלה נכתבו לתרגול.",
-    "printLabel": "Wikipedia (English), Allowance (money)",
-    "url": "https://en.wikipedia.org/wiki/Allowance_(money)",
-    "checkedAt": "2026-12-06",
-    "sourceSha256": "3afcc44ef1cc6dd40692c8b3c71c7825656f5b38ea5395c401512c19275a198a"
+    "issuer": "משרד החינוך של קולומביה הבריטית",
+    "title": "Mathematics 6 · Financial literacy",
+    "scope": "התוכנית כוללת תכנון חיסכון והחלטות קנייה לאורך זמן. הדוגמאות בשקלים הן תרגילי כיתה.",
+    "printLabel": "BC · Mathematics 6 · Financial literacy",
+    "url": "https://curriculum.gov.bc.ca/curriculum/mathematics/6/core",
+    "checkedAt": "2026-12-13",
+    "sourceSha256": "234985246cfe80271b771ef851237b22c282bdcfe266cc3ab8bf8e2ca3ebebf0"
   },
   {
     "lesson": "vat-price-israel",
@@ -8248,13 +8248,13 @@
   {
     "lesson": "needs-versus-wants",
     "sheets": [],
-    "issuer": "ויקיפדיה",
-    "title": "Need",
-    "scope": "הערך מגדיר צורך כדבר הנדרש לחיים בטוחים, יציבים ובריאים, שהיעדרו גורם נזק ברור, ומבחין בינו לבין רצון שהוא משאלה או שאיפה. רשימת הקניות, הכרטיסים והשאלה נכתבו לתרגול.",
-    "printLabel": "Wikipedia (English), Need",
-    "url": "https://en.wikipedia.org/wiki/Need",
-    "checkedAt": "2026-12-06",
-    "sourceSha256": "07bde54c42ab5f28ed50bb2802ed40f81bff3491aacc0ed5f81f0a4142bb438d"
+    "issuer": "משרד החינוך של קולומביה הבריטית",
+    "title": "Mathematics 5 · Financial literacy",
+    "scope": "התוכנית כוללת תכנון תקציב לפי הכנסות והוצאות. ההבחנה בין צורך לבחירה תלויה בנסיבות של הדוגמה.",
+    "printLabel": "BC · Mathematics 5 · Financial literacy",
+    "url": "https://curriculum.gov.bc.ca/curriculum/mathematics/5/core",
+    "checkedAt": "2026-12-13",
+    "sourceSha256": "5b291f30ce7f7cc4786f9454d1dc7e1ae5be4cbc1164638e9fbd3bc178790c65"
   },
   {
     "lesson": "two-factor-authentication-login",
