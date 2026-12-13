@@ -43,3 +43,11 @@
 .diagram div[data-units=true] {margin-top:.55rem;justify-content:space-between}
 .diagram [data-units=true] span {background:#ffc959;border-color:#8e5104}
 .play button {overflow-wrap:anywhere}
+.play .read {font-size:1rem;line-height:1.5;color:#374868;margin:0 auto .8rem}
+.ribbon {display:flex;justify-content:center;gap:clamp(2px,1vw,8px);margin:0 auto 1rem}
+.shape {font: bold clamp(1.5rem,6vw,2rem)/1.25 Arial,sans-serif;display:inline-block}
+.ribbon .shape {background:#eff7fa;border-radius:.5rem;min-width:1.2em}
+.shape[data-shape="●"] {color:#125684}
+.shape[data-shape="▲"] {color:#9d3908}
+.shape[data-shape="■"] {color:#634195}
+.answers [data-result=right] .shape {color:inherit}
