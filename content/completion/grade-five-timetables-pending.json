@@ -1,0 +1,1509 @@
+{
+  "checkedUTC": "2026-12-13T19:31:30.100041+00:00",
+  "productionRelease": "63c26ee93e4a2a3fd12abeda298bddc5e61b3f3c",
+  "deployment": "dep-dcf80md9el5s73a2nc1g",
+  "catalogue": {
+    "eligibleCoverage": {
+      "total": 2548,
+      "satisfied": 1244,
+      "remaining": 1304,
+      "empty": 355
+    },
+    "eligiblePairs": 637,
+    "unionsChecked": 637,
+    "unionsAtTen": 335,
+    "pairsAllFourAtTen": 303,
+    "distinctWorksheets": 5624,
+    "curriculumAssessment": 2287,
+    "generalPreschoolURLs": 19,
+    "thresholdsDependingOnGeneralPreschool": [
+      {
+        "band": "גן 3–4",
+        "subject": "חשיבה מתמטית",
+        "level": "יישום",
+        "matching": 13,
+        "cohortSpecific": 3
+      },
+      {
+        "band": "גן 4–5",
+        "subject": "חשיבה מתמטית",
+        "level": "יישום",
+        "matching": 10,
+        "cohortSpecific": 0
+      },
+      {
+        "band": "גן 2–3",
+        "subject": "חשיבה מתמטית",
+        "level": "יישום",
+        "matching": 10,
+        "cohortSpecific": 0
+      },
+      {
+        "band": "גן 2–3",
+        "subject": "מתמטיקה",
+        "level": "יישום",
+        "matching": 15,
+        "cohortSpecific": 5
+      }
+    ]
+  },
+  "policy": "age-matched-source-v1",
+  "excludingGeneralPreschool": {
+    "total": 2548,
+    "satisfied": 1240,
+    "remaining": 1308,
+    "empty": 382
+  },
+  "sitemaps": [
+    {
+      "url": "https://kitaalef.com/sitemap.xml",
+      "result": "pass"
+    },
+    {
+      "url": "https://kitaalef.com/sitemaps/site.xml",
+      "entries": 25,
+      "result": "pass"
+    },
+    {
+      "url": "https://kitaalef.com/sitemaps/learning.xml",
+      "entries": 2031,
+      "result": "pass"
+    },
+    {
+      "url": "https://kitaalef.com/sitemaps/worksheets.xml",
+      "entries": 5728,
+      "result": "pass"
+    },
+    {
+      "url": "https://kitaalef.com/sitemaps/kindergarten.xml",
+      "entries": 402,
+      "result": "pass"
+    },
+    {
+      "url": "https://kitaalef.com/sitemaps/teachers.xml",
+      "entries": 7,
+      "result": "pass"
+    },
+    {
+      "url": "https://kitaalef.com/sitemaps/parents.xml",
+      "entries": 1,
+      "result": "pass"
+    },
+    {
+      "url": "https://kitaalef.com/sitemaps/students.xml",
+      "entries": 1,
+      "result": "pass"
+    },
+    {
+      "url": "https://kitaalef.com/sitemaps/exams.xml",
+      "entries": 2,
+      "result": "pass"
+    },
+    {
+      "url": "https://kitaalef.com/sitemaps/games.xml",
+      "entries": 32,
+      "result": "pass"
+    },
+    {
+      "url": "https://kitaalef.com/sitemaps/tools.xml",
+      "entries": 272,
+      "result": "pass"
+    },
+    {
+      "url": "https://kitaalef.com/sitemaps/calendar.xml",
+      "entries": 301,
+      "result": "pass"
+    },
+    {
+      "url": "https://kitaalef.com/sitemaps/magazine.xml",
+      "entries": 2248,
+      "result": "pass"
+    },
+    {
+      "url": "https://kitaalef.com/sitemaps/news.xml",
+      "entries": 4,
+      "result": "pass"
+    },
+    {
+      "url": "https://kitaalef.com/sitemaps/recent-news.xml",
+      "entries": 1,
+      "result": "pass"
+    },
+    {
+      "url": "https://kitaalef.com/sitemaps/languages.xml",
+      "entries": 6,
+      "result": "pass"
+    }
+  ],
+  "indexingConfirmed": false,
+  "liveFilters": [
+    {
+      "level": "",
+      "url": "https://kitaalef.com/worksheets?band=%D7%94&subject=%D7%97%D7%A9%D7%91%D7%95%D7%9F+%D7%95%D7%A7%D7%A8%D7%99%D7%90%D7%AA+%D7%A0%D7%AA%D7%95%D7%A0%D7%99%D7%9D&level=",
+      "slugs": [
+        "choose-symbol-value-q4",
+        "legend-value-reading-q4",
+        "library-half-symbol",
+        "two-poster-legends"
+      ]
+    },
+    {
+      "level": "בסיס",
+      "url": "https://kitaalef.com/worksheets?band=%D7%94&subject=%D7%97%D7%A9%D7%91%D7%95%D7%9F+%D7%95%D7%A7%D7%A8%D7%99%D7%90%D7%AA+%D7%A0%D7%AA%D7%95%D7%A0%D7%99%D7%9D&level=%D7%91%D7%A1%D7%99%D7%A1",
+      "slugs": [
+        "choose-symbol-value-q4",
+        "legend-value-reading-q4"
+      ]
+    },
+    {
+      "level": "ביניים",
+      "url": "https://kitaalef.com/worksheets?band=%D7%94&subject=%D7%97%D7%A9%D7%91%D7%95%D7%9F+%D7%95%D7%A7%D7%A8%D7%99%D7%90%D7%AA+%D7%A0%D7%AA%D7%95%D7%A0%D7%99%D7%9D&level=%D7%91%D7%99%D7%A0%D7%99%D7%99%D7%9D",
+      "slugs": [
+        "choose-symbol-value-q4",
+        "legend-value-reading-q4"
+      ]
+    },
+    {
+      "level": "יישום",
+      "url": "https://kitaalef.com/worksheets?band=%D7%94&subject=%D7%97%D7%A9%D7%91%D7%95%D7%9F+%D7%95%D7%A7%D7%A8%D7%99%D7%90%D7%AA+%D7%A0%D7%AA%D7%95%D7%A0%D7%99%D7%9D&level=%D7%99%D7%99%D7%A9%D7%95%D7%9D",
+      "slugs": [
+        "choose-symbol-value-q4",
+        "legend-value-reading-q4",
+        "library-half-symbol",
+        "two-poster-legends"
+      ]
+    },
+    {
+      "level": "העמקה",
+      "url": "https://kitaalef.com/worksheets?band=%D7%94&subject=%D7%97%D7%A9%D7%91%D7%95%D7%9F+%D7%95%D7%A7%D7%A8%D7%99%D7%90%D7%AA+%D7%A0%D7%AA%D7%95%D7%A0%D7%99%D7%9D&level=%D7%94%D7%A2%D7%9E%D7%A7%D7%94",
+      "slugs": [
+        "choose-symbol-value-q4",
+        "legend-value-reading-q4"
+      ]
+    }
+  ],
+  "existingLivePrintChecks": [
+    {
+      "slug": "library-half-symbol",
+      "tasks": 3,
+      "pages": 2,
+      "qr": [
+        {
+          "page": 1,
+          "url": "https://kitaalef.com/worksheets/library-half-symbol"
+        },
+        {
+          "page": 2,
+          "url": "https://kitaalef.com/worksheets/library-half-symbol"
+        }
+      ],
+      "signedContentHash": "1b4c734047564c1e292f3667ddcd644f3db7fd6782c8718bcd0544820972313d",
+      "previewHash": "219449eacedc7d288409947fe19298d6c93c650178e48d20d5c00090ecec5a62",
+      "bodyPixelDifference": 0.747,
+      "watermarks": 2
+    },
+    {
+      "slug": "two-poster-legends",
+      "tasks": 3,
+      "pages": 2,
+      "qr": [
+        {
+          "page": 1,
+          "url": "https://kitaalef.com/worksheets/two-poster-legends"
+        },
+        {
+          "page": 2,
+          "url": "https://kitaalef.com/worksheets/two-poster-legends"
+        }
+      ],
+      "signedContentHash": "2737522a5d8599e72d60b1fb352847a206699294a12d02667ed7d2e569ea9d2b",
+      "previewHash": "311bc0b6d3901469c69c06e72ece3fc0921f7a93ee8fb3741e75568790ee49f3",
+      "bodyPixelDifference": 0.872,
+      "watermarks": 2
+    },
+    {
+      "slug": "legend-value-reading-q4",
+      "tasks": 4,
+      "pages": 2,
+      "qr": [
+        {
+          "page": 1,
+          "url": "https://kitaalef.com/worksheets/legend-value-reading-q4"
+        },
+        {
+          "page": 2,
+          "url": "https://kitaalef.com/worksheets/legend-value-reading-q4"
+        }
+      ],
+      "signedContentHash": "46a5634c627b57fa2297772208ef69d76641d5cf6cfeebdf0526829fe3704fd2",
+      "previewHash": "5ea0d73676b954263bfcc8954b227d19f26d174f4bbee30af38183f650a89735",
+      "bodyPixelDifference": 0.685,
+      "watermarks": 2
+    },
+    {
+      "slug": "choose-symbol-value-q4",
+      "tasks": 4,
+      "pages": 2,
+      "qr": [
+        {
+          "page": 1,
+          "url": "https://kitaalef.com/worksheets/choose-symbol-value-q4"
+        },
+        {
+          "page": 2,
+          "url": "https://kitaalef.com/worksheets/choose-symbol-value-q4"
+        }
+      ],
+      "signedContentHash": "cb9dec3c15c5448c4d6839f0f2367a39807aed2f7e648a2015220e05fa57b892",
+      "previewHash": "39885254ee0b81bfa4f8376ef78af1d4a727212dd54747bd8207702df1c1ac76",
+      "bodyPixelDifference": 0.743,
+      "watermarks": 2
+    }
+  ],
+  "liveBrowser": {
+    "rows": [
+      {
+        "width": 320,
+        "rtl": true,
+        "card": true,
+        "detail": true,
+        "keyboardZoomFocus": true,
+        "saveGated": true,
+        "retryTested": true
+      },
+      {
+        "width": 390,
+        "rtl": true,
+        "card": true,
+        "detail": true,
+        "keyboardZoomFocus": true,
+        "saveGated": true,
+        "retryTested": false
+      },
+      {
+        "width": 430,
+        "rtl": true,
+        "card": true,
+        "detail": true,
+        "keyboardZoomFocus": true,
+        "saveGated": true,
+        "retryTested": false
+      },
+      {
+        "width": 768,
+        "rtl": true,
+        "card": true,
+        "detail": true,
+        "keyboardZoomFocus": true,
+        "saveGated": true,
+        "retryTested": false
+      },
+      {
+        "width": 1440,
+        "rtl": true,
+        "card": true,
+        "detail": true,
+        "keyboardZoomFocus": true,
+        "saveGated": true,
+        "retryTested": false
+      }
+    ],
+    "axe": [
+      {
+        "url": "https://kitaalef.com/worksheets?band=%D7%94&subject=%D7%97%D7%A9%D7%91%D7%95%D7%9F+%D7%95%D7%A7%D7%A8%D7%99%D7%90%D7%AA+%D7%A0%D7%AA%D7%95%D7%A0%D7%99%D7%9D",
+        "passed": 28,
+        "violations": [],
+        "manual": [
+          "color-contrast",
+          "label-content-name-mismatch"
+        ]
+      },
+      {
+        "url": "https://kitaalef.com/worksheets/library-half-symbol",
+        "passed": 27,
+        "violations": [],
+        "manual": [
+          "color-contrast",
+          "label-content-name-mismatch"
+        ]
+      },
+      {
+        "url": "https://kitaalef.com/learn/pictogram-legend",
+        "passed": 26,
+        "violations": [],
+        "manual": [
+          "color-contrast",
+          "label-content-name-mismatch"
+        ]
+      }
+    ]
+  },
+  "liveInstalledApp": {
+    "release": "63c26ee93e4a2a3fd12abeda298bddc5e61b3f3c",
+    "manifestId": "https://kitaalef.com/",
+    "registration": {
+      "badgeCount": 0,
+      "fileHandlers": []
+    },
+    "pages": [
+      {
+        "name": "installed-pwa-navigation",
+        "url": "https://kitaalef.com/worksheets?band=%D7%94&subject=%D7%97%D7%A9%D7%91%D7%95%D7%9F+%D7%95%D7%A7%D7%A8%D7%99%D7%90%D7%AA+%D7%A0%D7%AA%D7%95%D7%A0%D7%99%D7%9D",
+        "width": 420,
+        "standalone": true
+      },
+      {
+        "name": "installed-pwa-worksheet",
+        "url": "https://kitaalef.com/worksheets/library-half-symbol",
+        "width": 420,
+        "standalone": true
+      },
+      {
+        "name": "installed-pwa-registration",
+        "url": "https://kitaalef.com/worksheets/library-half-symbol",
+        "width": 420,
+        "standalone": true
+      }
+    ]
+  },
+  "signedChecks": {
+    "anonymousAction": 401,
+    "anonymousFile": 401,
+    "otherAccountFile": 403,
+    "authorizedFile": 200,
+    "cache": "no-store",
+    "pageSize": "A4",
+    "qr": "Both canonical footers decoded on every PDF",
+    "scope": "Four live, ten local. No private URLs or account details included."
+  },
+  "deploymentAttempt": {
+    "id": "dep-dcfbmq0u01pc73b65se0",
+    "sha": "464d5ae3736064fc58177429fe6768ddf4e1ad35",
+    "at": "2026-12-13T15:36:09.410289732Z",
+    "status": "build_failed",
+    "message": "==> Build canceled: your workspace has run out of build pipeline minutes for the current billing period."
+  },
+  "recheck": {
+    "at": "2026-12-13T19:31:28.804835+00:00",
+    "release": "63c26ee93e4a2a3fd12abeda298bddc5e61b3f3c",
+    "API_sha256": "8f031f87460dd0a925d14831e3169fdf9ec0889cf051fe5bff9076e51f3e136c",
+    "sitemap_sha256": "e647e01388fa1e8d1399236944b4d6013f2e9812aacea8d14ac787fe27506ea6",
+    "newPageStatus": {
+      "time-museum-buses": 404,
+      "time-theatre-reset": 404,
+      "time-oven-batches": 404,
+      "time-relay-clock": 404,
+      "time-studio-overlap": 404,
+      "time-water-turns": 404,
+      "time-library-desk": 404,
+      "time-ferry-connection": 404,
+      "time-mobile-library": 404,
+      "time-clock-repair": 404
+    }
+  },
+  "pendingBatches": {
+    "grade-six-volume-pending": {
+      "distinct": 10,
+      "inCatalogue": 0,
+      "inSitemap": 0,
+      "slugs": [
+        "layered-cube-exhibit",
+        "picnic-drink-station",
+        "missing-box-height",
+        "aquarium-fill-line",
+        "stairs-of-unit-blocks",
+        "orchard-crate-packing",
+        "kiln-clay-cutting",
+        "garden-drip-test",
+        "packing-same-volume",
+        "rain-barrel-transfer"
+      ]
+    },
+    "grade-nine-probability-pending": {
+      "distinct": 10,
+      "inCatalogue": 0,
+      "inSitemap": 0,
+      "slugs": [
+        "studio-light-pairs",
+        "library-display-draw",
+        "rover-distance-draw",
+        "garden-seed-trays",
+        "paired-spinner-sums",
+        "relay-order-lottery",
+        "museum-audio-choices",
+        "tile-bag-protocol",
+        "fairness-of-two-wheels",
+        "weather-station-simulation"
+      ]
+    },
+    "grade-five-map-grid-pending": {
+      "distinct": 10,
+      "inCatalogue": 0,
+      "inSitemap": 0,
+      "slugs": [
+        "grid-harbour-beacons",
+        "grid-orchard-fence",
+        "grid-lake-fold",
+        "grid-park-inset",
+        "grid-river-crossing",
+        "grid-picnic-plots",
+        "grid-bike-meeting",
+        "grid-festival-shift",
+        "grid-trail-scale",
+        "grid-market-detour"
+      ]
+    },
+    "grade-five-timetables-pending": {
+      "distinct": 10,
+      "inCatalogue": 0,
+      "inSitemap": 0,
+      "slugs": [
+        "time-museum-buses",
+        "time-theatre-reset",
+        "time-oven-batches",
+        "time-relay-clock",
+        "time-studio-overlap",
+        "time-water-turns",
+        "time-library-desk",
+        "time-ferry-connection",
+        "time-mobile-library",
+        "time-clock-repair"
+      ]
+    }
+  },
+  "handoffBuild": {
+    "baseRefName": "kitaalef-v2-handoff",
+    "headRefOid": "4a002e98bedd22c667f02ce1656cf46ce9ad51f4",
+    "mergeable": "MERGEABLE",
+    "state": "OPEN",
+    "statusCheckRollup": [
+      {
+        "__typename": "CheckRun",
+        "completedAt": "2026-12-13T19:30:24Z",
+        "conclusion": "SUCCESS",
+        "detailsUrl": "https://github.com/oraskdev/eshkol/actions/runs/49152455845/job/151202238365",
+        "name": "chromium",
+        "startedAt": "2026-12-13T19:19:37Z",
+        "status": "COMPLETED",
+        "workflowName": "Public browsing and installed PWA"
+      }
+    ]
+  },
+  "pending": {
+    "commit": "4a002e98bedd22c667f02ce1656cf46ce9ad51f4",
+    "pullRequest": 496,
+    "handoffCommit": "acc4228f3ab1392e77932ea8449a89d5c550c121",
+    "acceptedNewOnProduction": 0,
+    "source": "https://www.gov.uk/government/publications/national-curriculum-in-england-mathematics-programmes-of-study/national-curriculum-in-england-mathematics-programmes-of-study",
+    "standard": "Year 5 Statistics, reading and completing tables including timetables",
+    "sourceSha256": "b7f484e03a7eb54279690427960e8f05f4480547caab3dee60c71d204ff39e10",
+    "localOnlyFilters": {
+      "filters": [
+        {
+          "url": "http://127.0.0.1:3533/worksheets?band=%D7%94&subject=%D7%97%D7%A9%D7%91%D7%95%D7%9F+%D7%95%D7%A7%D7%A8%D7%99%D7%90%D7%AA+%D7%A0%D7%AA%D7%95%D7%A0%D7%99%D7%9D&level=",
+          "level": "",
+          "slugs": [
+            "choose-symbol-value-q4",
+            "legend-value-reading-q4",
+            "library-half-symbol",
+            "time-clock-repair",
+            "time-ferry-connection",
+            "time-library-desk",
+            "time-mobile-library",
+            "time-museum-buses",
+            "time-oven-batches",
+            "time-relay-clock",
+            "time-studio-overlap",
+            "time-theatre-reset",
+            "time-water-turns",
+            "two-poster-legends"
+          ],
+          "acceptedSlugs": [
+            "time-museum-buses",
+            "time-theatre-reset",
+            "time-oven-batches",
+            "time-relay-clock",
+            "time-studio-overlap",
+            "time-water-turns",
+            "time-library-desk",
+            "time-ferry-connection",
+            "time-mobile-library",
+            "time-clock-repair"
+          ]
+        },
+        {
+          "url": "http://127.0.0.1:3533/worksheets?band=%D7%94&subject=%D7%97%D7%A9%D7%91%D7%95%D7%9F+%D7%95%D7%A7%D7%A8%D7%99%D7%90%D7%AA+%D7%A0%D7%AA%D7%95%D7%A0%D7%99%D7%9D&level=%D7%91%D7%A1%D7%99%D7%A1",
+          "level": "בסיס",
+          "slugs": [
+            "choose-symbol-value-q4",
+            "legend-value-reading-q4",
+            "time-clock-repair",
+            "time-ferry-connection",
+            "time-library-desk",
+            "time-mobile-library",
+            "time-museum-buses",
+            "time-oven-batches",
+            "time-relay-clock",
+            "time-studio-overlap",
+            "time-theatre-reset",
+            "time-water-turns"
+          ],
+          "acceptedSlugs": [
+            "time-museum-buses",
+            "time-theatre-reset",
+            "time-oven-batches",
+            "time-relay-clock",
+            "time-studio-overlap",
+            "time-water-turns",
+            "time-library-desk",
+            "time-ferry-connection",
+            "time-mobile-library",
+            "time-clock-repair"
+          ]
+        },
+        {
+          "url": "http://127.0.0.1:3533/worksheets?band=%D7%94&subject=%D7%97%D7%A9%D7%91%D7%95%D7%9F+%D7%95%D7%A7%D7%A8%D7%99%D7%90%D7%AA+%D7%A0%D7%AA%D7%95%D7%A0%D7%99%D7%9D&level=%D7%91%D7%99%D7%A0%D7%99%D7%99%D7%9D",
+          "level": "ביניים",
+          "slugs": [
+            "choose-symbol-value-q4",
+            "legend-value-reading-q4",
+            "time-clock-repair",
+            "time-ferry-connection",
+            "time-library-desk",
+            "time-mobile-library",
+            "time-museum-buses",
+            "time-oven-batches",
+            "time-relay-clock",
+            "time-studio-overlap",
+            "time-theatre-reset",
+            "time-water-turns"
+          ],
+          "acceptedSlugs": [
+            "time-museum-buses",
+            "time-theatre-reset",
+            "time-oven-batches",
+            "time-relay-clock",
+            "time-studio-overlap",
+            "time-water-turns",
+            "time-library-desk",
+            "time-ferry-connection",
+            "time-mobile-library",
+            "time-clock-repair"
+          ]
+        },
+        {
+          "url": "http://127.0.0.1:3533/worksheets?band=%D7%94&subject=%D7%97%D7%A9%D7%91%D7%95%D7%9F+%D7%95%D7%A7%D7%A8%D7%99%D7%90%D7%AA+%D7%A0%D7%AA%D7%95%D7%A0%D7%99%D7%9D&level=%D7%99%D7%99%D7%A9%D7%95%D7%9D",
+          "level": "יישום",
+          "slugs": [
+            "choose-symbol-value-q4",
+            "legend-value-reading-q4",
+            "library-half-symbol",
+            "time-clock-repair",
+            "time-ferry-connection",
+            "time-library-desk",
+            "time-mobile-library",
+            "time-museum-buses",
+            "time-oven-batches",
+            "time-relay-clock",
+            "time-studio-overlap",
+            "time-theatre-reset",
+            "time-water-turns",
+            "two-poster-legends"
+          ],
+          "acceptedSlugs": [
+            "time-museum-buses",
+            "time-theatre-reset",
+            "time-oven-batches",
+            "time-relay-clock",
+            "time-studio-overlap",
+            "time-water-turns",
+            "time-library-desk",
+            "time-ferry-connection",
+            "time-mobile-library",
+            "time-clock-repair"
+          ]
+        },
+        {
+          "url": "http://127.0.0.1:3533/worksheets?band=%D7%94&subject=%D7%97%D7%A9%D7%91%D7%95%D7%9F+%D7%95%D7%A7%D7%A8%D7%99%D7%90%D7%AA+%D7%A0%D7%AA%D7%95%D7%A0%D7%99%D7%9D&level=%D7%94%D7%A2%D7%9E%D7%A7%D7%94",
+          "level": "העמקה",
+          "slugs": [
+            "choose-symbol-value-q4",
+            "legend-value-reading-q4",
+            "time-clock-repair",
+            "time-ferry-connection",
+            "time-library-desk",
+            "time-mobile-library",
+            "time-museum-buses",
+            "time-oven-batches",
+            "time-relay-clock",
+            "time-studio-overlap",
+            "time-theatre-reset",
+            "time-water-turns"
+          ],
+          "acceptedSlugs": [
+            "time-museum-buses",
+            "time-theatre-reset",
+            "time-oven-batches",
+            "time-relay-clock",
+            "time-studio-overlap",
+            "time-water-turns",
+            "time-library-desk",
+            "time-ferry-connection",
+            "time-mobile-library",
+            "time-clock-repair"
+          ]
+        }
+      ],
+      "lesson": "http://127.0.0.1:3533/learn/reading-school-timetables",
+      "linksFromLesson": [
+        "time-museum-buses",
+        "time-theatre-reset",
+        "time-oven-batches",
+        "time-relay-clock",
+        "time-studio-overlap",
+        "time-water-turns",
+        "time-library-desk",
+        "time-ferry-connection",
+        "time-mobile-library",
+        "time-clock-repair"
+      ]
+    },
+    "localOnlyPrintChecks": [
+      {
+        "slug": "time-museum-buses",
+        "tasks": 4,
+        "pages": 2,
+        "qr": [
+          {
+            "page": 1,
+            "url": "https://kitaalef.com/worksheets/time-museum-buses"
+          },
+          {
+            "page": 2,
+            "url": "https://kitaalef.com/worksheets/time-museum-buses"
+          }
+        ],
+        "signedContentHash": "46182ff68cd712d957215132e599f8c1f0ecee7ae31c25ab504deb5b48937134",
+        "previewHash": "3c57f224482799a29ba817c48941a88f33d16dc97fca7279c11f721fbaca45fd",
+        "bodyPixelDifference": 0.927,
+        "watermarks": 2
+      },
+      {
+        "slug": "time-theatre-reset",
+        "tasks": 4,
+        "pages": 2,
+        "qr": [
+          {
+            "page": 1,
+            "url": "https://kitaalef.com/worksheets/time-theatre-reset"
+          },
+          {
+            "page": 2,
+            "url": "https://kitaalef.com/worksheets/time-theatre-reset"
+          }
+        ],
+        "signedContentHash": "bec7721df8915a51bcf3b0892222ecb4fb591109a8f9ece83c28aa378bbfbd13",
+        "previewHash": "25c0b6549a8f2c7529b74431de278ab517bb3552fbcd78680900ade80781db8c",
+        "bodyPixelDifference": 0.902,
+        "watermarks": 2
+      },
+      {
+        "slug": "time-oven-batches",
+        "tasks": 4,
+        "pages": 2,
+        "qr": [
+          {
+            "page": 1,
+            "url": "https://kitaalef.com/worksheets/time-oven-batches"
+          },
+          {
+            "page": 2,
+            "url": "https://kitaalef.com/worksheets/time-oven-batches"
+          }
+        ],
+        "signedContentHash": "24d58ff138bb3c02a3ba74ca97506eaec622f63c66d0b1c2c30b231220425d78",
+        "previewHash": "c9f9b6af160a8ea44a4c76cf4dea82bcf24e4013aa0313933d4043b4dc4cb6a8",
+        "bodyPixelDifference": 0.93,
+        "watermarks": 2
+      },
+      {
+        "slug": "time-relay-clock",
+        "tasks": 4,
+        "pages": 2,
+        "qr": [
+          {
+            "page": 1,
+            "url": "https://kitaalef.com/worksheets/time-relay-clock"
+          },
+          {
+            "page": 2,
+            "url": "https://kitaalef.com/worksheets/time-relay-clock"
+          }
+        ],
+        "signedContentHash": "b96ba18859f366ba66750ef0d66700fb0095b60c640bcbacee689e9dade8b78f",
+        "previewHash": "f6c41d64b7672ba2a982f6868675aaa91b70a9041a926248107d82ddadc9b9ca",
+        "bodyPixelDifference": 0.938,
+        "watermarks": 2
+      },
+      {
+        "slug": "time-studio-overlap",
+        "tasks": 4,
+        "pages": 2,
+        "qr": [
+          {
+            "page": 1,
+            "url": "https://kitaalef.com/worksheets/time-studio-overlap"
+          },
+          {
+            "page": 2,
+            "url": "https://kitaalef.com/worksheets/time-studio-overlap"
+          }
+        ],
+        "signedContentHash": "679af17f6bb747bb1682837f99bbee49757ad22a3179c6e42f7afe7b1dc5965a",
+        "previewHash": "032b57510679099cf10fa7d235a7479b8c1396265b6cf44cac0b73a994757e07",
+        "bodyPixelDifference": 0.963,
+        "watermarks": 2
+      },
+      {
+        "slug": "time-water-turns",
+        "tasks": 4,
+        "pages": 2,
+        "qr": [
+          {
+            "page": 1,
+            "url": "https://kitaalef.com/worksheets/time-water-turns"
+          },
+          {
+            "page": 2,
+            "url": "https://kitaalef.com/worksheets/time-water-turns"
+          }
+        ],
+        "signedContentHash": "e2409851ddc52d88fd1d66241f6edb80535bdec24cbe81a3e3e276cb1d1ff39e",
+        "previewHash": "f67d0c2be69772f9ef8f0bc8f7e27ead2dfe18eda118701fb61eed892bf660c9",
+        "bodyPixelDifference": 1.019,
+        "watermarks": 2
+      },
+      {
+        "slug": "time-library-desk",
+        "tasks": 4,
+        "pages": 2,
+        "qr": [
+          {
+            "page": 1,
+            "url": "https://kitaalef.com/worksheets/time-library-desk"
+          },
+          {
+            "page": 2,
+            "url": "https://kitaalef.com/worksheets/time-library-desk"
+          }
+        ],
+        "signedContentHash": "0a4c12f709472a4f38f60f6fb04bacc33933c2e4487b3adfdb1863856f4b5017",
+        "previewHash": "1337de5116ef00b68dd5e7b200f3ed3cb7fbfd3a08c30f524a5c7dafaeba98db",
+        "bodyPixelDifference": 0.934,
+        "watermarks": 2
+      },
+      {
+        "slug": "time-ferry-connection",
+        "tasks": 4,
+        "pages": 2,
+        "qr": [
+          {
+            "page": 1,
+            "url": "https://kitaalef.com/worksheets/time-ferry-connection"
+          },
+          {
+            "page": 2,
+            "url": "https://kitaalef.com/worksheets/time-ferry-connection"
+          }
+        ],
+        "signedContentHash": "eb236416dab9441a5c9e4b174f55cdabb4a802136c9ea5633add848d550bcb7a",
+        "previewHash": "c6c8492b49ad0b577c0bae15b66e41ce1b49d409168633413875bcd13b2cbc8e",
+        "bodyPixelDifference": 1.001,
+        "watermarks": 2
+      },
+      {
+        "slug": "time-mobile-library",
+        "tasks": 4,
+        "pages": 2,
+        "qr": [
+          {
+            "page": 1,
+            "url": "https://kitaalef.com/worksheets/time-mobile-library"
+          },
+          {
+            "page": 2,
+            "url": "https://kitaalef.com/worksheets/time-mobile-library"
+          }
+        ],
+        "signedContentHash": "457c207be72bfa91511548e8b294348355f57d097723e60f977f257c5c9fe7b6",
+        "previewHash": "e261f7272550cfb2f806190973a827f6edf29199a814b384fcc6d6ee0d8b0a83",
+        "bodyPixelDifference": 1.022,
+        "watermarks": 2
+      },
+      {
+        "slug": "time-clock-repair",
+        "tasks": 4,
+        "pages": 2,
+        "qr": [
+          {
+            "page": 1,
+            "url": "https://kitaalef.com/worksheets/time-clock-repair"
+          },
+          {
+            "page": 2,
+            "url": "https://kitaalef.com/worksheets/time-clock-repair"
+          }
+        ],
+        "signedContentHash": "127804fd679660dbd23fabf2ad13d563e4055f55dfaccb927bf62487df4248f1",
+        "previewHash": "a81c068f49c7e16868643b9531fc24c0ecdba246f959aa2fdf5a14abc4742c79",
+        "bodyPixelDifference": 1.018,
+        "watermarks": 2
+      }
+    ],
+    "localOnlySitemap": {
+      "canonicals": [
+        "https://kitaalef.com/worksheets/time-museum-buses",
+        "https://kitaalef.com/worksheets/time-theatre-reset",
+        "https://kitaalef.com/worksheets/time-oven-batches",
+        "https://kitaalef.com/worksheets/time-relay-clock",
+        "https://kitaalef.com/worksheets/time-studio-overlap",
+        "https://kitaalef.com/worksheets/time-water-turns",
+        "https://kitaalef.com/worksheets/time-library-desk",
+        "https://kitaalef.com/worksheets/time-ferry-connection",
+        "https://kitaalef.com/worksheets/time-mobile-library",
+        "https://kitaalef.com/worksheets/time-clock-repair"
+      ],
+      "lesson": "https://kitaalef.com/learn/reading-school-timetables",
+      "indexingConfirmed": false,
+      "eligibilityPolicy": "age-matched-source-v1"
+    },
+    "localOnlyTimetables": {
+      "time-museum-buses": {
+        "caption": "לוח לדוגמה · איזה קו יספיק לסיור",
+        "headers": [
+          "קו",
+          "יציאה",
+          "הגעה"
+        ],
+        "rows": [
+          [
+            "ארז",
+            "08:10",
+            "08:38"
+          ],
+          [
+            "דקל",
+            "08:18",
+            "08:49"
+          ],
+          [
+            "אורן",
+            "08:30",
+            "08:55"
+          ]
+        ]
+      },
+      "time-theatre-reset": {
+        "caption": "לוח לדוגמה · בין שתי הצגות",
+        "headers": [
+          "הצגה",
+          "התחלה",
+          "סיום"
+        ],
+        "rows": [
+          [
+            "יער",
+            "09:35",
+            "10:10"
+          ],
+          [
+            "נהר",
+            "10:22",
+            "10:57"
+          ],
+          [
+            "ענן",
+            "11:15",
+            "11:45"
+          ]
+        ]
+      },
+      "time-oven-batches": {
+        "caption": "לוח לדוגמה · תור לתנור",
+        "headers": [
+          "מגש",
+          "כניסה",
+          "הוצאה"
+        ],
+        "rows": [
+          [
+            "לחם",
+            "07:45",
+            "08:10"
+          ],
+          [
+            "פיתות",
+            "08:18",
+            "?"
+          ],
+          [
+            "לחמניות",
+            "08:50",
+            "09:15"
+          ]
+        ]
+      },
+      "time-relay-clock": {
+        "caption": "לוח לדוגמה · יומן השליחים",
+        "headers": [
+          "תחנה",
+          "יום א",
+          "יום ב"
+        ],
+        "rows": [
+          [
+            "גשר",
+            "48",
+            "51"
+          ],
+          [
+            "עץ",
+            "105",
+            "101"
+          ],
+          [
+            "סיום",
+            "169",
+            "165"
+          ]
+        ]
+      },
+      "time-studio-overlap": {
+        "caption": "לוח לדוגמה · שידורים משני אולפנים",
+        "headers": [
+          "תוכנית",
+          "התחלה",
+          "סיום"
+        ],
+        "rows": [
+          [
+            "מוזיקה",
+            "13:40",
+            "14:10"
+          ],
+          [
+            "טבע",
+            "13:55",
+            "14:25"
+          ],
+          [
+            "ספורט",
+            "14:25",
+            "14:50"
+          ]
+        ]
+      },
+      "time-water-turns": {
+        "caption": "לוח לדוגמה · חלוקת מים בגינה",
+        "headers": [
+          "ערוגה",
+          "התחלה",
+          "דקות השקיה"
+        ],
+        "rows": [
+          [
+            "נענע",
+            "16:30",
+            "8"
+          ],
+          [
+            "בזיליקום",
+            "16:40",
+            "12"
+          ],
+          [
+            "מרווה",
+            "?",
+            "6"
+          ]
+        ]
+      },
+      "time-library-desk": {
+        "caption": "לוח לדוגמה · משמרות בספרייה",
+        "headers": [
+          "תורן",
+          "תחילת משמרת",
+          "סוף משמרת"
+        ],
+        "rows": [
+          [
+            "גל",
+            "09:00",
+            "09:35"
+          ],
+          [
+            "נועם",
+            "09:25",
+            "10:05"
+          ],
+          [
+            "חן",
+            "10:12",
+            "10:40"
+          ]
+        ]
+      },
+      "time-ferry-connection": {
+        "caption": "לוח לדוגמה · מהרכבת למעבורת",
+        "headers": [
+          "מסלול",
+          "הגעת רכבת",
+          "הפלגה"
+        ],
+        "rows": [
+          [
+            "מפרץ",
+            "11:42",
+            "11:52"
+          ],
+          [
+            "אי",
+            "11:51",
+            "12:05"
+          ],
+          [
+            "חוף",
+            "12:03",
+            "12:20"
+          ]
+        ]
+      },
+      "time-mobile-library": {
+        "caption": "לוח לדוגמה · תחנות הספרייה הניידת",
+        "headers": [
+          "תחנה",
+          "הגעה",
+          "יציאה"
+        ],
+        "rows": [
+          [
+            "כיכר",
+            "14:15",
+            "14:35"
+          ],
+          [
+            "פארק",
+            "14:50",
+            "15:20"
+          ],
+          [
+            "גינה",
+            "15:32",
+            "15:50"
+          ]
+        ]
+      },
+      "time-clock-repair": {
+        "caption": "לוח לדוגמה · טעות בלוח החוגים",
+        "headers": [
+          "חוג",
+          "התחלה",
+          "סיום רשום"
+        ],
+        "rows": [
+          [
+            "ציור",
+            "15:10",
+            "15:50"
+          ],
+          [
+            "פיסול",
+            "15:55",
+            "16:25"
+          ],
+          [
+            "הדפס",
+            "16:40",
+            "17:20"
+          ]
+        ]
+      }
+    },
+    "localOnlyPreviewQR": [
+      {
+        "slug": "time-museum-buses",
+        "dimensions": [
+          839,
+          1186
+        ],
+        "previewURL": "https://kitaalef.com/worksheets/time-museum-buses"
+      },
+      {
+        "slug": "time-theatre-reset",
+        "dimensions": [
+          839,
+          1186
+        ],
+        "previewURL": "https://kitaalef.com/worksheets/time-theatre-reset"
+      },
+      {
+        "slug": "time-oven-batches",
+        "dimensions": [
+          839,
+          1186
+        ],
+        "previewURL": "https://kitaalef.com/worksheets/time-oven-batches"
+      },
+      {
+        "slug": "time-relay-clock",
+        "dimensions": [
+          839,
+          1186
+        ],
+        "previewURL": "https://kitaalef.com/worksheets/time-relay-clock"
+      },
+      {
+        "slug": "time-studio-overlap",
+        "dimensions": [
+          839,
+          1186
+        ],
+        "previewURL": "https://kitaalef.com/worksheets/time-studio-overlap"
+      },
+      {
+        "slug": "time-water-turns",
+        "dimensions": [
+          839,
+          1186
+        ],
+        "previewURL": "https://kitaalef.com/worksheets/time-water-turns"
+      },
+      {
+        "slug": "time-library-desk",
+        "dimensions": [
+          839,
+          1186
+        ],
+        "previewURL": "https://kitaalef.com/worksheets/time-library-desk"
+      },
+      {
+        "slug": "time-ferry-connection",
+        "dimensions": [
+          839,
+          1186
+        ],
+        "previewURL": "https://kitaalef.com/worksheets/time-ferry-connection"
+      },
+      {
+        "slug": "time-mobile-library",
+        "dimensions": [
+          839,
+          1186
+        ],
+        "previewURL": "https://kitaalef.com/worksheets/time-mobile-library"
+      },
+      {
+        "slug": "time-clock-repair",
+        "dimensions": [
+          839,
+          1186
+        ],
+        "previewURL": "https://kitaalef.com/worksheets/time-clock-repair"
+      }
+    ],
+    "localOnlyAccess": [
+      {
+        "slug": "time-museum-buses",
+        "guest": 401,
+        "other": 403,
+        "owner": 200
+      },
+      {
+        "slug": "time-theatre-reset",
+        "guest": 401,
+        "other": 403,
+        "owner": 200
+      },
+      {
+        "slug": "time-oven-batches",
+        "guest": 401,
+        "other": 403,
+        "owner": 200
+      },
+      {
+        "slug": "time-relay-clock",
+        "guest": 401,
+        "other": 403,
+        "owner": 200
+      },
+      {
+        "slug": "time-studio-overlap",
+        "guest": 401,
+        "other": 403,
+        "owner": 200
+      },
+      {
+        "slug": "time-water-turns",
+        "guest": 401,
+        "other": 403,
+        "owner": 200
+      },
+      {
+        "slug": "time-library-desk",
+        "guest": 401,
+        "other": 403,
+        "owner": 200
+      },
+      {
+        "slug": "time-ferry-connection",
+        "guest": 401,
+        "other": 403,
+        "owner": 200
+      },
+      {
+        "slug": "time-mobile-library",
+        "guest": 401,
+        "other": 403,
+        "owner": 200
+      },
+      {
+        "slug": "time-clock-repair",
+        "guest": 401,
+        "other": 403,
+        "owner": 200
+      }
+    ],
+    "localOnlyBrowser": {
+      "rows": [
+        {
+          "width": 320,
+          "rtl": true,
+          "card": true,
+          "detail": true,
+          "keyboardZoomFocus": true,
+          "saveGated": true,
+          "retryTested": true
+        },
+        {
+          "width": 390,
+          "rtl": true,
+          "card": true,
+          "detail": true,
+          "keyboardZoomFocus": true,
+          "saveGated": true,
+          "retryTested": false
+        },
+        {
+          "width": 430,
+          "rtl": true,
+          "card": true,
+          "detail": true,
+          "keyboardZoomFocus": true,
+          "saveGated": true,
+          "retryTested": false
+        },
+        {
+          "width": 768,
+          "rtl": true,
+          "card": true,
+          "detail": true,
+          "keyboardZoomFocus": true,
+          "saveGated": true,
+          "retryTested": false
+        },
+        {
+          "width": 1440,
+          "rtl": true,
+          "card": true,
+          "detail": true,
+          "keyboardZoomFocus": true,
+          "saveGated": true,
+          "retryTested": false
+        }
+      ],
+      "axe": [
+        {
+          "url": "http://127.0.0.1:3533/worksheets?band=%D7%94&subject=%D7%97%D7%A9%D7%91%D7%95%D7%9F+%D7%95%D7%A7%D7%A8%D7%99%D7%90%D7%AA+%D7%A0%D7%AA%D7%95%D7%A0%D7%99%D7%9D",
+          "passed": 26,
+          "violations": [],
+          "manual": [
+            "color-contrast",
+            "label-content-name-mismatch"
+          ]
+        },
+        {
+          "url": "http://127.0.0.1:3533/worksheets/time-museum-buses",
+          "passed": 28,
+          "violations": [],
+          "manual": [
+            "color-contrast",
+            "label-content-name-mismatch"
+          ]
+        },
+        {
+          "url": "http://127.0.0.1:3533/learn/reading-school-timetables",
+          "passed": 26,
+          "violations": [],
+          "manual": [
+            "color-contrast",
+            "label-content-name-mismatch"
+          ]
+        }
+      ]
+    },
+    "localOnlyMobile": [
+      {
+        "slug": "time-museum-buses",
+        "keyboardZoomAndFocus": true,
+        "title": "איזה קו יספיק לסיור",
+        "width": 320,
+        "alt": "העמוד הראשון של איזה קו יספיק לסיור עם סימן המים של KitaAlef",
+        "violations": [],
+        "manual": [
+          "color-contrast",
+          "label-content-name-mismatch"
+        ]
+      },
+      {
+        "slug": "time-theatre-reset",
+        "keyboardZoomAndFocus": true,
+        "title": "בין שתי הצגות",
+        "width": 320,
+        "alt": "העמוד הראשון של בין שתי הצגות עם סימן המים של KitaAlef",
+        "violations": [],
+        "manual": [
+          "color-contrast",
+          "label-content-name-mismatch"
+        ]
+      },
+      {
+        "slug": "time-oven-batches",
+        "keyboardZoomAndFocus": true,
+        "title": "תור לתנור",
+        "width": 320,
+        "alt": "העמוד הראשון של תור לתנור עם סימן המים של KitaAlef",
+        "violations": [],
+        "manual": [
+          "color-contrast",
+          "label-content-name-mismatch"
+        ]
+      },
+      {
+        "slug": "time-relay-clock",
+        "keyboardZoomAndFocus": true,
+        "title": "יומן השליחים",
+        "width": 320,
+        "alt": "העמוד הראשון של יומן השליחים עם סימן המים של KitaAlef",
+        "violations": [],
+        "manual": [
+          "color-contrast",
+          "label-content-name-mismatch"
+        ]
+      },
+      {
+        "slug": "time-studio-overlap",
+        "keyboardZoomAndFocus": true,
+        "title": "שידורים משני אולפנים",
+        "width": 320,
+        "alt": "העמוד הראשון של שידורים משני אולפנים עם סימן המים של KitaAlef",
+        "violations": [],
+        "manual": [
+          "color-contrast",
+          "label-content-name-mismatch"
+        ]
+      },
+      {
+        "slug": "time-water-turns",
+        "keyboardZoomAndFocus": true,
+        "title": "חלוקת מים בגינה",
+        "width": 320,
+        "alt": "העמוד הראשון של חלוקת מים בגינה עם סימן המים של KitaAlef",
+        "violations": [],
+        "manual": [
+          "color-contrast",
+          "label-content-name-mismatch"
+        ]
+      },
+      {
+        "slug": "time-library-desk",
+        "keyboardZoomAndFocus": true,
+        "title": "משמרות בספרייה",
+        "width": 320,
+        "alt": "העמוד הראשון של משמרות בספרייה עם סימן המים של KitaAlef",
+        "violations": [],
+        "manual": [
+          "color-contrast",
+          "label-content-name-mismatch"
+        ]
+      },
+      {
+        "slug": "time-ferry-connection",
+        "keyboardZoomAndFocus": true,
+        "title": "מהרכבת למעבורת",
+        "width": 320,
+        "alt": "העמוד הראשון של מהרכבת למעבורת עם סימן המים של KitaAlef",
+        "violations": [],
+        "manual": [
+          "color-contrast",
+          "label-content-name-mismatch"
+        ]
+      },
+      {
+        "slug": "time-mobile-library",
+        "keyboardZoomAndFocus": true,
+        "title": "תחנות הספרייה הניידת",
+        "width": 320,
+        "alt": "העמוד הראשון של תחנות הספרייה הניידת עם סימן המים של KitaAlef",
+        "violations": [],
+        "manual": [
+          "color-contrast",
+          "label-content-name-mismatch"
+        ]
+      },
+      {
+        "slug": "time-clock-repair",
+        "keyboardZoomAndFocus": true,
+        "title": "טעות בלוח החוגים",
+        "width": 320,
+        "alt": "העמוד הראשון של טעות בלוח החוגים עם סימן המים של KitaAlef",
+        "violations": [],
+        "manual": [
+          "color-contrast",
+          "label-content-name-mismatch"
+        ]
+      }
+    ],
+    "localOnlyInstalledApp": {
+      "manifestId": "http://127.0.0.1:3533/",
+      "registration": {
+        "badgeCount": 0,
+        "fileHandlers": []
+      },
+      "pages": [
+        {
+          "name": "installed-pwa-navigation",
+          "url": "http://127.0.0.1:3533/worksheets?band=%D7%94&subject=%D7%97%D7%A9%D7%91%D7%95%D7%9F+%D7%95%D7%A7%D7%A8%D7%99%D7%90%D7%AA+%D7%A0%D7%AA%D7%95%D7%A0%D7%99%D7%9D",
+          "width": 420,
+          "standalone": true
+        },
+        {
+          "name": "installed-pwa-worksheet",
+          "url": "http://127.0.0.1:3533/worksheets/time-museum-buses",
+          "width": 420,
+          "standalone": true
+        },
+        {
+          "name": "installed-pwa-registration",
+          "url": "http://127.0.0.1:3533/worksheets/time-museum-buses",
+          "width": 420,
+          "standalone": true
+        }
+      ]
+    },
+    "productionModeLocalBuild": "next build passed. Ten files separately rendered by the production print pipeline.",
+    "tests": 1345,
+    "typecheck": "pass",
+    "notice": "The isolated test database excludes additional editorial material. National counts use only production."
+  },
+  "blocker": "Render canceled the previous deployment because included build minutes were exhausted. Full acceptance requires a new release."
+}

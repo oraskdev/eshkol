@@ -1,6 +1,6 @@
 {
   "release": "63c26ee93e4a2a3fd12abeda298bddc5e61b3f3c",
-  "asOf": "2026-12-13T17:24:27.521505+00:00",
+  "asOf": "2026-12-13T19:31:30.100041+00:00",
   "site": "https://kitaalef.com",
   "requirement": "Ten distinct appropriate worksheets in each eligible age, subject, and named difficulty. All-level views deduplicate shared worksheets. Unmapped subjects require curriculum assessment.",
   "policy": "age-matched-source-v1",
@@ -41,7 +41,7 @@
   "snapshot": "worksheet-coverage-matrix.json",
   "liveCatalogue": "https://kitaalef.com/api/learning/worksheet-coverage",
   "publicSitemap": "https://kitaalef.com/sitemap.xml",
-  "continuation": "Use the existing :10 automation only. Reconcile Grade 6 volume, Grade 9 probability and Grade 5 map grids with live before choosing another eligible gap. Retest the three distinct batches on rollout. Use age-matched-source-v1 and keep curriculum review separate.",
+  "continuation": "Use the existing :10 automation only. Reconcile Grade 6 volume, Grade 9 probability, Grade 5 map grids and Grade 5 timetable reading with live before choosing another eligible gap. Retest the four distinct batches on rollout. Use age-matched-source-v1 and keep curriculum review separate.",
   "nextEditorialBatches": [
     {
       "band": "ז",
@@ -209,5 +209,26 @@
     ],
     "liveUnion": 5,
     "localUnion": 15
+  },
+  "pendingGradeFiveTimetables": {
+    "cohort": "ה",
+    "subject": "חשבון וקריאת נתונים",
+    "receipt": "grade-five-timetables-pending.json",
+    "liveNewDistinct": 0,
+    "localNewDistinct": 10,
+    "liveCounts": [
+      2,
+      2,
+      4,
+      2
+    ],
+    "localCounts": [
+      12,
+      12,
+      14,
+      12
+    ],
+    "liveUnion": 4,
+    "localUnion": 14
   }
 }
