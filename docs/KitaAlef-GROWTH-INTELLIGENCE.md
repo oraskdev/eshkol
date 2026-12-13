@@ -257,3 +257,7 @@ The directory reached 300 distinct schedules. A date-range check shows consecuti
 ## 2026-12-13 news and sampling
 
 [Release verification](KitaAlef-SAMPLING-NEWS-2026-12-13.md) covers the latest publication indicator, a verified Library of Congress teaching story, two interactive lessons and 24 checked exercises.
+
+## 2026-12-13 statistics sequence
+
+[Release verification](KitaAlef-STATISTICS-PATH-2026-12-13.md) covers a seven-lesson sequence, two interactive dot plots and 24 checked exercises.
