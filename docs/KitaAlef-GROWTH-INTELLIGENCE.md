@@ -1,5 +1,7 @@
 # KitaAlef Growth Intelligence — implementation and acceptance
 
+[Grade 5 map grids](KitaAlef-GRADE-FIVE-MAP-GRID-2026-12-13.md) adds ten locally verified investigations. Grade 6 volume and Grade 9 probability also await deployment. All thirty are excluded from live totals.
+
 [Stock market for children](KitaAlef-KIDS-MARKET-2026-12-13.md) has two illustrated lessons in each of four languages. All eight pages await rollout. No increase to public totals.
 
 [Grade 9 probability](KitaAlef-GRADE-NINE-PROBABILITY-2026-12-13.md) has one live match. Ten new worksheets and the earlier Grade 6 batch await deployment and live verification.

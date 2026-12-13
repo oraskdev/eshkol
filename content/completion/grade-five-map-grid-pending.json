@@ -1,0 +1,1360 @@
+{
+  "checkedUTC": "2026-12-13T17:24:27.521505+00:00",
+  "productionRelease": "63c26ee93e4a2a3fd12abeda298bddc5e61b3f3c",
+  "deployment": "dep-dcf80md9el5s73a2nc1g",
+  "catalogue": {
+    "eligibleCoverage": {
+      "total": 2548,
+      "satisfied": 1244,
+      "remaining": 1304,
+      "empty": 355
+    },
+    "eligiblePairs": 637,
+    "unionsChecked": 637,
+    "unionsAtTen": 335,
+    "pairsAllFourAtTen": 303,
+    "distinctWorksheets": 5624,
+    "curriculumAssessment": 2287,
+    "generalPreschoolURLs": 19,
+    "thresholdsDependingOnGeneralPreschool": [
+      {
+        "band": "גן 3–4",
+        "subject": "חשיבה מתמטית",
+        "level": "יישום",
+        "matching": 13,
+        "cohortSpecific": 3
+      },
+      {
+        "band": "גן 4–5",
+        "subject": "חשיבה מתמטית",
+        "level": "יישום",
+        "matching": 10,
+        "cohortSpecific": 0
+      },
+      {
+        "band": "גן 2–3",
+        "subject": "חשיבה מתמטית",
+        "level": "יישום",
+        "matching": 10,
+        "cohortSpecific": 0
+      },
+      {
+        "band": "גן 2–3",
+        "subject": "מתמטיקה",
+        "level": "יישום",
+        "matching": 15,
+        "cohortSpecific": 5
+      }
+    ]
+  },
+  "policy": "age-matched-source-v1",
+  "excludingGeneralPreschool": {
+    "total": 2548,
+    "satisfied": 1240,
+    "remaining": 1308,
+    "empty": 382
+  },
+  "sitemaps": [
+    {
+      "url": "https://kitaalef.com/sitemap.xml",
+      "result": "pass"
+    },
+    {
+      "url": "https://kitaalef.com/sitemaps/site.xml",
+      "entries": 25,
+      "result": "pass"
+    },
+    {
+      "url": "https://kitaalef.com/sitemaps/learning.xml",
+      "entries": 2031,
+      "result": "pass"
+    },
+    {
+      "url": "https://kitaalef.com/sitemaps/worksheets.xml",
+      "entries": 5728,
+      "result": "pass"
+    },
+    {
+      "url": "https://kitaalef.com/sitemaps/kindergarten.xml",
+      "entries": 402,
+      "result": "pass"
+    },
+    {
+      "url": "https://kitaalef.com/sitemaps/teachers.xml",
+      "entries": 7,
+      "result": "pass"
+    },
+    {
+      "url": "https://kitaalef.com/sitemaps/parents.xml",
+      "entries": 1,
+      "result": "pass"
+    },
+    {
+      "url": "https://kitaalef.com/sitemaps/students.xml",
+      "entries": 1,
+      "result": "pass"
+    },
+    {
+      "url": "https://kitaalef.com/sitemaps/exams.xml",
+      "entries": 2,
+      "result": "pass"
+    },
+    {
+      "url": "https://kitaalef.com/sitemaps/games.xml",
+      "entries": 32,
+      "result": "pass"
+    },
+    {
+      "url": "https://kitaalef.com/sitemaps/tools.xml",
+      "entries": 272,
+      "result": "pass"
+    },
+    {
+      "url": "https://kitaalef.com/sitemaps/calendar.xml",
+      "entries": 301,
+      "result": "pass"
+    },
+    {
+      "url": "https://kitaalef.com/sitemaps/magazine.xml",
+      "entries": 2248,
+      "result": "pass"
+    },
+    {
+      "url": "https://kitaalef.com/sitemaps/news.xml",
+      "entries": 4,
+      "result": "pass"
+    },
+    {
+      "url": "https://kitaalef.com/sitemaps/recent-news.xml",
+      "entries": 1,
+      "result": "pass"
+    },
+    {
+      "url": "https://kitaalef.com/sitemaps/languages.xml",
+      "entries": 6,
+      "result": "pass"
+    }
+  ],
+  "indexingConfirmed": false,
+  "liveFilters": [
+    {
+      "level": "",
+      "url": "https://kitaalef.com/worksheets?band=%D7%94&subject=%D7%92%D7%90%D7%95%D7%92%D7%A8%D7%A4%D7%99%D7%94+%D7%95%D7%9E%D7%AA%D7%9E%D7%98%D7%99%D7%A7%D7%94&level=",
+      "slugs": [
+        "four-tiles-one-pin",
+        "grid-cell-from-corner-uc",
+        "grid-count-lines-nodes-uc",
+        "grid-detect-swapped-coordinates",
+        "grid-gate-or-garden"
+      ]
+    },
+    {
+      "level": "בסיס",
+      "url": "https://kitaalef.com/worksheets?band=%D7%94&subject=%D7%92%D7%90%D7%95%D7%92%D7%A8%D7%A4%D7%99%D7%94+%D7%95%D7%9E%D7%AA%D7%9E%D7%98%D7%99%D7%A7%D7%94&level=%D7%91%D7%A1%D7%99%D7%A1",
+      "slugs": [
+        "grid-cell-from-corner-uc",
+        "grid-count-lines-nodes-uc"
+      ]
+    },
+    {
+      "level": "ביניים",
+      "url": "https://kitaalef.com/worksheets?band=%D7%94&subject=%D7%92%D7%90%D7%95%D7%92%D7%A8%D7%A4%D7%99%D7%94+%D7%95%D7%9E%D7%AA%D7%9E%D7%98%D7%99%D7%A7%D7%94&level=%D7%91%D7%99%D7%A0%D7%99%D7%99%D7%9D",
+      "slugs": [
+        "grid-cell-from-corner-uc",
+        "grid-count-lines-nodes-uc"
+      ]
+    },
+    {
+      "level": "יישום",
+      "url": "https://kitaalef.com/worksheets?band=%D7%94&subject=%D7%92%D7%90%D7%95%D7%92%D7%A8%D7%A4%D7%99%D7%94+%D7%95%D7%9E%D7%AA%D7%9E%D7%98%D7%99%D7%A7%D7%94&level=%D7%99%D7%99%D7%A9%D7%95%D7%9D",
+      "slugs": [
+        "four-tiles-one-pin",
+        "grid-cell-from-corner-uc",
+        "grid-count-lines-nodes-uc",
+        "grid-detect-swapped-coordinates",
+        "grid-gate-or-garden"
+      ]
+    },
+    {
+      "level": "העמקה",
+      "url": "https://kitaalef.com/worksheets?band=%D7%94&subject=%D7%92%D7%90%D7%95%D7%92%D7%A8%D7%A4%D7%99%D7%94+%D7%95%D7%9E%D7%AA%D7%9E%D7%98%D7%99%D7%A7%D7%94&level=%D7%94%D7%A2%D7%9E%D7%A7%D7%94",
+      "slugs": [
+        "grid-cell-from-corner-uc",
+        "grid-count-lines-nodes-uc"
+      ]
+    }
+  ],
+  "existingLivePrintChecks": [
+    {
+      "slug": "grid-gate-or-garden",
+      "tasks": 3,
+      "pages": 2,
+      "qr": [
+        {
+          "page": 1,
+          "url": "https://kitaalef.com/worksheets/grid-gate-or-garden"
+        },
+        {
+          "page": 2,
+          "url": "https://kitaalef.com/worksheets/grid-gate-or-garden"
+        }
+      ],
+      "signedContentHash": "2f535f54dc832549f8ab439b71eddde553c90bca34a2cffe57518b487c4f5022",
+      "previewHash": "9473aadaba4b2b89554240163e6f414eb0df865eea19422e59f58b2639c8008f",
+      "bodyPixelDifference": 0.894,
+      "watermarks": 2
+    },
+    {
+      "slug": "four-tiles-one-pin",
+      "tasks": 3,
+      "pages": 2,
+      "qr": [
+        {
+          "page": 1,
+          "url": "https://kitaalef.com/worksheets/four-tiles-one-pin"
+        },
+        {
+          "page": 2,
+          "url": "https://kitaalef.com/worksheets/four-tiles-one-pin"
+        }
+      ],
+      "signedContentHash": "7c71a5c6075eef407c602f6875a876c20e275fa5707128e51810af52fd274511",
+      "previewHash": "80324d02e866b931d0e51033e4565afb4220fbd25e486528b8f53eb847239b28",
+      "bodyPixelDifference": 0.81,
+      "watermarks": 2
+    },
+    {
+      "slug": "grid-detect-swapped-coordinates",
+      "tasks": 3,
+      "pages": 2,
+      "qr": [
+        {
+          "page": 1,
+          "url": "https://kitaalef.com/worksheets/grid-detect-swapped-coordinates"
+        },
+        {
+          "page": 2,
+          "url": "https://kitaalef.com/worksheets/grid-detect-swapped-coordinates"
+        }
+      ],
+      "signedContentHash": "a96e9c7d4799f94c842bf2408e95945ca3d08d426fbf1437568874ed75e1e3b3",
+      "previewHash": "a20698153570fcd0a79d7c23d8a5794db14049e1f3bb979e95dfd52f00e4d8a4",
+      "bodyPixelDifference": 0.8,
+      "watermarks": 2
+    },
+    {
+      "slug": "grid-count-lines-nodes-uc",
+      "tasks": 4,
+      "pages": 2,
+      "qr": [
+        {
+          "page": 1,
+          "url": "https://kitaalef.com/worksheets/grid-count-lines-nodes-uc"
+        },
+        {
+          "page": 2,
+          "url": "https://kitaalef.com/worksheets/grid-count-lines-nodes-uc"
+        }
+      ],
+      "signedContentHash": "7ea49e863bbcfdf7f2c521af57b1602f642d6621ef7c851f546a899095e9b79a",
+      "previewHash": "e47b2896a7b9e6f092fe5e24dc9c46b84ebdc5d2f348fc9d9017b31bc3edc3dc",
+      "bodyPixelDifference": 0.537,
+      "watermarks": 2
+    },
+    {
+      "slug": "grid-cell-from-corner-uc",
+      "tasks": 4,
+      "pages": 2,
+      "qr": [
+        {
+          "page": 1,
+          "url": "https://kitaalef.com/worksheets/grid-cell-from-corner-uc"
+        },
+        {
+          "page": 2,
+          "url": "https://kitaalef.com/worksheets/grid-cell-from-corner-uc"
+        }
+      ],
+      "signedContentHash": "f2e734db8b96bddc4bdda3ff5c1a9340701d42c1230df91b186dd7271c3410c4",
+      "previewHash": "d86774eeb4a2e9185367aab97f1a8af2048453d5b7f226effcc4059bee9cf289",
+      "bodyPixelDifference": 0.592,
+      "watermarks": 2
+    }
+  ],
+  "liveBrowser": {
+    "rows": [
+      {
+        "width": 320,
+        "rtl": true,
+        "card": true,
+        "detail": true,
+        "keyboardZoomFocus": true,
+        "saveGated": true,
+        "retryTested": true
+      },
+      {
+        "width": 390,
+        "rtl": true,
+        "card": true,
+        "detail": true,
+        "keyboardZoomFocus": true,
+        "saveGated": true,
+        "retryTested": false
+      },
+      {
+        "width": 430,
+        "rtl": true,
+        "card": true,
+        "detail": true,
+        "keyboardZoomFocus": true,
+        "saveGated": true,
+        "retryTested": false
+      },
+      {
+        "width": 768,
+        "rtl": true,
+        "card": true,
+        "detail": true,
+        "keyboardZoomFocus": true,
+        "saveGated": true,
+        "retryTested": false
+      },
+      {
+        "width": 1440,
+        "rtl": true,
+        "card": true,
+        "detail": true,
+        "keyboardZoomFocus": true,
+        "saveGated": true,
+        "retryTested": false
+      }
+    ],
+    "axe": [
+      {
+        "url": "https://kitaalef.com/worksheets?band=%D7%94&subject=%D7%92%D7%90%D7%95%D7%92%D7%A8%D7%A4%D7%99%D7%94+%D7%95%D7%9E%D7%AA%D7%9E%D7%98%D7%99%D7%A7%D7%94",
+        "passed": 28,
+        "violations": [],
+        "manual": [
+          "color-contrast",
+          "label-content-name-mismatch"
+        ]
+      },
+      {
+        "url": "https://kitaalef.com/worksheets/grid-count-lines-nodes-uc",
+        "passed": 26,
+        "violations": [],
+        "manual": [
+          "color-contrast",
+          "label-content-name-mismatch"
+        ]
+      },
+      {
+        "url": "https://kitaalef.com/learn/folded-map-grid-reference",
+        "passed": 25,
+        "violations": [],
+        "manual": [
+          "color-contrast",
+          "label-content-name-mismatch"
+        ]
+      }
+    ]
+  },
+  "liveInstalledApp": {
+    "release": "63c26ee93e4a2a3fd12abeda298bddc5e61b3f3c",
+    "manifestId": "https://kitaalef.com/",
+    "registration": {
+      "badgeCount": 0,
+      "fileHandlers": []
+    },
+    "pages": [
+      {
+        "name": "installed-pwa-navigation",
+        "url": "https://kitaalef.com/worksheets?band=%D7%94&subject=%D7%92%D7%90%D7%95%D7%92%D7%A8%D7%A4%D7%99%D7%94+%D7%95%D7%9E%D7%AA%D7%9E%D7%98%D7%99%D7%A7%D7%94",
+        "width": 420,
+        "standalone": true
+      },
+      {
+        "name": "installed-pwa-worksheet",
+        "url": "https://kitaalef.com/worksheets/grid-count-lines-nodes-uc",
+        "width": 420,
+        "standalone": true
+      },
+      {
+        "name": "installed-pwa-registration",
+        "url": "https://kitaalef.com/worksheets/grid-count-lines-nodes-uc",
+        "width": 420,
+        "standalone": true
+      }
+    ]
+  },
+  "signedChecks": {
+    "anonymousAction": 401,
+    "anonymousFile": 401,
+    "otherAccountFile": 403,
+    "authorizedFile": 200,
+    "cache": "no-store",
+    "pageSize": "A4",
+    "qr": "Both canonical footers decoded on every PDF",
+    "scope": "Five live, ten local. No private URLs or account details included."
+  },
+  "deploymentAttempt": {
+    "id": "dep-dcfbmq0u01pc73b65se0",
+    "sha": "464d5ae3736064fc58177429fe6768ddf4e1ad35",
+    "at": "2026-12-13T15:36:09.410289732Z",
+    "status": "build_failed",
+    "message": "==> Build canceled: your workspace has run out of build pipeline minutes for the current billing period."
+  },
+  "recheck": {
+    "at": "2026-12-13T17:24:26.223197+00:00",
+    "release": "63c26ee93e4a2a3fd12abeda298bddc5e61b3f3c",
+    "API_sha256": "8f031f87460dd0a925d14831e3169fdf9ec0889cf051fe5bff9076e51f3e136c",
+    "sitemap_sha256": "e647e01388fa1e8d1399236944b4d6013f2e9812aacea8d14ac787fe27506ea6",
+    "newPageStatus": {
+      "grid-harbour-beacons": 404,
+      "grid-orchard-fence": 404,
+      "grid-lake-fold": 404,
+      "grid-park-inset": 404,
+      "grid-river-crossing": 404,
+      "grid-picnic-plots": 404,
+      "grid-bike-meeting": 404,
+      "grid-festival-shift": 404,
+      "grid-trail-scale": 404,
+      "grid-market-detour": 404
+    }
+  },
+  "pendingBatches": {
+    "grade-six-volume-pending": {
+      "distinct": 10,
+      "inCatalogue": 0,
+      "inSitemap": 0,
+      "slugs": [
+        "layered-cube-exhibit",
+        "picnic-drink-station",
+        "missing-box-height",
+        "aquarium-fill-line",
+        "stairs-of-unit-blocks",
+        "orchard-crate-packing",
+        "kiln-clay-cutting",
+        "garden-drip-test",
+        "packing-same-volume",
+        "rain-barrel-transfer"
+      ]
+    },
+    "grade-nine-probability-pending": {
+      "distinct": 10,
+      "inCatalogue": 0,
+      "inSitemap": 0,
+      "slugs": [
+        "studio-light-pairs",
+        "library-display-draw",
+        "rover-distance-draw",
+        "garden-seed-trays",
+        "paired-spinner-sums",
+        "relay-order-lottery",
+        "museum-audio-choices",
+        "tile-bag-protocol",
+        "fairness-of-two-wheels",
+        "weather-station-simulation"
+      ]
+    },
+    "grade-five-map-grid-pending": {
+      "distinct": 10,
+      "inCatalogue": 0,
+      "inSitemap": 0,
+      "slugs": [
+        "grid-harbour-beacons",
+        "grid-orchard-fence",
+        "grid-lake-fold",
+        "grid-park-inset",
+        "grid-river-crossing",
+        "grid-picnic-plots",
+        "grid-bike-meeting",
+        "grid-festival-shift",
+        "grid-trail-scale",
+        "grid-market-detour"
+      ]
+    }
+  },
+  "handoffBuild": {
+    "baseRefName": "kitaalef-v2-handoff",
+    "headRefOid": "2206ec0d445b241828d84215243e4c15f39efa9c",
+    "mergeable": "MERGEABLE",
+    "state": "OPEN",
+    "statusCheckRollup": [
+      {
+        "__typename": "CheckRun",
+        "completedAt": "2026-12-13T17:23:35Z",
+        "conclusion": "SUCCESS",
+        "detailsUrl": "https://github.com/oraskdev/eshkol/actions/runs/49139015263/job/151159346196",
+        "name": "chromium",
+        "startedAt": "2026-12-13T17:13:21Z",
+        "status": "COMPLETED",
+        "workflowName": "Public browsing and installed PWA"
+      }
+    ]
+  },
+  "pending": {
+    "commit": "2206ec0d445b241828d84215243e4c15f39efa9c",
+    "pullRequest": 492,
+    "handoffCommit": "b85a937cbd9fee57f39a6b82ef735c7e6952af39",
+    "acceptedNewOnProduction": 0,
+    "source": "https://www.qcaa.qld.edu.au/downloads/aciqv9/mathematics/curriculum/ac9_maths_yr5_as_cd_alignment.pdf",
+    "standard": "AC9M5SP02",
+    "sourceSha256": "8c348f5305833c2b81a162a6a8ef613283bbdb012f52ce199964c61e082a7382",
+    "technicalSource": "https://gdal.org/en/stable/tutorials/geotransforms_tut.html",
+    "technicalSha256": "a34a6497b82d7c02cfea80d8bf5db806b7c389207249ed234fcbc386f2e774d9",
+    "localOnlyFilters": {
+      "filters": [
+        {
+          "url": "http://127.0.0.1:3531/worksheets?band=%D7%94&subject=%D7%92%D7%90%D7%95%D7%92%D7%A8%D7%A4%D7%99%D7%94+%D7%95%D7%9E%D7%AA%D7%9E%D7%98%D7%99%D7%A7%D7%94&level=",
+          "level": "",
+          "slugs": [
+            "four-tiles-one-pin",
+            "grid-bike-meeting",
+            "grid-cell-from-corner-uc",
+            "grid-count-lines-nodes-uc",
+            "grid-detect-swapped-coordinates",
+            "grid-festival-shift",
+            "grid-gate-or-garden",
+            "grid-harbour-beacons",
+            "grid-lake-fold",
+            "grid-market-detour",
+            "grid-orchard-fence",
+            "grid-park-inset",
+            "grid-picnic-plots",
+            "grid-river-crossing",
+            "grid-trail-scale"
+          ],
+          "acceptedSlugs": [
+            "grid-harbour-beacons",
+            "grid-orchard-fence",
+            "grid-lake-fold",
+            "grid-park-inset",
+            "grid-river-crossing",
+            "grid-picnic-plots",
+            "grid-bike-meeting",
+            "grid-festival-shift",
+            "grid-trail-scale",
+            "grid-market-detour"
+          ]
+        },
+        {
+          "url": "http://127.0.0.1:3531/worksheets?band=%D7%94&subject=%D7%92%D7%90%D7%95%D7%92%D7%A8%D7%A4%D7%99%D7%94+%D7%95%D7%9E%D7%AA%D7%9E%D7%98%D7%99%D7%A7%D7%94&level=%D7%91%D7%A1%D7%99%D7%A1",
+          "level": "בסיס",
+          "slugs": [
+            "grid-bike-meeting",
+            "grid-cell-from-corner-uc",
+            "grid-count-lines-nodes-uc",
+            "grid-festival-shift",
+            "grid-harbour-beacons",
+            "grid-lake-fold",
+            "grid-market-detour",
+            "grid-orchard-fence",
+            "grid-park-inset",
+            "grid-picnic-plots",
+            "grid-river-crossing",
+            "grid-trail-scale"
+          ],
+          "acceptedSlugs": [
+            "grid-harbour-beacons",
+            "grid-orchard-fence",
+            "grid-lake-fold",
+            "grid-park-inset",
+            "grid-river-crossing",
+            "grid-picnic-plots",
+            "grid-bike-meeting",
+            "grid-festival-shift",
+            "grid-trail-scale",
+            "grid-market-detour"
+          ]
+        },
+        {
+          "url": "http://127.0.0.1:3531/worksheets?band=%D7%94&subject=%D7%92%D7%90%D7%95%D7%92%D7%A8%D7%A4%D7%99%D7%94+%D7%95%D7%9E%D7%AA%D7%9E%D7%98%D7%99%D7%A7%D7%94&level=%D7%91%D7%99%D7%A0%D7%99%D7%99%D7%9D",
+          "level": "ביניים",
+          "slugs": [
+            "grid-bike-meeting",
+            "grid-cell-from-corner-uc",
+            "grid-count-lines-nodes-uc",
+            "grid-festival-shift",
+            "grid-harbour-beacons",
+            "grid-lake-fold",
+            "grid-market-detour",
+            "grid-orchard-fence",
+            "grid-park-inset",
+            "grid-picnic-plots",
+            "grid-river-crossing",
+            "grid-trail-scale"
+          ],
+          "acceptedSlugs": [
+            "grid-harbour-beacons",
+            "grid-orchard-fence",
+            "grid-lake-fold",
+            "grid-park-inset",
+            "grid-river-crossing",
+            "grid-picnic-plots",
+            "grid-bike-meeting",
+            "grid-festival-shift",
+            "grid-trail-scale",
+            "grid-market-detour"
+          ]
+        },
+        {
+          "url": "http://127.0.0.1:3531/worksheets?band=%D7%94&subject=%D7%92%D7%90%D7%95%D7%92%D7%A8%D7%A4%D7%99%D7%94+%D7%95%D7%9E%D7%AA%D7%9E%D7%98%D7%99%D7%A7%D7%94&level=%D7%99%D7%99%D7%A9%D7%95%D7%9D",
+          "level": "יישום",
+          "slugs": [
+            "four-tiles-one-pin",
+            "grid-bike-meeting",
+            "grid-cell-from-corner-uc",
+            "grid-count-lines-nodes-uc",
+            "grid-detect-swapped-coordinates",
+            "grid-festival-shift",
+            "grid-gate-or-garden",
+            "grid-harbour-beacons",
+            "grid-lake-fold",
+            "grid-market-detour",
+            "grid-orchard-fence",
+            "grid-park-inset",
+            "grid-picnic-plots",
+            "grid-river-crossing",
+            "grid-trail-scale"
+          ],
+          "acceptedSlugs": [
+            "grid-harbour-beacons",
+            "grid-orchard-fence",
+            "grid-lake-fold",
+            "grid-park-inset",
+            "grid-river-crossing",
+            "grid-picnic-plots",
+            "grid-bike-meeting",
+            "grid-festival-shift",
+            "grid-trail-scale",
+            "grid-market-detour"
+          ]
+        },
+        {
+          "url": "http://127.0.0.1:3531/worksheets?band=%D7%94&subject=%D7%92%D7%90%D7%95%D7%92%D7%A8%D7%A4%D7%99%D7%94+%D7%95%D7%9E%D7%AA%D7%9E%D7%98%D7%99%D7%A7%D7%94&level=%D7%94%D7%A2%D7%9E%D7%A7%D7%94",
+          "level": "העמקה",
+          "slugs": [
+            "grid-bike-meeting",
+            "grid-cell-from-corner-uc",
+            "grid-count-lines-nodes-uc",
+            "grid-festival-shift",
+            "grid-harbour-beacons",
+            "grid-lake-fold",
+            "grid-market-detour",
+            "grid-orchard-fence",
+            "grid-park-inset",
+            "grid-picnic-plots",
+            "grid-river-crossing",
+            "grid-trail-scale"
+          ],
+          "acceptedSlugs": [
+            "grid-harbour-beacons",
+            "grid-orchard-fence",
+            "grid-lake-fold",
+            "grid-park-inset",
+            "grid-river-crossing",
+            "grid-picnic-plots",
+            "grid-bike-meeting",
+            "grid-festival-shift",
+            "grid-trail-scale",
+            "grid-market-detour"
+          ]
+        }
+      ],
+      "lesson": "http://127.0.0.1:3531/learn/folded-map-grid-reference",
+      "linksFromLesson": [
+        "grid-harbour-beacons",
+        "grid-orchard-fence",
+        "grid-lake-fold",
+        "grid-park-inset",
+        "grid-river-crossing",
+        "grid-picnic-plots",
+        "grid-bike-meeting",
+        "grid-festival-shift",
+        "grid-trail-scale",
+        "grid-market-detour"
+      ]
+    },
+    "localOnlyPrintChecks": [
+      {
+        "slug": "grid-harbour-beacons",
+        "tasks": 4,
+        "pages": 2,
+        "qr": [
+          {
+            "page": 1,
+            "url": "https://kitaalef.com/worksheets/grid-harbour-beacons"
+          },
+          {
+            "page": 2,
+            "url": "https://kitaalef.com/worksheets/grid-harbour-beacons"
+          }
+        ],
+        "signedContentHash": "1527d7223402e76b6477dc72ec520b26edc03d754840d4789fa6f20db91d0e68",
+        "previewHash": "fac00640a2218bdbb7e9d0ff0207cd8dace9565e9c4a2e1d9a791433a828858e",
+        "bodyPixelDifference": 1.172,
+        "watermarks": 2
+      },
+      {
+        "slug": "grid-orchard-fence",
+        "tasks": 4,
+        "pages": 2,
+        "qr": [
+          {
+            "page": 1,
+            "url": "https://kitaalef.com/worksheets/grid-orchard-fence"
+          },
+          {
+            "page": 2,
+            "url": "https://kitaalef.com/worksheets/grid-orchard-fence"
+          }
+        ],
+        "signedContentHash": "4ffb8d6314d03a5a0bddd29be9c7097210befc4c6ea7225eb8877cdef98ce613",
+        "previewHash": "ad3df4811a21c017c59e7fe94077dd208b241cf78253af3b3909a1eb2575a5d2",
+        "bodyPixelDifference": 1.071,
+        "watermarks": 2
+      },
+      {
+        "slug": "grid-lake-fold",
+        "tasks": 4,
+        "pages": 2,
+        "qr": [
+          {
+            "page": 1,
+            "url": "https://kitaalef.com/worksheets/grid-lake-fold"
+          },
+          {
+            "page": 2,
+            "url": "https://kitaalef.com/worksheets/grid-lake-fold"
+          }
+        ],
+        "signedContentHash": "88cc4472690c2dc8684347825f31982ad04a7fc92116da9345c39cadac9c5adb",
+        "previewHash": "bec64b4065aa029cb1d4c43f376f97171d9fc080dadf1a67828368ed6b944139",
+        "bodyPixelDifference": 1.108,
+        "watermarks": 2
+      },
+      {
+        "slug": "grid-park-inset",
+        "tasks": 4,
+        "pages": 2,
+        "qr": [
+          {
+            "page": 1,
+            "url": "https://kitaalef.com/worksheets/grid-park-inset"
+          },
+          {
+            "page": 2,
+            "url": "https://kitaalef.com/worksheets/grid-park-inset"
+          }
+        ],
+        "signedContentHash": "cd9382bc287c884acd63707eda025cb79a2f26875315aa6b0678e26d0dc0e81e",
+        "previewHash": "61cabd998bee4d0354c83364c8494bd796b3b615218fe4d671aebc4c54a8805f",
+        "bodyPixelDifference": 1.107,
+        "watermarks": 2
+      },
+      {
+        "slug": "grid-river-crossing",
+        "tasks": 4,
+        "pages": 2,
+        "qr": [
+          {
+            "page": 1,
+            "url": "https://kitaalef.com/worksheets/grid-river-crossing"
+          },
+          {
+            "page": 2,
+            "url": "https://kitaalef.com/worksheets/grid-river-crossing"
+          }
+        ],
+        "signedContentHash": "403366b1885ce1c8f332cadc973cf14d852ea5ce1d188e0a5ab81ba8ce8b523b",
+        "previewHash": "06d6a5639a7fc989db25f8e01752717943ca5a3203f6c8c8bc7ac2c9c534b96a",
+        "bodyPixelDifference": 1.184,
+        "watermarks": 2
+      },
+      {
+        "slug": "grid-picnic-plots",
+        "tasks": 4,
+        "pages": 2,
+        "qr": [
+          {
+            "page": 1,
+            "url": "https://kitaalef.com/worksheets/grid-picnic-plots"
+          },
+          {
+            "page": 2,
+            "url": "https://kitaalef.com/worksheets/grid-picnic-plots"
+          }
+        ],
+        "signedContentHash": "d85bdd1167707b86da047a717a24ddf6f8a534d6a213514f5c0e8ce938eac44c",
+        "previewHash": "862ce631520a678eb44f98b2358ec25e0fb1328402fe090ff448f179703b3bc6",
+        "bodyPixelDifference": 1.157,
+        "watermarks": 2
+      },
+      {
+        "slug": "grid-bike-meeting",
+        "tasks": 4,
+        "pages": 2,
+        "qr": [
+          {
+            "page": 1,
+            "url": "https://kitaalef.com/worksheets/grid-bike-meeting"
+          },
+          {
+            "page": 2,
+            "url": "https://kitaalef.com/worksheets/grid-bike-meeting"
+          }
+        ],
+        "signedContentHash": "368209ab3a3c8e4b07aafd21689bc7e2fbfa75134e4a7b864e62f766723439b9",
+        "previewHash": "3b53ae9427ea8c9dc210b10b4d128b86b1bfccaf0c539a855371c8927b5d98ff",
+        "bodyPixelDifference": 1.075,
+        "watermarks": 2
+      },
+      {
+        "slug": "grid-festival-shift",
+        "tasks": 4,
+        "pages": 2,
+        "qr": [
+          {
+            "page": 1,
+            "url": "https://kitaalef.com/worksheets/grid-festival-shift"
+          },
+          {
+            "page": 2,
+            "url": "https://kitaalef.com/worksheets/grid-festival-shift"
+          }
+        ],
+        "signedContentHash": "1bd3c9d3fb852c714827edd241a704a6b2961844e4a4e977a3386ee2d7447153",
+        "previewHash": "97181c03ffb414bc1baff5f8b04f55757b8e58db4f6d60dfdff2250800faf4df",
+        "bodyPixelDifference": 1.236,
+        "watermarks": 2
+      },
+      {
+        "slug": "grid-trail-scale",
+        "tasks": 4,
+        "pages": 2,
+        "qr": [
+          {
+            "page": 1,
+            "url": "https://kitaalef.com/worksheets/grid-trail-scale"
+          },
+          {
+            "page": 2,
+            "url": "https://kitaalef.com/worksheets/grid-trail-scale"
+          }
+        ],
+        "signedContentHash": "1763617fb8517fe0a49f8600ae73371b694d0547b2ac434ded62639649f747d6",
+        "previewHash": "fb724c7438aa65838cf57ceea8e561348ddd6bceb82c8e64bcc76cdf6259e08a",
+        "bodyPixelDifference": 1.187,
+        "watermarks": 2
+      },
+      {
+        "slug": "grid-market-detour",
+        "tasks": 4,
+        "pages": 2,
+        "qr": [
+          {
+            "page": 1,
+            "url": "https://kitaalef.com/worksheets/grid-market-detour"
+          },
+          {
+            "page": 2,
+            "url": "https://kitaalef.com/worksheets/grid-market-detour"
+          }
+        ],
+        "signedContentHash": "21a16447b74a647ff5bcfb076e2287faf9e91cee1d6a90677087bb300e802a50",
+        "previewHash": "7251389d5fce803def774a7d6d088a0106ea28283830371047f5381e9b49f732",
+        "bodyPixelDifference": 1.287,
+        "watermarks": 2
+      }
+    ],
+    "localOnlyGrids": [
+      {
+        "slug": "grid-harbour-beacons",
+        "columns": 8,
+        "rows": 8,
+        "labelsPerAxis": 9,
+        "gridSidePoints": 120,
+        "textBottomPoints": [
+          644.2,
+          529.6
+        ]
+      },
+      {
+        "slug": "grid-orchard-fence",
+        "columns": 8,
+        "rows": 8,
+        "labelsPerAxis": 9,
+        "gridSidePoints": 120,
+        "textBottomPoints": [
+          633.6,
+          529.6
+        ]
+      },
+      {
+        "slug": "grid-lake-fold",
+        "columns": 8,
+        "rows": 8,
+        "labelsPerAxis": 9,
+        "gridSidePoints": 120,
+        "textBottomPoints": [
+          638.9,
+          529.6
+        ]
+      },
+      {
+        "slug": "grid-park-inset",
+        "columns": 8,
+        "rows": 8,
+        "labelsPerAxis": 9,
+        "gridSidePoints": 120,
+        "textBottomPoints": [
+          638.9,
+          529.6
+        ]
+      },
+      {
+        "slug": "grid-river-crossing",
+        "columns": 8,
+        "rows": 8,
+        "labelsPerAxis": 9,
+        "gridSidePoints": 120,
+        "textBottomPoints": [
+          638.9,
+          529.6
+        ]
+      },
+      {
+        "slug": "grid-picnic-plots",
+        "columns": 8,
+        "rows": 8,
+        "labelsPerAxis": 9,
+        "gridSidePoints": 120,
+        "textBottomPoints": [
+          638.9,
+          529.6
+        ]
+      },
+      {
+        "slug": "grid-bike-meeting",
+        "columns": 9,
+        "rows": 9,
+        "labelsPerAxis": 10,
+        "gridSidePoints": 120,
+        "textBottomPoints": [
+          633.6,
+          529.6
+        ]
+      },
+      {
+        "slug": "grid-festival-shift",
+        "columns": 8,
+        "rows": 8,
+        "labelsPerAxis": 9,
+        "gridSidePoints": 120,
+        "textBottomPoints": [
+          644.2,
+          529.6
+        ]
+      },
+      {
+        "slug": "grid-trail-scale",
+        "columns": 8,
+        "rows": 8,
+        "labelsPerAxis": 9,
+        "gridSidePoints": 120,
+        "textBottomPoints": [
+          638.9,
+          529.6
+        ]
+      },
+      {
+        "slug": "grid-market-detour",
+        "columns": 8,
+        "rows": 8,
+        "labelsPerAxis": 9,
+        "gridSidePoints": 120,
+        "textBottomPoints": [
+          649.4,
+          529.6
+        ]
+      }
+    ],
+    "localOnlyPreviewQR": [
+      {
+        "slug": "grid-harbour-beacons",
+        "dimensions": [
+          839,
+          1186
+        ],
+        "previewURL": "https://kitaalef.com/worksheets/grid-harbour-beacons"
+      },
+      {
+        "slug": "grid-orchard-fence",
+        "dimensions": [
+          839,
+          1186
+        ],
+        "previewURL": "https://kitaalef.com/worksheets/grid-orchard-fence"
+      },
+      {
+        "slug": "grid-lake-fold",
+        "dimensions": [
+          839,
+          1186
+        ],
+        "previewURL": "https://kitaalef.com/worksheets/grid-lake-fold"
+      },
+      {
+        "slug": "grid-park-inset",
+        "dimensions": [
+          839,
+          1186
+        ],
+        "previewURL": "https://kitaalef.com/worksheets/grid-park-inset"
+      },
+      {
+        "slug": "grid-river-crossing",
+        "dimensions": [
+          839,
+          1186
+        ],
+        "previewURL": "https://kitaalef.com/worksheets/grid-river-crossing"
+      },
+      {
+        "slug": "grid-picnic-plots",
+        "dimensions": [
+          839,
+          1186
+        ],
+        "previewURL": "https://kitaalef.com/worksheets/grid-picnic-plots"
+      },
+      {
+        "slug": "grid-bike-meeting",
+        "dimensions": [
+          839,
+          1186
+        ],
+        "previewURL": "https://kitaalef.com/worksheets/grid-bike-meeting"
+      },
+      {
+        "slug": "grid-festival-shift",
+        "dimensions": [
+          839,
+          1186
+        ],
+        "previewURL": "https://kitaalef.com/worksheets/grid-festival-shift"
+      },
+      {
+        "slug": "grid-trail-scale",
+        "dimensions": [
+          839,
+          1186
+        ],
+        "previewURL": "https://kitaalef.com/worksheets/grid-trail-scale"
+      },
+      {
+        "slug": "grid-market-detour",
+        "dimensions": [
+          839,
+          1186
+        ],
+        "previewURL": "https://kitaalef.com/worksheets/grid-market-detour"
+      }
+    ],
+    "localOnlyAccess": [
+      {
+        "slug": "grid-harbour-beacons",
+        "guest": 401,
+        "other": 403,
+        "owner": 200
+      },
+      {
+        "slug": "grid-orchard-fence",
+        "guest": 401,
+        "other": 403,
+        "owner": 200
+      },
+      {
+        "slug": "grid-lake-fold",
+        "guest": 401,
+        "other": 403,
+        "owner": 200
+      },
+      {
+        "slug": "grid-park-inset",
+        "guest": 401,
+        "other": 403,
+        "owner": 200
+      },
+      {
+        "slug": "grid-river-crossing",
+        "guest": 401,
+        "other": 403,
+        "owner": 200
+      },
+      {
+        "slug": "grid-picnic-plots",
+        "guest": 401,
+        "other": 403,
+        "owner": 200
+      },
+      {
+        "slug": "grid-bike-meeting",
+        "guest": 401,
+        "other": 403,
+        "owner": 200
+      },
+      {
+        "slug": "grid-festival-shift",
+        "guest": 401,
+        "other": 403,
+        "owner": 200
+      },
+      {
+        "slug": "grid-trail-scale",
+        "guest": 401,
+        "other": 403,
+        "owner": 200
+      },
+      {
+        "slug": "grid-market-detour",
+        "guest": 401,
+        "other": 403,
+        "owner": 200
+      }
+    ],
+    "localOnlyBrowser": {
+      "rows": [
+        {
+          "width": 320,
+          "rtl": true,
+          "card": true,
+          "detail": true,
+          "keyboardZoomFocus": true,
+          "saveGated": true,
+          "retryTested": true
+        },
+        {
+          "width": 390,
+          "rtl": true,
+          "card": true,
+          "detail": true,
+          "keyboardZoomFocus": true,
+          "saveGated": true,
+          "retryTested": false
+        },
+        {
+          "width": 430,
+          "rtl": true,
+          "card": true,
+          "detail": true,
+          "keyboardZoomFocus": true,
+          "saveGated": true,
+          "retryTested": false
+        },
+        {
+          "width": 768,
+          "rtl": true,
+          "card": true,
+          "detail": true,
+          "keyboardZoomFocus": true,
+          "saveGated": true,
+          "retryTested": false
+        },
+        {
+          "width": 1440,
+          "rtl": true,
+          "card": true,
+          "detail": true,
+          "keyboardZoomFocus": true,
+          "saveGated": true,
+          "retryTested": false
+        }
+      ],
+      "axe": [
+        {
+          "url": "http://127.0.0.1:3531/worksheets?band=%D7%94&subject=%D7%92%D7%90%D7%95%D7%92%D7%A8%D7%A4%D7%99%D7%94+%D7%95%D7%9E%D7%AA%D7%9E%D7%98%D7%99%D7%A7%D7%94",
+          "passed": 26,
+          "violations": [],
+          "manual": [
+            "color-contrast",
+            "label-content-name-mismatch"
+          ]
+        },
+        {
+          "url": "http://127.0.0.1:3531/worksheets/grid-harbour-beacons",
+          "passed": 28,
+          "violations": [],
+          "manual": [
+            "color-contrast",
+            "label-content-name-mismatch"
+          ]
+        },
+        {
+          "url": "http://127.0.0.1:3531/learn/folded-map-grid-reference",
+          "passed": 26,
+          "violations": [],
+          "manual": [
+            "color-contrast",
+            "label-content-name-mismatch"
+          ]
+        }
+      ]
+    },
+    "localOnlyMobile": [
+      {
+        "slug": "grid-harbour-beacons",
+        "keyboardZoomAndFocus": true,
+        "title": "מגדלורים על מפת הנמל",
+        "width": 320,
+        "alt": "העמוד הראשון של מגדלורים על מפת הנמל עם סימן המים של KitaAlef",
+        "violations": [],
+        "manual": [
+          "color-contrast",
+          "label-content-name-mismatch"
+        ]
+      },
+      {
+        "slug": "grid-orchard-fence",
+        "keyboardZoomAndFocus": true,
+        "title": "חלקת עצים וגדר עם שער",
+        "width": 320,
+        "alt": "העמוד הראשון של חלקת עצים וגדר עם שער עם סימן המים של KitaAlef",
+        "violations": [],
+        "manual": [
+          "color-contrast",
+          "label-content-name-mismatch"
+        ]
+      },
+      {
+        "slug": "grid-lake-fold",
+        "keyboardZoomAndFocus": true,
+        "title": "קיפול המפה לאורך האגם",
+        "width": 320,
+        "alt": "העמוד הראשון של קיפול המפה לאורך האגם עם סימן המים של KitaAlef",
+        "violations": [],
+        "manual": [
+          "color-contrast",
+          "label-content-name-mismatch"
+        ]
+      },
+      {
+        "slug": "grid-park-inset",
+        "keyboardZoomAndFocus": true,
+        "title": "מפה קטנה בתוך מפת העיר",
+        "width": 320,
+        "alt": "העמוד הראשון של מפה קטנה בתוך מפת העיר עם סימן המים של KitaAlef",
+        "violations": [],
+        "manual": [
+          "color-contrast",
+          "label-content-name-mismatch"
+        ]
+      },
+      {
+        "slug": "grid-river-crossing",
+        "keyboardZoomAndFocus": true,
+        "title": "איזה גשר מקצר את הדרך?",
+        "width": 320,
+        "alt": "העמוד הראשון של איזה גשר מקצר את הדרך? עם סימן המים של KitaAlef",
+        "violations": [],
+        "manual": [
+          "color-contrast",
+          "label-content-name-mismatch"
+        ]
+      },
+      {
+        "slug": "grid-picnic-plots",
+        "keyboardZoomAndFocus": true,
+        "title": "פינות משותפות באזור הפיקניק",
+        "width": 320,
+        "alt": "העמוד הראשון של פינות משותפות באזור הפיקניק עם סימן המים של KitaAlef",
+        "violations": [],
+        "manual": [
+          "color-contrast",
+          "label-content-name-mismatch"
+        ]
+      },
+      {
+        "slug": "grid-bike-meeting",
+        "keyboardZoomAndFocus": true,
+        "title": "שני רוכבים בדרך למפגש",
+        "width": 320,
+        "alt": "העמוד הראשון של שני רוכבים בדרך למפגש עם סימן המים של KitaAlef",
+        "violations": [],
+        "manual": [
+          "color-contrast",
+          "label-content-name-mismatch"
+        ]
+      },
+      {
+        "slug": "grid-festival-shift",
+        "keyboardZoomAndFocus": true,
+        "title": "מעבירים את יריד הספרים",
+        "width": 320,
+        "alt": "העמוד הראשון של מעבירים את יריד הספרים עם סימן המים של KitaAlef",
+        "violations": [],
+        "manual": [
+          "color-contrast",
+          "label-content-name-mismatch"
+        ]
+      },
+      {
+        "slug": "grid-trail-scale",
+        "keyboardZoomAndFocus": true,
+        "title": "מגלים את קנה המידה בשביל הטבע",
+        "width": 320,
+        "alt": "העמוד הראשון של מגלים את קנה המידה בשביל הטבע עם סימן המים של KitaAlef",
+        "violations": [],
+        "manual": [
+          "color-contrast",
+          "label-content-name-mismatch"
+        ]
+      },
+      {
+        "slug": "grid-market-detour",
+        "keyboardZoomAndFocus": true,
+        "title": "עבודות בדרך לשוק",
+        "width": 320,
+        "alt": "העמוד הראשון של עבודות בדרך לשוק עם סימן המים של KitaAlef",
+        "violations": [],
+        "manual": [
+          "color-contrast",
+          "label-content-name-mismatch"
+        ]
+      }
+    ],
+    "localOnlyInstalledApp": {
+      "manifestId": "http://127.0.0.1:3531/",
+      "registration": {
+        "badgeCount": 0,
+        "fileHandlers": []
+      },
+      "pages": [
+        {
+          "name": "installed-pwa-navigation",
+          "url": "http://127.0.0.1:3531/worksheets?band=%D7%94&subject=%D7%92%D7%90%D7%95%D7%92%D7%A8%D7%A4%D7%99%D7%94+%D7%95%D7%9E%D7%AA%D7%9E%D7%98%D7%99%D7%A7%D7%94",
+          "width": 420,
+          "standalone": true
+        },
+        {
+          "name": "installed-pwa-worksheet",
+          "url": "http://127.0.0.1:3531/worksheets/grid-harbour-beacons",
+          "width": 420,
+          "standalone": true
+        },
+        {
+          "name": "installed-pwa-registration",
+          "url": "http://127.0.0.1:3531/worksheets/grid-harbour-beacons",
+          "width": 420,
+          "standalone": true
+        }
+      ]
+    },
+    "productionModeLocalBuild": "next build passed. Ten files separately rendered by the production print pipeline.",
+    "tests": 1333,
+    "typecheck": "pass",
+    "notice": "The isolated test database excludes additional editorial material. National counts use only production."
+  },
+  "blocker": "Render canceled the previous deployment because included build minutes were exhausted. Full acceptance requires a new release."
+}
