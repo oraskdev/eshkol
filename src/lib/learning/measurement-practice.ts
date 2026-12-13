@@ -1,3 +1,4 @@
+import prices from "./price-practice.json";
 import money from "./money-practice.json";
 import imaging from "./imaging-practice.json";
 import frequency from "./frequency-practice.json";
@@ -23,13 +24,14 @@ import displacement from "./displacement-practice.json";
 import scales from "./scale-practice.json";
 import time from "./time-practice.json";
 
-const lessons = { ...money, ...imaging, ...frequency, ...spread, ...sampling, ...percentages, ...tables, ...unions, ...sorting, ...binary, ...groups, ...ratios, ...primes, ...division, ...place, ...decimals, ...fractions, ...displacement, ...scales, ...time, ...gradeThree, ...area, ...perimeter, ...graphs };
+const lessons = { ...prices, ...money, ...imaging, ...frequency, ...spread, ...sampling, ...percentages, ...tables, ...unions, ...sorting, ...binary, ...groups, ...ratios, ...primes, ...division, ...place, ...decimals, ...fractions, ...displacement, ...scales, ...time, ...gradeThree, ...area, ...perimeter, ...graphs };
 
 export function measurementPractice(slug: string) {
   return Object.hasOwn(lessons, slug) ? lessons[slug as keyof typeof lessons] : [];
 }
 
 export function practiceHeadings(slug: string, graph: boolean) {
+  if (Object.hasOwn(prices, slug)) return { questions: "תרגול בהשוואת מחירים ובהנחות", solutions: "פתרונות להשוואת מחירים ולהנחות" };
   if (Object.hasOwn(money, slug)) return { questions: "תרגול בחיסכון ובתכנון הוצאות", solutions: "פתרונות לתרגול בחיסכון ובתכנון הוצאות" };
   if (Object.hasOwn(imaging, slug)) return { questions: "תרגול בגודל תמונה ובנפח קובץ", solutions: "פתרונות לתרגול בגודל תמונה ובנפח קובץ" };
   if (slug === "simple-random-sample-lottery") return { questions: "תרגול בהגרלה ובדגימה", solutions: "פתרונות לתרגול בהגרלה ובדגימה" };

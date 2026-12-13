@@ -1,3 +1,4 @@
+import pathStyles from "./StatisticsPath.module.css";
 import { StatisticsPath } from "./StatisticsPath";
 import { notFound } from "next/navigation";
 import { resultPage } from "@/lib/learning/result-pages";
@@ -154,7 +155,15 @@ export async function LibrarySearch({
         ))}
         <button>{t("חיפוש")}</button>
       </form>
-      {t.locale === "he" && current === 1 && !q.trim() && !keys.some(key=>value(key)) && <StatisticsPath />}
+      {current === 1 && !q.trim() && !keys.some(key=>value(key)) && <>
+        {t.locale === "he" && <StatisticsPath />}
+        <nav className={pathStyles.path} id="shopping-practice" aria-labelledby="shopping-label">
+          <strong id="shopping-label">{t("מתמטיקה בקניות לכיתות ז׳–ט׳")}</strong>
+          <p>{t("שנו את גודל האריזה או את שיעור ההנחה ובדקו איך המחיר משתנה.")}</p>
+          <Link prefetch={false} href="/learn/unit-price-best-buy">{t("איזו אריזה משתלמת לפי המחיר ליחידה?")}</Link>
+          <Link prefetch={false} href="/learn/reverse-percentage-original-price">{t("מה היה המחיר לפני המבצע?")}</Link>
+        </nav>
+      </>}
       <div id="results">
         {(q.trim() || keys.some((k) => value(k))) && (
           <p>
