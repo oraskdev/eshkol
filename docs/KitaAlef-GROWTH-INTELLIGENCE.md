@@ -261,3 +261,7 @@ The directory reached 300 distinct schedules. A date-range check shows consecuti
 ## 2026-12-13 statistics sequence
 
 [Release verification](KitaAlef-STATISTICS-PATH-2026-12-13.md) covers a seven-lesson sequence, two interactive dot plots and 24 checked exercises.
+
+## 2026-12-13 library recovery and statistics practice
+
+[Release verification](KitaAlef-FREQUENCY-RECOVERY-2026-12-13.md) covers manual retry with filters, three updated lessons, a worked sampling explanation and 36 verified exercises.
