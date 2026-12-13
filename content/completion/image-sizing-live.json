@@ -1,0 +1,664 @@
+{
+  "asOf": "2026-12-13T03:31:28.397Z",
+  "previousRelease": "d456e8662aff5975d393766e2a9b10e4a2f7cbd0",
+  "render": {
+    "id": "dep-dcf0qtnlk1mc73a66140",
+    "status": "live",
+    "release": "e24e77d922a140909077fb4fd98605b3a7cb2fcb",
+    "finishedAt": "2026-12-13T03:30:39.148833Z"
+  },
+  "source": "db5a47c6c927bfb9534df0012ddca055ce4369d4",
+  "handoff": "https://github.com/oraskdev/eshkol/pull/455",
+  "production": "https://github.com/oraskdev/eshkol/pull/456",
+  "hostedChecks": [
+    "https://github.com/oraskdev/eshkol/actions/runs/49058920988/job/150905611622",
+    "https://github.com/oraskdev/eshkol/actions/runs/49060443589/job/150910515920"
+  ],
+  "localTests": 1273,
+  "localTypecheck": true,
+  "isolatedAuthAndFixture": {
+    "guest": {
+      "page": 307,
+      "csv": 307,
+      "cache": "private, no-store, max-age=0",
+      "csvCache": "private, no-store, max-age=0",
+      "robots": "noindex, nofollow, noarchive",
+      "ga": false
+    },
+    "admin": {
+      "page": 404,
+      "csv": 403,
+      "cache": "no-store",
+      "csvCache": "private, no-store, max-age=0",
+      "robots": "noindex, nofollow, noarchive",
+      "ga": false
+    },
+    "national": {
+      "page": 200,
+      "csv": 200,
+      "cache": "no-store",
+      "csvCache": "private, no-store, max-age=0",
+      "robots": "noindex, nofollow, noarchive",
+      "ga": true
+    },
+    "newsAge": true,
+    "sectionChecks": true,
+    "widths": [
+      320,
+      390,
+      430,
+      768,
+      1440
+    ],
+    "fresh": true,
+    "unavailable": true,
+    "none": true,
+    "pageErrors": []
+  },
+  "liveGuest": [
+    {
+      "path": "/admin/growth",
+      "status": 307,
+      "cache": "private, no-store, max-age=0",
+      "robots": "noindex, nofollow, noarchive"
+    },
+    {
+      "path": "/admin/growth/export",
+      "status": 307,
+      "cache": "private, no-store, max-age=0",
+      "robots": "noindex, nofollow, noarchive"
+    }
+  ],
+  "publicLessons": [
+    {
+      "url": "https://kitaalef.com/learn/pixel-density-print-size",
+      "canonical": true,
+      "crawlAllowed": true,
+      "questions": 12
+    },
+    {
+      "url": "https://kitaalef.com/learn/lossy-vs-lossless-files",
+      "canonical": true,
+      "crawlAllowed": true,
+      "questions": 12
+    }
+  ],
+  "lessonViewportChecks": [
+    {
+      "slug": "pixel-density-print-size",
+      "width": 320,
+      "overflow": 0,
+      "keyboard": true,
+      "reset": true,
+      "crossLink": true
+    },
+    {
+      "slug": "pixel-density-print-size",
+      "width": 390,
+      "overflow": 0,
+      "keyboard": true,
+      "reset": true,
+      "axe": [],
+      "crossLink": true
+    },
+    {
+      "slug": "pixel-density-print-size",
+      "width": 430,
+      "overflow": 0,
+      "keyboard": true,
+      "reset": true,
+      "crossLink": true
+    },
+    {
+      "slug": "pixel-density-print-size",
+      "width": 768,
+      "overflow": 0,
+      "keyboard": true,
+      "reset": true,
+      "crossLink": true
+    },
+    {
+      "slug": "pixel-density-print-size",
+      "width": 1440,
+      "overflow": 0,
+      "keyboard": true,
+      "reset": true,
+      "crossLink": true
+    },
+    {
+      "slug": "lossy-vs-lossless-files",
+      "width": 320,
+      "overflow": 0,
+      "keyboard": true,
+      "reset": true,
+      "crossLink": true
+    },
+    {
+      "slug": "lossy-vs-lossless-files",
+      "width": 390,
+      "overflow": 0,
+      "keyboard": true,
+      "reset": true,
+      "axe": [],
+      "crossLink": true
+    },
+    {
+      "slug": "lossy-vs-lossless-files",
+      "width": 430,
+      "overflow": 0,
+      "keyboard": true,
+      "reset": true,
+      "crossLink": true
+    },
+    {
+      "slug": "lossy-vs-lossless-files",
+      "width": 768,
+      "overflow": 0,
+      "keyboard": true,
+      "reset": true,
+      "crossLink": true
+    },
+    {
+      "slug": "lossy-vs-lossless-files",
+      "width": 1440,
+      "overflow": 0,
+      "keyboard": true,
+      "reset": true,
+      "crossLink": true
+    }
+  ],
+  "protectedLessonChecks": [
+    {
+      "slug": "pixel-density-print-size",
+      "tasks": 12,
+      "pages": 8,
+      "qr": [
+        {
+          "page": 1,
+          "url": "https://kitaalef.com/learn/pixel-density-print-size"
+        },
+        {
+          "page": 2,
+          "url": "https://kitaalef.com/learn/pixel-density-print-size"
+        },
+        {
+          "page": 3,
+          "url": "https://kitaalef.com/learn/pixel-density-print-size"
+        },
+        {
+          "page": 4,
+          "url": "https://kitaalef.com/learn/pixel-density-print-size"
+        },
+        {
+          "page": 5,
+          "url": "https://kitaalef.com/learn/pixel-density-print-size"
+        },
+        {
+          "page": 6,
+          "url": "https://kitaalef.com/learn/pixel-density-print-size"
+        },
+        {
+          "page": 7,
+          "url": "https://kitaalef.com/learn/pixel-density-print-size"
+        },
+        {
+          "page": 8,
+          "url": "https://kitaalef.com/learn/pixel-density-print-size"
+        }
+      ],
+      "sha256": "a667c8bb59db7d891097756da76ed3efdf6a807b95ed5d1630a037801c86e0fe",
+      "previewSHA256": "6df33e12215b5936744131a0538cd2a1af6e569858756e52fce9ba39734183f8",
+      "previewDifference": 0.951,
+      "watermarks": 8,
+      "quiz": true,
+      "guest": 401,
+      "otherAccount": 403
+    },
+    {
+      "slug": "lossy-vs-lossless-files",
+      "tasks": 12,
+      "pages": 8,
+      "qr": [
+        {
+          "page": 1,
+          "url": "https://kitaalef.com/learn/lossy-vs-lossless-files"
+        },
+        {
+          "page": 2,
+          "url": "https://kitaalef.com/learn/lossy-vs-lossless-files"
+        },
+        {
+          "page": 3,
+          "url": "https://kitaalef.com/learn/lossy-vs-lossless-files"
+        },
+        {
+          "page": 4,
+          "url": "https://kitaalef.com/learn/lossy-vs-lossless-files"
+        },
+        {
+          "page": 5,
+          "url": "https://kitaalef.com/learn/lossy-vs-lossless-files"
+        },
+        {
+          "page": 6,
+          "url": "https://kitaalef.com/learn/lossy-vs-lossless-files"
+        },
+        {
+          "page": 7,
+          "url": "https://kitaalef.com/learn/lossy-vs-lossless-files"
+        },
+        {
+          "page": 8,
+          "url": "https://kitaalef.com/learn/lossy-vs-lossless-files"
+        }
+      ],
+      "sha256": "39428392e91cd5f3c778ca6bdd91dce306c3fced36dc26c77371071e49d97d5d",
+      "previewSHA256": "b090d8275aa413e977ecc39fc15e39781b7ba48c741f952300e094b21b81a6ef",
+      "previewDifference": 2.672,
+      "watermarks": 8,
+      "quiz": true,
+      "guest": 401,
+      "otherAccount": 403
+    }
+  ],
+  "sitemaps": [
+    {
+      "url": "https://kitaalef.com/sitemap.xml",
+      "result": "pass"
+    },
+    {
+      "url": "https://kitaalef.com/sitemaps/site.xml",
+      "entries": 25,
+      "result": "pass"
+    },
+    {
+      "url": "https://kitaalef.com/sitemaps/learning.xml",
+      "entries": 2031,
+      "result": "pass"
+    },
+    {
+      "url": "https://kitaalef.com/sitemaps/worksheets.xml",
+      "entries": 5698,
+      "result": "pass"
+    },
+    {
+      "url": "https://kitaalef.com/sitemaps/kindergarten.xml",
+      "entries": 402,
+      "result": "pass"
+    },
+    {
+      "url": "https://kitaalef.com/sitemaps/teachers.xml",
+      "entries": 7,
+      "result": "pass"
+    },
+    {
+      "url": "https://kitaalef.com/sitemaps/parents.xml",
+      "entries": 1,
+      "result": "pass"
+    },
+    {
+      "url": "https://kitaalef.com/sitemaps/students.xml",
+      "entries": 1,
+      "result": "pass"
+    },
+    {
+      "url": "https://kitaalef.com/sitemaps/exams.xml",
+      "entries": 2,
+      "result": "pass"
+    },
+    {
+      "url": "https://kitaalef.com/sitemaps/games.xml",
+      "entries": 32,
+      "result": "pass"
+    },
+    {
+      "url": "https://kitaalef.com/sitemaps/tools.xml",
+      "entries": 272,
+      "result": "pass"
+    },
+    {
+      "url": "https://kitaalef.com/sitemaps/calendar.xml",
+      "entries": 301,
+      "result": "pass"
+    },
+    {
+      "url": "https://kitaalef.com/sitemaps/magazine.xml",
+      "entries": 2247,
+      "result": "pass"
+    },
+    {
+      "url": "https://kitaalef.com/sitemaps/news.xml",
+      "entries": 4,
+      "result": "pass"
+    },
+    {
+      "url": "https://kitaalef.com/sitemaps/recent-news.xml",
+      "entries": 2,
+      "result": "pass"
+    },
+    {
+      "url": "https://kitaalef.com/sitemaps/languages.xml",
+      "entries": 6,
+      "result": "pass"
+    }
+  ],
+  "eligibleInventory": {
+    "eligibleCoverage": {
+      "total": 2548,
+      "satisfied": 1232,
+      "remaining": 1316,
+      "empty": 355
+    },
+    "eligiblePairs": 637,
+    "policy": "age-matched-source-v1"
+  },
+  "counts": {
+    "guides": 2238,
+    "lessons": 2030,
+    "worksheets": 5594,
+    "workedExercises": 2637,
+    "detailedExplanations": 1025,
+    "calendarAndInstitutionPages": 300,
+    "games": 31,
+    "toolsAndGames": 301,
+    "calendarPages": 300,
+    "institutions": 56,
+    "healthyNewsSources": 103,
+    "publicPagesExcludingNews": 10482,
+    "reviewedIntents": 824,
+    "reviewedPhrases": 4739
+  },
+  "distinctPublicCanonicals": 11023,
+  "newsFeed": {
+    "items": 4,
+    "latest": "2026-12-13T00:28:32+00:00"
+  },
+  "non200ProgressPolls": [
+    "2026-12-13T03:29:06Z 502",
+    "2026-12-13T03:29:23Z 502",
+    "2026-12-13T03:29:39Z 502",
+    "2026-12-13T03:29:55Z 502",
+    "2026-12-13T03:30:12Z 502",
+    "2026-12-13T03:30:29Z 502"
+  ],
+  "limitations": [
+    "Google, Bing and signed-in production admin outcomes are unconfirmed. Signed-in role checks used isolated fixtures.",
+    "QA learner downloads and quizzes used two existing test accounts. Exclude this activity from interpretation of traffic.",
+    "Do not infer indexed URLs or increased audience from sitemap or crawl checks.",
+    "No subscription, limit or network changes."
+  ],
+  "statisticsPath": {
+    "slugs": [
+      "/learn/simple-random-sample-lottery",
+      "/learn/sample-count-projection",
+      "/learn/repeated-sample-range",
+      "/learn/mean-from-frequency-table",
+      "/learn/median-from-frequency-table",
+      "/learn/mean-absolute-distance",
+      "/learn/compare-means-by-spread"
+    ],
+    "axe": [],
+    "opened": true,
+    "filtered": true,
+    "errors": []
+  },
+  "liveNavigation": [
+    {
+      "path": "/learn",
+      "links": [
+        "/learn/simple-random-sample-lottery",
+        "/learn/sample-count-projection",
+        "/learn/repeated-sample-range",
+        "/learn/mean-from-frequency-table",
+        "/learn/median-from-frequency-table",
+        "/learn/mean-absolute-distance",
+        "/learn/compare-means-by-spread"
+      ],
+      "current": 0,
+      "nextStep": [
+        "/learn/simple-random-sample-lottery"
+      ]
+    },
+    {
+      "path": "/learn/simple-random-sample-lottery",
+      "links": [
+        "/learn/sample-count-projection",
+        "/learn/repeated-sample-range",
+        "/learn/mean-from-frequency-table",
+        "/learn/median-from-frequency-table",
+        "/learn/mean-absolute-distance",
+        "/learn/compare-means-by-spread"
+      ],
+      "current": 1,
+      "nextStep": [
+        "/learn/sample-count-projection"
+      ]
+    },
+    {
+      "path": "/learn/sample-count-projection",
+      "links": [
+        "/learn/simple-random-sample-lottery",
+        "/learn/repeated-sample-range",
+        "/learn/mean-from-frequency-table",
+        "/learn/median-from-frequency-table",
+        "/learn/mean-absolute-distance",
+        "/learn/compare-means-by-spread"
+      ],
+      "current": 1,
+      "nextStep": [
+        "/learn/repeated-sample-range"
+      ]
+    },
+    {
+      "path": "/learn/repeated-sample-range",
+      "links": [
+        "/learn/simple-random-sample-lottery",
+        "/learn/sample-count-projection",
+        "/learn/mean-from-frequency-table",
+        "/learn/median-from-frequency-table",
+        "/learn/mean-absolute-distance",
+        "/learn/compare-means-by-spread"
+      ],
+      "current": 1,
+      "nextStep": [
+        "/learn/mean-from-frequency-table"
+      ]
+    },
+    {
+      "path": "/learn/mean-from-frequency-table",
+      "links": [
+        "/learn/simple-random-sample-lottery",
+        "/learn/sample-count-projection",
+        "/learn/repeated-sample-range",
+        "/learn/median-from-frequency-table",
+        "/learn/mean-absolute-distance",
+        "/learn/compare-means-by-spread"
+      ],
+      "current": 1,
+      "nextStep": [
+        "/learn/median-from-frequency-table"
+      ]
+    },
+    {
+      "path": "/learn/median-from-frequency-table",
+      "links": [
+        "/learn/simple-random-sample-lottery",
+        "/learn/sample-count-projection",
+        "/learn/repeated-sample-range",
+        "/learn/mean-from-frequency-table",
+        "/learn/mean-absolute-distance",
+        "/learn/compare-means-by-spread"
+      ],
+      "current": 1,
+      "nextStep": [
+        "/learn/mean-absolute-distance"
+      ]
+    },
+    {
+      "path": "/learn/mean-absolute-distance",
+      "links": [
+        "/learn/simple-random-sample-lottery",
+        "/learn/sample-count-projection",
+        "/learn/repeated-sample-range",
+        "/learn/mean-from-frequency-table",
+        "/learn/median-from-frequency-table",
+        "/learn/compare-means-by-spread"
+      ],
+      "current": 1,
+      "nextStep": [
+        "/learn/compare-means-by-spread"
+      ]
+    },
+    {
+      "path": "/learn/compare-means-by-spread",
+      "links": [
+        "/learn/simple-random-sample-lottery",
+        "/learn/sample-count-projection",
+        "/learn/repeated-sample-range",
+        "/learn/mean-from-frequency-table",
+        "/learn/median-from-frequency-table",
+        "/learn/mean-absolute-distance"
+      ],
+      "current": 1,
+      "nextStep": []
+    }
+  ],
+  "installed": {
+    "current": "https://kitaalef.com/sw.js",
+    "cache": true,
+    "offline": true,
+    "controlled": true,
+    "offlineAndBack": true
+  },
+  "isolatedGatewayReplay": {
+    "isolated": true,
+    "result": [
+      {
+        "path": "/",
+        "status": 502,
+        "recovered": true,
+        "widths": [
+          320,
+          390,
+          430,
+          768,
+          1440
+        ]
+      },
+      {
+        "path": "/learn/uptime-percent?demo=23",
+        "status": 503,
+        "recovered": true,
+        "widths": [
+          320,
+          390,
+          430,
+          768,
+          1440
+        ]
+      },
+      {
+        "path": "/learn?q=demo=23",
+        "status": 502,
+        "recovered": true,
+        "widths": [
+          320,
+          390,
+          430,
+          768,
+          1440
+        ]
+      },
+      {
+        "path": "/learn",
+        "status": 503,
+        "recovered": true,
+        "widths": [
+          320,
+          390,
+          430,
+          768,
+          1440
+        ]
+      },
+      {
+        "path": "/learn/?band=7",
+        "status": 504,
+        "recovered": true,
+        "widths": [
+          320,
+          390,
+          430,
+          768,
+          1440
+        ]
+      }
+    ],
+    "unchangedRoutes": 4,
+    "keys": [
+      "/icons/icon-192.png",
+      "/icons/icon-512.png",
+      "/offline"
+    ],
+    "workerSha256": "284d568d88627d1970b7467cd45e6c78f34a522318d9a93b68b5ab6137a66328"
+  },
+  "updatedLessonLastmod": "2026-12-13",
+  "publicMediaBeforeAndAfter": [
+    {
+      "url": "https://kitaalef.com/media/editorial/library-of-congress-census-punch-cards/wide.webp?v=cover",
+      "dimensions": [
+        1200,
+        675
+      ],
+      "bytes": 10040,
+      "sha256": "deb704266ed31a5ed3ff45bb4d3abb59c7307e7b0a17481edf9766e7972b074a",
+      "cache": "public, max-age=3600, stale-while-revalidate=86400"
+    },
+    {
+      "url": "https://kitaalef.com/media/editorial/library-of-congress-census-punch-cards/card.webp?v=cover",
+      "dimensions": [
+        640,
+        360
+      ],
+      "bytes": 5216,
+      "sha256": "76a1ffcc1b48e46c259082364f9d4028f869af2fac40f66a07ee82ce6daf2815",
+      "cache": "public, max-age=3600, stale-while-revalidate=86400"
+    },
+    {
+      "url": "https://kitaalef.com/media/editorial/library-of-congress-primary-source-module/wide.webp?v=866acf3b3c29-w1",
+      "dimensions": [
+        1200,
+        675
+      ],
+      "bytes": 102394,
+      "sha256": "fd3a0cc2755e93e8e0c4fd7f3a4fd491622eb24e52c370345377c5e9a9a0117f",
+      "cache": "public, max-age=31536000, immutable"
+    },
+    {
+      "url": "https://kitaalef.com/media/editorial/library-of-congress-primary-source-module/card.webp?v=866acf3b3c29-w1",
+      "dimensions": [
+        640,
+        360
+      ],
+      "bytes": 33790,
+      "sha256": "66e9d8794bcd790b8aeb269004ee08dde9c0e28b545dfeb61fe2aac08b14d90a",
+      "cache": "public, max-age=31536000, immutable"
+    }
+  ],
+  "isolatedRenderComparison": {
+    "isolated": true,
+    "slug": "image-size-test",
+    "category": "elementary",
+    "allSizes": {
+      "card-c2.webp": 5568,
+      "wide-c2.webp": 9984,
+      "square-c2.webp": 12724,
+      "standard-c2.webp": 11220
+    },
+    "cardOnly": {
+      "card-c2.webp": 5568
+    },
+    "avoidedBytes": 33928,
+    "identicalCardSHA256": "cccc7b3b691bca9186e3940ec71515afb4c8bb28cfd665c948fac9b5acfbef9b"
+  }
+}
