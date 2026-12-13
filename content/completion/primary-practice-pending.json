@@ -1,0 +1,553 @@
+{
+  "status": "awaiting deployment",
+  "base": "36ddf75ff2f67ffc4934421160db4f7cdeb0c5c1",
+  "commit": "a80938298685fa77825574a4301da59d82ecddea",
+  "pr": "https://github.com/oraskdev/eshkol/pull/502",
+  "ci": {
+    "baseRefName": "kitaalef-v2-handoff",
+    "headRefOid": "a80938298685fa77825574a4301da59d82ecddea",
+    "mergeable": "MERGEABLE",
+    "state": "OPEN",
+    "statusCheckRollup": [
+      {
+        "__typename": "CheckRun",
+        "completedAt": "2026-12-13T22:11:56Z",
+        "conclusion": "SUCCESS",
+        "detailsUrl": "https://github.com/oraskdev/eshkol/actions/runs/49169145818/job/151255608289",
+        "name": "chromium",
+        "startedAt": "2026-12-13T21:56:06Z",
+        "status": "COMPLETED",
+        "workflowName": "Public browsing and installed PWA"
+      }
+    ]
+  },
+  "handoff": "8acd07964e310fe85facc874611d68ccfae341b4",
+  "live": {
+    "time": "2026-12-13T22:12:32.864055+00:00",
+    "public": {
+      "/learn/first-number-notebook": {
+        "status": 200,
+        "selfCanonical": true,
+        "practiceHints": 0,
+        "noindex": false,
+        "inLearningSitemap": true
+      },
+      "/learn/two-digit-strategies": {
+        "status": 200,
+        "selfCanonical": true,
+        "practiceHints": 0,
+        "noindex": false,
+        "inLearningSitemap": true
+      },
+      "/learn/groups-and-products": {
+        "status": 200,
+        "selfCanonical": true,
+        "practiceHints": 0,
+        "noindex": false,
+        "inLearningSitemap": true
+      },
+      "/learn/fraction-units-and-wholes": {
+        "status": 200,
+        "selfCanonical": true,
+        "practiceHints": 0,
+        "noindex": false,
+        "inLearningSitemap": true
+      }
+    },
+    "guest": {
+      "/admin/analytics/search": {
+        "status": 307,
+        "robots": "noindex, nofollow, noarchive",
+        "cache": "private, no-store, max-age=0"
+      },
+      "/admin/growth": {
+        "status": 307,
+        "robots": "noindex, nofollow, noarchive",
+        "cache": "private, no-store, max-age=0"
+      },
+      "/admin/growth/export": {
+        "status": 307,
+        "robots": "noindex, nofollow, noarchive",
+        "cache": "private, no-store, max-age=0"
+      },
+      "/admin/growth/operations": {
+        "status": 307,
+        "robots": "noindex, nofollow, noarchive",
+        "cache": "private, no-store, max-age=0"
+      },
+      "/admin/growth/accounts/export": {
+        "status": 307,
+        "robots": "noindex, nofollow, noarchive",
+        "cache": "private, no-store, max-age=0"
+      }
+    },
+    "asOf": "2026-12-13T22:12:33.652Z",
+    "release": "63c26ee93e4a2a3fd12abeda298bddc5e61b3f3c",
+    "acceptanceCounts": {
+      "guides": 2238,
+      "lessons": 2030,
+      "worksheets": 5624,
+      "workedExercises": 2989,
+      "detailedExplanations": 1025,
+      "calendarAndInstitutionPages": 300,
+      "games": 31,
+      "toolsAndGames": 301,
+      "calendarPages": 300,
+      "institutions": 56,
+      "healthyNewsSources": 103,
+      "publicPagesExcludingNews": 10512,
+      "reviewedIntents": 824,
+      "reviewedPhrases": 4739
+    },
+    "distinctPublicCanonicals": 11054
+  },
+  "existingLivePrints": {
+    "release": "63c26ee93e4a2a3fd12abeda298bddc5e61b3f3c",
+    "at": "2026-12-13T21:56:49.690554+00:00",
+    "checks": [
+      {
+        "slug": "first-number-notebook",
+        "pages": 2,
+        "qrMatched": 2,
+        "watermarks": 2,
+        "originalHash": "9d8c3a7cda77a783c0f944e02aedc38f1b4acdae903d24eb3413138c372af03a",
+        "previewHash": "293d48fb177292a38d6b98fae7b39f03bfc486355c5bfa75f402532074224bf4",
+        "firstPageMeanDiff": 0.568,
+        "owner": 200,
+        "anonymous": 401,
+        "other": 403
+      },
+      {
+        "slug": "two-digit-strategies",
+        "pages": 2,
+        "qrMatched": 2,
+        "watermarks": 2,
+        "originalHash": "afe911b9a3075c202536613d535137be83401c49f7aad9fa166cd2dd379ea42d",
+        "previewHash": "6612e42eb840213b57082b5e91730229767a43dd68894ef66631e35756209e36",
+        "firstPageMeanDiff": 0.744,
+        "owner": 200,
+        "anonymous": 401,
+        "other": 403
+      },
+      {
+        "slug": "groups-and-products",
+        "pages": 2,
+        "qrMatched": 2,
+        "watermarks": 2,
+        "originalHash": "027c0b9690d2d5ed12b18d87a66d151b2e3fc83541f1ceece255a3888df5c7a7",
+        "previewHash": "5edfc0cea1ae14c53188c639b371beb1ea8369ec7511df86699b0180bb09a260",
+        "firstPageMeanDiff": 0.857,
+        "owner": 200,
+        "anonymous": 401,
+        "other": 403
+      },
+      {
+        "slug": "fraction-units-and-wholes",
+        "pages": 2,
+        "qrMatched": 2,
+        "watermarks": 2,
+        "originalHash": "72089471b1ce4379993ea508a7f6156421c60e4cf514796d041075c423b3ef44",
+        "previewHash": "77d9a7bd5f0139073fed48b3f70b46c3765e021be376816b9f49ae644e537b9b",
+        "firstPageMeanDiff": 1.061,
+        "owner": 200,
+        "anonymous": 401,
+        "other": 403
+      }
+    ]
+  },
+  "deployment": {
+    "id": "dep-dcfbmq0u01pc73b65se0",
+    "sha": "464d5ae3736064fc58177429fe6768ddf4e1ad35",
+    "at": "2026-12-13T15:36:09.410289732Z",
+    "status": "build_failed",
+    "message": "==> Build canceled: your workspace has run out of build pipeline minutes for the current billing period."
+  },
+  "sitemaps": [
+    {
+      "url": "https://kitaalef.com/sitemap.xml",
+      "result": "pass"
+    },
+    {
+      "url": "https://kitaalef.com/sitemaps/site.xml",
+      "entries": 25,
+      "result": "pass"
+    },
+    {
+      "url": "https://kitaalef.com/sitemaps/learning.xml",
+      "entries": 2031,
+      "result": "pass"
+    },
+    {
+      "url": "https://kitaalef.com/sitemaps/worksheets.xml",
+      "entries": 5728,
+      "result": "pass"
+    },
+    {
+      "url": "https://kitaalef.com/sitemaps/kindergarten.xml",
+      "entries": 402,
+      "result": "pass"
+    },
+    {
+      "url": "https://kitaalef.com/sitemaps/teachers.xml",
+      "entries": 7,
+      "result": "pass"
+    },
+    {
+      "url": "https://kitaalef.com/sitemaps/parents.xml",
+      "entries": 1,
+      "result": "pass"
+    },
+    {
+      "url": "https://kitaalef.com/sitemaps/students.xml",
+      "entries": 1,
+      "result": "pass"
+    },
+    {
+      "url": "https://kitaalef.com/sitemaps/exams.xml",
+      "entries": 2,
+      "result": "pass"
+    },
+    {
+      "url": "https://kitaalef.com/sitemaps/games.xml",
+      "entries": 32,
+      "result": "pass"
+    },
+    {
+      "url": "https://kitaalef.com/sitemaps/tools.xml",
+      "entries": 272,
+      "result": "pass"
+    },
+    {
+      "url": "https://kitaalef.com/sitemaps/calendar.xml",
+      "entries": 301,
+      "result": "pass"
+    },
+    {
+      "url": "https://kitaalef.com/sitemaps/magazine.xml",
+      "entries": 2248,
+      "result": "pass"
+    },
+    {
+      "url": "https://kitaalef.com/sitemaps/news.xml",
+      "entries": 4,
+      "result": "pass"
+    },
+    {
+      "url": "https://kitaalef.com/sitemaps/recent-news.xml",
+      "entries": 1,
+      "result": "pass"
+    },
+    {
+      "url": "https://kitaalef.com/sitemaps/languages.xml",
+      "entries": 6,
+      "result": "pass"
+    }
+  ],
+  "indexingConfirmed": false,
+  "publicRssDatesIsrael": [
+    "2026-12-13",
+    "2026-12-11",
+    "2026-12-04",
+    "2026-12-03"
+  ],
+  "worksheetCoverage": {
+    "uniqueWorksheets": 5624,
+    "passed": 1244,
+    "total": 2548,
+    "allLevelUnionsChecked": 637,
+    "allLevelUnionsAtMinimum": 335
+  },
+  "pending": {
+    "acceptedNewOnProduction": 0,
+    "source": "https://www.gov.uk/government/publications/national-curriculum-in-england-mathematics-programmes-of-study/national-curriculum-in-england-mathematics-programmes-of-study",
+    "sourceSha256": "f3f8df435d6d062e652e21dfc421da63d0276c69ee046220f302443cf11ca796",
+    "independentCalculations": 48,
+    "testsPassed": 1359,
+    "typecheck": "pass",
+    "productionBuild": "pass",
+    "printChecks": [
+      {
+        "slug": "first-number-notebook",
+        "checkedTasks": 12,
+        "pages": 8,
+        "qrMatched": 8,
+        "watermarks": 8,
+        "originalHash": "07b5beea38c8e6d8b1d813f850be8909d4f1f6196424b6154b8ac498fd1cb78c",
+        "previewHash": "b357dd3480ab86eb68bae6c002a8d3122bd22f24cb7a4bb9ba77f917ec3e4441",
+        "firstPageMeanDiff": 0.538
+      },
+      {
+        "slug": "two-digit-strategies",
+        "checkedTasks": 12,
+        "pages": 8,
+        "qrMatched": 8,
+        "watermarks": 8,
+        "originalHash": "00641212b69a46ca8a5cdae3417dbb11103afc76fba9149ea705bbb72c8ed152",
+        "previewHash": "6612e42eb840213b57082b5e91730229767a43dd68894ef66631e35756209e36",
+        "firstPageMeanDiff": 0.773
+      },
+      {
+        "slug": "groups-and-products",
+        "checkedTasks": 12,
+        "pages": 8,
+        "qrMatched": 8,
+        "watermarks": 8,
+        "originalHash": "c5e1284a6343648812d2f1d30a959a0b829f7cd4f6a393bf9203f093c6aca707",
+        "previewHash": "5edfc0cea1ae14c53188c639b371beb1ea8369ec7511df86699b0180bb09a260",
+        "firstPageMeanDiff": 0.96
+      },
+      {
+        "slug": "fraction-units-and-wholes",
+        "checkedTasks": 12,
+        "pages": 8,
+        "qrMatched": 8,
+        "watermarks": 8,
+        "originalHash": "7fbc60923e67a56f965e9b29019b8b4d95b8a7a8f4416139f8e9e97de329e64c",
+        "previewHash": "123938e66fe39f930dddce62a4f61914f278ec7da44f38f646b9ca325fc76f8e",
+        "firstPageMeanDiff": 1.064
+      }
+    ],
+    "fileAccess": [
+      {
+        "slug": "first-number-notebook",
+        "guest": 401,
+        "other": 403,
+        "owner": 200
+      },
+      {
+        "slug": "two-digit-strategies",
+        "guest": 401,
+        "other": 403,
+        "owner": 200
+      },
+      {
+        "slug": "groups-and-products",
+        "guest": 401,
+        "other": 403,
+        "owner": 200
+      },
+      {
+        "slug": "fraction-units-and-wholes",
+        "guest": 401,
+        "other": 403,
+        "owner": 200
+      }
+    ],
+    "publicJourneys": [
+      {
+        "path": "/learn/first-number-notebook",
+        "width": 320,
+        "violations": [],
+        "hints": 12,
+        "noOverflow": true,
+        "rtl": true
+      },
+      {
+        "path": "/learn/first-number-notebook",
+        "width": 390,
+        "violations": [],
+        "hints": 12,
+        "noOverflow": true,
+        "rtl": true
+      },
+      {
+        "path": "/learn/first-number-notebook",
+        "width": 430,
+        "violations": [],
+        "hints": 12,
+        "noOverflow": true,
+        "rtl": true
+      },
+      {
+        "path": "/learn/first-number-notebook",
+        "width": 768,
+        "violations": [],
+        "hints": 12,
+        "noOverflow": true,
+        "rtl": true
+      },
+      {
+        "path": "/learn/first-number-notebook",
+        "width": 1440,
+        "violations": [],
+        "hints": 12,
+        "noOverflow": true,
+        "rtl": true
+      },
+      {
+        "path": "/learn/two-digit-strategies",
+        "width": 320,
+        "violations": [],
+        "hints": 12,
+        "noOverflow": true,
+        "rtl": true
+      },
+      {
+        "path": "/learn/two-digit-strategies",
+        "width": 390,
+        "violations": [],
+        "hints": 12,
+        "noOverflow": true,
+        "rtl": true
+      },
+      {
+        "path": "/learn/two-digit-strategies",
+        "width": 430,
+        "violations": [],
+        "hints": 12,
+        "noOverflow": true,
+        "rtl": true
+      },
+      {
+        "path": "/learn/two-digit-strategies",
+        "width": 768,
+        "violations": [],
+        "hints": 12,
+        "noOverflow": true,
+        "rtl": true
+      },
+      {
+        "path": "/learn/two-digit-strategies",
+        "width": 1440,
+        "violations": [],
+        "hints": 12,
+        "noOverflow": true,
+        "rtl": true
+      },
+      {
+        "path": "/learn/groups-and-products",
+        "width": 320,
+        "violations": [],
+        "hints": 12,
+        "noOverflow": true,
+        "rtl": true
+      },
+      {
+        "path": "/learn/groups-and-products",
+        "width": 390,
+        "violations": [],
+        "hints": 12,
+        "noOverflow": true,
+        "rtl": true
+      },
+      {
+        "path": "/learn/groups-and-products",
+        "width": 430,
+        "violations": [],
+        "hints": 12,
+        "noOverflow": true,
+        "rtl": true
+      },
+      {
+        "path": "/learn/groups-and-products",
+        "width": 768,
+        "violations": [],
+        "hints": 12,
+        "noOverflow": true,
+        "rtl": true
+      },
+      {
+        "path": "/learn/groups-and-products",
+        "width": 1440,
+        "violations": [],
+        "hints": 12,
+        "noOverflow": true,
+        "rtl": true
+      },
+      {
+        "path": "/learn/fraction-units-and-wholes",
+        "width": 320,
+        "violations": [],
+        "hints": 12,
+        "noOverflow": true,
+        "rtl": true
+      },
+      {
+        "path": "/learn/fraction-units-and-wholes",
+        "width": 390,
+        "violations": [],
+        "hints": 12,
+        "noOverflow": true,
+        "rtl": true
+      },
+      {
+        "path": "/learn/fraction-units-and-wholes",
+        "width": 430,
+        "violations": [],
+        "hints": 12,
+        "noOverflow": true,
+        "rtl": true
+      },
+      {
+        "path": "/learn/fraction-units-and-wholes",
+        "width": 768,
+        "violations": [],
+        "hints": 12,
+        "noOverflow": true,
+        "rtl": true
+      },
+      {
+        "path": "/learn/fraction-units-and-wholes",
+        "width": 1440,
+        "violations": [],
+        "hints": 12,
+        "noOverflow": true,
+        "rtl": true
+      }
+    ],
+    "localRoles": {
+      "guest": {
+        "page": 307,
+        "csv": 307,
+        "cache": "private, no-store, max-age=0",
+        "csvCache": "private, no-store, max-age=0",
+        "robots": "noindex, nofollow, noarchive",
+        "ga": false,
+        "search": 307,
+        "providerUnavailable": false
+      },
+      "admin": {
+        "page": 404,
+        "csv": 403,
+        "cache": "private, no-store, max-age=0",
+        "csvCache": "private, no-store, max-age=0",
+        "robots": "noindex, nofollow, noarchive",
+        "ga": false,
+        "search": 200,
+        "providerUnavailable": false
+      },
+      "national": {
+        "page": 200,
+        "csv": 200,
+        "cache": "private, no-store, max-age=0",
+        "csvCache": "private, no-store, max-age=0",
+        "robots": "noindex, nofollow, noarchive",
+        "ga": true,
+        "search": 200,
+        "providerUnavailable": true,
+        "newsFixture": {
+          "count": 2,
+          "totalDaysMet": 2,
+          "shortfall": 37,
+          "widths": [
+            320,
+            390,
+            430,
+            768,
+            1440
+          ]
+        }
+      }
+    },
+    "simulatedSearch": [
+      "guest no fixture data",
+      "admin no fixture data",
+      "national missing rank and missing current page suppressed",
+      "320 CTR change, missing rank, overflow 0",
+      "390 CTR change, missing rank, overflow 0",
+      "430 CTR change, missing rank, overflow 0",
+      "768 CTR change, missing rank, overflow 0",
+      "1440 CTR change, missing rank, overflow 0"
+    ]
+  }
+}

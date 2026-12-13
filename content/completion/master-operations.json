@@ -2432,5 +2432,16 @@
     ],
     "liveUnion": 0,
     "localUnion": 10
+  },
+  "pendingPrimaryPractice": {
+    "status": "awaiting-deployment",
+    "base": "36ddf75ff2f67ffc4934421160db4f7cdeb0c5c1",
+    "observedRelease": "63c26ee93e4a2a3fd12abeda298bddc5e61b3f3c",
+    "receipt": "primary-practice-pending.json",
+    "report": "docs/KitaAlef-PRIMARY-PRACTICE-2026-12-13.md",
+    "checkedLocally": 48,
+    "creditedExercises": 0,
+    "remainingExercises": 47011,
+    "blocker": "Render build minutes exhausted. Verify four lesson updates and the national search report on rollout."
   }
 }
