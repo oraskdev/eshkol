@@ -1,3 +1,4 @@
+import frequency from "./frequency-practice.json";
 import spread from "./spread-practice.json";
 import sampling from "./sample-practice.json";
 import percentages from "./percent-lab-practice.json";
@@ -20,13 +21,15 @@ import displacement from "./displacement-practice.json";
 import scales from "./scale-practice.json";
 import time from "./time-practice.json";
 
-const lessons = { ...spread, ...sampling, ...percentages, ...tables, ...unions, ...sorting, ...binary, ...groups, ...ratios, ...primes, ...division, ...place, ...decimals, ...fractions, ...displacement, ...scales, ...time, ...gradeThree, ...area, ...perimeter, ...graphs };
+const lessons = { ...frequency, ...spread, ...sampling, ...percentages, ...tables, ...unions, ...sorting, ...binary, ...groups, ...ratios, ...primes, ...division, ...place, ...decimals, ...fractions, ...displacement, ...scales, ...time, ...gradeThree, ...area, ...perimeter, ...graphs };
 
 export function measurementPractice(slug: string) {
   return Object.hasOwn(lessons, slug) ? lessons[slug as keyof typeof lessons] : [];
 }
 
 export function practiceHeadings(slug: string, graph: boolean) {
+  if (slug === "simple-random-sample-lottery") return { questions: "תרגול בהגרלה ובדגימה", solutions: "פתרונות לתרגול בהגרלה ובדגימה" };
+  if (Object.hasOwn(frequency, slug)) return { questions: "תרגול בטבלאות שכיחויות", solutions: "פתרונות לתרגול בטבלאות שכיחויות" };
   if (Object.hasOwn(spread, slug)) return { questions: "תרגול במרכז ובפיזור", solutions: "פתרונות לתרגול במרכז ובפיזור" };
   if (Object.hasOwn(sampling, slug)) return { questions: "תרגול בדגימה ובאומדנים", solutions: "פתרונות לתרגול בדגימה ובאומדנים" };
   if (Object.hasOwn(percentages, slug)) return { questions: "תרגול בחישובי אחוזים", solutions: "פתרונות לתרגול בחישובי אחוזים" };

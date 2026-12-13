@@ -1,0 +1,152 @@
+{
+  "mean-from-frequency-table": [
+    {
+      "sha256": "88e2621e0aa9c6014efe840b6a632ebeff3a2934e9ec4b5859305dd0bcd44ad7",
+      "answer": "4"
+    },
+    {
+      "sha256": "454ad3a17fffb135402646c06826b4e63f4f70f45a197e4d7a28830eb9ec0913",
+      "answer": "2"
+    },
+    {
+      "sha256": "df615562d80664fe16e50ca2dcc9eee373c42017d54b06a137624a8f324886a6",
+      "answer": "1.8"
+    },
+    {
+      "sha256": "e44d4be912252a076e84dde1945915e44b76429e58f742fdabf38b222cd67681",
+      "answer": "7"
+    },
+    {
+      "sha256": "7e5ccf2ffa128220370b920268a97115d886ed44b90137a0f9ea09faf7d4e420",
+      "answer": "7.43"
+    },
+    {
+      "sha256": "d1c295bbd3d55dfd7a5ed3501a9023dc3aa55835f6e8e12e37d7561f2754155d",
+      "answer": "10"
+    },
+    {
+      "sha256": "b47113a140f68cfb1fece41039e3c1accf5972d5bbb43259b1496c0c0b978891",
+      "answer": "4"
+    },
+    {
+      "sha256": "1554434497e94d6bc921f394a15baa97c40b7efff4eb3969aef8e63faa8f85e0",
+      "answer": "8"
+    },
+    {
+      "sha256": "63df6c071ffcf18fd6571042d2e6972efaa25a2af3b66b40782fe9ef2daa1082",
+      "answer": "2"
+    },
+    {
+      "sha256": "4215a4b53ee2d5c4f8f0738f48eacb457b710491bd11fe68c80115b8bdf8d05c",
+      "answer": "1"
+    },
+    {
+      "sha256": "a1394034e3a26eec62cd33b1436c79d23c81cb5faa25ef7c178e7d91b9c24718",
+      "answer": "6.5"
+    },
+    {
+      "sha256": "2e47fbc8b540a35becf5cf42a89f607b16e2ec02d0d4f46d152bfdf5603f6e6e",
+      "answer": "24"
+    }
+  ],
+  "median-from-frequency-table": [
+    {
+      "sha256": "cd08f26c18d65f8f42ae60fcfbb682bf2bb20bdfcd83610c6e10b6db9dcd765b",
+      "answer": "2"
+    },
+    {
+      "sha256": "c1aec752ccbb6f7e818580d2919f5ae06ef4b81375817f4ea53a64768e1bfd52",
+      "answer": "10"
+    },
+    {
+      "sha256": "d7f90657e2c77c8ce4e5321698caf9352807fb34b9cc106b057be56eff11fca2",
+      "answer": "7"
+    },
+    {
+      "sha256": "d45db96a9fc18b1217fdf03efebc71df79b00bc3b3fadd3a92ff9db344981ca0",
+      "answer": "0"
+    },
+    {
+      "sha256": "9b391b4edb27c3ddcbebb19c16255a070b820bdcdaf6dc4b76100536248625d7",
+      "answer": "5"
+    },
+    {
+      "sha256": "da83dc342c22846d9bd1f1ef6dda8f82949e89ff63e5ab2944479dd2d8dd5d75",
+      "answer": "10"
+    },
+    {
+      "sha256": "962d811bac735133a08f8f3e79c19d8e01f774f58a1a079a3c97753fd3869af1",
+      "answer": "5"
+    },
+    {
+      "sha256": "f39192ea355bf1c9c0a06d6cb09958f8cceda01fd19c18019a0dbca8aeb21bc3",
+      "answer": "1"
+    },
+    {
+      "sha256": "333017a77e121ad6309a7bfcb7a1e89ff9e3e24358dbf46b30ebbd680c74f008",
+      "answer": "0"
+    },
+    {
+      "sha256": "b182ae37e8dbf0957f586394d0f82a52e4ecfaa34610d51cef6d1b73f6a22823",
+      "answer": "1.67"
+    },
+    {
+      "sha256": "bf2eed7db8281fd50c4bfd13031e23d6e1e92629a35f94a7d09dec142dc2ea92",
+      "answer": "3"
+    },
+    {
+      "sha256": "fd35bb4a182cb8baae3fb0decc7d262eb3c6dbe508fae34881e67e5546a77b10",
+      "answer": "6"
+    }
+  ],
+  "simple-random-sample-lottery": [
+    {
+      "sha256": "5921de3b047028cdbafe7a9f574f047d2a5b83dd23c8ca15cb26c7ce6f1d4c8a",
+      "answer": "25"
+    },
+    {
+      "sha256": "d38dcc01b5aef0581cfe654ec08f55b419dfd0ddbd9edf225df9fd95ba8f349b",
+      "answer": "80"
+    },
+    {
+      "sha256": "f034fc74fe52aeb2bfb6847f54d96c8c4850e4261f8843ee9323f4197cec9c78",
+      "answer": "42"
+    },
+    {
+      "sha256": "51c911a79a49e4d18fbc801949bc5e3f3cbada4d660ac4edc7a45143472a0d20",
+      "answer": "70"
+    },
+    {
+      "sha256": "d6ebfe0c8e0b593436ae1676f2bd697a60272579988f106a7c69c019f474164b",
+      "answer": "10"
+    },
+    {
+      "sha256": "86c343e50ef4ebe3068b229cf429e3d328fff188a26256575036b5be0ba6ea09",
+      "answer": "6"
+    },
+    {
+      "sha256": "59e6ab8366914e4f81130592c45caef404e933a82e27aee3c61a8864cc2ef59d",
+      "answer": "4"
+    },
+    {
+      "sha256": "6efa46a7f77a116b852f6af27c724318ab399d2e4692e074da14af64053a40fd",
+      "answer": "4"
+    },
+    {
+      "sha256": "0b3645e50b1a837d082d7f8d3c1e9e0f1a6861aa4f3b9c6bdb56f7f264468474",
+      "answer": "10"
+    },
+    {
+      "sha256": "99b63da3c15f551da2330debeacd62f80b16a79862e6f31840cbdd9b08d0c2a8",
+      "answer": "10"
+    },
+    {
+      "sha256": "5d759458892bb394fb7038e48ae5f760c618b284eff33adcc7ef588754c79dc3",
+      "answer": "0"
+    },
+    {
+      "sha256": "4e823c5fa34cb65c43cff97511c510f1bcff354c7c9088577ce301ca2b1f1612",
+      "answer": "24"
+    }
+  ]
+}
