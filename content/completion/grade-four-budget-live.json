@@ -1,0 +1,1940 @@
+{
+  "release": "40e6a86f06856815572cfb07701e1ff33ab5fc74",
+  "render": {
+    "id": "dep-dcf2t6vlk1mc73a83m70",
+    "status": "live",
+    "release": "40e6a86f06856815572cfb07701e1ff33ab5fc74",
+    "finishedAt": "2026-12-13T05:52:34.349862Z"
+  },
+  "checkedUTC": "2026-12-13T05:53:39.422422+00:00",
+  "lessonURL": "https://kitaalef.com/learn/weekly-budget",
+  "linksFromLesson": [
+    "class-kiosk-change",
+    "reserve-first-week",
+    "fair-savings-calendar",
+    "bundle-price-choice",
+    "market-half-shekel",
+    "borrow-or-buy-stage",
+    "lost-ledger-line",
+    "repair-kit-share",
+    "donation-match-limit",
+    "rainy-day-deposit"
+  ],
+  "worksheetPR": "https://github.com/oraskdev/eshkol/pull/461",
+  "productionPR": "https://github.com/oraskdev/eshkol/pull/462",
+  "checks": [
+    "https://github.com/oraskdev/eshkol/actions/runs/49070899078/job/150943959300",
+    "https://github.com/oraskdev/eshkol/actions/runs/49072365206/job/150948637071"
+  ],
+  "grade": "ד",
+  "subject": "אוריינות פיננסית",
+  "sources": [
+    {
+      "url": "https://curriculum.gov.bc.ca/curriculum/mathematics/4/core",
+      "sha256": "8771c528e57abd279ea70b3bd0c7bf384cf577138cdcb414d929dabbaaa50a4a"
+    }
+  ],
+  "ageEvidence": "British Columbia Mathematics 4, Financial literacy. Use monetary calculations including decimals and change, and make simple decisions on spending, saving and giving. Fictional shekel amounts are used for practice.",
+  "answerReview": "Recalculated change, deposit dates, minimum purchases, discounts, shared expenses, refunds, donation caps and ledger balances. Enumerated feasible payment combinations and borrowing orders. See tests/grade-four-budget.test.ts.",
+  "newDistinct": 10,
+  "newTasks": 40,
+  "distinctAccepted": 10,
+  "acceptedTasks": 40,
+  "publicFilters": [
+    {
+      "url": "https://kitaalef.com/worksheets?band=%D7%93&subject=%D7%90%D7%95%D7%A8%D7%99%D7%99%D7%A0%D7%95%D7%AA+%D7%A4%D7%99%D7%A0%D7%A0%D7%A1%D7%99%D7%AA&level=",
+      "level": "",
+      "slugs": [
+        "borrow-or-buy-stage",
+        "bundle-price-choice",
+        "class-kiosk-change",
+        "donation-match-limit",
+        "fair-savings-calendar",
+        "hundreds-change",
+        "lost-ledger-line",
+        "market-half-shekel",
+        "needs-wants-budget-choice-v9",
+        "needs-wants-budget-game-t15",
+        "needs-wants-sorting-v9",
+        "rainy-day-deposit",
+        "repair-kit-share",
+        "reserve-first-week",
+        "savings-goal-change-plan-v9",
+        "savings-goal-riddles-t16",
+        "savings-weeks-to-goal-v9"
+      ],
+      "acceptedSlugs": [
+        "class-kiosk-change",
+        "reserve-first-week",
+        "fair-savings-calendar",
+        "bundle-price-choice",
+        "market-half-shekel",
+        "borrow-or-buy-stage",
+        "lost-ledger-line",
+        "repair-kit-share",
+        "donation-match-limit",
+        "rainy-day-deposit"
+      ]
+    },
+    {
+      "url": "https://kitaalef.com/worksheets?band=%D7%93&subject=%D7%90%D7%95%D7%A8%D7%99%D7%99%D7%A0%D7%95%D7%AA+%D7%A4%D7%99%D7%A0%D7%A0%D7%A1%D7%99%D7%AA&level=%D7%91%D7%A1%D7%99%D7%A1",
+      "level": "בסיס",
+      "slugs": [
+        "borrow-or-buy-stage",
+        "bundle-price-choice",
+        "class-kiosk-change",
+        "donation-match-limit",
+        "fair-savings-calendar",
+        "hundreds-change",
+        "lost-ledger-line",
+        "market-half-shekel",
+        "needs-wants-budget-choice-v9",
+        "needs-wants-budget-game-t15",
+        "needs-wants-sorting-v9",
+        "rainy-day-deposit",
+        "repair-kit-share",
+        "reserve-first-week",
+        "savings-goal-change-plan-v9",
+        "savings-goal-riddles-t16",
+        "savings-weeks-to-goal-v9"
+      ],
+      "acceptedSlugs": [
+        "class-kiosk-change",
+        "reserve-first-week",
+        "fair-savings-calendar",
+        "bundle-price-choice",
+        "market-half-shekel",
+        "borrow-or-buy-stage",
+        "lost-ledger-line",
+        "repair-kit-share",
+        "donation-match-limit",
+        "rainy-day-deposit"
+      ]
+    },
+    {
+      "url": "https://kitaalef.com/worksheets?band=%D7%93&subject=%D7%90%D7%95%D7%A8%D7%99%D7%99%D7%A0%D7%95%D7%AA+%D7%A4%D7%99%D7%A0%D7%A0%D7%A1%D7%99%D7%AA&level=%D7%91%D7%99%D7%A0%D7%99%D7%99%D7%9D",
+      "level": "ביניים",
+      "slugs": [
+        "borrow-or-buy-stage",
+        "bundle-price-choice",
+        "class-kiosk-change",
+        "donation-match-limit",
+        "fair-savings-calendar",
+        "lost-ledger-line",
+        "market-half-shekel",
+        "needs-wants-budget-choice-v9",
+        "needs-wants-budget-game-t15",
+        "needs-wants-sorting-v9",
+        "rainy-day-deposit",
+        "repair-kit-share",
+        "reserve-first-week",
+        "savings-goal-change-plan-v9",
+        "savings-goal-riddles-t16",
+        "savings-weeks-to-goal-v9"
+      ],
+      "acceptedSlugs": [
+        "class-kiosk-change",
+        "reserve-first-week",
+        "fair-savings-calendar",
+        "bundle-price-choice",
+        "market-half-shekel",
+        "borrow-or-buy-stage",
+        "lost-ledger-line",
+        "repair-kit-share",
+        "donation-match-limit",
+        "rainy-day-deposit"
+      ]
+    },
+    {
+      "url": "https://kitaalef.com/worksheets?band=%D7%93&subject=%D7%90%D7%95%D7%A8%D7%99%D7%99%D7%A0%D7%95%D7%AA+%D7%A4%D7%99%D7%A0%D7%A0%D7%A1%D7%99%D7%AA&level=%D7%99%D7%99%D7%A9%D7%95%D7%9D",
+      "level": "יישום",
+      "slugs": [
+        "borrow-or-buy-stage",
+        "bundle-price-choice",
+        "class-kiosk-change",
+        "donation-match-limit",
+        "fair-savings-calendar",
+        "lost-ledger-line",
+        "market-half-shekel",
+        "needs-wants-budget-choice-v9",
+        "needs-wants-budget-game-t15",
+        "needs-wants-sorting-v9",
+        "rainy-day-deposit",
+        "repair-kit-share",
+        "reserve-first-week",
+        "savings-goal-change-plan-v9",
+        "savings-goal-riddles-t16",
+        "savings-weeks-to-goal-v9"
+      ],
+      "acceptedSlugs": [
+        "class-kiosk-change",
+        "reserve-first-week",
+        "fair-savings-calendar",
+        "bundle-price-choice",
+        "market-half-shekel",
+        "borrow-or-buy-stage",
+        "lost-ledger-line",
+        "repair-kit-share",
+        "donation-match-limit",
+        "rainy-day-deposit"
+      ]
+    },
+    {
+      "url": "https://kitaalef.com/worksheets?band=%D7%93&subject=%D7%90%D7%95%D7%A8%D7%99%D7%99%D7%A0%D7%95%D7%AA+%D7%A4%D7%99%D7%A0%D7%A0%D7%A1%D7%99%D7%AA&level=%D7%94%D7%A2%D7%9E%D7%A7%D7%94",
+      "level": "העמקה",
+      "slugs": [
+        "borrow-or-buy-stage",
+        "bundle-price-choice",
+        "class-kiosk-change",
+        "donation-match-limit",
+        "fair-savings-calendar",
+        "lost-ledger-line",
+        "market-half-shekel",
+        "needs-wants-budget-choice-v9",
+        "needs-wants-budget-game-t15",
+        "needs-wants-sorting-v9",
+        "rainy-day-deposit",
+        "repair-kit-share",
+        "reserve-first-week",
+        "savings-goal-change-plan-v9",
+        "savings-goal-riddles-t16",
+        "savings-weeks-to-goal-v9"
+      ],
+      "acceptedSlugs": [
+        "class-kiosk-change",
+        "reserve-first-week",
+        "fair-savings-calendar",
+        "bundle-price-choice",
+        "market-half-shekel",
+        "borrow-or-buy-stage",
+        "lost-ledger-line",
+        "repair-kit-share",
+        "donation-match-limit",
+        "rainy-day-deposit"
+      ]
+    }
+  ],
+  "otherVisibleURLs": [
+    "hundreds-change",
+    "needs-wants-budget-choice-v9",
+    "needs-wants-budget-game-t15",
+    "needs-wants-sorting-v9",
+    "savings-goal-change-plan-v9",
+    "savings-goal-riddles-t16",
+    "savings-weeks-to-goal-v9"
+  ],
+  "olderReview": "Seven broader grade-range entries were retained outside this exact-grade print review.",
+  "signedPDFs": [
+    {
+      "slug": "class-kiosk-change",
+      "tasks": 4,
+      "pages": 2,
+      "signedContentHash": "efca1b75e79472750e779478321e03c7f88196626eacb7c07b595bc1f44f1e64",
+      "previewHash": "d2a1f547afcdfb41ec84f3f48badd67eb6a4a7c56abf4af04a2fb04cc69520db",
+      "bodyPixelDifference": 0.915,
+      "watermarks": 2
+    },
+    {
+      "slug": "reserve-first-week",
+      "tasks": 4,
+      "pages": 2,
+      "signedContentHash": "652a70c4fa855ed8d8af5b8a2b11d08c66df8c1737dd22f5b29c2fe43c25fb4a",
+      "previewHash": "e528aa2f573a0e33454fee4d7c8382c5c608a62cc42b3d6ab6b8b2870719776e",
+      "bodyPixelDifference": 0.92,
+      "watermarks": 2
+    },
+    {
+      "slug": "fair-savings-calendar",
+      "tasks": 4,
+      "pages": 2,
+      "signedContentHash": "334ebb2c5cea652115abccd2dbcaa1780d61aa86bc071f2f496ded3336221a18",
+      "previewHash": "347ac768e2d6aacc5cd58e198d4f3b0061c51780ddfadffc83895e2d9c2cb683",
+      "bodyPixelDifference": 0.949,
+      "watermarks": 2
+    },
+    {
+      "slug": "bundle-price-choice",
+      "tasks": 4,
+      "pages": 2,
+      "signedContentHash": "f4727e18c89723a6ce2dc01b495eb04897b02ba080af62791813bed1e24c5de9",
+      "previewHash": "9cbe78639cb33df24f52c542d087bebc45bad8695521b71df54177736e8d10b5",
+      "bodyPixelDifference": 0.899,
+      "watermarks": 2
+    },
+    {
+      "slug": "market-half-shekel",
+      "tasks": 4,
+      "pages": 2,
+      "signedContentHash": "aef99f5f2fcbc6f6af2e28e9206f03bcf348debd9104e6cb75c40d5348fb51f2",
+      "previewHash": "2c6059f51a39650c4302bff716e43466897508d5887cdcbcb7da70fa88273124",
+      "bodyPixelDifference": 0.911,
+      "watermarks": 2
+    },
+    {
+      "slug": "borrow-or-buy-stage",
+      "tasks": 4,
+      "pages": 2,
+      "signedContentHash": "e165a20d86965241b90519460720a79ee81ae15873871153ab9054956809cea2",
+      "previewHash": "b7c79b53740574c5d5cc6ee16469246687d313c128fe8c58f0d9bcac06482730",
+      "bodyPixelDifference": 0.987,
+      "watermarks": 2
+    },
+    {
+      "slug": "lost-ledger-line",
+      "tasks": 4,
+      "pages": 2,
+      "signedContentHash": "0ac4b21b5ad9b83c403565660f060a1749885116b9eb03e4d1460a1a3b567471",
+      "previewHash": "2f125868ee92bc92370f1f16dad5d0ad37f4cb5c476ab5a34cc44ec5a95e76e2",
+      "bodyPixelDifference": 0.952,
+      "watermarks": 2
+    },
+    {
+      "slug": "repair-kit-share",
+      "tasks": 4,
+      "pages": 2,
+      "signedContentHash": "0b8de11f44731d5b917411df0fbe8cdcc2bc7cbfaa3c7771add3359c8be86889",
+      "previewHash": "f20c95368484956d21504743d70ac1a2d590c6baa8978fa0b6eb94cf026c7d45",
+      "bodyPixelDifference": 0.949,
+      "watermarks": 2
+    },
+    {
+      "slug": "donation-match-limit",
+      "tasks": 4,
+      "pages": 2,
+      "signedContentHash": "6c8e521763972c28ad7e8925768fcf32a819b0a5d5aa6842fc92fa2be86e669a",
+      "previewHash": "b1e0785de9652d0471d0c4f6167a542ab42042f9aad66cba9cae18a2641925da",
+      "bodyPixelDifference": 0.969,
+      "watermarks": 2
+    },
+    {
+      "slug": "rainy-day-deposit",
+      "tasks": 4,
+      "pages": 2,
+      "signedContentHash": "3ee796b9ae2de076bcae7bab1add7de41fa4957eec141b3925624cbe901a5fe1",
+      "previewHash": "1cf5ead7bac96badcb5b2a2076e6650c9ea76ed018ad45ec4940a091c8bfe388",
+      "bodyPixelDifference": 1.071,
+      "watermarks": 2
+    }
+  ],
+  "qrFooters": [
+    {
+      "page": 1,
+      "url": "https://kitaalef.com/worksheets/class-kiosk-change"
+    },
+    {
+      "page": 2,
+      "url": "https://kitaalef.com/worksheets/class-kiosk-change"
+    },
+    {
+      "page": 1,
+      "url": "https://kitaalef.com/worksheets/reserve-first-week"
+    },
+    {
+      "page": 2,
+      "url": "https://kitaalef.com/worksheets/reserve-first-week"
+    },
+    {
+      "page": 1,
+      "url": "https://kitaalef.com/worksheets/fair-savings-calendar"
+    },
+    {
+      "page": 2,
+      "url": "https://kitaalef.com/worksheets/fair-savings-calendar"
+    },
+    {
+      "page": 1,
+      "url": "https://kitaalef.com/worksheets/bundle-price-choice"
+    },
+    {
+      "page": 2,
+      "url": "https://kitaalef.com/worksheets/bundle-price-choice"
+    },
+    {
+      "page": 1,
+      "url": "https://kitaalef.com/worksheets/market-half-shekel"
+    },
+    {
+      "page": 2,
+      "url": "https://kitaalef.com/worksheets/market-half-shekel"
+    },
+    {
+      "page": 1,
+      "url": "https://kitaalef.com/worksheets/borrow-or-buy-stage"
+    },
+    {
+      "page": 2,
+      "url": "https://kitaalef.com/worksheets/borrow-or-buy-stage"
+    },
+    {
+      "page": 1,
+      "url": "https://kitaalef.com/worksheets/lost-ledger-line"
+    },
+    {
+      "page": 2,
+      "url": "https://kitaalef.com/worksheets/lost-ledger-line"
+    },
+    {
+      "page": 1,
+      "url": "https://kitaalef.com/worksheets/repair-kit-share"
+    },
+    {
+      "page": 2,
+      "url": "https://kitaalef.com/worksheets/repair-kit-share"
+    },
+    {
+      "page": 1,
+      "url": "https://kitaalef.com/worksheets/donation-match-limit"
+    },
+    {
+      "page": 2,
+      "url": "https://kitaalef.com/worksheets/donation-match-limit"
+    },
+    {
+      "page": 1,
+      "url": "https://kitaalef.com/worksheets/rainy-day-deposit"
+    },
+    {
+      "page": 2,
+      "url": "https://kitaalef.com/worksheets/rainy-day-deposit"
+    }
+  ],
+  "guestDenied": 401,
+  "crossAccountDenied": 403,
+  "accessibilityAndMobile": {
+    "rows": [
+      {
+        "width": 320,
+        "tables": [
+          {
+            "id": "class-kiosk-change",
+            "scrollWidth": 246,
+            "clientWidth": 246,
+            "overflow": "auto",
+            "focus": 0,
+            "caption": "קנייה בדוכן"
+          },
+          {
+            "id": "reserve-first-week",
+            "scrollWidth": 246,
+            "clientWidth": 246,
+            "overflow": "auto",
+            "focus": 0,
+            "caption": "הצעת המחיר המקורית"
+          }
+        ],
+        "rtl": true,
+        "card": true,
+        "detail": true,
+        "keyboardZoomFocus": true,
+        "saveGated": true,
+        "retryTested": true
+      },
+      {
+        "width": 390,
+        "tables": [
+          {
+            "id": "class-kiosk-change",
+            "scrollWidth": 316,
+            "clientWidth": 316,
+            "overflow": "auto",
+            "focus": 0,
+            "caption": "קנייה בדוכן"
+          },
+          {
+            "id": "reserve-first-week",
+            "scrollWidth": 316,
+            "clientWidth": 316,
+            "overflow": "auto",
+            "focus": 0,
+            "caption": "הצעת המחיר המקורית"
+          }
+        ],
+        "rtl": true,
+        "card": true,
+        "detail": true,
+        "keyboardZoomFocus": true,
+        "saveGated": true,
+        "retryTested": false
+      },
+      {
+        "width": 430,
+        "tables": [
+          {
+            "id": "class-kiosk-change",
+            "scrollWidth": 356,
+            "clientWidth": 356,
+            "overflow": "auto",
+            "focus": 0,
+            "caption": "קנייה בדוכן"
+          },
+          {
+            "id": "reserve-first-week",
+            "scrollWidth": 356,
+            "clientWidth": 356,
+            "overflow": "auto",
+            "focus": 0,
+            "caption": "הצעת המחיר המקורית"
+          }
+        ],
+        "rtl": true,
+        "card": true,
+        "detail": true,
+        "keyboardZoomFocus": true,
+        "saveGated": true,
+        "retryTested": false
+      },
+      {
+        "width": 768,
+        "tables": [
+          {
+            "id": "class-kiosk-change",
+            "scrollWidth": 694,
+            "clientWidth": 694,
+            "overflow": "auto",
+            "focus": 0,
+            "caption": "קנייה בדוכן"
+          },
+          {
+            "id": "reserve-first-week",
+            "scrollWidth": 694,
+            "clientWidth": 694,
+            "overflow": "auto",
+            "focus": 0,
+            "caption": "הצעת המחיר המקורית"
+          }
+        ],
+        "rtl": true,
+        "card": true,
+        "detail": true,
+        "keyboardZoomFocus": true,
+        "saveGated": true,
+        "retryTested": false
+      },
+      {
+        "width": 1440,
+        "tables": [
+          {
+            "id": "class-kiosk-change",
+            "scrollWidth": 718,
+            "clientWidth": 718,
+            "overflow": "auto",
+            "focus": 0,
+            "caption": "קנייה בדוכן"
+          },
+          {
+            "id": "reserve-first-week",
+            "scrollWidth": 718,
+            "clientWidth": 718,
+            "overflow": "auto",
+            "focus": 0,
+            "caption": "הצעת המחיר המקורית"
+          }
+        ],
+        "rtl": true,
+        "card": true,
+        "detail": true,
+        "keyboardZoomFocus": true,
+        "saveGated": true,
+        "retryTested": false
+      }
+    ],
+    "axe": [
+      {
+        "url": "https://kitaalef.com/worksheets?band=%D7%93&subject=%D7%90%D7%95%D7%A8%D7%99%D7%99%D7%A0%D7%95%D7%AA+%D7%A4%D7%99%D7%A0%D7%A0%D7%A1%D7%99%D7%AA",
+        "passed": 28,
+        "violations": [],
+        "manual": [
+          "color-contrast",
+          "label-content-name-mismatch"
+        ]
+      },
+      {
+        "url": "https://kitaalef.com/worksheets/class-kiosk-change",
+        "passed": 28,
+        "violations": [],
+        "manual": [
+          "color-contrast",
+          "label-content-name-mismatch"
+        ]
+      },
+      {
+        "url": "https://kitaalef.com/learn/weekly-budget",
+        "passed": 26,
+        "violations": [],
+        "manual": [
+          "color-contrast",
+          "label-content-name-mismatch"
+        ]
+      }
+    ]
+  },
+  "installedPWA": {
+    "release": "40e6a86f06856815572cfb07701e1ff33ab5fc74",
+    "manifestId": "https://kitaalef.com/",
+    "registration": {
+      "badgeCount": 0,
+      "fileHandlers": []
+    },
+    "pages": [
+      {
+        "name": "installed-pwa-navigation",
+        "url": "https://kitaalef.com/worksheets?band=%D7%93&subject=%D7%90%D7%95%D7%A8%D7%99%D7%99%D7%A0%D7%95%D7%AA+%D7%A4%D7%99%D7%A0%D7%A0%D7%A1%D7%99%D7%AA",
+        "width": 420,
+        "standalone": true
+      },
+      {
+        "name": "installed-pwa-worksheet",
+        "url": "https://kitaalef.com/worksheets/class-kiosk-change",
+        "width": 420,
+        "standalone": true
+      },
+      {
+        "name": "installed-pwa-registration",
+        "url": "https://kitaalef.com/worksheets/class-kiosk-change",
+        "width": 420,
+        "standalone": true
+      }
+    ]
+  },
+  "sitemaps": [
+    {
+      "url": "https://kitaalef.com/sitemap.xml",
+      "result": "pass"
+    },
+    {
+      "url": "https://kitaalef.com/sitemaps/site.xml",
+      "entries": 25,
+      "result": "pass"
+    },
+    {
+      "url": "https://kitaalef.com/sitemaps/learning.xml",
+      "entries": 2031,
+      "result": "pass"
+    },
+    {
+      "url": "https://kitaalef.com/sitemaps/worksheets.xml",
+      "entries": 5718,
+      "result": "pass"
+    },
+    {
+      "url": "https://kitaalef.com/sitemaps/kindergarten.xml",
+      "entries": 402,
+      "result": "pass"
+    },
+    {
+      "url": "https://kitaalef.com/sitemaps/teachers.xml",
+      "entries": 7,
+      "result": "pass"
+    },
+    {
+      "url": "https://kitaalef.com/sitemaps/parents.xml",
+      "entries": 1,
+      "result": "pass"
+    },
+    {
+      "url": "https://kitaalef.com/sitemaps/students.xml",
+      "entries": 1,
+      "result": "pass"
+    },
+    {
+      "url": "https://kitaalef.com/sitemaps/exams.xml",
+      "entries": 2,
+      "result": "pass"
+    },
+    {
+      "url": "https://kitaalef.com/sitemaps/games.xml",
+      "entries": 32,
+      "result": "pass"
+    },
+    {
+      "url": "https://kitaalef.com/sitemaps/tools.xml",
+      "entries": 272,
+      "result": "pass"
+    },
+    {
+      "url": "https://kitaalef.com/sitemaps/calendar.xml",
+      "entries": 301,
+      "result": "pass"
+    },
+    {
+      "url": "https://kitaalef.com/sitemaps/magazine.xml",
+      "entries": 2247,
+      "result": "pass"
+    },
+    {
+      "url": "https://kitaalef.com/sitemaps/news.xml",
+      "entries": 4,
+      "result": "pass"
+    },
+    {
+      "url": "https://kitaalef.com/sitemaps/recent-news.xml",
+      "entries": 2,
+      "result": "pass"
+    },
+    {
+      "url": "https://kitaalef.com/sitemaps/languages.xml",
+      "entries": 6,
+      "result": "pass"
+    }
+  ],
+  "baselineRelease": "c64736f7f77c85984780e83b8a95adc0832e8d80",
+  "policy": "age-matched-source-v1",
+  "catalogue": {
+    "eligibleCoverage": {
+      "total": 2548,
+      "satisfied": 1240,
+      "remaining": 1308,
+      "empty": 355
+    },
+    "before": {
+      "total": 2548,
+      "satisfied": 1236,
+      "remaining": 1312,
+      "empty": 355
+    },
+    "eligiblePairs": 637,
+    "unionsChecked": 637,
+    "unionsAtTen": 334,
+    "pairsAllFourAtTen": 302,
+    "distinctWorksheets": 5614,
+    "curriculumAssessment": 2287,
+    "generalPreschoolURLs": 19,
+    "thresholdsDependingOnGeneralPreschool": [
+      {
+        "band": "גן 3–4",
+        "subject": "חשיבה מתמטית",
+        "level": "יישום",
+        "matching": 13,
+        "cohortSpecific": 3
+      },
+      {
+        "band": "גן 4–5",
+        "subject": "חשיבה מתמטית",
+        "level": "יישום",
+        "matching": 10,
+        "cohortSpecific": 0
+      },
+      {
+        "band": "גן 2–3",
+        "subject": "חשיבה מתמטית",
+        "level": "יישום",
+        "matching": 10,
+        "cohortSpecific": 0
+      },
+      {
+        "band": "גן 2–3",
+        "subject": "מתמטיקה",
+        "level": "יישום",
+        "matching": 15,
+        "cohortSpecific": 5
+      }
+    ],
+    "excludingGeneralPreschool": {
+      "total": 2548,
+      "satisfied": 1236,
+      "remaining": 1312,
+      "empty": 382
+    }
+  },
+  "previouslyAcceptedCohortsRechecked": [
+    {
+      "receipt": "grade-five-arithmetic-live.json",
+      "printRelease": "297625c9cc61721611379a8f25f97150d6c6e20e",
+      "band": "ה",
+      "subject": "חשבון",
+      "distinctEarlierURLs": 10,
+      "inSitemap": 10,
+      "unchangedTasks": 40,
+      "changedAnswerRecords": [],
+      "filters": {
+        "all": {
+          "pages": 2,
+          "visible": 60,
+          "retained": 10,
+          "missing": []
+        },
+        "בסיס": {
+          "pages": 2,
+          "visible": 55,
+          "retained": 10,
+          "missing": []
+        },
+        "ביניים": {
+          "pages": 2,
+          "visible": 57,
+          "retained": 10,
+          "missing": []
+        },
+        "יישום": {
+          "pages": 2,
+          "visible": 58,
+          "retained": 10,
+          "missing": []
+        },
+        "העמקה": {
+          "pages": 2,
+          "visible": 55,
+          "retained": 10,
+          "missing": []
+        }
+      }
+    },
+    {
+      "receipt": "grade-four-arithmetic-live.json",
+      "printRelease": "76720efd1d65276de17a56a7cfc5bf472b1cc9b4",
+      "band": "ד",
+      "subject": "חשבון",
+      "distinctEarlierURLs": 10,
+      "inSitemap": 10,
+      "unchangedTasks": 40,
+      "changedAnswerRecords": [],
+      "filters": {
+        "all": {
+          "pages": 2,
+          "visible": 82,
+          "retained": 10,
+          "missing": []
+        },
+        "בסיס": {
+          "pages": 2,
+          "visible": 77,
+          "retained": 10,
+          "missing": []
+        },
+        "ביניים": {
+          "pages": 2,
+          "visible": 79,
+          "retained": 10,
+          "missing": []
+        },
+        "יישום": {
+          "pages": 2,
+          "visible": 80,
+          "retained": 10,
+          "missing": []
+        },
+        "העמקה": {
+          "pages": 2,
+          "visible": 77,
+          "retained": 10,
+          "missing": []
+        }
+      }
+    },
+    {
+      "receipt": "grade-four-holidays-live.json",
+      "printRelease": "b42dd3bd686943888a53fe572688030e419f36fc",
+      "band": "ד",
+      "subject": "חגים ומועדים",
+      "distinctEarlierURLs": 10,
+      "inSitemap": 10,
+      "unchangedTasks": 40,
+      "changedAnswerRecords": [],
+      "filters": {
+        "all": {
+          "pages": 1,
+          "visible": 10,
+          "retained": 10,
+          "missing": []
+        },
+        "בסיס": {
+          "pages": 1,
+          "visible": 10,
+          "retained": 10,
+          "missing": []
+        },
+        "ביניים": {
+          "pages": 1,
+          "visible": 10,
+          "retained": 10,
+          "missing": []
+        },
+        "יישום": {
+          "pages": 1,
+          "visible": 10,
+          "retained": 10,
+          "missing": []
+        },
+        "העמקה": {
+          "pages": 1,
+          "visible": 10,
+          "retained": 10,
+          "missing": []
+        }
+      }
+    },
+    {
+      "receipt": "grade-four-pictograms-live.json",
+      "printRelease": "c64736f7f77c85984780e83b8a95adc0832e8d80",
+      "band": "ד",
+      "subject": "חשבון וקריאת נתונים",
+      "distinctEarlierURLs": 10,
+      "inSitemap": 10,
+      "unchangedTasks": 40,
+      "changedAnswerRecords": [],
+      "filters": {
+        "all": {
+          "pages": 1,
+          "visible": 14,
+          "retained": 10,
+          "missing": []
+        },
+        "בסיס": {
+          "pages": 1,
+          "visible": 12,
+          "retained": 10,
+          "missing": []
+        },
+        "ביניים": {
+          "pages": 1,
+          "visible": 12,
+          "retained": 10,
+          "missing": []
+        },
+        "יישום": {
+          "pages": 1,
+          "visible": 14,
+          "retained": 10,
+          "missing": []
+        },
+        "העמקה": {
+          "pages": 1,
+          "visible": 12,
+          "retained": 10,
+          "missing": []
+        }
+      }
+    },
+    {
+      "receipt": "grade-one-length-measurement-live.json",
+      "printRelease": "ae77d3534e542f2a83d6eab9ea72fb3bde896e59",
+      "band": "א",
+      "subject": "מדידה",
+      "distinctEarlierURLs": 10,
+      "inSitemap": 10,
+      "unchangedTasks": 40,
+      "changedAnswerRecords": [],
+      "filters": {
+        "all": {
+          "pages": 1,
+          "visible": 15,
+          "retained": 10,
+          "missing": []
+        },
+        "בסיס": {
+          "pages": 1,
+          "visible": 10,
+          "retained": 10,
+          "missing": []
+        },
+        "ביניים": {
+          "pages": 1,
+          "visible": 10,
+          "retained": 10,
+          "missing": []
+        },
+        "יישום": {
+          "pages": 1,
+          "visible": 15,
+          "retained": 10,
+          "missing": []
+        },
+        "העמקה": {
+          "pages": 1,
+          "visible": 10,
+          "retained": 10,
+          "missing": []
+        }
+      }
+    },
+    {
+      "receipt": "grade-one-paper-geometry-live.json",
+      "printRelease": "d5c83c1fe3ee83bcfde717d51aa574fa907cfd87",
+      "band": "א",
+      "subject": "גאומטריה",
+      "distinctEarlierURLs": 10,
+      "inSitemap": 10,
+      "unchangedTasks": 40,
+      "changedAnswerRecords": [],
+      "filters": {
+        "all": {
+          "pages": 1,
+          "visible": 19,
+          "retained": 10,
+          "missing": []
+        },
+        "בסיס": {
+          "pages": 1,
+          "visible": 19,
+          "retained": 10,
+          "missing": []
+        },
+        "ביניים": {
+          "pages": 1,
+          "visible": 19,
+          "retained": 10,
+          "missing": []
+        },
+        "יישום": {
+          "pages": 1,
+          "visible": 19,
+          "retained": 10,
+          "missing": []
+        },
+        "העמקה": {
+          "pages": 1,
+          "visible": 19,
+          "retained": 10,
+          "missing": []
+        }
+      }
+    },
+    {
+      "receipt": "grade-six-arithmetic-live.json",
+      "printRelease": "300c8e73592a26627800bc63da8366ec97271c2d",
+      "band": "ו",
+      "subject": "חשבון",
+      "distinctEarlierURLs": 10,
+      "inSitemap": 10,
+      "unchangedTasks": 40,
+      "changedAnswerRecords": [],
+      "filters": {
+        "all": {
+          "pages": 1,
+          "visible": 46,
+          "retained": 10,
+          "missing": []
+        },
+        "בסיס": {
+          "pages": 1,
+          "visible": 41,
+          "retained": 10,
+          "missing": []
+        },
+        "ביניים": {
+          "pages": 1,
+          "visible": 43,
+          "retained": 10,
+          "missing": []
+        },
+        "יישום": {
+          "pages": 1,
+          "visible": 44,
+          "retained": 10,
+          "missing": []
+        },
+        "העמקה": {
+          "pages": 1,
+          "visible": 41,
+          "retained": 10,
+          "missing": []
+        }
+      }
+    },
+    {
+      "receipt": "grade-three-arithmetic-live.json",
+      "printRelease": "6f763beaf3b2672e72068a49f1915336da998281",
+      "band": "ג",
+      "subject": "חשבון",
+      "distinctEarlierURLs": 10,
+      "inSitemap": 10,
+      "unchangedTasks": 40,
+      "changedAnswerRecords": [],
+      "filters": {
+        "all": {
+          "pages": 3,
+          "visible": 134,
+          "retained": 10,
+          "missing": []
+        },
+        "בסיס": {
+          "pages": 3,
+          "visible": 133,
+          "retained": 10,
+          "missing": []
+        },
+        "ביניים": {
+          "pages": 3,
+          "visible": 133,
+          "retained": 10,
+          "missing": []
+        },
+        "יישום": {
+          "pages": 3,
+          "visible": 134,
+          "retained": 10,
+          "missing": []
+        },
+        "העמקה": {
+          "pages": 3,
+          "visible": 133,
+          "retained": 10,
+          "missing": []
+        }
+      }
+    },
+    {
+      "receipt": "grade-three-length-measurement-live.json",
+      "printRelease": "f0f07dca0806ae30569688f72b9a1f74991bb21f",
+      "band": "ג",
+      "subject": "מדידה",
+      "distinctEarlierURLs": 10,
+      "inSitemap": 10,
+      "unchangedTasks": 40,
+      "changedAnswerRecords": [],
+      "filters": {
+        "all": {
+          "pages": 1,
+          "visible": 15,
+          "retained": 10,
+          "missing": []
+        },
+        "בסיס": {
+          "pages": 1,
+          "visible": 10,
+          "retained": 10,
+          "missing": []
+        },
+        "ביניים": {
+          "pages": 1,
+          "visible": 10,
+          "retained": 10,
+          "missing": []
+        },
+        "יישום": {
+          "pages": 1,
+          "visible": 15,
+          "retained": 10,
+          "missing": []
+        },
+        "העמקה": {
+          "pages": 1,
+          "visible": 10,
+          "retained": 10,
+          "missing": []
+        }
+      }
+    },
+    {
+      "receipt": "grade-two-array-geometry-live.json",
+      "printRelease": "298a673d29e1c97174cb71c167a6987bba70f469",
+      "band": "ב",
+      "subject": "גאומטריה",
+      "distinctEarlierURLs": 10,
+      "inSitemap": 10,
+      "unchangedTasks": 40,
+      "changedAnswerRecords": [],
+      "filters": {
+        "all": {
+          "pages": 1,
+          "visible": 19,
+          "retained": 10,
+          "missing": []
+        },
+        "בסיס": {
+          "pages": 1,
+          "visible": 19,
+          "retained": 10,
+          "missing": []
+        },
+        "ביניים": {
+          "pages": 1,
+          "visible": 19,
+          "retained": 10,
+          "missing": []
+        },
+        "יישום": {
+          "pages": 1,
+          "visible": 19,
+          "retained": 10,
+          "missing": []
+        },
+        "העמקה": {
+          "pages": 1,
+          "visible": 19,
+          "retained": 10,
+          "missing": []
+        }
+      }
+    },
+    {
+      "receipt": "grade-two-length-measurement-live.json",
+      "printRelease": "abad8962fa6534ca424ddc43ad8c066274d05ae3",
+      "band": "ב",
+      "subject": "מדידה",
+      "distinctEarlierURLs": 10,
+      "inSitemap": 10,
+      "unchangedTasks": 40,
+      "changedAnswerRecords": [],
+      "filters": {
+        "all": {
+          "pages": 1,
+          "visible": 15,
+          "retained": 10,
+          "missing": []
+        },
+        "בסיס": {
+          "pages": 1,
+          "visible": 10,
+          "retained": 10,
+          "missing": []
+        },
+        "ביניים": {
+          "pages": 1,
+          "visible": 10,
+          "retained": 10,
+          "missing": []
+        },
+        "יישום": {
+          "pages": 1,
+          "visible": 15,
+          "retained": 10,
+          "missing": []
+        },
+        "העמקה": {
+          "pages": 1,
+          "visible": 10,
+          "retained": 10,
+          "missing": []
+        }
+      }
+    },
+    {
+      "receipt": "preschool-capacity-56-live.json",
+      "printRelease": "deb28cead81b8ec0fe1887ad22e0baf7b6c8d45d",
+      "band": "גן 5–6",
+      "subject": "מדידה",
+      "distinctEarlierURLs": 10,
+      "inSitemap": 10,
+      "unchangedTasks": 40,
+      "changedAnswerRecords": [],
+      "filters": {
+        "all": {
+          "pages": 1,
+          "visible": 10,
+          "retained": 10,
+          "missing": []
+        },
+        "בסיס": {
+          "pages": 1,
+          "visible": 10,
+          "retained": 10,
+          "missing": []
+        },
+        "ביניים": {
+          "pages": 1,
+          "visible": 10,
+          "retained": 10,
+          "missing": []
+        },
+        "יישום": {
+          "pages": 1,
+          "visible": 10,
+          "retained": 10,
+          "missing": []
+        },
+        "העמקה": {
+          "pages": 1,
+          "visible": 10,
+          "retained": 10,
+          "missing": []
+        }
+      }
+    },
+    {
+      "receipt": "preschool-geometry-34-live.json",
+      "printRelease": "3eefbeb6f5438c6689259bb8bac993c5fa2b11bd",
+      "band": "גן 3–4",
+      "subject": "גאומטריה",
+      "distinctEarlierURLs": 10,
+      "inSitemap": 10,
+      "unchangedTasks": 40,
+      "changedAnswerRecords": [],
+      "filters": {
+        "all": {
+          "pages": 1,
+          "visible": 10,
+          "retained": 10,
+          "missing": []
+        },
+        "בסיס": {
+          "pages": 1,
+          "visible": 10,
+          "retained": 10,
+          "missing": []
+        },
+        "ביניים": {
+          "pages": 1,
+          "visible": 10,
+          "retained": 10,
+          "missing": []
+        },
+        "יישום": {
+          "pages": 1,
+          "visible": 10,
+          "retained": 10,
+          "missing": []
+        },
+        "העמקה": {
+          "pages": 1,
+          "visible": 10,
+          "retained": 10,
+          "missing": []
+        }
+      }
+    },
+    {
+      "receipt": "preschool-health-34-live.json",
+      "printRelease": "a1abbe821652c23933e1b9629205e2bd69d98bbe",
+      "band": "גן 3–4",
+      "subject": "בריאות והרגלים",
+      "distinctEarlierURLs": 10,
+      "inSitemap": 10,
+      "unchangedTasks": 40,
+      "changedAnswerRecords": [],
+      "filters": {
+        "all": {
+          "pages": 1,
+          "visible": 10,
+          "retained": 10,
+          "missing": []
+        },
+        "בסיס": {
+          "pages": 1,
+          "visible": 10,
+          "retained": 10,
+          "missing": []
+        },
+        "ביניים": {
+          "pages": 1,
+          "visible": 10,
+          "retained": 10,
+          "missing": []
+        },
+        "יישום": {
+          "pages": 1,
+          "visible": 10,
+          "retained": 10,
+          "missing": []
+        },
+        "העמקה": {
+          "pages": 1,
+          "visible": 10,
+          "retained": 10,
+          "missing": []
+        }
+      }
+    },
+    {
+      "receipt": "preschool-health-45-live.json",
+      "printRelease": "6c3a5de92a0c589f32620913156dc4e302eacaec",
+      "band": "גן 4–5",
+      "subject": "בריאות והרגלים",
+      "distinctEarlierURLs": 10,
+      "inSitemap": 10,
+      "unchangedTasks": 40,
+      "changedAnswerRecords": [],
+      "filters": {
+        "all": {
+          "pages": 1,
+          "visible": 10,
+          "retained": 10,
+          "missing": []
+        },
+        "בסיס": {
+          "pages": 1,
+          "visible": 10,
+          "retained": 10,
+          "missing": []
+        },
+        "ביניים": {
+          "pages": 1,
+          "visible": 10,
+          "retained": 10,
+          "missing": []
+        },
+        "יישום": {
+          "pages": 1,
+          "visible": 10,
+          "retained": 10,
+          "missing": []
+        },
+        "העמקה": {
+          "pages": 1,
+          "visible": 10,
+          "retained": 10,
+          "missing": []
+        }
+      }
+    },
+    {
+      "receipt": "preschool-hebrew-34-live.json",
+      "printRelease": "6f3eb9f8478d7c9f121b7c9f341ff0e2ba1cc31f",
+      "band": "גן 3–4",
+      "subject": "עברית",
+      "distinctEarlierURLs": 10,
+      "inSitemap": 10,
+      "unchangedTasks": 40,
+      "changedAnswerRecords": [],
+      "filters": {
+        "all": {
+          "pages": 1,
+          "visible": 10,
+          "retained": 10,
+          "missing": []
+        },
+        "בסיס": {
+          "pages": 1,
+          "visible": 10,
+          "retained": 10,
+          "missing": []
+        },
+        "ביניים": {
+          "pages": 1,
+          "visible": 10,
+          "retained": 10,
+          "missing": []
+        },
+        "יישום": {
+          "pages": 1,
+          "visible": 10,
+          "retained": 10,
+          "missing": []
+        },
+        "העמקה": {
+          "pages": 1,
+          "visible": 10,
+          "retained": 10,
+          "missing": []
+        }
+      }
+    },
+    {
+      "receipt": "preschool-maths-56-live.json",
+      "printRelease": "8697eec0ca53f86a397cad04301c696a4fa8fa48",
+      "band": "גן 5–6",
+      "subject": "מתמטיקה",
+      "distinctEarlierURLs": 10,
+      "inSitemap": 10,
+      "unchangedTasks": 40,
+      "changedAnswerRecords": [],
+      "filters": {
+        "all": {
+          "pages": 4,
+          "visible": 157,
+          "retained": 10,
+          "missing": []
+        },
+        "בסיס": {
+          "pages": 4,
+          "visible": 148,
+          "retained": 10,
+          "missing": []
+        },
+        "ביניים": {
+          "pages": 4,
+          "visible": 148,
+          "retained": 10,
+          "missing": []
+        },
+        "יישום": {
+          "pages": 4,
+          "visible": 157,
+          "retained": 10,
+          "missing": []
+        },
+        "העמקה": {
+          "pages": 4,
+          "visible": 148,
+          "retained": 10,
+          "missing": []
+        }
+      }
+    },
+    {
+      "receipt": "preschool-science-34-live.json",
+      "printRelease": "d07777d69f48f13dc5156c031e9268e080fc96c9",
+      "band": "גן 3–4",
+      "subject": "מדעים",
+      "distinctEarlierURLs": 13,
+      "inSitemap": 13,
+      "unchangedTasks": 48,
+      "changedAnswerRecords": [],
+      "filters": {
+        "all": {
+          "pages": 1,
+          "visible": 13,
+          "retained": 13,
+          "missing": []
+        },
+        "בסיס": {
+          "pages": 1,
+          "visible": 10,
+          "retained": 10,
+          "missing": []
+        },
+        "ביניים": {
+          "pages": 1,
+          "visible": 10,
+          "retained": 10,
+          "missing": []
+        },
+        "יישום": {
+          "pages": 1,
+          "visible": 10,
+          "retained": 10,
+          "missing": []
+        },
+        "העמקה": {
+          "pages": 1,
+          "visible": 10,
+          "retained": 10,
+          "missing": []
+        }
+      }
+    },
+    {
+      "receipt": "preschool-sound-45-live.json",
+      "printRelease": "32eac680d56010de8e41cb3e9a2c513efb6a1c03",
+      "band": "גן 4–5",
+      "subject": "מודעות לצליל",
+      "distinctEarlierURLs": 10,
+      "inSitemap": 10,
+      "unchangedTasks": 40,
+      "changedAnswerRecords": [],
+      "filters": {
+        "all": {
+          "pages": 1,
+          "visible": 14,
+          "retained": 10,
+          "missing": []
+        },
+        "בסיס": {
+          "pages": 1,
+          "visible": 12,
+          "retained": 10,
+          "missing": []
+        },
+        "ביניים": {
+          "pages": 1,
+          "visible": 12,
+          "retained": 10,
+          "missing": []
+        },
+        "יישום": {
+          "pages": 1,
+          "visible": 14,
+          "retained": 10,
+          "missing": []
+        },
+        "העמקה": {
+          "pages": 1,
+          "visible": 12,
+          "retained": 10,
+          "missing": []
+        }
+      }
+    },
+    {
+      "receipt": "preschool-spatial-56-live.json",
+      "printRelease": "9f45b924744103cad0665245881c728f334d8bee",
+      "band": "גן 5–6",
+      "subject": "ראייה מרחבית וגאומטריה",
+      "distinctEarlierURLs": 10,
+      "inSitemap": 10,
+      "unchangedTasks": 40,
+      "changedAnswerRecords": [],
+      "filters": {
+        "all": {
+          "pages": 1,
+          "visible": 10,
+          "retained": 10,
+          "missing": []
+        },
+        "בסיס": {
+          "pages": 1,
+          "visible": 10,
+          "retained": 10,
+          "missing": []
+        },
+        "ביניים": {
+          "pages": 1,
+          "visible": 10,
+          "retained": 10,
+          "missing": []
+        },
+        "יישום": {
+          "pages": 1,
+          "visible": 10,
+          "retained": 10,
+          "missing": []
+        },
+        "העמקה": {
+          "pages": 1,
+          "visible": 10,
+          "retained": 10,
+          "missing": []
+        }
+      }
+    }
+  ],
+  "searchIndexing": "Unconfirmed",
+  "verificationNotes": [
+    "The hosted builds and browser suites passed on both pull requests. Local checks covered 1280 tests, static types, ten rendered prints, previews, QR footers and five viewport widths.",
+    "Two existing test accounts were used for download checks. Exclude test activity when interpreting engagement.",
+    "General preschool assignments require exact-cohort review.",
+    "At 320 px the ten pages passed contrast sampling on headings, tasks and tables. Visible zoom and save labels matched accessible names and both targets measured at least 44 by 44 CSS pixels. Other elements still need manual review.",
+    "Additional checks on the seven earlier grade-range URLs cover previews, signed originals, watermark and QR footers, numerical answers and public canonical tags. Open-ended examples depend on context. They do not increase the exact-grade count."
+  ],
+  "answerChecks": {
+    "verifiedPrompts": 40,
+    "modelDigest": "d08d0c3891199d54feca0ce11bdabceae41d6ec4df1d619060b3cd161c56a853"
+  },
+  "verifiedDataTables": [
+    "class-kiosk-change",
+    "reserve-first-week",
+    "fair-savings-calendar",
+    "bundle-price-choice",
+    "market-half-shekel",
+    "borrow-or-buy-stage",
+    "lost-ledger-line",
+    "repair-kit-share",
+    "donation-match-limit",
+    "rainy-day-deposit"
+  ],
+  "rollout502Polls": 9,
+  "detailChecks320": [
+    {
+      "slug": "class-kiosk-change",
+      "controls": [
+        {
+          "width": 64.625,
+          "height": 44,
+          "label": "הגדלה"
+        },
+        {
+          "width": 112.140625,
+          "height": 44,
+          "label": "שמירה באוסף"
+        }
+      ],
+      "minimumContrast": 14.02,
+      "textSamples": 18,
+      "horizontalOverflow": 0
+    },
+    {
+      "slug": "reserve-first-week",
+      "controls": [
+        {
+          "width": 64.625,
+          "height": 44,
+          "label": "הגדלה"
+        },
+        {
+          "width": 112.140625,
+          "height": 44,
+          "label": "שמירה באוסף"
+        }
+      ],
+      "minimumContrast": 14.02,
+      "textSamples": 18,
+      "horizontalOverflow": 0
+    },
+    {
+      "slug": "fair-savings-calendar",
+      "controls": [
+        {
+          "width": 64.625,
+          "height": 44,
+          "label": "הגדלה"
+        },
+        {
+          "width": 112.140625,
+          "height": 44,
+          "label": "שמירה באוסף"
+        }
+      ],
+      "minimumContrast": 14.02,
+      "textSamples": 18,
+      "horizontalOverflow": 0
+    },
+    {
+      "slug": "bundle-price-choice",
+      "controls": [
+        {
+          "width": 64.625,
+          "height": 44,
+          "label": "הגדלה"
+        },
+        {
+          "width": 112.140625,
+          "height": 44,
+          "label": "שמירה באוסף"
+        }
+      ],
+      "minimumContrast": 14.02,
+      "textSamples": 18,
+      "horizontalOverflow": 0
+    },
+    {
+      "slug": "market-half-shekel",
+      "controls": [
+        {
+          "width": 64.625,
+          "height": 44,
+          "label": "הגדלה"
+        },
+        {
+          "width": 112.140625,
+          "height": 44,
+          "label": "שמירה באוסף"
+        }
+      ],
+      "minimumContrast": 14.02,
+      "textSamples": 18,
+      "horizontalOverflow": 0
+    },
+    {
+      "slug": "borrow-or-buy-stage",
+      "controls": [
+        {
+          "width": 64.625,
+          "height": 44,
+          "label": "הגדלה"
+        },
+        {
+          "width": 112.140625,
+          "height": 44,
+          "label": "שמירה באוסף"
+        }
+      ],
+      "minimumContrast": 14.02,
+      "textSamples": 18,
+      "horizontalOverflow": 0
+    },
+    {
+      "slug": "lost-ledger-line",
+      "controls": [
+        {
+          "width": 64.625,
+          "height": 44,
+          "label": "הגדלה"
+        },
+        {
+          "width": 112.140625,
+          "height": 44,
+          "label": "שמירה באוסף"
+        }
+      ],
+      "minimumContrast": 14.02,
+      "textSamples": 18,
+      "horizontalOverflow": 0
+    },
+    {
+      "slug": "repair-kit-share",
+      "controls": [
+        {
+          "width": 64.625,
+          "height": 44,
+          "label": "הגדלה"
+        },
+        {
+          "width": 112.140625,
+          "height": 44,
+          "label": "שמירה באוסף"
+        }
+      ],
+      "minimumContrast": 14.02,
+      "textSamples": 18,
+      "horizontalOverflow": 0
+    },
+    {
+      "slug": "donation-match-limit",
+      "controls": [
+        {
+          "width": 64.625,
+          "height": 44,
+          "label": "הגדלה"
+        },
+        {
+          "width": 112.140625,
+          "height": 44,
+          "label": "שמירה באוסף"
+        }
+      ],
+      "minimumContrast": 14.02,
+      "textSamples": 18,
+      "horizontalOverflow": 0
+    },
+    {
+      "slug": "rainy-day-deposit",
+      "controls": [
+        {
+          "width": 64.625,
+          "height": 44,
+          "label": "הגדלה"
+        },
+        {
+          "width": 112.140625,
+          "height": 44,
+          "label": "שמירה באוסף"
+        }
+      ],
+      "minimumContrast": 14.02,
+      "textSamples": 18,
+      "horizontalOverflow": 0
+    }
+  ],
+  "earlierPrintChecks": [
+    {
+      "slug": "hundreds-change",
+      "tasks": 3,
+      "pages": 2,
+      "qr": [
+        {
+          "page": 1,
+          "url": "https://kitaalef.com/worksheets/hundreds-change"
+        },
+        {
+          "page": 2,
+          "url": "https://kitaalef.com/worksheets/hundreds-change"
+        }
+      ],
+      "signedContentHash": "cafd22656a311c6d8d44dd45794f7b2786490d4fb532a5ea8cb563d4daa58aa5",
+      "previewHash": "9fcc3b3cb4ca371e287a3f7593c6d9c4135b1db4cb83a430752a19cf1be89e28",
+      "bodyPixelDifference": 0.536,
+      "watermarks": 2
+    },
+    {
+      "slug": "needs-wants-budget-choice-v9",
+      "tasks": 4,
+      "pages": 2,
+      "qr": [
+        {
+          "page": 1,
+          "url": "https://kitaalef.com/worksheets/needs-wants-budget-choice-v9"
+        },
+        {
+          "page": 2,
+          "url": "https://kitaalef.com/worksheets/needs-wants-budget-choice-v9"
+        }
+      ],
+      "signedContentHash": "6217bfb7edff715141a990d5d185a35c37d8a76f1ec9c50f9aec6900a18653ef",
+      "previewHash": "5da7ccbece236df0abc214fa4544d7700ad8fd52f663d631e704506bc90c4b03",
+      "bodyPixelDifference": 0.734,
+      "watermarks": 2
+    },
+    {
+      "slug": "needs-wants-budget-game-t15",
+      "tasks": 4,
+      "pages": 2,
+      "qr": [
+        {
+          "page": 1,
+          "url": "https://kitaalef.com/worksheets/needs-wants-budget-game-t15"
+        },
+        {
+          "page": 2,
+          "url": "https://kitaalef.com/worksheets/needs-wants-budget-game-t15"
+        }
+      ],
+      "signedContentHash": "ba8d28f7f715792483672fc16bc934fab10745dc0017c83a6a13d2211f4a149b",
+      "previewHash": "d6de05d7c0aa5dac42bd4d600e22338a1386262caabe744e97b0007a1d4eb9e0",
+      "bodyPixelDifference": 0.752,
+      "watermarks": 2
+    },
+    {
+      "slug": "needs-wants-sorting-v9",
+      "tasks": 4,
+      "pages": 2,
+      "qr": [
+        {
+          "page": 1,
+          "url": "https://kitaalef.com/worksheets/needs-wants-sorting-v9"
+        },
+        {
+          "page": 2,
+          "url": "https://kitaalef.com/worksheets/needs-wants-sorting-v9"
+        }
+      ],
+      "signedContentHash": "61c08b2b701c087dca94f9603358467fbf162ff08b4245f8ce432b851c3f2f90",
+      "previewHash": "f8d9dbb99a760c62e75efd73b1921e04ab4bea0c4b778ba239ff4f84aed84f77",
+      "bodyPixelDifference": 0.722,
+      "watermarks": 2
+    },
+    {
+      "slug": "savings-goal-change-plan-v9",
+      "tasks": 4,
+      "pages": 2,
+      "qr": [
+        {
+          "page": 1,
+          "url": "https://kitaalef.com/worksheets/savings-goal-change-plan-v9"
+        },
+        {
+          "page": 2,
+          "url": "https://kitaalef.com/worksheets/savings-goal-change-plan-v9"
+        }
+      ],
+      "signedContentHash": "c4ede864071edae9afbf22f23603bd87891f7490b8b6d230888ccc2ca181f712",
+      "previewHash": "60cdbe0b4640d9eb390d1b133c40a8f24e5e8765f75d21721d63873bb495ade3",
+      "bodyPixelDifference": 0.716,
+      "watermarks": 2
+    },
+    {
+      "slug": "savings-goal-riddles-t16",
+      "tasks": 4,
+      "pages": 2,
+      "qr": [
+        {
+          "page": 1,
+          "url": "https://kitaalef.com/worksheets/savings-goal-riddles-t16"
+        },
+        {
+          "page": 2,
+          "url": "https://kitaalef.com/worksheets/savings-goal-riddles-t16"
+        }
+      ],
+      "signedContentHash": "477bab36502768c583a64ff4d7a1fc1fd3cf268d766ba546cb9ce43717d25ad2",
+      "previewHash": "4daa6de29223cd97bda8d4475a32fd00bdc9f08ff37fc87109768c33d1d74334",
+      "bodyPixelDifference": 0.839,
+      "watermarks": 2
+    },
+    {
+      "slug": "savings-weeks-to-goal-v9",
+      "tasks": 4,
+      "pages": 2,
+      "qr": [
+        {
+          "page": 1,
+          "url": "https://kitaalef.com/worksheets/savings-weeks-to-goal-v9"
+        },
+        {
+          "page": 2,
+          "url": "https://kitaalef.com/worksheets/savings-weeks-to-goal-v9"
+        }
+      ],
+      "signedContentHash": "e13db8253ae31f21af48bf901092d56b594e746bdce15cdecaf12e25d56e457a",
+      "previewHash": "d0e26734342fec40bb7bbb135b08fb271e823359f84eddaebbcdf09e24b1f70a",
+      "bodyPixelDifference": 0.683,
+      "watermarks": 2
+    }
+  ],
+  "catalogueCounts": {
+    "guides": 2238,
+    "lessons": 2030,
+    "worksheets": 5614,
+    "workedExercises": 2637,
+    "detailedExplanations": 1025,
+    "calendarAndInstitutionPages": 300,
+    "games": 31,
+    "toolsAndGames": 301,
+    "calendarPages": 300,
+    "institutions": 56,
+    "healthyNewsSources": 103,
+    "publicPagesExcludingNews": 10502,
+    "reviewedIntents": 824,
+    "reviewedPhrases": 4739
+  },
+  "distinctPublicCanonicals": 11043
+}

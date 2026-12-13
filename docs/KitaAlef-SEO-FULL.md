@@ -1,5 +1,9 @@
 # KitaAlef · Production, content and SEO acceptance
 
+## אוריינות פיננסית לכיתה ד׳
+
+עשרה דפים חדשים וארבעים פתרונות נבדקו בכל ארבע הרמות. [דוח וקבלות](KitaAlef-GRADE-FOUR-BUDGET-2026-12-13.md)
+
 ## חשבון וקריאת נתונים לכיתה ד׳
 
 עשרה דפים חדשים וארבעים פתרונות נבדקו בכל ארבע הרמות. [דוח וקבלות](KitaAlef-GRADE-FOUR-PICTOGRAMS-2026-12-13.md)
