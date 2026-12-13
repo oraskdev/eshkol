@@ -35,3 +35,11 @@
   .play .row button { font-size:1rem }
 }
 @media print { .play {display:none} }
+.diagram {width:fit-content;margin:0 auto 1rem}
+.diagram div {display:flex;gap:.35rem;margin-top:.25rem}
+.diagram span {border:2px solid #075e59;background:#21a999;border-radius:50%;width:16px;height:16px}
+.diagram[data-decimal=true] div {gap:0}
+.diagram[data-decimal=true] span {width:14px;height:14px;border-radius:2px;border-width:1px;background:#99dfcf}
+.diagram div[data-units=true] {margin-top:.55rem;justify-content:space-between}
+.diagram [data-units=true] span {background:#ffc959;border-color:#8e5104}
+.play button {overflow-wrap:anywhere}

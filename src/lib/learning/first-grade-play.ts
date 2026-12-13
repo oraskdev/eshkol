@@ -5,9 +5,10 @@ type Round = {
   hint: string;
   why: string;
   dots?: number;
+  diagram?: { kind: "decimal"; tens: number; ones: number } | { kind: "array"; rows: number; columns: number };
 };
 
-type Track = { name: string; subject: "math" | "hebrew"; rounds: Round[] };
+export type Track = { name: string; subject: "math" | "hebrew"; rounds: Round[] };
 
 export const firstGradeTracks: Track[] = [
   { name: "אוֹתִיּוֹת", subject: "hebrew", rounds: [

@@ -7,8 +7,12 @@ import { findFamilyStage, familyPath } from "@/lib/learning/family-stages";
 import { publicMetadata, SITE } from "@/lib/public-site";
 import { prisma } from "@/lib/db";
 import { getPublication, publicDate } from "@/lib/editorial/read";
-import { FirstGradePlay } from "./FirstGradePlay";
+import { GradePlay } from "./GradePlay";
+import { firstGradeTracks } from "@/lib/learning/first-grade-play";
+import { secondGradeTracks, thirdGradeTracks } from "@/lib/learning/family-practice";
 import { Checklist } from "./Checklist";
+
+const games = { "1": firstGradeTracks, "2": secondGradeTracks, "3": thirdGradeTracks };
 
 type Props = { params: Promise<{ stage: string }> };
 
@@ -55,24 +59,26 @@ export default async function Page({ params }: Props) {
         <nav className="familyTrail" aria-label="נתיב ניווט">
           <Link href="/">בית</Link> / <Link href="/parents">הורים</Link> / {entry.label}
         </nav>
-        <header className={entry.grade === "1" ? "familyPlayHeader" : undefined}>
+        <header className={entry.grade ? "familyPlayHeader" : undefined}>
           <div>
             <h1>{entry.title}</h1>
             <p>{entry.intro}</p>
             <div className="familyActions">
-              {entry.grade === "1" && <a href="#play">למשחקים</a>}
+              {entry.grade && <a href="#play">למשחקים</a>}
               <a href="#try">{entry.grade ? "לתרגול המשותף" : "לפעילות"}</a>
               <a href="#list">לרשימת הבדיקה</a>
               {entry.grade && <Link href={"/worksheets/grades/" + entry.grade}>דפי עבודה ל{entry.label}</Link>}
             </div>
           </div>
-          {entry.grade === "1" ? <FirstGradePlay /> : <img src={"/home/" + entry.image + ".webp"} width="420" height="320" alt="" />}
+          {entry.grade ? <GradePlay key={entry.slug} label={entry.label} grade={entry.grade} tracks={games[entry.grade]} /> : <img src={"/home/" + entry.image + ".webp"} width="420" height="320" alt="" />}
         </header>
-        {entry.grade === "1" && (
-          <nav className="familyActions" aria-label="תרגול נוסף לכיתה א׳">
-            <Link href="/worksheets/grades/1/hebrew">דפי עבודה בעברית</Link>
-            <Link href="/worksheets/grades/1/math">דפי עבודה בחשבון</Link>
-            <Link href="/parents/gan-hova">הכנה לכיתה א׳ בגן חובה</Link>
+        {entry.grade && (
+          <nav className="familyActions" aria-label={"תרגול נוסף ל" + entry.label}>
+            <Link href={`/worksheets/grades/${entry.grade}/hebrew`}>דפי עבודה בעברית</Link>
+            <Link href={`/worksheets/grades/${entry.grade}/math`}>דפי עבודה בחשבון</Link>
+            {entry.grade === "1" && <Link href="/parents/gan-hova">הכנה לכיתה א׳ בגן חובה</Link>}
+            {entry.grade === "2" && <Link href="/parents/kita-alef">חזרה על החומר של כיתה א׳</Link>}
+            {entry.grade === "3" && <Link href="/parents/kita-bet">חזרה על החומר של כיתה ב׳</Link>}
           </nav>
         )}
         <div className="familyPair">

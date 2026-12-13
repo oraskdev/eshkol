@@ -291,3 +291,7 @@ The directory reached 300 distinct schedules. A date-range check shows consecuti
 ## 2026-12-13 completed GA4 dates and rectangle practice
 
 [Release verification](KitaAlef-GA4-DAYS-GEOMETRY-2026-12-13.md) covers 12 search titles, the active-user comparison, 24 new lesson exercises and 40 earlier tasks matched to signed print records.
+
+## 2026-12-13 Search Console comparisons and Grade 2–3 practice
+
+[Verification and release status](KitaAlef-FAMILY-PRACTICE-2026-12-13.md) records how the search report handles missing periods, the six new practice tracks and the deployment blocker. The practice rounds are excluded from accepted exercise totals.
