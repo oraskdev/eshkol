@@ -182,9 +182,9 @@
       "qualityVerification": "1,244 of 2,548 cells at catalogue minimum. Four rely on broad preschool labels. 335 of 637 unions at ten. No credit for pending additions.",
       "dependencies": "age-matched-source-v1 production API",
       "status": "in_progress",
-      "productionEvidence": "content/completion/grade-five-timetables-pending.json",
+      "productionEvidence": "content/completion/grade-six-data-mean-pending.json",
       "nextAction": "Continue exact age/subject batches through hourly worksheet track.",
-      "lastCheckedAt": "2026-12-13T19:31:30.100041+00:00",
+      "lastCheckedAt": "2026-12-13T20:35:03.241404+00:00",
       "inventoryEvidence": "content/completion/grade-five-area-live.json",
       "preschoolAudit": {
         "evidence": "content/completion/grade-five-area-live.json",
@@ -541,12 +541,12 @@
       "target": 5000,
       "verifiedProductionCount": 5624,
       "remaining": 0,
-      "qualityVerification": "5,624 live catalogue URLs. Four existing Grade 5 arithmetic and data matches checked on production. Forty unique additions in four batches await deployment.",
+      "qualityVerification": "5,624 live catalogue URLs. Four existing Grade 6 arithmetic and data matches checked on production. Fifty unique additions in five batches await deployment.",
       "dependencies": "Verified educational resources",
       "status": "met",
-      "productionEvidence": "content/completion/grade-five-timetables-pending.json",
+      "productionEvidence": "content/completion/grade-six-data-mean-pending.json",
       "nextAction": "Verify current production and complete remaining educational scope",
-      "lastCheckedAt": "2026-12-13T19:31:30.100041+00:00"
+      "lastCheckedAt": "2026-12-13T20:35:03.241404+00:00"
     },
     "toolsAndGames": {
       "target": 300,
@@ -2374,6 +2374,27 @@
     "cohort": "ה",
     "subject": "חשבון וקריאת נתונים",
     "receipt": "grade-five-timetables-pending.json",
+    "liveNewDistinct": 0,
+    "localNewDistinct": 10,
+    "liveCounts": [
+      2,
+      2,
+      4,
+      2
+    ],
+    "localCounts": [
+      12,
+      12,
+      14,
+      12
+    ],
+    "liveUnion": 4,
+    "localUnion": 14
+  },
+  "pendingGradeSixDataMean": {
+    "cohort": "ו",
+    "subject": "חשבון וקריאת נתונים",
+    "receipt": "grade-six-data-mean-pending.json",
     "liveNewDistinct": 0,
     "localNewDistinct": 10,
     "liveCounts": [
