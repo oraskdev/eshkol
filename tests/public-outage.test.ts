@@ -27,7 +27,7 @@ async function visit(path: string, status: number, request = {}, redirected = fa
 }
 
 it("offers a manual retry with the original error status on public navigations", async () => {
-  for (const status of [502, 503, 504]) for (const path of ["/", "/learn/time-share?foo=sample-value"]) {
+  for (const status of [502, 503, 504]) for (const path of ["/", "/learn", "/learn/?q=sample-value", "/learn/time-share?foo=sample-value"]) {
     const page = (await visit(path, status))!;
     expect(page.status).toBe(status);
     expect(page.headers.get("Retry-After")).toBe("120");
@@ -39,7 +39,7 @@ it("offers a manual retry with the original error status on public navigations",
 });
 
 it("leaves redirects, non-public URLs, special requests and other statuses alone", async () => {
-  for (const path of ["/admin", "/world", "/api/learning/file", "/login", "/learn/foo/bar", "/learn/a.pdf"])
+  for (const path of ["/admin", "/world", "/api/learning/file", "/login", "/learn/foo/bar", "/learn/a.pdf", "/learner", "/learn//", "/learn/abc%2Fdef"])
     expect(await (await visit(path, 502))?.text()).toBe("upstream");
   for (const status of [200, 401, 403, 404, 429, 500])
     expect(await (await visit("/", status))?.text()).toBe("upstream");
@@ -48,4 +48,14 @@ it("leaves redirects, non-public URLs, special requests and other statuses alone
   expect(await visit("/", 502, { method: "POST" })).toBeUndefined();
   expect(await visit("/", 502, { mode: "cors" })).toBeUndefined();
   expect(await visit("https://example.org/", 502)).toBeUndefined();
+});
+
+it("keeps library searches out of the fallback markup and handles only navigations", async () => {
+  const query = "/learn?q=sample-value&band=7&subject=math";
+  const page = (await visit(query, 503))!;
+  expect(await page.text()).toEqual(await (await visit("/learn", 503))!.text());
+  expect(await (await visit("/learn", 503))!.text()).toContain("החציון הוא שער אחד");
+  expect(await (await visit(query, 503, {}, true))!.text()).toBe("upstream");
+  expect(await visit(query, 503, {mode: "cors"})).toBeUndefined();
+  expect(await (await visit(query, 403))!.text()).toBe("upstream");
 });

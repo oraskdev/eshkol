@@ -28,6 +28,7 @@ import { SiteFrame } from "@/components/marketing/SiteFrame";
 import { ResourceActions } from "@/components/learning/ResourceActions";
 import { instruments } from "@/lib/learning/tool-catalog";
 import { SpreadLab } from "@/components/learning/SpreadLab";
+import { FrequencyLab } from "@/components/learning/FrequencyLab";
 import { StatisticsPath } from "@/components/learning/StatisticsPath";
 import { SampleLab } from "@/components/learning/SampleLab";
 import { PercentLab } from "@/components/learning/PercentLab";
@@ -145,6 +146,9 @@ export default async function ResourcePage({ params }: Props) {
         )}
         {(r.slug === "reduced-ratio" || r.slug === "aspect-fit") && (
           <RatioLab key={r.slug} image={r.slug === "aspect-fit"} />
+        )}
+        {(r.slug === "mean-from-frequency-table" || r.slug === "median-from-frequency-table" || r.slug === "simple-random-sample-lottery") && (
+          <FrequencyLab key={r.slug} mode={r.slug} />
         )}
         {(r.slug === "mean-absolute-distance" || r.slug === "compare-means-by-spread") && (
           <SpreadLab key={r.slug} compare={r.slug === "compare-means-by-spread"} />
