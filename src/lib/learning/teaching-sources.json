@@ -9292,14 +9292,25 @@
   },
   {
     "lesson": "same-volume-cube-boxes",
-    "sheets": [],
-    "issuer": "ויקיפדיה",
-    "title": "Volume",
-    "scope": "הערך מסביר שיחידת נפח שווה לנפח שתופסת קוביית יחידה, ושנפח של קובייה, תיבה וגליל מחושב כשטח הבסיס כפול הגובה. בניית התיבות מקוביות, הטבלה והתרגיל נכתבו לתרגול.",
-    "printLabel": "Wikipedia (English), Volume",
-    "url": "https://en.wikipedia.org/wiki/Volume",
-    "checkedAt": "2026-12-06",
-    "sourceSha256": "f4bb9a7e16ae3db6b95b228712ca5c4b1e28e9e4cde3f8a0063e39af48757914"
+    "sheets": [
+      "layered-cube-exhibit",
+      "picnic-drink-station",
+      "missing-box-height",
+      "aquarium-fill-line",
+      "stairs-of-unit-blocks",
+      "orchard-crate-packing",
+      "kiln-clay-cutting",
+      "garden-drip-test",
+      "packing-same-volume",
+      "rain-barrel-transfer"
+    ],
+    "issuer": "משרד החינוך של קולומביה הבריטית",
+    "title": "Mathematics 6 · Volume and capacity",
+    "scope": "בתוכנית לכיתה ו׳ בונים גופים מקוביות, מחשבים נפח ומשווים בין יחידות נפח וקיבולת. נתוני הטבלאות והתרחישים נכתבו לתרגול.",
+    "printLabel": "BC · Mathematics 6 · Volume and capacity",
+    "url": "https://curriculum.gov.bc.ca/curriculum/mathematics/6/core",
+    "checkedAt": "2026-12-13",
+    "sourceSha256": "d4a0a8781e7ada87238bbc5df5f6fdee993ec7b4ac892b8d529a9bfc252a2885"
   },
   {
     "lesson": "radius-diameter-compass",
