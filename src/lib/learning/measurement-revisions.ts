@@ -1,5 +1,7 @@
 // UTC date of the most recent substantive learning resource edit, retained across builds.
 export const measurementRevisions: Readonly<Partial<Record<string, string>>> = {
+  "/learn/pixel-density-print-size": "2026-12-13",
+  "/learn/lossy-vs-lossless-files": "2026-12-13",
   "/learn/mean-from-frequency-table": "2026-12-13",
   "/learn/median-from-frequency-table": "2026-12-13",
   "/learn/simple-random-sample-lottery": "2026-12-13",

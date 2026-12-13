@@ -12879,13 +12879,13 @@
   {
     "lesson": "pixel-density-print-size",
     "sheets": [],
-    "issuer": "ויקיפדיה",
-    "title": "Pixel density",
-    "scope": "הערך מסביר מהי צפיפות פיקסלים ומדגים כיצד מחלקים מספר פיקסלים בגודל ההדפסה כדי לקבל פיקסלים לאינץ׳, ומזכיר הדפסה ב־300 PPI. התמונות, הטבלה ושאלת התרגול נכתבו לתרגול.",
-    "printLabel": "Wikipedia (English), Pixel density",
-    "url": "https://en.wikipedia.org/wiki/Pixel_density",
-    "checkedAt": "2026-12-06",
-    "sourceSha256": "faaa55fae50b13ae8ae161c7edfa8715491c6807d58a55de886c595d7d3bf391"
+    "issuer": "Adobe",
+    "title": "Set image size and resolution in Photoshop",
+    "scope": "התיעוד מבחין בין ממדי הפיקסלים, גודל ההדפסה וצפיפות ההדפסה. בתרגילים משנים את גודל ההדפסה ללא דגימה מחדש.",
+    "printLabel": "Adobe Photoshop, Image size and resolution",
+    "url": "https://helpx.adobe.com/photoshop/desktop/crop-resize-transform/resize-adjust-resolution/set-image-size-and-resolution.html",
+    "checkedAt": "2026-12-13",
+    "sourceSha256": "efbfcfa2284f2d6207e3a07d74e1de1afbdfc38563f33380f877b7881591ae64"
   },
   {
     "lesson": "dns-domain-name-lookup",
@@ -12945,13 +12945,13 @@
   {
     "lesson": "lossy-vs-lossless-files",
     "sheets": [],
-    "issuer": "ויקיפדיה",
-    "title": "Lossy compression",
-    "scope": "הערך מסביר שדחיסה עם אובדן משתמשת בקירובים וזורקת חלק מהמידע, שדחיסה ושמירה חוזרות פוגעות באיכות בהדרגה, ושדחיסה חוזרת של קובץ דחוס כמעט אינה מקטינה אותו. החישוב, ההשוואה ושאלת התרגול נכתבו לתרגול.",
-    "printLabel": "Wikipedia (English), Lossy compression",
-    "url": "https://en.wikipedia.org/wiki/Lossy_compression",
-    "checkedAt": "2026-12-06",
-    "sourceSha256": "bf365bded3ee81ce6e7927f44e046d8ec69761dfccb2f35a9a179510e049aa7c"
+    "issuer": "Adobe",
+    "title": "JPEG files",
+    "scope": "התיעוד מסביר את אובדן הנתונים בדחיסת תצלומים ואת הסיכון לאיכות בשלבי העריכה. הגדלים בשאלות הם נתוני דוגמה. גם מפרט PNG של W3C נבדק לצורך ההשוואה לדחיסה ללא אובדן.",
+    "printLabel": "Adobe, JPEG files",
+    "url": "https://www.adobe.com/creativecloud/file-types/image/raster/jpeg-file.html",
+    "checkedAt": "2026-12-13",
+    "sourceSha256": "4b84965022bdc67943638303c3ac407ee940411a729cba224d649a5a5a268e8a"
   },
   {
     "lesson": "search-operators-quotes-minus",
