@@ -94,3 +94,25 @@ it("flags sampling and privacy thresholds only when indicated by Google", async 
   property(Response.json({reports:[{rows,metadata:{subjectToThresholding:false,samplingMetadatas:[]}},{rows:[]}]}));
   expect(await readGa4Report("2026-12-01","2026-12-10")).toEqual({state:"ok",totals:{activeUsers:30,views:96},daily:null});
 });
+
+it("displays only the Google service address used by each report", async () => {
+  const { googleReportingIdentities } = await import("../src/lib/growth/ga4");
+  const reader = "reader@school.iam.gserviceaccount.com";
+  const search = "search@school.iam.gserviceaccount.com";
+  const key = (client_email: string) => JSON.stringify({ client_email, private_key: "PRIVATE KEY fixture" });
+  vi.stubEnv("GA4_PROPERTY_ID", " 12345 ");
+  vi.stubEnv("GSC_SERVICE_ACCOUNT_JSON", Buffer.from(key(search)).toString("base64"));
+  vi.stubEnv("GA4_SERVICE_ACCOUNT_JSON", "");
+  expect(googleReportingIdentities()).toEqual({ analytics: search, search, property: "12345" });
+  vi.stubEnv("GA4_SERVICE_ACCOUNT_JSON", key(reader));
+  expect(googleReportingIdentities()).toEqual({ analytics: reader, search, property: "12345" });
+  vi.stubEnv("GA4_SERVICE_ACCOUNT_JSON", "invalid");
+  expect(googleReportingIdentities().analytics).toBeNull();
+  vi.stubEnv("GA4_PROPERTY_ID", "invalid");
+  vi.stubEnv("GSC_SERVICE_ACCOUNT_JSON", key("someone@example.org"));
+  expect(googleReportingIdentities()).toEqual({ analytics: null, search: null, property: null });
+  vi.stubEnv("GSC_SERVICE_ACCOUNT_JSON", "");
+  vi.stubEnv("KITA_SEARCH_CONSOLE_SERVICE_ACCOUNT", key(search));
+  vi.stubEnv("GA4_SERVICE_ACCOUNT_JSON", "");
+  expect(googleReportingIdentities()).toEqual({ analytics: search, search, property: null });
+});
