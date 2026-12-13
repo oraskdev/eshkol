@@ -179,12 +179,12 @@
       "target": 2548,
       "verifiedProductionCount": 1244,
       "remaining": 1304,
-      "qualityVerification": "Catalogue thresholds reached in 1,244 of 2,548 eligible cells. All 637 URL unions matched. Individual acceptance remains in progress.",
+      "qualityVerification": "1,244 cells at catalogue minimum, including four dependent on broad preschool labels. Independent acceptance remains open. No credit for local additions.",
       "dependencies": "age-matched-source-v1 production API",
       "status": "in_progress",
-      "productionEvidence": "content/completion/grade-five-area-live.json",
+      "productionEvidence": "content/completion/grade-six-volume-pending.json",
       "nextAction": "Continue exact age/subject batches through hourly worksheet track.",
-      "lastCheckedAt": "2026-12-13T09:58:43.725863+00:00",
+      "lastCheckedAt": "2026-12-13T15:14:48.315208+00:00",
       "inventoryEvidence": "content/completion/grade-five-area-live.json",
       "preschoolAudit": {
         "evidence": "content/completion/grade-five-area-live.json",
@@ -541,12 +541,12 @@
       "target": 5000,
       "verifiedProductionCount": 5624,
       "remaining": 0,
-      "qualityVerification": "Catalogue count from the canonical sitemap and coverage API. Ten new printables passed item review. National review continues.",
+      "qualityVerification": "5,624 catalogue URLs. Five current Grade 6 matches checked live. Ten new items have local evidence only.",
       "dependencies": "Verified educational resources",
       "status": "met",
-      "productionEvidence": "content/completion/grade-five-area-live.json",
+      "productionEvidence": "content/completion/grade-six-volume-pending.json",
       "nextAction": "Verify current production and complete remaining educational scope",
-      "lastCheckedAt": "2026-12-13T09:58:43.725863+00:00"
+      "lastCheckedAt": "2026-12-13T15:14:48.315208+00:00"
     },
     "toolsAndGames": {
       "target": 300,
@@ -2267,5 +2267,26 @@
     "localRoles": true,
     "deployed": false,
     "blocker": "Render build pipeline minutes exhausted. Verify the next normal deploy after capacity returns. Preserve the spending limit."
+  },
+  "pendingGradeSixVolume": {
+    "cohort": "ו",
+    "subject": "מתמטיקה ומדידה",
+    "receipt": "grade-six-volume-pending.json",
+    "liveNewDistinct": 0,
+    "localNewDistinct": 10,
+    "liveCounts": [
+      2,
+      2,
+      5,
+      2
+    ],
+    "localCounts": [
+      12,
+      12,
+      15,
+      12
+    ],
+    "liveUnion": 5,
+    "localUnion": 15
   }
 }
