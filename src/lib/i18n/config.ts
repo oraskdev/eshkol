@@ -38,7 +38,7 @@ export const translate = (dict: Dict, he: string) => dict[he] ?? he;
  * language are served for readers but marked noindex, so search engines never see
  * half-Hebrew duplicates.
  */
-export const TRANSLATED_PATHS: ReadonlySet<string> = new Set(["/", "/russian"]);
+export const TRANSLATED_PATHS: ReadonlySet<string> = new Set(["/", "/russian", "/stock-market-for-kids", "/stock-market-for-kids/charts"]);
 export const isTranslated = (path: string) => TRANSLATED_PATHS.has(path);
 export const OG_LOCALE: Record<Locale, string> = { he: "he_IL", ar: "ar_AR", en: "en_US", ru: "ru_RU" };
 
