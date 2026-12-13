@@ -134,6 +134,7 @@ export default async function Page({ searchParams }: { searchParams: Promise<{ i
     );
 
   const view = summarizeGsc(data, paths);
+  const opportunityCoverage = view.opportunityCoverage;
   const mapTotals = collectSearchRows(data.pages, "pages", paths, new Map(), sitemapGroup).totals.sort((a, b) => b.clicks - a.clicks);
   const multiple = collectSearchRows(data.pageQuery, "queries", paths, await keywordInventory(), sitemapGroup).multiple;
   const inspection = inspect && paths.has(inspect) ? await inspectPublicPath(inspect) : null;
@@ -153,10 +154,20 @@ export default async function Page({ searchParams }: { searchParams: Promise<{ i
         <Trend daily={view.daily} />
       </Panel>
 
-      <Panel title="הזדמנויות לשיפור — לפי רווח משוער">
+      <Panel title="הזדמנויות לשיפור בתוצאות החיפוש">
         <p className="mb-3 text-sm text-ink/70">
-          חוקים קבועים על נתוני Google בלבד (ללא בינה מלאכותית). הרווח המשוער הוא קליקים נוספים ל־28 ימים אם הפעולה תצליח — לתעדוף, לא תחזית.
+          הקליקים והחשיפות נמדדו ב־Google. תוספת הקליקים המשוערת ל־28 יום מבוססת על מודל השוואה ומשמשת לתעדוף בלבד.
         </p>
+        <div className="mb-4 rounded-xl bg-slate-50 p-3 text-sm text-ink" data-search-coverage="">
+          <p>שורות עם מיקום מדווח מתוך צמדי עמוד וביטוי שהתקבלו{" "}
+            <bdi>{fmt(opportunityCoverage.queryPageRows - opportunityCoverage.unrankedRows)} מתוך {fmt(opportunityCoverage.queryPageRows)}</bdi>
+          </p>
+          <p>עמודים שאפשר להשוות מתוך העמודים שהתקבלו בתקופה הקודמת{" "}
+            <bdi>{fmt(opportunityCoverage.previousPages - opportunityCoverage.unmatchedPages)} מתוך {fmt(opportunityCoverage.previousPages)}</bdi>
+          </p>
+          {opportunityCoverage.unrankedRows > 0 && <p>שורות בלי מיקום הושמטו מהמלצות המבוססות על דירוג.</p>}
+          {opportunityCoverage.unmatchedPages > 0 && <p>עמוד שחסר בדוח הנוכחי הושמט מהשוואת הירידות. ייתכן שגוגל החזירה רק חלק מהעמודים.</p>}
+        </div>
         {view.opportunities.length ? (
           <div className="overflow-x-auto">
             <table className="table-admin">
@@ -179,7 +190,7 @@ export default async function Page({ searchParams }: { searchParams: Promise<{ i
             </table>
           </div>
         ) : (
-          <p className="text-ink/60">לא נמצאו הזדמנויות שעוברות את הסף בטווח הזה.</p>
+          <p className="text-ink/60">אין המלצות שעוברות את הסף על סמך השורות הזמינות.</p>
         )}
       </Panel>
 

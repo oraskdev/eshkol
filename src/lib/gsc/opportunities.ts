@@ -48,6 +48,10 @@ export function thresholds(totalImpressions: number, totalPreviousClicks: number
   };
 }
 
+export function rankedRow(r: Row) {
+  return Number.isFinite(r.position) && r.position >= 1;
+}
+
 export function findOpportunities(input: {
   /** Rows with both page and query for the current window. */
   queryPage: Row[];
@@ -60,9 +64,11 @@ export function findOpportunities(input: {
   const prevClicks = input.previousPages.reduce((s, r) => s + r.clicks, 0);
   const { minImpressions, minDecayClicks } = thresholds(input.totalImpressions, prevClicks);
   const out: Opportunity[] = [];
+  // A missing provider position cannot support a rank-based CTR estimate.
+  const ranked = input.queryPage.filter(rankedRow);
 
   // 1+2. Striking distance and low CTR for the position — one row per (page, query), whichever gains more.
-  for (const r of input.queryPage) {
+  for (const r of ranked) {
     if (!r.page || !r.query || r.impressions < minImpressions) continue;
     const ctr = ctrOf(r);
     const candidates: Opportunity[] = [];
@@ -75,7 +81,7 @@ export function findOpportunities(input: {
           query: r.query,
           gain,
           metric: `מיקום ${r.position.toFixed(1)} · ${n(r.impressions)} חשיפות · ${n(r.clicks)} קליקים`,
-          action: `לחזק את העמוד עבור „${r.query}”: להכניס את הביטוי לכותרת, ל־H1 ולפסקת הפתיחה, ולהוסיף קישורים פנימיים מעמודים קשורים.`,
+          action: `לחזק את העמוד עבור „${r.query}”: לבדוק אם הפתיחה עונה על השאלה, להוסיף דוגמה שימושית ולקשר מעמוד קשור.`,
         });
     }
     const expected = expectedCtr(r.position);
@@ -96,7 +102,9 @@ export function findOpportunities(input: {
   const current = new Map(input.pages.filter((r) => r.page).map((r) => [r.page!, r]));
   for (const prev of input.previousPages) {
     if (!prev.page || prev.clicks < minDecayClicks) continue;
-    const now = current.get(prev.page)?.clicks ?? 0;
+    // Search Analytics can omit rows. Only compare two observed page counts.
+    const now = current.get(prev.page)?.clicks;
+    if (now === undefined || !Number.isFinite(now) || now < 0) continue;
     const drop = (prev.clicks - now) / prev.clicks;
     if (drop < 0.3) continue;
     out.push({
@@ -110,7 +118,7 @@ export function findOpportunities(input: {
 
   // 4. Cannibalization: one query where two or more of the site's pages each collect impressions.
   const byQuery = new Map<string, Row[]>();
-  for (const r of input.queryPage) {
+  for (const r of ranked) {
     if (!r.page || !r.query) continue;
     byQuery.set(r.query, [...(byQuery.get(r.query) ?? []), r]);
   }
@@ -131,7 +139,7 @@ export function findOpportunities(input: {
       pages: competing.map((r) => r.page!),
       gain: Math.max(0, total * expectedCtr(best) - clicks),
       metric: `${competing.length} עמודים חולקים ${n(total)} חשיפות · מיקום הטוב ביותר ${best.toFixed(1)}`,
-      action: `לבחור עמוד יעד אחד עבור „${query}” (מומלץ ${target.page}), לחזק אותו, לקשר אליו מהעמודים האחרים ולשקול מיזוג או canonical.`,
+      action: `להשוות את ${target.page} לשאר העמודים שמופיעים עבור „${query}”. אם כל עמוד עונה על צורך אחר, לחדד את ההבדל בכותרות.`,
     });
   }
 

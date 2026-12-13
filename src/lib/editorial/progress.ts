@@ -17,6 +17,7 @@ import divisionChecks from "../../../content/completion/division-practice-answer
 import placeChecks from "../../../content/completion/place-practice-answers.json";
 import decimalChecks from "../../../content/completion/decimal-practice-answers.json";
 import fractionChecks from "../../../content/completion/fraction-practice-answers.json";
+import primaryChecks from "../../../content/completion/primary-practice-answers.json";
 import graphChecks from "../../../content/completion/grade-three-graph-answers.json";
 import perimeterChecks from "../../../content/completion/grade-three-perimeter-answers.json";
 import areaChecks from "../../../content/completion/grade-three-area-answers.json";
@@ -227,7 +228,7 @@ export async function editorialProgress() {
     }
   }
   const publishedLessons = new Set(allResources().map(lesson => lesson.slug));
-  for (const [slug, checks] of Object.entries({ ...geometryChecks, ...priceChecks, ...moneyChecks, ...imagingChecks, ...frequencyChecks, ...spreadChecks, ...sampleChecks, ...percentageChecks, ...tableChecks, ...unionChecks, ...sortingChecks, ...binaryChecks, ...groupChecks, ...ratioChecks, ...primeChecks, ...divisionChecks, ...placeChecks, ...decimalChecks, ...fractionChecks, ...displacementChecks, ...scaleChecks, ...timeChecks, ...gradeThreeChecks, ...areaChecks, ...perimeterChecks, ...graphChecks })) {
+  for (const [slug, checks] of Object.entries({ ...geometryChecks, ...priceChecks, ...moneyChecks, ...imagingChecks, ...frequencyChecks, ...spreadChecks, ...sampleChecks, ...percentageChecks, ...tableChecks, ...unionChecks, ...sortingChecks, ...binaryChecks, ...groupChecks, ...ratioChecks, ...primeChecks, ...divisionChecks, ...placeChecks, ...decimalChecks, ...fractionChecks, ...displacementChecks, ...scaleChecks, ...timeChecks, ...gradeThreeChecks, ...areaChecks, ...perimeterChecks, ...graphChecks, ...primaryChecks })) {
     if (!publishedLessons.has(slug)) continue;
     const accepted = new Set(checks.map(check => check.sha256));
     for (const { prompt, answer, why } of measurementPractice(slug)) {

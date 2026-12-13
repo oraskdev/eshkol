@@ -1,0 +1,29 @@
+.tasks {
+  padding-inline-start: 1.8rem;
+  font-size: 1.125rem;
+  line-height: 1.7;
+}
+.tasks li {
+  padding: .85rem .25rem;
+  border-block-end: 1px solid #d4e2e2;
+  break-inside: avoid;
+}
+.tasks li::marker {
+  font-weight: 800;
+  color: #115e59;
+}
+.tasks details { margin-block-start: .4rem; }
+.tasks summary {
+  cursor: pointer;
+  width: fit-content;
+  min-height: 44px;
+  padding: .55rem .9rem;
+  border-radius: .8rem;
+  background: #e5f5f2;
+  color: #115e59;
+  font-weight: 700;
+  font-size: 1rem;
+}
+.tasks summary:focus-visible { outline: 3px solid #1d4ed8; outline-offset: 3px; }
+.tasks details[open] p { margin: .5rem 0; padding-inline-start: .8rem; border-inline-start: 3px solid #0d9488; }
+@media print { .tasks details { display: none; } }
