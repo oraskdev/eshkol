@@ -1,7 +1,7 @@
 import { dailyNewsTarget, publicationPace, publicationWindow } from "@/lib/growth/news-day";
 import { prisma } from "@/lib/db";
 import { newsWindow, prefix, topicalNewsCounts } from "@/lib/growth/news-window";
-import { topicalHoldRows } from "@/lib/growth/news-review";
+import { evidenceRows, topicalHoldRows } from "@/lib/growth/news-review";
 
 async function currentCandidates(now: Date) {
   const window = newsWindow(now);
@@ -61,6 +61,7 @@ export async function NewsWindow() {
 function Candidates({ result }: { result: Awaited<ReturnType<typeof currentCandidates>> }) {
   const {scanned,atLimit,counts} = result;
   const holds = topicalHoldRows(counts);
+  const checks = evidenceRows(counts);
   return <>
     <p>מתוך {scanned} רשומות לבדיקה משבעת הימים האחרונים, {counts.topical} מתאימות לפי הכותרת וכללי התוכן.
       {atLimit && " הבדיקה מוגבלת ל־250 הרשומות האחרונות."} עדיין נדרשים אימות מקור ובדיקת פרסום.</p>
@@ -71,6 +72,13 @@ function Candidates({ result }: { result: Awaited<ReturnType<typeof currentCandi
       {holds.length > 0 && <ul className="growth-bars" aria-label="סיבות לעיכוב הידיעות המתאימות">
         {holds.map(r=><li key={r.label}><div><span>{r.label}</span><b>{r.count}</b></div></li>)}
       </ul>}
+      {checks.length > 0 && <>
+        <h4>איפה נעצר אימות המקור?</h4>
+        <p className="growth-muted">פירוט מתוך הידיעות המעוכבות באימות המקור. כל ידיעה נספרת פעם אחת לפי הבדיקה האחרונה.</p>
+        <ul className="growth-bars" aria-label="שלב עצירת האימות">
+          {checks.map(r=><li key={r.label}><div><span>{r.label}</span><b>{r.count}</b></div></li>)}
+        </ul>
+      </>}
     </>}
     <p className="growth-muted">הספירה לפי מועד הידיעה. בפירוט שלהלן מוצגים כלל העיכובים לפי מועד ההחלטה, גם אם הידיעה כבר אינה מועמדת.</p>
   </>;

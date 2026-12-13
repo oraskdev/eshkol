@@ -1,5 +1,5 @@
 import registry from "../../../content/completion/source-checks.json";
-import { newsHoldCategory } from "./news-review";
+import { heldCheck, newsHoldCategory } from "./news-review";
 
 const day = 86400000;
 export const prefix = "education-wire-";
@@ -112,6 +112,11 @@ export function topicalNewsCounts(
       counts.topicalHeld++;
       const field = "topicalHold_" + newsHoldCategory(job.reason);
       counts[field] = (counts[field] ?? 0) + 1;
+      const check = heldCheck(job.reason);
+      if (check) {
+        const key = "evidenceCheck_" + check;
+        counts[key] = (counts[key] ?? 0) + 1;
+      }
     }
   }
   return counts;

@@ -239,7 +239,7 @@ export default async function ResourcePage({ params }: Props) {
               ))}
             </ol>
             {"hint" in practice[0] && (
-              <p><a href={`https://www.gov.uk/government/publications/national-curriculum-in-england-mathematics-programmes-of-study/national-curriculum-in-england-mathematics-programmes-of-study#year-${["א", "ב", "ג", "ד"].indexOf(r.band) + 1}-programme-of-study`}>
+              <p><a href={`https://www.gov.uk/government/publications/national-curriculum-in-england-mathematics-programmes-of-study/national-curriculum-in-england-mathematics-programmes-of-study#year-${["א", "ב", "ג", "ד", "ה", "ו"].indexOf(r.band) + 1}-programme-of-study`}>
                 מקור להתאמת המיומנויות לגיל · תוכנית המתמטיקה באנגליה
               </a></p>
             )}
