@@ -5,6 +5,7 @@ import { SITE, allPublicPaths } from "@/lib/public-site";
 import { sitemapGroup } from "@/lib/editorial/feeds";
 import { collectSearchRows, keywordInventory } from "@/lib/editorial/search-console";
 import { getGscData, inspectPublicPath, summarizeGsc, type TableRow, type Totals } from "@/lib/gsc/report";
+import { searchValue, searchMetric } from "@/lib/gsc/metric";
 import { KIND_LABEL } from "@/lib/gsc/opportunities";
 import { formatHeDateTime } from "@/lib/dates";
 import { Metric, Panel } from "@/components/staff/StaffShell";
@@ -21,13 +22,6 @@ const when = (value?: string | number) => {
   const d = value === undefined ? null : new Date(value);
   return d && Number.isFinite(+d) ? formatHeDateTime(d) : "—";
 };
-function delta(current: number, previous: number, lowerIsBetter = false) {
-  if (!previous) return "אין נתון להשוואה";
-  const change = (current - previous) / previous;
-  const good = lowerIsBetter ? change < 0 : change > 0;
-  return `${change > 0 ? "▲" : change < 0 ? "▼" : "•"} ${Math.abs(100 * change).toFixed(1)}% ${good ? "שיפור" : change ? "ירידה" : ""} · קודם ${lowerIsBetter ? previous.toFixed(1) : fmt(previous)}`.trim();
-}
-
 function SearchTable({ rows, label, pages = false }: { rows: TableRow[]; label: string; pages?: boolean }) {
   if (!rows.length) return <p className="text-ink/60">אין עדיין נתונים זמינים בטווח הזה.</p>;
   return (
@@ -38,7 +32,7 @@ function SearchTable({ rows, label, pages = false }: { rows: TableRow[]; label: 
           {rows.map((r) => (
             <tr key={r.name}>
               <td dir="auto" className="break-all">{pages ? <a href={SITE + r.name} target="_blank" rel="noopener">{r.name}</a> : r.name}</td>
-              <td>{fmt(r.clicks)}</td><td>{fmt(r.impressions)}</td><td>{pct(r.ctr)}</td><td>{r.position.toFixed(1)}</td>
+              <td>{fmt(r.clicks)}</td><td>{fmt(r.impressions)}</td><td>{searchValue("ctr", r)}</td><td>{searchValue("position", r)}</td>
             </tr>
           ))}
         </tbody>
@@ -47,13 +41,13 @@ function SearchTable({ rows, label, pages = false }: { rows: TableRow[]; label: 
   );
 }
 
-function Kpis({ current, previous }: { current: Totals; previous: Totals }) {
+function Kpis({ current, previous }: { current: Totals | null; previous: Totals | null }) {
   return (
     <div className="grid grid-cols-2 gap-3 md:grid-cols-4">
-      <Metric emoji="🖱️" label="קליקים" value={fmt(current.clicks)} hint={delta(current.clicks, previous.clicks)} />
-      <Metric emoji="👀" label="חשיפות" value={fmt(current.impressions)} hint={delta(current.impressions, previous.impressions)} />
-      <Metric emoji="🎯" label="CTR" value={pct(current.ctr)} hint={delta(current.ctr, previous.ctr)} />
-      <Metric emoji="📍" label="מיקום ממוצע" value={current.position ? current.position.toFixed(1) : "—"} hint={delta(current.position, previous.position, true)} />
+      <Metric emoji="🖱️" label="קליקים" {...searchMetric("clicks", current, previous)} />
+      <Metric emoji="👀" label="חשיפות" {...searchMetric("impressions", current, previous)} />
+      <Metric emoji="🎯" label="CTR" {...searchMetric("ctr", current, previous)} />
+      <Metric emoji="📍" label="מיקום ממוצע" {...searchMetric("position", current, previous)} />
     </div>
   );
 }
@@ -84,7 +78,7 @@ function Trend({ daily }: { daily: (Totals & { date: string })[] }) {
         <div className="overflow-x-auto">
           <table className="table-admin">
             <thead><tr><th>תאריך</th><th>קליקים</th><th>חשיפות</th><th>CTR</th><th>מיקום</th></tr></thead>
-            <tbody>{[...daily].reverse().map((d) => <tr key={d.date}><td dir="ltr">{d.date}</td><td>{fmt(d.clicks)}</td><td>{fmt(d.impressions)}</td><td>{pct(d.ctr)}</td><td>{d.position.toFixed(1)}</td></tr>)}</tbody>
+            <tbody>{[...daily].reverse().map((d) => <tr key={d.date}><td dir="ltr">{d.date}</td><td>{fmt(d.clicks)}</td><td>{fmt(d.impressions)}</td><td>{searchValue("ctr", d)}</td><td>{searchValue("position", d)}</td></tr>)}</tbody>
           </table>
         </div>
       </details>
@@ -151,7 +145,7 @@ export default async function Page({ searchParams }: { searchParams: Promise<{ i
       <p className="text-sm text-ink/70">
         נכס <bdi dir="ltr">{data.siteUrl}</bdi> · 28 ימים: {data.windows.current.start} עד {data.windows.current.end} לעומת {data.windows.previous.start} עד {data.windows.previous.end} (הנתונים של Google מתעכבים ב־2–3 ימים) · עודכן לאחרונה {when(data.fetchedAt)}
       </p>
-      <Kpis current={view.current} previous={view.previous} />
+      <Kpis current={data.totals ? view.current : null} previous={data.previousTotals ? view.previous : null} />
 
       {coverageSection}
 
@@ -229,7 +223,7 @@ export default async function Page({ searchParams }: { searchParams: Promise<{ i
           <div className="overflow-x-auto">
             <table className="table-admin">
               <thead><tr><th>מפה</th><th>קליקים</th><th>חשיפות</th><th>CTR</th><th>מיקום ממוצע</th></tr></thead>
-              <tbody>{mapTotals.map((m) => <tr key={m.path}><td>{m.path}</td><td>{fmt(m.clicks)}</td><td>{fmt(m.impressions)}</td><td>{pct(m.clicks / m.impressions)}</td><td>{(m.positionSum / m.impressions).toFixed(1)}</td></tr>)}</tbody>
+              <tbody>{mapTotals.map((m) => <tr key={m.path}><td>{m.path}</td><td>{fmt(m.clicks)}</td><td>{fmt(m.impressions)}</td><td>{m.impressions > 0 ? pct(m.clicks / m.impressions) : "—"}</td><td>{m.impressions > 0 && m.positionSum >= m.impressions ? (m.positionSum / m.impressions).toFixed(1) : "—"}</td></tr>)}</tbody>
             </table>
           </div>
         ) : <p className="text-ink/60">אין נתונים בטווח.</p>}

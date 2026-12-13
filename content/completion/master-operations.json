@@ -2288,5 +2288,20 @@
     ],
     "liveUnion": 5,
     "localUnion": 15
+  },
+  "pendingFamilyPractice": {
+    "status": "awaiting-deployment",
+    "base": "9d5fb72",
+    "observedRelease": "63c26ee",
+    "report": "docs/KitaAlef-FAMILY-PRACTICE-2026-12-13.md",
+    "grades": [
+      2,
+      3
+    ],
+    "localPracticeQuestions": 30,
+    "creditedExercises": 0,
+    "acceptedLiveExercises": 2989,
+    "remainingExercises": 47011,
+    "blocker": "Render included build minutes exhausted. Check the deployed SHA before crediting any new content."
   }
 }

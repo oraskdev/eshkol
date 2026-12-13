@@ -2,10 +2,28 @@
 
 import Link from "next/link";
 import { useEffect, useRef, useState } from "react";
-import { firstGradeTracks } from "@/lib/learning/first-grade-play";
+import type { Track } from "@/lib/learning/first-grade-play";
 import styles from "./play.module.css";
 
-export function FirstGradePlay() {
+function Diagram({ model }: { model: NonNullable<Track["rounds"][number]["diagram"]> }) {
+  const decimal = model.kind === "decimal";
+  const rows = decimal ? model.tens : model.rows;
+  const columns = decimal ? 10 : model.columns;
+  const ones = decimal ? model.ones : 0;
+  const label = decimal ? `פסים של עשר: ${rows}. יחידות בודדות: ${ones}.`
+    : `${rows} שורות, בכל שורה ${columns} נקודות.`;
+  return (
+    <div dir="ltr" className={styles.diagram} data-decimal={decimal} role="img" aria-label={label}>
+      {Array.from({ length: rows + Number(ones > 0) }, (_, i) => (
+        <div key={i} data-units={i === rows}>
+          {Array.from({ length: i === rows ? ones : columns }, (_, j) => <span key={j} />)}
+        </div>
+      ))}
+    </div>
+  );
+}
+
+export function GradePlay({ grade, label, tracks }: { grade: string; label: string; tracks: Track[] }) {
   // Don't accept taps until the click handlers can respond.
   const [ready, setReady] = useState(false);
   useEffect(() => setReady(true), []);
@@ -13,7 +31,7 @@ export function FirstGradePlay() {
   const [index, setIndex] = useState(0);
   const [pick, setPick] = useState("");
   const question = useRef<HTMLHeadingElement>(null);
-  const { name, subject, rounds } = firstGradeTracks[track];
+  const { name, subject, rounds } = tracks[track];
   const round = rounds[index];
   const dots = round.dots ?? 0;
   const solved = pick === round.answer;
@@ -25,10 +43,10 @@ export function FirstGradePlay() {
     question.current?.focus();
   }
   return (
-    <section className={styles.play} id="play" aria-label="משחקים לכיתה א׳">
-      <noscript>למשחק הפעילו JavaScript או עברו <a href="#try">לפעילות עם פתקים וציורים</a>.</noscript>
+    <section className={styles.play} id="play" aria-label={"משחקים ל" + label}>
+      <noscript>למשחק הפעילו JavaScript או עברו <a href="#try">לתרגול המשותף</a>.</noscript>
       <div className={styles.row} role="group" aria-label="בחירת משחק">
-        {firstGradeTracks.map((item, i) => (
+        {tracks.map((item, i) => (
           <button type="button" disabled={!ready} key={item.name} aria-pressed={i === track}
             onClick={() => { if (i !== track) start(i); }}>{item.name}</button>
         ))}
@@ -36,6 +54,7 @@ export function FirstGradePlay() {
       <div aria-live="polite" aria-atomic="true">
         <span>{name} · שאלה {index + 1} מתוך {rounds.length}</span>
         <h2 id="challenge" ref={question} tabIndex={-1}>{round.prompt}</h2>
+        {round.diagram && <Diagram model={round.diagram} />}
         {dots > 0 && <div dir="ltr" className={styles.frame} role="img"
           aria-label={Array.from({ length: 10 }, (_, i) => i < dots ? "מלא" : "ריק").join(", ")}>
           {Array.from({ length: 10 }, (_, i) => <span key={i} data-full={i < dots} />)}
@@ -56,7 +75,7 @@ export function FirstGradePlay() {
         <button type="button" onClick={() => start(track, last ? 0 : index + 1)}>
           {last ? "לשחק שוב" : "לשאלה הבאה"}
         </button>
-        {last && <Link href={"/worksheets/grades/1/" + subject}>
+        {last && <Link href={"/worksheets/grades/" + grade + "/" + subject}>
           {subject === "math" ? "לדפי עבודה בחשבון" : "לדפי עבודה בעברית"}
         </Link>}
       </div>}
