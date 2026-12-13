@@ -5,6 +5,7 @@ type Round = {
   hint: string;
   why: string;
   dots?: number;
+  shapes?: string;
   diagram?: { kind: "decimal"; tens: number; ones: number } | { kind: "array"; rows: number; columns: number };
 };
 
