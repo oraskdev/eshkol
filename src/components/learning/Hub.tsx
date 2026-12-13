@@ -34,7 +34,7 @@ export async function Hub({
           <p>{desc}</p>
         </header>}
         {t.locale === "he" && center === "games" &&
-          <Link href="/parents/kita-alef">משחקים לכיתה א׳ באותיות, בקריאה ובחשבון</Link>}
+          <Link href="/parents/kita-alef">{t("משחקים לכיתה א׳")}</Link>}
         {t.locale === "he" && (center === "parents" || center === "kindergarten") &&
           <FamilyLinks preschoolOnly={center === "kindergarten"} />}
         {["kindergarten", "teachers", "students", "parents"].includes(
