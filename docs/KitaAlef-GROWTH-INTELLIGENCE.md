@@ -265,3 +265,7 @@ The directory reached 300 distinct schedules. A date-range check shows consecuti
 ## 2026-12-13 library recovery and statistics practice
 
 [Release verification](KitaAlef-FREQUENCY-RECOVERY-2026-12-13.md) covers manual retry with filters, three updated lessons, a worked sampling explanation and 36 verified exercises.
+
+## 2026-12-13 article images and computer science practice
+
+[Release verification](KitaAlef-IMAGE-SIZING-2026-12-13.md) covers single-size image rendering, two interactive lessons and 24 verified exercises.
