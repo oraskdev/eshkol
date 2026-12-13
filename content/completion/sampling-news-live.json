@@ -1,0 +1,405 @@
+{
+  "asOf": "2026-12-13T00:29:29.378Z",
+  "previousRelease": "44a4dcdd1eece189dd758ceeae1ae4ccdb2b069a",
+  "render": {
+    "id": "dep-dceu5krbc2fs73cilvf0",
+    "status": "live",
+    "release": "9ff083b3393b69120004749b3dfe4719030232a6",
+    "finishedAt": "2026-12-13T00:28:32.364696Z"
+  },
+  "source": "1f516dcc87a81e6079de478f07c6182a728fcc49",
+  "handoff": "https://github.com/oraskdev/eshkol/pull/446",
+  "production": "https://github.com/oraskdev/eshkol/pull/447",
+  "hostedChecks": [
+    "https://github.com/oraskdev/eshkol/actions/runs/49043016991/job/150853688126",
+    "https://github.com/oraskdev/eshkol/actions/runs/49044318933/job/150857885910"
+  ],
+  "localTests": 1260,
+  "localTypecheck": true,
+  "isolatedAuthAndFixture": {
+    "guest": {
+      "page": 307,
+      "csv": 307,
+      "cache": "private, no-store, max-age=0",
+      "csvCache": "private, no-store, max-age=0",
+      "robots": "noindex, nofollow, noarchive",
+      "ga": false
+    },
+    "admin": {
+      "page": 404,
+      "csv": 403,
+      "cache": "no-store",
+      "csvCache": "private, no-store, max-age=0",
+      "robots": "noindex, nofollow, noarchive",
+      "ga": false
+    },
+    "national": {
+      "page": 200,
+      "csv": 200,
+      "cache": "no-store",
+      "csvCache": "private, no-store, max-age=0",
+      "robots": "noindex, nofollow, noarchive",
+      "ga": true
+    },
+    "newsAge": true,
+    "sectionChecks": true,
+    "widths": [
+      320,
+      390,
+      430,
+      768,
+      1440
+    ],
+    "fresh": true,
+    "unavailable": true,
+    "none": true
+  },
+  "liveGuest": [
+    {
+      "path": "/admin/growth",
+      "status": 307,
+      "cache": "private, no-store, max-age=0",
+      "robots": "noindex, nofollow, noarchive"
+    },
+    {
+      "path": "/admin/growth/export",
+      "status": 307,
+      "cache": "private, no-store, max-age=0",
+      "robots": "noindex, nofollow, noarchive"
+    }
+  ],
+  "publicLessons": [
+    {
+      "url": "https://kitaalef.com/learn/sample-count-projection",
+      "canonical": true,
+      "crawlAllowed": true,
+      "questions": 12
+    },
+    {
+      "url": "https://kitaalef.com/learn/repeated-sample-range",
+      "canonical": true,
+      "crawlAllowed": true,
+      "questions": 12
+    }
+  ],
+  "lessonViewportChecks": [
+    {
+      "slug": "sample-count-projection",
+      "width": 320,
+      "overflow": 0,
+      "keyboard": true,
+      "reset": true
+    },
+    {
+      "slug": "sample-count-projection",
+      "width": 390,
+      "overflow": 0,
+      "keyboard": true,
+      "reset": true,
+      "axe": []
+    },
+    {
+      "slug": "sample-count-projection",
+      "width": 430,
+      "overflow": 0,
+      "keyboard": true,
+      "reset": true
+    },
+    {
+      "slug": "sample-count-projection",
+      "width": 768,
+      "overflow": 0,
+      "keyboard": true,
+      "reset": true
+    },
+    {
+      "slug": "sample-count-projection",
+      "width": 1440,
+      "overflow": 0,
+      "keyboard": true,
+      "reset": true
+    },
+    {
+      "slug": "repeated-sample-range",
+      "width": 320,
+      "overflow": 0,
+      "keyboard": true,
+      "reset": true
+    },
+    {
+      "slug": "repeated-sample-range",
+      "width": 390,
+      "overflow": 0,
+      "keyboard": true,
+      "reset": true,
+      "axe": []
+    },
+    {
+      "slug": "repeated-sample-range",
+      "width": 430,
+      "overflow": 0,
+      "keyboard": true,
+      "reset": true
+    },
+    {
+      "slug": "repeated-sample-range",
+      "width": 768,
+      "overflow": 0,
+      "keyboard": true,
+      "reset": true
+    },
+    {
+      "slug": "repeated-sample-range",
+      "width": 1440,
+      "overflow": 0,
+      "keyboard": true,
+      "reset": true
+    }
+  ],
+  "protectedLessonChecks": [
+    {
+      "slug": "sample-count-projection",
+      "tasks": 12,
+      "pages": 8,
+      "qr": [
+        {
+          "page": 1,
+          "url": "https://kitaalef.com/learn/sample-count-projection"
+        },
+        {
+          "page": 2,
+          "url": "https://kitaalef.com/learn/sample-count-projection"
+        },
+        {
+          "page": 3,
+          "url": "https://kitaalef.com/learn/sample-count-projection"
+        },
+        {
+          "page": 4,
+          "url": "https://kitaalef.com/learn/sample-count-projection"
+        },
+        {
+          "page": 5,
+          "url": "https://kitaalef.com/learn/sample-count-projection"
+        },
+        {
+          "page": 6,
+          "url": "https://kitaalef.com/learn/sample-count-projection"
+        },
+        {
+          "page": 7,
+          "url": "https://kitaalef.com/learn/sample-count-projection"
+        },
+        {
+          "page": 8,
+          "url": "https://kitaalef.com/learn/sample-count-projection"
+        }
+      ],
+      "sha256": "12d680d37760fdd08ddcc83af71fb5dd33c5702d5e91fa61802358b3d502e13c",
+      "previewSHA256": "c534291b67c5235f820a7e31207460456012dd3ab0537739bfee7948da570e27",
+      "previewDifference": 0.759,
+      "watermarks": 8,
+      "quiz": true,
+      "guest": 401,
+      "otherAccount": 403
+    },
+    {
+      "slug": "repeated-sample-range",
+      "tasks": 12,
+      "pages": 8,
+      "qr": [
+        {
+          "page": 1,
+          "url": "https://kitaalef.com/learn/repeated-sample-range"
+        },
+        {
+          "page": 2,
+          "url": "https://kitaalef.com/learn/repeated-sample-range"
+        },
+        {
+          "page": 3,
+          "url": "https://kitaalef.com/learn/repeated-sample-range"
+        },
+        {
+          "page": 4,
+          "url": "https://kitaalef.com/learn/repeated-sample-range"
+        },
+        {
+          "page": 5,
+          "url": "https://kitaalef.com/learn/repeated-sample-range"
+        },
+        {
+          "page": 6,
+          "url": "https://kitaalef.com/learn/repeated-sample-range"
+        },
+        {
+          "page": 7,
+          "url": "https://kitaalef.com/learn/repeated-sample-range"
+        },
+        {
+          "page": 8,
+          "url": "https://kitaalef.com/learn/repeated-sample-range"
+        }
+      ],
+      "sha256": "44043a3904578b72f3ac51fa0fa180e0d17e84fd27ae13a75be7dff60418ead9",
+      "previewSHA256": "cc64e0b265d7e29c9a092815b5a284045db931afea6e34d344245bd3086d687f",
+      "previewDifference": 0.831,
+      "watermarks": 8,
+      "quiz": true,
+      "guest": 401,
+      "otherAccount": 403
+    }
+  ],
+  "sitemaps": [
+    {
+      "url": "https://kitaalef.com/sitemap.xml",
+      "result": "pass"
+    },
+    {
+      "url": "https://kitaalef.com/sitemaps/site.xml",
+      "entries": 25,
+      "result": "pass"
+    },
+    {
+      "url": "https://kitaalef.com/sitemaps/learning.xml",
+      "entries": 2029,
+      "result": "pass"
+    },
+    {
+      "url": "https://kitaalef.com/sitemaps/worksheets.xml",
+      "entries": 5698,
+      "result": "pass"
+    },
+    {
+      "url": "https://kitaalef.com/sitemaps/kindergarten.xml",
+      "entries": 402,
+      "result": "pass"
+    },
+    {
+      "url": "https://kitaalef.com/sitemaps/teachers.xml",
+      "entries": 7,
+      "result": "pass"
+    },
+    {
+      "url": "https://kitaalef.com/sitemaps/parents.xml",
+      "entries": 1,
+      "result": "pass"
+    },
+    {
+      "url": "https://kitaalef.com/sitemaps/students.xml",
+      "entries": 1,
+      "result": "pass"
+    },
+    {
+      "url": "https://kitaalef.com/sitemaps/exams.xml",
+      "entries": 2,
+      "result": "pass"
+    },
+    {
+      "url": "https://kitaalef.com/sitemaps/games.xml",
+      "entries": 32,
+      "result": "pass"
+    },
+    {
+      "url": "https://kitaalef.com/sitemaps/tools.xml",
+      "entries": 272,
+      "result": "pass"
+    },
+    {
+      "url": "https://kitaalef.com/sitemaps/calendar.xml",
+      "entries": 301,
+      "result": "pass"
+    },
+    {
+      "url": "https://kitaalef.com/sitemaps/magazine.xml",
+      "entries": 2247,
+      "result": "pass"
+    },
+    {
+      "url": "https://kitaalef.com/sitemaps/news.xml",
+      "entries": 4,
+      "result": "pass"
+    },
+    {
+      "url": "https://kitaalef.com/sitemaps/recent-news.xml",
+      "entries": 2,
+      "result": "pass"
+    },
+    {
+      "url": "https://kitaalef.com/sitemaps/languages.xml",
+      "entries": 6,
+      "result": "pass"
+    }
+  ],
+  "eligibleInventory": {
+    "eligibleCoverage": {
+      "total": 2548,
+      "satisfied": 1232,
+      "remaining": 1316,
+      "empty": 355
+    },
+    "eligiblePairs": 637,
+    "policy": "age-matched-source-v1"
+  },
+  "counts": {
+    "guides": 2238,
+    "lessons": 2028,
+    "worksheets": 5594,
+    "workedExercises": 2553,
+    "detailedExplanations": 1020,
+    "calendarAndInstitutionPages": 300,
+    "games": 31,
+    "toolsAndGames": 301,
+    "calendarPages": 300,
+    "institutions": 56,
+    "healthyNewsSources": 105,
+    "publicPagesExcludingNews": 10480,
+    "reviewedIntents": 824,
+    "reviewedPhrases": 4739
+  },
+  "distinctPublicCanonicals": 11021,
+  "newsFeed": {
+    "items": 4,
+    "latest": "2026-12-13T00:28:32+00:00"
+  },
+  "non200ProgressPolls": [
+    "2026-12-13T00:27:25Z 502",
+    "2026-12-13T00:27:42Z 502",
+    "2026-12-13T00:27:58Z 502",
+    "2026-12-13T00:28:14Z 502",
+    "2026-12-13T00:28:30Z 502"
+  ],
+  "limitations": [
+    "Google, Bing and signed-in production admin outcomes are unconfirmed. The news age indicator was checked with isolated fixtures.",
+    "QA learner downloads and quizzes used two existing test accounts. Exclude this activity from interpretation of traffic.",
+    "Do not infer indexed URLs or increased audience from sitemap or crawl checks.",
+    "No subscription, limit or network changes."
+  ],
+  "newsVerified": {
+    "checkedAt": "2026-12-13T00:29:06.779153+00:00",
+    "url": "https://kitaalef.com/news/library-of-congress-census-punch-cards",
+    "source": {
+      "checkedAt": "2026-12-12T23:53:36.965Z",
+      "url": "https://blogs.loc.gov/teachers/2026/12/helping-students-investigate-data-and-democracy-with-holleriths-punch-cards-and-census-visualizations/",
+      "announcedAt": "2026-12-08T16:00:20+00:00",
+      "feedMatched": true,
+      "changedBodyRejected": true,
+      "digest": "1250717f3894be0ce2c1d62a96d3365112469b193159b2bc2b999c70bd0fde87"
+    },
+    "published": "2026-12-13T00:28:32+00:00",
+    "sections": 3,
+    "linksVerified": true,
+    "canonical": true,
+    "rss": true,
+    "newsSitemaps": 2,
+    "rssImage": [
+      1200,
+      675
+    ],
+    "ogImage": [
+      1200,
+      675
+    ]
+  },
+  "newsAgeThresholdHours": 24
+}
