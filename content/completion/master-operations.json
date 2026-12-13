@@ -1,7 +1,7 @@
 {
   "specification": "Master Completion, Growth Intelligence & Autonomous Operations, sections 1–26",
-  "verifiedAt": "2026-12-13T09:58:43.725863+00:00",
-  "verifiedRelease": "64985bf87617b8ca5700bf471b02668c995dc03f",
+  "verifiedAt": "2026-12-13T11:43:04.744Z",
+  "verifiedRelease": "63c26ee93e4a2a3fd12abeda298bddc5e61b3f3c",
   "worksheetsAutomation": "Automation_e58f29f628588191a7618304ed85e1d5",
   "growthAutomation": "Automation_129a876ce01081918ed3114a92204970",
   "terms": "Coverage pairs without age-matched primary evidence are tracked separately. Public URLs, distinct worked prompts, explanation sections, computer capabilities and provider index membership are different measurements.",
@@ -43,7 +43,7 @@
       "status": "in_progress",
       "productionEvidence": "docs/evidence/KitaAlef-measurement-previews.zip",
       "nextAction": "Verify every section, date selector, drilldown, export, theme and access role.",
-      "lastCheckedAt": "2026-12-13T08:30:15.692Z",
+      "lastCheckedAt": "2026-12-13T11:43:04.744Z",
       "calendarInventoryEvidence": "content/completion/calendar-outlook-live.json",
       "indexingHistoryEvidence": "content/completion/decimal-grids-live.json",
       "indexingHistoryVerification": "Stored Google snapshots separate indexed, inspected and unchecked URLs. Verified missing dates, empty history, stale totals, zero and unknown counts on an isolated database. Live privileged verification remains pending.",
@@ -58,7 +58,10 @@
       "pairedViewsEvidence": "content/completion/paired-views-budget-live.json",
       "pairedViewsChecks": "Matched visible views on completed dates in isolated tests. Production guest restrictions passed. Live signed-in provider comparison remains unconfirmed.",
       "newsWindowEvidence": "content/completion/news-window-shopping-live.json",
-      "newsWindowChecks": "Matched held records to current topics and tested hidden, empty and all-held states in isolated tests. Production guest restrictions passed. Live signed-in provider comparison remains unconfirmed."
+      "newsWindowChecks": "Matched held records to current topics and tested hidden, empty and all-held states in isolated tests. Production guest restrictions passed. Live signed-in provider comparison remains unconfirmed.",
+      "ga4ComparisonEvidence": "content/completion/ga4-days-geometry-live.json",
+      "ga4ComparisonChecks": "Compared the latest closed property date to the prior day and week from visible active-user rows. Isolated role and error tests passed. Live authenticated comparison is pending.",
+      "googleAccountAccessEvidence": "content/completion/ga4-days-geometry-live.json"
     },
     {
       "section": "4",
@@ -71,7 +74,7 @@
       "status": "in_progress",
       "productionEvidence": "content/completion/daily-ga4-union-live.json",
       "nextAction": "Drill down into aggregate acquisition and registration signals and validate attribution from real consented data.",
-      "lastCheckedAt": "2026-12-13T07:20:20.185Z",
+      "lastCheckedAt": "2026-12-13T11:43:04.744Z",
       "ga4TimingEvidence": "content/completion/time-intervals-live.json",
       "ga4TimingVerification": "Report check timestamp, time-zone boundary checks and sampling and threshold flags tested locally. Live GA4 data remains unverified.",
       "dailyChartEvidence": "content/completion/fraction-groups-live.json",
@@ -79,7 +82,10 @@
       "trafficCsvEvidence": "content/completion/fraction-strips-live.json",
       "trafficCsvVerification": "Isolated database and browser tests verified date gaps, suppression in CSV, source exclusion, access and visible-day totals. Live privileged review pending.",
       "pairedViewsEvidence": "content/completion/paired-views-budget-live.json",
-      "pairedViewsChecks": "Matched visible views on completed dates in isolated tests. Production guest restrictions passed. Live signed-in provider comparison remains unconfirmed."
+      "pairedViewsChecks": "Matched visible views on completed dates in isolated tests. Production guest restrictions passed. Live signed-in provider comparison remains unconfirmed.",
+      "ga4ComparisonEvidence": "content/completion/ga4-days-geometry-live.json",
+      "ga4ComparisonChecks": "Compared the latest closed property date to the prior day and week from visible active-user rows. Isolated role and error tests passed. Live authenticated comparison is pending.",
+      "googleAccountAccessEvidence": "content/completion/ga4-days-geometry-live.json"
     },
     {
       "section": "5",
@@ -144,13 +150,13 @@
       "requirement": "Educational library",
       "target": "See numerical targets",
       "verifiedProductionCount": null,
-      "remaining": "47,075 worked exercises remain against the 50,000 target.",
-      "qualityVerification": "Two existing lessons gained 24 checked unit price and discount problems. Signed PDFs, 16 QR footers and both quizzes passed.",
+      "remaining": "47,011 worked exercises remain against the 50,000 target.",
+      "qualityVerification": "Two existing lessons gained 24 checked area and perimeter problems. A further 40 earlier worksheet tasks matched the published grade five print review. Signed PDFs, 16 QR footers and both quizzes passed.",
       "dependencies": "Curriculum, sources and editorial proof",
       "status": "in_progress",
-      "productionEvidence": "content/completion/news-window-shopping-live.json",
+      "productionEvidence": "content/completion/ga4-days-geometry-live.json",
       "nextAction": "Continue adding original practice to existing lessons with a documented learning gap. Check each numerical result independently and verify the signed print output.",
-      "lastCheckedAt": "2026-12-13T08:30:15.692Z",
+      "lastCheckedAt": "2026-12-13T11:43:04.744Z",
       "clockReadingEvidence": "content/completion/clock-reading-live.json",
       "lengthExplorerEvidence": "content/completion/length-explorer-live.json",
       "massVolumeLabEvidence": "content/completion/mass-volume-lab-live.json",
@@ -322,12 +328,14 @@
       "status": "in_progress",
       "productionEvidence": "https://kitaalef.com/api/editorial/progress",
       "nextAction": "Review provider opportunity data when accessible and preserve canonical intent.",
-      "lastCheckedAt": "2026-12-13T03:31:28.397Z",
+      "lastCheckedAt": "2026-12-13T11:43:04.744Z",
       "lessonNavigationEvidence": "content/completion/sorting-links-live.json",
       "lessonNavigationCheck": "Matched by age, subject and language. Verified canonical links on ten live pages. Ranking and traffic outcomes remain unconfirmed.",
       "lastLessonCheck": "2026-12-12T14:28:51.605237+00:00",
       "statisticsPathEvidence": "content/completion/image-sizing-live.json",
-      "statisticsPathChecks": "Seven linked lesson pages and the library entry checked in rendered HTML. Search indexing and audience outcomes unconfirmed."
+      "statisticsPathChecks": "Seven linked lesson pages and the library entry checked in rendered HTML. Search indexing and audience outcomes unconfirmed.",
+      "searchResultEvidence": "content/completion/ga4-days-geometry-live.json",
+      "searchResultChecks": "Verified visible headings, titles, descriptions, Open Graph titles and unchanged canonical URLs for ten lessons and two academic calendars. Search display and indexing decisions remain with the providers."
     },
     {
       "section": "18",
@@ -340,7 +348,7 @@
       "status": "in_progress",
       "productionEvidence": "docs/evidence/KitaAlef-measurement-previews.zip",
       "nextAction": "Attach verified modification metadata to changed static lessons and confirm provider read evidence when authorized.",
-      "lastCheckedAt": "2026-12-13T08:30:15.692Z",
+      "lastCheckedAt": "2026-12-13T11:43:04.744Z",
       "indexingHistoryEvidence": "content/completion/decimal-grids-live.json",
       "indexingHistoryVerification": "Stored Google snapshots separate indexed, inspected and unchecked URLs. Verified missing dates, empty history, stale totals, zero and unknown counts on an isolated database. Live privileged verification remains pending.",
       "inspectionSectionsEvidence": "content/completion/place-value-live.json",
@@ -350,7 +358,9 @@
       "budgetLessonEvidence": "content/completion/paired-views-budget-live.json",
       "budgetLessonChecks": "Validated sitemap index, 14 content maps, languages, canonical URLs and revision dates of two updated lessons. Indexing remains unconfirmed.",
       "shoppingLessonEvidence": "content/completion/news-window-shopping-live.json",
-      "shoppingLessonChecks": "Validated sitemap index, 14 content maps, languages, canonical URLs and revision dates of two updated lessons. Indexing remains unconfirmed."
+      "shoppingLessonChecks": "Validated sitemap index, 14 content maps, languages, canonical URLs and revision dates of two updated lessons. Indexing remains unconfirmed.",
+      "geometryLessonEvidence": "content/completion/ga4-days-geometry-live.json",
+      "geometryLessonChecks": "Validated sitemap index, 14 content maps, languages, canonical URLs and revision dates of two updated lessons. Indexing remains unconfirmed."
     },
     {
       "section": "19",
@@ -378,13 +388,15 @@
       "status": "in_progress",
       "productionEvidence": "https://kitaalef.com/api/editorial/progress",
       "nextAction": "Recheck accessibility, installed mode, offline boundaries and recovery flows.",
-      "lastCheckedAt": "2026-12-13T08:30:15.692Z",
+      "lastCheckedAt": "2026-12-13T11:43:04.744Z",
       "recoveryEvidence": "content/completion/image-sizing-live.json",
       "recoveryChecks": "Installed worker served offline navigation and returned online. Isolated replay of production worker preserved gateway status and filtered library URLs. Uncontrolled first visits remain exposed during restarts.",
       "budgetPracticeEvidence": "content/completion/paired-views-budget-live.json",
       "budgetPracticeChecks": "Checked signed lesson prints, guest gates, offline fallback, reconnection and exercise controls at five widths. National and classroom roles used local fixtures.",
       "shoppingPracticeEvidence": "content/completion/news-window-shopping-live.json",
-      "shoppingPracticeChecks": "Checked signed lesson prints, guest gates, offline fallback, reconnection and exercise controls at five widths. National and classroom roles used local fixtures."
+      "shoppingPracticeChecks": "Checked signed lesson prints, guest gates, offline fallback, reconnection and exercise controls at five widths. National and classroom roles used local fixtures.",
+      "geometryPracticeEvidence": "content/completion/ga4-days-geometry-live.json",
+      "geometryPracticeChecks": "Checked signed lesson prints, guest gates, offline fallback, reconnection and exercise controls at five widths. National and classroom roles used local fixtures."
     },
     {
       "section": "21",
@@ -465,13 +477,15 @@
       "status": "in_progress",
       "productionEvidence": "docs/evidence/KitaAlef-measurement-previews.zip",
       "nextAction": "Attach production receipts and identify credentials or environments still needed.",
-      "lastCheckedAt": "2026-12-13T08:30:15.692Z",
+      "lastCheckedAt": "2026-12-13T11:43:04.744Z",
       "calendarRangeEvidence": "content/completion/calendar-ranges-live.json",
       "calendarRangeVerification": "Private role tests verified ordered review links for ended schedules. New public date windows, calendar sitemap and print verified live. Live national session still unverified.",
       "budgetPracticeEvidence": "content/completion/paired-views-budget-live.json",
       "budgetPracticeChecks": "Checked signed lesson prints, guest gates, offline fallback, reconnection and exercise controls at five widths. National and classroom roles used local fixtures.",
       "shoppingPracticeEvidence": "content/completion/news-window-shopping-live.json",
-      "shoppingPracticeChecks": "Checked signed lesson prints, guest gates, offline fallback, reconnection and exercise controls at five widths. National and classroom roles used local fixtures."
+      "shoppingPracticeChecks": "Checked signed lesson prints, guest gates, offline fallback, reconnection and exercise controls at five widths. National and classroom roles used local fixtures.",
+      "geometryPracticeEvidence": "content/completion/ga4-days-geometry-live.json",
+      "geometryPracticeChecks": "Checked signed lesson prints, guest gates, offline fallback, reconnection and exercise controls at five widths. National and classroom roles used local fixtures."
     },
     {
       "section": "26",
@@ -508,9 +522,9 @@
       "qualityVerification": "Resource-level acceptance receipts and live catalogue; further review tracked separately",
       "dependencies": "Verified educational resources",
       "status": "met",
-      "productionEvidence": "content/completion/news-window-shopping-live.json",
+      "productionEvidence": "content/completion/ga4-days-geometry-live.json",
       "nextAction": "Verify current production and complete remaining educational scope",
-      "lastCheckedAt": "2026-12-13T08:30:15.692Z"
+      "lastCheckedAt": "2026-12-13T11:43:04.744Z"
     },
     "lessons": {
       "target": 2000,
@@ -519,9 +533,9 @@
       "qualityVerification": "Resource-level acceptance receipts and live catalogue; further review tracked separately",
       "dependencies": "Verified educational resources",
       "status": "met",
-      "productionEvidence": "content/completion/news-window-shopping-live.json",
+      "productionEvidence": "content/completion/ga4-days-geometry-live.json",
       "nextAction": "Verify current production and complete remaining educational scope",
-      "lastCheckedAt": "2026-12-13T08:30:15.692Z"
+      "lastCheckedAt": "2026-12-13T11:43:04.744Z"
     },
     "worksheets": {
       "target": 5000,
@@ -541,9 +555,9 @@
       "qualityVerification": "Resource-level acceptance receipts and live catalogue; further review tracked separately",
       "dependencies": "Verified educational resources",
       "status": "complete",
-      "productionEvidence": "content/completion/news-window-shopping-live.json",
+      "productionEvidence": "content/completion/ga4-days-geometry-live.json",
       "nextAction": "Verify current production and complete remaining educational scope",
-      "lastCheckedAt": "2026-12-13T08:30:15.692Z"
+      "lastCheckedAt": "2026-12-13T11:43:04.744Z"
     },
     "games": {
       "target": 30,
@@ -552,9 +566,9 @@
       "qualityVerification": "Resource-level acceptance receipts and live catalogue; further review tracked separately",
       "dependencies": "Verified educational resources",
       "status": "complete",
-      "productionEvidence": "content/completion/news-window-shopping-live.json",
+      "productionEvidence": "content/completion/ga4-days-geometry-live.json",
       "nextAction": "Verify current production and complete remaining educational scope",
-      "lastCheckedAt": "2026-12-13T08:30:15.692Z"
+      "lastCheckedAt": "2026-12-13T11:43:04.744Z"
     },
     "calendarPages": {
       "target": 100,
@@ -563,9 +577,9 @@
       "qualityVerification": "Resource-level acceptance receipts and live catalogue; further review tracked separately",
       "dependencies": "Verified educational resources",
       "status": "complete",
-      "productionEvidence": "content/completion/news-window-shopping-live.json",
+      "productionEvidence": "content/completion/ga4-days-geometry-live.json",
       "nextAction": "Verify current production and complete remaining educational scope",
-      "lastCheckedAt": "2026-12-13T08:30:15.692Z"
+      "lastCheckedAt": "2026-12-13T11:43:04.744Z"
     },
     "institutions": {
       "target": 40,
@@ -574,31 +588,31 @@
       "qualityVerification": "Resource-level acceptance receipts and live catalogue; further review tracked separately",
       "dependencies": "Verified educational resources",
       "status": "complete",
-      "productionEvidence": "content/completion/news-window-shopping-live.json",
+      "productionEvidence": "content/completion/ga4-days-geometry-live.json",
       "nextAction": "Verify current production and complete remaining educational scope",
-      "lastCheckedAt": "2026-12-13T08:30:15.692Z"
+      "lastCheckedAt": "2026-12-13T11:43:04.744Z"
     },
     "healthyNewsSources": {
       "target": 100,
-      "verifiedProductionCount": 103,
+      "verifiedProductionCount": 100,
       "remaining": 0,
       "qualityVerification": "Resource-level acceptance receipts and live catalogue; further review tracked separately",
       "dependencies": "Verified educational resources",
       "status": "complete",
-      "productionEvidence": "content/completion/news-window-shopping-live.json",
+      "productionEvidence": "content/completion/ga4-days-geometry-live.json",
       "nextAction": "Verify current production and complete remaining educational scope",
-      "lastCheckedAt": "2026-12-13T08:30:15.692Z"
+      "lastCheckedAt": "2026-12-13T11:43:04.744Z"
     },
     "publicPagesExcludingNews": {
       "target": 9600,
-      "verifiedProductionCount": 10502,
+      "verifiedProductionCount": 10512,
       "remaining": 0,
       "qualityVerification": "Resource-level acceptance receipts and live catalogue; further review tracked separately",
       "dependencies": "Verified educational resources",
       "status": "met",
-      "productionEvidence": "content/completion/news-window-shopping-live.json",
+      "productionEvidence": "content/completion/ga4-days-geometry-live.json",
       "nextAction": "Verify current production and complete remaining educational scope",
-      "lastCheckedAt": "2026-12-13T08:30:15.692Z"
+      "lastCheckedAt": "2026-12-13T11:43:04.744Z"
     },
     "reviewedIntents": {
       "target": 824,
@@ -607,9 +621,9 @@
       "qualityVerification": "Resource-level acceptance receipts and live catalogue; further review tracked separately",
       "dependencies": "Verified educational resources",
       "status": "complete",
-      "productionEvidence": "content/completion/news-window-shopping-live.json",
+      "productionEvidence": "content/completion/ga4-days-geometry-live.json",
       "nextAction": "Verify current production and complete remaining educational scope",
-      "lastCheckedAt": "2026-12-13T08:30:15.692Z"
+      "lastCheckedAt": "2026-12-13T11:43:04.744Z"
     },
     "reviewedPhrases": {
       "target": 4739,
@@ -618,20 +632,20 @@
       "qualityVerification": "Resource-level acceptance receipts and live catalogue; further review tracked separately",
       "dependencies": "Verified educational resources",
       "status": "complete",
-      "productionEvidence": "content/completion/news-window-shopping-live.json",
+      "productionEvidence": "content/completion/ga4-days-geometry-live.json",
       "nextAction": "Verify current production and complete remaining educational scope",
-      "lastCheckedAt": "2026-12-13T08:30:15.692Z"
+      "lastCheckedAt": "2026-12-13T11:43:04.744Z"
     },
     "workedExercises": {
       "target": 50000,
-      "verifiedProductionCount": 2925,
-      "remaining": 47075,
-      "qualityVerification": "Two existing lessons gained 24 checked unit price and discount problems. Signed PDFs, 16 QR footers and both quizzes passed.",
+      "verifiedProductionCount": 2989,
+      "remaining": 47011,
+      "qualityVerification": "Two existing lessons gained 24 checked area and perimeter problems. A further 40 earlier worksheet tasks matched the published grade five print review. Signed PDFs, 16 QR footers and both quizzes passed.",
       "dependencies": "Verified educational resources",
       "status": "in_progress",
-      "productionEvidence": "content/completion/news-window-shopping-live.json",
+      "productionEvidence": "content/completion/ga4-days-geometry-live.json",
       "nextAction": "Verify current production and complete remaining educational scope",
-      "lastCheckedAt": "2026-12-13T08:30:15.692Z"
+      "lastCheckedAt": "2026-12-13T11:43:04.744Z"
     },
     "detailedExplanations": {
       "target": 1000,
@@ -640,9 +654,9 @@
       "qualityVerification": "Verified two new worked examples on print resolution and compression with independent checks of dimensions and storage totals.",
       "dependencies": "Verified educational resources",
       "status": "complete",
-      "productionEvidence": "content/completion/news-window-shopping-live.json",
+      "productionEvidence": "content/completion/ga4-days-geometry-live.json",
       "nextAction": "Verify current production and complete remaining educational scope",
-      "lastCheckedAt": "2026-12-13T08:30:15.692Z"
+      "lastCheckedAt": "2026-12-13T11:43:04.744Z"
     },
     "calendarAndInstitutionPages": {
       "target": 300,
@@ -651,12 +665,12 @@
       "qualityVerification": "300 unique sets of dates and titles. Checked the canonical, caption, official links and all 2,885 rows against the live release. For the twelve additions, verified 168 rows against 13 source publications and checked all twelve A4 prints.",
       "dependencies": "Verified educational resources",
       "status": "met",
-      "productionEvidence": "content/completion/news-window-shopping-live.json",
+      "productionEvidence": "content/completion/ga4-days-geometry-live.json",
       "nextAction": "Review changed schedules and source failures. Keep the current 300 distinct calendars useful and revisit expired entries.",
-      "lastCheckedAt": "2026-12-13T08:30:15.692Z"
+      "lastCheckedAt": "2026-12-13T11:43:04.744Z"
     }
   },
-  "deployment": "dep-dcf56jou01pc73auu3u0",
+  "deployment": "dep-dcf80md9el5s73a2nc1g",
   "automationReceipts": [
     {
       "id": "Automation_e58f29f628588191a7618304ed85e1d5",
@@ -2235,5 +2249,23 @@
       "reviewedPhrases": 4739
     },
     "distinctPublicCanonicals": 11054
+  },
+  "ga4DaysGeometryVerification": {
+    "receipt": "content/completion/ga4-days-geometry-live.json",
+    "release": "63c26ee93e4a2a3fd12abeda298bddc5e61b3f3c",
+    "checkedUTC": "2026-12-13T11:43:04.744Z",
+    "newLessons": 0,
+    "updatedLessons": 2,
+    "newExercises": 24,
+    "earlierTasksReconciled": 40,
+    "liveGA4Confirmed": false,
+    "liveSuperAdminConfirmed": false
+  },
+  "googleAccountAccessVerification": {
+    "receipt": "content/completion/ga4-days-geometry-live.json",
+    "commit": "1da785405547f58ef81a253f91b6f251b0098feb",
+    "localRoles": true,
+    "deployed": false,
+    "blocker": "Render build pipeline minutes exhausted. Verify the next normal deploy after capacity returns. Preserve the spending limit."
   }
 }
