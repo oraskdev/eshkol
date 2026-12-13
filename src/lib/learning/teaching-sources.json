@@ -451,7 +451,17 @@
     "sheets": [
       "grid-gate-or-garden",
       "four-tiles-one-pin",
-      "grid-detect-swapped-coordinates"
+      "grid-detect-swapped-coordinates",
+      "grid-harbour-beacons",
+      "grid-orchard-fence",
+      "grid-lake-fold",
+      "grid-park-inset",
+      "grid-river-crossing",
+      "grid-picnic-plots",
+      "grid-bike-meeting",
+      "grid-festival-shift",
+      "grid-trail-scale",
+      "grid-market-detour"
     ],
     "issuer": "מיזם GDAL",
     "title": "צומת ומרכז תא ברשת תמונה",
