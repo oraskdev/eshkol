@@ -1,3 +1,4 @@
+import { dailyNewsTarget, newsDay } from "../../src/lib/growth/news-day";
 import { Prisma, PrismaClient } from "@prisma/client";
 import { createHash, randomUUID } from "node:crypto";
 import { discover } from "./discovery";
@@ -176,14 +177,7 @@ export async function scan(db: PrismaClient, now = new Date()) {
             decision === "AUTO_ELIGIBLE" &&
             setting?.enabled !== false &&
             process.env.KITA_NEWS_AUTOPUBLISH !== "off";
-          const used = await tx.publication.count({
-            where: {
-              channel: "news",
-              publishedAt: {
-                gte: new Date(now.toISOString().slice(0, 10) + "T00:00:00Z"),
-              },
-            },
-          });
+          const used = await tx.publication.count({ where: newsDay(now) });
           let status: string = decision;
           if (prior?.status === "PUBLISHED" && decision === "REVIEW_REQUIRED") {
             await tx.publication.updateMany({
@@ -193,7 +187,7 @@ export async function scan(db: PrismaClient, now = new Date()) {
           } else if (prior?.status === "PUBLISHED") status = "PUBLISHED";
           else if (
             allow &&
-            used < 15 &&
+            used < dailyNewsTarget &&
             (!prior || prior.status === "AUTO_ELIGIBLE")
           ) {
             const sections = [
