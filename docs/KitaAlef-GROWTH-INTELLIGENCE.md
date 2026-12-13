@@ -1,5 +1,9 @@
 # KitaAlef Growth Intelligence — implementation and acceptance
 
+[Stock market for children](KitaAlef-KIDS-MARKET-2026-12-13.md) has two illustrated lessons in each of four languages. All eight pages await rollout. No increase to public totals.
+
+[Grade 9 probability](KitaAlef-GRADE-NINE-PROBABILITY-2026-12-13.md) has one live match. Ten new worksheets and the earlier Grade 6 batch await deployment and live verification.
+
 [Grade six volume and capacity](KitaAlef-GRADE-SIX-VOLUME-2026-12-13.md) has ten locally tested worksheets. Production has five earlier matches. Render build minutes are exhausted.
 
 [Hebrew family pages](KitaAlef-FAMILY-STAGES-2026-12-13.md) pairs eight parent guides with eight magazine editions and recent, published education news. Production verification is pending Render capacity. Live totals remain unchanged.

@@ -1,0 +1,327 @@
+{
+  "liveRelease": "63c26ee93e4a2a3fd12abeda298bddc5e61b3f3c",
+  "checked": "2026-12-13T16:38:12.252764+00:00",
+  "HTTP": {
+    "/stock-market-for-kids": 404,
+    "/stock-market-for-kids/charts": 404,
+    "/en/stock-market-for-kids": 404,
+    "/en/stock-market-for-kids/charts": 404,
+    "/ar/stock-market-for-kids": 404,
+    "/ar/stock-market-for-kids/charts": 404,
+    "/ru/stock-market-for-kids": 404,
+    "/ru/stock-market-for-kids/charts": 404
+  },
+  "testedBranchCommit": "3ce61fd9394a58a54caf9ae18f2a843d5aa5c9c6",
+  "branchMerge": "b0c1ee640361726ab7b10e6dddbf551d346f6c22",
+  "catalogueCredit": 0,
+  "pendingRelease": true,
+  "pullRequest": 489,
+  "handoffCI": {
+    "baseRefName": "kitaalef-v2-handoff",
+    "headRefOid": "3ce61fd9394a58a54caf9ae18f2a843d5aa5c9c6",
+    "mergeable": "MERGEABLE",
+    "state": "OPEN",
+    "statusCheckRollup": [
+      {
+        "__typename": "CheckRun",
+        "completedAt": "2026-12-13T16:43:39Z",
+        "conclusion": "SUCCESS",
+        "detailsUrl": "https://github.com/oraskdev/eshkol/actions/runs/49134379164/job/151144651387",
+        "name": "chromium",
+        "startedAt": "2026-12-13T16:29:46Z",
+        "status": "COMPLETED",
+        "workflowName": "Public browsing and installed PWA"
+      }
+    ]
+  },
+  "combinedTree": "889dd5a96d3583b93def0dc3fc0f2d9dcb614a3b",
+  "combinedBuild": "next build passed with Grade 9 probability",
+  "combinedTests": 1329,
+  "localBrowser": [
+    {
+      "l": "he",
+      "title": "KitaAlef – כל ישראל לומדת | ספריית למידה בעברית",
+      "canonical": "https://kitaalef.com",
+      "widths": [
+        320,
+        390,
+        430,
+        768,
+        1440
+      ],
+      "header": "index, follow, max-image-preview:large",
+      "errors": []
+    },
+    {
+      "l": "he",
+      "title": "שוק ההון לילדים | KitaAlef",
+      "canonical": "https://kitaalef.com/stock-market-for-kids",
+      "widths": [
+        320,
+        390,
+        430,
+        768,
+        1440
+      ],
+      "header": "index, follow, max-image-preview:large",
+      "wcag": {
+        "violations": [],
+        "manual": [
+          "color-contrast",
+          "label-content-name-mismatch"
+        ]
+      },
+      "errors": []
+    },
+    {
+      "l": "he",
+      "title": "איך קוראים גרף מניה? | KitaAlef",
+      "canonical": "https://kitaalef.com/stock-market-for-kids/charts",
+      "widths": [
+        320,
+        390,
+        430,
+        768,
+        1440
+      ],
+      "header": "index, follow, max-image-preview:large",
+      "wcag": {
+        "violations": [],
+        "manual": [
+          "color-contrast",
+          "label-content-name-mismatch"
+        ]
+      },
+      "errors": []
+    },
+    {
+      "l": "ar",
+      "title": "KitaAlef – كل إسرائيل تتعلّم | مكتبة تعليمية للصفوف والروضات",
+      "canonical": "https://kitaalef.com/ar",
+      "widths": [
+        320,
+        390,
+        430,
+        768,
+        1440
+      ],
+      "header": "index, follow, max-image-preview:large",
+      "errors": []
+    },
+    {
+      "l": "ar",
+      "title": "سوق الأسهم للأطفال | KitaAlef",
+      "canonical": "https://kitaalef.com/ar/stock-market-for-kids",
+      "widths": [
+        320,
+        390,
+        430,
+        768,
+        1440
+      ],
+      "header": "index, follow, max-image-preview:large",
+      "wcag": {
+        "violations": [],
+        "manual": [
+          "color-contrast",
+          "label-content-name-mismatch"
+        ]
+      },
+      "errors": []
+    },
+    {
+      "l": "ar",
+      "title": "كيف نقرأ الرسم البياني لسعر السهم؟ | KitaAlef",
+      "canonical": "https://kitaalef.com/ar/stock-market-for-kids/charts",
+      "widths": [
+        320,
+        390,
+        430,
+        768,
+        1440
+      ],
+      "header": "index, follow, max-image-preview:large",
+      "wcag": {
+        "violations": [],
+        "manual": [
+          "color-contrast",
+          "label-content-name-mismatch"
+        ]
+      },
+      "errors": []
+    },
+    {
+      "l": "en",
+      "title": "KitaAlef – All of Israel Learns | A learning library for every age",
+      "canonical": "https://kitaalef.com/en",
+      "widths": [
+        320,
+        390,
+        430,
+        768,
+        1440
+      ],
+      "header": "index, follow, max-image-preview:large",
+      "errors": []
+    },
+    {
+      "l": "en",
+      "title": "The stock market for kids | KitaAlef",
+      "canonical": "https://kitaalef.com/en/stock-market-for-kids",
+      "widths": [
+        320,
+        390,
+        430,
+        768,
+        1440
+      ],
+      "header": "index, follow, max-image-preview:large",
+      "wcag": {
+        "violations": [],
+        "manual": [
+          "color-contrast",
+          "label-content-name-mismatch"
+        ]
+      },
+      "errors": []
+    },
+    {
+      "l": "en",
+      "title": "How to read a stock chart | KitaAlef",
+      "canonical": "https://kitaalef.com/en/stock-market-for-kids/charts",
+      "widths": [
+        320,
+        390,
+        430,
+        768,
+        1440
+      ],
+      "header": "index, follow, max-image-preview:large",
+      "wcag": {
+        "violations": [],
+        "manual": [
+          "color-contrast",
+          "label-content-name-mismatch"
+        ]
+      },
+      "errors": []
+    },
+    {
+      "l": "ru",
+      "title": "KitaAlef – Весь Израиль учится | Учебная библиотека для любого возраста",
+      "canonical": "https://kitaalef.com/ru",
+      "widths": [
+        320,
+        390,
+        430,
+        768,
+        1440
+      ],
+      "header": "index, follow, max-image-preview:large",
+      "errors": []
+    },
+    {
+      "l": "ru",
+      "title": "Фондовый рынок для детей | KitaAlef",
+      "canonical": "https://kitaalef.com/ru/stock-market-for-kids",
+      "widths": [
+        320,
+        390,
+        430,
+        768,
+        1440
+      ],
+      "header": "index, follow, max-image-preview:large",
+      "wcag": {
+        "violations": [],
+        "manual": [
+          "color-contrast",
+          "label-content-name-mismatch"
+        ]
+      },
+      "errors": []
+    },
+    {
+      "l": "ru",
+      "title": "Как читать график цены акции | KitaAlef",
+      "canonical": "https://kitaalef.com/ru/stock-market-for-kids/charts",
+      "widths": [
+        320,
+        390,
+        430,
+        768,
+        1440
+      ],
+      "header": "index, follow, max-image-preview:large",
+      "wcag": {
+        "violations": [],
+        "manual": [
+          "color-contrast",
+          "label-content-name-mismatch"
+        ]
+      },
+      "errors": []
+    }
+  ],
+  "localStandalone": {
+    "release": "3ce61fd9394a58a54caf9ae18f2a843d5aa5c9c6",
+    "manifestId": "http://127.0.0.1:3530/",
+    "registration": {
+      "badgeCount": 0,
+      "fileHandlers": []
+    },
+    "pages": [
+      {
+        "name": "stand-he",
+        "url": "http://127.0.0.1:3530/stock-market-for-kids",
+        "width": 420,
+        "standalone": true
+      },
+      {
+        "name": "chart-he",
+        "url": "http://127.0.0.1:3530/stock-market-for-kids/charts",
+        "width": 420,
+        "standalone": true
+      },
+      {
+        "name": "stand-ar",
+        "url": "http://127.0.0.1:3530/ar/stock-market-for-kids",
+        "width": 420,
+        "standalone": true
+      },
+      {
+        "name": "chart-ar",
+        "url": "http://127.0.0.1:3530/ar/stock-market-for-kids/charts",
+        "width": 420,
+        "standalone": true
+      },
+      {
+        "name": "stand-en",
+        "url": "http://127.0.0.1:3530/en/stock-market-for-kids",
+        "width": 420,
+        "standalone": true
+      },
+      {
+        "name": "chart-en",
+        "url": "http://127.0.0.1:3530/en/stock-market-for-kids/charts",
+        "width": 420,
+        "standalone": true
+      },
+      {
+        "name": "stand-ru",
+        "url": "http://127.0.0.1:3530/ru/stock-market-for-kids",
+        "width": 420,
+        "standalone": true
+      },
+      {
+        "name": "chart-ru",
+        "url": "http://127.0.0.1:3530/ru/stock-market-for-kids/charts",
+        "width": 420,
+        "standalone": true
+      }
+    ]
+  },
+  "earlierFailure": "Initial #488 CI failed a scroll check at sign-in. The error recorded the expected value on the second reading. Local mobile sign-in checks passed in three runs. See #488 for rerun status.",
+  "searchIndexing": "unconfirmed",
+  "blocker": "Render build pipeline minutes exhausted"
+}
