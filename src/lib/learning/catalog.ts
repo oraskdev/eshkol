@@ -76,6 +76,7 @@ export type Resource = {
   subject: string;
   band: string;
   intro: string;
+  searchDescription?: string;
   example: string;
   method?: string;
   pitfall?: string;

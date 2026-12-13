@@ -150,3 +150,16 @@ it("distinguishes academic years in search results and schedule captions", () =>
     expect(c.year, c.slug).toMatch(/תשפ״ח|2027.2028/);
   }
 });
+
+it("distinguishes the Hebrew University academic years and links each to the other", () => {
+  const years = calendars.filter(c => ["huji-5787", "huji-5788"].includes(c.slug));
+  expect(years).toHaveLength(2);
+  for (const year of years) {
+    const other = years.find(c => c !== year)!;
+    expect(year.adjacentYear).toBe(other.slug);
+    const start = year.dates[0][1].slice(0, 4);
+    const label = start + "–" + (Number(start) + 1);
+    expect(year.title).toContain(label);
+    expect(year.scope).toContain(label);
+  }
+});
