@@ -1,3 +1,4 @@
+import moneyChecks from "../../../content/completion/money-practice-answers.json";
 import imagingChecks from "../../../content/completion/imaging-practice-answers.json";
 import frequencyChecks from "../../../content/completion/frequency-practice-answers.json";
 import spreadChecks from "../../../content/completion/spread-practice-answers.json";
@@ -224,7 +225,7 @@ export async function editorialProgress() {
     }
   }
   const publishedLessons = new Set(allResources().map(lesson => lesson.slug));
-  for (const [slug, checks] of Object.entries({ ...imagingChecks, ...frequencyChecks, ...spreadChecks, ...sampleChecks, ...percentageChecks, ...tableChecks, ...unionChecks, ...sortingChecks, ...binaryChecks, ...groupChecks, ...ratioChecks, ...primeChecks, ...divisionChecks, ...placeChecks, ...decimalChecks, ...fractionChecks, ...displacementChecks, ...scaleChecks, ...timeChecks, ...gradeThreeChecks, ...areaChecks, ...perimeterChecks, ...graphChecks })) {
+  for (const [slug, checks] of Object.entries({ ...moneyChecks, ...imagingChecks, ...frequencyChecks, ...spreadChecks, ...sampleChecks, ...percentageChecks, ...tableChecks, ...unionChecks, ...sortingChecks, ...binaryChecks, ...groupChecks, ...ratioChecks, ...primeChecks, ...divisionChecks, ...placeChecks, ...decimalChecks, ...fractionChecks, ...displacementChecks, ...scaleChecks, ...timeChecks, ...gradeThreeChecks, ...areaChecks, ...perimeterChecks, ...graphChecks })) {
     if (!publishedLessons.has(slug)) continue;
     const accepted = new Set(checks.map(check => check.sha256));
     for (const { prompt, answer, why } of measurementPractice(slug)) {
