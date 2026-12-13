@@ -253,3 +253,7 @@ The directory reached 300 distinct schedules. A date-range check shows consecuti
 ## December 12 public page recovery
 
 [Deployment evidence and limitations](KitaAlef-RETRY-PERCENT-2026-12-12.md) cover manual recovery for public lesson gateway errors, two interactive percentage lessons and 24 checked exercises.
+
+## 2026-12-13 news and sampling
+
+[Release verification](KitaAlef-SAMPLING-NEWS-2026-12-13.md) covers the latest publication indicator, a verified Library of Congress teaching story, two interactive lessons and 24 checked exercises.
