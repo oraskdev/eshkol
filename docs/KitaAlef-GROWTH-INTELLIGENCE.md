@@ -1,5 +1,7 @@
 # KitaAlef Growth Intelligence — implementation and acceptance
 
+[Grade 2 calendar intervals](KitaAlef-GRADE-TWO-CALENDAR-2026-12-13.md) adds ten locally verified investigations and a lesson. Production has no matches yet. Four Grade 6 control sheets passed live checks. All sixty worksheets in the six pending batches remain outside production totals.
+
 [Grade 6 arithmetic mean](KitaAlef-GRADE-SIX-DATA-MEAN-2026-12-13.md) adds ten locally verified investigations and a lesson. Four existing worksheets passed live checks. All fifty worksheets in the five pending batches remain outside production totals.
 
 [Grade 5 timetables](KitaAlef-GRADE-FIVE-TIMETABLES-2026-12-13.md) adds ten locally verified investigations and a lesson. Four existing worksheets passed live checks. All forty worksheets in the four pending batches remain outside production totals.

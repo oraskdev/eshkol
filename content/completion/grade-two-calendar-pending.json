@@ -1,0 +1,1660 @@
+{
+  "worksheetSitemap": {
+    "links": 5728,
+    "matched": 5624,
+    "excludedGradePages": 102,
+    "excludedCollections": 1,
+    "excludedIndex": 1
+  },
+  "checkedUTC": "2026-12-13T21:25:13.486665+00:00",
+  "productionRelease": "63c26ee93e4a2a3fd12abeda298bddc5e61b3f3c",
+  "deployment": "dep-dcf80md9el5s73a2nc1g",
+  "catalogue": {
+    "eligibleCoverage": {
+      "total": 2548,
+      "satisfied": 1244,
+      "remaining": 1304,
+      "empty": 355
+    },
+    "eligiblePairs": 637,
+    "unionsChecked": 637,
+    "unionsAtTen": 335,
+    "pairsAllFourAtTen": 303,
+    "distinctWorksheets": 5624,
+    "curriculumAssessment": 2287,
+    "generalPreschoolURLs": 19,
+    "thresholdsDependingOnGeneralPreschool": [
+      {
+        "band": "גן 3–4",
+        "subject": "חשיבה מתמטית",
+        "level": "יישום",
+        "matching": 13,
+        "cohortSpecific": 3
+      },
+      {
+        "band": "גן 4–5",
+        "subject": "חשיבה מתמטית",
+        "level": "יישום",
+        "matching": 10,
+        "cohortSpecific": 0
+      },
+      {
+        "band": "גן 2–3",
+        "subject": "חשיבה מתמטית",
+        "level": "יישום",
+        "matching": 10,
+        "cohortSpecific": 0
+      },
+      {
+        "band": "גן 2–3",
+        "subject": "מתמטיקה",
+        "level": "יישום",
+        "matching": 15,
+        "cohortSpecific": 5
+      }
+    ]
+  },
+  "policy": "age-matched-source-v1",
+  "excludingGeneralPreschool": {
+    "total": 2548,
+    "satisfied": 1240,
+    "remaining": 1308,
+    "empty": 382
+  },
+  "sitemaps": [
+    {
+      "url": "https://kitaalef.com/sitemap.xml",
+      "result": "pass"
+    },
+    {
+      "url": "https://kitaalef.com/sitemaps/site.xml",
+      "entries": 25,
+      "result": "pass"
+    },
+    {
+      "url": "https://kitaalef.com/sitemaps/learning.xml",
+      "entries": 2031,
+      "result": "pass"
+    },
+    {
+      "url": "https://kitaalef.com/sitemaps/worksheets.xml",
+      "entries": 5728,
+      "result": "pass"
+    },
+    {
+      "url": "https://kitaalef.com/sitemaps/kindergarten.xml",
+      "entries": 402,
+      "result": "pass"
+    },
+    {
+      "url": "https://kitaalef.com/sitemaps/teachers.xml",
+      "entries": 7,
+      "result": "pass"
+    },
+    {
+      "url": "https://kitaalef.com/sitemaps/parents.xml",
+      "entries": 1,
+      "result": "pass"
+    },
+    {
+      "url": "https://kitaalef.com/sitemaps/students.xml",
+      "entries": 1,
+      "result": "pass"
+    },
+    {
+      "url": "https://kitaalef.com/sitemaps/exams.xml",
+      "entries": 2,
+      "result": "pass"
+    },
+    {
+      "url": "https://kitaalef.com/sitemaps/games.xml",
+      "entries": 32,
+      "result": "pass"
+    },
+    {
+      "url": "https://kitaalef.com/sitemaps/tools.xml",
+      "entries": 272,
+      "result": "pass"
+    },
+    {
+      "url": "https://kitaalef.com/sitemaps/calendar.xml",
+      "entries": 301,
+      "result": "pass"
+    },
+    {
+      "url": "https://kitaalef.com/sitemaps/magazine.xml",
+      "entries": 2248,
+      "result": "pass"
+    },
+    {
+      "url": "https://kitaalef.com/sitemaps/news.xml",
+      "entries": 4,
+      "result": "pass"
+    },
+    {
+      "url": "https://kitaalef.com/sitemaps/recent-news.xml",
+      "entries": 1,
+      "result": "pass"
+    },
+    {
+      "url": "https://kitaalef.com/sitemaps/languages.xml",
+      "entries": 6,
+      "result": "pass"
+    }
+  ],
+  "indexingConfirmed": false,
+  "liveFilters": [
+    {
+      "level": "",
+      "url": "https://kitaalef.com/worksheets?band=%D7%91&subject=%D7%9C%D7%95%D7%97+%D7%A9%D7%A0%D7%94&level=",
+      "slugs": []
+    },
+    {
+      "level": "בסיס",
+      "url": "https://kitaalef.com/worksheets?band=%D7%91&subject=%D7%9C%D7%95%D7%97+%D7%A9%D7%A0%D7%94&level=%D7%91%D7%A1%D7%99%D7%A1",
+      "slugs": []
+    },
+    {
+      "level": "ביניים",
+      "url": "https://kitaalef.com/worksheets?band=%D7%91&subject=%D7%9C%D7%95%D7%97+%D7%A9%D7%A0%D7%94&level=%D7%91%D7%99%D7%A0%D7%99%D7%99%D7%9D",
+      "slugs": []
+    },
+    {
+      "level": "יישום",
+      "url": "https://kitaalef.com/worksheets?band=%D7%91&subject=%D7%9C%D7%95%D7%97+%D7%A9%D7%A0%D7%94&level=%D7%99%D7%99%D7%A9%D7%95%D7%9D",
+      "slugs": []
+    },
+    {
+      "level": "העמקה",
+      "url": "https://kitaalef.com/worksheets?band=%D7%91&subject=%D7%9C%D7%95%D7%97+%D7%A9%D7%A0%D7%94&level=%D7%94%D7%A2%D7%9E%D7%A7%D7%94",
+      "slugs": []
+    }
+  ],
+  "liveCalendarBrowser": {
+    "rows": [
+      {
+        "width": 320,
+        "rtl": true,
+        "empty": true,
+        "band": "ב",
+        "subject": "לוח שנה"
+      },
+      {
+        "width": 390,
+        "rtl": true,
+        "empty": true,
+        "band": "ב",
+        "subject": "לוח שנה"
+      },
+      {
+        "width": 430,
+        "rtl": true,
+        "empty": true,
+        "band": "ב",
+        "subject": "לוח שנה"
+      },
+      {
+        "width": 768,
+        "rtl": true,
+        "empty": true,
+        "band": "ב",
+        "subject": "לוח שנה"
+      },
+      {
+        "width": 1440,
+        "rtl": true,
+        "empty": true,
+        "band": "ב",
+        "subject": "לוח שנה"
+      }
+    ],
+    "axe": [
+      {
+        "url": "https://kitaalef.com/worksheets?band=%D7%91&subject=%D7%9C%D7%95%D7%97+%D7%A9%D7%A0%D7%94",
+        "passed": 27,
+        "violations": [],
+        "manual": [
+          "color-contrast",
+          "label-content-name-mismatch"
+        ]
+      },
+      {
+        "url": "https://kitaalef.com/worksheets?band=%D7%91&subject=%D7%9C%D7%95%D7%97+%D7%A9%D7%A0%D7%94",
+        "passed": 27,
+        "violations": [],
+        "manual": [
+          "color-contrast",
+          "label-content-name-mismatch"
+        ]
+      },
+      {
+        "url": "https://kitaalef.com/worksheets?band=%D7%91&subject=%D7%9C%D7%95%D7%97+%D7%A9%D7%A0%D7%94",
+        "passed": 27,
+        "violations": [],
+        "manual": [
+          "color-contrast",
+          "label-content-name-mismatch"
+        ]
+      },
+      {
+        "url": "https://kitaalef.com/worksheets?band=%D7%91&subject=%D7%9C%D7%95%D7%97+%D7%A9%D7%A0%D7%94",
+        "passed": 27,
+        "violations": [],
+        "manual": [
+          "color-contrast",
+          "label-content-name-mismatch"
+        ]
+      },
+      {
+        "url": "https://kitaalef.com/worksheets?band=%D7%91&subject=%D7%9C%D7%95%D7%97+%D7%A9%D7%A0%D7%94",
+        "passed": 27,
+        "violations": [],
+        "manual": [
+          "color-contrast",
+          "label-content-name-mismatch"
+        ]
+      }
+    ]
+  },
+  "liveControlFilters": [
+    {
+      "level": "",
+      "url": "https://kitaalef.com/worksheets?band=%D7%95&subject=%D7%97%D7%A9%D7%91%D7%95%D7%9F+%D7%95%D7%A7%D7%A8%D7%99%D7%90%D7%AA+%D7%A0%D7%AA%D7%95%D7%A0%D7%99%D7%9D&level=",
+      "slugs": [
+        "choose-symbol-value-q4",
+        "legend-value-reading-q4",
+        "library-half-symbol",
+        "two-poster-legends"
+      ]
+    },
+    {
+      "level": "בסיס",
+      "url": "https://kitaalef.com/worksheets?band=%D7%95&subject=%D7%97%D7%A9%D7%91%D7%95%D7%9F+%D7%95%D7%A7%D7%A8%D7%99%D7%90%D7%AA+%D7%A0%D7%AA%D7%95%D7%A0%D7%99%D7%9D&level=%D7%91%D7%A1%D7%99%D7%A1",
+      "slugs": [
+        "choose-symbol-value-q4",
+        "legend-value-reading-q4"
+      ]
+    },
+    {
+      "level": "ביניים",
+      "url": "https://kitaalef.com/worksheets?band=%D7%95&subject=%D7%97%D7%A9%D7%91%D7%95%D7%9F+%D7%95%D7%A7%D7%A8%D7%99%D7%90%D7%AA+%D7%A0%D7%AA%D7%95%D7%A0%D7%99%D7%9D&level=%D7%91%D7%99%D7%A0%D7%99%D7%99%D7%9D",
+      "slugs": [
+        "choose-symbol-value-q4",
+        "legend-value-reading-q4"
+      ]
+    },
+    {
+      "level": "יישום",
+      "url": "https://kitaalef.com/worksheets?band=%D7%95&subject=%D7%97%D7%A9%D7%91%D7%95%D7%9F+%D7%95%D7%A7%D7%A8%D7%99%D7%90%D7%AA+%D7%A0%D7%AA%D7%95%D7%A0%D7%99%D7%9D&level=%D7%99%D7%99%D7%A9%D7%95%D7%9D",
+      "slugs": [
+        "choose-symbol-value-q4",
+        "legend-value-reading-q4",
+        "library-half-symbol",
+        "two-poster-legends"
+      ]
+    },
+    {
+      "level": "העמקה",
+      "url": "https://kitaalef.com/worksheets?band=%D7%95&subject=%D7%97%D7%A9%D7%91%D7%95%D7%9F+%D7%95%D7%A7%D7%A8%D7%99%D7%90%D7%AA+%D7%A0%D7%AA%D7%95%D7%A0%D7%99%D7%9D&level=%D7%94%D7%A2%D7%9E%D7%A7%D7%94",
+      "slugs": [
+        "choose-symbol-value-q4",
+        "legend-value-reading-q4"
+      ]
+    }
+  ],
+  "existingLivePrintChecks": [
+    {
+      "slug": "library-half-symbol",
+      "tasks": 3,
+      "pages": 2,
+      "qr": [
+        {
+          "page": 1,
+          "url": "https://kitaalef.com/worksheets/library-half-symbol"
+        },
+        {
+          "page": 2,
+          "url": "https://kitaalef.com/worksheets/library-half-symbol"
+        }
+      ],
+      "signedContentHash": "1b4c734047564c1e292f3667ddcd644f3db7fd6782c8718bcd0544820972313d",
+      "previewHash": "219449eacedc7d288409947fe19298d6c93c650178e48d20d5c00090ecec5a62",
+      "bodyPixelDifference": 0.747,
+      "watermarks": 2
+    },
+    {
+      "slug": "two-poster-legends",
+      "tasks": 3,
+      "pages": 2,
+      "qr": [
+        {
+          "page": 1,
+          "url": "https://kitaalef.com/worksheets/two-poster-legends"
+        },
+        {
+          "page": 2,
+          "url": "https://kitaalef.com/worksheets/two-poster-legends"
+        }
+      ],
+      "signedContentHash": "2737522a5d8599e72d60b1fb352847a206699294a12d02667ed7d2e569ea9d2b",
+      "previewHash": "311bc0b6d3901469c69c06e72ece3fc0921f7a93ee8fb3741e75568790ee49f3",
+      "bodyPixelDifference": 0.872,
+      "watermarks": 2
+    },
+    {
+      "slug": "legend-value-reading-q4",
+      "tasks": 4,
+      "pages": 2,
+      "qr": [
+        {
+          "page": 1,
+          "url": "https://kitaalef.com/worksheets/legend-value-reading-q4"
+        },
+        {
+          "page": 2,
+          "url": "https://kitaalef.com/worksheets/legend-value-reading-q4"
+        }
+      ],
+      "signedContentHash": "46a5634c627b57fa2297772208ef69d76641d5cf6cfeebdf0526829fe3704fd2",
+      "previewHash": "5ea0d73676b954263bfcc8954b227d19f26d174f4bbee30af38183f650a89735",
+      "bodyPixelDifference": 0.685,
+      "watermarks": 2
+    },
+    {
+      "slug": "choose-symbol-value-q4",
+      "tasks": 4,
+      "pages": 2,
+      "qr": [
+        {
+          "page": 1,
+          "url": "https://kitaalef.com/worksheets/choose-symbol-value-q4"
+        },
+        {
+          "page": 2,
+          "url": "https://kitaalef.com/worksheets/choose-symbol-value-q4"
+        }
+      ],
+      "signedContentHash": "cb9dec3c15c5448c4d6839f0f2367a39807aed2f7e648a2015220e05fa57b892",
+      "previewHash": "39885254ee0b81bfa4f8376ef78af1d4a727212dd54747bd8207702df1c1ac76",
+      "bodyPixelDifference": 0.743,
+      "watermarks": 2
+    }
+  ],
+  "liveControlBrowser": {
+    "rows": [
+      {
+        "width": 320,
+        "rtl": true,
+        "card": true,
+        "detail": true,
+        "keyboardZoomFocus": true,
+        "saveGated": true,
+        "retryTested": true
+      },
+      {
+        "width": 390,
+        "rtl": true,
+        "card": true,
+        "detail": true,
+        "keyboardZoomFocus": true,
+        "saveGated": true,
+        "retryTested": false
+      },
+      {
+        "width": 430,
+        "rtl": true,
+        "card": true,
+        "detail": true,
+        "keyboardZoomFocus": true,
+        "saveGated": true,
+        "retryTested": false
+      },
+      {
+        "width": 768,
+        "rtl": true,
+        "card": true,
+        "detail": true,
+        "keyboardZoomFocus": true,
+        "saveGated": true,
+        "retryTested": false
+      },
+      {
+        "width": 1440,
+        "rtl": true,
+        "card": true,
+        "detail": true,
+        "keyboardZoomFocus": true,
+        "saveGated": true,
+        "retryTested": false
+      }
+    ],
+    "axe": [
+      {
+        "url": "https://kitaalef.com/worksheets?band=%D7%95&subject=%D7%97%D7%A9%D7%91%D7%95%D7%9F+%D7%95%D7%A7%D7%A8%D7%99%D7%90%D7%AA+%D7%A0%D7%AA%D7%95%D7%A0%D7%99%D7%9D",
+        "passed": 28,
+        "violations": [],
+        "manual": [
+          "color-contrast",
+          "label-content-name-mismatch"
+        ]
+      },
+      {
+        "url": "https://kitaalef.com/worksheets/library-half-symbol",
+        "passed": 27,
+        "violations": [],
+        "manual": [
+          "color-contrast",
+          "label-content-name-mismatch"
+        ]
+      },
+      {
+        "url": "https://kitaalef.com/learn/pictogram-legend",
+        "passed": 26,
+        "violations": [],
+        "manual": [
+          "color-contrast",
+          "label-content-name-mismatch"
+        ]
+      }
+    ]
+  },
+  "liveInstalledApp": {
+    "release": "63c26ee93e4a2a3fd12abeda298bddc5e61b3f3c",
+    "manifestId": "https://kitaalef.com/",
+    "registration": {
+      "badgeCount": 0,
+      "fileHandlers": []
+    },
+    "pages": [
+      {
+        "name": "installed-pwa-empty-calendar",
+        "url": "https://kitaalef.com/worksheets?band=%D7%91&subject=%D7%9C%D7%95%D7%97+%D7%A9%D7%A0%D7%94",
+        "width": 420,
+        "standalone": true
+      },
+      {
+        "name": "installed-pwa-navigation",
+        "url": "https://kitaalef.com/worksheets?band=%D7%95&subject=%D7%97%D7%A9%D7%91%D7%95%D7%9F+%D7%95%D7%A7%D7%A8%D7%99%D7%90%D7%AA+%D7%A0%D7%AA%D7%95%D7%A0%D7%99%D7%9D",
+        "width": 420,
+        "standalone": true
+      },
+      {
+        "name": "installed-pwa-worksheet",
+        "url": "https://kitaalef.com/worksheets/library-half-symbol",
+        "width": 420,
+        "standalone": true
+      },
+      {
+        "name": "installed-pwa-registration",
+        "url": "https://kitaalef.com/worksheets/library-half-symbol",
+        "width": 420,
+        "standalone": true
+      }
+    ]
+  },
+  "signedChecks": {
+    "anonymousAction": 401,
+    "anonymousFile": 401,
+    "otherAccountFile": 403,
+    "authorizedFile": 200,
+    "cache": "no-store",
+    "pageSize": "A4",
+    "qr": "Both canonical footers decoded on every PDF",
+    "scope": "Four existing Grade 6 control PDFs live, ten Grade 2 calendar PDFs local. No private URLs or account details included."
+  },
+  "deploymentAttempt": {
+    "id": "dep-dcfbmq0u01pc73b65se0",
+    "sha": "464d5ae3736064fc58177429fe6768ddf4e1ad35",
+    "at": "2026-12-13T15:36:09.410289732Z",
+    "status": "build_failed",
+    "message": "==> Build canceled: your workspace has run out of build pipeline minutes for the current billing period."
+  },
+  "recheck": {
+    "at": "2026-12-13T21:25:12.150548+00:00",
+    "release": "63c26ee93e4a2a3fd12abeda298bddc5e61b3f3c",
+    "API_sha256": "8f031f87460dd0a925d14831e3169fdf9ec0889cf051fe5bff9076e51f3e136c",
+    "sitemap_sha256": "e647e01388fa1e8d1399236944b4d6013f2e9812aacea8d14ac787fe27506ea6",
+    "newPageStatus": {
+      "calendar-library": 404,
+      "calendar-art": 404,
+      "calendar-bridges": 404,
+      "calendar-garden": 404,
+      "calendar-post": 404,
+      "calendar-clubs": 404,
+      "calendar-parcels": 404,
+      "calendar-camp": 404,
+      "calendar-bus": 404,
+      "calendar-theatre": 404
+    }
+  },
+  "pendingBatches": {
+    "grade-six-volume-pending": {
+      "distinct": 10,
+      "inCatalogue": 0,
+      "inSitemap": 0,
+      "slugs": [
+        "layered-cube-exhibit",
+        "picnic-drink-station",
+        "missing-box-height",
+        "aquarium-fill-line",
+        "stairs-of-unit-blocks",
+        "orchard-crate-packing",
+        "kiln-clay-cutting",
+        "garden-drip-test",
+        "packing-same-volume",
+        "rain-barrel-transfer"
+      ]
+    },
+    "grade-nine-probability-pending": {
+      "distinct": 10,
+      "inCatalogue": 0,
+      "inSitemap": 0,
+      "slugs": [
+        "studio-light-pairs",
+        "library-display-draw",
+        "rover-distance-draw",
+        "garden-seed-trays",
+        "paired-spinner-sums",
+        "relay-order-lottery",
+        "museum-audio-choices",
+        "tile-bag-protocol",
+        "fairness-of-two-wheels",
+        "weather-station-simulation"
+      ]
+    },
+    "grade-five-map-grid-pending": {
+      "distinct": 10,
+      "inCatalogue": 0,
+      "inSitemap": 0,
+      "slugs": [
+        "grid-harbour-beacons",
+        "grid-orchard-fence",
+        "grid-lake-fold",
+        "grid-park-inset",
+        "grid-river-crossing",
+        "grid-picnic-plots",
+        "grid-bike-meeting",
+        "grid-festival-shift",
+        "grid-trail-scale",
+        "grid-market-detour"
+      ]
+    },
+    "grade-five-timetables-pending": {
+      "distinct": 10,
+      "inCatalogue": 0,
+      "inSitemap": 0,
+      "slugs": [
+        "time-museum-buses",
+        "time-theatre-reset",
+        "time-oven-batches",
+        "time-relay-clock",
+        "time-studio-overlap",
+        "time-water-turns",
+        "time-library-desk",
+        "time-ferry-connection",
+        "time-mobile-library",
+        "time-clock-repair"
+      ]
+    },
+    "grade-six-data-mean-pending": {
+      "distinct": 10,
+      "inCatalogue": 0,
+      "inSitemap": 0,
+      "slugs": [
+        "mean-reading-club",
+        "mean-seed-trays",
+        "mean-missing-walk",
+        "mean-relay-jumps",
+        "mean-scale-check",
+        "mean-archive-boxes",
+        "mean-choir-groups",
+        "mean-weather-log",
+        "mean-parcel-edit",
+        "mean-courtyard"
+      ]
+    },
+    "grade-two-calendar-pending": {
+      "distinct": 10,
+      "inCatalogue": 0,
+      "inSitemap": 0,
+      "slugs": [
+        "calendar-library",
+        "calendar-art",
+        "calendar-bridges",
+        "calendar-garden",
+        "calendar-post",
+        "calendar-clubs",
+        "calendar-parcels",
+        "calendar-camp",
+        "calendar-bus",
+        "calendar-theatre"
+      ]
+    }
+  },
+  "handoffBuild": {
+    "baseRefName": "kitaalef-v2-handoff",
+    "headRefOid": "0763dab32f87bc3f57117d6a74dfa1b91b3515cb",
+    "mergeable": "MERGEABLE",
+    "state": "OPEN",
+    "statusCheckRollup": [
+      {
+        "__typename": "CheckRun",
+        "completedAt": "2026-12-13T21:24:36Z",
+        "conclusion": "SUCCESS",
+        "detailsUrl": "https://github.com/oraskdev/eshkol/actions/runs/49164516871/job/151240809334",
+        "name": "chromium",
+        "startedAt": "2026-12-13T21:12:35Z",
+        "status": "COMPLETED",
+        "workflowName": "Public browsing and installed PWA"
+      }
+    ]
+  },
+  "pending": {
+    "commit": "0763dab32f87bc3f57117d6a74dfa1b91b3515cb",
+    "pullRequest": 500,
+    "handoffCommit": "ae21a16a1dadd184352277502907940ce9692a2f",
+    "acceptedNewOnProduction": 0,
+    "source": "https://www.gov.uk/government/publications/national-curriculum-in-england-mathematics-programmes-of-study/national-curriculum-in-england-mathematics-programmes-of-study",
+    "standard": "Year 2 Measurement, comparing and sequencing intervals of time",
+    "sourceSha256": "1568426914348b586b273f342739b2afc8545597690355bbdf4f9459a88c7002",
+    "localOnlyFilters": {
+      "filters": [
+        {
+          "url": "http://127.0.0.1:3535/worksheets?band=%D7%91&subject=%D7%9C%D7%95%D7%97+%D7%A9%D7%A0%D7%94&level=",
+          "level": "",
+          "slugs": [
+            "calendar-art",
+            "calendar-bridges",
+            "calendar-bus",
+            "calendar-camp",
+            "calendar-clubs",
+            "calendar-garden",
+            "calendar-library",
+            "calendar-parcels",
+            "calendar-post",
+            "calendar-theatre"
+          ],
+          "acceptedSlugs": [
+            "calendar-library",
+            "calendar-art",
+            "calendar-bridges",
+            "calendar-garden",
+            "calendar-post",
+            "calendar-clubs",
+            "calendar-parcels",
+            "calendar-camp",
+            "calendar-bus",
+            "calendar-theatre"
+          ]
+        },
+        {
+          "url": "http://127.0.0.1:3535/worksheets?band=%D7%91&subject=%D7%9C%D7%95%D7%97+%D7%A9%D7%A0%D7%94&level=%D7%91%D7%A1%D7%99%D7%A1",
+          "level": "בסיס",
+          "slugs": [
+            "calendar-art",
+            "calendar-bridges",
+            "calendar-bus",
+            "calendar-camp",
+            "calendar-clubs",
+            "calendar-garden",
+            "calendar-library",
+            "calendar-parcels",
+            "calendar-post",
+            "calendar-theatre"
+          ],
+          "acceptedSlugs": [
+            "calendar-library",
+            "calendar-art",
+            "calendar-bridges",
+            "calendar-garden",
+            "calendar-post",
+            "calendar-clubs",
+            "calendar-parcels",
+            "calendar-camp",
+            "calendar-bus",
+            "calendar-theatre"
+          ]
+        },
+        {
+          "url": "http://127.0.0.1:3535/worksheets?band=%D7%91&subject=%D7%9C%D7%95%D7%97+%D7%A9%D7%A0%D7%94&level=%D7%91%D7%99%D7%A0%D7%99%D7%99%D7%9D",
+          "level": "ביניים",
+          "slugs": [
+            "calendar-art",
+            "calendar-bridges",
+            "calendar-bus",
+            "calendar-camp",
+            "calendar-clubs",
+            "calendar-garden",
+            "calendar-library",
+            "calendar-parcels",
+            "calendar-post",
+            "calendar-theatre"
+          ],
+          "acceptedSlugs": [
+            "calendar-library",
+            "calendar-art",
+            "calendar-bridges",
+            "calendar-garden",
+            "calendar-post",
+            "calendar-clubs",
+            "calendar-parcels",
+            "calendar-camp",
+            "calendar-bus",
+            "calendar-theatre"
+          ]
+        },
+        {
+          "url": "http://127.0.0.1:3535/worksheets?band=%D7%91&subject=%D7%9C%D7%95%D7%97+%D7%A9%D7%A0%D7%94&level=%D7%99%D7%99%D7%A9%D7%95%D7%9D",
+          "level": "יישום",
+          "slugs": [
+            "calendar-art",
+            "calendar-bridges",
+            "calendar-bus",
+            "calendar-camp",
+            "calendar-clubs",
+            "calendar-garden",
+            "calendar-library",
+            "calendar-parcels",
+            "calendar-post",
+            "calendar-theatre"
+          ],
+          "acceptedSlugs": [
+            "calendar-library",
+            "calendar-art",
+            "calendar-bridges",
+            "calendar-garden",
+            "calendar-post",
+            "calendar-clubs",
+            "calendar-parcels",
+            "calendar-camp",
+            "calendar-bus",
+            "calendar-theatre"
+          ]
+        },
+        {
+          "url": "http://127.0.0.1:3535/worksheets?band=%D7%91&subject=%D7%9C%D7%95%D7%97+%D7%A9%D7%A0%D7%94&level=%D7%94%D7%A2%D7%9E%D7%A7%D7%94",
+          "level": "העמקה",
+          "slugs": [
+            "calendar-art",
+            "calendar-bridges",
+            "calendar-bus",
+            "calendar-camp",
+            "calendar-clubs",
+            "calendar-garden",
+            "calendar-library",
+            "calendar-parcels",
+            "calendar-post",
+            "calendar-theatre"
+          ],
+          "acceptedSlugs": [
+            "calendar-library",
+            "calendar-art",
+            "calendar-bridges",
+            "calendar-garden",
+            "calendar-post",
+            "calendar-clubs",
+            "calendar-parcels",
+            "calendar-camp",
+            "calendar-bus",
+            "calendar-theatre"
+          ]
+        }
+      ],
+      "lesson": "http://127.0.0.1:3535/learn/days-between-dates",
+      "linksFromLesson": [
+        "calendar-library",
+        "calendar-art",
+        "calendar-bridges",
+        "calendar-garden",
+        "calendar-post",
+        "calendar-clubs",
+        "calendar-parcels",
+        "calendar-camp",
+        "calendar-bus",
+        "calendar-theatre"
+      ]
+    },
+    "localOnlyPrintChecks": [
+      {
+        "slug": "calendar-library",
+        "tasks": 4,
+        "pages": 2,
+        "qr": [
+          {
+            "page": 1,
+            "url": "https://kitaalef.com/worksheets/calendar-library"
+          },
+          {
+            "page": 2,
+            "url": "https://kitaalef.com/worksheets/calendar-library"
+          }
+        ],
+        "signedContentHash": "fb7a11d9e9e1cd6a5cf16dc2e9666242605418d595fe769ecebb8d4abf135d50",
+        "previewHash": "e50dfb31629b41c427706812107f51bb72d05d7510a82af4e8b79e543c2200d5",
+        "bodyPixelDifference": 0.81,
+        "watermarks": 2
+      },
+      {
+        "slug": "calendar-art",
+        "tasks": 4,
+        "pages": 2,
+        "qr": [
+          {
+            "page": 1,
+            "url": "https://kitaalef.com/worksheets/calendar-art"
+          },
+          {
+            "page": 2,
+            "url": "https://kitaalef.com/worksheets/calendar-art"
+          }
+        ],
+        "signedContentHash": "0ff46bf41c0e446b8d1f75b52ad684536b2a849cd6c4dd05e68fafe75a7b3075",
+        "previewHash": "21197b6c90b6a4f5d2327805fb0abf8a84eee0115ba55682ab02e6244fb8b9f1",
+        "bodyPixelDifference": 0.831,
+        "watermarks": 2
+      },
+      {
+        "slug": "calendar-bridges",
+        "tasks": 4,
+        "pages": 2,
+        "qr": [
+          {
+            "page": 1,
+            "url": "https://kitaalef.com/worksheets/calendar-bridges"
+          },
+          {
+            "page": 2,
+            "url": "https://kitaalef.com/worksheets/calendar-bridges"
+          }
+        ],
+        "signedContentHash": "dcd64e1dbe01d2c4b0e44939d95f4e4fc093fa22c9c989062cb0d740bd78683d",
+        "previewHash": "f29ac84a844780b62ac0f1c13e4f4f8bdc358cfc811ccc8fab6b08ef36fd3db1",
+        "bodyPixelDifference": 0.823,
+        "watermarks": 2
+      },
+      {
+        "slug": "calendar-garden",
+        "tasks": 4,
+        "pages": 2,
+        "qr": [
+          {
+            "page": 1,
+            "url": "https://kitaalef.com/worksheets/calendar-garden"
+          },
+          {
+            "page": 2,
+            "url": "https://kitaalef.com/worksheets/calendar-garden"
+          }
+        ],
+        "signedContentHash": "bada213aed39c38e61fa562d9a413f4d43f17fb8548587f5054c74a2db0eddfb",
+        "previewHash": "613e62d94750fa02182704dbff774c8e758c17ffde542aaa6b84d58fb2709350",
+        "bodyPixelDifference": 0.768,
+        "watermarks": 2
+      },
+      {
+        "slug": "calendar-post",
+        "tasks": 4,
+        "pages": 2,
+        "qr": [
+          {
+            "page": 1,
+            "url": "https://kitaalef.com/worksheets/calendar-post"
+          },
+          {
+            "page": 2,
+            "url": "https://kitaalef.com/worksheets/calendar-post"
+          }
+        ],
+        "signedContentHash": "abb7f7dba82cf3cf7ea9e27a82d815c20d23bfebb302bfa4dfde2d0501485a4d",
+        "previewHash": "6ddbc3eaf362a482a3e4fb8a2d9dbc9876083f3a789668ec6a98aeae7e22ef77",
+        "bodyPixelDifference": 0.849,
+        "watermarks": 2
+      },
+      {
+        "slug": "calendar-clubs",
+        "tasks": 4,
+        "pages": 2,
+        "qr": [
+          {
+            "page": 1,
+            "url": "https://kitaalef.com/worksheets/calendar-clubs"
+          },
+          {
+            "page": 2,
+            "url": "https://kitaalef.com/worksheets/calendar-clubs"
+          }
+        ],
+        "signedContentHash": "9eb01f8059ced2ad884d37b37f49c9397c45a557a7b8bad0cc5cdef8436e2023",
+        "previewHash": "64122cfdf8efb53031cdd3dac6f7a03262fcf24ef5163eea2eb564cd4fe1c1fc",
+        "bodyPixelDifference": 0.883,
+        "watermarks": 2
+      },
+      {
+        "slug": "calendar-parcels",
+        "tasks": 4,
+        "pages": 2,
+        "qr": [
+          {
+            "page": 1,
+            "url": "https://kitaalef.com/worksheets/calendar-parcels"
+          },
+          {
+            "page": 2,
+            "url": "https://kitaalef.com/worksheets/calendar-parcels"
+          }
+        ],
+        "signedContentHash": "02d15f1816ef6985db6b0b70ba601ea91a9f2767cfaddd58c5aa090200e57909",
+        "previewHash": "de4048bcf11a0e308244f0cb7d767896337bb3f5265a2458ce22611f1db9bf5d",
+        "bodyPixelDifference": 0.868,
+        "watermarks": 2
+      },
+      {
+        "slug": "calendar-camp",
+        "tasks": 4,
+        "pages": 2,
+        "qr": [
+          {
+            "page": 1,
+            "url": "https://kitaalef.com/worksheets/calendar-camp"
+          },
+          {
+            "page": 2,
+            "url": "https://kitaalef.com/worksheets/calendar-camp"
+          }
+        ],
+        "signedContentHash": "327635865be05b425253406757be59d4220c66ca210931fc367cd43ca324c6a4",
+        "previewHash": "47c1089aacddc8d97161e1326477fc7b33801ca93ef54b78e9924b28da8b2482",
+        "bodyPixelDifference": 0.836,
+        "watermarks": 2
+      },
+      {
+        "slug": "calendar-bus",
+        "tasks": 4,
+        "pages": 2,
+        "qr": [
+          {
+            "page": 1,
+            "url": "https://kitaalef.com/worksheets/calendar-bus"
+          },
+          {
+            "page": 2,
+            "url": "https://kitaalef.com/worksheets/calendar-bus"
+          }
+        ],
+        "signedContentHash": "070d7f667fefffea6dffeb1f4880df286fae87fe52f1fd7eb05cfa8c180cab3c",
+        "previewHash": "0c3b213853e31d69a0def84e997e8c6bb387857c89ce8a19ea8ee7547d468bfe",
+        "bodyPixelDifference": 0.913,
+        "watermarks": 2
+      },
+      {
+        "slug": "calendar-theatre",
+        "tasks": 4,
+        "pages": 2,
+        "qr": [
+          {
+            "page": 1,
+            "url": "https://kitaalef.com/worksheets/calendar-theatre"
+          },
+          {
+            "page": 2,
+            "url": "https://kitaalef.com/worksheets/calendar-theatre"
+          }
+        ],
+        "signedContentHash": "e59e3d669a8404fd7f7cc075e795784e029a075f77c21c457ce0288356bcc9fc",
+        "previewHash": "e5c93ebc0313b5f22e6a0fc01187a5a577a84021a4f582d1947fca3d150dbd92",
+        "bodyPixelDifference": 0.892,
+        "watermarks": 2
+      }
+    ],
+    "localOnlySitemap": {
+      "canonicals": [
+        "https://kitaalef.com/worksheets/calendar-library",
+        "https://kitaalef.com/worksheets/calendar-art",
+        "https://kitaalef.com/worksheets/calendar-bridges",
+        "https://kitaalef.com/worksheets/calendar-garden",
+        "https://kitaalef.com/worksheets/calendar-post",
+        "https://kitaalef.com/worksheets/calendar-clubs",
+        "https://kitaalef.com/worksheets/calendar-parcels",
+        "https://kitaalef.com/worksheets/calendar-camp",
+        "https://kitaalef.com/worksheets/calendar-bus",
+        "https://kitaalef.com/worksheets/calendar-theatre"
+      ],
+      "lesson": "https://kitaalef.com/learn/days-between-dates",
+      "indexingConfirmed": false,
+      "eligibilityPolicy": "age-matched-source-v1"
+    },
+    "localOnlyTables": {
+      "calendar-library": {
+        "caption": "לוח לתרגול · מתי מחזירים את הספר?",
+        "headers": [
+          "ספר",
+          "השאלה",
+          "החזרה"
+        ],
+        "rows": [
+          [
+            "ים",
+            "2",
+            "9"
+          ],
+          [
+            "ירח",
+            "4",
+            "8"
+          ],
+          [
+            "יער",
+            "7",
+            "12"
+          ]
+        ]
+      },
+      "calendar-art": {
+        "caption": "לוח לתרגול · חלון התערוכה",
+        "headers": [
+          "עבודה",
+          "התחלה",
+          "סיום"
+        ],
+        "rows": [
+          [
+            "ציור",
+            "3",
+            "6"
+          ],
+          [
+            "פסל",
+            "6",
+            "8"
+          ],
+          [
+            "צילום",
+            "10",
+            "14"
+          ]
+        ]
+      },
+      "calendar-bridges": {
+        "caption": "לוח לתרגול · הגשר בין שני חודשים",
+        "headers": [
+          "אירוע",
+          "חודש",
+          "תאריך בחודש"
+        ],
+        "rows": [
+          [
+            "יציאה",
+            "אפריל",
+            "28"
+          ],
+          [
+            "ביקור במערה",
+            "אפריל",
+            "30"
+          ],
+          [
+            "חזרה",
+            "מאי",
+            "3"
+          ]
+        ]
+      },
+      "calendar-garden": {
+        "caption": "לוח לתרגול · תורנות בגינה",
+        "headers": [
+          "צוות",
+          "פעם ראשונה",
+          "פעם שנייה"
+        ],
+        "rows": [
+          [
+            "נענע",
+            "2",
+            "5"
+          ],
+          [
+            "ורד",
+            "3",
+            "7"
+          ],
+          [
+            "זית",
+            "4",
+            "6"
+          ]
+        ]
+      },
+      "calendar-post": {
+        "caption": "לוח לתרגול · דואר בדרך",
+        "headers": [
+          "גלויה",
+          "יום משלוח",
+          "ימים בדרך"
+        ],
+        "rows": [
+          [
+            "סירה",
+            "5",
+            "4"
+          ],
+          [
+            "פרח",
+            "7",
+            "1"
+          ],
+          [
+            "בלון",
+            "4",
+            "5"
+          ]
+        ]
+      },
+      "calendar-clubs": {
+        "caption": "לוח לתרגול · חוגים לאורך השבוע",
+        "headers": [
+          "חוג",
+          "יום בשבוע",
+          "תאריך"
+        ],
+        "rows": [
+          [
+            "נגינה",
+            "ראשון",
+            "5"
+          ],
+          [
+            "ציור",
+            "שלישי",
+            "7"
+          ],
+          [
+            "ריקוד",
+            "חמישי",
+            "9"
+          ]
+        ]
+      },
+      "calendar-parcels": {
+        "caption": "לוח לתרגול · מכינים חבילות לחג",
+        "headers": [
+          "חבילה",
+          "תאריך מסירה",
+          "ימי הכנה"
+        ],
+        "rows": [
+          [
+            "כחולה",
+            "12",
+            "2"
+          ],
+          [
+            "ירוקה",
+            "14",
+            "5"
+          ],
+          [
+            "צהובה",
+            "11",
+            "1"
+          ]
+        ]
+      },
+      "calendar-camp": {
+        "caption": "לוח לתרגול · יומן המחנה",
+        "headers": [
+          "אירוע",
+          "תאריך",
+          "ימים מהפתיחה"
+        ],
+        "rows": [
+          [
+            "פתיחה",
+            "8",
+            "0"
+          ],
+          [
+            "טיול",
+            "?",
+            "3"
+          ],
+          [
+            "מסיבה",
+            "15",
+            "?"
+          ]
+        ]
+      },
+      "calendar-bus": {
+        "caption": "לוח לתרגול · ביקור הספרייה הניידת",
+        "headers": [
+          "תחנה",
+          "ביקור ראשון",
+          "ביקור שני"
+        ],
+        "rows": [
+          [
+            "כיכר",
+            "8",
+            "15"
+          ],
+          [
+            "פארק",
+            "11",
+            "18"
+          ],
+          [
+            "מתנ״ס",
+            "9",
+            "13"
+          ]
+        ]
+      },
+      "calendar-theatre": {
+        "caption": "לוח לתרגול · מה נשאר עד ההצגה?",
+        "headers": [
+          "פתק",
+          "תאריך",
+          "ימים שנכתבו"
+        ],
+        "rows": [
+          [
+            "אדום",
+            "12",
+            "8"
+          ],
+          [
+            "כחול",
+            "15",
+            "6"
+          ],
+          [
+            "לבן",
+            "18",
+            "2"
+          ]
+        ]
+      }
+    },
+    "localOnlyPreviewQR": [
+      {
+        "slug": "calendar-library",
+        "dimensions": [
+          839,
+          1186
+        ],
+        "previewURL": "https://kitaalef.com/worksheets/calendar-library"
+      },
+      {
+        "slug": "calendar-art",
+        "dimensions": [
+          839,
+          1186
+        ],
+        "previewURL": "https://kitaalef.com/worksheets/calendar-art"
+      },
+      {
+        "slug": "calendar-bridges",
+        "dimensions": [
+          839,
+          1186
+        ],
+        "previewURL": "https://kitaalef.com/worksheets/calendar-bridges"
+      },
+      {
+        "slug": "calendar-garden",
+        "dimensions": [
+          839,
+          1186
+        ],
+        "previewURL": "https://kitaalef.com/worksheets/calendar-garden"
+      },
+      {
+        "slug": "calendar-post",
+        "dimensions": [
+          839,
+          1186
+        ],
+        "previewURL": "https://kitaalef.com/worksheets/calendar-post"
+      },
+      {
+        "slug": "calendar-clubs",
+        "dimensions": [
+          839,
+          1186
+        ],
+        "previewURL": "https://kitaalef.com/worksheets/calendar-clubs"
+      },
+      {
+        "slug": "calendar-parcels",
+        "dimensions": [
+          839,
+          1186
+        ],
+        "previewURL": "https://kitaalef.com/worksheets/calendar-parcels"
+      },
+      {
+        "slug": "calendar-camp",
+        "dimensions": [
+          839,
+          1186
+        ],
+        "previewURL": "https://kitaalef.com/worksheets/calendar-camp"
+      },
+      {
+        "slug": "calendar-bus",
+        "dimensions": [
+          839,
+          1186
+        ],
+        "previewURL": "https://kitaalef.com/worksheets/calendar-bus"
+      },
+      {
+        "slug": "calendar-theatre",
+        "dimensions": [
+          839,
+          1186
+        ],
+        "previewURL": "https://kitaalef.com/worksheets/calendar-theatre"
+      }
+    ],
+    "localOnlyAccess": [
+      {
+        "slug": "calendar-library",
+        "guest": 401,
+        "other": 403,
+        "owner": 200
+      },
+      {
+        "slug": "calendar-art",
+        "guest": 401,
+        "other": 403,
+        "owner": 200
+      },
+      {
+        "slug": "calendar-bridges",
+        "guest": 401,
+        "other": 403,
+        "owner": 200
+      },
+      {
+        "slug": "calendar-garden",
+        "guest": 401,
+        "other": 403,
+        "owner": 200
+      },
+      {
+        "slug": "calendar-post",
+        "guest": 401,
+        "other": 403,
+        "owner": 200
+      },
+      {
+        "slug": "calendar-clubs",
+        "guest": 401,
+        "other": 403,
+        "owner": 200
+      },
+      {
+        "slug": "calendar-parcels",
+        "guest": 401,
+        "other": 403,
+        "owner": 200
+      },
+      {
+        "slug": "calendar-camp",
+        "guest": 401,
+        "other": 403,
+        "owner": 200
+      },
+      {
+        "slug": "calendar-bus",
+        "guest": 401,
+        "other": 403,
+        "owner": 200
+      },
+      {
+        "slug": "calendar-theatre",
+        "guest": 401,
+        "other": 403,
+        "owner": 200
+      }
+    ],
+    "localOnlyBrowser": {
+      "rows": [
+        {
+          "width": 320,
+          "rtl": true,
+          "card": true,
+          "detail": true,
+          "keyboardZoomFocus": true,
+          "saveGated": true,
+          "retryTested": true
+        },
+        {
+          "width": 390,
+          "rtl": true,
+          "card": true,
+          "detail": true,
+          "keyboardZoomFocus": true,
+          "saveGated": true,
+          "retryTested": false
+        },
+        {
+          "width": 430,
+          "rtl": true,
+          "card": true,
+          "detail": true,
+          "keyboardZoomFocus": true,
+          "saveGated": true,
+          "retryTested": false
+        },
+        {
+          "width": 768,
+          "rtl": true,
+          "card": true,
+          "detail": true,
+          "keyboardZoomFocus": true,
+          "saveGated": true,
+          "retryTested": false
+        },
+        {
+          "width": 1440,
+          "rtl": true,
+          "card": true,
+          "detail": true,
+          "keyboardZoomFocus": true,
+          "saveGated": true,
+          "retryTested": false
+        }
+      ],
+      "axe": [
+        {
+          "url": "http://127.0.0.1:3535/worksheets?band=%D7%91&subject=%D7%9C%D7%95%D7%97+%D7%A9%D7%A0%D7%94",
+          "passed": 26,
+          "violations": [],
+          "manual": [
+            "color-contrast",
+            "label-content-name-mismatch"
+          ]
+        },
+        {
+          "url": "http://127.0.0.1:3535/worksheets/calendar-library",
+          "passed": 28,
+          "violations": [],
+          "manual": [
+            "color-contrast",
+            "label-content-name-mismatch"
+          ]
+        },
+        {
+          "url": "http://127.0.0.1:3535/learn/days-between-dates",
+          "passed": 26,
+          "violations": [],
+          "manual": [
+            "color-contrast",
+            "label-content-name-mismatch"
+          ]
+        }
+      ]
+    },
+    "localOnlyMobile": [
+      {
+        "slug": "calendar-library",
+        "keyboardZoomAndFocus": true,
+        "title": "מתי מחזירים את הספר?",
+        "width": 320,
+        "alt": "העמוד הראשון של מתי מחזירים את הספר? עם סימן המים של KitaAlef",
+        "violations": [],
+        "manual": [
+          "color-contrast",
+          "label-content-name-mismatch"
+        ]
+      },
+      {
+        "slug": "calendar-art",
+        "keyboardZoomAndFocus": true,
+        "title": "חלון התערוכה",
+        "width": 320,
+        "alt": "העמוד הראשון של חלון התערוכה עם סימן המים של KitaAlef",
+        "violations": [],
+        "manual": [
+          "color-contrast",
+          "label-content-name-mismatch"
+        ]
+      },
+      {
+        "slug": "calendar-bridges",
+        "keyboardZoomAndFocus": true,
+        "title": "הגשר בין שני חודשים",
+        "width": 320,
+        "alt": "העמוד הראשון של הגשר בין שני חודשים עם סימן המים של KitaAlef",
+        "violations": [],
+        "manual": [
+          "color-contrast",
+          "label-content-name-mismatch"
+        ]
+      },
+      {
+        "slug": "calendar-garden",
+        "keyboardZoomAndFocus": true,
+        "title": "תורנות בגינה",
+        "width": 320,
+        "alt": "העמוד הראשון של תורנות בגינה עם סימן המים של KitaAlef",
+        "violations": [],
+        "manual": [
+          "color-contrast",
+          "label-content-name-mismatch"
+        ]
+      },
+      {
+        "slug": "calendar-post",
+        "keyboardZoomAndFocus": true,
+        "title": "דואר בדרך",
+        "width": 320,
+        "alt": "העמוד הראשון של דואר בדרך עם סימן המים של KitaAlef",
+        "violations": [],
+        "manual": [
+          "color-contrast",
+          "label-content-name-mismatch"
+        ]
+      },
+      {
+        "slug": "calendar-clubs",
+        "keyboardZoomAndFocus": true,
+        "title": "חוגים לאורך השבוע",
+        "width": 320,
+        "alt": "העמוד הראשון של חוגים לאורך השבוע עם סימן המים של KitaAlef",
+        "violations": [],
+        "manual": [
+          "color-contrast",
+          "label-content-name-mismatch"
+        ]
+      },
+      {
+        "slug": "calendar-parcels",
+        "keyboardZoomAndFocus": true,
+        "title": "מכינים חבילות לחג",
+        "width": 320,
+        "alt": "העמוד הראשון של מכינים חבילות לחג עם סימן המים של KitaAlef",
+        "violations": [],
+        "manual": [
+          "color-contrast",
+          "label-content-name-mismatch"
+        ]
+      },
+      {
+        "slug": "calendar-camp",
+        "keyboardZoomAndFocus": true,
+        "title": "יומן המחנה",
+        "width": 320,
+        "alt": "העמוד הראשון של יומן המחנה עם סימן המים של KitaAlef",
+        "violations": [],
+        "manual": [
+          "color-contrast",
+          "label-content-name-mismatch"
+        ]
+      },
+      {
+        "slug": "calendar-bus",
+        "keyboardZoomAndFocus": true,
+        "title": "ביקור הספרייה הניידת",
+        "width": 320,
+        "alt": "העמוד הראשון של ביקור הספרייה הניידת עם סימן המים של KitaAlef",
+        "violations": [],
+        "manual": [
+          "color-contrast",
+          "label-content-name-mismatch"
+        ]
+      },
+      {
+        "slug": "calendar-theatre",
+        "keyboardZoomAndFocus": true,
+        "title": "מה נשאר עד ההצגה?",
+        "width": 320,
+        "alt": "העמוד הראשון של מה נשאר עד ההצגה? עם סימן המים של KitaAlef",
+        "violations": [],
+        "manual": [
+          "color-contrast",
+          "label-content-name-mismatch"
+        ]
+      }
+    ],
+    "localOnlyContrast": {
+      "elements": 34,
+      "lowestRatio": 5.46,
+      "scope": "Library at 320px"
+    },
+    "localOnlyInstalledApp": {
+      "manifestId": "http://127.0.0.1:3535/",
+      "registration": {
+        "badgeCount": 0,
+        "fileHandlers": []
+      },
+      "pages": [
+        {
+          "name": "installed-pwa-navigation",
+          "url": "http://127.0.0.1:3535/worksheets?band=%D7%91&subject=%D7%9C%D7%95%D7%97+%D7%A9%D7%A0%D7%94",
+          "width": 420,
+          "standalone": true
+        },
+        {
+          "name": "installed-pwa-worksheet",
+          "url": "http://127.0.0.1:3535/worksheets/calendar-library",
+          "width": 420,
+          "standalone": true
+        },
+        {
+          "name": "installed-pwa-registration",
+          "url": "http://127.0.0.1:3535/worksheets/calendar-library",
+          "width": 420,
+          "standalone": true
+        }
+      ]
+    },
+    "productionModeLocalBuild": "next build passed. Ten files separately rendered by the production print pipeline.",
+    "tests": 1353,
+    "typecheck": "pass",
+    "notice": "The isolated test database excludes additional editorial material. National counts use only production."
+  },
+  "blocker": "Render canceled the previous deployment because included build minutes were exhausted. Full acceptance requires a new release."
+}
