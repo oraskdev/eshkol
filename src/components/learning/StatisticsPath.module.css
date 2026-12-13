@@ -1,0 +1,11 @@
+.path { margin-block:1.3rem; padding:1rem; border-radius:1rem; background:#f0f8f6; border:1px solid #abcec6; color:#153858; overflow-wrap:anywhere; text-align:start }
+.path strong { color:#005d53 }
+.path p { margin-block:.45rem; color:inherit }
+.path a,.path summary,.path span { padding-block:.65rem; line-height:1.55; min-height:44px }
+.path a,.path span { display:block }
+.path a { color:#164975; text-decoration:underline; text-underline-offset:.18em }
+.path summary { cursor:pointer; font-weight:700 }
+.path ol { padding-inline-start:1.5rem; margin:0 }
+.path li { border-top:1px solid #cadfda }
+.path span { font-weight:700 }
+.path :focus-visible { outline:3px solid #884499; outline-offset:2px }
