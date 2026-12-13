@@ -1,0 +1,6 @@
+.paper, .bar { border:2px solid #143456; background:white; margin:.35rem auto; direction:ltr }
+.paper { max-width:24rem; aspect-ratio:3/2; display:grid; place-items:center }
+.paper div { aspect-ratio:3/2; background:radial-gradient(circle at 75% 27%,#ffdb75 0 9%,transparent 9.5%),linear-gradient(150deg,transparent 55%,#00625c 55.5%),linear-gradient(32deg,#143456 44%,#98d7ed 44.5%) }
+.bar { height:1.65rem; position:relative }
+.bar div { height:100%; background:#00625c }
+.bar::after { content:""; position:absolute; left:30%; top:-.35rem; bottom:-.35rem; width:3px; transform:translateX(-50%); background:#823907; box-shadow:0 0 0 2px white }

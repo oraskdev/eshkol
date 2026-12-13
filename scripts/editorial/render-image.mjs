@@ -2,8 +2,8 @@
 // returned to the OS when it exits; the shared 512 MB container cannot absorb that growth.
 // Modes (all output under STORAGE_DIR, JSON on stdout):
 //   master <input-file> <channel> <slug>   -> 1600x900 WebP master + every served crop
-//   crops  <master-key> <slug> <version>   -> every served crop of an existing master
-//   cover  <slug> <category>               -> every served crop of the per-story fallback cover
+//   crops  <master-key> <slug> <version> [ratio] -> requested or all crops of an existing master
+//   cover  <slug> <category> [ratio] -> requested or all crops of the per-story fallback cover
 import { createHash } from "node:crypto";
 import { mkdir, readFile, rename, rm, writeFile } from "node:fs/promises";
 import path from "node:path";
@@ -73,15 +73,21 @@ async function watermark(image, w, h) {
     { input: logo, left: margin + pad, top: h - margin - bh + pad },
   ]);
 }
-async function crops(master, slug, tag) {
-  for (const [ratio, [w, h]] of Object.entries(RATIOS)) {
+function variants(ratio) {
+  if (ratio === undefined) return Object.entries(RATIOS);
+  if (!Object.hasOwn(RATIOS, ratio)) throw new Error("unknown image ratio");
+  return [[ratio, RATIOS[ratio]]];
+}
+
+async function crops(master, slug, tag, requested) {
+  for (const [ratio, [w, h]] of variants(requested)) {
     const fitted = await sharp(master).resize(w, h, { fit: "cover", position: sharp.strategy.attention }).toBuffer();
     const crop = await (await watermark(fitted, w, h)).webp({ quality: 80 }).toBuffer();
     await put("editorial-crops/" + slug + "/" + ratio + "-" + tag + ".webp", crop);
   }
 }
 // Section artwork with a slug-derived hue, mirror and crop: unique per story until it is illustrated.
-async function cover(slug, category) {
+async function cover(slug, category, requested) {
   const file = path.join(process.cwd(), "public/editorial", (CATEGORIES.has(category) ? category : "enrichment") + ".webp");
   const hash = createHash("sha256").update(slug).digest();
   let img = sharp(await readFile(file)).modulate({ hue: (hash[0] % 70) - 35, saturation: 0.9 + (hash[1] % 30) / 100 });
@@ -89,14 +95,14 @@ async function cover(slug, category) {
   const base = await img.resize(1400, 735, { fit: "cover" }).toBuffer();
   const dx = hash[3] % 120, dy = hash[4] % 60;
   const art = await sharp(base).extract({ left: dx, top: dy, width: 1280, height: 675 }).toBuffer();
-  for (const [ratio, [w, h]] of Object.entries(RATIOS)) {
+  for (const [ratio, [w, h]] of variants(requested)) {
     const fitted = await sharp(art).resize(w, h, { fit: "cover", position: "centre" }).toBuffer();
     const out = await (await watermark(fitted, w, h)).webp({ quality: 80 }).toBuffer();
     await put("editorial-crops/" + slug + "/" + ratio + "-" + COVER_REVISION + ".webp", out);
   }
 }
 
-const [mode, a, b, c] = process.argv.slice(2);
+const [mode, a, b, c, ratio] = process.argv.slice(2);
 try {
   if (mode === "master" && a && /^(news|magazine)$/.test(b ?? "") && SLUG.test(c ?? "")) {
     const master = await sharp(await readFile(a)).resize(1600, 900, { fit: "cover" }).webp({ quality: 82 }).toBuffer();
@@ -106,10 +112,10 @@ try {
     await crops(master, c, version + "-" + WATERMARK_REVISION);
     process.stdout.write(JSON.stringify({ path: key, version }));
   } else if (mode === "crops" && a && SLUG.test(b ?? "") && /^[a-f0-9]{12}$/.test(c ?? "")) {
-    await crops(await readFile(resolveKey(a)), b, c + "-" + WATERMARK_REVISION);
+    await crops(await readFile(resolveKey(a)), b, c + "-" + WATERMARK_REVISION, ratio);
     process.stdout.write("{}");
   } else if (mode === "cover" && SLUG.test(a ?? "") && /^[a-z]{1,30}$/.test(b ?? "")) {
-    await cover(a, b);
+    await cover(a, b, c);
     process.stdout.write("{}");
   } else {
     console.error("render-image: bad arguments");
