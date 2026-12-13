@@ -1,7 +1,7 @@
 {
   "specification": "Master Completion, Growth Intelligence & Autonomous Operations, sections 1–26",
-  "verifiedAt": "2026-12-13T01:25:08.420Z",
-  "verifiedRelease": "27b84edbd37f9cd4ebff14539d0697902d3ed735",
+  "verifiedAt": "2026-12-13T02:28:28.916Z",
+  "verifiedRelease": "d456e8662aff5975d393766e2a9b10e4a2f7cbd0",
   "worksheetsAutomation": "Automation_e58f29f628588191a7618304ed85e1d5",
   "growthAutomation": "Automation_129a876ce01081918ed3114a92204970",
   "terms": "Coverage pairs without age-matched primary evidence are tracked separately. Public URLs, distinct worked prompts, explanation sections, computer capabilities and provider index membership are different measurements.",
@@ -138,13 +138,13 @@
       "requirement": "Educational library",
       "target": "See numerical targets",
       "verifiedProductionCount": null,
-      "remaining": "47,423 worked exercises remain against the 50,000 target.",
-      "qualityVerification": "Two new middle-school lessons with 24 worked tasks. Independent absolute deviation and common spread checks passed. Both protected prints, all 16 footers and both quizzes passed.",
+      "remaining": "47,387 worked exercises remain against the 50,000 target.",
+      "qualityVerification": "Three existing middle-school statistics lessons gained 36 problems. Independent calculations, three protected PDFs, 24 QR footers and three live quizzes passed.",
       "dependencies": "Curriculum, sources and editorial proof",
       "status": "in_progress",
-      "productionEvidence": "content/completion/statistics-path-live.json",
+      "productionEvidence": "content/completion/frequency-recovery-live.json",
       "nextAction": "Continue adding original practice to existing lessons with a documented learning gap. Check each numerical result independently and verify the signed print output.",
-      "lastCheckedAt": "2026-12-13T01:25:08.420Z",
+      "lastCheckedAt": "2026-12-13T02:28:28.916Z",
       "clockReadingEvidence": "content/completion/clock-reading-live.json",
       "lengthExplorerEvidence": "content/completion/length-explorer-live.json",
       "massVolumeLabEvidence": "content/completion/mass-volume-lab-live.json",
@@ -172,8 +172,8 @@
       "status": "in_progress",
       "productionEvidence": "content/completion/preschool-geometry-34-live.json",
       "nextAction": "Continue exact age/subject batches through hourly worksheet track.",
-      "lastCheckedAt": "2026-12-13T01:25:08.420Z",
-      "inventoryEvidence": "content/completion/statistics-path-live.json",
+      "lastCheckedAt": "2026-12-13T02:28:28.916Z",
+      "inventoryEvidence": "content/completion/frequency-recovery-live.json",
       "preschoolAudit": {
         "evidence": "content/completion/campus-planning-live.json",
         "decision": "Retain the service denominator. Require cohort evidence for general preschool entries before acceptance.",
@@ -314,11 +314,11 @@
       "status": "in_progress",
       "productionEvidence": "https://kitaalef.com/api/editorial/progress",
       "nextAction": "Review provider opportunity data when accessible and preserve canonical intent.",
-      "lastCheckedAt": "2026-12-13T01:25:08.420Z",
+      "lastCheckedAt": "2026-12-13T02:28:28.916Z",
       "lessonNavigationEvidence": "content/completion/sorting-links-live.json",
       "lessonNavigationCheck": "Matched by age, subject and language. Verified canonical links on ten live pages. Ranking and traffic outcomes remain unconfirmed.",
       "lastLessonCheck": "2026-12-12T14:28:51.605237+00:00",
-      "statisticsPathEvidence": "content/completion/statistics-path-live.json",
+      "statisticsPathEvidence": "content/completion/frequency-recovery-live.json",
       "statisticsPathChecks": "Seven linked lesson pages and the library entry checked in rendered HTML. Search indexing and audience outcomes unconfirmed."
     },
     {
@@ -366,9 +366,9 @@
       "status": "in_progress",
       "productionEvidence": "https://kitaalef.com/api/editorial/progress",
       "nextAction": "Recheck accessibility, installed mode, offline boundaries and recovery flows.",
-      "lastCheckedAt": "2026-12-12T23:23:58.078Z",
-      "recoveryEvidence": "content/completion/retry-percent-live.json",
-      "recoveryChecks": "Same-origin public homepage and lesson gateway recovery exercised in Chromium with the deployed worker. Live registration and offline navigation tested. No automatic retry or private route caching."
+      "lastCheckedAt": "2026-12-13T02:28:28.916Z",
+      "recoveryEvidence": "content/completion/frequency-recovery-live.json",
+      "recoveryChecks": "Installed worker served offline navigation and returned online. Isolated replay of production worker preserved gateway status and filtered library URLs. Uncontrolled first visits remain exposed during restarts."
     },
     {
       "section": "21",
@@ -484,9 +484,9 @@
       "qualityVerification": "Resource-level acceptance receipts and live catalogue; further review tracked separately",
       "dependencies": "Verified educational resources",
       "status": "met",
-      "productionEvidence": "content/completion/statistics-path-live.json",
+      "productionEvidence": "content/completion/frequency-recovery-live.json",
       "nextAction": "Verify current production and complete remaining educational scope",
-      "lastCheckedAt": "2026-12-13T01:25:08.420Z"
+      "lastCheckedAt": "2026-12-13T02:28:28.916Z"
     },
     "lessons": {
       "target": 2000,
@@ -495,9 +495,9 @@
       "qualityVerification": "Resource-level acceptance receipts and live catalogue; further review tracked separately",
       "dependencies": "Verified educational resources",
       "status": "met",
-      "productionEvidence": "content/completion/statistics-path-live.json",
+      "productionEvidence": "content/completion/frequency-recovery-live.json",
       "nextAction": "Verify current production and complete remaining educational scope",
-      "lastCheckedAt": "2026-12-13T01:25:08.420Z"
+      "lastCheckedAt": "2026-12-13T02:28:28.916Z"
     },
     "worksheets": {
       "target": 5000,
@@ -506,9 +506,9 @@
       "qualityVerification": "Resource-level acceptance receipts and live catalogue; further review tracked separately",
       "dependencies": "Verified educational resources",
       "status": "met",
-      "productionEvidence": "content/completion/statistics-path-live.json",
+      "productionEvidence": "content/completion/frequency-recovery-live.json",
       "nextAction": "Verify current production and complete remaining educational scope",
-      "lastCheckedAt": "2026-12-13T01:25:08.420Z"
+      "lastCheckedAt": "2026-12-13T02:28:28.916Z"
     },
     "toolsAndGames": {
       "target": 300,
@@ -517,9 +517,9 @@
       "qualityVerification": "Resource-level acceptance receipts and live catalogue; further review tracked separately",
       "dependencies": "Verified educational resources",
       "status": "complete",
-      "productionEvidence": "content/completion/statistics-path-live.json",
+      "productionEvidence": "content/completion/frequency-recovery-live.json",
       "nextAction": "Verify current production and complete remaining educational scope",
-      "lastCheckedAt": "2026-12-13T01:25:08.420Z"
+      "lastCheckedAt": "2026-12-13T02:28:28.916Z"
     },
     "games": {
       "target": 30,
@@ -528,9 +528,9 @@
       "qualityVerification": "Resource-level acceptance receipts and live catalogue; further review tracked separately",
       "dependencies": "Verified educational resources",
       "status": "complete",
-      "productionEvidence": "content/completion/statistics-path-live.json",
+      "productionEvidence": "content/completion/frequency-recovery-live.json",
       "nextAction": "Verify current production and complete remaining educational scope",
-      "lastCheckedAt": "2026-12-13T01:25:08.420Z"
+      "lastCheckedAt": "2026-12-13T02:28:28.916Z"
     },
     "calendarPages": {
       "target": 100,
@@ -539,9 +539,9 @@
       "qualityVerification": "Resource-level acceptance receipts and live catalogue; further review tracked separately",
       "dependencies": "Verified educational resources",
       "status": "complete",
-      "productionEvidence": "content/completion/statistics-path-live.json",
+      "productionEvidence": "content/completion/frequency-recovery-live.json",
       "nextAction": "Verify current production and complete remaining educational scope",
-      "lastCheckedAt": "2026-12-13T01:25:08.420Z"
+      "lastCheckedAt": "2026-12-13T02:28:28.916Z"
     },
     "institutions": {
       "target": 40,
@@ -550,9 +550,9 @@
       "qualityVerification": "Resource-level acceptance receipts and live catalogue; further review tracked separately",
       "dependencies": "Verified educational resources",
       "status": "complete",
-      "productionEvidence": "content/completion/statistics-path-live.json",
+      "productionEvidence": "content/completion/frequency-recovery-live.json",
       "nextAction": "Verify current production and complete remaining educational scope",
-      "lastCheckedAt": "2026-12-13T01:25:08.420Z"
+      "lastCheckedAt": "2026-12-13T02:28:28.916Z"
     },
     "healthyNewsSources": {
       "target": 100,
@@ -561,9 +561,9 @@
       "qualityVerification": "Resource-level acceptance receipts and live catalogue; further review tracked separately",
       "dependencies": "Verified educational resources",
       "status": "complete",
-      "productionEvidence": "content/completion/statistics-path-live.json",
+      "productionEvidence": "content/completion/frequency-recovery-live.json",
       "nextAction": "Verify current production and complete remaining educational scope",
-      "lastCheckedAt": "2026-12-13T01:25:08.420Z"
+      "lastCheckedAt": "2026-12-13T02:28:28.916Z"
     },
     "publicPagesExcludingNews": {
       "target": 9600,
@@ -572,9 +572,9 @@
       "qualityVerification": "Resource-level acceptance receipts and live catalogue; further review tracked separately",
       "dependencies": "Verified educational resources",
       "status": "met",
-      "productionEvidence": "content/completion/statistics-path-live.json",
+      "productionEvidence": "content/completion/frequency-recovery-live.json",
       "nextAction": "Verify current production and complete remaining educational scope",
-      "lastCheckedAt": "2026-12-13T01:25:08.420Z"
+      "lastCheckedAt": "2026-12-13T02:28:28.916Z"
     },
     "reviewedIntents": {
       "target": 824,
@@ -583,9 +583,9 @@
       "qualityVerification": "Resource-level acceptance receipts and live catalogue; further review tracked separately",
       "dependencies": "Verified educational resources",
       "status": "complete",
-      "productionEvidence": "content/completion/statistics-path-live.json",
+      "productionEvidence": "content/completion/frequency-recovery-live.json",
       "nextAction": "Verify current production and complete remaining educational scope",
-      "lastCheckedAt": "2026-12-13T01:25:08.420Z"
+      "lastCheckedAt": "2026-12-13T02:28:28.916Z"
     },
     "reviewedPhrases": {
       "target": 4739,
@@ -594,31 +594,31 @@
       "qualityVerification": "Resource-level acceptance receipts and live catalogue; further review tracked separately",
       "dependencies": "Verified educational resources",
       "status": "complete",
-      "productionEvidence": "content/completion/statistics-path-live.json",
+      "productionEvidence": "content/completion/frequency-recovery-live.json",
       "nextAction": "Verify current production and complete remaining educational scope",
-      "lastCheckedAt": "2026-12-13T01:25:08.420Z"
+      "lastCheckedAt": "2026-12-13T02:28:28.916Z"
     },
     "workedExercises": {
       "target": 50000,
-      "verifiedProductionCount": 2577,
-      "remaining": 47423,
-      "qualityVerification": "Two new middle-school lessons with 24 worked tasks. Independent absolute deviation and common spread checks passed. Both protected prints, all 16 footers and both quizzes passed.",
+      "verifiedProductionCount": 2613,
+      "remaining": 47387,
+      "qualityVerification": "Three existing middle-school statistics lessons gained 36 problems. Independent calculations, three protected PDFs, 24 QR footers and three live quizzes passed.",
       "dependencies": "Verified educational resources",
       "status": "in_progress",
-      "productionEvidence": "content/completion/statistics-path-live.json",
+      "productionEvidence": "content/completion/frequency-recovery-live.json",
       "nextAction": "Verify current production and complete remaining educational scope",
-      "lastCheckedAt": "2026-12-13T01:25:08.420Z"
+      "lastCheckedAt": "2026-12-13T02:28:28.916Z"
     },
     "detailedExplanations": {
       "target": 1000,
-      "verifiedProductionCount": 1022,
+      "verifiedProductionCount": 1023,
       "remaining": 0,
-      "qualityVerification": "Thirteen worked explanations embedded in public lessons verified over three releases, including three original measurement problems with checked extensions.",
+      "qualityVerification": "One additional worked explanation verified on the random sampling page. Independent pair enumeration checks that equal individual chances alone do not guarantee a simple random sample.",
       "dependencies": "Verified educational resources",
       "status": "complete",
-      "productionEvidence": "content/completion/statistics-path-live.json",
+      "productionEvidence": "content/completion/frequency-recovery-live.json",
       "nextAction": "Verify current production and complete remaining educational scope",
-      "lastCheckedAt": "2026-12-13T01:25:08.420Z"
+      "lastCheckedAt": "2026-12-13T02:28:28.916Z"
     },
     "calendarAndInstitutionPages": {
       "target": 300,
@@ -627,12 +627,12 @@
       "qualityVerification": "300 unique sets of dates and titles. Checked the canonical, caption, official links and all 2,885 rows against the live release. For the twelve additions, verified 168 rows against 13 source publications and checked all twelve A4 prints.",
       "dependencies": "Verified educational resources",
       "status": "met",
-      "productionEvidence": "content/completion/statistics-path-live.json",
+      "productionEvidence": "content/completion/frequency-recovery-live.json",
       "nextAction": "Review changed schedules and source failures. Keep the current 300 distinct calendars useful and revisit expired entries.",
-      "lastCheckedAt": "2026-12-13T01:25:08.420Z"
+      "lastCheckedAt": "2026-12-13T02:28:28.916Z"
     }
   },
-  "deployment": "dep-dceuv6rbc2fs73cjdu3g",
+  "deployment": "dep-dcevtg0u01pc73aq6v7g",
   "automationReceipts": [
     {
       "id": "Automation_e58f29f628588191a7618304ed85e1d5",
@@ -2076,6 +2076,17 @@
     "checkedUTC": "2026-12-13T01:25:08.420Z",
     "newLessons": 2,
     "verifiedAddedExercises": 24,
+    "liveGA4Confirmed": false,
+    "liveSuperAdminConfirmed": false
+  },
+  "frequencyRecoveryVerification": {
+    "receipt": "content/completion/frequency-recovery-live.json",
+    "release": "d456e8662aff5975d393766e2a9b10e4a2f7cbd0",
+    "checkedUTC": "2026-12-13T02:28:28.916Z",
+    "newLessons": 0,
+    "updatedLessons": 3,
+    "verifiedAddedExercises": 36,
+    "addedWorkedExplanations": 1,
     "liveGA4Confirmed": false,
     "liveSuperAdminConfirmed": false
   }
