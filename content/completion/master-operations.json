@@ -179,12 +179,12 @@
       "target": 2548,
       "verifiedProductionCount": 1244,
       "remaining": 1304,
-      "qualityVerification": "1,244 cells at catalogue minimum, including four dependent on broad preschool labels. Independent acceptance remains open. No credit for local additions.",
+      "qualityVerification": "1,244 cells at catalogue minimum, including four dependent on broad preschool labels. Independent acceptance remains open. No credit for pending additions.",
       "dependencies": "age-matched-source-v1 production API",
       "status": "in_progress",
-      "productionEvidence": "content/completion/grade-six-volume-pending.json",
+      "productionEvidence": "content/completion/grade-nine-probability-pending.json",
       "nextAction": "Continue exact age/subject batches through hourly worksheet track.",
-      "lastCheckedAt": "2026-12-13T15:14:48.315208+00:00",
+      "lastCheckedAt": "2026-12-13T16:48:45.521864+00:00",
       "inventoryEvidence": "content/completion/grade-five-area-live.json",
       "preschoolAudit": {
         "evidence": "content/completion/grade-five-area-live.json",
@@ -541,12 +541,12 @@
       "target": 5000,
       "verifiedProductionCount": 5624,
       "remaining": 0,
-      "qualityVerification": "5,624 catalogue URLs. Five current Grade 6 matches checked live. Ten new items have local evidence only.",
+      "qualityVerification": "5,624 catalogue URLs. One live Grade 9 probability match. Grade 6 volume and Grade 9 probability batches each have ten more awaiting rollout.",
       "dependencies": "Verified educational resources",
       "status": "met",
-      "productionEvidence": "content/completion/grade-six-volume-pending.json",
+      "productionEvidence": "content/completion/grade-nine-probability-pending.json",
       "nextAction": "Verify current production and complete remaining educational scope",
-      "lastCheckedAt": "2026-12-13T15:14:48.315208+00:00"
+      "lastCheckedAt": "2026-12-13T16:48:45.521864+00:00"
     },
     "toolsAndGames": {
       "target": 300,
@@ -2303,5 +2303,39 @@
     "acceptedLiveExercises": 2989,
     "remainingExercises": 47011,
     "blocker": "Render included build minutes exhausted. Check the deployed SHA before crediting any new content."
+  },
+  "pendingGradeNineProbability": {
+    "cohort": "ט",
+    "subject": "הסתברות",
+    "receipt": "grade-nine-probability-pending.json",
+    "liveNewDistinct": 0,
+    "localNewDistinct": 10,
+    "liveCounts": [
+      1,
+      1,
+      1,
+      1
+    ],
+    "localCounts": [
+      11,
+      11,
+      11,
+      11
+    ],
+    "liveUnion": 1,
+    "localUnion": 11
+  },
+  "pendingKidsMarket": {
+    "receipt": "kids-market-pending.json",
+    "languages": [
+      "he",
+      "ar",
+      "en",
+      "ru"
+    ],
+    "pagesPerLocale": 2,
+    "liveNewDistinct": 0,
+    "release": "63c26ee93e4a2a3fd12abeda298bddc5e61b3f3c",
+    "testedTree": "889dd5a96d3583b93def0dc3fc0f2d9dcb614a3b"
   }
 }

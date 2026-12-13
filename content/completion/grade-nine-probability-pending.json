@@ -1,0 +1,1013 @@
+{
+  "checkedUTC": "2026-12-13T16:48:45.521864+00:00",
+  "productionRelease": "63c26ee93e4a2a3fd12abeda298bddc5e61b3f3c",
+  "deployment": "dep-dcf80md9el5s73a2nc1g",
+  "catalogue": {
+    "eligibleCoverage": {
+      "total": 2548,
+      "satisfied": 1244,
+      "remaining": 1304,
+      "empty": 355
+    },
+    "eligiblePairs": 637,
+    "unionsChecked": 637,
+    "unionsAtTen": 335,
+    "pairsAllFourAtTen": 303,
+    "distinctWorksheets": 5624,
+    "curriculumAssessment": 2287,
+    "generalPreschoolURLs": 19,
+    "thresholdsDependingOnGeneralPreschool": [
+      {
+        "band": "גן 3–4",
+        "subject": "חשיבה מתמטית",
+        "level": "יישום",
+        "matching": 13,
+        "cohortSpecific": 3
+      },
+      {
+        "band": "גן 4–5",
+        "subject": "חשיבה מתמטית",
+        "level": "יישום",
+        "matching": 10,
+        "cohortSpecific": 0
+      },
+      {
+        "band": "גן 2–3",
+        "subject": "חשיבה מתמטית",
+        "level": "יישום",
+        "matching": 10,
+        "cohortSpecific": 0
+      },
+      {
+        "band": "גן 2–3",
+        "subject": "מתמטיקה",
+        "level": "יישום",
+        "matching": 15,
+        "cohortSpecific": 5
+      }
+    ]
+  },
+  "policy": "age-matched-source-v1",
+  "excludingGeneralPreschool": {
+    "total": 2548,
+    "satisfied": 1240,
+    "remaining": 1308,
+    "empty": 382
+  },
+  "sitemaps": [
+    {
+      "url": "https://kitaalef.com/sitemap.xml",
+      "result": "pass"
+    },
+    {
+      "url": "https://kitaalef.com/sitemaps/site.xml",
+      "entries": 25,
+      "result": "pass"
+    },
+    {
+      "url": "https://kitaalef.com/sitemaps/learning.xml",
+      "entries": 2031,
+      "result": "pass"
+    },
+    {
+      "url": "https://kitaalef.com/sitemaps/worksheets.xml",
+      "entries": 5728,
+      "result": "pass"
+    },
+    {
+      "url": "https://kitaalef.com/sitemaps/kindergarten.xml",
+      "entries": 402,
+      "result": "pass"
+    },
+    {
+      "url": "https://kitaalef.com/sitemaps/teachers.xml",
+      "entries": 7,
+      "result": "pass"
+    },
+    {
+      "url": "https://kitaalef.com/sitemaps/parents.xml",
+      "entries": 1,
+      "result": "pass"
+    },
+    {
+      "url": "https://kitaalef.com/sitemaps/students.xml",
+      "entries": 1,
+      "result": "pass"
+    },
+    {
+      "url": "https://kitaalef.com/sitemaps/exams.xml",
+      "entries": 2,
+      "result": "pass"
+    },
+    {
+      "url": "https://kitaalef.com/sitemaps/games.xml",
+      "entries": 32,
+      "result": "pass"
+    },
+    {
+      "url": "https://kitaalef.com/sitemaps/tools.xml",
+      "entries": 272,
+      "result": "pass"
+    },
+    {
+      "url": "https://kitaalef.com/sitemaps/calendar.xml",
+      "entries": 301,
+      "result": "pass"
+    },
+    {
+      "url": "https://kitaalef.com/sitemaps/magazine.xml",
+      "entries": 2248,
+      "result": "pass"
+    },
+    {
+      "url": "https://kitaalef.com/sitemaps/news.xml",
+      "entries": 4,
+      "result": "pass"
+    },
+    {
+      "url": "https://kitaalef.com/sitemaps/recent-news.xml",
+      "entries": 1,
+      "result": "pass"
+    },
+    {
+      "url": "https://kitaalef.com/sitemaps/languages.xml",
+      "entries": 6,
+      "result": "pass"
+    }
+  ],
+  "indexingConfirmed": false,
+  "liveFilters": [
+    {
+      "level": "",
+      "url": "https://kitaalef.com/worksheets?band=%D7%98&subject=%D7%94%D7%A1%D7%AA%D7%91%D7%A8%D7%95%D7%AA&level=",
+      "slugs": [
+        "hanukkah-dreidel-probability"
+      ]
+    },
+    {
+      "level": "בסיס",
+      "url": "https://kitaalef.com/worksheets?band=%D7%98&subject=%D7%94%D7%A1%D7%AA%D7%91%D7%A8%D7%95%D7%AA&level=%D7%91%D7%A1%D7%99%D7%A1",
+      "slugs": [
+        "hanukkah-dreidel-probability"
+      ]
+    },
+    {
+      "level": "ביניים",
+      "url": "https://kitaalef.com/worksheets?band=%D7%98&subject=%D7%94%D7%A1%D7%AA%D7%91%D7%A8%D7%95%D7%AA&level=%D7%91%D7%99%D7%A0%D7%99%D7%99%D7%9D",
+      "slugs": [
+        "hanukkah-dreidel-probability"
+      ]
+    },
+    {
+      "level": "יישום",
+      "url": "https://kitaalef.com/worksheets?band=%D7%98&subject=%D7%94%D7%A1%D7%AA%D7%91%D7%A8%D7%95%D7%AA&level=%D7%99%D7%99%D7%A9%D7%95%D7%9D",
+      "slugs": [
+        "hanukkah-dreidel-probability"
+      ]
+    },
+    {
+      "level": "העמקה",
+      "url": "https://kitaalef.com/worksheets?band=%D7%98&subject=%D7%94%D7%A1%D7%AA%D7%91%D7%A8%D7%95%D7%AA&level=%D7%94%D7%A2%D7%9E%D7%A7%D7%94",
+      "slugs": [
+        "hanukkah-dreidel-probability"
+      ]
+    }
+  ],
+  "existingLivePrintChecks": [
+    {
+      "slug": "hanukkah-dreidel-probability",
+      "tasks": 4,
+      "pages": 2,
+      "qr": [
+        {
+          "page": 1,
+          "url": "https://kitaalef.com/worksheets/hanukkah-dreidel-probability"
+        },
+        {
+          "page": 2,
+          "url": "https://kitaalef.com/worksheets/hanukkah-dreidel-probability"
+        }
+      ],
+      "signedContentHash": "05361d25ff0eba03cf2282250667bc5b720289d2c5eb38b6c2e07b0a37dcd0aa",
+      "previewHash": "dcdf00e2851af32f27d15ca74b2d6e405958509f806e85a062c2f416bb3a4351",
+      "bodyPixelDifference": 0.656,
+      "watermarks": 2
+    }
+  ],
+  "liveBrowser": {
+    "rows": [
+      {
+        "width": 320,
+        "rtl": true,
+        "card": true,
+        "detail": true,
+        "keyboardZoomFocus": true,
+        "saveGated": true,
+        "retryTested": true
+      },
+      {
+        "width": 390,
+        "rtl": true,
+        "card": true,
+        "detail": true,
+        "keyboardZoomFocus": true,
+        "saveGated": true,
+        "retryTested": false
+      },
+      {
+        "width": 430,
+        "rtl": true,
+        "card": true,
+        "detail": true,
+        "keyboardZoomFocus": true,
+        "saveGated": true,
+        "retryTested": false
+      },
+      {
+        "width": 768,
+        "rtl": true,
+        "card": true,
+        "detail": true,
+        "keyboardZoomFocus": true,
+        "saveGated": true,
+        "retryTested": false
+      },
+      {
+        "width": 1440,
+        "rtl": true,
+        "card": true,
+        "detail": true,
+        "keyboardZoomFocus": true,
+        "saveGated": true,
+        "retryTested": false
+      }
+    ],
+    "axe": [
+      {
+        "url": "https://kitaalef.com/worksheets?band=%D7%98&subject=%D7%94%D7%A1%D7%AA%D7%91%D7%A8%D7%95%D7%AA",
+        "passed": 28,
+        "violations": [],
+        "manual": [
+          "color-contrast",
+          "label-content-name-mismatch"
+        ]
+      },
+      {
+        "url": "https://kitaalef.com/worksheets/hanukkah-dreidel-probability",
+        "passed": 26,
+        "violations": [],
+        "manual": [
+          "color-contrast",
+          "label-content-name-mismatch"
+        ]
+      },
+      {
+        "url": "https://kitaalef.com/learn/dice-events",
+        "passed": 26,
+        "violations": [],
+        "manual": [
+          "color-contrast",
+          "label-content-name-mismatch"
+        ]
+      }
+    ]
+  },
+  "liveInstalledApp": {
+    "release": "63c26ee93e4a2a3fd12abeda298bddc5e61b3f3c",
+    "manifestId": "https://kitaalef.com/",
+    "registration": {
+      "badgeCount": 0,
+      "fileHandlers": []
+    },
+    "pages": [
+      {
+        "name": "installed-pwa-navigation",
+        "url": "https://kitaalef.com/worksheets?band=%D7%98&subject=%D7%94%D7%A1%D7%AA%D7%91%D7%A8%D7%95%D7%AA",
+        "width": 420,
+        "standalone": true
+      },
+      {
+        "name": "installed-pwa-worksheet",
+        "url": "https://kitaalef.com/worksheets/hanukkah-dreidel-probability",
+        "width": 420,
+        "standalone": true
+      },
+      {
+        "name": "installed-pwa-registration",
+        "url": "https://kitaalef.com/worksheets/hanukkah-dreidel-probability",
+        "width": 420,
+        "standalone": true
+      }
+    ]
+  },
+  "signedChecks": {
+    "anonymousAction": 401,
+    "anonymousFile": 401,
+    "otherAccountFile": 403,
+    "authorizedFile": 200,
+    "cache": "no-store",
+    "pageSize": "A4",
+    "qr": "decoded the canonical URL on both pages",
+    "scope": "One previously released worksheet on production and ten new ones on an isolated test server"
+  },
+  "deploymentAttempt": {
+    "id": "dep-dcfbmq0u01pc73b65se0",
+    "sha": "464d5ae3736064fc58177429fe6768ddf4e1ad35",
+    "at": "2026-12-13T15:36:09.410289732Z",
+    "status": "build_failed",
+    "message": "==> Build canceled: your workspace has run out of build pipeline minutes for the current billing period."
+  },
+  "recheck": {
+    "at": "2026-12-13T16:48:44.315147+00:00",
+    "release": "63c26ee93e4a2a3fd12abeda298bddc5e61b3f3c",
+    "API_sha256": "8f031f87460dd0a925d14831e3169fdf9ec0889cf051fe5bff9076e51f3e136c",
+    "sitemap_sha256": "e647e01388fa1e8d1399236944b4d6013f2e9812aacea8d14ac787fe27506ea6",
+    "newPageStatus": {
+      "studio-light-pairs": 404,
+      "library-display-draw": 404,
+      "rover-distance-draw": 404,
+      "garden-seed-trays": 404,
+      "paired-spinner-sums": 404,
+      "relay-order-lottery": 404,
+      "museum-audio-choices": 404,
+      "tile-bag-protocol": 404,
+      "fairness-of-two-wheels": 404,
+      "weather-station-simulation": 404
+    }
+  },
+  "handoffBuild": {
+    "baseRefName": "kitaalef-v2-handoff",
+    "headRefOid": "cee03d4b213b2dcf5a703bdf7a676e691e957c49",
+    "mergeable": "MERGEABLE",
+    "state": "OPEN",
+    "statusCheckRollup": [
+      {
+        "__typename": "CheckRun",
+        "completedAt": "2026-12-13T16:47:22Z",
+        "conclusion": "SUCCESS",
+        "detailsUrl": "https://github.com/oraskdev/eshkol/actions/runs/49132946056/job/151145981817",
+        "name": "chromium",
+        "startedAt": "2026-12-13T16:33:35Z",
+        "status": "COMPLETED",
+        "workflowName": "Public browsing and installed PWA"
+      }
+    ]
+  },
+  "productionPullRequest": "https://github.com/oraskdev/eshkol/pull/490",
+  "productionBranchMerge": "b0c1ee640361726ab7b10e6dddbf551d346f6c22",
+  "pending": {
+    "commit": "cee03d4b213b2dcf5a703bdf7a676e691e957c49",
+    "pullRequest": 488,
+    "acceptedNewOnProduction": 0,
+    "source": "https://www.qcaa.qld.edu.au/downloads/aciqv9/mathematics/curriculum/ac9_maths_yr9_as_cd_alignment.pdf",
+    "sourceSha256": "b26cbba64d05a580fc6b6a4a73c1f2edaaa6582f83c8ac86b82b0b2705b5dc91",
+    "localOnlyFilters": {
+      "filters": [
+        {
+          "url": "http://127.0.0.1:3528/worksheets?band=%D7%98&subject=%D7%94%D7%A1%D7%AA%D7%91%D7%A8%D7%95%D7%AA&level=",
+          "level": "",
+          "slugs": [
+            "fairness-of-two-wheels",
+            "garden-seed-trays",
+            "hanukkah-dreidel-probability",
+            "library-display-draw",
+            "museum-audio-choices",
+            "paired-spinner-sums",
+            "relay-order-lottery",
+            "rover-distance-draw",
+            "studio-light-pairs",
+            "tile-bag-protocol",
+            "weather-station-simulation"
+          ],
+          "acceptedSlugs": [
+            "studio-light-pairs",
+            "library-display-draw",
+            "rover-distance-draw",
+            "garden-seed-trays",
+            "paired-spinner-sums",
+            "relay-order-lottery",
+            "museum-audio-choices",
+            "tile-bag-protocol",
+            "fairness-of-two-wheels",
+            "weather-station-simulation"
+          ]
+        },
+        {
+          "url": "http://127.0.0.1:3528/worksheets?band=%D7%98&subject=%D7%94%D7%A1%D7%AA%D7%91%D7%A8%D7%95%D7%AA&level=%D7%91%D7%A1%D7%99%D7%A1",
+          "level": "בסיס",
+          "slugs": [
+            "fairness-of-two-wheels",
+            "garden-seed-trays",
+            "hanukkah-dreidel-probability",
+            "library-display-draw",
+            "museum-audio-choices",
+            "paired-spinner-sums",
+            "relay-order-lottery",
+            "rover-distance-draw",
+            "studio-light-pairs",
+            "tile-bag-protocol",
+            "weather-station-simulation"
+          ],
+          "acceptedSlugs": [
+            "studio-light-pairs",
+            "library-display-draw",
+            "rover-distance-draw",
+            "garden-seed-trays",
+            "paired-spinner-sums",
+            "relay-order-lottery",
+            "museum-audio-choices",
+            "tile-bag-protocol",
+            "fairness-of-two-wheels",
+            "weather-station-simulation"
+          ]
+        },
+        {
+          "url": "http://127.0.0.1:3528/worksheets?band=%D7%98&subject=%D7%94%D7%A1%D7%AA%D7%91%D7%A8%D7%95%D7%AA&level=%D7%91%D7%99%D7%A0%D7%99%D7%99%D7%9D",
+          "level": "ביניים",
+          "slugs": [
+            "fairness-of-two-wheels",
+            "garden-seed-trays",
+            "hanukkah-dreidel-probability",
+            "library-display-draw",
+            "museum-audio-choices",
+            "paired-spinner-sums",
+            "relay-order-lottery",
+            "rover-distance-draw",
+            "studio-light-pairs",
+            "tile-bag-protocol",
+            "weather-station-simulation"
+          ],
+          "acceptedSlugs": [
+            "studio-light-pairs",
+            "library-display-draw",
+            "rover-distance-draw",
+            "garden-seed-trays",
+            "paired-spinner-sums",
+            "relay-order-lottery",
+            "museum-audio-choices",
+            "tile-bag-protocol",
+            "fairness-of-two-wheels",
+            "weather-station-simulation"
+          ]
+        },
+        {
+          "url": "http://127.0.0.1:3528/worksheets?band=%D7%98&subject=%D7%94%D7%A1%D7%AA%D7%91%D7%A8%D7%95%D7%AA&level=%D7%99%D7%99%D7%A9%D7%95%D7%9D",
+          "level": "יישום",
+          "slugs": [
+            "fairness-of-two-wheels",
+            "garden-seed-trays",
+            "hanukkah-dreidel-probability",
+            "library-display-draw",
+            "museum-audio-choices",
+            "paired-spinner-sums",
+            "relay-order-lottery",
+            "rover-distance-draw",
+            "studio-light-pairs",
+            "tile-bag-protocol",
+            "weather-station-simulation"
+          ],
+          "acceptedSlugs": [
+            "studio-light-pairs",
+            "library-display-draw",
+            "rover-distance-draw",
+            "garden-seed-trays",
+            "paired-spinner-sums",
+            "relay-order-lottery",
+            "museum-audio-choices",
+            "tile-bag-protocol",
+            "fairness-of-two-wheels",
+            "weather-station-simulation"
+          ]
+        },
+        {
+          "url": "http://127.0.0.1:3528/worksheets?band=%D7%98&subject=%D7%94%D7%A1%D7%AA%D7%91%D7%A8%D7%95%D7%AA&level=%D7%94%D7%A2%D7%9E%D7%A7%D7%94",
+          "level": "העמקה",
+          "slugs": [
+            "fairness-of-two-wheels",
+            "garden-seed-trays",
+            "hanukkah-dreidel-probability",
+            "library-display-draw",
+            "museum-audio-choices",
+            "paired-spinner-sums",
+            "relay-order-lottery",
+            "rover-distance-draw",
+            "studio-light-pairs",
+            "tile-bag-protocol",
+            "weather-station-simulation"
+          ],
+          "acceptedSlugs": [
+            "studio-light-pairs",
+            "library-display-draw",
+            "rover-distance-draw",
+            "garden-seed-trays",
+            "paired-spinner-sums",
+            "relay-order-lottery",
+            "museum-audio-choices",
+            "tile-bag-protocol",
+            "fairness-of-two-wheels",
+            "weather-station-simulation"
+          ]
+        }
+      ],
+      "lesson": "http://127.0.0.1:3528/learn/dice-events",
+      "linksFromLesson": [
+        "studio-light-pairs",
+        "library-display-draw",
+        "rover-distance-draw",
+        "garden-seed-trays",
+        "paired-spinner-sums",
+        "relay-order-lottery",
+        "museum-audio-choices",
+        "tile-bag-protocol",
+        "fairness-of-two-wheels",
+        "weather-station-simulation"
+      ]
+    },
+    "localOnlyPrintChecks": [
+      {
+        "slug": "studio-light-pairs",
+        "tasks": 4,
+        "pages": 2,
+        "qr": [
+          {
+            "page": 1,
+            "url": "https://kitaalef.com/worksheets/studio-light-pairs"
+          },
+          {
+            "page": 2,
+            "url": "https://kitaalef.com/worksheets/studio-light-pairs"
+          }
+        ],
+        "signedContentHash": "ef3e63ee653762e09f0343c7b1ad014aeb89551c94ee8765252e0c9a09180e71",
+        "previewHash": "9afb94619e20d6ebe39962099f26c6004e5223f52c53c6e54846882c19587410",
+        "bodyPixelDifference": 0.908,
+        "watermarks": 2
+      },
+      {
+        "slug": "library-display-draw",
+        "tasks": 4,
+        "pages": 2,
+        "qr": [
+          {
+            "page": 1,
+            "url": "https://kitaalef.com/worksheets/library-display-draw"
+          },
+          {
+            "page": 2,
+            "url": "https://kitaalef.com/worksheets/library-display-draw"
+          }
+        ],
+        "signedContentHash": "be110f65aca1bff2a135f3e870d51fda0350baf878bcff16a874c7861d63fe08",
+        "previewHash": "c7a55855fecb0987c6ede6cdc65a98ef6b2b93dc4cb275e5128ce3ff06e9a05a",
+        "bodyPixelDifference": 0.962,
+        "watermarks": 2
+      },
+      {
+        "slug": "rover-distance-draw",
+        "tasks": 4,
+        "pages": 2,
+        "qr": [
+          {
+            "page": 1,
+            "url": "https://kitaalef.com/worksheets/rover-distance-draw"
+          },
+          {
+            "page": 2,
+            "url": "https://kitaalef.com/worksheets/rover-distance-draw"
+          }
+        ],
+        "signedContentHash": "672cffc39794281404309498dc1b11a16853eec1630ca2792bda685e048226b5",
+        "previewHash": "4d7a1039d6ea667f6bbf39ad56ee36026aec0f01f451c78676ca55c96637de71",
+        "bodyPixelDifference": 0.994,
+        "watermarks": 2
+      },
+      {
+        "slug": "garden-seed-trays",
+        "tasks": 4,
+        "pages": 2,
+        "qr": [
+          {
+            "page": 1,
+            "url": "https://kitaalef.com/worksheets/garden-seed-trays"
+          },
+          {
+            "page": 2,
+            "url": "https://kitaalef.com/worksheets/garden-seed-trays"
+          }
+        ],
+        "signedContentHash": "65ae828c02a6db6fecf10a7bdd26b48b61835c42964c2035f9ad5fbc01cab5ee",
+        "previewHash": "2063caf8cc9ddb06f52815023e10c25c31d29b41a40abf32a6e677373acfe711",
+        "bodyPixelDifference": 0.935,
+        "watermarks": 2
+      },
+      {
+        "slug": "paired-spinner-sums",
+        "tasks": 4,
+        "pages": 2,
+        "qr": [
+          {
+            "page": 1,
+            "url": "https://kitaalef.com/worksheets/paired-spinner-sums"
+          },
+          {
+            "page": 2,
+            "url": "https://kitaalef.com/worksheets/paired-spinner-sums"
+          }
+        ],
+        "signedContentHash": "4d659f95cf0531225df4626ad85bdd2b849403ae93e7283bad73d927413b82db",
+        "previewHash": "16ebc823620fb930ce954b7375e9a6c9e57af47d131f82655cf3378962b18551",
+        "bodyPixelDifference": 0.955,
+        "watermarks": 2
+      },
+      {
+        "slug": "relay-order-lottery",
+        "tasks": 4,
+        "pages": 2,
+        "qr": [
+          {
+            "page": 1,
+            "url": "https://kitaalef.com/worksheets/relay-order-lottery"
+          },
+          {
+            "page": 2,
+            "url": "https://kitaalef.com/worksheets/relay-order-lottery"
+          }
+        ],
+        "signedContentHash": "11dd8db082f2066d8d1d62daf6065ef5d3a97cb1f0d2daac53f4e416d13740aa",
+        "previewHash": "8f84d726758da951896e1f83c96aa1be6923166bac90dd5153cf335341d164de",
+        "bodyPixelDifference": 0.932,
+        "watermarks": 2
+      },
+      {
+        "slug": "museum-audio-choices",
+        "tasks": 4,
+        "pages": 2,
+        "qr": [
+          {
+            "page": 1,
+            "url": "https://kitaalef.com/worksheets/museum-audio-choices"
+          },
+          {
+            "page": 2,
+            "url": "https://kitaalef.com/worksheets/museum-audio-choices"
+          }
+        ],
+        "signedContentHash": "8f2a9d4d1e9592c2d311aad650f9756e93da236d911f3b3591872874549f3e8a",
+        "previewHash": "3bb1622ad54f166f425f58547a82129b5ed259522c006bafa9147bd4248ce1e9",
+        "bodyPixelDifference": 1.006,
+        "watermarks": 2
+      },
+      {
+        "slug": "tile-bag-protocol",
+        "tasks": 4,
+        "pages": 2,
+        "qr": [
+          {
+            "page": 1,
+            "url": "https://kitaalef.com/worksheets/tile-bag-protocol"
+          },
+          {
+            "page": 2,
+            "url": "https://kitaalef.com/worksheets/tile-bag-protocol"
+          }
+        ],
+        "signedContentHash": "a6c764164a635a0c2e54c8a431039a8e3375222bf8bbb599c0a6d55485c6a8cd",
+        "previewHash": "0f418a1336e836ea8afd4592cf264989fdb2efe3937929ebe17a5d034373c5bc",
+        "bodyPixelDifference": 1.004,
+        "watermarks": 2
+      },
+      {
+        "slug": "fairness-of-two-wheels",
+        "tasks": 4,
+        "pages": 2,
+        "qr": [
+          {
+            "page": 1,
+            "url": "https://kitaalef.com/worksheets/fairness-of-two-wheels"
+          },
+          {
+            "page": 2,
+            "url": "https://kitaalef.com/worksheets/fairness-of-two-wheels"
+          }
+        ],
+        "signedContentHash": "0226ceacb52367f780a064b1dd3949530c83164727d8daceb040c3cf6c59629a",
+        "previewHash": "f760be954bdf45bac6fba3021094350e3caa30fd8ace571af644d6ceac3eb57d",
+        "bodyPixelDifference": 0.997,
+        "watermarks": 2
+      },
+      {
+        "slug": "weather-station-simulation",
+        "tasks": 4,
+        "pages": 2,
+        "qr": [
+          {
+            "page": 1,
+            "url": "https://kitaalef.com/worksheets/weather-station-simulation"
+          },
+          {
+            "page": 2,
+            "url": "https://kitaalef.com/worksheets/weather-station-simulation"
+          }
+        ],
+        "signedContentHash": "dacfeb090d38199605f7c31f823c2b53dfeda559348f873e25f3c4353d9ce378",
+        "previewHash": "2a12b6a4d260918d39c8daca04b2542ff9ee6181de1bc64ea0a38977ae0046bc",
+        "bodyPixelDifference": 1.078,
+        "watermarks": 2
+      }
+    ],
+    "localOnlyAccess": [
+      {
+        "slug": "studio-light-pairs",
+        "guest": 401,
+        "other": 403,
+        "owner": 200
+      },
+      {
+        "slug": "library-display-draw",
+        "guest": 401,
+        "other": 403,
+        "owner": 200
+      },
+      {
+        "slug": "rover-distance-draw",
+        "guest": 401,
+        "other": 403,
+        "owner": 200
+      },
+      {
+        "slug": "garden-seed-trays",
+        "guest": 401,
+        "other": 403,
+        "owner": 200
+      },
+      {
+        "slug": "paired-spinner-sums",
+        "guest": 401,
+        "other": 403,
+        "owner": 200
+      },
+      {
+        "slug": "relay-order-lottery",
+        "guest": 401,
+        "other": 403,
+        "owner": 200
+      },
+      {
+        "slug": "museum-audio-choices",
+        "guest": 401,
+        "other": 403,
+        "owner": 200
+      },
+      {
+        "slug": "tile-bag-protocol",
+        "guest": 401,
+        "other": 403,
+        "owner": 200
+      },
+      {
+        "slug": "fairness-of-two-wheels",
+        "guest": 401,
+        "other": 403,
+        "owner": 200
+      },
+      {
+        "slug": "weather-station-simulation",
+        "guest": 401,
+        "other": 403,
+        "owner": 200
+      }
+    ],
+    "localOnlyBrowser": {
+      "rows": [
+        {
+          "width": 320,
+          "rtl": true,
+          "card": true,
+          "detail": true,
+          "keyboardZoomFocus": true,
+          "saveGated": true,
+          "retryTested": true
+        },
+        {
+          "width": 390,
+          "rtl": true,
+          "card": true,
+          "detail": true,
+          "keyboardZoomFocus": true,
+          "saveGated": true,
+          "retryTested": false
+        },
+        {
+          "width": 430,
+          "rtl": true,
+          "card": true,
+          "detail": true,
+          "keyboardZoomFocus": true,
+          "saveGated": true,
+          "retryTested": false
+        },
+        {
+          "width": 768,
+          "rtl": true,
+          "card": true,
+          "detail": true,
+          "keyboardZoomFocus": true,
+          "saveGated": true,
+          "retryTested": false
+        },
+        {
+          "width": 1440,
+          "rtl": true,
+          "card": true,
+          "detail": true,
+          "keyboardZoomFocus": true,
+          "saveGated": true,
+          "retryTested": false
+        }
+      ],
+      "axe": [
+        {
+          "url": "http://127.0.0.1:3528/worksheets?band=%D7%98&subject=%D7%94%D7%A1%D7%AA%D7%91%D7%A8%D7%95%D7%AA",
+          "passed": 26,
+          "violations": [],
+          "manual": [
+            "color-contrast",
+            "label-content-name-mismatch"
+          ]
+        },
+        {
+          "url": "http://127.0.0.1:3528/worksheets/studio-light-pairs",
+          "passed": 28,
+          "violations": [],
+          "manual": [
+            "color-contrast",
+            "label-content-name-mismatch"
+          ]
+        },
+        {
+          "url": "http://127.0.0.1:3528/learn/dice-events",
+          "passed": 26,
+          "violations": [],
+          "manual": [
+            "color-contrast",
+            "label-content-name-mismatch"
+          ]
+        }
+      ]
+    },
+    "localOnlyMobile": [
+      {
+        "slug": "studio-light-pairs",
+        "keyboardZoomAndFocus": true,
+        "title": "צבעי הבמה בשתי הגרלות",
+        "width": 320,
+        "alt": "העמוד הראשון של צבעי הבמה בשתי הגרלות עם סימן המים של KitaAlef",
+        "violations": [],
+        "manual": [
+          "color-contrast",
+          "label-content-name-mismatch"
+        ]
+      },
+      {
+        "slug": "library-display-draw",
+        "keyboardZoomAndFocus": true,
+        "title": "שני ספרים לחלון הראווה",
+        "width": 320,
+        "alt": "העמוד הראשון של שני ספרים לחלון הראווה עם סימן המים של KitaAlef",
+        "violations": [],
+        "manual": [
+          "color-contrast",
+          "label-content-name-mismatch"
+        ]
+      },
+      {
+        "slug": "rover-distance-draw",
+        "keyboardZoomAndFocus": true,
+        "title": "רובוט על מסילה מסומנת",
+        "width": 320,
+        "alt": "העמוד הראשון של רובוט על מסילה מסומנת עם סימן המים של KitaAlef",
+        "violations": [],
+        "manual": [
+          "color-contrast",
+          "label-content-name-mismatch"
+        ]
+      },
+      {
+        "slug": "garden-seed-trays",
+        "keyboardZoomAndFocus": true,
+        "title": "מגש זרעים מכל חממה",
+        "width": 320,
+        "alt": "העמוד הראשון של מגש זרעים מכל חממה עם סימן המים של KitaAlef",
+        "violations": [],
+        "manual": [
+          "color-contrast",
+          "label-content-name-mismatch"
+        ]
+      },
+      {
+        "slug": "paired-spinner-sums",
+        "keyboardZoomAndFocus": true,
+        "title": "איזה סכום יופיע על המסך?",
+        "width": 320,
+        "alt": "העמוד הראשון של איזה סכום יופיע על המסך? עם סימן המים של KitaAlef",
+        "violations": [],
+        "manual": [
+          "color-contrast",
+          "label-content-name-mismatch"
+        ]
+      },
+      {
+        "slug": "relay-order-lottery",
+        "keyboardZoomAndFocus": true,
+        "title": "סדר הרצים במרוץ השליחים",
+        "width": 320,
+        "alt": "העמוד הראשון של סדר הרצים במרוץ השליחים עם סימן המים של KitaAlef",
+        "violations": [],
+        "manual": [
+          "color-contrast",
+          "label-content-name-mismatch"
+        ]
+      },
+      {
+        "slug": "museum-audio-choices",
+        "keyboardZoomAndFocus": true,
+        "title": "מסלול קולי במוזיאון",
+        "width": 320,
+        "alt": "העמוד הראשון של מסלול קולי במוזיאון עם סימן המים של KitaAlef",
+        "violations": [],
+        "manual": [
+          "color-contrast",
+          "label-content-name-mismatch"
+        ]
+      },
+      {
+        "slug": "tile-bag-protocol",
+        "keyboardZoomAndFocus": true,
+        "title": "האם החזירו את האריח?",
+        "width": 320,
+        "alt": "העמוד הראשון של האם החזירו את האריח? עם סימן המים של KitaAlef",
+        "violations": [],
+        "manual": [
+          "color-contrast",
+          "label-content-name-mismatch"
+        ]
+      },
+      {
+        "slug": "fairness-of-two-wheels",
+        "keyboardZoomAndFocus": true,
+        "title": "שני גלגלים וכלל הכרעה אחד",
+        "width": 320,
+        "alt": "העמוד הראשון של שני גלגלים וכלל הכרעה אחד עם סימן המים של KitaAlef",
+        "violations": [],
+        "manual": [
+          "color-contrast",
+          "label-content-name-mismatch"
+        ]
+      },
+      {
+        "slug": "weather-station-simulation",
+        "keyboardZoomAndFocus": true,
+        "title": "תחנת מזג האוויר המדומה",
+        "width": 320,
+        "alt": "העמוד הראשון של תחנת מזג האוויר המדומה עם סימן המים של KitaAlef",
+        "violations": [],
+        "manual": [
+          "color-contrast",
+          "label-content-name-mismatch"
+        ]
+      }
+    ],
+    "localOnlyInstalledApp": {
+      "manifestId": "http://127.0.0.1:3528/",
+      "registration": {
+        "badgeCount": 0,
+        "fileHandlers": []
+      },
+      "pages": [
+        {
+          "name": "installed-pwa-navigation",
+          "url": "http://127.0.0.1:3528/worksheets?band=%D7%98&subject=%D7%94%D7%A1%D7%AA%D7%91%D7%A8%D7%95%D7%AA",
+          "width": 420,
+          "standalone": true
+        },
+        {
+          "name": "installed-pwa-worksheet",
+          "url": "http://127.0.0.1:3528/worksheets/studio-light-pairs",
+          "width": 420,
+          "standalone": true
+        },
+        {
+          "name": "installed-pwa-registration",
+          "url": "http://127.0.0.1:3528/worksheets/studio-light-pairs",
+          "width": 420,
+          "standalone": true
+        }
+      ]
+    },
+    "productionModeLocalBuild": "next build passed with the ten new printables rendered separately",
+    "tests": 1325,
+    "typecheck": "pass",
+    "notice": "Test database excludes editorial supplements. Use only production totals and repeat live verification after rollout."
+  },
+  "blocker": "Render canceled deploy dep-dcfbmq0u01pc73b65se0 because included pipeline minutes ran out. Existing queue and spending constraints preserved."
+}

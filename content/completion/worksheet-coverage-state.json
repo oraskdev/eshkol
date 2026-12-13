@@ -1,6 +1,6 @@
 {
   "release": "63c26ee93e4a2a3fd12abeda298bddc5e61b3f3c",
-  "asOf": "2026-12-13T15:14:48.315208+00:00",
+  "asOf": "2026-12-13T16:48:45.521864+00:00",
   "site": "https://kitaalef.com",
   "requirement": "Ten distinct appropriate worksheets in each eligible age, subject, and named difficulty. All-level views deduplicate shared worksheets. Unmapped subjects require curriculum assessment.",
   "policy": "age-matched-source-v1",
@@ -41,7 +41,7 @@
   "snapshot": "worksheet-coverage-matrix.json",
   "liveCatalogue": "https://kitaalef.com/api/learning/worksheet-coverage",
   "publicSitemap": "https://kitaalef.com/sitemap.xml",
-  "continuation": "Active hourly. Continue the lowest eligible coverage; unsupported pairs require source and age review. Hourly progress is conditional on available editorial capacity and configured spending.",
+  "continuation": "Existing :10 worksheet run only. Reconcile the live release against pending Grade 6 volume and Grade 9 probability before selecting another eligible gap. Verify both batches after rollout. Use live age-matched-source-v1 only and preserve the separate curriculum assessment list.",
   "nextEditorialBatches": [
     {
       "band": "ז",
@@ -167,5 +167,26 @@
     ],
     "liveUnion": 5,
     "localUnion": 15
+  },
+  "pendingGradeNineProbability": {
+    "cohort": "ט",
+    "subject": "הסתברות",
+    "receipt": "grade-nine-probability-pending.json",
+    "liveNewDistinct": 0,
+    "localNewDistinct": 10,
+    "liveCounts": [
+      1,
+      1,
+      1,
+      1
+    ],
+    "localCounts": [
+      11,
+      11,
+      11,
+      11
+    ],
+    "liveUnion": 1,
+    "localUnion": 11
   }
 }
