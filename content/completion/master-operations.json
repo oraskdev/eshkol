@@ -182,9 +182,9 @@
       "qualityVerification": "1,244 of 2,548 cells at catalogue minimum. Four rely on broad preschool labels. 335 of 637 unions at ten. No credit for pending additions.",
       "dependencies": "age-matched-source-v1 production API",
       "status": "in_progress",
-      "productionEvidence": "content/completion/grade-six-data-mean-pending.json",
+      "productionEvidence": "content/completion/grade-two-calendar-pending.json",
       "nextAction": "Continue exact age/subject batches through hourly worksheet track.",
-      "lastCheckedAt": "2026-12-13T20:35:03.241404+00:00",
+      "lastCheckedAt": "2026-12-13T21:25:13.486665+00:00",
       "inventoryEvidence": "content/completion/grade-five-area-live.json",
       "preschoolAudit": {
         "evidence": "content/completion/grade-five-area-live.json",
@@ -541,12 +541,12 @@
       "target": 5000,
       "verifiedProductionCount": 5624,
       "remaining": 0,
-      "qualityVerification": "5,624 live catalogue URLs. Four existing Grade 6 arithmetic and data matches checked on production. Fifty unique additions in five batches await deployment.",
+      "qualityVerification": "5,624 live catalogue URLs. Zero live matches for Grade 2 calendar. Sixty unique additions in six batches await deployment.",
       "dependencies": "Verified educational resources",
       "status": "met",
-      "productionEvidence": "content/completion/grade-six-data-mean-pending.json",
+      "productionEvidence": "content/completion/grade-two-calendar-pending.json",
       "nextAction": "Verify current production and complete remaining educational scope",
-      "lastCheckedAt": "2026-12-13T20:35:03.241404+00:00"
+      "lastCheckedAt": "2026-12-13T21:25:13.486665+00:00"
     },
     "toolsAndGames": {
       "target": 300,
@@ -2411,5 +2411,26 @@
     ],
     "liveUnion": 4,
     "localUnion": 14
+  },
+  "pendingGradeTwoCalendar": {
+    "cohort": "ב",
+    "subject": "לוח שנה",
+    "receipt": "grade-two-calendar-pending.json",
+    "liveNewDistinct": 0,
+    "localNewDistinct": 10,
+    "liveCounts": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "localCounts": [
+      10,
+      10,
+      10,
+      10
+    ],
+    "liveUnion": 0,
+    "localUnion": 10
   }
 }
