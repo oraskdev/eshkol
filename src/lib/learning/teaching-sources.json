@@ -18405,5 +18405,27 @@
     "url": "https://curriculum.gov.bc.ca/curriculum/mathematics/5/core",
     "checkedAt": "2026-12-13",
     "sourceSha256": "5b291f30ce7f7cc4786f9454d1dc7e1ae5be4cbc1164638e9fbd3bc178790c65"
+  },
+  {
+    "lesson": "reading-school-timetables",
+    "sheets": [
+      "time-museum-buses",
+      "time-theatre-reset",
+      "time-oven-batches",
+      "time-relay-clock",
+      "time-studio-overlap",
+      "time-water-turns",
+      "time-library-desk",
+      "time-ferry-connection",
+      "time-mobile-library",
+      "time-clock-repair"
+    ],
+    "issuer": "משרד החינוך של אנגליה",
+    "title": "National curriculum in England, Year 5 mathematics, Statistics",
+    "scope": "בתוכנית לשנה החמישית נדרשים השלמה, קריאה ופירוש של טבלאות, לרבות לוחות זמנים. כל הזמנים והאירועים בתרגילים מומצאים לצורכי לימוד.",
+    "printLabel": "DfE · Year 5 mathematics · Statistics",
+    "url": "https://www.gov.uk/government/publications/national-curriculum-in-england-mathematics-programmes-of-study/national-curriculum-in-england-mathematics-programmes-of-study",
+    "checkedAt": "2026-12-13",
+    "sourceSha256": "b7f484e03a7eb54279690427960e8f05f4480547caab3dee60c71d204ff39e10"
   }
 ]
