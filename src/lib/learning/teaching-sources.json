@@ -18330,5 +18330,27 @@
     "url": "https://www.gov.uk/government/publications/national-curriculum-in-england-mathematics-programmes-of-study/national-curriculum-in-england-mathematics-programmes-of-study",
     "checkedAt": "2026-12-13",
     "sourceSha256": "f7c04194264a6610d9e17ec8b075f3cdfd037ee9d5482754e154315ed26b9a68"
+  },
+  {
+    "lesson": "weekly-budget",
+    "sheets": [
+      "class-kiosk-change",
+      "reserve-first-week",
+      "fair-savings-calendar",
+      "bundle-price-choice",
+      "market-half-shekel",
+      "borrow-or-buy-stage",
+      "lost-ledger-line",
+      "repair-kit-share",
+      "donation-match-limit",
+      "rainy-day-deposit"
+    ],
+    "issuer": "משרד החינוך של קולומביה הבריטית",
+    "title": "Mathematics 4 · Financial literacy",
+    "scope": "בתוכנית לכיתה ד׳ מתרגלים החלטות על הוצאות, חיסכון ונתינה וחישוב סכומים ועודף. הסיפורים והמחירים בשקלים הם דוגמאות דמיוניות שנכתבו לתרגול.",
+    "printLabel": "BC · Mathematics 4 · Financial literacy",
+    "url": "https://curriculum.gov.bc.ca/curriculum/mathematics/4/core",
+    "checkedAt": "2026-12-13",
+    "sourceSha256": "8771c528e57abd279ea70b3bd0c7bf384cf577138cdcb414d929dabbaaa50a4a"
   }
 ]
