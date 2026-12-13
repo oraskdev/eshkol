@@ -111,11 +111,11 @@ export default async function GrowthPage({searchParams}:{searchParams:Promise<Gr
     prisma.learningEvent.groupBy({by:["kind"],where:{at:{gte:since,lt:until}},_count:{_all:true}}),
     prisma.learningConversion.groupBy({by:["action","stage"],where:{day:{gte:dayKey(since),lte:period.last}},_sum:{count:true}}),
     prisma.learningEvent.groupBy({by:["slug"],where:{at:{gte:since,lt:until},slug:{startsWith:"ws-"},kind:{in:["download","print","share","save"]}},_count:{slug:true},orderBy:{_count:{slug:"desc"}},take:20}),
-    prisma.publication.count({where:{channel:"news",status:"PUBLISHED",publishedAt:{gte:since,lt:until}}}),
+    prisma.publication.count({where:{channel:"news",status:"PUBLISHED",publishedAt:{gte:since,lt:until,lte:now}}}),
     prisma.radarRun.findFirst({where:{finishedAt:{not:null}},orderBy:{finishedAt:"desc"},select:{finishedAt:true,checked:true,published:true}}),
     prisma.editorialCharge.aggregate({where:{createdAt:{gte:monthStart}},_sum:{billedMicros:true}}),
     prisma.editorialCharge.aggregate({where:{createdAt:{gte:monthStart},billedMicros:null},_sum:{reservedMicros:true}}),
-    prisma.publication.groupBy({by:["channel"],where:{status:"PUBLISHED",publishedAt:{lte:now}},_count:{_all:true}})
+    prisma.publication.groupBy({by:["channel"],where:{status:"PUBLISHED",publishedAt:{lte:now}},_count:{_all:true},_max:{publishedAt:true}})
   ]);
   const lessons=allResources(), sheets=allWorksheets(), cov=coverage();
   const sheetBySlug=new Map(sheets.map(s=>["ws-"+s.slug,s]));
@@ -132,7 +132,10 @@ export default async function GrowthPage({searchParams}:{searchParams:Promise<Gr
     nationalTraffic({since: prior, until: priorUntil}, true), nationalPresence(now),
   ]);
   const guides=published.find(r=>r.channel==="magazine")?._count._all??0;
-  const newsTotal=published.find(r=>r.channel==="news")?._count._all??0;
+  const publicNews=published.find(r=>r.channel==="news");
+  const newsTotal=publicNews?._count._all??0;
+  const latestNews=publicNews?._max.publishedAt;
+  const hoursSinceNews=latestNews ? Math.floor((+now - +latestNews)/3_600_000) : null;
   const gscConfigured=isGscConfigured();
   const recommendations: {title:string; why:string; href:string}[]=[];
   const popular=topSheets.find(r=>sheetBySlug.has(r.slug));
@@ -150,6 +153,11 @@ export default async function GrowthPage({searchParams}:{searchParams:Promise<Gr
   if(disk.total&&disk.used/disk.total>=0.85) recommendations.unshift({title:"דיסק האחסון כמעט מלא",why:"בשימוש "+Math.round(100*disk.used/disk.total)+"% מהדיסק הקבוע. כשהוא מתמלא, איורים חדשים וקבצים שמועלים נכשלים. כדאי לבדוק את המרווח שנותר מעל סף האיורים ואת התיקיות הגדולות.",href:"#storage"});
   if(!gscConfigured) recommendations.push({title:"לחבר נתוני חיפוש אמיתיים",why:"אין תצורת Search Console. אי אפשר לדרג הזדמנויות לפי חשיפות ומיקומים אמיתיים עד לחיבור.",href:"/admin/analytics/search"});
   else recommendations.push({title:"לבדוק הזדמנויות אורגניות",why:"פתחו את דוח Google כדי לבדוק ביטויים ועמודים עם חשיפות ומיקום ממוצע 4–20.",href:"/admin/analytics/search"});
+  if(hoursSinceNews===null || hoursSinceNews>=24) recommendations.push({
+    title:hoursSinceNews===null ? "אין ידיעות שפורסמו" : "לא פורסמו חדשות ביממה האחרונה",
+    why:"סריקה יכולה להסתיים בלי פרסום. בדקו אם נמצאו ידיעות חדשות ואם הן ממתינות לאימות המקור או לביקורת.",
+    href:"/admin/learning"
+  });
   if(!radar?.finishedAt || +now - +radar.finishedAt>60*60*1000) recommendations.push({title:"לבדוק את מנוע החדשות",why:"לא זוהתה סריקה שהסתיימה בשעה האחרונה. בדקו זמינות ותור עבודה.",href:"/admin/learning"});
   return <div className="growth" dir="rtl">
     <header id="overview" className="growth-header">
@@ -185,7 +193,11 @@ export default async function GrowthPage({searchParams}:{searchParams:Promise<Gr
     </div>
     <div id="growth-funnel"><Panel title="הרשמה לפי פעולה"><p className="growth-muted">ספירות ממבקרים שאישרו מדידה. היחס בין אירועים אינו שיעור המרה של אנשים ייחודיים. הטווח לפי ימי המדידה.</p><div className="growth-table"><table><thead><tr><th>פעולה</th><th>פתיחת טופס</th><th>הרשמות</th><th>כניסות</th><th>יחס הרשמות/פתיחות</th></tr></thead><tbody>{sortedFunnel.map(([a,v])=><tr key={a}><td>{actionLabel(a)}</td><td>{fmt(v.prompt)}</td><td>{fmt(v.registered)}</td><td>{fmt(v.login)}</td><td>{rate(v.registered,v.prompt)}</td></tr>)}</tbody></table>{!sortedFunnel.length&&<Empty/>}</div></Panel></div>
     <div className="growth-grid">
-      <Panel id="news" title="מלאי תוכן והפקה"><div className="growth-mini-metrics"><Metric label="דפי עבודה" value={fmt(sheets.length)} hint="קטלוג ציבורי"/><Metric label="שיעורים" value={fmt(lessons.length)} hint="קטלוג ציבורי"/><Metric label="מדריכי מגזין" value={fmt(guides)} hint="פורסמו"/><Metric label="חדשות" value={fmt(newsTotal)} hint={fmt(news)+" בטווח"}/></div><p>סריקת חדשות אחרונה שהושלמה: {radar?.finishedAt?radar.finishedAt.toLocaleString("he-IL",{timeZone:"Asia/Jerusalem"}):"אין נתון"}.</p><Link prefetch={false} href="/admin/learning">לניהול התוכן והמערכת ←</Link></Panel>
+      <Panel id="news" title="מלאי תוכן והפקה"><div className="growth-mini-metrics"><Metric label="דפי עבודה" value={fmt(sheets.length)} hint="קטלוג ציבורי"/><Metric label="שיעורים" value={fmt(lessons.length)} hint="קטלוג ציבורי"/><Metric label="מדריכי מגזין" value={fmt(guides)} hint="פורסמו"/><Metric label="חדשות" value={fmt(newsTotal)} hint={fmt(news)+" בטווח"}/></div>
+        <p id="news-freshness">פרסום אחרון בחדשות נכון לעכשיו (שעון ישראל): {latestNews && hoursSinceNews!==null ?
+          <><time dateTime={latestNews.toISOString()}>{latestNews.toLocaleString("he-IL",{timeZone:"Asia/Jerusalem"})}</time> · {hoursSinceNews===0 ? "בשעה האחרונה" : "שעות מלאות מאז הפרסום: "+fmt(hoursSinceNews)}</>
+          : "טרם פורסמו ידיעות"}</p>
+        <p>סריקת חדשות אחרונה שהושלמה: {radar?.finishedAt?radar.finishedAt.toLocaleString("he-IL",{timeZone:"Asia/Jerusalem"}):"אין נתון"}.</p><Link prefetch={false} href="/admin/learning">לניהול התוכן והמערכת ←</Link></Panel>
       <Panel title="SEO ומנועי חיפוש"><p>Google Search Console: {gscConfigured?"קיימת תצורה. הסיכומים השמורים מוצגים גם כשהחיבור אינו זמין.":"אין חיבור מוגדר כעת. סיכומים קודמים עשויים להישאר זמינים."}</p><p>מפת האתר: <a href="/sitemap.xml" target="_blank" rel="noopener">sitemap.xml</a></p><IndexingTrend/><Link prefetch={false} href="/admin/analytics/search">ביצועי Google, בדיקת אינדוקס ומפות ←</Link><p><a href="https://www.bing.com/webmasters/" target="_blank" rel="noopener">Bing Webmaster Tools ←</a></p></Panel>
     </div>
     <CalendarInventory/>
