@@ -16915,13 +16915,13 @@
   {
     "lesson": "simple-random-sample-lottery",
     "sheets": [],
-    "issuer": "ויקיפדיה",
-    "title": "Simple random sample",
-    "scope": "הערך מגדיר מדגם מקרי פשוט כבחירה שבה לכל קבוצה של k פרטים יש אותו סיכוי, ומביא את דוגמת הכיתה שבה מגרילים טור שלם כמקרה שבו לכל תלמיד יש אותו סיכוי אך זה אינו מדגם מקרי פשוט. מספרי הכיתה ובית הספר נכתבו לתרגול.",
-    "printLabel": "Wikipedia (English), Simple random sample",
-    "url": "https://en.wikipedia.org/wiki/Simple_random_sample",
-    "checkedAt": "2026-12-06",
-    "sourceSha256": "14f6b2012e1d12456a3190ddc8babfbb7f9843b8f03466c65eb11ccc994ecb4d"
+    "issuer": "Statistics Canada",
+    "title": "3.2.2 Probability sampling",
+    "scope": "הסעיף על מדגם מקרי פשוט מסביר את הצורך ברשימה מלאה ובסיכוי שווה לכל מדגם אפשרי בגודל שנקבע. התרגילים מדגימים בחירה ללא החזרה.",
+    "printLabel": "Statistics Canada · Probability sampling",
+    "url": "https://www150.statcan.gc.ca/n1/edu/power-pouvoir/ch13/prob/5214899-eng.htm",
+    "checkedAt": "2026-12-13",
+    "sourceSha256": "33646303db01631a0ccee4fdc40133bff97a98f1532174cc6ceb3172cf3d070e"
   },
   {
     "lesson": "compare-two-box-plots",

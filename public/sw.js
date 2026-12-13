@@ -45,17 +45,17 @@ self.addEventListener("fetch", (event) => {
       // retry a request automatically or substitute content for an auth gate.
       if (req.destination !== "document" || response.redirected ||
           ![502, 503, 504].includes(response.status) ||
-          !(url.pathname === "/" || /^\/learn\/[a-z0-9-]+\/?$/.test(url.pathname))) {
+          !(url.pathname === "/" || /^\/learn(?:\/[a-z0-9-]+)?\/?$/.test(url.pathname))) {
         return response;
       }
-      return temporaryOutage(response);
+      return temporaryOutage(response, /^\/learn\/?$/.test(url.pathname));
     }, () => caches.match("/offline")));
   }
 });
 
 // No app assets are required while the server is restarting. An empty relative
 // link retries the same path and query without interpolating visitor data.
-function temporaryOutage(response) {
+function temporaryOutage(response, library) {
   const headers = new Headers({
     "Content-Type": "text/html; charset=utf-8",
     "Cache-Control": "private, no-store",
@@ -85,7 +85,9 @@ summary{display:list-item;color:#164879;padding-inline:0}
 <p>השרת לא הצליח להציג את העמוד. אפשר לנסות לפתוח אותו שוב בעוד דקה.</p>
 <a href="">ניסיון נוסף באותו עמוד</a>
 <aside aria-label="אתגר קצר"><strong>בינתיים, שאלה קטנה</strong>
-<p>מתוך 20 דקות של משחק, 3 דקות הוקדשו להפסקה. כמה אחוזים מהזמן שיחקו?</p>
-<details><summary>הצגת הפתרון</summary>שיחקו 17 דקות. כל דקה היא 5 אחוזים מהזמן, ולכן שיחקו 85 אחוזים מהזמן.</details></aside>
+${library ? `<p>בחמישה משחקים הובקעו 0, 1, 1, 3 ו־5 שערים. מה החציון ומה הממוצע?</p>
+<details><summary>הצגת הפתרון</summary>החציון הוא שער אחד, הערך השלישי ברשימה המסודרת. בסך הכול הובקעו עשרה שערים בחמישה משחקים, ולכן הממוצע הוא שני שערים למשחק.</details>`
+: `<p>מתוך 20 דקות של משחק, 3 דקות הוקדשו להפסקה. כמה אחוזים מהזמן שיחקו?</p>
+<details><summary>הצגת הפתרון</summary>שיחקו 17 דקות. כל דקה היא 5 אחוזים מהזמן, ולכן שיחקו 85 אחוזים מהזמן.</details>`}</aside>
 </main></body></html>`, { status: response.status, headers });
 }
