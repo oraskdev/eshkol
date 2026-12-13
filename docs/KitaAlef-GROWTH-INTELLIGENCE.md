@@ -273,3 +273,7 @@ The directory reached 300 distinct schedules. A date-range check shows consecuti
 ## 2026-12-13 article images and computer science practice
 
 [Release verification](KitaAlef-IMAGE-SIZING-2026-12-13.md) covers single-size image rendering, two interactive lessons and 24 verified exercises.
+
+## 2026-12-13 comparing views and teaching money decisions
+
+[Release verification](KitaAlef-PAIRED-VIEWS-BUDGET-2026-12-13.md) covers completed dates in the national dashboard, 24 new problems and 240 earlier tasks verified against print records.

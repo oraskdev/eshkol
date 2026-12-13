@@ -1,0 +1,520 @@
+{
+  "asOf": "2026-12-13T07:20:20.185Z",
+  "previousRelease": "40e6a86f06856815572cfb07701e1ff33ab5fc74",
+  "render": {
+    "id": "dep-dcf45qd9el5s739v35bg",
+    "status": "live",
+    "release": "cab829b464a9996e98071bd8dfb0c55c847767b2",
+    "finishedAt": "2026-12-13T07:19:14.600038Z"
+  },
+  "source": "b0efd6ca8bc434f2d219ae34cfc548a44cdcb8b8",
+  "handoff": "https://github.com/oraskdev/eshkol/pull/464",
+  "production": "https://github.com/oraskdev/eshkol/pull/465",
+  "hostedChecks": [
+    "https://github.com/oraskdev/eshkol/actions/runs/49078696907/job/150968546111",
+    "https://github.com/oraskdev/eshkol/actions/runs/49079678658/job/150971613606"
+  ],
+  "localTests": 1286,
+  "localTypecheck": true,
+  "isolatedAuthAndFixture": {
+    "guest": {
+      "page": 307,
+      "csv": 307,
+      "cache": "private, no-store, max-age=0",
+      "csvCache": "private, no-store, max-age=0",
+      "robots": "noindex, nofollow, noarchive",
+      "ga": false
+    },
+    "admin": {
+      "page": 404,
+      "csv": 403,
+      "cache": "no-store",
+      "csvCache": "private, no-store, max-age=0",
+      "robots": "noindex, nofollow, noarchive",
+      "ga": false
+    },
+    "national": {
+      "page": 200,
+      "csv": 200,
+      "cache": "no-store",
+      "csvCache": "private, no-store, max-age=0",
+      "robots": "noindex, nofollow, noarchive",
+      "ga": true
+    },
+    "paired": {
+      "dates": 1,
+      "google": 14,
+      "local": 8
+    },
+    "newsAge": true,
+    "sectionChecks": true,
+    "widths": [
+      320,
+      390,
+      430,
+      768,
+      1440
+    ],
+    "fresh": true,
+    "unavailable": true,
+    "none": true,
+    "pageErrors": []
+  },
+  "liveGuest": [
+    {
+      "path": "/admin/growth",
+      "status": 307,
+      "cache": "private, no-store, max-age=0",
+      "robots": "noindex, nofollow, noarchive"
+    },
+    {
+      "path": "/admin/growth/export",
+      "status": 307,
+      "cache": "private, no-store, max-age=0",
+      "robots": "noindex, nofollow, noarchive"
+    }
+  ],
+  "publicLessons": [
+    {
+      "url": "https://kitaalef.com/learn/pocket-money-savings-goal",
+      "canonical": true,
+      "crawlAllowed": true,
+      "questions": 12
+    },
+    {
+      "url": "https://kitaalef.com/learn/needs-versus-wants",
+      "canonical": true,
+      "crawlAllowed": true,
+      "questions": 12
+    }
+  ],
+  "lessonViewportChecks": [
+    {
+      "slug": "pocket-money-savings-goal",
+      "width": 320,
+      "overflow": 0,
+      "keyboard": true,
+      "reset": true,
+      "axe": null,
+      "crossLink": true,
+      "priceChange": true
+    },
+    {
+      "slug": "pocket-money-savings-goal",
+      "width": 390,
+      "overflow": 0,
+      "keyboard": true,
+      "reset": true,
+      "axe": [],
+      "crossLink": true,
+      "priceChange": true
+    },
+    {
+      "slug": "pocket-money-savings-goal",
+      "width": 430,
+      "overflow": 0,
+      "keyboard": true,
+      "reset": true,
+      "axe": null,
+      "crossLink": true,
+      "priceChange": true
+    },
+    {
+      "slug": "pocket-money-savings-goal",
+      "width": 768,
+      "overflow": 0,
+      "keyboard": true,
+      "reset": true,
+      "axe": null,
+      "crossLink": true,
+      "priceChange": true
+    },
+    {
+      "slug": "pocket-money-savings-goal",
+      "width": 1440,
+      "overflow": 0,
+      "keyboard": true,
+      "reset": true,
+      "axe": null,
+      "crossLink": true,
+      "priceChange": true
+    },
+    {
+      "slug": "needs-versus-wants",
+      "width": 320,
+      "overflow": 0,
+      "keyboard": true,
+      "reset": true,
+      "axe": null,
+      "crossLink": true,
+      "priceChange": true
+    },
+    {
+      "slug": "needs-versus-wants",
+      "width": 390,
+      "overflow": 0,
+      "keyboard": true,
+      "reset": true,
+      "axe": [],
+      "crossLink": true,
+      "priceChange": true
+    },
+    {
+      "slug": "needs-versus-wants",
+      "width": 430,
+      "overflow": 0,
+      "keyboard": true,
+      "reset": true,
+      "axe": null,
+      "crossLink": true,
+      "priceChange": true
+    },
+    {
+      "slug": "needs-versus-wants",
+      "width": 768,
+      "overflow": 0,
+      "keyboard": true,
+      "reset": true,
+      "axe": null,
+      "crossLink": true,
+      "priceChange": true
+    },
+    {
+      "slug": "needs-versus-wants",
+      "width": 1440,
+      "overflow": 0,
+      "keyboard": true,
+      "reset": true,
+      "axe": null,
+      "crossLink": true,
+      "priceChange": true
+    }
+  ],
+  "protectedLessonChecks": [
+    {
+      "slug": "pocket-money-savings-goal",
+      "tasks": 12,
+      "pages": 8,
+      "qr": [
+        {
+          "page": 1,
+          "url": "https://kitaalef.com/learn/pocket-money-savings-goal"
+        },
+        {
+          "page": 2,
+          "url": "https://kitaalef.com/learn/pocket-money-savings-goal"
+        },
+        {
+          "page": 3,
+          "url": "https://kitaalef.com/learn/pocket-money-savings-goal"
+        },
+        {
+          "page": 4,
+          "url": "https://kitaalef.com/learn/pocket-money-savings-goal"
+        },
+        {
+          "page": 5,
+          "url": "https://kitaalef.com/learn/pocket-money-savings-goal"
+        },
+        {
+          "page": 6,
+          "url": "https://kitaalef.com/learn/pocket-money-savings-goal"
+        },
+        {
+          "page": 7,
+          "url": "https://kitaalef.com/learn/pocket-money-savings-goal"
+        },
+        {
+          "page": 8,
+          "url": "https://kitaalef.com/learn/pocket-money-savings-goal"
+        }
+      ],
+      "sha256": "144093c930179e56ec13cc9fbb76a7fa7451341c62b3f404aea781609e57586d",
+      "previewSHA256": "1a0f3d965ed0ac0a9bbded01303641bf832cd7de6fb725d89c8d6d7615ec3b27",
+      "previewDifference": 0.887,
+      "watermarks": 8,
+      "quiz": true,
+      "guest": 401,
+      "otherAccount": 403
+    },
+    {
+      "slug": "needs-versus-wants",
+      "tasks": 12,
+      "pages": 8,
+      "qr": [
+        {
+          "page": 1,
+          "url": "https://kitaalef.com/learn/needs-versus-wants"
+        },
+        {
+          "page": 2,
+          "url": "https://kitaalef.com/learn/needs-versus-wants"
+        },
+        {
+          "page": 3,
+          "url": "https://kitaalef.com/learn/needs-versus-wants"
+        },
+        {
+          "page": 4,
+          "url": "https://kitaalef.com/learn/needs-versus-wants"
+        },
+        {
+          "page": 5,
+          "url": "https://kitaalef.com/learn/needs-versus-wants"
+        },
+        {
+          "page": 6,
+          "url": "https://kitaalef.com/learn/needs-versus-wants"
+        },
+        {
+          "page": 7,
+          "url": "https://kitaalef.com/learn/needs-versus-wants"
+        },
+        {
+          "page": 8,
+          "url": "https://kitaalef.com/learn/needs-versus-wants"
+        }
+      ],
+      "sha256": "dec47d5efb2635f1df81ed6c666f7fd30e819374d885f7f0541613086f2c354b",
+      "previewSHA256": "b63d10bb3fff71fb7976886cb8b010d9838978a430b8ed5bdfbee3a4e2be7714",
+      "previewDifference": 0.924,
+      "watermarks": 8,
+      "quiz": true,
+      "guest": 401,
+      "otherAccount": 403
+    }
+  ],
+  "sitemaps": [
+    {
+      "url": "https://kitaalef.com/sitemap.xml",
+      "result": "pass"
+    },
+    {
+      "url": "https://kitaalef.com/sitemaps/site.xml",
+      "entries": 25,
+      "result": "pass"
+    },
+    {
+      "url": "https://kitaalef.com/sitemaps/learning.xml",
+      "entries": 2031,
+      "result": "pass"
+    },
+    {
+      "url": "https://kitaalef.com/sitemaps/worksheets.xml",
+      "entries": 5718,
+      "result": "pass"
+    },
+    {
+      "url": "https://kitaalef.com/sitemaps/kindergarten.xml",
+      "entries": 402,
+      "result": "pass"
+    },
+    {
+      "url": "https://kitaalef.com/sitemaps/teachers.xml",
+      "entries": 7,
+      "result": "pass"
+    },
+    {
+      "url": "https://kitaalef.com/sitemaps/parents.xml",
+      "entries": 1,
+      "result": "pass"
+    },
+    {
+      "url": "https://kitaalef.com/sitemaps/students.xml",
+      "entries": 1,
+      "result": "pass"
+    },
+    {
+      "url": "https://kitaalef.com/sitemaps/exams.xml",
+      "entries": 2,
+      "result": "pass"
+    },
+    {
+      "url": "https://kitaalef.com/sitemaps/games.xml",
+      "entries": 32,
+      "result": "pass"
+    },
+    {
+      "url": "https://kitaalef.com/sitemaps/tools.xml",
+      "entries": 272,
+      "result": "pass"
+    },
+    {
+      "url": "https://kitaalef.com/sitemaps/calendar.xml",
+      "entries": 301,
+      "result": "pass"
+    },
+    {
+      "url": "https://kitaalef.com/sitemaps/magazine.xml",
+      "entries": 2248,
+      "result": "pass"
+    },
+    {
+      "url": "https://kitaalef.com/sitemaps/news.xml",
+      "entries": 4,
+      "result": "pass"
+    },
+    {
+      "url": "https://kitaalef.com/sitemaps/recent-news.xml",
+      "entries": 2,
+      "result": "pass"
+    },
+    {
+      "url": "https://kitaalef.com/sitemaps/languages.xml",
+      "entries": 6,
+      "result": "pass"
+    }
+  ],
+  "eligibleInventory": {
+    "eligibleCoverage": {
+      "total": 2548,
+      "satisfied": 1240,
+      "remaining": 1308,
+      "empty": 355
+    },
+    "eligiblePairs": 637,
+    "policy": "age-matched-source-v1"
+  },
+  "counts": {
+    "guides": 2238,
+    "lessons": 2030,
+    "worksheets": 5614,
+    "workedExercises": 2901,
+    "detailedExplanations": 1025,
+    "calendarAndInstitutionPages": 300,
+    "games": 31,
+    "toolsAndGames": 301,
+    "calendarPages": 300,
+    "institutions": 56,
+    "healthyNewsSources": 103,
+    "publicPagesExcludingNews": 10502,
+    "reviewedIntents": 824,
+    "reviewedPhrases": 4739
+  },
+  "distinctPublicCanonicals": 11044,
+  "newsFeed": {
+    "items": 4,
+    "latest": "2026-12-13T00:28:32+00:00"
+  },
+  "non200ProgressPolls": [
+    "2026-12-13T07:17:41Z 502",
+    "2026-12-13T07:17:57Z 502",
+    "2026-12-13T07:18:14Z 502",
+    "2026-12-13T07:18:30Z 502",
+    "2026-12-13T07:18:46Z 502",
+    "2026-12-13T07:19:03Z 502",
+    "2026-12-13T07:19:20Z 502"
+  ],
+  "limitations": [
+    "Google, Bing and signed-in production admin outcomes are unconfirmed. Signed-in role checks used isolated fixtures.",
+    "QA learner downloads and quizzes used two existing test accounts. Exclude this activity from interpretation of traffic.",
+    "Do not infer indexed URLs or increased audience from sitemap or crawl checks.",
+    "No subscription, limit or network changes."
+  ],
+  "lessonSources": [
+    {
+      "url": "https://curriculum.gov.bc.ca/curriculum/mathematics/4/core",
+      "sha256": "8771c528e57abd279ea70b3bd0c7bf384cf577138cdcb414d929dabbaaa50a4a"
+    },
+    {
+      "url": "https://curriculum.gov.bc.ca/curriculum/mathematics/5/core",
+      "sha256": "5b291f30ce7f7cc4786f9454d1dc7e1ae5be4cbc1164638e9fbd3bc178790c65"
+    },
+    {
+      "url": "https://curriculum.gov.bc.ca/curriculum/mathematics/6/core",
+      "sha256": "234985246cfe80271b771ef851237b22c282bdcfe266cc3ab8bf8e2ca3ebebf0"
+    }
+  ],
+  "installed": {
+    "current": "https://kitaalef.com/sw.js",
+    "cache": true,
+    "offline": true,
+    "controlled": true,
+    "offlineAndBack": true
+  },
+  "isolatedGatewayReplay": {
+    "isolated": true,
+    "result": [
+      {
+        "path": "/",
+        "status": 502,
+        "recovered": true,
+        "widths": [
+          320,
+          390,
+          430,
+          768,
+          1440
+        ]
+      },
+      {
+        "path": "/learn/uptime-percent?demo=23",
+        "status": 503,
+        "recovered": true,
+        "widths": [
+          320,
+          390,
+          430,
+          768,
+          1440
+        ]
+      },
+      {
+        "path": "/learn?q=demo=23",
+        "status": 502,
+        "recovered": true,
+        "widths": [
+          320,
+          390,
+          430,
+          768,
+          1440
+        ]
+      },
+      {
+        "path": "/learn",
+        "status": 503,
+        "recovered": true,
+        "widths": [
+          320,
+          390,
+          430,
+          768,
+          1440
+        ]
+      },
+      {
+        "path": "/learn/?band=7",
+        "status": 504,
+        "recovered": true,
+        "widths": [
+          320,
+          390,
+          430,
+          768,
+          1440
+        ]
+      }
+    ],
+    "unchangedRoutes": 4,
+    "keys": [
+      "/icons/icon-192.png",
+      "/icons/icon-512.png",
+      "/offline"
+    ],
+    "workerSha256": "284d568d88627d1970b7467cd45e6c78f34a522318d9a93b68b5ab6137a66328"
+  },
+  "updatedLessonLastmod": "2026-12-13",
+  "previousAccepted": 2637,
+  "newLessonExercises": 24,
+  "previouslyPrintedTasksReconciled": 240,
+  "priorReceiptsAndReleases": {
+    "grade-one-length-measurement-live.json": "ae77d3534e542f2a83d6eab9ea72fb3bde896e59",
+    "grade-two-length-measurement-live.json": "abad8962fa6534ca424ddc43ad8c066274d05ae3",
+    "grade-three-length-measurement-live.json": "f0f07dca0806ae30569688f72b9a1f74991bb21f",
+    "grade-four-holidays-live.json": "b42dd3bd686943888a53fe572688030e419f36fc",
+    "grade-four-pictograms-live.json": "c64736f7f77c85984780e83b8a95adc0832e8d80",
+    "grade-four-budget-live.json": "40e6a86f06856815572cfb07701e1ff33ab5fc74"
+  },
+  "lessonUrlsAdded": 0
+}

@@ -1,7 +1,7 @@
 {
   "specification": "Master Completion, Growth Intelligence & Autonomous Operations, sections 1–26",
-  "verifiedAt": "2026-12-13T05:53:39.422422+00:00",
-  "verifiedRelease": "40e6a86f06856815572cfb07701e1ff33ab5fc74",
+  "verifiedAt": "2026-12-13T07:20:20.185Z",
+  "verifiedRelease": "cab829b464a9996e98071bd8dfb0c55c847767b2",
   "worksheetsAutomation": "Automation_e58f29f628588191a7618304ed85e1d5",
   "growthAutomation": "Automation_129a876ce01081918ed3114a92204970",
   "terms": "Coverage pairs without age-matched primary evidence are tracked separately. Public URLs, distinct worked prompts, explanation sections, computer capabilities and provider index membership are different measurements.",
@@ -43,7 +43,7 @@
       "status": "in_progress",
       "productionEvidence": "docs/evidence/KitaAlef-measurement-previews.zip",
       "nextAction": "Verify every section, date selector, drilldown, export, theme and access role.",
-      "lastCheckedAt": "2026-12-12T10:30:33.407347+00:00",
+      "lastCheckedAt": "2026-12-13T07:20:20.185Z",
       "calendarInventoryEvidence": "content/completion/calendar-outlook-live.json",
       "indexingHistoryEvidence": "content/completion/decimal-grids-live.json",
       "indexingHistoryVerification": "Stored Google snapshots separate indexed, inspected and unchecked URLs. Verified missing dates, empty history, stale totals, zero and unknown counts on an isolated database. Live privileged verification remains pending.",
@@ -54,7 +54,9 @@
       "draftChecksEvidence": "content/completion/primes-draft-live.json",
       "draftChecksVerification": "Verified eight fixed categories for draft failures and corrected author instructions. Nine isolated holds grouped by seven reasons without free text. Live privileged verification remains pending.",
       "calendarRangeEvidence": "content/completion/calendar-ranges-live.json",
-      "calendarRangeVerification": "Private role tests verified ordered review links for ended schedules. New public date windows, calendar sitemap and print verified live. Live national session still unverified."
+      "calendarRangeVerification": "Private role tests verified ordered review links for ended schedules. New public date windows, calendar sitemap and print verified live. Live national session still unverified.",
+      "pairedViewsEvidence": "content/completion/paired-views-budget-live.json",
+      "pairedViewsChecks": "Matched visible views on completed dates in isolated tests. Production guest restrictions passed. Live signed-in provider comparison remains unconfirmed."
     },
     {
       "section": "4",
@@ -67,13 +69,15 @@
       "status": "in_progress",
       "productionEvidence": "content/completion/daily-ga4-union-live.json",
       "nextAction": "Drill down into aggregate acquisition and registration signals and validate attribution from real consented data.",
-      "lastCheckedAt": "2026-12-12T21:21:32.657Z",
+      "lastCheckedAt": "2026-12-13T07:20:20.185Z",
       "ga4TimingEvidence": "content/completion/time-intervals-live.json",
       "ga4TimingVerification": "Report check timestamp, time-zone boundary checks and sampling and threshold flags tested locally. Live GA4 data remains unverified.",
       "dailyChartEvidence": "content/completion/fraction-groups-live.json",
       "dailyChartVerification": "Isolated super-admin browser test verified missing, partial and suppressed days and a peak-day acquisition link. Live privileged review pending.",
       "trafficCsvEvidence": "content/completion/fraction-strips-live.json",
-      "trafficCsvVerification": "Isolated database and browser tests verified date gaps, suppression in CSV, source exclusion, access and visible-day totals. Live privileged review pending."
+      "trafficCsvVerification": "Isolated database and browser tests verified date gaps, suppression in CSV, source exclusion, access and visible-day totals. Live privileged review pending.",
+      "pairedViewsEvidence": "content/completion/paired-views-budget-live.json",
+      "pairedViewsChecks": "Matched visible views on completed dates in isolated tests. Production guest restrictions passed. Live signed-in provider comparison remains unconfirmed."
     },
     {
       "section": "5",
@@ -138,13 +142,13 @@
       "requirement": "Educational library",
       "target": "See numerical targets",
       "verifiedProductionCount": null,
-      "remaining": "47,363 worked exercises remain against the 50,000 target.",
-      "qualityVerification": "Two existing computer science lessons gained 24 checked exercises. Both protected prints, 16 QR codes and two live quizzes passed.",
+      "remaining": "47,099 worked exercises remain against the 50,000 target.",
+      "qualityVerification": "Two existing lessons gained 24 checked money problems. Signed PDFs, 16 QR footers and both quizzes passed. Another 240 earlier tasks matched six sets of prior print receipts.",
       "dependencies": "Curriculum, sources and editorial proof",
       "status": "in_progress",
-      "productionEvidence": "content/completion/image-sizing-live.json",
+      "productionEvidence": "content/completion/paired-views-budget-live.json",
       "nextAction": "Continue adding original practice to existing lessons with a documented learning gap. Check each numerical result independently and verify the signed print output.",
-      "lastCheckedAt": "2026-12-13T03:31:28.397Z",
+      "lastCheckedAt": "2026-12-13T07:20:20.185Z",
       "clockReadingEvidence": "content/completion/clock-reading-live.json",
       "lengthExplorerEvidence": "content/completion/length-explorer-live.json",
       "massVolumeLabEvidence": "content/completion/mass-volume-lab-live.json",
@@ -332,13 +336,15 @@
       "status": "in_progress",
       "productionEvidence": "docs/evidence/KitaAlef-measurement-previews.zip",
       "nextAction": "Attach verified modification metadata to changed static lessons and confirm provider read evidence when authorized.",
-      "lastCheckedAt": "2026-12-12T10:30:33.407347+00:00",
+      "lastCheckedAt": "2026-12-13T07:20:20.185Z",
       "indexingHistoryEvidence": "content/completion/decimal-grids-live.json",
       "indexingHistoryVerification": "Stored Google snapshots separate indexed, inspected and unchecked URLs. Verified missing dates, empty history, stale totals, zero and unknown counts on an isolated database. Live privileged verification remains pending.",
       "inspectionSectionsEvidence": "content/completion/place-value-live.json",
       "inspectionSectionsVerification": "Verified the latest section totals and independent sitewide outcomes on an isolated database. Missing or inconsistent data is unavailable. Live privileged verification remains pending.",
       "calendarRangeEvidence": "content/completion/calendar-ranges-live.json",
-      "calendarRangeVerification": "Private role tests verified ordered review links for ended schedules. New public date windows, calendar sitemap and print verified live. Live national session still unverified."
+      "calendarRangeVerification": "Private role tests verified ordered review links for ended schedules. New public date windows, calendar sitemap and print verified live. Live national session still unverified.",
+      "budgetLessonEvidence": "content/completion/paired-views-budget-live.json",
+      "budgetLessonChecks": "Validated sitemap index, 14 content maps, languages, canonical URLs and revision dates of two updated lessons. Indexing remains unconfirmed."
     },
     {
       "section": "19",
@@ -366,9 +372,11 @@
       "status": "in_progress",
       "productionEvidence": "https://kitaalef.com/api/editorial/progress",
       "nextAction": "Recheck accessibility, installed mode, offline boundaries and recovery flows.",
-      "lastCheckedAt": "2026-12-13T03:31:28.397Z",
+      "lastCheckedAt": "2026-12-13T07:20:20.185Z",
       "recoveryEvidence": "content/completion/image-sizing-live.json",
-      "recoveryChecks": "Installed worker served offline navigation and returned online. Isolated replay of production worker preserved gateway status and filtered library URLs. Uncontrolled first visits remain exposed during restarts."
+      "recoveryChecks": "Installed worker served offline navigation and returned online. Isolated replay of production worker preserved gateway status and filtered library URLs. Uncontrolled first visits remain exposed during restarts.",
+      "budgetPracticeEvidence": "content/completion/paired-views-budget-live.json",
+      "budgetPracticeChecks": "Checked signed lesson prints, guest gates, offline fallback, reconnection and exercise controls at five widths. National and classroom roles used local fixtures."
     },
     {
       "section": "21",
@@ -447,9 +455,11 @@
       "status": "in_progress",
       "productionEvidence": "docs/evidence/KitaAlef-measurement-previews.zip",
       "nextAction": "Attach production receipts and identify credentials or environments still needed.",
-      "lastCheckedAt": "2026-12-12T10:30:33.407347+00:00",
+      "lastCheckedAt": "2026-12-13T07:20:20.185Z",
       "calendarRangeEvidence": "content/completion/calendar-ranges-live.json",
-      "calendarRangeVerification": "Private role tests verified ordered review links for ended schedules. New public date windows, calendar sitemap and print verified live. Live national session still unverified."
+      "calendarRangeVerification": "Private role tests verified ordered review links for ended schedules. New public date windows, calendar sitemap and print verified live. Live national session still unverified.",
+      "budgetPracticeEvidence": "content/completion/paired-views-budget-live.json",
+      "budgetPracticeChecks": "Checked signed lesson prints, guest gates, offline fallback, reconnection and exercise controls at five widths. National and classroom roles used local fixtures."
     },
     {
       "section": "26",
@@ -486,9 +496,9 @@
       "qualityVerification": "Resource-level acceptance receipts and live catalogue; further review tracked separately",
       "dependencies": "Verified educational resources",
       "status": "met",
-      "productionEvidence": "content/completion/image-sizing-live.json",
+      "productionEvidence": "content/completion/paired-views-budget-live.json",
       "nextAction": "Verify current production and complete remaining educational scope",
-      "lastCheckedAt": "2026-12-13T03:31:28.397Z"
+      "lastCheckedAt": "2026-12-13T07:20:20.185Z"
     },
     "lessons": {
       "target": 2000,
@@ -497,9 +507,9 @@
       "qualityVerification": "Resource-level acceptance receipts and live catalogue; further review tracked separately",
       "dependencies": "Verified educational resources",
       "status": "met",
-      "productionEvidence": "content/completion/image-sizing-live.json",
+      "productionEvidence": "content/completion/paired-views-budget-live.json",
       "nextAction": "Verify current production and complete remaining educational scope",
-      "lastCheckedAt": "2026-12-13T03:31:28.397Z"
+      "lastCheckedAt": "2026-12-13T07:20:20.185Z"
     },
     "worksheets": {
       "target": 5000,
@@ -519,9 +529,9 @@
       "qualityVerification": "Resource-level acceptance receipts and live catalogue; further review tracked separately",
       "dependencies": "Verified educational resources",
       "status": "complete",
-      "productionEvidence": "content/completion/image-sizing-live.json",
+      "productionEvidence": "content/completion/paired-views-budget-live.json",
       "nextAction": "Verify current production and complete remaining educational scope",
-      "lastCheckedAt": "2026-12-13T03:31:28.397Z"
+      "lastCheckedAt": "2026-12-13T07:20:20.185Z"
     },
     "games": {
       "target": 30,
@@ -530,9 +540,9 @@
       "qualityVerification": "Resource-level acceptance receipts and live catalogue; further review tracked separately",
       "dependencies": "Verified educational resources",
       "status": "complete",
-      "productionEvidence": "content/completion/image-sizing-live.json",
+      "productionEvidence": "content/completion/paired-views-budget-live.json",
       "nextAction": "Verify current production and complete remaining educational scope",
-      "lastCheckedAt": "2026-12-13T03:31:28.397Z"
+      "lastCheckedAt": "2026-12-13T07:20:20.185Z"
     },
     "calendarPages": {
       "target": 100,
@@ -541,9 +551,9 @@
       "qualityVerification": "Resource-level acceptance receipts and live catalogue; further review tracked separately",
       "dependencies": "Verified educational resources",
       "status": "complete",
-      "productionEvidence": "content/completion/image-sizing-live.json",
+      "productionEvidence": "content/completion/paired-views-budget-live.json",
       "nextAction": "Verify current production and complete remaining educational scope",
-      "lastCheckedAt": "2026-12-13T03:31:28.397Z"
+      "lastCheckedAt": "2026-12-13T07:20:20.185Z"
     },
     "institutions": {
       "target": 40,
@@ -552,9 +562,9 @@
       "qualityVerification": "Resource-level acceptance receipts and live catalogue; further review tracked separately",
       "dependencies": "Verified educational resources",
       "status": "complete",
-      "productionEvidence": "content/completion/image-sizing-live.json",
+      "productionEvidence": "content/completion/paired-views-budget-live.json",
       "nextAction": "Verify current production and complete remaining educational scope",
-      "lastCheckedAt": "2026-12-13T03:31:28.397Z"
+      "lastCheckedAt": "2026-12-13T07:20:20.185Z"
     },
     "healthyNewsSources": {
       "target": 100,
@@ -563,20 +573,20 @@
       "qualityVerification": "Resource-level acceptance receipts and live catalogue; further review tracked separately",
       "dependencies": "Verified educational resources",
       "status": "complete",
-      "productionEvidence": "content/completion/image-sizing-live.json",
+      "productionEvidence": "content/completion/paired-views-budget-live.json",
       "nextAction": "Verify current production and complete remaining educational scope",
-      "lastCheckedAt": "2026-12-13T03:31:28.397Z"
+      "lastCheckedAt": "2026-12-13T07:20:20.185Z"
     },
     "publicPagesExcludingNews": {
       "target": 9600,
-      "verifiedProductionCount": 10482,
+      "verifiedProductionCount": 10502,
       "remaining": 0,
       "qualityVerification": "Resource-level acceptance receipts and live catalogue; further review tracked separately",
       "dependencies": "Verified educational resources",
       "status": "met",
-      "productionEvidence": "content/completion/image-sizing-live.json",
+      "productionEvidence": "content/completion/paired-views-budget-live.json",
       "nextAction": "Verify current production and complete remaining educational scope",
-      "lastCheckedAt": "2026-12-13T03:31:28.397Z"
+      "lastCheckedAt": "2026-12-13T07:20:20.185Z"
     },
     "reviewedIntents": {
       "target": 824,
@@ -585,9 +595,9 @@
       "qualityVerification": "Resource-level acceptance receipts and live catalogue; further review tracked separately",
       "dependencies": "Verified educational resources",
       "status": "complete",
-      "productionEvidence": "content/completion/image-sizing-live.json",
+      "productionEvidence": "content/completion/paired-views-budget-live.json",
       "nextAction": "Verify current production and complete remaining educational scope",
-      "lastCheckedAt": "2026-12-13T03:31:28.397Z"
+      "lastCheckedAt": "2026-12-13T07:20:20.185Z"
     },
     "reviewedPhrases": {
       "target": 4739,
@@ -596,20 +606,20 @@
       "qualityVerification": "Resource-level acceptance receipts and live catalogue; further review tracked separately",
       "dependencies": "Verified educational resources",
       "status": "complete",
-      "productionEvidence": "content/completion/image-sizing-live.json",
+      "productionEvidence": "content/completion/paired-views-budget-live.json",
       "nextAction": "Verify current production and complete remaining educational scope",
-      "lastCheckedAt": "2026-12-13T03:31:28.397Z"
+      "lastCheckedAt": "2026-12-13T07:20:20.185Z"
     },
     "workedExercises": {
       "target": 50000,
-      "verifiedProductionCount": 2637,
-      "remaining": 47363,
-      "qualityVerification": "Two existing computer science lessons gained 24 checked exercises. Both protected prints, 16 QR codes and two live quizzes passed.",
+      "verifiedProductionCount": 2901,
+      "remaining": 47099,
+      "qualityVerification": "Two existing lessons gained 24 checked money problems. Signed PDFs, 16 QR footers and both quizzes passed. Another 240 earlier tasks matched six sets of prior print receipts.",
       "dependencies": "Verified educational resources",
       "status": "in_progress",
-      "productionEvidence": "content/completion/image-sizing-live.json",
+      "productionEvidence": "content/completion/paired-views-budget-live.json",
       "nextAction": "Verify current production and complete remaining educational scope",
-      "lastCheckedAt": "2026-12-13T03:31:28.397Z"
+      "lastCheckedAt": "2026-12-13T07:20:20.185Z"
     },
     "detailedExplanations": {
       "target": 1000,
@@ -618,9 +628,9 @@
       "qualityVerification": "Verified two new worked examples on print resolution and compression with independent checks of dimensions and storage totals.",
       "dependencies": "Verified educational resources",
       "status": "complete",
-      "productionEvidence": "content/completion/image-sizing-live.json",
+      "productionEvidence": "content/completion/paired-views-budget-live.json",
       "nextAction": "Verify current production and complete remaining educational scope",
-      "lastCheckedAt": "2026-12-13T03:31:28.397Z"
+      "lastCheckedAt": "2026-12-13T07:20:20.185Z"
     },
     "calendarAndInstitutionPages": {
       "target": 300,
@@ -629,12 +639,12 @@
       "qualityVerification": "300 unique sets of dates and titles. Checked the canonical, caption, official links and all 2,885 rows against the live release. For the twelve additions, verified 168 rows against 13 source publications and checked all twelve A4 prints.",
       "dependencies": "Verified educational resources",
       "status": "met",
-      "productionEvidence": "content/completion/image-sizing-live.json",
+      "productionEvidence": "content/completion/paired-views-budget-live.json",
       "nextAction": "Review changed schedules and source failures. Keep the current 300 distinct calendars useful and revisit expired entries.",
-      "lastCheckedAt": "2026-12-13T03:31:28.397Z"
+      "lastCheckedAt": "2026-12-13T07:20:20.185Z"
     }
   },
-  "deployment": "dep-dcf0qtnlk1mc73a66140",
+  "deployment": "dep-dcf45qd9el5s739v35bg",
   "automationReceipts": [
     {
       "id": "Automation_e58f29f628588191a7618304ed85e1d5",
@@ -2162,5 +2172,16 @@
       "reviewedPhrases": 4739
     },
     "distinctPublicCanonicals": 11043
+  },
+  "pairedViewsBudgetVerification": {
+    "receipt": "content/completion/paired-views-budget-live.json",
+    "release": "cab829b464a9996e98071bd8dfb0c55c847767b2",
+    "checkedUTC": "2026-12-13T07:20:20.185Z",
+    "newLessons": 0,
+    "updatedLessons": 2,
+    "newExercises": 24,
+    "priorPrintTasksReconciled": 240,
+    "liveGA4Confirmed": false,
+    "liveSuperAdminConfirmed": false
   }
 }
