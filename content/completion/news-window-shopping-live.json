@@ -1,0 +1,627 @@
+{
+  "asOf": "2026-12-13T08:30:15.692Z",
+  "previousRelease": "cab829b464a9996e98071bd8dfb0c55c847767b2",
+  "render": {
+    "id": "dep-dcf56jou01pc73auu3u0",
+    "status": "live",
+    "release": "ba84aa9de086f91e35c11f51bf03932c907950a0",
+    "finishedAt": "2026-12-13T08:29:18.008623Z"
+  },
+  "source": "c9f58b7f9cd3f02f357a125cd01722a4de0f6385",
+  "handoff": "https://github.com/oraskdev/eshkol/pull/467",
+  "production": "https://github.com/oraskdev/eshkol/pull/468",
+  "hostedChecks": [
+    "https://github.com/oraskdev/eshkol/actions/runs/49084668498/job/150987281989",
+    "https://github.com/oraskdev/eshkol/actions/runs/49085764735/job/150990715611"
+  ],
+  "localTests": 1289,
+  "localTypecheck": true,
+  "isolatedAuthAndFixture": {
+    "guest": {
+      "page": 307,
+      "csv": 307,
+      "cache": "private, no-store, max-age=0",
+      "csvCache": "private, no-store, max-age=0",
+      "robots": "noindex, nofollow, noarchive",
+      "ga": false
+    },
+    "admin": {
+      "page": 404,
+      "csv": 403,
+      "cache": "no-store",
+      "csvCache": "private, no-store, max-age=0",
+      "robots": "noindex, nofollow, noarchive",
+      "ga": false
+    },
+    "national": {
+      "page": 200,
+      "csv": 200,
+      "cache": "no-store",
+      "csvCache": "private, no-store, max-age=0",
+      "robots": "noindex, nofollow, noarchive",
+      "ga": true
+    },
+    "paired": {
+      "dates": 1,
+      "google": 14,
+      "local": 8
+    },
+    "newsWindow": {
+      "scanned": 5,
+      "topical": 4,
+      "unattempted": 1,
+      "held": 2,
+      "other": 1
+    },
+    "newsAge": true,
+    "sectionChecks": true,
+    "widths": [
+      320,
+      390,
+      430,
+      768,
+      1440
+    ],
+    "fresh": true,
+    "allHeld": true,
+    "unavailable": true,
+    "none": true,
+    "emptyWindow": true,
+    "pageErrors": []
+  },
+  "liveGuest": [
+    {
+      "path": "/admin/growth",
+      "status": 307,
+      "cache": "private, no-store, max-age=0",
+      "robots": "noindex, nofollow, noarchive"
+    },
+    {
+      "path": "/admin/growth/export",
+      "status": 307,
+      "cache": "private, no-store, max-age=0",
+      "robots": "noindex, nofollow, noarchive"
+    }
+  ],
+  "publicLessons": [
+    {
+      "url": "https://kitaalef.com/learn/unit-price-best-buy",
+      "canonical": true,
+      "crawlAllowed": true,
+      "questions": 12
+    },
+    {
+      "url": "https://kitaalef.com/learn/reverse-percentage-original-price",
+      "canonical": true,
+      "crawlAllowed": true,
+      "questions": 12
+    }
+  ],
+  "lessonViewportChecks": [
+    {
+      "slug": "unit-price-best-buy",
+      "width": 320,
+      "overflow": 0,
+      "keyboard": true,
+      "reset": true,
+      "axe": null,
+      "crossLink": true,
+      "priceChange": true
+    },
+    {
+      "slug": "unit-price-best-buy",
+      "width": 390,
+      "overflow": 0,
+      "keyboard": true,
+      "reset": true,
+      "axe": [],
+      "crossLink": true,
+      "priceChange": true
+    },
+    {
+      "slug": "unit-price-best-buy",
+      "width": 430,
+      "overflow": 0,
+      "keyboard": true,
+      "reset": true,
+      "axe": null,
+      "crossLink": true,
+      "priceChange": true
+    },
+    {
+      "slug": "unit-price-best-buy",
+      "width": 768,
+      "overflow": 0,
+      "keyboard": true,
+      "reset": true,
+      "axe": null,
+      "crossLink": true,
+      "priceChange": true
+    },
+    {
+      "slug": "unit-price-best-buy",
+      "width": 1440,
+      "overflow": 0,
+      "keyboard": true,
+      "reset": true,
+      "axe": null,
+      "crossLink": true,
+      "priceChange": true
+    },
+    {
+      "slug": "reverse-percentage-original-price",
+      "width": 320,
+      "overflow": 0,
+      "keyboard": true,
+      "reset": true,
+      "axe": null,
+      "crossLink": true,
+      "priceChange": true
+    },
+    {
+      "slug": "reverse-percentage-original-price",
+      "width": 390,
+      "overflow": 0,
+      "keyboard": true,
+      "reset": true,
+      "axe": [],
+      "crossLink": true,
+      "priceChange": true
+    },
+    {
+      "slug": "reverse-percentage-original-price",
+      "width": 430,
+      "overflow": 0,
+      "keyboard": true,
+      "reset": true,
+      "axe": null,
+      "crossLink": true,
+      "priceChange": true
+    },
+    {
+      "slug": "reverse-percentage-original-price",
+      "width": 768,
+      "overflow": 0,
+      "keyboard": true,
+      "reset": true,
+      "axe": null,
+      "crossLink": true,
+      "priceChange": true
+    },
+    {
+      "slug": "reverse-percentage-original-price",
+      "width": 1440,
+      "overflow": 0,
+      "keyboard": true,
+      "reset": true,
+      "axe": null,
+      "crossLink": true,
+      "priceChange": true
+    }
+  ],
+  "protectedLessonChecks": [
+    {
+      "slug": "unit-price-best-buy",
+      "tasks": 12,
+      "pages": 8,
+      "qr": [
+        {
+          "page": 1,
+          "url": "https://kitaalef.com/learn/unit-price-best-buy"
+        },
+        {
+          "page": 2,
+          "url": "https://kitaalef.com/learn/unit-price-best-buy"
+        },
+        {
+          "page": 3,
+          "url": "https://kitaalef.com/learn/unit-price-best-buy"
+        },
+        {
+          "page": 4,
+          "url": "https://kitaalef.com/learn/unit-price-best-buy"
+        },
+        {
+          "page": 5,
+          "url": "https://kitaalef.com/learn/unit-price-best-buy"
+        },
+        {
+          "page": 6,
+          "url": "https://kitaalef.com/learn/unit-price-best-buy"
+        },
+        {
+          "page": 7,
+          "url": "https://kitaalef.com/learn/unit-price-best-buy"
+        },
+        {
+          "page": 8,
+          "url": "https://kitaalef.com/learn/unit-price-best-buy"
+        }
+      ],
+      "sha256": "b81cbeac17872c45c3e3a1f37a68b55a222ef0f15e839608ca4c2a1f38f2284a",
+      "previewSHA256": "fba2fc991a6f9870e180ab0c52d5f7d7880bbe678f1abfd3773db1910a67e1f4",
+      "previewDifference": 1.185,
+      "watermarks": 8,
+      "quiz": true,
+      "guest": 401,
+      "otherAccount": 403
+    },
+    {
+      "slug": "reverse-percentage-original-price",
+      "tasks": 12,
+      "pages": 8,
+      "qr": [
+        {
+          "page": 1,
+          "url": "https://kitaalef.com/learn/reverse-percentage-original-price"
+        },
+        {
+          "page": 2,
+          "url": "https://kitaalef.com/learn/reverse-percentage-original-price"
+        },
+        {
+          "page": 3,
+          "url": "https://kitaalef.com/learn/reverse-percentage-original-price"
+        },
+        {
+          "page": 4,
+          "url": "https://kitaalef.com/learn/reverse-percentage-original-price"
+        },
+        {
+          "page": 5,
+          "url": "https://kitaalef.com/learn/reverse-percentage-original-price"
+        },
+        {
+          "page": 6,
+          "url": "https://kitaalef.com/learn/reverse-percentage-original-price"
+        },
+        {
+          "page": 7,
+          "url": "https://kitaalef.com/learn/reverse-percentage-original-price"
+        },
+        {
+          "page": 8,
+          "url": "https://kitaalef.com/learn/reverse-percentage-original-price"
+        }
+      ],
+      "sha256": "ae46e16abd027d25e066feeff12fa062825f6e03c8e18f5ebd90ad622e72992d",
+      "previewSHA256": "a248d62d092cb1773646fc90f8364d0db7e941da88e9acded431b817b5674b29",
+      "previewDifference": 1.043,
+      "watermarks": 8,
+      "quiz": true,
+      "guest": 401,
+      "otherAccount": 403
+    }
+  ],
+  "sitemaps": [
+    {
+      "url": "https://kitaalef.com/sitemap.xml",
+      "result": "pass"
+    },
+    {
+      "url": "https://kitaalef.com/sitemaps/site.xml",
+      "entries": 25,
+      "result": "pass"
+    },
+    {
+      "url": "https://kitaalef.com/sitemaps/learning.xml",
+      "entries": 2031,
+      "result": "pass"
+    },
+    {
+      "url": "https://kitaalef.com/sitemaps/worksheets.xml",
+      "entries": 5718,
+      "result": "pass"
+    },
+    {
+      "url": "https://kitaalef.com/sitemaps/kindergarten.xml",
+      "entries": 402,
+      "result": "pass"
+    },
+    {
+      "url": "https://kitaalef.com/sitemaps/teachers.xml",
+      "entries": 7,
+      "result": "pass"
+    },
+    {
+      "url": "https://kitaalef.com/sitemaps/parents.xml",
+      "entries": 1,
+      "result": "pass"
+    },
+    {
+      "url": "https://kitaalef.com/sitemaps/students.xml",
+      "entries": 1,
+      "result": "pass"
+    },
+    {
+      "url": "https://kitaalef.com/sitemaps/exams.xml",
+      "entries": 2,
+      "result": "pass"
+    },
+    {
+      "url": "https://kitaalef.com/sitemaps/games.xml",
+      "entries": 32,
+      "result": "pass"
+    },
+    {
+      "url": "https://kitaalef.com/sitemaps/tools.xml",
+      "entries": 272,
+      "result": "pass"
+    },
+    {
+      "url": "https://kitaalef.com/sitemaps/calendar.xml",
+      "entries": 301,
+      "result": "pass"
+    },
+    {
+      "url": "https://kitaalef.com/sitemaps/magazine.xml",
+      "entries": 2248,
+      "result": "pass"
+    },
+    {
+      "url": "https://kitaalef.com/sitemaps/news.xml",
+      "entries": 4,
+      "result": "pass"
+    },
+    {
+      "url": "https://kitaalef.com/sitemaps/recent-news.xml",
+      "entries": 2,
+      "result": "pass"
+    },
+    {
+      "url": "https://kitaalef.com/sitemaps/languages.xml",
+      "entries": 6,
+      "result": "pass"
+    }
+  ],
+  "eligibleInventory": {
+    "eligibleCoverage": {
+      "total": 2548,
+      "satisfied": 1240,
+      "remaining": 1308,
+      "empty": 355
+    },
+    "eligiblePairs": 637,
+    "policy": "age-matched-source-v1"
+  },
+  "counts": {
+    "guides": 2238,
+    "lessons": 2030,
+    "worksheets": 5614,
+    "workedExercises": 2925,
+    "detailedExplanations": 1025,
+    "calendarAndInstitutionPages": 300,
+    "games": 31,
+    "toolsAndGames": 301,
+    "calendarPages": 300,
+    "institutions": 56,
+    "healthyNewsSources": 103,
+    "publicPagesExcludingNews": 10502,
+    "reviewedIntents": 824,
+    "reviewedPhrases": 4739
+  },
+  "distinctPublicCanonicals": 11044,
+  "newsFeed": {
+    "items": 4,
+    "latest": "2026-12-13T00:28:32+00:00"
+  },
+  "non200ProgressPolls": [
+    "2026-12-13T08:27:39Z 502",
+    "2026-12-13T08:27:55Z 502",
+    "2026-12-13T08:28:12Z 502",
+    "2026-12-13T08:28:28Z 502",
+    "2026-12-13T08:28:44Z 502",
+    "2026-12-13T08:29:00Z 502",
+    "2026-12-13T08:29:17Z 502"
+  ],
+  "limitations": [
+    "Google, Bing and signed-in production admin outcomes are unconfirmed. Signed-in role checks used isolated fixtures.",
+    "QA learner downloads and quizzes used two existing test accounts. Exclude this activity from interpretation of traffic.",
+    "Do not infer indexed URLs or increased audience from sitemap or crawl checks.",
+    "No subscription, limit or network changes."
+  ],
+  "lessonSources": [
+    {
+      "url": "https://curriculum.gov.bc.ca/curriculum/mathematics/7/core",
+      "sha256": "cf7c3bc15fed713ef2f957fa9dbdedc9113a543f0fdb47e98181c825aa1d3f5f"
+    },
+    {
+      "url": "https://curriculum.gov.bc.ca/curriculum/mathematics/8/core",
+      "sha256": "18168db75ddd885168cdc14010f3eb7915659de78fb0593882ef083fe0b47659"
+    }
+  ],
+  "installed": {
+    "current": "https://kitaalef.com/sw.js",
+    "cache": true,
+    "offline": true,
+    "controlled": true,
+    "offlineAndBack": true
+  },
+  "isolatedGatewayReplay": {
+    "isolated": true,
+    "result": [
+      {
+        "path": "/",
+        "status": 502,
+        "recovered": true,
+        "widths": [
+          320,
+          390,
+          430,
+          768,
+          1440
+        ]
+      },
+      {
+        "path": "/learn/uptime-percent?demo=23",
+        "status": 503,
+        "recovered": true,
+        "widths": [
+          320,
+          390,
+          430,
+          768,
+          1440
+        ]
+      },
+      {
+        "path": "/learn?q=demo=23",
+        "status": 502,
+        "recovered": true,
+        "widths": [
+          320,
+          390,
+          430,
+          768,
+          1440
+        ]
+      },
+      {
+        "path": "/learn",
+        "status": 503,
+        "recovered": true,
+        "widths": [
+          320,
+          390,
+          430,
+          768,
+          1440
+        ]
+      },
+      {
+        "path": "/learn/?band=7",
+        "status": 504,
+        "recovered": true,
+        "widths": [
+          320,
+          390,
+          430,
+          768,
+          1440
+        ]
+      }
+    ],
+    "unchangedRoutes": 4,
+    "keys": [
+      "/icons/icon-192.png",
+      "/icons/icon-512.png",
+      "/offline"
+    ],
+    "workerSha256": "284d568d88627d1970b7467cd45e6c78f34a522318d9a93b68b5ab6137a66328"
+  },
+  "updatedLessonLastmod": "2026-12-13",
+  "previousAccepted": 2901,
+  "newLessonExercises": 24,
+  "beforeLinks": {
+    "release": "cab829b464a9996e98071bd8dfb0c55c847767b2",
+    "library": {
+      "/learn": {
+        "language": "he",
+        "links": {
+          "unit-price-best-buy": 0,
+          "reverse-percentage-original-price": 0
+        },
+        "sectionLinks": [],
+        "sha256": "1d484d105d0c1bcd9cc64a4da2bd6751796af991d8850eecad8ced7a15fb1bc0"
+      },
+      "/en/learn": {
+        "language": "en",
+        "links": {
+          "unit-price-best-buy": 0,
+          "reverse-percentage-original-price": 0
+        },
+        "sectionLinks": [],
+        "sha256": "d77f7561056a21a1a05df8c678ce4778936efc37fa48910fef7aea7e112211e8"
+      },
+      "/ar/learn": {
+        "language": "ar",
+        "links": {
+          "unit-price-best-buy": 0,
+          "reverse-percentage-original-price": 0
+        },
+        "sectionLinks": [],
+        "sha256": "ee7e6f8dbc1d4300613beca1ca2ee286037a0455202d85bc4099170a9322cb06"
+      },
+      "/ru/learn": {
+        "language": "ru",
+        "links": {
+          "unit-price-best-buy": 0,
+          "reverse-percentage-original-price": 0
+        },
+        "sectionLinks": [],
+        "sha256": "ac6dd5dd35217f541228257d34f516f02f8f278202eabb171e6eb4d8ab155613"
+      }
+    }
+  },
+  "afterLinks": {
+    "release": "ba84aa9de086f91e35c11f51bf03932c907950a0",
+    "library": {
+      "/learn": {
+        "language": "he",
+        "links": {
+          "unit-price-best-buy": 1,
+          "reverse-percentage-original-price": 1
+        },
+        "sectionLinks": [
+          "/learn/unit-price-best-buy",
+          "/learn/reverse-percentage-original-price"
+        ],
+        "sha256": "373dac429ffc7802d933e68f6513fcb1e18b34627964f9862a67990056f7c1de"
+      },
+      "/en/learn": {
+        "language": "en",
+        "links": {
+          "unit-price-best-buy": 1,
+          "reverse-percentage-original-price": 1
+        },
+        "sectionLinks": [
+          "/learn/unit-price-best-buy",
+          "/learn/reverse-percentage-original-price"
+        ],
+        "sha256": "247c6e64a037f6839f0caab6a55faf23d582d88cf7b8903efa2ccf4ba94b0f8f"
+      },
+      "/ar/learn": {
+        "language": "ar",
+        "links": {
+          "unit-price-best-buy": 1,
+          "reverse-percentage-original-price": 1
+        },
+        "sectionLinks": [
+          "/learn/unit-price-best-buy",
+          "/learn/reverse-percentage-original-price"
+        ],
+        "sha256": "61ca3b0b66cbe5b9d4b4723f3032e9a01afef85a68dba18d2e9a67ecfa117afd"
+      },
+      "/ru/learn": {
+        "language": "ru",
+        "links": {
+          "unit-price-best-buy": 1,
+          "reverse-percentage-original-price": 1
+        },
+        "sectionLinks": [
+          "/learn/unit-price-best-buy",
+          "/learn/reverse-percentage-original-price"
+        ],
+        "sha256": "3e410a0248a0fde46d1d3c44eb919562c373dbe4d61b52cc10ec16831cc8b942"
+      }
+    }
+  },
+  "hub": {
+    "translated": [
+      "en",
+      "ar",
+      "ru"
+    ],
+    "keyboard": true,
+    "filtered": true,
+    "axe": [],
+    "widths": [
+      320,
+      390,
+      430,
+      768,
+      1440
+    ]
+  },
+  "lessonUrlsAdded": 0
+}

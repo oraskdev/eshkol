@@ -277,3 +277,7 @@ The directory reached 300 distinct schedules. A date-range check shows consecuti
 ## 2026-12-13 comparing views and teaching money decisions
 
 [Release verification](KitaAlef-PAIRED-VIEWS-BUDGET-2026-12-13.md) covers completed dates in the national dashboard, 24 new problems and 240 earlier tasks verified against print records.
+
+## 2026-12-13 current news holds and shopping maths
+
+[Release verification](KitaAlef-NEWS-WINDOW-SHOPPING-2026-12-13.md) covers the national news panel, four library languages, two revised lessons and 24 checked problems.
