@@ -1,5 +1,9 @@
 # KitaAlef · Production, content and SEO acceptance
 
+## שטח והיקף לכיתה ה׳
+
+עשרה דפים חדשים וארבעים פתרונות נבדקו בכל ארבע הרמות. [דוח וקבלות](KitaAlef-GRADE-FIVE-AREA-2026-12-13.md)
+
 ## אוריינות פיננסית לכיתה ד׳
 
 עשרה דפים חדשים וארבעים פתרונות נבדקו בכל ארבע הרמות. [דוח וקבלות](KitaAlef-GRADE-FOUR-BUDGET-2026-12-13.md)

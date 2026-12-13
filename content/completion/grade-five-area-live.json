@@ -1,0 +1,1932 @@
+{
+  "release": "64985bf87617b8ca5700bf471b02668c995dc03f",
+  "render": {
+    "id": "dep-dcf6g0bbc2fs73cq95e0",
+    "status": "live",
+    "release": "64985bf87617b8ca5700bf471b02668c995dc03f",
+    "finishedAt": "2026-12-13T09:57:35.735559Z"
+  },
+  "checkedUTC": "2026-12-13T09:58:43.725863+00:00",
+  "lessonURL": "https://kitaalef.com/learn/rectangle-fixed-perimeter",
+  "linksFromLesson": [
+    "seedbed-fence-plans",
+    "rug-edging-roll",
+    "courtyard-wall-edge",
+    "mosaic-scale-trial",
+    "stage-join-seams",
+    "frame-opening-audit",
+    "torn-blueprint-dimensions",
+    "notch-at-the-edge",
+    "walkway-around-pool",
+    "exhibit-panel-contract"
+  ],
+  "worksheetPR": "https://github.com/oraskdev/eshkol/pull/470",
+  "productionPR": "https://github.com/oraskdev/eshkol/pull/471",
+  "checks": [
+    "https://github.com/oraskdev/eshkol/actions/runs/49092287134/job/151011310256",
+    "https://github.com/oraskdev/eshkol/actions/runs/49093920694/job/151016439777"
+  ],
+  "grade": "ה",
+  "subject": "מתמטיקה ומדידה",
+  "sources": [
+    {
+      "url": "https://curriculum.gov.bc.ca/curriculum/mathematics/5/core",
+      "sha256": "5b291f30ce7f7cc4786f9454d1dc7e1ae5be4cbc1164638e9fbd3bc178790c65"
+    }
+  ],
+  "ageEvidence": "British Columbia Mathematics 5 covers measuring square and rectangular areas and investigating how perimeter and area can vary independently.",
+  "answerReview": "Counted occupied squares and exposed edges independently. Enumerated rectangle dimensions for the maximum under a perimeter constraint. See tests/grade-five-area.test.ts.",
+  "newDistinct": 10,
+  "newTasks": 40,
+  "distinctAccepted": 10,
+  "acceptedTasks": 40,
+  "publicFilters": [
+    {
+      "url": "https://kitaalef.com/worksheets?band=%D7%94&subject=%D7%9E%D7%AA%D7%9E%D7%98%D7%99%D7%A7%D7%94+%D7%95%D7%9E%D7%93%D7%99%D7%93%D7%94&level=",
+      "level": "",
+      "slugs": [
+        "courtyard-wall-edge",
+        "equal-area-different-edges",
+        "exhibit-panel-contract",
+        "frame-opening-audit",
+        "missing-shelf-width",
+        "mosaic-scale-trial",
+        "notch-at-the-edge",
+        "rug-edging-roll",
+        "seedbed-fence-plans",
+        "square-meter-cover-q9",
+        "square-unit-carpet-q9",
+        "stage-join-seams",
+        "tile-order-unit-audit",
+        "torn-blueprint-dimensions",
+        "walkway-around-pool"
+      ],
+      "acceptedSlugs": [
+        "seedbed-fence-plans",
+        "rug-edging-roll",
+        "courtyard-wall-edge",
+        "mosaic-scale-trial",
+        "stage-join-seams",
+        "frame-opening-audit",
+        "torn-blueprint-dimensions",
+        "notch-at-the-edge",
+        "walkway-around-pool",
+        "exhibit-panel-contract"
+      ]
+    },
+    {
+      "url": "https://kitaalef.com/worksheets?band=%D7%94&subject=%D7%9E%D7%AA%D7%9E%D7%98%D7%99%D7%A7%D7%94+%D7%95%D7%9E%D7%93%D7%99%D7%93%D7%94&level=%D7%91%D7%A1%D7%99%D7%A1",
+      "level": "בסיס",
+      "slugs": [
+        "courtyard-wall-edge",
+        "exhibit-panel-contract",
+        "frame-opening-audit",
+        "mosaic-scale-trial",
+        "notch-at-the-edge",
+        "rug-edging-roll",
+        "seedbed-fence-plans",
+        "square-meter-cover-q9",
+        "square-unit-carpet-q9",
+        "stage-join-seams",
+        "torn-blueprint-dimensions",
+        "walkway-around-pool"
+      ],
+      "acceptedSlugs": [
+        "seedbed-fence-plans",
+        "rug-edging-roll",
+        "courtyard-wall-edge",
+        "mosaic-scale-trial",
+        "stage-join-seams",
+        "frame-opening-audit",
+        "torn-blueprint-dimensions",
+        "notch-at-the-edge",
+        "walkway-around-pool",
+        "exhibit-panel-contract"
+      ]
+    },
+    {
+      "url": "https://kitaalef.com/worksheets?band=%D7%94&subject=%D7%9E%D7%AA%D7%9E%D7%98%D7%99%D7%A7%D7%94+%D7%95%D7%9E%D7%93%D7%99%D7%93%D7%94&level=%D7%91%D7%99%D7%A0%D7%99%D7%99%D7%9D",
+      "level": "ביניים",
+      "slugs": [
+        "courtyard-wall-edge",
+        "exhibit-panel-contract",
+        "frame-opening-audit",
+        "mosaic-scale-trial",
+        "notch-at-the-edge",
+        "rug-edging-roll",
+        "seedbed-fence-plans",
+        "square-meter-cover-q9",
+        "square-unit-carpet-q9",
+        "stage-join-seams",
+        "torn-blueprint-dimensions",
+        "walkway-around-pool"
+      ],
+      "acceptedSlugs": [
+        "seedbed-fence-plans",
+        "rug-edging-roll",
+        "courtyard-wall-edge",
+        "mosaic-scale-trial",
+        "stage-join-seams",
+        "frame-opening-audit",
+        "torn-blueprint-dimensions",
+        "notch-at-the-edge",
+        "walkway-around-pool",
+        "exhibit-panel-contract"
+      ]
+    },
+    {
+      "url": "https://kitaalef.com/worksheets?band=%D7%94&subject=%D7%9E%D7%AA%D7%9E%D7%98%D7%99%D7%A7%D7%94+%D7%95%D7%9E%D7%93%D7%99%D7%93%D7%94&level=%D7%99%D7%99%D7%A9%D7%95%D7%9D",
+      "level": "יישום",
+      "slugs": [
+        "courtyard-wall-edge",
+        "equal-area-different-edges",
+        "exhibit-panel-contract",
+        "frame-opening-audit",
+        "missing-shelf-width",
+        "mosaic-scale-trial",
+        "notch-at-the-edge",
+        "rug-edging-roll",
+        "seedbed-fence-plans",
+        "square-meter-cover-q9",
+        "square-unit-carpet-q9",
+        "stage-join-seams",
+        "tile-order-unit-audit",
+        "torn-blueprint-dimensions",
+        "walkway-around-pool"
+      ],
+      "acceptedSlugs": [
+        "seedbed-fence-plans",
+        "rug-edging-roll",
+        "courtyard-wall-edge",
+        "mosaic-scale-trial",
+        "stage-join-seams",
+        "frame-opening-audit",
+        "torn-blueprint-dimensions",
+        "notch-at-the-edge",
+        "walkway-around-pool",
+        "exhibit-panel-contract"
+      ]
+    },
+    {
+      "url": "https://kitaalef.com/worksheets?band=%D7%94&subject=%D7%9E%D7%AA%D7%9E%D7%98%D7%99%D7%A7%D7%94+%D7%95%D7%9E%D7%93%D7%99%D7%93%D7%94&level=%D7%94%D7%A2%D7%9E%D7%A7%D7%94",
+      "level": "העמקה",
+      "slugs": [
+        "courtyard-wall-edge",
+        "exhibit-panel-contract",
+        "frame-opening-audit",
+        "mosaic-scale-trial",
+        "notch-at-the-edge",
+        "rug-edging-roll",
+        "seedbed-fence-plans",
+        "square-meter-cover-q9",
+        "square-unit-carpet-q9",
+        "stage-join-seams",
+        "torn-blueprint-dimensions",
+        "walkway-around-pool"
+      ],
+      "acceptedSlugs": [
+        "seedbed-fence-plans",
+        "rug-edging-roll",
+        "courtyard-wall-edge",
+        "mosaic-scale-trial",
+        "stage-join-seams",
+        "frame-opening-audit",
+        "torn-blueprint-dimensions",
+        "notch-at-the-edge",
+        "walkway-around-pool",
+        "exhibit-panel-contract"
+      ]
+    }
+  ],
+  "otherVisibleURLs": [
+    "equal-area-different-edges",
+    "missing-shelf-width",
+    "square-meter-cover-q9",
+    "square-unit-carpet-q9",
+    "tile-order-unit-audit"
+  ],
+  "olderReview": "Five shared Grade 5–6 entries were checked separately and excluded from the exact-grade total.",
+  "signedPDFs": [
+    {
+      "slug": "seedbed-fence-plans",
+      "tasks": 4,
+      "pages": 2,
+      "signedContentHash": "527acfedc46e2819580eb0242477661105ca43d9a0db7a3130a6841c6cb62dc5",
+      "previewHash": "389e5e8ce7514fc814dc3d008e3c14d5df6665c523e21763e8289f582b8f2ca8",
+      "bodyPixelDifference": 0.884,
+      "watermarks": 2
+    },
+    {
+      "slug": "rug-edging-roll",
+      "tasks": 4,
+      "pages": 2,
+      "signedContentHash": "7f098ff7639e89781f88ed7dfbdcae7f4fdec1f82fa36d76ef66e288f0534c46",
+      "previewHash": "2641b7e992ff7f0d31d48041a960752e18753f93c5d619d56297b9616b3098f2",
+      "bodyPixelDifference": 0.942,
+      "watermarks": 2
+    },
+    {
+      "slug": "courtyard-wall-edge",
+      "tasks": 4,
+      "pages": 2,
+      "signedContentHash": "981c76d563efdc4872ef0b00787075d2a0674b0a30a0a9f60e21b08dd8bf6054",
+      "previewHash": "5ae271ac6da6e920c909f9e975f3f3ff5924b25255736afb608c3768ceff0a14",
+      "bodyPixelDifference": 0.985,
+      "watermarks": 2
+    },
+    {
+      "slug": "mosaic-scale-trial",
+      "tasks": 4,
+      "pages": 2,
+      "signedContentHash": "08fbaa80aed3f7b64d21427b8c147059fea3802a94c083cabcf41ea0540e4947",
+      "previewHash": "6cb01673f870e960785535756ef5345aa67f3d873ac84735ad3cd09fbec1c11d",
+      "bodyPixelDifference": 0.989,
+      "watermarks": 2
+    },
+    {
+      "slug": "stage-join-seams",
+      "tasks": 4,
+      "pages": 2,
+      "signedContentHash": "137db888d8e7ac8cbe16dfcca0c68735b5a297c6e2bcdb25589623e83406c951",
+      "previewHash": "67ce46c8539089cd60793c06ab788948dfd448c8657d4d8f1115217c67eea5f4",
+      "bodyPixelDifference": 1.075,
+      "watermarks": 2
+    },
+    {
+      "slug": "frame-opening-audit",
+      "tasks": 4,
+      "pages": 2,
+      "signedContentHash": "c47f3a247c0edfae1a61a7cef5427251e0181d343319ee14cb97d7153e482766",
+      "previewHash": "413ad65d7f7b13d850d3dd944de8300979eadc17f3bf0346a0be26d55ee27ba7",
+      "bodyPixelDifference": 1.037,
+      "watermarks": 2
+    },
+    {
+      "slug": "torn-blueprint-dimensions",
+      "tasks": 4,
+      "pages": 2,
+      "signedContentHash": "eaa28c7ceb6b3614f0847278f923b09bb3628d8ec6def05d5c8f2be6d2ebf638",
+      "previewHash": "d4848a1f83f7fdb1c2351bc4d87a6ae2c0c29dff09758bac05d6a78282fd919d",
+      "bodyPixelDifference": 0.945,
+      "watermarks": 2
+    },
+    {
+      "slug": "notch-at-the-edge",
+      "tasks": 4,
+      "pages": 2,
+      "signedContentHash": "47a19919d7a621144f2f9e62829f3aa1c4340ceeba1d6f74157cf31fdcddd119",
+      "previewHash": "66d92bfa57153c3fceabeea315774022da1a126526e566e1058b2510b6a251ec",
+      "bodyPixelDifference": 1.077,
+      "watermarks": 2
+    },
+    {
+      "slug": "walkway-around-pool",
+      "tasks": 4,
+      "pages": 2,
+      "signedContentHash": "93bba85c0268c57a4e64aa7e8d74ed0e3dd9c3c9f816c5f48aa820b51e9df38e",
+      "previewHash": "1c2db5beac9d5db21677d449b4cbe76b85bf06537492e0883c3ded4c155aad85",
+      "bodyPixelDifference": 0.993,
+      "watermarks": 2
+    },
+    {
+      "slug": "exhibit-panel-contract",
+      "tasks": 4,
+      "pages": 2,
+      "signedContentHash": "a3ba2df076fb81740d60ee19c409d74df3e61eb93f68f4727e1e3ff7951027b7",
+      "previewHash": "a15bd3729791be76d4381ef3fff13d6238fe50fbf43f5f0feb1b7b7ae6ed9a88",
+      "bodyPixelDifference": 0.991,
+      "watermarks": 2
+    }
+  ],
+  "qrFooters": [
+    {
+      "page": 1,
+      "url": "https://kitaalef.com/worksheets/seedbed-fence-plans"
+    },
+    {
+      "page": 2,
+      "url": "https://kitaalef.com/worksheets/seedbed-fence-plans"
+    },
+    {
+      "page": 1,
+      "url": "https://kitaalef.com/worksheets/rug-edging-roll"
+    },
+    {
+      "page": 2,
+      "url": "https://kitaalef.com/worksheets/rug-edging-roll"
+    },
+    {
+      "page": 1,
+      "url": "https://kitaalef.com/worksheets/courtyard-wall-edge"
+    },
+    {
+      "page": 2,
+      "url": "https://kitaalef.com/worksheets/courtyard-wall-edge"
+    },
+    {
+      "page": 1,
+      "url": "https://kitaalef.com/worksheets/mosaic-scale-trial"
+    },
+    {
+      "page": 2,
+      "url": "https://kitaalef.com/worksheets/mosaic-scale-trial"
+    },
+    {
+      "page": 1,
+      "url": "https://kitaalef.com/worksheets/stage-join-seams"
+    },
+    {
+      "page": 2,
+      "url": "https://kitaalef.com/worksheets/stage-join-seams"
+    },
+    {
+      "page": 1,
+      "url": "https://kitaalef.com/worksheets/frame-opening-audit"
+    },
+    {
+      "page": 2,
+      "url": "https://kitaalef.com/worksheets/frame-opening-audit"
+    },
+    {
+      "page": 1,
+      "url": "https://kitaalef.com/worksheets/torn-blueprint-dimensions"
+    },
+    {
+      "page": 2,
+      "url": "https://kitaalef.com/worksheets/torn-blueprint-dimensions"
+    },
+    {
+      "page": 1,
+      "url": "https://kitaalef.com/worksheets/notch-at-the-edge"
+    },
+    {
+      "page": 2,
+      "url": "https://kitaalef.com/worksheets/notch-at-the-edge"
+    },
+    {
+      "page": 1,
+      "url": "https://kitaalef.com/worksheets/walkway-around-pool"
+    },
+    {
+      "page": 2,
+      "url": "https://kitaalef.com/worksheets/walkway-around-pool"
+    },
+    {
+      "page": 1,
+      "url": "https://kitaalef.com/worksheets/exhibit-panel-contract"
+    },
+    {
+      "page": 2,
+      "url": "https://kitaalef.com/worksheets/exhibit-panel-contract"
+    }
+  ],
+  "guestDenied": 401,
+  "crossAccountDenied": 403,
+  "accessibilityAndMobile": {
+    "rows": [
+      {
+        "width": 320,
+        "tables": [
+          {
+            "id": "seedbed-fence-plans",
+            "scrollWidth": 246,
+            "clientWidth": 246,
+            "overflow": "auto",
+            "focus": 0,
+            "caption": "מידות הערוגות במטרים"
+          },
+          {
+            "id": "notch-at-the-edge",
+            "scrollWidth": 246,
+            "clientWidth": 246,
+            "overflow": "auto",
+            "focus": 0,
+            "caption": "מידות המגרעות בסנטימטרים"
+          }
+        ],
+        "rtl": true,
+        "card": true,
+        "detail": true,
+        "keyboardZoomFocus": true,
+        "saveGated": true,
+        "retryTested": true
+      },
+      {
+        "width": 390,
+        "tables": [
+          {
+            "id": "seedbed-fence-plans",
+            "scrollWidth": 316,
+            "clientWidth": 316,
+            "overflow": "auto",
+            "focus": 0,
+            "caption": "מידות הערוגות במטרים"
+          },
+          {
+            "id": "notch-at-the-edge",
+            "scrollWidth": 316,
+            "clientWidth": 316,
+            "overflow": "auto",
+            "focus": 0,
+            "caption": "מידות המגרעות בסנטימטרים"
+          }
+        ],
+        "rtl": true,
+        "card": true,
+        "detail": true,
+        "keyboardZoomFocus": true,
+        "saveGated": true,
+        "retryTested": false
+      },
+      {
+        "width": 430,
+        "tables": [
+          {
+            "id": "seedbed-fence-plans",
+            "scrollWidth": 356,
+            "clientWidth": 356,
+            "overflow": "auto",
+            "focus": 0,
+            "caption": "מידות הערוגות במטרים"
+          },
+          {
+            "id": "notch-at-the-edge",
+            "scrollWidth": 356,
+            "clientWidth": 356,
+            "overflow": "auto",
+            "focus": 0,
+            "caption": "מידות המגרעות בסנטימטרים"
+          }
+        ],
+        "rtl": true,
+        "card": true,
+        "detail": true,
+        "keyboardZoomFocus": true,
+        "saveGated": true,
+        "retryTested": false
+      },
+      {
+        "width": 768,
+        "tables": [
+          {
+            "id": "seedbed-fence-plans",
+            "scrollWidth": 694,
+            "clientWidth": 694,
+            "overflow": "auto",
+            "focus": 0,
+            "caption": "מידות הערוגות במטרים"
+          },
+          {
+            "id": "notch-at-the-edge",
+            "scrollWidth": 694,
+            "clientWidth": 694,
+            "overflow": "auto",
+            "focus": 0,
+            "caption": "מידות המגרעות בסנטימטרים"
+          }
+        ],
+        "rtl": true,
+        "card": true,
+        "detail": true,
+        "keyboardZoomFocus": true,
+        "saveGated": true,
+        "retryTested": false
+      },
+      {
+        "width": 1440,
+        "tables": [
+          {
+            "id": "seedbed-fence-plans",
+            "scrollWidth": 718,
+            "clientWidth": 718,
+            "overflow": "auto",
+            "focus": 0,
+            "caption": "מידות הערוגות במטרים"
+          },
+          {
+            "id": "notch-at-the-edge",
+            "scrollWidth": 718,
+            "clientWidth": 718,
+            "overflow": "auto",
+            "focus": 0,
+            "caption": "מידות המגרעות בסנטימטרים"
+          }
+        ],
+        "rtl": true,
+        "card": true,
+        "detail": true,
+        "keyboardZoomFocus": true,
+        "saveGated": true,
+        "retryTested": false
+      }
+    ],
+    "axe": [
+      {
+        "url": "https://kitaalef.com/worksheets?band=%D7%94&subject=%D7%9E%D7%AA%D7%9E%D7%98%D7%99%D7%A7%D7%94+%D7%95%D7%9E%D7%93%D7%99%D7%93%D7%94",
+        "passed": 28,
+        "violations": [],
+        "manual": [
+          "color-contrast",
+          "label-content-name-mismatch"
+        ]
+      },
+      {
+        "url": "https://kitaalef.com/worksheets/seedbed-fence-plans",
+        "passed": 28,
+        "violations": [],
+        "manual": [
+          "color-contrast",
+          "label-content-name-mismatch"
+        ]
+      },
+      {
+        "url": "https://kitaalef.com/learn/rectangle-fixed-perimeter",
+        "passed": 26,
+        "violations": [],
+        "manual": [
+          "color-contrast",
+          "label-content-name-mismatch"
+        ]
+      }
+    ]
+  },
+  "installedPWA": {
+    "release": "64985bf87617b8ca5700bf471b02668c995dc03f",
+    "manifestId": "https://kitaalef.com/",
+    "registration": {
+      "badgeCount": 0,
+      "fileHandlers": []
+    },
+    "pages": [
+      {
+        "name": "installed-pwa-navigation",
+        "url": "https://kitaalef.com/worksheets?band=%D7%94&subject=%D7%9E%D7%AA%D7%9E%D7%98%D7%99%D7%A7%D7%94+%D7%95%D7%9E%D7%93%D7%99%D7%93%D7%94",
+        "width": 420,
+        "standalone": true
+      },
+      {
+        "name": "installed-pwa-worksheet",
+        "url": "https://kitaalef.com/worksheets/seedbed-fence-plans",
+        "width": 420,
+        "standalone": true
+      },
+      {
+        "name": "installed-pwa-registration",
+        "url": "https://kitaalef.com/worksheets/seedbed-fence-plans",
+        "width": 420,
+        "standalone": true
+      }
+    ]
+  },
+  "sitemaps": [
+    {
+      "url": "https://kitaalef.com/sitemap.xml",
+      "result": "pass"
+    },
+    {
+      "url": "https://kitaalef.com/sitemaps/site.xml",
+      "entries": 25,
+      "result": "pass"
+    },
+    {
+      "url": "https://kitaalef.com/sitemaps/learning.xml",
+      "entries": 2031,
+      "result": "pass"
+    },
+    {
+      "url": "https://kitaalef.com/sitemaps/worksheets.xml",
+      "entries": 5728,
+      "result": "pass"
+    },
+    {
+      "url": "https://kitaalef.com/sitemaps/kindergarten.xml",
+      "entries": 402,
+      "result": "pass"
+    },
+    {
+      "url": "https://kitaalef.com/sitemaps/teachers.xml",
+      "entries": 7,
+      "result": "pass"
+    },
+    {
+      "url": "https://kitaalef.com/sitemaps/parents.xml",
+      "entries": 1,
+      "result": "pass"
+    },
+    {
+      "url": "https://kitaalef.com/sitemaps/students.xml",
+      "entries": 1,
+      "result": "pass"
+    },
+    {
+      "url": "https://kitaalef.com/sitemaps/exams.xml",
+      "entries": 2,
+      "result": "pass"
+    },
+    {
+      "url": "https://kitaalef.com/sitemaps/games.xml",
+      "entries": 32,
+      "result": "pass"
+    },
+    {
+      "url": "https://kitaalef.com/sitemaps/tools.xml",
+      "entries": 272,
+      "result": "pass"
+    },
+    {
+      "url": "https://kitaalef.com/sitemaps/calendar.xml",
+      "entries": 301,
+      "result": "pass"
+    },
+    {
+      "url": "https://kitaalef.com/sitemaps/magazine.xml",
+      "entries": 2248,
+      "result": "pass"
+    },
+    {
+      "url": "https://kitaalef.com/sitemaps/news.xml",
+      "entries": 4,
+      "result": "pass"
+    },
+    {
+      "url": "https://kitaalef.com/sitemaps/recent-news.xml",
+      "entries": 2,
+      "result": "pass"
+    },
+    {
+      "url": "https://kitaalef.com/sitemaps/languages.xml",
+      "entries": 6,
+      "result": "pass"
+    }
+  ],
+  "baselineRelease": "ba84aa9de086f91e35c11f51bf03932c907950a0",
+  "policy": "age-matched-source-v1",
+  "catalogue": {
+    "eligibleCoverage": {
+      "total": 2548,
+      "satisfied": 1244,
+      "remaining": 1304,
+      "empty": 355
+    },
+    "before": {
+      "total": 2548,
+      "satisfied": 1240,
+      "remaining": 1308,
+      "empty": 355
+    },
+    "eligiblePairs": 637,
+    "unionsChecked": 637,
+    "unionsAtTen": 335,
+    "pairsAllFourAtTen": 303,
+    "distinctWorksheets": 5624,
+    "curriculumAssessment": 2287,
+    "generalPreschoolURLs": 19,
+    "thresholdsDependingOnGeneralPreschool": [
+      {
+        "band": "גן 3–4",
+        "subject": "חשיבה מתמטית",
+        "level": "יישום",
+        "matching": 13,
+        "cohortSpecific": 3
+      },
+      {
+        "band": "גן 4–5",
+        "subject": "חשיבה מתמטית",
+        "level": "יישום",
+        "matching": 10,
+        "cohortSpecific": 0
+      },
+      {
+        "band": "גן 2–3",
+        "subject": "חשיבה מתמטית",
+        "level": "יישום",
+        "matching": 10,
+        "cohortSpecific": 0
+      },
+      {
+        "band": "גן 2–3",
+        "subject": "מתמטיקה",
+        "level": "יישום",
+        "matching": 15,
+        "cohortSpecific": 5
+      }
+    ],
+    "excludingGeneralPreschool": {
+      "total": 2548,
+      "satisfied": 1240,
+      "remaining": 1308,
+      "empty": 382
+    }
+  },
+  "previouslyAcceptedCohortsRechecked": [
+    {
+      "receipt": "grade-five-arithmetic-live.json",
+      "printRelease": "297625c9cc61721611379a8f25f97150d6c6e20e",
+      "band": "ה",
+      "subject": "חשבון",
+      "distinctEarlierURLs": 10,
+      "inSitemap": 10,
+      "unchangedTasks": 40,
+      "changedAnswerRecords": [],
+      "filters": {
+        "all": {
+          "pages": 2,
+          "visible": 60,
+          "retained": 10,
+          "missing": []
+        },
+        "בסיס": {
+          "pages": 2,
+          "visible": 55,
+          "retained": 10,
+          "missing": []
+        },
+        "ביניים": {
+          "pages": 2,
+          "visible": 57,
+          "retained": 10,
+          "missing": []
+        },
+        "יישום": {
+          "pages": 2,
+          "visible": 58,
+          "retained": 10,
+          "missing": []
+        },
+        "העמקה": {
+          "pages": 2,
+          "visible": 55,
+          "retained": 10,
+          "missing": []
+        }
+      }
+    },
+    {
+      "receipt": "grade-four-arithmetic-live.json",
+      "printRelease": "76720efd1d65276de17a56a7cfc5bf472b1cc9b4",
+      "band": "ד",
+      "subject": "חשבון",
+      "distinctEarlierURLs": 10,
+      "inSitemap": 10,
+      "unchangedTasks": 40,
+      "changedAnswerRecords": [],
+      "filters": {
+        "all": {
+          "pages": 2,
+          "visible": 82,
+          "retained": 10,
+          "missing": []
+        },
+        "בסיס": {
+          "pages": 2,
+          "visible": 77,
+          "retained": 10,
+          "missing": []
+        },
+        "ביניים": {
+          "pages": 2,
+          "visible": 79,
+          "retained": 10,
+          "missing": []
+        },
+        "יישום": {
+          "pages": 2,
+          "visible": 80,
+          "retained": 10,
+          "missing": []
+        },
+        "העמקה": {
+          "pages": 2,
+          "visible": 77,
+          "retained": 10,
+          "missing": []
+        }
+      }
+    },
+    {
+      "receipt": "grade-four-budget-live.json",
+      "printRelease": "40e6a86f06856815572cfb07701e1ff33ab5fc74",
+      "band": "ד",
+      "subject": "אוריינות פיננסית",
+      "distinctEarlierURLs": 10,
+      "inSitemap": 10,
+      "unchangedTasks": 40,
+      "changedAnswerRecords": [],
+      "filters": {
+        "all": {
+          "pages": 1,
+          "visible": 17,
+          "retained": 10,
+          "missing": []
+        },
+        "בסיס": {
+          "pages": 1,
+          "visible": 17,
+          "retained": 10,
+          "missing": []
+        },
+        "ביניים": {
+          "pages": 1,
+          "visible": 16,
+          "retained": 10,
+          "missing": []
+        },
+        "יישום": {
+          "pages": 1,
+          "visible": 16,
+          "retained": 10,
+          "missing": []
+        },
+        "העמקה": {
+          "pages": 1,
+          "visible": 16,
+          "retained": 10,
+          "missing": []
+        }
+      }
+    },
+    {
+      "receipt": "grade-four-holidays-live.json",
+      "printRelease": "b42dd3bd686943888a53fe572688030e419f36fc",
+      "band": "ד",
+      "subject": "חגים ומועדים",
+      "distinctEarlierURLs": 10,
+      "inSitemap": 10,
+      "unchangedTasks": 40,
+      "changedAnswerRecords": [],
+      "filters": {
+        "all": {
+          "pages": 1,
+          "visible": 10,
+          "retained": 10,
+          "missing": []
+        },
+        "בסיס": {
+          "pages": 1,
+          "visible": 10,
+          "retained": 10,
+          "missing": []
+        },
+        "ביניים": {
+          "pages": 1,
+          "visible": 10,
+          "retained": 10,
+          "missing": []
+        },
+        "יישום": {
+          "pages": 1,
+          "visible": 10,
+          "retained": 10,
+          "missing": []
+        },
+        "העמקה": {
+          "pages": 1,
+          "visible": 10,
+          "retained": 10,
+          "missing": []
+        }
+      }
+    },
+    {
+      "receipt": "grade-four-pictograms-live.json",
+      "printRelease": "c64736f7f77c85984780e83b8a95adc0832e8d80",
+      "band": "ד",
+      "subject": "חשבון וקריאת נתונים",
+      "distinctEarlierURLs": 10,
+      "inSitemap": 10,
+      "unchangedTasks": 40,
+      "changedAnswerRecords": [],
+      "filters": {
+        "all": {
+          "pages": 1,
+          "visible": 14,
+          "retained": 10,
+          "missing": []
+        },
+        "בסיס": {
+          "pages": 1,
+          "visible": 12,
+          "retained": 10,
+          "missing": []
+        },
+        "ביניים": {
+          "pages": 1,
+          "visible": 12,
+          "retained": 10,
+          "missing": []
+        },
+        "יישום": {
+          "pages": 1,
+          "visible": 14,
+          "retained": 10,
+          "missing": []
+        },
+        "העמקה": {
+          "pages": 1,
+          "visible": 12,
+          "retained": 10,
+          "missing": []
+        }
+      }
+    },
+    {
+      "receipt": "grade-one-length-measurement-live.json",
+      "printRelease": "ae77d3534e542f2a83d6eab9ea72fb3bde896e59",
+      "band": "א",
+      "subject": "מדידה",
+      "distinctEarlierURLs": 10,
+      "inSitemap": 10,
+      "unchangedTasks": 40,
+      "changedAnswerRecords": [],
+      "filters": {
+        "all": {
+          "pages": 1,
+          "visible": 15,
+          "retained": 10,
+          "missing": []
+        },
+        "בסיס": {
+          "pages": 1,
+          "visible": 10,
+          "retained": 10,
+          "missing": []
+        },
+        "ביניים": {
+          "pages": 1,
+          "visible": 10,
+          "retained": 10,
+          "missing": []
+        },
+        "יישום": {
+          "pages": 1,
+          "visible": 15,
+          "retained": 10,
+          "missing": []
+        },
+        "העמקה": {
+          "pages": 1,
+          "visible": 10,
+          "retained": 10,
+          "missing": []
+        }
+      }
+    },
+    {
+      "receipt": "grade-one-paper-geometry-live.json",
+      "printRelease": "d5c83c1fe3ee83bcfde717d51aa574fa907cfd87",
+      "band": "א",
+      "subject": "גאומטריה",
+      "distinctEarlierURLs": 10,
+      "inSitemap": 10,
+      "unchangedTasks": 40,
+      "changedAnswerRecords": [],
+      "filters": {
+        "all": {
+          "pages": 1,
+          "visible": 19,
+          "retained": 10,
+          "missing": []
+        },
+        "בסיס": {
+          "pages": 1,
+          "visible": 19,
+          "retained": 10,
+          "missing": []
+        },
+        "ביניים": {
+          "pages": 1,
+          "visible": 19,
+          "retained": 10,
+          "missing": []
+        },
+        "יישום": {
+          "pages": 1,
+          "visible": 19,
+          "retained": 10,
+          "missing": []
+        },
+        "העמקה": {
+          "pages": 1,
+          "visible": 19,
+          "retained": 10,
+          "missing": []
+        }
+      }
+    },
+    {
+      "receipt": "grade-six-arithmetic-live.json",
+      "printRelease": "300c8e73592a26627800bc63da8366ec97271c2d",
+      "band": "ו",
+      "subject": "חשבון",
+      "distinctEarlierURLs": 10,
+      "inSitemap": 10,
+      "unchangedTasks": 40,
+      "changedAnswerRecords": [],
+      "filters": {
+        "all": {
+          "pages": 1,
+          "visible": 46,
+          "retained": 10,
+          "missing": []
+        },
+        "בסיס": {
+          "pages": 1,
+          "visible": 41,
+          "retained": 10,
+          "missing": []
+        },
+        "ביניים": {
+          "pages": 1,
+          "visible": 43,
+          "retained": 10,
+          "missing": []
+        },
+        "יישום": {
+          "pages": 1,
+          "visible": 44,
+          "retained": 10,
+          "missing": []
+        },
+        "העמקה": {
+          "pages": 1,
+          "visible": 41,
+          "retained": 10,
+          "missing": []
+        }
+      }
+    },
+    {
+      "receipt": "grade-three-arithmetic-live.json",
+      "printRelease": "6f763beaf3b2672e72068a49f1915336da998281",
+      "band": "ג",
+      "subject": "חשבון",
+      "distinctEarlierURLs": 10,
+      "inSitemap": 10,
+      "unchangedTasks": 40,
+      "changedAnswerRecords": [],
+      "filters": {
+        "all": {
+          "pages": 3,
+          "visible": 134,
+          "retained": 10,
+          "missing": []
+        },
+        "בסיס": {
+          "pages": 3,
+          "visible": 133,
+          "retained": 10,
+          "missing": []
+        },
+        "ביניים": {
+          "pages": 3,
+          "visible": 133,
+          "retained": 10,
+          "missing": []
+        },
+        "יישום": {
+          "pages": 3,
+          "visible": 134,
+          "retained": 10,
+          "missing": []
+        },
+        "העמקה": {
+          "pages": 3,
+          "visible": 133,
+          "retained": 10,
+          "missing": []
+        }
+      }
+    },
+    {
+      "receipt": "grade-three-length-measurement-live.json",
+      "printRelease": "f0f07dca0806ae30569688f72b9a1f74991bb21f",
+      "band": "ג",
+      "subject": "מדידה",
+      "distinctEarlierURLs": 10,
+      "inSitemap": 10,
+      "unchangedTasks": 40,
+      "changedAnswerRecords": [],
+      "filters": {
+        "all": {
+          "pages": 1,
+          "visible": 15,
+          "retained": 10,
+          "missing": []
+        },
+        "בסיס": {
+          "pages": 1,
+          "visible": 10,
+          "retained": 10,
+          "missing": []
+        },
+        "ביניים": {
+          "pages": 1,
+          "visible": 10,
+          "retained": 10,
+          "missing": []
+        },
+        "יישום": {
+          "pages": 1,
+          "visible": 15,
+          "retained": 10,
+          "missing": []
+        },
+        "העמקה": {
+          "pages": 1,
+          "visible": 10,
+          "retained": 10,
+          "missing": []
+        }
+      }
+    },
+    {
+      "receipt": "grade-two-array-geometry-live.json",
+      "printRelease": "298a673d29e1c97174cb71c167a6987bba70f469",
+      "band": "ב",
+      "subject": "גאומטריה",
+      "distinctEarlierURLs": 10,
+      "inSitemap": 10,
+      "unchangedTasks": 40,
+      "changedAnswerRecords": [],
+      "filters": {
+        "all": {
+          "pages": 1,
+          "visible": 19,
+          "retained": 10,
+          "missing": []
+        },
+        "בסיס": {
+          "pages": 1,
+          "visible": 19,
+          "retained": 10,
+          "missing": []
+        },
+        "ביניים": {
+          "pages": 1,
+          "visible": 19,
+          "retained": 10,
+          "missing": []
+        },
+        "יישום": {
+          "pages": 1,
+          "visible": 19,
+          "retained": 10,
+          "missing": []
+        },
+        "העמקה": {
+          "pages": 1,
+          "visible": 19,
+          "retained": 10,
+          "missing": []
+        }
+      }
+    },
+    {
+      "receipt": "grade-two-length-measurement-live.json",
+      "printRelease": "abad8962fa6534ca424ddc43ad8c066274d05ae3",
+      "band": "ב",
+      "subject": "מדידה",
+      "distinctEarlierURLs": 10,
+      "inSitemap": 10,
+      "unchangedTasks": 40,
+      "changedAnswerRecords": [],
+      "filters": {
+        "all": {
+          "pages": 1,
+          "visible": 15,
+          "retained": 10,
+          "missing": []
+        },
+        "בסיס": {
+          "pages": 1,
+          "visible": 10,
+          "retained": 10,
+          "missing": []
+        },
+        "ביניים": {
+          "pages": 1,
+          "visible": 10,
+          "retained": 10,
+          "missing": []
+        },
+        "יישום": {
+          "pages": 1,
+          "visible": 15,
+          "retained": 10,
+          "missing": []
+        },
+        "העמקה": {
+          "pages": 1,
+          "visible": 10,
+          "retained": 10,
+          "missing": []
+        }
+      }
+    },
+    {
+      "receipt": "preschool-capacity-56-live.json",
+      "printRelease": "deb28cead81b8ec0fe1887ad22e0baf7b6c8d45d",
+      "band": "גן 5–6",
+      "subject": "מדידה",
+      "distinctEarlierURLs": 10,
+      "inSitemap": 10,
+      "unchangedTasks": 40,
+      "changedAnswerRecords": [],
+      "filters": {
+        "all": {
+          "pages": 1,
+          "visible": 10,
+          "retained": 10,
+          "missing": []
+        },
+        "בסיס": {
+          "pages": 1,
+          "visible": 10,
+          "retained": 10,
+          "missing": []
+        },
+        "ביניים": {
+          "pages": 1,
+          "visible": 10,
+          "retained": 10,
+          "missing": []
+        },
+        "יישום": {
+          "pages": 1,
+          "visible": 10,
+          "retained": 10,
+          "missing": []
+        },
+        "העמקה": {
+          "pages": 1,
+          "visible": 10,
+          "retained": 10,
+          "missing": []
+        }
+      }
+    },
+    {
+      "receipt": "preschool-geometry-34-live.json",
+      "printRelease": "3eefbeb6f5438c6689259bb8bac993c5fa2b11bd",
+      "band": "גן 3–4",
+      "subject": "גאומטריה",
+      "distinctEarlierURLs": 10,
+      "inSitemap": 10,
+      "unchangedTasks": 40,
+      "changedAnswerRecords": [],
+      "filters": {
+        "all": {
+          "pages": 1,
+          "visible": 10,
+          "retained": 10,
+          "missing": []
+        },
+        "בסיס": {
+          "pages": 1,
+          "visible": 10,
+          "retained": 10,
+          "missing": []
+        },
+        "ביניים": {
+          "pages": 1,
+          "visible": 10,
+          "retained": 10,
+          "missing": []
+        },
+        "יישום": {
+          "pages": 1,
+          "visible": 10,
+          "retained": 10,
+          "missing": []
+        },
+        "העמקה": {
+          "pages": 1,
+          "visible": 10,
+          "retained": 10,
+          "missing": []
+        }
+      }
+    },
+    {
+      "receipt": "preschool-health-34-live.json",
+      "printRelease": "a1abbe821652c23933e1b9629205e2bd69d98bbe",
+      "band": "גן 3–4",
+      "subject": "בריאות והרגלים",
+      "distinctEarlierURLs": 10,
+      "inSitemap": 10,
+      "unchangedTasks": 40,
+      "changedAnswerRecords": [],
+      "filters": {
+        "all": {
+          "pages": 1,
+          "visible": 10,
+          "retained": 10,
+          "missing": []
+        },
+        "בסיס": {
+          "pages": 1,
+          "visible": 10,
+          "retained": 10,
+          "missing": []
+        },
+        "ביניים": {
+          "pages": 1,
+          "visible": 10,
+          "retained": 10,
+          "missing": []
+        },
+        "יישום": {
+          "pages": 1,
+          "visible": 10,
+          "retained": 10,
+          "missing": []
+        },
+        "העמקה": {
+          "pages": 1,
+          "visible": 10,
+          "retained": 10,
+          "missing": []
+        }
+      }
+    },
+    {
+      "receipt": "preschool-health-45-live.json",
+      "printRelease": "6c3a5de92a0c589f32620913156dc4e302eacaec",
+      "band": "גן 4–5",
+      "subject": "בריאות והרגלים",
+      "distinctEarlierURLs": 10,
+      "inSitemap": 10,
+      "unchangedTasks": 40,
+      "changedAnswerRecords": [],
+      "filters": {
+        "all": {
+          "pages": 1,
+          "visible": 10,
+          "retained": 10,
+          "missing": []
+        },
+        "בסיס": {
+          "pages": 1,
+          "visible": 10,
+          "retained": 10,
+          "missing": []
+        },
+        "ביניים": {
+          "pages": 1,
+          "visible": 10,
+          "retained": 10,
+          "missing": []
+        },
+        "יישום": {
+          "pages": 1,
+          "visible": 10,
+          "retained": 10,
+          "missing": []
+        },
+        "העמקה": {
+          "pages": 1,
+          "visible": 10,
+          "retained": 10,
+          "missing": []
+        }
+      }
+    },
+    {
+      "receipt": "preschool-hebrew-34-live.json",
+      "printRelease": "6f3eb9f8478d7c9f121b7c9f341ff0e2ba1cc31f",
+      "band": "גן 3–4",
+      "subject": "עברית",
+      "distinctEarlierURLs": 10,
+      "inSitemap": 10,
+      "unchangedTasks": 40,
+      "changedAnswerRecords": [],
+      "filters": {
+        "all": {
+          "pages": 1,
+          "visible": 10,
+          "retained": 10,
+          "missing": []
+        },
+        "בסיס": {
+          "pages": 1,
+          "visible": 10,
+          "retained": 10,
+          "missing": []
+        },
+        "ביניים": {
+          "pages": 1,
+          "visible": 10,
+          "retained": 10,
+          "missing": []
+        },
+        "יישום": {
+          "pages": 1,
+          "visible": 10,
+          "retained": 10,
+          "missing": []
+        },
+        "העמקה": {
+          "pages": 1,
+          "visible": 10,
+          "retained": 10,
+          "missing": []
+        }
+      }
+    },
+    {
+      "receipt": "preschool-maths-56-live.json",
+      "printRelease": "8697eec0ca53f86a397cad04301c696a4fa8fa48",
+      "band": "גן 5–6",
+      "subject": "מתמטיקה",
+      "distinctEarlierURLs": 10,
+      "inSitemap": 10,
+      "unchangedTasks": 40,
+      "changedAnswerRecords": [],
+      "filters": {
+        "all": {
+          "pages": 4,
+          "visible": 157,
+          "retained": 10,
+          "missing": []
+        },
+        "בסיס": {
+          "pages": 4,
+          "visible": 148,
+          "retained": 10,
+          "missing": []
+        },
+        "ביניים": {
+          "pages": 4,
+          "visible": 148,
+          "retained": 10,
+          "missing": []
+        },
+        "יישום": {
+          "pages": 4,
+          "visible": 157,
+          "retained": 10,
+          "missing": []
+        },
+        "העמקה": {
+          "pages": 4,
+          "visible": 148,
+          "retained": 10,
+          "missing": []
+        }
+      }
+    },
+    {
+      "receipt": "preschool-science-34-live.json",
+      "printRelease": "d07777d69f48f13dc5156c031e9268e080fc96c9",
+      "band": "גן 3–4",
+      "subject": "מדעים",
+      "distinctEarlierURLs": 13,
+      "inSitemap": 13,
+      "unchangedTasks": 48,
+      "changedAnswerRecords": [],
+      "filters": {
+        "all": {
+          "pages": 1,
+          "visible": 13,
+          "retained": 13,
+          "missing": []
+        },
+        "בסיס": {
+          "pages": 1,
+          "visible": 10,
+          "retained": 10,
+          "missing": []
+        },
+        "ביניים": {
+          "pages": 1,
+          "visible": 10,
+          "retained": 10,
+          "missing": []
+        },
+        "יישום": {
+          "pages": 1,
+          "visible": 10,
+          "retained": 10,
+          "missing": []
+        },
+        "העמקה": {
+          "pages": 1,
+          "visible": 10,
+          "retained": 10,
+          "missing": []
+        }
+      }
+    },
+    {
+      "receipt": "preschool-sound-45-live.json",
+      "printRelease": "32eac680d56010de8e41cb3e9a2c513efb6a1c03",
+      "band": "גן 4–5",
+      "subject": "מודעות לצליל",
+      "distinctEarlierURLs": 10,
+      "inSitemap": 10,
+      "unchangedTasks": 40,
+      "changedAnswerRecords": [],
+      "filters": {
+        "all": {
+          "pages": 1,
+          "visible": 14,
+          "retained": 10,
+          "missing": []
+        },
+        "בסיס": {
+          "pages": 1,
+          "visible": 12,
+          "retained": 10,
+          "missing": []
+        },
+        "ביניים": {
+          "pages": 1,
+          "visible": 12,
+          "retained": 10,
+          "missing": []
+        },
+        "יישום": {
+          "pages": 1,
+          "visible": 14,
+          "retained": 10,
+          "missing": []
+        },
+        "העמקה": {
+          "pages": 1,
+          "visible": 12,
+          "retained": 10,
+          "missing": []
+        }
+      }
+    },
+    {
+      "receipt": "preschool-spatial-56-live.json",
+      "printRelease": "9f45b924744103cad0665245881c728f334d8bee",
+      "band": "גן 5–6",
+      "subject": "ראייה מרחבית וגאומטריה",
+      "distinctEarlierURLs": 10,
+      "inSitemap": 10,
+      "unchangedTasks": 40,
+      "changedAnswerRecords": [],
+      "filters": {
+        "all": {
+          "pages": 1,
+          "visible": 10,
+          "retained": 10,
+          "missing": []
+        },
+        "בסיס": {
+          "pages": 1,
+          "visible": 10,
+          "retained": 10,
+          "missing": []
+        },
+        "ביניים": {
+          "pages": 1,
+          "visible": 10,
+          "retained": 10,
+          "missing": []
+        },
+        "יישום": {
+          "pages": 1,
+          "visible": 10,
+          "retained": 10,
+          "missing": []
+        },
+        "העמקה": {
+          "pages": 1,
+          "visible": 10,
+          "retained": 10,
+          "missing": []
+        }
+      }
+    }
+  ],
+  "searchIndexing": "Unconfirmed",
+  "verificationNotes": [
+    "The hosted builds and browser suites passed on both pull requests. Local checks covered 1293 tests, static types, ten rendered prints, previews, QR footers and five viewport widths.",
+    "Two existing test accounts were used for download checks. Exclude test activity when interpreting engagement.",
+    "General preschool assignments require exact-cohort review.",
+    "Local container creation ran out of disk space. System Chromium did not support PWA installation here. The standalone check used a fresh Chrome for Testing profile on a virtual display.",
+    "At 320 px the ten pages passed contrast sampling on headings, tasks and tables. Visible zoom and save labels matched accessible names and both targets measured at least 44 by 44 CSS pixels. Other elements still need manual review.",
+    "Additional checks on the five earlier grade-range URLs cover previews, signed originals, watermark and QR footers, numerical answers and public canonical tags. Three include only three tasks. They do not increase the exact-grade count."
+  ],
+  "answerChecks": {
+    "verifiedPrompts": 40,
+    "modelDigest": "7977d1d27f16f8939b8780040497dfe3d3523feadc10a40b852c42c906124112"
+  },
+  "verifiedDataTables": [
+    "seedbed-fence-plans",
+    "rug-edging-roll",
+    "courtyard-wall-edge",
+    "mosaic-scale-trial",
+    "stage-join-seams",
+    "frame-opening-audit",
+    "torn-blueprint-dimensions",
+    "notch-at-the-edge",
+    "walkway-around-pool",
+    "exhibit-panel-contract"
+  ],
+  "baselineCheckedUTC": "2026-12-13T09:14:32.792Z",
+  "rolloutStatusCodes": {
+    "200": 66,
+    "502": 6
+  },
+  "rollout502Polls": 6,
+  "detailChecks320": [
+    {
+      "slug": "seedbed-fence-plans",
+      "controls": [
+        {
+          "width": 64.625,
+          "height": 44,
+          "label": "הגדלה"
+        },
+        {
+          "width": 112.140625,
+          "height": 44,
+          "label": "שמירה באוסף"
+        }
+      ],
+      "minimumContrast": 14.02,
+      "textSamples": 18,
+      "horizontalOverflow": 0
+    },
+    {
+      "slug": "rug-edging-roll",
+      "controls": [
+        {
+          "width": 64.625,
+          "height": 44,
+          "label": "הגדלה"
+        },
+        {
+          "width": 112.140625,
+          "height": 44,
+          "label": "שמירה באוסף"
+        }
+      ],
+      "minimumContrast": 14.02,
+      "textSamples": 18,
+      "horizontalOverflow": 0
+    },
+    {
+      "slug": "courtyard-wall-edge",
+      "controls": [
+        {
+          "width": 64.625,
+          "height": 44,
+          "label": "הגדלה"
+        },
+        {
+          "width": 112.140625,
+          "height": 44,
+          "label": "שמירה באוסף"
+        }
+      ],
+      "minimumContrast": 14.02,
+      "textSamples": 18,
+      "horizontalOverflow": 0
+    },
+    {
+      "slug": "mosaic-scale-trial",
+      "controls": [
+        {
+          "width": 64.625,
+          "height": 44,
+          "label": "הגדלה"
+        },
+        {
+          "width": 112.140625,
+          "height": 44,
+          "label": "שמירה באוסף"
+        }
+      ],
+      "minimumContrast": 14.02,
+      "textSamples": 18,
+      "horizontalOverflow": 0
+    },
+    {
+      "slug": "stage-join-seams",
+      "controls": [
+        {
+          "width": 64.625,
+          "height": 44,
+          "label": "הגדלה"
+        },
+        {
+          "width": 112.140625,
+          "height": 44,
+          "label": "שמירה באוסף"
+        }
+      ],
+      "minimumContrast": 14.02,
+      "textSamples": 18,
+      "horizontalOverflow": 0
+    },
+    {
+      "slug": "frame-opening-audit",
+      "controls": [
+        {
+          "width": 64.625,
+          "height": 44,
+          "label": "הגדלה"
+        },
+        {
+          "width": 112.140625,
+          "height": 44,
+          "label": "שמירה באוסף"
+        }
+      ],
+      "minimumContrast": 14.02,
+      "textSamples": 18,
+      "horizontalOverflow": 0
+    },
+    {
+      "slug": "torn-blueprint-dimensions",
+      "controls": [
+        {
+          "width": 64.625,
+          "height": 44,
+          "label": "הגדלה"
+        },
+        {
+          "width": 112.140625,
+          "height": 44,
+          "label": "שמירה באוסף"
+        }
+      ],
+      "minimumContrast": 14.02,
+      "textSamples": 18,
+      "horizontalOverflow": 0
+    },
+    {
+      "slug": "notch-at-the-edge",
+      "controls": [
+        {
+          "width": 64.625,
+          "height": 44,
+          "label": "הגדלה"
+        },
+        {
+          "width": 112.140625,
+          "height": 44,
+          "label": "שמירה באוסף"
+        }
+      ],
+      "minimumContrast": 14.02,
+      "textSamples": 18,
+      "horizontalOverflow": 0
+    },
+    {
+      "slug": "walkway-around-pool",
+      "controls": [
+        {
+          "width": 64.625,
+          "height": 44,
+          "label": "הגדלה"
+        },
+        {
+          "width": 112.140625,
+          "height": 44,
+          "label": "שמירה באוסף"
+        }
+      ],
+      "minimumContrast": 14.02,
+      "textSamples": 18,
+      "horizontalOverflow": 0
+    },
+    {
+      "slug": "exhibit-panel-contract",
+      "controls": [
+        {
+          "width": 64.625,
+          "height": 44,
+          "label": "הגדלה"
+        },
+        {
+          "width": 112.140625,
+          "height": 44,
+          "label": "שמירה באוסף"
+        }
+      ],
+      "minimumContrast": 14.02,
+      "textSamples": 18,
+      "horizontalOverflow": 0
+    }
+  ],
+  "earlierPrintChecks": [
+    {
+      "slug": "equal-area-different-edges",
+      "tasks": 3,
+      "pages": 2,
+      "qr": [
+        {
+          "page": 1,
+          "url": "https://kitaalef.com/worksheets/equal-area-different-edges"
+        },
+        {
+          "page": 2,
+          "url": "https://kitaalef.com/worksheets/equal-area-different-edges"
+        }
+      ],
+      "signedContentHash": "d0b6d5f63cca75e09f1837a482e242b34e8041662f8bd9ca472260b6242d7492",
+      "previewHash": "6ad84ecec0857a4e69c850f2aef09eab906b880ac5af37c0d43d49103c108f9b",
+      "bodyPixelDifference": 0.57,
+      "watermarks": 2
+    },
+    {
+      "slug": "missing-shelf-width",
+      "tasks": 3,
+      "pages": 2,
+      "qr": [
+        {
+          "page": 1,
+          "url": "https://kitaalef.com/worksheets/missing-shelf-width"
+        },
+        {
+          "page": 2,
+          "url": "https://kitaalef.com/worksheets/missing-shelf-width"
+        }
+      ],
+      "signedContentHash": "d2f4551edbf0cd02e29864e1675e2ed187dec61a0277221b8889e30098d09d92",
+      "previewHash": "66194345db7bc76f29d7bd82e3cac0dc9e546a59360a67bf8951f1aba3e85a34",
+      "bodyPixelDifference": 0.559,
+      "watermarks": 2
+    },
+    {
+      "slug": "square-meter-cover-q9",
+      "tasks": 4,
+      "pages": 2,
+      "qr": [
+        {
+          "page": 1,
+          "url": "https://kitaalef.com/worksheets/square-meter-cover-q9"
+        },
+        {
+          "page": 2,
+          "url": "https://kitaalef.com/worksheets/square-meter-cover-q9"
+        }
+      ],
+      "signedContentHash": "be331ca59bda6576bc379efb2091be167a99dbaee49325f7b0a9259140412476",
+      "previewHash": "2f7faf05b9df1d58c4f8437492b0040b1ab2195173677783b6ddd52eb0de0bf6",
+      "bodyPixelDifference": 0.47,
+      "watermarks": 2
+    },
+    {
+      "slug": "square-unit-carpet-q9",
+      "tasks": 4,
+      "pages": 2,
+      "qr": [
+        {
+          "page": 1,
+          "url": "https://kitaalef.com/worksheets/square-unit-carpet-q9"
+        },
+        {
+          "page": 2,
+          "url": "https://kitaalef.com/worksheets/square-unit-carpet-q9"
+        }
+      ],
+      "signedContentHash": "00e21b27fb9b42070f8eb330d5e8694d1a954973a75b86ed424335169f0c7178",
+      "previewHash": "848802aea1379ef1d215ecb7988d9e0cde2bbdc839b62649a35118ef15439e9d",
+      "bodyPixelDifference": 0.481,
+      "watermarks": 2
+    },
+    {
+      "slug": "tile-order-unit-audit",
+      "tasks": 3,
+      "pages": 2,
+      "qr": [
+        {
+          "page": 1,
+          "url": "https://kitaalef.com/worksheets/tile-order-unit-audit"
+        },
+        {
+          "page": 2,
+          "url": "https://kitaalef.com/worksheets/tile-order-unit-audit"
+        }
+      ],
+      "signedContentHash": "cc427a58ce87267b45f750b1766c1d61661dac419aaa023365a79b106b218554",
+      "previewHash": "88a0bdff824876ca398ebbcd60ed6f8bfabcf0bad404e554c1aad57b1009b695",
+      "bodyPixelDifference": 0.617,
+      "watermarks": 2
+    }
+  ],
+  "catalogueCounts": {
+    "guides": 2238,
+    "lessons": 2030,
+    "worksheets": 5624,
+    "workedExercises": 2925,
+    "detailedExplanations": 1025,
+    "calendarAndInstitutionPages": 300,
+    "games": 31,
+    "toolsAndGames": 301,
+    "calendarPages": 300,
+    "institutions": 56,
+    "healthyNewsSources": 103,
+    "publicPagesExcludingNews": 10512,
+    "reviewedIntents": 824,
+    "reviewedPhrases": 4739
+  },
+  "distinctPublicCanonicals": 11054
+}

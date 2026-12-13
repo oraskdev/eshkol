@@ -1,5 +1,7 @@
 # KitaAlef Growth Intelligence — implementation and acceptance
 
+[Grade five area and perimeter](KitaAlef-GRADE-FIVE-AREA-2026-12-13.md) adds ten verified Hebrew printables and forty solved tasks. Five earlier grade-range URLs remain visible.
+
 [Grade four financial literacy](KitaAlef-GRADE-FOUR-BUDGET-2026-12-13.md) adds ten verified Hebrew printables and forty solved tasks. Seven earlier grade-range URLs remain visible.
 
 [Grade four pictograms](KitaAlef-GRADE-FOUR-PICTOGRAMS-2026-12-13.md) adds ten verified Hebrew printables and forty solved tasks. Four earlier grade-range URLs remain visible.
