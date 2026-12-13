@@ -171,6 +171,7 @@ it("publishes one verified, twice-metered report from an official record and sch
   vi.stubGlobal(
     "fetch",
     vi.fn(async (target: string, init?: RequestInit) => {
+      if (target === "https://trends.google.com/trending/rss?geo=IL") return new Response("<rss><channel><title>Empty</title></channel></rss>");
       if (target.endsWith("/robots.txt"))
         return new Response("User-agent: *\nAllow: /");
       if (target === source.url) return new Response(channel);

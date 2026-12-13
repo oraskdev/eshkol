@@ -91,7 +91,7 @@ export function parseFeed(raw: string) {
   throw new Error("Expected RSS or Atom feed");
 }
 const agent = "KitaAlef-Editorial";
-async function bounded(r: Response) {
+export async function bounded(r: Response) {
   const parts: Uint8Array[] = [];
   let bytes = 0;
   const rd = r.body!.getReader();

@@ -1,3 +1,4 @@
+import { dailyNewsTarget, newsDay } from "../../src/lib/growth/news-day";
 import { parseFeed } from "./discovery";
 import { announcePublication } from "./indexnow";
 import { createHash } from "node:crypto";
@@ -443,12 +444,7 @@ export async function publishEducationNotices(
             })
           )?.enabled === false ||
           (await tx.publication.findUnique({ where: { slug: n.slug } })) ||
-          (await tx.publication.count({
-            where: {
-              channel: "news",
-              publishedAt: { gte: new Date(+now - day) },
-            },
-          })) >= 2
+          (await tx.publication.count({ where: newsDay(now) })) >= dailyNewsTarget
         ) {
           console.info(
             "Education notice deferred",

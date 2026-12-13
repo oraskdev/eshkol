@@ -1,3 +1,4 @@
+import { dailyNewsTarget, newsDay } from "../../src/lib/growth/news-day";
 import { createHash } from "node:crypto";
 import type { PrismaClient } from "@prisma/client";
 import robotsParser from "robots-parser";
@@ -164,12 +165,7 @@ export async function publishSkyCandidate(db: PrismaClient, now: Date) {
       )
         return;
       if (
-        (await tx.publication.count({
-          where: {
-            channel: "news",
-            publishedAt: { gte: new Date(+now - day) },
-          },
-        })) >= 2
+        (await tx.publication.count({ where: newsDay(now) })) >= dailyNewsTarget
       )
         return;
       const evidence = [
