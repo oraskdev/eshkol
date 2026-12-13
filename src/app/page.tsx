@@ -1,3 +1,4 @@
+import { MarketFeature } from "./stock-market-for-kids/MarketFeature";
 import { FamilyLinks } from "@/components/learning/FamilyLinks";
 import Link from "next/link";
 import { redirect } from "next/navigation";
@@ -136,6 +137,7 @@ export default async function Home({
             </nav>
           </div>
         </section>
+        <MarketFeature locale={t.locale} />
         <section className="home-stats" aria-label={t("מה יש בספרייה")}>
           {[
             [counts.lessons, "שיעורים מוסברים"],
