@@ -27,6 +27,8 @@ import { notFound } from "next/navigation";
 import { SiteFrame } from "@/components/marketing/SiteFrame";
 import { ResourceActions } from "@/components/learning/ResourceActions";
 import { instruments } from "@/lib/learning/tool-catalog";
+import { SpreadLab } from "@/components/learning/SpreadLab";
+import { StatisticsPath } from "@/components/learning/StatisticsPath";
 import { SampleLab } from "@/components/learning/SampleLab";
 import { PercentLab } from "@/components/learning/PercentLab";
 import { FrequencyTable } from "@/components/learning/FrequencyTable";
@@ -144,6 +146,9 @@ export default async function ResourcePage({ params }: Props) {
         {(r.slug === "reduced-ratio" || r.slug === "aspect-fit") && (
           <RatioLab key={r.slug} image={r.slug === "aspect-fit"} />
         )}
+        {(r.slug === "mean-absolute-distance" || r.slug === "compare-means-by-spread") && (
+          <SpreadLab key={r.slug} compare={r.slug === "compare-means-by-spread"} />
+        )}
         {(r.slug === "sample-count-projection" || r.slug === "repeated-sample-range") && (
           <SampleLab key={r.slug} repeated={r.slug === "repeated-sample-range"} />
         )}
@@ -251,6 +256,7 @@ export default async function ResourcePage({ params }: Props) {
             </ul>
           </section>
         )}
+        {t.locale === "he" && <StatisticsPath current={r.slug} />}
         {neighbours.length > 0 && (
           <section className="lesson-neighbours" aria-labelledby="more-lessons">
             <h2 id="more-lessons">{t("עוד פעילויות בתחום")} {t(r.subject)} · {bandLabel(r.band, t.locale)}</h2>
