@@ -764,7 +764,7 @@
         },
         {
           "url": "http://127.0.0.1:3526/learn/same-volume-cube-boxes",
-          "passed": 22,
+          "passed": 26,
           "violations": [],
           "manual": [
             "color-contrast",
@@ -773,6 +773,35 @@
         }
       ]
     },
+    "localOnlyInstalledApp": {
+      "release": "f9edac73281b31ca97dfc0f0b84c72fe44ea2001",
+      "manifestId": "http://127.0.0.1:3526/",
+      "registration": {
+        "badgeCount": 0,
+        "fileHandlers": []
+      },
+      "pages": [
+        {
+          "name": "installed-pwa-navigation",
+          "url": "http://127.0.0.1:3526/worksheets?band=%D7%95&subject=%D7%9E%D7%AA%D7%9E%D7%98%D7%99%D7%A7%D7%94+%D7%95%D7%9E%D7%93%D7%99%D7%93%D7%94",
+          "width": 420,
+          "standalone": true
+        },
+        {
+          "name": "installed-pwa-worksheet",
+          "url": "http://127.0.0.1:3526/worksheets/layered-cube-exhibit",
+          "width": 420,
+          "standalone": true
+        },
+        {
+          "name": "installed-pwa-registration",
+          "url": "http://127.0.0.1:3526/worksheets/layered-cube-exhibit",
+          "width": 420,
+          "standalone": true
+        }
+      ]
+    },
+    "productionModeLocalBuild": "next build passed with the ten new printables rendered separately",
     "tests": 1315,
     "typecheck": "pass",
     "notice": "Local database omits 502 editorial supplements. All national counts use production. Retry live verification after a release containing the feature."
