@@ -1,3 +1,4 @@
+import { FamilyLinks } from "@/components/learning/FamilyLinks";
 import Link from "next/link";
 import { redirect } from "next/navigation";
 import { prisma } from "@/lib/db";
@@ -181,6 +182,7 @@ export default async function Home({
             ))}
           </div>
         </section>
+        {hebrewContent && <FamilyLinks />}
         <section className="home-block browse-band">
           <h2>{t("למידה לפי גיל ושכבה")}</h2>
           <div>

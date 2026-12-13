@@ -1,3 +1,4 @@
+import { familyPath, familyStages } from "@/lib/learning/family-stages";
 import { PrintPreview } from "@/components/learning/PrintPreview";
 import { allWorksheets } from "@/lib/learning/worksheet-catalog";
 import Link from "next/link";
@@ -214,6 +215,9 @@ export async function Story({
           </section>
         )}
         <h2>{t("להמשך למידה")}</h2>
+        {channel === "magazine" && familyStages.filter(s => s.edition === slug).map(stage =>
+          <p key={stage.slug} lang="he" dir="rtl"><Link href={familyPath(stage)}>{stage.title}</Link></p>
+        )}
         <Link href={"/learn/" + row.resource}>
           {findResource(row.resource)?.title}
         </Link>

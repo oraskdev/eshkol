@@ -1,0 +1,76 @@
+.portal .familyLinks,.portal .familyPage {
+  color:#16354a;
+  width:min(1080px,92%);
+  margin:1.5rem auto;
+  text-align:start;
+  overflow-wrap:anywhere;
+}
+.portal .familyLinks {padding:1.2rem;border:1px solid #c7e2df;background:#f5fbf9;border-radius:20px}
+.familyLinks>strong {font-size:1.14rem}
+.familyLinks>div,.familyActions,.familyChecks>div {display:flex;gap:.55rem;flex-wrap:wrap;align-items:center;margin-top:.8rem}
+.portal .familyLinks a,.portal .familyActions a,.familyChecks button {
+  background:white;color:#134d52;border:1px solid #9bbebb;text-decoration:none;
+  min-height:44px;padding:.58rem .9rem;display:inline-flex;align-items:center;
+  border-radius:24px;font-size:1rem;font-weight:700;line-height:1.4;cursor:pointer;
+}
+.portal .familyActions a:first-child,.portal .familyLinks a:hover,.familyChecks button:enabled:hover {
+  background:#075e59;color:white;border-color:#075e59
+}
+.portal .familyActions a:hover,.portal .familyLearn a:hover strong,.portal .familyReading a:hover strong {text-decoration:underline}
+.familyPage :is(a,button,summary,input):focus-visible,.familyLinks a:focus-visible {outline:3px solid #713dd7;outline-offset:4px}
+.familyPage {font-size:1.1rem;line-height:1.65}
+.familyPage .familyTrail {margin:0 0 1rem;font-size:1rem}
+.familyPage a {color:#075a66;text-underline-offset:4px}
+.familyPage>header,.familyPair,.familyLearn>div {display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:1.25rem}
+.familyPage>header {background:#fff2d9;border-radius:28px;overflow:hidden;grid-template-columns:1.5fr 1fr;gap:0}
+.familyPage>header>div {padding:clamp(1.2rem,3.4vw,2.6rem);align-self:center}
+.familyPage>header>img {width:100%;height:100%;object-fit:cover;object-position:left bottom;min-height:0}
+.portal .familyPage h1,.portal .familyPage h2 {color:#123749;line-height:1.24;letter-spacing:normal;text-wrap:balance;margin:0 0 .75rem}
+.portal .familyPage h1 {font-size:clamp(1.8rem,3.4vw,2.85rem)}
+.portal .familyPage h2 {font-size:clamp(1.35rem,2.3vw,1.65rem)}
+.familyPage p {margin:.45rem 0 1rem}
+.familyPair,.familyLearn,.familyQuestion {margin-block:1.35rem}
+.familyPair section,.familyLearn a,.familyQuestion {background:white;border:1px solid #cbdbdf;border-radius:20px;padding:clamp(1rem,2.4vw,1.7rem);scroll-margin-top:7rem;min-width:0}
+.familyChecks label {display:flex;gap:.8rem;align-items:baseline;padding:.72rem 0;border-bottom:1px solid #dbe8e6;cursor:pointer}
+.familyChecks input {flex:none;margin:0;accent-color:#075e59;width:1.2rem;height:1.2rem;align-self:flex-start;margin-top:.27rem}
+.familyChecks input:checked+span {color:#07645a}
+.familyChecks button:disabled {color:#596975;border-color:#ccd5d9;cursor:default}
+.familyChecks output {font-size:1rem;margin-inline-end:auto}
+.familyPair ol {padding-inline-start:1.4rem}
+.familyPair li {padding-inline-start:.25rem;margin:.75rem 0}
+.familyPair li::marker {color:#08635f;font-weight:800}
+.familyPair details {background:#e7f6f1;border-radius:16px;padding:0 1rem}
+.familyPair summary {cursor:pointer;padding:.8rem 0;color:#075e59;font-weight:bold}
+.familyPair details p {padding-bottom:1rem}
+.familyQuestion {background:#eff3ff;border:none}
+.familyQuestion p {margin-bottom:0}
+.familyLearn a,.familyReading a:has(strong) {text-decoration:none;display:block}
+.familyLearn span,.familyReading time {font-size:.95rem;color:#485d70;display:block}
+.familyLearn a:first-child {background:#ecf9f5}
+.familyLearn a:last-child {background:#fff4e0}
+.familyReading a:has(strong){margin-block:1rem}
+.familyReading p {color:#304757}
+.portal .familyPage .familyLinks {width:100%}
+@media (max-width:760px){
+ .familyPage>header,.familyPair,.familyLearn>div {grid-template-columns:minmax(0,1fr)}
+ .familyPage>header>img {height:auto;aspect-ratio:16/9}
+ .familyChecks output {width:100%}
+ .portal .familyPage {font-size:1.04rem}
+}
+@media print {
+ .portal:has(.familyPage)>:not(main),.familyPage :is(nav,button,img,.familyActions,.familyLearn,.familyReading,.familyChecks>div){display:none!important}
+ .portal .familyPage {width:100%;font-size:12pt;line-height:1.4;margin:0}
+ .portal .familyPage h1 {font-size:20pt}
+ .portal .familyPage h2 {font-size:15pt}
+ .familyPage>header,.familyPair:not(.familyReading){display:block}
+ .familyPage>header>div,.familyPage section,.familyChecks label {padding:.3rem;border:0}
+ .familyPair:not(.familyReading),.familyQuestion {margin:0}
+ .familyPair section,.familyQuestion {break-inside:avoid}
+ .familyPair details::details-content {content-visibility:visible;display:block}
+ .familyPair details p {display:block;padding:0}
+}
+.portal .familyPage .familyTrail a,.portal .familyReading a:last-child {text-decoration:underline}
+@media print {
+  .familyPage *:focus-visible {outline:none!important}
+  .familyPage summary {list-style:none}
+}
