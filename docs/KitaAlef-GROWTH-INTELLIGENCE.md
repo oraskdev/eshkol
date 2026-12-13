@@ -283,3 +283,7 @@ The directory reached 300 distinct schedules. A date-range check shows consecuti
 ## 2026-12-13 current news holds and shopping maths
 
 [Release verification](KitaAlef-NEWS-WINDOW-SHOPPING-2026-12-13.md) covers the national news panel, four library languages, two revised lessons and 24 checked problems.
+
+## 2026-12-13 completed GA4 dates and rectangle practice
+
+[Release verification](KitaAlef-GA4-DAYS-GEOMETRY-2026-12-13.md) covers 12 search titles, the active-user comparison, 24 new lesson exercises and 40 earlier tasks matched to signed print records.

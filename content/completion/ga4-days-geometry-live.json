@@ -1,0 +1,1319 @@
+{
+  "asOf": "2026-12-13T11:43:04.744Z",
+  "previousRelease": "64985bf87617b8ca5700bf471b02668c995dc03f",
+  "render": {
+    "id": "dep-dcf80md9el5s73a2nc1g",
+    "status": "live",
+    "release": "63c26ee93e4a2a3fd12abeda298bddc5e61b3f3c",
+    "finishedAt": "2026-12-13T11:42:07.961008Z"
+  },
+  "source": "c7d8c5c4fd4382bf6f87c6b65638b1862391126c",
+  "handoff": "https://github.com/oraskdev/eshkol/pull/473",
+  "production": "https://github.com/oraskdev/eshkol/pull/474",
+  "hostedChecks": [
+    "https://github.com/oraskdev/eshkol/actions/runs/49102227283/job/151042755574",
+    "https://github.com/oraskdev/eshkol/actions/runs/49103538072/job/151046860507"
+  ],
+  "localTests": 1299,
+  "localTypecheck": true,
+  "isolatedAuthAndFixture": {
+    "guest": {
+      "page": 307,
+      "csv": 307,
+      "cache": "private, no-store, max-age=0",
+      "csvCache": "private, no-store, max-age=0",
+      "robots": "noindex, nofollow, noarchive",
+      "ga": false
+    },
+    "admin": {
+      "page": 404,
+      "csv": 403,
+      "cache": "no-store",
+      "csvCache": "private, no-store, max-age=0",
+      "robots": "noindex, nofollow, noarchive",
+      "ga": false
+    },
+    "national": {
+      "page": 200,
+      "csv": 200,
+      "cache": "no-store",
+      "csvCache": "private, no-store, max-age=0",
+      "robots": "noindex, nofollow, noarchive",
+      "ga": true
+    },
+    "closedDays": true,
+    "paired": {
+      "dates": 1,
+      "google": 14,
+      "local": 8
+    },
+    "newsWindow": {
+      "scanned": 5,
+      "topical": 4,
+      "unattempted": 1,
+      "held": 2,
+      "other": 1
+    },
+    "newsAge": true,
+    "sectionChecks": true,
+    "widths": [
+      320,
+      390,
+      430,
+      768,
+      1440
+    ],
+    "fresh": true,
+    "allHeld": true,
+    "unavailable": true,
+    "none": true,
+    "emptyWindow": true,
+    "pageErrors": []
+  },
+  "liveGuest": [
+    {
+      "path": "/admin/growth",
+      "status": 307,
+      "cache": "private, no-store, max-age=0",
+      "robots": "noindex, nofollow, noarchive"
+    },
+    {
+      "path": "/admin/growth/export",
+      "status": 307,
+      "cache": "private, no-store, max-age=0",
+      "robots": "noindex, nofollow, noarchive"
+    }
+  ],
+  "publicLessons": [
+    {
+      "url": "https://kitaalef.com/learn/rectangle-fixed-perimeter",
+      "canonical": true,
+      "crawlAllowed": true,
+      "questions": 12
+    },
+    {
+      "url": "https://kitaalef.com/learn/picture-frame-area-subtract",
+      "canonical": true,
+      "crawlAllowed": true,
+      "questions": 12
+    }
+  ],
+  "lessonViewportChecks": [
+    {
+      "slug": "rectangle-fixed-perimeter",
+      "width": 320,
+      "overflow": 0,
+      "keyboard": true,
+      "reset": true,
+      "axe": null,
+      "crossLink": true,
+      "changedDimensions": true
+    },
+    {
+      "slug": "rectangle-fixed-perimeter",
+      "width": 390,
+      "overflow": 0,
+      "keyboard": true,
+      "reset": true,
+      "axe": [],
+      "crossLink": true,
+      "changedDimensions": true
+    },
+    {
+      "slug": "rectangle-fixed-perimeter",
+      "width": 430,
+      "overflow": 0,
+      "keyboard": true,
+      "reset": true,
+      "axe": null,
+      "crossLink": true,
+      "changedDimensions": true
+    },
+    {
+      "slug": "rectangle-fixed-perimeter",
+      "width": 768,
+      "overflow": 0,
+      "keyboard": true,
+      "reset": true,
+      "axe": null,
+      "crossLink": true,
+      "changedDimensions": true
+    },
+    {
+      "slug": "rectangle-fixed-perimeter",
+      "width": 1440,
+      "overflow": 0,
+      "keyboard": true,
+      "reset": true,
+      "axe": null,
+      "crossLink": true,
+      "changedDimensions": true
+    },
+    {
+      "slug": "picture-frame-area-subtract",
+      "width": 320,
+      "overflow": 0,
+      "keyboard": true,
+      "reset": true,
+      "axe": null,
+      "crossLink": true,
+      "changedDimensions": true
+    },
+    {
+      "slug": "picture-frame-area-subtract",
+      "width": 390,
+      "overflow": 0,
+      "keyboard": true,
+      "reset": true,
+      "axe": [],
+      "crossLink": true,
+      "changedDimensions": true
+    },
+    {
+      "slug": "picture-frame-area-subtract",
+      "width": 430,
+      "overflow": 0,
+      "keyboard": true,
+      "reset": true,
+      "axe": null,
+      "crossLink": true,
+      "changedDimensions": true
+    },
+    {
+      "slug": "picture-frame-area-subtract",
+      "width": 768,
+      "overflow": 0,
+      "keyboard": true,
+      "reset": true,
+      "axe": null,
+      "crossLink": true,
+      "changedDimensions": true
+    },
+    {
+      "slug": "picture-frame-area-subtract",
+      "width": 1440,
+      "overflow": 0,
+      "keyboard": true,
+      "reset": true,
+      "axe": null,
+      "crossLink": true,
+      "changedDimensions": true
+    }
+  ],
+  "protectedLessonChecks": [
+    {
+      "slug": "rectangle-fixed-perimeter",
+      "tasks": 12,
+      "pages": 8,
+      "qr": [
+        {
+          "page": 1,
+          "url": "https://kitaalef.com/learn/rectangle-fixed-perimeter"
+        },
+        {
+          "page": 2,
+          "url": "https://kitaalef.com/learn/rectangle-fixed-perimeter"
+        },
+        {
+          "page": 3,
+          "url": "https://kitaalef.com/learn/rectangle-fixed-perimeter"
+        },
+        {
+          "page": 4,
+          "url": "https://kitaalef.com/learn/rectangle-fixed-perimeter"
+        },
+        {
+          "page": 5,
+          "url": "https://kitaalef.com/learn/rectangle-fixed-perimeter"
+        },
+        {
+          "page": 6,
+          "url": "https://kitaalef.com/learn/rectangle-fixed-perimeter"
+        },
+        {
+          "page": 7,
+          "url": "https://kitaalef.com/learn/rectangle-fixed-perimeter"
+        },
+        {
+          "page": 8,
+          "url": "https://kitaalef.com/learn/rectangle-fixed-perimeter"
+        }
+      ],
+      "sha256": "41778a4c5ed2c33e0a39740e635fd20504a8493add4be24cc24abd30f5803d5e",
+      "previewSHA256": "c924d8964f9506b26f6a8379cd50b644e97684aefca691597c8f234917efde6c",
+      "previewDifference": 1.054,
+      "watermarks": 8,
+      "quiz": true,
+      "guest": 401,
+      "otherAccount": 403
+    },
+    {
+      "slug": "picture-frame-area-subtract",
+      "tasks": 12,
+      "pages": 8,
+      "qr": [
+        {
+          "page": 1,
+          "url": "https://kitaalef.com/learn/picture-frame-area-subtract"
+        },
+        {
+          "page": 2,
+          "url": "https://kitaalef.com/learn/picture-frame-area-subtract"
+        },
+        {
+          "page": 3,
+          "url": "https://kitaalef.com/learn/picture-frame-area-subtract"
+        },
+        {
+          "page": 4,
+          "url": "https://kitaalef.com/learn/picture-frame-area-subtract"
+        },
+        {
+          "page": 5,
+          "url": "https://kitaalef.com/learn/picture-frame-area-subtract"
+        },
+        {
+          "page": 6,
+          "url": "https://kitaalef.com/learn/picture-frame-area-subtract"
+        },
+        {
+          "page": 7,
+          "url": "https://kitaalef.com/learn/picture-frame-area-subtract"
+        },
+        {
+          "page": 8,
+          "url": "https://kitaalef.com/learn/picture-frame-area-subtract"
+        }
+      ],
+      "sha256": "3304c7c23fe7b78017aefe3febed20659e1a4e55a7f2251ea777fd8a6a620702",
+      "previewSHA256": "52325c38d01be66bb1817a907419ce07686882d295fb92fda8f979eb631182ba",
+      "previewDifference": 0.704,
+      "watermarks": 8,
+      "quiz": true,
+      "guest": 401,
+      "otherAccount": 403
+    }
+  ],
+  "sitemaps": [
+    {
+      "url": "https://kitaalef.com/sitemap.xml",
+      "result": "pass"
+    },
+    {
+      "url": "https://kitaalef.com/sitemaps/site.xml",
+      "entries": 25,
+      "result": "pass"
+    },
+    {
+      "url": "https://kitaalef.com/sitemaps/learning.xml",
+      "entries": 2031,
+      "result": "pass"
+    },
+    {
+      "url": "https://kitaalef.com/sitemaps/worksheets.xml",
+      "entries": 5728,
+      "result": "pass"
+    },
+    {
+      "url": "https://kitaalef.com/sitemaps/kindergarten.xml",
+      "entries": 402,
+      "result": "pass"
+    },
+    {
+      "url": "https://kitaalef.com/sitemaps/teachers.xml",
+      "entries": 7,
+      "result": "pass"
+    },
+    {
+      "url": "https://kitaalef.com/sitemaps/parents.xml",
+      "entries": 1,
+      "result": "pass"
+    },
+    {
+      "url": "https://kitaalef.com/sitemaps/students.xml",
+      "entries": 1,
+      "result": "pass"
+    },
+    {
+      "url": "https://kitaalef.com/sitemaps/exams.xml",
+      "entries": 2,
+      "result": "pass"
+    },
+    {
+      "url": "https://kitaalef.com/sitemaps/games.xml",
+      "entries": 32,
+      "result": "pass"
+    },
+    {
+      "url": "https://kitaalef.com/sitemaps/tools.xml",
+      "entries": 272,
+      "result": "pass"
+    },
+    {
+      "url": "https://kitaalef.com/sitemaps/calendar.xml",
+      "entries": 301,
+      "result": "pass"
+    },
+    {
+      "url": "https://kitaalef.com/sitemaps/magazine.xml",
+      "entries": 2248,
+      "result": "pass"
+    },
+    {
+      "url": "https://kitaalef.com/sitemaps/news.xml",
+      "entries": 4,
+      "result": "pass"
+    },
+    {
+      "url": "https://kitaalef.com/sitemaps/recent-news.xml",
+      "entries": 2,
+      "result": "pass"
+    },
+    {
+      "url": "https://kitaalef.com/sitemaps/languages.xml",
+      "entries": 6,
+      "result": "pass"
+    }
+  ],
+  "eligibleInventory": {
+    "eligibleCoverage": {
+      "total": 2548,
+      "satisfied": 1244,
+      "remaining": 1304,
+      "empty": 355
+    },
+    "eligiblePairs": 637,
+    "policy": "age-matched-source-v1"
+  },
+  "counts": {
+    "guides": 2238,
+    "lessons": 2030,
+    "worksheets": 5624,
+    "workedExercises": 2989,
+    "detailedExplanations": 1025,
+    "calendarAndInstitutionPages": 300,
+    "games": 31,
+    "toolsAndGames": 301,
+    "calendarPages": 300,
+    "institutions": 56,
+    "healthyNewsSources": 100,
+    "publicPagesExcludingNews": 10512,
+    "reviewedIntents": 824,
+    "reviewedPhrases": 4739
+  },
+  "distinctPublicCanonicals": 11054,
+  "newsFeed": {
+    "items": 4,
+    "latest": "2026-12-13T00:28:32+00:00"
+  },
+  "non200ProgressPolls": [
+    "2026-12-13T11:40:26Z 502",
+    "2026-12-13T11:40:42Z 502",
+    "2026-12-13T11:40:59Z 502",
+    "2026-12-13T11:41:15Z 502",
+    "2026-12-13T11:41:32Z 502",
+    "2026-12-13T11:41:48Z 502",
+    "2026-12-13T11:42:05Z 502"
+  ],
+  "limitations": [
+    "Google, Bing and signed-in production admin outcomes are unconfirmed. Signed-in role checks used isolated fixtures.",
+    "QA learner downloads and quizzes used two existing test accounts. Exclude this activity from interpretation of traffic.",
+    "Do not infer indexed URLs or increased audience from sitemap or crawl checks.",
+    "No subscription, limit or network changes."
+  ],
+  "lessonSources": [
+    {
+      "url": "https://curriculum.gov.bc.ca/curriculum/mathematics/5/core",
+      "sha256": "5b291f30ce7f7cc4786f9454d1dc7e1ae5be4cbc1164638e9fbd3bc178790c65"
+    }
+  ],
+  "installed": {
+    "current": "https://kitaalef.com/sw.js",
+    "cache": true,
+    "offline": true,
+    "controlled": true,
+    "offlineAndBack": true
+  },
+  "isolatedGatewayReplay": {
+    "isolated": true,
+    "result": [
+      {
+        "path": "/",
+        "status": 502,
+        "recovered": true,
+        "widths": [
+          320,
+          390,
+          430,
+          768,
+          1440
+        ]
+      },
+      {
+        "path": "/learn/uptime-percent?demo=23",
+        "status": 503,
+        "recovered": true,
+        "widths": [
+          320,
+          390,
+          430,
+          768,
+          1440
+        ]
+      },
+      {
+        "path": "/learn?q=demo=23",
+        "status": 502,
+        "recovered": true,
+        "widths": [
+          320,
+          390,
+          430,
+          768,
+          1440
+        ]
+      },
+      {
+        "path": "/learn",
+        "status": 503,
+        "recovered": true,
+        "widths": [
+          320,
+          390,
+          430,
+          768,
+          1440
+        ]
+      },
+      {
+        "path": "/learn/?band=7",
+        "status": 504,
+        "recovered": true,
+        "widths": [
+          320,
+          390,
+          430,
+          768,
+          1440
+        ]
+      }
+    ],
+    "unchangedRoutes": 4,
+    "keys": [
+      "/icons/icon-192.png",
+      "/icons/icon-512.png",
+      "/offline"
+    ],
+    "workerSha256": "284d568d88627d1970b7467cd45e6c78f34a522318d9a93b68b5ab6137a66328"
+  },
+  "updatedLessonLastmod": "2026-12-13",
+  "previousAccepted": 2925,
+  "newLessonExercises": 24,
+  "beforeLinks": {
+    "release": "64985bf87617b8ca5700bf471b02668c995dc03f",
+    "library": {
+      "/learn": {
+        "language": "he",
+        "links": {
+          "rectangle-fixed-perimeter": 1,
+          "picture-frame-area-subtract": 0
+        },
+        "sectionLinks": [],
+        "sha256": "3facf03d209b6e32cea355ab61c1b3b0f1204075065790bf967e000a985bde32"
+      },
+      "/en/learn": {
+        "language": "en",
+        "links": {
+          "rectangle-fixed-perimeter": 1,
+          "picture-frame-area-subtract": 0
+        },
+        "sectionLinks": [],
+        "sha256": "6c73247b3f6ebaea8a228742c57e00ff473c20b623acd030e592227771080bae"
+      },
+      "/ar/learn": {
+        "language": "ar",
+        "links": {
+          "rectangle-fixed-perimeter": 1,
+          "picture-frame-area-subtract": 0
+        },
+        "sectionLinks": [],
+        "sha256": "45ad899b46cb3868e4166b58affd5fa907911adf0eb3fbcbbce3cbf532ae6cd7"
+      },
+      "/ru/learn": {
+        "language": "ru",
+        "links": {
+          "rectangle-fixed-perimeter": 1,
+          "picture-frame-area-subtract": 0
+        },
+        "sectionLinks": [],
+        "sha256": "67caccb8afa426e921335e71b3e358e44a373869939b2905e6879e05ba16f484"
+      }
+    }
+  },
+  "afterLinks": {
+    "release": "63c26ee93e4a2a3fd12abeda298bddc5e61b3f3c",
+    "library": {
+      "/learn": {
+        "language": "he",
+        "links": {
+          "rectangle-fixed-perimeter": 2,
+          "picture-frame-area-subtract": 1
+        },
+        "sectionLinks": [
+          "/learn/rectangle-fixed-perimeter",
+          "/learn/picture-frame-area-subtract"
+        ],
+        "sha256": "5d8d4ad3cdaf073e16f28030b44a0fd0e2b384bade8113abd876969a99339d15"
+      },
+      "/en/learn": {
+        "language": "en",
+        "links": {
+          "rectangle-fixed-perimeter": 2,
+          "picture-frame-area-subtract": 1
+        },
+        "sectionLinks": [
+          "/learn/rectangle-fixed-perimeter",
+          "/learn/picture-frame-area-subtract"
+        ],
+        "sha256": "63b4092bf11d49cccf94fa50a7a309c8dcfef29621c686f3e4d5a7fdc5ca2917"
+      },
+      "/ar/learn": {
+        "language": "ar",
+        "links": {
+          "rectangle-fixed-perimeter": 2,
+          "picture-frame-area-subtract": 1
+        },
+        "sectionLinks": [
+          "/learn/rectangle-fixed-perimeter",
+          "/learn/picture-frame-area-subtract"
+        ],
+        "sha256": "245fef94b355f69d4abb1c208aaf1b3c39a48afe31824a4047f1fc1cf5067d6d"
+      },
+      "/ru/learn": {
+        "language": "ru",
+        "links": {
+          "rectangle-fixed-perimeter": 2,
+          "picture-frame-area-subtract": 1
+        },
+        "sectionLinks": [
+          "/learn/rectangle-fixed-perimeter",
+          "/learn/picture-frame-area-subtract"
+        ],
+        "sha256": "7392ba60e94545c863e94a21c5fff2584a36e8c0c62a30d95bdf93adf1601f3c"
+      }
+    }
+  },
+  "hub": {
+    "translated": [
+      "en",
+      "ar",
+      "ru"
+    ],
+    "keyboard": true,
+    "filtered": true,
+    "axe": [],
+    "widths": [
+      320,
+      390,
+      430,
+      768,
+      1440
+    ]
+  },
+  "lessonUrlsAdded": 0,
+  "initialLocalTimeouts": 3,
+  "repeatSuitePassed": true,
+  "standalone": {
+    "release": "63c26ee93e4a2a3fd12abeda298bddc5e61b3f3c",
+    "manifestId": "https://kitaalef.com/",
+    "registration": {
+      "badgeCount": 0,
+      "fileHandlers": []
+    },
+    "pages": [
+      {
+        "name": "geometry-nav",
+        "url": "https://kitaalef.com/learn",
+        "width": 420,
+        "standalone": true
+      },
+      {
+        "name": "geometry-fence",
+        "url": "https://kitaalef.com/learn/rectangle-fixed-perimeter",
+        "width": 420,
+        "standalone": true
+      },
+      {
+        "name": "geometry-border",
+        "url": "https://kitaalef.com/learn/picture-frame-area-subtract",
+        "width": 420,
+        "standalone": true
+      }
+    ]
+  },
+  "previousTaskEvidence": "grade-five-area-live.json",
+  "previousTasksReconciled": 40,
+  "answerTests": "tests/geometry-practice.test.ts",
+  "comparisonTests": "tests/ga4-comparison.test.ts",
+  "searchPages": {
+    "ar-litmus-paper-acid-base": {
+      "title": [
+        "ورقة عباد الشمس الحمراء والزرقاء في الحمض والقاعدة | KitaAlef"
+      ],
+      "description": [
+        "في الحمض تتحول ورقة عباد الشمس الزرقاء إلى حمراء، وفي القاعدة تتحول الحمراء إلى زرقاء. قارن نتيجة الاختبار بالورقتين في مثال الخل."
+      ],
+      "canonical": [
+        "https://kitaalef.com/learn/ar-litmus-paper-acid-base"
+      ],
+      "h1": [
+        "ورقة عباد الشمس الحمراء والزرقاء في الحمض والقاعدة"
+      ],
+      "og": [
+        "ورقة عباد الشمس الحمراء والزرقاء في الحمض والقاعدة | KitaAlef"
+      ]
+    },
+    "ar-khabar-types-single-sentence-phrase": {
+      "title": [
+        "أنواع الخبر مع أمثلة على المفرد والجملة وشبه الجملة | KitaAlef"
+      ],
+      "description": [
+        "كيف تميّز الخبر المفرد من الجملة وشبه الجملة؟ قارن بين «الجوّ معتدل» و«الطالب يقرأ القصّة» وتدرّب على تحديد الخبر في كل جملة."
+      ],
+      "canonical": [
+        "https://kitaalef.com/learn/ar-khabar-types-single-sentence-phrase"
+      ],
+      "h1": [
+        "أنواع الخبر مع أمثلة على المفرد والجملة وشبه الجملة"
+      ],
+      "og": [
+        "أنواع الخبر مع أمثلة على المفرد والجملة وشبه الجملة | KitaAlef"
+      ]
+    },
+    "ar-prepositions-noun-majrur": {
+      "title": [
+        "حروف الجرّ في العربية مع أمثلة على الاسم المجرور | KitaAlef"
+      ],
+      "description": [
+        "من وإلى وفي وعلى والباء من حروف الجرّ. استخرجها من جملة عن الذهاب إلى المدرسة، ثم حدّد الاسم المجرور بعد كل حرف وعلامة جرّه."
+      ],
+      "canonical": [
+        "https://kitaalef.com/learn/ar-prepositions-noun-majrur"
+      ],
+      "h1": [
+        "حروف الجرّ في العربية مع أمثلة على الاسم المجرور"
+      ],
+      "og": [
+        "حروف الجرّ في العربية مع أمثلة على الاسم المجرور | KitaAlef"
+      ]
+    },
+    "ar-long-vowels-alif-waw-ya": {
+      "title": [
+        "ما حروف المدّ الثلاثة؟ أمثلة على الألف والواو والياء | KitaAlef"
+      ],
+      "description": [
+        "كيف نميّز المدّ من الحركة القصيرة؟ قارن صوت الكاف في «كَتَبَ» و«كاتِب» وتعرّف إلى الحركة التي تسبق كل حرف من حروف المدّ."
+      ],
+      "canonical": [
+        "https://kitaalef.com/learn/ar-long-vowels-alif-waw-ya"
+      ],
+      "h1": [
+        "ما حروف المدّ الثلاثة؟ أمثلة على الألف والواو والياء"
+      ],
+      "og": [
+        "ما حروف المدّ الثلاثة؟ أمثلة على الألف والواو والياء | KitaAlef"
+      ]
+    },
+    "ar-24-hour-clock-afternoon": {
+      "title": [
+        "الساعة 15 كم تعني؟ تحويل الوقت من نظام 24 ساعة | KitaAlef"
+      ],
+      "description": [
+        "الساعة 15:00 تعني الثالثة بعد الظهر. تعلّم متى تطرح 12 من رقم الساعة واقرأ موعد درس السباحة من الجدول."
+      ],
+      "canonical": [
+        "https://kitaalef.com/learn/ar-24-hour-clock-afternoon"
+      ],
+      "h1": [
+        "الساعة 15 كم تعني؟ تحويل الوقت من نظام 24 ساعة"
+      ],
+      "og": [
+        "الساعة 15 كم تعني؟ تحويل الوقت من نظام 24 ساعة | KitaAlef"
+      ]
+    },
+    "ar-spider-eight-legs": {
+      "title": [
+        "كم رجلًا للعنكبوت؟ الفرق بين العنكبوت والحشرة | KitaAlef"
+      ],
+      "description": [
+        "للعنكبوت ثماني أرجل وللحشرة ستّ. قارن أجزاء الجسم وقرون الاستشعار، ثم جرّب عدّ الأرجل في صور حيوانات ساحة المدرسة."
+      ],
+      "canonical": [
+        "https://kitaalef.com/learn/ar-spider-eight-legs"
+      ],
+      "h1": [
+        "كم رجلًا للعنكبوت؟ الفرق بين العنكبوت والحشرة"
+      ],
+      "og": [
+        "كم رجلًا للعنكبوت؟ الفرق بين العنكبوت والحشرة | KitaAlef"
+      ]
+    },
+    "israel-president-election-term": {
+      "title": [
+        "כל כמה שנים נבחר נשיא המדינה בישראל ומי בוחר בו? | KitaAlef"
+      ],
+      "description": [
+        "נשיא מדינת ישראל נבחר בידי הכנסת בהצבעה חשאית לכהונה אחת של שבע שנים. איך השתנה משך הכהונה, ואיך מחשבים את שנת הסיום?"
+      ],
+      "canonical": [
+        "https://kitaalef.com/learn/israel-president-election-term"
+      ],
+      "h1": [
+        "כל כמה שנים נבחר נשיא המדינה בישראל ומי בוחר בו?"
+      ],
+      "og": [
+        "כל כמה שנים נבחר נשיא המדינה בישראל ומי בוחר בו? | KitaAlef"
+      ]
+    },
+    "constructive-no-confidence-vote": {
+      "title": [
+        "מהי הצבעת אי־אמון קונסטרוקטיבי בישראל? | KitaAlef"
+      ],
+      "description": [
+        "למה הצבעה נגד הממשלה אינה מספיקה? דוגמה עם 62 תומכים, 50 מתנגדים ו־8 נעדרים מסבירה איך הכנסת יכולה לתת אמון בממשלה חלופית."
+      ],
+      "canonical": [
+        "https://kitaalef.com/learn/constructive-no-confidence-vote"
+      ],
+      "h1": [
+        "מהי הצבעת אי־אמון קונסטרוקטיבי בישראל?"
+      ],
+      "og": [
+        "מהי הצבעת אי־אמון קונסטרוקטיבי בישראל? | KitaAlef"
+      ]
+    },
+    "phishing-message-red-flags": {
+      "title": [
+        "מה זה פישינג (דיוג) ואיך מזהים הודעה חשודה? | KitaAlef"
+      ],
+      "description": [
+        "פישינג הוא ניסיון התחזות שנועד להטעות את מקבלי ההודעה. למדו לזהות סימני אזהרה בהודעת משלוח חשודה ולבחור איך להגיב בבטחה."
+      ],
+      "canonical": [
+        "https://kitaalef.com/learn/phishing-message-red-flags"
+      ],
+      "h1": [
+        "מה זה פישינג (דיוג) ואיך מזהים הודעה חשודה?"
+      ],
+      "og": [
+        "מה זה פישינג (דיוג) ואיך מזהים הודעה חשודה? | KitaAlef"
+      ]
+    },
+    "reflex-angle-measure": {
+      "title": [
+        "מהי זווית נישאה ואיך מודדים אותה? | KitaAlef"
+      ],
+      "description": [
+        "זווית נישאה גדולה מ־180 מעלות וקטנה מ־360 מעלות. בדוגמה עם פרוסת עוגה מודדים את הזווית הקטנה ומחשבים כמה נשאר עד לסיבוב שלם."
+      ],
+      "canonical": [
+        "https://kitaalef.com/learn/reflex-angle-measure"
+      ],
+      "h1": [
+        "מהי זווית נישאה ואיך מודדים אותה?"
+      ],
+      "og": [
+        "מהי זווית נישאה ואיך מודדים אותה? | KitaAlef"
+      ]
+    },
+    "huji-5787": {
+      "title": [
+        "לוח שנה אקדמי האוניברסיטה העברית 2026–2027 · תשפ״ז | KitaAlef"
+      ],
+      "description": [
+        "מועדי הסמסטרים, הפסקת החורף ושינויים בימי ההוראה באוניברסיטה העברית בירושלים וברחובות לשנת תשפ״ז (2026–2027)."
+      ],
+      "canonical": [
+        "https://kitaalef.com/calendars/huji-5787"
+      ],
+      "h1": [
+        "לוח שנה אקדמי האוניברסיטה העברית 2026–2027 · תשפ״ז"
+      ],
+      "og": [
+        "לוח שנה אקדמי האוניברסיטה העברית 2026–2027 · תשפ״ז | KitaAlef"
+      ],
+      "otherYear": [
+        "/calendars/huji-5788"
+      ]
+    },
+    "huji-5788": {
+      "title": [
+        "לוח שנה אקדמי האוניברסיטה העברית 2027–2028 · תשפ״ח | KitaAlef"
+      ],
+      "description": [
+        "פתיחת הלימודים, חופשות, ימי מערכת חלופית וסיום הסמסטרים באוניברסיטה העברית לשנת תשפ״ח (2027–2028)."
+      ],
+      "canonical": [
+        "https://kitaalef.com/calendars/huji-5788"
+      ],
+      "h1": [
+        "לוח שנה אקדמי האוניברסיטה העברית 2027–2028 · תשפ״ח"
+      ],
+      "og": [
+        "לוח שנה אקדמי האוניברסיטה העברית 2027–2028 · תשפ״ח | KitaAlef"
+      ],
+      "otherYear": [
+        "/calendars/huji-5787"
+      ]
+    }
+  },
+  "beforeMetadata": {
+    "ar-litmus-paper-acid-base": {
+      "title": [
+        "ورق عبّاد الشمس: الأزرق يحمرّ والأحمر يزرقّ · الكيمياء | KitaAlef"
+      ],
+      "description": [
+        "ورق عبّاد الشمس ورق ترشيح مشبع بصبغة مستخلصة من الأشنات، وهو من أقدم الكواشف التي تميّز الحمض من القاعدة. مع مثال واضح."
+      ],
+      "canonical": [
+        "https://kitaalef.com/learn/ar-litmus-paper-acid-base"
+      ],
+      "h1": [
+        "ورق عبّاد الشمس: الأزرق يحمرّ والأحمر يزرقّ"
+      ],
+      "og": [
+        "ورق عبّاد الشمس: الأزرق يحمرّ والأحمر يزرقّ · الكيمياء | KitaAlef"
+      ]
+    },
+    "ar-khabar-types-single-sentence-phrase": {
+      "title": [
+        "أنواع الخبر: مفرد وجملة وشبه جملة · شرح مبسّط مع مثال | KitaAlef"
+      ],
+      "description": [
+        "الخبر هو الجزء الذي يُكمل معنى المبتدأ في الجملة الاسمية. يأتي الخبر على ثلاثة أنواع: خبر مفرد، وخبر جملة (اسمية أو فعلية)، وخبر شبه جملة… مع مثال واضح."
+      ],
+      "canonical": [
+        "https://kitaalef.com/learn/ar-khabar-types-single-sentence-phrase"
+      ],
+      "h1": [
+        "أنواع الخبر: مفرد وجملة وشبه جملة"
+      ],
+      "og": [
+        "أنواع الخبر: مفرد وجملة وشبه جملة · شرح مبسّط مع مثال | KitaAlef"
+      ]
+    },
+    "ar-prepositions-noun-majrur": {
+      "title": [
+        "حروف الجرّ: الاسم الذي بعدها مجرور · شرح مبسّط مع مثال | KitaAlef"
+      ],
+      "description": [
+        "حروف الجرّ حروف قصيرة تأتي قبل الاسم وتربطه بما قبله، ومنها «من، إلى، في، على، عن» والباء والكاف واللام. مع مثال واضح."
+      ],
+      "canonical": [
+        "https://kitaalef.com/learn/ar-prepositions-noun-majrur"
+      ],
+      "h1": [
+        "حروف الجرّ: الاسم الذي بعدها مجرور"
+      ],
+      "og": [
+        "حروف الجرّ: الاسم الذي بعدها مجرور · شرح مبسّط مع مثال | KitaAlef"
+      ]
+    },
+    "ar-long-vowels-alif-waw-ya": {
+      "title": [
+        "حروف المدّ الثلاثة: الألف والواو والياء تُطيل الصوت | KitaAlef"
+      ],
+      "description": [
+        "في العربية ثلاث حركات قصيرة هي الفتحة والكسرة والضمة، ولكل منها أخت طويلة تُكتب حرفًا: الألف بعد الفتحة، والياء بعد الكسرة، والواو بعد الضمة. مع مثال واضح."
+      ],
+      "canonical": [
+        "https://kitaalef.com/learn/ar-long-vowels-alif-waw-ya"
+      ],
+      "h1": [
+        "حروف المدّ الثلاثة: الألف والواو والياء تُطيل الصوت"
+      ],
+      "og": [
+        "حروف المدّ الثلاثة: الألف والواو والياء تُطيل الصوت | KitaAlef"
+      ]
+    },
+    "ar-24-hour-clock-afternoon": {
+      "title": [
+        "الساعة 15:00: نقرأ الساعة الرقمية بنظام 24 ساعة | KitaAlef"
+      ],
+      "description": [
+        "تعرض بعض الساعات الرقمية والجداول ساعات اليوم من 00:00 إلى 23:59. مع مثال واضح."
+      ],
+      "canonical": [
+        "https://kitaalef.com/learn/ar-24-hour-clock-afternoon"
+      ],
+      "h1": [
+        "الساعة 15:00: نقرأ الساعة الرقمية بنظام 24 ساعة"
+      ],
+      "og": [
+        "الساعة 15:00: نقرأ الساعة الرقمية بنظام 24 ساعة | KitaAlef"
+      ]
+    },
+    "ar-spider-eight-legs": {
+      "title": [
+        "ثماني أرجل وجزآن: لماذا العنكبوت ليس حشرة؟ · العلوم | KitaAlef"
+      ],
+      "description": [
+        "للعنكبوت ثماني أرجل، وجسمه مقسوم إلى جزأين فقط، وليس له قرنا استشعار. مع مثال واضح."
+      ],
+      "canonical": [
+        "https://kitaalef.com/learn/ar-spider-eight-legs"
+      ],
+      "h1": [
+        "ثماني أرجل وجزآن: لماذا العنكبوت ليس حشرة؟"
+      ],
+      "og": [
+        "ثماني أرجل وجزآن: لماذا العنكبوت ليس حشرة؟ · العلوم | KitaAlef"
+      ]
+    },
+    "israel-president-election-term": {
+      "title": [
+        "נשיא המדינה: מי בוחר אותו ולכמה שנים? · אזרחות | KitaAlef"
+      ],
+      "description": [
+        "נשיא מדינת ישראל הוא ראש המדינה, ותפקידו ברובו טקסי; הסמכות הביצועית נמצאת בידי הממשלה. עם דוגמה ברורה."
+      ],
+      "canonical": [
+        "https://kitaalef.com/learn/israel-president-election-term"
+      ],
+      "h1": [
+        "נשיא המדינה: מי בוחר אותו ולכמה שנים?"
+      ],
+      "og": [
+        "נשיא המדינה: מי בוחר אותו ולכמה שנים? · אזרחות | KitaAlef"
+      ]
+    },
+    "constructive-no-confidence-vote": {
+      "title": [
+        "אי־אמון קונסטרוקטיבי: למה לא מספיק להצביע נגד הממשלה? | KitaAlef"
+      ],
+      "description": [
+        "הכנסת יכולה להחליף ממשלה באמצע כהונתה באמצעות הצעת אי־אמון. מאז 2014 נהוג בישראל אי־אמון קונסטרוקטיבי: כדי להפיל את הממשלה, רוב חברי… עם דוגמה ברורה."
+      ],
+      "canonical": [
+        "https://kitaalef.com/learn/constructive-no-confidence-vote"
+      ],
+      "h1": [
+        "אי־אמון קונסטרוקטיבי: למה לא מספיק להצביע נגד הממשלה?"
+      ],
+      "og": [
+        "אי־אמון קונסטרוקטיבי: למה לא מספיק להצביע נגד הממשלה? | KitaAlef"
+      ]
+    },
+    "phishing-message-red-flags": {
+      "title": [
+        "הודעה שדורשת ללחוץ מהר: איך מזהים ניסיון פישינג? | KitaAlef"
+      ],
+      "description": [
+        "פישינג, או בעברית דיוג, הוא הונאה שבה מתחזים לגוף מוכר, כמו בנק, חברת משלוחים או בית ספר, כדי שנמסור סיסמה ופרטים אישיים או שנתקין תוכנה… עם דוגמה ברורה."
+      ],
+      "canonical": [
+        "https://kitaalef.com/learn/phishing-message-red-flags"
+      ],
+      "h1": [
+        "הודעה שדורשת ללחוץ מהר: איך מזהים ניסיון פישינג?"
+      ],
+      "og": [
+        "הודעה שדורשת ללחוץ מהר: איך מזהים ניסיון פישינג? | KitaAlef"
+      ]
+    },
+    "reflex-angle-measure": {
+      "title": [
+        "זווית נישאה: איך מודדים זווית גדולה מ־180 מעלות? | KitaAlef"
+      ],
+      "description": [
+        "זווית נישאה היא זווית שגדולה מזווית שטוחה, כלומר מ־180 מעלות, וקטנה מזווית שלמה של 360 מעלות. עם דוגמה ברורה."
+      ],
+      "canonical": [
+        "https://kitaalef.com/learn/reflex-angle-measure"
+      ],
+      "h1": [
+        "זווית נישאה: איך מודדים זווית גדולה מ־180 מעלות?"
+      ],
+      "og": [
+        "זווית נישאה: איך מודדים זווית גדולה מ־180 מעלות? | KitaAlef"
+      ]
+    },
+    "huji-5787": {
+      "title": [
+        "שנת הלימודים באוניברסיטה העברית בירושלים · תשפ״ז | KitaAlef"
+      ],
+      "description": [
+        "לתכנון לימודים בירושלים וברחובות, לרבות הפסקת החורף והחלפת ימי ההוראה בשבוע האחרון של סמסטר ב׳."
+      ],
+      "canonical": [
+        "https://kitaalef.com/calendars/huji-5787"
+      ],
+      "h1": [
+        "שנת הלימודים באוניברסיטה העברית בירושלים · תשפ״ז"
+      ],
+      "og": [
+        "שנת הלימודים באוניברסיטה העברית בירושלים · תשפ״ז | KitaAlef"
+      ],
+      "otherYear": []
+    },
+    "huji-5788": {
+      "title": [
+        "האוניברסיטה העברית · לוח שנה אקדמי | KitaAlef"
+      ],
+      "description": [
+        "לוח השנה האקדמי של האוניברסיטה העברית לשנת תשפ״ח: פתיחת השנה, חופשות, ימי מערכת חלופית, סיום הסמסטרים והחגים."
+      ],
+      "canonical": [
+        "https://kitaalef.com/calendars/huji-5788"
+      ],
+      "h1": [
+        "האוניברסיטה העברית · לוח שנה אקדמי"
+      ],
+      "og": [
+        "האוניברסיטה העברית · לוח שנה אקדמי | KitaAlef"
+      ],
+      "otherYear": []
+    }
+  },
+  "searchLayouts": [
+    {
+      "path": "/learn/ar-litmus-paper-acid-base",
+      "width": 320,
+      "overflow": 0,
+      "heading": 0,
+      "dir": "rtl"
+    },
+    {
+      "path": "/learn/ar-litmus-paper-acid-base",
+      "width": 390,
+      "overflow": 0,
+      "heading": 0,
+      "dir": "rtl"
+    },
+    {
+      "path": "/learn/ar-litmus-paper-acid-base",
+      "width": 430,
+      "overflow": 0,
+      "heading": 0,
+      "dir": "rtl"
+    },
+    {
+      "path": "/learn/ar-litmus-paper-acid-base",
+      "width": 768,
+      "overflow": 0,
+      "heading": 0,
+      "dir": "rtl"
+    },
+    {
+      "path": "/learn/ar-litmus-paper-acid-base",
+      "width": 1440,
+      "overflow": 0,
+      "heading": 0,
+      "dir": "rtl"
+    },
+    {
+      "path": "/learn/israel-president-election-term",
+      "width": 320,
+      "overflow": 0,
+      "heading": 0,
+      "dir": "rtl"
+    },
+    {
+      "path": "/learn/israel-president-election-term",
+      "width": 390,
+      "overflow": 0,
+      "heading": 0,
+      "dir": "rtl"
+    },
+    {
+      "path": "/learn/israel-president-election-term",
+      "width": 430,
+      "overflow": 0,
+      "heading": 0,
+      "dir": "rtl"
+    },
+    {
+      "path": "/learn/israel-president-election-term",
+      "width": 768,
+      "overflow": 0,
+      "heading": 0,
+      "dir": "rtl"
+    },
+    {
+      "path": "/learn/israel-president-election-term",
+      "width": 1440,
+      "overflow": 0,
+      "heading": 0,
+      "dir": "rtl"
+    },
+    {
+      "path": "/calendars/huji-5788",
+      "width": 320,
+      "overflow": 0,
+      "heading": 0,
+      "dir": "rtl",
+      "dateRanges": 3
+    },
+    {
+      "path": "/calendars/huji-5788",
+      "width": 390,
+      "overflow": 0,
+      "heading": 0,
+      "dir": "rtl",
+      "dateRanges": 3
+    },
+    {
+      "path": "/calendars/huji-5788",
+      "width": 430,
+      "overflow": 0,
+      "heading": 0,
+      "dir": "rtl",
+      "dateRanges": 3
+    },
+    {
+      "path": "/calendars/huji-5788",
+      "width": 768,
+      "overflow": 0,
+      "heading": 0,
+      "dir": "rtl",
+      "dateRanges": 3
+    },
+    {
+      "path": "/calendars/huji-5788",
+      "width": 1440,
+      "overflow": 0,
+      "heading": 0,
+      "dir": "rtl",
+      "dateRanges": 3
+    },
+    {
+      "path": "/calendars/huji-5787",
+      "width": 320,
+      "overflow": 0,
+      "heading": 0,
+      "dir": "rtl",
+      "dateRanges": 3
+    },
+    {
+      "path": "/calendars/huji-5787",
+      "width": 390,
+      "overflow": 0,
+      "heading": 0,
+      "dir": "rtl",
+      "dateRanges": 3
+    },
+    {
+      "path": "/calendars/huji-5787",
+      "width": 430,
+      "overflow": 0,
+      "heading": 0,
+      "dir": "rtl",
+      "dateRanges": 3
+    },
+    {
+      "path": "/calendars/huji-5787",
+      "width": 768,
+      "overflow": 0,
+      "heading": 0,
+      "dir": "rtl",
+      "dateRanges": 3
+    },
+    {
+      "path": "/calendars/huji-5787",
+      "width": 1440,
+      "overflow": 0,
+      "heading": 0,
+      "dir": "rtl",
+      "dateRanges": 3
+    }
+  ],
+  "privateReportingAccessFollowup": {
+    "commit": "1da785405547f58ef81a253f91b6f251b0098feb",
+    "source": "23f10929e7df84e558edc2cf588fc4e7f92e1e99",
+    "handoff": "https://github.com/oraskdev/eshkol/pull/475",
+    "production": "https://github.com/oraskdev/eshkol/pull/476",
+    "hostedChecks": [
+      "https://github.com/oraskdev/eshkol/actions/runs/49104734591/job/151050638848",
+      "https://github.com/oraskdev/eshkol/actions/runs/49106349975/job/151055746813"
+    ],
+    "localTests": 1300,
+    "isolatedBrowser": {
+      "guest": {
+        "page": 307,
+        "csv": 307,
+        "cache": "private, no-store, max-age=0",
+        "csvCache": "private, no-store, max-age=0",
+        "robots": "noindex, nofollow, noarchive",
+        "ga": false
+      },
+      "admin": {
+        "page": 404,
+        "csv": 403,
+        "cache": "no-store",
+        "csvCache": "private, no-store, max-age=0",
+        "robots": "noindex, nofollow, noarchive",
+        "ga": false
+      },
+      "national": {
+        "page": 200,
+        "csv": 200,
+        "cache": "no-store",
+        "csvCache": "private, no-store, max-age=0",
+        "robots": "noindex, nofollow, noarchive",
+        "ga": true
+      },
+      "identityOnlyNational": true,
+      "excludedFromExport": true,
+      "projectLink": true,
+      "widths": [
+        {
+          "width": 320,
+          "overflow": 0
+        },
+        {
+          "width": 390,
+          "overflow": 0
+        },
+        {
+          "width": 430,
+          "overflow": 0
+        },
+        {
+          "width": 768,
+          "overflow": 0
+        },
+        {
+          "width": 1440,
+          "overflow": 0
+        }
+      ],
+      "keyboard": true
+    },
+    "render": {
+      "id": "dep-dcf8eumk1f9s73aj3di0",
+      "release": "1da785405547f58ef81a253f91b6f251b0098feb",
+      "status": "build_failed",
+      "finishedAt": "2026-12-13T11:54:36.690118Z",
+      "reason": "No remaining Render build pipeline minutes"
+    },
+    "deployed": false,
+    "liveAdminViewVerified": false
+  },
+  "searchSitemap": {
+    "matches": [
+      "https://kitaalef.com/calendars/huji-5787",
+      "https://kitaalef.com/calendars/huji-5788",
+      "https://kitaalef.com/learn/ar-24-hour-clock-afternoon",
+      "https://kitaalef.com/learn/ar-khabar-types-single-sentence-phrase",
+      "https://kitaalef.com/learn/ar-litmus-paper-acid-base",
+      "https://kitaalef.com/learn/ar-long-vowels-alif-waw-ya",
+      "https://kitaalef.com/learn/ar-prepositions-noun-majrur",
+      "https://kitaalef.com/learn/ar-spider-eight-legs",
+      "https://kitaalef.com/learn/constructive-no-confidence-vote",
+      "https://kitaalef.com/learn/israel-president-election-term",
+      "https://kitaalef.com/learn/phishing-message-red-flags",
+      "https://kitaalef.com/learn/reflex-angle-measure"
+    ],
+    "missing": []
+  }
+}
