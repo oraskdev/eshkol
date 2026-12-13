@@ -1,3 +1,4 @@
+import { FamilyLinks } from "@/components/learning/FamilyLinks";
 import { studioItems } from "@/lib/learning/studio";
 import { LibrarySearch } from "./LibrarySearch";
 import Link from "next/link";
@@ -32,6 +33,8 @@ export async function Hub({
           <h1>{title}</h1>
           <p>{desc}</p>
         </header>}
+        {t.locale === "he" && (center === "parents" || center === "kindergarten") &&
+          <FamilyLinks preschoolOnly={center === "kindergarten"} />}
         {["kindergarten", "teachers", "students", "parents"].includes(
           center,
         ) && (

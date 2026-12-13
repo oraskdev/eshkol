@@ -1,3 +1,4 @@
+import { familyPath, familyStages } from "./learning/family-stages";
 import { coloringPages } from "./learning/coloring";
 import { editorialPublic } from "./learning/editorial-supplement";
 import { studioItems } from "./learning/studio";
@@ -16,6 +17,7 @@ export const SITE = "https://kitaalef.com";
 export const SALES = "Sales@kitaalef.com";
 export const OPERATOR = "כיתה אלף קום";
 export const PUBLIC_PATHS = [
+  ...familyStages.map(familyPath),
   "/coloring",
   ...coloringPages.map(p => "/coloring/" + p.slug),
   "/worksheets/collections/grade-1/english",
