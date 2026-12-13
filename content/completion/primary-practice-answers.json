@@ -198,5 +198,155 @@
       "sha256": "b2c51f3cb16e2283e242abed17930ce24b1f3d13a25a1e68f624b6fe9eff1bb8",
       "answer": "9 כוסות"
     }
+  ],
+  "grade-one-shapes-on-the-paper-table": [
+    {
+      "sha256": "033094e41ae855085e5bf6268d5c090ced6af78daeacab248df0af8fbeec5e07",
+      "answer": "3 נקודות"
+    },
+    {
+      "sha256": "868f01520293b51ef2d920d5ca9d1210e4830c6b77337f46b9dcf0f1aa62efc4",
+      "answer": "4 צלעות"
+    },
+    {
+      "sha256": "ae30290f4e78dd4b1bf098d60bef0fc378e6d203f729e754b244435244661b06",
+      "answer": "1 צורה"
+    },
+    {
+      "sha256": "291abb3d8f1e389664463601da6987a7ea5372e20d553f81154d11a5a84312cb",
+      "answer": "1 צלע"
+    },
+    {
+      "sha256": "f64d4400d823cc52a6cdb588ad64dd0c66f8f50847fb237d0f4887d077068978",
+      "answer": "6 מקלות"
+    },
+    {
+      "sha256": "d60eff2aafa7cdbd2dc0bb4e8bb87024cf812092b538f6ff6101d11f3f2aa070",
+      "answer": "1 גוף"
+    },
+    {
+      "sha256": "c2dc9fd18f50610260eb49ccf5df4f1c1a72ba21d7289d4518fd6d19d9b0ee9d",
+      "answer": "2 חלקים"
+    },
+    {
+      "sha256": "27702c007fe61afa2d96fbce041235f7ff3ca211ca0b7834e633c30f314056ee",
+      "answer": "3 רבעים"
+    },
+    {
+      "sha256": "b565bbb55e121a0a0eb59f53299a9807884d1d0557b3d265651088165f83e6bd",
+      "answer": "3 עיגולים"
+    },
+    {
+      "sha256": "b2fcf13a294ebb6d089ef00a6f937af3ed01fda593b4cb56f131cacdeebde0e3",
+      "answer": "2 משולשים"
+    },
+    {
+      "sha256": "71184bd8eb5196fd0258a34e7b671b0c742bedc3ed4b6c6db74f3d3e30417c97",
+      "answer": "8 פינות"
+    },
+    {
+      "sha256": "1912532fd383f7da31924aaecb8154d3599cfbfc357a91c0ababf9e2fd82a148",
+      "answer": "4 ריבועים"
+    }
+  ],
+  "grade-two-rectangle-rows-and-shares": [
+    {
+      "sha256": "3bed2a63ab881279d289e3b31b1e4a7a033f6a924f0134fb10d046340ed72aa5",
+      "answer": "15 אריחים"
+    },
+    {
+      "sha256": "7caad1aebcc976176bcfcb6ed89651ef170ae3f57b4d1a5efc2373b7fe0823cb",
+      "answer": "4 שורות"
+    },
+    {
+      "sha256": "ae677d5b32882d96d55c7c495e9dd5803abbc601f6fceb59070ba510e95f9601",
+      "answer": "3 שקעים"
+    },
+    {
+      "sha256": "d6c6328a19c26a435b82365cb9731ea01e72f143343a58684e46e9c9c4d5df5a",
+      "answer": "4 מדבקות"
+    },
+    {
+      "sha256": "698e33f43d78f53af63a01d822142cc7fde7f647fb8108de2af238b784489941",
+      "answer": "8 ריבועים"
+    },
+    {
+      "sha256": "a701e3237573ab030754595893d820312bf551a3f05b7711e967471d7a9ff795",
+      "answer": "6 שתילים"
+    },
+    {
+      "sha256": "40a6c2acfc3e0bea0c99ec03d99705d327c4151b7f1453ce64a77c423aecd6ad",
+      "answer": "15 תאים"
+    },
+    {
+      "sha256": "823a72b8e73c4103c5bc495fb8bb6e30f3c25f4870c54fadb980693af650bb74",
+      "answer": "2 כפתורים"
+    },
+    {
+      "sha256": "ded542a8dd6dc2d8496cb611aa7e7cb8e23b8323b255bc432da2489f4f756e44",
+      "answer": "12 משבצות"
+    },
+    {
+      "sha256": "e2a4a6429434f1225d115440e02a92ac98f5ea6e22e096dc217135685f426da1",
+      "answer": "12 תותים"
+    },
+    {
+      "sha256": "9eeafe4fca85eef19cf8e5f6cf8f76086f3e5eb73254c889c17dd818ace8932d",
+      "answer": "3 כיסאות"
+    },
+    {
+      "sha256": "1aeaec7070e6a702773eb09061949dbfd3d4be8056c610c2d16d86bb6493dbfb",
+      "answer": "12 משבצות"
+    }
+  ],
+  "ratio-and-reference-whole": [
+    {
+      "sha256": "abae21db25a9920c7a1714f969da6482e0683626bfc22f5b5fcb43d2735baa6d",
+      "answer": "60 אחוזים"
+    },
+    {
+      "sha256": "a4acdf6a3c45381f4e4d55b3f5abff89cc2415b0b56de9b622e530ce785dc00e",
+      "answer": "50 אחוזים"
+    },
+    {
+      "sha256": "64c6b4141266988d469d8649177c6ffa9a92aaaf7abab98296c49d0954f28dc3",
+      "answer": "15 כוסות"
+    },
+    {
+      "sha256": "564750fd693b77d0e5bad6417cca18e34cade53c2ce1e177964c8d1ba15d5cc8",
+      "answer": "12 ילדים"
+    },
+    {
+      "sha256": "dddc54f9554657b63fa7a933eb3c591b85ad0d0e1aa9c22e7126da372c0ad7c7",
+      "answer": "27 מחברות"
+    },
+    {
+      "sha256": "d5c2fafee4a7a8ecf8d4071c0de303e72563beedecd8c1eb7d39228b726d5e5c",
+      "answer": "10 נקודות אחוז"
+    },
+    {
+      "sha256": "bed1e1cfb716d08ea1bc7f4789c1f19c5c7585fbdadf03be7df0508bd2d14b58",
+      "answer": "20 אחוזים"
+    },
+    {
+      "sha256": "97cfb9eb9f26f7a4b904f377a49ba2097e6f914588d950c8914d911ab4790b94",
+      "answer": "28 קילומטרים"
+    },
+    {
+      "sha256": "4a6cc4b605819696bf4a798b2232ea3b099cfcec3ee06baf046426a28879623c",
+      "answer": "5 אגסים"
+    },
+    {
+      "sha256": "271453d92edb6a10dd65e7ba06675b9dc15941d7baa17caf4d877f67bee9618b",
+      "answer": "8 מושבים"
+    },
+    {
+      "sha256": "078d1517456dc20676eb49fd5a3947fb2b105bc7ef40eb9a13e7dd4a98793753",
+      "answer": "5 מנות"
+    },
+    {
+      "sha256": "a15c788773d1d1e211cef6c060134e69329ce5b05be850277b6cf95d94461d3d",
+      "answer": "30 מטרים"
+    }
   ]
 }

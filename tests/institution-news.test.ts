@@ -1,4 +1,4 @@
-import { newsReview } from "../src/lib/growth/news-review";
+import { newsReview, evidenceReason } from "../src/lib/growth/news-review";
 import { afterAll, afterEach, beforeEach, expect, it, vi } from "vitest";
 import { PrismaClient } from "@prisma/client";
 import { parseFeed } from "../scripts/editorial/discovery";
@@ -290,7 +290,7 @@ it("corroborates ordinary publisher differences but rejects mismatched or foreig
   expect(sameArticleUrl("https://example.net/a/", "https://example.org/a")).toBe(false);
 });
 
-it("retries a corroboration hold once after a 12-hour cool-down", async () => {
+it.each([newsReview.evidence, evidenceReason("published")])("allows only one retry after 12 hours for %s", async (reason) => {
   const now = new Date(Date.parse(when) + 3600000);
   await db.newsRecord.create({
     data: {
@@ -304,7 +304,6 @@ it("retries a corroboration hold once after a 12-hour cool-down", async () => {
       evidence: [],
     },
   });
-  const reason = "Official text, publication time, rights-safe scope or feed could not be corroborated";
   await db.editorialOpportunity.create({
     data: {
       key: wire,
@@ -333,7 +332,7 @@ it("retries a corroboration hold once after a 12-hour cool-down", async () => {
   await publishInstitutionReport(db, now);
   const retried = await job();
   expect(retried.state).toBe("HOLD");
-  expect(retried.reason).toBe("Retried: " + reason);
+  expect(retried.reason).toBe(newsReview.retried + evidenceReason("item"));
   await db.editorialOpportunity.update({ where: { key: wire }, data: { assessedAt: cooled } });
   await publishInstitutionReport(db, now);
   expect(+(await job()).assessedAt).toBe(+cooled); // never a second retry
@@ -455,7 +454,7 @@ it("joins topical records to their own holds without logging titles, keys or raw
   // Five holds and five topical titles, but only three records belong to both groups.
   expect(topicalNewsCounts(records, jobs)).toEqual({
     topical: 5, topicalHeld: 3, topicalUnattempted: 1, topicalOtherState: 1,
-    topicalHold_evidence: 1, topicalHold_exhausted: 1, topicalHold_other: 1,
+    topicalHold_evidence: 1, topicalHold_exhausted: 1, topicalHold_other: 1, evidenceCheck_legacy: 2,
   });
   expect(topicalNewsCounts([], jobs)).toEqual({
     topical: 0, topicalHeld: 0, topicalUnattempted: 0, topicalOtherState: 0,
@@ -480,4 +479,20 @@ it("uses only the Geographical Association post widget, never the related-story 
   expect(evidence(widget.replace(paragraphs[1], "") + card)).toBeNull();
   expect(evidence(widget.replace("paper town", "contact@example.org"))).toBeNull();
   expect(institutionEvidence(address, title, "2037-05-01", headline + widget)).toBeNull();
+});
+
+it("records just the first failed evidence check and leaves verified articles alone", () => {
+  const fail = vi.fn(() => null);
+  expect(institutionEvidence(url, title, when, article, fail)).toBeTruthy();
+  expect(fail).not.toHaveBeenCalled();
+  for (const [html, code] of [
+    [article.replace(url, url + "other"), "canonical"],
+    [article.replace(when, "2037-03-01"), "published"],
+    [article.replace(title, "Unrelated headline"), "headline"],
+    [article.replace(/<p>.*?<\/p>/g, ""), "text"],
+  ]) {
+    expect(institutionEvidence(url, title, when, html, fail)).toBeNull();
+    expect(fail).toHaveBeenCalledExactlyOnceWith(code);
+    fail.mockClear();
+  }
 });
