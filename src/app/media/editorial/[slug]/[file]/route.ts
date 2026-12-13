@@ -6,16 +6,22 @@ import { IMAGE_RATIOS, WATERMARK_REVISION, type ImageRatio } from "@/lib/editori
 
 // Must match COVER_REVISION in scripts/editorial/render-image.mjs.
 const COVER_REVISION = "c2";
-// Image work never runs inside the web process: a short-lived child renders all crops of one
-// story and exits, returning its memory. Misses are queued one at a time.
+// Image work never runs inside the web process: a short-lived child renders just the requested
+// variant. Duplicate misses share work while distinct variants remain serialized.
 let queue: Promise<unknown> = Promise.resolve();
 // When the disk is full (renderer exit 3) skip new renders for a while instead of spawning a
 // child for every image request; misses answer 503 + Retry-After until then.
 let storageBlockedUntil = 0;
-function render(args: string[]) {
+const pending = new Map<string, Promise<void>>();
+function render(key: string, args: string[]) {
+  const active = pending.get(key);
+  if (active) return active;
   if (Date.now() < storageBlockedUntil) return Promise.reject(new Error("storage full"));
-  const job = () =>
-    new Promise<void>((resolve, reject) => {
+  const job = async () => {
+    // The publisher may have filled the cache while this job waited.
+    if (await storage.get(key)) return;
+    if (Date.now() < storageBlockedUntil) throw new Error("storage full");
+    return new Promise<void>((resolve, reject) => {
       const env: Record<string, string> = { MALLOC_ARENA_MAX: "2" };
       for (const k of ["PATH", "NODE_ENV", "STORAGE_DIR"]) if (process.env[k]) env[k] = process.env[k]!;
       const child = spawn(
@@ -30,7 +36,9 @@ function render(args: string[]) {
         reject(new Error("render-image exit " + code));
       });
     });
-  const run = queue.then(job, job);
+  };
+  const run = queue.then(job, job).finally(() => pending.delete(key));
+  pending.set(key, run);
   queue = run.catch(() => undefined);
   return run;
 }
@@ -38,7 +46,7 @@ function render(args: string[]) {
 export async function GET(req: Request, { params }: { params: Promise<{ slug: string; file: string }> }) {
   const { slug, file } = await params;
   const ratio = file.replace(/\.webp$/, "") as ImageRatio;
-  if (!(ratio in IMAGE_RATIOS) || !/^[a-z0-9-]{1,120}$/.test(slug)) return new Response(null, { status: 404 });
+  if (!Object.hasOwn(IMAGE_RATIOS, ratio) || !/^[a-z0-9-]{1,120}$/.test(slug)) return new Response(null, { status: 404 });
   const pub = await prisma.publication.findFirst({
     where: { slug, status: "PUBLISHED", publishedAt: { lte: new Date() } },
     select: { category: true },
@@ -48,7 +56,7 @@ export async function GET(req: Request, { params }: { params: Promise<{ slug: st
   const key = "editorial-crops/" + slug + "/" + ratio + "-" + (image ? image.version + "-" + WATERMARK_REVISION : COVER_REVISION) + ".webp";
   let body = await storage.get(key);
   if (!body) {
-    await render(image ? ["crops", image.path, slug, image.version] : ["cover", slug, pub.category]).catch(() => undefined);
+    await render(key, image ? ["crops", image.path, slug, image.version, ratio] : ["cover", slug, pub.category, ratio]).catch(() => undefined);
     body = await storage.get(key);
   }
   if (!body) return new Response(null, { status: 503, headers: { "Retry-After": "30" } });

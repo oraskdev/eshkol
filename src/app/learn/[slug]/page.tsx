@@ -29,6 +29,7 @@ import { ResourceActions } from "@/components/learning/ResourceActions";
 import { instruments } from "@/lib/learning/tool-catalog";
 import { SpreadLab } from "@/components/learning/SpreadLab";
 import { FrequencyLab } from "@/components/learning/FrequencyLab";
+import { ImageSizeLab } from "@/components/learning/ImageSizeLab";
 import { StatisticsPath } from "@/components/learning/StatisticsPath";
 import { SampleLab } from "@/components/learning/SampleLab";
 import { PercentLab } from "@/components/learning/PercentLab";
@@ -146,6 +147,9 @@ export default async function ResourcePage({ params }: Props) {
         )}
         {(r.slug === "reduced-ratio" || r.slug === "aspect-fit") && (
           <RatioLab key={r.slug} image={r.slug === "aspect-fit"} />
+        )}
+        {(r.slug === "pixel-density-print-size" || r.slug === "lossy-vs-lossless-files") && (
+          <ImageSizeLab key={r.slug} print={r.slug === "pixel-density-print-size"} />
         )}
         {(r.slug === "mean-from-frequency-table" || r.slug === "median-from-frequency-table" || r.slug === "simple-random-sample-lottery") && (
           <FrequencyLab key={r.slug} mode={r.slug} />
