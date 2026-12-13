@@ -76,7 +76,7 @@ body:has(.growth-workspace) .access-launch{display:none}
 #indexing-sections summary:focus-visible {outline:3px solid #1763db;outline-offset:3px}
 #news-holds summary {cursor:pointer;padding:.8rem;color:#153958;background:#eef5ff;border-radius:.5rem;font-weight:700}
 #news-holds summary:focus-visible {outline:3px solid #1763db;outline-offset:3px}
-#news-holds .growth-bars span {white-space:normal;overflow-wrap:anywhere}
+#news-window .growth-bars span, #news-holds .growth-bars span {white-space:normal;overflow-wrap:anywhere}
 
 #calendar-review { margin-block: 1rem; overflow-wrap: anywhere; }
 #calendar-review li { margin-block: .6rem; }

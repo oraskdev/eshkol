@@ -5982,24 +5982,24 @@
   {
     "lesson": "reverse-percentage-original-price",
     "sheets": [],
-    "issuer": "OpenStax, אוניברסיטת רייס",
-    "title": "6.3 Solve Sales Tax, Commission, and Discount Applications",
-    "scope": "הפרק בספר מציג את מודל ההנחה: סכום ההנחה הוא שיעור ההנחה כפול המחיר המקורי, והמחיר המבצע הוא המחיר המקורי פחות ההנחה. החישוב לאחור, מודל הפס ושאלת התרגול נכתבו לתרגול.",
-    "printLabel": "OpenStax Prealgebra 2e, 6.3 Solve Sales Tax, Commission, and Discount Applications",
-    "url": "https://openstax.org/books/prealgebra-2e/pages/6-3-solve-sales-tax-commission-and-discount-applications",
-    "checkedAt": "2026-12-06",
-    "sourceSha256": "a24149a60f9085ce4dbc098ffe9cf8664f2212d52299d8421dd0d7a2ec1ccd17"
+    "issuer": "משרד החינוך של קולומביה הבריטית",
+    "title": "Mathematics 7 – Financial literacy",
+    "scope": "חישובי אחוזים, מחיר מבצע והנחה. התרגול משחזר את השלם מן החלק שנשאר ומוודא את התוצאה בחישוב קדימה.",
+    "printLabel": "BC Curriculum, Mathematics 7, Financial literacy",
+    "url": "https://curriculum.gov.bc.ca/curriculum/mathematics/7/core",
+    "checkedAt": "2026-12-13",
+    "sourceSha256": "cf7c3bc15fed713ef2f957fa9dbdedc9113a543f0fdb47e98181c825aa1d3f5f"
   },
   {
     "lesson": "unit-price-best-buy",
     "sheets": [],
-    "issuer": "OpenStax, אוניברסיטת רייס",
-    "title": "5.6 Ratios and Rate",
-    "scope": "הפרק בספר מגדיר קצב ומחיר ליחידה ומראה כיצד משתמשים במחיר ליחידה כדי להשוות בין אריזות בגדלים שונים. הדוגמאות בשקלים, פעילות העלונים ושאלת התרגול נכתבו לתרגול.",
-    "printLabel": "OpenStax Prealgebra, 5.6 Ratios and Rate",
-    "url": "https://openstax.org/books/prealgebra/pages/5-6-ratios-and-rate",
-    "checkedAt": "2026-12-06",
-    "sourceSha256": "795bf23703807085d5abad5783d7d023fab1674c46d6f76622946a9c039428ea"
+    "issuer": "משרד החינוך של קולומביה הבריטית",
+    "title": "Mathematics 8 – Financial literacy",
+    "scope": "השוואת מחיר ליחידה בין אריזות בעזרת יחסים וכמויות שוות. הדוגמאות בשקלים, מגבלות התקציב והחישובים נכתבו לתרגול.",
+    "printLabel": "BC Curriculum, Mathematics 8, Financial literacy",
+    "url": "https://curriculum.gov.bc.ca/curriculum/mathematics/8/core",
+    "checkedAt": "2026-12-13",
+    "sourceSha256": "18168db75ddd885168cdc14010f3eb7915659de78fb0593882ef083fe0b47659"
   },
   {
     "lesson": "inverse-proportion-pumps-hours",
