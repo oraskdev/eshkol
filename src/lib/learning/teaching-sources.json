@@ -18352,5 +18352,27 @@
     "url": "https://curriculum.gov.bc.ca/curriculum/mathematics/4/core",
     "checkedAt": "2026-12-13",
     "sourceSha256": "8771c528e57abd279ea70b3bd0c7bf384cf577138cdcb414d929dabbaaa50a4a"
+  },
+  {
+    "lesson": "rectangle-fixed-perimeter",
+    "sheets": [
+      "seedbed-fence-plans",
+      "rug-edging-roll",
+      "courtyard-wall-edge",
+      "mosaic-scale-trial",
+      "stage-join-seams",
+      "frame-opening-audit",
+      "torn-blueprint-dimensions",
+      "notch-at-the-edge",
+      "walkway-around-pool",
+      "exhibit-panel-contract"
+    ],
+    "issuer": "משרד החינוך של קולומביה הבריטית",
+    "title": "Mathematics 5 · Area and perimeter",
+    "scope": "בתוכנית לכיתה ה׳ מודדים שטחים של ריבועים ומלבנים וחוקרים את הקשר בין שטח להיקף. נתוני הטבלאות והתרחישים נכתבו לתרגול.",
+    "printLabel": "BC · Mathematics 5 · Area and perimeter",
+    "url": "https://curriculum.gov.bc.ca/curriculum/mathematics/5/core",
+    "checkedAt": "2026-12-13",
+    "sourceSha256": "5b291f30ce7f7cc4786f9454d1dc7e1ae5be4cbc1164638e9fbd3bc178790c65"
   }
 ]
