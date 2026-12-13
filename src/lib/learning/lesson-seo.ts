@@ -24,10 +24,11 @@ const DESCRIPTION_HOOK: Record<Locale, string> = {
   en: "With a clear example.",
 };
 
-type Lesson = { title: string; intro: string };
+type Lesson = { title: string; intro: string; searchDescription?: string };
 
 /** The offer when it fits, else the subject as before, else the bare title: never a cut title. */
 export function lessonTitle(lesson: Lesson, subject: string, lang: Locale): string {
+  if (lesson.searchDescription) return lesson.title + BRAND;
   for (const tail of [TITLE_HOOK[lang], subject]) {
     const full = lesson.title + " · " + tail + BRAND;
     if (full.length <= TITLE_MAX) return full;
@@ -37,6 +38,7 @@ export function lessonTitle(lesson: Lesson, subject: string, lang: Locale): stri
 
 /** The intro up to a whole sentence (or whole word) that fits, then the example note. */
 export function lessonDescription(lesson: Lesson, lang: Locale): string {
+  if (lesson.searchDescription) return lesson.searchDescription;
   const hook = DESCRIPTION_HOOK[lang];
   const budget = DESCRIPTION_MAX - hook.length - 1;
   const intro = lesson.intro.trim();

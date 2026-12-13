@@ -1,3 +1,4 @@
+import { ga4Comparison } from "@/lib/growth/ga4-comparison";
 import { pairedViews } from "@/lib/growth/paired-views";
 import { ga4EndDay, type GaDay } from "@/lib/growth/ga4";
 import type { trafficDays } from "@/lib/growth/traffic-days";
@@ -8,6 +9,7 @@ export function Ga4Days({ days, local, checkedAt, timeZone }: {
   checkedAt: string;
   timeZone?: string;
 }) {
+  const comparison = ga4Comparison(days, checkedAt, timeZone);
   const paired = pairedViews(days, local, checkedAt, timeZone);
   const byDate = new Map(local.map(day => [day.day, day]));
   const rows = days.map(day => {
@@ -41,6 +43,24 @@ export function Ga4Days({ days, local, checkedAt, timeZone }: {
         </div>;
       })}
     </div>
+    <section id="ga4-closed-days" aria-labelledby="ga4-comparison-heading">
+      <h3 id="ga4-comparison-heading">איך השתנה מספר המשתמשים הפעילים?</h3>
+      {comparison ? <>
+        <p>התאריך האחרון שהסתיים בטווח שנבחר לפי שעון הנכס · <bdi style={{whiteSpace: "nowrap"}}>{comparison.date}</bdi></p>
+        <ul>{comparison.comparisons.map(({ previousDate, offset, change, reason }) =>
+          <li key={offset}>
+            {offset === 1 ? "לעומת היום הקודם" : "לעומת אותו יום בשבוע הקודם"} (<bdi style={{whiteSpace: "nowrap"}}>{previousDate}</bdi>) ·{" "}
+            {change ? <>
+              {change.before.toLocaleString("he-IL")} אז, {change.after.toLocaleString("he-IL")} בתאריך האחרון ·{" "}
+              <strong>{change.difference === 0 ? "ללא שינוי" :
+                Math.abs(change.difference).toLocaleString("he-IL") + (change.difference > 0 ? " יותר" : " פחות")}</strong>
+            </> : reason === "outside" ? "תאריך ההשוואה מחוץ לטווח. אפשר להרחיב את טווח התאריכים."
+              : reason === "suppressed" ? "ההשוואה מוסתרת לשמירה על הפרטיות" : "חסר נתון להשוואה"}
+          </li>
+        )}</ul>
+        <p className="growth-muted">ההשוואה כוללת רק ימים שהסתיימו. נתוני Google האחרונים עוד עשויים להתעדכן. המספרים לבדם אינם מסבירים מה גרם לשינוי.</p>
+      </> : <p>אין בטווח תאריך שאפשר לאשר שהסתיים לפי שעון הנכס.</p>}
+    </section>
     <section aria-labelledby="paired-views-title" id="paired-views">
       <h3 id="paired-views-title">צפיות בתאריכים שהסתיימו בשני הדוחות</h3>
       {paired.included > 0 ? <>
