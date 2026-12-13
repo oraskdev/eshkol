@@ -1,0 +1,35 @@
+import { it, expect } from "vitest";
+import primary from "../src/lib/learning/primary-practice.json";
+import lessons from "../src/lib/learning/additional-lessons.json";
+import { measurementPractice, practiceHeadings } from "../src/lib/learning/measurement-practice";
+import { measurementRevisions } from "../src/lib/learning/measurement-revisions";
+import { workedTaskDigest } from "../src/lib/editorial/verified-worksheet-tasks";
+import reviews from "../content/completion/primary-practice-answers.json";
+
+const checks = {
+  "first-number-notebook": ["א", [4+3, 9-2, 10-6, 2*5, 8-5, 7+4, 13-10, 12-2, 14+0, 9+6, 16-7, 8+5-3]],
+  "two-digit-strategies": ["ב", [32+24, 47+8, 60-17, 61-38, 41-16, 28+29, 100-64, 72-26, 18+27-9, 80-53, 36-(84-74), 52-90/2]],
+  "groups-and-products": ["ג", [6*4, 32/8, 27/3, 8*5, 7*3-2, 4*8/4, (8-5)*3, 35%4, Math.ceil(34/8), 6*4/3, 3*4*2, (40-4*8)/4]],
+  "fraction-units-and-wholes": ["ד", [20/4, 6*3, 8-3, 24*3/4, 10/2, 7-4, 16*(3/4-1/2), 4*5-2*8, 12/2*5, 2/3*6, 40*(1-3/8-2/8), 24*(1-1/4)/2]],
+} as const;
+
+for (const slug of Object.keys(checks) as (keyof typeof checks)[]) {
+  it("checks grade, independently calculated quantities and full solution receipts for " + slug, () => {
+    const [band, results] = checks[slug];
+    expect(lessons.filter(l => l.slug === slug).map(l => l.band)).toEqual([band]);
+    expect(measurementRevisions["/learn/"+slug]).toBe("2026-12-13");
+    expect(practiceHeadings(slug, false).questions).not.toContain("במדידה");
+    const tasks = measurementPractice(slug);
+    expect(tasks).toEqual(primary[slug]);
+    expect(tasks.map(t => Number(t.answer.split(" ")[0]))).toEqual(results);
+    expect(tasks.map(task => ({sha256: workedTaskDigest(task), answer: task.answer}))).toEqual(reviews[slug]);
+  });
+}
+
+it("keeps all 48 primary prompts, hints and solution explanations distinct", () => {
+  const tasks = Object.values(primary).flat();
+  for (const key of ["prompt", "hint", "why"] as const) {
+    expect(new Set(tasks.map(t => t[key].normalize("NFC"))).size).toBe(48);
+    expect(tasks.every(t => t[key].length >= 20)).toBe(true);
+  }
+});

@@ -1,3 +1,4 @@
+import practiceStyles from "./practice.module.css";
 import { BinarySteps } from "@/components/learning/BinarySteps";
 import { GroupStatistics } from "@/components/learning/GroupStatistics";
 import { RatioLab } from "@/components/learning/RatioLab";
@@ -224,7 +225,24 @@ export default async function ResourcePage({ params }: Props) {
           <section id="measurement-practice" lang="he" dir="rtl">
             <h2>{practiceHeadings(r.slug, !!graph).questions}</h2>
             <p>פתרו כל שאלה וציינו מה מייצג המספר שקיבלתם. הפתרונות המנומקים נמצאים בסוף קובץ השיעור.</p>
-            <ol>{practice.map(task => <li key={task.prompt}>{isolateMath(task.prompt)}</li>)}</ol>
+            <ol className={"hint" in practice[0] ? practiceStyles.tasks : undefined}>
+              {practice.map((task, i) => (
+                <li key={task.prompt}>
+                  {isolateMath(task.prompt)}
+                  {"hint" in task && typeof task.hint === "string" && (
+                    <details>
+                      <summary>רמז לשאלה {i + 1}</summary>
+                      <p>{isolateMath(task.hint)}</p>
+                    </details>
+                  )}
+                </li>
+              ))}
+            </ol>
+            {"hint" in practice[0] && (
+              <p><a href={`https://www.gov.uk/government/publications/national-curriculum-in-england-mathematics-programmes-of-study/national-curriculum-in-england-mathematics-programmes-of-study#year-${["א", "ב", "ג", "ד"].indexOf(r.band) + 1}-programme-of-study`}>
+                מקור להתאמת המיומנויות לגיל · תוכנית המתמטיקה באנגליה
+              </a></p>
+            )}
           </section>
         )}
         {relatedCalculator && <p><Link href={"/tools/"+relatedCalculator.slug}>{relatedCalculator.title} ←</Link></p>}

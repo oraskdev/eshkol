@@ -2,7 +2,7 @@ import "server-only";
 import { SITE } from "../public-site";
 import { gscConfig } from "./config";
 import { GscError, inspectUrl, listSitemaps, searchAnalytics, type ApiRow, type ApiSitemap, type Fetcher, type Inspection } from "./client";
-import { findOpportunities, type Opportunity, type Row } from "./opportunities";
+import { findOpportunities, rankedRow, type Opportunity, type Row } from "./opportunities";
 
 // Cached Search Console data for the admin report. Raw Google rows are kept in memory for an hour
 // (quota-friendly, fast page loads); everything shown is derived from them per request.
@@ -127,6 +127,7 @@ export function summarizeGsc(data: Extract<GscData, { status: "ok" }>, paths?: S
     })
     .filter((r): r is Required<Row> => !!r);
   const current = totalsOf(data.totals), previous = totalsOf(data.previousTotals);
+  const observedPages = new Set(pages.map(row => row.page));
   const opportunities: Opportunity[] = findOpportunities({ queryPage, pages, previousPages, totalImpressions: current.impressions });
   return {
     current,
@@ -138,6 +139,12 @@ export function summarizeGsc(data: Extract<GscData, { status: "ok" }>, paths?: S
       .sort(byClicks)
       .slice(0, limit),
     topPages: pages.map((r) => ({ name: r.page!, ...totalsOf(r) })).sort(byClicks).slice(0, limit),
+    opportunityCoverage: {
+      queryPageRows: queryPage.length,
+      unrankedRows: queryPage.filter(row => !rankedRow(row)).length,
+      previousPages: previousPages.length,
+      unmatchedPages: previousPages.filter(row => !observedPages.has(row.page)).length,
+    },
     opportunities,
   };
 }

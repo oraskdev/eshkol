@@ -1,3 +1,4 @@
+import primary from "./primary-practice.json";
 import geometry from "./geometry-practice.json";
 import prices from "./price-practice.json";
 import money from "./money-practice.json";
@@ -25,13 +26,24 @@ import displacement from "./displacement-practice.json";
 import scales from "./scale-practice.json";
 import time from "./time-practice.json";
 
-const lessons = { ...geometry, ...prices, ...money, ...imaging, ...frequency, ...spread, ...sampling, ...percentages, ...tables, ...unions, ...sorting, ...binary, ...groups, ...ratios, ...primes, ...division, ...place, ...decimals, ...fractions, ...displacement, ...scales, ...time, ...gradeThree, ...area, ...perimeter, ...graphs };
+const lessons = { ...primary, ...geometry, ...prices, ...money, ...imaging, ...frequency, ...spread, ...sampling, ...percentages, ...tables, ...unions, ...sorting, ...binary, ...groups, ...ratios, ...primes, ...division, ...place, ...decimals, ...fractions, ...displacement, ...scales, ...time, ...gradeThree, ...area, ...perimeter, ...graphs };
 
 export function measurementPractice(slug: string) {
   return Object.hasOwn(lessons, slug) ? lessons[slug as keyof typeof lessons] : [];
 }
 
+const primaryTopics = {
+  "first-number-notebook": "חיבור וחיסור עד 20",
+  "two-digit-strategies": "חישובים עד 100",
+  "groups-and-products": "קבוצות שוות ושארית",
+  "fraction-units-and-wholes": "חלקים ושלמים",
+} satisfies Record<keyof typeof primary, string>;
+
 export function practiceHeadings(slug: string, graph: boolean) {
+  if (Object.hasOwn(primary, slug)) {
+    const topic = primaryTopics[slug as keyof typeof primaryTopics];
+    return { questions: "תרגול · " + topic, solutions: "פתרונות · " + topic };
+  }
   if (Object.hasOwn(geometry, slug)) return { questions: "תרגול בשטח ובהיקף של מלבנים", solutions: "פתרונות לתרגילי שטח והיקף" };
   if (Object.hasOwn(prices, slug)) return { questions: "תרגול בהשוואת מחירים ובהנחות", solutions: "פתרונות להשוואת מחירים ולהנחות" };
   if (Object.hasOwn(money, slug)) return { questions: "תרגול בחיסכון ובתכנון הוצאות", solutions: "פתרונות לתרגול בחיסכון ובתכנון הוצאות" };
