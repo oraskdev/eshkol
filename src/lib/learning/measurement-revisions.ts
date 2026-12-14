@@ -4,6 +4,8 @@ export const measurementRevisions: Readonly<Partial<Record<string, string>>> = {
   "/parents/kita-bet": "2026-12-14",
   "/learn/number-line-hops-to-twenty": "2026-12-14",
   "/learn/skip-count-by-fives-ones-digit": "2026-12-14",
+  "/learn/near-doubles-add-one": "2026-12-14",
+  "/learn/equals-sign-both-sides": "2026-12-14",
   "/games/ten-bus": "2026-12-14",
   "/learn/make-ten-bridge-addition": "2026-12-14",
   "/learn/subtract-down-through-ten": "2026-12-14",

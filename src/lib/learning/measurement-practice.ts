@@ -88,6 +88,8 @@ export function isMiddlePractice(slug: string): slug is keyof typeof middle {
 }
 
 const primaryTopics = {
+  "near-doubles-add-one": "חיבור מספרים סמוכים",
+  "equals-sign-both-sides": "השלמת מספר חסר בשוויון",
   "number-line-hops-to-twenty": "קפיצות על ציר המספרים",
   "skip-count-by-fives-ones-digit": "ספירה בחמישיות",
   "make-ten-bridge-addition": "חיבור דרך עשר",

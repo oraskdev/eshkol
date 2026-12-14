@@ -948,5 +948,105 @@
       "sha256": "be0927d67673f2aa39357270c7676616e52f381ffee5241d84736ef946fdd70d",
       "answer": "3 ילדים"
     }
+  ],
+  "near-doubles-add-one": [
+    {
+      "sha256": "1f3045845bd603fdea390ccd415825b8360062622fdc4d137414f3ada248cbff",
+      "answer": "7 גוזלים"
+    },
+    {
+      "sha256": "12e83d616b1f1e06afc8eb527e09f788c98e0c9d550836e8a0ed03e423af70df",
+      "answer": "11 כוכבים"
+    },
+    {
+      "sha256": "08d6d17e74413f00f53b0d7665d1a2c0cce6aa79ab0f4f2b3e8630671a0563c2",
+      "answer": "15 תותים"
+    },
+    {
+      "sha256": "853f837b60c7e4c8e97d10257efa9172369d7d3215388f0db5dc4491b760fd65",
+      "answer": "16 קוביות"
+    },
+    {
+      "sha256": "d18ad33c8249a2303a460e5990b1ca384afe32ee8dc62cebe248cd96905c484f",
+      "answer": "17 גולות"
+    },
+    {
+      "sha256": "ca070eaa918ca186f9907fdd49b5b36d6d40e7a49469e3542d6e6effff12a0fb",
+      "answer": "8 פרחים"
+    },
+    {
+      "sha256": "cfd28f052e5ebf6bfcbd3f989b2f8ba641a101329a26ddb890e01ad2c1aa0554",
+      "answer": "6 צדפים"
+    },
+    {
+      "sha256": "32419e5901e9cd030eb93913257272d623dbe26e5d80a98b9728d696ca0131f0",
+      "answer": "19 שתילים"
+    },
+    {
+      "sha256": "4dff3ab61538e34cce3aee48d813a33140382df7e9d5abc28b9c56063a8829ca",
+      "answer": "6 חרוזים"
+    },
+    {
+      "sha256": "6c1283da6a197ce6af8134d133a5c6e9f61072480e53da7ba23f3d9ed8e15ce4",
+      "answer": "16 איורים"
+    },
+    {
+      "sha256": "dc587a96def131a4555fcbac785f17bac7bb4cc46ed365cc1730b065d35e97fa",
+      "answer": "3 לחמניות"
+    },
+    {
+      "sha256": "5ed5dbb2b534f406b18bf7bc83889b7dada50171d32880c740103cf56d30d16a",
+      "answer": "8 כרטיסים"
+    }
+  ],
+  "equals-sign-both-sides": [
+    {
+      "sha256": "74be2627bb777b82c40c4659e875e6981b0afe49948e3fa21d4fe3ed67408bab",
+      "answer": "6 תפוחים"
+    },
+    {
+      "sha256": "a79a14d5c7644bbaab3ac845cccf67cdf713b2de386623d59595fae2c1b17aed",
+      "answer": "5 עפרונות"
+    },
+    {
+      "sha256": "97f608620c80877ceb7664e8f555ffdb1b1947a96ae8952dae0939976bbb3e78",
+      "answer": "3 אבנים"
+    },
+    {
+      "sha256": "c9e78381b1db5b64de9714290053a4e0f136ecc3ca7d67b905d465c9abde7f63",
+      "answer": "7 כדורים"
+    },
+    {
+      "sha256": "8d1d40eca2bc64e417820d4bed4ae3fa8034a50bfb1d96c5e64c180fd169f56f",
+      "answer": "7 מדבקות"
+    },
+    {
+      "sha256": "8505170376a8ab3a9b75e89fb6fbc001ead185a3cdaff83de120dc22e2813761",
+      "answer": "0 ספרים"
+    },
+    {
+      "sha256": "88aa13b092317c75e2f3f91e5c465c99e77bc0de31305539be93a52ad49091f3",
+      "answer": "3 כיסאות"
+    },
+    {
+      "sha256": "2a531b2209d264bf7aa5787fcc12867db6c56c6006665bc976902faff6db02a0",
+      "answer": "11"
+    },
+    {
+      "sha256": "9f7e94f3106b207ccf2e529a4809875305868eba70fbd7394c5ec7394c5a9b65",
+      "answer": "13"
+    },
+    {
+      "sha256": "50f6a353fc8fcb3381561c212f86ff12626d4b6a4631003c30f971bfba14116a",
+      "answer": "3"
+    },
+    {
+      "sha256": "bd029f027f5afe993c021f5f335a37bfb93c053daa1483d83e6dc4e60d8d7595",
+      "answer": "7"
+    },
+    {
+      "sha256": "a53abc529086f86553c50c6d2a0781f68c08bc78f95caa55add46b99daa0d27b",
+      "answer": "3 אגסים"
+    }
   ]
 }
