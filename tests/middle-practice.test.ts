@@ -21,6 +21,24 @@ const checkDigit = (prefix: string) => digits.find(d => weighted(prefix + d) % 1
 const exponent = (n: number) => Number(n.toExponential().split("e")[1]);
 const coefficient = (n: number) => Number(n.toExponential().split("e")[0]);
 const checks = {
+  "cube-edge-doubling": ["ז׳–ט׳", [
+    3**3, 6**3/2**3, 6*5**2, Math.cbrt(64), 5**3-4**3, Math.sqrt(216/6)**3,
+    12**3/3**3, Math.cbrt(8)**2, (4-2)**3, 2*(6*3+6*3+3*3), (96/12)**2, Math.round(100*(1-.5**3)),
+  ]],
+  "cylinder-label-lateral-area": ["ז׳–ט׳", [
+    18*7, 2*4*9, 25*6+2*6, 240/10, 21*15-21*5, 14*22/7*5,
+    2*3, 19*11-19*8, Math.floor(200/24), 32*5*3/4, 2*3**2, 30*8/20,
+  ]],
+  "ring-area-annulus": ["ז׳–ט׳", [
+    (5+2)**2-5**2, (20**2-12**2)/4, Math.sqrt(45+2**2), 13-Math.sqrt(13**2-144),
+    (14-7)*(14+7)*22/7, (6**2-5**2)-(3**2-2**2), 100*(1-.5**2), (10**2-6**2)/4,
+    (9**2-3**2)/(3**2-1), 2*8+2*3, (6-5)*(6+5)*4, (9**2-4**2)-(9**2-6**2),
+  ]],
+  "distance-two-points-pythagoras": ["ח׳–ט׳", [
+    Math.hypot(6,8), Math.hypot(5-(-7),0), Math.hypot(0,-11-(-2)), Math.hypot(10-(-2),-2-3),
+    Math.sqrt(17**2-15**2), 9+12-Math.hypot(9,12), Math.hypot(3*20,4*20), 5**2+5**2,
+    Math.hypot(15+7-7,20-4+4), Math.hypot(16/2,12/2), Math.hypot(7,24)-24, 2*Math.sqrt(10**2-6**2),
+  ]],
   "negative-base-square-order": ["ז׳–ט׳", [
     (-6)**2, -(5**2), (-4)**2 - (-(4**2)), (-2)**5, (-3)**2+(-3)**3,
     -Math.sqrt(Math.sqrt(81)), -((-7)**2), digits.filter(i => (-4)**i < 0).length,
@@ -73,10 +91,10 @@ for (const slug of Object.keys(checks) as (keyof typeof checks)[]) {
   });
 }
 
-it("keeps all 192 middle prompts, hints and solution explanations distinct", () => {
+it("keeps all 240 middle prompts, hints and solution explanations distinct", () => {
   const tasks = Object.values(middle).flat();
   for (const key of ["prompt", "hint", "why"] as const) {
-    expect(new Set(tasks.map(t => t[key].normalize("NFC"))).size).toBe(192);
+    expect(new Set(tasks.map(t => t[key].normalize("NFC"))).size).toBe(240);
     expect(tasks.every(t => t[key].length >= 20)).toBe(true);
   }
 });

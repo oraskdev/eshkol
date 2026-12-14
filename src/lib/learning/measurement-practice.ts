@@ -53,6 +53,10 @@ export function practicePrompts(slug: string): PracticePrompt[] {
 }
 
 const middleTopics = {
+  "cube-edge-doubling": "נפח ושטח פנים של קובייה",
+  "cylinder-label-lateral-area": "תווית ומעטפת של גליל",
+  "ring-area-annulus": "שטח טבעת וגבולותיה",
+  "distance-two-points-pythagoras": "מרחק בין נקודות",
   "negative-base-square-order": "סימנים וסוגריים בחזקות",
   "scientific-notation-powers-ten": "קריאת כתיב מדעי",
   "scientific-notation-multiply": "כפל בכתיב מדעי",

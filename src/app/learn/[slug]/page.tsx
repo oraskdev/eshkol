@@ -1,3 +1,5 @@
+import { ScaleLab } from "@/components/learning/ScaleLab";
+import { scaleShape } from "@/lib/learning/scale-model";
 import { PracticeList } from "./PracticeList";
 import { BinarySteps } from "@/components/learning/BinarySteps";
 import { GroupStatistics } from "@/components/learning/GroupStatistics";
@@ -67,6 +69,7 @@ export default async function ResourcePage({ params }: Props) {
   // Labels follow the lesson's own language (Arabic, Russian), else the reader's language.
   const t = r.lang ? translatorFor(r.lang) : await getT();
   const arrow = arrowOf(t.locale);
+  const shape = scaleShape(r.slug);
   const graph = scaledGraph(r.slug);
   const curriculumYear = ["א", "ב", "ג", "ד", "ה", "ו"].indexOf(r.band.replace(/׳$/, "")) + 1;
   const practice = practicePrompts(r.slug);
@@ -222,6 +225,7 @@ export default async function ResourcePage({ params }: Props) {
           </section>
         )}
         {explanation && <section id="worked-explanation" className="resource-preview"><h2>{isolateMath(explanation.title)}</h2><p>{isolateMath(explanation.problem)}</p><ol>{explanation.steps.map(step=><li key={step}>{isolateMath(step)}</li>)}</ol><h3>{t("בדיקה עצמית")}</h3><p>{isolateMath(explanation.check)}</p></section>}
+        {shape && <ScaleLab key={shape} shape={shape} />}
         {practice.length > 0 && (
           <section id="measurement-practice" lang="he" dir="rtl">
             <h2>{practiceHeadings(r.slug, !!graph).questions}</h2>

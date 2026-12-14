@@ -1,0 +1,1512 @@
+{
+  "newsAudit": {
+    "checked": "2026-12-14T06:03:02.684917+00:00",
+    "feedEqualsNews": true,
+    "feed": [
+      {
+        "url": "https://kitaalef.com/news/library-of-congress-census-punch-cards",
+        "canonical": true,
+        "htmlNoIndex": false,
+        "http": 200,
+        "inNews": true,
+        "inRecent": true,
+        "in48hours": true,
+        "publishedIsrael": "2026-12-13T02:28:32+02:00",
+        "recentDateMatches": true
+      },
+      {
+        "url": "https://kitaalef.com/news/library-of-congress-economics-newspaper-ad",
+        "canonical": true,
+        "htmlNoIndex": false,
+        "http": 200,
+        "inNews": true,
+        "inRecent": false,
+        "in48hours": false,
+        "publishedIsrael": "2026-12-11T16:00:02+02:00"
+      },
+      {
+        "url": "https://kitaalef.com/news/library-of-congress-primary-source-module",
+        "canonical": true,
+        "htmlNoIndex": false,
+        "http": 200,
+        "inNews": true,
+        "inRecent": false,
+        "in48hours": false,
+        "publishedIsrael": "2026-12-04T06:30:05+02:00"
+      },
+      {
+        "url": "https://kitaalef.com/news/skywatch-2026-12-13",
+        "canonical": true,
+        "htmlNoIndex": false,
+        "http": 200,
+        "inNews": true,
+        "inRecent": false,
+        "in48hours": false,
+        "publishedIsrael": "2026-12-03T17:19:37+02:00"
+      }
+    ],
+    "feedCountsLastSevenCompleteIsraelDays": {
+      "2026-12-13": 1,
+      "2026-12-12": 0,
+      "2026-12-11": 1,
+      "2026-12-10": 0,
+      "2026-12-09": 0,
+      "2026-12-08": 0,
+      "2026-12-07": 0
+    },
+    "curriculumReviewPairs": 2287
+  },
+  "status": "awaiting deployment",
+  "base": "cd8bdfa38bf4080588749232b4983d5606a0ee29",
+  "commit": "f5078d93d25c6ea9b961ff4eed6b6abd16f4de38",
+  "pr": "https://github.com/oraskdev/eshkol/pull/518",
+  "ci": {
+    "baseRefName": "kitaalef-v2-handoff",
+    "headRefOid": "f5078d93d25c6ea9b961ff4eed6b6abd16f4de38",
+    "mergeable": "MERGEABLE",
+    "state": "OPEN",
+    "statusCheckRollup": [
+      {
+        "__typename": "CheckRun",
+        "completedAt": "2026-12-14T06:02:01Z",
+        "conclusion": "SUCCESS",
+        "detailsUrl": "https://github.com/oraskdev/eshkol/actions/runs/49222125327/job/151425946196",
+        "name": "chromium",
+        "startedAt": "2026-12-14T05:48:02Z",
+        "status": "COMPLETED",
+        "workflowName": "Public browsing and installed PWA"
+      }
+    ]
+  },
+  "handoff": "2130e8e3944345c38b0b34272c76590abdcbfe32",
+  "live": {
+    "time": "2026-12-14T06:02:58.836243+00:00",
+    "public": {
+      "/learn/cube-edge-doubling": {
+        "status": 200,
+        "selfCanonical": true,
+        "practiceHints": 0,
+        "noindex": false,
+        "inLearningSitemap": true
+      },
+      "/learn/cylinder-label-lateral-area": {
+        "status": 200,
+        "selfCanonical": true,
+        "practiceHints": 0,
+        "noindex": false,
+        "inLearningSitemap": true
+      },
+      "/learn/ring-area-annulus": {
+        "status": 200,
+        "selfCanonical": true,
+        "practiceHints": 0,
+        "noindex": false,
+        "inLearningSitemap": true
+      },
+      "/learn/distance-two-points-pythagoras": {
+        "status": 200,
+        "selfCanonical": true,
+        "practiceHints": 0,
+        "noindex": false,
+        "inLearningSitemap": true
+      }
+    },
+    "guest": {
+      "/admin/analytics/search": {
+        "status": 307,
+        "robots": "noindex, nofollow, noarchive",
+        "cache": "private, no-store, max-age=0"
+      },
+      "/admin/growth": {
+        "status": 307,
+        "robots": "noindex, nofollow, noarchive",
+        "cache": "private, no-store, max-age=0"
+      },
+      "/admin/growth/export": {
+        "status": 307,
+        "robots": "noindex, nofollow, noarchive",
+        "cache": "private, no-store, max-age=0"
+      },
+      "/admin/growth/operations": {
+        "status": 307,
+        "robots": "noindex, nofollow, noarchive",
+        "cache": "private, no-store, max-age=0"
+      },
+      "/admin/growth/accounts/export": {
+        "status": 307,
+        "robots": "noindex, nofollow, noarchive",
+        "cache": "private, no-store, max-age=0"
+      }
+    },
+    "asOf": "2026-12-14T06:02:59.757Z",
+    "release": "63c26ee93e4a2a3fd12abeda298bddc5e61b3f3c",
+    "acceptanceCounts": {
+      "guides": 2238,
+      "lessons": 2030,
+      "worksheets": 5624,
+      "workedExercises": 2989,
+      "detailedExplanations": 1025,
+      "calendarAndInstitutionPages": 300,
+      "games": 31,
+      "toolsAndGames": 301,
+      "calendarPages": 300,
+      "institutions": 56,
+      "healthyNewsSources": 102,
+      "publicPagesExcludingNews": 10512,
+      "reviewedIntents": 824,
+      "reviewedPhrases": 4739
+    },
+    "distinctPublicCanonicals": 11055
+  },
+  "existingLivePrints": {
+    "release": "63c26ee93e4a2a3fd12abeda298bddc5e61b3f3c",
+    "at": "2026-12-14T05:41:36.046799+00:00",
+    "checks": [
+      {
+        "slug": "cube-edge-doubling",
+        "pages": 2,
+        "qrMatched": 2,
+        "watermarks": 2,
+        "originalHash": "6ec684e1ec13e6afc83a44a32fb10d5a84709f480634dab8ee09a9a290000479",
+        "previewHash": "c79c5a4eb81f473ea60865269cbe3f495b1bde681863066cd221fe836cee63d8",
+        "firstPageMeanDiff": 0.645,
+        "owner": 200,
+        "anonymous": 401,
+        "other": 403
+      },
+      {
+        "slug": "cylinder-label-lateral-area",
+        "pages": 2,
+        "qrMatched": 2,
+        "watermarks": 2,
+        "originalHash": "d0a29d2f50887a145439fc85b59f390fe4bf4dbfe8544cf2bb30b820bcf32ecb",
+        "previewHash": "ab15751817cf610a1a99151451d4e243cfd3e01f4290342cc923ff608f7bde7d",
+        "firstPageMeanDiff": 1.564,
+        "owner": 200,
+        "anonymous": 401,
+        "other": 403
+      },
+      {
+        "slug": "ring-area-annulus",
+        "pages": 2,
+        "qrMatched": 2,
+        "watermarks": 2,
+        "originalHash": "35eac8075d624ba34a69669e6efc28f1cc7a249f2a38b1f81e59b4bc95526a7f",
+        "previewHash": "cd8a8ad28dbb9a9b3173f9a3ddbb053c8c00962e3f793e703ed51a4d08263e89",
+        "firstPageMeanDiff": 1.2,
+        "owner": 200,
+        "anonymous": 401,
+        "other": 403
+      },
+      {
+        "slug": "distance-two-points-pythagoras",
+        "pages": 2,
+        "qrMatched": 2,
+        "watermarks": 2,
+        "originalHash": "b108028e4fec8550599251d854edfdb6bb65bdb05a84341a51bc8ab60901ac89",
+        "previewHash": "988fd01630809d100fee800e5ac707d47bbd5f1a47229cfed0497cd8b5db9bbb",
+        "firstPageMeanDiff": 0.666,
+        "owner": 200,
+        "anonymous": 401,
+        "other": 403
+      }
+    ]
+  },
+  "deployment": {
+    "id": "dep-dcfbmq0u01pc73b65se0",
+    "sha": "464d5ae3736064fc58177429fe6768ddf4e1ad35",
+    "at": "2026-12-13T15:36:09.410289732Z",
+    "status": "build_failed",
+    "message": "==> Build canceled: your workspace has run out of build pipeline minutes for the current billing period."
+  },
+  "sitemaps": [
+    {
+      "url": "https://kitaalef.com/sitemap.xml",
+      "result": "pass"
+    },
+    {
+      "url": "https://kitaalef.com/sitemaps/site.xml",
+      "entries": 25,
+      "result": "pass"
+    },
+    {
+      "url": "https://kitaalef.com/sitemaps/learning.xml",
+      "entries": 2031,
+      "result": "pass"
+    },
+    {
+      "url": "https://kitaalef.com/sitemaps/worksheets.xml",
+      "entries": 5728,
+      "result": "pass"
+    },
+    {
+      "url": "https://kitaalef.com/sitemaps/kindergarten.xml",
+      "entries": 402,
+      "result": "pass"
+    },
+    {
+      "url": "https://kitaalef.com/sitemaps/teachers.xml",
+      "entries": 7,
+      "result": "pass"
+    },
+    {
+      "url": "https://kitaalef.com/sitemaps/parents.xml",
+      "entries": 1,
+      "result": "pass"
+    },
+    {
+      "url": "https://kitaalef.com/sitemaps/students.xml",
+      "entries": 1,
+      "result": "pass"
+    },
+    {
+      "url": "https://kitaalef.com/sitemaps/exams.xml",
+      "entries": 2,
+      "result": "pass"
+    },
+    {
+      "url": "https://kitaalef.com/sitemaps/games.xml",
+      "entries": 32,
+      "result": "pass"
+    },
+    {
+      "url": "https://kitaalef.com/sitemaps/tools.xml",
+      "entries": 272,
+      "result": "pass"
+    },
+    {
+      "url": "https://kitaalef.com/sitemaps/calendar.xml",
+      "entries": 301,
+      "result": "pass"
+    },
+    {
+      "url": "https://kitaalef.com/sitemaps/magazine.xml",
+      "entries": 2249,
+      "result": "pass"
+    },
+    {
+      "url": "https://kitaalef.com/sitemaps/news.xml",
+      "entries": 4,
+      "result": "pass"
+    },
+    {
+      "url": "https://kitaalef.com/sitemaps/recent-news.xml",
+      "entries": 1,
+      "result": "pass"
+    },
+    {
+      "url": "https://kitaalef.com/sitemaps/languages.xml",
+      "entries": 6,
+      "result": "pass"
+    }
+  ],
+  "indexingConfirmed": false,
+  "publicRssDatesIsrael": [
+    "2026-12-13",
+    "2026-12-11",
+    "2026-12-04",
+    "2026-12-03"
+  ],
+  "worksheetCoverage": {
+    "uniqueWorksheets": 5624,
+    "passed": 1244,
+    "total": 2548,
+    "allLevelUnionsChecked": 637,
+    "allLevelUnionsAtMinimum": 335
+  },
+  "pending": {
+    "checkedLibrary": [
+      {
+        "path": "/learn/clock-midnight",
+        "questions": 12,
+        "hints": 0,
+        "canonical": true
+      },
+      {
+        "path": "/learn/fraction-benchmark",
+        "questions": 12,
+        "hints": 0,
+        "canonical": true
+      },
+      {
+        "path": "/learn/rectangle-fixed-perimeter",
+        "questions": 12,
+        "hints": 0,
+        "canonical": true
+      },
+      {
+        "path": "/learn/decimal-comparison",
+        "questions": 12,
+        "hints": 0,
+        "canonical": true
+      },
+      {
+        "path": "/learn/fair-division-remainders",
+        "questions": 12,
+        "hints": 0,
+        "canonical": true
+      },
+      {
+        "path": "/learn/coordinate-reflection",
+        "questions": 12,
+        "hints": 12,
+        "canonical": true
+      },
+      {
+        "path": "/learn/cooling-intervals",
+        "questions": 12,
+        "hints": 12,
+        "canonical": true
+      },
+      {
+        "path": "/learn/order-of-discounts",
+        "questions": 12,
+        "hints": 12,
+        "canonical": true
+      },
+      {
+        "path": "/learn/hourglass-events",
+        "questions": 12,
+        "hints": 0,
+        "canonical": true
+      },
+      {
+        "path": "/learn/rhythm-phase",
+        "questions": 12,
+        "hints": 12,
+        "canonical": true
+      },
+      {
+        "path": "/learn/offset-ruler-length",
+        "questions": 12,
+        "hints": 0,
+        "canonical": true
+      },
+      {
+        "path": "/learn/ean-thirteen-check-digit",
+        "questions": 12,
+        "hints": 12,
+        "canonical": true
+      },
+      {
+        "path": "/learn/grade-one-repeat-a-length-unit",
+        "questions": 12,
+        "hints": 0,
+        "canonical": true
+      },
+      {
+        "path": "/learn/reduced-ratio",
+        "questions": 12,
+        "hints": 0,
+        "canonical": true
+      },
+      {
+        "path": "/learn/population-merge",
+        "questions": 12,
+        "hints": 0,
+        "canonical": true
+      },
+      {
+        "path": "/learn/cumulative-bands",
+        "questions": 12,
+        "hints": 0,
+        "canonical": true
+      },
+      {
+        "path": "/learn/aspect-fit",
+        "questions": 12,
+        "hints": 0,
+        "canonical": true
+      },
+      {
+        "path": "/learn/first-number-notebook",
+        "questions": 12,
+        "hints": 12,
+        "canonical": true
+      },
+      {
+        "path": "/learn/two-digit-strategies",
+        "questions": 12,
+        "hints": 12,
+        "canonical": true
+      },
+      {
+        "path": "/learn/groups-and-products",
+        "questions": 12,
+        "hints": 12,
+        "canonical": true
+      },
+      {
+        "path": "/learn/fraction-units-and-wholes",
+        "questions": 12,
+        "hints": 12,
+        "canonical": true
+      },
+      {
+        "path": "/learn/decimal-place-workshop",
+        "questions": 12,
+        "hints": 0,
+        "canonical": true
+      },
+      {
+        "path": "/learn/ratio-and-reference-whole",
+        "questions": 12,
+        "hints": 12,
+        "canonical": true
+      },
+      {
+        "path": "/learn/mass-without-container",
+        "questions": 12,
+        "hints": 0,
+        "canonical": true
+      },
+      {
+        "path": "/learn/paper-stack-thickness",
+        "questions": 4,
+        "hints": 0,
+        "canonical": true
+      },
+      {
+        "path": "/learn/graduated-jug-intervals",
+        "questions": 12,
+        "hints": 0,
+        "canonical": true
+      },
+      {
+        "path": "/learn/floating-solid-with-sinker",
+        "questions": 4,
+        "hints": 0,
+        "canonical": true
+      },
+      {
+        "path": "/learn/floating-boat-payload",
+        "questions": 4,
+        "hints": 0,
+        "canonical": true
+      },
+      {
+        "path": "/learn/percent-up-then-down",
+        "questions": 12,
+        "hints": 12,
+        "canonical": true
+      },
+      {
+        "path": "/learn/pythagoras-ladder-wall",
+        "questions": 12,
+        "hints": 12,
+        "canonical": true
+      },
+      {
+        "path": "/learn/cube-edge-doubling",
+        "questions": 12,
+        "hints": 12,
+        "canonical": true
+      },
+      {
+        "path": "/learn/count-on-from-bigger-addend",
+        "questions": 12,
+        "hints": 12,
+        "canonical": true
+      },
+      {
+        "path": "/learn/similar-triangles-shadow-height",
+        "questions": 12,
+        "hints": 12,
+        "canonical": true
+      },
+      {
+        "path": "/learn/prime-factor-tree",
+        "questions": 12,
+        "hints": 0,
+        "canonical": true
+      },
+      {
+        "path": "/learn/rounding-estimate-sum",
+        "questions": 12,
+        "hints": 0,
+        "canonical": true
+      },
+      {
+        "path": "/learn/scientific-notation-powers-ten",
+        "questions": 12,
+        "hints": 12,
+        "canonical": true
+      },
+      {
+        "path": "/learn/circle-area-radius",
+        "questions": 12,
+        "hints": 12,
+        "canonical": true
+      },
+      {
+        "path": "/learn/polygon-interior-angle-sum",
+        "questions": 12,
+        "hints": 12,
+        "canonical": true
+      },
+      {
+        "path": "/learn/clock-hour-half-hour",
+        "questions": 12,
+        "hints": 0,
+        "canonical": true
+      },
+      {
+        "path": "/learn/israeli-coins-make-amount",
+        "questions": 12,
+        "hints": 12,
+        "canonical": true
+      },
+      {
+        "path": "/learn/long-division-with-remainder",
+        "questions": 12,
+        "hints": 0,
+        "canonical": true
+      },
+      {
+        "path": "/learn/equivalent-fractions-number-line",
+        "questions": 12,
+        "hints": 0,
+        "canonical": true
+      },
+      {
+        "path": "/learn/add-fractions-unlike-denominators",
+        "questions": 12,
+        "hints": 0,
+        "canonical": true
+      },
+      {
+        "path": "/learn/decimal-times-ten-hundred-thousand",
+        "questions": 12,
+        "hints": 0,
+        "canonical": true
+      },
+      {
+        "path": "/learn/sieve-primes-to-fifty",
+        "questions": 12,
+        "hints": 0,
+        "canonical": true
+      },
+      {
+        "path": "/learn/mixed-number-improper-fraction",
+        "questions": 12,
+        "hints": 0,
+        "canonical": true
+      },
+      {
+        "path": "/learn/linear-equation-with-brackets",
+        "questions": 12,
+        "hints": 12,
+        "canonical": true
+      },
+      {
+        "path": "/learn/reverse-percentage-original-price",
+        "questions": 12,
+        "hints": 0,
+        "canonical": true
+      },
+      {
+        "path": "/learn/unit-price-best-buy",
+        "questions": 12,
+        "hints": 0,
+        "canonical": true
+      },
+      {
+        "path": "/learn/inverse-proportion-pumps-hours",
+        "questions": 12,
+        "hints": 12,
+        "canonical": true
+      },
+      {
+        "path": "/learn/mean-from-frequency-table",
+        "questions": 12,
+        "hints": 0,
+        "canonical": true
+      },
+      {
+        "path": "/learn/bubble-sort-comparisons-count",
+        "questions": 12,
+        "hints": 0,
+        "canonical": true
+      },
+      {
+        "path": "/learn/greater-less-signs-crocodile",
+        "questions": 12,
+        "hints": 12,
+        "canonical": true
+      },
+      {
+        "path": "/learn/take-away-subtraction-story",
+        "questions": 12,
+        "hints": 12,
+        "canonical": true
+      },
+      {
+        "path": "/learn/fraction-of-a-set-counters",
+        "questions": 12,
+        "hints": 0,
+        "canonical": true
+      },
+      {
+        "path": "/learn/clock-five-minute-steps",
+        "questions": 12,
+        "hints": 0,
+        "canonical": true
+      },
+      {
+        "path": "/learn/negative-base-square-order",
+        "questions": 12,
+        "hints": 12,
+        "canonical": true
+      },
+      {
+        "path": "/learn/distance-two-points-pythagoras",
+        "questions": 12,
+        "hints": 12,
+        "canonical": true
+      },
+      {
+        "path": "/learn/ring-area-annulus",
+        "questions": 12,
+        "hints": 12,
+        "canonical": true
+      },
+      {
+        "path": "/learn/cylinder-label-lateral-area",
+        "questions": 12,
+        "hints": 12,
+        "canonical": true
+      },
+      {
+        "path": "/learn/scientific-notation-multiply",
+        "questions": 12,
+        "hints": 12,
+        "canonical": true
+      },
+      {
+        "path": "/learn/pocket-money-savings-goal",
+        "questions": 12,
+        "hints": 0,
+        "canonical": true
+      },
+      {
+        "path": "/learn/needs-versus-wants",
+        "questions": 12,
+        "hints": 0,
+        "canonical": true
+      },
+      {
+        "path": "/learn/selection-sort-swaps",
+        "questions": 12,
+        "hints": 0,
+        "canonical": true
+      },
+      {
+        "path": "/learn/halve-tens-and-ones-separately",
+        "questions": 12,
+        "hints": 12,
+        "canonical": true
+      },
+      {
+        "path": "/learn/hundreds-regroup-as-tens",
+        "questions": 12,
+        "hints": 12,
+        "canonical": true
+      },
+      {
+        "path": "/learn/pixel-density-print-size",
+        "questions": 12,
+        "hints": 0,
+        "canonical": true
+      },
+      {
+        "path": "/learn/lossy-vs-lossless-files",
+        "questions": 12,
+        "hints": 0,
+        "canonical": true
+      },
+      {
+        "path": "/learn/decimal-to-binary",
+        "questions": 12,
+        "hints": 0,
+        "canonical": true
+      },
+      {
+        "path": "/learn/binary-add-carry",
+        "questions": 12,
+        "hints": 0,
+        "canonical": true
+      },
+      {
+        "path": "/learn/double-one-halve-other",
+        "questions": 12,
+        "hints": 12,
+        "canonical": true
+      },
+      {
+        "path": "/learn/whole-from-unit-fraction",
+        "questions": 12,
+        "hints": 0,
+        "canonical": true
+      },
+      {
+        "path": "/learn/same-numerator-compare",
+        "questions": 12,
+        "hints": 12,
+        "canonical": true
+      },
+      {
+        "path": "/learn/picture-frame-area-subtract",
+        "questions": 12,
+        "hints": 0,
+        "canonical": true
+      },
+      {
+        "path": "/learn/median-from-frequency-table",
+        "questions": 12,
+        "hints": 0,
+        "canonical": true
+      },
+      {
+        "path": "/learn/gamblers-fallacy-coin-streak",
+        "questions": 12,
+        "hints": 12,
+        "canonical": true
+      },
+      {
+        "path": "/learn/simple-random-sample-lottery",
+        "questions": 12,
+        "hints": 0,
+        "canonical": true
+      },
+      {
+        "path": "/learn/grade-one-shapes-on-the-paper-table",
+        "questions": 12,
+        "hints": 12,
+        "canonical": true
+      },
+      {
+        "path": "/learn/grade-two-rectangle-rows-and-shares",
+        "questions": 12,
+        "hints": 12,
+        "canonical": true
+      },
+      {
+        "path": "/learn/grade-three-balance-a-parcel",
+        "questions": 12,
+        "hints": 0,
+        "canonical": true
+      },
+      {
+        "path": "/learn/grade-three-water-deliveries",
+        "questions": 12,
+        "hints": 0,
+        "canonical": true
+      },
+      {
+        "path": "/learn/grade-three-mosaic-area",
+        "questions": 12,
+        "hints": 0,
+        "canonical": true
+      },
+      {
+        "path": "/learn/grade-three-divide-a-floor",
+        "questions": 12,
+        "hints": 0,
+        "canonical": true
+      },
+      {
+        "path": "/learn/grade-three-ribbon-perimeter",
+        "questions": 12,
+        "hints": 0,
+        "canonical": true
+      },
+      {
+        "path": "/learn/grade-three-missing-side",
+        "questions": 12,
+        "hints": 0,
+        "canonical": true
+      },
+      {
+        "path": "/learn/grade-three-picture-graph-key",
+        "questions": 12,
+        "hints": 0,
+        "canonical": true
+      },
+      {
+        "path": "/learn/grade-three-scaled-bar-comparison",
+        "questions": 12,
+        "hints": 0,
+        "canonical": true
+      },
+      {
+        "path": "/learn/set-union-unique-visitors",
+        "questions": 12,
+        "hints": 0,
+        "canonical": true
+      },
+      {
+        "path": "/learn/set-union-probability",
+        "questions": 12,
+        "hints": 0,
+        "canonical": true
+      },
+      {
+        "path": "/learn/two-way-table-denominator",
+        "questions": 12,
+        "hints": 0,
+        "canonical": true
+      },
+      {
+        "path": "/learn/table-event-independence",
+        "questions": 12,
+        "hints": 0,
+        "canonical": true
+      },
+      {
+        "path": "/learn/percent-error-reference",
+        "questions": 12,
+        "hints": 0,
+        "canonical": true
+      },
+      {
+        "path": "/learn/uptime-percent",
+        "questions": 12,
+        "hints": 0,
+        "canonical": true
+      },
+      {
+        "path": "/learn/sample-count-projection",
+        "questions": 12,
+        "hints": 0,
+        "canonical": true
+      },
+      {
+        "path": "/learn/repeated-sample-range",
+        "questions": 12,
+        "hints": 0,
+        "canonical": true
+      },
+      {
+        "path": "/learn/mean-absolute-distance",
+        "questions": 12,
+        "hints": 0,
+        "canonical": true
+      },
+      {
+        "path": "/learn/compare-means-by-spread",
+        "questions": 12,
+        "hints": 0,
+        "canonical": true
+      }
+    ],
+    "scaleChecks": [
+      {
+        "width": 320,
+        "path": "/learn/cube-edge-doubling",
+        "violations": [],
+        "answers": [
+          8,
+          64,
+          216,
+          512
+        ],
+        "noOverflow": true,
+        "keyboard": true
+      },
+      {
+        "width": 390,
+        "path": "/learn/cube-edge-doubling",
+        "violations": [],
+        "answers": [
+          8,
+          64,
+          216,
+          512
+        ],
+        "noOverflow": true,
+        "keyboard": true
+      },
+      {
+        "width": 430,
+        "path": "/learn/cube-edge-doubling",
+        "violations": [],
+        "answers": [
+          8,
+          64,
+          216,
+          512
+        ],
+        "noOverflow": true,
+        "keyboard": true
+      },
+      {
+        "width": 768,
+        "path": "/learn/cube-edge-doubling",
+        "violations": [],
+        "answers": [
+          8,
+          64,
+          216,
+          512
+        ],
+        "noOverflow": true,
+        "keyboard": true
+      },
+      {
+        "width": 1440,
+        "path": "/learn/cube-edge-doubling",
+        "violations": [],
+        "answers": [
+          8,
+          64,
+          216,
+          512
+        ],
+        "noOverflow": true,
+        "keyboard": true
+      },
+      {
+        "width": 320,
+        "path": "/learn/cylinder-label-lateral-area",
+        "violations": [],
+        "answers": [
+          32,
+          128,
+          288,
+          512
+        ],
+        "noOverflow": true,
+        "keyboard": true
+      },
+      {
+        "width": 390,
+        "path": "/learn/cylinder-label-lateral-area",
+        "violations": [],
+        "answers": [
+          32,
+          128,
+          288,
+          512
+        ],
+        "noOverflow": true,
+        "keyboard": true
+      },
+      {
+        "width": 430,
+        "path": "/learn/cylinder-label-lateral-area",
+        "violations": [],
+        "answers": [
+          32,
+          128,
+          288,
+          512
+        ],
+        "noOverflow": true,
+        "keyboard": true
+      },
+      {
+        "width": 768,
+        "path": "/learn/cylinder-label-lateral-area",
+        "violations": [],
+        "answers": [
+          32,
+          128,
+          288,
+          512
+        ],
+        "noOverflow": true,
+        "keyboard": true
+      },
+      {
+        "width": 1440,
+        "path": "/learn/cylinder-label-lateral-area",
+        "violations": [],
+        "answers": [
+          32,
+          128,
+          288,
+          512
+        ],
+        "noOverflow": true,
+        "keyboard": true
+      },
+      {
+        "width": 320,
+        "path": "/learn/ring-area-annulus",
+        "violations": [],
+        "answers": [
+          5,
+          20,
+          45,
+          80
+        ],
+        "noOverflow": true,
+        "keyboard": true
+      },
+      {
+        "width": 390,
+        "path": "/learn/ring-area-annulus",
+        "violations": [],
+        "answers": [
+          5,
+          20,
+          45,
+          80
+        ],
+        "noOverflow": true,
+        "keyboard": true
+      },
+      {
+        "width": 430,
+        "path": "/learn/ring-area-annulus",
+        "violations": [],
+        "answers": [
+          5,
+          20,
+          45,
+          80
+        ],
+        "noOverflow": true,
+        "keyboard": true
+      },
+      {
+        "width": 768,
+        "path": "/learn/ring-area-annulus",
+        "violations": [],
+        "answers": [
+          5,
+          20,
+          45,
+          80
+        ],
+        "noOverflow": true,
+        "keyboard": true
+      },
+      {
+        "width": 1440,
+        "path": "/learn/ring-area-annulus",
+        "violations": [],
+        "answers": [
+          5,
+          20,
+          45,
+          80
+        ],
+        "noOverflow": true,
+        "keyboard": true
+      },
+      {
+        "width": 320,
+        "path": "/learn/distance-two-points-pythagoras",
+        "violations": [],
+        "answers": [
+          5,
+          10,
+          15,
+          20
+        ],
+        "noOverflow": true,
+        "keyboard": true
+      },
+      {
+        "width": 390,
+        "path": "/learn/distance-two-points-pythagoras",
+        "violations": [],
+        "answers": [
+          5,
+          10,
+          15,
+          20
+        ],
+        "noOverflow": true,
+        "keyboard": true
+      },
+      {
+        "width": 430,
+        "path": "/learn/distance-two-points-pythagoras",
+        "violations": [],
+        "answers": [
+          5,
+          10,
+          15,
+          20
+        ],
+        "noOverflow": true,
+        "keyboard": true
+      },
+      {
+        "width": 768,
+        "path": "/learn/distance-two-points-pythagoras",
+        "violations": [],
+        "answers": [
+          5,
+          10,
+          15,
+          20
+        ],
+        "noOverflow": true,
+        "keyboard": true
+      },
+      {
+        "width": 1440,
+        "path": "/learn/distance-two-points-pythagoras",
+        "violations": [],
+        "answers": [
+          5,
+          10,
+          15,
+          20
+        ],
+        "noOverflow": true,
+        "keyboard": true
+      }
+    ],
+    "acceptedNewOnProduction": 0,
+    "source": "https://www.gov.uk/government/publications/national-curriculum-in-england-mathematics-programmes-of-study/national-curriculum-in-england-mathematics-programmes-of-study#key-stage-3",
+    "sourceSha256": "23aa6e28b1b2597225c96ee5bf46b6742165d2481931d655182d8fdccc6ad707",
+    "independentCalculations": 48,
+    "isolatedJobCheck": "Isolated two cycles identical, daily and weekly closed reports, one preview error threshold alert",
+    "testsPassed": 1417,
+    "typecheck": "pass",
+    "productionBuild": "pass",
+    "printChecks": [
+      {
+        "slug": "cube-edge-doubling",
+        "checkedTasks": 12,
+        "pages": 8,
+        "qrMatched": 8,
+        "watermarks": 8,
+        "originalHash": "db442a7c750546a626c7c7fe335963c9d1614090449c8bb280a3e4bc1e7b9c84",
+        "previewHash": "3aa52f1044158ca14f5a1ddc72d1e753ce8829043292f665bbc69f406bdabfcd",
+        "firstPageMeanDiff": 0.615
+      },
+      {
+        "slug": "cylinder-label-lateral-area",
+        "checkedTasks": 12,
+        "pages": 8,
+        "qrMatched": 8,
+        "watermarks": 8,
+        "originalHash": "e5de796ad217b65f44fe7c87e8477d4c5ab315e9f31274a2db9cbea02472df5e",
+        "previewHash": "9355567c1bc51cb4ae025e58c7b950a2bbdff96b5db6d61f7c4b194d582c9af4",
+        "firstPageMeanDiff": 0.761
+      },
+      {
+        "slug": "ring-area-annulus",
+        "checkedTasks": 12,
+        "pages": 8,
+        "qrMatched": 8,
+        "watermarks": 8,
+        "originalHash": "6d24e5ad2303f17d1372c43cab41b014afb79e39e094d81bccc9b1a9c03389b7",
+        "previewHash": "74708e81917330f917f8edc5a0a700a66a212513a6cd1ff1b239c5096630309c",
+        "firstPageMeanDiff": 0.668
+      },
+      {
+        "slug": "distance-two-points-pythagoras",
+        "checkedTasks": 12,
+        "pages": 8,
+        "qrMatched": 8,
+        "watermarks": 8,
+        "originalHash": "68eba3b5884dde0e353959b89a5efafba8bbded1f293600d97ef26c46453f2f3",
+        "previewHash": "fb221ee8f6b38b729ef98ed3a1cb2d35ec724e07ce3905ec5180f077d3dcb485",
+        "firstPageMeanDiff": 0.642
+      }
+    ],
+    "fileAccess": [
+      {
+        "slug": "cube-edge-doubling",
+        "guest": 401,
+        "other": 403,
+        "owner": 200
+      },
+      {
+        "slug": "cylinder-label-lateral-area",
+        "guest": 401,
+        "other": 403,
+        "owner": 200
+      },
+      {
+        "slug": "ring-area-annulus",
+        "guest": 401,
+        "other": 403,
+        "owner": 200
+      },
+      {
+        "slug": "distance-two-points-pythagoras",
+        "guest": 401,
+        "other": 403,
+        "owner": 200
+      }
+    ],
+    "publicJourneys": [
+      {
+        "jump": true,
+        "path": "/learn/cube-edge-doubling",
+        "width": 320,
+        "violations": [],
+        "hints": 12,
+        "noOverflow": true,
+        "rtl": true
+      },
+      {
+        "jump": true,
+        "path": "/learn/cube-edge-doubling",
+        "width": 390,
+        "violations": [],
+        "hints": 12,
+        "noOverflow": true,
+        "rtl": true
+      },
+      {
+        "jump": true,
+        "path": "/learn/cube-edge-doubling",
+        "width": 430,
+        "violations": [],
+        "hints": 12,
+        "noOverflow": true,
+        "rtl": true
+      },
+      {
+        "jump": true,
+        "path": "/learn/cube-edge-doubling",
+        "width": 768,
+        "violations": [],
+        "hints": 12,
+        "noOverflow": true,
+        "rtl": true
+      },
+      {
+        "jump": true,
+        "path": "/learn/cube-edge-doubling",
+        "width": 1440,
+        "violations": [],
+        "hints": 12,
+        "noOverflow": true,
+        "rtl": true
+      },
+      {
+        "jump": true,
+        "path": "/learn/cylinder-label-lateral-area",
+        "width": 320,
+        "violations": [],
+        "hints": 12,
+        "noOverflow": true,
+        "rtl": true
+      },
+      {
+        "jump": true,
+        "path": "/learn/cylinder-label-lateral-area",
+        "width": 390,
+        "violations": [],
+        "hints": 12,
+        "noOverflow": true,
+        "rtl": true
+      },
+      {
+        "jump": true,
+        "path": "/learn/cylinder-label-lateral-area",
+        "width": 430,
+        "violations": [],
+        "hints": 12,
+        "noOverflow": true,
+        "rtl": true
+      },
+      {
+        "jump": true,
+        "path": "/learn/cylinder-label-lateral-area",
+        "width": 768,
+        "violations": [],
+        "hints": 12,
+        "noOverflow": true,
+        "rtl": true
+      },
+      {
+        "jump": true,
+        "path": "/learn/cylinder-label-lateral-area",
+        "width": 1440,
+        "violations": [],
+        "hints": 12,
+        "noOverflow": true,
+        "rtl": true
+      },
+      {
+        "jump": true,
+        "path": "/learn/ring-area-annulus",
+        "width": 320,
+        "violations": [],
+        "hints": 12,
+        "noOverflow": true,
+        "rtl": true
+      },
+      {
+        "jump": true,
+        "path": "/learn/ring-area-annulus",
+        "width": 390,
+        "violations": [],
+        "hints": 12,
+        "noOverflow": true,
+        "rtl": true
+      },
+      {
+        "jump": true,
+        "path": "/learn/ring-area-annulus",
+        "width": 430,
+        "violations": [],
+        "hints": 12,
+        "noOverflow": true,
+        "rtl": true
+      },
+      {
+        "jump": true,
+        "path": "/learn/ring-area-annulus",
+        "width": 768,
+        "violations": [],
+        "hints": 12,
+        "noOverflow": true,
+        "rtl": true
+      },
+      {
+        "jump": true,
+        "path": "/learn/ring-area-annulus",
+        "width": 1440,
+        "violations": [],
+        "hints": 12,
+        "noOverflow": true,
+        "rtl": true
+      },
+      {
+        "jump": true,
+        "path": "/learn/distance-two-points-pythagoras",
+        "width": 320,
+        "violations": [],
+        "hints": 12,
+        "noOverflow": true,
+        "rtl": true
+      },
+      {
+        "jump": true,
+        "path": "/learn/distance-two-points-pythagoras",
+        "width": 390,
+        "violations": [],
+        "hints": 12,
+        "noOverflow": true,
+        "rtl": true
+      },
+      {
+        "jump": true,
+        "path": "/learn/distance-two-points-pythagoras",
+        "width": 430,
+        "violations": [],
+        "hints": 12,
+        "noOverflow": true,
+        "rtl": true
+      },
+      {
+        "jump": true,
+        "path": "/learn/distance-two-points-pythagoras",
+        "width": 768,
+        "violations": [],
+        "hints": 12,
+        "noOverflow": true,
+        "rtl": true
+      },
+      {
+        "jump": true,
+        "path": "/learn/distance-two-points-pythagoras",
+        "width": 1440,
+        "violations": [],
+        "hints": 12,
+        "noOverflow": true,
+        "rtl": true
+      }
+    ],
+    "localRoles": {
+      "guest": {
+        "page": 307,
+        "csv": 307,
+        "cache": "private, no-store, max-age=0",
+        "csvCache": "private, no-store, max-age=0",
+        "robots": "noindex, nofollow, noarchive",
+        "ga": false,
+        "search": 307,
+        "providerUnavailable": false
+      },
+      "admin": {
+        "page": 404,
+        "csv": 403,
+        "cache": "private, no-store, max-age=0",
+        "csvCache": "private, no-store, max-age=0",
+        "robots": "noindex, nofollow, noarchive",
+        "ga": false,
+        "search": 200,
+        "providerUnavailable": false
+      },
+      "national": {
+        "page": 200,
+        "csv": 200,
+        "cache": "private, no-store, max-age=0",
+        "csvCache": "private, no-store, max-age=0",
+        "robots": "noindex, nofollow, noarchive",
+        "ga": true,
+        "search": 200,
+        "providerUnavailable": true,
+        "bingUnconfigured": true,
+        "historyTest": {
+          "complete": 2,
+          "partial": 1,
+          "openAlert": 1,
+          "invalidAlert": 1,
+          "rawExposed": false,
+          "widths": [
+            320,
+            390,
+            430,
+            768,
+            1440
+          ]
+        },
+        "evidenceFixture": {
+          "held": 5,
+          "publicationDate": 2,
+          "feedItem": 1,
+          "legacy": 1,
+          "other": 1,
+          "rawTextExposed": false
+        },
+        "newsFixture": {
+          "count": 2,
+          "totalDaysMet": 2,
+          "shortfall": 37,
+          "widths": [
+            320,
+            390,
+            430,
+            768,
+            1440
+          ]
+        }
+      }
+    },
+    "simulatedProviderChecks": [
+      "guest no fixture data",
+      "admin no fixture data",
+      "Bing matched 5/100; one incomplete, one conflict, no credential",
+      "paired views cancel, small counts hidden",
+      "GA4 and Bing compared 320",
+      "GA4 and Bing compared 390",
+      "GA4 and Bing compared 430",
+      "GA4 and Bing compared 768",
+      "GA4 and Bing compared 1440",
+      "national missing rank and missing current page suppressed",
+      "paired page CTR, scoped accessibility passed 320",
+      "320 CTR change, missing rank, overflow 0",
+      "paired page CTR, scoped accessibility passed 390",
+      "390 CTR change, missing rank, overflow 0",
+      "paired page CTR, scoped accessibility passed 430",
+      "430 CTR change, missing rank, overflow 0",
+      "paired page CTR, scoped accessibility passed 768",
+      "768 CTR change, missing rank, overflow 0",
+      "paired page CTR, scoped accessibility passed 1440",
+      "1440 CTR change, missing rank, overflow 0"
+    ]
+  }
+}
