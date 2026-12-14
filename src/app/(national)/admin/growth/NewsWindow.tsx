@@ -1,21 +1,23 @@
 import { dailyNewsTarget, publicationPace, publicationWindow } from "@/lib/growth/news-day";
 import { prisma } from "@/lib/db";
-import { newsWindow, prefix, topicalNewsCounts } from "@/lib/growth/news-window";
+import { heldNewsBySource, newsWindow, prefix, topicalNewsCounts } from "@/lib/growth/news-window";
 import { evidenceRows, topicalHoldRows } from "@/lib/growth/news-review";
 
 async function currentCandidates(now: Date) {
   const window = newsWindow(now);
   const records = await prisma.newsRecord.findMany({
-    ...window, select: { key: true, title: true },
+    ...window, select: { key: true, title: true, source: true },
   });
   const attempts = records.length ? await prisma.editorialOpportunity.findMany({
     where: {cluster: "institution-news", key: {in: records.map(r=>prefix+r.key)}},
     select: {key: true, state: true, reason: true},
   }) : [];
+  const jobs = new Map(attempts.map(a => [a.key, a]));
   return {
     scanned: records.length,
     atLimit: records.length === window.take,
-    counts: topicalNewsCounts(records, new Map(attempts.map(a=>[a.key,a]))),
+    counts: topicalNewsCounts(records, jobs),
+    bySource: heldNewsBySource(records, jobs),
   };
 }
 
@@ -79,6 +81,31 @@ function Candidates({ result }: { result: Awaited<ReturnType<typeof currentCandi
           {checks.map(r=><li key={r.label}><div><span>{r.label}</span><b>{r.count}</b></div></li>)}
         </ul>
       </>}
+      {result.bySource.length > 0 && (
+        <details id="news-held-sources">
+          <summary>ידיעות מעוכבות לפי מקור · מספר מקורות {result.bySource.length}</summary>
+          <p>המקורות מסודרים לפי מספר הידיעות המעוכבות. בכל מקור נספרות רק הידיעות המתאימות בחלון הבדיקה הנוכחי.</p>
+          <p>פירוט בדיקות האימות מתייחס לאותן ידיעות. אין להוסיף אותו לסך העיכובים.</p>
+          <ol>
+            {result.bySource.map((source, i) => (
+              <li key={i}>
+                <h5>{source.label}</h5>
+                <p>מעוכבות {source.held} מתוך {source.topical} מתאימות</p>
+                <ul aria-label="סיבות לעיכוב במקור">
+                  {source.reasons.map(row => <li key={row.label}>{row.label} · {row.count}</li>)}
+                </ul>
+                {source.checks.length > 0 && <>
+                  <strong>פירוט בדיקות האימות</strong>
+                  <ul>
+                    {source.checks.map(row => <li key={row.label}>{row.label} · {row.count}</li>)}
+                  </ul>
+                </>}
+                {source.exhausted > 0 && <p>לאחר מיצוי הניסיון החוזר יש להשוות בין עדכון המקור לעמוד הידיעה ולבדוק את מועד הפרסום ואת התוכן לפני החלטה מערכתית.</p>}
+              </li>
+            ))}
+          </ol>
+        </details>
+      )}
     </>}
     <p className="growth-muted">הספירה לפי מועד הידיעה. בפירוט שלהלן מוצגים כלל העיכובים לפי מועד ההחלטה, גם אם הידיעה כבר אינה מועמדת.</p>
   </>;

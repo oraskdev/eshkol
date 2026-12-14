@@ -20,7 +20,40 @@ const digits = Array.from({length: 10}, (_, i) => i);
 const checkDigit = (prefix: string) => digits.find(d => weighted(prefix + d) % 10 === 0);
 const exponent = (n: number) => Number(n.toExponential().split("e")[1]);
 const coefficient = (n: number) => Number(n.toExponential().split("e")[0]);
+const faces = [1,2,3,4,5,6];
+const dice = faces.flatMap(a => faces.map(b => ({a, b, sum:a+b, gap:Math.abs(a-b)})));
+const coins = tosses(2);
+const mixed = (s: string) => s[0] !== s[1];
 const checks = {
+  "two-coins-sample-space": ["ז׳–ט׳", [
+    coins.length, coins.filter(mixed).length*100/4, coins.filter(s=>s.includes("0")).length*100/4,
+    coins.filter(s=>s==="11").length*100/4, 100/coins.filter(s=>s.startsWith("1")).length,
+    coins.filter(s=>s.includes("1")).length, new Set(coins.map(s=>s.split("1").length)).size,
+    80/coins.length, 60-17-11, 100/tosses(1).length, tosses(4).length,
+    tosses(4).filter(s=>mixed(s)&&mixed(s.slice(2))).length*100/16,
+  ]],
+  "two-dice-sum-table": ["ז׳–ט׳", [
+    dice.length, dice.filter(r=>r.sum===7).length, dice.filter(r=>r.sum===10).length,
+    dice.filter(r=>r.sum<5).length, dice.filter(r=>r.sum%2===1).length*100/36,
+    dice.filter(r=>r.sum%5===0).length, dice.filter(r=>r.a===4&&r.sum>7).length,
+    new Set(dice.map(r=>r.sum)).size, dice.filter(r=>r.sum===8&&r.a!==r.b).length,
+    dice.filter(r=>r.sum===11).length*72/36, Math.min(...dice.filter(r=>r.sum===9).map(r=>r.a)),
+    dice.filter(r=>r.a===2).reduce((v,r)=>v+r.sum,0),
+  ]],
+  "two-dice-difference-table": ["ז׳–ט׳", [
+    Math.max(...dice.map(r=>r.gap)), ...[0,1].map(n=>dice.filter(r=>r.gap===n).length),
+    dice.filter(r=>r.gap>=4).length, dice.filter(r=>r.a===3&&r.gap===2).length,
+    dice.filter(r=>r.gap===3&&r.sum===7).length, dice.filter(r=>r.gap%2===0).length*100/36,
+    dice.filter(r=>r.gap===2).length*90/36, new Set(dice.filter(r=>r.gap===4).map(r=>r.a)).size,
+    dice.filter(r=>r.a===6).reduce((v,r)=>v+r.gap,0),
+    dice.filter(r=>r.gap===1).length/dice.filter(r=>r.gap===5).length,
+    dice.filter(r=>r.gap<2&&(r.a===r.b||r.a===6||r.b===6)).length,
+  ]],
+  "rel-freq-estimate": ["ז׳–ט׳", [
+    100*14/40, 80*30/100, 18*100/15, 100*(6+14)/(10+40), 54-100/2,
+    Math.round(100*(5+1)/(25+1)), 200*12/50, 100*(50-18-12)/50,
+    beats.find(n=>(4+n)/(16+n)===.5), (30+30)*15/100-3, 100*9/20-44, faces.filter(f=>f===6).length,
+  ]],
   "cube-edge-doubling": ["ז׳–ט׳", [
     3**3, 6**3/2**3, 6*5**2, Math.cbrt(64), 5**3-4**3, Math.sqrt(216/6)**3,
     12**3/3**3, Math.cbrt(8)**2, (4-2)**3, 2*(6*3+6*3+3*3), (96/12)**2, Math.round(100*(1-.5**3)),
@@ -91,10 +124,10 @@ for (const slug of Object.keys(checks) as (keyof typeof checks)[]) {
   });
 }
 
-it("keeps all 240 middle prompts, hints and solution explanations distinct", () => {
+it("keeps all 288 middle prompts, hints and solution explanations distinct", () => {
   const tasks = Object.values(middle).flat();
   for (const key of ["prompt", "hint", "why"] as const) {
-    expect(new Set(tasks.map(t => t[key].normalize("NFC"))).size).toBe(240);
+    expect(new Set(tasks.map(t => t[key].normalize("NFC"))).size).toBe(288);
     expect(tasks.every(t => t[key].length >= 20)).toBe(true);
   }
 });

@@ -998,5 +998,205 @@
       "sha256": "f1dfd2191c9561fd0257d7658c1ca23f557e009d8234e2fea48df322dbfe74e8",
       "answer": "16 יחידות"
     }
+  ],
+  "two-coins-sample-space": [
+    {
+      "sha256": "53695f988b9ca1099505d788944388bcbc0783a73d6482ace1aa78cae1425e7e",
+      "answer": "4 זוגות"
+    },
+    {
+      "sha256": "23c1a98c702a66fcfa94e4a70badb2eb2a2f1cc76234fa5bce6754281e91c2c0",
+      "answer": "50 אחוזים"
+    },
+    {
+      "sha256": "3dbd740546b2097c7027f981e985ea698137950f5599340a4d4cdf48660befd7",
+      "answer": "75 אחוזים"
+    },
+    {
+      "sha256": "2d0d45fc4fbb6795b4d118ef219d12e641e8235ac34113c040ce098306862055",
+      "answer": "25 אחוזים"
+    },
+    {
+      "sha256": "3f4de21daa21f400957ac76db3dd21b3dc20273073f63e92032ac8b1687d339e",
+      "answer": "50 אחוזים"
+    },
+    {
+      "sha256": "7edb3ebbf90c1d045185cc407f218be81ee1881b893259f22e568f40882f6af2",
+      "answer": "3 זוגות"
+    },
+    {
+      "sha256": "7317047b73725fb8ff1a649d4a1840805c51100375bac6b957d58fb5ea727ffe",
+      "answer": "3 סכומים"
+    },
+    {
+      "sha256": "361ffebb4a4edd3fbccdbb23af1437aeb1479eef1172fe0dc9b529fab66ceee5",
+      "answer": "20 סיבובים בממוצע"
+    },
+    {
+      "sha256": "57012655e0718197f8a0384dd74861d036ffc7da77beb7bc016fd6c4f1f856b1",
+      "answer": "32 זוגות"
+    },
+    {
+      "sha256": "a5c186fe7fb43cf3cab5376059af77a28c8f4cb28ce361bf359f1e8639b43819",
+      "answer": "50 אחוזים"
+    },
+    {
+      "sha256": "933a3f13c8e065108a6de960d59bb23ad72904940c9922479a86a97774b55596",
+      "answer": "16 רצפים"
+    },
+    {
+      "sha256": "c70b01e835fd40c27c022dccf9182974f33a95d47573828b72ada6245191d177",
+      "answer": "25 אחוזים"
+    }
+  ],
+  "two-dice-sum-table": [
+    {
+      "sha256": "182b9291ce0578a98453b450413dc27618947c2be696eb4105894592b101802f",
+      "answer": "36 תאים"
+    },
+    {
+      "sha256": "5a7cbb1201e7921032c0ece8086dfb0579d4c107bae5c0dfa18d379380777762",
+      "answer": "6 זוגות"
+    },
+    {
+      "sha256": "c69a71a9b68ee42f7ccfa7ed60f0f20b5dfe017fac2f03ec7ad16a596126f600",
+      "answer": "3 זוגות"
+    },
+    {
+      "sha256": "6bac0df96ec80cac7b63c04b38faaa42b46a51edc43e98e363045acbd7af1618",
+      "answer": "6 תאים"
+    },
+    {
+      "sha256": "a68e8d6802aa7c156df0ca6704fbaaa57ebe1720c7a08521c696e81b1f854257",
+      "answer": "50 אחוזים"
+    },
+    {
+      "sha256": "3ad858968d93177149152b9da0a36257ceed923e45aa5da4a6752ef72a6f0412",
+      "answer": "7 זוגות"
+    },
+    {
+      "sha256": "6d716438efbfa87b21d071526c7215a657be707e256facfb2656216da0bf7c4d",
+      "answer": "3 תוצאות"
+    },
+    {
+      "sha256": "1863500cd381a87fcb6ac02801ab8cd83dbfd785b0c1aa284df7942fdbe3f47b",
+      "answer": "11 סכומים"
+    },
+    {
+      "sha256": "bde26402018d8403a214d9e2ab3b381451045003fcf5dd4ddb175691808029ba",
+      "answer": "4 זוגות"
+    },
+    {
+      "sha256": "47ce41fe0e54e1adc8e1ab5b177831e36b6e4c7d5890d6a04caa85e977eb4241",
+      "answer": "4 פעמים בממוצע"
+    },
+    {
+      "sha256": "d9f7bbea2ffc2b706de16e93276cea5d4b21f79e29337e5fee7afe10a9a7101b",
+      "answer": "3 הוא המספר הקטן ביותר"
+    },
+    {
+      "sha256": "4ca9949dc9308e29014c2bba79a28cb1949339bada6a96918cc802bf204379d4",
+      "answer": "33 הוא הסכום הכולל"
+    }
+  ],
+  "two-dice-difference-table": [
+    {
+      "sha256": "a46e29a4acffb1e86bb9287efe570d8f36c550c7c26cc2224c869beac9b86900",
+      "answer": "5 הוא ההפרש המרבי"
+    },
+    {
+      "sha256": "5e1a21bbb66c72d062061dcf89e66537b6d025e7c13f268c8e7828ced3a25139",
+      "answer": "6 זוגות"
+    },
+    {
+      "sha256": "8d4cc4567ba37b4586473dd31dbbfe622f1966b0f231c131465992b2cd72a28a",
+      "answer": "10 זוגות"
+    },
+    {
+      "sha256": "532e517b829c6ae26968623618a69804c73cc0f2bcd4cbbd21453848e89983f6",
+      "answer": "6 זוגות"
+    },
+    {
+      "sha256": "6f1763c1bd5cb969d80e9059a75088492563924171298626854dbcc964bfa94b",
+      "answer": "2 תוצאות"
+    },
+    {
+      "sha256": "205c895242998ceef65ec2d1c9213d7dd83d62c919723e38018b8eb01399720b",
+      "answer": "2 זוגות"
+    },
+    {
+      "sha256": "3161ccd2a4f0556a6e2326d0d3600c3602ee1fbed3682502ef14c0c2077b1331",
+      "answer": "50 אחוזים"
+    },
+    {
+      "sha256": "c3f912363892e6647b2473b8e43d595fa34d01d7989e96b21a45b1202cce3ed4",
+      "answer": "20 הטלות בממוצע"
+    },
+    {
+      "sha256": "740e40dc07b30fa7a93f127e84b24aa725b8fa876b6b5b8044dc31628d2be5bf",
+      "answer": "4 ערכים"
+    },
+    {
+      "sha256": "7d6f96e82b814a5fb1124815f700dd35078a38aa69d504bf8a6af784a6f36af1",
+      "answer": "15 יחידות"
+    },
+    {
+      "sha256": "624e0154c410f40330d6ff660e3553d229f0f527e9168ecbe01cf111fe623f32",
+      "answer": "5 פעמים"
+    },
+    {
+      "sha256": "962ba3dc7149fd65b07c733022b4c8d443cc90e646d6547b0ee4963fb0b468ef",
+      "answer": "8 זוגות"
+    }
+  ],
+  "rel-freq-estimate": [
+    {
+      "sha256": "60f827744810bd12ea4b9b035bc52414348470cea645ee17be5ae28105898260",
+      "answer": "35 אחוזים"
+    },
+    {
+      "sha256": "01041cf1c908990681803bff76beae533a36d2ad162d6371afc0f47d0bd500dd",
+      "answer": "24 פגיעות"
+    },
+    {
+      "sha256": "65520a276232f82d17f137fa1a6faf86605a334eca10e996a55be9ef6491d848",
+      "answer": "120 ניסויים"
+    },
+    {
+      "sha256": "189d733e880095e1952b2d1d97c045dee9998ca457746e4f0d34b7b03d60d3fb",
+      "answer": "40 אחוזים"
+    },
+    {
+      "sha256": "219677290cc038c06286424e190702e05374b40818ed085466979bb818783375",
+      "answer": "4 נקודות אחוז"
+    },
+    {
+      "sha256": "3936f0e1ea337c547b3cc8a6490a1d8cbfffa182792b3226de55a99370f40cd5",
+      "answer": "23 אחוזים בקירוב"
+    },
+    {
+      "sha256": "9117c3d149e928ccecc7f2bd761dcca66439e883e988aa619a37e3d3ae83a6ca",
+      "answer": "48 הופעות לפי האומדן"
+    },
+    {
+      "sha256": "12865a2195bb9a2fe81f813110bbbff57f809e6b210e05fbc74fbc0e565dabe6",
+      "answer": "40 אחוזים"
+    },
+    {
+      "sha256": "3919cf652baa3933feb8d647077d1558d3e5837b1e3bbbb98c948eb11081d16e",
+      "answer": "8 שליפות"
+    },
+    {
+      "sha256": "7303145f19d3a52fece9120285ad7276641b451d10eddf9889db63abbf672cca",
+      "answer": "6 פעמים"
+    },
+    {
+      "sha256": "14bffb1c8b2d1800184355a35a02206812c2486a8e3fcdc0ae29b66ce7fc496e",
+      "answer": "1 נקודת אחוז"
+    },
+    {
+      "sha256": "175562f5ad173535caa7ccc1291cabefeb6d05ba6a54762ca748ce987e2cfa74",
+      "answer": "1 תוצאה"
+    }
   ]
 }

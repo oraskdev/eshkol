@@ -53,6 +53,10 @@ export function practicePrompts(slug: string): PracticePrompt[] {
 }
 
 const middleTopics = {
+  "two-coins-sample-space": "מרחב המדגם של שני מטבעות",
+  "two-dice-sum-table": "סכום של שתי קוביות",
+  "two-dice-difference-table": "הפרש בין תוצאות של קוביות",
+  "rel-freq-estimate": "שכיחות יחסית ואומדן",
   "cube-edge-doubling": "נפח ושטח פנים של קובייה",
   "cylinder-label-lateral-area": "תווית ומעטפת של גליל",
   "ring-area-annulus": "שטח טבעת וגבולותיה",
