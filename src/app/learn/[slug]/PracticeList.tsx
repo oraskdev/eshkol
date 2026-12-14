@@ -5,6 +5,15 @@ import { isolateMath } from "@/lib/learning/math-direction";
 import type { PracticePrompt } from "@/lib/learning/measurement-practice";
 import styles from "./practice.module.css";
 
+// Let the browser move an equation to the next line as one unit when it fits.
+function practiceText(text: string) {
+  return isolateMath(text).split(/(\u2066[^\u2069]*\u2069)/u).map((part, i) =>
+    part.startsWith("\u2066") && part.includes("=")
+      ? <bdi dir="ltr" className={styles.equation} key={i}>{part}</bdi>
+      : part
+  );
+}
+
 export function PracticeList({ questions }: { questions: PracticePrompt[] }) {
   // A check means "I tried this", never correctness or a recorded learning event.
   const [attempted, setAttempted] = useState<Set<number>>(() => new Set());
@@ -28,7 +37,7 @@ export function PracticeList({ questions }: { questions: PracticePrompt[] }) {
     <ol ref={list} className={styles.tasks}>
       {questions.map(({ prompt, hint }, i) => (
         <li key={prompt}>
-          <p className={styles.prompt} tabIndex={-1}>{isolateMath(prompt)}</p>
+          <p className={styles.prompt} tabIndex={-1}>{practiceText(prompt)}</p>
           <div className={styles.actions}>
             <label className={styles.mark}>
               <input type="checkbox" autoComplete="off" checked={attempted.has(i)}
@@ -46,7 +55,7 @@ export function PracticeList({ questions }: { questions: PracticePrompt[] }) {
             {hint && (
               <details>
                 <summary>רמז לשאלה {i + 1}</summary>
-                <p>{isolateMath(hint)}</p>
+                <p>{practiceText(hint)}</p>
               </details>
             )}
           </div>

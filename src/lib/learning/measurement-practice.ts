@@ -45,6 +45,10 @@ export function practicePrompts(slug: string): PracticePrompt[] {
 }
 
 const middleTopics = {
+  "cooling-intervals": "קצב קירור ממוצע",
+  "polygon-interior-angle-sum": "זוויות במצולעים",
+  "linear-equation-with-brackets": "משוואות וסוגריים",
+  "inverse-proportion-pumps-hours": "יחס הפוך וזמן עבודה",
   "coordinate-reflection": "שיקוף ברשת",
   "percent-up-then-down": "שינויי אחוזים ברצף",
   "pythagoras-ladder-wall": "משפט פיתגורס",

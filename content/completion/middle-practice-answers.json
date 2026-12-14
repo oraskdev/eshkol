@@ -198,5 +198,205 @@
       "sha256": "aecb95076f4a64f6319c51fa745f86678ef131a8e41ebc63342768124210cd74",
       "answer": "6 מטרים"
     }
+  ],
+  "cooling-intervals": [
+    {
+      "sha256": "f873c0bf78fe943c774035680bf3b047919e8061264071c113587f2aa4e109dc",
+      "answer": "3 מעלות לדקה"
+    },
+    {
+      "sha256": "cc9653857c083e57e1ff9ae8034e260d2b25151344f200b3bab04a0607e145d2",
+      "answer": "2 מעלות לדקה"
+    },
+    {
+      "sha256": "3f17ba95b0554bf2f1b5b1220857a39057d9492ea8470151e9baefe04cfb7dd7",
+      "answer": "4 דקות"
+    },
+    {
+      "sha256": "bb788a8f5b53655e0e5390b4f18f16ab488e4efbef978b3ca521cf58f195d3c3",
+      "answer": "2 מעלות לדקה"
+    },
+    {
+      "sha256": "6aca1b1d47b61295c1026179ff31f075512e534426838237c4b1f44aebf331ff",
+      "answer": "12 מעלות"
+    },
+    {
+      "sha256": "2c780250bd744ffcb634b14dc32cbabacb23263787dcd8769495d572403e41e0",
+      "answer": "1 מעלה לדקה"
+    },
+    {
+      "sha256": "79d767e4b811755551ddc02f81ee12cd4d5dc633753145aac2111e21f9054ce4",
+      "answer": "31 מעלות"
+    },
+    {
+      "sha256": "a03ebd2698dce61ab9ae36fc189498a8c0d22fa4369541cfd8e40e720903c983",
+      "answer": "50 מעלות"
+    },
+    {
+      "sha256": "6f9422daf35c87810bcdf0767c9027b1a4f5f6a202dd1ff4a0a82977e4de455d",
+      "answer": "3 דקות"
+    },
+    {
+      "sha256": "b938768e0f5c4fbd4cf75798ad0a5f8aeb47cc526b7e72b7f4f01df9e5141a60",
+      "answer": "9 היא דקת המדידה"
+    },
+    {
+      "sha256": "a83909cc092bb06d765a13a4ecc30a1a7326e7da8ae8c7fc321fb70c3c83bfa8",
+      "answer": "1 מעלה לדקה"
+    },
+    {
+      "sha256": "acc8e4c92458cdd1198dde08f05e652959762817212d0d944cad1d7d0092ce39",
+      "answer": "5 מעלות"
+    }
+  ],
+  "polygon-interior-angle-sum": [
+    {
+      "sha256": "f64b369deba5ad57f66f069f4e54012124b062cb926acfa91b9e10d2d3aa47e4",
+      "answer": "3 משולשים"
+    },
+    {
+      "sha256": "333f43d6e0834c9c4641ec104a02a0c305b10793873979c3b89085ad9f1e11ea",
+      "answer": "900 מעלות"
+    },
+    {
+      "sha256": "49ab5e0826552357e11267d5ae0a80dde8fc582844c4cc0edc3d8874f6fc0eab",
+      "answer": "10 צלעות"
+    },
+    {
+      "sha256": "92df056df3e7097438a3361a9e112482be76fcc64fe4a944226c29e7b16feca6",
+      "answer": "110 מעלות"
+    },
+    {
+      "sha256": "75031adc2d08d172df0daa981dc7092965549685ce9e2230d710faf5e85ae9a7",
+      "answer": "135 מעלות"
+    },
+    {
+      "sha256": "991e3e651613982fbbed3362a71212292edcca4148adcc02606cbc65e4461587",
+      "answer": "15 צלעות"
+    },
+    {
+      "sha256": "524952f83a589f903d525bbbde0e3b1704308ddf601081010835ce6c0982a3c5",
+      "answer": "180 מעלות"
+    },
+    {
+      "sha256": "888bef218c6c668db3aabb56ba6489653ded11ab0d70aa3dae2504dd81026f21",
+      "answer": "140 מעלות"
+    },
+    {
+      "sha256": "88b48c2b65e90938ecc94ffaee4678a423856ecd17ad2eca74ed84897b72bb5d",
+      "answer": "360 מעלות"
+    },
+    {
+      "sha256": "f580cdc465f2ae7fbdd1697d1aee469c864f1ba3ed551f9eb6d56033495d0843",
+      "answer": "1260 מעלות"
+    },
+    {
+      "sha256": "868a37a412cdb28e3e27b4a7db859d3ac5849ece1093417ed82726c3cc052c67",
+      "answer": "30 מעלות"
+    },
+    {
+      "sha256": "4fa57a38f59c1df48e0772df170115f0092b856fbe57d291d2b2d65367f30e38",
+      "answer": "9 אלכסונים"
+    }
+  ],
+  "linear-equation-with-brackets": [
+    {
+      "sha256": "dc8499a06ffd35765d8e9d2b0222a654fae76101a6a88bf87158f0b9eb12b569",
+      "answer": "7 חרוזים"
+    },
+    {
+      "sha256": "d3625c7cc38a6330bfa4b28a1ff4d6044c4b4b1b06bff7d439d8ca1ab74f9268",
+      "answer": "10 הוא הפתרון"
+    },
+    {
+      "sha256": "04e1c9536b9389b27bb4fe9855d33a0ad551ecd598ee000345d900677115dab1",
+      "answer": "7 הוא הפתרון"
+    },
+    {
+      "sha256": "f62b08b0ce54a0c3c3eee263f1ebc4996e99e7eb53e2dbb17592160a4123d05c",
+      "answer": "6 הוא הפתרון"
+    },
+    {
+      "sha256": "55b901d14e85ef44b9f5d483528483f9329a960aa8da2e6961bb4a071fdb83e0",
+      "answer": "8 עפרונות"
+    },
+    {
+      "sha256": "d32936755eecbfe861785bfcf67800f47c3800c8730ad47fca86eefe942dc25b",
+      "answer": "5 הוא הפתרון"
+    },
+    {
+      "sha256": "a91e31a970ef6e8617b634988346c22563fb06077ec457abe121cd6458ece22c",
+      "answer": "8 סנטימטרים"
+    },
+    {
+      "sha256": "3d924cb4f412b1ed7cb375450309872022d24ace82e28244485927cce024e110",
+      "answer": "7 הוא הפתרון"
+    },
+    {
+      "sha256": "0429f421e065804e0fb89e2324704f9a11c23e554b46f9274b5f68db1cd10014",
+      "answer": "2 יחידות"
+    },
+    {
+      "sha256": "1530ec649a29a3adb8831a073e3879df04e194888c0a45a83c592e24a1459ba7",
+      "answer": "16 הוא המספר"
+    },
+    {
+      "sha256": "8114a8ef1284badb6624e366e194795ce39aad8800f11b8543f1929a8ba4b8bc",
+      "answer": "9 הוא הפתרון"
+    },
+    {
+      "sha256": "139ddbf2e9193c59ef38fc722b8bc5be6b545feca5fdf2bce79278f369e10582",
+      "answer": "14 שקלים"
+    }
+  ],
+  "inverse-proportion-pumps-hours": [
+    {
+      "sha256": "23a8890ae1c0bac929fce3e39461579da108e9835b075c7b9ce4dd9392d1afce",
+      "answer": "4 שעות"
+    },
+    {
+      "sha256": "cd722413bd663aa1b32d649e96c7479ac7a04642feaac50ff321a198daaf5123",
+      "answer": "10 ברזים"
+    },
+    {
+      "sha256": "d8a00573eae6d510f84de0a9ed36682e0e93c856ce25fa5b8d8f6084abf98a4f",
+      "answer": "3 דקות"
+    },
+    {
+      "sha256": "d93d2ef41160c2e3061d3fa2338ee7c69751965b69c8f052de4dec40ca2ff2bc",
+      "answer": "60 קילומטרים לשעה"
+    },
+    {
+      "sha256": "3ab2dd88e2a3574c0b6ca2ea0927f9fc7cb911139d9ced7ef5fa3ff3c63889b6",
+      "answer": "8 ימים"
+    },
+    {
+      "sha256": "f44f4581bc294faefa38b6b4d488aa184166f3fc5f94e881a5ab0ae29b1ecb49",
+      "answer": "6 סנטימטרים"
+    },
+    {
+      "sha256": "6d5c5d8af3a79bfe07b6dcf47883655d148ddd46b7c04069be5729ab7836ee1e",
+      "answer": "5 מדפסות"
+    },
+    {
+      "sha256": "b343f96fef4dd25417d8800a5e26abd16107a262825a42284daba5fc1c6fbf08",
+      "answer": "9 שעות נוספות"
+    },
+    {
+      "sha256": "bf1881e03447ab9f0fe5df3cdcd35720109d4cb9e95b0c9ccca69aca741f9580",
+      "answer": "10 דקות"
+    },
+    {
+      "sha256": "d199d0c661156042a2c8286098fdb7b75f7598d23a8c9bc818f70597b29494fe",
+      "answer": "3 מדבקות נוספות"
+    },
+    {
+      "sha256": "2b7f2d6a1505c47963ee48df6b17b6fc5ebbdba0692ec2fec891a16f92d06f9a",
+      "answer": "60 דקות"
+    },
+    {
+      "sha256": "f87d60d089e756dcc20b69d467d3a05c8553f50b4866fdba42b118f53a6c4b08",
+      "answer": "90 דקות"
+    }
   ]
 }
