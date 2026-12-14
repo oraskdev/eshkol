@@ -53,6 +53,10 @@ export function practicePrompts(slug: string): PracticePrompt[] {
 }
 
 const middleTopics = {
+  "pythagorean-converse-right-angle": "בדיקת זווית ישרה",
+  "pythagoras-diagonal-shortcut": "קיצורי דרך באלכסון",
+  "parallel-line-similar-triangles": "ישרים מקבילים ודמיון משולשים",
+  "degrees-minutes-seconds-map": "מעלות, דקות ושניות זווית",
   "two-coins-sample-space": "מרחב המדגם של שני מטבעות",
   "two-dice-sum-table": "סכום של שתי קוביות",
   "two-dice-difference-table": "הפרש בין תוצאות של קוביות",
