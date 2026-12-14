@@ -1,5 +1,5 @@
 import registry from "../../../content/completion/source-checks.json";
-import { heldCheck, newsHoldCategory } from "./news-review";
+import { evidenceRows, heldCheck, newsHoldCategory, topicalHoldRows } from "./news-review";
 
 const day = 86400000;
 export const prefix = "education-wire-";
@@ -120,4 +120,33 @@ export function topicalNewsCounts(
     }
   }
   return counts;
+}
+
+// The registry is the sole source of display names. Source keys, URLs, titles
+// and editorial notes never become fields in the dashboard result.
+export function heldNewsBySource(
+  records: ReadonlyArray<{ source: string; key: string; title: string }>,
+  jobs: Parameters<typeof topicalNewsCounts>[1],
+) {
+  const groups = new Map<string, typeof records[number][]>();
+  for (const record of records) {
+    const group = groups.get(record.source) ?? [];
+    group.push(record);
+    groups.set(record.source, group);
+  }
+  const labels = new Map(sources.map(source => [source.key, source.label]));
+  return Array.from(groups).flatMap(([source, group]) => {
+    const label = labels.get(source);
+    if (!label) return [];
+    const counts = topicalNewsCounts(group, jobs);
+    if (!counts.topicalHeld) return [];
+    return [{
+      label,
+      topical: counts.topical,
+      held: counts.topicalHeld,
+      reasons: topicalHoldRows(counts),
+      checks: evidenceRows(counts),
+      exhausted: counts.topicalHold_exhausted ?? 0,
+    }];
+  }).sort((a, b) => b.held - a.held || a.label.localeCompare(b.label, "he"));
 }

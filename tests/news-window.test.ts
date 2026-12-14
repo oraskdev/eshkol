@@ -1,6 +1,6 @@
 import {expect,it} from "vitest";
 import {canRetryEvidence,evidenceReason,evidenceRows,newsReview,topicalHoldRows} from "../src/lib/growth/news-review";
-import {newsWindow,topicalNewsCounts,prefix} from "../src/lib/growth/news-window";
+import {newsWindow,topicalNewsCounts,prefix,heldNewsBySource} from "../src/lib/growth/news-window";
 
 it("restricts the dashboard to the publication input window",()=>{
   const now = new Date("2026-12-13T11:12:00Z");
@@ -33,4 +33,39 @@ it("counts only the latest held checks, without making unknown or exhausted fail
     {label:"מועד הפרסום בעמוד לא אומת",count:2},
     {label:"בעת הבדיקה לא נשמר פירוט",count:1},
   ]);
+});
+
+const source = "press-achva-ac-il";
+const topic = (key: string, feed = source) => ({ key, source: feed, title: "Teaching resources for students" });
+const held = (reason: string) => ({state: "HOLD", reason});
+
+it("orders the current source backlog by held count and separates checks from totals", () => {
+  const records = [topic("1","press-beitberl-ac-il"),topic("2"),topic("3"),topic("4")];
+  const rows = heldNewsBySource(records, new Map([
+    [prefix+"1", held(newsReview.draft)],
+    [prefix+"2", held(newsReview.retried + evidenceReason("published"))],
+    [prefix+"3", held(newsReview.evidence)],
+    [prefix+"4", {state:"RUNNING",reason:newsReview.draft}],
+  ]));
+  expect(rows.map(r => [r.held, r.topical, r.exhausted])).toEqual([[2,3,1],[1,1,0]]);
+  expect(rows[0].checks.map(r => r.count)).toEqual([1,1]);
+  expect(rows[1].checks).toEqual([]);
+  expect(rows[0].reasons.reduce((n, r) => n+r.count,0)).toBe(2);
+});
+
+it("never forwards free text, record ids, unknown feeds or untrusted reasons", () => {
+  const rows = heldNewsBySource([topic("private-key"),topic("x","private-feed")], new Map([
+    [prefix+"private-key",held("private-note")],[prefix+"x",held(newsReview.evidence)],
+  ]));
+  expect(rows).toHaveLength(1);
+  expect(rows[0].reasons).toEqual([{label:"סיבה אחרת",count:1}]);
+  expect(JSON.stringify(rows)).not.toMatch(/private|Teaching|press-|https:/);
+});
+
+it("omits unrelated, restricted, unattempted and retry-only sources", () => {
+  expect(heldNewsBySource([{...topic("a"),title:"War in the classroom"},topic("b"),topic("c")],new Map([
+    [prefix+"a",held(newsReview.evidence)], [prefix+"b",{state:"RETRY",reason:newsReview.draft}],
+    [prefix+"orphan",held(newsReview.draft)],
+  ]))).toEqual([]);
+  expect(heldNewsBySource([],new Map())).toEqual([]);
 });

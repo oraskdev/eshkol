@@ -97,3 +97,18 @@ body:has(.growth-workspace) .access-launch{display:none}
 #report-history dl > div { display: flex; flex-wrap: wrap; justify-content: space-between; gap: .25rem .5rem; padding: .4rem .5rem; }
 #report-history dl > div:nth-child(odd) { background: var(--tint); }
 #report-history dd { margin: 0; font-weight: 700; font-variant-numeric: tabular-nums; }
+
+#news-held-sources { margin-block: 1rem; overflow-wrap: anywhere; }
+#news-held-sources summary {
+  background: #eef5ff;
+  color: #153958;
+  border-radius: .6rem;
+  cursor: pointer;
+  font-weight: 700;
+  min-height: 44px;
+  padding: .8rem;
+}
+#news-held-sources ol { padding-inline-start: 1.4rem; }
+#news-held-sources ol > li { padding-block: .8rem; border-block-start: 1px solid #b9c9dc; }
+#news-held-sources h5 { margin: 0; font-size: 1.08rem; }
+#news-held-sources ul { margin-block: .6rem; padding-inline-start: 1.2rem; }

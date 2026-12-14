@@ -1,0 +1,1288 @@
+{
+  "newsAudit": {
+    "checked": "2026-12-14T07:07:32.747726+00:00",
+    "feedEqualsNews": true,
+    "feed": [
+      {
+        "url": "https://kitaalef.com/news/library-of-congress-census-punch-cards",
+        "canonical": true,
+        "htmlNoIndex": false,
+        "http": 200,
+        "inNews": true,
+        "inRecent": true,
+        "in48hours": true,
+        "publishedIsrael": "2026-12-13T02:28:32+02:00",
+        "recentDateMatches": true
+      },
+      {
+        "url": "https://kitaalef.com/news/library-of-congress-economics-newspaper-ad",
+        "canonical": true,
+        "htmlNoIndex": false,
+        "http": 200,
+        "inNews": true,
+        "inRecent": false,
+        "in48hours": false,
+        "publishedIsrael": "2026-12-11T16:00:02+02:00"
+      },
+      {
+        "url": "https://kitaalef.com/news/library-of-congress-primary-source-module",
+        "canonical": true,
+        "htmlNoIndex": false,
+        "http": 200,
+        "inNews": true,
+        "inRecent": false,
+        "in48hours": false,
+        "publishedIsrael": "2026-12-04T06:30:05+02:00"
+      },
+      {
+        "url": "https://kitaalef.com/news/skywatch-2026-12-13",
+        "canonical": true,
+        "htmlNoIndex": false,
+        "http": 200,
+        "inNews": true,
+        "inRecent": false,
+        "in48hours": false,
+        "publishedIsrael": "2026-12-03T17:19:37+02:00"
+      }
+    ],
+    "feedCountsLastSevenCompleteIsraelDays": {
+      "2026-12-13": 1,
+      "2026-12-12": 0,
+      "2026-12-11": 1,
+      "2026-12-10": 0,
+      "2026-12-09": 0,
+      "2026-12-08": 0,
+      "2026-12-07": 0
+    },
+    "curriculumReviewPairs": 2287
+  },
+  "status": "awaiting deployment",
+  "base": "f87fd08a59033ae763260eb52a4568b224944c5a",
+  "commit": "89daf4b5ef70a5a64b68f9c3021a8107b814489b",
+  "pr": "https://github.com/oraskdev/eshkol/pull/520",
+  "ci": {
+    "baseRefName": "kitaalef-v2-handoff",
+    "headRefOid": "89daf4b5ef70a5a64b68f9c3021a8107b814489b",
+    "mergeable": "MERGEABLE",
+    "state": "OPEN",
+    "statusCheckRollup": [
+      {
+        "__typename": "CheckRun",
+        "completedAt": "2026-12-14T07:06:41Z",
+        "conclusion": "SUCCESS",
+        "detailsUrl": "https://github.com/oraskdev/eshkol/actions/runs/49230082923/job/151451718274",
+        "name": "chromium",
+        "startedAt": "2026-12-14T06:49:23Z",
+        "status": "COMPLETED",
+        "workflowName": "Public browsing and installed PWA"
+      }
+    ]
+  },
+  "handoff": "c2b97443d1b73b1588f4d5a08f40ad289cc6ab74",
+  "live": {
+    "time": "2026-12-14T07:07:28.428434+00:00",
+    "public": {
+      "/learn/two-coins-sample-space": {
+        "status": 200,
+        "selfCanonical": true,
+        "practiceHints": 0,
+        "noindex": false,
+        "inLearningSitemap": true
+      },
+      "/learn/two-dice-sum-table": {
+        "status": 200,
+        "selfCanonical": true,
+        "practiceHints": 0,
+        "noindex": false,
+        "inLearningSitemap": true
+      },
+      "/learn/two-dice-difference-table": {
+        "status": 200,
+        "selfCanonical": true,
+        "practiceHints": 0,
+        "noindex": false,
+        "inLearningSitemap": true
+      },
+      "/learn/rel-freq-estimate": {
+        "status": 200,
+        "selfCanonical": true,
+        "practiceHints": 0,
+        "noindex": false,
+        "inLearningSitemap": true
+      }
+    },
+    "guest": {
+      "/admin/analytics/search": {
+        "status": 307,
+        "robots": "noindex, nofollow, noarchive",
+        "cache": "private, no-store, max-age=0"
+      },
+      "/admin/growth": {
+        "status": 307,
+        "robots": "noindex, nofollow, noarchive",
+        "cache": "private, no-store, max-age=0"
+      },
+      "/admin/growth/export": {
+        "status": 307,
+        "robots": "noindex, nofollow, noarchive",
+        "cache": "private, no-store, max-age=0"
+      },
+      "/admin/growth/operations": {
+        "status": 307,
+        "robots": "noindex, nofollow, noarchive",
+        "cache": "private, no-store, max-age=0"
+      },
+      "/admin/growth/accounts/export": {
+        "status": 307,
+        "robots": "noindex, nofollow, noarchive",
+        "cache": "private, no-store, max-age=0"
+      }
+    },
+    "asOf": "2026-12-14T07:07:29.846Z",
+    "release": "63c26ee93e4a2a3fd12abeda298bddc5e61b3f3c",
+    "acceptanceCounts": {
+      "guides": 2238,
+      "lessons": 2030,
+      "worksheets": 5624,
+      "workedExercises": 2989,
+      "detailedExplanations": 1025,
+      "calendarAndInstitutionPages": 300,
+      "games": 31,
+      "toolsAndGames": 301,
+      "calendarPages": 300,
+      "institutions": 56,
+      "healthyNewsSources": 102,
+      "publicPagesExcludingNews": 10512,
+      "reviewedIntents": 824,
+      "reviewedPhrases": 4739
+    },
+    "distinctPublicCanonicals": 11055
+  },
+  "existingLivePrints": {
+    "release": "63c26ee93e4a2a3fd12abeda298bddc5e61b3f3c",
+    "at": "2026-12-14T06:44:00.856864+00:00",
+    "checks": [
+      {
+        "slug": "two-coins-sample-space",
+        "pages": 2,
+        "qrMatched": 2,
+        "watermarks": 2,
+        "originalHash": "f83e7aa631c2b2ca5f483ac89202d5ab861999ba453c3e1abfdcdffcd2fa0b36",
+        "previewHash": "30cdc2943359c69b6622a82cb1ed794153e813d64e4de875a4cf3172905286bc",
+        "firstPageMeanDiff": 0.703,
+        "owner": 200,
+        "anonymous": 401,
+        "other": 403
+      },
+      {
+        "slug": "two-dice-sum-table",
+        "pages": 2,
+        "qrMatched": 2,
+        "watermarks": 2,
+        "originalHash": "3816ccca4c7788f15e3650847c9ce3648b8988ad84dbd4b3f09482abd7919f7c",
+        "previewHash": "fa01753e95ef70da5e842b49654f33c173f3ed006ad52874c7af733c5ce6dff1",
+        "firstPageMeanDiff": 1.394,
+        "owner": 200,
+        "anonymous": 401,
+        "other": 403
+      },
+      {
+        "slug": "two-dice-difference-table",
+        "pages": 2,
+        "qrMatched": 2,
+        "watermarks": 2,
+        "originalHash": "284e77fc71499cd9eccae9d686c6cf96618dffb9df65679f05ecfc7e3c8ffb3e",
+        "previewHash": "23d0f579dfb4038be8ebfca22ea39f4dcec0a62be8f0b8dbbd1823da6c7949a7",
+        "firstPageMeanDiff": 1.014,
+        "owner": 200,
+        "anonymous": 401,
+        "other": 403
+      },
+      {
+        "slug": "rel-freq-estimate",
+        "pages": 2,
+        "qrMatched": 2,
+        "watermarks": 2,
+        "originalHash": "5a141f4eb55a6a03e193aa41fdfb064be8a9b403a0f7359a162f8d7832541ea2",
+        "previewHash": "424c9b494ab55a9dd2b4a6cbf00320c047daf570402ffb0ab48ea25ef9392fe7",
+        "firstPageMeanDiff": 1.751,
+        "owner": 200,
+        "anonymous": 401,
+        "other": 403
+      }
+    ]
+  },
+  "deployment": {
+    "id": "dep-dcfbmq0u01pc73b65se0",
+    "sha": "464d5ae3736064fc58177429fe6768ddf4e1ad35",
+    "at": "2026-12-13T15:36:09.410289732Z",
+    "status": "build_failed",
+    "message": "==> Build canceled: your workspace has run out of build pipeline minutes for the current billing period."
+  },
+  "sitemaps": [
+    {
+      "url": "https://kitaalef.com/sitemap.xml",
+      "result": "pass"
+    },
+    {
+      "url": "https://kitaalef.com/sitemaps/site.xml",
+      "entries": 25,
+      "result": "pass"
+    },
+    {
+      "url": "https://kitaalef.com/sitemaps/learning.xml",
+      "entries": 2031,
+      "result": "pass"
+    },
+    {
+      "url": "https://kitaalef.com/sitemaps/worksheets.xml",
+      "entries": 5728,
+      "result": "pass"
+    },
+    {
+      "url": "https://kitaalef.com/sitemaps/kindergarten.xml",
+      "entries": 402,
+      "result": "pass"
+    },
+    {
+      "url": "https://kitaalef.com/sitemaps/teachers.xml",
+      "entries": 7,
+      "result": "pass"
+    },
+    {
+      "url": "https://kitaalef.com/sitemaps/parents.xml",
+      "entries": 1,
+      "result": "pass"
+    },
+    {
+      "url": "https://kitaalef.com/sitemaps/students.xml",
+      "entries": 1,
+      "result": "pass"
+    },
+    {
+      "url": "https://kitaalef.com/sitemaps/exams.xml",
+      "entries": 2,
+      "result": "pass"
+    },
+    {
+      "url": "https://kitaalef.com/sitemaps/games.xml",
+      "entries": 32,
+      "result": "pass"
+    },
+    {
+      "url": "https://kitaalef.com/sitemaps/tools.xml",
+      "entries": 272,
+      "result": "pass"
+    },
+    {
+      "url": "https://kitaalef.com/sitemaps/calendar.xml",
+      "entries": 301,
+      "result": "pass"
+    },
+    {
+      "url": "https://kitaalef.com/sitemaps/magazine.xml",
+      "entries": 2249,
+      "result": "pass"
+    },
+    {
+      "url": "https://kitaalef.com/sitemaps/news.xml",
+      "entries": 4,
+      "result": "pass"
+    },
+    {
+      "url": "https://kitaalef.com/sitemaps/recent-news.xml",
+      "entries": 1,
+      "result": "pass"
+    },
+    {
+      "url": "https://kitaalef.com/sitemaps/languages.xml",
+      "entries": 6,
+      "result": "pass"
+    }
+  ],
+  "indexingConfirmed": false,
+  "publicRssDatesIsrael": [
+    "2026-12-13",
+    "2026-12-11",
+    "2026-12-04",
+    "2026-12-03"
+  ],
+  "worksheetCoverage": {
+    "uniqueWorksheets": 5624,
+    "passed": 1244,
+    "total": 2548,
+    "allLevelUnionsChecked": 637,
+    "allLevelUnionsAtMinimum": 335
+  },
+  "pending": {
+    "checkedLibrary": [
+      {
+        "path": "/learn/clock-midnight",
+        "questions": 12,
+        "hints": 0,
+        "canonical": true
+      },
+      {
+        "path": "/learn/fraction-benchmark",
+        "questions": 12,
+        "hints": 0,
+        "canonical": true
+      },
+      {
+        "path": "/learn/rectangle-fixed-perimeter",
+        "questions": 12,
+        "hints": 0,
+        "canonical": true
+      },
+      {
+        "path": "/learn/decimal-comparison",
+        "questions": 12,
+        "hints": 0,
+        "canonical": true
+      },
+      {
+        "path": "/learn/fair-division-remainders",
+        "questions": 12,
+        "hints": 0,
+        "canonical": true
+      },
+      {
+        "path": "/learn/coordinate-reflection",
+        "questions": 12,
+        "hints": 12,
+        "canonical": true
+      },
+      {
+        "path": "/learn/cooling-intervals",
+        "questions": 12,
+        "hints": 12,
+        "canonical": true
+      },
+      {
+        "path": "/learn/order-of-discounts",
+        "questions": 12,
+        "hints": 12,
+        "canonical": true
+      },
+      {
+        "path": "/learn/hourglass-events",
+        "questions": 12,
+        "hints": 0,
+        "canonical": true
+      },
+      {
+        "path": "/learn/rhythm-phase",
+        "questions": 12,
+        "hints": 12,
+        "canonical": true
+      },
+      {
+        "path": "/learn/offset-ruler-length",
+        "questions": 12,
+        "hints": 0,
+        "canonical": true
+      },
+      {
+        "path": "/learn/ean-thirteen-check-digit",
+        "questions": 12,
+        "hints": 12,
+        "canonical": true
+      },
+      {
+        "path": "/learn/grade-one-repeat-a-length-unit",
+        "questions": 12,
+        "hints": 0,
+        "canonical": true
+      },
+      {
+        "path": "/learn/reduced-ratio",
+        "questions": 12,
+        "hints": 0,
+        "canonical": true
+      },
+      {
+        "path": "/learn/population-merge",
+        "questions": 12,
+        "hints": 0,
+        "canonical": true
+      },
+      {
+        "path": "/learn/cumulative-bands",
+        "questions": 12,
+        "hints": 0,
+        "canonical": true
+      },
+      {
+        "path": "/learn/aspect-fit",
+        "questions": 12,
+        "hints": 0,
+        "canonical": true
+      },
+      {
+        "path": "/learn/first-number-notebook",
+        "questions": 12,
+        "hints": 12,
+        "canonical": true
+      },
+      {
+        "path": "/learn/two-digit-strategies",
+        "questions": 12,
+        "hints": 12,
+        "canonical": true
+      },
+      {
+        "path": "/learn/groups-and-products",
+        "questions": 12,
+        "hints": 12,
+        "canonical": true
+      },
+      {
+        "path": "/learn/fraction-units-and-wholes",
+        "questions": 12,
+        "hints": 12,
+        "canonical": true
+      },
+      {
+        "path": "/learn/decimal-place-workshop",
+        "questions": 12,
+        "hints": 0,
+        "canonical": true
+      },
+      {
+        "path": "/learn/ratio-and-reference-whole",
+        "questions": 12,
+        "hints": 12,
+        "canonical": true
+      },
+      {
+        "path": "/learn/mass-without-container",
+        "questions": 12,
+        "hints": 0,
+        "canonical": true
+      },
+      {
+        "path": "/learn/paper-stack-thickness",
+        "questions": 4,
+        "hints": 0,
+        "canonical": true
+      },
+      {
+        "path": "/learn/graduated-jug-intervals",
+        "questions": 12,
+        "hints": 0,
+        "canonical": true
+      },
+      {
+        "path": "/learn/floating-solid-with-sinker",
+        "questions": 4,
+        "hints": 0,
+        "canonical": true
+      },
+      {
+        "path": "/learn/floating-boat-payload",
+        "questions": 4,
+        "hints": 0,
+        "canonical": true
+      },
+      {
+        "path": "/learn/percent-up-then-down",
+        "questions": 12,
+        "hints": 12,
+        "canonical": true
+      },
+      {
+        "path": "/learn/pythagoras-ladder-wall",
+        "questions": 12,
+        "hints": 12,
+        "canonical": true
+      },
+      {
+        "path": "/learn/cube-edge-doubling",
+        "questions": 12,
+        "hints": 12,
+        "canonical": true
+      },
+      {
+        "path": "/learn/count-on-from-bigger-addend",
+        "questions": 12,
+        "hints": 12,
+        "canonical": true
+      },
+      {
+        "path": "/learn/similar-triangles-shadow-height",
+        "questions": 12,
+        "hints": 12,
+        "canonical": true
+      },
+      {
+        "path": "/learn/prime-factor-tree",
+        "questions": 12,
+        "hints": 0,
+        "canonical": true
+      },
+      {
+        "path": "/learn/rounding-estimate-sum",
+        "questions": 12,
+        "hints": 0,
+        "canonical": true
+      },
+      {
+        "path": "/learn/scientific-notation-powers-ten",
+        "questions": 12,
+        "hints": 12,
+        "canonical": true
+      },
+      {
+        "path": "/learn/circle-area-radius",
+        "questions": 12,
+        "hints": 12,
+        "canonical": true
+      },
+      {
+        "path": "/learn/polygon-interior-angle-sum",
+        "questions": 12,
+        "hints": 12,
+        "canonical": true
+      },
+      {
+        "path": "/learn/clock-hour-half-hour",
+        "questions": 12,
+        "hints": 0,
+        "canonical": true
+      },
+      {
+        "path": "/learn/israeli-coins-make-amount",
+        "questions": 12,
+        "hints": 12,
+        "canonical": true
+      },
+      {
+        "path": "/learn/long-division-with-remainder",
+        "questions": 12,
+        "hints": 0,
+        "canonical": true
+      },
+      {
+        "path": "/learn/equivalent-fractions-number-line",
+        "questions": 12,
+        "hints": 0,
+        "canonical": true
+      },
+      {
+        "path": "/learn/add-fractions-unlike-denominators",
+        "questions": 12,
+        "hints": 0,
+        "canonical": true
+      },
+      {
+        "path": "/learn/decimal-times-ten-hundred-thousand",
+        "questions": 12,
+        "hints": 0,
+        "canonical": true
+      },
+      {
+        "path": "/learn/sieve-primes-to-fifty",
+        "questions": 12,
+        "hints": 0,
+        "canonical": true
+      },
+      {
+        "path": "/learn/mixed-number-improper-fraction",
+        "questions": 12,
+        "hints": 0,
+        "canonical": true
+      },
+      {
+        "path": "/learn/linear-equation-with-brackets",
+        "questions": 12,
+        "hints": 12,
+        "canonical": true
+      },
+      {
+        "path": "/learn/reverse-percentage-original-price",
+        "questions": 12,
+        "hints": 0,
+        "canonical": true
+      },
+      {
+        "path": "/learn/unit-price-best-buy",
+        "questions": 12,
+        "hints": 0,
+        "canonical": true
+      },
+      {
+        "path": "/learn/inverse-proportion-pumps-hours",
+        "questions": 12,
+        "hints": 12,
+        "canonical": true
+      },
+      {
+        "path": "/learn/mean-from-frequency-table",
+        "questions": 12,
+        "hints": 0,
+        "canonical": true
+      },
+      {
+        "path": "/learn/bubble-sort-comparisons-count",
+        "questions": 12,
+        "hints": 0,
+        "canonical": true
+      },
+      {
+        "path": "/learn/greater-less-signs-crocodile",
+        "questions": 12,
+        "hints": 12,
+        "canonical": true
+      },
+      {
+        "path": "/learn/take-away-subtraction-story",
+        "questions": 12,
+        "hints": 12,
+        "canonical": true
+      },
+      {
+        "path": "/learn/fraction-of-a-set-counters",
+        "questions": 12,
+        "hints": 0,
+        "canonical": true
+      },
+      {
+        "path": "/learn/clock-five-minute-steps",
+        "questions": 12,
+        "hints": 0,
+        "canonical": true
+      },
+      {
+        "path": "/learn/negative-base-square-order",
+        "questions": 12,
+        "hints": 12,
+        "canonical": true
+      },
+      {
+        "path": "/learn/distance-two-points-pythagoras",
+        "questions": 12,
+        "hints": 12,
+        "canonical": true
+      },
+      {
+        "path": "/learn/ring-area-annulus",
+        "questions": 12,
+        "hints": 12,
+        "canonical": true
+      },
+      {
+        "path": "/learn/cylinder-label-lateral-area",
+        "questions": 12,
+        "hints": 12,
+        "canonical": true
+      },
+      {
+        "path": "/learn/two-coins-sample-space",
+        "questions": 12,
+        "hints": 12,
+        "canonical": true
+      },
+      {
+        "path": "/learn/two-dice-sum-table",
+        "questions": 12,
+        "hints": 12,
+        "canonical": true
+      },
+      {
+        "path": "/learn/scientific-notation-multiply",
+        "questions": 12,
+        "hints": 12,
+        "canonical": true
+      },
+      {
+        "path": "/learn/pocket-money-savings-goal",
+        "questions": 12,
+        "hints": 0,
+        "canonical": true
+      },
+      {
+        "path": "/learn/needs-versus-wants",
+        "questions": 12,
+        "hints": 0,
+        "canonical": true
+      },
+      {
+        "path": "/learn/selection-sort-swaps",
+        "questions": 12,
+        "hints": 0,
+        "canonical": true
+      },
+      {
+        "path": "/learn/halve-tens-and-ones-separately",
+        "questions": 12,
+        "hints": 12,
+        "canonical": true
+      },
+      {
+        "path": "/learn/hundreds-regroup-as-tens",
+        "questions": 12,
+        "hints": 12,
+        "canonical": true
+      },
+      {
+        "path": "/learn/rel-freq-estimate",
+        "questions": 12,
+        "hints": 12,
+        "canonical": true
+      },
+      {
+        "path": "/learn/pixel-density-print-size",
+        "questions": 12,
+        "hints": 0,
+        "canonical": true
+      },
+      {
+        "path": "/learn/lossy-vs-lossless-files",
+        "questions": 12,
+        "hints": 0,
+        "canonical": true
+      },
+      {
+        "path": "/learn/decimal-to-binary",
+        "questions": 12,
+        "hints": 0,
+        "canonical": true
+      },
+      {
+        "path": "/learn/binary-add-carry",
+        "questions": 12,
+        "hints": 0,
+        "canonical": true
+      },
+      {
+        "path": "/learn/double-one-halve-other",
+        "questions": 12,
+        "hints": 12,
+        "canonical": true
+      },
+      {
+        "path": "/learn/whole-from-unit-fraction",
+        "questions": 12,
+        "hints": 0,
+        "canonical": true
+      },
+      {
+        "path": "/learn/same-numerator-compare",
+        "questions": 12,
+        "hints": 12,
+        "canonical": true
+      },
+      {
+        "path": "/learn/picture-frame-area-subtract",
+        "questions": 12,
+        "hints": 0,
+        "canonical": true
+      },
+      {
+        "path": "/learn/two-dice-difference-table",
+        "questions": 12,
+        "hints": 12,
+        "canonical": true
+      },
+      {
+        "path": "/learn/median-from-frequency-table",
+        "questions": 12,
+        "hints": 0,
+        "canonical": true
+      },
+      {
+        "path": "/learn/gamblers-fallacy-coin-streak",
+        "questions": 12,
+        "hints": 12,
+        "canonical": true
+      },
+      {
+        "path": "/learn/simple-random-sample-lottery",
+        "questions": 12,
+        "hints": 0,
+        "canonical": true
+      },
+      {
+        "path": "/learn/grade-one-shapes-on-the-paper-table",
+        "questions": 12,
+        "hints": 12,
+        "canonical": true
+      },
+      {
+        "path": "/learn/grade-two-rectangle-rows-and-shares",
+        "questions": 12,
+        "hints": 12,
+        "canonical": true
+      },
+      {
+        "path": "/learn/grade-three-balance-a-parcel",
+        "questions": 12,
+        "hints": 0,
+        "canonical": true
+      },
+      {
+        "path": "/learn/grade-three-water-deliveries",
+        "questions": 12,
+        "hints": 0,
+        "canonical": true
+      },
+      {
+        "path": "/learn/grade-three-mosaic-area",
+        "questions": 12,
+        "hints": 0,
+        "canonical": true
+      },
+      {
+        "path": "/learn/grade-three-divide-a-floor",
+        "questions": 12,
+        "hints": 0,
+        "canonical": true
+      },
+      {
+        "path": "/learn/grade-three-ribbon-perimeter",
+        "questions": 12,
+        "hints": 0,
+        "canonical": true
+      },
+      {
+        "path": "/learn/grade-three-missing-side",
+        "questions": 12,
+        "hints": 0,
+        "canonical": true
+      },
+      {
+        "path": "/learn/grade-three-picture-graph-key",
+        "questions": 12,
+        "hints": 0,
+        "canonical": true
+      },
+      {
+        "path": "/learn/grade-three-scaled-bar-comparison",
+        "questions": 12,
+        "hints": 0,
+        "canonical": true
+      },
+      {
+        "path": "/learn/set-union-unique-visitors",
+        "questions": 12,
+        "hints": 0,
+        "canonical": true
+      },
+      {
+        "path": "/learn/set-union-probability",
+        "questions": 12,
+        "hints": 0,
+        "canonical": true
+      },
+      {
+        "path": "/learn/two-way-table-denominator",
+        "questions": 12,
+        "hints": 0,
+        "canonical": true
+      },
+      {
+        "path": "/learn/table-event-independence",
+        "questions": 12,
+        "hints": 0,
+        "canonical": true
+      },
+      {
+        "path": "/learn/percent-error-reference",
+        "questions": 12,
+        "hints": 0,
+        "canonical": true
+      },
+      {
+        "path": "/learn/uptime-percent",
+        "questions": 12,
+        "hints": 0,
+        "canonical": true
+      },
+      {
+        "path": "/learn/sample-count-projection",
+        "questions": 12,
+        "hints": 0,
+        "canonical": true
+      },
+      {
+        "path": "/learn/repeated-sample-range",
+        "questions": 12,
+        "hints": 0,
+        "canonical": true
+      },
+      {
+        "path": "/learn/mean-absolute-distance",
+        "questions": 12,
+        "hints": 0,
+        "canonical": true
+      },
+      {
+        "path": "/learn/compare-means-by-spread",
+        "questions": 12,
+        "hints": 0,
+        "canonical": true
+      }
+    ],
+    "acceptedNewOnProduction": 0,
+    "source": "https://www.gov.uk/government/publications/national-curriculum-in-england-mathematics-programmes-of-study/national-curriculum-in-england-mathematics-programmes-of-study#key-stage-3",
+    "sourceSha256": "83aaa033335f7ac2570dddc0e46333e61c593d2a493f87d39159a433c67f216a",
+    "independentCalculations": 48,
+    "isolatedJobCheck": "Isolated two cycles identical, daily and weekly closed reports, one preview error threshold alert",
+    "testsPassed": 1424,
+    "typecheck": "pass",
+    "productionBuild": "pass",
+    "printChecks": [
+      {
+        "slug": "two-coins-sample-space",
+        "checkedTasks": 12,
+        "pages": 8,
+        "qrMatched": 8,
+        "watermarks": 8,
+        "originalHash": "c26be1fbe79caa27be757f5fc50565bfbea9a731ebe6d2485110ed50c06553ee",
+        "previewHash": "a62f2c0c2a2a54090685c8d13981a8bc0670ad3efb1b255a197be85bc59d0b8f",
+        "firstPageMeanDiff": 0.716
+      },
+      {
+        "slug": "two-dice-sum-table",
+        "checkedTasks": 12,
+        "pages": 8,
+        "qrMatched": 8,
+        "watermarks": 8,
+        "originalHash": "27a60d8d2b240412a2f5bdfb718b3edc292614f4c82204b1c917523fe0c2d1ef",
+        "previewHash": "8304a258e0734544b23f5d6d48d75676897e921315b55ac36f27ddc09058da5d",
+        "firstPageMeanDiff": 0.76
+      },
+      {
+        "slug": "two-dice-difference-table",
+        "checkedTasks": 12,
+        "pages": 8,
+        "qrMatched": 8,
+        "watermarks": 8,
+        "originalHash": "36a2f0e7ab2816d879503db978fa9014f1cd0f3ecd43c475656c9f7f5d08ea1a",
+        "previewHash": "543aa235eb3aff2572d6d6d606e557d6f5a2108a3135e67c504e04bdfd0f39c3",
+        "firstPageMeanDiff": 1.027
+      },
+      {
+        "slug": "rel-freq-estimate",
+        "checkedTasks": 12,
+        "pages": 8,
+        "qrMatched": 8,
+        "watermarks": 8,
+        "originalHash": "17e6155956be7d34690cbc6c7f40887f26d2c62f01dcad984cf1e056f50c6929",
+        "previewHash": "56fde0740b884f6a49c9859e62a5a4fe410b8eac53b64b62b5e50cf478a12514",
+        "firstPageMeanDiff": 1.741
+      }
+    ],
+    "fileAccess": [
+      {
+        "slug": "two-coins-sample-space",
+        "guest": 401,
+        "other": 403,
+        "owner": 200
+      },
+      {
+        "slug": "two-dice-sum-table",
+        "guest": 401,
+        "other": 403,
+        "owner": 200
+      },
+      {
+        "slug": "two-dice-difference-table",
+        "guest": 401,
+        "other": 403,
+        "owner": 200
+      },
+      {
+        "slug": "rel-freq-estimate",
+        "guest": 401,
+        "other": 403,
+        "owner": 200
+      }
+    ],
+    "publicJourneys": [
+      {
+        "jump": true,
+        "path": "/learn/two-coins-sample-space",
+        "width": 320,
+        "violations": [],
+        "hints": 12,
+        "noOverflow": true,
+        "rtl": true
+      },
+      {
+        "jump": true,
+        "path": "/learn/two-coins-sample-space",
+        "width": 390,
+        "violations": [],
+        "hints": 12,
+        "noOverflow": true,
+        "rtl": true
+      },
+      {
+        "jump": true,
+        "path": "/learn/two-coins-sample-space",
+        "width": 430,
+        "violations": [],
+        "hints": 12,
+        "noOverflow": true,
+        "rtl": true
+      },
+      {
+        "jump": true,
+        "path": "/learn/two-coins-sample-space",
+        "width": 768,
+        "violations": [],
+        "hints": 12,
+        "noOverflow": true,
+        "rtl": true
+      },
+      {
+        "jump": true,
+        "path": "/learn/two-coins-sample-space",
+        "width": 1440,
+        "violations": [],
+        "hints": 12,
+        "noOverflow": true,
+        "rtl": true
+      },
+      {
+        "jump": true,
+        "path": "/learn/two-dice-sum-table",
+        "width": 320,
+        "violations": [],
+        "hints": 12,
+        "noOverflow": true,
+        "rtl": true
+      },
+      {
+        "jump": true,
+        "path": "/learn/two-dice-sum-table",
+        "width": 390,
+        "violations": [],
+        "hints": 12,
+        "noOverflow": true,
+        "rtl": true
+      },
+      {
+        "jump": true,
+        "path": "/learn/two-dice-sum-table",
+        "width": 430,
+        "violations": [],
+        "hints": 12,
+        "noOverflow": true,
+        "rtl": true
+      },
+      {
+        "jump": true,
+        "path": "/learn/two-dice-sum-table",
+        "width": 768,
+        "violations": [],
+        "hints": 12,
+        "noOverflow": true,
+        "rtl": true
+      },
+      {
+        "jump": true,
+        "path": "/learn/two-dice-sum-table",
+        "width": 1440,
+        "violations": [],
+        "hints": 12,
+        "noOverflow": true,
+        "rtl": true
+      },
+      {
+        "jump": true,
+        "path": "/learn/two-dice-difference-table",
+        "width": 320,
+        "violations": [],
+        "hints": 12,
+        "noOverflow": true,
+        "rtl": true
+      },
+      {
+        "jump": true,
+        "path": "/learn/two-dice-difference-table",
+        "width": 390,
+        "violations": [],
+        "hints": 12,
+        "noOverflow": true,
+        "rtl": true
+      },
+      {
+        "jump": true,
+        "path": "/learn/two-dice-difference-table",
+        "width": 430,
+        "violations": [],
+        "hints": 12,
+        "noOverflow": true,
+        "rtl": true
+      },
+      {
+        "jump": true,
+        "path": "/learn/two-dice-difference-table",
+        "width": 768,
+        "violations": [],
+        "hints": 12,
+        "noOverflow": true,
+        "rtl": true
+      },
+      {
+        "jump": true,
+        "path": "/learn/two-dice-difference-table",
+        "width": 1440,
+        "violations": [],
+        "hints": 12,
+        "noOverflow": true,
+        "rtl": true
+      },
+      {
+        "jump": true,
+        "path": "/learn/rel-freq-estimate",
+        "width": 320,
+        "violations": [],
+        "hints": 12,
+        "noOverflow": true,
+        "rtl": true
+      },
+      {
+        "jump": true,
+        "path": "/learn/rel-freq-estimate",
+        "width": 390,
+        "violations": [],
+        "hints": 12,
+        "noOverflow": true,
+        "rtl": true
+      },
+      {
+        "jump": true,
+        "path": "/learn/rel-freq-estimate",
+        "width": 430,
+        "violations": [],
+        "hints": 12,
+        "noOverflow": true,
+        "rtl": true
+      },
+      {
+        "jump": true,
+        "path": "/learn/rel-freq-estimate",
+        "width": 768,
+        "violations": [],
+        "hints": 12,
+        "noOverflow": true,
+        "rtl": true
+      },
+      {
+        "jump": true,
+        "path": "/learn/rel-freq-estimate",
+        "width": 1440,
+        "violations": [],
+        "hints": 12,
+        "noOverflow": true,
+        "rtl": true
+      }
+    ],
+    "localRoles": {
+      "guest": {
+        "page": 307,
+        "csv": 307,
+        "cache": "private, no-store, max-age=0",
+        "csvCache": "private, no-store, max-age=0",
+        "robots": "noindex, nofollow, noarchive",
+        "ga": false,
+        "search": 307,
+        "providerUnavailable": false
+      },
+      "admin": {
+        "page": 404,
+        "csv": 403,
+        "cache": "private, no-store, max-age=0",
+        "csvCache": "private, no-store, max-age=0",
+        "robots": "noindex, nofollow, noarchive",
+        "ga": false,
+        "search": 200,
+        "providerUnavailable": false
+      },
+      "national": {
+        "page": 200,
+        "csv": 200,
+        "cache": "private, no-store, max-age=0",
+        "csvCache": "private, no-store, max-age=0",
+        "robots": "noindex, nofollow, noarchive",
+        "ga": true,
+        "search": 200,
+        "providerUnavailable": true,
+        "bingUnconfigured": true,
+        "historyTest": {
+          "complete": 2,
+          "partial": 1,
+          "openAlert": 1,
+          "invalidAlert": 1,
+          "rawExposed": false,
+          "widths": [
+            320,
+            390,
+            430,
+            768,
+            1440
+          ]
+        },
+        "bySource": {
+          "held": [
+            3,
+            2
+          ],
+          "rawExposed": false,
+          "widths": [
+            320,
+            390,
+            430,
+            768,
+            1440
+          ]
+        },
+        "evidenceFixture": {
+          "held": 5,
+          "publicationDate": 2,
+          "feedItem": 1,
+          "legacy": 1,
+          "other": 1,
+          "rawTextExposed": false
+        },
+        "newsFixture": {
+          "count": 2,
+          "totalDaysMet": 2,
+          "shortfall": 37,
+          "widths": [
+            320,
+            390,
+            430,
+            768,
+            1440
+          ]
+        }
+      }
+    },
+    "simulatedProviderChecks": [
+      "guest no fixture data",
+      "admin no fixture data",
+      "Bing matched 5/100; one incomplete, one conflict, no credential",
+      "paired views cancel, small counts hidden",
+      "GA4 and Bing compared 320",
+      "GA4 and Bing compared 390",
+      "GA4 and Bing compared 430",
+      "GA4 and Bing compared 768",
+      "GA4 and Bing compared 1440",
+      "national missing rank and missing current page suppressed",
+      "paired page CTR, scoped accessibility passed 320",
+      "320 CTR change, missing rank, overflow 0",
+      "paired page CTR, scoped accessibility passed 390",
+      "390 CTR change, missing rank, overflow 0",
+      "paired page CTR, scoped accessibility passed 430",
+      "430 CTR change, missing rank, overflow 0",
+      "paired page CTR, scoped accessibility passed 768",
+      "768 CTR change, missing rank, overflow 0",
+      "paired page CTR, scoped accessibility passed 1440",
+      "1440 CTR change, missing rank, overflow 0"
+    ]
+  }
+}
