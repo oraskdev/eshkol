@@ -1,0 +1,2593 @@
+{
+  "verifiedAt": "2026-12-14T20:42:42.754136+00:00",
+  "release": "848241482d20a1db63389fc6db22514c59e94fd9",
+  "deployment": "dep-dcg52c97lnhs739olcq0",
+  "previous": "9b8a77c169962fb60b52d789d023e09e0a104ac6",
+  "ci": {
+    "run": "https://github.com/oraskdev/eshkol/actions/runs/49381887310/job/151982470806",
+    "passed": "2026-12-14T20:26:25Z"
+  },
+  "localTestsPassed": 1471,
+  "newsCI": {
+    "run": "https://github.com/oraskdev/eshkol/actions/runs/49373886190/job/151953797146",
+    "passed": "2026-12-14T19:50:32Z"
+  },
+  "newsDeployment": "dep-dcg4h897lnhs739nhns0",
+  "calendarRelease": "2d74423a9b9a5ff7bf1d6eee1d7d738c519b9e32",
+  "sourceCheck": {
+    "checked": "2026-12-14T19:19:28.378Z",
+    "issued": [
+      {
+        "slug": "braude-patent-application-headline",
+        "channel": "news",
+        "resource": "craap-test-website-evaluation"
+      },
+      {
+        "slug": "braude-ai-exponential-growth-class",
+        "channel": "news",
+        "resource": "linear-vs-exponential-growth"
+      },
+      {
+        "slug": "boise-baja-team-clock",
+        "channel": "news",
+        "resource": "average-acceleration-speed-change"
+      },
+      {
+        "slug": "ecu-score-scholarships",
+        "channel": "news",
+        "resource": "tempo-italian-words"
+      },
+      {
+        "slug": "uwf-fisheries-robot-hand",
+        "channel": "news",
+        "resource": "cer-paragraph-reasoning-bridge"
+      },
+      {
+        "slug": "rise-research-school-day",
+        "channel": "news",
+        "resource": "cer-paragraph-reasoning-bridge"
+      },
+      {
+        "slug": "berkeley-ukraine-library-search",
+        "channel": "news",
+        "resource": "craap-test-website-evaluation"
+      },
+      {
+        "slug": "bampfa-film-archive-class",
+        "channel": "news",
+        "resource": "summary-organizer-by-text-structure"
+      },
+      {
+        "slug": "berkeley-clocks-in-orbit",
+        "channel": "news",
+        "resource": "jupiter-distance-in-au"
+      },
+      {
+        "slug": "cordoba-ai-historical-spelling",
+        "channel": "news",
+        "resource": "informational-summary-delete-generalize"
+      }
+    ],
+    "checks": 10,
+    "cycles": 2,
+    "environment": "isolated"
+  },
+  "directives": {
+    "release": "848241482d20a1db63389fc6db22514c59e94fd9",
+    "checked": "2026-12-14T20:42:01.863494+00:00",
+    "rows": [
+      {
+        "path": "/news/editorial",
+        "robots": "index, follow, max-image-preview:large",
+        "status": 200,
+        "allowed": true
+      },
+      {
+        "path": "/news",
+        "robots": "index, follow, max-image-preview:large",
+        "status": 200,
+        "allowed": true
+      },
+      {
+        "path": "/news/braude-patent-application-headline",
+        "robots": "index, follow, max-image-preview:large",
+        "status": 200,
+        "allowed": true
+      },
+      {
+        "path": "/news/braude-ai-exponential-growth-class",
+        "robots": "index, follow, max-image-preview:large",
+        "status": 200,
+        "allowed": true
+      },
+      {
+        "path": "/news/boise-baja-team-clock",
+        "robots": "index, follow, max-image-preview:large",
+        "status": 200,
+        "allowed": true
+      },
+      {
+        "path": "/news/ecu-score-scholarships",
+        "robots": "index, follow, max-image-preview:large",
+        "status": 200,
+        "allowed": true
+      },
+      {
+        "path": "/news/uwf-fisheries-robot-hand",
+        "robots": "index, follow, max-image-preview:large",
+        "status": 200,
+        "allowed": true
+      },
+      {
+        "path": "/news/rise-research-school-day",
+        "robots": "index, follow, max-image-preview:large",
+        "status": 200,
+        "allowed": true
+      },
+      {
+        "path": "/news/berkeley-ukraine-library-search",
+        "robots": "index, follow, max-image-preview:large",
+        "status": 200,
+        "allowed": true
+      },
+      {
+        "path": "/news/bampfa-film-archive-class",
+        "robots": "index, follow, max-image-preview:large",
+        "status": 200,
+        "allowed": true
+      },
+      {
+        "path": "/news/berkeley-clocks-in-orbit",
+        "robots": "index, follow, max-image-preview:large",
+        "status": 200,
+        "allowed": true
+      },
+      {
+        "path": "/news/cordoba-ai-historical-spelling",
+        "robots": "index, follow, max-image-preview:large",
+        "status": 200,
+        "allowed": true
+      },
+      {
+        "path": "/ar/news",
+        "robots": "index, follow, max-image-preview:large",
+        "status": 200,
+        "allowed": true
+      },
+      {
+        "path": "/ar/news/braude-patent-application-headline",
+        "robots": "index, follow, max-image-preview:large",
+        "status": 200,
+        "allowed": true
+      },
+      {
+        "path": "/ar/news/braude-ai-exponential-growth-class",
+        "robots": "index, follow, max-image-preview:large",
+        "status": 200,
+        "allowed": true
+      },
+      {
+        "path": "/ar/news/boise-baja-team-clock",
+        "robots": "index, follow, max-image-preview:large",
+        "status": 200,
+        "allowed": true
+      },
+      {
+        "path": "/ar/news/ecu-score-scholarships",
+        "robots": "index, follow, max-image-preview:large",
+        "status": 200,
+        "allowed": true
+      },
+      {
+        "path": "/ar/news/uwf-fisheries-robot-hand",
+        "robots": "index, follow, max-image-preview:large",
+        "status": 200,
+        "allowed": true
+      },
+      {
+        "path": "/ar/news/rise-research-school-day",
+        "robots": "index, follow, max-image-preview:large",
+        "status": 200,
+        "allowed": true
+      },
+      {
+        "path": "/ar/news/berkeley-ukraine-library-search",
+        "robots": "index, follow, max-image-preview:large",
+        "status": 200,
+        "allowed": true
+      },
+      {
+        "path": "/ar/news/bampfa-film-archive-class",
+        "robots": "index, follow, max-image-preview:large",
+        "status": 200,
+        "allowed": true
+      },
+      {
+        "path": "/ar/news/berkeley-clocks-in-orbit",
+        "robots": "index, follow, max-image-preview:large",
+        "status": 200,
+        "allowed": true
+      },
+      {
+        "path": "/ar/news/cordoba-ai-historical-spelling",
+        "robots": "index, follow, max-image-preview:large",
+        "status": 200,
+        "allowed": true
+      },
+      {
+        "path": "/ru/news",
+        "robots": "index, follow, max-image-preview:large",
+        "status": 200,
+        "allowed": true
+      },
+      {
+        "path": "/ru/news/braude-patent-application-headline",
+        "robots": "index, follow, max-image-preview:large",
+        "status": 200,
+        "allowed": true
+      },
+      {
+        "path": "/ru/news/braude-ai-exponential-growth-class",
+        "robots": "index, follow, max-image-preview:large",
+        "status": 200,
+        "allowed": true
+      },
+      {
+        "path": "/ru/news/boise-baja-team-clock",
+        "robots": "index, follow, max-image-preview:large",
+        "status": 200,
+        "allowed": true
+      },
+      {
+        "path": "/ru/news/ecu-score-scholarships",
+        "robots": "index, follow, max-image-preview:large",
+        "status": 200,
+        "allowed": true
+      },
+      {
+        "path": "/ru/news/uwf-fisheries-robot-hand",
+        "robots": "index, follow, max-image-preview:large",
+        "status": 200,
+        "allowed": true
+      },
+      {
+        "path": "/ru/news/rise-research-school-day",
+        "robots": "index, follow, max-image-preview:large",
+        "status": 200,
+        "allowed": true
+      },
+      {
+        "path": "/ru/news/berkeley-ukraine-library-search",
+        "robots": "index, follow, max-image-preview:large",
+        "status": 200,
+        "allowed": true
+      },
+      {
+        "path": "/ru/news/bampfa-film-archive-class",
+        "robots": "index, follow, max-image-preview:large",
+        "status": 200,
+        "allowed": true
+      },
+      {
+        "path": "/ru/news/berkeley-clocks-in-orbit",
+        "robots": "index, follow, max-image-preview:large",
+        "status": 200,
+        "allowed": true
+      },
+      {
+        "path": "/ru/news/cordoba-ai-historical-spelling",
+        "robots": "index, follow, max-image-preview:large",
+        "status": 200,
+        "allowed": true
+      },
+      {
+        "path": "/en/news",
+        "robots": "index, follow, max-image-preview:large",
+        "status": 200,
+        "allowed": true
+      },
+      {
+        "path": "/en/news/braude-patent-application-headline",
+        "robots": "index, follow, max-image-preview:large",
+        "status": 200,
+        "allowed": true
+      },
+      {
+        "path": "/en/news/braude-ai-exponential-growth-class",
+        "robots": "index, follow, max-image-preview:large",
+        "status": 200,
+        "allowed": true
+      },
+      {
+        "path": "/en/news/boise-baja-team-clock",
+        "robots": "index, follow, max-image-preview:large",
+        "status": 200,
+        "allowed": true
+      },
+      {
+        "path": "/en/news/ecu-score-scholarships",
+        "robots": "index, follow, max-image-preview:large",
+        "status": 200,
+        "allowed": true
+      },
+      {
+        "path": "/en/news/uwf-fisheries-robot-hand",
+        "robots": "index, follow, max-image-preview:large",
+        "status": 200,
+        "allowed": true
+      },
+      {
+        "path": "/en/news/rise-research-school-day",
+        "robots": "index, follow, max-image-preview:large",
+        "status": 200,
+        "allowed": true
+      },
+      {
+        "path": "/en/news/berkeley-ukraine-library-search",
+        "robots": "index, follow, max-image-preview:large",
+        "status": 200,
+        "allowed": true
+      },
+      {
+        "path": "/en/news/bampfa-film-archive-class",
+        "robots": "index, follow, max-image-preview:large",
+        "status": 200,
+        "allowed": true
+      },
+      {
+        "path": "/en/news/berkeley-clocks-in-orbit",
+        "robots": "index, follow, max-image-preview:large",
+        "status": 200,
+        "allowed": true
+      },
+      {
+        "path": "/en/news/cordoba-ai-historical-spelling",
+        "robots": "index, follow, max-image-preview:large",
+        "status": 200,
+        "allowed": true
+      },
+      {
+        "path": "/media/editorial/braude-patent-application-headline/wide.webp?v=c3",
+        "robots": "index, follow, max-image-preview:large",
+        "status": 200,
+        "allowed": true
+      },
+      {
+        "path": "/media/editorial/braude-patent-application-headline/standard.webp?v=c3",
+        "robots": "index, follow, max-image-preview:large",
+        "status": 200,
+        "allowed": true
+      },
+      {
+        "path": "/media/editorial/braude-patent-application-headline/square.webp?v=c3",
+        "robots": "index, follow, max-image-preview:large",
+        "status": 200,
+        "allowed": true
+      },
+      {
+        "path": "/media/editorial/braude-patent-application-headline/card.webp?v=c3",
+        "robots": "index, follow, max-image-preview:large",
+        "status": 200,
+        "allowed": true
+      },
+      {
+        "path": "/media/editorial/braude-ai-exponential-growth-class/wide.webp?v=c3",
+        "robots": "index, follow, max-image-preview:large",
+        "status": 200,
+        "allowed": true
+      },
+      {
+        "path": "/media/editorial/braude-ai-exponential-growth-class/standard.webp?v=c3",
+        "robots": "index, follow, max-image-preview:large",
+        "status": 200,
+        "allowed": true
+      },
+      {
+        "path": "/media/editorial/braude-ai-exponential-growth-class/square.webp?v=c3",
+        "robots": "index, follow, max-image-preview:large",
+        "status": 200,
+        "allowed": true
+      },
+      {
+        "path": "/media/editorial/braude-ai-exponential-growth-class/card.webp?v=c3",
+        "robots": "index, follow, max-image-preview:large",
+        "status": 200,
+        "allowed": true
+      },
+      {
+        "path": "/media/editorial/boise-baja-team-clock/wide.webp?v=c3",
+        "robots": "index, follow, max-image-preview:large",
+        "status": 200,
+        "allowed": true
+      },
+      {
+        "path": "/media/editorial/boise-baja-team-clock/standard.webp?v=c3",
+        "robots": "index, follow, max-image-preview:large",
+        "status": 200,
+        "allowed": true
+      },
+      {
+        "path": "/media/editorial/boise-baja-team-clock/square.webp?v=c3",
+        "robots": "index, follow, max-image-preview:large",
+        "status": 200,
+        "allowed": true
+      },
+      {
+        "path": "/media/editorial/boise-baja-team-clock/card.webp?v=c3",
+        "robots": "index, follow, max-image-preview:large",
+        "status": 200,
+        "allowed": true
+      },
+      {
+        "path": "/media/editorial/ecu-score-scholarships/wide.webp?v=c3",
+        "robots": "index, follow, max-image-preview:large",
+        "status": 200,
+        "allowed": true
+      },
+      {
+        "path": "/media/editorial/ecu-score-scholarships/standard.webp?v=c3",
+        "robots": "index, follow, max-image-preview:large",
+        "status": 200,
+        "allowed": true
+      },
+      {
+        "path": "/media/editorial/ecu-score-scholarships/square.webp?v=c3",
+        "robots": "index, follow, max-image-preview:large",
+        "status": 200,
+        "allowed": true
+      },
+      {
+        "path": "/media/editorial/ecu-score-scholarships/card.webp?v=c3",
+        "robots": "index, follow, max-image-preview:large",
+        "status": 200,
+        "allowed": true
+      },
+      {
+        "path": "/media/editorial/uwf-fisheries-robot-hand/wide.webp?v=c3",
+        "robots": "index, follow, max-image-preview:large",
+        "status": 200,
+        "allowed": true
+      },
+      {
+        "path": "/media/editorial/uwf-fisheries-robot-hand/standard.webp?v=c3",
+        "robots": "index, follow, max-image-preview:large",
+        "status": 200,
+        "allowed": true
+      },
+      {
+        "path": "/media/editorial/uwf-fisheries-robot-hand/square.webp?v=c3",
+        "robots": "index, follow, max-image-preview:large",
+        "status": 200,
+        "allowed": true
+      },
+      {
+        "path": "/media/editorial/uwf-fisheries-robot-hand/card.webp?v=c3",
+        "robots": "index, follow, max-image-preview:large",
+        "status": 200,
+        "allowed": true
+      },
+      {
+        "path": "/media/editorial/rise-research-school-day/wide.webp?v=c3",
+        "robots": "index, follow, max-image-preview:large",
+        "status": 200,
+        "allowed": true
+      },
+      {
+        "path": "/media/editorial/rise-research-school-day/standard.webp?v=c3",
+        "robots": "index, follow, max-image-preview:large",
+        "status": 200,
+        "allowed": true
+      },
+      {
+        "path": "/media/editorial/rise-research-school-day/square.webp?v=c3",
+        "robots": "index, follow, max-image-preview:large",
+        "status": 200,
+        "allowed": true
+      },
+      {
+        "path": "/media/editorial/rise-research-school-day/card.webp?v=c3",
+        "robots": "index, follow, max-image-preview:large",
+        "status": 200,
+        "allowed": true
+      },
+      {
+        "path": "/media/editorial/berkeley-ukraine-library-search/wide.webp?v=c3",
+        "robots": "index, follow, max-image-preview:large",
+        "status": 200,
+        "allowed": true
+      },
+      {
+        "path": "/media/editorial/berkeley-ukraine-library-search/standard.webp?v=c3",
+        "robots": "index, follow, max-image-preview:large",
+        "status": 200,
+        "allowed": true
+      },
+      {
+        "path": "/media/editorial/berkeley-ukraine-library-search/square.webp?v=c3",
+        "robots": "index, follow, max-image-preview:large",
+        "status": 200,
+        "allowed": true
+      },
+      {
+        "path": "/media/editorial/berkeley-ukraine-library-search/card.webp?v=c3",
+        "robots": "index, follow, max-image-preview:large",
+        "status": 200,
+        "allowed": true
+      },
+      {
+        "path": "/media/editorial/bampfa-film-archive-class/wide.webp?v=c3",
+        "robots": "index, follow, max-image-preview:large",
+        "status": 200,
+        "allowed": true
+      },
+      {
+        "path": "/media/editorial/bampfa-film-archive-class/standard.webp?v=c3",
+        "robots": "index, follow, max-image-preview:large",
+        "status": 200,
+        "allowed": true
+      },
+      {
+        "path": "/media/editorial/bampfa-film-archive-class/square.webp?v=c3",
+        "robots": "index, follow, max-image-preview:large",
+        "status": 200,
+        "allowed": true
+      },
+      {
+        "path": "/media/editorial/bampfa-film-archive-class/card.webp?v=c3",
+        "robots": "index, follow, max-image-preview:large",
+        "status": 200,
+        "allowed": true
+      },
+      {
+        "path": "/media/editorial/berkeley-clocks-in-orbit/wide.webp?v=c3",
+        "robots": "index, follow, max-image-preview:large",
+        "status": 200,
+        "allowed": true
+      },
+      {
+        "path": "/media/editorial/berkeley-clocks-in-orbit/standard.webp?v=c3",
+        "robots": "index, follow, max-image-preview:large",
+        "status": 200,
+        "allowed": true
+      },
+      {
+        "path": "/media/editorial/berkeley-clocks-in-orbit/square.webp?v=c3",
+        "robots": "index, follow, max-image-preview:large",
+        "status": 200,
+        "allowed": true
+      },
+      {
+        "path": "/media/editorial/berkeley-clocks-in-orbit/card.webp?v=c3",
+        "robots": "index, follow, max-image-preview:large",
+        "status": 200,
+        "allowed": true
+      },
+      {
+        "path": "/media/editorial/cordoba-ai-historical-spelling/wide.webp?v=c3",
+        "robots": "index, follow, max-image-preview:large",
+        "status": 200,
+        "allowed": true
+      },
+      {
+        "path": "/media/editorial/cordoba-ai-historical-spelling/standard.webp?v=c3",
+        "robots": "index, follow, max-image-preview:large",
+        "status": 200,
+        "allowed": true
+      },
+      {
+        "path": "/media/editorial/cordoba-ai-historical-spelling/square.webp?v=c3",
+        "robots": "index, follow, max-image-preview:large",
+        "status": 200,
+        "allowed": true
+      },
+      {
+        "path": "/media/editorial/cordoba-ai-historical-spelling/card.webp?v=c3",
+        "robots": "index, follow, max-image-preview:large",
+        "status": 200,
+        "allowed": true
+      }
+    ]
+  },
+  "failedHeaders": {
+    "release": "9b8a77c169962fb60b52d789d023e09e0a104ac6",
+    "checked": "2026-12-14T20:11:15.380302+00:00",
+    "rows": [
+      {
+        "path": "/news/editorial",
+        "robots": "index, follow, max-image-preview:large",
+        "status": 200,
+        "allowed": true
+      },
+      {
+        "path": "/news",
+        "robots": "index, follow, max-image-preview:large",
+        "status": 200,
+        "allowed": true
+      },
+      {
+        "path": "/news/braude-patent-application-headline",
+        "robots": "index, follow, max-image-preview:large",
+        "status": 200,
+        "allowed": true
+      },
+      {
+        "path": "/news/braude-ai-exponential-growth-class",
+        "robots": "index, follow, max-image-preview:large",
+        "status": 200,
+        "allowed": true
+      },
+      {
+        "path": "/news/boise-baja-team-clock",
+        "robots": "index, follow, max-image-preview:large",
+        "status": 200,
+        "allowed": true
+      },
+      {
+        "path": "/news/ecu-score-scholarships",
+        "robots": "index, follow, max-image-preview:large",
+        "status": 200,
+        "allowed": true
+      },
+      {
+        "path": "/news/uwf-fisheries-robot-hand",
+        "robots": "index, follow, max-image-preview:large",
+        "status": 200,
+        "allowed": true
+      },
+      {
+        "path": "/news/rise-research-school-day",
+        "robots": "index, follow, max-image-preview:large",
+        "status": 200,
+        "allowed": true
+      },
+      {
+        "path": "/news/berkeley-ukraine-library-search",
+        "robots": "index, follow, max-image-preview:large",
+        "status": 200,
+        "allowed": true
+      },
+      {
+        "path": "/news/bampfa-film-archive-class",
+        "robots": "index, follow, max-image-preview:large",
+        "status": 200,
+        "allowed": true
+      },
+      {
+        "path": "/news/berkeley-clocks-in-orbit",
+        "robots": "index, follow, max-image-preview:large",
+        "status": 200,
+        "allowed": true
+      },
+      {
+        "path": "/news/cordoba-ai-historical-spelling",
+        "robots": "index, follow, max-image-preview:large",
+        "status": 200,
+        "allowed": true
+      },
+      {
+        "path": "/ar/news",
+        "robots": "index, follow, max-image-preview:large",
+        "status": 200,
+        "allowed": true
+      },
+      {
+        "path": "/ar/news/braude-patent-application-headline",
+        "robots": "noindex, follow",
+        "status": 200,
+        "allowed": false
+      },
+      {
+        "path": "/ar/news/braude-ai-exponential-growth-class",
+        "robots": "noindex, follow",
+        "status": 200,
+        "allowed": false
+      },
+      {
+        "path": "/ar/news/boise-baja-team-clock",
+        "robots": "noindex, follow",
+        "status": 200,
+        "allowed": false
+      },
+      {
+        "path": "/ar/news/ecu-score-scholarships",
+        "robots": "noindex, follow",
+        "status": 200,
+        "allowed": false
+      },
+      {
+        "path": "/ar/news/uwf-fisheries-robot-hand",
+        "robots": "noindex, follow",
+        "status": 200,
+        "allowed": false
+      },
+      {
+        "path": "/ar/news/rise-research-school-day",
+        "robots": "noindex, follow",
+        "status": 200,
+        "allowed": false
+      },
+      {
+        "path": "/ar/news/berkeley-ukraine-library-search",
+        "robots": "noindex, follow",
+        "status": 200,
+        "allowed": false
+      },
+      {
+        "path": "/ar/news/bampfa-film-archive-class",
+        "robots": "noindex, follow",
+        "status": 200,
+        "allowed": false
+      },
+      {
+        "path": "/ar/news/berkeley-clocks-in-orbit",
+        "robots": "noindex, follow",
+        "status": 200,
+        "allowed": false
+      },
+      {
+        "path": "/ar/news/cordoba-ai-historical-spelling",
+        "robots": "noindex, follow",
+        "status": 200,
+        "allowed": false
+      },
+      {
+        "path": "/ru/news",
+        "robots": "index, follow, max-image-preview:large",
+        "status": 200,
+        "allowed": true
+      },
+      {
+        "path": "/ru/news/braude-patent-application-headline",
+        "robots": "noindex, follow",
+        "status": 200,
+        "allowed": false
+      },
+      {
+        "path": "/ru/news/braude-ai-exponential-growth-class",
+        "robots": "noindex, follow",
+        "status": 200,
+        "allowed": false
+      },
+      {
+        "path": "/ru/news/boise-baja-team-clock",
+        "robots": "noindex, follow",
+        "status": 200,
+        "allowed": false
+      },
+      {
+        "path": "/ru/news/ecu-score-scholarships",
+        "robots": "noindex, follow",
+        "status": 200,
+        "allowed": false
+      },
+      {
+        "path": "/ru/news/uwf-fisheries-robot-hand",
+        "robots": "noindex, follow",
+        "status": 200,
+        "allowed": false
+      },
+      {
+        "path": "/ru/news/rise-research-school-day",
+        "robots": "noindex, follow",
+        "status": 200,
+        "allowed": false
+      },
+      {
+        "path": "/ru/news/berkeley-ukraine-library-search",
+        "robots": "noindex, follow",
+        "status": 200,
+        "allowed": false
+      },
+      {
+        "path": "/ru/news/bampfa-film-archive-class",
+        "robots": "noindex, follow",
+        "status": 200,
+        "allowed": false
+      },
+      {
+        "path": "/ru/news/berkeley-clocks-in-orbit",
+        "robots": "noindex, follow",
+        "status": 200,
+        "allowed": false
+      },
+      {
+        "path": "/ru/news/cordoba-ai-historical-spelling",
+        "robots": "noindex, follow",
+        "status": 200,
+        "allowed": false
+      },
+      {
+        "path": "/en/news",
+        "robots": "index, follow, max-image-preview:large",
+        "status": 200,
+        "allowed": true
+      },
+      {
+        "path": "/en/news/braude-patent-application-headline",
+        "robots": "noindex, follow",
+        "status": 200,
+        "allowed": false
+      },
+      {
+        "path": "/en/news/braude-ai-exponential-growth-class",
+        "robots": "noindex, follow",
+        "status": 200,
+        "allowed": false
+      },
+      {
+        "path": "/en/news/boise-baja-team-clock",
+        "robots": "noindex, follow",
+        "status": 200,
+        "allowed": false
+      },
+      {
+        "path": "/en/news/ecu-score-scholarships",
+        "robots": "noindex, follow",
+        "status": 200,
+        "allowed": false
+      },
+      {
+        "path": "/en/news/uwf-fisheries-robot-hand",
+        "robots": "noindex, follow",
+        "status": 200,
+        "allowed": false
+      },
+      {
+        "path": "/en/news/rise-research-school-day",
+        "robots": "noindex, follow",
+        "status": 200,
+        "allowed": false
+      },
+      {
+        "path": "/en/news/berkeley-ukraine-library-search",
+        "robots": "noindex, follow",
+        "status": 200,
+        "allowed": false
+      },
+      {
+        "path": "/en/news/bampfa-film-archive-class",
+        "robots": "noindex, follow",
+        "status": 200,
+        "allowed": false
+      },
+      {
+        "path": "/en/news/berkeley-clocks-in-orbit",
+        "robots": "noindex, follow",
+        "status": 200,
+        "allowed": false
+      },
+      {
+        "path": "/en/news/cordoba-ai-historical-spelling",
+        "robots": "noindex, follow",
+        "status": 200,
+        "allowed": false
+      },
+      {
+        "path": "/media/editorial/braude-patent-application-headline/wide.webp?v=c3",
+        "robots": "noindex, nofollow, noarchive",
+        "status": 200,
+        "allowed": false
+      },
+      {
+        "path": "/media/editorial/braude-patent-application-headline/standard.webp?v=c3",
+        "robots": "noindex, nofollow, noarchive",
+        "status": 200,
+        "allowed": false
+      },
+      {
+        "path": "/media/editorial/braude-patent-application-headline/square.webp?v=c3",
+        "robots": "noindex, nofollow, noarchive",
+        "status": 200,
+        "allowed": false
+      },
+      {
+        "path": "/media/editorial/braude-patent-application-headline/card.webp?v=c3",
+        "robots": "noindex, nofollow, noarchive",
+        "status": 200,
+        "allowed": false
+      },
+      {
+        "path": "/media/editorial/braude-ai-exponential-growth-class/wide.webp?v=c3",
+        "robots": "noindex, nofollow, noarchive",
+        "status": 200,
+        "allowed": false
+      },
+      {
+        "path": "/media/editorial/braude-ai-exponential-growth-class/standard.webp?v=c3",
+        "robots": "noindex, nofollow, noarchive",
+        "status": 200,
+        "allowed": false
+      },
+      {
+        "path": "/media/editorial/braude-ai-exponential-growth-class/square.webp?v=c3",
+        "robots": "noindex, nofollow, noarchive",
+        "status": 200,
+        "allowed": false
+      },
+      {
+        "path": "/media/editorial/braude-ai-exponential-growth-class/card.webp?v=c3",
+        "robots": "noindex, nofollow, noarchive",
+        "status": 200,
+        "allowed": false
+      },
+      {
+        "path": "/media/editorial/boise-baja-team-clock/wide.webp?v=c3",
+        "robots": "noindex, nofollow, noarchive",
+        "status": 200,
+        "allowed": false
+      },
+      {
+        "path": "/media/editorial/boise-baja-team-clock/standard.webp?v=c3",
+        "robots": "noindex, nofollow, noarchive",
+        "status": 200,
+        "allowed": false
+      },
+      {
+        "path": "/media/editorial/boise-baja-team-clock/square.webp?v=c3",
+        "robots": "noindex, nofollow, noarchive",
+        "status": 200,
+        "allowed": false
+      },
+      {
+        "path": "/media/editorial/boise-baja-team-clock/card.webp?v=c3",
+        "robots": "noindex, nofollow, noarchive",
+        "status": 200,
+        "allowed": false
+      },
+      {
+        "path": "/media/editorial/ecu-score-scholarships/wide.webp?v=c3",
+        "robots": "noindex, nofollow, noarchive",
+        "status": 200,
+        "allowed": false
+      },
+      {
+        "path": "/media/editorial/ecu-score-scholarships/standard.webp?v=c3",
+        "robots": "noindex, nofollow, noarchive",
+        "status": 200,
+        "allowed": false
+      },
+      {
+        "path": "/media/editorial/ecu-score-scholarships/square.webp?v=c3",
+        "robots": "noindex, nofollow, noarchive",
+        "status": 200,
+        "allowed": false
+      },
+      {
+        "path": "/media/editorial/ecu-score-scholarships/card.webp?v=c3",
+        "robots": "noindex, nofollow, noarchive",
+        "status": 200,
+        "allowed": false
+      },
+      {
+        "path": "/media/editorial/uwf-fisheries-robot-hand/wide.webp?v=c3",
+        "robots": "noindex, nofollow, noarchive",
+        "status": 200,
+        "allowed": false
+      },
+      {
+        "path": "/media/editorial/uwf-fisheries-robot-hand/standard.webp?v=c3",
+        "robots": "noindex, nofollow, noarchive",
+        "status": 200,
+        "allowed": false
+      },
+      {
+        "path": "/media/editorial/uwf-fisheries-robot-hand/square.webp?v=c3",
+        "robots": "noindex, nofollow, noarchive",
+        "status": 200,
+        "allowed": false
+      },
+      {
+        "path": "/media/editorial/uwf-fisheries-robot-hand/card.webp?v=c3",
+        "robots": "noindex, nofollow, noarchive",
+        "status": 200,
+        "allowed": false
+      },
+      {
+        "path": "/media/editorial/rise-research-school-day/wide.webp?v=c3",
+        "robots": "noindex, nofollow, noarchive",
+        "status": 200,
+        "allowed": false
+      },
+      {
+        "path": "/media/editorial/rise-research-school-day/standard.webp?v=c3",
+        "robots": "noindex, nofollow, noarchive",
+        "status": 200,
+        "allowed": false
+      },
+      {
+        "path": "/media/editorial/rise-research-school-day/square.webp?v=c3",
+        "robots": "noindex, nofollow, noarchive",
+        "status": 200,
+        "allowed": false
+      },
+      {
+        "path": "/media/editorial/rise-research-school-day/card.webp?v=c3",
+        "robots": "noindex, nofollow, noarchive",
+        "status": 200,
+        "allowed": false
+      },
+      {
+        "path": "/media/editorial/berkeley-ukraine-library-search/wide.webp?v=c3",
+        "robots": "noindex, nofollow, noarchive",
+        "status": 200,
+        "allowed": false
+      },
+      {
+        "path": "/media/editorial/berkeley-ukraine-library-search/standard.webp?v=c3",
+        "robots": "noindex, nofollow, noarchive",
+        "status": 200,
+        "allowed": false
+      },
+      {
+        "path": "/media/editorial/berkeley-ukraine-library-search/square.webp?v=c3",
+        "robots": "noindex, nofollow, noarchive",
+        "status": 200,
+        "allowed": false
+      },
+      {
+        "path": "/media/editorial/berkeley-ukraine-library-search/card.webp?v=c3",
+        "robots": "noindex, nofollow, noarchive",
+        "status": 200,
+        "allowed": false
+      },
+      {
+        "path": "/media/editorial/bampfa-film-archive-class/wide.webp?v=c3",
+        "robots": "noindex, nofollow, noarchive",
+        "status": 200,
+        "allowed": false
+      },
+      {
+        "path": "/media/editorial/bampfa-film-archive-class/standard.webp?v=c3",
+        "robots": "noindex, nofollow, noarchive",
+        "status": 200,
+        "allowed": false
+      },
+      {
+        "path": "/media/editorial/bampfa-film-archive-class/square.webp?v=c3",
+        "robots": "noindex, nofollow, noarchive",
+        "status": 200,
+        "allowed": false
+      },
+      {
+        "path": "/media/editorial/bampfa-film-archive-class/card.webp?v=c3",
+        "robots": "noindex, nofollow, noarchive",
+        "status": 200,
+        "allowed": false
+      },
+      {
+        "path": "/media/editorial/berkeley-clocks-in-orbit/wide.webp?v=c3",
+        "robots": "noindex, nofollow, noarchive",
+        "status": 200,
+        "allowed": false
+      },
+      {
+        "path": "/media/editorial/berkeley-clocks-in-orbit/standard.webp?v=c3",
+        "robots": "noindex, nofollow, noarchive",
+        "status": 200,
+        "allowed": false
+      },
+      {
+        "path": "/media/editorial/berkeley-clocks-in-orbit/square.webp?v=c3",
+        "robots": "noindex, nofollow, noarchive",
+        "status": 200,
+        "allowed": false
+      },
+      {
+        "path": "/media/editorial/berkeley-clocks-in-orbit/card.webp?v=c3",
+        "robots": "noindex, nofollow, noarchive",
+        "status": 200,
+        "allowed": false
+      },
+      {
+        "path": "/media/editorial/cordoba-ai-historical-spelling/wide.webp?v=c3",
+        "robots": "noindex, nofollow, noarchive",
+        "status": 200,
+        "allowed": false
+      },
+      {
+        "path": "/media/editorial/cordoba-ai-historical-spelling/standard.webp?v=c3",
+        "robots": "noindex, nofollow, noarchive",
+        "status": 200,
+        "allowed": false
+      },
+      {
+        "path": "/media/editorial/cordoba-ai-historical-spelling/square.webp?v=c3",
+        "robots": "noindex, nofollow, noarchive",
+        "status": 200,
+        "allowed": false
+      },
+      {
+        "path": "/media/editorial/cordoba-ai-historical-spelling/card.webp?v=c3",
+        "robots": "noindex, nofollow, noarchive",
+        "status": 200,
+        "allowed": false
+      }
+    ]
+  },
+  "inventory": {
+    "checked": "2026-12-14T20:41:35.226295+00:00",
+    "release": "848241482d20a1db63389fc6db22514c59e94fd9",
+    "distinct": 11204,
+    "files": {
+      "https://kitaalef.com/sitemaps/site.xml": 27,
+      "https://kitaalef.com/sitemaps/learning.xml": 2035,
+      "https://kitaalef.com/sitemaps/worksheets.xml": 5799,
+      "https://kitaalef.com/sitemaps/kindergarten.xml": 402,
+      "https://kitaalef.com/sitemaps/teachers.xml": 7,
+      "https://kitaalef.com/sitemaps/parents.xml": 9,
+      "https://kitaalef.com/sitemaps/students.xml": 1,
+      "https://kitaalef.com/sitemaps/exams.xml": 2,
+      "https://kitaalef.com/sitemaps/games.xml": 33,
+      "https://kitaalef.com/sitemaps/tools.xml": 272,
+      "https://kitaalef.com/sitemaps/calendar.xml": 301,
+      "https://kitaalef.com/sitemaps/magazine.xml": 2257,
+      "https://kitaalef.com/sitemaps/news.xml": 44,
+      "https://kitaalef.com/sitemaps/recent-news.xml": 41,
+      "https://kitaalef.com/sitemaps/languages.xml": 15
+    }
+  },
+  "accepted": {
+    "guides": 2246,
+    "lessons": 2034,
+    "worksheets": 5695,
+    "workedExercises": 3673,
+    "detailedExplanations": 1025,
+    "calendarAndInstitutionPages": 300,
+    "games": 32,
+    "toolsAndGames": 302,
+    "calendarPages": 300,
+    "institutions": 56,
+    "healthyNewsSources": 102,
+    "publicPagesExcludingNews": 10596,
+    "reviewedIntents": 824,
+    "reviewedPhrases": 4739
+  },
+  "remaining": {
+    "guides": 0,
+    "lessons": 0,
+    "worksheets": 0,
+    "toolsAndGames": 0,
+    "games": 0,
+    "calendarPages": 0,
+    "institutions": 0,
+    "healthyNewsSources": 0,
+    "publicPagesExcludingNews": 0,
+    "reviewedIntents": 0,
+    "reviewedPhrases": 0,
+    "workedExercises": 46327,
+    "detailedExplanations": 0,
+    "calendarAndInstitutionPages": 0
+  },
+  "homepage": [
+    {
+      "width": 320,
+      "counters": [
+        "2,034",
+        "5,695",
+        "2,257",
+        "400",
+        "32"
+      ],
+      "overflow": false,
+      "axe": [],
+      "visible": [
+        true,
+        true,
+        true,
+        true,
+        true
+      ]
+    },
+    {
+      "width": 390,
+      "counters": [
+        "2,034",
+        "5,695",
+        "2,257",
+        "400",
+        "32"
+      ],
+      "overflow": false,
+      "axe": [],
+      "visible": [
+        true,
+        true,
+        true,
+        true,
+        true
+      ]
+    },
+    {
+      "width": 430,
+      "counters": [
+        "2,034",
+        "5,695",
+        "2,257",
+        "400",
+        "32"
+      ],
+      "overflow": false,
+      "axe": [],
+      "visible": [
+        true,
+        true,
+        true,
+        true,
+        true
+      ]
+    },
+    {
+      "width": 768,
+      "counters": [
+        "2,034",
+        "5,695",
+        "2,257",
+        "400",
+        "32"
+      ],
+      "overflow": false,
+      "axe": [],
+      "visible": [
+        true,
+        true,
+        true,
+        true,
+        true
+      ]
+    },
+    {
+      "width": 1440,
+      "counters": [
+        "2,034",
+        "5,695",
+        "2,257",
+        "400",
+        "32"
+      ],
+      "overflow": false,
+      "axe": [],
+      "visible": [
+        true,
+        true,
+        true,
+        true,
+        true
+      ]
+    }
+  ],
+  "worksheetEvidence": "calendar-grade-three-live.json",
+  "sitemaps": [
+    {
+      "url": "https://kitaalef.com/sitemap.xml",
+      "result": "pass"
+    },
+    {
+      "url": "https://kitaalef.com/sitemaps/site.xml",
+      "entries": 27,
+      "result": "pass"
+    },
+    {
+      "url": "https://kitaalef.com/sitemaps/learning.xml",
+      "entries": 2035,
+      "result": "pass"
+    },
+    {
+      "url": "https://kitaalef.com/sitemaps/worksheets.xml",
+      "entries": 5799,
+      "result": "pass"
+    },
+    {
+      "url": "https://kitaalef.com/sitemaps/kindergarten.xml",
+      "entries": 402,
+      "result": "pass"
+    },
+    {
+      "url": "https://kitaalef.com/sitemaps/teachers.xml",
+      "entries": 7,
+      "result": "pass"
+    },
+    {
+      "url": "https://kitaalef.com/sitemaps/parents.xml",
+      "entries": 9,
+      "result": "pass"
+    },
+    {
+      "url": "https://kitaalef.com/sitemaps/students.xml",
+      "entries": 1,
+      "result": "pass"
+    },
+    {
+      "url": "https://kitaalef.com/sitemaps/exams.xml",
+      "entries": 2,
+      "result": "pass"
+    },
+    {
+      "url": "https://kitaalef.com/sitemaps/games.xml",
+      "entries": 33,
+      "result": "pass"
+    },
+    {
+      "url": "https://kitaalef.com/sitemaps/tools.xml",
+      "entries": 272,
+      "result": "pass"
+    },
+    {
+      "url": "https://kitaalef.com/sitemaps/calendar.xml",
+      "entries": 301,
+      "result": "pass"
+    },
+    {
+      "url": "https://kitaalef.com/sitemaps/magazine.xml",
+      "entries": 2257,
+      "result": "pass"
+    },
+    {
+      "url": "https://kitaalef.com/sitemaps/news.xml",
+      "entries": 44,
+      "result": "pass"
+    },
+    {
+      "url": "https://kitaalef.com/sitemaps/recent-news.xml",
+      "entries": 41,
+      "result": "pass"
+    },
+    {
+      "url": "https://kitaalef.com/sitemaps/languages.xml",
+      "entries": 15,
+      "result": "pass"
+    }
+  ],
+  "news": {
+    "day": "2026-12-14",
+    "checked": "2026-12-14T20:41:30.103730+00:00",
+    "zone": "Asia/Jerusalem",
+    "rssAndSitemaps": {
+      "he": 10,
+      "en": 10,
+      "ar": 10,
+      "ru": 10
+    },
+    "missing": {
+      "he": [],
+      "en": [],
+      "ar": [],
+      "ru": []
+    },
+    "slugs": [
+      "bampfa-film-archive-class",
+      "berkeley-clocks-in-orbit",
+      "berkeley-ukraine-library-search",
+      "boise-baja-team-clock",
+      "braude-ai-exponential-growth-class",
+      "braude-patent-application-headline",
+      "cordoba-ai-historical-spelling",
+      "ecu-score-scholarships",
+      "rise-research-school-day",
+      "uwf-fisheries-robot-hand"
+    ],
+    "matched": true
+  },
+  "newsEvidence": {
+    "braude-patent-application-headline": {
+      "announcement": "https://w3.braude.ac.il/news/quantum/",
+      "sourceDate": "2026-12-13T11:55:32+00:00",
+      "lesson": "craap-test-website-evaluation",
+      "editions": [
+        "/news/braude-patent-application-headline",
+        "/ar/news/braude-patent-application-headline",
+        "/ru/news/braude-patent-application-headline",
+        "/en/news/braude-patent-application-headline"
+      ]
+    },
+    "braude-ai-exponential-growth-class": {
+      "announcement": "https://w3.braude.ac.il/news/tomer-gal/",
+      "sourceDate": "2026-12-08T11:26:33+00:00",
+      "lesson": "linear-vs-exponential-growth",
+      "editions": [
+        "/news/braude-ai-exponential-growth-class",
+        "/ar/news/braude-ai-exponential-growth-class",
+        "/ru/news/braude-ai-exponential-growth-class",
+        "/en/news/braude-ai-exponential-growth-class"
+      ]
+    },
+    "boise-baja-team-clock": {
+      "announcement": "https://www.boisestate.edu/news/2026/12/11/engineering-students-build-cars-and-futures-in-baja-racing-club/",
+      "sourceDate": "2026-12-11T19:07:18+00:00",
+      "lesson": "average-acceleration-speed-change",
+      "editions": [
+        "/news/boise-baja-team-clock",
+        "/ar/news/boise-baja-team-clock",
+        "/ru/news/boise-baja-team-clock",
+        "/en/news/boise-baja-team-clock"
+      ]
+    },
+    "ecu-score-scholarships": {
+      "announcement": "https://news.ecu.edu/2026/12/14/gift-of-music-latest-to-recognize-student-talent-scholarship-donors/",
+      "sourceDate": "2026-12-14T18:56:31+00:00",
+      "lesson": "tempo-italian-words",
+      "editions": [
+        "/news/ecu-score-scholarships",
+        "/ar/news/ecu-score-scholarships",
+        "/ru/news/ecu-score-scholarships",
+        "/en/news/ecu-score-scholarships"
+      ]
+    },
+    "uwf-fisheries-robot-hand": {
+      "announcement": "https://news.uwf.edu/uwf-professor-receives-150k-grant-to-engineer-sustainable-robotics-for-local-fisheries/",
+      "sourceDate": "2026-12-10T14:25:00+00:00",
+      "lesson": "cer-paragraph-reasoning-bridge",
+      "editions": [
+        "/news/uwf-fisheries-robot-hand",
+        "/ar/news/uwf-fisheries-robot-hand",
+        "/ru/news/uwf-fisheries-robot-hand",
+        "/en/news/uwf-fisheries-robot-hand"
+      ]
+    },
+    "rise-research-school-day": {
+      "announcement": "https://www.societyforscience.org/blog/rise-course/",
+      "sourceDate": "2026-12-10T16:19:19+00:00",
+      "lesson": "cer-paragraph-reasoning-bridge",
+      "editions": [
+        "/news/rise-research-school-day",
+        "/ar/news/rise-research-school-day",
+        "/ru/news/rise-research-school-day",
+        "/en/news/rise-research-school-day"
+      ]
+    },
+    "berkeley-ukraine-library-search": {
+      "announcement": "https://update.lib.berkeley.edu/2026/12/09/reading-the-world-ukraine/",
+      "sourceDate": "2026-12-09T16:08:51+00:00",
+      "lesson": "craap-test-website-evaluation",
+      "editions": [
+        "/news/berkeley-ukraine-library-search",
+        "/ar/news/berkeley-ukraine-library-search",
+        "/ru/news/berkeley-ukraine-library-search",
+        "/en/news/berkeley-ukraine-library-search"
+      ]
+    },
+    "bampfa-film-archive-class": {
+      "announcement": "https://news.berkeley.edu/2026/12/11/a-new-bampfa-initiative-aims-to-make-berkeley-a-global-center-for-chinese-film/",
+      "sourceDate": "2026-12-11T21:38:11+00:00",
+      "lesson": "summary-organizer-by-text-structure",
+      "editions": [
+        "/news/bampfa-film-archive-class",
+        "/ar/news/bampfa-film-archive-class",
+        "/ru/news/bampfa-film-archive-class",
+        "/en/news/bampfa-film-archive-class"
+      ]
+    },
+    "berkeley-clocks-in-orbit": {
+      "announcement": "https://news.berkeley.edu/2026/12/09/the-time-is-ripe-for-a-new-type-of-gravitational-wave-detector-space-based-atomic-clocks/",
+      "sourceDate": "2026-12-09T17:00:15+00:00",
+      "lesson": "jupiter-distance-in-au",
+      "editions": [
+        "/news/berkeley-clocks-in-orbit",
+        "/ar/news/berkeley-clocks-in-orbit",
+        "/ru/news/berkeley-clocks-in-orbit",
+        "/en/news/berkeley-clocks-in-orbit"
+      ]
+    },
+    "cordoba-ai-historical-spelling": {
+      "announcement": "https://www.boisestate.edu/news/2026/12/11/gomez-navarro-leads-workshop-on-ai-and-hispanic-philology-at-the-university-of-cordoba-spain/",
+      "sourceDate": "2026-12-11T18:06:10+00:00",
+      "lesson": "informational-summary-delete-generalize",
+      "editions": [
+        "/news/cordoba-ai-historical-spelling",
+        "/ar/news/cordoba-ai-historical-spelling",
+        "/ru/news/cordoba-ai-historical-spelling",
+        "/en/news/cordoba-ai-historical-spelling"
+      ]
+    }
+  },
+  "publicChecks": [
+    {
+      "path": "/news/braude-patent-application-headline",
+      "lang": "he",
+      "status": 200,
+      "author": "KitaAlef Team",
+      "published": "2026-12-14T18:28:07.152Z",
+      "selfCanonical": true,
+      "alternates": 5,
+      "rss": true,
+      "newsMaps": true,
+      "source": true,
+      "article": true,
+      "images": 3
+    },
+    {
+      "path": "/news/braude-ai-exponential-growth-class",
+      "lang": "he",
+      "status": 200,
+      "author": "KitaAlef Team",
+      "published": "2026-12-14T18:28:07.152Z",
+      "selfCanonical": true,
+      "alternates": 5,
+      "rss": true,
+      "newsMaps": true,
+      "source": true,
+      "article": true,
+      "images": 3
+    },
+    {
+      "path": "/news/boise-baja-team-clock",
+      "lang": "he",
+      "status": 200,
+      "author": "KitaAlef Team",
+      "published": "2026-12-14T20:08:40.009Z",
+      "selfCanonical": true,
+      "alternates": 5,
+      "rss": true,
+      "newsMaps": true,
+      "source": true,
+      "article": true,
+      "images": 3
+    },
+    {
+      "path": "/news/ecu-score-scholarships",
+      "lang": "he",
+      "status": 200,
+      "author": "KitaAlef Team",
+      "published": "2026-12-14T20:08:40.009Z",
+      "selfCanonical": true,
+      "alternates": 5,
+      "rss": true,
+      "newsMaps": true,
+      "source": true,
+      "article": true,
+      "images": 3
+    },
+    {
+      "path": "/news/uwf-fisheries-robot-hand",
+      "lang": "he",
+      "status": 200,
+      "author": "KitaAlef Team",
+      "published": "2026-12-14T20:08:40.009Z",
+      "selfCanonical": true,
+      "alternates": 5,
+      "rss": true,
+      "newsMaps": true,
+      "source": true,
+      "article": true,
+      "images": 3
+    },
+    {
+      "path": "/news/rise-research-school-day",
+      "lang": "he",
+      "status": 200,
+      "author": "KitaAlef Team",
+      "published": "2026-12-14T20:08:40.009Z",
+      "selfCanonical": true,
+      "alternates": 5,
+      "rss": true,
+      "newsMaps": true,
+      "source": true,
+      "article": true,
+      "images": 3
+    },
+    {
+      "path": "/news/berkeley-ukraine-library-search",
+      "lang": "he",
+      "status": 200,
+      "author": "KitaAlef Team",
+      "published": "2026-12-14T20:08:40.009Z",
+      "selfCanonical": true,
+      "alternates": 5,
+      "rss": true,
+      "newsMaps": true,
+      "source": true,
+      "article": true,
+      "images": 3
+    },
+    {
+      "path": "/news/bampfa-film-archive-class",
+      "lang": "he",
+      "status": 200,
+      "author": "KitaAlef Team",
+      "published": "2026-12-14T20:08:40.009Z",
+      "selfCanonical": true,
+      "alternates": 5,
+      "rss": true,
+      "newsMaps": true,
+      "source": true,
+      "article": true,
+      "images": 3
+    },
+    {
+      "path": "/news/berkeley-clocks-in-orbit",
+      "lang": "he",
+      "status": 200,
+      "author": "KitaAlef Team",
+      "published": "2026-12-14T20:08:40.009Z",
+      "selfCanonical": true,
+      "alternates": 5,
+      "rss": true,
+      "newsMaps": true,
+      "source": true,
+      "article": true,
+      "images": 3
+    },
+    {
+      "path": "/news/cordoba-ai-historical-spelling",
+      "lang": "he",
+      "status": 200,
+      "author": "KitaAlef Team",
+      "published": "2026-12-14T20:08:40.009Z",
+      "selfCanonical": true,
+      "alternates": 5,
+      "rss": true,
+      "newsMaps": true,
+      "source": true,
+      "article": true,
+      "images": 3
+    },
+    {
+      "path": "/ar/news/braude-patent-application-headline",
+      "lang": "ar",
+      "status": 200,
+      "author": "KitaAlef Team",
+      "published": "2026-12-14T18:28:07.152Z",
+      "selfCanonical": true,
+      "alternates": 5,
+      "rss": true,
+      "newsMaps": true,
+      "source": true,
+      "article": true
+    },
+    {
+      "path": "/ar/news/braude-ai-exponential-growth-class",
+      "lang": "ar",
+      "status": 200,
+      "author": "KitaAlef Team",
+      "published": "2026-12-14T18:28:07.152Z",
+      "selfCanonical": true,
+      "alternates": 5,
+      "rss": true,
+      "newsMaps": true,
+      "source": true,
+      "article": true
+    },
+    {
+      "path": "/ar/news/boise-baja-team-clock",
+      "lang": "ar",
+      "status": 200,
+      "author": "KitaAlef Team",
+      "published": "2026-12-14T20:08:40.009Z",
+      "selfCanonical": true,
+      "alternates": 5,
+      "rss": true,
+      "newsMaps": true,
+      "source": true,
+      "article": true
+    },
+    {
+      "path": "/ar/news/ecu-score-scholarships",
+      "lang": "ar",
+      "status": 200,
+      "author": "KitaAlef Team",
+      "published": "2026-12-14T20:08:40.009Z",
+      "selfCanonical": true,
+      "alternates": 5,
+      "rss": true,
+      "newsMaps": true,
+      "source": true,
+      "article": true
+    },
+    {
+      "path": "/ar/news/uwf-fisheries-robot-hand",
+      "lang": "ar",
+      "status": 200,
+      "author": "KitaAlef Team",
+      "published": "2026-12-14T20:08:40.009Z",
+      "selfCanonical": true,
+      "alternates": 5,
+      "rss": true,
+      "newsMaps": true,
+      "source": true,
+      "article": true
+    },
+    {
+      "path": "/ar/news/rise-research-school-day",
+      "lang": "ar",
+      "status": 200,
+      "author": "KitaAlef Team",
+      "published": "2026-12-14T20:08:40.009Z",
+      "selfCanonical": true,
+      "alternates": 5,
+      "rss": true,
+      "newsMaps": true,
+      "source": true,
+      "article": true
+    },
+    {
+      "path": "/ar/news/berkeley-ukraine-library-search",
+      "lang": "ar",
+      "status": 200,
+      "author": "KitaAlef Team",
+      "published": "2026-12-14T20:08:40.009Z",
+      "selfCanonical": true,
+      "alternates": 5,
+      "rss": true,
+      "newsMaps": true,
+      "source": true,
+      "article": true
+    },
+    {
+      "path": "/ar/news/bampfa-film-archive-class",
+      "lang": "ar",
+      "status": 200,
+      "author": "KitaAlef Team",
+      "published": "2026-12-14T20:08:40.009Z",
+      "selfCanonical": true,
+      "alternates": 5,
+      "rss": true,
+      "newsMaps": true,
+      "source": true,
+      "article": true
+    },
+    {
+      "path": "/ar/news/berkeley-clocks-in-orbit",
+      "lang": "ar",
+      "status": 200,
+      "author": "KitaAlef Team",
+      "published": "2026-12-14T20:08:40.009Z",
+      "selfCanonical": true,
+      "alternates": 5,
+      "rss": true,
+      "newsMaps": true,
+      "source": true,
+      "article": true
+    },
+    {
+      "path": "/ar/news/cordoba-ai-historical-spelling",
+      "lang": "ar",
+      "status": 200,
+      "author": "KitaAlef Team",
+      "published": "2026-12-14T20:08:40.009Z",
+      "selfCanonical": true,
+      "alternates": 5,
+      "rss": true,
+      "newsMaps": true,
+      "source": true,
+      "article": true
+    },
+    {
+      "path": "/ru/news/braude-patent-application-headline",
+      "lang": "ru",
+      "status": 200,
+      "author": "KitaAlef Team",
+      "published": "2026-12-14T18:28:07.152Z",
+      "selfCanonical": true,
+      "alternates": 5,
+      "rss": true,
+      "newsMaps": true,
+      "source": true,
+      "article": true
+    },
+    {
+      "path": "/ru/news/braude-ai-exponential-growth-class",
+      "lang": "ru",
+      "status": 200,
+      "author": "KitaAlef Team",
+      "published": "2026-12-14T18:28:07.152Z",
+      "selfCanonical": true,
+      "alternates": 5,
+      "rss": true,
+      "newsMaps": true,
+      "source": true,
+      "article": true
+    },
+    {
+      "path": "/ru/news/boise-baja-team-clock",
+      "lang": "ru",
+      "status": 200,
+      "author": "KitaAlef Team",
+      "published": "2026-12-14T20:08:40.009Z",
+      "selfCanonical": true,
+      "alternates": 5,
+      "rss": true,
+      "newsMaps": true,
+      "source": true,
+      "article": true
+    },
+    {
+      "path": "/ru/news/ecu-score-scholarships",
+      "lang": "ru",
+      "status": 200,
+      "author": "KitaAlef Team",
+      "published": "2026-12-14T20:08:40.009Z",
+      "selfCanonical": true,
+      "alternates": 5,
+      "rss": true,
+      "newsMaps": true,
+      "source": true,
+      "article": true
+    },
+    {
+      "path": "/ru/news/uwf-fisheries-robot-hand",
+      "lang": "ru",
+      "status": 200,
+      "author": "KitaAlef Team",
+      "published": "2026-12-14T20:08:40.009Z",
+      "selfCanonical": true,
+      "alternates": 5,
+      "rss": true,
+      "newsMaps": true,
+      "source": true,
+      "article": true
+    },
+    {
+      "path": "/ru/news/rise-research-school-day",
+      "lang": "ru",
+      "status": 200,
+      "author": "KitaAlef Team",
+      "published": "2026-12-14T20:08:40.009Z",
+      "selfCanonical": true,
+      "alternates": 5,
+      "rss": true,
+      "newsMaps": true,
+      "source": true,
+      "article": true
+    },
+    {
+      "path": "/ru/news/berkeley-ukraine-library-search",
+      "lang": "ru",
+      "status": 200,
+      "author": "KitaAlef Team",
+      "published": "2026-12-14T20:08:40.009Z",
+      "selfCanonical": true,
+      "alternates": 5,
+      "rss": true,
+      "newsMaps": true,
+      "source": true,
+      "article": true
+    },
+    {
+      "path": "/ru/news/bampfa-film-archive-class",
+      "lang": "ru",
+      "status": 200,
+      "author": "KitaAlef Team",
+      "published": "2026-12-14T20:08:40.009Z",
+      "selfCanonical": true,
+      "alternates": 5,
+      "rss": true,
+      "newsMaps": true,
+      "source": true,
+      "article": true
+    },
+    {
+      "path": "/ru/news/berkeley-clocks-in-orbit",
+      "lang": "ru",
+      "status": 200,
+      "author": "KitaAlef Team",
+      "published": "2026-12-14T20:08:40.009Z",
+      "selfCanonical": true,
+      "alternates": 5,
+      "rss": true,
+      "newsMaps": true,
+      "source": true,
+      "article": true
+    },
+    {
+      "path": "/ru/news/cordoba-ai-historical-spelling",
+      "lang": "ru",
+      "status": 200,
+      "author": "KitaAlef Team",
+      "published": "2026-12-14T20:08:40.009Z",
+      "selfCanonical": true,
+      "alternates": 5,
+      "rss": true,
+      "newsMaps": true,
+      "source": true,
+      "article": true
+    },
+    {
+      "path": "/en/news/braude-patent-application-headline",
+      "lang": "en",
+      "status": 200,
+      "author": "KitaAlef Team",
+      "published": "2026-12-14T18:28:07.152Z",
+      "selfCanonical": true,
+      "alternates": 5,
+      "rss": true,
+      "newsMaps": true,
+      "source": true,
+      "article": true
+    },
+    {
+      "path": "/en/news/braude-ai-exponential-growth-class",
+      "lang": "en",
+      "status": 200,
+      "author": "KitaAlef Team",
+      "published": "2026-12-14T18:28:07.152Z",
+      "selfCanonical": true,
+      "alternates": 5,
+      "rss": true,
+      "newsMaps": true,
+      "source": true,
+      "article": true
+    },
+    {
+      "path": "/en/news/boise-baja-team-clock",
+      "lang": "en",
+      "status": 200,
+      "author": "KitaAlef Team",
+      "published": "2026-12-14T20:08:40.009Z",
+      "selfCanonical": true,
+      "alternates": 5,
+      "rss": true,
+      "newsMaps": true,
+      "source": true,
+      "article": true
+    },
+    {
+      "path": "/en/news/ecu-score-scholarships",
+      "lang": "en",
+      "status": 200,
+      "author": "KitaAlef Team",
+      "published": "2026-12-14T20:08:40.009Z",
+      "selfCanonical": true,
+      "alternates": 5,
+      "rss": true,
+      "newsMaps": true,
+      "source": true,
+      "article": true
+    },
+    {
+      "path": "/en/news/uwf-fisheries-robot-hand",
+      "lang": "en",
+      "status": 200,
+      "author": "KitaAlef Team",
+      "published": "2026-12-14T20:08:40.009Z",
+      "selfCanonical": true,
+      "alternates": 5,
+      "rss": true,
+      "newsMaps": true,
+      "source": true,
+      "article": true
+    },
+    {
+      "path": "/en/news/rise-research-school-day",
+      "lang": "en",
+      "status": 200,
+      "author": "KitaAlef Team",
+      "published": "2026-12-14T20:08:40.009Z",
+      "selfCanonical": true,
+      "alternates": 5,
+      "rss": true,
+      "newsMaps": true,
+      "source": true,
+      "article": true
+    },
+    {
+      "path": "/en/news/berkeley-ukraine-library-search",
+      "lang": "en",
+      "status": 200,
+      "author": "KitaAlef Team",
+      "published": "2026-12-14T20:08:40.009Z",
+      "selfCanonical": true,
+      "alternates": 5,
+      "rss": true,
+      "newsMaps": true,
+      "source": true,
+      "article": true
+    },
+    {
+      "path": "/en/news/bampfa-film-archive-class",
+      "lang": "en",
+      "status": 200,
+      "author": "KitaAlef Team",
+      "published": "2026-12-14T20:08:40.009Z",
+      "selfCanonical": true,
+      "alternates": 5,
+      "rss": true,
+      "newsMaps": true,
+      "source": true,
+      "article": true
+    },
+    {
+      "path": "/en/news/berkeley-clocks-in-orbit",
+      "lang": "en",
+      "status": 200,
+      "author": "KitaAlef Team",
+      "published": "2026-12-14T20:08:40.009Z",
+      "selfCanonical": true,
+      "alternates": 5,
+      "rss": true,
+      "newsMaps": true,
+      "source": true,
+      "article": true
+    },
+    {
+      "path": "/en/news/cordoba-ai-historical-spelling",
+      "lang": "en",
+      "status": 200,
+      "author": "KitaAlef Team",
+      "published": "2026-12-14T20:08:40.009Z",
+      "selfCanonical": true,
+      "alternates": 5,
+      "rss": true,
+      "newsMaps": true,
+      "source": true,
+      "article": true
+    }
+  ],
+  "author": "KitaAlef Team",
+  "archiveAndStoryChecks": {
+    "results": [
+      {
+        "route": "/news",
+        "width": 320,
+        "lang": "he",
+        "overflow": 0,
+        "links": 8
+      },
+      {
+        "route": "/news/braude-patent-application-headline",
+        "width": 320,
+        "lang": "he",
+        "overflow": 0,
+        "links": 8
+      },
+      {
+        "route": "/ar/news",
+        "width": 320,
+        "lang": "ar",
+        "overflow": 0,
+        "links": 8
+      },
+      {
+        "route": "/ar/news/braude-patent-application-headline",
+        "width": 320,
+        "lang": "ar",
+        "overflow": 0,
+        "links": 8
+      },
+      {
+        "route": "/en/news",
+        "width": 320,
+        "lang": "en",
+        "overflow": 0,
+        "links": 8
+      },
+      {
+        "route": "/en/news/braude-patent-application-headline",
+        "width": 320,
+        "lang": "en",
+        "overflow": 0,
+        "links": 8
+      },
+      {
+        "route": "/ru/news",
+        "width": 320,
+        "lang": "ru",
+        "overflow": 0,
+        "links": 8
+      },
+      {
+        "route": "/ru/news/braude-patent-application-headline",
+        "width": 320,
+        "lang": "ru",
+        "overflow": 0,
+        "links": 8
+      },
+      {
+        "route": "/news",
+        "width": 390,
+        "lang": "he",
+        "overflow": 0,
+        "links": 8
+      },
+      {
+        "route": "/news/braude-patent-application-headline",
+        "width": 390,
+        "lang": "he",
+        "overflow": 0,
+        "links": 8
+      },
+      {
+        "route": "/ar/news",
+        "width": 390,
+        "lang": "ar",
+        "overflow": 0,
+        "links": 8
+      },
+      {
+        "route": "/ar/news/braude-patent-application-headline",
+        "width": 390,
+        "lang": "ar",
+        "overflow": 0,
+        "links": 8
+      },
+      {
+        "route": "/en/news",
+        "width": 390,
+        "lang": "en",
+        "overflow": 0,
+        "links": 8
+      },
+      {
+        "route": "/en/news/braude-patent-application-headline",
+        "width": 390,
+        "lang": "en",
+        "overflow": 0,
+        "links": 8
+      },
+      {
+        "route": "/ru/news",
+        "width": 390,
+        "lang": "ru",
+        "overflow": 0,
+        "links": 8
+      },
+      {
+        "route": "/ru/news/braude-patent-application-headline",
+        "width": 390,
+        "lang": "ru",
+        "overflow": 0,
+        "links": 8
+      },
+      {
+        "route": "/news",
+        "width": 768,
+        "lang": "he",
+        "overflow": 0,
+        "links": 8
+      },
+      {
+        "route": "/news/braude-patent-application-headline",
+        "width": 768,
+        "lang": "he",
+        "overflow": 0,
+        "links": 8
+      },
+      {
+        "route": "/ar/news",
+        "width": 768,
+        "lang": "ar",
+        "overflow": 0,
+        "links": 8
+      },
+      {
+        "route": "/ar/news/braude-patent-application-headline",
+        "width": 768,
+        "lang": "ar",
+        "overflow": 0,
+        "links": 8
+      },
+      {
+        "route": "/en/news",
+        "width": 768,
+        "lang": "en",
+        "overflow": 0,
+        "links": 8
+      },
+      {
+        "route": "/en/news/braude-patent-application-headline",
+        "width": 768,
+        "lang": "en",
+        "overflow": 0,
+        "links": 8
+      },
+      {
+        "route": "/ru/news",
+        "width": 768,
+        "lang": "ru",
+        "overflow": 0,
+        "links": 8
+      },
+      {
+        "route": "/ru/news/braude-patent-application-headline",
+        "width": 768,
+        "lang": "ru",
+        "overflow": 0,
+        "links": 8
+      },
+      {
+        "route": "/news",
+        "width": 1440,
+        "lang": "he",
+        "overflow": 0,
+        "links": 8
+      },
+      {
+        "route": "/news/braude-patent-application-headline",
+        "width": 1440,
+        "lang": "he",
+        "overflow": 0,
+        "links": 8
+      },
+      {
+        "route": "/ar/news",
+        "width": 1440,
+        "lang": "ar",
+        "overflow": 0,
+        "links": 8
+      },
+      {
+        "route": "/ar/news/braude-patent-application-headline",
+        "width": 1440,
+        "lang": "ar",
+        "overflow": 0,
+        "links": 8
+      },
+      {
+        "route": "/en/news",
+        "width": 1440,
+        "lang": "en",
+        "overflow": 0,
+        "links": 8
+      },
+      {
+        "route": "/en/news/braude-patent-application-headline",
+        "width": 1440,
+        "lang": "en",
+        "overflow": 0,
+        "links": 8
+      },
+      {
+        "route": "/ru/news",
+        "width": 1440,
+        "lang": "ru",
+        "overflow": 0,
+        "links": 8
+      },
+      {
+        "route": "/ru/news/braude-patent-application-headline",
+        "width": 1440,
+        "lang": "ru",
+        "overflow": 0,
+        "links": 8
+      }
+    ],
+    "axe": [
+      {
+        "route": "/news",
+        "passes": 21,
+        "violations": [],
+        "manual": [
+          "color-contrast",
+          "label-content-name-mismatch"
+        ]
+      },
+      {
+        "route": "/news/braude-patent-application-headline",
+        "passes": 23,
+        "violations": [],
+        "manual": [
+          "color-contrast",
+          "label-content-name-mismatch"
+        ]
+      },
+      {
+        "route": "/ar/news",
+        "passes": 21,
+        "violations": [],
+        "manual": [
+          "color-contrast",
+          "label-content-name-mismatch"
+        ]
+      },
+      {
+        "route": "/ar/news/braude-patent-application-headline",
+        "passes": 20,
+        "violations": [],
+        "manual": [
+          "color-contrast",
+          "label-content-name-mismatch"
+        ]
+      },
+      {
+        "route": "/en/news",
+        "passes": 21,
+        "violations": [],
+        "manual": [
+          "color-contrast",
+          "label-content-name-mismatch"
+        ]
+      },
+      {
+        "route": "/en/news/braude-patent-application-headline",
+        "passes": 20,
+        "violations": [],
+        "manual": [
+          "color-contrast",
+          "label-content-name-mismatch"
+        ]
+      },
+      {
+        "route": "/ru/news",
+        "passes": 21,
+        "violations": [],
+        "manual": [
+          "color-contrast",
+          "label-content-name-mismatch"
+        ]
+      },
+      {
+        "route": "/ru/news/braude-patent-application-headline",
+        "passes": 20,
+        "violations": [],
+        "manual": [
+          "color-contrast",
+          "label-content-name-mismatch"
+        ]
+      }
+    ]
+  },
+  "discovery": "Checked 15 sitemaps and 45 requested pages. Indexing unverified.",
+  "searchReceipts": {
+    "dateUTC": "2026-12-14",
+    "beforeRelease": [
+      {
+        "time": "01:28:45",
+        "inspections": 150,
+        "indexNow": 81
+      },
+      {
+        "time": "06:30:04",
+        "searchConsoleSitemapsSubmitted": 1
+      },
+      {
+        "time": "17:45:49",
+        "indexNow": 0,
+        "known": 11149
+      }
+    ],
+    "indexing": "No individual indexing outcomes confirmed for these changes.",
+    "deployment": "dep-dcg52c97lnhs739olcq0",
+    "earlierOnSameDay": [
+      {
+        "time": "18:27:59",
+        "ga4": "api-disabled"
+      },
+      {
+        "time": "18:28:07",
+        "educationHolds": [
+          "Al-Qasemi robots HTTP 403",
+          "Shenkar unsupported feed declarations"
+        ]
+      },
+      {
+        "time": "18:28:10",
+        "indexNowPing": "/news/braude-patent-application-headline",
+        "accepted": "HTTP 200 or 202"
+      },
+      {
+        "time": "18:28:12",
+        "indexNowPing": "/news/braude-ai-exponential-growth-class",
+        "accepted": "HTTP 200 or 202"
+      }
+    ],
+    "calendar": {
+      "time": "19:48:37",
+      "indexNow": 12,
+      "known": 11163
+    },
+    "news": {
+      "time": "20:08:59",
+      "indexNow": 41,
+      "known": 11204,
+      "dailyQuotaMet": "20:08:51",
+      "announcements": {
+        "20:08:42": "/news/boise-baja-team-clock",
+        "20:08:43": "/news/ecu-score-scholarships",
+        "20:08:45": "/news/uwf-fisheries-robot-hand",
+        "20:08:46": "/news/rise-research-school-day",
+        "20:08:48": "/news/berkeley-ukraine-library-search",
+        "20:08:49": "/news/bampfa-film-archive-class",
+        "20:08:50": "/news/berkeley-clocks-in-orbit",
+        "20:08:51": "/news/cordoba-ai-historical-spelling"
+      }
+    },
+    "summary": "On 14 December UTC the existing jobs reported 150 inspections and 81 IndexNow submissions at 01:28, then one Search Console sitemap submission at 06:30. Both checks preceded this release. IndexNow accepted batches of 12 URLs at 19:48:37 and 41 at 20:08:59, plus individual publication pings for eight new stories between 20:08:42 and 20:08:51. Individual pings may overlap the batch. The translated pages still had noindex when first submitted. At 20:42:29 UTC no new submission was confirmed after the header correction. The release worker deduplicates known URLs. Recheck these through the existing inspection and resubmission jobs.",
+    "afterCorrection": {
+      "timeUTC": "20:42:29",
+      "headerChecksPassed": 85,
+      "newSubmission": "No new receipt observed by this check. Existing submitted URLs may be deduplicated by the release worker."
+    }
+  },
+  "openPaths": [
+    "/ar/news",
+    "/ar/news/bampfa-film-archive-class",
+    "/ar/news/berkeley-clocks-in-orbit",
+    "/ar/news/berkeley-ukraine-library-search",
+    "/ar/news/boise-baja-team-clock",
+    "/ar/news/braude-ai-exponential-growth-class",
+    "/ar/news/braude-patent-application-headline",
+    "/ar/news/cordoba-ai-historical-spelling",
+    "/ar/news/ecu-score-scholarships",
+    "/ar/news/rise-research-school-day",
+    "/ar/news/uwf-fisheries-robot-hand",
+    "/ar/stock-market-for-kids",
+    "/ar/stock-market-for-kids/charts",
+    "/en/news",
+    "/en/news/bampfa-film-archive-class",
+    "/en/news/berkeley-clocks-in-orbit",
+    "/en/news/berkeley-ukraine-library-search",
+    "/en/news/boise-baja-team-clock",
+    "/en/news/braude-ai-exponential-growth-class",
+    "/en/news/braude-patent-application-headline",
+    "/en/news/cordoba-ai-historical-spelling",
+    "/en/news/ecu-score-scholarships",
+    "/en/news/rise-research-school-day",
+    "/en/news/uwf-fisheries-robot-hand",
+    "/en/stock-market-for-kids",
+    "/en/stock-market-for-kids/charts",
+    "/games/ten-bus",
+    "/learn/calendar-month-lengths",
+    "/learn/change-from-fifty-count-up",
+    "/learn/change-from-twenty-shekels",
+    "/learn/circle-area-radius",
+    "/learn/cooling-intervals",
+    "/learn/coordinate-reflection",
+    "/learn/count-on-from-bigger-addend",
+    "/learn/cube-edge-doubling",
+    "/learn/cylinder-label-lateral-area",
+    "/learn/days-between-dates",
+    "/learn/degrees-minutes-seconds-map",
+    "/learn/distance-two-points-pythagoras",
+    "/learn/division-question-units",
+    "/learn/double-one-halve-other",
+    "/learn/ean-thirteen-check-digit",
+    "/learn/elapsed-minutes-within-hour",
+    "/learn/equal-groups-times-story",
+    "/learn/equals-sign-both-sides",
+    "/learn/even-odd-pairs",
+    "/learn/first-number-notebook",
+    "/learn/fraction-units-and-wholes",
+    "/learn/gamblers-fallacy-coin-streak",
+    "/learn/grade-one-shapes-on-the-paper-table",
+    "/learn/grade-two-rectangle-rows-and-shares",
+    "/learn/greater-less-signs-crocodile",
+    "/learn/groups-and-products",
+    "/learn/halve-tens-and-ones-separately",
+    "/learn/hundreds-regroup-as-tens",
+    "/learn/inverse-proportion-pumps-hours",
+    "/learn/israeli-coins-make-amount",
+    "/learn/linear-equation-with-brackets",
+    "/learn/make-ten-bridge-addition",
+    "/learn/mean-from-data-tables",
+    "/learn/minutes-to-next-hour",
+    "/learn/near-doubles-add-one",
+    "/learn/negative-base-square-order",
+    "/learn/number-line-hops-to-twenty",
+    "/learn/odd-plus-odd-makes-even",
+    "/learn/order-of-discounts",
+    "/learn/parallel-line-similar-triangles",
+    "/learn/percent-up-then-down",
+    "/learn/polygon-interior-angle-sum",
+    "/learn/pythagoras-diagonal-shortcut",
+    "/learn/pythagoras-ladder-wall",
+    "/learn/pythagorean-converse-right-angle",
+    "/learn/ratio-and-reference-whole",
+    "/learn/reading-school-timetables",
+    "/learn/rel-freq-estimate",
+    "/learn/rhythm-phase",
+    "/learn/ring-area-annulus",
+    "/learn/same-numerator-compare",
+    "/learn/scientific-notation-multiply",
+    "/learn/scientific-notation-powers-ten",
+    "/learn/similar-triangles-shadow-height",
+    "/learn/skip-count-by-fives-ones-digit",
+    "/learn/subtract-down-through-ten",
+    "/learn/take-away-subtraction-story",
+    "/learn/two-coins-sample-space",
+    "/learn/two-dice-difference-table",
+    "/learn/two-dice-sum-table",
+    "/learn/two-digit-strategies",
+    "/magazine/family-daycare-handover",
+    "/magazine/first-garden-photo-route",
+    "/magazine/first-grade-reading-pause",
+    "/magazine/grade-three-soil-observation",
+    "/magazine/kindergarten-pack-by-clue",
+    "/magazine/preschool-sound-delivery",
+    "/magazine/private-garden-compare-days",
+    "/magazine/second-grade-change-at-kiosk",
+    "/news",
+    "/news/bampfa-film-archive-class",
+    "/news/berkeley-clocks-in-orbit",
+    "/news/berkeley-ukraine-library-search",
+    "/news/boise-baja-team-clock",
+    "/news/braude-ai-exponential-growth-class",
+    "/news/braude-patent-application-headline",
+    "/news/cordoba-ai-historical-spelling",
+    "/news/ecu-score-scholarships",
+    "/news/editorial",
+    "/news/rise-research-school-day",
+    "/news/uwf-fisheries-robot-hand",
+    "/parents/gan-hova",
+    "/parents/gan-prati",
+    "/parents/gan-trom-hova",
+    "/parents/gan-trom-trom-hova",
+    "/parents/kita-alef",
+    "/parents/kita-bet",
+    "/parents/kita-gimel",
+    "/parents/mishpahton",
+    "/ru/news",
+    "/ru/news/bampfa-film-archive-class",
+    "/ru/news/berkeley-clocks-in-orbit",
+    "/ru/news/berkeley-ukraine-library-search",
+    "/ru/news/boise-baja-team-clock",
+    "/ru/news/braude-ai-exponential-growth-class",
+    "/ru/news/braude-patent-application-headline",
+    "/ru/news/cordoba-ai-historical-spelling",
+    "/ru/news/ecu-score-scholarships",
+    "/ru/news/rise-research-school-day",
+    "/ru/news/uwf-fisheries-robot-hand",
+    "/ru/stock-market-for-kids",
+    "/ru/stock-market-for-kids/charts",
+    "/stock-market-for-kids",
+    "/stock-market-for-kids/charts",
+    "/worksheets/aquarium-fill-line",
+    "/worksheets/calendar-art",
+    "/worksheets/calendar-bridges",
+    "/worksheets/calendar-bus",
+    "/worksheets/calendar-camp",
+    "/worksheets/calendar-clubs",
+    "/worksheets/calendar-garden",
+    "/worksheets/calendar-library",
+    "/worksheets/calendar-parcels",
+    "/worksheets/calendar-post",
+    "/worksheets/calendar-theatre",
+    "/worksheets/fairness-of-two-wheels",
+    "/worksheets/garden-drip-test",
+    "/worksheets/garden-seed-trays",
+    "/worksheets/grid-bike-meeting",
+    "/worksheets/grid-festival-shift",
+    "/worksheets/grid-harbour-beacons",
+    "/worksheets/grid-lake-fold",
+    "/worksheets/grid-market-detour",
+    "/worksheets/grid-orchard-fence",
+    "/worksheets/grid-park-inset",
+    "/worksheets/grid-picnic-plots",
+    "/worksheets/grid-river-crossing",
+    "/worksheets/grid-trail-scale",
+    "/worksheets/kiln-clay-cutting",
+    "/worksheets/layered-cube-exhibit",
+    "/worksheets/library-display-draw",
+    "/worksheets/mean-archive-boxes",
+    "/worksheets/mean-choir-groups",
+    "/worksheets/mean-courtyard",
+    "/worksheets/mean-missing-walk",
+    "/worksheets/mean-parcel-edit",
+    "/worksheets/mean-reading-club",
+    "/worksheets/mean-relay-jumps",
+    "/worksheets/mean-scale-check",
+    "/worksheets/mean-seed-trays",
+    "/worksheets/mean-weather-log",
+    "/worksheets/missing-box-height",
+    "/worksheets/months-bakery",
+    "/worksheets/months-journal",
+    "/worksheets/months-mosaic",
+    "/worksheets/months-observatory",
+    "/worksheets/months-orchard",
+    "/worksheets/months-repairs",
+    "/worksheets/months-shifts",
+    "/worksheets/months-stamps",
+    "/worksheets/months-tickets",
+    "/worksheets/months-trail",
+    "/worksheets/months-weekends",
+    "/worksheets/museum-audio-choices",
+    "/worksheets/orchard-crate-packing",
+    "/worksheets/packing-same-volume",
+    "/worksheets/paired-spinner-sums",
+    "/worksheets/picnic-drink-station",
+    "/worksheets/rain-barrel-transfer",
+    "/worksheets/relay-order-lottery",
+    "/worksheets/rover-distance-draw",
+    "/worksheets/stairs-of-unit-blocks",
+    "/worksheets/studio-light-pairs",
+    "/worksheets/tile-bag-protocol",
+    "/worksheets/time-clock-repair",
+    "/worksheets/time-ferry-connection",
+    "/worksheets/time-library-desk",
+    "/worksheets/time-mobile-library",
+    "/worksheets/time-museum-buses",
+    "/worksheets/time-oven-batches",
+    "/worksheets/time-relay-clock",
+    "/worksheets/time-studio-overlap",
+    "/worksheets/time-theatre-reset",
+    "/worksheets/time-water-turns",
+    "/worksheets/weather-station-simulation"
+  ]
+}
