@@ -1,7 +1,7 @@
 {
   "specification": "Master Completion, Growth Intelligence & Autonomous Operations, sections 1–26",
-  "verifiedAt": "2026-12-14T15:26:19.661567+00:00",
-  "verifiedRelease": "484ea108154fd444562f0e27a399d42291688aaf",
+  "verifiedAt": "2026-12-14T16:25:37.947711+00:00",
+  "verifiedRelease": "3aaac9e62610e814af983fcc38aefe15c38fe685",
   "worksheetsAutomation": "Automation_e58f29f628588191a7618304ed85e1d5",
   "growthAutomation": "Automation_129a876ce01081918ed3114a92204970",
   "terms": "Coverage pairs without age-matched primary evidence are tracked separately. Public URLs, distinct worked prompts, explanation sections, computer capabilities and provider index membership are different measurements.",
@@ -15,9 +15,9 @@
       "qualityVerification": "Verified the merged product release and the shared branch history. Preserve independent releases and rollback.",
       "dependencies": "GitHub and Render deployment receipts",
       "status": "verified_release",
-      "productionEvidence": "content/completion/pair-lab-live.json",
+      "productionEvidence": "content/completion/minute-lab-live.json",
       "nextAction": "Review ancestry, preserve publisher changes and merge tested work.",
-      "lastCheckedAt": "2026-12-14T15:26:19.661567+00:00"
+      "lastCheckedAt": "2026-12-14T16:25:37.947711+00:00"
     },
     {
       "section": "2",
@@ -150,13 +150,13 @@
       "requirement": "Educational library",
       "target": "See numerical targets",
       "verifiedProductionCount": null,
-      "remaining": "46,399 worked exercises remain against the 50,000 target.",
-      "qualityVerification": "Two pairing activities added 24 distinct worked exercises to two existing lessons. Both protected PDFs matched the questions, answers and explanations. All 16 pages passed watermark and QR checks.",
+      "remaining": "46,375 worked exercises remain against the 50,000 target.",
+      "qualityVerification": "Two elapsed time activities added 24 distinct worked exercises to two existing lessons. Both protected PDFs matched the questions, answers and explanations. All 16 pages passed watermark and QR checks.",
       "dependencies": "Curriculum, sources and editorial proof",
       "status": "in_progress",
-      "productionEvidence": "content/completion/pair-lab-live.json",
+      "productionEvidence": "content/completion/minute-lab-live.json",
       "nextAction": "Continue adding original practice to existing lessons with a documented learning gap. Check each numerical result independently and verify the signed print output.",
-      "lastCheckedAt": "2026-12-14T15:26:19.661567+00:00",
+      "lastCheckedAt": "2026-12-14T16:25:37.947711+00:00",
       "clockReadingEvidence": "content/completion/clock-reading-live.json",
       "lengthExplorerEvidence": "content/completion/length-explorer-live.json",
       "massVolumeLabEvidence": "content/completion/mass-volume-lab-live.json",
@@ -346,9 +346,9 @@
       "qualityVerification": "All 14 content maps and the languages file passed. The 77 missing dates were resolved on the prior release. Both revised lessons and both parent hubs have 14 December dates. Indexing needs provider evidence.",
       "dependencies": "Root index and both provider properties",
       "status": "in_progress",
-      "productionEvidence": "content/completion/pair-lab-live.json",
+      "productionEvidence": "content/completion/minute-lab-live.json",
       "nextAction": "Attach verified modification metadata to changed static lessons and confirm provider read evidence when authorized.",
-      "lastCheckedAt": "2026-12-14T15:26:19.661567+00:00",
+      "lastCheckedAt": "2026-12-14T16:25:37.947711+00:00",
       "indexingHistoryEvidence": "content/completion/decimal-grids-live.json",
       "indexingHistoryVerification": "Stored Google snapshots separate indexed, inspected and unchecked URLs. Verified missing dates, empty history, stale totals, zero and unknown counts on an isolated database. Live privileged verification remains pending.",
       "inspectionSectionsEvidence": "content/completion/place-value-live.json",
@@ -594,14 +594,14 @@
     },
     "healthyNewsSources": {
       "target": 100,
-      "verifiedProductionCount": 102,
+      "verifiedProductionCount": 103,
       "remaining": 0,
       "qualityVerification": "Current runtime health count. Publication requires independent checks on each source.",
       "dependencies": "Verified educational resources",
       "status": "complete",
-      "productionEvidence": "content/completion/pair-lab-live.json",
+      "productionEvidence": "content/completion/minute-lab-live.json",
       "nextAction": "Verify current production and complete remaining educational scope",
-      "lastCheckedAt": "2026-12-14T15:26:19.661567+00:00"
+      "lastCheckedAt": "2026-12-14T16:25:37.947711+00:00"
     },
     "publicPagesExcludingNews": {
       "target": 9600,
@@ -638,14 +638,14 @@
     },
     "workedExercises": {
       "target": 50000,
-      "verifiedProductionCount": 3601,
-      "remaining": 46399,
-      "qualityVerification": "Two pairing activities added 24 distinct worked exercises to two existing lessons. Both protected PDFs matched the questions, answers and explanations. All 16 pages passed watermark and QR checks.",
+      "verifiedProductionCount": 3625,
+      "remaining": 46375,
+      "qualityVerification": "Two elapsed time activities added 24 distinct worked exercises to two existing lessons. Both protected PDFs matched the questions, answers and explanations. All 16 pages passed watermark and QR checks.",
       "dependencies": "Verified educational resources",
       "status": "in_progress",
-      "productionEvidence": "content/completion/pair-lab-live.json",
+      "productionEvidence": "content/completion/minute-lab-live.json",
       "nextAction": "Verify current production and complete remaining educational scope",
-      "lastCheckedAt": "2026-12-14T15:26:19.661567+00:00"
+      "lastCheckedAt": "2026-12-14T16:25:37.947711+00:00"
     },
     "detailedExplanations": {
       "target": 1000,
@@ -670,7 +670,7 @@
       "lastCheckedAt": "2026-12-13T11:43:04.744Z"
     }
   },
-  "deployment": "dep-dcg0bumk1f9s73bhtjgg",
+  "deployment": "dep-dcg17tifngtc7384665g",
   "automationReceipts": [
     {
       "id": "Automation_e58f29f628588191a7618304ed85e1d5",
@@ -2877,7 +2877,7 @@
       "/en/stock-market-for-kids/charts",
       "/ru/stock-market-for-kids/charts"
     ],
-    "nextAction": "The missing dates were reconciled on d286b2e. Keep the two held news sources separate from public URLs. Continue provider checks for the 137 recovered paths and the two pairing lessons."
+    "nextAction": "The missing dates were reconciled on d286b2e. Keep the two held news sources separate from public URLs. Continue provider checks for the 137 recovered paths plus both pairing and both time lessons."
   },
   "pairLabVerification": {
     "verifiedAt": "2026-12-14T15:26:19.661567+00:00",
@@ -2892,6 +2892,21 @@
       "/learn/odd-plus-odd-makes-even",
       "/parents/kita-alef",
       "/parents/kita-bet"
+    ]
+  },
+  "minuteLabVerification": {
+    "verifiedAt": "2026-12-14T16:25:37.947711+00:00",
+    "release": "3aaac9e62610e814af983fcc38aefe15c38fe685",
+    "report": "docs/KitaAlef-MINUTE-LAB-2026-12-14.md",
+    "evidence": "content/completion/minute-lab-live.json",
+    "creditedExercises": 24,
+    "creditedNewPages": 0,
+    "remainingExercises": 46375,
+    "pendingInspection": [
+      "/learn/elapsed-minutes-within-hour",
+      "/learn/minutes-to-next-hour",
+      "/parents/kita-bet",
+      "/parents/kita-gimel"
     ]
   }
 }

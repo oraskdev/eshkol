@@ -1,0 +1,176 @@
+{
+  "verifiedAt": "2026-12-14T16:25:37.947711+00:00",
+  "release": "3aaac9e62610e814af983fcc38aefe15c38fe685",
+  "deployment": "dep-dcg17tifngtc7384665g",
+  "previous": "484ea108154fd444562f0e27a399d42291688aaf",
+  "change": "https://github.com/oraskdev/eshkol/pull/537",
+  "ci": "https://github.com/oraskdev/eshkol/actions/runs/49327100430/job/151785817688",
+  "review": "Two elapsed time activities added 24 distinct worked exercises to two existing lessons. Both protected PDFs matched the questions, answers and explanations. All 16 pages passed watermark and QR checks.",
+  "inventory": {
+    "checked": "2026-12-14T16:24:59.300344+00:00",
+    "release": "3aaac9e62610e814af983fcc38aefe15c38fe685",
+    "distinct": 11149,
+    "files": {
+      "https://kitaalef.com/sitemaps/site.xml": 27,
+      "https://kitaalef.com/sitemaps/learning.xml": 2034,
+      "https://kitaalef.com/sitemaps/worksheets.xml": 5788,
+      "https://kitaalef.com/sitemaps/kindergarten.xml": 402,
+      "https://kitaalef.com/sitemaps/teachers.xml": 7,
+      "https://kitaalef.com/sitemaps/parents.xml": 9,
+      "https://kitaalef.com/sitemaps/students.xml": 1,
+      "https://kitaalef.com/sitemaps/exams.xml": 2,
+      "https://kitaalef.com/sitemaps/games.xml": 33,
+      "https://kitaalef.com/sitemaps/tools.xml": 272,
+      "https://kitaalef.com/sitemaps/calendar.xml": 301,
+      "https://kitaalef.com/sitemaps/magazine.xml": 2257,
+      "https://kitaalef.com/sitemaps/news.xml": 4,
+      "https://kitaalef.com/sitemaps/recent-news.xml": 1,
+      "https://kitaalef.com/sitemaps/languages.xml": 12
+    }
+  },
+  "homepage": [
+    "2,033 שיעורים מוסברים",
+    "5,684 דפי עבודה עם תשובות",
+    "2,257 מדריכים במגזין",
+    "400 דפי צביעה",
+    "32 משחקי למידה"
+  ],
+  "accepted": {
+    "guides": 2246,
+    "lessons": 2033,
+    "worksheets": 5684,
+    "workedExercises": 3625,
+    "detailedExplanations": 1025,
+    "calendarAndInstitutionPages": 300,
+    "games": 32,
+    "toolsAndGames": 302,
+    "calendarPages": 300,
+    "institutions": 56,
+    "healthyNewsSources": 103,
+    "publicPagesExcludingNews": 10584,
+    "reviewedIntents": 824,
+    "reviewedPhrases": 4739
+  },
+  "previousWorkedExercises": 3601,
+  "pages": {
+    "/learn/elapsed-minutes-within-hour": {
+      "canonical": "https://kitaalef.com/learn/elapsed-minutes-within-hour",
+      "status": 200,
+      "title": "ההפסקה התחילה ב־10:15 ונגמרה ב־10:40: כמה דקות עברו? | KitaAlef",
+      "lastmod": "2026-12-14",
+      "linked": true,
+      "target": "/learn/minutes-to-next-hour#minute-lab",
+      "matched": 12,
+      "activity": true
+    },
+    "/learn/minutes-to-next-hour": {
+      "canonical": "https://kitaalef.com/learn/minutes-to-next-hour",
+      "status": 200,
+      "title": "עשרים לשלוש: קוראים בשעון כמה דקות חסרות לשעה הבאה | KitaAlef",
+      "lastmod": "2026-12-14",
+      "linked": true,
+      "target": "/learn/elapsed-minutes-within-hour#minute-lab",
+      "matched": 12,
+      "activity": true
+    },
+    "/parents/kita-bet": {
+      "canonical": "https://kitaalef.com/parents/kita-bet",
+      "status": 200,
+      "title": "כיתה ב׳ – הבנת הנקרא, חשבון עד 100 ודפי עבודה | KitaAlef",
+      "lastmod": "2026-12-14",
+      "linked": true,
+      "target": "/learn/elapsed-minutes-within-hour#minute-lab",
+      "matched": 0,
+      "activity": false
+    },
+    "/parents/kita-gimel": {
+      "canonical": "https://kitaalef.com/parents/kita-gimel",
+      "status": 200,
+      "title": "כיתה ג׳ – כפל וחילוק, מילים נרדפות ומדעים | KitaAlef",
+      "lastmod": "2026-12-14",
+      "linked": true,
+      "target": "/learn/minutes-to-next-hour#minute-lab",
+      "matched": 0,
+      "activity": false
+    }
+  },
+  "pdfChecks": [
+    {
+      "slug": "elapsed-minutes-within-hour",
+      "checkedTasks": 12,
+      "pages": 8,
+      "qrMatched": 8,
+      "watermarks": 8,
+      "originalHash": "b764b13d7b22dcf3e7f53f1dbda30ba3fea3ee8594ce6e32f6ee377243168447",
+      "previewHash": "5d4fb59b5722994d25ade8788a3f0925125d60239d9eafb71bc4b46e1328cac4",
+      "firstPageMeanDiff": 0.763,
+      "owner": 200,
+      "guest": 401,
+      "other": 403
+    },
+    {
+      "slug": "minutes-to-next-hour",
+      "checkedTasks": 12,
+      "pages": 8,
+      "qrMatched": 8,
+      "watermarks": 8,
+      "originalHash": "fc61692e1738f71afe2446780ad941315d73dd35113c240e1c586a439534ad61",
+      "previewHash": "618cca711eb669ca8145a26632a853e53a09ce744d394282adf2093f1bd1c4fe",
+      "firstPageMeanDiff": 1.028,
+      "owner": 200,
+      "guest": 401,
+      "other": 403
+    }
+  ],
+  "trialWidths": [
+    320,
+    390,
+    430,
+    768,
+    1440
+  ],
+  "installed": [
+    {
+      "name": "elapsed-minutes-within-hour",
+      "url": "https://kitaalef.com/learn/elapsed-minutes-within-hour#minute-lab",
+      "width": 420,
+      "standalone": true
+    },
+    {
+      "name": "minutes-to-next-hour",
+      "url": "https://kitaalef.com/learn/minutes-to-next-hour#minute-lab",
+      "width": 420,
+      "standalone": true
+    }
+  ],
+  "guestAccess": {
+    "/admin/growth": 307,
+    "/admin/analytics/search": 307,
+    "/admin/visitors": 307,
+    "/admin/growth/export": 307
+  },
+  "news": {
+    "checked": "2026-12-14T18:25:07.380036+02:00",
+    "uniqueRss": 4,
+    "uniqueRecent": 1,
+    "includedInNewsMap": 4,
+    "visibleDates": {
+      "2026-12-13": 1,
+      "2026-12-11": 1,
+      "2026-12-04": 1,
+      "2026-12-03": 1
+    },
+    "todayInFeed": 0
+  },
+  "worksheets": {
+    "policy": "age-matched-source-v1",
+    "eligiblePairCount": 637,
+    "total": 2548,
+    "passed": 1268,
+    "below": 1280,
+    "empty": 351,
+    "allLevelUnionsChecked": 637,
+    "allLevelUnionsAtMinimum": 341
+  },
+  "search": "141 paths rechecked. No URL-specific Google or Bing indexing outcome confirmed. Continue the existing inspection queue."
+}
