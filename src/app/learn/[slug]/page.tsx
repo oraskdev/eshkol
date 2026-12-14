@@ -1,4 +1,4 @@
-import practiceStyles from "./practice.module.css";
+import { PracticeList } from "./PracticeList";
 import { BinarySteps } from "@/components/learning/BinarySteps";
 import { GroupStatistics } from "@/components/learning/GroupStatistics";
 import { RatioLab } from "@/components/learning/RatioLab";
@@ -17,7 +17,7 @@ import { scaledGraph } from "@/lib/learning/scaled-graphs";
 import { ScaledGraph } from "@/components/learning/ScaledGraph";
 import { PerimeterModel } from "@/components/learning/PerimeterModel";
 import { AreaModel } from "@/components/learning/AreaModel";
-import { measurementPractice, practiceHeadings } from "@/lib/learning/measurement-practice";
+import { practicePrompts, practiceHeadings, isMiddlePractice } from "@/lib/learning/measurement-practice";
 import { measurementRevisions } from "@/lib/learning/measurement-revisions";
 import { explanations } from "@/lib/learning/explanations";
 import { isolateMath } from "@/lib/learning/math-direction";
@@ -69,7 +69,7 @@ export default async function ResourcePage({ params }: Props) {
   const arrow = arrowOf(t.locale);
   const graph = scaledGraph(r.slug);
   const curriculumYear = ["א", "ב", "ג", "ד", "ה", "ו"].indexOf(r.band.replace(/׳$/, "")) + 1;
-  const practice = measurementPractice(r.slug);
+  const practice = practicePrompts(r.slug);
   const explanation=explanations[r.slug];
   const relatedCalculator = instruments.find(tool => tool.lesson?.[0] === r.slug);
   const neighbours = lessonNeighbours(r, allResources());
@@ -226,19 +226,12 @@ export default async function ResourcePage({ params }: Props) {
           <section id="measurement-practice" lang="he" dir="rtl">
             <h2>{practiceHeadings(r.slug, !!graph).questions}</h2>
             <p>פתרו כל שאלה וציינו מה מייצג המספר שקיבלתם. הפתרונות המנומקים נמצאים בסוף קובץ השיעור.</p>
-            <ol className={"hint" in practice[0] ? practiceStyles.tasks : undefined}>
-              {practice.map((task, i) => (
-                <li key={task.prompt}>
-                  {isolateMath(task.prompt)}
-                  {"hint" in task && typeof task.hint === "string" && (
-                    <details>
-                      <summary>רמז לשאלה {i + 1}</summary>
-                      <p>{isolateMath(task.hint)}</p>
-                    </details>
-                  )}
-                </li>
-              ))}
-            </ol>
+            <PracticeList key={r.slug} questions={practice} />
+            {isMiddlePractice(r.slug) && (
+              <p><a href="https://www.gov.uk/government/publications/national-curriculum-in-england-mathematics-programmes-of-study/national-curriculum-in-england-mathematics-programmes-of-study#key-stage-3">
+                מקור להתאמת המיומנויות לגיל · תוכנית המתמטיקה באנגליה לחטיבת הביניים
+              </a></p>
+            )}
             {r.slug === "israeli-coins-make-amount" && (
               <p><a href="https://www.boi.org.il/roles/coins/">מטבעות השקל החדש שבמחזור · בנק ישראל</a></p>
             )}
