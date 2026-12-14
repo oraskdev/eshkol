@@ -1,5 +1,7 @@
 # KitaAlef Growth Intelligence — implementation and acceptance
 
+[Scale, area and volume in four geometry lessons](KitaAlef-GEOMETRY-SCALE-2026-12-14.md) adds interactive comparisons and 48 worked problems. Deployment is pending.
+
 [Library practice search and middle school mathematics](KitaAlef-LIBRARY-PRACTICE-2026-12-14.md) adds a filter for lessons with questions, direct links to practice and 48 worked problems. Deployment is pending.
 
 [National report history and middle school mathematics](KitaAlef-REPORTS-MATH-2026-12-14.md) adds 48 worked problems and shows missing, partial and completed national reports. Both changes await deployment.
