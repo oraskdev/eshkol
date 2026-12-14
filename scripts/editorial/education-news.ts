@@ -217,7 +217,13 @@ async function retrieve(url: string) {
     },
   });
   if (res.status === 404 || res.status === 410) return null;
-  if (!res.ok || !res.body) throw Error("Primary publisher unavailable");
+  if (!res.ok || !res.body) {
+    const { pathname } = new URL(url);
+    const stage = pathname === "/robots.txt"
+      ? "robots"
+      : /\/feed\/?$/.test(pathname) ? "feed" : "page";
+    throw Error(`Primary publisher unavailable (${stage}, HTTP ${res.status})`);
+  }
   const r = res.body.getReader(),
     chunks: Uint8Array[] = [];
   let size = 0;
