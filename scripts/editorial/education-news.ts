@@ -163,8 +163,13 @@ function verifyNoticeBody(
   for (const [i, marker] of n.markers.entries())
     if (!plain(main).includes(marker))
       return hold("factual marker " + (i + 1) + " differs");
+  // Braude's patent story uses leaf divs for the article paragraphs in
+  // both HTML and content:encoded. Require exactly the reviewed block type.
+  const blocks = n.source === "press-w3-braude-ac-il" && n.slug === "braude-patent-application-headline"
+    ? /<div\b[^>]*\sclass="n6owBd awi2gc"[^>]*>([^]*?)<\/div>/gi
+    : /<p\b[^>]*>([^]*?)<\/p>/gi;
   const hashes = new Set(
-    Array.from(main.matchAll(/<p\b[^>]*>([^]*?)<\/p>/gi), (p) =>
+    Array.from(main.matchAll(blocks), (p) =>
       digest(plain(p[1])),
     ),
   );
@@ -265,6 +270,11 @@ export async function checkNotice(url: string) {
     issue = reason;
     console.info("Education notice source", notice.slug, reason);
   });
+  const requireBoth = notice.source === "press-w3-braude-ac-il";
+  if (version && requireBoth) {
+    const xml = await permittedPage(feed.url);
+    if (!xml || syndicatedNoticeVersion(notice, xml) !== version) return null;
+  }
   if (
     !version &&
     issue === "primary page lacks article markup" &&
@@ -291,8 +301,14 @@ export async function checkNotice(url: string) {
       )
     )
       return null;
+    // Braude uses non-semantic containers. A summary or challenge page
+    // cannot stand in for the original, even with a complete RSS copy.
+    const primary = requireBoth && canonical && title
+      ? verifyNoticeBody(notice, raw, () => null) : null;
+    if (requireBoth && !primary) return null;
     const xml = await permittedPage(feed.url);
     if (xml) version = syndicatedNoticeVersion(notice, xml);
+    if (requireBoth && version !== primary) return null;
   }
   if (!version || !notice.agenda) return version;
   const agenda = notice.agenda;

@@ -1,5 +1,6 @@
 import { ScaleLab } from "@/components/learning/ScaleLab";
 import { scaleShape } from "@/lib/learning/scale-model";
+import { GroupLab } from "./GroupLab";
 import { ChangeLab } from "./ChangeLab";
 import { MinuteLab } from "./MinuteLab";
 import { PairLab } from "./PairLab";
@@ -82,7 +83,9 @@ export default async function ResourcePage({ params }: Props) {
   const pairs = r.slug === "even-odd-pairs" || r.slug === "odd-plus-odd-makes-even";
   const minutes = r.slug === "elapsed-minutes-within-hour" || r.slug === "minutes-to-next-hour";
   const payment = r.slug === "change-from-twenty-shekels" ? 20 : r.slug === "change-from-fifty-count-up" ? 50 : null;
-  const curriculumYear = payment ? (payment === 20 ? 2 : 3)
+  const grouped = r.slug === "equal-groups-times-story" || r.slug === "division-question-units";
+  const curriculumYear = grouped ? (r.slug === "equal-groups-times-story" ? 2 : 3)
+    : payment ? (payment === 20 ? 2 : 3)
     : minutes ? (r.slug === "elapsed-minutes-within-hour" ? 2 : 3)
     : pairs ? (r.slug === "even-odd-pairs" ? 1 : 2)
     : tenBridge || jumpLine || equalRows ? 1 : ["א", "ב", "ג", "ד", "ה", "ו"].indexOf(r.band.replace(/׳$/, "")) + 1;
@@ -239,6 +242,7 @@ export default async function ResourcePage({ params }: Props) {
           </section>
         )}
         {explanation && <section id="worked-explanation" className="resource-preview"><h2>{isolateMath(explanation.title)}</h2><p>{isolateMath(explanation.problem)}</p><ol>{explanation.steps.map(step=><li key={step}>{isolateMath(step)}</li>)}</ol><h3>{t("בדיקה עצמית")}</h3><p>{isolateMath(explanation.check)}</p></section>}
+        {grouped && <GroupLab key={r.slug} divide={r.slug === "division-question-units"} />}
         {payment && <ChangeLab key={r.slug} payment={payment} />}
         {minutes && <MinuteLab key={r.slug} until={r.slug === "minutes-to-next-hour"} />}
         {pairs && <PairLab key={r.slug} combine={r.slug === "odd-plus-odd-makes-even"} />}
