@@ -108,7 +108,14 @@ it("assigns each static canonical to one ordinary child and repeats only recent 
 });
 
 it("exposes the editorial modification date for revised measurement material across builds", async () => {
-  for (const [map, path, lastmod] of [["learning", "/learn/floating-boat-payload", "2026-12-10"], ["tools", "/tools/displaced-volume-per-object", "2026-12-05"]]) {
+  for (const [map, path, lastmod] of [
+    ["learning", "/learn/floating-boat-payload", "2026-12-10"],
+    ["tools", "/tools/displaced-volume-per-object", "2026-12-05"],
+    ["parents", "/parents/kita-alef", "2026-12-14"],
+    ["parents", "/parents/kita-bet", "2026-12-14"],
+    ["learning", "/learn/number-line-hops-to-twenty", "2026-12-14"],
+    ["learning", "/learn/skip-count-by-fives-ones-digit", "2026-12-14"],
+  ]) {
     for (const day of ["2026-12-05", "2027-02-03"]) {
       const body = await (await mapXML(map, new Date(day))).text();
       expect(body).toContain(path + "</loc><lastmod>" + lastmod + "</lastmod>");
