@@ -71,7 +71,8 @@ export default async function ResourcePage({ params }: Props) {
   const arrow = arrowOf(t.locale);
   const shape = scaleShape(r.slug);
   const graph = scaledGraph(r.slug);
-  const curriculumYear = ["א", "ב", "ג", "ד", "ה", "ו"].indexOf(r.band.replace(/׳$/, "")) + 1;
+  const tenBridge = ["make-ten-bridge-addition", "subtract-down-through-ten"].includes(r.slug);
+  const curriculumYear = tenBridge ? 1 : ["א", "ב", "ג", "ד", "ה", "ו"].indexOf(r.band.replace(/׳$/, "")) + 1;
   const practice = practicePrompts(r.slug);
   const explanation=explanations[r.slug];
   const relatedCalculator = instruments.find(tool => tool.lesson?.[0] === r.slug);
@@ -230,6 +231,7 @@ export default async function ResourcePage({ params }: Props) {
           <section id="measurement-practice" lang="he" dir="rtl">
             <h2>{practiceHeadings(r.slug, !!graph).questions}</h2>
             <p>פתרו כל שאלה וציינו מה מייצג המספר שקיבלתם. הפתרונות המנומקים נמצאים בסוף קובץ השיעור.</p>
+            {tenBridge && <p><Link href="/games/ten-bus">משחק אוטובוס העשר · ממלאים שתי שורות של חמישה מושבים</Link></p>}
             <PracticeList key={r.slug} questions={practice} />
             {isMiddlePractice(r.slug) && (
               <p><a href="https://www.gov.uk/government/publications/national-curriculum-in-england-mathematics-programmes-of-study/national-curriculum-in-england-mathematics-programmes-of-study#key-stage-3">

@@ -2635,5 +2635,41 @@
       1440
     ],
     "creditedNewPages": 0
+  },
+  "pendingTenBus": {
+    "status": "awaiting-deployment",
+    "observedRelease": "63c26ee93e4a2a3fd12abeda298bddc5e61b3f3c",
+    "checkedAt": "2026-12-14T09:48:29.559Z",
+    "report": "docs/KitaAlef-TEN-BUS-2026-12-14.md",
+    "change": "c3438d2fa2962dcbcede112a5f67ca013479bcc3",
+    "handoff": "023d7eee79b7685c20779a1163fee61071163e2d",
+    "publicGames": 31,
+    "displayedGames": 25,
+    "localGames": 32,
+    "verifiedWidths": [
+      320,
+      390,
+      430,
+      768,
+      1440
+    ],
+    "pendingPaths": [
+      "/parents/mishpahton",
+      "/parents/gan-prati",
+      "/parents/gan-trom-trom-hova",
+      "/parents/gan-trom-hova",
+      "/parents/gan-hova",
+      "/parents/kita-alef",
+      "/parents/kita-bet",
+      "/parents/kita-gimel",
+      "/games/ten-bus",
+      "/learn/make-ten-bridge-addition",
+      "/learn/subtract-down-through-ten"
+    ],
+    "checkedLocally": 24,
+    "creditedExercises": 0,
+    "creditedNewPages": 0,
+    "remainingExercises": 47011,
+    "blocker": "Render build minutes exhausted. Recheck production, Google reporting access, sitemap receipts and indexing."
   }
 }

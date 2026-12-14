@@ -1,4 +1,5 @@
 "use client";
+import { TenBus } from "./TenBus";
 import type { Position } from "@/lib/learning/puzzle-engine";
 
 // Drawn boards for the games whose state maps cleanly onto a picture. Every picture is
@@ -9,7 +10,7 @@ type Props = { slug: string; state: Position; turns: Turn[]; onPlay: (label: str
 
 const INK = "#1f2a44";
 export const ART_SLUGS = new Set([
-  "hanoi", "water-jugs", "lights-out", "sliding-tiles", "queens", "knight-path", "maze",
+  "ten-bus", "hanoi", "water-jugs", "lights-out", "sliding-tiles", "queens", "knight-path", "maze",
   "robot-program", "path-sum", "binary-lock", "balance-scale", "parity-nim",
 ]);
 const RING = ["#e85d4a", "#f2a541", "#3aa17e", "#3a7bd5", "#8a5cc7"];
@@ -66,6 +67,7 @@ const text = (x: number, y: number, t: string | number, size = 26, fill = INK) =
 export function PuzzleArt({ slug, state: s, turns, onPlay }: Props) {
   const [a, b] = s;
   switch (slug) {
+    case "ten-bus": return <TenBus index={a} choice={b} />;
     case "hanoi": {
       const W = 600, H = 230;
       return (

@@ -79,6 +79,7 @@ export default async function Page({ params }: Props) {
           <nav className="familyActions" aria-label={"תרגול נוסף ל" + entry.label}>
             <Link href={`/worksheets/grades/${entry.grade}/hebrew`}>דפי עבודה בעברית</Link>
             <Link href={`/worksheets/grades/${entry.grade}/math`}>דפי עבודה בחשבון</Link>
+            {entry.grade === "1" && <Link href="/games/ten-bus">אוטובוס העשר · משחק בחשבון</Link>}
             {entry.grade === "1" && <Link href="/parents/gan-hova">הכנה לכיתה א׳ בגן חובה</Link>}
             {entry.grade === "2" && <Link href="/parents/kita-alef">חזרה על החומר של כיתה א׳</Link>}
             {entry.grade === "3" && <Link href="/parents/kita-bet">חזרה על החומר של כיתה ב׳</Link>}

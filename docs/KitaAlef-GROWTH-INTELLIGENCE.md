@@ -1,5 +1,7 @@
 # KitaAlef Growth Intelligence — implementation and acceptance
 
+[The ten-seat bus, 24 worked tasks and SEO release checks](KitaAlef-TEN-BUS-2026-12-14.md) await deployment. Verify the actual release before crediting any new material.
+
 [Homepage counts and Google reports](KitaAlef-HOME-GOOGLE-2026-12-14.md) aligns the games inventory and separates Google period totals from local visitor estimates. Deployment and live Google verification are pending.
 
 [GA4 day boundaries and geometry practice](KitaAlef-GA4-CLOCK-2026-12-14.md) adds a comparison of daily reporting windows and 48 worked geometry and coordinate problems. Deployment is pending.

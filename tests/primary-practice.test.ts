@@ -7,6 +7,8 @@ import { workedTaskDigest } from "../src/lib/editorial/verified-worksheet-tasks"
 import reviews from "../content/completion/primary-practice-answers.json";
 
 const checks = {
+  "make-ten-bridge-addition": ["א׳–ב׳", [Math.min(10-7,5),8+6,9+4-10,6+7,15-8,4+3+6,9-(10-7),8+4,5+8-10,9+8,6-(10-6),18-(7+8)]],
+  "subtract-down-through-ten": ["א׳–ב׳", [13-5,16-10,8-(15-10),12-6,11-4-2,17-9,14-9,12-5,18-9+2,13-7,(15-7)/2,11-8]],
   "count-on-from-bigger-addend": ["א׳", [3+8, 2+13, 9+4, Math.max(5,7), 16-12, 14+5, 6+6, 0+17, 11+3+1, 5-(10-8), 16+2+2, 12-4]],
   "greater-less-signs-crocodile": ["א׳", [Math.max(9,6), Math.min(12,17), 8-5, (10+12)/2, Math.max(7+2,10), Math.min(14,4,18), Math.min(0,1), 15+1, (13+11)/2, [20,9,16].sort((x,y)=>x-y)[1], 6+6, [5,8,11,14].filter(n=>n>5&&n<14).length]],
   "take-away-subtraction-story": ["א׳", [9-3, 12-2, 15-7, 11-6, 9+4, 8-8, 14-2, 18-5-3, 10-4+1, 16-9, 13-8, 20-9]],
@@ -28,7 +30,7 @@ for (const slug of Object.keys(checks) as (keyof typeof checks)[]) {
   it("checks grade, independently calculated quantities and full solution receipts for " + slug, () => {
     const [band, results] = checks[slug];
     expect(lessons.filter(l => l.slug === slug).map(l => l.band)).toEqual([band]);
-    expect(measurementRevisions["/learn/"+slug]).toBe(["count-on-from-bigger-addend", "greater-less-signs-crocodile", "take-away-subtraction-story", "israeli-coins-make-amount"].includes(slug) ? "2026-12-14" : "2026-12-13");
+    expect(measurementRevisions["/learn/"+slug]).toBe(["make-ten-bridge-addition", "subtract-down-through-ten", "count-on-from-bigger-addend", "greater-less-signs-crocodile", "take-away-subtraction-story", "israeli-coins-make-amount"].includes(slug) ? "2026-12-14" : "2026-12-13");
     expect(practiceHeadings(slug, false).questions).not.toContain("במדידה");
     const tasks = measurementPractice(slug);
     expect(tasks).toEqual(primary[slug]);
@@ -37,10 +39,10 @@ for (const slug of Object.keys(checks) as (keyof typeof checks)[]) {
   });
 }
 
-it("keeps all 180 primary prompts, hints and solution explanations distinct", () => {
+it("keeps all 204 primary prompts, hints and solution explanations distinct", () => {
   const tasks = Object.values(primary).flat();
   for (const key of ["prompt", "hint", "why"] as const) {
-    expect(new Set(tasks.map(t => t[key].normalize("NFC"))).size).toBe(180);
+    expect(new Set(tasks.map(t => t[key].normalize("NFC"))).size).toBe(204);
     expect(tasks.every(t => t[key].length >= 20)).toBe(true);
   }
 });

@@ -1,5 +1,8 @@
 // UTC date of the most recent substantive learning resource edit, retained across builds.
 export const measurementRevisions: Readonly<Partial<Record<string, string>>> = {
+  "/games/ten-bus": "2026-12-14",
+  "/learn/make-ten-bridge-addition": "2026-12-14",
+  "/learn/subtract-down-through-ten": "2026-12-14",
   "/learn/pythagorean-converse-right-angle": "2026-12-14",
   "/learn/pythagoras-diagonal-shortcut": "2026-12-14",
   "/learn/parallel-line-similar-triangles": "2026-12-14",
