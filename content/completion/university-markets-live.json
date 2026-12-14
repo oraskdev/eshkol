@@ -1,0 +1,1220 @@
+{
+  "verifiedAt": "2026-12-14T22:52:45.839345+00:00",
+  "release": "fd28287ca872e9db753504f8551fdf90483dd7ff",
+  "priorRelease": "0810679b3d36a9a5f701e55025441381a1fbedb1",
+  "parent": "9596707874d71500038c5d87924cd3b50985d1cc",
+  "deployment": "dep-dcg6v3gae00c73dkge2g",
+  "servedUTC": "Mon Dec 14 22:51:06 UTC 2026",
+  "pr": "https://github.com/oraskdev/eshkol/pull/550",
+  "ci": "https://github.com/oraskdev/eshkol/actions/runs/49407622906/job/152073973128",
+  "localTests": 1481,
+  "previousWorksheetsReconciled": 10,
+  "priorDeployCheck": {
+    "checked": "2026-12-14T22:30:49.641218+00:00",
+    "release": "9596707874d71500038c5d87924cd3b50985d1cc",
+    "retained": [
+      "weekday-puppet",
+      "weekday-shadows",
+      "weekday-bread",
+      "weekday-rhythm",
+      "weekday-pond",
+      "weekday-kite",
+      "weekday-bus",
+      "weekday-seeds",
+      "weekday-soup",
+      "weekday-keys"
+    ],
+    "previews": {
+      "reading-school-timetables": {
+        "size": [
+          839,
+          1186
+        ],
+        "sha256": "4249bd0f7bd30bfe704a7588f4b4504f57ab510cb27e7289fef0dbac4c46d995"
+      },
+      "mean-from-data-tables": {
+        "size": [
+          839,
+          1186
+        ],
+        "sha256": "e99124d95ab19d03dab4336fb071a420437abe4ac584ca0609bc975cce65a2e9"
+      },
+      "days-between-dates": {
+        "size": [
+          839,
+          1186
+        ],
+        "sha256": "0ddcb5df436156c4656ad5aeba69a416dd842bfd2eb747bf7f44c5a602b6e866"
+      },
+      "calendar-month-lengths": {
+        "size": [
+          839,
+          1186
+        ],
+        "sha256": "fc6050f2740eac99aca0375dee6031348f585659028bf1682a3473fa08d03db1"
+      },
+      "weekday-clues": {
+        "size": [
+          839,
+          1186
+        ],
+        "sha256": "53a8cea623a5f0df80bf4323da2ce73f893dde318bf592c790ed633ef2776915"
+      }
+    }
+  },
+  "previousEligibleCoverage": {
+    "total": 2548,
+    "satisfied": 1276,
+    "remaining": 1272,
+    "empty": 343
+  },
+  "activeEligibleCoverage": {
+    "total": 2548,
+    "satisfied": 1280,
+    "remaining": 1268,
+    "empty": 339
+  },
+  "activeSnapshot": "content/completion/worksheet-eligible-status.json",
+  "source": "https://www.openu.ac.il/courses/10131.htm?t=h",
+  "sourceHash": "3ee4c41b43d14119ef386daafa12d0bff492f77fa036039e2fe7407fd7c6b41c",
+  "testedFilters": {
+    "filters": [
+      {
+        "url": "https://kitaalef.com/worksheets?band=%D7%90%D7%A7%D7%93%D7%9E%D7%99%D7%94&subject=%D7%9B%D7%9C%D7%9B%D7%9C%D7%94&level=",
+        "level": "",
+        "slugs": [
+          "market-ceiling",
+          "market-floor",
+          "market-imports",
+          "market-monopoly",
+          "market-noise",
+          "market-printing",
+          "market-studios",
+          "market-subsidy",
+          "market-tax",
+          "market-training"
+        ],
+        "acceptedSlugs": [
+          "market-printing",
+          "market-tax",
+          "market-ceiling",
+          "market-floor",
+          "market-imports",
+          "market-noise",
+          "market-training",
+          "market-studios",
+          "market-monopoly",
+          "market-subsidy"
+        ]
+      },
+      {
+        "url": "https://kitaalef.com/worksheets?band=%D7%90%D7%A7%D7%93%D7%9E%D7%99%D7%94&subject=%D7%9B%D7%9C%D7%9B%D7%9C%D7%94&level=%D7%91%D7%A1%D7%99%D7%A1",
+        "level": "בסיס",
+        "slugs": [
+          "market-ceiling",
+          "market-floor",
+          "market-imports",
+          "market-monopoly",
+          "market-noise",
+          "market-printing",
+          "market-studios",
+          "market-subsidy",
+          "market-tax",
+          "market-training"
+        ],
+        "acceptedSlugs": [
+          "market-printing",
+          "market-tax",
+          "market-ceiling",
+          "market-floor",
+          "market-imports",
+          "market-noise",
+          "market-training",
+          "market-studios",
+          "market-monopoly",
+          "market-subsidy"
+        ]
+      },
+      {
+        "url": "https://kitaalef.com/worksheets?band=%D7%90%D7%A7%D7%93%D7%9E%D7%99%D7%94&subject=%D7%9B%D7%9C%D7%9B%D7%9C%D7%94&level=%D7%91%D7%99%D7%A0%D7%99%D7%99%D7%9D",
+        "level": "ביניים",
+        "slugs": [
+          "market-ceiling",
+          "market-floor",
+          "market-imports",
+          "market-monopoly",
+          "market-noise",
+          "market-printing",
+          "market-studios",
+          "market-subsidy",
+          "market-tax",
+          "market-training"
+        ],
+        "acceptedSlugs": [
+          "market-printing",
+          "market-tax",
+          "market-ceiling",
+          "market-floor",
+          "market-imports",
+          "market-noise",
+          "market-training",
+          "market-studios",
+          "market-monopoly",
+          "market-subsidy"
+        ]
+      },
+      {
+        "url": "https://kitaalef.com/worksheets?band=%D7%90%D7%A7%D7%93%D7%9E%D7%99%D7%94&subject=%D7%9B%D7%9C%D7%9B%D7%9C%D7%94&level=%D7%99%D7%99%D7%A9%D7%95%D7%9D",
+        "level": "יישום",
+        "slugs": [
+          "market-ceiling",
+          "market-floor",
+          "market-imports",
+          "market-monopoly",
+          "market-noise",
+          "market-printing",
+          "market-studios",
+          "market-subsidy",
+          "market-tax",
+          "market-training"
+        ],
+        "acceptedSlugs": [
+          "market-printing",
+          "market-tax",
+          "market-ceiling",
+          "market-floor",
+          "market-imports",
+          "market-noise",
+          "market-training",
+          "market-studios",
+          "market-monopoly",
+          "market-subsidy"
+        ]
+      },
+      {
+        "url": "https://kitaalef.com/worksheets?band=%D7%90%D7%A7%D7%93%D7%9E%D7%99%D7%94&subject=%D7%9B%D7%9C%D7%9B%D7%9C%D7%94&level=%D7%94%D7%A2%D7%9E%D7%A7%D7%94",
+        "level": "העמקה",
+        "slugs": [
+          "market-ceiling",
+          "market-floor",
+          "market-imports",
+          "market-monopoly",
+          "market-noise",
+          "market-printing",
+          "market-studios",
+          "market-subsidy",
+          "market-tax",
+          "market-training"
+        ],
+        "acceptedSlugs": [
+          "market-printing",
+          "market-tax",
+          "market-ceiling",
+          "market-floor",
+          "market-imports",
+          "market-noise",
+          "market-training",
+          "market-studios",
+          "market-monopoly",
+          "market-subsidy"
+        ]
+      }
+    ],
+    "lesson": "https://kitaalef.com/learn/competitive-market-welfare",
+    "linksFromLesson": [
+      "market-printing",
+      "market-tax",
+      "market-ceiling",
+      "market-floor",
+      "market-imports",
+      "market-noise",
+      "market-training",
+      "market-studios",
+      "market-monopoly",
+      "market-subsidy"
+    ]
+  },
+  "liveChecks": {
+    "checkedUTC": "2026-12-14T22:52:00.385272+00:00",
+    "changes": [
+      [
+        [
+          "אקדמיה",
+          "כלכלה",
+          "בסיס",
+          10
+        ],
+        10
+      ],
+      [
+        [
+          "אקדמיה",
+          "כלכלה",
+          "ביניים",
+          10
+        ],
+        10
+      ],
+      [
+        [
+          "אקדמיה",
+          "כלכלה",
+          "יישום",
+          10
+        ],
+        10
+      ],
+      [
+        [
+          "אקדמיה",
+          "כלכלה",
+          "העמקה",
+          10
+        ],
+        10
+      ]
+    ],
+    "lastmod": {
+      "https://kitaalef.com/learn/competitive-market-welfare": "2026-12-14",
+      "https://kitaalef.com/worksheets/market-printing": "2026-12-14",
+      "https://kitaalef.com/worksheets/market-tax": "2026-12-14",
+      "https://kitaalef.com/worksheets/market-ceiling": "2026-12-14",
+      "https://kitaalef.com/worksheets/market-floor": "2026-12-14",
+      "https://kitaalef.com/worksheets/market-imports": "2026-12-14",
+      "https://kitaalef.com/worksheets/market-noise": "2026-12-14",
+      "https://kitaalef.com/worksheets/market-training": "2026-12-14",
+      "https://kitaalef.com/worksheets/market-studios": "2026-12-14",
+      "https://kitaalef.com/worksheets/market-monopoly": "2026-12-14",
+      "https://kitaalef.com/worksheets/market-subsidy": "2026-12-14"
+    },
+    "headingsAndTitles": true,
+    "previewAlt": true
+  },
+  "gradeAndLessonCatalogs": [
+    {
+      "url": "https://kitaalef.com/worksheets?band=%D7%90%D7%A7%D7%93%D7%9E%D7%99%D7%94&subject=%D7%9B%D7%9C%D7%9B%D7%9C%D7%94",
+      "worksheetLinks": 10,
+      "linksLesson": false
+    },
+    {
+      "url": "https://kitaalef.com/learn?band=%D7%90%D7%A7%D7%93%D7%9E%D7%99%D7%94&subject=%D7%9B%D7%9C%D7%9B%D7%9C%D7%94",
+      "worksheetLinks": 10,
+      "linksLesson": true
+    }
+  ],
+  "publicDiscovery": "Checked 15 sitemaps and 11 requested pages. Indexing unverified.",
+  "maps": [
+    {
+      "url": "https://kitaalef.com/sitemap.xml",
+      "result": "pass"
+    },
+    {
+      "url": "https://kitaalef.com/sitemaps/site.xml",
+      "entries": 27,
+      "result": "pass"
+    },
+    {
+      "url": "https://kitaalef.com/sitemaps/learning.xml",
+      "entries": 2037,
+      "result": "pass"
+    },
+    {
+      "url": "https://kitaalef.com/sitemaps/worksheets.xml",
+      "entries": 5819,
+      "result": "pass"
+    },
+    {
+      "url": "https://kitaalef.com/sitemaps/kindergarten.xml",
+      "entries": 402,
+      "result": "pass"
+    },
+    {
+      "url": "https://kitaalef.com/sitemaps/teachers.xml",
+      "entries": 7,
+      "result": "pass"
+    },
+    {
+      "url": "https://kitaalef.com/sitemaps/parents.xml",
+      "entries": 9,
+      "result": "pass"
+    },
+    {
+      "url": "https://kitaalef.com/sitemaps/students.xml",
+      "entries": 1,
+      "result": "pass"
+    },
+    {
+      "url": "https://kitaalef.com/sitemaps/exams.xml",
+      "entries": 2,
+      "result": "pass"
+    },
+    {
+      "url": "https://kitaalef.com/sitemaps/games.xml",
+      "entries": 33,
+      "result": "pass"
+    },
+    {
+      "url": "https://kitaalef.com/sitemaps/tools.xml",
+      "entries": 272,
+      "result": "pass"
+    },
+    {
+      "url": "https://kitaalef.com/sitemaps/calendar.xml",
+      "entries": 301,
+      "result": "pass"
+    },
+    {
+      "url": "https://kitaalef.com/sitemaps/magazine.xml",
+      "entries": 2257,
+      "result": "pass"
+    },
+    {
+      "url": "https://kitaalef.com/sitemaps/news.xml",
+      "entries": 44,
+      "result": "pass"
+    },
+    {
+      "url": "https://kitaalef.com/sitemaps/recent-news.xml",
+      "entries": 41,
+      "result": "pass"
+    },
+    {
+      "url": "https://kitaalef.com/sitemaps/languages.xml",
+      "entries": 15,
+      "result": "pass"
+    }
+  ],
+  "inventory": {
+    "checked": "2026-12-14T22:51:28.542358+00:00",
+    "release": "fd28287ca872e9db753504f8551fdf90483dd7ff",
+    "distinct": 11226,
+    "files": {
+      "https://kitaalef.com/sitemaps/site.xml": 27,
+      "https://kitaalef.com/sitemaps/learning.xml": 2037,
+      "https://kitaalef.com/sitemaps/worksheets.xml": 5819,
+      "https://kitaalef.com/sitemaps/kindergarten.xml": 402,
+      "https://kitaalef.com/sitemaps/teachers.xml": 7,
+      "https://kitaalef.com/sitemaps/parents.xml": 9,
+      "https://kitaalef.com/sitemaps/students.xml": 1,
+      "https://kitaalef.com/sitemaps/exams.xml": 2,
+      "https://kitaalef.com/sitemaps/games.xml": 33,
+      "https://kitaalef.com/sitemaps/tools.xml": 272,
+      "https://kitaalef.com/sitemaps/calendar.xml": 301,
+      "https://kitaalef.com/sitemaps/magazine.xml": 2257,
+      "https://kitaalef.com/sitemaps/news.xml": 44,
+      "https://kitaalef.com/sitemaps/recent-news.xml": 41,
+      "https://kitaalef.com/sitemaps/languages.xml": 15
+    }
+  },
+  "homepage": [
+    {
+      "width": 320,
+      "counters": [
+        "2,036",
+        "5,715",
+        "2,257",
+        "400",
+        "32"
+      ],
+      "overflow": false,
+      "axe": [],
+      "visible": [
+        true,
+        true,
+        true,
+        true,
+        true
+      ]
+    },
+    {
+      "width": 390,
+      "counters": [
+        "2,036",
+        "5,715",
+        "2,257",
+        "400",
+        "32"
+      ],
+      "overflow": false,
+      "axe": [],
+      "visible": [
+        true,
+        true,
+        true,
+        true,
+        true
+      ]
+    },
+    {
+      "width": 430,
+      "counters": [
+        "2,036",
+        "5,715",
+        "2,257",
+        "400",
+        "32"
+      ],
+      "overflow": false,
+      "axe": [],
+      "visible": [
+        true,
+        true,
+        true,
+        true,
+        true
+      ]
+    },
+    {
+      "width": 768,
+      "counters": [
+        "2,036",
+        "5,715",
+        "2,257",
+        "400",
+        "32"
+      ],
+      "overflow": false,
+      "axe": [],
+      "visible": [
+        true,
+        true,
+        true,
+        true,
+        true
+      ]
+    },
+    {
+      "width": 1440,
+      "counters": [
+        "2,036",
+        "5,715",
+        "2,257",
+        "400",
+        "32"
+      ],
+      "overflow": false,
+      "axe": [],
+      "visible": [
+        true,
+        true,
+        true,
+        true,
+        true
+      ]
+    }
+  ],
+  "browser": {
+    "rows": [
+      {
+        "width": 320,
+        "rtl": true,
+        "card": true,
+        "detail": true,
+        "keyboardZoomFocus": true,
+        "saveGated": true,
+        "retryTested": true
+      },
+      {
+        "width": 390,
+        "rtl": true,
+        "card": true,
+        "detail": true,
+        "keyboardZoomFocus": true,
+        "saveGated": true,
+        "retryTested": false
+      },
+      {
+        "width": 430,
+        "rtl": true,
+        "card": true,
+        "detail": true,
+        "keyboardZoomFocus": true,
+        "saveGated": true,
+        "retryTested": false
+      },
+      {
+        "width": 768,
+        "rtl": true,
+        "card": true,
+        "detail": true,
+        "keyboardZoomFocus": true,
+        "saveGated": true,
+        "retryTested": false
+      },
+      {
+        "width": 1440,
+        "rtl": true,
+        "card": true,
+        "detail": true,
+        "keyboardZoomFocus": true,
+        "saveGated": true,
+        "retryTested": false
+      }
+    ],
+    "axe": [
+      {
+        "url": "https://kitaalef.com/worksheets?band=%D7%90%D7%A7%D7%93%D7%9E%D7%99%D7%94&subject=%D7%9B%D7%9C%D7%9B%D7%9C%D7%94",
+        "passed": 28,
+        "violations": [],
+        "manual": [
+          "color-contrast",
+          "label-content-name-mismatch"
+        ]
+      },
+      {
+        "url": "https://kitaalef.com/worksheets/market-printing",
+        "passed": 28,
+        "violations": [],
+        "manual": [
+          "color-contrast",
+          "label-content-name-mismatch"
+        ]
+      },
+      {
+        "url": "https://kitaalef.com/learn/competitive-market-welfare",
+        "passed": 26,
+        "violations": [],
+        "manual": [
+          "color-contrast",
+          "label-content-name-mismatch"
+        ]
+      }
+    ]
+  },
+  "details": [
+    {
+      "slug": "market-printing",
+      "keyboardZoomAndFocus": true,
+      "title": "מכסת הדפסה ואובדן עודף",
+      "width": 320,
+      "alt": "העמוד הראשון של מכסת הדפסה ואובדן עודף עם סימן המים של KitaAlef",
+      "violations": [],
+      "manual": [
+        "color-contrast",
+        "label-content-name-mismatch"
+      ]
+    },
+    {
+      "slug": "market-tax",
+      "keyboardZoomAndFocus": true,
+      "title": "מי נושא במס על שליחויות?",
+      "width": 320,
+      "alt": "העמוד הראשון של מי נושא במס על שליחויות? עם סימן המים של KitaAlef",
+      "violations": [],
+      "manual": [
+        "color-contrast",
+        "label-content-name-mismatch"
+      ]
+    },
+    {
+      "slug": "market-ceiling",
+      "keyboardZoomAndFocus": true,
+      "title": "תקרת מחיר והקצאת כרטיסים",
+      "width": 320,
+      "alt": "העמוד הראשון של תקרת מחיר והקצאת כרטיסים עם סימן המים של KitaAlef",
+      "violations": [],
+      "manual": [
+        "color-contrast",
+        "label-content-name-mismatch"
+      ]
+    },
+    {
+      "slug": "market-floor",
+      "keyboardZoomAndFocus": true,
+      "title": "מחיר מינימום ורכישה ציבורית",
+      "width": 320,
+      "alt": "העמוד הראשון של מחיר מינימום ורכישה ציבורית עם סימן המים של KitaAlef",
+      "violations": [],
+      "manual": [
+        "color-contrast",
+        "label-content-name-mismatch"
+      ]
+    },
+    {
+      "slug": "market-imports",
+      "keyboardZoomAndFocus": true,
+      "title": "מכס בשוק קטן הפתוח ליבוא",
+      "width": 320,
+      "alt": "העמוד הראשון של מכס בשוק קטן הפתוח ליבוא עם סימן המים של KitaAlef",
+      "violations": [],
+      "manual": [
+        "color-contrast",
+        "label-content-name-mismatch"
+      ]
+    },
+    {
+      "slug": "market-noise",
+      "keyboardZoomAndFocus": true,
+      "title": "עלות הרעש של משמרת נוספת",
+      "width": 320,
+      "alt": "העמוד הראשון של עלות הרעש של משמרת נוספת עם סימן המים של KitaAlef",
+      "violations": [],
+      "manual": [
+        "color-contrast",
+        "label-content-name-mismatch"
+      ]
+    },
+    {
+      "slug": "market-training",
+      "keyboardZoomAndFocus": true,
+      "title": "הכשרה שמסייעת גם לצוות אחר",
+      "width": 320,
+      "alt": "העמוד הראשון של הכשרה שמסייעת גם לצוות אחר עם סימן המים של KitaAlef",
+      "violations": [],
+      "manual": [
+        "color-contrast",
+        "label-content-name-mismatch"
+      ]
+    },
+    {
+      "slug": "market-studios",
+      "keyboardZoomAndFocus": true,
+      "title": "חלוקת שעות באולפן משותף",
+      "width": 320,
+      "alt": "העמוד הראשון של חלוקת שעות באולפן משותף עם סימן המים של KitaAlef",
+      "violations": [],
+      "manual": [
+        "color-contrast",
+        "label-content-name-mismatch"
+      ]
+    },
+    {
+      "slug": "market-monopoly",
+      "keyboardZoomAndFocus": true,
+      "title": "מונופול במחיר אחיד מול הקצאה תחרותית",
+      "width": 320,
+      "alt": "העמוד הראשון של מונופול במחיר אחיד מול הקצאה תחרותית עם סימן המים של KitaAlef",
+      "violations": [],
+      "manual": [
+        "color-contrast",
+        "label-content-name-mismatch"
+      ]
+    },
+    {
+      "slug": "market-subsidy",
+      "keyboardZoomAndFocus": true,
+      "title": "סבסוד נסיעות ומבחן התועלת לציבור",
+      "width": 320,
+      "alt": "העמוד הראשון של סבסוד נסיעות ומבחן התועלת לציבור עם סימן המים של KitaAlef",
+      "violations": [],
+      "manual": [
+        "color-contrast",
+        "label-content-name-mismatch"
+      ]
+    }
+  ],
+  "installed": {
+    "release": "fd28287ca872e9db753504f8551fdf90483dd7ff",
+    "manifestId": "https://kitaalef.com/",
+    "registration": {
+      "badgeCount": 0,
+      "fileHandlers": []
+    },
+    "pages": [
+      {
+        "name": "installed-pwa-navigation",
+        "url": "https://kitaalef.com/worksheets?band=%D7%90%D7%A7%D7%93%D7%9E%D7%99%D7%94&subject=%D7%9B%D7%9C%D7%9B%D7%9C%D7%94",
+        "width": 420,
+        "standalone": true
+      },
+      {
+        "name": "installed-pwa-worksheet",
+        "url": "https://kitaalef.com/worksheets/market-printing",
+        "width": 420,
+        "standalone": true
+      },
+      {
+        "name": "installed-pwa-registration",
+        "url": "https://kitaalef.com/worksheets/market-printing",
+        "width": 420,
+        "standalone": true
+      }
+    ]
+  },
+  "access": {
+    "anonymousAction": 401,
+    "anonymousPDF": 401,
+    "peerPDF": 403,
+    "ownerPDF": 200,
+    "cache": "no-store"
+  },
+  "pdfs": [
+    {
+      "slug": "market-printing",
+      "tasks": 4,
+      "pages": 2,
+      "qr": [
+        {
+          "page": 1,
+          "url": "https://kitaalef.com/worksheets/market-printing"
+        },
+        {
+          "page": 2,
+          "url": "https://kitaalef.com/worksheets/market-printing"
+        }
+      ],
+      "signedContentHash": "16122fd2c45285ad4500d609ddf60abf97d9fb5797e4c3a2652dff93844b8624",
+      "previewHash": "0fbbb33bf67c1cf8bcf000adcaf4319f956c7158a53624f36b70817a2994c167",
+      "bodyPixelDifference": 0.95,
+      "watermarks": 2,
+      "logos": 2,
+      "curriculumLinks": 2,
+      "unclipped": true,
+      "previewQR": "https://kitaalef.com/worksheets/market-printing"
+    },
+    {
+      "slug": "market-tax",
+      "tasks": 4,
+      "pages": 2,
+      "qr": [
+        {
+          "page": 1,
+          "url": "https://kitaalef.com/worksheets/market-tax"
+        },
+        {
+          "page": 2,
+          "url": "https://kitaalef.com/worksheets/market-tax"
+        }
+      ],
+      "signedContentHash": "a67caaa7c71dbf7e6c21288784ac553b7a3f2177ad1e622e375f8c673344a447",
+      "previewHash": "b75d6756e4d7ac740f3b80460eddb42bc329e9a2d7251cbb128564425bda9ad9",
+      "bodyPixelDifference": 0.919,
+      "watermarks": 2,
+      "logos": 2,
+      "curriculumLinks": 2,
+      "unclipped": true,
+      "previewQR": "https://kitaalef.com/worksheets/market-tax"
+    },
+    {
+      "slug": "market-ceiling",
+      "tasks": 4,
+      "pages": 2,
+      "qr": [
+        {
+          "page": 1,
+          "url": "https://kitaalef.com/worksheets/market-ceiling"
+        },
+        {
+          "page": 2,
+          "url": "https://kitaalef.com/worksheets/market-ceiling"
+        }
+      ],
+      "signedContentHash": "dfffb3fe266a24682516600d8e7cbe76dc30906263638ed68ba95a8e3ff60144",
+      "previewHash": "d1529ee2095a35e53942082539b014524af7dc57fa11676e1cd781cef2f30453",
+      "bodyPixelDifference": 1.077,
+      "watermarks": 2,
+      "logos": 2,
+      "curriculumLinks": 2,
+      "unclipped": true,
+      "previewQR": "https://kitaalef.com/worksheets/market-ceiling"
+    },
+    {
+      "slug": "market-floor",
+      "tasks": 4,
+      "pages": 2,
+      "qr": [
+        {
+          "page": 1,
+          "url": "https://kitaalef.com/worksheets/market-floor"
+        },
+        {
+          "page": 2,
+          "url": "https://kitaalef.com/worksheets/market-floor"
+        }
+      ],
+      "signedContentHash": "7daa5a235909c0a63390169a4fbc762245d3cbfe489de6feca6cc08936c88916",
+      "previewHash": "1ca4518d00b803b44b545ec1d0f3cb77391f65c6c0593ca765c449a2c8677a7f",
+      "bodyPixelDifference": 0.961,
+      "watermarks": 2,
+      "logos": 2,
+      "curriculumLinks": 2,
+      "unclipped": true,
+      "previewQR": "https://kitaalef.com/worksheets/market-floor"
+    },
+    {
+      "slug": "market-imports",
+      "tasks": 4,
+      "pages": 2,
+      "qr": [
+        {
+          "page": 1,
+          "url": "https://kitaalef.com/worksheets/market-imports"
+        },
+        {
+          "page": 2,
+          "url": "https://kitaalef.com/worksheets/market-imports"
+        }
+      ],
+      "signedContentHash": "b4e56fab53e847b4f48917385184917cad4c592e7c418f8cadcc17aca7626fe4",
+      "previewHash": "03e8f9d28c6fde2ece4900f7d561a4774720dc32899aaf2b036e8b1cadcaffd1",
+      "bodyPixelDifference": 0.886,
+      "watermarks": 2,
+      "logos": 2,
+      "curriculumLinks": 2,
+      "unclipped": true,
+      "previewQR": "https://kitaalef.com/worksheets/market-imports"
+    },
+    {
+      "slug": "market-noise",
+      "tasks": 4,
+      "pages": 2,
+      "qr": [
+        {
+          "page": 1,
+          "url": "https://kitaalef.com/worksheets/market-noise"
+        },
+        {
+          "page": 2,
+          "url": "https://kitaalef.com/worksheets/market-noise"
+        }
+      ],
+      "signedContentHash": "75ce0e3d484cfbed7323347eefb8d74ec0db8e918488d71022bc8a0007581139",
+      "previewHash": "18cc18940fde11527fd92329baacc2ef1aad81ecfe51fafafc77ffd9cbb7695b",
+      "bodyPixelDifference": 0.985,
+      "watermarks": 2,
+      "logos": 2,
+      "curriculumLinks": 2,
+      "unclipped": true,
+      "previewQR": "https://kitaalef.com/worksheets/market-noise"
+    },
+    {
+      "slug": "market-training",
+      "tasks": 4,
+      "pages": 2,
+      "qr": [
+        {
+          "page": 1,
+          "url": "https://kitaalef.com/worksheets/market-training"
+        },
+        {
+          "page": 2,
+          "url": "https://kitaalef.com/worksheets/market-training"
+        }
+      ],
+      "signedContentHash": "eaa52c9a14b134e6e30fdae4ec31752e1c0bc153aa2a060df85fc820ef36e095",
+      "previewHash": "fda1dd4da3bd4fc3a31c87ff2153b56d0633ce86cc32d34ba967461e703601e5",
+      "bodyPixelDifference": 1.099,
+      "watermarks": 2,
+      "logos": 2,
+      "curriculumLinks": 2,
+      "unclipped": true,
+      "previewQR": "https://kitaalef.com/worksheets/market-training"
+    },
+    {
+      "slug": "market-studios",
+      "tasks": 4,
+      "pages": 2,
+      "qr": [
+        {
+          "page": 1,
+          "url": "https://kitaalef.com/worksheets/market-studios"
+        },
+        {
+          "page": 2,
+          "url": "https://kitaalef.com/worksheets/market-studios"
+        }
+      ],
+      "signedContentHash": "5758bf97024e95af2b7c18960ffab7aa2a7a10b78493794355e0fc379a3ab09a",
+      "previewHash": "8457eeaea8890cbc2df296cdf6c75affad06e7433ff624563567708268605799",
+      "bodyPixelDifference": 1.053,
+      "watermarks": 2,
+      "logos": 2,
+      "curriculumLinks": 2,
+      "unclipped": true,
+      "previewQR": "https://kitaalef.com/worksheets/market-studios"
+    },
+    {
+      "slug": "market-monopoly",
+      "tasks": 4,
+      "pages": 2,
+      "qr": [
+        {
+          "page": 1,
+          "url": "https://kitaalef.com/worksheets/market-monopoly"
+        },
+        {
+          "page": 2,
+          "url": "https://kitaalef.com/worksheets/market-monopoly"
+        }
+      ],
+      "signedContentHash": "30ce51674aadb64315ca8580d850a4b38a2aa25962e5b6c56b6912b471ff8974",
+      "previewHash": "2727d5d6b6e1a4f57fa078a103fca6404b7a2f7168ea39f52a81796079d5c1af",
+      "bodyPixelDifference": 0.993,
+      "watermarks": 2,
+      "logos": 2,
+      "curriculumLinks": 2,
+      "unclipped": true,
+      "previewQR": "https://kitaalef.com/worksheets/market-monopoly"
+    },
+    {
+      "slug": "market-subsidy",
+      "tasks": 4,
+      "pages": 2,
+      "qr": [
+        {
+          "page": 1,
+          "url": "https://kitaalef.com/worksheets/market-subsidy"
+        },
+        {
+          "page": 2,
+          "url": "https://kitaalef.com/worksheets/market-subsidy"
+        }
+      ],
+      "signedContentHash": "cd5cf9bd7dfb6ffd8ed149ee229462803a82afc5ba35833b09a432baeacdfe75",
+      "previewHash": "e25d1a1b3dd1d7808841df2dcf441a04535ece9471a147b269695cdd5ab41b0d",
+      "bodyPixelDifference": 0.913,
+      "watermarks": 2,
+      "logos": 2,
+      "curriculumLinks": 2,
+      "unclipped": true,
+      "previewQR": "https://kitaalef.com/worksheets/market-subsidy"
+    }
+  ],
+  "openPaths": [
+    "/ar/news",
+    "/ar/news/bampfa-film-archive-class",
+    "/ar/news/berkeley-clocks-in-orbit",
+    "/ar/news/berkeley-ukraine-library-search",
+    "/ar/news/boise-baja-team-clock",
+    "/ar/news/braude-ai-exponential-growth-class",
+    "/ar/news/braude-patent-application-headline",
+    "/ar/news/cordoba-ai-historical-spelling",
+    "/ar/news/ecu-score-scholarships",
+    "/ar/news/rise-research-school-day",
+    "/ar/news/uwf-fisheries-robot-hand",
+    "/ar/stock-market-for-kids",
+    "/ar/stock-market-for-kids/charts",
+    "/en/news",
+    "/en/news/bampfa-film-archive-class",
+    "/en/news/berkeley-clocks-in-orbit",
+    "/en/news/berkeley-ukraine-library-search",
+    "/en/news/boise-baja-team-clock",
+    "/en/news/braude-ai-exponential-growth-class",
+    "/en/news/braude-patent-application-headline",
+    "/en/news/cordoba-ai-historical-spelling",
+    "/en/news/ecu-score-scholarships",
+    "/en/news/rise-research-school-day",
+    "/en/news/uwf-fisheries-robot-hand",
+    "/en/stock-market-for-kids",
+    "/en/stock-market-for-kids/charts",
+    "/games/ten-bus",
+    "/learn/calendar-month-lengths",
+    "/learn/change-from-fifty-count-up",
+    "/learn/change-from-twenty-shekels",
+    "/learn/circle-area-radius",
+    "/learn/competitive-market-welfare",
+    "/learn/cooling-intervals",
+    "/learn/coordinate-reflection",
+    "/learn/count-on-from-bigger-addend",
+    "/learn/cube-edge-doubling",
+    "/learn/cylinder-label-lateral-area",
+    "/learn/days-between-dates",
+    "/learn/degrees-minutes-seconds-map",
+    "/learn/distance-two-points-pythagoras",
+    "/learn/division-question-units",
+    "/learn/double-one-halve-other",
+    "/learn/ean-thirteen-check-digit",
+    "/learn/elapsed-minutes-within-hour",
+    "/learn/equal-groups-times-story",
+    "/learn/equals-sign-both-sides",
+    "/learn/even-odd-pairs",
+    "/learn/first-number-notebook",
+    "/learn/fraction-units-and-wholes",
+    "/learn/gamblers-fallacy-coin-streak",
+    "/learn/grade-one-shapes-on-the-paper-table",
+    "/learn/grade-two-rectangle-rows-and-shares",
+    "/learn/greater-less-signs-crocodile",
+    "/learn/groups-and-products",
+    "/learn/halve-tens-and-ones-separately",
+    "/learn/hundreds-regroup-as-tens",
+    "/learn/inverse-proportion-pumps-hours",
+    "/learn/israeli-coins-make-amount",
+    "/learn/linear-equation-with-brackets",
+    "/learn/make-ten-bridge-addition",
+    "/learn/mean-from-data-tables",
+    "/learn/minutes-to-next-hour",
+    "/learn/near-doubles-add-one",
+    "/learn/negative-base-square-order",
+    "/learn/number-line-hops-to-twenty",
+    "/learn/odd-plus-odd-makes-even",
+    "/learn/order-of-discounts",
+    "/learn/parallel-line-similar-triangles",
+    "/learn/percent-up-then-down",
+    "/learn/polygon-interior-angle-sum",
+    "/learn/pythagoras-diagonal-shortcut",
+    "/learn/pythagoras-ladder-wall",
+    "/learn/pythagorean-converse-right-angle",
+    "/learn/ratio-and-reference-whole",
+    "/learn/reading-school-timetables",
+    "/learn/rel-freq-estimate",
+    "/learn/rhythm-phase",
+    "/learn/ring-area-annulus",
+    "/learn/same-numerator-compare",
+    "/learn/scientific-notation-multiply",
+    "/learn/scientific-notation-powers-ten",
+    "/learn/similar-triangles-shadow-height",
+    "/learn/skip-count-by-fives-ones-digit",
+    "/learn/subtract-down-through-ten",
+    "/learn/take-away-subtraction-story",
+    "/learn/two-coins-sample-space",
+    "/learn/two-dice-difference-table",
+    "/learn/two-dice-sum-table",
+    "/learn/two-digit-strategies",
+    "/learn/weekday-clues",
+    "/magazine/family-daycare-handover",
+    "/magazine/first-garden-photo-route",
+    "/magazine/first-grade-reading-pause",
+    "/magazine/grade-three-soil-observation",
+    "/magazine/kindergarten-pack-by-clue",
+    "/magazine/preschool-sound-delivery",
+    "/magazine/private-garden-compare-days",
+    "/magazine/second-grade-change-at-kiosk",
+    "/news",
+    "/news/bampfa-film-archive-class",
+    "/news/berkeley-clocks-in-orbit",
+    "/news/berkeley-ukraine-library-search",
+    "/news/boise-baja-team-clock",
+    "/news/braude-ai-exponential-growth-class",
+    "/news/braude-patent-application-headline",
+    "/news/cordoba-ai-historical-spelling",
+    "/news/ecu-score-scholarships",
+    "/news/editorial",
+    "/news/rise-research-school-day",
+    "/news/uwf-fisheries-robot-hand",
+    "/parents/gan-hova",
+    "/parents/gan-prati",
+    "/parents/gan-trom-hova",
+    "/parents/gan-trom-trom-hova",
+    "/parents/kita-alef",
+    "/parents/kita-bet",
+    "/parents/kita-gimel",
+    "/parents/mishpahton",
+    "/ru/news",
+    "/ru/news/bampfa-film-archive-class",
+    "/ru/news/berkeley-clocks-in-orbit",
+    "/ru/news/berkeley-ukraine-library-search",
+    "/ru/news/boise-baja-team-clock",
+    "/ru/news/braude-ai-exponential-growth-class",
+    "/ru/news/braude-patent-application-headline",
+    "/ru/news/cordoba-ai-historical-spelling",
+    "/ru/news/ecu-score-scholarships",
+    "/ru/news/rise-research-school-day",
+    "/ru/news/uwf-fisheries-robot-hand",
+    "/ru/stock-market-for-kids",
+    "/ru/stock-market-for-kids/charts",
+    "/stock-market-for-kids",
+    "/stock-market-for-kids/charts",
+    "/worksheets/aquarium-fill-line",
+    "/worksheets/calendar-art",
+    "/worksheets/calendar-bridges",
+    "/worksheets/calendar-bus",
+    "/worksheets/calendar-camp",
+    "/worksheets/calendar-clubs",
+    "/worksheets/calendar-garden",
+    "/worksheets/calendar-library",
+    "/worksheets/calendar-parcels",
+    "/worksheets/calendar-post",
+    "/worksheets/calendar-theatre",
+    "/worksheets/fairness-of-two-wheels",
+    "/worksheets/garden-drip-test",
+    "/worksheets/garden-seed-trays",
+    "/worksheets/grid-bike-meeting",
+    "/worksheets/grid-festival-shift",
+    "/worksheets/grid-harbour-beacons",
+    "/worksheets/grid-lake-fold",
+    "/worksheets/grid-market-detour",
+    "/worksheets/grid-orchard-fence",
+    "/worksheets/grid-park-inset",
+    "/worksheets/grid-picnic-plots",
+    "/worksheets/grid-river-crossing",
+    "/worksheets/grid-trail-scale",
+    "/worksheets/kiln-clay-cutting",
+    "/worksheets/layered-cube-exhibit",
+    "/worksheets/library-display-draw",
+    "/worksheets/market-ceiling",
+    "/worksheets/market-floor",
+    "/worksheets/market-imports",
+    "/worksheets/market-monopoly",
+    "/worksheets/market-noise",
+    "/worksheets/market-printing",
+    "/worksheets/market-studios",
+    "/worksheets/market-subsidy",
+    "/worksheets/market-tax",
+    "/worksheets/market-training",
+    "/worksheets/mean-archive-boxes",
+    "/worksheets/mean-choir-groups",
+    "/worksheets/mean-courtyard",
+    "/worksheets/mean-missing-walk",
+    "/worksheets/mean-parcel-edit",
+    "/worksheets/mean-reading-club",
+    "/worksheets/mean-relay-jumps",
+    "/worksheets/mean-scale-check",
+    "/worksheets/mean-seed-trays",
+    "/worksheets/mean-weather-log",
+    "/worksheets/missing-box-height",
+    "/worksheets/months-bakery",
+    "/worksheets/months-journal",
+    "/worksheets/months-mosaic",
+    "/worksheets/months-observatory",
+    "/worksheets/months-orchard",
+    "/worksheets/months-repairs",
+    "/worksheets/months-shifts",
+    "/worksheets/months-stamps",
+    "/worksheets/months-tickets",
+    "/worksheets/months-trail",
+    "/worksheets/months-weekends",
+    "/worksheets/museum-audio-choices",
+    "/worksheets/orchard-crate-packing",
+    "/worksheets/packing-same-volume",
+    "/worksheets/paired-spinner-sums",
+    "/worksheets/picnic-drink-station",
+    "/worksheets/rain-barrel-transfer",
+    "/worksheets/relay-order-lottery",
+    "/worksheets/rover-distance-draw",
+    "/worksheets/stairs-of-unit-blocks",
+    "/worksheets/studio-light-pairs",
+    "/worksheets/tile-bag-protocol",
+    "/worksheets/time-clock-repair",
+    "/worksheets/time-ferry-connection",
+    "/worksheets/time-library-desk",
+    "/worksheets/time-mobile-library",
+    "/worksheets/time-museum-buses",
+    "/worksheets/time-oven-batches",
+    "/worksheets/time-relay-clock",
+    "/worksheets/time-studio-overlap",
+    "/worksheets/time-theatre-reset",
+    "/worksheets/time-water-turns",
+    "/worksheets/weather-station-simulation",
+    "/worksheets/weekday-bread",
+    "/worksheets/weekday-bus",
+    "/worksheets/weekday-keys",
+    "/worksheets/weekday-kite",
+    "/worksheets/weekday-pond",
+    "/worksheets/weekday-puppet",
+    "/worksheets/weekday-rhythm",
+    "/worksheets/weekday-seeds",
+    "/worksheets/weekday-shadows",
+    "/worksheets/weekday-soup"
+  ],
+  "search": {
+    "render": "dep-dcg6v3gae00c73dkge2g",
+    "switch": "Six progress checks returned HTTP 502 during the switch. The live release then matched the expected commit and passed verification.",
+    "dateUTC": "2026-12-14",
+    "google": {
+      "sitemapSubmissionTime": "06:30:04",
+      "submittedSitemaps": 1,
+      "inspectionBatches": 8,
+      "urlsPerBatch": 150,
+      "lastRun": "01:28:45",
+      "indexedAtLastRun": 2573,
+      "inventoryAtLastRun": 11060,
+      "beforeRelease": true
+    },
+    "indexNow": {
+      "priorRun": "22:16:07",
+      "priorKnown": 11215,
+      "priorSubmitted": 11
+    },
+    "note": "On 14 December UTC the Google job recorded one sitemap submission at 06:30:04. Eight inspection batches of 150 ended at 01:28:45, exhausting the scheduled daily allowance. The earlier snapshot recorded 2,573 indexed among 11,060 then known. IndexNow reported 11 URLs submitted at 22:16:07 with 11,215 known before this release. The log contains no individual inspection results for the additions. At 22:52 UTC the new 11 URLs still awaited a post-release submission receipt and inspection. Continue with the existing job limits."
+  }
+}
