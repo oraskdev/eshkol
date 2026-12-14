@@ -18,7 +18,7 @@ export function growthPeriod(input: GrowthSelection, now = new Date()) {
       label = "custom"; end = new Date(+to + DAY); days = (+end - +from) / DAY;
     } else {invalid = true; days = 7; label = "7";}
   } else if (label === "yesterday") {days = 1; end = midnight;}
-  else if (![1,7,30,90,365].includes(days)) {days = 7; label = "7";}
+  else if (![1,7,28,30,90,365].includes(days)) {days = 7; label = "7";}
   const since = new Date(+end - days * DAY);
   const until = new Date(Math.min(+now,+end));
   const prior = new Date(+since - days * DAY);

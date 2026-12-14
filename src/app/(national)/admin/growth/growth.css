@@ -131,3 +131,11 @@ body:has(.growth-workspace) .access-launch{display:none}
 #view-differences .comparison-hours time { display: inline-block; }
 #view-differences .comparison-hours[open] { padding-bottom: .8rem; }
 #view-differences .comparison-hours div { margin-block-end: .65rem; }
+
+.google-summary .growth-grid { grid-template-columns: repeat(auto-fit,minmax(min(100%,21rem),1fr)); }
+.google-summary .growth-grid > div { background:var(--tint,#eff5f6); border-radius:.8rem; padding:1rem; min-width:0; overflow-wrap:anywhere; }
+.google-summary h3 { margin-top:0; }
+.google-summary dl { display:flex; flex-wrap:wrap; gap:.75rem 1.4rem; }
+.google-summary dd { margin:0; font-size:1.55rem; font-weight:800; font-variant-numeric:tabular-nums; }
+.google-summary small, .google-summary a { display:block; margin-top:.5rem; }
+.google-summary h2 time { white-space:nowrap; }

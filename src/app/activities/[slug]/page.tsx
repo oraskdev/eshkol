@@ -1,3 +1,4 @@
+import { isPlayableActivity } from "@/lib/learning/public-games";
 import "@/components/learning/public-preview.css";
 import Link from "next/link";
 import { notFound } from "next/navigation";
@@ -18,7 +19,7 @@ export async function generateMetadata({ params }: Props) {
 export default async function ActivityGuide({ params }: Props) {
   const guide = findGuide((await params).slug);
   if (!guide) notFound();
-  const playable = ["first-grade-app","sixth-grade-graduation-quiz"].includes(guide.slug);
+  const playable = isPlayableActivity(guide.slug);
   const nextGuide = guides[(guides.indexOf(guide) + 1) % guides.length];
   const url = SITE + guidePath(guide);
   const breadcrumbs = { "@context": "https://schema.org", "@type": "BreadcrumbList",

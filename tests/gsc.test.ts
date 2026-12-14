@@ -2,7 +2,7 @@ import { generateKeyPairSync, verify } from "node:crypto";
 import { afterEach, beforeEach, describe, expect, it, vi } from "vitest";
 vi.mock("server-only", () => ({}));
 import { gscConfig, parseServiceAccount, resolveSiteUrl } from "../src/lib/gsc/config";
-import { accessToken, GSC_SCOPE, jwtClaims, resetGscTokenCache, safeErrorMessage, signJwt } from "../src/lib/gsc/client";
+import { searchPropertyTotals, accessToken, GSC_SCOPE, jwtClaims, resetGscTokenCache, safeErrorMessage, signJwt } from "../src/lib/gsc/client";
 import { CTR_CURVE, expectedCtr, findOpportunities, thresholds } from "../src/lib/gsc/opportunities";
 import { getGscData, gscWindows, invalidateGscCache, summarizeGsc } from "../src/lib/gsc/report";
 import { dailySitemapResubmit, resetDailyResubmitGuard, resubmitDue, sitemapTargets, SITEMAP_INDEX } from "../src/lib/gsc/sitemaps";
@@ -262,4 +262,34 @@ describe("sitemap resubmission", () => {
     });
     expect(await dailySitemapResubmit({ env: { GSC_SERVICE_ACCOUNT_JSON: json }, fetcher, now })).toMatchObject({ status: "failed" });
   });
+});
+
+it("requests fresh, unfiltered Web totals for the exact selected property and dates", async () => {
+  const account = parseServiceAccount(json)!;
+  const siteUrl = "sc-domain:kitaalef.com";
+  const request = vi.fn(async (url: string, init?: RequestInit) => {
+    if (url === account.token_uri) return Response.json({ access_token: "offline", expires_in: 3600 });
+    expect(url).toBe("https://www.googleapis.com/webmasters/v3/sites/sc-domain%3Akitaalef.com/searchAnalytics/query");
+    expect(JSON.parse(String(init?.body))).toEqual({
+      startDate: "2026-12-07", endDate: "2026-12-13", aggregationType: "byProperty", type: "web", dataState: "all",
+    });
+    return Response.json({ responseAggregationType: "byProperty", rows: [{ clicks: 0, impressions: 8034 }] });
+  });
+  const result = await searchPropertyTotals({ account, siteUrl }, "2026-12-07", "2026-12-13", request);
+  expect(result).toEqual({ clicks: 0, impressions: 8034 });
+  expect(request).toHaveBeenCalledTimes(2);
+});
+
+it("does not substitute pages, malformed counts or missing rows for property totals", async () => {
+  const account = parseServiceAccount(json)!;
+  const row = { clicks: 0, impressions: 0 };
+  for (const [rows, aggregation] of [
+    [[], "byProperty"], [[row], "byPage"], [[row, row], "byProperty"],
+    [[{ ...row, keys: ["a"] }], "byProperty"], [[{ ...row, impressions: -2 }], "byProperty"],
+    [[{ clicks: 2 }], "byProperty"],
+  ]) {
+    expect(await searchPropertyTotals({ account, siteUrl: origin + "/" }, "2026-01-01", "2026-01-07",
+      async url => Response.json(url === account.token_uri ? { access_token: "offline", expires_in: 3600 }
+        : { responseAggregationType: aggregation, rows }))).toBeNull();
+  }
 });

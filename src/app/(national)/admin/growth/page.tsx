@@ -1,3 +1,4 @@
+import { GoogleOverview } from "./GoogleOverview";
 import { IndexingTrend } from "./IndexingTrend";
 import { calendarReview } from "@/lib/growth/calendar-review";
 import { calendars } from "@/lib/learning/calendar-collections";
@@ -162,14 +163,16 @@ export default async function GrowthPage({searchParams}:{searchParams:Promise<Gr
   return <div className="growth" dir="rtl">
     <header id="overview" className="growth-header">
       <div><span className="growth-kicker">KitaAlef · ניהול ארצי</span><h1>מרכז הצמיחה</h1><p>תנועה, שימוש, הרשמות, תוכן והחלטות — במקום אחד.</p></div>
-      <nav className="growth-ranges" aria-label="טווח הדוח">{["1","yesterday","7","30","90","365"].map(d=><Link prefetch={false} href={"/admin/growth?d="+d} aria-current={period.label===d?"page":undefined} key={d}>{d==="1"?"היום":d==="yesterday"?"אתמול":d==="365"?"שנה":d+" ימים"}</Link>)}</nav>
+      <nav className="growth-ranges" aria-label="טווח הדוח">{["1","yesterday","7","28","30","90","365"].map(d=><Link prefetch={false} href={"/admin/growth?d="+d} aria-current={period.label===d?"page":undefined} key={d}>{d==="1"?"היום":d==="yesterday"?"אתמול":d==="365"?"שנה":d+" ימים"}</Link>)}</nav>
     </header>
     <form className="growth-period" action="/admin/growth"><label>מתאריך<input type="date" required name="from" defaultValue={period.first}/></label><label>עד תאריך<input type="date" required name="to" defaultValue={period.last}/></label><button>הצגת הטווח</button><small>ימי הדוח לפי UTC · נתוני צפייה גולמיים נשמרים עד 180 יום</small></form>{period.invalid && <p role="alert">בחרו טווח תקין של עד שנה שמסתיים היום או לפניו. מוצגים שבעת הימים האחרונים.</p>}<div id="reports" className="growth-utility"><a className="growth-export" href={"/admin/growth/export?"+period.query}>ייצוא CSV</a><LiveRefresh defaultAuto={false} intervalMs={60000} updated={new Intl.DateTimeFormat("he-IL",{timeZone:"Asia/Jerusalem",hour:"2-digit",minute:"2-digit",second:"2-digit"}).format(now)}/></div>
+    <GoogleOverview first={period.first} last={period.last} />
+    <h2 id="local-measurement">מדידה מקומית בהסכמה · UTC</h2>
     <p className="growth-muted" id="traffic-coverage">סיכומי הצפיות והמבקרים, הפירוט לפי מקור ועמוד וקובץ הייצוא כוללים רק ימים עם חמישה מבקרים לפחות. קבוצות קטנות מוסתרות. מקף מציין נתון חסר או מוסתר.</p>
     <div className="growth-metrics">
-      <Metric label="פעילים באתר כעת" value={presence.live === null ? "—" : fmt(presence.live)} hint="אותות פעילות בהסכמה, 5 דקות"/>
-      <Metric label="צפיות בטווח" value={traffic.views === null ? "—" : fmt(traffic.views)} hint={previousTraffic.views === null ? "אין נתון זמין בטווח הקודם" : fmt(previousTraffic.views)+" צפיות בטווח ההשוואה הקודם"}/>
-      <Metric label="מבקרים יומיים מצטברים" value={traffic.uniques === null ? "—" : fmt(traffic.uniques)} hint="אומדן; אינו מספר אנשים ייחודיים לכל התקופה"/>
+      <Metric label="פעילים במדידה המקומית" value={presence.live === null ? "—" : fmt(presence.live)} hint="אותות פעילות בהסכמה, 5 דקות"/>
+      <Metric label="צפיות מקומיות בהסכמה" value={traffic.views === null ? "—" : fmt(traffic.views)} hint={previousTraffic.views === null ? "אין נתון זמין בטווח הקודם" : fmt(previousTraffic.views)+" צפיות בטווח ההשוואה הקודם"}/>
+      <Metric label="סכום מבקרים יומיים מקומי" value={traffic.uniques === null ? "—" : fmt(traffic.uniques)} hint="אומדן; אינו מספר אנשים ייחודיים לכל התקופה"/>
       <Metric label="נרשמים חדשים" value={fmt(newAccounts)} hint={fmt(previousAccounts)+" בטווח הקודם באותו אורך"} href={"/admin/growth/accounts?scope=period&"+period.query} cta="לצפייה בנרשמים ←"/>
       <Metric label="מי מצטרף ומאיפה" value={fmt(newAccounts)} hint="ערוץ, קמפיין, דף נחיתה, מכשיר ושפה של הנרשמים" href={"/admin/growth/joiners?"+period.query} cta="לניתוח המצטרפים ←"/>
       <Metric label="חשבונות למידה" value={fmt(totalAccounts)} hint={fmt(verified)+" עם אימייל מאומת"} href="/admin/growth/accounts" cta="לכל החשבונות ←"/>
