@@ -3,7 +3,7 @@ from concurrent.futures import ThreadPoolExecutor
 from datetime import datetime, timezone
 from html.parser import HTMLParser
 from pathlib import Path
-from urllib.parse import urlsplit
+from urllib.parse import unquote, urlsplit
 from urllib.request import Request, urlopen
 from xml.etree import ElementTree
 import hashlib
@@ -84,23 +84,66 @@ def write(name, data):
     temp.replace(path)
 
 
+# Keep the release contract in sync with src/lib/editorial/feeds.ts.
+REQUIRED_MAPS = frozenset("""
+    site learning worksheets kindergarten teachers parents students exams
+    games tools calendar magazine news recent-news languages
+""".split())
+
+
+def inventory(index, read=fetch):
+    """Check all categories and contiguous shards before crawling any page."""
+    if index.tag != NS + "sitemapindex":
+        raise ValueError("Invalid sitemap index")
+    groups = {}
+    for entry in index.findall(NS + "sitemap"):
+        link = entry.findtext(NS + "loc") or ""
+        match = re.fullmatch(re.escape(SITE) + r"/sitemaps/([a-z]+(?:-[a-z]+)*)(?:-([1-9][0-9]{0,4}))?\.xml", link)
+        if not match or match[2] == "1" or (match[1] == "recent-news" and match[2]):
+            raise ValueError("Invalid sitemap address: " + link)
+        name, page = match[1], int(match[2] or 1)
+        group = groups.setdefault(name, {})
+        if page in group:
+            raise ValueError("Repeated sitemap: " + link)
+        group[page] = link
+    missing = REQUIRED_MAPS.difference(groups)
+    if missing:
+        raise ValueError("Missing sitemap categories: " + ", ".join(sorted(missing)))
+    for name, group in groups.items():
+        if max(group) != len(group):
+            raise ValueError("Non-contiguous sitemap shards: " + name)
+    urls, counts = set(), {}
+    for name, group in groups.items():
+        seen = set()
+        for link in group.values():
+            sheet = ElementTree.fromstring(read(link))
+            if sheet.tag != NS + "urlset":
+                raise ValueError("Invalid sitemap root: " + link)
+            entries = [u.findtext(NS + "loc") or "" for u in sheet.findall(NS + "url")]
+            if len(entries) > 50000 or (not entries and name != "recent-news"):
+                raise ValueError("Invalid sitemap size: " + link)
+            for address in entries:
+                address = SITE + "/" if address == SITE else address
+                path = urlsplit(address)
+                decoded = unquote(path.path)
+                if (not address.startswith(SITE + "/") or path.query or path.fragment
+                        or "//" in decoded or "\\" in decoded or set(decoded.split("/")) & {".", ".."}
+                        or re.match(r"^/(?:[a-z]{2}/)?(?:admin|api|account|classroom)(?:/|$)", decoded, re.I)):
+                    raise ValueError("Invalid public destination in " + link)
+                if address in seen:
+                    raise ValueError("Repeated destination in " + link)
+                seen.add(address)
+            counts[link] = len(entries)
+        # A current article can occur in both news and recent-news.
+        urls.update(seen)
+    return urls, counts
+
+
 def main():
     stamp = datetime.now(timezone.utc).isoformat()
     health = json.loads(fetch(SITE + "/api/editorial/progress"))
     index = ElementTree.fromstring(fetch(SITE + "/sitemap.xml"))
-    urls = set()
-    counts = {}
-    for entry in index.findall(NS + "sitemap"):
-        link = entry.findtext(NS + "loc")
-        sheet = ElementTree.fromstring(fetch(link))
-        entries = [u.findtext(NS + "loc") for u in sheet.findall(NS + "url")]
-        entries = [SITE + "/" if address == SITE else address for address in entries]
-        if len(entries) != len(set(entries)):
-            raise ValueError("Duplicate entry in " + link)
-        counts[link] = len(entries)
-        urls.update(entries)
-    if len(counts) != 14:
-        raise ValueError("Expected 14 production sitemap categories")
+    urls, counts = inventory(index)
     with ThreadPoolExecutor(4) as pool:
         pages = dict(pool.map(production_page, sorted(urls)))
     if health["release"] != json.loads(fetch(SITE + "/api/editorial/progress"))["release"]:
@@ -154,7 +197,7 @@ def main():
                         ("calendarPages",sum(path.startswith("/calendars/") for path in eligible_paths))):
         scope[name].update(observed=value, remaining=max(0,outcomes[name]-value))
     report = {"crawlStartedAt":stamp,"verifiedAt":datetime.now(timezone.utc).isoformat(),"productionRelease":health["release"],"distinctPublicCanonicals":len(pages),
-              "currentRuntimeTracker":SITE+"/api/editorial/progress","snapshotBasis":"Fetched the 14-category public sitemap inventory and verified every declared canonical. Article verification records the rendered edition and article paragraph word count. Later publications are tracked by the live endpoint.","origin":SITE,"inventory":scope,"live":health,"sitemaps":counts,
+              "currentRuntimeTracker":SITE+"/api/editorial/progress","snapshotBasis":"Fetched all public sitemap categories, languages and shards and verified every declared canonical. Article verification records the rendered edition and article paragraph word count. Later publications are tracked by the live endpoint.","origin":SITE,"inventory":scope,"live":health,"sitemaps":counts,
               "guideDepth":{"reviewedEditions":len(reviewed),"awaitingReview":len(depth)-len(reviewed),
                            "reviewedSubstantialGuidesStillNeeded":max(0,outcomes["guides"]-len(reviewed)),
                            "items":"guide-depth.jsonl"},

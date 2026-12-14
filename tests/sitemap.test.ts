@@ -111,6 +111,13 @@ it("exposes the editorial modification date for revised measurement material acr
   for (const [map, path, lastmod] of [
     ["learning", "/learn/floating-boat-payload", "2026-12-10"],
     ["tools", "/tools/displaced-volume-per-object", "2026-12-05"],
+    ["site", "/stock-market-for-kids", "2026-12-14"],
+    ["languages", "/ru/stock-market-for-kids/charts", "2026-12-14"],
+    ["languages", "/ar/stock-market-for-kids", "2026-12-14"],
+    ["languages", "/en/stock-market-for-kids", "2026-12-14"],
+    ["parents", "/parents/gan-prati", "2026-12-14"],
+    ["worksheets", "/worksheets/layered-cube-exhibit", "2026-12-14"],
+    ["learning", "/learn/days-between-dates", "2026-12-14"],
     ["parents", "/parents/kita-alef", "2026-12-14"],
     ["parents", "/parents/kita-bet", "2026-12-14"],
     ["learning", "/learn/near-doubles-add-one", "2026-12-14"],

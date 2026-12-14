@@ -1,0 +1,1319 @@
+{
+  "verifiedAt": "2026-12-14T13:03:13.838813+00:00",
+  "release": "8e2e54f592e8b59380606f77db3e37a4829a80a3",
+  "deployment": "dep-dcfu78vb9u1s73d03krg",
+  "previousRelease": "63c26ee93e4a2a3fd12abeda298bddc5e61b3f3c",
+  "homepage": [
+    "2,033 שיעורים מוסברים",
+    "5,684 דפי עבודה עם תשובות",
+    "2,257 מדריכים במגזין",
+    "400 דפי צביעה",
+    "32 משחקי למידה"
+  ],
+  "accepted": {
+    "guides": 2246,
+    "lessons": 2033,
+    "worksheets": 5684,
+    "workedExercises": 3577,
+    "detailedExplanations": 1025,
+    "calendarAndInstitutionPages": 300,
+    "games": 32,
+    "toolsAndGames": 302,
+    "calendarPages": 300,
+    "institutions": 56,
+    "healthyNewsSources": 103,
+    "publicPagesExcludingNews": 10584,
+    "reviewedIntents": 824,
+    "reviewedPhrases": 4739
+  },
+  "inventory": {
+    "checked": "2026-12-14T12:58:59.978391+00:00",
+    "release": "8e2e54f592e8b59380606f77db3e37a4829a80a3",
+    "distinct": 11149,
+    "files": {
+      "https://kitaalef.com/sitemaps/site.xml": 27,
+      "https://kitaalef.com/sitemaps/learning.xml": 2034,
+      "https://kitaalef.com/sitemaps/worksheets.xml": 5788,
+      "https://kitaalef.com/sitemaps/kindergarten.xml": 402,
+      "https://kitaalef.com/sitemaps/teachers.xml": 7,
+      "https://kitaalef.com/sitemaps/parents.xml": 9,
+      "https://kitaalef.com/sitemaps/students.xml": 1,
+      "https://kitaalef.com/sitemaps/exams.xml": 2,
+      "https://kitaalef.com/sitemaps/games.xml": 33,
+      "https://kitaalef.com/sitemaps/tools.xml": 272,
+      "https://kitaalef.com/sitemaps/calendar.xml": 301,
+      "https://kitaalef.com/sitemaps/magazine.xml": 2257,
+      "https://kitaalef.com/sitemaps/news.xml": 4,
+      "https://kitaalef.com/sitemaps/recent-news.xml": 1,
+      "https://kitaalef.com/sitemaps/languages.xml": 12
+    }
+  },
+  "coveragePolicy": "age-matched-source-v1",
+  "eligiblePairs": 637,
+  "eligibleCoverage": {
+    "total": 2548,
+    "satisfied": 1268,
+    "remaining": 1280,
+    "empty": 351
+  },
+  "publicChecks": "All listed paths passed HTTP, canonical, indexing directive, metadata and sitemap membership checks. Dates below are the observed dates before the follow-up correction.",
+  "paths": {
+    "/stock-market-for-kids": {
+      "sitemap": "site.xml",
+      "lastmod": null
+    },
+    "/stock-market-for-kids/charts": {
+      "sitemap": "site.xml",
+      "lastmod": null
+    },
+    "/learn/coordinate-reflection": {
+      "sitemap": "learning.xml",
+      "lastmod": "2026-12-14"
+    },
+    "/learn/cooling-intervals": {
+      "sitemap": "learning.xml",
+      "lastmod": "2026-12-14"
+    },
+    "/learn/order-of-discounts": {
+      "sitemap": "learning.xml",
+      "lastmod": "2026-12-14"
+    },
+    "/learn/rhythm-phase": {
+      "sitemap": "learning.xml",
+      "lastmod": "2026-12-14"
+    },
+    "/learn/degrees-minutes-seconds-map": {
+      "sitemap": "learning.xml",
+      "lastmod": "2026-12-14"
+    },
+    "/learn/ean-thirteen-check-digit": {
+      "sitemap": "learning.xml",
+      "lastmod": "2026-12-14"
+    },
+    "/learn/first-number-notebook": {
+      "sitemap": "learning.xml",
+      "lastmod": "2026-12-13"
+    },
+    "/learn/two-digit-strategies": {
+      "sitemap": "learning.xml",
+      "lastmod": "2026-12-13"
+    },
+    "/learn/groups-and-products": {
+      "sitemap": "learning.xml",
+      "lastmod": "2026-12-13"
+    },
+    "/learn/fraction-units-and-wholes": {
+      "sitemap": "learning.xml",
+      "lastmod": "2026-12-13"
+    },
+    "/learn/ratio-and-reference-whole": {
+      "sitemap": "learning.xml",
+      "lastmod": "2026-12-13"
+    },
+    "/learn/percent-up-then-down": {
+      "sitemap": "learning.xml",
+      "lastmod": "2026-12-14"
+    },
+    "/learn/pythagoras-ladder-wall": {
+      "sitemap": "learning.xml",
+      "lastmod": "2026-12-14"
+    },
+    "/learn/cube-edge-doubling": {
+      "sitemap": "learning.xml",
+      "lastmod": "2026-12-14"
+    },
+    "/learn/near-doubles-add-one": {
+      "sitemap": "learning.xml",
+      "lastmod": "2026-12-14"
+    },
+    "/learn/count-on-from-bigger-addend": {
+      "sitemap": "learning.xml",
+      "lastmod": "2026-12-14"
+    },
+    "/learn/equals-sign-both-sides": {
+      "sitemap": "learning.xml",
+      "lastmod": "2026-12-14"
+    },
+    "/learn/similar-triangles-shadow-height": {
+      "sitemap": "learning.xml",
+      "lastmod": "2026-12-14"
+    },
+    "/learn/scientific-notation-powers-ten": {
+      "sitemap": "learning.xml",
+      "lastmod": "2026-12-14"
+    },
+    "/learn/circle-area-radius": {
+      "sitemap": "learning.xml",
+      "lastmod": "2026-12-14"
+    },
+    "/learn/polygon-interior-angle-sum": {
+      "sitemap": "learning.xml",
+      "lastmod": "2026-12-14"
+    },
+    "/learn/israeli-coins-make-amount": {
+      "sitemap": "learning.xml",
+      "lastmod": "2026-12-14"
+    },
+    "/learn/linear-equation-with-brackets": {
+      "sitemap": "learning.xml",
+      "lastmod": "2026-12-14"
+    },
+    "/learn/pythagorean-converse-right-angle": {
+      "sitemap": "learning.xml",
+      "lastmod": "2026-12-14"
+    },
+    "/learn/pythagoras-diagonal-shortcut": {
+      "sitemap": "learning.xml",
+      "lastmod": "2026-12-14"
+    },
+    "/learn/inverse-proportion-pumps-hours": {
+      "sitemap": "learning.xml",
+      "lastmod": "2026-12-14"
+    },
+    "/learn/greater-less-signs-crocodile": {
+      "sitemap": "learning.xml",
+      "lastmod": "2026-12-14"
+    },
+    "/learn/take-away-subtraction-story": {
+      "sitemap": "learning.xml",
+      "lastmod": "2026-12-14"
+    },
+    "/learn/number-line-hops-to-twenty": {
+      "sitemap": "learning.xml",
+      "lastmod": "2026-12-14"
+    },
+    "/learn/negative-base-square-order": {
+      "sitemap": "learning.xml",
+      "lastmod": "2026-12-14"
+    },
+    "/learn/distance-two-points-pythagoras": {
+      "sitemap": "learning.xml",
+      "lastmod": "2026-12-14"
+    },
+    "/learn/parallel-line-similar-triangles": {
+      "sitemap": "learning.xml",
+      "lastmod": "2026-12-14"
+    },
+    "/learn/ring-area-annulus": {
+      "sitemap": "learning.xml",
+      "lastmod": "2026-12-14"
+    },
+    "/learn/cylinder-label-lateral-area": {
+      "sitemap": "learning.xml",
+      "lastmod": "2026-12-14"
+    },
+    "/learn/two-coins-sample-space": {
+      "sitemap": "learning.xml",
+      "lastmod": "2026-12-14"
+    },
+    "/learn/two-dice-sum-table": {
+      "sitemap": "learning.xml",
+      "lastmod": "2026-12-14"
+    },
+    "/learn/scientific-notation-multiply": {
+      "sitemap": "learning.xml",
+      "lastmod": "2026-12-14"
+    },
+    "/learn/make-ten-bridge-addition": {
+      "sitemap": "learning.xml",
+      "lastmod": "2026-12-14"
+    },
+    "/learn/subtract-down-through-ten": {
+      "sitemap": "learning.xml",
+      "lastmod": "2026-12-14"
+    },
+    "/learn/skip-count-by-fives-ones-digit": {
+      "sitemap": "learning.xml",
+      "lastmod": "2026-12-14"
+    },
+    "/learn/halve-tens-and-ones-separately": {
+      "sitemap": "learning.xml",
+      "lastmod": "2026-12-13"
+    },
+    "/learn/hundreds-regroup-as-tens": {
+      "sitemap": "learning.xml",
+      "lastmod": "2026-12-13"
+    },
+    "/learn/rel-freq-estimate": {
+      "sitemap": "learning.xml",
+      "lastmod": "2026-12-14"
+    },
+    "/learn/double-one-halve-other": {
+      "sitemap": "learning.xml",
+      "lastmod": "2026-12-13"
+    },
+    "/learn/same-numerator-compare": {
+      "sitemap": "learning.xml",
+      "lastmod": "2026-12-13"
+    },
+    "/learn/two-dice-difference-table": {
+      "sitemap": "learning.xml",
+      "lastmod": "2026-12-14"
+    },
+    "/learn/gamblers-fallacy-coin-streak": {
+      "sitemap": "learning.xml",
+      "lastmod": "2026-12-14"
+    },
+    "/learn/grade-one-shapes-on-the-paper-table": {
+      "sitemap": "learning.xml",
+      "lastmod": "2026-12-13"
+    },
+    "/learn/grade-two-rectangle-rows-and-shares": {
+      "sitemap": "learning.xml",
+      "lastmod": "2026-12-13"
+    },
+    "/learn/reading-school-timetables": {
+      "sitemap": "learning.xml",
+      "lastmod": null
+    },
+    "/learn/mean-from-data-tables": {
+      "sitemap": "learning.xml",
+      "lastmod": null
+    },
+    "/learn/days-between-dates": {
+      "sitemap": "learning.xml",
+      "lastmod": null
+    },
+    "/worksheets/layered-cube-exhibit": {
+      "sitemap": "worksheets.xml",
+      "lastmod": null
+    },
+    "/worksheets/picnic-drink-station": {
+      "sitemap": "worksheets.xml",
+      "lastmod": null
+    },
+    "/worksheets/missing-box-height": {
+      "sitemap": "worksheets.xml",
+      "lastmod": null
+    },
+    "/worksheets/aquarium-fill-line": {
+      "sitemap": "worksheets.xml",
+      "lastmod": null
+    },
+    "/worksheets/stairs-of-unit-blocks": {
+      "sitemap": "worksheets.xml",
+      "lastmod": null
+    },
+    "/worksheets/orchard-crate-packing": {
+      "sitemap": "worksheets.xml",
+      "lastmod": null
+    },
+    "/worksheets/kiln-clay-cutting": {
+      "sitemap": "worksheets.xml",
+      "lastmod": null
+    },
+    "/worksheets/garden-drip-test": {
+      "sitemap": "worksheets.xml",
+      "lastmod": null
+    },
+    "/worksheets/packing-same-volume": {
+      "sitemap": "worksheets.xml",
+      "lastmod": null
+    },
+    "/worksheets/rain-barrel-transfer": {
+      "sitemap": "worksheets.xml",
+      "lastmod": null
+    },
+    "/worksheets/studio-light-pairs": {
+      "sitemap": "worksheets.xml",
+      "lastmod": null
+    },
+    "/worksheets/library-display-draw": {
+      "sitemap": "worksheets.xml",
+      "lastmod": null
+    },
+    "/worksheets/rover-distance-draw": {
+      "sitemap": "worksheets.xml",
+      "lastmod": null
+    },
+    "/worksheets/garden-seed-trays": {
+      "sitemap": "worksheets.xml",
+      "lastmod": null
+    },
+    "/worksheets/paired-spinner-sums": {
+      "sitemap": "worksheets.xml",
+      "lastmod": null
+    },
+    "/worksheets/relay-order-lottery": {
+      "sitemap": "worksheets.xml",
+      "lastmod": null
+    },
+    "/worksheets/museum-audio-choices": {
+      "sitemap": "worksheets.xml",
+      "lastmod": null
+    },
+    "/worksheets/tile-bag-protocol": {
+      "sitemap": "worksheets.xml",
+      "lastmod": null
+    },
+    "/worksheets/fairness-of-two-wheels": {
+      "sitemap": "worksheets.xml",
+      "lastmod": null
+    },
+    "/worksheets/weather-station-simulation": {
+      "sitemap": "worksheets.xml",
+      "lastmod": null
+    },
+    "/worksheets/grid-harbour-beacons": {
+      "sitemap": "worksheets.xml",
+      "lastmod": null
+    },
+    "/worksheets/grid-orchard-fence": {
+      "sitemap": "worksheets.xml",
+      "lastmod": null
+    },
+    "/worksheets/grid-lake-fold": {
+      "sitemap": "worksheets.xml",
+      "lastmod": null
+    },
+    "/worksheets/grid-park-inset": {
+      "sitemap": "worksheets.xml",
+      "lastmod": null
+    },
+    "/worksheets/grid-river-crossing": {
+      "sitemap": "worksheets.xml",
+      "lastmod": null
+    },
+    "/worksheets/grid-picnic-plots": {
+      "sitemap": "worksheets.xml",
+      "lastmod": null
+    },
+    "/worksheets/grid-bike-meeting": {
+      "sitemap": "worksheets.xml",
+      "lastmod": null
+    },
+    "/worksheets/grid-festival-shift": {
+      "sitemap": "worksheets.xml",
+      "lastmod": null
+    },
+    "/worksheets/grid-trail-scale": {
+      "sitemap": "worksheets.xml",
+      "lastmod": null
+    },
+    "/worksheets/grid-market-detour": {
+      "sitemap": "worksheets.xml",
+      "lastmod": null
+    },
+    "/worksheets/time-museum-buses": {
+      "sitemap": "worksheets.xml",
+      "lastmod": null
+    },
+    "/worksheets/time-theatre-reset": {
+      "sitemap": "worksheets.xml",
+      "lastmod": null
+    },
+    "/worksheets/time-oven-batches": {
+      "sitemap": "worksheets.xml",
+      "lastmod": null
+    },
+    "/worksheets/time-relay-clock": {
+      "sitemap": "worksheets.xml",
+      "lastmod": null
+    },
+    "/worksheets/time-studio-overlap": {
+      "sitemap": "worksheets.xml",
+      "lastmod": null
+    },
+    "/worksheets/time-water-turns": {
+      "sitemap": "worksheets.xml",
+      "lastmod": null
+    },
+    "/worksheets/time-library-desk": {
+      "sitemap": "worksheets.xml",
+      "lastmod": null
+    },
+    "/worksheets/time-ferry-connection": {
+      "sitemap": "worksheets.xml",
+      "lastmod": null
+    },
+    "/worksheets/time-mobile-library": {
+      "sitemap": "worksheets.xml",
+      "lastmod": null
+    },
+    "/worksheets/time-clock-repair": {
+      "sitemap": "worksheets.xml",
+      "lastmod": null
+    },
+    "/worksheets/mean-reading-club": {
+      "sitemap": "worksheets.xml",
+      "lastmod": null
+    },
+    "/worksheets/mean-seed-trays": {
+      "sitemap": "worksheets.xml",
+      "lastmod": null
+    },
+    "/worksheets/mean-missing-walk": {
+      "sitemap": "worksheets.xml",
+      "lastmod": null
+    },
+    "/worksheets/mean-relay-jumps": {
+      "sitemap": "worksheets.xml",
+      "lastmod": null
+    },
+    "/worksheets/mean-scale-check": {
+      "sitemap": "worksheets.xml",
+      "lastmod": null
+    },
+    "/worksheets/mean-archive-boxes": {
+      "sitemap": "worksheets.xml",
+      "lastmod": null
+    },
+    "/worksheets/mean-choir-groups": {
+      "sitemap": "worksheets.xml",
+      "lastmod": null
+    },
+    "/worksheets/mean-weather-log": {
+      "sitemap": "worksheets.xml",
+      "lastmod": null
+    },
+    "/worksheets/mean-parcel-edit": {
+      "sitemap": "worksheets.xml",
+      "lastmod": null
+    },
+    "/worksheets/mean-courtyard": {
+      "sitemap": "worksheets.xml",
+      "lastmod": null
+    },
+    "/worksheets/calendar-library": {
+      "sitemap": "worksheets.xml",
+      "lastmod": null
+    },
+    "/worksheets/calendar-art": {
+      "sitemap": "worksheets.xml",
+      "lastmod": null
+    },
+    "/worksheets/calendar-bridges": {
+      "sitemap": "worksheets.xml",
+      "lastmod": null
+    },
+    "/worksheets/calendar-garden": {
+      "sitemap": "worksheets.xml",
+      "lastmod": null
+    },
+    "/worksheets/calendar-post": {
+      "sitemap": "worksheets.xml",
+      "lastmod": null
+    },
+    "/worksheets/calendar-clubs": {
+      "sitemap": "worksheets.xml",
+      "lastmod": null
+    },
+    "/worksheets/calendar-parcels": {
+      "sitemap": "worksheets.xml",
+      "lastmod": null
+    },
+    "/worksheets/calendar-camp": {
+      "sitemap": "worksheets.xml",
+      "lastmod": null
+    },
+    "/worksheets/calendar-bus": {
+      "sitemap": "worksheets.xml",
+      "lastmod": null
+    },
+    "/worksheets/calendar-theatre": {
+      "sitemap": "worksheets.xml",
+      "lastmod": null
+    },
+    "/parents/mishpahton": {
+      "sitemap": "parents.xml",
+      "lastmod": null
+    },
+    "/parents/gan-prati": {
+      "sitemap": "parents.xml",
+      "lastmod": null
+    },
+    "/parents/gan-trom-trom-hova": {
+      "sitemap": "parents.xml",
+      "lastmod": null
+    },
+    "/parents/gan-trom-hova": {
+      "sitemap": "parents.xml",
+      "lastmod": null
+    },
+    "/parents/gan-hova": {
+      "sitemap": "parents.xml",
+      "lastmod": null
+    },
+    "/parents/kita-alef": {
+      "sitemap": "parents.xml",
+      "lastmod": "2026-12-14"
+    },
+    "/parents/kita-bet": {
+      "sitemap": "parents.xml",
+      "lastmod": "2026-12-14"
+    },
+    "/parents/kita-gimel": {
+      "sitemap": "parents.xml",
+      "lastmod": null
+    },
+    "/games/ten-bus": {
+      "sitemap": "games.xml",
+      "lastmod": "2026-12-14"
+    },
+    "/magazine/family-daycare-handover": {
+      "sitemap": "magazine.xml",
+      "lastmod": "2026-12-14T12:58:33.944Z",
+      "sections": 4,
+      "content": true
+    },
+    "/magazine/first-garden-photo-route": {
+      "sitemap": "magazine.xml",
+      "lastmod": "2026-12-14T12:58:34.341Z",
+      "sections": 4,
+      "content": true
+    },
+    "/magazine/first-grade-reading-pause": {
+      "sitemap": "magazine.xml",
+      "lastmod": "2026-12-14T12:58:34.540Z",
+      "sections": 4,
+      "content": true
+    },
+    "/magazine/grade-three-soil-observation": {
+      "sitemap": "magazine.xml",
+      "lastmod": "2026-12-14T12:58:34.646Z",
+      "sections": 4,
+      "content": true
+    },
+    "/magazine/kindergarten-pack-by-clue": {
+      "sitemap": "magazine.xml",
+      "lastmod": "2026-12-14T12:58:34.849Z",
+      "sections": 4,
+      "content": true
+    },
+    "/magazine/preschool-sound-delivery": {
+      "sitemap": "magazine.xml",
+      "lastmod": "2026-12-14T12:58:34.942Z",
+      "sections": 4,
+      "content": true
+    },
+    "/magazine/private-garden-compare-days": {
+      "sitemap": "magazine.xml",
+      "lastmod": "2026-12-14T12:58:35.041Z",
+      "sections": 4,
+      "content": true
+    },
+    "/magazine/second-grade-change-at-kiosk": {
+      "sitemap": "magazine.xml",
+      "lastmod": "2026-12-14T12:58:35.339Z",
+      "sections": 4,
+      "content": true
+    },
+    "/ar/stock-market-for-kids": {
+      "sitemap": "languages.xml",
+      "lastmod": null
+    },
+    "/en/stock-market-for-kids": {
+      "sitemap": "languages.xml",
+      "lastmod": null
+    },
+    "/ru/stock-market-for-kids": {
+      "sitemap": "languages.xml",
+      "lastmod": null
+    },
+    "/ar/stock-market-for-kids/charts": {
+      "sitemap": "languages.xml",
+      "lastmod": null
+    },
+    "/en/stock-market-for-kids/charts": {
+      "sitemap": "languages.xml",
+      "lastmod": null
+    },
+    "/ru/stock-market-for-kids/charts": {
+      "sitemap": "languages.xml",
+      "lastmod": null
+    }
+  },
+  "practice": "49 lessons each have 12 additional worked tasks on the public page and in the protected PDF. All 392 pages passed the watermark and QR checks. The matching first-page previews, account restrictions and answer text passed.",
+  "prints": [
+    {
+      "slug": "near-doubles-add-one",
+      "checkedTasks": 12,
+      "pages": 8,
+      "qrMatched": 8,
+      "watermarks": 8,
+      "originalHash": "c05fdb4b69bd5ae9ae069199486740e6370ffc22ffb3c5891f760705b15aad3e",
+      "previewHash": "5e6b4742e2fd9550ed816fb68b87fa743fd3a0951754d0b81d813a5f2c068b4d",
+      "firstPageMeanDiff": 0.589,
+      "owner": 200,
+      "guest": 401,
+      "other": 403
+    },
+    {
+      "slug": "equals-sign-both-sides",
+      "checkedTasks": 12,
+      "pages": 8,
+      "qrMatched": 8,
+      "watermarks": 8,
+      "originalHash": "1475eb6d1377204305c5c829f089f153adf2508c5eab9d99ec6448be3e679b30",
+      "previewHash": "1790de47a37ec35bb6cf135ca92b7220d71ce1b67352e0380b9adfb478a28136",
+      "firstPageMeanDiff": 0.561,
+      "owner": 200,
+      "guest": 401,
+      "other": 403
+    },
+    {
+      "slug": "degrees-minutes-seconds-map",
+      "checkedTasks": 12,
+      "pages": 8,
+      "qrMatched": 8,
+      "watermarks": 8,
+      "originalHash": "6187f421c8ae2756f561797f4e3b42fc091789a7ebff91d918ad345e262e66f4",
+      "previewHash": "f0b1e17b64fa404eb7ee36df7ba11b730807ecd47a316aac89eeec0c580c0e68",
+      "firstPageMeanDiff": 1.05,
+      "owner": 200,
+      "guest": 401,
+      "other": 403
+    },
+    {
+      "slug": "parallel-line-similar-triangles",
+      "checkedTasks": 12,
+      "pages": 8,
+      "qrMatched": 8,
+      "watermarks": 8,
+      "originalHash": "1b0c4bb5832acfde39b073b9fcf9ef10f976bbfce263ccadf1f7578656f79f99",
+      "previewHash": "e4c91ba0716ca17026caa65c90cafef39e2b494872930c764c4c9a7a8d8d1223",
+      "firstPageMeanDiff": 1.032,
+      "owner": 200,
+      "guest": 401,
+      "other": 403
+    },
+    {
+      "slug": "pythagoras-diagonal-shortcut",
+      "checkedTasks": 12,
+      "pages": 8,
+      "qrMatched": 8,
+      "watermarks": 8,
+      "originalHash": "16e54963d41f7f04c96a1b2423ded90c85851a76a785b744d7019f64c2e1e4dd",
+      "previewHash": "a828e6978010fb070fc1447d2fd19a544a6c24bfb2a857a428bd9e0868b9807e",
+      "firstPageMeanDiff": 0.775,
+      "owner": 200,
+      "guest": 401,
+      "other": 403
+    },
+    {
+      "slug": "pythagorean-converse-right-angle",
+      "checkedTasks": 12,
+      "pages": 8,
+      "qrMatched": 8,
+      "watermarks": 8,
+      "originalHash": "0526b8dc9b7f2498d88b92d0d23b651f34ee6e460c663ecd22e08db5b11370ac",
+      "previewHash": "05e8166f4a6be454a95ed686bd6295be747b41c3634c5a8b76d8538d4f6d41d1",
+      "firstPageMeanDiff": 1.924,
+      "owner": 200,
+      "guest": 401,
+      "other": 403
+    },
+    {
+      "slug": "rel-freq-estimate",
+      "checkedTasks": 12,
+      "pages": 8,
+      "qrMatched": 8,
+      "watermarks": 8,
+      "originalHash": "b78636d55824b6443dbf9e6db4cbfc4f3312720042c38abd8a758e01e725ddc6",
+      "previewHash": "56fde0740b884f6a49c9859e62a5a4fe410b8eac53b64b62b5e50cf478a12514",
+      "firstPageMeanDiff": 1.092,
+      "owner": 200,
+      "guest": 401,
+      "other": 403
+    },
+    {
+      "slug": "two-dice-difference-table",
+      "checkedTasks": 12,
+      "pages": 8,
+      "qrMatched": 8,
+      "watermarks": 8,
+      "originalHash": "8528fb43dbba844e74f1a550d900a016484e3b2ab205f77ed63818b4d2954da1",
+      "previewHash": "dbf7c64782d7c04c537764671e8e125f78c0fe66698703308979bb2a763339d5",
+      "firstPageMeanDiff": 1.15,
+      "owner": 200,
+      "guest": 401,
+      "other": 403
+    },
+    {
+      "slug": "two-dice-sum-table",
+      "checkedTasks": 12,
+      "pages": 8,
+      "qrMatched": 8,
+      "watermarks": 8,
+      "originalHash": "c8be20711dc1ccdbe0ea688df036970e673118fe767c05721e98545f8049de00",
+      "previewHash": "8304a258e0734544b23f5d6d48d75676897e921315b55ac36f27ddc09058da5d",
+      "firstPageMeanDiff": 1.418,
+      "owner": 200,
+      "guest": 401,
+      "other": 403
+    },
+    {
+      "slug": "two-coins-sample-space",
+      "checkedTasks": 12,
+      "pages": 8,
+      "qrMatched": 8,
+      "watermarks": 8,
+      "originalHash": "11fc0f091b6581ffffd15d51310089a10407e5a1f27ddf0b5082ec83ca5f1c2c",
+      "previewHash": "932d78665dc1da8f038d2da2193230c940979367ad0de856ee191050ab4f851c",
+      "firstPageMeanDiff": 0.738,
+      "owner": 200,
+      "guest": 401,
+      "other": 403
+    },
+    {
+      "slug": "distance-two-points-pythagoras",
+      "checkedTasks": 12,
+      "pages": 8,
+      "qrMatched": 8,
+      "watermarks": 8,
+      "originalHash": "5605d82740288f018d049d095ae979c72186a6323bd18b00a9cee96984900647",
+      "previewHash": "78265df0410b011cb37a9805e23d7b724495c1ad038c210971ffa81e62cd85eb",
+      "firstPageMeanDiff": 0.812,
+      "owner": 200,
+      "guest": 401,
+      "other": 403
+    },
+    {
+      "slug": "ring-area-annulus",
+      "checkedTasks": 12,
+      "pages": 8,
+      "qrMatched": 8,
+      "watermarks": 8,
+      "originalHash": "198772a9319ef3ec0c3c15fc39a6bf4aa9b28c378e92f878a4351c58ee8790fd",
+      "previewHash": "341e0fc3602b0a034c381d45e77a0bf6d0a326ee76ee328207e97ce67fcf1415",
+      "firstPageMeanDiff": 1.317,
+      "owner": 200,
+      "guest": 401,
+      "other": 403
+    },
+    {
+      "slug": "cylinder-label-lateral-area",
+      "checkedTasks": 12,
+      "pages": 8,
+      "qrMatched": 8,
+      "watermarks": 8,
+      "originalHash": "1dab7cfcb3d38f98da6278721d19d17454c0d5040d2d4785a10bf6c8cdaf28f0",
+      "previewHash": "f29117970b3fca5fc0c10148480c4de1867c517484456d5e87fc6298616222e3",
+      "firstPageMeanDiff": 1.196,
+      "owner": 200,
+      "guest": 401,
+      "other": 403
+    },
+    {
+      "slug": "cube-edge-doubling",
+      "checkedTasks": 12,
+      "pages": 8,
+      "qrMatched": 8,
+      "watermarks": 8,
+      "originalHash": "c8f89688ecb70bbb1f892eaed5f0680221eb671ba0da3493a2df454e7600cb9f",
+      "previewHash": "8af7669ead1a95ac147f0e663a38dbcaac86839f566870660bf2d98944e71254",
+      "firstPageMeanDiff": 0.663,
+      "owner": 200,
+      "guest": 401,
+      "other": 403
+    },
+    {
+      "slug": "ean-thirteen-check-digit",
+      "checkedTasks": 12,
+      "pages": 8,
+      "qrMatched": 8,
+      "watermarks": 8,
+      "originalHash": "41b7c690f8fff232ebc8f5ad143d6baa9f325afdc9d92eca04549a8040114e78",
+      "previewHash": "424300a9ed9933920bf5b6b265885cd372eebe05305082a536fd4f4e413db1ce",
+      "firstPageMeanDiff": 1.008,
+      "owner": 200,
+      "guest": 401,
+      "other": 403
+    },
+    {
+      "slug": "scientific-notation-multiply",
+      "checkedTasks": 12,
+      "pages": 8,
+      "qrMatched": 8,
+      "watermarks": 8,
+      "originalHash": "1ead0be8f36dac402d73acf5b5c51abffce7851a3f5478c370fabee7c8266eff",
+      "previewHash": "66109978d4f2ca68d818e279cbd1c0ff885abdcc67f3132eab1ccdc6589b048d",
+      "firstPageMeanDiff": 0.703,
+      "owner": 200,
+      "guest": 401,
+      "other": 403
+    },
+    {
+      "slug": "scientific-notation-powers-ten",
+      "checkedTasks": 12,
+      "pages": 8,
+      "qrMatched": 8,
+      "watermarks": 8,
+      "originalHash": "b44f882bbdac0982cb439414026b9f3dad3d2aa3107355876e0ce7e1d5412017",
+      "previewHash": "964e7f6b60545f8a06a616ea65f8f30f57dad5546b312f71b56206198454c04b",
+      "firstPageMeanDiff": 1.295,
+      "owner": 200,
+      "guest": 401,
+      "other": 403
+    },
+    {
+      "slug": "negative-base-square-order",
+      "checkedTasks": 12,
+      "pages": 8,
+      "qrMatched": 8,
+      "watermarks": 8,
+      "originalHash": "9e62f3c36206fb958fa2ba7aef2ef619d9065fd4e515dd14ce19868e09c78878",
+      "previewHash": "0a5e5b7cb40b1d2277e0f6a7ca580d273c7ae13dfd2aba2162bd6aa7af065faa",
+      "firstPageMeanDiff": 0.727,
+      "owner": 200,
+      "guest": 401,
+      "other": 403
+    },
+    {
+      "slug": "gamblers-fallacy-coin-streak",
+      "checkedTasks": 12,
+      "pages": 8,
+      "qrMatched": 8,
+      "watermarks": 8,
+      "originalHash": "1c46925024d98467d4f23ef6447127de7f6c7df1069ba8d4273d7523e1d8b355",
+      "previewHash": "b776a4c61c865a310f1e99fafe657ed29e02b4b9a79cbc2ecc39f829fc30de3a",
+      "firstPageMeanDiff": 0.981,
+      "owner": 200,
+      "guest": 401,
+      "other": 403
+    },
+    {
+      "slug": "circle-area-radius",
+      "checkedTasks": 12,
+      "pages": 8,
+      "qrMatched": 8,
+      "watermarks": 8,
+      "originalHash": "e385246696f3a06379fbb93700bfd624b2d2f6c91b3188d03e0e2abd570776f5",
+      "previewHash": "71b7080dda45fdf1c611495dd775c6342b88d4d90bd63164208d773755ffa142",
+      "firstPageMeanDiff": 1.109,
+      "owner": 200,
+      "guest": 401,
+      "other": 403
+    },
+    {
+      "slug": "rhythm-phase",
+      "checkedTasks": 12,
+      "pages": 8,
+      "qrMatched": 8,
+      "watermarks": 8,
+      "originalHash": "7e98b95f7296f15a1d84433100c299b00e3ebd72a047a5ff1b6e9ce0cb93371b",
+      "previewHash": "68677e164b7c9dd6939c9ca0f97b201b744e7a317cc4b4b10049912515ec1dd8",
+      "firstPageMeanDiff": 1.192,
+      "owner": 200,
+      "guest": 401,
+      "other": 403
+    },
+    {
+      "slug": "order-of-discounts",
+      "checkedTasks": 12,
+      "pages": 8,
+      "qrMatched": 8,
+      "watermarks": 8,
+      "originalHash": "066488fa4a8c6cbb6b240024f3b913878a14e79c3536dba1a146406ceb4e6903",
+      "previewHash": "d59edcd49e99764b5d2b9cd21856811f2d383f8bd92a29615caadce64a2cd269",
+      "firstPageMeanDiff": 0.877,
+      "owner": 200,
+      "guest": 401,
+      "other": 403
+    },
+    {
+      "slug": "inverse-proportion-pumps-hours",
+      "checkedTasks": 12,
+      "pages": 8,
+      "qrMatched": 8,
+      "watermarks": 8,
+      "originalHash": "1c0d618465cf51703944e9c51a092b9d085ae958a899c12e6abfce582dd74d4c",
+      "previewHash": "21a1160681cbd11a009d04408bb34e3f93622c47f1fb8037921fa86b6c472703",
+      "firstPageMeanDiff": 0.892,
+      "owner": 200,
+      "guest": 401,
+      "other": 403
+    },
+    {
+      "slug": "linear-equation-with-brackets",
+      "checkedTasks": 12,
+      "pages": 8,
+      "qrMatched": 8,
+      "watermarks": 8,
+      "originalHash": "707bd56a56722fd779134cd429ab3fc1b5cf377e39b7c46bbf4b571be6124893",
+      "previewHash": "0325876090a0843273eb5a3798a723d8b45fbb082aa2e0fd0701df6ee96349c7",
+      "firstPageMeanDiff": 1.02,
+      "owner": 200,
+      "guest": 401,
+      "other": 403
+    },
+    {
+      "slug": "polygon-interior-angle-sum",
+      "checkedTasks": 12,
+      "pages": 8,
+      "qrMatched": 8,
+      "watermarks": 8,
+      "originalHash": "94e597b1f582d134fb322e9021d98f114d3950b7cda16bfbda1b77463116a923",
+      "previewHash": "52fb57e60b9cdd20db3d0e6be01d513fa72d6db9b152371358ce2b90e649d419",
+      "firstPageMeanDiff": 1.025,
+      "owner": 200,
+      "guest": 401,
+      "other": 403
+    },
+    {
+      "slug": "cooling-intervals",
+      "checkedTasks": 12,
+      "pages": 8,
+      "qrMatched": 8,
+      "watermarks": 8,
+      "originalHash": "17f5b59fbec86ae32d062ddb6a23a2e63e2e7d63379bcd2fcb54180fbea00728",
+      "previewHash": "88bdbdb153f7a66ccb0697df9c33a54009243a05c991860d52c6609978648464",
+      "firstPageMeanDiff": 1.686,
+      "owner": 200,
+      "guest": 401,
+      "other": 403
+    },
+    {
+      "slug": "similar-triangles-shadow-height",
+      "checkedTasks": 12,
+      "pages": 8,
+      "qrMatched": 8,
+      "watermarks": 8,
+      "originalHash": "4efbfd118cda43d796de3c36258738cd56a6f851ce55bf939cc5812e9e55bb24",
+      "previewHash": "113edf16c20d9f2e1286e4315158a367d8bb80ac1723cac030590d62431b950c",
+      "firstPageMeanDiff": 0.867,
+      "owner": 200,
+      "guest": 401,
+      "other": 403
+    },
+    {
+      "slug": "pythagoras-ladder-wall",
+      "checkedTasks": 12,
+      "pages": 8,
+      "qrMatched": 8,
+      "watermarks": 8,
+      "originalHash": "75b9b9f09aca040aadba9a5019fbb50bd3b069b440bffe03c9ee907c91730d11",
+      "previewHash": "8474bd1d2104ba1157f17a7b374e07c743ba6ecca427d6c813c3c227bcacdb28",
+      "firstPageMeanDiff": 0.566,
+      "owner": 200,
+      "guest": 401,
+      "other": 403
+    },
+    {
+      "slug": "percent-up-then-down",
+      "checkedTasks": 12,
+      "pages": 8,
+      "qrMatched": 8,
+      "watermarks": 8,
+      "originalHash": "b23f4d2ef4bd9ddcafe5030ce63315933a45329c91c39346d285b355c14cd75c",
+      "previewHash": "e9319423ad2e4a3cc392d57fa99a8412947538d1b6fa37174c263dd6ce8d24b8",
+      "firstPageMeanDiff": 0.864,
+      "owner": 200,
+      "guest": 401,
+      "other": 403
+    },
+    {
+      "slug": "coordinate-reflection",
+      "checkedTasks": 12,
+      "pages": 8,
+      "qrMatched": 8,
+      "watermarks": 8,
+      "originalHash": "c6a440a082d52dafaa3687053fecfa53d927faa43f6e49469645b684ae0993ea",
+      "previewHash": "4c9a65b5f0dbaa3627aaa0f56416deafd22d447013cf5c7f3c2aebc0081f19f7",
+      "firstPageMeanDiff": 0.694,
+      "owner": 200,
+      "guest": 401,
+      "other": 403
+    },
+    {
+      "slug": "skip-count-by-fives-ones-digit",
+      "checkedTasks": 12,
+      "pages": 8,
+      "qrMatched": 8,
+      "watermarks": 8,
+      "originalHash": "1af5c13ede9504050343de16e4a1b78abc9c84f0f8fa787b95d13fc6662f3568",
+      "previewHash": "cdba9400a3500f894c993925ba74e533c50580963acdd5afc00d957f42addbe2",
+      "firstPageMeanDiff": 0.658,
+      "owner": 200,
+      "guest": 401,
+      "other": 403
+    },
+    {
+      "slug": "number-line-hops-to-twenty",
+      "checkedTasks": 12,
+      "pages": 8,
+      "qrMatched": 8,
+      "watermarks": 8,
+      "originalHash": "2a190d2ca1cb3d6d1822641c9d3cdd8e9ccb3fd9f8044cdeb5c6f3066399c7bb",
+      "previewHash": "56ac80c7f111b3f4f5a8376a61b836c419f73afbdbca5f1693b890647f520b47",
+      "firstPageMeanDiff": 0.809,
+      "owner": 200,
+      "guest": 401,
+      "other": 403
+    },
+    {
+      "slug": "subtract-down-through-ten",
+      "checkedTasks": 12,
+      "pages": 8,
+      "qrMatched": 8,
+      "watermarks": 8,
+      "originalHash": "dc4281a8dce34ad454af9a01d3673df36897e823a0b7bd85ced229ba30eb0f12",
+      "previewHash": "070890081ca34539c1a2aeb4520084ca5e2661fd88b49c9f96f8973833cea8d5",
+      "firstPageMeanDiff": 0.551,
+      "owner": 200,
+      "guest": 401,
+      "other": 403
+    },
+    {
+      "slug": "make-ten-bridge-addition",
+      "checkedTasks": 12,
+      "pages": 8,
+      "qrMatched": 8,
+      "watermarks": 8,
+      "originalHash": "3b53e8297f16f8149f593e0d8bf5ac4469429a5ec74f770d69e2877007525a01",
+      "previewHash": "ade7b942b25634b959e05ea73f9293cafdea66bc4d082bc5a8c01e6e6112af60",
+      "firstPageMeanDiff": 0.61,
+      "owner": 200,
+      "guest": 401,
+      "other": 403
+    },
+    {
+      "slug": "greater-less-signs-crocodile",
+      "checkedTasks": 12,
+      "pages": 8,
+      "qrMatched": 8,
+      "watermarks": 8,
+      "originalHash": "125d3e8c4025bd33520a06f6da0dc139c73f72958fd7b329a345532e8bfa403e",
+      "previewHash": "79394e50e8656d72fd932c755b02ec133b2550200cdf2b7bc3d48fe95e3dad2a",
+      "firstPageMeanDiff": 0.845,
+      "owner": 200,
+      "guest": 401,
+      "other": 403
+    },
+    {
+      "slug": "count-on-from-bigger-addend",
+      "checkedTasks": 12,
+      "pages": 8,
+      "qrMatched": 8,
+      "watermarks": 8,
+      "originalHash": "3e2f4d08763b918aec95a7d9391c8f63b1162c46e75e71c435fec7d054b13483",
+      "previewHash": "0c5e16f1df8a32533c61a063ea0b62c7576e307caec5dc6933f9c59c4855fb53",
+      "firstPageMeanDiff": 0.702,
+      "owner": 200,
+      "guest": 401,
+      "other": 403
+    },
+    {
+      "slug": "israeli-coins-make-amount",
+      "checkedTasks": 12,
+      "pages": 8,
+      "qrMatched": 8,
+      "watermarks": 8,
+      "originalHash": "6e0146e21201d5343baee9768ed13abfce6346b7424cc137e64b3b97a40b8a85",
+      "previewHash": "457434b0b4ce68081841f00dcfb9d5ae0c54abd14af511eacacfd088989488ea",
+      "firstPageMeanDiff": 1.85,
+      "owner": 200,
+      "guest": 401,
+      "other": 403
+    },
+    {
+      "slug": "take-away-subtraction-story",
+      "checkedTasks": 12,
+      "pages": 8,
+      "qrMatched": 8,
+      "watermarks": 8,
+      "originalHash": "9c0588fb927cf77c98a85f4bf1389fbec2960e7918cccd251d933fe54df85f7f",
+      "previewHash": "82c9c46c7b18c26a755f5ff1f4f360b2431c3db700054aca78b7a73999cdb5a1",
+      "firstPageMeanDiff": 0.81,
+      "owner": 200,
+      "guest": 401,
+      "other": 403
+    },
+    {
+      "slug": "same-numerator-compare",
+      "checkedTasks": 12,
+      "pages": 8,
+      "qrMatched": 8,
+      "watermarks": 8,
+      "originalHash": "051fd5f4a7e7f5958c63c71604662a98fdb0cf2e65a421b7fb06849ee68bdbda",
+      "previewHash": "558d51bc2d35615b895c6beb89591c286f822f78cbb9816857a52fd3234c44b9",
+      "firstPageMeanDiff": 0.816,
+      "owner": 200,
+      "guest": 401,
+      "other": 403
+    },
+    {
+      "slug": "double-one-halve-other",
+      "checkedTasks": 12,
+      "pages": 8,
+      "qrMatched": 8,
+      "watermarks": 8,
+      "originalHash": "8a573d70ad021b02f899be35b158c3dba5a2a72d7550b403a85ab69cb0696bf5",
+      "previewHash": "075047c5eb4719233e0638187c115b84880bba1ce995ea0cbebf046fffb7420b",
+      "firstPageMeanDiff": 0.74,
+      "owner": 200,
+      "guest": 401,
+      "other": 403
+    },
+    {
+      "slug": "hundreds-regroup-as-tens",
+      "checkedTasks": 12,
+      "pages": 8,
+      "qrMatched": 8,
+      "watermarks": 8,
+      "originalHash": "e83e96758dd7fd71c3a0ff84bb2f74ccd54ff80ecd9c73e4fcf78d1b5b6ea744",
+      "previewHash": "642ea3c0751d1654108da86adf6614d7cb417c4805c55099c35db1df5b0b8513",
+      "firstPageMeanDiff": 0.766,
+      "owner": 200,
+      "guest": 401,
+      "other": 403
+    },
+    {
+      "slug": "halve-tens-and-ones-separately",
+      "checkedTasks": 12,
+      "pages": 8,
+      "qrMatched": 8,
+      "watermarks": 8,
+      "originalHash": "5f35294262c45a02a8eee58f325c13c549daad666a81bab98a3e080604d69afd",
+      "previewHash": "d20e63cf39cb1c5c2bc1cb24035c3d0a5a650a20138cbe9bb488ba933811e897",
+      "firstPageMeanDiff": 0.765,
+      "owner": 200,
+      "guest": 401,
+      "other": 403
+    },
+    {
+      "slug": "ratio-and-reference-whole",
+      "checkedTasks": 12,
+      "pages": 8,
+      "qrMatched": 8,
+      "watermarks": 8,
+      "originalHash": "4f00adc5c79b1568493b077d138c0b22c0ef0724114223647e2cbb1cca24a0a2",
+      "previewHash": "aac9f5d66558560d3ecbfd014f3edd811d5d44872a8b32d98cbe07848651b783",
+      "firstPageMeanDiff": 0.952,
+      "owner": 200,
+      "guest": 401,
+      "other": 403
+    },
+    {
+      "slug": "grade-two-rectangle-rows-and-shares",
+      "checkedTasks": 12,
+      "pages": 8,
+      "qrMatched": 8,
+      "watermarks": 8,
+      "originalHash": "cc9c447c91cdfc2220282d698cb257d06c00003c1b0f688258164e73243b6b75",
+      "previewHash": "a01472de7ddeb33e76be41cb2805bc901a6e1ebdc14441975d0b42e0906c3be1",
+      "firstPageMeanDiff": 1.238,
+      "owner": 200,
+      "guest": 401,
+      "other": 403
+    },
+    {
+      "slug": "grade-one-shapes-on-the-paper-table",
+      "checkedTasks": 12,
+      "pages": 8,
+      "qrMatched": 8,
+      "watermarks": 8,
+      "originalHash": "aff79ab6353a80a98b827e69f553bc8d7f19a87c4e0c6480db32b581116ec9d4",
+      "previewHash": "088f8a02963dde7b3dcd67c235ea44633a3877cd2649007e97c5a469d6a9213f",
+      "firstPageMeanDiff": 1.479,
+      "owner": 200,
+      "guest": 401,
+      "other": 403
+    },
+    {
+      "slug": "fraction-units-and-wholes",
+      "checkedTasks": 12,
+      "pages": 8,
+      "qrMatched": 8,
+      "watermarks": 8,
+      "originalHash": "833d5e87b02dcc82c41b4c23cd9be85568e62e65030594dc4a155302be4b2dd6",
+      "previewHash": "504107abce140991c8edf1283e6015606fa3568b12f9d317dd3739cbd07952de",
+      "firstPageMeanDiff": 1.012,
+      "owner": 200,
+      "guest": 401,
+      "other": 403
+    },
+    {
+      "slug": "groups-and-products",
+      "checkedTasks": 12,
+      "pages": 8,
+      "qrMatched": 8,
+      "watermarks": 8,
+      "originalHash": "887079b98462a18c2f5e7f28dac51d09b72a867cd202786e804b9b56005b7507",
+      "previewHash": "7dce14f9dda0f4098ee84179e67158735e97c10df46fbfee88858956ac915da6",
+      "firstPageMeanDiff": 0.978,
+      "owner": 200,
+      "guest": 401,
+      "other": 403
+    },
+    {
+      "slug": "two-digit-strategies",
+      "checkedTasks": 12,
+      "pages": 8,
+      "qrMatched": 8,
+      "watermarks": 8,
+      "originalHash": "3d9a5c891deda77725d0c01a577476c213b5065f44563e6305a2a71f342d54e7",
+      "previewHash": "ef781beaac54a7e9abd76bb403fcaddb67861be220a91c3ea43348fa100bef33",
+      "firstPageMeanDiff": 0.775,
+      "owner": 200,
+      "guest": 401,
+      "other": 403
+    },
+    {
+      "slug": "first-number-notebook",
+      "checkedTasks": 12,
+      "pages": 8,
+      "qrMatched": 8,
+      "watermarks": 8,
+      "originalHash": "a986bc75488a67a2ef5612a589c683677fb3cfdac7e9f1d1d7377573360a54a9",
+      "previewHash": "0c52f0fdc3e01bb59de423b3c5c580da7149ad1c0cf46df06f383cdf0e14f0db",
+      "firstPageMeanDiff": 0.571,
+      "owner": 200,
+      "guest": 401,
+      "other": 403
+    }
+  ],
+  "browserWidths": [
+    320,
+    390,
+    430,
+    768,
+    1440
+  ],
+  "installed": [
+    {
+      "name": "grade-one",
+      "url": "https://kitaalef.com/parents/kita-alef",
+      "width": 420,
+      "standalone": true
+    },
+    {
+      "name": "doubles",
+      "url": "https://kitaalef.com/learn/near-doubles-add-one#equal-rows",
+      "width": 420,
+      "standalone": true
+    },
+    {
+      "name": "hops",
+      "url": "https://kitaalef.com/learn/number-line-hops-to-twenty#jump-line",
+      "width": 420,
+      "standalone": true
+    },
+    {
+      "name": "game",
+      "url": "https://kitaalef.com/games/ten-bus",
+      "width": 420,
+      "standalone": true
+    }
+  ],
+  "guestAccess": {
+    "/admin/growth": 307,
+    "/admin/analytics/search": 307,
+    "/admin/visitors": 307,
+    "/admin/growth/export": 307
+  },
+  "news": {
+    "checked": "2026-12-14T14:59:24.355744+02:00",
+    "uniqueRss": 4,
+    "uniqueRecent": 1,
+    "includedInNewsMap": 4,
+    "visibleDates": {
+      "2026-12-13": 1,
+      "2026-12-11": 1,
+      "2026-12-04": 1,
+      "2026-12-03": 1
+    },
+    "todayInFeed": 0
+  },
+  "providers": "Search Console sitemap submission at 06:30 UTC and 150 inspections with 81 IndexNow sends at 01:28 UTC on 14 December predate this deployment. Per-URL inspection and click outcomes are pending. GA4 API disabled on deployed identity. Supplied reporting account denied on both providers."
+}
