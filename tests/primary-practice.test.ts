@@ -7,6 +7,10 @@ import { workedTaskDigest } from "../src/lib/editorial/verified-worksheet-tasks"
 import reviews from "../content/completion/primary-practice-answers.json";
 
 const checks = {
+  "halve-tens-and-ones-separately": ["ג׳", [48/2, 36/2, 74/2, 62/2, 90/2, (50-2)/2, 68/2+3, 82/2-6, 27*2/2, (80-2)/2, (64+28)/2, 96/4]],
+  "hundreds-regroup-as-tens": ["ג׳", [230/10, 47*10, Math.floor(506/10), (360-200)/10, Math.floor(782/10), 4*100+3*10-80, 30*10-295, 600/10-54, 398+10, 65*10+4, 2*10-7, 840/10-8*10]],
+  "double-one-halve-other": ["ד׳", [5*18, 12*15, 25*2*2, 14*9/7, 6*35, 8*15-4*15, 16*5/20, 24*7/14, 13*6, 18*12+9*24, 32/4, 28*5]],
+  "same-numerator-compare": ["ד׳", [24*3/4-24*3/8, Math.max(12*2/3,12*2/6), 20/2-20/4, 30*3/5+30*3/10, 24*2/4-48*2/8, 36*3/4-36*3/6, [5,10,3].sort((x,y)=>2/x-2/y)[1], 40*3/5-40*3/8, 24-24*5/6, 100/4-60/3, 24/2-24*3/8, 36*2/3-36*4/9]],
   "grade-one-shapes-on-the-paper-table": ["א", [3, 4, 0+1, 1, 3*2, 1+0, 2, 4-1, 2+1, 2, 2*4, 3+1]],
   "grade-two-rectangle-rows-and-shares": ["ב", [3*5, 16/4, 2*6-9, 12/3, 2*8/2, 18/3, 4*5*3/4, 2*7-3*4, 4*4-4, 2*(5+1), 18/2-18/3, 4*(4-1)]],
   "ratio-and-reference-whole": ["ו", [1200/(12+8), (12-8)*100/8, 6/2*5, 32*3/(3+5), 9*3, 1400/20-1800/30, (50-40)*100/50, 12*7/3, 10-5, 24/3, Math.floor(Math.min(22/4,18/3)), 80*3/4/2]],
@@ -29,10 +33,10 @@ for (const slug of Object.keys(checks) as (keyof typeof checks)[]) {
   });
 }
 
-it("keeps all 84 primary prompts, hints and solution explanations distinct", () => {
+it("keeps all 132 primary prompts, hints and solution explanations distinct", () => {
   const tasks = Object.values(primary).flat();
   for (const key of ["prompt", "hint", "why"] as const) {
-    expect(new Set(tasks.map(t => t[key].normalize("NFC"))).size).toBe(84);
+    expect(new Set(tasks.map(t => t[key].normalize("NFC"))).size).toBe(132);
     expect(tasks.every(t => t[key].length >= 20)).toBe(true);
   }
 });

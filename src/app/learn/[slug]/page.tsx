@@ -68,6 +68,7 @@ export default async function ResourcePage({ params }: Props) {
   const t = r.lang ? translatorFor(r.lang) : await getT();
   const arrow = arrowOf(t.locale);
   const graph = scaledGraph(r.slug);
+  const curriculumYear = ["א", "ב", "ג", "ד", "ה", "ו"].indexOf(r.band.replace(/׳$/, "")) + 1;
   const practice = measurementPractice(r.slug);
   const explanation=explanations[r.slug];
   const relatedCalculator = instruments.find(tool => tool.lesson?.[0] === r.slug);
@@ -238,8 +239,13 @@ export default async function ResourcePage({ params }: Props) {
                 </li>
               ))}
             </ol>
-            {"hint" in practice[0] && (
-              <p><a href={`https://www.gov.uk/government/publications/national-curriculum-in-england-mathematics-programmes-of-study/national-curriculum-in-england-mathematics-programmes-of-study#year-${["א", "ב", "ג", "ד", "ה", "ו"].indexOf(r.band) + 1}-programme-of-study`}>
+            {"hint" in practice[0] && r.slug === "same-numerator-compare" && (
+              <p><a href="https://corestandards.org/wp-content/uploads/2023/09/Math_Standards1.pdf#page=30">
+                מקור להשוואת שברים · תקני המתמטיקה בארה״ב לכיתה ד׳ (PDF, עמוד 30)
+              </a></p>
+            )}
+            {"hint" in practice[0] && r.slug !== "same-numerator-compare" && curriculumYear > 0 && (
+              <p><a href={`https://www.gov.uk/government/publications/national-curriculum-in-england-mathematics-programmes-of-study/national-curriculum-in-england-mathematics-programmes-of-study#year-${curriculumYear}-programme-of-study`}>
                 מקור להתאמת המיומנויות לגיל · תוכנית המתמטיקה באנגליה
               </a></p>
             )}

@@ -10,6 +10,7 @@ export function pairedViews(
   zone?: string,
 ) {
   const byDate = new Map(local.map(day => [day.day, day]));
+  const gaps: { date: string; google: number; site: number; delta: number }[] = [];
   const result = { included: 0, google: 0, site: 0, hidden: 0, missing: 0, open: 0, unknown: 0 };
   for (const day of days) {
     const site = byDate.get(day.date);
@@ -22,7 +23,11 @@ export function pairedViews(
       result.included++;
       result.google += day.counts.views;
       result.site += site.views;
+      const delta = day.counts.views - site.views;
+      if (delta !== 0) gaps.push({ date: day.date, google: day.counts.views, site: site.views, delta });
     }
   }
-  return result;
+  // Opposite differences can cancel in the range totals. Rank visible pairs only.
+  gaps.sort((a, b) => Math.abs(b.delta) - Math.abs(a.delta) || b.date.localeCompare(a.date));
+  return { ...result, different: gaps.length, largest: gaps.slice(0, 3) };
 }
