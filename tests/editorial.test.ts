@@ -366,3 +366,44 @@ it("keeps denied or removed primary articles on hold even with full syndication"
     }
   }
 });
+
+it("requires the reviewed Braude text in both the original and its feed", async () => {
+  const { createHash } = await import("node:crypto");
+  const { checkNotice } = await import("../scripts/editorial/education-news");
+  const { default: notices } = await import("../content/news/education-notices.json");
+  const items = notices.filter(n => n.source === "press-w3-braude-ac-il");
+  expect(items).toHaveLength(2);
+  for (const n of items) {
+    const text = n.markers.join(" ") + " reviewed";
+    const backup = n.verifiedParagraphHashes;
+    const block = n.slug === "braude-patent-application-headline"
+      ? '<div class="n6owBd awi2gc">' + text + "</div>" : "<p>" + text + "</p>";
+    const header = '<link rel="canonical" href="' + n.url + '"><h1>' + n.sourceTitle + "</h1>";
+    const feed = '<rss xmlns:content="http://purl.org/rss/1.0/modules/content/"><channel><item><link>' +
+      n.url + "</link><title><![CDATA[" + n.sourceTitle + "]]></title><pubDate>" +
+      new Date(n.announcedAt).toUTCString() + "</pubDate><content:encoded><![CDATA[" + block +
+      "]]></content:encoded></item></channel></rss>";
+    let article = header + block;
+    let xml = feed;
+    let rules = "User-agent: *\nAllow: /";
+    vi.stubGlobal("fetch", async (url: string) =>
+      new Response(url.endsWith("/robots.txt") ? rules : url === n.url ? article : xml));
+    try {
+      n.verifiedParagraphHashes = [createHash("sha256").update(text).digest("hex")];
+      expect(await checkNotice(n.url)).toMatch(/^[a-f0-9]{64}$/);
+      for (article of [block, header, header.replace(n.url, n.url + "other") + block,
+        article.replace("reviewed", "changed"), article.replace(/<h1>.*?<\/h1>/, "")]) {
+        expect(await checkNotice(n.url)).toBeNull();
+      }
+      article = header + block;
+      xml = feed.replace("reviewed", "changed");
+      expect(await checkNotice(n.url)).toBeNull();
+      xml = feed;
+      rules = "User-agent: *\nDisallow: /";
+      await expect(checkNotice(n.url)).rejects.toThrow("Publisher permissions");
+    } finally {
+      n.verifiedParagraphHashes = backup;
+      vi.unstubAllGlobals();
+    }
+  }
+});

@@ -7,6 +7,8 @@ import { workedTaskDigest } from "../src/lib/editorial/verified-worksheet-tasks"
 import reviews from "../content/completion/primary-practice-answers.json";
 
 const checks = {
+  "equal-groups-times-story": ["ב׳–ג׳", [4+4+4,6*2,5+5,4*4,3*5-1,2*3+5,4*3,6*(1+2),(5-2)*5,3*4-4*3,5*(10-1),3*3+2*2]],
+  "division-question-units": ["ג׳–ד׳", [18/3,18/3,20/5,20/5,24/4,24/4,27/3*2,32/8,32/8,(40-4)/6,48/8-2,30/5-5]],
   "change-from-twenty-shekels": ["ב׳–ג׳", [20-8,20-5-3,20-5-2,20-17-2,20-(15-4),(20-2*6)/2,25-9,(20-11)-(20-18),(20-5)/3,2,20-20,20-10+4]],
   "change-from-fifty-count-up": ["ב׳–ג׳", [50-27,50-18-24,5000-3950-1000,5000-4780,50-3*5-2,(5000-2*1250)/100,53-43,17-(50-38),(50-4*9)/2,48-35,50-3*600/100,5]],
   "elapsed-minutes-within-hour": ["ב׳–ג׳", [20-5,35-0,(9-4)*5,(40-10)/5,25+20,50-15,20-12,(55-15)-(35-5),25-10+40-30,(45-30)/5,43-18-20,(39-15)/2]],
@@ -40,7 +42,7 @@ for (const slug of Object.keys(checks) as (keyof typeof checks)[]) {
   it("checks grade, independently calculated quantities and full solution receipts for " + slug, () => {
     const [band, results] = checks[slug];
     expect(lessons.filter(l => l.slug === slug).map(l => l.band)).toEqual([band]);
-    expect(measurementRevisions["/learn/"+slug]).toBe(["change-from-twenty-shekels", "change-from-fifty-count-up", "elapsed-minutes-within-hour", "minutes-to-next-hour", "even-odd-pairs", "odd-plus-odd-makes-even", "near-doubles-add-one", "equals-sign-both-sides", "number-line-hops-to-twenty", "skip-count-by-fives-ones-digit", "make-ten-bridge-addition", "subtract-down-through-ten", "count-on-from-bigger-addend", "greater-less-signs-crocodile", "take-away-subtraction-story", "israeli-coins-make-amount"].includes(slug) ? "2026-12-14" : "2026-12-13");
+    expect(measurementRevisions["/learn/"+slug]).toBe(["equal-groups-times-story", "division-question-units", "change-from-twenty-shekels", "change-from-fifty-count-up", "elapsed-minutes-within-hour", "minutes-to-next-hour", "even-odd-pairs", "odd-plus-odd-makes-even", "near-doubles-add-one", "equals-sign-both-sides", "number-line-hops-to-twenty", "skip-count-by-fives-ones-digit", "make-ten-bridge-addition", "subtract-down-through-ten", "count-on-from-bigger-addend", "greater-less-signs-crocodile", "take-away-subtraction-story", "israeli-coins-make-amount"].includes(slug) ? "2026-12-14" : "2026-12-13");
     expect(practiceHeadings(slug, false).questions).not.toContain("במדידה");
     const tasks = measurementPractice(slug);
     expect(tasks).toEqual(primary[slug]);
@@ -49,10 +51,10 @@ for (const slug of Object.keys(checks) as (keyof typeof checks)[]) {
   });
 }
 
-it("keeps all 324 primary prompts, hints and solution explanations distinct", () => {
+it("keeps all 348 primary prompts, hints and solution explanations distinct", () => {
   const tasks = Object.values(primary).flat();
   for (const key of ["prompt", "hint", "why"] as const) {
-    expect(new Set(tasks.map(t => t[key].normalize("NFC"))).size).toBe(324);
+    expect(new Set(tasks.map(t => t[key].normalize("NFC"))).size).toBe(348);
     expect(tasks.every(t => t[key].length >= 20)).toBe(true);
   }
 });

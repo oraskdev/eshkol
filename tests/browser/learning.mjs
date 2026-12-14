@@ -1,3 +1,4 @@
+import { verifyGroupLab } from "./group-lab.mjs";
 import { verifyChangeLab } from "./change-lab.mjs";
 import { verifyMinuteLab } from "./minute-lab.mjs";
 import assert from "node:assert/strict";
@@ -180,10 +181,12 @@ try {
       (await req.get(base + pdfPath + "&mode=" + mode)).status(),
       401,
     );
+  await verifyGroupLab(browser, base);
   await verifyChangeLab(browser, base);
   await verifyMinuteLab(browser, base);
   await verifyPairLab(browser, base);
   await verifyDiscovery(browser, base, [
+    "/learn/equal-groups-times-story", "/learn/division-question-units",
     "/learn/change-from-twenty-shekels", "/learn/change-from-fifty-count-up",
     "/learn/elapsed-minutes-within-hour", "/learn/minutes-to-next-hour",
     "/learn/even-odd-pairs", "/learn/odd-plus-odd-makes-even",

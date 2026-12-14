@@ -1348,5 +1348,105 @@
       "sha256": "23182db442eb64bdcb58806ed29b3eb384695bbc9670694d721a875faec7594d",
       "answer": "5 מטבעות"
     }
+  ],
+  "equal-groups-times-story": [
+    {
+      "sha256": "caf6521571e5ee8c222219f0feae7bbd21bf80537dff62a59f6663db65f19757",
+      "answer": "12 שתילים"
+    },
+    {
+      "sha256": "5a22e6ee173970a8fb5eeaa3b721e240c3ae67fd3e87e311f38dda3ffc12808f",
+      "answer": "12 כפפות"
+    },
+    {
+      "sha256": "3f08f91e07f8cb280c1da4511ad0f22155a132db141c94b44f9017701b27d929",
+      "answer": "10 לחמניות"
+    },
+    {
+      "sha256": "19690250c0bcb4fc9113e24bc8425c40a546223215aba3549bb38e09e441ad0a",
+      "answer": "16 כוכבים"
+    },
+    {
+      "sha256": "193f2bea140b22524cb5a3147d29c948ba7e18538a08cb7706ffa446f268375d",
+      "answer": "14 בלונים"
+    },
+    {
+      "sha256": "77880b45a90014a06a2a1813bd62d7a73d9aa5ed076dac25556d64c253ae5da2",
+      "answer": "11 תותים"
+    },
+    {
+      "sha256": "4be02cc680bd33a58f6f1c9feb42ba57a6fc9b509d90bd60976a64ae7ae175eb",
+      "answer": "12 עמודים"
+    },
+    {
+      "sha256": "3f42e9e26ac37c3257d088d87aa7a192d1ebab01e32842317d015d43d91b4bb6",
+      "answer": "18 מדבקות"
+    },
+    {
+      "sha256": "cf7394d87669d30861823ae50ce25266a7603cc072ec749d1dfdfb0b842b9aaa",
+      "answer": "15 ספרים"
+    },
+    {
+      "sha256": "252d660740451963620efe499de60ff8678c81ea8618e8959a6cf05896368757",
+      "answer": "0 חרוזים"
+    },
+    {
+      "sha256": "69ef1bb73e370d87929565bfcd40efac1239570bb5261dd2a25eabfc596d64aa",
+      "answer": "45 עפרונות"
+    },
+    {
+      "sha256": "a542ad4339fa9c6c687fb9d019a2f17982518082839ba4a7ce9e45ef749258e2",
+      "answer": "13 ילדים"
+    }
+  ],
+  "division-question-units": [
+    {
+      "sha256": "596b74a0ca0e84dc6f7ec954949d8f82926536a1acc8d6131ddf94f68bab1864",
+      "answer": "6 צדפים לקערה"
+    },
+    {
+      "sha256": "67d00853dff5325663720648e948d7c1bd0a18d4ee1982531022210d4ebe2d9d",
+      "answer": "6 שקיות"
+    },
+    {
+      "sha256": "ee5e59d1313b67eeba643e2e8c1813902d5a244ba869c4e81e67fdc3068d83ed",
+      "answer": "4 כרטיסים לילד"
+    },
+    {
+      "sha256": "80bc3dc3dc383faccd53f713d4d9b4eea0ba0f4e30fc0af80fa6fe6112cb4c63",
+      "answer": "4 שורות"
+    },
+    {
+      "sha256": "f4d4212ad6c91837c7427c7dfee69388dedd96266a0e1bd03a7b01796e5dafb6",
+      "answer": "6 ילדים בתחנה"
+    },
+    {
+      "sha256": "256446827ed419a67326d37891e6438440df79e5430e651f024bec4848b98f45",
+      "answer": "6 מדריכים"
+    },
+    {
+      "sha256": "43abdc7b1f14af6de4d9bb6623c6dd1927ca5caeb3bdc21083e18aa86d825af1",
+      "answer": "18 גלויות"
+    },
+    {
+      "sha256": "8179c8742ceddc845655a91e6d953383b60a449c24273357dce1b7bcaed7bd31",
+      "answer": "4 רצועות"
+    },
+    {
+      "sha256": "0654411d2b4d6cc9b269ba95fa7e8643d9c940b18a2d784f2cfaff36322fc542",
+      "answer": "4 סנטימטרים לרצועה"
+    },
+    {
+      "sha256": "ee2f0d87e3ea4674c79fab6effd8a902171a827f0c37eaf243f785a536ef8448",
+      "answer": "6 עמודים"
+    },
+    {
+      "sha256": "334b06283f7ed007552e6934f3fc3f9a560dc849bf2bfe2ee33ac6820124b1b9",
+      "answer": "4 קוביות לילד"
+    },
+    {
+      "sha256": "077c05c17a61a70b8c128e0cc548e6ebc6766afb454b97f77bc5d79d4e98876c",
+      "answer": "1 קופסה נוספת"
+    }
   ]
 }

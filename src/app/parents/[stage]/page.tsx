@@ -81,6 +81,8 @@ export default async function Page({ params }: Props) {
             <Link href={`/worksheets/grades/${entry.grade}/math`}>דפי עבודה בחשבון</Link>
             {entry.grade === "1" && <Link href="/learn/number-line-hops-to-twenty#jump-line">ציר המספרים עד 20</Link>}
             {entry.grade === "2" && <Link href="/learn/skip-count-by-fives-ones-digit#jump-line">ספירה בקפיצות של חמש</Link>}
+            {entry.grade === "2" && <Link href="/learn/equal-groups-times-story#group-lab">במשתלה · כפל בקבוצות שוות</Link>}
+            {entry.grade === "3" && <Link href="/learn/division-question-units#group-lab">מחלקים זרעים · כמה מגשים וכמה בכל מגש?</Link>}
             {entry.grade === "2" && <Link href="/learn/change-from-twenty-shekels#change-lab">קניות בחנות · עודף מעשרים שקלים</Link>}
             {entry.grade === "3" && <Link href="/learn/change-from-fifty-count-up#change-lab">קניות בחנות · עודף מחמישים שקלים</Link>}
             {entry.grade === "2" && <Link href="/learn/elapsed-minutes-within-hour#minute-lab">שעון מחוגים · כמה דקות עברו?</Link>}
