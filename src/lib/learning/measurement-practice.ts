@@ -88,6 +88,8 @@ export function isMiddlePractice(slug: string): slug is keyof typeof middle {
 }
 
 const primaryTopics = {
+  "elapsed-minutes-within-hour": "כמה דקות עברו",
+  "minutes-to-next-hour": "הזמן עד השעה הבאה",
   "even-odd-pairs": "מספרים זוגיים ואי־זוגיים",
   "odd-plus-odd-makes-even": "זוגות בחיבור מספרים",
   "near-doubles-add-one": "חיבור מספרים סמוכים",
