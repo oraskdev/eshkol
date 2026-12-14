@@ -1,0 +1,12 @@
+.receipt {
+  max-width: 19rem; padding: 14px 18px; margin: 14px auto; border: 1px solid #bcd5d6;
+  background: white; box-shadow: 0 5px 0 #dfedec; border-radius: 8px; font-variant-numeric: tabular-nums;
+}
+.receipt div { display: flex; align-items: baseline; justify-content: space-between; gap: 4px; }
+.receipt dd { margin: 0; font-weight: bold; }
+.receipt div:last-child { border-top: 2px dashed #9ab4be; padding-top: 8px; margin-top: 8px; color: #12596b; }
+.coins { display: flex; justify-content: center; flex-wrap: wrap; gap: 6px; }
+.coins span {
+  display: grid; place-items: center; width: 48px; height: 48px; background: #ffec9d;
+  border: 4px double #926511; border-radius: 50%; color: #543407; font-size: 16px;
+}

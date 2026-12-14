@@ -1,8 +1,11 @@
 import { afterEach, expect, it, vi } from "vitest";
 import { ga4EndDay, readGa4Report } from "../src/lib/growth/ga4";
-import { accessToken } from "../src/lib/gsc/client";
+import { accessToken, GscError } from "../src/lib/gsc/client";
 
-vi.mock("../src/lib/gsc/client", () => ({ accessToken: vi.fn(async () => "fixture-token") }));
+vi.mock("../src/lib/gsc/client", async importOriginal => ({
+  ...await importOriginal<typeof import("../src/lib/gsc/client")>(),
+  accessToken: vi.fn(async () => "fixture-token"),
+}));
 afterEach(() => { vi.unstubAllGlobals(); vi.unstubAllEnvs(); vi.clearAllMocks(); });
 
 function property(response: Response) {
@@ -57,7 +60,7 @@ it("keeps valid totals separate from malformed or unavailable daily data",async(
 
 it.each([
   [403, {error:{details:[{reason:"SERVICE_DISABLED"}]}}, "api-disabled"],
-  [403, {}, "permission"], [200, {}, "unavailable"], [429, {}, "unavailable"],
+  [403, {}, "permission"], [200, {}, "unavailable"], [429, {}, "quota"], [401, {}, "credentials"],
 ])("handles report HTTP %s without creating a visitor count", async (status, body, state) => {
   property(Response.json(body,{status:Number(status)}));
   expect(await readGa4Report("2026-12-01","2026-12-10")).toEqual({state});
@@ -124,4 +127,11 @@ it("keeps measured zero sessions and withholds small or malformed counts", async
       state:"ok", totals:{activeUsers:9,views:18,sessions:expected},
     });
   }
+});
+
+it("does not send a GA4 query or leak a message after a token rejection", async () => {
+  const request = property(batch([]));
+  vi.mocked(accessToken).mockRejectedValueOnce(new GscError(400, "sensitive", { state: "credentials" }));
+  expect(await readGa4Report("2026-12-01","2026-12-10")).toEqual({ state: "credentials" });
+  expect(request).not.toHaveBeenCalled();
 });

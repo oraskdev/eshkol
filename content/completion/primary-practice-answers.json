@@ -1248,5 +1248,105 @@
       "sha256": "dbaefe8aec5076d8e2477b530088e5bcfdcbaf81a958bafc0836d0c40a450214",
       "answer": "8 דקות"
     }
+  ],
+  "change-from-twenty-shekels": [
+    {
+      "sha256": "fa8326c57af05c93d68b39242072165d262d6565d444dfe2cb13db7457f68307",
+      "answer": "12 שקלים"
+    },
+    {
+      "sha256": "b7d5dbbf3d72fb855dd8417c7a21dcd7dff9b2e402d8bf7e2d12d8577ee0b68e",
+      "answer": "12 שקלים"
+    },
+    {
+      "sha256": "37ad453f82f66d70e90b5a8f34fcdacf9599068211cddc802fddb9063c8e9db7",
+      "answer": "13 שקלים"
+    },
+    {
+      "sha256": "bebfdf9261dae44c80fe06c41c616d27f6d7a7d58adde39e4cabdf2ef7f4cbd8",
+      "answer": "1 שקל"
+    },
+    {
+      "sha256": "3819a0c42567b32d61ef9f347bf3f31b2085e01331c96f887f943ed2ef90e308",
+      "answer": "9 שקלים"
+    },
+    {
+      "sha256": "549da3c2b63364a943362d9c3f4bf68d48c5169afe260325ef580b8dbca55d6e",
+      "answer": "4 מטבעות"
+    },
+    {
+      "sha256": "30619bf2befa0f4b3389246a3481dec2cd55f45e35fe3d4d47bd4d2b8dc74e22",
+      "answer": "16 שקלים"
+    },
+    {
+      "sha256": "d72f6857be7133a881d183550f010ef062d276f81ba3cb7cd2e5e0d9adf49f16",
+      "answer": "7 שקלים"
+    },
+    {
+      "sha256": "aa7a82150baa0e0698bbb5764f70c3b17b035c18b7f0efdeb91c62316e8204d5",
+      "answer": "5 שקלים"
+    },
+    {
+      "sha256": "3d60b8d72d3215fa37a516ae2a15001b31011e1958501669f708f82cc3b19854",
+      "answer": "2 מטבעות"
+    },
+    {
+      "sha256": "8d5327b2ec595c8b6af6971160ddca02f8781dda8ddfab2414986a53b7493e1d",
+      "answer": "0 שקלים"
+    },
+    {
+      "sha256": "5aca7c70da07b12df64adc45a853ffc04d347b97339cc5e4de901e98be7580ca",
+      "answer": "14 שקלים"
+    }
+  ],
+  "change-from-fifty-count-up": [
+    {
+      "sha256": "2dd32db7d9432244a6d859e29728574b89ff9ebaaa702ae4b632089b88233133",
+      "answer": "23 שקלים"
+    },
+    {
+      "sha256": "2885abf6439211b97e3d727066961431c82bd15db09dac85039d5201b13ad241",
+      "answer": "8 שקלים"
+    },
+    {
+      "sha256": "4a1c229b4cab02fa365ff2260a256aecfe904b2c5ca6f59d998be8756b0234a4",
+      "answer": "50 אגורות"
+    },
+    {
+      "sha256": "784b484ee24d144e5d10adb61d2e4f5f6406cca2e65fe66a069baa00abca1f2b",
+      "answer": "220 אגורות"
+    },
+    {
+      "sha256": "5b9f9d6f275489ea219479e10133be3be40e62ada15903ca562f0121d5c2487a",
+      "answer": "33 שקלים"
+    },
+    {
+      "sha256": "48324434a1505117725de6c68241f207050fee7470a3959c6a0c990be3cf86f1",
+      "answer": "25 שקלים"
+    },
+    {
+      "sha256": "da700afcb4f1dc0816442752adeaa0767e4b300625d056c59fa501e8b957aa92",
+      "answer": "10 שקלים"
+    },
+    {
+      "sha256": "341b8377969747c984cd98c16ef5ada9f20cca3c5ff8164627253abaf055ff02",
+      "answer": "5 שקלים"
+    },
+    {
+      "sha256": "bcadf454e4b2496c8b667ff65cb3d5060eed065a5e9114159a00df001acf13f5",
+      "answer": "7 שקלים"
+    },
+    {
+      "sha256": "31c0b1e154d60a86f499bbcaafed178d185d03412bd484bea8b630526639ecd6",
+      "answer": "13 שקלים"
+    },
+    {
+      "sha256": "e0f51a5ea249cef83b33e3f91d18ddc0429637707aab724d7aba405461084919",
+      "answer": "32 שקלים"
+    },
+    {
+      "sha256": "23182db442eb64bdcb58806ed29b3eb384695bbc9670694d721a875faec7594d",
+      "answer": "5 מטבעות"
+    }
   ]
 }

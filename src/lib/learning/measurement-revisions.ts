@@ -82,6 +82,8 @@ export const measurementRevisions: Readonly<Partial<Record<string, string>>> = {
   "/learn/odd-plus-odd-makes-even": "2026-12-14",
   "/learn/elapsed-minutes-within-hour": "2026-12-14",
   "/learn/minutes-to-next-hour": "2026-12-14",
+  "/learn/change-from-twenty-shekels": "2026-12-14",
+  "/learn/change-from-fifty-count-up": "2026-12-14",
   "/parents/kita-alef": "2026-12-14",
   "/parents/kita-bet": "2026-12-14",
   "/learn/number-line-hops-to-twenty": "2026-12-14",

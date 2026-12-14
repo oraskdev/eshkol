@@ -3,7 +3,8 @@
 import Link from "next/link";
 import { useRef, useState } from "react";
 import { ClockFace } from "@/components/learning/ClockFace";
-import styles from "./minute-lab.module.css";
+import styles from "./practice-lab.module.css";
+import clock from "./minute-lab.module.css";
 
 const intervals = [[8, 5, 20], [3, 20, 30], [10, 0, 25], [7, 35, 40], [6, 15, 50], [1, 10, 55]];
 const countdown = [[4, 50, 60], [9, 35, 60], [11, 55, 60], [12, 45, 60], [2, 30, 60], [8, 40, 60]];
@@ -38,7 +39,7 @@ export function MinuteLab({ until }: { until: boolean }) {
       <h2 id="minute-question">{until ? "כמה דקות נשארו עד השעה העגולה?" : "כמה דקות עברו בהפסקה?"}</h2>
       <p>עקבו אחרי המחוג הארוך בכיוון השעון. כל קפיצה ממספר למספר נמשכת חמש דקות.</p>
       <strong>סיבוב {index + 1} מתוך {rounds.length}</strong>
-      <div className={styles.clocks}>
+      <div className={clock.clocks}>
         <Reading label={until ? "עכשיו" : "תחילת ההפסקה"} hour={hour} minute={start} />
         <Reading label={until ? "השעה הבאה" : "סוף ההפסקה"} hour={hour} minute={finish} />
       </div>

@@ -1,3 +1,4 @@
+import { GoogleFailure } from "./GoogleFailure";
 import Link from "next/link";
 import { unstable_cache } from "next/cache";
 import { GscError, searchPropertyTotals } from "@/lib/gsc/client";
@@ -14,11 +15,9 @@ const searchReport = unstable_cache(async (first: string, last: string, site: st
     const totals = await searchPropertyTotals(config, first, last);
     return totals ? { checkedAt, totals } : { checkedAt, error: "לא התקבל סיכום לנכס בטווח הזה." };
   } catch (e) {
-    return { checkedAt, error: e instanceof GscError && [401, 403].includes(e.status)
-      ? "Google דחתה את הבקשה. בדקו הרשאות לנכס ב־Search Console."
-      : "לא ניתן לקרוא את דוח החיפוש כעת." };
+    return { checkedAt, failure: e instanceof GscError && e.failure ? e.failure : { state: "unavailable" as const } };
   }
-}, ["national-web-search-period-v1"], { revalidate: 300 });
+}, ["national-web-search-period-v2"], { revalidate: 300 });
 
 function Reading({ label, value }: { label: string; value: number | null }) {
   return <div><dt>{label}</dt><dd>{value === null ? "—" : value.toLocaleString("he-IL")}</dd></div>;
@@ -51,7 +50,7 @@ export async function GoogleOverview({ first, last }: { first: string; last: str
           <p>לפי שעון הנכס · <bdi>{report.timeZone || "אזור הזמן חסר"}</bdi></p>
           {ga4EndDay(last, checkedAt, report.timeZone) !== "closed" && <p>ייתכן שהיום האחרון חלקי.</p>}
           {(report.thresholded || report.sampled) && <p>הדוח כפוף לסף פרטיות או לדגימה של Google.</p>}
-        </> : <p role="status">נתוני GA4 אינם זמינים כרגע.</p>}
+        </> : <GoogleFailure product="ga4" failure={report} />}
         <Checked at={checkedAt} />
         <a href="#ga4-heading">פירוט יומי ובדיקת החיבור</a>
       </div>
@@ -60,7 +59,7 @@ export async function GoogleOverview({ first, last }: { first: string; last: str
         {search.totals ? <dl>
           <Reading label="חשיפות בחיפוש" value={search.totals.impressions} />
           <Reading label="קליקים בחיפוש" value={search.totals.clicks} />
-        </dl> : <p role="status">{search.error}</p>}
+        </dl> : search.failure ? <GoogleFailure product="search" failure={search.failure} /> : <p role="status">{search.error}</p>}
         <p>חיפוש באינטרנט (Web) · שעון החוף המערבי בארה״ב{site && <> · <bdi dir="ltr">{site}</bdi></>}</p>
         <p>כולל נתונים ראשוניים. ייתכן שחסרים ימים אחרונים.</p>
         <Checked at={search.checkedAt} />

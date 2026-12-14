@@ -1,3 +1,4 @@
+import { reportFailure, type ReportFailure } from "./report-failure";
 import { createSign } from "node:crypto";
 import type { ServiceAccount } from "./config";
 
@@ -17,6 +18,7 @@ export class GscError extends Error {
   constructor(
     readonly status: number,
     message: string,
+    readonly failure?: ReportFailure,
   ) {
     super(message);
     this.name = "GscError";
@@ -89,7 +91,8 @@ export async function accessToken(account: ServiceAccount, fetcher: Fetcher = fe
       signal: AbortSignal.timeout(TIMEOUT),
     });
     const body = await res.json().catch(() => null);
-    if (!res.ok) throw new GscError(res.status, safeErrorMessage(res.status, body));
+    if (!res.ok) throw new GscError(res.status, safeErrorMessage(res.status, body),
+      [400, 401, 403].includes(res.status) ? { state: "credentials" } : reportFailure(res.status, body, "search"));
     if (typeof body?.access_token !== "string") throw new GscError(res.status, "Google לא החזירה אסימון גישה");
     const ttl = typeof body.expires_in === "number" && body.expires_in > 0 ? body.expires_in : 3600;
     cachedToken = { key, token: body.access_token, expiresAt: now + ttl * 1000 };
@@ -116,7 +119,8 @@ async function call<T>(auth: GscAuth, url: string, init: RequestInit, fetcher: F
     } catch {
       body = null;
     }
-    if (!res.ok) throw new GscError(res.status, safeErrorMessage(res.status, body));
+    if (!res.ok) throw new GscError(res.status, safeErrorMessage(res.status, body),
+      reportFailure(res.status, body, "search"));
     return body as T;
   } catch (error) {
     throw mapThrown(error);
