@@ -1,7 +1,7 @@
 import { it, expect } from "vitest";
 import middle from "../src/lib/learning/middle-practice.json";
 import lessons from "../src/lib/learning/additional-lessons.json";
-import { measurementPractice, practicePrompts, practiceHeadings, isMiddlePractice } from "../src/lib/learning/measurement-practice";
+import { practiceCounts, measurementPractice, practicePrompts, practiceHeadings, isMiddlePractice } from "../src/lib/learning/measurement-practice";
 import { measurementRevisions } from "../src/lib/learning/measurement-revisions";
 import { workedTaskDigest } from "../src/lib/editorial/verified-worksheet-tasks";
 import reviews from "../content/completion/middle-practice-answers.json";
@@ -12,7 +12,38 @@ import { isolateMath } from "../src/lib/learning/math-direction";
 const beats = Array.from({length: 101}, (_, i) => i);
 const nextBeat = (...intervals: number[]) => beats.find(b => b > 0 && intervals.every(i => b % i === 0))!;
 const tosses = (n: number) => Array.from({length: 2**n}, (_, i) => i.toString(2).padStart(n, "0"));
+// Start at the check digit and work right to left, independently of the classroom method.
+function weighted(code: string) {
+  return [...code].reverse().reduce((n, digit, i) => n + Number(digit) * (i % 2 ? 3 : 1), 0);
+}
+const digits = Array.from({length: 10}, (_, i) => i);
+const checkDigit = (prefix: string) => digits.find(d => weighted(prefix + d) % 10 === 0);
+const exponent = (n: number) => Number(n.toExponential().split("e")[1]);
+const coefficient = (n: number) => Number(n.toExponential().split("e")[0]);
 const checks = {
+  "negative-base-square-order": ["ז׳–ט׳", [
+    (-6)**2, -(5**2), (-4)**2 - (-(4**2)), (-2)**5, (-3)**2+(-3)**3,
+    -Math.sqrt(Math.sqrt(81)), -((-7)**2), digits.filter(i => (-4)**i < 0).length,
+    (-1)**36 - (-1)**35, (-3-2)**2, (-2)**4/(-2)**3,
+    digits.slice(1,7).filter(i => (-3)**i === -(3**i)).length,
+  ]],
+  "scientific-notation-powers-ten": ["ז׳–ט׳", [
+    exponent(48000), exponent(0.00072), 3.06e5, exponent(62e3), String(9e-6).split(".")[1].indexOf("9"),
+    8e7/8e4, digits.find(i => 5.1*10**i > 100 && 5.1*10**i < 1000), exponent((9+1)/100),
+    Number(coefficient(7020000).toFixed(2).at(-1)), exponent(4.5e6/1000), String(3e8).length, .004/.0004,
+  ]],
+  "scientific-notation-multiply": ["ח׳–ט׳", [
+    coefficient(300*2000), exponent(400*5000), 8000*.003, exponent(.02*.003), .0004*25000, 1.2e3*5e2/1000,
+    String(7*8/10).replace(".", "").split("").reduce((a,b)=>a+Number(b),0),
+    Math.round(.1**2/.01**2), exponent(1.2e6/3e2/4), exponent(.00008*600), 1e4*1e-2, Math.round(coefficient(.02**3)),
+  ]],
+  "ean-thirteen-check-digit": ["ז׳–ט׳", [
+    weighted("1234567890120"), checkDigit("724150830612"), checkDigit("555555555555"),
+    weighted("4001002400140")-weighted("4001002400100"), checkDigit("001234001234"),
+    (60-weighted("20")+weighted("50"))%10, digits.find(d => (51+weighted(d+"0"))%10===0),
+    checkDigit("317200060412"), weighted("270")-weighted("720"), weighted("2064000001979")%10,
+    digits.find(d => (82+weighted(String(d)))%10===0), checkDigit("761200060412"),
+  ]],
   "order-of-discounts": ["ז׳–ט׳", [200*3/4*9/10, 300-300*81/100, 100-80*3/4, (80-12)/2-(80/2-12), 90*4/3*5/4, 250*4/5-174, 100*(120-96)/120, 480/2*3/4-480*3/4/2, 2*25*4/5-5, 100*120*2/3*3/4/120, 360-Math.min(360/5,50), 240*7/10-240*3/4*9/10]],
   "rhythm-phase": ["ז׳–ט׳", [nextBeat(4,6), 5+nextBeat(3,8), beats.filter(b=>b<=54 && !(b%6 || b%9)).length, beats.find(b=>b%4===2 && b%6===0), beats.filter(b=>b%4===0 && b%6===1).length, nextBeat(4,6,10), nextBeat(8,12)*60/120, beats.filter(b=>b>0 && b<nextBeat(5,8) && b%5===0).length, [7,8,9,10].find(n=>nextBeat(6,n)===24), nextBeat(6,16)/4, beats.find(b=>b%5===1 && b%7===3), beats.filter(b=>b>=20 && b<=70 && b%15===4).length]],
   "circle-area-radius": ["ז׳–ט׳", [5**2, (14/2)**2*22/7, 2*Math.sqrt(81), 6**2/2**2, 10**2-6**2, (16/2)**2/2, 4*3*3**2/4, 10**2-3*(10/2)**2, 6**2/(2*3**2), 100-100*8**2/10**2, 100/2**2, 3*4**2/8]],
@@ -42,10 +73,10 @@ for (const slug of Object.keys(checks) as (keyof typeof checks)[]) {
   });
 }
 
-it("keeps all 144 middle prompts, hints and solution explanations distinct", () => {
+it("keeps all 192 middle prompts, hints and solution explanations distinct", () => {
   const tasks = Object.values(middle).flat();
   for (const key of ["prompt", "hint", "why"] as const) {
-    expect(new Set(tasks.map(t => t[key].normalize("NFC"))).size).toBe(144);
+    expect(new Set(tasks.map(t => t[key].normalize("NFC"))).size).toBe(192);
     expect(tasks.every(t => t[key].length >= 20)).toBe(true);
   }
 });
@@ -67,4 +98,11 @@ it("isolates entire bracket equations in the shared RTL print and web formatter"
     const equation = examples[i];
     expect(isolateMath(prompt)).toContain("\u2066" + equation + "\u2069");
   });
+});
+
+it("exposes only measured question and hint counts to the library", () => {
+  expect(practiceCounts("ean-thirteen-check-digit")).toStrictEqual({practiceCount: 12, hintCount: 12});
+  const slug = "rectangle-fixed-perimeter";
+  expect(practiceCounts(slug)).toStrictEqual({practiceCount: practicePrompts(slug).length, hintCount: 0});
+  expect(practiceCounts("constructor")).toStrictEqual({practiceCount: 0, hintCount: 0});
 });

@@ -1,3 +1,7 @@
+import { localePath } from "@/lib/i18n/config";
+import { scaledGraph } from "@/lib/learning/scaled-graphs";
+import { practiceCounts, practiceHeadings } from "@/lib/learning/measurement-practice";
+import styles from "./LibraryPractice.module.css";
 import pathStyles from "./StatisticsPath.module.css";
 import { StatisticsPath } from "./StatisticsPath";
 import { notFound } from "next/navigation";
@@ -25,18 +29,28 @@ type Entry = {
   band: string;
   subjects?: string[];
   levels?: string[];
+  practiceTitle?: string;
+  practiceCount?: number;
+  hintCount?: number;
   kind: string;
   level: string;
 };
 const getEntries = (): Entry[] => {
   const lessons = allResources();
   return [
-    ...lessons.map((r) => ({
-      ...r,
-      url: "/learn/" + r.slug,
-      kind: "יחידת למידה",
-      level: "",
-    })),
+    ...lessons.map((r) => {
+      const counts = practiceCounts(r.slug);
+      return {
+        ...r,
+        ...counts,
+        practiceTitle: counts.practiceCount
+          ? practiceHeadings(r.slug, !!scaledGraph(r.slug)).questions
+          : "",
+        url: "/learn/" + r.slug,
+        kind: "יחידת למידה",
+        level: "",
+      };
+    }),
     ...worksheetEntries().map((w) => ({
       ...w,
       url: "/worksheets/" + w.slug,
@@ -83,26 +97,32 @@ export async function LibrarySearch({
   const q = value("q"),
     query = libraryQuery(q),
     terms = normalizeSearch(query.text).split(" ").filter(Boolean);
+  const practiceOnly = value("kind") === "practice";
+  const library = localePath(t.locale, "/learn");
+  const questions = (n: number) => t("{n} שאלות").replace("{n}", formatNumber(n, t.locale));
   const list = entries.filter(
     (row) =>
       (!query.sheetsOnly || row.kind === "דף עבודה") &&
       matchesLearningBand(row.band, query.band) &&
       (!query.subject || (row.subjects ?? [row.subject]).includes(query.subject)) &&
       keys.every((key) =>
-        key === "band"
-          ? matchesLearningBand(row.band, value(key))
-          : !value(key) ||
-            (key === "level" && row.levels
-              ? row.levels.includes(value(key))
-              : key === "subject" && row.subjects
-                ? row.subjects.includes(value(key))
-                : row[key] === value(key)),
+        key === "kind" && practiceOnly
+          ? !!row.practiceCount
+          : key === "band"
+            ? matchesLearningBand(row.band, value(key))
+            : !value(key) ||
+              (key === "level" && row.levels
+                ? row.levels.includes(value(key))
+                : key === "subject" && row.subjects
+                  ? row.subjects.includes(value(key))
+                  : row[key] === value(key)),
       ) &&
       terms.every((term) =>
         normalizeSearch(
           [
             row.title,
             row.intro,
+            row.practiceTitle,
             row.subjects?.join(" ") ?? row.subject,
             row.band,
             row.kind,
@@ -113,10 +133,11 @@ export async function LibrarySearch({
   const { current, pages, items } = resultPage(list, filters.page);
   if (current > pages) notFound();
   const selection = Object.fromEntries(keys.map(key => [key, value(key)]));
+  const withoutLevel = new URLSearchParams({ q, band: selection.band, subject: selection.subject, kind: "practice" });
   const pager = <ResultPages path="/learn" filters={{ q, ...selection }} current={current} pages={pages} />;
   return (
     <>
-      <form action="/learn" className="library-filter">
+      <form action={library} className="library-filter">
         <label>
           {t("חיפוש")}
           <input
@@ -132,6 +153,7 @@ export async function LibrarySearch({
             {labels[key]}
             <select name={key} defaultValue={value(key)}>
               <option value="">{t("הכול")}</option>
+              {key === "kind" && <option value="practice">{t("שיעורים עם תרגול")}</option>}
               {Array.from(
                 new Set([
                   ...(key === "band" ? grades : []),
@@ -156,6 +178,9 @@ export async function LibrarySearch({
         <button>{t("חיפוש")}</button>
       </form>
       {current === 1 && !q.trim() && !keys.some(key=>value(key)) && <>
+        <Link className={styles.shortcut} href={library + "?kind=practice#results"} prefetch={false}>
+          {t("שיעורים עם תרגול")} · {formatNumber(entries.filter(e => e.practiceCount).length, t.locale)}
+        </Link>
         {t.locale === "he" && <StatisticsPath />}
         <nav className={pathStyles.path} id="shopping-practice" aria-labelledby="shopping-label">
           <strong id="shopping-label">{t("מתמטיקה בקניות לכיתות ז׳–ט׳")}</strong>
@@ -173,21 +198,26 @@ export async function LibrarySearch({
         {(q.trim() || keys.some((k) => value(k))) && (
           <p>
             {t("{n} תוצאות").replace("{n}", formatNumber(list.length, t.locale))} ·{" "}
-            <Link href="/learn">{t("איפוס המסננים")}</Link>
+            {practiceOnly && <>{questions(list.reduce((sum, row) => sum + (row.practiceCount ?? 0), 0))} ·{" "}</>}
+            <Link href={library}>{t("איפוס המסננים")}</Link>
           </p>
         )}
         {pager}
       </div>
       {!list.length && (
         <p>
-          {t(
+          {practiceOnly && value("level") ? (
+            <Link className={styles.shortcut} href={library + "?" + withoutLevel + "#results"}>
+              {t("הצגת שיעורים עם תרגול ללא סינון לפי רמה")}
+            </Link>
+          ) : t(
             "נסו להסיר את רמת הקושי או לחפש נושא קצר כמו ״מספרים״. רמת קושי מופיעה בדפים שעברו סיווג.",
           )}
         </p>
       )}
       <div className="resource-grid">
         {items.map((r) => (
-          <Link prefetch={false} key={r.url} href={r.url}>
+          <Link prefetch={false} key={r.url} href={practiceOnly ? localePath(t.locale, r.url) + "#measurement-practice" : r.url}>
             <small>
               {[
                 t(r.kind),
@@ -200,6 +230,12 @@ export async function LibrarySearch({
             </small>
             <strong>{r.title}</strong>
             <p>{r.intro}</p>
+            {practiceOnly && (
+              <span className={styles.count}>
+                {questions(r.practiceCount ?? 0)}
+                {!!r.hintCount && <> · {t("{n} רמזים").replace("{n}", formatNumber(r.hintCount, t.locale))}</>}
+              </span>
+            )}
           </Link>
         ))}
       </div>

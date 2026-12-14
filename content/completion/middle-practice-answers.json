@@ -598,5 +598,205 @@
       "sha256": "07cfd1779585a76c58bd82e80ae90d2c50ddb29c421ad2dcd22a478ce89d9b88",
       "answer": "0 נקודות אחוז"
     }
+  ],
+  "negative-base-square-order": [
+    {
+      "sha256": "80fb2871bf753efc952b19be4c560265fb3897997eb79b136c5bb859ad58ef41",
+      "answer": "36 הוא ערך החזקה"
+    },
+    {
+      "sha256": "abc617bb9840bbba054bac2a13b0b53ba9692eee08e5c10a64f1e69af23a594f",
+      "answer": "-25 הוא הערך"
+    },
+    {
+      "sha256": "89e0d4856d3f8811b9c372f9e3c12d204870b6589e44dd97697ba0d280df6f25",
+      "answer": "32 יחידות"
+    },
+    {
+      "sha256": "4254c16f2e6c0fa7905ca383b9db339877db7d2d11b4a407bfee7c5f894cfdd3",
+      "answer": "-32 הוא ערך החזקה"
+    },
+    {
+      "sha256": "76d1a7f907c5bc35158c7d62ac696359ca659ae3db0537cac9f86a958458abcf",
+      "answer": "-18 הוא הסכום"
+    },
+    {
+      "sha256": "bec166ca9fbaa11736609ada23b619e380ffa2ebafe0fdfc2e88673187f09f5e",
+      "answer": "-3 הוא הבסיס"
+    },
+    {
+      "sha256": "098cf6598fe7b17d0bbbe8bf67656bed8d88bd5013db0c79c42d9b3a7c88c396",
+      "answer": "-49 הוא הערך"
+    },
+    {
+      "sha256": "f6ee6b056f30ad617316ac3d37c3eb342f90579c05d3030cea3cfe757e02e524",
+      "answer": "5 מעריכים"
+    },
+    {
+      "sha256": "0948012a73e3aff2d80be920900be1feb31fe2a446831d65544f8d896b4ee3ee",
+      "answer": "2 הוא ההפרש"
+    },
+    {
+      "sha256": "a3eab49b1888b8041f681f8df91356ddd904dc98e059b4ff855dc92fa31cd384",
+      "answer": "25 מעלות בריבוע"
+    },
+    {
+      "sha256": "5b17fd542aa2b4092284c2d676086c1d33de4f1102e28afee63d9f5d5efccaf4",
+      "answer": "-2 הוא ערך המנה"
+    },
+    {
+      "sha256": "5324aa6a5ef40745100081f429d8406f6639f592f74d01e30b3330dd9980cbe3",
+      "answer": "3 מעריכים"
+    }
+  ],
+  "scientific-notation-powers-ten": [
+    {
+      "sha256": "2c9d0cc96e2f7d091553e12478de1ed9139f285bb2c8ddbfd7fd343c2580a618",
+      "answer": "4 הוא המעריך"
+    },
+    {
+      "sha256": "9d4819bf2ba026b51119eef422581a8bc9506ad74f3aed6621f09b2684b0d182",
+      "answer": "-4 הוא המעריך"
+    },
+    {
+      "sha256": "95193c6f55a1c3b75fc1be59ed5aac1ea7f30850a0642d86f5aa50da9f1b8a45",
+      "answer": "306000 הודעות"
+    },
+    {
+      "sha256": "e1f30aa7749267c0b421281a686cf8c476b0063a6099ec9d18263589ffa6b084",
+      "answer": "4 הוא המעריך החדש"
+    },
+    {
+      "sha256": "c75f084f5eb15cd47fd5bcbd441f0aa081a2682081b25d779b91044f5f4f9887",
+      "answer": "5 אפסים"
+    },
+    {
+      "sha256": "c6964ac5ff1e770be2ee0bc0ea40aed85e7fa97ea829268706ffb95bc466ef4c",
+      "answer": "1000 פעמים"
+    },
+    {
+      "sha256": "e1ed1c029ab4285ba24020f26503da99f3824160586d5e3dacfea36f337c6d76",
+      "answer": "2 הוא המעריך"
+    },
+    {
+      "sha256": "18b0ffc3fbd0f38747e05880432c4b5b6393cc4b9b0fd7dcf22fbf461395a2ca",
+      "answer": "-1 הוא המעריך"
+    },
+    {
+      "sha256": "104b4222b4e40a38e73942569370a30cdefa714d34e987663578dde9efc5857d",
+      "answer": "2 היא ספרת המאיות"
+    },
+    {
+      "sha256": "bea63e87c95f911887856126c34a87c8c791abb8e5443819edbe56c5c83238e5",
+      "answer": "3 הוא המעריך בקילומטרים"
+    },
+    {
+      "sha256": "b571cc3e4749e5b1ab49323fddc1c91cf17b212ea0b9c20b9cf8cf7975e3e1c3",
+      "answer": "9 ספרות"
+    },
+    {
+      "sha256": "ae6c20e3eb37bab7179026dc495e2729f07436915247590189d1de286c73a203",
+      "answer": "10 פעמים"
+    }
+  ],
+  "scientific-notation-multiply": [
+    {
+      "sha256": "1f2cc565e3ff55fcdf9f1d60f8a37175038e8dd0862a924409040034569e96e5",
+      "answer": "6 הוא המקדם"
+    },
+    {
+      "sha256": "3ab74d26685d103f9c8519660991f73b39f8dd7c82eb0ffcc910c754b9317c69",
+      "answer": "6 הוא המעריך"
+    },
+    {
+      "sha256": "48cba36945b291cf24c9f92adb371b6a5107cb77ef277fd6f413f0a9bf781815",
+      "answer": "24 שניות"
+    },
+    {
+      "sha256": "aee900e885134c687a5a50e409026579a89bcbf878fee63592ad9d9b634b58c5",
+      "answer": "-5 הוא המעריך"
+    },
+    {
+      "sha256": "66a48094ad0431a8f880a9f39d26da29c65ea6dcd599a1c8c683c4f602fe2ff1",
+      "answer": "10 מטרים"
+    },
+    {
+      "sha256": "c882aca7f1897f71e08a5aedfc5748d041a0a08ea2cad5e8bd1abe3220544e7c",
+      "answer": "600 אלפי בתים"
+    },
+    {
+      "sha256": "f221bc25c666898c640f88ca9f5ebf4438778e02d432e63f10fa4718f3693191",
+      "answer": "11 הוא סכום הספרות"
+    },
+    {
+      "sha256": "4a7fe2f52606d4c1cda370fe5da56b1331e7514a56af3960f00a6609cfca24e4",
+      "answer": "100 פעמים"
+    },
+    {
+      "sha256": "7bda74d1c3463abaca16243a892b7759e909b1d731b0904dcb8b8ecc92b0e03e",
+      "answer": "3 הוא המעריך החסר"
+    },
+    {
+      "sha256": "d9d0734641b4ff263b907639c011a4f49de8c4c913858c0d7620dd4c5d3b3061",
+      "answer": "-2 הוא המעריך"
+    },
+    {
+      "sha256": "923d6b9acabf87a4e18ab82435b4a0faf85a72018b3e31bc7557414f7648a791",
+      "answer": "100 פעמים"
+    },
+    {
+      "sha256": "322a1afdfdaff941a6535c0810b1b2f5e0d371752fc2ab96bee021bbd0dc57c9",
+      "answer": "8 הוא המקדם"
+    }
+  ],
+  "ean-thirteen-check-digit": [
+    {
+      "sha256": "d212f00f456517018972ac0c2fecc94230cc73d94de4681da4e552e94de10836",
+      "answer": "92 הוא הסכום"
+    },
+    {
+      "sha256": "9ca5d41e0312b82d4c7caafe07583c8a70e221000bb2da15614203b1b102084b",
+      "answer": "3 היא ספרת הביקורת"
+    },
+    {
+      "sha256": "8fd030c5f37dbee48a1d868ae400757256bcbb2cfa16b5f65e5411ca3ed58225",
+      "answer": "0 היא ספרת הביקורת"
+    },
+    {
+      "sha256": "69516d95db42f05bd517842fadd2ec9ecaf2b7a448930f92f2c476473cabbaca",
+      "answer": "12 היא התרומה"
+    },
+    {
+      "sha256": "f31e97284bc5878fd1c89b000ad6561f8143403c699aeb54d8bdb4654caa0f9a",
+      "answer": "6 היא ספרת הביקורת"
+    },
+    {
+      "sha256": "765d9c3dc002197a1d99eb12f72663297db9a4b1d1ef09ba64aa96ec3d6aea58",
+      "answer": "9 היא השארית"
+    },
+    {
+      "sha256": "37bc25430324e46d643aedaf1f7a7188118149a67249f42dde30ac1ca56eaa80",
+      "answer": "3 היא הספרה החסרה"
+    },
+    {
+      "sha256": "87cb679b5e20cc0fb51d045c5d0d478babfde238fdf3242e3d4f98745cba2349",
+      "answer": "4 היא ספרת הביקורת"
+    },
+    {
+      "sha256": "195408ba242dd050a1c638367294f5d8340ebfc0434992983efa8073093f1ffe",
+      "answer": "10 יחידות"
+    },
+    {
+      "sha256": "027bf8b290fdd305eb7669a21b6c2a7253dfa0e1389f9f7f845b022345a7651b",
+      "answer": "2 היא השארית"
+    },
+    {
+      "sha256": "8efeb424738f8dccd93e7a4619df86b99561ef8614d6ed0d8d2f42c6e50ad3db",
+      "answer": "8 היא הספרה"
+    },
+    {
+      "sha256": "650837a8f2d35d3d346f7fad5eacd1d97ab0ec5890721bb91f9712fd3611da9a",
+      "answer": "1 יחידה"
+    }
   ]
 }
