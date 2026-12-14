@@ -1,7 +1,7 @@
 {
   "specification": "Master Completion, Growth Intelligence & Autonomous Operations, sections 1–26",
-  "verifiedAt": "2026-12-14T13:03:13.838813+00:00",
-  "verifiedRelease": "8e2e54f592e8b59380606f77db3e37a4829a80a3",
+  "verifiedAt": "2026-12-14T15:26:19.661567+00:00",
+  "verifiedRelease": "484ea108154fd444562f0e27a399d42291688aaf",
   "worksheetsAutomation": "Automation_e58f29f628588191a7618304ed85e1d5",
   "growthAutomation": "Automation_129a876ce01081918ed3114a92204970",
   "terms": "Coverage pairs without age-matched primary evidence are tracked separately. Public URLs, distinct worked prompts, explanation sections, computer capabilities and provider index membership are different measurements.",
@@ -12,12 +12,12 @@
       "target": "Both active branches, PR 84 and subsequent approved PRs",
       "verifiedProductionCount": null,
       "remaining": "Future independent authoring may create new pending changes",
-      "qualityVerification": "Both branch tips matched the recovered production release. The previous rollback remains available.",
+      "qualityVerification": "Verified the merged product release and the shared branch history. Preserve independent releases and rollback.",
       "dependencies": "GitHub and Render deployment receipts",
       "status": "verified_release",
-      "productionEvidence": "content/completion/dec14-growth-recovery.json",
+      "productionEvidence": "content/completion/pair-lab-live.json",
       "nextAction": "Review ancestry, preserve publisher changes and merge tested work.",
-      "lastCheckedAt": "2026-12-14T13:03:13.838813+00:00"
+      "lastCheckedAt": "2026-12-14T15:26:19.661567+00:00"
     },
     {
       "section": "2",
@@ -150,13 +150,13 @@
       "requirement": "Educational library",
       "target": "See numerical targets",
       "verifiedProductionCount": null,
-      "remaining": "46,423 worked exercises remain against the 50,000 target.",
-      "qualityVerification": "49 lessons each have 12 additional worked tasks on the public page and in the protected PDF. All 392 pages passed the watermark and QR checks. The matching first-page previews, account restrictions and answer text passed.",
+      "remaining": "46,399 worked exercises remain against the 50,000 target.",
+      "qualityVerification": "Two pairing activities added 24 distinct worked exercises to two existing lessons. Both protected PDFs matched the questions, answers and explanations. All 16 pages passed watermark and QR checks.",
       "dependencies": "Curriculum, sources and editorial proof",
       "status": "in_progress",
-      "productionEvidence": "content/completion/dec14-growth-recovery.json",
+      "productionEvidence": "content/completion/pair-lab-live.json",
       "nextAction": "Continue adding original practice to existing lessons with a documented learning gap. Check each numerical result independently and verify the signed print output.",
-      "lastCheckedAt": "2026-12-14T13:03:13.838813+00:00",
+      "lastCheckedAt": "2026-12-14T15:26:19.661567+00:00",
       "clockReadingEvidence": "content/completion/clock-reading-live.json",
       "lengthExplorerEvidence": "content/completion/length-explorer-live.json",
       "massVolumeLabEvidence": "content/completion/mass-volume-lab-live.json",
@@ -343,12 +343,12 @@
       "target": 14,
       "verifiedProductionCount": 14,
       "remaining": "Provider read and index evidence and reliable lastmod timestamps for versioned static resources remain open.",
-      "qualityVerification": "The 14 content sitemaps and the additional language map passed schema checks. 77 recently published pages still need modification dates. Verify after rollout.",
+      "qualityVerification": "All 14 content maps and the languages file passed. The 77 missing dates were resolved on the prior release. Both revised lessons and both parent hubs have 14 December dates. Indexing needs provider evidence.",
       "dependencies": "Root index and both provider properties",
       "status": "in_progress",
-      "productionEvidence": "content/completion/dec14-growth-recovery.json",
+      "productionEvidence": "content/completion/pair-lab-live.json",
       "nextAction": "Attach verified modification metadata to changed static lessons and confirm provider read evidence when authorized.",
-      "lastCheckedAt": "2026-12-14T13:03:13.838813+00:00",
+      "lastCheckedAt": "2026-12-14T15:26:19.661567+00:00",
       "indexingHistoryEvidence": "content/completion/decimal-grids-live.json",
       "indexingHistoryVerification": "Stored Google snapshots separate indexed, inspected and unchecked URLs. Verified missing dates, empty history, stale totals, zero and unknown counts on an isolated database. Live privileged verification remains pending.",
       "inspectionSectionsEvidence": "content/completion/place-value-live.json",
@@ -594,14 +594,14 @@
     },
     "healthyNewsSources": {
       "target": 100,
-      "verifiedProductionCount": 103,
+      "verifiedProductionCount": 102,
       "remaining": 0,
-      "qualityVerification": "Production acceptance counts for the verified release. Sitemap counts and unreviewed publications are excluded from acceptance.",
+      "qualityVerification": "Current runtime health count. Publication requires independent checks on each source.",
       "dependencies": "Verified educational resources",
       "status": "complete",
-      "productionEvidence": "content/completion/dec14-growth-recovery.json",
+      "productionEvidence": "content/completion/pair-lab-live.json",
       "nextAction": "Verify current production and complete remaining educational scope",
-      "lastCheckedAt": "2026-12-14T13:03:13.838813+00:00"
+      "lastCheckedAt": "2026-12-14T15:26:19.661567+00:00"
     },
     "publicPagesExcludingNews": {
       "target": 9600,
@@ -638,14 +638,14 @@
     },
     "workedExercises": {
       "target": 50000,
-      "verifiedProductionCount": 3577,
-      "remaining": 46423,
-      "qualityVerification": "49 lessons each have 12 additional worked tasks on the public page and in the protected PDF. All 392 pages passed the watermark and QR checks. The matching first-page previews, account restrictions and answer text passed.",
+      "verifiedProductionCount": 3601,
+      "remaining": 46399,
+      "qualityVerification": "Two pairing activities added 24 distinct worked exercises to two existing lessons. Both protected PDFs matched the questions, answers and explanations. All 16 pages passed watermark and QR checks.",
       "dependencies": "Verified educational resources",
       "status": "in_progress",
-      "productionEvidence": "content/completion/dec14-growth-recovery.json",
+      "productionEvidence": "content/completion/pair-lab-live.json",
       "nextAction": "Verify current production and complete remaining educational scope",
-      "lastCheckedAt": "2026-12-14T13:03:13.838813+00:00"
+      "lastCheckedAt": "2026-12-14T15:26:19.661567+00:00"
     },
     "detailedExplanations": {
       "target": 1000,
@@ -670,7 +670,7 @@
       "lastCheckedAt": "2026-12-13T11:43:04.744Z"
     }
   },
-  "deployment": "dep-dcfu78vb9u1s73d03krg",
+  "deployment": "dep-dcg0bumk1f9s73bhtjgg",
   "automationReceipts": [
     {
       "id": "Automation_e58f29f628588191a7618304ed85e1d5",
@@ -2877,6 +2877,21 @@
       "/en/stock-market-for-kids/charts",
       "/ru/stock-market-for-kids/charts"
     ],
-    "nextAction": "Check the 77 missing dates and two news articles in PR 532 after production rollout. Carry all changed URLs through the existing inspection queue. Earlier pending entries are historical snapshots. Provider access, worksheet quality and independent print acceptance remain separate."
+    "nextAction": "The missing dates were reconciled on d286b2e. Keep the two held news sources separate from public URLs. Continue provider checks for the 137 recovered paths and the two pairing lessons."
+  },
+  "pairLabVerification": {
+    "verifiedAt": "2026-12-14T15:26:19.661567+00:00",
+    "release": "484ea108154fd444562f0e27a399d42291688aaf",
+    "report": "docs/KitaAlef-PAIR-LAB-2026-12-14.md",
+    "evidence": "content/completion/pair-lab-live.json",
+    "creditedExercises": 24,
+    "creditedNewPages": 0,
+    "remainingExercises": 46399,
+    "pendingInspection": [
+      "/learn/even-odd-pairs",
+      "/learn/odd-plus-odd-makes-even",
+      "/parents/kita-alef",
+      "/parents/kita-bet"
+    ]
   }
 }

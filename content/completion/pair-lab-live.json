@@ -1,0 +1,176 @@
+{
+  "verifiedAt": "2026-12-14T15:26:19.661567+00:00",
+  "release": "484ea108154fd444562f0e27a399d42291688aaf",
+  "deployment": "dep-dcg0bumk1f9s73bhtjgg",
+  "previous": "fc39cdf88b83aad996bdf7d72e5c62f6368267c5",
+  "change": "https://github.com/oraskdev/eshkol/pull/535",
+  "ci": "https://github.com/oraskdev/eshkol/actions/runs/49314283417/job/151739913748",
+  "review": "Two pairing activities added 24 distinct worked exercises to two existing lessons. Both protected PDFs matched the questions, answers and explanations. All 16 pages passed watermark and QR checks.",
+  "inventory": {
+    "checked": "2026-12-14T15:25:02.719450+00:00",
+    "release": "484ea108154fd444562f0e27a399d42291688aaf",
+    "distinct": 11149,
+    "files": {
+      "https://kitaalef.com/sitemaps/site.xml": 27,
+      "https://kitaalef.com/sitemaps/learning.xml": 2034,
+      "https://kitaalef.com/sitemaps/worksheets.xml": 5788,
+      "https://kitaalef.com/sitemaps/kindergarten.xml": 402,
+      "https://kitaalef.com/sitemaps/teachers.xml": 7,
+      "https://kitaalef.com/sitemaps/parents.xml": 9,
+      "https://kitaalef.com/sitemaps/students.xml": 1,
+      "https://kitaalef.com/sitemaps/exams.xml": 2,
+      "https://kitaalef.com/sitemaps/games.xml": 33,
+      "https://kitaalef.com/sitemaps/tools.xml": 272,
+      "https://kitaalef.com/sitemaps/calendar.xml": 301,
+      "https://kitaalef.com/sitemaps/magazine.xml": 2257,
+      "https://kitaalef.com/sitemaps/news.xml": 4,
+      "https://kitaalef.com/sitemaps/recent-news.xml": 1,
+      "https://kitaalef.com/sitemaps/languages.xml": 12
+    }
+  },
+  "homepage": [
+    "2,033 שיעורים מוסברים",
+    "5,684 דפי עבודה עם תשובות",
+    "2,257 מדריכים במגזין",
+    "400 דפי צביעה",
+    "32 משחקי למידה"
+  ],
+  "accepted": {
+    "guides": 2246,
+    "lessons": 2033,
+    "worksheets": 5684,
+    "workedExercises": 3601,
+    "detailedExplanations": 1025,
+    "calendarAndInstitutionPages": 300,
+    "games": 32,
+    "toolsAndGames": 302,
+    "calendarPages": 300,
+    "institutions": 56,
+    "healthyNewsSources": 102,
+    "publicPagesExcludingNews": 10584,
+    "reviewedIntents": 824,
+    "reviewedPhrases": 4739
+  },
+  "previousWorkedExercises": 3577,
+  "pages": {
+    "/learn/even-odd-pairs": {
+      "canonical": "https://kitaalef.com/learn/even-odd-pairs",
+      "status": 200,
+      "title": "לכל אחד יש בן זוג? מספרים זוגיים ואי־זוגיים · חשבון | KitaAlef",
+      "lastmod": "2026-12-14",
+      "linked": true,
+      "target": "/learn/odd-plus-odd-makes-even#pair-lab",
+      "matched": 12,
+      "activity": true
+    },
+    "/learn/odd-plus-odd-makes-even": {
+      "canonical": "https://kitaalef.com/learn/odd-plus-odd-makes-even",
+      "status": 200,
+      "title": "אי־זוגי ועוד אי־זוגי: למה התוצאה תמיד זוגית? · חשבון | KitaAlef",
+      "lastmod": "2026-12-14",
+      "linked": true,
+      "target": "/learn/even-odd-pairs#pair-lab",
+      "matched": 12,
+      "activity": true
+    },
+    "/parents/kita-alef": {
+      "canonical": "https://kitaalef.com/parents/kita-alef",
+      "status": 200,
+      "title": "כיתה א׳ – משחקים ודפי עבודה בקריאה ובחשבון | KitaAlef",
+      "lastmod": "2026-12-14",
+      "linked": true,
+      "target": "/learn/even-odd-pairs#pair-lab",
+      "matched": 0,
+      "activity": false
+    },
+    "/parents/kita-bet": {
+      "canonical": "https://kitaalef.com/parents/kita-bet",
+      "status": 200,
+      "title": "כיתה ב׳ – הבנת הנקרא, חשבון עד 100 ודפי עבודה | KitaAlef",
+      "lastmod": "2026-12-14",
+      "linked": true,
+      "target": "/learn/odd-plus-odd-makes-even#pair-lab",
+      "matched": 0,
+      "activity": false
+    }
+  },
+  "pdfChecks": [
+    {
+      "slug": "even-odd-pairs",
+      "checkedTasks": 12,
+      "pages": 8,
+      "qrMatched": 8,
+      "watermarks": 8,
+      "originalHash": "1fd8cd2a1e7a69d90516090fed51109b7c640a2574c2d4d5fcf329859c2f7895",
+      "previewHash": "fb64e3abe88b9d46d5e6189403b9c2fb0d65158a66c0d145267a5f26763792ef",
+      "firstPageMeanDiff": 0.633,
+      "owner": 200,
+      "guest": 401,
+      "other": 403
+    },
+    {
+      "slug": "odd-plus-odd-makes-even",
+      "checkedTasks": 12,
+      "pages": 8,
+      "qrMatched": 8,
+      "watermarks": 8,
+      "originalHash": "191c229f4d54495883505ba95a7468abc6f09a857b4d747daccb7af02f2d00cc",
+      "previewHash": "b18251ca575889edfd5d7d172956ce79c81c9d4fad87076ad18395b1880c3a7d",
+      "firstPageMeanDiff": 1.21,
+      "owner": 200,
+      "guest": 401,
+      "other": 403
+    }
+  ],
+  "trialWidths": [
+    320,
+    390,
+    430,
+    768,
+    1440
+  ],
+  "installed": [
+    {
+      "name": "even-odd-pairs",
+      "url": "https://kitaalef.com/learn/even-odd-pairs#pair-lab",
+      "width": 420,
+      "standalone": true
+    },
+    {
+      "name": "odd-plus-odd-makes-even",
+      "url": "https://kitaalef.com/learn/odd-plus-odd-makes-even#pair-lab",
+      "width": 420,
+      "standalone": true
+    }
+  ],
+  "guestAccess": {
+    "/admin/growth": 307,
+    "/admin/analytics/search": 307,
+    "/admin/visitors": 307,
+    "/admin/growth/export": 307
+  },
+  "news": {
+    "checked": "2026-12-14T17:25:10.189809+02:00",
+    "uniqueRss": 4,
+    "uniqueRecent": 1,
+    "includedInNewsMap": 4,
+    "visibleDates": {
+      "2026-12-13": 1,
+      "2026-12-11": 1,
+      "2026-12-04": 1,
+      "2026-12-03": 1
+    },
+    "todayInFeed": 0
+  },
+  "worksheets": {
+    "policy": "age-matched-source-v1",
+    "eligiblePairCount": 637,
+    "total": 2548,
+    "passed": 1268,
+    "below": 1280,
+    "empty": 351,
+    "allLevelUnionsChecked": 637,
+    "allLevelUnionsAtMinimum": 341
+  },
+  "search": "139 paths rechecked. No URL-specific Google or Bing indexing outcome confirmed. Continue the existing inspection queue."
+}
