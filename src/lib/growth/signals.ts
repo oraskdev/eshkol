@@ -1,9 +1,7 @@
 export const publicSignals = ["preview-open","preview-error","installed","entry","navigation","engaged-seconds"] as const;
 export function trafficChannel(referrer:string|null, medium="", source="") {
   const m=medium.toLowerCase(), src=source.toLowerCase();
-  // Only explicit campaign media take precedence over search and social referrers.
-  // Do not collect or persist click IDs to classify a visit.
-  if (/^(cpc|ppc|cpm|cpv|display|paid(?:[-_]?(?:social|search|video|display|shopping))?)$/.test(m)) return "paid";
+  if (/^(cpc|ppc|paid|paid_social|paidsocial|display)$/.test(m)) return "paid";
   if (/^(e-?mail|newsletter)$/.test(m) || /^(e-?mail|newsletter)$/.test(src)) return "email";
   // Shared links rarely carry a referrer (apps, WhatsApp), so a tagged source decides the channel.
   if (/^(whatsapp|telegram|sms|messenger)$/.test(src)) return "messaging";

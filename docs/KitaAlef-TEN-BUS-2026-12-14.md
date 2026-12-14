@@ -40,8 +40,8 @@ The production runner logged sitemap submission at 06:30 UTC. This cannot establ
 
 Follow [the standing SEO rules](../AGENTS.md). All eight family landing pages in the browser check returned 404 on the live release and 200 with matching canonical URLs in the build. Do not send traffic to those destinations before verification. The discovery check failed against the old production counters and passed on the new local build. Re-run it with all affected paths after deployment and check the new PDF versions again. Save Google and Bing submission receipts and verify indexed coverage separately. Both existing automations now retain unresolved checks without duplicating jobs.
 
-Tagged adult outreach must use non-personal campaign labels. The paid-traffic change recognizes explicit paid search and social media tags before referrers. Ad storage, ad user data and personalization remain denied. No purchases, new pixels, ad network or child targeting. The app terms currently promise an ad-free app.
+## Remaining content to verify
 
-## Release branch checks
+The pending family pages cover family daycare, private preschool, the three preschool cohorts and grades 1, 2 and 3. The release check tests all eight, both updated lessons and the new game. The homepage check distinguishes new catalog entries from deeper practice on existing pages.
 
-TypeScript and 1,444 tests passed with the new attribution test. A first repeat of the suite hit the local storage reserve during isolated image tests. Removing the disposable local build output restored space. The reserve and spending gates stayed intact. All 11 requested HTML pages passed the discovery check, including eight family destinations. The eight tagged variants kept clean canonicals and all three advertising permissions denied by default. The read-only Search Console site list succeeded but returned no matching KitaAlef property for the supplied reporting identity.
+The check deliberately guards indexable pages and keeps the supporting API private to search engines. After the serving release changes, reconcile server-rendered public HTML against the catalog before resubmitting sitemaps through the existing runner. Check the date and source behind every held news item. Avoid duplicate stories, date changes to simulate freshness and automatic promotion of held drafts.
