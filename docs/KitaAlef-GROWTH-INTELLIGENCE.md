@@ -1,5 +1,7 @@
 # KitaAlef Growth Intelligence — implementation and acceptance
 
+[Middle school mathematics and private practice progress](KitaAlef-PRACTICE-PROGRESS-2026-12-14.md) adds 48 worked problems and lets students mark attempts in memory and jump to an unmarked question. Both changes await deployment.
+
 [Bing traffic coverage and Grade 1–2 practice](KitaAlef-BING-PRIMARY-2026-12-14.md) adds 48 worked problems and reports click-through rates and the number of usable Bing observations. Both changes await deployment.
 
 [Daily GA4 view differences and Grade 3–4 practice](KitaAlef-PAIRED-PRACTICE-2026-12-13.md) adds 48 worked problems and shows the largest daily discrepancies between GA4 and consented public views. Both changes await deployment.
