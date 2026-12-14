@@ -49,3 +49,31 @@ it("distinguishes an empty response from a failed request and avoids calls witho
     traffic: { status: "available", rows: [] }, crawl: { status: "unavailable", rows: [] },
   });
 });
+
+it("weights CTR by impressions, deduplicates replays and separates incomplete dates", async () => {
+  const { bingTrafficSummary } = await import("../src/lib/growth/bing");
+  const measured = { Date: "2026-12-01", Clicks: 0, Impressions: 80 };
+  const summary = bingTrafficSummary([
+    { Date: "2026-11-30", Clicks: 100, Impressions: 200 },
+    measured, { ...measured },
+    { Date: "2026-12-02", Clicks: 5, Impressions: 20 },
+    { Date: "2026-12-03", Impressions: 200 },
+    { Date: "2026-12-04", Clicks: 50, Impressions: 90 },
+  ], "2026-12-01", "2026-12-03");
+  expect(summary).toMatchObject({ paired: 2, incomplete: 1, conflicts: 0,
+    totals: { clicks: 5, impressions: 100, ctr: 0.05 } });
+  expect(summary.observations.map(r => r.Date)).toEqual(["2026-12-03","2026-12-02","2026-12-01"]);
+});
+
+it("never guesses conflicting dates or displays unavailable rates as zero", async () => {
+  const { bingTrafficSummary } = await import("../src/lib/growth/bing");
+  const day = "2026-12-01";
+  const row = { Date: day, Clicks: 0, Impressions: 0 };
+  expect(bingTrafficSummary([row], day, day).totals).toEqual({clicks:0, impressions:0, ctr:null});
+  expect(bingTrafficSummary([{...row, Impressions:10}], day, day).totals?.ctr).toBe(0);
+  expect(bingTrafficSummary([], day, day).totals).toBeNull();
+  expect(bingTrafficSummary([row,{...row,Clicks:1},row], day, day))
+    .toMatchObject({conflicts:1, observations:[], paired:0, totals:null});
+  expect(bingTrafficSummary([{Date:day, Clicks:2},{Date:day, Impressions:10}], day, day))
+    .toMatchObject({conflicts:1, totals:null});
+});

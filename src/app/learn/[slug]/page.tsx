@@ -239,6 +239,9 @@ export default async function ResourcePage({ params }: Props) {
                 </li>
               ))}
             </ol>
+            {r.slug === "israeli-coins-make-amount" && (
+              <p><a href="https://www.boi.org.il/roles/coins/">מטבעות השקל החדש שבמחזור · בנק ישראל</a></p>
+            )}
             {"hint" in practice[0] && r.slug === "same-numerator-compare" && (
               <p><a href="https://corestandards.org/wp-content/uploads/2023/09/Math_Standards1.pdf#page=30">
                 מקור להשוואת שברים · תקני המתמטיקה בארה״ב לכיתה ד׳ (PDF, עמוד 30)

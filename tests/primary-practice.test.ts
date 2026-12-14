@@ -7,6 +7,10 @@ import { workedTaskDigest } from "../src/lib/editorial/verified-worksheet-tasks"
 import reviews from "../content/completion/primary-practice-answers.json";
 
 const checks = {
+  "count-on-from-bigger-addend": ["א׳", [3+8, 2+13, 9+4, Math.max(5,7), 16-12, 14+5, 6+6, 0+17, 11+3+1, 5-(10-8), 16+2+2, 12-4]],
+  "greater-less-signs-crocodile": ["א׳", [Math.max(9,6), Math.min(12,17), 8-5, (10+12)/2, Math.max(7+2,10), Math.min(14,4,18), Math.min(0,1), 15+1, (13+11)/2, [20,9,16].sort((x,y)=>x-y)[1], 6+6, [5,8,11,14].filter(n=>n>5&&n<14).length]],
+  "take-away-subtraction-story": ["א׳", [9-3, 12-2, 15-7, 11-6, 9+4, 8-8, 14-2, 18-5-3, 10-4+1, 16-9, 13-8, 20-9]],
+  "israeli-coins-make-amount": ["ב׳", [5+2*2+1, 8-5-2, 14/2, (10-6)/2, 3*5-(10+2*2), 1+(10-5), 4/2, 12-10, (11-5)/2, 15-(2*4+3), 3, 8-5]],
   "halve-tens-and-ones-separately": ["ג׳", [48/2, 36/2, 74/2, 62/2, 90/2, (50-2)/2, 68/2+3, 82/2-6, 27*2/2, (80-2)/2, (64+28)/2, 96/4]],
   "hundreds-regroup-as-tens": ["ג׳", [230/10, 47*10, Math.floor(506/10), (360-200)/10, Math.floor(782/10), 4*100+3*10-80, 30*10-295, 600/10-54, 398+10, 65*10+4, 2*10-7, 840/10-8*10]],
   "double-one-halve-other": ["ד׳", [5*18, 12*15, 25*2*2, 14*9/7, 6*35, 8*15-4*15, 16*5/20, 24*7/14, 13*6, 18*12+9*24, 32/4, 28*5]],
@@ -24,7 +28,7 @@ for (const slug of Object.keys(checks) as (keyof typeof checks)[]) {
   it("checks grade, independently calculated quantities and full solution receipts for " + slug, () => {
     const [band, results] = checks[slug];
     expect(lessons.filter(l => l.slug === slug).map(l => l.band)).toEqual([band]);
-    expect(measurementRevisions["/learn/"+slug]).toBe("2026-12-13");
+    expect(measurementRevisions["/learn/"+slug]).toBe(["count-on-from-bigger-addend", "greater-less-signs-crocodile", "take-away-subtraction-story", "israeli-coins-make-amount"].includes(slug) ? "2026-12-14" : "2026-12-13");
     expect(practiceHeadings(slug, false).questions).not.toContain("במדידה");
     const tasks = measurementPractice(slug);
     expect(tasks).toEqual(primary[slug]);
@@ -33,10 +37,23 @@ for (const slug of Object.keys(checks) as (keyof typeof checks)[]) {
   });
 }
 
-it("keeps all 132 primary prompts, hints and solution explanations distinct", () => {
+it("keeps all 180 primary prompts, hints and solution explanations distinct", () => {
   const tasks = Object.values(primary).flat();
   for (const key of ["prompt", "hint", "why"] as const) {
-    expect(new Set(tasks.map(t => t[key].normalize("NFC"))).size).toBe(132);
+    expect(new Set(tasks.map(t => t[key].normalize("NFC"))).size).toBe(180);
     expect(tasks.every(t => t[key].length >= 20)).toBe(true);
   }
+});
+
+it("checks exact coin choices against every possible purse for the constrained tasks", () => {
+  function purses(amount: number, coins: number[]): number[][] {
+    if (amount === 0) return [[]];
+    return coins.flatMap((coin, i) => coin > amount ? [] :
+      purses(amount - coin, coins.slice(i)).map(rest => [coin, ...rest]));
+  }
+  const whole = [1, 2, 5, 10];
+  expect(purses(12, whole).filter(p => p.length === 2)).toEqual([[2, 10]]);
+  expect(purses(11, [2, 5])).toEqual([[2, 2, 2, 5]]);
+  expect(Math.min(...purses(17, whole).map(p => p.length))).toBe(3);
+  expect(purses(8, [1, 2]).filter(p => p.length === 5)).toEqual([[1, 1, 2, 2, 2]]);
 });

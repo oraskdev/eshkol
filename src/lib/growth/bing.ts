@@ -57,3 +57,36 @@ export function bingMetrics(): Promise<Result> {
   cache = { at, data };
   return data;
 }
+
+// A traffic observation is usable for CTR only if both counters were reported
+// together. Do not join partial rows or multiply a day's weight on replay.
+export function bingTrafficSummary(rows: readonly Row[], first: string, last: string) {
+  const unique = new Map<string, Row>();
+  const conflicts = new Set<string>();
+  for (const row of rows) {
+    if (row.Date < first || row.Date > last) continue;
+    const previous = unique.get(row.Date);
+    if (previous && (row.Clicks !== previous.Clicks || row.Impressions !== previous.Impressions)) {
+      conflicts.add(row.Date);
+    }
+    unique.set(row.Date, row);
+  }
+
+  const observations = [...unique.values()]
+    .filter(row => !conflicts.has(row.Date))
+    .sort((a, b) => b.Date.localeCompare(a.Date));
+  let clicks = 0, impressions = 0, paired = 0;
+  for (const row of observations) {
+    if (row.Clicks === undefined || row.Impressions === undefined) continue;
+    clicks += row.Clicks;
+    impressions += row.Impressions;
+    paired++;
+  }
+  const safe = Number.isSafeInteger(clicks) && Number.isSafeInteger(impressions);
+  return {
+    observations, paired, conflicts: conflicts.size, incomplete: observations.length - paired,
+    totals: paired && safe ? {
+      clicks, impressions, ctr: impressions > 0 ? clicks / impressions : null,
+    } : null,
+  };
+}
