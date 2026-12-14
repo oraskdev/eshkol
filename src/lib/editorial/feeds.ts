@@ -1,3 +1,4 @@
+import { publicationVariants } from "./news-editions";
 import { LOCALES, localePath, TRANSLATED_PATHS } from "@/lib/i18n/config";
 import { measurementRevisions } from "@/lib/learning/measurement-revisions";
 import { prisma } from "@/lib/db";
@@ -71,6 +72,8 @@ export function sitemapGroup(path: string) {
 // Even a full shard of our bounded, ASCII canonical slugs stays below 50 MiB.
 export const sitemapPageSize = 50000;
 const recentLimit = 1000;
+// Keep every news story and its language variants in the same shard.
+const shardSize = (map:string) => map === "news" ? Math.floor(sitemapPageSize/LOCALES.length) : sitemapPageSize;
 function publicGroups() {
   const grouped = new Map<string, string[]>();
   for (const path of allPublicPaths()) {
@@ -86,7 +89,7 @@ export function sitemapFiles(counts: Record<string, number>) {
     const pages =
       name === "recent-news"
         ? 1
-        : Math.max(1, Math.ceil((counts[name] ?? 0) / sitemapPageSize));
+        : Math.max(1, Math.ceil((counts[name] ?? 0) / shardSize(name)));
     return Array.from({ length: pages }, (_, i) =>
       i ? name + "-" + (i + 1) : name,
     );
@@ -139,7 +142,7 @@ export async function mapXML(file: string, now = new Date()) {
     return new Response(null, { status: 404 });
   const map = match[1],
     page = Number(match[2] ?? 1);
-  const offset = (page - 1) * sitemapPageSize;
+  const offset = (page - 1) * shardSize(map);
   if (offset > 2147483647) return new Response(null, { status: 404 });
   const articles = ["magazine", "news", "recent-news"].includes(map);
   let content = "";
@@ -158,29 +161,29 @@ export async function mapXML(file: string, now = new Date()) {
           ? [{ publishedAt: "desc" }, { slug: "asc" }]
           : [{ slug: "asc" }],
         skip: offset,
-        take: recent ? recentLimit : sitemapPageSize,
+        take: recent ? recentLimit : shardSize(map),
         select: {
           channel: true,
           slug: true,
           title: true,
+          ...(map !== "magazine" ? {intro:true,sections:true} : {}),
           publishedAt: true,
           updatedAt: true,
         },
       });
     content = rows
+      .flatMap(r=>publicationVariants({...r, intro:r.intro ?? "", sections:r.sections ?? []}))
+      .slice(0,recent ? recentLimit : sitemapPageSize)
       .map(
         (r) =>
           "<url><loc>" +
           SITE +
-          "/" +
-          r.channel +
-          "/" +
-          xml(r.slug) +
+          xml(localePath(r.language, "/" + r.channel + "/" + r.slug)) +
           "</loc><lastmod>" +
-          r.updatedAt.toISOString() +
+          (r.revised && r.revised > r.updatedAt.toISOString().slice(0,10) ? r.revised : r.updatedAt.toISOString()) +
           "</lastmod>" +
           (recent
-            ? "<news:news><news:publication><news:name>KitaNews</news:name><news:language>he</news:language></news:publication><news:publication_date>" +
+            ? "<news:news><news:publication><news:name>KitaNews</news:name><news:language>" + r.language + "</news:language></news:publication><news:publication_date>" +
               r.publishedAt!.toISOString() +
               "</news:publication_date><news:title>" +
               xml(r.title) +

@@ -27,7 +27,10 @@ export function proxy(req: NextRequest) {
     return res;
   }
   const saved = req.cookies.get(LOCALE_COOKIE)?.value;
-  const locale = prefix ?? (isLocale(saved) && saved !== "he" ? saved : null);
+  // News has permanent, independently crawlable URLs. A saved language
+  // must never change the canonical or text of the unprefixed edition.
+  const news = pathname === "/news" || pathname.startsWith("/news/");
+  const locale = prefix ?? (!news && isLocale(saved) && saved !== "he" ? saved : null);
   const h = new Headers(req.headers);
   h.delete(LOCALE_HEADER);
   h.set(PATH_HEADER, pathname);

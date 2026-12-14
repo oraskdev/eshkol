@@ -6,7 +6,7 @@ export const generateMetadata = () =>
     publicMetadata(
       "/news",
       t("חדשות החינוך והלמידה | KitaAlef"),
-      t("חדשות החינוך והלמידה · קריאה פתוחה בעברית."),
+      t("עדכונים ממקורות ראשוניים וקישורים להתנסות בכיתה."),
     ),
   );
 export default async function Page({

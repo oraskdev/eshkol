@@ -1,5 +1,10 @@
 // UTC date of the most recent substantive learning resource edit, retained across builds.
 export const measurementRevisions: Readonly<Partial<Record<string, string>>> = {
+  "/news": "2026-12-14",
+  "/ar/news": "2026-12-14",
+  "/ru/news": "2026-12-14",
+  "/en/news": "2026-12-14",
+  "/news/editorial": "2026-12-14",
   // First published in 8e2e54f on 14 December, including the translated editions.
   "/ar/stock-market-for-kids": "2026-12-14",
   "/ar/stock-market-for-kids/charts": "2026-12-14",

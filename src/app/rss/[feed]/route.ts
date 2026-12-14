@@ -1,3 +1,5 @@
+import { localePath, type Locale } from "@/lib/i18n/config";
+import { newsCopy } from "@/lib/editorial/news-editions";
 import { prisma } from "@/lib/db";
 import { respondXML, xml } from "@/lib/editorial/feeds";
 import { SITE } from "@/lib/public-site";
@@ -7,26 +9,30 @@ export async function GET(
   { params }: { params: Promise<{ feed: string }> },
 ) {
   const { feed } = await params;
-  if (!["news.xml", "magazine.xml"].includes(feed))
+  const match = /^news(?:-(ar|ru|en))?\.xml$/.exec(feed);
+  if (!match && feed !== "magazine.xml")
     return new Response(null, { status: 404 });
-  const channel = feed.split(".")[0],
-    rows = await prisma.publication.findMany({
+  const locale = (match?.[1] ?? "he") as Locale;
+  const channel = match ? "news" : "magazine",
+    published = await prisma.publication.findMany({
       where: { channel, status: "PUBLISHED", publishedAt: { lte: new Date() } },
       orderBy: { publishedAt: "desc" },
       take: 30,
     }),
+    rows = published.flatMap(r=>{
+      const item = newsCopy(r,locale);
+      return item ? [item] : [];
+    }),
     versions = await imageVersions(rows.map((r) => r.slug));
+  const name = channel === "magazine" ? "מגזין" : {he:"חדשות",en:"Education news",ru:"Новости образования",ar:"أخبار التعليم"}[locale];
+  const archive = SITE + localePath(locale,"/"+channel);
   return respondXML(
     '<rss version="2.0" xmlns:media="http://search.yahoo.com/mrss/"><channel><title>KitaAlef · ' +
-      (channel === "news" ? "חדשות" : "מגזין") +
-      "</title><link>" +
-      SITE +
-      "/" +
-      channel +
-      "</link><language>he</language><description>פרסומים אחרונים</description>" +
+      name + "</title><link>" + archive +
+      "</link><language>" + locale + "</language><description>" + name + "</description>" +
       rows
         .map((r) => {
-          const url = SITE + "/" + channel + "/" + r.slug;
+          const url = archive + "/" + r.slug;
           return (
             "<item><guid>" +
             url +

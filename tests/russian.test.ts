@@ -69,7 +69,7 @@ it("renders Russian lessons, sheets and guide cards left to right and Arabic one
   // The lesson and worksheet pages put these attributes on their <article>.
   for (const page of ["src/app/learn/[slug]/page.tsx", "src/app/worksheets/[slug]/page.tsx"])
     expect(readFileSync(page, "utf8")).toMatch(/<article className="library resource-page" \{\.\.\.contentAttrs\(\w\.lang\)\}>/);
-  expect(readFileSync("src/components/editorial/Story.tsx", "utf8")).toContain("dir={lang ? dirOfLang(lang) : undefined}");
+  expect(readFileSync("src/components/editorial/Story.tsx", "utf8")).toContain("dir={channel===\"news\" ? dirOf(t.locale) : lang ? dirOfLang(lang) : undefined}");
 });
 
 it("keeps Russian worksheets off the Hebrew grade pages and lists them on the Russian hub", () => {

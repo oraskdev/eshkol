@@ -1,3 +1,6 @@
+import { editionsFor, newsAuthor, newsCopy } from "@/lib/editorial/news-editions";
+import { localePath, OG_LOCALE, dirOf } from "@/lib/i18n/config";
+import { NewsLanguages } from "./NewsLanguages";
 import { familyPath, familyStages } from "@/lib/learning/family-stages";
 import { PrintPreview } from "@/components/learning/PrintPreview";
 import { allWorksheets } from "@/lib/learning/worksheet-catalog";
@@ -21,12 +24,14 @@ import { storyImages } from "@/lib/editorial/images";
 import { getT, translatorFor } from "@/lib/i18n/server";
 import { dirOfLang, textLang } from "@/lib/i18n/config";
 export async function storyMeta(channel: Channel, slug: string) {
-  const row = await getPublication(channel, slug);
-  if (!row) notFound();
+  const original = await getPublication(channel, slug);
+  if (!original) notFound();
   const images = await storyImages(slug);
   const t = await getT();
-  return publicMetadata(
-    "/" + channel + "/" + slug,
+  const row = channel === "news" ? newsCopy(original,t.locale) : original;
+  if (!row) notFound();
+  const meta = publicMetadata(
+    localePath(channel === "news" ? t.locale : "he", "/" + channel + "/" + slug),
     row.title + " | KitaAlef",
     row.intro,
     {
@@ -36,6 +41,10 @@ export async function storyMeta(channel: Channel, slug: string) {
       alt: t("איור לכתבה:") + " " + row.title,
     },
   );
+  if (channel !== "news") return meta;
+  return {...meta, authors:[{name:newsAuthor,url:SITE+"/news/editorial"}],
+    openGraph:{...meta.openGraph, type:"article" as const, locale:OG_LOCALE[t.locale],
+      publishedTime:row.publishedAt!.toISOString(), modifiedTime:row.updatedAt.toISOString()}};
 }
 export async function Story({
   channel,
@@ -44,15 +53,20 @@ export async function Story({
   channel: Channel;
   slug: string;
 }) {
-  const row = await getPublication(channel, slug);
+  const original = await getPublication(channel, slug);
+  if (!original) notFound();
+  const reader = await getT();
+  const row = channel === "news" ? newsCopy(original,reader.locale) : original;
   if (!row) notFound();
+  const translated = channel === "news" && reader.locale !== "he";
+  const byline = channel === "news" ? newsAuthor : row.origin;
   // An Arabic or Russian guide keeps labels in its own language, whatever the reader's site language.
   const lang = textLang(row.title);
-  const t = lang ? translatorFor(lang) : await getT();
+  const t = channel === "news" ? reader : lang ? translatorFor(lang) : reader;
   const path = "/" + channel + "/" + slug,
     key = channel + "-" + slug,
     source = evidenceOf(row.evidence);
-  const canonical = SITE + path,
+  const canonical = SITE + localePath(translated ? t.locale : "he",path),
     images = await storyImages(slug);
   const [rating, related] = await Promise.all([
     prisma.learningItem.aggregate({
@@ -89,7 +103,7 @@ export async function Story({
       dateModified: row.updatedAt.toISOString(),
       author: {
         "@type": "Organization",
-        name: row.origin,
+        name: byline,
         url: SITE + "/news/editorial",
       },
       publisher: {
@@ -98,8 +112,9 @@ export async function Story({
         legalName: OPERATOR,
         logo: { "@type": "ImageObject", url: SITE + "/icons/icon-512.png" },
       },
-      articleSection: categoryName(row.category),
-      inLanguage: lang ?? "he",
+      articleSection: t(categoryName(row.category)),
+      inLanguage: channel==="news" ? t.locale : lang ?? "he",
+      ...(channel==="news" ? {citation:source.map(s=>s.url),url:canonical} : {}),
       mainEntityOfPage: canonical,
     },
     {
@@ -109,8 +124,8 @@ export async function Story({
         {
           "@type": "ListItem",
           position: 1,
-          name: channelName[channel],
-          item: SITE + "/" + channel,
+          name: t(channelName[channel]),
+          item: SITE + localePath(translated ? t.locale : "he","/" + channel),
         },
         { "@type": "ListItem", position: 2, name: row.title, item: canonical },
       ],
@@ -120,8 +135,8 @@ export async function Story({
     <SiteFrame>
       <article
         className={"library editorial-story " + channel + "-story"}
-        lang={lang}
-        dir={lang ? dirOfLang(lang) : undefined}
+        lang={channel==="news" ? t.locale : lang}
+        dir={channel==="news" ? dirOf(t.locale) : lang ? dirOfLang(lang) : undefined}
         data-edition={channel === "magazine" ? row.version : undefined}
       >
         <script
@@ -131,7 +146,7 @@ export async function Story({
           }}
         />
         <nav>
-          <Link href={"/" + channel}>{t(channelName[channel])}</Link>
+          <Link href={localePath(translated ? t.locale : "he","/" + channel)}>{t(channelName[channel])}</Link>
           {channel === "magazine" && (
             <>
               {" "}
@@ -142,10 +157,11 @@ export async function Story({
             </>
           )}
         </nav>
+        {channel === "news" && editionsFor(original) && <NewsLanguages path={path} locale={t.locale} />}
         <h1>{row.title}</h1>
         <p>{row.intro}</p>
         <p>
-          <Link href="/news/editorial">{row.origin}</Link> ·{" "}
+          <Link href="/news/editorial">{byline}</Link> ·{" "}
           <time dateTime={row.publishedAt!.toISOString()}>
             {publicDate(row.publishedAt!, t.locale)}
           </time>
@@ -161,7 +177,7 @@ export async function Story({
             fetchPriority="high"
           />
         </figure>
-        <PrintPreview item={key} title={row.title} lang={lang} />
+        {!translated && <PrintPreview item={key} title={row.title} lang={lang} />}
         {sectionsOf(row.sections).length > 3 && (
           <details>
             <summary>{t("תוכן המדריך")}</summary>
@@ -204,6 +220,7 @@ export async function Story({
             ))}
           </section>
         )}
+        {translated ? <p><a href={path} lang="he" dir="rtl">{original.title}</a></p> : <>
         {revisions.length > 0 && (
           <section>
             <h2>{t("היסטוריית תיקונים")}</h2>
@@ -256,6 +273,7 @@ export async function Story({
           lang={lang}
           available={["download", "print", "share", "save", "rate", "report"]}
         />
+        </>}
         <Link href={"/news/editorial#corrections"}>{t("בקשת תיקון")}</Link>
       </article>
     </SiteFrame>

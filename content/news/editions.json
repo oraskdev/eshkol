@@ -1,0 +1,462 @@
+{
+  "braude-patent-application-headline": {
+    "digest": "9a04ccaf6bb5b0323fb4b98e0cd085e44098e631bc04133dc34d099088f10eee",
+    "revised": "2026-12-14",
+    "en": {
+      "title": "A patent application or a patent grant? Reading Braude’s report",
+      "intro": "On December 13, Braude College of Engineering reported a US patent application in quantum communications. One word in the body of the story matters to anyone writing a headline. The word is “application.”",
+      "sections": [
+        {
+          "heading": "Who is reporting what?",
+          "text": "Braude credits Quantum X Labs with the development and identifies Dr. Ira Wolfson as both a lecturer in electrical and electronic engineering and a member of the company. The college also quotes the company’s chief executive from an interview with Globes. A careful summary separates the college’s account from the executive’s comments."
+        },
+        {
+          "heading": "Try the editor’s chair",
+          "text": "Which headline can you defend, “Company wins patent” or “Braude reports patent application”? The second reflects the evidence. To use the first, an editor would need an official grant covering that same invention. The report alone cannot establish a rejection either. Ask a partner to underline the words that support the headline and write down one unanswered question."
+        }
+      ]
+    },
+    "ar": {
+      "title": "طلب براءة أم براءة ممنوحة؟ كيف نقرأ خبر براوده؟",
+      "intro": "أفادت كلية براوده للهندسة في 13 ديسمبر بتقديم طلب براءة اختراع في الولايات المتحدة في مجال الاتصالات الكمومية. عند صياغة عنوان للخبر، تستحق كلمة «طلب» الواردة في المتن وقفة خاصة.",
+      "sections": [
+        {
+          "heading": "من قال ماذا؟",
+          "text": "تنسب الكلية التطوير إلى شركة Quantum X Labs وتعرّف الدكتور عيرا وولفسون بصفته محاضرا في قسم الهندسة الكهربائية والإلكترونية وله دور في الشركة أيضا. وتنقل الكلية كلاما للرئيس التنفيذي من مقابلة مع صحيفة غلوبس. عند التلخيص، ميّزوا بين ما أوردته الكلية وما قاله المسؤول في المقابلة."
+        },
+        {
+          "heading": "على مكتب التحرير",
+          "text": "أي العنوانين تؤيده الأدلة، «الشركة تحصل على براءة» أم «براوده تعلن تقديم طلب براءة»؟ العنوان الثاني هو الأدق. يحتاج المحرر لاعتماد الأول إلى وثيقة رسمية تثبت منح البراءة للاختراع نفسه. ولا يمكن استنتاج رفض الطلب من الخبر أيضا. ضعوا خطا تحت الكلمات التي تدعم اختياركم واكتبوا سؤالا بقي مفتوحا."
+        }
+      ]
+    },
+    "ru": {
+      "title": "Заявка на патент или выданный патент? Читаем сообщение колледжа Брауде",
+      "intro": "13 декабря инженерный колледж Брауде сообщил о подаче в США заявки на патент в области квантовой связи. Когда выбираешь заголовок, особенно важно одно слово из текста сообщения. Это слово «заявка».",
+      "sections": [
+        {
+          "heading": "Кто о чём сообщил?",
+          "text": "Колледж относит разработку к компании Quantum X Labs. В сообщении д-р Ира Вольфсон представлен как преподаватель кафедры электротехники и электроники и сотрудник компании. Приведены также слова руководителя компании из интервью газете Globes. В пересказе стоит указать, чьи именно слова мы передаём."
+        },
+        {
+          "heading": "Попробуйте себя в роли редактора",
+          "text": "Какой заголовок подтверждён источником, «Компания получила патент» или «Колледж Брауде сообщил о подаче заявки»? Второй точнее. Для первого нужна официальная запись о выдаче патента именно на это изобретение. Об отказе источник тоже не сообщает. Подчеркните слова в пользу выбранного заголовка и запишите вопрос, оставшийся без ответа."
+        }
+      ]
+    }
+  },
+  "braude-ai-exponential-growth-class": {
+    "digest": "3774eb6a216c128162ba1172868528125073f2e62a43fd6eb7aebfc3dbfff68f",
+    "revised": "2026-12-14",
+    "en": {
+      "title": "How fast is exponential growth? A classroom test after a Braude interview",
+      "intro": "On December 8, Braude reported on software engineering lecturer Tomer Gal’s interview with i24NEWS. Writing after the interview, Gal asked whether even exponential growth was fast enough for AI.",
+      "sections": [
+        {
+          "heading": "Choose a measure first",
+          "text": "Braude’s account links AI development to data centres and computing infrastructure. The number of computers and the time someone waits for an answer could move in opposite directions. Which one would you plot? You would need real measurements at regular intervals to test a claim about either one."
+        },
+        {
+          "heading": "Two piles of cards",
+          "text": "Start with two cards in each pile. Add two to the first and double the second at each turn. Both reach four on the first turn. Pause and predict two more turns. The first pile goes to six and eight. The second goes to eight and sixteen. In one pile the addition stays constant, in the other the ratio does. These are classroom numbers."
+        }
+      ]
+    },
+    "ar": {
+      "title": "ما سرعة النمو الأُسّي؟ تجربة صفية بعد مقابلة مع محاضر من براوده",
+      "intro": "نشرت براوده في 8 ديسمبر تقريرا عن مقابلة أجرتها قناة i24NEWS مع تومر غال، المحاضر في هندسة البرمجيات. وبعد المقابلة تساءل غال عما إذا كان حتى النمو الأُسّي سريعا بما يكفي للذكاء الاصطناعي.",
+      "sections": [
+        {
+          "heading": "ماذا نقيس؟",
+          "text": "يربط تقرير الكلية تطور الذكاء الاصطناعي بمراكز البيانات والبنية الحاسوبية. قد يزداد عدد الحواسيب فيما يقصر وقت انتظار الإجابة. أيهما نرسم على المخطط؟ لاختبار سرعة التغير نحتاج إلى قياسات حقيقية تفصل بينها فترات زمنية متساوية."
+        },
+        {
+          "heading": "مجموعتان من البطاقات",
+          "text": "ابدؤوا ببطاقتين في كل مجموعة. أضيفوا بطاقتين إلى الأولى وضاعفوا عدد الثانية في كل جولة. بعد الجولة الأولى في كل منهما أربع بطاقات. توقعوا نتيجة جولتين أخريين. في الأولى نحصل على ست ثم ثماني بطاقات، وفي الثانية على ثمان ثم ست عشرة. في الأولى تثبت الزيادة وفي الثانية تثبت النسبة. هذه أعداد للتوضيح فقط."
+        }
+      ]
+    },
+    "ru": {
+      "title": "Что такое экспоненциальный рост? Опыт с карточками после интервью в Брауде",
+      "intro": "8 декабря колледж Брауде рассказал об интервью преподавателя программной инженерии Томера Галя каналу i24NEWS. После беседы Галь задался вопросом, достаточно ли для ИИ даже экспоненциального роста.",
+      "sections": [
+        {
+          "heading": "Что будем измерять?",
+          "text": "В сообщении Брауде речь идёт о центрах обработки данных и вычислительной инфраструктуре. Число компьютеров может расти, а время ожидания ответа сокращаться. Какую величину вы нанесли бы на график? Для проверки предположения нужны реальные наблюдения через равные промежутки времени."
+        },
+        {
+          "heading": "Две стопки карточек",
+          "text": "Положите в каждую стопку по две карточки. В первую каждый раз добавляйте две, а вторую удваивайте. После первого хода в каждой по четыре. Попробуйте предсказать ещё два хода. В первой будет шесть и восемь, во второй восемь и шестнадцать. В первом случае сохраняется прибавка, во втором отношение. Числа придуманы для урока."
+        }
+      ]
+    }
+  },
+  "boise-baja-team-clock": {
+    "digest": "4d0a7727e05dc5d156e5fc02868ae620df86d4c1323e6805ae158853cec9911f",
+    "revised": "2026-12-14",
+    "en": {
+      "title": "Four hours off road with Boise State’s student engineers",
+      "intro": "Boise State University’s December 11 account of its engineering club follows students building an off-road buggy for Baja SAE. Time spent standing still can change the outcome of the race.",
+      "sections": [
+        {
+          "heading": "The clock keeps running",
+          "text": "The Washington competition described by the university ends with a four-hour endurance race over mud, rocks and ditches. When a vehicle breaks down, the team takes it off the course for repairs before rejoining. A slow lap might tell you more about the repair stop than about driving speed."
+        },
+        {
+          "heading": "Try two stopwatches",
+          "text": "Imagine one team driving for 45 minutes and stopping for 15. Another drives for 50 and stops for five. Draw a bar for each team and shade the stops. On the same route, team two finishes in 55 minutes, five minutes earlier despite spending longer driving. What else would you need to calculate speed in kilometres per hour?"
+        }
+      ]
+    },
+    "ar": {
+      "title": "أربع ساعات على طريق وعرة مع طلاب الهندسة في بويزي",
+      "intro": "عرضت جامعة بويزي ستيت في 11 ديسمبر تجربة نادي الهندسة الذي يبني مركبة للطرق الوعرة للمشاركة في مسابقة باها. حتى الوقت الذي تقف فيه المركبة قد يغيّر نتيجة السباق.",
+      "sections": [
+        {
+          "heading": "الساعة تواصل العد",
+          "text": "تختتم المسابقة التي وصفتها الجامعة في ولاية واشنطن بسباق تحمّل لأربع ساعات عبر الوحل والصخور والحفر. عند حدوث عطل يخرج الفريق المركبة من المسار لإصلاحها ثم يعود. وقد تفسر مدة الإصلاح بطء إكمال إحدى اللفات أكثر مما تفسره سرعة القيادة."
+        },
+        {
+          "heading": "جرّبوا ساعتين للتوقيت",
+          "text": "تخيلوا أن فريقا قاد 45 دقيقة وتوقف 15 دقيقة، وأن الآخر قاد 50 دقيقة وتوقف خمسا. ارسموا شريطا لكل فريق ولوّنوا فترات التوقف. ينهي الثاني المسافة ذاتها في 55 دقيقة، قبل الأول بخمس دقائق رغم أن قيادته استغرقت وقتا أطول. ما المعلومة الناقصة لحساب السرعة بالكيلومترات في الساعة؟"
+        }
+      ]
+    },
+    "ru": {
+      "title": "Четыре часа на бездорожье со студентами инженерного клуба в Бойсе",
+      "intro": "11 декабря Университет штата в Бойсе рассказал, как студенты строят вездеход для соревнований Baja SAE. На результат гонки влияет даже время, которое машина проводит без движения.",
+      "sections": [
+        {
+          "heading": "Часы продолжают идти",
+          "text": "В описанном университетом состязании в штате Вашингтон участники завершают программу четырёхчасовой гонкой на выносливость. На пути встречаются грязь, камни и канавы. При поломке команда снимает машину с трассы, ремонтирует её и возвращается в гонку. Долгий круг может объясняться временем ремонта."
+        },
+        {
+          "heading": "Задача с двумя секундомерами",
+          "text": "Одна команда ехала 45 минут и стояла 15. Другая ехала 50 минут и стояла пять. Нарисуйте две полоски и закрасьте остановки. Один и тот же путь вторая команда завершит за 55 минут, на пять минут раньше первой, хотя ехала дольше. Что ещё надо знать для расчёта скорости в километрах в час?"
+        }
+      ]
+    }
+  },
+  "ecu-score-scholarships": {
+    "digest": "afa417f7f257a8ecbc090c177bfa7d2aafc604946e61faa8d1ea918f94366afd",
+    "revised": "2026-12-14",
+    "en": {
+      "title": "A gift you can play. East Carolina turns a student composition into a booklet",
+      "intro": "On December 14, East Carolina University described this year’s thank-you gift to scholarship donors at its College of Fine Arts and Communication. Readers can open the booklet and play a piece composed in 2024.",
+      "sections": [
+        {
+          "heading": "Music on paper",
+          "text": "The booklet pairs messages with the score of student Jordan Bognacki’s “Escher’s Relativity.” The college began its student commission programme for donor gifts in 2021. A score lets another player interpret a piece without the composer in the room. Even a beginner can start with rhythm."
+        },
+        {
+          "heading": "Send a message in claps",
+          "text": "Draw eight boxes and mark a hand in boxes one, three, four and seven. Each box lasts one beat. Give your page to another pair without demonstrating it. If the four claps sound too fast, add a tempo instruction. What changed when the players read the same symbols again?"
+        }
+      ]
+    },
+    "ar": {
+      "title": "هدية يمكن عزفها. جامعة شرق كارولاينا تنشر نوتة من تأليف طالب",
+      "intro": "في 14 ديسمبر عرضت جامعة شرق كارولاينا هدية الشكر لهذا العام لممولي المنح الدراسية في كلية الفنون الجميلة والاتصال. يستطيع من يفتح الكتيب عزف مقطوعة أُلّفت عام 2024.",
+      "sections": [
+        {
+          "heading": "الموسيقى على الورق",
+          "text": "يجمع الكتيب رسائل ونوتة مقطوعة «نسبية إيشر» للطالب جوردان بوغناكي. بدأت الكلية عام 2021 برنامجا لتكليف الطلبة بإعداد هدايا للمتبرعين. تتيح النوتة لعازف آخر تقديم قراءته للمقطوعة في غياب المؤلف. حتى من لا يقرأ النوتة يستطيع أن يبدأ بالإيقاع."
+        },
+        {
+          "heading": "رسالة بالتصفيق",
+          "text": "ارسموا ثماني خانات وضعوا علامة يد في الأولى والثالثة والرابعة والسابعة. تستغرق كل خانة نبضة واحدة. أعطوا الورقة لزميلين من دون عرض الإيقاع أمامهما. إذا كانت التصفيقات الأربع سريعة فأضيفوا تعليمة تحدد السرعة. ماذا تغيّر عند قراءة الرموز نفسها ثانية؟"
+        }
+      ]
+    },
+    "ru": {
+      "title": "Подарок, который можно сыграть. В Восточной Каролине издали ноты студента",
+      "intro": "14 декабря Университет Восточной Каролины рассказал о подарке людям, поддержавшим стипендии его колледжа изящных искусств и коммуникации. Получатели могут открыть буклет и сыграть пьесу 2024 года.",
+      "sections": [
+        {
+          "heading": "Музыка на бумаге",
+          "text": "В буклет вошли пожелания и ноты пьесы студента Джордана Богнацки «Относительность Эшера». В 2021 году колледж начал заказывать студентам работы в подарок благотворителям. По нотам музыкант может по-своему исполнить пьесу в отсутствие автора. Начинающим проще всего начать с ритма."
+        },
+        {
+          "heading": "Передайте сообщение хлопками",
+          "text": "Нарисуйте восемь клеток и отметьте ладошкой первую, третью, четвёртую и седьмую. Каждая клетка длится одну долю. Передайте лист другой паре без показа. Если четыре хлопка прозвучали слишком быстро, добавьте указание темпа. Что изменилось при повторном чтении тех же знаков?"
+        }
+      ]
+    }
+  },
+  "uwf-fisheries-robot-hand": {
+    "digest": "3a65514971c5e2e9fbd70bd796c2878d381b6973ba552250aa9d43e3e3cfb43b",
+    "revised": "2026-12-14",
+    "en": {
+      "title": "How firmly should a robot grip? A new fisheries study in Florida",
+      "intro": "The University of West Florida reported a $150,443 National Science Foundation grant on December 10. The project will explore how robotic grippers could handle different marine species in fisheries.",
+      "sections": [
+        {
+          "heading": "A hand with several settings",
+          "text": "The team will investigate grippers that switch quickly between a few levels of stiffness. The challenge is holding objects of different sizes, shapes and textures without damaging them. The project runs through August 2028 and includes undergraduate research opportunities. The grant funds a test. Results in working fisheries are still unknown."
+        },
+        {
+          "heading": "Design a classroom test",
+          "text": "Use the same plastic tongs to move a paper ball and a soft sponge between bowls. Try five transfers per object. Record drops and changes in shape separately. Does a squashed sponge count as a successful transfer? Agree on two success criteria before testing and explain what else you would measure before drawing conclusions about another material."
+        }
+      ]
+    },
+    "ar": {
+      "title": "كيف يضبط الروبوت قوة قبضته؟ دراسة جديدة في فلوريدا",
+      "intro": "أعلنت جامعة غرب فلوريدا في 10 ديسمبر حصول مشروع على منحة قدرها 150,443 دولارا من المؤسسة الوطنية الأمريكية للعلوم. سيبحث المشروع استخدام مقابض روبوتية للتعامل مع أنواع بحرية مختلفة في قطاع الصيد.",
+      "sections": [
+        {
+          "heading": "يد بدرجات صلابة متعددة",
+          "text": "سيختبر الفريق مقابض تنتقل بسرعة بين عدد محدود من درجات الصلابة. والتحدي هو الإمساك بأجسام تختلف حجما وشكلا وملمسا من دون إتلافها. يمتد المشروع حتى أغسطس 2028 ويتيح فرصا بحثية لطلبة البكالوريوس. تموّل المنحة الاختبار وما زالت النتائج الميدانية غير معروفة."
+        },
+        {
+          "heading": "صمّموا تجربة في الصف",
+          "text": "انقلوا كرة ورقية وإسفنجة طرية بين وعاءين بالملقط البلاستيكي نفسه. كرروا النقل خمس مرات لكل جسم وسجّلوا السقوط وتغيّر الشكل كلّا على حدة. هل نعد نقل إسفنجة انضغطت نجاحا؟ اتفقوا مسبقا على شرطين للنجاح واذكروا ما يلزم قياسه قبل تعميم النتيجة على مادة أخرى."
+        }
+      ]
+    },
+    "ru": {
+      "title": "Как сильно сжимать захват? Во Флориде исследуют роботов для рыбной отрасли",
+      "intro": "10 декабря Университет Западной Флориды сообщил о гранте Национального научного фонда США в размере 150 443 долларов. Учёные изучат, как роботизированные захваты могут работать с разными видами морских животных.",
+      "sections": [
+        {
+          "heading": "Рука с несколькими режимами",
+          "text": "Команда исследует захваты, которые быстро переключаются между несколькими уровнями жёсткости. Задача состоит в том, чтобы удерживать предметы разной формы, размера и фактуры без повреждений. Проект продлится до августа 2028 года. В нём смогут участвовать студенты бакалавриата. Результаты испытаний на практике ещё неизвестны."
+        },
+        {
+          "heading": "Спланируйте опыт в классе",
+          "text": "Одними пластиковыми щипцами перенесите из миски в миску бумажный шарик и мягкую губку. Для каждого предмета сделайте пять попыток. Отмечайте отдельно падения и изменения формы. Считать ли успехом перенос смятой губки? Заранее выберите два критерия успеха и объясните, что ещё придётся проверить для другого материала."
+        }
+      ]
+    }
+  },
+  "rise-research-school-day": {
+    "digest": "3a992ca0c122bb414d2b4fc93ea1e3d674234c2d4f6bc911f9cce2aae8ecca76",
+    "revised": "2026-12-14",
+    "en": {
+      "title": "From a question to a finding in eight units. RISE brings research into class",
+      "intro": "On December 10, Society for Science presented a course that helps teachers fit student research into the school day. That gives pupils with responsibilities after school a chance to take part.",
+      "sections": [
+        {
+          "heading": "Starting without an answer",
+          "text": "The RISE course provides guides for teachers and activities that students can work through independently. Students choose a question or a problem, investigate what is already known and decide how to test an idea or try a prototype. By the end of eight units, they have analysed their results and practised explaining their findings."
+        },
+        {
+          "heading": "A question for one lesson",
+          "text": "Fold one sheet of paper like a fan and leave an identical one flat. Rest each in turn across two books the same distance apart. Add coins to the middle one at a time. When does the paper touch the desk? Repeat three times. Present all the measurements with your claim, including any surprise."
+        }
+      ]
+    },
+    "ar": {
+      "title": "من سؤال إلى نتيجة في ثماني وحدات. برنامج RISE يدخل البحث إلى الصف",
+      "intro": "عرضت جمعية Society for Science في 10 ديسمبر مساقا يساعد المعلمين على إدماج أبحاث الطلبة في اليوم الدراسي. يتيح ذلك المشاركة لمن لديهم التزامات بعد انتهاء الدوام.",
+      "sections": [
+        {
+          "heading": "البداية من دون إجابة جاهزة",
+          "text": "يقدم المساق أدلة للمعلمين وأنشطة يستطيع الطلبة إنجازها باستقلالية. يختارون سؤالا أو مشكلة، ويبحثون عما هو معروف ثم يقررون كيف يختبرون فكرة أو يجرّبون نموذجا أوليا. بحلول نهاية الوحدات الثماني يكونون قد حللوا النتائج وتدربوا على عرض ما اكتشفوه."
+        },
+        {
+          "heading": "سؤال لحصة واحدة",
+          "text": "اطووا ورقة كمروحة واتركوا أخرى مماثلة مسطحة. ضعوا كل ورقة بالتناوب فوق كتابين مع تثبيت المسافة بينهما. أضيفوا قطعا نقدية في الوسط واحدة تلو الأخرى. متى تلامس الورقة الطاولة؟ كرروا التجربة ثلاث مرات واعرضوا جميع القياسات مع استنتاجكم، حتى النتيجة التي فاجأتكم."
+        }
+      ]
+    },
+    "ru": {
+      "title": "От вопроса к результату за восемь разделов. Курс RISE для учителей",
+      "intro": "10 декабря организация Society for Science представила курс, который помогает учителям проводить исследования с учениками в школьное время. Участвовать смогут и дети, занятые после занятий.",
+      "sections": [
+        {
+          "heading": "Начинаем без готового ответа",
+          "text": "Курс RISE включает руководства для учителя и задания для самостоятельной работы. Ученики выбирают вопрос или задачу, выясняют, что уже известно, и решают, как проверить идею или испытать прототип. К концу восьмого раздела они анализируют результаты и учатся рассказывать о своих выводах."
+        },
+        {
+          "heading": "Вопрос на один урок",
+          "text": "Сложите один лист гармошкой, а другой такой же оставьте плоским. По очереди положите листы на две книги, сохраняя расстояние между ними. Добавляйте в середину по одной монете. Когда бумага коснётся стола? Повторите опыт три раза. Приведите в обоснование вывода все измерения, включая неожиданные."
+        }
+      ]
+    }
+  },
+  "berkeley-ukraine-library-search": {
+    "digest": "cee20a2991e429e969a0ae38e02ab993c0bf66bb5107a69999d450ce5340ebbb",
+    "revised": "2026-12-14",
+    "en": {
+      "title": "Reading Ukraine at Berkeley. What changes when you filter by language?",
+      "intro": "On December 9 the UC Berkeley Library published a guide to literature from Ukraine. Alongside suggested reading, the guide shows how a small choice in a catalogue can change which books turn up.",
+      "sections": [
+        {
+          "heading": "The language or the subject?",
+          "text": "The guide includes translations into English, works written in English, Ukrainian titles and scholarship. For books in Ukrainian the library suggests selecting “book” and the Ukrainian language. A subject heading such as “Ukrainian poetry” works differently. A study in English might match the subject while failing the language filter."
+        },
+        {
+          "heading": "Build a three-card catalogue",
+          "text": "Make cards for a poetry collection in Ukrainian, its Hebrew translation and a cookbook in Ukrainian. The language filter keeps cards one and three. The poetry subject keeps one and two. How could you combine the filters to find only the collection in its original language?"
+        }
+      ]
+    },
+    "ar": {
+      "title": "القراءة عن أوكرانيا في مكتبة بيركلي. ماذا يغيّر اختيار اللغة؟",
+      "intro": "نشرت مكتبة جامعة كاليفورنيا في بيركلي في 9 ديسمبر دليلا للأدب الأوكراني. إلى جانب اقتراحات القراءة، يبيّن الدليل كيف يمكن لاختيار صغير في الفهرس أن يغيّر الكتب التي نعثر عليها.",
+      "sections": [
+        {
+          "heading": "لغة الكتاب أم موضوعه؟",
+          "text": "يعرض الدليل ترجمات إلى الإنجليزية وأعمالا كُتبت بها وكتبا بالأوكرانية ودراسات. للعثور على كتب بالأوكرانية تقترح المكتبة تحديد نوع المادة «كتاب» واللغة الأوكرانية. أما موضوع «الشعر الأوكراني» فقد يشمل دراسة بالإنجليزية لا تظهر عند تحديد اللغة الأوكرانية."
+        },
+        {
+          "heading": "فهرس من ثلاث بطاقات",
+          "text": "أعدّوا بطاقة لديوان بالأوكرانية وأخرى لترجمته العبرية وثالثة لكتاب طبخ بالأوكرانية. يظهر الأول والثالث عند تحديد اللغة الأوكرانية، والأول والثاني عند تحديد موضوع الشعر الأوكراني. كيف تجمعون الشرطين للحصول على الديوان بلغته الأصلية فقط؟"
+        }
+      ]
+    },
+    "ru": {
+      "title": "Читаем об Украине в библиотеке Беркли. Что меняет выбор языка?",
+      "intro": "9 декабря библиотека Калифорнийского университета в Беркли опубликовала путеводитель по литературе Украины. Помимо рекомендаций для чтения, в нём показано, как одна настройка каталога меняет список найденных книг.",
+      "sections": [
+        {
+          "heading": "Язык или тема книги?",
+          "text": "В подборке есть переводы на английский, произведения, написанные на английском, книги на украинском и исследования. Для поиска книг на украинском библиотека предлагает указать тип материала «книга» и выбрать украинский язык. В рубрику «Украинская поэзия» может попасть и англоязычная научная работа, которую такой фильтр пропустит."
+        },
+        {
+          "heading": "Каталог из трёх карточек",
+          "text": "Заведите карточки для сборника стихов на украинском, его перевода на иврит и кулинарной книги на украинском. Фильтр по языку оставит первую и третью карточки. Поиск по теме поэзии оставит первую и вторую. Как совместить условия, чтобы найти только сборник в оригинале?"
+        }
+      ]
+    }
+  },
+  "bampfa-film-archive-class": {
+    "digest": "f0b1074d67085efd4bff7ff5ccb8a20052a7172952f15cdc972c167348f557a6",
+    "revised": "2026-12-14",
+    "en": {
+      "title": "Learning cinema through an archive. Berkeley announces a new initiative",
+      "intro": "On December 11 UC Berkeley presented a programme for watching and studying films from mainland China, Hong Kong, Taiwan and Chinese communities around the world. Its art museum and film archive are leading the initiative.",
+      "sections": [
+        {
+          "heading": "Who puts films together?",
+          "text": "The museum appointed film scholar Xueli Wang as its first postdoctoral curatorial fellow in Chinese cinema. Berkeley expects her to begin in January. Curating a programme raises a question. What connects two films? It could be their locations, the languages of their characters, the period when they were made or a shared theme."
+        },
+        {
+          "heading": "Make a double feature",
+          "text": "Imagine three shorts about riding a bus to school, taking a train home and playing in a schoolyard. Pick two for an evening called “On the Move.” Change the name to “At School” and pick again. Which film stays on the programme? Explain why a different companion film changes how you watch it."
+        }
+      ]
+    },
+    "ar": {
+      "title": "دراسة السينما عبر الأرشيف. مبادرة جديدة في بيركلي",
+      "intro": "عرضت جامعة كاليفورنيا في بيركلي في 11 ديسمبر مبادرة لمشاهدة ودراسة أفلام من البر الصيني وهونغ كونغ وتايوان والجاليات الصينية حول العالم. يقود المبادرة متحف الفن وأرشيف الأفلام في الجامعة.",
+      "sections": [
+        {
+          "heading": "من يجمع بين الأفلام؟",
+          "text": "اختار المتحف الباحثة السينمائية شيويلي وانغ لتكون أول زميلة ما بعد الدكتوراه في تنسيق عروض السينما الصينية. وتتوقع الجامعة أن تبدأ في يناير. فما الذي يجمع فيلمين في برنامج واحد؟ قد يكون مكان التصوير أو لغة الشخصيات أو فترة الإنتاج أو موضوعا مشتركا."
+        },
+        {
+          "heading": "صمّموا عرضا مزدوجا",
+          "text": "تخيّلوا ثلاثة أفلام قصيرة عن الذهاب إلى المدرسة بالحافلة والعودة إلى البيت بالقطار واللعب في ساحة المدرسة. اختاروا فيلمين لأمسية بعنوان «في الطريق». غيّروا العنوان إلى «في المدرسة» واختاروا ثانية. أي فيلم بقي في البرنامجين؟ اشرحوا كيف تتغير مشاهدته عندما يتغير الفيلم المصاحب له."
+        }
+      ]
+    },
+    "ru": {
+      "title": "Изучать кино по архиву. Новая инициатива музея в Беркли",
+      "intro": "11 декабря Калифорнийский университет в Беркли представил программу просмотра и изучения фильмов из материкового Китая, Гонконга, Тайваня и китайских общин по всему миру. Программу ведут университетский художественный музей и киноархив.",
+      "sections": [
+        {
+          "heading": "Кто подбирает фильмы?",
+          "text": "Музей назначил исследовательницу кино Сюэли Ван первой стипендиаткой программы кураторской работы в области китайского кино после защиты диссертации. Университет ожидает её в январе. Что объединяет фильмы в одной программе? Место съёмок, языки героев, время создания или общая тема?"
+        },
+        {
+          "heading": "Составьте программу вечера",
+          "text": "Представьте три короткометражки о поездке в школу на автобусе, возвращении домой на поезде и игре в школьном дворе. Выберите две для вечера «В пути». Теперь назовите вечер «В школе» и выберите снова. Какая картина останется в обеих программах? Объясните, как соседство с другим фильмом меняет её восприятие."
+        }
+      ]
+    }
+  },
+  "berkeley-clocks-in-orbit": {
+    "digest": "0590245324b6f18fc01c683b54eaa0d1bccdfd28338cfd458148ee742c82641b",
+    "revised": "2026-12-14",
+    "en": {
+      "title": "Clocks in space. Berkeley physicists propose a new way to look for gravitational waves",
+      "intro": "In a paper published December 9 in Physical Review D, UC Berkeley researchers proposed mounting optical clocks on pairs of satellites orbiting the Sun.",
+      "sections": [
+        {
+          "heading": "Why more than one clock?",
+          "text": "Comparing measurements from different places in space could help researchers search for gravitational waves in a range between those covered by other detectors. The precision of optical clocks makes the idea worth exploring. This is a proposal for a future observatory. The paper does not announce a satellite launch or a new observation."
+        },
+        {
+          "heading": "Try rounding the readings",
+          "text": "Two model clocks both show ten seconds. Reveal another digit and the readings become 10.2 and 10.4 seconds. The difference is two tenths of a second. Rounding to whole seconds hides it. This classroom model illustrates rounding alone. What further evidence would you need to explain why the clocks disagree?"
+        }
+      ]
+    },
+    "ar": {
+      "title": "ساعات في الفضاء. فيزيائيو بيركلي يقترحون طريقة للبحث عن موجات الجاذبية",
+      "intro": "اقترح باحثون من جامعة كاليفورنيا في بيركلي وضع ساعات ضوئية على أزواج من الأقمار الاصطناعية تدور حول الشمس. نُشرت الورقة في 9 ديسمبر في مجلة Physical Review D.",
+      "sections": [
+        {
+          "heading": "لماذا نحتاج أكثر من ساعة؟",
+          "text": "قد تساعد مقارنة القياسات المأخوذة من مواقع مختلفة في الفضاء في البحث عن موجات جاذبية في نطاق يقع بين نطاقات ترصدها أجهزة أخرى. ودقة الساعات الضوئية هي ما يجعل الفكرة جديرة بالدراسة. الورقة مقترح لمرصد مستقبلي، ولا تعلن إطلاق أقمار أو إجراء رصد جديد."
+        },
+        {
+          "heading": "جرّبوا تقريب القراءات",
+          "text": "تعرض ساعتان في نموذج صفي عشر ثوان. عند إظهار منزلة عشرية نقرأ 10.2 و10.4 ثانية. الفرق عُشرا ثانية. يختفي هذا الفرق عند التقريب إلى أقرب ثانية كاملة. يوضح المثال أثر التقريب فقط. ما الأدلة الإضافية اللازمة لتفسير سبب اختلاف الساعتين؟"
+        }
+      ]
+    },
+    "ru": {
+      "title": "Часы в космосе. Физики из Беркли предложили способ поиска гравитационных волн",
+      "intro": "В статье, опубликованной 9 декабря в журнале Physical Review D, исследователи Калифорнийского университета в Беркли предложили установить оптические часы на парах спутников, обращающихся вокруг Солнца.",
+      "sections": [
+        {
+          "heading": "Зачем несколько часов?",
+          "text": "Сравнение измерений в разных точках пространства могло бы помочь искать гравитационные волны в промежутке между диапазонами других детекторов. Идея опирается на точность оптических часов. Пока это проект будущей обсерватории. О запуске спутников или новом наблюдении авторы не сообщают."
+        },
+        {
+          "heading": "Округлите показания",
+          "text": "Двое учебных часов показывают десять секунд. Открываем ещё одну цифру и видим 10,2 и 10,4 секунды. Разница составляет две десятых секунды. При округлении до целых секунд она исчезает. Пример показывает только эффект округления. Какие ещё данные нужны, чтобы объяснить расхождение?"
+        }
+      ]
+    }
+  },
+  "cordoba-ai-historical-spelling": {
+    "digest": "bf1aafde8a67179af11ea9b2fbc2058d679c5e8e1f341cfd37435f3b0c7eee42",
+    "revised": "2026-12-14",
+    "en": {
+      "title": "What gets lost when AI fixes an old spelling?",
+      "intro": "On December 11, Boise State reported on a two-day online workshop at the University of Córdoba in Spain. Researchers and doctoral students explored how to use AI in the study of Spanish language and literature.",
+      "sections": [
+        {
+          "heading": "Reading or editing?",
+          "text": "When software recognises characters on a scanned page, it may silently modernise a spelling. A language researcher might need that very spelling as evidence. Participants also explored restricting a tool to a defined set of sources so that readers could check citations against the underlying texts."
+        },
+        {
+          "heading": "Which version would you keep?",
+          "text": "Write “The child read a book” on one card and “The youngster read a book” on another. Both make sense, but can the second pass as an exact copy? Circle the change. Make separate columns for the transcription and the proposed edit. Leave a note that lets someone else reconstruct the original."
+        }
+      ]
+    },
+    "ar": {
+      "title": "ماذا يضيع حين يصحح الذكاء الاصطناعي تهجئة قديمة؟",
+      "intro": "أعلنت جامعة بويزي ستيت في 11 ديسمبر عن ورشة عبر الإنترنت استمرت يومين في جامعة قرطبة بإسبانيا. بحث مختصون وطلبة دكتوراه استخدام الذكاء الاصطناعي في دراسة اللغة الإسبانية وآدابها.",
+      "sections": [
+        {
+          "heading": "قراءة أم تحرير؟",
+          "text": "عند التعرف على حروف صفحة ممسوحة ضوئيا قد يستبدل البرنامج تهجئة حديثة بأخرى قديمة من دون الإشارة إلى التعديل. وقد تكون التهجئة القديمة هي الدليل الذي يبحث عنه اللغوي. وناقش المشاركون حصر البحث في مجموعة محددة من المصادر ليتسنى التحقق من الإحالات بمراجعة النصوص نفسها."
+        },
+        {
+          "heading": "أي نسخة نحفظ؟",
+          "text": "اكتبوا «قرأ الطفل كتابا» على بطاقة و«قرأ الصبي كتابا» على أخرى. الجملتان مفهومتان، لكن هل تعد الثانية نسخة حرفية؟ ضعوا دائرة حول الكلمة المتغيرة. خصصوا عمودا للنقل الحرفي وآخر للتعديل المقترح، وأضيفوا ملاحظة تتيح لقارئ آخر استعادة الأصل."
+        }
+      ]
+    },
+    "ru": {
+      "title": "Что теряется, когда ИИ исправляет старое написание слова?",
+      "intro": "11 декабря Университет штата в Бойсе рассказал о двухдневном онлайн-семинаре в Кордовском университете в Испании. Исследователи и аспиранты изучали применение ИИ в работе с испанским языком и литературой.",
+      "sections": [
+        {
+          "heading": "Читаем или редактируем?",
+          "text": "При распознавании сканированной страницы программа может незаметно заменить старое написание современным. Для лингвиста именно старое написание может быть важным свидетельством. Участники также обсуждали, как ограничить поиск определённым набором источников, чтобы сверять ссылки с исходными текстами."
+        },
+        {
+          "heading": "Какую версию сохранить?",
+          "text": "На одной карточке напишите «Ребёнок читал книгу», а на другой «Мальчик читал книгу». Смысл обеих фраз понятен, но можно ли назвать вторую точной копией? Обведите заменённое слово. Сделайте отдельные столбцы для точной записи и предлагаемой правки. Оставьте пояснение, которое позволит восстановить оригинал."
+        }
+      ]
+    }
+  }
+}

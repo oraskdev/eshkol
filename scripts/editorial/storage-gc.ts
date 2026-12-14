@@ -1,7 +1,9 @@
+import art from "../../content/news/art/versions.json";
 import type { PrismaClient } from "@prisma/client";
 import { lstat, readdir, rmdir, unlink } from "node:fs/promises";
 import path from "node:path";
 import { diskSpace, storageRoot, illustrationSpace } from "../../src/lib/storage-usage";
+const coverVersions: Readonly<Record<string, string>> = art;
 
 /**
  * Storage garbage collector for the persistent disk (STORAGE_DIR).
@@ -104,17 +106,18 @@ export async function planStorageGc(root: string, refs: GcRefs, opts: { now?: nu
     if (!dir.isDirectory() || !SLUG.test(dir.name)) continue;
     const slug = dir.name;
     const image = refs.images.get(slug);
+    const cover = Object.hasOwn(coverVersions, slug) ? coverVersions[slug] : GC_COVER_REVISION;
     const current = image
       ? image.version + "-" + GC_WATERMARK_REVISION
       : refs.published.has(slug)
-        ? GC_COVER_REVISION
+        ? cover
         : null;
     for (const e of await entries(path.join(root, "editorial-crops", slug))) {
       if (!e.isFile()) continue;
       const key = "editorial-crops/" + slug + "/" + e.name;
       const m = CROP.exec(e.name);
       if (TEMP.test(e.name)) await consider(key, "temp");
-      else if (opts.coverBytesToReclaim && current === GC_COVER_REVISION && m?.[2] === current) {
+      else if (opts.coverBytesToReclaim && current === cover && m?.[2] === current) {
         const st = await file(path.join(root, key));
         plan.scanned++;
         if (!st) continue;

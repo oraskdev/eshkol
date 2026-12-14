@@ -1,5 +1,7 @@
+import art from "../../../content/news/art/versions.json";
 import { prisma } from "@/lib/db";
 import { SITE } from "@/lib/public-site";
+const coverVersions: Readonly<Record<string, string>> = art;
 
 // Google Discover/News want large images in several ratios; card is for list thumbnails.
 export const IMAGE_RATIOS = {
@@ -12,8 +14,12 @@ export type ImageRatio = keyof typeof IMAGE_RATIOS;
 // Must match WATERMARK_REVISION in scripts/editorial/render-image.mjs; a bump re-crops with the logo.
 export const WATERMARK_REVISION = "w1";
 
+export function coverVersion(slug: string) {
+  return Object.hasOwn(coverVersions, slug) ? coverVersions[slug] : null;
+}
+
 export function storyImage(slug: string, ratio: ImageRatio, version?: string | null) {
-  return "/media/editorial/" + encodeURIComponent(slug) + "/" + ratio + ".webp?v=" + (version ? version + "-" + WATERMARK_REVISION : "cover");
+  return "/media/editorial/" + encodeURIComponent(slug) + "/" + ratio + ".webp?v=" + (version ? version + "-" + WATERMARK_REVISION : coverVersion(slug) ?? "cover");
 }
 
 export async function imageVersions(slugs: string[]) {

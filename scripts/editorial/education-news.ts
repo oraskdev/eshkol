@@ -12,10 +12,17 @@ const digest = (s: string) => createHash("sha256").update(s).digest("hex");
 export const educationSource = (key: string) =>
   notices.some((n) => "notice-" + n.source === key);
 type Notice = (typeof notices)[number];
+// Explicitly reviewed first-party feeds only. Require the same strict
+// canonical, headline, publication instant, paragraph hashes and RSS match.
+const educationFeeds = new Set([
+  "press-blogs-loc-gov", "press-boisestate-edu", "press-news-ecu-edu",
+  "press-news-uwf-edu", "press-societyforscience-org",
+  "press-update-lib-berkeley-edu", "press-news-berkeley-edu",
+]);
 function noticeFeed(key: string) {
   return registry.find(
     (r) =>
-      r.key === key && (r.locality === "IL" || r.key === "press-blogs-loc-gov"),
+      r.key === key && (r.locality === "IL" || educationFeeds.has(r.key)),
   );
 }
 // The Library gives the publication day in two independent fields on the

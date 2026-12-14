@@ -1,3 +1,6 @@
+import { newsCopy, newsFeed } from "@/lib/editorial/news-editions";
+import { localePath } from "@/lib/i18n/config";
+import { NewsLanguages } from "./NewsLanguages";
 import { FamilyLinks } from "@/components/learning/FamilyLinks";
 import { titleAttrs } from "@/lib/i18n/config";
 import Link from "next/link";
@@ -27,18 +30,20 @@ export async function Archive({
       category ? categories[category as Category][0] : channelName[channel],
     ),
     q = (query || "").trim().slice(0, 100);
-  const rows = await prisma.publication.findMany({
+  const localized = channel === "news" && t.locale !== "he";
+  const publications = await prisma.publication.findMany({
     where: {
       channel,
       status: "PUBLISHED",
       publishedAt: { lte: new Date() },
       ...(category ? { category } : {}),
-      ...(q
+      ...(q && !localized
         ? { OR: [{ title: { contains: q } }, { intro: { contains: q } }] }
         : {}),
     },
     orderBy: [{ publishedAt: "desc" }, { title: "asc" }],
     select: {
+      ...(localized ? { sections:true } : {}),
       title: true,
       intro: true,
       slug: true,
@@ -46,13 +51,18 @@ export async function Archive({
       publishedAt: true,
     },
   });
+  const rows = localized ? publications.flatMap(row=>{
+    const edition = newsCopy({...row, sections: "sections" in row ? row.sections : null},t.locale);
+    if (!edition || (q && !(edition.title+" "+edition.intro).toLocaleLowerCase(t.locale).includes(q.toLocaleLowerCase(t.locale)))) return [];
+    return [edition];
+  }) : publications;
   const overview = channel === "magazine" && !category && !q;
   const versions = await imageVersions(rows.map((r) => r.slug));
   function cards(group: typeof rows) {
     return (
       <div className="resource-grid">
         {group.map((r) => (
-          <Link key={r.slug} href={"/" + channel + "/" + r.slug} className="story-card">
+          <Link key={r.slug} href={localePath(localized ? t.locale : "he", "/" + channel + "/" + r.slug)} className="story-card">
             <img
               src={storyImage(r.slug, "card", versions.get(r.slug))}
               width="640"
@@ -75,6 +85,7 @@ export async function Archive({
     <SiteFrame>
       <section className={"library " + channel + "-archive"}>
         <h1>{title}</h1>
+        {channel === "news" && <NewsLanguages path="/news" locale={t.locale} />}
         <p>
           {channel === "news"
             ? t("עדכונים ממקורות ראשוניים וקישורים להתנסות בכיתה.")
@@ -122,7 +133,7 @@ export async function Archive({
               : t("עדיין אין ידיעות שעברו את בדיקות הפרסום. הסריקה הבאה מתבצעת אוטומטית.")}
           </p>
         )}
-        <Link href={"/rss/" + channel + ".xml"}>{t("עדכונים ב־RSS")}</Link> ·{" "}
+        <Link href={channel==="news" ? newsFeed(t.locale) : "/rss/magazine.xml"}>{t("עדכונים ב־RSS")}</Link> ·{" "}
         <Link href="/news/editorial">{t("מקורות, מדיניות ותיקונים")}</Link>
       </section>
     </SiteFrame>
