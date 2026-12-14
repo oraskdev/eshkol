@@ -2615,5 +2615,25 @@
     "creditedExercises": 0,
     "remainingExercises": 47011,
     "blocker": "Render build minutes exhausted. Verify the national GA4 panel, four updated lessons, protected print files and report delivery on rollout."
+  },
+  "pendingHomeGoogle": {
+    "status": "awaiting-deployment",
+    "observedRelease": "63c26ee93e4a2a3fd12abeda298bddc5e61b3f3c",
+    "checkedAt": "2026-12-14T08:40:25.356355+00:00",
+    "report": "docs/KitaAlef-HOME-GOOGLE-2026-12-14.md",
+    "change": "4f55b1260d3587465148987e4fa36521c20ec20e",
+    "displayedGames": 25,
+    "publicGames": 31,
+    "articleCount": 2249,
+    "reviewedEditions": 2238,
+    "providerParity": "unverified",
+    "verifiedWidths": [
+      320,
+      390,
+      430,
+      768,
+      1440
+    ],
+    "creditedNewPages": 0
   }
 }
