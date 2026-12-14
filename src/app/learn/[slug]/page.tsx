@@ -1,5 +1,6 @@
 import { ScaleLab } from "@/components/learning/ScaleLab";
 import { scaleShape } from "@/lib/learning/scale-model";
+import { JumpLine } from "./JumpLine";
 import { PracticeList } from "./PracticeList";
 import { BinarySteps } from "@/components/learning/BinarySteps";
 import { GroupStatistics } from "@/components/learning/GroupStatistics";
@@ -72,7 +73,8 @@ export default async function ResourcePage({ params }: Props) {
   const shape = scaleShape(r.slug);
   const graph = scaledGraph(r.slug);
   const tenBridge = ["make-ten-bridge-addition", "subtract-down-through-ten"].includes(r.slug);
-  const curriculumYear = tenBridge ? 1 : ["א", "ב", "ג", "ד", "ה", "ו"].indexOf(r.band.replace(/׳$/, "")) + 1;
+  const jumpLine = ["number-line-hops-to-twenty", "skip-count-by-fives-ones-digit"].includes(r.slug);
+  const curriculumYear = tenBridge || jumpLine ? 1 : ["א", "ב", "ג", "ד", "ה", "ו"].indexOf(r.band.replace(/׳$/, "")) + 1;
   const practice = practicePrompts(r.slug);
   const explanation=explanations[r.slug];
   const relatedCalculator = instruments.find(tool => tool.lesson?.[0] === r.slug);
@@ -226,6 +228,7 @@ export default async function ResourcePage({ params }: Props) {
           </section>
         )}
         {explanation && <section id="worked-explanation" className="resource-preview"><h2>{isolateMath(explanation.title)}</h2><p>{isolateMath(explanation.problem)}</p><ol>{explanation.steps.map(step=><li key={step}>{isolateMath(step)}</li>)}</ol><h3>{t("בדיקה עצמית")}</h3><p>{isolateMath(explanation.check)}</p></section>}
+        {jumpLine && <JumpLine key={r.slug} byFive={r.slug === "skip-count-by-fives-ones-digit"} />}
         {shape && <ScaleLab key={shape} shape={shape} />}
         {practice.length > 0 && (
           <section id="measurement-practice" lang="he" dir="rtl">

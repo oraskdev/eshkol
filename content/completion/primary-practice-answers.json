@@ -848,5 +848,105 @@
       "sha256": "89e307a90c1711c48833199b7de53e51bd1e76a121ae6146f390795613229f8b",
       "answer": "3 צעדים"
     }
+  ],
+  "number-line-hops-to-twenty": [
+    {
+      "sha256": "3f98cdf707978e696ee72d2b1c15eb681c24fc9f4ddbd3eab64f557a63359e4e",
+      "answer": "10 על הציר"
+    },
+    {
+      "sha256": "d94f02a97044c7ec8256799d24034ad99445a52e3d3107b6dc26f5a6a769ec76",
+      "answer": "13 הוא המספר הבא"
+    },
+    {
+      "sha256": "90ae920d62f11993d1c4e6ed0f12a909f4853fc79016f39c772e91e9a665e80c",
+      "answer": "5 קפיצות"
+    },
+    {
+      "sha256": "12b2f49a2816cd1b481597da7729adab31de698a1270e7332adff1296794f6cc",
+      "answer": "13 בנקודת ההתחלה"
+    },
+    {
+      "sha256": "0809f612792fb2288fa68eb62d167ffdb602ef93dd628e25b5c4b511a91b95a1",
+      "answer": "9 נשאר במקומו"
+    },
+    {
+      "sha256": "5a800ee145888c6df683a298cab4b6417afe0c09f5fe5e33ff97e41ec757eeb3",
+      "answer": "2 רווחים"
+    },
+    {
+      "sha256": "1dc419b3ca9ad7b0aa9d19f397d130727804a6e71afbc56039717ff9db9a171d",
+      "answer": "14 בסיום"
+    },
+    {
+      "sha256": "38a118f0a5f27617ccaaf9340344d04e2ae6bc1a9e5036354bc70d455bbe4efa",
+      "answer": "3 צעדים"
+    },
+    {
+      "sha256": "fe6f1a0d83db4db7d729f0ea622d4df0458ed833ab5215a96138de9f86d093a9",
+      "answer": "15 על הציר"
+    },
+    {
+      "sha256": "4ccac003e9b077ee2b66ece035ed09a1af2a9168f47cbd2d9ccc49dc8a86c6cd",
+      "answer": "15 מתחת לסרט"
+    },
+    {
+      "sha256": "c156c35d5bba0354eb5c10c75387911a907bae3e986919fbba196da00ea545d2",
+      "answer": "2 רווחים יותר"
+    },
+    {
+      "sha256": "4c6f7503c5bb0360743a3f4f0aba614eb301ca65b2c29d3e5c17e024ddc571ff",
+      "answer": "6 באמצע"
+    }
+  ],
+  "skip-count-by-fives-ones-digit": [
+    {
+      "sha256": "a9f42d91e615da17a1514e970a09ca84ce3eeb37a204729a9e7504c538539f67",
+      "answer": "20 אצבעות"
+    },
+    {
+      "sha256": "b5ae73112facc7acab08722f04f09b4d6e89d1583f1d57432c4dca6a58ee2453",
+      "answer": "20 ספרים"
+    },
+    {
+      "sha256": "e5ca723c50b2c0294945b37b2677ca046a983dda3467f20204a2eee3aa5880ee",
+      "answer": "25 הוא המספר החסר"
+    },
+    {
+      "sha256": "82be546300caff68db42ccbb7bf5cacd39eccc97d0457ac824f83b3875da000d",
+      "answer": "35 בלבד"
+    },
+    {
+      "sha256": "3d464720574dead25fd62ff158c60ad59cc490e00f118c0201fc08f5383b7036",
+      "answer": "6 שקיות"
+    },
+    {
+      "sha256": "58c23247ec8837a93bf2e55a58dd5cddc1006f7504bc9540dfef0fca8a811b6a",
+      "answer": "35 מדבקות"
+    },
+    {
+      "sha256": "434d85319045a8ff5a4686203c3b3ade26f08bc72f8135d0248773de60178d5c",
+      "answer": "5 בספרת האחדות"
+    },
+    {
+      "sha256": "026a51e84862f638660179322905b14f926f38be88de84d2a3b2b124b7e9b659",
+      "answer": "17 שקלים"
+    },
+    {
+      "sha256": "f3acd1c0d3faeaeb9f8a37409c76e736bf72763faa392bcadf033dbb4bc35af5",
+      "answer": "13 על הציר"
+    },
+    {
+      "sha256": "be988377d61105387ed2e0eb81d630befd3cc896d39f2852c5b5bc3752cf05d4",
+      "answer": "3 צעדים"
+    },
+    {
+      "sha256": "be229294a27e85d2abc13f85d4b29fcc6fd939d4737a5f034d19f1863388e290",
+      "answer": "5 פרחים"
+    },
+    {
+      "sha256": "be0927d67673f2aa39357270c7676616e52f381ffee5241d84736ef946fdd70d",
+      "answer": "3 ילדים"
+    }
   ]
 }

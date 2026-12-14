@@ -88,6 +88,8 @@ export function isMiddlePractice(slug: string): slug is keyof typeof middle {
 }
 
 const primaryTopics = {
+  "number-line-hops-to-twenty": "קפיצות על ציר המספרים",
+  "skip-count-by-fives-ones-digit": "ספירה בחמישיות",
   "make-ten-bridge-addition": "חיבור דרך עשר",
   "subtract-down-through-ten": "חיסור דרך עשר",
   "count-on-from-bigger-addend": "ספירה מהמספר הגדול",
