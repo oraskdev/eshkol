@@ -1,0 +1,1347 @@
+{
+  "verifiedAt": "2026-12-14T23:52:45.931722+00:00",
+  "release": "d83ee006baf9bf447b2935e500d911d9d6e4e2e9",
+  "priorRelease": "fd28287ca872e9db753504f8551fdf90483dd7ff",
+  "parent": "85dfefc8e983e00d0d63ae8dc0ba5148909eed90",
+  "deployment": "dep-dcg7polbedkc73f4fh90",
+  "servedUTC": "Mon Dec 14 23:50:51 UTC 2026",
+  "pr": "https://github.com/oraskdev/eshkol/pull/552",
+  "ci": "https://github.com/oraskdev/eshkol/actions/runs/49418046112/job/152110755246",
+  "localTests": 1485,
+  "previousWorksheetsReconciled": 10,
+  "priorDeployCheck": {
+    "checked": "2026-12-14T23:19:31.160015+00:00",
+    "release": "fd28287ca872e9db753504f8551fdf90483dd7ff",
+    "priorEconomics": [
+      "market-printing",
+      "market-tax",
+      "market-ceiling",
+      "market-floor",
+      "market-imports",
+      "market-noise",
+      "market-training",
+      "market-studios",
+      "market-monopoly",
+      "market-subsidy"
+    ],
+    "priorUnresolved": 224,
+    "allPriorPrintables": 5715,
+    "worksheetMapSize": 5819,
+    "initialCounts": [
+      0,
+      0,
+      0,
+      0,
+      0
+    ]
+  },
+  "previousEligibleCoverage": {
+    "total": 2548,
+    "satisfied": 1280,
+    "remaining": 1268,
+    "empty": 339
+  },
+  "activeEligibleCoverage": {
+    "total": 2548,
+    "satisfied": 1284,
+    "remaining": 1264,
+    "empty": 335
+  },
+  "activeSnapshot": "content/completion/worksheet-eligible-status.json",
+  "source": "https://rama.gov.il/tools/mipuy-heb-7",
+  "sourceHash": "f8d0d1091abfdb7f5f5449eda3a4a3309ff866cd2d79ecbf3ead44e30778032a",
+  "testedFilters": {
+    "filters": [
+      {
+        "url": "https://kitaalef.com/worksheets?band=%D7%96&subject=%D7%A2%D7%91%D7%A8%D7%99%D7%AA+%D7%95%D7%90%D7%95%D7%A8%D7%99%D7%99%D7%A0%D7%95%D7%AA&level=",
+        "level": "",
+        "slugs": [
+          "evidence-birds",
+          "evidence-bridge",
+          "evidence-garden",
+          "evidence-library",
+          "evidence-museum",
+          "evidence-podcast",
+          "evidence-repair",
+          "evidence-route",
+          "evidence-stage",
+          "evidence-survey",
+          "evidence-uniform"
+        ],
+        "acceptedSlugs": [
+          "evidence-library",
+          "evidence-garden",
+          "evidence-stage",
+          "evidence-bridge",
+          "evidence-survey",
+          "evidence-repair",
+          "evidence-birds",
+          "evidence-museum",
+          "evidence-podcast",
+          "evidence-uniform",
+          "evidence-route"
+        ]
+      },
+      {
+        "url": "https://kitaalef.com/worksheets?band=%D7%96&subject=%D7%A2%D7%91%D7%A8%D7%99%D7%AA+%D7%95%D7%90%D7%95%D7%A8%D7%99%D7%99%D7%A0%D7%95%D7%AA&level=%D7%91%D7%A1%D7%99%D7%A1",
+        "level": "בסיס",
+        "slugs": [
+          "evidence-birds",
+          "evidence-bridge",
+          "evidence-garden",
+          "evidence-library",
+          "evidence-museum",
+          "evidence-podcast",
+          "evidence-repair",
+          "evidence-route",
+          "evidence-stage",
+          "evidence-survey",
+          "evidence-uniform"
+        ],
+        "acceptedSlugs": [
+          "evidence-library",
+          "evidence-garden",
+          "evidence-stage",
+          "evidence-bridge",
+          "evidence-survey",
+          "evidence-repair",
+          "evidence-birds",
+          "evidence-museum",
+          "evidence-podcast",
+          "evidence-uniform",
+          "evidence-route"
+        ]
+      },
+      {
+        "url": "https://kitaalef.com/worksheets?band=%D7%96&subject=%D7%A2%D7%91%D7%A8%D7%99%D7%AA+%D7%95%D7%90%D7%95%D7%A8%D7%99%D7%99%D7%A0%D7%95%D7%AA&level=%D7%91%D7%99%D7%A0%D7%99%D7%99%D7%9D",
+        "level": "ביניים",
+        "slugs": [
+          "evidence-birds",
+          "evidence-bridge",
+          "evidence-garden",
+          "evidence-library",
+          "evidence-museum",
+          "evidence-podcast",
+          "evidence-repair",
+          "evidence-route",
+          "evidence-stage",
+          "evidence-survey",
+          "evidence-uniform"
+        ],
+        "acceptedSlugs": [
+          "evidence-library",
+          "evidence-garden",
+          "evidence-stage",
+          "evidence-bridge",
+          "evidence-survey",
+          "evidence-repair",
+          "evidence-birds",
+          "evidence-museum",
+          "evidence-podcast",
+          "evidence-uniform",
+          "evidence-route"
+        ]
+      },
+      {
+        "url": "https://kitaalef.com/worksheets?band=%D7%96&subject=%D7%A2%D7%91%D7%A8%D7%99%D7%AA+%D7%95%D7%90%D7%95%D7%A8%D7%99%D7%99%D7%A0%D7%95%D7%AA&level=%D7%99%D7%99%D7%A9%D7%95%D7%9D",
+        "level": "יישום",
+        "slugs": [
+          "evidence-birds",
+          "evidence-bridge",
+          "evidence-garden",
+          "evidence-library",
+          "evidence-museum",
+          "evidence-podcast",
+          "evidence-repair",
+          "evidence-route",
+          "evidence-stage",
+          "evidence-survey",
+          "evidence-uniform"
+        ],
+        "acceptedSlugs": [
+          "evidence-library",
+          "evidence-garden",
+          "evidence-stage",
+          "evidence-bridge",
+          "evidence-survey",
+          "evidence-repair",
+          "evidence-birds",
+          "evidence-museum",
+          "evidence-podcast",
+          "evidence-uniform",
+          "evidence-route"
+        ]
+      },
+      {
+        "url": "https://kitaalef.com/worksheets?band=%D7%96&subject=%D7%A2%D7%91%D7%A8%D7%99%D7%AA+%D7%95%D7%90%D7%95%D7%A8%D7%99%D7%99%D7%A0%D7%95%D7%AA&level=%D7%94%D7%A2%D7%9E%D7%A7%D7%94",
+        "level": "העמקה",
+        "slugs": [
+          "evidence-birds",
+          "evidence-bridge",
+          "evidence-garden",
+          "evidence-library",
+          "evidence-museum",
+          "evidence-podcast",
+          "evidence-repair",
+          "evidence-route",
+          "evidence-stage",
+          "evidence-survey",
+          "evidence-uniform"
+        ],
+        "acceptedSlugs": [
+          "evidence-library",
+          "evidence-garden",
+          "evidence-stage",
+          "evidence-bridge",
+          "evidence-survey",
+          "evidence-repair",
+          "evidence-birds",
+          "evidence-museum",
+          "evidence-podcast",
+          "evidence-uniform",
+          "evidence-route"
+        ]
+      }
+    ],
+    "lesson": "https://kitaalef.com/learn/reading-claims-evidence",
+    "linksFromLesson": [
+      "evidence-library",
+      "evidence-garden",
+      "evidence-stage",
+      "evidence-bridge",
+      "evidence-survey",
+      "evidence-repair",
+      "evidence-birds",
+      "evidence-museum",
+      "evidence-podcast",
+      "evidence-uniform",
+      "evidence-route"
+    ]
+  },
+  "liveChecks": {
+    "checkedUTC": "2026-12-14T23:51:52.082130+00:00",
+    "changes": [
+      [
+        [
+          "ז",
+          "עברית",
+          "בסיס",
+          106
+        ],
+        11
+      ],
+      [
+        [
+          "ז",
+          "עברית",
+          "ביניים",
+          107
+        ],
+        11
+      ],
+      [
+        [
+          "ז",
+          "עברית",
+          "יישום",
+          107
+        ],
+        11
+      ],
+      [
+        [
+          "ז",
+          "עברית",
+          "העמקה",
+          106
+        ],
+        11
+      ],
+      [
+        [
+          "ז",
+          "עברית ואוריינות",
+          "בסיס",
+          11
+        ],
+        11
+      ],
+      [
+        [
+          "ז",
+          "עברית ואוריינות",
+          "ביניים",
+          11
+        ],
+        11
+      ],
+      [
+        [
+          "ז",
+          "עברית ואוריינות",
+          "יישום",
+          11
+        ],
+        11
+      ],
+      [
+        [
+          "ז",
+          "עברית ואוריינות",
+          "העמקה",
+          11
+        ],
+        11
+      ]
+    ],
+    "lastmod": {
+      "https://kitaalef.com/learn/reading-claims-evidence": "2026-12-14",
+      "https://kitaalef.com/worksheets/evidence-library": "2026-12-14",
+      "https://kitaalef.com/worksheets/evidence-garden": "2026-12-14",
+      "https://kitaalef.com/worksheets/evidence-stage": "2026-12-14",
+      "https://kitaalef.com/worksheets/evidence-bridge": "2026-12-14",
+      "https://kitaalef.com/worksheets/evidence-survey": "2026-12-14",
+      "https://kitaalef.com/worksheets/evidence-repair": "2026-12-14",
+      "https://kitaalef.com/worksheets/evidence-birds": "2026-12-14",
+      "https://kitaalef.com/worksheets/evidence-museum": "2026-12-14",
+      "https://kitaalef.com/worksheets/evidence-podcast": "2026-12-14",
+      "https://kitaalef.com/worksheets/evidence-uniform": "2026-12-14",
+      "https://kitaalef.com/worksheets/evidence-route": "2026-12-14"
+    },
+    "headingsAndTitles": true,
+    "previewAlt": true
+  },
+  "gradeAndLessonCatalogs": [
+    {
+      "url": "https://kitaalef.com/worksheets/grades/7",
+      "worksheetLinks": 11,
+      "linksLesson": false
+    },
+    {
+      "url": "https://kitaalef.com/worksheets?band=%D7%96&subject=%D7%A2%D7%91%D7%A8%D7%99%D7%AA+%D7%95%D7%90%D7%95%D7%A8%D7%99%D7%99%D7%A0%D7%95%D7%AA",
+      "worksheetLinks": 11,
+      "linksLesson": false
+    },
+    {
+      "url": "https://kitaalef.com/learn?band=%D7%96&subject=%D7%A2%D7%91%D7%A8%D7%99%D7%AA+%D7%95%D7%90%D7%95%D7%A8%D7%99%D7%99%D7%A0%D7%95%D7%AA",
+      "worksheetLinks": 11,
+      "linksLesson": true
+    }
+  ],
+  "searchAndGradeChecks": {
+    "checkedUTC": "2026-12-14T23:52:32.748361+00:00",
+    "broadFilters": [
+      {
+        "level": "",
+        "pages": 3,
+        "count": 108,
+        "url": "https://kitaalef.com/worksheets?band=%D7%96&subject=%D7%A2%D7%91%D7%A8%D7%99%D7%AA"
+      },
+      {
+        "level": "בסיס",
+        "pages": 3,
+        "count": 106,
+        "url": "https://kitaalef.com/worksheets?band=%D7%96&subject=%D7%A2%D7%91%D7%A8%D7%99%D7%AA&level=%D7%91%D7%A1%D7%99%D7%A1"
+      },
+      {
+        "level": "ביניים",
+        "pages": 3,
+        "count": 107,
+        "url": "https://kitaalef.com/worksheets?band=%D7%96&subject=%D7%A2%D7%91%D7%A8%D7%99%D7%AA&level=%D7%91%D7%99%D7%A0%D7%99%D7%99%D7%9D"
+      },
+      {
+        "level": "יישום",
+        "pages": 3,
+        "count": 107,
+        "url": "https://kitaalef.com/worksheets?band=%D7%96&subject=%D7%A2%D7%91%D7%A8%D7%99%D7%AA&level=%D7%99%D7%99%D7%A9%D7%95%D7%9D"
+      },
+      {
+        "level": "העמקה",
+        "pages": 3,
+        "count": 106,
+        "url": "https://kitaalef.com/worksheets?band=%D7%96&subject=%D7%A2%D7%91%D7%A8%D7%99%D7%AA&level=%D7%94%D7%A2%D7%9E%D7%A7%D7%94"
+      }
+    ],
+    "absentFromOtherGrades": [
+      "ו",
+      "ח",
+      "ט"
+    ],
+    "allPassagesVisible": true,
+    "titleQueries": [
+      "evidence-library",
+      "evidence-garden",
+      "evidence-stage",
+      "evidence-bridge",
+      "evidence-survey",
+      "evidence-repair",
+      "evidence-birds",
+      "evidence-museum",
+      "evidence-podcast",
+      "evidence-uniform",
+      "evidence-route"
+    ]
+  },
+  "publicDiscovery": "Checked 15 sitemaps and 12 requested pages. Indexing unverified.",
+  "maps": [
+    {
+      "url": "https://kitaalef.com/sitemap.xml",
+      "result": "pass"
+    },
+    {
+      "url": "https://kitaalef.com/sitemaps/site.xml",
+      "entries": 27,
+      "result": "pass"
+    },
+    {
+      "url": "https://kitaalef.com/sitemaps/learning.xml",
+      "entries": 2038,
+      "result": "pass"
+    },
+    {
+      "url": "https://kitaalef.com/sitemaps/worksheets.xml",
+      "entries": 5830,
+      "result": "pass"
+    },
+    {
+      "url": "https://kitaalef.com/sitemaps/kindergarten.xml",
+      "entries": 402,
+      "result": "pass"
+    },
+    {
+      "url": "https://kitaalef.com/sitemaps/teachers.xml",
+      "entries": 7,
+      "result": "pass"
+    },
+    {
+      "url": "https://kitaalef.com/sitemaps/parents.xml",
+      "entries": 9,
+      "result": "pass"
+    },
+    {
+      "url": "https://kitaalef.com/sitemaps/students.xml",
+      "entries": 1,
+      "result": "pass"
+    },
+    {
+      "url": "https://kitaalef.com/sitemaps/exams.xml",
+      "entries": 2,
+      "result": "pass"
+    },
+    {
+      "url": "https://kitaalef.com/sitemaps/games.xml",
+      "entries": 33,
+      "result": "pass"
+    },
+    {
+      "url": "https://kitaalef.com/sitemaps/tools.xml",
+      "entries": 272,
+      "result": "pass"
+    },
+    {
+      "url": "https://kitaalef.com/sitemaps/calendar.xml",
+      "entries": 301,
+      "result": "pass"
+    },
+    {
+      "url": "https://kitaalef.com/sitemaps/magazine.xml",
+      "entries": 2257,
+      "result": "pass"
+    },
+    {
+      "url": "https://kitaalef.com/sitemaps/news.xml",
+      "entries": 44,
+      "result": "pass"
+    },
+    {
+      "url": "https://kitaalef.com/sitemaps/recent-news.xml",
+      "entries": 41,
+      "result": "pass"
+    },
+    {
+      "url": "https://kitaalef.com/sitemaps/languages.xml",
+      "entries": 15,
+      "result": "pass"
+    }
+  ],
+  "inventory": {
+    "checked": "2026-12-14T23:51:17.417260+00:00",
+    "release": "d83ee006baf9bf447b2935e500d911d9d6e4e2e9",
+    "distinct": 11238,
+    "files": {
+      "https://kitaalef.com/sitemaps/site.xml": 27,
+      "https://kitaalef.com/sitemaps/learning.xml": 2038,
+      "https://kitaalef.com/sitemaps/worksheets.xml": 5830,
+      "https://kitaalef.com/sitemaps/kindergarten.xml": 402,
+      "https://kitaalef.com/sitemaps/teachers.xml": 7,
+      "https://kitaalef.com/sitemaps/parents.xml": 9,
+      "https://kitaalef.com/sitemaps/students.xml": 1,
+      "https://kitaalef.com/sitemaps/exams.xml": 2,
+      "https://kitaalef.com/sitemaps/games.xml": 33,
+      "https://kitaalef.com/sitemaps/tools.xml": 272,
+      "https://kitaalef.com/sitemaps/calendar.xml": 301,
+      "https://kitaalef.com/sitemaps/magazine.xml": 2257,
+      "https://kitaalef.com/sitemaps/news.xml": 44,
+      "https://kitaalef.com/sitemaps/recent-news.xml": 41,
+      "https://kitaalef.com/sitemaps/languages.xml": 15
+    }
+  },
+  "homepage": [
+    {
+      "width": 320,
+      "counters": [
+        "2,037",
+        "5,726",
+        "2,257",
+        "400",
+        "32"
+      ],
+      "overflow": false,
+      "axe": [],
+      "visible": [
+        true,
+        true,
+        true,
+        true,
+        true
+      ]
+    },
+    {
+      "width": 390,
+      "counters": [
+        "2,037",
+        "5,726",
+        "2,257",
+        "400",
+        "32"
+      ],
+      "overflow": false,
+      "axe": [],
+      "visible": [
+        true,
+        true,
+        true,
+        true,
+        true
+      ]
+    },
+    {
+      "width": 430,
+      "counters": [
+        "2,037",
+        "5,726",
+        "2,257",
+        "400",
+        "32"
+      ],
+      "overflow": false,
+      "axe": [],
+      "visible": [
+        true,
+        true,
+        true,
+        true,
+        true
+      ]
+    },
+    {
+      "width": 768,
+      "counters": [
+        "2,037",
+        "5,726",
+        "2,257",
+        "400",
+        "32"
+      ],
+      "overflow": false,
+      "axe": [],
+      "visible": [
+        true,
+        true,
+        true,
+        true,
+        true
+      ]
+    },
+    {
+      "width": 1440,
+      "counters": [
+        "2,037",
+        "5,726",
+        "2,257",
+        "400",
+        "32"
+      ],
+      "overflow": false,
+      "axe": [],
+      "visible": [
+        true,
+        true,
+        true,
+        true,
+        true
+      ]
+    }
+  ],
+  "browser": {
+    "rows": [
+      {
+        "width": 320,
+        "rtl": true,
+        "card": true,
+        "detail": true,
+        "keyboardZoomFocus": true,
+        "saveGated": true,
+        "retryTested": true
+      },
+      {
+        "width": 390,
+        "rtl": true,
+        "card": true,
+        "detail": true,
+        "keyboardZoomFocus": true,
+        "saveGated": true,
+        "retryTested": false
+      },
+      {
+        "width": 430,
+        "rtl": true,
+        "card": true,
+        "detail": true,
+        "keyboardZoomFocus": true,
+        "saveGated": true,
+        "retryTested": false
+      },
+      {
+        "width": 768,
+        "rtl": true,
+        "card": true,
+        "detail": true,
+        "keyboardZoomFocus": true,
+        "saveGated": true,
+        "retryTested": false
+      },
+      {
+        "width": 1440,
+        "rtl": true,
+        "card": true,
+        "detail": true,
+        "keyboardZoomFocus": true,
+        "saveGated": true,
+        "retryTested": false
+      }
+    ],
+    "axe": [
+      {
+        "url": "https://kitaalef.com/worksheets?band=%D7%96&subject=%D7%A2%D7%91%D7%A8%D7%99%D7%AA+%D7%95%D7%90%D7%95%D7%A8%D7%99%D7%99%D7%A0%D7%95%D7%AA",
+        "passed": 28,
+        "violations": [],
+        "manual": [
+          "color-contrast",
+          "label-content-name-mismatch"
+        ]
+      },
+      {
+        "url": "https://kitaalef.com/worksheets/evidence-library",
+        "passed": 28,
+        "violations": [],
+        "manual": [
+          "color-contrast",
+          "label-content-name-mismatch"
+        ]
+      },
+      {
+        "url": "https://kitaalef.com/learn/reading-claims-evidence",
+        "passed": 26,
+        "violations": [],
+        "manual": [
+          "color-contrast",
+          "label-content-name-mismatch"
+        ]
+      }
+    ]
+  },
+  "details": [
+    {
+      "slug": "evidence-library",
+      "keyboardZoomAndFocus": true,
+      "title": "מי באמת נשאר בספרייה?",
+      "width": 320,
+      "alt": "העמוד הראשון של מי באמת נשאר בספרייה? עם סימן המים של KitaAlef",
+      "violations": [],
+      "manual": [
+        "color-contrast",
+        "label-content-name-mismatch"
+      ]
+    },
+    {
+      "slug": "evidence-garden",
+      "keyboardZoomAndFocus": true,
+      "title": "האם הצל הציל את השתילים?",
+      "width": 320,
+      "alt": "העמוד הראשון של האם הצל הציל את השתילים? עם סימן המים של KitaAlef",
+      "violations": [],
+      "manual": [
+        "color-contrast",
+        "label-content-name-mismatch"
+      ]
+    },
+    {
+      "slug": "evidence-stage",
+      "keyboardZoomAndFocus": true,
+      "title": "מי זכאי לכרטיס למופע?",
+      "width": 320,
+      "alt": "העמוד הראשון של מי זכאי לכרטיס למופע? עם סימן המים של KitaAlef",
+      "violations": [],
+      "manual": [
+        "color-contrast",
+        "label-content-name-mismatch"
+      ]
+    },
+    {
+      "slug": "evidence-bridge",
+      "keyboardZoomAndFocus": true,
+      "title": "איזו הודעה על הגשר תקפה?",
+      "width": 320,
+      "alt": "העמוד הראשון של איזו הודעה על הגשר תקפה? עם סימן המים של KitaAlef",
+      "violations": [],
+      "manual": [
+        "color-contrast",
+        "label-content-name-mismatch"
+      ]
+    },
+    {
+      "slug": "evidence-survey",
+      "keyboardZoomAndFocus": true,
+      "title": "האם כל השכבה רוצה גינה?",
+      "width": 320,
+      "alt": "העמוד הראשון של האם כל השכבה רוצה גינה? עם סימן המים של KitaAlef",
+      "violations": [],
+      "manual": [
+        "color-contrast",
+        "label-content-name-mismatch"
+      ]
+    },
+    {
+      "slug": "evidence-repair",
+      "keyboardZoomAndFocus": true,
+      "title": "מה מבטיחה מודעת התיקונים?",
+      "width": 320,
+      "alt": "העמוד הראשון של מה מבטיחה מודעת התיקונים? עם סימן המים של KitaAlef",
+      "violations": [],
+      "manual": [
+        "color-contrast",
+        "label-content-name-mismatch"
+      ]
+    },
+    {
+      "slug": "evidence-birds",
+      "keyboardZoomAndFocus": true,
+      "title": "הספירה החסרה על הגג",
+      "width": 320,
+      "alt": "העמוד הראשון של הספירה החסרה על הגג עם סימן המים של KitaAlef",
+      "violations": [],
+      "manual": [
+        "color-contrast",
+        "label-content-name-mismatch"
+      ]
+    },
+    {
+      "slug": "evidence-museum",
+      "keyboardZoomAndFocus": true,
+      "title": "שני קולות על הסיור במוזיאון",
+      "width": 320,
+      "alt": "העמוד הראשון של שני קולות על הסיור במוזיאון עם סימן המים של KitaAlef",
+      "violations": [],
+      "manual": [
+        "color-contrast",
+        "label-content-name-mismatch"
+      ]
+    },
+    {
+      "slug": "evidence-podcast",
+      "keyboardZoomAndFocus": true,
+      "title": "מה נשמט מהציטוט בתסכית?",
+      "width": 320,
+      "alt": "העמוד הראשון של מה נשמט מהציטוט בתסכית? עם סימן המים של KitaAlef",
+      "violations": [],
+      "manual": [
+        "color-contrast",
+        "label-content-name-mismatch"
+      ]
+    },
+    {
+      "slug": "evidence-uniform",
+      "keyboardZoomAndFocus": true,
+      "title": "מה באמת הוחלט על החולצה?",
+      "width": 320,
+      "alt": "העמוד הראשון של מה באמת הוחלט על החולצה? עם סימן המים של KitaAlef",
+      "violations": [],
+      "manual": [
+        "color-contrast",
+        "label-content-name-mismatch"
+      ]
+    },
+    {
+      "slug": "evidence-route",
+      "keyboardZoomAndFocus": true,
+      "title": "איזה שביל באמת קצר יותר?",
+      "width": 320,
+      "alt": "העמוד הראשון של איזה שביל באמת קצר יותר? עם סימן המים של KitaAlef",
+      "violations": [],
+      "manual": [
+        "color-contrast",
+        "label-content-name-mismatch"
+      ]
+    }
+  ],
+  "installed": {
+    "release": "d83ee006baf9bf447b2935e500d911d9d6e4e2e9",
+    "manifestId": "https://kitaalef.com/",
+    "registration": {
+      "badgeCount": 0,
+      "fileHandlers": []
+    },
+    "pages": [
+      {
+        "name": "installed-pwa-navigation",
+        "url": "https://kitaalef.com/worksheets?band=%D7%96&subject=%D7%A2%D7%91%D7%A8%D7%99%D7%AA+%D7%95%D7%90%D7%95%D7%A8%D7%99%D7%99%D7%A0%D7%95%D7%AA",
+        "width": 420,
+        "standalone": true
+      },
+      {
+        "name": "installed-pwa-worksheet",
+        "url": "https://kitaalef.com/worksheets/evidence-library",
+        "width": 420,
+        "standalone": true
+      },
+      {
+        "name": "installed-pwa-registration",
+        "url": "https://kitaalef.com/worksheets/evidence-library",
+        "width": 420,
+        "standalone": true
+      }
+    ]
+  },
+  "access": {
+    "anonymousAction": 401,
+    "anonymousPDF": 401,
+    "peerPDF": 403,
+    "ownerPDF": 200,
+    "cache": "no-store"
+  },
+  "pdfs": [
+    {
+      "slug": "evidence-library",
+      "tasks": 4,
+      "pages": 2,
+      "qr": [
+        {
+          "page": 1,
+          "url": "https://kitaalef.com/worksheets/evidence-library"
+        },
+        {
+          "page": 2,
+          "url": "https://kitaalef.com/worksheets/evidence-library"
+        }
+      ],
+      "signedContentHash": "9351b25a0c7885defdc556fab66adb1e734dfe0186783b5d5ef5ec77270f49f0",
+      "previewHash": "8809f31e1e592d2242a7301a6834a6b6d6574d1e9a8f5881de2926221ccb2668",
+      "bodyPixelDifference": 0.981,
+      "watermarks": 2,
+      "logos": 2,
+      "curriculumLinks": 2,
+      "unclipped": true,
+      "previewQR": "https://kitaalef.com/worksheets/evidence-library"
+    },
+    {
+      "slug": "evidence-garden",
+      "tasks": 4,
+      "pages": 2,
+      "qr": [
+        {
+          "page": 1,
+          "url": "https://kitaalef.com/worksheets/evidence-garden"
+        },
+        {
+          "page": 2,
+          "url": "https://kitaalef.com/worksheets/evidence-garden"
+        }
+      ],
+      "signedContentHash": "e6447931dcd0bfd67c0761c56a9e511e8799a9d59b6af9fc9029d37b96b3aac0",
+      "previewHash": "eabe35e02d8c79708448d0416b5f7aa356c2d8c272fb94ae8e025e8d8464d80e",
+      "bodyPixelDifference": 0.954,
+      "watermarks": 2,
+      "logos": 2,
+      "curriculumLinks": 2,
+      "unclipped": true,
+      "previewQR": "https://kitaalef.com/worksheets/evidence-garden"
+    },
+    {
+      "slug": "evidence-stage",
+      "tasks": 4,
+      "pages": 2,
+      "qr": [
+        {
+          "page": 1,
+          "url": "https://kitaalef.com/worksheets/evidence-stage"
+        },
+        {
+          "page": 2,
+          "url": "https://kitaalef.com/worksheets/evidence-stage"
+        }
+      ],
+      "signedContentHash": "e81916b1f496c0e3c4f33fe0ddc94e6e33ba1a6e33dc2eb809308f32418566c7",
+      "previewHash": "083b8378b0c1b36226207f9547fc7530e7dbdd3780655a5415a417adedb4517c",
+      "bodyPixelDifference": 0.972,
+      "watermarks": 2,
+      "logos": 2,
+      "curriculumLinks": 2,
+      "unclipped": true,
+      "previewQR": "https://kitaalef.com/worksheets/evidence-stage"
+    },
+    {
+      "slug": "evidence-bridge",
+      "tasks": 4,
+      "pages": 2,
+      "qr": [
+        {
+          "page": 1,
+          "url": "https://kitaalef.com/worksheets/evidence-bridge"
+        },
+        {
+          "page": 2,
+          "url": "https://kitaalef.com/worksheets/evidence-bridge"
+        }
+      ],
+      "signedContentHash": "8261a5147ec1d98b023d2eb62688809e4c375292f81515035cd9ce73c5448e48",
+      "previewHash": "930c5f6ba67e71a58ffdd2bdec1bb7f470bd89ede7c71da5f1b6c30125293059",
+      "bodyPixelDifference": 1.103,
+      "watermarks": 2,
+      "logos": 2,
+      "curriculumLinks": 2,
+      "unclipped": true,
+      "previewQR": "https://kitaalef.com/worksheets/evidence-bridge"
+    },
+    {
+      "slug": "evidence-survey",
+      "tasks": 4,
+      "pages": 2,
+      "qr": [
+        {
+          "page": 1,
+          "url": "https://kitaalef.com/worksheets/evidence-survey"
+        },
+        {
+          "page": 2,
+          "url": "https://kitaalef.com/worksheets/evidence-survey"
+        }
+      ],
+      "signedContentHash": "65b127b7ffd16a38fff1f24fe7d458668ede422d6bbbf0cd20db8d28af989fd0",
+      "previewHash": "e25331ce4926bfe22d02ec258dc9b1f1ac9a75f52182fc4a6cf4cfad103b08f0",
+      "bodyPixelDifference": 1.005,
+      "watermarks": 2,
+      "logos": 2,
+      "curriculumLinks": 2,
+      "unclipped": true,
+      "previewQR": "https://kitaalef.com/worksheets/evidence-survey"
+    },
+    {
+      "slug": "evidence-repair",
+      "tasks": 4,
+      "pages": 2,
+      "qr": [
+        {
+          "page": 1,
+          "url": "https://kitaalef.com/worksheets/evidence-repair"
+        },
+        {
+          "page": 2,
+          "url": "https://kitaalef.com/worksheets/evidence-repair"
+        }
+      ],
+      "signedContentHash": "9f0129355ceed0fb28ca8e5fed898f6067f2fc15770ec41a082db9f276bb75b6",
+      "previewHash": "79f6c4b664825aba5b50f9cfaf9340330c3fd187b310f4e3d6d021b5a5b76cda",
+      "bodyPixelDifference": 1.078,
+      "watermarks": 2,
+      "logos": 2,
+      "curriculumLinks": 2,
+      "unclipped": true,
+      "previewQR": "https://kitaalef.com/worksheets/evidence-repair"
+    },
+    {
+      "slug": "evidence-birds",
+      "tasks": 4,
+      "pages": 2,
+      "qr": [
+        {
+          "page": 1,
+          "url": "https://kitaalef.com/worksheets/evidence-birds"
+        },
+        {
+          "page": 2,
+          "url": "https://kitaalef.com/worksheets/evidence-birds"
+        }
+      ],
+      "signedContentHash": "960120fcfdc83a2f81b69ab4a48cad9f17da16f093f1f40ae29f0d9f4f25a8e7",
+      "previewHash": "dae47b9fdfbc3eab3c4250b6eeb407ed74b15ec6d30ef45fb84113c5f1166b1f",
+      "bodyPixelDifference": 1.024,
+      "watermarks": 2,
+      "logos": 2,
+      "curriculumLinks": 2,
+      "unclipped": true,
+      "previewQR": "https://kitaalef.com/worksheets/evidence-birds"
+    },
+    {
+      "slug": "evidence-museum",
+      "tasks": 4,
+      "pages": 2,
+      "qr": [
+        {
+          "page": 1,
+          "url": "https://kitaalef.com/worksheets/evidence-museum"
+        },
+        {
+          "page": 2,
+          "url": "https://kitaalef.com/worksheets/evidence-museum"
+        }
+      ],
+      "signedContentHash": "0addb6e1d7148e29777089e8dcc79525617448c7d5d30833a5bc4a146429f995",
+      "previewHash": "e690653cd05570a96920a8c26bab9059d0a2f41019b56c9d036c71661e15f236",
+      "bodyPixelDifference": 1.119,
+      "watermarks": 2,
+      "logos": 2,
+      "curriculumLinks": 2,
+      "unclipped": true,
+      "previewQR": "https://kitaalef.com/worksheets/evidence-museum"
+    },
+    {
+      "slug": "evidence-podcast",
+      "tasks": 4,
+      "pages": 2,
+      "qr": [
+        {
+          "page": 1,
+          "url": "https://kitaalef.com/worksheets/evidence-podcast"
+        },
+        {
+          "page": 2,
+          "url": "https://kitaalef.com/worksheets/evidence-podcast"
+        }
+      ],
+      "signedContentHash": "08fc058eb47b3b36d43405e8f09f2f75c858a9af8498edf41b88ba0a26cd91ea",
+      "previewHash": "c33cf8adc767460b51fc2cbbab55a203acebe6c7cc0789e97dc0efb0be389f21",
+      "bodyPixelDifference": 1.036,
+      "watermarks": 2,
+      "logos": 2,
+      "curriculumLinks": 2,
+      "unclipped": true,
+      "previewQR": "https://kitaalef.com/worksheets/evidence-podcast"
+    },
+    {
+      "slug": "evidence-uniform",
+      "tasks": 4,
+      "pages": 2,
+      "qr": [
+        {
+          "page": 1,
+          "url": "https://kitaalef.com/worksheets/evidence-uniform"
+        },
+        {
+          "page": 2,
+          "url": "https://kitaalef.com/worksheets/evidence-uniform"
+        }
+      ],
+      "signedContentHash": "587fe752760a3944f890aec7896dde26c62e47ad762389a5ad913c3012824773",
+      "previewHash": "9786f5bd939706cba2042d03f0ccd0e2ba07895d50f785e4d981b8528e1f766f",
+      "bodyPixelDifference": 1.112,
+      "watermarks": 2,
+      "logos": 2,
+      "curriculumLinks": 2,
+      "unclipped": true,
+      "previewQR": "https://kitaalef.com/worksheets/evidence-uniform"
+    },
+    {
+      "slug": "evidence-route",
+      "tasks": 4,
+      "pages": 2,
+      "qr": [
+        {
+          "page": 1,
+          "url": "https://kitaalef.com/worksheets/evidence-route"
+        },
+        {
+          "page": 2,
+          "url": "https://kitaalef.com/worksheets/evidence-route"
+        }
+      ],
+      "signedContentHash": "c30c0cc594afe2600bf14943996cdf64ecad6f3b5ff77e53b641589412e09bf2",
+      "previewHash": "3a8944fb6acc8fc8dec7e4bd9ace1d55a88fd3382ae1a489b596d52f86fa9b7b",
+      "bodyPixelDifference": 1.015,
+      "watermarks": 2,
+      "logos": 2,
+      "curriculumLinks": 2,
+      "unclipped": true,
+      "previewQR": "https://kitaalef.com/worksheets/evidence-route"
+    }
+  ],
+  "openPaths": [
+    "/ar/news",
+    "/ar/news/bampfa-film-archive-class",
+    "/ar/news/berkeley-clocks-in-orbit",
+    "/ar/news/berkeley-ukraine-library-search",
+    "/ar/news/boise-baja-team-clock",
+    "/ar/news/braude-ai-exponential-growth-class",
+    "/ar/news/braude-patent-application-headline",
+    "/ar/news/cordoba-ai-historical-spelling",
+    "/ar/news/ecu-score-scholarships",
+    "/ar/news/rise-research-school-day",
+    "/ar/news/uwf-fisheries-robot-hand",
+    "/ar/stock-market-for-kids",
+    "/ar/stock-market-for-kids/charts",
+    "/en/news",
+    "/en/news/bampfa-film-archive-class",
+    "/en/news/berkeley-clocks-in-orbit",
+    "/en/news/berkeley-ukraine-library-search",
+    "/en/news/boise-baja-team-clock",
+    "/en/news/braude-ai-exponential-growth-class",
+    "/en/news/braude-patent-application-headline",
+    "/en/news/cordoba-ai-historical-spelling",
+    "/en/news/ecu-score-scholarships",
+    "/en/news/rise-research-school-day",
+    "/en/news/uwf-fisheries-robot-hand",
+    "/en/stock-market-for-kids",
+    "/en/stock-market-for-kids/charts",
+    "/games/ten-bus",
+    "/learn/calendar-month-lengths",
+    "/learn/change-from-fifty-count-up",
+    "/learn/change-from-twenty-shekels",
+    "/learn/circle-area-radius",
+    "/learn/competitive-market-welfare",
+    "/learn/cooling-intervals",
+    "/learn/coordinate-reflection",
+    "/learn/count-on-from-bigger-addend",
+    "/learn/cube-edge-doubling",
+    "/learn/cylinder-label-lateral-area",
+    "/learn/days-between-dates",
+    "/learn/degrees-minutes-seconds-map",
+    "/learn/distance-two-points-pythagoras",
+    "/learn/division-question-units",
+    "/learn/double-one-halve-other",
+    "/learn/ean-thirteen-check-digit",
+    "/learn/elapsed-minutes-within-hour",
+    "/learn/equal-groups-times-story",
+    "/learn/equals-sign-both-sides",
+    "/learn/even-odd-pairs",
+    "/learn/first-number-notebook",
+    "/learn/fraction-units-and-wholes",
+    "/learn/gamblers-fallacy-coin-streak",
+    "/learn/grade-one-shapes-on-the-paper-table",
+    "/learn/grade-two-rectangle-rows-and-shares",
+    "/learn/greater-less-signs-crocodile",
+    "/learn/groups-and-products",
+    "/learn/halve-tens-and-ones-separately",
+    "/learn/hundreds-regroup-as-tens",
+    "/learn/inverse-proportion-pumps-hours",
+    "/learn/israeli-coins-make-amount",
+    "/learn/linear-equation-with-brackets",
+    "/learn/make-ten-bridge-addition",
+    "/learn/mean-from-data-tables",
+    "/learn/minutes-to-next-hour",
+    "/learn/near-doubles-add-one",
+    "/learn/negative-base-square-order",
+    "/learn/number-line-hops-to-twenty",
+    "/learn/odd-plus-odd-makes-even",
+    "/learn/order-of-discounts",
+    "/learn/parallel-line-similar-triangles",
+    "/learn/percent-up-then-down",
+    "/learn/polygon-interior-angle-sum",
+    "/learn/pythagoras-diagonal-shortcut",
+    "/learn/pythagoras-ladder-wall",
+    "/learn/pythagorean-converse-right-angle",
+    "/learn/ratio-and-reference-whole",
+    "/learn/reading-claims-evidence",
+    "/learn/reading-school-timetables",
+    "/learn/rel-freq-estimate",
+    "/learn/rhythm-phase",
+    "/learn/ring-area-annulus",
+    "/learn/same-numerator-compare",
+    "/learn/scientific-notation-multiply",
+    "/learn/scientific-notation-powers-ten",
+    "/learn/similar-triangles-shadow-height",
+    "/learn/skip-count-by-fives-ones-digit",
+    "/learn/subtract-down-through-ten",
+    "/learn/take-away-subtraction-story",
+    "/learn/two-coins-sample-space",
+    "/learn/two-dice-difference-table",
+    "/learn/two-dice-sum-table",
+    "/learn/two-digit-strategies",
+    "/learn/weekday-clues",
+    "/magazine/family-daycare-handover",
+    "/magazine/first-garden-photo-route",
+    "/magazine/first-grade-reading-pause",
+    "/magazine/grade-three-soil-observation",
+    "/magazine/kindergarten-pack-by-clue",
+    "/magazine/preschool-sound-delivery",
+    "/magazine/private-garden-compare-days",
+    "/magazine/second-grade-change-at-kiosk",
+    "/news",
+    "/news/bampfa-film-archive-class",
+    "/news/berkeley-clocks-in-orbit",
+    "/news/berkeley-ukraine-library-search",
+    "/news/boise-baja-team-clock",
+    "/news/braude-ai-exponential-growth-class",
+    "/news/braude-patent-application-headline",
+    "/news/cordoba-ai-historical-spelling",
+    "/news/ecu-score-scholarships",
+    "/news/editorial",
+    "/news/rise-research-school-day",
+    "/news/uwf-fisheries-robot-hand",
+    "/parents/gan-hova",
+    "/parents/gan-prati",
+    "/parents/gan-trom-hova",
+    "/parents/gan-trom-trom-hova",
+    "/parents/kita-alef",
+    "/parents/kita-bet",
+    "/parents/kita-gimel",
+    "/parents/mishpahton",
+    "/ru/news",
+    "/ru/news/bampfa-film-archive-class",
+    "/ru/news/berkeley-clocks-in-orbit",
+    "/ru/news/berkeley-ukraine-library-search",
+    "/ru/news/boise-baja-team-clock",
+    "/ru/news/braude-ai-exponential-growth-class",
+    "/ru/news/braude-patent-application-headline",
+    "/ru/news/cordoba-ai-historical-spelling",
+    "/ru/news/ecu-score-scholarships",
+    "/ru/news/rise-research-school-day",
+    "/ru/news/uwf-fisheries-robot-hand",
+    "/ru/stock-market-for-kids",
+    "/ru/stock-market-for-kids/charts",
+    "/stock-market-for-kids",
+    "/stock-market-for-kids/charts",
+    "/worksheets/aquarium-fill-line",
+    "/worksheets/calendar-art",
+    "/worksheets/calendar-bridges",
+    "/worksheets/calendar-bus",
+    "/worksheets/calendar-camp",
+    "/worksheets/calendar-clubs",
+    "/worksheets/calendar-garden",
+    "/worksheets/calendar-library",
+    "/worksheets/calendar-parcels",
+    "/worksheets/calendar-post",
+    "/worksheets/calendar-theatre",
+    "/worksheets/evidence-birds",
+    "/worksheets/evidence-bridge",
+    "/worksheets/evidence-garden",
+    "/worksheets/evidence-library",
+    "/worksheets/evidence-museum",
+    "/worksheets/evidence-podcast",
+    "/worksheets/evidence-repair",
+    "/worksheets/evidence-route",
+    "/worksheets/evidence-stage",
+    "/worksheets/evidence-survey",
+    "/worksheets/evidence-uniform",
+    "/worksheets/fairness-of-two-wheels",
+    "/worksheets/garden-drip-test",
+    "/worksheets/garden-seed-trays",
+    "/worksheets/grid-bike-meeting",
+    "/worksheets/grid-festival-shift",
+    "/worksheets/grid-harbour-beacons",
+    "/worksheets/grid-lake-fold",
+    "/worksheets/grid-market-detour",
+    "/worksheets/grid-orchard-fence",
+    "/worksheets/grid-park-inset",
+    "/worksheets/grid-picnic-plots",
+    "/worksheets/grid-river-crossing",
+    "/worksheets/grid-trail-scale",
+    "/worksheets/kiln-clay-cutting",
+    "/worksheets/layered-cube-exhibit",
+    "/worksheets/library-display-draw",
+    "/worksheets/market-ceiling",
+    "/worksheets/market-floor",
+    "/worksheets/market-imports",
+    "/worksheets/market-monopoly",
+    "/worksheets/market-noise",
+    "/worksheets/market-printing",
+    "/worksheets/market-studios",
+    "/worksheets/market-subsidy",
+    "/worksheets/market-tax",
+    "/worksheets/market-training",
+    "/worksheets/mean-archive-boxes",
+    "/worksheets/mean-choir-groups",
+    "/worksheets/mean-courtyard",
+    "/worksheets/mean-missing-walk",
+    "/worksheets/mean-parcel-edit",
+    "/worksheets/mean-reading-club",
+    "/worksheets/mean-relay-jumps",
+    "/worksheets/mean-scale-check",
+    "/worksheets/mean-seed-trays",
+    "/worksheets/mean-weather-log",
+    "/worksheets/missing-box-height",
+    "/worksheets/months-bakery",
+    "/worksheets/months-journal",
+    "/worksheets/months-mosaic",
+    "/worksheets/months-observatory",
+    "/worksheets/months-orchard",
+    "/worksheets/months-repairs",
+    "/worksheets/months-shifts",
+    "/worksheets/months-stamps",
+    "/worksheets/months-tickets",
+    "/worksheets/months-trail",
+    "/worksheets/months-weekends",
+    "/worksheets/museum-audio-choices",
+    "/worksheets/orchard-crate-packing",
+    "/worksheets/packing-same-volume",
+    "/worksheets/paired-spinner-sums",
+    "/worksheets/picnic-drink-station",
+    "/worksheets/rain-barrel-transfer",
+    "/worksheets/relay-order-lottery",
+    "/worksheets/rover-distance-draw",
+    "/worksheets/stairs-of-unit-blocks",
+    "/worksheets/studio-light-pairs",
+    "/worksheets/tile-bag-protocol",
+    "/worksheets/time-clock-repair",
+    "/worksheets/time-ferry-connection",
+    "/worksheets/time-library-desk",
+    "/worksheets/time-mobile-library",
+    "/worksheets/time-museum-buses",
+    "/worksheets/time-oven-batches",
+    "/worksheets/time-relay-clock",
+    "/worksheets/time-studio-overlap",
+    "/worksheets/time-theatre-reset",
+    "/worksheets/time-water-turns",
+    "/worksheets/weather-station-simulation",
+    "/worksheets/weekday-bread",
+    "/worksheets/weekday-bus",
+    "/worksheets/weekday-keys",
+    "/worksheets/weekday-kite",
+    "/worksheets/weekday-pond",
+    "/worksheets/weekday-puppet",
+    "/worksheets/weekday-rhythm",
+    "/worksheets/weekday-seeds",
+    "/worksheets/weekday-shadows",
+    "/worksheets/weekday-soup"
+  ],
+  "search": {
+    "render": "dep-dcg7polbedkc73f4fh90",
+    "switch": "Six progress checks returned HTTP 502 during the switch. The live release then matched the expected commit and passed verification.",
+    "dateUTC": "2026-12-14",
+    "google": {
+      "sitemapSubmissionTime": "06:30:04",
+      "submittedSitemaps": 1,
+      "inspectionBatches": 8,
+      "urlsPerBatch": 150,
+      "lastRun": "01:28:45",
+      "indexedAtLastRun": 2573,
+      "inventoryAtLastRun": 11060,
+      "beforeRelease": true
+    },
+    "indexNow": {
+      "priorRun": "23:19:53",
+      "priorKnown": 11226,
+      "priorSubmitted": 11
+    },
+    "note": "On 14 December UTC the existing Search Console job completed eight inspection batches of 150 by 01:28:45, reaching the daily limit. That snapshot reported 2,573 indexed among 11,060 then known. One sitemap submission was logged at 06:30:04. IndexNow reported 11 URLs submitted at 23:19:53 with 11,226 known before this release. No later batch receipt was visible as of 23:52 UTC. All twelve new URLs are pending submission verification and individual inspection within the existing limits."
+  }
+}
