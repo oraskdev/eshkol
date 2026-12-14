@@ -1,7 +1,7 @@
 {
   "specification": "Master Completion, Growth Intelligence & Autonomous Operations, sections 1–26",
-  "verifiedAt": "2026-12-14T17:18:29.461465+00:00",
-  "verifiedRelease": "05652f86833868714d4715b9ea8e2ac3bd0d2d37",
+  "verifiedAt": "2026-12-14T18:29:19.004073+00:00",
+  "verifiedRelease": "1dd49246f496ac0f179c978eef4a2c15be0721ce",
   "worksheetsAutomation": "Automation_e58f29f628588191a7618304ed85e1d5",
   "growthAutomation": "Automation_129a876ce01081918ed3114a92204970",
   "terms": "Coverage pairs without age-matched primary evidence are tracked separately. Public URLs, distinct worked prompts, explanation sections, computer capabilities and provider index membership are different measurements.",
@@ -15,9 +15,9 @@
       "qualityVerification": "Verified the merged product release and the shared branch history. Preserve independent releases and rollback.",
       "dependencies": "GitHub and Render deployment receipts",
       "status": "verified_release",
-      "productionEvidence": "content/completion/change-lab-live.json",
+      "productionEvidence": "content/completion/group-lab-live.json",
       "nextAction": "Review ancestry, preserve publisher changes and merge tested work.",
-      "lastCheckedAt": "2026-12-14T17:18:29.461465+00:00"
+      "lastCheckedAt": "2026-12-14T18:29:19.004073+00:00"
     },
     {
       "section": "2",
@@ -150,13 +150,13 @@
       "requirement": "Educational library",
       "target": "See numerical targets",
       "verifiedProductionCount": null,
-      "remaining": "46,351 worked exercises remain against the 50,000 target.",
-      "qualityVerification": "Two shopping activities added 24 distinct worked exercises to two existing lessons. Both protected PDFs matched the questions, answers and explanations. All 16 pages passed watermark and QR checks.",
+      "remaining": "46,327 worked exercises remain against the 50,000 target.",
+      "qualityVerification": "Two seed tray activities added 24 distinct worked exercises to two existing lessons. Both protected PDFs matched the questions, answers and explanations. All 16 pages passed watermark and QR checks.",
       "dependencies": "Curriculum, sources and editorial proof",
       "status": "in_progress",
-      "productionEvidence": "content/completion/change-lab-live.json",
+      "productionEvidence": "content/completion/group-lab-live.json",
       "nextAction": "Continue adding original practice to existing lessons with a documented learning gap. Check each numerical result independently and verify the signed print output.",
-      "lastCheckedAt": "2026-12-14T17:18:29.461465+00:00",
+      "lastCheckedAt": "2026-12-14T18:29:19.004073+00:00",
       "clockReadingEvidence": "content/completion/clock-reading-live.json",
       "lengthExplorerEvidence": "content/completion/length-explorer-live.json",
       "massVolumeLabEvidence": "content/completion/mass-volume-lab-live.json",
@@ -286,12 +286,12 @@
       "target": "Independent verified discovery, publishing, corrections and retractions",
       "verifiedProductionCount": null,
       "remaining": "Verify sustained news publication, correction and retraction runs, source review holds and provider receipts.",
-      "qualityVerification": "Verified one new report against its source and RSS, both news sitemaps, public page and linked lesson. Isolated role tests cover stale, empty and fresh news.",
+      "qualityVerification": "2 of two Braude reports verified live. 2 of ten items in the public feed for 14 December. Keep unverified leads on hold and check the next scheduled cycle.",
       "dependencies": "Official sources and Render scheduler",
       "status": "in_progress",
-      "productionEvidence": "content/completion/sampling-news-live.json",
+      "productionEvidence": "content/completion/group-lab-live.json",
       "nextAction": "Review repeated evidence failures from official sources. Verify a new report against its publisher and RSS feed when a fresh eligible record passes the existing review.",
-      "lastCheckedAt": "2026-12-13T08:30:15.692Z",
+      "lastCheckedAt": "2026-12-14T18:29:19.004073+00:00",
       "newsHoldsEvidence": "content/completion/division-news-live.json",
       "newsHoldsVerification": "Verified a previously missed Library of Congress teaching article against the first-party feed. Five isolated holds grouped by four reasons without free text. Live privileged verification remains pending.",
       "draftChecksEvidence": "content/completion/primes-draft-live.json",
@@ -346,9 +346,9 @@
       "qualityVerification": "All 14 content maps and the languages file passed. Both revised lessons and both parent hubs have 14 December dates. Indexing needs provider evidence.",
       "dependencies": "Root index and both provider properties",
       "status": "in_progress",
-      "productionEvidence": "content/completion/change-lab-live.json",
+      "productionEvidence": "content/completion/group-lab-live.json",
       "nextAction": "Attach verified modification metadata to changed static lessons and confirm provider read evidence when authorized.",
-      "lastCheckedAt": "2026-12-14T17:18:29.461465+00:00",
+      "lastCheckedAt": "2026-12-14T18:29:19.004073+00:00",
       "indexingHistoryEvidence": "content/completion/decimal-grids-live.json",
       "indexingHistoryVerification": "Stored Google snapshots separate indexed, inspected and unchecked URLs. Verified missing dates, empty history, stale totals, zero and unknown counts on an isolated database. Live privileged verification remains pending.",
       "inspectionSectionsEvidence": "content/completion/place-value-live.json",
@@ -594,14 +594,14 @@
     },
     "healthyNewsSources": {
       "target": 100,
-      "verifiedProductionCount": 103,
+      "verifiedProductionCount": 101,
       "remaining": 0,
       "qualityVerification": "Current runtime health count. Publication requires independent checks on each source.",
       "dependencies": "Verified educational resources",
       "status": "complete",
-      "productionEvidence": "content/completion/change-lab-live.json",
+      "productionEvidence": "content/completion/group-lab-live.json",
       "nextAction": "Verify current production and complete remaining educational scope",
-      "lastCheckedAt": "2026-12-14T17:18:29.461465+00:00"
+      "lastCheckedAt": "2026-12-14T18:29:19.004073+00:00"
     },
     "publicPagesExcludingNews": {
       "target": 9600,
@@ -638,14 +638,14 @@
     },
     "workedExercises": {
       "target": 50000,
-      "verifiedProductionCount": 3649,
-      "remaining": 46351,
-      "qualityVerification": "Two shopping activities added 24 distinct worked exercises to two existing lessons. Both protected PDFs matched the questions, answers and explanations. All 16 pages passed watermark and QR checks.",
+      "verifiedProductionCount": 3673,
+      "remaining": 46327,
+      "qualityVerification": "Two seed tray activities added 24 distinct worked exercises to two existing lessons. Both protected PDFs matched the questions, answers and explanations. All 16 pages passed watermark and QR checks.",
       "dependencies": "Verified educational resources",
       "status": "in_progress",
-      "productionEvidence": "content/completion/change-lab-live.json",
+      "productionEvidence": "content/completion/group-lab-live.json",
       "nextAction": "Verify current production and complete remaining educational scope",
-      "lastCheckedAt": "2026-12-14T17:18:29.461465+00:00"
+      "lastCheckedAt": "2026-12-14T18:29:19.004073+00:00"
     },
     "detailedExplanations": {
       "target": 1000,
@@ -670,7 +670,7 @@
       "lastCheckedAt": "2026-12-13T11:43:04.744Z"
     }
   },
-  "deployment": "dep-dcg22jc9v7es73aur26g",
+  "deployment": "dep-dcg323vlk1mc73dj6ie0",
   "automationReceipts": [
     {
       "id": "Automation_e58f29f628588191a7618304ed85e1d5",
@@ -2877,7 +2877,7 @@
       "/en/stock-market-for-kids/charts",
       "/ru/stock-market-for-kids/charts"
     ],
-    "nextAction": "The missing dates were reconciled on d286b2e. Keep the two held news sources separate from public URLs. Continue provider checks for the 137 recovered paths plus the six pairing, time and shopping lessons."
+    "nextAction": "Continue quota-limited checks for every openPaths entry in group-lab-live.json, including the 137 recovered paths. Keep held sources separate and recheck following runs against the public feed."
   },
   "pairLabVerification": {
     "verifiedAt": "2026-12-14T15:26:19.661567+00:00",
@@ -2922,6 +2922,23 @@
       "/learn/change-from-fifty-count-up",
       "/parents/kita-bet",
       "/parents/kita-gimel"
+    ]
+  },
+  "groupLabVerification": {
+    "verifiedAt": "2026-12-14T18:29:19.004073+00:00",
+    "release": "1dd49246f496ac0f179c978eef4a2c15be0721ce",
+    "report": "docs/KitaAlef-GROUP-LAB-2026-12-14.md",
+    "evidence": "content/completion/group-lab-live.json",
+    "creditedExercises": 24,
+    "creditedNewPages": 0,
+    "remainingExercises": 46327,
+    "pendingInspection": [
+      "/learn/equal-groups-times-story",
+      "/learn/division-question-units",
+      "/parents/kita-bet",
+      "/parents/kita-gimel",
+      "/news/braude-patent-application-headline",
+      "/news/braude-ai-exponential-growth-class"
     ]
   }
 }

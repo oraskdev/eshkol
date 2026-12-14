@@ -1,5 +1,7 @@
 # KitaAlef Growth Intelligence — implementation and acceptance
 
+[Equal groups, division and two verified news reports](KitaAlef-GROUP-LAB-2026-12-14.md) brought the worked exercise count to 3,673 on release `1dd49246`. Both news URLs received IndexNow acknowledgements. Keep 147 paths in search follow-up and check the outstanding reporting permissions.
+
 [Shopping practice and Google diagnostics](KitaAlef-CHANGE-LAB-2026-12-14.md) verified 3,649 worked exercises on release `05652f86`. The evidence lists 143 URLs for search follow-up. The reporting and news blockers remain open.
 
 [Two clock activities and 24 checked exercises](KitaAlef-MINUTE-LAB-2026-12-14.md) brought the verified total to 3,625 on release `3aaac9e6`. The report covers 141 discovery checks, unresolved Google permissions and held news sources.
