@@ -293,3 +293,16 @@ it("does not substitute pages, malformed counts or missing rows for property tot
         : { responseAggregationType: aggregation, rows }))).toBeNull();
   }
 });
+
+it("classifies a rejected token separately from a Search Console property denial", async () => {
+  const auth = { account: parseServiceAccount(json)!, siteUrl: origin + "/" };
+  await expect(searchPropertyTotals(auth,"2026-12-01","2026-12-10",
+    async () => Response.json({error:"invalid_grant"},{status:400})))
+    .rejects.toMatchObject({ failure: {state:"credentials"} });
+  for (const [reason, state] of [["rateLimitExceeded","quota"],["accessNotConfigured","api-disabled"],["forbidden","permission"]]) {
+    await expect(searchPropertyTotals(auth,"2026-12-01","2026-12-10",
+      async url => url === auth.account.token_uri ? Response.json({access_token:"offline"}) :
+        Response.json({error:{errors:[{reason}]}},{status:403})))
+      .rejects.toMatchObject({failure:{state}});
+  }
+});

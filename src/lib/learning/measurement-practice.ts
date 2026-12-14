@@ -88,6 +88,8 @@ export function isMiddlePractice(slug: string): slug is keyof typeof middle {
 }
 
 const primaryTopics = {
+  "change-from-twenty-shekels": "עודף מעשרים שקלים",
+  "change-from-fifty-count-up": "עודף מחמישים שקלים",
   "elapsed-minutes-within-hour": "כמה דקות עברו",
   "minutes-to-next-hour": "הזמן עד השעה הבאה",
   "even-odd-pairs": "מספרים זוגיים ואי־זוגיים",

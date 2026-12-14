@@ -1,3 +1,4 @@
+import { GoogleFailure } from "./GoogleFailure";
 import { cache } from "react";
 import { Ga4Days } from "./Ga4Days";
 import { trafficDays } from "@/lib/growth/traffic-days";
@@ -15,17 +16,7 @@ export async function AnalyticsComparison({ period, counts }: {
   const { first, last } = period;
   const { report, checkedAt } = await ga4Report(first, last, process.env.GA4_PROPERTY_ID?.trim() ?? "");
   const endDay = report.state === "ok" ? ga4EndDay(last, checkedAt, report.timeZone) : "unknown";
-  const messages = {
-    property: "להצגת נתוני Google יש להגדיר את מספר הנכס GA4_PROPERTY_ID.",
-    credentials: "חסרים פרטי חשבון שירות לקריאת הנתונים מ־Google Analytics.",
-    "api-disabled": "יש להפעיל את Google Analytics Data API בפרויקט של חשבון השירות.",
-    permission: "Google דחתה את הבקשה. בדקו הרשאת צפייה בנכס והפעלה של Analytics Data API.",
-    unavailable: "לא התקבל דוח מדידה מ־Google לטווח שנבחר.",
-  };
   const identity = googleReportingIdentities();
-  const activationPage = new URL("https://console.cloud.google.com/apis/library/analyticsdata.googleapis.com");
-  if (report.state === "api-disabled" && report.projectNumber)
-    activationPage.searchParams.set("project", report.projectNumber);
   const count = (n: number) => n > 0 && n < 5 ? "פחות מ־5" : n.toLocaleString("he-IL");
   return <section className="growth-panel" aria-labelledby="ga4-heading">
     <h2 id="ga4-heading">Google Analytics 4</h2>
@@ -45,13 +36,8 @@ export async function AnalyticsComparison({ period, counts }: {
       {report.thresholded && <p>Google מחילה סף פרטיות על הדוח. ייתכן שחלק מהנתונים הושמטו.</p>}
       {report.sampled && <p>לפי Google הדוח מבוסס על מדגם של האירועים.</p>}
       <p>שעת הבדיקה מציינת מתי התקבלה התשובה. עיבוד הנתונים ב־Google עשוי להימשך גם אחרי סיום היום.</p>
-    </> : <>
-      <p role="status">{messages[report.state]} אין נתוני GA4 להשוואה, ואין להסיק מכך שהיו אפס ביקורים.</p>
-      {report.state === "api-disabled" && <p>
-        <a href={activationPage.href} referrerPolicy="no-referrer">פתיחת דף ההפעלה של Analytics Data API ב־Google Cloud</a>
-      </p>}
-    </>}
-    <details id="google-reporting-access" open={report.state === "api-disabled" || report.state === "permission"}>
+    </> : <GoogleFailure product="ga4" failure={report} />}
+    <details id="google-reporting-access" open={["api-disabled", "permission", "credentials"].includes(report.state)}>
       <summary>כתובות חשבונות השירות והרשאות Google</summary>
       <p>ב־GA4 בחרו בנכס {identity.property && <bdi>{identity.property}</bdi>} ובניהול הרשאות הגישה לנכס הוסיפו את הכתובת הבאה כצופה (Viewer).</p>
       {identity.analytics ? <bdi className="growth-google-address" dir="ltr">{identity.analytics}</bdi> :

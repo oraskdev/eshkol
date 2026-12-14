@@ -1,0 +1,24 @@
+.lab {
+  background: #f0faf8;
+  color: #142c4e;
+  border: 1px solid #bdd3ef;
+  border-radius: 20px;
+  padding: clamp(12px, 3vw, 24px);
+  text-align: center;
+  scroll-margin-top: 6rem;
+}
+.lab h2 { margin: 0; color: #142c4e; }
+.lab p { margin: .55rem auto; max-width: 49ch; line-height: 1.55; color: inherit; }
+.row { margin: 14px auto; }
+.row button {
+  min-width: 54px; min-height: 46px; border: 2px solid #315997; border-radius: 13px;
+  background: white; color: #153970; font: inherit; font-weight: bold; padding: 6px 13px; cursor: pointer;
+}
+.row button[aria-pressed=true], .row button:first-child:not([aria-pressed]):enabled {
+  background: #184999; color: white;
+}
+.row button:disabled { color: #516073; background: #e3ebf5; border-color: #abbcd2; cursor: default; }
+.row button:focus-visible, .lab a:focus-visible { outline: 3px solid #941460; outline-offset: 3px; }
+.lab .feedback { font-weight: bold; color: #174f55; }
+.lab a { display: inline-block; text-decoration: underline; color: #193f87; padding: 10px 0; }
+.row { display: flex; flex-wrap: wrap; gap: 8px; justify-content: center; }

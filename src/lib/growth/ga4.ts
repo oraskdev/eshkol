@@ -1,4 +1,5 @@
-import { accessToken } from "../gsc/client";
+import { reportFailure, type ReportFailure } from "../gsc/report-failure";
+import { accessToken, GscError } from "../gsc/client";
 import { parseServiceAccount } from "../gsc/config";
 
 import { MIN_DAILY_VISITORS } from "./traffic-days";
@@ -10,8 +11,7 @@ export type GaDay = { date: string } & (
 );
 
 type Report = { state: "ok"; totals: (Counts & { sessions: number | null }) | null; daily: GaDay[] | null; timeZone?: string; sampled?: true; thresholded?: true }
-  | { state: "api-disabled"; projectNumber?: string }
-  | { state: "property" | "credentials" | "permission" | "unavailable" };
+  | ReportFailure | { state: "property" };
 
 function searchAccountJson() {
   return process.env.GSC_SERVICE_ACCOUNT_JSON || process.env.KITA_SEARCH_CONSOLE_SERVICE_ACCOUNT;
@@ -53,18 +53,7 @@ export async function readGa4Report(first: string, last: string): Promise<Report
       body: JSON.stringify({ requests: [{ ...query, metrics: [...query.metrics, { name: "sessions" }] }, { ...query, dimensions: [{ name: "date" }] }] }),
       redirect: "error", cache: "no-store", signal: AbortSignal.timeout(8000),
     });
-    if ([401, 403].includes(result.status)) {
-      const body = await result.json().catch(() => null);
-      const details = body?.error?.details;
-      const disabled = Array.isArray(details) && details.find(detail =>
-        detail?.reason === "SERVICE_DISABLED" &&
-        (!detail.metadata?.service || detail.metadata.service === "analyticsdata.googleapis.com"));
-      if (!disabled) return { state: "permission" };
-      const consumer = disabled.metadata?.consumer;
-      const project = typeof consumer === "string" && /^projects\/([0-9]+)$/.exec(consumer);
-      return project ? { state: "api-disabled", projectNumber: project[1] } : { state: "api-disabled" };
-    }
-    if (!result.ok) return { state: "unavailable" };
+    if (!result.ok) return reportFailure(result.status, await result.json().catch(() => null), "ga4");
     const { reports } = await result.json();
     if (!Array.isArray(reports) || reports.length !== 2) return { state: "unavailable" };
     const [period, breakdown] = reports;
@@ -89,7 +78,8 @@ export async function readGa4Report(first: string, last: string): Promise<Report
       ...(reports.some(r => r?.metadata?.subjectToThresholding === true) ? { thresholded: true } : {}),
       ...(reports.some(r => Array.isArray(r?.metadata?.samplingMetadatas) && r.metadata.samplingMetadatas.length) ? { sampled: true } : {}),
       timeZone: typeof zone === "string" ? zone : undefined };
-  } catch {
+  } catch (error) {
+    if (error instanceof GscError && error.failure) return error.failure;
     return { state: "unavailable" };
   }
 }
