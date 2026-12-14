@@ -1,0 +1,666 @@
+{
+  "newsAudit": {
+    "checked": "2026-12-14T04:08:56.657727+00:00",
+    "feedEqualsNews": true,
+    "feed": [
+      {
+        "url": "https://kitaalef.com/news/library-of-congress-census-punch-cards",
+        "canonical": true,
+        "htmlNoIndex": false,
+        "http": 200,
+        "inNews": true,
+        "inRecent": true,
+        "in48hours": true,
+        "publishedIsrael": "2026-12-13T02:28:32+02:00",
+        "recentDateMatches": true
+      },
+      {
+        "url": "https://kitaalef.com/news/library-of-congress-economics-newspaper-ad",
+        "canonical": true,
+        "htmlNoIndex": false,
+        "http": 200,
+        "inNews": true,
+        "inRecent": false,
+        "in48hours": false,
+        "publishedIsrael": "2026-12-11T16:00:02+02:00"
+      },
+      {
+        "url": "https://kitaalef.com/news/library-of-congress-primary-source-module",
+        "canonical": true,
+        "htmlNoIndex": false,
+        "http": 200,
+        "inNews": true,
+        "inRecent": false,
+        "in48hours": false,
+        "publishedIsrael": "2026-12-04T06:30:05+02:00"
+      },
+      {
+        "url": "https://kitaalef.com/news/skywatch-2026-12-13",
+        "canonical": true,
+        "htmlNoIndex": false,
+        "http": 200,
+        "inNews": true,
+        "inRecent": false,
+        "in48hours": false,
+        "publishedIsrael": "2026-12-03T17:19:37+02:00"
+      }
+    ],
+    "feedCountsLastSevenCompleteIsraelDays": {
+      "2026-12-13": 1,
+      "2026-12-12": 0,
+      "2026-12-11": 1,
+      "2026-12-10": 0,
+      "2026-12-09": 0,
+      "2026-12-08": 0,
+      "2026-12-07": 0
+    },
+    "curriculumReviewPairs": 2287
+  },
+  "status": "awaiting deployment",
+  "base": "e4c9274b2ca2f7eef8b2b49b466fb8c197a81783",
+  "commit": "94208af7f93958bcc37f1892280850ebd0a93410",
+  "pr": "https://github.com/oraskdev/eshkol/pull/514",
+  "ci": {
+    "baseRefName": "kitaalef-v2-handoff",
+    "headRefOid": "94208af7f93958bcc37f1892280850ebd0a93410",
+    "mergeable": "MERGEABLE",
+    "state": "OPEN",
+    "statusCheckRollup": [
+      {
+        "__typename": "CheckRun",
+        "completedAt": "2026-12-14T04:08:25Z",
+        "conclusion": "SUCCESS",
+        "detailsUrl": "https://github.com/oraskdev/eshkol/actions/runs/49208214963/job/151381511305",
+        "name": "chromium",
+        "startedAt": "2026-12-14T03:51:37Z",
+        "status": "COMPLETED",
+        "workflowName": "Public browsing and installed PWA"
+      }
+    ]
+  },
+  "handoff": "07834d7c7711b2287f4e841bebf7011a73b92573",
+  "live": {
+    "time": "2026-12-14T04:08:52.862167+00:00",
+    "public": {
+      "/learn/order-of-discounts": {
+        "status": 200,
+        "selfCanonical": true,
+        "practiceHints": 0,
+        "noindex": false,
+        "inLearningSitemap": true
+      },
+      "/learn/rhythm-phase": {
+        "status": 200,
+        "selfCanonical": true,
+        "practiceHints": 0,
+        "noindex": false,
+        "inLearningSitemap": true
+      },
+      "/learn/circle-area-radius": {
+        "status": 200,
+        "selfCanonical": true,
+        "practiceHints": 0,
+        "noindex": false,
+        "inLearningSitemap": true
+      },
+      "/learn/gamblers-fallacy-coin-streak": {
+        "status": 200,
+        "selfCanonical": true,
+        "practiceHints": 0,
+        "noindex": false,
+        "inLearningSitemap": true
+      }
+    },
+    "guest": {
+      "/admin/analytics/search": {
+        "status": 307,
+        "robots": "noindex, nofollow, noarchive",
+        "cache": "private, no-store, max-age=0"
+      },
+      "/admin/growth": {
+        "status": 307,
+        "robots": "noindex, nofollow, noarchive",
+        "cache": "private, no-store, max-age=0"
+      },
+      "/admin/growth/export": {
+        "status": 307,
+        "robots": "noindex, nofollow, noarchive",
+        "cache": "private, no-store, max-age=0"
+      },
+      "/admin/growth/operations": {
+        "status": 307,
+        "robots": "noindex, nofollow, noarchive",
+        "cache": "private, no-store, max-age=0"
+      },
+      "/admin/growth/accounts/export": {
+        "status": 307,
+        "robots": "noindex, nofollow, noarchive",
+        "cache": "private, no-store, max-age=0"
+      }
+    },
+    "asOf": "2026-12-14T04:08:53.772Z",
+    "release": "63c26ee93e4a2a3fd12abeda298bddc5e61b3f3c",
+    "acceptanceCounts": {
+      "guides": 2238,
+      "lessons": 2030,
+      "worksheets": 5624,
+      "workedExercises": 2989,
+      "detailedExplanations": 1025,
+      "calendarAndInstitutionPages": 300,
+      "games": 31,
+      "toolsAndGames": 301,
+      "calendarPages": 300,
+      "institutions": 56,
+      "healthyNewsSources": 103,
+      "publicPagesExcludingNews": 10512,
+      "reviewedIntents": 824,
+      "reviewedPhrases": 4739
+    },
+    "distinctPublicCanonicals": 11054
+  },
+  "existingLivePrints": {
+    "release": "63c26ee93e4a2a3fd12abeda298bddc5e61b3f3c",
+    "at": "2026-12-14T03:43:50.379805+00:00",
+    "checks": [
+      {
+        "slug": "order-of-discounts",
+        "pages": 2,
+        "qrMatched": 2,
+        "watermarks": 2,
+        "originalHash": "94c2b7191866c367d04fcfaa422b6aed41aeccb0ed3119c79ce72c6d0af3027e",
+        "previewHash": "13d1cb9012a16ddb19fa6e11efe7ed8225b78d4d83b1b70b614d1daba2775868",
+        "firstPageMeanDiff": 0.883,
+        "owner": 200,
+        "anonymous": 401,
+        "other": 403
+      },
+      {
+        "slug": "rhythm-phase",
+        "pages": 2,
+        "qrMatched": 2,
+        "watermarks": 2,
+        "originalHash": "769198fdf92960a96f494775cfe5013c46c720bb2de255bfef950ca03f647aef",
+        "previewHash": "983aea4c19e1ca1a792cc5375e65c82f1d6c49862b0372770ac8b887006d702d",
+        "firstPageMeanDiff": 1.013,
+        "owner": 200,
+        "anonymous": 401,
+        "other": 403
+      },
+      {
+        "slug": "circle-area-radius",
+        "pages": 2,
+        "qrMatched": 2,
+        "watermarks": 2,
+        "originalHash": "d4ddc86426cf014d9933cf0b118f706da074cf4d5670d4b8ecf7134e704564d7",
+        "previewHash": "73f010d44de0dd53f2b57ea2e12a074ff986c5e558a5d87ee51e3e87bdbfe197",
+        "firstPageMeanDiff": 1.093,
+        "owner": 200,
+        "anonymous": 401,
+        "other": 403
+      },
+      {
+        "slug": "gamblers-fallacy-coin-streak",
+        "pages": 2,
+        "qrMatched": 2,
+        "watermarks": 2,
+        "originalHash": "afde556d4e8d54f1257cd083ed2aa4b10b4003476bba368ea9eadc0bdcf22714",
+        "previewHash": "b5b9f4b7de295b435dcfd7dea8d8682ce71ea9a051bc5865b9199b84ca65f2d5",
+        "firstPageMeanDiff": 0.859,
+        "owner": 200,
+        "anonymous": 401,
+        "other": 403
+      }
+    ]
+  },
+  "deployment": {
+    "id": "dep-dcfbmq0u01pc73b65se0",
+    "sha": "464d5ae3736064fc58177429fe6768ddf4e1ad35",
+    "at": "2026-12-13T15:36:09.410289732Z",
+    "status": "build_failed",
+    "message": "==> Build canceled: your workspace has run out of build pipeline minutes for the current billing period."
+  },
+  "sitemaps": [
+    {
+      "url": "https://kitaalef.com/sitemap.xml",
+      "result": "pass"
+    },
+    {
+      "url": "https://kitaalef.com/sitemaps/site.xml",
+      "entries": 25,
+      "result": "pass"
+    },
+    {
+      "url": "https://kitaalef.com/sitemaps/learning.xml",
+      "entries": 2031,
+      "result": "pass"
+    },
+    {
+      "url": "https://kitaalef.com/sitemaps/worksheets.xml",
+      "entries": 5728,
+      "result": "pass"
+    },
+    {
+      "url": "https://kitaalef.com/sitemaps/kindergarten.xml",
+      "entries": 402,
+      "result": "pass"
+    },
+    {
+      "url": "https://kitaalef.com/sitemaps/teachers.xml",
+      "entries": 7,
+      "result": "pass"
+    },
+    {
+      "url": "https://kitaalef.com/sitemaps/parents.xml",
+      "entries": 1,
+      "result": "pass"
+    },
+    {
+      "url": "https://kitaalef.com/sitemaps/students.xml",
+      "entries": 1,
+      "result": "pass"
+    },
+    {
+      "url": "https://kitaalef.com/sitemaps/exams.xml",
+      "entries": 2,
+      "result": "pass"
+    },
+    {
+      "url": "https://kitaalef.com/sitemaps/games.xml",
+      "entries": 32,
+      "result": "pass"
+    },
+    {
+      "url": "https://kitaalef.com/sitemaps/tools.xml",
+      "entries": 272,
+      "result": "pass"
+    },
+    {
+      "url": "https://kitaalef.com/sitemaps/calendar.xml",
+      "entries": 301,
+      "result": "pass"
+    },
+    {
+      "url": "https://kitaalef.com/sitemaps/magazine.xml",
+      "entries": 2248,
+      "result": "pass"
+    },
+    {
+      "url": "https://kitaalef.com/sitemaps/news.xml",
+      "entries": 4,
+      "result": "pass"
+    },
+    {
+      "url": "https://kitaalef.com/sitemaps/recent-news.xml",
+      "entries": 1,
+      "result": "pass"
+    },
+    {
+      "url": "https://kitaalef.com/sitemaps/languages.xml",
+      "entries": 6,
+      "result": "pass"
+    }
+  ],
+  "indexingConfirmed": false,
+  "publicRssDatesIsrael": [
+    "2026-12-13",
+    "2026-12-11",
+    "2026-12-04",
+    "2026-12-03"
+  ],
+  "worksheetCoverage": {
+    "uniqueWorksheets": 5624,
+    "passed": 1244,
+    "total": 2548,
+    "allLevelUnionsChecked": 637,
+    "allLevelUnionsAtMinimum": 335
+  },
+  "pending": {
+    "acceptedNewOnProduction": 0,
+    "source": "https://www.gov.uk/government/publications/national-curriculum-in-england-mathematics-programmes-of-study/national-curriculum-in-england-mathematics-programmes-of-study#key-stage-3",
+    "sourceSha256": "9494d39ef5248cef0a664ddb8aa0d7dc39f9f16d3a8bb1ff16fff093196fe735",
+    "independentCalculations": 48,
+    "isolatedJobCheck": "Isolated two cycles identical, daily and weekly closed reports, one preview error threshold alert",
+    "testsPassed": 1403,
+    "typecheck": "pass",
+    "productionBuild": "pass",
+    "printChecks": [
+      {
+        "slug": "order-of-discounts",
+        "checkedTasks": 12,
+        "pages": 8,
+        "qrMatched": 8,
+        "watermarks": 8,
+        "originalHash": "b0dfb5aa8421dc067fcf61351eb8192e9ca5597a72b80b328f02e489db238b56",
+        "previewHash": "d59edcd49e99764b5d2b9cd21856811f2d383f8bd92a29615caadce64a2cd269",
+        "firstPageMeanDiff": 1.251
+      },
+      {
+        "slug": "rhythm-phase",
+        "checkedTasks": 12,
+        "pages": 8,
+        "qrMatched": 8,
+        "watermarks": 8,
+        "originalHash": "aecccf30d81bdfd02ddd4cad584ca51e4241ec9073d1dad12b2fc87a66a5fb2a",
+        "previewHash": "983aea4c19e1ca1a792cc5375e65c82f1d6c49862b0372770ac8b887006d702d",
+        "firstPageMeanDiff": 1.117
+      },
+      {
+        "slug": "circle-area-radius",
+        "checkedTasks": 12,
+        "pages": 8,
+        "qrMatched": 8,
+        "watermarks": 8,
+        "originalHash": "d93d228cde0fa06fb04e555b17827ba5251f24e6aeadea8fd6e177283f7e995c",
+        "previewHash": "73f010d44de0dd53f2b57ea2e12a074ff986c5e558a5d87ee51e3e87bdbfe197",
+        "firstPageMeanDiff": 1.072
+      },
+      {
+        "slug": "gamblers-fallacy-coin-streak",
+        "checkedTasks": 12,
+        "pages": 8,
+        "qrMatched": 8,
+        "watermarks": 8,
+        "originalHash": "fe7df8f3b4dc89f151508a662ee5e3944606770426309d5410685a6a3f8c4e53",
+        "previewHash": "fa55b391a77b9448eeface61065099b137a2dee813822cf48925a36d7fd5114f",
+        "firstPageMeanDiff": 0.861
+      }
+    ],
+    "fileAccess": [
+      {
+        "slug": "order-of-discounts",
+        "guest": 401,
+        "other": 403,
+        "owner": 200
+      },
+      {
+        "slug": "rhythm-phase",
+        "guest": 401,
+        "other": 403,
+        "owner": 200
+      },
+      {
+        "slug": "circle-area-radius",
+        "guest": 401,
+        "other": 403,
+        "owner": 200
+      },
+      {
+        "slug": "gamblers-fallacy-coin-streak",
+        "guest": 401,
+        "other": 403,
+        "owner": 200
+      }
+    ],
+    "publicJourneys": [
+      {
+        "jump": true,
+        "path": "/learn/order-of-discounts",
+        "width": 320,
+        "violations": [],
+        "hints": 12,
+        "noOverflow": true,
+        "rtl": true
+      },
+      {
+        "jump": true,
+        "path": "/learn/order-of-discounts",
+        "width": 390,
+        "violations": [],
+        "hints": 12,
+        "noOverflow": true,
+        "rtl": true
+      },
+      {
+        "jump": true,
+        "path": "/learn/order-of-discounts",
+        "width": 430,
+        "violations": [],
+        "hints": 12,
+        "noOverflow": true,
+        "rtl": true
+      },
+      {
+        "jump": true,
+        "path": "/learn/order-of-discounts",
+        "width": 768,
+        "violations": [],
+        "hints": 12,
+        "noOverflow": true,
+        "rtl": true
+      },
+      {
+        "jump": true,
+        "path": "/learn/order-of-discounts",
+        "width": 1440,
+        "violations": [],
+        "hints": 12,
+        "noOverflow": true,
+        "rtl": true
+      },
+      {
+        "jump": true,
+        "path": "/learn/rhythm-phase",
+        "width": 320,
+        "violations": [],
+        "hints": 12,
+        "noOverflow": true,
+        "rtl": true
+      },
+      {
+        "jump": true,
+        "path": "/learn/rhythm-phase",
+        "width": 390,
+        "violations": [],
+        "hints": 12,
+        "noOverflow": true,
+        "rtl": true
+      },
+      {
+        "jump": true,
+        "path": "/learn/rhythm-phase",
+        "width": 430,
+        "violations": [],
+        "hints": 12,
+        "noOverflow": true,
+        "rtl": true
+      },
+      {
+        "jump": true,
+        "path": "/learn/rhythm-phase",
+        "width": 768,
+        "violations": [],
+        "hints": 12,
+        "noOverflow": true,
+        "rtl": true
+      },
+      {
+        "jump": true,
+        "path": "/learn/rhythm-phase",
+        "width": 1440,
+        "violations": [],
+        "hints": 12,
+        "noOverflow": true,
+        "rtl": true
+      },
+      {
+        "jump": true,
+        "path": "/learn/circle-area-radius",
+        "width": 320,
+        "violations": [],
+        "hints": 12,
+        "noOverflow": true,
+        "rtl": true
+      },
+      {
+        "jump": true,
+        "path": "/learn/circle-area-radius",
+        "width": 390,
+        "violations": [],
+        "hints": 12,
+        "noOverflow": true,
+        "rtl": true
+      },
+      {
+        "jump": true,
+        "path": "/learn/circle-area-radius",
+        "width": 430,
+        "violations": [],
+        "hints": 12,
+        "noOverflow": true,
+        "rtl": true
+      },
+      {
+        "jump": true,
+        "path": "/learn/circle-area-radius",
+        "width": 768,
+        "violations": [],
+        "hints": 12,
+        "noOverflow": true,
+        "rtl": true
+      },
+      {
+        "jump": true,
+        "path": "/learn/circle-area-radius",
+        "width": 1440,
+        "violations": [],
+        "hints": 12,
+        "noOverflow": true,
+        "rtl": true
+      },
+      {
+        "jump": true,
+        "path": "/learn/gamblers-fallacy-coin-streak",
+        "width": 320,
+        "violations": [],
+        "hints": 12,
+        "noOverflow": true,
+        "rtl": true
+      },
+      {
+        "jump": true,
+        "path": "/learn/gamblers-fallacy-coin-streak",
+        "width": 390,
+        "violations": [],
+        "hints": 12,
+        "noOverflow": true,
+        "rtl": true
+      },
+      {
+        "jump": true,
+        "path": "/learn/gamblers-fallacy-coin-streak",
+        "width": 430,
+        "violations": [],
+        "hints": 12,
+        "noOverflow": true,
+        "rtl": true
+      },
+      {
+        "jump": true,
+        "path": "/learn/gamblers-fallacy-coin-streak",
+        "width": 768,
+        "violations": [],
+        "hints": 12,
+        "noOverflow": true,
+        "rtl": true
+      },
+      {
+        "jump": true,
+        "path": "/learn/gamblers-fallacy-coin-streak",
+        "width": 1440,
+        "violations": [],
+        "hints": 12,
+        "noOverflow": true,
+        "rtl": true
+      }
+    ],
+    "localRoles": {
+      "guest": {
+        "page": 307,
+        "csv": 307,
+        "cache": "private, no-store, max-age=0",
+        "csvCache": "private, no-store, max-age=0",
+        "robots": "noindex, nofollow, noarchive",
+        "ga": false,
+        "search": 307,
+        "providerUnavailable": false
+      },
+      "admin": {
+        "page": 404,
+        "csv": 403,
+        "cache": "private, no-store, max-age=0",
+        "csvCache": "private, no-store, max-age=0",
+        "robots": "noindex, nofollow, noarchive",
+        "ga": false,
+        "search": 200,
+        "providerUnavailable": false
+      },
+      "national": {
+        "page": 200,
+        "csv": 200,
+        "cache": "private, no-store, max-age=0",
+        "csvCache": "private, no-store, max-age=0",
+        "robots": "noindex, nofollow, noarchive",
+        "ga": true,
+        "search": 200,
+        "providerUnavailable": true,
+        "bingUnconfigured": true,
+        "historyTest": {
+          "complete": 2,
+          "partial": 1,
+          "openAlert": 1,
+          "invalidAlert": 1,
+          "rawExposed": false,
+          "widths": [
+            320,
+            390,
+            430,
+            768,
+            1440
+          ]
+        },
+        "evidenceFixture": {
+          "held": 5,
+          "publicationDate": 2,
+          "feedItem": 1,
+          "legacy": 1,
+          "other": 1,
+          "rawTextExposed": false
+        },
+        "newsFixture": {
+          "count": 2,
+          "totalDaysMet": 2,
+          "shortfall": 37,
+          "widths": [
+            320,
+            390,
+            430,
+            768,
+            1440
+          ]
+        }
+      }
+    },
+    "simulatedProviderChecks": [
+      "guest no fixture data",
+      "admin no fixture data",
+      "Bing matched 5/100; one incomplete, one conflict, no credential",
+      "paired views cancel, small counts hidden",
+      "GA4 and Bing compared 320",
+      "GA4 and Bing compared 390",
+      "GA4 and Bing compared 430",
+      "GA4 and Bing compared 768",
+      "GA4 and Bing compared 1440",
+      "national missing rank and missing current page suppressed",
+      "paired page CTR, scoped accessibility passed 320",
+      "320 CTR change, missing rank, overflow 0",
+      "paired page CTR, scoped accessibility passed 390",
+      "390 CTR change, missing rank, overflow 0",
+      "paired page CTR, scoped accessibility passed 430",
+      "430 CTR change, missing rank, overflow 0",
+      "paired page CTR, scoped accessibility passed 768",
+      "768 CTR change, missing rank, overflow 0",
+      "paired page CTR, scoped accessibility passed 1440",
+      "1440 CTR change, missing rank, overflow 0"
+    ]
+  }
+}
