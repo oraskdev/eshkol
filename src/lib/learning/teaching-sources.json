@@ -18516,5 +18516,27 @@
     "url": "https://www.gov.uk/government/publications/national-curriculum-in-england-mathematics-programmes-of-study/national-curriculum-in-england-mathematics-programmes-of-study",
     "checkedAt": "2026-12-14",
     "sourceSha256": "10e838d457b8d482d8a9c2c2ea44419af8f4232efd14f349ea49c080180d8156"
+  },
+  {
+    "lesson": "competitive-market-welfare",
+    "sheets": [
+      "market-printing",
+      "market-tax",
+      "market-ceiling",
+      "market-floor",
+      "market-imports",
+      "market-noise",
+      "market-training",
+      "market-studios",
+      "market-monopoly",
+      "market-subsidy"
+    ],
+    "issuer": "האוניברסיטה הפתוחה",
+    "title": "מבוא למיקרוכלכלה, קורס 10131",
+    "scope": "קורס אקדמי הכולל עלויות ייצור, ביקוש, שיווי משקל בשוק תחרותי, מונופול, השפעות חיצוניות והתערבות ציבורית. הלוחות הם תרחישים מקוריים עם נתונים להמחשה.",
+    "printLabel": "Open University of Israel · Microeconomics 10131",
+    "url": "https://www.openu.ac.il/courses/10131.htm?t=h",
+    "checkedAt": "2026-12-14",
+    "sourceSha256": "3ee4c41b43d14119ef386daafa12d0bff492f77fa036039e2fe7407fd7c6b41c"
   }
 ]
