@@ -33,6 +33,10 @@ export function measurementPractice(slug: string) {
 }
 
 const primaryTopics = {
+  "count-on-from-bigger-addend": "ספירה מהמספר הגדול",
+  "greater-less-signs-crocodile": "השוואת מספרים",
+  "take-away-subtraction-story": "סיפורי חיסור",
+  "israeli-coins-make-amount": "תשלום ועודף במטבעות",
   "halve-tens-and-ones-separately": "חצי של מספר דו־ספרתי",
   "hundreds-regroup-as-tens": "מאות ועשרות",
   "double-one-halve-other": "הכפלה וחצייה",

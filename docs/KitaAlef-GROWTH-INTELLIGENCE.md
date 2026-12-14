@@ -1,5 +1,7 @@
 # KitaAlef Growth Intelligence — implementation and acceptance
 
+[Bing traffic coverage and Grade 1–2 practice](KitaAlef-BING-PRIMARY-2026-12-14.md) adds 48 worked problems and reports click-through rates and the number of usable Bing observations. Both changes await deployment.
+
 [Daily GA4 view differences and Grade 3–4 practice](KitaAlef-PAIRED-PRACTICE-2026-12-13.md) adds 48 worked problems and shows the largest daily discrepancies between GA4 and consented public views. Both changes await deployment.
 
 [Geometry, ratios and source checks for held news](KitaAlef-GEOMETRY-NEWS-2026-12-13.md) adds 36 worked problems and identifies failed source checks on the national news panel. Both changes await deployment.

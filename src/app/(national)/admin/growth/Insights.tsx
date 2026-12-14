@@ -3,7 +3,7 @@ import { NewsHolds } from "./NewsHolds";
 import Link from "next/link";
 import { prisma } from "@/lib/db";
 import { maps } from "@/lib/editorial/feeds";
-import { bingMetrics } from "@/lib/growth/bing";
+import { bingMetrics, bingTrafficSummary } from "@/lib/growth/bing";
 import type {growthPeriod} from "@/lib/growth/period";
 import {defaultGrowthThresholds} from "../../../../../scripts/editorial/growth-alerts";
 import {decideGap,setAlertThreshold} from "./decisions";
@@ -31,7 +31,8 @@ export async function Insights({period,live,gaps}:{period:ReturnType<typeof grow
   ]);
   const alertNames:Record<string,string>={"preview-errors":"אירועי כשל תצוגה ביום","ledger-usd":"חיובי עריכה יומיים בדולר","traffic-drop-pct":"ירידת צפיות באחוזים","failed-sources":"מקורות שנכשלו שלוש פעמים"};
   const tally=(kind:string):[string,number][]=>signals.filter(s=>s.kind===kind).map(s=>[s.bucket,s._sum.count??0] as [string,number]).sort((a,b)=>b[1]-a[1]);
-  const distinctInRange=bing.status==="configured" ? bing.traffic.rows.filter(r=>r.Date>=period.first&&r.Date<=period.last) : [];
+  const traffic = bing.status === "configured" && bing.traffic.status === "available"
+    ? bingTrafficSummary(bing.traffic.rows, period.first, period.last) : null;
   const indexEvidence=bing.status==="configured" ? bing.crawl.rows.filter(r=>r.Date<=period.last).sort((a,b)=>b.Date.localeCompare(a.Date))[0] : undefined;
   return <div className="growth-grid">
     <Box id="live" title="איפה מבקרים עכשיו"><List items={live.map(r=>[r.name,r.count])}/><small>פעילות בחמש הדקות האחרונות בדפים ציבוריים.</small></Box>
@@ -42,16 +43,29 @@ export async function Insights({period,live,gaps}:{period:ReturnType<typeof grow
       {bing.status === "unconfigured" ? <p>נדרש BING_WEBMASTER_API_KEY של משתמש מורשה לנכס https://kitaalef.com/.</p> : <>
         <p>נתונים מ־Bing Webmaster Tools לנכס kitaalef.com. בדיקה אחרונה {bing.at.slice(0,16)} UTC.</p>
         <h3>תנועה מתוצאות החיפוש</h3>
-        {bing.traffic.status === "unavailable" ? <p>דוח תנועת החיפוש של Bing אינו זמין.</p> :
-          <List items={distinctInRange.flatMap(row => {
+        {!traffic ? <p>דוח תנועת החיפוש של Bing אינו זמין.</p> : <>
+          <div id="bing-traffic-coverage">
+            <p>תאריכים עם קליקים וחשיפות מדווחים · <strong>{traffic.paired} מתוך {period.days}</strong></p>
+            {traffic.totals ? <>
+              <p>קליקים · <strong>{traffic.totals.clicks.toLocaleString("he-IL")}</strong>
+                {" · "}חשיפות · <strong>{traffic.totals.impressions.toLocaleString("he-IL")}</strong></p>
+              <p>שיעור הקלקה · {traffic.totals.ctr === null ? "אין חשיפות לחישוב" :
+                <strong><bdi dir="ltr">{traffic.totals.ctr.toLocaleString("en-US", { style: "percent", maximumSignificantDigits: 4 })}</bdi></strong>}</p>
+              <p className="growth-muted">החישוב מחלק את סך הקליקים בסך החשיפות רק בתאריכים שבהם התקבלו שני המדדים.</p>
+            </> : <p>אין מספיק נתונים תקינים לחישוב שיעור ההקלקה.</p>}
+            {traffic.incomplete > 0 && <p>תאריכים עם מדדים חלקיים מחוץ לסיכום · {traffic.incomplete}</p>}
+            {traffic.conflicts > 0 && <p role="status">תאריכים שהושמטו עקב דיווחים סותרים · {traffic.conflicts}</p>}
+          </div>
+          <List items={traffic.observations.flatMap(row => {
             const metrics: [string, number][] = [];
             if (row.Clicks !== undefined) metrics.push([row.Date + " · קליקים", row.Clicks]);
             if (row.Impressions !== undefined) metrics.push([row.Date + " · חשיפות", row.Impressions]);
             return metrics;
-          })} />}
+          })} />
+        </>}
         <h3>סריקה ואינדוקס</h3>
         {bing.crawl.status === "unavailable" ? <p>דוח הסריקה של Bing אינו זמין.</p> :
-          indexEvidence ? <p>מדד InIndex של Bing בתאריך {indexEvidence.Date}: {indexEvidence.InIndex ?? "לא נמסר"}. שגיאות סריקה: {indexEvidence.CrawlErrors ?? "לא נמסר"}.</p> :
+          indexEvidence ? <p>{indexEvidence.Date < period.first && <strong>המדידה האחרונה קדמה לטווח הנבחר. </strong>}מדד InIndex של Bing בתאריך {indexEvidence.Date}: {indexEvidence.InIndex ?? "לא נמסר"}. שגיאות סריקה: {indexEvidence.CrawlErrors ?? "לא נמסר"}.</p> :
           <p>אין מדידת סריקה עד סוף התקופה שנבחרה.</p>}
       </>}
     </Box>

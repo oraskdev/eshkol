@@ -1,0 +1,571 @@
+{
+  "status": "awaiting deployment",
+  "base": "a5e7e0a8437146475e5e685a81807263d5bb08c5",
+  "commit": "339477990a4396067551878ed4f0663fa329f958",
+  "pr": "https://github.com/oraskdev/eshkol/pull/508",
+  "ci": {
+    "baseRefName": "kitaalef-v2-handoff",
+    "headRefOid": "339477990a4396067551878ed4f0663fa329f958",
+    "mergeable": "MERGEABLE",
+    "state": "OPEN",
+    "statusCheckRollup": [
+      {
+        "__typename": "CheckRun",
+        "completedAt": "2026-12-14T01:16:18Z",
+        "conclusion": "SUCCESS",
+        "detailsUrl": "https://github.com/oraskdev/eshkol/actions/runs/49188580072/job/151318081023",
+        "name": "chromium",
+        "startedAt": "2026-12-14T00:59:04Z",
+        "status": "COMPLETED",
+        "workflowName": "Public browsing and installed PWA"
+      }
+    ]
+  },
+  "handoff": "106e2731f68b9a2906e99a9839ac06a535eb3192",
+  "live": {
+    "time": "2026-12-14T01:17:05.482618+00:00",
+    "public": {
+      "/learn/count-on-from-bigger-addend": {
+        "status": 200,
+        "selfCanonical": true,
+        "practiceHints": 0,
+        "noindex": false,
+        "inLearningSitemap": true
+      },
+      "/learn/greater-less-signs-crocodile": {
+        "status": 200,
+        "selfCanonical": true,
+        "practiceHints": 0,
+        "noindex": false,
+        "inLearningSitemap": true
+      },
+      "/learn/take-away-subtraction-story": {
+        "status": 200,
+        "selfCanonical": true,
+        "practiceHints": 0,
+        "noindex": false,
+        "inLearningSitemap": true
+      },
+      "/learn/israeli-coins-make-amount": {
+        "status": 200,
+        "selfCanonical": true,
+        "practiceHints": 0,
+        "noindex": false,
+        "inLearningSitemap": true
+      }
+    },
+    "guest": {
+      "/admin/analytics/search": {
+        "status": 307,
+        "robots": "noindex, nofollow, noarchive",
+        "cache": "private, no-store, max-age=0"
+      },
+      "/admin/growth": {
+        "status": 307,
+        "robots": "noindex, nofollow, noarchive",
+        "cache": "private, no-store, max-age=0"
+      },
+      "/admin/growth/export": {
+        "status": 307,
+        "robots": "noindex, nofollow, noarchive",
+        "cache": "private, no-store, max-age=0"
+      },
+      "/admin/growth/operations": {
+        "status": 307,
+        "robots": "noindex, nofollow, noarchive",
+        "cache": "private, no-store, max-age=0"
+      },
+      "/admin/growth/accounts/export": {
+        "status": 307,
+        "robots": "noindex, nofollow, noarchive",
+        "cache": "private, no-store, max-age=0"
+      }
+    },
+    "asOf": "2026-12-14T01:17:06.875Z",
+    "release": "63c26ee93e4a2a3fd12abeda298bddc5e61b3f3c",
+    "acceptanceCounts": {
+      "guides": 2238,
+      "lessons": 2030,
+      "worksheets": 5624,
+      "workedExercises": 2989,
+      "detailedExplanations": 1025,
+      "calendarAndInstitutionPages": 300,
+      "games": 31,
+      "toolsAndGames": 301,
+      "calendarPages": 300,
+      "institutions": 56,
+      "healthyNewsSources": 103,
+      "publicPagesExcludingNews": 10512,
+      "reviewedIntents": 824,
+      "reviewedPhrases": 4739
+    },
+    "distinctPublicCanonicals": 11054
+  },
+  "existingLivePrints": {
+    "release": "63c26ee93e4a2a3fd12abeda298bddc5e61b3f3c",
+    "at": "2026-12-14T00:51:02.059842+00:00",
+    "checks": [
+      {
+        "slug": "count-on-from-bigger-addend",
+        "pages": 2,
+        "qrMatched": 2,
+        "watermarks": 2,
+        "originalHash": "3e3002884673bd53731177851929804dc6e0fcdd8a47be0b1867de0907fbca7c",
+        "previewHash": "8ecb5f10312f6427432e234f50190991cd138d29c45639976081382ad749eb73",
+        "firstPageMeanDiff": 1.233,
+        "owner": 200,
+        "anonymous": 401,
+        "other": 403
+      },
+      {
+        "slug": "greater-less-signs-crocodile",
+        "pages": 2,
+        "qrMatched": 2,
+        "watermarks": 2,
+        "originalHash": "5bf98c9ec9b751f3bb5d983dd527590f9cf78ea7e8c7a7edf20c3c11a6d6fe07",
+        "previewHash": "a7a37ff26cc0ba61b26cadfed2ec620d087bd478a6eb5e235f2caa25b38c09e1",
+        "firstPageMeanDiff": 0.864,
+        "owner": 200,
+        "anonymous": 401,
+        "other": 403
+      },
+      {
+        "slug": "take-away-subtraction-story",
+        "pages": 2,
+        "qrMatched": 2,
+        "watermarks": 2,
+        "originalHash": "16ba86f563ec9eb732f68eea7e3f3b2d293797cb6d5ab08c65ab161868a123fe",
+        "previewHash": "4ce917647116ab0fb1ddb4f299daa749088c5dee29ff11e15e09d6b007556bca",
+        "firstPageMeanDiff": 0.796,
+        "owner": 200,
+        "anonymous": 401,
+        "other": 403
+      },
+      {
+        "slug": "israeli-coins-make-amount",
+        "pages": 2,
+        "qrMatched": 2,
+        "watermarks": 2,
+        "originalHash": "ebc3e82404d1427cd896f81edfbe24ba9c8f9691e0cbae257ace37c4a73d15e1",
+        "previewHash": "457434b0b4ce68081841f00dcfb9d5ae0c54abd14af511eacacfd088989488ea",
+        "firstPageMeanDiff": 1.827,
+        "owner": 200,
+        "anonymous": 401,
+        "other": 403
+      }
+    ]
+  },
+  "deployment": {
+    "id": "dep-dcfbmq0u01pc73b65se0",
+    "sha": "464d5ae3736064fc58177429fe6768ddf4e1ad35",
+    "at": "2026-12-13T15:36:09.410289732Z",
+    "status": "build_failed",
+    "message": "==> Build canceled: your workspace has run out of build pipeline minutes for the current billing period."
+  },
+  "sitemaps": [
+    {
+      "url": "https://kitaalef.com/sitemap.xml",
+      "result": "pass"
+    },
+    {
+      "url": "https://kitaalef.com/sitemaps/site.xml",
+      "entries": 25,
+      "result": "pass"
+    },
+    {
+      "url": "https://kitaalef.com/sitemaps/learning.xml",
+      "entries": 2031,
+      "result": "pass"
+    },
+    {
+      "url": "https://kitaalef.com/sitemaps/worksheets.xml",
+      "entries": 5728,
+      "result": "pass"
+    },
+    {
+      "url": "https://kitaalef.com/sitemaps/kindergarten.xml",
+      "entries": 402,
+      "result": "pass"
+    },
+    {
+      "url": "https://kitaalef.com/sitemaps/teachers.xml",
+      "entries": 7,
+      "result": "pass"
+    },
+    {
+      "url": "https://kitaalef.com/sitemaps/parents.xml",
+      "entries": 1,
+      "result": "pass"
+    },
+    {
+      "url": "https://kitaalef.com/sitemaps/students.xml",
+      "entries": 1,
+      "result": "pass"
+    },
+    {
+      "url": "https://kitaalef.com/sitemaps/exams.xml",
+      "entries": 2,
+      "result": "pass"
+    },
+    {
+      "url": "https://kitaalef.com/sitemaps/games.xml",
+      "entries": 32,
+      "result": "pass"
+    },
+    {
+      "url": "https://kitaalef.com/sitemaps/tools.xml",
+      "entries": 272,
+      "result": "pass"
+    },
+    {
+      "url": "https://kitaalef.com/sitemaps/calendar.xml",
+      "entries": 301,
+      "result": "pass"
+    },
+    {
+      "url": "https://kitaalef.com/sitemaps/magazine.xml",
+      "entries": 2248,
+      "result": "pass"
+    },
+    {
+      "url": "https://kitaalef.com/sitemaps/news.xml",
+      "entries": 4,
+      "result": "pass"
+    },
+    {
+      "url": "https://kitaalef.com/sitemaps/recent-news.xml",
+      "entries": 1,
+      "result": "pass"
+    },
+    {
+      "url": "https://kitaalef.com/sitemaps/languages.xml",
+      "entries": 6,
+      "result": "pass"
+    }
+  ],
+  "indexingConfirmed": false,
+  "publicRssDatesIsrael": [
+    "2026-12-13",
+    "2026-12-11",
+    "2026-12-04",
+    "2026-12-03"
+  ],
+  "worksheetCoverage": {
+    "uniqueWorksheets": 5624,
+    "passed": 1244,
+    "total": 2548,
+    "allLevelUnionsChecked": 637,
+    "allLevelUnionsAtMinimum": 335
+  },
+  "pending": {
+    "acceptedNewOnProduction": 0,
+    "source": "https://www.gov.uk/government/publications/national-curriculum-in-england-mathematics-programmes-of-study/national-curriculum-in-england-mathematics-programmes-of-study",
+    "bankOfIsrael": "https://www.boi.org.il/roles/coins/",
+    "coinsSha256": "914c9c60952c1c89e620f4d75f7c98e7e093c25bc410235062fa3fc819ad6e95",
+    "sourceSha256": "7b9518678e182c38feb0c8c0ee9b8dce93f1b6b02c8ce8802439c6a3b2e940d8",
+    "independentCalculations": 48,
+    "testsPassed": 1378,
+    "typecheck": "pass",
+    "productionBuild": "pass",
+    "printChecks": [
+      {
+        "slug": "count-on-from-bigger-addend",
+        "checkedTasks": 12,
+        "pages": 8,
+        "qrMatched": 8,
+        "watermarks": 8,
+        "originalHash": "77e07f2f1f0d5a8e8773af90e34e4c97096c47343169fe1f940d7d318db87894",
+        "previewHash": "09c4d8e5bbedf21925bb41f04e9dd763a9c411c31aa303d75b0e540932bce61d",
+        "firstPageMeanDiff": 1.241
+      },
+      {
+        "slug": "greater-less-signs-crocodile",
+        "checkedTasks": 12,
+        "pages": 8,
+        "qrMatched": 8,
+        "watermarks": 8,
+        "originalHash": "0eb9b36fd979efbc542dc10940733d9062fe82cc29f2fe5c80018b362862f9ff",
+        "previewHash": "e3e4c8719f5e7cda81665847a0aa11d8341ff779eba0f6f686ee3b96aa71e2a6",
+        "firstPageMeanDiff": 0.846
+      },
+      {
+        "slug": "take-away-subtraction-story",
+        "checkedTasks": 12,
+        "pages": 8,
+        "qrMatched": 8,
+        "watermarks": 8,
+        "originalHash": "8770bafd9e722019d1fab0b7efbcefc58074395532638e227994ff325aabcd4b",
+        "previewHash": "551fb30bed164d1b63b81005af54be479e9b46723cb3e29f424662801db4b374",
+        "firstPageMeanDiff": 0.802
+      },
+      {
+        "slug": "israeli-coins-make-amount",
+        "checkedTasks": 12,
+        "pages": 8,
+        "qrMatched": 8,
+        "watermarks": 8,
+        "originalHash": "1c6e8eb59d41c418309cf96c0db4107fceb8d31d9d294d00509df29afb0ffe28",
+        "previewHash": "ef8f0afd40ac402569c04e151c9fdd19275f8ff074fa4de9045e9ac9b3ead2ff",
+        "firstPageMeanDiff": 0.833
+      }
+    ],
+    "fileAccess": [
+      {
+        "slug": "count-on-from-bigger-addend",
+        "guest": 401,
+        "other": 403,
+        "owner": 200
+      },
+      {
+        "slug": "greater-less-signs-crocodile",
+        "guest": 401,
+        "other": 403,
+        "owner": 200
+      },
+      {
+        "slug": "take-away-subtraction-story",
+        "guest": 401,
+        "other": 403,
+        "owner": 200
+      },
+      {
+        "slug": "israeli-coins-make-amount",
+        "guest": 401,
+        "other": 403,
+        "owner": 200
+      }
+    ],
+    "publicJourneys": [
+      {
+        "path": "/learn/take-away-subtraction-story",
+        "width": 320,
+        "violations": [],
+        "hints": 12,
+        "noOverflow": true,
+        "rtl": true
+      },
+      {
+        "path": "/learn/take-away-subtraction-story",
+        "width": 390,
+        "violations": [],
+        "hints": 12,
+        "noOverflow": true,
+        "rtl": true
+      },
+      {
+        "path": "/learn/take-away-subtraction-story",
+        "width": 430,
+        "violations": [],
+        "hints": 12,
+        "noOverflow": true,
+        "rtl": true
+      },
+      {
+        "path": "/learn/take-away-subtraction-story",
+        "width": 768,
+        "violations": [],
+        "hints": 12,
+        "noOverflow": true,
+        "rtl": true
+      },
+      {
+        "path": "/learn/take-away-subtraction-story",
+        "width": 1440,
+        "violations": [],
+        "hints": 12,
+        "noOverflow": true,
+        "rtl": true
+      },
+      {
+        "path": "/learn/israeli-coins-make-amount",
+        "width": 320,
+        "violations": [],
+        "hints": 12,
+        "noOverflow": true,
+        "rtl": true
+      },
+      {
+        "path": "/learn/israeli-coins-make-amount",
+        "width": 390,
+        "violations": [],
+        "hints": 12,
+        "noOverflow": true,
+        "rtl": true
+      },
+      {
+        "path": "/learn/israeli-coins-make-amount",
+        "width": 430,
+        "violations": [],
+        "hints": 12,
+        "noOverflow": true,
+        "rtl": true
+      },
+      {
+        "path": "/learn/israeli-coins-make-amount",
+        "width": 768,
+        "violations": [],
+        "hints": 12,
+        "noOverflow": true,
+        "rtl": true
+      },
+      {
+        "path": "/learn/israeli-coins-make-amount",
+        "width": 1440,
+        "violations": [],
+        "hints": 12,
+        "noOverflow": true,
+        "rtl": true
+      },
+      {
+        "path": "/learn/count-on-from-bigger-addend",
+        "width": 320,
+        "violations": [],
+        "hints": 12,
+        "noOverflow": true,
+        "rtl": true
+      },
+      {
+        "path": "/learn/count-on-from-bigger-addend",
+        "width": 390,
+        "violations": [],
+        "hints": 12,
+        "noOverflow": true,
+        "rtl": true
+      },
+      {
+        "path": "/learn/count-on-from-bigger-addend",
+        "width": 430,
+        "violations": [],
+        "hints": 12,
+        "noOverflow": true,
+        "rtl": true
+      },
+      {
+        "path": "/learn/count-on-from-bigger-addend",
+        "width": 768,
+        "violations": [],
+        "hints": 12,
+        "noOverflow": true,
+        "rtl": true
+      },
+      {
+        "path": "/learn/count-on-from-bigger-addend",
+        "width": 1440,
+        "violations": [],
+        "hints": 12,
+        "noOverflow": true,
+        "rtl": true
+      },
+      {
+        "path": "/learn/greater-less-signs-crocodile",
+        "width": 320,
+        "violations": [],
+        "hints": 12,
+        "noOverflow": true,
+        "rtl": true
+      },
+      {
+        "path": "/learn/greater-less-signs-crocodile",
+        "width": 390,
+        "violations": [],
+        "hints": 12,
+        "noOverflow": true,
+        "rtl": true
+      },
+      {
+        "path": "/learn/greater-less-signs-crocodile",
+        "width": 430,
+        "violations": [],
+        "hints": 12,
+        "noOverflow": true,
+        "rtl": true
+      },
+      {
+        "path": "/learn/greater-less-signs-crocodile",
+        "width": 768,
+        "violations": [],
+        "hints": 12,
+        "noOverflow": true,
+        "rtl": true
+      },
+      {
+        "path": "/learn/greater-less-signs-crocodile",
+        "width": 1440,
+        "violations": [],
+        "hints": 12,
+        "noOverflow": true,
+        "rtl": true
+      }
+    ],
+    "localRoles": {
+      "guest": {
+        "page": 307,
+        "csv": 307,
+        "cache": "private, no-store, max-age=0",
+        "csvCache": "private, no-store, max-age=0",
+        "robots": "noindex, nofollow, noarchive",
+        "ga": false,
+        "search": 307,
+        "providerUnavailable": false
+      },
+      "admin": {
+        "page": 404,
+        "csv": 403,
+        "cache": "private, no-store, max-age=0",
+        "csvCache": "private, no-store, max-age=0",
+        "robots": "noindex, nofollow, noarchive",
+        "ga": false,
+        "search": 200,
+        "providerUnavailable": false
+      },
+      "national": {
+        "page": 200,
+        "csv": 200,
+        "cache": "private, no-store, max-age=0",
+        "csvCache": "private, no-store, max-age=0",
+        "robots": "noindex, nofollow, noarchive",
+        "ga": true,
+        "search": 200,
+        "providerUnavailable": true,
+        "bingUnconfigured": true,
+        "evidenceFixture": {
+          "held": 5,
+          "publicationDate": 2,
+          "feedItem": 1,
+          "legacy": 1,
+          "other": 1,
+          "rawTextExposed": false
+        },
+        "newsFixture": {
+          "count": 2,
+          "totalDaysMet": 2,
+          "shortfall": 37,
+          "widths": [
+            320,
+            390,
+            430,
+            768,
+            1440
+          ]
+        }
+      }
+    },
+    "simulatedProviderChecks": [
+      "guest no fixture data",
+      "admin no fixture data",
+      "Bing matched 5/100; one incomplete, one conflict, no credential",
+      "paired views cancel, small counts hidden",
+      "GA4 and Bing compared 320",
+      "GA4 and Bing compared 390",
+      "GA4 and Bing compared 430",
+      "GA4 and Bing compared 768",
+      "GA4 and Bing compared 1440",
+      "national missing rank and missing current page suppressed",
+      "320 CTR change, missing rank, overflow 0",
+      "390 CTR change, missing rank, overflow 0",
+      "430 CTR change, missing rank, overflow 0",
+      "768 CTR change, missing rank, overflow 0",
+      "1440 CTR change, missing rank, overflow 0"
+    ]
+  }
+}
