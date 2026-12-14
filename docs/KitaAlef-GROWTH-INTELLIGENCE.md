@@ -1,5 +1,7 @@
 # KitaAlef Growth Intelligence — implementation and acceptance
 
+[Number lines and 24 worked problems for Grades 1 and 2](KitaAlef-JUMP-LINE-2026-12-14.md) await deployment. The report carries forward 80 pending URLs and the Google access checks.
+
 [The ten-seat bus, 24 worked tasks and SEO release checks](KitaAlef-TEN-BUS-2026-12-14.md) await deployment. Verify the actual release before crediting any new material.
 
 [Homepage counts and Google reports](KitaAlef-HOME-GOOGLE-2026-12-14.md) aligns the games inventory and separates Google period totals from local visitor estimates. Deployment and live Google verification are pending.

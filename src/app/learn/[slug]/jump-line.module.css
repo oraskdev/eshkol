@@ -1,0 +1,28 @@
+.lab {
+  background: #f1f9ff;
+  color: #14334d;
+  border: 1px solid #b6d5e0;
+  border-radius: 1rem;
+  padding: clamp(.6rem, 2vw, 1.3rem);
+  scroll-margin-top: 6rem;
+}
+.lab :is(h2, p, strong) { color: #14334d; }
+.lab p { margin-block: .65em; }
+.lab a { text-decoration: underline; color: #12549a; }
+.line { width: 100%; display: block; max-width: 38rem; margin-inline: auto; background: white; border-radius: .75rem; }
+.buttons { display: flex; gap: .5rem; flex-wrap: wrap; }
+.buttons button {
+  flex: 1 1 auto;
+  border-radius: .75rem;
+  background: white;
+  color: #173a59;
+  border: 1px solid #467297;
+  font: inherit;
+  font-weight: bold;
+  min-height: 46px;
+  padding: .4rem .7rem;
+  cursor: pointer;
+}
+.buttons button:first-child { background: #06634f; color: white; border-color: #06634f; }
+.buttons button:disabled { color: #51627a; background: #e3eaf1; cursor: default; }
+.lab :is(a,button):focus-visible { outline: 3px solid #922386; outline-offset: 2px; }
