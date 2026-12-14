@@ -1,5 +1,9 @@
 # KitaAlef Growth Intelligence — implementation and acceptance
 
+[14 December live release and remaining gaps](KitaAlef-GROWTH-RELEASE-2026-12-14.md) supersedes the earlier rollout notes for the 137 checked URLs. Production served `fc39cdf` with 32 games and 3,577 accepted worked exercises. Google access and both held news articles remain open.
+
+### Earlier release notes at the time of each check
+
 [Near doubles and equal sums and 24 worked problems for Grades 1 and 2](KitaAlef-EQUAL-ROWS-2026-12-14.md) await deployment. The report carries forward 80 pending URLs and the Google access checks.
 
 [Number lines and 24 worked problems for Grades 1 and 2](KitaAlef-JUMP-LINE-2026-12-14.md) await deployment. The report carries forward 80 pending URLs and the Google access checks.
