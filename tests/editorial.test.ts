@@ -339,3 +339,30 @@ it("checks the government publisher's displayed and catalogued publication day w
     ),
   ).toBeNull();
 });
+
+it("keeps denied or removed primary articles on hold even with full syndication", async () => {
+  const { checkNotice } = await import("../scripts/editorial/education-news");
+  const { default: notices } = await import("../content/news/education-notices.json");
+  const items = notices.filter((n) =>
+    ["kafr-qasim-arabic-public-language", "shenkar-lighting-design-awards-2026"].includes(n.slug),
+  );
+  expect(items).toHaveLength(2);
+  for (const n of items) {
+    expect(n.verifiedFullSyndication).toBe(true);
+    for (const status of [403, 410, 503]) {
+      const requests: string[] = [];
+      const rules = new URL("/robots.txt", n.url).href;
+      vi.stubGlobal("fetch", async (url: string) => {
+        requests.push(url);
+        return url === rules
+          ? new Response("User-agent: *\nAllow: /")
+          : new Response("untrusted response", { status });
+      });
+      if (status === 410) await expect(checkNotice(n.url)).resolves.toBeNull();
+      else await expect(checkNotice(n.url)).rejects.toThrow(
+        `Primary publisher unavailable (page, HTTP ${status})`,
+      );
+      expect(requests).toEqual([rules, n.url]);
+    }
+  }
+});
