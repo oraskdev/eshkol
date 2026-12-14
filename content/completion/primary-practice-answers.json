@@ -1148,5 +1148,105 @@
       "sha256": "7e4cc69dec1bfebbb67767563675f69e592b421bac3d38e9ea5250880c03700f",
       "answer": "8 זוגות"
     }
+  ],
+  "elapsed-minutes-within-hour": [
+    {
+      "sha256": "1bb299a92fa526eb353018b1dc733437841958c0bc9e5c2c508158ba05f378af",
+      "answer": "15 דקות"
+    },
+    {
+      "sha256": "95e06460386215ea8122f4c30e75fa1b6a83f09bdf7d95169d6f01e6d42a57a1",
+      "answer": "35 דקות"
+    },
+    {
+      "sha256": "2d2f1bb71bc673e78e24e298adf122570b488dd004378f0fe56524d197402709",
+      "answer": "25 דקות"
+    },
+    {
+      "sha256": "4e9afd958bc2f759192129829875d6a322635ac716d86fc0f08ea50ffaae3bf6",
+      "answer": "6 קפיצות"
+    },
+    {
+      "sha256": "78ba90ef0fae12468c93eab2960dce7d75f218b9a28259fb43df3a4d13257ad8",
+      "answer": "45 דקות אחרי שלוש"
+    },
+    {
+      "sha256": "5b661adbdcf47b75f4954a4dd926c032c132ab557a49a593200ca01dca4e9bf6",
+      "answer": "35 דקות אחרי ארבע"
+    },
+    {
+      "sha256": "9eb615bcdbd64dae5a41d25690173dddc43a3ab4d9fc39c59208bd33a6e21bc3",
+      "answer": "8 דקות"
+    },
+    {
+      "sha256": "ddd8b5ad2ed7c4c1d8ed4767321f754637258d753bde70a0d6cd4dc4edcfb9c9",
+      "answer": "10 דקות"
+    },
+    {
+      "sha256": "0e3ea63e8f03203dfaa21e248e03f26f6c343e8614a818cfff3341d9aa110d28",
+      "answer": "25 דקות"
+    },
+    {
+      "sha256": "27d340a4455f7d2836a60a9d398a1b1161f9755522e7cfc1c82bb4c0088f3d57",
+      "answer": "3 קפיצות"
+    },
+    {
+      "sha256": "fd8df7bde98e1e55d6e2d6e8f1d8bfb7a782ca165fc7ca2abebde22d56a30d35",
+      "answer": "5 דקות"
+    },
+    {
+      "sha256": "14feddc6049487882ea2d9c9af8714fd8b606c91bb352b52bc0f0645b9cda9fa",
+      "answer": "12 דקות"
+    }
+  ],
+  "minutes-to-next-hour": [
+    {
+      "sha256": "20f5f0f3e89f1e11495021219762675e5f4700689faacc15f3cbf5d996c66a60",
+      "answer": "10 דקות"
+    },
+    {
+      "sha256": "4bda0b40e523043d6d98e6b5b8a30f3bebff8220e21231bca845b7a02a1ea4b8",
+      "answer": "25 דקות"
+    },
+    {
+      "sha256": "712f12cff4c99bc0418e987e886809a0bb9bc6a9edc77d552a2d0dcd5006613b",
+      "answer": "45 דקות"
+    },
+    {
+      "sha256": "ba7074f3a6ad1a3f750a70706546f00da6b8d7b8f83cdf73776c2e03b72e837c",
+      "answer": "5 דקות"
+    },
+    {
+      "sha256": "d779a0999dd8d488025aab7d2de421023378929e5692d92854b6a3812b8a4015",
+      "answer": "8 על לוח השעון"
+    },
+    {
+      "sha256": "df895b5e2aa382b444fa0dae889da9d1280b3f3fe114fb63ce3d0d86c8af8ea2",
+      "answer": "12 דקות"
+    },
+    {
+      "sha256": "a61d0b734e11f44bf4afed3276382db9cd3733744ffc597fada965b9b09b0a2c",
+      "answer": "12 דקות"
+    },
+    {
+      "sha256": "f423e3187813649bad315c605dd854f78cb6f34e6a736345e73b170d48b79454",
+      "answer": "12 דקות"
+    },
+    {
+      "sha256": "7898ed6dc998dc801a185a69164b2a2fa84fdffe53f76b4942904dcbfb2b9b0b",
+      "answer": "5 משחקים"
+    },
+    {
+      "sha256": "85dfdfd0a515eef9db572328299fdcc5e60a7f9873c91a57a01996ad42199fdf",
+      "answer": "10 דקות"
+    },
+    {
+      "sha256": "7f67815763f40e149f87c6ffa484e8de80432fcaa66d005acaf86fccd235a709",
+      "answer": "26 דקות"
+    },
+    {
+      "sha256": "dbaefe8aec5076d8e2477b530088e5bcfdcbaf81a958bafc0836d0c40a450214",
+      "answer": "8 דקות"
+    }
   ]
 }

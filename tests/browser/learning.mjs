@@ -1,3 +1,4 @@
+import { verifyMinuteLab } from "./minute-lab.mjs";
 import assert from "node:assert/strict";
 import { verifyPairLab } from "./pair-lab.mjs";
 import { verifyDiscovery } from "./discovery.mjs";
@@ -178,8 +179,10 @@ try {
       (await req.get(base + pdfPath + "&mode=" + mode)).status(),
       401,
     );
+  await verifyMinuteLab(browser, base);
   await verifyPairLab(browser, base);
   await verifyDiscovery(browser, base, [
+    "/learn/elapsed-minutes-within-hour", "/learn/minutes-to-next-hour",
     "/learn/even-odd-pairs", "/learn/odd-plus-odd-makes-even",
     "/learn/near-doubles-add-one", "/learn/equals-sign-both-sides",
     "/learn/number-line-hops-to-twenty", "/learn/skip-count-by-fives-ones-digit",
