@@ -1048,5 +1048,105 @@
       "sha256": "a53abc529086f86553c50c6d2a0781f68c08bc78f95caa55add46b99daa0d27b",
       "answer": "3 אגסים"
     }
+  ],
+  "even-odd-pairs": [
+    {
+      "sha256": "f67adb4af4cc7126d1d681d8a460c7059fb07746837001648e83f80252838339",
+      "answer": "4 זוגות"
+    },
+    {
+      "sha256": "e8a85ab793fbdb961590ab750b2b855f7240772dfc7f3e71e21021bf05fd5b55",
+      "answer": "1 תות"
+    },
+    {
+      "sha256": "411e5bde1dd2790f812aa9be3470194bc1df9d98c4fd3816094958dd9f715099",
+      "answer": "10 נעליים"
+    },
+    {
+      "sha256": "d3335aa3758759e1204d6af08731b5c268fb81da3d7bf29d49be5cc05027f592",
+      "answer": "5 זוגות"
+    },
+    {
+      "sha256": "bd5c4a5c8ff37ac7497c7558d8f674b1183852d2109a58491392d734c2b71338",
+      "answer": "14"
+    },
+    {
+      "sha256": "4af2f19af88d8151a4396617540536750fe4964520eea1dc415380ac4cb2e596",
+      "answer": "0 ברווזים"
+    },
+    {
+      "sha256": "3dcd2fb76a0b2810d824e66bca5db989b0baf179141add9bbfa9c81be69bc160",
+      "answer": "13 עגילים"
+    },
+    {
+      "sha256": "e9e7427b639714373d971d9658b9232146dc46678731fda4fb72a76fef8fd65c",
+      "answer": "6 שולחנות"
+    },
+    {
+      "sha256": "d2702a7e942b22e4c7c1b15628c1ace38eb7cb779aca87291cef4ce4afd9cc43",
+      "answer": "10 אבנים"
+    },
+    {
+      "sha256": "6efc7e4cc85df0b679cd29bbba3ef48c0d755a03319ed313788ee08b14d589d3",
+      "answer": "1 קלף"
+    },
+    {
+      "sha256": "5ac0378ebe41853d12a8e85527a2a34539c88b1ac5f8bf4f0e023679a0996c32",
+      "answer": "3 מספרים"
+    },
+    {
+      "sha256": "9e0dc0d5aee36932af11b757b35fffbd84995c51a6939192b0d2e9cfc152628d",
+      "answer": "6 דגלים"
+    }
+  ],
+  "odd-plus-odd-makes-even": [
+    {
+      "sha256": "7cc7185f803127ff71c5011981919d224ad6be5d4e31ac5769010039b51af99d",
+      "answer": "6 זוגות"
+    },
+    {
+      "sha256": "aa187c5b36f868bf58162979080791f9bba4a0ee63394b553bdefeb334105077",
+      "answer": "1 זוג חדש"
+    },
+    {
+      "sha256": "319086a124a560a4619585c1c1fa4fa8d30ea7aacd922aa24e062c5bfbfb20f5",
+      "answer": "1 עיפרון"
+    },
+    {
+      "sha256": "dcb0e6e76ffdb052e608bb564a8d9f57afbfa05d3aa31ccb75c1454c759771ff",
+      "answer": "0 ילדים"
+    },
+    {
+      "sha256": "6e3392b30a99e371eba70f647237c5e85896fef6a634c98aeec65995b9a44ff3",
+      "answer": "7 זוגות"
+    },
+    {
+      "sha256": "79a3c24876808269ccada4fb8087e7cc045ab85b135db68aa47e26acc5bd6245",
+      "answer": "2 כפפות"
+    },
+    {
+      "sha256": "49cdefe7882ba1aa2531fa80e74365f6c8429e6f86faebd0cb87d0999704bfc5",
+      "answer": "9 חרוזים"
+    },
+    {
+      "sha256": "0f19a77a26e3ea9986df1740328e8dfe1ebce4e904d647d380fda72e155a0367",
+      "answer": "2 כרטיסים"
+    },
+    {
+      "sha256": "a41b9496b80cf6abff51fa32c9032eab7263942d6037dd05242b31afe4d63b83",
+      "answer": "1 אגוז"
+    },
+    {
+      "sha256": "23347d62cc998846dd76a780326d0c536abb564ba348777c09bba133d42ce2dc",
+      "answer": "9 כפתורים"
+    },
+    {
+      "sha256": "afdc411455cf5aeb31dc84dfc588e736cbb0df62e59e3de4144dcd05a4984150",
+      "answer": "3 זוגות"
+    },
+    {
+      "sha256": "7e4cc69dec1bfebbb67767563675f69e592b421bac3d38e9ea5250880c03700f",
+      "answer": "8 זוגות"
+    }
   ]
 }

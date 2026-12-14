@@ -78,6 +78,8 @@ export const measurementRevisions: Readonly<Partial<Record<string, string>>> = {
   "/worksheets/time-theatre-reset": "2026-12-14",
   "/worksheets/time-water-turns": "2026-12-14",
   "/worksheets/weather-station-simulation": "2026-12-14",
+  "/learn/even-odd-pairs": "2026-12-14",
+  "/learn/odd-plus-odd-makes-even": "2026-12-14",
   "/parents/kita-alef": "2026-12-14",
   "/parents/kita-bet": "2026-12-14",
   "/learn/number-line-hops-to-twenty": "2026-12-14",
