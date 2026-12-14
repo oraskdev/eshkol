@@ -1,7 +1,7 @@
 {
   "specification": "Master Completion, Growth Intelligence & Autonomous Operations, sections 1–26",
-  "verifiedAt": "2026-12-14T21:50:43.163711+00:00",
-  "verifiedRelease": "0810679b3d36a9a5f701e55025441381a1fbedb1",
+  "verifiedAt": "2026-12-14T22:52:45.839345+00:00",
+  "verifiedRelease": "fd28287ca872e9db753504f8551fdf90483dd7ff",
   "worksheetsAutomation": "Automation_e58f29f628588191a7618304ed85e1d5",
   "growthAutomation": "Automation_129a876ce01081918ed3114a92204970",
   "terms": "Coverage pairs without age-matched primary evidence are tracked separately. Public URLs, distinct worked prompts, explanation sections, computer capabilities and provider index membership are different measurements.",
@@ -528,25 +528,25 @@
     },
     "lessons": {
       "target": 2000,
-      "verifiedProductionCount": 2035,
+      "verifiedProductionCount": 2036,
       "remaining": 0,
-      "qualityVerification": "Grade 1 weekly calendar lesson linked to all ten worksheets.",
+      "qualityVerification": "Microeconomics lesson linked to all ten worksheets.",
       "dependencies": "Verified educational resources",
       "status": "met",
-      "productionEvidence": "content/completion/grade-one-week-live.json",
+      "productionEvidence": "content/completion/university-markets-live.json",
       "nextAction": "Verify current production and complete remaining educational scope",
-      "lastCheckedAt": "2026-12-14T21:50:43.163711+00:00"
+      "lastCheckedAt": "2026-12-14T22:52:45.839345+00:00"
     },
     "worksheets": {
       "target": 5000,
-      "verifiedProductionCount": 5705,
+      "verifiedProductionCount": 5715,
       "remaining": 0,
-      "qualityVerification": "Ten new Grade 1 printable schedules. All four stages, protected PDFs, first-page previews, QR destinations and exact grade filters checked.",
+      "qualityVerification": "Ten new university economics cases. All four stages, protected PDFs, first-page previews, QR destinations and exact academic filters checked.",
       "dependencies": "Verified educational resources",
       "status": "met",
-      "productionEvidence": "content/completion/grade-one-week-live.json",
+      "productionEvidence": "content/completion/university-markets-live.json",
       "nextAction": "Verify current production and complete remaining educational scope",
-      "lastCheckedAt": "2026-12-14T21:50:43.163711+00:00"
+      "lastCheckedAt": "2026-12-14T22:52:45.839345+00:00"
     },
     "toolsAndGames": {
       "target": 300,
@@ -605,14 +605,14 @@
     },
     "publicPagesExcludingNews": {
       "target": 9600,
-      "verifiedProductionCount": 10607,
+      "verifiedProductionCount": 10618,
       "remaining": 0,
       "qualityVerification": "Current production acceptance count. The ten printables and one lesson passed live discovery.",
       "dependencies": "Verified educational resources",
       "status": "met",
-      "productionEvidence": "content/completion/grade-one-week-live.json",
+      "productionEvidence": "content/completion/university-markets-live.json",
       "nextAction": "Verify current production and complete remaining educational scope",
-      "lastCheckedAt": "2026-12-14T21:50:43.163711+00:00"
+      "lastCheckedAt": "2026-12-14T22:52:45.839345+00:00"
     },
     "reviewedIntents": {
       "target": 824,
@@ -670,7 +670,7 @@
       "lastCheckedAt": "2026-12-13T11:43:04.744Z"
     }
   },
-  "deployment": "dep-dcg5v37f3r2c73ft0ih0",
+  "deployment": "dep-dcg6v3gae00c73dkge2g",
   "automationReceipts": [
     {
       "id": "Automation_e58f29f628588191a7618304ed85e1d5",
@@ -2967,5 +2967,14 @@
     "snapshot": "content/completion/worksheet-eligible-status.json",
     "remainingCells": 1272,
     "pendingInspectionFile": "content/completion/grade-one-week-live.json#openPaths"
+  },
+  "universityMarketsVerification": {
+    "verifiedAt": "2026-12-14T22:52:45.839345+00:00",
+    "release": "fd28287ca872e9db753504f8551fdf90483dd7ff",
+    "report": "docs/KitaAlef-UNIVERSITY-MARKETS-2026-12-14.md",
+    "evidence": "content/completion/university-markets-live.json",
+    "snapshot": "content/completion/worksheet-eligible-status.json",
+    "remainingCells": 1268,
+    "pendingInspectionFile": "content/completion/university-markets-live.json#openPaths"
   }
 }
