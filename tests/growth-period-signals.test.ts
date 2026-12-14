@@ -9,6 +9,11 @@ describe("national reporting periods", () => {
     expect(p.until.toISOString()).toBe(now.toISOString());
     expect(p.priorUntil.toISOString()).toBe("2026-12-03T11:30:00.000Z");
   });
+  it("keeps the Google 28-day selection through navigation", () => {
+    expect(growthPeriod({ d: "28" }, now)).toMatchObject({
+      days: 28, first: "2026-11-07", last: "2026-12-04", query: "d=28", invalid: false,
+    });
+  });
   it("includes both custom endpoints and compares a complete previous period", () => {
     const p = growthPeriod({ from: "2026-11-27", to: "2026-12-01" }, now);
     expect(p.days).toBe(5);
