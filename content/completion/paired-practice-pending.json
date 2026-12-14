@@ -1,0 +1,569 @@
+{
+  "status": "awaiting deployment",
+  "base": "7422928bdcd5e5f93e17322e8a0a4ede4e7c4209",
+  "commit": "bbd302f8d1a2cecb78633cfaf0e321a369159e8b",
+  "pr": "https://github.com/oraskdev/eshkol/pull/506",
+  "ci": {
+    "baseRefName": "kitaalef-v2-handoff",
+    "headRefOid": "bbd302f8d1a2cecb78633cfaf0e321a369159e8b",
+    "mergeable": "MERGEABLE",
+    "state": "OPEN",
+    "statusCheckRollup": [
+      {
+        "__typename": "CheckRun",
+        "completedAt": "2026-12-14T00:13:52Z",
+        "conclusion": "SUCCESS",
+        "detailsUrl": "https://github.com/oraskdev/eshkol/actions/runs/49181796771/job/151296198751",
+        "name": "chromium",
+        "startedAt": "2026-12-13T23:57:02Z",
+        "status": "COMPLETED",
+        "workflowName": "Public browsing and installed PWA"
+      }
+    ]
+  },
+  "handoff": "0c6883ca311c83a24583d9f5a09ccd2c666ab67b",
+  "live": {
+    "time": "2026-12-14T00:14:14.005419+00:00",
+    "public": {
+      "/learn/halve-tens-and-ones-separately": {
+        "status": 200,
+        "selfCanonical": true,
+        "practiceHints": 0,
+        "noindex": false,
+        "inLearningSitemap": true
+      },
+      "/learn/hundreds-regroup-as-tens": {
+        "status": 200,
+        "selfCanonical": true,
+        "practiceHints": 0,
+        "noindex": false,
+        "inLearningSitemap": true
+      },
+      "/learn/double-one-halve-other": {
+        "status": 200,
+        "selfCanonical": true,
+        "practiceHints": 0,
+        "noindex": false,
+        "inLearningSitemap": true
+      },
+      "/learn/same-numerator-compare": {
+        "status": 200,
+        "selfCanonical": true,
+        "practiceHints": 0,
+        "noindex": false,
+        "inLearningSitemap": true
+      }
+    },
+    "guest": {
+      "/admin/analytics/search": {
+        "status": 307,
+        "robots": "noindex, nofollow, noarchive",
+        "cache": "private, no-store, max-age=0"
+      },
+      "/admin/growth": {
+        "status": 307,
+        "robots": "noindex, nofollow, noarchive",
+        "cache": "private, no-store, max-age=0"
+      },
+      "/admin/growth/export": {
+        "status": 307,
+        "robots": "noindex, nofollow, noarchive",
+        "cache": "private, no-store, max-age=0"
+      },
+      "/admin/growth/operations": {
+        "status": 307,
+        "robots": "noindex, nofollow, noarchive",
+        "cache": "private, no-store, max-age=0"
+      },
+      "/admin/growth/accounts/export": {
+        "status": 307,
+        "robots": "noindex, nofollow, noarchive",
+        "cache": "private, no-store, max-age=0"
+      }
+    },
+    "asOf": "2026-12-14T00:14:15.457Z",
+    "release": "63c26ee93e4a2a3fd12abeda298bddc5e61b3f3c",
+    "acceptanceCounts": {
+      "guides": 2238,
+      "lessons": 2030,
+      "worksheets": 5624,
+      "workedExercises": 2989,
+      "detailedExplanations": 1025,
+      "calendarAndInstitutionPages": 300,
+      "games": 31,
+      "toolsAndGames": 301,
+      "calendarPages": 300,
+      "institutions": 56,
+      "healthyNewsSources": 103,
+      "publicPagesExcludingNews": 10512,
+      "reviewedIntents": 824,
+      "reviewedPhrases": 4739
+    },
+    "distinctPublicCanonicals": 11054
+  },
+  "existingLivePrints": {
+    "release": "63c26ee93e4a2a3fd12abeda298bddc5e61b3f3c",
+    "at": "2026-12-13T23:51:06.286262+00:00",
+    "checks": [
+      {
+        "slug": "halve-tens-and-ones-separately",
+        "pages": 2,
+        "qrMatched": 2,
+        "watermarks": 2,
+        "originalHash": "fda1e20ddab06c0accb8a686119f3ba296ae629427cedc99f0759eb6f00ceda4",
+        "previewHash": "d20e63cf39cb1c5c2bc1cb24035c3d0a5a650a20138cbe9bb488ba933811e897",
+        "firstPageMeanDiff": 0.749,
+        "owner": 200,
+        "anonymous": 401,
+        "other": 403
+      },
+      {
+        "slug": "hundreds-regroup-as-tens",
+        "pages": 2,
+        "qrMatched": 2,
+        "watermarks": 2,
+        "originalHash": "3ea067e84decb8abdb4b71a4e7fd858bd0fe21adbc77871d76c693d22bcba2ed",
+        "previewHash": "e00976eb6cc901ed6a19c81ca0ad9c89259fcff0edc950606643a6c918b3887e",
+        "firstPageMeanDiff": 0.835,
+        "owner": 200,
+        "anonymous": 401,
+        "other": 403
+      },
+      {
+        "slug": "double-one-halve-other",
+        "pages": 2,
+        "qrMatched": 2,
+        "watermarks": 2,
+        "originalHash": "b770f763a4050bca3abf957245a16e2f80971ab2f0018275f33f08762f41acd9",
+        "previewHash": "1b8008e138511076914b3a4ff77e4109b7b7b5836443fee4051d1b5e7b7cb0a1",
+        "firstPageMeanDiff": 1.009,
+        "owner": 200,
+        "anonymous": 401,
+        "other": 403
+      },
+      {
+        "slug": "same-numerator-compare",
+        "pages": 2,
+        "qrMatched": 2,
+        "watermarks": 2,
+        "originalHash": "9c01c500e9973e7d18caf035a4bc7320eb47863beb7c9ad0313b5fd2be9cc31f",
+        "previewHash": "78f13572f2920047f221ee786ccfe6715dc34765c4d5ec76d3f6b2add49731c4",
+        "firstPageMeanDiff": 0.817,
+        "owner": 200,
+        "anonymous": 401,
+        "other": 403
+      }
+    ]
+  },
+  "deployment": {
+    "id": "dep-dcfbmq0u01pc73b65se0",
+    "sha": "464d5ae3736064fc58177429fe6768ddf4e1ad35",
+    "at": "2026-12-13T15:36:09.410289732Z",
+    "status": "build_failed",
+    "message": "==> Build canceled: your workspace has run out of build pipeline minutes for the current billing period."
+  },
+  "sitemaps": [
+    {
+      "url": "https://kitaalef.com/sitemap.xml",
+      "result": "pass"
+    },
+    {
+      "url": "https://kitaalef.com/sitemaps/site.xml",
+      "entries": 25,
+      "result": "pass"
+    },
+    {
+      "url": "https://kitaalef.com/sitemaps/learning.xml",
+      "entries": 2031,
+      "result": "pass"
+    },
+    {
+      "url": "https://kitaalef.com/sitemaps/worksheets.xml",
+      "entries": 5728,
+      "result": "pass"
+    },
+    {
+      "url": "https://kitaalef.com/sitemaps/kindergarten.xml",
+      "entries": 402,
+      "result": "pass"
+    },
+    {
+      "url": "https://kitaalef.com/sitemaps/teachers.xml",
+      "entries": 7,
+      "result": "pass"
+    },
+    {
+      "url": "https://kitaalef.com/sitemaps/parents.xml",
+      "entries": 1,
+      "result": "pass"
+    },
+    {
+      "url": "https://kitaalef.com/sitemaps/students.xml",
+      "entries": 1,
+      "result": "pass"
+    },
+    {
+      "url": "https://kitaalef.com/sitemaps/exams.xml",
+      "entries": 2,
+      "result": "pass"
+    },
+    {
+      "url": "https://kitaalef.com/sitemaps/games.xml",
+      "entries": 32,
+      "result": "pass"
+    },
+    {
+      "url": "https://kitaalef.com/sitemaps/tools.xml",
+      "entries": 272,
+      "result": "pass"
+    },
+    {
+      "url": "https://kitaalef.com/sitemaps/calendar.xml",
+      "entries": 301,
+      "result": "pass"
+    },
+    {
+      "url": "https://kitaalef.com/sitemaps/magazine.xml",
+      "entries": 2248,
+      "result": "pass"
+    },
+    {
+      "url": "https://kitaalef.com/sitemaps/news.xml",
+      "entries": 4,
+      "result": "pass"
+    },
+    {
+      "url": "https://kitaalef.com/sitemaps/recent-news.xml",
+      "entries": 1,
+      "result": "pass"
+    },
+    {
+      "url": "https://kitaalef.com/sitemaps/languages.xml",
+      "entries": 6,
+      "result": "pass"
+    }
+  ],
+  "indexingConfirmed": false,
+  "publicRssDatesIsrael": [
+    "2026-12-13",
+    "2026-12-11",
+    "2026-12-04",
+    "2026-12-03"
+  ],
+  "worksheetCoverage": {
+    "uniqueWorksheets": 5624,
+    "passed": 1244,
+    "total": 2548,
+    "allLevelUnionsChecked": 637,
+    "allLevelUnionsAtMinimum": 335
+  },
+  "pending": {
+    "acceptedNewOnProduction": 0,
+    "source": "https://www.gov.uk/government/publications/national-curriculum-in-england-mathematics-programmes-of-study/national-curriculum-in-england-mathematics-programmes-of-study",
+    "commonCore": "https://corestandards.org/wp-content/uploads/2023/09/Math_Standards1.pdf",
+    "commonCoreSha256": "2d28ded26c7394f55525550e32bb96786da2e9a3276ccca8873e80ebcdebab11",
+    "sourceSha256": "6b9144b89b02aa6f56e6726336d98afcee7f1b7e2416be60fa6faab68589b3e8",
+    "independentCalculations": 48,
+    "testsPassed": 1371,
+    "typecheck": "pass",
+    "productionBuild": "pass",
+    "printChecks": [
+      {
+        "slug": "halve-tens-and-ones-separately",
+        "checkedTasks": 12,
+        "pages": 8,
+        "qrMatched": 8,
+        "watermarks": 8,
+        "originalHash": "0fbb6c9a0e6053bad43650e6bbde17bb2ae475253a0e5fca83c20f42063aa9ad",
+        "previewHash": "3c3e5f1a4664dbf6499679bde4a7bc409e8604a765d812f0130d13978df5784c",
+        "firstPageMeanDiff": 0.749
+      },
+      {
+        "slug": "hundreds-regroup-as-tens",
+        "checkedTasks": 12,
+        "pages": 8,
+        "qrMatched": 8,
+        "watermarks": 8,
+        "originalHash": "c14ee04cb5678465d7da906fd617835d0078d5de017983511e43ef32542e6258",
+        "previewHash": "642ea3c0751d1654108da86adf6614d7cb417c4805c55099c35db1df5b0b8513",
+        "firstPageMeanDiff": 0.907
+      },
+      {
+        "slug": "double-one-halve-other",
+        "checkedTasks": 12,
+        "pages": 8,
+        "qrMatched": 8,
+        "watermarks": 8,
+        "originalHash": "06c12ac6b158effa49d28615c82c9c8fdc68323d2a287d84d63dd7ff81eb89eb",
+        "previewHash": "cd5a8cb68cdad26ce61c55e513f5229af5c8654bd6d7710b795bdebe6052d403",
+        "firstPageMeanDiff": 0.831
+      },
+      {
+        "slug": "same-numerator-compare",
+        "checkedTasks": 12,
+        "pages": 8,
+        "qrMatched": 8,
+        "watermarks": 8,
+        "originalHash": "a941409df6512fca12e764e5a280ede73b419a1ef7093b9c05a2cf412f0232d9",
+        "previewHash": "78f13572f2920047f221ee786ccfe6715dc34765c4d5ec76d3f6b2add49731c4",
+        "firstPageMeanDiff": 0.824
+      }
+    ],
+    "fileAccess": [
+      {
+        "slug": "halve-tens-and-ones-separately",
+        "guest": 401,
+        "other": 403,
+        "owner": 200
+      },
+      {
+        "slug": "hundreds-regroup-as-tens",
+        "guest": 401,
+        "other": 403,
+        "owner": 200
+      },
+      {
+        "slug": "double-one-halve-other",
+        "guest": 401,
+        "other": 403,
+        "owner": 200
+      },
+      {
+        "slug": "same-numerator-compare",
+        "guest": 401,
+        "other": 403,
+        "owner": 200
+      }
+    ],
+    "publicJourneys": [
+      {
+        "path": "/learn/halve-tens-and-ones-separately",
+        "width": 320,
+        "violations": [],
+        "hints": 12,
+        "noOverflow": true,
+        "rtl": true
+      },
+      {
+        "path": "/learn/halve-tens-and-ones-separately",
+        "width": 390,
+        "violations": [],
+        "hints": 12,
+        "noOverflow": true,
+        "rtl": true
+      },
+      {
+        "path": "/learn/halve-tens-and-ones-separately",
+        "width": 430,
+        "violations": [],
+        "hints": 12,
+        "noOverflow": true,
+        "rtl": true
+      },
+      {
+        "path": "/learn/halve-tens-and-ones-separately",
+        "width": 768,
+        "violations": [],
+        "hints": 12,
+        "noOverflow": true,
+        "rtl": true
+      },
+      {
+        "path": "/learn/halve-tens-and-ones-separately",
+        "width": 1440,
+        "violations": [],
+        "hints": 12,
+        "noOverflow": true,
+        "rtl": true
+      },
+      {
+        "path": "/learn/hundreds-regroup-as-tens",
+        "width": 320,
+        "violations": [],
+        "hints": 12,
+        "noOverflow": true,
+        "rtl": true
+      },
+      {
+        "path": "/learn/hundreds-regroup-as-tens",
+        "width": 390,
+        "violations": [],
+        "hints": 12,
+        "noOverflow": true,
+        "rtl": true
+      },
+      {
+        "path": "/learn/hundreds-regroup-as-tens",
+        "width": 430,
+        "violations": [],
+        "hints": 12,
+        "noOverflow": true,
+        "rtl": true
+      },
+      {
+        "path": "/learn/hundreds-regroup-as-tens",
+        "width": 768,
+        "violations": [],
+        "hints": 12,
+        "noOverflow": true,
+        "rtl": true
+      },
+      {
+        "path": "/learn/hundreds-regroup-as-tens",
+        "width": 1440,
+        "violations": [],
+        "hints": 12,
+        "noOverflow": true,
+        "rtl": true
+      },
+      {
+        "path": "/learn/double-one-halve-other",
+        "width": 320,
+        "violations": [],
+        "hints": 12,
+        "noOverflow": true,
+        "rtl": true
+      },
+      {
+        "path": "/learn/double-one-halve-other",
+        "width": 390,
+        "violations": [],
+        "hints": 12,
+        "noOverflow": true,
+        "rtl": true
+      },
+      {
+        "path": "/learn/double-one-halve-other",
+        "width": 430,
+        "violations": [],
+        "hints": 12,
+        "noOverflow": true,
+        "rtl": true
+      },
+      {
+        "path": "/learn/double-one-halve-other",
+        "width": 768,
+        "violations": [],
+        "hints": 12,
+        "noOverflow": true,
+        "rtl": true
+      },
+      {
+        "path": "/learn/double-one-halve-other",
+        "width": 1440,
+        "violations": [],
+        "hints": 12,
+        "noOverflow": true,
+        "rtl": true
+      },
+      {
+        "path": "/learn/same-numerator-compare",
+        "width": 320,
+        "violations": [],
+        "hints": 12,
+        "noOverflow": true,
+        "rtl": true
+      },
+      {
+        "path": "/learn/same-numerator-compare",
+        "width": 390,
+        "violations": [],
+        "hints": 12,
+        "noOverflow": true,
+        "rtl": true
+      },
+      {
+        "path": "/learn/same-numerator-compare",
+        "width": 430,
+        "violations": [],
+        "hints": 12,
+        "noOverflow": true,
+        "rtl": true
+      },
+      {
+        "path": "/learn/same-numerator-compare",
+        "width": 768,
+        "violations": [],
+        "hints": 12,
+        "noOverflow": true,
+        "rtl": true
+      },
+      {
+        "path": "/learn/same-numerator-compare",
+        "width": 1440,
+        "violations": [],
+        "hints": 12,
+        "noOverflow": true,
+        "rtl": true
+      }
+    ],
+    "localRoles": {
+      "guest": {
+        "page": 307,
+        "csv": 307,
+        "cache": "private, no-store, max-age=0",
+        "csvCache": "private, no-store, max-age=0",
+        "robots": "noindex, nofollow, noarchive",
+        "ga": false,
+        "search": 307,
+        "providerUnavailable": false
+      },
+      "admin": {
+        "page": 404,
+        "csv": 403,
+        "cache": "private, no-store, max-age=0",
+        "csvCache": "private, no-store, max-age=0",
+        "robots": "noindex, nofollow, noarchive",
+        "ga": false,
+        "search": 200,
+        "providerUnavailable": false
+      },
+      "national": {
+        "page": 200,
+        "csv": 200,
+        "cache": "private, no-store, max-age=0",
+        "csvCache": "private, no-store, max-age=0",
+        "robots": "noindex, nofollow, noarchive",
+        "ga": true,
+        "search": 200,
+        "providerUnavailable": true,
+        "evidenceFixture": {
+          "held": 5,
+          "publicationDate": 2,
+          "feedItem": 1,
+          "legacy": 1,
+          "other": 1,
+          "rawTextExposed": false
+        },
+        "newsFixture": {
+          "count": 2,
+          "totalDaysMet": 2,
+          "shortfall": 37,
+          "widths": [
+            320,
+            390,
+            430,
+            768,
+            1440
+          ]
+        }
+      }
+    },
+    "simulatedProviderChecks": [
+      "guest no fixture data",
+      "admin no fixture data",
+      "paired views cancel, small counts hidden",
+      "GA4 compared 320",
+      "GA4 compared 390",
+      "GA4 compared 430",
+      "GA4 compared 768",
+      "GA4 compared 1440",
+      "national missing rank and missing current page suppressed",
+      "320 CTR change, missing rank, overflow 0",
+      "390 CTR change, missing rank, overflow 0",
+      "430 CTR change, missing rank, overflow 0",
+      "768 CTR change, missing rank, overflow 0",
+      "1440 CTR change, missing rank, overflow 0"
+    ]
+  }
+}

@@ -33,6 +33,10 @@ export function measurementPractice(slug: string) {
 }
 
 const primaryTopics = {
+  "halve-tens-and-ones-separately": "חצי של מספר דו־ספרתי",
+  "hundreds-regroup-as-tens": "מאות ועשרות",
+  "double-one-halve-other": "הכפלה וחצייה",
+  "same-numerator-compare": "השוואת שברים ושלמים",
   "grade-one-shapes-on-the-paper-table": "צורות וקיפולי נייר",
   "grade-two-rectangle-rows-and-shares": "שורות וחלקים שווים",
   "ratio-and-reference-whole": "יחס ואחוזים",

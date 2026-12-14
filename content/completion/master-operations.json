@@ -2454,5 +2454,16 @@
     "creditedExercises": 0,
     "remainingExercises": 47011,
     "blocker": "Render build minutes exhausted. Verify three lesson updates and the national news report on rollout."
+  },
+  "pendingPairedPractice": {
+    "status": "awaiting-deployment",
+    "base": "7422928bdcd5e5f93e17322e8a0a4ede4e7c4209",
+    "observedRelease": "63c26ee93e4a2a3fd12abeda298bddc5e61b3f3c",
+    "receipt": "paired-practice-pending.json",
+    "report": "docs/KitaAlef-PAIRED-PRACTICE-2026-12-13.md",
+    "checkedLocally": 48,
+    "creditedExercises": 0,
+    "remainingExercises": 47011,
+    "blocker": "Render build minutes exhausted. Verify four lesson updates and the national GA4 report on rollout."
   }
 }
