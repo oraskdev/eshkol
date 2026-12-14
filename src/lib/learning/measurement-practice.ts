@@ -88,6 +88,8 @@ export function isMiddlePractice(slug: string): slug is keyof typeof middle {
 }
 
 const primaryTopics = {
+  "even-odd-pairs": "מספרים זוגיים ואי־זוגיים",
+  "odd-plus-odd-makes-even": "זוגות בחיבור מספרים",
   "near-doubles-add-one": "חיבור מספרים סמוכים",
   "equals-sign-both-sides": "השלמת מספר חסר בשוויון",
   "number-line-hops-to-twenty": "קפיצות על ציר המספרים",

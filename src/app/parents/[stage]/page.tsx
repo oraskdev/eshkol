@@ -81,6 +81,8 @@ export default async function Page({ params }: Props) {
             <Link href={`/worksheets/grades/${entry.grade}/math`}>דפי עבודה בחשבון</Link>
             {entry.grade === "1" && <Link href="/learn/number-line-hops-to-twenty#jump-line">ציר המספרים עד 20</Link>}
             {entry.grade === "2" && <Link href="/learn/skip-count-by-fives-ones-digit#jump-line">ספירה בקפיצות של חמש</Link>}
+            {entry.grade === "1" && <Link href="/learn/even-odd-pairs#pair-lab">מספרים זוגיים ואי־זוגיים</Link>}
+            {entry.grade === "2" && <Link href="/learn/odd-plus-odd-makes-even#pair-lab">מחברים שתי קבוצות לזוגות</Link>}
             {entry.grade === "1" && <Link href="/learn/near-doubles-add-one#equal-rows">חיבור בעזרת תאומים</Link>}
             {entry.grade === "2" && <Link href="/learn/equals-sign-both-sides#equal-rows">מה חסר בשוויון?</Link>}
             {entry.grade === "1" && <Link href="/games/ten-bus">אוטובוס העשר · משחק בחשבון</Link>}

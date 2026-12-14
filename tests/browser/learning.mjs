@@ -1,4 +1,5 @@
 import assert from "node:assert/strict";
+import { verifyPairLab } from "./pair-lab.mjs";
 import { verifyDiscovery } from "./discovery.mjs";
 import jsQR from "jsqr";
 import sharp from "sharp";
@@ -177,7 +178,9 @@ try {
       (await req.get(base + pdfPath + "&mode=" + mode)).status(),
       401,
     );
+  await verifyPairLab(browser, base);
   await verifyDiscovery(browser, base, [
+    "/learn/even-odd-pairs", "/learn/odd-plus-odd-makes-even",
     "/learn/near-doubles-add-one", "/learn/equals-sign-both-sides",
     "/learn/number-line-hops-to-twenty", "/learn/skip-count-by-fives-ones-digit",
     "/games/ten-bus", "/learn/make-ten-bridge-addition", "/learn/subtract-down-through-ten",
