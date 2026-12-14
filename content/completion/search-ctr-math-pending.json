@@ -1,0 +1,658 @@
+{
+  "newsAudit": {
+    "checked": "2026-12-14T03:05:38.010466+00:00",
+    "feedEqualsNews": true,
+    "feed": [
+      {
+        "url": "https://kitaalef.com/news/library-of-congress-census-punch-cards",
+        "canonical": true,
+        "htmlNoIndex": false,
+        "http": 200,
+        "inNews": true,
+        "inRecent": true,
+        "in48hours": true,
+        "publishedIsrael": "2026-12-13T02:28:32+02:00",
+        "recentDateMatches": true
+      },
+      {
+        "url": "https://kitaalef.com/news/library-of-congress-economics-newspaper-ad",
+        "canonical": true,
+        "htmlNoIndex": false,
+        "http": 200,
+        "inNews": true,
+        "inRecent": false,
+        "in48hours": false,
+        "publishedIsrael": "2026-12-11T16:00:02+02:00"
+      },
+      {
+        "url": "https://kitaalef.com/news/library-of-congress-primary-source-module",
+        "canonical": true,
+        "htmlNoIndex": false,
+        "http": 200,
+        "inNews": true,
+        "inRecent": false,
+        "in48hours": false,
+        "publishedIsrael": "2026-12-04T06:30:05+02:00"
+      },
+      {
+        "url": "https://kitaalef.com/news/skywatch-2026-12-13",
+        "canonical": true,
+        "htmlNoIndex": false,
+        "http": 200,
+        "inNews": true,
+        "inRecent": false,
+        "in48hours": false,
+        "publishedIsrael": "2026-12-03T17:19:37+02:00"
+      }
+    ],
+    "feedCountsLastSevenCompleteIsraelDays": {
+      "2026-12-13": 1,
+      "2026-12-12": 0,
+      "2026-12-11": 1,
+      "2026-12-10": 0,
+      "2026-12-09": 0,
+      "2026-12-08": 0,
+      "2026-12-07": 0
+    },
+    "curriculumReviewPairs": 2287
+  },
+  "status": "awaiting deployment",
+  "base": "319b5fcc59adf64acc1715dba40a9edfa2b345ea",
+  "commit": "e478f062be2ecb102991026e06b4d6c19f510299",
+  "pr": "https://github.com/oraskdev/eshkol/pull/512",
+  "ci": {
+    "baseRefName": "kitaalef-v2-handoff",
+    "headRefOid": "e478f062be2ecb102991026e06b4d6c19f510299",
+    "mergeable": "MERGEABLE",
+    "state": "OPEN",
+    "statusCheckRollup": [
+      {
+        "__typename": "CheckRun",
+        "completedAt": "2026-12-14T03:05:07Z",
+        "conclusion": "SUCCESS",
+        "detailsUrl": "https://github.com/oraskdev/eshkol/actions/runs/49201343391/job/151359402758",
+        "name": "chromium",
+        "startedAt": "2026-12-14T02:52:14Z",
+        "status": "COMPLETED",
+        "workflowName": "Public browsing and installed PWA"
+      }
+    ]
+  },
+  "handoff": "32fbf19e12eb38aa56bfeefcc9a37cb068597381",
+  "live": {
+    "time": "2026-12-14T03:05:34.049204+00:00",
+    "public": {
+      "/learn/cooling-intervals": {
+        "status": 200,
+        "selfCanonical": true,
+        "practiceHints": 0,
+        "noindex": false,
+        "inLearningSitemap": true
+      },
+      "/learn/polygon-interior-angle-sum": {
+        "status": 200,
+        "selfCanonical": true,
+        "practiceHints": 0,
+        "noindex": false,
+        "inLearningSitemap": true
+      },
+      "/learn/linear-equation-with-brackets": {
+        "status": 200,
+        "selfCanonical": true,
+        "practiceHints": 0,
+        "noindex": false,
+        "inLearningSitemap": true
+      },
+      "/learn/inverse-proportion-pumps-hours": {
+        "status": 200,
+        "selfCanonical": true,
+        "practiceHints": 0,
+        "noindex": false,
+        "inLearningSitemap": true
+      }
+    },
+    "guest": {
+      "/admin/analytics/search": {
+        "status": 307,
+        "robots": "noindex, nofollow, noarchive",
+        "cache": "private, no-store, max-age=0"
+      },
+      "/admin/growth": {
+        "status": 307,
+        "robots": "noindex, nofollow, noarchive",
+        "cache": "private, no-store, max-age=0"
+      },
+      "/admin/growth/export": {
+        "status": 307,
+        "robots": "noindex, nofollow, noarchive",
+        "cache": "private, no-store, max-age=0"
+      },
+      "/admin/growth/operations": {
+        "status": 307,
+        "robots": "noindex, nofollow, noarchive",
+        "cache": "private, no-store, max-age=0"
+      },
+      "/admin/growth/accounts/export": {
+        "status": 307,
+        "robots": "noindex, nofollow, noarchive",
+        "cache": "private, no-store, max-age=0"
+      }
+    },
+    "asOf": "2026-12-14T03:05:35.085Z",
+    "release": "63c26ee93e4a2a3fd12abeda298bddc5e61b3f3c",
+    "acceptanceCounts": {
+      "guides": 2238,
+      "lessons": 2030,
+      "worksheets": 5624,
+      "workedExercises": 2989,
+      "detailedExplanations": 1025,
+      "calendarAndInstitutionPages": 300,
+      "games": 31,
+      "toolsAndGames": 301,
+      "calendarPages": 300,
+      "institutions": 56,
+      "healthyNewsSources": 103,
+      "publicPagesExcludingNews": 10512,
+      "reviewedIntents": 824,
+      "reviewedPhrases": 4739
+    },
+    "distinctPublicCanonicals": 11054
+  },
+  "existingLivePrints": {
+    "release": "63c26ee93e4a2a3fd12abeda298bddc5e61b3f3c",
+    "at": "2026-12-14T02:44:10.750779+00:00",
+    "checks": [
+      {
+        "slug": "cooling-intervals",
+        "pages": 2,
+        "qrMatched": 2,
+        "watermarks": 2,
+        "originalHash": "635282ec8a4d4d659113a2552a130a19254d0baa1507cc11645994e5a62ae448",
+        "previewHash": "fb9ef5f9a3226383365cc72966a4cd53572def18382c65af401dde6cb5223323",
+        "firstPageMeanDiff": 1.341,
+        "owner": 200,
+        "anonymous": 401,
+        "other": 403
+      },
+      {
+        "slug": "polygon-interior-angle-sum",
+        "pages": 2,
+        "qrMatched": 2,
+        "watermarks": 2,
+        "originalHash": "605f223974214862f58f23f0c3eb80b3e608907bdb0c3354e5738ff8ae873acb",
+        "previewHash": "83660fb109fbb3c4499c2eff8a471c8ca8595f84ff81e5e7c49c86ebb9c59428",
+        "firstPageMeanDiff": 0.998,
+        "owner": 200,
+        "anonymous": 401,
+        "other": 403
+      },
+      {
+        "slug": "linear-equation-with-brackets",
+        "pages": 2,
+        "qrMatched": 2,
+        "watermarks": 2,
+        "originalHash": "16e93977d320cabdf4f75362dd3dc27122847f73cfc9cf596d1e0fbb4e694a27",
+        "previewHash": "48ac25900201561a412e71cea0308102e1d7c2008215a89495693dc56239c6d7",
+        "firstPageMeanDiff": 0.723,
+        "owner": 200,
+        "anonymous": 401,
+        "other": 403
+      },
+      {
+        "slug": "inverse-proportion-pumps-hours",
+        "pages": 2,
+        "qrMatched": 2,
+        "watermarks": 2,
+        "originalHash": "1d14cb0e0bbe55648b84c3ba07712fd8e4fd98d3b42be6483833e0b69fd6e14f",
+        "previewHash": "21a1160681cbd11a009d04408bb34e3f93622c47f1fb8037921fa86b6c472703",
+        "firstPageMeanDiff": 0.892,
+        "owner": 200,
+        "anonymous": 401,
+        "other": 403
+      }
+    ]
+  },
+  "deployment": {
+    "id": "dep-dcfbmq0u01pc73b65se0",
+    "sha": "464d5ae3736064fc58177429fe6768ddf4e1ad35",
+    "at": "2026-12-13T15:36:09.410289732Z",
+    "status": "build_failed",
+    "message": "==> Build canceled: your workspace has run out of build pipeline minutes for the current billing period."
+  },
+  "sitemaps": [
+    {
+      "url": "https://kitaalef.com/sitemap.xml",
+      "result": "pass"
+    },
+    {
+      "url": "https://kitaalef.com/sitemaps/site.xml",
+      "entries": 25,
+      "result": "pass"
+    },
+    {
+      "url": "https://kitaalef.com/sitemaps/learning.xml",
+      "entries": 2031,
+      "result": "pass"
+    },
+    {
+      "url": "https://kitaalef.com/sitemaps/worksheets.xml",
+      "entries": 5728,
+      "result": "pass"
+    },
+    {
+      "url": "https://kitaalef.com/sitemaps/kindergarten.xml",
+      "entries": 402,
+      "result": "pass"
+    },
+    {
+      "url": "https://kitaalef.com/sitemaps/teachers.xml",
+      "entries": 7,
+      "result": "pass"
+    },
+    {
+      "url": "https://kitaalef.com/sitemaps/parents.xml",
+      "entries": 1,
+      "result": "pass"
+    },
+    {
+      "url": "https://kitaalef.com/sitemaps/students.xml",
+      "entries": 1,
+      "result": "pass"
+    },
+    {
+      "url": "https://kitaalef.com/sitemaps/exams.xml",
+      "entries": 2,
+      "result": "pass"
+    },
+    {
+      "url": "https://kitaalef.com/sitemaps/games.xml",
+      "entries": 32,
+      "result": "pass"
+    },
+    {
+      "url": "https://kitaalef.com/sitemaps/tools.xml",
+      "entries": 272,
+      "result": "pass"
+    },
+    {
+      "url": "https://kitaalef.com/sitemaps/calendar.xml",
+      "entries": 301,
+      "result": "pass"
+    },
+    {
+      "url": "https://kitaalef.com/sitemaps/magazine.xml",
+      "entries": 2248,
+      "result": "pass"
+    },
+    {
+      "url": "https://kitaalef.com/sitemaps/news.xml",
+      "entries": 4,
+      "result": "pass"
+    },
+    {
+      "url": "https://kitaalef.com/sitemaps/recent-news.xml",
+      "entries": 1,
+      "result": "pass"
+    },
+    {
+      "url": "https://kitaalef.com/sitemaps/languages.xml",
+      "entries": 6,
+      "result": "pass"
+    }
+  ],
+  "indexingConfirmed": false,
+  "publicRssDatesIsrael": [
+    "2026-12-13",
+    "2026-12-11",
+    "2026-12-04",
+    "2026-12-03"
+  ],
+  "worksheetCoverage": {
+    "uniqueWorksheets": 5624,
+    "passed": 1244,
+    "total": 2548,
+    "allLevelUnionsChecked": 637,
+    "allLevelUnionsAtMinimum": 335
+  },
+  "pending": {
+    "acceptedNewOnProduction": 0,
+    "source": "https://www.gov.uk/government/publications/national-curriculum-in-england-mathematics-programmes-of-study/national-curriculum-in-england-mathematics-programmes-of-study#key-stage-3",
+    "sourceSha256": "c7c5e580ec7375855b1ce424bf876aec439988e4dbdd215a827afe29c8f0392b",
+    "independentCalculations": 48,
+    "bracketEquationChecks": [
+      "320 7",
+      "390 7",
+      "430 7",
+      "768 7",
+      "1440 7"
+    ],
+    "testsPassed": 1394,
+    "typecheck": "pass",
+    "productionBuild": "pass",
+    "printChecks": [
+      {
+        "slug": "cooling-intervals",
+        "checkedTasks": 12,
+        "pages": 8,
+        "qrMatched": 8,
+        "watermarks": 8,
+        "originalHash": "0e918a5f9f0da8613663da812358b08df43775d2f94ee7d28cb05bb1bfa898ff",
+        "previewHash": "2a849626ba179293585b8ce786124f5edcaa66f4eca3f77c84507b55e3711d21",
+        "firstPageMeanDiff": 1.355
+      },
+      {
+        "slug": "polygon-interior-angle-sum",
+        "checkedTasks": 12,
+        "pages": 8,
+        "qrMatched": 8,
+        "watermarks": 8,
+        "originalHash": "0b0a7c1b9e40f34991fe5fb847cb9414c2014e79c6167018001d6fd2cb4c37c2",
+        "previewHash": "2e5a5975ae211af170c708e46d206f4bd59f255dfdfa0464f5940280116879e9",
+        "firstPageMeanDiff": 1.262
+      },
+      {
+        "slug": "linear-equation-with-brackets",
+        "checkedTasks": 12,
+        "pages": 8,
+        "qrMatched": 8,
+        "watermarks": 8,
+        "originalHash": "90bbbb50f79b268b716af92e90dd77a71afc35e14d3b1908d88b4bc188da976e",
+        "previewHash": "bcdd49c62e67b9c90551cd5f4b6290431863b8c01622f97888db996156267ad2",
+        "firstPageMeanDiff": 0.734
+      },
+      {
+        "slug": "inverse-proportion-pumps-hours",
+        "checkedTasks": 12,
+        "pages": 8,
+        "qrMatched": 8,
+        "watermarks": 8,
+        "originalHash": "b9c14a305a5b746b030792ee320d4acb551aeb690e0d1385cbc8c74845bdeb57",
+        "previewHash": "21a1160681cbd11a009d04408bb34e3f93622c47f1fb8037921fa86b6c472703",
+        "firstPageMeanDiff": 0.897
+      }
+    ],
+    "fileAccess": [
+      {
+        "slug": "cooling-intervals",
+        "guest": 401,
+        "other": 403,
+        "owner": 200
+      },
+      {
+        "slug": "polygon-interior-angle-sum",
+        "guest": 401,
+        "other": 403,
+        "owner": 200
+      },
+      {
+        "slug": "linear-equation-with-brackets",
+        "guest": 401,
+        "other": 403,
+        "owner": 200
+      },
+      {
+        "slug": "inverse-proportion-pumps-hours",
+        "guest": 401,
+        "other": 403,
+        "owner": 200
+      }
+    ],
+    "publicJourneys": [
+      {
+        "jump": true,
+        "path": "/learn/cooling-intervals",
+        "width": 320,
+        "violations": [],
+        "hints": 12,
+        "noOverflow": true,
+        "rtl": true
+      },
+      {
+        "jump": true,
+        "path": "/learn/cooling-intervals",
+        "width": 390,
+        "violations": [],
+        "hints": 12,
+        "noOverflow": true,
+        "rtl": true
+      },
+      {
+        "jump": true,
+        "path": "/learn/cooling-intervals",
+        "width": 430,
+        "violations": [],
+        "hints": 12,
+        "noOverflow": true,
+        "rtl": true
+      },
+      {
+        "jump": true,
+        "path": "/learn/cooling-intervals",
+        "width": 768,
+        "violations": [],
+        "hints": 12,
+        "noOverflow": true,
+        "rtl": true
+      },
+      {
+        "jump": true,
+        "path": "/learn/cooling-intervals",
+        "width": 1440,
+        "violations": [],
+        "hints": 12,
+        "noOverflow": true,
+        "rtl": true
+      },
+      {
+        "jump": true,
+        "path": "/learn/polygon-interior-angle-sum",
+        "width": 320,
+        "violations": [],
+        "hints": 12,
+        "noOverflow": true,
+        "rtl": true
+      },
+      {
+        "jump": true,
+        "path": "/learn/polygon-interior-angle-sum",
+        "width": 390,
+        "violations": [],
+        "hints": 12,
+        "noOverflow": true,
+        "rtl": true
+      },
+      {
+        "jump": true,
+        "path": "/learn/polygon-interior-angle-sum",
+        "width": 430,
+        "violations": [],
+        "hints": 12,
+        "noOverflow": true,
+        "rtl": true
+      },
+      {
+        "jump": true,
+        "path": "/learn/polygon-interior-angle-sum",
+        "width": 768,
+        "violations": [],
+        "hints": 12,
+        "noOverflow": true,
+        "rtl": true
+      },
+      {
+        "jump": true,
+        "path": "/learn/polygon-interior-angle-sum",
+        "width": 1440,
+        "violations": [],
+        "hints": 12,
+        "noOverflow": true,
+        "rtl": true
+      },
+      {
+        "jump": true,
+        "path": "/learn/linear-equation-with-brackets",
+        "width": 320,
+        "violations": [],
+        "hints": 12,
+        "noOverflow": true,
+        "rtl": true
+      },
+      {
+        "jump": true,
+        "path": "/learn/linear-equation-with-brackets",
+        "width": 390,
+        "violations": [],
+        "hints": 12,
+        "noOverflow": true,
+        "rtl": true
+      },
+      {
+        "jump": true,
+        "path": "/learn/linear-equation-with-brackets",
+        "width": 430,
+        "violations": [],
+        "hints": 12,
+        "noOverflow": true,
+        "rtl": true
+      },
+      {
+        "jump": true,
+        "path": "/learn/linear-equation-with-brackets",
+        "width": 768,
+        "violations": [],
+        "hints": 12,
+        "noOverflow": true,
+        "rtl": true
+      },
+      {
+        "jump": true,
+        "path": "/learn/linear-equation-with-brackets",
+        "width": 1440,
+        "violations": [],
+        "hints": 12,
+        "noOverflow": true,
+        "rtl": true
+      },
+      {
+        "jump": true,
+        "path": "/learn/inverse-proportion-pumps-hours",
+        "width": 320,
+        "violations": [],
+        "hints": 12,
+        "noOverflow": true,
+        "rtl": true
+      },
+      {
+        "jump": true,
+        "path": "/learn/inverse-proportion-pumps-hours",
+        "width": 390,
+        "violations": [],
+        "hints": 12,
+        "noOverflow": true,
+        "rtl": true
+      },
+      {
+        "jump": true,
+        "path": "/learn/inverse-proportion-pumps-hours",
+        "width": 430,
+        "violations": [],
+        "hints": 12,
+        "noOverflow": true,
+        "rtl": true
+      },
+      {
+        "jump": true,
+        "path": "/learn/inverse-proportion-pumps-hours",
+        "width": 768,
+        "violations": [],
+        "hints": 12,
+        "noOverflow": true,
+        "rtl": true
+      },
+      {
+        "jump": true,
+        "path": "/learn/inverse-proportion-pumps-hours",
+        "width": 1440,
+        "violations": [],
+        "hints": 12,
+        "noOverflow": true,
+        "rtl": true
+      }
+    ],
+    "localRoles": {
+      "guest": {
+        "page": 307,
+        "csv": 307,
+        "cache": "private, no-store, max-age=0",
+        "csvCache": "private, no-store, max-age=0",
+        "robots": "noindex, nofollow, noarchive",
+        "ga": false,
+        "search": 307,
+        "providerUnavailable": false
+      },
+      "admin": {
+        "page": 404,
+        "csv": 403,
+        "cache": "private, no-store, max-age=0",
+        "csvCache": "private, no-store, max-age=0",
+        "robots": "noindex, nofollow, noarchive",
+        "ga": false,
+        "search": 200,
+        "providerUnavailable": false
+      },
+      "national": {
+        "page": 200,
+        "csv": 200,
+        "cache": "private, no-store, max-age=0",
+        "csvCache": "private, no-store, max-age=0",
+        "robots": "noindex, nofollow, noarchive",
+        "ga": true,
+        "search": 200,
+        "providerUnavailable": true,
+        "bingUnconfigured": true,
+        "evidenceFixture": {
+          "held": 5,
+          "publicationDate": 2,
+          "feedItem": 1,
+          "legacy": 1,
+          "other": 1,
+          "rawTextExposed": false
+        },
+        "newsFixture": {
+          "count": 2,
+          "totalDaysMet": 2,
+          "shortfall": 37,
+          "widths": [
+            320,
+            390,
+            430,
+            768,
+            1440
+          ]
+        }
+      }
+    },
+    "simulatedProviderChecks": [
+      "guest no fixture data",
+      "admin no fixture data",
+      "Bing matched 5/100; one incomplete, one conflict, no credential",
+      "paired views cancel, small counts hidden",
+      "GA4 and Bing compared 320",
+      "GA4 and Bing compared 390",
+      "GA4 and Bing compared 430",
+      "GA4 and Bing compared 768",
+      "GA4 and Bing compared 1440",
+      "national missing rank and missing current page suppressed",
+      "paired page CTR, scoped accessibility passed 320",
+      "320 CTR change, missing rank, overflow 0",
+      "paired page CTR, scoped accessibility passed 390",
+      "390 CTR change, missing rank, overflow 0",
+      "paired page CTR, scoped accessibility passed 430",
+      "430 CTR change, missing rank, overflow 0",
+      "paired page CTR, scoped accessibility passed 768",
+      "768 CTR change, missing rank, overflow 0",
+      "paired page CTR, scoped accessibility passed 1440",
+      "1440 CTR change, missing rank, overflow 0"
+    ]
+  }
+}
