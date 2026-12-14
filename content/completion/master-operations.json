@@ -2572,5 +2572,30 @@
     "creditedExercises": 0,
     "remainingExercises": 47011,
     "blocker": "Render build minutes exhausted. Verify the scale comparisons, four updated lessons, protected print files and report delivery on rollout."
+  },
+  "pendingNewsProbability": {
+    "status": "awaiting-deployment",
+    "base": "f87fd08a59033ae763260eb52a4568b224944c5a",
+    "observedRelease": "63c26ee93e4a2a3fd12abeda298bddc5e61b3f3c",
+    "receipt": "news-probability-pending.json",
+    "report": "docs/KitaAlef-NEWS-PROBABILITY-2026-12-14.md",
+    "localNewsFixture": {
+      "held": [
+        3,
+        2
+      ],
+      "rawExposed": false,
+      "widths": [
+        320,
+        390,
+        430,
+        768,
+        1440
+      ]
+    },
+    "checkedLocally": 48,
+    "creditedExercises": 0,
+    "remainingExercises": 47011,
+    "blocker": "Render build minutes exhausted. Verify the national news panel, four updated lessons, protected print files and report delivery on rollout."
   }
 }

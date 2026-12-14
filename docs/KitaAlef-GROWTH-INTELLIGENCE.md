@@ -1,5 +1,7 @@
 # KitaAlef Growth Intelligence — implementation and acceptance
 
+[News holds by source and probability practice](KitaAlef-NEWS-PROBABILITY-2026-12-14.md) adds a national source breakdown and 48 worked probability problems. Deployment is pending.
+
 [Scale, area and volume in four geometry lessons](KitaAlef-GEOMETRY-SCALE-2026-12-14.md) adds interactive comparisons and 48 worked problems. Deployment is pending.
 
 [Library practice search and middle school mathematics](KitaAlef-LIBRARY-PRACTICE-2026-12-14.md) adds a filter for lessons with questions, direct links to practice and 48 worked problems. Deployment is pending.
