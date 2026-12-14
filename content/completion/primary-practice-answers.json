@@ -748,5 +748,105 @@
       "sha256": "a53594b32ccdd71b540e94cdb6cc71e707c8c55fe43c40066aa8350bad5f9ca6",
       "answer": "2 כרטיסים"
     }
+  ],
+  "make-ten-bridge-addition": [
+    {
+      "sha256": "0fca27db191c0c4e8233b05626c28b87ca444b5652057c3e2b9970b073e8292a",
+      "answer": "3 גירים"
+    },
+    {
+      "sha256": "b123f0887a21db52e91e337e08373d3f8ce67258b98fc68ff8d4852b5cd440ca",
+      "answer": "14 חרוזים"
+    },
+    {
+      "sha256": "f95bdd95a3c497d88c16a39027191ec72d8c9e915a50982b6f05a069696c3f07",
+      "answer": "3 עוגיות"
+    },
+    {
+      "sha256": "5c05c99d3846372fb917819d657bd8d08f95b8ba41ca61a3f997b87e1e7fb119",
+      "answer": "13 על הציר"
+    },
+    {
+      "sha256": "64c39cf57851890d183587787179649a852ac8cffa70af319c7ec9ab7fce7809",
+      "answer": "7 חלקים"
+    },
+    {
+      "sha256": "70be2814f3c438db972612da3ce158b0da1f0aedfca8f5210e71048150d57674",
+      "answer": "13 כדורים"
+    },
+    {
+      "sha256": "03cb8f163f623159bf542aa5bfcd973c9d97b969677f6caadca642b74621f84f",
+      "answer": "6 יחידות"
+    },
+    {
+      "sha256": "4d79fd0fa06ad45ed23487cbe56b7ac47d0fda02a498e048869a3522d92fd246",
+      "answer": "12 בסך הכול"
+    },
+    {
+      "sha256": "91ea165c266da40c9c1caa724c1778e9a30e2bd8178d90ea667bf49ce6591c73",
+      "answer": "3 שקלים"
+    },
+    {
+      "sha256": "97e3e6e5b633522aab40601fa79ea9824a8ddd338f3a6706615b35862a8c7f3f",
+      "answer": "17 פירות"
+    },
+    {
+      "sha256": "26eb18f2214666446be01c32e74ba50e9081254f4cdfd55f6c191f6988be1ada",
+      "answer": "2 קלפים"
+    },
+    {
+      "sha256": "1241a710133bec0b0e1537d5fefe7ba30c01efb568a9429290c4258ee40cffd1",
+      "answer": "3 עמודים"
+    }
+  ],
+  "subtract-down-through-ten": [
+    {
+      "sha256": "739a43ee627d735a6c349dba0a578f14c1ee316f6ad826fd9c2873cfc5ed45fa",
+      "answer": "8 ביצים"
+    },
+    {
+      "sha256": "2ea241d66eedeeaa2e20f8dc25e982b7f3c6d4505a41edf2edef5c239a75db81",
+      "answer": "6 מדבקות"
+    },
+    {
+      "sha256": "114be2a4f4b495928b83d00bb29a6fd8d39463a6b054b81d52d18ec04a98de05",
+      "answer": "3 תורות"
+    },
+    {
+      "sha256": "f3b7a5b0cd3462954ae43564dbe99877ce784ddf303829be4fee0669b7334c68",
+      "answer": "6 היא התחנה"
+    },
+    {
+      "sha256": "fdab7a273e769e2927afdb19932a8896777f83856e1c42ae678057067c0a647d",
+      "answer": "5 בלונים"
+    },
+    {
+      "sha256": "1064a1efd34d99a7c20958d47040ce1e8e01193267f344494d34b3a5d32b3958",
+      "answer": "8 ילדים"
+    },
+    {
+      "sha256": "0259aab71327297ada5e62e591b488e5e002fbb11cce390bc2267c5d8ba01a1c",
+      "answer": "5 שקלים"
+    },
+    {
+      "sha256": "6200c512925f50c84cb37349c2020a282c40fe134fe134468e401fb24fcbcc1e",
+      "answer": "7 מכחולים"
+    },
+    {
+      "sha256": "14d29588592f84cf4eeffd390ac862571f25dfa50fccc5e35bc70259e68ac531",
+      "answer": "11 ספרים"
+    },
+    {
+      "sha256": "2e617f74969dbc5855a6a4af3ffdc78bb221a52a914f7a7a9ad1f62effa4befa",
+      "answer": "6 גולות"
+    },
+    {
+      "sha256": "2a4ab80357c99cb9a833fa619bd7c420f906e446a51782b42cba97b38bd9a0b0",
+      "answer": "4 לחמניות"
+    },
+    {
+      "sha256": "89e307a90c1711c48833199b7de53e51bd1e76a121ae6146f390795613229f8b",
+      "answer": "3 צעדים"
+    }
   ]
 }
