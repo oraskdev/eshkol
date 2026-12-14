@@ -1,3 +1,4 @@
+import { tenBus } from "./ten-bus";
 import { puzzleIndex } from "./puzzle-index";
 export type Position = number[];
 type Turn = { label: string; next: Position };
@@ -17,6 +18,7 @@ const adjacent = (a: number, b: number, width: number) =>
     Math.abs(Math.floor(a / width) - Math.floor(b / width)) ===
   1;
 const starts: Record<string, Position> = {
+  "ten-bus": [0, 0],
   "garden-memory-pairs": [0, -1, -1, 0],
   "river-crossing": [0],
   hanoi: [0, 0, 0],
@@ -57,6 +59,7 @@ export function board(key: string, s: Position): Board {
     turns: Turn[] = [];
   const [a, b, c] = s;
   switch (key) {
+    case "ten-bus": return tenBus(a, b);
     case "garden-memory-pairs": {
       const places = ["חלון", "דלת", "שטיח", "שולחן"];
       const arrangements = [

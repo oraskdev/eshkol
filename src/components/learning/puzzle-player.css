@@ -154,3 +154,14 @@
     scroll-margin-bottom: calc(96px + env(safe-area-inset-bottom));
   }
 }
+
+.puzzle-player[data-game="ten-bus"] .puzzle-moves {
+  grid-template-columns: repeat(3,minmax(0,1fr));
+}
+.puzzle-player[data-game="ten-bus"] .puzzle-moves button { font-size:1.35rem; }
+.puzzle-player[data-game="ten-bus"] .puzzle-moves button:only-child { grid-column:1/-1; }
+.puzzle-player[data-game="ten-bus"] button[aria-pressed="true"] {
+  background:#713355;
+  text-decoration:underline;
+}
+.puzzle-player[data-game="ten-bus"] .puzzle-board { font-size:1.1rem; }

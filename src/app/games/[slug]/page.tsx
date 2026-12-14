@@ -37,6 +37,15 @@ export default async function Page({ params }: Props) {
         <h1>{title}</h1>
         <p>{desc}</p>
         <PuzzlePlayer slug={k} title={title} />
+        {k === "ten-bus" && (
+          <section aria-labelledby="ten-followup">
+            <h2 id="ten-followup">{t("מה קורה כשעוברים את העשר?")}</h2>
+            <p>{t("אם יש 8 חתולים ועולים 5 ארנבים, רק 2 ארנבים ימצאו מושב. כמה יחכו בחוץ? מתוך 5 עלו 2, לכן 3 מחכים לנסיעה הבאה. יחד יש 13 נוסעים.")}</p>
+            <p><Link href="/learn/make-ten-bridge-addition#measurement-practice">{t("תרגול חיבור דרך עשר")}</Link>
+              {" · "}<Link href="/learn/subtract-down-through-ten#measurement-practice">{t("תרגול חיסור דרך עשר")}</Link></p>
+            <p><Link href="/parents/kita-alef">{t("עוד משחקים לכיתה א׳")}</Link></p>
+          </section>
+        )}
         <ResourceActions
           slug={"game-" + k}
           title={title}

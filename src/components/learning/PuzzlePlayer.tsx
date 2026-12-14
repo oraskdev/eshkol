@@ -16,6 +16,15 @@ export function PuzzlePlayer({ slug, title }: { slug: string; title: string }) {
   const [history, setHistory] = useState<Position[]>(() => [startPuzzle(slug)]);
   const [stuck, setStuck] = useState(false);
   const logged = useRef(false);
+  const isBus = slug === "ten-bus";
+  const movesGroup = useRef<HTMLDivElement>(null);
+  const restartButton = useRef<HTMLButtonElement>(null);
+  const advance = useRef(false);
+  useEffect(() => {
+    if (!advance.current) return;
+    advance.current = false;
+    (movesGroup.current?.querySelector("button") ?? restartButton.current)?.focus({ preventScroll: true });
+  }, [history]);
   useEffect(() => {
     // Random layouts are chosen after hydration so server and client markup agree.
     if (slug === "garden-memory-pairs") setHistory([opening(slug)]);
@@ -28,6 +37,7 @@ export function PuzzlePlayer({ slug, title }: { slug: string; title: string }) {
     const move = b.turns.find((t) => t.label === label);
     if (!move) return;
     const same = String(move.next) === String(state);
+    advance.current = isBus && (b.turns.length === 1 || board(slug, move.next).turns.length <= 1);
     setStuck(same);
     if (!same) setHistory((h) => [...h, move.next]);
     if (!logged.current) {
@@ -59,7 +69,7 @@ export function PuzzlePlayer({ slug, title }: { slug: string; title: string }) {
 
   const lines = b.view.split("\n");
   return (
-    <section className="puzzle-player" aria-label={"משחק: " + title}>
+    <section className="puzzle-player" data-game={slug} aria-label={"משחק: " + title}>
       <div className="puzzle-status" aria-live="polite">
         <span>מהלכים: {moves}</span>
         {b.won ? (
@@ -77,7 +87,7 @@ export function PuzzlePlayer({ slug, title }: { slug: string; title: string }) {
           <PuzzleArt slug={slug} state={state} turns={b.won ? [] : b.turns} onPlay={play} />
         </div>
       )}
-      <div className={ART_SLUGS.has(slug) ? "puzzle-board puzzle-board-compact" : "puzzle-board"}>
+      <div aria-live={isBus ? "polite" : undefined} aria-atomic={isBus || undefined} className={ART_SLUGS.has(slug) ? "puzzle-board puzzle-board-compact" : "puzzle-board"}>
         {lines.map((line, i) => (
           <div key={i} className={grid(line) ? "puzzle-row puzzle-grid" : "puzzle-row"}>
             {line}
@@ -85,9 +95,9 @@ export function PuzzlePlayer({ slug, title }: { slug: string; title: string }) {
         ))}
       </div>
       {!b.won && b.turns.length > 0 && (
-        <div className="puzzle-moves" role="group" aria-label="מהלכים אפשריים">
+        <div ref={movesGroup} className="puzzle-moves" role="group" aria-label="מהלכים אפשריים">
           {b.turns.map((t) => (
-            <button key={t.label} type="button" onClick={() => play(t.label)}>
+            <button key={t.label} aria-pressed={isBus && b.turns.length > 1 ? state[1] === Number(t.label) : undefined} type="button" onClick={() => play(t.label)}>
               {t.label}
             </button>
           ))}
@@ -97,7 +107,7 @@ export function PuzzlePlayer({ slug, title }: { slug: string; title: string }) {
         <button type="button" onClick={undo} disabled={moves === 0}>
           ↶ ביטול מהלך
         </button>
-        <button type="button" onClick={restart}>
+        <button ref={restartButton} type="button" onClick={restart}>
           ↻ התחלה מחדש
         </button>
       </div>
