@@ -1,0 +1,646 @@
+{
+  "newsAudit": {
+    "checked": "2026-12-14T02:10:12.508566+00:00",
+    "feedEqualsNews": true,
+    "feed": [
+      {
+        "url": "https://kitaalef.com/news/library-of-congress-census-punch-cards",
+        "canonical": true,
+        "htmlNoIndex": false,
+        "http": 200,
+        "inNews": true,
+        "inRecent": true,
+        "in48hours": true,
+        "publishedIsrael": "2026-12-13T02:28:32+02:00",
+        "recentDateMatches": true
+      },
+      {
+        "url": "https://kitaalef.com/news/library-of-congress-economics-newspaper-ad",
+        "canonical": true,
+        "htmlNoIndex": false,
+        "http": 200,
+        "inNews": true,
+        "inRecent": false,
+        "in48hours": false,
+        "publishedIsrael": "2026-12-11T16:00:02+02:00"
+      },
+      {
+        "url": "https://kitaalef.com/news/library-of-congress-primary-source-module",
+        "canonical": true,
+        "htmlNoIndex": false,
+        "http": 200,
+        "inNews": true,
+        "inRecent": false,
+        "in48hours": false,
+        "publishedIsrael": "2026-12-04T06:30:05+02:00"
+      },
+      {
+        "url": "https://kitaalef.com/news/skywatch-2026-12-13",
+        "canonical": true,
+        "htmlNoIndex": false,
+        "http": 200,
+        "inNews": true,
+        "inRecent": false,
+        "in48hours": false,
+        "publishedIsrael": "2026-12-03T17:19:37+02:00"
+      }
+    ],
+    "feedCountsLastSevenCompleteIsraelDays": {
+      "2026-12-13": 1,
+      "2026-12-12": 0,
+      "2026-12-11": 1,
+      "2026-12-10": 0,
+      "2026-12-09": 0,
+      "2026-12-08": 0,
+      "2026-12-07": 0
+    },
+    "curriculumReviewPairs": 2287
+  },
+  "status": "awaiting deployment",
+  "base": "1a3007107e1a3f0aab38c8599031d01f6755bc00",
+  "commit": "72d9c87aa4ec7b0c2ff40bdc47e800c644407410",
+  "pr": "https://github.com/oraskdev/eshkol/pull/510",
+  "ci": {
+    "baseRefName": "kitaalef-v2-handoff",
+    "headRefOid": "72d9c87aa4ec7b0c2ff40bdc47e800c644407410",
+    "mergeable": "MERGEABLE",
+    "state": "OPEN",
+    "statusCheckRollup": [
+      {
+        "__typename": "CheckRun",
+        "completedAt": "2026-12-14T02:09:34Z",
+        "conclusion": "SUCCESS",
+        "detailsUrl": "https://github.com/oraskdev/eshkol/actions/runs/49194880313/job/151338368207",
+        "name": "chromium",
+        "startedAt": "2026-12-14T01:55:17Z",
+        "status": "COMPLETED",
+        "workflowName": "Public browsing and installed PWA"
+      }
+    ]
+  },
+  "handoff": "db03f5614600fcad55bb10cd6e41d128557e9784",
+  "live": {
+    "time": "2026-12-14T02:10:09.482149+00:00",
+    "public": {
+      "/learn/coordinate-reflection": {
+        "status": 200,
+        "selfCanonical": true,
+        "practiceHints": 0,
+        "noindex": false,
+        "inLearningSitemap": true
+      },
+      "/learn/percent-up-then-down": {
+        "status": 200,
+        "selfCanonical": true,
+        "practiceHints": 0,
+        "noindex": false,
+        "inLearningSitemap": true
+      },
+      "/learn/pythagoras-ladder-wall": {
+        "status": 200,
+        "selfCanonical": true,
+        "practiceHints": 0,
+        "noindex": false,
+        "inLearningSitemap": true
+      },
+      "/learn/similar-triangles-shadow-height": {
+        "status": 200,
+        "selfCanonical": true,
+        "practiceHints": 0,
+        "noindex": false,
+        "inLearningSitemap": true
+      }
+    },
+    "guest": {
+      "/admin/analytics/search": {
+        "status": 307,
+        "robots": "noindex, nofollow, noarchive",
+        "cache": "private, no-store, max-age=0"
+      },
+      "/admin/growth": {
+        "status": 307,
+        "robots": "noindex, nofollow, noarchive",
+        "cache": "private, no-store, max-age=0"
+      },
+      "/admin/growth/export": {
+        "status": 307,
+        "robots": "noindex, nofollow, noarchive",
+        "cache": "private, no-store, max-age=0"
+      },
+      "/admin/growth/operations": {
+        "status": 307,
+        "robots": "noindex, nofollow, noarchive",
+        "cache": "private, no-store, max-age=0"
+      },
+      "/admin/growth/accounts/export": {
+        "status": 307,
+        "robots": "noindex, nofollow, noarchive",
+        "cache": "private, no-store, max-age=0"
+      }
+    },
+    "asOf": "2026-12-14T02:10:10.279Z",
+    "release": "63c26ee93e4a2a3fd12abeda298bddc5e61b3f3c",
+    "acceptanceCounts": {
+      "guides": 2238,
+      "lessons": 2030,
+      "worksheets": 5624,
+      "workedExercises": 2989,
+      "detailedExplanations": 1025,
+      "calendarAndInstitutionPages": 300,
+      "games": 31,
+      "toolsAndGames": 301,
+      "calendarPages": 300,
+      "institutions": 56,
+      "healthyNewsSources": 103,
+      "publicPagesExcludingNews": 10512,
+      "reviewedIntents": 824,
+      "reviewedPhrases": 4739
+    },
+    "distinctPublicCanonicals": 11054
+  },
+  "existingLivePrints": {
+    "release": "63c26ee93e4a2a3fd12abeda298bddc5e61b3f3c",
+    "at": "2026-12-14T01:47:52.551585+00:00",
+    "checks": [
+      {
+        "slug": "coordinate-reflection",
+        "pages": 2,
+        "qrMatched": 2,
+        "watermarks": 2,
+        "originalHash": "0210761a696d07657a6876a8359e9d9bca76779feea0dcfbd1583990bde64175",
+        "previewHash": "e190b5259c81f325f513f2650256b14800c2bfcd62e187658368f0aa43fcae97",
+        "firstPageMeanDiff": 0.982,
+        "owner": 200,
+        "anonymous": 401,
+        "other": 403
+      },
+      {
+        "slug": "percent-up-then-down",
+        "pages": 2,
+        "qrMatched": 2,
+        "watermarks": 2,
+        "originalHash": "da3b94482bca88a8b62d6b5fbc25d7c951fa10bf7baba516183cc1f36a387498",
+        "previewHash": "900f2509b526ba522453fd7a6ed98fb7ae117dcc463ed83b33752f8715737a3d",
+        "firstPageMeanDiff": 0.682,
+        "owner": 200,
+        "anonymous": 401,
+        "other": 403
+      },
+      {
+        "slug": "pythagoras-ladder-wall",
+        "pages": 2,
+        "qrMatched": 2,
+        "watermarks": 2,
+        "originalHash": "1b3ae7e662a103b1be47f1b8b961c346b13e9740f4bb8c4b7140914fe4aef24d",
+        "previewHash": "e7b52bcb42f5e3eee598b9f9e7595a56f436487f660703759e2b29aa6ae8e998",
+        "firstPageMeanDiff": 0.615,
+        "owner": 200,
+        "anonymous": 401,
+        "other": 403
+      },
+      {
+        "slug": "similar-triangles-shadow-height",
+        "pages": 2,
+        "qrMatched": 2,
+        "watermarks": 2,
+        "originalHash": "ef1293fad6e7293c35a5890cfe61704e89a6c1f5243ad2061422aee7cc7993ac",
+        "previewHash": "c7e599cc15f1a9863153ff656538671ce7edc55023a0f0008b712732d4da01fa",
+        "firstPageMeanDiff": 0.869,
+        "owner": 200,
+        "anonymous": 401,
+        "other": 403
+      }
+    ]
+  },
+  "deployment": {
+    "id": "dep-dcfbmq0u01pc73b65se0",
+    "sha": "464d5ae3736064fc58177429fe6768ddf4e1ad35",
+    "at": "2026-12-13T15:36:09.410289732Z",
+    "status": "build_failed",
+    "message": "==> Build canceled: your workspace has run out of build pipeline minutes for the current billing period."
+  },
+  "sitemaps": [
+    {
+      "url": "https://kitaalef.com/sitemap.xml",
+      "result": "pass"
+    },
+    {
+      "url": "https://kitaalef.com/sitemaps/site.xml",
+      "entries": 25,
+      "result": "pass"
+    },
+    {
+      "url": "https://kitaalef.com/sitemaps/learning.xml",
+      "entries": 2031,
+      "result": "pass"
+    },
+    {
+      "url": "https://kitaalef.com/sitemaps/worksheets.xml",
+      "entries": 5728,
+      "result": "pass"
+    },
+    {
+      "url": "https://kitaalef.com/sitemaps/kindergarten.xml",
+      "entries": 402,
+      "result": "pass"
+    },
+    {
+      "url": "https://kitaalef.com/sitemaps/teachers.xml",
+      "entries": 7,
+      "result": "pass"
+    },
+    {
+      "url": "https://kitaalef.com/sitemaps/parents.xml",
+      "entries": 1,
+      "result": "pass"
+    },
+    {
+      "url": "https://kitaalef.com/sitemaps/students.xml",
+      "entries": 1,
+      "result": "pass"
+    },
+    {
+      "url": "https://kitaalef.com/sitemaps/exams.xml",
+      "entries": 2,
+      "result": "pass"
+    },
+    {
+      "url": "https://kitaalef.com/sitemaps/games.xml",
+      "entries": 32,
+      "result": "pass"
+    },
+    {
+      "url": "https://kitaalef.com/sitemaps/tools.xml",
+      "entries": 272,
+      "result": "pass"
+    },
+    {
+      "url": "https://kitaalef.com/sitemaps/calendar.xml",
+      "entries": 301,
+      "result": "pass"
+    },
+    {
+      "url": "https://kitaalef.com/sitemaps/magazine.xml",
+      "entries": 2248,
+      "result": "pass"
+    },
+    {
+      "url": "https://kitaalef.com/sitemaps/news.xml",
+      "entries": 4,
+      "result": "pass"
+    },
+    {
+      "url": "https://kitaalef.com/sitemaps/recent-news.xml",
+      "entries": 1,
+      "result": "pass"
+    },
+    {
+      "url": "https://kitaalef.com/sitemaps/languages.xml",
+      "entries": 6,
+      "result": "pass"
+    }
+  ],
+  "indexingConfirmed": false,
+  "publicRssDatesIsrael": [
+    "2026-12-13",
+    "2026-12-11",
+    "2026-12-04",
+    "2026-12-03"
+  ],
+  "worksheetCoverage": {
+    "uniqueWorksheets": 5624,
+    "passed": 1244,
+    "total": 2548,
+    "allLevelUnionsChecked": 637,
+    "allLevelUnionsAtMinimum": 335
+  },
+  "pending": {
+    "acceptedNewOnProduction": 0,
+    "source": "https://www.gov.uk/government/publications/national-curriculum-in-england-mathematics-programmes-of-study/national-curriculum-in-england-mathematics-programmes-of-study#key-stage-3",
+    "sourceSha256": "08a1c9599ef14820b55229fdc0e4e3c3ac2e9b39dec6923942bfd4a7a4afab4a",
+    "independentCalculations": 48,
+    "testsPassed": 1384,
+    "typecheck": "pass",
+    "productionBuild": "pass",
+    "printChecks": [
+      {
+        "slug": "coordinate-reflection",
+        "checkedTasks": 12,
+        "pages": 8,
+        "qrMatched": 8,
+        "watermarks": 8,
+        "originalHash": "e485148fb9cce3cd9b22ee809e7b637e706ec7594c40cf417ae5fc88016fe456",
+        "previewHash": "4c9a65b5f0dbaa3627aaa0f56416deafd22d447013cf5c7f3c2aebc0081f19f7",
+        "firstPageMeanDiff": 0.904
+      },
+      {
+        "slug": "percent-up-then-down",
+        "checkedTasks": 12,
+        "pages": 8,
+        "qrMatched": 8,
+        "watermarks": 8,
+        "originalHash": "75f4b8cd00ef480a99c43fbdad5e80f2c043b4a74bcfc1befa1e01715b47af7f",
+        "previewHash": "e93b478e7f887c00283a1f07cbf9af14f74296842547246a426dfd675aedb66b",
+        "firstPageMeanDiff": 0.72
+      },
+      {
+        "slug": "pythagoras-ladder-wall",
+        "checkedTasks": 12,
+        "pages": 8,
+        "qrMatched": 8,
+        "watermarks": 8,
+        "originalHash": "965c7f9b3c6acf7f9a224abf1e99d39794e625b9d20d2deab6f6fbd30d6bb90b",
+        "previewHash": "8474bd1d2104ba1157f17a7b374e07c743ba6ecca427d6c813c3c227bcacdb28",
+        "firstPageMeanDiff": 0.611
+      },
+      {
+        "slug": "similar-triangles-shadow-height",
+        "checkedTasks": 12,
+        "pages": 8,
+        "qrMatched": 8,
+        "watermarks": 8,
+        "originalHash": "044d015a9d42b5ed81f2510be3acd6c789d1b9197ae5305e7878edaa26b9f51c",
+        "previewHash": "360e5b1b142b4ee533d97c0a02d46449644fb98b38c625d4aee1e877388bc0b7",
+        "firstPageMeanDiff": 0.806
+      }
+    ],
+    "fileAccess": [
+      {
+        "slug": "coordinate-reflection",
+        "guest": 401,
+        "other": 403,
+        "owner": 200
+      },
+      {
+        "slug": "percent-up-then-down",
+        "guest": 401,
+        "other": 403,
+        "owner": 200
+      },
+      {
+        "slug": "pythagoras-ladder-wall",
+        "guest": 401,
+        "other": 403,
+        "owner": 200
+      },
+      {
+        "slug": "similar-triangles-shadow-height",
+        "guest": 401,
+        "other": 403,
+        "owner": 200
+      }
+    ],
+    "publicJourneys": [
+      {
+        "jump": true,
+        "path": "/learn/coordinate-reflection",
+        "width": 320,
+        "violations": [],
+        "hints": 12,
+        "noOverflow": true,
+        "rtl": true
+      },
+      {
+        "jump": true,
+        "path": "/learn/coordinate-reflection",
+        "width": 390,
+        "violations": [],
+        "hints": 12,
+        "noOverflow": true,
+        "rtl": true
+      },
+      {
+        "jump": true,
+        "path": "/learn/coordinate-reflection",
+        "width": 430,
+        "violations": [],
+        "hints": 12,
+        "noOverflow": true,
+        "rtl": true
+      },
+      {
+        "jump": true,
+        "path": "/learn/coordinate-reflection",
+        "width": 768,
+        "violations": [],
+        "hints": 12,
+        "noOverflow": true,
+        "rtl": true
+      },
+      {
+        "jump": true,
+        "path": "/learn/coordinate-reflection",
+        "width": 1440,
+        "violations": [],
+        "hints": 12,
+        "noOverflow": true,
+        "rtl": true
+      },
+      {
+        "jump": true,
+        "path": "/learn/percent-up-then-down",
+        "width": 320,
+        "violations": [],
+        "hints": 12,
+        "noOverflow": true,
+        "rtl": true
+      },
+      {
+        "jump": true,
+        "path": "/learn/percent-up-then-down",
+        "width": 390,
+        "violations": [],
+        "hints": 12,
+        "noOverflow": true,
+        "rtl": true
+      },
+      {
+        "jump": true,
+        "path": "/learn/percent-up-then-down",
+        "width": 430,
+        "violations": [],
+        "hints": 12,
+        "noOverflow": true,
+        "rtl": true
+      },
+      {
+        "jump": true,
+        "path": "/learn/percent-up-then-down",
+        "width": 768,
+        "violations": [],
+        "hints": 12,
+        "noOverflow": true,
+        "rtl": true
+      },
+      {
+        "jump": true,
+        "path": "/learn/percent-up-then-down",
+        "width": 1440,
+        "violations": [],
+        "hints": 12,
+        "noOverflow": true,
+        "rtl": true
+      },
+      {
+        "jump": true,
+        "path": "/learn/pythagoras-ladder-wall",
+        "width": 320,
+        "violations": [],
+        "hints": 12,
+        "noOverflow": true,
+        "rtl": true
+      },
+      {
+        "jump": true,
+        "path": "/learn/pythagoras-ladder-wall",
+        "width": 390,
+        "violations": [],
+        "hints": 12,
+        "noOverflow": true,
+        "rtl": true
+      },
+      {
+        "jump": true,
+        "path": "/learn/pythagoras-ladder-wall",
+        "width": 430,
+        "violations": [],
+        "hints": 12,
+        "noOverflow": true,
+        "rtl": true
+      },
+      {
+        "jump": true,
+        "path": "/learn/pythagoras-ladder-wall",
+        "width": 768,
+        "violations": [],
+        "hints": 12,
+        "noOverflow": true,
+        "rtl": true
+      },
+      {
+        "jump": true,
+        "path": "/learn/pythagoras-ladder-wall",
+        "width": 1440,
+        "violations": [],
+        "hints": 12,
+        "noOverflow": true,
+        "rtl": true
+      },
+      {
+        "jump": true,
+        "path": "/learn/similar-triangles-shadow-height",
+        "width": 320,
+        "violations": [],
+        "hints": 12,
+        "noOverflow": true,
+        "rtl": true
+      },
+      {
+        "jump": true,
+        "path": "/learn/similar-triangles-shadow-height",
+        "width": 390,
+        "violations": [],
+        "hints": 12,
+        "noOverflow": true,
+        "rtl": true
+      },
+      {
+        "jump": true,
+        "path": "/learn/similar-triangles-shadow-height",
+        "width": 430,
+        "violations": [],
+        "hints": 12,
+        "noOverflow": true,
+        "rtl": true
+      },
+      {
+        "jump": true,
+        "path": "/learn/similar-triangles-shadow-height",
+        "width": 768,
+        "violations": [],
+        "hints": 12,
+        "noOverflow": true,
+        "rtl": true
+      },
+      {
+        "jump": true,
+        "path": "/learn/similar-triangles-shadow-height",
+        "width": 1440,
+        "violations": [],
+        "hints": 12,
+        "noOverflow": true,
+        "rtl": true
+      }
+    ],
+    "localRoles": {
+      "guest": {
+        "page": 307,
+        "csv": 307,
+        "cache": "private, no-store, max-age=0",
+        "csvCache": "private, no-store, max-age=0",
+        "robots": "noindex, nofollow, noarchive",
+        "ga": false,
+        "search": 307,
+        "providerUnavailable": false
+      },
+      "admin": {
+        "page": 404,
+        "csv": 403,
+        "cache": "private, no-store, max-age=0",
+        "csvCache": "private, no-store, max-age=0",
+        "robots": "noindex, nofollow, noarchive",
+        "ga": false,
+        "search": 200,
+        "providerUnavailable": false
+      },
+      "national": {
+        "page": 200,
+        "csv": 200,
+        "cache": "private, no-store, max-age=0",
+        "csvCache": "private, no-store, max-age=0",
+        "robots": "noindex, nofollow, noarchive",
+        "ga": true,
+        "search": 200,
+        "providerUnavailable": true,
+        "bingUnconfigured": true,
+        "evidenceFixture": {
+          "held": 5,
+          "publicationDate": 2,
+          "feedItem": 1,
+          "legacy": 1,
+          "other": 1,
+          "rawTextExposed": false
+        },
+        "newsFixture": {
+          "count": 2,
+          "totalDaysMet": 2,
+          "shortfall": 37,
+          "widths": [
+            320,
+            390,
+            430,
+            768,
+            1440
+          ]
+        }
+      }
+    },
+    "simulatedProviderChecks": [
+      "guest no fixture data",
+      "admin no fixture data",
+      "Bing matched 5/100; one incomplete, one conflict, no credential",
+      "paired views cancel, small counts hidden",
+      "GA4 and Bing compared 320",
+      "GA4 and Bing compared 390",
+      "GA4 and Bing compared 430",
+      "GA4 and Bing compared 768",
+      "GA4 and Bing compared 1440",
+      "national missing rank and missing current page suppressed",
+      "320 CTR change, missing rank, overflow 0",
+      "390 CTR change, missing rank, overflow 0",
+      "430 CTR change, missing rank, overflow 0",
+      "768 CTR change, missing rank, overflow 0",
+      "1440 CTR change, missing rank, overflow 0"
+    ]
+  }
+}
