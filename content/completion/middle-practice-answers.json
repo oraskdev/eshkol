@@ -398,5 +398,205 @@
       "sha256": "f87d60d089e756dcc20b69d467d3a05c8553f50b4866fdba42b118f53a6c4b08",
       "answer": "90 דקות"
     }
+  ],
+  "order-of-discounts": [
+    {
+      "sha256": "430b96837cc6474914c71a066e52452c8479d8908c1cf82c72c9393d08c61d95",
+      "answer": "135 שקלים"
+    },
+    {
+      "sha256": "71e8ef4fc9fa85ad54fa5b03b7ff5baedddc23040e8015268342218451cdd8c8",
+      "answer": "57 שקלים"
+    },
+    {
+      "sha256": "bc8e59de9d0eab7d95b9fd0410339e24db00d527e9c5d7a819c193029b44b3c1",
+      "answer": "40 אחוזים"
+    },
+    {
+      "sha256": "92ff3871f9b9bafa364bae84ab8e208c14f939d6e3d88b2efae164b6226ca47f",
+      "answer": "6 שקלים"
+    },
+    {
+      "sha256": "d466172a195abf774fe75f690eac4f57b556c0301f2e3ab6268f48eb4b39a356",
+      "answer": "150 שקלים"
+    },
+    {
+      "sha256": "e0863210c8c6354bcf31e646501ce7acb336e56215153fde9e23f7a422904bf9",
+      "answer": "26 שקלים"
+    },
+    {
+      "sha256": "e16226a237a040fcd7499a73ff4248f98bcf4684c8bdc3609dc2f0aa6ad6d80e",
+      "answer": "20 אחוזים"
+    },
+    {
+      "sha256": "3f5dd0289af8ebe5329ed5eaf0d6ef76663877655167fcca1d6dc886cb0e9d5f",
+      "answer": "0 שקלים"
+    },
+    {
+      "sha256": "be06395e9850bf73ea506ca98e9f646435af55ff3a30e727a8ff6b608e4f4261",
+      "answer": "35 שקלים"
+    },
+    {
+      "sha256": "766e08b549d5e9d72434c97b5144ddc29ce57d693ee4f29083c8da81dd770078",
+      "answer": "50 אחוזים"
+    },
+    {
+      "sha256": "5344d513786759716ed05c24d3bc962e6558b483f4c05f1311e11ff97791433f",
+      "answer": "310 שקלים"
+    },
+    {
+      "sha256": "ff790a70219a9a4f2992438852e88ad1f1ddcdd642a5cd5726d38e90ac989692",
+      "answer": "6 שקלים"
+    }
+  ],
+  "rhythm-phase": [
+    {
+      "sha256": "c81dc1b2744e63e5f0c924bed335242427dbd7c1f777c74bcee63c93cf97c6ae",
+      "answer": "12 היא הפעימה"
+    },
+    {
+      "sha256": "4cabfb8a3d8c0b7226cb62a7179163d95c2d8d94be7e817b302c64642ad9fbe4",
+      "answer": "29 היא הפעימה"
+    },
+    {
+      "sha256": "104840a4390688d065cc05fa392a3f041c3c063d9ad8e110c897b5841158fe27",
+      "answer": "4 פעמים"
+    },
+    {
+      "sha256": "a5fec6899c2b5fb42077e7707e59d7b3471ebe5f0df750ac9e928fc97c4a9820",
+      "answer": "6 היא הפעימה"
+    },
+    {
+      "sha256": "ff69ffbc1b66242d982553f9d008f587ec223e2416f9ea1413ff909d4a192b68",
+      "answer": "0 מפגשים"
+    },
+    {
+      "sha256": "d3a53ce9189274e4327b491fdbd01c624abff517c0a8fc56613dca60ef599db4",
+      "answer": "60 פעימות"
+    },
+    {
+      "sha256": "ef5644d66f4d82d7fd7dbd24039b77cdc4fd87c5e476b4165d25b588338b9247",
+      "answer": "12 שניות"
+    },
+    {
+      "sha256": "d1838e40edb5827d0f1c41457cf823fcec5765135b9371b3da033a30816aa0b5",
+      "answer": "7 צלילים"
+    },
+    {
+      "sha256": "a8edc8ddfbb8f1390a1ebed003692592fb8d3d185b10a5e59c75287c0cd0ac1c",
+      "answer": "8 פעימות"
+    },
+    {
+      "sha256": "0b27606bcf6be26feb9ba8319bac7232653e348efeed1dac939d32e191860440",
+      "answer": "12 תיבות"
+    },
+    {
+      "sha256": "b31e8baf571d5ebe944a306cbb6cac0f585d0d0366d875dcc6c697e40641fa11",
+      "answer": "31 היא הפעימה"
+    },
+    {
+      "sha256": "fbd3ca6846093c0f282bb89437cb232232622388c195377f37e52fe8d4df4a34",
+      "answer": "3 מפגשים"
+    }
+  ],
+  "circle-area-radius": [
+    {
+      "sha256": "4f3b11cc91fb7bb4e03672f3ccaf7fdb04114383f4816d7ce97179d2f21e47d1",
+      "answer": "25 הוא המקדם של פאי"
+    },
+    {
+      "sha256": "e00ad5d24422821d1dd0314a1dba18a2874c9e3de1a05624b4f45dfc6009ae95",
+      "answer": "154 מטרים רבועים בקירוב"
+    },
+    {
+      "sha256": "065bd95fd559c8b3ba32e6cbbec79a4e050dd79767743b432c850d5d4865d715",
+      "answer": "18 סנטימטרים"
+    },
+    {
+      "sha256": "cf928cc176297955af200a7c077c26967f7f060be8b81ccc57fba45af1a574a8",
+      "answer": "9 הוא גורם הגידול בשטח"
+    },
+    {
+      "sha256": "72ff545c2c3ac41e33cc1d60187d949e606ba628d3df0def59d04075c8251cab",
+      "answer": "64 הוא המקדם של פאי"
+    },
+    {
+      "sha256": "b251909783ea5569579cc5cad954f1e2d0bc103aa8cbfcf65994d4460e97bc87",
+      "answer": "32 הוא המקדם של פאי"
+    },
+    {
+      "sha256": "5f9ec9f1178ea6066d6051cf7453ebca52b0f485d6565fe07f050bf6702921f0",
+      "answer": "27 מטרים רבועים בקירוב"
+    },
+    {
+      "sha256": "eac26054d6771b7be984aaef400f8edf1ba63a5290c6bb48d69f3db21f0059dc",
+      "answer": "25 סנטימטרים רבועים בקירוב"
+    },
+    {
+      "sha256": "086f8d997a8f5fb2f9627fb6e414d256944419cabaf67928e043b0e1a3be5900",
+      "answer": "2 הוא היחס בין השטחים"
+    },
+    {
+      "sha256": "e590d6242c7b74b4700e040b58f488afe7dbfd5581da38a7023f51c8b5f003a5",
+      "answer": "36 אחוזים"
+    },
+    {
+      "sha256": "04142880527c45597c34f3a4c9338cbd5b24b8fa91c1ce1806f78710b3ed95ce",
+      "answer": "25 כרטיסים"
+    },
+    {
+      "sha256": "718cc7b216ca7d57657c21e505cf345843709b38b566a379fd8617684436e99c",
+      "answer": "6 הוא המקדם של פאי"
+    }
+  ],
+  "gamblers-fallacy-coin-streak": [
+    {
+      "sha256": "4adeb9b612fd49371236b7761824684a8ba4c749e30b909bc7396631fe985ef9",
+      "answer": "50 אחוזים"
+    },
+    {
+      "sha256": "6ffc5b95a733bfb2bb23a08b59d1fd39b0e07b84d22bb427499b0cd91c728e86",
+      "answer": "25 אחוזים"
+    },
+    {
+      "sha256": "3e0cbdc7aa8bbf76de7f0dc91751f2bfeaa87d0e996fe9cd622dd4bc2e2a9942",
+      "answer": "8 רצפים"
+    },
+    {
+      "sha256": "9d6f973ffcfe5f13464f6b836361135d5e5eaa0396d92610d94323f674113a77",
+      "answer": "75 אחוזים"
+    },
+    {
+      "sha256": "903d849e04f64b121e8f6bf2ebb09e59ce16b00ba4c331aedec08859e80acaf3",
+      "answer": "4 רצפים"
+    },
+    {
+      "sha256": "bf5673537caa8c100fd95b066c890288d3c1b416ad48be5edce6d03a05a9092b",
+      "answer": "60 אחוזים"
+    },
+    {
+      "sha256": "6149834bab3edcb083297f3d540ad086ecf4bb6f1d9b8f47d2832abc870a19f5",
+      "answer": "40 אחוזים"
+    },
+    {
+      "sha256": "15b75bd3ea281caf33c24e4dfa117a806341b064199069ed7226fe360e42fdc0",
+      "answer": "40 פעמים בממוצע"
+    },
+    {
+      "sha256": "f0e7ef877ea7be194c69c3e1ff4ae3fc10ca78bc4206fa7d4ff3317b24448d96",
+      "answer": "9 תוצאות עץ"
+    },
+    {
+      "sha256": "6a579fa72697bac01395a9621d697a086117bedaf0fac08b97c01b8b70e086fe",
+      "answer": "4 רצפים מתאימים"
+    },
+    {
+      "sha256": "e337ab36c75441d9c99373aabb77b2e71c29254207d3b32d9d9c95600aa61caa",
+      "answer": "50 אחוזים"
+    },
+    {
+      "sha256": "07cfd1779585a76c58bd82e80ae90d2c50ddb29c421ad2dcd22a478ce89d9b88",
+      "answer": "0 נקודות אחוז"
+    }
   ]
 }

@@ -8,7 +8,15 @@ import reviews from "../content/completion/middle-practice-answers.json";
 
 import { isolateMath } from "../src/lib/learning/math-direction";
 
+// Enumerate actual beats and ordered sequences independently of the solution text.
+const beats = Array.from({length: 101}, (_, i) => i);
+const nextBeat = (...intervals: number[]) => beats.find(b => b > 0 && intervals.every(i => b % i === 0))!;
+const tosses = (n: number) => Array.from({length: 2**n}, (_, i) => i.toString(2).padStart(n, "0"));
 const checks = {
+  "order-of-discounts": ["ז׳–ט׳", [200*3/4*9/10, 300-300*81/100, 100-80*3/4, (80-12)/2-(80/2-12), 90*4/3*5/4, 250*4/5-174, 100*(120-96)/120, 480/2*3/4-480*3/4/2, 2*25*4/5-5, 100*120*2/3*3/4/120, 360-Math.min(360/5,50), 240*7/10-240*3/4*9/10]],
+  "rhythm-phase": ["ז׳–ט׳", [nextBeat(4,6), 5+nextBeat(3,8), beats.filter(b=>b<=54 && !(b%6 || b%9)).length, beats.find(b=>b%4===2 && b%6===0), beats.filter(b=>b%4===0 && b%6===1).length, nextBeat(4,6,10), nextBeat(8,12)*60/120, beats.filter(b=>b>0 && b<nextBeat(5,8) && b%5===0).length, [7,8,9,10].find(n=>nextBeat(6,n)===24), nextBeat(6,16)/4, beats.find(b=>b%5===1 && b%7===3), beats.filter(b=>b>=20 && b<=70 && b%15===4).length]],
+  "circle-area-radius": ["ז׳–ט׳", [5**2, (14/2)**2*22/7, 2*Math.sqrt(81), 6**2/2**2, 10**2-6**2, (16/2)**2/2, 4*3*3**2/4, 10**2-3*(10/2)**2, 6**2/(2*3**2), 100-100*8**2/10**2, 100/2**2, 3*4**2/8]],
+  "gamblers-fallacy-coin-streak": ["ז׳–ט׳", [100/2, 100/tosses(2).length, tosses(3).length, 100*tosses(2).filter(s=>s.includes("0")).length/4, tosses(4).filter(s=>s.replaceAll("0","").length===1).length, 100*18/30, 100*(8+12)/(10+40), 80/2, 30/2-(20-14), tosses(3).filter(s=>s[0]!==s[2]).length, 100*tosses(2).filter(s=>s[0]!==s[1]).length/4, 100*(1/16-1/16)]],
   "cooling-intervals": ["ז׳–ט׳", [(71-53)/(8-2), (84-68)/4-(68-56)/6, (48-32)*3/(60-48), (90-70)/10, 5-(-7), (47-32)/(60-52+7), 46-(9-4)*3, 56-3*(56-40)/8, 7-4, 3+(58-34)/4, 15/5-18/9, 55-(82-8*(82-70)/3)]],
   "polygon-interior-angle-sum": ["ז׳–ט׳", [5-2, 7*180-360, (1440+360)/180, 540-90-115-120-105, 180-360/8, 360/(180-156), 540-360, (720-4*110)/2, 6*180-720, 180*(2*3+1), 360-2*120-90, 12-3]],
   "linear-equation-with-brackets": ["ז׳–ט׳", [27/3-2, 28/4+3, (17-10)/(2-1), (30-10)/2-4, 2*4/(3-2), (3+10-3)/(5-3), (42/2-5)/2, (36-1)/(3+2), 6-(24/3-4), 11*2-6, 45/(2*3-1), (4*3+2)/(4-3)]],
@@ -34,10 +42,10 @@ for (const slug of Object.keys(checks) as (keyof typeof checks)[]) {
   });
 }
 
-it("keeps all 96 middle prompts, hints and solution explanations distinct", () => {
+it("keeps all 144 middle prompts, hints and solution explanations distinct", () => {
   const tasks = Object.values(middle).flat();
   for (const key of ["prompt", "hint", "why"] as const) {
-    expect(new Set(tasks.map(t => t[key].normalize("NFC"))).size).toBe(96);
+    expect(new Set(tasks.map(t => t[key].normalize("NFC"))).size).toBe(144);
     expect(tasks.every(t => t[key].length >= 20)).toBe(true);
   }
 });

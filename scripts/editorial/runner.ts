@@ -84,6 +84,8 @@ async function run() {
     for (const [name, job] of jobs) {
       try {
         await job();
+        if (name === "growth-alerts" || name === "growth-reports")
+          console.info("KitaRadar check completed", name);
       } catch (error) {
         failed = true;
         console.error(
