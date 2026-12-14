@@ -1,6 +1,6 @@
 import { describe, expect, it } from "vitest";
 import { growthPeriod } from "../src/lib/growth/period";
-import { clientFamily, trafficChannel } from "../src/lib/growth/signals";
+import { clientFamily, trafficChannel, utmToken } from "../src/lib/growth/signals";
 
 describe("national reporting periods", () => {
   const now = new Date("2026-12-04T11:30:00Z");
@@ -33,6 +33,17 @@ describe("limited public acquisition dimensions", () => {
     expect(trafficChannel("www.google.co.il")).toBe("organic-search");
     expect(trafficChannel(null)).toBe("direct-unattributed");
     expect(trafficChannel(null, "cpc")).toBe("paid");
+  });
+  it("keeps explicit paid search and social visits out of organic totals", () => {
+    for (const medium of ["Paid_Search", "paid-search", "paidsearch", "paid_social", "paid-social",
+      "paid_video", "paid-shopping", "paid_display", "CPM", "cpv", "cpc", "ppc"]) {
+      expect(trafficChannel("www.google.com", utmToken(medium), "google")).toBe("paid");
+      expect(trafficChannel(null, utmToken(medium), "instagram")).toBe("paid");
+    }
+    for (const medium of ["unpaid", "organic", "paid_member", "paid?user=example", ""]) {
+      expect(trafficChannel("www.google.com", utmToken(medium), "google")).toBe("organic-search");
+    }
+    expect(trafficChannel(null, "social", "instagram")).toBe("social");
   });
   it("retains only broad device software families", () => {
     expect(clientFamily("Mozilla/5.0 (iPhone) CriOS/130 Safari/600")).toEqual({ browser: "Chrome", os: "iOS" });

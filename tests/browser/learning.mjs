@@ -1,4 +1,5 @@
 import assert from "node:assert/strict";
+import { verifyDiscovery } from "./discovery.mjs";
 import jsQR from "jsqr";
 import sharp from "sharp";
 import { execFileSync } from "node:child_process";
@@ -176,6 +177,12 @@ try {
       (await req.get(base + pdfPath + "&mode=" + mode)).status(),
       401,
     );
+  await verifyDiscovery(browser, base, [
+    "/games/ten-bus", "/learn/make-ten-bridge-addition", "/learn/subtract-down-through-ten",
+    "/parents/mishpahton", "/parents/gan-prati", "/parents/gan-trom-trom-hova",
+    "/parents/gan-trom-hova", "/parents/gan-hova", "/parents/kita-alef",
+    "/parents/kita-bet", "/parents/kita-gimel",
+  ]);
   // The sitemap crawl uses its own cookie jar: opening /ru/... or /ar/... remembers that
   // language (kita_locale), which would otherwise switch the browsing session below.
   const crawl = await request.newContext();
