@@ -18538,5 +18538,28 @@
     "url": "https://www.openu.ac.il/courses/10131.htm?t=h",
     "checkedAt": "2026-12-14",
     "sourceSha256": "3ee4c41b43d14119ef386daafa12d0bff492f77fa036039e2fe7407fd7c6b41c"
+  },
+  {
+    "lesson": "reading-claims-evidence",
+    "sheets": [
+      "evidence-library",
+      "evidence-garden",
+      "evidence-stage",
+      "evidence-bridge",
+      "evidence-survey",
+      "evidence-repair",
+      "evidence-birds",
+      "evidence-museum",
+      "evidence-podcast",
+      "evidence-uniform",
+      "evidence-route"
+    ],
+    "issuer": "ראמ״ה, משרד החינוך",
+    "title": "שפת־אם עברית לכיתה ז׳",
+    "scope": "כלי מיפוי בשפת האם לדוברי עברית בראשית כיתה ז׳, בהלימה לתוכנית הלימודים ולציפיות הגיל. הקטעים, הנתונים והשאלות נכתבו במיוחד לתרגול קריאה והסקה ואינם שאלות מבחן של ראמ״ה.",
+    "printLabel": "RAMA · Hebrew · Grade 7",
+    "url": "https://rama.gov.il/tools/mipuy-heb-7",
+    "checkedAt": "2026-12-14",
+    "sourceSha256": "f8d0d1091abfdb7f5f5449eda3a4a3309ff866cd2d79ecbf3ead44e30778032a"
   }
 ]
