@@ -117,6 +117,8 @@ it("exposes the editorial modification date for revised measurement material acr
     ["languages", "/en/stock-market-for-kids", "2026-12-14"],
     ["parents", "/parents/gan-prati", "2026-12-14"],
     ["worksheets", "/worksheets/layered-cube-exhibit", "2026-12-14"],
+    ["learning", "/learn/weekday-clues", "2026-12-14"],
+    ["worksheets", "/worksheets/weekday-keys", "2026-12-14"],
     ["learning", "/learn/calendar-month-lengths", "2026-12-14"],
     ["worksheets", "/worksheets/months-mosaic", "2026-12-14"],
     ["learning", "/learn/days-between-dates", "2026-12-14"],
