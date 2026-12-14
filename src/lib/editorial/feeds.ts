@@ -122,6 +122,12 @@ export async function indexXML(now = new Date()) {
       "</sitemapindex>",
   );
 }
+function sitemapEntry(path: string, extra = "") {
+  const revised = measurementRevisions[path];
+  return "<url><loc>" + xml(SITE + path) + "</loc>" +
+    (revised ? "<lastmod>" + revised + "</lastmod>" : "") + extra + "</url>";
+}
+
 export async function mapXML(file: string, now = new Date()) {
   const match = /^([a-z]+(?:-[a-z]+)*)(?:-([1-9][0-9]{0,4}))?$/.exec(file);
   if (
@@ -190,17 +196,13 @@ export async function mapXML(file: string, now = new Date()) {
       LOCALES.map((l) => '<xhtml:link rel="alternate" hreflang="' + l + '" href="' + xml(SITE + localePath(l, path)) + '"/>').join("") +
       '<xhtml:link rel="alternate" hreflang="x-default" href="' + xml(SITE + path) + '"/>';
     content = paths
-      .flatMap((path) => LOCALES.filter((l) => l !== "he").map((l) => "<url><loc>" + xml(SITE + localePath(l, path)) + "</loc>" + alternates(path) + "</url>"))
+      .flatMap((path) => LOCALES.filter((l) => l !== "he").map((l) => sitemapEntry(localePath(l, path), alternates(path))))
       .slice(offset, offset + sitemapPageSize)
       .join("");
   } else
     content = (publicGroups().get(map) ?? [])
       .slice(offset, offset + sitemapPageSize)
-      .map((path) => {
-        const revised = measurementRevisions[path];
-        return "<url><loc>" + xml(SITE + path) + "</loc>" +
-          (revised ? "<lastmod>" + revised + "</lastmod>" : "") + "</url>";
-      })
+      .map((path) => sitemapEntry(path))
       .join("");
   if (page > 1 && !content) return new Response(null, { status: 404 });
   return respondXML(
