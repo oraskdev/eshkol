@@ -1,7 +1,7 @@
 {
   "specification": "Master Completion, Growth Intelligence & Autonomous Operations, sections 1–26",
-  "verifiedAt": "2026-12-14T18:29:19.004073+00:00",
-  "verifiedRelease": "1dd49246f496ac0f179c978eef4a2c15be0721ce",
+  "verifiedAt": "2026-12-14T20:42:42.754136+00:00",
+  "verifiedRelease": "848241482d20a1db63389fc6db22514c59e94fd9",
   "worksheetsAutomation": "Automation_e58f29f628588191a7618304ed85e1d5",
   "growthAutomation": "Automation_129a876ce01081918ed3114a92204970",
   "terms": "Coverage pairs without age-matched primary evidence are tracked separately. Public URLs, distinct worked prompts, explanation sections, computer capabilities and provider index membership are different measurements.",
@@ -528,25 +528,25 @@
     },
     "lessons": {
       "target": 2000,
-      "verifiedProductionCount": 2033,
+      "verifiedProductionCount": 2034,
       "remaining": 0,
-      "qualityVerification": "Production acceptance counts for the verified release. Sitemap counts and unreviewed publications are excluded from acceptance.",
+      "qualityVerification": "Eleven calendar printables link back to the Grade 3 lesson. Public filters and sitemaps checked.",
       "dependencies": "Verified educational resources",
       "status": "met",
-      "productionEvidence": "content/completion/dec14-growth-recovery.json",
+      "productionEvidence": "content/completion/news-calendar-live.json",
       "nextAction": "Verify current production and complete remaining educational scope",
-      "lastCheckedAt": "2026-12-14T13:03:13.838813+00:00"
+      "lastCheckedAt": "2026-12-14T20:42:42.754136+00:00"
     },
     "worksheets": {
       "target": 5000,
-      "verifiedProductionCount": 5684,
+      "verifiedProductionCount": 5695,
       "remaining": 0,
-      "qualityVerification": "Production acceptance counts for the verified release. Sitemap counts and unreviewed publications are excluded from acceptance.",
+      "qualityVerification": "Verified 11 additions at four levels, 60 earlier URLs, 71 protected printables, both QR footers per document and age-matched unions. Grade-level gaps remain.",
       "dependencies": "Verified educational resources",
       "status": "met",
-      "productionEvidence": "content/completion/dec14-growth-recovery.json",
+      "productionEvidence": "content/completion/news-calendar-live.json",
       "nextAction": "Verify current production and complete remaining educational scope",
-      "lastCheckedAt": "2026-12-14T13:03:13.838813+00:00"
+      "lastCheckedAt": "2026-12-14T20:42:42.754136+00:00"
     },
     "toolsAndGames": {
       "target": 300,
@@ -594,25 +594,25 @@
     },
     "healthyNewsSources": {
       "target": 100,
-      "verifiedProductionCount": 101,
+      "verifiedProductionCount": 102,
       "remaining": 0,
-      "qualityVerification": "Current runtime health count. Publication requires independent checks on each source.",
+      "qualityVerification": "Live production acceptance count. Source health can change between releases.",
       "dependencies": "Verified educational resources",
       "status": "complete",
-      "productionEvidence": "content/completion/group-lab-live.json",
+      "productionEvidence": "content/completion/news-calendar-live.json",
       "nextAction": "Verify current production and complete remaining educational scope",
-      "lastCheckedAt": "2026-12-14T18:29:19.004073+00:00"
+      "lastCheckedAt": "2026-12-14T20:42:42.754136+00:00"
     },
     "publicPagesExcludingNews": {
       "target": 9600,
-      "verifiedProductionCount": 10584,
+      "verifiedProductionCount": 10596,
       "remaining": 0,
-      "qualityVerification": "Production acceptance counts for the verified release. Sitemap counts and unreviewed publications are excluded from acceptance.",
+      "qualityVerification": "Live acceptance count excluding news. Discovery checks cover 72 worksheet and lesson URLs and five live homepage counters.",
       "dependencies": "Verified educational resources",
       "status": "met",
-      "productionEvidence": "content/completion/dec14-growth-recovery.json",
+      "productionEvidence": "content/completion/news-calendar-live.json",
       "nextAction": "Verify current production and complete remaining educational scope",
-      "lastCheckedAt": "2026-12-14T13:03:13.838813+00:00"
+      "lastCheckedAt": "2026-12-14T20:42:42.754136+00:00"
     },
     "reviewedIntents": {
       "target": 824,
@@ -670,7 +670,7 @@
       "lastCheckedAt": "2026-12-13T11:43:04.744Z"
     }
   },
-  "deployment": "dep-dcg323vlk1mc73dj6ie0",
+  "deployment": "dep-dcg52c97lnhs739olcq0",
   "automationReceipts": [
     {
       "id": "Automation_e58f29f628588191a7618304ed85e1d5",
@@ -2940,5 +2940,23 @@
       "/news/braude-patent-application-headline",
       "/news/braude-ai-exponential-growth-class"
     ]
+  },
+  "calendarNewsVerification": {
+    "verifiedAt": "2026-12-14T20:42:42.754136+00:00",
+    "release": "848241482d20a1db63389fc6db22514c59e94fd9",
+    "report": "docs/KitaAlef-NEWS-CALENDAR-2026-12-14.md",
+    "evidence": "content/completion/news-calendar-live.json",
+    "day": "2026-12-14",
+    "editions": {
+      "he": 10,
+      "en": 10,
+      "ar": 10,
+      "ru": 10
+    },
+    "uniqueReports": 10,
+    "eligibleCellsPassed": 1272,
+    "remainingCells": 1276,
+    "remainingExercises": 46327,
+    "pendingInspectionFile": "content/completion/news-calendar-live.json#openPaths"
   }
 }

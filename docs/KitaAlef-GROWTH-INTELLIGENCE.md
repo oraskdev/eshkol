@@ -1,5 +1,7 @@
 # KitaAlef Growth Intelligence — implementation and acceptance
 
+[Ten education stories in four languages and 11 Grade 3 calendar printables](KitaAlef-NEWS-CALENDAR-2026-12-14.md) were checked on 14 December. The [daily edition checks](KitaAlef-NEWS-EDITIONS.md) cover RSS, the general news sitemap and the 48-hour Google News feed. Google indexing remains unconfirmed.
+
 [Equal groups, division and two verified news reports](KitaAlef-GROUP-LAB-2026-12-14.md) brought the worked exercise count to 3,673 on release `1dd49246`. Both news URLs received IndexNow acknowledgements. Keep 147 paths in search follow-up and check the outstanding reporting permissions.
 
 [Shopping practice and Google diagnostics](KitaAlef-CHANGE-LAB-2026-12-14.md) verified 3,649 worked exercises on release `05652f86`. The evidence lists 143 URLs for search follow-up. The reporting and news blockers remain open.

@@ -1,0 +1,2721 @@
+{
+  "release": "2d74423a9b9a5ff7bf1d6eee1d7d738c519b9e32",
+  "previous": "886a62ce263c2b8d435307ebd863467e56e66c81",
+  "deployment": "dep-dcg47nou01pc73df25t0",
+  "served": "Mon Dec 14 19:48:41 UTC 2026",
+  "ci": {
+    "run": "https://github.com/oraskdev/eshkol/actions/runs/49370133736/job/151940419142",
+    "passed": "2026-12-14T19:29:33Z"
+  },
+  "localTests": 1466,
+  "releaseInventory": {
+    "checked": "2026-12-14T19:49:06.641070+00:00",
+    "release": "2d74423a9b9a5ff7bf1d6eee1d7d738c519b9e32",
+    "distinct": 11163,
+    "files": {
+      "https://kitaalef.com/sitemaps/site.xml": 27,
+      "https://kitaalef.com/sitemaps/learning.xml": 2035,
+      "https://kitaalef.com/sitemaps/worksheets.xml": 5799,
+      "https://kitaalef.com/sitemaps/kindergarten.xml": 402,
+      "https://kitaalef.com/sitemaps/teachers.xml": 7,
+      "https://kitaalef.com/sitemaps/parents.xml": 9,
+      "https://kitaalef.com/sitemaps/students.xml": 1,
+      "https://kitaalef.com/sitemaps/exams.xml": 2,
+      "https://kitaalef.com/sitemaps/games.xml": 33,
+      "https://kitaalef.com/sitemaps/tools.xml": 272,
+      "https://kitaalef.com/sitemaps/calendar.xml": 301,
+      "https://kitaalef.com/sitemaps/magazine.xml": 2257,
+      "https://kitaalef.com/sitemaps/news.xml": 6,
+      "https://kitaalef.com/sitemaps/recent-news.xml": 3,
+      "https://kitaalef.com/sitemaps/languages.xml": 12
+    }
+  },
+  "sitemaps": [
+    {
+      "url": "https://kitaalef.com/sitemap.xml",
+      "result": "pass"
+    },
+    {
+      "url": "https://kitaalef.com/sitemaps/site.xml",
+      "entries": 27,
+      "result": "pass"
+    },
+    {
+      "url": "https://kitaalef.com/sitemaps/learning.xml",
+      "entries": 2035,
+      "result": "pass"
+    },
+    {
+      "url": "https://kitaalef.com/sitemaps/worksheets.xml",
+      "entries": 5799,
+      "result": "pass"
+    },
+    {
+      "url": "https://kitaalef.com/sitemaps/kindergarten.xml",
+      "entries": 402,
+      "result": "pass"
+    },
+    {
+      "url": "https://kitaalef.com/sitemaps/teachers.xml",
+      "entries": 7,
+      "result": "pass"
+    },
+    {
+      "url": "https://kitaalef.com/sitemaps/parents.xml",
+      "entries": 9,
+      "result": "pass"
+    },
+    {
+      "url": "https://kitaalef.com/sitemaps/students.xml",
+      "entries": 1,
+      "result": "pass"
+    },
+    {
+      "url": "https://kitaalef.com/sitemaps/exams.xml",
+      "entries": 2,
+      "result": "pass"
+    },
+    {
+      "url": "https://kitaalef.com/sitemaps/games.xml",
+      "entries": 33,
+      "result": "pass"
+    },
+    {
+      "url": "https://kitaalef.com/sitemaps/tools.xml",
+      "entries": 272,
+      "result": "pass"
+    },
+    {
+      "url": "https://kitaalef.com/sitemaps/calendar.xml",
+      "entries": 301,
+      "result": "pass"
+    },
+    {
+      "url": "https://kitaalef.com/sitemaps/magazine.xml",
+      "entries": 2257,
+      "result": "pass"
+    },
+    {
+      "url": "https://kitaalef.com/sitemaps/news.xml",
+      "entries": 6,
+      "result": "pass"
+    },
+    {
+      "url": "https://kitaalef.com/sitemaps/recent-news.xml",
+      "entries": 3,
+      "result": "pass"
+    },
+    {
+      "url": "https://kitaalef.com/sitemaps/languages.xml",
+      "entries": 12,
+      "result": "pass"
+    }
+  ],
+  "homepage": [
+    {
+      "width": 320,
+      "counters": [
+        "2,034",
+        "5,695",
+        "2,257",
+        "400",
+        "32"
+      ],
+      "overflow": false,
+      "axe": [],
+      "visible": [
+        true,
+        true,
+        true,
+        true,
+        true
+      ]
+    },
+    {
+      "width": 390,
+      "counters": [
+        "2,034",
+        "5,695",
+        "2,257",
+        "400",
+        "32"
+      ],
+      "overflow": false,
+      "axe": [],
+      "visible": [
+        true,
+        true,
+        true,
+        true,
+        true
+      ]
+    },
+    {
+      "width": 430,
+      "counters": [
+        "2,034",
+        "5,695",
+        "2,257",
+        "400",
+        "32"
+      ],
+      "overflow": false,
+      "axe": [],
+      "visible": [
+        true,
+        true,
+        true,
+        true,
+        true
+      ]
+    },
+    {
+      "width": 768,
+      "counters": [
+        "2,034",
+        "5,695",
+        "2,257",
+        "400",
+        "32"
+      ],
+      "overflow": false,
+      "axe": [],
+      "visible": [
+        true,
+        true,
+        true,
+        true,
+        true
+      ]
+    },
+    {
+      "width": 1440,
+      "counters": [
+        "2,034",
+        "5,695",
+        "2,257",
+        "400",
+        "32"
+      ],
+      "overflow": false,
+      "axe": [],
+      "visible": [
+        true,
+        true,
+        true,
+        true,
+        true
+      ]
+    }
+  ],
+  "before": {
+    "total": 2548,
+    "satisfied": 1268,
+    "remaining": 1280,
+    "empty": 351
+  },
+  "after": {
+    "total": 2548,
+    "satisfied": 1272,
+    "remaining": 1276,
+    "empty": 347
+  },
+  "eligiblePairs": 637,
+  "unionMinimum": 342,
+  "unionsCompared": 637,
+  "reviewOnly": 2287,
+  "missingLevelPlacements": 9321,
+  "coverage": "calendar-grade-three-coverage.json",
+  "liveFilterChecks": {
+    "filters": [
+      {
+        "url": "https://kitaalef.com/worksheets?band=%D7%92&subject=%D7%9C%D7%95%D7%97+%D7%A9%D7%A0%D7%94&level=",
+        "level": "",
+        "slugs": [
+          "months-bakery",
+          "months-journal",
+          "months-mosaic",
+          "months-observatory",
+          "months-orchard",
+          "months-repairs",
+          "months-shifts",
+          "months-stamps",
+          "months-tickets",
+          "months-trail",
+          "months-weekends"
+        ],
+        "acceptedSlugs": [
+          "months-observatory",
+          "months-stamps",
+          "months-repairs",
+          "months-bakery",
+          "months-weekends",
+          "months-journal",
+          "months-trail",
+          "months-orchard",
+          "months-shifts",
+          "months-tickets",
+          "months-mosaic"
+        ]
+      },
+      {
+        "url": "https://kitaalef.com/worksheets?band=%D7%92&subject=%D7%9C%D7%95%D7%97+%D7%A9%D7%A0%D7%94&level=%D7%91%D7%A1%D7%99%D7%A1",
+        "level": "בסיס",
+        "slugs": [
+          "months-bakery",
+          "months-journal",
+          "months-mosaic",
+          "months-observatory",
+          "months-orchard",
+          "months-repairs",
+          "months-shifts",
+          "months-stamps",
+          "months-tickets",
+          "months-trail",
+          "months-weekends"
+        ],
+        "acceptedSlugs": [
+          "months-observatory",
+          "months-stamps",
+          "months-repairs",
+          "months-bakery",
+          "months-weekends",
+          "months-journal",
+          "months-trail",
+          "months-orchard",
+          "months-shifts",
+          "months-tickets",
+          "months-mosaic"
+        ]
+      },
+      {
+        "url": "https://kitaalef.com/worksheets?band=%D7%92&subject=%D7%9C%D7%95%D7%97+%D7%A9%D7%A0%D7%94&level=%D7%91%D7%99%D7%A0%D7%99%D7%99%D7%9D",
+        "level": "ביניים",
+        "slugs": [
+          "months-bakery",
+          "months-journal",
+          "months-mosaic",
+          "months-observatory",
+          "months-orchard",
+          "months-repairs",
+          "months-shifts",
+          "months-stamps",
+          "months-tickets",
+          "months-trail",
+          "months-weekends"
+        ],
+        "acceptedSlugs": [
+          "months-observatory",
+          "months-stamps",
+          "months-repairs",
+          "months-bakery",
+          "months-weekends",
+          "months-journal",
+          "months-trail",
+          "months-orchard",
+          "months-shifts",
+          "months-tickets",
+          "months-mosaic"
+        ]
+      },
+      {
+        "url": "https://kitaalef.com/worksheets?band=%D7%92&subject=%D7%9C%D7%95%D7%97+%D7%A9%D7%A0%D7%94&level=%D7%99%D7%99%D7%A9%D7%95%D7%9D",
+        "level": "יישום",
+        "slugs": [
+          "months-bakery",
+          "months-journal",
+          "months-mosaic",
+          "months-observatory",
+          "months-orchard",
+          "months-repairs",
+          "months-shifts",
+          "months-stamps",
+          "months-tickets",
+          "months-trail",
+          "months-weekends"
+        ],
+        "acceptedSlugs": [
+          "months-observatory",
+          "months-stamps",
+          "months-repairs",
+          "months-bakery",
+          "months-weekends",
+          "months-journal",
+          "months-trail",
+          "months-orchard",
+          "months-shifts",
+          "months-tickets",
+          "months-mosaic"
+        ]
+      },
+      {
+        "url": "https://kitaalef.com/worksheets?band=%D7%92&subject=%D7%9C%D7%95%D7%97+%D7%A9%D7%A0%D7%94&level=%D7%94%D7%A2%D7%9E%D7%A7%D7%94",
+        "level": "העמקה",
+        "slugs": [
+          "months-bakery",
+          "months-journal",
+          "months-mosaic",
+          "months-observatory",
+          "months-orchard",
+          "months-repairs",
+          "months-shifts",
+          "months-stamps",
+          "months-tickets",
+          "months-trail",
+          "months-weekends"
+        ],
+        "acceptedSlugs": [
+          "months-observatory",
+          "months-stamps",
+          "months-repairs",
+          "months-bakery",
+          "months-weekends",
+          "months-journal",
+          "months-trail",
+          "months-orchard",
+          "months-shifts",
+          "months-tickets",
+          "months-mosaic"
+        ]
+      }
+    ],
+    "lesson": "https://kitaalef.com/learn/calendar-month-lengths",
+    "linksFromLesson": [
+      "months-observatory",
+      "months-stamps",
+      "months-repairs",
+      "months-bakery",
+      "months-weekends",
+      "months-journal",
+      "months-trail",
+      "months-orchard",
+      "months-shifts",
+      "months-tickets",
+      "months-mosaic"
+    ]
+  },
+  "browser": {
+    "rows": [
+      {
+        "width": 320,
+        "rtl": true,
+        "card": true,
+        "detail": true,
+        "keyboardZoomFocus": true,
+        "saveGated": true,
+        "retryTested": true
+      },
+      {
+        "width": 390,
+        "rtl": true,
+        "card": true,
+        "detail": true,
+        "keyboardZoomFocus": true,
+        "saveGated": true,
+        "retryTested": false
+      },
+      {
+        "width": 430,
+        "rtl": true,
+        "card": true,
+        "detail": true,
+        "keyboardZoomFocus": true,
+        "saveGated": true,
+        "retryTested": false
+      },
+      {
+        "width": 768,
+        "rtl": true,
+        "card": true,
+        "detail": true,
+        "keyboardZoomFocus": true,
+        "saveGated": true,
+        "retryTested": false
+      },
+      {
+        "width": 1440,
+        "rtl": true,
+        "card": true,
+        "detail": true,
+        "keyboardZoomFocus": true,
+        "saveGated": true,
+        "retryTested": false
+      }
+    ],
+    "axe": [
+      {
+        "url": "https://kitaalef.com/worksheets?band=%D7%92&subject=%D7%9C%D7%95%D7%97+%D7%A9%D7%A0%D7%94",
+        "passed": 28,
+        "violations": [],
+        "manual": [
+          "color-contrast",
+          "label-content-name-mismatch"
+        ]
+      },
+      {
+        "url": "https://kitaalef.com/worksheets/months-observatory",
+        "passed": 28,
+        "violations": [],
+        "manual": [
+          "color-contrast",
+          "label-content-name-mismatch"
+        ]
+      },
+      {
+        "url": "https://kitaalef.com/learn/calendar-month-lengths",
+        "passed": 26,
+        "violations": [],
+        "manual": [
+          "color-contrast",
+          "label-content-name-mismatch"
+        ]
+      }
+    ]
+  },
+  "details": [
+    {
+      "slug": "months-observatory",
+      "keyboardZoomAndFocus": true,
+      "title": "יומן המצפה בפברואר",
+      "width": 320,
+      "alt": "העמוד הראשון של יומן המצפה בפברואר עם סימן המים של KitaAlef",
+      "violations": [],
+      "manual": [
+        "color-contrast",
+        "label-content-name-mismatch"
+      ]
+    },
+    {
+      "slug": "months-stamps",
+      "keyboardZoomAndFocus": true,
+      "title": "אלבום של שלושה חודשים",
+      "width": 320,
+      "alt": "העמוד הראשון של אלבום של שלושה חודשים עם סימן המים של KitaAlef",
+      "violations": [],
+      "manual": [
+        "color-contrast",
+        "label-content-name-mismatch"
+      ]
+    },
+    {
+      "slug": "months-repairs",
+      "keyboardZoomAndFocus": true,
+      "title": "מתקנים לוח דפוס",
+      "width": 320,
+      "alt": "העמוד הראשון של מתקנים לוח דפוס עם סימן המים של KitaAlef",
+      "violations": [],
+      "manual": [
+        "color-contrast",
+        "label-content-name-mismatch"
+      ]
+    },
+    {
+      "slug": "months-bakery",
+      "keyboardZoomAndFocus": true,
+      "title": "המאפייה יוצאת לחופשה",
+      "width": 320,
+      "alt": "העמוד הראשון של המאפייה יוצאת לחופשה עם סימן המים של KitaAlef",
+      "violations": [],
+      "manual": [
+        "color-contrast",
+        "label-content-name-mismatch"
+      ]
+    },
+    {
+      "slug": "months-weekends",
+      "keyboardZoomAndFocus": true,
+      "title": "איזה יום פותח את החודש?",
+      "width": 320,
+      "alt": "העמוד הראשון של איזה יום פותח את החודש? עם סימן המים של KitaAlef",
+      "violations": [],
+      "manual": [
+        "color-contrast",
+        "label-content-name-mismatch"
+      ]
+    },
+    {
+      "slug": "months-journal",
+      "keyboardZoomAndFocus": true,
+      "title": "עמוד לכל יום",
+      "width": 320,
+      "alt": "העמוד הראשון של עמוד לכל יום עם סימן המים של KitaAlef",
+      "violations": [],
+      "manual": [
+        "color-contrast",
+        "label-content-name-mismatch"
+      ]
+    },
+    {
+      "slug": "months-trail",
+      "keyboardZoomAndFocus": true,
+      "title": "שביל בין שתי שנים",
+      "width": 320,
+      "alt": "העמוד הראשון של שביל בין שתי שנים עם סימן המים של KitaAlef",
+      "violations": [],
+      "manual": [
+        "color-contrast",
+        "label-content-name-mismatch"
+      ]
+    },
+    {
+      "slug": "months-orchard",
+      "keyboardZoomAndFocus": true,
+      "title": "הבוסתן בשתי עונות",
+      "width": 320,
+      "alt": "העמוד הראשון של הבוסתן בשתי עונות עם סימן המים של KitaAlef",
+      "violations": [],
+      "manual": [
+        "color-contrast",
+        "label-content-name-mismatch"
+      ]
+    },
+    {
+      "slug": "months-shifts",
+      "keyboardZoomAndFocus": true,
+      "title": "תורנות בסוף החודש",
+      "width": 320,
+      "alt": "העמוד הראשון של תורנות בסוף החודש עם סימן המים של KitaAlef",
+      "violations": [],
+      "manual": [
+        "color-contrast",
+        "label-content-name-mismatch"
+      ]
+    },
+    {
+      "slug": "months-tickets",
+      "keyboardZoomAndFocus": true,
+      "title": "מנוי לספריית משחקים",
+      "width": 320,
+      "alt": "העמוד הראשון של מנוי לספריית משחקים עם סימן המים של KitaAlef",
+      "violations": [],
+      "manual": [
+        "color-contrast",
+        "label-content-name-mismatch"
+      ]
+    },
+    {
+      "slug": "months-mosaic",
+      "keyboardZoomAndFocus": true,
+      "title": "פסיפס של שנה",
+      "width": 320,
+      "alt": "העמוד הראשון של פסיפס של שנה עם סימן המים של KitaAlef",
+      "violations": [],
+      "manual": [
+        "color-contrast",
+        "label-content-name-mismatch"
+      ]
+    }
+  ],
+  "installed": {
+    "release": "2d74423a9b9a5ff7bf1d6eee1d7d738c519b9e32",
+    "manifestId": "https://kitaalef.com/",
+    "registration": {
+      "badgeCount": 0,
+      "fileHandlers": []
+    },
+    "pages": [
+      {
+        "name": "installed-pwa-navigation",
+        "url": "https://kitaalef.com/worksheets?band=%D7%92&subject=%D7%9C%D7%95%D7%97+%D7%A9%D7%A0%D7%94",
+        "width": 420,
+        "standalone": true
+      },
+      {
+        "name": "installed-pwa-worksheet",
+        "url": "https://kitaalef.com/worksheets/months-observatory",
+        "width": 420,
+        "standalone": true
+      },
+      {
+        "name": "installed-pwa-registration",
+        "url": "https://kitaalef.com/worksheets/months-observatory",
+        "width": 420,
+        "standalone": true
+      }
+    ]
+  },
+  "printChecks": [
+    {
+      "slug": "months-observatory",
+      "tasks": 4,
+      "pages": 2,
+      "qr": [
+        {
+          "page": 1,
+          "url": "https://kitaalef.com/worksheets/months-observatory"
+        },
+        {
+          "page": 2,
+          "url": "https://kitaalef.com/worksheets/months-observatory"
+        }
+      ],
+      "signedContentHash": "491466cfaefc0c1afb56b3a44cc2829a4652cc7a1b8d0e43c11ef1362910d239",
+      "previewHash": "9f0482018d98e19b8212351b5972769b410bfe96deb1ea835e9a3576ddcd8970",
+      "bodyPixelDifference": 0.964,
+      "watermarks": 2
+    },
+    {
+      "slug": "months-stamps",
+      "tasks": 4,
+      "pages": 2,
+      "qr": [
+        {
+          "page": 1,
+          "url": "https://kitaalef.com/worksheets/months-stamps"
+        },
+        {
+          "page": 2,
+          "url": "https://kitaalef.com/worksheets/months-stamps"
+        }
+      ],
+      "signedContentHash": "d6d844591bd0d9998be6fb8fb394297b88a483763ec3c5d99bd609d69ef681ea",
+      "previewHash": "31b7762658e45c1c1dd4be5bf561a8b67b89b935aa984e98779a90972ffde2f0",
+      "bodyPixelDifference": 0.906,
+      "watermarks": 2
+    },
+    {
+      "slug": "months-repairs",
+      "tasks": 4,
+      "pages": 2,
+      "qr": [
+        {
+          "page": 1,
+          "url": "https://kitaalef.com/worksheets/months-repairs"
+        },
+        {
+          "page": 2,
+          "url": "https://kitaalef.com/worksheets/months-repairs"
+        }
+      ],
+      "signedContentHash": "3af3eac669552e93e73d806d4d759c377ff91a0dcbeabaedf258def9f66978f4",
+      "previewHash": "13826f9f5aa761cf324ad6873d88976ebeee304f7155ce5546a37c12d902c7e2",
+      "bodyPixelDifference": 0.885,
+      "watermarks": 2
+    },
+    {
+      "slug": "months-bakery",
+      "tasks": 4,
+      "pages": 2,
+      "qr": [
+        {
+          "page": 1,
+          "url": "https://kitaalef.com/worksheets/months-bakery"
+        },
+        {
+          "page": 2,
+          "url": "https://kitaalef.com/worksheets/months-bakery"
+        }
+      ],
+      "signedContentHash": "e35f74f9c5c41831fcc55ea7e495cb8657d1726ea38d8c98ed5ef7019608f45d",
+      "previewHash": "6142d6855427e2de307c2fe3cb5cb24affb3cb4e220bfca13ab254d465926455",
+      "bodyPixelDifference": 0.87,
+      "watermarks": 2
+    },
+    {
+      "slug": "months-weekends",
+      "tasks": 4,
+      "pages": 2,
+      "qr": [
+        {
+          "page": 1,
+          "url": "https://kitaalef.com/worksheets/months-weekends"
+        },
+        {
+          "page": 2,
+          "url": "https://kitaalef.com/worksheets/months-weekends"
+        }
+      ],
+      "signedContentHash": "7ab4e8c4f04411a58323f58c521187772a7b77c04b882ac4091ae0ecd94d0e13",
+      "previewHash": "a2c6e55e3827171789462d5ec324ec06dbc175eb0cea2c8211f91c6fc972e6fd",
+      "bodyPixelDifference": 0.851,
+      "watermarks": 2
+    },
+    {
+      "slug": "months-journal",
+      "tasks": 4,
+      "pages": 2,
+      "qr": [
+        {
+          "page": 1,
+          "url": "https://kitaalef.com/worksheets/months-journal"
+        },
+        {
+          "page": 2,
+          "url": "https://kitaalef.com/worksheets/months-journal"
+        }
+      ],
+      "signedContentHash": "a06c4fe6ca350b6ed367a7daaf1e931dca4c1195d8848c8404f4da0b81a7ae5f",
+      "previewHash": "5ebbfb348ad77a763fb50a159a48186ca988271da206ad8a186e416a85c860d9",
+      "bodyPixelDifference": 0.857,
+      "watermarks": 2
+    },
+    {
+      "slug": "months-trail",
+      "tasks": 4,
+      "pages": 2,
+      "qr": [
+        {
+          "page": 1,
+          "url": "https://kitaalef.com/worksheets/months-trail"
+        },
+        {
+          "page": 2,
+          "url": "https://kitaalef.com/worksheets/months-trail"
+        }
+      ],
+      "signedContentHash": "ce6c75c620301e1a2ff956ffa8053e70ed06319d6a667885e1bba7e9d6565d73",
+      "previewHash": "d6c37a651a78e83f2122e8f727318654c199d0218f3b3c480ad84ad8da4e4ee6",
+      "bodyPixelDifference": 0.879,
+      "watermarks": 2
+    },
+    {
+      "slug": "months-orchard",
+      "tasks": 4,
+      "pages": 2,
+      "qr": [
+        {
+          "page": 1,
+          "url": "https://kitaalef.com/worksheets/months-orchard"
+        },
+        {
+          "page": 2,
+          "url": "https://kitaalef.com/worksheets/months-orchard"
+        }
+      ],
+      "signedContentHash": "55bdd1874cef9aa206ce690228e3472c401913dce19ceed37bad95f167492db9",
+      "previewHash": "06c30c8b7306b3e538f8878ab42174025fb31ba08c6778c0224281df4e5d5c17",
+      "bodyPixelDifference": 0.832,
+      "watermarks": 2
+    },
+    {
+      "slug": "months-shifts",
+      "tasks": 4,
+      "pages": 2,
+      "qr": [
+        {
+          "page": 1,
+          "url": "https://kitaalef.com/worksheets/months-shifts"
+        },
+        {
+          "page": 2,
+          "url": "https://kitaalef.com/worksheets/months-shifts"
+        }
+      ],
+      "signedContentHash": "81d40203278f035d36ac1b2cc073f7779e9b7c1308553e28de2b72ac525ce5c7",
+      "previewHash": "6eeb242f39c5dd4826054b5f6dea546ad2da1e38e80beee88e9016384b596c56",
+      "bodyPixelDifference": 0.887,
+      "watermarks": 2
+    },
+    {
+      "slug": "months-tickets",
+      "tasks": 4,
+      "pages": 2,
+      "qr": [
+        {
+          "page": 1,
+          "url": "https://kitaalef.com/worksheets/months-tickets"
+        },
+        {
+          "page": 2,
+          "url": "https://kitaalef.com/worksheets/months-tickets"
+        }
+      ],
+      "signedContentHash": "899c4e12b0147f5e53da72b08feb3a1bb4b8774a1fa08bc70a64c03aac821539",
+      "previewHash": "def29090a48ba70c227173e47e38ca8052d028f74471ef60b7a9166ef95e23af",
+      "bodyPixelDifference": 0.887,
+      "watermarks": 2
+    },
+    {
+      "slug": "months-mosaic",
+      "tasks": 4,
+      "pages": 2,
+      "qr": [
+        {
+          "page": 1,
+          "url": "https://kitaalef.com/worksheets/months-mosaic"
+        },
+        {
+          "page": 2,
+          "url": "https://kitaalef.com/worksheets/months-mosaic"
+        }
+      ],
+      "signedContentHash": "45baa6911515a4adf0d1e716a3a5e07f60b7cf0cb392a33c81bd6fc6053bdf14",
+      "previewHash": "174a7d2d57d394502984ba033df8d1bb8af75fd7dde25b48863cd3780c78fdd9",
+      "bodyPixelDifference": 0.994,
+      "watermarks": 2
+    }
+  ],
+  "protectedOriginals": {
+    "guest": 401,
+    "otherAccount": 403,
+    "authorized": 200,
+    "documents": 71
+  },
+  "priorReconciled": {
+    "release": "1dd49246f496ac0f179c978eef4a2c15be0721ce",
+    "catalogAndSitemap": 60,
+    "priorBatches": {
+      "grade-six-volume-pending": [
+        "layered-cube-exhibit",
+        "picnic-drink-station",
+        "missing-box-height",
+        "aquarium-fill-line",
+        "stairs-of-unit-blocks",
+        "orchard-crate-packing",
+        "kiln-clay-cutting",
+        "garden-drip-test",
+        "packing-same-volume",
+        "rain-barrel-transfer"
+      ],
+      "grade-nine-probability-pending": [
+        "studio-light-pairs",
+        "library-display-draw",
+        "rover-distance-draw",
+        "garden-seed-trays",
+        "paired-spinner-sums",
+        "relay-order-lottery",
+        "museum-audio-choices",
+        "tile-bag-protocol",
+        "fairness-of-two-wheels",
+        "weather-station-simulation"
+      ],
+      "grade-five-map-grid-pending": [
+        "grid-harbour-beacons",
+        "grid-orchard-fence",
+        "grid-lake-fold",
+        "grid-park-inset",
+        "grid-river-crossing",
+        "grid-picnic-plots",
+        "grid-bike-meeting",
+        "grid-festival-shift",
+        "grid-trail-scale",
+        "grid-market-detour"
+      ],
+      "grade-five-timetables-pending": [
+        "time-museum-buses",
+        "time-theatre-reset",
+        "time-oven-batches",
+        "time-relay-clock",
+        "time-studio-overlap",
+        "time-water-turns",
+        "time-library-desk",
+        "time-ferry-connection",
+        "time-mobile-library",
+        "time-clock-repair"
+      ],
+      "grade-six-data-mean-pending": [
+        "mean-reading-club",
+        "mean-seed-trays",
+        "mean-missing-walk",
+        "mean-relay-jumps",
+        "mean-scale-check",
+        "mean-archive-boxes",
+        "mean-choir-groups",
+        "mean-weather-log",
+        "mean-parcel-edit",
+        "mean-courtyard"
+      ],
+      "grade-two-calendar-pending": [
+        "calendar-library",
+        "calendar-art",
+        "calendar-bridges",
+        "calendar-garden",
+        "calendar-post",
+        "calendar-clubs",
+        "calendar-parcels",
+        "calendar-camp",
+        "calendar-bus",
+        "calendar-theatre"
+      ]
+    },
+    "printChecks": [
+      {
+        "slug": "layered-cube-exhibit",
+        "tasks": 4,
+        "pages": 2,
+        "qr": [
+          {
+            "page": 1,
+            "url": "https://kitaalef.com/worksheets/layered-cube-exhibit"
+          },
+          {
+            "page": 2,
+            "url": "https://kitaalef.com/worksheets/layered-cube-exhibit"
+          }
+        ],
+        "signedContentHash": "25aa99f8d9539a858452b6b9e9b156aa3b0bf6be75ecb00d04e3419396071cf3",
+        "previewHash": "472b34b91b96e5ec42d38ac22c29258d792b91317b5d4340c6ef7a07716836db",
+        "bodyPixelDifference": 0.885,
+        "watermarks": 2
+      },
+      {
+        "slug": "picnic-drink-station",
+        "tasks": 4,
+        "pages": 2,
+        "qr": [
+          {
+            "page": 1,
+            "url": "https://kitaalef.com/worksheets/picnic-drink-station"
+          },
+          {
+            "page": 2,
+            "url": "https://kitaalef.com/worksheets/picnic-drink-station"
+          }
+        ],
+        "signedContentHash": "b2c52a87f4236c6b7d9a1999d1a1a32947b91680ab66cb9af2ae1eda5b03bb44",
+        "previewHash": "aac17b526032822d0e923877ff75f1c704c37c27e2530f6ea8a5b5d17c4d8faf",
+        "bodyPixelDifference": 0.971,
+        "watermarks": 2
+      },
+      {
+        "slug": "missing-box-height",
+        "tasks": 4,
+        "pages": 2,
+        "qr": [
+          {
+            "page": 1,
+            "url": "https://kitaalef.com/worksheets/missing-box-height"
+          },
+          {
+            "page": 2,
+            "url": "https://kitaalef.com/worksheets/missing-box-height"
+          }
+        ],
+        "signedContentHash": "f3656d7659be7b9edef8af440563008de288bb8e992c1888963106dd97bc22cf",
+        "previewHash": "e6cdee5545cfe5ff390a701f8272f97018122ac76aa89bdf84f3b8c72ec931c5",
+        "bodyPixelDifference": 0.968,
+        "watermarks": 2
+      },
+      {
+        "slug": "aquarium-fill-line",
+        "tasks": 4,
+        "pages": 2,
+        "qr": [
+          {
+            "page": 1,
+            "url": "https://kitaalef.com/worksheets/aquarium-fill-line"
+          },
+          {
+            "page": 2,
+            "url": "https://kitaalef.com/worksheets/aquarium-fill-line"
+          }
+        ],
+        "signedContentHash": "0ac6e83de82c0331c882d286e1dc09491d227b8d5096e8e7deece2821356c86b",
+        "previewHash": "e4e876f7698a2969a7bbfe0acdb28177e35795e7f7d5af516075d091a163aa44",
+        "bodyPixelDifference": 1.067,
+        "watermarks": 2
+      },
+      {
+        "slug": "stairs-of-unit-blocks",
+        "tasks": 4,
+        "pages": 2,
+        "qr": [
+          {
+            "page": 1,
+            "url": "https://kitaalef.com/worksheets/stairs-of-unit-blocks"
+          },
+          {
+            "page": 2,
+            "url": "https://kitaalef.com/worksheets/stairs-of-unit-blocks"
+          }
+        ],
+        "signedContentHash": "acdd71c11f2afc8ac359efcea55e75c130246f9345dcd6f6d2eb7eae526393d6",
+        "previewHash": "4fa861c9efed705bcdcc8ab944afb37ef0622d2477d2ae8628c2c3e8a0d63e05",
+        "bodyPixelDifference": 0.933,
+        "watermarks": 2
+      },
+      {
+        "slug": "orchard-crate-packing",
+        "tasks": 4,
+        "pages": 2,
+        "qr": [
+          {
+            "page": 1,
+            "url": "https://kitaalef.com/worksheets/orchard-crate-packing"
+          },
+          {
+            "page": 2,
+            "url": "https://kitaalef.com/worksheets/orchard-crate-packing"
+          }
+        ],
+        "signedContentHash": "c82e25078a0dfed059a63ccfe56a572c9e823065a74b873b2a461efa695db3e9",
+        "previewHash": "5c53c1f56f11b947aa6e9d901353852e20d9f1680aa59d6141724ca11c901ec7",
+        "bodyPixelDifference": 1.084,
+        "watermarks": 2
+      },
+      {
+        "slug": "kiln-clay-cutting",
+        "tasks": 4,
+        "pages": 2,
+        "qr": [
+          {
+            "page": 1,
+            "url": "https://kitaalef.com/worksheets/kiln-clay-cutting"
+          },
+          {
+            "page": 2,
+            "url": "https://kitaalef.com/worksheets/kiln-clay-cutting"
+          }
+        ],
+        "signedContentHash": "8d36ebdca10cfc2112da31ad6d4d351f2aa1ab1bdd04e18d0d6690b45c1d4045",
+        "previewHash": "69f791e60d058006c87ae18bf83491f6d0815c15e6f7947d71c941b8e68f30cf",
+        "bodyPixelDifference": 0.981,
+        "watermarks": 2
+      },
+      {
+        "slug": "garden-drip-test",
+        "tasks": 4,
+        "pages": 2,
+        "qr": [
+          {
+            "page": 1,
+            "url": "https://kitaalef.com/worksheets/garden-drip-test"
+          },
+          {
+            "page": 2,
+            "url": "https://kitaalef.com/worksheets/garden-drip-test"
+          }
+        ],
+        "signedContentHash": "ac35724ff2c80df3d73e65009d0e8babd604eb27f9e493469cd215059420c674",
+        "previewHash": "83aa053a3abf38d73af5cb1388f1a550428edad89f12bcf702ea1e1ab5283d64",
+        "bodyPixelDifference": 0.963,
+        "watermarks": 2
+      },
+      {
+        "slug": "packing-same-volume",
+        "tasks": 4,
+        "pages": 2,
+        "qr": [
+          {
+            "page": 1,
+            "url": "https://kitaalef.com/worksheets/packing-same-volume"
+          },
+          {
+            "page": 2,
+            "url": "https://kitaalef.com/worksheets/packing-same-volume"
+          }
+        ],
+        "signedContentHash": "46781b9eab976c3afc483ab1ce0fe53ff73fc202100725d9a8894b586f34acfc",
+        "previewHash": "ee248d15578e17872d6d9607184fd7bea3332a65e8f826769db32d2e7c468929",
+        "bodyPixelDifference": 0.933,
+        "watermarks": 2
+      },
+      {
+        "slug": "rain-barrel-transfer",
+        "tasks": 4,
+        "pages": 2,
+        "qr": [
+          {
+            "page": 1,
+            "url": "https://kitaalef.com/worksheets/rain-barrel-transfer"
+          },
+          {
+            "page": 2,
+            "url": "https://kitaalef.com/worksheets/rain-barrel-transfer"
+          }
+        ],
+        "signedContentHash": "b96e2a6f51d331e51f33c62554f0d0c64e42fb11c375688c4d72a2272bab4829",
+        "previewHash": "b727523a53b5998ed3c1a94604db55080f47bbc1c7800c9b08735438ccfc3347",
+        "bodyPixelDifference": 1.182,
+        "watermarks": 2
+      },
+      {
+        "slug": "studio-light-pairs",
+        "tasks": 4,
+        "pages": 2,
+        "qr": [
+          {
+            "page": 1,
+            "url": "https://kitaalef.com/worksheets/studio-light-pairs"
+          },
+          {
+            "page": 2,
+            "url": "https://kitaalef.com/worksheets/studio-light-pairs"
+          }
+        ],
+        "signedContentHash": "080423f555f6111698666b0bcf6f81d35bb22fa1ccd5d2115ec18e5e95c7bc69",
+        "previewHash": "9afb94619e20d6ebe39962099f26c6004e5223f52c53c6e54846882c19587410",
+        "bodyPixelDifference": 0.908,
+        "watermarks": 2
+      },
+      {
+        "slug": "library-display-draw",
+        "tasks": 4,
+        "pages": 2,
+        "qr": [
+          {
+            "page": 1,
+            "url": "https://kitaalef.com/worksheets/library-display-draw"
+          },
+          {
+            "page": 2,
+            "url": "https://kitaalef.com/worksheets/library-display-draw"
+          }
+        ],
+        "signedContentHash": "1fb266af0f433253a8dfddd785afecea98c52b9e417d80068abea5c71296d797",
+        "previewHash": "c7a55855fecb0987c6ede6cdc65a98ef6b2b93dc4cb275e5128ce3ff06e9a05a",
+        "bodyPixelDifference": 0.962,
+        "watermarks": 2
+      },
+      {
+        "slug": "rover-distance-draw",
+        "tasks": 4,
+        "pages": 2,
+        "qr": [
+          {
+            "page": 1,
+            "url": "https://kitaalef.com/worksheets/rover-distance-draw"
+          },
+          {
+            "page": 2,
+            "url": "https://kitaalef.com/worksheets/rover-distance-draw"
+          }
+        ],
+        "signedContentHash": "27c8105b82c0051148063132fee021e3e492ef2425b27dd998ca3b2dcc8df416",
+        "previewHash": "4d7a1039d6ea667f6bbf39ad56ee36026aec0f01f451c78676ca55c96637de71",
+        "bodyPixelDifference": 0.994,
+        "watermarks": 2
+      },
+      {
+        "slug": "garden-seed-trays",
+        "tasks": 4,
+        "pages": 2,
+        "qr": [
+          {
+            "page": 1,
+            "url": "https://kitaalef.com/worksheets/garden-seed-trays"
+          },
+          {
+            "page": 2,
+            "url": "https://kitaalef.com/worksheets/garden-seed-trays"
+          }
+        ],
+        "signedContentHash": "549fdfb7ccb2c549177c396ba5e11f4c4595be8305cb584c5d3c7492238d4b06",
+        "previewHash": "2063caf8cc9ddb06f52815023e10c25c31d29b41a40abf32a6e677373acfe711",
+        "bodyPixelDifference": 0.935,
+        "watermarks": 2
+      },
+      {
+        "slug": "paired-spinner-sums",
+        "tasks": 4,
+        "pages": 2,
+        "qr": [
+          {
+            "page": 1,
+            "url": "https://kitaalef.com/worksheets/paired-spinner-sums"
+          },
+          {
+            "page": 2,
+            "url": "https://kitaalef.com/worksheets/paired-spinner-sums"
+          }
+        ],
+        "signedContentHash": "295a8b4da123a047faca51bb9768b59e38046979b538ca3cf8afb78c68440ab8",
+        "previewHash": "16ebc823620fb930ce954b7375e9a6c9e57af47d131f82655cf3378962b18551",
+        "bodyPixelDifference": 0.955,
+        "watermarks": 2
+      },
+      {
+        "slug": "relay-order-lottery",
+        "tasks": 4,
+        "pages": 2,
+        "qr": [
+          {
+            "page": 1,
+            "url": "https://kitaalef.com/worksheets/relay-order-lottery"
+          },
+          {
+            "page": 2,
+            "url": "https://kitaalef.com/worksheets/relay-order-lottery"
+          }
+        ],
+        "signedContentHash": "5da5cb9a3a452525371b42603a8e7f8a8c934567c697b077de40fdcca62a137b",
+        "previewHash": "8f84d726758da951896e1f83c96aa1be6923166bac90dd5153cf335341d164de",
+        "bodyPixelDifference": 0.932,
+        "watermarks": 2
+      },
+      {
+        "slug": "museum-audio-choices",
+        "tasks": 4,
+        "pages": 2,
+        "qr": [
+          {
+            "page": 1,
+            "url": "https://kitaalef.com/worksheets/museum-audio-choices"
+          },
+          {
+            "page": 2,
+            "url": "https://kitaalef.com/worksheets/museum-audio-choices"
+          }
+        ],
+        "signedContentHash": "4be85211bfb74a176a3787a3689b51646d30de4e5da16e0337496efec85b0965",
+        "previewHash": "3bb1622ad54f166f425f58547a82129b5ed259522c006bafa9147bd4248ce1e9",
+        "bodyPixelDifference": 1.006,
+        "watermarks": 2
+      },
+      {
+        "slug": "tile-bag-protocol",
+        "tasks": 4,
+        "pages": 2,
+        "qr": [
+          {
+            "page": 1,
+            "url": "https://kitaalef.com/worksheets/tile-bag-protocol"
+          },
+          {
+            "page": 2,
+            "url": "https://kitaalef.com/worksheets/tile-bag-protocol"
+          }
+        ],
+        "signedContentHash": "7863f81a03a720cc0a5e0444a214374d1dd6cc8122a5b884c4f55b4e8496896f",
+        "previewHash": "0f418a1336e836ea8afd4592cf264989fdb2efe3937929ebe17a5d034373c5bc",
+        "bodyPixelDifference": 1.004,
+        "watermarks": 2
+      },
+      {
+        "slug": "fairness-of-two-wheels",
+        "tasks": 4,
+        "pages": 2,
+        "qr": [
+          {
+            "page": 1,
+            "url": "https://kitaalef.com/worksheets/fairness-of-two-wheels"
+          },
+          {
+            "page": 2,
+            "url": "https://kitaalef.com/worksheets/fairness-of-two-wheels"
+          }
+        ],
+        "signedContentHash": "bed576da67664769b1bbc947b2aceff64bc696a85250d67cfdb5126437efa850",
+        "previewHash": "f760be954bdf45bac6fba3021094350e3caa30fd8ace571af644d6ceac3eb57d",
+        "bodyPixelDifference": 0.997,
+        "watermarks": 2
+      },
+      {
+        "slug": "weather-station-simulation",
+        "tasks": 4,
+        "pages": 2,
+        "qr": [
+          {
+            "page": 1,
+            "url": "https://kitaalef.com/worksheets/weather-station-simulation"
+          },
+          {
+            "page": 2,
+            "url": "https://kitaalef.com/worksheets/weather-station-simulation"
+          }
+        ],
+        "signedContentHash": "f54a2e1312425c5912c0e84327ac7b5256ea87701e7ccf3d5c3d0eb67006cb69",
+        "previewHash": "2a12b6a4d260918d39c8daca04b2542ff9ee6181de1bc64ea0a38977ae0046bc",
+        "bodyPixelDifference": 1.078,
+        "watermarks": 2
+      },
+      {
+        "slug": "grid-harbour-beacons",
+        "tasks": 4,
+        "pages": 2,
+        "qr": [
+          {
+            "page": 1,
+            "url": "https://kitaalef.com/worksheets/grid-harbour-beacons"
+          },
+          {
+            "page": 2,
+            "url": "https://kitaalef.com/worksheets/grid-harbour-beacons"
+          }
+        ],
+        "signedContentHash": "a1b2fabeed9e24d9a6b67d5add6864c345ccd1be64469f7eea1327376b9447fe",
+        "previewHash": "fac00640a2218bdbb7e9d0ff0207cd8dace9565e9c4a2e1d9a791433a828858e",
+        "bodyPixelDifference": 1.172,
+        "watermarks": 2
+      },
+      {
+        "slug": "grid-orchard-fence",
+        "tasks": 4,
+        "pages": 2,
+        "qr": [
+          {
+            "page": 1,
+            "url": "https://kitaalef.com/worksheets/grid-orchard-fence"
+          },
+          {
+            "page": 2,
+            "url": "https://kitaalef.com/worksheets/grid-orchard-fence"
+          }
+        ],
+        "signedContentHash": "f59ab1f1e6cbfd81a6a73bc13e5069898cbb67a570fb46d61cf24cfb584e687d",
+        "previewHash": "ad3df4811a21c017c59e7fe94077dd208b241cf78253af3b3909a1eb2575a5d2",
+        "bodyPixelDifference": 1.071,
+        "watermarks": 2
+      },
+      {
+        "slug": "grid-lake-fold",
+        "tasks": 4,
+        "pages": 2,
+        "qr": [
+          {
+            "page": 1,
+            "url": "https://kitaalef.com/worksheets/grid-lake-fold"
+          },
+          {
+            "page": 2,
+            "url": "https://kitaalef.com/worksheets/grid-lake-fold"
+          }
+        ],
+        "signedContentHash": "eeb9ef8f8ed1f9694aa50fde2179e793075766e0eff86ef85a39548cc2ad9bdd",
+        "previewHash": "bec64b4065aa029cb1d4c43f376f97171d9fc080dadf1a67828368ed6b944139",
+        "bodyPixelDifference": 1.108,
+        "watermarks": 2
+      },
+      {
+        "slug": "grid-park-inset",
+        "tasks": 4,
+        "pages": 2,
+        "qr": [
+          {
+            "page": 1,
+            "url": "https://kitaalef.com/worksheets/grid-park-inset"
+          },
+          {
+            "page": 2,
+            "url": "https://kitaalef.com/worksheets/grid-park-inset"
+          }
+        ],
+        "signedContentHash": "599ba7db3798aadfd476f7589d2efd792a28eafe47fb39cb050f8f79cc1a733c",
+        "previewHash": "61cabd998bee4d0354c83364c8494bd796b3b615218fe4d671aebc4c54a8805f",
+        "bodyPixelDifference": 1.107,
+        "watermarks": 2
+      },
+      {
+        "slug": "grid-river-crossing",
+        "tasks": 4,
+        "pages": 2,
+        "qr": [
+          {
+            "page": 1,
+            "url": "https://kitaalef.com/worksheets/grid-river-crossing"
+          },
+          {
+            "page": 2,
+            "url": "https://kitaalef.com/worksheets/grid-river-crossing"
+          }
+        ],
+        "signedContentHash": "2765af78cb85698fb9b63e7939573c00513b3129606384b54384d33baba64af7",
+        "previewHash": "06d6a5639a7fc989db25f8e01752717943ca5a3203f6c8c8bc7ac2c9c534b96a",
+        "bodyPixelDifference": 1.184,
+        "watermarks": 2
+      },
+      {
+        "slug": "grid-picnic-plots",
+        "tasks": 4,
+        "pages": 2,
+        "qr": [
+          {
+            "page": 1,
+            "url": "https://kitaalef.com/worksheets/grid-picnic-plots"
+          },
+          {
+            "page": 2,
+            "url": "https://kitaalef.com/worksheets/grid-picnic-plots"
+          }
+        ],
+        "signedContentHash": "7540916456f9c95726941565cdb996d19fd7e6875a0d113e5bf1b87cad8f3319",
+        "previewHash": "862ce631520a678eb44f98b2358ec25e0fb1328402fe090ff448f179703b3bc6",
+        "bodyPixelDifference": 1.157,
+        "watermarks": 2
+      },
+      {
+        "slug": "grid-bike-meeting",
+        "tasks": 4,
+        "pages": 2,
+        "qr": [
+          {
+            "page": 1,
+            "url": "https://kitaalef.com/worksheets/grid-bike-meeting"
+          },
+          {
+            "page": 2,
+            "url": "https://kitaalef.com/worksheets/grid-bike-meeting"
+          }
+        ],
+        "signedContentHash": "11f8c02c7d4443820d19d80e9976b3bc8d0fa2aaa7fed2bea0a13d23407ce4c1",
+        "previewHash": "3b53ae9427ea8c9dc210b10b4d128b86b1bfccaf0c539a855371c8927b5d98ff",
+        "bodyPixelDifference": 1.075,
+        "watermarks": 2
+      },
+      {
+        "slug": "grid-festival-shift",
+        "tasks": 4,
+        "pages": 2,
+        "qr": [
+          {
+            "page": 1,
+            "url": "https://kitaalef.com/worksheets/grid-festival-shift"
+          },
+          {
+            "page": 2,
+            "url": "https://kitaalef.com/worksheets/grid-festival-shift"
+          }
+        ],
+        "signedContentHash": "a5143e4bc4c7a3e4c9cca3ee313069cc283a7c62e52949bb338749940f6fe33a",
+        "previewHash": "97181c03ffb414bc1baff5f8b04f55757b8e58db4f6d60dfdff2250800faf4df",
+        "bodyPixelDifference": 1.236,
+        "watermarks": 2
+      },
+      {
+        "slug": "grid-trail-scale",
+        "tasks": 4,
+        "pages": 2,
+        "qr": [
+          {
+            "page": 1,
+            "url": "https://kitaalef.com/worksheets/grid-trail-scale"
+          },
+          {
+            "page": 2,
+            "url": "https://kitaalef.com/worksheets/grid-trail-scale"
+          }
+        ],
+        "signedContentHash": "0532ce0d05522e4c0047d3c5dc384d69e62f2bb0e2d8339719f3a5afb5354bda",
+        "previewHash": "fb724c7438aa65838cf57ceea8e561348ddd6bceb82c8e64bcc76cdf6259e08a",
+        "bodyPixelDifference": 1.187,
+        "watermarks": 2
+      },
+      {
+        "slug": "grid-market-detour",
+        "tasks": 4,
+        "pages": 2,
+        "qr": [
+          {
+            "page": 1,
+            "url": "https://kitaalef.com/worksheets/grid-market-detour"
+          },
+          {
+            "page": 2,
+            "url": "https://kitaalef.com/worksheets/grid-market-detour"
+          }
+        ],
+        "signedContentHash": "11737f6d8d079957b9dbfbf66c7eac5185fb6e796dec26d7f3cc86c64dab7e5c",
+        "previewHash": "7251389d5fce803def774a7d6d088a0106ea28283830371047f5381e9b49f732",
+        "bodyPixelDifference": 1.287,
+        "watermarks": 2
+      },
+      {
+        "slug": "time-museum-buses",
+        "tasks": 4,
+        "pages": 2,
+        "qr": [
+          {
+            "page": 1,
+            "url": "https://kitaalef.com/worksheets/time-museum-buses"
+          },
+          {
+            "page": 2,
+            "url": "https://kitaalef.com/worksheets/time-museum-buses"
+          }
+        ],
+        "signedContentHash": "9abc1b9ee209d9cba283e8df7194e4e68ac04fd4ad121f4f3127cbeb482a6d5f",
+        "previewHash": "3c57f224482799a29ba817c48941a88f33d16dc97fca7279c11f721fbaca45fd",
+        "bodyPixelDifference": 0.927,
+        "watermarks": 2
+      },
+      {
+        "slug": "time-theatre-reset",
+        "tasks": 4,
+        "pages": 2,
+        "qr": [
+          {
+            "page": 1,
+            "url": "https://kitaalef.com/worksheets/time-theatre-reset"
+          },
+          {
+            "page": 2,
+            "url": "https://kitaalef.com/worksheets/time-theatre-reset"
+          }
+        ],
+        "signedContentHash": "b27b56e3c5a7a6e1da4753ad7aa523141d2d7ea82ef657ccf03f19b56b37ab7b",
+        "previewHash": "25c0b6549a8f2c7529b74431de278ab517bb3552fbcd78680900ade80781db8c",
+        "bodyPixelDifference": 0.902,
+        "watermarks": 2
+      },
+      {
+        "slug": "time-oven-batches",
+        "tasks": 4,
+        "pages": 2,
+        "qr": [
+          {
+            "page": 1,
+            "url": "https://kitaalef.com/worksheets/time-oven-batches"
+          },
+          {
+            "page": 2,
+            "url": "https://kitaalef.com/worksheets/time-oven-batches"
+          }
+        ],
+        "signedContentHash": "6574760429deb43a59dccf9d488141ad2427b03b7239cb13ba508e0d183decf6",
+        "previewHash": "c9f9b6af160a8ea44a4c76cf4dea82bcf24e4013aa0313933d4043b4dc4cb6a8",
+        "bodyPixelDifference": 0.93,
+        "watermarks": 2
+      },
+      {
+        "slug": "time-relay-clock",
+        "tasks": 4,
+        "pages": 2,
+        "qr": [
+          {
+            "page": 1,
+            "url": "https://kitaalef.com/worksheets/time-relay-clock"
+          },
+          {
+            "page": 2,
+            "url": "https://kitaalef.com/worksheets/time-relay-clock"
+          }
+        ],
+        "signedContentHash": "a5878efb86afc7729e14d0e4bd7fdebdf84c566593fd633f5d8f2445ea480fba",
+        "previewHash": "f6c41d64b7672ba2a982f6868675aaa91b70a9041a926248107d82ddadc9b9ca",
+        "bodyPixelDifference": 0.938,
+        "watermarks": 2
+      },
+      {
+        "slug": "time-studio-overlap",
+        "tasks": 4,
+        "pages": 2,
+        "qr": [
+          {
+            "page": 1,
+            "url": "https://kitaalef.com/worksheets/time-studio-overlap"
+          },
+          {
+            "page": 2,
+            "url": "https://kitaalef.com/worksheets/time-studio-overlap"
+          }
+        ],
+        "signedContentHash": "2fcd4e804e53951e49ccdb664bb6cce0777aa7fa162ae0f8f6af1f85298d2496",
+        "previewHash": "032b57510679099cf10fa7d235a7479b8c1396265b6cf44cac0b73a994757e07",
+        "bodyPixelDifference": 0.963,
+        "watermarks": 2
+      },
+      {
+        "slug": "time-water-turns",
+        "tasks": 4,
+        "pages": 2,
+        "qr": [
+          {
+            "page": 1,
+            "url": "https://kitaalef.com/worksheets/time-water-turns"
+          },
+          {
+            "page": 2,
+            "url": "https://kitaalef.com/worksheets/time-water-turns"
+          }
+        ],
+        "signedContentHash": "9cbf8828cadb08041ee05c06bfccc88712134fc2d32868a4ee0ae670de17de57",
+        "previewHash": "f67d0c2be69772f9ef8f0bc8f7e27ead2dfe18eda118701fb61eed892bf660c9",
+        "bodyPixelDifference": 1.019,
+        "watermarks": 2
+      },
+      {
+        "slug": "time-library-desk",
+        "tasks": 4,
+        "pages": 2,
+        "qr": [
+          {
+            "page": 1,
+            "url": "https://kitaalef.com/worksheets/time-library-desk"
+          },
+          {
+            "page": 2,
+            "url": "https://kitaalef.com/worksheets/time-library-desk"
+          }
+        ],
+        "signedContentHash": "1c5a8a820bf1654db4d946a5fec490eb09aca03cf19031caad1ec401ace19fab",
+        "previewHash": "1337de5116ef00b68dd5e7b200f3ed3cb7fbfd3a08c30f524a5c7dafaeba98db",
+        "bodyPixelDifference": 0.934,
+        "watermarks": 2
+      },
+      {
+        "slug": "time-ferry-connection",
+        "tasks": 4,
+        "pages": 2,
+        "qr": [
+          {
+            "page": 1,
+            "url": "https://kitaalef.com/worksheets/time-ferry-connection"
+          },
+          {
+            "page": 2,
+            "url": "https://kitaalef.com/worksheets/time-ferry-connection"
+          }
+        ],
+        "signedContentHash": "9c1414d64cda787d353fee60f8c39d405764fe737404338296197b26fc8e5ba3",
+        "previewHash": "c6c8492b49ad0b577c0bae15b66e41ce1b49d409168633413875bcd13b2cbc8e",
+        "bodyPixelDifference": 1.001,
+        "watermarks": 2
+      },
+      {
+        "slug": "time-mobile-library",
+        "tasks": 4,
+        "pages": 2,
+        "qr": [
+          {
+            "page": 1,
+            "url": "https://kitaalef.com/worksheets/time-mobile-library"
+          },
+          {
+            "page": 2,
+            "url": "https://kitaalef.com/worksheets/time-mobile-library"
+          }
+        ],
+        "signedContentHash": "8e0ad71dcb8914a9a8b72b4a8f8a9646c5363823b1543dd5d74f7d7ca89ebceb",
+        "previewHash": "e261f7272550cfb2f806190973a827f6edf29199a814b384fcc6d6ee0d8b0a83",
+        "bodyPixelDifference": 1.022,
+        "watermarks": 2
+      },
+      {
+        "slug": "time-clock-repair",
+        "tasks": 4,
+        "pages": 2,
+        "qr": [
+          {
+            "page": 1,
+            "url": "https://kitaalef.com/worksheets/time-clock-repair"
+          },
+          {
+            "page": 2,
+            "url": "https://kitaalef.com/worksheets/time-clock-repair"
+          }
+        ],
+        "signedContentHash": "1b0d5d57ccedf73a4b2e2bf47bb884b76e0147f2d3301657cd217d61319f1e2c",
+        "previewHash": "a81c068f49c7e16868643b9531fc24c0ecdba246f959aa2fdf5a14abc4742c79",
+        "bodyPixelDifference": 1.018,
+        "watermarks": 2
+      },
+      {
+        "slug": "mean-reading-club",
+        "tasks": 4,
+        "pages": 2,
+        "qr": [
+          {
+            "page": 1,
+            "url": "https://kitaalef.com/worksheets/mean-reading-club"
+          },
+          {
+            "page": 2,
+            "url": "https://kitaalef.com/worksheets/mean-reading-club"
+          }
+        ],
+        "signedContentHash": "0c4495206c3c3a22caacfe11ddc1d0cd16d27ae7a2ab14ead341385e9e37a190",
+        "previewHash": "c1d09b89bc3c3e592bb845ef717e0456ac4bf7e433eb66011fe44cc3cad17b22",
+        "bodyPixelDifference": 0.969,
+        "watermarks": 2
+      },
+      {
+        "slug": "mean-seed-trays",
+        "tasks": 4,
+        "pages": 2,
+        "qr": [
+          {
+            "page": 1,
+            "url": "https://kitaalef.com/worksheets/mean-seed-trays"
+          },
+          {
+            "page": 2,
+            "url": "https://kitaalef.com/worksheets/mean-seed-trays"
+          }
+        ],
+        "signedContentHash": "1d45c84061b5ec8b9c34dad4ee1ff98600f2a13bc91e926e42e5e1f4a373cff6",
+        "previewHash": "de7b158424784bf19c5ad014611797d732569523756ef586278168ec4ed536f2",
+        "bodyPixelDifference": 1.031,
+        "watermarks": 2
+      },
+      {
+        "slug": "mean-missing-walk",
+        "tasks": 4,
+        "pages": 2,
+        "qr": [
+          {
+            "page": 1,
+            "url": "https://kitaalef.com/worksheets/mean-missing-walk"
+          },
+          {
+            "page": 2,
+            "url": "https://kitaalef.com/worksheets/mean-missing-walk"
+          }
+        ],
+        "signedContentHash": "de98d1183ac282b84c9440a7de91ca1f1fc09dc5962bcad091b5aff4507fa942",
+        "previewHash": "745c0721fe64a7a261872ce0e500fb018363624f16f2e580725c337858897214",
+        "bodyPixelDifference": 0.924,
+        "watermarks": 2
+      },
+      {
+        "slug": "mean-relay-jumps",
+        "tasks": 4,
+        "pages": 2,
+        "qr": [
+          {
+            "page": 1,
+            "url": "https://kitaalef.com/worksheets/mean-relay-jumps"
+          },
+          {
+            "page": 2,
+            "url": "https://kitaalef.com/worksheets/mean-relay-jumps"
+          }
+        ],
+        "signedContentHash": "8888ad8c27c28e7d0477710b4a0d36d08284ba4676a03f81128a4d62bcbb0c57",
+        "previewHash": "563350a86766a2812925f8a244c370f4fc44a672ed5f4805ff99444f9b1f577f",
+        "bodyPixelDifference": 1.032,
+        "watermarks": 2
+      },
+      {
+        "slug": "mean-scale-check",
+        "tasks": 4,
+        "pages": 2,
+        "qr": [
+          {
+            "page": 1,
+            "url": "https://kitaalef.com/worksheets/mean-scale-check"
+          },
+          {
+            "page": 2,
+            "url": "https://kitaalef.com/worksheets/mean-scale-check"
+          }
+        ],
+        "signedContentHash": "d1a3926858a2dc59b6c4fa1f02deadc0cc63362eab7e1b8f598c63c6929d5fd4",
+        "previewHash": "d139762d4d09a13532b8d6ea29df5b963d88e48615a82e83b41fdd1d3ad3d786",
+        "bodyPixelDifference": 0.951,
+        "watermarks": 2
+      },
+      {
+        "slug": "mean-archive-boxes",
+        "tasks": 4,
+        "pages": 2,
+        "qr": [
+          {
+            "page": 1,
+            "url": "https://kitaalef.com/worksheets/mean-archive-boxes"
+          },
+          {
+            "page": 2,
+            "url": "https://kitaalef.com/worksheets/mean-archive-boxes"
+          }
+        ],
+        "signedContentHash": "c9bf0757e52139302d160adc87a0c2ce2a960eab6d44311705db11a144cab0d5",
+        "previewHash": "18f60ffdfe6b363a06674605fdceb233f90cd8ba088855d038455b3558cd6f72",
+        "bodyPixelDifference": 0.915,
+        "watermarks": 2
+      },
+      {
+        "slug": "mean-choir-groups",
+        "tasks": 4,
+        "pages": 2,
+        "qr": [
+          {
+            "page": 1,
+            "url": "https://kitaalef.com/worksheets/mean-choir-groups"
+          },
+          {
+            "page": 2,
+            "url": "https://kitaalef.com/worksheets/mean-choir-groups"
+          }
+        ],
+        "signedContentHash": "b19a19878ce8b7c726b51641834bcd0587133d2b4cd9ef45d61a1c94ad937c60",
+        "previewHash": "2100d1f480c615bd4b861bc2f95824ca6dfa0eefe7792c87e7f2b179a8075262",
+        "bodyPixelDifference": 0.964,
+        "watermarks": 2
+      },
+      {
+        "slug": "mean-weather-log",
+        "tasks": 4,
+        "pages": 2,
+        "qr": [
+          {
+            "page": 1,
+            "url": "https://kitaalef.com/worksheets/mean-weather-log"
+          },
+          {
+            "page": 2,
+            "url": "https://kitaalef.com/worksheets/mean-weather-log"
+          }
+        ],
+        "signedContentHash": "2e0b4890b5485a7133897030042d8b19a629fcb84ee9fe95b241370b953b5a33",
+        "previewHash": "330ad7f4dc1abf06649888238efcbfa7d66b73aba72b8bfcf5907add28b6f51e",
+        "bodyPixelDifference": 0.998,
+        "watermarks": 2
+      },
+      {
+        "slug": "mean-parcel-edit",
+        "tasks": 4,
+        "pages": 2,
+        "qr": [
+          {
+            "page": 1,
+            "url": "https://kitaalef.com/worksheets/mean-parcel-edit"
+          },
+          {
+            "page": 2,
+            "url": "https://kitaalef.com/worksheets/mean-parcel-edit"
+          }
+        ],
+        "signedContentHash": "6a20e47615ce7263ebe503c4bda6a8fb983d2771d45c9e6927a921648f055431",
+        "previewHash": "8c8b3026e198c31820d04b0548ad56ce1890b65ec390e0f19b670cf218d7d5c8",
+        "bodyPixelDifference": 1.169,
+        "watermarks": 2
+      },
+      {
+        "slug": "mean-courtyard",
+        "tasks": 4,
+        "pages": 2,
+        "qr": [
+          {
+            "page": 1,
+            "url": "https://kitaalef.com/worksheets/mean-courtyard"
+          },
+          {
+            "page": 2,
+            "url": "https://kitaalef.com/worksheets/mean-courtyard"
+          }
+        ],
+        "signedContentHash": "f50b664cc785a6bad55bcce612aee32d031588ff1519ebc66bb7cf00485aeb44",
+        "previewHash": "19bfc64896ff21c938b97b59b88a0dc5b33a4887a9ca191c82e8ddfe043dab32",
+        "bodyPixelDifference": 1.231,
+        "watermarks": 2
+      },
+      {
+        "slug": "calendar-library",
+        "tasks": 4,
+        "pages": 2,
+        "qr": [
+          {
+            "page": 1,
+            "url": "https://kitaalef.com/worksheets/calendar-library"
+          },
+          {
+            "page": 2,
+            "url": "https://kitaalef.com/worksheets/calendar-library"
+          }
+        ],
+        "signedContentHash": "f560fe25456613d0c3c2535a0d0a0b5bba023db90f4ce61efd53a765168f3005",
+        "previewHash": "e50dfb31629b41c427706812107f51bb72d05d7510a82af4e8b79e543c2200d5",
+        "bodyPixelDifference": 0.81,
+        "watermarks": 2
+      },
+      {
+        "slug": "calendar-art",
+        "tasks": 4,
+        "pages": 2,
+        "qr": [
+          {
+            "page": 1,
+            "url": "https://kitaalef.com/worksheets/calendar-art"
+          },
+          {
+            "page": 2,
+            "url": "https://kitaalef.com/worksheets/calendar-art"
+          }
+        ],
+        "signedContentHash": "44930be6de059dfeb68a5c993b693668b655342558d1d3e2769adbeecbec315b",
+        "previewHash": "21197b6c90b6a4f5d2327805fb0abf8a84eee0115ba55682ab02e6244fb8b9f1",
+        "bodyPixelDifference": 0.831,
+        "watermarks": 2
+      },
+      {
+        "slug": "calendar-bridges",
+        "tasks": 4,
+        "pages": 2,
+        "qr": [
+          {
+            "page": 1,
+            "url": "https://kitaalef.com/worksheets/calendar-bridges"
+          },
+          {
+            "page": 2,
+            "url": "https://kitaalef.com/worksheets/calendar-bridges"
+          }
+        ],
+        "signedContentHash": "3414492450755df805395a099f6050d5b772246494655e4a06e8fc42237038b8",
+        "previewHash": "f29ac84a844780b62ac0f1c13e4f4f8bdc358cfc811ccc8fab6b08ef36fd3db1",
+        "bodyPixelDifference": 0.823,
+        "watermarks": 2
+      },
+      {
+        "slug": "calendar-garden",
+        "tasks": 4,
+        "pages": 2,
+        "qr": [
+          {
+            "page": 1,
+            "url": "https://kitaalef.com/worksheets/calendar-garden"
+          },
+          {
+            "page": 2,
+            "url": "https://kitaalef.com/worksheets/calendar-garden"
+          }
+        ],
+        "signedContentHash": "5dbb36f04098b6624b92592cc1414436eac790cdfb3c9154a894632b706f4568",
+        "previewHash": "613e62d94750fa02182704dbff774c8e758c17ffde542aaa6b84d58fb2709350",
+        "bodyPixelDifference": 0.768,
+        "watermarks": 2
+      },
+      {
+        "slug": "calendar-post",
+        "tasks": 4,
+        "pages": 2,
+        "qr": [
+          {
+            "page": 1,
+            "url": "https://kitaalef.com/worksheets/calendar-post"
+          },
+          {
+            "page": 2,
+            "url": "https://kitaalef.com/worksheets/calendar-post"
+          }
+        ],
+        "signedContentHash": "d4b45862dfe0b634b53a314562ef45fec0537a98e025e16c79a0511c8daeb14f",
+        "previewHash": "6ddbc3eaf362a482a3e4fb8a2d9dbc9876083f3a789668ec6a98aeae7e22ef77",
+        "bodyPixelDifference": 0.849,
+        "watermarks": 2
+      },
+      {
+        "slug": "calendar-clubs",
+        "tasks": 4,
+        "pages": 2,
+        "qr": [
+          {
+            "page": 1,
+            "url": "https://kitaalef.com/worksheets/calendar-clubs"
+          },
+          {
+            "page": 2,
+            "url": "https://kitaalef.com/worksheets/calendar-clubs"
+          }
+        ],
+        "signedContentHash": "220bbd4dbacfd3a1e8ee88fae23bba5ad81bd9a9cd5d442f6b6dfd8f8c18d34b",
+        "previewHash": "64122cfdf8efb53031cdd3dac6f7a03262fcf24ef5163eea2eb564cd4fe1c1fc",
+        "bodyPixelDifference": 0.883,
+        "watermarks": 2
+      },
+      {
+        "slug": "calendar-parcels",
+        "tasks": 4,
+        "pages": 2,
+        "qr": [
+          {
+            "page": 1,
+            "url": "https://kitaalef.com/worksheets/calendar-parcels"
+          },
+          {
+            "page": 2,
+            "url": "https://kitaalef.com/worksheets/calendar-parcels"
+          }
+        ],
+        "signedContentHash": "b2f3bb36700beea83ae0558900f80eb460d89f9b67922b63cfc27a7520c7ce13",
+        "previewHash": "de4048bcf11a0e308244f0cb7d767896337bb3f5265a2458ce22611f1db9bf5d",
+        "bodyPixelDifference": 0.868,
+        "watermarks": 2
+      },
+      {
+        "slug": "calendar-camp",
+        "tasks": 4,
+        "pages": 2,
+        "qr": [
+          {
+            "page": 1,
+            "url": "https://kitaalef.com/worksheets/calendar-camp"
+          },
+          {
+            "page": 2,
+            "url": "https://kitaalef.com/worksheets/calendar-camp"
+          }
+        ],
+        "signedContentHash": "c749e38a23a3fd7e98ed23e70db7a4e05f4e3acbd626f89d1cd2c25f715c61cb",
+        "previewHash": "47c1089aacddc8d97161e1326477fc7b33801ca93ef54b78e9924b28da8b2482",
+        "bodyPixelDifference": 0.836,
+        "watermarks": 2
+      },
+      {
+        "slug": "calendar-bus",
+        "tasks": 4,
+        "pages": 2,
+        "qr": [
+          {
+            "page": 1,
+            "url": "https://kitaalef.com/worksheets/calendar-bus"
+          },
+          {
+            "page": 2,
+            "url": "https://kitaalef.com/worksheets/calendar-bus"
+          }
+        ],
+        "signedContentHash": "73a8e8bbd063b0d10e91fe3e9ce0de7575af4bff665606634026fd6116c0560d",
+        "previewHash": "0c3b213853e31d69a0def84e997e8c6bb387857c89ce8a19ea8ee7547d468bfe",
+        "bodyPixelDifference": 0.913,
+        "watermarks": 2
+      },
+      {
+        "slug": "calendar-theatre",
+        "tasks": 4,
+        "pages": 2,
+        "qr": [
+          {
+            "page": 1,
+            "url": "https://kitaalef.com/worksheets/calendar-theatre"
+          },
+          {
+            "page": 2,
+            "url": "https://kitaalef.com/worksheets/calendar-theatre"
+          }
+        ],
+        "signedContentHash": "25b511811d1a26d32364e153b3c781b05055bdda353ca621e785f4b32bee437b",
+        "previewHash": "e5c93ebc0313b5f22e6a0fc01187a5a577a84021a4f582d1947fca3d150dbd92",
+        "bodyPixelDifference": 0.892,
+        "watermarks": 2
+      }
+    ]
+  },
+  "webpQR": [
+    {
+      "slug": "months-observatory",
+      "dimensions": [
+        839,
+        1186
+      ],
+      "qr": true,
+      "unchanged": true
+    },
+    {
+      "slug": "months-stamps",
+      "dimensions": [
+        839,
+        1186
+      ],
+      "qr": true,
+      "unchanged": true
+    },
+    {
+      "slug": "months-repairs",
+      "dimensions": [
+        839,
+        1186
+      ],
+      "qr": true,
+      "unchanged": true
+    },
+    {
+      "slug": "months-bakery",
+      "dimensions": [
+        839,
+        1186
+      ],
+      "qr": true,
+      "unchanged": true
+    },
+    {
+      "slug": "months-weekends",
+      "dimensions": [
+        839,
+        1186
+      ],
+      "qr": true,
+      "unchanged": true
+    },
+    {
+      "slug": "months-journal",
+      "dimensions": [
+        839,
+        1186
+      ],
+      "qr": true,
+      "unchanged": true
+    },
+    {
+      "slug": "months-trail",
+      "dimensions": [
+        839,
+        1186
+      ],
+      "qr": true,
+      "unchanged": true
+    },
+    {
+      "slug": "months-orchard",
+      "dimensions": [
+        839,
+        1186
+      ],
+      "qr": true,
+      "unchanged": true
+    },
+    {
+      "slug": "months-shifts",
+      "dimensions": [
+        839,
+        1186
+      ],
+      "qr": true,
+      "unchanged": true
+    },
+    {
+      "slug": "months-tickets",
+      "dimensions": [
+        839,
+        1186
+      ],
+      "qr": true,
+      "unchanged": true
+    },
+    {
+      "slug": "months-mosaic",
+      "dimensions": [
+        839,
+        1186
+      ],
+      "qr": true,
+      "unchanged": true
+    },
+    {
+      "slug": "layered-cube-exhibit",
+      "dimensions": [
+        839,
+        1186
+      ],
+      "qr": true,
+      "unchanged": true
+    },
+    {
+      "slug": "picnic-drink-station",
+      "dimensions": [
+        839,
+        1186
+      ],
+      "qr": true,
+      "unchanged": true
+    },
+    {
+      "slug": "missing-box-height",
+      "dimensions": [
+        839,
+        1186
+      ],
+      "qr": true,
+      "unchanged": true
+    },
+    {
+      "slug": "aquarium-fill-line",
+      "dimensions": [
+        839,
+        1186
+      ],
+      "qr": true,
+      "unchanged": true
+    },
+    {
+      "slug": "stairs-of-unit-blocks",
+      "dimensions": [
+        839,
+        1186
+      ],
+      "qr": true,
+      "unchanged": true
+    },
+    {
+      "slug": "orchard-crate-packing",
+      "dimensions": [
+        839,
+        1186
+      ],
+      "qr": true,
+      "unchanged": true
+    },
+    {
+      "slug": "kiln-clay-cutting",
+      "dimensions": [
+        839,
+        1186
+      ],
+      "qr": true,
+      "unchanged": true
+    },
+    {
+      "slug": "garden-drip-test",
+      "dimensions": [
+        839,
+        1186
+      ],
+      "qr": true,
+      "unchanged": true
+    },
+    {
+      "slug": "packing-same-volume",
+      "dimensions": [
+        839,
+        1186
+      ],
+      "qr": true,
+      "unchanged": true
+    },
+    {
+      "slug": "rain-barrel-transfer",
+      "dimensions": [
+        839,
+        1186
+      ],
+      "qr": true,
+      "unchanged": true
+    },
+    {
+      "slug": "studio-light-pairs",
+      "dimensions": [
+        839,
+        1186
+      ],
+      "qr": true,
+      "unchanged": true
+    },
+    {
+      "slug": "library-display-draw",
+      "dimensions": [
+        839,
+        1186
+      ],
+      "qr": true,
+      "unchanged": true
+    },
+    {
+      "slug": "rover-distance-draw",
+      "dimensions": [
+        839,
+        1186
+      ],
+      "qr": true,
+      "unchanged": true
+    },
+    {
+      "slug": "garden-seed-trays",
+      "dimensions": [
+        839,
+        1186
+      ],
+      "qr": true,
+      "unchanged": true
+    },
+    {
+      "slug": "paired-spinner-sums",
+      "dimensions": [
+        839,
+        1186
+      ],
+      "qr": true,
+      "unchanged": true
+    },
+    {
+      "slug": "relay-order-lottery",
+      "dimensions": [
+        839,
+        1186
+      ],
+      "qr": true,
+      "unchanged": true
+    },
+    {
+      "slug": "museum-audio-choices",
+      "dimensions": [
+        839,
+        1186
+      ],
+      "qr": true,
+      "unchanged": true
+    },
+    {
+      "slug": "tile-bag-protocol",
+      "dimensions": [
+        839,
+        1186
+      ],
+      "qr": true,
+      "unchanged": true
+    },
+    {
+      "slug": "fairness-of-two-wheels",
+      "dimensions": [
+        839,
+        1186
+      ],
+      "qr": true,
+      "unchanged": true
+    },
+    {
+      "slug": "weather-station-simulation",
+      "dimensions": [
+        839,
+        1186
+      ],
+      "qr": true,
+      "unchanged": true
+    },
+    {
+      "slug": "grid-harbour-beacons",
+      "dimensions": [
+        839,
+        1186
+      ],
+      "qr": true,
+      "unchanged": true
+    },
+    {
+      "slug": "grid-orchard-fence",
+      "dimensions": [
+        839,
+        1186
+      ],
+      "qr": true,
+      "unchanged": true
+    },
+    {
+      "slug": "grid-lake-fold",
+      "dimensions": [
+        839,
+        1186
+      ],
+      "qr": true,
+      "unchanged": true
+    },
+    {
+      "slug": "grid-park-inset",
+      "dimensions": [
+        839,
+        1186
+      ],
+      "qr": true,
+      "unchanged": true
+    },
+    {
+      "slug": "grid-river-crossing",
+      "dimensions": [
+        839,
+        1186
+      ],
+      "qr": true,
+      "unchanged": true
+    },
+    {
+      "slug": "grid-picnic-plots",
+      "dimensions": [
+        839,
+        1186
+      ],
+      "qr": true,
+      "unchanged": true
+    },
+    {
+      "slug": "grid-bike-meeting",
+      "dimensions": [
+        839,
+        1186
+      ],
+      "qr": true,
+      "unchanged": true
+    },
+    {
+      "slug": "grid-festival-shift",
+      "dimensions": [
+        839,
+        1186
+      ],
+      "qr": true,
+      "unchanged": true
+    },
+    {
+      "slug": "grid-trail-scale",
+      "dimensions": [
+        839,
+        1186
+      ],
+      "qr": true,
+      "unchanged": true
+    },
+    {
+      "slug": "grid-market-detour",
+      "dimensions": [
+        839,
+        1186
+      ],
+      "qr": true,
+      "unchanged": true
+    },
+    {
+      "slug": "time-museum-buses",
+      "dimensions": [
+        839,
+        1186
+      ],
+      "qr": true,
+      "unchanged": true
+    },
+    {
+      "slug": "time-theatre-reset",
+      "dimensions": [
+        839,
+        1186
+      ],
+      "qr": true,
+      "unchanged": true
+    },
+    {
+      "slug": "time-oven-batches",
+      "dimensions": [
+        839,
+        1186
+      ],
+      "qr": true,
+      "unchanged": true
+    },
+    {
+      "slug": "time-relay-clock",
+      "dimensions": [
+        839,
+        1186
+      ],
+      "qr": true,
+      "unchanged": true
+    },
+    {
+      "slug": "time-studio-overlap",
+      "dimensions": [
+        839,
+        1186
+      ],
+      "qr": true,
+      "unchanged": true
+    },
+    {
+      "slug": "time-water-turns",
+      "dimensions": [
+        839,
+        1186
+      ],
+      "qr": true,
+      "unchanged": true
+    },
+    {
+      "slug": "time-library-desk",
+      "dimensions": [
+        839,
+        1186
+      ],
+      "qr": true,
+      "unchanged": true
+    },
+    {
+      "slug": "time-ferry-connection",
+      "dimensions": [
+        839,
+        1186
+      ],
+      "qr": true,
+      "unchanged": true
+    },
+    {
+      "slug": "time-mobile-library",
+      "dimensions": [
+        839,
+        1186
+      ],
+      "qr": true,
+      "unchanged": true
+    },
+    {
+      "slug": "time-clock-repair",
+      "dimensions": [
+        839,
+        1186
+      ],
+      "qr": true,
+      "unchanged": true
+    },
+    {
+      "slug": "mean-reading-club",
+      "dimensions": [
+        839,
+        1186
+      ],
+      "qr": true,
+      "unchanged": true
+    },
+    {
+      "slug": "mean-seed-trays",
+      "dimensions": [
+        839,
+        1186
+      ],
+      "qr": true,
+      "unchanged": true
+    },
+    {
+      "slug": "mean-missing-walk",
+      "dimensions": [
+        839,
+        1186
+      ],
+      "qr": true,
+      "unchanged": true
+    },
+    {
+      "slug": "mean-relay-jumps",
+      "dimensions": [
+        839,
+        1186
+      ],
+      "qr": true,
+      "unchanged": true
+    },
+    {
+      "slug": "mean-scale-check",
+      "dimensions": [
+        839,
+        1186
+      ],
+      "qr": true,
+      "unchanged": true
+    },
+    {
+      "slug": "mean-archive-boxes",
+      "dimensions": [
+        839,
+        1186
+      ],
+      "qr": true,
+      "unchanged": true
+    },
+    {
+      "slug": "mean-choir-groups",
+      "dimensions": [
+        839,
+        1186
+      ],
+      "qr": true,
+      "unchanged": true
+    },
+    {
+      "slug": "mean-weather-log",
+      "dimensions": [
+        839,
+        1186
+      ],
+      "qr": true,
+      "unchanged": true
+    },
+    {
+      "slug": "mean-parcel-edit",
+      "dimensions": [
+        839,
+        1186
+      ],
+      "qr": true,
+      "unchanged": true
+    },
+    {
+      "slug": "mean-courtyard",
+      "dimensions": [
+        839,
+        1186
+      ],
+      "qr": true,
+      "unchanged": true
+    },
+    {
+      "slug": "calendar-library",
+      "dimensions": [
+        839,
+        1186
+      ],
+      "qr": true,
+      "unchanged": true
+    },
+    {
+      "slug": "calendar-art",
+      "dimensions": [
+        839,
+        1186
+      ],
+      "qr": true,
+      "unchanged": true
+    },
+    {
+      "slug": "calendar-bridges",
+      "dimensions": [
+        839,
+        1186
+      ],
+      "qr": true,
+      "unchanged": true
+    },
+    {
+      "slug": "calendar-garden",
+      "dimensions": [
+        839,
+        1186
+      ],
+      "qr": true,
+      "unchanged": true
+    },
+    {
+      "slug": "calendar-post",
+      "dimensions": [
+        839,
+        1186
+      ],
+      "qr": true,
+      "unchanged": true
+    },
+    {
+      "slug": "calendar-clubs",
+      "dimensions": [
+        839,
+        1186
+      ],
+      "qr": true,
+      "unchanged": true
+    },
+    {
+      "slug": "calendar-parcels",
+      "dimensions": [
+        839,
+        1186
+      ],
+      "qr": true,
+      "unchanged": true
+    },
+    {
+      "slug": "calendar-camp",
+      "dimensions": [
+        839,
+        1186
+      ],
+      "qr": true,
+      "unchanged": true
+    },
+    {
+      "slug": "calendar-bus",
+      "dimensions": [
+        839,
+        1186
+      ],
+      "qr": true,
+      "unchanged": true
+    },
+    {
+      "slug": "calendar-theatre",
+      "dimensions": [
+        839,
+        1186
+      ],
+      "qr": true,
+      "unchanged": true
+    }
+  ],
+  "discovery": "Checked 15 sitemaps and 72 requested pages. Indexing unverified.",
+  "indexNow": {
+    "timeUTC": "19:48:37",
+    "submitted": 12,
+    "known": 11163
+  }
+}
