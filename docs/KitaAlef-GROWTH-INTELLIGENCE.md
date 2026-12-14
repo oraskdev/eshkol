@@ -1,5 +1,7 @@
 # KitaAlef Growth Intelligence — implementation and acceptance
 
+[GA4 day boundaries and geometry practice](KitaAlef-GA4-CLOCK-2026-12-14.md) adds a comparison of daily reporting windows and 48 worked geometry and coordinate problems. Deployment is pending.
+
 [News holds by source and probability practice](KitaAlef-NEWS-PROBABILITY-2026-12-14.md) adds a national source breakdown and 48 worked probability problems. Deployment is pending.
 
 [Scale, area and volume in four geometry lessons](KitaAlef-GEOMETRY-SCALE-2026-12-14.md) adds interactive comparisons and 48 worked problems. Deployment is pending.

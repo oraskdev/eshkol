@@ -1198,5 +1198,205 @@
       "sha256": "175562f5ad173535caa7ccc1291cabefeb6d05ba6a54762ca748ce987e2cfa74",
       "answer": "1 תוצאה"
     }
+  ],
+  "pythagorean-converse-right-angle": [
+    {
+      "sha256": "fa9244618d44b6e1d4a6c8dfb2c582455c7426c0db71623f855cbb8d7854d26e",
+      "answer": "100 סמ״ר, ויש זווית ישרה"
+    },
+    {
+      "sha256": "fd8e8d22ccaa07d9b9573060f1d1cb487308b9c629d2ba969a0e738be6739676",
+      "answer": "14 מ״ר"
+    },
+    {
+      "sha256": "aadc5cc6df58fd5afa933551cd9cb067752a69d6dbce09a593bbdf97f2d2e279",
+      "answer": "13 ס״מ"
+    },
+    {
+      "sha256": "f890395d5a14bf366ed6e9cc018a0d778902c5ec2165fb03d557a4cf6538cd30",
+      "answer": "12 מטרים, ויש זווית ישרה"
+    },
+    {
+      "sha256": "93a78d7038db0db0821666dc4c0d1a5f84a785bd4e6fede6967bab9b2f5945cd",
+      "answer": "144 סמ״ר"
+    },
+    {
+      "sha256": "b5cf7dc7e170d4ca5e14a16d64e32a50a811521cec0b74f77693c9b83ba43f39",
+      "answer": "2 שלשות"
+    },
+    {
+      "sha256": "e5dda494c6216e4da65097f81d15038f427833fb9939bf1acc895c6d515403bd",
+      "answer": "1 ס״מ"
+    },
+    {
+      "sha256": "3f8bb0bcf09a1f574751c43bff6779242b19a882f7d718c27f8bf282835079b1",
+      "answer": "400 סמ״ר, והשוויון נשמר"
+    },
+    {
+      "sha256": "aeda024e2614b3d65b366e4e0321d2949c6d842abd2078c12fafd37b87509ec1",
+      "answer": "29 מטרים"
+    },
+    {
+      "sha256": "bab998eee13380b0c075279c0def419fc7ee7f7854564066e324671372133a3a",
+      "answer": "72 סמ״ר"
+    },
+    {
+      "sha256": "1348b88b49e7c761717115d3ca5497c1de3cf0a817affc6393e441490b3561db",
+      "answer": "24 ס״מ, והמשולש ישר זווית"
+    },
+    {
+      "sha256": "8885d6b68897e46ce3cc13476ab2d21218f4e8ad67c9c2aeb7a7217e0ca95c0e",
+      "answer": "1 אורך מתאים"
+    }
+  ],
+  "pythagoras-diagonal-shortcut": [
+    {
+      "sha256": "19cf63d0543b4bb58d255bc19ccc291e32fa4a41edb116a2fbc09efbdc93453a",
+      "answer": "15 מטרים"
+    },
+    {
+      "sha256": "9f1c64828605389d0133e5862e0fb5a48862c6421ccea2a1ebbd47b34f1b08a9",
+      "answer": "6 מטרים"
+    },
+    {
+      "sha256": "6bdad1d101df81f14b489c762582c3934adfd60a9c3c3bbf6771544df1fa4ce3",
+      "answer": "9 ס״מ"
+    },
+    {
+      "sha256": "96d51a43bffe453f60fa0df14f24351b960b0d8bfabe65046c3f3c699bf2900e",
+      "answer": "72 מטרים"
+    },
+    {
+      "sha256": "e5d1324ab6f21d675faf4939152bfd3891676e135500b36a38687e0a66c8c6cc",
+      "answer": "250 מטרים"
+    },
+    {
+      "sha256": "5bb435a17697ed137e711316173daf5aac6144b8cf009ddd618ed95267381610",
+      "answer": "10 שניות"
+    },
+    {
+      "sha256": "c94b5ac3b4fc346ba582513fec853b6bf1c7bce260d85a8994b39de2f04f190b",
+      "answer": "13 מטרים"
+    },
+    {
+      "sha256": "452336c6734596983f5d56568934c71ccf849dac4dbd338d2a202f460b3a351e",
+      "answer": "17 מטרים"
+    },
+    {
+      "sha256": "28deeeccbdbd32e7b8472437930a3cdb516eb97b4cc5a0ead941829895791e23",
+      "answer": "58 מטרים"
+    },
+    {
+      "sha256": "8a050938292ddab6377a9a911564b5f047860a787169b89ae9c7dc20cd5be2bf",
+      "answer": "17 מטרים"
+    },
+    {
+      "sha256": "327f1663b729dc072addc2f5b2f98cbffa0c30c4add39d6dc464fce9603ee5a0",
+      "answer": "7 מטרים"
+    },
+    {
+      "sha256": "f66a270a7093b3d99d4cf2b644bd7ce60787248c0f7a3ebe85c01383d498b2c1",
+      "answer": "60 מטרים"
+    }
+  ],
+  "parallel-line-similar-triangles": [
+    {
+      "sha256": "416e32ad8969fb2ab259158405f6c94b7eb63f65914347b074743ab44e1297e1",
+      "answer": "9 ס״מ"
+    },
+    {
+      "sha256": "eeadb452abc47ceeb2b89fbb75e15ca10e60cb1401872d3406a076c8ddb2378d",
+      "answer": "10 ס״מ"
+    },
+    {
+      "sha256": "8f2de99ff55196745dfa8bcccac1a6a046a66e5d2aa5e0e6597b16d3658db8af",
+      "answer": "21 ס״מ"
+    },
+    {
+      "sha256": "3633348bf1cd7ff944a19de9baf475cd25276f94eadcbcfa9488113b5e4a2e12",
+      "answer": "12 ס״מ"
+    },
+    {
+      "sha256": "009d269f79721f1c90a9c11dd7835f65d0895d763077b568a5be6418c79ac2cc",
+      "answer": "18 ס״מ"
+    },
+    {
+      "sha256": "9d99a5d990973c84b74c47e98e6d7a3c1887e7516c329688d8ad0ca77bacc1f5",
+      "answer": "12 ס״מ"
+    },
+    {
+      "sha256": "29421d7dc0afcc4c6cc7b907168a13758dbd3a4eda66b863e12804b136423483",
+      "answer": "44 ס״מ"
+    },
+    {
+      "sha256": "2a79481580d795498d733f85b4ebab3412d75918aad3ee6b047e06f17d8ba58a",
+      "answer": "24 סמ״ר"
+    },
+    {
+      "sha256": "eff6dfc90dc20b15bde970e1b2fad9e6b4f1cf68384ea272465885e483f210ed",
+      "answer": "64 סמ״ר"
+    },
+    {
+      "sha256": "5784ce302c1e8ab2a9e5c315f3ac30d6f634aa5c5e45f512ad2c76500c830b36",
+      "answer": "10 ס״מ"
+    },
+    {
+      "sha256": "6c5f3df7d456e0389fd7556b70bed126cc4ed37e51ba588fcf69322b06eaaa22",
+      "answer": "15 ס״מ"
+    },
+    {
+      "sha256": "767ed0fe04d626544e3f15b86f42d62667a57a19e201b006a13e4e6421b6d111",
+      "answer": "5 ס״מ"
+    }
+  ],
+  "degrees-minutes-seconds-map": [
+    {
+      "sha256": "a5393345e0fbe1e90459163a43d574421e8f2f77768cc8b4f837b2981c670308",
+      "answer": "200 דקות זווית"
+    },
+    {
+      "sha256": "6281e2bca142b1d1604b282bef231e8f6c9464127ca136ba77b0da6cf9e7f3a8",
+      "answer": "35 דקות זווית"
+    },
+    {
+      "sha256": "a7005535a9f520368732e173ce44ac81061c7b95d5ad244e9376b16cbc4df043",
+      "answer": "45 דקות זווית"
+    },
+    {
+      "sha256": "4292e4e47f34e29a5a19d1752aa6173245bfc67959e4ff0ff79321fd6ecfeee2",
+      "answer": "30 מאיות מעלה"
+    },
+    {
+      "sha256": "c42ca5fd609b3c727bd7a52cfe2555d3f7c6368ff5be98e1873f92521e1e66df",
+      "answer": "255 שניות זווית"
+    },
+    {
+      "sha256": "9641d46db78d3fecb91a50524a919a357c3b51fd6e07ab5f16e45320c81970c2",
+      "answer": "1800 שניות זווית"
+    },
+    {
+      "sha256": "4a7e87ab039c0d36f66618dab5dc21e9358600f087b4297e860718e68f6b4909",
+      "answer": "30 שניות זווית"
+    },
+    {
+      "sha256": "6576d4a3487eafa090ad56ffb0a2f7f0f9fd67c6e32768f4c09a9ed4cf0caea1",
+      "answer": "15 דקות זווית"
+    },
+    {
+      "sha256": "fdf12a4cf73bc42958422aa46d5ee379bfcda719de25f332efa9a369c92546ac",
+      "answer": "15 שניות זווית"
+    },
+    {
+      "sha256": "c5214420b62c4c7e1e06b87ffecdeef1834ff79ec1372c57e409a619c7e7fad3",
+      "answer": "55 דקות זווית"
+    },
+    {
+      "sha256": "7621a4b075e92660968971c4e64725777ce310f7e3952e501478d9d8be6a1d88",
+      "answer": "12 דקות זווית"
+    },
+    {
+      "sha256": "d7adf3df951a35c1ae4e58960441011c3687853bf3c7785802d6ef670e9b03ea",
+      "answer": "12 דקות זווית"
+    }
   ]
 }

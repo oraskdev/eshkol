@@ -24,7 +24,26 @@ const faces = [1,2,3,4,5,6];
 const dice = faces.flatMap(a => faces.map(b => ({a, b, sum:a+b, gap:Math.abs(a-b)})));
 const coins = tosses(2);
 const mixed = (s: string) => s[0] !== s[1];
+const isRight = ([a,b,c]: number[]) => a*a+b*b === c*c;
 const checks = {
+  "pythagorean-converse-right-angle": ["ז׳–ט׳", [
+    8**2+6**2, 12**2-7**2-9**2, Math.hypot(5,12), 30-5-13, 225-81,
+    [[3,4,5],[6,7,8],[8,15,17]].filter(isRight).length, 16-Math.hypot(9,12), (5*4)**2,
+    Math.hypot(20,21), 2*6**2, Math.sqrt(25**2-7**2), [25,26,27].filter(c=>isRight([10,24,c])).length,
+  ]],
+  "pythagoras-diagonal-shortcut": ["ז׳–ט׳", [
+    Math.hypot(12,9), 8+15-Math.hypot(8,15), Math.sqrt(41**2-40**2), 18+24+Math.hypot(18,24),
+    Math.hypot(3*50,4*50), (70-Math.hypot(30,40))/2, Math.hypot(60/5,5), Math.hypot(16,30)/2,
+    2*Math.hypot(20,21), Math.hypot(46/2-8,8), Math.hypot(12,16)-Math.hypot(12,5), (6+8-Math.hypot(6,8))*15,
+  ]],
+  "parallel-line-similar-triangles": ["ח׳–ט׳", [
+    18/2, 25*6/15, 12*14/8, 30*4/(4+6), 27*2/3, 20*(25-10)/25, 66*16/24,
+    96/2**2, 100*(5**2-3**2)/5**2, 5*6/3, 6*10/4, 15*(12-9)/9,
+  ]],
+  "degrees-minutes-seconds-map": ["ז׳–ט׳", [
+    3*60+20, 155%60, (8.75-8)*60, 100*18/60, 4*60+15, 60**2/2, (7.125*3600)%60,
+    10*60+5-(9*60+50), ((38+21)*60+45+30)%60, 35-(-20), 30-30*60/100, (60+12)/6,
+  ]],
   "two-coins-sample-space": ["ז׳–ט׳", [
     coins.length, coins.filter(mixed).length*100/4, coins.filter(s=>s.includes("0")).length*100/4,
     coins.filter(s=>s==="11").length*100/4, 100/coins.filter(s=>s.startsWith("1")).length,
@@ -124,10 +143,10 @@ for (const slug of Object.keys(checks) as (keyof typeof checks)[]) {
   });
 }
 
-it("keeps all 288 middle prompts, hints and solution explanations distinct", () => {
+it("keeps all 336 middle prompts, hints and solution explanations distinct", () => {
   const tasks = Object.values(middle).flat();
   for (const key of ["prompt", "hint", "why"] as const) {
-    expect(new Set(tasks.map(t => t[key].normalize("NFC"))).size).toBe(288);
+    expect(new Set(tasks.map(t => t[key].normalize("NFC"))).size).toBe(336);
     expect(tasks.every(t => t[key].length >= 20)).toBe(true);
   }
 });

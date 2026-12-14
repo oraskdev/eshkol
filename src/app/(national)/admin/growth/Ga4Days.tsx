@@ -1,7 +1,36 @@
+import { measurementWindow } from "@/lib/growth/measurement-window";
 import { ga4Comparison } from "@/lib/growth/ga4-comparison";
 import { pairedViews } from "@/lib/growth/paired-views";
 import { ga4EndDay, type GaDay } from "@/lib/growth/ga4";
 import type { trafficDays } from "@/lib/growth/traffic-days";
+
+function duration(minutes: number) {
+  return Math.floor(minutes / 60) + " שעות" + (minutes % 60 ? " ו־" + minutes % 60 + " דקות" : "");
+}
+
+function WindowTimes({ times }: { times: readonly [string, string] }) {
+  const show = (iso: string) => <time dir="ltr" dateTime={iso}>{iso.slice(0,16).replace("T", " ")}</time>;
+  return <div>מ־{show(times[0])} עד {show(times[1])}</div>;
+}
+
+function ComparisonHours({ date, timeZone }: { date: string; timeZone?: string }) {
+  const window = measurementWindow(date, timeZone);
+  if (!window) return <p>לא ניתן לקבוע את שעות המדידה לתאריך זה.</p>;
+  return <details className="comparison-hours">
+    <summary>
+      {window.same ? "שעות המדידה זהות" : "חפיפה של " + duration(window.overlapMinutes)}
+      {" · "}<bdi>{date}</bdi>
+    </summary>
+    <p>כל השעות מוצגות לפי UTC. שעת הסיום שייכת ליום הבא.</p>
+    <strong>יום באתר{window.same && " ובנכס Google"}</strong>
+    <WindowTimes times={window.site} />
+    {!window.same && <>
+      <strong>יום בנכס Google לפי <bdi>{timeZone}</bdi> · {duration(window.propertyMinutes)}</strong>
+      <WindowTimes times={window.google} />
+      <p>בשעות שאינן משותפות, ביקור יכול להיכלל בתאריך אחר בכל דוח. אי אפשר לחשב מכך כמה צפיות עברו בין ימים.</p>
+    </>}
+  </details>;
+}
 
 export function Ga4Days({ days, local, checkedAt, timeZone }: {
   days: GaDay[];
@@ -78,6 +107,7 @@ export function Ga4Days({ days, local, checkedAt, timeZone }: {
                 <time dir="ltr" dateTime={row.date}>{row.date}</time>
                 {" · "}Google מדדה <strong>{Math.abs(row.delta).toLocaleString("he-IL")} צפיות {row.delta > 0 ? "יותר" : "פחות"}</strong>
                 {" "}ממדידת האתר ({row.google.toLocaleString("he-IL")} לעומת {row.site.toLocaleString("he-IL")}).
+                <ComparisonHours date={row.date} timeZone={timeZone} />
               </li>)}
             </ol>
             <p className="growth-muted">כדי לבדוק את הפער, השוו תחילה את אזורי הזמן ואת הדפים הנכללים בכל דוח. באתר נמדדים רק דפים ציבוריים לאחר הסכמה. הפער לבדו אינו מעיד על תקלה.</p>

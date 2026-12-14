@@ -236,6 +236,11 @@ export default async function ResourcePage({ params }: Props) {
                 מקור להתאמת המיומנויות לגיל · תוכנית המתמטיקה באנגליה לחטיבת הביניים
               </a></p>
             )}
+            {r.slug === "degrees-minutes-seconds-map" && (
+              <p><a href="https://physics.nist.gov/cuu/Units/outside.html">
+                המרת מעלות, דקות ושניות זווית · טבלת היחידות של NIST
+              </a></p>
+            )}
             {r.slug === "ean-thirteen-check-digit" && (
               <p><a href="https://ref.gs1.org/standards/genspecs/#page=544">
                 חישוב ספרת ביקורת · תקן GS1, מהדורה 26, סעיף 7.9.1 (PDF)
