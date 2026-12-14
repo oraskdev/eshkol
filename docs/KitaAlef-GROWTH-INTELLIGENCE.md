@@ -1,5 +1,7 @@
 # KitaAlef Growth Intelligence — implementation and acceptance
 
+[Pairing activities and release checks](KitaAlef-PAIR-LAB-2026-12-14.md) verified 24 new worked exercises on release `484ea108`. The total reached 3,601. The earlier news and Google reporting blockers remain open.
+
 [14 December live release and remaining gaps](KitaAlef-GROWTH-RELEASE-2026-12-14.md) supersedes the earlier rollout notes for the 137 checked URLs. Production served `fc39cdf` with 32 games and 3,577 accepted worked exercises. Google access and both held news articles remain open.
 
 ### Earlier release notes at the time of each check
