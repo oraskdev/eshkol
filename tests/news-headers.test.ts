@@ -1,0 +1,30 @@
+import { it, expect } from "vitest";
+import { unstable_getResponseFromNextConfig } from "next/experimental/testing/server";
+import config from "../next.config";
+import editions from "../content/news/editions.json";
+import { LOCALE_PREFIXES } from "../src/lib/i18n/config";
+
+it("overrides the locale default only for reviewed news and the published art route", async () => {
+  const rules = await config.headers!();
+  const [slug] = Object.keys(editions);
+  // Run Next's matcher on each type of path, including the default-deny cases.
+  async function robots(path:string) {
+    const response = await unstable_getResponseFromNextConfig({
+      url:"https://kitaalef.com"+path, nextConfig:{ headers: async () => rules },
+    });
+    return response.headers.get("x-robots-tag");
+  }
+  for(const prefix of LOCALE_PREFIXES) {
+    for(const key of Object.keys(editions)) {
+      const route = prefix+"/news/"+key;
+      expect(rules.find(r=>r.source===route)?.headers).toContainEqual({
+        key:"X-Robots-Tag", value:"index, follow, max-image-preview:large",
+      });
+    }
+    expect(await robots(prefix+"/news/"+slug)).toMatch(/^index, follow, max-image-preview:large$/);
+  }
+  expect(await robots("/media/editorial/"+slug+"/wide.webp?v=c3")).toMatch(/^index,/);
+  for(const path of ["/ru/news/untranslated","/en/admin/growth","/media/private/file.webp","/api/learning/file"]) {
+    expect(await robots(path),path).toMatch(/^noindex,/);
+  }
+}, 30000);

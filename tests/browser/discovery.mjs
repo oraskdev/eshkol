@@ -43,6 +43,7 @@ export async function verifyDiscovery(browser, base, changed = []) {
           a.getAttribute("href"), Number(a.querySelector("strong")?.textContent.replaceAll(",", "")),
         ]),
         games: anchors(".hub-games .resource-grid a"),
+        editorialImage: doc.querySelector(".story-hero img")?.getAttribute("src"),
         canonical: anchors('link[rel="canonical"]'),
         robots: Array.from(doc.querySelectorAll('meta[name="robots"],meta[name="googlebot"]'), el => el.content).join(" "),
         described: Boolean(doc.title.trim() && doc.querySelector("h1")?.textContent.trim() &&
@@ -83,11 +84,28 @@ export async function verifyDiscovery(browser, base, changed = []) {
     for (const [path, count] of Object.entries(expected)) assert.ok(count > 0 && paths.has(path), path);
     assert.equal(stats.length, 5, "Five linked public counters required");
     assert.deepEqual(Object.fromEntries(stats), expected);
+    const inspectedImages = new Set();
     for (const path of changed) {
       assert.ok(paths.has(path), "Missing from sitemap: " + path);
       const info = await html(path);
       assert.deepEqual(info.canonical, [site + path]);
       assert.doesNotMatch(info.robots, /\b(noindex|none)\b/i, path);
+      if (/^\/(?:ar\/|en\/|ru\/)?news\/(?!editorial$)[a-z0-9-]+$/.test(path)) {
+        const slug = path.split("/").at(-1);
+        const image = new URL(info.editorialImage, site);
+        assert.equal(image.origin, site);
+        assert.equal(image.pathname, "/media/editorial/" + slug + "/wide.webp");
+        if (!inspectedImages.has(image.href)) {
+          const result = await fetch(origin + image.pathname + image.search, {
+            redirect: "manual", signal: AbortSignal.timeout(45000),
+          });
+          assert.equal(result.status, 200, image.pathname);
+          assert.match(result.headers.get("content-type") || "", /^image\/webp/, image.pathname);
+          assert.doesNotMatch(result.headers.get("x-robots-tag") || "", /noindex|none/i, image.pathname);
+          await result.body?.cancel();
+          inspectedImages.add(image.href);
+        }
+      }
       assert.ok(info.described, "Missing title, heading or description: " + path);
     }
     console.log("Checked", maps.length, "sitemaps and", changed.length, "requested pages. Indexing unverified.");
