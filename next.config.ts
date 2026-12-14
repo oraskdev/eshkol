@@ -2,6 +2,14 @@ import type { NextConfig } from "next";
 import { COVER_PATHS, PUBLIC_PATHS } from "./src/lib/public-site";
 import { LOCALE_PREFIXES, TRANSLATED_PATHS } from "./src/lib/i18n/config";
 
+import editions from "./content/news/editions.json";
+
+// Only exact reviewed editions override the locale noindex rule. The
+// publishing gate and original digest still determine whether a URL exists.
+const newsPaths = Object.keys(editions)
+  .filter(slug => /^[a-z0-9-]{1,120}$/.test(slug))
+  .map(slug => "/news/" + slug);
+
 const securityHeaders = [
   { key: "X-Content-Type-Options", value: "nosniff" },
   { key: "X-Frame-Options", value: "DENY" },
@@ -36,11 +44,15 @@ const nextConfig: NextConfig = {
       // fully translated pages (hreflang alternates in languages.xml) are indexable.
       ...LOCALE_PREFIXES.flatMap((l) => [
         { source: l + "/:path*", headers: [{ key: "X-Robots-Tag", value: "noindex, follow" }] },
-        ...[...TRANSLATED_PATHS].map((p) => ({
+        ...[...TRANSLATED_PATHS, ...newsPaths].map((p) => ({
           source: l + (p === "/" ? "" : p),
           headers: [{ key: "X-Robots-Tag", value: "index, follow, max-image-preview:large" }],
         })),
       ]),
+      // This route validates a published row and serves only watermark crops.
+      { source: "/media/editorial/:slug/:file", headers: [
+        { key: "X-Robots-Tag", value: "index, follow, max-image-preview:large" },
+      ] },
       { source: "/sw.js", headers: [{ key: "Cache-Control", value: "no-cache" }] },
       // Operational and personal data: never stored by browsers or shared caches.
       { source: "/admin/:path*", headers: [{ key: "Cache-Control", value: "private, no-store, max-age=0" }] },
