@@ -1,5 +1,7 @@
 # KitaAlef Growth Intelligence — implementation and acceptance
 
+[Middle school mathematics and page CTR comparisons](KitaAlef-SEARCH-CTR-MATH-2026-12-14.md) adds 48 worked problems and compares click-through rates where a public page gained impressions. Both changes await deployment.
+
 [Middle school mathematics and private practice progress](KitaAlef-PRACTICE-PROGRESS-2026-12-14.md) adds 48 worked problems and lets students mark attempts in memory and jump to an unmarked question. Both changes await deployment.
 
 [Bing traffic coverage and Grade 1–2 practice](KitaAlef-BING-PRIMARY-2026-12-14.md) adds 48 worked problems and reports click-through rates and the number of usable Bing observations. Both changes await deployment.

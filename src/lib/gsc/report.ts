@@ -1,4 +1,5 @@
 import "server-only";
+import { pageCtrChanges } from "./page-ctr";
 import { SITE } from "../public-site";
 import { gscConfig } from "./config";
 import { GscError, inspectUrl, listSitemaps, searchAnalytics, type ApiRow, type ApiSitemap, type Fetcher, type Inspection } from "./client";
@@ -138,6 +139,7 @@ export function summarizeGsc(data: Extract<GscData, { status: "ok" }>, paths?: S
       .map((r) => ({ name: (r.keys?.[0] ?? "").trim(), ...totalsOf(r) }))
       .sort(byClicks)
       .slice(0, limit),
+    pageCtr: pageCtrChanges(pages, previousPages),
     topPages: pages.map((r) => ({ name: r.page!, ...totalsOf(r) })).sort(byClicks).slice(0, limit),
     opportunityCoverage: {
       queryPageRows: queryPage.length,

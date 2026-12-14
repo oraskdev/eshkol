@@ -77,3 +77,9 @@
   outline-offset: 3px;
 }
 @media print { .tracker, .actions, .finish { display: none; } }
+
+.equation {
+  display: inline-block;
+  max-width: 100%;
+  overflow-wrap: anywhere;
+}
