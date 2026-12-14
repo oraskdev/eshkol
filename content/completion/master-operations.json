@@ -2498,5 +2498,16 @@
     "creditedExercises": 0,
     "remainingExercises": 47011,
     "blocker": "Render build minutes exhausted. Verify four lesson updates and the national page comparison on rollout."
+  },
+  "pendingReportsMath": {
+    "status": "awaiting-deployment",
+    "base": "e4c9274b2ca2f7eef8b2b49b466fb8c197a81783",
+    "observedRelease": "63c26ee93e4a2a3fd12abeda298bddc5e61b3f3c",
+    "receipt": "reports-math-pending.json",
+    "report": "docs/KitaAlef-REPORTS-MATH-2026-12-14.md",
+    "checkedLocally": 48,
+    "creditedExercises": 0,
+    "remainingExercises": 47011,
+    "blocker": "Render build minutes exhausted. Verify four lesson updates and national report status and alert checks on rollout."
   }
 }
