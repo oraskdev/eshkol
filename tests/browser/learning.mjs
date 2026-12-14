@@ -52,6 +52,7 @@ async function emailForm(page, email, login = false) {
   await form.waitFor({ state: "hidden" });
 }
 async function browse(page) {
+  let gameCount;
   for (const path of [
     "/",
     "/kindergarten",
@@ -62,6 +63,14 @@ async function browse(page) {
   ]) {
     assert.equal((await page.goto(base + path)).status(), 200);
     await page.locator("h1").waitFor();
+    if (path === "/") {
+      gameCount = Number(await page.locator('.home-stats a[href="/games"] strong').innerText());
+      assert.ok(gameCount > 0);
+    }
+    if (path === "/games") {
+      const links = await page.locator(".hub-games .resource-grid a").evaluateAll(items => items.map(a => a.pathname));
+      assert.equal(new Set(links).size, gameCount, "homepage count matches distinct playable links");
+    }
     assert.equal(await page.locator("dialog[open]").count(), 0);
   }
   await page.evaluate(() => window.scrollTo(0, document.body.scrollHeight));

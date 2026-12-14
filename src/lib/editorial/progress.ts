@@ -41,7 +41,7 @@ import directory from "@/lib/learning/council-directory.json";
 import { allResources } from "@/lib/learning/catalog";
 import { calendars } from "@/lib/learning/calendar-collections";
 import { instruments } from "@/lib/learning/tool-catalog";
-import { puzzleIndex } from "@/lib/learning/puzzle-index";
+import { publicGames } from "@/lib/learning/public-games";
 import { allWorksheets } from "@/lib/learning/worksheet-catalog";
 import { allPublicPaths } from "@/lib/public-site";
 import { prisma } from "@/lib/db";
@@ -205,7 +205,7 @@ export async function editorialProgress() {
     ),
     ...guides.map((g) => "/magazine/" + g.slug),
   ]).size;
-  const games = puzzleIndex.length + 2; // Existing public first-grade activity and graduation quiz.
+  const games = publicGames.length;
   const keys: Record<string, {prompt:string;answer:string;why:string}[]> = {...fixedKeys, ...editorialSolutions().answers};
   const reviewedSheets=new Set([...checkedSeparateRows.map(r=>r.slug),...printReceipts.flatMap(r=>r.checked.map(p=>p.slug))]);
   const reviewedAnswers=new Map<string,string[]>();

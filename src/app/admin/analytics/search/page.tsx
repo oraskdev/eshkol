@@ -103,7 +103,7 @@ export default async function Page({ searchParams }: { searchParams: Promise<{ i
   const header = (
     <>
       <h1 className="text-3xl font-bold text-grape-800">🔎 Google Search Console</h1>
-      <p><Link prefetch={false} href="/admin/growth">חזרה למרכז הצמיחה הארצי ←</Link></p>
+      <p><Link prefetch={false} href="/admin/growth#google-period">נתונים עדכניים לפי טווח לבחירה, כולל נתונים ראשוניים ←</Link></p>
     </>
   );
   if (data.status === "unconfigured" || data.status === "invalid")
@@ -147,6 +147,7 @@ export default async function Page({ searchParams }: { searchParams: Promise<{ i
       <p className="text-sm text-ink/70">
         נכס <bdi dir="ltr">{data.siteUrl}</bdi> · 28 ימים: {data.windows.current.start} עד {data.windows.current.end} לעומת {data.windows.previous.start} עד {data.windows.previous.end} (הנתונים של Google מתעכבים ב־2–3 ימים) · עודכן לאחרונה {when(data.fetchedAt)}
       </p>
+      <p>חיפוש באינטרנט (Web) · נתונים סופיים לפי שעון החוף המערבי בארה״ב. <Link prefetch={false} href={"/admin/growth?from="+data.windows.current.start+"&to="+data.windows.current.end+"#google-period"}>השוואה ל־GA4 באותם תאריכים ←</Link></p>
       <Kpis current={data.totals ? view.current : null} previous={data.previousTotals ? view.previous : null} />
 
       {coverageSection}

@@ -1,12 +1,13 @@
+import { cache } from "react";
 import { Ga4Days } from "./Ga4Days";
 import { trafficDays } from "@/lib/growth/traffic-days";
 import { unstable_cache } from "next/cache";
 import { ga4EndDay, googleReportingIdentities, readGa4Report } from "@/lib/growth/ga4";
 
-const ga4Report = unstable_cache(async (first: string, last: string, _property: string) => {
+export const ga4Report = cache(unstable_cache(async (first: string, last: string, _property: string) => {
   const report = await readGa4Report(first, last);
   return { report, checkedAt: new Date().toISOString() };
-}, ["national-ga4-daily-v1"], { revalidate: 300 });
+}, ["national-ga4-daily-v2"], { revalidate: 300 }));
 
 export async function AnalyticsComparison({ period, counts }: {
   period: Parameters<typeof trafficDays>[0]; counts: Parameters<typeof trafficDays>[1];

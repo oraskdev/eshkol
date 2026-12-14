@@ -136,6 +136,23 @@ export async function searchAnalytics(auth: GscAuth, query: SearchQuery, fetcher
   return (body?.rows ?? []).filter((r) => [r.clicks, r.impressions, r.position].every(Number.isFinite));
 }
 
+// The growth dashboard follows its exact selected dates, including fresh
+// observations. A property total is independent of page/query row limits.
+export async function searchPropertyTotals(auth: GscAuth, first: string, last: string, fetcher: Fetcher = fetch) {
+  const body = await call<{ rows?: ApiRow[]; responseAggregationType?: string }>(
+    auth, API + encodeURIComponent(auth.siteUrl) + "/searchAnalytics/query",
+    { method: "POST", body: JSON.stringify({
+      startDate: first, endDate: last, type: "web", dataState: "all", aggregationType: "byProperty",
+    }) }, fetcher,
+  );
+  if (body?.responseAggregationType !== "byProperty" || !Array.isArray(body.rows) || body.rows.length !== 1)
+    return null;
+  const row = body.rows[0];
+  if (!row || row.keys?.length || ![row.clicks, row.impressions].every(v => Number.isSafeInteger(v) && v >= 0))
+    return null;
+  return { clicks: row.clicks, impressions: row.impressions };
+}
+
 export type ApiSitemap = {
   path: string;
   lastSubmitted?: string;

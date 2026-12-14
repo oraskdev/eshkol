@@ -5,7 +5,7 @@ import { ResultPages } from "./ResultPages";
 import { ToolDirectory } from "./ToolDirectory";
 import { calendars, findCalendarPeriods, validCalendarDay } from "@/lib/learning/calendar-collections";
 import { instruments } from "@/lib/learning/tool-catalog";
-import { puzzleIndex } from "@/lib/learning/puzzle-index";
+import { publicGames } from "@/lib/learning/public-games";
 import { WorksheetFinder } from "./WorksheetFinder";
 import { grades, matchesLearningBand, normalizeSearch } from "@/lib/learning/search";
 import Link from "next/link";
@@ -15,7 +15,6 @@ import {
   allResources,
   type Center,
 } from "@/lib/learning/catalog";
-import { guides, guidePath } from "@/lib/activity-guides";
 import { schoolVacations } from "@/lib/school-vacations";
 import { israelDate, toDateInput } from "@/lib/dates";
 import { prisma } from "@/lib/db";
@@ -429,23 +428,13 @@ async function GameIndex() {
   const t = await getT();
   return (
     <div className="resource-grid">
-      {puzzleIndex.map(([slug, title, desc, subject]) => (
-        <Link key={slug} href={"/games/" + slug}>
-          <small>{t(subject)}</small>
+      {publicGames.map(({ href, title, description, subject }) => (
+        <Link key={href} href={href}>
+          {subject && <small>{t(subject)}</small>}
           <strong>{title}</strong>
-          <p>{desc}</p>
+          <p>{description}</p>
         </Link>
       ))}
-      {guides
-        .filter((g) =>
-          ["first-grade-app", "sixth-grade-graduation-quiz"].includes(g.slug),
-        )
-        .map((g) => (
-          <Link key={g.slug} href={guidePath(g)}>
-            <strong>{g.title}</strong>
-            <p>{g.description}</p>
-          </Link>
-        ))}
     </div>
   );
 }

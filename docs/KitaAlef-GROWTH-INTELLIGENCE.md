@@ -1,5 +1,7 @@
 # KitaAlef Growth Intelligence — implementation and acceptance
 
+[Homepage counts and Google reports](KitaAlef-HOME-GOOGLE-2026-12-14.md) aligns the games inventory and separates Google period totals from local visitor estimates. Deployment and live Google verification are pending.
+
 [GA4 day boundaries and geometry practice](KitaAlef-GA4-CLOCK-2026-12-14.md) adds a comparison of daily reporting windows and 48 worked geometry and coordinate problems. Deployment is pending.
 
 [News holds by source and probability practice](KitaAlef-NEWS-PROBABILITY-2026-12-14.md) adds a national source breakdown and 48 worked probability problems. Deployment is pending.

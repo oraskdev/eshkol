@@ -44,6 +44,7 @@ export default async function VisitorsPage({ searchParams }: { searchParams: Pro
           ))}
         </div>
       </div>
+      <p>כאן מוצגים אירועים מקומיים בהסכמה בטווח מתגלגל. מזהה המבקר מתחלף מדי יום. <Link className="underline" prefetch={false} href={"/admin/growth?d="+days+"#google-period"}>לביקורים לפי GA4 ולחשיפות ב־Google לפי ימים קלנדריים ←</Link></p>
       <LiveRefresh updated={new Intl.DateTimeFormat("he-IL",{timeZone:"Asia/Jerusalem",hour:"2-digit",minute:"2-digit",second:"2-digit"}).format(new Date())} />
       <div className="grid grid-cols-2 gap-3 md:grid-cols-4">
         <Metric emoji="🟢" label="באתר עכשיו" value={s.live} hint="מבקרים שנתנו הסכמה עם אות פעילות בחמש הדקות האחרונות" />

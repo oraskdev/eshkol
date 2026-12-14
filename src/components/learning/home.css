@@ -103,7 +103,8 @@
 .portal-home .home-articles > a:nth-child(2) {border-top-color: #c97954}
 .portal-home .home-articles > a:nth-child(3) {border-top-color: #756b9e}
 .home-stats {display: grid; grid-template-columns: repeat(5,minmax(0,1fr)); gap: 10px; margin-top: 18px}
-.home-stats > div {background: #fffdf7; border: 1px solid #e3dcc6; border-radius: 18px; padding: 16px 14px; text-align: center; min-width: 0}
+.home-stats > a {background: #fffdf7; border: 1px solid #e3dcc6; border-radius: 18px; padding: 16px 14px; text-align: center; min-width: 0}
+.home-stats > a:hover span, .home-stats > a:focus-visible span {text-decoration: underline}
 .home-stats strong {display: block; font-size: clamp(26px,3vw,40px); line-height: 1.05; color: #14635b; font-weight: 780; letter-spacing: -.02em}
 .home-stats span {display: block; margin-top: 4px; font-size: 14px; color: #4a4f5c}
 .offer-grid {display: grid; grid-template-columns: repeat(4,minmax(0,1fr)); gap: 14px}
@@ -137,7 +138,7 @@
 }
 @media(max-width:660px) {
   .home-stats {grid-template-columns: repeat(2,minmax(0,1fr)); gap: 8px}
-  .home-stats > div {padding: 12px 8px}
+  .home-stats > a {padding: 12px 8px}
   .offer-grid {grid-template-columns: minmax(0,1fr); gap: 10px}
   .offer-card {display: grid; grid-template-columns: 38% minmax(0,1fr); border-radius: 16px}
   .offer-card img {height: 100%; aspect-ratio: auto; min-height: 132px}
@@ -145,7 +146,7 @@
   .offer-card h3 {font-size: 17px}
   .offer-card p {font-size: 13.5px; margin: 5px 0 8px; line-height: 1.45}
   .offer-go {font-size: 14px}
-  .home-stats > div:last-child:nth-child(odd) {grid-column: 1 / -1}
+  .home-stats > a:last-child:nth-child(odd) {grid-column: 1 / -1}
   .peek-grid {grid-template-columns: repeat(2,minmax(0,1fr)); gap: 10px}
   .pathway-art {width: calc(100% + 26px); margin: -13px -13px 0; border-radius: 16px 16px 0 0}
   .peek-coloring a:not(.peek-more) {width: 68px; height: 68px}

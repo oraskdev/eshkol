@@ -12,7 +12,7 @@ import { grades } from "@/lib/learning/search";
 import { allResources, resources } from "@/lib/learning/catalog";
 import { allWorksheets } from "@/lib/learning/worksheet-catalog";
 import { coloringPages } from "@/lib/learning/coloring";
-import { GAMES } from "@/lib/games/registry";
+import { publicGames } from "@/lib/learning/public-games";
 import { getT } from "@/lib/i18n/server";
 import { DiscoveryLinks } from "@/components/seo/DiscoveryLinks";
 import { gradeLabel } from "@/lib/i18n/grades";
@@ -48,13 +48,14 @@ export default async function Home({
   const arrow = arrowOf(t.locale);
   const old = findGuide((await searchParams).activity);
   if (old) redirect("/custom-apps?activity=" + old.slug + "#contact");
+  const published = { status: "PUBLISHED" as const, publishedAt: { lte: new Date() } };
   const guideCount = await prisma.publication
-    .count({ where: { channel: "magazine", status: "PUBLISHED" } })
+    .count({ where: { channel: "magazine", ...published } })
     .catch(() => 0);
   const counts = {
     lessons: allResources().length,
     worksheets: allWorksheets().length,
-    games: GAMES.filter((g) => g.playable).length,
+    games: publicGames.length,
     coloring: coloringPages.length,
     guides: guideCount,
   };
@@ -77,7 +78,7 @@ export default async function Home({
   const [latest, stories] = await Promise.all(
     ["news", "magazine"].map((channel) =>
       prisma.publication.findMany({
-        where: { channel, status: "PUBLISHED" },
+        where: { channel, ...published },
         orderBy: [{ publishedAt: "desc" }, { slug: "asc" }],
         take: 3,
         select: { slug: true, title: true, intro: true, category: true },
@@ -139,19 +140,19 @@ export default async function Home({
         </section>
         <MarketFeature locale={t.locale} />
         <section className="home-stats" aria-label={t("מה יש בספרייה")}>
-          {[
-            [counts.lessons, "שיעורים מוסברים"],
-            [counts.worksheets, "דפי עבודה עם תשובות"],
-            [counts.guides, "מדריכים במגזין"],
-            [counts.coloring, "דפי צביעה"],
-            [counts.games, "משחקי למידה"],
-          ]
-            .filter(([n]) => +n > 0)
-            .map(([n, label]) => (
-              <div key={label}>
-                <strong>{nf.format(+n)}</strong>
-                <span>{t(String(label))}</span>
-              </div>
+          {([
+            [counts.lessons, "שיעורים מוסברים", "/learn"],
+            [counts.worksheets, "דפי עבודה עם תשובות", "/worksheets"],
+            [counts.guides, "מדריכים במגזין", "/magazine"],
+            [counts.coloring, "דפי צביעה", "/coloring"],
+            [counts.games, "משחקי למידה", "/games"],
+          ] as const)
+            .filter(([n]) => n > 0)
+            .map(([n, label, href]) => (
+              <Link key={href} href={href} prefetch={false}>
+                <strong>{nf.format(n)}</strong>
+                <span>{t(label)}</span>
+              </Link>
             ))}
         </section>
         <section className="home-block" aria-labelledby="offers-title">
