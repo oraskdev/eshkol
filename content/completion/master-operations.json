@@ -1,7 +1,7 @@
 {
   "specification": "Master Completion, Growth Intelligence & Autonomous Operations, sections 1–26",
-  "verifiedAt": "2026-12-14T20:42:42.754136+00:00",
-  "verifiedRelease": "848241482d20a1db63389fc6db22514c59e94fd9",
+  "verifiedAt": "2026-12-14T21:50:43.163711+00:00",
+  "verifiedRelease": "0810679b3d36a9a5f701e55025441381a1fbedb1",
   "worksheetsAutomation": "Automation_e58f29f628588191a7618304ed85e1d5",
   "growthAutomation": "Automation_129a876ce01081918ed3114a92204970",
   "terms": "Coverage pairs without age-matched primary evidence are tracked separately. Public URLs, distinct worked prompts, explanation sections, computer capabilities and provider index membership are different measurements.",
@@ -528,25 +528,25 @@
     },
     "lessons": {
       "target": 2000,
-      "verifiedProductionCount": 2034,
+      "verifiedProductionCount": 2035,
       "remaining": 0,
-      "qualityVerification": "Eleven calendar printables link back to the Grade 3 lesson. Public filters and sitemaps checked.",
+      "qualityVerification": "Grade 1 weekly calendar lesson linked to all ten worksheets.",
       "dependencies": "Verified educational resources",
       "status": "met",
-      "productionEvidence": "content/completion/news-calendar-live.json",
+      "productionEvidence": "content/completion/grade-one-week-live.json",
       "nextAction": "Verify current production and complete remaining educational scope",
-      "lastCheckedAt": "2026-12-14T20:42:42.754136+00:00"
+      "lastCheckedAt": "2026-12-14T21:50:43.163711+00:00"
     },
     "worksheets": {
       "target": 5000,
-      "verifiedProductionCount": 5695,
+      "verifiedProductionCount": 5705,
       "remaining": 0,
-      "qualityVerification": "Verified 11 additions at four levels, 60 earlier URLs, 71 protected printables, both QR footers per document and age-matched unions. Grade-level gaps remain.",
+      "qualityVerification": "Ten new Grade 1 printable schedules. All four stages, protected PDFs, first-page previews, QR destinations and exact grade filters checked.",
       "dependencies": "Verified educational resources",
       "status": "met",
-      "productionEvidence": "content/completion/news-calendar-live.json",
+      "productionEvidence": "content/completion/grade-one-week-live.json",
       "nextAction": "Verify current production and complete remaining educational scope",
-      "lastCheckedAt": "2026-12-14T20:42:42.754136+00:00"
+      "lastCheckedAt": "2026-12-14T21:50:43.163711+00:00"
     },
     "toolsAndGames": {
       "target": 300,
@@ -605,14 +605,14 @@
     },
     "publicPagesExcludingNews": {
       "target": 9600,
-      "verifiedProductionCount": 10596,
+      "verifiedProductionCount": 10607,
       "remaining": 0,
-      "qualityVerification": "Live acceptance count excluding news. Discovery checks cover 72 worksheet and lesson URLs and five live homepage counters.",
+      "qualityVerification": "Current production acceptance count. The ten printables and one lesson passed live discovery.",
       "dependencies": "Verified educational resources",
       "status": "met",
-      "productionEvidence": "content/completion/news-calendar-live.json",
+      "productionEvidence": "content/completion/grade-one-week-live.json",
       "nextAction": "Verify current production and complete remaining educational scope",
-      "lastCheckedAt": "2026-12-14T20:42:42.754136+00:00"
+      "lastCheckedAt": "2026-12-14T21:50:43.163711+00:00"
     },
     "reviewedIntents": {
       "target": 824,
@@ -670,7 +670,7 @@
       "lastCheckedAt": "2026-12-13T11:43:04.744Z"
     }
   },
-  "deployment": "dep-dcg52c97lnhs739olcq0",
+  "deployment": "dep-dcg5v37f3r2c73ft0ih0",
   "automationReceipts": [
     {
       "id": "Automation_e58f29f628588191a7618304ed85e1d5",
@@ -2958,5 +2958,14 @@
     "remainingCells": 1276,
     "remainingExercises": 46327,
     "pendingInspectionFile": "content/completion/news-calendar-live.json#openPaths"
+  },
+  "gradeOneWeekVerification": {
+    "verifiedAt": "2026-12-14T21:50:43.163711+00:00",
+    "release": "0810679b3d36a9a5f701e55025441381a1fbedb1",
+    "report": "docs/KitaAlef-GRADE-ONE-WEEK-2026-12-14.md",
+    "evidence": "content/completion/grade-one-week-live.json",
+    "snapshot": "content/completion/worksheet-eligible-status.json",
+    "remainingCells": 1272,
+    "pendingInspectionFile": "content/completion/grade-one-week-live.json#openPaths"
   }
 }

@@ -1,0 +1,1156 @@
+{
+  "verifiedAt": "2026-12-14T21:50:43.163711+00:00",
+  "release": "0810679b3d36a9a5f701e55025441381a1fbedb1",
+  "priorRelease": "848241482d20a1db63389fc6db22514c59e94fd9",
+  "parent": "c50a6a8cb9afec1baffa38198ae16a1049d15b20",
+  "deployment": "dep-dcg5v37f3r2c73ft0ih0",
+  "servedUTC": "Mon Dec 14 21:46:42 UTC 2026",
+  "pr": "https://github.com/oraskdev/eshkol/pull/547",
+  "ci": "https://github.com/oraskdev/eshkol/actions/runs/49394278484/job/152026525594",
+  "localTests": 1475,
+  "previousWorksheetsReconciled": 71,
+  "previousEligibleCoverage": {
+    "total": 2548,
+    "satisfied": 1272,
+    "remaining": 1276,
+    "empty": 347
+  },
+  "activeEligibleCoverage": {
+    "total": 2548,
+    "satisfied": 1276,
+    "remaining": 1272,
+    "empty": 343
+  },
+  "activeSnapshot": "content/completion/worksheet-eligible-status.json",
+  "source": "https://www.gov.uk/government/publications/national-curriculum-in-england-mathematics-programmes-of-study/national-curriculum-in-england-mathematics-programmes-of-study",
+  "sourceHash": "10e838d457b8d482d8a9c2c2ea44419af8f4232efd14f349ea49c080180d8156",
+  "testedFilters": {
+    "filters": [
+      {
+        "url": "https://kitaalef.com/worksheets?band=%D7%90&subject=%D7%9C%D7%95%D7%97+%D7%A9%D7%A0%D7%94&level=",
+        "level": "",
+        "slugs": [
+          "weekday-bread",
+          "weekday-bus",
+          "weekday-keys",
+          "weekday-kite",
+          "weekday-pond",
+          "weekday-puppet",
+          "weekday-rhythm",
+          "weekday-seeds",
+          "weekday-shadows",
+          "weekday-soup"
+        ],
+        "acceptedSlugs": [
+          "weekday-puppet",
+          "weekday-shadows",
+          "weekday-bread",
+          "weekday-rhythm",
+          "weekday-pond",
+          "weekday-kite",
+          "weekday-bus",
+          "weekday-seeds",
+          "weekday-soup",
+          "weekday-keys"
+        ]
+      },
+      {
+        "url": "https://kitaalef.com/worksheets?band=%D7%90&subject=%D7%9C%D7%95%D7%97+%D7%A9%D7%A0%D7%94&level=%D7%91%D7%A1%D7%99%D7%A1",
+        "level": "בסיס",
+        "slugs": [
+          "weekday-bread",
+          "weekday-bus",
+          "weekday-keys",
+          "weekday-kite",
+          "weekday-pond",
+          "weekday-puppet",
+          "weekday-rhythm",
+          "weekday-seeds",
+          "weekday-shadows",
+          "weekday-soup"
+        ],
+        "acceptedSlugs": [
+          "weekday-puppet",
+          "weekday-shadows",
+          "weekday-bread",
+          "weekday-rhythm",
+          "weekday-pond",
+          "weekday-kite",
+          "weekday-bus",
+          "weekday-seeds",
+          "weekday-soup",
+          "weekday-keys"
+        ]
+      },
+      {
+        "url": "https://kitaalef.com/worksheets?band=%D7%90&subject=%D7%9C%D7%95%D7%97+%D7%A9%D7%A0%D7%94&level=%D7%91%D7%99%D7%A0%D7%99%D7%99%D7%9D",
+        "level": "ביניים",
+        "slugs": [
+          "weekday-bread",
+          "weekday-bus",
+          "weekday-keys",
+          "weekday-kite",
+          "weekday-pond",
+          "weekday-puppet",
+          "weekday-rhythm",
+          "weekday-seeds",
+          "weekday-shadows",
+          "weekday-soup"
+        ],
+        "acceptedSlugs": [
+          "weekday-puppet",
+          "weekday-shadows",
+          "weekday-bread",
+          "weekday-rhythm",
+          "weekday-pond",
+          "weekday-kite",
+          "weekday-bus",
+          "weekday-seeds",
+          "weekday-soup",
+          "weekday-keys"
+        ]
+      },
+      {
+        "url": "https://kitaalef.com/worksheets?band=%D7%90&subject=%D7%9C%D7%95%D7%97+%D7%A9%D7%A0%D7%94&level=%D7%99%D7%99%D7%A9%D7%95%D7%9D",
+        "level": "יישום",
+        "slugs": [
+          "weekday-bread",
+          "weekday-bus",
+          "weekday-keys",
+          "weekday-kite",
+          "weekday-pond",
+          "weekday-puppet",
+          "weekday-rhythm",
+          "weekday-seeds",
+          "weekday-shadows",
+          "weekday-soup"
+        ],
+        "acceptedSlugs": [
+          "weekday-puppet",
+          "weekday-shadows",
+          "weekday-bread",
+          "weekday-rhythm",
+          "weekday-pond",
+          "weekday-kite",
+          "weekday-bus",
+          "weekday-seeds",
+          "weekday-soup",
+          "weekday-keys"
+        ]
+      },
+      {
+        "url": "https://kitaalef.com/worksheets?band=%D7%90&subject=%D7%9C%D7%95%D7%97+%D7%A9%D7%A0%D7%94&level=%D7%94%D7%A2%D7%9E%D7%A7%D7%94",
+        "level": "העמקה",
+        "slugs": [
+          "weekday-bread",
+          "weekday-bus",
+          "weekday-keys",
+          "weekday-kite",
+          "weekday-pond",
+          "weekday-puppet",
+          "weekday-rhythm",
+          "weekday-seeds",
+          "weekday-shadows",
+          "weekday-soup"
+        ],
+        "acceptedSlugs": [
+          "weekday-puppet",
+          "weekday-shadows",
+          "weekday-bread",
+          "weekday-rhythm",
+          "weekday-pond",
+          "weekday-kite",
+          "weekday-bus",
+          "weekday-seeds",
+          "weekday-soup",
+          "weekday-keys"
+        ]
+      }
+    ],
+    "lesson": "https://kitaalef.com/learn/weekday-clues",
+    "linksFromLesson": [
+      "weekday-puppet",
+      "weekday-shadows",
+      "weekday-bread",
+      "weekday-rhythm",
+      "weekday-pond",
+      "weekday-kite",
+      "weekday-bus",
+      "weekday-seeds",
+      "weekday-soup",
+      "weekday-keys"
+    ]
+  },
+  "liveChecks": {
+    "checkedUTC": "2026-12-14T21:47:39.206260+00:00",
+    "changes": [
+      [
+        [
+          "א",
+          "לוח שנה",
+          "בסיס",
+          10
+        ],
+        10
+      ],
+      [
+        [
+          "א",
+          "לוח שנה",
+          "ביניים",
+          10
+        ],
+        10
+      ],
+      [
+        [
+          "א",
+          "לוח שנה",
+          "יישום",
+          10
+        ],
+        10
+      ],
+      [
+        [
+          "א",
+          "לוח שנה",
+          "העמקה",
+          10
+        ],
+        10
+      ]
+    ],
+    "lastmod": {
+      "https://kitaalef.com/learn/weekday-clues": "2026-12-14",
+      "https://kitaalef.com/worksheets/weekday-puppet": "2026-12-14",
+      "https://kitaalef.com/worksheets/weekday-shadows": "2026-12-14",
+      "https://kitaalef.com/worksheets/weekday-bread": "2026-12-14",
+      "https://kitaalef.com/worksheets/weekday-rhythm": "2026-12-14",
+      "https://kitaalef.com/worksheets/weekday-pond": "2026-12-14",
+      "https://kitaalef.com/worksheets/weekday-kite": "2026-12-14",
+      "https://kitaalef.com/worksheets/weekday-bus": "2026-12-14",
+      "https://kitaalef.com/worksheets/weekday-seeds": "2026-12-14",
+      "https://kitaalef.com/worksheets/weekday-soup": "2026-12-14",
+      "https://kitaalef.com/worksheets/weekday-keys": "2026-12-14"
+    },
+    "headingsAndTitles": true,
+    "previewAlt": true
+  },
+  "gradeAndLessonCatalogs": [
+    {
+      "url": "https://kitaalef.com/worksheets/grades/1",
+      "worksheetLinks": 10,
+      "linksLesson": false
+    },
+    {
+      "url": "https://kitaalef.com/learn?band=%D7%90&subject=%D7%9C%D7%95%D7%97+%D7%A9%D7%A0%D7%94",
+      "worksheetLinks": 10,
+      "linksLesson": true
+    }
+  ],
+  "publicDiscovery": "Checked 15 sitemaps and 11 requested pages. Indexing unverified.",
+  "maps": [
+    {
+      "url": "https://kitaalef.com/sitemap.xml",
+      "result": "pass"
+    },
+    {
+      "url": "https://kitaalef.com/sitemaps/site.xml",
+      "entries": 27,
+      "result": "pass"
+    },
+    {
+      "url": "https://kitaalef.com/sitemaps/learning.xml",
+      "entries": 2036,
+      "result": "pass"
+    },
+    {
+      "url": "https://kitaalef.com/sitemaps/worksheets.xml",
+      "entries": 5809,
+      "result": "pass"
+    },
+    {
+      "url": "https://kitaalef.com/sitemaps/kindergarten.xml",
+      "entries": 402,
+      "result": "pass"
+    },
+    {
+      "url": "https://kitaalef.com/sitemaps/teachers.xml",
+      "entries": 7,
+      "result": "pass"
+    },
+    {
+      "url": "https://kitaalef.com/sitemaps/parents.xml",
+      "entries": 9,
+      "result": "pass"
+    },
+    {
+      "url": "https://kitaalef.com/sitemaps/students.xml",
+      "entries": 1,
+      "result": "pass"
+    },
+    {
+      "url": "https://kitaalef.com/sitemaps/exams.xml",
+      "entries": 2,
+      "result": "pass"
+    },
+    {
+      "url": "https://kitaalef.com/sitemaps/games.xml",
+      "entries": 33,
+      "result": "pass"
+    },
+    {
+      "url": "https://kitaalef.com/sitemaps/tools.xml",
+      "entries": 272,
+      "result": "pass"
+    },
+    {
+      "url": "https://kitaalef.com/sitemaps/calendar.xml",
+      "entries": 301,
+      "result": "pass"
+    },
+    {
+      "url": "https://kitaalef.com/sitemaps/magazine.xml",
+      "entries": 2257,
+      "result": "pass"
+    },
+    {
+      "url": "https://kitaalef.com/sitemaps/news.xml",
+      "entries": 44,
+      "result": "pass"
+    },
+    {
+      "url": "https://kitaalef.com/sitemaps/recent-news.xml",
+      "entries": 41,
+      "result": "pass"
+    },
+    {
+      "url": "https://kitaalef.com/sitemaps/languages.xml",
+      "entries": 15,
+      "result": "pass"
+    }
+  ],
+  "inventory": {
+    "checked": "2026-12-14T21:47:06.666664+00:00",
+    "release": "0810679b3d36a9a5f701e55025441381a1fbedb1",
+    "distinct": 11215,
+    "files": {
+      "https://kitaalef.com/sitemaps/site.xml": 27,
+      "https://kitaalef.com/sitemaps/learning.xml": 2036,
+      "https://kitaalef.com/sitemaps/worksheets.xml": 5809,
+      "https://kitaalef.com/sitemaps/kindergarten.xml": 402,
+      "https://kitaalef.com/sitemaps/teachers.xml": 7,
+      "https://kitaalef.com/sitemaps/parents.xml": 9,
+      "https://kitaalef.com/sitemaps/students.xml": 1,
+      "https://kitaalef.com/sitemaps/exams.xml": 2,
+      "https://kitaalef.com/sitemaps/games.xml": 33,
+      "https://kitaalef.com/sitemaps/tools.xml": 272,
+      "https://kitaalef.com/sitemaps/calendar.xml": 301,
+      "https://kitaalef.com/sitemaps/magazine.xml": 2257,
+      "https://kitaalef.com/sitemaps/news.xml": 44,
+      "https://kitaalef.com/sitemaps/recent-news.xml": 41,
+      "https://kitaalef.com/sitemaps/languages.xml": 15
+    }
+  },
+  "homepage": [
+    {
+      "width": 320,
+      "counters": [
+        "2,035",
+        "5,705",
+        "2,257",
+        "400",
+        "32"
+      ],
+      "overflow": false,
+      "axe": [],
+      "visible": [
+        true,
+        true,
+        true,
+        true,
+        true
+      ]
+    },
+    {
+      "width": 390,
+      "counters": [
+        "2,035",
+        "5,705",
+        "2,257",
+        "400",
+        "32"
+      ],
+      "overflow": false,
+      "axe": [],
+      "visible": [
+        true,
+        true,
+        true,
+        true,
+        true
+      ]
+    },
+    {
+      "width": 430,
+      "counters": [
+        "2,035",
+        "5,705",
+        "2,257",
+        "400",
+        "32"
+      ],
+      "overflow": false,
+      "axe": [],
+      "visible": [
+        true,
+        true,
+        true,
+        true,
+        true
+      ]
+    },
+    {
+      "width": 768,
+      "counters": [
+        "2,035",
+        "5,705",
+        "2,257",
+        "400",
+        "32"
+      ],
+      "overflow": false,
+      "axe": [],
+      "visible": [
+        true,
+        true,
+        true,
+        true,
+        true
+      ]
+    },
+    {
+      "width": 1440,
+      "counters": [
+        "2,035",
+        "5,705",
+        "2,257",
+        "400",
+        "32"
+      ],
+      "overflow": false,
+      "axe": [],
+      "visible": [
+        true,
+        true,
+        true,
+        true,
+        true
+      ]
+    }
+  ],
+  "browser": {
+    "rows": [
+      {
+        "width": 320,
+        "rtl": true,
+        "card": true,
+        "detail": true,
+        "keyboardZoomFocus": true,
+        "saveGated": true,
+        "retryTested": true
+      },
+      {
+        "width": 390,
+        "rtl": true,
+        "card": true,
+        "detail": true,
+        "keyboardZoomFocus": true,
+        "saveGated": true,
+        "retryTested": false
+      },
+      {
+        "width": 430,
+        "rtl": true,
+        "card": true,
+        "detail": true,
+        "keyboardZoomFocus": true,
+        "saveGated": true,
+        "retryTested": false
+      },
+      {
+        "width": 768,
+        "rtl": true,
+        "card": true,
+        "detail": true,
+        "keyboardZoomFocus": true,
+        "saveGated": true,
+        "retryTested": false
+      },
+      {
+        "width": 1440,
+        "rtl": true,
+        "card": true,
+        "detail": true,
+        "keyboardZoomFocus": true,
+        "saveGated": true,
+        "retryTested": false
+      }
+    ],
+    "axe": [
+      {
+        "url": "https://kitaalef.com/worksheets?band=%D7%90&subject=%D7%9C%D7%95%D7%97+%D7%A9%D7%A0%D7%94",
+        "passed": 28,
+        "violations": [],
+        "manual": [
+          "color-contrast",
+          "label-content-name-mismatch"
+        ]
+      },
+      {
+        "url": "https://kitaalef.com/worksheets/weekday-puppet",
+        "passed": 28,
+        "violations": [],
+        "manual": [
+          "color-contrast",
+          "label-content-name-mismatch"
+        ]
+      },
+      {
+        "url": "https://kitaalef.com/learn/weekday-clues",
+        "passed": 26,
+        "violations": [],
+        "manual": [
+          "color-contrast",
+          "label-content-name-mismatch"
+        ]
+      }
+    ]
+  },
+  "details": [
+    {
+      "slug": "weekday-puppet",
+      "keyboardZoomAndFocus": true,
+      "title": "אצל מי ישנה הבובה?",
+      "width": 320,
+      "alt": "העמוד הראשון של אצל מי ישנה הבובה? עם סימן המים של KitaAlef",
+      "violations": [],
+      "manual": [
+        "color-contrast",
+        "label-content-name-mismatch"
+      ]
+    },
+    {
+      "slug": "weekday-shadows",
+      "keyboardZoomAndFocus": true,
+      "title": "שלוש תמונות של צל",
+      "width": 320,
+      "alt": "העמוד הראשון של שלוש תמונות של צל עם סימן המים של KitaAlef",
+      "violations": [],
+      "manual": [
+        "color-contrast",
+        "label-content-name-mismatch"
+      ]
+    },
+    {
+      "slug": "weekday-bread",
+      "keyboardZoomAndFocus": true,
+      "title": "פתקים על קופסת הלחם",
+      "width": 320,
+      "alt": "העמוד הראשון של פתקים על קופסת הלחם עם סימן המים של KitaAlef",
+      "violations": [],
+      "manual": [
+        "color-contrast",
+        "label-content-name-mismatch"
+      ]
+    },
+    {
+      "slug": "weekday-rhythm",
+      "keyboardZoomAndFocus": true,
+      "title": "תוף, פעמון ויום של שקט",
+      "width": 320,
+      "alt": "העמוד הראשון של תוף, פעמון ויום של שקט עם סימן המים של KitaAlef",
+      "violations": [],
+      "manual": [
+        "color-contrast",
+        "label-content-name-mismatch"
+      ]
+    },
+    {
+      "slug": "weekday-pond",
+      "keyboardZoomAndFocus": true,
+      "title": "הברווזון החביא את היום",
+      "width": 320,
+      "alt": "העמוד הראשון של הברווזון החביא את היום עם סימן המים של KitaAlef",
+      "violations": [],
+      "manual": [
+        "color-contrast",
+        "label-content-name-mismatch"
+      ]
+    },
+    {
+      "slug": "weekday-kite",
+      "keyboardZoomAndFocus": true,
+      "title": "עפיפון בין שני שבועות",
+      "width": 320,
+      "alt": "העמוד הראשון של עפיפון בין שני שבועות עם סימן המים של KitaAlef",
+      "violations": [],
+      "manual": [
+        "color-contrast",
+        "label-content-name-mismatch"
+      ]
+    },
+    {
+      "slug": "weekday-bus",
+      "keyboardZoomAndFocus": true,
+      "title": "איזה אוטובוס מגיע מחר?",
+      "width": 320,
+      "alt": "העמוד הראשון של איזה אוטובוס מגיע מחר? עם סימן המים של KitaAlef",
+      "violations": [],
+      "manual": [
+        "color-contrast",
+        "label-content-name-mismatch"
+      ]
+    },
+    {
+      "slug": "weekday-seeds",
+      "keyboardZoomAndFocus": true,
+      "title": "התאריך של הנבט",
+      "width": 320,
+      "alt": "העמוד הראשון של התאריך של הנבט עם סימן המים של KitaAlef",
+      "violations": [],
+      "manual": [
+        "color-contrast",
+        "label-content-name-mismatch"
+      ]
+    },
+    {
+      "slug": "weekday-soup",
+      "keyboardZoomAndFocus": true,
+      "title": "מרק בשלושה פתקים",
+      "width": 320,
+      "alt": "העמוד הראשון של מרק בשלושה פתקים עם סימן המים של KitaAlef",
+      "violations": [],
+      "manual": [
+        "color-contrast",
+        "label-content-name-mismatch"
+      ]
+    },
+    {
+      "slug": "weekday-keys",
+      "keyboardZoomAndFocus": true,
+      "title": "המפתח לחדר התחפושות",
+      "width": 320,
+      "alt": "העמוד הראשון של המפתח לחדר התחפושות עם סימן המים של KitaAlef",
+      "violations": [],
+      "manual": [
+        "color-contrast",
+        "label-content-name-mismatch"
+      ]
+    }
+  ],
+  "installed": {
+    "release": "0810679b3d36a9a5f701e55025441381a1fbedb1",
+    "manifestId": "https://kitaalef.com/",
+    "registration": {
+      "badgeCount": 0,
+      "fileHandlers": []
+    },
+    "pages": [
+      {
+        "name": "installed-pwa-navigation",
+        "url": "https://kitaalef.com/worksheets?band=%D7%90&subject=%D7%9C%D7%95%D7%97+%D7%A9%D7%A0%D7%94",
+        "width": 420,
+        "standalone": true
+      },
+      {
+        "name": "installed-pwa-worksheet",
+        "url": "https://kitaalef.com/worksheets/weekday-puppet",
+        "width": 420,
+        "standalone": true
+      },
+      {
+        "name": "installed-pwa-registration",
+        "url": "https://kitaalef.com/worksheets/weekday-puppet",
+        "width": 420,
+        "standalone": true
+      }
+    ]
+  },
+  "access": {
+    "anonymousAction": 401,
+    "anonymousPDF": 401,
+    "peerPDF": 403,
+    "ownerPDF": 200,
+    "cache": "no-store"
+  },
+  "pdfs": [
+    {
+      "slug": "weekday-puppet",
+      "tasks": 4,
+      "pages": 2,
+      "qr": [
+        {
+          "page": 1,
+          "url": "https://kitaalef.com/worksheets/weekday-puppet"
+        },
+        {
+          "page": 2,
+          "url": "https://kitaalef.com/worksheets/weekday-puppet"
+        }
+      ],
+      "signedContentHash": "ae0041c1aaabbf9dae2ac7cde8a893ee43d0202bf318ca91aea4b79008e1b0ab",
+      "previewHash": "8df127d7ccffe181a3acdc6f760ee6ee3fb985dfa2c17c02fb64a39a46dea4ae",
+      "bodyPixelDifference": 0.819,
+      "watermarks": 2,
+      "logos": 2,
+      "curriculumLinks": 2,
+      "unclipped": true,
+      "previewQR": "https://kitaalef.com/worksheets/weekday-puppet"
+    },
+    {
+      "slug": "weekday-shadows",
+      "tasks": 4,
+      "pages": 2,
+      "qr": [
+        {
+          "page": 1,
+          "url": "https://kitaalef.com/worksheets/weekday-shadows"
+        },
+        {
+          "page": 2,
+          "url": "https://kitaalef.com/worksheets/weekday-shadows"
+        }
+      ],
+      "signedContentHash": "0109283064e8ef8d94f7fbffcd6e99ceb1c33136fbc9355641bdded4d8a9e202",
+      "previewHash": "28b6368f92cdd52ae40da4c3c167ebdb4b4d78a1ae896388970fd03701f1ccb9",
+      "bodyPixelDifference": 0.819,
+      "watermarks": 2,
+      "logos": 2,
+      "curriculumLinks": 2,
+      "unclipped": true,
+      "previewQR": "https://kitaalef.com/worksheets/weekday-shadows"
+    },
+    {
+      "slug": "weekday-bread",
+      "tasks": 4,
+      "pages": 2,
+      "qr": [
+        {
+          "page": 1,
+          "url": "https://kitaalef.com/worksheets/weekday-bread"
+        },
+        {
+          "page": 2,
+          "url": "https://kitaalef.com/worksheets/weekday-bread"
+        }
+      ],
+      "signedContentHash": "0b543f5b83e9eb20ae06d85e4b6afffee26f84e90562d6ea88eca51c1988b393",
+      "previewHash": "f5966aa956daa8ff972891826d40e793a2a033c30c5a16df8291cbb495ab9b90",
+      "bodyPixelDifference": 0.877,
+      "watermarks": 2,
+      "logos": 2,
+      "curriculumLinks": 2,
+      "unclipped": true,
+      "previewQR": "https://kitaalef.com/worksheets/weekday-bread"
+    },
+    {
+      "slug": "weekday-rhythm",
+      "tasks": 4,
+      "pages": 2,
+      "qr": [
+        {
+          "page": 1,
+          "url": "https://kitaalef.com/worksheets/weekday-rhythm"
+        },
+        {
+          "page": 2,
+          "url": "https://kitaalef.com/worksheets/weekday-rhythm"
+        }
+      ],
+      "signedContentHash": "0538b25c4f0b6d5f9fb25c5ec5aa677f7e7830ed3fcf4de4dc93ef67af76d76e",
+      "previewHash": "cb2bf69d280e7418b37c6b61a91b2ce3db58ccf21019fc5edbaa6af39fe21840",
+      "bodyPixelDifference": 0.806,
+      "watermarks": 2,
+      "logos": 2,
+      "curriculumLinks": 2,
+      "unclipped": true,
+      "previewQR": "https://kitaalef.com/worksheets/weekday-rhythm"
+    },
+    {
+      "slug": "weekday-pond",
+      "tasks": 4,
+      "pages": 2,
+      "qr": [
+        {
+          "page": 1,
+          "url": "https://kitaalef.com/worksheets/weekday-pond"
+        },
+        {
+          "page": 2,
+          "url": "https://kitaalef.com/worksheets/weekday-pond"
+        }
+      ],
+      "signedContentHash": "f11bc252be3331df359563edfab176d36f2441892dc6e87f3c41a0171c8638df",
+      "previewHash": "68aa7a412a3f423fd4baa150689fc73e72e21cb3a5b18bf386a7137d2f75fb71",
+      "bodyPixelDifference": 0.825,
+      "watermarks": 2,
+      "logos": 2,
+      "curriculumLinks": 2,
+      "unclipped": true,
+      "previewQR": "https://kitaalef.com/worksheets/weekday-pond"
+    },
+    {
+      "slug": "weekday-kite",
+      "tasks": 4,
+      "pages": 2,
+      "qr": [
+        {
+          "page": 1,
+          "url": "https://kitaalef.com/worksheets/weekday-kite"
+        },
+        {
+          "page": 2,
+          "url": "https://kitaalef.com/worksheets/weekday-kite"
+        }
+      ],
+      "signedContentHash": "eb30c66432c0552f494a85c8e359ad6796e02c7619cc8119c4b14482efc9f81f",
+      "previewHash": "5af6e407f2304fbe912774d3643c09de270f40cfc828070b6b5bf619e242270e",
+      "bodyPixelDifference": 0.787,
+      "watermarks": 2,
+      "logos": 2,
+      "curriculumLinks": 2,
+      "unclipped": true,
+      "previewQR": "https://kitaalef.com/worksheets/weekday-kite"
+    },
+    {
+      "slug": "weekday-bus",
+      "tasks": 4,
+      "pages": 2,
+      "qr": [
+        {
+          "page": 1,
+          "url": "https://kitaalef.com/worksheets/weekday-bus"
+        },
+        {
+          "page": 2,
+          "url": "https://kitaalef.com/worksheets/weekday-bus"
+        }
+      ],
+      "signedContentHash": "251461cfce09e00a7a85d887eda7dfb5a2a2b2f4a0242e23d410f6e0c8fc4061",
+      "previewHash": "ebdf065687c41eb519e7b0191a7c18318581d7aa3af07367c50413bddae1dd55",
+      "bodyPixelDifference": 0.847,
+      "watermarks": 2,
+      "logos": 2,
+      "curriculumLinks": 2,
+      "unclipped": true,
+      "previewQR": "https://kitaalef.com/worksheets/weekday-bus"
+    },
+    {
+      "slug": "weekday-seeds",
+      "tasks": 4,
+      "pages": 2,
+      "qr": [
+        {
+          "page": 1,
+          "url": "https://kitaalef.com/worksheets/weekday-seeds"
+        },
+        {
+          "page": 2,
+          "url": "https://kitaalef.com/worksheets/weekday-seeds"
+        }
+      ],
+      "signedContentHash": "8f09e94d9990a5bb10d9699782491f41acb02f9d5db18aa49125f59fed5da109",
+      "previewHash": "7007eda8bec00f2c6a309ac7724ffcde15a012c9d8114f1e59e323316b70a1d5",
+      "bodyPixelDifference": 0.836,
+      "watermarks": 2,
+      "logos": 2,
+      "curriculumLinks": 2,
+      "unclipped": true,
+      "previewQR": "https://kitaalef.com/worksheets/weekday-seeds"
+    },
+    {
+      "slug": "weekday-soup",
+      "tasks": 4,
+      "pages": 2,
+      "qr": [
+        {
+          "page": 1,
+          "url": "https://kitaalef.com/worksheets/weekday-soup"
+        },
+        {
+          "page": 2,
+          "url": "https://kitaalef.com/worksheets/weekday-soup"
+        }
+      ],
+      "signedContentHash": "b44f096e2168a205219d7f4ab8f53824d2fdbc454e47a5720ee34aec0a7e121a",
+      "previewHash": "986de410ef9508bc7f5f91bf6ad42f0fe8fffad2238bf190638a2ab6eba1f7a2",
+      "bodyPixelDifference": 0.844,
+      "watermarks": 2,
+      "logos": 2,
+      "curriculumLinks": 2,
+      "unclipped": true,
+      "previewQR": "https://kitaalef.com/worksheets/weekday-soup"
+    },
+    {
+      "slug": "weekday-keys",
+      "tasks": 4,
+      "pages": 2,
+      "qr": [
+        {
+          "page": 1,
+          "url": "https://kitaalef.com/worksheets/weekday-keys"
+        },
+        {
+          "page": 2,
+          "url": "https://kitaalef.com/worksheets/weekday-keys"
+        }
+      ],
+      "signedContentHash": "1a2bd17bc05361e4085ec9cc68ec97cf3f611968a7b9250a2a9181ce0ea5c90e",
+      "previewHash": "cfe69640436a5b7d0404dc564cb463c6029e31833876507cc7dc4abb8afd1ac1",
+      "bodyPixelDifference": 0.825,
+      "watermarks": 2,
+      "logos": 2,
+      "curriculumLinks": 2,
+      "unclipped": true,
+      "previewQR": "https://kitaalef.com/worksheets/weekday-keys"
+    }
+  ],
+  "openPaths": [
+    "/ar/news",
+    "/ar/news/bampfa-film-archive-class",
+    "/ar/news/berkeley-clocks-in-orbit",
+    "/ar/news/berkeley-ukraine-library-search",
+    "/ar/news/boise-baja-team-clock",
+    "/ar/news/braude-ai-exponential-growth-class",
+    "/ar/news/braude-patent-application-headline",
+    "/ar/news/cordoba-ai-historical-spelling",
+    "/ar/news/ecu-score-scholarships",
+    "/ar/news/rise-research-school-day",
+    "/ar/news/uwf-fisheries-robot-hand",
+    "/ar/stock-market-for-kids",
+    "/ar/stock-market-for-kids/charts",
+    "/en/news",
+    "/en/news/bampfa-film-archive-class",
+    "/en/news/berkeley-clocks-in-orbit",
+    "/en/news/berkeley-ukraine-library-search",
+    "/en/news/boise-baja-team-clock",
+    "/en/news/braude-ai-exponential-growth-class",
+    "/en/news/braude-patent-application-headline",
+    "/en/news/cordoba-ai-historical-spelling",
+    "/en/news/ecu-score-scholarships",
+    "/en/news/rise-research-school-day",
+    "/en/news/uwf-fisheries-robot-hand",
+    "/en/stock-market-for-kids",
+    "/en/stock-market-for-kids/charts",
+    "/games/ten-bus",
+    "/learn/calendar-month-lengths",
+    "/learn/change-from-fifty-count-up",
+    "/learn/change-from-twenty-shekels",
+    "/learn/circle-area-radius",
+    "/learn/cooling-intervals",
+    "/learn/coordinate-reflection",
+    "/learn/count-on-from-bigger-addend",
+    "/learn/cube-edge-doubling",
+    "/learn/cylinder-label-lateral-area",
+    "/learn/days-between-dates",
+    "/learn/degrees-minutes-seconds-map",
+    "/learn/distance-two-points-pythagoras",
+    "/learn/division-question-units",
+    "/learn/double-one-halve-other",
+    "/learn/ean-thirteen-check-digit",
+    "/learn/elapsed-minutes-within-hour",
+    "/learn/equal-groups-times-story",
+    "/learn/equals-sign-both-sides",
+    "/learn/even-odd-pairs",
+    "/learn/first-number-notebook",
+    "/learn/fraction-units-and-wholes",
+    "/learn/gamblers-fallacy-coin-streak",
+    "/learn/grade-one-shapes-on-the-paper-table",
+    "/learn/grade-two-rectangle-rows-and-shares",
+    "/learn/greater-less-signs-crocodile",
+    "/learn/groups-and-products",
+    "/learn/halve-tens-and-ones-separately",
+    "/learn/hundreds-regroup-as-tens",
+    "/learn/inverse-proportion-pumps-hours",
+    "/learn/israeli-coins-make-amount",
+    "/learn/linear-equation-with-brackets",
+    "/learn/make-ten-bridge-addition",
+    "/learn/mean-from-data-tables",
+    "/learn/minutes-to-next-hour",
+    "/learn/near-doubles-add-one",
+    "/learn/negative-base-square-order",
+    "/learn/number-line-hops-to-twenty",
+    "/learn/odd-plus-odd-makes-even",
+    "/learn/order-of-discounts",
+    "/learn/parallel-line-similar-triangles",
+    "/learn/percent-up-then-down",
+    "/learn/polygon-interior-angle-sum",
+    "/learn/pythagoras-diagonal-shortcut",
+    "/learn/pythagoras-ladder-wall",
+    "/learn/pythagorean-converse-right-angle",
+    "/learn/ratio-and-reference-whole",
+    "/learn/reading-school-timetables",
+    "/learn/rel-freq-estimate",
+    "/learn/rhythm-phase",
+    "/learn/ring-area-annulus",
+    "/learn/same-numerator-compare",
+    "/learn/scientific-notation-multiply",
+    "/learn/scientific-notation-powers-ten",
+    "/learn/similar-triangles-shadow-height",
+    "/learn/skip-count-by-fives-ones-digit",
+    "/learn/subtract-down-through-ten",
+    "/learn/take-away-subtraction-story",
+    "/learn/two-coins-sample-space",
+    "/learn/two-dice-difference-table",
+    "/learn/two-dice-sum-table",
+    "/learn/two-digit-strategies",
+    "/learn/weekday-clues",
+    "/magazine/family-daycare-handover",
+    "/magazine/first-garden-photo-route",
+    "/magazine/first-grade-reading-pause",
+    "/magazine/grade-three-soil-observation",
+    "/magazine/kindergarten-pack-by-clue",
+    "/magazine/preschool-sound-delivery",
+    "/magazine/private-garden-compare-days",
+    "/magazine/second-grade-change-at-kiosk",
+    "/news",
+    "/news/bampfa-film-archive-class",
+    "/news/berkeley-clocks-in-orbit",
+    "/news/berkeley-ukraine-library-search",
+    "/news/boise-baja-team-clock",
+    "/news/braude-ai-exponential-growth-class",
+    "/news/braude-patent-application-headline",
+    "/news/cordoba-ai-historical-spelling",
+    "/news/ecu-score-scholarships",
+    "/news/editorial",
+    "/news/rise-research-school-day",
+    "/news/uwf-fisheries-robot-hand",
+    "/parents/gan-hova",
+    "/parents/gan-prati",
+    "/parents/gan-trom-hova",
+    "/parents/gan-trom-trom-hova",
+    "/parents/kita-alef",
+    "/parents/kita-bet",
+    "/parents/kita-gimel",
+    "/parents/mishpahton",
+    "/ru/news",
+    "/ru/news/bampfa-film-archive-class",
+    "/ru/news/berkeley-clocks-in-orbit",
+    "/ru/news/berkeley-ukraine-library-search",
+    "/ru/news/boise-baja-team-clock",
+    "/ru/news/braude-ai-exponential-growth-class",
+    "/ru/news/braude-patent-application-headline",
+    "/ru/news/cordoba-ai-historical-spelling",
+    "/ru/news/ecu-score-scholarships",
+    "/ru/news/rise-research-school-day",
+    "/ru/news/uwf-fisheries-robot-hand",
+    "/ru/stock-market-for-kids",
+    "/ru/stock-market-for-kids/charts",
+    "/stock-market-for-kids",
+    "/stock-market-for-kids/charts",
+    "/worksheets/aquarium-fill-line",
+    "/worksheets/calendar-art",
+    "/worksheets/calendar-bridges",
+    "/worksheets/calendar-bus",
+    "/worksheets/calendar-camp",
+    "/worksheets/calendar-clubs",
+    "/worksheets/calendar-garden",
+    "/worksheets/calendar-library",
+    "/worksheets/calendar-parcels",
+    "/worksheets/calendar-post",
+    "/worksheets/calendar-theatre",
+    "/worksheets/fairness-of-two-wheels",
+    "/worksheets/garden-drip-test",
+    "/worksheets/garden-seed-trays",
+    "/worksheets/grid-bike-meeting",
+    "/worksheets/grid-festival-shift",
+    "/worksheets/grid-harbour-beacons",
+    "/worksheets/grid-lake-fold",
+    "/worksheets/grid-market-detour",
+    "/worksheets/grid-orchard-fence",
+    "/worksheets/grid-park-inset",
+    "/worksheets/grid-picnic-plots",
+    "/worksheets/grid-river-crossing",
+    "/worksheets/grid-trail-scale",
+    "/worksheets/kiln-clay-cutting",
+    "/worksheets/layered-cube-exhibit",
+    "/worksheets/library-display-draw",
+    "/worksheets/mean-archive-boxes",
+    "/worksheets/mean-choir-groups",
+    "/worksheets/mean-courtyard",
+    "/worksheets/mean-missing-walk",
+    "/worksheets/mean-parcel-edit",
+    "/worksheets/mean-reading-club",
+    "/worksheets/mean-relay-jumps",
+    "/worksheets/mean-scale-check",
+    "/worksheets/mean-seed-trays",
+    "/worksheets/mean-weather-log",
+    "/worksheets/missing-box-height",
+    "/worksheets/months-bakery",
+    "/worksheets/months-journal",
+    "/worksheets/months-mosaic",
+    "/worksheets/months-observatory",
+    "/worksheets/months-orchard",
+    "/worksheets/months-repairs",
+    "/worksheets/months-shifts",
+    "/worksheets/months-stamps",
+    "/worksheets/months-tickets",
+    "/worksheets/months-trail",
+    "/worksheets/months-weekends",
+    "/worksheets/museum-audio-choices",
+    "/worksheets/orchard-crate-packing",
+    "/worksheets/packing-same-volume",
+    "/worksheets/paired-spinner-sums",
+    "/worksheets/picnic-drink-station",
+    "/worksheets/rain-barrel-transfer",
+    "/worksheets/relay-order-lottery",
+    "/worksheets/rover-distance-draw",
+    "/worksheets/stairs-of-unit-blocks",
+    "/worksheets/studio-light-pairs",
+    "/worksheets/tile-bag-protocol",
+    "/worksheets/time-clock-repair",
+    "/worksheets/time-ferry-connection",
+    "/worksheets/time-library-desk",
+    "/worksheets/time-mobile-library",
+    "/worksheets/time-museum-buses",
+    "/worksheets/time-oven-batches",
+    "/worksheets/time-relay-clock",
+    "/worksheets/time-studio-overlap",
+    "/worksheets/time-theatre-reset",
+    "/worksheets/time-water-turns",
+    "/worksheets/weather-station-simulation",
+    "/worksheets/weekday-bread",
+    "/worksheets/weekday-bus",
+    "/worksheets/weekday-keys",
+    "/worksheets/weekday-kite",
+    "/worksheets/weekday-pond",
+    "/worksheets/weekday-puppet",
+    "/worksheets/weekday-rhythm",
+    "/worksheets/weekday-seeds",
+    "/worksheets/weekday-shadows",
+    "/worksheets/weekday-soup"
+  ],
+  "search": {
+    "render": "dep-dcg5v37f3r2c73ft0ih0",
+    "switch": "Monitoring returned temporary 502 responses during the service switch and recovered on the intended SHA.",
+    "dateUTC": "2026-12-14",
+    "google": {
+      "sitemapSubmissionTime": "06:30:04",
+      "submittedSitemaps": 1,
+      "inspectionBatches": 8,
+      "urlsPerBatch": 150,
+      "lastRun": "01:28:45",
+      "indexedAtLastRun": 2573,
+      "inventoryAtLastRun": 11060,
+      "beforeRelease": true
+    },
+    "indexNow": {
+      "priorRun": "21:11:06",
+      "priorKnown": 11204,
+      "priorSubmitted": 0
+    },
+    "note": "Render logs for 14 December UTC show eight batches of 150 Search Console inspections ending at 01:28:45. The last snapshot contained 2,573 indexed URLs among 11,060 then known. The existing Google job reported one sitemap submitted at 06:30:04. These receipts predate the Grade 1 release. The prior IndexNow job at 21:11:06 submitted zero new URLs and knew 11,204. No new release receipt observed by 21:50 UTC. Keep all eleven URLs pending in the existing capped jobs."
+  }
+}
