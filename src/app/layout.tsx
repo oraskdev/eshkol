@@ -1,3 +1,5 @@
+import { getPublication } from "@/lib/editorial/read";
+import { editionsFor } from "@/lib/editorial/news-editions";
 import type { Metadata, Viewport } from "next";
 import "./globals.css";
 import { SITE } from "@/lib/public-site";
@@ -34,11 +36,14 @@ export const viewport: Viewport = {
 
 export default async function RootLayout({ children }: { children: React.ReactNode }) {
   const [locale, path] = await Promise.all([getLocale(), getPath()]);
+  const slug = /^\/news\/([a-z0-9-]+)$/.exec(path)?.[1];
+  const row = slug && slug !== "editorial" ? await getPublication("news",slug) : null;
+  const translated = isTranslated(path) || (row && editionsFor(row));
   return (
     <html lang={locale} dir={dirOf(locale)}>
       <head>
         {publicBrowsingPath(path) && <script id="kita-gtm" dangerouslySetInnerHTML={{ __html: gtmHeadSnippet() }} />}
-        {isTranslated(path) ? (
+        {translated ? (
           <>
             {LOCALES.map((l) => (
               <link key={l} rel="alternate" hrefLang={l} href={SITE + localePath(l, path)} />

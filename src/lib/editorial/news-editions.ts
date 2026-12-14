@@ -1,0 +1,36 @@
+import { createHash } from "node:crypto";
+import translations from "../../../content/news/editions.json";
+import { LOCALES, type Locale } from "../i18n/config";
+
+export const newsAuthor = "KitaAlef Team";
+export const newsFeed = (lang: Locale) => "/rss/news" + (lang === "he" ? "" : "-" + lang) + ".xml";
+
+type Original = { slug: string; title: string; intro: string; sections: unknown };
+type Edition = (typeof translations)[keyof typeof translations];
+const catalogue: Readonly<Record<string, Edition>> = translations;
+
+// Only call with a public, published row. Revisions invalidate every
+// translation until editors have reviewed and rebound the corrected text.
+export function originalDigest(row: Original) {
+  if (!Array.isArray(row.sections)) return "";
+  const sections = row.sections.map(s => [s?.heading, s?.text]);
+  return createHash("sha256").update(JSON.stringify([row.title,row.intro,sections])).digest("hex");
+}
+export function editionsFor(row: Original) {
+  if (!Object.hasOwn(catalogue, row.slug)) return null;
+  const entry = catalogue[row.slug];
+  return entry.digest === originalDigest(row) ? entry : null;
+}
+export function newsCopy<T extends Original>(row:T, locale:Locale): T | null {
+  if (locale === "he") return row;
+  const translations = editionsFor(row);
+  return translations ? { ...row, ...translations[locale] } : null;
+}
+export function publicationVariants<T extends Original & {channel:string}>(row:T) {
+  const entry = row.channel === "news" ? editionsFor(row) : null;
+  const languages: readonly Locale[] = entry ? LOCALES : ["he"];
+  return languages.map(language=>({
+    ...row, language, title: language === "he" ? row.title : entry![language].title,
+    revised: language === "he" ? null : entry!.revised,
+  }));
+}

@@ -2,7 +2,7 @@ import { spawn } from "node:child_process";
 import path from "node:path";
 import { prisma } from "@/lib/db";
 import { storage } from "@/lib/storage";
-import { IMAGE_RATIOS, WATERMARK_REVISION, type ImageRatio } from "@/lib/editorial/images";
+import { coverVersion, IMAGE_RATIOS, WATERMARK_REVISION, type ImageRatio } from "@/lib/editorial/images";
 
 // Must match COVER_REVISION in scripts/editorial/render-image.mjs.
 const COVER_REVISION = "c2";
@@ -53,7 +53,7 @@ export async function GET(req: Request, { params }: { params: Promise<{ slug: st
   });
   if (!pub) return new Response(null, { status: 404 });
   const image = await prisma.editorialImage.findUnique({ where: { slug }, select: { path: true, version: true } });
-  const key = "editorial-crops/" + slug + "/" + ratio + "-" + (image ? image.version + "-" + WATERMARK_REVISION : COVER_REVISION) + ".webp";
+  const key = "editorial-crops/" + slug + "/" + ratio + "-" + (image ? image.version + "-" + WATERMARK_REVISION : coverVersion(slug) ?? COVER_REVISION) + ".webp";
   let body = await storage.get(key);
   if (!body) {
     await render(key, image ? ["crops", image.path, slug, image.version, ratio] : ["cover", slug, pub.category, ratio]).catch(() => undefined);

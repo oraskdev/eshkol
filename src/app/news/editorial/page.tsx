@@ -17,6 +17,7 @@ export default async function Page() {
     <SiteFrame>
       <article className="library">
         <h1>{t("המערכת, המקורות והתיקונים")}</h1>
+        <p lang="en" dir="ltr">KitaAlef Team</p>
         <h2>{t("מי מפרסם?")}</h2>
         <p>
           {t("האתר מופעל בידי")} {t(OPERATOR)}.{" "}

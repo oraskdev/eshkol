@@ -8,6 +8,8 @@ import { createHash } from "node:crypto";
 import { mkdir, readFile, rename, rm, writeFile } from "node:fs/promises";
 import path from "node:path";
 import sharp from "sharp";
+import { createRequire } from "node:module";
+const covers = createRequire(import.meta.url)("../../content/news/art/versions.json");
 
 sharp.cache(false);
 sharp.concurrency(1);
@@ -88,17 +90,24 @@ async function crops(master, slug, tag, requested) {
 }
 // Section artwork with a slug-derived hue, mirror and crop: unique per story until it is illustrated.
 async function cover(slug, category, requested) {
-  const file = path.join(process.cwd(), "public/editorial", (CATEGORIES.has(category) ? category : "enrichment") + ".webp");
-  const hash = createHash("sha256").update(slug).digest();
-  let img = sharp(await readFile(file)).modulate({ hue: (hash[0] % 70) - 35, saturation: 0.9 + (hash[1] % 30) / 100 });
-  if (hash[2] % 2) img = img.flop();
-  const base = await img.resize(1400, 735, { fit: "cover" }).toBuffer();
-  const dx = hash[3] % 120, dy = hash[4] % 60;
-  const art = await sharp(base).extract({ left: dx, top: dy, width: 1280, height: 675 }).toBuffer();
+  const custom = Object.hasOwn(covers, slug);
+  const revision = custom ? covers[slug] : COVER_REVISION;
+  let art;
+  if (custom) {
+    art = await readFile(path.join(process.cwd(), "content/news/art", slug + ".svg"));
+  } else {
+    const file = path.join(process.cwd(), "public/editorial", (CATEGORIES.has(category) ? category : "enrichment") + ".webp");
+    const hash = createHash("sha256").update(slug).digest();
+    let img = sharp(await readFile(file)).modulate({ hue: (hash[0] % 70) - 35, saturation: 0.9 + (hash[1] % 30) / 100 });
+    if (hash[2] % 2) img = img.flop();
+    const base = await img.resize(1400, 735, { fit: "cover" }).toBuffer();
+    const dx = hash[3] % 120, dy = hash[4] % 60;
+    art = await sharp(base).extract({ left: dx, top: dy, width: 1280, height: 675 }).toBuffer();
+  }
   for (const [ratio, [w, h]] of variants(requested)) {
     const fitted = await sharp(art).resize(w, h, { fit: "cover", position: "centre" }).toBuffer();
     const out = await (await watermark(fitted, w, h)).webp({ quality: 80 }).toBuffer();
-    await put("editorial-crops/" + slug + "/" + ratio + "-" + COVER_REVISION + ".webp", out);
+    await put("editorial-crops/" + slug + "/" + ratio + "-" + revision + ".webp", out);
   }
 }
 
