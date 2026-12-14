@@ -45,6 +45,10 @@ export function practicePrompts(slug: string): PracticePrompt[] {
 }
 
 const middleTopics = {
+  "order-of-discounts": "סדר ההנחות",
+  "rhythm-phase": "מחזורים ומקצבים",
+  "circle-area-radius": "שטח העיגול וחלקיו",
+  "gamblers-fallacy-coin-streak": "רצפים והסתברות בהטלת מטבע",
   "cooling-intervals": "קצב קירור ממוצע",
   "polygon-interior-angle-sum": "זוויות במצולעים",
   "linear-equation-with-brackets": "משוואות וסוגריים",

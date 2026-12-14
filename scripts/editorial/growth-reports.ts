@@ -1,11 +1,11 @@
+import { closedWindow } from "../../src/lib/growth/closed-reports";
 import type { PrismaClient } from "@prisma/client";
 const DAY=86_400_000;
 // Closed UTC periods only. Stable primary keys make overlapping or retried runs idempotent.
 export async function growthReports(db:PrismaClient,now=new Date()){
   const midnight=new Date(now.toISOString().slice(0,10)+"T00:00:00Z");
-  const monday=new Date(+midnight-((midnight.getUTCDay()+6)%7)*DAY);
-  for(const [period,end,length] of [["daily",midnight,1],["weekly",monday,7]] as const){
-    const start=new Date(+end-length*DAY),key=period+"-"+start.toISOString().slice(0,10);
+  for(const period of ["daily","weekly"] as const){
+    const {start, end, key} = closedWindow(period, now);
     if(await db.growthReport.findUnique({where:{key},select:{key:true}}))continue;
     const datetime={gte:start,lt:end},day={gte:start.toISOString().slice(0,10),lt:end.toISOString().slice(0,10)};
     const [signals,registrations,news,published,charges,conversions,queued]=await Promise.all([
