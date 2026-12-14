@@ -33,6 +33,14 @@ export function measurementPractice(slug: string) {
   return Object.hasOwn(lessons, slug) ? lessons[slug as keyof typeof lessons] : [];
 }
 
+export function practiceCounts(slug: string) {
+  const tasks = measurementPractice(slug);
+  return {
+    practiceCount: tasks.length,
+    hintCount: tasks.filter(task => "hint" in task && !!task.hint).length,
+  };
+}
+
 // Only these two fields may cross the server/client boundary. Keep the worked
 // solutions in the protected print path, even for tasks that have no hint.
 export type PracticePrompt = { prompt: string; hint?: string };
@@ -45,6 +53,10 @@ export function practicePrompts(slug: string): PracticePrompt[] {
 }
 
 const middleTopics = {
+  "negative-base-square-order": "סימנים וסוגריים בחזקות",
+  "scientific-notation-powers-ten": "קריאת כתיב מדעי",
+  "scientific-notation-multiply": "כפל בכתיב מדעי",
+  "ean-thirteen-check-digit": "ספרת ביקורת בברקוד",
   "order-of-discounts": "סדר ההנחות",
   "rhythm-phase": "מחזורים ומקצבים",
   "circle-area-radius": "שטח העיגול וחלקיו",
