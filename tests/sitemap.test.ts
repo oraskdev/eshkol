@@ -113,6 +113,8 @@ it("exposes the editorial modification date for revised measurement material acr
     ["tools", "/tools/displaced-volume-per-object", "2026-12-05"],
     ["parents", "/parents/kita-alef", "2026-12-14"],
     ["parents", "/parents/kita-bet", "2026-12-14"],
+    ["learning", "/learn/near-doubles-add-one", "2026-12-14"],
+    ["learning", "/learn/equals-sign-both-sides", "2026-12-14"],
     ["learning", "/learn/number-line-hops-to-twenty", "2026-12-14"],
     ["learning", "/learn/skip-count-by-fives-ones-digit", "2026-12-14"],
   ]) {

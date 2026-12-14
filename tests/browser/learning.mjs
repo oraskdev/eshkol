@@ -178,6 +178,7 @@ try {
       401,
     );
   await verifyDiscovery(browser, base, [
+    "/learn/near-doubles-add-one", "/learn/equals-sign-both-sides",
     "/learn/number-line-hops-to-twenty", "/learn/skip-count-by-fives-ones-digit",
     "/games/ten-bus", "/learn/make-ten-bridge-addition", "/learn/subtract-down-through-ten",
     "/parents/mishpahton", "/parents/gan-prati", "/parents/gan-trom-trom-hova",

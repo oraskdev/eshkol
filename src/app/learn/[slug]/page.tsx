@@ -1,5 +1,6 @@
 import { ScaleLab } from "@/components/learning/ScaleLab";
 import { scaleShape } from "@/lib/learning/scale-model";
+import { EqualRows } from "./EqualRows";
 import { JumpLine } from "./JumpLine";
 import { PracticeList } from "./PracticeList";
 import { BinarySteps } from "@/components/learning/BinarySteps";
@@ -74,7 +75,8 @@ export default async function ResourcePage({ params }: Props) {
   const graph = scaledGraph(r.slug);
   const tenBridge = ["make-ten-bridge-addition", "subtract-down-through-ten"].includes(r.slug);
   const jumpLine = ["number-line-hops-to-twenty", "skip-count-by-fives-ones-digit"].includes(r.slug);
-  const curriculumYear = tenBridge || jumpLine ? 1 : ["א", "ב", "ג", "ד", "ה", "ו"].indexOf(r.band.replace(/׳$/, "")) + 1;
+  const equalRows = ["near-doubles-add-one", "equals-sign-both-sides"].includes(r.slug);
+  const curriculumYear = tenBridge || jumpLine || equalRows ? 1 : ["א", "ב", "ג", "ד", "ה", "ו"].indexOf(r.band.replace(/׳$/, "")) + 1;
   const practice = practicePrompts(r.slug);
   const explanation=explanations[r.slug];
   const relatedCalculator = instruments.find(tool => tool.lesson?.[0] === r.slug);
@@ -228,6 +230,7 @@ export default async function ResourcePage({ params }: Props) {
           </section>
         )}
         {explanation && <section id="worked-explanation" className="resource-preview"><h2>{isolateMath(explanation.title)}</h2><p>{isolateMath(explanation.problem)}</p><ol>{explanation.steps.map(step=><li key={step}>{isolateMath(step)}</li>)}</ol><h3>{t("בדיקה עצמית")}</h3><p>{isolateMath(explanation.check)}</p></section>}
+        {equalRows && <EqualRows key={r.slug} doubles={r.slug === "near-doubles-add-one"} />}
         {jumpLine && <JumpLine key={r.slug} byFive={r.slug === "skip-count-by-fives-ones-digit"} />}
         {shape && <ScaleLab key={shape} shape={shape} />}
         {practice.length > 0 && (
