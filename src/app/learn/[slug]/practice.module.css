@@ -27,3 +27,53 @@
 .tasks summary:focus-visible { outline: 3px solid #1d4ed8; outline-offset: 3px; }
 .tasks details[open] p { margin: .5rem 0; padding-inline-start: .8rem; border-inline-start: 3px solid #0d9488; }
 @media print { .tasks details { display: none; } }
+
+.tracker, .actions {
+  display: flex;
+  align-items: flex-start;
+  flex-wrap: wrap;
+  gap: .4rem .8rem;
+}
+.tracker {
+  background: #eff8f6;
+  border-inline-start: 4px solid #0f766e;
+  border-radius: .8rem;
+  padding: .85rem;
+  color: #134e4a;
+  justify-content: space-between;
+  align-items: center;
+}
+.tracker > div { flex: 1 1 16rem; min-width: 0; }
+.tracker progress {
+  display: block;
+  width: 100%;
+  height: .8rem;
+  margin-block: .45rem;
+  accent-color: #0f766e;
+}
+.tracker small { display: block; line-height: 1.55; }
+.tasks .prompt { margin: 0; scroll-margin-block: 7rem; }
+.actions { margin-top: .6rem; }
+.actions details { margin: 0; min-width: 0; }
+.mark, .jump {
+  display: inline-flex;
+  align-items: center;
+  gap: .5rem;
+  min-height: 44px;
+  padding: .45rem .75rem;
+  font-size: 1rem;
+  line-height: 1.5;
+  font-weight: 700;
+  border-radius: .8rem;
+  cursor: pointer;
+}
+.mark { color: #164e63; border: 1px solid #527a86; background: white; }
+.mark input { width: 1.2rem; height: 1.2rem; margin: 0; accent-color: #115e59; }
+.mark:has(input:checked) { background: #dcfce7; color: #14532d; border-color: #15803d; }
+.jump { color: white; background: #115e59; border: 0; }
+.jump:hover { background: #134e4a; }
+.prompt:focus, .jump:focus-visible, .mark:focus-within {
+  outline: 3px solid #1d4ed8;
+  outline-offset: 3px;
+}
+@media print { .tracker, .actions, .finish { display: none; } }

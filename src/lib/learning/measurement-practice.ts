@@ -1,3 +1,4 @@
+import middle from "./middle-practice.json";
 import primary from "./primary-practice.json";
 import geometry from "./geometry-practice.json";
 import prices from "./price-practice.json";
@@ -26,10 +27,32 @@ import displacement from "./displacement-practice.json";
 import scales from "./scale-practice.json";
 import time from "./time-practice.json";
 
-const lessons = { ...primary, ...geometry, ...prices, ...money, ...imaging, ...frequency, ...spread, ...sampling, ...percentages, ...tables, ...unions, ...sorting, ...binary, ...groups, ...ratios, ...primes, ...division, ...place, ...decimals, ...fractions, ...displacement, ...scales, ...time, ...gradeThree, ...area, ...perimeter, ...graphs };
+const lessons = { ...middle, ...primary, ...geometry, ...prices, ...money, ...imaging, ...frequency, ...spread, ...sampling, ...percentages, ...tables, ...unions, ...sorting, ...binary, ...groups, ...ratios, ...primes, ...division, ...place, ...decimals, ...fractions, ...displacement, ...scales, ...time, ...gradeThree, ...area, ...perimeter, ...graphs };
 
 export function measurementPractice(slug: string) {
   return Object.hasOwn(lessons, slug) ? lessons[slug as keyof typeof lessons] : [];
+}
+
+// Only these two fields may cross the server/client boundary. Keep the worked
+// solutions in the protected print path, even for tasks that have no hint.
+export type PracticePrompt = { prompt: string; hint?: string };
+export function practicePrompts(slug: string): PracticePrompt[] {
+  return measurementPractice(slug).map(task =>
+    "hint" in task && typeof task.hint === "string"
+      ? { prompt: task.prompt, hint: task.hint }
+      : { prompt: task.prompt }
+  );
+}
+
+const middleTopics = {
+  "coordinate-reflection": "שיקוף ברשת",
+  "percent-up-then-down": "שינויי אחוזים ברצף",
+  "pythagoras-ladder-wall": "משפט פיתגורס",
+  "similar-triangles-shadow-height": "דמיון משולשים ואורכי צל",
+} satisfies Record<keyof typeof middle, string>;
+
+export function isMiddlePractice(slug: string): slug is keyof typeof middle {
+  return Object.hasOwn(middleTopics, slug);
 }
 
 const primaryTopics = {
@@ -51,6 +74,9 @@ const primaryTopics = {
 } satisfies Record<keyof typeof primary, string>;
 
 export function practiceHeadings(slug: string, graph: boolean) {
+  if (isMiddlePractice(slug)) {
+    return { questions: "תרגול · " + middleTopics[slug], solutions: "פתרונות · " + middleTopics[slug] };
+  }
   if (Object.hasOwn(primary, slug)) {
     const topic = primaryTopics[slug as keyof typeof primaryTopics];
     return { questions: "תרגול · " + topic, solutions: "פתרונות · " + topic };
