@@ -798,5 +798,205 @@
       "sha256": "650837a8f2d35d3d346f7fad5eacd1d97ab0ec5890721bb91f9712fd3611da9a",
       "answer": "1 יחידה"
     }
+  ],
+  "cube-edge-doubling": [
+    {
+      "sha256": "75f61d552dcfe5eddff1800ded6cd3938e41c38cffd9ba8fff67db598948383f",
+      "answer": "27 סמ״ק"
+    },
+    {
+      "sha256": "f81e5759909c9b275151cef7cf34cb2695d3908e911f2647a4dcc0786517d04f",
+      "answer": "27 פעמים"
+    },
+    {
+      "sha256": "10cd4ba67e97ffe8ca0bad4b3e6026e1cd39989b093ceb3c07732678845c4365",
+      "answer": "150 סמ״ר"
+    },
+    {
+      "sha256": "58f964741840a57095de1afc1c2be7c9c8156512be7b750a85e64d983b13d641",
+      "answer": "4 ס״מ"
+    },
+    {
+      "sha256": "9d6a61ec39231826b1b7d583c88e9167f454daee45d851ff973530eec75fc319",
+      "answer": "61 סמ״ק"
+    },
+    {
+      "sha256": "73129788a84e4fb71b37cf1f4a8c7a1eba6016b8cb9c18bdaa3184e1640a6824",
+      "answer": "216 סמ״ק"
+    },
+    {
+      "sha256": "e5e25710e2e6eccdfa83c8a762e8cb144d2dcc35c1ae8f6c92f0e5926b62423c",
+      "answer": "64 קוביות"
+    },
+    {
+      "sha256": "c96f61ac177821f7b8facd00cac2572e4f41e0e1389d14fe5cbe9c8d95d702ae",
+      "answer": "4 פעמים"
+    },
+    {
+      "sha256": "d9113d140427488002ee18e09c4e24ee10404b989201270ee5d62e6353d32969",
+      "answer": "8 קוביות"
+    },
+    {
+      "sha256": "4b3eea2276f819141fa059371ae6139e96478b5b8cdee0c0b40b13226497653c",
+      "answer": "90 סמ״ר"
+    },
+    {
+      "sha256": "189b9ba5dd539bda1d02c64c0b7170b0123589d0792099d493ea034ec0b0a416",
+      "answer": "64 סמ״ר"
+    },
+    {
+      "sha256": "e6c295737b46630f540b9a29b6b607b0907d4a6acc2bcf47f870e70e88612898",
+      "answer": "88 אחוזים בקירוב"
+    }
+  ],
+  "cylinder-label-lateral-area": [
+    {
+      "sha256": "089d9e42defbaa5be027d450a1dc1015f3a0d7a234f659fa05b46b850388a333",
+      "answer": "126 סמ״ר"
+    },
+    {
+      "sha256": "c738470933ba172af93cbb11984738a5a5a7fe27cb056b2ec06891ebbf7c7bcd",
+      "answer": "72 הוא המקדם"
+    },
+    {
+      "sha256": "32c9d01e8532498e39ca5a67c41eb2e35e7083f61e52e782565546440fc58b42",
+      "answer": "162 סמ״ר"
+    },
+    {
+      "sha256": "3fae9e83108e7d24f1d9adf25433ff780a10e0a2c3861ccc032a8651a8476672",
+      "answer": "24 ס״מ"
+    },
+    {
+      "sha256": "fbc135ad2a8a321a6c74cb34f7b8371b9c2926a147c9f5c2678233b6610e0432",
+      "answer": "210 סמ״ר"
+    },
+    {
+      "sha256": "f074f376d525446df8b99b62d83d568ca7a5399f709f3afada9755002c1e4b1a",
+      "answer": "220 סמ״ר בקירוב"
+    },
+    {
+      "sha256": "885645971e61034da8109a483eb639d56eeacb021047655e20a5aa1300282014",
+      "answer": "6 פעמים"
+    },
+    {
+      "sha256": "357bb2fb555bb73b28a52e9e9b0bedea693ec6cf2ea62cbf35f8ee151f9083c7",
+      "answer": "57 סמ״ר"
+    },
+    {
+      "sha256": "b1f128c4a4b1cef70b6d2c7dd3ce03814d3b6662ab55894c9c6b961041fc76dd",
+      "answer": "8 תוויות"
+    },
+    {
+      "sha256": "f1aaeefc22aa335fbe62010d623ea7af550bd905aa1a925d8f2d6554fc36e3cb",
+      "answer": "120 סמ״ר"
+    },
+    {
+      "sha256": "058a2fbb88ed76779fec916fdc62e84d46bdfca45539a2da01091bb737e593e9",
+      "answer": "18 הוא המקדם"
+    },
+    {
+      "sha256": "a821fcb3252032f65511cd35446fdf5fd74352cfa823a6651aa4d16f375c15b6",
+      "answer": "12 ס״מ"
+    }
+  ],
+  "ring-area-annulus": [
+    {
+      "sha256": "4bce358c81ded935ed550ef44bd1ce99ae0322cbdf39c3a327bd7173f9bc6412",
+      "answer": "24 הוא המקדם"
+    },
+    {
+      "sha256": "cb897e293e1a4afec327954a459f350f2335be32e3366d6e5e03e19a63584985",
+      "answer": "64 הוא המקדם"
+    },
+    {
+      "sha256": "ac241aeaff353668e038219e5a3b0f41f096a4270a660d3b51a42be17a9e505c",
+      "answer": "7 ס״מ"
+    },
+    {
+      "sha256": "4a321afa732d714346e336014a142ca98c089bbff6ebd47a2b7556b2947b82c4",
+      "answer": "8 ס״מ"
+    },
+    {
+      "sha256": "63641f251c044b6cf573769a4c32dd2c0ab311e82b3b88459ed926a723093568",
+      "answer": "462 מ״ר בקירוב"
+    },
+    {
+      "sha256": "6af0e37572d071f37711ceb2a91076bcaf1ccd6827a537d7710c2164730eb5f7",
+      "answer": "6 הוא המקדם"
+    },
+    {
+      "sha256": "c707dfa7597158cee590fd84385c5cf5c2d7b7b0e755f85a0314a561a9ae04fc",
+      "answer": "75 אחוזים"
+    },
+    {
+      "sha256": "6819eec4cf4074aae24fc1050c40ac842a5fca3099125ad00dd02a792cce5c79",
+      "answer": "16 הוא המקדם"
+    },
+    {
+      "sha256": "68ed317dd36e672b86dfbeea0c43f627258031a3da1e21aa222f428a7be40d8c",
+      "answer": "9 פעמים"
+    },
+    {
+      "sha256": "7982bc7551e12126408239f715144ad56926a5a4e8a0768428642d368117bbd8",
+      "answer": "22 הוא המקדם"
+    },
+    {
+      "sha256": "78fa546a77a1ff883aac12099e1213105db9412ff8bb37c8f7027933e394add0",
+      "answer": "44 הוא המקדם"
+    },
+    {
+      "sha256": "6350cd6469137463808ba1eed471703e2f334449737340fa2a9e703b18bbee5f",
+      "answer": "20 הוא המקדם"
+    }
+  ],
+  "distance-two-points-pythagoras": [
+    {
+      "sha256": "4c2b9097db0c16e62d74b70837b7c59133b977d500cde14cb130f7bd36b63922",
+      "answer": "10 יחידות"
+    },
+    {
+      "sha256": "9f35b5eb9ddc584999d24a631cc8459897b44f10fbc4a875ae03bbe73d9e5d87",
+      "answer": "12 יחידות"
+    },
+    {
+      "sha256": "0011038759e1e4023e4eb861d20c20b52d5f442b64f31fe0d4a91d7528d81521",
+      "answer": "9 יחידות"
+    },
+    {
+      "sha256": "248e3c023a37469f2b3cd4c0d545241f85cd3468704b087feca2671085db48f5",
+      "answer": "13 יחידות"
+    },
+    {
+      "sha256": "40b6e577be2d43e1f9e656372eb31eba3beaf2f37c7e9ef76e699d89ffda973e",
+      "answer": "8 יחידות"
+    },
+    {
+      "sha256": "25e2622cb320496b08d94f5c0a51be480c92fb47846e9602c1db2ea1015812cc",
+      "answer": "6 יחידות"
+    },
+    {
+      "sha256": "e07ecff99a5f401f9050d3f06ba2470fa87c52f63621ce30d26de51314507f8d",
+      "answer": "100 מטרים"
+    },
+    {
+      "sha256": "8f7e789867206fbbbe55ff019bbbe40ab4713ca82d2f3687f98966b82048f22c",
+      "answer": "50 יחידות שטח"
+    },
+    {
+      "sha256": "edcdc00d59b7b6e924a36c739468d9510a8c9c3186ae128bb6a31750e89ec4ca",
+      "answer": "25 יחידות"
+    },
+    {
+      "sha256": "21a388464c803030299d99baa2ed485d74e191ed9c5707e1113793c092eeb4e9",
+      "answer": "10 מטרים"
+    },
+    {
+      "sha256": "5c4c9b97e63f1d20c813666dbe402f8b3adfb9196975b33fa55e496a04604fef",
+      "answer": "1 מטר"
+    },
+    {
+      "sha256": "f1dfd2191c9561fd0257d7658c1ca23f557e009d8234e2fea48df322dbfe74e8",
+      "answer": "16 יחידות"
+    }
   ]
 }

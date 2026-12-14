@@ -1,5 +1,9 @@
 // UTC date of the most recent substantive learning resource edit, retained across builds.
 export const measurementRevisions: Readonly<Partial<Record<string, string>>> = {
+  "/learn/cube-edge-doubling": "2026-12-14",
+  "/learn/cylinder-label-lateral-area": "2026-12-14",
+  "/learn/ring-area-annulus": "2026-12-14",
+  "/learn/distance-two-points-pythagoras": "2026-12-14",
   "/learn/negative-base-square-order": "2026-12-14",
   "/learn/scientific-notation-powers-ten": "2026-12-14",
   "/learn/scientific-notation-multiply": "2026-12-14",
