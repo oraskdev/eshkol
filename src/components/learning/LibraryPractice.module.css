@@ -1,0 +1,26 @@
+.shortcut,
+.count {
+  display: inline-flex;
+  align-items: center;
+  padding: .45rem .85rem;
+  border-radius: .75rem;
+  background: #e3f7f2;
+  color: #07574d;
+  font-weight: 700;
+  overflow-wrap: anywhere;
+}
+.shortcut {
+  min-height: 44px;
+  margin-block: .8rem;
+  text-decoration: underline;
+  text-underline-offset: .2em;
+}
+.shortcut:focus-visible {
+  outline: 3px solid #1767b8;
+  outline-offset: 3px;
+}
+.count {
+  margin-block-start: auto;
+  font-size: .92rem;
+  align-self: start;
+}

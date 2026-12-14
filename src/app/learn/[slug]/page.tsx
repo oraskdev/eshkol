@@ -232,6 +232,11 @@ export default async function ResourcePage({ params }: Props) {
                 מקור להתאמת המיומנויות לגיל · תוכנית המתמטיקה באנגליה לחטיבת הביניים
               </a></p>
             )}
+            {r.slug === "ean-thirteen-check-digit" && (
+              <p><a href="https://ref.gs1.org/standards/genspecs/#page=544">
+                חישוב ספרת ביקורת · תקן GS1, מהדורה 26, סעיף 7.9.1 (PDF)
+              </a></p>
+            )}
             {r.slug === "israeli-coins-make-amount" && (
               <p><a href="https://www.boi.org.il/roles/coins/">מטבעות השקל החדש שבמחזור · בנק ישראל</a></p>
             )}
