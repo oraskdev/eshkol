@@ -1,5 +1,7 @@
 # KitaAlef Growth Intelligence — implementation and acceptance
 
+[Grade 3 graph construction · 15 December](KitaAlef-GRAPH-BUILDER-2026-12-15.md) adds 24 worked exercises to two existing lessons. Production now has 3,805. Today's ten news stories were checked in four languages. [Verification and 365 pending search paths](../content/completion/graph-builder-live.json) include the next day’s research holds. GA4 returned api-disabled at 16:29:40 UTC. Verify Analytics Data API activation for the project shown in the national dashboard before comparing traffic.
+
 [Grade 3 geometry · 15 December](KitaAlef-RECTANGLES-2026-12-15.md) adds 36 worked exercises to three existing lessons. Production now has 3,781. Today's ten news stories were checked in four languages. [Verification and 352 pending search paths](../content/completion/rectangles-live.json) include the next day’s research holds. GA4 returned api-disabled at 13:30:12 UTC. Verify Analytics Data API activation in the project used by the server and retest before comparing traffic.
 
 [Grade 3 regrouping · 15 December](KitaAlef-EXCHANGES-2026-12-15.md) adds 36 worked exercises to three existing lessons. Production now has 3,745. Today's ten news stories were checked in four languages. [Verification and 338 pending search paths](../content/completion/exchanges-live.json) include the next day’s research holds. GA4 returned api-disabled at 10:23:58 UTC. Check the Analytics Data API in the Google Cloud project identified on the private Growth page and retest provider access. No GA4 comparison was possible.
