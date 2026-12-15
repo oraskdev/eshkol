@@ -1,5 +1,7 @@
 # KitaAlef · Production, content and SEO acceptance
 
+[חדשות החינוך • 16 בדצמבר](KitaAlef-NEWS-2026-12-16.md) · [תיעוד הבדיקות](../content/completion/dec16-news-live.json). עשר כתבות פורסמו בעברית, באנגלית, בערבית וברוסית. אפשר לחפש פעילות בתוך הכתבה. דפי התוצאות מסומנים ב־noindex. בדקנו 425 כתובות פעילות, ואישור האינדוקס שלהן עדיין חסר. ארבע כתובות שהוסרו נבדקו בנפרד.
+
 ## הבעה וקריאה בכיתה ד׳ • 15 בדצמבר 2026
 
 [עשרה דפים ופתרונות](KitaAlef-GRADE-FOUR-EDITING-2026-12-15.md) · [שיעור על עריכת הודעות](https://kitaalef.com/learn/editing-for-readers-grade-four) · [פירוט הכיסוי](../content/completion/worksheet-eligible-status.json)
