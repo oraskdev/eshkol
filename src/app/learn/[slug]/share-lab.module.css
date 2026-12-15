@@ -1,0 +1,19 @@
+.picture {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+  justify-content: center;
+  max-width: 25rem;
+  margin: 1rem auto;
+}
+.bar { display: flex; width: 100%; border: 2px solid #193c68; background: white; }
+.bar i { flex: 1; height: 36px; }
+.bar i + i { border-inline-start: 2px solid #193c68; }
+.ink { background: repeating-linear-gradient(45deg, #17616d 0 6px, #79dcce 6px 10px); }
+.bowl {
+  display: flex; gap: 5px; flex-wrap: wrap; justify-content: center;
+  padding: 8px; border-radius: 12px 12px 24px 24px; border: 2px solid #193c68; background: white;
+}
+.bowl i { width: 17px; height: 17px; background: #175e70; border-radius: 50%; }
+.outside { width: 100%; }
+.outside .bowl { border: 0; background: transparent; }

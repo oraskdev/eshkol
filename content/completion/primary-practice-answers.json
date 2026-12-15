@@ -1448,5 +1448,155 @@
       "sha256": "077c05c17a61a70b8c128e0cc548e6ebc6766afb454b97f77bc5d79d4e98876c",
       "answer": "1 קופסה נוספת"
     }
+  ],
+  "half-quarter-equal-pieces": [
+    {
+      "sha256": "7fe60cac082c7bf7367c320bbc209b18bcfca218f2ac7a933e821eb01306f353",
+      "answer": "3 משבצות"
+    },
+    {
+      "sha256": "662d44ae0ba11117e8d1d11de5153ce81394ca0ca7f9b96c308c783d9db6669d",
+      "answer": "2 קוביות"
+    },
+    {
+      "sha256": "9033b4cb0f2464be943c53d76eaedfeb528fd3577e68cd9c863a93e7b8ebaee0",
+      "answer": "8 מדבקות"
+    },
+    {
+      "sha256": "7cd902a26a5bbffa58996b0b03bec0c2230c3e3f82de7aa0eef08df700cf0845",
+      "answer": "9 תותים"
+    },
+    {
+      "sha256": "b6f914c8d45871cc4c912c5f8e56e5b130d780fe23335d76d5165b08f57f5ba8",
+      "answer": "2 אריחים"
+    },
+    {
+      "sha256": "b6db4284cb082d9c3e92d373a89991091359c1f0721297f06062d5c7da00c66f",
+      "answer": "2 רבעים"
+    },
+    {
+      "sha256": "72ba07a4b0e0f007788812b59f976756e22100dd1b6a316b59331e7686cf0991",
+      "answer": "1 רבע"
+    },
+    {
+      "sha256": "9005164bb77f6c51f4763f7ee175fa2a56e7297113d20ecf546570319d13f406",
+      "answer": "1 קובייה"
+    },
+    {
+      "sha256": "02e07227d42272d04ac55a9fec00799155bc13ce59216d9b6e9f816552941b10",
+      "answer": "12 חרוזים"
+    },
+    {
+      "sha256": "dccd2af2a33b0edeadac01d499c6ae99e667f06a614bd7f5c2a3945ad0a7d4b6",
+      "answer": "3 חלקים"
+    },
+    {
+      "sha256": "0be3b2981595f4469213cf7d536f4dd1e86f4ae67f438ccda0f764ba6cfabf12",
+      "answer": "2 אגסים"
+    },
+    {
+      "sha256": "6d158c22e0c7bff43f35a6f7a71b943b8461d558232685f4a1c067ca61dc08e5",
+      "answer": "2 ערמות"
+    }
+  ],
+  "unit-fractions-bigger-denominator": [
+    {
+      "sha256": "a4ed3337c64c83a2b9066db4189bdd9c786f11ee92ed20e4d52ce2c8c709890b",
+      "answer": "3 אצבעות"
+    },
+    {
+      "sha256": "9025e8e44b46ee29a97f65446e604e27e886a0dc0ae2ce1035093adb4301f08f",
+      "answer": "1 גולה"
+    },
+    {
+      "sha256": "ff6721c1cf616ca40d355f141f73a1dbd42a3f78dac037ef47f42626853b78d7",
+      "answer": "1 ריבוע"
+    },
+    {
+      "sha256": "b678344bec6afc5929d57eece4577c8d44b91ddf8948496e880dbb625ff099f4",
+      "answer": "2 תאים"
+    },
+    {
+      "sha256": "2cedf0d1e1d7ec6db4ca967ab980829877807a3b2274110c6531fde619dc0ed6",
+      "answer": "2 קוביות"
+    },
+    {
+      "sha256": "cdf03c135ff12a0db35db0d23294ce2ee300b458dadc59b3f3d68d871765183b",
+      "answer": "3 מעטפות"
+    },
+    {
+      "sha256": "a31413fdde39d05ea83e0ff0e34ff24e5bbd9a195d425d2ffbd3019f5f5c699b",
+      "answer": "3 סנטימטרים"
+    },
+    {
+      "sha256": "22b95c2902f9050195698640f98bfb859936646365e5a78d7ab9210d3d23f0b5",
+      "answer": "2 תמונות"
+    },
+    {
+      "sha256": "6da1fd995e86c911b3d30206f69548164a61709beeae9c5daac7449d91cdd41a",
+      "answer": "9 זרים"
+    },
+    {
+      "sha256": "5d3d4df452c1fcd70b10df204858593400037ec8b6edd4b185c533c4c41b9ab6",
+      "answer": "4 חרוזים"
+    },
+    {
+      "sha256": "d84fbb534ea50394170097dbf9ffe8a47bce771d2946ac70705769ffac3d0007",
+      "answer": "1 אריח"
+    },
+    {
+      "sha256": "6eeaddb23724f7833fe67b677b7f944dbb36c963fdc9f4f4b1495ca9c93480ae",
+      "answer": "4 יחידות אורך"
+    }
+  ],
+  "fair-share": [
+    {
+      "sha256": "8e912d63afa5990d863fbab7f57497a30986c817172c341853f6261c3b1e345c",
+      "answer": "2 עפרונות"
+    },
+    {
+      "sha256": "39f5c3f67e1e3863713272b8896e951be59ee8ed25d2fdaf36a6540063bf8fa1",
+      "answer": "1 תפוח"
+    },
+    {
+      "sha256": "fa6e340520b4979d13ac1840d7015e67bdf7699b30b6398e049cc1ea95ad6048",
+      "answer": "4 כפתורים"
+    },
+    {
+      "sha256": "02b0c0c9ca5e24eafb4201e6bb75db291a79d90d7a234c231d0596d42db0b4f7",
+      "answer": "17 זרעים"
+    },
+    {
+      "sha256": "7fbfd0e4d7ed17285064866c9495f5246c4d7e6626991dd55872c269d1db824c",
+      "answer": "3 בלונים"
+    },
+    {
+      "sha256": "dab236d2f2364e9c0c2cc42c983540f3206dff722c67f7311a509e4b813efa92",
+      "answer": "1 צדפה"
+    },
+    {
+      "sha256": "973e8ba9d6ea4c00463bb2202f861320100fe9021c3611b0215e052014f96ec8",
+      "answer": "1 קובייה"
+    },
+    {
+      "sha256": "8681efdf2f1e87ec242260c7f5d9af51a8dbfbda840b4940dfb08e50c91e0f0f",
+      "answer": "1 סבב"
+    },
+    {
+      "sha256": "fad2dcab4c41c981d20e950a879d5eb76929b1b4df0f7a70422d7f08fc1a70ea",
+      "answer": "4 קערות"
+    },
+    {
+      "sha256": "4626d2a05eb229a390d97387bd5f3239113bfc89e18056f2ced8db693be7eb61",
+      "answer": "2 מדבקות"
+    },
+    {
+      "sha256": "ae68de026ac609100d0f64634f3a1e421b7b4fdbbb710274453e64ac2be4f1ec",
+      "answer": "4 קלפים"
+    },
+    {
+      "sha256": "4ea63177315c9c7b5a78f2494acba0113085048ae4a8716b4b956ff68387de91",
+      "answer": "23 גולות"
+    }
   ]
 }
