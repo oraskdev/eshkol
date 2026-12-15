@@ -147,6 +147,54 @@
     {
       "sha256": "e6943663246d97af24f0f78c4c8a8ceec9f442dc99c99fd46e86f906718d76dc",
       "answer": "6 תחנות"
+    },
+    {
+      "sha256": "ed6a74c505ea5d3d9b2b4d6f3b59b1e91da2e2ffb12396010507a327d00aebc1",
+      "answer": "30 דגלונים"
+    },
+    {
+      "sha256": "0c72c4972d779a6a4b0fbed8b5974dca90dedc1b960f9df0d26a6fab62890f4f",
+      "answer": "7 שקיות"
+    },
+    {
+      "sha256": "4983315174e05790e59447835b31650536389fd944be7665b75a45df6ef60dcc",
+      "answer": "3 ריקודים"
+    },
+    {
+      "sha256": "6ec0d064cdcd0cd19bc23c1a606f356045cc7a220f6db2fafba532b61e91ddcb",
+      "answer": "7 פרחים"
+    },
+    {
+      "sha256": "dbaea71cbfb5655110c3cc67553056e2afb8a790d1f0b846b9f9fc6ca8c22552",
+      "answer": "9 צדפים"
+    },
+    {
+      "sha256": "0dbdac53d40c31c0ecb949952e9b28ee3e4e33a8162beb1094d3dd63fe7e30e3",
+      "answer": "30 מקומות"
+    },
+    {
+      "sha256": "2676f2b211070a2580ab34851f669f180774429182aaac4302aac18cf057ac04",
+      "answer": "24 ילדים"
+    },
+    {
+      "sha256": "6daa602ab1ba303f57fec160845c5ac6c1b68b6537430d8fa05de15f1a158944",
+      "answer": "18 ספרים"
+    },
+    {
+      "sha256": "f7149f02827de4245b64fd886dd7c9979116cd5a2846062a3e78ed4e4ec07a17",
+      "answer": "8 אריחים"
+    },
+    {
+      "sha256": "ce529bb8114c589d99faba5c11a83727c1754ec0294c823fb962ecf827afc5b8",
+      "answer": "14 מדבקות"
+    },
+    {
+      "sha256": "2627b5f51d9ec40dac9b7915a8fdacd0b020b8b38793bfb577c521cedff8780b",
+      "answer": "5 כדורים"
+    },
+    {
+      "sha256": "24500924f519b90fe26fabf5cf77c8270b8210608d918cb8fba28bbe595c951f",
+      "answer": "28 בקבוקים"
     }
   ],
   "whole-from-unit-fraction": [
@@ -197,6 +245,54 @@
     {
       "sha256": "8903e873d8f8a38576713591c045d0c21dd638c3ddc315a3fd82fd5676493328",
       "answer": "5 מקומות"
+    },
+    {
+      "sha256": "39203052df8f378926dbad0621093e43c7d262d0a3098d940aea1f4e0e5bf215",
+      "answer": "36 לחמניות"
+    },
+    {
+      "sha256": "3abc729335c986e22c93a7ebdfe73515a1a9a77e38ac31c47657fb92e295bef9",
+      "answer": "16 ספרים"
+    },
+    {
+      "sha256": "b37d9a92062e75c384375014d8fb4e21bc1678eecf46278ebb33b31a234684c7",
+      "answer": "24 דקות"
+    },
+    {
+      "sha256": "a1071f26560eb1872c376a8bbff67888874baade42a069e09a6887516b3ee064",
+      "answer": "8 עפרונות"
+    },
+    {
+      "sha256": "335d4910bda3d4dbbcca3d038e626443a762cd92254dfd66f1ab0ac6b4caec3f",
+      "answer": "5 כיסאות"
+    },
+    {
+      "sha256": "4a28f53b765acae0dfcf962f4deaac284ab65204c9268d15e6852484ab231afb",
+      "answer": "2 סנטימטרים"
+    },
+    {
+      "sha256": "19e45bafbb4d85f37631baf60fc5f453f329f14e3936cd5faf2af1d322435277",
+      "answer": "11 כלים"
+    },
+    {
+      "sha256": "ca8cf6da1d2697c0de2405ecc53c2bb0bf8fe5124fd0a19488b8a5632d6d2fd2",
+      "answer": "14 בולים"
+    },
+    {
+      "sha256": "d5fe5858a13445095e3010a13ea1b9ce852fd9341677551083fd5cb49cac6ab3",
+      "answer": "29 ילדים"
+    },
+    {
+      "sha256": "daf79719f4f3d53fd6fa20a26679357fe688388a4b200ab925270738aff59b80",
+      "answer": "19 חרוזים"
+    },
+    {
+      "sha256": "92807c0705d5ef3fe96f80359ef4a4679489fa4075d1d0dc82bef88c1e8e4e6f",
+      "answer": "24 עמודים"
+    },
+    {
+      "sha256": "a818e3fbba5505915906c090ebf68604267bfb5aa0bd7d6af51c6b88511b6b55",
+      "answer": "7 כוסות"
     }
   ],
   "add-fractions-unlike-denominators": [

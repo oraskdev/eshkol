@@ -1,0 +1,27 @@
+.check {
+  margin-block: 1rem;
+  background: #f0f7ff;
+  color: #17324a;
+  padding: 1rem;
+  border-radius: 1rem;
+  text-align: center;
+}
+.check strong { display: block; scroll-margin-block-start: 8rem; }
+.check button {
+  min-height: 46px;
+  min-width: 48px;
+  padding: .45rem .75rem;
+  border: 2px solid #205579;
+  border-radius: .8rem;
+  font: inherit;
+  font-weight: 700;
+  cursor: pointer;
+  background: white;
+  color: #174467;
+}
+.choices { display: flex; justify-content: center; gap: .6rem; flex-wrap: wrap; margin-top: .8rem; }
+.choices button[aria-pressed=true] { background: #174467; color: white; }
+.check :focus-visible { outline: 3px solid #934000; outline-offset: 3px; }
+.check p[role=status] { margin-block: .85rem; color: #164f45; }
+.check bdi { white-space: nowrap; }
+@media print { .check { display: none; } }
