@@ -1,5 +1,11 @@
 # KitaAlef · Production, content and SEO acceptance
 
+## הבנת הנקרא בכיתה א׳ • 15 בדצמבר 2026
+
+[עשרה דפים ופתרונות](KitaAlef-GRADE-ONE-READING-CLUES-2026-12-15.md) · [שיעור על רמזים בסיפור](https://kitaalef.com/learn/reading-clues-grade-one) · [פירוט הכיסוי](../content/completion/worksheet-eligible-status.json)
+
+בגרסה 7753cf88 עלה מספר דפי העבודה ל־5,786. בעברית וקריאה בכיתה א׳ נמצאו 10 דפים בבסיס, 10 בביניים, 37 ביישום ו־10 בהעמקה. באיחוד יש 37 כתובות ייחודיות. מתוך 2,548 צירופים זכאים, 1,307 עומדים ביעד. נותרו 1,241 מתחת ליעד, ובהם 315 ללא דפים. עוד 2,287 צמדי גיל ומקצוע ממתינים לבדיקת התאמה בנפרד. 349 כתובות עדיין ממתינות לאימות מול מנועי החיפוש.
+
 ## קריאת מפות בכיתה ו׳ • 15 בדצמבר 2026
 
 [עשרה דפים ופתרונות](KitaAlef-GRADE-SIX-GRID-DISTANCE-2026-12-15.md) · [שיעור ניווט](https://kitaalef.com/learn/grid-distance-grade-six) · [פירוט הכיסוי](../content/completion/worksheet-eligible-status.json)
