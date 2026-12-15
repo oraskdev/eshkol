@@ -1598,5 +1598,155 @@
       "sha256": "4ea63177315c9c7b5a78f2494acba0113085048ae4a8716b4b956ff68387de91",
       "answer": "23 גולות"
     }
+  ],
+  "three-digit-place-value-zero": [
+    {
+      "sha256": "4b21988be33889ad5d2c29eab68e846a728ade3a2a9b01fa7fb5fb93870061ee",
+      "answer": "407 חרוזים"
+    },
+    {
+      "sha256": "63be49ed673ca3dbd9ed8b53ea7f9ddbcf4631a98d11b02ee8cd094e9389b153",
+      "answer": "54 יחידות"
+    },
+    {
+      "sha256": "e235e44b682725387a270a74e204510a0fbfbbdc272e9157c04d32aeee58467b",
+      "answer": "792 יחידות"
+    },
+    {
+      "sha256": "58ebde5f7e040833cbe8fbf5f6aea1348b8195c62cc27e1a34c02acd734f7903",
+      "answer": "720 דפים"
+    },
+    {
+      "sha256": "6bbc3cc73080428cc3c051d655fe90835e04f996270c9b6924637f17ffac210d",
+      "answer": "308 הוא המספר הקטן"
+    },
+    {
+      "sha256": "1745658b90e909baeaf16c527acecf5fdf839b94bc725c374a4285c541c9fcc5",
+      "answer": "920 הוא הקוד החדש"
+    },
+    {
+      "sha256": "018b3016c293d6bdebfd312fbd1031915ed438e43a81289b87b000bd9ef4e875",
+      "answer": "724 נקודות"
+    },
+    {
+      "sha256": "7272eba6f0f23ce7e61d2e241c9c107ca960bce9cc72fc0bdf435ac32e5fd6c7",
+      "answer": "93 מעטפות"
+    },
+    {
+      "sha256": "90e02d213b8392f8a8815e71958a7477b16899f71077b4dd25a015fb1cffd197",
+      "answer": "536 הוא המספר"
+    },
+    {
+      "sha256": "a68e357e98e5a9fdffae356a7d309d9ce10c96b0705ef7c274f67654c73e1628",
+      "answer": "99 צעדים"
+    },
+    {
+      "sha256": "6c15466c3365ea2220604a98b13d2f5d88fc0cc6351f3eccfbe67cc6a43b4bdb",
+      "answer": "70 יחידות"
+    },
+    {
+      "sha256": "e24a676faf24ffa0dcb9dd90b9eeaca5519d314374b7f9b5e887581e7ca07f23",
+      "answer": "692 הוא המספר"
+    }
+  ],
+  "column-addition-carry-ten": [
+    {
+      "sha256": "abc0c8a2d537a963d0e4cd2dcf318034f7746a9d22657ec20ae713add63c0511",
+      "answer": "45 צדפים"
+    },
+    {
+      "sha256": "e700a4165ea21960c631cfcca74a2349158d1a02c2bcdf98d491576bed261a81",
+      "answer": "384 פרחים"
+    },
+    {
+      "sha256": "81dfbd4297b71d90559973d1ad41d073736c58296296714dd0421dbb43e433fb",
+      "answer": "430 נסיעות נוסע"
+    },
+    {
+      "sha256": "8aeb6dfd4748db11700faae840568f0e6730d047d624570a354664aecd22e3a1",
+      "answer": "643 בקבוקים"
+    },
+    {
+      "sha256": "96fa8c12dacc78bb3cafb99a4cbae549864e22b735cbc7ab4d172b44ba49317c",
+      "answer": "192 הוא הסכום"
+    },
+    {
+      "sha256": "d771e5f012dc4bf46c0b1a774eaf7b1fdf10fe0e8e55d9e519de5803fdfb6238",
+      "answer": "38 הוא המחובר החסר"
+    },
+    {
+      "sha256": "72b33dfc81a5604fca30841798306dddd8fc2254e53705667c82f7b6c8fb3823",
+      "answer": "240 אבנים"
+    },
+    {
+      "sha256": "979e3fc59085b27f5938379c60912e40a96693503db3f650b4dca22f653ee34c",
+      "answer": "605 מחברות"
+    },
+    {
+      "sha256": "c542a3fcd8c6d561d93b983e09957b78db88cec8db1d6f747de7c00bf8b709de",
+      "answer": "305 עמודים"
+    },
+    {
+      "sha256": "5bd36398289a2f872fbf666affea75145a9adff4728da4cd64b4fc7562295114",
+      "answer": "41 יחידות"
+    },
+    {
+      "sha256": "c60fd85e2c8c525e0f7abb274a392242584f859afb3a1e5d16e74498a8967ac3",
+      "answer": "385 יחידות"
+    },
+    {
+      "sha256": "cd3882d0019339fe73e2970df51cf89a65eff68bc067ca55d5d15118b4f27830",
+      "answer": "32 יחידות"
+    }
+  ],
+  "subtraction-borrow-across-zero": [
+    {
+      "sha256": "24d9286fb719bf04b6902a91d373f4bad80e742774b218bc1d2feb30ab61cfca",
+      "answer": "295 מדבקות"
+    },
+    {
+      "sha256": "09d6cabe7a200252c2cb0813b595a565e68a4fdbd1a9011f1e0132e26f5f4ab8",
+      "answer": "377 עפרונות"
+    },
+    {
+      "sha256": "90f1aaecc7192775e3db1c9d7667adb76331ae1ac5ff49734aa7cda6a34a8a39",
+      "answer": "454 ספרים"
+    },
+    {
+      "sha256": "4162e31fb61e8a85a94f1fb12b74f0b0aff1674de3072fc1a56c3fe1337c8617",
+      "answer": "305 חרוזים, ללא פריטה"
+    },
+    {
+      "sha256": "f5e1e25b9bd33492966847adcef9cba2c93660e35cf8533f9cb687373dfe3d59",
+      "answer": "614 מטרים"
+    },
+    {
+      "sha256": "01ef15d2f9c0641d1ae04eda9dfaecbd59d7027f1968f6c5bdb9c7d8dc4a4b77",
+      "answer": "477 הוא ההפרש"
+    },
+    {
+      "sha256": "10464f37c17bcc77269dc6c29bf3aee0891d3b6e6085aef45ab494127cbfb588",
+      "answer": "251 כרטיסים"
+    },
+    {
+      "sha256": "6e92726477d3d54fe1419ab61027d0476da4af1efe537b82266cd5aa6008294b",
+      "answer": "3 יחידות"
+    },
+    {
+      "sha256": "e7fa155d39f974a6e589151d75f84af0c9ba2beb3167c8f11a19582ef7cf8685",
+      "answer": "20 יחידות"
+    },
+    {
+      "sha256": "771112b48c3f67fa67d33f6389a6fb3425d7cf3260b75de6b363158d1db1a31a",
+      "answer": "600 ליטרים"
+    },
+    {
+      "sha256": "94b6ee234b08db2f5b673558a86420700c4c7e759ff9fe9344dc37426b8fb99a",
+      "answer": "407 הוא המספר ההתחלתי"
+    },
+    {
+      "sha256": "ee9bef83dd9fbf300e95d86a1d881e0e075ee736e1b0d490aee861329725ce43",
+      "answer": "510 הוא המספר שנבנה"
+    }
   ]
 }

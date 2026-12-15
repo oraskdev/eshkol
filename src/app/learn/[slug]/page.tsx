@@ -1,5 +1,6 @@
 import { ScaleLab } from "@/components/learning/ScaleLab";
 import { scaleShape } from "@/lib/learning/scale-model";
+import { ExchangeLab } from "./ExchangeLab";
 import { ShareLab } from "./ShareLab";
 import { GroupLab } from "./GroupLab";
 import { ChangeLab } from "./ChangeLab";
@@ -87,7 +88,10 @@ export default async function ResourcePage({ params }: Props) {
   const grouped = r.slug === "equal-groups-times-story" || r.slug === "division-question-units";
   const sharing = r.slug === "half-quarter-equal-pieces" ? "parts"
     : r.slug === "unit-fractions-bigger-denominator" ? "compare" : r.slug === "fair-share" ? "share" : null;
-  const curriculumYear = sharing ? ({ parts: 1, compare: 3, share: 2 })[sharing]
+  const exchange = r.slug === "three-digit-place-value-zero" ? "place"
+    : r.slug === "column-addition-carry-ten" ? "add"
+    : r.slug === "subtraction-borrow-across-zero" ? "subtract" : null;
+  const curriculumYear = exchange ? 3 : sharing ? ({ parts: 1, compare: 3, share: 2 })[sharing]
     : grouped ? (r.slug === "equal-groups-times-story" ? 2 : 3)
     : payment ? (payment === 20 ? 2 : 3)
     : minutes ? (r.slug === "elapsed-minutes-within-hour" ? 2 : 3)
@@ -246,6 +250,7 @@ export default async function ResourcePage({ params }: Props) {
           </section>
         )}
         {explanation && <section id="worked-explanation" className="resource-preview"><h2>{isolateMath(explanation.title)}</h2><p>{isolateMath(explanation.problem)}</p><ol>{explanation.steps.map(step=><li key={step}>{isolateMath(step)}</li>)}</ol><h3>{t("בדיקה עצמית")}</h3><p>{isolateMath(explanation.check)}</p></section>}
+        {exchange && <ExchangeLab key={r.slug} mode={exchange} />}
         {sharing && <ShareLab key={r.slug} mode={sharing} />}
         {grouped && <GroupLab key={r.slug} divide={r.slug === "division-question-units"} />}
         {payment && <ChangeLab key={r.slug} payment={payment} />}

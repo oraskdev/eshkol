@@ -1,0 +1,29 @@
+.expression { display: block; font-size: 1.55rem; font-variant-numeric: tabular-nums; }
+.board {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  max-width: 31rem;
+  margin: 1rem auto;
+  gap: .35rem;
+}
+.board > div {
+  padding: .55rem .12rem;
+  border-radius: .75rem;
+  border: 1px solid #9faed1;
+  background: white;
+  color: #19385b;
+  font-size: 1rem;
+  --ink: #304e95;
+}
+.board > div:nth-child(2) { --ink: #09645c; }
+.board > div:last-child { --ink: #903453; }
+.board span { display: block; font-size: 1.5rem; font-weight: bold; color: var(--ink); }
+.cards { display: flex; flex-wrap: wrap; align-content: flex-start; justify-content: center; gap: 3px; min-height: 3.4rem; }
+.cards i {
+  border-radius: .3rem;
+  padding: 2px 3px;
+  font: bold .8rem/1.15 system-ui, sans-serif;
+  color: white;
+  background: var(--ink);
+}
+@media print { .board .cards i { border: 1px solid; color: black; } }

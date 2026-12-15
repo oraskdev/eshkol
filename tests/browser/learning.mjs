@@ -1,3 +1,4 @@
+import { verifyExchangeLab } from "./exchange-lab.mjs";
 import { verifyShareLab } from "./share-lab.mjs";
 import { verifyGroupLab } from "./group-lab.mjs";
 import { verifyChangeLab } from "./change-lab.mjs";
@@ -184,6 +185,7 @@ try {
     );
   await verifyGroupLab(browser, base);
   await verifyShareLab(browser, base);
+  await verifyExchangeLab(browser, base);
   await verifyChangeLab(browser, base);
   await verifyMinuteLab(browser, base);
   await verifyPairLab(browser, base);

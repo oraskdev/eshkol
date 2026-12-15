@@ -83,6 +83,11 @@ export default async function Page({ params }: Props) {
             {entry.grade === "2" && <Link href="/learn/skip-count-by-fives-ones-digit#jump-line">ספירה בקפיצות של חמש</Link>}
             {entry.grade === "1" && <Link href="/learn/half-quarter-equal-pieces#share-lab">איזה חלק צבוע? חצי ורבע</Link>}
             {entry.grade === "2" && <Link href="/learn/fair-share#share-lab">חלוקת אבנים ומה שנשאר</Link>}
+            {entry.grade === "3" && <>
+              <Link href="/learn/three-digit-place-value-zero#exchange-lab">לוח ערך המקום עד אלף</Link>
+              <Link href="/learn/column-addition-carry-ten#exchange-lab">מחברים במאונך עם המרה</Link>
+              <Link href="/learn/subtraction-borrow-across-zero#exchange-lab">פורטים מאה כשאין עשרות</Link>
+            </>}
             {entry.grade === "3" && <Link href="/learn/unit-fractions-bigger-denominator#share-lab">משווים שברים על פסים</Link>}
             {entry.grade === "2" && <Link href="/learn/equal-groups-times-story#group-lab">במשתלה · כפל בקבוצות שוות</Link>}
             {entry.grade === "3" && <Link href="/learn/division-question-units#group-lab">מחלקים זרעים · כמה מגשים וכמה בכל מגש?</Link>}
