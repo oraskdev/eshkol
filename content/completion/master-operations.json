@@ -1,7 +1,7 @@
 {
   "specification": "Master Completion, Growth Intelligence & Autonomous Operations, sections 1–26",
-  "verifiedAt": "2026-12-15T21:00:49.591683+00:00",
-  "verifiedRelease": "20eea738dd7ce05ccedd64357ab15e1b23260833",
+  "verifiedAt": "2026-12-15T23:37:14.702668+00:00",
+  "verifiedRelease": "b7ddd2f302bfd4ff346db8e51b2a0f984c69d1b4",
   "worksheetsAutomation": "Automation_e58f29f628588191a7618304ed85e1d5",
   "growthAutomation": "Automation_129a876ce01081918ed3114a92204970",
   "terms": "Coverage pairs without age-matched primary evidence are tracked separately. Public URLs, distinct worked prompts, explanation sections, computer capabilities and provider index membership are different measurements.",
@@ -12,12 +12,12 @@
       "target": "Both active branches, PR 84 and subsequent approved PRs",
       "verifiedProductionCount": null,
       "remaining": "Future independent authoring may create new pending changes",
-      "qualityVerification": "Both branches and live deployment matched 8059fd4a before evidence-only work.",
+      "qualityVerification": "PR #584 passed the production build and browser journeys. Both active branches and Render served b7ddd2f3 before the evidence update.",
       "dependencies": "GitHub and Render deployment receipts",
       "status": "verified_release",
-      "productionEvidence": "content/completion/fraction-group-feedback-live.json",
+      "productionEvidence": "content/completion/dec16-news-live.json",
       "nextAction": "Review ancestry, preserve publisher changes and merge tested work.",
-      "lastCheckedAt": "2026-12-15T19:25:18.752862+00:00"
+      "lastCheckedAt": "2026-12-15T23:37:14.702668+00:00"
     },
     {
       "section": "2",
@@ -286,12 +286,12 @@
       "target": "Independent verified discovery, publishing, corrections and retractions",
       "verifiedProductionCount": null,
       "remaining": "Verify sustained news publication, correction and retraction runs, source review holds and provider receipts.",
-      "qualityVerification": "All ten reports served in four languages on 15 December. Confirmed bylines, dates, sources, RSS, both news sitemaps, alternates and 30 images. No missing editions. New leads stay on hold pending review.",
+      "qualityVerification": "Ten December 16 reports served in all four languages. All 40 editions matched the catalogs, source and lesson links, RSS and both news sitemaps. Verified visible and structured authorship, publication times, modification dates, alternates, 30 images and eight filtered searches. December 17 leads remain unpublished.",
       "dependencies": "Official sources and Render scheduler",
       "status": "in_progress",
-      "productionEvidence": "content/completion/fraction-group-feedback-live.json",
+      "productionEvidence": "content/completion/dec16-news-live.json",
       "nextAction": "Review repeated evidence failures from official sources. Verify a new report against its publisher and RSS feed when a fresh eligible record passes the existing review.",
-      "lastCheckedAt": "2026-12-15T19:25:18.752862+00:00",
+      "lastCheckedAt": "2026-12-15T23:37:14.702668+00:00",
       "newsHoldsEvidence": "content/completion/division-news-live.json",
       "newsHoldsVerification": "Verified a previously missed Library of Congress teaching article against the first-party feed. Five isolated holds grouped by four reasons without free text. Live privileged verification remains pending.",
       "draftChecksEvidence": "content/completion/primes-draft-live.json",
@@ -323,12 +323,12 @@
       "target": "824 research groups, 4739 phrases and ongoing canonical discovery",
       "verifiedProductionCount": null,
       "remaining": "Open until item-level acceptance",
-      "qualityVerification": "See linked release receipts and documented gaps",
+      "qualityVerification": "Public discovery passed for 425 active URLs. Four withdrawn URLs returned 404. IndexNow accepted 40 editions. Search indexing remains unconfirmed for the release.",
       "dependencies": "Crawl, keyword review, authorized providers",
       "status": "in_progress",
-      "productionEvidence": "https://kitaalef.com/api/editorial/progress",
+      "productionEvidence": "content/completion/dec16-news-live.json",
       "nextAction": "Review provider opportunity data when accessible and preserve canonical intent.",
-      "lastCheckedAt": "2026-12-13T11:43:04.744Z",
+      "lastCheckedAt": "2026-12-15T23:37:14.702668+00:00",
       "lessonNavigationEvidence": "content/completion/sorting-links-live.json",
       "lessonNavigationCheck": "Matched by age, subject and language. Verified canonical links on ten live pages. Ranking and traffic outcomes remain unconfirmed.",
       "lastLessonCheck": "2026-12-12T14:28:51.605237+00:00",
@@ -343,12 +343,12 @@
       "target": 14,
       "verifiedProductionCount": 14,
       "remaining": "Provider read and index evidence and reliable lastmod timestamps for versioned static resources remain open.",
-      "qualityVerification": "14 content sitemaps and languages passed. Two lessons and the Grade 3 parent page are dated 15 December. All 378 paths passed public discovery. Per-URL indexing remains unverified.",
+      "qualityVerification": "Validated the sitemap index, all 14 content maps and languages. Both news maps agree with the last modification metadata for 40 new URLs. Standard news has 120 entries, 48-hour news has 116.",
       "dependencies": "Root index and both provider properties",
       "status": "in_progress",
-      "productionEvidence": "content/completion/fraction-group-feedback-live.json",
+      "productionEvidence": "content/completion/dec16-news-live.json",
       "nextAction": "Attach verified modification metadata to changed static lessons and confirm provider read evidence when authorized.",
-      "lastCheckedAt": "2026-12-15T19:25:18.752862+00:00",
+      "lastCheckedAt": "2026-12-15T23:37:14.702668+00:00",
       "indexingHistoryEvidence": "content/completion/decimal-grids-live.json",
       "indexingHistoryVerification": "Stored Google snapshots separate indexed, inspected and unchecked URLs. Verified missing dates, empty history, stale totals, zero and unknown counts on an isolated database. Live privileged verification remains pending.",
       "inspectionSectionsEvidence": "content/completion/place-value-live.json",
@@ -670,7 +670,7 @@
       "lastCheckedAt": "2026-12-13T11:43:04.744Z"
     }
   },
-  "deployment": "dep-dcgqb5flot8c73fip0l0",
+  "deployment": "dep-dcgsl05bedkc73c27lpg",
   "automationReceipts": [
     {
       "id": "Automation_e58f29f628588191a7618304ed85e1d5",
@@ -1352,7 +1352,7 @@
   "blockers": {
     "xai": "Closed per owner 2026-12-08; not tracked.",
     "github_ci": "Resolved: GitHub Actions running and green on #194–#197.",
-    "news": "The feed includes a newer publication at 2026-12-11T14:00:02+00:00. The prior December 4 cutoff is obsolete. Ongoing worker and provider status require separate evidence.",
+    "news": "All ten December 16 stories have four live editions. Recheck tomorrow’s sources, correction holds and provider evidence. See content/completion/dec16-news-live.json",
     "deploy_downtime": "Accepted by owner 2026-12-08: not an issue once building stops."
   },
   "preschoolScienceVerification": {
@@ -3167,5 +3167,20 @@
     "snapshot": "content/completion/worksheet-eligible-status.json",
     "remainingCells": 1232,
     "pendingInspectionFile": "content/completion/grade-four-editing-live.json#openPaths"
+  },
+  "dec16NewsVerification": {
+    "verifiedAt": "2026-12-15T23:37:14.702668+00:00",
+    "release": "b7ddd2f302bfd4ff346db8e51b2a0f984c69d1b4",
+    "report": "docs/KitaAlef-NEWS-2026-12-16.md",
+    "evidence": "content/completion/dec16-news-live.json",
+    "dailyEditions": {
+      "he": 10,
+      "en": 10,
+      "ar": 10,
+      "ru": 10
+    },
+    "pendingInspectionFile": "content/completion/dec16-news-live.json#activeInspectionPaths",
+    "pendingInspectionCount": 425,
+    "sourceHolds": "content/completion/dec16-news-live.json#sourceHolds"
   }
 }
