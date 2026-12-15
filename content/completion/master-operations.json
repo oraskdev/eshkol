@@ -1,7 +1,7 @@
 {
   "specification": "Master Completion, Growth Intelligence & Autonomous Operations, sections 1–26",
-  "verifiedAt": "2026-12-15T08:53:56.239342+00:00",
-  "verifiedRelease": "a72ae8f5e757f23f58e78fcb75bc41df33e6eaeb",
+  "verifiedAt": "2026-12-15T10:25:44.776281+00:00",
+  "verifiedRelease": "b02b4d41ec41f52cb7d95f25337fee012bb785c0",
   "worksheetsAutomation": "Automation_e58f29f628588191a7618304ed85e1d5",
   "growthAutomation": "Automation_129a876ce01081918ed3114a92204970",
   "terms": "Coverage pairs without age-matched primary evidence are tracked separately. Public URLs, distinct worked prompts, explanation sections, computer capabilities and provider index membership are different measurements.",
@@ -12,12 +12,12 @@
       "target": "Both active branches, PR 84 and subsequent approved PRs",
       "verifiedProductionCount": null,
       "remaining": "Future independent authoring may create new pending changes",
-      "qualityVerification": "Production and both branches verified at 669a7f9c before the evidence commit. See sharing-live.json for the deployment and recovery check.",
+      "qualityVerification": "Both branches and live deployment matched b02b4d41 before evidence-only work.",
       "dependencies": "GitHub and Render deployment receipts",
       "status": "verified_release",
-      "productionEvidence": "content/completion/sharing-live.json",
+      "productionEvidence": "content/completion/exchanges-live.json",
       "nextAction": "Review ancestry, preserve publisher changes and merge tested work.",
-      "lastCheckedAt": "2026-12-15T05:29:31.022109+00:00"
+      "lastCheckedAt": "2026-12-15T10:25:44.776281+00:00"
     },
     {
       "section": "2",
@@ -150,13 +150,13 @@
       "requirement": "Educational library",
       "target": "See numerical targets",
       "verifiedProductionCount": null,
-      "remaining": "46,291 worked exercises remain against the 50,000 target.",
+      "remaining": "46,255 worked exercises remaining.",
       "qualityVerification": "Added 36 distinct worked exercises to three existing lessons. Checked all prompts, answers and explanations in protected print output and verified watermark and QR destinations on 24 pages. No credit for the 18 visual rounds.",
       "dependencies": "Curriculum, sources and editorial proof",
       "status": "in_progress",
-      "productionEvidence": "content/completion/sharing-live.json",
+      "productionEvidence": "content/completion/exchanges-live.json",
       "nextAction": "Continue adding original practice to existing lessons with a documented learning gap. Check each numerical result independently and verify the signed print output.",
-      "lastCheckedAt": "2026-12-15T05:29:31.022109+00:00",
+      "lastCheckedAt": "2026-12-15T10:25:44.776281+00:00",
       "clockReadingEvidence": "content/completion/clock-reading-live.json",
       "lengthExplorerEvidence": "content/completion/length-explorer-live.json",
       "massVolumeLabEvidence": "content/completion/mass-volume-lab-live.json",
@@ -289,9 +289,9 @@
       "qualityVerification": "All ten reports served in four languages on 15 December. Confirmed bylines, dates, sources, RSS, both news sitemaps, alternates and 30 images. No missing editions. New leads stay on hold pending review.",
       "dependencies": "Official sources and Render scheduler",
       "status": "in_progress",
-      "productionEvidence": "content/completion/sharing-live.json",
+      "productionEvidence": "content/completion/exchanges-live.json",
       "nextAction": "Review repeated evidence failures from official sources. Verify a new report against its publisher and RSS feed when a fresh eligible record passes the existing review.",
-      "lastCheckedAt": "2026-12-15T05:29:31.022109+00:00",
+      "lastCheckedAt": "2026-12-15T10:25:44.776281+00:00",
       "newsHoldsEvidence": "content/completion/division-news-live.json",
       "newsHoldsVerification": "Verified a previously missed Library of Congress teaching article against the first-party feed. Five isolated holds grouped by four reasons without free text. Live privileged verification remains pending.",
       "draftChecksEvidence": "content/completion/primes-draft-live.json",
@@ -343,12 +343,12 @@
       "target": 14,
       "verifiedProductionCount": 14,
       "remaining": "Provider read and index evidence and reliable lastmod timestamps for versioned static resources remain open.",
-      "qualityVerification": "14 content sitemaps and languages passed. Six revised paths dated 15 December. All 301 pending paths passed public discovery. Provider inspection remains open.",
+      "qualityVerification": "14 content sitemaps and languages passed. Four revised paths dated 15 December. All 338 paths passed public discovery. Per-URL indexing remains unverified.",
       "dependencies": "Root index and both provider properties",
       "status": "in_progress",
-      "productionEvidence": "content/completion/sharing-live.json",
+      "productionEvidence": "content/completion/exchanges-live.json",
       "nextAction": "Attach verified modification metadata to changed static lessons and confirm provider read evidence when authorized.",
-      "lastCheckedAt": "2026-12-15T05:29:31.022109+00:00",
+      "lastCheckedAt": "2026-12-15T10:25:44.776281+00:00",
       "indexingHistoryEvidence": "content/completion/decimal-grids-live.json",
       "indexingHistoryVerification": "Stored Google snapshots separate indexed, inspected and unchecked URLs. Verified missing dates, empty history, stale totals, zero and unknown counts on an isolated database. Live privileged verification remains pending.",
       "inspectionSectionsEvidence": "content/completion/place-value-live.json",
@@ -533,9 +533,9 @@
       "qualityVerification": "Map skills lesson linked to all ten worksheets.",
       "dependencies": "Verified educational resources",
       "status": "met",
-      "productionEvidence": "content/completion/grade-six-grid-distance-live.json",
+      "productionEvidence": "content/completion/exchanges-live.json",
       "nextAction": "Verify current production and complete remaining educational scope",
-      "lastCheckedAt": "2026-12-15T08:53:56.239342+00:00"
+      "lastCheckedAt": "2026-12-15T10:25:44.776281+00:00"
     },
     "worksheets": {
       "target": 5000,
@@ -599,9 +599,9 @@
       "qualityVerification": "Live production acceptance count. Source health can change between releases.",
       "dependencies": "Verified educational resources",
       "status": "complete",
-      "productionEvidence": "content/completion/sharing-live.json",
+      "productionEvidence": "content/completion/exchanges-live.json",
       "nextAction": "Verify current production and complete remaining educational scope",
-      "lastCheckedAt": "2026-12-15T05:29:31.022109+00:00"
+      "lastCheckedAt": "2026-12-15T10:25:44.776281+00:00"
     },
     "publicPagesExcludingNews": {
       "target": 9600,
@@ -610,9 +610,9 @@
       "qualityVerification": "Current production acceptance count. The ten printables and one lesson passed live discovery.",
       "dependencies": "Verified educational resources",
       "status": "met",
-      "productionEvidence": "content/completion/grade-six-grid-distance-live.json",
+      "productionEvidence": "content/completion/exchanges-live.json",
       "nextAction": "Verify current production and complete remaining educational scope",
-      "lastCheckedAt": "2026-12-15T08:53:56.239342+00:00"
+      "lastCheckedAt": "2026-12-15T10:25:44.776281+00:00"
     },
     "reviewedIntents": {
       "target": 824,
@@ -638,14 +638,14 @@
     },
     "workedExercises": {
       "target": 50000,
-      "verifiedProductionCount": 3709,
-      "remaining": 46291,
+      "verifiedProductionCount": 3745,
+      "remaining": 46255,
       "qualityVerification": "Added 36 distinct worked exercises to three existing lessons. Checked all prompts, answers and explanations in protected print output and verified watermark and QR destinations on 24 pages. No credit for the 18 visual rounds.",
       "dependencies": "Verified educational resources",
       "status": "in_progress",
-      "productionEvidence": "content/completion/sharing-live.json",
+      "productionEvidence": "content/completion/exchanges-live.json",
       "nextAction": "Verify current production and complete remaining educational scope",
-      "lastCheckedAt": "2026-12-15T05:29:31.022109+00:00"
+      "lastCheckedAt": "2026-12-15T10:25:44.776281+00:00"
     },
     "detailedExplanations": {
       "target": 1000,
@@ -670,7 +670,7 @@
       "lastCheckedAt": "2026-12-13T11:43:04.744Z"
     }
   },
-  "deployment": "dep-dcgfmtmk1f9s73fqqua0",
+  "deployment": "dep-dcgh228ae00c73e1bb9g",
   "automationReceipts": [
     {
       "id": "Automation_e58f29f628588191a7618304ed85e1d5",
@@ -2877,7 +2877,7 @@
       "/en/stock-market-for-kids/charts",
       "/ru/stock-market-for-kids/charts"
     ],
-    "nextAction": "Recheck the 335 pending URLs in grade-six-grid-distance-live.json with the existing quota-limited jobs. Preserve research holds from sharing-live.json."
+    "nextAction": "Continue quota-limited checks of 338 openPaths in exchanges-live.json. Recheck the December 16 candidates against available sources. GA4 returned api-disabled at 10:23:58 UTC. Check the Analytics Data API in the Google Cloud project identified on the private Growth page and retest provider access. No GA4 comparison was possible."
   },
   "pairLabVerification": {
     "verifiedAt": "2026-12-14T15:26:19.661567+00:00",
@@ -3067,5 +3067,21 @@
     "snapshot": "content/completion/worksheet-eligible-status.json",
     "remainingCells": 1244,
     "pendingInspectionFile": "content/completion/grade-six-grid-distance-live.json#openPaths"
+  },
+  "exchangeVerification": {
+    "verifiedAt": "2026-12-15T10:25:44.776281+00:00",
+    "release": "b02b4d41ec41f52cb7d95f25337fee012bb785c0",
+    "report": "docs/KitaAlef-EXCHANGES-2026-12-15.md",
+    "evidence": "content/completion/exchanges-live.json",
+    "creditedExercises": 36,
+    "creditedNewPages": 0,
+    "remainingExercises": 46255,
+    "newsCounts": {
+      "he": 10,
+      "en": 10,
+      "ar": 10,
+      "ru": 10
+    },
+    "allPendingPaths": "exchanges-live.json#openPaths"
   }
 }
