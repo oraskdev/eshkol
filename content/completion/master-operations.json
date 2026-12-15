@@ -1,7 +1,7 @@
 {
   "specification": "Master Completion, Growth Intelligence & Autonomous Operations, sections 1–26",
-  "verifiedAt": "2026-12-15T07:46:41.878231+00:00",
-  "verifiedRelease": "d78267e7dbcd3aebecaf598bd149fd7c212c7196",
+  "verifiedAt": "2026-12-15T08:53:56.239342+00:00",
+  "verifiedRelease": "a72ae8f5e757f23f58e78fcb75bc41df33e6eaeb",
   "worksheetsAutomation": "Automation_e58f29f628588191a7618304ed85e1d5",
   "growthAutomation": "Automation_129a876ce01081918ed3114a92204970",
   "terms": "Coverage pairs without age-matched primary evidence are tracked separately. Public URLs, distinct worked prompts, explanation sections, computer capabilities and provider index membership are different measurements.",
@@ -528,25 +528,25 @@
     },
     "lessons": {
       "target": 2000,
-      "verifiedProductionCount": 2041,
+      "verifiedProductionCount": 2042,
       "remaining": 0,
       "qualityVerification": "Map skills lesson linked to all ten worksheets.",
       "dependencies": "Verified educational resources",
       "status": "met",
-      "productionEvidence": "content/completion/grade-five-grid-references-live.json",
+      "productionEvidence": "content/completion/grade-six-grid-distance-live.json",
       "nextAction": "Verify current production and complete remaining educational scope",
-      "lastCheckedAt": "2026-12-15T07:46:41.878231+00:00"
+      "lastCheckedAt": "2026-12-15T08:53:56.239342+00:00"
     },
     "worksheets": {
       "target": 5000,
-      "verifiedProductionCount": 5766,
+      "verifiedProductionCount": 5776,
       "remaining": 0,
-      "qualityVerification": "Ten new Grade 5 map reading worksheets. All four stages, protected PDFs, first-page previews, QR destinations and exact Grade 5 filters checked.",
+      "qualityVerification": "Ten new Grade 6 map reading worksheets. All four stages, protected PDFs, first-page previews, QR destinations and exact Grade 6 filters checked.",
       "dependencies": "Verified educational resources",
       "status": "met",
-      "productionEvidence": "content/completion/grade-five-grid-references-live.json",
+      "productionEvidence": "content/completion/grade-six-grid-distance-live.json",
       "nextAction": "Verify current production and complete remaining educational scope",
-      "lastCheckedAt": "2026-12-15T07:46:41.878231+00:00"
+      "lastCheckedAt": "2026-12-15T08:53:56.239342+00:00"
     },
     "toolsAndGames": {
       "target": 300,
@@ -605,14 +605,14 @@
     },
     "publicPagesExcludingNews": {
       "target": 9600,
-      "verifiedProductionCount": 10674,
+      "verifiedProductionCount": 10685,
       "remaining": 0,
       "qualityVerification": "Current production acceptance count. The ten printables and one lesson passed live discovery.",
       "dependencies": "Verified educational resources",
       "status": "met",
-      "productionEvidence": "content/completion/grade-five-grid-references-live.json",
+      "productionEvidence": "content/completion/grade-six-grid-distance-live.json",
       "nextAction": "Verify current production and complete remaining educational scope",
-      "lastCheckedAt": "2026-12-15T07:46:41.878231+00:00"
+      "lastCheckedAt": "2026-12-15T08:53:56.239342+00:00"
     },
     "reviewedIntents": {
       "target": 824,
@@ -670,7 +670,7 @@
       "lastCheckedAt": "2026-12-13T11:43:04.744Z"
     }
   },
-  "deployment": "dep-dcgen9on74is7397ut40",
+  "deployment": "dep-dcgfmtmk1f9s73fqqua0",
   "automationReceipts": [
     {
       "id": "Automation_e58f29f628588191a7618304ed85e1d5",
@@ -2877,7 +2877,7 @@
       "/en/stock-market-for-kids/charts",
       "/ru/stock-market-for-kids/charts"
     ],
-    "nextAction": "Recheck the 324 pending URLs in grade-five-grid-references-live.json with the existing quota-limited jobs. Preserve research holds from sharing-live.json."
+    "nextAction": "Recheck the 335 pending URLs in grade-six-grid-distance-live.json with the existing quota-limited jobs. Preserve research holds from sharing-live.json."
   },
   "pairLabVerification": {
     "verifiedAt": "2026-12-14T15:26:19.661567+00:00",
@@ -3058,5 +3058,14 @@
     "snapshot": "content/completion/worksheet-eligible-status.json",
     "remainingCells": 1248,
     "pendingInspectionFile": "content/completion/grade-five-grid-references-live.json#openPaths"
+  },
+  "gradeSixGridDistanceVerification": {
+    "verifiedAt": "2026-12-15T08:53:56.239342+00:00",
+    "release": "a72ae8f5e757f23f58e78fcb75bc41df33e6eaeb",
+    "report": "docs/KitaAlef-GRADE-SIX-GRID-DISTANCE-2026-12-15.md",
+    "evidence": "content/completion/grade-six-grid-distance-live.json",
+    "snapshot": "content/completion/worksheet-eligible-status.json",
+    "remainingCells": 1244,
+    "pendingInspectionFile": "content/completion/grade-six-grid-distance-live.json#openPaths"
   }
 }
