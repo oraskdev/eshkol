@@ -6871,35 +6871,35 @@
   {
     "lesson": "three-digit-place-value-zero",
     "sheets": [],
-    "issuer": "ויקיפדיה",
-    "title": "Place value",
-    "scope": "הערך מסביר שערך המקום הוא הערך שספרה מייצגת, ושבשיטה העשרונית העמודות משמאל לנקודה הן האחדות, העשרות והמאות. הפעילות בלוח העמודות, הדוגמאות והשאלה נכתבו לתרגול.",
-    "printLabel": "Wikipedia (Simple English), Place value",
-    "url": "https://simple.wikipedia.org/wiki/Place_value",
-    "checkedAt": "2026-12-06",
-    "sourceSha256": "3d530e8dc7929fa18c50643bbc568e289d1dfacbf784fd38965ce41dff8c7d58"
+    "issuer": "משרד החינוך האנגלי",
+    "title": "תוכנית הלימודים במתמטיקה באנגליה, שנה שלישית",
+    "scope": "זיהוי ערכה של כל ספרה במספר תלת ספרתי והצגת המספר בדרכים שונות.",
+    "printLabel": "DfE · Maths · Year 3",
+    "url": "https://www.gov.uk/government/publications/national-curriculum-in-england-mathematics-programmes-of-study/national-curriculum-in-england-mathematics-programmes-of-study#year-3-programme-of-study",
+    "checkedAt": "2026-12-15",
+    "sourceSha256": "358891f32d8aa5364cc918cc3f10fe4b5f18e4f581038dc751e0a2a0bd605114"
   },
   {
     "lesson": "column-addition-carry-ten",
     "sheets": [],
-    "issuer": "ויקיפדיה",
-    "title": "Carry (arithmetic)",
-    "scope": "הערך מגדיר העברה כספרה שעוברת מעמודה אחת לעמודה של ספרות משמעותיות יותר, כחלק מהאלגוריתם הרגיל לחיבור מימין לשמאל. התרגילים, הפעילות בקוביות והשאלה נכתבו לתרגול.",
-    "printLabel": "Wikipedia (English), Carry (arithmetic)",
-    "url": "https://en.wikipedia.org/wiki/Carry_(arithmetic)",
-    "checkedAt": "2026-12-06",
-    "sourceSha256": "9f0418e12ec843230ad3191581cbfc500ea228105ce62e3402dd3f91ee28a10a"
+    "issuer": "משרד החינוך האנגלי",
+    "title": "תוכנית הלימודים במתמטיקה באנגליה, שנה שלישית",
+    "scope": "חיבור במאונך של מספרים עד שלוש ספרות ובדיקת הסכום.",
+    "printLabel": "DfE · Maths · Year 3",
+    "url": "https://www.gov.uk/government/publications/national-curriculum-in-england-mathematics-programmes-of-study/national-curriculum-in-england-mathematics-programmes-of-study#year-3-programme-of-study",
+    "checkedAt": "2026-12-15",
+    "sourceSha256": "358891f32d8aa5364cc918cc3f10fe4b5f18e4f581038dc751e0a2a0bd605114"
   },
   {
     "lesson": "subtraction-borrow-across-zero",
     "sheets": [],
-    "issuer": "ויקיפדיה",
-    "title": "Elementary arithmetic",
-    "scope": "הערך מתאר חיסור בשיטת הפריטה, שבה לוקחים 10 ממקום העשרות ומוסיפים אותו למקום האחדות, עם הדוגמה 86 − 39. החיסור מעבר לאפס, הפעילות והשאלה נכתבו לתרגול.",
-    "printLabel": "Wikipedia (English), Elementary arithmetic",
-    "url": "https://en.wikipedia.org/wiki/Elementary_arithmetic",
-    "checkedAt": "2026-12-06",
-    "sourceSha256": "a78716c529ec3a04b43bfd0a4513c6c755e51feb039d6038d2d520e2238528b1"
+    "issuer": "משרד החינוך האנגלי",
+    "title": "תוכנית הלימודים במתמטיקה באנגליה, שנה שלישית",
+    "scope": "חיסור במאונך של מספרים עד שלוש ספרות ובדיקה בפעולה הפוכה.",
+    "printLabel": "DfE · Maths · Year 3",
+    "url": "https://www.gov.uk/government/publications/national-curriculum-in-england-mathematics-programmes-of-study/national-curriculum-in-england-mathematics-programmes-of-study#year-3-programme-of-study",
+    "checkedAt": "2026-12-15",
+    "sourceSha256": "358891f32d8aa5364cc918cc3f10fe4b5f18e4f581038dc751e0a2a0bd605114"
   },
   {
     "lesson": "times-four-double-double",

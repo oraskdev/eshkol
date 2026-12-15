@@ -88,6 +88,9 @@ export function isMiddlePractice(slug: string): slug is keyof typeof middle {
 }
 
 const primaryTopics = {
+  "three-digit-place-value-zero": "מקומו של האפס במספר",
+  "column-addition-carry-ten": "חיבור עם המרה",
+  "subtraction-borrow-across-zero": "חיסור עם פריטה דרך אפס",
   "half-quarter-equal-pieces": "חצי ורבע בחלקים שווים",
   "unit-fractions-bigger-denominator": "השוואת שברי יחידה",
   "fair-share": "חלוקה שווה ושארית",
