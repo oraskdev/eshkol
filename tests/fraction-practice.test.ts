@@ -50,7 +50,7 @@ it("keeps numerators and denominators together in RTL equations without grouping
 });
 
 it("checks selected groups, complements, changing totals and target differences", () => {
-  expect(answers("fraction-of-a-set-counters")).toEqual([
+  expect(answers("fraction-of-a-set-counters").slice(0,12)).toEqual([
     16*3/4+" חרוזים", (35-35*2/5)+" שתילים", 48*5/6+" דקות",
     (27*2/3-27/3)+" ילדים", (32*3/8-5)+" קלפים", (60/2-60*4/10)+" תמונות",
     "אורי קרא "+(45*2/3-36*3/4)+" עמודים יותר", (40-40*2/5-40/4)+" קוביות",
@@ -60,7 +60,7 @@ it("checks selected groups, complements, changing totals and target differences"
 });
 
 it("rebuilds each whole and checks what changes after the initial grouping", () => {
-  expect(answers("whole-from-unit-fraction")).toEqual([
+  expect(answers("whole-from-unit-fraction").slice(0,12)).toEqual([
     7*2+" פרחים", 5*3+" פירות", 6*4+" אבנים", (4*6-4)+" דפים",
     3*8/2+" קלפים", (8*3+5)+" סנטימטרים",
     7*3-5*4===1 ? "המקהלה השנייה גדולה בילד אחד" : "", 9*3+" סנטימטרים",
@@ -72,11 +72,11 @@ it("matches the reviewed answers for each group model without reusing prompts", 
   const prompts = new Set<string>();
   for (const slug of ["fraction-of-a-set-counters", "whole-from-unit-fraction"] as const) {
     const rows = measurementPractice(slug);
-    expect(rows).toHaveLength(12);
+    expect(rows).toHaveLength(24);
     rows.forEach(t => prompts.add(t.prompt));
     expect(rows.map(t => ({sha256:workedTaskDigest(t),answer:t.answer}))).toEqual(reviews[slug]);
   }
-  expect(prompts.size).toBe(24);
+  expect(prompts.size).toBe(48);
 });
 
 it("keeps spaced division signs inside equations without interpreting clock times as division", () => {
@@ -127,4 +127,22 @@ it("binds all reviewed strip exercises to unique questions and explanations", ()
     expect(rows.map(t => ({sha256:workedTaskDigest(t),answer:t.answer}))).toEqual(reviews[slug]);
   }
   expect(prompts.size).toBe(24);
+});
+
+it("checks both directions of the fraction model, changing bases and remaining amounts", () => {
+  const cases = {
+    "fraction-of-a-set-counters": [
+      42 - 42*2/7, 28*3/4/3, 30/5*2/4, 56*(1-3/8-1/2), 45*(3-2)/5, 64-(64*5/8-6),
+      24/2+18*2/3, 36-36*3/4*2/3, 80*2/5-80*3/10, 48*2/3-48*3/8, (60-60/4-60/3)/5, 32-32/4/2,
+    ],
+    "whole-from-unit-fraction": [
+      9*4, 8*3-8, 6*2*2, 4*8/4, 6*6-31, 5*4-6*3,
+      7*3-(7+3), 7*4/2, 9*3+4-2, 3*4*2-5, 5*8-2*8, 25-9*2,
+    ],
+  };
+  for (const [slug, expected] of Object.entries(cases)) {
+    const rows = measurementPractice(slug).slice(12);
+    expect(rows.map(t => Number(t.answer.split(" ")[0]))).toEqual(expected);
+    expect(rows.every(t => "hint" in t && typeof t.hint === "string" && t.hint.length >= 20 && t.why.length >= 30)).toBe(true);
+  }
 });

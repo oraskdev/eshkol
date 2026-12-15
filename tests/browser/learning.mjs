@@ -1,3 +1,4 @@
+import { verifyFractionGroups } from "./fraction-groups.mjs";
 import { verifyGraphBuilder } from "./graph-builder.mjs";
 import { verifyCompareRectangles } from "./compare-rectangles.mjs";
 import { verifyExchangeLab } from "./exchange-lab.mjs";
@@ -189,6 +190,7 @@ try {
   await verifyShareLab(browser, base);
   await verifyExchangeLab(browser, base);
   await verifyGraphBuilder(browser, base);
+  await verifyFractionGroups(browser, base);
   await verifyCompareRectangles(browser, base);
   await verifyChangeLab(browser, base);
   await verifyMinuteLab(browser, base);
