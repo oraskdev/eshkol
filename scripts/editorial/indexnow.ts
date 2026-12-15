@@ -3,6 +3,8 @@ import { readdirSync } from "node:fs";
 import path from "node:path";
 import type { PrismaClient } from "@prisma/client";
 import { XMLParser } from "fast-xml-parser";
+import { publicationVariants } from "../../src/lib/editorial/news-editions";
+import { localePath } from "../../src/lib/i18n/config";
 import { SITE } from "../../src/lib/public-site";
 
 // Tells Bing (and the other IndexNow engines) about public URLs it has not been sent yet.
@@ -79,34 +81,49 @@ export async function submitIndexNow(db: PrismaClient, fetcher: typeof fetch = f
   return fresh.length;
 }
 
-/**
- * Announces one freshly published page to IndexNow right away instead of waiting for the next
- * deploy. Same key, host and release checks as the per-release batch. Never throws: a failed
- * ping is logged and the next deploy's batch submission still covers the URL.
- */
-export async function announceUrl(
+/** Keep one request per publication, including only digest-matched public editions. */
+export function announceNewsEditions(
+  row: { slug: string; title: string; intro: string; sections: unknown },
+  fetcher: typeof fetch = fetch,
+  commit = process.env.RENDER_GIT_COMMIT,
+) {
+  if (!/^[a-z0-9]+(?:-[a-z0-9]+)*$/.test(row.slug)) return Promise.resolve(false);
+  const paths = publicationVariants({ ...row, channel: "news" }).map(
+    ({ language }) => localePath(language, "/news/" + row.slug),
+  );
+  return announcePaths(paths, fetcher, commit);
+}
+
+export function announceUrl(
   pathname: string,
   fetcher: typeof fetch = fetch,
   commit = process.env.RENDER_GIT_COMMIT,
   keyDir?: string,
 ) {
+  return announcePaths([pathname], fetcher, commit, keyDir);
+}
+
+// Failed pings remain eligible for the per-release sitemap submission.
+async function announcePaths(
+  paths: string[], fetcher: typeof fetch, commit?: string, keyDir?: string,
+) {
   try {
     if (process.env.KITA_INDEXNOW === "off" || !commit || !/^[a-f0-9]{40}$/.test(commit)) return false;
     const key = indexNowKey(keyDir);
     if (!key) return false;
-    const url = new URL(pathname, SITE);
-    if (url.origin !== SITE || url.search || url.hash) return false;
+    const urls = paths.map(path => new URL(path, SITE));
+    if (urls.some(url => url.origin !== SITE || url.search || url.hash)) return false;
     const res = await fetcher(ENDPOINT, {
       method: "POST",
       headers: { "Content-Type": "application/json; charset=utf-8", "User-Agent": "KitaAlef-IndexNow/1.0" },
-      body: JSON.stringify({ host: new URL(SITE).host, key, keyLocation: SITE + "/" + key + ".txt", urlList: [url.href] }),
+      body: JSON.stringify({ host: new URL(SITE).host, key, keyLocation: SITE + "/" + key + ".txt", urlList: urls.map(url => url.href) }),
       signal: AbortSignal.timeout(15000),
     });
     if (res.status !== 200 && res.status !== 202) {
-      console.warn("IndexNow publish ping failed", url.pathname, "HTTP " + res.status);
+      console.warn("IndexNow publish ping failed", paths.join(" "), "HTTP " + res.status);
       return false;
     }
-    console.info("IndexNow publish ping", url.pathname);
+    console.info("IndexNow publish ping", paths.join(" "), "HTTP", res.status);
     return true;
   } catch (e) {
     console.warn("IndexNow publish ping failed", e instanceof Error ? e.message.slice(0, 120) : "error");

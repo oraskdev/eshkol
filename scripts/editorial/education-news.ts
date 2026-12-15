@@ -1,6 +1,6 @@
 import { dailyNewsTarget, newsDay } from "../../src/lib/growth/news-day";
 import { parseFeed } from "./discovery";
-import { announcePublication } from "./indexnow";
+import { announceNewsEditions } from "./indexnow";
 import { createHash } from "node:crypto";
 import type { PrismaClient } from "@prisma/client";
 import robotsParser from "robots-parser";
@@ -18,6 +18,8 @@ const educationFeeds = new Set([
   "press-blogs-loc-gov", "press-boisestate-edu", "press-news-ecu-edu",
   "press-news-uwf-edu", "press-societyforscience-org",
   "press-update-lib-berkeley-edu", "press-news-berkeley-edu",
+  "press-news-clemson-edu", "press-showme-missouri-edu",
+  "press-news-uga-edu", "press-today-usc-edu",
 ]);
 function noticeFeed(key: string) {
   return registry.find(
@@ -463,7 +465,7 @@ export async function publishEducationNotices(
             : "ערוץ ההודעות של המוסד מאשר את הכותרת ואת מועד פרסום המקור.",
         },
       ];
-      let announce = "";
+      let announce = false;
       await db.$transaction(async (tx) => {
         await tx.$queryRaw`SELECT pg_advisory_xact_lock(648722)::text`;
         if (
@@ -527,9 +529,9 @@ export async function publishEducationNotices(
           where: { slot: new Date(Math.floor(+now / 600000) * 600000) },
           data: { published: { increment: 1 } },
         });
-        announce = n.slug;
+        announce = true;
       });
-      if (announce) await announcePublication("news", announce);
+      if (announce) await announceNewsEditions(n);
     } catch (error) {
       failures.push(error);
       console.info(
