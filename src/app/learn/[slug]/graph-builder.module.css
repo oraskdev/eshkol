@@ -1,0 +1,25 @@
+.card {
+  max-width: 26rem;
+  margin: 10px auto;
+  padding: 12px clamp(8px, 3vw, 20px);
+  background: white;
+  border: 1px solid #a2c5cc;
+  border-radius: 16px;
+}
+.card output { align-self: center; font-size: 1rem; line-height: 1.3; min-width: 5rem; }
+.card > div:last-child { margin-bottom: 0; gap: 5px; }
+.card button { min-width: 44px; padding: 4px 10px; font-size: 1.4rem; }
+.label, .scale { display: flex; justify-content: space-between; }
+.label { flex-wrap: wrap; margin-bottom: 12px; }
+.key { display: inline-block; padding: 7px 14px; border-radius: 16px; background: #ffe9af; font-weight: bold; }
+.scale { font-size: .9rem; margin-top: 2px; }
+.scale span { width: 0; display: flex; justify-content: center; }
+.bars, .dots { display: grid; grid-template-columns: repeat(6,1fr); margin: 0 auto; }
+.bars, .scale { width: 90%; }
+.bars span { height: 26px; border: 1px solid #598196; background: #f1f6fa; }
+.dots span { width: 76%; max-width: 36px; justify-self: center; aspect-ratio: 1; border-radius: 50%; border: 2px dashed #7190a6; }
+.card [data-filled=true] { background: #106b70; border: 1px solid white; box-shadow: inset 0 0 0 2px #106b70; }
+.card:nth-of-type(2) [data-filled=true] { background: #6153af; box-shadow: inset 0 0 0 2px #6153af; }
+@media (forced-colors: active) {
+  .card [data-filled=true] { forced-color-adjust: none; background: CanvasText !important; box-shadow: none !important; border-color: Canvas; }
+}

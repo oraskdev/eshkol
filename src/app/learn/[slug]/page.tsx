@@ -1,5 +1,6 @@
 import { ScaleLab } from "@/components/learning/ScaleLab";
 import { scaleShape } from "@/lib/learning/scale-model";
+import { GraphBuilder } from "./GraphBuilder";
 import { CompareRectangles } from "./CompareRectangles";
 import { ExchangeLab } from "./ExchangeLab";
 import { ShareLab } from "./ShareLab";
@@ -254,6 +255,7 @@ export default async function ResourcePage({ params }: Props) {
           </section>
         )}
         {explanation && <section id="worked-explanation" className="resource-preview"><h2>{isolateMath(explanation.title)}</h2><p>{isolateMath(explanation.problem)}</p><ol>{explanation.steps.map(step=><li key={step}>{isolateMath(step)}</li>)}</ol><h3>{t("בדיקה עצמית")}</h3><p>{isolateMath(explanation.check)}</p></section>}
+        {graph && <GraphBuilder kind={graph.kind} key={r.slug} />}
         {rectangle && <CompareRectangles key={r.slug} mode={rectangle} />}
         {exchange && <ExchangeLab key={r.slug} mode={exchange} />}
         {sharing && <ShareLab key={r.slug} mode={sharing} />}
@@ -291,6 +293,11 @@ export default async function ResourcePage({ params }: Props) {
             {"hint" in practice[0] && r.slug === "same-numerator-compare" && (
               <p><a href="https://corestandards.org/wp-content/uploads/2023/09/Math_Standards1.pdf#page=30">
                 מקור להשוואת שברים · תקני המתמטיקה בארה״ב לכיתה ד׳ (PDF, עמוד 30)
+              </a></p>
+            )}
+            {graph && (
+              <p><a href="https://corestandards.org/wp-content/uploads/2023/09/Math_Standards1.pdf#page=25">
+                בניית תרשימים וקריאתם · תקני המתמטיקה בארה״ב לכיתה ג׳ (עמוד 25)
               </a></p>
             )}
             {rectangle && (
