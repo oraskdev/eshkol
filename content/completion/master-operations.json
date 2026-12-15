@@ -1,7 +1,7 @@
 {
   "specification": "Master Completion, Growth Intelligence & Autonomous Operations, sections 1–26",
-  "verifiedAt": "2026-12-14T22:52:45.839345+00:00",
-  "verifiedRelease": "fd28287ca872e9db753504f8551fdf90483dd7ff",
+  "verifiedAt": "2026-12-14T23:52:45.931722+00:00",
+  "verifiedRelease": "d83ee006baf9bf447b2935e500d911d9d6e4e2e9",
   "worksheetsAutomation": "Automation_e58f29f628588191a7618304ed85e1d5",
   "growthAutomation": "Automation_129a876ce01081918ed3114a92204970",
   "terms": "Coverage pairs without age-matched primary evidence are tracked separately. Public URLs, distinct worked prompts, explanation sections, computer capabilities and provider index membership are different measurements.",
@@ -528,25 +528,25 @@
     },
     "lessons": {
       "target": 2000,
-      "verifiedProductionCount": 2036,
+      "verifiedProductionCount": 2037,
       "remaining": 0,
-      "qualityVerification": "Microeconomics lesson linked to all ten worksheets.",
+      "qualityVerification": "Reading lesson linked to all eleven worksheets.",
       "dependencies": "Verified educational resources",
       "status": "met",
-      "productionEvidence": "content/completion/university-markets-live.json",
+      "productionEvidence": "content/completion/grade-seven-evidence-live.json",
       "nextAction": "Verify current production and complete remaining educational scope",
-      "lastCheckedAt": "2026-12-14T22:52:45.839345+00:00"
+      "lastCheckedAt": "2026-12-14T23:52:45.931722+00:00"
     },
     "worksheets": {
       "target": 5000,
-      "verifiedProductionCount": 5715,
+      "verifiedProductionCount": 5726,
       "remaining": 0,
-      "qualityVerification": "Ten new university economics cases. All four stages, protected PDFs, first-page previews, QR destinations and exact academic filters checked.",
+      "qualityVerification": "Eleven new Grade 7 Hebrew reading cases. All four stages, protected PDFs, first-page previews, QR destinations and exact Grade 7 filters checked.",
       "dependencies": "Verified educational resources",
       "status": "met",
-      "productionEvidence": "content/completion/university-markets-live.json",
+      "productionEvidence": "content/completion/grade-seven-evidence-live.json",
       "nextAction": "Verify current production and complete remaining educational scope",
-      "lastCheckedAt": "2026-12-14T22:52:45.839345+00:00"
+      "lastCheckedAt": "2026-12-14T23:52:45.931722+00:00"
     },
     "toolsAndGames": {
       "target": 300,
@@ -605,14 +605,14 @@
     },
     "publicPagesExcludingNews": {
       "target": 9600,
-      "verifiedProductionCount": 10618,
+      "verifiedProductionCount": 10630,
       "remaining": 0,
-      "qualityVerification": "Current production acceptance count. The ten printables and one lesson passed live discovery.",
+      "qualityVerification": "Current production acceptance count. The eleven printables and one lesson passed live discovery.",
       "dependencies": "Verified educational resources",
       "status": "met",
-      "productionEvidence": "content/completion/university-markets-live.json",
+      "productionEvidence": "content/completion/grade-seven-evidence-live.json",
       "nextAction": "Verify current production and complete remaining educational scope",
-      "lastCheckedAt": "2026-12-14T22:52:45.839345+00:00"
+      "lastCheckedAt": "2026-12-14T23:52:45.931722+00:00"
     },
     "reviewedIntents": {
       "target": 824,
@@ -670,7 +670,7 @@
       "lastCheckedAt": "2026-12-13T11:43:04.744Z"
     }
   },
-  "deployment": "dep-dcg6v3gae00c73dkge2g",
+  "deployment": "dep-dcg7polbedkc73f4fh90",
   "automationReceipts": [
     {
       "id": "Automation_e58f29f628588191a7618304ed85e1d5",
@@ -2976,5 +2976,14 @@
     "snapshot": "content/completion/worksheet-eligible-status.json",
     "remainingCells": 1268,
     "pendingInspectionFile": "content/completion/university-markets-live.json#openPaths"
+  },
+  "gradeSevenEvidenceVerification": {
+    "verifiedAt": "2026-12-14T23:52:45.931722+00:00",
+    "release": "d83ee006baf9bf447b2935e500d911d9d6e4e2e9",
+    "report": "docs/KitaAlef-GRADE-SEVEN-EVIDENCE-2026-12-14.md",
+    "evidence": "content/completion/grade-seven-evidence-live.json",
+    "snapshot": "content/completion/worksheet-eligible-status.json",
+    "remainingCells": 1264,
+    "pendingInspectionFile": "content/completion/grade-seven-evidence-live.json#openPaths"
   }
 }
