@@ -1,5 +1,11 @@
 # KitaAlef · Production, content and SEO acceptance
 
+## קריאת מפות בכיתה ו׳ • 15 בדצמבר 2026
+
+[עשרה דפים ופתרונות](KitaAlef-GRADE-SIX-GRID-DISTANCE-2026-12-15.md) · [שיעור ניווט](https://kitaalef.com/learn/grid-distance-grade-six) · [פירוט הכיסוי](../content/completion/worksheet-eligible-status.json)
+
+בגרסה a72ae8f5 עלה מספר דפי העבודה ל־5,776. בגאוגרפיה וייצוג מרחבי בכיתה ו׳ נמצאו 10 דפים בבסיס, 10 בביניים, 11 ביישום ו־10 בהעמקה. באיחוד יש 11 כתובות ייחודיות. מתוך 2,548 צירופים זכאים, 1,304 עומדים ביעד. נותרו 1,244 מתחת ליעד, ובהם 318 ללא דפים. עוד 2,287 צמדי גיל ומקצוע ממתינים לבדיקת התאמה בנפרד. 335 כתובות עדיין ממתינות לאימות מול מנועי החיפוש.
+
 ## קריאת מפות בכיתה ה׳ • 15 בדצמבר 2026
 
 [עשרה דפים ופתרונות](KitaAlef-GRADE-FIVE-GRID-REFERENCES-2026-12-15.md) · [שיעור ניווט](https://kitaalef.com/learn/grid-references-grade-five) · [פירוט הכיסוי](../content/completion/worksheet-eligible-status.json)
