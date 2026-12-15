@@ -77,3 +77,23 @@ it("announces one freshly published URL right away and never throws", async () =
   // Without a release commit in the environment the publish hook is a no-op.
   expect(await announcePublication("news", "education-abc", ok)).toBe(false);
 });
+
+it("announces all reviewed editions in one request and drops stale translations", async () => {
+  const { announceNewsEditions } = await import("../scripts/editorial/indexnow");
+  const { default: notices } = await import("../content/news/education-notices.json");
+  const { default: translations } = await import("../content/news/editions.json");
+  const row = notices.find(n => Object.hasOwn(translations, n.slug))!;
+  const posts: string[][] = [];
+  const capture: typeof fetch = async (_, init) => {
+    posts.push(JSON.parse(String(init?.body)).urlList);
+    return new Response(null, { status: 202 });
+  };
+  expect(await announceNewsEditions(row, capture, commit)).toBe(true);
+  expect(await announceNewsEditions({ ...row, intro: "correction" }, capture, commit)).toBe(true);
+  expect(await announceNewsEditions({ ...row, slug: "../admin" }, capture, commit)).toBe(false);
+  const path = "/news/" + row.slug;
+  expect(posts).toEqual([
+    ["", "/ar", "/en", "/ru"].map(prefix => "https://kitaalef.com" + prefix + path),
+    ["https://kitaalef.com" + path],
+  ]);
+});
