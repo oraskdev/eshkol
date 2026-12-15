@@ -1,5 +1,11 @@
 # KitaAlef · Production, content and SEO acceptance
 
+## הבנת הנקרא בכיתה ב׳ • 15 בדצמבר 2026
+
+[עשרה דפים ופתרונות](KitaAlef-GRADE-TWO-READING-SEQUENCE-2026-12-15.md) · [שיעור על סדר אירועים](https://kitaalef.com/learn/reading-sequence-grade-two) · [פירוט הכיסוי](../content/completion/worksheet-eligible-status.json)
+
+בגרסה 1cf0564b עלה מספר דפי העבודה ל־5,796. בעברית וקריאה בכיתה ב׳ נמצאו 10 דפים בבסיס, 10 בביניים, 37 ביישום ו־10 בהעמקה. באיחוד יש 37 כתובות ייחודיות. מתוך 2,548 צירופים זכאים, 1,310 עומדים ביעד. נותרו 1,238 מתחת ליעד, ובהם 312 ללא דפים. עוד 2,287 צמדי גיל ומקצוע ממתינים לבדיקת התאמה בנפרד. 363 כתובות עדיין ממתינות לאימות מול מנועי החיפוש.
+
 ## הבנת הנקרא בכיתה א׳ • 15 בדצמבר 2026
 
 [עשרה דפים ופתרונות](KitaAlef-GRADE-ONE-READING-CLUES-2026-12-15.md) · [שיעור על רמזים בסיפור](https://kitaalef.com/learn/reading-clues-grade-one) · [פירוט הכיסוי](../content/completion/worksheet-eligible-status.json)

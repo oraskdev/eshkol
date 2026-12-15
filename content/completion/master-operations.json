@@ -1,7 +1,7 @@
 {
   "specification": "Master Completion, Growth Intelligence & Autonomous Operations, sections 1–26",
-  "verifiedAt": "2026-12-15T13:32:21.064071+00:00",
-  "verifiedRelease": "e1acd65fcbcaf22c9704e9ca82b606e133671267",
+  "verifiedAt": "2026-12-15T14:58:13.902075+00:00",
+  "verifiedRelease": "1cf0564b793923f8bb91d2deaff280dec2c142e6",
   "worksheetsAutomation": "Automation_e58f29f628588191a7618304ed85e1d5",
   "growthAutomation": "Automation_129a876ce01081918ed3114a92204970",
   "terms": "Coverage pairs without age-matched primary evidence are tracked separately. Public URLs, distinct worked prompts, explanation sections, computer capabilities and provider index membership are different measurements.",
@@ -528,25 +528,25 @@
     },
     "lessons": {
       "target": 2000,
-      "verifiedProductionCount": 2043,
+      "verifiedProductionCount": 2044,
       "remaining": 0,
       "qualityVerification": "Reading comprehension lesson linked to all ten worksheets.",
       "dependencies": "Verified educational resources",
       "status": "met",
-      "productionEvidence": "content/completion/rectangles-live.json",
+      "productionEvidence": "content/completion/grade-two-reading-sequence-live.json",
       "nextAction": "Verify current production and complete remaining educational scope",
-      "lastCheckedAt": "2026-12-15T13:32:21.064071+00:00"
+      "lastCheckedAt": "2026-12-15T14:58:13.902075+00:00"
     },
     "worksheets": {
       "target": 5000,
-      "verifiedProductionCount": 5786,
+      "verifiedProductionCount": 5796,
       "remaining": 0,
-      "qualityVerification": "Ten new Grade 1 Hebrew reading worksheets. All four stages, protected PDFs, first-page previews, QR destinations and exact Grade 1 filters checked.",
+      "qualityVerification": "Ten new Grade 2 Hebrew reading worksheets. All four stages, protected PDFs, first-page previews, QR destinations and exact Grade 2 filters checked.",
       "dependencies": "Verified educational resources",
       "status": "met",
-      "productionEvidence": "content/completion/grade-one-reading-clues-live.json",
+      "productionEvidence": "content/completion/grade-two-reading-sequence-live.json",
       "nextAction": "Verify current production and complete remaining educational scope",
-      "lastCheckedAt": "2026-12-15T11:56:19.480782+00:00"
+      "lastCheckedAt": "2026-12-15T14:58:13.902075+00:00"
     },
     "toolsAndGames": {
       "target": 300,
@@ -605,14 +605,14 @@
     },
     "publicPagesExcludingNews": {
       "target": 9600,
-      "verifiedProductionCount": 10696,
+      "verifiedProductionCount": 10707,
       "remaining": 0,
       "qualityVerification": "Current production acceptance count. The ten printables and one lesson passed live discovery.",
       "dependencies": "Verified educational resources",
       "status": "met",
-      "productionEvidence": "content/completion/rectangles-live.json",
+      "productionEvidence": "content/completion/grade-two-reading-sequence-live.json",
       "nextAction": "Verify current production and complete remaining educational scope",
-      "lastCheckedAt": "2026-12-15T13:32:21.064071+00:00"
+      "lastCheckedAt": "2026-12-15T14:58:13.902075+00:00"
     },
     "reviewedIntents": {
       "target": 824,
@@ -670,7 +670,7 @@
       "lastCheckedAt": "2026-12-13T11:43:04.744Z"
     }
   },
-  "deployment": "dep-dcgjp9dbedkc73fk469g",
+  "deployment": "dep-dcgl137f3r2c73dbg9j0",
   "automationReceipts": [
     {
       "id": "Automation_e58f29f628588191a7618304ed85e1d5",
@@ -2877,7 +2877,7 @@
       "/en/stock-market-for-kids/charts",
       "/ru/stock-market-for-kids/charts"
     ],
-    "nextAction": "Continue quota-limited checks of 352 openPaths in rectangles-live.json. Recheck the December 16 candidates against available sources. GA4 returned api-disabled at 13:30:12 UTC. Verify Analytics Data API activation in the project used by the server and retest before comparing traffic."
+    "nextAction": "Continue quota-limited checks of 363 openPaths in grade-two-reading-sequence-live.json. Recheck the December 16 candidates against available sources. GA4 returned api-disabled at 13:30:12 UTC. Verify Analytics Data API activation in the project used by the server and retest before comparing traffic."
   },
   "pairLabVerification": {
     "verifiedAt": "2026-12-14T15:26:19.661567+00:00",
@@ -3108,5 +3108,14 @@
       "ru": 10
     },
     "allPendingPaths": "rectangles-live.json#openPaths"
+  },
+  "gradeTwoReadingSequenceVerification": {
+    "verifiedAt": "2026-12-15T14:58:13.902075+00:00",
+    "release": "1cf0564b793923f8bb91d2deaff280dec2c142e6",
+    "report": "docs/KitaAlef-GRADE-TWO-READING-SEQUENCE-2026-12-15.md",
+    "evidence": "content/completion/grade-two-reading-sequence-live.json",
+    "snapshot": "content/completion/worksheet-eligible-status.json",
+    "remainingCells": 1238,
+    "pendingInspectionFile": "content/completion/grade-two-reading-sequence-live.json#openPaths"
   }
 }
