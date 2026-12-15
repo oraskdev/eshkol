@@ -1,0 +1,1540 @@
+{
+  "verifiedAt": "2026-12-15T11:56:19.480782+00:00",
+  "release": "7753cf8846d6ac9105e09080abe2018c06537212",
+  "priorRelease": "b02b4d41ec41f52cb7d95f25337fee012bb785c0",
+  "parent": "f64c3b14697bd0d3da6d6ea1175035bff7936671",
+  "deployment": "dep-dcgicdgn74is739d00r0",
+  "servedUTC": "Tue Dec 15 11:54:17 UTC 2026",
+  "pr": "https://github.com/oraskdev/eshkol/pull/570",
+  "ci": "https://github.com/oraskdev/eshkol/actions/runs/49527690950/job/152483444185",
+  "localTests": 1516,
+  "previousWorksheetsReconciled": 10,
+  "priorDeployCheck": {
+    "checked": "2026-12-15T11:10:48.424533+00:00",
+    "release": "b02b4d41ec41f52cb7d95f25337fee012bb785c0",
+    "priorGradeSix": [
+      "survey-relay",
+      "survey-ridge",
+      "survey-water",
+      "survey-plots",
+      "survey-ferry",
+      "survey-owls",
+      "survey-shadow",
+      "survey-museum",
+      "survey-dig",
+      "survey-post"
+    ],
+    "priorUnresolved": 338,
+    "allPriorPrintables": 5776,
+    "worksheetMapSize": 5880,
+    "initialCounts": [
+      27,
+      0,
+      0,
+      27,
+      0
+    ]
+  },
+  "previousEligibleCoverage": {
+    "total": 2548,
+    "satisfied": 1304,
+    "remaining": 1244,
+    "empty": 318
+  },
+  "activeEligibleCoverage": {
+    "total": 2548,
+    "satisfied": 1307,
+    "remaining": 1241,
+    "empty": 315
+  },
+  "activeSnapshot": "content/completion/worksheet-eligible-status.json",
+  "source": "https://www.gov.uk/government/publications/national-curriculum-in-england-english-programmes-of-study/national-curriculum-in-england-english-programmes-of-study",
+  "sourceHash": "51b0f5d6976835aa489675b70e4613da19759b294ef9d9828366ce249e1e167f",
+  "testedFilters": {
+    "filters": [
+      {
+        "url": "https://kitaalef.com/worksheets?band=%D7%90&subject=%D7%A2%D7%91%D7%A8%D7%99%D7%AA+%D7%95%D7%A7%D7%A8%D7%99%D7%90%D7%94&level=",
+        "level": "",
+        "slugs": [
+          "alphabet-second-letter-second-task",
+          "before-after-words-recognition",
+          "before-after-words-understanding",
+          "fact-or-preference-fact-or-preference-summary",
+          "fact-or-preference-fact-or-preference-transfer",
+          "fact-or-preference-task-2",
+          "fact-or-preference-task-3",
+          "hebrew-final-forms-activity-7f2b24210",
+          "hebrew-final-forms-final-letters-apply",
+          "hebrew-final-forms-final-letters-identify",
+          "practice-alphabet-second-letter-30440c996501",
+          "practice-alphabet-second-letter-d453a2ed3b50",
+          "practice-before-after-words-7cb08657a7a5",
+          "practice-dialogue-speaker-5721701fcf47",
+          "practice-dialogue-speaker-864f0d4b641e",
+          "practice-dialogue-speaker-e5c54dd4a2a3",
+          "practice-pronoun-reference-995a85f29ac8",
+          "practice-question-word-choice-ee9e13f34a14",
+          "pronoun-reference-rewrite-ambiguity",
+          "question-word-choice-question-activity",
+          "question-word-choice-question-place",
+          "question-word-choice-question-time",
+          "reading-boat-bridge",
+          "reading-bread-note",
+          "reading-page-leaf",
+          "reading-rain-clock",
+          "reading-red-thread",
+          "reading-sand-trail",
+          "reading-seed-window",
+          "reading-spare-chair",
+          "reading-tap-code",
+          "reading-two-baskets",
+          "singular-plural-agreement-activity-b1e2340b6",
+          "singular-plural-agreement-activity-f6f900701",
+          "singular-plural-agreement-application-practice",
+          "syllable-vowel-change-activity-1",
+          "syllable-vowel-change-activity-3"
+        ],
+        "acceptedSlugs": [
+          "reading-red-thread",
+          "reading-rain-clock",
+          "reading-sand-trail",
+          "reading-bread-note",
+          "reading-seed-window",
+          "reading-spare-chair",
+          "reading-boat-bridge",
+          "reading-tap-code",
+          "reading-page-leaf",
+          "reading-two-baskets"
+        ]
+      },
+      {
+        "url": "https://kitaalef.com/worksheets?band=%D7%90&subject=%D7%A2%D7%91%D7%A8%D7%99%D7%AA+%D7%95%D7%A7%D7%A8%D7%99%D7%90%D7%94&level=%D7%91%D7%A1%D7%99%D7%A1",
+        "level": "בסיס",
+        "slugs": [
+          "reading-boat-bridge",
+          "reading-bread-note",
+          "reading-page-leaf",
+          "reading-rain-clock",
+          "reading-red-thread",
+          "reading-sand-trail",
+          "reading-seed-window",
+          "reading-spare-chair",
+          "reading-tap-code",
+          "reading-two-baskets"
+        ],
+        "acceptedSlugs": [
+          "reading-red-thread",
+          "reading-rain-clock",
+          "reading-sand-trail",
+          "reading-bread-note",
+          "reading-seed-window",
+          "reading-spare-chair",
+          "reading-boat-bridge",
+          "reading-tap-code",
+          "reading-page-leaf",
+          "reading-two-baskets"
+        ]
+      },
+      {
+        "url": "https://kitaalef.com/worksheets?band=%D7%90&subject=%D7%A2%D7%91%D7%A8%D7%99%D7%AA+%D7%95%D7%A7%D7%A8%D7%99%D7%90%D7%94&level=%D7%91%D7%99%D7%A0%D7%99%D7%99%D7%9D",
+        "level": "ביניים",
+        "slugs": [
+          "reading-boat-bridge",
+          "reading-bread-note",
+          "reading-page-leaf",
+          "reading-rain-clock",
+          "reading-red-thread",
+          "reading-sand-trail",
+          "reading-seed-window",
+          "reading-spare-chair",
+          "reading-tap-code",
+          "reading-two-baskets"
+        ],
+        "acceptedSlugs": [
+          "reading-red-thread",
+          "reading-rain-clock",
+          "reading-sand-trail",
+          "reading-bread-note",
+          "reading-seed-window",
+          "reading-spare-chair",
+          "reading-boat-bridge",
+          "reading-tap-code",
+          "reading-page-leaf",
+          "reading-two-baskets"
+        ]
+      },
+      {
+        "url": "https://kitaalef.com/worksheets?band=%D7%90&subject=%D7%A2%D7%91%D7%A8%D7%99%D7%AA+%D7%95%D7%A7%D7%A8%D7%99%D7%90%D7%94&level=%D7%99%D7%99%D7%A9%D7%95%D7%9D",
+        "level": "יישום",
+        "slugs": [
+          "alphabet-second-letter-second-task",
+          "before-after-words-recognition",
+          "before-after-words-understanding",
+          "fact-or-preference-fact-or-preference-summary",
+          "fact-or-preference-fact-or-preference-transfer",
+          "fact-or-preference-task-2",
+          "fact-or-preference-task-3",
+          "hebrew-final-forms-activity-7f2b24210",
+          "hebrew-final-forms-final-letters-apply",
+          "hebrew-final-forms-final-letters-identify",
+          "practice-alphabet-second-letter-30440c996501",
+          "practice-alphabet-second-letter-d453a2ed3b50",
+          "practice-before-after-words-7cb08657a7a5",
+          "practice-dialogue-speaker-5721701fcf47",
+          "practice-dialogue-speaker-864f0d4b641e",
+          "practice-dialogue-speaker-e5c54dd4a2a3",
+          "practice-pronoun-reference-995a85f29ac8",
+          "practice-question-word-choice-ee9e13f34a14",
+          "pronoun-reference-rewrite-ambiguity",
+          "question-word-choice-question-activity",
+          "question-word-choice-question-place",
+          "question-word-choice-question-time",
+          "reading-boat-bridge",
+          "reading-bread-note",
+          "reading-page-leaf",
+          "reading-rain-clock",
+          "reading-red-thread",
+          "reading-sand-trail",
+          "reading-seed-window",
+          "reading-spare-chair",
+          "reading-tap-code",
+          "reading-two-baskets",
+          "singular-plural-agreement-activity-b1e2340b6",
+          "singular-plural-agreement-activity-f6f900701",
+          "singular-plural-agreement-application-practice",
+          "syllable-vowel-change-activity-1",
+          "syllable-vowel-change-activity-3"
+        ],
+        "acceptedSlugs": [
+          "reading-red-thread",
+          "reading-rain-clock",
+          "reading-sand-trail",
+          "reading-bread-note",
+          "reading-seed-window",
+          "reading-spare-chair",
+          "reading-boat-bridge",
+          "reading-tap-code",
+          "reading-page-leaf",
+          "reading-two-baskets"
+        ]
+      },
+      {
+        "url": "https://kitaalef.com/worksheets?band=%D7%90&subject=%D7%A2%D7%91%D7%A8%D7%99%D7%AA+%D7%95%D7%A7%D7%A8%D7%99%D7%90%D7%94&level=%D7%94%D7%A2%D7%9E%D7%A7%D7%94",
+        "level": "העמקה",
+        "slugs": [
+          "reading-boat-bridge",
+          "reading-bread-note",
+          "reading-page-leaf",
+          "reading-rain-clock",
+          "reading-red-thread",
+          "reading-sand-trail",
+          "reading-seed-window",
+          "reading-spare-chair",
+          "reading-tap-code",
+          "reading-two-baskets"
+        ],
+        "acceptedSlugs": [
+          "reading-red-thread",
+          "reading-rain-clock",
+          "reading-sand-trail",
+          "reading-bread-note",
+          "reading-seed-window",
+          "reading-spare-chair",
+          "reading-boat-bridge",
+          "reading-tap-code",
+          "reading-page-leaf",
+          "reading-two-baskets"
+        ]
+      }
+    ],
+    "lesson": "https://kitaalef.com/learn/reading-clues-grade-one",
+    "linksFromLesson": [
+      "reading-red-thread",
+      "reading-rain-clock",
+      "reading-sand-trail",
+      "reading-bread-note",
+      "reading-seed-window",
+      "reading-spare-chair",
+      "reading-boat-bridge",
+      "reading-tap-code",
+      "reading-page-leaf",
+      "reading-two-baskets"
+    ]
+  },
+  "liveChecks": {
+    "checkedUTC": "2026-12-15T11:55:06.276330+00:00",
+    "changes": [
+      [
+        [
+          "א",
+          "עברית",
+          "בסיס",
+          91
+        ],
+        10
+      ],
+      [
+        [
+          "א",
+          "עברית",
+          "ביניים",
+          91
+        ],
+        10
+      ],
+      [
+        [
+          "א",
+          "עברית",
+          "יישום",
+          138
+        ],
+        10
+      ],
+      [
+        [
+          "א",
+          "עברית",
+          "העמקה",
+          91
+        ],
+        10
+      ],
+      [
+        [
+          "א",
+          "עברית וקריאה",
+          "בסיס",
+          10
+        ],
+        10
+      ],
+      [
+        [
+          "א",
+          "עברית וקריאה",
+          "ביניים",
+          10
+        ],
+        10
+      ],
+      [
+        [
+          "א",
+          "עברית וקריאה",
+          "יישום",
+          37
+        ],
+        10
+      ],
+      [
+        [
+          "א",
+          "עברית וקריאה",
+          "העמקה",
+          10
+        ],
+        10
+      ]
+    ],
+    "lastmod": {
+      "https://kitaalef.com/learn/reading-clues-grade-one": "2026-12-15",
+      "https://kitaalef.com/worksheets/reading-red-thread": "2026-12-15",
+      "https://kitaalef.com/worksheets/reading-rain-clock": "2026-12-15",
+      "https://kitaalef.com/worksheets/reading-sand-trail": "2026-12-15",
+      "https://kitaalef.com/worksheets/reading-bread-note": "2026-12-15",
+      "https://kitaalef.com/worksheets/reading-seed-window": "2026-12-15",
+      "https://kitaalef.com/worksheets/reading-spare-chair": "2026-12-15",
+      "https://kitaalef.com/worksheets/reading-boat-bridge": "2026-12-15",
+      "https://kitaalef.com/worksheets/reading-tap-code": "2026-12-15",
+      "https://kitaalef.com/worksheets/reading-page-leaf": "2026-12-15",
+      "https://kitaalef.com/worksheets/reading-two-baskets": "2026-12-15"
+    },
+    "headingsAndTitles": true,
+    "previewAlt": true
+  },
+  "gradeAndLessonCatalogs": [
+    {
+      "url": "https://kitaalef.com/worksheets/grades/1",
+      "worksheetLinks": 10,
+      "linksLesson": false
+    },
+    {
+      "url": "https://kitaalef.com/worksheets?band=%D7%90&subject=%D7%A2%D7%91%D7%A8%D7%99%D7%AA+%D7%95%D7%A7%D7%A8%D7%99%D7%90%D7%94",
+      "worksheetLinks": 10,
+      "linksLesson": false
+    },
+    {
+      "url": "https://kitaalef.com/learn?band=%D7%90&subject=%D7%A2%D7%91%D7%A8%D7%99%D7%AA+%D7%95%D7%A7%D7%A8%D7%99%D7%90%D7%94",
+      "worksheetLinks": 10,
+      "linksLesson": true
+    }
+  ],
+  "searchAndGradeChecks": {
+    "checkedUTC": "2026-12-15T11:55:02.363024+00:00",
+    "broadFilters": [
+      {
+        "level": "",
+        "pages": 3,
+        "count": 138,
+        "url": "https://kitaalef.com/worksheets?band=%D7%90&subject=%D7%A2%D7%91%D7%A8%D7%99%D7%AA"
+      },
+      {
+        "level": "בסיס",
+        "pages": 2,
+        "count": 91,
+        "url": "https://kitaalef.com/worksheets?band=%D7%90&subject=%D7%A2%D7%91%D7%A8%D7%99%D7%AA&level=%D7%91%D7%A1%D7%99%D7%A1"
+      },
+      {
+        "level": "ביניים",
+        "pages": 2,
+        "count": 91,
+        "url": "https://kitaalef.com/worksheets?band=%D7%90&subject=%D7%A2%D7%91%D7%A8%D7%99%D7%AA&level=%D7%91%D7%99%D7%A0%D7%99%D7%99%D7%9D"
+      },
+      {
+        "level": "יישום",
+        "pages": 3,
+        "count": 138,
+        "url": "https://kitaalef.com/worksheets?band=%D7%90&subject=%D7%A2%D7%91%D7%A8%D7%99%D7%AA&level=%D7%99%D7%99%D7%A9%D7%95%D7%9D"
+      },
+      {
+        "level": "העמקה",
+        "pages": 2,
+        "count": 91,
+        "url": "https://kitaalef.com/worksheets?band=%D7%90&subject=%D7%A2%D7%91%D7%A8%D7%99%D7%AA&level=%D7%94%D7%A2%D7%9E%D7%A7%D7%94"
+      }
+    ],
+    "absentFromOtherGrades": [
+      "ב",
+      "ג",
+      "ד"
+    ],
+    "allPassagesVisible": true,
+    "titleQueries": [
+      "reading-red-thread",
+      "reading-rain-clock",
+      "reading-sand-trail",
+      "reading-bread-note",
+      "reading-seed-window",
+      "reading-spare-chair",
+      "reading-boat-bridge",
+      "reading-tap-code",
+      "reading-page-leaf",
+      "reading-two-baskets"
+    ]
+  },
+  "publicDiscovery": "Checked 15 sitemaps and 349 requested pages. Indexing unverified.",
+  "maps": [
+    {
+      "url": "https://kitaalef.com/sitemap.xml",
+      "result": "pass"
+    },
+    {
+      "url": "https://kitaalef.com/sitemaps/site.xml",
+      "entries": 27,
+      "result": "pass"
+    },
+    {
+      "url": "https://kitaalef.com/sitemaps/learning.xml",
+      "entries": 2044,
+      "result": "pass"
+    },
+    {
+      "url": "https://kitaalef.com/sitemaps/worksheets.xml",
+      "entries": 5890,
+      "result": "pass"
+    },
+    {
+      "url": "https://kitaalef.com/sitemaps/kindergarten.xml",
+      "entries": 402,
+      "result": "pass"
+    },
+    {
+      "url": "https://kitaalef.com/sitemaps/teachers.xml",
+      "entries": 7,
+      "result": "pass"
+    },
+    {
+      "url": "https://kitaalef.com/sitemaps/parents.xml",
+      "entries": 9,
+      "result": "pass"
+    },
+    {
+      "url": "https://kitaalef.com/sitemaps/students.xml",
+      "entries": 1,
+      "result": "pass"
+    },
+    {
+      "url": "https://kitaalef.com/sitemaps/exams.xml",
+      "entries": 2,
+      "result": "pass"
+    },
+    {
+      "url": "https://kitaalef.com/sitemaps/games.xml",
+      "entries": 33,
+      "result": "pass"
+    },
+    {
+      "url": "https://kitaalef.com/sitemaps/tools.xml",
+      "entries": 272,
+      "result": "pass"
+    },
+    {
+      "url": "https://kitaalef.com/sitemaps/calendar.xml",
+      "entries": 301,
+      "result": "pass"
+    },
+    {
+      "url": "https://kitaalef.com/sitemaps/magazine.xml",
+      "entries": 2258,
+      "result": "pass"
+    },
+    {
+      "url": "https://kitaalef.com/sitemaps/news.xml",
+      "entries": 84,
+      "result": "pass"
+    },
+    {
+      "url": "https://kitaalef.com/sitemaps/recent-news.xml",
+      "entries": 80,
+      "result": "pass"
+    },
+    {
+      "url": "https://kitaalef.com/sitemaps/languages.xml",
+      "entries": 15,
+      "result": "pass"
+    }
+  ],
+  "inventory": {
+    "checked": "2026-12-15T11:54:42.142912+00:00",
+    "release": "7753cf8846d6ac9105e09080abe2018c06537212",
+    "distinct": 11345,
+    "files": {
+      "https://kitaalef.com/sitemaps/site.xml": 27,
+      "https://kitaalef.com/sitemaps/learning.xml": 2044,
+      "https://kitaalef.com/sitemaps/worksheets.xml": 5890,
+      "https://kitaalef.com/sitemaps/kindergarten.xml": 402,
+      "https://kitaalef.com/sitemaps/teachers.xml": 7,
+      "https://kitaalef.com/sitemaps/parents.xml": 9,
+      "https://kitaalef.com/sitemaps/students.xml": 1,
+      "https://kitaalef.com/sitemaps/exams.xml": 2,
+      "https://kitaalef.com/sitemaps/games.xml": 33,
+      "https://kitaalef.com/sitemaps/tools.xml": 272,
+      "https://kitaalef.com/sitemaps/calendar.xml": 301,
+      "https://kitaalef.com/sitemaps/magazine.xml": 2258,
+      "https://kitaalef.com/sitemaps/news.xml": 84,
+      "https://kitaalef.com/sitemaps/recent-news.xml": 80,
+      "https://kitaalef.com/sitemaps/languages.xml": 15
+    }
+  },
+  "homepage": [
+    {
+      "width": 320,
+      "counters": [
+        "2,043",
+        "5,786",
+        "2,258",
+        "400",
+        "32"
+      ],
+      "overflow": false,
+      "axe": [],
+      "visible": [
+        true,
+        true,
+        true,
+        true,
+        true
+      ]
+    },
+    {
+      "width": 390,
+      "counters": [
+        "2,043",
+        "5,786",
+        "2,258",
+        "400",
+        "32"
+      ],
+      "overflow": false,
+      "axe": [],
+      "visible": [
+        true,
+        true,
+        true,
+        true,
+        true
+      ]
+    },
+    {
+      "width": 430,
+      "counters": [
+        "2,043",
+        "5,786",
+        "2,258",
+        "400",
+        "32"
+      ],
+      "overflow": false,
+      "axe": [],
+      "visible": [
+        true,
+        true,
+        true,
+        true,
+        true
+      ]
+    },
+    {
+      "width": 768,
+      "counters": [
+        "2,043",
+        "5,786",
+        "2,258",
+        "400",
+        "32"
+      ],
+      "overflow": false,
+      "axe": [],
+      "visible": [
+        true,
+        true,
+        true,
+        true,
+        true
+      ]
+    },
+    {
+      "width": 1440,
+      "counters": [
+        "2,043",
+        "5,786",
+        "2,258",
+        "400",
+        "32"
+      ],
+      "overflow": false,
+      "axe": [],
+      "visible": [
+        true,
+        true,
+        true,
+        true,
+        true
+      ]
+    }
+  ],
+  "browser": {
+    "rows": [
+      {
+        "width": 320,
+        "rtl": true,
+        "card": true,
+        "detail": true,
+        "keyboardZoomFocus": true,
+        "saveGated": true,
+        "retryTested": true
+      },
+      {
+        "width": 390,
+        "rtl": true,
+        "card": true,
+        "detail": true,
+        "keyboardZoomFocus": true,
+        "saveGated": true,
+        "retryTested": false
+      },
+      {
+        "width": 430,
+        "rtl": true,
+        "card": true,
+        "detail": true,
+        "keyboardZoomFocus": true,
+        "saveGated": true,
+        "retryTested": false
+      },
+      {
+        "width": 768,
+        "rtl": true,
+        "card": true,
+        "detail": true,
+        "keyboardZoomFocus": true,
+        "saveGated": true,
+        "retryTested": false
+      },
+      {
+        "width": 1440,
+        "rtl": true,
+        "card": true,
+        "detail": true,
+        "keyboardZoomFocus": true,
+        "saveGated": true,
+        "retryTested": false
+      }
+    ],
+    "axe": [
+      {
+        "url": "https://kitaalef.com/worksheets?band=%D7%90&subject=%D7%A2%D7%91%D7%A8%D7%99%D7%AA+%D7%95%D7%A7%D7%A8%D7%99%D7%90%D7%94",
+        "passed": 28,
+        "violations": [],
+        "manual": [
+          "color-contrast",
+          "label-content-name-mismatch"
+        ]
+      },
+      {
+        "url": "https://kitaalef.com/worksheets/reading-red-thread",
+        "passed": 26,
+        "violations": [],
+        "manual": [
+          "color-contrast",
+          "label-content-name-mismatch"
+        ]
+      },
+      {
+        "url": "https://kitaalef.com/learn/reading-clues-grade-one",
+        "passed": 26,
+        "violations": [],
+        "manual": [
+          "color-contrast",
+          "label-content-name-mismatch"
+        ]
+      }
+    ]
+  },
+  "details": [
+    {
+      "slug": "reading-red-thread",
+      "keyboardZoomAndFocus": true,
+      "title": "הַחוּט הָאָדֹם",
+      "width": 320,
+      "alt": "העמוד הראשון של הַחוּט הָאָדֹם עם סימן המים של KitaAlef",
+      "violations": [],
+      "manual": [
+        "color-contrast",
+        "label-content-name-mismatch"
+      ]
+    },
+    {
+      "slug": "reading-rain-clock",
+      "keyboardZoomAndFocus": true,
+      "title": "מִי תּוֹפֵף עַל הַפַּח?",
+      "width": 320,
+      "alt": "העמוד הראשון של מִי תּוֹפֵף עַל הַפַּח? עם סימן המים של KitaAlef",
+      "violations": [],
+      "manual": [
+        "color-contrast",
+        "label-content-name-mismatch"
+      ]
+    },
+    {
+      "slug": "reading-sand-trail",
+      "keyboardZoomAndFocus": true,
+      "title": "עֲקֵבוֹת בַּחוֹל",
+      "width": 320,
+      "alt": "העמוד הראשון של עֲקֵבוֹת בַּחוֹל עם סימן המים של KitaAlef",
+      "violations": [],
+      "manual": [
+        "color-contrast",
+        "label-content-name-mismatch"
+      ]
+    },
+    {
+      "slug": "reading-bread-note",
+      "keyboardZoomAndFocus": true,
+      "title": "הַפֶּתֶק שֶׁל סַבָּא",
+      "width": 320,
+      "alt": "העמוד הראשון של הַפֶּתֶק שֶׁל סַבָּא עם סימן המים של KitaAlef",
+      "violations": [],
+      "manual": [
+        "color-contrast",
+        "label-content-name-mismatch"
+      ]
+    },
+    {
+      "slug": "reading-seed-window",
+      "keyboardZoomAndFocus": true,
+      "title": "הַסּוֹד שֶׁל נוּר",
+      "width": 320,
+      "alt": "העמוד הראשון של הַסּוֹד שֶׁל נוּר עם סימן המים של KitaAlef",
+      "violations": [],
+      "manual": [
+        "color-contrast",
+        "label-content-name-mismatch"
+      ]
+    },
+    {
+      "slug": "reading-spare-chair",
+      "keyboardZoomAndFocus": true,
+      "title": "מָקוֹם בַּמַּעְגָּל",
+      "width": 320,
+      "alt": "העמוד הראשון של מָקוֹם בַּמַּעְגָּל עם סימן המים של KitaAlef",
+      "violations": [],
+      "manual": [
+        "color-contrast",
+        "label-content-name-mismatch"
+      ]
+    },
+    {
+      "slug": "reading-boat-bridge",
+      "keyboardZoomAndFocus": true,
+      "title": "הַסִּירָה וְהַגֶּשֶׁר",
+      "width": 320,
+      "alt": "העמוד הראשון של הַסִּירָה וְהַגֶּשֶׁר עם סימן המים של KitaAlef",
+      "violations": [],
+      "manual": [
+        "color-contrast",
+        "label-content-name-mismatch"
+      ]
+    },
+    {
+      "slug": "reading-tap-code",
+      "keyboardZoomAndFocus": true,
+      "title": "שְׁתֵּי דְּפִיקוֹת",
+      "width": 320,
+      "alt": "העמוד הראשון של שְׁתֵּי דְּפִיקוֹת עם סימן המים של KitaAlef",
+      "violations": [],
+      "manual": [
+        "color-contrast",
+        "label-content-name-mismatch"
+      ]
+    },
+    {
+      "slug": "reading-page-leaf",
+      "keyboardZoomAndFocus": true,
+      "title": "הֶעָלֶה שֶׁבַּסֵּפֶר",
+      "width": 320,
+      "alt": "העמוד הראשון של הֶעָלֶה שֶׁבַּסֵּפֶר עם סימן המים של KitaAlef",
+      "violations": [],
+      "manual": [
+        "color-contrast",
+        "label-content-name-mismatch"
+      ]
+    },
+    {
+      "slug": "reading-two-baskets",
+      "keyboardZoomAndFocus": true,
+      "title": "שְׁנֵי סַלִּים",
+      "width": 320,
+      "alt": "העמוד הראשון של שְׁנֵי סַלִּים עם סימן המים של KitaAlef",
+      "violations": [],
+      "manual": [
+        "color-contrast",
+        "label-content-name-mismatch"
+      ]
+    }
+  ],
+  "installed": {
+    "release": "7753cf8846d6ac9105e09080abe2018c06537212",
+    "manifestId": "https://kitaalef.com/",
+    "registration": {
+      "badgeCount": 0,
+      "fileHandlers": []
+    },
+    "pages": [
+      {
+        "name": "installed-pwa-navigation",
+        "url": "https://kitaalef.com/worksheets?band=%D7%90&subject=%D7%A2%D7%91%D7%A8%D7%99%D7%AA+%D7%95%D7%A7%D7%A8%D7%99%D7%90%D7%94",
+        "width": 420,
+        "standalone": true
+      },
+      {
+        "name": "installed-pwa-worksheet",
+        "url": "https://kitaalef.com/worksheets/reading-red-thread",
+        "width": 420,
+        "standalone": true
+      },
+      {
+        "name": "installed-pwa-registration",
+        "url": "https://kitaalef.com/worksheets/reading-red-thread",
+        "width": 420,
+        "standalone": true
+      }
+    ]
+  },
+  "access": {
+    "anonymousAction": 401,
+    "anonymousPDF": 401,
+    "peerPDF": 403,
+    "ownerPDF": 200,
+    "cache": "no-store"
+  },
+  "pdfs": [
+    {
+      "slug": "reading-red-thread",
+      "tasks": 4,
+      "pages": 2,
+      "qr": [
+        {
+          "page": 1,
+          "url": "https://kitaalef.com/worksheets/reading-red-thread"
+        },
+        {
+          "page": 2,
+          "url": "https://kitaalef.com/worksheets/reading-red-thread"
+        }
+      ],
+      "signedContentHash": "33dc73c7ea51ceeaff3623219339ab6c9b0b28eb797ef64341b8bbd27190dab2",
+      "previewHash": "91ece3abebc0973f67a216632b3a082945b436ad8e2e96ae7d4b76e8cbafd6c8",
+      "bodyPixelDifference": 0.684,
+      "watermarks": 2,
+      "logos": 2,
+      "curriculumLinks": 2,
+      "unclipped": true,
+      "previewQR": "https://kitaalef.com/worksheets/reading-red-thread"
+    },
+    {
+      "slug": "reading-rain-clock",
+      "tasks": 4,
+      "pages": 2,
+      "qr": [
+        {
+          "page": 1,
+          "url": "https://kitaalef.com/worksheets/reading-rain-clock"
+        },
+        {
+          "page": 2,
+          "url": "https://kitaalef.com/worksheets/reading-rain-clock"
+        }
+      ],
+      "signedContentHash": "bf6e55521715004500a3ba2ef01fe8828a31d5dc52838f18365d9878666ef986",
+      "previewHash": "174e6fa47cb641a1dacf632a2df5c340b9ec69a1de40038a4952503781e2db1d",
+      "bodyPixelDifference": 0.679,
+      "watermarks": 2,
+      "logos": 2,
+      "curriculumLinks": 2,
+      "unclipped": true,
+      "previewQR": "https://kitaalef.com/worksheets/reading-rain-clock"
+    },
+    {
+      "slug": "reading-sand-trail",
+      "tasks": 4,
+      "pages": 2,
+      "qr": [
+        {
+          "page": 1,
+          "url": "https://kitaalef.com/worksheets/reading-sand-trail"
+        },
+        {
+          "page": 2,
+          "url": "https://kitaalef.com/worksheets/reading-sand-trail"
+        }
+      ],
+      "signedContentHash": "211854465c76a02881e2c9faa67051473951bb335a3023df7a7eba3be92dd386",
+      "previewHash": "abe93d3512d06864a2a802f97652e740d8eb74d844acf6254fd5422adbc20e1b",
+      "bodyPixelDifference": 0.645,
+      "watermarks": 2,
+      "logos": 2,
+      "curriculumLinks": 2,
+      "unclipped": true,
+      "previewQR": "https://kitaalef.com/worksheets/reading-sand-trail"
+    },
+    {
+      "slug": "reading-bread-note",
+      "tasks": 4,
+      "pages": 2,
+      "qr": [
+        {
+          "page": 1,
+          "url": "https://kitaalef.com/worksheets/reading-bread-note"
+        },
+        {
+          "page": 2,
+          "url": "https://kitaalef.com/worksheets/reading-bread-note"
+        }
+      ],
+      "signedContentHash": "a674fa3d58f08aa387f6858f55680908ced7ca00013774bb08dc0d265691b3d3",
+      "previewHash": "3b6905acf09c37517b0417d5fa09ed9392afa7ca7c87bed8c0aef0851725d456",
+      "bodyPixelDifference": 0.677,
+      "watermarks": 2,
+      "logos": 2,
+      "curriculumLinks": 2,
+      "unclipped": true,
+      "previewQR": "https://kitaalef.com/worksheets/reading-bread-note"
+    },
+    {
+      "slug": "reading-seed-window",
+      "tasks": 4,
+      "pages": 2,
+      "qr": [
+        {
+          "page": 1,
+          "url": "https://kitaalef.com/worksheets/reading-seed-window"
+        },
+        {
+          "page": 2,
+          "url": "https://kitaalef.com/worksheets/reading-seed-window"
+        }
+      ],
+      "signedContentHash": "3f1d8cb005b63846fb5930c55881c8b7b1671f18a01af3c17cf31e64b4b69a7b",
+      "previewHash": "3f89be16686ff7cbda97fb368ad7e8e9cb10b7c9b3c293665c213ea870fa7508",
+      "bodyPixelDifference": 0.594,
+      "watermarks": 2,
+      "logos": 2,
+      "curriculumLinks": 2,
+      "unclipped": true,
+      "previewQR": "https://kitaalef.com/worksheets/reading-seed-window"
+    },
+    {
+      "slug": "reading-spare-chair",
+      "tasks": 4,
+      "pages": 2,
+      "qr": [
+        {
+          "page": 1,
+          "url": "https://kitaalef.com/worksheets/reading-spare-chair"
+        },
+        {
+          "page": 2,
+          "url": "https://kitaalef.com/worksheets/reading-spare-chair"
+        }
+      ],
+      "signedContentHash": "d2f5c1ca1a78cff99f2dabc2bbebc89319fb5b2b0aa6c87c5f32e34a211fb695",
+      "previewHash": "96b68a2bae4238b79176c00d1e565b6d549cc40d091b03f25278eb622ecf3183",
+      "bodyPixelDifference": 0.585,
+      "watermarks": 2,
+      "logos": 2,
+      "curriculumLinks": 2,
+      "unclipped": true,
+      "previewQR": "https://kitaalef.com/worksheets/reading-spare-chair"
+    },
+    {
+      "slug": "reading-boat-bridge",
+      "tasks": 4,
+      "pages": 2,
+      "qr": [
+        {
+          "page": 1,
+          "url": "https://kitaalef.com/worksheets/reading-boat-bridge"
+        },
+        {
+          "page": 2,
+          "url": "https://kitaalef.com/worksheets/reading-boat-bridge"
+        }
+      ],
+      "signedContentHash": "a70c22152bfc079ae2b61ca2b29ce5968027249d7f854eb4f914acafd46d1317",
+      "previewHash": "462d517f698b527915785d9929f89a9314d3c2369d5687cb69911f1edc5b6d9e",
+      "bodyPixelDifference": 0.605,
+      "watermarks": 2,
+      "logos": 2,
+      "curriculumLinks": 2,
+      "unclipped": true,
+      "previewQR": "https://kitaalef.com/worksheets/reading-boat-bridge"
+    },
+    {
+      "slug": "reading-tap-code",
+      "tasks": 4,
+      "pages": 2,
+      "qr": [
+        {
+          "page": 1,
+          "url": "https://kitaalef.com/worksheets/reading-tap-code"
+        },
+        {
+          "page": 2,
+          "url": "https://kitaalef.com/worksheets/reading-tap-code"
+        }
+      ],
+      "signedContentHash": "51109cd1fb01e276705def37560f5967dadd0ba9982acef9613fc77317a1acd7",
+      "previewHash": "5dbf905365dfeca3564b6c723badbc0e98add64a756233efce91dee15070b4e9",
+      "bodyPixelDifference": 0.626,
+      "watermarks": 2,
+      "logos": 2,
+      "curriculumLinks": 2,
+      "unclipped": true,
+      "previewQR": "https://kitaalef.com/worksheets/reading-tap-code"
+    },
+    {
+      "slug": "reading-page-leaf",
+      "tasks": 4,
+      "pages": 2,
+      "qr": [
+        {
+          "page": 1,
+          "url": "https://kitaalef.com/worksheets/reading-page-leaf"
+        },
+        {
+          "page": 2,
+          "url": "https://kitaalef.com/worksheets/reading-page-leaf"
+        }
+      ],
+      "signedContentHash": "ab059f0fae045f885fbfaa5ef0581c46abcb62373676ab72cb7b2902d4fae392",
+      "previewHash": "3e6f21688ce572245c2ce4cb3d7a07ded1f11ee927b6bb36ab2d6a7f821cbdc4",
+      "bodyPixelDifference": 0.622,
+      "watermarks": 2,
+      "logos": 2,
+      "curriculumLinks": 2,
+      "unclipped": true,
+      "previewQR": "https://kitaalef.com/worksheets/reading-page-leaf"
+    },
+    {
+      "slug": "reading-two-baskets",
+      "tasks": 4,
+      "pages": 2,
+      "qr": [
+        {
+          "page": 1,
+          "url": "https://kitaalef.com/worksheets/reading-two-baskets"
+        },
+        {
+          "page": 2,
+          "url": "https://kitaalef.com/worksheets/reading-two-baskets"
+        }
+      ],
+      "signedContentHash": "80de79904f50b678acc42547214851138621f28dd156367de806e7f42927d379",
+      "previewHash": "914af6c466abe064e7e22ec92fe9a1a9c395c1bba6c8767d940841642ff1a433",
+      "bodyPixelDifference": 0.612,
+      "watermarks": 2,
+      "logos": 2,
+      "curriculumLinks": 2,
+      "unclipped": true,
+      "previewQR": "https://kitaalef.com/worksheets/reading-two-baskets"
+    }
+  ],
+  "openPaths": [
+    "/ar/news",
+    "/ar/news/bampfa-film-archive-class",
+    "/ar/news/berkeley-clocks-in-orbit",
+    "/ar/news/berkeley-ukraine-library-search",
+    "/ar/news/boise-ai-ethics-artificial-meaning",
+    "/ar/news/boise-baja-team-clock",
+    "/ar/news/boise-flora-photo-gaps",
+    "/ar/news/boise-microelectronics-center-chips",
+    "/ar/news/boise-space-engineering-curriculum",
+    "/ar/news/braude-ai-exponential-growth-class",
+    "/ar/news/braude-patent-application-headline",
+    "/ar/news/clemson-shark-field-samples",
+    "/ar/news/cordoba-ai-historical-spelling",
+    "/ar/news/ecu-score-scholarships",
+    "/ar/news/georgia-rural-medical-training",
+    "/ar/news/idaho-cyber-mentors-career",
+    "/ar/news/missouri-classroom-evening-study",
+    "/ar/news/missouri-farm-drone-degree",
+    "/ar/news/rise-research-school-day",
+    "/ar/news/usc-lucas-visual-storytelling",
+    "/ar/news/uwf-fisheries-robot-hand",
+    "/ar/stock-market-for-kids",
+    "/ar/stock-market-for-kids/charts",
+    "/en/news",
+    "/en/news/bampfa-film-archive-class",
+    "/en/news/berkeley-clocks-in-orbit",
+    "/en/news/berkeley-ukraine-library-search",
+    "/en/news/boise-ai-ethics-artificial-meaning",
+    "/en/news/boise-baja-team-clock",
+    "/en/news/boise-flora-photo-gaps",
+    "/en/news/boise-microelectronics-center-chips",
+    "/en/news/boise-space-engineering-curriculum",
+    "/en/news/braude-ai-exponential-growth-class",
+    "/en/news/braude-patent-application-headline",
+    "/en/news/clemson-shark-field-samples",
+    "/en/news/cordoba-ai-historical-spelling",
+    "/en/news/ecu-score-scholarships",
+    "/en/news/georgia-rural-medical-training",
+    "/en/news/idaho-cyber-mentors-career",
+    "/en/news/missouri-classroom-evening-study",
+    "/en/news/missouri-farm-drone-degree",
+    "/en/news/rise-research-school-day",
+    "/en/news/usc-lucas-visual-storytelling",
+    "/en/news/uwf-fisheries-robot-hand",
+    "/en/stock-market-for-kids",
+    "/en/stock-market-for-kids/charts",
+    "/games/ten-bus",
+    "/learn/calendar-month-lengths",
+    "/learn/change-from-fifty-count-up",
+    "/learn/change-from-twenty-shekels",
+    "/learn/circle-area-radius",
+    "/learn/column-addition-carry-ten",
+    "/learn/competitive-market-welfare",
+    "/learn/cooling-intervals",
+    "/learn/coordinate-reflection",
+    "/learn/count-on-from-bigger-addend",
+    "/learn/critical-headlines-grade-nine",
+    "/learn/cube-edge-doubling",
+    "/learn/cylinder-label-lateral-area",
+    "/learn/days-between-dates",
+    "/learn/degrees-minutes-seconds-map",
+    "/learn/distance-two-points-pythagoras",
+    "/learn/division-question-units",
+    "/learn/double-one-halve-other",
+    "/learn/ean-thirteen-check-digit",
+    "/learn/elapsed-minutes-within-hour",
+    "/learn/equal-groups-times-story",
+    "/learn/equals-sign-both-sides",
+    "/learn/even-odd-pairs",
+    "/learn/fair-share",
+    "/learn/first-number-notebook",
+    "/learn/fraction-units-and-wholes",
+    "/learn/gamblers-fallacy-coin-streak",
+    "/learn/grade-one-shapes-on-the-paper-table",
+    "/learn/grade-two-rectangle-rows-and-shares",
+    "/learn/greater-less-signs-crocodile",
+    "/learn/grid-distance-grade-six",
+    "/learn/grid-references-grade-five",
+    "/learn/groups-and-products",
+    "/learn/half-quarter-equal-pieces",
+    "/learn/halve-tens-and-ones-separately",
+    "/learn/hundreds-regroup-as-tens",
+    "/learn/inverse-proportion-pumps-hours",
+    "/learn/israeli-coins-make-amount",
+    "/learn/linear-equation-with-brackets",
+    "/learn/make-ten-bridge-addition",
+    "/learn/map-routes-grade-four",
+    "/learn/mean-from-data-tables",
+    "/learn/merging-sources-grade-eight",
+    "/learn/minutes-to-next-hour",
+    "/learn/near-doubles-add-one",
+    "/learn/negative-base-square-order",
+    "/learn/number-line-hops-to-twenty",
+    "/learn/odd-plus-odd-makes-even",
+    "/learn/order-of-discounts",
+    "/learn/parallel-line-similar-triangles",
+    "/learn/percent-up-then-down",
+    "/learn/polygon-interior-angle-sum",
+    "/learn/pythagoras-diagonal-shortcut",
+    "/learn/pythagoras-ladder-wall",
+    "/learn/pythagorean-converse-right-angle",
+    "/learn/ratio-and-reference-whole",
+    "/learn/reading-claims-evidence",
+    "/learn/reading-clues-grade-one",
+    "/learn/reading-school-timetables",
+    "/learn/rel-freq-estimate",
+    "/learn/rhythm-phase",
+    "/learn/ring-area-annulus",
+    "/learn/same-numerator-compare",
+    "/learn/scientific-notation-multiply",
+    "/learn/scientific-notation-powers-ten",
+    "/learn/similar-triangles-shadow-height",
+    "/learn/skip-count-by-fives-ones-digit",
+    "/learn/subtract-down-through-ten",
+    "/learn/subtraction-borrow-across-zero",
+    "/learn/take-away-subtraction-story",
+    "/learn/three-digit-place-value-zero",
+    "/learn/two-coins-sample-space",
+    "/learn/two-dice-difference-table",
+    "/learn/two-dice-sum-table",
+    "/learn/two-digit-strategies",
+    "/learn/unit-fractions-bigger-denominator",
+    "/learn/weekday-clues",
+    "/magazine/family-daycare-handover",
+    "/magazine/first-garden-photo-route",
+    "/magazine/first-grade-reading-pause",
+    "/magazine/grade-three-soil-observation",
+    "/magazine/kindergarten-pack-by-clue",
+    "/magazine/preschool-sound-delivery",
+    "/magazine/private-garden-compare-days",
+    "/magazine/second-grade-change-at-kiosk",
+    "/magazine/sukkot-weekday-cycle",
+    "/news",
+    "/news/bampfa-film-archive-class",
+    "/news/berkeley-clocks-in-orbit",
+    "/news/berkeley-ukraine-library-search",
+    "/news/boise-ai-ethics-artificial-meaning",
+    "/news/boise-baja-team-clock",
+    "/news/boise-flora-photo-gaps",
+    "/news/boise-microelectronics-center-chips",
+    "/news/boise-space-engineering-curriculum",
+    "/news/braude-ai-exponential-growth-class",
+    "/news/braude-patent-application-headline",
+    "/news/clemson-shark-field-samples",
+    "/news/cordoba-ai-historical-spelling",
+    "/news/ecu-score-scholarships",
+    "/news/editorial",
+    "/news/georgia-rural-medical-training",
+    "/news/idaho-cyber-mentors-career",
+    "/news/missouri-classroom-evening-study",
+    "/news/missouri-farm-drone-degree",
+    "/news/rise-research-school-day",
+    "/news/usc-lucas-visual-storytelling",
+    "/news/uwf-fisheries-robot-hand",
+    "/parents/gan-hova",
+    "/parents/gan-prati",
+    "/parents/gan-trom-hova",
+    "/parents/gan-trom-trom-hova",
+    "/parents/kita-alef",
+    "/parents/kita-bet",
+    "/parents/kita-gimel",
+    "/parents/mishpahton",
+    "/ru/news",
+    "/ru/news/bampfa-film-archive-class",
+    "/ru/news/berkeley-clocks-in-orbit",
+    "/ru/news/berkeley-ukraine-library-search",
+    "/ru/news/boise-ai-ethics-artificial-meaning",
+    "/ru/news/boise-baja-team-clock",
+    "/ru/news/boise-flora-photo-gaps",
+    "/ru/news/boise-microelectronics-center-chips",
+    "/ru/news/boise-space-engineering-curriculum",
+    "/ru/news/braude-ai-exponential-growth-class",
+    "/ru/news/braude-patent-application-headline",
+    "/ru/news/clemson-shark-field-samples",
+    "/ru/news/cordoba-ai-historical-spelling",
+    "/ru/news/ecu-score-scholarships",
+    "/ru/news/georgia-rural-medical-training",
+    "/ru/news/idaho-cyber-mentors-career",
+    "/ru/news/missouri-classroom-evening-study",
+    "/ru/news/missouri-farm-drone-degree",
+    "/ru/news/rise-research-school-day",
+    "/ru/news/usc-lucas-visual-storytelling",
+    "/ru/news/uwf-fisheries-robot-hand",
+    "/ru/stock-market-for-kids",
+    "/ru/stock-market-for-kids/charts",
+    "/stock-market-for-kids",
+    "/stock-market-for-kids/charts",
+    "/worksheets/aquarium-fill-line",
+    "/worksheets/atlas-archive",
+    "/worksheets/atlas-beacons",
+    "/worksheets/atlas-bus",
+    "/worksheets/atlas-canal",
+    "/worksheets/atlas-parade",
+    "/worksheets/atlas-rain",
+    "/worksheets/atlas-refuge",
+    "/worksheets/atlas-springs",
+    "/worksheets/atlas-station",
+    "/worksheets/atlas-tiles",
+    "/worksheets/calendar-art",
+    "/worksheets/calendar-bridges",
+    "/worksheets/calendar-bus",
+    "/worksheets/calendar-camp",
+    "/worksheets/calendar-clubs",
+    "/worksheets/calendar-garden",
+    "/worksheets/calendar-library",
+    "/worksheets/calendar-parcels",
+    "/worksheets/calendar-post",
+    "/worksheets/calendar-theatre",
+    "/worksheets/compass-courtyard",
+    "/worksheets/compass-gallery",
+    "/worksheets/compass-garden",
+    "/worksheets/compass-harbor",
+    "/worksheets/compass-kite",
+    "/worksheets/compass-mail",
+    "/worksheets/compass-market",
+    "/worksheets/compass-orchard",
+    "/worksheets/compass-pond",
+    "/worksheets/compass-ridge",
+    "/worksheets/evidence-birds",
+    "/worksheets/evidence-bridge",
+    "/worksheets/evidence-garden",
+    "/worksheets/evidence-library",
+    "/worksheets/evidence-museum",
+    "/worksheets/evidence-podcast",
+    "/worksheets/evidence-repair",
+    "/worksheets/evidence-route",
+    "/worksheets/evidence-stage",
+    "/worksheets/evidence-survey",
+    "/worksheets/evidence-uniform",
+    "/worksheets/fairness-of-two-wheels",
+    "/worksheets/garden-drip-test",
+    "/worksheets/garden-seed-trays",
+    "/worksheets/grid-bike-meeting",
+    "/worksheets/grid-festival-shift",
+    "/worksheets/grid-harbour-beacons",
+    "/worksheets/grid-lake-fold",
+    "/worksheets/grid-market-detour",
+    "/worksheets/grid-orchard-fence",
+    "/worksheets/grid-park-inset",
+    "/worksheets/grid-picnic-plots",
+    "/worksheets/grid-river-crossing",
+    "/worksheets/grid-trail-scale",
+    "/worksheets/headline-access",
+    "/worksheets/headline-ballot",
+    "/worksheets/headline-library",
+    "/worksheets/headline-pronoun",
+    "/worksheets/headline-quiet",
+    "/worksheets/headline-quote",
+    "/worksheets/headline-repairs",
+    "/worksheets/headline-review",
+    "/worksheets/headline-shade",
+    "/worksheets/headline-storm",
+    "/worksheets/kiln-clay-cutting",
+    "/worksheets/layered-cube-exhibit",
+    "/worksheets/library-display-draw",
+    "/worksheets/market-ceiling",
+    "/worksheets/market-floor",
+    "/worksheets/market-imports",
+    "/worksheets/market-monopoly",
+    "/worksheets/market-noise",
+    "/worksheets/market-printing",
+    "/worksheets/market-studios",
+    "/worksheets/market-subsidy",
+    "/worksheets/market-tax",
+    "/worksheets/market-training",
+    "/worksheets/mean-archive-boxes",
+    "/worksheets/mean-choir-groups",
+    "/worksheets/mean-courtyard",
+    "/worksheets/mean-missing-walk",
+    "/worksheets/mean-parcel-edit",
+    "/worksheets/mean-reading-club",
+    "/worksheets/mean-relay-jumps",
+    "/worksheets/mean-scale-check",
+    "/worksheets/mean-seed-trays",
+    "/worksheets/mean-weather-log",
+    "/worksheets/missing-box-height",
+    "/worksheets/months-bakery",
+    "/worksheets/months-journal",
+    "/worksheets/months-mosaic",
+    "/worksheets/months-observatory",
+    "/worksheets/months-orchard",
+    "/worksheets/months-repairs",
+    "/worksheets/months-shifts",
+    "/worksheets/months-stamps",
+    "/worksheets/months-tickets",
+    "/worksheets/months-trail",
+    "/worksheets/months-weekends",
+    "/worksheets/museum-audio-choices",
+    "/worksheets/orchard-crate-packing",
+    "/worksheets/packing-same-volume",
+    "/worksheets/paired-spinner-sums",
+    "/worksheets/picnic-drink-station",
+    "/worksheets/rain-barrel-transfer",
+    "/worksheets/reading-boat-bridge",
+    "/worksheets/reading-bread-note",
+    "/worksheets/reading-page-leaf",
+    "/worksheets/reading-rain-clock",
+    "/worksheets/reading-red-thread",
+    "/worksheets/reading-sand-trail",
+    "/worksheets/reading-seed-window",
+    "/worksheets/reading-spare-chair",
+    "/worksheets/reading-tap-code",
+    "/worksheets/reading-two-baskets",
+    "/worksheets/relay-order-lottery",
+    "/worksheets/rover-distance-draw",
+    "/worksheets/stairs-of-unit-blocks",
+    "/worksheets/studio-light-pairs",
+    "/worksheets/survey-dig",
+    "/worksheets/survey-ferry",
+    "/worksheets/survey-museum",
+    "/worksheets/survey-owls",
+    "/worksheets/survey-plots",
+    "/worksheets/survey-post",
+    "/worksheets/survey-relay",
+    "/worksheets/survey-ridge",
+    "/worksheets/survey-shadow",
+    "/worksheets/survey-water",
+    "/worksheets/synthesis-archive",
+    "/worksheets/synthesis-bus",
+    "/worksheets/synthesis-canteen",
+    "/worksheets/synthesis-captions",
+    "/worksheets/synthesis-crossing",
+    "/worksheets/synthesis-rehearsal",
+    "/worksheets/synthesis-seeds",
+    "/worksheets/synthesis-shore",
+    "/worksheets/synthesis-translation",
+    "/worksheets/synthesis-water",
+    "/worksheets/tile-bag-protocol",
+    "/worksheets/time-clock-repair",
+    "/worksheets/time-ferry-connection",
+    "/worksheets/time-library-desk",
+    "/worksheets/time-mobile-library",
+    "/worksheets/time-museum-buses",
+    "/worksheets/time-oven-batches",
+    "/worksheets/time-relay-clock",
+    "/worksheets/time-studio-overlap",
+    "/worksheets/time-theatre-reset",
+    "/worksheets/time-water-turns",
+    "/worksheets/weather-station-simulation",
+    "/worksheets/weekday-bread",
+    "/worksheets/weekday-bus",
+    "/worksheets/weekday-keys",
+    "/worksheets/weekday-kite",
+    "/worksheets/weekday-pond",
+    "/worksheets/weekday-puppet",
+    "/worksheets/weekday-rhythm",
+    "/worksheets/weekday-seeds",
+    "/worksheets/weekday-shadows",
+    "/worksheets/weekday-soup"
+  ],
+  "search": {
+    "render": "dep-dcgicdgn74is739d00r0",
+    "dateUTC": "2026-12-15",
+    "switch": "Seven HTTP 502 responses on the release probe during the switch. New commit served by 11:54:17 UTC, homepage HTTP 200.",
+    "google": {
+      "sitemapSubmissionUTC": "2026-12-15T06:49:55Z",
+      "submittedSitemaps": 1,
+      "observedInspectionBatches": [
+        [
+          "2026-12-15T00:25:37Z",
+          "149 inspected 78 IndexNow 2644/11238 indexed"
+        ],
+        [
+          "2026-12-15T00:38:56Z",
+          "150 inspected 80 IndexNow 2714/11238 indexed"
+        ],
+        [
+          "2026-12-15T01:24:15Z",
+          "150 inspected 78 IndexNow 2786/11249 indexed"
+        ],
+        [
+          "2026-12-15T01:38:44Z",
+          "150 inspected 71 IndexNow 2865/11249 indexed"
+        ],
+        [
+          "2026-12-15T01:48:55Z",
+          "150 inspected 22 IndexNow 2993/11249 indexed"
+        ],
+        [
+          "2026-12-15T02:03:47Z",
+          "150 inspected 130 IndexNow 3013/11249 indexed"
+        ],
+        [
+          "2026-12-15T02:13:47Z",
+          "150 inspected 90 IndexNow 3073/11249 indexed"
+        ],
+        [
+          "2026-12-15T02:28:45Z",
+          "150 inspected 90 IndexNow 3133/11249 indexed"
+        ],
+        [
+          "2026-12-15T02:30:12Z",
+          "1 inspected 0 IndexNow 3134/11249 indexed"
+        ]
+      ]
+    },
+    "indexNow": [
+      [
+        "2026-12-15T00:16:46Z",
+        12,
+        11238
+      ],
+      [
+        "2026-12-15T01:15:34Z",
+        11,
+        11249
+      ],
+      [
+        "2026-12-15T03:00:11Z",
+        40,
+        11289
+      ],
+      [
+        "2026-12-15T04:20:25Z",
+        11,
+        11300
+      ],
+      [
+        "2026-12-15T05:53:00Z",
+        0,
+        11300
+      ],
+      [
+        "2026-12-15T07:16:37Z",
+        12,
+        11312
+      ],
+      [
+        "2026-12-15T08:11:28Z",
+        11,
+        11323
+      ],
+      [
+        "2026-12-15T09:21:05Z",
+        11,
+        11334
+      ],
+      [
+        "2026-12-15T10:30:01Z",
+        0,
+        11334
+      ]
+    ],
+    "note": "On 15 December 2026 Search Console recorded a sitemap submission at 06:49:55 UTC before this deployment. Nine inspection batches used the existing daily allowance of 1,200 by 02:30:12 UTC. The last aggregate was 3,134 of 11,249 indexed. The latest IndexNow receipt at 10:30:01 UTC recorded 0 new URLs and 11334 known. No post-release submission receipt was available at this check. Keep all 349 URLs in the existing inspection workflow. Sitemap eligibility and submission do not establish indexing. The GA4 API was reported disabled in the previous growth check, so no traffic comparison is claimed."
+  }
+}

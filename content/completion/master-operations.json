@@ -1,7 +1,7 @@
 {
   "specification": "Master Completion, Growth Intelligence & Autonomous Operations, sections 1–26",
-  "verifiedAt": "2026-12-15T10:25:44.776281+00:00",
-  "verifiedRelease": "b02b4d41ec41f52cb7d95f25337fee012bb785c0",
+  "verifiedAt": "2026-12-15T11:56:19.480782+00:00",
+  "verifiedRelease": "7753cf8846d6ac9105e09080abe2018c06537212",
   "worksheetsAutomation": "Automation_e58f29f628588191a7618304ed85e1d5",
   "growthAutomation": "Automation_129a876ce01081918ed3114a92204970",
   "terms": "Coverage pairs without age-matched primary evidence are tracked separately. Public URLs, distinct worked prompts, explanation sections, computer capabilities and provider index membership are different measurements.",
@@ -528,25 +528,25 @@
     },
     "lessons": {
       "target": 2000,
-      "verifiedProductionCount": 2042,
+      "verifiedProductionCount": 2043,
       "remaining": 0,
-      "qualityVerification": "Map skills lesson linked to all ten worksheets.",
+      "qualityVerification": "Reading comprehension lesson linked to all ten worksheets.",
       "dependencies": "Verified educational resources",
       "status": "met",
-      "productionEvidence": "content/completion/exchanges-live.json",
+      "productionEvidence": "content/completion/grade-one-reading-clues-live.json",
       "nextAction": "Verify current production and complete remaining educational scope",
-      "lastCheckedAt": "2026-12-15T10:25:44.776281+00:00"
+      "lastCheckedAt": "2026-12-15T11:56:19.480782+00:00"
     },
     "worksheets": {
       "target": 5000,
-      "verifiedProductionCount": 5776,
+      "verifiedProductionCount": 5786,
       "remaining": 0,
-      "qualityVerification": "Ten new Grade 6 map reading worksheets. All four stages, protected PDFs, first-page previews, QR destinations and exact Grade 6 filters checked.",
+      "qualityVerification": "Ten new Grade 1 Hebrew reading worksheets. All four stages, protected PDFs, first-page previews, QR destinations and exact Grade 1 filters checked.",
       "dependencies": "Verified educational resources",
       "status": "met",
-      "productionEvidence": "content/completion/grade-six-grid-distance-live.json",
+      "productionEvidence": "content/completion/grade-one-reading-clues-live.json",
       "nextAction": "Verify current production and complete remaining educational scope",
-      "lastCheckedAt": "2026-12-15T08:53:56.239342+00:00"
+      "lastCheckedAt": "2026-12-15T11:56:19.480782+00:00"
     },
     "toolsAndGames": {
       "target": 300,
@@ -605,14 +605,14 @@
     },
     "publicPagesExcludingNews": {
       "target": 9600,
-      "verifiedProductionCount": 10685,
+      "verifiedProductionCount": 10696,
       "remaining": 0,
       "qualityVerification": "Current production acceptance count. The ten printables and one lesson passed live discovery.",
       "dependencies": "Verified educational resources",
       "status": "met",
-      "productionEvidence": "content/completion/exchanges-live.json",
+      "productionEvidence": "content/completion/grade-one-reading-clues-live.json",
       "nextAction": "Verify current production and complete remaining educational scope",
-      "lastCheckedAt": "2026-12-15T10:25:44.776281+00:00"
+      "lastCheckedAt": "2026-12-15T11:56:19.480782+00:00"
     },
     "reviewedIntents": {
       "target": 824,
@@ -670,7 +670,7 @@
       "lastCheckedAt": "2026-12-13T11:43:04.744Z"
     }
   },
-  "deployment": "dep-dcgh228ae00c73e1bb9g",
+  "deployment": "dep-dcgicdgn74is739d00r0",
   "automationReceipts": [
     {
       "id": "Automation_e58f29f628588191a7618304ed85e1d5",
@@ -2877,7 +2877,7 @@
       "/en/stock-market-for-kids/charts",
       "/ru/stock-market-for-kids/charts"
     ],
-    "nextAction": "Continue quota-limited checks of 338 openPaths in exchanges-live.json. Recheck the December 16 candidates against available sources. GA4 returned api-disabled at 10:23:58 UTC. Check the Analytics Data API in the Google Cloud project identified on the private Growth page and retest provider access. No GA4 comparison was possible."
+    "nextAction": "Continue quota-limited checks of 349 openPaths in grade-one-reading-clues-live.json. Recheck the December 16 candidates against available sources. GA4 returned api-disabled at 10:23:58 UTC. Check the Analytics Data API in the Google Cloud project identified on the private Growth page and retest provider access. No GA4 comparison was possible."
   },
   "pairLabVerification": {
     "verifiedAt": "2026-12-14T15:26:19.661567+00:00",
@@ -3083,5 +3083,14 @@
       "ru": 10
     },
     "allPendingPaths": "exchanges-live.json#openPaths"
+  },
+  "gradeOneReadingCluesVerification": {
+    "verifiedAt": "2026-12-15T11:56:19.480782+00:00",
+    "release": "7753cf8846d6ac9105e09080abe2018c06537212",
+    "report": "docs/KitaAlef-GRADE-ONE-READING-CLUES-2026-12-15.md",
+    "evidence": "content/completion/grade-one-reading-clues-live.json",
+    "snapshot": "content/completion/worksheet-eligible-status.json",
+    "remainingCells": 1241,
+    "pendingInspectionFile": "content/completion/grade-one-reading-clues-live.json#openPaths"
   }
 }
