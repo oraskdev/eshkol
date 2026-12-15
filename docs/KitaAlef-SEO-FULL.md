@@ -1,5 +1,7 @@
 # KitaAlef · Production, content and SEO acceptance
 
+[חלוקה שווה ושברים · 15 בדצמבר](KitaAlef-SHARING-2026-12-15.md) · 36 תרגילים עם פתרונות בשלושה שיעורים. כל 40 מהדורות החדשות זמינות. [301 כתובות למעקב](../content/completion/sharing-live.json) ממתינות לבדיקת אינדוקס.
+
 ## קריאה ביקורתית בכיתה ט׳ • 15 בדצמבר 2026
 
 [בדיקת כותרות מול ראיות](KitaAlef-GRADE-NINE-HEADLINES-2026-12-15.md) · [שיעור ותרגול](https://kitaalef.com/learn/critical-headlines-grade-nine) · [כיסוי לפי גיל, מקצוע ורמה](../content/completion/worksheet-eligible-status.json)
