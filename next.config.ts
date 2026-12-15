@@ -49,6 +49,12 @@ const nextConfig: NextConfig = {
           headers: [{ key: "X-Robots-Tag", value: "index, follow, max-image-preview:large" }],
         })),
       ]),
+      // Filtered archives point to the clean catalog and stay out of search.
+      ...["", ...LOCALE_PREFIXES].map(prefix => ({
+        source: prefix + "/news",
+        has: [{ type: "query" as const, key: "q" }],
+        headers: [{ key: "X-Robots-Tag", value: "noindex, follow" }],
+      })),
       // This route validates a published row and serves only watermark crops.
       { source: "/media/editorial/:slug/:file", headers: [
         { key: "X-Robots-Tag", value: "index, follow, max-image-preview:large" },
