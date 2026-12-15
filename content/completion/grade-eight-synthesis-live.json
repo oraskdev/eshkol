@@ -1,0 +1,1320 @@
+{
+  "verifiedAt": "2026-12-15T00:52:56.084950+00:00",
+  "release": "da6947884943afaf42ba7fdfc448d5ff66314d51",
+  "priorRelease": "d83ee006baf9bf447b2935e500d911d9d6e4e2e9",
+  "parent": "a573a5ca39696b84a7edc70c8debf3b3059425af",
+  "deployment": "dep-dcg8mpon74is7390i920",
+  "servedUTC": "Tue Dec 15 00:50:45 UTC 2026",
+  "pr": "https://github.com/oraskdev/eshkol/pull/554",
+  "ci": "https://github.com/oraskdev/eshkol/actions/runs/49427718642/job/152144389463",
+  "localTests": 1490,
+  "previousWorksheetsReconciled": 11,
+  "priorDeployCheck": {
+    "checked": "2026-12-15T00:12:52.073610+00:00",
+    "release": "d83ee006baf9bf447b2935e500d911d9d6e4e2e9",
+    "priorGradeSeven": [
+      "evidence-library",
+      "evidence-garden",
+      "evidence-stage",
+      "evidence-bridge",
+      "evidence-survey",
+      "evidence-repair",
+      "evidence-birds",
+      "evidence-museum",
+      "evidence-podcast",
+      "evidence-uniform",
+      "evidence-route"
+    ],
+    "priorUnresolved": 236,
+    "allPriorPrintables": 5726,
+    "worksheetMapSize": 5830,
+    "initialCounts": [
+      0,
+      0,
+      0,
+      0,
+      0
+    ]
+  },
+  "previousEligibleCoverage": {
+    "total": 2548,
+    "satisfied": 1284,
+    "remaining": 1264,
+    "empty": 335
+  },
+  "activeEligibleCoverage": {
+    "total": 2548,
+    "satisfied": 1288,
+    "remaining": 1260,
+    "empty": 331
+  },
+  "activeSnapshot": "content/completion/worksheet-eligible-status.json",
+  "source": "https://rama.gov.il/tools/tnufa-heb-reading-8",
+  "sourceHash": "eb24dd9a64ae76c416f610a9c3479a213a6748c314b37e9d115290180b45bb7a",
+  "testedFilters": {
+    "filters": [
+      {
+        "url": "https://kitaalef.com/worksheets?band=%D7%97&subject=%D7%A2%D7%91%D7%A8%D7%99%D7%AA+%D7%95%D7%90%D7%95%D7%A8%D7%99%D7%99%D7%A0%D7%95%D7%AA&level=",
+        "level": "",
+        "slugs": [
+          "synthesis-archive",
+          "synthesis-bus",
+          "synthesis-canteen",
+          "synthesis-captions",
+          "synthesis-crossing",
+          "synthesis-rehearsal",
+          "synthesis-seeds",
+          "synthesis-shore",
+          "synthesis-translation",
+          "synthesis-water"
+        ],
+        "acceptedSlugs": [
+          "synthesis-crossing",
+          "synthesis-archive",
+          "synthesis-canteen",
+          "synthesis-rehearsal",
+          "synthesis-shore",
+          "synthesis-captions",
+          "synthesis-seeds",
+          "synthesis-translation",
+          "synthesis-water",
+          "synthesis-bus"
+        ]
+      },
+      {
+        "url": "https://kitaalef.com/worksheets?band=%D7%97&subject=%D7%A2%D7%91%D7%A8%D7%99%D7%AA+%D7%95%D7%90%D7%95%D7%A8%D7%99%D7%99%D7%A0%D7%95%D7%AA&level=%D7%91%D7%A1%D7%99%D7%A1",
+        "level": "בסיס",
+        "slugs": [
+          "synthesis-archive",
+          "synthesis-bus",
+          "synthesis-canteen",
+          "synthesis-captions",
+          "synthesis-crossing",
+          "synthesis-rehearsal",
+          "synthesis-seeds",
+          "synthesis-shore",
+          "synthesis-translation",
+          "synthesis-water"
+        ],
+        "acceptedSlugs": [
+          "synthesis-crossing",
+          "synthesis-archive",
+          "synthesis-canteen",
+          "synthesis-rehearsal",
+          "synthesis-shore",
+          "synthesis-captions",
+          "synthesis-seeds",
+          "synthesis-translation",
+          "synthesis-water",
+          "synthesis-bus"
+        ]
+      },
+      {
+        "url": "https://kitaalef.com/worksheets?band=%D7%97&subject=%D7%A2%D7%91%D7%A8%D7%99%D7%AA+%D7%95%D7%90%D7%95%D7%A8%D7%99%D7%99%D7%A0%D7%95%D7%AA&level=%D7%91%D7%99%D7%A0%D7%99%D7%99%D7%9D",
+        "level": "ביניים",
+        "slugs": [
+          "synthesis-archive",
+          "synthesis-bus",
+          "synthesis-canteen",
+          "synthesis-captions",
+          "synthesis-crossing",
+          "synthesis-rehearsal",
+          "synthesis-seeds",
+          "synthesis-shore",
+          "synthesis-translation",
+          "synthesis-water"
+        ],
+        "acceptedSlugs": [
+          "synthesis-crossing",
+          "synthesis-archive",
+          "synthesis-canteen",
+          "synthesis-rehearsal",
+          "synthesis-shore",
+          "synthesis-captions",
+          "synthesis-seeds",
+          "synthesis-translation",
+          "synthesis-water",
+          "synthesis-bus"
+        ]
+      },
+      {
+        "url": "https://kitaalef.com/worksheets?band=%D7%97&subject=%D7%A2%D7%91%D7%A8%D7%99%D7%AA+%D7%95%D7%90%D7%95%D7%A8%D7%99%D7%99%D7%A0%D7%95%D7%AA&level=%D7%99%D7%99%D7%A9%D7%95%D7%9D",
+        "level": "יישום",
+        "slugs": [
+          "synthesis-archive",
+          "synthesis-bus",
+          "synthesis-canteen",
+          "synthesis-captions",
+          "synthesis-crossing",
+          "synthesis-rehearsal",
+          "synthesis-seeds",
+          "synthesis-shore",
+          "synthesis-translation",
+          "synthesis-water"
+        ],
+        "acceptedSlugs": [
+          "synthesis-crossing",
+          "synthesis-archive",
+          "synthesis-canteen",
+          "synthesis-rehearsal",
+          "synthesis-shore",
+          "synthesis-captions",
+          "synthesis-seeds",
+          "synthesis-translation",
+          "synthesis-water",
+          "synthesis-bus"
+        ]
+      },
+      {
+        "url": "https://kitaalef.com/worksheets?band=%D7%97&subject=%D7%A2%D7%91%D7%A8%D7%99%D7%AA+%D7%95%D7%90%D7%95%D7%A8%D7%99%D7%99%D7%A0%D7%95%D7%AA&level=%D7%94%D7%A2%D7%9E%D7%A7%D7%94",
+        "level": "העמקה",
+        "slugs": [
+          "synthesis-archive",
+          "synthesis-bus",
+          "synthesis-canteen",
+          "synthesis-captions",
+          "synthesis-crossing",
+          "synthesis-rehearsal",
+          "synthesis-seeds",
+          "synthesis-shore",
+          "synthesis-translation",
+          "synthesis-water"
+        ],
+        "acceptedSlugs": [
+          "synthesis-crossing",
+          "synthesis-archive",
+          "synthesis-canteen",
+          "synthesis-rehearsal",
+          "synthesis-shore",
+          "synthesis-captions",
+          "synthesis-seeds",
+          "synthesis-translation",
+          "synthesis-water",
+          "synthesis-bus"
+        ]
+      }
+    ],
+    "lesson": "https://kitaalef.com/learn/merging-sources-grade-eight",
+    "linksFromLesson": [
+      "synthesis-crossing",
+      "synthesis-archive",
+      "synthesis-canteen",
+      "synthesis-rehearsal",
+      "synthesis-shore",
+      "synthesis-captions",
+      "synthesis-seeds",
+      "synthesis-translation",
+      "synthesis-water",
+      "synthesis-bus"
+    ]
+  },
+  "liveChecks": {
+    "checkedUTC": "2026-12-15T00:51:57.725893+00:00",
+    "changes": [
+      [
+        [
+          "ח",
+          "עברית",
+          "בסיס",
+          118
+        ],
+        10
+      ],
+      [
+        [
+          "ח",
+          "עברית",
+          "ביניים",
+          119
+        ],
+        10
+      ],
+      [
+        [
+          "ח",
+          "עברית",
+          "יישום",
+          119
+        ],
+        10
+      ],
+      [
+        [
+          "ח",
+          "עברית",
+          "העמקה",
+          118
+        ],
+        10
+      ],
+      [
+        [
+          "ח",
+          "עברית ואוריינות",
+          "בסיס",
+          10
+        ],
+        10
+      ],
+      [
+        [
+          "ח",
+          "עברית ואוריינות",
+          "ביניים",
+          10
+        ],
+        10
+      ],
+      [
+        [
+          "ח",
+          "עברית ואוריינות",
+          "יישום",
+          10
+        ],
+        10
+      ],
+      [
+        [
+          "ח",
+          "עברית ואוריינות",
+          "העמקה",
+          10
+        ],
+        10
+      ]
+    ],
+    "lastmod": {
+      "https://kitaalef.com/learn/merging-sources-grade-eight": "2026-12-15",
+      "https://kitaalef.com/worksheets/synthesis-crossing": "2026-12-15",
+      "https://kitaalef.com/worksheets/synthesis-archive": "2026-12-15",
+      "https://kitaalef.com/worksheets/synthesis-canteen": "2026-12-15",
+      "https://kitaalef.com/worksheets/synthesis-rehearsal": "2026-12-15",
+      "https://kitaalef.com/worksheets/synthesis-shore": "2026-12-15",
+      "https://kitaalef.com/worksheets/synthesis-captions": "2026-12-15",
+      "https://kitaalef.com/worksheets/synthesis-seeds": "2026-12-15",
+      "https://kitaalef.com/worksheets/synthesis-translation": "2026-12-15",
+      "https://kitaalef.com/worksheets/synthesis-water": "2026-12-15",
+      "https://kitaalef.com/worksheets/synthesis-bus": "2026-12-15"
+    },
+    "headingsAndTitles": true,
+    "previewAlt": true
+  },
+  "gradeAndLessonCatalogs": [
+    {
+      "url": "https://kitaalef.com/worksheets/grades/8",
+      "worksheetLinks": 10,
+      "linksLesson": false
+    },
+    {
+      "url": "https://kitaalef.com/worksheets?band=%D7%97&subject=%D7%A2%D7%91%D7%A8%D7%99%D7%AA+%D7%95%D7%90%D7%95%D7%A8%D7%99%D7%99%D7%A0%D7%95%D7%AA",
+      "worksheetLinks": 10,
+      "linksLesson": false
+    },
+    {
+      "url": "https://kitaalef.com/learn?band=%D7%97&subject=%D7%A2%D7%91%D7%A8%D7%99%D7%AA+%D7%95%D7%90%D7%95%D7%A8%D7%99%D7%99%D7%A0%D7%95%D7%AA",
+      "worksheetLinks": 10,
+      "linksLesson": true
+    }
+  ],
+  "searchAndGradeChecks": {
+    "checkedUTC": "2026-12-15T00:52:16.339845+00:00",
+    "broadFilters": [
+      {
+        "level": "",
+        "pages": 3,
+        "count": 120,
+        "url": "https://kitaalef.com/worksheets?band=%D7%97&subject=%D7%A2%D7%91%D7%A8%D7%99%D7%AA"
+      },
+      {
+        "level": "בסיס",
+        "pages": 3,
+        "count": 118,
+        "url": "https://kitaalef.com/worksheets?band=%D7%97&subject=%D7%A2%D7%91%D7%A8%D7%99%D7%AA&level=%D7%91%D7%A1%D7%99%D7%A1"
+      },
+      {
+        "level": "ביניים",
+        "pages": 3,
+        "count": 119,
+        "url": "https://kitaalef.com/worksheets?band=%D7%97&subject=%D7%A2%D7%91%D7%A8%D7%99%D7%AA&level=%D7%91%D7%99%D7%A0%D7%99%D7%99%D7%9D"
+      },
+      {
+        "level": "יישום",
+        "pages": 3,
+        "count": 119,
+        "url": "https://kitaalef.com/worksheets?band=%D7%97&subject=%D7%A2%D7%91%D7%A8%D7%99%D7%AA&level=%D7%99%D7%99%D7%A9%D7%95%D7%9D"
+      },
+      {
+        "level": "העמקה",
+        "pages": 3,
+        "count": 118,
+        "url": "https://kitaalef.com/worksheets?band=%D7%97&subject=%D7%A2%D7%91%D7%A8%D7%99%D7%AA&level=%D7%94%D7%A2%D7%9E%D7%A7%D7%94"
+      }
+    ],
+    "absentFromOtherGrades": [
+      "ז",
+      "ט",
+      "י"
+    ],
+    "allPassagesVisible": true,
+    "titleQueries": [
+      "synthesis-crossing",
+      "synthesis-archive",
+      "synthesis-canteen",
+      "synthesis-rehearsal",
+      "synthesis-shore",
+      "synthesis-captions",
+      "synthesis-seeds",
+      "synthesis-translation",
+      "synthesis-water",
+      "synthesis-bus"
+    ]
+  },
+  "publicDiscovery": "Checked 15 sitemaps and 11 requested pages. Indexing unverified.",
+  "maps": [
+    {
+      "url": "https://kitaalef.com/sitemap.xml",
+      "result": "pass"
+    },
+    {
+      "url": "https://kitaalef.com/sitemaps/site.xml",
+      "entries": 27,
+      "result": "pass"
+    },
+    {
+      "url": "https://kitaalef.com/sitemaps/learning.xml",
+      "entries": 2039,
+      "result": "pass"
+    },
+    {
+      "url": "https://kitaalef.com/sitemaps/worksheets.xml",
+      "entries": 5840,
+      "result": "pass"
+    },
+    {
+      "url": "https://kitaalef.com/sitemaps/kindergarten.xml",
+      "entries": 402,
+      "result": "pass"
+    },
+    {
+      "url": "https://kitaalef.com/sitemaps/teachers.xml",
+      "entries": 7,
+      "result": "pass"
+    },
+    {
+      "url": "https://kitaalef.com/sitemaps/parents.xml",
+      "entries": 9,
+      "result": "pass"
+    },
+    {
+      "url": "https://kitaalef.com/sitemaps/students.xml",
+      "entries": 1,
+      "result": "pass"
+    },
+    {
+      "url": "https://kitaalef.com/sitemaps/exams.xml",
+      "entries": 2,
+      "result": "pass"
+    },
+    {
+      "url": "https://kitaalef.com/sitemaps/games.xml",
+      "entries": 33,
+      "result": "pass"
+    },
+    {
+      "url": "https://kitaalef.com/sitemaps/tools.xml",
+      "entries": 272,
+      "result": "pass"
+    },
+    {
+      "url": "https://kitaalef.com/sitemaps/calendar.xml",
+      "entries": 301,
+      "result": "pass"
+    },
+    {
+      "url": "https://kitaalef.com/sitemaps/magazine.xml",
+      "entries": 2257,
+      "result": "pass"
+    },
+    {
+      "url": "https://kitaalef.com/sitemaps/news.xml",
+      "entries": 44,
+      "result": "pass"
+    },
+    {
+      "url": "https://kitaalef.com/sitemaps/recent-news.xml",
+      "entries": 40,
+      "result": "pass"
+    },
+    {
+      "url": "https://kitaalef.com/sitemaps/languages.xml",
+      "entries": 15,
+      "result": "pass"
+    }
+  ],
+  "inventory": {
+    "checked": "2026-12-15T00:51:07.828171+00:00",
+    "release": "da6947884943afaf42ba7fdfc448d5ff66314d51",
+    "distinct": 11249,
+    "files": {
+      "https://kitaalef.com/sitemaps/site.xml": 27,
+      "https://kitaalef.com/sitemaps/learning.xml": 2039,
+      "https://kitaalef.com/sitemaps/worksheets.xml": 5840,
+      "https://kitaalef.com/sitemaps/kindergarten.xml": 402,
+      "https://kitaalef.com/sitemaps/teachers.xml": 7,
+      "https://kitaalef.com/sitemaps/parents.xml": 9,
+      "https://kitaalef.com/sitemaps/students.xml": 1,
+      "https://kitaalef.com/sitemaps/exams.xml": 2,
+      "https://kitaalef.com/sitemaps/games.xml": 33,
+      "https://kitaalef.com/sitemaps/tools.xml": 272,
+      "https://kitaalef.com/sitemaps/calendar.xml": 301,
+      "https://kitaalef.com/sitemaps/magazine.xml": 2257,
+      "https://kitaalef.com/sitemaps/news.xml": 44,
+      "https://kitaalef.com/sitemaps/recent-news.xml": 40,
+      "https://kitaalef.com/sitemaps/languages.xml": 15
+    }
+  },
+  "homepage": [
+    {
+      "width": 320,
+      "counters": [
+        "2,038",
+        "5,736",
+        "2,257",
+        "400",
+        "32"
+      ],
+      "overflow": false,
+      "axe": [],
+      "visible": [
+        true,
+        true,
+        true,
+        true,
+        true
+      ]
+    },
+    {
+      "width": 390,
+      "counters": [
+        "2,038",
+        "5,736",
+        "2,257",
+        "400",
+        "32"
+      ],
+      "overflow": false,
+      "axe": [],
+      "visible": [
+        true,
+        true,
+        true,
+        true,
+        true
+      ]
+    },
+    {
+      "width": 430,
+      "counters": [
+        "2,038",
+        "5,736",
+        "2,257",
+        "400",
+        "32"
+      ],
+      "overflow": false,
+      "axe": [],
+      "visible": [
+        true,
+        true,
+        true,
+        true,
+        true
+      ]
+    },
+    {
+      "width": 768,
+      "counters": [
+        "2,038",
+        "5,736",
+        "2,257",
+        "400",
+        "32"
+      ],
+      "overflow": false,
+      "axe": [],
+      "visible": [
+        true,
+        true,
+        true,
+        true,
+        true
+      ]
+    },
+    {
+      "width": 1440,
+      "counters": [
+        "2,038",
+        "5,736",
+        "2,257",
+        "400",
+        "32"
+      ],
+      "overflow": false,
+      "axe": [],
+      "visible": [
+        true,
+        true,
+        true,
+        true,
+        true
+      ]
+    }
+  ],
+  "browser": {
+    "rows": [
+      {
+        "width": 320,
+        "rtl": true,
+        "card": true,
+        "detail": true,
+        "keyboardZoomFocus": true,
+        "saveGated": true,
+        "retryTested": true
+      },
+      {
+        "width": 390,
+        "rtl": true,
+        "card": true,
+        "detail": true,
+        "keyboardZoomFocus": true,
+        "saveGated": true,
+        "retryTested": false
+      },
+      {
+        "width": 430,
+        "rtl": true,
+        "card": true,
+        "detail": true,
+        "keyboardZoomFocus": true,
+        "saveGated": true,
+        "retryTested": false
+      },
+      {
+        "width": 768,
+        "rtl": true,
+        "card": true,
+        "detail": true,
+        "keyboardZoomFocus": true,
+        "saveGated": true,
+        "retryTested": false
+      },
+      {
+        "width": 1440,
+        "rtl": true,
+        "card": true,
+        "detail": true,
+        "keyboardZoomFocus": true,
+        "saveGated": true,
+        "retryTested": false
+      }
+    ],
+    "axe": [
+      {
+        "url": "https://kitaalef.com/worksheets?band=%D7%97&subject=%D7%A2%D7%91%D7%A8%D7%99%D7%AA+%D7%95%D7%90%D7%95%D7%A8%D7%99%D7%99%D7%A0%D7%95%D7%AA",
+        "passed": 28,
+        "violations": [],
+        "manual": [
+          "color-contrast",
+          "label-content-name-mismatch"
+        ]
+      },
+      {
+        "url": "https://kitaalef.com/worksheets/synthesis-crossing",
+        "passed": 28,
+        "violations": [],
+        "manual": [
+          "color-contrast",
+          "label-content-name-mismatch"
+        ]
+      },
+      {
+        "url": "https://kitaalef.com/learn/merging-sources-grade-eight",
+        "passed": 26,
+        "violations": [],
+        "manual": [
+          "color-contrast",
+          "label-content-name-mismatch"
+        ]
+      }
+    ]
+  },
+  "details": [
+    {
+      "slug": "synthesis-crossing",
+      "keyboardZoomAndFocus": true,
+      "title": "המעבר החדש ושתי דרכים לספור",
+      "width": 320,
+      "alt": "העמוד הראשון של המעבר החדש ושתי דרכים לספור עם סימן המים של KitaAlef",
+      "violations": [],
+      "manual": [
+        "color-contrast",
+        "label-content-name-mismatch"
+      ]
+    },
+    {
+      "slug": "synthesis-archive",
+      "keyboardZoomAndFocus": true,
+      "title": "באיזו שנה נפתח הקולנוע?",
+      "width": 320,
+      "alt": "העמוד הראשון של באיזו שנה נפתח הקולנוע? עם סימן המים של KitaAlef",
+      "violations": [],
+      "manual": [
+        "color-contrast",
+        "label-content-name-mismatch"
+      ]
+    },
+    {
+      "slug": "synthesis-canteen",
+      "keyboardZoomAndFocus": true,
+      "title": "האם הרוב בעד שינוי התפריט?",
+      "width": 320,
+      "alt": "העמוד הראשון של האם הרוב בעד שינוי התפריט? עם סימן המים של KitaAlef",
+      "violations": [],
+      "manual": [
+        "color-contrast",
+        "label-content-name-mismatch"
+      ]
+    },
+    {
+      "slug": "synthesis-rehearsal",
+      "keyboardZoomAndFocus": true,
+      "title": "מי יכול להגיע לחזרה המשותפת?",
+      "width": 320,
+      "alt": "העמוד הראשון של מי יכול להגיע לחזרה המשותפת? עם סימן המים של KitaAlef",
+      "violations": [],
+      "manual": [
+        "color-contrast",
+        "label-content-name-mismatch"
+      ]
+    },
+    {
+      "slug": "synthesis-shore",
+      "keyboardZoomAndFocus": true,
+      "title": "מה נשאר בחוף אחרי מבצע הניקיון?",
+      "width": 320,
+      "alt": "העמוד הראשון של מה נשאר בחוף אחרי מבצע הניקיון? עם סימן המים של KitaAlef",
+      "violations": [],
+      "manual": [
+        "color-contrast",
+        "label-content-name-mismatch"
+      ]
+    },
+    {
+      "slug": "synthesis-captions",
+      "keyboardZoomAndFocus": true,
+      "title": "האם הכתוביות כבר זמינות לכולם?",
+      "width": 320,
+      "alt": "העמוד הראשון של האם הכתוביות כבר זמינות לכולם? עם סימן המים של KitaAlef",
+      "violations": [],
+      "manual": [
+        "color-contrast",
+        "label-content-name-mismatch"
+      ]
+    },
+    {
+      "slug": "synthesis-seeds",
+      "keyboardZoomAndFocus": true,
+      "title": "זמן הנביטה והזרעים שלא נבטו",
+      "width": 320,
+      "alt": "העמוד הראשון של זמן הנביטה והזרעים שלא נבטו עם סימן המים של KitaAlef",
+      "violations": [],
+      "manual": [
+        "color-contrast",
+        "label-content-name-mismatch"
+      ]
+    },
+    {
+      "slug": "synthesis-translation",
+      "keyboardZoomAndFocus": true,
+      "title": "האם שתי הכתבות הן שני אישורים?",
+      "width": 320,
+      "alt": "העמוד הראשון של האם שתי הכתבות הן שני אישורים? עם סימן המים של KitaAlef",
+      "violations": [],
+      "manual": [
+        "color-contrast",
+        "label-content-name-mismatch"
+      ]
+    },
+    {
+      "slug": "synthesis-water",
+      "keyboardZoomAndFocus": true,
+      "title": "האם החיסכון במים הגיע ליעד?",
+      "width": 320,
+      "alt": "העמוד הראשון של האם החיסכון במים הגיע ליעד? עם סימן המים של KitaAlef",
+      "violations": [],
+      "manual": [
+        "color-contrast",
+        "label-content-name-mismatch"
+      ]
+    },
+    {
+      "slug": "synthesis-bus",
+      "keyboardZoomAndFocus": true,
+      "title": "ממוצע לתחנה או ממוצע להמתנה?",
+      "width": 320,
+      "alt": "העמוד הראשון של ממוצע לתחנה או ממוצע להמתנה? עם סימן המים של KitaAlef",
+      "violations": [],
+      "manual": [
+        "color-contrast",
+        "label-content-name-mismatch"
+      ]
+    }
+  ],
+  "installed": {
+    "release": "da6947884943afaf42ba7fdfc448d5ff66314d51",
+    "manifestId": "https://kitaalef.com/",
+    "registration": {
+      "badgeCount": 0,
+      "fileHandlers": []
+    },
+    "pages": [
+      {
+        "name": "installed-pwa-navigation",
+        "url": "https://kitaalef.com/worksheets?band=%D7%97&subject=%D7%A2%D7%91%D7%A8%D7%99%D7%AA+%D7%95%D7%90%D7%95%D7%A8%D7%99%D7%99%D7%A0%D7%95%D7%AA",
+        "width": 420,
+        "standalone": true
+      },
+      {
+        "name": "installed-pwa-worksheet",
+        "url": "https://kitaalef.com/worksheets/synthesis-crossing",
+        "width": 420,
+        "standalone": true
+      },
+      {
+        "name": "installed-pwa-registration",
+        "url": "https://kitaalef.com/worksheets/synthesis-crossing",
+        "width": 420,
+        "standalone": true
+      }
+    ]
+  },
+  "access": {
+    "anonymousAction": 401,
+    "anonymousPDF": 401,
+    "peerPDF": 403,
+    "ownerPDF": 200,
+    "cache": "no-store"
+  },
+  "pdfs": [
+    {
+      "slug": "synthesis-crossing",
+      "tasks": 4,
+      "pages": 2,
+      "qr": [
+        {
+          "page": 1,
+          "url": "https://kitaalef.com/worksheets/synthesis-crossing"
+        },
+        {
+          "page": 2,
+          "url": "https://kitaalef.com/worksheets/synthesis-crossing"
+        }
+      ],
+      "signedContentHash": "c8f75dae4930b0a7970de8692bc4a8d08127852e0a13348f026de11ed14ca5cc",
+      "previewHash": "d8c8bf3cec14a08d262f088421cd756db4a6e42ea57b1172efec6e217d3783cb",
+      "bodyPixelDifference": 1.144,
+      "watermarks": 2,
+      "logos": 2,
+      "curriculumLinks": 2,
+      "unclipped": true,
+      "previewQR": "https://kitaalef.com/worksheets/synthesis-crossing"
+    },
+    {
+      "slug": "synthesis-archive",
+      "tasks": 4,
+      "pages": 2,
+      "qr": [
+        {
+          "page": 1,
+          "url": "https://kitaalef.com/worksheets/synthesis-archive"
+        },
+        {
+          "page": 2,
+          "url": "https://kitaalef.com/worksheets/synthesis-archive"
+        }
+      ],
+      "signedContentHash": "59c6ba1c7fc33597905c8b06f22a9e4cbb3e4de418a5cccbb146c1b5fea2f58e",
+      "previewHash": "fa5bbe829f41db73a993f72e57f8327c701089296c0708fe15294db7e5c6fa10",
+      "bodyPixelDifference": 1.063,
+      "watermarks": 2,
+      "logos": 2,
+      "curriculumLinks": 2,
+      "unclipped": true,
+      "previewQR": "https://kitaalef.com/worksheets/synthesis-archive"
+    },
+    {
+      "slug": "synthesis-canteen",
+      "tasks": 4,
+      "pages": 2,
+      "qr": [
+        {
+          "page": 1,
+          "url": "https://kitaalef.com/worksheets/synthesis-canteen"
+        },
+        {
+          "page": 2,
+          "url": "https://kitaalef.com/worksheets/synthesis-canteen"
+        }
+      ],
+      "signedContentHash": "3885775418ea4bf063f6bf3763411ab0fbf1f9541c6861ba992fde3fb7025baa",
+      "previewHash": "a37855d0d844a3518820962a7c7755e40fd6a4682425fbe8a5f9615062657533",
+      "bodyPixelDifference": 1.102,
+      "watermarks": 2,
+      "logos": 2,
+      "curriculumLinks": 2,
+      "unclipped": true,
+      "previewQR": "https://kitaalef.com/worksheets/synthesis-canteen"
+    },
+    {
+      "slug": "synthesis-rehearsal",
+      "tasks": 4,
+      "pages": 2,
+      "qr": [
+        {
+          "page": 1,
+          "url": "https://kitaalef.com/worksheets/synthesis-rehearsal"
+        },
+        {
+          "page": 2,
+          "url": "https://kitaalef.com/worksheets/synthesis-rehearsal"
+        }
+      ],
+      "signedContentHash": "cfefdf117e79c8b341c00565787238ace39de02c92cb53925e433c7a412dd9c3",
+      "previewHash": "80be7dc0fd57b0878040d7e74cebe359bf9eb2b096506a1267ba42250df46d0a",
+      "bodyPixelDifference": 1.162,
+      "watermarks": 2,
+      "logos": 2,
+      "curriculumLinks": 2,
+      "unclipped": true,
+      "previewQR": "https://kitaalef.com/worksheets/synthesis-rehearsal"
+    },
+    {
+      "slug": "synthesis-shore",
+      "tasks": 4,
+      "pages": 2,
+      "qr": [
+        {
+          "page": 1,
+          "url": "https://kitaalef.com/worksheets/synthesis-shore"
+        },
+        {
+          "page": 2,
+          "url": "https://kitaalef.com/worksheets/synthesis-shore"
+        }
+      ],
+      "signedContentHash": "6e48a8be69056560f23a3e9aa622c2255bfcf63d30d7cb290a726b41af4ad6a9",
+      "previewHash": "07aaad32418ef383d038802f4b62beefa9ec0401d4906a443b33e3f2dc4834d0",
+      "bodyPixelDifference": 1.189,
+      "watermarks": 2,
+      "logos": 2,
+      "curriculumLinks": 2,
+      "unclipped": true,
+      "previewQR": "https://kitaalef.com/worksheets/synthesis-shore"
+    },
+    {
+      "slug": "synthesis-captions",
+      "tasks": 4,
+      "pages": 2,
+      "qr": [
+        {
+          "page": 1,
+          "url": "https://kitaalef.com/worksheets/synthesis-captions"
+        },
+        {
+          "page": 2,
+          "url": "https://kitaalef.com/worksheets/synthesis-captions"
+        }
+      ],
+      "signedContentHash": "97d8d17630bdc306ded444784af1ddc86ab197027a0e1d65701fbb2f7369aa99",
+      "previewHash": "b2ba3d18f24f42f5b4d6ddc16b522e304d5792ac17543944feb5d753ce694a9c",
+      "bodyPixelDifference": 1.136,
+      "watermarks": 2,
+      "logos": 2,
+      "curriculumLinks": 2,
+      "unclipped": true,
+      "previewQR": "https://kitaalef.com/worksheets/synthesis-captions"
+    },
+    {
+      "slug": "synthesis-seeds",
+      "tasks": 4,
+      "pages": 2,
+      "qr": [
+        {
+          "page": 1,
+          "url": "https://kitaalef.com/worksheets/synthesis-seeds"
+        },
+        {
+          "page": 2,
+          "url": "https://kitaalef.com/worksheets/synthesis-seeds"
+        }
+      ],
+      "signedContentHash": "aae0426c0b8c4902e6bac8c27c21399cdb2933129579bfa7c4bd8da69ab31b1e",
+      "previewHash": "ab7c831225c47508b8d4ee25fdd4737a3becd24541cb41a99ed842fd8dbac70d",
+      "bodyPixelDifference": 1.205,
+      "watermarks": 2,
+      "logos": 2,
+      "curriculumLinks": 2,
+      "unclipped": true,
+      "previewQR": "https://kitaalef.com/worksheets/synthesis-seeds"
+    },
+    {
+      "slug": "synthesis-translation",
+      "tasks": 4,
+      "pages": 2,
+      "qr": [
+        {
+          "page": 1,
+          "url": "https://kitaalef.com/worksheets/synthesis-translation"
+        },
+        {
+          "page": 2,
+          "url": "https://kitaalef.com/worksheets/synthesis-translation"
+        }
+      ],
+      "signedContentHash": "cbac22328792b31897612458478a1ab266a29b6933c8c62353851ba41f0cb74a",
+      "previewHash": "2df187ea9813626d6a9250c1e73c06ad57b29b805ad6f82919a44337baa571a3",
+      "bodyPixelDifference": 1.16,
+      "watermarks": 2,
+      "logos": 2,
+      "curriculumLinks": 2,
+      "unclipped": true,
+      "previewQR": "https://kitaalef.com/worksheets/synthesis-translation"
+    },
+    {
+      "slug": "synthesis-water",
+      "tasks": 4,
+      "pages": 2,
+      "qr": [
+        {
+          "page": 1,
+          "url": "https://kitaalef.com/worksheets/synthesis-water"
+        },
+        {
+          "page": 2,
+          "url": "https://kitaalef.com/worksheets/synthesis-water"
+        }
+      ],
+      "signedContentHash": "7b30f47e65c8b79fa91236ed063f81b3b6af2603fc11d7a1abe382fafee35b62",
+      "previewHash": "ef06a4b5395471ed5cb73164289303eb53f6d65efbe07ce8b40ba83582ee7475",
+      "bodyPixelDifference": 1.218,
+      "watermarks": 2,
+      "logos": 2,
+      "curriculumLinks": 2,
+      "unclipped": true,
+      "previewQR": "https://kitaalef.com/worksheets/synthesis-water"
+    },
+    {
+      "slug": "synthesis-bus",
+      "tasks": 4,
+      "pages": 2,
+      "qr": [
+        {
+          "page": 1,
+          "url": "https://kitaalef.com/worksheets/synthesis-bus"
+        },
+        {
+          "page": 2,
+          "url": "https://kitaalef.com/worksheets/synthesis-bus"
+        }
+      ],
+      "signedContentHash": "cd427a1df71c32d5ef13349de2c35de0813626348540d5948fad1398c943e4f0",
+      "previewHash": "8bc11fc9deb177a1e9d9ae7f08ffb4d91eeb2b0924df2a8adeca7ca866218d7c",
+      "bodyPixelDifference": 1.131,
+      "watermarks": 2,
+      "logos": 2,
+      "curriculumLinks": 2,
+      "unclipped": true,
+      "previewQR": "https://kitaalef.com/worksheets/synthesis-bus"
+    }
+  ],
+  "openPaths": [
+    "/ar/news",
+    "/ar/news/bampfa-film-archive-class",
+    "/ar/news/berkeley-clocks-in-orbit",
+    "/ar/news/berkeley-ukraine-library-search",
+    "/ar/news/boise-baja-team-clock",
+    "/ar/news/braude-ai-exponential-growth-class",
+    "/ar/news/braude-patent-application-headline",
+    "/ar/news/cordoba-ai-historical-spelling",
+    "/ar/news/ecu-score-scholarships",
+    "/ar/news/rise-research-school-day",
+    "/ar/news/uwf-fisheries-robot-hand",
+    "/ar/stock-market-for-kids",
+    "/ar/stock-market-for-kids/charts",
+    "/en/news",
+    "/en/news/bampfa-film-archive-class",
+    "/en/news/berkeley-clocks-in-orbit",
+    "/en/news/berkeley-ukraine-library-search",
+    "/en/news/boise-baja-team-clock",
+    "/en/news/braude-ai-exponential-growth-class",
+    "/en/news/braude-patent-application-headline",
+    "/en/news/cordoba-ai-historical-spelling",
+    "/en/news/ecu-score-scholarships",
+    "/en/news/rise-research-school-day",
+    "/en/news/uwf-fisheries-robot-hand",
+    "/en/stock-market-for-kids",
+    "/en/stock-market-for-kids/charts",
+    "/games/ten-bus",
+    "/learn/calendar-month-lengths",
+    "/learn/change-from-fifty-count-up",
+    "/learn/change-from-twenty-shekels",
+    "/learn/circle-area-radius",
+    "/learn/competitive-market-welfare",
+    "/learn/cooling-intervals",
+    "/learn/coordinate-reflection",
+    "/learn/count-on-from-bigger-addend",
+    "/learn/cube-edge-doubling",
+    "/learn/cylinder-label-lateral-area",
+    "/learn/days-between-dates",
+    "/learn/degrees-minutes-seconds-map",
+    "/learn/distance-two-points-pythagoras",
+    "/learn/division-question-units",
+    "/learn/double-one-halve-other",
+    "/learn/ean-thirteen-check-digit",
+    "/learn/elapsed-minutes-within-hour",
+    "/learn/equal-groups-times-story",
+    "/learn/equals-sign-both-sides",
+    "/learn/even-odd-pairs",
+    "/learn/first-number-notebook",
+    "/learn/fraction-units-and-wholes",
+    "/learn/gamblers-fallacy-coin-streak",
+    "/learn/grade-one-shapes-on-the-paper-table",
+    "/learn/grade-two-rectangle-rows-and-shares",
+    "/learn/greater-less-signs-crocodile",
+    "/learn/groups-and-products",
+    "/learn/halve-tens-and-ones-separately",
+    "/learn/hundreds-regroup-as-tens",
+    "/learn/inverse-proportion-pumps-hours",
+    "/learn/israeli-coins-make-amount",
+    "/learn/linear-equation-with-brackets",
+    "/learn/make-ten-bridge-addition",
+    "/learn/mean-from-data-tables",
+    "/learn/merging-sources-grade-eight",
+    "/learn/minutes-to-next-hour",
+    "/learn/near-doubles-add-one",
+    "/learn/negative-base-square-order",
+    "/learn/number-line-hops-to-twenty",
+    "/learn/odd-plus-odd-makes-even",
+    "/learn/order-of-discounts",
+    "/learn/parallel-line-similar-triangles",
+    "/learn/percent-up-then-down",
+    "/learn/polygon-interior-angle-sum",
+    "/learn/pythagoras-diagonal-shortcut",
+    "/learn/pythagoras-ladder-wall",
+    "/learn/pythagorean-converse-right-angle",
+    "/learn/ratio-and-reference-whole",
+    "/learn/reading-claims-evidence",
+    "/learn/reading-school-timetables",
+    "/learn/rel-freq-estimate",
+    "/learn/rhythm-phase",
+    "/learn/ring-area-annulus",
+    "/learn/same-numerator-compare",
+    "/learn/scientific-notation-multiply",
+    "/learn/scientific-notation-powers-ten",
+    "/learn/similar-triangles-shadow-height",
+    "/learn/skip-count-by-fives-ones-digit",
+    "/learn/subtract-down-through-ten",
+    "/learn/take-away-subtraction-story",
+    "/learn/two-coins-sample-space",
+    "/learn/two-dice-difference-table",
+    "/learn/two-dice-sum-table",
+    "/learn/two-digit-strategies",
+    "/learn/weekday-clues",
+    "/magazine/family-daycare-handover",
+    "/magazine/first-garden-photo-route",
+    "/magazine/first-grade-reading-pause",
+    "/magazine/grade-three-soil-observation",
+    "/magazine/kindergarten-pack-by-clue",
+    "/magazine/preschool-sound-delivery",
+    "/magazine/private-garden-compare-days",
+    "/magazine/second-grade-change-at-kiosk",
+    "/news",
+    "/news/bampfa-film-archive-class",
+    "/news/berkeley-clocks-in-orbit",
+    "/news/berkeley-ukraine-library-search",
+    "/news/boise-baja-team-clock",
+    "/news/braude-ai-exponential-growth-class",
+    "/news/braude-patent-application-headline",
+    "/news/cordoba-ai-historical-spelling",
+    "/news/ecu-score-scholarships",
+    "/news/editorial",
+    "/news/rise-research-school-day",
+    "/news/uwf-fisheries-robot-hand",
+    "/parents/gan-hova",
+    "/parents/gan-prati",
+    "/parents/gan-trom-hova",
+    "/parents/gan-trom-trom-hova",
+    "/parents/kita-alef",
+    "/parents/kita-bet",
+    "/parents/kita-gimel",
+    "/parents/mishpahton",
+    "/ru/news",
+    "/ru/news/bampfa-film-archive-class",
+    "/ru/news/berkeley-clocks-in-orbit",
+    "/ru/news/berkeley-ukraine-library-search",
+    "/ru/news/boise-baja-team-clock",
+    "/ru/news/braude-ai-exponential-growth-class",
+    "/ru/news/braude-patent-application-headline",
+    "/ru/news/cordoba-ai-historical-spelling",
+    "/ru/news/ecu-score-scholarships",
+    "/ru/news/rise-research-school-day",
+    "/ru/news/uwf-fisheries-robot-hand",
+    "/ru/stock-market-for-kids",
+    "/ru/stock-market-for-kids/charts",
+    "/stock-market-for-kids",
+    "/stock-market-for-kids/charts",
+    "/worksheets/aquarium-fill-line",
+    "/worksheets/calendar-art",
+    "/worksheets/calendar-bridges",
+    "/worksheets/calendar-bus",
+    "/worksheets/calendar-camp",
+    "/worksheets/calendar-clubs",
+    "/worksheets/calendar-garden",
+    "/worksheets/calendar-library",
+    "/worksheets/calendar-parcels",
+    "/worksheets/calendar-post",
+    "/worksheets/calendar-theatre",
+    "/worksheets/evidence-birds",
+    "/worksheets/evidence-bridge",
+    "/worksheets/evidence-garden",
+    "/worksheets/evidence-library",
+    "/worksheets/evidence-museum",
+    "/worksheets/evidence-podcast",
+    "/worksheets/evidence-repair",
+    "/worksheets/evidence-route",
+    "/worksheets/evidence-stage",
+    "/worksheets/evidence-survey",
+    "/worksheets/evidence-uniform",
+    "/worksheets/fairness-of-two-wheels",
+    "/worksheets/garden-drip-test",
+    "/worksheets/garden-seed-trays",
+    "/worksheets/grid-bike-meeting",
+    "/worksheets/grid-festival-shift",
+    "/worksheets/grid-harbour-beacons",
+    "/worksheets/grid-lake-fold",
+    "/worksheets/grid-market-detour",
+    "/worksheets/grid-orchard-fence",
+    "/worksheets/grid-park-inset",
+    "/worksheets/grid-picnic-plots",
+    "/worksheets/grid-river-crossing",
+    "/worksheets/grid-trail-scale",
+    "/worksheets/kiln-clay-cutting",
+    "/worksheets/layered-cube-exhibit",
+    "/worksheets/library-display-draw",
+    "/worksheets/market-ceiling",
+    "/worksheets/market-floor",
+    "/worksheets/market-imports",
+    "/worksheets/market-monopoly",
+    "/worksheets/market-noise",
+    "/worksheets/market-printing",
+    "/worksheets/market-studios",
+    "/worksheets/market-subsidy",
+    "/worksheets/market-tax",
+    "/worksheets/market-training",
+    "/worksheets/mean-archive-boxes",
+    "/worksheets/mean-choir-groups",
+    "/worksheets/mean-courtyard",
+    "/worksheets/mean-missing-walk",
+    "/worksheets/mean-parcel-edit",
+    "/worksheets/mean-reading-club",
+    "/worksheets/mean-relay-jumps",
+    "/worksheets/mean-scale-check",
+    "/worksheets/mean-seed-trays",
+    "/worksheets/mean-weather-log",
+    "/worksheets/missing-box-height",
+    "/worksheets/months-bakery",
+    "/worksheets/months-journal",
+    "/worksheets/months-mosaic",
+    "/worksheets/months-observatory",
+    "/worksheets/months-orchard",
+    "/worksheets/months-repairs",
+    "/worksheets/months-shifts",
+    "/worksheets/months-stamps",
+    "/worksheets/months-tickets",
+    "/worksheets/months-trail",
+    "/worksheets/months-weekends",
+    "/worksheets/museum-audio-choices",
+    "/worksheets/orchard-crate-packing",
+    "/worksheets/packing-same-volume",
+    "/worksheets/paired-spinner-sums",
+    "/worksheets/picnic-drink-station",
+    "/worksheets/rain-barrel-transfer",
+    "/worksheets/relay-order-lottery",
+    "/worksheets/rover-distance-draw",
+    "/worksheets/stairs-of-unit-blocks",
+    "/worksheets/studio-light-pairs",
+    "/worksheets/synthesis-archive",
+    "/worksheets/synthesis-bus",
+    "/worksheets/synthesis-canteen",
+    "/worksheets/synthesis-captions",
+    "/worksheets/synthesis-crossing",
+    "/worksheets/synthesis-rehearsal",
+    "/worksheets/synthesis-seeds",
+    "/worksheets/synthesis-shore",
+    "/worksheets/synthesis-translation",
+    "/worksheets/synthesis-water",
+    "/worksheets/tile-bag-protocol",
+    "/worksheets/time-clock-repair",
+    "/worksheets/time-ferry-connection",
+    "/worksheets/time-library-desk",
+    "/worksheets/time-mobile-library",
+    "/worksheets/time-museum-buses",
+    "/worksheets/time-oven-batches",
+    "/worksheets/time-relay-clock",
+    "/worksheets/time-studio-overlap",
+    "/worksheets/time-theatre-reset",
+    "/worksheets/time-water-turns",
+    "/worksheets/weather-station-simulation",
+    "/worksheets/weekday-bread",
+    "/worksheets/weekday-bus",
+    "/worksheets/weekday-keys",
+    "/worksheets/weekday-kite",
+    "/worksheets/weekday-pond",
+    "/worksheets/weekday-puppet",
+    "/worksheets/weekday-rhythm",
+    "/worksheets/weekday-seeds",
+    "/worksheets/weekday-shadows",
+    "/worksheets/weekday-soup"
+  ],
+  "search": {
+    "render": "dep-dcg8mpon74is7390i920",
+    "dateUTC": "2026-12-15",
+    "switch": "The cloud connection dropped during the build. After reconnection the live commit matched. The browser checks were repeated successfully after refreshing the workspace TLS pin from a system-verified connection. No service or application settings were changed.",
+    "google": {
+      "sitemapSubmissionUTC": "2026-12-14T06:30:04Z",
+      "submittedSitemaps": 1,
+      "observedInspectionBatches": [
+        {
+          "atUTC": "00:25:37",
+          "inspected": 149,
+          "indexed": 2644,
+          "known": 11238
+        },
+        {
+          "atUTC": "00:38:56",
+          "inspected": 150,
+          "indexed": 2714,
+          "known": 11238
+        }
+      ],
+      "beforeRelease": true
+    },
+    "indexNow": {
+      "priorRun": "00:16:46",
+      "priorKnown": 11238,
+      "priorSubmitted": 12
+    },
+    "note": "The last confirmed Search Console sitemap resubmission was one sitemap on 14 December at 06:30:04 UTC. The 15 December run had not yet reached that time. On 15 December the existing URL Inspection runner logged 149 checks at 00:25:37 UTC and 150 at 00:38:56. The second snapshot counted 2,714 indexed among 11,238 then known. IndexNow reported 12 URLs submitted at 00:16:46 with 11,238 known. These observations predate the release. As of 00:52 UTC no post-release batch receipt or individual indexing evidence was available for the new URLs. Keep them pending under the existing caps."
+  }
+}

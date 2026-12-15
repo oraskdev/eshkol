@@ -1,7 +1,7 @@
 {
   "specification": "Master Completion, Growth Intelligence & Autonomous Operations, sections 1–26",
-  "verifiedAt": "2026-12-14T23:52:45.931722+00:00",
-  "verifiedRelease": "d83ee006baf9bf447b2935e500d911d9d6e4e2e9",
+  "verifiedAt": "2026-12-15T00:52:56.084950+00:00",
+  "verifiedRelease": "da6947884943afaf42ba7fdfc448d5ff66314d51",
   "worksheetsAutomation": "Automation_e58f29f628588191a7618304ed85e1d5",
   "growthAutomation": "Automation_129a876ce01081918ed3114a92204970",
   "terms": "Coverage pairs without age-matched primary evidence are tracked separately. Public URLs, distinct worked prompts, explanation sections, computer capabilities and provider index membership are different measurements.",
@@ -528,25 +528,25 @@
     },
     "lessons": {
       "target": 2000,
-      "verifiedProductionCount": 2037,
+      "verifiedProductionCount": 2038,
       "remaining": 0,
-      "qualityVerification": "Reading lesson linked to all eleven worksheets.",
+      "qualityVerification": "Reading lesson linked to all ten worksheets.",
       "dependencies": "Verified educational resources",
       "status": "met",
-      "productionEvidence": "content/completion/grade-seven-evidence-live.json",
+      "productionEvidence": "content/completion/grade-eight-synthesis-live.json",
       "nextAction": "Verify current production and complete remaining educational scope",
-      "lastCheckedAt": "2026-12-14T23:52:45.931722+00:00"
+      "lastCheckedAt": "2026-12-15T00:52:56.084950+00:00"
     },
     "worksheets": {
       "target": 5000,
-      "verifiedProductionCount": 5726,
+      "verifiedProductionCount": 5736,
       "remaining": 0,
-      "qualityVerification": "Eleven new Grade 7 Hebrew reading cases. All four stages, protected PDFs, first-page previews, QR destinations and exact Grade 7 filters checked.",
+      "qualityVerification": "Ten new Grade 8 Hebrew reading cases. All four stages, protected PDFs, first-page previews, QR destinations and exact Grade 8 filters checked.",
       "dependencies": "Verified educational resources",
       "status": "met",
-      "productionEvidence": "content/completion/grade-seven-evidence-live.json",
+      "productionEvidence": "content/completion/grade-eight-synthesis-live.json",
       "nextAction": "Verify current production and complete remaining educational scope",
-      "lastCheckedAt": "2026-12-14T23:52:45.931722+00:00"
+      "lastCheckedAt": "2026-12-15T00:52:56.084950+00:00"
     },
     "toolsAndGames": {
       "target": 300,
@@ -605,14 +605,14 @@
     },
     "publicPagesExcludingNews": {
       "target": 9600,
-      "verifiedProductionCount": 10630,
+      "verifiedProductionCount": 10641,
       "remaining": 0,
-      "qualityVerification": "Current production acceptance count. The eleven printables and one lesson passed live discovery.",
+      "qualityVerification": "Current production acceptance count. The ten printables and one lesson passed live discovery.",
       "dependencies": "Verified educational resources",
       "status": "met",
-      "productionEvidence": "content/completion/grade-seven-evidence-live.json",
+      "productionEvidence": "content/completion/grade-eight-synthesis-live.json",
       "nextAction": "Verify current production and complete remaining educational scope",
-      "lastCheckedAt": "2026-12-14T23:52:45.931722+00:00"
+      "lastCheckedAt": "2026-12-15T00:52:56.084950+00:00"
     },
     "reviewedIntents": {
       "target": 824,
@@ -670,7 +670,7 @@
       "lastCheckedAt": "2026-12-13T11:43:04.744Z"
     }
   },
-  "deployment": "dep-dcg7polbedkc73f4fh90",
+  "deployment": "dep-dcg8mpon74is7390i920",
   "automationReceipts": [
     {
       "id": "Automation_e58f29f628588191a7618304ed85e1d5",
@@ -2985,5 +2985,14 @@
     "snapshot": "content/completion/worksheet-eligible-status.json",
     "remainingCells": 1264,
     "pendingInspectionFile": "content/completion/grade-seven-evidence-live.json#openPaths"
+  },
+  "gradeEightSynthesisVerification": {
+    "verifiedAt": "2026-12-15T00:52:56.084950+00:00",
+    "release": "da6947884943afaf42ba7fdfc448d5ff66314d51",
+    "report": "docs/KitaAlef-GRADE-EIGHT-SYNTHESIS-2026-12-15.md",
+    "evidence": "content/completion/grade-eight-synthesis-live.json",
+    "snapshot": "content/completion/worksheet-eligible-status.json",
+    "remainingCells": 1260,
+    "pendingInspectionFile": "content/completion/grade-eight-synthesis-live.json#openPaths"
   }
 }
