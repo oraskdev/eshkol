@@ -117,6 +117,8 @@ it("exposes the editorial modification date for revised measurement material acr
     ["languages", "/en/stock-market-for-kids", "2026-12-14"],
     ["parents", "/parents/gan-prati", "2026-12-14"],
     ["worksheets", "/worksheets/layered-cube-exhibit", "2026-12-14"],
+    ["learning", "/learn/merging-sources-grade-eight", "2026-12-15"],
+    ["worksheets", "/worksheets/synthesis-crossing", "2026-12-15"],
     ["learning", "/learn/reading-claims-evidence", "2026-12-14"],
     ["worksheets", "/worksheets/evidence-library", "2026-12-14"],
     ["learning", "/learn/competitive-market-welfare", "2026-12-14"],

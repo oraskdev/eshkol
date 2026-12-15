@@ -18561,5 +18561,27 @@
     "url": "https://rama.gov.il/tools/mipuy-heb-7",
     "checkedAt": "2026-12-14",
     "sourceSha256": "f8d0d1091abfdb7f5f5449eda3a4a3309ff866cd2d79ecbf3ead44e30778032a"
+  },
+  {
+    "lesson": "merging-sources-grade-eight",
+    "sheets": [
+      "synthesis-crossing",
+      "synthesis-archive",
+      "synthesis-canteen",
+      "synthesis-rehearsal",
+      "synthesis-shore",
+      "synthesis-captions",
+      "synthesis-seeds",
+      "synthesis-translation",
+      "synthesis-water",
+      "synthesis-bus"
+    ],
+    "issuer": "ראמ״ה, משרד החינוך",
+    "title": "מבדק הבנת הנקרא בשפת־אם עברית לכיתות ח׳",
+    "scope": "מבדק לכיתה ח׳ העוסק בממדי הבנת הנקרא ובידע לשוני. קטעי העיון, הדמויות, הלוחות והתשובות נכתבו לתרגול ואינם פריטים שהועתקו מהמבדק.",
+    "printLabel": "RAMA · Hebrew reading · Grade 8",
+    "url": "https://rama.gov.il/tools/tnufa-heb-reading-8",
+    "checkedAt": "2026-12-15",
+    "sourceSha256": "eb24dd9a64ae76c416f610a9c3479a213a6748c314b37e9d115290180b45bb7a"
   }
 ]
