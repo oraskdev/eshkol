@@ -88,6 +88,9 @@ export function isMiddlePractice(slug: string): slug is keyof typeof middle {
 }
 
 const primaryTopics = {
+  "half-quarter-equal-pieces": "חצי ורבע בחלקים שווים",
+  "unit-fractions-bigger-denominator": "השוואת שברי יחידה",
+  "fair-share": "חלוקה שווה ושארית",
   "equal-groups-times-story": "כפל בקבוצות שוות",
   "division-question-units": "חילוק ויחידת התשובה",
   "change-from-twenty-shekels": "עודף מעשרים שקלים",

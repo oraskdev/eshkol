@@ -7,6 +7,9 @@ import { workedTaskDigest } from "../src/lib/editorial/verified-worksheet-tasks"
 import reviews from "../content/completion/primary-practice-answers.json";
 
 const checks = {
+  "half-quarter-equal-pieces": ["א׳–ב׳", [6/2,4*2/4,4*2,12-12/4,8/2-2,4/2,4-3,(6-4)/2,4*3,2**2-1,8/2-8/4,[2,3,3,4].filter(n=>n===12/4).length]],
+  "unit-fractions-bigger-denominator": ["א׳–ג׳", [Math.max(6/2,6/3),Math.min(8/4,8/8),12/3-12/4,6/3,8/4,10/2-10/5,12/6+1,16/4-16/8,9/(9/9),12/3,20/4-20/5,2*10/5]],
+  "fair-share": ["א׳–ג׳", [8/4,10%3,Math.floor(9/2),5*3+2,4-13%4,16%3,20/4-20/5,Math.floor(5/3),(18-2)/4,3-7%3,19%5,4*5+4-1]],
   "equal-groups-times-story": ["ב׳–ג׳", [4+4+4,6*2,5+5,4*4,3*5-1,2*3+5,4*3,6*(1+2),(5-2)*5,3*4-4*3,5*(10-1),3*3+2*2]],
   "division-question-units": ["ג׳–ד׳", [18/3,18/3,20/5,20/5,24/4,24/4,27/3*2,32/8,32/8,(40-4)/6,48/8-2,30/5-5]],
   "change-from-twenty-shekels": ["ב׳–ג׳", [20-8,20-5-3,20-5-2,20-17-2,20-(15-4),(20-2*6)/2,25-9,(20-11)-(20-18),(20-5)/3,2,20-20,20-10+4]],
@@ -42,7 +45,7 @@ for (const slug of Object.keys(checks) as (keyof typeof checks)[]) {
   it("checks grade, independently calculated quantities and full solution receipts for " + slug, () => {
     const [band, results] = checks[slug];
     expect(lessons.filter(l => l.slug === slug).map(l => l.band)).toEqual([band]);
-    expect(measurementRevisions["/learn/"+slug]).toBe(["equal-groups-times-story", "division-question-units", "change-from-twenty-shekels", "change-from-fifty-count-up", "elapsed-minutes-within-hour", "minutes-to-next-hour", "even-odd-pairs", "odd-plus-odd-makes-even", "near-doubles-add-one", "equals-sign-both-sides", "number-line-hops-to-twenty", "skip-count-by-fives-ones-digit", "make-ten-bridge-addition", "subtract-down-through-ten", "count-on-from-bigger-addend", "greater-less-signs-crocodile", "take-away-subtraction-story", "israeli-coins-make-amount"].includes(slug) ? "2026-12-14" : "2026-12-13");
+    expect(measurementRevisions["/learn/"+slug]).toBe(["half-quarter-equal-pieces", "unit-fractions-bigger-denominator", "fair-share"].includes(slug) ? "2026-12-15" : ["equal-groups-times-story", "division-question-units", "change-from-twenty-shekels", "change-from-fifty-count-up", "elapsed-minutes-within-hour", "minutes-to-next-hour", "even-odd-pairs", "odd-plus-odd-makes-even", "near-doubles-add-one", "equals-sign-both-sides", "number-line-hops-to-twenty", "skip-count-by-fives-ones-digit", "make-ten-bridge-addition", "subtract-down-through-ten", "count-on-from-bigger-addend", "greater-less-signs-crocodile", "take-away-subtraction-story", "israeli-coins-make-amount"].includes(slug) ? "2026-12-14" : "2026-12-13");
     expect(practiceHeadings(slug, false).questions).not.toContain("במדידה");
     const tasks = measurementPractice(slug);
     expect(tasks).toEqual(primary[slug]);
@@ -51,10 +54,10 @@ for (const slug of Object.keys(checks) as (keyof typeof checks)[]) {
   });
 }
 
-it("keeps all 348 primary prompts, hints and solution explanations distinct", () => {
+it("keeps all 384 primary prompts, hints and solution explanations distinct", () => {
   const tasks = Object.values(primary).flat();
   for (const key of ["prompt", "hint", "why"] as const) {
-    expect(new Set(tasks.map(t => t[key].normalize("NFC"))).size).toBe(348);
+    expect(new Set(tasks.map(t => t[key].normalize("NFC"))).size).toBe(384);
     expect(tasks.every(t => t[key].length >= 20)).toBe(true);
   }
 });
