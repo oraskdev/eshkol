@@ -18627,5 +18627,27 @@
     "url": "https://www.gov.uk/government/publications/national-curriculum-in-england-geography-programmes-of-study/national-curriculum-in-england-geography-programmes-of-study",
     "checkedAt": "2026-12-15",
     "sourceSha256": "3f25e9694f1c4f755db50ce053b1220a1926aee363fd7a00cfc0c7bbadbd37c7"
+  },
+  {
+    "lesson": "grid-references-grade-five",
+    "sheets": [
+      "atlas-station",
+      "atlas-beacons",
+      "atlas-canal",
+      "atlas-rain",
+      "atlas-refuge",
+      "atlas-parade",
+      "atlas-archive",
+      "atlas-bus",
+      "atlas-springs",
+      "atlas-tiles"
+    ],
+    "issuer": "משרד החינוך האנגלי",
+    "title": "תוכנית הלימודים בגאוגרפיה לבתי ספר יסודיים באנגליה",
+    "scope": "שלב שני בחינוך היסודי. כיווני מצפן, הפניות לרשת, סמלים ומקרא. בדפי התרגול לכיתה ה׳ השתמשנו ברשת בדויה ובכתובות מקוצרות של טור ושורה כהכנה לקריאת מפות מפורטות.",
+    "printLabel": "DfE · Geography · KS2",
+    "url": "https://www.gov.uk/government/publications/national-curriculum-in-england-geography-programmes-of-study/national-curriculum-in-england-geography-programmes-of-study",
+    "checkedAt": "2026-12-15",
+    "sourceSha256": "3b39a50155b344634f1cf539c41f3c914d699a937d25587f88bc29248e58d711"
   }
 ]

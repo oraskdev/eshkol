@@ -121,6 +121,8 @@ it("exposes the editorial modification date for revised measurement material acr
     ["worksheets", "/worksheets/synthesis-crossing", "2026-12-15"],
     ["learning", "/learn/critical-headlines-grade-nine", "2026-12-15"],
     ["learning", "/learn/map-routes-grade-four", "2026-12-15"],
+    ["learning", "/learn/grid-references-grade-five", "2026-12-15"],
+    ["worksheets", "/worksheets/atlas-station", "2026-12-15"],
     ["worksheets", "/worksheets/compass-orchard", "2026-12-15"],
     ["worksheets", "/worksheets/headline-ballot", "2026-12-15"],
     ["learning", "/learn/reading-claims-evidence", "2026-12-14"],
