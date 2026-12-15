@@ -1,5 +1,6 @@
 import { ScaleLab } from "@/components/learning/ScaleLab";
 import { scaleShape } from "@/lib/learning/scale-model";
+import { CompareRectangles } from "./CompareRectangles";
 import { ExchangeLab } from "./ExchangeLab";
 import { ShareLab } from "./ShareLab";
 import { GroupLab } from "./GroupLab";
@@ -91,6 +92,9 @@ export default async function ResourcePage({ params }: Props) {
   const exchange = r.slug === "three-digit-place-value-zero" ? "place"
     : r.slug === "column-addition-carry-ten" ? "add"
     : r.slug === "subtraction-borrow-across-zero" ? "subtract" : null;
+  const rectangle = r.slug === "grade-three-mosaic-area" ? "area"
+    : r.slug === "grade-three-ribbon-perimeter" ? "border"
+    : r.slug === "grade-three-missing-side" ? "side" : null;
   const curriculumYear = exchange ? 3 : sharing ? ({ parts: 1, compare: 3, share: 2 })[sharing]
     : grouped ? (r.slug === "equal-groups-times-story" ? 2 : 3)
     : payment ? (payment === 20 ? 2 : 3)
@@ -250,6 +254,7 @@ export default async function ResourcePage({ params }: Props) {
           </section>
         )}
         {explanation && <section id="worked-explanation" className="resource-preview"><h2>{isolateMath(explanation.title)}</h2><p>{isolateMath(explanation.problem)}</p><ol>{explanation.steps.map(step=><li key={step}>{isolateMath(step)}</li>)}</ol><h3>{t("בדיקה עצמית")}</h3><p>{isolateMath(explanation.check)}</p></section>}
+        {rectangle && <CompareRectangles key={r.slug} mode={rectangle} />}
         {exchange && <ExchangeLab key={r.slug} mode={exchange} />}
         {sharing && <ShareLab key={r.slug} mode={sharing} />}
         {grouped && <GroupLab key={r.slug} divide={r.slug === "division-question-units"} />}
@@ -288,7 +293,12 @@ export default async function ResourcePage({ params }: Props) {
                 מקור להשוואת שברים · תקני המתמטיקה בארה״ב לכיתה ד׳ (PDF, עמוד 30)
               </a></p>
             )}
-            {"hint" in practice[0] && r.slug !== "same-numerator-compare" && curriculumYear > 0 && (
+            {rectangle && (
+              <p><a href="https://corestandards.org/wp-content/uploads/2023/09/Math_Standards1.pdf#page=25">
+                מדידת שטח והיקף · תקני המתמטיקה בארה״ב לכיתה ג׳ (עמוד 25)
+              </a></p>
+            )}
+            {"hint" in practice[0] && r.slug !== "same-numerator-compare" && !rectangle && curriculumYear > 0 && (
               <p><a href={`https://www.gov.uk/government/publications/national-curriculum-in-england-mathematics-programmes-of-study/national-curriculum-in-england-mathematics-programmes-of-study#year-${curriculumYear}-programme-of-study`}>
                 מקור להתאמת המיומנויות לגיל · תוכנית המתמטיקה באנגליה
               </a></p>

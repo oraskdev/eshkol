@@ -84,6 +84,9 @@ export default async function Page({ params }: Props) {
             {entry.grade === "1" && <Link href="/learn/half-quarter-equal-pieces#share-lab">איזה חלק צבוע? חצי ורבע</Link>}
             {entry.grade === "2" && <Link href="/learn/fair-share#share-lab">חלוקת אבנים ומה שנשאר</Link>}
             {entry.grade === "3" && <>
+              <Link href="/learn/grade-three-mosaic-area#compare-rectangles">שטח שונה באותו היקף</Link>
+              <Link href="/learn/grade-three-ribbon-perimeter#compare-rectangles">אותו שטח בסרט קצר יותר</Link>
+              <Link href="/learn/grade-three-missing-side#compare-rectangles">מגלים את הרוחב החסר</Link>
               <Link href="/learn/three-digit-place-value-zero#exchange-lab">לוח ערך המקום עד אלף</Link>
               <Link href="/learn/column-addition-carry-ten#exchange-lab">מחברים במאונך עם המרה</Link>
               <Link href="/learn/subtraction-borrow-across-zero#exchange-lab">פורטים מאה כשאין עשרות</Link>
