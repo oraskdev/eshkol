@@ -1,0 +1,29 @@
+.boards {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 220px), 1fr));
+  gap: 12px;
+  max-width: 620px;
+  margin: 1rem auto;
+}
+.panel {
+  padding: 10px;
+  border: 1px solid #b7d6d7;
+  border-radius: 14px;
+  background: white;
+}
+.frame {
+  display: grid;
+  place-items: center;
+  width: min(100%, 240px);
+  aspect-ratio: 2;
+  margin: 8px auto;
+}
+.tiles, .ribbon { display: grid; }
+.tiles i, .ribbon i {
+  aspect-ratio: 1;
+  background: #a2e5da;
+  border: 1px solid #146760;
+  box-sizing: border-box;
+}
+.panel + .panel i { background: #c1d9ff; border-color: #26558b; }
+.ribbon { outline: 4px solid #af390c; }

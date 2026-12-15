@@ -1,3 +1,4 @@
+import { verifyCompareRectangles } from "./compare-rectangles.mjs";
 import { verifyExchangeLab } from "./exchange-lab.mjs";
 import { verifyShareLab } from "./share-lab.mjs";
 import { verifyGroupLab } from "./group-lab.mjs";
@@ -186,6 +187,7 @@ try {
   await verifyGroupLab(browser, base);
   await verifyShareLab(browser, base);
   await verifyExchangeLab(browser, base);
+  await verifyCompareRectangles(browser, base);
   await verifyChangeLab(browser, base);
   await verifyMinuteLab(browser, base);
   await verifyPairLab(browser, base);
