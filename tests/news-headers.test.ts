@@ -14,6 +14,10 @@ it("overrides the locale default only for reviewed news and the published art ro
     });
     return response.headers.get("x-robots-tag");
   }
+  for(const prefix of ["", ...LOCALE_PREFIXES]) {
+    expect(await robots(prefix+"/news")).toMatch(/^index,/);
+    expect(await robots(prefix+"/news?q=ticket")).toBe("noindex, follow");
+  }
   for(const prefix of LOCALE_PREFIXES) {
     for(const key of Object.keys(editions)) {
       const route = prefix+"/news/"+key;

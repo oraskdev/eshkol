@@ -1,4 +1,5 @@
-import { newsCopy, newsFeed } from "@/lib/editorial/news-editions";
+import { matchNews } from "@/lib/editorial/news-search";
+import { newsFeed } from "@/lib/editorial/news-editions";
 import { localePath } from "@/lib/i18n/config";
 import { NewsLanguages } from "./NewsLanguages";
 import { FamilyLinks } from "@/components/learning/FamilyLinks";
@@ -37,13 +38,13 @@ export async function Archive({
       status: "PUBLISHED",
       publishedAt: { lte: new Date() },
       ...(category ? { category } : {}),
-      ...(q && !localized
+      ...(q && channel !== "news"
         ? { OR: [{ title: { contains: q } }, { intro: { contains: q } }] }
         : {}),
     },
     orderBy: [{ publishedAt: "desc" }, { title: "asc" }],
     select: {
-      ...(localized ? { sections:true } : {}),
+      ...(channel === "news" && (localized || q) ? { sections:true } : {}),
       title: true,
       intro: true,
       slug: true,
@@ -51,10 +52,9 @@ export async function Archive({
       publishedAt: true,
     },
   });
-  const rows = localized ? publications.flatMap(row=>{
-    const edition = newsCopy({...row, sections: "sections" in row ? row.sections : null},t.locale);
-    if (!edition || (q && !(edition.title+" "+edition.intro).toLocaleLowerCase(t.locale).includes(q.toLocaleLowerCase(t.locale)))) return [];
-    return [edition];
+  const rows = channel === "news" && (localized || q) ? publications.flatMap(row => {
+    const match = matchNews({ ...row, sections: "sections" in row ? row.sections : null }, t.locale, q);
+    return match ? [match] : [];
   }) : publications;
   const overview = channel === "magazine" && !category && !q;
   const versions = await imageVersions(rows.map((r) => r.slug));
