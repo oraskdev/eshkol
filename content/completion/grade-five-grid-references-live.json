@@ -1,0 +1,1448 @@
+{
+  "verifiedAt": "2026-12-15T07:46:41.878231+00:00",
+  "release": "d78267e7dbcd3aebecaf598bd149fd7c212c7196",
+  "priorRelease": "1823e96049aa26aff4730c26310283702f8d056c",
+  "parent": "53d926a9fe56cbb2e3c9165739aa15bc97af39f8",
+  "deployment": "dep-dcgen9on74is7397ut40",
+  "servedUTC": "Tue Dec 15 07:45:03 UTC 2026",
+  "pr": "https://github.com/oraskdev/eshkol/pull/564",
+  "ci": "https://github.com/oraskdev/eshkol/actions/runs/49486236191/job/152341533120",
+  "localTests": 1506,
+  "previousWorksheetsReconciled": 10,
+  "priorDeployCheck": {
+    "checked": "2026-12-15T07:08:45.440995+00:00",
+    "release": "1823e96049aa26aff4730c26310283702f8d056c",
+    "priorGradeFour": [
+      "compass-orchard",
+      "compass-pond",
+      "compass-gallery",
+      "compass-mail",
+      "compass-harbor",
+      "compass-courtyard",
+      "compass-ridge",
+      "compass-market",
+      "compass-kite",
+      "compass-garden"
+    ],
+    "priorUnresolved": 313,
+    "allPriorPrintables": 5756,
+    "worksheetMapSize": 5860,
+    "initialCounts": [
+      1,
+      0,
+      0,
+      1,
+      0
+    ]
+  },
+  "previousEligibleCoverage": {
+    "total": 2548,
+    "satisfied": 1296,
+    "remaining": 1252,
+    "empty": 324
+  },
+  "activeEligibleCoverage": {
+    "total": 2548,
+    "satisfied": 1300,
+    "remaining": 1248,
+    "empty": 321
+  },
+  "activeSnapshot": "content/completion/worksheet-eligible-status.json",
+  "source": "https://www.gov.uk/government/publications/national-curriculum-in-england-geography-programmes-of-study/national-curriculum-in-england-geography-programmes-of-study",
+  "sourceHash": "3b39a50155b344634f1cf539c41f3c914d699a937d25587f88bc29248e58d711",
+  "testedFilters": {
+    "filters": [
+      {
+        "url": "https://kitaalef.com/worksheets?band=%D7%94&subject=%D7%92%D7%90%D7%95%D7%92%D7%A8%D7%A4%D7%99%D7%94+%D7%95%D7%99%D7%99%D7%A6%D7%95%D7%92+%D7%9E%D7%A8%D7%97%D7%91%D7%99&level=",
+        "level": "",
+        "slugs": [
+          "atlas-archive",
+          "atlas-beacons",
+          "atlas-bus",
+          "atlas-canal",
+          "atlas-parade",
+          "atlas-rain",
+          "atlas-refuge",
+          "atlas-springs",
+          "atlas-station",
+          "atlas-tiles",
+          "boundary-or-center-activity-f9af26612"
+        ],
+        "acceptedSlugs": [
+          "atlas-station",
+          "atlas-beacons",
+          "atlas-canal",
+          "atlas-rain",
+          "atlas-refuge",
+          "atlas-parade",
+          "atlas-archive",
+          "atlas-bus",
+          "atlas-springs",
+          "atlas-tiles"
+        ]
+      },
+      {
+        "url": "https://kitaalef.com/worksheets?band=%D7%94&subject=%D7%92%D7%90%D7%95%D7%92%D7%A8%D7%A4%D7%99%D7%94+%D7%95%D7%99%D7%99%D7%A6%D7%95%D7%92+%D7%9E%D7%A8%D7%97%D7%91%D7%99&level=%D7%91%D7%A1%D7%99%D7%A1",
+        "level": "בסיס",
+        "slugs": [
+          "atlas-archive",
+          "atlas-beacons",
+          "atlas-bus",
+          "atlas-canal",
+          "atlas-parade",
+          "atlas-rain",
+          "atlas-refuge",
+          "atlas-springs",
+          "atlas-station",
+          "atlas-tiles"
+        ],
+        "acceptedSlugs": [
+          "atlas-station",
+          "atlas-beacons",
+          "atlas-canal",
+          "atlas-rain",
+          "atlas-refuge",
+          "atlas-parade",
+          "atlas-archive",
+          "atlas-bus",
+          "atlas-springs",
+          "atlas-tiles"
+        ]
+      },
+      {
+        "url": "https://kitaalef.com/worksheets?band=%D7%94&subject=%D7%92%D7%90%D7%95%D7%92%D7%A8%D7%A4%D7%99%D7%94+%D7%95%D7%99%D7%99%D7%A6%D7%95%D7%92+%D7%9E%D7%A8%D7%97%D7%91%D7%99&level=%D7%91%D7%99%D7%A0%D7%99%D7%99%D7%9D",
+        "level": "ביניים",
+        "slugs": [
+          "atlas-archive",
+          "atlas-beacons",
+          "atlas-bus",
+          "atlas-canal",
+          "atlas-parade",
+          "atlas-rain",
+          "atlas-refuge",
+          "atlas-springs",
+          "atlas-station",
+          "atlas-tiles"
+        ],
+        "acceptedSlugs": [
+          "atlas-station",
+          "atlas-beacons",
+          "atlas-canal",
+          "atlas-rain",
+          "atlas-refuge",
+          "atlas-parade",
+          "atlas-archive",
+          "atlas-bus",
+          "atlas-springs",
+          "atlas-tiles"
+        ]
+      },
+      {
+        "url": "https://kitaalef.com/worksheets?band=%D7%94&subject=%D7%92%D7%90%D7%95%D7%92%D7%A8%D7%A4%D7%99%D7%94+%D7%95%D7%99%D7%99%D7%A6%D7%95%D7%92+%D7%9E%D7%A8%D7%97%D7%91%D7%99&level=%D7%99%D7%99%D7%A9%D7%95%D7%9D",
+        "level": "יישום",
+        "slugs": [
+          "atlas-archive",
+          "atlas-beacons",
+          "atlas-bus",
+          "atlas-canal",
+          "atlas-parade",
+          "atlas-rain",
+          "atlas-refuge",
+          "atlas-springs",
+          "atlas-station",
+          "atlas-tiles",
+          "boundary-or-center-activity-f9af26612"
+        ],
+        "acceptedSlugs": [
+          "atlas-station",
+          "atlas-beacons",
+          "atlas-canal",
+          "atlas-rain",
+          "atlas-refuge",
+          "atlas-parade",
+          "atlas-archive",
+          "atlas-bus",
+          "atlas-springs",
+          "atlas-tiles"
+        ]
+      },
+      {
+        "url": "https://kitaalef.com/worksheets?band=%D7%94&subject=%D7%92%D7%90%D7%95%D7%92%D7%A8%D7%A4%D7%99%D7%94+%D7%95%D7%99%D7%99%D7%A6%D7%95%D7%92+%D7%9E%D7%A8%D7%97%D7%91%D7%99&level=%D7%94%D7%A2%D7%9E%D7%A7%D7%94",
+        "level": "העמקה",
+        "slugs": [
+          "atlas-archive",
+          "atlas-beacons",
+          "atlas-bus",
+          "atlas-canal",
+          "atlas-parade",
+          "atlas-rain",
+          "atlas-refuge",
+          "atlas-springs",
+          "atlas-station",
+          "atlas-tiles"
+        ],
+        "acceptedSlugs": [
+          "atlas-station",
+          "atlas-beacons",
+          "atlas-canal",
+          "atlas-rain",
+          "atlas-refuge",
+          "atlas-parade",
+          "atlas-archive",
+          "atlas-bus",
+          "atlas-springs",
+          "atlas-tiles"
+        ]
+      }
+    ],
+    "lesson": "https://kitaalef.com/learn/grid-references-grade-five",
+    "linksFromLesson": [
+      "atlas-station",
+      "atlas-beacons",
+      "atlas-canal",
+      "atlas-rain",
+      "atlas-refuge",
+      "atlas-parade",
+      "atlas-archive",
+      "atlas-bus",
+      "atlas-springs",
+      "atlas-tiles"
+    ]
+  },
+  "liveChecks": {
+    "checkedUTC": "2026-12-15T07:45:58.479926+00:00",
+    "changes": [
+      [
+        [
+          "ה",
+          "גאוגרפיה",
+          "בסיס",
+          95
+        ],
+        10
+      ],
+      [
+        [
+          "ה",
+          "גאוגרפיה",
+          "ביניים",
+          95
+        ],
+        10
+      ],
+      [
+        [
+          "ה",
+          "גאוגרפיה",
+          "יישום",
+          110
+        ],
+        10
+      ],
+      [
+        [
+          "ה",
+          "גאוגרפיה",
+          "העמקה",
+          95
+        ],
+        10
+      ],
+      [
+        [
+          "ה",
+          "גאוגרפיה וייצוג מרחבי",
+          "בסיס",
+          10
+        ],
+        10
+      ],
+      [
+        [
+          "ה",
+          "גאוגרפיה וייצוג מרחבי",
+          "ביניים",
+          10
+        ],
+        10
+      ],
+      [
+        [
+          "ה",
+          "גאוגרפיה וייצוג מרחבי",
+          "יישום",
+          11
+        ],
+        10
+      ],
+      [
+        [
+          "ה",
+          "גאוגרפיה וייצוג מרחבי",
+          "העמקה",
+          10
+        ],
+        10
+      ]
+    ],
+    "lastmod": {
+      "https://kitaalef.com/learn/grid-references-grade-five": "2026-12-15",
+      "https://kitaalef.com/worksheets/atlas-station": "2026-12-15",
+      "https://kitaalef.com/worksheets/atlas-beacons": "2026-12-15",
+      "https://kitaalef.com/worksheets/atlas-canal": "2026-12-15",
+      "https://kitaalef.com/worksheets/atlas-rain": "2026-12-15",
+      "https://kitaalef.com/worksheets/atlas-refuge": "2026-12-15",
+      "https://kitaalef.com/worksheets/atlas-parade": "2026-12-15",
+      "https://kitaalef.com/worksheets/atlas-archive": "2026-12-15",
+      "https://kitaalef.com/worksheets/atlas-bus": "2026-12-15",
+      "https://kitaalef.com/worksheets/atlas-springs": "2026-12-15",
+      "https://kitaalef.com/worksheets/atlas-tiles": "2026-12-15"
+    },
+    "headingsAndTitles": true,
+    "previewAlt": true
+  },
+  "gradeAndLessonCatalogs": [
+    {
+      "url": "https://kitaalef.com/worksheets/grades/5",
+      "worksheetLinks": 10,
+      "linksLesson": false
+    },
+    {
+      "url": "https://kitaalef.com/worksheets?band=%D7%94&subject=%D7%92%D7%90%D7%95%D7%92%D7%A8%D7%A4%D7%99%D7%94+%D7%95%D7%99%D7%99%D7%A6%D7%95%D7%92+%D7%9E%D7%A8%D7%97%D7%91%D7%99",
+      "worksheetLinks": 10,
+      "linksLesson": false
+    },
+    {
+      "url": "https://kitaalef.com/learn?band=%D7%94&subject=%D7%92%D7%90%D7%95%D7%92%D7%A8%D7%A4%D7%99%D7%94+%D7%95%D7%99%D7%99%D7%A6%D7%95%D7%92+%D7%9E%D7%A8%D7%97%D7%91%D7%99",
+      "worksheetLinks": 10,
+      "linksLesson": true
+    }
+  ],
+  "searchAndGradeChecks": {
+    "checkedUTC": "2026-12-15T07:45:55.368420+00:00",
+    "broadFilters": [
+      {
+        "level": "",
+        "pages": 3,
+        "count": 110,
+        "url": "https://kitaalef.com/worksheets?band=%D7%94&subject=%D7%92%D7%90%D7%95%D7%92%D7%A8%D7%A4%D7%99%D7%94"
+      },
+      {
+        "level": "בסיס",
+        "pages": 2,
+        "count": 95,
+        "url": "https://kitaalef.com/worksheets?band=%D7%94&subject=%D7%92%D7%90%D7%95%D7%92%D7%A8%D7%A4%D7%99%D7%94&level=%D7%91%D7%A1%D7%99%D7%A1"
+      },
+      {
+        "level": "ביניים",
+        "pages": 2,
+        "count": 95,
+        "url": "https://kitaalef.com/worksheets?band=%D7%94&subject=%D7%92%D7%90%D7%95%D7%92%D7%A8%D7%A4%D7%99%D7%94&level=%D7%91%D7%99%D7%A0%D7%99%D7%99%D7%9D"
+      },
+      {
+        "level": "יישום",
+        "pages": 3,
+        "count": 110,
+        "url": "https://kitaalef.com/worksheets?band=%D7%94&subject=%D7%92%D7%90%D7%95%D7%92%D7%A8%D7%A4%D7%99%D7%94&level=%D7%99%D7%99%D7%A9%D7%95%D7%9D"
+      },
+      {
+        "level": "העמקה",
+        "pages": 2,
+        "count": 95,
+        "url": "https://kitaalef.com/worksheets?band=%D7%94&subject=%D7%92%D7%90%D7%95%D7%92%D7%A8%D7%A4%D7%99%D7%94&level=%D7%94%D7%A2%D7%9E%D7%A7%D7%94"
+      }
+    ],
+    "absentFromOtherGrades": [
+      "ג",
+      "ד",
+      "ו"
+    ],
+    "allPassagesVisible": true,
+    "titleQueries": [
+      "atlas-station",
+      "atlas-beacons",
+      "atlas-canal",
+      "atlas-rain",
+      "atlas-refuge",
+      "atlas-parade",
+      "atlas-archive",
+      "atlas-bus",
+      "atlas-springs",
+      "atlas-tiles"
+    ]
+  },
+  "publicDiscovery": "Checked 15 sitemaps and 324 requested pages. Indexing unverified.",
+  "maps": [
+    {
+      "url": "https://kitaalef.com/sitemap.xml",
+      "result": "pass"
+    },
+    {
+      "url": "https://kitaalef.com/sitemaps/site.xml",
+      "entries": 27,
+      "result": "pass"
+    },
+    {
+      "url": "https://kitaalef.com/sitemaps/learning.xml",
+      "entries": 2042,
+      "result": "pass"
+    },
+    {
+      "url": "https://kitaalef.com/sitemaps/worksheets.xml",
+      "entries": 5870,
+      "result": "pass"
+    },
+    {
+      "url": "https://kitaalef.com/sitemaps/kindergarten.xml",
+      "entries": 402,
+      "result": "pass"
+    },
+    {
+      "url": "https://kitaalef.com/sitemaps/teachers.xml",
+      "entries": 7,
+      "result": "pass"
+    },
+    {
+      "url": "https://kitaalef.com/sitemaps/parents.xml",
+      "entries": 9,
+      "result": "pass"
+    },
+    {
+      "url": "https://kitaalef.com/sitemaps/students.xml",
+      "entries": 1,
+      "result": "pass"
+    },
+    {
+      "url": "https://kitaalef.com/sitemaps/exams.xml",
+      "entries": 2,
+      "result": "pass"
+    },
+    {
+      "url": "https://kitaalef.com/sitemaps/games.xml",
+      "entries": 33,
+      "result": "pass"
+    },
+    {
+      "url": "https://kitaalef.com/sitemaps/tools.xml",
+      "entries": 272,
+      "result": "pass"
+    },
+    {
+      "url": "https://kitaalef.com/sitemaps/calendar.xml",
+      "entries": 301,
+      "result": "pass"
+    },
+    {
+      "url": "https://kitaalef.com/sitemaps/magazine.xml",
+      "entries": 2258,
+      "result": "pass"
+    },
+    {
+      "url": "https://kitaalef.com/sitemaps/news.xml",
+      "entries": 84,
+      "result": "pass"
+    },
+    {
+      "url": "https://kitaalef.com/sitemaps/recent-news.xml",
+      "entries": 80,
+      "result": "pass"
+    },
+    {
+      "url": "https://kitaalef.com/sitemaps/languages.xml",
+      "entries": 15,
+      "result": "pass"
+    }
+  ],
+  "inventory": {
+    "checked": "2026-12-15T07:45:28.577834+00:00",
+    "release": "d78267e7dbcd3aebecaf598bd149fd7c212c7196",
+    "distinct": 11323,
+    "files": {
+      "https://kitaalef.com/sitemaps/site.xml": 27,
+      "https://kitaalef.com/sitemaps/learning.xml": 2042,
+      "https://kitaalef.com/sitemaps/worksheets.xml": 5870,
+      "https://kitaalef.com/sitemaps/kindergarten.xml": 402,
+      "https://kitaalef.com/sitemaps/teachers.xml": 7,
+      "https://kitaalef.com/sitemaps/parents.xml": 9,
+      "https://kitaalef.com/sitemaps/students.xml": 1,
+      "https://kitaalef.com/sitemaps/exams.xml": 2,
+      "https://kitaalef.com/sitemaps/games.xml": 33,
+      "https://kitaalef.com/sitemaps/tools.xml": 272,
+      "https://kitaalef.com/sitemaps/calendar.xml": 301,
+      "https://kitaalef.com/sitemaps/magazine.xml": 2258,
+      "https://kitaalef.com/sitemaps/news.xml": 84,
+      "https://kitaalef.com/sitemaps/recent-news.xml": 80,
+      "https://kitaalef.com/sitemaps/languages.xml": 15
+    }
+  },
+  "homepage": [
+    {
+      "width": 320,
+      "counters": [
+        "2,041",
+        "5,766",
+        "2,258",
+        "400",
+        "32"
+      ],
+      "overflow": false,
+      "axe": [],
+      "visible": [
+        true,
+        true,
+        true,
+        true,
+        true
+      ]
+    },
+    {
+      "width": 390,
+      "counters": [
+        "2,041",
+        "5,766",
+        "2,258",
+        "400",
+        "32"
+      ],
+      "overflow": false,
+      "axe": [],
+      "visible": [
+        true,
+        true,
+        true,
+        true,
+        true
+      ]
+    },
+    {
+      "width": 430,
+      "counters": [
+        "2,041",
+        "5,766",
+        "2,258",
+        "400",
+        "32"
+      ],
+      "overflow": false,
+      "axe": [],
+      "visible": [
+        true,
+        true,
+        true,
+        true,
+        true
+      ]
+    },
+    {
+      "width": 768,
+      "counters": [
+        "2,041",
+        "5,766",
+        "2,258",
+        "400",
+        "32"
+      ],
+      "overflow": false,
+      "axe": [],
+      "visible": [
+        true,
+        true,
+        true,
+        true,
+        true
+      ]
+    },
+    {
+      "width": 1440,
+      "counters": [
+        "2,041",
+        "5,766",
+        "2,258",
+        "400",
+        "32"
+      ],
+      "overflow": false,
+      "axe": [],
+      "visible": [
+        true,
+        true,
+        true,
+        true,
+        true
+      ]
+    }
+  ],
+  "browser": {
+    "rows": [
+      {
+        "width": 320,
+        "rtl": true,
+        "card": true,
+        "detail": true,
+        "keyboardZoomFocus": true,
+        "saveGated": true,
+        "retryTested": true
+      },
+      {
+        "width": 390,
+        "rtl": true,
+        "card": true,
+        "detail": true,
+        "keyboardZoomFocus": true,
+        "saveGated": true,
+        "retryTested": false
+      },
+      {
+        "width": 430,
+        "rtl": true,
+        "card": true,
+        "detail": true,
+        "keyboardZoomFocus": true,
+        "saveGated": true,
+        "retryTested": false
+      },
+      {
+        "width": 768,
+        "rtl": true,
+        "card": true,
+        "detail": true,
+        "keyboardZoomFocus": true,
+        "saveGated": true,
+        "retryTested": false
+      },
+      {
+        "width": 1440,
+        "rtl": true,
+        "card": true,
+        "detail": true,
+        "keyboardZoomFocus": true,
+        "saveGated": true,
+        "retryTested": false
+      }
+    ],
+    "axe": [
+      {
+        "url": "https://kitaalef.com/worksheets?band=%D7%94&subject=%D7%92%D7%90%D7%95%D7%92%D7%A8%D7%A4%D7%99%D7%94+%D7%95%D7%99%D7%99%D7%A6%D7%95%D7%92+%D7%9E%D7%A8%D7%97%D7%91%D7%99",
+        "passed": 28,
+        "violations": [],
+        "manual": [
+          "color-contrast",
+          "label-content-name-mismatch"
+        ]
+      },
+      {
+        "url": "https://kitaalef.com/worksheets/atlas-station",
+        "passed": 28,
+        "violations": [],
+        "manual": [
+          "color-contrast",
+          "label-content-name-mismatch"
+        ]
+      },
+      {
+        "url": "https://kitaalef.com/learn/grid-references-grade-five",
+        "passed": 26,
+        "violations": [],
+        "manual": [
+          "color-contrast",
+          "label-content-name-mismatch"
+        ]
+      }
+    ]
+  },
+  "details": [
+    {
+      "slug": "atlas-station",
+      "keyboardZoomAndFocus": true,
+      "title": "תחנות ברכבת הפארק",
+      "width": 320,
+      "alt": "העמוד הראשון של תחנות ברכבת הפארק עם סימן המים של KitaAlef",
+      "violations": [],
+      "manual": [
+        "color-contrast",
+        "label-content-name-mismatch"
+      ]
+    },
+    {
+      "slug": "atlas-beacons",
+      "keyboardZoomAndFocus": true,
+      "title": "פענוח מקרא באי המגדלורים",
+      "width": 320,
+      "alt": "העמוד הראשון של פענוח מקרא באי המגדלורים עם סימן המים של KitaAlef",
+      "violations": [],
+      "manual": [
+        "color-contrast",
+        "label-content-name-mismatch"
+      ]
+    },
+    {
+      "slug": "atlas-canal",
+      "keyboardZoomAndFocus": true,
+      "title": "שני גשרים מעל תעלת העיר",
+      "width": 320,
+      "alt": "העמוד הראשון של שני גשרים מעל תעלת העיר עם סימן המים של KitaAlef",
+      "violations": [],
+      "manual": [
+        "color-contrast",
+        "label-content-name-mismatch"
+      ]
+    },
+    {
+      "slug": "atlas-rain",
+      "keyboardZoomAndFocus": true,
+      "title": "מפת גשם בארבעה אזורים",
+      "width": 320,
+      "alt": "העמוד הראשון של מפת גשם בארבעה אזורים עם סימן המים של KitaAlef",
+      "violations": [],
+      "manual": [
+        "color-contrast",
+        "label-content-name-mismatch"
+      ]
+    },
+    {
+      "slug": "atlas-refuge",
+      "keyboardZoomAndFocus": true,
+      "title": "בחירת אתר למרכז מבקרים",
+      "width": 320,
+      "alt": "העמוד הראשון של בחירת אתר למרכז מבקרים עם סימן המים של KitaAlef",
+      "violations": [],
+      "manual": [
+        "color-contrast",
+        "label-content-name-mismatch"
+      ]
+    },
+    {
+      "slug": "atlas-parade",
+      "keyboardZoomAndFocus": true,
+      "title": "בדיקת מסלול לתהלוכת פנסים",
+      "width": 320,
+      "alt": "העמוד הראשון של בדיקת מסלול לתהלוכת פנסים עם סימן המים של KitaAlef",
+      "violations": [],
+      "manual": [
+        "color-contrast",
+        "label-content-name-mismatch"
+      ]
+    },
+    {
+      "slug": "atlas-archive",
+      "keyboardZoomAndFocus": true,
+      "title": "השוואת שתי מפות של יישוב",
+      "width": 320,
+      "alt": "העמוד הראשון של השוואת שתי מפות של יישוב עם סימן המים של KitaAlef",
+      "violations": [],
+      "manual": [
+        "color-contrast",
+        "label-content-name-mismatch"
+      ]
+    },
+    {
+      "slug": "atlas-bus",
+      "keyboardZoomAndFocus": true,
+      "title": "מפגש של שני קווי אוטובוס",
+      "width": 320,
+      "alt": "העמוד הראשון של מפגש של שני קווי אוטובוס עם סימן המים של KitaAlef",
+      "violations": [],
+      "manual": [
+        "color-contrast",
+        "label-content-name-mismatch"
+      ]
+    },
+    {
+      "slug": "atlas-springs",
+      "keyboardZoomAndFocus": true,
+      "title": "מדידת שבילים בין מעיינות",
+      "width": 320,
+      "alt": "העמוד הראשון של מדידת שבילים בין מעיינות עם סימן המים של KitaAlef",
+      "violations": [],
+      "manual": [
+        "color-contrast",
+        "label-content-name-mismatch"
+      ]
+    },
+    {
+      "slug": "atlas-tiles",
+      "keyboardZoomAndFocus": true,
+      "title": "שחזור לוח מפה שנרטב",
+      "width": 320,
+      "alt": "העמוד הראשון של שחזור לוח מפה שנרטב עם סימן המים של KitaAlef",
+      "violations": [],
+      "manual": [
+        "color-contrast",
+        "label-content-name-mismatch"
+      ]
+    }
+  ],
+  "installed": {
+    "release": "d78267e7dbcd3aebecaf598bd149fd7c212c7196",
+    "manifestId": "https://kitaalef.com/",
+    "registration": {
+      "badgeCount": 0,
+      "fileHandlers": []
+    },
+    "pages": [
+      {
+        "name": "installed-pwa-navigation",
+        "url": "https://kitaalef.com/worksheets?band=%D7%94&subject=%D7%92%D7%90%D7%95%D7%92%D7%A8%D7%A4%D7%99%D7%94+%D7%95%D7%99%D7%99%D7%A6%D7%95%D7%92+%D7%9E%D7%A8%D7%97%D7%91%D7%99",
+        "width": 420,
+        "standalone": true
+      },
+      {
+        "name": "installed-pwa-worksheet",
+        "url": "https://kitaalef.com/worksheets/atlas-station",
+        "width": 420,
+        "standalone": true
+      },
+      {
+        "name": "installed-pwa-registration",
+        "url": "https://kitaalef.com/worksheets/atlas-station",
+        "width": 420,
+        "standalone": true
+      }
+    ]
+  },
+  "access": {
+    "anonymousAction": 401,
+    "anonymousPDF": 401,
+    "peerPDF": 403,
+    "ownerPDF": 200,
+    "cache": "no-store"
+  },
+  "pdfs": [
+    {
+      "slug": "atlas-station",
+      "tasks": 4,
+      "pages": 2,
+      "qr": [
+        {
+          "page": 1,
+          "url": "https://kitaalef.com/worksheets/atlas-station"
+        },
+        {
+          "page": 2,
+          "url": "https://kitaalef.com/worksheets/atlas-station"
+        }
+      ],
+      "signedContentHash": "f3647fe986a96a3c2697905be44e3b5e4fcba730ef9698e12b87adb5d2e8bcc2",
+      "previewHash": "3742b037f6d97ab5806ab36ec030ee6467ed8596dda56f967e9ddb66e8d44511",
+      "bodyPixelDifference": 1.202,
+      "watermarks": 2,
+      "logos": 2,
+      "curriculumLinks": 2,
+      "unclipped": true,
+      "previewQR": "https://kitaalef.com/worksheets/atlas-station"
+    },
+    {
+      "slug": "atlas-beacons",
+      "tasks": 4,
+      "pages": 2,
+      "qr": [
+        {
+          "page": 1,
+          "url": "https://kitaalef.com/worksheets/atlas-beacons"
+        },
+        {
+          "page": 2,
+          "url": "https://kitaalef.com/worksheets/atlas-beacons"
+        }
+      ],
+      "signedContentHash": "304d50468c2406dc959a30da7ccc2c65f53d31b97a5e8cda9259274d8a51df8c",
+      "previewHash": "eb70b361c2acdb03fb415e48b4b1c54576ed9c7c9f2d638519198c633379f4c6",
+      "bodyPixelDifference": 1.219,
+      "watermarks": 2,
+      "logos": 2,
+      "curriculumLinks": 2,
+      "unclipped": true,
+      "previewQR": "https://kitaalef.com/worksheets/atlas-beacons"
+    },
+    {
+      "slug": "atlas-canal",
+      "tasks": 4,
+      "pages": 2,
+      "qr": [
+        {
+          "page": 1,
+          "url": "https://kitaalef.com/worksheets/atlas-canal"
+        },
+        {
+          "page": 2,
+          "url": "https://kitaalef.com/worksheets/atlas-canal"
+        }
+      ],
+      "signedContentHash": "43fa13e51e201a6d2c585e529da6d665f5f81e1ac8e77039eb20d1219a5195c0",
+      "previewHash": "29230584748c3365ddea3b60177aae3e3d7739606d944f11ef059061df98b501",
+      "bodyPixelDifference": 1.101,
+      "watermarks": 2,
+      "logos": 2,
+      "curriculumLinks": 2,
+      "unclipped": true,
+      "previewQR": "https://kitaalef.com/worksheets/atlas-canal"
+    },
+    {
+      "slug": "atlas-rain",
+      "tasks": 4,
+      "pages": 2,
+      "qr": [
+        {
+          "page": 1,
+          "url": "https://kitaalef.com/worksheets/atlas-rain"
+        },
+        {
+          "page": 2,
+          "url": "https://kitaalef.com/worksheets/atlas-rain"
+        }
+      ],
+      "signedContentHash": "bf9e63e39118b2904531270eabc20b3ff7b06f1d0c2efaf5fea7bf185da7798a",
+      "previewHash": "38c28100540aa7aa9bc6d87d76b1e16ebf19443d39cce3235df7d352a7eaea8c",
+      "bodyPixelDifference": 1.179,
+      "watermarks": 2,
+      "logos": 2,
+      "curriculumLinks": 2,
+      "unclipped": true,
+      "previewQR": "https://kitaalef.com/worksheets/atlas-rain"
+    },
+    {
+      "slug": "atlas-refuge",
+      "tasks": 4,
+      "pages": 2,
+      "qr": [
+        {
+          "page": 1,
+          "url": "https://kitaalef.com/worksheets/atlas-refuge"
+        },
+        {
+          "page": 2,
+          "url": "https://kitaalef.com/worksheets/atlas-refuge"
+        }
+      ],
+      "signedContentHash": "8bfca72f640025aaeaa43365195e99cafe47cd21cec1f5ac3c7baa12139f2bd6",
+      "previewHash": "60a0510223672bdf344e9a095a67b0238373db2bd5dfbbe69d27295e7df97856",
+      "bodyPixelDifference": 1.184,
+      "watermarks": 2,
+      "logos": 2,
+      "curriculumLinks": 2,
+      "unclipped": true,
+      "previewQR": "https://kitaalef.com/worksheets/atlas-refuge"
+    },
+    {
+      "slug": "atlas-parade",
+      "tasks": 4,
+      "pages": 2,
+      "qr": [
+        {
+          "page": 1,
+          "url": "https://kitaalef.com/worksheets/atlas-parade"
+        },
+        {
+          "page": 2,
+          "url": "https://kitaalef.com/worksheets/atlas-parade"
+        }
+      ],
+      "signedContentHash": "0ce72e0ab55d900a1f305ab91db0da409b45dd6d8d887ce7dcb11e1ca342287d",
+      "previewHash": "b76e4be15bf5eeb0518582b383bb104a338ccc52065765655fa46e93382231cf",
+      "bodyPixelDifference": 1.18,
+      "watermarks": 2,
+      "logos": 2,
+      "curriculumLinks": 2,
+      "unclipped": true,
+      "previewQR": "https://kitaalef.com/worksheets/atlas-parade"
+    },
+    {
+      "slug": "atlas-archive",
+      "tasks": 4,
+      "pages": 2,
+      "qr": [
+        {
+          "page": 1,
+          "url": "https://kitaalef.com/worksheets/atlas-archive"
+        },
+        {
+          "page": 2,
+          "url": "https://kitaalef.com/worksheets/atlas-archive"
+        }
+      ],
+      "signedContentHash": "ad66e5665219ab4dea57e3c084dd5ac8b2e203bf26ba8e54524b352c99091cd3",
+      "previewHash": "c425f9b68908413b792e969d1704769266b47c21605171f39acfcc6582abf7af",
+      "bodyPixelDifference": 1.12,
+      "watermarks": 2,
+      "logos": 2,
+      "curriculumLinks": 2,
+      "unclipped": true,
+      "previewQR": "https://kitaalef.com/worksheets/atlas-archive"
+    },
+    {
+      "slug": "atlas-bus",
+      "tasks": 4,
+      "pages": 2,
+      "qr": [
+        {
+          "page": 1,
+          "url": "https://kitaalef.com/worksheets/atlas-bus"
+        },
+        {
+          "page": 2,
+          "url": "https://kitaalef.com/worksheets/atlas-bus"
+        }
+      ],
+      "signedContentHash": "1d6fa4529ba2da8250973eacecc0e63d3451aee8041557bc7cae8ffdb1a3b6b0",
+      "previewHash": "602b0f702e58eb6a76c81d0dd1252d44c5ab5acef8702ca89257ffb090adbef1",
+      "bodyPixelDifference": 1.218,
+      "watermarks": 2,
+      "logos": 2,
+      "curriculumLinks": 2,
+      "unclipped": true,
+      "previewQR": "https://kitaalef.com/worksheets/atlas-bus"
+    },
+    {
+      "slug": "atlas-springs",
+      "tasks": 4,
+      "pages": 2,
+      "qr": [
+        {
+          "page": 1,
+          "url": "https://kitaalef.com/worksheets/atlas-springs"
+        },
+        {
+          "page": 2,
+          "url": "https://kitaalef.com/worksheets/atlas-springs"
+        }
+      ],
+      "signedContentHash": "f0089b1898fc935442bfe941c661739947e1f139c9a12834372c812801a8129e",
+      "previewHash": "a8bdad4084ac7f21683f457d2333f2e99188e511218a7953e943d1644b72aa7a",
+      "bodyPixelDifference": 1.236,
+      "watermarks": 2,
+      "logos": 2,
+      "curriculumLinks": 2,
+      "unclipped": true,
+      "previewQR": "https://kitaalef.com/worksheets/atlas-springs"
+    },
+    {
+      "slug": "atlas-tiles",
+      "tasks": 4,
+      "pages": 2,
+      "qr": [
+        {
+          "page": 1,
+          "url": "https://kitaalef.com/worksheets/atlas-tiles"
+        },
+        {
+          "page": 2,
+          "url": "https://kitaalef.com/worksheets/atlas-tiles"
+        }
+      ],
+      "signedContentHash": "3a1a413eff62f5f92598e25655a1c14597ded65092c06cb7f1e6fedc96d33ed7",
+      "previewHash": "3955fe4b7f3d1936332a619722b25cbb697cad7383804dd439e62ca4f9920b9e",
+      "bodyPixelDifference": 1.218,
+      "watermarks": 2,
+      "logos": 2,
+      "curriculumLinks": 2,
+      "unclipped": true,
+      "previewQR": "https://kitaalef.com/worksheets/atlas-tiles"
+    }
+  ],
+  "openPaths": [
+    "/ar/news",
+    "/ar/news/bampfa-film-archive-class",
+    "/ar/news/berkeley-clocks-in-orbit",
+    "/ar/news/berkeley-ukraine-library-search",
+    "/ar/news/boise-ai-ethics-artificial-meaning",
+    "/ar/news/boise-baja-team-clock",
+    "/ar/news/boise-flora-photo-gaps",
+    "/ar/news/boise-microelectronics-center-chips",
+    "/ar/news/boise-space-engineering-curriculum",
+    "/ar/news/braude-ai-exponential-growth-class",
+    "/ar/news/braude-patent-application-headline",
+    "/ar/news/clemson-shark-field-samples",
+    "/ar/news/cordoba-ai-historical-spelling",
+    "/ar/news/ecu-score-scholarships",
+    "/ar/news/georgia-rural-medical-training",
+    "/ar/news/idaho-cyber-mentors-career",
+    "/ar/news/missouri-classroom-evening-study",
+    "/ar/news/missouri-farm-drone-degree",
+    "/ar/news/rise-research-school-day",
+    "/ar/news/usc-lucas-visual-storytelling",
+    "/ar/news/uwf-fisheries-robot-hand",
+    "/ar/stock-market-for-kids",
+    "/ar/stock-market-for-kids/charts",
+    "/en/news",
+    "/en/news/bampfa-film-archive-class",
+    "/en/news/berkeley-clocks-in-orbit",
+    "/en/news/berkeley-ukraine-library-search",
+    "/en/news/boise-ai-ethics-artificial-meaning",
+    "/en/news/boise-baja-team-clock",
+    "/en/news/boise-flora-photo-gaps",
+    "/en/news/boise-microelectronics-center-chips",
+    "/en/news/boise-space-engineering-curriculum",
+    "/en/news/braude-ai-exponential-growth-class",
+    "/en/news/braude-patent-application-headline",
+    "/en/news/clemson-shark-field-samples",
+    "/en/news/cordoba-ai-historical-spelling",
+    "/en/news/ecu-score-scholarships",
+    "/en/news/georgia-rural-medical-training",
+    "/en/news/idaho-cyber-mentors-career",
+    "/en/news/missouri-classroom-evening-study",
+    "/en/news/missouri-farm-drone-degree",
+    "/en/news/rise-research-school-day",
+    "/en/news/usc-lucas-visual-storytelling",
+    "/en/news/uwf-fisheries-robot-hand",
+    "/en/stock-market-for-kids",
+    "/en/stock-market-for-kids/charts",
+    "/games/ten-bus",
+    "/learn/calendar-month-lengths",
+    "/learn/change-from-fifty-count-up",
+    "/learn/change-from-twenty-shekels",
+    "/learn/circle-area-radius",
+    "/learn/competitive-market-welfare",
+    "/learn/cooling-intervals",
+    "/learn/coordinate-reflection",
+    "/learn/count-on-from-bigger-addend",
+    "/learn/critical-headlines-grade-nine",
+    "/learn/cube-edge-doubling",
+    "/learn/cylinder-label-lateral-area",
+    "/learn/days-between-dates",
+    "/learn/degrees-minutes-seconds-map",
+    "/learn/distance-two-points-pythagoras",
+    "/learn/division-question-units",
+    "/learn/double-one-halve-other",
+    "/learn/ean-thirteen-check-digit",
+    "/learn/elapsed-minutes-within-hour",
+    "/learn/equal-groups-times-story",
+    "/learn/equals-sign-both-sides",
+    "/learn/even-odd-pairs",
+    "/learn/fair-share",
+    "/learn/first-number-notebook",
+    "/learn/fraction-units-and-wholes",
+    "/learn/gamblers-fallacy-coin-streak",
+    "/learn/grade-one-shapes-on-the-paper-table",
+    "/learn/grade-two-rectangle-rows-and-shares",
+    "/learn/greater-less-signs-crocodile",
+    "/learn/grid-references-grade-five",
+    "/learn/groups-and-products",
+    "/learn/half-quarter-equal-pieces",
+    "/learn/halve-tens-and-ones-separately",
+    "/learn/hundreds-regroup-as-tens",
+    "/learn/inverse-proportion-pumps-hours",
+    "/learn/israeli-coins-make-amount",
+    "/learn/linear-equation-with-brackets",
+    "/learn/make-ten-bridge-addition",
+    "/learn/map-routes-grade-four",
+    "/learn/mean-from-data-tables",
+    "/learn/merging-sources-grade-eight",
+    "/learn/minutes-to-next-hour",
+    "/learn/near-doubles-add-one",
+    "/learn/negative-base-square-order",
+    "/learn/number-line-hops-to-twenty",
+    "/learn/odd-plus-odd-makes-even",
+    "/learn/order-of-discounts",
+    "/learn/parallel-line-similar-triangles",
+    "/learn/percent-up-then-down",
+    "/learn/polygon-interior-angle-sum",
+    "/learn/pythagoras-diagonal-shortcut",
+    "/learn/pythagoras-ladder-wall",
+    "/learn/pythagorean-converse-right-angle",
+    "/learn/ratio-and-reference-whole",
+    "/learn/reading-claims-evidence",
+    "/learn/reading-school-timetables",
+    "/learn/rel-freq-estimate",
+    "/learn/rhythm-phase",
+    "/learn/ring-area-annulus",
+    "/learn/same-numerator-compare",
+    "/learn/scientific-notation-multiply",
+    "/learn/scientific-notation-powers-ten",
+    "/learn/similar-triangles-shadow-height",
+    "/learn/skip-count-by-fives-ones-digit",
+    "/learn/subtract-down-through-ten",
+    "/learn/take-away-subtraction-story",
+    "/learn/two-coins-sample-space",
+    "/learn/two-dice-difference-table",
+    "/learn/two-dice-sum-table",
+    "/learn/two-digit-strategies",
+    "/learn/unit-fractions-bigger-denominator",
+    "/learn/weekday-clues",
+    "/magazine/family-daycare-handover",
+    "/magazine/first-garden-photo-route",
+    "/magazine/first-grade-reading-pause",
+    "/magazine/grade-three-soil-observation",
+    "/magazine/kindergarten-pack-by-clue",
+    "/magazine/preschool-sound-delivery",
+    "/magazine/private-garden-compare-days",
+    "/magazine/second-grade-change-at-kiosk",
+    "/magazine/sukkot-weekday-cycle",
+    "/news",
+    "/news/bampfa-film-archive-class",
+    "/news/berkeley-clocks-in-orbit",
+    "/news/berkeley-ukraine-library-search",
+    "/news/boise-ai-ethics-artificial-meaning",
+    "/news/boise-baja-team-clock",
+    "/news/boise-flora-photo-gaps",
+    "/news/boise-microelectronics-center-chips",
+    "/news/boise-space-engineering-curriculum",
+    "/news/braude-ai-exponential-growth-class",
+    "/news/braude-patent-application-headline",
+    "/news/clemson-shark-field-samples",
+    "/news/cordoba-ai-historical-spelling",
+    "/news/ecu-score-scholarships",
+    "/news/editorial",
+    "/news/georgia-rural-medical-training",
+    "/news/idaho-cyber-mentors-career",
+    "/news/missouri-classroom-evening-study",
+    "/news/missouri-farm-drone-degree",
+    "/news/rise-research-school-day",
+    "/news/usc-lucas-visual-storytelling",
+    "/news/uwf-fisheries-robot-hand",
+    "/parents/gan-hova",
+    "/parents/gan-prati",
+    "/parents/gan-trom-hova",
+    "/parents/gan-trom-trom-hova",
+    "/parents/kita-alef",
+    "/parents/kita-bet",
+    "/parents/kita-gimel",
+    "/parents/mishpahton",
+    "/ru/news",
+    "/ru/news/bampfa-film-archive-class",
+    "/ru/news/berkeley-clocks-in-orbit",
+    "/ru/news/berkeley-ukraine-library-search",
+    "/ru/news/boise-ai-ethics-artificial-meaning",
+    "/ru/news/boise-baja-team-clock",
+    "/ru/news/boise-flora-photo-gaps",
+    "/ru/news/boise-microelectronics-center-chips",
+    "/ru/news/boise-space-engineering-curriculum",
+    "/ru/news/braude-ai-exponential-growth-class",
+    "/ru/news/braude-patent-application-headline",
+    "/ru/news/clemson-shark-field-samples",
+    "/ru/news/cordoba-ai-historical-spelling",
+    "/ru/news/ecu-score-scholarships",
+    "/ru/news/georgia-rural-medical-training",
+    "/ru/news/idaho-cyber-mentors-career",
+    "/ru/news/missouri-classroom-evening-study",
+    "/ru/news/missouri-farm-drone-degree",
+    "/ru/news/rise-research-school-day",
+    "/ru/news/usc-lucas-visual-storytelling",
+    "/ru/news/uwf-fisheries-robot-hand",
+    "/ru/stock-market-for-kids",
+    "/ru/stock-market-for-kids/charts",
+    "/stock-market-for-kids",
+    "/stock-market-for-kids/charts",
+    "/worksheets/aquarium-fill-line",
+    "/worksheets/atlas-archive",
+    "/worksheets/atlas-beacons",
+    "/worksheets/atlas-bus",
+    "/worksheets/atlas-canal",
+    "/worksheets/atlas-parade",
+    "/worksheets/atlas-rain",
+    "/worksheets/atlas-refuge",
+    "/worksheets/atlas-springs",
+    "/worksheets/atlas-station",
+    "/worksheets/atlas-tiles",
+    "/worksheets/calendar-art",
+    "/worksheets/calendar-bridges",
+    "/worksheets/calendar-bus",
+    "/worksheets/calendar-camp",
+    "/worksheets/calendar-clubs",
+    "/worksheets/calendar-garden",
+    "/worksheets/calendar-library",
+    "/worksheets/calendar-parcels",
+    "/worksheets/calendar-post",
+    "/worksheets/calendar-theatre",
+    "/worksheets/compass-courtyard",
+    "/worksheets/compass-gallery",
+    "/worksheets/compass-garden",
+    "/worksheets/compass-harbor",
+    "/worksheets/compass-kite",
+    "/worksheets/compass-mail",
+    "/worksheets/compass-market",
+    "/worksheets/compass-orchard",
+    "/worksheets/compass-pond",
+    "/worksheets/compass-ridge",
+    "/worksheets/evidence-birds",
+    "/worksheets/evidence-bridge",
+    "/worksheets/evidence-garden",
+    "/worksheets/evidence-library",
+    "/worksheets/evidence-museum",
+    "/worksheets/evidence-podcast",
+    "/worksheets/evidence-repair",
+    "/worksheets/evidence-route",
+    "/worksheets/evidence-stage",
+    "/worksheets/evidence-survey",
+    "/worksheets/evidence-uniform",
+    "/worksheets/fairness-of-two-wheels",
+    "/worksheets/garden-drip-test",
+    "/worksheets/garden-seed-trays",
+    "/worksheets/grid-bike-meeting",
+    "/worksheets/grid-festival-shift",
+    "/worksheets/grid-harbour-beacons",
+    "/worksheets/grid-lake-fold",
+    "/worksheets/grid-market-detour",
+    "/worksheets/grid-orchard-fence",
+    "/worksheets/grid-park-inset",
+    "/worksheets/grid-picnic-plots",
+    "/worksheets/grid-river-crossing",
+    "/worksheets/grid-trail-scale",
+    "/worksheets/headline-access",
+    "/worksheets/headline-ballot",
+    "/worksheets/headline-library",
+    "/worksheets/headline-pronoun",
+    "/worksheets/headline-quiet",
+    "/worksheets/headline-quote",
+    "/worksheets/headline-repairs",
+    "/worksheets/headline-review",
+    "/worksheets/headline-shade",
+    "/worksheets/headline-storm",
+    "/worksheets/kiln-clay-cutting",
+    "/worksheets/layered-cube-exhibit",
+    "/worksheets/library-display-draw",
+    "/worksheets/market-ceiling",
+    "/worksheets/market-floor",
+    "/worksheets/market-imports",
+    "/worksheets/market-monopoly",
+    "/worksheets/market-noise",
+    "/worksheets/market-printing",
+    "/worksheets/market-studios",
+    "/worksheets/market-subsidy",
+    "/worksheets/market-tax",
+    "/worksheets/market-training",
+    "/worksheets/mean-archive-boxes",
+    "/worksheets/mean-choir-groups",
+    "/worksheets/mean-courtyard",
+    "/worksheets/mean-missing-walk",
+    "/worksheets/mean-parcel-edit",
+    "/worksheets/mean-reading-club",
+    "/worksheets/mean-relay-jumps",
+    "/worksheets/mean-scale-check",
+    "/worksheets/mean-seed-trays",
+    "/worksheets/mean-weather-log",
+    "/worksheets/missing-box-height",
+    "/worksheets/months-bakery",
+    "/worksheets/months-journal",
+    "/worksheets/months-mosaic",
+    "/worksheets/months-observatory",
+    "/worksheets/months-orchard",
+    "/worksheets/months-repairs",
+    "/worksheets/months-shifts",
+    "/worksheets/months-stamps",
+    "/worksheets/months-tickets",
+    "/worksheets/months-trail",
+    "/worksheets/months-weekends",
+    "/worksheets/museum-audio-choices",
+    "/worksheets/orchard-crate-packing",
+    "/worksheets/packing-same-volume",
+    "/worksheets/paired-spinner-sums",
+    "/worksheets/picnic-drink-station",
+    "/worksheets/rain-barrel-transfer",
+    "/worksheets/relay-order-lottery",
+    "/worksheets/rover-distance-draw",
+    "/worksheets/stairs-of-unit-blocks",
+    "/worksheets/studio-light-pairs",
+    "/worksheets/synthesis-archive",
+    "/worksheets/synthesis-bus",
+    "/worksheets/synthesis-canteen",
+    "/worksheets/synthesis-captions",
+    "/worksheets/synthesis-crossing",
+    "/worksheets/synthesis-rehearsal",
+    "/worksheets/synthesis-seeds",
+    "/worksheets/synthesis-shore",
+    "/worksheets/synthesis-translation",
+    "/worksheets/synthesis-water",
+    "/worksheets/tile-bag-protocol",
+    "/worksheets/time-clock-repair",
+    "/worksheets/time-ferry-connection",
+    "/worksheets/time-library-desk",
+    "/worksheets/time-mobile-library",
+    "/worksheets/time-museum-buses",
+    "/worksheets/time-oven-batches",
+    "/worksheets/time-relay-clock",
+    "/worksheets/time-studio-overlap",
+    "/worksheets/time-theatre-reset",
+    "/worksheets/time-water-turns",
+    "/worksheets/weather-station-simulation",
+    "/worksheets/weekday-bread",
+    "/worksheets/weekday-bus",
+    "/worksheets/weekday-keys",
+    "/worksheets/weekday-kite",
+    "/worksheets/weekday-pond",
+    "/worksheets/weekday-puppet",
+    "/worksheets/weekday-rhythm",
+    "/worksheets/weekday-seeds",
+    "/worksheets/weekday-shadows",
+    "/worksheets/weekday-soup"
+  ],
+  "search": {
+    "render": "dep-dcgen9on74is7397ut40",
+    "dateUTC": "2026-12-15",
+    "switch": "HTTP 502 on progress and home during the transition, followed by the expected progress SHA and home HTTP 200 at 07:45 UTC.",
+    "google": {
+      "sitemapSubmissionUTC": "2026-12-15T06:49:55Z",
+      "submittedSitemaps": 1,
+      "observedInspectionBatches": [
+        [
+          "2026-12-15T00:25:37Z",
+          "149 inspected 78 IndexNow 2644/11238 indexed"
+        ],
+        [
+          "2026-12-15T00:38:56Z",
+          "150 inspected 80 IndexNow 2714/11238 indexed"
+        ],
+        [
+          "2026-12-15T01:24:15Z",
+          "150 inspected 78 IndexNow 2786/11249 indexed"
+        ],
+        [
+          "2026-12-15T01:38:44Z",
+          "150 inspected 71 IndexNow 2865/11249 indexed"
+        ],
+        [
+          "2026-12-15T01:48:55Z",
+          "150 inspected 22 IndexNow 2993/11249 indexed"
+        ],
+        [
+          "2026-12-15T02:03:47Z",
+          "150 inspected 130 IndexNow 3013/11249 indexed"
+        ],
+        [
+          "2026-12-15T02:13:47Z",
+          "150 inspected 90 IndexNow 3073/11249 indexed"
+        ],
+        [
+          "2026-12-15T02:28:45Z",
+          "150 inspected 90 IndexNow 3133/11249 indexed"
+        ],
+        [
+          "2026-12-15T02:30:12Z",
+          "1 inspected 0 IndexNow 3134/11249 indexed"
+        ]
+      ]
+    },
+    "indexNow": [
+      [
+        "2026-12-15T00:16:46Z",
+        12,
+        11238
+      ],
+      [
+        "2026-12-15T01:15:34Z",
+        11,
+        11249
+      ],
+      [
+        "2026-12-15T03:00:11Z",
+        40,
+        11289
+      ],
+      [
+        "2026-12-15T04:20:25Z",
+        11,
+        11300
+      ],
+      [
+        "2026-12-15T05:53:00Z",
+        0,
+        11300
+      ],
+      [
+        "2026-12-15T07:16:37Z",
+        12,
+        11312
+      ]
+    ],
+    "note": "The homepage and release endpoint recovered from HTTP 502 during deployment. Google Search Console recorded one sitemap submission at 06:49:55 UTC before this release. The existing runner exhausted its 1,200 daily inspections across nine batches by 02:30:12 UTC, when the aggregate snapshot showed 3,134 of 11,249 known URLs indexed. The latest IndexNow receipt through 07:46 UTC covered 12 URLs at 07:16:37 UTC, also before this release. Recheck the existing jobs for post-release receipts. Google and Bing indexing for the new pages remains unverified."
+  }
+}
