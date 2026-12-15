@@ -18583,5 +18583,27 @@
     "url": "https://rama.gov.il/tools/tnufa-heb-reading-8",
     "checkedAt": "2026-12-15",
     "sourceSha256": "eb24dd9a64ae76c416f610a9c3479a213a6748c314b37e9d115290180b45bb7a"
+  },
+  {
+    "lesson": "critical-headlines-grade-nine",
+    "sheets": [
+      "headline-ballot",
+      "headline-shade",
+      "headline-quote",
+      "headline-repairs",
+      "headline-library",
+      "headline-access",
+      "headline-review",
+      "headline-storm",
+      "headline-pronoun",
+      "headline-quiet"
+    ],
+    "issuer": "ראמ״ה, משרד החינוך",
+    "title": "מבחן בשפת־אם לכיתה ט׳, תשפ״ו",
+    "scope": "ממדי הבנת הנקרא וידע לשוני בכיתה ט׳ בקריאת טקסטים רציפים וטבלאות. כל הידיעות והנתונים בדפי העבודה בדויים ונכתבו לצורך תרגול עצמאי.",
+    "printLabel": "RAMA · Hebrew reading · Grade 9",
+    "url": "https://rama.gov.il/assessments/tnufa-lang-9-2026-heb",
+    "checkedAt": "2026-12-15",
+    "sourceSha256": "dc4942e9b32041dd057939d7f05f7f0e9424eb9462511633a46c6ca2468328ec"
   }
 ]
