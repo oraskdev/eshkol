@@ -2994,5 +2994,18 @@
     "snapshot": "content/completion/worksheet-eligible-status.json",
     "remainingCells": 1260,
     "pendingInspectionFile": "content/completion/grade-eight-synthesis-live.json#openPaths"
+  },
+  "dec15NewsVerification": {
+    "verifiedAt": "2026-12-15T02:37:21.619287+00:00",
+    "release": "818cff3fd8bbe1076bf0da741c0266d77ee32098",
+    "report": "docs/KitaAlef-NEWS-2026-12-15.md",
+    "evidence": "content/completion/dec15-news-live.json",
+    "dailyEditions": {
+      "he": 10,
+      "en": 10,
+      "ar": 10,
+      "ru": 10
+    },
+    "pendingInspectionFile": "content/completion/dec15-news-live.json#openPaths"
   }
 }

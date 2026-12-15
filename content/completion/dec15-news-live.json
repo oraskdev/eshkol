@@ -1,0 +1,1582 @@
+{
+  "verifiedAt": "2026-12-15T02:37:21.619287+00:00",
+  "release": "818cff3fd8bbe1076bf0da741c0266d77ee32098",
+  "deployment": {
+    "id": "dep-dcga69vlot8c73ep30kg",
+    "release": "818cff3fd8bbe1076bf0da741c0266d77ee32098",
+    "status": "live",
+    "finishedAt": "2026-12-15T02:34:13.414593Z"
+  },
+  "parent": "734e19aa714eebb729db94991ee48b0b82856d56",
+  "previous": "da6947884943afaf42ba7fdfc448d5ff66314d51",
+  "pr": "https://github.com/oraskdev/eshkol/pull/556",
+  "ci": "https://github.com/oraskdev/eshkol/actions/runs/49442882042/job/152196529213",
+  "localTests": 1491,
+  "initial": {
+    "day": "2026-12-15",
+    "checked": "2026-12-15T01:47:19.516436+00:00",
+    "zone": "Asia/Jerusalem",
+    "rssAndSitemaps": {
+      "he": 0,
+      "en": 0,
+      "ar": 0,
+      "ru": 0
+    },
+    "missing": {
+      "he": [],
+      "en": [],
+      "ar": [],
+      "ru": []
+    },
+    "slugs": [],
+    "matched": false
+  },
+  "trend": "Ten usable IL phrases and zero direct source headline matches. Chosen for educational relevance.",
+  "isolatedPublicationCheck": "10 of 10 checked against current primary pages, paragraph fingerprints, exact publication instants and official feeds using local Postgres. IndexNow disabled for the isolated run.",
+  "daily": {
+    "day": "2026-12-15",
+    "checked": "2026-12-15T02:34:55.678055+00:00",
+    "zone": "Asia/Jerusalem",
+    "rssAndSitemaps": {
+      "he": 10,
+      "en": 10,
+      "ar": 10,
+      "ru": 10
+    },
+    "missing": {
+      "he": [],
+      "en": [],
+      "ar": [],
+      "ru": []
+    },
+    "slugs": [
+      "boise-ai-ethics-artificial-meaning",
+      "boise-flora-photo-gaps",
+      "boise-microelectronics-center-chips",
+      "boise-space-engineering-curriculum",
+      "clemson-shark-field-samples",
+      "georgia-rural-medical-training",
+      "idaho-cyber-mentors-career",
+      "missouri-classroom-evening-study",
+      "missouri-farm-drone-degree",
+      "usc-lucas-visual-storytelling"
+    ],
+    "matched": true
+  },
+  "articles": [
+    {
+      "modified": "2026-12-15T02:34:15.345Z",
+      "path": "/news/clemson-shark-field-samples",
+      "lang": "he",
+      "status": 200,
+      "author": "KitaAlef Team",
+      "published": "2026-12-15T02:34:12.472Z",
+      "selfCanonical": true,
+      "alternates": 5,
+      "rss": true,
+      "newsMaps": true,
+      "source": true,
+      "article": true,
+      "images": 3
+    },
+    {
+      "modified": "2026-12-15T02:34:16.647Z",
+      "path": "/news/boise-flora-photo-gaps",
+      "lang": "he",
+      "status": 200,
+      "author": "KitaAlef Team",
+      "published": "2026-12-15T02:34:12.472Z",
+      "selfCanonical": true,
+      "alternates": 5,
+      "rss": true,
+      "newsMaps": true,
+      "source": true,
+      "article": true,
+      "images": 3
+    },
+    {
+      "modified": "2026-12-15T02:34:17.646Z",
+      "path": "/news/boise-space-engineering-curriculum",
+      "lang": "he",
+      "status": 200,
+      "author": "KitaAlef Team",
+      "published": "2026-12-15T02:34:12.472Z",
+      "selfCanonical": true,
+      "alternates": 5,
+      "rss": true,
+      "newsMaps": true,
+      "source": true,
+      "article": true,
+      "images": 3
+    },
+    {
+      "modified": "2026-12-15T02:34:20.039Z",
+      "path": "/news/missouri-farm-drone-degree",
+      "lang": "he",
+      "status": 200,
+      "author": "KitaAlef Team",
+      "published": "2026-12-15T02:34:12.472Z",
+      "selfCanonical": true,
+      "alternates": 5,
+      "rss": true,
+      "newsMaps": true,
+      "source": true,
+      "article": true,
+      "images": 3
+    },
+    {
+      "modified": "2026-12-15T02:34:21.843Z",
+      "path": "/news/missouri-classroom-evening-study",
+      "lang": "he",
+      "status": 200,
+      "author": "KitaAlef Team",
+      "published": "2026-12-15T02:34:12.472Z",
+      "selfCanonical": true,
+      "alternates": 5,
+      "rss": true,
+      "newsMaps": true,
+      "source": true,
+      "article": true,
+      "images": 3
+    },
+    {
+      "modified": "2026-12-15T02:34:23.347Z",
+      "path": "/news/georgia-rural-medical-training",
+      "lang": "he",
+      "status": 200,
+      "author": "KitaAlef Team",
+      "published": "2026-12-15T02:34:12.472Z",
+      "selfCanonical": true,
+      "alternates": 5,
+      "rss": true,
+      "newsMaps": true,
+      "source": true,
+      "article": true,
+      "images": 3
+    },
+    {
+      "modified": "2026-12-15T02:34:24.041Z",
+      "path": "/news/usc-lucas-visual-storytelling",
+      "lang": "he",
+      "status": 200,
+      "author": "KitaAlef Team",
+      "published": "2026-12-15T02:34:12.472Z",
+      "selfCanonical": true,
+      "alternates": 5,
+      "rss": true,
+      "newsMaps": true,
+      "source": true,
+      "article": true,
+      "images": 3
+    },
+    {
+      "modified": "2026-12-15T02:34:24.943Z",
+      "path": "/news/idaho-cyber-mentors-career",
+      "lang": "he",
+      "status": 200,
+      "author": "KitaAlef Team",
+      "published": "2026-12-15T02:34:12.472Z",
+      "selfCanonical": true,
+      "alternates": 5,
+      "rss": true,
+      "newsMaps": true,
+      "source": true,
+      "article": true,
+      "images": 3
+    },
+    {
+      "modified": "2026-12-15T02:34:25.646Z",
+      "path": "/news/boise-microelectronics-center-chips",
+      "lang": "he",
+      "status": 200,
+      "author": "KitaAlef Team",
+      "published": "2026-12-15T02:34:12.472Z",
+      "selfCanonical": true,
+      "alternates": 5,
+      "rss": true,
+      "newsMaps": true,
+      "source": true,
+      "article": true,
+      "images": 3
+    },
+    {
+      "modified": "2026-12-15T02:34:26.658Z",
+      "path": "/news/boise-ai-ethics-artificial-meaning",
+      "lang": "he",
+      "status": 200,
+      "author": "KitaAlef Team",
+      "published": "2026-12-15T02:34:12.472Z",
+      "selfCanonical": true,
+      "alternates": 5,
+      "rss": true,
+      "newsMaps": true,
+      "source": true,
+      "article": true,
+      "images": 3
+    },
+    {
+      "modified": "2026-12-15T02:34:15.345Z",
+      "path": "/ar/news/clemson-shark-field-samples",
+      "lang": "ar",
+      "status": 200,
+      "author": "KitaAlef Team",
+      "published": "2026-12-15T02:34:12.472Z",
+      "selfCanonical": true,
+      "alternates": 5,
+      "rss": true,
+      "newsMaps": true,
+      "source": true,
+      "article": true
+    },
+    {
+      "modified": "2026-12-15T02:34:16.647Z",
+      "path": "/ar/news/boise-flora-photo-gaps",
+      "lang": "ar",
+      "status": 200,
+      "author": "KitaAlef Team",
+      "published": "2026-12-15T02:34:12.472Z",
+      "selfCanonical": true,
+      "alternates": 5,
+      "rss": true,
+      "newsMaps": true,
+      "source": true,
+      "article": true
+    },
+    {
+      "modified": "2026-12-15T02:34:17.646Z",
+      "path": "/ar/news/boise-space-engineering-curriculum",
+      "lang": "ar",
+      "status": 200,
+      "author": "KitaAlef Team",
+      "published": "2026-12-15T02:34:12.472Z",
+      "selfCanonical": true,
+      "alternates": 5,
+      "rss": true,
+      "newsMaps": true,
+      "source": true,
+      "article": true
+    },
+    {
+      "modified": "2026-12-15T02:34:20.039Z",
+      "path": "/ar/news/missouri-farm-drone-degree",
+      "lang": "ar",
+      "status": 200,
+      "author": "KitaAlef Team",
+      "published": "2026-12-15T02:34:12.472Z",
+      "selfCanonical": true,
+      "alternates": 5,
+      "rss": true,
+      "newsMaps": true,
+      "source": true,
+      "article": true
+    },
+    {
+      "modified": "2026-12-15T02:34:21.843Z",
+      "path": "/ar/news/missouri-classroom-evening-study",
+      "lang": "ar",
+      "status": 200,
+      "author": "KitaAlef Team",
+      "published": "2026-12-15T02:34:12.472Z",
+      "selfCanonical": true,
+      "alternates": 5,
+      "rss": true,
+      "newsMaps": true,
+      "source": true,
+      "article": true
+    },
+    {
+      "modified": "2026-12-15T02:34:23.347Z",
+      "path": "/ar/news/georgia-rural-medical-training",
+      "lang": "ar",
+      "status": 200,
+      "author": "KitaAlef Team",
+      "published": "2026-12-15T02:34:12.472Z",
+      "selfCanonical": true,
+      "alternates": 5,
+      "rss": true,
+      "newsMaps": true,
+      "source": true,
+      "article": true
+    },
+    {
+      "modified": "2026-12-15T02:34:24.041Z",
+      "path": "/ar/news/usc-lucas-visual-storytelling",
+      "lang": "ar",
+      "status": 200,
+      "author": "KitaAlef Team",
+      "published": "2026-12-15T02:34:12.472Z",
+      "selfCanonical": true,
+      "alternates": 5,
+      "rss": true,
+      "newsMaps": true,
+      "source": true,
+      "article": true
+    },
+    {
+      "modified": "2026-12-15T02:34:24.943Z",
+      "path": "/ar/news/idaho-cyber-mentors-career",
+      "lang": "ar",
+      "status": 200,
+      "author": "KitaAlef Team",
+      "published": "2026-12-15T02:34:12.472Z",
+      "selfCanonical": true,
+      "alternates": 5,
+      "rss": true,
+      "newsMaps": true,
+      "source": true,
+      "article": true
+    },
+    {
+      "modified": "2026-12-15T02:34:25.646Z",
+      "path": "/ar/news/boise-microelectronics-center-chips",
+      "lang": "ar",
+      "status": 200,
+      "author": "KitaAlef Team",
+      "published": "2026-12-15T02:34:12.472Z",
+      "selfCanonical": true,
+      "alternates": 5,
+      "rss": true,
+      "newsMaps": true,
+      "source": true,
+      "article": true
+    },
+    {
+      "modified": "2026-12-15T02:34:26.658Z",
+      "path": "/ar/news/boise-ai-ethics-artificial-meaning",
+      "lang": "ar",
+      "status": 200,
+      "author": "KitaAlef Team",
+      "published": "2026-12-15T02:34:12.472Z",
+      "selfCanonical": true,
+      "alternates": 5,
+      "rss": true,
+      "newsMaps": true,
+      "source": true,
+      "article": true
+    },
+    {
+      "modified": "2026-12-15T02:34:15.345Z",
+      "path": "/ru/news/clemson-shark-field-samples",
+      "lang": "ru",
+      "status": 200,
+      "author": "KitaAlef Team",
+      "published": "2026-12-15T02:34:12.472Z",
+      "selfCanonical": true,
+      "alternates": 5,
+      "rss": true,
+      "newsMaps": true,
+      "source": true,
+      "article": true
+    },
+    {
+      "modified": "2026-12-15T02:34:16.647Z",
+      "path": "/ru/news/boise-flora-photo-gaps",
+      "lang": "ru",
+      "status": 200,
+      "author": "KitaAlef Team",
+      "published": "2026-12-15T02:34:12.472Z",
+      "selfCanonical": true,
+      "alternates": 5,
+      "rss": true,
+      "newsMaps": true,
+      "source": true,
+      "article": true
+    },
+    {
+      "modified": "2026-12-15T02:34:17.646Z",
+      "path": "/ru/news/boise-space-engineering-curriculum",
+      "lang": "ru",
+      "status": 200,
+      "author": "KitaAlef Team",
+      "published": "2026-12-15T02:34:12.472Z",
+      "selfCanonical": true,
+      "alternates": 5,
+      "rss": true,
+      "newsMaps": true,
+      "source": true,
+      "article": true
+    },
+    {
+      "modified": "2026-12-15T02:34:20.039Z",
+      "path": "/ru/news/missouri-farm-drone-degree",
+      "lang": "ru",
+      "status": 200,
+      "author": "KitaAlef Team",
+      "published": "2026-12-15T02:34:12.472Z",
+      "selfCanonical": true,
+      "alternates": 5,
+      "rss": true,
+      "newsMaps": true,
+      "source": true,
+      "article": true
+    },
+    {
+      "modified": "2026-12-15T02:34:21.843Z",
+      "path": "/ru/news/missouri-classroom-evening-study",
+      "lang": "ru",
+      "status": 200,
+      "author": "KitaAlef Team",
+      "published": "2026-12-15T02:34:12.472Z",
+      "selfCanonical": true,
+      "alternates": 5,
+      "rss": true,
+      "newsMaps": true,
+      "source": true,
+      "article": true
+    },
+    {
+      "modified": "2026-12-15T02:34:23.347Z",
+      "path": "/ru/news/georgia-rural-medical-training",
+      "lang": "ru",
+      "status": 200,
+      "author": "KitaAlef Team",
+      "published": "2026-12-15T02:34:12.472Z",
+      "selfCanonical": true,
+      "alternates": 5,
+      "rss": true,
+      "newsMaps": true,
+      "source": true,
+      "article": true
+    },
+    {
+      "modified": "2026-12-15T02:34:24.041Z",
+      "path": "/ru/news/usc-lucas-visual-storytelling",
+      "lang": "ru",
+      "status": 200,
+      "author": "KitaAlef Team",
+      "published": "2026-12-15T02:34:12.472Z",
+      "selfCanonical": true,
+      "alternates": 5,
+      "rss": true,
+      "newsMaps": true,
+      "source": true,
+      "article": true
+    },
+    {
+      "modified": "2026-12-15T02:34:24.943Z",
+      "path": "/ru/news/idaho-cyber-mentors-career",
+      "lang": "ru",
+      "status": 200,
+      "author": "KitaAlef Team",
+      "published": "2026-12-15T02:34:12.472Z",
+      "selfCanonical": true,
+      "alternates": 5,
+      "rss": true,
+      "newsMaps": true,
+      "source": true,
+      "article": true
+    },
+    {
+      "modified": "2026-12-15T02:34:25.646Z",
+      "path": "/ru/news/boise-microelectronics-center-chips",
+      "lang": "ru",
+      "status": 200,
+      "author": "KitaAlef Team",
+      "published": "2026-12-15T02:34:12.472Z",
+      "selfCanonical": true,
+      "alternates": 5,
+      "rss": true,
+      "newsMaps": true,
+      "source": true,
+      "article": true
+    },
+    {
+      "modified": "2026-12-15T02:34:26.658Z",
+      "path": "/ru/news/boise-ai-ethics-artificial-meaning",
+      "lang": "ru",
+      "status": 200,
+      "author": "KitaAlef Team",
+      "published": "2026-12-15T02:34:12.472Z",
+      "selfCanonical": true,
+      "alternates": 5,
+      "rss": true,
+      "newsMaps": true,
+      "source": true,
+      "article": true
+    },
+    {
+      "modified": "2026-12-15T02:34:15.345Z",
+      "path": "/en/news/clemson-shark-field-samples",
+      "lang": "en",
+      "status": 200,
+      "author": "KitaAlef Team",
+      "published": "2026-12-15T02:34:12.472Z",
+      "selfCanonical": true,
+      "alternates": 5,
+      "rss": true,
+      "newsMaps": true,
+      "source": true,
+      "article": true
+    },
+    {
+      "modified": "2026-12-15T02:34:16.647Z",
+      "path": "/en/news/boise-flora-photo-gaps",
+      "lang": "en",
+      "status": 200,
+      "author": "KitaAlef Team",
+      "published": "2026-12-15T02:34:12.472Z",
+      "selfCanonical": true,
+      "alternates": 5,
+      "rss": true,
+      "newsMaps": true,
+      "source": true,
+      "article": true
+    },
+    {
+      "modified": "2026-12-15T02:34:17.646Z",
+      "path": "/en/news/boise-space-engineering-curriculum",
+      "lang": "en",
+      "status": 200,
+      "author": "KitaAlef Team",
+      "published": "2026-12-15T02:34:12.472Z",
+      "selfCanonical": true,
+      "alternates": 5,
+      "rss": true,
+      "newsMaps": true,
+      "source": true,
+      "article": true
+    },
+    {
+      "modified": "2026-12-15T02:34:20.039Z",
+      "path": "/en/news/missouri-farm-drone-degree",
+      "lang": "en",
+      "status": 200,
+      "author": "KitaAlef Team",
+      "published": "2026-12-15T02:34:12.472Z",
+      "selfCanonical": true,
+      "alternates": 5,
+      "rss": true,
+      "newsMaps": true,
+      "source": true,
+      "article": true
+    },
+    {
+      "modified": "2026-12-15T02:34:21.843Z",
+      "path": "/en/news/missouri-classroom-evening-study",
+      "lang": "en",
+      "status": 200,
+      "author": "KitaAlef Team",
+      "published": "2026-12-15T02:34:12.472Z",
+      "selfCanonical": true,
+      "alternates": 5,
+      "rss": true,
+      "newsMaps": true,
+      "source": true,
+      "article": true
+    },
+    {
+      "modified": "2026-12-15T02:34:23.347Z",
+      "path": "/en/news/georgia-rural-medical-training",
+      "lang": "en",
+      "status": 200,
+      "author": "KitaAlef Team",
+      "published": "2026-12-15T02:34:12.472Z",
+      "selfCanonical": true,
+      "alternates": 5,
+      "rss": true,
+      "newsMaps": true,
+      "source": true,
+      "article": true
+    },
+    {
+      "modified": "2026-12-15T02:34:24.041Z",
+      "path": "/en/news/usc-lucas-visual-storytelling",
+      "lang": "en",
+      "status": 200,
+      "author": "KitaAlef Team",
+      "published": "2026-12-15T02:34:12.472Z",
+      "selfCanonical": true,
+      "alternates": 5,
+      "rss": true,
+      "newsMaps": true,
+      "source": true,
+      "article": true
+    },
+    {
+      "modified": "2026-12-15T02:34:24.943Z",
+      "path": "/en/news/idaho-cyber-mentors-career",
+      "lang": "en",
+      "status": 200,
+      "author": "KitaAlef Team",
+      "published": "2026-12-15T02:34:12.472Z",
+      "selfCanonical": true,
+      "alternates": 5,
+      "rss": true,
+      "newsMaps": true,
+      "source": true,
+      "article": true
+    },
+    {
+      "modified": "2026-12-15T02:34:25.646Z",
+      "path": "/en/news/boise-microelectronics-center-chips",
+      "lang": "en",
+      "status": 200,
+      "author": "KitaAlef Team",
+      "published": "2026-12-15T02:34:12.472Z",
+      "selfCanonical": true,
+      "alternates": 5,
+      "rss": true,
+      "newsMaps": true,
+      "source": true,
+      "article": true
+    },
+    {
+      "modified": "2026-12-15T02:34:26.658Z",
+      "path": "/en/news/boise-ai-ethics-artificial-meaning",
+      "lang": "en",
+      "status": 200,
+      "author": "KitaAlef Team",
+      "published": "2026-12-15T02:34:12.472Z",
+      "selfCanonical": true,
+      "alternates": 5,
+      "rss": true,
+      "newsMaps": true,
+      "source": true,
+      "article": true
+    }
+  ],
+  "illustrations": "Ten original SVGs. Three public watermarked WebP aspect ratios per report.",
+  "sitemaps": [
+    {
+      "url": "https://kitaalef.com/sitemap.xml",
+      "result": "pass"
+    },
+    {
+      "url": "https://kitaalef.com/sitemaps/site.xml",
+      "entries": 27,
+      "result": "pass"
+    },
+    {
+      "url": "https://kitaalef.com/sitemaps/learning.xml",
+      "entries": 2039,
+      "result": "pass"
+    },
+    {
+      "url": "https://kitaalef.com/sitemaps/worksheets.xml",
+      "entries": 5840,
+      "result": "pass"
+    },
+    {
+      "url": "https://kitaalef.com/sitemaps/kindergarten.xml",
+      "entries": 402,
+      "result": "pass"
+    },
+    {
+      "url": "https://kitaalef.com/sitemaps/teachers.xml",
+      "entries": 7,
+      "result": "pass"
+    },
+    {
+      "url": "https://kitaalef.com/sitemaps/parents.xml",
+      "entries": 9,
+      "result": "pass"
+    },
+    {
+      "url": "https://kitaalef.com/sitemaps/students.xml",
+      "entries": 1,
+      "result": "pass"
+    },
+    {
+      "url": "https://kitaalef.com/sitemaps/exams.xml",
+      "entries": 2,
+      "result": "pass"
+    },
+    {
+      "url": "https://kitaalef.com/sitemaps/games.xml",
+      "entries": 33,
+      "result": "pass"
+    },
+    {
+      "url": "https://kitaalef.com/sitemaps/tools.xml",
+      "entries": 272,
+      "result": "pass"
+    },
+    {
+      "url": "https://kitaalef.com/sitemaps/calendar.xml",
+      "entries": 301,
+      "result": "pass"
+    },
+    {
+      "url": "https://kitaalef.com/sitemaps/magazine.xml",
+      "entries": 2257,
+      "result": "pass"
+    },
+    {
+      "url": "https://kitaalef.com/sitemaps/news.xml",
+      "entries": 84,
+      "result": "pass"
+    },
+    {
+      "url": "https://kitaalef.com/sitemaps/recent-news.xml",
+      "entries": 80,
+      "result": "pass"
+    },
+    {
+      "url": "https://kitaalef.com/sitemaps/languages.xml",
+      "entries": 15,
+      "result": "pass"
+    }
+  ],
+  "inventory": {
+    "checked": "2026-12-15T02:34:59.897128+00:00",
+    "release": "818cff3fd8bbe1076bf0da741c0266d77ee32098",
+    "distinct": 11289,
+    "files": {
+      "https://kitaalef.com/sitemaps/site.xml": 27,
+      "https://kitaalef.com/sitemaps/learning.xml": 2039,
+      "https://kitaalef.com/sitemaps/worksheets.xml": 5840,
+      "https://kitaalef.com/sitemaps/kindergarten.xml": 402,
+      "https://kitaalef.com/sitemaps/teachers.xml": 7,
+      "https://kitaalef.com/sitemaps/parents.xml": 9,
+      "https://kitaalef.com/sitemaps/students.xml": 1,
+      "https://kitaalef.com/sitemaps/exams.xml": 2,
+      "https://kitaalef.com/sitemaps/games.xml": 33,
+      "https://kitaalef.com/sitemaps/tools.xml": 272,
+      "https://kitaalef.com/sitemaps/calendar.xml": 301,
+      "https://kitaalef.com/sitemaps/magazine.xml": 2257,
+      "https://kitaalef.com/sitemaps/news.xml": 84,
+      "https://kitaalef.com/sitemaps/recent-news.xml": 80,
+      "https://kitaalef.com/sitemaps/languages.xml": 15
+    }
+  },
+  "homepage": [
+    {
+      "width": 320,
+      "counters": [
+        "2,038",
+        "5,736",
+        "2,257",
+        "400",
+        "32"
+      ],
+      "overflow": false,
+      "axe": [],
+      "visible": [
+        true,
+        true,
+        true,
+        true,
+        true
+      ]
+    },
+    {
+      "width": 390,
+      "counters": [
+        "2,038",
+        "5,736",
+        "2,257",
+        "400",
+        "32"
+      ],
+      "overflow": false,
+      "axe": [],
+      "visible": [
+        true,
+        true,
+        true,
+        true,
+        true
+      ]
+    },
+    {
+      "width": 430,
+      "counters": [
+        "2,038",
+        "5,736",
+        "2,257",
+        "400",
+        "32"
+      ],
+      "overflow": false,
+      "axe": [],
+      "visible": [
+        true,
+        true,
+        true,
+        true,
+        true
+      ]
+    },
+    {
+      "width": 768,
+      "counters": [
+        "2,038",
+        "5,736",
+        "2,257",
+        "400",
+        "32"
+      ],
+      "overflow": false,
+      "axe": [],
+      "visible": [
+        true,
+        true,
+        true,
+        true,
+        true
+      ]
+    },
+    {
+      "width": 1440,
+      "counters": [
+        "2,038",
+        "5,736",
+        "2,257",
+        "400",
+        "32"
+      ],
+      "overflow": false,
+      "axe": [],
+      "visible": [
+        true,
+        true,
+        true,
+        true,
+        true
+      ]
+    }
+  ],
+  "ui": {
+    "results": [
+      {
+        "route": "/news",
+        "width": 320,
+        "lang": "he",
+        "overflow": 0,
+        "links": 8
+      },
+      {
+        "route": "/news/clemson-shark-field-samples",
+        "width": 320,
+        "lang": "he",
+        "overflow": 0,
+        "links": 8
+      },
+      {
+        "route": "/ar/news",
+        "width": 320,
+        "lang": "ar",
+        "overflow": 0,
+        "links": 8
+      },
+      {
+        "route": "/ar/news/clemson-shark-field-samples",
+        "width": 320,
+        "lang": "ar",
+        "overflow": 0,
+        "links": 8
+      },
+      {
+        "route": "/en/news",
+        "width": 320,
+        "lang": "en",
+        "overflow": 0,
+        "links": 8
+      },
+      {
+        "route": "/en/news/clemson-shark-field-samples",
+        "width": 320,
+        "lang": "en",
+        "overflow": 0,
+        "links": 8
+      },
+      {
+        "route": "/ru/news",
+        "width": 320,
+        "lang": "ru",
+        "overflow": 0,
+        "links": 8
+      },
+      {
+        "route": "/ru/news/clemson-shark-field-samples",
+        "width": 320,
+        "lang": "ru",
+        "overflow": 0,
+        "links": 8
+      },
+      {
+        "route": "/news",
+        "width": 390,
+        "lang": "he",
+        "overflow": 0,
+        "links": 8
+      },
+      {
+        "route": "/news/clemson-shark-field-samples",
+        "width": 390,
+        "lang": "he",
+        "overflow": 0,
+        "links": 8
+      },
+      {
+        "route": "/ar/news",
+        "width": 390,
+        "lang": "ar",
+        "overflow": 0,
+        "links": 8
+      },
+      {
+        "route": "/ar/news/clemson-shark-field-samples",
+        "width": 390,
+        "lang": "ar",
+        "overflow": 0,
+        "links": 8
+      },
+      {
+        "route": "/en/news",
+        "width": 390,
+        "lang": "en",
+        "overflow": 0,
+        "links": 8
+      },
+      {
+        "route": "/en/news/clemson-shark-field-samples",
+        "width": 390,
+        "lang": "en",
+        "overflow": 0,
+        "links": 8
+      },
+      {
+        "route": "/ru/news",
+        "width": 390,
+        "lang": "ru",
+        "overflow": 0,
+        "links": 8
+      },
+      {
+        "route": "/ru/news/clemson-shark-field-samples",
+        "width": 390,
+        "lang": "ru",
+        "overflow": 0,
+        "links": 8
+      },
+      {
+        "route": "/news",
+        "width": 768,
+        "lang": "he",
+        "overflow": 0,
+        "links": 8
+      },
+      {
+        "route": "/news/clemson-shark-field-samples",
+        "width": 768,
+        "lang": "he",
+        "overflow": 0,
+        "links": 8
+      },
+      {
+        "route": "/ar/news",
+        "width": 768,
+        "lang": "ar",
+        "overflow": 0,
+        "links": 8
+      },
+      {
+        "route": "/ar/news/clemson-shark-field-samples",
+        "width": 768,
+        "lang": "ar",
+        "overflow": 0,
+        "links": 8
+      },
+      {
+        "route": "/en/news",
+        "width": 768,
+        "lang": "en",
+        "overflow": 0,
+        "links": 8
+      },
+      {
+        "route": "/en/news/clemson-shark-field-samples",
+        "width": 768,
+        "lang": "en",
+        "overflow": 0,
+        "links": 8
+      },
+      {
+        "route": "/ru/news",
+        "width": 768,
+        "lang": "ru",
+        "overflow": 0,
+        "links": 8
+      },
+      {
+        "route": "/ru/news/clemson-shark-field-samples",
+        "width": 768,
+        "lang": "ru",
+        "overflow": 0,
+        "links": 8
+      },
+      {
+        "route": "/news",
+        "width": 1440,
+        "lang": "he",
+        "overflow": 0,
+        "links": 8
+      },
+      {
+        "route": "/news/clemson-shark-field-samples",
+        "width": 1440,
+        "lang": "he",
+        "overflow": 0,
+        "links": 8
+      },
+      {
+        "route": "/ar/news",
+        "width": 1440,
+        "lang": "ar",
+        "overflow": 0,
+        "links": 8
+      },
+      {
+        "route": "/ar/news/clemson-shark-field-samples",
+        "width": 1440,
+        "lang": "ar",
+        "overflow": 0,
+        "links": 8
+      },
+      {
+        "route": "/en/news",
+        "width": 1440,
+        "lang": "en",
+        "overflow": 0,
+        "links": 8
+      },
+      {
+        "route": "/en/news/clemson-shark-field-samples",
+        "width": 1440,
+        "lang": "en",
+        "overflow": 0,
+        "links": 8
+      },
+      {
+        "route": "/ru/news",
+        "width": 1440,
+        "lang": "ru",
+        "overflow": 0,
+        "links": 8
+      },
+      {
+        "route": "/ru/news/clemson-shark-field-samples",
+        "width": 1440,
+        "lang": "ru",
+        "overflow": 0,
+        "links": 8
+      }
+    ],
+    "axe": [
+      {
+        "route": "/news",
+        "passes": 21,
+        "violations": [],
+        "manual": [
+          "color-contrast",
+          "label-content-name-mismatch"
+        ]
+      },
+      {
+        "route": "/news/clemson-shark-field-samples",
+        "passes": 23,
+        "violations": [],
+        "manual": [
+          "color-contrast",
+          "label-content-name-mismatch"
+        ]
+      },
+      {
+        "route": "/ar/news",
+        "passes": 21,
+        "violations": [],
+        "manual": [
+          "color-contrast",
+          "label-content-name-mismatch"
+        ]
+      },
+      {
+        "route": "/ar/news/clemson-shark-field-samples",
+        "passes": 20,
+        "violations": [],
+        "manual": [
+          "color-contrast",
+          "label-content-name-mismatch"
+        ]
+      },
+      {
+        "route": "/en/news",
+        "passes": 21,
+        "violations": [],
+        "manual": [
+          "color-contrast",
+          "label-content-name-mismatch"
+        ]
+      },
+      {
+        "route": "/en/news/clemson-shark-field-samples",
+        "passes": 20,
+        "violations": [],
+        "manual": [
+          "color-contrast",
+          "label-content-name-mismatch"
+        ]
+      },
+      {
+        "route": "/ru/news",
+        "passes": 21,
+        "violations": [],
+        "manual": [
+          "color-contrast",
+          "label-content-name-mismatch"
+        ]
+      },
+      {
+        "route": "/ru/news/clemson-shark-field-samples",
+        "passes": 20,
+        "violations": [],
+        "manual": [
+          "color-contrast",
+          "label-content-name-mismatch"
+        ]
+      }
+    ]
+  },
+  "authAndLearning": {
+    "at": "2026-12-15T02:34:33.114672+00:00",
+    "refs": [
+      "/learn/research-question-window",
+      "/learn/negev-desert-plants-save-water",
+      "/learn/self-selected-online-poll",
+      "/learn/opportunity-cost",
+      "/learn/summary-organizer-by-text-structure",
+      "/learn/map-scale-real-distance",
+      "/learn/three-picture-story-order",
+      "/learn/research-design-lab",
+      "/learn/binary-capacity",
+      "/learn/hebrew-argument-counterargument-reply"
+    ],
+    "anonymous": {
+      "/admin/growth": "307 https://kitaalef.com/login",
+      "/admin/growth/export": "307 https://kitaalef.com/login",
+      "/admin/analytics/search": "307 https://kitaalef.com/login"
+    }
+  },
+  "accepted": {
+    "guides": 2246,
+    "lessons": 2038,
+    "worksheets": 5736,
+    "workedExercises": 3673,
+    "detailedExplanations": 1025,
+    "calendarAndInstitutionPages": 300,
+    "games": 32,
+    "toolsAndGames": 302,
+    "calendarPages": 300,
+    "institutions": 56,
+    "healthyNewsSources": 102,
+    "publicPagesExcludingNews": 10641,
+    "reviewedIntents": 824,
+    "reviewedPhrases": 4739
+  },
+  "openPaths": [
+    "/ar/news",
+    "/ar/news/bampfa-film-archive-class",
+    "/ar/news/berkeley-clocks-in-orbit",
+    "/ar/news/berkeley-ukraine-library-search",
+    "/ar/news/boise-ai-ethics-artificial-meaning",
+    "/ar/news/boise-baja-team-clock",
+    "/ar/news/boise-flora-photo-gaps",
+    "/ar/news/boise-microelectronics-center-chips",
+    "/ar/news/boise-space-engineering-curriculum",
+    "/ar/news/braude-ai-exponential-growth-class",
+    "/ar/news/braude-patent-application-headline",
+    "/ar/news/clemson-shark-field-samples",
+    "/ar/news/cordoba-ai-historical-spelling",
+    "/ar/news/ecu-score-scholarships",
+    "/ar/news/georgia-rural-medical-training",
+    "/ar/news/idaho-cyber-mentors-career",
+    "/ar/news/missouri-classroom-evening-study",
+    "/ar/news/missouri-farm-drone-degree",
+    "/ar/news/rise-research-school-day",
+    "/ar/news/usc-lucas-visual-storytelling",
+    "/ar/news/uwf-fisheries-robot-hand",
+    "/ar/stock-market-for-kids",
+    "/ar/stock-market-for-kids/charts",
+    "/en/news",
+    "/en/news/bampfa-film-archive-class",
+    "/en/news/berkeley-clocks-in-orbit",
+    "/en/news/berkeley-ukraine-library-search",
+    "/en/news/boise-ai-ethics-artificial-meaning",
+    "/en/news/boise-baja-team-clock",
+    "/en/news/boise-flora-photo-gaps",
+    "/en/news/boise-microelectronics-center-chips",
+    "/en/news/boise-space-engineering-curriculum",
+    "/en/news/braude-ai-exponential-growth-class",
+    "/en/news/braude-patent-application-headline",
+    "/en/news/clemson-shark-field-samples",
+    "/en/news/cordoba-ai-historical-spelling",
+    "/en/news/ecu-score-scholarships",
+    "/en/news/georgia-rural-medical-training",
+    "/en/news/idaho-cyber-mentors-career",
+    "/en/news/missouri-classroom-evening-study",
+    "/en/news/missouri-farm-drone-degree",
+    "/en/news/rise-research-school-day",
+    "/en/news/usc-lucas-visual-storytelling",
+    "/en/news/uwf-fisheries-robot-hand",
+    "/en/stock-market-for-kids",
+    "/en/stock-market-for-kids/charts",
+    "/games/ten-bus",
+    "/learn/calendar-month-lengths",
+    "/learn/change-from-fifty-count-up",
+    "/learn/change-from-twenty-shekels",
+    "/learn/circle-area-radius",
+    "/learn/competitive-market-welfare",
+    "/learn/cooling-intervals",
+    "/learn/coordinate-reflection",
+    "/learn/count-on-from-bigger-addend",
+    "/learn/cube-edge-doubling",
+    "/learn/cylinder-label-lateral-area",
+    "/learn/days-between-dates",
+    "/learn/degrees-minutes-seconds-map",
+    "/learn/distance-two-points-pythagoras",
+    "/learn/division-question-units",
+    "/learn/double-one-halve-other",
+    "/learn/ean-thirteen-check-digit",
+    "/learn/elapsed-minutes-within-hour",
+    "/learn/equal-groups-times-story",
+    "/learn/equals-sign-both-sides",
+    "/learn/even-odd-pairs",
+    "/learn/first-number-notebook",
+    "/learn/fraction-units-and-wholes",
+    "/learn/gamblers-fallacy-coin-streak",
+    "/learn/grade-one-shapes-on-the-paper-table",
+    "/learn/grade-two-rectangle-rows-and-shares",
+    "/learn/greater-less-signs-crocodile",
+    "/learn/groups-and-products",
+    "/learn/halve-tens-and-ones-separately",
+    "/learn/hundreds-regroup-as-tens",
+    "/learn/inverse-proportion-pumps-hours",
+    "/learn/israeli-coins-make-amount",
+    "/learn/linear-equation-with-brackets",
+    "/learn/make-ten-bridge-addition",
+    "/learn/mean-from-data-tables",
+    "/learn/merging-sources-grade-eight",
+    "/learn/minutes-to-next-hour",
+    "/learn/near-doubles-add-one",
+    "/learn/negative-base-square-order",
+    "/learn/number-line-hops-to-twenty",
+    "/learn/odd-plus-odd-makes-even",
+    "/learn/order-of-discounts",
+    "/learn/parallel-line-similar-triangles",
+    "/learn/percent-up-then-down",
+    "/learn/polygon-interior-angle-sum",
+    "/learn/pythagoras-diagonal-shortcut",
+    "/learn/pythagoras-ladder-wall",
+    "/learn/pythagorean-converse-right-angle",
+    "/learn/ratio-and-reference-whole",
+    "/learn/reading-claims-evidence",
+    "/learn/reading-school-timetables",
+    "/learn/rel-freq-estimate",
+    "/learn/rhythm-phase",
+    "/learn/ring-area-annulus",
+    "/learn/same-numerator-compare",
+    "/learn/scientific-notation-multiply",
+    "/learn/scientific-notation-powers-ten",
+    "/learn/similar-triangles-shadow-height",
+    "/learn/skip-count-by-fives-ones-digit",
+    "/learn/subtract-down-through-ten",
+    "/learn/take-away-subtraction-story",
+    "/learn/two-coins-sample-space",
+    "/learn/two-dice-difference-table",
+    "/learn/two-dice-sum-table",
+    "/learn/two-digit-strategies",
+    "/learn/weekday-clues",
+    "/magazine/family-daycare-handover",
+    "/magazine/first-garden-photo-route",
+    "/magazine/first-grade-reading-pause",
+    "/magazine/grade-three-soil-observation",
+    "/magazine/kindergarten-pack-by-clue",
+    "/magazine/preschool-sound-delivery",
+    "/magazine/private-garden-compare-days",
+    "/magazine/second-grade-change-at-kiosk",
+    "/news",
+    "/news/bampfa-film-archive-class",
+    "/news/berkeley-clocks-in-orbit",
+    "/news/berkeley-ukraine-library-search",
+    "/news/boise-ai-ethics-artificial-meaning",
+    "/news/boise-baja-team-clock",
+    "/news/boise-flora-photo-gaps",
+    "/news/boise-microelectronics-center-chips",
+    "/news/boise-space-engineering-curriculum",
+    "/news/braude-ai-exponential-growth-class",
+    "/news/braude-patent-application-headline",
+    "/news/clemson-shark-field-samples",
+    "/news/cordoba-ai-historical-spelling",
+    "/news/ecu-score-scholarships",
+    "/news/editorial",
+    "/news/georgia-rural-medical-training",
+    "/news/idaho-cyber-mentors-career",
+    "/news/missouri-classroom-evening-study",
+    "/news/missouri-farm-drone-degree",
+    "/news/rise-research-school-day",
+    "/news/usc-lucas-visual-storytelling",
+    "/news/uwf-fisheries-robot-hand",
+    "/parents/gan-hova",
+    "/parents/gan-prati",
+    "/parents/gan-trom-hova",
+    "/parents/gan-trom-trom-hova",
+    "/parents/kita-alef",
+    "/parents/kita-bet",
+    "/parents/kita-gimel",
+    "/parents/mishpahton",
+    "/ru/news",
+    "/ru/news/bampfa-film-archive-class",
+    "/ru/news/berkeley-clocks-in-orbit",
+    "/ru/news/berkeley-ukraine-library-search",
+    "/ru/news/boise-ai-ethics-artificial-meaning",
+    "/ru/news/boise-baja-team-clock",
+    "/ru/news/boise-flora-photo-gaps",
+    "/ru/news/boise-microelectronics-center-chips",
+    "/ru/news/boise-space-engineering-curriculum",
+    "/ru/news/braude-ai-exponential-growth-class",
+    "/ru/news/braude-patent-application-headline",
+    "/ru/news/clemson-shark-field-samples",
+    "/ru/news/cordoba-ai-historical-spelling",
+    "/ru/news/ecu-score-scholarships",
+    "/ru/news/georgia-rural-medical-training",
+    "/ru/news/idaho-cyber-mentors-career",
+    "/ru/news/missouri-classroom-evening-study",
+    "/ru/news/missouri-farm-drone-degree",
+    "/ru/news/rise-research-school-day",
+    "/ru/news/usc-lucas-visual-storytelling",
+    "/ru/news/uwf-fisheries-robot-hand",
+    "/ru/stock-market-for-kids",
+    "/ru/stock-market-for-kids/charts",
+    "/stock-market-for-kids",
+    "/stock-market-for-kids/charts",
+    "/worksheets/aquarium-fill-line",
+    "/worksheets/calendar-art",
+    "/worksheets/calendar-bridges",
+    "/worksheets/calendar-bus",
+    "/worksheets/calendar-camp",
+    "/worksheets/calendar-clubs",
+    "/worksheets/calendar-garden",
+    "/worksheets/calendar-library",
+    "/worksheets/calendar-parcels",
+    "/worksheets/calendar-post",
+    "/worksheets/calendar-theatre",
+    "/worksheets/evidence-birds",
+    "/worksheets/evidence-bridge",
+    "/worksheets/evidence-garden",
+    "/worksheets/evidence-library",
+    "/worksheets/evidence-museum",
+    "/worksheets/evidence-podcast",
+    "/worksheets/evidence-repair",
+    "/worksheets/evidence-route",
+    "/worksheets/evidence-stage",
+    "/worksheets/evidence-survey",
+    "/worksheets/evidence-uniform",
+    "/worksheets/fairness-of-two-wheels",
+    "/worksheets/garden-drip-test",
+    "/worksheets/garden-seed-trays",
+    "/worksheets/grid-bike-meeting",
+    "/worksheets/grid-festival-shift",
+    "/worksheets/grid-harbour-beacons",
+    "/worksheets/grid-lake-fold",
+    "/worksheets/grid-market-detour",
+    "/worksheets/grid-orchard-fence",
+    "/worksheets/grid-park-inset",
+    "/worksheets/grid-picnic-plots",
+    "/worksheets/grid-river-crossing",
+    "/worksheets/grid-trail-scale",
+    "/worksheets/kiln-clay-cutting",
+    "/worksheets/layered-cube-exhibit",
+    "/worksheets/library-display-draw",
+    "/worksheets/market-ceiling",
+    "/worksheets/market-floor",
+    "/worksheets/market-imports",
+    "/worksheets/market-monopoly",
+    "/worksheets/market-noise",
+    "/worksheets/market-printing",
+    "/worksheets/market-studios",
+    "/worksheets/market-subsidy",
+    "/worksheets/market-tax",
+    "/worksheets/market-training",
+    "/worksheets/mean-archive-boxes",
+    "/worksheets/mean-choir-groups",
+    "/worksheets/mean-courtyard",
+    "/worksheets/mean-missing-walk",
+    "/worksheets/mean-parcel-edit",
+    "/worksheets/mean-reading-club",
+    "/worksheets/mean-relay-jumps",
+    "/worksheets/mean-scale-check",
+    "/worksheets/mean-seed-trays",
+    "/worksheets/mean-weather-log",
+    "/worksheets/missing-box-height",
+    "/worksheets/months-bakery",
+    "/worksheets/months-journal",
+    "/worksheets/months-mosaic",
+    "/worksheets/months-observatory",
+    "/worksheets/months-orchard",
+    "/worksheets/months-repairs",
+    "/worksheets/months-shifts",
+    "/worksheets/months-stamps",
+    "/worksheets/months-tickets",
+    "/worksheets/months-trail",
+    "/worksheets/months-weekends",
+    "/worksheets/museum-audio-choices",
+    "/worksheets/orchard-crate-packing",
+    "/worksheets/packing-same-volume",
+    "/worksheets/paired-spinner-sums",
+    "/worksheets/picnic-drink-station",
+    "/worksheets/rain-barrel-transfer",
+    "/worksheets/relay-order-lottery",
+    "/worksheets/rover-distance-draw",
+    "/worksheets/stairs-of-unit-blocks",
+    "/worksheets/studio-light-pairs",
+    "/worksheets/synthesis-archive",
+    "/worksheets/synthesis-bus",
+    "/worksheets/synthesis-canteen",
+    "/worksheets/synthesis-captions",
+    "/worksheets/synthesis-crossing",
+    "/worksheets/synthesis-rehearsal",
+    "/worksheets/synthesis-seeds",
+    "/worksheets/synthesis-shore",
+    "/worksheets/synthesis-translation",
+    "/worksheets/synthesis-water",
+    "/worksheets/tile-bag-protocol",
+    "/worksheets/time-clock-repair",
+    "/worksheets/time-ferry-connection",
+    "/worksheets/time-library-desk",
+    "/worksheets/time-mobile-library",
+    "/worksheets/time-museum-buses",
+    "/worksheets/time-oven-batches",
+    "/worksheets/time-relay-clock",
+    "/worksheets/time-studio-overlap",
+    "/worksheets/time-theatre-reset",
+    "/worksheets/time-water-turns",
+    "/worksheets/weather-station-simulation",
+    "/worksheets/weekday-bread",
+    "/worksheets/weekday-bus",
+    "/worksheets/weekday-keys",
+    "/worksheets/weekday-kite",
+    "/worksheets/weekday-pond",
+    "/worksheets/weekday-puppet",
+    "/worksheets/weekday-rhythm",
+    "/worksheets/weekday-seeds",
+    "/worksheets/weekday-shadows",
+    "/worksheets/weekday-soup"
+  ],
+  "search": {
+    "SEO coverage": [
+      [
+        "2026-12-15T01:24:15Z",
+        "150 inspected 78 IndexNow 2786/11249 indexed"
+      ],
+      [
+        "2026-12-15T01:38:44Z",
+        "150 inspected 71 IndexNow 2865/11249 indexed"
+      ],
+      [
+        "2026-12-15T01:48:55Z",
+        "150 inspected 22 IndexNow 2993/11249 indexed"
+      ],
+      [
+        "2026-12-15T02:03:47Z",
+        "150 inspected 130 IndexNow 3013/11249 indexed"
+      ],
+      [
+        "2026-12-15T02:13:47Z",
+        "150 inspected 90 IndexNow 3073/11249 indexed"
+      ],
+      [
+        "2026-12-15T02:28:45Z",
+        "150 inspected 90 IndexNow 3133/11249 indexed"
+      ],
+      [
+        "2026-12-15T02:30:12Z",
+        "1 inspected 0 IndexNow 3134/11249 indexed"
+      ]
+    ],
+    "IndexNow submitted": [
+      [
+        "2026-12-15T01:15:34Z",
+        "urls\":11,\"known\":11249"
+      ]
+    ],
+    "IndexNow publish ping": [
+      [
+        "2026-12-15T02:34:16Z",
+        "/news/clemson-shark-field-samples /ar/news/clemson-shark-field-samples /en/news/clemson-shark-field-samples /ru/news/clemson-shark-field-samples HTTP 200"
+      ],
+      [
+        "2026-12-15T02:34:17Z",
+        "/news/boise-flora-photo-gaps /ar/news/boise-flora-photo-gaps /en/news/boise-flora-photo-gaps /ru/news/boise-flora-photo-gaps HTTP 200"
+      ],
+      [
+        "2026-12-15T02:34:18Z",
+        "/news/boise-space-engineering-curriculum /ar/news/boise-space-engineering-curriculum /en/news/boise-space-engineering-curriculum /ru/news/boise-space-engineering-curriculum HTTP 200"
+      ],
+      [
+        "2026-12-15T02:34:20Z",
+        "/news/missouri-farm-drone-degree /ar/news/missouri-farm-drone-degree /en/news/missouri-farm-drone-degree /ru/news/missouri-farm-drone-degree HTTP 200"
+      ],
+      [
+        "2026-12-15T02:34:22Z",
+        "/news/missouri-classroom-evening-study /ar/news/missouri-classroom-evening-study /en/news/missouri-classroom-evening-study /ru/news/missouri-classroom-evening-study HTTP 200"
+      ],
+      [
+        "2026-12-15T02:34:23Z",
+        "/news/georgia-rural-medical-training /ar/news/georgia-rural-medical-training /en/news/georgia-rural-medical-training /ru/news/georgia-rural-medical-training HTTP 200"
+      ],
+      [
+        "2026-12-15T02:34:24Z",
+        "/news/usc-lucas-visual-storytelling /ar/news/usc-lucas-visual-storytelling /en/news/usc-lucas-visual-storytelling /ru/news/usc-lucas-visual-storytelling HTTP 200"
+      ],
+      [
+        "2026-12-15T02:34:25Z",
+        "/news/idaho-cyber-mentors-career /ar/news/idaho-cyber-mentors-career /en/news/idaho-cyber-mentors-career /ru/news/idaho-cyber-mentors-career HTTP 200"
+      ],
+      [
+        "2026-12-15T02:34:26Z",
+        "/news/boise-microelectronics-center-chips /ar/news/boise-microelectronics-center-chips /en/news/boise-microelectronics-center-chips /ru/news/boise-microelectronics-center-chips HTTP 200"
+      ],
+      [
+        "2026-12-15T02:34:27Z",
+        "/news/boise-ai-ethics-artificial-meaning /ar/news/boise-ai-ethics-artificial-meaning /en/news/boise-ai-ethics-artificial-meaning /ru/news/boise-ai-ethics-artificial-meaning HTTP 200"
+      ]
+    ],
+    "Search Console sitemap resubmit": [],
+    "priorSitemapSubmission": "2026-12-14T06:30:04Z",
+    "pending": "No URL-specific Google Inspection or Google News appearance confirmed for the new editions. December 15 daily sitemap resubmission due 06:30 UTC. Preserve existing job quotas."
+  },
+  "nextDayResearchOnly": [
+    {
+      "url": "https://www.rochester.edu/newscenter/leadership-conversations-future-nursing-health-sciences-school-737842/",
+      "sourceDate": "Mon, 14 Dec 2026 19:37:15 +0000",
+      "angle": "University of Rochester. Check how nursing students will learn with other health professions. Distinguish planned courses from active ones."
+    },
+    {
+      "url": "https://blogs.library.duke.edu/rubenstein/2026/12/11/research-travel-grants-2027-2028/",
+      "sourceDate": "Fri, 11 Dec 2026 12:25:21 +0000",
+      "angle": "Duke Rubenstein Library. Confirm application deadlines, distance and affiliation restrictions before describing research travel grants. Verify the session time in Israel."
+    }
+  ],
+  "catalogImagesDecoded": {
+    "widths": [
+      320,
+      390,
+      768,
+      1440
+    ],
+    "languages": [
+      "he",
+      "en",
+      "ar",
+      "ru"
+    ],
+    "imagesPerCatalog": 10
+  },
+  "discovery": "Checked 15 sitemaps and 45 requested pages. Indexing unverified.",
+  "notes": [
+    "Brief HTTP 502 responses during Render switch. Public release and pages passed on retry.",
+    "The first custom check expected a direct Hebrew lesson on every translation. Translations link to the original. Verified all 30 links to originals, all ten original lesson links and all ten target canonicals.",
+    "First screenshots captured lazy images before loading. Rechecked after decoding each of ten images on all four catalogs at four viewport widths."
+  ]
+}

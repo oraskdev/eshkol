@@ -1,5 +1,7 @@
 # KitaAlef · Production, content and SEO acceptance
 
+[חדשות החינוך ל־15 בדצמבר 2026](KitaAlef-NEWS-2026-12-15.md) · עשר כתבות בארבע שפות. כל 40 הכתובות מופיעות במפות החדשות. האינדוקס בגוגל עדיין דורש אימות.
+
 ## מיזוג מידע משני מקורות בכיתה ח׳ • 15 בדצמבר 2026
 
 [דוח אימות וקבלות](KitaAlef-GRADE-EIGHT-SYNTHESIS-2026-12-15.md) · [השיעור ודפי העבודה](https://kitaalef.com/learn/merging-sources-grade-eight) · [הכיסוי לפי גיל, מקצוע ורמה](../content/completion/worksheet-eligible-status.json)
