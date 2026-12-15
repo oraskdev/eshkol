@@ -1,7 +1,7 @@
 {
   "specification": "Master Completion, Growth Intelligence & Autonomous Operations, sections 1–26",
-  "verifiedAt": "2026-12-15T16:31:28.652061+00:00",
-  "verifiedRelease": "af7069e265981441be26c35b14a6f24cecf7e1ef",
+  "verifiedAt": "2026-12-15T17:58:49.783774+00:00",
+  "verifiedRelease": "c227944f702c79a2a7dde6462cee372ad3a1b52f",
   "worksheetsAutomation": "Automation_e58f29f628588191a7618304ed85e1d5",
   "growthAutomation": "Automation_129a876ce01081918ed3114a92204970",
   "terms": "Coverage pairs without age-matched primary evidence are tracked separately. Public URLs, distinct worked prompts, explanation sections, computer capabilities and provider index membership are different measurements.",
@@ -528,25 +528,25 @@
     },
     "lessons": {
       "target": 2000,
-      "verifiedProductionCount": 2044,
+      "verifiedProductionCount": 2045,
       "remaining": 0,
       "qualityVerification": "Reading comprehension lesson linked to all ten worksheets.",
       "dependencies": "Verified educational resources",
       "status": "met",
-      "productionEvidence": "content/completion/graph-builder-live.json",
+      "productionEvidence": "content/completion/grade-three-reading-evidence-live.json",
       "nextAction": "Verify current production and complete remaining educational scope",
-      "lastCheckedAt": "2026-12-15T16:31:28.652061+00:00"
+      "lastCheckedAt": "2026-12-15T17:58:49.783774+00:00"
     },
     "worksheets": {
       "target": 5000,
-      "verifiedProductionCount": 5796,
+      "verifiedProductionCount": 5806,
       "remaining": 0,
-      "qualityVerification": "Ten new Grade 2 Hebrew reading worksheets. All four stages, protected PDFs, first-page previews, QR destinations and exact Grade 2 filters checked.",
+      "qualityVerification": "Ten new Grade 3 Hebrew reading worksheets. All four stages, protected PDFs, first-page previews, QR destinations and exact Grade 3 filters checked.",
       "dependencies": "Verified educational resources",
       "status": "met",
-      "productionEvidence": "content/completion/grade-two-reading-sequence-live.json",
+      "productionEvidence": "content/completion/grade-three-reading-evidence-live.json",
       "nextAction": "Verify current production and complete remaining educational scope",
-      "lastCheckedAt": "2026-12-15T14:58:13.902075+00:00"
+      "lastCheckedAt": "2026-12-15T17:58:49.783774+00:00"
     },
     "toolsAndGames": {
       "target": 300,
@@ -605,14 +605,14 @@
     },
     "publicPagesExcludingNews": {
       "target": 9600,
-      "verifiedProductionCount": 10707,
+      "verifiedProductionCount": 10718,
       "remaining": 0,
       "qualityVerification": "Current production acceptance count. The ten printables and one lesson passed live discovery.",
       "dependencies": "Verified educational resources",
       "status": "met",
-      "productionEvidence": "content/completion/graph-builder-live.json",
+      "productionEvidence": "content/completion/grade-three-reading-evidence-live.json",
       "nextAction": "Verify current production and complete remaining educational scope",
-      "lastCheckedAt": "2026-12-15T16:31:28.652061+00:00"
+      "lastCheckedAt": "2026-12-15T17:58:49.783774+00:00"
     },
     "reviewedIntents": {
       "target": 824,
@@ -670,7 +670,7 @@
       "lastCheckedAt": "2026-12-13T11:43:04.744Z"
     }
   },
-  "deployment": "dep-dcgmdqvf3r2c73debbh0",
+  "deployment": "dep-dcgnm47f3r2c73dgvpv0",
   "automationReceipts": [
     {
       "id": "Automation_e58f29f628588191a7618304ed85e1d5",
@@ -2877,7 +2877,7 @@
       "/en/stock-market-for-kids/charts",
       "/ru/stock-market-for-kids/charts"
     ],
-    "nextAction": "Continue quota-limited checks of 365 openPaths in graph-builder-live.json. Recheck the December 16 candidates against available sources. GA4 returned api-disabled at 16:29:40 UTC. Verify Analytics Data API activation for the project shown in the national dashboard before comparing traffic."
+    "nextAction": "Continue quota-limited checks of 376 openPaths in grade-three-reading-evidence-live.json. Recheck the December 16 candidates against available sources. GA4 returned api-disabled at 16:29:40 UTC. Verify Analytics Data API activation for the project shown in the national dashboard before comparing traffic."
   },
   "pairLabVerification": {
     "verifiedAt": "2026-12-14T15:26:19.661567+00:00",
@@ -3133,5 +3133,14 @@
       "ru": 10
     },
     "allPendingPaths": "graph-builder-live.json#openPaths"
+  },
+  "gradeThreeReadingEvidenceVerification": {
+    "verifiedAt": "2026-12-15T17:58:49.783774+00:00",
+    "release": "c227944f702c79a2a7dde6462cee372ad3a1b52f",
+    "report": "docs/KitaAlef-GRADE-THREE-READING-EVIDENCE-2026-12-15.md",
+    "evidence": "content/completion/grade-three-reading-evidence-live.json",
+    "snapshot": "content/completion/worksheet-eligible-status.json",
+    "remainingCells": 1235,
+    "pendingInspectionFile": "content/completion/grade-three-reading-evidence-live.json#openPaths"
   }
 }

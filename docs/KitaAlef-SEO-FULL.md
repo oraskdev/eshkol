@@ -1,5 +1,11 @@
 # KitaAlef · Production, content and SEO acceptance
 
+## הבנת הנקרא בכיתה ג׳ • 15 בדצמבר 2026
+
+[עשרה דפים ופתרונות](KitaAlef-GRADE-THREE-READING-EVIDENCE-2026-12-15.md) · [שיעור על הסקת מסקנות](https://kitaalef.com/learn/reading-evidence-grade-three) · [פירוט הכיסוי](../content/completion/worksheet-eligible-status.json)
+
+בגרסה c227944f עלה מספר דפי העבודה ל־5,806. בעברית וקריאה בכיתה ג׳ נמצאו 10 דפים בבסיס, 10 בביניים, 37 ביישום ו־10 בהעמקה. באיחוד יש 37 כתובות ייחודיות. מתוך 2,548 צירופים זכאים, 1,313 עומדים ביעד. נותרו 1,235 מתחת ליעד, ובהם 309 ללא דפים. עוד 2,287 צמדי גיל ומקצוע ממתינים לבדיקת התאמה בנפרד. 376 כתובות עדיין ממתינות לאימות מול מנועי החיפוש.
+
 ## הבנת הנקרא בכיתה ב׳ • 15 בדצמבר 2026
 
 [עשרה דפים ופתרונות](KitaAlef-GRADE-TWO-READING-SEQUENCE-2026-12-15.md) · [שיעור על סדר אירועים](https://kitaalef.com/learn/reading-sequence-grade-two) · [פירוט הכיסוי](../content/completion/worksheet-eligible-status.json)
