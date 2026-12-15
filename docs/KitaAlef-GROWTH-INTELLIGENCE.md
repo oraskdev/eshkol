@@ -1,5 +1,7 @@
 # KitaAlef Growth Intelligence — implementation and acceptance
 
+[Sharing and fractions · 15 December](KitaAlef-SHARING-2026-12-15.md) adds 36 verified exercises across three lessons. The live total is 3,709. All 40 daily news editions passed. Carry forward 301 paths from [the latest checks](../content/completion/sharing-live.json).
+
 [15 December news and receipts](KitaAlef-NEWS-2026-12-15.md) cover ten reports in four languages. The existing IndexNow hook received HTTP 200 for all 40 paths across ten requests. Keep 287 URLs in inspection follow-up.
 
 [Ten education stories in four languages and 11 Grade 3 calendar printables](KitaAlef-NEWS-CALENDAR-2026-12-14.md) were checked on 14 December. The [daily edition checks](KitaAlef-NEWS-EDITIONS.md) cover RSS, the general news sitemap and the 48-hour Google News feed. Google indexing remains unconfirmed.
