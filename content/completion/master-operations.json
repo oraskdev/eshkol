@@ -1,7 +1,7 @@
 {
   "specification": "Master Completion, Growth Intelligence & Autonomous Operations, sections 1–26",
-  "verifiedAt": "2026-12-15T05:29:31.022109+00:00",
-  "verifiedRelease": "669a7f9cb11341fc74687911bba67139f5cc62e8",
+  "verifiedAt": "2026-12-15T06:52:26.474178+00:00",
+  "verifiedRelease": "1823e96049aa26aff4730c26310283702f8d056c",
   "worksheetsAutomation": "Automation_e58f29f628588191a7618304ed85e1d5",
   "growthAutomation": "Automation_129a876ce01081918ed3114a92204970",
   "terms": "Coverage pairs without age-matched primary evidence are tracked separately. Public URLs, distinct worked prompts, explanation sections, computer capabilities and provider index membership are different measurements.",
@@ -528,25 +528,25 @@
     },
     "lessons": {
       "target": 2000,
-      "verifiedProductionCount": 2039,
+      "verifiedProductionCount": 2040,
       "remaining": 0,
-      "qualityVerification": "Reading lesson linked to all ten worksheets.",
+      "qualityVerification": "Map skills lesson linked to all ten worksheets.",
       "dependencies": "Verified educational resources",
       "status": "met",
-      "productionEvidence": "content/completion/grade-nine-headlines-live.json",
+      "productionEvidence": "content/completion/grade-four-map-routes-live.json",
       "nextAction": "Verify current production and complete remaining educational scope",
-      "lastCheckedAt": "2026-12-15T04:00:53.396991+00:00"
+      "lastCheckedAt": "2026-12-15T06:52:26.474178+00:00"
     },
     "worksheets": {
       "target": 5000,
-      "verifiedProductionCount": 5746,
+      "verifiedProductionCount": 5756,
       "remaining": 0,
-      "qualityVerification": "Ten new Grade 9 Hebrew reading cases. All four stages, protected PDFs, first-page previews, QR destinations and exact Grade 9 filters checked.",
+      "qualityVerification": "Ten new Grade 4 map reading worksheets. All four stages, protected PDFs, first-page previews, QR destinations and exact Grade 4 filters checked.",
       "dependencies": "Verified educational resources",
       "status": "met",
-      "productionEvidence": "content/completion/grade-nine-headlines-live.json",
+      "productionEvidence": "content/completion/grade-four-map-routes-live.json",
       "nextAction": "Verify current production and complete remaining educational scope",
-      "lastCheckedAt": "2026-12-15T04:00:53.396991+00:00"
+      "lastCheckedAt": "2026-12-15T06:52:26.474178+00:00"
     },
     "toolsAndGames": {
       "target": 300,
@@ -605,14 +605,14 @@
     },
     "publicPagesExcludingNews": {
       "target": 9600,
-      "verifiedProductionCount": 10652,
+      "verifiedProductionCount": 10663,
       "remaining": 0,
       "qualityVerification": "Current production acceptance count. The ten printables and one lesson passed live discovery.",
       "dependencies": "Verified educational resources",
       "status": "met",
-      "productionEvidence": "content/completion/grade-nine-headlines-live.json",
+      "productionEvidence": "content/completion/grade-four-map-routes-live.json",
       "nextAction": "Verify current production and complete remaining educational scope",
-      "lastCheckedAt": "2026-12-15T04:00:53.396991+00:00"
+      "lastCheckedAt": "2026-12-15T06:52:26.474178+00:00"
     },
     "reviewedIntents": {
       "target": 824,
@@ -670,7 +670,7 @@
       "lastCheckedAt": "2026-12-13T11:43:04.744Z"
     }
   },
-  "deployment": "dep-dcgcn7vlot8c73es3l8g",
+  "deployment": "dep-dcgdu1gae00c73dt7dqg",
   "automationReceipts": [
     {
       "id": "Automation_e58f29f628588191a7618304ed85e1d5",
@@ -2877,7 +2877,7 @@
       "/en/stock-market-for-kids/charts",
       "/ru/stock-market-for-kids/charts"
     ],
-    "nextAction": "Continue quota-limited checks for all 301 openPaths in sharing-live.json. Recheck the 16 December candidates and replace any that fail source, freshness or duplication checks."
+    "nextAction": "Recheck the 313 pending URLs in grade-four-map-routes-live.json with the existing quota-limited jobs. Preserve research holds from sharing-live.json."
   },
   "pairLabVerification": {
     "verifiedAt": "2026-12-14T15:26:19.661567+00:00",
@@ -3040,5 +3040,14 @@
       "/parents/kita-gimel"
     ],
     "allPendingPaths": "sharing-live.json#openPaths"
+  },
+  "gradeFourMapRoutesVerification": {
+    "verifiedAt": "2026-12-15T06:52:26.474178+00:00",
+    "release": "1823e96049aa26aff4730c26310283702f8d056c",
+    "report": "docs/KitaAlef-GRADE-FOUR-MAP-ROUTES-2026-12-15.md",
+    "evidence": "content/completion/grade-four-map-routes-live.json",
+    "snapshot": "content/completion/worksheet-eligible-status.json",
+    "remainingCells": 1252,
+    "pendingInspectionFile": "content/completion/grade-four-map-routes-live.json#openPaths"
   }
 }
