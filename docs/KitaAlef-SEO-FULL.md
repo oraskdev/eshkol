@@ -1,5 +1,11 @@
 # KitaAlef · Production, content and SEO acceptance
 
+## הבעה וקריאה בכיתה ד׳ • 15 בדצמבר 2026
+
+[עשרה דפים ופתרונות](KitaAlef-GRADE-FOUR-EDITING-2026-12-15.md) · [שיעור על עריכת הודעות](https://kitaalef.com/learn/editing-for-readers-grade-four) · [פירוט הכיסוי](../content/completion/worksheet-eligible-status.json)
+
+בגרסה 20eea738 עלה מספר דפי העבודה ל־5,816. בהבעה וקריאה בכיתה ד׳ נמצאו 10 דפים בבסיס, 10 בביניים, 30 ביישום ו־10 בהעמקה. באיחוד יש 30 כתובות ייחודיות. מתוך 2,548 צירופים זכאים, 1,316 עומדים ביעד. נותרו 1,232 מתחת ליעד, ובהם 306 ללא דפים. עוד 2,287 צמדי גיל ומקצוע ממתינים לבדיקת התאמה בנפרד. 385 כתובות ממתינות לאימות מול מנועי החיפוש. ארבע מהדורות חדשות הוסרו בעקבות שינוי במקור וממתינות לבדיקה חוזרת.
+
 ## הבנת הנקרא בכיתה ג׳ • 15 בדצמבר 2026
 
 [עשרה דפים ופתרונות](KitaAlef-GRADE-THREE-READING-EVIDENCE-2026-12-15.md) · [שיעור על הסקת מסקנות](https://kitaalef.com/learn/reading-evidence-grade-three) · [פירוט הכיסוי](../content/completion/worksheet-eligible-status.json)
