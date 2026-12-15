@@ -18605,5 +18605,27 @@
     "url": "https://rama.gov.il/assessments/tnufa-lang-9-2026-heb",
     "checkedAt": "2026-12-15",
     "sourceSha256": "dc4942e9b32041dd057939d7f05f7f0e9424eb9462511633a46c6ca2468328ec"
+  },
+  {
+    "lesson": "map-routes-grade-four",
+    "sheets": [
+      "compass-orchard",
+      "compass-pond",
+      "compass-gallery",
+      "compass-mail",
+      "compass-harbor",
+      "compass-courtyard",
+      "compass-ridge",
+      "compass-market",
+      "compass-kite",
+      "compass-garden"
+    ],
+    "issuer": "משרד החינוך האנגלי",
+    "title": "תוכנית הלימודים בגאוגרפיה לבתי ספר יסודיים באנגליה",
+    "scope": "שלב שני בחינוך היסודי. שימוש בכיווני המצפן, בסימנים ובמקרא לקריאת מפות. כל מפות המשבצות בדויות ונבנו לתרגול בכיתה ד׳.",
+    "printLabel": "DfE · Geography · KS2",
+    "url": "https://www.gov.uk/government/publications/national-curriculum-in-england-geography-programmes-of-study/national-curriculum-in-england-geography-programmes-of-study",
+    "checkedAt": "2026-12-15",
+    "sourceSha256": "3f25e9694f1c4f755db50ce053b1220a1926aee363fd7a00cfc0c7bbadbd37c7"
   }
 ]
