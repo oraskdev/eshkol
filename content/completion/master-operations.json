@@ -1,7 +1,7 @@
 {
   "specification": "Master Completion, Growth Intelligence & Autonomous Operations, sections 1–26",
-  "verifiedAt": "2026-12-15T17:58:49.783774+00:00",
-  "verifiedRelease": "c227944f702c79a2a7dde6462cee372ad3a1b52f",
+  "verifiedAt": "2026-12-15T19:25:18.752862+00:00",
+  "verifiedRelease": "8059fd4a985f8858c5d7c2b9c25ef5a2d412192b",
   "worksheetsAutomation": "Automation_e58f29f628588191a7618304ed85e1d5",
   "growthAutomation": "Automation_129a876ce01081918ed3114a92204970",
   "terms": "Coverage pairs without age-matched primary evidence are tracked separately. Public URLs, distinct worked prompts, explanation sections, computer capabilities and provider index membership are different measurements.",
@@ -12,12 +12,12 @@
       "target": "Both active branches, PR 84 and subsequent approved PRs",
       "verifiedProductionCount": null,
       "remaining": "Future independent authoring may create new pending changes",
-      "qualityVerification": "Both branches and live deployment matched af7069e2 before evidence-only work.",
+      "qualityVerification": "Both branches and live deployment matched 8059fd4a before evidence-only work.",
       "dependencies": "GitHub and Render deployment receipts",
       "status": "verified_release",
-      "productionEvidence": "content/completion/graph-builder-live.json",
+      "productionEvidence": "content/completion/fraction-group-feedback-live.json",
       "nextAction": "Review ancestry, preserve publisher changes and merge tested work.",
-      "lastCheckedAt": "2026-12-15T16:31:28.652061+00:00"
+      "lastCheckedAt": "2026-12-15T19:25:18.752862+00:00"
     },
     {
       "section": "2",
@@ -150,13 +150,13 @@
       "requirement": "Educational library",
       "target": "See numerical targets",
       "verifiedProductionCount": null,
-      "remaining": "46,195 worked exercises remaining.",
-      "qualityVerification": "Added 24 distinct worked exercises to two existing lessons. Checked all prompts, answers and explanations in protected print output and verified watermark and QR destinations on 28 pages. No credit for the 12 visual rounds.",
+      "remaining": "46,171 worked exercises remaining.",
+      "qualityVerification": "Added 24 distinct worked exercises to two existing lessons. Checked all prompts, answers and explanations in protected print output and verified watermark and QR destinations on 28 pages. No credit for interactive choices.",
       "dependencies": "Curriculum, sources and editorial proof",
       "status": "in_progress",
-      "productionEvidence": "content/completion/graph-builder-live.json",
+      "productionEvidence": "content/completion/fraction-group-feedback-live.json",
       "nextAction": "Continue adding original practice to existing lessons with a documented learning gap. Check each numerical result independently and verify the signed print output.",
-      "lastCheckedAt": "2026-12-15T16:31:28.652061+00:00",
+      "lastCheckedAt": "2026-12-15T19:25:18.752862+00:00",
       "clockReadingEvidence": "content/completion/clock-reading-live.json",
       "lengthExplorerEvidence": "content/completion/length-explorer-live.json",
       "massVolumeLabEvidence": "content/completion/mass-volume-lab-live.json",
@@ -177,15 +177,15 @@
       "section": "10",
       "requirement": "Worksheet coverage",
       "target": 2548,
-      "verifiedProductionCount": 1268,
-      "remaining": 1280,
-      "qualityVerification": "Live age-matched-source-v1 coverage across 637 eligible pairs. The worksheet track owns the remaining 1,280 cells, including 351 empty cells.",
+      "verifiedProductionCount": 1313,
+      "remaining": 1235,
+      "qualityVerification": "Production age-matched-source-v1. Of 2,548 eligible cells, 1,235 are short and 309 are empty. The worksheet track owns publication. Retain separate preschool evidence review.",
       "dependencies": "age-matched-source-v1 production API",
       "status": "in_progress",
-      "productionEvidence": "content/completion/dec14-growth-recovery.json",
+      "productionEvidence": "content/completion/fraction-group-feedback-live.json",
       "nextAction": "Continue exact age/subject batches through hourly worksheet track.",
-      "lastCheckedAt": "2026-12-14T13:03:13.838813+00:00",
-      "inventoryEvidence": "content/completion/grade-five-area-live.json",
+      "lastCheckedAt": "2026-12-15T19:25:18.752862+00:00",
+      "inventoryEvidence": "content/completion/worksheet-eligible-status.json",
       "preschoolAudit": {
         "evidence": "content/completion/grade-five-area-live.json",
         "decision": "Retain the service denominator. Require cohort evidence for general preschool entries before acceptance.",
@@ -289,9 +289,9 @@
       "qualityVerification": "All ten reports served in four languages on 15 December. Confirmed bylines, dates, sources, RSS, both news sitemaps, alternates and 30 images. No missing editions. New leads stay on hold pending review.",
       "dependencies": "Official sources and Render scheduler",
       "status": "in_progress",
-      "productionEvidence": "content/completion/graph-builder-live.json",
+      "productionEvidence": "content/completion/fraction-group-feedback-live.json",
       "nextAction": "Review repeated evidence failures from official sources. Verify a new report against its publisher and RSS feed when a fresh eligible record passes the existing review.",
-      "lastCheckedAt": "2026-12-15T16:31:28.652061+00:00",
+      "lastCheckedAt": "2026-12-15T19:25:18.752862+00:00",
       "newsHoldsEvidence": "content/completion/division-news-live.json",
       "newsHoldsVerification": "Verified a previously missed Library of Congress teaching article against the first-party feed. Five isolated holds grouped by four reasons without free text. Live privileged verification remains pending.",
       "draftChecksEvidence": "content/completion/primes-draft-live.json",
@@ -343,12 +343,12 @@
       "target": 14,
       "verifiedProductionCount": 14,
       "remaining": "Provider read and index evidence and reliable lastmod timestamps for versioned static resources remain open.",
-      "qualityVerification": "14 content sitemaps and languages passed. Three revised paths dated 15 December. All 365 paths passed public discovery. Per-URL indexing remains unverified.",
+      "qualityVerification": "14 content sitemaps and languages passed. Two lessons and the Grade 3 parent page are dated 15 December. All 378 paths passed public discovery. Per-URL indexing remains unverified.",
       "dependencies": "Root index and both provider properties",
       "status": "in_progress",
-      "productionEvidence": "content/completion/graph-builder-live.json",
+      "productionEvidence": "content/completion/fraction-group-feedback-live.json",
       "nextAction": "Attach verified modification metadata to changed static lessons and confirm provider read evidence when authorized.",
-      "lastCheckedAt": "2026-12-15T16:31:28.652061+00:00",
+      "lastCheckedAt": "2026-12-15T19:25:18.752862+00:00",
       "indexingHistoryEvidence": "content/completion/decimal-grids-live.json",
       "indexingHistoryVerification": "Stored Google snapshots separate indexed, inspected and unchecked URLs. Verified missing dates, empty history, stale totals, zero and unknown counts on an isolated database. Live privileged verification remains pending.",
       "inspectionSectionsEvidence": "content/completion/place-value-live.json",
@@ -533,9 +533,9 @@
       "qualityVerification": "Reading comprehension lesson linked to all ten worksheets.",
       "dependencies": "Verified educational resources",
       "status": "met",
-      "productionEvidence": "content/completion/grade-three-reading-evidence-live.json",
+      "productionEvidence": "content/completion/fraction-group-feedback-live.json",
       "nextAction": "Verify current production and complete remaining educational scope",
-      "lastCheckedAt": "2026-12-15T17:58:49.783774+00:00"
+      "lastCheckedAt": "2026-12-15T19:25:18.752862+00:00"
     },
     "worksheets": {
       "target": 5000,
@@ -599,9 +599,9 @@
       "qualityVerification": "Live production acceptance count. Source health can change between releases.",
       "dependencies": "Verified educational resources",
       "status": "complete",
-      "productionEvidence": "content/completion/graph-builder-live.json",
+      "productionEvidence": "content/completion/fraction-group-feedback-live.json",
       "nextAction": "Verify current production and complete remaining educational scope",
-      "lastCheckedAt": "2026-12-15T16:31:28.652061+00:00"
+      "lastCheckedAt": "2026-12-15T19:25:18.752862+00:00"
     },
     "publicPagesExcludingNews": {
       "target": 9600,
@@ -610,9 +610,9 @@
       "qualityVerification": "Current production acceptance count. The ten printables and one lesson passed live discovery.",
       "dependencies": "Verified educational resources",
       "status": "met",
-      "productionEvidence": "content/completion/grade-three-reading-evidence-live.json",
+      "productionEvidence": "content/completion/fraction-group-feedback-live.json",
       "nextAction": "Verify current production and complete remaining educational scope",
-      "lastCheckedAt": "2026-12-15T17:58:49.783774+00:00"
+      "lastCheckedAt": "2026-12-15T19:25:18.752862+00:00"
     },
     "reviewedIntents": {
       "target": 824,
@@ -638,14 +638,14 @@
     },
     "workedExercises": {
       "target": 50000,
-      "verifiedProductionCount": 3805,
-      "remaining": 46195,
-      "qualityVerification": "Added 24 distinct worked exercises to two existing lessons. Checked all prompts, answers and explanations in protected print output and verified watermark and QR destinations on 28 pages. No credit for the 12 visual rounds.",
+      "verifiedProductionCount": 3829,
+      "remaining": 46171,
+      "qualityVerification": "Added 24 distinct worked exercises to two existing lessons. Checked all prompts, answers and explanations in protected print output and verified watermark and QR destinations on 28 pages. No credit for interactive choices.",
       "dependencies": "Verified educational resources",
       "status": "in_progress",
-      "productionEvidence": "content/completion/graph-builder-live.json",
+      "productionEvidence": "content/completion/fraction-group-feedback-live.json",
       "nextAction": "Verify current production and complete remaining educational scope",
-      "lastCheckedAt": "2026-12-15T16:31:28.652061+00:00"
+      "lastCheckedAt": "2026-12-15T19:25:18.752862+00:00"
     },
     "detailedExplanations": {
       "target": 1000,
@@ -670,7 +670,7 @@
       "lastCheckedAt": "2026-12-13T11:43:04.744Z"
     }
   },
-  "deployment": "dep-dcgnm47f3r2c73dgvpv0",
+  "deployment": "dep-dcgov0flot8c73fg4a90",
   "automationReceipts": [
     {
       "id": "Automation_e58f29f628588191a7618304ed85e1d5",
@@ -2877,7 +2877,7 @@
       "/en/stock-market-for-kids/charts",
       "/ru/stock-market-for-kids/charts"
     ],
-    "nextAction": "Continue quota-limited checks of 376 openPaths in grade-three-reading-evidence-live.json. Recheck the December 16 candidates against available sources. GA4 returned api-disabled at 16:29:40 UTC. Verify Analytics Data API activation for the project shown in the national dashboard before comparing traffic."
+    "nextAction": "Continue quota-limited checks of 378 openPaths in fraction-group-feedback-live.json. Recheck the December 16 candidates against available sources. GA4 reported api-disabled at 19:23:20 UTC. The growth report and alert checks ran, but those logs do not confirm delivery. Verify API activation and property access, production national reports and delivery receipts separately. Continue the existing quota-limited Google checks for 378 URLs."
   },
   "pairLabVerification": {
     "verifiedAt": "2026-12-14T15:26:19.661567+00:00",
@@ -3142,5 +3142,21 @@
     "snapshot": "content/completion/worksheet-eligible-status.json",
     "remainingCells": 1235,
     "pendingInspectionFile": "content/completion/grade-three-reading-evidence-live.json#openPaths"
+  },
+  "fractionGroupFeedbackVerification": {
+    "verifiedAt": "2026-12-15T19:25:18.752862+00:00",
+    "release": "8059fd4a985f8858c5d7c2b9c25ef5a2d412192b",
+    "report": "docs/KitaAlef-FRACTION-GROUPS-2026-12-15.md",
+    "evidence": "content/completion/fraction-group-feedback-live.json",
+    "creditedExercises": 24,
+    "creditedNewPages": 0,
+    "remainingExercises": 46171,
+    "newsCounts": {
+      "he": 10,
+      "en": 10,
+      "ar": 10,
+      "ru": 10
+    },
+    "allPendingPaths": "fraction-group-feedback-live.json#openPaths"
   }
 }
