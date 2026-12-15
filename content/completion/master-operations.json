@@ -1,7 +1,7 @@
 {
   "specification": "Master Completion, Growth Intelligence & Autonomous Operations, sections 1–26",
-  "verifiedAt": "2026-12-15T19:25:18.752862+00:00",
-  "verifiedRelease": "8059fd4a985f8858c5d7c2b9c25ef5a2d412192b",
+  "verifiedAt": "2026-12-15T21:00:49.591683+00:00",
+  "verifiedRelease": "20eea738dd7ce05ccedd64357ab15e1b23260833",
   "worksheetsAutomation": "Automation_e58f29f628588191a7618304ed85e1d5",
   "growthAutomation": "Automation_129a876ce01081918ed3114a92204970",
   "terms": "Coverage pairs without age-matched primary evidence are tracked separately. Public URLs, distinct worked prompts, explanation sections, computer capabilities and provider index membership are different measurements.",
@@ -177,14 +177,14 @@
       "section": "10",
       "requirement": "Worksheet coverage",
       "target": 2548,
-      "verifiedProductionCount": 1313,
-      "remaining": 1235,
-      "qualityVerification": "Production age-matched-source-v1. Of 2,548 eligible cells, 1,235 are short and 309 are empty. The worksheet track owns publication. Retain separate preschool evidence review.",
+      "verifiedProductionCount": 1316,
+      "remaining": 1232,
+      "qualityVerification": "Production age-matched-source-v1. Of 2,548 eligible cells, 1,232 are short, including 306 empty cells. Grade 4 expression and reading passed each level and the distinct URL union.",
       "dependencies": "age-matched-source-v1 production API",
       "status": "in_progress",
-      "productionEvidence": "content/completion/fraction-group-feedback-live.json",
+      "productionEvidence": "content/completion/grade-four-editing-live.json",
       "nextAction": "Continue exact age/subject batches through hourly worksheet track.",
-      "lastCheckedAt": "2026-12-15T19:25:18.752862+00:00",
+      "lastCheckedAt": "2026-12-15T21:00:49.591683+00:00",
       "inventoryEvidence": "content/completion/worksheet-eligible-status.json",
       "preschoolAudit": {
         "evidence": "content/completion/grade-five-area-live.json",
@@ -528,25 +528,25 @@
     },
     "lessons": {
       "target": 2000,
-      "verifiedProductionCount": 2045,
+      "verifiedProductionCount": 2046,
       "remaining": 0,
       "qualityVerification": "Reading comprehension lesson linked to all ten worksheets.",
       "dependencies": "Verified educational resources",
       "status": "met",
-      "productionEvidence": "content/completion/fraction-group-feedback-live.json",
+      "productionEvidence": "content/completion/grade-four-editing-live.json",
       "nextAction": "Verify current production and complete remaining educational scope",
-      "lastCheckedAt": "2026-12-15T19:25:18.752862+00:00"
+      "lastCheckedAt": "2026-12-15T21:00:49.591683+00:00"
     },
     "worksheets": {
       "target": 5000,
-      "verifiedProductionCount": 5806,
+      "verifiedProductionCount": 5816,
       "remaining": 0,
-      "qualityVerification": "Ten new Grade 3 Hebrew reading worksheets. All four stages, protected PDFs, first-page previews, QR destinations and exact Grade 3 filters checked.",
+      "qualityVerification": "Ten new Grade 4 Hebrew reading worksheets. All four stages, protected PDFs, first-page previews, QR destinations and exact Grade 4 filters checked.",
       "dependencies": "Verified educational resources",
       "status": "met",
-      "productionEvidence": "content/completion/grade-three-reading-evidence-live.json",
+      "productionEvidence": "content/completion/grade-four-editing-live.json",
       "nextAction": "Verify current production and complete remaining educational scope",
-      "lastCheckedAt": "2026-12-15T17:58:49.783774+00:00"
+      "lastCheckedAt": "2026-12-15T21:00:49.591683+00:00"
     },
     "toolsAndGames": {
       "target": 300,
@@ -605,14 +605,14 @@
     },
     "publicPagesExcludingNews": {
       "target": 9600,
-      "verifiedProductionCount": 10718,
+      "verifiedProductionCount": 10729,
       "remaining": 0,
       "qualityVerification": "Current production acceptance count. The ten printables and one lesson passed live discovery.",
       "dependencies": "Verified educational resources",
       "status": "met",
-      "productionEvidence": "content/completion/fraction-group-feedback-live.json",
+      "productionEvidence": "content/completion/grade-four-editing-live.json",
       "nextAction": "Verify current production and complete remaining educational scope",
-      "lastCheckedAt": "2026-12-15T19:25:18.752862+00:00"
+      "lastCheckedAt": "2026-12-15T21:00:49.591683+00:00"
     },
     "reviewedIntents": {
       "target": 824,
@@ -670,7 +670,7 @@
       "lastCheckedAt": "2026-12-13T11:43:04.744Z"
     }
   },
-  "deployment": "dep-dcgov0flot8c73fg4a90",
+  "deployment": "dep-dcgqb5flot8c73fip0l0",
   "automationReceipts": [
     {
       "id": "Automation_e58f29f628588191a7618304ed85e1d5",
@@ -2877,7 +2877,7 @@
       "/en/stock-market-for-kids/charts",
       "/ru/stock-market-for-kids/charts"
     ],
-    "nextAction": "Continue quota-limited checks of 378 openPaths in fraction-group-feedback-live.json. Recheck the December 16 candidates against available sources. GA4 reported api-disabled at 19:23:20 UTC. The growth report and alert checks ran, but those logs do not confirm delivery. Verify API activation and property access, production national reports and delivery receipts separately. Continue the existing quota-limited Google checks for 378 URLs."
+    "nextAction": "Of 389 openPaths in grade-four-editing-live.json, keep four Córdoba editions under sourceHolds out of submissions pending editorial re-verification and continue quota-limited checks of the other 385. Recheck the December 16 candidates against available sources. GA4 reported api-disabled at 19:23:20 UTC. The growth report and alert checks ran, but those logs do not confirm delivery. Verify API activation and property access, production national reports and delivery receipts separately. Continue the existing quota-limited Google checks for 378 URLs."
   },
   "pairLabVerification": {
     "verifiedAt": "2026-12-14T15:26:19.661567+00:00",
@@ -3158,5 +3158,14 @@
       "ru": 10
     },
     "allPendingPaths": "fraction-group-feedback-live.json#openPaths"
+  },
+  "gradeFourEditingVerification": {
+    "verifiedAt": "2026-12-15T21:00:49.591683+00:00",
+    "release": "20eea738dd7ce05ccedd64357ab15e1b23260833",
+    "report": "docs/KitaAlef-GRADE-FOUR-EDITING-2026-12-15.md",
+    "evidence": "content/completion/grade-four-editing-live.json",
+    "snapshot": "content/completion/worksheet-eligible-status.json",
+    "remainingCells": 1232,
+    "pendingInspectionFile": "content/completion/grade-four-editing-live.json#openPaths"
   }
 }
