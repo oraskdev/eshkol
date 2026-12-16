@@ -8,7 +8,25 @@ function tallySpace(label: string, groups: string[]): ResourceTable {
   };
 }
 
+function unitChart(groups: string[]): ResourceTable {
+  return {
+    caption: "מתחילים ליד השם ומתקדמים שמאלה בלי לדלג. כל משבצת מייצגת יחידה אחת.",
+    headers: ["קבוצה", "1", "2", "3", "4", "5", "6"],
+    rows: groups.map(label => [label, "", "", "", "", "", ""]),
+  };
+}
+
 const tables: Record<string, ResourceTable> = {
+  "chart-bakery": unitChart(["שיפון", "חיטה", "כוסמין"]),
+  "chart-kites": unitChart(["ירח", "דג", "כוכב"]),
+  "chart-rain": unitChart(["שמש", "גשם", "מעונן"]),
+  "chart-boats": unitChart(["נחל", "ברק", "גל"]),
+  "chart-mural": unitChart(["כחול", "צהוב", "לבן"]),
+  "chart-sprouts": unitChart(["ראשון", "שני", "שלישי"]),
+  "chart-museum": unitChart(["חלל", "ים", "קול"]),
+  "chart-bookshelf": unitChart(["טבע", "חידות", "אגדות"]),
+  "chart-relay": unitChart(["קליעות", "מסירות", "דילוגים"]),
+  "chart-lanterns": unitChart(["ירוק", "כחול", "אדום"]),
   "sort-shoes": tallySpace("סוג הנעליים", ["סנדלים", "מגפיים", "נעליים"]),
   "sort-seeds": tallySpace("צמח", ["שעועית", "אפונה", "תירס"]),
   "sort-library": tallySpace("סוג הספר", ["שיר", "סיפור"]),
