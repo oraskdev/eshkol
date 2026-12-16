@@ -84,7 +84,7 @@ it("keeps spaced division signs inside equations without interpreting clock time
 });
 
 it("checks unlike denominators in common units, including differences and regrouping", () => {
-  const result = answers("add-fractions-unlike-denominators");
+  const result = answers("add-fractions-unlike-denominators").slice(0,12);
   // Work in tenths, eighths or twelfths to avoid floating point comparisons.
   expect(result).toEqual([
     (4/2+4/4===3) ? "שלושה רבעי ליטר" : "",
@@ -106,7 +106,7 @@ it("checks whole units, remainders, differences and sharing of leftover thirds",
   const left = 19-8;
   const sum = (4+3)+(8+3);
   const poured = 3*5+1-4;
-  expect(answers("mixed-number-improper-fraction")).toEqual([
+  expect(answers("mixed-number-improper-fraction").slice(0,12)).toEqual([
     (2*3+1)+" שלישים", Math.floor(11/4)+" אריחים ו־"+(11%4)+" רבעים",
     (15%5===0 ? 15/5+" ליטרים ללא שארית" : ""), 4.5*2+" קפיצות",
     (2*5+3)+" חמישיות", 3*6-17===1 ? "צעד אחד" : "",
@@ -122,11 +122,11 @@ it("binds all reviewed strip exercises to unique questions and explanations", ()
   const prompts = new Set<string>();
   for (const slug of ["add-fractions-unlike-denominators", "mixed-number-improper-fraction"] as const) {
     const rows = measurementPractice(slug);
-    expect(rows).toHaveLength(12);
+    expect(rows).toHaveLength(24);
     rows.forEach(t => prompts.add(t.prompt));
     expect(rows.map(t => ({sha256:workedTaskDigest(t),answer:t.answer}))).toEqual(reviews[slug]);
   }
-  expect(prompts.size).toBe(24);
+  expect(prompts.size).toBe(48);
 });
 
 it("checks both directions of the fraction model, changing bases and remaining amounts", () => {
@@ -167,4 +167,28 @@ it("checks each new half and number-line problem independently, including endpoi
       expect(count).toBeCloseTo(checks[k][i], 8);
     });
   });
+});
+
+it("recomputes both sets of strip problems in the unit asked for, including overflows", () => {
+  const expected = {
+    "add-fractions-unlike-denominators": [
+      60*(1/4+2/5), 1000*(1-1/2-3/8), 15*(1-2/3-1/5), 1000*(3/4+2/5-1),
+      24*(3/8+1/3), 60*(1-1/6-1/4)/5, 30*(4/5-2/5-1/3), 60*(1/2+1/4-1/3-2/5),
+      12*(1/2+1/3+1/4-1), 90-100*(3/5+1/4), 120*(5/6+3/8-1), 2*(1/3+1/4)*6,
+    ],
+    "mixed-number-improper-fraction": [
+      3*3+2, 5*4-17, 4*(5+2), 23%8, 4*(1.5+1.25), 19-(2*6+3), 17+9-20,
+      Math.floor(14/(3+1)), 2*4+3-5, (3+1/5-1-4/5)*5, 3*6+1-5, 4*(4.5/2-1.5),
+    ],
+  };
+  for (const [slug, counts] of Object.entries(expected)) {
+    const tasks = measurementPractice(slug).slice(12);
+    expect(tasks.length).toBe(counts.length);
+    tasks.forEach((task, index) => {
+      const count = /^(חלק אחד מתוך 60|שורה אחת)$/.test(task.answer) ? 1 : Number(task.answer.split(" ")[0]);
+      expect(count).toBeCloseTo(counts[index], 8);
+      expect("hint" in task && typeof task.hint === "string" && task.hint.length >= 20).toBe(true);
+      expect(task.why.length).toBeGreaterThan(30);
+    });
+  }
 });
