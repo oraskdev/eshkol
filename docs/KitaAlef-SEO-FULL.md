@@ -1,5 +1,7 @@
 # KitaAlef · Production, content and SEO acceptance
 
+[יחס והתאמת תמונה • 16 בדצמבר](KitaAlef-RATIO-EXPLORER-2026-12-16.md) · [ראיות פרסום](../content/completion/ratio-explorer-dec16-live.json). נוספו 24 תרגילים בשני שיעורים קיימים. 481 כתובות לבדיקה חוזרת וארבע כתובות שהוסרו במעקב נפרד.
+
 ## תרשימי תמונות ועמודות בכיתה ב׳ · 16 בדצמבר 2026
 
 [עשרת הדפים והבדיקות](KitaAlef-GRADE-TWO-GRAPHS-2026-12-16.md) · [שיעור](https://kitaalef.com/learn/graphs-grade-two) · [קטלוג](https://kitaalef.com/worksheets?band=%D7%91&subject=%D7%A1%D7%98%D7%98%D7%99%D7%A1%D7%98%D7%99%D7%A7%D7%94) · [נתוני האימות](../content/completion/grade-two-graphs-live.json)

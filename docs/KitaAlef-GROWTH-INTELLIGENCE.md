@@ -1,5 +1,7 @@
 # KitaAlef Growth Intelligence — implementation and acceptance
 
+[Interactive ratio and image sizing, December 16](KitaAlef-RATIO-EXPLORER-2026-12-16.md) · [Live evidence](../content/completion/ratio-explorer-dec16-live.json). Two existing lessons added 24 checked problems, bringing the accepted total to 3,949. All 40 news editions verified. Carry 481 URLs forward.
+
 [Division and remainders, December 16](KitaAlef-DIVISION-2026-12-16.md) · [Live evidence](../content/completion/division-dec16-live.json). Two existing lessons added 24 checked problems, bringing the accepted total to 3,925. All 40 news editions verified. Carry 468 URLs forward.
 
 [Decimal grids, December 16](KitaAlef-DECIMAL-GRIDS-2026-12-16.md) · [Live evidence](../content/completion/decimal-grids-dec16-live.json). Two lessons added 24 accepted worked problems. Verified 3,901 of 50,000. All 40 daily news editions remain live. Carry 455 active paths and four withdrawn editions separately.
