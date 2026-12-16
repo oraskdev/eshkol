@@ -1,5 +1,7 @@
 # KitaAlef Growth Intelligence — implementation and acceptance
 
+[Decimal grids, December 16](KitaAlef-DECIMAL-GRIDS-2026-12-16.md) · [Live evidence](../content/completion/decimal-grids-dec16-live.json). Two lessons added 24 accepted worked problems. Verified 3,901 of 50,000. All 40 daily news editions remain live. Carry 455 active paths and four withdrawn editions separately.
+
 [Fraction strips, December 16](KitaAlef-FRACTION-STRIPS-2026-12-16.md) · [Live evidence](../content/completion/fraction-strips-dec16-live.json). Two lessons added 24 accepted worked problems. Verified 3,877 of 50,000. All 40 daily news editions remain live. Carry 453 active paths and four withdrawn editions separately.
 
 [Fraction lines, December 16](KitaAlef-FRACTION-LINES-2026-12-16.md) · [Live evidence](../content/completion/fraction-lines-dec16-live.json). Two lessons added 24 accepted worked problems. Verified 3,853 of 50,000. All 40 daily news editions remain live. Carry 427 active paths and four withdrawn editions separately.
