@@ -1,5 +1,7 @@
 # KitaAlef Growth Intelligence — implementation and acceptance
 
+[Fraction strips, December 16](KitaAlef-FRACTION-STRIPS-2026-12-16.md) · [Live evidence](../content/completion/fraction-strips-dec16-live.json). Two lessons added 24 accepted worked problems. Verified 3,877 of 50,000. All 40 daily news editions remain live. Carry 453 active paths and four withdrawn editions separately.
+
 [Fraction lines, December 16](KitaAlef-FRACTION-LINES-2026-12-16.md) · [Live evidence](../content/completion/fraction-lines-dec16-live.json). Two lessons added 24 accepted worked problems. Verified 3,853 of 50,000. All 40 daily news editions remain live. Carry 427 active paths and four withdrawn editions separately.
 
 [News search and December 16 editions](KitaAlef-NEWS-2026-12-16.md) · [Live evidence](../content/completion/dec16-news-live.json). All ten stories were verified in four languages. News search includes classroom activities. The 425 active search URLs and four withdrawn editions are tracked separately. GA4 last reported api-disabled. Confirm reporting access and receipt of reports and alerts. No additional worked-exercise credit.
