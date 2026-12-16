@@ -21,7 +21,7 @@ function Switches({ label, value, update }: {
         return <button type="button" key={weight}
           aria-label={label + ", משקל " + weight + (on ? " 1" : " 0")}
           aria-pressed={on} onClick={()=>update(value ^ weight)}>
-          <small>{weight}</small>{" "}<b>{on ? 1 : 0}</b>
+          <span className="bit-weight">{weight}</span>{" "}<b>{on ? 1 : 0}</b>
         </button>;
       })}
     </div>
