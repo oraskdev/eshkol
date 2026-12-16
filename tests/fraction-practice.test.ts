@@ -8,21 +8,21 @@ const half = "fraction-benchmark";
 const same = "equivalent-fractions-number-line";
 const answers = (slug: string) => measurementPractice(slug).map(t => t.answer);
 
-it("binds the two independent sets of twelve questions to reviewed solutions", () => {
+it("binds the two independent sets of twenty-four questions to reviewed solutions", () => {
   const prompts = new Set<string>();
   for (const slug of [half, same] as const) {
     const tasks = measurementPractice(slug);
-    expect(tasks).toHaveLength(12);
+    expect(tasks).toHaveLength(24);
     tasks.forEach(t => prompts.add(t.prompt));
     expect(tasks.map(t => ({ sha256: workedTaskDigest(t), answer: t.answer }))).toEqual(reviews[slug]);
   }
-  expect(prompts.size).toBe(24);
+  expect(prompts.size).toBe(48);
 });
 
 it("checks the half boundary, strict inequalities, distances and changes in the whole", () => {
   const compare = (v: number) => v < 0.5 ? "פחות מחצי" : v > 0.5 ? "יותר מחצי" : "בדיוק חצי";
   const minExtra = (n: number, total: number) => Math.floor(total / 2) + 1 - n;
-  expect(answers(half)).toEqual([
+  expect(answers(half).slice(0,12)).toEqual([
     compare(3/8), compare((2+2)/6), compare(5/10), 3/5 > 0.5 ? "אחרי האמצע" : "לפני האמצע",
     12/2 - (2+3) === 1 ? "חלקה אחת" : "", minExtra(8,20) + " עמודים",
     2/5 < 3/4 - 1/4 ? "גל" : "אלון", "המונה " + (Math.ceil(12/2)-1),
@@ -34,7 +34,7 @@ it("checks the half boundary, strict inequalities, distances and changes in the 
 
 it("checks equivalent positions by scaling unit lengths and intersecting interior ticks", () => {
   const common = [1,2,3].filter(i => Number.isInteger(i / 4 * 6));
-  expect(answers(same)).toEqual([
+  expect(answers(same).slice(0,12)).toEqual([
     (4/2) + " קטעים", (6/3) + " שישיות", (6/8*4) + " רבעים", (2/5*10) + " חלקים",
     (2/3*12) + " קטעים", 4/5 > 3/4 ? "ארבע חמישיות" : "שלושה רבעים",
     (4/6*3) + " שלישים", (3/.25) + " קטעים", ((7-1)/10*5) + " חמישיות",
@@ -145,4 +145,26 @@ it("checks both directions of the fraction model, changing bases and remaining a
     expect(rows.map(t => Number(t.answer.split(" ")[0]))).toEqual(expected);
     expect(rows.every(t => "hint" in t && typeof t.hint === "string" && t.hint.length >= 20 && t.why.length >= 30)).toBe(true);
   }
+});
+
+it("checks each new half and number-line problem independently, including endpoints and changing totals", () => {
+  const aboveHalf = (total: number) => Math.floor(total / 2) + 1;
+  const distance = (fraction: number) => Math.abs(fraction * 60 - 30);
+  const common = [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12].find(i => i % 3 === 0 && i % 4 === 0);
+  const checks = [
+    [aboveHalf(18)-8, 11-16/2, aboveHalf(15)-7, 24*(5/8-.5), distance(2/5)-distance(7/12),
+     12-6, 30-2*(30*4/10), [1,2,3,4,5,6,7,8].filter(i => i/9>.5).length, 7*2-1,
+     (12+4)/2-5, 1000*(3/10+1/4-.5), 8/2+12*2/3-(8+12)/2],
+    [12*5/6, 3*(1-6/9), (1/4+3/8)*8, 10/2+1, 24/36*6,
+     Array.from({length:11},(_,i)=>i).filter(i => Number.isInteger(i/10*5)).length,
+     7/4*8, (8/10-3/5)*10, 12-6, (4/5-2/5)*30, common!, (1/3+2/3)/2*12],
+  ];
+  [half,same].forEach((slug,k) => {
+    const rows = measurementPractice(slug).slice(12);
+    expect(rows.every(t => "hint" in t && typeof t.hint === "string" && t.hint.length >= 20 && t.why.length >= 30)).toBe(true);
+    rows.forEach(({answer},i) => {
+      const count = answer.endsWith(" אחד") ? 1 : Number(answer.split(" ")[0]);
+      expect(count).toBeCloseTo(checks[k][i], 8);
+    });
+  });
 });

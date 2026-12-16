@@ -1,3 +1,4 @@
+import { verifyFractionLines } from "./fraction-lines.mjs";
 import { verifyFractionGroups } from "./fraction-groups.mjs";
 import { verifyGraphBuilder } from "./graph-builder.mjs";
 import { verifyCompareRectangles } from "./compare-rectangles.mjs";
@@ -191,11 +192,13 @@ try {
   await verifyExchangeLab(browser, base);
   await verifyGraphBuilder(browser, base);
   await verifyFractionGroups(browser, base);
+  await verifyFractionLines(browser, base);
   await verifyCompareRectangles(browser, base);
   await verifyChangeLab(browser, base);
   await verifyMinuteLab(browser, base);
   await verifyPairLab(browser, base);
   await verifyDiscovery(browser, base, [
+    "/learn/fraction-benchmark", "/learn/equivalent-fractions-number-line",
     "/learn/equal-groups-times-story", "/learn/division-question-units",
     "/learn/change-from-twenty-shekels", "/learn/change-from-fifty-count-up",
     "/learn/elapsed-minutes-within-hour", "/learn/minutes-to-next-hour",
