@@ -1,0 +1,2487 @@
+{
+  "verifiedAt": "2026-12-16T04:02:21.146741+00:00",
+  "publicURLRecount": {
+    "checkedUTC": "2026-12-16T04:01:07.109214+00:00",
+    "release": "61656e8f300f7b8baa666e3e523ca7b433d03f8a",
+    "unions": 637,
+    "levels": 2548,
+    "uniqueURLs": 5824,
+    "memberships": 21657,
+    "sha256": "34edcf3a3b94d32355957245c0a659680bb7c4e0d2453307a1899619593b6ed5",
+    "excludedFromLevelCounts": [
+      {
+        "url": "https://kitaalef.com/worksheets/en-entrance-repository",
+        "sourceBand": "אקדמיה",
+        "subjects": [
+          "אנגלית",
+          "קריאה באנגלית",
+          "אנגלית והבנת הנקרא"
+        ],
+        "reason": "No eligible subject for source band"
+      },
+      {
+        "url": "https://kitaalef.com/worksheets/en-lost-sample",
+        "sourceBand": "אקדמיה",
+        "subjects": [
+          "אנגלית",
+          "קריאה באנגלית",
+          "אנגלית והבנת הנקרא"
+        ],
+        "reason": "No eligible subject for source band"
+      },
+      {
+        "url": "https://kitaalef.com/worksheets/en-orders-protocol",
+        "sourceBand": "אקדמיה",
+        "subjects": [
+          "אנגלית",
+          "קריאה באנגלית",
+          "אנגלית והבנת הנקרא"
+        ],
+        "reason": "No eligible subject for source band"
+      },
+      {
+        "url": "https://kitaalef.com/worksheets/en-people-reviewer",
+        "sourceBand": "אקדמיה",
+        "subjects": [
+          "אנגלית",
+          "קריאה באנגלית",
+          "אנגלית והבנת הנקרא"
+        ],
+        "reason": "No eligible subject for source band"
+      },
+      {
+        "url": "https://kitaalef.com/worksheets/en-place-figure",
+        "sourceBand": "אקדמיה",
+        "subjects": [
+          "אנגלית",
+          "קריאה באנגלית",
+          "אנגלית והבנת הנקרא"
+        ],
+        "reason": "No eligible subject for source band"
+      },
+      {
+        "url": "https://kitaalef.com/worksheets/en-contrast-studies",
+        "sourceBand": "אקדמיה",
+        "subjects": [
+          "אנגלית",
+          "קריאה באנגלית",
+          "אנגלית והבנת הנקרא"
+        ],
+        "reason": "No eligible subject for source band"
+      },
+      {
+        "url": "https://kitaalef.com/worksheets/en-choice-journal",
+        "sourceBand": "אקדמיה",
+        "subjects": [
+          "אנגלית",
+          "קריאה באנגלית",
+          "אנגלית והבנת הנקרא"
+        ],
+        "reason": "No eligible subject for source band"
+      },
+      {
+        "url": "https://kitaalef.com/worksheets/en-missing-data",
+        "sourceBand": "אקדמיה",
+        "subjects": [
+          "אנגלית",
+          "קריאה באנגלית",
+          "אנגלית והבנת הנקרא"
+        ],
+        "reason": "No eligible subject for source band"
+      },
+      {
+        "url": "https://kitaalef.com/worksheets/en-time-panel",
+        "sourceBand": "אקדמיה",
+        "subjects": [
+          "אנגלית",
+          "קריאה באנגלית",
+          "אנגלית והבנת הנקרא"
+        ],
+        "reason": "No eligible subject for source band"
+      },
+      {
+        "url": "https://kitaalef.com/worksheets/en-evidence-abstract",
+        "sourceBand": "אקדמיה",
+        "subjects": [
+          "אנגלית",
+          "קריאה באנגלית",
+          "אנגלית והבנת הנקרא"
+        ],
+        "reason": "No eligible subject for source band"
+      },
+      {
+        "url": "https://kitaalef.com/worksheets/practice-measuring-drip-rate-18ac1ce7e7f0",
+        "sourceBand": "התאמת הגיל בבדיקה",
+        "subjects": [
+          "מדעים"
+        ],
+        "reason": "Age under review"
+      },
+      {
+        "url": "https://kitaalef.com/worksheets/practice-big-small-nest-59051d6a4e38",
+        "sourceBand": "התאמת הגיל בבדיקה",
+        "subjects": [
+          "מדעים"
+        ],
+        "reason": "Age under review"
+      },
+      {
+        "url": "https://kitaalef.com/worksheets/practice-big-small-nest-a7615378ab26",
+        "sourceBand": "התאמת הגיל בבדיקה",
+        "subjects": [
+          "מדעים"
+        ],
+        "reason": "Age under review"
+      }
+    ]
+  },
+  "release": "61656e8f300f7b8baa666e3e523ca7b433d03f8a",
+  "priorRelease": "88675fb887ae8475beb981d02f392090bbd9f5ce",
+  "parent": "64da4359853564b18059a43b4b6573d682e22074",
+  "deployment": "dep-dch0he142hec73c2arng",
+  "servedUTC": "Wed Dec 16 04:00:35 UTC 2026",
+  "pr": "https://github.com/oraskdev/eshkol/pull/590",
+  "ci": "https://github.com/oraskdev/eshkol/actions/runs/49709461250/job/153126815447",
+  "localTests": 1540,
+  "previousWorksheetsReconciled": 10,
+  "priorDeployCheck": {
+    "checked": "2026-12-16T03:15:36.000051+00:00",
+    "release": "88675fb887ae8475beb981d02f392090bbd9f5ce",
+    "priorUnresolved": 438,
+    "allPriorPrintables": 5826,
+    "worksheetMapSize": 5930,
+    "initialCounts": [
+      20,
+      0,
+      0,
+      20,
+      0
+    ]
+  },
+  "previousEligibleCoverage": {
+    "total": 2548,
+    "satisfied": 1319,
+    "remaining": 1229,
+    "empty": 303
+  },
+  "activeEligibleCoverage": {
+    "total": 2548,
+    "satisfied": 1322,
+    "remaining": 1226,
+    "empty": 300
+  },
+  "activeSnapshot": "content/completion/worksheet-eligible-status.json",
+  "source": "https://www.gov.uk/government/publications/national-curriculum-in-england-english-programmes-of-study/national-curriculum-in-england-english-programmes-of-study",
+  "sourceHash": "d9f7ae0a9ee9205f24960a61f6018b0e2f86a16e6fa614e91cd3ad392240ffd2",
+  "testedFilters": {
+    "filters": [
+      {
+        "url": "https://kitaalef.com/worksheets?band=%D7%95&subject=%D7%94%D7%91%D7%A2%D7%94+%D7%95%D7%A7%D7%A8%D7%99%D7%90%D7%94&level=",
+        "level": "",
+        "slugs": [
+          "argue-audio-archive",
+          "argue-book-ending",
+          "argue-duet",
+          "argue-library-hours",
+          "argue-market",
+          "argue-notebook",
+          "argue-orchard",
+          "argue-photo-credit",
+          "argue-pond",
+          "argue-quiet-map",
+          "argue-shade",
+          "cause-vs-purpose-cause-identification",
+          "cause-vs-purpose-matar",
+          "cause-vs-purpose-siba",
+          "dictionary-context-context-1",
+          "dictionary-context-context-2",
+          "dictionary-context-context-3",
+          "dictionary-context-context-4",
+          "dictionary-context-context-5",
+          "direct-to-indirect-activity-1d0a9cd9a",
+          "direct-to-indirect-activity-c518e7ac2",
+          "evidence-quotation-choose-quote",
+          "evidence-quotation-critical-thinking",
+          "evidence-quotation-misconception-investigation",
+          "evidence-quotation-supporting-evidence",
+          "practice-conditional-instructions-7bac70435dd9",
+          "practice-paragraph-order-7f55af1edb7f",
+          "practice-time-connectors-31fc6112d31d",
+          "proofread-number-gender-correct-form",
+          "proofread-number-gender-identify-gender",
+          "proofread-number-gender-practice-gender"
+        ],
+        "acceptedSlugs": [
+          "argue-shade",
+          "argue-library-hours",
+          "argue-quiet-map",
+          "argue-orchard",
+          "argue-audio-archive",
+          "argue-duet",
+          "argue-pond",
+          "argue-book-ending",
+          "argue-notebook",
+          "argue-market",
+          "argue-photo-credit"
+        ]
+      },
+      {
+        "url": "https://kitaalef.com/worksheets?band=%D7%95&subject=%D7%94%D7%91%D7%A2%D7%94+%D7%95%D7%A7%D7%A8%D7%99%D7%90%D7%94&level=%D7%91%D7%A1%D7%99%D7%A1",
+        "level": "בסיס",
+        "slugs": [
+          "argue-audio-archive",
+          "argue-book-ending",
+          "argue-duet",
+          "argue-library-hours",
+          "argue-market",
+          "argue-notebook",
+          "argue-orchard",
+          "argue-photo-credit",
+          "argue-pond",
+          "argue-quiet-map",
+          "argue-shade"
+        ],
+        "acceptedSlugs": [
+          "argue-shade",
+          "argue-library-hours",
+          "argue-quiet-map",
+          "argue-orchard",
+          "argue-audio-archive",
+          "argue-duet",
+          "argue-pond",
+          "argue-book-ending",
+          "argue-notebook",
+          "argue-market",
+          "argue-photo-credit"
+        ]
+      },
+      {
+        "url": "https://kitaalef.com/worksheets?band=%D7%95&subject=%D7%94%D7%91%D7%A2%D7%94+%D7%95%D7%A7%D7%A8%D7%99%D7%90%D7%94&level=%D7%91%D7%99%D7%A0%D7%99%D7%99%D7%9D",
+        "level": "ביניים",
+        "slugs": [
+          "argue-audio-archive",
+          "argue-book-ending",
+          "argue-duet",
+          "argue-library-hours",
+          "argue-market",
+          "argue-notebook",
+          "argue-orchard",
+          "argue-photo-credit",
+          "argue-pond",
+          "argue-quiet-map",
+          "argue-shade"
+        ],
+        "acceptedSlugs": [
+          "argue-shade",
+          "argue-library-hours",
+          "argue-quiet-map",
+          "argue-orchard",
+          "argue-audio-archive",
+          "argue-duet",
+          "argue-pond",
+          "argue-book-ending",
+          "argue-notebook",
+          "argue-market",
+          "argue-photo-credit"
+        ]
+      },
+      {
+        "url": "https://kitaalef.com/worksheets?band=%D7%95&subject=%D7%94%D7%91%D7%A2%D7%94+%D7%95%D7%A7%D7%A8%D7%99%D7%90%D7%94&level=%D7%99%D7%99%D7%A9%D7%95%D7%9D",
+        "level": "יישום",
+        "slugs": [
+          "argue-audio-archive",
+          "argue-book-ending",
+          "argue-duet",
+          "argue-library-hours",
+          "argue-market",
+          "argue-notebook",
+          "argue-orchard",
+          "argue-photo-credit",
+          "argue-pond",
+          "argue-quiet-map",
+          "argue-shade",
+          "cause-vs-purpose-cause-identification",
+          "cause-vs-purpose-matar",
+          "cause-vs-purpose-siba",
+          "dictionary-context-context-1",
+          "dictionary-context-context-2",
+          "dictionary-context-context-3",
+          "dictionary-context-context-4",
+          "dictionary-context-context-5",
+          "direct-to-indirect-activity-1d0a9cd9a",
+          "direct-to-indirect-activity-c518e7ac2",
+          "evidence-quotation-choose-quote",
+          "evidence-quotation-critical-thinking",
+          "evidence-quotation-misconception-investigation",
+          "evidence-quotation-supporting-evidence",
+          "practice-conditional-instructions-7bac70435dd9",
+          "practice-paragraph-order-7f55af1edb7f",
+          "practice-time-connectors-31fc6112d31d",
+          "proofread-number-gender-correct-form",
+          "proofread-number-gender-identify-gender",
+          "proofread-number-gender-practice-gender"
+        ],
+        "acceptedSlugs": [
+          "argue-shade",
+          "argue-library-hours",
+          "argue-quiet-map",
+          "argue-orchard",
+          "argue-audio-archive",
+          "argue-duet",
+          "argue-pond",
+          "argue-book-ending",
+          "argue-notebook",
+          "argue-market",
+          "argue-photo-credit"
+        ]
+      },
+      {
+        "url": "https://kitaalef.com/worksheets?band=%D7%95&subject=%D7%94%D7%91%D7%A2%D7%94+%D7%95%D7%A7%D7%A8%D7%99%D7%90%D7%94&level=%D7%94%D7%A2%D7%9E%D7%A7%D7%94",
+        "level": "העמקה",
+        "slugs": [
+          "argue-audio-archive",
+          "argue-book-ending",
+          "argue-duet",
+          "argue-library-hours",
+          "argue-market",
+          "argue-notebook",
+          "argue-orchard",
+          "argue-photo-credit",
+          "argue-pond",
+          "argue-quiet-map",
+          "argue-shade"
+        ],
+        "acceptedSlugs": [
+          "argue-shade",
+          "argue-library-hours",
+          "argue-quiet-map",
+          "argue-orchard",
+          "argue-audio-archive",
+          "argue-duet",
+          "argue-pond",
+          "argue-book-ending",
+          "argue-notebook",
+          "argue-market",
+          "argue-photo-credit"
+        ]
+      }
+    ],
+    "lesson": "https://kitaalef.com/learn/argument-writing-grade-six",
+    "linksFromLesson": [
+      "argue-shade",
+      "argue-library-hours",
+      "argue-quiet-map",
+      "argue-orchard",
+      "argue-audio-archive",
+      "argue-duet",
+      "argue-pond",
+      "argue-book-ending",
+      "argue-notebook",
+      "argue-market",
+      "argue-photo-credit"
+    ]
+  },
+  "liveChecks": {
+    "checkedUTC": "2026-12-16T04:01:23.012275+00:00",
+    "changes": [
+      [
+        [
+          "ו",
+          "הבעה וקריאה",
+          "בסיס",
+          11
+        ],
+        11
+      ],
+      [
+        [
+          "ו",
+          "הבעה וקריאה",
+          "ביניים",
+          11
+        ],
+        11
+      ],
+      [
+        [
+          "ו",
+          "הבעה וקריאה",
+          "יישום",
+          31
+        ],
+        11
+      ],
+      [
+        [
+          "ו",
+          "הבעה וקריאה",
+          "העמקה",
+          11
+        ],
+        11
+      ]
+    ],
+    "lastmod": {
+      "https://kitaalef.com/learn/argument-writing-grade-six": "2026-12-16",
+      "https://kitaalef.com/worksheets/argue-shade": "2026-12-16",
+      "https://kitaalef.com/worksheets/argue-library-hours": "2026-12-16",
+      "https://kitaalef.com/worksheets/argue-quiet-map": "2026-12-16",
+      "https://kitaalef.com/worksheets/argue-orchard": "2026-12-16",
+      "https://kitaalef.com/worksheets/argue-audio-archive": "2026-12-16",
+      "https://kitaalef.com/worksheets/argue-duet": "2026-12-16",
+      "https://kitaalef.com/worksheets/argue-pond": "2026-12-16",
+      "https://kitaalef.com/worksheets/argue-book-ending": "2026-12-16",
+      "https://kitaalef.com/worksheets/argue-notebook": "2026-12-16",
+      "https://kitaalef.com/worksheets/argue-market": "2026-12-16",
+      "https://kitaalef.com/worksheets/argue-photo-credit": "2026-12-16"
+    },
+    "headingsAndTitles": true,
+    "previewAlt": true
+  },
+  "gradeAndLessonCatalogs": [
+    {
+      "url": "https://kitaalef.com/worksheets/grades/6",
+      "worksheetLinks": 11,
+      "linksLesson": false
+    },
+    {
+      "url": "https://kitaalef.com/worksheets?band=%D7%95&subject=%D7%94%D7%91%D7%A2%D7%94+%D7%95%D7%A7%D7%A8%D7%99%D7%90%D7%94",
+      "worksheetLinks": 11,
+      "linksLesson": false
+    },
+    {
+      "url": "https://kitaalef.com/learn?band=%D7%95&subject=%D7%94%D7%91%D7%A2%D7%94+%D7%95%D7%A7%D7%A8%D7%99%D7%90%D7%94",
+      "worksheetLinks": 11,
+      "linksLesson": true
+    }
+  ],
+  "searchAndGradeChecks": {
+    "checkedUTC": "2026-12-16T04:01:20.396888+00:00",
+    "broadFilters": [
+      {
+        "level": "",
+        "pages": 1,
+        "count": 31,
+        "url": "https://kitaalef.com/worksheets?band=%D7%95&subject=%D7%94%D7%91%D7%A2%D7%94+%D7%95%D7%A7%D7%A8%D7%99%D7%90%D7%94"
+      },
+      {
+        "level": "בסיס",
+        "pages": 1,
+        "count": 11,
+        "url": "https://kitaalef.com/worksheets?band=%D7%95&subject=%D7%94%D7%91%D7%A2%D7%94+%D7%95%D7%A7%D7%A8%D7%99%D7%90%D7%94&level=%D7%91%D7%A1%D7%99%D7%A1"
+      },
+      {
+        "level": "ביניים",
+        "pages": 1,
+        "count": 11,
+        "url": "https://kitaalef.com/worksheets?band=%D7%95&subject=%D7%94%D7%91%D7%A2%D7%94+%D7%95%D7%A7%D7%A8%D7%99%D7%90%D7%94&level=%D7%91%D7%99%D7%A0%D7%99%D7%99%D7%9D"
+      },
+      {
+        "level": "יישום",
+        "pages": 1,
+        "count": 31,
+        "url": "https://kitaalef.com/worksheets?band=%D7%95&subject=%D7%94%D7%91%D7%A2%D7%94+%D7%95%D7%A7%D7%A8%D7%99%D7%90%D7%94&level=%D7%99%D7%99%D7%A9%D7%95%D7%9D"
+      },
+      {
+        "level": "העמקה",
+        "pages": 1,
+        "count": 11,
+        "url": "https://kitaalef.com/worksheets?band=%D7%95&subject=%D7%94%D7%91%D7%A2%D7%94+%D7%95%D7%A7%D7%A8%D7%99%D7%90%D7%94&level=%D7%94%D7%A2%D7%9E%D7%A7%D7%94"
+      }
+    ],
+    "absentFromOtherGrades": [
+      "ד",
+      "ה",
+      "ז"
+    ],
+    "allPassagesVisible": true,
+    "titleQueries": [
+      "argue-shade",
+      "argue-library-hours",
+      "argue-quiet-map",
+      "argue-orchard",
+      "argue-audio-archive",
+      "argue-duet",
+      "argue-pond",
+      "argue-book-ending",
+      "argue-notebook",
+      "argue-market",
+      "argue-photo-credit"
+    ]
+  },
+  "sourceHolds": {
+    "checkedUTC": "2026-12-16T04:00:53.565108+00:00",
+    "httpStatus": {
+      "/ar/news/cordoba-ai-historical-spelling": 404,
+      "/en/news/cordoba-ai-historical-spelling": 404,
+      "/news/cordoba-ai-historical-spelling": 404,
+      "/ru/news/cordoba-ai-historical-spelling": 404
+    }
+  },
+  "publicDiscovery": "Checked 15 sitemaps and 450 requested pages. Indexing unverified.",
+  "maps": [
+    {
+      "url": "https://kitaalef.com/sitemap.xml",
+      "result": "pass"
+    },
+    {
+      "url": "https://kitaalef.com/sitemaps/site.xml",
+      "entries": 27,
+      "result": "pass"
+    },
+    {
+      "url": "https://kitaalef.com/sitemaps/learning.xml",
+      "entries": 2049,
+      "result": "pass"
+    },
+    {
+      "url": "https://kitaalef.com/sitemaps/worksheets.xml",
+      "entries": 5941,
+      "result": "pass"
+    },
+    {
+      "url": "https://kitaalef.com/sitemaps/kindergarten.xml",
+      "entries": 402,
+      "result": "pass"
+    },
+    {
+      "url": "https://kitaalef.com/sitemaps/teachers.xml",
+      "entries": 7,
+      "result": "pass"
+    },
+    {
+      "url": "https://kitaalef.com/sitemaps/parents.xml",
+      "entries": 9,
+      "result": "pass"
+    },
+    {
+      "url": "https://kitaalef.com/sitemaps/students.xml",
+      "entries": 1,
+      "result": "pass"
+    },
+    {
+      "url": "https://kitaalef.com/sitemaps/exams.xml",
+      "entries": 2,
+      "result": "pass"
+    },
+    {
+      "url": "https://kitaalef.com/sitemaps/games.xml",
+      "entries": 33,
+      "result": "pass"
+    },
+    {
+      "url": "https://kitaalef.com/sitemaps/tools.xml",
+      "entries": 272,
+      "result": "pass"
+    },
+    {
+      "url": "https://kitaalef.com/sitemaps/calendar.xml",
+      "entries": 301,
+      "result": "pass"
+    },
+    {
+      "url": "https://kitaalef.com/sitemaps/magazine.xml",
+      "entries": 2258,
+      "result": "pass"
+    },
+    {
+      "url": "https://kitaalef.com/sitemaps/news.xml",
+      "entries": 120,
+      "result": "pass"
+    },
+    {
+      "url": "https://kitaalef.com/sitemaps/recent-news.xml",
+      "entries": 116,
+      "result": "pass"
+    },
+    {
+      "url": "https://kitaalef.com/sitemaps/languages.xml",
+      "entries": 15,
+      "result": "pass"
+    }
+  ],
+  "inventory": {
+    "checked": "2026-12-16T04:01:01.725763+00:00",
+    "release": "61656e8f300f7b8baa666e3e523ca7b433d03f8a",
+    "distinct": 11437,
+    "files": {
+      "https://kitaalef.com/sitemaps/site.xml": 27,
+      "https://kitaalef.com/sitemaps/learning.xml": 2049,
+      "https://kitaalef.com/sitemaps/worksheets.xml": 5941,
+      "https://kitaalef.com/sitemaps/kindergarten.xml": 402,
+      "https://kitaalef.com/sitemaps/teachers.xml": 7,
+      "https://kitaalef.com/sitemaps/parents.xml": 9,
+      "https://kitaalef.com/sitemaps/students.xml": 1,
+      "https://kitaalef.com/sitemaps/exams.xml": 2,
+      "https://kitaalef.com/sitemaps/games.xml": 33,
+      "https://kitaalef.com/sitemaps/tools.xml": 272,
+      "https://kitaalef.com/sitemaps/calendar.xml": 301,
+      "https://kitaalef.com/sitemaps/magazine.xml": 2258,
+      "https://kitaalef.com/sitemaps/news.xml": 120,
+      "https://kitaalef.com/sitemaps/recent-news.xml": 116,
+      "https://kitaalef.com/sitemaps/languages.xml": 15
+    }
+  },
+  "homepage": [
+    {
+      "width": 320,
+      "counters": [
+        "2,048",
+        "5,837",
+        "2,258",
+        "400",
+        "32"
+      ],
+      "overflow": false,
+      "axe": [],
+      "visible": [
+        true,
+        true,
+        true,
+        true,
+        true
+      ]
+    },
+    {
+      "width": 390,
+      "counters": [
+        "2,048",
+        "5,837",
+        "2,258",
+        "400",
+        "32"
+      ],
+      "overflow": false,
+      "axe": [],
+      "visible": [
+        true,
+        true,
+        true,
+        true,
+        true
+      ]
+    },
+    {
+      "width": 430,
+      "counters": [
+        "2,048",
+        "5,837",
+        "2,258",
+        "400",
+        "32"
+      ],
+      "overflow": false,
+      "axe": [],
+      "visible": [
+        true,
+        true,
+        true,
+        true,
+        true
+      ]
+    },
+    {
+      "width": 768,
+      "counters": [
+        "2,048",
+        "5,837",
+        "2,258",
+        "400",
+        "32"
+      ],
+      "overflow": false,
+      "axe": [],
+      "visible": [
+        true,
+        true,
+        true,
+        true,
+        true
+      ]
+    },
+    {
+      "width": 1440,
+      "counters": [
+        "2,048",
+        "5,837",
+        "2,258",
+        "400",
+        "32"
+      ],
+      "overflow": false,
+      "axe": [],
+      "visible": [
+        true,
+        true,
+        true,
+        true,
+        true
+      ]
+    }
+  ],
+  "browser": {
+    "rows": [
+      {
+        "width": 320,
+        "rtl": true,
+        "card": true,
+        "detail": true,
+        "keyboardZoomFocus": true,
+        "saveGated": true,
+        "retryTested": true
+      },
+      {
+        "width": 390,
+        "rtl": true,
+        "card": true,
+        "detail": true,
+        "keyboardZoomFocus": true,
+        "saveGated": true,
+        "retryTested": false
+      },
+      {
+        "width": 430,
+        "rtl": true,
+        "card": true,
+        "detail": true,
+        "keyboardZoomFocus": true,
+        "saveGated": true,
+        "retryTested": false
+      },
+      {
+        "width": 768,
+        "rtl": true,
+        "card": true,
+        "detail": true,
+        "keyboardZoomFocus": true,
+        "saveGated": true,
+        "retryTested": false
+      },
+      {
+        "width": 1440,
+        "rtl": true,
+        "card": true,
+        "detail": true,
+        "keyboardZoomFocus": true,
+        "saveGated": true,
+        "retryTested": false
+      }
+    ],
+    "axe": [
+      {
+        "url": "https://kitaalef.com/worksheets?band=%D7%95&subject=%D7%94%D7%91%D7%A2%D7%94+%D7%95%D7%A7%D7%A8%D7%99%D7%90%D7%94",
+        "passed": 28,
+        "violations": [],
+        "manual": [
+          "color-contrast",
+          "label-content-name-mismatch"
+        ]
+      },
+      {
+        "url": "https://kitaalef.com/worksheets/argue-shade",
+        "passed": 26,
+        "violations": [],
+        "manual": [
+          "color-contrast",
+          "label-content-name-mismatch"
+        ]
+      },
+      {
+        "url": "https://kitaalef.com/learn/argument-writing-grade-six",
+        "passed": 26,
+        "violations": [],
+        "manual": [
+          "color-contrast",
+          "label-content-name-mismatch"
+        ]
+      }
+    ]
+  },
+  "contrastSample": {
+    "sample": "/worksheets/argue-shade",
+    "viewport": 320,
+    "selectors": 22,
+    "minimumComputedContrast": 5.46,
+    "iconLabels": [
+      "תפריט נגישות",
+      "חיפוש בספרייה",
+      "פתיחת תפריט"
+    ]
+  },
+  "details": [
+    {
+      "slug": "argue-shade",
+      "keyboardZoomAndFocus": true,
+      "title": "איפה כדאי לפרוש את רשת הצל?",
+      "width": 320,
+      "alt": "העמוד הראשון של איפה כדאי לפרוש את רשת הצל? עם סימן המים של KitaAlef",
+      "violations": [],
+      "manual": [
+        "color-contrast",
+        "label-content-name-mismatch"
+      ]
+    },
+    {
+      "slug": "argue-library-hours",
+      "keyboardZoomAndFocus": true,
+      "title": "רבע שעה נוספת בספרייה",
+      "width": 320,
+      "alt": "העמוד הראשון של רבע שעה נוספת בספרייה עם סימן המים של KitaAlef",
+      "violations": [],
+      "manual": [
+        "color-contrast",
+        "label-content-name-mismatch"
+      ]
+    },
+    {
+      "slug": "argue-quiet-map",
+      "keyboardZoomAndFocus": true,
+      "title": "מפה מוקלטת או מפה מודפסת?",
+      "width": 320,
+      "alt": "העמוד הראשון של מפה מוקלטת או מפה מודפסת? עם סימן המים של KitaAlef",
+      "violations": [],
+      "manual": [
+        "color-contrast",
+        "label-content-name-mismatch"
+      ]
+    },
+    {
+      "slug": "argue-orchard",
+      "keyboardZoomAndFocus": true,
+      "title": "מי יקטוף את הפרי בחצר?",
+      "width": 320,
+      "alt": "העמוד הראשון של מי יקטוף את הפרי בחצר? עם סימן המים של KitaAlef",
+      "violations": [],
+      "manual": [
+        "color-contrast",
+        "label-content-name-mismatch"
+      ]
+    },
+    {
+      "slug": "argue-audio-archive",
+      "keyboardZoomAndFocus": true,
+      "title": "האם לקצר את סיפור המסע?",
+      "width": 320,
+      "alt": "העמוד הראשון של האם לקצר את סיפור המסע? עם סימן המים של KitaAlef",
+      "violations": [],
+      "manual": [
+        "color-contrast",
+        "label-content-name-mismatch"
+      ]
+    },
+    {
+      "slug": "argue-duet",
+      "keyboardZoomAndFocus": true,
+      "title": "איך בוחרים קטע למופע הסיום?",
+      "width": 320,
+      "alt": "העמוד הראשון של איך בוחרים קטע למופע הסיום? עם סימן המים של KitaAlef",
+      "violations": [],
+      "manual": [
+        "color-contrast",
+        "label-content-name-mismatch"
+      ]
+    },
+    {
+      "slug": "argue-pond",
+      "keyboardZoomAndFocus": true,
+      "title": "מתי כדאי לערוך תצפית בבריכה?",
+      "width": 320,
+      "alt": "העמוד הראשון של מתי כדאי לערוך תצפית בבריכה? עם סימן המים של KitaAlef",
+      "violations": [],
+      "manual": [
+        "color-contrast",
+        "label-content-name-mismatch"
+      ]
+    },
+    {
+      "slug": "argue-book-ending",
+      "keyboardZoomAndFocus": true,
+      "title": "מה מותר לגלות בגב הספר?",
+      "width": 320,
+      "alt": "העמוד הראשון של מה מותר לגלות בגב הספר? עם סימן המים של KitaAlef",
+      "violations": [],
+      "manual": [
+        "color-contrast",
+        "label-content-name-mismatch"
+      ]
+    },
+    {
+      "slug": "argue-notebook",
+      "keyboardZoomAndFocus": true,
+      "title": "מחברת אחת לכל הקבוצה?",
+      "width": 320,
+      "alt": "העמוד הראשון של מחברת אחת לכל הקבוצה? עם סימן המים של KitaAlef",
+      "violations": [],
+      "manual": [
+        "color-contrast",
+        "label-content-name-mismatch"
+      ]
+    },
+    {
+      "slug": "argue-market",
+      "keyboardZoomAndFocus": true,
+      "title": "איזה דוכן יממן את הטיול?",
+      "width": 320,
+      "alt": "העמוד הראשון של איזה דוכן יממן את הטיול? עם סימן המים של KitaAlef",
+      "violations": [],
+      "manual": [
+        "color-contrast",
+        "label-content-name-mismatch"
+      ]
+    },
+    {
+      "slug": "argue-photo-credit",
+      "keyboardZoomAndFocus": true,
+      "title": "למי מגיע קרדיט בתערוכת הצילומים?",
+      "width": 320,
+      "alt": "העמוד הראשון של למי מגיע קרדיט בתערוכת הצילומים? עם סימן המים של KitaAlef",
+      "violations": [],
+      "manual": [
+        "color-contrast",
+        "label-content-name-mismatch"
+      ]
+    }
+  ],
+  "installed": {
+    "release": "61656e8f300f7b8baa666e3e523ca7b433d03f8a",
+    "manifestId": "https://kitaalef.com/",
+    "registration": {
+      "badgeCount": 0,
+      "fileHandlers": []
+    },
+    "pages": [
+      {
+        "name": "installed-pwa-navigation",
+        "url": "https://kitaalef.com/worksheets?band=%D7%95&subject=%D7%94%D7%91%D7%A2%D7%94+%D7%95%D7%A7%D7%A8%D7%99%D7%90%D7%94",
+        "width": 420,
+        "standalone": true
+      },
+      {
+        "name": "installed-pwa-worksheet",
+        "url": "https://kitaalef.com/worksheets/argue-shade",
+        "width": 420,
+        "standalone": true
+      },
+      {
+        "name": "installed-pwa-registration",
+        "url": "https://kitaalef.com/worksheets/argue-shade",
+        "width": 420,
+        "standalone": true
+      }
+    ]
+  },
+  "access": {
+    "anonymousAction": 401,
+    "anonymousPDF": 401,
+    "peerPDF": 403,
+    "ownerPDF": 200,
+    "cache": "no-store"
+  },
+  "pdfs": [
+    {
+      "slug": "argue-shade",
+      "tasks": 4,
+      "pages": 2,
+      "qr": [
+        {
+          "page": 1,
+          "url": "https://kitaalef.com/worksheets/argue-shade"
+        },
+        {
+          "page": 2,
+          "url": "https://kitaalef.com/worksheets/argue-shade"
+        }
+      ],
+      "signedContentHash": "4eb5ac6bc757b0ef56ac6eaa6833b7a692509203ad7a8ae8d28849412d896a0e",
+      "previewHash": "c6ed7c0ef2a514826f2c492b05f623b6376cb0ffde9271cc357a5323af63dc50",
+      "bodyPixelDifference": 0.882,
+      "watermarks": 2,
+      "logos": 2,
+      "curriculumLinks": 2,
+      "unclipped": true,
+      "previewQR": "https://kitaalef.com/worksheets/argue-shade"
+    },
+    {
+      "slug": "argue-library-hours",
+      "tasks": 4,
+      "pages": 2,
+      "qr": [
+        {
+          "page": 1,
+          "url": "https://kitaalef.com/worksheets/argue-library-hours"
+        },
+        {
+          "page": 2,
+          "url": "https://kitaalef.com/worksheets/argue-library-hours"
+        }
+      ],
+      "signedContentHash": "d56a00b75f48d4aa63d837d67caf265814c1303feb48ecc7478e186220f39cf9",
+      "previewHash": "ad8204359ddba75adc370ddfc5c76c4228f2c693216cba0b15b72bc85d69e041",
+      "bodyPixelDifference": 0.844,
+      "watermarks": 2,
+      "logos": 2,
+      "curriculumLinks": 2,
+      "unclipped": true,
+      "previewQR": "https://kitaalef.com/worksheets/argue-library-hours"
+    },
+    {
+      "slug": "argue-quiet-map",
+      "tasks": 4,
+      "pages": 2,
+      "qr": [
+        {
+          "page": 1,
+          "url": "https://kitaalef.com/worksheets/argue-quiet-map"
+        },
+        {
+          "page": 2,
+          "url": "https://kitaalef.com/worksheets/argue-quiet-map"
+        }
+      ],
+      "signedContentHash": "8399fbab69ea2a7d4fae0687ef9ec661255d4f8d8fa71d901140c7b5dac5f585",
+      "previewHash": "cafba24e368ee88efae2dfdc7fb13828c42024bb4eb075bb556ae0583d93d7d9",
+      "bodyPixelDifference": 0.912,
+      "watermarks": 2,
+      "logos": 2,
+      "curriculumLinks": 2,
+      "unclipped": true,
+      "previewQR": "https://kitaalef.com/worksheets/argue-quiet-map"
+    },
+    {
+      "slug": "argue-orchard",
+      "tasks": 4,
+      "pages": 2,
+      "qr": [
+        {
+          "page": 1,
+          "url": "https://kitaalef.com/worksheets/argue-orchard"
+        },
+        {
+          "page": 2,
+          "url": "https://kitaalef.com/worksheets/argue-orchard"
+        }
+      ],
+      "signedContentHash": "644266b1335600126206a536bc005892bacd996451bde8efda75da8b5eeb8b4f",
+      "previewHash": "f7734678d22b689b5ae996e2ee65bf4f725ba82d0d002ef4335528a16e2abcc6",
+      "bodyPixelDifference": 0.86,
+      "watermarks": 2,
+      "logos": 2,
+      "curriculumLinks": 2,
+      "unclipped": true,
+      "previewQR": "https://kitaalef.com/worksheets/argue-orchard"
+    },
+    {
+      "slug": "argue-audio-archive",
+      "tasks": 4,
+      "pages": 2,
+      "qr": [
+        {
+          "page": 1,
+          "url": "https://kitaalef.com/worksheets/argue-audio-archive"
+        },
+        {
+          "page": 2,
+          "url": "https://kitaalef.com/worksheets/argue-audio-archive"
+        }
+      ],
+      "signedContentHash": "d669d9cfaf86f84ac1697f7200930d2b55326a9208365d921f6e73d37685a396",
+      "previewHash": "735134c18050b93933785f816c773062d9d3cc096112a5e1ba27295095c06de5",
+      "bodyPixelDifference": 0.938,
+      "watermarks": 2,
+      "logos": 2,
+      "curriculumLinks": 2,
+      "unclipped": true,
+      "previewQR": "https://kitaalef.com/worksheets/argue-audio-archive"
+    },
+    {
+      "slug": "argue-duet",
+      "tasks": 4,
+      "pages": 2,
+      "qr": [
+        {
+          "page": 1,
+          "url": "https://kitaalef.com/worksheets/argue-duet"
+        },
+        {
+          "page": 2,
+          "url": "https://kitaalef.com/worksheets/argue-duet"
+        }
+      ],
+      "signedContentHash": "264ef69a8a7b604e7758e334c0ba173c901f0f84e95151f736bc3dd34e59b989",
+      "previewHash": "0e1df0cf3f6846bbbdad15b3da1b3463ca8ebb0466e47e629ccdd595c9cbfb13",
+      "bodyPixelDifference": 0.901,
+      "watermarks": 2,
+      "logos": 2,
+      "curriculumLinks": 2,
+      "unclipped": true,
+      "previewQR": "https://kitaalef.com/worksheets/argue-duet"
+    },
+    {
+      "slug": "argue-pond",
+      "tasks": 4,
+      "pages": 2,
+      "qr": [
+        {
+          "page": 1,
+          "url": "https://kitaalef.com/worksheets/argue-pond"
+        },
+        {
+          "page": 2,
+          "url": "https://kitaalef.com/worksheets/argue-pond"
+        }
+      ],
+      "signedContentHash": "a4d6ce8697a89b521831f5fad87ef112cadcd4be9671c7a5257e6ba316a76980",
+      "previewHash": "833ccad639d777027b49424adfeeef35f2ad0f0ffdc1f4e77b9c52373b211d80",
+      "bodyPixelDifference": 0.911,
+      "watermarks": 2,
+      "logos": 2,
+      "curriculumLinks": 2,
+      "unclipped": true,
+      "previewQR": "https://kitaalef.com/worksheets/argue-pond"
+    },
+    {
+      "slug": "argue-book-ending",
+      "tasks": 4,
+      "pages": 2,
+      "qr": [
+        {
+          "page": 1,
+          "url": "https://kitaalef.com/worksheets/argue-book-ending"
+        },
+        {
+          "page": 2,
+          "url": "https://kitaalef.com/worksheets/argue-book-ending"
+        }
+      ],
+      "signedContentHash": "63896dd318a48243ce38b58f774c03b519cf80e78e58e474b4f05478c64c7ad4",
+      "previewHash": "f71d24b7b9ae23daacaff1fbd0c68615d81388087116cf40b2d64272e32f1d7e",
+      "bodyPixelDifference": 0.94,
+      "watermarks": 2,
+      "logos": 2,
+      "curriculumLinks": 2,
+      "unclipped": true,
+      "previewQR": "https://kitaalef.com/worksheets/argue-book-ending"
+    },
+    {
+      "slug": "argue-notebook",
+      "tasks": 4,
+      "pages": 2,
+      "qr": [
+        {
+          "page": 1,
+          "url": "https://kitaalef.com/worksheets/argue-notebook"
+        },
+        {
+          "page": 2,
+          "url": "https://kitaalef.com/worksheets/argue-notebook"
+        }
+      ],
+      "signedContentHash": "371edb3cd55565584cae4a4c266f8f51262168baea375ffc2e69fef1605d9028",
+      "previewHash": "a45fadcb986c2329b4b5b3dd5e514c4451e5f4fc32834da91cd0ddac5a9c877a",
+      "bodyPixelDifference": 0.924,
+      "watermarks": 2,
+      "logos": 2,
+      "curriculumLinks": 2,
+      "unclipped": true,
+      "previewQR": "https://kitaalef.com/worksheets/argue-notebook"
+    },
+    {
+      "slug": "argue-market",
+      "tasks": 4,
+      "pages": 2,
+      "qr": [
+        {
+          "page": 1,
+          "url": "https://kitaalef.com/worksheets/argue-market"
+        },
+        {
+          "page": 2,
+          "url": "https://kitaalef.com/worksheets/argue-market"
+        }
+      ],
+      "signedContentHash": "48108d2bbe1ef3356cd1ea0e631855af9d5edf40a42a881009adbbbaebfd4103",
+      "previewHash": "83fd1d92bb8c2c7be228481d597c6f9e2af1cf322ec119da04619f37a24844f7",
+      "bodyPixelDifference": 0.908,
+      "watermarks": 2,
+      "logos": 2,
+      "curriculumLinks": 2,
+      "unclipped": true,
+      "previewQR": "https://kitaalef.com/worksheets/argue-market"
+    },
+    {
+      "slug": "argue-photo-credit",
+      "tasks": 4,
+      "pages": 2,
+      "qr": [
+        {
+          "page": 1,
+          "url": "https://kitaalef.com/worksheets/argue-photo-credit"
+        },
+        {
+          "page": 2,
+          "url": "https://kitaalef.com/worksheets/argue-photo-credit"
+        }
+      ],
+      "signedContentHash": "53da9fe3304654c2e9e7099ab126cdaa8fddbc025fc135c35bdd131533649633",
+      "previewHash": "6b6b31abab58c9d296cb08bbeaffd427a0a81e22fc7e9217d29706b854a58dd4",
+      "bodyPixelDifference": 0.932,
+      "watermarks": 2,
+      "logos": 2,
+      "curriculumLinks": 2,
+      "unclipped": true,
+      "previewQR": "https://kitaalef.com/worksheets/argue-photo-credit"
+    }
+  ],
+  "previewWatermarkChecks": [
+    {
+      "slug": "argue-shade",
+      "watermarkPixels": 19677,
+      "markMatch": 0.9978,
+      "backgroundMatch": 0.9981,
+      "frames": 1
+    },
+    {
+      "slug": "argue-library-hours",
+      "watermarkPixels": 19737,
+      "markMatch": 0.998,
+      "backgroundMatch": 0.998,
+      "frames": 1
+    },
+    {
+      "slug": "argue-quiet-map",
+      "watermarkPixels": 19657,
+      "markMatch": 0.9984,
+      "backgroundMatch": 0.9975,
+      "frames": 1
+    },
+    {
+      "slug": "argue-orchard",
+      "watermarkPixels": 19737,
+      "markMatch": 0.9972,
+      "backgroundMatch": 0.9975,
+      "frames": 1
+    },
+    {
+      "slug": "argue-audio-archive",
+      "watermarkPixels": 19693,
+      "markMatch": 0.9977,
+      "backgroundMatch": 0.9987,
+      "frames": 1
+    },
+    {
+      "slug": "argue-duet",
+      "watermarkPixels": 19727,
+      "markMatch": 0.9972,
+      "backgroundMatch": 0.9951,
+      "frames": 1
+    },
+    {
+      "slug": "argue-pond",
+      "watermarkPixels": 19703,
+      "markMatch": 0.9967,
+      "backgroundMatch": 0.9981,
+      "frames": 1
+    },
+    {
+      "slug": "argue-book-ending",
+      "watermarkPixels": 19726,
+      "markMatch": 0.9946,
+      "backgroundMatch": 0.9977,
+      "frames": 1
+    },
+    {
+      "slug": "argue-notebook",
+      "watermarkPixels": 19702,
+      "markMatch": 0.998,
+      "backgroundMatch": 0.9988,
+      "frames": 1
+    },
+    {
+      "slug": "argue-market",
+      "watermarkPixels": 19782,
+      "markMatch": 0.8506,
+      "backgroundMatch": 0.9316,
+      "frames": 1
+    },
+    {
+      "slug": "argue-photo-credit",
+      "watermarkPixels": 19685,
+      "markMatch": 0.997,
+      "backgroundMatch": 0.9983,
+      "frames": 1
+    }
+  ],
+  "openPaths": [
+    "/ar/news",
+    "/ar/news/bampfa-film-archive-class",
+    "/ar/news/berkeley-alegria-bilingual-books",
+    "/ar/news/berkeley-clocks-in-orbit",
+    "/ar/news/berkeley-ukraine-library-search",
+    "/ar/news/boise-ai-ethics-artificial-meaning",
+    "/ar/news/boise-baja-team-clock",
+    "/ar/news/boise-flora-photo-gaps",
+    "/ar/news/boise-microelectronics-center-chips",
+    "/ar/news/boise-peer-review-teaching",
+    "/ar/news/boise-space-engineering-curriculum",
+    "/ar/news/boise-treasure-valley-water-models",
+    "/ar/news/braude-ai-exponential-growth-class",
+    "/ar/news/braude-patent-application-headline",
+    "/ar/news/clemson-mural-public-art",
+    "/ar/news/clemson-shark-field-samples",
+    "/ar/news/cordoba-ai-historical-spelling",
+    "/ar/news/ecu-score-scholarships",
+    "/ar/news/ecu-three-libraries-student-needs",
+    "/ar/news/georgia-rural-medical-training",
+    "/ar/news/idaho-cyber-mentors-career",
+    "/ar/news/library-congress-currency-trust",
+    "/ar/news/missouri-classroom-evening-study",
+    "/ar/news/missouri-farm-drone-degree",
+    "/ar/news/mizzou-fashion-student-editor",
+    "/ar/news/mizzou-journalism-law-newsroom",
+    "/ar/news/rise-research-school-day",
+    "/ar/news/uga-simulation-classroom-capacity",
+    "/ar/news/usc-los-angeles-map-essays",
+    "/ar/news/usc-lucas-visual-storytelling",
+    "/ar/news/uwf-fisheries-robot-hand",
+    "/ar/stock-market-for-kids",
+    "/ar/stock-market-for-kids/charts",
+    "/en/news",
+    "/en/news/bampfa-film-archive-class",
+    "/en/news/berkeley-alegria-bilingual-books",
+    "/en/news/berkeley-clocks-in-orbit",
+    "/en/news/berkeley-ukraine-library-search",
+    "/en/news/boise-ai-ethics-artificial-meaning",
+    "/en/news/boise-baja-team-clock",
+    "/en/news/boise-flora-photo-gaps",
+    "/en/news/boise-microelectronics-center-chips",
+    "/en/news/boise-peer-review-teaching",
+    "/en/news/boise-space-engineering-curriculum",
+    "/en/news/boise-treasure-valley-water-models",
+    "/en/news/braude-ai-exponential-growth-class",
+    "/en/news/braude-patent-application-headline",
+    "/en/news/clemson-mural-public-art",
+    "/en/news/clemson-shark-field-samples",
+    "/en/news/cordoba-ai-historical-spelling",
+    "/en/news/ecu-score-scholarships",
+    "/en/news/ecu-three-libraries-student-needs",
+    "/en/news/georgia-rural-medical-training",
+    "/en/news/idaho-cyber-mentors-career",
+    "/en/news/library-congress-currency-trust",
+    "/en/news/missouri-classroom-evening-study",
+    "/en/news/missouri-farm-drone-degree",
+    "/en/news/mizzou-fashion-student-editor",
+    "/en/news/mizzou-journalism-law-newsroom",
+    "/en/news/rise-research-school-day",
+    "/en/news/uga-simulation-classroom-capacity",
+    "/en/news/usc-los-angeles-map-essays",
+    "/en/news/usc-lucas-visual-storytelling",
+    "/en/news/uwf-fisheries-robot-hand",
+    "/en/stock-market-for-kids",
+    "/en/stock-market-for-kids/charts",
+    "/games/ten-bus",
+    "/learn/argument-writing-grade-six",
+    "/learn/calendar-month-lengths",
+    "/learn/change-from-fifty-count-up",
+    "/learn/change-from-twenty-shekels",
+    "/learn/circle-area-radius",
+    "/learn/column-addition-carry-ten",
+    "/learn/competitive-market-welfare",
+    "/learn/cooling-intervals",
+    "/learn/coordinate-reflection",
+    "/learn/count-on-from-bigger-addend",
+    "/learn/critical-headlines-grade-nine",
+    "/learn/cube-edge-doubling",
+    "/learn/cylinder-label-lateral-area",
+    "/learn/days-between-dates",
+    "/learn/degrees-minutes-seconds-map",
+    "/learn/distance-two-points-pythagoras",
+    "/learn/division-question-units",
+    "/learn/double-one-halve-other",
+    "/learn/ean-thirteen-check-digit",
+    "/learn/editing-for-readers-grade-four",
+    "/learn/elapsed-minutes-within-hour",
+    "/learn/equal-groups-times-story",
+    "/learn/equals-sign-both-sides",
+    "/learn/equivalent-fractions-number-line",
+    "/learn/even-odd-pairs",
+    "/learn/fact-or-opinion-grade-five",
+    "/learn/fair-share",
+    "/learn/first-number-notebook",
+    "/learn/fraction-benchmark",
+    "/learn/fraction-of-a-set-counters",
+    "/learn/fraction-units-and-wholes",
+    "/learn/gamblers-fallacy-coin-streak",
+    "/learn/grade-one-shapes-on-the-paper-table",
+    "/learn/grade-three-missing-side",
+    "/learn/grade-three-mosaic-area",
+    "/learn/grade-three-picture-graph-key",
+    "/learn/grade-three-ribbon-perimeter",
+    "/learn/grade-three-scaled-bar-comparison",
+    "/learn/grade-two-rectangle-rows-and-shares",
+    "/learn/greater-less-signs-crocodile",
+    "/learn/grid-distance-grade-six",
+    "/learn/grid-references-grade-five",
+    "/learn/groups-and-products",
+    "/learn/half-quarter-equal-pieces",
+    "/learn/halve-tens-and-ones-separately",
+    "/learn/hundreds-regroup-as-tens",
+    "/learn/inverse-proportion-pumps-hours",
+    "/learn/israeli-coins-make-amount",
+    "/learn/linear-equation-with-brackets",
+    "/learn/make-ten-bridge-addition",
+    "/learn/map-routes-grade-four",
+    "/learn/mean-from-data-tables",
+    "/learn/merging-sources-grade-eight",
+    "/learn/minutes-to-next-hour",
+    "/learn/near-doubles-add-one",
+    "/learn/negative-base-square-order",
+    "/learn/number-line-hops-to-twenty",
+    "/learn/odd-plus-odd-makes-even",
+    "/learn/order-of-discounts",
+    "/learn/parallel-line-similar-triangles",
+    "/learn/percent-up-then-down",
+    "/learn/polygon-interior-angle-sum",
+    "/learn/pythagoras-diagonal-shortcut",
+    "/learn/pythagoras-ladder-wall",
+    "/learn/pythagorean-converse-right-angle",
+    "/learn/ratio-and-reference-whole",
+    "/learn/reading-claims-evidence",
+    "/learn/reading-clues-grade-one",
+    "/learn/reading-evidence-grade-three",
+    "/learn/reading-school-timetables",
+    "/learn/reading-sequence-grade-two",
+    "/learn/rel-freq-estimate",
+    "/learn/rhythm-phase",
+    "/learn/ring-area-annulus",
+    "/learn/same-numerator-compare",
+    "/learn/scientific-notation-multiply",
+    "/learn/scientific-notation-powers-ten",
+    "/learn/similar-triangles-shadow-height",
+    "/learn/skip-count-by-fives-ones-digit",
+    "/learn/subtract-down-through-ten",
+    "/learn/subtraction-borrow-across-zero",
+    "/learn/take-away-subtraction-story",
+    "/learn/three-digit-place-value-zero",
+    "/learn/two-coins-sample-space",
+    "/learn/two-dice-difference-table",
+    "/learn/two-dice-sum-table",
+    "/learn/two-digit-strategies",
+    "/learn/unit-fractions-bigger-denominator",
+    "/learn/weekday-clues",
+    "/learn/whole-from-unit-fraction",
+    "/magazine/family-daycare-handover",
+    "/magazine/first-garden-photo-route",
+    "/magazine/first-grade-reading-pause",
+    "/magazine/grade-three-soil-observation",
+    "/magazine/kindergarten-pack-by-clue",
+    "/magazine/preschool-sound-delivery",
+    "/magazine/private-garden-compare-days",
+    "/magazine/second-grade-change-at-kiosk",
+    "/magazine/sukkot-weekday-cycle",
+    "/news",
+    "/news/bampfa-film-archive-class",
+    "/news/berkeley-alegria-bilingual-books",
+    "/news/berkeley-clocks-in-orbit",
+    "/news/berkeley-ukraine-library-search",
+    "/news/boise-ai-ethics-artificial-meaning",
+    "/news/boise-baja-team-clock",
+    "/news/boise-flora-photo-gaps",
+    "/news/boise-microelectronics-center-chips",
+    "/news/boise-peer-review-teaching",
+    "/news/boise-space-engineering-curriculum",
+    "/news/boise-treasure-valley-water-models",
+    "/news/braude-ai-exponential-growth-class",
+    "/news/braude-patent-application-headline",
+    "/news/clemson-mural-public-art",
+    "/news/clemson-shark-field-samples",
+    "/news/cordoba-ai-historical-spelling",
+    "/news/ecu-score-scholarships",
+    "/news/ecu-three-libraries-student-needs",
+    "/news/editorial",
+    "/news/georgia-rural-medical-training",
+    "/news/idaho-cyber-mentors-career",
+    "/news/library-congress-currency-trust",
+    "/news/missouri-classroom-evening-study",
+    "/news/missouri-farm-drone-degree",
+    "/news/mizzou-fashion-student-editor",
+    "/news/mizzou-journalism-law-newsroom",
+    "/news/rise-research-school-day",
+    "/news/uga-simulation-classroom-capacity",
+    "/news/usc-los-angeles-map-essays",
+    "/news/usc-lucas-visual-storytelling",
+    "/news/uwf-fisheries-robot-hand",
+    "/parents/gan-hova",
+    "/parents/gan-prati",
+    "/parents/gan-trom-hova",
+    "/parents/gan-trom-trom-hova",
+    "/parents/kita-alef",
+    "/parents/kita-bet",
+    "/parents/kita-gimel",
+    "/parents/mishpahton",
+    "/ru/news",
+    "/ru/news/bampfa-film-archive-class",
+    "/ru/news/berkeley-alegria-bilingual-books",
+    "/ru/news/berkeley-clocks-in-orbit",
+    "/ru/news/berkeley-ukraine-library-search",
+    "/ru/news/boise-ai-ethics-artificial-meaning",
+    "/ru/news/boise-baja-team-clock",
+    "/ru/news/boise-flora-photo-gaps",
+    "/ru/news/boise-microelectronics-center-chips",
+    "/ru/news/boise-peer-review-teaching",
+    "/ru/news/boise-space-engineering-curriculum",
+    "/ru/news/boise-treasure-valley-water-models",
+    "/ru/news/braude-ai-exponential-growth-class",
+    "/ru/news/braude-patent-application-headline",
+    "/ru/news/clemson-mural-public-art",
+    "/ru/news/clemson-shark-field-samples",
+    "/ru/news/cordoba-ai-historical-spelling",
+    "/ru/news/ecu-score-scholarships",
+    "/ru/news/ecu-three-libraries-student-needs",
+    "/ru/news/georgia-rural-medical-training",
+    "/ru/news/idaho-cyber-mentors-career",
+    "/ru/news/library-congress-currency-trust",
+    "/ru/news/missouri-classroom-evening-study",
+    "/ru/news/missouri-farm-drone-degree",
+    "/ru/news/mizzou-fashion-student-editor",
+    "/ru/news/mizzou-journalism-law-newsroom",
+    "/ru/news/rise-research-school-day",
+    "/ru/news/uga-simulation-classroom-capacity",
+    "/ru/news/usc-los-angeles-map-essays",
+    "/ru/news/usc-lucas-visual-storytelling",
+    "/ru/news/uwf-fisheries-robot-hand",
+    "/ru/stock-market-for-kids",
+    "/ru/stock-market-for-kids/charts",
+    "/stock-market-for-kids",
+    "/stock-market-for-kids/charts",
+    "/worksheets/aquarium-fill-line",
+    "/worksheets/argue-audio-archive",
+    "/worksheets/argue-book-ending",
+    "/worksheets/argue-duet",
+    "/worksheets/argue-library-hours",
+    "/worksheets/argue-market",
+    "/worksheets/argue-notebook",
+    "/worksheets/argue-orchard",
+    "/worksheets/argue-photo-credit",
+    "/worksheets/argue-pond",
+    "/worksheets/argue-quiet-map",
+    "/worksheets/argue-shade",
+    "/worksheets/atlas-archive",
+    "/worksheets/atlas-beacons",
+    "/worksheets/atlas-bus",
+    "/worksheets/atlas-canal",
+    "/worksheets/atlas-parade",
+    "/worksheets/atlas-rain",
+    "/worksheets/atlas-refuge",
+    "/worksheets/atlas-springs",
+    "/worksheets/atlas-station",
+    "/worksheets/atlas-tiles",
+    "/worksheets/calendar-art",
+    "/worksheets/calendar-bridges",
+    "/worksheets/calendar-bus",
+    "/worksheets/calendar-camp",
+    "/worksheets/calendar-clubs",
+    "/worksheets/calendar-garden",
+    "/worksheets/calendar-library",
+    "/worksheets/calendar-parcels",
+    "/worksheets/calendar-post",
+    "/worksheets/calendar-theatre",
+    "/worksheets/compass-courtyard",
+    "/worksheets/compass-gallery",
+    "/worksheets/compass-garden",
+    "/worksheets/compass-harbor",
+    "/worksheets/compass-kite",
+    "/worksheets/compass-mail",
+    "/worksheets/compass-market",
+    "/worksheets/compass-orchard",
+    "/worksheets/compass-pond",
+    "/worksheets/compass-ridge",
+    "/worksheets/edit-book-poll",
+    "/worksheets/edit-demo-order",
+    "/worksheets/edit-lost-scarf",
+    "/worksheets/edit-photo-caption",
+    "/worksheets/edit-quiet-hours",
+    "/worksheets/edit-radio",
+    "/worksheets/edit-seed-library",
+    "/worksheets/edit-tiny-theatre",
+    "/worksheets/edit-two-entrances",
+    "/worksheets/edit-water-station",
+    "/worksheets/evidence-birds",
+    "/worksheets/evidence-bridge",
+    "/worksheets/evidence-door-sign",
+    "/worksheets/evidence-faded-path",
+    "/worksheets/evidence-garden",
+    "/worksheets/evidence-last-bus",
+    "/worksheets/evidence-library",
+    "/worksheets/evidence-lost-label",
+    "/worksheets/evidence-museum",
+    "/worksheets/evidence-podcast",
+    "/worksheets/evidence-quiet-map",
+    "/worksheets/evidence-repair",
+    "/worksheets/evidence-route",
+    "/worksheets/evidence-small-stage",
+    "/worksheets/evidence-sound-jar",
+    "/worksheets/evidence-spare-page",
+    "/worksheets/evidence-stage",
+    "/worksheets/evidence-survey",
+    "/worksheets/evidence-twin-letters",
+    "/worksheets/evidence-two-posters",
+    "/worksheets/evidence-uniform",
+    "/worksheets/fairness-of-two-wheels",
+    "/worksheets/garden-drip-test",
+    "/worksheets/garden-seed-trays",
+    "/worksheets/grid-bike-meeting",
+    "/worksheets/grid-festival-shift",
+    "/worksheets/grid-harbour-beacons",
+    "/worksheets/grid-lake-fold",
+    "/worksheets/grid-market-detour",
+    "/worksheets/grid-orchard-fence",
+    "/worksheets/grid-park-inset",
+    "/worksheets/grid-picnic-plots",
+    "/worksheets/grid-river-crossing",
+    "/worksheets/grid-trail-scale",
+    "/worksheets/headline-access",
+    "/worksheets/headline-ballot",
+    "/worksheets/headline-library",
+    "/worksheets/headline-pronoun",
+    "/worksheets/headline-quiet",
+    "/worksheets/headline-quote",
+    "/worksheets/headline-repairs",
+    "/worksheets/headline-review",
+    "/worksheets/headline-shade",
+    "/worksheets/headline-storm",
+    "/worksheets/kiln-clay-cutting",
+    "/worksheets/layered-cube-exhibit",
+    "/worksheets/library-display-draw",
+    "/worksheets/market-ceiling",
+    "/worksheets/market-floor",
+    "/worksheets/market-imports",
+    "/worksheets/market-monopoly",
+    "/worksheets/market-noise",
+    "/worksheets/market-printing",
+    "/worksheets/market-studios",
+    "/worksheets/market-subsidy",
+    "/worksheets/market-tax",
+    "/worksheets/market-training",
+    "/worksheets/mean-archive-boxes",
+    "/worksheets/mean-choir-groups",
+    "/worksheets/mean-courtyard",
+    "/worksheets/mean-missing-walk",
+    "/worksheets/mean-parcel-edit",
+    "/worksheets/mean-reading-club",
+    "/worksheets/mean-relay-jumps",
+    "/worksheets/mean-scale-check",
+    "/worksheets/mean-seed-trays",
+    "/worksheets/mean-weather-log",
+    "/worksheets/missing-box-height",
+    "/worksheets/months-bakery",
+    "/worksheets/months-journal",
+    "/worksheets/months-mosaic",
+    "/worksheets/months-observatory",
+    "/worksheets/months-orchard",
+    "/worksheets/months-repairs",
+    "/worksheets/months-shifts",
+    "/worksheets/months-stamps",
+    "/worksheets/months-tickets",
+    "/worksheets/months-trail",
+    "/worksheets/months-weekends",
+    "/worksheets/museum-audio-choices",
+    "/worksheets/orchard-crate-packing",
+    "/worksheets/packing-same-volume",
+    "/worksheets/paired-spinner-sums",
+    "/worksheets/picnic-drink-station",
+    "/worksheets/rain-barrel-transfer",
+    "/worksheets/read-bus-route",
+    "/worksheets/read-clock-memory",
+    "/worksheets/read-fair-camera",
+    "/worksheets/read-lunch-review",
+    "/worksheets/read-play-dialogue",
+    "/worksheets/read-poem-voice",
+    "/worksheets/read-repair-count",
+    "/worksheets/read-river-name",
+    "/worksheets/read-seedling-notes",
+    "/worksheets/read-sports-sign",
+    "/worksheets/reading-boat-bridge",
+    "/worksheets/reading-bread-note",
+    "/worksheets/reading-page-leaf",
+    "/worksheets/reading-rain-clock",
+    "/worksheets/reading-red-thread",
+    "/worksheets/reading-sand-trail",
+    "/worksheets/reading-seed-window",
+    "/worksheets/reading-spare-chair",
+    "/worksheets/reading-tap-code",
+    "/worksheets/reading-two-baskets",
+    "/worksheets/relay-order-lottery",
+    "/worksheets/rover-distance-draw",
+    "/worksheets/sequence-blue-window",
+    "/worksheets/sequence-folding-map",
+    "/worksheets/sequence-garden-shifts",
+    "/worksheets/sequence-library-cart",
+    "/worksheets/sequence-lunch-bags",
+    "/worksheets/sequence-name-list",
+    "/worksheets/sequence-puppet-show",
+    "/worksheets/sequence-silent-bell",
+    "/worksheets/sequence-station-meeting",
+    "/worksheets/sequence-torn-comic",
+    "/worksheets/stairs-of-unit-blocks",
+    "/worksheets/studio-light-pairs",
+    "/worksheets/survey-dig",
+    "/worksheets/survey-ferry",
+    "/worksheets/survey-museum",
+    "/worksheets/survey-owls",
+    "/worksheets/survey-plots",
+    "/worksheets/survey-post",
+    "/worksheets/survey-relay",
+    "/worksheets/survey-ridge",
+    "/worksheets/survey-shadow",
+    "/worksheets/survey-water",
+    "/worksheets/synthesis-archive",
+    "/worksheets/synthesis-bus",
+    "/worksheets/synthesis-canteen",
+    "/worksheets/synthesis-captions",
+    "/worksheets/synthesis-crossing",
+    "/worksheets/synthesis-rehearsal",
+    "/worksheets/synthesis-seeds",
+    "/worksheets/synthesis-shore",
+    "/worksheets/synthesis-translation",
+    "/worksheets/synthesis-water",
+    "/worksheets/tile-bag-protocol",
+    "/worksheets/time-clock-repair",
+    "/worksheets/time-ferry-connection",
+    "/worksheets/time-library-desk",
+    "/worksheets/time-mobile-library",
+    "/worksheets/time-museum-buses",
+    "/worksheets/time-oven-batches",
+    "/worksheets/time-relay-clock",
+    "/worksheets/time-studio-overlap",
+    "/worksheets/time-theatre-reset",
+    "/worksheets/time-water-turns",
+    "/worksheets/weather-station-simulation",
+    "/worksheets/weekday-bread",
+    "/worksheets/weekday-bus",
+    "/worksheets/weekday-keys",
+    "/worksheets/weekday-kite",
+    "/worksheets/weekday-pond",
+    "/worksheets/weekday-puppet",
+    "/worksheets/weekday-rhythm",
+    "/worksheets/weekday-seeds",
+    "/worksheets/weekday-shadows",
+    "/worksheets/weekday-soup"
+  ],
+  "activeInspectionPaths": [
+    "/ar/news",
+    "/ar/news/bampfa-film-archive-class",
+    "/ar/news/berkeley-alegria-bilingual-books",
+    "/ar/news/berkeley-clocks-in-orbit",
+    "/ar/news/berkeley-ukraine-library-search",
+    "/ar/news/boise-ai-ethics-artificial-meaning",
+    "/ar/news/boise-baja-team-clock",
+    "/ar/news/boise-flora-photo-gaps",
+    "/ar/news/boise-microelectronics-center-chips",
+    "/ar/news/boise-peer-review-teaching",
+    "/ar/news/boise-space-engineering-curriculum",
+    "/ar/news/boise-treasure-valley-water-models",
+    "/ar/news/braude-ai-exponential-growth-class",
+    "/ar/news/braude-patent-application-headline",
+    "/ar/news/clemson-mural-public-art",
+    "/ar/news/clemson-shark-field-samples",
+    "/ar/news/ecu-score-scholarships",
+    "/ar/news/ecu-three-libraries-student-needs",
+    "/ar/news/georgia-rural-medical-training",
+    "/ar/news/idaho-cyber-mentors-career",
+    "/ar/news/library-congress-currency-trust",
+    "/ar/news/missouri-classroom-evening-study",
+    "/ar/news/missouri-farm-drone-degree",
+    "/ar/news/mizzou-fashion-student-editor",
+    "/ar/news/mizzou-journalism-law-newsroom",
+    "/ar/news/rise-research-school-day",
+    "/ar/news/uga-simulation-classroom-capacity",
+    "/ar/news/usc-los-angeles-map-essays",
+    "/ar/news/usc-lucas-visual-storytelling",
+    "/ar/news/uwf-fisheries-robot-hand",
+    "/ar/stock-market-for-kids",
+    "/ar/stock-market-for-kids/charts",
+    "/en/news",
+    "/en/news/bampfa-film-archive-class",
+    "/en/news/berkeley-alegria-bilingual-books",
+    "/en/news/berkeley-clocks-in-orbit",
+    "/en/news/berkeley-ukraine-library-search",
+    "/en/news/boise-ai-ethics-artificial-meaning",
+    "/en/news/boise-baja-team-clock",
+    "/en/news/boise-flora-photo-gaps",
+    "/en/news/boise-microelectronics-center-chips",
+    "/en/news/boise-peer-review-teaching",
+    "/en/news/boise-space-engineering-curriculum",
+    "/en/news/boise-treasure-valley-water-models",
+    "/en/news/braude-ai-exponential-growth-class",
+    "/en/news/braude-patent-application-headline",
+    "/en/news/clemson-mural-public-art",
+    "/en/news/clemson-shark-field-samples",
+    "/en/news/ecu-score-scholarships",
+    "/en/news/ecu-three-libraries-student-needs",
+    "/en/news/georgia-rural-medical-training",
+    "/en/news/idaho-cyber-mentors-career",
+    "/en/news/library-congress-currency-trust",
+    "/en/news/missouri-classroom-evening-study",
+    "/en/news/missouri-farm-drone-degree",
+    "/en/news/mizzou-fashion-student-editor",
+    "/en/news/mizzou-journalism-law-newsroom",
+    "/en/news/rise-research-school-day",
+    "/en/news/uga-simulation-classroom-capacity",
+    "/en/news/usc-los-angeles-map-essays",
+    "/en/news/usc-lucas-visual-storytelling",
+    "/en/news/uwf-fisheries-robot-hand",
+    "/en/stock-market-for-kids",
+    "/en/stock-market-for-kids/charts",
+    "/games/ten-bus",
+    "/learn/argument-writing-grade-six",
+    "/learn/calendar-month-lengths",
+    "/learn/change-from-fifty-count-up",
+    "/learn/change-from-twenty-shekels",
+    "/learn/circle-area-radius",
+    "/learn/column-addition-carry-ten",
+    "/learn/competitive-market-welfare",
+    "/learn/cooling-intervals",
+    "/learn/coordinate-reflection",
+    "/learn/count-on-from-bigger-addend",
+    "/learn/critical-headlines-grade-nine",
+    "/learn/cube-edge-doubling",
+    "/learn/cylinder-label-lateral-area",
+    "/learn/days-between-dates",
+    "/learn/degrees-minutes-seconds-map",
+    "/learn/distance-two-points-pythagoras",
+    "/learn/division-question-units",
+    "/learn/double-one-halve-other",
+    "/learn/ean-thirteen-check-digit",
+    "/learn/editing-for-readers-grade-four",
+    "/learn/elapsed-minutes-within-hour",
+    "/learn/equal-groups-times-story",
+    "/learn/equals-sign-both-sides",
+    "/learn/equivalent-fractions-number-line",
+    "/learn/even-odd-pairs",
+    "/learn/fact-or-opinion-grade-five",
+    "/learn/fair-share",
+    "/learn/first-number-notebook",
+    "/learn/fraction-benchmark",
+    "/learn/fraction-of-a-set-counters",
+    "/learn/fraction-units-and-wholes",
+    "/learn/gamblers-fallacy-coin-streak",
+    "/learn/grade-one-shapes-on-the-paper-table",
+    "/learn/grade-three-missing-side",
+    "/learn/grade-three-mosaic-area",
+    "/learn/grade-three-picture-graph-key",
+    "/learn/grade-three-ribbon-perimeter",
+    "/learn/grade-three-scaled-bar-comparison",
+    "/learn/grade-two-rectangle-rows-and-shares",
+    "/learn/greater-less-signs-crocodile",
+    "/learn/grid-distance-grade-six",
+    "/learn/grid-references-grade-five",
+    "/learn/groups-and-products",
+    "/learn/half-quarter-equal-pieces",
+    "/learn/halve-tens-and-ones-separately",
+    "/learn/hundreds-regroup-as-tens",
+    "/learn/inverse-proportion-pumps-hours",
+    "/learn/israeli-coins-make-amount",
+    "/learn/linear-equation-with-brackets",
+    "/learn/make-ten-bridge-addition",
+    "/learn/map-routes-grade-four",
+    "/learn/mean-from-data-tables",
+    "/learn/merging-sources-grade-eight",
+    "/learn/minutes-to-next-hour",
+    "/learn/near-doubles-add-one",
+    "/learn/negative-base-square-order",
+    "/learn/number-line-hops-to-twenty",
+    "/learn/odd-plus-odd-makes-even",
+    "/learn/order-of-discounts",
+    "/learn/parallel-line-similar-triangles",
+    "/learn/percent-up-then-down",
+    "/learn/polygon-interior-angle-sum",
+    "/learn/pythagoras-diagonal-shortcut",
+    "/learn/pythagoras-ladder-wall",
+    "/learn/pythagorean-converse-right-angle",
+    "/learn/ratio-and-reference-whole",
+    "/learn/reading-claims-evidence",
+    "/learn/reading-clues-grade-one",
+    "/learn/reading-evidence-grade-three",
+    "/learn/reading-school-timetables",
+    "/learn/reading-sequence-grade-two",
+    "/learn/rel-freq-estimate",
+    "/learn/rhythm-phase",
+    "/learn/ring-area-annulus",
+    "/learn/same-numerator-compare",
+    "/learn/scientific-notation-multiply",
+    "/learn/scientific-notation-powers-ten",
+    "/learn/similar-triangles-shadow-height",
+    "/learn/skip-count-by-fives-ones-digit",
+    "/learn/subtract-down-through-ten",
+    "/learn/subtraction-borrow-across-zero",
+    "/learn/take-away-subtraction-story",
+    "/learn/three-digit-place-value-zero",
+    "/learn/two-coins-sample-space",
+    "/learn/two-dice-difference-table",
+    "/learn/two-dice-sum-table",
+    "/learn/two-digit-strategies",
+    "/learn/unit-fractions-bigger-denominator",
+    "/learn/weekday-clues",
+    "/learn/whole-from-unit-fraction",
+    "/magazine/family-daycare-handover",
+    "/magazine/first-garden-photo-route",
+    "/magazine/first-grade-reading-pause",
+    "/magazine/grade-three-soil-observation",
+    "/magazine/kindergarten-pack-by-clue",
+    "/magazine/preschool-sound-delivery",
+    "/magazine/private-garden-compare-days",
+    "/magazine/second-grade-change-at-kiosk",
+    "/magazine/sukkot-weekday-cycle",
+    "/news",
+    "/news/bampfa-film-archive-class",
+    "/news/berkeley-alegria-bilingual-books",
+    "/news/berkeley-clocks-in-orbit",
+    "/news/berkeley-ukraine-library-search",
+    "/news/boise-ai-ethics-artificial-meaning",
+    "/news/boise-baja-team-clock",
+    "/news/boise-flora-photo-gaps",
+    "/news/boise-microelectronics-center-chips",
+    "/news/boise-peer-review-teaching",
+    "/news/boise-space-engineering-curriculum",
+    "/news/boise-treasure-valley-water-models",
+    "/news/braude-ai-exponential-growth-class",
+    "/news/braude-patent-application-headline",
+    "/news/clemson-mural-public-art",
+    "/news/clemson-shark-field-samples",
+    "/news/ecu-score-scholarships",
+    "/news/ecu-three-libraries-student-needs",
+    "/news/editorial",
+    "/news/georgia-rural-medical-training",
+    "/news/idaho-cyber-mentors-career",
+    "/news/library-congress-currency-trust",
+    "/news/missouri-classroom-evening-study",
+    "/news/missouri-farm-drone-degree",
+    "/news/mizzou-fashion-student-editor",
+    "/news/mizzou-journalism-law-newsroom",
+    "/news/rise-research-school-day",
+    "/news/uga-simulation-classroom-capacity",
+    "/news/usc-los-angeles-map-essays",
+    "/news/usc-lucas-visual-storytelling",
+    "/news/uwf-fisheries-robot-hand",
+    "/parents/gan-hova",
+    "/parents/gan-prati",
+    "/parents/gan-trom-hova",
+    "/parents/gan-trom-trom-hova",
+    "/parents/kita-alef",
+    "/parents/kita-bet",
+    "/parents/kita-gimel",
+    "/parents/mishpahton",
+    "/ru/news",
+    "/ru/news/bampfa-film-archive-class",
+    "/ru/news/berkeley-alegria-bilingual-books",
+    "/ru/news/berkeley-clocks-in-orbit",
+    "/ru/news/berkeley-ukraine-library-search",
+    "/ru/news/boise-ai-ethics-artificial-meaning",
+    "/ru/news/boise-baja-team-clock",
+    "/ru/news/boise-flora-photo-gaps",
+    "/ru/news/boise-microelectronics-center-chips",
+    "/ru/news/boise-peer-review-teaching",
+    "/ru/news/boise-space-engineering-curriculum",
+    "/ru/news/boise-treasure-valley-water-models",
+    "/ru/news/braude-ai-exponential-growth-class",
+    "/ru/news/braude-patent-application-headline",
+    "/ru/news/clemson-mural-public-art",
+    "/ru/news/clemson-shark-field-samples",
+    "/ru/news/ecu-score-scholarships",
+    "/ru/news/ecu-three-libraries-student-needs",
+    "/ru/news/georgia-rural-medical-training",
+    "/ru/news/idaho-cyber-mentors-career",
+    "/ru/news/library-congress-currency-trust",
+    "/ru/news/missouri-classroom-evening-study",
+    "/ru/news/missouri-farm-drone-degree",
+    "/ru/news/mizzou-fashion-student-editor",
+    "/ru/news/mizzou-journalism-law-newsroom",
+    "/ru/news/rise-research-school-day",
+    "/ru/news/uga-simulation-classroom-capacity",
+    "/ru/news/usc-los-angeles-map-essays",
+    "/ru/news/usc-lucas-visual-storytelling",
+    "/ru/news/uwf-fisheries-robot-hand",
+    "/ru/stock-market-for-kids",
+    "/ru/stock-market-for-kids/charts",
+    "/stock-market-for-kids",
+    "/stock-market-for-kids/charts",
+    "/worksheets/aquarium-fill-line",
+    "/worksheets/argue-audio-archive",
+    "/worksheets/argue-book-ending",
+    "/worksheets/argue-duet",
+    "/worksheets/argue-library-hours",
+    "/worksheets/argue-market",
+    "/worksheets/argue-notebook",
+    "/worksheets/argue-orchard",
+    "/worksheets/argue-photo-credit",
+    "/worksheets/argue-pond",
+    "/worksheets/argue-quiet-map",
+    "/worksheets/argue-shade",
+    "/worksheets/atlas-archive",
+    "/worksheets/atlas-beacons",
+    "/worksheets/atlas-bus",
+    "/worksheets/atlas-canal",
+    "/worksheets/atlas-parade",
+    "/worksheets/atlas-rain",
+    "/worksheets/atlas-refuge",
+    "/worksheets/atlas-springs",
+    "/worksheets/atlas-station",
+    "/worksheets/atlas-tiles",
+    "/worksheets/calendar-art",
+    "/worksheets/calendar-bridges",
+    "/worksheets/calendar-bus",
+    "/worksheets/calendar-camp",
+    "/worksheets/calendar-clubs",
+    "/worksheets/calendar-garden",
+    "/worksheets/calendar-library",
+    "/worksheets/calendar-parcels",
+    "/worksheets/calendar-post",
+    "/worksheets/calendar-theatre",
+    "/worksheets/compass-courtyard",
+    "/worksheets/compass-gallery",
+    "/worksheets/compass-garden",
+    "/worksheets/compass-harbor",
+    "/worksheets/compass-kite",
+    "/worksheets/compass-mail",
+    "/worksheets/compass-market",
+    "/worksheets/compass-orchard",
+    "/worksheets/compass-pond",
+    "/worksheets/compass-ridge",
+    "/worksheets/edit-book-poll",
+    "/worksheets/edit-demo-order",
+    "/worksheets/edit-lost-scarf",
+    "/worksheets/edit-photo-caption",
+    "/worksheets/edit-quiet-hours",
+    "/worksheets/edit-radio",
+    "/worksheets/edit-seed-library",
+    "/worksheets/edit-tiny-theatre",
+    "/worksheets/edit-two-entrances",
+    "/worksheets/edit-water-station",
+    "/worksheets/evidence-birds",
+    "/worksheets/evidence-bridge",
+    "/worksheets/evidence-door-sign",
+    "/worksheets/evidence-faded-path",
+    "/worksheets/evidence-garden",
+    "/worksheets/evidence-last-bus",
+    "/worksheets/evidence-library",
+    "/worksheets/evidence-lost-label",
+    "/worksheets/evidence-museum",
+    "/worksheets/evidence-podcast",
+    "/worksheets/evidence-quiet-map",
+    "/worksheets/evidence-repair",
+    "/worksheets/evidence-route",
+    "/worksheets/evidence-small-stage",
+    "/worksheets/evidence-sound-jar",
+    "/worksheets/evidence-spare-page",
+    "/worksheets/evidence-stage",
+    "/worksheets/evidence-survey",
+    "/worksheets/evidence-twin-letters",
+    "/worksheets/evidence-two-posters",
+    "/worksheets/evidence-uniform",
+    "/worksheets/fairness-of-two-wheels",
+    "/worksheets/garden-drip-test",
+    "/worksheets/garden-seed-trays",
+    "/worksheets/grid-bike-meeting",
+    "/worksheets/grid-festival-shift",
+    "/worksheets/grid-harbour-beacons",
+    "/worksheets/grid-lake-fold",
+    "/worksheets/grid-market-detour",
+    "/worksheets/grid-orchard-fence",
+    "/worksheets/grid-park-inset",
+    "/worksheets/grid-picnic-plots",
+    "/worksheets/grid-river-crossing",
+    "/worksheets/grid-trail-scale",
+    "/worksheets/headline-access",
+    "/worksheets/headline-ballot",
+    "/worksheets/headline-library",
+    "/worksheets/headline-pronoun",
+    "/worksheets/headline-quiet",
+    "/worksheets/headline-quote",
+    "/worksheets/headline-repairs",
+    "/worksheets/headline-review",
+    "/worksheets/headline-shade",
+    "/worksheets/headline-storm",
+    "/worksheets/kiln-clay-cutting",
+    "/worksheets/layered-cube-exhibit",
+    "/worksheets/library-display-draw",
+    "/worksheets/market-ceiling",
+    "/worksheets/market-floor",
+    "/worksheets/market-imports",
+    "/worksheets/market-monopoly",
+    "/worksheets/market-noise",
+    "/worksheets/market-printing",
+    "/worksheets/market-studios",
+    "/worksheets/market-subsidy",
+    "/worksheets/market-tax",
+    "/worksheets/market-training",
+    "/worksheets/mean-archive-boxes",
+    "/worksheets/mean-choir-groups",
+    "/worksheets/mean-courtyard",
+    "/worksheets/mean-missing-walk",
+    "/worksheets/mean-parcel-edit",
+    "/worksheets/mean-reading-club",
+    "/worksheets/mean-relay-jumps",
+    "/worksheets/mean-scale-check",
+    "/worksheets/mean-seed-trays",
+    "/worksheets/mean-weather-log",
+    "/worksheets/missing-box-height",
+    "/worksheets/months-bakery",
+    "/worksheets/months-journal",
+    "/worksheets/months-mosaic",
+    "/worksheets/months-observatory",
+    "/worksheets/months-orchard",
+    "/worksheets/months-repairs",
+    "/worksheets/months-shifts",
+    "/worksheets/months-stamps",
+    "/worksheets/months-tickets",
+    "/worksheets/months-trail",
+    "/worksheets/months-weekends",
+    "/worksheets/museum-audio-choices",
+    "/worksheets/orchard-crate-packing",
+    "/worksheets/packing-same-volume",
+    "/worksheets/paired-spinner-sums",
+    "/worksheets/picnic-drink-station",
+    "/worksheets/rain-barrel-transfer",
+    "/worksheets/read-bus-route",
+    "/worksheets/read-clock-memory",
+    "/worksheets/read-fair-camera",
+    "/worksheets/read-lunch-review",
+    "/worksheets/read-play-dialogue",
+    "/worksheets/read-poem-voice",
+    "/worksheets/read-repair-count",
+    "/worksheets/read-river-name",
+    "/worksheets/read-seedling-notes",
+    "/worksheets/read-sports-sign",
+    "/worksheets/reading-boat-bridge",
+    "/worksheets/reading-bread-note",
+    "/worksheets/reading-page-leaf",
+    "/worksheets/reading-rain-clock",
+    "/worksheets/reading-red-thread",
+    "/worksheets/reading-sand-trail",
+    "/worksheets/reading-seed-window",
+    "/worksheets/reading-spare-chair",
+    "/worksheets/reading-tap-code",
+    "/worksheets/reading-two-baskets",
+    "/worksheets/relay-order-lottery",
+    "/worksheets/rover-distance-draw",
+    "/worksheets/sequence-blue-window",
+    "/worksheets/sequence-folding-map",
+    "/worksheets/sequence-garden-shifts",
+    "/worksheets/sequence-library-cart",
+    "/worksheets/sequence-lunch-bags",
+    "/worksheets/sequence-name-list",
+    "/worksheets/sequence-puppet-show",
+    "/worksheets/sequence-silent-bell",
+    "/worksheets/sequence-station-meeting",
+    "/worksheets/sequence-torn-comic",
+    "/worksheets/stairs-of-unit-blocks",
+    "/worksheets/studio-light-pairs",
+    "/worksheets/survey-dig",
+    "/worksheets/survey-ferry",
+    "/worksheets/survey-museum",
+    "/worksheets/survey-owls",
+    "/worksheets/survey-plots",
+    "/worksheets/survey-post",
+    "/worksheets/survey-relay",
+    "/worksheets/survey-ridge",
+    "/worksheets/survey-shadow",
+    "/worksheets/survey-water",
+    "/worksheets/synthesis-archive",
+    "/worksheets/synthesis-bus",
+    "/worksheets/synthesis-canteen",
+    "/worksheets/synthesis-captions",
+    "/worksheets/synthesis-crossing",
+    "/worksheets/synthesis-rehearsal",
+    "/worksheets/synthesis-seeds",
+    "/worksheets/synthesis-shore",
+    "/worksheets/synthesis-translation",
+    "/worksheets/synthesis-water",
+    "/worksheets/tile-bag-protocol",
+    "/worksheets/time-clock-repair",
+    "/worksheets/time-ferry-connection",
+    "/worksheets/time-library-desk",
+    "/worksheets/time-mobile-library",
+    "/worksheets/time-museum-buses",
+    "/worksheets/time-oven-batches",
+    "/worksheets/time-relay-clock",
+    "/worksheets/time-studio-overlap",
+    "/worksheets/time-theatre-reset",
+    "/worksheets/time-water-turns",
+    "/worksheets/weather-station-simulation",
+    "/worksheets/weekday-bread",
+    "/worksheets/weekday-bus",
+    "/worksheets/weekday-keys",
+    "/worksheets/weekday-kite",
+    "/worksheets/weekday-pond",
+    "/worksheets/weekday-puppet",
+    "/worksheets/weekday-rhythm",
+    "/worksheets/weekday-seeds",
+    "/worksheets/weekday-shadows",
+    "/worksheets/weekday-soup"
+  ],
+  "search": {
+    "release": "61656e8f300f7b8baa666e3e523ca7b433d03f8a",
+    "render": "dep-dch0he142hec73c2arng",
+    "finished": "2026-12-16T04:00:17.162706Z",
+    "state": "live",
+    "checked": "2026-12-16 04:00:50 UTC",
+    "google": [
+      [
+        "2026-12-15T06:49:55Z",
+        "submitted",
+        "1 sitemap"
+      ]
+    ],
+    "inspections": [
+      [
+        "2026-12-16T00:10:29Z",
+        "150",
+        "124",
+        "3160/11414"
+      ],
+      [
+        "2026-12-16T00:23:59Z",
+        "149",
+        "94",
+        "3215/11414"
+      ],
+      [
+        "2026-12-16T00:38:48Z",
+        "150",
+        "146",
+        "3219/11414"
+      ],
+      [
+        "2026-12-16T00:49:05Z",
+        "150",
+        "144",
+        "3225/11414"
+      ],
+      [
+        "2026-12-16T01:03:48Z",
+        "150",
+        "133",
+        "3242/11414"
+      ],
+      [
+        "2026-12-16T01:13:49Z",
+        "150",
+        "21",
+        "3371/11414"
+      ],
+      [
+        "2026-12-16T02:03:51Z",
+        "150",
+        "98",
+        "3422/11414"
+      ],
+      [
+        "2026-12-16T02:14:02Z",
+        "149",
+        "16",
+        "3555/11414"
+      ],
+      [
+        "2026-12-16T02:20:10Z",
+        "2",
+        "0",
+        "3557/11414"
+      ]
+    ],
+    "GA4": [
+      [
+        "2026-12-15T20:57:12Z",
+        "api-disabled"
+      ],
+      [
+        "2026-12-15T23:35:33Z",
+        "api-disabled"
+      ],
+      [
+        "2026-12-16T01:27:33Z",
+        "api-disabled"
+      ],
+      [
+        "2026-12-16T02:46:53Z",
+        "api-disabled"
+      ],
+      [
+        "2026-12-16T04:00:11Z",
+        "api-disabled"
+      ]
+    ],
+    "indexNow": [
+      [
+        "2026-12-16T00:01:43Z",
+        "40",
+        "11418"
+      ],
+      [
+        "2026-12-16T01:55:04Z",
+        "0",
+        "11418"
+      ],
+      [
+        "2026-12-16T03:12:39Z",
+        "11",
+        "11429"
+      ]
+    ],
+    "operations": [
+      [
+        "2026-12-16T03:55:01Z",
+        "growth-alerts"
+      ],
+      [
+        "2026-12-16T04:00:11Z",
+        "growth-alerts"
+      ],
+      [
+        "2026-12-16T03:55:01Z",
+        "growth-reports"
+      ],
+      [
+        "2026-12-16T04:00:11Z",
+        "growth-reports"
+      ]
+    ]
+  },
+  "googleDailyChecks": {
+    "dayUTC": "2026-12-16",
+    "used": 1200,
+    "existingLimit": 1200,
+    "state": "Inspection budget consumed before publication. Carry forward to the existing job."
+  },
+  "guideCounts": {
+    "publicCatalog": 2258,
+    "reviewedEditions": 2246
+  },
+  "homeDuringDeploy": [
+    {
+      "utc": "2026-12-16T03:53:16Z",
+      "http": 200
+    },
+    {
+      "utc": "2026-12-16T03:53:31Z",
+      "http": 200
+    },
+    {
+      "utc": "2026-12-16T03:53:47Z",
+      "http": 200
+    },
+    {
+      "utc": "2026-12-16T03:54:02Z",
+      "http": 200
+    },
+    {
+      "utc": "2026-12-16T03:54:18Z",
+      "http": 200
+    },
+    {
+      "utc": "2026-12-16T03:54:34Z",
+      "http": 200
+    },
+    {
+      "utc": "2026-12-16T03:54:50Z",
+      "http": 200
+    },
+    {
+      "utc": "2026-12-16T03:55:06Z",
+      "http": 200
+    },
+    {
+      "utc": "2026-12-16T03:55:21Z",
+      "http": 200
+    },
+    {
+      "utc": "2026-12-16T03:55:37Z",
+      "http": 200
+    },
+    {
+      "utc": "2026-12-16T03:55:53Z",
+      "http": 200
+    },
+    {
+      "utc": "2026-12-16T03:56:08Z",
+      "http": 200
+    },
+    {
+      "utc": "2026-12-16T03:56:24Z",
+      "http": 200
+    },
+    {
+      "utc": "2026-12-16T03:56:39Z",
+      "http": 200
+    },
+    {
+      "utc": "2026-12-16T03:56:55Z",
+      "http": 200
+    },
+    {
+      "utc": "2026-12-16T03:57:11Z",
+      "http": 200
+    },
+    {
+      "utc": "2026-12-16T03:57:27Z",
+      "http": 200
+    },
+    {
+      "utc": "2026-12-16T03:57:42Z",
+      "http": 200
+    },
+    {
+      "utc": "2026-12-16T03:57:58Z",
+      "http": 200
+    },
+    {
+      "utc": "2026-12-16T03:58:13Z",
+      "http": 200
+    },
+    {
+      "utc": "2026-12-16T03:58:29Z",
+      "http": 200
+    },
+    {
+      "utc": "2026-12-16T03:58:45Z",
+      "http": 200
+    },
+    {
+      "utc": "2026-12-16T03:59:01Z",
+      "http": 502
+    },
+    {
+      "utc": "2026-12-16T03:59:17Z",
+      "http": 502
+    },
+    {
+      "utc": "2026-12-16T03:59:32Z",
+      "http": 502
+    },
+    {
+      "utc": "2026-12-16T03:59:47Z",
+      "http": 502
+    },
+    {
+      "utc": "2026-12-16T04:00:02Z",
+      "http": 502
+    },
+    {
+      "utc": "2026-12-16T04:00:18Z",
+      "http": 502
+    },
+    {
+      "utc": "2026-12-16T04:00:35Z",
+      "http": 200
+    }
+  ],
+  "worksheetTotals": {
+    "eligiblePairs": 637,
+    "allLevelsAtMinimum": 350,
+    "allFourAtMinimum": 324,
+    "belowAllLevelsMinimum": 287,
+    "unionPassButLevelGap": 26,
+    "reviewOnly": 2287,
+    "missingLevelPlacements": 8824
+  },
+  "sourceCurriculum": "DfE English programme, Years 5 and 6. Justifying opinions with evidence, summarising across paragraphs and writing for a purpose. Original Hebrew reading passages."
+}
