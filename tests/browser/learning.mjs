@@ -1,3 +1,4 @@
+import { verifyBinarySwitches } from "./binary-switches.mjs";
 import { verifyRatioLab } from "./ratio-lab.mjs";
 import { verifyDivisionLab } from "./division-lab.mjs";
 import { verifyDecimalGrids } from "./decimal-grids.mjs";
@@ -201,6 +202,7 @@ try {
   await verifyDecimalGrids(browser, base);
   await verifyDivisionLab(browser, base);
   await verifyRatioLab(browser, base);
+  await verifyBinarySwitches(browser, base);
   await verifyCompareRectangles(browser, base);
   await verifyChangeLab(browser, base);
   await verifyMinuteLab(browser, base);
