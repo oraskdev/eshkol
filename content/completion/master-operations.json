@@ -1,7 +1,7 @@
 {
   "specification": "Master Completion, Growth Intelligence & Autonomous Operations, sections 1–26",
-  "verifiedAt": "2026-12-16T07:35:05.515205+00:00",
-  "verifiedRelease": "e192a9c9b96e887a1732f183fbc5d7b9d8065ed1",
+  "verifiedAt": "2026-12-16T08:55:34.700223+00:00",
+  "verifiedRelease": "ff76937dcd62d5ef3e0e7e7960dbac92e1edee72",
   "worksheetsAutomation": "Automation_e58f29f628588191a7618304ed85e1d5",
   "growthAutomation": "Automation_129a876ce01081918ed3114a92204970",
   "terms": "Coverage pairs without age-matched primary evidence are tracked separately. Public URLs, distinct worked prompts, explanation sections, computer capabilities and provider index membership are different measurements.",
@@ -177,14 +177,14 @@
       "section": "10",
       "requirement": "Worksheet coverage",
       "target": 2548,
-      "verifiedProductionCount": 1322,
-      "remaining": 1226,
-      "qualityVerification": "Grade 6 expression and reading met all four targets. Verified 31 distinct URLs across levels. Of 637 eligible pairs, 324 meet all four targets. 1,226 difficulty cells remain below ten including 300 empty cells.",
+      "verifiedProductionCount": 1326,
+      "remaining": 1222,
+      "qualityVerification": "Grade 1 statistics met all four targets. Verified 16 distinct URLs across levels. Of 637 eligible pairs, 325 meet all four targets. 1,222 difficulty cells remain below ten including 300 empty cells.",
       "dependencies": "age-matched-source-v1 production API",
       "status": "in_progress",
-      "productionEvidence": "content/completion/grade-six-argument-live.json",
-      "nextAction": "Reconcile current release, two branches and live eligible denominator before choosing the next single subject and cohort. Grade 4 history currently has eight at each level. Confirm the gap and source before authoring. Recheck all four levels and unique URLs, print and SEO receipts. Preserve separate curriculum holds.",
-      "lastCheckedAt": "2026-12-16T04:02:21.146741+00:00",
+      "productionEvidence": "content/completion/grade-one-data-live.json",
+      "nextAction": "Reconcile current release, two branches and live eligible denominator before choosing the next single subject and cohort. Recheck Grade 2 statistics, currently at six per level. Confirm the gap and source before authoring. Recheck all four levels and unique URLs, print and SEO receipts. Preserve separate curriculum holds.",
+      "lastCheckedAt": "2026-12-16T08:55:34.700223+00:00",
       "inventoryEvidence": "content/completion/worksheet-eligible-status.json",
       "preschoolAudit": {
         "evidence": "content/completion/grade-five-area-live.json",
@@ -528,25 +528,25 @@
     },
     "lessons": {
       "target": 2000,
-      "verifiedProductionCount": 2048,
+      "verifiedProductionCount": 2049,
       "remaining": 0,
-      "qualityVerification": "Writing recommendations from contrasting texts, linked to eleven worksheets.",
+      "qualityVerification": "Counting, organising and comparing up to three categories, linked to ten worksheets.",
       "dependencies": "Verified educational resources",
       "status": "met",
-      "productionEvidence": "content/completion/decimal-grids-dec16-live.json",
+      "productionEvidence": "content/completion/grade-one-data-live.json",
       "nextAction": "Verify current production and complete remaining educational scope",
-      "lastCheckedAt": "2026-12-16T07:35:05.515205+00:00"
+      "lastCheckedAt": "2026-12-16T08:55:34.700223+00:00"
     },
     "worksheets": {
       "target": 5000,
-      "verifiedProductionCount": 5837,
+      "verifiedProductionCount": 5847,
       "remaining": 0,
-      "qualityVerification": "Eleven new Grade 6 Hebrew argument writing worksheets. All four stages, protected PDFs, first-page previews, QR destinations and exact Grade 6 filters checked.",
+      "qualityVerification": "Ten new Grade 1 Hebrew statistics worksheets. All four stages, protected PDFs, first-page previews, QR destinations and exact Grade 1 filters checked.",
       "dependencies": "Verified educational resources",
       "status": "met",
-      "productionEvidence": "content/completion/grade-six-argument-live.json",
+      "productionEvidence": "content/completion/grade-one-data-live.json",
       "nextAction": "Verify current production and complete remaining educational scope",
-      "lastCheckedAt": "2026-12-16T04:02:21.146741+00:00"
+      "lastCheckedAt": "2026-12-16T08:55:34.700223+00:00"
     },
     "toolsAndGames": {
       "target": 300,
@@ -605,14 +605,14 @@
     },
     "publicPagesExcludingNews": {
       "target": 9600,
-      "verifiedProductionCount": 10752,
+      "verifiedProductionCount": 10763,
       "remaining": 0,
-      "qualityVerification": "Current production acceptance count. The eleven printables and one lesson passed live discovery.",
+      "qualityVerification": "Current production acceptance count. The ten printables and one lesson passed live discovery.",
       "dependencies": "Verified educational resources",
       "status": "met",
-      "productionEvidence": "content/completion/decimal-grids-dec16-live.json",
+      "productionEvidence": "content/completion/grade-one-data-live.json",
       "nextAction": "Verify current production and complete remaining educational scope",
-      "lastCheckedAt": "2026-12-16T07:35:05.515205+00:00"
+      "lastCheckedAt": "2026-12-16T08:55:34.700223+00:00"
     },
     "reviewedIntents": {
       "target": 824,
@@ -670,7 +670,7 @@
       "lastCheckedAt": "2026-12-13T11:43:04.744Z"
     }
   },
-  "deployment": "dep-dch3kiou01pc738tg7u0",
+  "deployment": "dep-dch4qfrl550s73a3o4vg",
   "automationReceipts": [
     {
       "id": "Automation_e58f29f628588191a7618304ed85e1d5",
@@ -2877,7 +2877,7 @@
       "/en/stock-market-for-kids/charts",
       "/ru/stock-market-for-kids/charts"
     ],
-    "nextAction": "Carry forward 455 activeInspectionPaths in decimal-grids-dec16-live.json, four withdrawn routes separately, a QSM source returning 403 and ten December 17 leads for revalidation. Verify GA4 Data API availability, Bing and delivery receipts."
+    "nextAction": "Carry forward 466 activeInspectionPaths in grade-one-data-live.json for the existing quota-limited checks. Keep the four withdrawn Córdoba URLs in sourceHolds out of submissions. Retain the QSM source hold. Check the latest growth report for December 17 leads and verify reporting API access and delivery separately."
   },
   "pairLabVerification": {
     "verifiedAt": "2026-12-14T15:26:19.661567+00:00",
@@ -3254,5 +3254,14 @@
     "pendingInspectionFile": "content/completion/decimal-grids-dec16-live.json#activeInspectionPaths",
     "pendingInspectionCount": 455,
     "sourceHolds": "content/completion/decimal-grids-dec16-live.json#sourceHolds"
+  },
+  "gradeOneDataVerification": {
+    "verifiedAt": "2026-12-16T08:55:34.700223+00:00",
+    "release": "ff76937dcd62d5ef3e0e7e7960dbac92e1edee72",
+    "report": "docs/KitaAlef-GRADE-ONE-DATA-2026-12-16.md",
+    "evidence": "content/completion/grade-one-data-live.json",
+    "snapshot": "content/completion/worksheet-eligible-status.json",
+    "remainingCells": 1222,
+    "pendingInspectionFile": "content/completion/grade-one-data-live.json#activeInspectionPaths"
   }
 }
