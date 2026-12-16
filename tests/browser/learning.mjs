@@ -1,3 +1,4 @@
+import { verifySortingPredictions } from "./sorting-predictions.mjs";
 import { verifyBinarySwitches } from "./binary-switches.mjs";
 import { verifyRatioLab } from "./ratio-lab.mjs";
 import { verifyDivisionLab } from "./division-lab.mjs";
@@ -203,6 +204,7 @@ try {
   await verifyDivisionLab(browser, base);
   await verifyRatioLab(browser, base);
   await verifyBinarySwitches(browser, base);
+  await verifySortingPredictions(browser, base);
   await verifyCompareRectangles(browser, base);
   await verifyChangeLab(browser, base);
   await verifyMinuteLab(browser, base);
