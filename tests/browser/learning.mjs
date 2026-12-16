@@ -1,3 +1,4 @@
+import { verifyDivisionLab } from "./division-lab.mjs";
 import { verifyDecimalGrids } from "./decimal-grids.mjs";
 import { verifyFractionStrips } from "./fraction-strips.mjs";
 import { verifyFractionLines } from "./fraction-lines.mjs";
@@ -197,6 +198,7 @@ try {
   await verifyFractionLines(browser, base);
   await verifyFractionStrips(browser, base);
   await verifyDecimalGrids(browser, base);
+  await verifyDivisionLab(browser, base);
   await verifyCompareRectangles(browser, base);
   await verifyChangeLab(browser, base);
   await verifyMinuteLab(browser, base);
