@@ -79,7 +79,7 @@ export function FractionLines({ compare }: { compare: boolean }) {
       <Scale parts={k} steps={m} lower />
     </svg>
     <p role="status">למעלה העיגול בסוף {n} מתוך {d} קטעים שווים. למטה הריבוע בסוף {m} מתוך {k} קטעים שווים.</p>
-    <TryLine key={index} compare={compare} n={n} d={d} />
+    <TryLine key={`choice-${index}`} compare={compare} n={n} d={d} />
     <details key={index}>
       <summary>{compare ? "בדיקת ההשוואה" : "בדיקת השברים השקולים"}</summary>
       <p>{compare
