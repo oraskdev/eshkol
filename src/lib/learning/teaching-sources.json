@@ -18860,5 +18860,39 @@
     "url": "https://corestandards.org/wp-content/uploads/2023/09/Math_Standards1.pdf#page=20",
     "checkedAt": "2026-12-16",
     "sourceSha256": "2d28ded26c7394f55525550e32bb96786da2e9a3276ccca8873e80ebcdebab11"
+  },
+  {
+    "lesson": "habitat-needs-evidence",
+    "sheets": [
+      "habitat-snail",
+      "habitat-reed",
+      "habitat-seedling",
+      "habitat-tadpole",
+      "habitat-nectar"
+    ],
+    "issuer": "Next Generation Science Standards",
+    "title": "מה צריך יצור חי כדי להתקיים בבית גידול?",
+    "scope": "התאמת בתי גידול לצורכי יצורים חיים על סמך ראיות. תקן אמריקאי לכיתה ג׳ משמש לבדיקת התאמת הגיל. המצבים והנתונים נכתבו להדגמה ואינם תוצאות מחקר.",
+    "printLabel": "NGSS Grade 3, 3-LS4-3, p. 6",
+    "url": "https://www.nextgenscience.org/sites/default/files/3%20combined%20DCI%20standards%206.13.13.pdf#page=6",
+    "checkedAt": "2026-12-16",
+    "sourceSha256": "714e4bbfccc467f8a6baa2dabbb958037e63734047c57eea758d0f2e20273bab"
+  },
+  {
+    "lesson": "habitat-change-solutions",
+    "sheets": [
+      "habitat-meadow",
+      "habitat-crossing",
+      "habitat-shade",
+      "habitat-puddle",
+      "habitat-nest"
+    ],
+    "issuer": "Next Generation Science Standards",
+    "title": "איך בודקים אם פתרון עוזר כשבית הגידול משתנה?",
+    "scope": "בחינת פתרון לבעיה שנגרמה בעקבות שינוי סביבתי יחיד. תקן אמריקאי לכיתה ג׳ משמש לבדיקת התאמת הגיל. המצבים והנתונים נכתבו להדגמה ואינם תוצאות מחקר.",
+    "printLabel": "NGSS Grade 3, 3-LS4-4, p. 6",
+    "url": "https://www.nextgenscience.org/sites/default/files/3%20combined%20DCI%20standards%206.13.13.pdf#page=6",
+    "checkedAt": "2026-12-16",
+    "sourceSha256": "714e4bbfccc467f8a6baa2dabbb958037e63734047c57eea758d0f2e20273bab"
   }
 ]
