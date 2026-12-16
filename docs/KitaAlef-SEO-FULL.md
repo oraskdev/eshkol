@@ -1,5 +1,11 @@
 # KitaAlef · Production, content and SEO acceptance
 
+## מדעי הסביבה לכיתה ג׳ · בתי גידול ושינויים בסביבה · 16 בדצמבר 2026
+
+[התאמת בית הגידול](https://kitaalef.com/learn/habitat-needs-evidence) · [הערכת פתרונות](https://kitaalef.com/learn/habitat-change-solutions) · [כל דפי העבודה](https://kitaalef.com/worksheets?band=%D7%92&subject=%D7%9E%D7%93%D7%A2%D7%99+%D7%94%D7%A1%D7%91%D7%99%D7%91%D7%94) · [דוח הבדיקות](KitaAlef-GRADE-THREE-HABITATS-2026-12-16.md) · [נתוני האימות](../content/completion/grade-three-habitats-dec16-live.json)
+
+נוספו עשרה דפים ושני שיעורים. בכל רמה ובאיחוד יש 12 כתובות שונות לעומת שתיים קודם. רק ארבעת התאים של מדעי הסביבה לכיתה ג׳ השתנו. 1,338 מתוך 2,548 תאים עומדים בסף. 328 מתוך 637 צירופים עומדים בו בכל ארבע הרמות. 503 כתובות ממתינות לבדיקת אינדוקס. ארבע כתובות נוספות ממתינות לבירור המקור.
+
 ## תרשימי תמונות ועמודות בכיתה ג׳ · 16 בדצמבר 2026
 
 [עשרת הדפים והבדיקות](KitaAlef-GRADE-THREE-GRAPHS-2026-12-16.md) · [מקרא לתרשים תמונות](https://kitaalef.com/learn/grade-three-picture-graph-key) · [השוואת עמודות](https://kitaalef.com/learn/grade-three-scaled-bar-comparison) · [קטלוג](https://kitaalef.com/worksheets?band=%D7%92&subject=%D7%A1%D7%98%D7%98%D7%99%D7%A1%D7%98%D7%99%D7%A7%D7%94) · [נתוני האימות](../content/completion/grade-three-graphs-dec16-live.json)
