@@ -1,7 +1,7 @@
 {
   "specification": "Master Completion, Growth Intelligence & Autonomous Operations, sections 1–26",
-  "verifiedAt": "2026-12-16T08:55:34.700223+00:00",
-  "verifiedRelease": "ff76937dcd62d5ef3e0e7e7960dbac92e1edee72",
+  "verifiedAt": "2026-12-16T10:31:26.381911+00:00",
+  "verifiedRelease": "03609820e85343849c449ade325e61f8876a3214",
   "worksheetsAutomation": "Automation_e58f29f628588191a7618304ed85e1d5",
   "growthAutomation": "Automation_129a876ce01081918ed3114a92204970",
   "terms": "Coverage pairs without age-matched primary evidence are tracked separately. Public URLs, distinct worked prompts, explanation sections, computer capabilities and provider index membership are different measurements.",
@@ -12,12 +12,12 @@
       "target": "Both active branches, PR 84 and subsequent approved PRs",
       "verifiedProductionCount": null,
       "remaining": "Future independent authoring may create new pending changes",
-      "qualityVerification": "PR #595 passed the production build and browser journeys. Both active branches and Render matched e192a9c9 before evidence work.",
+      "qualityVerification": "PR #599 passed CI and was merged normally on both active branches. Production served the merge.",
       "dependencies": "GitHub and Render deployment receipts",
       "status": "verified_release",
-      "productionEvidence": "content/completion/decimal-grids-dec16-live.json",
+      "productionEvidence": "content/completion/division-dec16-live.json",
       "nextAction": "Review ancestry, preserve publisher changes and merge tested work.",
-      "lastCheckedAt": "2026-12-16T07:35:05.515205+00:00"
+      "lastCheckedAt": "2026-12-16T10:31:26.381911+00:00"
     },
     {
       "section": "2",
@@ -150,13 +150,13 @@
       "requirement": "Educational library",
       "target": "See numerical targets",
       "verifiedProductionCount": null,
-      "remaining": "46,099 worked exercises remaining.",
-      "qualityVerification": "Both live decimal lessons gained 12 new worked problems. Verified 48 prompts, answers and explanations in protected printouts, 28 watermarks and QR footers, and two public first-page previews. No credit for controls.",
+      "remaining": "46,075 worked exercises remaining.",
+      "qualityVerification": "Two existing division lessons added 24 checked problems with individual hints. Protected originals verified for all 48 prompts and solutions across 28 pages with watermarks and QR footers. Interactive checks excluded from totals.",
       "dependencies": "Curriculum, sources and editorial proof",
       "status": "in_progress",
-      "productionEvidence": "content/completion/decimal-grids-dec16-live.json",
+      "productionEvidence": "content/completion/division-dec16-live.json",
       "nextAction": "Continue adding original practice to existing lessons with a documented learning gap. Check each numerical result independently and verify the signed print output.",
-      "lastCheckedAt": "2026-12-16T07:35:05.515205+00:00",
+      "lastCheckedAt": "2026-12-16T10:31:26.381911+00:00",
       "clockReadingEvidence": "content/completion/clock-reading-live.json",
       "lengthExplorerEvidence": "content/completion/length-explorer-live.json",
       "massVolumeLabEvidence": "content/completion/mass-volume-lab-live.json",
@@ -286,12 +286,12 @@
       "target": "Independent verified discovery, publishing, corrections and retractions",
       "verifiedProductionCount": null,
       "remaining": "Verify sustained news publication, correction and retraction runs, source review holds and provider receipts.",
-      "qualityVerification": "December 16 remained complete with ten live stories in four languages after deployment. All 40 editions matched RSS and both news sitemaps. Ten next-day leads remain under review.",
+      "qualityVerification": "All 40 daily editions verified. Israeli and international candidates recorded for review only.",
       "dependencies": "Official sources and Render scheduler",
       "status": "in_progress",
-      "productionEvidence": "content/completion/decimal-grids-dec16-live.json",
+      "productionEvidence": "content/completion/division-dec16-live.json",
       "nextAction": "Review repeated evidence failures from official sources. Verify a new report against its publisher and RSS feed when a fresh eligible record passes the existing review.",
-      "lastCheckedAt": "2026-12-16T07:35:05.515205+00:00",
+      "lastCheckedAt": "2026-12-16T10:31:26.381911+00:00",
       "newsHoldsEvidence": "content/completion/division-news-live.json",
       "newsHoldsVerification": "Verified a previously missed Library of Congress teaching article against the first-party feed. Five isolated holds grouped by four reasons without free text. Live privileged verification remains pending.",
       "draftChecksEvidence": "content/completion/primes-draft-live.json",
@@ -323,12 +323,12 @@
       "target": "824 research groups, 4739 phrases and ongoing canonical discovery",
       "verifiedProductionCount": null,
       "remaining": "Open until item-level acceptance",
-      "qualityVerification": "Discovery passed for 455 active URLs. Four withdrawn URLs returned 404. No per-lesson inspection receipt yet.",
+      "qualityVerification": "468 active discovery URLs and four withdrawn routes checked separately. Google inspection quota exhausted before release.",
       "dependencies": "Crawl, keyword review, authorized providers",
       "status": "in_progress",
-      "productionEvidence": "content/completion/decimal-grids-dec16-live.json",
+      "productionEvidence": "content/completion/division-dec16-live.json",
       "nextAction": "Review provider opportunity data when accessible and preserve canonical intent.",
-      "lastCheckedAt": "2026-12-16T07:35:05.515205+00:00",
+      "lastCheckedAt": "2026-12-16T10:31:26.381911+00:00",
       "lessonNavigationEvidence": "content/completion/sorting-links-live.json",
       "lessonNavigationCheck": "Matched by age, subject and language. Verified canonical links on ten live pages. Ranking and traffic outcomes remain unconfirmed.",
       "lastLessonCheck": "2026-12-12T14:28:51.605237+00:00",
@@ -343,12 +343,12 @@
       "target": 14,
       "verifiedProductionCount": 14,
       "remaining": "Provider read and index evidence and reliable lastmod timestamps for versioned static resources remain open.",
-      "qualityVerification": "Validated the sitemap index, 14 content maps and languages. Both existing decimal lessons have December 16 revision dates.",
+      "qualityVerification": "Verified all 14 content maps and the language map. Two existing lessons have December 16 revisions.",
       "dependencies": "Root index and both provider properties",
       "status": "in_progress",
-      "productionEvidence": "content/completion/decimal-grids-dec16-live.json",
+      "productionEvidence": "content/completion/division-dec16-live.json",
       "nextAction": "Attach verified modification metadata to changed static lessons and confirm provider read evidence when authorized.",
-      "lastCheckedAt": "2026-12-16T07:35:05.515205+00:00",
+      "lastCheckedAt": "2026-12-16T10:31:26.381911+00:00",
       "indexingHistoryEvidence": "content/completion/decimal-grids-live.json",
       "indexingHistoryVerification": "Stored Google snapshots separate indexed, inspected and unchecked URLs. Verified missing dates, empty history, stale totals, zero and unknown counts on an isolated database. Live privileged verification remains pending.",
       "inspectionSectionsEvidence": "content/completion/place-value-live.json",
@@ -533,9 +533,9 @@
       "qualityVerification": "Counting, organising and comparing up to three categories, linked to ten worksheets.",
       "dependencies": "Verified educational resources",
       "status": "met",
-      "productionEvidence": "content/completion/grade-one-data-live.json",
+      "productionEvidence": "content/completion/division-dec16-live.json",
       "nextAction": "Verify current production and complete remaining educational scope",
-      "lastCheckedAt": "2026-12-16T08:55:34.700223+00:00"
+      "lastCheckedAt": "2026-12-16T10:31:26.381911+00:00"
     },
     "worksheets": {
       "target": 5000,
@@ -599,9 +599,9 @@
       "qualityVerification": "Live production acceptance count. Source health can change between releases.",
       "dependencies": "Verified educational resources",
       "status": "complete",
-      "productionEvidence": "content/completion/decimal-grids-dec16-live.json",
+      "productionEvidence": "content/completion/division-dec16-live.json",
       "nextAction": "Verify current production and complete remaining educational scope",
-      "lastCheckedAt": "2026-12-16T07:35:05.515205+00:00"
+      "lastCheckedAt": "2026-12-16T10:31:26.381911+00:00"
     },
     "publicPagesExcludingNews": {
       "target": 9600,
@@ -610,9 +610,9 @@
       "qualityVerification": "Current production acceptance count. The ten printables and one lesson passed live discovery.",
       "dependencies": "Verified educational resources",
       "status": "met",
-      "productionEvidence": "content/completion/grade-one-data-live.json",
+      "productionEvidence": "content/completion/division-dec16-live.json",
       "nextAction": "Verify current production and complete remaining educational scope",
-      "lastCheckedAt": "2026-12-16T08:55:34.700223+00:00"
+      "lastCheckedAt": "2026-12-16T10:31:26.381911+00:00"
     },
     "reviewedIntents": {
       "target": 824,
@@ -638,14 +638,14 @@
     },
     "workedExercises": {
       "target": 50000,
-      "verifiedProductionCount": 3901,
-      "remaining": 46099,
-      "qualityVerification": "Both live decimal lessons gained 12 new worked problems. Verified 48 prompts, answers and explanations in protected printouts, 28 watermarks and QR footers, and two public first-page previews. No credit for controls.",
+      "verifiedProductionCount": 3925,
+      "remaining": 46075,
+      "qualityVerification": "Two existing division lessons added 24 checked problems with individual hints. Protected originals verified for all 48 prompts and solutions across 28 pages with watermarks and QR footers. Interactive checks excluded from totals.",
       "dependencies": "Verified educational resources",
       "status": "in_progress",
-      "productionEvidence": "content/completion/decimal-grids-dec16-live.json",
+      "productionEvidence": "content/completion/division-dec16-live.json",
       "nextAction": "Verify current production and complete remaining educational scope",
-      "lastCheckedAt": "2026-12-16T07:35:05.515205+00:00"
+      "lastCheckedAt": "2026-12-16T10:31:26.381911+00:00"
     },
     "detailedExplanations": {
       "target": 1000,
@@ -670,7 +670,7 @@
       "lastCheckedAt": "2026-12-13T11:43:04.744Z"
     }
   },
-  "deployment": "dep-dch4qfrl550s73a3o4vg",
+  "deployment": "dep-dch67l8u01pc73914q8g",
   "automationReceipts": [
     {
       "id": "Automation_e58f29f628588191a7618304ed85e1d5",
@@ -2877,7 +2877,7 @@
       "/en/stock-market-for-kids/charts",
       "/ru/stock-market-for-kids/charts"
     ],
-    "nextAction": "Carry forward 466 activeInspectionPaths in grade-one-data-live.json for the existing quota-limited checks. Keep the four withdrawn Córdoba URLs in sourceHolds out of submissions. Retain the QSM source hold. Check the latest growth report for December 17 leads and verify reporting API access and delivery separately."
+    "nextAction": "Carry 468 activeInspectionPaths in division-dec16-live.json forward to the existing quota-limited checks. Keep four removed Córdoba editions separate. Hold QSM. Recheck domestic and international leads on 17 December before approval. Verify GA4 API access."
   },
   "pairLabVerification": {
     "verifiedAt": "2026-12-14T15:26:19.661567+00:00",
@@ -3263,5 +3263,21 @@
     "snapshot": "content/completion/worksheet-eligible-status.json",
     "remainingCells": 1222,
     "pendingInspectionFile": "content/completion/grade-one-data-live.json#activeInspectionPaths"
+  },
+  "divisionPracticeVerification": {
+    "verifiedAt": "2026-12-16T10:31:26.381911+00:00",
+    "release": "03609820e85343849c449ade325e61f8876a3214",
+    "report": "docs/KitaAlef-DIVISION-2026-12-16.md",
+    "evidence": "content/completion/division-dec16-live.json",
+    "creditedExercises": 24,
+    "creditedNewPages": 0,
+    "remainingExercises": 46075,
+    "dailyEditions": {
+      "he": 10,
+      "en": 10,
+      "ar": 10,
+      "ru": 10
+    },
+    "pendingInspectionFile": "content/completion/division-dec16-live.json#activeInspectionPaths"
   }
 }
