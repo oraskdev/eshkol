@@ -1,0 +1,28 @@
+.adjust {
+  margin-block: .8rem;
+  color: #153655;
+  background: #eff5fa;
+  padding: .75rem;
+  border-radius: .85rem;
+}
+.adjust label { border: none; min-height: 0; margin: 0; font-weight: 700; }
+.adjust > div { display: flex; align-items: center; gap: .75rem; margin-top: .5rem; }
+.adjust input { min-width: 0; flex: 1; width: 100%; accent-color: #086761; height: 44px; cursor: pointer; }
+.adjust button {
+  flex: 0 0 46px;
+  height: 46px;
+  border: 0;
+  font: bold 1.4rem system-ui;
+  background: #075c61;
+  color: white;
+  border-radius: 50%;
+  cursor: pointer;
+}
+.adjust button:disabled { background: #cbd9e1; color: #435466; cursor: default; }
+.adjust :is(button,input):focus-visible { outline: 3px solid #1348b3; outline-offset: 3px; }
+.demo { padding: 1rem; background: #e4f4f1; border-radius: .85rem; color: #123e4b; }
+.demo strong { display: block; margin-top: .35rem; }
+.bags { display: grid; grid-template-columns: repeat(auto-fit,minmax(min(100%,6.7rem),1fr)); gap: .4rem; margin-bottom: .7rem; }
+.bags > div { background: white; border: 1px solid #78a6a8; padding: .45rem .1rem; border-radius: .4rem .4rem 1rem 1rem; display: flex; justify-content: space-evenly; font-weight: bold; }
+.bags span { white-space: nowrap; }
+.bags span:last-child { color: #a13c1d; }
