@@ -1,7 +1,7 @@
 {
   "specification": "Master Completion, Growth Intelligence & Autonomous Operations, sections 1–26",
-  "verifiedAt": "2026-12-16T15:30:12.103018+00:00",
-  "verifiedRelease": "2dfc272560d8f5c9cb10f5b85e356c00db0d7d8f",
+  "verifiedAt": "2026-12-16T16:53:33.569366+00:00",
+  "verifiedRelease": "a3787486b4a487f75f881b9ced4d760be44a54ae",
   "worksheetsAutomation": "Automation_e58f29f628588191a7618304ed85e1d5",
   "growthAutomation": "Automation_129a876ce01081918ed3114a92204970",
   "terms": "Coverage pairs without age-matched primary evidence are tracked separately. Public URLs, distinct worked prompts, explanation sections, computer capabilities and provider index membership are different measurements.",
@@ -177,14 +177,14 @@
       "section": "10",
       "requirement": "Worksheet coverage",
       "target": 2548,
-      "verifiedProductionCount": 1330,
-      "remaining": 1218,
-      "qualityVerification": "Grade 2 statistics met all four targets. Verified 16 distinct URLs across levels. Of 637 eligible pairs, 326 meet all four targets. 1,218 difficulty cells remain below ten including 300 empty cells.",
+      "verifiedProductionCount": 1334,
+      "remaining": 1214,
+      "qualityVerification": "Grade 3 statistics met all four targets. Verified 16 distinct URLs across levels. Of 637 eligible pairs, 327 meet all four targets. 1,214 difficulty cells remain below ten including 300 empty cells.",
       "dependencies": "age-matched-source-v1 production API",
       "status": "in_progress",
-      "productionEvidence": "content/completion/grade-two-graphs-live.json",
+      "productionEvidence": "content/completion/grade-three-graphs-dec16-live.json",
       "nextAction": "Reconcile current release, two branches and live eligible denominator before choosing the next single subject and cohort. Confirm the gap and source before authoring. Recheck all four levels and unique URLs, print and SEO receipts. Preserve separate curriculum holds.",
-      "lastCheckedAt": "2026-12-16T13:55:35.118701+00:00",
+      "lastCheckedAt": "2026-12-16T16:53:33.569366+00:00",
       "inventoryEvidence": "content/completion/worksheet-eligible-status.json",
       "preschoolAudit": {
         "evidence": "content/completion/grade-five-area-live.json",
@@ -530,23 +530,23 @@
       "target": 2000,
       "verifiedProductionCount": 2050,
       "remaining": 0,
-      "qualityVerification": "Single-unit bar graphs and picture graphs, linked to ten worksheets.",
+      "qualityVerification": "Two existing lessons on scaled charts now link to five worksheets each. The lesson count is unchanged.",
       "dependencies": "Verified educational resources",
       "status": "met",
-      "productionEvidence": "content/completion/ratio-explorer-dec16-live.json",
+      "productionEvidence": "content/completion/grade-three-graphs-dec16-live.json",
       "nextAction": "Verify current production and complete remaining educational scope",
-      "lastCheckedAt": "2026-12-16T15:30:12.103018+00:00"
+      "lastCheckedAt": "2026-12-16T16:53:33.569366+00:00"
     },
     "worksheets": {
       "target": 5000,
-      "verifiedProductionCount": 5857,
+      "verifiedProductionCount": 5867,
       "remaining": 0,
-      "qualityVerification": "Ten new Grade 2 Hebrew statistics worksheets. All four stages, protected PDFs, first-page previews, QR destinations and exact Grade 2 filters checked.",
+      "qualityVerification": "Ten new Grade 3 Hebrew statistics worksheets. All four stages, protected PDFs, first-page previews, QR destinations and exact Grade 3 filters checked.",
       "dependencies": "Verified educational resources",
       "status": "met",
-      "productionEvidence": "content/completion/grade-two-graphs-live.json",
+      "productionEvidence": "content/completion/grade-three-graphs-dec16-live.json",
       "nextAction": "Verify current production and complete remaining educational scope",
-      "lastCheckedAt": "2026-12-16T13:55:35.118701+00:00"
+      "lastCheckedAt": "2026-12-16T16:53:33.569366+00:00"
     },
     "toolsAndGames": {
       "target": 300,
@@ -605,14 +605,14 @@
     },
     "publicPagesExcludingNews": {
       "target": 9600,
-      "verifiedProductionCount": 10774,
+      "verifiedProductionCount": 10784,
       "remaining": 0,
-      "qualityVerification": "Current production acceptance count. The ten printables and one lesson passed live discovery.",
+      "qualityVerification": "Current production acceptance count. The ten printables and two existing lessons passed live discovery.",
       "dependencies": "Verified educational resources",
       "status": "met",
-      "productionEvidence": "content/completion/ratio-explorer-dec16-live.json",
+      "productionEvidence": "content/completion/grade-three-graphs-dec16-live.json",
       "nextAction": "Verify current production and complete remaining educational scope",
-      "lastCheckedAt": "2026-12-16T15:30:12.103018+00:00"
+      "lastCheckedAt": "2026-12-16T16:53:33.569366+00:00"
     },
     "reviewedIntents": {
       "target": 824,
@@ -670,7 +670,7 @@
       "lastCheckedAt": "2026-12-13T11:43:04.744Z"
     }
   },
-  "deployment": "dep-dchajth7lnhs73dblnk0",
+  "deployment": "dep-dchbqj49v7es73f1ng20",
   "automationReceipts": [
     {
       "id": "Automation_e58f29f628588191a7618304ed85e1d5",
@@ -2877,7 +2877,7 @@
       "/en/stock-market-for-kids/charts",
       "/ru/stock-market-for-kids/charts"
     ],
-    "nextAction": "Carry 481 activeInspectionPaths in ratio-explorer-dec16-live.json forward to the existing quota-limited checks. Keep four removed Córdoba editions separate. Hold QSM. Recheck domestic and international leads on 17 December before approval. Verify GA4 API access. Review the persistent disk dependency and sampled 502s before planning any hosting changes."
+    "nextAction": "Carry forward 491 activeInspectionPaths in grade-three-graphs-dec16-live.json for the existing quota-limited checks. Keep the four withdrawn Córdoba URLs in sourceHolds out of submissions. Retain the QSM source hold. Check the latest growth report for December 17 leads and verify reporting API access and delivery separately."
   },
   "pairLabVerification": {
     "verifiedAt": "2026-12-14T15:26:19.661567+00:00",
@@ -3304,5 +3304,14 @@
       "ru": 10
     },
     "pendingInspectionFile": "content/completion/ratio-explorer-dec16-live.json#activeInspectionPaths"
+  },
+  "gradeThreeGraphsVerification": {
+    "verifiedAt": "2026-12-16T16:53:33.569366+00:00",
+    "release": "a3787486b4a487f75f881b9ced4d760be44a54ae",
+    "report": "docs/KitaAlef-GRADE-THREE-GRAPHS-2026-12-16.md",
+    "evidence": "content/completion/grade-three-graphs-dec16-live.json",
+    "snapshot": "content/completion/worksheet-eligible-status.json",
+    "remainingCells": 1214,
+    "pendingInspectionFile": "content/completion/grade-three-graphs-dec16-live.json#activeInspectionPaths"
   }
 }

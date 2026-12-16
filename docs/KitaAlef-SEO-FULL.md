@@ -1,5 +1,11 @@
 # KitaAlef · Production, content and SEO acceptance
 
+## תרשימי תמונות ועמודות בכיתה ג׳ · 16 בדצמבר 2026
+
+[עשרת הדפים והבדיקות](KitaAlef-GRADE-THREE-GRAPHS-2026-12-16.md) · [מקרא לתרשים תמונות](https://kitaalef.com/learn/grade-three-picture-graph-key) · [השוואת עמודות](https://kitaalef.com/learn/grade-three-scaled-bar-comparison) · [קטלוג](https://kitaalef.com/worksheets?band=%D7%92&subject=%D7%A1%D7%98%D7%98%D7%99%D7%A1%D7%98%D7%99%D7%A7%D7%94) · [נתוני האימות](../content/completion/grade-three-graphs-dec16-live.json)
+
+בכל רמה ובאיחוד נמצאו 16 כתובות שונות לעומת 6 לפני הפרסום. רק ארבעת התאים של כיתה ג׳ בסטטיסטיקה השתנו. 1,334 מתוך 2,548 תאים עומדים בסף. 327 מתוך 637 צירופים עומדים בו בכל ארבע הרמות. נותרו 491 כתובות פעילות לבדיקת אינדוקס וארבע כתובות בהמתנה לבדיקת מקור.
+
 [יחס והתאמת תמונה • 16 בדצמבר](KitaAlef-RATIO-EXPLORER-2026-12-16.md) · [ראיות פרסום](../content/completion/ratio-explorer-dec16-live.json). נוספו 24 תרגילים בשני שיעורים קיימים. 481 כתובות לבדיקה חוזרת וארבע כתובות שהוסרו במעקב נפרד.
 
 ## תרשימי תמונות ועמודות בכיתה ב׳ · 16 בדצמבר 2026
