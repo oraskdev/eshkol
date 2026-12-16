@@ -16,7 +16,27 @@ function unitChart(groups: string[]): ResourceTable {
   };
 }
 
+function scaledChart(groups: string[], step: number, picture: boolean): ResourceTable {
+  return {
+    caption: picture
+      ? `התחילו ליד שם הקבוצה וציירו עיגול אחד בכל תא עד לכמות הנדרשת. כל עיגול מייצג ${step} יחידות.`
+      : `התחילו באפס ליד שם הקבוצה וצבעו שמאלה ברצף. כל משבצת מייצגת ${step} יחידות.`,
+    headers: ["קבוצה", ...Array.from({ length: 6 }, (_, i) => String((i + 1) * (picture ? 1 : step)))],
+    rows: groups.map(label => [label, "", "", "", "", "", ""]),
+  };
+}
+
 const tables: Record<string, ResourceTable> = {
+  "plot-bicycles": scaledChart(["שער", "גינה", "אולם"], 2, true),
+  "plot-notebooks": scaledChart(["חלקות", "שורות", "משבצות"], 3, true),
+  "plot-cookies": scaledChart(["קוקוס", "וניל", "תמרים"], 4, true),
+  "plot-orchard": scaledChart(["תפוח", "אגס", "שזיף"], 5, true),
+  "plot-tickets": scaledChart(["בוקר", "צהריים", "ערב"], 10, true),
+  "plot-studio": scaledChart(["ריאיון", "שיר", "חידה"], 2, false),
+  "plot-warehouse": scaledChart(["צפון", "מרכז", "דרום"], 3, false),
+  "plot-trail": scaledChart(["חורשה", "גשר", "שדה"], 4, false),
+  "plot-watering": scaledChart(["תירס", "נענע", "חסה"], 5, false),
+  "plot-festival": scaledChart(["ברוש", "אלון", "דקל"], 10, false),
   "chart-bakery": unitChart(["שיפון", "חיטה", "כוסמין"]),
   "chart-kites": unitChart(["ירח", "דג", "כוכב"]),
   "chart-rain": unitChart(["שמש", "גשם", "מעונן"]),
