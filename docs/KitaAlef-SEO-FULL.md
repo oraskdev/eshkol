@@ -1,5 +1,7 @@
 # KitaAlef · Production, content and SEO acceptance
 
+[חילוק עם שארית • 16 בדצמבר](KitaAlef-DIVISION-2026-12-16.md) · [ראיות פרסום](../content/completion/division-dec16-live.json). נוספו 24 תרגילים בשני שיעורים קיימים. 468 כתובות לבדיקה חוזרת וארבע כתובות שהוסרו במעקב נפרד.
+
 ## סטטיסטיקה בכיתה א׳ • 16 בדצמבר 2026
 
 [עשרה דפי עבודה](KitaAlef-GRADE-ONE-DATA-2026-12-16.md) · [שיעור ומיון קבוצות](https://kitaalef.com/learn/data-groups-grade-one) · [אימות חי](../content/completion/grade-one-data-live.json)
