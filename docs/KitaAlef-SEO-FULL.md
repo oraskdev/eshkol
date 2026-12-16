@@ -1,5 +1,7 @@
 # KitaAlef · Production, content and SEO acceptance
 
+[Sorting and swap predictions, December 16](KitaAlef-SORTING-CHALLENGES-2026-12-16.md) · [Verification](../content/completion/sorting-challenges-dec16-live.json). Two existing lessons added 32 independently checked problems, bringing the total to 4,005. All 40 news editions verified. Keep 507 live URLs pending provider evidence.
+
 [Binary place values and carry, December 16](KitaAlef-BINARY-SWITCHES-2026-12-16.md) · [Verification](../content/completion/binary-switches-dec16-live.json). Two existing lessons added 24 independently checked problems, bringing the total to 3,973. All 40 news editions verified. Keep 505 live URLs pending provider evidence.
 
 ## מדעי הסביבה לכיתה ג׳ · בתי גידול ושינויים בסביבה · 16 בדצמבר 2026
