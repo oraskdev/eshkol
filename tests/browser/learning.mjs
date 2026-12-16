@@ -1,3 +1,4 @@
+import { verifyFractionStrips } from "./fraction-strips.mjs";
 import { verifyFractionLines } from "./fraction-lines.mjs";
 import { verifyFractionGroups } from "./fraction-groups.mjs";
 import { verifyGraphBuilder } from "./graph-builder.mjs";
@@ -193,6 +194,7 @@ try {
   await verifyGraphBuilder(browser, base);
   await verifyFractionGroups(browser, base);
   await verifyFractionLines(browser, base);
+  await verifyFractionStrips(browser, base);
   await verifyCompareRectangles(browser, base);
   await verifyChangeLab(browser, base);
   await verifyMinuteLab(browser, base);
