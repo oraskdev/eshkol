@@ -1,6 +1,24 @@
 type ResourceTable = { mapGrid?: 8 | 9; caption: string; headers: string[]; rows: string[][] };
 
+function tallySpace(label: string, groups: string[]): ResourceTable {
+  return {
+    caption: "סמנו בטבלה וכתבו כמה יש בכל קבוצה",
+    headers: [label, "סימני ספירה", "כמה יחד"],
+    rows: groups.map(group => [group, "", ""]),
+  };
+}
+
 const tables: Record<string, ResourceTable> = {
+  "sort-shoes": tallySpace("סוג הנעליים", ["סנדלים", "מגפיים", "נעליים"]),
+  "sort-seeds": tallySpace("צמח", ["שעועית", "אפונה", "תירס"]),
+  "sort-library": tallySpace("סוג הספר", ["שיר", "סיפור"]),
+  "sort-picnic": tallySpace("צבע המפה", ["כחולה", "ירוקה", "צהובה"]),
+  "sort-drum": tallySpace("צליל", ["מחיאה", "רקיעה", "נקישה"]),
+  "sort-bus": tallySpace("תחנת ירידה", ["גן", "נחל", "מוזיאון"]),
+  "sort-ribbons": tallySpace("אורך הסרט", ["קצר", "ארוך"]),
+  "sort-birds": tallySpace("סוג הציפור", ["יונה", "דרור", "עורב"]),
+  "sort-vote": tallySpace("משחק", ["מחבואים", "תופסת", "דג מלוח"]),
+  "sort-buttons": tallySpace("מיון לפי גודל", ["גדולים", "קטנים"]),
   "library-returns-pictogram": {
     "caption": "החזרות בבוקר",
     "headers": [

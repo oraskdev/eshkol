@@ -18804,5 +18804,27 @@
     "url": "https://www.gov.uk/government/publications/national-curriculum-in-england-english-programmes-of-study/national-curriculum-in-england-english-programmes-of-study",
     "checkedAt": "2026-12-16",
     "sourceSha256": "d9f7ae0a9ee9205f24960a61f6018b0e2f86a16e6fa614e91cd3ad392240ffd2"
+  },
+  {
+    "lesson": "data-groups-grade-one",
+    "sheets": [
+      "sort-shoes",
+      "sort-seeds",
+      "sort-library",
+      "sort-picnic",
+      "sort-drum",
+      "sort-bus",
+      "sort-ribbons",
+      "sort-birds",
+      "sort-vote",
+      "sort-buttons"
+    ],
+    "issuer": "Common Core State Standards Initiative",
+    "title": "ארגון נתונים והשוואה בין קבוצות בכיתה א׳",
+    "scope": "תקן 1.MD.4 במתמטיקה עוסק בייצוג ובהשוואה של עד שלוש קבוצות, בסכום ובפערים. התרגילים בעברית מקוריים. זהו מקור להתאמת גיל ואינו מסמך רשמי של משרד החינוך בישראל.",
+    "printLabel": "CCSS · Grade 1 · 1.MD.4",
+    "url": "https://corestandards.org/wp-content/uploads/2023/09/Math_Standards1.pdf#page=16",
+    "checkedAt": "2026-12-16",
+    "sourceSha256": "2d28ded26c7394f55525550e32bb96786da2e9a3276ccca8873e80ebcdebab11"
   }
 ]
