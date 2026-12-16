@@ -1,5 +1,7 @@
 # KitaAlef Growth Intelligence — implementation and acceptance
 
+[Binary place values and carry, December 16](KitaAlef-BINARY-SWITCHES-2026-12-16.md) · [Verification](../content/completion/binary-switches-dec16-live.json). Two existing lessons added 24 independently checked problems, bringing the total to 3,973. All 40 news editions verified. Keep 505 live URLs pending provider evidence.
+
 [Interactive ratio and image sizing, December 16](KitaAlef-RATIO-EXPLORER-2026-12-16.md) · [Live evidence](../content/completion/ratio-explorer-dec16-live.json). Two existing lessons added 24 checked problems, bringing the accepted total to 3,949. All 40 news editions verified. Carry 481 URLs forward.
 
 [Division and remainders, December 16](KitaAlef-DIVISION-2026-12-16.md) · [Live evidence](../content/completion/division-dec16-live.json). Two existing lessons added 24 checked problems, bringing the accepted total to 3,925. All 40 news editions verified. Carry 468 URLs forward.

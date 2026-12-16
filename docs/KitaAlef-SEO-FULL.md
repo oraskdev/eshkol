@@ -1,5 +1,7 @@
 # KitaAlef · Production, content and SEO acceptance
 
+[Binary place values and carry, December 16](KitaAlef-BINARY-SWITCHES-2026-12-16.md) · [Verification](../content/completion/binary-switches-dec16-live.json). Two existing lessons added 24 independently checked problems, bringing the total to 3,973. All 40 news editions verified. Keep 505 live URLs pending provider evidence.
+
 ## מדעי הסביבה לכיתה ג׳ · בתי גידול ושינויים בסביבה · 16 בדצמבר 2026
 
 [התאמת בית הגידול](https://kitaalef.com/learn/habitat-needs-evidence) · [הערכת פתרונות](https://kitaalef.com/learn/habitat-change-solutions) · [כל דפי העבודה](https://kitaalef.com/worksheets?band=%D7%92&subject=%D7%9E%D7%93%D7%A2%D7%99+%D7%94%D7%A1%D7%91%D7%99%D7%91%D7%94) · [דוח הבדיקות](KitaAlef-GRADE-THREE-HABITATS-2026-12-16.md) · [נתוני האימות](../content/completion/grade-three-habitats-dec16-live.json)
