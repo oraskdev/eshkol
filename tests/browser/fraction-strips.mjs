@@ -35,11 +35,14 @@ export async function verifyFractionStrips(browser, base, capture) {
         const solution = lab.locator("details");
         assert.equal(await solution.getAttribute("open"), null);
         await solution.locator("summary").click();
+        assert.doesNotMatch(await lab.innerText(), /(?:^|\s)1 חלקים/);
+        if (k === 1 && idx === 0) assert.match(await status.innerText(), /חלק אחד/);
         if (k === 0 && idx === 3) {
           assert.equal(await solution.locator("svg").count(), 2);
           assert.equal(await solution.locator('rect:not([fill="#fff"])').count(), 17);
           assert.match(await solution.innerText(), /5\/12/);
         }
+        assert.ok(await page.evaluate(() => document.documentElement.scrollWidth <= innerWidth + 1));
         await capture?.(page,lab,slug,width,"answer");
       }
     }
