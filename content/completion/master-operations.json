@@ -1,7 +1,7 @@
 {
   "specification": "Master Completion, Growth Intelligence & Autonomous Operations, sections 1–26",
-  "verifiedAt": "2026-12-16T21:26:19.922692+00:00",
-  "verifiedRelease": "d59ea45b1960a2978fa9b5bf7860643fde40cdb7",
+  "verifiedAt": "2026-12-16T23:00:38.416002+00:00",
+  "verifiedRelease": "6bc7c41a9e278d86f84d51485841c2cbe42689de",
   "worksheetsAutomation": "Automation_e58f29f628588191a7618304ed85e1d5",
   "growthAutomation": "Automation_129a876ce01081918ed3114a92204970",
   "terms": "Coverage pairs without age-matched primary evidence are tracked separately. Public URLs, distinct worked prompts, explanation sections, computer capabilities and provider index membership are different measurements.",
@@ -177,14 +177,14 @@
       "section": "10",
       "requirement": "Worksheet coverage",
       "target": 2548,
-      "verifiedProductionCount": 1338,
-      "remaining": 1210,
-      "qualityVerification": "Grade 3 environmental science met all four targets. Verified 12 distinct URLs across levels. Of 637 eligible pairs, 328 meet all four targets. 1,210 difficulty cells remain below ten including 300 empty cells.",
+      "verifiedProductionCount": 1342,
+      "remaining": 1206,
+      "qualityVerification": "Grade 3 Earth science met all four targets. Verified 14 distinct URLs across levels. Of 637 eligible pairs, 329 meet all four targets. 1,206 difficulty cells remain below ten including 300 empty cells.",
       "dependencies": "age-matched-source-v1 production API",
       "status": "in_progress",
-      "productionEvidence": "content/completion/grade-three-habitats-dec16-live.json",
+      "productionEvidence": "content/completion/grade-three-weather-dec17-live.json",
       "nextAction": "Reconcile current release, two branches and live eligible denominator before choosing the next single subject and cohort. Confirm the gap and source before authoring. Recheck all four levels and unique URLs, print and SEO receipts. Preserve separate curriculum holds.",
-      "lastCheckedAt": "2026-12-16T17:57:24.162016+00:00",
+      "lastCheckedAt": "2026-12-16T23:00:38.416002+00:00",
       "inventoryEvidence": "content/completion/worksheet-eligible-status.json",
       "preschoolAudit": {
         "evidence": "content/completion/grade-five-area-live.json",
@@ -528,25 +528,25 @@
     },
     "lessons": {
       "target": 2000,
-      "verifiedProductionCount": 2052,
+      "verifiedProductionCount": 2054,
       "remaining": 0,
-      "qualityVerification": "Two new Grade 3 lessons on evidence of habitat suitability and evaluating solutions link to five different investigations each.",
+      "qualityVerification": "Two new Grade 3 lessons on seasonal weather and comparing regional climate records link to five different investigations each.",
       "dependencies": "Verified educational resources",
       "status": "met",
-      "productionEvidence": "content/completion/sorting-challenges-dec16-live.json",
+      "productionEvidence": "content/completion/grade-three-weather-dec17-live.json",
       "nextAction": "Verify current production and complete remaining educational scope",
-      "lastCheckedAt": "2026-12-16T21:26:19.922692+00:00"
+      "lastCheckedAt": "2026-12-16T23:00:38.416002+00:00"
     },
     "worksheets": {
       "target": 5000,
-      "verifiedProductionCount": 5877,
+      "verifiedProductionCount": 5887,
       "remaining": 0,
-      "qualityVerification": "Ten new Grade 3 Hebrew environmental science worksheets. All four stages, protected PDFs, first-page previews, QR destinations and exact Grade 3 filters checked.",
+      "qualityVerification": "Ten new Grade 3 Hebrew Earth science worksheets. All four stages, protected PDFs, first-page previews, QR destinations and exact Grade 3 filters checked.",
       "dependencies": "Verified educational resources",
       "status": "met",
-      "productionEvidence": "content/completion/grade-three-habitats-dec16-live.json",
+      "productionEvidence": "content/completion/grade-three-weather-dec17-live.json",
       "nextAction": "Verify current production and complete remaining educational scope",
-      "lastCheckedAt": "2026-12-16T17:57:24.162016+00:00"
+      "lastCheckedAt": "2026-12-16T23:00:38.416002+00:00"
     },
     "toolsAndGames": {
       "target": 300,
@@ -605,14 +605,14 @@
     },
     "publicPagesExcludingNews": {
       "target": 9600,
-      "verifiedProductionCount": 10796,
+      "verifiedProductionCount": 10808,
       "remaining": 0,
       "qualityVerification": "Current production acceptance count. The ten printables and two new lessons passed live discovery.",
       "dependencies": "Verified educational resources",
       "status": "met",
-      "productionEvidence": "content/completion/sorting-challenges-dec16-live.json",
+      "productionEvidence": "content/completion/grade-three-weather-dec17-live.json",
       "nextAction": "Verify current production and complete remaining educational scope",
-      "lastCheckedAt": "2026-12-16T21:26:19.922692+00:00"
+      "lastCheckedAt": "2026-12-16T23:00:38.416002+00:00"
     },
     "reviewedIntents": {
       "target": 824,
@@ -670,7 +670,7 @@
       "lastCheckedAt": "2026-12-13T11:43:04.744Z"
     }
   },
-  "deployment": "dep-dchfqqjncjis739n6rbg",
+  "deployment": "dep-dchh69u7bikc73dsgr0g",
   "automationReceipts": [
     {
       "id": "Automation_e58f29f628588191a7618304ed85e1d5",
@@ -2877,7 +2877,7 @@
       "/en/stock-market-for-kids/charts",
       "/ru/stock-market-for-kids/charts"
     ],
-    "nextAction": "Carry 507 activeInspectionPaths in sorting-challenges-dec16-live.json into the existing inspection workflow. Exclude the four Córdoba holds. Verify GA4 access, Bing receipts, private dashboard and delivery. Recheck the December 17 leads and keep QSM held."
+    "nextAction": "Carry forward 519 activeInspectionPaths in grade-three-weather-dec17-live.json for the existing quota-limited checks. Keep the four withdrawn Córdoba URLs in sourceHolds out of submissions. Retain the QSM source hold. Check the latest growth report for December 17 leads and verify reporting API access and delivery separately."
   },
   "pairLabVerification": {
     "verifiedAt": "2026-12-14T15:26:19.661567+00:00",
@@ -3352,5 +3352,14 @@
       "ar": 10,
       "ru": 10
     }
+  },
+  "gradeThreeWeatherVerification": {
+    "verifiedAt": "2026-12-16T23:00:38.416002+00:00",
+    "release": "6bc7c41a9e278d86f84d51485841c2cbe42689de",
+    "report": "docs/KitaAlef-GRADE-THREE-WEATHER-2026-12-17.md",
+    "evidence": "content/completion/grade-three-weather-dec17-live.json",
+    "snapshot": "content/completion/worksheet-eligible-status.json",
+    "remainingCells": 1206,
+    "pendingInspectionFile": "content/completion/grade-three-weather-dec17-live.json#activeInspectionPaths"
   }
 }
