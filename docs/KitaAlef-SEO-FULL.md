@@ -1,5 +1,11 @@
 # KitaAlef · Production, content and SEO acceptance
 
+## מדעי כדור הארץ לכיתה ג׳ · מזג אוויר ואקלים · 17 בדצמבר 2026
+
+[תרשים מזג אוויר](https://kitaalef.com/learn/weather-season-chart) · [השוואת אקלים](https://kitaalef.com/learn/weather-climate-regions) · [כל דפי העבודה](https://kitaalef.com/worksheets?band=%D7%92&subject=%D7%9E%D7%93%D7%A2%D7%99+%D7%9B%D7%93%D7%95%D7%A8+%D7%94%D7%90%D7%A8%D7%A5) · [דוח הבדיקות](KitaAlef-GRADE-THREE-WEATHER-2026-12-17.md) · [נתוני האימות](../content/completion/grade-three-weather-dec17-live.json)
+
+נוספו עשרה דפים ושני שיעורים. בכל רמה ובאיחוד יש כעת 14 כתובות שונות לעומת ארבע קודם. כל דף מופיע גם במדעים לכיתה ג׳ לפי שיוך התחומים הקיים. במדעים הסף כבר הושג קודם לכן. 1,342 מתוך 2,548 תאים עומדים בסף. 329 מתוך 637 צירופים עומדים בו בכל ארבע הרמות. 519 כתובות ממתינות לאימות אינדוקס. ארבע כתובות נוספות ממתינות לבירור המקור.
+
 [Sorting and swap predictions, December 16](KitaAlef-SORTING-CHALLENGES-2026-12-16.md) · [Verification](../content/completion/sorting-challenges-dec16-live.json). Two existing lessons added 32 independently checked problems, bringing the total to 4,005. All 40 news editions verified. Keep 507 live URLs pending provider evidence.
 
 [Binary place values and carry, December 16](KitaAlef-BINARY-SWITCHES-2026-12-16.md) · [Verification](../content/completion/binary-switches-dec16-live.json). Two existing lessons added 24 independently checked problems, bringing the total to 3,973. All 40 news editions verified. Keep 505 live URLs pending provider evidence.
