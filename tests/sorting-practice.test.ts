@@ -66,16 +66,34 @@ it("checks every exercise and both graded questions independently",()=>{
   const records=pass.filter((x,i)=>x===Math.max(...pass.slice(0,i+1)));
   const first=[3,6,2,5,1];
   const minimum=[6,3,8,1,4];
+  const sample = [2,5,1,4,3];
+  const clean = [1,3,2,5,4];
+  const newCard = [1,2,3,4,5,3];
+  const candidates = [7,2,5,1,4];
+  const six = [3,2,1,4,6,5];
   expect(answers(bubble)).toEqual([
     8-1, pass.length-records.length, first[3], [2,3,4,5,1].indexOf(1), 9-1,
     inversions(range(6).reverse()), 5+4, pairs(8-2), inversions([4,1,3,2]),
     inversions([4,4,1,2]), range(30).find(n=>pairs(n)-pairs(n-3)===27),pairs(12)-pairs(9),
+    [5,1,2,3,4].indexOf(4), pairs(6)-pairs(4), [3,4,5,1,2].indexOf(1)+1-2,
+    inversions([18,18]), inversions([4,1,3,2,5])-3,
+    Math.max(...sample.slice(0,3))+sample[3], 2*inversions(range(7).reverse()),
+    clean.length-1-inversions(clean), inversions([2,3,1])-inversions([2,1,3]),
+    pairs(8-3), [9,4,6,2].slice(1)[1], permutations(range(4)).filter(xs=>inversions(xs)===1).length,
+    pairs(3)+3*inversions([3,1,2]),inversions(range(6).reverse())-5,
+    inversions(newCard),range(20).find(n=>n-1===11),
   ].map(String));
   expect(answers(selection)).toEqual([
     9-1,minimum[0],exchanges([2,5,1,4,3]),4-exchanges([1,4,3,2,5]),pairs(8),
     exchanges(range(10).reverse()),pairs(6-3),range(20).find(n=>pairs(n)===36),
     exchanges([2,3,4,5,6,7,1]),[5,5,1].indexOf(1)+1,pairs(6)-pairs(5),
-    inversions([4,3,2,1])-exchanges([4,3,2,1])
+    inversions([4,3,2,1])-exchanges([4,3,2,1]),
+    candidates.filter((v,i)=>v<Math.min(...candidates.slice(0,i))).length-1,
+    Math.floor(3/(5-1)),[4,5,1,2,3][1],pairs(12)-pairs(10),exchanges(six)*2,10-(5-1),
+    [12,7,7,9].indexOf(7)+1,[1,2,3,5,4].findIndex((n,i)=>n!==i+1)+1,
+    pairs(8)-pairs(6),pairs(6)-pairs(4)+3,exchanges([...range(8).slice(1),1]),
+    pairs(4)-exchanges([2,4,1,3]),[5,2,4,1,3].sort((a,b)=>a-b).slice(0,2).reduce((a,b)=>a+b),
+    [6,2,3,4,5,1].indexOf(1),pairs(9)-8,Math.floor((80-3*pairs(7))/5)
   ].map(String));
   expect(quizzes[selection][1]).toBe(String(pairs(7)));
   expect(quizzes[bubble][1]).toBe([3,7,6,2,8].join(", "));
@@ -84,11 +102,11 @@ it("checks every exercise and both graded questions independently",()=>{
   for(const [slug,review] of Object.entries(reviews)){
     expect(resources.find(x=>x.slug===slug)).toMatchObject({band:"ז׳–ט׳",subject:"מדעי המחשב"});
     const tasks=measurementPractice(slug);
-    expect(tasks).toHaveLength(12);
+    expect(tasks).toHaveLength(28);
     tasks.forEach(t=>prompts.add(t.prompt));
     expect(tasks.map(t=>({sha256:workedTaskDigest(t),answer:t.answer}))).toEqual(review);
   }
-  expect(prompts.size).toBe(24);
+  expect(prompts.size).toBe(56);
 });
 
 it("keeps public lessons linked only within a matching age band, language and subject",()=>{
