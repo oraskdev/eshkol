@@ -1,7 +1,7 @@
 {
   "specification": "Master Completion, Growth Intelligence & Autonomous Operations, sections 1–26",
-  "verifiedAt": "2026-12-16T01:29:29.923778+00:00",
-  "verifiedRelease": "6958ef5b1f75c73b8b33a22ee0ae2ff40a4ca874",
+  "verifiedAt": "2026-12-16T02:49:05.671642+00:00",
+  "verifiedRelease": "88675fb887ae8475beb981d02f392090bbd9f5ce",
   "worksheetsAutomation": "Automation_e58f29f628588191a7618304ed85e1d5",
   "growthAutomation": "Automation_129a876ce01081918ed3114a92204970",
   "terms": "Coverage pairs without age-matched primary evidence are tracked separately. Public URLs, distinct worked prompts, explanation sections, computer capabilities and provider index membership are different measurements.",
@@ -177,14 +177,14 @@
       "section": "10",
       "requirement": "Worksheet coverage",
       "target": 2548,
-      "verifiedProductionCount": 1316,
-      "remaining": 1232,
-      "qualityVerification": "Read-only audit of the separate worksheet track found 1316 satisfied cells and 1232 below ten. No worksheet edits.",
+      "verifiedProductionCount": 1319,
+      "remaining": 1229,
+      "qualityVerification": "Grade 5 expression and reading met all four targets. Verified 30 distinct URLs across levels. Of 637 eligible pairs, 323 meet all four targets. 1,229 difficulty cells remain below ten including 303 empty cells.",
       "dependencies": "age-matched-source-v1 production API",
       "status": "in_progress",
-      "productionEvidence": "content/completion/fraction-lines-dec16-live.json",
-      "nextAction": "Continue exact age/subject batches through hourly worksheet track.",
-      "lastCheckedAt": "2026-12-16T01:29:29.923778+00:00",
+      "productionEvidence": "content/completion/grade-five-opinion-live.json",
+      "nextAction": "Reconcile current release, two branches and live eligible denominator before choosing the next single subject and cohort. Grade 6 expression and reading has three empty levels at this check. Recheck all four levels and unique URLs, print and SEO receipts. Preserve separate curriculum holds.",
+      "lastCheckedAt": "2026-12-16T02:49:05.671642+00:00",
       "inventoryEvidence": "content/completion/worksheet-eligible-status.json",
       "preschoolAudit": {
         "evidence": "content/completion/grade-five-area-live.json",
@@ -528,25 +528,25 @@
     },
     "lessons": {
       "target": 2000,
-      "verifiedProductionCount": 2046,
+      "verifiedProductionCount": 2047,
       "remaining": 0,
       "qualityVerification": "Reading comprehension lesson linked to all ten worksheets.",
       "dependencies": "Verified educational resources",
       "status": "met",
-      "productionEvidence": "content/completion/fraction-lines-dec16-live.json",
+      "productionEvidence": "content/completion/grade-five-opinion-live.json",
       "nextAction": "Verify current production and complete remaining educational scope",
-      "lastCheckedAt": "2026-12-16T01:29:29.923778+00:00"
+      "lastCheckedAt": "2026-12-16T02:49:05.671642+00:00"
     },
     "worksheets": {
       "target": 5000,
-      "verifiedProductionCount": 5816,
+      "verifiedProductionCount": 5826,
       "remaining": 0,
-      "qualityVerification": "Ten new Grade 4 Hebrew reading worksheets. All four stages, protected PDFs, first-page previews, QR destinations and exact Grade 4 filters checked.",
+      "qualityVerification": "Ten new Grade 5 Hebrew reading worksheets. All four stages, protected PDFs, first-page previews, QR destinations and exact Grade 5 filters checked.",
       "dependencies": "Verified educational resources",
       "status": "met",
-      "productionEvidence": "content/completion/grade-four-editing-live.json",
+      "productionEvidence": "content/completion/grade-five-opinion-live.json",
       "nextAction": "Verify current production and complete remaining educational scope",
-      "lastCheckedAt": "2026-12-15T21:00:49.591683+00:00"
+      "lastCheckedAt": "2026-12-16T02:49:05.671642+00:00"
     },
     "toolsAndGames": {
       "target": 300,
@@ -605,14 +605,14 @@
     },
     "publicPagesExcludingNews": {
       "target": 9600,
-      "verifiedProductionCount": 10729,
+      "verifiedProductionCount": 10740,
       "remaining": 0,
       "qualityVerification": "Current production acceptance count. The ten printables and one lesson passed live discovery.",
       "dependencies": "Verified educational resources",
       "status": "met",
-      "productionEvidence": "content/completion/fraction-lines-dec16-live.json",
+      "productionEvidence": "content/completion/grade-five-opinion-live.json",
       "nextAction": "Verify current production and complete remaining educational scope",
-      "lastCheckedAt": "2026-12-16T01:29:29.923778+00:00"
+      "lastCheckedAt": "2026-12-16T02:49:05.671642+00:00"
     },
     "reviewedIntents": {
       "target": 824,
@@ -670,7 +670,7 @@
       "lastCheckedAt": "2026-12-13T11:43:04.744Z"
     }
   },
-  "deployment": "dep-dcgu9v6k1f9s73b893jg",
+  "deployment": "dep-dcgvf98n74is73aq76i0",
   "automationReceipts": [
     {
       "id": "Automation_e58f29f628588191a7618304ed85e1d5",
@@ -2877,7 +2877,7 @@
       "/en/stock-market-for-kids/charts",
       "/ru/stock-market-for-kids/charts"
     ],
-    "nextAction": "Of 389 openPaths in grade-four-editing-live.json, keep four Córdoba editions under sourceHolds out of submissions pending editorial re-verification and continue quota-limited checks of the other 385. Recheck the December 16 candidates against available sources. GA4 reported api-disabled at 19:23:20 UTC. The growth report and alert checks ran, but those logs do not confirm delivery. Verify API activation and property access, production national reports and delivery receipts separately. Continue the existing quota-limited Google checks for 378 URLs."
+    "nextAction": "Carry forward 438 activeInspectionPaths in grade-five-opinion-live.json for the existing quota-limited checks. Keep the four withdrawn Córdoba URLs in sourceHolds out of submissions. Check the latest growth report for December 17 leads and verify reporting API access and delivery separately."
   },
   "pairLabVerification": {
     "verifiedAt": "2026-12-14T15:26:19.661567+00:00",
@@ -3200,5 +3200,14 @@
     "pendingInspectionFile": "content/completion/fraction-lines-dec16-live.json#activeInspectionPaths",
     "pendingInspectionCount": 427,
     "sourceHolds": "content/completion/fraction-lines-dec16-live.json#sourceHolds"
+  },
+  "gradeFiveOpinionVerification": {
+    "verifiedAt": "2026-12-16T02:49:05.671642+00:00",
+    "release": "88675fb887ae8475beb981d02f392090bbd9f5ce",
+    "report": "docs/KitaAlef-GRADE-FIVE-OPINION-2026-12-16.md",
+    "evidence": "content/completion/grade-five-opinion-live.json",
+    "snapshot": "content/completion/worksheet-eligible-status.json",
+    "remainingCells": 1229,
+    "pendingInspectionFile": "content/completion/grade-five-opinion-live.json#activeInspectionPaths"
   }
 }
