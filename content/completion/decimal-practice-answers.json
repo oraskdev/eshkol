@@ -47,6 +47,54 @@
     {
       "sha256": "2b799511cea1ca56a9740ca2ca244689e09d32a4fb8670ca22bfe9188d54512f",
       "answer": "0.62"
+    },
+    {
+      "sha256": "384dc8b673936c4b45232ab103bbaa3a7f0cc9465fcda62579494d8d58266987",
+      "answer": "3 סנטימטרים"
+    },
+    {
+      "sha256": "6a6488835fbebb6d335f217cd3e1e7609f4d3f213ff89fa2b3b6b251e183e1f6",
+      "answer": "6 מאיות שנייה"
+    },
+    {
+      "sha256": "aba4c80ae6306eb389e0a5f2bfc34fef94fbfa0d660e3c69a8b46c228d8e0e46",
+      "answer": "3 חבילות"
+    },
+    {
+      "sha256": "59d3ba5d300ca3e09b4210f8c8e951064ca880ddabf889eb500e883dc08b880e",
+      "answer": "0.48"
+    },
+    {
+      "sha256": "7e0bf9cd5ccb073c190b74da0618ed23c3639b74ad7390193fc6adbfb4ddf686",
+      "answer": "72 מאיות קילומטר"
+    },
+    {
+      "sha256": "75a1e716c561e5001d593421c4b1a7a46a6a75dab35accc5df7cffe5f7bcda9b",
+      "answer": "0.42"
+    },
+    {
+      "sha256": "19ac64ace46671f31ef74404a10673cf31575bcb96e8e52954ad9e5bf36ad430",
+      "answer": "4 ערכים"
+    },
+    {
+      "sha256": "9bc6a7ca542b0ffa60b3d632063482c964636cd088fc68ffdb2bbfbaafa7239e",
+      "answer": "5 סימונים"
+    },
+    {
+      "sha256": "e95ce2ec0e7a55bbe6137798c19a4a80d594facdc72538aeae4a86fff36c181a",
+      "answer": "2 מאיות ליטר"
+    },
+    {
+      "sha256": "9b4f22931751821e32284f31f64094c156fbf059fee4ceffd059451f9f4be7e7",
+      "answer": "5.14 מילימטרים"
+    },
+    {
+      "sha256": "e5c3f72d7457b80d8d473af494977545724c70d3e34488ac266e26a609ff7991",
+      "answer": "0.75"
+    },
+    {
+      "sha256": "92a3d9156b125a30f5e6a2a7d2704173efb2e13004d4b9310eb6be7b368e8de9",
+      "answer": "3 סנטימטרים"
     }
   ],
   "decimal-place-workshop": [
@@ -97,6 +145,54 @@
     {
       "sha256": "815ad5d9c763e642f0a2a3297ea5df8e130038b3e389c72c0f8362226e94941b",
       "answer": "7 מאיות ליטר"
+    },
+    {
+      "sha256": "cc738674742a497d9c9a4ee37664b9fd12ff5638c2507438238a7e03789deebf",
+      "answer": "1.23 ליטרים"
+    },
+    {
+      "sha256": "8e9f96a4b9d9e5e718b9d039d16093a1021745cd4be671c293565a320afe9f13",
+      "answer": "1.29 מטרים"
+    },
+    {
+      "sha256": "0bcbfe80a3c40523bd63825e8ba295994ca590862476e85deae429ff6e29c9f0",
+      "answer": "3.95 שקלים"
+    },
+    {
+      "sha256": "d0b24a58ff762957658f1de8afd54b55f037f61fe88cda5a6b7ed73901f9b1cf",
+      "answer": "2.10 מטרים"
+    },
+    {
+      "sha256": "c0d3f6f9aaa646b0142c04b5c140fd8e289c2fdeb3ab4a34e627fd571561d18a",
+      "answer": "0.72 קילוגרם"
+    },
+    {
+      "sha256": "33328a0619680d1e14783852730ddc46561af4f7dad850d3a93dfb15fa68bd1b",
+      "answer": "6 משבצות"
+    },
+    {
+      "sha256": "21e30a147abe60c08c178c7d996eb696e36205df2fac8b682eac9cbd7a145dc2",
+      "answer": "1.68 קילומטרים"
+    },
+    {
+      "sha256": "62e0aaf3ffbaca7f8aca57ee4c0fac0d08dbbaa2978a716438782367e993df20",
+      "answer": "0.77 קילוגרם"
+    },
+    {
+      "sha256": "48c6b162e5f2ed6d61e19cbe5cbdfecef561cda22334347e46db51950c766ad1",
+      "answer": "0.60 קילוגרם"
+    },
+    {
+      "sha256": "ab5df5fc03f0588f575a5a4ced5539d517f49175b53d699b6169c66a4b127ef9",
+      "answer": "0.39 קילומטר"
+    },
+    {
+      "sha256": "5dad885eabd16f2b500cde6ed685782295269191c6d206dad395e1aec47a8943",
+      "answer": "81 מאיות"
+    },
+    {
+      "sha256": "c8526c13254bf66ca7930f09ca70312dd3f429d46b22542a8331af2d29b49b76",
+      "answer": "30 גרם"
     }
   ]
 }
