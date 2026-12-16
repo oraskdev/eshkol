@@ -1,7 +1,7 @@
 {
   "specification": "Master Completion, Growth Intelligence & Autonomous Operations, sections 1–26",
-  "verifiedAt": "2026-12-15T23:37:14.702668+00:00",
-  "verifiedRelease": "b7ddd2f302bfd4ff346db8e51b2a0f984c69d1b4",
+  "verifiedAt": "2026-12-16T01:29:29.923778+00:00",
+  "verifiedRelease": "6958ef5b1f75c73b8b33a22ee0ae2ff40a4ca874",
   "worksheetsAutomation": "Automation_e58f29f628588191a7618304ed85e1d5",
   "growthAutomation": "Automation_129a876ce01081918ed3114a92204970",
   "terms": "Coverage pairs without age-matched primary evidence are tracked separately. Public URLs, distinct worked prompts, explanation sections, computer capabilities and provider index membership are different measurements.",
@@ -12,12 +12,12 @@
       "target": "Both active branches, PR 84 and subsequent approved PRs",
       "verifiedProductionCount": null,
       "remaining": "Future independent authoring may create new pending changes",
-      "qualityVerification": "PR #584 passed the production build and browser journeys. Both active branches and Render served b7ddd2f3 before the evidence update.",
+      "qualityVerification": "PR #586 passed the production build and browser journeys. Both active branches and Render matched 6958ef5b before evidence work.",
       "dependencies": "GitHub and Render deployment receipts",
       "status": "verified_release",
-      "productionEvidence": "content/completion/dec16-news-live.json",
+      "productionEvidence": "content/completion/fraction-lines-dec16-live.json",
       "nextAction": "Review ancestry, preserve publisher changes and merge tested work.",
-      "lastCheckedAt": "2026-12-15T23:37:14.702668+00:00"
+      "lastCheckedAt": "2026-12-16T01:29:29.923778+00:00"
     },
     {
       "section": "2",
@@ -150,13 +150,13 @@
       "requirement": "Educational library",
       "target": "See numerical targets",
       "verifiedProductionCount": null,
-      "remaining": "46,171 worked exercises remaining.",
-      "qualityVerification": "Added 24 distinct worked exercises to two existing lessons. Checked all prompts, answers and explanations in protected print output and verified watermark and QR destinations on 28 pages. No credit for interactive choices.",
+      "remaining": "46,147 worked exercises remaining.",
+      "qualityVerification": "Both live fraction lessons gained 12 new worked problems. Verified 48 prompts, answers and explanations in protected printouts, 28 watermarks and QR footers, and two public first-page previews. No credit for controls.",
       "dependencies": "Curriculum, sources and editorial proof",
       "status": "in_progress",
-      "productionEvidence": "content/completion/fraction-group-feedback-live.json",
+      "productionEvidence": "content/completion/fraction-lines-dec16-live.json",
       "nextAction": "Continue adding original practice to existing lessons with a documented learning gap. Check each numerical result independently and verify the signed print output.",
-      "lastCheckedAt": "2026-12-15T19:25:18.752862+00:00",
+      "lastCheckedAt": "2026-12-16T01:29:29.923778+00:00",
       "clockReadingEvidence": "content/completion/clock-reading-live.json",
       "lengthExplorerEvidence": "content/completion/length-explorer-live.json",
       "massVolumeLabEvidence": "content/completion/mass-volume-lab-live.json",
@@ -179,12 +179,12 @@
       "target": 2548,
       "verifiedProductionCount": 1316,
       "remaining": 1232,
-      "qualityVerification": "Production age-matched-source-v1. Of 2,548 eligible cells, 1,232 are short, including 306 empty cells. Grade 4 expression and reading passed each level and the distinct URL union.",
+      "qualityVerification": "Read-only audit of the separate worksheet track found 1316 satisfied cells and 1232 below ten. No worksheet edits.",
       "dependencies": "age-matched-source-v1 production API",
       "status": "in_progress",
-      "productionEvidence": "content/completion/grade-four-editing-live.json",
+      "productionEvidence": "content/completion/fraction-lines-dec16-live.json",
       "nextAction": "Continue exact age/subject batches through hourly worksheet track.",
-      "lastCheckedAt": "2026-12-15T21:00:49.591683+00:00",
+      "lastCheckedAt": "2026-12-16T01:29:29.923778+00:00",
       "inventoryEvidence": "content/completion/worksheet-eligible-status.json",
       "preschoolAudit": {
         "evidence": "content/completion/grade-five-area-live.json",
@@ -286,12 +286,12 @@
       "target": "Independent verified discovery, publishing, corrections and retractions",
       "verifiedProductionCount": null,
       "remaining": "Verify sustained news publication, correction and retraction runs, source review holds and provider receipts.",
-      "qualityVerification": "Ten December 16 reports served in all four languages. All 40 editions matched the catalogs, source and lesson links, RSS and both news sitemaps. Verified visible and structured authorship, publication times, modification dates, alternates, 30 images and eight filtered searches. December 17 leads remain unpublished.",
+      "qualityVerification": "December 16 remained complete with ten live stories in four languages after deployment. All 40 editions matched RSS and both news sitemaps. Ten next-day leads remain under review.",
       "dependencies": "Official sources and Render scheduler",
       "status": "in_progress",
-      "productionEvidence": "content/completion/dec16-news-live.json",
+      "productionEvidence": "content/completion/fraction-lines-dec16-live.json",
       "nextAction": "Review repeated evidence failures from official sources. Verify a new report against its publisher and RSS feed when a fresh eligible record passes the existing review.",
-      "lastCheckedAt": "2026-12-15T23:37:14.702668+00:00",
+      "lastCheckedAt": "2026-12-16T01:29:29.923778+00:00",
       "newsHoldsEvidence": "content/completion/division-news-live.json",
       "newsHoldsVerification": "Verified a previously missed Library of Congress teaching article against the first-party feed. Five isolated holds grouped by four reasons without free text. Live privileged verification remains pending.",
       "draftChecksEvidence": "content/completion/primes-draft-live.json",
@@ -323,12 +323,12 @@
       "target": "824 research groups, 4739 phrases and ongoing canonical discovery",
       "verifiedProductionCount": null,
       "remaining": "Open until item-level acceptance",
-      "qualityVerification": "Public discovery passed for 425 active URLs. Four withdrawn URLs returned 404. IndexNow accepted 40 editions. Search indexing remains unconfirmed for the release.",
+      "qualityVerification": "Discovery passed for 427 active URLs. Four withdrawn URLs returned 404. No per-lesson inspection receipt yet.",
       "dependencies": "Crawl, keyword review, authorized providers",
       "status": "in_progress",
-      "productionEvidence": "content/completion/dec16-news-live.json",
+      "productionEvidence": "content/completion/fraction-lines-dec16-live.json",
       "nextAction": "Review provider opportunity data when accessible and preserve canonical intent.",
-      "lastCheckedAt": "2026-12-15T23:37:14.702668+00:00",
+      "lastCheckedAt": "2026-12-16T01:29:29.923778+00:00",
       "lessonNavigationEvidence": "content/completion/sorting-links-live.json",
       "lessonNavigationCheck": "Matched by age, subject and language. Verified canonical links on ten live pages. Ranking and traffic outcomes remain unconfirmed.",
       "lastLessonCheck": "2026-12-12T14:28:51.605237+00:00",
@@ -343,12 +343,12 @@
       "target": 14,
       "verifiedProductionCount": 14,
       "remaining": "Provider read and index evidence and reliable lastmod timestamps for versioned static resources remain open.",
-      "qualityVerification": "Validated the sitemap index, all 14 content maps and languages. Both news maps agree with the last modification metadata for 40 new URLs. Standard news has 120 entries, 48-hour news has 116.",
+      "qualityVerification": "Validated the sitemap index, 14 content maps and languages. Both existing fraction lessons have December 16 revision dates.",
       "dependencies": "Root index and both provider properties",
       "status": "in_progress",
-      "productionEvidence": "content/completion/dec16-news-live.json",
+      "productionEvidence": "content/completion/fraction-lines-dec16-live.json",
       "nextAction": "Attach verified modification metadata to changed static lessons and confirm provider read evidence when authorized.",
-      "lastCheckedAt": "2026-12-15T23:37:14.702668+00:00",
+      "lastCheckedAt": "2026-12-16T01:29:29.923778+00:00",
       "indexingHistoryEvidence": "content/completion/decimal-grids-live.json",
       "indexingHistoryVerification": "Stored Google snapshots separate indexed, inspected and unchecked URLs. Verified missing dates, empty history, stale totals, zero and unknown counts on an isolated database. Live privileged verification remains pending.",
       "inspectionSectionsEvidence": "content/completion/place-value-live.json",
@@ -533,9 +533,9 @@
       "qualityVerification": "Reading comprehension lesson linked to all ten worksheets.",
       "dependencies": "Verified educational resources",
       "status": "met",
-      "productionEvidence": "content/completion/grade-four-editing-live.json",
+      "productionEvidence": "content/completion/fraction-lines-dec16-live.json",
       "nextAction": "Verify current production and complete remaining educational scope",
-      "lastCheckedAt": "2026-12-15T21:00:49.591683+00:00"
+      "lastCheckedAt": "2026-12-16T01:29:29.923778+00:00"
     },
     "worksheets": {
       "target": 5000,
@@ -599,9 +599,9 @@
       "qualityVerification": "Live production acceptance count. Source health can change between releases.",
       "dependencies": "Verified educational resources",
       "status": "complete",
-      "productionEvidence": "content/completion/fraction-group-feedback-live.json",
+      "productionEvidence": "content/completion/fraction-lines-dec16-live.json",
       "nextAction": "Verify current production and complete remaining educational scope",
-      "lastCheckedAt": "2026-12-15T19:25:18.752862+00:00"
+      "lastCheckedAt": "2026-12-16T01:29:29.923778+00:00"
     },
     "publicPagesExcludingNews": {
       "target": 9600,
@@ -610,9 +610,9 @@
       "qualityVerification": "Current production acceptance count. The ten printables and one lesson passed live discovery.",
       "dependencies": "Verified educational resources",
       "status": "met",
-      "productionEvidence": "content/completion/grade-four-editing-live.json",
+      "productionEvidence": "content/completion/fraction-lines-dec16-live.json",
       "nextAction": "Verify current production and complete remaining educational scope",
-      "lastCheckedAt": "2026-12-15T21:00:49.591683+00:00"
+      "lastCheckedAt": "2026-12-16T01:29:29.923778+00:00"
     },
     "reviewedIntents": {
       "target": 824,
@@ -638,14 +638,14 @@
     },
     "workedExercises": {
       "target": 50000,
-      "verifiedProductionCount": 3829,
-      "remaining": 46171,
-      "qualityVerification": "Added 24 distinct worked exercises to two existing lessons. Checked all prompts, answers and explanations in protected print output and verified watermark and QR destinations on 28 pages. No credit for interactive choices.",
+      "verifiedProductionCount": 3853,
+      "remaining": 46147,
+      "qualityVerification": "Both live fraction lessons gained 12 new worked problems. Verified 48 prompts, answers and explanations in protected printouts, 28 watermarks and QR footers, and two public first-page previews. No credit for controls.",
       "dependencies": "Verified educational resources",
       "status": "in_progress",
-      "productionEvidence": "content/completion/fraction-group-feedback-live.json",
+      "productionEvidence": "content/completion/fraction-lines-dec16-live.json",
       "nextAction": "Verify current production and complete remaining educational scope",
-      "lastCheckedAt": "2026-12-15T19:25:18.752862+00:00"
+      "lastCheckedAt": "2026-12-16T01:29:29.923778+00:00"
     },
     "detailedExplanations": {
       "target": 1000,
@@ -670,7 +670,7 @@
       "lastCheckedAt": "2026-12-13T11:43:04.744Z"
     }
   },
-  "deployment": "dep-dcgsl05bedkc73c27lpg",
+  "deployment": "dep-dcgu9v6k1f9s73b893jg",
   "automationReceipts": [
     {
       "id": "Automation_e58f29f628588191a7618304ed85e1d5",
@@ -3182,5 +3182,23 @@
     "pendingInspectionFile": "content/completion/dec16-news-live.json#activeInspectionPaths",
     "pendingInspectionCount": 425,
     "sourceHolds": "content/completion/dec16-news-live.json#sourceHolds"
+  },
+  "fractionLinePracticeVerification": {
+    "verifiedAt": "2026-12-16T01:29:29.923778+00:00",
+    "release": "6958ef5b1f75c73b8b33a22ee0ae2ff40a4ca874",
+    "report": "docs/KitaAlef-FRACTION-LINES-2026-12-16.md",
+    "evidence": "content/completion/fraction-lines-dec16-live.json",
+    "creditedExercises": 24,
+    "creditedNewPages": 0,
+    "remainingExercises": 46147,
+    "dailyEditions": {
+      "he": 10,
+      "en": 10,
+      "ar": 10,
+      "ru": 10
+    },
+    "pendingInspectionFile": "content/completion/fraction-lines-dec16-live.json#activeInspectionPaths",
+    "pendingInspectionCount": 427,
+    "sourceHolds": "content/completion/fraction-lines-dec16-live.json#sourceHolds"
   }
 }
