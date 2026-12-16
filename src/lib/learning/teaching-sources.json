@@ -18894,5 +18894,39 @@
     "url": "https://www.nextgenscience.org/sites/default/files/3%20combined%20DCI%20standards%206.13.13.pdf#page=6",
     "checkedAt": "2026-12-16",
     "sourceSha256": "714e4bbfccc467f8a6baa2dabbb958037e63734047c57eea758d0f2e20273bab"
+  },
+  {
+    "lesson": "weather-season-chart",
+    "sheets": [
+      "weather-rain",
+      "weather-wind",
+      "weather-thermometer",
+      "weather-clouds",
+      "weather-gauges"
+    ],
+    "issuer": "Next Generation Science Standards",
+    "title": "איך מציירים את מזג האוויר של העונה?",
+    "scope": "הצגת נתוני מזג אוויר עונתיים בטבלאות ובתרשימים. תקן אמריקאי לכיתה ג׳ משמש לבדיקת התאמת הגיל. המצבים והנתונים נכתבו להדגמה ואינם תוצאות מחקר.",
+    "printLabel": "NGSS Grade 3, 3-ESS2-1, p. 7",
+    "url": "https://www.nextgenscience.org/sites/default/files/3%20combined%20DCI%20standards%206.13.13.pdf#page=7",
+    "checkedAt": "2026-12-16",
+    "sourceSha256": "714e4bbfccc467f8a6baa2dabbb958037e63734047c57eea758d0f2e20273bab"
+  },
+  {
+    "lesson": "weather-climate-regions",
+    "sheets": [
+      "weather-coasts",
+      "weather-seasons",
+      "weather-islands",
+      "weather-fog",
+      "weather-snow"
+    ],
+    "issuer": "Next Generation Science Standards",
+    "title": "איך משווים אקלים של שני אזורים?",
+    "scope": "שילוב מידע לתיאור אקלים באזורים שונים. תקן אמריקאי לכיתה ג׳ משמש לבדיקת התאמת הגיל. המצבים והנתונים נכתבו להדגמה ואינם תוצאות מחקר.",
+    "printLabel": "NGSS Grade 3, 3-ESS2-2, p. 7",
+    "url": "https://www.nextgenscience.org/sites/default/files/3%20combined%20DCI%20standards%206.13.13.pdf#page=7",
+    "checkedAt": "2026-12-16",
+    "sourceSha256": "714e4bbfccc467f8a6baa2dabbb958037e63734047c57eea758d0f2e20273bab"
   }
 ]
