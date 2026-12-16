@@ -32,6 +32,8 @@ export async function verifyBinarySwitches(browser, base, capture) {
         if (k) {
           for (let i=0; i<6; i++) await controls.last().click();
           assert.match(await status.innerText(), /1000000/);
+          const label = row.locator(".bit-weight").first();
+          assert.equal(await label.evaluate(el=>getComputedStyle(el).color), "rgb(255, 255, 255)");
           assert.match(await status.innerText(), /000000,/);
         } else {
           assert.match(await status.innerText(), /0 = 0/);
