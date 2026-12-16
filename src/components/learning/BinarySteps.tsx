@@ -19,9 +19,9 @@ function Switches({ label, value, update }: {
       {weights.map(weight => {
         const on = Boolean(value & weight);
         return <button type="button" key={weight}
-          aria-label={label + ", משקל " + weight}
+          aria-label={label + ", משקל " + weight + (on ? " 1" : " 0")}
           aria-pressed={on} onClick={()=>update(value ^ weight)}>
-          <small>{weight}</small><b>{on ? 1 : 0}</b>
+          <small>{weight}</small>{" "}<b>{on ? 1 : 0}</b>
         </button>;
       })}
     </div>
