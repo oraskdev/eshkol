@@ -1,5 +1,11 @@
 # KitaAlef · Production, content and SEO acceptance
 
+## תרשימי תמונות ועמודות בכיתה ב׳ · 16 בדצמבר 2026
+
+[עשרת הדפים והבדיקות](KitaAlef-GRADE-TWO-GRAPHS-2026-12-16.md) · [שיעור](https://kitaalef.com/learn/graphs-grade-two) · [קטלוג](https://kitaalef.com/worksheets?band=%D7%91&subject=%D7%A1%D7%98%D7%98%D7%99%D7%A1%D7%98%D7%99%D7%A7%D7%94) · [נתוני האימות](../content/completion/grade-two-graphs-live.json)
+
+בכל רמה ובאיחוד נמצאו 16 כתובות שונות לעומת 6 לפני הפרסום. 1,330 מתוך 2,548 תאים עומדים בסף. 326 מתוך 637 צירופים עומדים בו בכל ארבע הרמות. נותרו 479 כתובות פעילות לבדיקת אינדוקס וארבע כתובות בהמתנה לבדיקת מקור.
+
 [חילוק עם שארית • 16 בדצמבר](KitaAlef-DIVISION-2026-12-16.md) · [ראיות פרסום](../content/completion/division-dec16-live.json). נוספו 24 תרגילים בשני שיעורים קיימים. 468 כתובות לבדיקה חוזרת וארבע כתובות שהוסרו במעקב נפרד.
 
 ## סטטיסטיקה בכיתה א׳ • 16 בדצמבר 2026
