@@ -1,5 +1,7 @@
 # KitaAlef · Production, content and SEO acceptance
 
+[חיבור שברים והרכבת שלמים • 16 בדצמבר](KitaAlef-FRACTION-STRIPS-2026-12-16.md) · [תיעוד הבדיקות](../content/completion/fraction-strips-dec16-live.json). נוספו 24 תרגילים עם פתרונות לשני שיעורים קיימים. נבדקו הקישורים, החיפוש, תאריכי העדכון ומפות האתר. אישור האינדוקס של שני השיעורים עדיין חסר.
+
 ## הבעה וקריאה בכיתה ו׳ • 16 בדצמבר 2026
 
 [11 דפים ופתרונות](KitaAlef-GRADE-SIX-ARGUMENT-2026-12-16.md) · [שיעור על כתיבת טיעון](https://kitaalef.com/learn/argument-writing-grade-six) · [בדיקות פרסום](../content/completion/grade-six-argument-live.json) · [כיסוי לפי גיל ומקצוע](../content/completion/worksheet-eligible-status.json)
