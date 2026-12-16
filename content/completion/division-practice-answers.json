@@ -47,6 +47,54 @@
     {
       "sha256": "67906e32af10cb1a50f0c1d889f375cc74e15d60e9fc21e42eec37713b7e2607",
       "answer": "62 קלפים"
+    },
+    {
+      "sha256": "a6e9aba8eda4504f6401f60e37ff8e7db8052de55355130d07b36c205deb9ae1",
+      "answer": "10 לוחות ושני ילדים ימתינו"
+    },
+    {
+      "sha256": "c6a7af00178c1b0e335700b2912d6521c56c55bc2e5929d34488418ce95a7175",
+      "answer": "3 כיסאות"
+    },
+    {
+      "sha256": "be168ce33c39b60e3183a503399063cf1713ce61c7217e9d051e81744cd8ab4a",
+      "answer": "תפוח אחד"
+    },
+    {
+      "sha256": "689f49b1f9bb1ace143f40003ce922650f5b4475b541c5db4a5da674d160c7e6",
+      "answer": "8 עליות"
+    },
+    {
+      "sha256": "550c60cc35c256ba475e9182f0d219483a69e7a8fb05826b9cb832d07e0184de",
+      "answer": "3 עוזרים בחמישיות ו־5 בשישיות"
+    },
+    {
+      "sha256": "81583792f547fe48efe77264e6f49bfbe56de064ecbeefce73d0f9e95df30e24",
+      "answer": "5 קטעים"
+    },
+    {
+      "sha256": "39e224780b04009da22c573bbed54ec73314abc036928e504f2d9c2d49b41760",
+      "answer": "16 משתתפים"
+    },
+    {
+      "sha256": "7f4c68eb65edbc1ca6700b0eb7e7eeb7b11f6928d87406a42ed2b635a3b37d30",
+      "answer": "מ־43 עד 48 עפרונות"
+    },
+    {
+      "sha256": "b1420916c46c8d8130ee1534f89fb183c25dfbfcb827ae0bbb6e838fafc9992d",
+      "answer": "כן, כל שש התיקיות יהיו מלאות"
+    },
+    {
+      "sha256": "6731d1c30f51599afa3fd29a7b2b1fe57a77180bd7b80966b2c4dc42f8ade442",
+      "answer": "12 אסימונים"
+    },
+    {
+      "sha256": "86678c669381b8a5174e6051383aacfc38a0cbcd78f5102598681986ec2bb3b2",
+      "answer": "2 חבילות"
+    },
+    {
+      "sha256": "5766e38139d9c0c2a28d56f0f5aa4bd3735667d4f129e0cf39b4b7cfd2c02db0",
+      "answer": "תלמיד אחד"
     }
   ],
   "long-division-with-remainder": [
@@ -97,6 +145,54 @@
     {
       "sha256": "fb0c6afe2098054d8bed6c625f5949f7b13086f2d3e6dd29bb9a04f6abda592c",
       "answer": "המספר הוא 2134"
+    },
+    {
+      "sha256": "6c6b8452f04ffaec9bb877d14f8522cb2e22eee9d07221b1f7d127af546f861f",
+      "answer": "בטור העשרות, שארית 6"
+    },
+    {
+      "sha256": "fa5762a21b48849426897efa093fb325dfc97c2515fbb0205f4035cb33f031b8",
+      "answer": "אפס בעשרות, המנה 102"
+    },
+    {
+      "sha256": "3082479fc12b257e272e70dfa014f2bc4c2b04bb17439b3b16d576b98bef523b",
+      "answer": "157 ספרים"
+    },
+    {
+      "sha256": "3a337fb1cde5fd9588711a9d797617caaa3828a3022e7d61cb11938c55b5dc13",
+      "answer": "המנה 126 והשארית 1"
+    },
+    {
+      "sha256": "8d3ae5d00458fa1fbe84607931263c88c71406be10848763a86df728ae348a6d",
+      "answer": "1521"
+    },
+    {
+      "sha256": "ed72cb1e3161a0cc605fd2232b8dc22cb550eddb53373fd774fcedb89f5a1699",
+      "answer": "המנה 215 והשארית 0"
+    },
+    {
+      "sha256": "2984fadbe4e78ae2b0f15dd91c4ad44133931d217f25fba650aede9a0f8c400d",
+      "answer": "אפס וארבע, שארית 4"
+    },
+    {
+      "sha256": "1455b468e22cf3c2b6bacfe406e7324363ed1059e86a1e15984dad7bfb546a7e",
+      "answer": "הספרה 6"
+    },
+    {
+      "sha256": "8040dd217c64e7a7acfda18711e4aefab7c97b6d96807130615b62afa9aaa48e",
+      "answer": "4 תיבות"
+    },
+    {
+      "sha256": "99e9e18ca770da84a66d3e83fc93fa08286f2643d0c7e764a4c79e462d34c5d6",
+      "answer": "5 מדבקות"
+    },
+    {
+      "sha256": "b077511b210a7eeebd9ca7fedcecfd3653f966034b1a498018dab63c4ad92a0b",
+      "answer": "6 יחידות"
+    },
+    {
+      "sha256": "f2858559cb116674e82d24cd6509cc30f0ee6399d822bd1eee092a60ac8cccf0",
+      "answer": "המחלק 6, והשארית קטנה ממנו"
     }
   ]
 }
