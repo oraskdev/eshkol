@@ -25,3 +25,5 @@
 .check p[role=status] { margin-block: .85rem; color: #164f45; }
 .check bdi { white-space: nowrap; }
 @media print { .check { display: none; } }
+
+.equation { display: inline-block; white-space: nowrap; }

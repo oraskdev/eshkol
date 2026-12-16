@@ -21,6 +21,10 @@ function Strip({ parts, first, second = 0 }: { parts: number; first: number; sec
   </svg>;
 }
 
+function pieces(n: number) {
+  return n === 1 ? "חלק אחד" : n === 2 ? "שני חלקים" : `${n} חלקים`;
+}
+
 function StripQuestion({ sum, parts, counted, target }: {
   sum: boolean;
   parts: number;
@@ -32,10 +36,10 @@ function StripQuestion({ sum, parts, counted, target }: {
   const feedback = () => {
     if (answer === undefined) return "בחרו תשובה לפי הפסים. אפשר לנסות שוב.";
     if (answer === target) {
-      if (!sum) return `נכון! בפס האחרון כבר יש ${counted} חלקים. עם עוד ${target} יהיו בו ${parts} חלקים, בדיוק שלם אחד.`;
+      if (!sum) return `נכון! בפס האחרון כבר יש ${pieces(counted)}. עם עוד ${pieces(target)} יהיו בו ${parts} חלקים, בדיוק שלם אחד.`;
       return target > parts
         ? `נכון! ${parts} חלקים ממלאים פס שלם, ועוד ${target - parts} חלקים עוברים לפס הבא.`
-        : `נכון! שני השברים יחד תופסים ${target} מתוך ${parts} חלקים שווים. נותרים ${parts - target} חלקים ריקים.`;
+        : `נכון! שני השברים יחד תופסים ${target} מתוך ${parts} חלקים שווים. ${parts - target === 1 ? "נותר חלק אחד ריק." : `נותרים ${pieces(parts - target)} ריקים.`}`;
     }
     if (answer === parts) return sum
       ? "זה מספר החלקים בפס מלא. בדקו אם שני השברים יחד ממלאים בדיוק פס אחד."
@@ -77,7 +81,7 @@ export function FractionStrips({ sum }: { sum: boolean }) {
       </label>)}
     </fieldset>
     {sum ? <>
-      <p role="status">בפס העליון מסומנים בנקודה {a} מתוך {b} חלקים ובפס התחתון בקו {c} מתוך {d} חלקים.</p>
+      <p role="status">בפס העליון יש {pieces(a)} עם נקודה מתוך {b}. בפס התחתון יש {pieces(c)} עם קו מתוך {d}.</p>
       <Strip parts={b} first={a} /><Strip parts={d} first={0} second={c} />
     </> : <>
       <p role="status">מחלקים כל פס ל־{k} חלקים שווים. מסמנים {n} חלקים לפי הסדר, משמאל לימין.</p>
@@ -91,8 +95,8 @@ export function FractionStrips({ sum }: { sum: boolean }) {
         <Strip parts={parts} first={first} second={Math.min(second, parts-first)} />
         {first + second > parts && <Strip parts={parts} first={0} second={first + second - parts} />}
       </>}
-      <p>{sum ? <>מחלקים את השלם ל־{parts} חלקים שווים. הנקודות תופסות {first} חלקים והקווים עוד {second}. יחד מקבלים <bdi dir="ltr">{first}/{parts} + {second}/{parts} = {first+second}/{parts}</bdi>.{first+second > parts && <> זהו שלם אחד ועוד <bdi dir="ltr">{first+second-parts}/{parts}</bdi>.</>}</>
-        : <>אפשר להרכיב {units} שלמים. נשארו {rest} חלקים מתוך {k} בפס האחרון. בדיקה בחלקים בודדים — <bdi dir="ltr">{units} × {k} + {rest} = {n}</bdi>.</>}</p>
+      <p>{sum ? <>מחלקים את השלם ל־{parts} חלקים שווים. הנקודות תופסות {pieces(first)} והקווים עוד {pieces(second)}. יחד מקבלים <bdi dir="ltr" className={styles.equation}>{first}/{parts} + {second}/{parts} = {first+second}/{parts}</bdi>.{first+second > parts && <> זהו שלם אחד ועוד <bdi dir="ltr">{first+second-parts}/{parts}</bdi>.</>}</>
+        : <>אפשר להרכיב {units} שלמים. בפס האחרון יש {pieces(rest)} מתוך {k}. בדיקה בחלקים בודדים — <bdi dir="ltr">{units} × {k} + {rest} = {n}</bdi>.</>}</p>
     </details>
     <p>{sum ? <Link href="/learn/mixed-number-improper-fraction#fraction-strips">מה עושים כשהסכום גדול משלם?</Link>
       : <Link href="/learn/add-fractions-unlike-denominators#fraction-strips">להעמקה בכיתות ה׳–ו׳ — חיבור שברים עם מכנים שונים</Link>}</p>
