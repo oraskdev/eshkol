@@ -1,5 +1,11 @@
 # KitaAlef · Production, content and SEO acceptance
 
+## הבעה וקריאה בכיתה ו׳ • 16 בדצמבר 2026
+
+[11 דפים ופתרונות](KitaAlef-GRADE-SIX-ARGUMENT-2026-12-16.md) · [שיעור על כתיבת טיעון](https://kitaalef.com/learn/argument-writing-grade-six) · [בדיקות פרסום](../content/completion/grade-six-argument-live.json) · [כיסוי לפי גיל ומקצוע](../content/completion/worksheet-eligible-status.json)
+
+בכל אחת מהרמות בסיס, ביניים והעמקה יש כעת 11 דפים. ביישום יש 31. באיחוד נספרו 31 כתובות שונות. מתוך 2,548 תאי כיסוי מתאימים, 1,322 עומדים ביעד. נותרו 1,226 תאים בחוסר. נבדקו 450 כתובות פעילות וארבע כתובות שהוסרו נשמרו בנפרד. אין אישור אינדוקס פרטני לדפים החדשים.
+
 ## הבעה וקריאה בכיתה ה׳ • 16 בדצמבר 2026
 
 [עשרה דפים ופתרונות](KitaAlef-GRADE-FIVE-OPINION-2026-12-16.md) · [שיעור על עובדה ודעה](https://kitaalef.com/learn/fact-or-opinion-grade-five) · [בדיקות פרסום](../content/completion/grade-five-opinion-live.json) · [כיסוי לפי גיל ומקצוע](../content/completion/worksheet-eligible-status.json)
