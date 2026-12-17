@@ -58,7 +58,7 @@ function Play({ api }: PlayProps) {
   const track = (pos: number) => 4 + (pos / RACE_LENGTH) * 80;
   return (
     <div className="ar">
-      <div className="ar-track" dir="ltr" aria-label={"אתם במקום " + me + " מתוך " + RACE_LENGTH + ". היריב ב־" + Math.floor(rival)}>
+      <div role="img" className="ar-track" dir="ltr" aria-label={"אתם במקום " + me + " מתוך " + RACE_LENGTH + ". היריב ב־" + Math.floor(rival)}>
         <div className="ar-lane"><Car color="#ff5fa2" x={track(me)} spin={stall} /></div>
         <div className="ar-lane"><Car color="#35b8ff" x={track(rival)} /></div>
         <span className="ar-flag" aria-hidden="true" />

@@ -211,7 +211,7 @@
 .sb-bins { display: grid; grid-template-columns: 1fr 1fr; gap: 0.5rem; padding: 0.5rem; }
 .sb-bin { display: grid; justify-items: center; gap: 0.1rem; padding: 0.5rem; min-block-size: 4.5rem; border: 0; border-radius: 1rem; font-size: 1.25rem; font-weight: 900; color: #fff; }
 .sb-bin svg { inline-size: 3rem; fill: rgb(255 255 255 / 0.35); }
-.sb-bin-0 { background: #2fcf6f; box-shadow: 0 4px 0 #1d9a50; }
+.sb-bin-0 { background: #09733f; box-shadow: 0 4px 0 #064a2c; }
 .sb-bin-1 { background: #7c3aed; box-shadow: 0 4px 0 #4f1ba8; }
 .sb-bin:active { transform: translateY(3px); box-shadow: none; }
 @keyframes sb-roll { to { background-position: 0 1rem; } }

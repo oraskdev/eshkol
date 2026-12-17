@@ -53,7 +53,7 @@ function Play({ api }: PlayProps) {
     <div className="wb">
       <p className="ag-prompt wb-clue">{w.clue}</p>
       <div className="ag-bar" aria-hidden="true"><i style={{ inlineSize: (left / SECONDS[api.level]) * 100 + "%" }} /></div>
-      <div className={"wb-slots" + (done ? " is-done" : "")} aria-label={"המילה עד עכשיו: " + placed.map((i) => w.tiles[i]).join("")}>
+      <div role="img" className={"wb-slots" + (done ? " is-done" : "")} aria-label={"המילה עד עכשיו: " + placed.map((i) => w.tiles[i]).join("")}>
         {letters.map((_, i) => (
           <span key={key + "-" + i} className={"wb-slot" + (i < placed.length ? " is-full" : "")}>
             {i < placed.length ? w.tiles[placed[i]] : ""}
