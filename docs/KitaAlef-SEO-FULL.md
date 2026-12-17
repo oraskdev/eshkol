@@ -1,5 +1,11 @@
 # KitaAlef · Production, content and SEO acceptance
 
+## פיזיקה לכיתה ג׳ · תנועה וכוחות · 17 בדצמבר 2026
+
+[דפוסים בתנועה](https://kitaalef.com/learn/motion-repeat-pattern) · [איזון כוחות](https://kitaalef.com/learn/pushes-in-balance) · [קטלוג פיזיקה לכיתה ג׳](https://kitaalef.com/worksheets/grades/3/physics) · [סינון לפי רמה](https://kitaalef.com/worksheets?band=%D7%92&subject=%D7%A4%D7%99%D7%96%D7%99%D7%A7%D7%94) · [דוח הבדיקות](KitaAlef-GRADE-THREE-MOTION-2026-12-17.md) · [נתוני האימות](../content/completion/grade-three-motion-dec17-live.json)
+
+עשרה דפים חדשים ושני שיעורים עלו לאתר. בכל רמה ובאיחוד יש כעת 14 כתובות שונות לעומת ארבע קודם. בדקנו את ארבעים המשימות ואת עשרים עמודי ההדפסה. באתר כולו 1,346 מתוך 2,548 רמות זכאיות הגיעו לעשר כתובות. נותרו 1,202 רמות מתחת ליעד. כל 576 הכתובות הפעילות נשמרו לבדיקת מנועי החיפוש. טרם התקבל אישור אינדוקס פרטני.
+
 [Probability, December 17](KitaAlef-CHANCE-LAB-2026-12-17.md) · [Verification](../content/completion/chance-lab-dec17-live.json). Two existing lessons added 48 checked problems, bringing the total to 4,101. Verified all 40 news editions. Keep 563 live URLs pending provider evidence.
 
 [Search cards, December 17](KitaAlef-SEARCH-CARDS-2026-12-17.md) · [Verification](../content/completion/search-cards-dec17-live.json). Two existing lessons added 48 checked problems, bringing the total to 4,053. Verified all 40 news editions. Keep 561 live URLs pending provider evidence.
