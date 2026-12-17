@@ -1,0 +1,17 @@
+.lab {scroll-margin-top:6rem; margin-block:1.5rem}
+.card {color:#152f51; background:#edf6fb; padding:clamp(10px,2vw,20px); border:1px solid #b8cfe1; border-radius:18px; display:grid; gap:1rem; margin-bottom:1rem}
+.card svg {width:100%; max-width:400px; background:white; border-radius:12px; align-self:center; justify-self:center}
+.card :is(input,select,summary,button) {min-height:44px; font:inherit; cursor:pointer; accent-color:#a33d0a}
+.card :is(button,select) {background:white; border:1px solid #597189; color:#193855; border-radius:9px; padding:4px 10px}
+.card :focus-visible {outline:3px solid #893107; outline-offset:3px}
+.controls input {display:block; width:100%; margin:0}
+.controls label {display:block; margin-top:.6rem}
+.legend,.answer {font-weight:700; display:flex; flex-wrap:wrap; justify-content:space-between; gap:4px; padding:6px; color:#1059ad}
+.legend + .legend {color:#9b3707}
+.answer {border-radius:10px; background:#143a63; color:white; padding:.65rem}
+.answer strong {flex-basis:100%;color:#a7f5da}
+.steps,.mission {background:white; padding:1rem; border-radius:12px; min-width:0}
+.steps > bdi[dir] {display:block; font-weight:700; text-align:center; padding:.4rem 0}
+.mission summary {color:#0d4b88;text-decoration:underline}
+.mission details {margin-bottom:.6rem}
+@media(min-width:760px){.card{grid-template-columns:repeat(2,minmax(0,1fr))}}

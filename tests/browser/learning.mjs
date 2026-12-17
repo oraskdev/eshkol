@@ -1,3 +1,4 @@
+import { verifyLineLab } from "./line-lab.mjs";
 import { verifyChanceLab } from "./chance-lab.mjs";
 import { verifySearchCards } from "./search-cards.mjs";
 import { verifySortingPredictions } from "./sorting-predictions.mjs";
@@ -209,6 +210,7 @@ try {
   await verifySortingPredictions(browser, base);
   await verifySearchCards(browser, base);
   await verifyChanceLab(browser, base);
+  await verifyLineLab(browser, base);
   await verifyCompareRectangles(browser, base);
   await verifyChangeLab(browser, base);
   await verifyMinuteLab(browser, base);
