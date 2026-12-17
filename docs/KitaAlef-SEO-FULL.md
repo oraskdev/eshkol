@@ -1,5 +1,7 @@
 # KitaAlef · Production, content and SEO acceptance
 
+[חדשות החינוך • 17 בדצמבר](KitaAlef-NEWS-2026-12-17.md) · [תיעוד הבדיקות](../content/completion/dec17-news-live.json). עשר כתבות פורסמו בעברית, באנגלית, בערבית וברוסית. כל 40 העמודים מופיעים בהזנות ובשתי מפות החדשות. נבדקו 559 כתובות פעילות. טרם התקבל אישור לאינדוקס הכתבות החדשות.
+
 ## מדעי כדור הארץ לכיתה ג׳ · מזג אוויר ואקלים · 17 בדצמבר 2026
 
 [תרשים מזג אוויר](https://kitaalef.com/learn/weather-season-chart) · [השוואת אקלים](https://kitaalef.com/learn/weather-climate-regions) · [כל דפי העבודה](https://kitaalef.com/worksheets?band=%D7%92&subject=%D7%9E%D7%93%D7%A2%D7%99+%D7%9B%D7%93%D7%95%D7%A8+%D7%94%D7%90%D7%A8%D7%A5) · [דוח הבדיקות](KitaAlef-GRADE-THREE-WEATHER-2026-12-17.md) · [נתוני האימות](../content/completion/grade-three-weather-dec17-live.json)

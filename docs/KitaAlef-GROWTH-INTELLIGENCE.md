@@ -1,5 +1,7 @@
 # KitaAlef Growth Intelligence — implementation and acceptance
 
+[Education news, December 17](KitaAlef-NEWS-2026-12-17.md) · [Verification](../content/completion/dec17-news-live.json). Ten distinct reports and 40 editions verified. December 18 leads remain unpublished. Carry 559 public paths, exclude four withdrawn editions and verify GA4 access and report delivery.
+
 [Sorting and swap predictions, December 16](KitaAlef-SORTING-CHALLENGES-2026-12-16.md) · [Verification](../content/completion/sorting-challenges-dec16-live.json). Two existing lessons added 32 independently checked problems, bringing the total to 4,005. All 40 news editions verified. Keep 507 live URLs pending provider evidence.
 
 [Binary place values and carry, December 16](KitaAlef-BINARY-SWITCHES-2026-12-16.md) · [Verification](../content/completion/binary-switches-dec16-live.json). Two existing lessons added 24 independently checked problems, bringing the total to 3,973. All 40 news editions verified. Keep 505 live URLs pending provider evidence.
