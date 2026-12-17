@@ -139,3 +139,4 @@ body:has(.growth-workspace) .access-launch{display:none}
 .google-summary dd { margin:0; font-size:1.55rem; font-weight:800; font-variant-numeric:tabular-nums; }
 .google-summary small, .google-summary a { display:block; margin-top:.5rem; }
 .google-summary h2 time { white-space:nowrap; }
+.growth-plain{list-style:none;margin:0;padding:0}.growth-plain li{overflow-wrap:anywhere}.growth-accounts td{overflow-wrap:anywhere}
