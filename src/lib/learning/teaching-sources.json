@@ -18996,5 +18996,39 @@
     "url": "https://tealearn.tea.texas.gov/standards/teks-guide/S.3.9.B/1923",
     "checkedAt": "2026-12-17",
     "sourceSha256": "872206a7763415cff98e6dcc48f77b3ff4efe024e1ea28f50a2bde7f9d28a01c"
+  },
+  {
+    "lesson": "animal-group-survival",
+    "sheets": [
+      "bio3-alarm",
+      "bio3-crumb",
+      "bio3-shelter",
+      "bio3-watch",
+      "bio3-pond"
+    ],
+    "issuer": "Next Generation Science Standards",
+    "title": "Third Grade · 3-LS2-1",
+    "scope": "שימוש בראיות כדי להסביר איך קבוצה יכולה לסייע לחבריה לשרוד. מקור להתאמה לכיתה ג׳. הסיפורים והנתונים בדפי העבודה הם דוגמאות מקוריות לתרגול.",
+    "printLabel": "NGSS, Grade 3, 3-LS2-1",
+    "url": "https://www.nextgenscience.org/sites/default/files/3%20combined%20DCI%20standards%206.13.13.pdf#page=4",
+    "checkedAt": "2026-12-17",
+    "sourceSha256": "714e4bbfccc467f8a6baa2dabbb958037e63734047c57eea758d0f2e20273bab"
+  },
+  {
+    "lesson": "plant-growth-evidence",
+    "sheets": [
+      "bio3-ruler",
+      "bio3-leaves",
+      "bio3-labels",
+      "bio3-repeat",
+      "bio3-diary"
+    ],
+    "issuer": "Next Generation Science Standards",
+    "title": "Third Grade · 3-LS3-2",
+    "scope": "בדיקה בעזרת ראיות כיצד תנאי הסביבה עשויים להשפיע על תכונות של צמחים. מקור להתאמה לכיתה ג׳. הסיפורים והנתונים בדפי העבודה הם דוגמאות מקוריות לתרגול.",
+    "printLabel": "NGSS, Grade 3, 3-LS3-2",
+    "url": "https://www.nextgenscience.org/sites/default/files/3%20combined%20DCI%20standards%206.13.13.pdf#page=5",
+    "checkedAt": "2026-12-17",
+    "sourceSha256": "714e4bbfccc467f8a6baa2dabbb958037e63734047c57eea758d0f2e20273bab"
   }
 ]

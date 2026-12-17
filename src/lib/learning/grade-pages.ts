@@ -31,6 +31,7 @@ export const GRADE_SUBJECTS = [
   { slug: "geography", label: "גאוגרפיה", phrase: () => "בגאוגרפיה" },
   { slug: "physics", label: "פיזיקה", phrase: () => "בפיזיקה" },
   { slug: "astronomy", label: "אסטרונומיה", phrase: () => "באסטרונומיה" },
+  { slug: "biology", label: "ביולוגיה", phrase: () => "בביולוגיה" },
   { slug: "arabic", label: "ערבית", phrase: () => "בערבית" },
 ] as const;
 export const MIN_SUBJECT_SHEETS = 8;
