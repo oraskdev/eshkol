@@ -1,5 +1,11 @@
 # KitaAlef · Production, content and SEO acceptance
 
+## ביולוגיה לכיתה ג׳ · חיים בקבוצה וצמיחת שתילים · 17 בדצמבר 2026
+
+[איך קבוצה מסייעת לבעלי חיים](https://kitaalef.com/learn/animal-group-survival) · [תנאי סביבה וצמיחת שתילים](https://kitaalef.com/learn/plant-growth-evidence) · [קטלוג ביולוגיה לכיתה ג׳](https://kitaalef.com/worksheets/grades/3/biology) · [סינון לפי רמה](https://kitaalef.com/worksheets?band=%D7%92&subject=%D7%91%D7%99%D7%95%D7%9C%D7%95%D7%92%D7%99%D7%94) · [דוח הבדיקות](KitaAlef-GRADE-THREE-BIOLOGY-2026-12-17.md) · [נתוני האימות](../content/completion/grade-three-biology-dec17-live.json)
+
+נוספו עשרה דפי עבודה לכיתה ג׳ ושני שיעורים. כל רמה והאיחוד עלו מארבע ל־14 כתובות נפרדות. נפתחו קטלוגים לכיתות ג׳–י״ב לפי מלאי הדפים הקיים. מתוך 2,548 רמות זכאיות נותרו 1,194 מתחת ליעד, מהן 300 ריקות. כל 623 הכתובות הפעילות נבדקו מול האתר. בדיקת האינדוקס הפרטנית ממתינה למכסה הבאה.
+
 [Slope practice and GA4 comparison, December 17](KitaAlef-SLOPE-LAB-2026-12-17.md) · [Verification](../content/completion/slope-lab-dec17-live.json). Two existing lessons added 48 checked problems, bringing the total to 4,197. The national GA4 comparison excludes mismatched daily boundaries. Verified all 40 news editions. Keep 600 live URLs pending provider evidence.
 
 ## אסטרונומיה לכיתה ג׳ · מסלולים וסדר כוכבי הלכת · 17 בדצמבר 2026
