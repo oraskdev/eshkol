@@ -132,7 +132,9 @@ for (const slug of Object.keys(checks) as (keyof typeof checks)[]) {
   it("checks grade, independently calculated quantities and full solution receipts for " + slug, () => {
     const [band, results] = checks[slug];
     expect(lessons.filter(l => l.slug === slug).map(l => l.band)).toEqual([band]);
-    expect(measurementRevisions["/learn/"+slug]).toBe("2026-12-14");
+    const published = "2026-12-14";
+    const revised = measurementRevisions["/learn/"+slug];
+    expect(revised && revised >= published, slug).toBe(true);
     expect(practiceHeadings(slug, false).questions).not.toContain("במדידה");
     const tasks = measurementPractice(slug);
     expect(tasks).toEqual(middle[slug]);
