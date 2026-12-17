@@ -25,7 +25,7 @@ function Pizza({ f }: { f: Fraction }) {
 
 function FractionText({ f }: { f: Fraction }) {
   return (
-    <span className="fp-frac" aria-label={f.n + " חלקי " + f.d}>
+    <span role="img" className="fp-frac" aria-label={f.n + " חלקי " + f.d}>
       <span>{f.n}</span><span>{f.d}</span>
     </span>
   );

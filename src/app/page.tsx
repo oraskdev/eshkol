@@ -6,7 +6,7 @@ import { prisma } from "@/lib/db";
 import { SiteFrame } from "@/components/marketing/SiteFrame";
 import { LegacyContact } from "@/components/marketing/LegacyContact";
 import { findGuide } from "@/lib/activity-guides";
-import { publicMetadata, SITE, OPERATOR, SALES } from "@/lib/public-site";
+import { publicMetadata, SITE, OPERATOR, SALES, BRAND_ALTERNATES } from "@/lib/public-site";
 import { PortalIcon } from "@/components/learning/PortalIcon";
 import { grades } from "@/lib/learning/search";
 import { allResources, resources } from "@/lib/learning/catalog";
@@ -20,8 +20,8 @@ import { localizedMetadata } from "@/lib/i18n/metadata";
 import { arrowOf, NUMBER_LOCALE } from "@/lib/i18n/config";
 const homeMetadata = (t: (s: string) => string) => publicMetadata(
   "/",
-  t("KitaAlef – כל ישראל לומדת | ספריית למידה בעברית"),
-  t("פעילויות, דפי עבודה, מדריכים וכלי למידה מהגן ועד האקדמיה."),
+  t("KitaAlef (Kita Alef) – כל ישראל לומדת | ספריית למידה בעברית"),
+  t("KitaAlef (Kita Alef, כיתה אלף): פעילויות, דפי עבודה, מדריכים, משחקים וכלי למידה בעברית מהגן ועד האקדמיה."),
   {
     url: SITE + "/icons/social-card.webp",
     width: 1200,
@@ -96,10 +96,14 @@ export default async function Home({
             "@type": "WebSite",
             url: SITE,
             name: "KitaAlef",
+            // Google reads these as the site's name variants for brand searches.
+            alternateName: [...BRAND_ALTERNATES, "KitaAlef.com"],
             inLanguage: t.locale,
             publisher: {
               "@type": "Organization",
               name: "KitaAlef",
+              alternateName: BRAND_ALTERNATES,
+              url: SITE,
               legalName: OPERATOR,
               email: SALES,
               logo: SITE + "/icons/icon-512.png",

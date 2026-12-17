@@ -14,6 +14,8 @@ import { PairLab } from "./PairLab";
 import { EqualRows } from "./EqualRows";
 import { JumpLine } from "./JumpLine";
 import { PracticeList } from "./PracticeList";
+import { PracticeBank } from "./PracticeBank";
+import { lessonBank } from "@/lib/learning/practice-bank";
 import { BinarySteps } from "@/components/learning/BinarySteps";
 import { GroupStatistics } from "@/components/learning/GroupStatistics";
 import { RatioLab } from "@/components/learning/RatioLab";
@@ -108,6 +110,7 @@ export default async function ResourcePage({ params }: Props) {
     : pairs ? (r.slug === "even-odd-pairs" ? 1 : 2)
     : tenBridge || jumpLine || equalRows ? 1 : ["א", "ב", "ג", "ד", "ה", "ו"].indexOf(r.band.replace(/׳$/, "")) + 1;
   const practice = practicePrompts(r.slug);
+  const bank = lessonBank(r.slug);
   const explanation=explanations[r.slug];
   const relatedCalculator = instruments.find(tool => tool.lesson?.[0] === r.slug);
   const neighbours = lessonNeighbours(r, allResources());
@@ -330,6 +333,17 @@ export default async function ResourcePage({ params }: Props) {
                 מקור להתאמת המיומנויות לגיל · תוכנית המתמטיקה באנגליה
               </a></p>
             )}
+          </section>
+        )}
+        {bank.items.length > 0 && (
+          <section id="practice-bank" lang="he" dir="rtl" aria-labelledby="practice-bank-title">
+            <h2 id="practice-bank-title">תרגול נוסף עם פתרון מלא</h2>
+            <p>
+              {bank.items.length.toLocaleString("he-IL")} תרגילים בנושאים: {bank.skills.join(", ")}. כתבו תשובה ולחצו על בדיקה.
+              אחרי הבדיקה יופיעו התשובה והפתרון המנומק, ואפשר לעבור לתרגיל אחר.
+            </p>
+            <PracticeBank slug={r.slug} total={bank.items.length}
+              first={{ index: 0, skill: bank.items[0].skill, prompt: bank.items[0].prompt }} />
           </section>
         )}
         {relatedCalculator && <p><Link href={"/tools/"+relatedCalculator.slug}>{relatedCalculator.title} ←</Link></p>}

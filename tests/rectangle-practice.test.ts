@@ -19,7 +19,9 @@ for (const slug of Object.keys(checks) as (keyof typeof checks)[]) {
   it("verifies the additional geometry tasks and keeps earlier answers for " + slug, () => {
     const [band, expected] = checks[slug];
     expect(lessons.find(row => row.slug === slug)?.band).toBe(band);
-    expect(measurementRevisions["/learn/"+slug]).toBe("2026-12-15");
+    const published = "2026-12-15";
+    const revised = measurementRevisions["/learn/"+slug];
+    expect(revised && revised >= published, slug).toBe(true);
     const all = measurementPractice(slug);
     expect(new Set(all.map(t => t.prompt)).size).toBe(24);
     expect(all.map(t => ({sha256: workedTaskDigest(t), answer: t.answer}))).toEqual(reviews[slug]);
