@@ -24,6 +24,8 @@ export function SlopeLab({ perpendicular }: { perpendicular: boolean }) {
     : perpendicular ? "רבע סיבוב מחליף בין אורכי הניצבים והופך סימן אחד. מכפלת השיפועים היא מינוס אחת."
     : "בכל צעד ימינה הגובה " + (y > 0 ? "עולה" : "יורד") + " בקצב קבוע. חלקו את השינוי בגובה במספר הצעדים ימינה.";
   const angle = Math.atan2(-y, x) * 180 / Math.PI;
+  // Extend both lines to the square frame, including diagonal corner points.
+  const edge = model ? 132 * Math.hypot(x, y) / Math.max(x, Math.abs(y)) : 0;
   function reset() {
     setX(3);
     setY(3);
@@ -42,8 +44,8 @@ export function SlopeLab({ perpendicular }: { perpendicular: boolean }) {
           {model && <>
             <path d={`M0 0H${x*24}V${-y*24}Z`} fill="#c3e7fb" stroke="#326087" strokeDasharray="3 3"/>
             <g transform={`rotate(${angle})`}>
-              <path d="M-132 0H132" stroke="#114da3" strokeWidth="3"/>
-              <path d="M0 -132V132" stroke="#a6410c" strokeWidth="3" strokeDasharray="7 4"/>
+              <path d={`M${-edge} 0H${edge}`} stroke="#114da3" strokeWidth="3"/>
+              <path d={`M0 ${-edge}V${edge}`} stroke="#a6410c" strokeWidth="3" strokeDasharray="7 4"/>
               <path d="M0 -13H13V0" stroke="#293852" strokeWidth="2" fill="none"/>
             </g>
             <rect x={-24*y-6} y={-24*x-6} width="12" height="12" rx="2" fill="#a6410c"/>
@@ -63,7 +65,7 @@ export function SlopeLab({ perpendicular }: { perpendicular: boolean }) {
         </div>
       </div>
       <div role="status" aria-atomic="true" className={styles.feedback}>
-        {model && <div>שיפוע כחול ● <bdi>{model.slope}</bdi> · שיפוע כתום ■ <bdi>{model.normal}</bdi></div>}
+        {model && <div><span>שיפוע כחול ● <bdi>{model.slope}</bdi></span><span>שיפוע כתום ■ <bdi>{model.normal}</bdi></span></div>}
         {success && <strong>הצלחתם! </strong>}{explanation}
       </div>
       <details key={task}><summary>רמז לאתגר</summary>{targets[task][1]}</details>

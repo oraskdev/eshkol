@@ -30,6 +30,9 @@ export async function verifySlopeLab(browser, base, capture) {
         await height.fill("-3");
         assert.match(await output.innerText(), /הצלחתם/);
         await mission.selectOption("2");
+        await slope.fill("5");
+        await height.fill("5");
+        assert.ok(await lab.locator("svg g[transform] path").first().evaluate(line => line.getTotalLength() > 2 * Math.hypot(120,120)));
         await height.fill("0");
         assert.match(await output.innerText(), /אופקי/);
         await slope.fill("0");
