@@ -1,5 +1,7 @@
 # KitaAlef · Production, content and SEO acceptance
 
+[Probability, December 17](KitaAlef-CHANCE-LAB-2026-12-17.md) · [Verification](../content/completion/chance-lab-dec17-live.json). Two existing lessons added 48 checked problems, bringing the total to 4,101. Verified all 40 news editions. Keep 563 live URLs pending provider evidence.
+
 [Search cards, December 17](KitaAlef-SEARCH-CARDS-2026-12-17.md) · [Verification](../content/completion/search-cards-dec17-live.json). Two existing lessons added 48 checked problems, bringing the total to 4,053. Verified all 40 news editions. Keep 561 live URLs pending provider evidence.
 
 [חדשות החינוך • 17 בדצמבר](KitaAlef-NEWS-2026-12-17.md) · [תיעוד הבדיקות](../content/completion/dec17-news-live.json). עשר כתבות פורסמו בעברית, באנגלית, בערבית וברוסית. כל 40 העמודים מופיעים בהזנות ובשתי מפות החדשות. נבדקו 559 כתובות פעילות. טרם התקבל אישור לאינדוקס הכתבות החדשות.
