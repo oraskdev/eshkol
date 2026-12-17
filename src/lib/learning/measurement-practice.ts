@@ -11,6 +11,7 @@ import percentages from "./percent-lab-practice.json";
 import tables from "./two-way-practice.json";
 import unions from "./union-practice.json";
 import sorting from "./sorting-practice.json";
+import search from "./search-practice.json";
 import binary from "./binary-practice.json";
 import groups from "./group-statistics-practice.json";
 import ratios from "./ratio-practice.json";
@@ -27,7 +28,7 @@ import displacement from "./displacement-practice.json";
 import scales from "./scale-practice.json";
 import time from "./time-practice.json";
 
-const lessons = { ...middle, ...primary, ...geometry, ...prices, ...money, ...imaging, ...frequency, ...spread, ...sampling, ...percentages, ...tables, ...unions, ...sorting, ...binary, ...groups, ...ratios, ...primes, ...division, ...place, ...decimals, ...fractions, ...displacement, ...scales, ...time, ...gradeThree, ...area, ...perimeter, ...graphs };
+const lessons = { ...middle, ...primary, ...geometry, ...prices, ...money, ...imaging, ...frequency, ...spread, ...sampling, ...percentages, ...tables, ...unions, ...sorting, ...search, ...binary, ...groups, ...ratios, ...primes, ...division, ...place, ...decimals, ...fractions, ...displacement, ...scales, ...time, ...gradeThree, ...area, ...perimeter, ...graphs };
 
 export function measurementPractice(slug: string) {
   return Object.hasOwn(lessons, slug) ? lessons[slug as keyof typeof lessons] : [];
@@ -144,6 +145,7 @@ export function practiceHeadings(slug: string, graph: boolean) {
   if (Object.hasOwn(percentages, slug)) return { questions: "תרגול בחישובי אחוזים", solutions: "פתרונות לתרגול בחישובי אחוזים" };
   if (Object.hasOwn(tables, slug)) return { questions: "תרגול בטבלאות שכיחות", solutions: "פתרונות לתרגול בטבלאות שכיחות" };
   if (Object.hasOwn(unions, slug)) return { questions: "תרגול באיחוד וחיתוך", solutions: "פתרונות לתרגול באיחוד וחיתוך" };
+  if (Object.hasOwn(search, slug)) return { questions: "תרגול בחיפוש ברשימות", solutions: "פתרונות לתרגול בחיפוש ברשימות" };
   if (Object.hasOwn(sorting, slug)) return { questions: "תרגול באלגוריתמים למיון", solutions: "פתרונות לתרגול באלגוריתמים למיון" };
   if (Object.hasOwn(binary, slug)) return { questions: "תרגול במספרים בינאריים", solutions: "פתרונות לתרגול במספרים בינאריים" };
   if (Object.hasOwn(groups, slug)) return { questions: "תרגול בממוצעים ובשכיחויות", solutions: "פתרונות לתרגול בממוצעים ובשכיחויות" };
