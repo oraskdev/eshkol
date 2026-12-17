@@ -1,7 +1,7 @@
 {
   "specification": "Master Completion, Growth Intelligence & Autonomous Operations, sections 1–26",
-  "verifiedAt": "2026-12-17T10:31:27.747763+00:00",
-  "verifiedRelease": "1abf8d70e983f6d2ecfd4a6b80b538c7be71e728",
+  "verifiedAt": "2026-12-17T12:02:39.765032+00:00",
+  "verifiedRelease": "2ef1beb8284c8f66c9f98f7068404a64ea64db0d",
   "worksheetsAutomation": "Automation_e58f29f628588191a7618304ed85e1d5",
   "growthAutomation": "Automation_129a876ce01081918ed3114a92204970",
   "terms": "Coverage pairs without age-matched primary evidence are tracked separately. Public URLs, distinct worked prompts, explanation sections, computer capabilities and provider index membership are different measurements.",
@@ -177,14 +177,14 @@
       "section": "10",
       "requirement": "Worksheet coverage",
       "target": 2548,
-      "verifiedProductionCount": 1350,
-      "remaining": 1198,
-      "qualityVerification": "Grade 3 astronomy met all four targets. Verified 14 distinct URLs across levels. Of 637 eligible pairs, 331 meet all four targets. 1,198 difficulty cells remain below ten including 300 empty cells.",
+      "verifiedProductionCount": 1354,
+      "remaining": 1194,
+      "qualityVerification": "Grade 3 biology met all four targets. Verified 14 distinct URLs across levels. Of 637 eligible pairs, 332 meet all four targets. 1,194 difficulty cells remain below ten including 300 empty cells.",
       "dependencies": "age-matched-source-v1 production API",
       "status": "in_progress",
-      "productionEvidence": "content/completion/grade-three-astronomy-dec17-live.json",
+      "productionEvidence": "content/completion/grade-three-biology-dec17-live.json",
       "nextAction": "Reconcile current release, two branches and live eligible denominator before choosing the next single subject and cohort. Confirm the gap and source before authoring. Recheck all four levels and unique URLs, print and SEO receipts. Preserve separate curriculum holds.",
-      "lastCheckedAt": "2026-12-17T08:55:36.926541+00:00",
+      "lastCheckedAt": "2026-12-17T12:02:39.765032+00:00",
       "inventoryEvidence": "content/completion/worksheet-eligible-status.json",
       "preschoolAudit": {
         "evidence": "content/completion/grade-five-area-live.json",
@@ -528,25 +528,25 @@
     },
     "lessons": {
       "target": 2000,
-      "verifiedProductionCount": 2058,
+      "verifiedProductionCount": 2060,
       "remaining": 0,
-      "qualityVerification": "Two new Grade 3 lessons on orbit models and the order of planets link to five different investigations each.",
+      "qualityVerification": "Two new Grade 3 lessons on animal groups and plant growth link to five different investigations each.",
       "dependencies": "Verified educational resources",
       "status": "met",
-      "productionEvidence": "content/completion/slope-lab-dec17-live.json",
+      "productionEvidence": "content/completion/grade-three-biology-dec17-live.json",
       "nextAction": "Verify current production and complete remaining educational scope",
-      "lastCheckedAt": "2026-12-17T10:31:27.747763+00:00"
+      "lastCheckedAt": "2026-12-17T12:02:39.765032+00:00"
     },
     "worksheets": {
       "target": 5000,
-      "verifiedProductionCount": 5907,
+      "verifiedProductionCount": 5917,
       "remaining": 0,
-      "qualityVerification": "Ten new Grade 3 Hebrew astronomy worksheets. All four stages, protected PDFs, first-page previews, QR destinations and exact Grade 3 filters checked.",
+      "qualityVerification": "Ten new Grade 3 Hebrew biology worksheets. All four stages, protected PDFs, first-page previews, QR destinations and exact Grade 3 filters checked.",
       "dependencies": "Verified educational resources",
       "status": "met",
-      "productionEvidence": "content/completion/grade-three-astronomy-dec17-live.json",
+      "productionEvidence": "content/completion/grade-three-biology-dec17-live.json",
       "nextAction": "Verify current production and complete remaining educational scope",
-      "lastCheckedAt": "2026-12-17T08:55:36.926541+00:00"
+      "lastCheckedAt": "2026-12-17T12:02:39.765032+00:00"
     },
     "toolsAndGames": {
       "target": 300,
@@ -605,14 +605,14 @@
     },
     "publicPagesExcludingNews": {
       "target": 9600,
-      "verifiedProductionCount": 10832,
+      "verifiedProductionCount": 10844,
       "remaining": 0,
-      "qualityVerification": "Current production acceptance count. The ten printables, two new lessons and seven grade catalogs passed live discovery.",
+      "qualityVerification": "Current production acceptance count. The ten printables, two new lessons and ten grade catalogs passed live discovery.",
       "dependencies": "Verified educational resources",
       "status": "met",
-      "productionEvidence": "content/completion/slope-lab-dec17-live.json",
+      "productionEvidence": "content/completion/grade-three-biology-dec17-live.json",
       "nextAction": "Verify current production and complete remaining educational scope",
-      "lastCheckedAt": "2026-12-17T10:31:27.747763+00:00"
+      "lastCheckedAt": "2026-12-17T12:02:39.765032+00:00"
     },
     "reviewedIntents": {
       "target": 824,
@@ -670,7 +670,7 @@
       "lastCheckedAt": "2026-12-13T11:43:04.744Z"
     }
   },
-  "deployment": "dep-dchrapflk1mc738u9ql0",
+  "deployment": "dep-dchskdvlk1mc73907nu0",
   "automationReceipts": [
     {
       "id": "Automation_e58f29f628588191a7618304ed85e1d5",
@@ -2877,7 +2877,7 @@
       "/en/stock-market-for-kids/charts",
       "/ru/stock-market-for-kids/charts"
     ],
-    "nextAction": "Carry 600 activeInspectionPaths in slope-lab-dec17-live.json into the existing quota-limited workflow. Exclude the four withdrawn Córdoba URLs. Preserve QSM and Shenkar holds. Verify GA4 access, signed-in reporting, Bing receipts and report delivery. Recheck December 18 leads before use."
+    "nextAction": "Carry forward 623 activeInspectionPaths in grade-three-biology-dec17-live.json for the existing quota-limited checks. Keep the four withdrawn Córdoba URLs in sourceHolds out of submissions. Retain the QSM source hold. Check the latest growth report for December 18 leads and verify reporting API access and delivery separately."
   },
   "pairLabVerification": {
     "verifiedAt": "2026-12-14T15:26:19.661567+00:00",
@@ -3462,5 +3462,14 @@
     },
     "pendingInspectionCount": 600,
     "pendingInspectionFile": "content/completion/slope-lab-dec17-live.json#activeInspectionPaths"
+  },
+  "gradeThreeBiologyVerification": {
+    "verifiedAt": "2026-12-17T12:02:39.765032+00:00",
+    "release": "2ef1beb8284c8f66c9f98f7068404a64ea64db0d",
+    "report": "docs/KitaAlef-GRADE-THREE-BIOLOGY-2026-12-17.md",
+    "evidence": "content/completion/grade-three-biology-dec17-live.json",
+    "snapshot": "content/completion/worksheet-eligible-status.json",
+    "remainingCells": 1194,
+    "pendingInspectionFile": "content/completion/grade-three-biology-dec17-live.json#activeInspectionPaths"
   }
 }
