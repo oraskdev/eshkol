@@ -5,7 +5,7 @@
 .deck { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: clamp(4px, 1vw, 10px); margin-block: 1rem; }
 .play button { font: inherit; cursor: pointer; border-radius: 12px; min-height: 46px; background: white; color: #16365d; border: 2px solid #315785; }
 .deck button { display: grid; justify-items: center; align-content: center; padding: .5rem 0; gap: .2rem; }
-.deck small { font-size: .78rem; line-height: 1.4; }
+.deck button small { color: inherit; font-size: .78rem; line-height: 1.4; }
 .deck b { font-size: 1.55rem; line-height: 1.25; }
 .deck [aria-disabled=true] { cursor: default; }
 .deck [data-state="נפסל"] { background: #e0e7ee; border: 2px dashed #66788e; }

@@ -1,5 +1,14 @@
 import assert from "node:assert/strict";
 
+// Automated contrast scans may skip aria-disabled cards even though learners
+// still need their positions and states to explain the result.
+async function checkRevealedLabels(lab, state) {
+  const labels = lab.locator(`[data-state="${state}"] small`);
+  const colors = await labels.evaluateAll(nodes => nodes.map(node => getComputedStyle(node).color));
+  assert.equal(colors.length, 2);
+  assert.deepEqual(colors, ["rgb(255, 255, 255)", "rgb(255, 255, 255)"]);
+}
+
 export async function verifySearchCards(browser,base,capture) {
   const page = await browser.newPage({serviceWorkers:"block",reducedMotion:"reduce",hasTouch:true});
   const origin = new URL(base).origin;
@@ -27,10 +36,12 @@ export async function verifySearchCards(browser,base,capture) {
         assert.equal(await lab.getByRole("button", { name: binary ? /מקום 4\s*14\s*נבדק/ : /מקום 1\s*43\s*נבדק/ }).count(), 1);
         assert.equal(await lab.locator('[data-state="נפסל"]').count(),binary ? 3 : 0);
         assert.equal(await page.evaluate(()=>document.documentElement.scrollWidth>innerWidth),false);
+        await checkRevealedLabels(lab, "נבדק");
         await capture?.(page,lab,slug,width,"range");
         for (const pos of binary ? [6,5] : [2,3,4]) await cards.nth(pos-1).tap();
         assert.match(await status.innerText(),binary ? /מצאתם את 20 במקום 5/ : /מצאתם את 7 במקום 4/);
         assert.equal(await lab.locator('[data-state="נמצא"]').count(),1);
+        await checkRevealedLabels(lab, "נמצא");
       }
       await advance.click();
       if (!binary) await advance.click();
