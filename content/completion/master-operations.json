@@ -1,7 +1,7 @@
 {
   "specification": "Master Completion, Growth Intelligence & Autonomous Operations, sections 1–26",
-  "verifiedAt": "2026-12-17T01:04:07.711831+00:00",
-  "verifiedRelease": "659a0b1a1d40dae8e6b228f0aa57a3c3e4a8fc90",
+  "verifiedAt": "2026-12-17T03:02:38.305992+00:00",
+  "verifiedRelease": "5a3a97109282d982daf1a8a53906884d594707c6",
   "worksheetsAutomation": "Automation_e58f29f628588191a7618304ed85e1d5",
   "growthAutomation": "Automation_129a876ce01081918ed3114a92204970",
   "terms": "Coverage pairs without age-matched primary evidence are tracked separately. Public URLs, distinct worked prompts, explanation sections, computer capabilities and provider index membership are different measurements.",
@@ -12,12 +12,12 @@
       "target": "Both active branches, PR 84 and subsequent approved PRs",
       "verifiedProductionCount": null,
       "remaining": "Future independent authoring may create new pending changes",
-      "qualityVerification": "PRs #616 and #617 passed the production build and browser workflow. Both active branches and Render served 659a0b1a before the evidence merge.",
+      "qualityVerification": "PRs #619 and #620 passed the production build and browser tests. Production served the regular merge.",
       "dependencies": "GitHub and Render deployment receipts",
       "status": "verified_release",
-      "productionEvidence": "content/completion/dec17-news-live.json",
+      "productionEvidence": "content/completion/search-cards-dec17-live.json",
       "nextAction": "Review ancestry, preserve publisher changes and merge tested work.",
-      "lastCheckedAt": "2026-12-17T01:04:07.711831+00:00"
+      "lastCheckedAt": "2026-12-17T03:02:38.305992+00:00"
     },
     {
       "section": "2",
@@ -150,13 +150,13 @@
       "requirement": "Educational library",
       "target": "See numerical targets",
       "verifiedProductionCount": null,
-      "remaining": "45,995 worked exercises remaining.",
-      "qualityVerification": "Two existing computer science lessons added 32 checked problems with hints. Verified 56 prompts and solutions across 32 protected pages with QR footers. Interactive card permutations excluded from totals.",
+      "remaining": "45,947 worked exercises remaining.",
+      "qualityVerification": "Two existing computer science lessons gained 48 worked problems and 48 hints. Verified both protected files, 28 pages and their QR footers. The eight interactive rounds earned no additional exercise credit.",
       "dependencies": "Curriculum, sources and editorial proof",
       "status": "in_progress",
-      "productionEvidence": "content/completion/sorting-challenges-dec16-live.json",
+      "productionEvidence": "content/completion/search-cards-dec17-live.json",
       "nextAction": "Continue adding original practice to existing lessons with a documented learning gap. Check each numerical result independently and verify the signed print output.",
-      "lastCheckedAt": "2026-12-16T21:26:19.922692+00:00",
+      "lastCheckedAt": "2026-12-17T03:02:38.305992+00:00",
       "clockReadingEvidence": "content/completion/clock-reading-live.json",
       "lengthExplorerEvidence": "content/completion/length-explorer-live.json",
       "massVolumeLabEvidence": "content/completion/mass-volume-lab-live.json",
@@ -286,12 +286,12 @@
       "target": "Independent verified discovery, publishing, corrections and retractions",
       "verifiedProductionCount": null,
       "remaining": "Verify sustained news publication, correction and retraction runs, source review holds and provider receipts.",
-      "qualityVerification": "Verified 10 reports in all four languages on December 17. Byline, dates, RSS, alternates, 30 images and eight searches passed. December 18 leads remain unpublished.",
+      "qualityVerification": "Ten complete stories remained live in all four languages. Ten December 18 leads were rechecked and remain unpublished.",
       "dependencies": "Official sources and Render scheduler",
       "status": "in_progress",
-      "productionEvidence": "content/completion/dec17-news-live.json",
+      "productionEvidence": "content/completion/search-cards-dec17-live.json",
       "nextAction": "Review repeated evidence failures from official sources. Verify a new report against its publisher and RSS feed when a fresh eligible record passes the existing review.",
-      "lastCheckedAt": "2026-12-17T01:04:07.711831+00:00",
+      "lastCheckedAt": "2026-12-17T03:02:38.305992+00:00",
       "newsHoldsEvidence": "content/completion/division-news-live.json",
       "newsHoldsVerification": "Verified a previously missed Library of Congress teaching article against the first-party feed. Five isolated holds grouped by four reasons without free text. Live privileged verification remains pending.",
       "draftChecksEvidence": "content/completion/primes-draft-live.json",
@@ -323,12 +323,12 @@
       "target": "824 research groups, 4739 phrases and ongoing canonical discovery",
       "verifiedProductionCount": null,
       "remaining": "Open until item-level acceptance",
-      "qualityVerification": "Checked 559 active paths. IndexNow accepted 40/40 editions. Google and Bing indexing remain unverified. Four withdrawn editions returned 404.",
+      "qualityVerification": "Checked 561 open public paths. Four withdrawn URLs returned 404. Await page-level search evidence.",
       "dependencies": "Crawl, keyword review, authorized providers",
       "status": "in_progress",
-      "productionEvidence": "content/completion/dec17-news-live.json",
+      "productionEvidence": "content/completion/search-cards-dec17-live.json",
       "nextAction": "Review provider opportunity data when accessible and preserve canonical intent.",
-      "lastCheckedAt": "2026-12-17T01:04:07.711831+00:00",
+      "lastCheckedAt": "2026-12-17T03:02:38.305992+00:00",
       "lessonNavigationEvidence": "content/completion/sorting-links-live.json",
       "lessonNavigationCheck": "Matched by age, subject and language. Verified canonical links on ten live pages. Ranking and traffic outcomes remain unconfirmed.",
       "lastLessonCheck": "2026-12-12T14:28:51.605237+00:00",
@@ -343,12 +343,12 @@
       "target": 14,
       "verifiedProductionCount": 14,
       "remaining": "Provider read and index evidence and reliable lastmod timestamps for versioned static resources remain open.",
-      "qualityVerification": "Index, 14 content maps and languages validated. News had 160 entries and 48-hour news had 120. All new modification dates matched.",
+      "qualityVerification": "All 14 content maps, languages and index passed. Verified lastmod for two lessons.",
       "dependencies": "Root index and both provider properties",
       "status": "in_progress",
-      "productionEvidence": "content/completion/dec17-news-live.json",
+      "productionEvidence": "content/completion/search-cards-dec17-live.json",
       "nextAction": "Attach verified modification metadata to changed static lessons and confirm provider read evidence when authorized.",
-      "lastCheckedAt": "2026-12-17T01:04:07.711831+00:00",
+      "lastCheckedAt": "2026-12-17T03:02:38.305992+00:00",
       "indexingHistoryEvidence": "content/completion/decimal-grids-live.json",
       "indexingHistoryVerification": "Stored Google snapshots separate indexed, inspected and unchecked URLs. Verified missing dates, empty history, stale totals, zero and unknown counts on an isolated database. Live privileged verification remains pending.",
       "inspectionSectionsEvidence": "content/completion/place-value-live.json",
@@ -368,12 +368,12 @@
       "target": "Public centres, resource screens and both admin experiences",
       "verifiedProductionCount": null,
       "remaining": "Open until item-level acceptance",
-      "qualityVerification": "Four news catalogs and forty articles checked from 320 to 1440 pixels. Standalone Chromium opened the catalog and all four editions of a sample.",
+      "qualityVerification": "Five widths, keyboard, touch, accessibility and installed mode passed on two updated lessons.",
       "dependencies": "Public approval criteria, authenticated screenshots",
       "status": "in_progress",
-      "productionEvidence": "content/completion/dec17-news-live.json",
+      "productionEvidence": "content/completion/search-cards-dec17-live.json",
       "nextAction": "Continue production screenshots and visual comparison on five viewport widths.",
-      "lastCheckedAt": "2026-12-17T01:04:07.711831+00:00",
+      "lastCheckedAt": "2026-12-17T03:02:38.305992+00:00",
       "calendarRangeEvidence": "content/completion/calendar-ranges-live.json",
       "calendarRangeVerification": "Private role tests verified ordered review links for ended schedules. New public date windows, calendar sitemap and print verified live. Live national session still unverified."
     },
@@ -533,9 +533,9 @@
       "qualityVerification": "Two new Grade 3 lessons on seasonal weather and comparing regional climate records link to five different investigations each.",
       "dependencies": "Verified educational resources",
       "status": "met",
-      "productionEvidence": "content/completion/grade-three-weather-dec17-live.json",
+      "productionEvidence": "content/completion/search-cards-dec17-live.json",
       "nextAction": "Verify current production and complete remaining educational scope",
-      "lastCheckedAt": "2026-12-16T23:00:38.416002+00:00"
+      "lastCheckedAt": "2026-12-17T03:02:38.305992+00:00"
     },
     "worksheets": {
       "target": 5000,
@@ -599,9 +599,9 @@
       "qualityVerification": "Live production acceptance count. Source health can change between releases.",
       "dependencies": "Verified educational resources",
       "status": "complete",
-      "productionEvidence": "content/completion/sorting-challenges-dec16-live.json",
+      "productionEvidence": "content/completion/search-cards-dec17-live.json",
       "nextAction": "Verify current production and complete remaining educational scope",
-      "lastCheckedAt": "2026-12-16T21:26:19.922692+00:00"
+      "lastCheckedAt": "2026-12-17T03:02:38.305992+00:00"
     },
     "publicPagesExcludingNews": {
       "target": 9600,
@@ -610,9 +610,9 @@
       "qualityVerification": "Current production acceptance count. The ten printables and two new lessons passed live discovery.",
       "dependencies": "Verified educational resources",
       "status": "met",
-      "productionEvidence": "content/completion/grade-three-weather-dec17-live.json",
+      "productionEvidence": "content/completion/search-cards-dec17-live.json",
       "nextAction": "Verify current production and complete remaining educational scope",
-      "lastCheckedAt": "2026-12-16T23:00:38.416002+00:00"
+      "lastCheckedAt": "2026-12-17T03:02:38.305992+00:00"
     },
     "reviewedIntents": {
       "target": 824,
@@ -638,14 +638,14 @@
     },
     "workedExercises": {
       "target": 50000,
-      "verifiedProductionCount": 4005,
-      "remaining": 45995,
-      "qualityVerification": "Two existing computer science lessons added 32 checked problems with hints. Verified 56 prompts and solutions across 32 protected pages with QR footers. Interactive card permutations excluded from totals.",
+      "verifiedProductionCount": 4053,
+      "remaining": 45947,
+      "qualityVerification": "Two existing computer science lessons gained 48 worked problems and 48 hints. Verified both protected files, 28 pages and their QR footers. The eight interactive rounds earned no additional exercise credit.",
       "dependencies": "Verified educational resources",
       "status": "in_progress",
-      "productionEvidence": "content/completion/sorting-challenges-dec16-live.json",
+      "productionEvidence": "content/completion/search-cards-dec17-live.json",
       "nextAction": "Verify current production and complete remaining educational scope",
-      "lastCheckedAt": "2026-12-16T21:26:19.922692+00:00"
+      "lastCheckedAt": "2026-12-17T03:02:38.305992+00:00"
     },
     "detailedExplanations": {
       "target": 1000,
@@ -670,7 +670,7 @@
       "lastCheckedAt": "2026-12-13T11:43:04.744Z"
     }
   },
-  "deployment": "dep-dchj0rks728c73dq8rvg",
+  "deployment": "dep-dchkomrtqb8s73da4em0",
   "automationReceipts": [
     {
       "id": "Automation_e58f29f628588191a7618304ed85e1d5",
@@ -2877,7 +2877,7 @@
       "/en/stock-market-for-kids/charts",
       "/ru/stock-market-for-kids/charts"
     ],
-    "nextAction": "Carry 559 activeInspectionPaths in dec17-news-live.json into existing quota-limited checks. Exclude the four Córdoba holds. Keep QSM and Shenkar held. Recheck December 18 leads before authoring. Verify reporting API access, signed-in comparisons and report and alert delivery."
+    "nextAction": "Carry 561 activeInspectionPaths in search-cards-dec17-live.json into the existing quota-limited workflow. Exclude the four withdrawn Córdoba URLs. Preserve QSM and Shenkar holds. Verify GA4 access, signed-in reporting, Bing receipts and report delivery. Recheck December 18 leads before use."
   },
   "pairLabVerification": {
     "verifiedAt": "2026-12-14T15:26:19.661567+00:00",
@@ -3376,5 +3376,22 @@
     "pendingInspectionFile": "content/completion/dec17-news-live.json#activeInspectionPaths",
     "pendingInspectionCount": 559,
     "sourceHolds": "content/completion/dec17-news-live.json#sourceHolds"
+  },
+  "searchCardsVerification": {
+    "verifiedAt": "2026-12-17T03:02:38.305992+00:00",
+    "release": "5a3a97109282d982daf1a8a53906884d594707c6",
+    "report": "docs/KitaAlef-SEARCH-CARDS-2026-12-17.md",
+    "evidence": "content/completion/search-cards-dec17-live.json",
+    "creditedExercises": 48,
+    "creditedNewPages": 0,
+    "remainingExercises": 45947,
+    "dailyEditions": {
+      "he": 10,
+      "en": 10,
+      "ar": 10,
+      "ru": 10
+    },
+    "pendingInspectionCount": 561,
+    "pendingInspectionFile": "content/completion/search-cards-dec17-live.json#activeInspectionPaths"
   }
 }
