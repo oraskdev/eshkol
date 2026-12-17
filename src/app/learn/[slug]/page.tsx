@@ -1,3 +1,4 @@
+import { LineLab } from "@/components/learning/LineLab";
 import { ScaleLab } from "@/components/learning/ScaleLab";
 import { scaleShape } from "@/lib/learning/scale-model";
 import { GraphBuilder } from "./GraphBuilder";
@@ -217,6 +218,9 @@ export default async function ResourcePage({ params }: Props) {
         )}
         {(r.slug === "set-union-unique-visitors" || r.slug === "set-union-probability") && (
           <UnionLab key={r.slug} probability={r.slug === "set-union-probability"} />
+        )}
+        {(r.slug === "two-equations-substitution" || r.slug === "two-equations-elimination") && (
+          <LineLab key={r.slug} elimination={r.slug === "two-equations-elimination"} />
         )}
         {(r.slug === "independent-events-at-least-one" || r.slug === "binomial-probability-exactly-k") && (
           <ChanceLab key={r.slug} exact={r.slug === "binomial-probability-exactly-k"} />
