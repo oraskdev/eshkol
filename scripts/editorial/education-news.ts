@@ -20,6 +20,8 @@ const educationFeeds = new Set([
   "press-update-lib-berkeley-edu", "press-news-berkeley-edu",
   "press-news-clemson-edu", "press-showme-missouri-edu",
   "press-news-uga-edu", "press-today-usc-edu",
+  "press-uwm-edu", "press-snexplores-org",
+  "press-leedsunilibrary-wordpress-com", "press-yorku-ca",
 ]);
 function noticeFeed(key: string) {
   return registry.find(
