@@ -1,7 +1,7 @@
 {
   "specification": "Master Completion, Growth Intelligence & Autonomous Operations, sections 1–26",
-  "verifiedAt": "2026-12-17T12:02:39.765032+00:00",
-  "verifiedRelease": "2ef1beb8284c8f66c9f98f7068404a64ea64db0d",
+  "verifiedAt": "2026-12-17T15:32:24.367599+00:00",
+  "verifiedRelease": "e5dc133282a2dcec4b93d3fef30ba7ace12f6945",
   "worksheetsAutomation": "Automation_e58f29f628588191a7618304ed85e1d5",
   "growthAutomation": "Automation_129a876ce01081918ed3114a92204970",
   "terms": "Coverage pairs without age-matched primary evidence are tracked separately. Public URLs, distinct worked prompts, explanation sections, computer capabilities and provider index membership are different measurements.",
@@ -12,12 +12,12 @@
       "target": "Both active branches, PR 84 and subsequent approved PRs",
       "verifiedProductionCount": null,
       "remaining": "Future independent authoring may create new pending changes",
-      "qualityVerification": "PR #630 passed the production build and browser tests. Production served the regular merge.",
+      "qualityVerification": "Regular merges for the area lab and subsequent practice changes are verified on production.",
       "dependencies": "GitHub and Render deployment receipts",
       "status": "verified_release",
-      "productionEvidence": "content/completion/slope-lab-dec17-live.json",
+      "productionEvidence": "content/completion/area-bank-dec17-live.json",
       "nextAction": "Review ancestry, preserve publisher changes and merge tested work.",
-      "lastCheckedAt": "2026-12-17T10:31:27.747763+00:00"
+      "lastCheckedAt": "2026-12-17T15:32:24.367599+00:00"
     },
     {
       "section": "2",
@@ -69,12 +69,12 @@
       "target": "Consented aggregates across supported dimensions and periods",
       "verifiedProductionCount": null,
       "remaining": "Verify the real GA4 property and dashboard under a production super-admin account. Reconcile timezone, attribution and consent coverage.",
-      "qualityVerification": "Only compare GA4 views over identical closed reporting windows. Tested four synthetic clock scenarios at five widths. API access and production signed-in measurements still need verification.",
+      "qualityVerification": "Compare GA4 page views and active users independently by closed property days. Tested four synthetic clock scenarios at five widths. API access and production signed-in measurements still need verification.",
       "dependencies": "First-party consented events",
       "status": "in_progress",
-      "productionEvidence": "content/completion/slope-lab-dec17-live.json",
+      "productionEvidence": "content/completion/mosaic-lab-dec17-live.json",
       "nextAction": "Drill down into aggregate acquisition and registration signals and validate attribution from real consented data.",
-      "lastCheckedAt": "2026-12-17T10:31:27.747763+00:00",
+      "lastCheckedAt": "2026-12-17T13:34:23.268336+00:00",
       "ga4TimingEvidence": "content/completion/time-intervals-live.json",
       "ga4TimingVerification": "Report check timestamp, time-zone boundary checks and sampling and threshold flags tested locally. Live GA4 data remains unverified.",
       "dailyChartEvidence": "content/completion/fraction-groups-live.json",
@@ -150,13 +150,13 @@
       "requirement": "Educational library",
       "target": "See numerical targets",
       "verifiedProductionCount": null,
-      "remaining": "0. All numerical library targets met on release 1151c29; worked exercises 53,490 accepted against 50,000.",
-      "qualityVerification": "48 checked Hebrew slope problems with hints and protected solutions. The graph settings and three challenges receive no extra exercise credit.",
+      "remaining": "All numerical library targets met. Curriculum review, exercise variety and eligible worksheet coverage continue.",
+      "qualityVerification": "The original 4,197 exercises, 48 independently checked area tasks in #634 and 49,245 verified practice problems from #636 count once. Checked one actual prompt and response on each of 113 live lesson panels. #638 fixed grading and metadata with zero extra exercise credit.",
       "dependencies": "Curriculum, sources and editorial proof",
       "status": "verified_release",
-      "productionEvidence": "content/completion/slope-lab-dec17-live.json",
-      "nextAction": "Continue adding original practice to existing lessons with a documented learning gap. Check each numerical result independently and verify the signed print output.",
-      "lastCheckedAt": "2026-12-17T14:20:00+00:00",
+      "productionEvidence": "content/completion/area-bank-dec17-live.json",
+      "nextAction": "Sample learner-facing skills and grade suitability. Preserve the separate worksheet track.",
+      "lastCheckedAt": "2026-12-17T15:32:24.367599+00:00",
       "clockReadingEvidence": "content/completion/clock-reading-live.json",
       "lengthExplorerEvidence": "content/completion/length-explorer-live.json",
       "massVolumeLabEvidence": "content/completion/mass-volume-lab-live.json",
@@ -260,12 +260,12 @@
       "target": 300,
       "verifiedProductionCount": 302,
       "remaining": 0,
-      "qualityVerification": "The dashboard inventory includes 302 tools and games. The homepage and games directory match all 32 distinct playable links.",
+      "qualityVerification": "Verified 43 distinct games in the catalog and homepage. Started, paused and resumed all 19 recent arcade games at mobile and desktop widths.",
       "dependencies": "Interaction tests and production access",
       "status": "in_progress",
-      "productionEvidence": "content/completion/dec14-growth-recovery.json",
+      "productionEvidence": "content/completion/area-bank-dec17-live.json",
       "nextAction": "Retain individual play checks separately from the live tools and games inventory. Review the remaining untested interactions and accessibility.",
-      "lastCheckedAt": "2026-12-14T13:03:13.838813+00:00",
+      "lastCheckedAt": "2026-12-17T15:32:24.367599+00:00",
       "inventoryEvidence": "content/completion/campus-planning-live.json"
     },
     {
@@ -290,9 +290,9 @@
       "qualityVerification": "Ten complete stories remained live in all four languages. Ten December 18 leads were rechecked and remain unpublished.",
       "dependencies": "Official sources and Render scheduler",
       "status": "in_progress",
-      "productionEvidence": "content/completion/slope-lab-dec17-live.json",
+      "productionEvidence": "content/completion/mosaic-lab-dec17-live.json",
       "nextAction": "Review repeated evidence failures from official sources. Verify a new report against its publisher and RSS feed when a fresh eligible record passes the existing review.",
-      "lastCheckedAt": "2026-12-17T10:31:27.747763+00:00",
+      "lastCheckedAt": "2026-12-17T13:34:23.268336+00:00",
       "newsHoldsEvidence": "content/completion/division-news-live.json",
       "newsHoldsVerification": "Verified a previously missed Library of Congress teaching article against the first-party feed. Five isolated holds grouped by four reasons without free text. Live privileged verification remains pending.",
       "draftChecksEvidence": "content/completion/primes-draft-live.json",
@@ -324,12 +324,12 @@
       "target": "824 research groups, 4739 phrases and ongoing canonical discovery",
       "verifiedProductionCount": null,
       "remaining": "Open until item-level acceptance",
-      "qualityVerification": "Checked 600 open public paths. Four withdrawn URLs returned 404. Await page-level search evidence.",
+      "qualityVerification": "Checked 708 public paths and the homepage separately and kept four withdrawn articles out of the inspection list. Google and Bing index status remains open.",
       "dependencies": "Crawl, keyword review, authorized providers",
       "status": "in_progress",
-      "productionEvidence": "content/completion/slope-lab-dec17-live.json",
+      "productionEvidence": "content/completion/area-bank-dec17-live.json",
       "nextAction": "Review provider opportunity data when accessible and preserve canonical intent.",
-      "lastCheckedAt": "2026-12-17T10:31:27.747763+00:00",
+      "lastCheckedAt": "2026-12-17T15:32:24.367599+00:00",
       "lessonNavigationEvidence": "content/completion/sorting-links-live.json",
       "lessonNavigationCheck": "Matched by age, subject and language. Verified canonical links on ten live pages. Ranking and traffic outcomes remain unconfirmed.",
       "lastLessonCheck": "2026-12-12T14:28:51.605237+00:00",
@@ -343,13 +343,13 @@
       "requirement": "Automatic sitemaps",
       "target": 14,
       "verifiedProductionCount": 14,
-      "remaining": "Provider read and index evidence and reliable lastmod timestamps for versioned static resources remain open.",
-      "qualityVerification": "All 14 content maps, languages and index passed. Verified lastmod for two lessons.",
+      "remaining": "Search provider inspection receipts for individual URLs and review of remaining static revision dates.",
+      "qualityVerification": "Sitemap index, 14 regular maps and the 48-hour News map passed. All 113 practice lessons now report the December 17 revision.",
       "dependencies": "Root index and both provider properties",
       "status": "in_progress",
-      "productionEvidence": "content/completion/slope-lab-dec17-live.json",
+      "productionEvidence": "content/completion/area-bank-dec17-live.json",
       "nextAction": "Attach verified modification metadata to changed static lessons and confirm provider read evidence when authorized.",
-      "lastCheckedAt": "2026-12-17T10:31:27.747763+00:00",
+      "lastCheckedAt": "2026-12-17T15:32:24.367599+00:00",
       "indexingHistoryEvidence": "content/completion/decimal-grids-live.json",
       "indexingHistoryVerification": "Stored Google snapshots separate indexed, inspected and unchecked URLs. Verified missing dates, empty history, stale totals, zero and unknown counts on an isolated database. Live privileged verification remains pending.",
       "inspectionSectionsEvidence": "content/completion/place-value-live.json",
@@ -372,9 +372,9 @@
       "qualityVerification": "Five widths, keyboard, touch, accessibility and installed mode passed on two updated lessons.",
       "dependencies": "Public approval criteria, authenticated screenshots",
       "status": "in_progress",
-      "productionEvidence": "content/completion/slope-lab-dec17-live.json",
+      "productionEvidence": "content/completion/mosaic-lab-dec17-live.json",
       "nextAction": "Continue production screenshots and visual comparison on five viewport widths.",
-      "lastCheckedAt": "2026-12-17T10:31:27.747763+00:00",
+      "lastCheckedAt": "2026-12-17T13:34:23.268336+00:00",
       "calendarRangeEvidence": "content/completion/calendar-ranges-live.json",
       "calendarRangeVerification": "Private role tests verified ordered review links for ended schedules. New public date windows, calendar sitemap and print verified live. Live national session still unverified."
     },
@@ -473,12 +473,12 @@
       "target": "Build, tests, live captures, full crawler, PWA, admin and public evidence",
       "verifiedProductionCount": null,
       "remaining": "Authorized production dashboard capture, provider outcomes, physical devices and unverified flows remain open.",
-      "qualityVerification": "See linked release receipts and documented gaps",
+      "qualityVerification": "Verified geometry on mobile and desktop, installed Chromium, signed download controls and anonymous dashboard denials. Real-device and authenticated super-admin verification remain open.",
       "dependencies": "Current release and authorized production session",
       "status": "in_progress",
-      "productionEvidence": "docs/evidence/KitaAlef-measurement-previews.zip",
+      "productionEvidence": "content/completion/area-bank-dec17-live.json",
       "nextAction": "Attach production receipts and identify credentials or environments still needed.",
-      "lastCheckedAt": "2026-12-13T11:43:04.744Z",
+      "lastCheckedAt": "2026-12-17T15:32:24.367599+00:00",
       "calendarRangeEvidence": "content/completion/calendar-ranges-live.json",
       "calendarRangeVerification": "Private role tests verified ordered review links for ended schedules. New public date windows, calendar sitemap and print verified live. Live national session still unverified.",
       "budgetPracticeEvidence": "content/completion/paired-views-budget-live.json",
@@ -523,9 +523,9 @@
       "qualityVerification": "Production acceptance counts for the verified release. Sitemap counts and unreviewed publications are excluded from acceptance.",
       "dependencies": "Verified educational resources",
       "status": "met",
-      "productionEvidence": "content/completion/dec14-growth-recovery.json",
+      "productionEvidence": "content/completion/area-bank-dec17-live.json",
       "nextAction": "Verify current production and complete remaining educational scope",
-      "lastCheckedAt": "2026-12-14T13:03:13.838813+00:00"
+      "lastCheckedAt": "2026-12-17T15:32:24.367599+00:00"
     },
     "lessons": {
       "target": 2000,
@@ -534,9 +534,9 @@
       "qualityVerification": "Two new Grade 3 lessons on animal groups and plant growth link to five different investigations each.",
       "dependencies": "Verified educational resources",
       "status": "met",
-      "productionEvidence": "content/completion/grade-three-biology-dec17-live.json",
+      "productionEvidence": "content/completion/area-bank-dec17-live.json",
       "nextAction": "Verify current production and complete remaining educational scope",
-      "lastCheckedAt": "2026-12-17T12:02:39.765032+00:00"
+      "lastCheckedAt": "2026-12-17T15:32:24.367599+00:00"
     },
     "worksheets": {
       "target": 5000,
@@ -545,31 +545,31 @@
       "qualityVerification": "Ten new Grade 3 Hebrew biology worksheets. All four stages, protected PDFs, first-page previews, QR destinations and exact Grade 3 filters checked.",
       "dependencies": "Verified educational resources",
       "status": "met",
-      "productionEvidence": "content/completion/grade-three-biology-dec17-live.json",
+      "productionEvidence": "content/completion/area-bank-dec17-live.json",
       "nextAction": "Verify current production and complete remaining educational scope",
-      "lastCheckedAt": "2026-12-17T12:02:39.765032+00:00"
+      "lastCheckedAt": "2026-12-17T15:32:24.367599+00:00"
     },
     "toolsAndGames": {
       "target": 300,
-      "verifiedProductionCount": 302,
+      "verifiedProductionCount": 313,
       "remaining": 0,
       "qualityVerification": "Production acceptance counts for the verified release. Sitemap counts and unreviewed publications are excluded from acceptance.",
       "dependencies": "Verified educational resources",
       "status": "complete",
-      "productionEvidence": "content/completion/dec14-growth-recovery.json",
+      "productionEvidence": "content/completion/area-bank-dec17-live.json",
       "nextAction": "Verify current production and complete remaining educational scope",
-      "lastCheckedAt": "2026-12-14T13:03:13.838813+00:00"
+      "lastCheckedAt": "2026-12-17T15:32:24.367599+00:00"
     },
     "games": {
       "target": 30,
-      "verifiedProductionCount": 32,
+      "verifiedProductionCount": 43,
       "remaining": 0,
       "qualityVerification": "Production acceptance counts for the verified release. Sitemap counts and unreviewed publications are excluded from acceptance.",
       "dependencies": "Verified educational resources",
       "status": "complete",
-      "productionEvidence": "content/completion/dec14-growth-recovery.json",
+      "productionEvidence": "content/completion/area-bank-dec17-live.json",
       "nextAction": "Verify current production and complete remaining educational scope",
-      "lastCheckedAt": "2026-12-14T13:03:13.838813+00:00"
+      "lastCheckedAt": "2026-12-17T15:32:24.367599+00:00"
     },
     "calendarPages": {
       "target": 100,
@@ -578,9 +578,9 @@
       "qualityVerification": "Resource-level acceptance receipts and live catalogue; further review tracked separately",
       "dependencies": "Verified educational resources",
       "status": "complete",
-      "productionEvidence": "content/completion/ga4-days-geometry-live.json",
+      "productionEvidence": "content/completion/area-bank-dec17-live.json",
       "nextAction": "Verify current production and complete remaining educational scope",
-      "lastCheckedAt": "2026-12-13T11:43:04.744Z"
+      "lastCheckedAt": "2026-12-17T15:32:24.367599+00:00"
     },
     "institutions": {
       "target": 40,
@@ -589,31 +589,31 @@
       "qualityVerification": "Resource-level acceptance receipts and live catalogue; further review tracked separately",
       "dependencies": "Verified educational resources",
       "status": "complete",
-      "productionEvidence": "content/completion/ga4-days-geometry-live.json",
+      "productionEvidence": "content/completion/area-bank-dec17-live.json",
       "nextAction": "Verify current production and complete remaining educational scope",
-      "lastCheckedAt": "2026-12-13T11:43:04.744Z"
+      "lastCheckedAt": "2026-12-17T15:32:24.367599+00:00"
     },
     "healthyNewsSources": {
       "target": 100,
-      "verifiedProductionCount": 102,
+      "verifiedProductionCount": 103,
       "remaining": 0,
       "qualityVerification": "Live production acceptance count. Source health can change between releases.",
       "dependencies": "Verified educational resources",
       "status": "complete",
-      "productionEvidence": "content/completion/slope-lab-dec17-live.json",
+      "productionEvidence": "content/completion/area-bank-dec17-live.json",
       "nextAction": "Verify current production and complete remaining educational scope",
-      "lastCheckedAt": "2026-12-17T10:31:27.747763+00:00"
+      "lastCheckedAt": "2026-12-17T15:32:24.367599+00:00"
     },
     "publicPagesExcludingNews": {
       "target": 9600,
-      "verifiedProductionCount": 10844,
+      "verifiedProductionCount": 10855,
       "remaining": 0,
       "qualityVerification": "Current production acceptance count. The ten printables, two new lessons and ten grade catalogs passed live discovery.",
       "dependencies": "Verified educational resources",
       "status": "met",
-      "productionEvidence": "content/completion/grade-three-biology-dec17-live.json",
+      "productionEvidence": "content/completion/area-bank-dec17-live.json",
       "nextAction": "Verify current production and complete remaining educational scope",
-      "lastCheckedAt": "2026-12-17T12:02:39.765032+00:00"
+      "lastCheckedAt": "2026-12-17T15:32:24.367599+00:00"
     },
     "reviewedIntents": {
       "target": 824,
@@ -622,9 +622,9 @@
       "qualityVerification": "Resource-level acceptance receipts and live catalogue; further review tracked separately",
       "dependencies": "Verified educational resources",
       "status": "complete",
-      "productionEvidence": "content/completion/ga4-days-geometry-live.json",
+      "productionEvidence": "content/completion/area-bank-dec17-live.json",
       "nextAction": "Verify current production and complete remaining educational scope",
-      "lastCheckedAt": "2026-12-13T11:43:04.744Z"
+      "lastCheckedAt": "2026-12-17T15:32:24.367599+00:00"
     },
     "reviewedPhrases": {
       "target": 4739,
@@ -633,20 +633,20 @@
       "qualityVerification": "Resource-level acceptance receipts and live catalogue; further review tracked separately",
       "dependencies": "Verified educational resources",
       "status": "complete",
-      "productionEvidence": "content/completion/ga4-days-geometry-live.json",
+      "productionEvidence": "content/completion/area-bank-dec17-live.json",
       "nextAction": "Verify current production and complete remaining educational scope",
-      "lastCheckedAt": "2026-12-13T11:43:04.744Z"
+      "lastCheckedAt": "2026-12-17T15:32:24.367599+00:00"
     },
     "workedExercises": {
       "target": 50000,
-      "verifiedProductionCount": 4197,
-      "remaining": 45803,
-      "qualityVerification": "48 checked Hebrew slope problems with hints and protected solutions. The graph settings and three challenges receive no extra exercise credit.",
+      "verifiedProductionCount": 53490,
+      "remaining": 0,
+      "qualityVerification": "The original 4,197 exercises, 48 independently checked area tasks in #634 and 49,245 verified practice problems from #636 count once. Checked one actual prompt and response on each of 113 live lesson panels. #638 fixed grading and metadata with zero extra exercise credit.",
       "dependencies": "Verified educational resources",
-      "status": "in_progress",
-      "productionEvidence": "content/completion/slope-lab-dec17-live.json",
-      "nextAction": "Verify current production and complete remaining educational scope",
-      "lastCheckedAt": "2026-12-17T10:31:27.747763+00:00"
+      "status": "met",
+      "productionEvidence": "content/completion/area-bank-dec17-live.json",
+      "nextAction": "Sample age fit, clarity and mathematical variety in each skill. Preserve the independent solver and repeat delivery checks on revision.",
+      "lastCheckedAt": "2026-12-17T15:32:24.367599+00:00"
     },
     "detailedExplanations": {
       "target": 1000,
@@ -655,9 +655,9 @@
       "qualityVerification": "Verified two new worked examples on print resolution and compression with independent checks of dimensions and storage totals.",
       "dependencies": "Verified educational resources",
       "status": "complete",
-      "productionEvidence": "content/completion/ga4-days-geometry-live.json",
+      "productionEvidence": "content/completion/area-bank-dec17-live.json",
       "nextAction": "Verify current production and complete remaining educational scope",
-      "lastCheckedAt": "2026-12-13T11:43:04.744Z"
+      "lastCheckedAt": "2026-12-17T15:32:24.367599+00:00"
     },
     "calendarAndInstitutionPages": {
       "target": 300,
@@ -666,12 +666,12 @@
       "qualityVerification": "300 unique sets of dates and titles. Checked the canonical, caption, official links and all 2,885 rows against the live release. For the twelve additions, verified 168 rows against 13 source publications and checked all twelve A4 prints.",
       "dependencies": "Verified educational resources",
       "status": "met",
-      "productionEvidence": "content/completion/ga4-days-geometry-live.json",
+      "productionEvidence": "content/completion/area-bank-dec17-live.json",
       "nextAction": "Review changed schedules and source failures. Keep the current 300 distinct calendars useful and revisit expired entries.",
-      "lastCheckedAt": "2026-12-13T11:43:04.744Z"
+      "lastCheckedAt": "2026-12-17T15:32:24.367599+00:00"
     }
   },
-  "deployment": "dep-dchskdvlk1mc73907nu0",
+  "deployment": "dep-dchvh78uv8cc73839kvg",
   "automationReceipts": [
     {
       "id": "Automation_e58f29f628588191a7618304ed85e1d5",
@@ -2884,7 +2884,7 @@
       "/en/stock-market-for-kids/charts",
       "/ru/stock-market-for-kids/charts"
     ],
-    "nextAction": "Carry forward 623 activeInspectionPaths in grade-three-biology-dec17-live.json for the existing quota-limited checks. Keep the four withdrawn Córdoba URLs in sourceHolds out of submissions. Retain the QSM source hold. Check the latest growth report for December 18 leads and verify reporting API access and delivery separately."
+    "nextAction": "Carry 731 activeInspectionPaths from area-bank-dec17-live.json. Four withdrawn Córdoba editions remain excluded. Keep Al-Qasemi and Shenkar held. Recheck GA4 access, report delivery and quota-limited URL inspection."
   },
   "pairLabVerification": {
     "verifiedAt": "2026-12-14T15:26:19.661567+00:00",
@@ -3478,5 +3478,39 @@
     "snapshot": "content/completion/worksheet-eligible-status.json",
     "remainingCells": 1194,
     "pendingInspectionFile": "content/completion/grade-three-biology-dec17-live.json#activeInspectionPaths"
+  },
+  "mosaicLabVerification": {
+    "verifiedAt": "2026-12-17T13:34:23.268336+00:00",
+    "release": "376d8fc20fd3cc8518d91d17ec86a2c70f04ee97",
+    "report": "docs/KitaAlef-MOSAIC-LAB-2026-12-17.md",
+    "evidence": "content/completion/mosaic-lab-dec17-live.json",
+    "creditedExercises": 48,
+    "creditedNewPages": 0,
+    "remainingExercises": 45755,
+    "dailyEditions": {
+      "he": 10,
+      "en": 10,
+      "ar": 10,
+      "ru": 10
+    },
+    "pendingInspectionCount": 625,
+    "pendingInspectionFile": "content/completion/mosaic-lab-dec17-live.json#activeInspectionPaths"
+  },
+  "areaBankVerification": {
+    "verifiedAt": "2026-12-17T15:32:24.367599+00:00",
+    "release": "e5dc133282a2dcec4b93d3fef30ba7ace12f6945",
+    "report": "docs/KitaAlef-MOSAIC-LAB-2026-12-17.md",
+    "evidence": "content/completion/area-bank-dec17-live.json",
+    "totalWorkedExercises": 53490,
+    "creditedNewPages": 0,
+    "remainingExercises": 0,
+    "dailyEditions": {
+      "he": 10,
+      "en": 10,
+      "ar": 10,
+      "ru": 10
+    },
+    "pendingInspection": 731,
+    "nextAction": "Carry 731 activeInspectionPaths from area-bank-dec17-live.json. Four withdrawn Córdoba editions remain excluded. Keep Al-Qasemi and Shenkar held. Recheck GA4 access, report delivery and quota-limited URL inspection."
   }
 }
