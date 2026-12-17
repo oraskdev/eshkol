@@ -1,0 +1,98 @@
+"use client";
+import { useRef, useState } from "react";
+import { defineGame, type PlayProps } from "../engine/types";
+import { useCountdown, useKeys } from "../engine/hooks";
+import { nextLetterOk, wordRound, type WordRound } from "@/lib/games/hebrew";
+import "./games.css";
+
+const SECONDS = [25, 25, 30];
+
+function Play({ api }: PlayProps) {
+  const used = useRef<string[]>([]);
+  const [w, setW] = useState<WordRound>(() => { const r = wordRound(api.level, Math.random); used.current.push(r.word); return r; });
+  const [placed, setPlaced] = useState<number[]>([]);
+  const [shake, setShake] = useState<number | null>(null);
+  const [key, setKey] = useState(0);
+  const letters = [...w.word];
+  const done = placed.length === letters.length;
+
+  function next() {
+    const r = wordRound(api.level, Math.random, used.current);
+    used.current.push(r.word);
+    setW(r);
+    setPlaced([]);
+    setKey((k) => k + 1);
+  }
+  const left = useCountdown(SECONDS[api.level], !api.paused && !done, () => {
+    api.miss("המילה הייתה " + w.word);
+    next();
+  }, key);
+
+  function tap(i: number) {
+    if (api.paused || done || placed.includes(i)) return;
+    if (nextLetterOk(w.word, placed.length, w.tiles[i])) {
+      api.sfx("tap");
+      const p = [...placed, i];
+      setPlaced(p);
+      if (p.length === letters.length) {
+        api.hit(10 + letters.length * 2 + Math.round(left / 2), { x: 50, y: 40 });
+        window.setTimeout(() => { api.roundDone("בניתם את המילה " + w.word + "!"); next(); }, api.reducedMotion ? 300 : 1000);
+      }
+    } else {
+      setShake(i);
+      api.miss("זו לא האות הבאה");
+      window.setTimeout(() => setShake(null), 400);
+    }
+  }
+  useKeys((e) => {
+    const i = w.tiles.findIndex((t, j) => t === e.key && !placed.includes(j));
+    if (i >= 0) { e.preventDefault(); tap(i); }
+  }, !api.paused);
+
+  return (
+    <div className="wb">
+      <p className="ag-prompt wb-clue">{w.clue}</p>
+      <div className="ag-bar" aria-hidden="true"><i style={{ inlineSize: (left / SECONDS[api.level]) * 100 + "%" }} /></div>
+      <div className={"wb-slots" + (done ? " is-done" : "")} aria-label={"המילה עד עכשיו: " + placed.map((i) => w.tiles[i]).join("")}>
+        {letters.map((_, i) => (
+          <span key={key + "-" + i} className={"wb-slot" + (i < placed.length ? " is-full" : "")}>
+            {i < placed.length ? w.tiles[placed[i]] : ""}
+          </span>
+        ))}
+      </div>
+      <div className="wb-tiles" role="group" aria-label="אותיות לבחירה">
+        {w.tiles.map((t, i) => (
+          <button
+            key={key + "-" + i}
+            type="button"
+            className={"wb-tile" + (placed.includes(i) ? " is-used" : "") + (shake === i ? " is-wrong" : "")}
+            style={{ animationDelay: i * 0.05 + "s" }}
+            onClick={() => tap(i)}
+            disabled={placed.includes(i)}
+            aria-label={"האות " + t}
+          >
+            {t}
+          </button>
+        ))}
+      </div>
+      <p className="wb-help">בוחרים אותיות לפי הסדר, מימין לשמאל</p>
+    </div>
+  );
+}
+
+export default defineGame({
+  slug: "hebrew-word-builder",
+  title: "בונים מילים",
+  howTo: "קראו את הרמז ובנו את המילה: הקישו על האותיות לפי הסדר, מהאות הראשונה (מימין) ועד האחרונה.",
+  controls: "הקישו על אות, או הקלידו אותה במקלדת עברית.",
+  levels: [
+    { name: "קל", hint: "מילים של 2–3 אותיות" },
+    { name: "בינוני", hint: "4 אותיות ושתי אותיות מיותרות" },
+    { name: "מאתגר", hint: "מילים ארוכות ואותיות מיותרות" },
+  ],
+  lives: 3,
+  rounds: () => 6,
+  roundLabel: "מילה",
+  theme: ["#7c3aed", "#ffc531"],
+  Play,
+});
