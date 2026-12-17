@@ -150,13 +150,13 @@
       "requirement": "Educational library",
       "target": "See numerical targets",
       "verifiedProductionCount": null,
-      "remaining": "45,755 worked exercises remaining.",
-      "qualityVerification": "48 checked Hebrew area problems with hints and protected solutions. The grid settings and six challenges receive no extra exercise credit.",
+      "remaining": "0. All numerical library targets met on release 1151c29; worked exercises 53,490 accepted against 50,000.",
+      "qualityVerification": "48 checked Hebrew slope problems with hints and protected solutions. The graph settings and three challenges receive no extra exercise credit.",
       "dependencies": "Curriculum, sources and editorial proof",
-      "status": "in_progress",
-      "productionEvidence": "content/completion/mosaic-lab-dec17-live.json",
+      "status": "verified_release",
+      "productionEvidence": "content/completion/slope-lab-dec17-live.json",
       "nextAction": "Continue adding original practice to existing lessons with a documented learning gap. Check each numerical result independently and verify the signed print output.",
-      "lastCheckedAt": "2026-12-17T13:34:23.268336+00:00",
+      "lastCheckedAt": "2026-12-17T14:20:00+00:00",
       "clockReadingEvidence": "content/completion/clock-reading-live.json",
       "lengthExplorerEvidence": "content/completion/length-explorer-live.json",
       "massVolumeLabEvidence": "content/completion/mass-volume-lab-live.json",
@@ -171,7 +171,8 @@
       "ratioNewsEvidence": "content/completion/ratios-news-live.json",
       "groupStatisticsEvidence": "content/completion/group-statistics-live.json",
       "binaryStorageEvidence": "content/completion/binary-storage-live.json",
-      "sortingLinksEvidence": "content/completion/sorting-links-live.json"
+      "sortingLinksEvidence": "content/completion/sorting-links-live.json",
+      "practiceBankEvidence": "content/completion/practice-bank-live.json"
     },
     {
       "section": "10",
@@ -1331,6 +1332,12 @@
       "merge": "ce3f9c3",
       "scope": "22 official calendars: Ministry science olympiads (biology/chemistry, CS/math, physics/young team, biotech), StartCup, Star Challenge, middle-school science-tech events, RAMA Tnufa assessments (elementary, grade 9) and surveys, gifted identification and retest, Ron Vardi gifted centre grades 4/6, Bar-Ilan security-forces cohorts (3), Technion math placement courses, BGU Haredi mechina, Mahat HVAC/chemical/sound spring 2027, TAU medical innovation, Bloomfield Young Scientists; three entries dropped (Hebrew/Gregorian deadline contradiction, estimated-only exam dates, near-duplicate cohort)",
       "verified": "/calendars/moe-olympiad-physics-young-team-2027, /calendars/rama-tnufa-elementary-5787, /calendars/moe-gifted-identification-5787, /calendars/young-scientists-bloomfield-2027, /calendars/bgu-haredi-mechina-5787 200 and in sitemaps/calendar.xml; dropped slug 404; calendarAndInstitutionPages remaining 62 on release ce3f9c3"
+    },
+    {
+      "pr": "https://github.com/oraskdev/eshkol/pull/636",
+      "merge": "1151c29",
+      "scope": "Practice bank: 49,245 deterministic worked exercises in 47 maths skill families on 113 existing lessons, each re-solved by an independent Python checker; answer-first panel on lesson pages; progress counts only checker-verified exact text",
+      "verified": "Live on 1151c29: progress API workedExercises accepted 53,490 (target 50,000), remaining 0 for every target; #practice-bank present on sampled lessons; discovery check passed on 4 lesson paths"
     }
   ],
   "hostingPlan": {

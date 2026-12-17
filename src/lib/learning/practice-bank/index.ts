@@ -68,11 +68,12 @@ function normalise(text: string) {
 }
 
 function asNumber(text: string): number | null {
-  const t = text.replace(/\s+/g, "").replace(",", ".");
+  // A space between the whole part and the numerator changes the value.
+  const t = text.replace(/\s*\/\s*/g, "/").replace(",", ".");
   if (/^-?\d+(\.\d+)?$/.test(t)) return Number(t);
   const f = /^(-?\d+)\/(\d+)$/.exec(t);
   if (f && Number(f[2]) !== 0) return Number(f[1]) / Number(f[2]);
-  const m = /^(\d+) (\d+)\/(\d+)$/.exec(text.trim().replace(/\s*ו־?\s*/, " ").replace(/\s+/g, " "));
+  const m = /^(\d+)(?:\s+|\s*ו־?\s*)(\d+)\/(\d+)$/.exec(t);
   if (m && Number(m[3]) !== 0) return Number(m[1]) + Number(m[2]) / Number(m[3]);
   return null;
 }
@@ -81,7 +82,7 @@ function asNumber(text: string): number | null {
 export function checkResponse(item: BankItem, response: string) {
   const want = normalise(item.value), got = normalise(response);
   if (!got) return false;
-  if (got.replace(/\s/g, "") === want.replace(/\s/g, "")) return true;
+  if (got === want) return true;
   if (/שארית/.test(want)) {
     const w = want.match(/-?\d+/g), g = got.match(/-?\d+/g);
     return !!w && !!g && g.length === 2 && w[0] === g[0] && w[1] === g[1];

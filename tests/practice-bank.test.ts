@@ -69,10 +69,34 @@ describe("generated practice bank", () => {
     expect(checkResponse(add, "")).toBe(false);
   });
 
+  it("preserves the whole part in mixed numbers in Hebrew and numeric notation", () => {
+    const mixed = familyItems("mixed-to-improper").filter(item => item.params._dir === "to-mixed");
+    expect(mixed.length).toBeGreaterThan(0);
+    for (const item of mixed) {
+      const numerator = Number(item.params.top), d = Number(item.params.d);
+      const w = Math.floor(numerator / d), n = numerator % d;
+      expect(checkResponse(item, `${w} ו־${n}/${d}`)).toBe(true);
+      expect(checkResponse(item, `${w} ${n} / ${d}`)).toBe(true);
+      expect(checkResponse(item, `${numerator}/${d}`)).toBe(true);
+      expect(checkResponse(item, `${w}${n}/${d}`)).toBe(Number(`${w}${n}`) === numerator);
+      expect(checkResponse(item, `${w} ${n}/0`)).toBe(false);
+    }
+    const whole = familyItems("add-across-ten")[0];
+    expect(checkResponse(whole, whole.value.split("").join(" "))).toBe(false);
+  });
+
   it("returns the combined bank for a lesson in a stable order", () => {
     const a = lessonBank("make-ten-bridge-addition"), b = lessonBank("make-ten-bridge-addition");
     expect(a.items.length).toBeGreaterThan(0);
     expect(a.items.map((i) => i.prompt)).toEqual(b.items.map((i) => i.prompt));
     expect(lessonBank("no-such-lesson").items).toEqual([]);
   });
+});
+
+it("keeps every lesson revision at least as recent as the practice bank release", async () => {
+  const { measurementRevisions } = await import("../src/lib/learning/measurement-revisions");
+  for (const slug of bankLessons()) {
+    const date = measurementRevisions["/learn/" + slug];
+    expect(date && date >= "2026-12-17", slug).toBe(true);
+  }
 });
