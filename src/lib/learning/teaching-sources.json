@@ -18928,5 +18928,39 @@
     "url": "https://www.nextgenscience.org/sites/default/files/3%20combined%20DCI%20standards%206.13.13.pdf#page=7",
     "checkedAt": "2026-12-16",
     "sourceSha256": "714e4bbfccc467f8a6baa2dabbb958037e63734047c57eea758d0f2e20273bab"
+  },
+  {
+    "lesson": "motion-repeat-pattern",
+    "sheets": [
+      "motion-swing",
+      "motion-bowl",
+      "motion-beacon",
+      "motion-train",
+      "motion-wheel"
+    ],
+    "issuer": "Next Generation Science Standards",
+    "title": "איפה תהיה הנדנדה ברגע הבא? דפוסים בתנועה",
+    "scope": "שימוש בדפוסים שנצפו בתנועה לחיזוי תנועה עתידית. תקן אמריקאי לכיתה ג׳ משמש לבדיקת התאמת הגיל. המצבים והנתונים נכתבו להדגמה ואינם תוצאות מחקר.",
+    "printLabel": "NGSS Grade 3, 3-PS2-2, p. 2",
+    "url": "https://www.nextgenscience.org/sites/default/files/3%20combined%20DCI%20standards%206.13.13.pdf#page=2",
+    "checkedAt": "2026-12-17",
+    "sourceSha256": "714e4bbfccc467f8a6baa2dabbb958037e63734047c57eea758d0f2e20273bab"
+  },
+  {
+    "lesson": "pushes-in-balance",
+    "sheets": [
+      "motion-cart",
+      "motion-ribbons",
+      "motion-sail",
+      "motion-track",
+      "motion-fair"
+    ],
+    "issuer": "Next Generation Science Standards",
+    "title": "מתי דחיפות ומשיכות מתאזנות?",
+    "scope": "בדיקת ההשפעה של כוחות מאוזנים ולא מאוזנים על תנועת גופים. תקן אמריקאי לכיתה ג׳ משמש לבדיקת התאמת הגיל. המצבים והנתונים נכתבו להדגמה ואינם תוצאות מחקר.",
+    "printLabel": "NGSS Grade 3, 3-PS2-1, p. 2",
+    "url": "https://www.nextgenscience.org/sites/default/files/3%20combined%20DCI%20standards%206.13.13.pdf#page=2",
+    "checkedAt": "2026-12-17",
+    "sourceSha256": "714e4bbfccc467f8a6baa2dabbb958037e63734047c57eea758d0f2e20273bab"
   }
 ]
