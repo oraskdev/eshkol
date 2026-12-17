@@ -1,0 +1,78 @@
+import { createHash } from "node:crypto";
+import { describe, expect, it, vi } from "vitest";
+
+vi.mock("server-only", () => ({}));
+
+import { allResources } from "../src/lib/learning/catalog";
+import { bankDigest, bankFamilies, bankLessons, checkResponse, familyItems, lessonBank } from "../src/lib/learning/practice-bank";
+import { acceptedBankDigests } from "../src/lib/learning/practice-bank/accepted";
+import report from "../content/completion/practice-bank-answers.json";
+
+describe("generated practice bank", () => {
+  it("attaches every family to lessons that exist in the catalogue", () => {
+    const published = new Set(allResources().map((r) => r.slug));
+    const missing = bankLessons().filter((slug) => !published.has(slug));
+    expect(missing).toEqual([]);
+  });
+
+  it("produces each family's full count, with unique prompts and no broken text", () => {
+    const prompts = new Set<string>();
+    for (const family of bankFamilies) {
+      const items = familyItems(family.id);
+      expect(items.length, family.id).toBe(family.count);
+      for (const item of items) {
+        expect(prompts.has(item.prompt), item.prompt).toBe(false);
+        prompts.add(item.prompt);
+        for (const text of [item.prompt, item.answer, item.why]) expect(text).not.toMatch(/undefined|NaN|Infinity|\[object/);
+      }
+    }
+    expect(prompts.size).toBeGreaterThanOrEqual(46000);
+  });
+
+  it("is deterministic: regenerating gives exactly the exercises the independent checker verified", () => {
+    // If a generator changes, rerun scripts/practice-bank/export.ts and verify.py to refresh the digests.
+    for (const family of bankFamilies) {
+      const accepted = acceptedBankDigests(family.id);
+      const items = familyItems(family.id);
+      expect(accepted.size, family.id).toBe(items.length);
+      for (const item of items) expect(accepted.has(bankDigest(item)), `${family.id} #${item.index}`).toBe(true);
+    }
+    expect(report.verified).toBe(report.exercises);
+  });
+
+  it("uses the same digest serialisation as the Python checker", () => {
+    const item = familyItems("add-across-ten")[0];
+    const full = createHash("sha256").update(JSON.stringify([item.prompt, item.answer, item.why])).digest("hex");
+    expect(bankDigest(item)).toBe(full.slice(0, 16));
+  });
+
+  it("accepts equivalent learner responses and rejects wrong ones", () => {
+    const one = (family: string) => familyItems(family)[0];
+    const fr = one("add-unlike-fractions");
+    expect(checkResponse(fr, fr.value)).toBe(true);
+    const [n, d] = fr.value.split("/").map(Number);
+    if (d) expect(checkResponse(fr, `${n * 2}/${d * 2}`)).toBe(true);
+    const rem = one("division-with-remainder");
+    const [q, r] = rem.value.match(/\d+/g)!;
+    expect(checkResponse(rem, `${q} שארית ${r}`)).toBe(true);
+    expect(checkResponse(rem, `${q} ${r}`)).toBe(true);
+    expect(checkResponse(rem, `${Number(q) + 1} ${r}`)).toBe(false);
+    const add = one("add-across-ten");
+    expect(checkResponse(add, add.value + " ")).toBe(true);
+    expect(checkResponse(add, String(Number(add.value) + 1))).toBe(false);
+    const factors = one("prime-factorization");
+    expect(checkResponse(factors, factors.value.split("×").reverse().join(" × "))).toBe(true);
+    const time = one("elapsed-minutes");
+    expect(checkResponse(time, time.value)).toBe(true);
+    const mid = one("midpoint-endpoint");
+    expect(checkResponse(mid, mid.value.replace(",", ", "))).toBe(true);
+    expect(checkResponse(add, "")).toBe(false);
+  });
+
+  it("returns the combined bank for a lesson in a stable order", () => {
+    const a = lessonBank("make-ten-bridge-addition"), b = lessonBank("make-ten-bridge-addition");
+    expect(a.items.length).toBeGreaterThan(0);
+    expect(a.items.map((i) => i.prompt)).toEqual(b.items.map((i) => i.prompt));
+    expect(lessonBank("no-such-lesson").items).toEqual([]);
+  });
+});

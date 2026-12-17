@@ -9,6 +9,7 @@
     "start:prod": "node scripts/release-backup.mjs && prisma migrate deploy && tsx prisma/bootstrap.ts && tsx scripts/editorial/publish-guides.ts && node scripts/serve.mjs",
     "typecheck": "tsc --noEmit",
     "test": "vitest run",
+    "practice-bank:verify": "tsx scripts/practice-bank/export.ts /tmp/practice-bank.jsonl && python3 -I scripts/practice-bank/verify.py /tmp/practice-bank.jsonl content/completion/practice-bank-answers.json",
     "db:migrate": "prisma migrate dev",
     "db:deploy": "prisma migrate deploy",
     "db:seed": "tsx prisma/seed.ts",
