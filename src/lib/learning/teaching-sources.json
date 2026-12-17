@@ -19030,5 +19030,35 @@
     "url": "https://www.nextgenscience.org/sites/default/files/3%20combined%20DCI%20standards%206.13.13.pdf#page=5",
     "checkedAt": "2026-12-17",
     "sourceSha256": "714e4bbfccc467f8a6baa2dabbb958037e63734047c57eea758d0f2e20273bab"
+  },
+  {
+    "lesson": "map-compass-neighbours",
+    "sheets": [
+      "geo3-post",
+      "geo3-detour",
+      "geo3-meeting"
+    ],
+    "issuer": "Department for Education",
+    "title": "Geography programmes of study · Key stages 1 and 2",
+    "scope": "שימוש בכיווני השמיים לתיאור מקום ומסלול על מפה. התאמה לכיתה ג׳ לפי מיומנויות מפה בבית הספר היסודי באנגליה. המפות והסיפורים בדפים דמיוניים.",
+    "printLabel": "DfE, Geography KS1–2",
+    "url": "https://www.gov.uk/government/publications/national-curriculum-in-england-geography-programmes-of-study/national-curriculum-in-england-geography-programmes-of-study",
+    "checkedAt": "2026-12-17",
+    "sourceSha256": "3cf14dacb3ef20388eaa0cd3c1772816d119169ab8c0cdf8976bafeab5edb790"
+  },
+  {
+    "lesson": "map-symbols-and-keys",
+    "sheets": [
+      "geo3-water",
+      "geo3-island",
+      "geo3-keys"
+    ],
+    "issuer": "Department for Education",
+    "title": "Geography programmes of study · Key stages 1 and 2",
+    "scope": "קריאת סימנים ומקרא כדי לזהות מקומות ולתאר יחסים ביניהם. התאמה לכיתה ג׳ לפי מיומנויות מפה בבית הספר היסודי באנגליה. המפות והסיפורים בדפים דמיוניים.",
+    "printLabel": "DfE, Geography KS1–2",
+    "url": "https://www.gov.uk/government/publications/national-curriculum-in-england-geography-programmes-of-study/national-curriculum-in-england-geography-programmes-of-study",
+    "checkedAt": "2026-12-17",
+    "sourceSha256": "3cf14dacb3ef20388eaa0cd3c1772816d119169ab8c0cdf8976bafeab5edb790"
   }
 ]
