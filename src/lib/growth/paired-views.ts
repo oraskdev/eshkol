@@ -1,3 +1,4 @@
+import { measurementWindow } from "./measurement-window";
 import { ga4EndDay, type GaDay } from "./ga4";
 import type { trafficDays } from "./traffic-days";
 
@@ -11,7 +12,7 @@ export function pairedViews(
 ) {
   const byDate = new Map(local.map(day => [day.day, day]));
   const gaps: { date: string; google: number; site: number; delta: number }[] = [];
-  const result = { included: 0, google: 0, site: 0, hidden: 0, missing: 0, open: 0, unknown: 0 };
+  const result = { included: 0, google: 0, site: 0, hidden: 0, missing: 0, open: 0, unknown: 0, shifted: 0, example: "" };
   for (const day of days) {
     const site = byDate.get(day.date);
     const boundary = ga4EndDay(day.date, checkedAt, zone);
@@ -20,6 +21,14 @@ export function pairedViews(
     else if (day.state === "suppressed" || site?.status === "suppressed") result.hidden++;
     else if (day.state !== "visible" || site?.status !== "visible" || site.views === null) result.missing++;
     else {
+      // Matching labels can cover different hours, including on DST transition days.
+      const window = measurementWindow(day.date, zone);
+      if (!window) { result.unknown++; continue; }
+      if (!window.same) {
+        result.shifted++;
+        result.example ||= day.date;
+        continue;
+      }
       result.included++;
       result.google += day.counts.views;
       result.site += site.views;

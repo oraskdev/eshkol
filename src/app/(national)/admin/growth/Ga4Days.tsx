@@ -91,7 +91,7 @@ export function Ga4Days({ days, local, checkedAt, timeZone }: {
       </> : <p>אין בטווח תאריך שאפשר לאשר שהסתיים לפי שעון הנכס.</p>}
     </section>
     <section aria-labelledby="paired-views-title" id="paired-views">
-      <h3 id="paired-views-title">צפיות בתאריכים שהסתיימו בשני הדוחות</h3>
+      <h3 id="paired-views-title">צפיות בימים מלאים עם שעות מדידה זהות</h3>
       {paired.included > 0 ? <>
         <p>תאריכים עם נתונים גלויים בשני הדוחות · <strong>{paired.included} מתוך {days.length}</strong></p>
         <p>צפיות לפי Google · <strong>{paired.google.toLocaleString("he-IL")}</strong>
@@ -114,11 +114,16 @@ export function Ga4Days({ days, local, checkedAt, timeZone }: {
           </>}
         </div>
         <p className="growth-muted">אלו צפיות בדפים. ביקור אחד יכול לכלול כמה צפיות.
-          תאריכי Google נקבעים לפי שעון הנכס ותאריכי האתר לפי UTC. גם באותו תאריך שעות המדידה עשויות להיות שונות.
+          ההשוואה כוללת רק ימים שהתחילו והסתיימו באותו רגע בשעון הנכס ובשעון UTC.
           ייתכנו עדכונים מאוחרים בדוח של Google.</p>
-      </> : <p>אין תאריכים שהסתיימו עם נתונים גלויים בשני הדוחות.</p>}
+      </> : <p>אין ימים מלאים עם נתונים גלויים ושעות מדידה זהות בשני הדוחות.</p>}
+      {paired.shifted > 0 && <>
+        <p>ב־{paired.shifted} תאריכים שעות המדידה שונות. הוצאנו ימים אלה מחישוב הפערים.
+          בטבלה למטה אפשר לראות את הנתונים של כל מקור בנפרד.</p>
+        <ComparisonHours date={paired.example} timeZone={timeZone} />
+      </>}
       {paired.unknown > 0 ? <p>לא ניתן לקבוע אילו ימים הסתיימו ללא אזור זמן תקין של הנכס.</p> :
-        paired.included < days.length && <p className="growth-muted">
+        paired.open + paired.hidden + paired.missing > 0 && <p className="growth-muted">
           מחוץ להשוואה · ימים שטרם הסתיימו {paired.open} · נתונים מוסתרים {paired.hidden} · נתונים חסרים {paired.missing}
         </p>}
     </section>

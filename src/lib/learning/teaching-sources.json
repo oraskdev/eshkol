@@ -2523,8 +2523,8 @@
     "scope": "המקור מגדיר שיפוע כיחס בין השינוי האנכי לשינוי האופקי ומציג את נוסחת השיפוע. הנתונים נכתבו לתרגול.",
     "printLabel": "OpenStax Elementary Algebra 2e, 4.4 Understand Slope of a Line",
     "url": "https://openstax.org/books/elementary-algebra-2e/pages/4-4-understand-slope-of-a-line",
-    "checkedAt": "2026-12-05",
-    "sourceSha256": "fed99d31aa509ad05dd4310c590f13673bb63b444562bd86f464467659415ced"
+    "checkedAt": "2026-12-17",
+    "sourceSha256": "3d955ed515c798259d192f997318d5522a424dfebed6b31809cac1609ae864fb"
   },
   {
     "lesson": "two-equations-substitution",
@@ -14593,13 +14593,13 @@
   {
     "lesson": "perpendicular-slopes-negative-reciprocal",
     "sheets": [],
-    "issuer": "ויקיפדיה",
-    "title": "Perpendicular",
-    "scope": "הערך מגדיר ישרים מאונכים ומציין שבמישור שני ישרים יוצרים זווית ישרה כאשר מכפלת השיפועים שלהם היא מינוס 1. השרטוט על נייר משבצות, הדוגמה עם משוואת הישר והשאלה נכתבו לתרגול.",
-    "printLabel": "Wikipedia (English), Perpendicular",
-    "url": "https://en.wikipedia.org/wiki/Perpendicular",
-    "checkedAt": "2026-12-06",
-    "sourceSha256": "17ae0bfcf42949e16d7ceaddcd79291e0c7ad54f12e13f8219198476b8726648"
+    "issuer": "OpenStax",
+    "title": "מציאת משוואת ישר מאונך",
+    "scope": "הפרק מלמד איך למצוא משוואת ישר המאונך לישר נתון ועובר בנקודה נתונה. התרשים, הנתונים והתרגילים נכתבו לתרגול.",
+    "printLabel": "OpenStax Elementary Algebra 2e, 4.6 Find the Equation of a Line",
+    "url": "https://openstax.org/books/elementary-algebra-2e/pages/4-6-find-the-equation-of-a-line",
+    "checkedAt": "2026-12-17",
+    "sourceSha256": "3488a34b8aba40853ee2ce4f53c5f116b22afeb33c8ba3f4b17149ba58c92287"
   },
   {
     "lesson": "cone-volume-third-of-cylinder",

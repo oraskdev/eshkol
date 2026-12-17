@@ -1,0 +1,18 @@
+.lab {
+  color:#152c49; background:#f4f8fc; border:1px solid #b5cde3; border-radius:20px;
+  padding:clamp(12px,3vw,24px); margin:24px auto; scroll-margin-top:90px; line-height:1.55;
+}
+.lab h2 { margin:0; color:#122b50; }
+.board { display:grid; grid-template-columns:minmax(0,1fr) minmax(0,1fr); gap:20px; align-items:center; }
+.board svg { width:100%; max-width:390px; justify-self:center; background:white; border-radius:14px; direction:ltr; }
+.controls { display:grid; min-width:0; gap:8px; }
+.controls label { min-width:0; font-weight:bold; }
+.controls :is(input,select,button) { display:block; min-width:0; width:100%; min-height:44px; margin:0; font:inherit; accent-color:#134f9c; }
+.controls :is(button,select) { color:#14365e; background:white; border:1px solid #476888; border-radius:10px; padding:6px; cursor:pointer; }
+.controls button { color:white; background:#124789; }
+.feedback { padding:12px; margin-top:16px; background:#dcecfb; border-radius:12px; }
+.feedback div { font-weight:bold; margin-bottom:4px; }
+.lab summary,.lab a { display:block; padding-block:10px; min-height:44px; cursor:pointer; color:#0d447f; text-decoration:underline; }
+.lab summary { display:list-item; }
+.lab :focus-visible { outline:3px solid #9c360b; outline-offset:2px; }
+@media (max-width:680px) { .board { grid-template-columns:minmax(0,1fr); gap:12px; } }
