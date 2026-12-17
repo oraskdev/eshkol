@@ -58,7 +58,7 @@ function Play({ api }: PlayProps) {
             type="button"
             className={"hn-peg" + (held === p ? " is-held" : "") + (bad === p ? " is-bad" : "") + (p === 2 ? " is-goal" : "")}
             onClick={() => tapPeg(p)}
-            aria-label={"העמוד " + PEG_NAMES[p] + " (מקש " + (p + 1) + "), " + (peg.length ? "טבעות: " + peg.join(", ") : "ריק")}
+            aria-label={p + 1 + " · העמוד " + PEG_NAMES[p] + ", " + (peg.length ? "טבעות: " + peg.join(", ") : "ריק")}
           >
             <span className="hn-pole" aria-hidden="true" />
             <span className="hn-stack" aria-hidden="true">
@@ -70,7 +70,7 @@ function Play({ api }: PlayProps) {
                 />
               ))}
             </span>
-            <span className="hn-key" aria-hidden="true">{p + 1}</span>
+            <span className="hn-key">{p + 1}</span>
           </button>
         ))}
       </div>

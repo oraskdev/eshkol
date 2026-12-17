@@ -46,7 +46,7 @@ function Play({ api }: PlayProps) {
       <div className="ag-prompt lr-card">
         תפסו את האות <b className="lr-target">{r.target}</b>
         <small>{r.name} · {r.hint}</small>
-        <span className="lr-dots" aria-label={caught + " מתוך " + PER_ROUND}>
+        <span role="img" className="lr-dots" aria-label={caught + " מתוך " + PER_ROUND}>
           {Array.from({ length: PER_ROUND }, (_, i) => <i key={i} className={i < caught ? "is-on" : ""} />)}
         </span>
       </div>
