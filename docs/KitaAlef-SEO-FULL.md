@@ -1,5 +1,7 @@
 # KitaAlef · Production, content and SEO acceptance
 
+[Linear systems, December 17](KitaAlef-SYSTEMS-LAB-2026-12-17.md) · [Verification](../content/completion/systems-lab-dec17-live.json). Two existing lessons added 48 checked problems, bringing the total to 4,149. Verified all 40 news editions. Keep 579 live URLs pending provider evidence.
+
 ## פיזיקה לכיתה ג׳ · תנועה וכוחות · 17 בדצמבר 2026
 
 [דפוסים בתנועה](https://kitaalef.com/learn/motion-repeat-pattern) · [איזון כוחות](https://kitaalef.com/learn/pushes-in-balance) · [קטלוג פיזיקה לכיתה ג׳](https://kitaalef.com/worksheets/grades/3/physics) · [סינון לפי רמה](https://kitaalef.com/worksheets?band=%D7%92&subject=%D7%A4%D7%99%D7%96%D7%99%D7%A7%D7%94) · [דוח הבדיקות](KitaAlef-GRADE-THREE-MOTION-2026-12-17.md) · [נתוני האימות](../content/completion/grade-three-motion-dec17-live.json)
