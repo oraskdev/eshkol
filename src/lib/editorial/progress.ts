@@ -29,6 +29,8 @@ import areaChecks from "../../../content/completion/grade-three-area-answers.jso
 import gradeThreeChecks from "../../../content/completion/grade-three-measurement-answers.json";
 import { hasVerifiedWorksheetTask, workedTaskDigest } from "./verified-worksheet-tasks";
 import { measurementPractice } from "@/lib/learning/measurement-practice";
+import { bankDigest, bankFamilies, familyItems } from "@/lib/learning/practice-bank";
+import { acceptedBankDigests } from "@/lib/learning/practice-bank/accepted";
 import timeChecks from "../../../content/completion/time-practice-answers.json";
 import scaleChecks from "../../../content/completion/scale-practice-answers.json";
 import displacementChecks from "../../../content/completion/displacement-practice-answers.json";
@@ -241,6 +243,17 @@ export async function editorialProgress() {
       prompts.add(normalized);
       const digest = workedTaskDigest({ prompt, answer, why });
       if (accepted.has(digest)) verifiedPrompts.add(normalized);
+    }
+  }
+  // Generated practice bank: counted only for families attached to a published lesson,
+  // and verified only when the independent checker's digest matches the exact text.
+  for (const family of bankFamilies) {
+    if (!family.lessons.some((slug) => publishedLessons.has(slug))) continue;
+    const accepted = acceptedBankDigests(family.id);
+    for (const item of familyItems(family.id)) {
+      const normalized = item.prompt.normalize("NFC").replace(/\s+/g, " ").trim();
+      prompts.add(normalized);
+      if (accepted.has(bankDigest(item))) verifiedPrompts.add(normalized);
     }
   }
   const counts = {

@@ -1,0 +1,82 @@
+.bank {
+  border: 1px solid #d9d4e2;
+  border-radius: 12px;
+  padding: 1rem;
+  display: grid;
+  gap: 0.75rem;
+  max-width: 100%;
+}
+.meta {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  gap: 0.5rem;
+  font-size: 0.9rem;
+  color: #5d566b;
+  margin: 0;
+}
+.prompt {
+  font-size: 1.15rem;
+  line-height: 1.6;
+  margin: 0;
+  overflow-wrap: anywhere;
+}
+.form {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.5rem;
+}
+.form label {
+  font-weight: 600;
+}
+.form input {
+  flex: 1 1 8rem;
+  min-width: 0;
+  font-size: 1.1rem;
+  padding: 0.45rem 0.6rem;
+  border: 1px solid #918b9a;
+  border-radius: 8px;
+}
+.form button,
+.next {
+  font: inherit;
+  padding: 0.45rem 1rem;
+  border-radius: 8px;
+  border: 1px solid #4b3f72;
+  background: #4b3f72;
+  color: #fff;
+  cursor: pointer;
+}
+.next {
+  justify-self: start;
+  background: transparent;
+  color: #4b3f72;
+}
+.form button:disabled,
+.next:disabled {
+  opacity: 0.55;
+  cursor: default;
+}
+.right,
+.wrong {
+  border-radius: 8px;
+  padding: 0.75rem;
+  overflow-wrap: anywhere;
+}
+.right {
+  background: #e8f5ec;
+}
+.wrong {
+  background: #fdf1e6;
+}
+.right p,
+.wrong p {
+  margin: 0.35rem 0 0;
+}
+.why span {
+  font-weight: 600;
+}
+.error {
+  color: #a3262a;
+}
