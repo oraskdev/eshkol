@@ -1,8 +1,27 @@
 "use client";
 
 import { useRef, useState } from "react";
-import { isolateMath } from "@/lib/learning/math-direction";
 import styles from "./practice-bank.module.css";
+
+// Keep each mathematical run (numbers, x, brackets, operators, coordinates) in
+// left-to-right order inside the Hebrew sentence.
+const NUMBER = "-?\\d+(?:\\.\\d+)?(?:/\\d+)?";
+const TERM = `(?:\\(${NUMBER}, ${NUMBER}\\)|${NUMBER}\\u00b2?|x|[()])`;
+const RUN = new RegExp(`${TERM}(?:[ ]?(?:[+\\u2212\\u00d7\\u00f7=^]|10\\^)?[ ]?${TERM})*[\\u00b2\\u00b0]?`, "g");
+const OPERATOR = /[+\u2212\u00d7\u00f7=^\u00b2]|^\(|\d\(|^-\d/;
+
+export function mathText(text: string) {
+  const parts: React.ReactNode[] = [];
+  let last = 0;
+  for (const m of text.matchAll(RUN)) {
+    const run = m[0];
+    if (!OPERATOR.test(run)) continue;
+    parts.push(text.slice(last, m.index), <bdi dir="ltr" className={styles.math} key={m.index}>{run}</bdi>);
+    last = m.index! + run.length;
+  }
+  parts.push(text.slice(last));
+  return parts;
+}
 
 type Exercise = { index: number; skill: string; prompt: string };
 type Result = { correct: boolean; answer: string; why: string };
@@ -63,7 +82,7 @@ export function PracticeBank({ slug, total, first }: { slug: string; total: numb
         <span>{item.skill}</span>
         <span role="status" aria-atomic="true">{score.tried > 0 ? `${score.right} נכונות מתוך ${score.tried}` : `תרגיל ${item.index + 1} מתוך ${total}`}</span>
       </p>
-      <p className={styles.prompt}>{isolateMath(item.prompt)}</p>
+      <p className={styles.prompt}>{mathText(item.prompt)}</p>
       <form className={styles.form} onSubmit={check}>
         <label htmlFor={`bank-${slug}`}>התשובה שלי</label>
         <input id={`bank-${slug}`} ref={input} value={response} onChange={(e) => setResponse(e.target.value)}
@@ -74,8 +93,8 @@ export function PracticeBank({ slug, total, first }: { slug: string; total: numb
         {result && (
           <div className={result.correct ? styles.right : styles.wrong}>
             <strong>{result.correct ? "נכון! ✓" : "עוד לא. זו התשובה:"}</strong>
-            <p>{isolateMath(result.answer)}</p>
-            <p className={styles.why}><span>הפתרון: </span>{isolateMath(result.why)}</p>
+            <p>{mathText(result.answer)}</p>
+            <p className={styles.why}><span>הפתרון: </span>{mathText(result.why)}</p>
           </div>
         )}
         {error && <p className={styles.error}>{error}</p>}

@@ -80,3 +80,6 @@
 .error {
   color: #a3262a;
 }
+.math {
+  white-space: nowrap;
+}
