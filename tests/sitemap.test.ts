@@ -328,11 +328,11 @@ it("exposes the editorial modification date for revised measurement material acr
     ["parents", "/parents/kita-bet", "2026-12-15"],
     ["parents", "/parents/kita-gimel", "2026-12-15"],
     ["learning", "/learn/half-quarter-equal-pieces", "2026-12-15"],
-    ["learning", "/learn/fair-share", "2026-12-15"],
+    ["learning", "/learn/fair-share", "2026-12-17"],
     ["learning", "/learn/unit-fractions-bigger-denominator", "2026-12-15"],
     ["learning", "/learn/near-doubles-add-one", "2026-12-14"],
-    ["learning", "/learn/equals-sign-both-sides", "2026-12-14"],
-    ["learning", "/learn/number-line-hops-to-twenty", "2026-12-14"],
+    ["learning", "/learn/equals-sign-both-sides", "2026-12-17"],
+    ["learning", "/learn/number-line-hops-to-twenty", "2026-12-17"],
     ["learning", "/learn/skip-count-by-fives-ones-digit", "2026-12-14"],
   ]) {
     for (const day of ["2026-12-05", "2027-02-03"]) {
