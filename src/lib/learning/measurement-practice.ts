@@ -1,3 +1,4 @@
+import chance from "./chance-practice.json";
 import middle from "./middle-practice.json";
 import primary from "./primary-practice.json";
 import geometry from "./geometry-practice.json";
@@ -28,7 +29,7 @@ import displacement from "./displacement-practice.json";
 import scales from "./scale-practice.json";
 import time from "./time-practice.json";
 
-const lessons = { ...middle, ...primary, ...geometry, ...prices, ...money, ...imaging, ...frequency, ...spread, ...sampling, ...percentages, ...tables, ...unions, ...sorting, ...search, ...binary, ...groups, ...ratios, ...primes, ...division, ...place, ...decimals, ...fractions, ...displacement, ...scales, ...time, ...gradeThree, ...area, ...perimeter, ...graphs };
+const lessons = { ...chance, ...middle, ...primary, ...geometry, ...prices, ...money, ...imaging, ...frequency, ...spread, ...sampling, ...percentages, ...tables, ...unions, ...sorting, ...search, ...binary, ...groups, ...ratios, ...primes, ...division, ...place, ...decimals, ...fractions, ...displacement, ...scales, ...time, ...gradeThree, ...area, ...perimeter, ...graphs };
 
 export function measurementPractice(slug: string) {
   return Object.hasOwn(lessons, slug) ? lessons[slug as keyof typeof lessons] : [];
@@ -127,6 +128,7 @@ const primaryTopics = {
 } satisfies Record<keyof typeof primary, string>;
 
 export function practiceHeadings(slug: string, graph: boolean) {
+  if (Object.hasOwn(chance, slug)) return { questions: "תרגול בהסתברות", solutions: "פתרונות לתרגול בהסתברות" };
   if (isMiddlePractice(slug)) {
     return { questions: "תרגול · " + middleTopics[slug], solutions: "פתרונות · " + middleTopics[slug] };
   }

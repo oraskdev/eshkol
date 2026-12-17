@@ -97,3 +97,42 @@ it("announces all reviewed editions in one request and drops stale translations"
     ["https://kitaalef.com" + path],
   ]);
 });
+
+it("reannounces a known lesson once when its reviewed edit reaches the live sitemap", async () => {
+  const key = "indexnow-sent";
+  const url = "https://kitaalef.com/learn/independent-events-at-least-one";
+  const hash = (await import("node:crypto")).createHash("sha256").update(url).digest("hex").slice(0,12);
+  await db.editorialOpportunity.deleteMany({where:{key}});
+  try {
+    const first = site([url]);
+    expect(await submitIndexNow(db,first.fetcher,commit)).toBe(1);
+    const posts: string[][] = [];
+    async function send(c: string, date: string, status = 200) {
+      const fake = site([], c);
+      const fetcher: typeof fetch = async (input, init) => {
+        if (String(input).endsWith("/sitemaps/pages.xml")) {
+          const row = "<url><loc>"+url+"</loc><lastmod>"+date+"</lastmod></url>";
+          return new Response("<urlset>"+row+row+"<url><loc>"+url+"?private=1</loc></url></urlset>");
+        }
+        if (String(input) === "https://www.bing.com/indexnow") {
+          posts.push(JSON.parse(String(init?.body)).urlList);
+          return new Response(null,{status});
+        }
+        return fake.fetcher(input,init);
+      };
+      return submitIndexNow(db,fetcher,c);
+    }
+    expect(await send("b".repeat(40),"2026-12-16")).toBe(0);
+    expect(posts).toHaveLength(0);
+    const c = "c".repeat(40);
+    await expect(send(c,"2026-12-17",429)).rejects.toThrow("IndexNow HTTP 429");
+    const saved = () => db.editorialOpportunity.findUniqueOrThrow({where:{key}});
+    expect(JSON.parse((await saved()).reason)).toEqual([hash]);
+    expect(await send(c,"2026-12-17",202)).toBe(1);
+    expect(await send("d".repeat(40),"2026-12-17")).toBe(0);
+    expect(posts).toEqual([[url],[url]]);
+    expect(JSON.parse((await saved()).reason)).toEqual([hash,expect.stringMatching(/^r:/)]);
+  } finally {
+    await db.editorialOpportunity.deleteMany({where:{key}});
+  }
+});

@@ -7,7 +7,12 @@ import { publicationVariants } from "../../src/lib/editorial/news-editions";
 import { localePath } from "../../src/lib/i18n/config";
 import { SITE } from "../../src/lib/public-site";
 
-// Tells Bing (and the other IndexNow engines) about public URLs it has not been sent yet.
+import { measurementRevisions } from "../../src/lib/learning/measurement-revisions";
+
+// Keep the original URL hashes for rollback. A separate prefixed marker tracks
+// a reviewed lesson revision, only when the live sitemap confirms its date.
+// Start at rollout to avoid replaying the historical catalogue.
+const REVISION_START = "2026-12-17";
 // Runs once per release after that release serves traffic; only sitemap URLs are sent.
 const ENDPOINT = "https://www.bing.com/indexnow";
 const STATE = "indexnow-sent";
@@ -39,13 +44,26 @@ export function indexNowKey(dir = path.join(process.cwd(), "public")) {
   return keys.length === 1 ? keys[0].slice(0, 32) : null;
 }
 
-export async function sitemapUrls(fetcher: typeof fetch = fetch) {
+async function inventory(fetcher: typeof fetch) {
+  const revisions = new Map<string, string>();
   const index = parser.parse(await read(SITE + "/sitemap.xml", fetcher)).sitemapindex.sitemap as { loc: string }[];
   const urls = new Set<string>();
   for (const { loc } of index)
-    for (const row of parser.parse(await read(loc, fetcher)).urlset?.url ?? [])
-      if (typeof row.loc === "string" && new URL(row.loc).origin === SITE) urls.add(row.loc);
-  return [...urls];
+    for (const row of parser.parse(await read(loc, fetcher)).urlset?.url ?? []) {
+      if (typeof row.loc !== "string") continue;
+      const url = new URL(row.loc);
+      if (url.origin !== SITE || url.href !== SITE + url.pathname) continue;
+      urls.add(url.href);
+      const revised = measurementRevisions[url.pathname];
+      if (/^\/learn\/[a-z0-9-]+$/.test(url.pathname) && revised && revised >= REVISION_START && revised === row.lastmod) {
+        revisions.set(url.href, "r:" + digest(url.href + "#" + revised));
+      }
+    }
+  return { urls: [...urls], revisions };
+}
+
+export async function sitemapUrls(fetcher: typeof fetch = fetch) {
+  return (await inventory(fetcher)).urls;
 }
 
 export async function submitIndexNow(db: PrismaClient, fetcher: typeof fetch = fetch, commit = process.env.RENDER_GIT_COMMIT) {
@@ -58,12 +76,13 @@ export async function submitIndexNow(db: PrismaClient, fetcher: typeof fetch = f
   const progress = await read(SITE + "/api/editorial/progress", fetcher).then(JSON.parse, () => null);
   if (progress?.release !== commit) return null; // Traffic has not switched to this release yet.
   const sent = new Set<string>(prior ? JSON.parse(prior.reason) : []);
-  const all = await sitemapUrls(fetcher).catch((e) => {
+  const all = await inventory(fetcher).catch((e) => {
     if (e instanceof Transient) return null;
     throw e;
   });
   if (!all) return null;
-  const fresh = all.filter((u) => !sent.has(digest(u))).slice(0, LIMIT);
+  const fresh = all.urls.filter(u => !sent.has(all.revisions.get(u) ?? digest(u))).slice(0, LIMIT);
+  const edits = fresh.filter(u => all.revisions.has(u) && sent.has(digest(u)));
   if (fresh.length) {
     const res = await fetcher(ENDPOINT, {
       method: "POST",
@@ -73,11 +92,18 @@ export async function submitIndexNow(db: PrismaClient, fetcher: typeof fetch = f
     });
     // 200 = accepted, 202 = accepted pending key validation. Anything else is retried next cycle.
     if (res.status !== 200 && res.status !== 202) throw Error("IndexNow HTTP " + res.status);
-    for (const u of fresh) sent.add(digest(u));
+    for (const u of fresh) {
+      sent.add(digest(u));
+      const revision = all.revisions.get(u);
+      if (revision) sent.add(revision);
+    }
+    if (edits.length) console.info("IndexNow lesson revisions", JSON.stringify({
+      commit, status: res.status, count: edits.length, paths: edits.slice(0, 20).map(u => new URL(u).pathname),
+    }));
   }
   const data = { cluster: "indexnow", query: commit, state: "SUBMITTED", source: ENDPOINT, reason: JSON.stringify([...sent]), assessedAt: new Date() };
   await db.editorialOpportunity.upsert({ where: { key: STATE }, create: { key: STATE, ...data }, update: data });
-  console.info("IndexNow submitted", JSON.stringify({ urls: fresh.length, known: sent.size }));
+  console.info("IndexNow submitted", JSON.stringify({ urls: fresh.length, known: [...sent].filter(id => !id.startsWith("r:")).length }));
   return fresh.length;
 }
 

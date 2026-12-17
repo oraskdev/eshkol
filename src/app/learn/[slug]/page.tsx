@@ -51,6 +51,7 @@ import { SampleLab } from "@/components/learning/SampleLab";
 import { PercentLab } from "@/components/learning/PercentLab";
 import { FrequencyTable } from "@/components/learning/FrequencyTable";
 import { UnionLab } from "@/components/learning/UnionLab";
+import { ChanceLab } from "@/components/learning/ChanceLab";
 import { SearchCards } from "@/components/learning/SearchCards";
 import { SortingLab } from "@/components/learning/SortingLab";
 import { lessonNeighbours } from "@/lib/learning/lesson-neighbours";
@@ -216,6 +217,9 @@ export default async function ResourcePage({ params }: Props) {
         )}
         {(r.slug === "set-union-unique-visitors" || r.slug === "set-union-probability") && (
           <UnionLab key={r.slug} probability={r.slug === "set-union-probability"} />
+        )}
+        {(r.slug === "independent-events-at-least-one" || r.slug === "binomial-probability-exactly-k") && (
+          <ChanceLab key={r.slug} exact={r.slug === "binomial-probability-exactly-k"} />
         )}
         {(r.slug === "linear-search-worst-case" || r.slug === "binary-search-interval") && (
           <SearchCards key={r.slug} mode={r.slug === "binary-search-interval" ? "binary" : "linear"} />
