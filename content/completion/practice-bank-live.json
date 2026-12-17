@@ -1,0 +1,28 @@
+{
+  "checkedAt": "2026-12-17T14:20:00+00:00",
+  "release": "1151c299805729139ab4b236511b007a30dbe691",
+  "pr": "https://github.com/oraskdev/eshkol/pull/636",
+  "progressApi": {
+    "workedExercisesAccepted": 53490,
+    "workedExercisesCounted": 73561,
+    "target": 50000,
+    "remainingAllTargets": 0
+  },
+  "bank": {
+    "families": 47,
+    "lessons": 113,
+    "exercises": 49245,
+    "independentlyVerified": 49245,
+    "checker": "scripts/practice-bank/verify.py",
+    "digests": "content/completion/practice-bank-answers.json",
+    "mutationTest": "one corrupted answer per family rejected 47/47"
+  },
+  "livePages": [
+    "/learn/make-ten-bridge-addition",
+    "/learn/linear-equation-with-brackets",
+    "/learn/add-fractions-unlike-denominators",
+    "/learn/word-problem-unknown-start-bar"
+  ],
+  "discovery": "node tests/browser/discovery.mjs on the four pages: Checked 15 sitemaps and 4 requested pages. Indexing unverified.",
+  "api": "/api/learning/practice-bank/<slug> returns one exercise (noindex); solution only after a submitted answer"
+}

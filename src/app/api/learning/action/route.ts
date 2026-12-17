@@ -1,7 +1,7 @@
 import { findColoring } from "@/lib/learning/coloring";
 import { findStudio, validTheme } from "@/lib/learning/studio";
 import { findTool, evaluateTool } from "@/lib/learning/tool-catalog";
-import { puzzle } from "@/lib/learning/puzzle-index";
+import { gameEntry, hasStepPuzzle } from "@/lib/learning/game-index";
 import { puzzleRound } from "@/lib/learning/puzzle-round";
 import { protectedLink } from "@/lib/learning/file-tickets";
 import { findWorksheet } from "@/lib/learning/worksheet-catalog";
@@ -49,7 +49,7 @@ export async function POST(req: Request) {
   if (b.action === "account" && b.slug === "dashboard")
     return json({ dashboard: true });
   const { slug, action } = b,
-    game = slug.startsWith("game-") ? puzzle(slug.slice(5)) : undefined,
+    game = slug.startsWith("game-") ? gameEntry(slug.slice(5)) : undefined,
     color = findColoring(slug),
     studio = findStudio(slug),
     tool = findTool(slug),
@@ -121,6 +121,11 @@ export async function POST(req: Request) {
       url,
       qr: await QRCode.toDataURL(url, { width: 144, margin: 3 }),
     });
+  }
+  if (game && action === "play" && !hasStepPuzzle(game[0])) {
+    // Arcade-only games run entirely in the browser: record that the learner played.
+    await log("play");
+    return json({ ok: true });
   }
   if (game && action === "play") {
     const next = puzzleRound(game[0], account.id, b.challenge, b.value);

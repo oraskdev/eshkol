@@ -6,7 +6,7 @@ import { StudyPlan } from "@/components/learning/StudyPlan";
 import { grades, readPlan } from "@/lib/learning/plan";
 import { findStudio } from "@/lib/learning/studio";
 import { findTool } from "@/lib/learning/tool-catalog";
-import { puzzle } from "@/lib/learning/puzzle-index";
+import { gameEntry } from "@/lib/learning/game-index";
 import { findWorksheet } from "@/lib/learning/worksheet-catalog";
 import { AccountPrivacy } from "@/components/learning/AccountPrivacy";
 import Link from "next/link";
@@ -24,7 +24,7 @@ export const metadata = {
 function resourceLink(slug: string) {
   const studio = findStudio(slug),
     tool = findTool(slug),
-    game = slug.startsWith("game-") && puzzle(slug.slice(5)),
+    game = slug.startsWith("game-") && gameEntry(slug.slice(5)),
     sheet = findWorksheet(slug);
   if (studio) return { href: "/studio/" + studio.slug, title: studio.title };
   if (tool) return { href: "/tools/" + tool.slug, title: tool.title };
