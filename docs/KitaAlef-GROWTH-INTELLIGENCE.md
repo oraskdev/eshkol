@@ -1,5 +1,7 @@
 # KitaAlef Growth Intelligence — implementation and acceptance
 
+[Probability, December 17](KitaAlef-CHANCE-LAB-2026-12-17.md) · [Verification](../content/completion/chance-lab-dec17-live.json). Two existing lessons added 48 checked problems, bringing the total to 4,101. Verified all 40 news editions. Keep 563 live URLs pending provider evidence.
+
 [Search cards, December 17](KitaAlef-SEARCH-CARDS-2026-12-17.md) · [Verification](../content/completion/search-cards-dec17-live.json). Two existing lessons added 48 checked problems, bringing the total to 4,053. Verified all 40 news editions. Keep 561 live URLs pending provider evidence.
 
 [Education news, December 17](KitaAlef-NEWS-2026-12-17.md) · [Verification](../content/completion/dec17-news-live.json). Ten distinct reports and 40 editions verified. December 18 leads remain unpublished. Carry 559 public paths, exclude four withdrawn editions and verify GA4 access and report delivery.
