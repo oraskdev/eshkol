@@ -39,7 +39,7 @@ function Clock({ seconds, running, onEnd, attempt, leftRef }: {
   leftRef.current = left;
   const low = left <= 10;
   return (
-    <span className={"arcade-chip arcade-clock" + (low ? " is-low" : "")} aria-label={"זמן שנותר " + Math.ceil(left) + " שניות"}>
+    <span role="timer" className={"arcade-chip arcade-clock" + (low ? " is-low" : "")} aria-label={"זמן שנותר " + Math.ceil(left) + " שניות"}>
       <svg viewBox="0 0 20 20" aria-hidden="true"><circle cx="10" cy="11" r="7" fill="none" stroke="currentColor" strokeWidth="2" /><path d="M10 7v4l3 2M8 2h4" stroke="currentColor" strokeWidth="2" fill="none" strokeLinecap="round" /></svg>
       <span dir="ltr">{clock(left)}</span>
       <i style={{ inlineSize: Math.round((left / seconds) * 100) + "%" }} aria-hidden="true" />
@@ -49,7 +49,7 @@ function Clock({ seconds, running, onEnd, attempt, leftRef }: {
 
 function Hearts({ lives, max }: { lives: number; max: number }) {
   return (
-    <span className="arcade-chip arcade-hearts" aria-label={"לבבות: " + lives + " מתוך " + max}>
+    <span role="img" className="arcade-chip arcade-hearts" aria-label={"לבבות: " + lives + " מתוך " + max}>
       {Array.from({ length: max }, (_, i) => (
         <svg key={i} viewBox="0 0 24 22" aria-hidden="true" className={i < lives ? "" : "is-lost"}>
           <path d="M12 21 2.5 11.5A5.6 5.6 0 0 1 12 4a5.6 5.6 0 0 1 9.5 7.5Z" />
@@ -248,14 +248,14 @@ export function GameShell({ def }: { def: GameDef }) {
       style={{ "--arcade-a": def.theme[0], "--arcade-b": def.theme[1] } as React.CSSProperties}
     >
       <header className="arcade-hud">
-        <span className="arcade-chip arcade-score" aria-label={"ניקוד " + run.score}>
+        <span className="arcade-chip arcade-score">
           <b data-testid="arcade-score">{run.score}</b> נק׳
         </span>
         {screen === "play" && run.combo >= 2 && (
           <span className="arcade-chip arcade-combo" key={run.combo}>רצף {run.combo}{multiplier(run.combo) > 1 ? " ×" + multiplier(run.combo) : ""}</span>
         )}
         {screen !== "title" && (
-          <span className="arcade-chip" aria-label={"התקדמות " + run.round + " מתוך " + rounds}>
+          <span className="arcade-chip">
             {def.roundLabel ?? "סבב"} {Math.min(run.round + (screen === "play" ? 1 : 0), rounds)}/{rounds}
           </span>
         )}
@@ -301,6 +301,7 @@ export function GameShell({ def }: { def: GameDef }) {
         <div
           ref={stage}
           tabIndex={-1}
+          role="group"
           className={"arcade-stage" + (flash ? " is-" + flash : "")}
           aria-label={def.title + ": " + def.levels[level].name}
         >
@@ -333,7 +334,7 @@ export function GameShell({ def }: { def: GameDef }) {
           )}
           <h2 className="arcade-title">{result.won ? "כל הכבוד!" : "כמעט!"}</h2>
           {result.reason && <p className="arcade-how">{result.reason}</p>}
-          <div className="arcade-stars" aria-label={result.stars + " כוכבים מתוך 3"}>
+          <div role="img" className="arcade-stars" aria-label={result.stars + " כוכבים מתוך 3"}>
             {[0, 1, 2].map((i) => <Star key={i} i={i} on={i < result.stars} />)}
           </div>
           <p className="arcade-final">

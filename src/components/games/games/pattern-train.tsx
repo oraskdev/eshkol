@@ -51,7 +51,7 @@ function Play({ api }: PlayProps) {
       <div className="ag-bar" aria-hidden="true"><i style={{ inlineSize: (left / trainSeconds(api.level)) * 100 + "%" }} /></div>
       <div className="pt-rail">
         {/* Trains travel right to left, so the first car is on the right, like Hebrew text. */}
-        <div key={key} className={"pt-train" + (leaving ? " is-leaving" : "")} aria-label={"הרכבת: " + p.cars.map((c) => say(p, c)).join(", ") + ", ואז קרון ריק"}>
+        <div key={key} role="img" className={"pt-train" + (leaving ? " is-leaving" : "")} aria-label={"הרכבת: " + p.cars.map((c) => say(p, c)).join(", ") + ", ואז קרון ריק"}>
           <span className="pt-engine" aria-hidden="true">
             <svg viewBox="0 0 60 50"><rect x="14" y="14" width="40" height="26" rx="5" fill="#e53935" /><rect x="34" y="4" width="16" height="16" rx="3" fill="#e53935" /><rect x="38" y="8" width="8" height="8" fill="#cfe9ff" /><rect x="4" y="22" width="12" height="10" fill="#e53935" /><circle cx="22" cy="42" r="6" fill="#231942" /><circle cx="44" cy="42" r="6" fill="#231942" /></svg>
           </span>
