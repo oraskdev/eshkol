@@ -16,6 +16,8 @@ import { gradeSubjectPages } from "./learning/grade-subjects";
 export const SITE = "https://kitaalef.com";
 export const SALES = "Sales@kitaalef.com";
 export const OPERATOR = "כיתה אלף קום";
+// Name variants people type when searching for the site (Google site-name alternateName).
+export const BRAND_ALTERNATES = ["Kita Alef", "כיתה אלף"];
 export const PUBLIC_PATHS = [
   ...familyStages.map(familyPath),
   "/coloring",
