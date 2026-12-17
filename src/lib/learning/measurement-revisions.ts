@@ -1,5 +1,7 @@
 // UTC date of the most recent substantive learning resource edit, retained across builds.
 export const measurementRevisions: Readonly<Partial<Record<string, string>>> = {
+  "/learn/rectangle-pushed-parallelogram-area": "2026-12-17",
+  "/learn/grid-triangle-enclosing-rectangle": "2026-12-17",
   // Practice bank with worked solutions first added to these lessons on 17 December.
   "/learn/word-problem-unknown-start-bar": "2026-12-17",
   "/learn/pair-up-how-many-more": "2026-12-17",
@@ -23,7 +25,6 @@ export const measurementRevisions: Readonly<Partial<Record<string, string>>> = {
   "/learn/cut-with-greatest-common-divisor": "2026-12-17",
   "/learn/divisibility-sum-of-digits": "2026-12-17",
   "/learn/triangle-area-half-rectangle": "2026-12-17",
-  "/learn/grid-triangle-enclosing-rectangle": "2026-12-17",
   "/learn/trapezoid-area-two-triangles": "2026-12-17",
   "/learn/triangle-angle-sum-tear": "2026-12-17",
   "/learn/right-triangle-acute-angles-sum": "2026-12-17",

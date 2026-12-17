@@ -15,11 +15,14 @@ export function ga4Comparison(days: GaDay[], checkedAt: string, zone?: string) {
       : current.state === "suppressed" || previous.state === "suppressed" ? "suppressed"
       : current.state !== "visible" || previous.state !== "visible" ? "missing" : null;
     if (current.state !== "visible" || previous?.state !== "visible") {
-      return { previousDate, offset, reason, change: null };
+      return { previousDate, offset, reason, change: null, views: null };
     }
-    const before = previous.counts.activeUsers;
-    const after = current.counts.activeUsers;
-    return { previousDate, offset, reason, change: { before, after, difference: after - before } };
+    const delta = (before: number, after: number) => ({ before, after, difference: after - before });
+    return {
+      previousDate, offset, reason,
+      change: delta(previous.counts.activeUsers, current.counts.activeUsers),
+      views: delta(previous.counts.views, current.counts.views),
+    };
   });
   return { date, comparisons };
 }

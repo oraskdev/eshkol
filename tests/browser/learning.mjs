@@ -1,3 +1,4 @@
+import { verifyMosaicLab } from "./mosaic-lab.mjs";
 import { verifySlopeLab } from "./slope-lab.mjs";
 import { verifyLineLab } from "./line-lab.mjs";
 import { verifyChanceLab } from "./chance-lab.mjs";
@@ -212,6 +213,7 @@ try {
   await verifySearchCards(browser, base);
   await verifyChanceLab(browser, base);
   await verifyLineLab(browser, base);
+  await verifyMosaicLab(browser, base);
   await verifySlopeLab(browser, base);
   await verifyCompareRectangles(browser, base);
   await verifyChangeLab(browser, base);
