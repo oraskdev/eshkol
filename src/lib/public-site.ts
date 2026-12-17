@@ -4,7 +4,7 @@ import { editorialPublic } from "./learning/editorial-supplement";
 import { studioItems } from "./learning/studio";
 import { calendars } from "./learning/calendar-collections";
 import { instruments } from "./learning/tool-catalog";
-import { puzzleIndex } from "./learning/puzzle-index";
+import { gameIndex } from "./learning/game-index";
 import { worksheets } from "./learning/worksheet-catalog";
 import { categories } from "./editorial/categories";
 import type { Metadata } from "next";
@@ -27,7 +27,7 @@ export const PUBLIC_PATHS = [
   ...studioItems.map((s) => "/studio/" + s.slug),
   ...calendars.map((c) => "/calendars/" + c.slug),
   ...instruments.map((t) => "/tools/" + t.slug),
-  ...puzzleIndex.map(([key]) => "/games/" + key),
+  ...gameIndex.map(([key]) => "/games/" + key),
   ...worksheets.map((w) => "/worksheets/" + w.slug),
   "/",
   "/magazine",

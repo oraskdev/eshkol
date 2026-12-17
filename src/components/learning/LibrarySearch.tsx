@@ -11,7 +11,7 @@ import Link from "next/link";
 import { allResources } from "@/lib/learning/catalog";
 import { instruments } from "@/lib/learning/tool-catalog";
 import { worksheetEntries } from "@/lib/learning/worksheet-filters";
-import { puzzleIndex } from "@/lib/learning/puzzle-index";
+import { gameIndex } from "@/lib/learning/game-index";
 import {
   grades,
   libraryQuery,
@@ -67,7 +67,7 @@ const getEntries = (): Entry[] => {
       band: t.group === "סטודנטים" ? "אקדמיה" : "",
       level: "",
     })),
-    ...puzzleIndex.map(([slug, title, intro, subject]) => ({
+    ...gameIndex.map(([slug, title, intro, subject]) => ({
       url: "/games/" + slug,
       title,
       intro,
