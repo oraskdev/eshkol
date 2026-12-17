@@ -1,3 +1,4 @@
+import { SlopeLab } from "@/components/learning/SlopeLab";
 import { LineLab } from "@/components/learning/LineLab";
 import { ScaleLab } from "@/components/learning/ScaleLab";
 import { scaleShape } from "@/lib/learning/scale-model";
@@ -218,6 +219,9 @@ export default async function ResourcePage({ params }: Props) {
         )}
         {(r.slug === "set-union-unique-visitors" || r.slug === "set-union-probability") && (
           <UnionLab key={r.slug} probability={r.slug === "set-union-probability"} />
+        )}
+        {(r.slug === "slope-rate-of-change" || r.slug === "perpendicular-slopes-negative-reciprocal") && (
+          <SlopeLab key={r.slug} perpendicular={r.slug === "perpendicular-slopes-negative-reciprocal"} />
         )}
         {(r.slug === "two-equations-substitution" || r.slug === "two-equations-elimination") && (
           <LineLab key={r.slug} elimination={r.slug === "two-equations-elimination"} />

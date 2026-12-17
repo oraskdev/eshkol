@@ -41,3 +41,15 @@ it("limits ranking to three absolute gaps and excludes exact matches and open da
   expect(pairedViews([visible(1, 11)], [local(1)], checked, "UTC"))
     .toMatchObject({ included: 1, different: 0, largest: [] });
 });
+
+it("excludes matching labels with shifted hours without inventing a gap", () => {
+  expect(pairedViews([visible(1)], [local(1)], checked, "Asia/Jerusalem"))
+    .toMatchObject({included:0, shifted:1, example:date(1), google:0, site:0, largest:[]});
+});
+
+it("keeps only aligned dates when daylight saving ends within a range", () => {
+  const dates = ["2026-10-24","2026-10-25","2026-10-26"];
+  const pairs = pairedViews(dates.map(date=>({...visible(1),date})),
+    dates.map(day=>({...local(1),day})), checked, "Europe/London");
+  expect(pairs).toMatchObject({included:1, shifted:2, google:30, site:11, largest:[{date:dates[2],delta:19}]});
+});
