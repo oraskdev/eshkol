@@ -324,3 +324,366 @@ describe("pattern-train", () => {
       }
   });
 });
+
+// rebuilt in phase 2
+import {
+  bridgeBest, bridgeCanCross, bridgeRound, CRITTER_NAMES, dangerText, jugApply, jugDistances, jugDone, jugRound, makeRiver,
+  riverDanger, riverDone, riverPar, riverRound, riverSail,
+} from "../src/lib/games/crossings";
+import {
+  colorMap, knightPar, knightRound, knightTargets, mapClash, mapDone, mapRound, pathNext, pathRound, pathSums, pegCount,
+  pegJump, pegLegal, pegRound, queenConflict, queenSolutions, queensDone, queensRound, triangleBoard,
+} from "../src/lib/games/boards";
+import {
+  balanceDiff, balanceRound, balanceSolve, bisectGuess, bisectShape, changeRound, coverCounts, coverRound, euclidCut,
+  euclidRound, euclidSteps, fillRound, fillSums, fraction, gcd, machinePar, machineRound, minPieces, nimReply, nimRound,
+  nimWinningTake, OPS,
+} from "../src/lib/games/number-puzzles";
+import {
+  edgeHeading, inversions, isSorted, isValidOrder, PROJECTS, projectsFor, robotPar, robotRound, robotWon, runRobot,
+  sameHeading, sortRound, taskReady, turtleRound, unitSteps, type Cmd,
+} from "../src/lib/games/code-puzzles";
+import { canFollow, chainRound, CHAIN_WORDS, clueHolds, clueText, codeRound, isChain, lastLetter, solutionsFor } from "../src/lib/games/word-logic";
+
+describe("river-crossing", () => {
+  it("solves the classic puzzle in seven crossings and flags the goat left with the cabbage", () => {
+    const r = makeRiver(["wolf", "goat", "cabbage"], 1);
+    expect(r.par).toBe(7);
+    const s = riverSail(r, 0, [0])!; // farmer takes the wolf
+    expect(riverDanger(r, s)).toEqual([1, 2]);
+    expect(dangerText(r, [1, 2])).toBe("העז תאכל את הכרוב");
+    expect(riverSail(r, 0, [0, 1])).toBeNull();
+  });
+  it("generates solvable boards with real dangers at every level", () => {
+    for (const level of levels)
+      for (const s of seeds.slice(0, 25)) {
+        const r = riverRound(level, seeded(s));
+        expect(r.par).toBeGreaterThan(0);
+        expect(r.dangers.length).toBeGreaterThanOrEqual(r.cast.length - 1);
+        for (const c of r.cast) expect(CRITTER_NAMES[c]).toMatch(/[א-ת]/);
+        expect(riverDone(r, (1 << (r.cast.length + 1)) - 1)).toBe(true);
+      }
+  });
+});
+
+describe("bridge", () => {
+  it("knows the classic 17-minute answer and needs the fast-pair trick from four walkers", () => {
+    expect(bridgeBest([1, 2, 5, 10])).toBe(17);
+    expect(bridgeBest([1, 2, 5])).toBe(8);
+    for (const level of levels)
+      for (const s of seeds.slice(0, 20)) {
+        const b = bridgeRound(level, seeded(s));
+        expect(b.times).toHaveLength(level + 3);
+        expect(b.limit).toBe(bridgeBest(b.times));
+      }
+    expect(bridgeCanCross([0, 0, 1], 0, [0, 1])).toBe(true);
+    expect(bridgeCanCross([0, 0, 1], 0, [0, 2])).toBe(false);
+    expect(bridgeCanCross([0, 0, 0], 0, [0, 1, 2])).toBe(false);
+  });
+});
+
+describe("water-jugs", () => {
+  it("pours only what fits and reaches each target in the stated number of moves", () => {
+    expect(jugApply([3, 5], [3, 4], { kind: "pour", from: 0, to: 1 })).toEqual([2, 5]);
+    expect(jugDistances([3, 5]).get(4)).toBe(6);
+    for (const level of levels)
+      for (const s of seeds.slice(0, 30)) {
+        const j = jugRound(level, seeded(s));
+        expect(j.caps).not.toContain(j.target);
+        expect(jugDistances(j.caps).get(j.target)).toBe(j.par);
+        expect(jugDone([0, j.target], j.target)).toBe(true);
+      }
+  });
+});
+
+describe("queens", () => {
+  it("counts the known solutions and keeps each fixed queen inside a real solution", () => {
+    expect(queenSolutions(4)).toHaveLength(2);
+    expect(queenSolutions(5)).toHaveLength(10);
+    expect(queenSolutions(6)).toHaveLength(4);
+    for (const level of levels)
+      for (const s of seeds.slice(0, 20)) {
+        const q = queensRound(level, seeded(s));
+        expect(q.solution[q.fixed.r]).toBe(q.fixed.c);
+        const placed = q.solution.map((c, r) => ({ r, c }));
+        expect(queensDone(q.n, placed)).toBe(true);
+      }
+    expect(queenConflict([{ r: 0, c: 0 }], { r: 2, c: 2 })).toEqual({ r: 0, c: 0 });
+    expect(queenConflict([{ r: 0, c: 0 }], { r: 1, c: 2 })).toBeNull();
+  });
+});
+
+describe("peg-jump", () => {
+  it("replays the generated solution down to a single peg", () => {
+    expect(triangleBoard(5).holes).toHaveLength(15);
+    for (const level of levels)
+      for (const s of seeds.slice(0, 20)) {
+        const { board, pegs, solution } = pegRound(level, seeded(s));
+        let p = pegs;
+        for (const j of solution) {
+          expect(pegLegal(board, p)).toContainEqual(j);
+          p = pegJump(p, j);
+        }
+        expect(pegCount(p)).toBe(1);
+      }
+  });
+});
+
+describe("knight-path", () => {
+  it("moves in an L shape and reaches every star in the computed number of jumps", () => {
+    expect(knightTargets(5, 0).sort((a, b) => a - b)).toEqual([7, 11]);
+    for (const level of levels)
+      for (const s of seeds.slice(0, 20)) {
+        const k = knightRound(level, seeded(s));
+        expect(k.par).toBe(knightPar(k.size, k.start, k.stars, k.blocks));
+        expect(k.par).toBeGreaterThan(0);
+        expect(k.stars).not.toContain(k.start);
+        for (const b of k.blocks) expect([k.start, ...k.stars]).not.toContain(b);
+      }
+  });
+});
+
+describe("path-sum", () => {
+  it("builds a right/down path with the target sum and keeps most paths wrong", () => {
+    for (const level of levels)
+      for (const s of seeds.slice(0, 30)) {
+        const p = pathRound(level, seeded(s));
+        expect(p.solution[0]).toBe(0);
+        expect(p.solution.at(-1)).toBe(p.size * p.size - 1);
+        for (let i = 1; i < p.solution.length; i++) expect(pathNext(p.size, p.solution[i - 1])).toContain(p.solution[i]);
+        expect(p.solution.reduce((t, i) => t + p.cells[i], 0)).toBe(p.target);
+        const sums = pathSums(p.size, p.cells);
+        expect(sums.filter((x) => x !== p.target).length).toBeGreaterThan(0);
+      }
+  });
+});
+
+describe("color-map", () => {
+  it("grows connected maps that need exactly three colours", () => {
+    for (const level of levels)
+      for (const s of seeds.slice(0, 10)) {
+        const m = mapRound(level, seeded(s));
+        expect(new Set(m.cells).size).toBe(m.regions);
+        const paint = colorMap(m.regions, m.edges, 3)!;
+        expect(mapDone(m, paint)).toBe(true);
+        expect(colorMap(m.regions, m.edges, 2)).toBeNull();
+        const [a, b] = m.edges[0];
+        const p = Array(m.regions).fill(-1);
+        p[b] = 1;
+        expect(mapClash(m.edges, p, a, 1)).toContain(b);
+      }
+  });
+});
+
+describe("balance-scale", () => {
+  it("can always balance the parcel with the given weights", () => {
+    for (const level of levels)
+      for (const s of seeds) {
+        const r = balanceRound(level, seeded(s));
+        const pans = balanceSolve(r.parcel, r.weights)!;
+        expect(pans).not.toBeNull();
+        expect(balanceDiff(r.parcel, r.weights, pans)).toBe(0);
+      }
+    expect(balanceDiff(8, [1, 3, 9], [-1, 0, 1])).toBe(0);
+  });
+});
+
+describe("change-maker", () => {
+  it("knows the fewest coins and keeps amounts payable", () => {
+    expect(minPieces(23, [1, 2, 5, 10])).toBe(4);
+    for (const level of levels)
+      for (const s of seeds) {
+        const t = changeRound(level, seeded(s));
+        expect(t.amount).toBeGreaterThan(0);
+        expect(t.least).toBe(minPieces(t.amount, t.pieces));
+        if (level === 2) expect(t.paid - t.price).toBe(t.amount);
+      }
+  });
+});
+
+describe("euclid", () => {
+  it("cuts squares until the last square's side is the greatest common divisor", () => {
+    for (const level of levels)
+      for (const s of seeds) {
+        const { a, b } = euclidRound(level, seeded(s));
+        let w = a, h = b, cuts = 0, done = false;
+        while (!done) {
+          const k = Math.floor(Math.max(w, h) / Math.min(w, h));
+          expect(euclidCut(w, h, k + 1)).toBeNull();
+          const r = euclidCut(w, h, k)!;
+          ({ w, h, done } = r);
+          cuts++;
+        }
+        expect(w).toBe(gcd(a, b));
+        expect(cuts).toBe(euclidSteps(a, b));
+      }
+  });
+});
+
+describe("target-machine", () => {
+  it("reaches the target in exactly the shortest number of operations", () => {
+    expect(OPS.half.run(7)).toBeNull();
+    for (const level of levels)
+      for (const s of seeds.slice(0, 30)) {
+        const m = machineRound(level, seeded(s));
+        expect(machinePar(m.start, m.target, m.ops)).toBe(m.par);
+        expect(m.limit).toBeGreaterThanOrEqual(m.par);
+      }
+  });
+});
+
+describe("fraction-fill", () => {
+  it("asks for an amount that the cups make in exactly the given number of pours", () => {
+    expect(fraction(9, 12)).toEqual([3, 4]);
+    for (const level of levels)
+      for (const s of seeds) {
+        const f = fillRound(level, seeded(s));
+        expect(f.target).toBeLessThan(f.den);
+        expect(fillSums(f.cups, f.pours).has(f.target)).toBe(true);
+      }
+  });
+});
+
+describe("interval-cover", () => {
+  it("hides an exact cover among overlapping decoys", () => {
+    for (const level of levels)
+      for (const s of seeds) {
+        const c = coverRound(level, seeded(s));
+        const on = c.pieces.map((_, i) => c.solution.includes(i));
+        expect(coverCounts(c.n, c.pieces, on).every((x) => x === 1)).toBe(true);
+        expect(c.pieces.length).toBeGreaterThan(c.solution.length);
+      }
+  });
+});
+
+describe("number-bisection", () => {
+  it("narrows the range and always finds the number within the allowed guesses by halving", () => {
+    for (const level of levels) {
+      const { max, guesses } = bisectShape(level);
+      for (let secret = 1; secret <= max; secret++) {
+        let lo = 1, hi = max, n = 0, found = false;
+        while (!found) {
+          n++;
+          const r = bisectGuess(lo, hi, Math.floor((lo + hi) / 2), secret);
+          ({ lo, hi } = r);
+          found = r.result === "hit";
+        }
+        expect(n).toBeLessThanOrEqual(guesses);
+      }
+    }
+  });
+});
+
+describe("parity-nim", () => {
+  it("gives the player a winning start and lets a perfect rival punish mistakes", () => {
+    for (const level of levels)
+      for (const s of seeds) {
+        const r = nimRound(level, seeded(s));
+        expect(r.pile % (r.take + 1)).not.toBe(0);
+      }
+    expect(nimWinningTake(7, 2)).toBe(1);
+    expect(nimReply(10, 3, 1, seeded(1))).toBe(2);
+  });
+});
+
+describe("robot-program", () => {
+  it("has a program of the computed length that the runner accepts", () => {
+    for (const level of levels)
+      for (const s of seeds.slice(0, 15)) {
+        const b = robotRound(level, seeded(s));
+        expect(robotPar(b)).toBe(b.par);
+        expect(b.limit).toBeGreaterThanOrEqual(b.par);
+        // Search for a program of length par and replay it.
+        const cmds: Cmd[] = ["F", "L", "R"];
+        let found = false;
+        const go = (prog: Cmd[]): void => {
+          if (found) return;
+          const { frames, crash } = runRobot(b, prog);
+          if (crash >= 0) return;
+          if (prog.length === b.par) { if (robotWon(b, frames.at(-1)!)) found = true; return; }
+          for (const c of cmds) go([...prog, c]);
+        };
+        if (b.par <= 9) { go([]); expect(found).toBe(true); }
+      }
+  });
+});
+
+describe("turtle-polygon", () => {
+  it("traces closed outlines with the right turn angle", () => {
+    expect(unitSteps([[0, 0], [2, 0], [2, 1], [0, 1]])).toHaveLength(6);
+    for (const level of levels)
+      for (const s of seeds.slice(0, 30)) {
+        const o = turtleRound(level, seeded(s));
+        const n = o.points.length;
+        for (let i = 0; i < n; i++) {
+          const turn = (((edgeHeading(o, (i + 1) % n) - edgeHeading(o, i)) % 360) + 360) % 360;
+          if (level === 2) expect(sameHeading(turn, o.turn)).toBe(true);
+          else expect([0, 90, 270]).toContain(Math.round(turn));
+        }
+      }
+  });
+});
+
+describe("sort-network", () => {
+  it("needs as many neighbour swaps as there are inversions", () => {
+    expect(inversions([3, 1, 4, 2])).toBe(3);
+    for (const level of levels)
+      for (const s of seeds.slice(0, 20)) {
+        const cars = sortRound(level, seeded(s));
+        let a = cars.slice(), swaps = 0;
+        while (!isSorted(a)) {
+          const i = a.findIndex((v, j) => j > 0 && a[j - 1] > v);
+          a = a.slice();
+          [a[i - 1], a[i]] = [a[i], a[i - 1]];
+          swaps++;
+        }
+        expect(swaps).toBe(inversions(cars));
+      }
+  });
+});
+
+describe("topological-order", () => {
+  it("only lists tasks whose requirements come earlier, and every level has projects", () => {
+    for (const p of PROJECTS) {
+      expect(p.needs).toHaveLength(p.tasks.length);
+      const order: number[] = [];
+      while (order.length < p.tasks.length) {
+        const i = p.tasks.findIndex((_, j) => taskReady(p, order, j));
+        expect(i).toBeGreaterThanOrEqual(0);
+        order.push(i);
+      }
+      expect(isValidOrder(p, order)).toBe(true);
+      expect(isValidOrder(p, order.slice().reverse())).toBe(false);
+    }
+    for (const level of levels) expect(projectsFor(level).length).toBeGreaterThanOrEqual(3);
+  });
+});
+
+describe("word-chain", () => {
+  it("links words by last and first letter, reading final letters as regular ones", () => {
+    expect(lastLetter("גן")).toBe("נ");
+    expect(canFollow("גן", "נר")).toBe(true);
+    expect(new Set(CHAIN_WORDS).size).toBe(CHAIN_WORDS.length);
+    for (const level of levels)
+      for (const s of seeds) {
+        const r = chainRound(level, seeded(s));
+        expect(isChain(r.chain)).toBe(true);
+        expect(new Set(r.words).size).toBe(r.words.length);
+        expect([...r.words].sort()).toEqual([...r.chain].sort());
+      }
+  });
+});
+
+describe("logic-code", () => {
+  it("writes clues that leave exactly one order", () => {
+    for (const level of levels)
+      for (const s of seeds.slice(0, 30)) {
+        const r = codeRound(level, seeded(s));
+        expect(solutionsFor(r.tokens, r.clues)).toEqual([r.secret]);
+        for (const c of r.clues) {
+          expect(clueHolds(c, r.secret)).toBe(true);
+          expect(clueText(c, r.tokens.length)).toMatch(/[א-ת]/);
+        }
+      }
+  });
+});
