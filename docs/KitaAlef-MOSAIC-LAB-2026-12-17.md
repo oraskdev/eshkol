@@ -1,4 +1,29 @@
-# Area on a square grid · December 17, 2026
+# Practice bank and geometry · December 17, 2026
+
+**53,490 accepted exercises** against a target of 50,000. [Current evidence](../content/completion/area-bank-dec17-live.json) · [Mixed-number practice](https://kitaalef.com/learn/mixed-number-improper-fraction#practice-bank) · [Production build and browser workflow](https://github.com/oraskdev/eshkol/actions/runs/50073562326/job/154375145677).
+
+The original 4,197 exercises, 48 independently checked area tasks in #634 and 49,245 verified practice problems from #636 count once. Checked one actual prompt and response on each of 113 live lesson panels. #638 fixed grading and metadata with zero extra exercise credit. The question bank uses parameterized problems. Its independent Python solver matched the committed answer verification file byte for byte across 47 families. The numerical checks do not establish the instructional value of every problem.
+
+[PR 636](https://github.com/oraskdev/eshkol/pull/636) added the practice bank. On release 1151c299805729139ab4b236511b007a30dbe691, 58 of 113 changed lessons had stale sitemap dates. I reproduced a grading error where a space separating a whole number from its fraction disappeared. [PR 638](https://github.com/oraskdev/eshkol/pull/638) fixed both problems. Numeric and Hebrew notation now agree for all 453 mixed-number items. Joining digits produced a different value 400 times and an equivalent fraction 53 times. Each case received the correct grade.
+
+## Live checks at 2026-12-17T15:32:24.367599+00:00
+
+- Render dep-dchvh78uv8cc73839kvg served e5dc133282a2dcec4b93d3fef30ba7ace12f6945. TypeScript and 1,628 tests passed. Each of 113 lessons showed the first prompt before submission and returned its matching worked explanation after submission. The API restricted caching of the result. The browser checks included touch and keyboard, clean score updates, new prompts, correct Hebrew and improper fractions, and incorrect joined digits at 320, 390, 430, 768 and 1440 px.
+- [PR 639](https://github.com/oraskdev/eshkol/pull/639) rebuilt eight games and added eleven. I found accessibility failures in 16 games during play and corrected them in [PR 641](https://github.com/oraskdev/eshkol/pull/641). The scoreboard now reports the same round visually and to screen readers. Digit labels match the Hanoi controls and the sorting bin has stronger contrast. [Build and browser tests](https://github.com/oraskdev/eshkol/actions/runs/50078585648/job/154392815332) passed. All 19 games started, paused and resumed at 320 and 1440 px. Automated title and play checks found no remaining WCAG A or AA violations in the tested states. Device and screen reader review remains open.
+- Both area activities passed again in Chromium and installed mode. The signed PDFs passed all 28 page checks, with watermarks and QR destinations verified. Guest and second-account requests failed appropriately. All 10 anonymous dashboard probes denied access. Private national views still require authorized live validation.
+- Homepage counts were 2,060 lessons, 5,917 worksheets, 2,260 magazine items, 400 coloring pages and 43 games. The editorial counts were 2,246 accepted guides, 1,025 detailed explanations, 313 combined tools and games, 300 calendar and institution pages and 10,855 useful pages excluding news.
+- The independent worksheet audit found 1,354 of 2,548 eligible difficulty cells at ten and 1,194 below ten. The worksheet automation retains ownership.
+- Ten stories in each language passed the catalog, source, byline, image, RSS, hreflang and News checks. No additional reports were published. Revalidate tomorrow's ten leads before use.
+- All 11,600 distinct sitemap URLs were counted. The index, 14 regular sitemaps and 48-hour news map passed. Every practice lesson carries the correct revision. 708 public pages passed targeted discovery. A strict string assertion on the root URL failed. I checked it separately and confirmed the same HTTPS origin and root path with and without the trailing slash. The homepage has the new site name variants in its metadata and structured data. Its sitemap entry omits lastmod.
+- [PR 643](https://github.com/oraskdev/eshkol/pull/643) rebuilds 22 existing puzzle pages. It was building separately when these checks ran. Its 22 paths are in the 731-URL follow-up list alongside the homepage and 708 checked paths. No extra game or page credit was taken.
+- The two area lessons received the early IndexNow acknowledgement. Later lesson and game acknowledgements remain unconfirmed.  IndexNow returned HTTP 200 for a batch of 2 at 2026-12-17T13:32:20.445100043Z. Logged batch samples do not establish individual indexing.
+- The existing Search Console job reported submitted 1 sitemap at 2026-12-17T07:54:02Z. Inspection use reached 1,200 before the new release. The latest aggregate inspection result was 4377/11534 at 2026-12-17T03:36:47Z. Carry 731 activeInspectionPaths from area-bank-dec17-live.json. Four withdrawn Córdoba editions remain excluded. Keep Al-Qasemi and Shenkar held. Recheck GA4 access, report delivery and quota-limited URL inspection.
+- GA4 reported **api-disabled** at 2026-12-17T15:28:44Z. Enable the Analytics Data API in the reporting project and check property Viewer access. Confirm actual delivery separately from completed report and alert checks. Transient HTTP 502 responses occurred during deployment. The final probes returned HTTP 200.
+
+## Earlier release · PR 634
+
+The figures below describe the initial area release before the practice bank went live.
+
 
 [Parallelograms, grades 4–6](https://kitaalef.com/learn/rectangle-pushed-parallelogram-area#mosaic-lab) · [Triangles, grades 4–6](https://kitaalef.com/learn/grid-triangle-enclosing-rectangle#mosaic-lab) · [Evidence](../content/completion/mosaic-lab-dec17-live.json)
 
@@ -6,7 +31,7 @@ Each lesson includes three challenges and 24 original Hebrew problems. Slide the
 
 [Illustrative Mathematics, Grade 6, Unit 1, Lesson 6](https://im.kendallhunt.com/MS/students/1/1/6/index.html) and [Lesson 9](https://im.kendallhunt.com/MS/students/1/1/9/index.html) support the area methods. The existing grade band is 4–6. The half-square calculations are best introduced with teacher support in the younger grades. Checked rectangle products, inverse calculations, perimeter and triangle areas. Tests check all 59 grid positions, reachability of every challenge, answer digests and separation of protected solutions from public hints.
 
-## Verified progress
+## Initial progress before PR 636
 
 | Accepted measure | Live | Target | Shortfall |
 |---|---:|---:|---:|
