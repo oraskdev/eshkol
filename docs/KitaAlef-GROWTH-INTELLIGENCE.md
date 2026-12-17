@@ -1,5 +1,7 @@
 # KitaAlef Growth Intelligence — implementation and acceptance
 
+[Slope practice and GA4 comparison, December 17](KitaAlef-SLOPE-LAB-2026-12-17.md) · [Verification](../content/completion/slope-lab-dec17-live.json). Two existing lessons added 48 checked problems, bringing the total to 4,197. The national GA4 comparison excludes mismatched daily boundaries. Verified all 40 news editions. Keep 600 live URLs pending provider evidence.
+
 [Linear systems, December 17](KitaAlef-SYSTEMS-LAB-2026-12-17.md) · [Verification](../content/completion/systems-lab-dec17-live.json). Two existing lessons added 48 checked problems, bringing the total to 4,149. Verified all 40 news editions. Keep 579 live URLs pending provider evidence.
 
 [Probability, December 17](KitaAlef-CHANCE-LAB-2026-12-17.md) · [Verification](../content/completion/chance-lab-dec17-live.json). Two existing lessons added 48 checked problems, bringing the total to 4,101. Verified all 40 news editions. Keep 563 live URLs pending provider evidence.
