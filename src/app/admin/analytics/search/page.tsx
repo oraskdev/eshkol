@@ -1,3 +1,4 @@
+import { SearchTrend } from "./SearchTrend";
 import { PageCtr } from "./PageCtr";
 import Link from "next/link";
 import { requireZone } from "@/lib/auth/session";
@@ -50,40 +51,6 @@ function Kpis({ current, previous }: { current: Totals | null; previous: Totals 
       <Metric emoji="🎯" label="CTR" {...searchMetric("ctr", current, previous)} />
       <Metric emoji="📍" label="מיקום ממוצע" {...searchMetric("position", current, previous)} />
     </div>
-  );
-}
-
-function Trend({ daily }: { daily: (Totals & { date: string })[] }) {
-  if (!daily.length) return <p className="text-ink/60">אין נתונים יומיים בטווח.</p>;
-  const peakClicks = Math.max(1, ...daily.map((d) => d.clicks));
-  const peakImpressions = Math.max(1, ...daily.map((d) => d.impressions));
-  return (
-    <>
-      <div className="mb-2 flex flex-wrap gap-3 text-sm">
-        <span className="flex items-center gap-1"><i className="inline-block size-3 rounded" style={{ background: "#7c3aed" }} />קליקים</span>
-        <span className="flex items-center gap-1"><i className="inline-block size-3 rounded" style={{ background: "#35b8ff" }} />חשיפות (בקנה מידה נפרד)</span>
-      </div>
-      <div className="flex h-40 items-end gap-1" dir="ltr" role="img" aria-label="קליקים וחשיפות יומיים מ־Google">
-        {daily.map((d) => (
-          <div key={d.date} className="flex h-full flex-1 flex-col justify-end">
-            <div className="flex h-full items-end gap-px">
-              <div title={`${d.date} · קליקים ${fmt(d.clicks)}`} className="flex-1 rounded-t" style={{ height: `${(100 * d.clicks) / peakClicks}%`, minHeight: d.clicks ? 2 : 0, background: "#7c3aed" }} />
-              <div title={`${d.date} · חשיפות ${fmt(d.impressions)}`} className="flex-1 rounded-t" style={{ height: `${(100 * d.impressions) / peakImpressions}%`, minHeight: d.impressions ? 2 : 0, background: "#35b8ff" }} />
-            </div>
-            <span className="mt-1 text-center text-[0.55rem] text-ink/50">{d.date.slice(8)}/{d.date.slice(5, 7)}</span>
-          </div>
-        ))}
-      </div>
-      <details className="mt-3 text-sm">
-        <summary className="cursor-pointer font-semibold text-grape-700">טבלה יומית</summary>
-        <div className="overflow-x-auto">
-          <table className="table-admin">
-            <thead><tr><th>תאריך</th><th>קליקים</th><th>חשיפות</th><th>CTR</th><th>מיקום</th></tr></thead>
-            <tbody>{[...daily].reverse().map((d) => <tr key={d.date}><td dir="ltr">{d.date}</td><td>{fmt(d.clicks)}</td><td>{fmt(d.impressions)}</td><td>{searchValue("ctr", d)}</td><td>{searchValue("position", d)}</td></tr>)}</tbody>
-          </table>
-        </div>
-      </details>
-    </>
   );
 }
 
@@ -153,7 +120,7 @@ export default async function Page({ searchParams }: { searchParams: Promise<{ i
       {coverageSection}
 
       <Panel title="מגמה יומית">
-        <Trend daily={view.daily} />
+        <SearchTrend window={data.windows.current} daily={view.daily} />
       </Panel>
 
       <PageCtr report={view.pageCtr} />

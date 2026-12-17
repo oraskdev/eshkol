@@ -306,3 +306,17 @@ it("classifies a rejected token separately from a Search Console property denial
       .rejects.toMatchObject({failure:{state}});
   }
 });
+
+it("rolls the cached report at Pacific midnight, including summer time and leap day", async () => {
+  vi.stubEnv("GSC_SERVICE_ACCOUNT_JSON", json);
+  const fetcher = vi.fn(async (url:string) => Response.json(
+    url.includes("oauth2") ? {access_token:"fixture-token",expires_in:3600} : {}
+  ));
+  const now = Date.parse("2026-07-07T06:59:59Z");
+  const a = await getGscData({fetcher, now});
+  const b = await getGscData({fetcher, now:now + 1000});
+  expect(a).toMatchObject({windows:{current:{end:"2026-07-03"}}});
+  expect(b).toMatchObject({windows:{current:{end:"2026-07-04"}}});
+  expect(gscWindows(Date.parse("2024-03-03T07:59:59Z")).current.end).toBe("2024-02-28");
+  expect(gscWindows(Date.parse("2024-03-03T08:00:00Z")).current.end).toBe("2024-02-29");
+});

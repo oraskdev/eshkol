@@ -1,3 +1,4 @@
+import { gscWindows, searchDay } from "@/lib/gsc/calendar";
 import { GoogleFailure } from "./GoogleFailure";
 import Link from "next/link";
 import { unstable_cache } from "next/cache";
@@ -36,6 +37,9 @@ export async function GoogleOverview({ first, last }: { first: string; last: str
   const [{ report, checkedAt }, search] = await Promise.all([
     ga4Report(first, last, property), searchReport(first, last, site),
   ]);
+  const checked = Date.parse(search.checkedAt);
+  const { current } = gscWindows();
+  const aligned = first === current.start && last === current.end;
   return <section className="growth-panel google-summary" aria-labelledby="google-period">
     <h2 id="google-period">נתוני Google לטווח שנבחר · <bdi dir="ltr"><time>{first}</time> – <time>{last}</time></bdi></h2>
     <div className="growth-grid">
@@ -61,9 +65,12 @@ export async function GoogleOverview({ first, last }: { first: string; last: str
           <Reading label="קליקים בחיפוש" value={search.totals.clicks} />
         </dl> : search.failure ? <GoogleFailure product="search" failure={search.failure} /> : <p role="status">{search.error}</p>}
         <p>חיפוש באינטרנט (Web) · שעון החוף המערבי בארה״ב{site && <> · <bdi dir="ltr">{site}</bdi></>}</p>
-        <p>כולל נתונים ראשוניים. ייתכן שחסרים ימים אחרונים.</p>
+        <p>הסיכום לנכס כולל נתונים ראשוניים. ייתכן שחסרים ימים אחרונים.</p>
+        {last >= searchDay(checked) && <p>בזמן הבדיקה היום האחרון בטווח טרם הסתיים לפי שעון החיפוש.</p>}
         <Checked at={search.checkedAt} />
-        <Link prefetch={false} href="/admin/analytics/search">דוח מפורט ל־28 ימים בעיכוב של 3 ימים</Link>
+        <p>הדוח המפורט מציג נתונים סופיים לתאריכים <bdi dir="ltr">{current.start} – {current.end}</bdi>.</p>
+        {!aligned && <p><Link prefetch={false} href={"/admin/growth?from="+current.start+"&to="+current.end+"#google-period"}>התאמת הטווח לדוח המפורט</Link></p>}
+        <Link prefetch={false} href="/admin/analytics/search">לדוח המפורט ולבדיקת ימים חסרים</Link>
       </div>
     </div>
     <p className="growth-muted">ביקור יכול לכלול כמה צפיות. חשיפה היא הופעה בתוצאות החיפוש. מקף מציין נתון חסר או מוסתר.</p>

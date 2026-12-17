@@ -533,7 +533,7 @@ export const measurementRevisions: Readonly<Partial<Record<string, string>>> = {
   "/learn/scientific-notation-powers-ten": "2026-12-17",
   "/learn/scientific-notation-multiply": "2026-12-17",
   "/learn/ean-thirteen-check-digit": "2026-12-14",
-  "/learn/order-of-discounts": "2026-12-14",
+  "/learn/order-of-discounts": "2026-12-17",
   "/learn/rhythm-phase": "2026-12-14",
   "/learn/circle-area-radius": "2026-12-17",
   "/learn/gamblers-fallacy-coin-streak": "2026-12-14",

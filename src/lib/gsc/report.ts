@@ -8,19 +8,10 @@ import { findOpportunities, rankedRow, type Opportunity, type Row } from "./oppo
 // Cached Search Console data for the admin report. Raw Google rows are kept in memory for an hour
 // (quota-friendly, fast page loads); everything shown is derived from them per request.
 
-const DAY = 86_400_000;
+import { gscWindows, type Window } from "./calendar";
+export { gscWindows, type Window } from "./calendar";
 const TTL = 60 * 60_000;
 const ERROR_TTL = 5 * 60_000;
-const iso = (ms: number) => new Date(ms).toISOString().slice(0, 10);
-
-export type Window = { start: string; end: string };
-/** Data lags ~2–3 days: the current window ends today−3 and spans 28 days; the previous is the 28 days before. */
-export function gscWindows(now = Date.now()): { current: Window; previous: Window } {
-  const end = Date.UTC(new Date(now).getUTCFullYear(), new Date(now).getUTCMonth(), new Date(now).getUTCDate()) - 3 * DAY;
-  const start = end - 27 * DAY, prevEnd = start - DAY, prevStart = prevEnd - 27 * DAY;
-  return { current: { start: iso(start), end: iso(end) }, previous: { start: iso(prevStart), end: iso(prevEnd) } };
-}
-
 type Raw = {
   fetchedAt: number;
   windows: { current: Window; previous: Window };
@@ -88,7 +79,7 @@ export async function getGscData(options: { fetcher?: Fetcher; now?: number; for
   const config = gscConfig();
   if (config.status !== "ok") return { status: config.status };
   const now = options.now ?? Date.now();
-  const key = config.siteUrl + " " + config.account.client_email;
+  const key = config.siteUrl + " " + config.account.client_email + " " + gscWindows(now).current.end;
   if (!options.force && cache && cache.key === key && now - cache.at < cache.ttl) return cache.value;
   const value = fetchRaw(config, options.fetcher ?? fetch, now);
   cache = { key, at: now, ttl: TTL, value };
