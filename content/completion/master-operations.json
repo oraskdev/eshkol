@@ -1,7 +1,7 @@
 {
   "specification": "Master Completion, Growth Intelligence & Autonomous Operations, sections 1–26",
-  "verifiedAt": "2026-12-17T15:32:24.367599+00:00",
-  "verifiedRelease": "e5dc133282a2dcec4b93d3fef30ba7ace12f6945",
+  "verifiedAt": "2026-12-17T16:54:09.614040+00:00",
+  "verifiedRelease": "413204e3ce3c5ea979cbc62df9c2904223b4bced",
   "worksheetsAutomation": "Automation_e58f29f628588191a7618304ed85e1d5",
   "growthAutomation": "Automation_129a876ce01081918ed3114a92204970",
   "terms": "Coverage pairs without age-matched primary evidence are tracked separately. Public URLs, distinct worked prompts, explanation sections, computer capabilities and provider index membership are different measurements.",
@@ -178,14 +178,14 @@
       "section": "10",
       "requirement": "Worksheet coverage",
       "target": 2548,
-      "verifiedProductionCount": 1354,
-      "remaining": 1194,
-      "qualityVerification": "Grade 3 biology met all four targets. Verified 14 distinct URLs across levels. Of 637 eligible pairs, 332 meet all four targets. 1,194 difficulty cells remain below ten including 300 empty cells.",
+      "verifiedProductionCount": 1358,
+      "remaining": 1190,
+      "qualityVerification": "Grade 3 geography verified at ten distinct URLs for each of four levels and the union. Of 637 eligible pairs, 333 pass all four. 1,190 cells remain below ten including 300 empty cells.",
       "dependencies": "age-matched-source-v1 production API",
       "status": "in_progress",
-      "productionEvidence": "content/completion/grade-three-biology-dec17-live.json",
-      "nextAction": "Reconcile current release, two branches and live eligible denominator before choosing the next single subject and cohort. Confirm the gap and source before authoring. Recheck all four levels and unique URLs, print and SEO receipts. Preserve separate curriculum holds.",
-      "lastCheckedAt": "2026-12-17T12:02:39.765032+00:00",
+      "productionEvidence": "content/completion/grade-three-geography-dec17-live.json",
+      "nextAction": "Reconcile GitHub, production and the live denominator. Select another single eligible cohort. Keep unmapped pairs separate and verify independent answer and print evidence.",
+      "lastCheckedAt": "2026-12-17T16:54:09.614040+00:00",
       "inventoryEvidence": "content/completion/worksheet-eligible-status.json",
       "preschoolAudit": {
         "evidence": "content/completion/grade-five-area-live.json",
@@ -529,25 +529,25 @@
     },
     "lessons": {
       "target": 2000,
-      "verifiedProductionCount": 2060,
+      "verifiedProductionCount": 2062,
       "remaining": 0,
-      "qualityVerification": "Two new Grade 3 lessons on animal groups and plant growth link to five different investigations each.",
+      "qualityVerification": "Two Grade 3 lessons on compass directions and map keys link to three worksheets each.",
       "dependencies": "Verified educational resources",
       "status": "met",
-      "productionEvidence": "content/completion/area-bank-dec17-live.json",
+      "productionEvidence": "content/completion/grade-three-geography-dec17-live.json",
       "nextAction": "Verify current production and complete remaining educational scope",
-      "lastCheckedAt": "2026-12-17T15:32:24.367599+00:00"
+      "lastCheckedAt": "2026-12-17T16:54:09.614040+00:00"
     },
     "worksheets": {
       "target": 5000,
-      "verifiedProductionCount": 5917,
+      "verifiedProductionCount": 5923,
       "remaining": 0,
-      "qualityVerification": "Ten new Grade 3 Hebrew biology worksheets. All four stages, protected PDFs, first-page previews, QR destinations and exact Grade 3 filters checked.",
+      "qualityVerification": "Six Grade 3 geography maps. All stages, protected PDFs, previews, QR destinations and exact filters verified.",
       "dependencies": "Verified educational resources",
       "status": "met",
-      "productionEvidence": "content/completion/area-bank-dec17-live.json",
+      "productionEvidence": "content/completion/grade-three-geography-dec17-live.json",
       "nextAction": "Verify current production and complete remaining educational scope",
-      "lastCheckedAt": "2026-12-17T15:32:24.367599+00:00"
+      "lastCheckedAt": "2026-12-17T16:54:09.614040+00:00"
     },
     "toolsAndGames": {
       "target": 300,
@@ -606,14 +606,14 @@
     },
     "publicPagesExcludingNews": {
       "target": 9600,
-      "verifiedProductionCount": 10855,
+      "verifiedProductionCount": 10880,
       "remaining": 0,
-      "qualityVerification": "Current production acceptance count. The ten printables, two new lessons and ten grade catalogs passed live discovery.",
+      "qualityVerification": "Production acceptance count. The six printables, two lessons and Grade 3 geography catalog passed discovery.",
       "dependencies": "Verified educational resources",
       "status": "met",
-      "productionEvidence": "content/completion/area-bank-dec17-live.json",
+      "productionEvidence": "content/completion/grade-three-geography-dec17-live.json",
       "nextAction": "Verify current production and complete remaining educational scope",
-      "lastCheckedAt": "2026-12-17T15:32:24.367599+00:00"
+      "lastCheckedAt": "2026-12-17T16:54:09.614040+00:00"
     },
     "reviewedIntents": {
       "target": 824,
@@ -671,7 +671,7 @@
       "lastCheckedAt": "2026-12-17T15:32:24.367599+00:00"
     }
   },
-  "deployment": "dep-dchvh78uv8cc73839kvg",
+  "deployment": "dep-dci0tmbncjis73e2dit0",
   "automationReceipts": [
     {
       "id": "Automation_e58f29f628588191a7618304ed85e1d5",
@@ -2914,7 +2914,7 @@
       "/en/stock-market-for-kids/charts",
       "/ru/stock-market-for-kids/charts"
     ],
-    "nextAction": "Carry 731 activeInspectionPaths from area-bank-dec17-live.json. Four withdrawn Córdoba editions remain excluded. Keep Al-Qasemi and Shenkar held. Recheck GA4 access, report delivery and quota-limited URL inspection."
+    "nextAction": "Retain 757 activeInspectionPaths in grade-three-geography-dec17-live.json in the existing inspection workflow. Exclude the four withdrawn Córdoba editions. Keep Al-Qasemi and Shenkar held. Preserve private boundaries and provider limits. Verify GA4 access and report delivery separately."
   },
   "pairLabVerification": {
     "verifiedAt": "2026-12-14T15:26:19.661567+00:00",
@@ -3542,5 +3542,14 @@
     },
     "pendingInspection": 731,
     "nextAction": "Carry 731 activeInspectionPaths from area-bank-dec17-live.json. Four withdrawn Córdoba editions remain excluded. Keep Al-Qasemi and Shenkar held. Recheck GA4 access, report delivery and quota-limited URL inspection."
+  },
+  "gradeThreeGeographyVerification": {
+    "verifiedAt": "2026-12-17T16:54:09.614040+00:00",
+    "release": "413204e3ce3c5ea979cbc62df9c2904223b4bced",
+    "report": "docs/KitaAlef-GRADE-THREE-GEOGRAPHY-2026-12-17.md",
+    "evidence": "content/completion/grade-three-geography-dec17-live.json",
+    "snapshot": "content/completion/worksheet-eligible-status.json",
+    "remainingCells": 1190,
+    "pendingInspectionFile": "content/completion/grade-three-geography-dec17-live.json#activeInspectionPaths"
   }
 }

@@ -1,5 +1,11 @@
 # KitaAlef · Production, content and SEO acceptance
 
+## גאוגרפיה לכיתה ג׳ · כיווני השמיים ומקרא מפה · 17 בדצמבר 2026
+
+[כל עשרת הדפים](https://kitaalef.com/worksheets/grades/3/geography) · [כיווני השמיים](https://kitaalef.com/learn/map-compass-neighbours) · [מקרא מפה](https://kitaalef.com/learn/map-symbols-and-keys) · [דוח בדיקה](KitaAlef-GRADE-THREE-GEOGRAPHY-2026-12-17.md)
+
+נוספו שישה דפי עבודה עם מפות מקוריות, ארבע משימות מדורגות בכל דף ושני שיעורים. בכל רמה נמצאו עשר כתובות שונות במקום ארבע. באיחוד יש עשר כתובות. באתר כולו 1,358 מתוך 2,548 תאי הרמות עומדים ביעד. נותרו 1,190 תאים להשלמה. האינדוקס של הדפים החדשים במנועי החיפוש טרם אומת.
+
 [Practice bank verification, December 17](KitaAlef-MOSAIC-LAB-2026-12-17.md) · [Latest receipts](../content/completion/area-bank-dec17-live.json). Production serves 53,490 checked exercises. All 113 bank lessons passed revision and delivery checks. Carry 731 activeInspectionPaths from area-bank-dec17-live.json. Four withdrawn Córdoba editions remain excluded. Keep Al-Qasemi and Shenkar held. Recheck GA4 access, report delivery and quota-limited URL inspection.
 
 [Area practice and GA4 comparison, December 17](KitaAlef-MOSAIC-LAB-2026-12-17.md) · [Verification](../content/completion/mosaic-lab-dec17-live.json). Two existing lessons added 48 checked problems, bringing the total to 4,245. GA4 now compares page views alongside active users on closed property days. Verified all 40 news editions. Keep 625 live URLs pending provider evidence.
