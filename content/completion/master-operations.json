@@ -1338,6 +1338,36 @@
       "merge": "1151c29",
       "scope": "Practice bank: 49,245 deterministic worked exercises in 47 maths skill families on 113 existing lessons, each re-solved by an independent Python checker; answer-first panel on lesson pages; progress counts only checker-verified exact text",
       "verified": "Live on 1151c29: progress API workedExercises accepted 53,490 (target 50,000), remaining 0 for every target; #practice-bank present on sampled lessons; discovery check passed on 4 lesson paths"
+    },
+    {
+      "pr": "https://github.com/oraskdev/eshkol/pull/639",
+      "merge": "c4d0153",
+      "scope": "Arcade game engine (score, streaks, levels, lives, timer, stars, WebAudio, pause, reduced motion, touch/keyboard); 8 puzzles rebuilt as real games; 11 new games",
+      "verified": "Live: /games 43 = homepage = sitemap; discovery passed on /games and 5 game pages"
+    },
+    {
+      "pr": "https://github.com/oraskdev/eshkol/pull/643",
+      "merge": "8f3a127",
+      "scope": "Remaining 22 puzzles rebuilt on the arcade engine at their existing URLs with generated boards, 3 levels, undo and move par",
+      "verified": "Live: discovery passed on 10 rebuilt /games paths; count 43"
+    },
+    {
+      "pr": "https://github.com/oraskdev/eshkol/pull/644",
+      "merge": "7c579c6",
+      "scope": "17 new arcade games across kindergarten to grade 9, English, Hebrew grammar, science and geography",
+      "verified": "Live on 7c579c6: homepage '60 משחקי למידה', /games 60 = sitemap; discovery passed on /games and 9 new game pages"
+    },
+    {
+      "pr": "https://github.com/oraskdev/eshkol/pull/637",
+      "merge": "65ae197",
+      "scope": "Super-admin downloads drill-down: what was downloaded, by which account (masked), when, with type and persona breakdowns; no format or anonymous data because neither is recorded",
+      "verified": "Live: /admin/growth/downloads redirects anonymous visitors to /login (307)"
+    },
+    {
+      "pr": "https://github.com/oraskdev/eshkol/pull/642",
+      "merge": "e5dc133",
+      "scope": "Brand search: WebSite/Organization alternateName Kita Alef, כיתה אלף, KitaAlef.com; homepage title and description include Kita Alef",
+      "verified": "Live homepage title and JSON-LD confirmed; Search Console last crawl of / was 2026-12-13, so not yet seen by Google"
     }
   ],
   "hostingPlan": {
