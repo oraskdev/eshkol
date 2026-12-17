@@ -1,5 +1,7 @@
 # KitaAlef · Production, content and SEO acceptance
 
+[Area practice and GA4 comparison, December 17](KitaAlef-MOSAIC-LAB-2026-12-17.md) · [Verification](../content/completion/mosaic-lab-dec17-live.json). Two existing lessons added 48 checked problems, bringing the total to 4,245. GA4 now compares page views alongside active users on closed property days. Verified all 40 news editions. Keep 625 live URLs pending provider evidence.
+
 ## ביולוגיה לכיתה ג׳ · חיים בקבוצה וצמיחת שתילים · 17 בדצמבר 2026
 
 [איך קבוצה מסייעת לבעלי חיים](https://kitaalef.com/learn/animal-group-survival) · [תנאי סביבה וצמיחת שתילים](https://kitaalef.com/learn/plant-growth-evidence) · [קטלוג ביולוגיה לכיתה ג׳](https://kitaalef.com/worksheets/grades/3/biology) · [סינון לפי רמה](https://kitaalef.com/worksheets?band=%D7%92&subject=%D7%91%D7%99%D7%95%D7%9C%D7%95%D7%92%D7%99%D7%94) · [דוח הבדיקות](KitaAlef-GRADE-THREE-BIOLOGY-2026-12-17.md) · [נתוני האימות](../content/completion/grade-three-biology-dec17-live.json)
