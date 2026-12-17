@@ -24,6 +24,7 @@ export async function verifySearchCards(browser,base,capture) {
         assert.equal(await lab.locator('[data-state="סגור"]').count(),8);
         await cards.nth(binary ? 3 : 0).press("Space");
         assert.match(await status.innerText(),/נשארו/);
+        assert.equal(await lab.getByRole("button", { name: binary ? /מקום 4\s*14\s*נבדק/ : /מקום 1\s*43\s*נבדק/ }).count(), 1);
         assert.equal(await lab.locator('[data-state="נפסל"]').count(),binary ? 3 : 0);
         assert.equal(await page.evaluate(()=>document.documentElement.scrollWidth>innerWidth),false);
         await capture?.(page,lab,slug,width,"range");

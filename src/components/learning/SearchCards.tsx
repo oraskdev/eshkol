@@ -54,10 +54,9 @@ export function SearchCards({ mode }: { mode: SearchMode }) {
           const outside = pos < lo || pos > hi;
           const state = revealed ? (value === target ? "נמצא" : "נבדק") : outside ? "נפסל" : "סגור";
           return <button type="button" key={pos} dir="rtl" aria-disabled={revealed || finished || outside}
-            aria-label={"מקום " + pos + ", " + state + (revealed ? ", ערך " + value : "")}
             data-state={state} onClick={() => { if (!outside) choose(pos); }}>
             <small>מקום {pos}</small>
-            <b>{revealed ? value : outside ? "×" : "?"}</b>
+            <b aria-hidden={!revealed}>{revealed ? value : outside ? "×" : "?"}</b>
             <small>{state}</small>
           </button>;
         })}
