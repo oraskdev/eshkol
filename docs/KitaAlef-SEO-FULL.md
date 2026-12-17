@@ -1,5 +1,7 @@
 # KitaAlef · Production, content and SEO acceptance
 
+[Slope practice and GA4 comparison, December 17](KitaAlef-SLOPE-LAB-2026-12-17.md) · [Verification](../content/completion/slope-lab-dec17-live.json). Two existing lessons added 48 checked problems, bringing the total to 4,197. The national GA4 comparison excludes mismatched daily boundaries. Verified all 40 news editions. Keep 600 live URLs pending provider evidence.
+
 ## אסטרונומיה לכיתה ג׳ · מסלולים וסדר כוכבי הלכת · 17 בדצמבר 2026
 
 [מסלולי הארץ והירח](https://kitaalef.com/learn/moon-earth-orbit-model) · [סדר כוכבי הלכת](https://kitaalef.com/learn/planet-order-map) · [קטלוג אסטרונומיה לכיתה ג׳](https://kitaalef.com/worksheets/grades/3/astronomy) · [סינון לפי רמה](https://kitaalef.com/worksheets?band=%D7%92&subject=%D7%90%D7%A1%D7%98%D7%A8%D7%95%D7%A0%D7%95%D7%9E%D7%99%D7%94) · [דוח הבדיקות](KitaAlef-GRADE-THREE-ASTRONOMY-2026-12-17.md) · [נתוני האימות](../content/completion/grade-three-astronomy-dec17-live.json)
