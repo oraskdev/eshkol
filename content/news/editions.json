@@ -1379,52 +1379,6 @@
       ]
     }
   },
-  "shenkar-walnut-aluminium-shoe": {
-    "digest": "d6b1ee25bca160649cdbc9237e826d9ca8e47598b1bc447b9c8c8c1775d0cf5e",
-    "revised": "2026-12-16",
-    "en": {
-      "title": "Daniel Tal wins a footwear award with a single curve of walnut",
-      "intro": "Follow the wooden line on Daniel Tal’s STRUT shoe and it bends to meet a gleaming metal frame. On December 16, Shenkar announced that the Global Footwear Awards had named Tal Emerging Footwear Designer of the Year.",
-      "sections": [
-        {
-          "heading": "How the shape holds together",
-          "text": "Tal bent American walnut in a single mould and paired it with polished aluminium. The familiar high heel became a study of proportion and balance. Supervised by Uri Aroesti, STRUT also took first place in Women’s Fashion and Artistic Footwear."
-        },
-        {
-          "heading": "Three sketches to compare",
-          "text": "Draw a chair in profile with one line. In a second sketch mark where you would switch from wood to metal. In the third change only the thickness of the legs. Ask a classmate which chair looks steadier and how they would test that prediction."
-        }
-      ]
-    },
-    "ar": {
-      "title": "منحنى من خشب الجوز يقود دانيال تال إلى جائزة في تصميم الأحذية",
-      "intro": "يمكن للعين أن تتتبع خط الخشب في حذاء STRUT حتى يلتقي بإطار معدني لامع. وأعلنت شنكار في 16 ديسمبر أن دانيال تال فاز بلقب مصمم الأحذية الصاعد لهذا العام في مسابقة Global Footwear Awards.",
-      "sections": [
-        {
-          "heading": "كيف يتماسك الشكل؟",
-          "text": "ثنى تال خشب الجوز الأمريكي في قالب واحد وجمعه مع الألومنيوم المصقول. وحوّل شكل الحذاء ذي الكعب العالي إلى دراسة للتناسب والتوازن. وأحرز المشروع الذي أشرف عليه أوري أروئستي المركز الأول أيضا في فئتي الموضة النسائية والأحذية الفنية."
-        },
-        {
-          "heading": "ثلاثة رسوم للمقارنة",
-          "text": "ارسم كرسيا من الجانب بخط واحد. في الرسم الثاني حدّد موضع الانتقال من الخشب إلى المعدن. في الثالث غيّر سمك الأرجل فقط. اسأل زميلا أي الكراسي يبدو أثبت وكيف يختبر توقعه."
-        }
-      ]
-    },
-    "ru": {
-      "title": "Изгиб орехового дерева принёс Даниэлю Талю награду за дизайн обуви",
-      "intro": "У туфли STRUT можно проследить взглядом всю линию дерева до стыка с блестящим металлическим каркасом. 16 декабря институт «Шенкар» сообщил, что жюри Global Footwear Awards назвало Даниэля Таля лучшим начинающим дизайнером обуви года.",
-      "sections": [
-        {
-          "heading": "Как держится форма",
-          "text": "Таль согнул древесину американского ореха в одной форме и соединил её с полированным алюминием. Привычная туфля на каблуке стала исследованием пропорций и равновесия. Проект под руководством Ури Ароэсти также занял первые места в категориях женской моды и художественной обуви."
-        },
-        {
-          "heading": "Три эскиза для сравнения",
-          "text": "Нарисуйте стул сбоку одной линией. На втором рисунке отметьте переход от дерева к металлу. На третьем измените только толщину ножек. Спросите у соседа, какой стул выглядит устойчивее и как проверить догадку."
-        }
-      ]
-    }
-  },
   "boise-bergen-storytelling-class": {
     "digest": "5eb7b4c8d52bc1f071e49e2965fc5805c8e01eb78388b4166addd4ea48f2c0a2",
     "revised": "2026-12-16",
@@ -1835,6 +1789,52 @@
         {
           "heading": "Два вопроса к одному отрывку",
           "text": "Дважды прочитайте вслух абзац знакомого рассказа, меняя интонацию. Отметьте слово, которое вы выделили иначе. Задайте один вопрос о желании героя и второй о выборе слов автором. На какой можно ответить по одному абзацу?"
+        }
+      ]
+    }
+  },
+  "berkeley-twisted-light-ion-pair": {
+    "digest": "a08ac73e57919201570b9e76835762c4de1461fc5705b0f84bdcda2351c82742",
+    "revised": "2026-12-17",
+    "en": {
+      "title": "How Berkeley physicists set a pair of ions spinning with twisted light",
+      "intro": "At a physics doctoral qualifying exam, chemist Michael Zuerch heard about an experiment that offered an explanation for a puzzle in chemistry. In a December 15 report, UC Berkeley described how Yu-Lung Tang and his adviser Hartmut Häffner studied light with a wavefront that twists like a corkscrew.",
+      "sections": [
+        {
+          "heading": "Two particles in a trap",
+          "text": "The researchers used electric fields to trap two identical calcium ions about five micrometres apart. Twisted light set the pair spinning. The ions were too far apart to form a molecule. The experiment measured their motion and suggests a possible model for future studies of molecules."
+        },
+        {
+          "heading": "Drawing a tiny distance",
+          "text": "Let two centimetres on paper represent one micrometre. Mark the ion centres ten centimetres apart. What was the actual separation in millimetres? Divide five by a thousand to get 0.005 millimetres. What information about the motion is missing from your drawing?"
+        }
+      ]
+    },
+    "ar": {
+      "title": "كيف جعل باحثو بيركلي أيونين يدوران باستخدام ضوء ملتف؟",
+      "intro": "في امتحان تأهيلي لطالب دكتوراه في الفيزياء سمع الكيميائي مايكل زيرخ عن تجربة اقترحت تفسيرا للغز في الكيمياء. وفي تقرير نشرته جامعة كاليفورنيا في بيركلي في 15 ديسمبر شرحت كيف درس يو لونغ تانغ ومشرفه هارتموت هافنر ضوءا تلتف جبهة موجته على شكل لولب.",
+      "sections": [
+        {
+          "heading": "جسيمان في مصيدة",
+          "text": "استخدم الباحثان مجالات كهربائية لاحتجاز أيونين متماثلين من الكالسيوم تفصل بينهما مسافة تقارب خمسة ميكرومترات. جعل الضوء الملتف الزوج يدور. كانت المسافة أكبر من أن يتكوّن جزيء. قاس الباحثان حركة الأيونين وقد يفيد النظام مستقبلا نموذجا لدراسة الجزيئات."
+        },
+        {
+          "heading": "رسم مسافة ضئيلة",
+          "text": "اجعل كل سنتيمترين على الورق يمثلان ميكرومترا واحدا. ضع نقطتين لمركزي الأيونين تفصل بينهما عشرة سنتيمترات. ما المسافة الحقيقية بالمليمترات؟ بقسمة خمسة على ألف نحصل على 0.005 مليمتر. ما الذي لا يخبرنا به الرسم عن الحركة؟"
+        }
+      ]
+    },
+    "ru": {
+      "title": "Как физики из Беркли заставили пару ионов вращаться с помощью закрученного света",
+      "intro": "На квалификационном экзамене аспиранта-физика химик Майкл Цюрх услышал об опыте, который помог объяснить давнюю загадку химии. 15 декабря Калифорнийский университет в Беркли рассказал, как Юй-Лун Тан и его научный руководитель Хартмут Хеффнер изучали свет с волновым фронтом в форме винтовой поверхности.",
+      "sections": [
+        {
+          "heading": "Две частицы в ловушке",
+          "text": "Электрические поля удерживали два одинаковых иона кальция на расстоянии около пяти микрометров друг от друга. Закрученный свет привёл пару во вращение. Ионы находились слишком далеко друг от друга для образования молекулы. Учёные измерили движение пары и предложили в будущем использовать такую систему как модель для изучения молекул."
+        },
+        {
+          "heading": "Как нарисовать крошечное расстояние",
+          "text": "Пусть одному микрометру соответствуют два сантиметра на бумаге. Отметьте центры ионов в десяти сантиметрах друг от друга. Сколько миллиметров разделяло их на самом деле? Делим пять на тысячу и получаем 0,005 миллиметра. Чего нельзя узнать о движении по этому рисунку?"
         }
       ]
     }
