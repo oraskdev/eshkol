@@ -1,0 +1,22 @@
+.lab { background:#f2f8fd; color:#142e51; border:1px solid #b0c9df; border-radius:20px; padding:clamp(12px,3vw,24px); margin-block:1.6rem; font-variant-numeric:tabular-nums; scroll-margin-top:90px }
+.lab h2 { font-size:1.4rem; margin:6px 0 }
+.tag { color:#075969; font-weight:700 }
+.plot { background:white; padding:14px; border-radius:14px; margin:14px 0 }
+.row+.row { margin-top:12px }
+.row>div:first-child { display:flex; justify-content:space-between; flex-wrap:wrap }
+.track { height:12px; margin-top:5px; background:#e2e9f2; border-radius:6px; overflow:hidden }
+.track div { height:100%; background:#42659b; border-radius:6px }
+.row:nth-child(2) .track div { background:#7441a4 }
+.row:last-child .track div { background:#007261 }
+.range { display:block; font-weight:bold }
+.range b { float:left; color:#034d7d }
+.range input { display:block; margin:0; width:100%; height:44px; accent-color:#075c89; cursor:pointer }
+.feedback { background:#dcf4ec; padding:12px; color:#11493e; border-radius:12px }
+.feedback bdi { font:bold 1.02rem/1.5 Arial,sans-serif }
+.buttons { display:flex; flex-wrap:wrap; gap:8px; margin-block:14px }
+.buttons button { font:inherit; min-height:44px; border:1px solid #184e87; padding:6px 12px; border-radius:12px; color:#134d86; background:white; cursor:pointer }
+.buttons button:last-child { color:white; background:#134d86 }
+.buttons button:disabled { color:#46586a; background:#e8eff5; border-color:#afc4d6; cursor:default }
+.lab :focus-visible { outline:3px solid #874905; outline-offset:3px }
+.lab a { text-decoration:underline; color:#104f7f }
+@media print { .lab { display:none } }

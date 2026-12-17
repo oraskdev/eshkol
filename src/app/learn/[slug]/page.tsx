@@ -1,3 +1,4 @@
+import { PriceSteps } from "@/components/learning/PriceSteps";
 import { MosaicLab } from "@/components/learning/MosaicLab";
 import { SlopeLab } from "@/components/learning/SlopeLab";
 import { LineLab } from "@/components/learning/LineLab";
@@ -223,6 +224,9 @@ export default async function ResourcePage({ params }: Props) {
         )}
         {(r.slug === "set-union-unique-visitors" || r.slug === "set-union-probability") && (
           <UnionLab key={r.slug} probability={r.slug === "set-union-probability"} />
+        )}
+        {(r.slug === "order-of-discounts" || r.slug === "percent-up-then-down") && (
+          <PriceSteps key={r.slug} increase={r.slug === "percent-up-then-down"} />
         )}
         {(r.slug === "rectangle-pushed-parallelogram-area" || r.slug === "grid-triangle-enclosing-rectangle") && (
           <MosaicLab key={r.slug} triangle={r.slug === "grid-triangle-enclosing-rectangle"} />

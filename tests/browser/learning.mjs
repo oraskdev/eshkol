@@ -1,3 +1,4 @@
+import { verifyPriceSteps } from "./price-steps.mjs";
 import { verifyArcadeAccess } from "./arcade-access.mjs";
 import { verifyMosaicLab } from "./mosaic-lab.mjs";
 import { verifySlopeLab } from "./slope-lab.mjs";
@@ -215,6 +216,7 @@ try {
   await verifyChanceLab(browser, base);
   await verifyLineLab(browser, base);
   await verifyMosaicLab(browser, base);
+  await verifyPriceSteps(browser, base);
   await verifyArcadeAccess(browser, base);
   await verifySlopeLab(browser, base);
   await verifyCompareRectangles(browser, base);
