@@ -29,3 +29,19 @@ it("withholds comparisons when no property date has verifiably ended", () => {
   expect(ga4Comparison(days, "2027-01-01T00:00Z")).toBeNull();
   expect(check([])).toBeNull();
 });
+
+it("shows an independent page-view trend when users and views move in opposite directions", () => {
+  const latest: GaDay = { date: "2026-12-31", state: "visible", counts: { activeUsers: 13, views: 97 } };
+  const result = check([latest, days[3], days[0]])!;
+  expect(result.comparisons.map(r=>r.views)).toEqual([
+    { before: 0, after: 97, difference: 97 }, { before: 72, after: 97, difference: 25 },
+  ]);
+  expect(result.comparisons[1].change?.difference).toBe(-11);
+});
+it("never infers hidden, absent or unavailable page views", () => {
+  for (const state of ["missing","suppressed"] as const) {
+    const hidden: GaDay = { date: "2026-12-31", state };
+    expect(check([days[0],hidden])?.comparisons.map(r=>r.views)).toEqual([null,null]);
+    expect(check([days[2],{...hidden,date:"2026-12-30"}])?.comparisons.map(r=>r.views)).toEqual([null,null]);
+  }
+});

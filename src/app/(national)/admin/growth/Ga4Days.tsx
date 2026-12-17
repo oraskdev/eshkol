@@ -73,21 +73,20 @@ export function Ga4Days({ days, local, checkedAt, timeZone }: {
       })}
     </div>
     <section id="ga4-closed-days" aria-labelledby="ga4-comparison-heading">
-      <h3 id="ga4-comparison-heading">איך השתנה מספר המשתמשים הפעילים?</h3>
+      <h3 id="ga4-comparison-heading">משתמשים פעילים וצפיות לפי ימי הנכס ב־GA4</h3>
       {comparison ? <>
         <p>התאריך האחרון שהסתיים בטווח שנבחר לפי שעון הנכס · <bdi style={{whiteSpace: "nowrap"}}>{comparison.date}</bdi></p>
-        <ul>{comparison.comparisons.map(({ previousDate, offset, change, reason }) =>
+        <ul>{comparison.comparisons.map(({ previousDate, offset, change, views, reason }) =>
           <li key={offset}>
             {offset === 1 ? "לעומת היום הקודם" : "לעומת אותו יום בשבוע הקודם"} (<bdi style={{whiteSpace: "nowrap"}}>{previousDate}</bdi>) ·{" "}
-            {change ? <>
-              {change.before.toLocaleString("he-IL")} אז, {change.after.toLocaleString("he-IL")} בתאריך האחרון ·{" "}
-              <strong>{change.difference === 0 ? "ללא שינוי" :
-                Math.abs(change.difference).toLocaleString("he-IL") + (change.difference > 0 ? " יותר" : " פחות")}</strong>
+            {change && views ? <>
+              <MetricDelta label="משתמשים פעילים" {...change} />
+              <MetricDelta label="צפיות" {...views} />
             </> : reason === "outside" ? "תאריך ההשוואה מחוץ לטווח. אפשר להרחיב את טווח התאריכים."
               : reason === "suppressed" ? "ההשוואה מוסתרת לשמירה על הפרטיות" : "חסר נתון להשוואה"}
           </li>
         )}</ul>
-        <p className="growth-muted">ההשוואה כוללת רק ימים שהסתיימו. נתוני Google האחרונים עוד עשויים להתעדכן. המספרים לבדם אינם מסבירים מה גרם לשינוי.</p>
+        <p className="growth-muted">ההשוואה כוללת רק ימים שהסתיימו. משתמש אחד יכול לצפות בכמה דפים או לחזור לאותו דף. הצפיות אינן מספר הביקורים. נתוני Google האחרונים עוד עשויים להתעדכן. המספרים לבדם אינם מסבירים מה גרם לשינוי.</p>
       </> : <p>אין בטווח תאריך שאפשר לאשר שהסתיים לפי שעון הנכס.</p>}
     </section>
     <section aria-labelledby="paired-views-title" id="paired-views">
@@ -144,4 +143,14 @@ export function Ga4Days({ days, local, checkedAt, timeZone }: {
       </div>
     </details>
   </>;
+}
+
+function MetricDelta({ label, before, after, difference }: {
+  label: string; before: number; after: number; difference: number;
+}) {
+  return <div>
+    {label} · {before.toLocaleString("he-IL")} אז, {after.toLocaleString("he-IL")} בתאריך האחרון ·{" "}
+    <strong>{difference === 0 ? "ללא שינוי" :
+      Math.abs(difference).toLocaleString("he-IL") + (difference > 0 ? " יותר" : " פחות")}</strong>
+  </div>;
 }

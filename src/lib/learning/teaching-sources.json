@@ -15868,24 +15868,24 @@
   {
     "lesson": "rectangle-pushed-parallelogram-area",
     "sheets": [],
-    "issuer": "ויקיפדיה",
-    "title": "Shear mapping",
-    "scope": "הערך מתאר העתקה שמזיזה כל נקודה במקביל לכיוון קבוע, הופכת ריבועים למקביליות ושומרת על השטח. המלבן שהוטה, חישובי ההיקף והתרגיל נכתבו לתרגול.",
-    "printLabel": "Wikipedia (English), Shear mapping",
-    "url": "https://en.wikipedia.org/wiki/Shear_mapping",
-    "checkedAt": "2026-12-06",
-    "sourceSha256": "86287a3e8782bcdf6dbbcb44b38d648aa8e438772a3b2bad738de94c85d19e5b"
+    "issuer": "Illustrative Mathematics",
+    "title": "Area of Parallelograms",
+    "scope": "תרגול בחירת בסיס וגובה מאונך וחישוב שטח מקבילית. דגם ההטיה והמשימות נכתבו עבור השיעור.",
+    "printLabel": "IM Math 6, Unit 1, Lesson 6",
+    "url": "https://im.kendallhunt.com/MS/students/1/1/6/index.html",
+    "checkedAt": "2026-12-17",
+    "sourceSha256": "c902658cc9d6b11f094f3edec05d7cb0a632a39a8d64625400c8d26c75bd063e"
   },
   {
     "lesson": "grid-triangle-enclosing-rectangle",
     "sheets": [],
-    "issuer": "ויקיפדיה",
-    "title": "Pick's theorem",
-    "scope": "הערך עוסק בשטח של מצולע שקודקודיו בנקודות רשת, ונותן את הנוסחה של פיק לפי מספר נקודות הרשת שבפנים ועל השפה. שיטת המלבן החוסם, הדוגמה והתרגיל נכתבו לתרגול.",
-    "printLabel": "Wikipedia (English), Pick's theorem",
-    "url": "https://en.wikipedia.org/wiki/Pick%27s_theorem",
-    "checkedAt": "2026-12-06",
-    "sourceSha256": "93252b3436c277a3c375019a0e1f82af3a8137e9acfbf21b516b8b9205e10467"
+    "issuer": "Illustrative Mathematics",
+    "title": "Formula for the Area of a Triangle",
+    "scope": "חישוב שטח משולש לפי בסיס וגובה. בשיעור מחילים את הכלל על משולשי הפינה ומחסרים את שטחיהם מן המלבן.",
+    "printLabel": "IM Math 6, Unit 1, Lesson 9",
+    "url": "https://im.kendallhunt.com/MS/students/1/1/9/index.html",
+    "checkedAt": "2026-12-17",
+    "sourceSha256": "f57cbdb41dcf27fd5d78a7abee21eca10dc15d7b7836ea1f7ee78fd5ef727b8c"
   },
   {
     "lesson": "picture-frame-area-subtract",

@@ -1,3 +1,4 @@
+import { MosaicLab } from "@/components/learning/MosaicLab";
 import { SlopeLab } from "@/components/learning/SlopeLab";
 import { LineLab } from "@/components/learning/LineLab";
 import { ScaleLab } from "@/components/learning/ScaleLab";
@@ -219,6 +220,9 @@ export default async function ResourcePage({ params }: Props) {
         )}
         {(r.slug === "set-union-unique-visitors" || r.slug === "set-union-probability") && (
           <UnionLab key={r.slug} probability={r.slug === "set-union-probability"} />
+        )}
+        {(r.slug === "rectangle-pushed-parallelogram-area" || r.slug === "grid-triangle-enclosing-rectangle") && (
+          <MosaicLab key={r.slug} triangle={r.slug === "grid-triangle-enclosing-rectangle"} />
         )}
         {(r.slug === "slope-rate-of-change" || r.slug === "perpendicular-slopes-negative-reciprocal") && (
           <SlopeLab key={r.slug} perpendicular={r.slug === "perpendicular-slopes-negative-reciprocal"} />
