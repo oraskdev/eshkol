@@ -1,0 +1,19 @@
+.lab { scroll-margin-top: 6rem; margin-block: 1.5rem; }
+.play { border-radius: 18px; padding: clamp(10px, 2vw, 22px); background: #edf6fb; border: 1px solid #bad4e4; color: #153154; }
+.score, .actions { display: flex; align-items: center; flex-wrap: wrap; gap: .5rem 1rem; }
+.score strong { font-size: 1.28rem; margin-inline-end: auto; }
+.deck { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: clamp(4px, 1vw, 10px); margin-block: 1rem; }
+.play button { font: inherit; cursor: pointer; border-radius: 12px; min-height: 46px; background: white; color: #16365d; border: 2px solid #315785; }
+.deck button { display: grid; justify-items: center; align-content: center; padding: .5rem 0; gap: .2rem; }
+.deck small { font-size: .78rem; line-height: 1.4; }
+.deck b { font-size: 1.55rem; line-height: 1.25; }
+.deck [aria-disabled=true] { cursor: default; }
+.deck [data-state="נפסל"] { background: #e0e7ee; border: 2px dashed #66788e; }
+.deck [data-state="נבדק"] { color: white; background: #244974; }
+.deck [data-state="נמצא"] { color: white; background: #006350; border-color: #006350; }
+.play button:focus-visible { outline: 3px solid #902e0b; outline-offset: 2px; }
+.note { padding: .7rem; background: white; border-inline-start: 4px solid #087e78; border-radius: 8px; margin-bottom: 1rem; }
+.actions button { padding: .4rem .9rem; font-weight: bold; }
+.actions button:first-child { background: #15538f; color: white; }
+@media (min-width: 980px) { .deck { grid-template-columns: repeat(8, minmax(0, 1fr)); } }
+@media print { .play { display: none; } }

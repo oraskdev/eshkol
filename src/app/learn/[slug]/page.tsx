@@ -51,6 +51,7 @@ import { SampleLab } from "@/components/learning/SampleLab";
 import { PercentLab } from "@/components/learning/PercentLab";
 import { FrequencyTable } from "@/components/learning/FrequencyTable";
 import { UnionLab } from "@/components/learning/UnionLab";
+import { SearchCards } from "@/components/learning/SearchCards";
 import { SortingLab } from "@/components/learning/SortingLab";
 import { lessonNeighbours } from "@/lib/learning/lesson-neighbours";
 import { actions, allResources, findResource } from "@/lib/learning/catalog";
@@ -215,6 +216,9 @@ export default async function ResourcePage({ params }: Props) {
         )}
         {(r.slug === "set-union-unique-visitors" || r.slug === "set-union-probability") && (
           <UnionLab key={r.slug} probability={r.slug === "set-union-probability"} />
+        )}
+        {(r.slug === "linear-search-worst-case" || r.slug === "binary-search-interval") && (
+          <SearchCards key={r.slug} mode={r.slug === "binary-search-interval" ? "binary" : "linear"} />
         )}
         {(r.slug === "bubble-sort-comparisons-count" || r.slug === "selection-sort-swaps") && (
           <SortingLab key={r.slug} selection={r.slug === "selection-sort-swaps"} />
