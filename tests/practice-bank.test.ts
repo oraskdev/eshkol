@@ -76,3 +76,11 @@ describe("generated practice bank", () => {
     expect(lessonBank("no-such-lesson").items).toEqual([]);
   });
 });
+
+it("keeps every lesson revision at least as recent as the practice bank release", async () => {
+  const { measurementRevisions } = await import("../src/lib/learning/measurement-revisions");
+  for (const slug of bankLessons()) {
+    const date = measurementRevisions["/learn/" + slug];
+    expect(date && date >= "2026-12-17", slug).toBe(true);
+  }
+});
