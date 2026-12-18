@@ -5,7 +5,7 @@ import { notFound } from "next/navigation";
 import { israelDate, toDateInput } from "@/lib/dates";
 import { calendars, calendarWindow, calendarOutlook, calendarPeriodDays, validCalendarDay } from "@/lib/learning/calendar-collections";
 import { SiteFrame } from "@/components/marketing/SiteFrame";
-import { publicMetadata } from "@/lib/public-site";
+import { breadcrumbLd, publicMetadata } from "@/lib/public-site";
 import { getT } from "@/lib/i18n/server";
 import { DATE_LOCALE, localePath, type Locale } from "@/lib/i18n/config";
 type Props = { params: Promise<{ slug: string }>; searchParams: Promise<{ on?: string | string[]; through?: string | string[] }> };
@@ -43,6 +43,9 @@ export default async function Page({ params, searchParams }: Props) {
   const { active, next, nextStart, nextChange, previousChange } = calendarOutlook(c.dates, day);
   return (
     <SiteFrame>
+      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(
+        breadcrumbLd([["בית", "/"], ["לוחות שנה", "/calendars"], [c.title, "/calendars/" + c.slug]]),
+      ) }} />
       <article className="library hub-calendars">
         <nav aria-label={t("נתיב ניווט")}>
           <Link href={localePath(t.locale, "/")}>{t("בית")}</Link> / <Link href={directory + (validCalendarDay(on) ? "?on=" + on + (range ? "&through=" + range.through : "") + "#calendar-directory" : "")}>{t("לוחות שנה")}</Link>

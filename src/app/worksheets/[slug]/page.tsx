@@ -1,3 +1,4 @@
+import { worksheetDescription } from "@/lib/seo-copy";
 import { isolateMath } from "@/lib/learning/math-direction";
 import { PrintPreview } from "@/components/learning/PrintPreview";
 import {
@@ -28,7 +29,7 @@ export async function generateMetadata({ params }: Props) {
   return publicMetadata(
     "/worksheets/" + w.slug,
     w.title + " · " + (w.lang ? translatorFor(w.lang)("דף עבודה") : "דף עבודה") + " | KitaAlef",
-    w.intro,
+    w.lang ? w.intro : worksheetDescription(w.intro, w.band),
   );
 }
 export default async function Page({ params }: Props) {

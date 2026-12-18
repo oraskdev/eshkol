@@ -1,3 +1,4 @@
+import firstPublished from "../../../content/seo/first-published.json";
 import { publicationVariants } from "./news-editions";
 import { LOCALES, localePath, TRANSLATED_PATHS } from "@/lib/i18n/config";
 import { measurementRevisions } from "@/lib/learning/measurement-revisions";
@@ -126,7 +127,8 @@ export async function indexXML(now = new Date()) {
   );
 }
 function sitemapEntry(path: string, extra = "") {
-  const revised = measurementRevisions[path];
+  // A recorded revision wins; otherwise the date the page was first published (git history).
+  const revised = measurementRevisions[path] ?? (firstPublished as Record<string, string>)[path];
   return "<url><loc>" + xml(SITE + path) + "</loc>" +
     (revised ? "<lastmod>" + revised + "</lastmod>" : "") + extra + "</url>";
 }
