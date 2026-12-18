@@ -407,3 +407,26 @@ it("requires the reviewed Braude text in both the original and its feed", async 
     }
   }
 });
+
+it("holds education notices whose publisher refuses access instead of failing the job", async () => {
+  const { publisherRefusal } = await import(
+    "../scripts/editorial/education-news"
+  );
+  for (const message of [
+    "Primary publisher unavailable (robots, HTTP 403)",
+    "Primary publisher unavailable (page, HTTP 401)",
+    "Primary publisher unavailable (feed, HTTP 451)",
+    "Publisher permissions require review",
+  ])
+    expect(publisherRefusal(Error(message))).toBe(true);
+  for (const message of [
+    "Primary publisher unavailable (page, HTTP 503)",
+    "Primary publisher unavailable (robots, HTTP 429)",
+    "Primary publisher unavailable (page, HTTP 500)",
+    "fetch failed",
+    "The operation was aborted due to timeout",
+    "Source exceeds size limit",
+  ])
+    expect(publisherRefusal(Error(message))).toBe(false);
+  expect(publisherRefusal("Publisher permissions require review")).toBe(false);
+});

@@ -255,6 +255,16 @@ async function retrieve(url: string) {
   }
   return Buffer.concat(chunks).toString("utf8");
 }
+/** Access refusals that persist across retries: HTTP 401/403/451 or a robots.txt disallow. */
+export function publisherRefusal(error: unknown) {
+  if (!(error instanceof Error)) return false;
+  return (
+    error.message === "Publisher permissions require review" ||
+    /^Primary publisher unavailable \((robots|feed|page), HTTP (401|403|451)\)$/.test(
+      error.message,
+    )
+  );
+}
 export async function permittedPage(url: string) {
   const robotsUrl = new URL("/robots.txt", url).href;
   const rules = await retrieve(robotsUrl);
@@ -535,6 +545,13 @@ export async function publishEducationNotices(
       });
       if (announce) await announceNewsEditions(n);
     } catch (error) {
+      if (publisherRefusal(error)) {
+        // The publisher refuses automated access or disallows it in robots.txt.
+        // Retrying every five minutes cannot change that, so the notice stays
+        // held instead of reporting the whole job as failed.
+        console.info("Education notice held", n.slug, (error as Error).message);
+        continue;
+      }
       failures.push(error);
       console.info(
         "Education publisher check deferred",
