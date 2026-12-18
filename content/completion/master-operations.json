@@ -1368,6 +1368,12 @@
       "merge": "e5dc133",
       "scope": "Brand search: WebSite/Organization alternateName Kita Alef, כיתה אלף, KitaAlef.com; homepage title and description include Kita Alef",
       "verified": "Live homepage title and JSON-LD confirmed; Search Console last crawl of / was 2026-12-13, so not yet seen by Google"
+    },
+    {
+      "pr": "https://github.com/oraskdev/eshkol/pull/649",
+      "merge": "840d419",
+      "scope": "SEO audit of 11,622 sitemap URLs and 1,170 sampled live pages plus Search Console: snippet-length titles/descriptions site-wide, search-intent hub titles, WebApplication+Breadcrumb JSON-LD on tools, breadcrumbs on calendars, richer worksheet descriptions, first-publication lastmod for 7,343 pages (incl. 400 coloring pages)",
+      "verified": "Live on 840d419: discovery passed on 15 sitemaps and 8 changed paths; GSC sitemaps submitted (204) for games, kindergarten, tools, calendar, learning, worksheets. Open: /games/ten-bus and /coloring/accordion were 'URL is unknown to Google' before submission; Arabic lessons rank top-10 with ~0 CTR (served in Hebrew chrome)"
     }
   ],
   "hostingPlan": {
