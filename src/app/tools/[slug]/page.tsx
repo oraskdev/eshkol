@@ -2,7 +2,8 @@ import "@/components/learning/public-preview.css";
 import Link from "next/link";
 import { notFound } from "next/navigation";
 import { findTool } from "@/lib/learning/tool-catalog";
-import { publicMetadata } from "@/lib/public-site";
+import { breadcrumbLd, publicMetadata, SITE } from "@/lib/public-site";
+import { TOOL_TITLE_TAG } from "@/lib/seo-copy";
 import { SiteFrame } from "@/components/marketing/SiteFrame";
 import { ResourceActions } from "@/components/learning/ResourceActions";
 import { getT } from "@/lib/i18n/server";
@@ -15,10 +16,12 @@ async function lookup(params: Props["params"]) {
 }
 export async function generateMetadata({ params }: Props) {
   const t = await lookup(params);
+  const tagged = t.title + TOOL_TITLE_TAG;
   return publicMetadata(
     "/tools/" + t.slug,
-    t.title + " | KitaAlef",
-    t.description,
+    tagged.length <= 65 ? tagged : t.title + " | KitaAlef",
+    // The question alone is often under 70 characters; the rule tells searchers what the tool does.
+    t.description + " " + t.rule,
   );
 }
 export default async function Page({ params }: Props) {
@@ -26,6 +29,21 @@ export default async function Page({ params }: Props) {
   const tr = await getT();
   return (
     <SiteFrame>
+      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify([
+        {
+          "@context": "https://schema.org",
+          "@type": "WebApplication",
+          name: t.title,
+          description: t.description,
+          url: SITE + "/tools/" + t.slug,
+          applicationCategory: "EducationalApplication",
+          operatingSystem: "Any",
+          inLanguage: "he",
+          isAccessibleForFree: true,
+          publisher: { "@type": "Organization", name: "KitaAlef", url: SITE },
+        },
+        breadcrumbLd([["בית", "/"], ["כלים", "/tools"], [t.title, "/tools/" + t.slug]]),
+      ]) }} />
       <article className="library resource-page">
         <nav>
           <Link href="/">{tr("בית")}</Link> / <Link href="/tools">{tr("כלים")}</Link>

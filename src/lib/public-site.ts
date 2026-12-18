@@ -55,12 +55,49 @@ export const allPublicPaths = () =>
 
 export const COVER_PATHS = guides.map(coverPath);
 
+const BRAND_SUFFIX = " | KitaAlef";
+const TITLE_MAX = 65;
+const DESCRIPTION_MAX = 158;
+
+/** Google shows about 60 characters: drop the brand suffix before it pushes the topic out of view. */
+export function searchTitle(title: string) {
+  const t = title.trim();
+  return t.length > TITLE_MAX && t.endsWith(BRAND_SUFFIX) ? t.slice(0, -BRAND_SUFFIX.length) : t;
+}
+
+/** Keep descriptions whole: cut long ones at a sentence end, or else at a word, instead of mid-word. */
+export function searchDescription(description: string) {
+  const d = description.replace(/\s+/g, " ").trim();
+  if (d.length <= DESCRIPTION_MAX) return d;
+  const head = d.slice(0, DESCRIPTION_MAX);
+  const sentence = Math.max(...[". ", "? ", "! ", "؟ "].map((end) => head.lastIndexOf(end)));
+  if (sentence >= 80) return head.slice(0, sentence + 1);
+  const word = head.slice(0, DESCRIPTION_MAX - 1).lastIndexOf(" ");
+  return head.slice(0, word > 0 ? word : DESCRIPTION_MAX - 1).replace(/[,،;:\s–-]+$/, "") + "…";
+}
+
+/** BreadcrumbList structured data from [name, path] pairs, ending with the current page. */
+export function breadcrumbLd(items: readonly (readonly [string, string])[]) {
+  return {
+    "@context": "https://schema.org",
+    "@type": "BreadcrumbList",
+    itemListElement: items.map(([name, path], i) => ({
+      "@type": "ListItem",
+      position: i + 1,
+      name,
+      item: new URL(path, SITE).href,
+    })),
+  };
+}
+
 export function publicMetadata(
   path: (typeof PUBLIC_PATHS)[number],
-  title: string,
-  description: string,
+  fullTitle: string,
+  fullDescription: string,
   shareImage?: { url: string; width: number; height: number; alt: string },
 ): Metadata {
+  const title = searchTitle(fullTitle);
+  const description = searchDescription(fullDescription);
   const url = new URL(path, SITE).href;
   const image = shareImage ?? {
     url: SITE + "/icons/social-card.webp",

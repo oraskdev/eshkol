@@ -3,15 +3,15 @@ import { studioItems } from "@/lib/learning/studio";
 import { LibrarySearch } from "./LibrarySearch";
 import Link from "next/link";
 import { SiteFrame } from "@/components/marketing/SiteFrame";
-import { centers, type Center } from "@/lib/learning/catalog";
+import { centers, hubSearchCopy, type Center } from "@/lib/learning/catalog";
 import { publicMetadata } from "@/lib/public-site";
 import { Catalog } from "./Catalog";
 import { getT } from "@/lib/i18n/server";
 import { DiscoveryLinks } from "@/components/seo/DiscoveryLinks";
 /** Pass the page's translator to localize the title and description; Hebrew without one. */
-export function hubMeta(center: Center, t: (he: string) => string = (he) => he) {
-  const [title, desc] = centers[center];
-  return publicMetadata("/" + center, t(title) + " | KitaAlef", t(desc));
+export function hubMeta(center: Center, t: ((he: string) => string) & { locale?: string } = (he) => he) {
+  const [title, desc] = hubSearchCopy(center, t);
+  return publicMetadata("/" + center, title, desc);
 }
 export async function Hub({
   center,
