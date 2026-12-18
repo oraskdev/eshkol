@@ -68,7 +68,7 @@ import { allWorksheets } from "@/lib/learning/worksheet-catalog";
 import { prisma } from "@/lib/db";
 import { getT, translatorFor } from "@/lib/i18n/server";
 import { bandLabel } from "@/lib/i18n/grades";
-import { arrowOf, contentAttrs, OG_LOCALE } from "@/lib/i18n/config";
+import { arrowOf, contentAttrs, localePath, OG_LOCALE } from "@/lib/i18n/config";
 type Props = { params: Promise<{ slug: string }> };
 export async function generateMetadata({ params }: Props) {
   const r = findResource((await params).slug);
@@ -153,7 +153,7 @@ export default async function ResourcePage({ params }: Props) {
           }}
         />
         <nav aria-label={t("נתיב ניווט")}>
-          <Link href="/">{t("בית")}</Link> / <Link href="/learn">{t("ספריית הלמידה")}</Link>
+          <Link href={localePath(r.lang ?? "he", "/")}>{t("בית")}</Link> / <Link href={localePath(r.lang ?? "he", "/learn")}>{t("ספריית הלמידה")}</Link>
         </nav>
         <p>
           {bandLabel(r.band, t.locale)} · {t(r.subject)}
@@ -415,7 +415,7 @@ export default async function ResourcePage({ params }: Props) {
           </section>
         )}
         <p>
-          <Link href={"/learn?subject=" + encodeURIComponent(r.subject)}>
+          <Link href={localePath(r.lang ?? "he", "/learn") + "?subject=" + encodeURIComponent(r.subject)}>
             {t("עוד פעילויות בתחום")} {t(r.subject)} {arrow}
           </Link>
         </p>

@@ -13,7 +13,7 @@ import { GoogleTagManager } from "@/components/ui/GoogleTagManager";
 import { gtmHeadSnippet } from "@/lib/gtm";
 import { publicBrowsingPath } from "@/lib/public-site";
 import { dirOf, isTranslated, LOCALES, localePath } from "@/lib/i18n/config";
-import { CHROME, getLocale, getPath } from "@/lib/i18n/server";
+import { CHROME, getFrame, getPath } from "@/lib/i18n/server";
 import { LocaleProvider } from "@/lib/i18n/client";
 
 export const dynamic = "force-dynamic";
@@ -35,7 +35,7 @@ export const viewport: Viewport = {
 };
 
 export default async function RootLayout({ children }: { children: React.ReactNode }) {
-  const [locale, path] = await Promise.all([getLocale(), getPath()]);
+  const [{ locale, native }, path] = await Promise.all([getFrame(), getPath()]);
   const slug = /^\/news\/([a-z0-9-]+)$/.exec(path)?.[1];
   const row = slug && slug !== "editorial" ? await getPublication("news",slug) : null;
   const translated = isTranslated(path) || (row && editionsFor(row));
@@ -50,13 +50,13 @@ export default async function RootLayout({ children }: { children: React.ReactNo
             ))}
             <link rel="alternate" hrefLang="x-default" href={SITE + path} />
           </>
-        ) : locale !== "he" ? (
+        ) : locale !== "he" && !native ? (
           // Served for readers, kept out of search until the page is translated.
           <meta name="robots" content="noindex, follow" />
         ) : null}
       </head>
       <body>
-        <LocaleProvider locale={locale} dict={CHROME[locale]}>
+        <LocaleProvider locale={locale} dict={CHROME[locale]} native={native}>
         <NikudProvider defaultOn={process.env.NIKUD_DEFAULT !== "off"}>
           <SoundProvider>
             {children}

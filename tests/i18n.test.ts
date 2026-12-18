@@ -280,3 +280,26 @@ it("translates the magazine, news, calendars, tools and info pages into both lan
   // The operator's name is rendered through t(OPERATOR).
   expect(ALL_AR["כיתה אלף קום"] && ALL_EN["כיתה אלף קום"]).toBeTruthy();
 });
+
+it("tells pages whether the language came from the URL prefix or a saved choice, and ignores a forged source", () => {
+  expect(proxy(req("/ar/learn")).headers.get("x-middleware-request-x-kita-locale-source")).toBe("prefix");
+  expect(proxy(req("/learn", "kita_locale=en")).headers.get("x-middleware-request-x-kita-locale-source")).toBe("cookie");
+  const forged = new NextRequest("https://kitaalef.com/learn/ar-kg-tally-marks-five", {
+    headers: { "x-kita-locale-source": "prefix", "x-kita-locale": "en" },
+  });
+  const res = proxy(forged);
+  expect(res.headers.get("x-middleware-request-x-kita-locale-source")).toBeNull();
+  expect(res.headers.get("x-middleware-request-x-kita-locale")).toBeNull();
+});
+
+it("finds the content language of Arabic and Russian lessons and worksheets from their canonical path", async () => {
+  const { contentLangOfPath } = await import("../src/lib/i18n/content-frame");
+  expect(contentLangOfPath("/learn/ar-kg-tally-marks-five")).toBe("ar");
+  expect(contentLangOfPath("/learn/ru-hundreds-tens-ones-place")).toBe("ru");
+  expect(contentLangOfPath("/worksheets/tally-five-wa1")).toBe("ar");
+  expect(contentLangOfPath("/worksheets/ru-place-value-wr1")).toBe("ru");
+  expect(contentLangOfPath("/learn/fair-share")).toBeNull();
+  expect(contentLangOfPath("/worksheets/number-line-jumps")).toBeNull();
+  expect(contentLangOfPath("/learn")).toBeNull();
+  expect(contentLangOfPath("/news/ar-kg-tally-marks-five")).toBeNull();
+});

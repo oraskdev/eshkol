@@ -1,5 +1,5 @@
 import { NextResponse, type NextRequest } from "next/server";
-import { isLocale, LOCALE_COOKIE, LOCALE_HEADER, PATH_HEADER, splitLocale } from "@/lib/i18n/config";
+import { isLocale, LOCALE_COOKIE, LOCALE_HEADER, LOCALE_SOURCE_HEADER, PATH_HEADER, splitLocale } from "@/lib/i18n/config";
 
 /**
  * First line of defence for private zones: no session cookie → straight to
@@ -33,8 +33,12 @@ export function proxy(req: NextRequest) {
   const locale = prefix ?? (!news && isLocale(saved) && saved !== "he" ? saved : null);
   const h = new Headers(req.headers);
   h.delete(LOCALE_HEADER);
+  h.delete(LOCALE_SOURCE_HEADER);
   h.set(PATH_HEADER, pathname);
-  if (locale) h.set(LOCALE_HEADER, locale);
+  if (locale) {
+    h.set(LOCALE_HEADER, locale);
+    h.set(LOCALE_SOURCE_HEADER, prefix ? "prefix" : "cookie");
+  }
   if (!prefix) return NextResponse.next({ request: { headers: h } });
   const url = req.nextUrl.clone();
   url.pathname = pathname;
