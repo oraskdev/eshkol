@@ -1,7 +1,7 @@
 {
   "specification": "Master Completion, Growth Intelligence & Autonomous Operations, sections 1–26",
-  "verifiedAt": "2026-12-17T16:54:09.614040+00:00",
-  "verifiedRelease": "413204e3ce3c5ea979cbc62df9c2904223b4bced",
+  "verifiedAt": "2026-12-19T22:51:56.254303+00:00",
+  "verifiedRelease": "1a2851e45b6c47159f3229e6ace7ba8ff9f29744",
   "worksheetsAutomation": "Automation_e58f29f628588191a7618304ed85e1d5",
   "growthAutomation": "Automation_129a876ce01081918ed3114a92204970",
   "terms": "Coverage pairs without age-matched primary evidence are tracked separately. Public URLs, distinct worked prompts, explanation sections, computer capabilities and provider index membership are different measurements.",
@@ -178,14 +178,14 @@
       "section": "10",
       "requirement": "Worksheet coverage",
       "target": 2548,
-      "verifiedProductionCount": 1358,
-      "remaining": 1190,
-      "qualityVerification": "Grade 3 geography verified at ten distinct URLs for each of four levels and the union. Of 637 eligible pairs, 333 pass all four. 1,190 cells remain below ten including 300 empty cells.",
+      "verifiedProductionCount": 1362,
+      "remaining": 1186,
+      "qualityVerification": "Grade 3 chemistry has ten distinct URLs in each difficulty and across the union. 334 of 637 eligible pairs reach ten at all levels. 300 cells remain empty.",
       "dependencies": "age-matched-source-v1 production API",
       "status": "in_progress",
-      "productionEvidence": "content/completion/grade-three-geography-dec17-live.json",
+      "productionEvidence": "content/completion/grade-three-chemistry-dec20-live.json",
       "nextAction": "Reconcile GitHub, production and the live denominator. Select another single eligible cohort. Keep unmapped pairs separate and verify independent answer and print evidence.",
-      "lastCheckedAt": "2026-12-17T16:54:09.614040+00:00",
+      "lastCheckedAt": "2026-12-19T22:51:56.254303+00:00",
       "inventoryEvidence": "content/completion/worksheet-eligible-status.json",
       "preschoolAudit": {
         "evidence": "content/completion/grade-five-area-live.json",
@@ -234,12 +234,12 @@
       "target": "Every printable receives a usable preview, tasks and verified solutions",
       "verifiedProductionCount": null,
       "remaining": "Open until item-level acceptance",
-      "qualityVerification": "Verified ten Grade 5 measurement previews, signed originals, forty prompts and solutions, and twenty QR footers. Rechecked URLs and answer content for 213 earlier worksheets. National acceptance is incomplete.",
+      "qualityVerification": "Ten Grade 3 chemistry URLs, 40 tasks and worked answers, 20 signed PDF pages, QR destinations, logo and watermark checks. Other cohorts remain open.",
       "dependencies": "Protected QA sessions and print receipts",
       "status": "in_progress",
-      "productionEvidence": "content/completion/grade-five-area-live.json",
+      "productionEvidence": "content/completion/grade-three-chemistry-dec20-live.json",
       "nextAction": "Review the next eligible cohort, including individual print checks and worked answers.",
-      "lastCheckedAt": "2026-12-13T09:58:43.725863+00:00"
+      "lastCheckedAt": "2026-12-19T22:51:56.254303+00:00"
     },
     {
       "section": "12",
@@ -529,25 +529,25 @@
     },
     "lessons": {
       "target": 2000,
-      "verifiedProductionCount": 2062,
+      "verifiedProductionCount": 2064,
       "remaining": 0,
-      "qualityVerification": "Two Grade 3 lessons on compass directions and map keys link to three worksheets each.",
+      "qualityVerification": "Each new lesson links to three investigations.",
       "dependencies": "Verified educational resources",
       "status": "met",
-      "productionEvidence": "content/completion/grade-three-geography-dec17-live.json",
+      "productionEvidence": "content/completion/grade-three-chemistry-dec20-live.json",
       "nextAction": "Verify current production and complete remaining educational scope",
-      "lastCheckedAt": "2026-12-17T16:54:09.614040+00:00"
+      "lastCheckedAt": "2026-12-19T22:51:56.254303+00:00"
     },
     "worksheets": {
       "target": 5000,
-      "verifiedProductionCount": 5923,
+      "verifiedProductionCount": 5929,
       "remaining": 0,
-      "qualityVerification": "Six Grade 3 geography maps. All stages, protected PDFs, previews, QR destinations and exact filters verified.",
+      "qualityVerification": "Six new Grade 3 chemistry printables with 24 staged tasks. Existing URLs preserved.",
       "dependencies": "Verified educational resources",
       "status": "met",
-      "productionEvidence": "content/completion/grade-three-geography-dec17-live.json",
+      "productionEvidence": "content/completion/grade-three-chemistry-dec20-live.json",
       "nextAction": "Verify current production and complete remaining educational scope",
-      "lastCheckedAt": "2026-12-17T16:54:09.614040+00:00"
+      "lastCheckedAt": "2026-12-19T22:51:56.254303+00:00"
     },
     "toolsAndGames": {
       "target": 300,
@@ -606,14 +606,14 @@
     },
     "publicPagesExcludingNews": {
       "target": 9600,
-      "verifiedProductionCount": 10880,
+      "verifiedProductionCount": 10888,
       "remaining": 0,
-      "qualityVerification": "Production acceptance count. The six printables, two lessons and Grade 3 geography catalog passed discovery.",
+      "qualityVerification": "Editorial acceptance count. Six new worksheets, two lessons and seven chemistry grade catalogs checked on production.",
       "dependencies": "Verified educational resources",
       "status": "met",
-      "productionEvidence": "content/completion/grade-three-geography-dec17-live.json",
+      "productionEvidence": "content/completion/grade-three-chemistry-dec20-live.json",
       "nextAction": "Verify current production and complete remaining educational scope",
-      "lastCheckedAt": "2026-12-17T16:54:09.614040+00:00"
+      "lastCheckedAt": "2026-12-19T22:51:56.254303+00:00"
     },
     "reviewedIntents": {
       "target": 824,
@@ -671,7 +671,7 @@
       "lastCheckedAt": "2026-12-17T15:32:24.367599+00:00"
     }
   },
-  "deployment": "dep-dci0tmbncjis73e2dit0",
+  "deployment": "dep-dcjgalc9v7es73aiacp0",
   "automationReceipts": [
     {
       "id": "Automation_e58f29f628588191a7618304ed85e1d5",
@@ -2932,7 +2932,7 @@
       "/en/stock-market-for-kids/charts",
       "/ru/stock-market-for-kids/charts"
     ],
-    "nextAction": "Retain 757 activeInspectionPaths in grade-three-geography-dec17-live.json in the existing inspection workflow. Exclude the four withdrawn Córdoba editions. Keep Al-Qasemi and Shenkar held. Preserve private boundaries and provider limits. Verify GA4 access and report delivery separately."
+    "nextAction": "Carry 781 activeInspectionPaths from content/completion/grade-three-chemistry-dec20-live.json in the existing capped URL Inspection job. Preserve source holds and recheck GA4, Bing and recrawl evidence."
   },
   "pairLabVerification": {
     "verifiedAt": "2026-12-14T15:26:19.661567+00:00",
@@ -3569,5 +3569,20 @@
     "snapshot": "content/completion/worksheet-eligible-status.json",
     "remainingCells": 1190,
     "pendingInspectionFile": "content/completion/grade-three-geography-dec17-live.json#activeInspectionPaths"
+  },
+  "gradeThreeChemistryVerification": {
+    "verifiedAt": "2026-12-19T22:51:56.254303+00:00",
+    "release": "1a2851e45b6c47159f3229e6ace7ba8ff9f29744",
+    "report": "docs/KitaAlef-GRADE-THREE-CHEMISTRY-2026-12-20.md",
+    "evidence": "content/completion/grade-three-chemistry-dec20-live.json",
+    "snapshot": "content/completion/worksheet-eligible-status.json",
+    "remainingCells": 1186,
+    "pendingInspectionFile": "content/completion/grade-three-chemistry-dec20-live.json#activeInspectionPaths"
+  },
+  "searchDaysVerification": {
+    "verifiedAt": "2026-12-17T18:25:00.791383+00:00",
+    "release": "ecd56595dcecd779f840768c142d980907f1087d",
+    "report": "docs/KitaAlef-SEARCH-DAYS-2026-12-17.md",
+    "evidence": "content/completion/search-days-dec17-live.json"
   }
 }
