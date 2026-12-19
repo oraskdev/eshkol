@@ -1374,6 +1374,18 @@
       "merge": "840d419",
       "scope": "SEO audit of 11,622 sitemap URLs and 1,170 sampled live pages plus Search Console: snippet-length titles/descriptions site-wide, search-intent hub titles, WebApplication+Breadcrumb JSON-LD on tools, breadcrumbs on calendars, richer worksheet descriptions, first-publication lastmod for 7,343 pages (incl. 400 coloring pages)",
       "verified": "Live on 840d419: discovery passed on 15 sitemaps and 8 changed paths; GSC sitemaps submitted (204) for games, kindergarten, tools, calendar, learning, worksheets. Open: /games/ten-bus and /coloring/accordion were 'URL is unknown to Google' before submission; Arabic lessons rank top-10 with ~0 CTR (served in Hebrew chrome)"
+    },
+    {
+      "pr": "https://github.com/oraskdev/eshkol/pull/651",
+      "merge": "4e164e2",
+      "scope": "News: publisher refusals (HTTP 401/403/451, robots disallow) are held instead of failing israeli-education; two source-verified reports with en/ar/ru editions: /news/library-congress-sledding-primary-sources, /news/berkeley-negative-emotions-research",
+      "verified": "Live on 4e164e2 (2026-12-19): both reports 200, indexable, 13 hreflang links, in recent-news.xml (published 00:10 UTC); 'Education notice held kafr-qasim-arabic-public-language' logged every 5 min with no 'KitaRadar job failed' after the release; discovery passed on 15 sitemaps; GSC news and recent-news sitemaps resubmitted (204)"
+    },
+    {
+      "pr": "https://github.com/oraskdev/eshkol/pull/652",
+      "merge": "65fe62d",
+      "scope": "Arabic and Russian lessons and worksheets (210 + 135 lessons, 540 + 270 worksheets) served in their own language frame on the unchanged canonical URL: html lang/dir, navigation, breadcrumbs; no noindex; prefixed duplicates stay noindex",
+      "verified": "Live on 65fe62d (2026-12-19): /learn/ar-kg-tally-marks-five and /worksheets/tally-five-wa1 lang=ar dir=rtl, /learn/ru-hundreds-tens-ones-place and /worksheets/ru-place-value-wr1 lang=ru dir=ltr, all index,follow and self-canonical; Hebrew lessons unchanged; discovery passed on 15 sitemaps and 4 paths; GSC learning and worksheets sitemaps resubmitted (204). Pending: URL Inspection shows the Arabic lesson indexed with last crawl 2026-12-06 (before the change); recheck CTR of Arabic lessons after recrawl"
     }
   ],
   "hostingPlan": {
