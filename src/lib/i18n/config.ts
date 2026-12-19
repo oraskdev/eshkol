@@ -7,6 +7,8 @@ export const DEFAULT_LOCALE: Locale = "he";
 export const LOCALE_COOKIE = "kita_locale";
 export const LOCALE_HEADER = "x-kita-locale";
 export const PATH_HEADER = "x-kita-path";
+/** How the proxy chose the language: "prefix" for /ar/..., /en/..., /ru/... URLs, "cookie" for a saved choice. */
+export const LOCALE_SOURCE_HEADER = "x-kita-locale-source";
 export const LOCALE_NAMES: Record<Locale, string> = { he: "עברית", ar: "العربية", en: "English", ru: "Русский" };
 
 export const isLocale = (v: unknown): v is Locale => typeof v === "string" && (LOCALES as readonly string[]).includes(v);

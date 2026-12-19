@@ -4,7 +4,7 @@ import { usePathname } from "next/navigation";
 import { useEffect, useRef, useState } from "react";
 import { Wordmark } from "@/components/brand/Wordmark";
 import { PortalIcon } from "./PortalIcon";
-import { stripLocale, useLocale, useT } from "@/lib/i18n/client";
+import { stripLocale, useLocale, useNativeFrame, useSiteHref, useT } from "@/lib/i18n/client";
 import { arrowOf, LOCALES, LOCALE_NAMES, localePath } from "@/lib/i18n/config";
 const destinations = [
   ["/", "בית", "house"],
@@ -32,6 +32,8 @@ export function PortalNav() {
   const path = stripLocale(usePathname()),
     t = useT(),
     locale = useLocale(),
+    native = useNativeFrame(),
+    href = useSiteHref(),
     menu = useRef<HTMLDialogElement>(null),
     [install, setInstall] = useState<InstallEvent | null>(null);
   useEffect(() => {
@@ -56,7 +58,7 @@ export function PortalNav() {
     <>
       <header className="portal-top">
         <div>
-          <Link href="/" aria-label={"KitaAlef — " + t("דף הבית")}>
+          <Link href={href("/")} aria-label={"KitaAlef — " + t("דף הבית")}>
             <Wordmark />
           </Link>
           <nav aria-label={t("ניווט ראשי")}>
@@ -69,7 +71,7 @@ export function PortalNav() {
             ].map(([u, label]) => (
               <Link
                 key={u}
-                href={u}
+                href={href(u)}
                 aria-current={current(u) ? "page" : undefined}
               >
                 {t(label)}
@@ -86,7 +88,7 @@ export function PortalNav() {
             >
               <PortalIcon name="accessibility" />
             </button>
-            <Link href="/learn#catalog-search" aria-label={t("חיפוש בספרייה")}>
+            <Link href={href("/learn") + "#catalog-search"} aria-label={t("חיפוש בספרייה")}>
               <PortalIcon name="search" />
             </Link>
             <button
@@ -101,7 +103,7 @@ export function PortalNav() {
       </header>
       <nav className="portal-dock" aria-label={t("יעדים ראשיים")}>
         {destinations.map(([u, label, i]) => (
-          <Link key={u} aria-current={current(u) ? "page" : undefined} href={u}>
+          <Link key={u} aria-current={current(u) ? "page" : undefined} href={href(u)}>
             <PortalIcon name={i} />
             {t(label)}
           </Link>
@@ -123,14 +125,14 @@ export function PortalNav() {
         <h2>{t("גלו את KitaAlef")}</h2>
         <div>
           {more.map(([u, label]) => (
-            <Link href={u} key={u} onClick={() => menu.current?.close()}>
+            <Link href={href(u)} key={u} onClick={() => menu.current?.close()}>
               {t(label)}
             </Link>
           ))}
         </div>
         <nav className="language-switch" aria-label={t("שפת האתר")}>
           {LOCALES.map((l) => (
-            <a key={l} href={localePath(l, path)} hrefLang={l} lang={l} aria-current={l === locale ? "true" : undefined}>
+            <a key={l} href={native && l === locale ? path : localePath(l, path)} hrefLang={l} lang={l} aria-current={l === locale ? "true" : undefined}>
               {LOCALE_NAMES[l]}
             </a>
           ))}

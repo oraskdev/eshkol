@@ -16,7 +16,7 @@ import { ResourceActions } from "@/components/learning/ResourceActions";
 import { prisma } from "@/lib/db";
 import { getT, translatorFor } from "@/lib/i18n/server";
 import { bandLabel } from "@/lib/i18n/grades";
-import { arrowOf, contentAttrs } from "@/lib/i18n/config";
+import { arrowOf, contentAttrs, localePath } from "@/lib/i18n/config";
 type Props = { params: Promise<{ slug: string }> };
 async function lookup(params: Props["params"]) {
   const { slug } = await params;
@@ -66,7 +66,7 @@ export default async function Page({ params }: Props) {
           }}
         />
         <nav aria-label={t("נתיב ניווט")}>
-          <Link href="/">{t("בית")}</Link> / <Link href="/worksheets">{t("דפי עבודה")}</Link>
+          <Link href={localePath(w.lang ?? "he", "/")}>{t("בית")}</Link> / <Link href={localePath(w.lang ?? "he", "/worksheets")}>{t("דפי עבודה")}</Link>
         </nav>
         <p>
           {bandLabel(w.band, t.locale)} · {t(w.level)} · PDF
