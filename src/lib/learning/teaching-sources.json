@@ -19060,5 +19060,35 @@
     "url": "https://www.gov.uk/government/publications/national-curriculum-in-england-geography-programmes-of-study/national-curriculum-in-england-geography-programmes-of-study",
     "checkedAt": "2026-12-17",
     "sourceSha256": "3cf14dacb3ef20388eaa0cd3c1772816d119169ab8c0cdf8976bafeab5edb790"
+  },
+  {
+    "lesson": "material-property-clues",
+    "sheets": [
+      "chem3-locker",
+      "chem3-harbour",
+      "chem3-thermometer"
+    ],
+    "issuer": "Texas Education Agency",
+    "title": "Science, Grade 3 · S.3.6.A",
+    "scope": "מדידה, השוואה ותיעוד של מסה, משיכה למגנט, ציפה וטמפרטורה. מקור לתוכן ולהתאמת הגיל בכיתה ג׳. הפעילויות והטבלאות נכתבו לתרגול.",
+    "printLabel": "Texas TEKS, Grade 3, S.3.6.A",
+    "url": "https://tealearn.tea.texas.gov/standards/teks-guide/S.3.6.A/1911",
+    "checkedAt": "2026-12-20",
+    "sourceSha256": "8b5dd14241d914d4fcad69924823689678b4def674b2be95ba26524b8c39194f"
+  },
+  {
+    "lesson": "shapes-of-matter",
+    "sheets": [
+      "chem3-containers",
+      "chem3-rice",
+      "chem3-tilt"
+    ],
+    "issuer": "Texas Education Agency",
+    "title": "Science, Grade 3 · S.3.6.B",
+    "scope": "מיון מוצקים, נוזלים וגזים לפי צורה והמקום שהם תופסים בכלי. מקור לתוכן ולהתאמת הגיל בכיתה ג׳. הפעילויות והטבלאות נכתבו לתרגול.",
+    "printLabel": "Texas TEKS, Grade 3, S.3.6.B",
+    "url": "https://tealearn.tea.texas.gov/standards/teks-guide/S.3.6.B/1912",
+    "checkedAt": "2026-12-20",
+    "sourceSha256": "728542ed6351e72a60f00742a5c214bbadcc4a546cfff59f175155a67824e5ee"
   }
 ]
