@@ -1,5 +1,13 @@
 # KitaAlef · Production, content and SEO acceptance
 
+## כימיה לכיתה ג׳ · תכונות של חומרים ומצבי צבירה · 20 בדצמבר 2026
+
+[עשרה דפי עבודה](https://kitaalef.com/worksheets/grades/3/chemistry) · [דוח בדיקה](KitaAlef-GRADE-THREE-CHEMISTRY-2026-12-20.md) · [נתוני האימות](../content/completion/grade-three-chemistry-dec20-live.json)
+
+נוספו שישה דפי עבודה ושני שיעורים. בכל אחת מארבע הרמות ובאיחוד נמצאו עשר כתובות שונות. מתוך 2,548 רמות זכאיות נותרו 1,186 מתחת ליעד, מהן 300 ריקות. האינדוקס של הכתובות החדשות טרם אומת.
+
+[December 17 search reporting and percentage lessons](KitaAlef-SEARCH-DAYS-2026-12-17.md) · [Historical release evidence](../content/completion/search-days-dec17-live.json)
+
 ## גאוגרפיה לכיתה ג׳ · כיווני השמיים ומקרא מפה · 17 בדצמבר 2026
 
 [כל עשרת הדפים](https://kitaalef.com/worksheets/grades/3/geography) · [כיווני השמיים](https://kitaalef.com/learn/map-compass-neighbours) · [מקרא מפה](https://kitaalef.com/learn/map-symbols-and-keys) · [דוח בדיקה](KitaAlef-GRADE-THREE-GEOGRAPHY-2026-12-17.md)

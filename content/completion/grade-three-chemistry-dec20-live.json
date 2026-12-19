@@ -1,0 +1,3072 @@
+{
+  "verifiedAt": "2026-12-19T22:51:56.254303+00:00",
+  "release": "1a2851e45b6c47159f3229e6ace7ba8ff9f29744",
+  "priorRelease": "65fe62d75f160b971315c268728f5660608c214f",
+  "parent": "143bd063c0a1557d0955180bece3ddee5693d91d",
+  "deployment": "dep-dcjgalc9v7es73aiacp0",
+  "servedUTC": "Sat Dec 19 22:48:19 UTC 2026",
+  "render502Windows": [
+    {
+      "startTime": "2026-12-19T22:44:00Z",
+      "endTime": "2026-12-19T22:48:19Z",
+      "count": 198,
+      "first": "2026-12-19T22:45:25.43227597Z",
+      "last": "2026-12-19T22:48:01.783152205Z"
+    },
+    {
+      "startTime": "2026-12-19T22:48:19Z",
+      "endTime": "2026-12-19T22:49:09Z",
+      "count": 0
+    }
+  ],
+  "pr": "https://github.com/oraskdev/eshkol/pull/654",
+  "ci": "https://github.com/oraskdev/eshkol/actions/runs/50546612459/job/155966106984",
+  "localTests": 1686,
+  "previousEligibleCoverage": {
+    "total": 2548,
+    "satisfied": 1358,
+    "remaining": 1190,
+    "empty": 300
+  },
+  "activeEligibleCoverage": {
+    "total": 2548,
+    "satisfied": 1362,
+    "remaining": 1186,
+    "empty": 300
+  },
+  "activeSnapshot": "content/completion/worksheet-eligible-status.json",
+  "allLevelsAtMinimum": 360,
+  "completePairs": 334,
+  "reviewPairs": 2287,
+  "missingLevelPlacements": 8600,
+  "publicURLRecount": {
+    "checkedUTC": "2026-12-19T22:49:09.843857+00:00",
+    "release": "1a2851e45b6c47159f3229e6ace7ba8ff9f29744",
+    "unions": 637,
+    "levels": 2548,
+    "uniqueURLs": 5916,
+    "memberships": 21785,
+    "sha256": "0d320e3c055928e1e1ff4bce6e1e95225cc68b5b2265017f1c1c9802b9c4354c",
+    "excludedFromLevelCounts": [
+      {
+        "url": "https://kitaalef.com/worksheets/en-entrance-repository",
+        "sourceBand": "אקדמיה",
+        "subjects": [
+          "אנגלית",
+          "קריאה באנגלית",
+          "אנגלית והבנת הנקרא"
+        ],
+        "reason": "No eligible subject for source band"
+      },
+      {
+        "url": "https://kitaalef.com/worksheets/en-lost-sample",
+        "sourceBand": "אקדמיה",
+        "subjects": [
+          "אנגלית",
+          "קריאה באנגלית",
+          "אנגלית והבנת הנקרא"
+        ],
+        "reason": "No eligible subject for source band"
+      },
+      {
+        "url": "https://kitaalef.com/worksheets/en-orders-protocol",
+        "sourceBand": "אקדמיה",
+        "subjects": [
+          "אנגלית",
+          "קריאה באנגלית",
+          "אנגלית והבנת הנקרא"
+        ],
+        "reason": "No eligible subject for source band"
+      },
+      {
+        "url": "https://kitaalef.com/worksheets/en-people-reviewer",
+        "sourceBand": "אקדמיה",
+        "subjects": [
+          "אנגלית",
+          "קריאה באנגלית",
+          "אנגלית והבנת הנקרא"
+        ],
+        "reason": "No eligible subject for source band"
+      },
+      {
+        "url": "https://kitaalef.com/worksheets/en-place-figure",
+        "sourceBand": "אקדמיה",
+        "subjects": [
+          "אנגלית",
+          "קריאה באנגלית",
+          "אנגלית והבנת הנקרא"
+        ],
+        "reason": "No eligible subject for source band"
+      },
+      {
+        "url": "https://kitaalef.com/worksheets/en-contrast-studies",
+        "sourceBand": "אקדמיה",
+        "subjects": [
+          "אנגלית",
+          "קריאה באנגלית",
+          "אנגלית והבנת הנקרא"
+        ],
+        "reason": "No eligible subject for source band"
+      },
+      {
+        "url": "https://kitaalef.com/worksheets/en-choice-journal",
+        "sourceBand": "אקדמיה",
+        "subjects": [
+          "אנגלית",
+          "קריאה באנגלית",
+          "אנגלית והבנת הנקרא"
+        ],
+        "reason": "No eligible subject for source band"
+      },
+      {
+        "url": "https://kitaalef.com/worksheets/en-missing-data",
+        "sourceBand": "אקדמיה",
+        "subjects": [
+          "אנגלית",
+          "קריאה באנגלית",
+          "אנגלית והבנת הנקרא"
+        ],
+        "reason": "No eligible subject for source band"
+      },
+      {
+        "url": "https://kitaalef.com/worksheets/en-time-panel",
+        "sourceBand": "אקדמיה",
+        "subjects": [
+          "אנגלית",
+          "קריאה באנגלית",
+          "אנגלית והבנת הנקרא"
+        ],
+        "reason": "No eligible subject for source band"
+      },
+      {
+        "url": "https://kitaalef.com/worksheets/en-evidence-abstract",
+        "sourceBand": "אקדמיה",
+        "subjects": [
+          "אנגלית",
+          "קריאה באנגלית",
+          "אנגלית והבנת הנקרא"
+        ],
+        "reason": "No eligible subject for source band"
+      },
+      {
+        "url": "https://kitaalef.com/worksheets/practice-measuring-drip-rate-18ac1ce7e7f0",
+        "sourceBand": "התאמת הגיל בבדיקה",
+        "subjects": [
+          "מדעים"
+        ],
+        "reason": "Age under review"
+      },
+      {
+        "url": "https://kitaalef.com/worksheets/practice-big-small-nest-59051d6a4e38",
+        "sourceBand": "התאמת הגיל בבדיקה",
+        "subjects": [
+          "מדעים"
+        ],
+        "reason": "Age under review"
+      },
+      {
+        "url": "https://kitaalef.com/worksheets/practice-big-small-nest-a7615378ab26",
+        "sourceBand": "התאמת הגיל בבדיקה",
+        "subjects": [
+          "מדעים"
+        ],
+        "reason": "Age under review"
+      }
+    ]
+  },
+  "sources": [
+    {
+      "lesson": "material-property-clues",
+      "sheets": [
+        "chem3-locker",
+        "chem3-harbour",
+        "chem3-thermometer"
+      ],
+      "issuer": "Texas Education Agency",
+      "title": "Science, Grade 3 · S.3.6.A",
+      "scope": "מדידה, השוואה ותיעוד של מסה, משיכה למגנט, ציפה וטמפרטורה. מקור לתוכן ולהתאמת הגיל בכיתה ג׳. הפעילויות והטבלאות נכתבו לתרגול.",
+      "printLabel": "Texas TEKS, Grade 3, S.3.6.A",
+      "url": "https://tealearn.tea.texas.gov/standards/teks-guide/S.3.6.A/1911",
+      "checkedAt": "2026-12-20",
+      "sourceSha256": "8b5dd14241d914d4fcad69924823689678b4def674b2be95ba26524b8c39194f"
+    },
+    {
+      "lesson": "shapes-of-matter",
+      "sheets": [
+        "chem3-containers",
+        "chem3-rice",
+        "chem3-tilt"
+      ],
+      "issuer": "Texas Education Agency",
+      "title": "Science, Grade 3 · S.3.6.B",
+      "scope": "מיון מוצקים, נוזלים וגזים לפי צורה והמקום שהם תופסים בכלי. מקור לתוכן ולהתאמת הגיל בכיתה ג׳. הפעילויות והטבלאות נכתבו לתרגול.",
+      "printLabel": "Texas TEKS, Grade 3, S.3.6.B",
+      "url": "https://tealearn.tea.texas.gov/standards/teks-guide/S.3.6.B/1912",
+      "checkedAt": "2026-12-20",
+      "sourceSha256": "728542ed6351e72a60f00742a5c214bbadcc4a546cfff59f175155a67824e5ee"
+    }
+  ],
+  "legacyScope": [
+    {
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2022-3296",
+      "scope": "Real Decreto 157/2022, first cycle. Mixture identification and separation of heterogeneous mixtures. Prior skill only."
+    },
+    {
+      "url": "https://tealearn.tea.texas.gov/standards/teks-guide/S.3.6.C/1913",
+      "scope": "Grade 3 water changing to vapor. S.3.6.A also covers mass."
+    },
+    {
+      "url": "https://www.gov.uk/government/publications/national-curriculum-in-england-science-programmes-of-study/national-curriculum-in-england-science-programmes-of-study",
+      "scope": "Filtering and evaporation occur in English Year 5 within KS2. Use as a science cross-check only. No claim of an Israeli curriculum mandate."
+    }
+  ],
+  "oldChecks": {
+    "verifiedUTC": "2026-12-19T22:51:17.118377+00:00",
+    "existingSource": "https://en.wikipedia.org/wiki/Mixture",
+    "details": [
+      {
+        "path": "/worksheets/sand-salt-method-order-nb",
+        "lastmod": "2026-12-05",
+        "http": 200,
+        "stages": 4
+      },
+      {
+        "path": "/worksheets/sand-salt-mass-check-nb",
+        "lastmod": "2026-12-05",
+        "http": 200,
+        "stages": 4
+      },
+      {
+        "path": "/worksheets/separation-choose-method-ra",
+        "lastmod": "2026-12-05",
+        "http": 200,
+        "stages": 4
+      },
+      {
+        "path": "/worksheets/separation-grams-account-ra",
+        "lastmod": "2026-12-05",
+        "http": 200,
+        "stages": 4
+      }
+    ],
+    "levelAnswersVerified": 16
+  },
+  "before": {
+    "verifiedUTC": "2026-12-19T22:19:56.036853+00:00",
+    "existingSource": "https://en.wikipedia.org/wiki/Mixture",
+    "details": [
+      {
+        "path": "/worksheets/sand-salt-method-order-nb",
+        "lastmod": "2026-12-05",
+        "http": 200,
+        "stages": 4
+      },
+      {
+        "path": "/worksheets/sand-salt-mass-check-nb",
+        "lastmod": "2026-12-05",
+        "http": 200,
+        "stages": 4
+      },
+      {
+        "path": "/worksheets/separation-choose-method-ra",
+        "lastmod": "2026-12-05",
+        "http": 200,
+        "stages": 4
+      },
+      {
+        "path": "/worksheets/separation-grams-account-ra",
+        "lastmod": "2026-12-05",
+        "http": 200,
+        "stages": 4
+      }
+    ],
+    "levelAnswersVerified": 16
+  },
+  "testedFilters": {
+    "filters": [
+      {
+        "url": "https://kitaalef.com/worksheets?band=%D7%92&subject=%D7%9B%D7%99%D7%9E%D7%99%D7%94&level=",
+        "level": "",
+        "slugs": [
+          "chem3-containers",
+          "chem3-harbour",
+          "chem3-locker",
+          "chem3-rice",
+          "chem3-thermometer",
+          "chem3-tilt",
+          "sand-salt-mass-check-nb",
+          "sand-salt-method-order-nb",
+          "separation-choose-method-ra",
+          "separation-grams-account-ra"
+        ],
+        "acceptedSlugs": [
+          "chem3-locker",
+          "chem3-harbour",
+          "chem3-thermometer",
+          "chem3-containers",
+          "chem3-rice",
+          "chem3-tilt"
+        ]
+      },
+      {
+        "url": "https://kitaalef.com/worksheets?band=%D7%92&subject=%D7%9B%D7%99%D7%9E%D7%99%D7%94&level=%D7%91%D7%A1%D7%99%D7%A1",
+        "level": "בסיס",
+        "slugs": [
+          "chem3-containers",
+          "chem3-harbour",
+          "chem3-locker",
+          "chem3-rice",
+          "chem3-thermometer",
+          "chem3-tilt",
+          "sand-salt-mass-check-nb",
+          "sand-salt-method-order-nb",
+          "separation-choose-method-ra",
+          "separation-grams-account-ra"
+        ],
+        "acceptedSlugs": [
+          "chem3-locker",
+          "chem3-harbour",
+          "chem3-thermometer",
+          "chem3-containers",
+          "chem3-rice",
+          "chem3-tilt"
+        ]
+      },
+      {
+        "url": "https://kitaalef.com/worksheets?band=%D7%92&subject=%D7%9B%D7%99%D7%9E%D7%99%D7%94&level=%D7%91%D7%99%D7%A0%D7%99%D7%99%D7%9D",
+        "level": "ביניים",
+        "slugs": [
+          "chem3-containers",
+          "chem3-harbour",
+          "chem3-locker",
+          "chem3-rice",
+          "chem3-thermometer",
+          "chem3-tilt",
+          "sand-salt-mass-check-nb",
+          "sand-salt-method-order-nb",
+          "separation-choose-method-ra",
+          "separation-grams-account-ra"
+        ],
+        "acceptedSlugs": [
+          "chem3-locker",
+          "chem3-harbour",
+          "chem3-thermometer",
+          "chem3-containers",
+          "chem3-rice",
+          "chem3-tilt"
+        ]
+      },
+      {
+        "url": "https://kitaalef.com/worksheets?band=%D7%92&subject=%D7%9B%D7%99%D7%9E%D7%99%D7%94&level=%D7%99%D7%99%D7%A9%D7%95%D7%9D",
+        "level": "יישום",
+        "slugs": [
+          "chem3-containers",
+          "chem3-harbour",
+          "chem3-locker",
+          "chem3-rice",
+          "chem3-thermometer",
+          "chem3-tilt",
+          "sand-salt-mass-check-nb",
+          "sand-salt-method-order-nb",
+          "separation-choose-method-ra",
+          "separation-grams-account-ra"
+        ],
+        "acceptedSlugs": [
+          "chem3-locker",
+          "chem3-harbour",
+          "chem3-thermometer",
+          "chem3-containers",
+          "chem3-rice",
+          "chem3-tilt"
+        ]
+      },
+      {
+        "url": "https://kitaalef.com/worksheets?band=%D7%92&subject=%D7%9B%D7%99%D7%9E%D7%99%D7%94&level=%D7%94%D7%A2%D7%9E%D7%A7%D7%94",
+        "level": "העמקה",
+        "slugs": [
+          "chem3-containers",
+          "chem3-harbour",
+          "chem3-locker",
+          "chem3-rice",
+          "chem3-thermometer",
+          "chem3-tilt",
+          "sand-salt-mass-check-nb",
+          "sand-salt-method-order-nb",
+          "separation-choose-method-ra",
+          "separation-grams-account-ra"
+        ],
+        "acceptedSlugs": [
+          "chem3-locker",
+          "chem3-harbour",
+          "chem3-thermometer",
+          "chem3-containers",
+          "chem3-rice",
+          "chem3-tilt"
+        ]
+      }
+    ],
+    "linksFromLessons": {
+      "https://kitaalef.com/learn/material-property-clues": [
+        "chem3-locker",
+        "chem3-harbour",
+        "chem3-thermometer"
+      ],
+      "https://kitaalef.com/learn/shapes-of-matter": [
+        "chem3-containers",
+        "chem3-rice",
+        "chem3-tilt"
+      ]
+    }
+  },
+  "liveChecks": {
+    "checkedUTC": "2026-12-19T22:49:13.270039+00:00",
+    "changes": [
+      [
+        [
+          "ג",
+          "כימיה",
+          "בסיס",
+          10
+        ],
+        6
+      ],
+      [
+        [
+          "ג",
+          "כימיה",
+          "ביניים",
+          10
+        ],
+        6
+      ],
+      [
+        [
+          "ג",
+          "כימיה",
+          "יישום",
+          10
+        ],
+        6
+      ],
+      [
+        [
+          "ג",
+          "כימיה",
+          "העמקה",
+          10
+        ],
+        6
+      ],
+      [
+        [
+          "ג",
+          "מדעים",
+          "בסיס",
+          87
+        ],
+        6
+      ],
+      [
+        [
+          "ג",
+          "מדעים",
+          "ביניים",
+          87
+        ],
+        6
+      ],
+      [
+        [
+          "ג",
+          "מדעים",
+          "יישום",
+          97
+        ],
+        6
+      ],
+      [
+        [
+          "ג",
+          "מדעים",
+          "העמקה",
+          87
+        ],
+        6
+      ]
+    ],
+    "lastmod": {
+      "https://kitaalef.com/learn/material-property-clues": "2026-12-19",
+      "https://kitaalef.com/learn/shapes-of-matter": "2026-12-19",
+      "https://kitaalef.com/worksheets/chem3-locker": "2026-12-19",
+      "https://kitaalef.com/worksheets/chem3-harbour": "2026-12-19",
+      "https://kitaalef.com/worksheets/chem3-thermometer": "2026-12-19",
+      "https://kitaalef.com/worksheets/chem3-containers": "2026-12-19",
+      "https://kitaalef.com/worksheets/chem3-rice": "2026-12-19",
+      "https://kitaalef.com/worksheets/chem3-tilt": "2026-12-19"
+    },
+    "headingsAndTitles": true,
+    "previewAlt": true
+  },
+  "gradeAndLessonCatalogs": {
+    "utc": "2026-12-19T22:48:52.720490+00:00",
+    "pages": [
+      {
+        "url": "https://kitaalef.com/worksheets/grades/3/chemistry",
+        "canonical": "https://kitaalef.com/worksheets/grades/3/chemistry",
+        "robots": "index, follow, max-image-preview:large",
+        "title": "דפי עבודה בכימיה לכיתה ג׳ להדפסה – חינם, עם פתרונות | KitaAlef",
+        "description": "10 דפי עבודה בכימיה לכיתה ג׳ להדפסה. כל דף בארבע רמות קושי, מבסיסי ועד העמקה, עם פתרונות מלאים להורה ולמורה. חינם, מוכן ל-PDF.",
+        "linkedFromGrade": true,
+        "direct": 10,
+        "viaFullList": [],
+        "worksheets": [
+          "chem3-containers",
+          "chem3-harbour",
+          "chem3-locker",
+          "chem3-rice",
+          "chem3-thermometer",
+          "chem3-tilt",
+          "sand-salt-mass-check-nb",
+          "sand-salt-method-order-nb",
+          "separation-choose-method-ra",
+          "separation-grams-account-ra"
+        ],
+        "collectionLastmod": "2026-12-19"
+      },
+      {
+        "url": "https://kitaalef.com/worksheets/grades/7/chemistry",
+        "canonical": "https://kitaalef.com/worksheets/grades/7/chemistry",
+        "robots": "index, follow, max-image-preview:large",
+        "title": "דפי עבודה בכימיה לכיתה ז׳ להדפסה – חינם, עם פתרונות | KitaAlef",
+        "description": "19 דפי עבודה בכימיה לכיתה ז׳ להדפסה. כל דף בארבע רמות קושי, מבסיסי ועד העמקה, עם פתרונות מלאים להורה ולמורה. חינם, מוכן ל-PDF.",
+        "linkedFromGrade": true,
+        "direct": 19,
+        "viaFullList": [],
+        "worksheets": [
+          "atom-count-particles-ra",
+          "atom-mass-number-isotopes-ra",
+          "chromatography-marker-mystery-w2",
+          "chromatography-rf-calc-w2",
+          "chromatography-rf-self-check-t5",
+          "electron-arrangement-valence-drill-w2",
+          "exo-endo-self-test-t10",
+          "exo-endo-thermometer-readings-w2",
+          "hot-cold-packs-sweat-everyday-w2",
+          "neutrons-from-mass-number-nb",
+          "periodic-group-family-traits-w2",
+          "rust-prevention-paint-zinc-w2",
+          "rusting-nails-claims-check-t10",
+          "rusting-nails-test-tubes-w2",
+          "salt-max-dissolve-ta",
+          "salt-percent-water-ratio-ta",
+          "salt-saturation-self-check-t2",
+          "same-element-isotopes-nb",
+          "valence-electrons-who-am-i-t10"
+        ],
+        "collectionLastmod": "2026-12-19"
+      },
+      {
+        "url": "https://kitaalef.com/worksheets/grades/8/chemistry",
+        "canonical": "https://kitaalef.com/worksheets/grades/8/chemistry",
+        "robots": "index, follow, max-image-preview:large",
+        "title": "דפי עבודה בכימיה לכיתה ח׳ להדפסה – חינם, עם פתרונות | KitaAlef",
+        "description": "23 דפי עבודה בכימיה לכיתה ח׳ להדפסה. כל דף בארבע רמות קושי, מבסיסי ועד העמקה, עם פתרונות מלאים להורה ולמורה. חינם, מוכן ל-PDF.",
+        "linkedFromGrade": true,
+        "direct": 23,
+        "viaFullList": [],
+        "worksheets": [
+          "atom-count-particles-ra",
+          "atom-mass-number-isotopes-ra",
+          "chromatography-marker-mystery-w2",
+          "chromatography-rf-calc-w2",
+          "chromatography-rf-self-check-t5",
+          "electron-arrangement-valence-drill-w2",
+          "exo-endo-self-test-t10",
+          "exo-endo-thermometer-readings-w2",
+          "hot-cold-packs-sweat-everyday-w2",
+          "neutrons-from-mass-number-nb",
+          "periodic-group-family-traits-w2",
+          "ph-cabbage-indicator-q7",
+          "ph-coffee-seawater",
+          "ph-dilution-steps",
+          "ph-garden-soil-q7",
+          "rust-prevention-paint-zinc-w2",
+          "rusting-nails-claims-check-t10",
+          "rusting-nails-test-tubes-w2",
+          "salt-max-dissolve-ta",
+          "salt-percent-water-ratio-ta",
+          "salt-saturation-self-check-t2",
+          "same-element-isotopes-nb",
+          "valence-electrons-who-am-i-t10"
+        ],
+        "collectionLastmod": "2026-12-19"
+      },
+      {
+        "url": "https://kitaalef.com/worksheets/grades/9/chemistry",
+        "canonical": "https://kitaalef.com/worksheets/grades/9/chemistry",
+        "robots": "index, follow, max-image-preview:large",
+        "title": "דפי עבודה בכימיה לכיתה ט׳ להדפסה – חינם, עם פתרונות | KitaAlef",
+        "description": "74 דפי עבודה בכימיה לכיתה ט׳ להדפסה. כל דף בארבע רמות קושי, מבסיסי ועד העמקה, עם פתרונות מלאים להורה ולמורה. חינם, מוכן ל-PDF.",
+        "linkedFromGrade": true,
+        "direct": 60,
+        "viaFullList": [
+          "alkane-boiling-trend-graph-n27",
+          "alkanes-self-check-quiz-t13",
+          "catalyst-energy-diagram-quiz-t13",
+          "epsom-salt-heating-water-n27",
+          "hydrate-molar-mass-mistakes-t22",
+          "hydrate-molar-mass-steps-n27",
+          "ion-charge-mistake-hunt-t14",
+          "ionic-formula-charge-puzzle-t14",
+          "isotope-average-mistakes-t14",
+          "kitchen-cups-dissolving-n27",
+          "london-forces-check-claims-t18",
+          "london-forces-lighter-to-bottle-n27",
+          "polyethylene-find-mistake-t13",
+          "salt-sugar-oil-solubility-n27"
+        ],
+        "worksheets": [
+          "alkane-boiling-trend-graph-n27",
+          "alkane-general-formula-practice-n2",
+          "alkanes-self-check-quiz-t13",
+          "atom-count-particles-ra",
+          "atom-mass-number-isotopes-ra",
+          "atomic-radius-data-table-x1",
+          "atomic-radius-trend-order-x1",
+          "atomic-radius-who-am-i-t5",
+          "baking-soda-co2-calc-x1",
+          "baking-soda-co2-self-check-t5",
+          "baking-soda-mass-loss-lab-x1",
+          "balance-ammonia-methane",
+          "balance-chlorate-butane-q7",
+          "balance-peroxide-ethane-q7",
+          "balance-salt-propane",
+          "catalyst-energy-diagram-quiz-t13",
+          "catalysts-enzymes-everyday-n2",
+          "cooking-gas-fuel-alkanes-n2",
+          "displacement-grid-puzzle-t15",
+          "electron-arrangement-valence-drill-w2",
+          "energy-diagram-activation-n2",
+          "epsom-salt-heating-water-n27",
+          "ethylene-to-plastic-bag-n2",
+          "exo-endo-self-test-t10",
+          "exo-endo-thermometer-readings-w2",
+          "fix-wrong-ionic-formulas-n2",
+          "ghs-hazard-symbols-meaning-n2",
+          "hot-cold-packs-sweat-everyday-w2",
+          "hydrate-molar-mass-mistakes-t22",
+          "hydrate-molar-mass-steps-n27",
+          "ion-charge-mistake-hunt-t14",
+          "ion-protons-electrons-charge-n2",
+          "ionic-formula-charge-puzzle-t14",
+          "ionic-formula-from-charges-n2",
+          "isotope-average-mistakes-t14",
+          "isotope-bean-bag-model-n2",
+          "isotope-weighted-average-n2",
+          "kitchen-cups-dissolving-n27",
+          "lab-safety-error-hunt-t15",
+          "london-forces-check-claims-t18",
+          "london-forces-lighter-to-bottle-n27",
+          "metal-gives-nonmetal-takes-n2",
+          "molarity-calc-practice-x1",
+          "molarity-kitchen-sugar-x1",
+          "molarity-match-puzzle-t5",
+          "neutralization-equations-moles-w2",
+          "neutralization-error-check-t10",
+          "neutralization-everyday-antacid-w2",
+          "neutrons-from-mass-number-nb",
+          "periodic-group-family-traits-w2",
+          "ph-cabbage-indicator-q7",
+          "ph-coffee-seawater",
+          "ph-dilution-steps",
+          "ph-garden-soil-q7",
+          "polyethylene-find-mistake-t13",
+          "polyethylene-repeat-units-calc-n2",
+          "reaction-rate-fair-test-x1",
+          "reaction-rate-find-mistake-t5",
+          "reaction-rate-tablet-calc-x1",
+          "read-label-lab-scenarios-n2",
+          "recover-copper-choose-metal-n2",
+          "red-cabbage-home-experiment-x1",
+          "red-cabbage-indicator-colors-x1",
+          "red-cabbage-mystery-cups-t5",
+          "rust-prevention-paint-zinc-w2",
+          "rusting-nails-claims-check-t10",
+          "rusting-nails-test-tubes-w2",
+          "salt-max-dissolve-ta",
+          "salt-percent-water-ratio-ta",
+          "salt-saturation-self-check-t2",
+          "salt-sugar-oil-solubility-n27",
+          "same-element-isotopes-nb",
+          "valence-electrons-who-am-i-t10",
+          "will-displacement-happen-n2"
+        ],
+        "collectionLastmod": "2026-12-19"
+      },
+      {
+        "url": "https://kitaalef.com/worksheets/grades/10/chemistry",
+        "canonical": "https://kitaalef.com/worksheets/grades/10/chemistry",
+        "robots": "index, follow, max-image-preview:large",
+        "title": "דפי עבודה בכימיה לכיתה י׳ להדפסה – חינם, עם פתרונות | KitaAlef",
+        "description": "121 דפי עבודה בכימיה לכיתה י׳ להדפסה. כל דף בארבע רמות קושי, מבסיסי ועד העמקה, עם פתרונות מלאים להורה ולמורה. חינם, מוכן ל-PDF.",
+        "linkedFromGrade": true,
+        "direct": 60,
+        "viaFullList": [
+          "alkane-boiling-trend-graph-n27",
+          "alkane-general-formula-practice-n2",
+          "alkanes-self-check-quiz-t13",
+          "bond-energy-enthalpy-practice-n2",
+          "bond-energy-error-analysis-t13",
+          "catalyst-energy-diagram-quiz-t13",
+          "catalysts-enzymes-everyday-n2",
+          "choose-titration-indicator-n27",
+          "cooking-gas-fuel-alkanes-n2",
+          "counting-isomers-butane-hexane-n2",
+          "covalent-bond-count-errors-t13",
+          "displacement-grid-puzzle-t15",
+          "energy-diagram-activation-n2",
+          "epsom-salt-heating-water-n27",
+          "ethylene-to-plastic-bag-n2",
+          "gas-moles-pressure-shift-n27",
+          "gas-pressure-equilibrium-self-test-t21",
+          "ghs-hazard-symbols-meaning-n2",
+          "haber-process-conditions-n27",
+          "hydrate-molar-mass-mistakes-t22",
+          "hydrate-molar-mass-steps-n27",
+          "hydrogen-bonds-boiling-data-n27",
+          "ion-charge-mistake-hunt-t14",
+          "ionic-formula-charge-puzzle-t14",
+          "ionic-melting-points-furnace-n27",
+          "isotope-average-mistakes-t14",
+          "kc-expression-error-hunt-t19",
+          "kc-expression-write-calc-n27",
+          "kc-same-from-three-runs-n27",
+          "kitchen-cups-dissolving-n27",
+          "kw-table-acid-base-neutral-n27",
+          "lab-safety-error-hunt-t15",
+          "lattice-energy-charge-size-n27",
+          "le-chatelier-add-reactant-calc-n27",
+          "le-chatelier-bottle-caps-model-n27",
+          "london-forces-check-claims-t18",
+          "london-forces-lighter-to-bottle-n27",
+          "methane-burning-bond-energy-n2",
+          "molar-volume-mistakes-t14",
+          "oxidation-number-error-hunt-t15",
+          "oxidation-numbers-agents-n27",
+          "pentane-isomer-errors-t16",
+          "pentane-three-isomers-n2",
+          "percent-mass-check-errors-t15",
+          "percent-yield-errors-real-lab-n27",
+          "percent-yield-lab-calc-n27",
+          "ph-household-liquids-ratio-n27",
+          "ph-log-calculator-practice-n27",
+          "poh-to-ph-base-solutions-n27",
+          "polar-bonds-shape-co2-h2o-n27",
+          "polyethylene-find-mistake-t13",
+          "polyethylene-repeat-units-calc-n2",
+          "predict-polarity-clay-models-n27",
+          "rate-rule-fridge-glowstick-n27",
+          "rate-rule-reaction-time-n27",
+          "read-label-lab-scenarios-n2",
+          "redox-industry-electron-count-n27",
+          "salt-sugar-oil-solubility-n27",
+          "titration-calc-mistakes-t16",
+          "titration-volume-ph-indicator-n27",
+          "water-drops-coin-hydrogen-n27"
+        ],
+        "worksheets": [
+          "acid-base-titration-practice-n2",
+          "alkane-boiling-trend-graph-n27",
+          "alkane-general-formula-practice-n2",
+          "alkanes-self-check-quiz-t13",
+          "atomic-radius-data-table-x1",
+          "atomic-radius-trend-order-x1",
+          "atomic-radius-who-am-i-t5",
+          "baking-soda-co2-calc-x1",
+          "baking-soda-co2-self-check-t5",
+          "baking-soda-mass-loss-lab-x1",
+          "balance-ammonia-methane",
+          "balance-chlorate-butane-q7",
+          "balance-peroxide-ethane-q7",
+          "balance-salt-propane",
+          "balloon-volume-room-temp-n2",
+          "bond-energy-enthalpy-practice-n2",
+          "bond-energy-error-analysis-t13",
+          "bond-type-self-check-t5",
+          "catalyst-energy-diagram-quiz-t13",
+          "catalysts-enzymes-everyday-n2",
+          "choose-titration-indicator-n27",
+          "cooking-gas-fuel-alkanes-n2",
+          "counting-isomers-butane-hexane-n2",
+          "covalent-bond-count-errors-t13",
+          "dilution-juice-cleaning-x1",
+          "dilution-m1v1-practice-x1",
+          "dilution-self-check-test-t5",
+          "displacement-grid-puzzle-t15",
+          "electronegativity-bonds-everyday-x1",
+          "electronegativity-difference-practice-x1",
+          "empirical-formula-find-mistake-t5",
+          "empirical-formula-lab-data-x1",
+          "empirical-formula-practice-x1",
+          "energy-diagram-activation-n2",
+          "epsom-salt-heating-water-n27",
+          "ethylene-to-plastic-bag-n2",
+          "fix-wrong-ionic-formulas-n2",
+          "gas-moles-pressure-shift-n27",
+          "gas-pressure-equilibrium-self-test-t21",
+          "ghs-hazard-symbols-meaning-n2",
+          "haber-process-conditions-n27",
+          "hydrate-molar-mass-mistakes-t22",
+          "hydrate-molar-mass-steps-n27",
+          "hydrogen-bonds-boiling-data-n27",
+          "ion-charge-mistake-hunt-t14",
+          "ion-protons-electrons-charge-n2",
+          "ionic-formula-charge-puzzle-t14",
+          "ionic-formula-from-charges-n2",
+          "ionic-melting-points-furnace-n27",
+          "isotope-average-mistakes-t14",
+          "isotope-bean-bag-model-n2",
+          "isotope-weighted-average-n2",
+          "kc-expression-error-hunt-t19",
+          "kc-expression-write-calc-n27",
+          "kc-same-from-three-runs-n27",
+          "kitchen-cups-dissolving-n27",
+          "kw-table-acid-base-neutral-n27",
+          "lab-safety-error-hunt-t15",
+          "lattice-energy-charge-size-n27",
+          "le-chatelier-add-reactant-calc-n27",
+          "le-chatelier-bottle-caps-model-n27",
+          "limiting-reactant-mistakes-t2",
+          "limiting-sandwich-methane-tc",
+          "limiting-water-ammonia-tc",
+          "london-forces-check-claims-t18",
+          "london-forces-lighter-to-bottle-n27",
+          "metal-gives-nonmetal-takes-n2",
+          "methane-burning-bond-energy-n2",
+          "methane-mole-chain-nb",
+          "molar-volume-mistakes-t14",
+          "molar-volume-stp-practice-n2",
+          "molarity-calc-practice-x1",
+          "molarity-kitchen-sugar-x1",
+          "molarity-match-puzzle-t5",
+          "mole-ammonia-chain-rc",
+          "mole-oxygen-reverse-rc",
+          "moles-carbon-dioxide-nb",
+          "neutralization-equations-moles-w2",
+          "neutralization-error-check-t10",
+          "neutralization-everyday-antacid-w2",
+          "nitrogen-in-fertilizer-percent-n2",
+          "octet-check-lewis-structures-n2",
+          "oxidation-number-calc-practice-n2",
+          "oxidation-number-error-hunt-t15",
+          "oxidation-numbers-agents-n27",
+          "pentane-isomer-errors-t16",
+          "pentane-three-isomers-n2",
+          "percent-mass-check-errors-t15",
+          "percent-mass-element-practice-n2",
+          "percent-yield-errors-real-lab-n27",
+          "percent-yield-lab-calc-n27",
+          "ph-cabbage-indicator-q7",
+          "ph-coffee-seawater",
+          "ph-dilution-steps",
+          "ph-garden-soil-q7",
+          "ph-household-liquids-ratio-n27",
+          "ph-log-calculator-practice-n27",
+          "poh-to-ph-base-solutions-n27",
+          "polar-bonds-shape-co2-h2o-n27",
+          "polyethylene-find-mistake-t13",
+          "polyethylene-repeat-units-calc-n2",
+          "predict-polarity-clay-models-n27",
+          "rate-rule-fridge-glowstick-n27",
+          "rate-rule-reaction-time-n27",
+          "reaction-rate-fair-test-x1",
+          "reaction-rate-find-mistake-t5",
+          "reaction-rate-tablet-calc-x1",
+          "read-label-lab-scenarios-n2",
+          "recover-copper-choose-metal-n2",
+          "red-cabbage-home-experiment-x1",
+          "red-cabbage-indicator-colors-x1",
+          "red-cabbage-mystery-cups-t5",
+          "redox-industry-electron-count-n27",
+          "salt-sugar-oil-solubility-n27",
+          "shared-electron-pairs-count-n2",
+          "titration-calc-mistakes-t16",
+          "titration-volume-ph-indicator-n27",
+          "tracking-oxidation-in-redox-n2",
+          "vinegar-acetic-acid-titration-n2",
+          "water-drops-coin-hydrogen-n27",
+          "will-displacement-happen-n2"
+        ],
+        "collectionLastmod": "2026-12-19"
+      },
+      {
+        "url": "https://kitaalef.com/worksheets/grades/11/chemistry",
+        "canonical": "https://kitaalef.com/worksheets/grades/11/chemistry",
+        "robots": "index, follow, max-image-preview:large",
+        "title": "דפי עבודה בכימיה לכיתה י״א להדפסה – חינם, עם פתרונות | KitaAlef",
+        "description": "84 דפי עבודה בכימיה לכיתה י״א להדפסה. כל דף בארבע רמות קושי, מבסיסי ועד העמקה, עם פתרונות מלאים להורה ולמורה. חינם, מוכן ל-PDF.",
+        "linkedFromGrade": true,
+        "direct": 60,
+        "viaFullList": [
+          "alkane-boiling-trend-graph-n27",
+          "choose-titration-indicator-n27",
+          "epsom-salt-heating-water-n27",
+          "gas-pressure-equilibrium-self-test-t21",
+          "hydrate-molar-mass-mistakes-t22",
+          "hydrate-molar-mass-steps-n27",
+          "hydrogen-bonds-boiling-data-n27",
+          "ionic-melting-points-furnace-n27",
+          "kc-expression-error-hunt-t19",
+          "kw-table-acid-base-neutral-n27",
+          "lattice-energy-charge-size-n27",
+          "london-forces-check-claims-t18",
+          "london-forces-lighter-to-bottle-n27",
+          "oxidation-numbers-agents-n27",
+          "ph-household-liquids-ratio-n27",
+          "ph-log-calculator-practice-n27",
+          "poh-to-ph-base-solutions-n27",
+          "polar-bonds-shape-co2-h2o-n27",
+          "predict-polarity-clay-models-n27",
+          "rate-rule-fridge-glowstick-n27",
+          "rate-rule-reaction-time-n27",
+          "redox-industry-electron-count-n27",
+          "titration-volume-ph-indicator-n27",
+          "water-drops-coin-hydrogen-n27"
+        ],
+        "worksheets": [
+          "acid-base-titration-practice-n2",
+          "alkane-boiling-trend-graph-n27",
+          "baking-soda-co2-calc-x1",
+          "baking-soda-co2-self-check-t5",
+          "baking-soda-mass-loss-lab-x1",
+          "balloon-volume-room-temp-n2",
+          "bond-energy-enthalpy-practice-n2",
+          "bond-energy-error-analysis-t13",
+          "bond-type-self-check-t5",
+          "catalyst-energy-diagram-quiz-t13",
+          "catalysts-enzymes-everyday-n2",
+          "choose-titration-indicator-n27",
+          "counting-isomers-butane-hexane-n2",
+          "covalent-bond-count-errors-t13",
+          "dilution-juice-cleaning-x1",
+          "dilution-m1v1-practice-x1",
+          "dilution-self-check-test-t5",
+          "electronegativity-bonds-everyday-x1",
+          "electronegativity-difference-practice-x1",
+          "empirical-formula-find-mistake-t5",
+          "empirical-formula-lab-data-x1",
+          "empirical-formula-practice-x1",
+          "energy-diagram-activation-n2",
+          "epsom-salt-heating-water-n27",
+          "ethylene-to-plastic-bag-n2",
+          "gas-moles-pressure-shift-n27",
+          "gas-pressure-equilibrium-self-test-t21",
+          "haber-process-conditions-n27",
+          "hydrate-molar-mass-mistakes-t22",
+          "hydrate-molar-mass-steps-n27",
+          "hydrogen-bonds-boiling-data-n27",
+          "ionic-melting-points-furnace-n27",
+          "kc-expression-error-hunt-t19",
+          "kc-expression-write-calc-n27",
+          "kc-same-from-three-runs-n27",
+          "kw-table-acid-base-neutral-n27",
+          "lattice-energy-charge-size-n27",
+          "le-chatelier-add-reactant-calc-n27",
+          "le-chatelier-bottle-caps-model-n27",
+          "limiting-reactant-mistakes-t2",
+          "limiting-sandwich-methane-tc",
+          "limiting-water-ammonia-tc",
+          "london-forces-check-claims-t18",
+          "london-forces-lighter-to-bottle-n27",
+          "methane-burning-bond-energy-n2",
+          "methane-mole-chain-nb",
+          "molar-volume-mistakes-t14",
+          "molar-volume-stp-practice-n2",
+          "molarity-calc-practice-x1",
+          "molarity-kitchen-sugar-x1",
+          "molarity-match-puzzle-t5",
+          "mole-ammonia-chain-rc",
+          "mole-oxygen-reverse-rc",
+          "moles-carbon-dioxide-nb",
+          "neutralization-equations-moles-w2",
+          "neutralization-error-check-t10",
+          "neutralization-everyday-antacid-w2",
+          "nitrogen-in-fertilizer-percent-n2",
+          "octet-check-lewis-structures-n2",
+          "oxidation-number-calc-practice-n2",
+          "oxidation-number-error-hunt-t15",
+          "oxidation-numbers-agents-n27",
+          "pentane-isomer-errors-t16",
+          "pentane-three-isomers-n2",
+          "percent-mass-check-errors-t15",
+          "percent-mass-element-practice-n2",
+          "percent-yield-errors-real-lab-n27",
+          "percent-yield-lab-calc-n27",
+          "ph-household-liquids-ratio-n27",
+          "ph-log-calculator-practice-n27",
+          "poh-to-ph-base-solutions-n27",
+          "polar-bonds-shape-co2-h2o-n27",
+          "polyethylene-find-mistake-t13",
+          "polyethylene-repeat-units-calc-n2",
+          "predict-polarity-clay-models-n27",
+          "rate-rule-fridge-glowstick-n27",
+          "rate-rule-reaction-time-n27",
+          "redox-industry-electron-count-n27",
+          "shared-electron-pairs-count-n2",
+          "titration-calc-mistakes-t16",
+          "titration-volume-ph-indicator-n27",
+          "tracking-oxidation-in-redox-n2",
+          "vinegar-acetic-acid-titration-n2",
+          "water-drops-coin-hydrogen-n27"
+        ],
+        "collectionLastmod": "2026-12-19"
+      },
+      {
+        "url": "https://kitaalef.com/worksheets/grades/12/chemistry",
+        "canonical": "https://kitaalef.com/worksheets/grades/12/chemistry",
+        "robots": "index, follow, max-image-preview:large",
+        "title": "דפי עבודה בכימיה לכיתה י״ב להדפסה – חינם, עם פתרונות | KitaAlef",
+        "description": "84 דפי עבודה בכימיה לכיתה י״ב להדפסה. כל דף בארבע רמות קושי, מבסיסי ועד העמקה, עם פתרונות מלאים להורה ולמורה. חינם, מוכן ל-PDF.",
+        "linkedFromGrade": true,
+        "direct": 60,
+        "viaFullList": [
+          "alkane-boiling-trend-graph-n27",
+          "choose-titration-indicator-n27",
+          "epsom-salt-heating-water-n27",
+          "gas-pressure-equilibrium-self-test-t21",
+          "hydrate-molar-mass-mistakes-t22",
+          "hydrate-molar-mass-steps-n27",
+          "hydrogen-bonds-boiling-data-n27",
+          "ionic-melting-points-furnace-n27",
+          "kc-expression-error-hunt-t19",
+          "kw-table-acid-base-neutral-n27",
+          "lattice-energy-charge-size-n27",
+          "london-forces-check-claims-t18",
+          "london-forces-lighter-to-bottle-n27",
+          "oxidation-numbers-agents-n27",
+          "ph-household-liquids-ratio-n27",
+          "ph-log-calculator-practice-n27",
+          "poh-to-ph-base-solutions-n27",
+          "polar-bonds-shape-co2-h2o-n27",
+          "predict-polarity-clay-models-n27",
+          "rate-rule-fridge-glowstick-n27",
+          "rate-rule-reaction-time-n27",
+          "redox-industry-electron-count-n27",
+          "titration-volume-ph-indicator-n27",
+          "water-drops-coin-hydrogen-n27"
+        ],
+        "worksheets": [
+          "acid-base-titration-practice-n2",
+          "alkane-boiling-trend-graph-n27",
+          "baking-soda-co2-calc-x1",
+          "baking-soda-co2-self-check-t5",
+          "baking-soda-mass-loss-lab-x1",
+          "balloon-volume-room-temp-n2",
+          "bond-energy-enthalpy-practice-n2",
+          "bond-energy-error-analysis-t13",
+          "bond-type-self-check-t5",
+          "catalyst-energy-diagram-quiz-t13",
+          "catalysts-enzymes-everyday-n2",
+          "choose-titration-indicator-n27",
+          "counting-isomers-butane-hexane-n2",
+          "covalent-bond-count-errors-t13",
+          "dilution-juice-cleaning-x1",
+          "dilution-m1v1-practice-x1",
+          "dilution-self-check-test-t5",
+          "electronegativity-bonds-everyday-x1",
+          "electronegativity-difference-practice-x1",
+          "empirical-formula-find-mistake-t5",
+          "empirical-formula-lab-data-x1",
+          "empirical-formula-practice-x1",
+          "energy-diagram-activation-n2",
+          "epsom-salt-heating-water-n27",
+          "ethylene-to-plastic-bag-n2",
+          "gas-moles-pressure-shift-n27",
+          "gas-pressure-equilibrium-self-test-t21",
+          "haber-process-conditions-n27",
+          "hydrate-molar-mass-mistakes-t22",
+          "hydrate-molar-mass-steps-n27",
+          "hydrogen-bonds-boiling-data-n27",
+          "ionic-melting-points-furnace-n27",
+          "kc-expression-error-hunt-t19",
+          "kc-expression-write-calc-n27",
+          "kc-same-from-three-runs-n27",
+          "kw-table-acid-base-neutral-n27",
+          "lattice-energy-charge-size-n27",
+          "le-chatelier-add-reactant-calc-n27",
+          "le-chatelier-bottle-caps-model-n27",
+          "limiting-reactant-mistakes-t2",
+          "limiting-sandwich-methane-tc",
+          "limiting-water-ammonia-tc",
+          "london-forces-check-claims-t18",
+          "london-forces-lighter-to-bottle-n27",
+          "methane-burning-bond-energy-n2",
+          "methane-mole-chain-nb",
+          "molar-volume-mistakes-t14",
+          "molar-volume-stp-practice-n2",
+          "molarity-calc-practice-x1",
+          "molarity-kitchen-sugar-x1",
+          "molarity-match-puzzle-t5",
+          "mole-ammonia-chain-rc",
+          "mole-oxygen-reverse-rc",
+          "moles-carbon-dioxide-nb",
+          "neutralization-equations-moles-w2",
+          "neutralization-error-check-t10",
+          "neutralization-everyday-antacid-w2",
+          "nitrogen-in-fertilizer-percent-n2",
+          "octet-check-lewis-structures-n2",
+          "oxidation-number-calc-practice-n2",
+          "oxidation-number-error-hunt-t15",
+          "oxidation-numbers-agents-n27",
+          "pentane-isomer-errors-t16",
+          "pentane-three-isomers-n2",
+          "percent-mass-check-errors-t15",
+          "percent-mass-element-practice-n2",
+          "percent-yield-errors-real-lab-n27",
+          "percent-yield-lab-calc-n27",
+          "ph-household-liquids-ratio-n27",
+          "ph-log-calculator-practice-n27",
+          "poh-to-ph-base-solutions-n27",
+          "polar-bonds-shape-co2-h2o-n27",
+          "polyethylene-find-mistake-t13",
+          "polyethylene-repeat-units-calc-n2",
+          "predict-polarity-clay-models-n27",
+          "rate-rule-fridge-glowstick-n27",
+          "rate-rule-reaction-time-n27",
+          "redox-industry-electron-count-n27",
+          "shared-electron-pairs-count-n2",
+          "titration-calc-mistakes-t16",
+          "titration-volume-ph-indicator-n27",
+          "tracking-oxidation-in-redox-n2",
+          "vinegar-acetic-acid-titration-n2",
+          "water-drops-coin-hydrogen-n27"
+        ],
+        "collectionLastmod": "2026-12-19"
+      }
+    ],
+    "preExistingSitemapEntries": 6046,
+    "entries": 6059
+  },
+  "searchAndGradeChecks": [
+    {
+      "url": "https://kitaalef.com/worksheets/grades/3",
+      "worksheetLinks": 6,
+      "viaFullList": [],
+      "lessonLinks": []
+    },
+    {
+      "url": "https://kitaalef.com/worksheets?band=%D7%92&subject=%D7%9B%D7%99%D7%9E%D7%99%D7%94",
+      "worksheetLinks": 6,
+      "viaFullList": [],
+      "lessonLinks": []
+    },
+    {
+      "url": "https://kitaalef.com/learn?band=%D7%92&subject=%D7%9B%D7%99%D7%9E%D7%99%D7%94",
+      "worksheetLinks": 6,
+      "viaFullList": [],
+      "lessonLinks": [
+        "/learn/material-property-clues",
+        "/learn/shapes-of-matter"
+      ]
+    },
+    {
+      "url": "https://kitaalef.com/learn?q=%D7%90%D7%99%D7%9A+%D7%9E%D7%96%D7%94%D7%99%D7%9D+%D7%97%D7%A4%D7%A5+%D7%9C%D7%A4%D7%99+%D7%AA%D7%9B%D7%95%D7%A0%D7%95%D7%AA+%D7%94%D7%97%D7%95%D7%9E%D7%A8+%D7%A9%D7%9C%D7%95%3F",
+      "found": "material-property-clues"
+    },
+    {
+      "url": "https://kitaalef.com/learn?q=%D7%9E%D7%95%D7%A6%D7%A7%2C+%D7%A0%D7%95%D7%96%D7%9C+%D7%90%D7%95+%D7%92%D7%96%3F+%D7%9E%D7%94+%D7%A7%D7%95%D7%A8%D7%94+%D7%9C%D7%A6%D7%95%D7%A8%D7%94+%D7%9B%D7%A9%D7%9E%D7%97%D7%9C%D7%99%D7%A4%D7%99%D7%9D+%D7%9B%D7%9C%D7%99",
+      "found": "shapes-of-matter"
+    }
+  ],
+  "sourceHolds": {
+    "checkedUTC": "2026-12-19T22:48:54.578059+00:00",
+    "httpStatus": {
+      "/ar/news/berkeley-twisted-light-ion-pair": 404,
+      "/en/news/berkeley-twisted-light-ion-pair": 404,
+      "/news/berkeley-twisted-light-ion-pair": 404,
+      "/ru/news/berkeley-twisted-light-ion-pair": 404,
+      "/ar/news/cordoba-ai-historical-spelling": 404,
+      "/en/news/cordoba-ai-historical-spelling": 404,
+      "/news/cordoba-ai-historical-spelling": 404,
+      "/ru/news/cordoba-ai-historical-spelling": 404
+    },
+    "berkeley": "2026-12-18T01:05:02Z • Education notice source berkeley-twisted-light-ion-pair factual marker 6 differs. Four language editions held. Preserve the four earlier Córdoba holds."
+  },
+  "publicDiscovery": "Checked 15 sitemaps and 780 requested pages. Indexing unverified.",
+  "maps": [
+    {
+      "url": "https://kitaalef.com/sitemap.xml",
+      "result": "pass"
+    },
+    {
+      "url": "https://kitaalef.com/sitemaps/site.xml",
+      "entries": 27,
+      "result": "pass"
+    },
+    {
+      "url": "https://kitaalef.com/sitemaps/learning.xml",
+      "entries": 2065,
+      "result": "pass"
+    },
+    {
+      "url": "https://kitaalef.com/sitemaps/worksheets.xml",
+      "entries": 6059,
+      "result": "pass"
+    },
+    {
+      "url": "https://kitaalef.com/sitemaps/kindergarten.xml",
+      "entries": 402,
+      "result": "pass"
+    },
+    {
+      "url": "https://kitaalef.com/sitemaps/teachers.xml",
+      "entries": 7,
+      "result": "pass"
+    },
+    {
+      "url": "https://kitaalef.com/sitemaps/parents.xml",
+      "entries": 9,
+      "result": "pass"
+    },
+    {
+      "url": "https://kitaalef.com/sitemaps/students.xml",
+      "entries": 1,
+      "result": "pass"
+    },
+    {
+      "url": "https://kitaalef.com/sitemaps/exams.xml",
+      "entries": 2,
+      "result": "pass"
+    },
+    {
+      "url": "https://kitaalef.com/sitemaps/games.xml",
+      "entries": 61,
+      "result": "pass"
+    },
+    {
+      "url": "https://kitaalef.com/sitemaps/tools.xml",
+      "entries": 272,
+      "result": "pass"
+    },
+    {
+      "url": "https://kitaalef.com/sitemaps/calendar.xml",
+      "entries": 301,
+      "result": "pass"
+    },
+    {
+      "url": "https://kitaalef.com/sitemaps/magazine.xml",
+      "entries": 2260,
+      "result": "pass"
+    },
+    {
+      "url": "https://kitaalef.com/sitemaps/news.xml",
+      "entries": 164,
+      "result": "pass"
+    },
+    {
+      "url": "https://kitaalef.com/sitemaps/recent-news.xml",
+      "entries": 8,
+      "result": "pass"
+    },
+    {
+      "url": "https://kitaalef.com/sitemaps/languages.xml",
+      "entries": 15,
+      "result": "pass"
+    }
+  ],
+  "inventory": {
+    "checked": "2026-12-19T22:49:02.232822+00:00",
+    "release": "1a2851e45b6c47159f3229e6ace7ba8ff9f29744",
+    "distinct": 11645,
+    "files": {
+      "https://kitaalef.com/sitemaps/site.xml": 27,
+      "https://kitaalef.com/sitemaps/learning.xml": 2065,
+      "https://kitaalef.com/sitemaps/worksheets.xml": 6059,
+      "https://kitaalef.com/sitemaps/kindergarten.xml": 402,
+      "https://kitaalef.com/sitemaps/teachers.xml": 7,
+      "https://kitaalef.com/sitemaps/parents.xml": 9,
+      "https://kitaalef.com/sitemaps/students.xml": 1,
+      "https://kitaalef.com/sitemaps/exams.xml": 2,
+      "https://kitaalef.com/sitemaps/games.xml": 61,
+      "https://kitaalef.com/sitemaps/tools.xml": 272,
+      "https://kitaalef.com/sitemaps/calendar.xml": 301,
+      "https://kitaalef.com/sitemaps/magazine.xml": 2260,
+      "https://kitaalef.com/sitemaps/news.xml": 164,
+      "https://kitaalef.com/sitemaps/recent-news.xml": 8,
+      "https://kitaalef.com/sitemaps/languages.xml": 15
+    }
+  },
+  "homepage": [
+    {
+      "width": 320,
+      "counters": [
+        "2,064",
+        "5,929",
+        "2,260",
+        "400",
+        "60"
+      ],
+      "overflow": false,
+      "axe": [],
+      "visible": [
+        true,
+        true,
+        true,
+        true,
+        true
+      ]
+    },
+    {
+      "width": 390,
+      "counters": [
+        "2,064",
+        "5,929",
+        "2,260",
+        "400",
+        "60"
+      ],
+      "overflow": false,
+      "axe": [],
+      "visible": [
+        true,
+        true,
+        true,
+        true,
+        true
+      ]
+    },
+    {
+      "width": 430,
+      "counters": [
+        "2,064",
+        "5,929",
+        "2,260",
+        "400",
+        "60"
+      ],
+      "overflow": false,
+      "axe": [],
+      "visible": [
+        true,
+        true,
+        true,
+        true,
+        true
+      ]
+    },
+    {
+      "width": 768,
+      "counters": [
+        "2,064",
+        "5,929",
+        "2,260",
+        "400",
+        "60"
+      ],
+      "overflow": false,
+      "axe": [],
+      "visible": [
+        true,
+        true,
+        true,
+        true,
+        true
+      ]
+    },
+    {
+      "width": 1440,
+      "counters": [
+        "2,064",
+        "5,929",
+        "2,260",
+        "400",
+        "60"
+      ],
+      "overflow": false,
+      "axe": [],
+      "visible": [
+        true,
+        true,
+        true,
+        true,
+        true
+      ]
+    }
+  ],
+  "browser": {
+    "rows": [
+      {
+        "width": 320,
+        "rtl": true,
+        "card": true,
+        "detail": true,
+        "keyboardZoomFocus": true,
+        "saveGated": true,
+        "retryTested": true
+      },
+      {
+        "width": 390,
+        "rtl": true,
+        "card": true,
+        "detail": true,
+        "keyboardZoomFocus": true,
+        "saveGated": true,
+        "retryTested": false
+      },
+      {
+        "width": 430,
+        "rtl": true,
+        "card": true,
+        "detail": true,
+        "keyboardZoomFocus": true,
+        "saveGated": true,
+        "retryTested": false
+      },
+      {
+        "width": 768,
+        "rtl": true,
+        "card": true,
+        "detail": true,
+        "keyboardZoomFocus": true,
+        "saveGated": true,
+        "retryTested": false
+      },
+      {
+        "width": 1440,
+        "rtl": true,
+        "card": true,
+        "detail": true,
+        "keyboardZoomFocus": true,
+        "saveGated": true,
+        "retryTested": false
+      }
+    ],
+    "axe": [
+      {
+        "url": "https://kitaalef.com/worksheets?band=%D7%92&subject=%D7%9B%D7%99%D7%9E%D7%99%D7%94",
+        "passed": 28,
+        "violations": [],
+        "manual": [
+          "color-contrast",
+          "label-content-name-mismatch"
+        ]
+      },
+      {
+        "url": "https://kitaalef.com/worksheets/chem3-locker",
+        "passed": 28,
+        "violations": [],
+        "manual": [
+          "color-contrast",
+          "label-content-name-mismatch"
+        ]
+      },
+      {
+        "url": "https://kitaalef.com/learn/material-property-clues",
+        "passed": 26,
+        "violations": [],
+        "manual": [
+          "color-contrast",
+          "label-content-name-mismatch"
+        ]
+      },
+      {
+        "url": "https://kitaalef.com/learn/shapes-of-matter",
+        "passed": 26,
+        "violations": [],
+        "manual": [
+          "color-contrast",
+          "label-content-name-mismatch"
+        ]
+      }
+    ]
+  },
+  "details": [
+    {
+      "slug": "chem3-locker",
+      "keyboardZoomAndFocus": true,
+      "title": "למי שייכת התווית שנפלה?",
+      "width": 320,
+      "alt": "העמוד הראשון של למי שייכת התווית שנפלה? עם סימן המים של KitaAlef",
+      "violations": [],
+      "manual": [
+        "color-contrast",
+        "label-content-name-mismatch"
+      ],
+      "firstColumnOnRight": true
+    },
+    {
+      "slug": "chem3-harbour",
+      "keyboardZoomAndFocus": true,
+      "title": "מה יצוף בנמל הצעצועים?",
+      "width": 320,
+      "alt": "העמוד הראשון של מה יצוף בנמל הצעצועים? עם סימן המים של KitaAlef",
+      "violations": [],
+      "manual": [
+        "color-contrast",
+        "label-content-name-mismatch"
+      ],
+      "firstColumnOnRight": true
+    },
+    {
+      "slug": "chem3-thermometer",
+      "keyboardZoomAndFocus": true,
+      "title": "איזה בקבוק התחמם יותר?",
+      "width": 320,
+      "alt": "העמוד הראשון של איזה בקבוק התחמם יותר? עם סימן המים של KitaAlef",
+      "violations": [],
+      "manual": [
+        "color-contrast",
+        "label-content-name-mismatch"
+      ],
+      "firstColumnOnRight": true
+    },
+    {
+      "slug": "chem3-containers",
+      "keyboardZoomAndFocus": true,
+      "title": "שלוש דוגמאות בלי שם",
+      "width": 320,
+      "alt": "העמוד הראשון של שלוש דוגמאות בלי שם עם סימן המים של KitaAlef",
+      "violations": [],
+      "manual": [
+        "color-contrast",
+        "label-content-name-mismatch"
+      ],
+      "firstColumnOnRight": true
+    },
+    {
+      "slug": "chem3-rice",
+      "keyboardZoomAndFocus": true,
+      "title": "האם כל מה שנשפך הוא נוזל?",
+      "width": 320,
+      "alt": "העמוד הראשון של האם כל מה שנשפך הוא נוזל? עם סימן המים של KitaAlef",
+      "violations": [],
+      "manual": [
+        "color-contrast",
+        "label-content-name-mismatch"
+      ],
+      "firstColumnOnRight": true
+    },
+    {
+      "slug": "chem3-tilt",
+      "keyboardZoomAndFocus": true,
+      "title": "איפה האוויר כשהבקבוק שוכב?",
+      "width": 320,
+      "alt": "העמוד הראשון של איפה האוויר כשהבקבוק שוכב? עם סימן המים של KitaAlef",
+      "violations": [],
+      "manual": [
+        "color-contrast",
+        "label-content-name-mismatch"
+      ],
+      "firstColumnOnRight": true
+    }
+  ],
+  "installed": {
+    "manifestId": "https://kitaalef.com/",
+    "pages": [
+      {
+        "name": "installed-pwa-navigation",
+        "url": "https://kitaalef.com/worksheets?band=%D7%92&subject=%D7%9B%D7%99%D7%9E%D7%99%D7%94",
+        "width": 420,
+        "standalone": true
+      },
+      {
+        "name": "installed-pwa-worksheet",
+        "url": "https://kitaalef.com/worksheets/chem3-locker",
+        "width": 420,
+        "standalone": true
+      },
+      {
+        "name": "installed-pwa-registration",
+        "url": "https://kitaalef.com/worksheets/chem3-locker",
+        "width": 420,
+        "standalone": true
+      }
+    ]
+  },
+  "access": {
+    "anonymousAction": 401,
+    "anonymousPDF": 401,
+    "peerPDF": 403,
+    "ownerPDF": 200,
+    "cache": "no-store"
+  },
+  "prints": [
+    {
+      "slug": "chem3-locker",
+      "tasks": 4,
+      "pages": 2,
+      "qr": [
+        {
+          "page": 1,
+          "url": "https://kitaalef.com/worksheets/chem3-locker"
+        },
+        {
+          "page": 2,
+          "url": "https://kitaalef.com/worksheets/chem3-locker"
+        }
+      ],
+      "signedContentHash": "180b2116cfc714178e5059f61e06479d966ba6ee37229fcbb6a7906e578eab9e",
+      "previewHash": "538babac9cf54743ac87bdc40ba59e36faf1e239df6f3000285b329caacb7412",
+      "bodyPixelDifference": 0.89,
+      "watermarks": 2,
+      "logos": 2,
+      "curriculumLinks": 2,
+      "unclipped": true,
+      "previewQR": "https://kitaalef.com/worksheets/chem3-locker"
+    },
+    {
+      "slug": "chem3-harbour",
+      "tasks": 4,
+      "pages": 2,
+      "qr": [
+        {
+          "page": 1,
+          "url": "https://kitaalef.com/worksheets/chem3-harbour"
+        },
+        {
+          "page": 2,
+          "url": "https://kitaalef.com/worksheets/chem3-harbour"
+        }
+      ],
+      "signedContentHash": "74a5f9e8676992649bdcc4a5eeabe14e50f65e369e5c47ddfb0a2360b1a3f6d9",
+      "previewHash": "da3f7fc3e41d5508ab12a213efa7bddfda1b836652103a6c3dacd3d88dbb0dd2",
+      "bodyPixelDifference": 0.884,
+      "watermarks": 2,
+      "logos": 2,
+      "curriculumLinks": 2,
+      "unclipped": true,
+      "previewQR": "https://kitaalef.com/worksheets/chem3-harbour"
+    },
+    {
+      "slug": "chem3-thermometer",
+      "tasks": 4,
+      "pages": 2,
+      "qr": [
+        {
+          "page": 1,
+          "url": "https://kitaalef.com/worksheets/chem3-thermometer"
+        },
+        {
+          "page": 2,
+          "url": "https://kitaalef.com/worksheets/chem3-thermometer"
+        }
+      ],
+      "signedContentHash": "b7931a849754b1789729816591b6d407f777beea147652eae81059c3c0d7dc53",
+      "previewHash": "9e33f2075ecd39b64184be8004040d8542b7f472eb5350716b0f5563155009c6",
+      "bodyPixelDifference": 0.868,
+      "watermarks": 2,
+      "logos": 2,
+      "curriculumLinks": 2,
+      "unclipped": true,
+      "previewQR": "https://kitaalef.com/worksheets/chem3-thermometer"
+    },
+    {
+      "slug": "chem3-containers",
+      "tasks": 4,
+      "pages": 2,
+      "qr": [
+        {
+          "page": 1,
+          "url": "https://kitaalef.com/worksheets/chem3-containers"
+        },
+        {
+          "page": 2,
+          "url": "https://kitaalef.com/worksheets/chem3-containers"
+        }
+      ],
+      "signedContentHash": "5ba2b6d4938ea6f92404145e0cc3e6ab1b2f880e4ca90d7e95f9a7b605c53f18",
+      "previewHash": "c6e7140bf54d73a2353392f86a99ab78ad1be8ef0b04b428f2e69e3c2b0c54d3",
+      "bodyPixelDifference": 0.956,
+      "watermarks": 2,
+      "logos": 2,
+      "curriculumLinks": 2,
+      "unclipped": true,
+      "previewQR": "https://kitaalef.com/worksheets/chem3-containers"
+    },
+    {
+      "slug": "chem3-rice",
+      "tasks": 4,
+      "pages": 2,
+      "qr": [
+        {
+          "page": 1,
+          "url": "https://kitaalef.com/worksheets/chem3-rice"
+        },
+        {
+          "page": 2,
+          "url": "https://kitaalef.com/worksheets/chem3-rice"
+        }
+      ],
+      "signedContentHash": "cbd7a50e6970ef8f64ad5f58f6b7ed420b8fe4f9ad3554d1b2bcd94759c57224",
+      "previewHash": "41367b13a4d8553ab9aabb44bd2764bac7211eef5d553bd76c6164013d8fb346",
+      "bodyPixelDifference": 0.934,
+      "watermarks": 2,
+      "logos": 2,
+      "curriculumLinks": 2,
+      "unclipped": true,
+      "previewQR": "https://kitaalef.com/worksheets/chem3-rice"
+    },
+    {
+      "slug": "chem3-tilt",
+      "tasks": 4,
+      "pages": 2,
+      "qr": [
+        {
+          "page": 1,
+          "url": "https://kitaalef.com/worksheets/chem3-tilt"
+        },
+        {
+          "page": 2,
+          "url": "https://kitaalef.com/worksheets/chem3-tilt"
+        }
+      ],
+      "signedContentHash": "78e3e1ea38ec097e88b53024370516e7de36711e43b5084938e3a92a93d310bb",
+      "previewHash": "cb34369ce4e54a4944307e92236b2e4b6396901fe5c4b16cb2e71f9a3704b343",
+      "bodyPixelDifference": 1.0,
+      "watermarks": 2,
+      "logos": 2,
+      "curriculumLinks": 2,
+      "unclipped": true,
+      "previewQR": "https://kitaalef.com/worksheets/chem3-tilt"
+    },
+    {
+      "slug": "sand-salt-mass-check-nb",
+      "tasks": 4,
+      "pages": 2,
+      "qr": [
+        {
+          "page": 1,
+          "url": "https://kitaalef.com/worksheets/sand-salt-mass-check-nb"
+        },
+        {
+          "page": 2,
+          "url": "https://kitaalef.com/worksheets/sand-salt-mass-check-nb"
+        }
+      ],
+      "signedContentHash": "0a7c0323c839eb78b45edccc31da9cffa27d3cac99cdb2853bd964c2883351b9",
+      "previewHash": "33e2547b1cba349a373ba6e6cffbdf00ce3c57084032464509ee5ee07c2c3336",
+      "bodyPixelDifference": 0.88,
+      "watermarks": 2,
+      "logos": 2,
+      "curriculumLinks": 2,
+      "unclipped": true,
+      "previewQR": "https://kitaalef.com/worksheets/sand-salt-mass-check-nb"
+    },
+    {
+      "slug": "sand-salt-method-order-nb",
+      "tasks": 4,
+      "pages": 2,
+      "qr": [
+        {
+          "page": 1,
+          "url": "https://kitaalef.com/worksheets/sand-salt-method-order-nb"
+        },
+        {
+          "page": 2,
+          "url": "https://kitaalef.com/worksheets/sand-salt-method-order-nb"
+        }
+      ],
+      "signedContentHash": "fc4bdfcb3c2a6656fdbbef1ec99e1157f01810ccc8cfd3ad915eab2b017a4f6a",
+      "previewHash": "fc12d04148bd609c237a76102e93549f29430065975710ab1ee3c4c98ba9623a",
+      "bodyPixelDifference": 0.576,
+      "watermarks": 2,
+      "logos": 2,
+      "curriculumLinks": 2,
+      "unclipped": true,
+      "previewQR": "https://kitaalef.com/worksheets/sand-salt-method-order-nb"
+    },
+    {
+      "slug": "separation-choose-method-ra",
+      "tasks": 4,
+      "pages": 2,
+      "qr": [
+        {
+          "page": 1,
+          "url": "https://kitaalef.com/worksheets/separation-choose-method-ra"
+        },
+        {
+          "page": 2,
+          "url": "https://kitaalef.com/worksheets/separation-choose-method-ra"
+        }
+      ],
+      "signedContentHash": "535ac96f14684ac815e7d29f560f2211423de5208deadad6fb00d7322cff0a2a",
+      "previewHash": "54a03e68f505c91b2bc32f7ef58aa88bd70c37952fc84a1e01c85a88897c6761",
+      "bodyPixelDifference": 0.554,
+      "watermarks": 2,
+      "logos": 2,
+      "curriculumLinks": 2,
+      "unclipped": true,
+      "previewQR": "https://kitaalef.com/worksheets/separation-choose-method-ra"
+    },
+    {
+      "slug": "separation-grams-account-ra",
+      "tasks": 4,
+      "pages": 2,
+      "qr": [
+        {
+          "page": 1,
+          "url": "https://kitaalef.com/worksheets/separation-grams-account-ra"
+        },
+        {
+          "page": 2,
+          "url": "https://kitaalef.com/worksheets/separation-grams-account-ra"
+        }
+      ],
+      "signedContentHash": "c65f801d8cd239b99dd655b606b8312bb6e2255d74d8cc204a4af3ca421b3e61",
+      "previewHash": "c534f7f416208e861cd81d8fdf89719054d36ea89efa381acf78124ac8962111",
+      "bodyPixelDifference": 0.747,
+      "watermarks": 2,
+      "logos": 2,
+      "curriculumLinks": 2,
+      "unclipped": true,
+      "previewQR": "https://kitaalef.com/worksheets/separation-grams-account-ra"
+    }
+  ],
+  "previewChecks": [
+    {
+      "slug": "chem3-locker",
+      "watermarkPixels": 16558,
+      "markMatch": 0.892,
+      "backgroundMatch": 0.9113,
+      "frames": 1
+    },
+    {
+      "slug": "chem3-harbour",
+      "watermarkPixels": 16558,
+      "markMatch": 0.9089,
+      "backgroundMatch": 0.9094,
+      "frames": 1
+    },
+    {
+      "slug": "chem3-thermometer",
+      "watermarkPixels": 16558,
+      "markMatch": 0.8782,
+      "backgroundMatch": 0.9105,
+      "frames": 1
+    },
+    {
+      "slug": "chem3-containers",
+      "watermarkPixels": 15671,
+      "markMatch": 0.8857,
+      "backgroundMatch": 0.9241,
+      "frames": 1
+    },
+    {
+      "slug": "chem3-rice",
+      "watermarkPixels": 16558,
+      "markMatch": 0.8964,
+      "backgroundMatch": 0.9079,
+      "frames": 1
+    },
+    {
+      "slug": "chem3-tilt",
+      "watermarkPixels": 16558,
+      "markMatch": 0.8738,
+      "backgroundMatch": 0.9028,
+      "frames": 1
+    }
+  ],
+  "contrast": [
+    {
+      "slug": "chem3-locker",
+      "checked": 31,
+      "minimumContrast": 5.463,
+      "labels": [
+        {
+          "name": "תפריט נגישות",
+          "glyph": "accessibility"
+        },
+        {
+          "name": "חיפוש בספרייה",
+          "glyph": "search"
+        },
+        {
+          "name": "פתיחת תפריט",
+          "glyph": "menu"
+        }
+      ],
+      "issues": 0
+    },
+    {
+      "slug": "chem3-harbour",
+      "checked": 31,
+      "minimumContrast": 5.463,
+      "labels": [
+        {
+          "name": "תפריט נגישות",
+          "glyph": "accessibility"
+        },
+        {
+          "name": "חיפוש בספרייה",
+          "glyph": "search"
+        },
+        {
+          "name": "פתיחת תפריט",
+          "glyph": "menu"
+        }
+      ],
+      "issues": 0
+    },
+    {
+      "slug": "chem3-thermometer",
+      "checked": 31,
+      "minimumContrast": 5.463,
+      "labels": [
+        {
+          "name": "תפריט נגישות",
+          "glyph": "accessibility"
+        },
+        {
+          "name": "חיפוש בספרייה",
+          "glyph": "search"
+        },
+        {
+          "name": "פתיחת תפריט",
+          "glyph": "menu"
+        }
+      ],
+      "issues": 0
+    },
+    {
+      "slug": "chem3-containers",
+      "checked": 31,
+      "minimumContrast": 5.463,
+      "labels": [
+        {
+          "name": "תפריט נגישות",
+          "glyph": "accessibility"
+        },
+        {
+          "name": "חיפוש בספרייה",
+          "glyph": "search"
+        },
+        {
+          "name": "פתיחת תפריט",
+          "glyph": "menu"
+        }
+      ],
+      "issues": 0
+    },
+    {
+      "slug": "chem3-rice",
+      "checked": 31,
+      "minimumContrast": 5.463,
+      "labels": [
+        {
+          "name": "תפריט נגישות",
+          "glyph": "accessibility"
+        },
+        {
+          "name": "חיפוש בספרייה",
+          "glyph": "search"
+        },
+        {
+          "name": "פתיחת תפריט",
+          "glyph": "menu"
+        }
+      ],
+      "issues": 0
+    },
+    {
+      "slug": "chem3-tilt",
+      "checked": 31,
+      "minimumContrast": 5.463,
+      "labels": [
+        {
+          "name": "תפריט נגישות",
+          "glyph": "accessibility"
+        },
+        {
+          "name": "חיפוש בספרייה",
+          "glyph": "search"
+        },
+        {
+          "name": "פתיחת תפריט",
+          "glyph": "menu"
+        }
+      ],
+      "issues": 0
+    }
+  ],
+  "canonicalChecks": [
+    {
+      "path": "/learn/material-property-clues",
+      "canonical": "https://kitaalef.com/learn/material-property-clues",
+      "robots": "index, follow, max-image-preview:large index, follow, max-image-preview:large",
+      "title": "איך מזהים חפץ לפי תכונות החומר שלו? · כימיה | KitaAlef",
+      "description": "שתי קופסאות זהות מבחוץ מכילות כל אחת דוגמה של חומר אחר. האם אפשר לזהות את הדוגמה אם יודעים רק כמה גרמים היא שוקלת? עם דוגמה ברורה.",
+      "heading": "איך מזהים חפץ לפי תכונות החומר שלו?",
+      "sitemap": "learning",
+      "lastmod": "2026-12-19",
+      "http": 200
+    },
+    {
+      "path": "/learn/shapes-of-matter",
+      "canonical": "https://kitaalef.com/learn/shapes-of-matter",
+      "robots": "index, follow, max-image-preview:large index, follow, max-image-preview:large",
+      "title": "מוצק, נוזל או גז? מה קורה לצורה כשמחליפים כלי · כימיה | KitaAlef",
+      "description": "קובייה, מעט מים ואוויר נמצאים בכלים נפרדים. אם נעביר כל אחד מהם לכלי רחב יותר, מה נשאר באותה צורה ומה מתפשט במרחב הפנוי? עם דוגמה ברורה.",
+      "heading": "מוצק, נוזל או גז? מה קורה לצורה כשמחליפים כלי",
+      "sitemap": "learning",
+      "lastmod": "2026-12-19",
+      "http": 200
+    },
+    {
+      "path": "/worksheets/chem3-containers",
+      "canonical": "https://kitaalef.com/worksheets/chem3-containers",
+      "robots": "index, follow, max-image-preview:large index, follow, max-image-preview:large",
+      "title": "שלוש דוגמאות בלי שם · דף עבודה | KitaAlef",
+      "description": "מזהים קובייה, מים ואוויר בעזרת תיאורי הצורה והמקום שכל דוגמה תופסת. דף עבודה להדפסה לכיתה ג, עם תשובות.",
+      "heading": "שלוש דוגמאות בלי שם",
+      "sitemap": "worksheets",
+      "lastmod": "2026-12-19",
+      "http": 200
+    },
+    {
+      "path": "/worksheets/chem3-harbour",
+      "canonical": "https://kitaalef.com/worksheets/chem3-harbour",
+      "robots": "index, follow, max-image-preview:large index, follow, max-image-preview:large",
+      "title": "מה יצוף בנמל הצעצועים? · דף עבודה | KitaAlef",
+      "description": "בודקים השערה על ציפה לפי שלושה דגמים שנבדקו באותו מכל מים. דף עבודה להדפסה לכיתה ג, עם תשובות.",
+      "heading": "מה יצוף בנמל הצעצועים?",
+      "sitemap": "worksheets",
+      "lastmod": "2026-12-19",
+      "http": 200
+    },
+    {
+      "path": "/worksheets/chem3-locker",
+      "canonical": "https://kitaalef.com/worksheets/chem3-locker",
+      "robots": "index, follow, max-image-preview:large index, follow, max-image-preview:large",
+      "title": "למי שייכת התווית שנפלה? · דף עבודה | KitaAlef",
+      "description": "מצליבים מסה ומשיכה למגנט כדי להחזיר תווית לדוגמה הנכונה. דף עבודה להדפסה לכיתה ג, עם תשובות.",
+      "heading": "למי שייכת התווית שנפלה?",
+      "sitemap": "worksheets",
+      "lastmod": "2026-12-19",
+      "http": 200
+    },
+    {
+      "path": "/worksheets/chem3-rice",
+      "canonical": "https://kitaalef.com/worksheets/chem3-rice",
+      "robots": "index, follow, max-image-preview:large index, follow, max-image-preview:large",
+      "title": "האם כל מה שנשפך הוא נוזל? · דף עבודה | KitaAlef",
+      "description": "מבדילים בין צורה של גרגר יחיד לצורה של ערמה ובוחנים כלל על חומרים. דף עבודה להדפסה לכיתה ג, עם תשובות.",
+      "heading": "האם כל מה שנשפך הוא נוזל?",
+      "sitemap": "worksheets",
+      "lastmod": "2026-12-19",
+      "http": 200
+    },
+    {
+      "path": "/worksheets/chem3-thermometer",
+      "canonical": "https://kitaalef.com/worksheets/chem3-thermometer",
+      "robots": "index, follow, max-image-preview:large index, follow, max-image-preview:large",
+      "title": "איזה בקבוק התחמם יותר? · דף עבודה | KitaAlef",
+      "description": "משווים שתי קריאות של מדחום ומפרידים בין טמפרטורה סופית לשינוי בטמפרטורה. דף עבודה להדפסה לכיתה ג, עם תשובות.",
+      "heading": "איזה בקבוק התחמם יותר?",
+      "sitemap": "worksheets",
+      "lastmod": "2026-12-19",
+      "http": 200
+    },
+    {
+      "path": "/worksheets/chem3-tilt",
+      "canonical": "https://kitaalef.com/worksheets/chem3-tilt",
+      "robots": "index, follow, max-image-preview:large index, follow, max-image-preview:large",
+      "title": "איפה האוויר כשהבקבוק שוכב? · דף עבודה | KitaAlef",
+      "description": "משלימים ציור של מים ואוויר בבקבוק סגור בשלושה מצבים. דף עבודה להדפסה לכיתה ג, עם תשובות.",
+      "heading": "איפה האוויר כשהבקבוק שוכב?",
+      "sitemap": "worksheets",
+      "lastmod": "2026-12-19",
+      "http": 200
+    },
+    {
+      "path": "/worksheets/grades/10/chemistry",
+      "canonical": "https://kitaalef.com/worksheets/grades/10/chemistry",
+      "robots": "index, follow, max-image-preview:large index, follow, max-image-preview:large",
+      "title": "דפי עבודה בכימיה לכיתה י׳ להדפסה – חינם, עם פתרונות | KitaAlef",
+      "description": "121 דפי עבודה בכימיה לכיתה י׳ להדפסה. כל דף בארבע רמות קושי, מבסיסי ועד העמקה, עם פתרונות מלאים להורה ולמורה. חינם, מוכן ל-PDF.",
+      "heading": "דפי עבודה בכימיה לכיתה י׳ להדפסה",
+      "sitemap": "worksheets",
+      "lastmod": "2026-12-19",
+      "http": 200
+    },
+    {
+      "path": "/worksheets/grades/11/chemistry",
+      "canonical": "https://kitaalef.com/worksheets/grades/11/chemistry",
+      "robots": "index, follow, max-image-preview:large index, follow, max-image-preview:large",
+      "title": "דפי עבודה בכימיה לכיתה י״א להדפסה – חינם, עם פתרונות | KitaAlef",
+      "description": "84 דפי עבודה בכימיה לכיתה י״א להדפסה. כל דף בארבע רמות קושי, מבסיסי ועד העמקה, עם פתרונות מלאים להורה ולמורה. חינם, מוכן ל-PDF.",
+      "heading": "דפי עבודה בכימיה לכיתה י״א להדפסה",
+      "sitemap": "worksheets",
+      "lastmod": "2026-12-19",
+      "http": 200
+    },
+    {
+      "path": "/worksheets/grades/12/chemistry",
+      "canonical": "https://kitaalef.com/worksheets/grades/12/chemistry",
+      "robots": "index, follow, max-image-preview:large index, follow, max-image-preview:large",
+      "title": "דפי עבודה בכימיה לכיתה י״ב להדפסה – חינם, עם פתרונות | KitaAlef",
+      "description": "84 דפי עבודה בכימיה לכיתה י״ב להדפסה. כל דף בארבע רמות קושי, מבסיסי ועד העמקה, עם פתרונות מלאים להורה ולמורה. חינם, מוכן ל-PDF.",
+      "heading": "דפי עבודה בכימיה לכיתה י״ב להדפסה",
+      "sitemap": "worksheets",
+      "lastmod": "2026-12-19",
+      "http": 200
+    },
+    {
+      "path": "/worksheets/grades/3/chemistry",
+      "canonical": "https://kitaalef.com/worksheets/grades/3/chemistry",
+      "robots": "index, follow, max-image-preview:large index, follow, max-image-preview:large",
+      "title": "דפי עבודה בכימיה לכיתה ג׳ להדפסה – חינם, עם פתרונות | KitaAlef",
+      "description": "10 דפי עבודה בכימיה לכיתה ג׳ להדפסה. כל דף בארבע רמות קושי, מבסיסי ועד העמקה, עם פתרונות מלאים להורה ולמורה. חינם, מוכן ל-PDF.",
+      "heading": "דפי עבודה בכימיה לכיתה ג׳ להדפסה",
+      "sitemap": "worksheets",
+      "lastmod": "2026-12-19",
+      "http": 200
+    },
+    {
+      "path": "/worksheets/grades/3/science",
+      "canonical": "https://kitaalef.com/worksheets/grades/3/science",
+      "robots": "index, follow, max-image-preview:large index, follow, max-image-preview:large",
+      "title": "דפי עבודה במדעים לכיתה ג׳ להדפסה – חינם, עם פתרונות | KitaAlef",
+      "description": "88 דפי עבודה במדעים לכיתה ג׳ להדפסה. כל דף בארבע רמות קושי, מבסיסי ועד העמקה, עם פתרונות מלאים להורה ולמורה. חינם, מוכן ל-PDF.",
+      "heading": "דפי עבודה במדעים לכיתה ג׳ להדפסה",
+      "sitemap": "worksheets",
+      "lastmod": "2026-12-19",
+      "http": 200
+    },
+    {
+      "path": "/worksheets/grades/7/chemistry",
+      "canonical": "https://kitaalef.com/worksheets/grades/7/chemistry",
+      "robots": "index, follow, max-image-preview:large index, follow, max-image-preview:large",
+      "title": "דפי עבודה בכימיה לכיתה ז׳ להדפסה – חינם, עם פתרונות | KitaAlef",
+      "description": "19 דפי עבודה בכימיה לכיתה ז׳ להדפסה. כל דף בארבע רמות קושי, מבסיסי ועד העמקה, עם פתרונות מלאים להורה ולמורה. חינם, מוכן ל-PDF.",
+      "heading": "דפי עבודה בכימיה לכיתה ז׳ להדפסה",
+      "sitemap": "worksheets",
+      "lastmod": "2026-12-19",
+      "http": 200
+    },
+    {
+      "path": "/worksheets/grades/8/chemistry",
+      "canonical": "https://kitaalef.com/worksheets/grades/8/chemistry",
+      "robots": "index, follow, max-image-preview:large index, follow, max-image-preview:large",
+      "title": "דפי עבודה בכימיה לכיתה ח׳ להדפסה – חינם, עם פתרונות | KitaAlef",
+      "description": "23 דפי עבודה בכימיה לכיתה ח׳ להדפסה. כל דף בארבע רמות קושי, מבסיסי ועד העמקה, עם פתרונות מלאים להורה ולמורה. חינם, מוכן ל-PDF.",
+      "heading": "דפי עבודה בכימיה לכיתה ח׳ להדפסה",
+      "sitemap": "worksheets",
+      "lastmod": "2026-12-19",
+      "http": 200
+    },
+    {
+      "path": "/worksheets/grades/9/chemistry",
+      "canonical": "https://kitaalef.com/worksheets/grades/9/chemistry",
+      "robots": "index, follow, max-image-preview:large index, follow, max-image-preview:large",
+      "title": "דפי עבודה בכימיה לכיתה ט׳ להדפסה – חינם, עם פתרונות | KitaAlef",
+      "description": "74 דפי עבודה בכימיה לכיתה ט׳ להדפסה. כל דף בארבע רמות קושי, מבסיסי ועד העמקה, עם פתרונות מלאים להורה ולמורה. חינם, מוכן ל-PDF.",
+      "heading": "דפי עבודה בכימיה לכיתה ט׳ להדפסה",
+      "sitemap": "worksheets",
+      "lastmod": "2026-12-19",
+      "http": 200
+    },
+    {
+      "path": "/",
+      "canonical": "https://kitaalef.com",
+      "robots": "index, follow, max-image-preview:large index, follow, max-image-preview:large",
+      "title": "KitaAlef (Kita Alef) – כל ישראל לומדת | ספריית למידה בעברית",
+      "description": "KitaAlef (Kita Alef, כיתה אלף): פעילויות, דפי עבודה, מדריכים, משחקים וכלי למידה בעברית מהגן ועד האקדמיה.",
+      "heading": "כל ישראל לומדת.",
+      "sitemap": "site",
+      "lastmod": null,
+      "http": 200
+    }
+  ],
+  "counts": {
+    "guides": 2246,
+    "lessons": 2064,
+    "worksheets": 5929,
+    "workedExercises": 53490,
+    "detailedExplanations": 1025,
+    "calendarAndInstitutionPages": 300,
+    "games": 60,
+    "toolsAndGames": 330,
+    "calendarPages": 300,
+    "institutions": 56,
+    "healthyNewsSources": 104,
+    "publicPagesExcludingNews": 10888,
+    "reviewedIntents": 824,
+    "reviewedPhrases": 4739
+  },
+  "providerChecks": {
+    "checked": "2026-12-19 22:51:44 UTC",
+    "google": [
+      [
+        "2026-12-19T08:10:04Z",
+        "submitted",
+        "9 sitemap"
+      ]
+    ],
+    "inspections": [
+      [
+        "2026-12-19T00:50:51Z",
+        "150",
+        "352",
+        "5227/11630"
+      ],
+      [
+        "2026-12-19T01:29:45Z",
+        "150",
+        "416",
+        "5233/11630"
+      ],
+      [
+        "2026-12-19T01:44:04Z",
+        "150",
+        "0",
+        "5271/11630"
+      ],
+      [
+        "2026-12-19T01:58:59Z",
+        "150",
+        "0",
+        "5307/11630"
+      ],
+      [
+        "2026-12-19T02:13:45Z",
+        "150",
+        "203",
+        "5328/11630"
+      ],
+      [
+        "2026-12-19T02:28:45Z",
+        "150",
+        "0",
+        "5365/11630"
+      ],
+      [
+        "2026-12-19T02:38:51Z",
+        "150",
+        "0",
+        "5387/11630"
+      ],
+      [
+        "2026-12-19T02:53:43Z",
+        "150",
+        "0",
+        "5415/11630"
+      ]
+    ],
+    "indexNow": [
+      [
+        "2026-12-19T00:42:08Z",
+        "8",
+        "11638"
+      ]
+    ],
+    "scans": [
+      [
+        "2026-12-19T01:21:02Z",
+        "65fe62d75f160b971315c268728f5660608c214f",
+        "11630"
+      ]
+    ],
+    "GA4": [
+      [
+        "2026-12-19T00:09:55Z",
+        "api-disabled"
+      ],
+      [
+        "2026-12-19T00:41:53Z",
+        "api-disabled"
+      ],
+      [
+        "2026-12-19T22:47:52Z",
+        "api-disabled"
+      ]
+    ],
+    "release": "1a2851e45b6c47159f3229e6ace7ba8ff9f29744",
+    "render": "dep-dcjgalc9v7es73aiacp0",
+    "finished": "2026-12-19T22:47:57.510405Z",
+    "state": "live"
+  },
+  "providerSummary": "Search Console logged 9 sitemap submissions at 2026-12-19T08:10:04Z. The December 19 UTC inspection batches used 1,200 checks before this merge. The latest site-wide result was 5415/11630 indexed at 2026-12-19T02:53:43Z. The production crawler had yet to report this commit at the time of checking. No IndexNow submission was visible for this release at the time of checking. The eight URLs sent at 00:42 UTC were from an earlier release. Keep 781 paths open for inspection, including the two pages previously reported unknown to Google and the language-frame changes awaiting recrawl. GA4 returned api-disabled at 2026-12-19T22:47:52Z. Per-URL indexing and search traffic for these changes remain unverified.",
+  "activeInspectionPaths": [
+    "/",
+    "/ar/news",
+    "/ar/news/bampfa-film-archive-class",
+    "/ar/news/berkeley-alegria-bilingual-books",
+    "/ar/news/berkeley-clocks-in-orbit",
+    "/ar/news/berkeley-negative-emotions-research",
+    "/ar/news/berkeley-ukraine-library-search",
+    "/ar/news/boise-ai-ethics-artificial-meaning",
+    "/ar/news/boise-baja-team-clock",
+    "/ar/news/boise-bergen-storytelling-class",
+    "/ar/news/boise-flora-photo-gaps",
+    "/ar/news/boise-microelectronics-center-chips",
+    "/ar/news/boise-peer-review-teaching",
+    "/ar/news/boise-space-engineering-curriculum",
+    "/ar/news/boise-treasure-valley-water-models",
+    "/ar/news/braude-ai-exponential-growth-class",
+    "/ar/news/braude-patent-application-headline",
+    "/ar/news/clemson-forest-pilot-feasibility",
+    "/ar/news/clemson-mural-public-art",
+    "/ar/news/clemson-shark-field-samples",
+    "/ar/news/ecu-score-scholarships",
+    "/ar/news/ecu-three-libraries-student-needs",
+    "/ar/news/georgia-rural-medical-training",
+    "/ar/news/idaho-cyber-mentors-career",
+    "/ar/news/idaho-rural-clinical-placements",
+    "/ar/news/leeds-library-data-tools",
+    "/ar/news/libera-comedy-logic-classroom",
+    "/ar/news/library-congress-currency-trust",
+    "/ar/news/library-congress-sledding-primary-sources",
+    "/ar/news/milwaukee-student-housing-studios",
+    "/ar/news/missouri-classroom-evening-study",
+    "/ar/news/missouri-farm-drone-degree",
+    "/ar/news/mizzou-fashion-student-editor",
+    "/ar/news/mizzou-journalism-law-newsroom",
+    "/ar/news/rise-research-school-day",
+    "/ar/news/uga-alumni-growth-ranking",
+    "/ar/news/uga-simulation-classroom-capacity",
+    "/ar/news/usc-los-angeles-map-essays",
+    "/ar/news/usc-lucas-visual-storytelling",
+    "/ar/news/uwf-fisheries-robot-hand",
+    "/ar/news/uwf-honors-credit-thresholds",
+    "/ar/news/york-winter-canadian-readings",
+    "/ar/stock-market-for-kids",
+    "/ar/stock-market-for-kids/charts",
+    "/coloring/accordion",
+    "/en/news",
+    "/en/news/bampfa-film-archive-class",
+    "/en/news/berkeley-alegria-bilingual-books",
+    "/en/news/berkeley-clocks-in-orbit",
+    "/en/news/berkeley-negative-emotions-research",
+    "/en/news/berkeley-ukraine-library-search",
+    "/en/news/boise-ai-ethics-artificial-meaning",
+    "/en/news/boise-baja-team-clock",
+    "/en/news/boise-bergen-storytelling-class",
+    "/en/news/boise-flora-photo-gaps",
+    "/en/news/boise-microelectronics-center-chips",
+    "/en/news/boise-peer-review-teaching",
+    "/en/news/boise-space-engineering-curriculum",
+    "/en/news/boise-treasure-valley-water-models",
+    "/en/news/braude-ai-exponential-growth-class",
+    "/en/news/braude-patent-application-headline",
+    "/en/news/clemson-forest-pilot-feasibility",
+    "/en/news/clemson-mural-public-art",
+    "/en/news/clemson-shark-field-samples",
+    "/en/news/ecu-score-scholarships",
+    "/en/news/ecu-three-libraries-student-needs",
+    "/en/news/georgia-rural-medical-training",
+    "/en/news/idaho-cyber-mentors-career",
+    "/en/news/idaho-rural-clinical-placements",
+    "/en/news/leeds-library-data-tools",
+    "/en/news/libera-comedy-logic-classroom",
+    "/en/news/library-congress-currency-trust",
+    "/en/news/library-congress-sledding-primary-sources",
+    "/en/news/milwaukee-student-housing-studios",
+    "/en/news/missouri-classroom-evening-study",
+    "/en/news/missouri-farm-drone-degree",
+    "/en/news/mizzou-fashion-student-editor",
+    "/en/news/mizzou-journalism-law-newsroom",
+    "/en/news/rise-research-school-day",
+    "/en/news/uga-alumni-growth-ranking",
+    "/en/news/uga-simulation-classroom-capacity",
+    "/en/news/usc-los-angeles-map-essays",
+    "/en/news/usc-lucas-visual-storytelling",
+    "/en/news/uwf-fisheries-robot-hand",
+    "/en/news/uwf-honors-credit-thresholds",
+    "/en/news/york-winter-canadian-readings",
+    "/en/stock-market-for-kids",
+    "/en/stock-market-for-kids/charts",
+    "/games",
+    "/games/addition-race",
+    "/games/angle-arm",
+    "/games/balance-scale",
+    "/games/balloon-count-pop",
+    "/games/binary-lock",
+    "/games/bridge",
+    "/games/change-maker",
+    "/games/clock-time-rush",
+    "/games/color-map",
+    "/games/color-size-sort",
+    "/games/coordinate-hunt",
+    "/games/decimal-rocket-landing",
+    "/games/elevator-negatives",
+    "/games/english-picture-words",
+    "/games/equation-balance",
+    "/games/euclid",
+    "/games/food-chain-builder",
+    "/games/fraction-fill",
+    "/games/fraction-pizza-shop",
+    "/games/garden-memory-pairs",
+    "/games/hanoi",
+    "/games/hebrew-letter-rain",
+    "/games/hebrew-plural-sort",
+    "/games/hebrew-word-builder",
+    "/games/interval-cover",
+    "/games/israel-map-quest",
+    "/games/knight-path",
+    "/games/lights-out",
+    "/games/line-laser",
+    "/games/logic-code",
+    "/games/maze",
+    "/games/measure-estimate",
+    "/games/number-bisection",
+    "/games/number-bond-catch",
+    "/games/parity-nim",
+    "/games/path-sum",
+    "/games/pattern-train",
+    "/games/peg-jump",
+    "/games/percent-sale-dash",
+    "/games/place-value-factory",
+    "/games/queens",
+    "/games/remainder-share",
+    "/games/river-crossing",
+    "/games/robot-program",
+    "/games/science-sorting-belt",
+    "/games/shape-catch",
+    "/games/shekel-shop",
+    "/games/sliding-tiles",
+    "/games/sort-network",
+    "/games/target-machine",
+    "/games/ten-bus",
+    "/games/times-table-meteors",
+    "/games/topological-order",
+    "/games/turtle-polygon",
+    "/games/water-jugs",
+    "/games/what-comes-next",
+    "/games/word-chain",
+    "/games/world-continents-quest",
+    "/learn/absolute-relative-change",
+    "/learn/add-fractions-unlike-denominators",
+    "/learn/animal-group-survival",
+    "/learn/ar-kg-tally-marks-five",
+    "/learn/argument-writing-grade-six",
+    "/learn/arithmetic-sequence-nth-term",
+    "/learn/arithmetic-series-sum",
+    "/learn/aspect-fit",
+    "/learn/binary-add-carry",
+    "/learn/binary-search-interval",
+    "/learn/binomial-probability-exactly-k",
+    "/learn/box-surface-area-wrap",
+    "/learn/bubble-sort-comparisons-count",
+    "/learn/calendar-month-lengths",
+    "/learn/change-from-fifty-count-up",
+    "/learn/change-from-twenty-shekels",
+    "/learn/circle-area-radius",
+    "/learn/clock-hands-angle-types",
+    "/learn/column-addition-carry-ten",
+    "/learn/compare-three-digit-hundreds-first",
+    "/learn/competitive-market-welfare",
+    "/learn/complementary-angles-right-corner",
+    "/learn/cooling-intervals",
+    "/learn/coordinate-reflection",
+    "/learn/count-on-from-bigger-addend",
+    "/learn/critical-headlines-grade-nine",
+    "/learn/cube-edge-doubling",
+    "/learn/cuboid-net-matching-pairs",
+    "/learn/cut-with-greatest-common-divisor",
+    "/learn/cylinder-label-lateral-area",
+    "/learn/data-groups-grade-one",
+    "/learn/days-between-dates",
+    "/learn/decimal-comparison",
+    "/learn/decimal-place-workshop",
+    "/learn/decimal-times-ten-hundred-thousand",
+    "/learn/decimal-to-binary",
+    "/learn/degrees-minutes-seconds-map",
+    "/learn/diameter-longest-chord",
+    "/learn/distance-two-points-pythagoras",
+    "/learn/divisibility-sum-of-digits",
+    "/learn/division-question-units",
+    "/learn/double-one-halve-other",
+    "/learn/ean-thirteen-check-digit",
+    "/learn/editing-for-readers-grade-four",
+    "/learn/elapsed-minutes-within-hour",
+    "/learn/equal-groups-times-story",
+    "/learn/equals-sign-both-sides",
+    "/learn/equivalent-fractions-number-line",
+    "/learn/estimate-product-by-rounding",
+    "/learn/even-odd-pairs",
+    "/learn/fact-or-opinion-grade-five",
+    "/learn/fair-division-remainders",
+    "/learn/fair-share",
+    "/learn/first-number-notebook",
+    "/learn/fraction-benchmark",
+    "/learn/fraction-of-a-set-counters",
+    "/learn/fraction-units-and-wholes",
+    "/learn/gamblers-fallacy-coin-streak",
+    "/learn/grade-one-shapes-on-the-paper-table",
+    "/learn/grade-three-balance-a-parcel",
+    "/learn/grade-three-missing-side",
+    "/learn/grade-three-mosaic-area",
+    "/learn/grade-three-picture-graph-key",
+    "/learn/grade-three-ribbon-perimeter",
+    "/learn/grade-three-scaled-bar-comparison",
+    "/learn/grade-two-rectangle-rows-and-shares",
+    "/learn/graphs-grade-two",
+    "/learn/greater-less-signs-crocodile",
+    "/learn/grid-distance-grade-six",
+    "/learn/grid-references-grade-five",
+    "/learn/grid-triangle-enclosing-rectangle",
+    "/learn/groups-and-products",
+    "/learn/habitat-change-solutions",
+    "/learn/habitat-needs-evidence",
+    "/learn/half-quarter-equal-pieces",
+    "/learn/halve-tens-and-ones-separately",
+    "/learn/hourglass-events",
+    "/learn/hundreds-regroup-as-tens",
+    "/learn/independent-events-at-least-one",
+    "/learn/inverse-proportion-pumps-hours",
+    "/learn/isosceles-base",
+    "/learn/israeli-coins-make-amount",
+    "/learn/kg-half-of-a-set",
+    "/learn/kilo-and-grams-add",
+    "/learn/l-shape-area-split",
+    "/learn/line-angles-180",
+    "/learn/linear-equation-with-brackets",
+    "/learn/linear-search-worst-case",
+    "/learn/linear-vs-exponential-growth",
+    "/learn/long-division-with-remainder",
+    "/learn/make-ten-bridge-addition",
+    "/learn/map-compass-neighbours",
+    "/learn/map-routes-grade-four",
+    "/learn/map-symbols-and-keys",
+    "/learn/material-property-clues",
+    "/learn/mean-from-data-tables",
+    "/learn/mean-vs-median-skew",
+    "/learn/median-even-count",
+    "/learn/median-from-frequency-table",
+    "/learn/mental-add-tens-then-ones",
+    "/learn/merging-sources-grade-eight",
+    "/learn/midpoint-formula-missing-endpoint",
+    "/learn/minutes-to-next-hour",
+    "/learn/mixed-number-improper-fraction",
+    "/learn/moon-earth-orbit-model",
+    "/learn/motion-repeat-pattern",
+    "/learn/near-doubles-add-one",
+    "/learn/negative-base-square-order",
+    "/learn/number-line-hops-to-twenty",
+    "/learn/odd-plus-odd-makes-even",
+    "/learn/operation-grouping",
+    "/learn/order-of-discounts",
+    "/learn/ordered-pair-coordinate-order",
+    "/learn/pair-up-how-many-more",
+    "/learn/parallel-line-similar-triangles",
+    "/learn/percent-error-reference",
+    "/learn/percent-up-then-down",
+    "/learn/perpendicular-slopes-negative-reciprocal",
+    "/learn/picture-frame-area-subtract",
+    "/learn/planet-order-map",
+    "/learn/plant-growth-evidence",
+    "/learn/point-angles-360",
+    "/learn/polygon-interior-angle-sum",
+    "/learn/prime-factor-tree",
+    "/learn/prism-net-area",
+    "/learn/proportional-table-straight-line",
+    "/learn/pushes-in-balance",
+    "/learn/pythagoras-diagonal-shortcut",
+    "/learn/pythagoras-ladder-wall",
+    "/learn/pythagorean-converse-right-angle",
+    "/learn/radius-diameter-compass",
+    "/learn/ratio-and-reference-whole",
+    "/learn/reading-claims-evidence",
+    "/learn/reading-clues-grade-one",
+    "/learn/reading-evidence-grade-three",
+    "/learn/reading-school-timetables",
+    "/learn/reading-sequence-grade-two",
+    "/learn/rectangle-fixed-perimeter",
+    "/learn/rectangle-missing-side-perimeter",
+    "/learn/rectangle-perimeter-walk",
+    "/learn/rectangle-pushed-parallelogram-area",
+    "/learn/reduced-ratio",
+    "/learn/regular-polygon-exterior-angle-sides",
+    "/learn/regular-polygons-tile-360",
+    "/learn/rel-freq-estimate",
+    "/learn/remainder-less-than-divisor",
+    "/learn/reverse-percentage-original-price",
+    "/learn/rhythm-phase",
+    "/learn/right-triangle-acute-angles-sum",
+    "/learn/ring-area-annulus",
+    "/learn/round-up-enough-money",
+    "/learn/rounding-estimate-sum",
+    "/learn/ru-hundreds-tens-ones-place",
+    "/learn/same-numerator-compare",
+    "/learn/same-volume-cube-boxes",
+    "/learn/scientific-notation-multiply",
+    "/learn/scientific-notation-powers-ten",
+    "/learn/sector-area-arc-length",
+    "/learn/selection-sort-swaps",
+    "/learn/shapes-of-matter",
+    "/learn/shekels-agorot-change",
+    "/learn/sieve-primes-to-fifty",
+    "/learn/similar-triangles-shadow-height",
+    "/learn/simple-vs-compound-interest",
+    "/learn/six-times-even-pattern",
+    "/learn/skip-count-by-fives-ones-digit",
+    "/learn/slope-rate-of-change",
+    "/learn/subtract-down-through-ten",
+    "/learn/subtract-nine-take-ten-add-one",
+    "/learn/subtraction-borrow-across-zero",
+    "/learn/take-away-subtraction-story",
+    "/learn/target-mean-next-score",
+    "/learn/three-digit-place-value-zero",
+    "/learn/times-four-double-double",
+    "/learn/times-table-break-apart-five",
+    "/learn/times-tens-and-hundreds",
+    "/learn/trapezoid-area-two-triangles",
+    "/learn/triangle-angle-sum-tear",
+    "/learn/triangle-area-half-rectangle",
+    "/learn/two-coins-sample-space",
+    "/learn/two-dice-difference-table",
+    "/learn/two-dice-sum-table",
+    "/learn/two-digit-strategies",
+    "/learn/two-equations-elimination",
+    "/learn/two-equations-substitution",
+    "/learn/unit-fractions-bigger-denominator",
+    "/learn/unit-price-best-buy",
+    "/learn/weather-climate-regions",
+    "/learn/weather-season-chart",
+    "/learn/weekday-clues",
+    "/learn/weighted-mean-grades",
+    "/learn/wheel-circumference-distance",
+    "/learn/whole-from-unit-fraction",
+    "/learn/word-problem-unknown-start-bar",
+    "/magazine/eighth-day-label",
+    "/magazine/family-daycare-handover",
+    "/magazine/first-garden-photo-route",
+    "/magazine/first-grade-reading-pause",
+    "/magazine/grade-three-soil-observation",
+    "/magazine/kindergarten-pack-by-clue",
+    "/magazine/preschool-sound-delivery",
+    "/magazine/private-garden-compare-days",
+    "/magazine/second-grade-change-at-kiosk",
+    "/magazine/sukkot-weekday-cycle",
+    "/magazine/tishri-distance",
+    "/news",
+    "/news/bampfa-film-archive-class",
+    "/news/berkeley-alegria-bilingual-books",
+    "/news/berkeley-clocks-in-orbit",
+    "/news/berkeley-negative-emotions-research",
+    "/news/berkeley-ukraine-library-search",
+    "/news/boise-ai-ethics-artificial-meaning",
+    "/news/boise-baja-team-clock",
+    "/news/boise-bergen-storytelling-class",
+    "/news/boise-flora-photo-gaps",
+    "/news/boise-microelectronics-center-chips",
+    "/news/boise-peer-review-teaching",
+    "/news/boise-space-engineering-curriculum",
+    "/news/boise-treasure-valley-water-models",
+    "/news/braude-ai-exponential-growth-class",
+    "/news/braude-patent-application-headline",
+    "/news/clemson-forest-pilot-feasibility",
+    "/news/clemson-mural-public-art",
+    "/news/clemson-shark-field-samples",
+    "/news/ecu-score-scholarships",
+    "/news/ecu-three-libraries-student-needs",
+    "/news/editorial",
+    "/news/georgia-rural-medical-training",
+    "/news/idaho-cyber-mentors-career",
+    "/news/idaho-rural-clinical-placements",
+    "/news/leeds-library-data-tools",
+    "/news/libera-comedy-logic-classroom",
+    "/news/library-congress-currency-trust",
+    "/news/library-congress-sledding-primary-sources",
+    "/news/milwaukee-student-housing-studios",
+    "/news/missouri-classroom-evening-study",
+    "/news/missouri-farm-drone-degree",
+    "/news/mizzou-fashion-student-editor",
+    "/news/mizzou-journalism-law-newsroom",
+    "/news/rise-research-school-day",
+    "/news/uga-alumni-growth-ranking",
+    "/news/uga-simulation-classroom-capacity",
+    "/news/usc-los-angeles-map-essays",
+    "/news/usc-lucas-visual-storytelling",
+    "/news/uwf-fisheries-robot-hand",
+    "/news/uwf-honors-credit-thresholds",
+    "/news/york-winter-canadian-readings",
+    "/parents/gan-hova",
+    "/parents/gan-prati",
+    "/parents/gan-trom-hova",
+    "/parents/gan-trom-trom-hova",
+    "/parents/kita-alef",
+    "/parents/kita-bet",
+    "/parents/kita-gimel",
+    "/parents/mishpahton",
+    "/ru/news",
+    "/ru/news/bampfa-film-archive-class",
+    "/ru/news/berkeley-alegria-bilingual-books",
+    "/ru/news/berkeley-clocks-in-orbit",
+    "/ru/news/berkeley-negative-emotions-research",
+    "/ru/news/berkeley-ukraine-library-search",
+    "/ru/news/boise-ai-ethics-artificial-meaning",
+    "/ru/news/boise-baja-team-clock",
+    "/ru/news/boise-bergen-storytelling-class",
+    "/ru/news/boise-flora-photo-gaps",
+    "/ru/news/boise-microelectronics-center-chips",
+    "/ru/news/boise-peer-review-teaching",
+    "/ru/news/boise-space-engineering-curriculum",
+    "/ru/news/boise-treasure-valley-water-models",
+    "/ru/news/braude-ai-exponential-growth-class",
+    "/ru/news/braude-patent-application-headline",
+    "/ru/news/clemson-forest-pilot-feasibility",
+    "/ru/news/clemson-mural-public-art",
+    "/ru/news/clemson-shark-field-samples",
+    "/ru/news/ecu-score-scholarships",
+    "/ru/news/ecu-three-libraries-student-needs",
+    "/ru/news/georgia-rural-medical-training",
+    "/ru/news/idaho-cyber-mentors-career",
+    "/ru/news/idaho-rural-clinical-placements",
+    "/ru/news/leeds-library-data-tools",
+    "/ru/news/libera-comedy-logic-classroom",
+    "/ru/news/library-congress-currency-trust",
+    "/ru/news/library-congress-sledding-primary-sources",
+    "/ru/news/milwaukee-student-housing-studios",
+    "/ru/news/missouri-classroom-evening-study",
+    "/ru/news/missouri-farm-drone-degree",
+    "/ru/news/mizzou-fashion-student-editor",
+    "/ru/news/mizzou-journalism-law-newsroom",
+    "/ru/news/rise-research-school-day",
+    "/ru/news/uga-alumni-growth-ranking",
+    "/ru/news/uga-simulation-classroom-capacity",
+    "/ru/news/usc-los-angeles-map-essays",
+    "/ru/news/usc-lucas-visual-storytelling",
+    "/ru/news/uwf-fisheries-robot-hand",
+    "/ru/news/uwf-honors-credit-thresholds",
+    "/ru/news/york-winter-canadian-readings",
+    "/ru/stock-market-for-kids",
+    "/ru/stock-market-for-kids/charts",
+    "/stock-market-for-kids",
+    "/stock-market-for-kids/charts",
+    "/worksheets/aquarium-fill-line",
+    "/worksheets/argue-audio-archive",
+    "/worksheets/argue-book-ending",
+    "/worksheets/argue-duet",
+    "/worksheets/argue-library-hours",
+    "/worksheets/argue-market",
+    "/worksheets/argue-notebook",
+    "/worksheets/argue-orchard",
+    "/worksheets/argue-photo-credit",
+    "/worksheets/argue-pond",
+    "/worksheets/argue-quiet-map",
+    "/worksheets/argue-shade",
+    "/worksheets/atlas-archive",
+    "/worksheets/atlas-beacons",
+    "/worksheets/atlas-bus",
+    "/worksheets/atlas-canal",
+    "/worksheets/atlas-parade",
+    "/worksheets/atlas-rain",
+    "/worksheets/atlas-refuge",
+    "/worksheets/atlas-springs",
+    "/worksheets/atlas-station",
+    "/worksheets/atlas-tiles",
+    "/worksheets/bio3-alarm",
+    "/worksheets/bio3-crumb",
+    "/worksheets/bio3-diary",
+    "/worksheets/bio3-labels",
+    "/worksheets/bio3-leaves",
+    "/worksheets/bio3-pond",
+    "/worksheets/bio3-repeat",
+    "/worksheets/bio3-ruler",
+    "/worksheets/bio3-shelter",
+    "/worksheets/bio3-watch",
+    "/worksheets/calendar-art",
+    "/worksheets/calendar-bridges",
+    "/worksheets/calendar-bus",
+    "/worksheets/calendar-camp",
+    "/worksheets/calendar-clubs",
+    "/worksheets/calendar-garden",
+    "/worksheets/calendar-library",
+    "/worksheets/calendar-parcels",
+    "/worksheets/calendar-post",
+    "/worksheets/calendar-theatre",
+    "/worksheets/chart-bakery",
+    "/worksheets/chart-boats",
+    "/worksheets/chart-bookshelf",
+    "/worksheets/chart-kites",
+    "/worksheets/chart-lanterns",
+    "/worksheets/chart-mural",
+    "/worksheets/chart-museum",
+    "/worksheets/chart-rain",
+    "/worksheets/chart-relay",
+    "/worksheets/chart-sprouts",
+    "/worksheets/chem3-containers",
+    "/worksheets/chem3-harbour",
+    "/worksheets/chem3-locker",
+    "/worksheets/chem3-rice",
+    "/worksheets/chem3-thermometer",
+    "/worksheets/chem3-tilt",
+    "/worksheets/compass-courtyard",
+    "/worksheets/compass-gallery",
+    "/worksheets/compass-garden",
+    "/worksheets/compass-harbor",
+    "/worksheets/compass-kite",
+    "/worksheets/compass-mail",
+    "/worksheets/compass-market",
+    "/worksheets/compass-orchard",
+    "/worksheets/compass-pond",
+    "/worksheets/compass-ridge",
+    "/worksheets/edit-book-poll",
+    "/worksheets/edit-demo-order",
+    "/worksheets/edit-lost-scarf",
+    "/worksheets/edit-photo-caption",
+    "/worksheets/edit-quiet-hours",
+    "/worksheets/edit-radio",
+    "/worksheets/edit-seed-library",
+    "/worksheets/edit-tiny-theatre",
+    "/worksheets/edit-two-entrances",
+    "/worksheets/edit-water-station",
+    "/worksheets/evidence-birds",
+    "/worksheets/evidence-bridge",
+    "/worksheets/evidence-door-sign",
+    "/worksheets/evidence-faded-path",
+    "/worksheets/evidence-garden",
+    "/worksheets/evidence-last-bus",
+    "/worksheets/evidence-library",
+    "/worksheets/evidence-lost-label",
+    "/worksheets/evidence-museum",
+    "/worksheets/evidence-podcast",
+    "/worksheets/evidence-quiet-map",
+    "/worksheets/evidence-repair",
+    "/worksheets/evidence-route",
+    "/worksheets/evidence-small-stage",
+    "/worksheets/evidence-sound-jar",
+    "/worksheets/evidence-spare-page",
+    "/worksheets/evidence-stage",
+    "/worksheets/evidence-survey",
+    "/worksheets/evidence-twin-letters",
+    "/worksheets/evidence-two-posters",
+    "/worksheets/evidence-uniform",
+    "/worksheets/fairness-of-two-wheels",
+    "/worksheets/garden-drip-test",
+    "/worksheets/garden-seed-trays",
+    "/worksheets/geo3-detour",
+    "/worksheets/geo3-island",
+    "/worksheets/geo3-keys",
+    "/worksheets/geo3-meeting",
+    "/worksheets/geo3-post",
+    "/worksheets/geo3-water",
+    "/worksheets/grades/10/biology",
+    "/worksheets/grades/10/chemistry",
+    "/worksheets/grades/11/biology",
+    "/worksheets/grades/11/chemistry",
+    "/worksheets/grades/12/biology",
+    "/worksheets/grades/12/chemistry",
+    "/worksheets/grades/3/astronomy",
+    "/worksheets/grades/3/biology",
+    "/worksheets/grades/3/chemistry",
+    "/worksheets/grades/3/geography",
+    "/worksheets/grades/3/physics",
+    "/worksheets/grades/3/science",
+    "/worksheets/grades/4/astronomy",
+    "/worksheets/grades/4/biology",
+    "/worksheets/grades/5/astronomy",
+    "/worksheets/grades/5/biology",
+    "/worksheets/grades/6/astronomy",
+    "/worksheets/grades/6/biology",
+    "/worksheets/grades/7/astronomy",
+    "/worksheets/grades/7/biology",
+    "/worksheets/grades/7/chemistry",
+    "/worksheets/grades/8/astronomy",
+    "/worksheets/grades/8/biology",
+    "/worksheets/grades/8/chemistry",
+    "/worksheets/grades/9/astronomy",
+    "/worksheets/grades/9/biology",
+    "/worksheets/grades/9/chemistry",
+    "/worksheets/grid-bike-meeting",
+    "/worksheets/grid-festival-shift",
+    "/worksheets/grid-harbour-beacons",
+    "/worksheets/grid-lake-fold",
+    "/worksheets/grid-market-detour",
+    "/worksheets/grid-orchard-fence",
+    "/worksheets/grid-park-inset",
+    "/worksheets/grid-picnic-plots",
+    "/worksheets/grid-river-crossing",
+    "/worksheets/grid-trail-scale",
+    "/worksheets/habitat-crossing",
+    "/worksheets/habitat-meadow",
+    "/worksheets/habitat-nectar",
+    "/worksheets/habitat-nest",
+    "/worksheets/habitat-puddle",
+    "/worksheets/habitat-reed",
+    "/worksheets/habitat-seedling",
+    "/worksheets/habitat-shade",
+    "/worksheets/habitat-snail",
+    "/worksheets/habitat-tadpole",
+    "/worksheets/headline-access",
+    "/worksheets/headline-ballot",
+    "/worksheets/headline-library",
+    "/worksheets/headline-pronoun",
+    "/worksheets/headline-quiet",
+    "/worksheets/headline-quote",
+    "/worksheets/headline-repairs",
+    "/worksheets/headline-review",
+    "/worksheets/headline-shade",
+    "/worksheets/headline-storm",
+    "/worksheets/kiln-clay-cutting",
+    "/worksheets/layered-cube-exhibit",
+    "/worksheets/library-display-draw",
+    "/worksheets/market-ceiling",
+    "/worksheets/market-floor",
+    "/worksheets/market-imports",
+    "/worksheets/market-monopoly",
+    "/worksheets/market-noise",
+    "/worksheets/market-printing",
+    "/worksheets/market-studios",
+    "/worksheets/market-subsidy",
+    "/worksheets/market-tax",
+    "/worksheets/market-training",
+    "/worksheets/mean-archive-boxes",
+    "/worksheets/mean-choir-groups",
+    "/worksheets/mean-courtyard",
+    "/worksheets/mean-missing-walk",
+    "/worksheets/mean-parcel-edit",
+    "/worksheets/mean-reading-club",
+    "/worksheets/mean-relay-jumps",
+    "/worksheets/mean-scale-check",
+    "/worksheets/mean-seed-trays",
+    "/worksheets/mean-weather-log",
+    "/worksheets/missing-box-height",
+    "/worksheets/months-bakery",
+    "/worksheets/months-journal",
+    "/worksheets/months-mosaic",
+    "/worksheets/months-observatory",
+    "/worksheets/months-orchard",
+    "/worksheets/months-repairs",
+    "/worksheets/months-shifts",
+    "/worksheets/months-stamps",
+    "/worksheets/months-tickets",
+    "/worksheets/months-trail",
+    "/worksheets/months-weekends",
+    "/worksheets/motion-beacon",
+    "/worksheets/motion-bowl",
+    "/worksheets/motion-cart",
+    "/worksheets/motion-fair",
+    "/worksheets/motion-ribbons",
+    "/worksheets/motion-sail",
+    "/worksheets/motion-swing",
+    "/worksheets/motion-track",
+    "/worksheets/motion-train",
+    "/worksheets/motion-wheel",
+    "/worksheets/museum-audio-choices",
+    "/worksheets/orchard-crate-packing",
+    "/worksheets/packing-same-volume",
+    "/worksheets/paired-spinner-sums",
+    "/worksheets/picnic-drink-station",
+    "/worksheets/plot-bicycles",
+    "/worksheets/plot-cookies",
+    "/worksheets/plot-festival",
+    "/worksheets/plot-notebooks",
+    "/worksheets/plot-orchard",
+    "/worksheets/plot-studio",
+    "/worksheets/plot-tickets",
+    "/worksheets/plot-trail",
+    "/worksheets/plot-warehouse",
+    "/worksheets/plot-watering",
+    "/worksheets/rain-barrel-transfer",
+    "/worksheets/read-bus-route",
+    "/worksheets/read-clock-memory",
+    "/worksheets/read-fair-camera",
+    "/worksheets/read-lunch-review",
+    "/worksheets/read-play-dialogue",
+    "/worksheets/read-poem-voice",
+    "/worksheets/read-repair-count",
+    "/worksheets/read-river-name",
+    "/worksheets/read-seedling-notes",
+    "/worksheets/read-sports-sign",
+    "/worksheets/reading-boat-bridge",
+    "/worksheets/reading-bread-note",
+    "/worksheets/reading-page-leaf",
+    "/worksheets/reading-rain-clock",
+    "/worksheets/reading-red-thread",
+    "/worksheets/reading-sand-trail",
+    "/worksheets/reading-seed-window",
+    "/worksheets/reading-spare-chair",
+    "/worksheets/reading-tap-code",
+    "/worksheets/reading-two-baskets",
+    "/worksheets/relay-order-lottery",
+    "/worksheets/rover-distance-draw",
+    "/worksheets/ru-place-value-wr1",
+    "/worksheets/sequence-blue-window",
+    "/worksheets/sequence-folding-map",
+    "/worksheets/sequence-garden-shifts",
+    "/worksheets/sequence-library-cart",
+    "/worksheets/sequence-lunch-bags",
+    "/worksheets/sequence-name-list",
+    "/worksheets/sequence-puppet-show",
+    "/worksheets/sequence-silent-bell",
+    "/worksheets/sequence-station-meeting",
+    "/worksheets/sequence-torn-comic",
+    "/worksheets/sky3-actors",
+    "/worksheets/sky3-buttons",
+    "/worksheets/sky3-gaps",
+    "/worksheets/sky3-pairs",
+    "/worksheets/sky3-proof",
+    "/worksheets/sky3-repair",
+    "/worksheets/sky3-route",
+    "/worksheets/sky3-signals",
+    "/worksheets/sky3-stations",
+    "/worksheets/sky3-window",
+    "/worksheets/sort-birds",
+    "/worksheets/sort-bus",
+    "/worksheets/sort-buttons",
+    "/worksheets/sort-drum",
+    "/worksheets/sort-library",
+    "/worksheets/sort-picnic",
+    "/worksheets/sort-ribbons",
+    "/worksheets/sort-seeds",
+    "/worksheets/sort-shoes",
+    "/worksheets/sort-vote",
+    "/worksheets/stairs-of-unit-blocks",
+    "/worksheets/studio-light-pairs",
+    "/worksheets/survey-dig",
+    "/worksheets/survey-ferry",
+    "/worksheets/survey-museum",
+    "/worksheets/survey-owls",
+    "/worksheets/survey-plots",
+    "/worksheets/survey-post",
+    "/worksheets/survey-relay",
+    "/worksheets/survey-ridge",
+    "/worksheets/survey-shadow",
+    "/worksheets/survey-water",
+    "/worksheets/synthesis-archive",
+    "/worksheets/synthesis-bus",
+    "/worksheets/synthesis-canteen",
+    "/worksheets/synthesis-captions",
+    "/worksheets/synthesis-crossing",
+    "/worksheets/synthesis-rehearsal",
+    "/worksheets/synthesis-seeds",
+    "/worksheets/synthesis-shore",
+    "/worksheets/synthesis-translation",
+    "/worksheets/synthesis-water",
+    "/worksheets/tally-five-wa1",
+    "/worksheets/tile-bag-protocol",
+    "/worksheets/time-clock-repair",
+    "/worksheets/time-ferry-connection",
+    "/worksheets/time-library-desk",
+    "/worksheets/time-mobile-library",
+    "/worksheets/time-museum-buses",
+    "/worksheets/time-oven-batches",
+    "/worksheets/time-relay-clock",
+    "/worksheets/time-studio-overlap",
+    "/worksheets/time-theatre-reset",
+    "/worksheets/time-water-turns",
+    "/worksheets/weather-clouds",
+    "/worksheets/weather-coasts",
+    "/worksheets/weather-fog",
+    "/worksheets/weather-gauges",
+    "/worksheets/weather-islands",
+    "/worksheets/weather-rain",
+    "/worksheets/weather-seasons",
+    "/worksheets/weather-snow",
+    "/worksheets/weather-station-simulation",
+    "/worksheets/weather-thermometer",
+    "/worksheets/weather-wind",
+    "/worksheets/weekday-bread",
+    "/worksheets/weekday-bus",
+    "/worksheets/weekday-keys",
+    "/worksheets/weekday-kite",
+    "/worksheets/weekday-pond",
+    "/worksheets/weekday-puppet",
+    "/worksheets/weekday-rhythm",
+    "/worksheets/weekday-seeds",
+    "/worksheets/weekday-shadows",
+    "/worksheets/weekday-soup"
+  ]
+}
