@@ -6,9 +6,17 @@ type Story = {slug: string; title: string; intro: string; sections: unknown};
 // Compare a single edition at a time, including headings and classroom activities.
 // Keep the source text (with vowels and accents) for display.
 function fold(text: string, language: Locale) {
-  return text.normalize("NFD").toLocaleLowerCase(language)
+  const normalized = text.normalize("NFD").toLocaleLowerCase(language)
     .replace(/[\u0591-\u05bd\u05bf\u05c1\u05c2\u05c4\u05c5\u05c7\u0640\u064b-\u0652\u0670]/gu, "")
-    .normalize("NFC").replace(/\s+/gu, " ").trim();
+    .normalize("NFC")
+    .replace(/[٠-٩۰-۹]/gu, digit => String(digit.charCodeAt(0) & 15))
+    .replace(/\bwi[\s\u2010\u2011-]*fi\b/gu, "wifi");
+  // Keep decimal commas in Russian. Only remove separators between complete
+  // groups of thousands, so a decimal or a date cannot become a different figure.
+  const grouped = language === "ru"
+    ? normalized.replace(/(\d)[ \u00a0\u202f](?=\d{3}(?!\d))/gu, "$1")
+    : normalized.replace(/(\d)[,\u066c](?=\d{3}(?!\d))/gu, "$1");
+  return grouped.replace(/\s+/gu, " ").trim();
 }
 
 export function matchNews<T extends Story>(row: T, language: Locale, query: string): T | null {
