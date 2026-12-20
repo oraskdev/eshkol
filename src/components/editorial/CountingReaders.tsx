@@ -1,3 +1,4 @@
+import { ClubSurvey } from "./ClubSurvey";
 import { localePath, type Locale } from "@/lib/i18n/config";
 import styles from "./CountingReaders.module.css";
 
@@ -57,6 +58,7 @@ export function CountingReaders({ locale, showStory }: { locale: Locale; showSto
       <p>{t.answer}</p>
       <p>{t.bounds}</p>
     </details>
+    <ClubSurvey locale={locale} />
     {showStory && <a href={localePath(locale, "/news/" + countingStory)}>{t.link}</a>}
   </details>;
 }

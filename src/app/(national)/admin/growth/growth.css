@@ -145,3 +145,6 @@ body:has(.growth-workspace) .access-launch{display:none}
 .daily-editions summary { cursor: pointer; padding: .8rem; color: #153958; background: #eef5ff; border-radius: .5rem; font-weight: 700; }
 .daily-editions[open] summary { margin-block-end: 1rem; }
 .daily-editions .missing-editions { display: block; margin-block: .4rem .9rem; overflow-wrap: anywhere; }
+.daily-editions > details { margin-block: .5rem; overflow-wrap: anywhere; }
+.daily-editions > details > summary { background: #f3f6f9; }
+.daily-editions summary:focus-visible { outline: 3px solid #154e95; outline-offset: 2px; }

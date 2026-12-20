@@ -1,6 +1,6 @@
 import { newsEditionReport } from "@/lib/growth/news-edition-report";
 import { LOCALE_NAMES, localePath } from "@/lib/i18n/config";
-import { dailyNewsTarget, publicationPace, publicationWindow } from "@/lib/growth/news-day";
+import { dailyNewsTarget, publicationPace } from "@/lib/growth/news-day";
 import { prisma } from "@/lib/db";
 import { heldNewsBySource, newsWindow, prefix, topicalNewsCounts } from "@/lib/growth/news-window";
 import { evidenceRows, topicalHoldRows } from "@/lib/growth/news-review";
@@ -47,7 +47,41 @@ function PublishedNews({ pace }: { pace: ReturnType<typeof publicationPace> | nu
   </>;
 }
 
-export function DailyEditions({ report }: { report: Awaited<ReturnType<typeof newsEditionReport>> | null }) {
+type EditionReport = Awaited<ReturnType<typeof newsEditionReport>>;
+
+function EditionGaps({ gaps }: Pick<EditionReport, "gaps">) {
+  if (!gaps.length) return null;
+  return <>
+      <h4>תרגומים שדורשים השלמה או בדיקה לאחר תיקון</h4>
+      <ul>{gaps.map(({ slug, title, missing }) => <li key={slug}>
+        <a href={"/news/" + encodeURIComponent(slug)}><bdi>{title}</bdi></a>
+        <span className="missing-editions">חסרים תרגומים לשפות {missing.map((locale, i) => <span key={locale}>
+          {i > 0 && " · "}<bdi lang={locale}>{LOCALE_NAMES[locale]}</bdi>
+        </span>)}</span>
+      </li>)}</ul>
+  </>;
+}
+
+export function PreviousEditions({ report }: { report: EditionReport }) {
+  return <details className="daily-editions">
+    <summary>שבעת הימים הקודמים · תרגומים להשלמה או לבדיקה {report.outstanding}</summary>
+    <p>כל שורה מתייחסת ליום הפרסום בישראל. הספירה נבדקת מחדש מול הנוסח העדכני. יום ללא כתבות אינו יוצר פער תרגום.</p>
+    {report.previous.map(day => <details key={day.date}>
+      <summary>
+        <time dateTime={day.date} dir="ltr">{day.date.split("-").reverse().join("/")}</time>
+        {" · "}{day.published ? `בכל השפות ${day.complete} מתוך ${day.published} · לבדיקה ${day.missingCopies} תרגומים` : "אין כתבות שפורסמו"}
+      </summary>
+      <ul className="growth-bars">
+        {day.languages.map(({locale, count}) => <li key={locale}>
+          <div><bdi lang={locale}>{LOCALE_NAMES[locale]}</bdi><span>פורסמו {count}</span></div>
+        </li>)}
+      </ul>
+      <EditionGaps gaps={day.gaps} />
+    </details>)}
+  </details>;
+}
+
+export function DailyEditions({ report }: { report: EditionReport | null }) {
   if (!report) return <p role="status">נתוני הפרסום לפי שפה אינם זמינים כרגע.</p>;
   return <details className="daily-editions">
     <summary>כתבות מהיום בכל ארבע השפות · {report.complete} מתוך {dailyNewsTarget}</summary>
@@ -61,31 +95,22 @@ export function DailyEditions({ report }: { report: Awaited<ReturnType<typeof ne
         </div>
       </li>)}
     </ul>
-    {report.gaps.length > 0 && <>
-      <h4>תרגומים שדורשים השלמה או בדיקה לאחר תיקון</h4>
-      <ul>{report.gaps.map(({ slug, title, missing }) => <li key={slug}>
-        <a href={"/news/" + encodeURIComponent(slug)}><bdi>{title}</bdi></a>
-        <span className="missing-editions">חסרים תרגומים לשפות {missing.map((locale, i) => <span key={locale}>
-          {i > 0 && " · "}<bdi lang={locale}>{LOCALE_NAMES[locale]}</bdi>
-        </span>)}</span>
-      </li>)}</ul>
-    </>}
+    <EditionGaps gaps={report.gaps} />
     <p className="growth-muted">הספירה מבוססת על כתבות שפורסמו היום לפי שעון ישראל ועל תרגומים שתואמים לנוסח הנוכחי. הופעה במנועי חיפוש נבדקת בנפרד.</p>
   </details>;
 }
 
 export async function NewsWindow() {
   const now = new Date();
-  const [result, pace, editions] = await Promise.all([
+  const [result, editions] = await Promise.all([
     currentCandidates(now).catch(() => null),
-    prisma.publication.findMany({ where: publicationWindow(now), select: { publishedAt: true } })
-      .then(rows => publicationPace(now, rows)).catch(() => null),
     newsEditionReport(now).catch(() => null),
   ]);
   return <section id="news-window" aria-labelledby="news-window-title">
     <h3 id="news-window-title">פרסום חדשות ובדיקת מועמדות</h3>
-    <PublishedNews pace={pace} />
+    <PublishedNews pace={editions?.pace ?? null} />
     <DailyEditions report={editions} />
+    {editions && <PreviousEditions report={editions} />}
     <h4>אילו ידיעות ממתינות לבדיקה כעת?</h4>
     {result ? <Candidates result={result} /> : <p role="status">נתוני המועמדות לחדשות אינם זמינים כרגע.</p>}
   </section>;
