@@ -1,5 +1,9 @@
 # KitaAlef · Production, content and SEO acceptance
 
+[December 20 · Grade 6 chemistry and mixture identification](KitaAlef-GRADE-SIX-CHEMISTRY-2026-12-20.md) · [Live checks](../content/completion/grade-six-chemistry-dec20-live.json) · [Coverage](../content/completion/worksheet-eligible-status.json)
+
+Ten distinct URLs in each Grade 6 chemistry difficulty and ten in the union. The active denominator remains 2,548 cells. Of these, 1,374 reach the minimum and 1,174 remain open. Keep the 2,287 unmapped pairs in curriculum review.
+
 [December 20 · Catalog indexing, language links and preview directives](KitaAlef-SEARCH-CATALOG-2026-12-20.md) · [Evidence](../content/completion/seo-catalog-dec20-live.json)
 
 [December 20 · Weighted grades and Google inspections by news edition](KitaAlef-WEIGHTED-PRACTICE-2026-12-20.md) · [Receipts](../content/completion/weighted-practice-dec20-live.json)
