@@ -1,5 +1,7 @@
 # KitaAlef · Production, content and SEO acceptance
 
+[December 20 · Catalog indexing, language links and preview directives](KitaAlef-SEARCH-CATALOG-2026-12-20.md) · [Evidence](../content/completion/seo-catalog-dec20-live.json)
+
 [December 20 · Weighted grades and Google inspections by news edition](KitaAlef-WEIGHTED-PRACTICE-2026-12-20.md) · [Receipts](../content/completion/weighted-practice-dec20-live.json)
 
 [December 20 · Google inspection history and equal chances in a library draw](KitaAlef-CATALOG-INSPECTIONS-2026-12-20.md) · [Receipts](../content/completion/catalog-inspections-dec20-live.json)
