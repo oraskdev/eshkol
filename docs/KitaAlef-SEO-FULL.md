@@ -1,5 +1,9 @@
 # KitaAlef · Production, content and SEO acceptance
 
+[December 21 · Ten education reports in four languages](KitaAlef-NEWS-2026-12-21.md) · [Verification](../content/completion/dec21-news-live.json)
+
+All 40 editions were public on release `279a738e4f`. During the preceding seven days each language had 49 of 70 editions. IndexNow acknowledged 40 of 40 article paths. Keep 936 paths pending inspection and 16 held URLs separate.
+
 [December 20 · Percentage points and news inspection dates](KitaAlef-RATE-CHANGE-2026-12-20.md) · [Verification](../content/completion/rate-change-dec20-live.json)
 
 The statistics lesson now includes 24 independently checked rate-change exercises. All 40 December 20 news editions passed. The national dashboard flags inspections and crawls that predate a correction. Checked 15 sitemaps and 889 requested pages. Indexing unverified.
