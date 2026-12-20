@@ -136,3 +136,47 @@ it("reannounces a known lesson once when its reviewed edit reaches the live site
     await db.editorialOpportunity.deleteMany({where:{key}});
   }
 });
+
+it.each([200,202])("records HTTP %i for current catalog edits only and preserves receipts on idle releases", async status => {
+  const { catalogReceipts, newsCatalogs, indexNowStateKey:key } = await import("../src/lib/growth/news-catalog-receipts");
+  const paths = ["/news","/ar/news","/en/news","/ru/news","/news/editorial","/news/old-article"];
+  const urls = paths.map(p => "https://kitaalef.com"+p);
+  await db.editorialOpportunity.deleteMany({where:{key}});
+  const posts: string[][] = [];
+  const saved = () => db.editorialOpportunity.findUniqueOrThrow({where:{key}});
+  async function send(c:string, result:number, stale:boolean) {
+    const fake = site([],c.repeat(40));
+    const fetcher: typeof fetch = async (url, init) => {
+      if (String(url).endsWith("/sitemaps/pages.xml")) {
+        const xml = urls.map((url,i) => {
+          const date = stale && i === 0 ? "2026-12-19" : newsCatalogs.find(row=>row.path===paths[i])?.date ?? "2026-12-14";
+          return "<url><loc>"+url+"</loc><lastmod>"+date+"</lastmod></url>";
+        }).join("");
+        return new Response("<urlset>"+xml+xml+"</urlset>");
+      }
+      if (String(url) === "https://www.bing.com/indexnow") {
+        posts.push(JSON.parse(String(init?.body)).urlList);
+        return new Response(null,{status:result});
+      }
+      return fake.fetcher(url,init);
+    };
+    return submitIndexNow(db,fetcher,c.repeat(40));
+  }
+  try {
+    expect(await submitIndexNow(db,site(urls).fetcher,commit)).toBe(6);
+    const initial = (await saved()).reason;
+    expect(catalogReceipts(initial).every(r=>!r.ack)).toBe(true);
+    await expect(send("b",429,true)).rejects.toThrow("429");
+    expect((await saved()).reason).toBe(initial);
+    expect(await send("b",status,true)).toBe(3);
+    expect(catalogReceipts((await saved()).reason).map(r=>r.ack?.status)).toEqual([undefined,status,status,status]);
+    expect(await send("c",status,false)).toBe(1);
+    const confirmed=(await saved()).reason;
+    expect(catalogReceipts(confirmed).every(r=>r.ack?.status===status)).toBe(true);
+    expect(await send("d",status,false)).toBe(0);
+    expect((await saved()).reason).toBe(confirmed);
+    expect(posts).toEqual([urls.slice(1,4),urls.slice(1,4),[urls[0]]]);
+  } finally {
+    await db.editorialOpportunity.deleteMany({where:{key}});
+  }
+});

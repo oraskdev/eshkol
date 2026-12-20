@@ -108,6 +108,8 @@ it("assigns each static canonical to one ordinary child and repeats only recent 
 });
 
 it("exposes the editorial modification date for revised measurement material across builds", async () => {
+  // Each build has one document per sitemap. Check every URL against that same document.
+  const documents = new Map<string, string>();
   for (const [map, path, lastmod] of [
     ["learning", "/learn/floating-boat-payload", "2026-12-10"],
     ["tools", "/tools/displaced-volume-per-object", "2026-12-05"],
@@ -382,7 +384,12 @@ it("exposes the editorial modification date for revised measurement material acr
     ["learning", "/learn/skip-count-by-fives-ones-digit", "2026-12-14"],
   ]) {
     for (const day of ["2026-12-05", "2027-02-03"]) {
-      const body = await (await mapXML(map, new Date(day))).text();
+      const key = day + "/" + map;
+      let body = documents.get(key);
+      if (body === undefined) {
+        body = await (await mapXML(map, new Date(day))).text();
+        documents.set(key, body);
+      }
       expect(body).toContain(path + "</loc><lastmod>" + lastmod + "</lastmod>");
     }
   }

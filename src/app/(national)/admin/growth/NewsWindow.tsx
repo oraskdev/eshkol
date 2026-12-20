@@ -1,3 +1,4 @@
+import { catalogReceipts, indexNowStateKey } from "@/lib/growth/news-catalog-receipts";
 import { newsEditionReport } from "@/lib/growth/news-edition-report";
 import { LOCALE_NAMES, localePath } from "@/lib/i18n/config";
 import { dailyNewsTarget, publicationPace } from "@/lib/growth/news-day";
@@ -112,14 +113,43 @@ export function DailyEditions({ report }: { report: EditionReport | null }) {
   </details>;
 }
 
+async function currentCatalogReceipts() {
+  const state = await prisma.editorialOpportunity.findUnique({
+    where: { key: indexNowStateKey }, select: { reason: true },
+  });
+  return catalogReceipts(state?.reason ?? null);
+}
+
+export function CatalogSubmissions({ rows }: { rows: ReturnType<typeof catalogReceipts> | null }) {
+  if (!rows) return <p role="status">נתוני המסירה של עמודי החדשות אינם זמינים כרגע.</p>;
+  return <details className="daily-editions">
+    <summary>מסירת עמודי החדשות ל־IndexNow · אישורי קבלה {rows.filter(r => r.ack).length} מתוך {rows.length}</summary>
+    <p>לכל שפה מוצגת התשובה שהתקבלה עבור תאריך העדכון של עמוד החדשות במפת האתר. גם לאחר קבלת הבקשה יש לבדוק בנפרד אם העמוד מופיע בתוצאות החיפוש.</p>
+    <ul className="growth-bars weekly-languages">
+      {rows.map(({locale, path, date, ack}) => <li key={locale}>
+        <div>
+          <a href={path} hrefLang={locale}><bdi lang={locale}>{LOCALE_NAMES[locale]}</bdi></a>
+          {date && <time dateTime={date} dir="ltr">{date}</time>}
+        </div>
+        <div>{ack ? <>
+          <span>{ack.status === 202 ? "התקבל וממתין לאימות המפתח (202)" : "הבקשה התקבלה (200)"}</span>
+          <time dateTime={ack.time} dir="ltr">{ack.time.slice(0,16).replace("T"," ")} UTC</time>
+        </> : <span>{date ? "אין אישור שמור לעדכון הזה" : "אין תאריך עדכון מאושר"}</span>}</div>
+      </li>)}
+    </ul>
+  </details>;
+}
+
 export async function NewsWindow() {
   const now = new Date();
-  const [result, editions] = await Promise.all([
+  const [receipts, result, editions] = await Promise.all([
+    currentCatalogReceipts().catch(() => null),
     currentCandidates(now).catch(() => null),
     newsEditionReport(now).catch(() => null),
   ]);
   return <section id="news-window" aria-labelledby="news-window-title">
     <h3 id="news-window-title">פרסום חדשות ובדיקת מועמדות</h3>
+    <CatalogSubmissions rows={receipts} />
     <PublishedNews pace={editions?.pace ?? null} />
     <DailyEditions report={editions} />
     {editions && <PreviousEditions report={editions} />}

@@ -1,10 +1,12 @@
+import { ShelfSample, censusStory } from "@/components/editorial/ShelfSample";
+import { catalogReceipts } from "../src/lib/growth/news-catalog-receipts";
 import { afterAll, beforeEach, expect, it, vi } from "vitest";
 import { createElement } from "react";
 import { renderToStaticMarkup } from "react-dom/server";
 import { prisma, resetDb } from "./helpers";
 import notices from "../content/news/education-notices.json";
 import { newsEditionReport, weeklyLanguages } from "../src/lib/growth/news-edition-report";
-import { DailyEditions, PreviousEditions } from "@/app/(national)/admin/growth/NewsWindow";
+import { CatalogSubmissions, DailyEditions, PreviousEditions } from "@/app/(national)/admin/growth/NewsWindow";
 import { CountingReaders, countingStory } from "@/components/editorial/CountingReaders";
 import { LOCALES, localePath } from "@/lib/i18n/config";
 
@@ -125,4 +127,28 @@ it.each(LOCALES)("offers all seven vote totals and a labeled result before hydra
   expect(html).toContain('8 + 0 = 8');
   expect(html).toContain('2 + 6 = 8');
   expect(html.match(/data-against="true"/g)).toHaveLength(8);
+});
+
+it("keeps unavailable receipt storage separate from unconfirmed submissions", () => {
+  expect(() => catalogReceipts('{"reason":"not an array"}')).toThrow();
+  const missing=renderToStaticMarkup(createElement(CatalogSubmissions,{rows:null}));
+  expect(missing).toContain('role="status"');
+  expect(missing).not.toContain('מתוך');
+  const report=renderToStaticMarkup(createElement(CatalogSubmissions,{rows:catalogReceipts(null)}));
+  expect(report.match(/אין אישור שמור/g)).toHaveLength(4);
+  expect(report).not.toContain('הבקשה התקבלה');
+});
+
+it.each(LOCALES)("checks the two shelf estimates and withdrawal behavior in %s", locale => {
+  const render=(showStory:boolean)=>renderToStaticMarkup(createElement(ShelfSample,{locale,showStory}));
+  const html = render(true);
+  const values=[...html.matchAll(/<td>(\d+)<\/td>/g)].map(m=>Number(m[1]));
+  expect(values).toEqual([50,6,150,2]);
+  const [a,x,b,y]=values;
+  const result=html.split("</summary>").at(-1)!;
+  expect(result).toContain(String(a*x/10+b*y/10));
+  expect(html.split("<table")[0]).toContain(String((a+b)*(x+y)/20));
+  expect(html).toContain(localePath(locale,"/news/"+censusStory));
+  expect(render(false)).not.toContain('href=');
+  expect(html.match(/scope="row"/g)).toHaveLength(2);
 });
