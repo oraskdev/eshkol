@@ -1,7 +1,7 @@
 {
   "specification": "Master Completion, Growth Intelligence & Autonomous Operations, sections 1–26",
-  "verifiedAt": "2026-12-20T14:58:08.972326+00:00",
-  "verifiedRelease": "29a1450c596ed90cdb59b1d994681c5441de7240",
+  "verifiedAt": "2026-12-20T17:29:10.675359+00:00",
+  "verifiedRelease": "d3d9bed7a148bd3f9679153d87fc1e2f1803e9ad",
   "worksheetsAutomation": "Automation_e58f29f628588191a7618304ed85e1d5",
   "growthAutomation": "Automation_129a876ce01081918ed3114a92204970",
   "terms": "Coverage pairs without age-matched primary evidence are tracked separately. Public URLs, distinct worked prompts, explanation sections, computer capabilities and provider index membership are different measurements.",
@@ -12,12 +12,12 @@
       "target": "Both active branches, PR 84 and subsequent approved PRs",
       "verifiedProductionCount": null,
       "remaining": "Future independent authoring may create new pending changes",
-      "qualityVerification": "Regular merge #674 reached both branches and production. Evidence merge #673 was already on both branches.",
+      "qualityVerification": "Both SEO changes merged regularly. Reverified the subsequent owner storage release #679.",
       "dependencies": "GitHub and Render deployment receipts",
       "status": "verified_release",
-      "productionEvidence": "content/completion/weighted-practice-dec20-live.json",
+      "productionEvidence": "content/completion/seo-catalog-dec20-live.json",
       "nextAction": "Review ancestry, preserve publisher changes and merge tested work.",
-      "lastCheckedAt": "2026-12-20T14:58:08.972326+00:00"
+      "lastCheckedAt": "2026-12-20T17:29:10.675359+00:00"
     },
     {
       "section": "2",
@@ -106,12 +106,12 @@
       "target": "Google and Bing property evidence plus search opportunities",
       "verifiedProductionCount": null,
       "remaining": "Open until item-level acceptance",
-      "qualityVerification": "IndexNow returned HTTP 200 for the revised lesson at 2026-12-20T14:57:45.082143359Z. Google and Bing indexing remain unconfirmed. The release crawler verified 11702 canonicals at 2026-12-20T14:57:42Z. IndexNow logged a submission count of 1 at 2026-12-20T14:57:45Z.",
+      "qualityVerification": "The latest logged inspection snapshot preceded these changes. Nine sitemaps submitted. Per-URL evidence and GA4 remain pending.",
       "dependencies": "Property-authorized credentials and quotas",
       "status": "in_progress",
-      "productionEvidence": "content/completion/weighted-practice-dec20-live.json",
+      "productionEvidence": "content/completion/seo-catalog-dec20-live.json",
       "nextAction": "Verify provider property permissions, dimensional sync, freshness and index inspection.",
-      "lastCheckedAt": "2026-12-20T14:58:08.972326+00:00",
+      "lastCheckedAt": "2026-12-20T17:29:10.675359+00:00",
       "indexingHistoryEvidence": "content/completion/decimal-grids-live.json",
       "indexingHistoryVerification": "Stored Google snapshots separate indexed, inspected and unchecked URLs. Verified missing dates, empty history, stale totals, zero and unknown counts on an isolated database. Live privileged verification remains pending.",
       "inspectionSectionsEvidence": "content/completion/place-value-live.json",
@@ -325,12 +325,12 @@
       "target": "824 research groups, 4739 phrases and ongoing canonical discovery",
       "verifiedProductionCount": null,
       "remaining": "Open until item-level acceptance",
-      "qualityVerification": "Verified 844 public paths and the homepage. Weighted lesson linked in learning search and sitemap. Per-URL indexing remains open.",
+      "qualityVerification": "Verified 885 public paths including home, 398 paginated results, 13 breadcrumb lists and 220 reciprocal language URLs. Repeated searches now return 200. Previews send noindex.",
       "dependencies": "Crawl, keyword review, authorized providers",
       "status": "in_progress",
-      "productionEvidence": "content/completion/weighted-practice-dec20-live.json",
+      "productionEvidence": "content/completion/seo-catalog-dec20-live.json",
       "nextAction": "Review provider opportunity data when accessible and preserve canonical intent.",
-      "lastCheckedAt": "2026-12-20T14:58:08.972326+00:00",
+      "lastCheckedAt": "2026-12-20T17:29:10.675359+00:00",
       "lessonNavigationEvidence": "content/completion/sorting-links-live.json",
       "lessonNavigationCheck": "Matched by age, subject and language. Verified canonical links on ten live pages. Ranking and traffic outcomes remain unconfirmed.",
       "lastLessonCheck": "2026-12-12T14:28:51.605237+00:00",
@@ -345,12 +345,12 @@
       "target": 14,
       "verifiedProductionCount": 14,
       "remaining": "Search provider inspection receipts for individual URLs and review of remaining static revision dates.",
-      "qualityVerification": "Validated the index and all 15 children including 48-hour news. Verified weighted-mean lesson lastmod on December 20.",
+      "qualityVerification": "Validated the index and all 15 children. Matched 11,702 unique ordinary URLs and retained 10,491 recorded dates.",
       "dependencies": "Root index and both provider properties",
       "status": "in_progress",
-      "productionEvidence": "content/completion/weighted-practice-dec20-live.json",
+      "productionEvidence": "content/completion/seo-catalog-dec20-live.json",
       "nextAction": "Attach verified modification metadata to changed static lessons and confirm provider read evidence when authorized.",
-      "lastCheckedAt": "2026-12-20T14:58:08.972326+00:00",
+      "lastCheckedAt": "2026-12-20T17:29:10.675359+00:00",
       "indexingHistoryEvidence": "content/completion/decimal-grids-live.json",
       "indexingHistoryVerification": "Stored Google snapshots separate indexed, inspected and unchecked URLs. Verified missing dates, empty history, stale totals, zero and unknown counts on an isolated database. Live privileged verification remains pending.",
       "inspectionSectionsEvidence": "content/completion/place-value-live.json",
@@ -672,7 +672,7 @@
       "lastCheckedAt": "2026-12-20T01:12:37.722955+00:00"
     }
   },
-  "deployment": "dep-dcju3f8m7kps73a3cqn0",
+  "deployment": "dep-dck0h92ji7is73bed6r0",
   "automationReceipts": [
     {
       "id": "Automation_e58f29f628588191a7618304ed85e1d5",
@@ -2933,7 +2933,7 @@
       "/en/stock-market-for-kids/charts",
       "/ru/stock-market-for-kids/charts"
     ],
-    "nextAction": "Carry 845 activeInspectionPaths from content/completion/weighted-practice-dec20-live.json through the existing capped inspection job. Review holds, GA4 access, live national views and per-URL provider evidence."
+    "nextAction": "Carry 885 activeInspectionPaths from content/completion/seo-catalog-dec20-live.json through the existing capped inspection job. Review holds, GA4 access, live national views and per-URL provider evidence."
   },
   "pairLabVerification": {
     "verifiedAt": "2026-12-14T15:26:19.661567+00:00",
@@ -3709,5 +3709,12 @@
     "pendingInspectionFile": "content/completion/weighted-practice-dec20-live.json#activeInspectionPaths",
     "pendingInspectionCount": 845,
     "sourceHolds": "content/completion/weighted-practice-dec20-live.json#sourceHolds"
+  },
+  "catalogSearchVerification": {
+    "verifiedAt": "2026-12-20T17:29:10.675359+00:00",
+    "release": "d3d9bed7a148bd3f9679153d87fc1e2f1803e9ad",
+    "report": "docs/KitaAlef-SEARCH-CATALOG-2026-12-20.md",
+    "evidence": "content/completion/seo-catalog-dec20-live.json",
+    "pendingInspectionFile": "content/completion/seo-catalog-dec20-live.json#activeInspectionPaths"
   }
 }
