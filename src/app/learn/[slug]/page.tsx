@@ -113,8 +113,9 @@ export default async function ResourcePage({ params }: Props) {
   const practice = practicePrompts(r.slug);
   const bank = lessonBank(r.slug);
   // Preserve the indices of previously served questions and start this lesson with its own skill.
-  const weightedStart = bank.items.findIndex(item => item.family === "weighted-grades");
-  const firstIndex = Math.max(0, weightedStart);
+  const focusedStart = bank.items.findIndex(item => item.family === "weighted-grades" || item.family === "rate-change");
+  const rates = bank.items[focusedStart]?.family === "rate-change";
+  const firstIndex = Math.max(0, focusedStart);
   const explanation=explanations[r.slug];
   const relatedCalculator = instruments.find(tool => tool.lesson?.[0] === r.slug);
   const neighbours = lessonNeighbours(r, allResources());
@@ -349,13 +350,17 @@ export default async function ResourcePage({ params }: Props) {
               {bank.items.length.toLocaleString("he-IL")} תרגילים בנושאים: {bank.skills.join(", ")}. כתבו תשובה ולחצו על בדיקה.
               אחרי הבדיקה יופיעו התשובה והפתרון המנומק, ואפשר לעבור לתרגיל אחר.
             </p>
-            {weightedStart >= 0 && <p>
-              התחילו ב־{bank.items.length - weightedStart} תרגילי שקלול. לפני החישוב בדקו מה המשקל של כל ציון.
+            {rates ? <p>
+              התחילו ב־{bank.items.length - focusedStart} תרגילים על שיעורים משתנים. בדקו איזו יחידה מבקשים.
+              להפרש בנקודות אחוז מחסרים את השיעורים. לשינוי יחסי מחלקים את ההפרש בשיעור ההתחלתי ומכפילים ב־100.
+              כתבו מספר בלבד. בשאלות על נקודות אחוז אין להוסיף סימן אחוז.
+            </p> : focusedStart >= 0 && <p>
+              התחילו ב־{bank.items.length - focusedStart} תרגילי שקלול. לפני החישוב בדקו מה המשקל של כל ציון.
               אם מחברים שתי קבוצות, המשקל של כל ממוצע הוא מספר המשתתפים בקבוצה.
               אפשר לעבור גם לתרגילי ממוצע רגיל ולהשוות בין השיטות.
             </p>}
             <PracticeBank slug={r.slug} total={bank.items.length}
-              weightedStart={weightedStart}
+              focusedStart={focusedStart} rates={rates}
               first={{ index: firstIndex, skill: bank.items[firstIndex].skill, prompt: bank.items[firstIndex].prompt }} />
           </section>
         )}

@@ -1,4 +1,4 @@
-import { newsInspections, editionInspections } from "../src/lib/growth/news-inspections";
+import { newsInspections, editionInspections, editionTiming } from "../src/lib/growth/news-inspections";
 import { SITE } from "../src/lib/public-site";
 import { ShelfSample, censusStory } from "@/components/editorial/ShelfSample";
 import { catalogReceipts } from "../src/lib/growth/news-catalog-receipts";
@@ -232,4 +232,24 @@ it("separates an empty publication day from a failed inspection lookup", async (
   const failed = renderToStaticMarkup(createElement(EditionInspections,{rows:null}));
   expect(failed).toContain('role="status"');
   expect(failed).not.toContain('מתוך');
+});
+
+it("distinguishes an old crawl from a new inspection of a corrected edition", async () => {
+  const updatedAt = new Date(+now - 1000);
+  await prisma.publication.create({data:{...story(countingStory), updatedAt, publishedAt:new Date(+now - 5000)}});
+  const report = await newsEditionReport(now);
+  const article = report.articles.find(a => a.locale === "he")!;
+  expect(article.updated).toBe(updatedAt.toISOString());
+  const path = article.path;
+  await prisma.seoUrlStatus.create({data:{section:"news", url:SITE+path, path, inspectedAt:now,
+    lastCrawlAt:new Date(+now - 4000), verdict:"PASS"}});
+  const rows = await editionInspections(report);
+  expect(rows.find(r => r.path === path)?.timing).toContain("הסריקה האחרונה קדמה");
+  expect(renderToStaticMarkup(createElement(EditionInspections,{rows}))).toContain("עדכון המהדורה");
+  const stamp = now.toISOString();
+  expect(editionTiming(article, new Date(+now-2000).toISOString(), null)).toContain("הבדיקה קדמה");
+  expect(editionTiming({...article, revised:null}, stamp, stamp)).toBeNull();
+  expect(editionTiming(article, stamp, null)).toContain("אין מועד סריקה");
+  expect(editionTiming({...article, revised:"2026-12-20"}, stamp, stamp)).toContain("אינו ידוע");
+  expect(editionTiming({...article, revised:"2026-12-21"}, stamp, stamp)).toContain("הבדיקה קדמה");
 });

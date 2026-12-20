@@ -43,7 +43,7 @@ export const measurementRevisions: Readonly<Partial<Record<string, string>>> = {
   "/learn/sector-area-arc-length": "2026-12-17",
   "/learn/operation-grouping": "2026-12-17",
   "/learn/proportional-table-straight-line": "2026-12-17",
-  "/learn/absolute-relative-change": "2026-12-17",
+  "/learn/absolute-relative-change": "2026-12-20",
   "/learn/regular-polygon-exterior-angle-sides": "2026-12-17",
   "/learn/regular-polygons-tile-360": "2026-12-17",
   "/learn/target-mean-next-score": "2026-12-17",

@@ -84,6 +84,17 @@ def slope(dy, dx):
 
 
 def solve(fam, p):
+    if fam == "rate-change":
+        kind = p["_kind"]
+        if kind == "points":
+            return str(p["b"] - p["a"])
+        if kind == "decline":
+            return str(100 * (1 - Fraction(p["b"], p["a"])))
+        if kind == "baseline":
+            return str(next(start for start in range(1, 101)
+                            if start + Fraction(start * p["pct"], 100) == p["end"]))
+        assert kind == "cohorts"
+        return str(100 * (Fraction(p["b"], p["m"]) - Fraction(p["a"], p["n"])))
     if fam == "weighted-grades":
         kind = p["_kind"]
         if kind == "groups":
