@@ -1,5 +1,7 @@
 # KitaAlef · Production, content and SEO acceptance
 
+[December 20 · Daily edition coverage and counting club members](KitaAlef-EDITION-COVERAGE-2026-12-20.md) · [Receipts](../content/completion/edition-coverage-dec20-live.json)
+
 [December 20 · Education news in four languages](KitaAlef-NEWS-2026-12-20.md) · [Release and search receipts](../content/completion/dec20-news-live.json)
 
 ## כימיה לכיתה ג׳ · תכונות של חומרים ומצבי צבירה · 20 בדצמבר 2026
