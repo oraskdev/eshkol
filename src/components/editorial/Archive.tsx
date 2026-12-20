@@ -18,6 +18,7 @@ import {
   type Channel,
 } from "@/lib/editorial/read";
 import { getT } from "@/lib/i18n/server";
+import { searchQuery } from "@/lib/search-query";
 
 export async function Archive({
   channel,
@@ -25,14 +26,15 @@ export async function Archive({
   category,
 }: {
   channel: Channel;
-  query?: string;
+  /** A repeated ?q=a&q=b arrives as an array; the first value is used. */
+  query?: string | string[];
   category?: string;
 }) {
   const t = await getT();
   const title = t(
       category ? categories[category as Category][0] : channelName[channel],
     ),
-    q = (query || "").trim().slice(0, 100);
+    q = searchQuery(query);
   const localized = channel === "news" && t.locale !== "he";
   const publications = await prisma.publication.findMany({
     where: {

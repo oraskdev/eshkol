@@ -5,7 +5,7 @@ import { publicMetadata } from "@/lib/public-site";
 import { localizedMetadata } from "@/lib/i18n/metadata";
 type Props = {
   params: Promise<{ category: string }>;
-  searchParams: Promise<{ q?: string }>;
+  searchParams: Promise<{ q?: string | string[] }>;
 };
 async function which(p: Props["params"]) {
   const { category } = await p;

@@ -13,7 +13,7 @@ export const generateMetadata = () =>
 export default async function Page({
   searchParams,
 }: {
-  searchParams: Promise<{ q?: string }>;
+  searchParams: Promise<{ q?: string | string[] }>;
 }) {
   return <Archive channel="magazine" query={(await searchParams).q} />;
 }
