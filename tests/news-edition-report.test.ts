@@ -3,7 +3,7 @@ import { createElement } from "react";
 import { renderToStaticMarkup } from "react-dom/server";
 import { prisma, resetDb } from "./helpers";
 import notices from "../content/news/education-notices.json";
-import { newsEditionReport } from "../src/lib/growth/news-edition-report";
+import { newsEditionReport, weeklyLanguages } from "../src/lib/growth/news-edition-report";
 import { DailyEditions, PreviousEditions } from "@/app/(national)/admin/growth/NewsWindow";
 import { CountingReaders, countingStory } from "@/components/editorial/CountingReaders";
 import { LOCALES, localePath } from "@/lib/i18n/config";
@@ -80,6 +80,8 @@ it("keeps corrected stories in their original Israel day for seven full days", a
   expect(report.previous[1]).toMatchObject({published:0, missingCopies:0, gaps:[]});
   expect(report.previous[0].languages.map(l=>l.count)).toEqual([1,0,0,0]);
   expect(report.outstanding).toBe(3);
+  expect(report.weekly.reduce((sum, row) => sum + row.missing, 0)).toBe(report.outstanding);
+  expect(report.weekly.find(row => row.locale === "he")).toMatchObject({editions:2, shortfall:68, missing:0});
   expect(report.missingCopies).toBe(3);
   expect(report.pace.completed.map(d=>d.count)).toEqual(report.previous.map(d=>d.published));
   const html = renderToStaticMarkup(createElement(PreviousEditions,{report}));
@@ -97,4 +99,29 @@ it.each(LOCALES)("checks nonresponse bounds and the majority threshold in %s", l
   for (const n of [Math.min(...outcomes), Math.max(...outcomes), Math.min(...outcomes.filter(n=>n>16/2))])
     expect(answer).toContain(String(n));
   expect(html).toContain(String(100*8/10));
+});
+
+it("separates translation debt from daily shortfalls without carrying surpluses", () => {
+  const days = [[12, 11], [8, 6], [0, 0]].map(([published, copies]) => ({
+    published,
+    languages: LOCALES.map(locale => {
+      const count = locale === "he" ? published : copies;
+      return { locale, count, remaining: Math.max(0, 10 - count) };
+    }).reverse(),
+  }));
+  const result = weeklyLanguages(days);
+  expect(result.find(row => row.locale === "he")).toMatchObject({editions:20, daysMet:1, missing:0, shortfall:12});
+  for (const row of result.filter(row => row.locale !== "he")) {
+    expect(row).toMatchObject({editions:17, daysMet:1, missing:3, shortfall:14});
+  }
+});
+
+it.each(LOCALES)("offers all seven vote totals and a labeled result before hydration in %s", locale => {
+  const html = renderToStaticMarkup(createElement(CountingReaders, {locale, showStory:false}));
+  expect(html.match(/<option /g)).toHaveLength(7);
+  expect(html).toContain('<label for=');
+  expect(html).toContain('<output for=');
+  expect(html).toContain('8 + 0 = 8');
+  expect(html).toContain('2 + 6 = 8');
+  expect(html.match(/data-against="true"/g)).toHaveLength(8);
 });

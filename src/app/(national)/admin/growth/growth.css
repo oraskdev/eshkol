@@ -148,3 +148,9 @@ body:has(.growth-workspace) .access-launch{display:none}
 .daily-editions > details { margin-block: .5rem; overflow-wrap: anywhere; }
 .daily-editions > details > summary { background: #f3f6f9; }
 .daily-editions summary:focus-visible { outline: 3px solid #154e95; outline-offset: 2px; }
+.weekly-languages li { padding-block: .6rem; border-block-end: 1px solid currentColor; }
+.weekly-languages li > div:first-child, .weekly-languages li > div:last-child {
+  display: flex; flex-wrap: wrap; gap: .2rem 1rem; justify-content: space-between; font-size: .95rem;
+}
+.weekly-languages li > div:last-child { margin-block-start: .35rem; }
+.weekly-languages bdi { font-weight: 700; }
