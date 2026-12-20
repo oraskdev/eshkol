@@ -1,7 +1,7 @@
 {
   "specification": "Master Completion, Growth Intelligence & Autonomous Operations, sections 1–26",
-  "verifiedAt": "2026-12-20T05:24:58.775101+00:00",
-  "verifiedRelease": "b6c36e59e447b2ff1d3a7082c0c799b9692cfbc6",
+  "verifiedAt": "2026-12-20T06:46:57.723506+00:00",
+  "verifiedRelease": "4aabe2b00363bb2770e22808eb18d888e3788d0c",
   "worksheetsAutomation": "Automation_e58f29f628588191a7618304ed85e1d5",
   "growthAutomation": "Automation_129a876ce01081918ed3114a92204970",
   "terms": "Coverage pairs without age-matched primary evidence are tracked separately. Public URLs, distinct worked prompts, explanation sections, computer capabilities and provider index membership are different measurements.",
@@ -178,14 +178,14 @@
       "section": "10",
       "requirement": "Worksheet coverage",
       "target": 2548,
-      "verifiedProductionCount": 1366,
-      "remaining": 1182,
-      "qualityVerification": "Grade 4 chemistry has ten distinct URLs in each difficulty and across the union. 335 of 637 eligible pairs reach ten at all levels. 300 cells remain empty.",
+      "verifiedProductionCount": 1370,
+      "remaining": 1178,
+      "qualityVerification": "Grade 5 chemistry has ten distinct URLs in each difficulty and across the union. 336 of 637 eligible pairs reach ten at all levels. 300 cells remain empty.",
       "dependencies": "age-matched-source-v1 production API",
       "status": "in_progress",
-      "productionEvidence": "content/completion/grade-four-chemistry-dec20-live.json",
+      "productionEvidence": "content/completion/grade-five-chemistry-dec20-live.json",
       "nextAction": "Reconcile GitHub, production and the live denominator. Select another single eligible cohort. Keep unmapped pairs separate and verify independent answer and print evidence.",
-      "lastCheckedAt": "2026-12-20T03:55:26.256009+00:00",
+      "lastCheckedAt": "2026-12-20T06:46:57.723506+00:00",
       "inventoryEvidence": "content/completion/worksheet-eligible-status.json",
       "preschoolAudit": {
         "evidence": "content/completion/grade-five-area-live.json",
@@ -234,12 +234,12 @@
       "target": "Every printable receives a usable preview, tasks and verified solutions",
       "verifiedProductionCount": null,
       "remaining": "Open until item-level acceptance",
-      "qualityVerification": "Ten Grade 4 chemistry URLs, 40 tasks and worked answers, 20 signed PDF pages, QR destinations, logo and watermark checks. Other cohorts remain open.",
+      "qualityVerification": "Ten Grade 5 chemistry URLs, 40 tasks and worked answers, 20 signed PDF pages, QR destinations, logo and watermark checks. Other cohorts remain open.",
       "dependencies": "Protected QA sessions and print receipts",
       "status": "in_progress",
-      "productionEvidence": "content/completion/grade-four-chemistry-dec20-live.json",
+      "productionEvidence": "content/completion/grade-five-chemistry-dec20-live.json",
       "nextAction": "Review the next eligible cohort, including individual print checks and worked answers.",
-      "lastCheckedAt": "2026-12-20T03:55:26.256009+00:00"
+      "lastCheckedAt": "2026-12-20T06:46:57.723506+00:00"
     },
     {
       "section": "12",
@@ -529,25 +529,25 @@
     },
     "lessons": {
       "target": 2000,
-      "verifiedProductionCount": 2066,
+      "verifiedProductionCount": 2068,
       "remaining": 0,
       "qualityVerification": "Each new lesson links to three investigations.",
       "dependencies": "Verified educational resources",
       "status": "met",
-      "productionEvidence": "content/completion/grade-four-chemistry-dec20-live.json",
+      "productionEvidence": "content/completion/grade-five-chemistry-dec20-live.json",
       "nextAction": "Verify current production and complete remaining educational scope",
-      "lastCheckedAt": "2026-12-20T03:55:26.256009+00:00"
+      "lastCheckedAt": "2026-12-20T06:46:57.723506+00:00"
     },
     "worksheets": {
       "target": 5000,
-      "verifiedProductionCount": 5935,
+      "verifiedProductionCount": 5941,
       "remaining": 0,
-      "qualityVerification": "Six new Grade 4 chemistry printables with 24 staged tasks. Existing URLs preserved.",
+      "qualityVerification": "Six new Grade 5 chemistry printables with 24 staged tasks. Existing URLs preserved.",
       "dependencies": "Verified educational resources",
       "status": "met",
-      "productionEvidence": "content/completion/grade-four-chemistry-dec20-live.json",
+      "productionEvidence": "content/completion/grade-five-chemistry-dec20-live.json",
       "nextAction": "Verify current production and complete remaining educational scope",
-      "lastCheckedAt": "2026-12-20T03:55:26.256009+00:00"
+      "lastCheckedAt": "2026-12-20T06:46:57.723506+00:00"
     },
     "toolsAndGames": {
       "target": 300,
@@ -606,14 +606,14 @@
     },
     "publicPagesExcludingNews": {
       "target": 9600,
-      "verifiedProductionCount": 10896,
+      "verifiedProductionCount": 10904,
       "remaining": 0,
-      "qualityVerification": "Editorial acceptance count. Six new worksheets, two lessons and one Grade 4 chemistry catalog checked on production.",
+      "qualityVerification": "Editorial acceptance count. Six new worksheets, two lessons and one Grade 5 chemistry catalog checked on production.",
       "dependencies": "Verified educational resources",
       "status": "met",
-      "productionEvidence": "content/completion/grade-four-chemistry-dec20-live.json",
+      "productionEvidence": "content/completion/grade-five-chemistry-dec20-live.json",
       "nextAction": "Verify current production and complete remaining educational scope",
-      "lastCheckedAt": "2026-12-20T03:55:26.256009+00:00"
+      "lastCheckedAt": "2026-12-20T06:46:57.723506+00:00"
     },
     "reviewedIntents": {
       "target": 824,
@@ -671,7 +671,7 @@
       "lastCheckedAt": "2026-12-20T01:12:37.722955+00:00"
     }
   },
-  "deployment": "dep-dcjm3dgm7kps739rl60g",
+  "deployment": "dep-dcjna7ks728c73c0cukg",
   "automationReceipts": [
     {
       "id": "Automation_e58f29f628588191a7618304ed85e1d5",
@@ -2932,7 +2932,7 @@
       "/en/stock-market-for-kids/charts",
       "/ru/stock-market-for-kids/charts"
     ],
-    "nextAction": "Carry 832 activeInspectionPaths from content/completion/weekly-editions-dec20-live.json through the existing capped inspection job. Review holds, GA4 access, live national views and per-URL provider evidence."
+    "nextAction": "Carry 841 activeInspectionPaths from content/completion/grade-five-chemistry-dec20-live.json in the existing capped URL Inspection job. Preserve source holds, recheck GA4, Bing, live national views and recrawl evidence."
   },
   "pairLabVerification": {
     "verifiedAt": "2026-12-14T15:26:19.661567+00:00",
@@ -3639,5 +3639,14 @@
     "pendingInspectionFile": "content/completion/weekly-editions-dec20-live.json#activeInspectionPaths",
     "pendingInspectionCount": 832,
     "sourceHolds": "content/completion/weekly-editions-dec20-live.json#sourceHolds"
+  },
+  "gradeFiveChemistryVerification": {
+    "verifiedAt": "2026-12-20T06:46:57.723506+00:00",
+    "release": "4aabe2b00363bb2770e22808eb18d888e3788d0c",
+    "report": "docs/KitaAlef-GRADE-FIVE-CHEMISTRY-2026-12-20.md",
+    "evidence": "content/completion/grade-five-chemistry-dec20-live.json",
+    "snapshot": "content/completion/worksheet-eligible-status.json",
+    "remainingCells": 1178,
+    "pendingInspectionFile": "content/completion/grade-five-chemistry-dec20-live.json#activeInspectionPaths"
   }
 }
