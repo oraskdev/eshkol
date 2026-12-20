@@ -1,0 +1,5084 @@
+{
+  "mobileStoryNavigation": [
+    {
+      "hub": "/news",
+      "linked": "/news/library-of-congress-census-punch-cards",
+      "width": 320
+    },
+    {
+      "hub": "/ar/news",
+      "linked": "/ar/news/library-of-congress-census-punch-cards",
+      "width": 320
+    },
+    {
+      "hub": "/en/news",
+      "linked": "/en/news/library-of-congress-census-punch-cards",
+      "width": 320
+    },
+    {
+      "hub": "/ru/news",
+      "linked": "/ru/news/library-of-congress-census-punch-cards",
+      "width": 320
+    }
+  ],
+  "verifiedAt": "2026-12-20T10:58:21.257157+00:00",
+  "release": "eb330c3cf7db00c1d0d340a27fb92b52d8314461",
+  "deployment": {
+    "id": "dep-dcjqjtc9v7es73araf2g",
+    "status": "live",
+    "release": "eb330c3cf7db00c1d0d340a27fb92b52d8314461",
+    "startedAt": "2026-12-20T10:12:05.557528Z",
+    "finishedAt": "2026-12-20T10:29:44.647907Z"
+  },
+  "servedUTC": "Sun Dec 20 10:30:06 UTC 2026",
+  "priorRelease": "77735db84f015da7a5cdd74687e000505937436d",
+  "base": "0fab6a41225017198bc1cd68d93b81dcc9917941",
+  "pull": "https://github.com/oraskdev/eshkol/pull/670",
+  "ci": [
+    {
+      "__typename": "CheckRun",
+      "completedAt": "2026-12-20T10:11:39Z",
+      "conclusion": "SUCCESS",
+      "detailsUrl": "https://github.com/oraskdev/eshkol/actions/runs/50609780594/job/156163285937",
+      "name": "chromium",
+      "startedAt": "2026-12-20T09:50:51Z",
+      "status": "COMPLETED",
+      "workflowName": "Public browsing and installed PWA"
+    }
+  ],
+  "steps": [
+    {
+      "conclusion": "success",
+      "name": "Run npx prisma migrate deploy && npm run build && npx tsx scripts/editorial/publish-guides.ts",
+      "number": 7,
+      "status": "completed"
+    },
+    {
+      "conclusion": "success",
+      "name": "Run desktop, mobile and installed app journeys",
+      "number": 8,
+      "status": "completed"
+    }
+  ],
+  "localTests": {
+    "files": 164,
+    "passed": 1718,
+    "focused": 56,
+    "typecheck": "pass"
+  },
+  "syntheticCatalogPanel": [
+    {
+      "width": 320,
+      "overflow": 0,
+      "links": 4,
+      "keyboard": true
+    },
+    {
+      "width": 390,
+      "overflow": 0,
+      "links": 4,
+      "keyboard": true
+    },
+    {
+      "width": 430,
+      "overflow": 0,
+      "links": 4,
+      "keyboard": true
+    },
+    {
+      "width": 768,
+      "overflow": 0,
+      "links": 4,
+      "keyboard": true
+    },
+    {
+      "width": 1440,
+      "overflow": 0,
+      "links": 4,
+      "keyboard": true
+    }
+  ],
+  "before": {
+    "day": "2026-12-20",
+    "checked": "2026-12-20T09:41:59.180546+00:00",
+    "zone": "Asia/Jerusalem",
+    "rssAndSitemaps": {
+      "he": 10,
+      "en": 10,
+      "ar": 10,
+      "ru": 10
+    },
+    "missing": {
+      "he": [],
+      "en": [],
+      "ar": [],
+      "ru": []
+    },
+    "slugs": [
+      "boise-graduates-and-awards",
+      "boise-microscope-commercialization",
+      "clemson-student-benefits-desk",
+      "goldfarb-art-book-design",
+      "leeds-wikipedia-source-edit",
+      "pensacola-marine-engineering-labs",
+      "pensacola-shift-communication",
+      "safari-guide-two-audiences",
+      "three-summers-data-evidence",
+      "york-teaching-award-nominations"
+    ],
+    "matched": true
+  },
+  "after": {
+    "day": "2026-12-20",
+    "checked": "2026-12-20T10:30:21.669201+00:00",
+    "zone": "Asia/Jerusalem",
+    "rssAndSitemaps": {
+      "he": 10,
+      "en": 10,
+      "ar": 10,
+      "ru": 10
+    },
+    "missing": {
+      "he": [],
+      "en": [],
+      "ar": [],
+      "ru": []
+    },
+    "slugs": [
+      "boise-graduates-and-awards",
+      "boise-microscope-commercialization",
+      "clemson-student-benefits-desk",
+      "goldfarb-art-book-design",
+      "leeds-wikipedia-source-edit",
+      "pensacola-marine-engineering-labs",
+      "pensacola-shift-communication",
+      "safari-guide-two-audiences",
+      "three-summers-data-evidence",
+      "york-teaching-award-nominations"
+    ],
+    "matched": true
+  },
+  "dailyShortfall": {
+    "he": 0,
+    "en": 0,
+    "ar": 0,
+    "ru": 0
+  },
+  "articleReview": {
+    "checked": "2026-12-20T10:30:24.917942+00:00",
+    "held": [],
+    "rows": [
+      {
+        "modified": "2026-12-20T00:30:03.050Z",
+        "path": "/news/boise-graduates-and-awards",
+        "lang": "he",
+        "status": 200,
+        "author": "KitaAlef Team",
+        "published": "2026-12-20T00:30:02.259Z",
+        "selfCanonical": true,
+        "alternates": 5,
+        "rss": true,
+        "newsMaps": true,
+        "source": true,
+        "article": true,
+        "images": 3
+      },
+      {
+        "modified": "2026-12-20T00:30:05.741Z",
+        "path": "/news/pensacola-marine-engineering-labs",
+        "lang": "he",
+        "status": 200,
+        "author": "KitaAlef Team",
+        "published": "2026-12-20T00:30:02.259Z",
+        "selfCanonical": true,
+        "alternates": 5,
+        "rss": true,
+        "newsMaps": true,
+        "source": true,
+        "article": true,
+        "images": 3
+      },
+      {
+        "modified": "2026-12-20T00:30:10.839Z",
+        "path": "/news/goldfarb-art-book-design",
+        "lang": "he",
+        "status": 200,
+        "author": "KitaAlef Team",
+        "published": "2026-12-20T00:30:02.259Z",
+        "selfCanonical": true,
+        "alternates": 5,
+        "rss": true,
+        "newsMaps": true,
+        "source": true,
+        "article": true,
+        "images": 3
+      },
+      {
+        "modified": "2026-12-20T00:30:15.050Z",
+        "path": "/news/york-teaching-award-nominations",
+        "lang": "he",
+        "status": 200,
+        "author": "KitaAlef Team",
+        "published": "2026-12-20T00:30:02.259Z",
+        "selfCanonical": true,
+        "alternates": 5,
+        "rss": true,
+        "newsMaps": true,
+        "source": true,
+        "article": true,
+        "images": 3
+      },
+      {
+        "modified": "2026-12-20T00:30:16.543Z",
+        "path": "/news/boise-microscope-commercialization",
+        "lang": "he",
+        "status": 200,
+        "author": "KitaAlef Team",
+        "published": "2026-12-20T00:30:02.259Z",
+        "selfCanonical": true,
+        "alternates": 5,
+        "rss": true,
+        "newsMaps": true,
+        "source": true,
+        "article": true,
+        "images": 3
+      },
+      {
+        "modified": "2026-12-20T00:30:17.949Z",
+        "path": "/news/leeds-wikipedia-source-edit",
+        "lang": "he",
+        "status": 200,
+        "author": "KitaAlef Team",
+        "published": "2026-12-20T00:30:02.259Z",
+        "selfCanonical": true,
+        "alternates": 5,
+        "rss": true,
+        "newsMaps": true,
+        "source": true,
+        "article": true,
+        "images": 3
+      },
+      {
+        "modified": "2026-12-20T00:30:20.152Z",
+        "path": "/news/clemson-student-benefits-desk",
+        "lang": "he",
+        "status": 200,
+        "author": "KitaAlef Team",
+        "published": "2026-12-20T00:30:02.259Z",
+        "selfCanonical": true,
+        "alternates": 5,
+        "rss": true,
+        "newsMaps": true,
+        "source": true,
+        "article": true,
+        "images": 3
+      },
+      {
+        "modified": "2026-12-20T00:30:23.042Z",
+        "path": "/news/pensacola-shift-communication",
+        "lang": "he",
+        "status": 200,
+        "author": "KitaAlef Team",
+        "published": "2026-12-20T00:30:02.259Z",
+        "selfCanonical": true,
+        "alternates": 5,
+        "rss": true,
+        "newsMaps": true,
+        "source": true,
+        "article": true,
+        "images": 3
+      },
+      {
+        "modified": "2026-12-20T00:30:24.009Z",
+        "path": "/news/safari-guide-two-audiences",
+        "lang": "he",
+        "status": 200,
+        "author": "KitaAlef Team",
+        "published": "2026-12-20T00:30:02.259Z",
+        "selfCanonical": true,
+        "alternates": 5,
+        "rss": true,
+        "newsMaps": true,
+        "source": true,
+        "article": true,
+        "images": 3
+      },
+      {
+        "modified": "2026-12-20T01:10:14.146Z",
+        "path": "/news/three-summers-data-evidence",
+        "lang": "he",
+        "status": 200,
+        "author": "KitaAlef Team",
+        "published": "2026-12-20T01:10:12.844Z",
+        "selfCanonical": true,
+        "alternates": 5,
+        "rss": true,
+        "newsMaps": true,
+        "source": true,
+        "article": true,
+        "images": 3
+      },
+      {
+        "modified": "2026-12-20T00:30:03.050Z",
+        "path": "/ar/news/boise-graduates-and-awards",
+        "lang": "ar",
+        "status": 200,
+        "author": "KitaAlef Team",
+        "published": "2026-12-20T00:30:02.259Z",
+        "selfCanonical": true,
+        "alternates": 5,
+        "rss": true,
+        "newsMaps": true,
+        "source": true,
+        "article": true
+      },
+      {
+        "modified": "2026-12-20T00:30:05.741Z",
+        "path": "/ar/news/pensacola-marine-engineering-labs",
+        "lang": "ar",
+        "status": 200,
+        "author": "KitaAlef Team",
+        "published": "2026-12-20T00:30:02.259Z",
+        "selfCanonical": true,
+        "alternates": 5,
+        "rss": true,
+        "newsMaps": true,
+        "source": true,
+        "article": true
+      },
+      {
+        "modified": "2026-12-20T00:30:10.839Z",
+        "path": "/ar/news/goldfarb-art-book-design",
+        "lang": "ar",
+        "status": 200,
+        "author": "KitaAlef Team",
+        "published": "2026-12-20T00:30:02.259Z",
+        "selfCanonical": true,
+        "alternates": 5,
+        "rss": true,
+        "newsMaps": true,
+        "source": true,
+        "article": true
+      },
+      {
+        "modified": "2026-12-20T00:30:15.050Z",
+        "path": "/ar/news/york-teaching-award-nominations",
+        "lang": "ar",
+        "status": 200,
+        "author": "KitaAlef Team",
+        "published": "2026-12-20T00:30:02.259Z",
+        "selfCanonical": true,
+        "alternates": 5,
+        "rss": true,
+        "newsMaps": true,
+        "source": true,
+        "article": true
+      },
+      {
+        "modified": "2026-12-20T00:30:16.543Z",
+        "path": "/ar/news/boise-microscope-commercialization",
+        "lang": "ar",
+        "status": 200,
+        "author": "KitaAlef Team",
+        "published": "2026-12-20T00:30:02.259Z",
+        "selfCanonical": true,
+        "alternates": 5,
+        "rss": true,
+        "newsMaps": true,
+        "source": true,
+        "article": true
+      },
+      {
+        "modified": "2026-12-20T00:30:17.949Z",
+        "path": "/ar/news/leeds-wikipedia-source-edit",
+        "lang": "ar",
+        "status": 200,
+        "author": "KitaAlef Team",
+        "published": "2026-12-20T00:30:02.259Z",
+        "selfCanonical": true,
+        "alternates": 5,
+        "rss": true,
+        "newsMaps": true,
+        "source": true,
+        "article": true
+      },
+      {
+        "modified": "2026-12-20T00:30:20.152Z",
+        "path": "/ar/news/clemson-student-benefits-desk",
+        "lang": "ar",
+        "status": 200,
+        "author": "KitaAlef Team",
+        "published": "2026-12-20T00:30:02.259Z",
+        "selfCanonical": true,
+        "alternates": 5,
+        "rss": true,
+        "newsMaps": true,
+        "source": true,
+        "article": true
+      },
+      {
+        "modified": "2026-12-20T00:30:23.042Z",
+        "path": "/ar/news/pensacola-shift-communication",
+        "lang": "ar",
+        "status": 200,
+        "author": "KitaAlef Team",
+        "published": "2026-12-20T00:30:02.259Z",
+        "selfCanonical": true,
+        "alternates": 5,
+        "rss": true,
+        "newsMaps": true,
+        "source": true,
+        "article": true
+      },
+      {
+        "modified": "2026-12-20T00:30:24.009Z",
+        "path": "/ar/news/safari-guide-two-audiences",
+        "lang": "ar",
+        "status": 200,
+        "author": "KitaAlef Team",
+        "published": "2026-12-20T00:30:02.259Z",
+        "selfCanonical": true,
+        "alternates": 5,
+        "rss": true,
+        "newsMaps": true,
+        "source": true,
+        "article": true
+      },
+      {
+        "modified": "2026-12-20T01:10:14.146Z",
+        "path": "/ar/news/three-summers-data-evidence",
+        "lang": "ar",
+        "status": 200,
+        "author": "KitaAlef Team",
+        "published": "2026-12-20T01:10:12.844Z",
+        "selfCanonical": true,
+        "alternates": 5,
+        "rss": true,
+        "newsMaps": true,
+        "source": true,
+        "article": true
+      },
+      {
+        "modified": "2026-12-20T00:30:03.050Z",
+        "path": "/ru/news/boise-graduates-and-awards",
+        "lang": "ru",
+        "status": 200,
+        "author": "KitaAlef Team",
+        "published": "2026-12-20T00:30:02.259Z",
+        "selfCanonical": true,
+        "alternates": 5,
+        "rss": true,
+        "newsMaps": true,
+        "source": true,
+        "article": true
+      },
+      {
+        "modified": "2026-12-20T00:30:05.741Z",
+        "path": "/ru/news/pensacola-marine-engineering-labs",
+        "lang": "ru",
+        "status": 200,
+        "author": "KitaAlef Team",
+        "published": "2026-12-20T00:30:02.259Z",
+        "selfCanonical": true,
+        "alternates": 5,
+        "rss": true,
+        "newsMaps": true,
+        "source": true,
+        "article": true
+      },
+      {
+        "modified": "2026-12-20T00:30:10.839Z",
+        "path": "/ru/news/goldfarb-art-book-design",
+        "lang": "ru",
+        "status": 200,
+        "author": "KitaAlef Team",
+        "published": "2026-12-20T00:30:02.259Z",
+        "selfCanonical": true,
+        "alternates": 5,
+        "rss": true,
+        "newsMaps": true,
+        "source": true,
+        "article": true
+      },
+      {
+        "modified": "2026-12-20T00:30:15.050Z",
+        "path": "/ru/news/york-teaching-award-nominations",
+        "lang": "ru",
+        "status": 200,
+        "author": "KitaAlef Team",
+        "published": "2026-12-20T00:30:02.259Z",
+        "selfCanonical": true,
+        "alternates": 5,
+        "rss": true,
+        "newsMaps": true,
+        "source": true,
+        "article": true
+      },
+      {
+        "modified": "2026-12-20T00:30:16.543Z",
+        "path": "/ru/news/boise-microscope-commercialization",
+        "lang": "ru",
+        "status": 200,
+        "author": "KitaAlef Team",
+        "published": "2026-12-20T00:30:02.259Z",
+        "selfCanonical": true,
+        "alternates": 5,
+        "rss": true,
+        "newsMaps": true,
+        "source": true,
+        "article": true
+      },
+      {
+        "modified": "2026-12-20T00:30:17.949Z",
+        "path": "/ru/news/leeds-wikipedia-source-edit",
+        "lang": "ru",
+        "status": 200,
+        "author": "KitaAlef Team",
+        "published": "2026-12-20T00:30:02.259Z",
+        "selfCanonical": true,
+        "alternates": 5,
+        "rss": true,
+        "newsMaps": true,
+        "source": true,
+        "article": true
+      },
+      {
+        "modified": "2026-12-20T00:30:20.152Z",
+        "path": "/ru/news/clemson-student-benefits-desk",
+        "lang": "ru",
+        "status": 200,
+        "author": "KitaAlef Team",
+        "published": "2026-12-20T00:30:02.259Z",
+        "selfCanonical": true,
+        "alternates": 5,
+        "rss": true,
+        "newsMaps": true,
+        "source": true,
+        "article": true
+      },
+      {
+        "modified": "2026-12-20T00:30:23.042Z",
+        "path": "/ru/news/pensacola-shift-communication",
+        "lang": "ru",
+        "status": 200,
+        "author": "KitaAlef Team",
+        "published": "2026-12-20T00:30:02.259Z",
+        "selfCanonical": true,
+        "alternates": 5,
+        "rss": true,
+        "newsMaps": true,
+        "source": true,
+        "article": true
+      },
+      {
+        "modified": "2026-12-20T00:30:24.009Z",
+        "path": "/ru/news/safari-guide-two-audiences",
+        "lang": "ru",
+        "status": 200,
+        "author": "KitaAlef Team",
+        "published": "2026-12-20T00:30:02.259Z",
+        "selfCanonical": true,
+        "alternates": 5,
+        "rss": true,
+        "newsMaps": true,
+        "source": true,
+        "article": true
+      },
+      {
+        "modified": "2026-12-20T01:10:14.146Z",
+        "path": "/ru/news/three-summers-data-evidence",
+        "lang": "ru",
+        "status": 200,
+        "author": "KitaAlef Team",
+        "published": "2026-12-20T01:10:12.844Z",
+        "selfCanonical": true,
+        "alternates": 5,
+        "rss": true,
+        "newsMaps": true,
+        "source": true,
+        "article": true
+      },
+      {
+        "modified": "2026-12-20T00:30:03.050Z",
+        "path": "/en/news/boise-graduates-and-awards",
+        "lang": "en",
+        "status": 200,
+        "author": "KitaAlef Team",
+        "published": "2026-12-20T00:30:02.259Z",
+        "selfCanonical": true,
+        "alternates": 5,
+        "rss": true,
+        "newsMaps": true,
+        "source": true,
+        "article": true
+      },
+      {
+        "modified": "2026-12-20T00:30:05.741Z",
+        "path": "/en/news/pensacola-marine-engineering-labs",
+        "lang": "en",
+        "status": 200,
+        "author": "KitaAlef Team",
+        "published": "2026-12-20T00:30:02.259Z",
+        "selfCanonical": true,
+        "alternates": 5,
+        "rss": true,
+        "newsMaps": true,
+        "source": true,
+        "article": true
+      },
+      {
+        "modified": "2026-12-20T00:30:10.839Z",
+        "path": "/en/news/goldfarb-art-book-design",
+        "lang": "en",
+        "status": 200,
+        "author": "KitaAlef Team",
+        "published": "2026-12-20T00:30:02.259Z",
+        "selfCanonical": true,
+        "alternates": 5,
+        "rss": true,
+        "newsMaps": true,
+        "source": true,
+        "article": true
+      },
+      {
+        "modified": "2026-12-20T00:30:15.050Z",
+        "path": "/en/news/york-teaching-award-nominations",
+        "lang": "en",
+        "status": 200,
+        "author": "KitaAlef Team",
+        "published": "2026-12-20T00:30:02.259Z",
+        "selfCanonical": true,
+        "alternates": 5,
+        "rss": true,
+        "newsMaps": true,
+        "source": true,
+        "article": true
+      },
+      {
+        "modified": "2026-12-20T00:30:16.543Z",
+        "path": "/en/news/boise-microscope-commercialization",
+        "lang": "en",
+        "status": 200,
+        "author": "KitaAlef Team",
+        "published": "2026-12-20T00:30:02.259Z",
+        "selfCanonical": true,
+        "alternates": 5,
+        "rss": true,
+        "newsMaps": true,
+        "source": true,
+        "article": true
+      },
+      {
+        "modified": "2026-12-20T00:30:17.949Z",
+        "path": "/en/news/leeds-wikipedia-source-edit",
+        "lang": "en",
+        "status": 200,
+        "author": "KitaAlef Team",
+        "published": "2026-12-20T00:30:02.259Z",
+        "selfCanonical": true,
+        "alternates": 5,
+        "rss": true,
+        "newsMaps": true,
+        "source": true,
+        "article": true
+      },
+      {
+        "modified": "2026-12-20T00:30:20.152Z",
+        "path": "/en/news/clemson-student-benefits-desk",
+        "lang": "en",
+        "status": 200,
+        "author": "KitaAlef Team",
+        "published": "2026-12-20T00:30:02.259Z",
+        "selfCanonical": true,
+        "alternates": 5,
+        "rss": true,
+        "newsMaps": true,
+        "source": true,
+        "article": true
+      },
+      {
+        "modified": "2026-12-20T00:30:23.042Z",
+        "path": "/en/news/pensacola-shift-communication",
+        "lang": "en",
+        "status": 200,
+        "author": "KitaAlef Team",
+        "published": "2026-12-20T00:30:02.259Z",
+        "selfCanonical": true,
+        "alternates": 5,
+        "rss": true,
+        "newsMaps": true,
+        "source": true,
+        "article": true
+      },
+      {
+        "modified": "2026-12-20T00:30:24.009Z",
+        "path": "/en/news/safari-guide-two-audiences",
+        "lang": "en",
+        "status": 200,
+        "author": "KitaAlef Team",
+        "published": "2026-12-20T00:30:02.259Z",
+        "selfCanonical": true,
+        "alternates": 5,
+        "rss": true,
+        "newsMaps": true,
+        "source": true,
+        "article": true
+      },
+      {
+        "modified": "2026-12-20T01:10:14.146Z",
+        "path": "/en/news/three-summers-data-evidence",
+        "lang": "en",
+        "status": 200,
+        "author": "KitaAlef Team",
+        "published": "2026-12-20T01:10:12.844Z",
+        "selfCanonical": true,
+        "alternates": 5,
+        "rss": true,
+        "newsMaps": true,
+        "source": true,
+        "article": true
+      }
+    ]
+  },
+  "images": {
+    "boise-graduates-and-awards": {
+      "urls": [
+        "https://kitaalef.com/media/editorial/boise-graduates-and-awards/wide.webp?v=c1",
+        "https://kitaalef.com/media/editorial/boise-graduates-and-awards/standard.webp?v=c1",
+        "https://kitaalef.com/media/editorial/boise-graduates-and-awards/square.webp?v=c1"
+      ],
+      "watermarkErrors": [
+        7.36,
+        7.38,
+        7.39
+      ],
+      "digests": [
+        "a8530a594dedafa5080ca80dcd324c22778a1c1361ca12e57b3f135269ba7e34",
+        "dc2904da56bb4fdf9c8d4c6b11b243e83439e9db4f729106c0a2a792932998e2",
+        "f38946124ede58e9832f5ee61ad0651ce76fc8b4131bdf498c8c64697f0c7a82"
+      ]
+    },
+    "pensacola-marine-engineering-labs": {
+      "urls": [
+        "https://kitaalef.com/media/editorial/pensacola-marine-engineering-labs/wide.webp?v=c1",
+        "https://kitaalef.com/media/editorial/pensacola-marine-engineering-labs/standard.webp?v=c1",
+        "https://kitaalef.com/media/editorial/pensacola-marine-engineering-labs/square.webp?v=c1"
+      ],
+      "watermarkErrors": [
+        7.23,
+        7.17,
+        7.22
+      ],
+      "digests": [
+        "40bb5d660bbce39833b8d1f6b83d46c6fc58e9e4d760e76e856eb374b8cc689b",
+        "a9ffb8f3311d202d30572ed38292d5eba70755639d63a57b4c05b2544632b59b",
+        "c9f52df97cb901d79634cedb0715759372e123a408e07fc580e1f3de0aad343f"
+      ]
+    },
+    "goldfarb-art-book-design": {
+      "urls": [
+        "https://kitaalef.com/media/editorial/goldfarb-art-book-design/wide.webp?v=c1",
+        "https://kitaalef.com/media/editorial/goldfarb-art-book-design/standard.webp?v=c1",
+        "https://kitaalef.com/media/editorial/goldfarb-art-book-design/square.webp?v=c1"
+      ],
+      "watermarkErrors": [
+        7.54,
+        7.61,
+        7.62
+      ],
+      "digests": [
+        "c9fa896a24f2334c560024601cdf321c9e180ca90601e84c877f8cfd1d89b8a7",
+        "d0bc0d5eba0163c7df2c6b95569608ab38ca85a5b8eb6be767798122ff34c152",
+        "37ace5e84121508364576cc3309ce390eee47ed9638cbc358860d856e3acc2c4"
+      ]
+    },
+    "york-teaching-award-nominations": {
+      "urls": [
+        "https://kitaalef.com/media/editorial/york-teaching-award-nominations/wide.webp?v=c1",
+        "https://kitaalef.com/media/editorial/york-teaching-award-nominations/standard.webp?v=c1",
+        "https://kitaalef.com/media/editorial/york-teaching-award-nominations/square.webp?v=c1"
+      ],
+      "watermarkErrors": [
+        7.22,
+        7.24,
+        7.17
+      ],
+      "digests": [
+        "a8328e7d5f8519a232a59fd6a3635ba2391cf35ba035c1c6cfad2a422ada95e9",
+        "9c69d2f995fa7ae67601d509e1b20ae1e04f8a637b30e4a1dcbb5aea162cbdb0",
+        "19525a7250048b4abdc9637bb97f39a1dfc2db1405288396fc8a3f7e03204022"
+      ]
+    },
+    "boise-microscope-commercialization": {
+      "urls": [
+        "https://kitaalef.com/media/editorial/boise-microscope-commercialization/wide.webp?v=c1",
+        "https://kitaalef.com/media/editorial/boise-microscope-commercialization/standard.webp?v=c1",
+        "https://kitaalef.com/media/editorial/boise-microscope-commercialization/square.webp?v=c1"
+      ],
+      "watermarkErrors": [
+        7.41,
+        7.4,
+        7.32
+      ],
+      "digests": [
+        "0d28866777a632998053103d6bdec14351521696c8fac739c4b0fadef87ce7b6",
+        "1ca0884c87e3076add36f6f5611c28035738b8ed7513261cd257851877cb9948",
+        "d4e19d93fde2205343e169af045ee9ae65a6869560f5345e315cf07618de1279"
+      ]
+    },
+    "leeds-wikipedia-source-edit": {
+      "urls": [
+        "https://kitaalef.com/media/editorial/leeds-wikipedia-source-edit/wide.webp?v=c1",
+        "https://kitaalef.com/media/editorial/leeds-wikipedia-source-edit/standard.webp?v=c1",
+        "https://kitaalef.com/media/editorial/leeds-wikipedia-source-edit/square.webp?v=c1"
+      ],
+      "watermarkErrors": [
+        7.45,
+        7.26,
+        7.22
+      ],
+      "digests": [
+        "0f5bd9ef87ed2e18efb03061192f92ac21ee29ac2be49f4962015f95bfb4a116",
+        "5b57a3123814886263345dd647e2e144c62b5331e1d317d010d8fee552a7752a",
+        "aa5e2c46fd5666124adcd3cd68c4dba5d79af617a94ffcdc5c1f937712a6ebe4"
+      ]
+    },
+    "clemson-student-benefits-desk": {
+      "urls": [
+        "https://kitaalef.com/media/editorial/clemson-student-benefits-desk/wide.webp?v=c1",
+        "https://kitaalef.com/media/editorial/clemson-student-benefits-desk/standard.webp?v=c1",
+        "https://kitaalef.com/media/editorial/clemson-student-benefits-desk/square.webp?v=c1"
+      ],
+      "watermarkErrors": [
+        7.46,
+        7.37,
+        7.46
+      ],
+      "digests": [
+        "bffa934e56dd214d0048b2eac2b8db69ffb52bdafd559b54241979a45fc2ce7d",
+        "ce31a498314ae48bfd074969f17067024240b52b695d450915fe33b9e854bcca",
+        "53b36b432aecc33d9b6e625472d4cce6099075f109ab19686f2c3b8b593483a3"
+      ]
+    },
+    "pensacola-shift-communication": {
+      "urls": [
+        "https://kitaalef.com/media/editorial/pensacola-shift-communication/wide.webp?v=c1",
+        "https://kitaalef.com/media/editorial/pensacola-shift-communication/standard.webp?v=c1",
+        "https://kitaalef.com/media/editorial/pensacola-shift-communication/square.webp?v=c1"
+      ],
+      "watermarkErrors": [
+        7.41,
+        7.4,
+        7.35
+      ],
+      "digests": [
+        "18488bca17ec79b21a788b9ecc3caeadce490be469c291712fd6a22cd9e61a74",
+        "899946c207da3bd6cebfbc88d08a9438aa1e5d5e84d48e2f7e82f4096027d3b1",
+        "c7c04ed51b06e7f86356db3fafb86581ce7f29ddf35e5679511603843b2d067f"
+      ]
+    },
+    "safari-guide-two-audiences": {
+      "urls": [
+        "https://kitaalef.com/media/editorial/safari-guide-two-audiences/wide.webp?v=c1",
+        "https://kitaalef.com/media/editorial/safari-guide-two-audiences/standard.webp?v=c1",
+        "https://kitaalef.com/media/editorial/safari-guide-two-audiences/square.webp?v=c1"
+      ],
+      "watermarkErrors": [
+        7.59,
+        7.58,
+        7.58
+      ],
+      "digests": [
+        "205c83d099e08a5432377dcbb7b5e9ae8769d65ef2b40a2e447bcdd0c43ef55a",
+        "7d30afbc50b26090d7e242708cc14087ab573dabcf89e609582eed904e7fd2dd",
+        "e10671de440890236ca50524e3dc09fa4b2d98fcd6095a2f91bfa71862b07253"
+      ]
+    },
+    "three-summers-data-evidence": {
+      "urls": [
+        "https://kitaalef.com/media/editorial/three-summers-data-evidence/wide.webp?v=c1",
+        "https://kitaalef.com/media/editorial/three-summers-data-evidence/standard.webp?v=c1",
+        "https://kitaalef.com/media/editorial/three-summers-data-evidence/square.webp?v=c1"
+      ],
+      "watermarkErrors": [
+        7.41,
+        7.19,
+        7.29
+      ],
+      "digests": [
+        "b6919a567d2f79e80e2b0d4f54e8d2839a75740d2bb6a64b3a0bdf7ed6d1bdac",
+        "2dabb6849bdfa55646d6cf50fb684b3ce337be3f601c8c7ca56bac09d17a854f",
+        "55b4dacea895824417228ee4e2a29894c373784d4c4a1ad102b2277dd36b3c3c"
+      ]
+    }
+  },
+  "search": [
+    {
+      "query": "/news?q=3428",
+      "target": "/news/boise-graduates-and-awards",
+      "found": true,
+      "canonical": true,
+      "noindex": true
+    },
+    {
+      "query": "/ar/news?q=%D9%A2%D9%A7%D9%A3%D9%A7",
+      "target": "/ar/news/boise-graduates-and-awards",
+      "found": true,
+      "canonical": true,
+      "noindex": true
+    },
+    {
+      "query": "/ar/news?q=%DB%B3%D9%AC%DB%B4%DB%B2%DB%B8",
+      "target": "/ar/news/boise-graduates-and-awards",
+      "found": true,
+      "canonical": true,
+      "noindex": true
+    },
+    {
+      "query": "/ru/news?q=2+737",
+      "target": "/ru/news/boise-graduates-and-awards",
+      "found": true,
+      "canonical": true,
+      "noindex": true
+    },
+    {
+      "query": "/en/news?q=summer+internships",
+      "target": "/en/news/three-summers-data-evidence",
+      "found": true,
+      "canonical": true,
+      "noindex": true
+    },
+    {
+      "query": "/ru/news?q=%D1%81%D1%82%D0%B0%D0%B6%D0%B8%D1%80%D0%BE%D0%B2%D0%BA%D0%B8",
+      "target": "/ru/news/three-summers-data-evidence",
+      "found": true,
+      "canonical": true,
+      "noindex": true
+    },
+    {
+      "query": "/news?q=%D7%94%D7%AA%D7%9E%D7%97%D7%95%D7%99%D7%95%D7%AA",
+      "target": "/news/three-summers-data-evidence",
+      "found": true,
+      "canonical": true,
+      "noindex": true
+    }
+  ],
+  "newsArchiveRevisions": {
+    "/news": "2026-12-20",
+    "/ar/news": "2026-12-20",
+    "/en/news": "2026-12-20",
+    "/ru/news": "2026-12-20"
+  },
+  "ui": {
+    "results": [
+      {
+        "route": "/news",
+        "width": 320,
+        "lang": "he",
+        "overflow": 0,
+        "links": 8,
+        "voteOutcomes": 7,
+        "surveyOpened": 4,
+        "sample": {
+          "keyboard": true,
+          "estimate": 60,
+          "heading": "פעילות בכיתה · כמה ספרי שירה יש בספרייה?"
+        }
+      },
+      {
+        "route": "/news/boise-graduates-and-awards",
+        "width": 320,
+        "lang": "he",
+        "overflow": 0,
+        "links": 8
+      },
+      {
+        "route": "/ar/news",
+        "width": 320,
+        "lang": "ar",
+        "overflow": 0,
+        "links": 8,
+        "voteOutcomes": 7,
+        "surveyOpened": 4,
+        "sample": {
+          "keyboard": true,
+          "estimate": 60,
+          "heading": "نشاط صفي · كم ديوان شعر في المكتبة؟"
+        }
+      },
+      {
+        "route": "/ar/news/boise-graduates-and-awards",
+        "width": 320,
+        "lang": "ar",
+        "overflow": 0,
+        "links": 8
+      },
+      {
+        "route": "/en/news",
+        "width": 320,
+        "lang": "en",
+        "overflow": 0,
+        "links": 8,
+        "voteOutcomes": 7,
+        "surveyOpened": 4,
+        "sample": {
+          "keyboard": true,
+          "estimate": 60,
+          "heading": "Classroom activity · How many poetry books are in the library?"
+        }
+      },
+      {
+        "route": "/en/news/boise-graduates-and-awards",
+        "width": 320,
+        "lang": "en",
+        "overflow": 0,
+        "links": 8
+      },
+      {
+        "route": "/ru/news",
+        "width": 320,
+        "lang": "ru",
+        "overflow": 0,
+        "links": 8,
+        "voteOutcomes": 7,
+        "surveyOpened": 4,
+        "sample": {
+          "keyboard": true,
+          "estimate": 60,
+          "heading": "Задание для класса · Сколько в библиотеке сборников стихов?"
+        }
+      },
+      {
+        "route": "/ru/news/boise-graduates-and-awards",
+        "width": 320,
+        "lang": "ru",
+        "overflow": 0,
+        "links": 8
+      },
+      {
+        "route": "/news",
+        "width": 390,
+        "lang": "he",
+        "overflow": 0,
+        "links": 8,
+        "voteOutcomes": 7,
+        "surveyOpened": 4,
+        "sample": {
+          "keyboard": true,
+          "estimate": 60,
+          "heading": "פעילות בכיתה · כמה ספרי שירה יש בספרייה?"
+        }
+      },
+      {
+        "route": "/news/boise-graduates-and-awards",
+        "width": 390,
+        "lang": "he",
+        "overflow": 0,
+        "links": 8
+      },
+      {
+        "route": "/ar/news",
+        "width": 390,
+        "lang": "ar",
+        "overflow": 0,
+        "links": 8,
+        "voteOutcomes": 7,
+        "surveyOpened": 4,
+        "sample": {
+          "keyboard": true,
+          "estimate": 60,
+          "heading": "نشاط صفي · كم ديوان شعر في المكتبة؟"
+        }
+      },
+      {
+        "route": "/ar/news/boise-graduates-and-awards",
+        "width": 390,
+        "lang": "ar",
+        "overflow": 0,
+        "links": 8
+      },
+      {
+        "route": "/en/news",
+        "width": 390,
+        "lang": "en",
+        "overflow": 0,
+        "links": 8,
+        "voteOutcomes": 7,
+        "surveyOpened": 4,
+        "sample": {
+          "keyboard": true,
+          "estimate": 60,
+          "heading": "Classroom activity · How many poetry books are in the library?"
+        }
+      },
+      {
+        "route": "/en/news/boise-graduates-and-awards",
+        "width": 390,
+        "lang": "en",
+        "overflow": 0,
+        "links": 8
+      },
+      {
+        "route": "/ru/news",
+        "width": 390,
+        "lang": "ru",
+        "overflow": 0,
+        "links": 8,
+        "voteOutcomes": 7,
+        "surveyOpened": 4,
+        "sample": {
+          "keyboard": true,
+          "estimate": 60,
+          "heading": "Задание для класса · Сколько в библиотеке сборников стихов?"
+        }
+      },
+      {
+        "route": "/ru/news/boise-graduates-and-awards",
+        "width": 390,
+        "lang": "ru",
+        "overflow": 0,
+        "links": 8
+      },
+      {
+        "route": "/news",
+        "width": 430,
+        "lang": "he",
+        "overflow": 0,
+        "links": 8,
+        "voteOutcomes": 7,
+        "surveyOpened": 4,
+        "sample": {
+          "keyboard": true,
+          "estimate": 60,
+          "heading": "פעילות בכיתה · כמה ספרי שירה יש בספרייה?"
+        }
+      },
+      {
+        "route": "/news/boise-graduates-and-awards",
+        "width": 430,
+        "lang": "he",
+        "overflow": 0,
+        "links": 8
+      },
+      {
+        "route": "/ar/news",
+        "width": 430,
+        "lang": "ar",
+        "overflow": 0,
+        "links": 8,
+        "voteOutcomes": 7,
+        "surveyOpened": 4,
+        "sample": {
+          "keyboard": true,
+          "estimate": 60,
+          "heading": "نشاط صفي · كم ديوان شعر في المكتبة؟"
+        }
+      },
+      {
+        "route": "/ar/news/boise-graduates-and-awards",
+        "width": 430,
+        "lang": "ar",
+        "overflow": 0,
+        "links": 8
+      },
+      {
+        "route": "/en/news",
+        "width": 430,
+        "lang": "en",
+        "overflow": 0,
+        "links": 8,
+        "voteOutcomes": 7,
+        "surveyOpened": 4,
+        "sample": {
+          "keyboard": true,
+          "estimate": 60,
+          "heading": "Classroom activity · How many poetry books are in the library?"
+        }
+      },
+      {
+        "route": "/en/news/boise-graduates-and-awards",
+        "width": 430,
+        "lang": "en",
+        "overflow": 0,
+        "links": 8
+      },
+      {
+        "route": "/ru/news",
+        "width": 430,
+        "lang": "ru",
+        "overflow": 0,
+        "links": 8,
+        "voteOutcomes": 7,
+        "surveyOpened": 4,
+        "sample": {
+          "keyboard": true,
+          "estimate": 60,
+          "heading": "Задание для класса · Сколько в библиотеке сборников стихов?"
+        }
+      },
+      {
+        "route": "/ru/news/boise-graduates-and-awards",
+        "width": 430,
+        "lang": "ru",
+        "overflow": 0,
+        "links": 8
+      },
+      {
+        "route": "/news",
+        "width": 768,
+        "lang": "he",
+        "overflow": 0,
+        "links": 8,
+        "voteOutcomes": 7,
+        "surveyOpened": 4,
+        "sample": {
+          "keyboard": true,
+          "estimate": 60,
+          "heading": "פעילות בכיתה · כמה ספרי שירה יש בספרייה?"
+        }
+      },
+      {
+        "route": "/news/boise-graduates-and-awards",
+        "width": 768,
+        "lang": "he",
+        "overflow": 0,
+        "links": 8
+      },
+      {
+        "route": "/ar/news",
+        "width": 768,
+        "lang": "ar",
+        "overflow": 0,
+        "links": 8,
+        "voteOutcomes": 7,
+        "surveyOpened": 4,
+        "sample": {
+          "keyboard": true,
+          "estimate": 60,
+          "heading": "نشاط صفي · كم ديوان شعر في المكتبة؟"
+        }
+      },
+      {
+        "route": "/ar/news/boise-graduates-and-awards",
+        "width": 768,
+        "lang": "ar",
+        "overflow": 0,
+        "links": 8
+      },
+      {
+        "route": "/en/news",
+        "width": 768,
+        "lang": "en",
+        "overflow": 0,
+        "links": 8,
+        "voteOutcomes": 7,
+        "surveyOpened": 4,
+        "sample": {
+          "keyboard": true,
+          "estimate": 60,
+          "heading": "Classroom activity · How many poetry books are in the library?"
+        }
+      },
+      {
+        "route": "/en/news/boise-graduates-and-awards",
+        "width": 768,
+        "lang": "en",
+        "overflow": 0,
+        "links": 8
+      },
+      {
+        "route": "/ru/news",
+        "width": 768,
+        "lang": "ru",
+        "overflow": 0,
+        "links": 8,
+        "voteOutcomes": 7,
+        "surveyOpened": 4,
+        "sample": {
+          "keyboard": true,
+          "estimate": 60,
+          "heading": "Задание для класса · Сколько в библиотеке сборников стихов?"
+        }
+      },
+      {
+        "route": "/ru/news/boise-graduates-and-awards",
+        "width": 768,
+        "lang": "ru",
+        "overflow": 0,
+        "links": 8
+      },
+      {
+        "route": "/news",
+        "width": 1440,
+        "lang": "he",
+        "overflow": 0,
+        "links": 8,
+        "voteOutcomes": 7,
+        "surveyOpened": 4,
+        "sample": {
+          "keyboard": true,
+          "estimate": 60,
+          "heading": "פעילות בכיתה · כמה ספרי שירה יש בספרייה?"
+        }
+      },
+      {
+        "route": "/news/boise-graduates-and-awards",
+        "width": 1440,
+        "lang": "he",
+        "overflow": 0,
+        "links": 8
+      },
+      {
+        "route": "/ar/news",
+        "width": 1440,
+        "lang": "ar",
+        "overflow": 0,
+        "links": 8,
+        "voteOutcomes": 7,
+        "surveyOpened": 4,
+        "sample": {
+          "keyboard": true,
+          "estimate": 60,
+          "heading": "نشاط صفي · كم ديوان شعر في المكتبة؟"
+        }
+      },
+      {
+        "route": "/ar/news/boise-graduates-and-awards",
+        "width": 1440,
+        "lang": "ar",
+        "overflow": 0,
+        "links": 8
+      },
+      {
+        "route": "/en/news",
+        "width": 1440,
+        "lang": "en",
+        "overflow": 0,
+        "links": 8,
+        "voteOutcomes": 7,
+        "surveyOpened": 4,
+        "sample": {
+          "keyboard": true,
+          "estimate": 60,
+          "heading": "Classroom activity · How many poetry books are in the library?"
+        }
+      },
+      {
+        "route": "/en/news/boise-graduates-and-awards",
+        "width": 1440,
+        "lang": "en",
+        "overflow": 0,
+        "links": 8
+      },
+      {
+        "route": "/ru/news",
+        "width": 1440,
+        "lang": "ru",
+        "overflow": 0,
+        "links": 8,
+        "voteOutcomes": 7,
+        "surveyOpened": 4,
+        "sample": {
+          "keyboard": true,
+          "estimate": 60,
+          "heading": "Задание для класса · Сколько в библиотеке сборников стихов?"
+        }
+      },
+      {
+        "route": "/ru/news/boise-graduates-and-awards",
+        "width": 1440,
+        "lang": "ru",
+        "overflow": 0,
+        "links": 8
+      }
+    ],
+    "axe": [
+      {
+        "route": "/news",
+        "passes": 30,
+        "violations": [],
+        "manual": [
+          "color-contrast",
+          "label-content-name-mismatch"
+        ]
+      },
+      {
+        "route": "/news/boise-graduates-and-awards",
+        "passes": 26,
+        "violations": [],
+        "manual": [
+          "color-contrast",
+          "label-content-name-mismatch"
+        ]
+      },
+      {
+        "route": "/ar/news",
+        "passes": 30,
+        "violations": [],
+        "manual": [
+          "color-contrast",
+          "label-content-name-mismatch"
+        ]
+      },
+      {
+        "route": "/ar/news/boise-graduates-and-awards",
+        "passes": 23,
+        "violations": [],
+        "manual": [
+          "color-contrast",
+          "label-content-name-mismatch"
+        ]
+      },
+      {
+        "route": "/en/news",
+        "passes": 30,
+        "violations": [],
+        "manual": [
+          "color-contrast",
+          "label-content-name-mismatch"
+        ]
+      },
+      {
+        "route": "/en/news/boise-graduates-and-awards",
+        "passes": 23,
+        "violations": [],
+        "manual": [
+          "color-contrast",
+          "label-content-name-mismatch"
+        ]
+      },
+      {
+        "route": "/ru/news",
+        "passes": 30,
+        "violations": [],
+        "manual": [
+          "color-contrast",
+          "label-content-name-mismatch"
+        ]
+      },
+      {
+        "route": "/ru/news/boise-graduates-and-awards",
+        "passes": 23,
+        "violations": [],
+        "manual": [
+          "color-contrast",
+          "label-content-name-mismatch"
+        ]
+      }
+    ]
+  },
+  "homepage": [
+    {
+      "width": 320,
+      "counters": [
+        "2,068",
+        "5,941",
+        "2,260",
+        "400",
+        "60"
+      ],
+      "overflow": false,
+      "axe": [],
+      "visible": [
+        true,
+        true,
+        true,
+        true,
+        true
+      ]
+    },
+    {
+      "width": 390,
+      "counters": [
+        "2,068",
+        "5,941",
+        "2,260",
+        "400",
+        "60"
+      ],
+      "overflow": false,
+      "axe": [],
+      "visible": [
+        true,
+        true,
+        true,
+        true,
+        true
+      ]
+    },
+    {
+      "width": 430,
+      "counters": [
+        "2,068",
+        "5,941",
+        "2,260",
+        "400",
+        "60"
+      ],
+      "overflow": false,
+      "axe": [],
+      "visible": [
+        true,
+        true,
+        true,
+        true,
+        true
+      ]
+    },
+    {
+      "width": 768,
+      "counters": [
+        "2,068",
+        "5,941",
+        "2,260",
+        "400",
+        "60"
+      ],
+      "overflow": false,
+      "axe": [],
+      "visible": [
+        true,
+        true,
+        true,
+        true,
+        true
+      ]
+    },
+    {
+      "width": 1440,
+      "counters": [
+        "2,068",
+        "5,941",
+        "2,260",
+        "400",
+        "60"
+      ],
+      "overflow": false,
+      "axe": [],
+      "visible": [
+        true,
+        true,
+        true,
+        true,
+        true
+      ]
+    }
+  ],
+  "maps": [
+    {
+      "url": "https://kitaalef.com/sitemap.xml",
+      "result": "pass"
+    },
+    {
+      "url": "https://kitaalef.com/sitemaps/site.xml",
+      "entries": 27,
+      "result": "pass"
+    },
+    {
+      "url": "https://kitaalef.com/sitemaps/learning.xml",
+      "entries": 2069,
+      "result": "pass"
+    },
+    {
+      "url": "https://kitaalef.com/sitemaps/worksheets.xml",
+      "entries": 6073,
+      "result": "pass"
+    },
+    {
+      "url": "https://kitaalef.com/sitemaps/kindergarten.xml",
+      "entries": 402,
+      "result": "pass"
+    },
+    {
+      "url": "https://kitaalef.com/sitemaps/teachers.xml",
+      "entries": 7,
+      "result": "pass"
+    },
+    {
+      "url": "https://kitaalef.com/sitemaps/parents.xml",
+      "entries": 9,
+      "result": "pass"
+    },
+    {
+      "url": "https://kitaalef.com/sitemaps/students.xml",
+      "entries": 1,
+      "result": "pass"
+    },
+    {
+      "url": "https://kitaalef.com/sitemaps/exams.xml",
+      "entries": 2,
+      "result": "pass"
+    },
+    {
+      "url": "https://kitaalef.com/sitemaps/games.xml",
+      "entries": 61,
+      "result": "pass"
+    },
+    {
+      "url": "https://kitaalef.com/sitemaps/tools.xml",
+      "entries": 272,
+      "result": "pass"
+    },
+    {
+      "url": "https://kitaalef.com/sitemaps/calendar.xml",
+      "entries": 301,
+      "result": "pass"
+    },
+    {
+      "url": "https://kitaalef.com/sitemaps/magazine.xml",
+      "entries": 2260,
+      "result": "pass"
+    },
+    {
+      "url": "https://kitaalef.com/sitemaps/news.xml",
+      "entries": 203,
+      "result": "pass"
+    },
+    {
+      "url": "https://kitaalef.com/sitemaps/recent-news.xml",
+      "entries": 48,
+      "result": "pass"
+    },
+    {
+      "url": "https://kitaalef.com/sitemaps/languages.xml",
+      "entries": 15,
+      "result": "pass"
+    }
+  ],
+  "inventory": {
+    "checked": "2026-12-20T10:30:43.076233+00:00",
+    "release": "eb330c3cf7db00c1d0d340a27fb92b52d8314461",
+    "distinct": 11702,
+    "files": {
+      "https://kitaalef.com/sitemaps/site.xml": 27,
+      "https://kitaalef.com/sitemaps/learning.xml": 2069,
+      "https://kitaalef.com/sitemaps/worksheets.xml": 6073,
+      "https://kitaalef.com/sitemaps/kindergarten.xml": 402,
+      "https://kitaalef.com/sitemaps/teachers.xml": 7,
+      "https://kitaalef.com/sitemaps/parents.xml": 9,
+      "https://kitaalef.com/sitemaps/students.xml": 1,
+      "https://kitaalef.com/sitemaps/exams.xml": 2,
+      "https://kitaalef.com/sitemaps/games.xml": 61,
+      "https://kitaalef.com/sitemaps/tools.xml": 272,
+      "https://kitaalef.com/sitemaps/calendar.xml": 301,
+      "https://kitaalef.com/sitemaps/magazine.xml": 2260,
+      "https://kitaalef.com/sitemaps/news.xml": 203,
+      "https://kitaalef.com/sitemaps/recent-news.xml": 48,
+      "https://kitaalef.com/sitemaps/languages.xml": 15
+    }
+  },
+  "counts": {
+    "guides": 2260,
+    "lessons": 2068,
+    "worksheets": 5941,
+    "workedExercises": 73657,
+    "detailedExplanations": 1025,
+    "calendarAndInstitutionPages": 300,
+    "games": 60,
+    "toolsAndGames": 330,
+    "calendarPages": 301,
+    "institutions": 56,
+    "healthyNewsSources": 112,
+    "publicPagesExcludingNews": 11482,
+    "reviewedIntents": 824,
+    "reviewedPhrases": 4739
+  },
+  "acceptanceCounts": {
+    "guides": 2246,
+    "lessons": 2068,
+    "worksheets": 5941,
+    "workedExercises": 53490,
+    "detailedExplanations": 1025,
+    "calendarAndInstitutionPages": 300,
+    "games": 60,
+    "toolsAndGames": 330,
+    "calendarPages": 300,
+    "institutions": 56,
+    "healthyNewsSources": 102,
+    "publicPagesExcludingNews": 10904,
+    "reviewedIntents": 824,
+    "reviewedPhrases": 4739
+  },
+  "access": {
+    "utc": "2026-12-20T10:30:35.703507+00:00",
+    "anonymous": [
+      {
+        "path": "/admin/growth",
+        "status": 307,
+        "noindex": true,
+        "csv": false,
+        "redirect": "/login"
+      },
+      {
+        "path": "/admin/growth/accounts",
+        "status": 307,
+        "noindex": true,
+        "csv": false,
+        "redirect": "/login"
+      },
+      {
+        "path": "/admin/growth/navigation",
+        "status": 307,
+        "noindex": true,
+        "csv": false,
+        "redirect": "/login"
+      },
+      {
+        "path": "/admin/growth/previews",
+        "status": 307,
+        "noindex": true,
+        "csv": false,
+        "redirect": "/login"
+      },
+      {
+        "path": "/admin/growth/operations",
+        "status": 307,
+        "noindex": true,
+        "csv": false,
+        "redirect": "/login"
+      },
+      {
+        "path": "/admin/growth/joiners",
+        "status": 307,
+        "noindex": true,
+        "csv": false,
+        "redirect": "/login"
+      },
+      {
+        "path": "/admin/growth/export",
+        "status": 307,
+        "noindex": true,
+        "csv": false,
+        "redirect": "/login"
+      },
+      {
+        "path": "/admin/growth/export?report=navigation",
+        "status": 307,
+        "noindex": true,
+        "csv": false,
+        "redirect": "/login"
+      },
+      {
+        "path": "/admin/growth/export?report=previews",
+        "status": 307,
+        "noindex": true,
+        "csv": false,
+        "redirect": "/login"
+      },
+      {
+        "path": "/admin/analytics/search",
+        "status": 307,
+        "noindex": true,
+        "csv": false,
+        "redirect": "/login"
+      }
+    ]
+  },
+  "publicDiscovery": "Checked 15 sitemaps and 844 requested pages. Indexing unverified.",
+  "sourceHolds": {
+    "when": "2026-12-20T10:30:24.777804+00:00",
+    "statuses": {
+      "/ar/news/berkeley-twisted-light-ion-pair": 404,
+      "/ar/news/boise-treasure-valley-water-models": 404,
+      "/ar/news/cordoba-ai-historical-spelling": 404,
+      "/ar/news/wifi-materials-classroom-test": 404,
+      "/en/news/berkeley-twisted-light-ion-pair": 404,
+      "/en/news/boise-treasure-valley-water-models": 404,
+      "/en/news/cordoba-ai-historical-spelling": 404,
+      "/en/news/wifi-materials-classroom-test": 404,
+      "/news/berkeley-twisted-light-ion-pair": 404,
+      "/news/boise-treasure-valley-water-models": 404,
+      "/news/cordoba-ai-historical-spelling": 404,
+      "/news/wifi-materials-classroom-test": 404,
+      "/ru/news/berkeley-twisted-light-ion-pair": 404,
+      "/ru/news/boise-treasure-valley-water-models": 404,
+      "/ru/news/cordoba-ai-historical-spelling": 404,
+      "/ru/news/wifi-materials-classroom-test": 404
+    }
+  },
+  "rollout502": {
+    "startTime": "2026-12-20T10:12:05.557528Z",
+    "endTime": "2026-12-20T10:31:59Z",
+    "first": "2026-12-20T10:28:15.011071489Z",
+    "last": "2026-12-20T10:29:48.636094172Z",
+    "count": 21,
+    "hasMore": false
+  },
+  "operations": [
+    [
+      "2026-12-20T10:15:01.14994176Z",
+      "KitaRadar check completed growth-alerts"
+    ],
+    [
+      "2026-12-20T10:15:01.155381602Z",
+      "KitaRadar check completed growth-reports"
+    ],
+    [
+      "2026-12-20T10:20:01.149587285Z",
+      "KitaRadar check completed growth-alerts"
+    ],
+    [
+      "2026-12-20T10:20:01.154938726Z",
+      "KitaRadar check completed growth-reports"
+    ],
+    [
+      "2026-12-20T10:25:01.014746491Z",
+      "KitaRadar check completed growth-alerts"
+    ],
+    [
+      "2026-12-20T10:25:01.020115443Z",
+      "KitaRadar check completed growth-reports"
+    ],
+    [
+      "2026-12-20T10:29:38.618016953Z",
+      "KitaRadar check completed growth-alerts"
+    ],
+    [
+      "2026-12-20T10:29:38.625869546Z",
+      "KitaRadar check completed growth-reports"
+    ],
+    [
+      "2026-12-20T10:30:01.143563387Z",
+      "KitaRadar check completed growth-alerts"
+    ],
+    [
+      "2026-12-20T10:30:01.149302107Z",
+      "KitaRadar check completed growth-reports"
+    ]
+  ],
+  "providerChecks": {
+    "checked": "2026-12-20 10:58:10 UTC",
+    "google": [
+      [
+        "2026-12-19T08:10:04Z",
+        "submitted",
+        "9 sitemap"
+      ],
+      [
+        "2026-12-20T08:15:05Z",
+        "submitted",
+        "9 sitemap"
+      ]
+    ],
+    "inspections": [
+      [
+        "2026-12-20T00:18:49Z",
+        "150",
+        "280",
+        "5450/11641"
+      ],
+      [
+        "2026-12-20T01:06:39Z",
+        "150",
+        "263",
+        "5487/11677"
+      ],
+      [
+        "2026-12-20T01:45:57Z",
+        "150",
+        "116",
+        "5520/11681"
+      ],
+      [
+        "2026-12-20T01:59:05Z",
+        "150",
+        "98",
+        "5556/11681"
+      ],
+      [
+        "2026-12-20T02:09:08Z",
+        "150",
+        "94",
+        "5588/11681"
+      ],
+      [
+        "2026-12-20T02:23:54Z",
+        "150",
+        "106",
+        "5625/11681"
+      ],
+      [
+        "2026-12-20T03:05:17Z",
+        "150",
+        "93",
+        "5653/11681"
+      ],
+      [
+        "2026-12-20T03:18:58Z",
+        "150",
+        "8",
+        "5683/11681"
+      ]
+    ],
+    "indexNow": [
+      [
+        "2026-12-19T23:17:00Z",
+        "15",
+        "11653"
+      ],
+      [
+        "2026-12-20T00:57:58Z",
+        "36",
+        "11689"
+      ],
+      [
+        "2026-12-20T01:37:14Z",
+        "4",
+        "11693"
+      ],
+      [
+        "2026-12-20T02:56:23Z",
+        "0",
+        "11693"
+      ],
+      [
+        "2026-12-20T04:18:52Z",
+        "9",
+        "11702"
+      ],
+      [
+        "2026-12-20T05:47:55Z",
+        "0",
+        "11702"
+      ],
+      [
+        "2026-12-20T07:10:53Z",
+        "9",
+        "11711"
+      ],
+      [
+        "2026-12-20T08:54:38Z",
+        "0",
+        "11711"
+      ],
+      [
+        "2026-12-20T09:40:08Z",
+        "3",
+        "11714"
+      ],
+      [
+        "2026-12-20T10:57:30Z",
+        "4",
+        "11714"
+      ]
+    ],
+    "scans": [
+      [
+        "2026-12-19T23:16:57Z",
+        "1a2851e45b6c47159f3229e6ace7ba8ff9f29744",
+        "11645"
+      ],
+      [
+        "2026-12-20T00:57:56Z",
+        "b6cfaf9551de58029ba869fc9fb54bcffe7e22dd",
+        "11677"
+      ],
+      [
+        "2026-12-20T01:37:12Z",
+        "a2f6390a49beb0a3b157104236e79aff8c607d65",
+        "11681"
+      ],
+      [
+        "2026-12-20T02:56:21Z",
+        "45615e9920d9ae48bfc12e87e6183df3ef2790b6",
+        "11681"
+      ],
+      [
+        "2026-12-20T04:18:50Z",
+        "e6f6123cb47ddb03a6f7f09ce9265c54e6a8a9ff",
+        "11690"
+      ],
+      [
+        "2026-12-20T05:47:53Z",
+        "b6c36e59e447b2ff1d3a7082c0c799b9692cfbc6",
+        "11690"
+      ],
+      [
+        "2026-12-20T07:10:50Z",
+        "4aabe2b00363bb2770e22808eb18d888e3788d0c",
+        "11699"
+      ],
+      [
+        "2026-12-20T08:54:36Z",
+        "2d934fc8451505d32a01af5b0a29eb3965fce7c1",
+        "11699"
+      ],
+      [
+        "2026-12-20T09:40:06Z",
+        "77735db84f015da7a5cdd74687e000505937436d",
+        "11702"
+      ],
+      [
+        "2026-12-20T10:57:27Z",
+        "eb330c3cf7db00c1d0d340a27fb92b52d8314461",
+        "11702"
+      ]
+    ],
+    "GA4": [
+      [
+        "2026-12-19T22:47:52Z",
+        "api-disabled"
+      ],
+      [
+        "2026-12-20T00:29:57Z",
+        "api-disabled"
+      ],
+      [
+        "2026-12-20T01:09:51Z",
+        "api-disabled"
+      ],
+      [
+        "2026-12-20T02:26:36Z",
+        "api-disabled"
+      ],
+      [
+        "2026-12-20T03:51:27Z",
+        "api-disabled"
+      ],
+      [
+        "2026-12-20T05:20:57Z",
+        "api-disabled"
+      ],
+      [
+        "2026-12-20T06:43:53Z",
+        "api-disabled"
+      ],
+      [
+        "2026-12-20T08:27:17Z",
+        "api-disabled"
+      ],
+      [
+        "2026-12-20T09:12:24Z",
+        "api-disabled"
+      ],
+      [
+        "2026-12-20T10:29:38Z",
+        "api-disabled"
+      ]
+    ]
+  },
+  "activeInspectionPaths": [
+    "/",
+    "/ar/news",
+    "/ar/news/bampfa-film-archive-class",
+    "/ar/news/berkeley-alegria-bilingual-books",
+    "/ar/news/berkeley-clocks-in-orbit",
+    "/ar/news/berkeley-negative-emotions-research",
+    "/ar/news/berkeley-ukraine-library-search",
+    "/ar/news/boise-ai-ethics-artificial-meaning",
+    "/ar/news/boise-baja-team-clock",
+    "/ar/news/boise-bergen-storytelling-class",
+    "/ar/news/boise-flora-photo-gaps",
+    "/ar/news/boise-graduates-and-awards",
+    "/ar/news/boise-microelectronics-center-chips",
+    "/ar/news/boise-microscope-commercialization",
+    "/ar/news/boise-peer-review-teaching",
+    "/ar/news/boise-space-engineering-curriculum",
+    "/ar/news/braude-ai-exponential-growth-class",
+    "/ar/news/braude-patent-application-headline",
+    "/ar/news/clemson-forest-pilot-feasibility",
+    "/ar/news/clemson-mural-public-art",
+    "/ar/news/clemson-shark-field-samples",
+    "/ar/news/clemson-student-benefits-desk",
+    "/ar/news/ecu-score-scholarships",
+    "/ar/news/ecu-three-libraries-student-needs",
+    "/ar/news/georgia-rural-medical-training",
+    "/ar/news/goldfarb-art-book-design",
+    "/ar/news/idaho-cyber-mentors-career",
+    "/ar/news/idaho-rural-clinical-placements",
+    "/ar/news/leeds-library-data-tools",
+    "/ar/news/leeds-wikipedia-source-edit",
+    "/ar/news/libera-comedy-logic-classroom",
+    "/ar/news/library-congress-currency-trust",
+    "/ar/news/library-congress-sledding-primary-sources",
+    "/ar/news/library-of-congress-census-punch-cards",
+    "/ar/news/milwaukee-student-housing-studios",
+    "/ar/news/missouri-classroom-evening-study",
+    "/ar/news/missouri-farm-drone-degree",
+    "/ar/news/mizzou-fashion-student-editor",
+    "/ar/news/mizzou-journalism-law-newsroom",
+    "/ar/news/pensacola-marine-engineering-labs",
+    "/ar/news/pensacola-shift-communication",
+    "/ar/news/rise-research-school-day",
+    "/ar/news/safari-guide-two-audiences",
+    "/ar/news/three-summers-data-evidence",
+    "/ar/news/uga-alumni-growth-ranking",
+    "/ar/news/uga-simulation-classroom-capacity",
+    "/ar/news/usc-los-angeles-map-essays",
+    "/ar/news/usc-lucas-visual-storytelling",
+    "/ar/news/uwf-fisheries-robot-hand",
+    "/ar/news/uwf-honors-credit-thresholds",
+    "/ar/news/york-teaching-award-nominations",
+    "/ar/news/york-winter-canadian-readings",
+    "/ar/stock-market-for-kids",
+    "/ar/stock-market-for-kids/charts",
+    "/coloring/accordion",
+    "/en/news",
+    "/en/news/bampfa-film-archive-class",
+    "/en/news/berkeley-alegria-bilingual-books",
+    "/en/news/berkeley-clocks-in-orbit",
+    "/en/news/berkeley-negative-emotions-research",
+    "/en/news/berkeley-ukraine-library-search",
+    "/en/news/boise-ai-ethics-artificial-meaning",
+    "/en/news/boise-baja-team-clock",
+    "/en/news/boise-bergen-storytelling-class",
+    "/en/news/boise-flora-photo-gaps",
+    "/en/news/boise-graduates-and-awards",
+    "/en/news/boise-microelectronics-center-chips",
+    "/en/news/boise-microscope-commercialization",
+    "/en/news/boise-peer-review-teaching",
+    "/en/news/boise-space-engineering-curriculum",
+    "/en/news/braude-ai-exponential-growth-class",
+    "/en/news/braude-patent-application-headline",
+    "/en/news/clemson-forest-pilot-feasibility",
+    "/en/news/clemson-mural-public-art",
+    "/en/news/clemson-shark-field-samples",
+    "/en/news/clemson-student-benefits-desk",
+    "/en/news/ecu-score-scholarships",
+    "/en/news/ecu-three-libraries-student-needs",
+    "/en/news/georgia-rural-medical-training",
+    "/en/news/goldfarb-art-book-design",
+    "/en/news/idaho-cyber-mentors-career",
+    "/en/news/idaho-rural-clinical-placements",
+    "/en/news/leeds-library-data-tools",
+    "/en/news/leeds-wikipedia-source-edit",
+    "/en/news/libera-comedy-logic-classroom",
+    "/en/news/library-congress-currency-trust",
+    "/en/news/library-congress-sledding-primary-sources",
+    "/en/news/library-of-congress-census-punch-cards",
+    "/en/news/milwaukee-student-housing-studios",
+    "/en/news/missouri-classroom-evening-study",
+    "/en/news/missouri-farm-drone-degree",
+    "/en/news/mizzou-fashion-student-editor",
+    "/en/news/mizzou-journalism-law-newsroom",
+    "/en/news/pensacola-marine-engineering-labs",
+    "/en/news/pensacola-shift-communication",
+    "/en/news/rise-research-school-day",
+    "/en/news/safari-guide-two-audiences",
+    "/en/news/three-summers-data-evidence",
+    "/en/news/uga-alumni-growth-ranking",
+    "/en/news/uga-simulation-classroom-capacity",
+    "/en/news/usc-los-angeles-map-essays",
+    "/en/news/usc-lucas-visual-storytelling",
+    "/en/news/uwf-fisheries-robot-hand",
+    "/en/news/uwf-honors-credit-thresholds",
+    "/en/news/york-teaching-award-nominations",
+    "/en/news/york-winter-canadian-readings",
+    "/en/stock-market-for-kids",
+    "/en/stock-market-for-kids/charts",
+    "/games",
+    "/games/addition-race",
+    "/games/angle-arm",
+    "/games/balance-scale",
+    "/games/balloon-count-pop",
+    "/games/binary-lock",
+    "/games/bridge",
+    "/games/change-maker",
+    "/games/clock-time-rush",
+    "/games/color-map",
+    "/games/color-size-sort",
+    "/games/coordinate-hunt",
+    "/games/decimal-rocket-landing",
+    "/games/elevator-negatives",
+    "/games/english-picture-words",
+    "/games/equation-balance",
+    "/games/euclid",
+    "/games/food-chain-builder",
+    "/games/fraction-fill",
+    "/games/fraction-pizza-shop",
+    "/games/garden-memory-pairs",
+    "/games/hanoi",
+    "/games/hebrew-letter-rain",
+    "/games/hebrew-plural-sort",
+    "/games/hebrew-word-builder",
+    "/games/interval-cover",
+    "/games/israel-map-quest",
+    "/games/knight-path",
+    "/games/lights-out",
+    "/games/line-laser",
+    "/games/logic-code",
+    "/games/maze",
+    "/games/measure-estimate",
+    "/games/number-bisection",
+    "/games/number-bond-catch",
+    "/games/parity-nim",
+    "/games/path-sum",
+    "/games/pattern-train",
+    "/games/peg-jump",
+    "/games/percent-sale-dash",
+    "/games/place-value-factory",
+    "/games/queens",
+    "/games/remainder-share",
+    "/games/river-crossing",
+    "/games/robot-program",
+    "/games/science-sorting-belt",
+    "/games/shape-catch",
+    "/games/shekel-shop",
+    "/games/sliding-tiles",
+    "/games/sort-network",
+    "/games/target-machine",
+    "/games/ten-bus",
+    "/games/times-table-meteors",
+    "/games/topological-order",
+    "/games/turtle-polygon",
+    "/games/water-jugs",
+    "/games/what-comes-next",
+    "/games/word-chain",
+    "/games/world-continents-quest",
+    "/learn/absolute-relative-change",
+    "/learn/add-fractions-unlike-denominators",
+    "/learn/animal-group-survival",
+    "/learn/ar-kg-tally-marks-five",
+    "/learn/argument-writing-grade-six",
+    "/learn/arithmetic-sequence-nth-term",
+    "/learn/arithmetic-series-sum",
+    "/learn/aspect-fit",
+    "/learn/binary-add-carry",
+    "/learn/binary-search-interval",
+    "/learn/binomial-probability-exactly-k",
+    "/learn/box-surface-area-wrap",
+    "/learn/bubble-sort-comparisons-count",
+    "/learn/calendar-month-lengths",
+    "/learn/cer-paragraph-reasoning-bridge",
+    "/learn/change-from-fifty-count-up",
+    "/learn/change-from-twenty-shekels",
+    "/learn/circle-area-radius",
+    "/learn/clock-hands-angle-types",
+    "/learn/closed-mixture-mass",
+    "/learn/column-addition-carry-ten",
+    "/learn/compare-partitive-measures",
+    "/learn/compare-three-digit-hundreds-first",
+    "/learn/competitive-market-welfare",
+    "/learn/complementary-angles-right-corner",
+    "/learn/cooling-intervals",
+    "/learn/coordinate-reflection",
+    "/learn/count-on-from-bigger-addend",
+    "/learn/critical-headlines-grade-nine",
+    "/learn/cube-edge-doubling",
+    "/learn/cuboid-net-matching-pairs",
+    "/learn/cut-with-greatest-common-divisor",
+    "/learn/cylinder-label-lateral-area",
+    "/learn/data-groups-grade-one",
+    "/learn/days-between-dates",
+    "/learn/decimal-comparison",
+    "/learn/decimal-place-workshop",
+    "/learn/decimal-times-ten-hundred-thousand",
+    "/learn/decimal-to-binary",
+    "/learn/degrees-minutes-seconds-map",
+    "/learn/diameter-longest-chord",
+    "/learn/digital-source",
+    "/learn/distance-two-points-pythagoras",
+    "/learn/divisibility-sum-of-digits",
+    "/learn/division-question-units",
+    "/learn/double-one-halve-other",
+    "/learn/ean-thirteen-check-digit",
+    "/learn/editing-for-readers-grade-four",
+    "/learn/elapsed-minutes-within-hour",
+    "/learn/equal-groups-times-story",
+    "/learn/equals-sign-both-sides",
+    "/learn/equivalent-fractions-number-line",
+    "/learn/estimate-product-by-rounding",
+    "/learn/even-odd-pairs",
+    "/learn/fact-or-opinion-grade-five",
+    "/learn/fair-division-remainders",
+    "/learn/fair-share",
+    "/learn/find-dissolved-solids",
+    "/learn/first-number-notebook",
+    "/learn/fraction-benchmark",
+    "/learn/fraction-of-a-set-counters",
+    "/learn/fraction-units-and-wholes",
+    "/learn/gamblers-fallacy-coin-streak",
+    "/learn/grade-one-shapes-on-the-paper-table",
+    "/learn/grade-three-balance-a-parcel",
+    "/learn/grade-three-missing-side",
+    "/learn/grade-three-mosaic-area",
+    "/learn/grade-three-picture-graph-key",
+    "/learn/grade-three-ribbon-perimeter",
+    "/learn/grade-three-scaled-bar-comparison",
+    "/learn/grade-two-rectangle-rows-and-shares",
+    "/learn/graphs-grade-two",
+    "/learn/greater-less-signs-crocodile",
+    "/learn/grid-distance-grade-six",
+    "/learn/grid-references-grade-five",
+    "/learn/grid-triangle-enclosing-rectangle",
+    "/learn/groups-and-products",
+    "/learn/habitat-change-solutions",
+    "/learn/habitat-needs-evidence",
+    "/learn/half-quarter-equal-pieces",
+    "/learn/halve-tens-and-ones-separately",
+    "/learn/hourglass-events",
+    "/learn/hundreds-regroup-as-tens",
+    "/learn/independent-events-at-least-one",
+    "/learn/inverse-proportion-pumps-hours",
+    "/learn/isosceles-base",
+    "/learn/israeli-coins-make-amount",
+    "/learn/kg-half-of-a-set",
+    "/learn/kilo-and-grams-add",
+    "/learn/l-shape-area-split",
+    "/learn/line-angles-180",
+    "/learn/linear-equation-with-brackets",
+    "/learn/linear-search-worst-case",
+    "/learn/linear-vs-exponential-growth",
+    "/learn/long-division-with-remainder",
+    "/learn/make-ten-bridge-addition",
+    "/learn/map-compass-neighbours",
+    "/learn/map-routes-grade-four",
+    "/learn/map-symbols-and-keys",
+    "/learn/material-property-clues",
+    "/learn/mean-from-data-tables",
+    "/learn/mean-vs-median-skew",
+    "/learn/median-even-count",
+    "/learn/median-from-frequency-table",
+    "/learn/mental-add-tens-then-ones",
+    "/learn/merging-sources-grade-eight",
+    "/learn/midpoint-formula-missing-endpoint",
+    "/learn/minutes-to-next-hour",
+    "/learn/mixed-number-improper-fraction",
+    "/learn/mixtures-after-rest",
+    "/learn/moon-earth-orbit-model",
+    "/learn/motion-repeat-pattern",
+    "/learn/near-doubles-add-one",
+    "/learn/negative-base-square-order",
+    "/learn/number-line-hops-to-twenty",
+    "/learn/odd-plus-odd-makes-even",
+    "/learn/operation-grouping",
+    "/learn/order-of-discounts",
+    "/learn/ordered-pair-coordinate-order",
+    "/learn/pair-up-how-many-more",
+    "/learn/parallel-line-similar-triangles",
+    "/learn/percent-error-reference",
+    "/learn/percent-up-then-down",
+    "/learn/perpendicular-slopes-negative-reciprocal",
+    "/learn/picture-frame-area-subtract",
+    "/learn/planet-order-map",
+    "/learn/plant-growth-evidence",
+    "/learn/point-angles-360",
+    "/learn/polygon-interior-angle-sum",
+    "/learn/prime-factor-tree",
+    "/learn/prism-net-area",
+    "/learn/proportional-table-straight-line",
+    "/learn/pushes-in-balance",
+    "/learn/pythagoras-diagonal-shortcut",
+    "/learn/pythagoras-ladder-wall",
+    "/learn/pythagorean-converse-right-angle",
+    "/learn/radius-diameter-compass",
+    "/learn/ratio-and-reference-whole",
+    "/learn/reading-claims-evidence",
+    "/learn/reading-clues-grade-one",
+    "/learn/reading-evidence-grade-three",
+    "/learn/reading-school-timetables",
+    "/learn/reading-sequence-grade-two",
+    "/learn/rectangle-fixed-perimeter",
+    "/learn/rectangle-missing-side-perimeter",
+    "/learn/rectangle-perimeter-walk",
+    "/learn/rectangle-pushed-parallelogram-area",
+    "/learn/reduced-ratio",
+    "/learn/regular-polygon-exterior-angle-sides",
+    "/learn/regular-polygons-tile-360",
+    "/learn/rel-freq-estimate",
+    "/learn/remainder-less-than-divisor",
+    "/learn/research-question-window",
+    "/learn/reverse-percentage-original-price",
+    "/learn/rhythm-phase",
+    "/learn/right-triangle-acute-angles-sum",
+    "/learn/ring-area-annulus",
+    "/learn/round-up-enough-money",
+    "/learn/rounding-estimate-sum",
+    "/learn/ru-hundreds-tens-ones-place",
+    "/learn/same-numerator-compare",
+    "/learn/same-volume-cube-boxes",
+    "/learn/scientific-notation-multiply",
+    "/learn/scientific-notation-powers-ten",
+    "/learn/sector-area-arc-length",
+    "/learn/selection-sort-swaps",
+    "/learn/separate-by-property",
+    "/learn/shapes-of-matter",
+    "/learn/shekels-agorot-change",
+    "/learn/sieve-primes-to-fifty",
+    "/learn/similar-triangles-shadow-height",
+    "/learn/simple-vs-compound-interest",
+    "/learn/six-times-even-pattern",
+    "/learn/skip-count-by-fives-ones-digit",
+    "/learn/slope-rate-of-change",
+    "/learn/subtract-down-through-ten",
+    "/learn/subtract-nine-take-ten-add-one",
+    "/learn/subtraction-borrow-across-zero",
+    "/learn/summary-organizer-by-text-structure",
+    "/learn/take-away-subtraction-story",
+    "/learn/target-mean-next-score",
+    "/learn/three-digit-place-value-zero",
+    "/learn/three-picture-story-order",
+    "/learn/times-four-double-double",
+    "/learn/times-table-break-apart-five",
+    "/learn/times-tens-and-hundreds",
+    "/learn/trapezoid-area-two-triangles",
+    "/learn/triangle-angle-sum-tear",
+    "/learn/triangle-area-half-rectangle",
+    "/learn/two-coins-sample-space",
+    "/learn/two-dice-difference-table",
+    "/learn/two-dice-sum-table",
+    "/learn/two-digit-strategies",
+    "/learn/two-equations-elimination",
+    "/learn/two-equations-substitution",
+    "/learn/unit-fractions-bigger-denominator",
+    "/learn/unit-price-best-buy",
+    "/learn/weather-climate-regions",
+    "/learn/weather-season-chart",
+    "/learn/weekday-clues",
+    "/learn/weighted-mean-grades",
+    "/learn/wheel-circumference-distance",
+    "/learn/whole-from-unit-fraction",
+    "/learn/word-problem-unknown-start-bar",
+    "/magazine/eighth-day-label",
+    "/magazine/family-daycare-handover",
+    "/magazine/first-garden-photo-route",
+    "/magazine/first-grade-reading-pause",
+    "/magazine/grade-three-soil-observation",
+    "/magazine/kindergarten-pack-by-clue",
+    "/magazine/preschool-sound-delivery",
+    "/magazine/private-garden-compare-days",
+    "/magazine/second-grade-change-at-kiosk",
+    "/magazine/sukkot-weekday-cycle",
+    "/magazine/tishri-distance",
+    "/news",
+    "/news/bampfa-film-archive-class",
+    "/news/berkeley-alegria-bilingual-books",
+    "/news/berkeley-clocks-in-orbit",
+    "/news/berkeley-negative-emotions-research",
+    "/news/berkeley-ukraine-library-search",
+    "/news/boise-ai-ethics-artificial-meaning",
+    "/news/boise-baja-team-clock",
+    "/news/boise-bergen-storytelling-class",
+    "/news/boise-flora-photo-gaps",
+    "/news/boise-graduates-and-awards",
+    "/news/boise-microelectronics-center-chips",
+    "/news/boise-microscope-commercialization",
+    "/news/boise-peer-review-teaching",
+    "/news/boise-space-engineering-curriculum",
+    "/news/braude-ai-exponential-growth-class",
+    "/news/braude-patent-application-headline",
+    "/news/clemson-forest-pilot-feasibility",
+    "/news/clemson-mural-public-art",
+    "/news/clemson-shark-field-samples",
+    "/news/clemson-student-benefits-desk",
+    "/news/ecu-score-scholarships",
+    "/news/ecu-three-libraries-student-needs",
+    "/news/editorial",
+    "/news/georgia-rural-medical-training",
+    "/news/goldfarb-art-book-design",
+    "/news/idaho-cyber-mentors-career",
+    "/news/idaho-rural-clinical-placements",
+    "/news/leeds-library-data-tools",
+    "/news/leeds-wikipedia-source-edit",
+    "/news/libera-comedy-logic-classroom",
+    "/news/library-congress-currency-trust",
+    "/news/library-congress-sledding-primary-sources",
+    "/news/library-of-congress-census-punch-cards",
+    "/news/milwaukee-student-housing-studios",
+    "/news/missouri-classroom-evening-study",
+    "/news/missouri-farm-drone-degree",
+    "/news/mizzou-fashion-student-editor",
+    "/news/mizzou-journalism-law-newsroom",
+    "/news/pensacola-marine-engineering-labs",
+    "/news/pensacola-shift-communication",
+    "/news/rise-research-school-day",
+    "/news/safari-guide-two-audiences",
+    "/news/three-summers-data-evidence",
+    "/news/uga-alumni-growth-ranking",
+    "/news/uga-simulation-classroom-capacity",
+    "/news/usc-los-angeles-map-essays",
+    "/news/usc-lucas-visual-storytelling",
+    "/news/uwf-fisheries-robot-hand",
+    "/news/uwf-honors-credit-thresholds",
+    "/news/york-teaching-award-nominations",
+    "/news/york-winter-canadian-readings",
+    "/parents/gan-hova",
+    "/parents/gan-prati",
+    "/parents/gan-trom-hova",
+    "/parents/gan-trom-trom-hova",
+    "/parents/kita-alef",
+    "/parents/kita-bet",
+    "/parents/kita-gimel",
+    "/parents/mishpahton",
+    "/ru/news",
+    "/ru/news/bampfa-film-archive-class",
+    "/ru/news/berkeley-alegria-bilingual-books",
+    "/ru/news/berkeley-clocks-in-orbit",
+    "/ru/news/berkeley-negative-emotions-research",
+    "/ru/news/berkeley-ukraine-library-search",
+    "/ru/news/boise-ai-ethics-artificial-meaning",
+    "/ru/news/boise-baja-team-clock",
+    "/ru/news/boise-bergen-storytelling-class",
+    "/ru/news/boise-flora-photo-gaps",
+    "/ru/news/boise-graduates-and-awards",
+    "/ru/news/boise-microelectronics-center-chips",
+    "/ru/news/boise-microscope-commercialization",
+    "/ru/news/boise-peer-review-teaching",
+    "/ru/news/boise-space-engineering-curriculum",
+    "/ru/news/braude-ai-exponential-growth-class",
+    "/ru/news/braude-patent-application-headline",
+    "/ru/news/clemson-forest-pilot-feasibility",
+    "/ru/news/clemson-mural-public-art",
+    "/ru/news/clemson-shark-field-samples",
+    "/ru/news/clemson-student-benefits-desk",
+    "/ru/news/ecu-score-scholarships",
+    "/ru/news/ecu-three-libraries-student-needs",
+    "/ru/news/georgia-rural-medical-training",
+    "/ru/news/goldfarb-art-book-design",
+    "/ru/news/idaho-cyber-mentors-career",
+    "/ru/news/idaho-rural-clinical-placements",
+    "/ru/news/leeds-library-data-tools",
+    "/ru/news/leeds-wikipedia-source-edit",
+    "/ru/news/libera-comedy-logic-classroom",
+    "/ru/news/library-congress-currency-trust",
+    "/ru/news/library-congress-sledding-primary-sources",
+    "/ru/news/library-of-congress-census-punch-cards",
+    "/ru/news/milwaukee-student-housing-studios",
+    "/ru/news/missouri-classroom-evening-study",
+    "/ru/news/missouri-farm-drone-degree",
+    "/ru/news/mizzou-fashion-student-editor",
+    "/ru/news/mizzou-journalism-law-newsroom",
+    "/ru/news/pensacola-marine-engineering-labs",
+    "/ru/news/pensacola-shift-communication",
+    "/ru/news/rise-research-school-day",
+    "/ru/news/safari-guide-two-audiences",
+    "/ru/news/three-summers-data-evidence",
+    "/ru/news/uga-alumni-growth-ranking",
+    "/ru/news/uga-simulation-classroom-capacity",
+    "/ru/news/usc-los-angeles-map-essays",
+    "/ru/news/usc-lucas-visual-storytelling",
+    "/ru/news/uwf-fisheries-robot-hand",
+    "/ru/news/uwf-honors-credit-thresholds",
+    "/ru/news/york-teaching-award-nominations",
+    "/ru/news/york-winter-canadian-readings",
+    "/ru/stock-market-for-kids",
+    "/ru/stock-market-for-kids/charts",
+    "/stock-market-for-kids",
+    "/stock-market-for-kids/charts",
+    "/worksheets/aquarium-fill-line",
+    "/worksheets/argue-audio-archive",
+    "/worksheets/argue-book-ending",
+    "/worksheets/argue-duet",
+    "/worksheets/argue-library-hours",
+    "/worksheets/argue-market",
+    "/worksheets/argue-notebook",
+    "/worksheets/argue-orchard",
+    "/worksheets/argue-photo-credit",
+    "/worksheets/argue-pond",
+    "/worksheets/argue-quiet-map",
+    "/worksheets/argue-shade",
+    "/worksheets/atlas-archive",
+    "/worksheets/atlas-beacons",
+    "/worksheets/atlas-bus",
+    "/worksheets/atlas-canal",
+    "/worksheets/atlas-parade",
+    "/worksheets/atlas-rain",
+    "/worksheets/atlas-refuge",
+    "/worksheets/atlas-springs",
+    "/worksheets/atlas-station",
+    "/worksheets/atlas-tiles",
+    "/worksheets/bio3-alarm",
+    "/worksheets/bio3-crumb",
+    "/worksheets/bio3-diary",
+    "/worksheets/bio3-labels",
+    "/worksheets/bio3-leaves",
+    "/worksheets/bio3-pond",
+    "/worksheets/bio3-repeat",
+    "/worksheets/bio3-ruler",
+    "/worksheets/bio3-shelter",
+    "/worksheets/bio3-watch",
+    "/worksheets/calendar-art",
+    "/worksheets/calendar-bridges",
+    "/worksheets/calendar-bus",
+    "/worksheets/calendar-camp",
+    "/worksheets/calendar-clubs",
+    "/worksheets/calendar-garden",
+    "/worksheets/calendar-library",
+    "/worksheets/calendar-parcels",
+    "/worksheets/calendar-post",
+    "/worksheets/calendar-theatre",
+    "/worksheets/chart-bakery",
+    "/worksheets/chart-boats",
+    "/worksheets/chart-bookshelf",
+    "/worksheets/chart-kites",
+    "/worksheets/chart-lanterns",
+    "/worksheets/chart-mural",
+    "/worksheets/chart-museum",
+    "/worksheets/chart-rain",
+    "/worksheets/chart-relay",
+    "/worksheets/chart-sprouts",
+    "/worksheets/chem3-containers",
+    "/worksheets/chem3-harbour",
+    "/worksheets/chem3-locker",
+    "/worksheets/chem3-rice",
+    "/worksheets/chem3-thermometer",
+    "/worksheets/chem3-tilt",
+    "/worksheets/chem4-cap",
+    "/worksheets/chem4-grains",
+    "/worksheets/chem4-jar",
+    "/worksheets/chem4-layers",
+    "/worksheets/chem4-sieve",
+    "/worksheets/chem4-tray",
+    "/worksheets/chem5-crystals",
+    "/worksheets/chem5-drops",
+    "/worksheets/chem5-float",
+    "/worksheets/chem5-magnet",
+    "/worksheets/chem5-mesh",
+    "/worksheets/chem5-residue",
+    "/worksheets/compass-courtyard",
+    "/worksheets/compass-gallery",
+    "/worksheets/compass-garden",
+    "/worksheets/compass-harbor",
+    "/worksheets/compass-kite",
+    "/worksheets/compass-mail",
+    "/worksheets/compass-market",
+    "/worksheets/compass-orchard",
+    "/worksheets/compass-pond",
+    "/worksheets/compass-ridge",
+    "/worksheets/edit-book-poll",
+    "/worksheets/edit-demo-order",
+    "/worksheets/edit-lost-scarf",
+    "/worksheets/edit-photo-caption",
+    "/worksheets/edit-quiet-hours",
+    "/worksheets/edit-radio",
+    "/worksheets/edit-seed-library",
+    "/worksheets/edit-tiny-theatre",
+    "/worksheets/edit-two-entrances",
+    "/worksheets/edit-water-station",
+    "/worksheets/evidence-birds",
+    "/worksheets/evidence-bridge",
+    "/worksheets/evidence-door-sign",
+    "/worksheets/evidence-faded-path",
+    "/worksheets/evidence-garden",
+    "/worksheets/evidence-last-bus",
+    "/worksheets/evidence-library",
+    "/worksheets/evidence-lost-label",
+    "/worksheets/evidence-museum",
+    "/worksheets/evidence-podcast",
+    "/worksheets/evidence-quiet-map",
+    "/worksheets/evidence-repair",
+    "/worksheets/evidence-route",
+    "/worksheets/evidence-small-stage",
+    "/worksheets/evidence-sound-jar",
+    "/worksheets/evidence-spare-page",
+    "/worksheets/evidence-stage",
+    "/worksheets/evidence-survey",
+    "/worksheets/evidence-twin-letters",
+    "/worksheets/evidence-two-posters",
+    "/worksheets/evidence-uniform",
+    "/worksheets/fairness-of-two-wheels",
+    "/worksheets/garden-drip-test",
+    "/worksheets/garden-seed-trays",
+    "/worksheets/geo3-detour",
+    "/worksheets/geo3-island",
+    "/worksheets/geo3-keys",
+    "/worksheets/geo3-meeting",
+    "/worksheets/geo3-post",
+    "/worksheets/geo3-water",
+    "/worksheets/grades/10/biology",
+    "/worksheets/grades/10/chemistry",
+    "/worksheets/grades/11/biology",
+    "/worksheets/grades/11/chemistry",
+    "/worksheets/grades/12/biology",
+    "/worksheets/grades/12/chemistry",
+    "/worksheets/grades/3/astronomy",
+    "/worksheets/grades/3/biology",
+    "/worksheets/grades/3/chemistry",
+    "/worksheets/grades/3/geography",
+    "/worksheets/grades/3/physics",
+    "/worksheets/grades/3/science",
+    "/worksheets/grades/4/astronomy",
+    "/worksheets/grades/4/biology",
+    "/worksheets/grades/4/chemistry",
+    "/worksheets/grades/5/astronomy",
+    "/worksheets/grades/5/biology",
+    "/worksheets/grades/5/chemistry",
+    "/worksheets/grades/6/astronomy",
+    "/worksheets/grades/6/biology",
+    "/worksheets/grades/7/astronomy",
+    "/worksheets/grades/7/biology",
+    "/worksheets/grades/7/chemistry",
+    "/worksheets/grades/8/astronomy",
+    "/worksheets/grades/8/biology",
+    "/worksheets/grades/8/chemistry",
+    "/worksheets/grades/9/astronomy",
+    "/worksheets/grades/9/biology",
+    "/worksheets/grades/9/chemistry",
+    "/worksheets/grid-bike-meeting",
+    "/worksheets/grid-festival-shift",
+    "/worksheets/grid-harbour-beacons",
+    "/worksheets/grid-lake-fold",
+    "/worksheets/grid-market-detour",
+    "/worksheets/grid-orchard-fence",
+    "/worksheets/grid-park-inset",
+    "/worksheets/grid-picnic-plots",
+    "/worksheets/grid-river-crossing",
+    "/worksheets/grid-trail-scale",
+    "/worksheets/habitat-crossing",
+    "/worksheets/habitat-meadow",
+    "/worksheets/habitat-nectar",
+    "/worksheets/habitat-nest",
+    "/worksheets/habitat-puddle",
+    "/worksheets/habitat-reed",
+    "/worksheets/habitat-seedling",
+    "/worksheets/habitat-shade",
+    "/worksheets/habitat-snail",
+    "/worksheets/habitat-tadpole",
+    "/worksheets/headline-access",
+    "/worksheets/headline-ballot",
+    "/worksheets/headline-library",
+    "/worksheets/headline-pronoun",
+    "/worksheets/headline-quiet",
+    "/worksheets/headline-quote",
+    "/worksheets/headline-repairs",
+    "/worksheets/headline-review",
+    "/worksheets/headline-shade",
+    "/worksheets/headline-storm",
+    "/worksheets/kiln-clay-cutting",
+    "/worksheets/layered-cube-exhibit",
+    "/worksheets/library-display-draw",
+    "/worksheets/market-ceiling",
+    "/worksheets/market-floor",
+    "/worksheets/market-imports",
+    "/worksheets/market-monopoly",
+    "/worksheets/market-noise",
+    "/worksheets/market-printing",
+    "/worksheets/market-studios",
+    "/worksheets/market-subsidy",
+    "/worksheets/market-tax",
+    "/worksheets/market-training",
+    "/worksheets/mean-archive-boxes",
+    "/worksheets/mean-choir-groups",
+    "/worksheets/mean-courtyard",
+    "/worksheets/mean-missing-walk",
+    "/worksheets/mean-parcel-edit",
+    "/worksheets/mean-reading-club",
+    "/worksheets/mean-relay-jumps",
+    "/worksheets/mean-scale-check",
+    "/worksheets/mean-seed-trays",
+    "/worksheets/mean-weather-log",
+    "/worksheets/missing-box-height",
+    "/worksheets/months-bakery",
+    "/worksheets/months-journal",
+    "/worksheets/months-mosaic",
+    "/worksheets/months-observatory",
+    "/worksheets/months-orchard",
+    "/worksheets/months-repairs",
+    "/worksheets/months-shifts",
+    "/worksheets/months-stamps",
+    "/worksheets/months-tickets",
+    "/worksheets/months-trail",
+    "/worksheets/months-weekends",
+    "/worksheets/motion-beacon",
+    "/worksheets/motion-bowl",
+    "/worksheets/motion-cart",
+    "/worksheets/motion-fair",
+    "/worksheets/motion-ribbons",
+    "/worksheets/motion-sail",
+    "/worksheets/motion-swing",
+    "/worksheets/motion-track",
+    "/worksheets/motion-train",
+    "/worksheets/motion-wheel",
+    "/worksheets/museum-audio-choices",
+    "/worksheets/orchard-crate-packing",
+    "/worksheets/packing-same-volume",
+    "/worksheets/paired-spinner-sums",
+    "/worksheets/picnic-drink-station",
+    "/worksheets/plot-bicycles",
+    "/worksheets/plot-cookies",
+    "/worksheets/plot-festival",
+    "/worksheets/plot-notebooks",
+    "/worksheets/plot-orchard",
+    "/worksheets/plot-studio",
+    "/worksheets/plot-tickets",
+    "/worksheets/plot-trail",
+    "/worksheets/plot-warehouse",
+    "/worksheets/plot-watering",
+    "/worksheets/rain-barrel-transfer",
+    "/worksheets/read-bus-route",
+    "/worksheets/read-clock-memory",
+    "/worksheets/read-fair-camera",
+    "/worksheets/read-lunch-review",
+    "/worksheets/read-play-dialogue",
+    "/worksheets/read-poem-voice",
+    "/worksheets/read-repair-count",
+    "/worksheets/read-river-name",
+    "/worksheets/read-seedling-notes",
+    "/worksheets/read-sports-sign",
+    "/worksheets/reading-boat-bridge",
+    "/worksheets/reading-bread-note",
+    "/worksheets/reading-page-leaf",
+    "/worksheets/reading-rain-clock",
+    "/worksheets/reading-red-thread",
+    "/worksheets/reading-sand-trail",
+    "/worksheets/reading-seed-window",
+    "/worksheets/reading-spare-chair",
+    "/worksheets/reading-tap-code",
+    "/worksheets/reading-two-baskets",
+    "/worksheets/relay-order-lottery",
+    "/worksheets/rover-distance-draw",
+    "/worksheets/ru-place-value-wr1",
+    "/worksheets/sequence-blue-window",
+    "/worksheets/sequence-folding-map",
+    "/worksheets/sequence-garden-shifts",
+    "/worksheets/sequence-library-cart",
+    "/worksheets/sequence-lunch-bags",
+    "/worksheets/sequence-name-list",
+    "/worksheets/sequence-puppet-show",
+    "/worksheets/sequence-silent-bell",
+    "/worksheets/sequence-station-meeting",
+    "/worksheets/sequence-torn-comic",
+    "/worksheets/sky3-actors",
+    "/worksheets/sky3-buttons",
+    "/worksheets/sky3-gaps",
+    "/worksheets/sky3-pairs",
+    "/worksheets/sky3-proof",
+    "/worksheets/sky3-repair",
+    "/worksheets/sky3-route",
+    "/worksheets/sky3-signals",
+    "/worksheets/sky3-stations",
+    "/worksheets/sky3-window",
+    "/worksheets/sort-birds",
+    "/worksheets/sort-bus",
+    "/worksheets/sort-buttons",
+    "/worksheets/sort-drum",
+    "/worksheets/sort-library",
+    "/worksheets/sort-picnic",
+    "/worksheets/sort-ribbons",
+    "/worksheets/sort-seeds",
+    "/worksheets/sort-shoes",
+    "/worksheets/sort-vote",
+    "/worksheets/stairs-of-unit-blocks",
+    "/worksheets/studio-light-pairs",
+    "/worksheets/survey-dig",
+    "/worksheets/survey-ferry",
+    "/worksheets/survey-museum",
+    "/worksheets/survey-owls",
+    "/worksheets/survey-plots",
+    "/worksheets/survey-post",
+    "/worksheets/survey-relay",
+    "/worksheets/survey-ridge",
+    "/worksheets/survey-shadow",
+    "/worksheets/survey-water",
+    "/worksheets/synthesis-archive",
+    "/worksheets/synthesis-bus",
+    "/worksheets/synthesis-canteen",
+    "/worksheets/synthesis-captions",
+    "/worksheets/synthesis-crossing",
+    "/worksheets/synthesis-rehearsal",
+    "/worksheets/synthesis-seeds",
+    "/worksheets/synthesis-shore",
+    "/worksheets/synthesis-translation",
+    "/worksheets/synthesis-water",
+    "/worksheets/tally-five-wa1",
+    "/worksheets/tile-bag-protocol",
+    "/worksheets/time-clock-repair",
+    "/worksheets/time-ferry-connection",
+    "/worksheets/time-library-desk",
+    "/worksheets/time-mobile-library",
+    "/worksheets/time-museum-buses",
+    "/worksheets/time-oven-batches",
+    "/worksheets/time-relay-clock",
+    "/worksheets/time-studio-overlap",
+    "/worksheets/time-theatre-reset",
+    "/worksheets/time-water-turns",
+    "/worksheets/weather-clouds",
+    "/worksheets/weather-coasts",
+    "/worksheets/weather-fog",
+    "/worksheets/weather-gauges",
+    "/worksheets/weather-islands",
+    "/worksheets/weather-rain",
+    "/worksheets/weather-seasons",
+    "/worksheets/weather-snow",
+    "/worksheets/weather-station-simulation",
+    "/worksheets/weather-thermometer",
+    "/worksheets/weather-wind",
+    "/worksheets/weekday-bread",
+    "/worksheets/weekday-bus",
+    "/worksheets/weekday-keys",
+    "/worksheets/weekday-kite",
+    "/worksheets/weekday-pond",
+    "/worksheets/weekday-puppet",
+    "/worksheets/weekday-rhythm",
+    "/worksheets/weekday-seeds",
+    "/worksheets/weekday-shadows",
+    "/worksheets/weekday-soup"
+  ],
+  "publicationReceipts": "content/completion/dec20-news-live.json#newsSubmissions",
+  "leadsForReviewOnlyDec21": [
+    {
+      "title": "Fromkin Social Justice Research Grant and Lecture proposals due Jan. 8",
+      "url": "https://uwm.edu/news/fromkin-social-justice-research-grant-and-lecture-proposals-due-jan-8/",
+      "published": "2026-12-18T21:04:43+00:00",
+      "question": "Which primary record could support a proposed social justice research question? Verify the application window and eligibility in the library call.",
+      "headline": "Fromkin Social Justice Research Grant and Lecture proposals due Jan. 8",
+      "checkedAt": "2026-12-20T09:45:40.839Z",
+      "canonical": true,
+      "sameDate": true,
+      "body": true
+    },
+    {
+      "title": "Zufall co-authors journal article on groundwater governance",
+      "url": "https://www.boisestate.edu/news/2026/12/18/zufall-co-authors-journal-article-on-groundwater-governance/",
+      "published": "2026-12-18T20:35:48+00:00",
+      "question": "Who gets a seat in groundwater planning? Check the published study’s geographic sample and limitations.",
+      "headline": "Zufall co-authors journal article on groundwater governance",
+      "checkedAt": "2026-12-20T09:45:41.247Z",
+      "canonical": true,
+      "sameDate": true,
+      "body": true
+    },
+    {
+      "title": "UWM student creates tool to help Wisconsin manufacturers build stronger, local supply chains",
+      "url": "https://uwm.edu/news/uwm-student-creates-tool-to-help-wisconsin-manufacturers-build-stronger-local-supply-chains/",
+      "published": "2026-12-18T16:42:54+00:00",
+      "question": "How could a manufacturer test the student’s supplier search idea? Separate pitch results from any adoption claims.",
+      "headline": "UWM student creates tool to help Wisconsin manufacturers build stronger, local supply chains",
+      "checkedAt": "2026-12-20T09:45:42.252Z",
+      "canonical": true,
+      "sameDate": true,
+      "body": true
+    },
+    {
+      "title": "Kirkus Reviews names ‘The Ghosts of Okuma’ among Best Indie Books of 2026",
+      "url": "https://www.boisestate.edu/news/2026/12/17/kirkus-reviews-names-the-ghosts-of-okuma-among-best-indie-books-of-2026/",
+      "published": "2026-12-17T20:42:06+00:00",
+      "question": "How does a book review differ from a publisher’s description? Verify the exact recognition against Kirkus.",
+      "headline": "Kirkus Reviews names ‘The Ghosts of Okuma’ among Best Indie Books of 2026",
+      "checkedAt": "2026-12-20T09:45:42.706Z",
+      "canonical": true,
+      "sameDate": true,
+      "body": true
+    },
+    {
+      "title": "Lecture explores the intersection of AI, healthcare and law",
+      "url": "https://news.ecu.edu/2026/12/17/lecture-explores-the-intersection-of-ai-healthcare-and-law/",
+      "published": "2026-12-17T13:46:38+00:00",
+      "question": "Which safeguards did the guest lecturer propose? Distinguish the lecture from binding privacy law.",
+      "headline": "Lecture explores the intersection of AI, healthcare and law",
+      "checkedAt": "2026-12-20T09:45:43.552Z",
+      "canonical": true,
+      "sameDate": true,
+      "body": true
+    },
+    {
+      "title": "A planet beyond our solar system may glow like Earth’s northern lights",
+      "url": "https://www.snexplores.org/article/radio-waves-exoplanet-aurora-glow",
+      "published": "2026-12-17T14:58:43+00:00",
+      "question": "What would count as evidence of a distant aurora? Trace the predictions to the paper and separate them from observations.",
+      "headline": "A planet beyond our solar system may glow like Earth’s northern lights",
+      "checkedAt": "2026-12-20T09:45:43.992Z",
+      "canonical": true,
+      "sameDate": true,
+      "body": true
+    },
+    {
+      "title": "Across the board of time",
+      "url": "https://showme.missouri.edu/2026/across-the-board-of-time/",
+      "published": "2026-12-18T17:52:00+00:00",
+      "question": "What evidence would identify an ancient game board? Confirm the exhibit details with the museum.",
+      "headline": "Across the board of time",
+      "checkedAt": "2026-12-20T09:45:45.450Z",
+      "canonical": true,
+      "sameDate": true,
+      "body": true
+    },
+    {
+      "title": "The case for a feral childhood",
+      "url": "https://showme.missouri.edu/2026/the-case-for-a-feral-childhood/",
+      "published": "2026-12-18T18:01:26+00:00",
+      "question": "How would two readers test a childhood memory? Use the memoir for source literacy without encouraging risky activities.",
+      "headline": "The case for a feral childhood",
+      "checkedAt": "2026-12-20T09:45:47.128Z",
+      "canonical": true,
+      "sameDate": true,
+      "body": true
+    },
+    {
+      "title": "York prof examines refugee governance",
+      "url": "https://www.yorku.ca/yfile/2026/12/18/york-researcher-examines-refugee-governance/",
+      "published": "2026-12-18T17:34:56+00:00",
+      "question": "How do governance rules affect the questions researchers can ask? Check the scope of the York publication.",
+      "headline": "York prof examines refugee governance",
+      "checkedAt": "2026-12-20T09:45:50.766Z",
+      "canonical": true,
+      "sameDate": true,
+      "body": true
+    },
+    {
+      "title": "Power beyond wires",
+      "url": "https://showme.missouri.edu/2026/power-beyond-wires/",
+      "published": "2026-12-18T17:26:29+00:00",
+      "question": "What would a school need to measure to plan solar lighting? Confirm the reported March fieldwork and seek local perspectives before drawing conclusions.",
+      "headline": "Power beyond wires",
+      "checkedAt": "2026-12-20T09:45:51.911Z",
+      "canonical": true,
+      "sameDate": true,
+      "body": true
+    }
+  ],
+  "prints": [
+    {
+      "slug": "boise-graduates-and-awards",
+      "pages": 1,
+      "qr": [
+        {
+          "page": 1,
+          "url": "https://kitaalef.com/news/boise-graduates-and-awards"
+        }
+      ],
+      "signedContentHash": "21162f1ab3febc03a829694c75401a8c9c7b1ed089316bdc4972376a1a565df9",
+      "previewHash": "9767b688c1b7c067667b5886084653fb03699f0231dbe0224c1d7fe4037800d9",
+      "bodyPixelDifference": 1.008,
+      "watermarks": 1,
+      "logos": 1,
+      "unclipped": true,
+      "previewQR": "https://kitaalef.com/news/boise-graduates-and-awards",
+      "guest": 401,
+      "otherAccount": 403,
+      "authorized": 200
+    },
+    {
+      "slug": "pensacola-marine-engineering-labs",
+      "pages": 1,
+      "qr": [
+        {
+          "page": 1,
+          "url": "https://kitaalef.com/news/pensacola-marine-engineering-labs"
+        }
+      ],
+      "signedContentHash": "c2744a44952b4afd526b5c0a01b863ec89124d99cae42a67698a4bd62fb25dab",
+      "previewHash": "003b1abd26fb5f28387e1bbd60d7d878003af2f592acc0ccc816437e09b4ecd4",
+      "bodyPixelDifference": 0.949,
+      "watermarks": 1,
+      "logos": 1,
+      "unclipped": true,
+      "previewQR": "https://kitaalef.com/news/pensacola-marine-engineering-labs",
+      "guest": 401,
+      "otherAccount": 403,
+      "authorized": 200
+    },
+    {
+      "slug": "goldfarb-art-book-design",
+      "pages": 1,
+      "qr": [
+        {
+          "page": 1,
+          "url": "https://kitaalef.com/news/goldfarb-art-book-design"
+        }
+      ],
+      "signedContentHash": "7ffa803cf4055b027bcdabad4ba0314894a88e29b05d17d9bf4b6961afa534b1",
+      "previewHash": "cba64abf4dc5655c2667e6094b230c07334d5d49bc109cf8cb60fac2316d8649",
+      "bodyPixelDifference": 0.91,
+      "watermarks": 1,
+      "logos": 1,
+      "unclipped": true,
+      "previewQR": "https://kitaalef.com/news/goldfarb-art-book-design",
+      "guest": 401,
+      "otherAccount": 403,
+      "authorized": 200
+    },
+    {
+      "slug": "york-teaching-award-nominations",
+      "pages": 1,
+      "qr": [
+        {
+          "page": 1,
+          "url": "https://kitaalef.com/news/york-teaching-award-nominations"
+        }
+      ],
+      "signedContentHash": "54a0a1549c961a2bc8d7a5109f46de20f221fa47fae6a4954a3e0278aa833ab8",
+      "previewHash": "5c8fbe0444b25c6085624cf2ecb4173fe396ffac3c2ac0060bf4ef5cd07e63b9",
+      "bodyPixelDifference": 0.94,
+      "watermarks": 1,
+      "logos": 1,
+      "unclipped": true,
+      "previewQR": "https://kitaalef.com/news/york-teaching-award-nominations",
+      "guest": 401,
+      "otherAccount": 403,
+      "authorized": 200
+    },
+    {
+      "slug": "boise-microscope-commercialization",
+      "pages": 1,
+      "qr": [
+        {
+          "page": 1,
+          "url": "https://kitaalef.com/news/boise-microscope-commercialization"
+        }
+      ],
+      "signedContentHash": "e645823282c133165e5cbf74c1f0a6cba9c967d78c67710982749112ac67ee59",
+      "previewHash": "244f0da2e0e1b78a9d33faa993908ac95869d92d7a25616e98515e0691e20dd5",
+      "bodyPixelDifference": 0.951,
+      "watermarks": 1,
+      "logos": 1,
+      "unclipped": true,
+      "previewQR": "https://kitaalef.com/news/boise-microscope-commercialization",
+      "guest": 401,
+      "otherAccount": 403,
+      "authorized": 200
+    },
+    {
+      "slug": "leeds-wikipedia-source-edit",
+      "pages": 1,
+      "qr": [
+        {
+          "page": 1,
+          "url": "https://kitaalef.com/news/leeds-wikipedia-source-edit"
+        }
+      ],
+      "signedContentHash": "0d76fc9ea3d5ec3b7593138d0eb05f4fb6b129b6335948bc52dfea79ff52071c",
+      "previewHash": "fd4d50ee7b82e09db02909239e837b1a6caf1c692158654b45e2cc6621a5a65a",
+      "bodyPixelDifference": 1.031,
+      "watermarks": 1,
+      "logos": 1,
+      "unclipped": true,
+      "previewQR": "https://kitaalef.com/news/leeds-wikipedia-source-edit",
+      "guest": 401,
+      "otherAccount": 403,
+      "authorized": 200
+    },
+    {
+      "slug": "clemson-student-benefits-desk",
+      "pages": 1,
+      "qr": [
+        {
+          "page": 1,
+          "url": "https://kitaalef.com/news/clemson-student-benefits-desk"
+        }
+      ],
+      "signedContentHash": "2eaf5ccacc29ce790629586cd3b27b44c965d9cb6b533e1912b800a760e0f6e6",
+      "previewHash": "9e784adcc8f1b8cec395895c2b390c42eca09b4fdf1208ed71a1fee4e77111b5",
+      "bodyPixelDifference": 1.113,
+      "watermarks": 1,
+      "logos": 1,
+      "unclipped": true,
+      "previewQR": "https://kitaalef.com/news/clemson-student-benefits-desk",
+      "guest": 401,
+      "otherAccount": 403,
+      "authorized": 200
+    },
+    {
+      "slug": "pensacola-shift-communication",
+      "pages": 1,
+      "qr": [
+        {
+          "page": 1,
+          "url": "https://kitaalef.com/news/pensacola-shift-communication"
+        }
+      ],
+      "signedContentHash": "91fb9ec293830a4badd7a855da796a89309c9ca99b31676a85b3663d030d01a9",
+      "previewHash": "a3216c029dff5a3cfcdfd1124d64ec0f45963c9aa49085160ad4a45b37b64394",
+      "bodyPixelDifference": 1.025,
+      "watermarks": 1,
+      "logos": 1,
+      "unclipped": true,
+      "previewQR": "https://kitaalef.com/news/pensacola-shift-communication",
+      "guest": 401,
+      "otherAccount": 403,
+      "authorized": 200
+    },
+    {
+      "slug": "three-summers-data-evidence",
+      "pages": 1,
+      "qr": [
+        {
+          "page": 1,
+          "url": "https://kitaalef.com/news/three-summers-data-evidence"
+        }
+      ],
+      "signedContentHash": "d6256f70480e16d012f9d6741730aeb8bca0fee5b721548b6439df4a2508a968",
+      "previewHash": "168746372a28d3bc2a77885978beb90306d4a5f40d90b0e71bfa3cdddfcdf34b",
+      "bodyPixelDifference": 1.137,
+      "watermarks": 1,
+      "logos": 1,
+      "unclipped": true,
+      "previewQR": "https://kitaalef.com/news/three-summers-data-evidence",
+      "guest": 401,
+      "otherAccount": 403,
+      "authorized": 200
+    },
+    {
+      "slug": "safari-guide-two-audiences",
+      "pages": 1,
+      "qr": [
+        {
+          "page": 1,
+          "url": "https://kitaalef.com/news/safari-guide-two-audiences"
+        }
+      ],
+      "signedContentHash": "927f065bb98fec2f52a8cb2ade16e5189154d3d6aa0ce2411621e979d428fb3b",
+      "previewHash": "ef8c8250a5e5a1b8c5cd98731f7d86055528e0a3bdc223759a0f0f53f7eec176",
+      "bodyPixelDifference": 1.064,
+      "watermarks": 1,
+      "logos": 1,
+      "unclipped": true,
+      "previewQR": "https://kitaalef.com/news/safari-guide-two-audiences",
+      "guest": 401,
+      "otherAccount": 403,
+      "authorized": 200
+    },
+    {
+      "slug": "library-of-congress-census-punch-cards",
+      "pages": 1,
+      "qr": [
+        {
+          "page": 1,
+          "url": "https://kitaalef.com/news/library-of-congress-census-punch-cards"
+        }
+      ],
+      "signedContentHash": "25c8c641a6a410ae875ba5a7c47479343563a655324b13b6d71bcdf124c79e57",
+      "previewHash": "4dc719ba2654213d71aef7d578fca1c7803f956a718744b20a0e480d2e55bd12",
+      "bodyPixelDifference": 1.803,
+      "watermarks": 1,
+      "logos": 1,
+      "unclipped": true,
+      "previewQR": "https://kitaalef.com/news/library-of-congress-census-punch-cards",
+      "guest": 401,
+      "otherAccount": 403,
+      "authorized": 200
+    }
+  ],
+  "catalogSubmission": {
+    "commit": "eb330c3cf7db00c1d0d340a27fb92b52d8314461",
+    "status": 200,
+    "received": "2026-12-20T10:57:30.876Z",
+    "revisions": [
+      {
+        "path": "/news",
+        "date": "2026-12-20"
+      },
+      {
+        "path": "/ar/news",
+        "date": "2026-12-20"
+      },
+      {
+        "path": "/en/news",
+        "date": "2026-12-20"
+      },
+      {
+        "path": "/ru/news",
+        "date": "2026-12-20"
+      }
+    ]
+  },
+  "shelfAnswer": {
+    "weightedContributions": [
+      30,
+      30
+    ],
+    "estimate": 60,
+    "unweighted": 80
+  },
+  "gameCatalog": {
+    "utc": "2026-12-20T10:30:43.414624+00:00",
+    "catalog": "/games",
+    "sitemapLinked": [
+      "/activities/first-grade-app",
+      "/activities/sixth-grade-graduation-quiz",
+      "/games/addition-race",
+      "/games/angle-arm",
+      "/games/balance-scale",
+      "/games/balloon-count-pop",
+      "/games/binary-lock",
+      "/games/bridge",
+      "/games/change-maker",
+      "/games/clock-time-rush",
+      "/games/color-map",
+      "/games/color-size-sort",
+      "/games/coordinate-hunt",
+      "/games/decimal-rocket-landing",
+      "/games/elevator-negatives",
+      "/games/english-picture-words",
+      "/games/equation-balance",
+      "/games/euclid",
+      "/games/food-chain-builder",
+      "/games/fraction-fill",
+      "/games/fraction-pizza-shop",
+      "/games/garden-memory-pairs",
+      "/games/hanoi",
+      "/games/hebrew-letter-rain",
+      "/games/hebrew-plural-sort",
+      "/games/hebrew-word-builder",
+      "/games/interval-cover",
+      "/games/israel-map-quest",
+      "/games/knight-path",
+      "/games/lights-out",
+      "/games/line-laser",
+      "/games/logic-code",
+      "/games/maze",
+      "/games/measure-estimate",
+      "/games/number-bisection",
+      "/games/number-bond-catch",
+      "/games/parity-nim",
+      "/games/path-sum",
+      "/games/pattern-train",
+      "/games/peg-jump",
+      "/games/percent-sale-dash",
+      "/games/place-value-factory",
+      "/games/queens",
+      "/games/remainder-share",
+      "/games/river-crossing",
+      "/games/robot-program",
+      "/games/science-sorting-belt",
+      "/games/shape-catch",
+      "/games/shekel-shop",
+      "/games/sliding-tiles",
+      "/games/sort-network",
+      "/games/target-machine",
+      "/games/ten-bus",
+      "/games/times-table-meteors",
+      "/games/topological-order",
+      "/games/turtle-polygon",
+      "/games/water-jugs",
+      "/games/what-comes-next",
+      "/games/word-chain",
+      "/games/world-continents-quest"
+    ]
+  },
+  "sourceReview": {
+    "checked": "2026-12-20T09:45:37.168Z",
+    "terms": 8,
+    "stories": [
+      {
+        "slug": "boise-graduates-and-awards",
+        "source": "https://www.boisestate.edu/news/2026/12/19/university-marks-119th-commencement-ceremonies/",
+        "sourceMatched": true,
+        "trendMatch": false,
+        "illustrationSHA256": "1999aaa003edc090daefc6c66b6826634260709ae8545ea7df1d57f20fd91cc1"
+      },
+      {
+        "slug": "pensacola-marine-engineering-labs",
+        "source": "https://news.uwf.edu/uwf-awarded-1-9m-to-develop-marine-engineering-workforce-for-pensacola-shipbuilding-industry/",
+        "sourceMatched": true,
+        "trendMatch": false,
+        "illustrationSHA256": "170e18ff0e9fe8bef6ebd9a9a527773d850b0d07b9875fba58020fae1a059e21"
+      },
+      {
+        "slug": "goldfarb-art-book-design",
+        "source": "https://www.yorku.ca/yfile/2026/12/18/goldfarb-gallery-earns-recognition-at-provincial-arts-awards/",
+        "sourceMatched": true,
+        "trendMatch": false,
+        "illustrationSHA256": "bc34072042ca25d78084e501f64cc03d4593e7cdbed7f8fcc156042a5036d77c"
+      },
+      {
+        "slug": "york-teaching-award-nominations",
+        "source": "https://www.yorku.ca/yfile/2026/12/18/nominate-outstanding-educators-for-presidents-university-wide-teaching-awards-2/",
+        "sourceMatched": true,
+        "trendMatch": false,
+        "illustrationSHA256": "df19a9b223c954367066a24b9ea1091a40d0368619b90d0176bd9ce7f0ffa0b4"
+      },
+      {
+        "slug": "boise-microscope-commercialization",
+        "source": "https://www.boisestate.edu/news/2026/12/18/boise-state-physicist-is-first-to-complete-research-commercialization-certificate/",
+        "sourceMatched": true,
+        "trendMatch": false,
+        "illustrationSHA256": "f610882f0ad7576869d60b365bf6497ac8b9ef873438b46e1f63001c2e12150e"
+      },
+      {
+        "slug": "leeds-wikipedia-source-edit",
+        "source": "https://leedsunilibrary.wordpress.com/2026/12/18/its-another-wrap-year-two-of-the-residency-400for400/",
+        "sourceMatched": true,
+        "trendMatch": false,
+        "illustrationSHA256": "bf3199b427d6e8c1e3be243060c69c9f960c5ce7f858b90b371123a165c16a2c"
+      },
+      {
+        "slug": "clemson-student-benefits-desk",
+        "source": "https://news.clemson.edu/va-educational-benefits-office-students/",
+        "sourceMatched": true,
+        "trendMatch": false,
+        "illustrationSHA256": "2de6d75f3dc0a977322b71ce41d715aa9463933cca984f5d7e2005ca1a061734"
+      },
+      {
+        "slug": "pensacola-shift-communication",
+        "source": "https://news.uwf.edu/uwfs-lewis-bear-jr-college-of-business-faculty-provides-training-to-bluewind-technology-employees/",
+        "sourceMatched": true,
+        "trendMatch": false,
+        "illustrationSHA256": "5ef70e8318e1d740cc2cd73ad7a8d381a4967ec333171254c520875fff31a9ab"
+      },
+      {
+        "slug": "three-summers-data-evidence",
+        "source": "https://www.boisestate.edu/news/2026/12/17/three-internships-one-idaho-career-computing-ph-d-graduate-joins-simplot-as-a-data-scientist/",
+        "sourceMatched": true,
+        "trendMatch": false,
+        "illustrationSHA256": "67c623e84ae898951e64ecae0af72a0e17cdafaf1e6ef963d831b6345b5174e1"
+      },
+      {
+        "slug": "safari-guide-two-audiences",
+        "source": "https://www.boisestate.edu/news/2026/12/18/boise-state-alum-lives-conservation-dream-at-san-diego-zoo-safari-park/",
+        "sourceMatched": true,
+        "trendMatch": false,
+        "illustrationSHA256": "382c7142ed4dba69cfb18ffbf454e3049167eacac627cb5adcad776f7581aecd"
+      }
+    ]
+  },
+  "directSourceObservations": [
+    {
+      "group": "published",
+      "url": "https://www.boisestate.edu/news/2026/12/19/university-marks-119th-commencement-ceremonies/",
+      "inNotices": true,
+      "checkedUTC": "2026-12-20T09:45:21.078220+00:00",
+      "http": 200,
+      "sha256": "08b7619227376078420fc011e65cf387fbf658d020b5f91bffbd4806a82bf884",
+      "title": "University marks 119th commencement ceremonies - Boise State News",
+      "publishedAt": [
+        "2026-12-19T23:14:11+00:00"
+      ]
+    },
+    {
+      "group": "published",
+      "url": "https://news.uwf.edu/uwf-awarded-1-9m-to-develop-marine-engineering-workforce-for-pensacola-shipbuilding-industry/",
+      "inNotices": true,
+      "checkedUTC": "2026-12-20T09:45:21.079040+00:00",
+      "http": 406,
+      "sha256": "80a265bed528211aa708dcd58f7a95db36eeb7f873c6fe4ddab0b3a1dc0973a4"
+    },
+    {
+      "group": "published",
+      "url": "https://www.yorku.ca/yfile/2026/12/18/goldfarb-gallery-earns-recognition-at-provincial-arts-awards/",
+      "inNotices": true,
+      "checkedUTC": "2026-12-20T09:45:21.081085+00:00",
+      "http": 200,
+      "sha256": "087223cb38aa0c842ddcc442f3e6020590342646841581fe318762a4adea05a9",
+      "title": "Goldfarb Gallery earns recognition at provincial arts awards - YFile",
+      "publishedAt": [
+        "2026-12-18T17:40:06+00:00"
+      ]
+    },
+    {
+      "group": "published",
+      "url": "https://www.yorku.ca/yfile/2026/12/18/nominate-outstanding-educators-for-presidents-university-wide-teaching-awards-2/",
+      "inNotices": true,
+      "checkedUTC": "2026-12-20T09:45:21.925133+00:00",
+      "http": 200,
+      "sha256": "cc906783a452810f46842a481036d313d697d4c6750b7fe9166c7bd32f155e71",
+      "title": "Nominate outstanding educators for President’s University-Wide Teaching Awards - YFile",
+      "publishedAt": [
+        "2026-12-18T17:28:23+00:00"
+      ]
+    },
+    {
+      "group": "published",
+      "url": "https://www.boisestate.edu/news/2026/12/18/boise-state-physicist-is-first-to-complete-research-commercialization-certificate/",
+      "inNotices": true,
+      "checkedUTC": "2026-12-20T09:45:22.043529+00:00",
+      "http": 200,
+      "sha256": "26191d8334b9afdd1e4248a92045ecb7b3c70c4c6d616b0627abce10c2030c05",
+      "title": "Boise State physicist is first to complete Research Commercialization Certificate - Boise State News",
+      "publishedAt": [
+        "2026-12-18T17:35:16+00:00"
+      ]
+    },
+    {
+      "group": "published",
+      "url": "https://leedsunilibrary.wordpress.com/2026/12/18/its-another-wrap-year-two-of-the-residency-400for400/",
+      "inNotices": true,
+      "checkedUTC": "2026-12-20T09:45:22.412372+00:00",
+      "http": 200,
+      "sha256": "5a871e485e96dcfe1a89466fe40799b7d13be5616141708173fd3caf430fc77a",
+      "title": "It’s (Another) Wrap: Year Two of the Residency + #400for400 – University of Leeds Libraries Blog",
+      "publishedAt": [
+        "2026-12-18T08:28:25+00:00"
+      ]
+    },
+    {
+      "group": "published",
+      "url": "https://news.clemson.edu/va-educational-benefits-office-students/",
+      "inNotices": true,
+      "checkedUTC": "2026-12-20T09:45:22.807803+00:00",
+      "http": 403,
+      "sha256": "32f2fa940d4b4fe19aca1e53a24e5aac29c57b7c5ee78588325b87f1b649c864"
+    },
+    {
+      "group": "published",
+      "url": "https://news.uwf.edu/uwfs-lewis-bear-jr-college-of-business-faculty-provides-training-to-bluewind-technology-employees/",
+      "inNotices": true,
+      "checkedUTC": "2026-12-20T09:45:23.045535+00:00",
+      "http": 406,
+      "sha256": "80a265bed528211aa708dcd58f7a95db36eeb7f873c6fe4ddab0b3a1dc0973a4"
+    },
+    {
+      "group": "published",
+      "url": "https://www.boisestate.edu/news/2026/12/18/boise-state-alum-lives-conservation-dream-at-san-diego-zoo-safari-park/",
+      "inNotices": true,
+      "checkedUTC": "2026-12-20T09:45:23.415379+00:00",
+      "http": 200,
+      "sha256": "5e00e277c99a6aca7ea1bfafc97993b6517c867ae953d6f5c2934e33dc049fd5",
+      "title": "Boise State alum lives conservation dream at San Diego Zoo Safari Park - Boise State News",
+      "publishedAt": [
+        "2026-12-18T17:39:17+00:00"
+      ]
+    },
+    {
+      "group": "published",
+      "url": "https://www.boisestate.edu/news/2026/12/17/three-internships-one-idaho-career-computing-ph-d-graduate-joins-simplot-as-a-data-scientist/",
+      "inNotices": true,
+      "checkedUTC": "2026-12-20T09:45:23.815189+00:00",
+      "http": 200,
+      "sha256": "8714366b6827d99101d2c63804893c92c45b93be1969fc3839b5936f85f9d8dd",
+      "title": "Three internships, one Idaho career: Computing Ph.D. graduate joins Simplot as a data scientist - Boise State News",
+      "publishedAt": [
+        "2026-12-17T21:33:44+00:00"
+      ]
+    },
+    {
+      "group": "lead",
+      "url": "https://uwm.edu/news/fromkin-social-justice-research-grant-and-lecture-proposals-due-jan-8/",
+      "inNotices": false,
+      "checkedUTC": "2026-12-20T09:45:23.854341+00:00",
+      "http": 200,
+      "sha256": "fa622aa5f3978a9fac9c6695d7a44bb6e7243fd61f622bbea142b4c9a1727e75",
+      "title": "Fromkin Social Justice Research Grant and Lecture proposals due Jan. 8",
+      "publishedAt": [
+        "2026-12-18T21:04:43+00:00"
+      ]
+    },
+    {
+      "group": "lead",
+      "url": "https://www.boisestate.edu/news/2026/12/18/zufall-co-authors-journal-article-on-groundwater-governance/",
+      "inNotices": false,
+      "checkedUTC": "2026-12-20T09:45:23.907409+00:00",
+      "http": 200,
+      "sha256": "e6859a960c48f535c8d773ff4a9c8cbe2fab1143c188d1a62de963ddc71bbbbf",
+      "title": "Zufall co-authors journal article on groundwater governance - Boise State News",
+      "publishedAt": [
+        "2026-12-18T20:35:48+00:00"
+      ]
+    },
+    {
+      "group": "lead",
+      "url": "https://uwm.edu/news/uwm-student-creates-tool-to-help-wisconsin-manufacturers-build-stronger-local-supply-chains/",
+      "inNotices": false,
+      "checkedUTC": "2026-12-20T09:45:24.138595+00:00",
+      "http": 200,
+      "sha256": "f2ef7540080e5e16f9e60ecad8363f7ccbbf1584861d77ca42c4bb62a423aade",
+      "title": "UWM student creates tool to help Wisconsin manufacturers build stronger, local supply chains",
+      "publishedAt": [
+        "2026-12-18T16:42:54+00:00"
+      ]
+    },
+    {
+      "group": "lead",
+      "url": "https://www.boisestate.edu/news/2026/12/17/kirkus-reviews-names-the-ghosts-of-okuma-among-best-indie-books-of-2026/",
+      "inNotices": false,
+      "checkedUTC": "2026-12-20T09:45:24.291783+00:00",
+      "http": 200,
+      "sha256": "b6aeeb674431a236b145290aa9fab7e19a993b3683e90833acc2288917ac3bdf",
+      "title": "Kirkus Reviews names 'The Ghosts of Okuma' among Best Indie Books of 2026 - Boise State News",
+      "publishedAt": [
+        "2026-12-17T20:42:06+00:00"
+      ]
+    },
+    {
+      "group": "lead",
+      "url": "https://news.ecu.edu/2026/12/17/lecture-explores-the-intersection-of-ai-healthcare-and-law/",
+      "inNotices": false,
+      "checkedUTC": "2026-12-20T09:45:24.624634+00:00",
+      "http": 403,
+      "sha256": "d021cc5afc572a1773e2dda5ad0ba75f7a23c57076b7de233cde74bc4c647819"
+    },
+    {
+      "group": "lead",
+      "url": "https://www.snexplores.org/article/radio-waves-exoplanet-aurora-glow",
+      "inNotices": false,
+      "checkedUTC": "2026-12-20T09:45:25.468188+00:00",
+      "http": 200,
+      "sha256": "7dc751b7c95a21fd1bd9a241020e4e14445b589baa8d3538f3e0270704af75b6",
+      "title": "Possible auroras detected from a planet beyond our solar system",
+      "publishedAt": [
+        "2026-12-17T09:58:43-05:00"
+      ]
+    },
+    {
+      "group": "lead",
+      "url": "https://showme.missouri.edu/2026/across-the-board-of-time/",
+      "inNotices": false,
+      "checkedUTC": "2026-12-20T09:45:25.658553+00:00",
+      "http": 200,
+      "sha256": "fc9d84465e48b2090e1d01bfaa709501225d7b830e51e684a30d9cdf9fc847f5",
+      "title": "Across the board of time",
+      "publishedAt": [
+        "2026-12-18T17:52:00+00:00"
+      ]
+    },
+    {
+      "group": "lead",
+      "url": "https://showme.missouri.edu/2026/the-case-for-a-feral-childhood/",
+      "inNotices": false,
+      "checkedUTC": "2026-12-20T09:45:25.664273+00:00",
+      "http": 200,
+      "sha256": "1cd2d779d52be6159cdf93e2c06ea47bf0b043037fd8a826dc39f6b85dd5c7d6",
+      "title": "The case for a feral childhood",
+      "publishedAt": [
+        "2026-12-18T18:01:26+00:00"
+      ]
+    },
+    {
+      "group": "lead",
+      "url": "https://www.yorku.ca/yfile/2026/12/18/york-researcher-examines-refugee-governance/",
+      "inNotices": false,
+      "checkedUTC": "2026-12-20T09:45:26.052653+00:00",
+      "http": 200,
+      "sha256": "574f7ccd279a3668ce55df1a010e06468dd251ffa691c88aad68f1f7133ac033",
+      "title": "York prof examines refugee governance - YFile",
+      "publishedAt": [
+        "2026-12-18T17:34:56+00:00"
+      ]
+    },
+    {
+      "group": "lead",
+      "url": "https://showme.missouri.edu/2026/power-beyond-wires/",
+      "inNotices": false,
+      "checkedUTC": "2026-12-20T09:45:27.500789+00:00",
+      "http": 200,
+      "sha256": "6591c70c95f5747fd51fd46fe4346606958210a36e930a1c5948d4072ad08d66",
+      "title": "Power beyond wires",
+      "publishedAt": [
+        "2026-12-18T17:26:29+00:00"
+      ]
+    }
+  ],
+  "survey": {
+    "votes": 10,
+    "support": 8,
+    "possibleSupport": [
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14
+    ],
+    "majority": 9
+  },
+  "weeklyPublicRecount": {
+    "checked": "2026-12-20T12:32:23.992080+02:00",
+    "release": "eb330c3cf7db00c1d0d340a27fb92b52d8314461",
+    "dates": [
+      {
+        "date": "2026-12-20",
+        "counts": {
+          "he": 10,
+          "ar": 10,
+          "en": 10,
+          "ru": 10
+        },
+        "missing": {
+          "he": [],
+          "ar": [],
+          "en": [],
+          "ru": []
+        }
+      },
+      {
+        "date": "2026-12-19",
+        "counts": {
+          "he": 2,
+          "ar": 2,
+          "en": 2,
+          "ru": 2
+        },
+        "missing": {
+          "he": [],
+          "ar": [],
+          "en": [],
+          "ru": []
+        }
+      },
+      {
+        "date": "2026-12-18",
+        "counts": {
+          "he": 0,
+          "ar": 0,
+          "en": 0,
+          "ru": 0
+        },
+        "missing": {
+          "he": [],
+          "ar": [],
+          "en": [],
+          "ru": []
+        }
+      },
+      {
+        "date": "2026-12-17",
+        "counts": {
+          "he": 9,
+          "ar": 9,
+          "en": 9,
+          "ru": 9
+        },
+        "missing": {
+          "he": [],
+          "ar": [],
+          "en": [],
+          "ru": []
+        }
+      },
+      {
+        "date": "2026-12-16",
+        "counts": {
+          "he": 9,
+          "ar": 9,
+          "en": 9,
+          "ru": 9
+        },
+        "missing": {
+          "he": [],
+          "ar": [],
+          "en": [],
+          "ru": []
+        }
+      },
+      {
+        "date": "2026-12-15",
+        "counts": {
+          "he": 10,
+          "ar": 10,
+          "en": 10,
+          "ru": 10
+        },
+        "missing": {
+          "he": [],
+          "ar": [],
+          "en": [],
+          "ru": []
+        }
+      },
+      {
+        "date": "2026-12-14",
+        "counts": {
+          "he": 9,
+          "ar": 9,
+          "en": 9,
+          "ru": 9
+        },
+        "missing": {
+          "he": [],
+          "ar": [],
+          "en": [],
+          "ru": []
+        }
+      },
+      {
+        "date": "2026-12-13",
+        "counts": {
+          "he": 1,
+          "ar": 1,
+          "en": 1,
+          "ru": 1
+        },
+        "missing": {
+          "he": [],
+          "ar": [],
+          "en": [],
+          "ru": []
+        }
+      }
+    ],
+    "weekly": {
+      "he": {
+        "editions": 40,
+        "daysMet": 1,
+        "shortfall": 30,
+        "missing": 0
+      },
+      "ar": {
+        "editions": 40,
+        "daysMet": 1,
+        "shortfall": 30,
+        "missing": 0
+      },
+      "en": {
+        "editions": 40,
+        "daysMet": 1,
+        "shortfall": 30,
+        "missing": 0
+      },
+      "ru": {
+        "editions": 40,
+        "daysMet": 1,
+        "shortfall": 30,
+        "missing": 0
+      }
+    },
+    "canonicalNewsPages": 203,
+    "source": "news.xml and NewsArticle.datePublished by Asia/Jerusalem",
+    "pages": [
+      [
+        "https://kitaalef.com/news/bampfa-film-archive-class",
+        "he",
+        "2026-12-14T20:08:40.009Z"
+      ],
+      [
+        "https://kitaalef.com/ar/news/bampfa-film-archive-class",
+        "ar",
+        "2026-12-14T20:08:40.009Z"
+      ],
+      [
+        "https://kitaalef.com/en/news/bampfa-film-archive-class",
+        "en",
+        "2026-12-14T20:08:40.009Z"
+      ],
+      [
+        "https://kitaalef.com/ru/news/bampfa-film-archive-class",
+        "ru",
+        "2026-12-14T20:08:40.009Z"
+      ],
+      [
+        "https://kitaalef.com/news/berkeley-alegria-bilingual-books",
+        "he",
+        "2026-12-15T23:35:39.341Z"
+      ],
+      [
+        "https://kitaalef.com/ar/news/berkeley-alegria-bilingual-books",
+        "ar",
+        "2026-12-15T23:35:39.341Z"
+      ],
+      [
+        "https://kitaalef.com/en/news/berkeley-alegria-bilingual-books",
+        "en",
+        "2026-12-15T23:35:39.341Z"
+      ],
+      [
+        "https://kitaalef.com/ru/news/berkeley-alegria-bilingual-books",
+        "ru",
+        "2026-12-15T23:35:39.341Z"
+      ],
+      [
+        "https://kitaalef.com/news/berkeley-clocks-in-orbit",
+        "he",
+        "2026-12-14T20:08:40.009Z"
+      ],
+      [
+        "https://kitaalef.com/ar/news/berkeley-clocks-in-orbit",
+        "ar",
+        "2026-12-14T20:08:40.009Z"
+      ],
+      [
+        "https://kitaalef.com/en/news/berkeley-clocks-in-orbit",
+        "en",
+        "2026-12-14T20:08:40.009Z"
+      ],
+      [
+        "https://kitaalef.com/ru/news/berkeley-clocks-in-orbit",
+        "ru",
+        "2026-12-14T20:08:40.009Z"
+      ],
+      [
+        "https://kitaalef.com/news/berkeley-negative-emotions-research",
+        "he",
+        "2026-12-19T00:10:00.451Z"
+      ],
+      [
+        "https://kitaalef.com/ar/news/berkeley-negative-emotions-research",
+        "ar",
+        "2026-12-19T00:10:00.451Z"
+      ],
+      [
+        "https://kitaalef.com/en/news/berkeley-negative-emotions-research",
+        "en",
+        "2026-12-19T00:10:00.451Z"
+      ],
+      [
+        "https://kitaalef.com/ru/news/berkeley-negative-emotions-research",
+        "ru",
+        "2026-12-19T00:10:00.451Z"
+      ],
+      [
+        "https://kitaalef.com/news/berkeley-ukraine-library-search",
+        "he",
+        "2026-12-14T20:08:40.009Z"
+      ],
+      [
+        "https://kitaalef.com/ar/news/berkeley-ukraine-library-search",
+        "ar",
+        "2026-12-14T20:08:40.009Z"
+      ],
+      [
+        "https://kitaalef.com/en/news/berkeley-ukraine-library-search",
+        "en",
+        "2026-12-14T20:08:40.009Z"
+      ],
+      [
+        "https://kitaalef.com/ru/news/berkeley-ukraine-library-search",
+        "ru",
+        "2026-12-14T20:08:40.009Z"
+      ],
+      [
+        "https://kitaalef.com/news/boise-ai-ethics-artificial-meaning",
+        "he",
+        "2026-12-15T02:34:12.472Z"
+      ],
+      [
+        "https://kitaalef.com/ar/news/boise-ai-ethics-artificial-meaning",
+        "ar",
+        "2026-12-15T02:34:12.472Z"
+      ],
+      [
+        "https://kitaalef.com/en/news/boise-ai-ethics-artificial-meaning",
+        "en",
+        "2026-12-15T02:34:12.472Z"
+      ],
+      [
+        "https://kitaalef.com/ru/news/boise-ai-ethics-artificial-meaning",
+        "ru",
+        "2026-12-15T02:34:12.472Z"
+      ],
+      [
+        "https://kitaalef.com/news/boise-baja-team-clock",
+        "he",
+        "2026-12-14T20:08:40.009Z"
+      ],
+      [
+        "https://kitaalef.com/ar/news/boise-baja-team-clock",
+        "ar",
+        "2026-12-14T20:08:40.009Z"
+      ],
+      [
+        "https://kitaalef.com/en/news/boise-baja-team-clock",
+        "en",
+        "2026-12-14T20:08:40.009Z"
+      ],
+      [
+        "https://kitaalef.com/ru/news/boise-baja-team-clock",
+        "ru",
+        "2026-12-14T20:08:40.009Z"
+      ],
+      [
+        "https://kitaalef.com/news/boise-bergen-storytelling-class",
+        "he",
+        "2026-12-17T00:25:50.543Z"
+      ],
+      [
+        "https://kitaalef.com/ar/news/boise-bergen-storytelling-class",
+        "ar",
+        "2026-12-17T00:25:50.543Z"
+      ],
+      [
+        "https://kitaalef.com/en/news/boise-bergen-storytelling-class",
+        "en",
+        "2026-12-17T00:25:50.543Z"
+      ],
+      [
+        "https://kitaalef.com/ru/news/boise-bergen-storytelling-class",
+        "ru",
+        "2026-12-17T00:25:50.543Z"
+      ],
+      [
+        "https://kitaalef.com/news/boise-flora-photo-gaps",
+        "he",
+        "2026-12-15T02:34:12.472Z"
+      ],
+      [
+        "https://kitaalef.com/ar/news/boise-flora-photo-gaps",
+        "ar",
+        "2026-12-15T02:34:12.472Z"
+      ],
+      [
+        "https://kitaalef.com/en/news/boise-flora-photo-gaps",
+        "en",
+        "2026-12-15T02:34:12.472Z"
+      ],
+      [
+        "https://kitaalef.com/ru/news/boise-flora-photo-gaps",
+        "ru",
+        "2026-12-15T02:34:12.472Z"
+      ],
+      [
+        "https://kitaalef.com/news/boise-graduates-and-awards",
+        "he",
+        "2026-12-20T00:30:02.259Z"
+      ],
+      [
+        "https://kitaalef.com/ar/news/boise-graduates-and-awards",
+        "ar",
+        "2026-12-20T00:30:02.259Z"
+      ],
+      [
+        "https://kitaalef.com/en/news/boise-graduates-and-awards",
+        "en",
+        "2026-12-20T00:30:02.259Z"
+      ],
+      [
+        "https://kitaalef.com/ru/news/boise-graduates-and-awards",
+        "ru",
+        "2026-12-20T00:30:02.259Z"
+      ],
+      [
+        "https://kitaalef.com/news/boise-microelectronics-center-chips",
+        "he",
+        "2026-12-15T02:34:12.472Z"
+      ],
+      [
+        "https://kitaalef.com/ar/news/boise-microelectronics-center-chips",
+        "ar",
+        "2026-12-15T02:34:12.472Z"
+      ],
+      [
+        "https://kitaalef.com/en/news/boise-microelectronics-center-chips",
+        "en",
+        "2026-12-15T02:34:12.472Z"
+      ],
+      [
+        "https://kitaalef.com/ru/news/boise-microelectronics-center-chips",
+        "ru",
+        "2026-12-15T02:34:12.472Z"
+      ],
+      [
+        "https://kitaalef.com/news/boise-microscope-commercialization",
+        "he",
+        "2026-12-20T00:30:02.259Z"
+      ],
+      [
+        "https://kitaalef.com/ar/news/boise-microscope-commercialization",
+        "ar",
+        "2026-12-20T00:30:02.259Z"
+      ],
+      [
+        "https://kitaalef.com/en/news/boise-microscope-commercialization",
+        "en",
+        "2026-12-20T00:30:02.259Z"
+      ],
+      [
+        "https://kitaalef.com/ru/news/boise-microscope-commercialization",
+        "ru",
+        "2026-12-20T00:30:02.259Z"
+      ],
+      [
+        "https://kitaalef.com/news/boise-peer-review-teaching",
+        "he",
+        "2026-12-15T23:35:39.341Z"
+      ],
+      [
+        "https://kitaalef.com/ar/news/boise-peer-review-teaching",
+        "ar",
+        "2026-12-15T23:35:39.341Z"
+      ],
+      [
+        "https://kitaalef.com/en/news/boise-peer-review-teaching",
+        "en",
+        "2026-12-15T23:35:39.341Z"
+      ],
+      [
+        "https://kitaalef.com/ru/news/boise-peer-review-teaching",
+        "ru",
+        "2026-12-15T23:35:39.341Z"
+      ],
+      [
+        "https://kitaalef.com/news/boise-space-engineering-curriculum",
+        "he",
+        "2026-12-15T02:34:12.472Z"
+      ],
+      [
+        "https://kitaalef.com/ar/news/boise-space-engineering-curriculum",
+        "ar",
+        "2026-12-15T02:34:12.472Z"
+      ],
+      [
+        "https://kitaalef.com/en/news/boise-space-engineering-curriculum",
+        "en",
+        "2026-12-15T02:34:12.472Z"
+      ],
+      [
+        "https://kitaalef.com/ru/news/boise-space-engineering-curriculum",
+        "ru",
+        "2026-12-15T02:34:12.472Z"
+      ],
+      [
+        "https://kitaalef.com/news/braude-ai-exponential-growth-class",
+        "he",
+        "2026-12-14T18:28:07.152Z"
+      ],
+      [
+        "https://kitaalef.com/ar/news/braude-ai-exponential-growth-class",
+        "ar",
+        "2026-12-14T18:28:07.152Z"
+      ],
+      [
+        "https://kitaalef.com/en/news/braude-ai-exponential-growth-class",
+        "en",
+        "2026-12-14T18:28:07.152Z"
+      ],
+      [
+        "https://kitaalef.com/ru/news/braude-ai-exponential-growth-class",
+        "ru",
+        "2026-12-14T18:28:07.152Z"
+      ],
+      [
+        "https://kitaalef.com/news/braude-patent-application-headline",
+        "he",
+        "2026-12-14T18:28:07.152Z"
+      ],
+      [
+        "https://kitaalef.com/ar/news/braude-patent-application-headline",
+        "ar",
+        "2026-12-14T18:28:07.152Z"
+      ],
+      [
+        "https://kitaalef.com/en/news/braude-patent-application-headline",
+        "en",
+        "2026-12-14T18:28:07.152Z"
+      ],
+      [
+        "https://kitaalef.com/ru/news/braude-patent-application-headline",
+        "ru",
+        "2026-12-14T18:28:07.152Z"
+      ],
+      [
+        "https://kitaalef.com/news/clemson-forest-pilot-feasibility",
+        "he",
+        "2026-12-17T00:25:50.543Z"
+      ],
+      [
+        "https://kitaalef.com/ar/news/clemson-forest-pilot-feasibility",
+        "ar",
+        "2026-12-17T00:25:50.543Z"
+      ],
+      [
+        "https://kitaalef.com/en/news/clemson-forest-pilot-feasibility",
+        "en",
+        "2026-12-17T00:25:50.543Z"
+      ],
+      [
+        "https://kitaalef.com/ru/news/clemson-forest-pilot-feasibility",
+        "ru",
+        "2026-12-17T00:25:50.543Z"
+      ],
+      [
+        "https://kitaalef.com/news/clemson-mural-public-art",
+        "he",
+        "2026-12-15T23:35:39.341Z"
+      ],
+      [
+        "https://kitaalef.com/ar/news/clemson-mural-public-art",
+        "ar",
+        "2026-12-15T23:35:39.341Z"
+      ],
+      [
+        "https://kitaalef.com/en/news/clemson-mural-public-art",
+        "en",
+        "2026-12-15T23:35:39.341Z"
+      ],
+      [
+        "https://kitaalef.com/ru/news/clemson-mural-public-art",
+        "ru",
+        "2026-12-15T23:35:39.341Z"
+      ],
+      [
+        "https://kitaalef.com/news/clemson-shark-field-samples",
+        "he",
+        "2026-12-15T02:34:12.472Z"
+      ],
+      [
+        "https://kitaalef.com/ar/news/clemson-shark-field-samples",
+        "ar",
+        "2026-12-15T02:34:12.472Z"
+      ],
+      [
+        "https://kitaalef.com/en/news/clemson-shark-field-samples",
+        "en",
+        "2026-12-15T02:34:12.472Z"
+      ],
+      [
+        "https://kitaalef.com/ru/news/clemson-shark-field-samples",
+        "ru",
+        "2026-12-15T02:34:12.472Z"
+      ],
+      [
+        "https://kitaalef.com/news/clemson-student-benefits-desk",
+        "he",
+        "2026-12-20T00:30:02.259Z"
+      ],
+      [
+        "https://kitaalef.com/ar/news/clemson-student-benefits-desk",
+        "ar",
+        "2026-12-20T00:30:02.259Z"
+      ],
+      [
+        "https://kitaalef.com/en/news/clemson-student-benefits-desk",
+        "en",
+        "2026-12-20T00:30:02.259Z"
+      ],
+      [
+        "https://kitaalef.com/ru/news/clemson-student-benefits-desk",
+        "ru",
+        "2026-12-20T00:30:02.259Z"
+      ],
+      [
+        "https://kitaalef.com/news/ecu-score-scholarships",
+        "he",
+        "2026-12-14T20:08:40.009Z"
+      ],
+      [
+        "https://kitaalef.com/ar/news/ecu-score-scholarships",
+        "ar",
+        "2026-12-14T20:08:40.009Z"
+      ],
+      [
+        "https://kitaalef.com/en/news/ecu-score-scholarships",
+        "en",
+        "2026-12-14T20:08:40.009Z"
+      ],
+      [
+        "https://kitaalef.com/ru/news/ecu-score-scholarships",
+        "ru",
+        "2026-12-14T20:08:40.009Z"
+      ],
+      [
+        "https://kitaalef.com/news/ecu-three-libraries-student-needs",
+        "he",
+        "2026-12-15T23:35:39.341Z"
+      ],
+      [
+        "https://kitaalef.com/ar/news/ecu-three-libraries-student-needs",
+        "ar",
+        "2026-12-15T23:35:39.341Z"
+      ],
+      [
+        "https://kitaalef.com/en/news/ecu-three-libraries-student-needs",
+        "en",
+        "2026-12-15T23:35:39.341Z"
+      ],
+      [
+        "https://kitaalef.com/ru/news/ecu-three-libraries-student-needs",
+        "ru",
+        "2026-12-15T23:35:39.341Z"
+      ],
+      [
+        "https://kitaalef.com/news/georgia-rural-medical-training",
+        "he",
+        "2026-12-15T02:34:12.472Z"
+      ],
+      [
+        "https://kitaalef.com/ar/news/georgia-rural-medical-training",
+        "ar",
+        "2026-12-15T02:34:12.472Z"
+      ],
+      [
+        "https://kitaalef.com/en/news/georgia-rural-medical-training",
+        "en",
+        "2026-12-15T02:34:12.472Z"
+      ],
+      [
+        "https://kitaalef.com/ru/news/georgia-rural-medical-training",
+        "ru",
+        "2026-12-15T02:34:12.472Z"
+      ],
+      [
+        "https://kitaalef.com/news/goldfarb-art-book-design",
+        "he",
+        "2026-12-20T00:30:02.259Z"
+      ],
+      [
+        "https://kitaalef.com/ar/news/goldfarb-art-book-design",
+        "ar",
+        "2026-12-20T00:30:02.259Z"
+      ],
+      [
+        "https://kitaalef.com/en/news/goldfarb-art-book-design",
+        "en",
+        "2026-12-20T00:30:02.259Z"
+      ],
+      [
+        "https://kitaalef.com/ru/news/goldfarb-art-book-design",
+        "ru",
+        "2026-12-20T00:30:02.259Z"
+      ],
+      [
+        "https://kitaalef.com/news/idaho-cyber-mentors-career",
+        "he",
+        "2026-12-15T02:34:12.472Z"
+      ],
+      [
+        "https://kitaalef.com/ar/news/idaho-cyber-mentors-career",
+        "ar",
+        "2026-12-15T02:34:12.472Z"
+      ],
+      [
+        "https://kitaalef.com/en/news/idaho-cyber-mentors-career",
+        "en",
+        "2026-12-15T02:34:12.472Z"
+      ],
+      [
+        "https://kitaalef.com/ru/news/idaho-cyber-mentors-career",
+        "ru",
+        "2026-12-15T02:34:12.472Z"
+      ],
+      [
+        "https://kitaalef.com/news/idaho-rural-clinical-placements",
+        "he",
+        "2026-12-17T00:25:50.543Z"
+      ],
+      [
+        "https://kitaalef.com/ar/news/idaho-rural-clinical-placements",
+        "ar",
+        "2026-12-17T00:25:50.543Z"
+      ],
+      [
+        "https://kitaalef.com/en/news/idaho-rural-clinical-placements",
+        "en",
+        "2026-12-17T00:25:50.543Z"
+      ],
+      [
+        "https://kitaalef.com/ru/news/idaho-rural-clinical-placements",
+        "ru",
+        "2026-12-17T00:25:50.543Z"
+      ],
+      [
+        "https://kitaalef.com/news/leeds-library-data-tools",
+        "he",
+        "2026-12-17T00:25:50.543Z"
+      ],
+      [
+        "https://kitaalef.com/ar/news/leeds-library-data-tools",
+        "ar",
+        "2026-12-17T00:25:50.543Z"
+      ],
+      [
+        "https://kitaalef.com/en/news/leeds-library-data-tools",
+        "en",
+        "2026-12-17T00:25:50.543Z"
+      ],
+      [
+        "https://kitaalef.com/ru/news/leeds-library-data-tools",
+        "ru",
+        "2026-12-17T00:25:50.543Z"
+      ],
+      [
+        "https://kitaalef.com/news/leeds-wikipedia-source-edit",
+        "he",
+        "2026-12-20T00:30:02.259Z"
+      ],
+      [
+        "https://kitaalef.com/ar/news/leeds-wikipedia-source-edit",
+        "ar",
+        "2026-12-20T00:30:02.259Z"
+      ],
+      [
+        "https://kitaalef.com/en/news/leeds-wikipedia-source-edit",
+        "en",
+        "2026-12-20T00:30:02.259Z"
+      ],
+      [
+        "https://kitaalef.com/ru/news/leeds-wikipedia-source-edit",
+        "ru",
+        "2026-12-20T00:30:02.259Z"
+      ],
+      [
+        "https://kitaalef.com/news/libera-comedy-logic-classroom",
+        "he",
+        "2026-12-17T00:25:50.543Z"
+      ],
+      [
+        "https://kitaalef.com/ar/news/libera-comedy-logic-classroom",
+        "ar",
+        "2026-12-17T00:25:50.543Z"
+      ],
+      [
+        "https://kitaalef.com/en/news/libera-comedy-logic-classroom",
+        "en",
+        "2026-12-17T00:25:50.543Z"
+      ],
+      [
+        "https://kitaalef.com/ru/news/libera-comedy-logic-classroom",
+        "ru",
+        "2026-12-17T00:25:50.543Z"
+      ],
+      [
+        "https://kitaalef.com/news/library-congress-currency-trust",
+        "he",
+        "2026-12-15T23:35:39.341Z"
+      ],
+      [
+        "https://kitaalef.com/ar/news/library-congress-currency-trust",
+        "ar",
+        "2026-12-15T23:35:39.341Z"
+      ],
+      [
+        "https://kitaalef.com/en/news/library-congress-currency-trust",
+        "en",
+        "2026-12-15T23:35:39.341Z"
+      ],
+      [
+        "https://kitaalef.com/ru/news/library-congress-currency-trust",
+        "ru",
+        "2026-12-15T23:35:39.341Z"
+      ],
+      [
+        "https://kitaalef.com/news/library-congress-sledding-primary-sources",
+        "he",
+        "2026-12-19T00:10:00.451Z"
+      ],
+      [
+        "https://kitaalef.com/ar/news/library-congress-sledding-primary-sources",
+        "ar",
+        "2026-12-19T00:10:00.451Z"
+      ],
+      [
+        "https://kitaalef.com/en/news/library-congress-sledding-primary-sources",
+        "en",
+        "2026-12-19T00:10:00.451Z"
+      ],
+      [
+        "https://kitaalef.com/ru/news/library-congress-sledding-primary-sources",
+        "ru",
+        "2026-12-19T00:10:00.451Z"
+      ],
+      [
+        "https://kitaalef.com/news/library-of-congress-census-punch-cards",
+        "he",
+        "2026-12-13T00:28:32.339Z"
+      ],
+      [
+        "https://kitaalef.com/ar/news/library-of-congress-census-punch-cards",
+        "ar",
+        "2026-12-13T00:28:32.339Z"
+      ],
+      [
+        "https://kitaalef.com/en/news/library-of-congress-census-punch-cards",
+        "en",
+        "2026-12-13T00:28:32.339Z"
+      ],
+      [
+        "https://kitaalef.com/ru/news/library-of-congress-census-punch-cards",
+        "ru",
+        "2026-12-13T00:28:32.339Z"
+      ],
+      [
+        "https://kitaalef.com/news/library-of-congress-economics-newspaper-ad",
+        "he",
+        "2026-12-11T14:00:02.641Z"
+      ],
+      [
+        "https://kitaalef.com/news/library-of-congress-primary-source-module",
+        "he",
+        "2026-12-04T04:30:05.462Z"
+      ],
+      [
+        "https://kitaalef.com/news/milwaukee-student-housing-studios",
+        "he",
+        "2026-12-17T00:25:50.543Z"
+      ],
+      [
+        "https://kitaalef.com/ar/news/milwaukee-student-housing-studios",
+        "ar",
+        "2026-12-17T00:25:50.543Z"
+      ],
+      [
+        "https://kitaalef.com/en/news/milwaukee-student-housing-studios",
+        "en",
+        "2026-12-17T00:25:50.543Z"
+      ],
+      [
+        "https://kitaalef.com/ru/news/milwaukee-student-housing-studios",
+        "ru",
+        "2026-12-17T00:25:50.543Z"
+      ],
+      [
+        "https://kitaalef.com/news/missouri-classroom-evening-study",
+        "he",
+        "2026-12-15T02:34:12.472Z"
+      ],
+      [
+        "https://kitaalef.com/ar/news/missouri-classroom-evening-study",
+        "ar",
+        "2026-12-15T02:34:12.472Z"
+      ],
+      [
+        "https://kitaalef.com/en/news/missouri-classroom-evening-study",
+        "en",
+        "2026-12-15T02:34:12.472Z"
+      ],
+      [
+        "https://kitaalef.com/ru/news/missouri-classroom-evening-study",
+        "ru",
+        "2026-12-15T02:34:12.472Z"
+      ],
+      [
+        "https://kitaalef.com/news/missouri-farm-drone-degree",
+        "he",
+        "2026-12-15T02:34:12.472Z"
+      ],
+      [
+        "https://kitaalef.com/ar/news/missouri-farm-drone-degree",
+        "ar",
+        "2026-12-15T02:34:12.472Z"
+      ],
+      [
+        "https://kitaalef.com/en/news/missouri-farm-drone-degree",
+        "en",
+        "2026-12-15T02:34:12.472Z"
+      ],
+      [
+        "https://kitaalef.com/ru/news/missouri-farm-drone-degree",
+        "ru",
+        "2026-12-15T02:34:12.472Z"
+      ],
+      [
+        "https://kitaalef.com/news/mizzou-fashion-student-editor",
+        "he",
+        "2026-12-15T23:35:39.341Z"
+      ],
+      [
+        "https://kitaalef.com/ar/news/mizzou-fashion-student-editor",
+        "ar",
+        "2026-12-15T23:35:39.341Z"
+      ],
+      [
+        "https://kitaalef.com/en/news/mizzou-fashion-student-editor",
+        "en",
+        "2026-12-15T23:35:39.341Z"
+      ],
+      [
+        "https://kitaalef.com/ru/news/mizzou-fashion-student-editor",
+        "ru",
+        "2026-12-15T23:35:39.341Z"
+      ],
+      [
+        "https://kitaalef.com/news/mizzou-journalism-law-newsroom",
+        "he",
+        "2026-12-15T23:35:39.341Z"
+      ],
+      [
+        "https://kitaalef.com/ar/news/mizzou-journalism-law-newsroom",
+        "ar",
+        "2026-12-15T23:35:39.341Z"
+      ],
+      [
+        "https://kitaalef.com/en/news/mizzou-journalism-law-newsroom",
+        "en",
+        "2026-12-15T23:35:39.341Z"
+      ],
+      [
+        "https://kitaalef.com/ru/news/mizzou-journalism-law-newsroom",
+        "ru",
+        "2026-12-15T23:35:39.341Z"
+      ],
+      [
+        "https://kitaalef.com/news/pensacola-marine-engineering-labs",
+        "he",
+        "2026-12-20T00:30:02.259Z"
+      ],
+      [
+        "https://kitaalef.com/ar/news/pensacola-marine-engineering-labs",
+        "ar",
+        "2026-12-20T00:30:02.259Z"
+      ],
+      [
+        "https://kitaalef.com/en/news/pensacola-marine-engineering-labs",
+        "en",
+        "2026-12-20T00:30:02.259Z"
+      ],
+      [
+        "https://kitaalef.com/ru/news/pensacola-marine-engineering-labs",
+        "ru",
+        "2026-12-20T00:30:02.259Z"
+      ],
+      [
+        "https://kitaalef.com/news/pensacola-shift-communication",
+        "he",
+        "2026-12-20T00:30:02.259Z"
+      ],
+      [
+        "https://kitaalef.com/ar/news/pensacola-shift-communication",
+        "ar",
+        "2026-12-20T00:30:02.259Z"
+      ],
+      [
+        "https://kitaalef.com/en/news/pensacola-shift-communication",
+        "en",
+        "2026-12-20T00:30:02.259Z"
+      ],
+      [
+        "https://kitaalef.com/ru/news/pensacola-shift-communication",
+        "ru",
+        "2026-12-20T00:30:02.259Z"
+      ],
+      [
+        "https://kitaalef.com/news/rise-research-school-day",
+        "he",
+        "2026-12-14T20:08:40.009Z"
+      ],
+      [
+        "https://kitaalef.com/ar/news/rise-research-school-day",
+        "ar",
+        "2026-12-14T20:08:40.009Z"
+      ],
+      [
+        "https://kitaalef.com/en/news/rise-research-school-day",
+        "en",
+        "2026-12-14T20:08:40.009Z"
+      ],
+      [
+        "https://kitaalef.com/ru/news/rise-research-school-day",
+        "ru",
+        "2026-12-14T20:08:40.009Z"
+      ],
+      [
+        "https://kitaalef.com/news/safari-guide-two-audiences",
+        "he",
+        "2026-12-20T00:30:02.259Z"
+      ],
+      [
+        "https://kitaalef.com/ar/news/safari-guide-two-audiences",
+        "ar",
+        "2026-12-20T00:30:02.259Z"
+      ],
+      [
+        "https://kitaalef.com/en/news/safari-guide-two-audiences",
+        "en",
+        "2026-12-20T00:30:02.259Z"
+      ],
+      [
+        "https://kitaalef.com/ru/news/safari-guide-two-audiences",
+        "ru",
+        "2026-12-20T00:30:02.259Z"
+      ],
+      [
+        "https://kitaalef.com/news/skywatch-2026-12-13",
+        "he",
+        "2026-12-03T15:19:37.199Z"
+      ],
+      [
+        "https://kitaalef.com/news/three-summers-data-evidence",
+        "he",
+        "2026-12-20T01:10:12.844Z"
+      ],
+      [
+        "https://kitaalef.com/ar/news/three-summers-data-evidence",
+        "ar",
+        "2026-12-20T01:10:12.844Z"
+      ],
+      [
+        "https://kitaalef.com/en/news/three-summers-data-evidence",
+        "en",
+        "2026-12-20T01:10:12.844Z"
+      ],
+      [
+        "https://kitaalef.com/ru/news/three-summers-data-evidence",
+        "ru",
+        "2026-12-20T01:10:12.844Z"
+      ],
+      [
+        "https://kitaalef.com/news/uga-alumni-growth-ranking",
+        "he",
+        "2026-12-17T00:25:50.543Z"
+      ],
+      [
+        "https://kitaalef.com/ar/news/uga-alumni-growth-ranking",
+        "ar",
+        "2026-12-17T00:25:50.543Z"
+      ],
+      [
+        "https://kitaalef.com/en/news/uga-alumni-growth-ranking",
+        "en",
+        "2026-12-17T00:25:50.543Z"
+      ],
+      [
+        "https://kitaalef.com/ru/news/uga-alumni-growth-ranking",
+        "ru",
+        "2026-12-17T00:25:50.543Z"
+      ],
+      [
+        "https://kitaalef.com/news/uga-simulation-classroom-capacity",
+        "he",
+        "2026-12-15T23:35:39.341Z"
+      ],
+      [
+        "https://kitaalef.com/ar/news/uga-simulation-classroom-capacity",
+        "ar",
+        "2026-12-15T23:35:39.341Z"
+      ],
+      [
+        "https://kitaalef.com/en/news/uga-simulation-classroom-capacity",
+        "en",
+        "2026-12-15T23:35:39.341Z"
+      ],
+      [
+        "https://kitaalef.com/ru/news/uga-simulation-classroom-capacity",
+        "ru",
+        "2026-12-15T23:35:39.341Z"
+      ],
+      [
+        "https://kitaalef.com/news/usc-los-angeles-map-essays",
+        "he",
+        "2026-12-15T23:35:39.341Z"
+      ],
+      [
+        "https://kitaalef.com/ar/news/usc-los-angeles-map-essays",
+        "ar",
+        "2026-12-15T23:35:39.341Z"
+      ],
+      [
+        "https://kitaalef.com/en/news/usc-los-angeles-map-essays",
+        "en",
+        "2026-12-15T23:35:39.341Z"
+      ],
+      [
+        "https://kitaalef.com/ru/news/usc-los-angeles-map-essays",
+        "ru",
+        "2026-12-15T23:35:39.341Z"
+      ],
+      [
+        "https://kitaalef.com/news/usc-lucas-visual-storytelling",
+        "he",
+        "2026-12-15T02:34:12.472Z"
+      ],
+      [
+        "https://kitaalef.com/ar/news/usc-lucas-visual-storytelling",
+        "ar",
+        "2026-12-15T02:34:12.472Z"
+      ],
+      [
+        "https://kitaalef.com/en/news/usc-lucas-visual-storytelling",
+        "en",
+        "2026-12-15T02:34:12.472Z"
+      ],
+      [
+        "https://kitaalef.com/ru/news/usc-lucas-visual-storytelling",
+        "ru",
+        "2026-12-15T02:34:12.472Z"
+      ],
+      [
+        "https://kitaalef.com/news/uwf-fisheries-robot-hand",
+        "he",
+        "2026-12-14T20:08:40.009Z"
+      ],
+      [
+        "https://kitaalef.com/ar/news/uwf-fisheries-robot-hand",
+        "ar",
+        "2026-12-14T20:08:40.009Z"
+      ],
+      [
+        "https://kitaalef.com/en/news/uwf-fisheries-robot-hand",
+        "en",
+        "2026-12-14T20:08:40.009Z"
+      ],
+      [
+        "https://kitaalef.com/ru/news/uwf-fisheries-robot-hand",
+        "ru",
+        "2026-12-14T20:08:40.009Z"
+      ],
+      [
+        "https://kitaalef.com/news/uwf-honors-credit-thresholds",
+        "he",
+        "2026-12-17T00:25:50.543Z"
+      ],
+      [
+        "https://kitaalef.com/ar/news/uwf-honors-credit-thresholds",
+        "ar",
+        "2026-12-17T00:25:50.543Z"
+      ],
+      [
+        "https://kitaalef.com/en/news/uwf-honors-credit-thresholds",
+        "en",
+        "2026-12-17T00:25:50.543Z"
+      ],
+      [
+        "https://kitaalef.com/ru/news/uwf-honors-credit-thresholds",
+        "ru",
+        "2026-12-17T00:25:50.543Z"
+      ],
+      [
+        "https://kitaalef.com/news/york-teaching-award-nominations",
+        "he",
+        "2026-12-20T00:30:02.259Z"
+      ],
+      [
+        "https://kitaalef.com/ar/news/york-teaching-award-nominations",
+        "ar",
+        "2026-12-20T00:30:02.259Z"
+      ],
+      [
+        "https://kitaalef.com/en/news/york-teaching-award-nominations",
+        "en",
+        "2026-12-20T00:30:02.259Z"
+      ],
+      [
+        "https://kitaalef.com/ru/news/york-teaching-award-nominations",
+        "ru",
+        "2026-12-20T00:30:02.259Z"
+      ],
+      [
+        "https://kitaalef.com/news/york-winter-canadian-readings",
+        "he",
+        "2026-12-17T00:25:50.543Z"
+      ],
+      [
+        "https://kitaalef.com/ar/news/york-winter-canadian-readings",
+        "ar",
+        "2026-12-17T00:25:50.543Z"
+      ],
+      [
+        "https://kitaalef.com/en/news/york-winter-canadian-readings",
+        "en",
+        "2026-12-17T00:25:50.543Z"
+      ],
+      [
+        "https://kitaalef.com/ru/news/york-winter-canadian-readings",
+        "ru",
+        "2026-12-17T00:25:50.543Z"
+      ]
+    ]
+  },
+  "keyboardLocal": [
+    {
+      "lang": "en",
+      "width": 320,
+      "estimate": 60,
+      "keyboard": true
+    },
+    {
+      "lang": "en",
+      "width": 390,
+      "estimate": 60,
+      "keyboard": true
+    },
+    {
+      "lang": "en",
+      "width": 430,
+      "estimate": 60,
+      "keyboard": true
+    },
+    {
+      "lang": "en",
+      "width": 768,
+      "estimate": 60,
+      "keyboard": true
+    },
+    {
+      "lang": "en",
+      "width": 1440,
+      "estimate": 60,
+      "keyboard": true
+    },
+    {
+      "lang": "ar",
+      "width": 320,
+      "estimate": 60,
+      "keyboard": true
+    },
+    {
+      "lang": "ar",
+      "width": 390,
+      "estimate": 60,
+      "keyboard": true
+    },
+    {
+      "lang": "ar",
+      "width": 430,
+      "estimate": 60,
+      "keyboard": true
+    },
+    {
+      "lang": "ar",
+      "width": 768,
+      "estimate": 60,
+      "keyboard": true
+    },
+    {
+      "lang": "ar",
+      "width": 1440,
+      "estimate": 60,
+      "keyboard": true
+    },
+    {
+      "lang": "ru",
+      "width": 320,
+      "estimate": 60,
+      "keyboard": true
+    },
+    {
+      "lang": "ru",
+      "width": 390,
+      "estimate": 60,
+      "keyboard": true
+    },
+    {
+      "lang": "ru",
+      "width": 430,
+      "estimate": 60,
+      "keyboard": true
+    },
+    {
+      "lang": "ru",
+      "width": 768,
+      "estimate": 60,
+      "keyboard": true
+    },
+    {
+      "lang": "ru",
+      "width": 1440,
+      "estimate": 60,
+      "keyboard": true
+    },
+    {
+      "lang": "he",
+      "width": 320,
+      "estimate": 60,
+      "keyboard": true
+    },
+    {
+      "lang": "he",
+      "width": 390,
+      "estimate": 60,
+      "keyboard": true
+    },
+    {
+      "lang": "he",
+      "width": 430,
+      "estimate": 60,
+      "keyboard": true
+    },
+    {
+      "lang": "he",
+      "width": 768,
+      "estimate": 60,
+      "keyboard": true
+    },
+    {
+      "lang": "he",
+      "width": 1440,
+      "estimate": 60,
+      "keyboard": true
+    }
+  ],
+  "archiveSource": {
+    "matched": true,
+    "checked": "2026-12-20T09:45:53.453Z",
+    "url": "https://blogs.loc.gov/teachers/2026/12/helping-students-investigate-data-and-democracy-with-holleriths-punch-cards-and-census-visualizations/",
+    "hashes": [
+      "316be4c52bdc2603ba68ba38b3aaa376b1aeabada26f06c60213f4f2757bafd1",
+      "aa74320d58788802a9463ddc0c4562e5320ef856d56895416ef65cc2b7e8cee8",
+      "b199b4752a9f60f160cdc375a540724a29a359d244ba048012adbd63e3b684ed"
+    ]
+  },
+  "archiveChecks": {
+    "checked": "2026-12-20T10:30:24.939461+00:00",
+    "held": [],
+    "rows": [
+      {
+        "modified": "2026-12-20",
+        "path": "/news/library-of-congress-census-punch-cards",
+        "lang": "he",
+        "status": 200,
+        "author": "KitaAlef Team",
+        "published": "2026-12-13T00:28:32.339Z",
+        "selfCanonical": true,
+        "alternates": 5,
+        "outsideLatest30": true,
+        "outsideRecent": true,
+        "regularSitemap": true,
+        "source": true,
+        "article": true,
+        "images": 3
+      },
+      {
+        "modified": "2026-12-20",
+        "path": "/ar/news/library-of-congress-census-punch-cards",
+        "lang": "ar",
+        "status": 200,
+        "author": "KitaAlef Team",
+        "published": "2026-12-13T00:28:32.339Z",
+        "selfCanonical": true,
+        "alternates": 5,
+        "outsideLatest30": true,
+        "outsideRecent": true,
+        "regularSitemap": true,
+        "source": true,
+        "article": true
+      },
+      {
+        "modified": "2026-12-20",
+        "path": "/ru/news/library-of-congress-census-punch-cards",
+        "lang": "ru",
+        "status": 200,
+        "author": "KitaAlef Team",
+        "published": "2026-12-13T00:28:32.339Z",
+        "selfCanonical": true,
+        "alternates": 5,
+        "outsideLatest30": true,
+        "outsideRecent": true,
+        "regularSitemap": true,
+        "source": true,
+        "article": true
+      },
+      {
+        "modified": "2026-12-20",
+        "path": "/en/news/library-of-congress-census-punch-cards",
+        "lang": "en",
+        "status": 200,
+        "author": "KitaAlef Team",
+        "published": "2026-12-13T00:28:32.339Z",
+        "selfCanonical": true,
+        "alternates": 5,
+        "outsideLatest30": true,
+        "outsideRecent": true,
+        "regularSitemap": true,
+        "source": true,
+        "article": true
+      }
+    ]
+  },
+  "archiveArt": {
+    "library-of-congress-census-punch-cards": {
+      "urls": [
+        "https://kitaalef.com/media/editorial/library-of-congress-census-punch-cards/wide.webp?v=c1",
+        "https://kitaalef.com/media/editorial/library-of-congress-census-punch-cards/standard.webp?v=c1",
+        "https://kitaalef.com/media/editorial/library-of-congress-census-punch-cards/square.webp?v=c1"
+      ],
+      "watermarkErrors": [
+        7.19,
+        7.18,
+        7.36
+      ],
+      "digests": [
+        "fedb84955c0ee5124b0afe701aa1d7da2b8f3dd5008627785427c8b3cc448b04",
+        "d95a5f97a3d33fd206e82847bb9a5c9dda0ffc646df2cc0b554b7a6c46ec100d",
+        "9f8c601a7fb6c4f51727ac0ec1c16416d0f643e6e4a348e2a60bc198be578127"
+      ]
+    }
+  },
+  "startup": [
+    {
+      "delay": 0,
+      "start": "8 + 0 = 8",
+      "shown": "0",
+      "label": "8 + 0 = 8",
+      "next": "1",
+      "nextLabel": "8 + 1 = 9"
+    },
+    {
+      "delay": 500,
+      "start": "8 + 0 = 8",
+      "shown": "0",
+      "label": "8 + 0 = 8",
+      "next": "1",
+      "nextLabel": "8 + 1 = 9"
+    },
+    {
+      "delay": 1200,
+      "start": "8 + 1 = 9",
+      "shown": "1",
+      "label": "8 + 1 = 9",
+      "next": "2",
+      "nextLabel": "8 + 2 = 10"
+    }
+  ],
+  "withoutJavaScript": {
+    "widths": [
+      320,
+      1440
+    ],
+    "languages": [
+      "he",
+      "en",
+      "ar",
+      "ru"
+    ],
+    "visibleEstimate": 60,
+    "overflow": false
+  }
+}

@@ -1,5 +1,7 @@
 # KitaAlef · Production, content and SEO acceptance
 
+[December 20 · News catalog submissions and a lesson on unequal samples](KitaAlef-CATALOG-RECEIPTS-2026-12-20.md) · [Receipts](../content/completion/catalog-receipts-dec20-live.json)
+
 [December 20 · Weekly language targets and the classroom voting simulator](KitaAlef-LANGUAGE-TARGETS-2026-12-20.md) · [Receipts](../content/completion/language-targets-dec20-live.json)
 
 [December 20 · Grade 5 separation and solutions](KitaAlef-GRADE-FIVE-CHEMISTRY-2026-12-20.md) · [Live checks](../content/completion/grade-five-chemistry-dec20-live.json) · [Eligible worksheet gaps](../content/completion/worksheet-eligible-status.json)
