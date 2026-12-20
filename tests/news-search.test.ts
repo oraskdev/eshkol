@@ -21,3 +21,26 @@ it("keeps language boundaries and withdraws outdated translations, even on a mat
   expect(matchNews(row, "ar", "ـ")).toBeNull();
   expect(matchNews(row, "he", "שטר")?.intro).toBe(row.intro);
 });
+
+it("finds graduation figures across local digit and grouping conventions", () => {
+  const report = originals.find(x => x.slug === "boise-graduates-and-awards")!;
+  for (const [language, query, displayed] of [
+    ["ar", "٢٬٧٣٧", "2,737"], ["ar", "۳۴۲۸", "3,428"], ["he", "3428", "3,428"],
+    ["ru", "2\u202f737", "2 737"], ["en", "2737", "2,737"],
+  ] as const) {
+    expect(matchNews(report, language, query)?.intro).toContain(displayed);
+  }
+  const grant = originals.find(x => x.slug === "pensacola-marine-engineering-labs")!;
+  expect(matchNews(grant, "ru", "1,9 млн")).toBeTruthy();
+  expect(matchNews(grant, "ru", "19 млн")).toBeNull();
+  expect(matchNews({...report, intro:"תיקון"}, "ar", "٢٧٣٧")).toBeNull();
+});
+
+it("locates Wi-Fi activities with a keyboard space or a nonbreaking hyphen", () => {
+  const report = originals.find(x => x.slug === "wifi-materials-classroom-test")!;
+  for (const query of ["wifi", "Wi Fi", "Wi‑Fi"]) {
+    expect(matchNews(report, "en", query)?.title).toContain("Wi-Fi");
+    expect(matchNews(report, "ru", query)?.title).toContain("Wi-Fi");
+  }
+  expect(matchNews(report, "he", "wifi")).toBeNull();
+});
