@@ -7,15 +7,16 @@ import { publicationVariants } from "../../src/lib/editorial/news-editions";
 import { localePath } from "../../src/lib/i18n/config";
 import { SITE } from "../../src/lib/public-site";
 
+import { catalogAck, indexNowStateKey as STATE, newsCatalogs } from "../../src/lib/growth/news-catalog-receipts";
 import { measurementRevisions } from "../../src/lib/learning/measurement-revisions";
 
 // Keep the original URL hashes for rollback. A separate prefixed marker tracks
-// a reviewed lesson revision, only when the live sitemap confirms its date.
+// a reviewed lesson or catalog revision, only when the live sitemap confirms its date.
 // Start at rollout to avoid replaying the historical catalogue.
 const REVISION_START = "2026-12-17";
 // Runs once per release after that release serves traffic; only sitemap URLs are sent.
 const ENDPOINT = "https://www.bing.com/indexnow";
-const STATE = "indexnow-sent";
+
 const LIMIT = 10000; // IndexNow maximum per request.
 const parser = new XMLParser({ isArray: (n) => n === "sitemap" || n === "url" });
 const digest = (url: string) => createHash("sha256").update(url).digest("hex").slice(0, 12);
@@ -54,6 +55,8 @@ async function inventory(fetcher: typeof fetch) {
       const url = new URL(row.loc);
       if (url.origin !== SITE || url.href !== SITE + url.pathname) continue;
       urls.add(url.href);
+      const catalog = newsCatalogs.find(item => item.path === url.pathname);
+      if (catalog?.marker && catalog.date === row.lastmod) revisions.set(url.href, catalog.marker);
       const revised = measurementRevisions[url.pathname];
       if (/^\/learn\/[a-z0-9-]+$/.test(url.pathname) && revised && revised >= REVISION_START && revised === row.lastmod) {
         revisions.set(url.href, "r:" + digest(url.href + "#" + revised));
@@ -82,7 +85,7 @@ export async function submitIndexNow(db: PrismaClient, fetcher: typeof fetch = f
   });
   if (!all) return null;
   const fresh = all.urls.filter(u => !sent.has(all.revisions.get(u) ?? digest(u))).slice(0, LIMIT);
-  const edits = fresh.filter(u => all.revisions.has(u) && sent.has(digest(u)));
+  const edits = fresh.filter(u => u.startsWith(SITE + "/learn/") && all.revisions.has(u) && sent.has(digest(u)));
   if (fresh.length) {
     const res = await fetcher(ENDPOINT, {
       method: "POST",
@@ -92,6 +95,16 @@ export async function submitIndexNow(db: PrismaClient, fetcher: typeof fetch = f
     });
     // 200 = accepted, 202 = accepted pending key validation. Anything else is retried next cycle.
     if (res.status !== 200 && res.status !== 202) throw Error("IndexNow HTTP " + res.status);
+    const received = new Date();
+    const catalogs = newsCatalogs.filter(({ path, marker }) =>
+      marker && all.revisions.get(SITE + path) === marker && fresh.includes(SITE + path));
+    for (const { marker } of catalogs) {
+      if (marker) sent.add(catalogAck(marker, res.status, received));
+    }
+    if (catalogs.length) console.info("IndexNow news catalogs", JSON.stringify({
+      commit, status: res.status, received: received.toISOString(),
+      revisions: catalogs.map(({path,date}) => ({path,date})),
+    }));
     for (const u of fresh) {
       sent.add(digest(u));
       const revision = all.revisions.get(u);

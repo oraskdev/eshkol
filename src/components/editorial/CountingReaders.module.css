@@ -51,3 +51,9 @@
 .ballots span { text-align: center; font: bold 1rem/1.6 Arial, sans-serif; color: white; background: #075e61; border-radius: .2rem; }
 .ballots span[data-against] { background: #7d4026; }
 .vote strong { margin-top: .4rem; }
+.sample { width: 100%; max-width: 32rem; border-collapse: collapse; color: #162e4a; background: white; }
+.sample caption { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); }
+.sample :is(th,td) { padding: .55rem .35rem; text-align: center; border: 1px solid #9bbfbf; overflow-wrap: break-word; }
+.sample thead { background: #dbefeb; line-height: 1.35; }
+.sample tbody th { color: #075e61; background: #edf7f7; }
+.activity bdi[dir="ltr"] { white-space: nowrap; }
