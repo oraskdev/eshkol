@@ -2069,5 +2069,41 @@
         "text": "ציירו ג׳ירפה שמותחת את צווארה אל ענף. נסחו שאלה לילד צעיר שתעזור לו להבחין בפרט בציור. אחר כך כתבו שאלה לקבוצה בוגרת יותר על מה שהיה כדאי לצפות בו במשך יום שלם. אילו פרטים נשארו זהים בשתי הגרסאות?"
       }
     ]
+  },
+  {
+    "slug": "three-summers-data-evidence",
+    "source": "press-boisestate-edu",
+    "url": "https://www.boisestate.edu/news/2026/12/17/three-internships-one-idaho-career-computing-ph-d-graduate-joins-simplot-as-a-data-scientist/",
+    "sourceTitle": "Three internships, one Idaho career: Computing Ph.D. graduate joins Simplot as a data scientist",
+    "announcedAt": "2026-12-17T21:33:44+00:00",
+    "eventDate": null,
+    "sourceScope": "דיווח המבוסס על הפרסום המקורי המקושר. הפעילות לכיתה נכתבה במערכת כיתה א׳.",
+    "verifiedParagraphHashes": [
+      "6bbc19270ac14ebe7b22e3fa83f06830d9acb8a26b7a41dec78746454a87f170",
+      "80f44181a30994546a3cc6f5f6332036ff0e851cba78f126f9e1c1dab160f0b8",
+      "55bcb52ca006416d6ff0d25cc584f94c3770c72af8fac1e472c07ecc04d1369b",
+      "f11637fab8603e57766bfe1fd74d975bbcde3bd2513e8672df6d69f6a260b7ac",
+      "be5b7bc9191aad7c94099cc800020cdaa0093dc7d5bd62543fa536b8e1d207de"
+    ],
+    "markers": [
+      "Mostofa Najmus Sakib came to Boise State U",
+      "Sakib’s path began with roads. While pursu",
+      "Sakib spent three summers in internships,",
+      "This past summer, he interned at Simplot,",
+      "His internship led him directly to his new"
+    ],
+    "resource": "digital-source",
+    "title": "מתמונות של כבישים לניתוח דעות בשלוש התמחויות קיץ",
+    "intro": "ב־17 בדצמבר דיווחה אוניברסיטת בויסי סטייט שמוסטופה נג׳מוס סאקיב, שמסיים דוקטורט במחשוב, מצטרף לחברת סימפלוט בתפקיד מדען נתונים. הדרך לתפקיד עברה בשלושה קיצים שונים.",
+    "sections": [
+      {
+        "heading": "מה מחפשים בנתונים?",
+        "text": "בשנת 2024 פיתח סאקיב כלים לזיהוי פיזור לא אחיד של רכיבי אספלט בתמונות מסלילת כבישים. כעבור שנה חקר עמדות כלפי כלי רכב אוטונומיים בעזרת מודלים של שפה. בקיץ האחרון עבד בסימפלוט על מערכת שקוראת תוויות של מוצרים חקלאיים. בכל משימה היה עליו להחליט איזו ראיה מספיקה לתשובה."
+      },
+      {
+        "heading": "איזו שאלה נותרה פתוחה?",
+        "text": "דמיינו שיש בידיכם תצלום של תחנת אוטובוס ריקה ופתק של נוסעת שכתבה כי חיכתה זמן רב. מה אפשר ללמוד מכל מקור? הציעו רישום נוסף שיאפשר לבדוק אם האוטובוס מאחר בדרך כלל. הסבירו מדוע יום אחד אינו מספיק."
+      }
+    ]
   }
 ]
