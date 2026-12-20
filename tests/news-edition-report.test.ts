@@ -1,3 +1,5 @@
+import { EnergyLab } from "@/components/editorial/EnergyLab";
+import { editionRevision } from "@/lib/editorial/news-editions";
 import { newsInspections, editionInspections, editionTiming } from "../src/lib/growth/news-inspections";
 import { SITE } from "../src/lib/public-site";
 import { ShelfSample, censusStory } from "@/components/editorial/ShelfSample";
@@ -252,4 +254,39 @@ it("distinguishes an old crawl from a new inspection of a corrected edition", as
   expect(editionTiming(article, stamp, null)).toContain("אין מועד סריקה");
   expect(editionTiming({...article, revised:"2026-12-20"}, stamp, stamp)).toContain("אינו ידוע");
   expect(editionTiming({...article, revised:"2026-12-21"}, stamp, stamp)).toContain("הבדיקה קדמה");
+});
+
+it("counts mutually exclusive evidence ages without treating a failed check as a valid crawl", async () => {
+  const sample = story(countingStory);
+  await prisma.publication.create({data:{ ...sample, updatedAt:now, publishedAt:now }});
+  const { articles } = await newsEditionReport(now);
+  const [a] = articles;
+  const examples = ["older", "failed", "unknown", "missing", "current"].map((key, i) => ({
+    ...a, revised:null, updated:now.toISOString(), path:"/news/check-"+i, title:key,
+  }));
+  const checked = new Date(+now + 2000);
+  await prisma.seoUrlStatus.createMany({data:examples.filter(r => r.title !== "missing").map(r => ({
+    section:"news", path:r.path, url:SITE+r.path, inspectedAt:checked,
+    lastCrawlAt:r.title === "unknown" ? null : new Date(+now + (r.title === "older" ? -1000 : 1000)),
+    verdict:r.title === "failed" ? "ERROR" : "PASS",
+  }))});
+  const rows = await editionInspections({articles:examples});
+  expect(rows.map(r => r.group)).toEqual(examples.map(r => r.title));
+  expect(rows[1].crawl).toBeNull();
+  const html = renderToStaticMarkup(createElement(EditionInspections,{rows}));
+  expect(html.split('aria-label="עדכניות הבדיקות לפי מהדורה"')[1].split("</ul>")[0].match(/<strong>1<\/strong>/g)).toHaveLength(5);
+});
+
+it("ships the same overnight energy problems and unit source without requiring hydration", () => {
+  for (const locale of LOCALES) {
+    const html = renderToStaticMarkup(createElement(EnergyLab, {locale}));
+    expect(html.match(/<select/g)).toHaveLength(3);
+    expect(html.match(/disabled=""/g)).toHaveLength(3);
+    expect(html).toContain("50 W × 12 h = 600 Wh");
+    expect(html).toContain("50 × 14 − 600 = 100 Wh");
+    expect(html).toContain("(600 − 120) ÷ 12 = 40 W");
+    expect(html).toContain("www.eia.gov/energyexplained/electricity/measuring-electricity.php");
+  }
+  expect(editionRevision("colombia-student-microgrid", null)).toBe("2026-12-21");
+  expect(editionRevision("colombia-student-microgrid", "2026-12-22")).toBe("2026-12-22");
 });

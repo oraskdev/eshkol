@@ -1,5 +1,6 @@
 import { editionRevision, modifiedDate, editionsFor, newsAuthor, newsCopy } from "@/lib/editorial/news-editions";
 import { localePath, OG_LOCALE, dirOf } from "@/lib/i18n/config";
+import { EnergyLab } from "./EnergyLab";
 import { NewsLanguages } from "./NewsLanguages";
 import { familyPath, familyStages } from "@/lib/learning/family-stages";
 import { PrintPreview } from "@/components/learning/PrintPreview";
@@ -199,6 +200,7 @@ export async function Story({
             <p>{s.text}</p>
           </section>
         ))}
+        {channel === "news" && slug === "colombia-student-microgrid" && <EnergyLab locale={t.locale} />}
         {(channel === "news" || source.length > 0) && (
           <section>
             <h2>{t("מקורות ואימות")}</h2>

@@ -26,14 +26,15 @@ export function newsCopy<T extends Original>(row:T, locale:Locale): T | null {
   const translations = editionsFor(row);
   return translations ? { ...row, ...translations[locale] } : null;
 }
-// The new cover changes the original as well as the three translations.
-const coverDates: Readonly<Record<string, string>> = {
+// Shared artwork and classroom activities change all four pages.
+const sharedRevisions: Readonly<Record<string, string>> = {
+  "colombia-student-microgrid": "2026-12-21",
   "library-of-congress-census-punch-cards": "2026-12-20",
 };
 
 export function editionRevision(slug: string, translated: string | null) {
-  const art = Object.hasOwn(coverDates, slug) ? coverDates[slug] : null;
-  return art && (!translated || art > translated) ? art : translated;
+  const shared = Object.hasOwn(sharedRevisions, slug) ? sharedRevisions[slug] : null;
+  return shared && (!translated || shared > translated) ? shared : translated;
 }
 
 export function modifiedDate(updatedAt: Date, revised: string | null) {
