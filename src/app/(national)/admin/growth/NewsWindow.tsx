@@ -66,6 +66,18 @@ export function PreviousEditions({ report }: { report: EditionReport }) {
   return <details className="daily-editions">
     <summary>שבעת הימים הקודמים · תרגומים להשלמה או לבדיקה {report.outstanding}</summary>
     <p>כל שורה מתייחסת ליום הפרסום בישראל. הספירה נבדקת מחדש מול הנוסח העדכני. יום ללא כתבות אינו יוצר פער תרגום.</p>
+    <h4>עמידה ביעד לפי שפה</h4>
+    <p>הפער ליעד הוא סכום החוסרים היומיים ביחס ל־{dailyNewsTarget} כתבות בכל שפה. הספירה לבדיקה כוללת רק תרגומים חסרים או לא מעודכנים של כתבות קיימות. אין לחבר את שני המספרים.</p>
+    <ul className="growth-bars weekly-languages" aria-label="פרסום לפי שפה בשבעת הימים המלאים">
+      {report.weekly.map(({ locale, editions, daysMet, missing, shortfall }) => <li key={locale}>
+        <div>
+          <bdi lang={locale}>{LOCALE_NAMES[locale]}</bdi>
+          <span>פורסמו {editions} · היעד הושג ב־{daysMet} מתוך {report.previous.length} ימים</span>
+        </div>
+        <div><span>פער ליעד {shortfall}</span><strong>לבדיקה {missing}</strong></div>
+      </li>)}
+    </ul>
+    <h4>בדיקה לפי יום פרסום</h4>
     {report.previous.map(day => <details key={day.date}>
       <summary>
         <time dateTime={day.date} dir="ltr">{day.date.split("-").reverse().join("/")}</time>

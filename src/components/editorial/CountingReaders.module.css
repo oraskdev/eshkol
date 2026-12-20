@@ -31,3 +31,23 @@
 }
 .survey h3 { margin: 0; font-size: 1.1rem; line-height: 1.45; }
 .survey details[open] > p { margin-block: 0 .9rem; padding-inline-start: 1rem; border-inline-start: 3px solid #087f83; }
+.vote { margin-block: 1rem; padding: .8rem; background: #edf5ff; border-radius: .6rem; }
+.vote p { margin-block: 0 .7rem; }
+.vote label, .vote strong { display: block; font-weight: 700; }
+.vote select {
+  display: block;
+  margin-block: .5rem;
+  min-height: 44px;
+  min-width: 5rem;
+  border: 1px solid #154e95;
+  border-radius: .4rem;
+  background: white;
+  color: #162e4a;
+  font: inherit;
+  padding-inline: .75rem;
+}
+.vote select:focus-visible { outline: 3px solid #154e95; outline-offset: 2px; }
+.ballots { display: grid; grid-template-columns: repeat(8, 1fr); gap: 3px; max-width: 18rem; margin-block: 1rem; }
+.ballots span { text-align: center; font: bold 1rem/1.6 Arial, sans-serif; color: white; background: #075e61; border-radius: .2rem; }
+.ballots span[data-against] { background: #7d4026; }
+.vote strong { margin-top: .4rem; }

@@ -1,3 +1,4 @@
+import { VoteLab } from "./VoteLab";
 import type { Locale } from "@/lib/i18n/config";
 import styles from "./CountingReaders.module.css";
 
@@ -62,6 +63,7 @@ export function ClubSurvey({ locale }: { locale: Locale }) {
       <p>{reason}</p>
     </details>)}
     <p>{t.task}</p>
+    <VoteLab locale={locale} />
     <details><summary>{t.solution}</summary><p>{t.answer}</p></details>
   </section>;
 }

@@ -28,6 +28,21 @@ function editionsForDay(date: string, rows: Publication[]) {
   };
 }
 
+// A quiet news day misses the publication target without creating translation work.
+// Calculate the shortfall per date so a historical surplus cannot erase it.
+export function weeklyLanguages(days: Pick<ReturnType<typeof editionsForDay>, "published" | "languages">[]) {
+  return LOCALES.map(locale => {
+    const counts = days.map(day => day.languages.find(row => row.locale === locale)?.count ?? 0);
+    return {
+      locale,
+      editions: counts.reduce((total, count) => total + count, 0),
+      daysMet: counts.filter(count => count >= dailyNewsTarget).length,
+      missing: days.reduce((total, day, i) => total + day.published - counts[i], 0),
+      shortfall: counts.reduce((total, count) => total + Math.max(0, dailyNewsTarget - count), 0),
+    };
+  });
+}
+
 export async function newsEditionReport(now: Date) {
   // Recheck against the current text, including corrections made after midnight.
   const rows = await prisma.publication.findMany({
@@ -50,6 +65,7 @@ export async function newsEditionReport(now: Date) {
     ...daily(pace.today),
     pace,
     previous,
+    weekly: weeklyLanguages(previous),
     outstanding: previous.reduce((n, day) => n + day.missingCopies, 0),
   };
 }
