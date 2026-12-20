@@ -126,6 +126,11 @@ export async function indexXML(now = new Date()) {
       "</sitemapindex>",
   );
 }
+function alternates(path: string) {
+  return LOCALES.map((l) => '<xhtml:link rel="alternate" hreflang="' + l + '" href="' + xml(SITE + localePath(l, path)) + '"/>').join("") +
+    '<xhtml:link rel="alternate" hreflang="x-default" href="' + xml(SITE + path) + '"/>';
+}
+
 function sitemapEntry(path: string, extra = "") {
   // A recorded revision wins; otherwise the date the page was first published (git history).
   const revised = measurementRevisions[path] ?? (firstPublished as Record<string, string>)[path];
@@ -174,7 +179,13 @@ export async function mapXML(file: string, now = new Date()) {
         },
       });
     content = rows
-      .flatMap(r=>publicationVariants({...r, intro:r.intro ?? "", sections:r.sections ?? []}))
+      .flatMap(row => {
+        const variants = publicationVariants({ ...row, intro: row.intro ?? "", sections: row.sections ?? [] });
+        // Only approved, digest-matched translations have reciprocal URLs.
+        // Keep the 48-hour Google News feed independent of the regular sitemap.
+        const links = !recent && variants.length > 1 ? alternates("/news/" + row.slug) : "";
+        return variants.map(edition => ({ ...edition, links }));
+      })
       .slice(0,recent ? recentLimit : sitemapPageSize)
       .map(
         (r) =>
@@ -183,7 +194,7 @@ export async function mapXML(file: string, now = new Date()) {
           xml(localePath(r.language, "/" + r.channel + "/" + r.slug)) +
           "</loc><lastmod>" +
           modifiedDate(r.updatedAt, r.revised) +
-          "</lastmod>" +
+          "</lastmod>" + r.links +
           (recent
             ? "<news:news><news:publication><news:name>KitaNews</news:name><news:language>" + r.language + "</news:language></news:publication><news:publication_date>" +
               r.publishedAt!.toISOString() +
@@ -197,9 +208,6 @@ export async function mapXML(file: string, now = new Date()) {
   } else if (map === "languages") {
     // Arabic, English and Russian versions of fully translated pages, each listing every language.
     const paths = [...TRANSLATED_PATHS];
-    const alternates = (path: string) =>
-      LOCALES.map((l) => '<xhtml:link rel="alternate" hreflang="' + l + '" href="' + xml(SITE + localePath(l, path)) + '"/>').join("") +
-      '<xhtml:link rel="alternate" hreflang="x-default" href="' + xml(SITE + path) + '"/>';
     content = paths
       .flatMap((path) => LOCALES.filter((l) => l !== "he").map((l) => sitemapEntry(localePath(l, path), alternates(path))))
       .slice(offset, offset + sitemapPageSize)
@@ -207,7 +215,7 @@ export async function mapXML(file: string, now = new Date()) {
   } else
     content = (publicGroups().get(map) ?? [])
       .slice(offset, offset + sitemapPageSize)
-      .map((path) => sitemapEntry(path))
+      .map((path) => sitemapEntry(path, TRANSLATED_PATHS.has(path) ? alternates(path) : ""))
       .join("");
   if (page > 1 && !content) return new Response(null, { status: 404 });
   return respondXML(

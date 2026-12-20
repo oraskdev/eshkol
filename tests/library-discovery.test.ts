@@ -27,3 +27,21 @@ it("keeps every matching result reachable exactly once, including the last parti
   expect(resultMetadata({}, "/learn", { page: "2" }).alternates?.canonical).toBe("https://kitaalef.com/learn?page=2");
   expect(resultMetadata({}, "/learn", { page: "2", q: "שטח" }).robots).toEqual({ index: false, follow: true });
 });
+
+it("separates filters from tracking and only paginates actual result pages", () => {
+  const base = { title: { absolute: "לימוד | KitaAlef" }, robots: { index: true } };
+  const page = resultMetadata(base, "/learn", { page: "2", utm_source: "family" });
+  expect(page.alternates?.canonical).toBe("https://kitaalef.com/learn?page=2");
+  expect(page.title).toEqual({ absolute: "לימוד – עמוד 2 | KitaAlef" });
+  expect(page.robots).toEqual(base.robots);
+  expect(resultMetadata(base, "/tools", { page: "3" })).toEqual(base);
+  for (const [path, key] of [
+    ["/learn", "kind"], ["/worksheets", "level"], ["/teachers", "band"],
+    ["/calendars", "institution"], ["/calendars", "through"], ["/tools", "q"],
+    ["/magazine", "q"], ["/magazine/category/enrichment", "q"], ["/calculators", "q"],
+  ]) {
+    for (const v of ["", "art", ["art", "math"]]) {
+      expect(resultMetadata(base, path, { [key]: v }).robots).toEqual({ index: false, follow: true });
+    }
+  }
+});

@@ -1,3 +1,4 @@
+import { catalogFilters } from "./src/lib/seo/catalog-filters";
 import type { NextConfig } from "next";
 import { COVER_PATHS, PUBLIC_PATHS } from "./src/lib/public-site";
 import { LOCALE_PREFIXES, TRANSLATED_PATHS } from "./src/lib/i18n/config";
@@ -35,11 +36,6 @@ const nextConfig: NextConfig = {
       ...[...PUBLIC_PATHS.filter(path => !/^\/(?:learn|worksheets|coloring)\/[^/]+$/.test(path) && !path.startsWith("/worksheets/grades/")), "/worksheets/grades/:grade", "/worksheets/grades/:grade/:subject", "/coloring/:slug", "/learn/:slug", "/api/learning/preview/:item", "/worksheets/:slug", "/magazine/:slug","/news/:slug","/editorial/:asset","/coloring-thumbs/:asset","/sitemaps/:map","/rss/:feed", "/sitemap.xml", "/robots.txt", "/class-adventure.webp", "/class-studio.webp", "/class-medal.webp", "/kita-prism.webp", "/learning-studio.webp", "/class-islands.webp", "/llms.txt", "/icon.svg", "/icons/:asset*", "/favicon.ico", "/favicon.png", ...COVER_PATHS].map((source) => ({
         source, headers: [{ key: "X-Robots-Tag", value: "index, follow, max-image-preview:large" }],
       })),
-      ...["q", "on"].map((key) => ({
-        source: "/calendars",
-        has: [{ type: "query" as const, key, value: ".+" }],
-        headers: [{ key: "X-Robots-Tag", value: "noindex, follow" }],
-      })),
       // Arabic, English and Russian: untranslated pages stay out of the index but pass links on;
       // fully translated pages (hreflang alternates in languages.xml) are indexable.
       ...LOCALE_PREFIXES.flatMap((l) => [
@@ -50,11 +46,15 @@ const nextConfig: NextConfig = {
         })),
       ]),
       // Filtered archives point to the clean catalog and stay out of search.
-      ...["", ...LOCALE_PREFIXES].map(prefix => ({
-        source: prefix + "/news",
-        has: [{ type: "query" as const, key: "q" }],
-        headers: [{ key: "X-Robots-Tag", value: "noindex, follow" }],
-      })),
+      ...Object.entries(catalogFilters).flatMap(([path, keys]) =>
+        (path === "/news" ? ["", ...LOCALE_PREFIXES] : [""]).flatMap(prefix =>
+          keys.map(key => ({
+            source: prefix + path,
+            has: [{ type: "query" as const, key }],
+            headers: [{ key: "X-Robots-Tag", value: "noindex, follow" }],
+          })),
+        ),
+      ),
       // This route validates a published row and serves only watermark crops.
       { source: "/media/editorial/:slug/:file", headers: [
         { key: "X-Robots-Tag", value: "index, follow, max-image-preview:large" },

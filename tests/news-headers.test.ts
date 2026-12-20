@@ -18,6 +18,13 @@ it("overrides the locale default only for reviewed news and the published art ro
     expect(await robots(prefix+"/news")).toMatch(/^index,/);
     expect(await robots(prefix+"/news?q=ticket")).toBe("noindex, follow");
   }
+  for (const path of ["/magazine?q=ticket", "/magazine/category/enrichment?q=a&q=b",
+    "/calculators?q=tax", "/tools?q=time", "/worksheets?level=basic",
+    "/learn?kind=lesson", "/teachers?band=1", "/calendars?institution=huji",
+    "/calendars?through=2026-12-20"]) {
+    expect(await robots(path), path).toBe("noindex, follow");
+  }
+  expect(await robots("/learn?page=2&utm_source=family")).toMatch(/^index,/);
   for(const prefix of LOCALE_PREFIXES) {
     for(const key of Object.keys(editions)) {
       const route = prefix+"/news/"+key;
