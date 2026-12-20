@@ -1,5 +1,7 @@
 # KitaAlef Growth Intelligence — implementation and acceptance
 
+[December 20 · Education news in four languages](KitaAlef-NEWS-2026-12-20.md) · [Release and search receipts](../content/completion/dec20-news-live.json)
+
 [Practice bank verification, December 17](KitaAlef-MOSAIC-LAB-2026-12-17.md) · [Latest receipts](../content/completion/area-bank-dec17-live.json). Production serves 53,490 checked exercises. All 113 bank lessons passed revision and delivery checks. Carry 731 activeInspectionPaths from area-bank-dec17-live.json. Four withdrawn Córdoba editions remain excluded. Keep Al-Qasemi and Shenkar held. Recheck GA4 access, report delivery and quota-limited URL inspection.
 
 [Area practice and GA4 comparison, December 17](KitaAlef-MOSAIC-LAB-2026-12-17.md) · [Verification](../content/completion/mosaic-lab-dec17-live.json). Two existing lessons added 48 checked problems, bringing the total to 4,245. GA4 now compares page views alongside active users on closed property days. Verified all 40 news editions. Keep 625 live URLs pending provider evidence.

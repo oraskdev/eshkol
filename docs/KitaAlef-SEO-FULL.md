@@ -1,5 +1,7 @@
 # KitaAlef · Production, content and SEO acceptance
 
+[December 20 · Education news in four languages](KitaAlef-NEWS-2026-12-20.md) · [Release and search receipts](../content/completion/dec20-news-live.json)
+
 ## כימיה לכיתה ג׳ · תכונות של חומרים ומצבי צבירה · 20 בדצמבר 2026
 
 [עשרה דפי עבודה](https://kitaalef.com/worksheets/grades/3/chemistry) · [דוח בדיקה](KitaAlef-GRADE-THREE-CHEMISTRY-2026-12-20.md) · [נתוני האימות](../content/completion/grade-three-chemistry-dec20-live.json)
