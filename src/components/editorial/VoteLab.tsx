@@ -1,6 +1,6 @@
 "use client";
 
-import { useId, useState } from "react";
+import { useEffect, useId, useState } from "react";
 import type { Locale } from "@/lib/i18n/config";
 import styles from "./CountingReaders.module.css";
 
@@ -29,6 +29,9 @@ const labels = {
 
 export function VoteLab({ locale }: { locale: Locale }) {
   const id = useId();
+  // Keep the server-rendered tally and selector in sync until events are handled.
+  const [ready, setReady] = useState(false);
+  useEffect(() => setReady(true), []);
   const [extra, setExtra] = useState(0);
   const t = labels[locale];
   const yes = 8 + extra;
@@ -36,7 +39,7 @@ export function VoteLab({ locale }: { locale: Locale }) {
   return <div className={styles.vote}>
     <p>{t.task}</p>
     <label htmlFor={id}>{t.field}</label>
-    <select id={id} value={extra} onChange={event => setExtra(Number(event.target.value))}>
+    <select id={id} disabled={!ready} value={extra} onChange={event => setExtra(Number(event.target.value))}>
       {[0, 1, 2, 3, 4, 5, 6].map(n => <option key={n} value={n}>{n}</option>)}
     </select>
     <div aria-hidden="true" className={styles.ballots}>

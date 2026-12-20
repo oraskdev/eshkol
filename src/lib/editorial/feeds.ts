@@ -1,5 +1,5 @@
 import firstPublished from "../../../content/seo/first-published.json";
-import { publicationVariants } from "./news-editions";
+import { modifiedDate, publicationVariants } from "./news-editions";
 import { LOCALES, localePath, TRANSLATED_PATHS } from "@/lib/i18n/config";
 import { measurementRevisions } from "@/lib/learning/measurement-revisions";
 import { prisma } from "@/lib/db";
@@ -182,7 +182,7 @@ export async function mapXML(file: string, now = new Date()) {
           SITE +
           xml(localePath(r.language, "/" + r.channel + "/" + r.slug)) +
           "</loc><lastmod>" +
-          (r.revised && r.revised > r.updatedAt.toISOString().slice(0,10) ? r.revised : r.updatedAt.toISOString()) +
+          modifiedDate(r.updatedAt, r.revised) +
           "</lastmod>" +
           (recent
             ? "<news:news><news:publication><news:name>KitaNews</news:name><news:language>" + r.language + "</news:language></news:publication><news:publication_date>" +
