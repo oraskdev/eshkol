@@ -81,3 +81,21 @@ it("keeps the December 13 census lesson with its three translations and revised 
   }
   expect(publicationVariants({...row, intro:"correction"})).toHaveLength(1);
 });
+
+it("links all reviewed news editions in both directions and drops alternates on correction", async () => {
+  const row = batch[0];
+  const query = vi.spyOn(prisma.publication, "findMany").mockResolvedValue([row] as never);
+  const body = await (await mapXML("news", when)).text();
+  const path = "/news/" + row.slug;
+  for (const language of ["he", "ar", "en", "ru"] as const) {
+    const entry = body.split("<loc>" + SITE + localePath(language, path) + "</loc>")[1].split("</url>")[0];
+    for (const alternate of ["he", "ar", "en", "ru", "x-default"] as const) {
+      const expected = SITE + localePath(alternate === "x-default" ? "he" : alternate, path);
+      expect(entry).toContain('hreflang="' + alternate + '" href="' + expected + '"');
+    }
+  }
+  query.mockResolvedValue([{ ...row, intro: row.intro + " updated" }] as never);
+  const corrected = await (await mapXML("news", when)).text();
+  expect(corrected).toContain("<loc>" + SITE + path + "</loc>");
+  expect(corrected).not.toMatch(/hreflang|\/(en|ru|ar)\/news\//);
+});

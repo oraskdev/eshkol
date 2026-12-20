@@ -4,7 +4,9 @@ import { LibrarySearch } from "./LibrarySearch";
 import Link from "next/link";
 import { SiteFrame } from "@/components/marketing/SiteFrame";
 import { centers, hubSearchCopy, type Center } from "@/lib/learning/catalog";
-import { publicMetadata } from "@/lib/public-site";
+import { isCatalogSearch } from "@/lib/seo/catalog-filters";
+import { pageNumber } from "@/lib/learning/result-pages";
+import { breadcrumbLd, publicMetadata } from "@/lib/public-site";
 import { Catalog } from "./Catalog";
 import { getT } from "@/lib/i18n/server";
 import { DiscoveryLinks } from "@/components/seo/DiscoveryLinks";
@@ -22,10 +24,16 @@ export async function Hub({
 }) {
   const t = await getT();
   const [title, desc] = centers[center].map((s) => t(s));
+  const path = "/" + center;
+  const breadcrumbs = t.locale === "he" && !isCatalogSearch(path, filters) && pageNumber(filters.page) === 1
+    ? breadcrumbLd([[t("בית"), "/"], [title, path]]) : null;
   const val = (s: unknown) => (typeof s === "string" ? s.slice(0, 100) : "");
   return (
     <SiteFrame>
       <section className={"library hub-" + center}>
+        {breadcrumbs && <script type="application/ld+json" dangerouslySetInnerHTML={{
+          __html: JSON.stringify(breadcrumbs).replaceAll("<", "\\u003c"),
+        }} />}
         <nav aria-label={t("נתיב ניווט")}>
           <Link href="/">{t("בית")}</Link> / {title}
         </nav>

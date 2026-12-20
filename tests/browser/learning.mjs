@@ -77,6 +77,14 @@ async function emailForm(page, email, login = false) {
 }
 async function browse(page) {
   let gameCount;
+  for (const path of ["/magazine", "/magazine/category/enrichment"]) {
+    const res = await page.goto(base + path + "?q=book&q=math");
+    assert.equal(res.status(), 200);
+    assert.equal(res.headers()["x-robots-tag"], "noindex, follow");
+    assert.equal(await page.locator('meta[name="robots"]').getAttribute("content"), "noindex, follow");
+    assert.equal(await page.locator('link[rel="canonical"]').getAttribute("href"), "https://kitaalef.com" + path);
+    assert.equal(await page.locator('.library-filter input[name="q"]').inputValue(), "book");
+  }
   for (const path of [
     "/",
     "/kindergarten",

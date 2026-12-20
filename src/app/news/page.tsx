@@ -1,7 +1,9 @@
+import { resultMetadata } from "@/lib/learning/result-pages";
+import { firstQuery, type Filters } from "@/lib/seo/catalog-filters";
 import { Archive } from "@/components/editorial/Archive";
 import { publicMetadata } from "@/lib/public-site";
 import { localizedMetadata } from "@/lib/i18n/metadata";
-type NewsProps = { searchParams: Promise<{ q?: string | string[] }> };
+type NewsProps = { searchParams: Promise<Filters> };
 
 export async function generateMetadata({ searchParams }: NewsProps) {
   const metadata = await localizedMetadata("/news", (t) =>
@@ -11,12 +13,10 @@ export async function generateMetadata({ searchParams }: NewsProps) {
       t("עדכונים ממקורות ראשוניים וקישורים להתנסות בכיתה."),
     ),
   );
-  return (await searchParams).q === undefined
-    ? metadata
-    : { ...metadata, robots: { index: false, follow: true } };
+  return resultMetadata(metadata, "/news", await searchParams);
 }
 
 export default async function Page({ searchParams }: NewsProps) {
   const { q } = await searchParams;
-  return <Archive channel="news" query={Array.isArray(q) ? q[0] : q} />;
+  return <Archive channel="news" query={firstQuery(q)} />;
 }

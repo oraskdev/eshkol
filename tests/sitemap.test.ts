@@ -409,3 +409,16 @@ it("lists the Arabic and English versions of translated pages with every hreflan
   expect(xml).toContain('hreflang="x-default" href="https://kitaalef.com/"');
   expect(xml).toContain('xmlns:xhtml="http://www.w3.org/1999/xhtml"');
 });
+
+it("gives Hebrew source pages the same sitemap links as their translations", async () => {
+  const hebrew = await (await mapXML("site")).text();
+  const versions = await (await mapXML("languages")).text();
+  const entries = (xml: string) => Object.fromEntries([...xml.matchAll(/<url><loc>(.*?)<\/loc>(.*?)<\/url>/g)]
+    .map(([, url, row]) => [url, row.match(/<xhtml:link[^>]*\/>/g) ?? []]));
+  const source = entries(hebrew);
+  for (const [url, links] of Object.entries(entries(versions))) {
+    expect(links).toHaveLength(5);
+    expect(source[url.replace(/\.com\/(en|ar|ru)(\/|$)/, ".com/")]).toEqual(links);
+  }
+  expect(source["https://kitaalef.com/about"]).toEqual([]);
+});

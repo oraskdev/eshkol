@@ -15,11 +15,6 @@ async function section(params: Props["params"]) {
 export async function generateMetadata({ params, searchParams }: Props) {
   const center = await section(params);
   const metadata = await localizedMetadata("/" + center, (t) => hubMeta(center, t));
-  if (center === "calendars") {
-    const filters = await searchParams;
-    if (filters.q || filters.on || filters.through) return { ...metadata, robots: { index: false, follow: true } };
-  }
-  if (["calendars", "tools", "calculators", "games"].includes(center)) return metadata;
   return resultMetadata(metadata, "/" + center, await searchParams);
 }
 export default async function CenterPage({ params, searchParams }: Props) {
