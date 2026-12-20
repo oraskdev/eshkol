@@ -1,5 +1,7 @@
 # KitaAlef · Production, content and SEO acceptance
 
+[December 20 · Seven days of translation checks and a classroom survey](KitaAlef-WEEKLY-EDITIONS-2026-12-20.md) · [Receipts](../content/completion/weekly-editions-dec20-live.json)
+
 [December 20 · Grade 4 mixtures and conservation of mass](KitaAlef-GRADE-FOUR-CHEMISTRY-2026-12-20.md) · [Live checks](../content/completion/grade-four-chemistry-dec20-live.json) · [Eligible worksheet gaps](../content/completion/worksheet-eligible-status.json)
 
 Grade 4 chemistry now has ten distinct printables in each difficulty and ten in the union. Of 2,548 eligible cells, 1,366 meet the catalog minimum. The 1,182 open cells and 2,287 curriculum-review pairs are tracked separately. URL-specific indexing remains pending.
