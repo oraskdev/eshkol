@@ -29,7 +29,8 @@ export default function robots(): MetadataRoute.Robots {
   const prefixes = ["", ...LOCALE_PREFIXES];
   const disallow = prefixes.flatMap((l) => PRIVATE.flatMap((p) => forms(l + p)));
   disallow.push("/api/", "/media/");
-  // Watermarked lesson/worksheet previews (image search) and newsroom images stay crawlable.
+  // Crawlers must be able to read the noindex header on watermarked previews.
+  // Published newsroom images remain eligible for image search.
   const allow = ["/", "/api/learning/preview/", "/media/editorial/"];
   return {
     rules: [{ userAgent: "*", allow, disallow }],

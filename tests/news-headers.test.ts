@@ -35,7 +35,7 @@ it("overrides the locale default only for reviewed news and the published art ro
     expect(await robots(prefix+"/news/"+slug)).toMatch(/^index, follow, max-image-preview:large$/);
   }
   expect(await robots("/media/editorial/"+slug+"/wide.webp?v=c3")).toMatch(/^index,/);
-  for(const path of ["/ru/news/untranslated","/en/admin/growth","/media/private/file.webp","/api/learning/file"]) {
+  for(const path of ["/ru/news/untranslated","/en/admin/growth","/media/private/file.webp","/api/learning/file","/api/learning/preview/ws-fair-share-workshop"]) {
     expect(await robots(path),path).toMatch(/^noindex,/);
   }
 }, 30000);

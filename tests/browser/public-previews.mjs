@@ -24,6 +24,7 @@ try {
     assert.equal(await img.getAttribute("src"), "/api/learning/preview/" + key);
     const response = await page.request.get(origin + await img.getAttribute("src"));
     assert.equal(response.headers()["content-type"], "image/webp");
+    assert.match(response.headers()["x-robots-tag"] || "", /^noindex\b/i);
     const bytes = await response.body();
     const { width, height } = await sharp(bytes).metadata();
     assert.ok(width >= 800 && Math.abs(height / width - Math.SQRT2) < .01);
