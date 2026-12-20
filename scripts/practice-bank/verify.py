@@ -84,6 +84,21 @@ def slope(dy, dx):
 
 
 def solve(fam, p):
+    if fam == "weighted-grades":
+        kind = p["_kind"]
+        if kind == "groups":
+            scores = [p["a"]] * p["m"] + [p["b"]] * p["n"]
+            return str(Fraction(sum(scores), len(scores)))
+        assert p["w"] + p["v"] == 100
+        weight = Fraction(p["w"], 100)
+        if kind == "grade":
+            return str(p["b"] + weight * (p["a"] - p["b"]))
+        if kind == "missing":
+            valid = [b for b in range(101) if b + weight * (p["a"] - b) == p["target"]]
+            assert len(valid) == 1
+            return str(valid[0])
+        assert kind == "compare" and weight > Fraction(1, 2)
+        return str(p["gain"] * (2 * weight - 1))
     g = lambda k: p[k]
     if fam in ("add-across-ten", "two-digit-addition"):
         return str(g("a") + g("b"))

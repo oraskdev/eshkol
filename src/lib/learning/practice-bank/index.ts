@@ -1,3 +1,4 @@
+import { weightedGrades } from "./weighted";
 import { createHash } from "node:crypto";
 import { Rng, seedOf, type BankItem, type Family } from "./core";
 import { earlyFamilies } from "./early";
@@ -6,7 +7,7 @@ import { upperFamilies } from "./upper";
 
 export type { BankItem } from "./core";
 
-export const bankFamilies: Family[] = [...earlyFamilies, ...middleFamilies, ...upperFamilies];
+export const bankFamilies: Family[] = [...earlyFamilies, ...middleFamilies, ...upperFamilies, weightedGrades];
 
 const cache = new Map<string, BankItem[]>();
 

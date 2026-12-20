@@ -1,6 +1,6 @@
 "use client";
 
-import { useRef, useState } from "react";
+import { useEffect, useRef, useState } from "react";
 import styles from "./practice-bank.module.css";
 
 // Keep each mathematical run (numbers, x, brackets, operators, coordinates) in
@@ -26,7 +26,7 @@ export function mathText(text: string) {
 type Exercise = { index: number; skill: string; prompt: string };
 type Result = { correct: boolean; answer: string; why: string };
 
-export function PracticeBank({ slug, total, first }: { slug: string; total: number; first: Exercise }) {
+export function PracticeBank({ slug, total, first, weightedStart = -1 }: { slug: string; total: number; first: Exercise; weightedStart?: number }) {
   const [item, setItem] = useState<Exercise>(first);
   const [response, setResponse] = useState("");
   const [result, setResult] = useState<Result | null>(null);
@@ -34,6 +34,18 @@ export function PracticeBank({ slug, total, first }: { slug: string; total: numb
   const [error, setError] = useState("");
   const [score, setScore] = useState({ tried: 0, right: 0 });
   const input = useRef<HTMLInputElement>(null);
+
+  const [weightedIndex, setWeightedIndex] = useState(weightedStart);
+  const focusNext = useRef(false);
+  const inWeighted = weightedStart >= 0 && item.index >= weightedStart;
+  const position = item.index + 1 - (inWeighted ? weightedStart : 0);
+  const count = inWeighted ? total - weightedStart : weightedStart > 0 ? weightedStart : total;
+  useEffect(() => {
+    if (focusNext.current) {
+      input.current?.focus();
+      focusNext.current = false;
+    }
+  }, [item]);
 
   async function check(event: React.FormEvent) {
     event.preventDefault();
@@ -57,18 +69,22 @@ export function PracticeBank({ slug, total, first }: { slug: string; total: numb
     }
   }
 
-  async function next() {
+  async function next(weighted = false) {
     setBusy(true);
     setError("");
     try {
-      let i = Math.floor(Math.random() * total);
-      if (i === item.index) i = (i + 1) % total;
+      const ordinary = weightedStart > 0 ? weightedStart : total;
+      let i = Math.floor(Math.random() * ordinary);
+      if (i === item.index) i = (i + 1) % ordinary;
+      if (weighted) i = weightedIndex + 1 < total ? weightedIndex + 1 : weightedStart;
       const res = await fetch(`/api/learning/practice-bank/${slug}?i=${i}`);
       if (!res.ok) throw new Error();
-      setItem((await res.json()) as Exercise);
+      const exercise = (await res.json()) as Exercise;
+      if (weighted) setWeightedIndex(i);
+      focusNext.current = true;
+      setItem(exercise);
       setResult(null);
       setResponse("");
-      input.current?.focus();
     } catch {
       setError("לא הצלחנו לטעון תרגיל חדש. נסו שוב.");
     } finally {
@@ -80,12 +96,12 @@ export function PracticeBank({ slug, total, first }: { slug: string; total: numb
     <div className={styles.bank}>
       <p className={styles.meta}>
         <span>{item.skill}</span>
-        <span role="status" aria-atomic="true">{score.tried > 0 ? `${score.right} נכונות מתוך ${score.tried}` : `תרגיל ${item.index + 1} מתוך ${total}`}</span>
+        <span role="status" aria-atomic="true">{score.tried > 0 ? `${score.right} נכונות מתוך ${score.tried}` : `תרגיל ${position} מתוך ${count}`}</span>
       </p>
-      <p className={styles.prompt}>{mathText(item.prompt)}</p>
+      <p id={`question-${slug}`} className={styles.prompt}>{mathText(item.prompt)}</p>
       <form className={styles.form} onSubmit={check}>
         <label htmlFor={`bank-${slug}`}>התשובה שלי</label>
-        <input id={`bank-${slug}`} ref={input} value={response} onChange={(e) => setResponse(e.target.value)}
+        <input id={`bank-${slug}`} aria-describedby={`question-${slug}`} ref={input} value={response} onChange={(e) => setResponse(e.target.value)}
           autoComplete="off" inputMode="text" maxLength={80} disabled={!!result} dir="auto" />
         <button type="submit" disabled={busy || !!result || !response.trim()}>בדיקה</button>
       </form>
@@ -99,7 +115,14 @@ export function PracticeBank({ slug, total, first }: { slug: string; total: numb
         )}
         {error && <p className={styles.error}>{error}</p>}
       </div>
-      <button className={styles.next} type="button" onClick={next} disabled={busy}>תרגיל אחר ←</button>
+      {weightedStart >= 0 && (
+        <button className={styles.next} type="button" onClick={() => next(true)} disabled={busy}>
+          {weightedIndex + 1 === total ? "חזרה לתרגיל השקלול הראשון" : "תרגיל שקלול נוסף"}
+        </button>
+      )}
+      <button className={styles.next} type="button" onClick={() => next()} disabled={busy}>
+        {weightedStart > 0 ? "תרגיל בממוצע רגיל" : "תרגיל אחר ←"}
+      </button>
     </div>
   );
 }

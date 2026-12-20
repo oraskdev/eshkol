@@ -112,6 +112,9 @@ export default async function ResourcePage({ params }: Props) {
     : tenBridge || jumpLine || equalRows ? 1 : ["א", "ב", "ג", "ד", "ה", "ו"].indexOf(r.band.replace(/׳$/, "")) + 1;
   const practice = practicePrompts(r.slug);
   const bank = lessonBank(r.slug);
+  // Preserve the indices of previously served questions and start this lesson with its own skill.
+  const weightedStart = bank.items.findIndex(item => item.family === "weighted-grades");
+  const firstIndex = Math.max(0, weightedStart);
   const explanation=explanations[r.slug];
   const relatedCalculator = instruments.find(tool => tool.lesson?.[0] === r.slug);
   const neighbours = lessonNeighbours(r, allResources());
@@ -346,8 +349,14 @@ export default async function ResourcePage({ params }: Props) {
               {bank.items.length.toLocaleString("he-IL")} תרגילים בנושאים: {bank.skills.join(", ")}. כתבו תשובה ולחצו על בדיקה.
               אחרי הבדיקה יופיעו התשובה והפתרון המנומק, ואפשר לעבור לתרגיל אחר.
             </p>
+            {weightedStart >= 0 && <p>
+              התחילו ב־{bank.items.length - weightedStart} תרגילי שקלול. לפני החישוב בדקו מה המשקל של כל ציון.
+              אם מחברים שתי קבוצות, המשקל של כל ממוצע הוא מספר המשתתפים בקבוצה.
+              אפשר לעבור גם לתרגילי ממוצע רגיל ולהשוות בין השיטות.
+            </p>}
             <PracticeBank slug={r.slug} total={bank.items.length}
-              first={{ index: 0, skill: bank.items[0].skill, prompt: bank.items[0].prompt }} />
+              weightedStart={weightedStart}
+              first={{ index: firstIndex, skill: bank.items[firstIndex].skill, prompt: bank.items[firstIndex].prompt }} />
           </section>
         )}
         {relatedCalculator && <p><Link href={"/tools/"+relatedCalculator.slug}>{relatedCalculator.title} ←</Link></p>}

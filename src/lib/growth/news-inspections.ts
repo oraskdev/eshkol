@@ -26,3 +26,25 @@ export async function newsInspections(db = prisma) {
     return { ...catalog, result: { checked, crawl, older, status, hint } };
   });
 }
+
+type Today = Awaited<ReturnType<typeof import("./news-edition-report").newsEditionReport>>;
+
+// An inspection can predate publication when a URL has been republished.
+// Label the saved observation by its own timestamp, without inferring current visibility.
+export async function editionInspections({ articles }: Pick<Today, "articles">) {
+  if (!articles.length) return [];
+  const rows = await prisma.seoUrlStatus.findMany({
+    where: { inSitemap: true, url: { in: articles.map(({path}) => SITE + path) } },
+    select: { url:true, inspectedAt:true, verdict:true, coverageState:true, googleCanonical:true },
+  });
+  const byUrl = new Map(rows.map(row => [row.url, row]));
+  return articles.map(article => {
+    const record = byUrl.get(SITE + article.path);
+    if (!record?.inspectedAt) return { ...article, checked:null, status:"אין בדיקה שמורה" };
+    const state = classifyState(record.verdict, record.coverageState);
+    const conflict = state !== "error" && record.googleCanonical && record.googleCanonical !== record.url;
+    const status = conflict ? "Google בחרה כתובת אחרת" :
+      state === "uninspected" ? "אין מסקנה שמורה" : STATE_INFO[state].label;
+    return { ...article, checked:record.inspectedAt.toISOString(), status };
+  });
+}

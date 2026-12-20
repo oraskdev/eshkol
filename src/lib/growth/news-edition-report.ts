@@ -1,7 +1,7 @@
 import { prisma } from "../db";
 import { israelDate } from "../dates";
 import { publicationVariants } from "../editorial/news-editions";
-import { LOCALES } from "../i18n/config";
+import { LOCALES, localePath } from "../i18n/config";
 import { dailyNewsTarget, publicationPace, publicationWindow } from "./news-day";
 
 type Publication = Parameters<typeof publicationVariants>[0];
@@ -63,6 +63,13 @@ export async function newsEditionReport(now: Date) {
   const previous = pace.completed.map(daily);
   return {
     ...daily(pace.today),
+    // Only current, correction-checked public editions. Never build URLs for absent translations.
+    articles: (byDate.get(pace.today.date) ?? []).flatMap(row =>
+      /^[a-z0-9]+(?:-[a-z0-9]+)*$/.test(row.slug)
+        ? publicationVariants(row).map(({ language, title }) => ({
+            locale: language, title, path: localePath(language, "/news/" + row.slug),
+          }))
+        : []),
     pace,
     previous,
     weekly: weeklyLanguages(previous),
