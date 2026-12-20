@@ -1,5 +1,9 @@
 # KitaAlef Growth Intelligence — implementation and acceptance
 
+[December 20 · Percentage points and news inspection dates](KitaAlef-RATE-CHANGE-2026-12-20.md) · [Verification](../content/completion/rate-change-dec20-live.json)
+
+The statistics lesson now includes 24 independently checked rate-change exercises. All 40 December 20 news editions passed. The national dashboard flags inspections and crawls that predate a correction. Checked 15 sitemaps and 889 requested pages. Indexing unverified.
+
 [December 20 · Weighted grades and Google inspections by news edition](KitaAlef-WEIGHTED-PRACTICE-2026-12-20.md) · [Receipts](../content/completion/weighted-practice-dec20-live.json)
 
 [December 20 · Google inspection history and equal chances in a library draw](KitaAlef-CATALOG-INSPECTIONS-2026-12-20.md) · [Receipts](../content/completion/catalog-inspections-dec20-live.json)

@@ -1,5 +1,9 @@
 # KitaAlef · Production, content and SEO acceptance
 
+[December 20 · Percentage points and news inspection dates](KitaAlef-RATE-CHANGE-2026-12-20.md) · [Verification](../content/completion/rate-change-dec20-live.json)
+
+The statistics lesson now includes 24 independently checked rate-change exercises. All 40 December 20 news editions passed. The national dashboard flags inspections and crawls that predate a correction. Checked 15 sitemaps and 889 requested pages. Indexing unverified.
+
 [December 20 · Grade 6 chemistry and mixture identification](KitaAlef-GRADE-SIX-CHEMISTRY-2026-12-20.md) · [Live checks](../content/completion/grade-six-chemistry-dec20-live.json) · [Coverage](../content/completion/worksheet-eligible-status.json)
 
 Ten distinct URLs in each Grade 6 chemistry difficulty and ten in the union. The active denominator remains 2,548 cells. Of these, 1,374 reach the minimum and 1,174 remain open. Keep the 2,287 unmapped pairs in curriculum review.
