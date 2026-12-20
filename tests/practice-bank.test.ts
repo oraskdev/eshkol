@@ -112,3 +112,22 @@ it("preserves earlier question URLs and covers all four weighted-mean skills", (
   }
   expect(added.every(item => checkResponse(item,item.value) && !checkResponse(item,"-1"))).toBe(true);
 });
+
+it("keeps price indices stable and checks the units of rate changes", () => {
+  const { items } = lessonBank("absolute-relative-change");
+  const prices = familyItems("percent-change");
+  expect(items.slice(0, prices.length)).toEqual(prices);
+  const added = items.slice(prices.length);
+  expect(added).toHaveLength(24);
+  for (const kind of ["points", "decline", "baseline", "cohorts"]) {
+    const questions = added.filter(item => item.params._kind === kind);
+    expect(questions).toHaveLength(6);
+    const points = kind === "points" || kind === "cohorts";
+    for (const item of questions) {
+      expect(checkResponse(item, item.value)).toBe(true);
+      expect(checkResponse(item, item.value + "%")).toBe(!points);
+      expect(checkResponse(item, item.value + " נקודות אחוז")).toBe(points);
+      expect(checkResponse(item, item.value + " ₪")).toBe(false);
+    }
+  }
+});

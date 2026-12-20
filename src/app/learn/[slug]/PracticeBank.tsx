@@ -26,7 +26,7 @@ export function mathText(text: string) {
 type Exercise = { index: number; skill: string; prompt: string };
 type Result = { correct: boolean; answer: string; why: string };
 
-export function PracticeBank({ slug, total, first, weightedStart = -1 }: { slug: string; total: number; first: Exercise; weightedStart?: number }) {
+export function PracticeBank({ slug, total, first, focusedStart = -1, rates = false }: { slug: string; total: number; first: Exercise; focusedStart?: number; rates?: boolean }) {
   const [item, setItem] = useState<Exercise>(first);
   const [response, setResponse] = useState("");
   const [result, setResult] = useState<Result | null>(null);
@@ -35,11 +35,11 @@ export function PracticeBank({ slug, total, first, weightedStart = -1 }: { slug:
   const [score, setScore] = useState({ tried: 0, right: 0 });
   const input = useRef<HTMLInputElement>(null);
 
-  const [weightedIndex, setWeightedIndex] = useState(weightedStart);
+  const [focusedIndex, setFocusedIndex] = useState(focusedStart);
   const focusNext = useRef(false);
-  const inWeighted = weightedStart >= 0 && item.index >= weightedStart;
-  const position = item.index + 1 - (inWeighted ? weightedStart : 0);
-  const count = inWeighted ? total - weightedStart : weightedStart > 0 ? weightedStart : total;
+  const inFocused = focusedStart >= 0 && item.index >= focusedStart;
+  const position = item.index + 1 - (inFocused ? focusedStart : 0);
+  const count = inFocused ? total - focusedStart : focusedStart > 0 ? focusedStart : total;
   useEffect(() => {
     if (focusNext.current) {
       input.current?.focus();
@@ -69,18 +69,18 @@ export function PracticeBank({ slug, total, first, weightedStart = -1 }: { slug:
     }
   }
 
-  async function next(weighted = false) {
+  async function next(focused = false) {
     setBusy(true);
     setError("");
     try {
-      const ordinary = weightedStart > 0 ? weightedStart : total;
+      const ordinary = focusedStart > 0 ? focusedStart : total;
       let i = Math.floor(Math.random() * ordinary);
       if (i === item.index) i = (i + 1) % ordinary;
-      if (weighted) i = weightedIndex + 1 < total ? weightedIndex + 1 : weightedStart;
+      if (focused) i = focusedIndex + 1 < total ? focusedIndex + 1 : focusedStart;
       const res = await fetch(`/api/learning/practice-bank/${slug}?i=${i}`);
       if (!res.ok) throw new Error();
       const exercise = (await res.json()) as Exercise;
-      if (weighted) setWeightedIndex(i);
+      if (focused) setFocusedIndex(i);
       focusNext.current = true;
       setItem(exercise);
       setResult(null);
@@ -115,13 +115,15 @@ export function PracticeBank({ slug, total, first, weightedStart = -1 }: { slug:
         )}
         {error && <p className={styles.error}>{error}</p>}
       </div>
-      {weightedStart >= 0 && (
+      {focusedStart >= 0 && (
         <button className={styles.next} type="button" onClick={() => next(true)} disabled={busy}>
-          {weightedIndex + 1 === total ? "חזרה לתרגיל השקלול הראשון" : "תרגיל שקלול נוסף"}
+          {rates
+            ? (focusedIndex + 1 === total ? "חזרה לתרגיל השינוי הראשון" : "תרגיל נוסף על שינוי בשיעור")
+            : (focusedIndex + 1 === total ? "חזרה לתרגיל השקלול הראשון" : "תרגיל שקלול נוסף")}
         </button>
       )}
       <button className={styles.next} type="button" onClick={() => next()} disabled={busy}>
-        {weightedStart > 0 ? "תרגיל בממוצע רגיל" : "תרגיל אחר ←"}
+        {rates ? "תרגיל באחוזים ובמחירים" : focusedStart > 0 ? "תרגיל בממוצע רגיל" : "תרגיל אחר ←"}
       </button>
     </div>
   );

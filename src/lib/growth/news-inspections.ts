@@ -29,22 +29,36 @@ export async function newsInspections(db = prisma) {
 
 type Today = Awaited<ReturnType<typeof import("./news-edition-report").newsEditionReport>>;
 
-// An inspection can predate publication when a URL has been republished.
-// Label the saved observation by its own timestamp, without inferring current visibility.
+// A date-only revision does not establish the order of two events on the same UTC day.
+export function editionTiming(article: Today["articles"][number], checked: string, crawl: string | null) {
+  const { updated, revised } = article;
+  const older = (at: string) => at < updated || (!!revised && at.slice(0, 10) < revised);
+  if (older(checked)) return "הבדיקה קדמה לעדכון המהדורה.";
+  if (crawl && older(crawl)) return "הסריקה האחרונה קדמה לעדכון המהדורה.";
+  if (!crawl) return "אין מועד סריקה שמור להשוואה.";
+  if (revised && (checked.slice(0, 10) === revised || crawl.slice(0, 10) === revised))
+    return "אין שעת עדכון מדויקת באותו יום. סדר הפעולות אינו ידוע.";
+  return null;
+}
+
 export async function editionInspections({ articles }: Pick<Today, "articles">) {
   if (!articles.length) return [];
   const rows = await prisma.seoUrlStatus.findMany({
     where: { inSitemap: true, url: { in: articles.map(({path}) => SITE + path) } },
-    select: { url:true, inspectedAt:true, verdict:true, coverageState:true, googleCanonical:true },
+    select: { url:true, inspectedAt:true, lastCrawlAt:true, verdict:true, coverageState:true, googleCanonical:true },
   });
   const byUrl = new Map(rows.map(row => [row.url, row]));
   return articles.map(article => {
     const record = byUrl.get(SITE + article.path);
-    if (!record?.inspectedAt) return { ...article, checked:null, status:"אין בדיקה שמורה" };
+    if (!record?.inspectedAt) return { ...article, checked:null, crawl:null, timing:null, status:"אין בדיקה שמורה" };
     const state = classifyState(record.verdict, record.coverageState);
     const conflict = state !== "error" && record.googleCanonical && record.googleCanonical !== record.url;
     const status = conflict ? "Google בחרה כתובת אחרת" :
       state === "uninspected" ? "אין מסקנה שמורה" : STATE_INFO[state].label;
-    return { ...article, checked:record.inspectedAt.toISOString(), status };
+    const checked = record.inspectedAt.toISOString();
+    // A failed attempt can leave crawl fields from an older successful inspection.
+    const crawl = state === "error" ? null : record.lastCrawlAt?.toISOString() ?? null;
+    const timing = state === "error" ? "נדרשת בדיקה חוזרת." : editionTiming(article, checked, crawl);
+    return { ...article, checked, crawl, timing, status };
   });
 }

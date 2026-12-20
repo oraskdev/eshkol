@@ -47,10 +47,10 @@ export async function newsEditionReport(now: Date) {
   // Recheck against the current text, including corrections made after midnight.
   const rows = await prisma.publication.findMany({
     where: publicationWindow(now),
-    select: { channel: true, slug: true, title: true, intro: true, sections: true, publishedAt: true },
+    select: { channel: true, slug: true, title: true, intro: true, sections: true, publishedAt: true, updatedAt: true },
     orderBy: { slug: "asc" },
   });
-  const byDate = new Map<string, Publication[]>();
+  const byDate = new Map<string, typeof rows>();
   for (const row of rows) {
     if (!row.publishedAt) continue;
     const date = israelDate(row.publishedAt).toISOString().slice(0, 10);
@@ -66,7 +66,9 @@ export async function newsEditionReport(now: Date) {
     // Only current, correction-checked public editions. Never build URLs for absent translations.
     articles: (byDate.get(pace.today.date) ?? []).flatMap(row =>
       /^[a-z0-9]+(?:-[a-z0-9]+)*$/.test(row.slug)
-        ? publicationVariants(row).map(({ language, title }) => ({
+        ? publicationVariants(row).map(({ language, title, revised }) => ({
+            // The cover or translation may have a date only. Keep that precision.
+            revised, updated: new Date(Math.max(+row.updatedAt, +row.publishedAt!)).toISOString(),
             locale: language, title, path: localePath(language, "/news/" + row.slug),
           }))
         : []),

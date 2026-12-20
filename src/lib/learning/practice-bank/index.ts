@@ -1,3 +1,4 @@
+import { rateChange } from "./rate-change";
 import { weightedGrades } from "./weighted";
 import { createHash } from "node:crypto";
 import { Rng, seedOf, type BankItem, type Family } from "./core";
@@ -7,7 +8,7 @@ import { upperFamilies } from "./upper";
 
 export type { BankItem } from "./core";
 
-export const bankFamilies: Family[] = [...earlyFamilies, ...middleFamilies, ...upperFamilies, weightedGrades];
+export const bankFamilies: Family[] = [...earlyFamilies, ...middleFamilies, ...upperFamilies, weightedGrades, rateChange];
 
 const cache = new Map<string, BankItem[]>();
 
@@ -81,6 +82,12 @@ function asNumber(text: string): number | null {
 
 /** Checks a learner's typed response against the canonical answer. Equivalent numbers and fractions count. */
 export function checkResponse(item: BankItem, response: string) {
+  if (item.family === "rate-change") {
+    // A percent sign on a point difference changes the unit of the answer.
+    const points = item.params._kind === "points" || item.params._kind === "cohorts";
+    const numeric = response.trim().replace(points ? /\s*נקודות אחוז$/ : /\s*[%٪]$/, "").trim();
+    return asNumber(numeric) === Number(item.value);
+  }
   const want = normalise(item.value), got = normalise(response);
   if (!got) return false;
   if (got === want) return true;

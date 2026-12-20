@@ -173,16 +173,23 @@ export function EditionInspections({ rows }: { rows: Awaited<ReturnType<typeof e
   if (!rows.length) return <p>עדיין אין מהדורות שפורסמו היום לבדיקה.</p>;
   return <details className="daily-editions">
     <summary>בדיקות Google לכתבות שפורסמו היום · {rows.filter(r => r.checked).length} מתוך {rows.length} מהדורות עם תיעוד</summary>
-    <p>לכל מהדורה מוצגת תוצאת הבדיקה השמורה במועד המצוין. הספירה כוללת גם בדיקות שנכשלו. ייתכן שהבדיקה קדמה לעדכון הכתבה. היעדר בדיקה אינו מעיד על היעדר הכתבה מהאינדקס.</p>
+    <p>לכל מהדורה מוצגת תוצאת הבדיקה השמורה במועד המצוין. הספירה כוללת גם בדיקות שנכשלו. בדיקה או סריקה שקדמה לעדכון אינה מעידה על הגרסה הנוכחית. היעדר בדיקה אינו מעיד על היעדר הכתבה מהאינדקס.</p>
     {LOCALES.map(locale => {
       const group = rows.filter(r => r.locale === locale);
       if (!group.length) return null;
       return <details key={locale}>
         <summary><bdi lang={locale}>{LOCALE_NAMES[locale]}</bdi> · ללא בדיקה שמורה {group.filter(row => !row.checked).length} מתוך {group.length}</summary>
-        <ul className="growth-bars weekly-languages">
-          {group.map(({path, title, status, checked}) => <li key={path}>
+        <ul className="growth-bars weekly-languages news-inspections">
+          {group.map(({path, title, status, checked, crawl, timing, updated, revised}) => <li key={path}>
             <a href={path} hrefLang={locale}><bdi lang={locale}>{title}</bdi></a>
-            <div><strong>{status}</strong>{checked && <InspectionTime value={checked} />}</div>
+            <div><span>תוצאה שמורה</span><strong>{status}</strong></div>
+            {checked && <>
+              <div><span>עדכון המהדורה</span>{revised && revised >= updated.slice(0, 10)
+                ? <time dateTime={revised} dir="ltr">{revised}</time> : <InspectionTime value={updated} />}</div>
+              <div><span>בדיקה</span><InspectionTime value={checked} /></div>
+              {crawl && <div><span>סריקה אחרונה</span><InspectionTime value={crawl} /></div>}
+              {timing && <p>{timing}</p>}
+            </>}
           </li>)}
         </ul>
       </details>;
