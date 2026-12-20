@@ -1,5 +1,7 @@
 # KitaAlef · Production, content and SEO acceptance
 
+[December 20 · Google inspection history and equal chances in a library draw](KitaAlef-CATALOG-INSPECTIONS-2026-12-20.md) · [Receipts](../content/completion/catalog-inspections-dec20-live.json)
+
 [December 20 · News catalog submissions and a lesson on unequal samples](KitaAlef-CATALOG-RECEIPTS-2026-12-20.md) · [Receipts](../content/completion/catalog-receipts-dec20-live.json)
 
 [December 20 · Weekly language targets and the classroom voting simulator](KitaAlef-LANGUAGE-TARGETS-2026-12-20.md) · [Receipts](../content/completion/language-targets-dec20-live.json)
