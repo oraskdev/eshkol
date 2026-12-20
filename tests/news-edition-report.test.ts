@@ -4,7 +4,7 @@ import { renderToStaticMarkup } from "react-dom/server";
 import { prisma, resetDb } from "./helpers";
 import notices from "../content/news/education-notices.json";
 import { newsEditionReport } from "../src/lib/growth/news-edition-report";
-import { DailyEditions } from "@/app/(national)/admin/growth/NewsWindow";
+import { DailyEditions, PreviousEditions } from "@/app/(national)/admin/growth/NewsWindow";
 import { CountingReaders, countingStory } from "@/components/editorial/CountingReaders";
 import { LOCALES, localePath } from "@/lib/i18n/config";
 
@@ -58,5 +58,43 @@ it.each(LOCALES)("offers a worked example in %s even when the source article is 
   const offline = html(false);
   expect(offline).not.toContain(path);
   expect(offline).toContain("16");
-  expect(offline.match(/<summary>/g)).toHaveLength(2);
+  expect(offline.match(/<summary>/g)).toHaveLength(6);
+});
+
+it("keeps corrected stories in their original Israel day for seven full days", async () => {
+  const row = story(countingStory);
+  const revised = story("three-summers-data-evidence");
+  const first = new Date("2026-12-12T22:00:00Z");
+  const yesterday = new Date("2026-12-19T21:59:59Z");
+  await prisma.publication.createMany({data: [
+    { ...row, publishedAt: first },
+    { ...row, publishedAt: new Date(+first - 1), slug: "too-old" },
+    { ...revised, publishedAt: yesterday, intro: "תיקון" },
+    { ...row, publishedAt: yesterday, status: "DRAFT", slug: "private" },
+    { ...row, slug: "today" },
+  ]});
+  const report = await newsEditionReport(now);
+  expect(report.previous).toHaveLength(7);
+  expect(report.previous[0]).toMatchObject({date:"2026-12-19", published:1, complete:0, missingCopies:3});
+  expect(report.previous[6]).toMatchObject({date:"2026-12-13", published:1, complete:1, missingCopies:0});
+  expect(report.previous[1]).toMatchObject({published:0, missingCopies:0, gaps:[]});
+  expect(report.previous[0].languages.map(l=>l.count)).toEqual([1,0,0,0]);
+  expect(report.outstanding).toBe(3);
+  expect(report.missingCopies).toBe(3);
+  expect(report.pace.completed.map(d=>d.count)).toEqual(report.previous.map(d=>d.published));
+  const html = renderToStaticMarkup(createElement(PreviousEditions,{report}));
+  expect(html).toContain("/news/" + revised.slug);
+  expect(html).not.toMatch(/private|too-old|\/news\/today|תיקון<\/a>/);
+  await prisma.publication.update({where:{slug:revised.slug}, data:{intro:revised.intro}});
+  expect((await newsEditionReport(now)).outstanding).toBe(0);
+});
+
+it.each(LOCALES)("checks nonresponse bounds and the majority threshold in %s", locale => {
+  const html = renderToStaticMarkup(createElement(CountingReaders, {locale, showStory:false}));
+  const outcomes = Array.from({length: 1 << 6}, (_, mask) =>
+    8 + mask.toString(2).split("1").length - 1);
+  const answer = html.split("</summary>").at(-1)!;
+  for (const n of [Math.min(...outcomes), Math.max(...outcomes), Math.min(...outcomes.filter(n=>n>16/2))])
+    expect(answer).toContain(String(n));
+  expect(html).toContain(String(100*8/10));
 });
