@@ -150,7 +150,7 @@ export function CatalogInspections({ rows }: { rows: Awaited<ReturnType<typeof n
   return <details className="daily-editions">
     <summary>בדיקת עמודי החדשות ב־Google · תיעוד שמור ל־{rows.filter(r => r.result).length} מתוך {rows.length}</summary>
     <p>התוצאות מתארות את מצב הכתובת בזמן הבדיקה האחרונה ב־Search Console. גם סריקה ביום העדכון אינה מוכיחה שהנוסח החדש נכלל באינדקס. פתיחת הדוח אינה שולחת בקשת בדיקה.</p>
-    <ul className="growth-bars weekly-languages">
+    <ul className="growth-bars weekly-languages news-inspections">
       {rows.map(({locale, path, date, result}) => <li key={locale}>
         <div>
           <a href={path} hrefLang={locale}><bdi lang={locale}>{LOCALE_NAMES[locale]}</bdi></a>

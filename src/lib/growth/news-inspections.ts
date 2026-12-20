@@ -14,7 +14,7 @@ export async function newsInspections(db = prisma) {
     const catalog = { locale, path, date };
     if (!row?.inspectedAt) return { ...catalog, result: null };
     const state = classifyState(row.verdict, row.coverageState);
-    const conflict = !!row.googleCanonical && row.googleCanonical !== row.url;
+    const conflict = state !== "error" && !!row.googleCanonical && row.googleCanonical !== row.url;
     const checked = row.inspectedAt.toISOString();
     const crawl = row.lastCrawlAt?.toISOString() ?? null;
     // A revision date has no time of day. A same-day crawl cannot prove which text Google saw.
@@ -22,7 +22,7 @@ export async function newsInspections(db = prisma) {
     const status = conflict ? "Google בחרה כתובת אחרת" :
       state === "uninspected" ? "אין מסקנה שמורה" : STATE_INFO[state].label;
     const hint = conflict ? "בדקו את הקישור הקנוני ואת קישורי השפות בעמוד." :
-      state === "uninspected" ? "בדקו את תוצאת הבדיקה הבאה." : STATE_INFO[state].hint;
+      state === "uninspected" || (older && state === "indexed") ? "בדקו את תוצאת הבדיקה הבאה." : STATE_INFO[state].hint;
     return { ...catalog, result: { checked, crawl, older, status, hint } };
   });
 }

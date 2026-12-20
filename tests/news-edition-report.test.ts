@@ -193,3 +193,12 @@ it("distinguishes unavailable inspection storage from records awaiting inspectio
   expect(unavailable).toContain('role="status"');
   expect(unavailable).not.toContain("מתוך");
 });
+
+it("shows the latest inspection failure even if the previous canonical remains stored", async () => {
+  await prisma.seoUrlStatus.create({data:{
+    section:"news", url:SITE+"/news", path:"/news", inspectedAt:now,
+    verdict:"ERROR", coverageState:"Submitted and indexed", googleCanonical:SITE+"/another",
+  }});
+  const result = (await newsInspections()).find(r=>r.locale==="he")?.result;
+  expect(result?.status).toBe("הבדיקה נכשלה");
+});
