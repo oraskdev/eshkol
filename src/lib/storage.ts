@@ -1,9 +1,9 @@
-import { mkdir, readFile, rm, writeFile } from "node:fs/promises";
-import path from "node:path";
+import { prisma } from "@/lib/db";
+import { getFile, putFile, removeFile, removePrefix } from "@/lib/stored-files";
 
 /**
- * Storage service. Everything goes through this interface so the local-disk
- * driver can be swapped for S3/R2 later without touching callers.
+ * Storage service. Everything goes through this interface: durable files are kept in
+ * Postgres and cached on the local filesystem, so no persistent disk is needed.
  *
  * Files are NEVER placed under /public — they are only reachable through the
  * authenticated /api/files routes.
@@ -15,36 +15,12 @@ export interface StorageDriver {
   removePrefix(prefix: string): Promise<void>;
 }
 
-function root(): string {
-  return path.resolve(/*turbopackIgnore: true*/ process.env.STORAGE_DIR || "./storage");
-}
-
-function resolveKey(key: string): string {
-  if (!/^[a-zA-Z0-9/_.-]+$/.test(key) || key.includes("..")) throw new Error("Invalid storage key");
-  const full = path.resolve(/*turbopackIgnore: true*/ root(), key);
-  if (!full.startsWith(root() + path.sep)) throw new Error("Invalid storage key");
-  return full;
-}
-
-const diskDriver: StorageDriver = {
-  async put(key, data) {
-    const full = resolveKey(key);
-    await mkdir(path.dirname(full), { recursive: true });
-    await writeFile(/*turbopackIgnore: true*/ full, data);
-  },
-  async get(key) {
-    try {
-      return await readFile(/*turbopackIgnore: true*/ resolveKey(key));
-    } catch {
-      return null;
-    }
-  },
-  async remove(key) {
-    await rm(resolveKey(key), { force: true });
-  },
-  async removePrefix(prefix) {
-    await rm(resolveKey(prefix), { recursive: true, force: true });
-  },
+const driver: StorageDriver = {
+  put: (key, data) => putFile(prisma, key, data),
+  get: (key) => getFile(prisma, key),
+  remove: (key) => removeFile(prisma, key),
+  removePrefix: (prefix) => removePrefix(prisma, prefix),
 };
 
-export const storage: StorageDriver = diskDriver;
+/** Postgres is the durable store; the local STORAGE_DIR is a per-instance cache (see stored-files.ts). */
+export const storage: StorageDriver = driver;

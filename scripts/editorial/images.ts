@@ -5,6 +5,7 @@ import { tmpdir } from "node:os";
 import { join } from "node:path";
 import { classifyFailure, retryAfterMs, sanitizeProviderCode } from "../../src/lib/provider-circuit";
 import { diskSpace, storageRoot, minFreeBytes } from "../../src/lib/storage-usage";
+import { readLocal, saveStoredFile } from "../../src/lib/stored-files";
 import { ProviderPause, circuitFailure, circuitGate, circuitSuccess } from "./model";
 
 // Illustrations come from xAI only (the owner's choice); the text tracks keep their own provider.
@@ -242,6 +243,15 @@ export async function imageCycle(db: PrismaClient, fetcher: typeof fetch = fetch
     throw new ProviderPause(15 * 60000, "image-render-failed");
   }
   const { path, version } = rendered;
+  // The master is paid for and not regenerable: keep it in the database (the local file is a cache).
+  try {
+    const master = await readLocal(path);
+    if (!master) throw new Error("master missing after render");
+    await saveStoredFile(db, path, master);
+  } catch (e) {
+    await update({ result: "STORAGE_FAILED" });
+    throw await pauseForStorage(db, e instanceof Error ? e.message.slice(0, 60) : "database");
+  }
   await db.editorialImage.upsert({
     where: { slug: row.slug },
     create: { slug: row.slug, channel: row.channel, path, version, model: imageModel, width: MASTER[0], height: MASTER[1] },

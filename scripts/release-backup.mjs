@@ -74,6 +74,18 @@ async function main() {
   const client = new pg.Client({ connectionString: process.env.DATABASE_URL });
   await client.connect();
   try {
+    // Without a persistent disk the checkpoint lives in the database (copied there by
+    // scripts/storage-backfill.ts). It is taken once, before the first national release; never again.
+    if (!restore) {
+      const archived = await client.query(
+        "SELECT to_regclass('public.stored_file') IS NOT NULL AND EXISTS (SELECT 1 FROM stored_file WHERE key = $1) AS ok",
+        [name + "/manifest.json"],
+      ).catch(() => ({ rows: [{ ok: false }] }));
+      if (archived.rows[0]?.ok) {
+        console.log("Release checkpoint archived");
+        return;
+      }
+    }
     if (restore) {
       const directory = await readdir(storage);
       if (directory.length)

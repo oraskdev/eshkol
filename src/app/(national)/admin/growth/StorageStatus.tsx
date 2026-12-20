@@ -18,10 +18,12 @@ const label = (name: string) => (name.startsWith(".pre-") ? "גיבוי מוצפ
 
 /** Persistent disk (STORAGE_DIR) usage for the owner: statfs + cached top-level folder sizes. */
 export async function StorageStatus() {
-  const [usage, circuit, database] = await Promise.all([
+  const [usage, circuit, database, stored] = await Promise.all([
     cachedStorageUsage(),
     prisma.providerCircuit.findUnique({ where: { provider: "editorial-storage" } }).catch(() => undefined),
     prisma.$queryRaw<{ bytes: bigint }[]>`SELECT pg_database_size(current_database()) AS bytes`.catch(() => []),
+    // Durable files kept in the database, by top-level folder (names only; never contents).
+    prisma.$queryRaw<{ dir: string; files: bigint; bytes: bigint }[]>`SELECT split_part(key, '/', 1) AS dir, count(*) AS files, sum(size) AS bytes FROM stored_file GROUP BY 1 ORDER BY 3 DESC`.catch(() => []),
   ]);
   const pct = usage.total ? (100 * usage.used) / usage.total : 0;
   const level = pct >= 95 ? "מלא כמעט לגמרי" : pct >= 85 ? "מתקרב למלא" : "תקין";
@@ -32,6 +34,13 @@ export async function StorageStatus() {
     <section id="storage" className="growth-panel">
       <h2>אחסון השרת ומסד הנתונים</h2>
       <p>גודל מסד הנתונים PostgreSQL: {database[0] ? fmtBytes(Number(database[0].bytes)) : "לא זמין"}. מד האחוזים שלהלן מתייחס לדיסק הקבצים של שרת האתר.</p>
+      <p>
+        קבצים קבועים שנשמרים במסד הנתונים:{" "}
+        {stored.length
+          ? stored.map((d) => (label(d.dir) || d.dir) + " " + Number(d.files).toLocaleString("he-IL") + " קבצים, " + fmtBytes(Number(d.bytes))).join(" · ")
+          : "עדיין אין"}
+        . הדיסק המקומי משמש כמטמון בלבד.
+      </p>
       {usage.error ? (
         <p role="status">לא ניתן לקרוא את מצב הדיסק כרגע ({usage.error}).</p>
       ) : (

@@ -1,5 +1,6 @@
 // Both children use the existing Render service. Restart a failed radar without interrupting HTTP traffic.
 import { spawn } from "node:child_process";
+import { acquireAdvisoryLock } from "./worker-lock.mjs";
 // Two glibc malloc arenas instead of 8 per core: far less fragmentation on the 512 MB instance.
 const ARENAS = { MALLOC_ARENA_MAX: process.env.MALLOC_ARENA_MAX || "2" };
 // Cap each process's Prisma pool so the three processes together stay well
@@ -72,7 +73,7 @@ function startRadar() {
     env,
   });
   radar.once("exit", () => {
-    if (!stopping) setTimeout(startRadar, 15000).unref();
+    if (!stopping) setTimeout(() => (workersAllowed() ? startRadar() : startWorkers()), 15000).unref();
   });
 }
 function startWriter() {
@@ -130,27 +131,85 @@ function startWriter() {
     { stdio: "inherit", env },
   );
   writer.once("exit", () => {
-    if (!stopping) setTimeout(startWriter, 30000).unref();
+    if (!stopping && workersAllowed()) setTimeout(startWriter, 30000).unref();
   });
 }
-if (process.env.KITA_RADAR_ENABLED !== "off") {
-  startRadar();
+// Zero-downtime deploys run the old and the new instance side by side for a short while.
+// The background workers (news radar, editorial writer) must never run twice, so they start
+// only while this process holds a Postgres advisory lock. The old instance releases it when it
+// exits (its connection closes); the new one polls and takes over within 15 seconds.
+let lockClient = null,
+  backfill = null;
+// Release the lock as soon as this instance stops, so the next one takes over at once.
+const releaseWorkerLock = () => {
+  const c = lockClient;
+  lockClient = null;
+  c?.end().catch(() => {});
+};
+async function acquireWorkerLock() {
+  const url = process.env.KITA_RADAR_DATABASE_URL || process.env.DATABASE_URL;
+  if (!url) return true;
+  const client = await acquireAdvisoryLock(url, {
+    stopping: () => stopping,
+    log: (m) => console.info(m),
+    // Losing the lock connection would let another instance start its workers; stop ours and
+    // queue for the lock again (the radar's exit handler calls startWorkers).
+    onLost: () => {
+      if (lockClient !== client || stopping) return;
+      console.error("Worker lock connection lost; restarting the background workers");
+      lockClient = null;
+      radar?.kill("SIGTERM");
+      writer?.kill("SIGTERM");
+    },
+  });
+  lockClient = client;
+  return client !== null;
+}
+function workersAllowed() {
+  return lockClient !== null || !(process.env.KITA_RADAR_DATABASE_URL || process.env.DATABASE_URL);
+}
+async function startWorkers() {
+  if (!(await acquireWorkerLock())) return;
+  if (!radar || radar.exitCode !== null) startRadar();
   if (
-    (process.env.OPENAI_API_KEY && process.env.KITA_EDITORIAL_MODEL !== "off") ||
-    process.env.XAI_API_KEY
+    (!writer || writer.exitCode !== null) &&
+    ((process.env.OPENAI_API_KEY && process.env.KITA_EDITORIAL_MODEL !== "off") ||
+      process.env.XAI_API_KEY)
   )
     startWriter();
 }
+if (process.env.KITA_RADAR_ENABLED !== "off") startWorkers();
+
+// One-shot copy of the persistent disk into Postgres (no-op once everything is copied).
+if (process.env.STORAGE_DIR && process.env.KITA_STORAGE_BACKFILL !== "off" && process.env.DATABASE_URL)
+  setTimeout(() => {
+    if (stopping) return;
+    backfill = spawn("node", ["--import", "tsx", "scripts/storage-backfill.ts"], {
+      stdio: "inherit",
+      env: {
+        PATH: process.env.PATH,
+        NODE_ENV: process.env.NODE_ENV,
+        STORAGE_DIR: process.env.STORAGE_DIR,
+        DATABASE_URL: withPool(process.env.DATABASE_URL, 1),
+        ...ARENAS,
+      },
+    });
+  }, 60000).unref();
 for (const signal of ["SIGTERM", "SIGINT"])
   process.on(signal, () => {
     stopping = true;
     radar?.kill(signal);
     writer?.kill(signal);
+    backfill?.kill(signal);
     web.kill(signal);
+    // Workers get a moment to stop before the lock is handed to the next instance.
+    setTimeout(releaseWorkerLock, 5000).unref();
   });
 web.once("exit", (code) => {
   stopping = true;
   radar?.kill("SIGTERM");
   writer?.kill("SIGTERM");
+  backfill?.kill("SIGTERM");
+  releaseWorkerLock();
   process.exitCode = code ?? 1;
 });
