@@ -1,7 +1,7 @@
-import { newsInspections } from "@/lib/growth/news-inspections";
+import { editionInspections, newsInspections } from "@/lib/growth/news-inspections";
 import { catalogReceipts, indexNowStateKey } from "@/lib/growth/news-catalog-receipts";
 import { newsEditionReport } from "@/lib/growth/news-edition-report";
-import { LOCALE_NAMES, localePath } from "@/lib/i18n/config";
+import { LOCALES, LOCALE_NAMES, localePath } from "@/lib/i18n/config";
 import { dailyNewsTarget, publicationPace } from "@/lib/growth/news-day";
 import { prisma } from "@/lib/db";
 import { heldNewsBySource, newsWindow, prefix, topicalNewsCounts } from "@/lib/growth/news-window";
@@ -168,6 +168,28 @@ export function CatalogInspections({ rows }: { rows: Awaited<ReturnType<typeof n
   </details>;
 }
 
+export function EditionInspections({ rows }: { rows: Awaited<ReturnType<typeof editionInspections>> | null }) {
+  if (!rows) return <p role="status">נתוני הבדיקות של מהדורות היום אינם זמינים כרגע.</p>;
+  if (!rows.length) return <p>עדיין אין מהדורות שפורסמו היום לבדיקה.</p>;
+  return <details className="daily-editions">
+    <summary>בדיקות Google לכתבות שפורסמו היום · {rows.filter(r => r.checked).length} מתוך {rows.length} מהדורות עם תיעוד</summary>
+    <p>לכל מהדורה מוצגת תוצאת הבדיקה השמורה במועד המצוין. הספירה כוללת גם בדיקות שנכשלו. ייתכן שהבדיקה קדמה לעדכון הכתבה. היעדר בדיקה אינו מעיד על היעדר הכתבה מהאינדקס.</p>
+    {LOCALES.map(locale => {
+      const group = rows.filter(r => r.locale === locale);
+      if (!group.length) return null;
+      return <details key={locale}>
+        <summary><bdi lang={locale}>{LOCALE_NAMES[locale]}</bdi> · ללא בדיקה שמורה {group.filter(row => !row.checked).length} מתוך {group.length}</summary>
+        <ul className="growth-bars weekly-languages">
+          {group.map(({path, title, status, checked}) => <li key={path}>
+            <a href={path} hrefLang={locale}><bdi lang={locale}>{title}</bdi></a>
+            <div><strong>{status}</strong>{checked && <InspectionTime value={checked} />}</div>
+          </li>)}
+        </ul>
+      </details>;
+    })}
+  </details>;
+}
+
 export async function NewsWindow() {
   const now = new Date();
   const [inspections, receipts, result, editions] = await Promise.all([
@@ -176,12 +198,14 @@ export async function NewsWindow() {
     currentCandidates(now).catch(() => null),
     newsEditionReport(now).catch(() => null),
   ]);
+  const checks = editions ? await editionInspections(editions).catch(() => null) : null;
   return <section id="news-window" aria-labelledby="news-window-title">
     <h3 id="news-window-title">פרסום חדשות ובדיקת מועמדות</h3>
     <CatalogSubmissions rows={receipts} />
     <CatalogInspections rows={inspections} />
     <PublishedNews pace={editions?.pace ?? null} />
     <DailyEditions report={editions} />
+    <EditionInspections rows={checks} />
     {editions && <PreviousEditions report={editions} />}
     <h4>אילו ידיעות ממתינות לבדיקה כעת?</h4>
     {result ? <Candidates result={result} /> : <p role="status">נתוני המועמדות לחדשות אינם זמינים כרגע.</p>}

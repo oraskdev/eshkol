@@ -100,3 +100,15 @@ it("keeps every lesson revision at least as recent as the practice bank release"
     expect(date && date >= "2026-12-17", slug).toBe(true);
   }
 });
+
+it("preserves earlier question URLs and covers all four weighted-mean skills", () => {
+  const { items } = lessonBank("weighted-mean-grades");
+  const original = familyItems("mean-target");
+  expect(items.slice(0, original.length)).toEqual(original);
+  const added = items.slice(original.length);
+  expect(added).toHaveLength(24);
+  for (const kind of ["grade","missing","groups","compare"]) {
+    expect(added.filter(item => item.params._kind === kind)).toHaveLength(6);
+  }
+  expect(added.every(item => checkResponse(item,item.value) && !checkResponse(item,"-1"))).toBe(true);
+});

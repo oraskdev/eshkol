@@ -47,7 +47,7 @@ export const measurementRevisions: Readonly<Partial<Record<string, string>>> = {
   "/learn/regular-polygon-exterior-angle-sides": "2026-12-17",
   "/learn/regular-polygons-tile-360": "2026-12-17",
   "/learn/target-mean-next-score": "2026-12-17",
-  "/learn/weighted-mean-grades": "2026-12-17",
+  "/learn/weighted-mean-grades": "2026-12-20",
   "/learn/median-even-count": "2026-12-17",
   "/learn/mean-vs-median-skew": "2026-12-17",
   "/learn/arithmetic-sequence-nth-term": "2026-12-17",

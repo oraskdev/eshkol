@@ -1,4 +1,4 @@
-import { newsInspections } from "../src/lib/growth/news-inspections";
+import { newsInspections, editionInspections } from "../src/lib/growth/news-inspections";
 import { SITE } from "../src/lib/public-site";
 import { ShelfSample, censusStory } from "@/components/editorial/ShelfSample";
 import { catalogReceipts } from "../src/lib/growth/news-catalog-receipts";
@@ -8,7 +8,7 @@ import { renderToStaticMarkup } from "react-dom/server";
 import { prisma, resetDb } from "./helpers";
 import notices from "../content/news/education-notices.json";
 import { newsEditionReport, weeklyLanguages } from "../src/lib/growth/news-edition-report";
-import { CatalogInspections, CatalogSubmissions, DailyEditions, PreviousEditions } from "@/app/(national)/admin/growth/NewsWindow";
+import { EditionInspections, CatalogInspections, CatalogSubmissions, DailyEditions, PreviousEditions } from "@/app/(national)/admin/growth/NewsWindow";
 import { CountingReaders, countingStory } from "@/components/editorial/CountingReaders";
 import { LOCALES, localePath } from "@/lib/i18n/config";
 
@@ -201,4 +201,35 @@ it("shows the latest inspection failure even if the previous canonical remains s
   }});
   const result = (await newsInspections()).find(r=>r.locale==="he")?.result;
   expect(result?.status).toBe("הבדיקה נכשלה");
+});
+
+it("limits inspection links to today's actual editions after corrections", async () => {
+  const original = story(countingStory), changed = story("three-summers-data-evidence");
+  await prisma.publication.createMany({data:[original, {...changed,intro:"תיקון"},
+    {...original,slug:"embargo",publishedAt:new Date(+now+1)}, {...original,slug:"unpublished",status:"DRAFT"}]});
+  const report = await newsEditionReport(now);
+  expect(report.articles).toHaveLength(5);
+  const path = "/news/"+countingStory;
+  const status = {section:"news", inspectedAt:now, verdict:"PASS"};
+  await prisma.seoUrlStatus.createMany({data:[
+    {...status, path,url:SITE+path},
+    {...status, path,url:SITE+"/en"+path, googleCanonical:SITE+"/private-test"},
+    {...status, path,url:SITE+"/ru"+path, inSitemap:false},
+    {...status, path,url:SITE+"/ar"+path,verdict:"ERROR"},
+  ]});
+  const rows = await editionInspections(report);
+  expect(rows.filter(r => r.checked)).toHaveLength(3);
+  const html = renderToStaticMarkup(createElement(EditionInspections,{rows}));
+  expect(html.match(/<a href=/g)).toHaveLength(5);
+  expect(html).toContain('הבדיקה נכשלה');
+  expect(html).toContain('Google בחרה כתובת אחרת');
+  expect(html).not.toMatch(/private-test|embargo|unpublished|en\/news\/three-summers/);
+});
+
+it("separates an empty publication day from a failed inspection lookup", async () => {
+  const rows = await editionInspections(await newsEditionReport(now));
+  expect(renderToStaticMarkup(createElement(EditionInspections,{rows}))).toContain("עדיין אין");
+  const failed = renderToStaticMarkup(createElement(EditionInspections,{rows:null}));
+  expect(failed).toContain('role="status"');
+  expect(failed).not.toContain('מתוך');
 });
