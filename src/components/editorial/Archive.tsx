@@ -19,13 +19,6 @@ import {
 } from "@/lib/editorial/read";
 import { getT } from "@/lib/i18n/server";
 
-const energyLinks = {
-  he: "מחשבון לכיתה · האם הסוללה תספיק למקרר עד הבוקר?",
-  en: "Classroom calculator · Can the battery power a fridge until morning?",
-  ar: "حاسبة للصف · هل تكفي البطارية لتشغيل الثلاجة حتى الصباح؟",
-  ru: "Задача с калькулятором · Хватит ли холодильнику заряда до утра?",
-};
-
 export async function Archive({
   channel,
   query,
@@ -112,7 +105,7 @@ export async function Archive({
         {channel === "news" && !q && rows.some(row => row.slug === "colombia-student-microgrid") && (
           <p>
             <a href={localePath(t.locale, "/news/colombia-student-microgrid") + "#energy-lab"}>
-              {energyLinks[t.locale]}
+              {t("מחשבון לכיתה · האם הסוללה תספיק למקרר עד הבוקר?")}
             </a>
           </p>
         )}
