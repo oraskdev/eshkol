@@ -10,14 +10,12 @@ services:
   - type: web
     name: eshkol-a1
     runtime: node
-    plan: starter # a persistent disk (children's photos) needs a paid instance
+    plan: starter
     buildCommand: npm ci --include=dev && npm run build
     startCommand: npm run start:prod
+    # No persistent disk: durable files (photos, avatars, class media, illustration masters) are
+    # stored in Postgres (StoredFile) and cached locally, so Render deploys without downtime.
     healthCheckPath: /api/health
-    disk:
-      name: eshkol-storage
-      mountPath: /var/data
-      sizeGB: 1
     envVars:
       - key: NODE_VERSION
         value: "22"
@@ -27,8 +25,6 @@ services:
           property: connectionString
       - key: SESSION_SECRET
         generateValue: true
-      - key: STORAGE_DIR
-        value: /var/data
       - key: APP_URL
         sync: false # e.g. https://kitaalef.com
       - key: SEED_ADMIN_EMAIL

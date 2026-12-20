@@ -1387,6 +1387,12 @@
       "merge": "65fe62d",
       "scope": "Arabic and Russian lessons and worksheets (210 + 135 lessons, 540 + 270 worksheets) served in their own language frame on the unchanged canonical URL: html lang/dir, navigation, breadcrumbs; no noindex; prefixed duplicates stay noindex",
       "verified": "Live on 65fe62d (2026-12-19): /learn/ar-kg-tally-marks-five and /worksheets/tally-five-wa1 lang=ar dir=rtl, /learn/ru-hundreds-tens-ones-place and /worksheets/ru-place-value-wr1 lang=ru dir=ltr, all index,follow and self-canonical; Hebrew lessons unchanged; discovery passed on 15 sitemaps and 4 paths; GSC learning and worksheets sitemaps resubmitted (204). Pending: URL Inspection shows the Arabic lesson indexed with last crawl 2026-12-06 (before the change); recheck CTR of Arabic lessons after recrawl"
+    },
+    {
+      "pr": "https://github.com/oraskdev/eshkol/pull/679",
+      "merge": "d3d9bed",
+      "scope": "Zero-downtime deploys: durable files moved from the Render persistent disk into Postgres (StoredFile, additive migration) with a local per-instance cache; regenerable crops cache-only; disk backfill verified by SHA-256; illustration masters saved to the database; database master GC; Postgres advisory lock so overlapping instances never run the news radar or editorial writer twice",
+      "verified": "Backfill verified in production 2026-12-20 17:27 and again 22:39 UTC: 1,458 files, 321,038,555 bytes, 0 failed. With owner approval the disk dsk-dc66j0tg1s2s73fa8hv0 was deleted and STORAGE_DIR removed (2026-12-20 ~22:45 UTC). Switch-over deploy dep-dck5k8rtqb8s73fufn9g (279a738) live 23:00:53: one failed health poll (2 s) versus ~80 s per deploy before; worker lock handed over 15 s after the old instance stopped; 'Release checkpoint archived'; pages and news images 200 from the empty cache. Pending: confirm the next ordinary deploy shows no failed polls"
     }
   ],
   "hostingPlan": {
