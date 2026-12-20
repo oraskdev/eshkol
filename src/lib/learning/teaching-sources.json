@@ -19090,5 +19090,35 @@
     "url": "https://tealearn.tea.texas.gov/standards/teks-guide/S.3.6.B/1912",
     "checkedAt": "2026-12-20",
     "sourceSha256": "728542ed6351e72a60f00742a5c214bbadcc4a546cfff59f175155a67824e5ee"
+  },
+  {
+    "lesson": "mixtures-after-rest",
+    "sheets": [
+      "chem4-layers",
+      "chem4-grains",
+      "chem4-sieve"
+    ],
+    "issuer": "Texas Education Agency",
+    "title": "Science, Grade 4 · S.4.6.B",
+    "scope": "חקירת תערובות ותמיסות של נוזלים ומוצקים בנוזל. מקור לתוכן ולהתאמת הגיל בכיתה ד׳. הפעילויות והטבלאות נכתבו לתרגול.",
+    "printLabel": "Texas TEKS, Grade 4, S.4.6.B",
+    "url": "https://tealearn.tea.texas.gov/standards/teks-guide/S.4.6.B/1974",
+    "checkedAt": "2026-12-20",
+    "sourceSha256": "e317361f5fe7499014d6b8a9a4048ff726c92c04af92b29b89b440162b340966"
+  },
+  {
+    "lesson": "closed-mixture-mass",
+    "sheets": [
+      "chem4-jar",
+      "chem4-cap",
+      "chem4-tray"
+    ],
+    "issuer": "Texas Education Agency",
+    "title": "Science, Grade 4 · S.4.6.C",
+    "scope": "שימור החומר בערבוב מים עם אדמה או שמן. מקור לתוכן ולהתאמת הגיל בכיתה ד׳. הפעילויות והטבלאות נכתבו לתרגול.",
+    "printLabel": "Texas TEKS, Grade 4, S.4.6.C",
+    "url": "https://tealearn.tea.texas.gov/standards/teks-guide/S.4.6.C/1975",
+    "checkedAt": "2026-12-20",
+    "sourceSha256": "679022e5b256024d4d21b6ae460325544dd3cd6fe85a4954068bc08024089fed"
   }
 ]
