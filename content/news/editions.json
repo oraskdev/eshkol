@@ -2518,5 +2518,465 @@
         }
       ]
     }
+  },
+  "fromkin-archive-proposals": {
+    "digest": "2c86f94eb8898deede31512b892e28752d7883ab9b68270203c2d361fce9e9b8",
+    "revised": "2026-12-21",
+    "en": {
+      "title": "Milwaukee libraries seek proposals on social justice history",
+      "intro": "University of Wisconsin–Milwaukee Libraries is accepting proposals for the 2027 Fromkin research grant. Applications are due January 8.",
+      "sections": [
+        {
+          "heading": "Who can apply",
+          "text": "The $6,000 grant supports research into people, movements and ideas that shaped struggles for social justice and human rights in the United States. Full-time UWM faculty and staff can apply alone or in groups. The accompanying lecture series began in 1970."
+        },
+        {
+          "heading": "A question for the archive",
+          "text": "Did residents change a city decision? Compare a petition with the minutes of the next meeting. Mark a request that appears in both, then look for a third record showing whether the city acted."
+        }
+      ]
+    },
+    "ar": {
+      "title": "مكتبات ميلووكي تدعو إلى تقديم أبحاث عن تاريخ العدالة الاجتماعية",
+      "intro": "فتحت مكتبات جامعة ويسكونسن في ميلووكي باب التقدم لمنحة فرومكين البحثية لعام 2027. ينتهي التقديم في 8 يناير.",
+      "sections": [
+        {
+          "heading": "من يحق له التقديم؟",
+          "text": "تدعم المنحة البالغة ستة آلاف دولار دراسة شخصيات وحركات وأفكار أثرت في مسيرة العدالة الاجتماعية وحقوق الإنسان في الولايات المتحدة. يمكن لأعضاء هيئة التدريس والموظفين في الجامعة بدوام كامل التقدم فرادى أو في مجموعات. وبدأت سلسلة المحاضرات المصاحبة عام 1970."
+        },
+        {
+          "heading": "سؤال للأرشيف",
+          "text": "هل غيّر السكان قرار البلدية؟ قارنوا عريضة بمحضر الجلسة التالية. حدّدوا طلبا ورد في الوثيقتين ثم ابحثوا عن سجل ثالث يبين إن كانت البلدية قد نفذت القرار."
+        }
+      ]
+    },
+    "ru": {
+      "title": "Библиотеки Милуоки принимают заявки на исследование истории социальной справедливости",
+      "intro": "Библиотеки Висконсинского университета в Милуоки объявили конкурс на грант Фромкина на 2027 год. Заявки принимают до 8 января.",
+      "sections": [
+        {
+          "heading": "Кто может участвовать",
+          "text": "Грант в 6000 долларов поддержит исследование людей, движений и идей, повлиявших на борьбу за права человека и социальную справедливость в США. Преподаватели и сотрудники университета на полной ставке могут подать заявку индивидуально или группой. Связанный с грантом цикл лекций начался в 1970 году."
+        },
+        {
+          "heading": "Вопрос для работы в архиве",
+          "text": "Удалось ли жителям изменить решение города? Сравните петицию с протоколом следующего заседания. Найдите общее требование и по третьему документу проверьте, было ли решение выполнено."
+        }
+      ]
+    }
+  },
+  "groundwater-plan-representation": {
+    "digest": "b9cbdd6676f2b36b56a28c5ef2b6154365434d4a84caee7dcc35f50e1106ecc5",
+    "revised": "2026-12-21",
+    "en": {
+      "title": "Which communities appear in California groundwater plans?",
+      "intro": "Boise State University reported on a study comparing how California groundwater plans represent communities with different municipal status.",
+      "sections": [
+        {
+          "heading": "Finding connections in records",
+          "text": "Elise Zufall and Tyler Scott developed a method for extracting networks from data. In its account of the paper published December 16, the university reported a difference in community presence by incorporation status. The notice gives no size for that gap."
+        },
+        {
+          "heading": "Testing representation at school",
+          "text": "Take two imaginary student council plans. List the classes named in each, then list the classes that voted. For each mention, can you also find evidence that the class took part in the decision?"
+        }
+      ]
+    },
+    "ar": {
+      "title": "ما المجتمعات التي تظهر في خطط إدارة المياه الجوفية في كاليفورنيا؟",
+      "intro": "عرضت جامعة بويزي ستيت دراسة تقارن حضور التجمعات السكانية في خطط إدارة المياه الجوفية بحسب وضعها البلدي في كاليفورنيا.",
+      "sections": [
+        {
+          "heading": "روابط بين السجلات",
+          "text": "طوّرت إليز زوفال وتايلر سكوت طريقة لاستخراج شبكات العلاقات من البيانات. وأفاد بيان الجامعة عن البحث المنشور في 16 ديسمبر بأن تمثيل التجمعات يختلف باختلاف وضعها البلدي. ولم يحدد البيان حجم الفجوة."
+        },
+        {
+          "heading": "كيف نختبر التمثيل في المدرسة؟",
+          "text": "اختاروا خطتين افتراضيتين لمجلس الطلاب. سجّلوا الصفوف المذكورة في كل خطة ثم الصفوف التي شاركت في التصويت. هل تجدون لكل صف مذكور دليلا على مشاركته في اتخاذ القرار؟"
+        }
+      ]
+    },
+    "ru": {
+      "title": "Какие общины учтены в планах управления подземными водами Калифорнии?",
+      "intro": "Университет штата в Бойсе рассказал об исследовании, в котором сравнили представленность населённых пунктов с разным муниципальным статусом.",
+      "sections": [
+        {
+          "heading": "Связи в документах",
+          "text": "Элиз Зуфалл и Тайлер Скотт разработали метод выявления сетей связей по данным. По сообщению университета о статье от 16 декабря, присутствие общин в планах управления подземными водами Калифорнии зависит от их муниципального статуса. Размер различия в сообщении не указан."
+        },
+        {
+          "heading": "Как проверить представительство в школе",
+          "text": "Возьмите два вымышленных плана ученического совета. Выпишите упомянутые классы и отдельно те, которые голосовали. Для каждого упоминания проверьте, есть ли свидетельство участия в решении."
+        }
+      ]
+    }
+  },
+  "missouri-game-reconstructions": {
+    "digest": "4003242499aaea7098f1e588dc7d4b88f51487cdac9f170d66270e7d28d2aab5",
+    "revised": "2026-12-21",
+    "en": {
+      "title": "Missouri museum puts ancient board game reconstructions on the table",
+      "intro": "Visitors to Game On! can sit down to try Egyptian Senet, the Royal Game of Ur and the Roman game Rota at the University of Missouri.",
+      "sections": [
+        {
+          "heading": "From display case to game table",
+          "text": "The Museum of Art and Archaeology supplies rules for the reconstructions alongside a survey of games across time. Senet, a racing game, was also placed in Egyptian tombs. The free exhibition at Ellis Library runs through May 21, 2027."
+        },
+        {
+          "heading": "What can a board tell us?",
+          "text": "Draw ten spaces in a row and invent two different rules for finishing. Try both with the same dice rolls. Which details can you infer from the shape of the board, and which would require another source?"
+        }
+      ]
+    },
+    "ar": {
+      "title": "متحف جامعة ميزوري يتيح تجربة نسخ معاد بناؤها من ألعاب اللوح القديمة",
+      "intro": "يستطيع زوار معرض Game On! الجلوس لتجربة لعبة سنت المصرية ولعبة أور الملكية ولعبة روتا الرومانية في جامعة ميزوري.",
+      "sections": [
+        {
+          "heading": "من واجهة العرض إلى طاولة اللعب",
+          "text": "يوفر متحف الفن والآثار تعليمات للنسخ المعاد بناؤها ويعرض ألعابا من عصور مختلفة. وكانت سنت، وهي لعبة سباق، توضع أيضا في المقابر المصرية. يستمر المعرض المجاني في مكتبة إليس حتى 21 مايو 2027."
+        },
+        {
+          "heading": "ماذا يخبرنا اللوح؟",
+          "text": "ارسموا مسارا من عشر خانات واقترحوا قاعدتين مختلفتين لإنهاء اللعب. جرّبوهما باستخدام رميات النرد نفسها. ما الذي يمكن استنتاجه من شكل اللوح وأي تفاصيل تحتاج إلى مصدر آخر؟"
+        }
+      ]
+    },
+    "ru": {
+      "title": "В музее Университета Миссури можно сыграть в воссозданные древние игры",
+      "intro": "Посетители выставки Game On! могут сесть за стол и попробовать египетский сенет, царскую игру из Ура и римскую игру рота.",
+      "sections": [
+        {
+          "heading": "От витрины к игровому столу",
+          "text": "Музей искусства и археологии знакомит с играми разных эпох и даёт инструкции к реконструкциям. Сенет, игру на скорость прохождения поля, помещали и в египетские гробницы. Вход на выставку в библиотеке Эллиса бесплатный. Она открыта до 21 мая 2027 года."
+        },
+        {
+          "heading": "О чём говорит само поле?",
+          "text": "Нарисуйте дорожку из десяти клеток и придумайте два правила завершения игры. Испытайте оба с одной и той же последовательностью бросков кубика. Что можно узнать по форме поля, а для чего понадобится другой источник?"
+        }
+      ]
+    }
+  },
+  "colombia-student-microgrid": {
+    "digest": "7eb9c15bccbedd7cdaca3d40df80ce2b9a02955af46aff7cb31060792ee9d516",
+    "revised": "2026-12-21",
+    "en": {
+      "title": "Missouri students help build a solar microgrid for food refrigeration in Colombia",
+      "intro": "In a December 18 University of Missouri account, students described work with a Kogi community in Colombia’s Sierra Nevada mountains.",
+      "sections": [
+        {
+          "heading": "A spring break project",
+          "text": "Ten students traveled to Colombia in March on a trip organized through GivePower. The university says they helped dig trenches, lay cables and install solar panels. The local grid was designed to power food refrigeration. The report gives no year-round output figures."
+        },
+        {
+          "heading": "How much energy is needed?",
+          "text": "In a hypothetical example, a refrigerator draws an average of 50 watts over a day. Multiplying by 24 hours gives 1,200 watt-hours. What sunlight and storage data would you need to check whether it could run overnight?"
+        }
+      ]
+    },
+    "ar": {
+      "title": "طلاب من ميزوري يساعدون في إنشاء شبكة شمسية لتبريد الطعام في كولومبيا",
+      "intro": "في تقرير نشرته جامعة ميزوري في 18 ديسمبر، وصف طلاب عملهم مع مجتمع من شعب الكوغي في جبال سييرا نيفادا الكولومبية.",
+      "sections": [
+        {
+          "heading": "مشروع عطلة الربيع",
+          "text": "سافر عشرة طلاب في مارس إلى كولومبيا في رحلة نظمت بالتعاون مع مؤسسة GivePower. ووفق الجامعة ساهموا في حفر الخنادق ومد الكابلات وتركيب الألواح الشمسية. وتهدف الشبكة المحلية إلى توفير الكهرباء لتبريد الطعام. ولم يتضمن التقرير أرقاما عن الإنتاج على مدار السنة."
+        },
+        {
+          "heading": "ما مقدار الطاقة المطلوبة؟",
+          "text": "لنفترض أن ثلاجة تعمل بقدرة متوسطة تبلغ 50 واط خلال يوم كامل. بضربها في 24 ساعة نحصل على 1200 واط ساعة. ما البيانات المطلوبة عن ضوء الشمس والتخزين للتحقق من استمرار التبريد ليلا؟"
+        }
+      ]
+    },
+    "ru": {
+      "title": "Студенты из Миссури помогли создать солнечную микросеть для охлаждения продуктов в Колумбии",
+      "intro": "В публикации Университета Миссури от 18 декабря студенты рассказали о работе с общиной народа коги в горах Сьерра-Невада в Колумбии.",
+      "sections": [
+        {
+          "heading": "Проект весенних каникул",
+          "text": "В марте десять студентов отправились в Колумбию при содействии организации GivePower. По данным университета, они помогали рыть траншеи, прокладывать кабели и устанавливать солнечные панели. Местная сеть предназначена для питания холодильного оборудования. Данных о выработке за весь год в публикации нет."
+        },
+        {
+          "heading": "Сколько нужно энергии?",
+          "text": "Пусть средняя мощность холодильника за сутки составляет 50 ватт. Умножив на 24 часа, получим 1200 ватт-часов. Какие сведения о солнечном свете и запасе энергии нужны, чтобы проверить возможность работы ночью?"
+        }
+      ]
+    }
+  },
+  "wisconsin-supplier-pitch": {
+    "digest": "7810d1556aaf9c8ae8cd5f471d8f9e35a6fc5fc6df93aac04d43ad5692afae4d",
+    "revised": "2026-12-21",
+    "en": {
+      "title": "Milwaukee doctoral student wins $10,000 for a local supply chain pitch",
+      "intro": "The University of Wisconsin–Milwaukee reports that a mechanical engineering doctoral student won a prize in Marquette University’s invitational pitch competition.",
+      "sections": [
+        {
+          "heading": "What the tool aims to change",
+          "text": "Abdallah Benelmadjat developed a tool to help Wisconsin manufacturers build more local supply chains. UWM cites tariffs and wars among the disruptions businesses face. The award recognized the pitch. The announcement gives no count of factories that changed their purchasing practices."
+        },
+        {
+          "heading": "How to test success",
+          "text": "Imagine a factory switches suppliers. Tabulate delivery times, prices and the share of orders arriving on time before and after the switch. What would you conclude if average delivery became faster but more orders were late?"
+        }
+      ]
+    },
+    "ar": {
+      "title": "طالب دكتوراه في ميلووكي يفوز بعشرة آلاف دولار عن عرض أداة لسلاسل التوريد المحلية",
+      "intro": "أعلنت جامعة ويسكونسن في ميلووكي فوز طالب دكتوراه في الهندسة الميكانيكية بجائزة في مسابقة لعرض المشاريع في جامعة ماركيت.",
+      "sections": [
+        {
+          "heading": "ما هدف الأداة؟",
+          "text": "طوّر Abdallah Benelmadjat أداة لمساعدة المصانع في ويسكونسن على الاعتماد أكثر على موردين محليين. وأشارت الجامعة إلى الرسوم الجمركية والحروب ضمن أسباب اضطراب الإمدادات. مُنحت الجائزة لعرض المشروع، ولم يذكر الإعلان عدد المصانع التي غيّرت ممارسات الشراء."
+        },
+        {
+          "heading": "كيف نقيس النجاح؟",
+          "text": "تخيّلوا مصنعا غيّر مورّده. سجّلوا في جدول مدة التسليم والسعر ونسبة الطلبات التي وصلت في موعدها قبل التغيير وبعده. كيف تفسرون انخفاض متوسط مدة التسليم مع ارتفاع عدد الطلبات المتأخرة؟"
+        }
+      ]
+    },
+    "ru": {
+      "title": "Аспирант из Милуоки получил 10 тысяч долларов за презентацию проекта о местных поставках",
+      "intro": "Висконсинский университет в Милуоки сообщил о победе аспиранта в области машиностроения на конкурсе презентаций проектов в Университете Маркетт.",
+      "sections": [
+        {
+          "heading": "Задача разработки",
+          "text": "Абдалла Бенелмаджат создал инструмент, который должен помочь производителям Висконсина чаще обращаться к местным поставщикам. Среди причин сбоев университет называет пошлины и войны. Премию присудили за презентацию. Сколько предприятий изменили закупки, в сообщении не указано."
+        },
+        {
+          "heading": "Как оценить успех?",
+          "text": "Представьте, что завод сменил поставщика. Сравните сроки, цены и долю заказов, доставленных вовремя, до и после замены. Как объяснить, что средняя доставка стала быстрее, а опозданий стало больше?"
+        }
+      ]
+    }
+  },
+  "okuma-research-and-fiction": {
+    "digest": "e4c929b65b3267d79e6980f18446f1643d36323937f8c74377b14b8fc98ab04c",
+    "revised": "2026-12-21",
+    "en": {
+      "title": "Mitch Wieland’s novel set after Fukushima makes a Kirkus list",
+      "intro": "Boise State University says Kirkus Reviews selected The Ghosts of Okuma for its Best Indie Books of 2026 list.",
+      "sections": [
+        {
+          "heading": "The journey behind the writing",
+          "text": "The story unfolds in the aftermath of the 2011 Fukushima nuclear accident. According to the university, a grant and a fellowship helped Wieland travel to Japan for research. At a November campus launch he read the opening chapter and took questions about his writing process."
+        },
+        {
+          "heading": "Whose voice is it?",
+          "text": "Make three cards with a historical fact, a statement by the author about research and a line you invent for a fictional narrator. Identify a source for each. Can a book’s inclusion on a critics’ list verify a historical detail?"
+        }
+      ]
+    },
+    "ar": {
+      "title": "رواية ميتش ويلاند عن مرحلة ما بعد فوكوشيما تدخل قائمة كيركوس",
+      "intro": "أفادت جامعة بويزي ستيت بأن مجلة Kirkus Reviews اختارت رواية The Ghosts of Okuma ضمن قائمتها لأفضل الكتب المستقلة لعام 2026.",
+      "sections": [
+        {
+          "heading": "رحلة سبقت الكتابة",
+          "text": "تدور الأحداث في أعقاب حادث فوكوشيما النووي عام 2011. وتقول الجامعة إن منحة وزمالة ساعدتا ويلاند على السفر إلى اليابان لإجراء بحثه. وفي حفل إطلاق الكتاب في الحرم الجامعي في نوفمبر قرأ الفصل الأول وأجاب عن أسئلة حول الكتابة."
+        },
+        {
+          "heading": "من المتحدث في النص؟",
+          "text": "أعدّوا ثلاث بطاقات تضم حقيقة تاريخية وتصريحا للمؤلف عن البحث وعبارة من ابتكاركم على لسان راوٍ خيالي. حدّدوا مصدرا لكل بطاقة. هل يكفي إدراج كتاب في قائمة النقاد للتحقق من تفصيل تاريخي؟"
+        }
+      ]
+    },
+    "ru": {
+      "title": "Роман Митча Уиланда о событиях после аварии на Фукусиме вошёл в список Kirkus",
+      "intro": "По сообщению университета в Бойсе, журнал Kirkus Reviews включил The Ghosts of Okuma в список лучших книг независимых издателей 2026 года.",
+      "sections": [
+        {
+          "heading": "Поездка до начала работы над книгой",
+          "text": "Действие разворачивается после аварии на АЭС «Фукусима» в 2011 году. По данным университета, грант и стипендия помогли Уиланду поехать в Японию для сбора материала. В ноябре на презентации в кампусе он прочитал первую главу и ответил на вопросы о работе над книгой."
+        },
+        {
+          "heading": "Чей голос звучит в тексте?",
+          "text": "Запишите на трёх карточках исторический факт, слова автора о сборе материала и придуманную вами реплику вымышленного рассказчика. Подберите источник для каждой карточки. Может ли включение книги в список критиков подтвердить историческую деталь?"
+        }
+      ]
+    }
+  },
+  "york-first-customer-pilot": {
+    "digest": "c5b3c3b8799322b3b39300ca7693dade0ebd3d0826e96941cd1a2a3defbeeadb",
+    "revised": "2026-12-21",
+    "en": {
+      "title": "York University plans six months of support for founders seeking a first customer",
+      "intro": "The Schulich School of Business and YSpace, York University’s entrepreneurship hub, plan to support three York founders each year.",
+      "sections": [
+        {
+          "heading": "When applications are expected",
+          "text": "York expects applications for the Eva and Allen Lau Breakthrough Catalyst Program to open in early 2027, with activities beginning in summer. Mentors and MBA students will work with participants on finding prospective customers, pricing and designing pilots."
+        },
+        {
+          "heading": "What counts as a successful pilot?",
+          "text": "Imagine an app for booking study rooms. Count how many students try it and how many return for another booking. Set a time window for repeat use before the trial. What else would you ask before recommending that a library buy it?"
+        }
+      ]
+    },
+    "ar": {
+      "title": "جامعة يورك تخطط لدعم مؤسسي مشاريع بحثا عن أول عميل",
+      "intro": "تعتزم كلية شوليش لإدارة الأعمال ومركز ريادة الأعمال YSpace بجامعة يورك دعم ثلاثة من مؤسسي المشاريع في الجامعة سنويا لمدة ستة أشهر.",
+      "sections": [
+        {
+          "heading": "متى يبدأ التقديم؟",
+          "text": "تتوقع الجامعة فتح باب التقديم لبرنامج إيفا وألن لاو في مطلع 2027 وبدء الأنشطة صيفا. وسيعمل المشاركون مع مرشدين وطلاب ماجستير إدارة الأعمال على تحديد العملاء المحتملين والتسعير وتصميم تجارب ميدانية."
+        },
+        {
+          "heading": "ما معيار نجاح التجربة؟",
+          "text": "تخيّلوا تطبيقا لحجز غرف الدراسة. احسبوا عدد الطلاب الذين جرّبوه وعدد من عادوا للحجز مرة أخرى. حدّدوا مسبقا مدة قياس الاستخدام المتكرر. ماذا تريدون أن تعرفوا أيضا قبل أن توصوا المكتبة بشرائه؟"
+        }
+      ]
+    },
+    "ru": {
+      "title": "Йоркский университет готовит программу поиска первых клиентов для основателей компаний",
+      "intro": "Школа бизнеса имени Шулиха и центр предпринимательства YSpace планируют ежегодно сопровождать троих основателей проектов из Йоркского университета в течение полугода.",
+      "sections": [
+        {
+          "heading": "Когда ждать приёма заявок",
+          "text": "По прогнозу университета, приём заявок на программу Евы и Аллена Лау откроется в начале 2027 года, а занятия начнутся летом. Наставники и студенты MBA помогут участникам искать потенциальных клиентов, определять цены и планировать пилотные проекты."
+        },
+        {
+          "heading": "Как оценить пилотный проект?",
+          "text": "Представьте приложение для бронирования учебных комнат. Сколько студентов его попробуют и сколько вернутся за повторной бронью? Заранее задайте срок наблюдения. О чём ещё стоит спросить, прежде чем рекомендовать библиотеке такую покупку?"
+        }
+      ]
+    }
+  },
+  "canada-computing-collections": {
+    "digest": "75cf5d566e66168decb9695eec6f912519b959b0eb2d52e8291fb02a14c7ae79",
+    "revised": "2026-12-21",
+    "en": {
+      "title": "Canadian network takes on the preservation of old computers and software",
+      "intro": "York University has reported the creation of the Canadian Computing Heritage Network, bringing researchers, museums and archives together.",
+      "sections": [
+        {
+          "heading": "What survives when a machine stops working?",
+          "text": "A three-year grant supports work on a national strategy. Working groups cover hardware and software preservation, collection records and research training. York says a report on sharing infrastructure and resources is expected in 2030."
+        },
+        {
+          "heading": "A catalog card for an old file",
+          "text": "Imagine finding a slide show from twenty years ago. Record its file format, the software and version it used, and what should appear on the first slide. What information would be missing if only a screenshot survived from a presentation with sound?"
+        }
+      ]
+    },
+    "ar": {
+      "title": "شبكة كندية تبحث سبل حفظ الحواسيب القديمة وبرامجها",
+      "intro": "أعلنت جامعة يورك إنشاء شبكة التراث الحاسوبي الكندية التي تجمع باحثين ومتاحف ودور أرشيف لتطوير أساليب مشتركة للحفظ.",
+      "sections": [
+        {
+          "heading": "ماذا يبقى حين يتوقف الجهاز؟",
+          "text": "تدعم منحة لثلاث سنوات وضع استراتيجية وطنية. وتبحث فرق العمل حفظ الأجهزة والبرامج وتوثيق المجموعات وتدريب الباحثين. ووفق الجامعة يتوقع صدور تقرير عام 2030 عن إمكان تقاسم البنية التحتية والموارد."
+        },
+        {
+          "heading": "بطاقة فهرسة لملف قديم",
+          "text": "تخيلوا العثور على عرض شرائح أُعدّ قبل عشرين سنة. سجّلوا صيغة الملف واسم البرنامج وإصداره وما يفترض أن يظهر في الشريحة الأولى. ما المعلومات التي نفتقدها إذا لم يبق من عرض مصحوب بالصوت إلا صورة للشاشة؟"
+        }
+      ]
+    },
+    "ru": {
+      "title": "В Канаде создают сеть для сохранения старых компьютеров и программ",
+      "intro": "Йоркский университет сообщил о создании Канадской сети компьютерного наследия, которая объединит исследователей, музеи и архивы.",
+      "sections": [
+        {
+          "heading": "Что останется, когда машина перестанет работать?",
+          "text": "Трёхлетний грант поддержит разработку национальной стратегии. Рабочие группы займутся сохранением техники и программ, описанием коллекций и подготовкой исследователей. В 2030 году ожидается доклад о совместном использовании инфраструктуры и ресурсов."
+        },
+        {
+          "heading": "Карточка для старого файла",
+          "text": "Представьте, что в архиве нашли презентацию двадцатилетней давности. Укажите формат файла, название и версию программы и содержание первого слайда. Что потеряется, если от презентации со звуком останется только снимок экрана?"
+        }
+      ]
+    }
+  },
+  "ecu-plain-language-oversight": {
+    "digest": "f001e3fd44b16e1605219f4c77342fb260b5702742da9269df20572c24a8e6db",
+    "revised": "2026-12-21",
+    "en": {
+      "title": "Brody medical school lecture examines where AI explanations need human review",
+      "intro": "East Carolina University has published an account of a lecture on making healthcare information easier to read and who checks the result.",
+      "sections": [
+        {
+          "heading": "Explaining a benefit and deciding eligibility",
+          "text": "At the December 1 lecture, attorney Olivia Osburn described how AI could explain benefits in plain language. She also flagged errors in automated answers, bias in data and differences in digital literacy. She called for human oversight to protect privacy."
+        },
+        {
+          "heading": "A wording test without personal data",
+          "text": "Invent a library rule allowing two books to be borrowed for a week, except reference books. Compare it with a summary that omits the exception. Who would be affected by that omission? Restore the detail in one short sentence."
+        }
+      ]
+    },
+    "ar": {
+      "title": "محاضرة في كلية برودي للطب تبحث متى تحتاج شروح الذكاء الاصطناعي إلى مراجعة بشرية",
+      "intro": "نشرت جامعة شرق كارولاينا تقريرا عن محاضرة تناولت تبسيط المعلومات الصحية للجمهور والمسؤولية عن مراجعة النتيجة.",
+      "sections": [
+        {
+          "heading": "شرح المزايا وتحديد الأهلية",
+          "text": "في محاضرة الأول من ديسمبر عرضت المحامية أوليفيا أوسبرن كيف يمكن للذكاء الاصطناعي شرح المنافع التأمينية بلغة مبسطة. ونبهت إلى أخطاء الإجابات الآلية وتحيز البيانات وتفاوت المهارات الرقمية. وشددت على أهمية الإشراف البشري لحماية الخصوصية."
+        },
+        {
+          "heading": "اختبار للصياغة بلا بيانات شخصية",
+          "text": "افترضوا أن مكتبة تسمح باستعارة كتابين لأسبوع باستثناء المراجع. قارنوا القاعدة بملخص يحذف الاستثناء. من سيتأثر بالحذف وكيف تعيدون التفصيل في جملة قصيرة؟"
+        }
+      ]
+    },
+    "ru": {
+      "title": "В медицинской школе Броди обсудили проверку объяснений, составленных ИИ",
+      "intro": "Восточно-Каролинский университет опубликовал обзор лекции о том, как сделать информацию о медицинских услугах понятнее и кто проверит результат.",
+      "sections": [
+        {
+          "heading": "Объяснение условий и решение о праве на помощь",
+          "text": "На лекции 1 декабря юрист Оливия Осберн рассказала, как ИИ может объяснять условия страхового покрытия простыми словами. Она отметила ошибки автоматических ответов, предвзятость данных и разницу в цифровых навыках. Для защиты частной жизни она призвала сохранять контроль человека."
+        },
+        {
+          "heading": "Проверка формулировки без личных данных",
+          "text": "Пусть библиотека выдаёт две книги на неделю, за исключением справочников. Сравните правило с пересказом без исключения. Для кого важна пропущенная деталь? Верните её в одном коротком предложении."
+        }
+      ]
+    }
+  },
+  "york-documentation-study": {
+    "digest": "091203d8dd6c7d3cb206eee712e27d730fc00e9c8d167c8bdab764592424f609",
+    "revised": "2026-12-21",
+    "en": {
+      "title": "York research asks what happens when refugees lose documents",
+      "intro": "A York University researcher is examining how registration procedures affect access to services for Rohingya refugees in the Cox’s Bazar region of Bangladesh.",
+      "sections": [
+        {
+          "heading": "Comparing arrival periods",
+          "text": "The project examines how authorities, aid groups and community leaders handle identification and birth registration. It compares procedures for people arriving in different periods and asks how records are preserved and what happens if they are damaged. The university describes the questions without reporting comparative results."
+        },
+        {
+          "heading": "Reading a research brief",
+          "text": "Write two possible headlines. In one, describe the question under study. In the other, propose a hypothetical outcome. Mark what would need to be measured to support that second headline. Work from the announcement alone without collecting anyone’s personal details."
+        }
+      ]
+    },
+    "ar": {
+      "title": "بحث في جامعة يورك يسأل عمّا يحدث حين يفقد اللاجئون وثائقهم",
+      "intro": "تدرس باحثة في جامعة يورك أثر إجراءات التسجيل على حصول لاجئي الروهينغا على الخدمات في منطقة كوكس بازار في بنغلادش.",
+      "sections": [
+        {
+          "heading": "مقارنة فترات الوصول",
+          "text": "يتناول البحث تعامل السلطات ومنظمات الإغاثة وقادة المجتمع مع وثائق الهوية وتسجيل المواليد. وتقارن الباحثة الإجراءات التي يواجهها القادمون في فترات مختلفة وتدرس طرق حفظ الوثائق والمشكلات الناجمة عن تلفها. يعرض بيان الجامعة أسئلة الدراسة دون نتائج المقارنة."
+        },
+        {
+          "heading": "قراءة وصف البحث",
+          "text": "اكتبوا عنوانين محتملين. صفوا في الأول السؤال المطروح واقترحوا في الثاني نتيجة افتراضية. ما الذي يجب قياسه لتبرير العنوان الثاني؟ اعتمدوا على البيان وحده دون جمع أي معلومات شخصية."
+        }
+      ]
+    },
+    "ru": {
+      "title": "В Йоркском университете изучают последствия утраты документов беженцами",
+      "intro": "Исследовательница из Йоркского университета изучает, как регистрация влияет на доступ беженцев рохинджа к услугам в округе Кокс-Базар в Бангладеш.",
+      "sections": [
+        {
+          "heading": "Сравнение по времени прибытия",
+          "text": "Проект посвящён работе властей, гуманитарных организаций и представителей общин с удостоверениями личности и регистрацией рождений. Исследовательница сравнивает процедуры для прибывших в разные периоды и выясняет, как хранят документы и с какими трудностями сталкиваются при их повреждении. Университет описал вопросы исследования без итогов сравнения."
+        },
+        {
+          "heading": "Как читать сообщение об исследовании",
+          "text": "Составьте два заголовка. В первом опишите исследовательский вопрос, во втором предложите возможный результат. Какие показатели нужны, чтобы обосновать второй заголовок? Работайте только с текстом сообщения, не собирая личные сведения."
+        }
+      ]
+    }
   }
 }
