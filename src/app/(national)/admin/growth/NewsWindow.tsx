@@ -49,8 +49,8 @@ function PublishedNews({ pace }: { pace: ReturnType<typeof publicationPace> | nu
 
 export function DailyEditions({ report }: { report: Awaited<ReturnType<typeof newsEditionReport>> | null }) {
   if (!report) return <p role="status">נתוני הפרסום לפי שפה אינם זמינים כרגע.</p>;
-  return <details>
-    <summary>פורסמו היום בכל ארבע השפות {report.complete} מתוך {dailyNewsTarget} כתבות</summary>
+  return <details className="daily-editions">
+    <summary>כתבות מהיום בכל ארבע השפות · {report.complete} מתוך {dailyNewsTarget}</summary>
     <ul className="growth-bars" aria-label="מהדורות שפורסמו היום לפי שפה">
       {report.languages.map(({ locale, count, remaining }) => <li key={locale}>
         <div>
@@ -65,7 +65,9 @@ export function DailyEditions({ report }: { report: Awaited<ReturnType<typeof ne
       <h4>תרגומים שדורשים השלמה או בדיקה לאחר תיקון</h4>
       <ul>{report.gaps.map(({ slug, title, missing }) => <li key={slug}>
         <a href={"/news/" + encodeURIComponent(slug)}><bdi>{title}</bdi></a>
-        {" · "}{missing.map(locale => <bdi key={locale} lang={locale}> {LOCALE_NAMES[locale]} </bdi>)}
+        <span className="missing-editions">חסרים תרגומים לשפות {missing.map((locale, i) => <span key={locale}>
+          {i > 0 && " · "}<bdi lang={locale}>{LOCALE_NAMES[locale]}</bdi>
+        </span>)}</span>
       </li>)}</ul>
     </>}
     <p className="growth-muted">הספירה מבוססת על כתבות שפורסמו היום לפי שעון ישראל ועל תרגומים שתואמים לנוסח הנוכחי. הופעה במנועי חיפוש נבדקת בנפרד.</p>
