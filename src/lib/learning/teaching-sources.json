@@ -19120,5 +19120,35 @@
     "url": "https://tealearn.tea.texas.gov/standards/teks-guide/S.4.6.C/1975",
     "checkedAt": "2026-12-20",
     "sourceSha256": "679022e5b256024d4d21b6ae460325544dd3cd6fe85a4954068bc08024089fed"
+  },
+  {
+    "lesson": "separate-by-property",
+    "sheets": [
+      "chem5-magnet",
+      "chem5-mesh",
+      "chem5-float"
+    ],
+    "issuer": "Texas Education Agency",
+    "title": "Science, Grade 5 · S.5.6.B",
+    "scope": "הפרדת תערובות על סמך תכונות פיזיקליות שנשמרות. מקור לתוכן ולהתאמת הגיל בכיתה ה׳. הפעילויות והטבלאות נכתבו לתרגול.",
+    "printLabel": "Texas TEKS, Grade 5, S.5.6.B",
+    "url": "https://tealearn.tea.texas.gov/standards/teks-guide/S.5.6.B/2031",
+    "checkedAt": "2026-12-20",
+    "sourceSha256": "901744e553e68845298229ff0a8a22902518fed3bfd5ec5a7619b9c405ade468"
+  },
+  {
+    "lesson": "find-dissolved-solids",
+    "sheets": [
+      "chem5-crystals",
+      "chem5-residue",
+      "chem5-drops"
+    ],
+    "issuer": "Texas Education Agency",
+    "title": "Science, Grade 5 · S.5.6.C",
+    "scope": "השוואת תכונות לפני המסה ואחריה ובדיקת שימור החומר בתמיסה. מקור לתוכן ולהתאמת הגיל בכיתה ה׳. הפעילויות והטבלאות נכתבו לתרגול.",
+    "printLabel": "Texas TEKS, Grade 5, S.5.6.C",
+    "url": "https://tealearn.tea.texas.gov/standards/teks-guide/S.5.6.C/2032",
+    "checkedAt": "2026-12-20",
+    "sourceSha256": "5313bfadd797686bc4080b039630ffdce759f08e131d4a902f3d4d6c6c69f45e"
   }
 ]
