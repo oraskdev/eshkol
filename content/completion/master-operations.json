@@ -1,7 +1,7 @@
 {
   "specification": "Master Completion, Growth Intelligence & Autonomous Operations, sections 1–26",
-  "verifiedAt": "2026-12-20T12:58:02.565129+00:00",
-  "verifiedRelease": "db1c5bb949d5d4b86c373f0bf87cf0d85d3f3322",
+  "verifiedAt": "2026-12-20T14:58:08.972326+00:00",
+  "verifiedRelease": "29a1450c596ed90cdb59b1d994681c5441de7240",
   "worksheetsAutomation": "Automation_e58f29f628588191a7618304ed85e1d5",
   "growthAutomation": "Automation_129a876ce01081918ed3114a92204970",
   "terms": "Coverage pairs without age-matched primary evidence are tracked separately. Public URLs, distinct worked prompts, explanation sections, computer capabilities and provider index membership are different measurements.",
@@ -12,12 +12,12 @@
       "target": "Both active branches, PR 84 and subsequent approved PRs",
       "verifiedProductionCount": null,
       "remaining": "Future independent authoring may create new pending changes",
-      "qualityVerification": "Regular merge #672 reached both branches and production. Evidence merge #671 was already on both branches.",
+      "qualityVerification": "Regular merge #674 reached both branches and production. Evidence merge #673 was already on both branches.",
       "dependencies": "GitHub and Render deployment receipts",
       "status": "verified_release",
-      "productionEvidence": "content/completion/catalog-inspections-dec20-live.json",
+      "productionEvidence": "content/completion/weighted-practice-dec20-live.json",
       "nextAction": "Review ancestry, preserve publisher changes and merge tested work.",
-      "lastCheckedAt": "2026-12-20T12:58:02.565129+00:00"
+      "lastCheckedAt": "2026-12-20T14:58:08.972326+00:00"
     },
     {
       "section": "2",
@@ -38,12 +38,12 @@
       "target": "20 useful actionable sections on desktop, tablet and mobile",
       "verifiedProductionCount": null,
       "remaining": "Open until item-level acceptance",
-      "qualityVerification": "National news panel shows dated Google URL Inspection results and crawl times, with separate unavailable, missing, error and conflicting canonical states. Verified locally at five widths. Authenticated production data remains unverified.",
+      "qualityVerification": "National news panel shows saved URL inspections by story and language for the current Jerusalem day. Verified missing, correction, unavailable and failure cases locally. Authenticated production data still requires verification.",
       "dependencies": "Authenticated super-admin review",
       "status": "in_progress",
-      "productionEvidence": "content/completion/catalog-inspections-dec20-live.json",
+      "productionEvidence": "content/completion/weighted-practice-dec20-live.json",
       "nextAction": "Verify every section, date selector, drilldown, export, theme and access role.",
-      "lastCheckedAt": "2026-12-20T12:58:02.565129+00:00",
+      "lastCheckedAt": "2026-12-20T14:58:08.972326+00:00",
       "calendarInventoryEvidence": "content/completion/calendar-outlook-live.json",
       "indexingHistoryEvidence": "content/completion/decimal-grids-live.json",
       "indexingHistoryVerification": "Stored Google snapshots separate indexed, inspected and unchecked URLs. Verified missing dates, empty history, stale totals, zero and unknown counts on an isolated database. Live privileged verification remains pending.",
@@ -106,12 +106,12 @@
       "target": "Google and Bing property evidence plus search opportunities",
       "verifiedProductionCount": null,
       "remaining": "Open until item-level acceptance",
-      "qualityVerification": "The December 20 catalog dates were already submitted on eb330c3cf7 at 2026-12-20T10:57:30.876Z with HTTP 200. That receipt predates this release. Google and Bing indexing remain unconfirmed for the latest revision. No extra provider requests. The release crawler verified 11702 canonicals at 2026-12-20T12:57:00Z. IndexNow logged 0 new URLs at 2026-12-20T12:57:03Z.",
+      "qualityVerification": "IndexNow returned HTTP 200 for the revised lesson at 2026-12-20T14:57:45.082143359Z. Google and Bing indexing remain unconfirmed. The release crawler verified 11702 canonicals at 2026-12-20T14:57:42Z. IndexNow logged a submission count of 1 at 2026-12-20T14:57:45Z.",
       "dependencies": "Property-authorized credentials and quotas",
       "status": "in_progress",
-      "productionEvidence": "content/completion/catalog-inspections-dec20-live.json",
+      "productionEvidence": "content/completion/weighted-practice-dec20-live.json",
       "nextAction": "Verify provider property permissions, dimensional sync, freshness and index inspection.",
-      "lastCheckedAt": "2026-12-20T12:58:02.565129+00:00",
+      "lastCheckedAt": "2026-12-20T14:58:08.972326+00:00",
       "indexingHistoryEvidence": "content/completion/decimal-grids-live.json",
       "indexingHistoryVerification": "Stored Google snapshots separate indexed, inspected and unchecked URLs. Verified missing dates, empty history, stale totals, zero and unknown counts on an isolated database. Live privileged verification remains pending.",
       "inspectionSectionsEvidence": "content/completion/place-value-live.json",
@@ -151,12 +151,12 @@
       "target": "See numerical targets",
       "verifiedProductionCount": null,
       "remaining": "All numerical library targets met. Curriculum review, exercise variety and eligible worksheet coverage continue.",
-      "qualityVerification": "The original 4,197 exercises, 48 independently checked area tasks in #634 and 49,245 verified practice problems from #636 count once. Checked one actual prompt and response on each of 113 live lesson panels. #638 fixed grading and metadata with zero extra exercise credit.",
+      "qualityVerification": "The 4,245 existing exercises and 49,269 verified practice questions count once. The 24 new weighted-mean questions passed independent recalculation, prompt and response checks. Existing bank identifiers retained.",
       "dependencies": "Curriculum, sources and editorial proof",
       "status": "verified_release",
-      "productionEvidence": "content/completion/area-bank-dec17-live.json",
+      "productionEvidence": "content/completion/weighted-practice-dec20-live.json",
       "nextAction": "Sample learner-facing skills and grade suitability. Preserve the separate worksheet track.",
-      "lastCheckedAt": "2026-12-17T15:32:24.367599+00:00",
+      "lastCheckedAt": "2026-12-20T14:58:08.972326+00:00",
       "clockReadingEvidence": "content/completion/clock-reading-live.json",
       "lengthExplorerEvidence": "content/completion/length-explorer-live.json",
       "massVolumeLabEvidence": "content/completion/mass-volume-lab-live.json",
@@ -172,7 +172,8 @@
       "groupStatisticsEvidence": "content/completion/group-statistics-live.json",
       "binaryStorageEvidence": "content/completion/binary-storage-live.json",
       "sortingLinksEvidence": "content/completion/sorting-links-live.json",
-      "practiceBankEvidence": "content/completion/practice-bank-live.json"
+      "practiceBankEvidence": "content/completion/practice-bank-live.json",
+      "inventoryEvidence": "content/completion/weighted-practice-dec20-live.json"
     },
     {
       "section": "10",
@@ -263,10 +264,10 @@
       "qualityVerification": "The live games catalog linked all 60 distinct game destinations in its sitemap. Individual play checks remain open. Prior interaction evidence stays in the December 17 report.",
       "dependencies": "Interaction tests and production access",
       "status": "in_progress",
-      "productionEvidence": "content/completion/catalog-inspections-dec20-live.json",
+      "productionEvidence": "content/completion/weighted-practice-dec20-live.json",
       "nextAction": "Retain individual play checks separately from the live tools and games inventory. Review the remaining untested interactions and accessibility.",
-      "lastCheckedAt": "2026-12-20T12:58:02.565129+00:00",
-      "inventoryEvidence": "content/completion/catalog-inspections-dec20-live.json"
+      "lastCheckedAt": "2026-12-20T14:58:08.972326+00:00",
+      "inventoryEvidence": "content/completion/weighted-practice-dec20-live.json"
     },
     {
       "section": "14",
@@ -287,12 +288,12 @@
       "target": "Independent verified discovery, publishing, corrections and retractions",
       "verifiedProductionCount": null,
       "remaining": "Verify sustained news publication, correction and retraction runs, source review holds and provider receipts.",
-      "qualityVerification": "Ten stories in all four languages remained live. The four catalogs teach proportional sampling and link to the December 13 census story.",
+      "qualityVerification": "Ten matching stories per language rechecked in production. No additional story published. Daily inspection rows use only editions available after corrections.",
       "dependencies": "Official sources and Render scheduler",
       "status": "in_progress",
-      "productionEvidence": "content/completion/catalog-inspections-dec20-live.json",
+      "productionEvidence": "content/completion/weighted-practice-dec20-live.json",
       "nextAction": "Recheck December 21 leads for freshness, prior publication, rights, source changes and complete translations. Maintain the older source holds and the Wi-Fi page refusal.",
-      "lastCheckedAt": "2026-12-20T12:58:02.565129+00:00",
+      "lastCheckedAt": "2026-12-20T14:58:08.972326+00:00",
       "newsHoldsEvidence": "content/completion/division-news-live.json",
       "newsHoldsVerification": "Verified a previously missed Library of Congress teaching article against the first-party feed. Five isolated holds grouped by four reasons without free text. Live privileged verification remains pending.",
       "draftChecksEvidence": "content/completion/primes-draft-live.json",
@@ -324,12 +325,12 @@
       "target": "824 research groups, 4739 phrases and ongoing canonical discovery",
       "verifiedProductionCount": null,
       "remaining": "Open until item-level acceptance",
-      "qualityVerification": "Verified 844 public paths and the homepage. Four news archives expose the lesson with current revision dates. Per-URL indexing remains open.",
+      "qualityVerification": "Verified 844 public paths and the homepage. Weighted lesson linked in learning search and sitemap. Per-URL indexing remains open.",
       "dependencies": "Crawl, keyword review, authorized providers",
       "status": "in_progress",
-      "productionEvidence": "content/completion/catalog-inspections-dec20-live.json",
+      "productionEvidence": "content/completion/weighted-practice-dec20-live.json",
       "nextAction": "Review provider opportunity data when accessible and preserve canonical intent.",
-      "lastCheckedAt": "2026-12-20T12:58:02.565129+00:00",
+      "lastCheckedAt": "2026-12-20T14:58:08.972326+00:00",
       "lessonNavigationEvidence": "content/completion/sorting-links-live.json",
       "lessonNavigationCheck": "Matched by age, subject and language. Verified canonical links on ten live pages. Ranking and traffic outcomes remain unconfirmed.",
       "lastLessonCheck": "2026-12-12T14:28:51.605237+00:00",
@@ -344,12 +345,12 @@
       "target": 14,
       "verifiedProductionCount": 14,
       "remaining": "Search provider inspection receipts for individual URLs and review of remaining static revision dates.",
-      "qualityVerification": "Validated the index and all 15 children including 48-hour news. Confirmed December 20 lastmod for the teaching activity on all four news archives.",
+      "qualityVerification": "Validated the index and all 15 children including 48-hour news. Verified weighted-mean lesson lastmod on December 20.",
       "dependencies": "Root index and both provider properties",
       "status": "in_progress",
-      "productionEvidence": "content/completion/catalog-inspections-dec20-live.json",
+      "productionEvidence": "content/completion/weighted-practice-dec20-live.json",
       "nextAction": "Attach verified modification metadata to changed static lessons and confirm provider read evidence when authorized.",
-      "lastCheckedAt": "2026-12-20T12:58:02.565129+00:00",
+      "lastCheckedAt": "2026-12-20T14:58:08.972326+00:00",
       "indexingHistoryEvidence": "content/completion/decimal-grids-live.json",
       "indexingHistoryVerification": "Stored Google snapshots separate indexed, inspected and unchecked URLs. Verified missing dates, empty history, stale totals, zero and unknown counts on an isolated database. Live privileged verification remains pending.",
       "inspectionSectionsEvidence": "content/completion/place-value-live.json",
@@ -408,9 +409,9 @@
       "qualityVerification": "Render recorded 34 HTTP 502 responses during this release window. Checked subsequent public recovery. The existing queue and rollback were preserved.",
       "dependencies": "Render worker heartbeat and scheduled run receipts",
       "status": "in_progress",
-      "productionEvidence": "content/completion/catalog-inspections-dec20-live.json",
+      "productionEvidence": "content/completion/weighted-practice-dec20-live.json",
       "nextAction": "Monitor the existing Render and hourly queues; prevent conflicting writes.",
-      "lastCheckedAt": "2026-12-20T12:58:02.565129+00:00",
+      "lastCheckedAt": "2026-12-20T14:58:08.972326+00:00",
       "newsHoldsEvidence": "content/completion/division-news-live.json",
       "newsHoldsVerification": "Verified a previously missed Library of Congress teaching article against the first-party feed. Five isolated holds grouped by four reasons without free text. Live privileged verification remains pending.",
       "draftChecksEvidence": "content/completion/primes-draft-live.json",
@@ -476,9 +477,9 @@
       "qualityVerification": "Verified keyboard use of the exercise and answer at five widths in four languages. Ten private routes denied anonymous readers. Authenticated super-admin and physical device verification remain open.",
       "dependencies": "Current release and authorized production session",
       "status": "in_progress",
-      "productionEvidence": "content/completion/catalog-inspections-dec20-live.json",
+      "productionEvidence": "content/completion/weighted-practice-dec20-live.json",
       "nextAction": "Attach production receipts and identify credentials or environments still needed.",
-      "lastCheckedAt": "2026-12-20T12:58:02.565129+00:00",
+      "lastCheckedAt": "2026-12-20T14:58:08.972326+00:00",
       "calendarRangeEvidence": "content/completion/calendar-ranges-live.json",
       "calendarRangeVerification": "Private role tests verified ordered review links for ended schedules. New public date windows, calendar sitemap and print verified live. Live national session still unverified.",
       "budgetPracticeEvidence": "content/completion/paired-views-budget-live.json",
@@ -556,9 +557,9 @@
       "qualityVerification": "Live editorial acceptance inventory. Individual play checks and source reliability over time are separate.",
       "dependencies": "Verified educational resources",
       "status": "complete",
-      "productionEvidence": "content/completion/catalog-inspections-dec20-live.json",
+      "productionEvidence": "content/completion/weighted-practice-dec20-live.json",
       "nextAction": "Verify current production and complete remaining educational scope",
-      "lastCheckedAt": "2026-12-20T12:58:02.565129+00:00"
+      "lastCheckedAt": "2026-12-20T14:58:08.972326+00:00"
     },
     "games": {
       "target": 30,
@@ -567,9 +568,9 @@
       "qualityVerification": "Live editorial acceptance inventory. Individual play checks and source reliability over time are separate.",
       "dependencies": "Verified educational resources",
       "status": "complete",
-      "productionEvidence": "content/completion/catalog-inspections-dec20-live.json",
+      "productionEvidence": "content/completion/weighted-practice-dec20-live.json",
       "nextAction": "Verify current production and complete remaining educational scope",
-      "lastCheckedAt": "2026-12-20T12:58:02.565129+00:00"
+      "lastCheckedAt": "2026-12-20T14:58:08.972326+00:00"
     },
     "calendarPages": {
       "target": 100,
@@ -600,9 +601,9 @@
       "qualityVerification": "Live editorial acceptance inventory. Individual play checks and source reliability over time are separate.",
       "dependencies": "Verified educational resources",
       "status": "complete",
-      "productionEvidence": "content/completion/catalog-inspections-dec20-live.json",
+      "productionEvidence": "content/completion/weighted-practice-dec20-live.json",
       "nextAction": "Verify current production and complete remaining educational scope",
-      "lastCheckedAt": "2026-12-20T12:58:02.565129+00:00"
+      "lastCheckedAt": "2026-12-20T14:58:08.972326+00:00"
     },
     "publicPagesExcludingNews": {
       "target": 9600,
@@ -639,14 +640,14 @@
     },
     "workedExercises": {
       "target": 50000,
-      "verifiedProductionCount": 53490,
+      "verifiedProductionCount": 53514,
       "remaining": 0,
-      "qualityVerification": "The original 4,197 exercises, 48 independently checked area tasks in #634 and 49,245 verified practice problems from #636 count once. Checked one actual prompt and response on each of 113 live lesson panels. #638 fixed grading and metadata with zero extra exercise credit.",
+      "qualityVerification": "The 4,245 existing exercises and 49,269 verified practice questions count once. The 24 new weighted-mean questions passed independent recalculation, prompt and response checks. Existing bank identifiers retained.",
       "dependencies": "Verified educational resources",
       "status": "met",
-      "productionEvidence": "content/completion/dec20-news-live.json",
+      "productionEvidence": "content/completion/weighted-practice-dec20-live.json",
       "nextAction": "Sample age fit, clarity and mathematical variety in each skill. Preserve the independent solver and repeat delivery checks on revision.",
-      "lastCheckedAt": "2026-12-20T01:12:37.722955+00:00"
+      "lastCheckedAt": "2026-12-20T14:58:08.972326+00:00"
     },
     "detailedExplanations": {
       "target": 1000,
@@ -671,7 +672,7 @@
       "lastCheckedAt": "2026-12-20T01:12:37.722955+00:00"
     }
   },
-  "deployment": "dep-dcjsacu7bikc73fdm2i0",
+  "deployment": "dep-dcju3f8m7kps73a3cqn0",
   "automationReceipts": [
     {
       "id": "Automation_e58f29f628588191a7618304ed85e1d5",
@@ -1407,7 +1408,7 @@
   "blockers": {
     "xai": "Closed per owner 2026-12-08; not tracked.",
     "github_ci": "Resolved: GitHub Actions running and green on #194–#197.",
-    "news": "December 20 had ten matching reports in four languages. Preserve source holds and review December 21 leads before use. See content/completion/catalog-inspections-dec20-live.json",
+    "news": "December 20 had ten matching reports in four languages. Preserve source holds and review December 21 leads before use. See content/completion/weighted-practice-dec20-live.json",
     "deploy_downtime": "Accepted by owner 2026-12-08: not an issue once building stops."
   },
   "preschoolScienceVerification": {
@@ -2932,7 +2933,7 @@
       "/en/stock-market-for-kids/charts",
       "/ru/stock-market-for-kids/charts"
     ],
-    "nextAction": "Carry 845 activeInspectionPaths from content/completion/catalog-inspections-dec20-live.json through the existing capped inspection job. Review holds, GA4 access, live national views and per-URL provider evidence."
+    "nextAction": "Carry 845 activeInspectionPaths from content/completion/weighted-practice-dec20-live.json through the existing capped inspection job. Review holds, GA4 access, live national views and per-URL provider evidence."
   },
   "pairLabVerification": {
     "verifiedAt": "2026-12-14T15:26:19.661567+00:00",
@@ -3693,5 +3694,20 @@
     "pendingInspectionFile": "content/completion/catalog-inspections-dec20-live.json#activeInspectionPaths",
     "pendingInspectionCount": 845,
     "sourceHolds": "content/completion/catalog-inspections-dec20-live.json#sourceHolds"
+  },
+  "weightedPracticeVerification": {
+    "verifiedAt": "2026-12-20T14:58:08.972326+00:00",
+    "release": "29a1450c596ed90cdb59b1d994681c5441de7240",
+    "report": "docs/KitaAlef-WEIGHTED-PRACTICE-2026-12-20.md",
+    "evidence": "content/completion/weighted-practice-dec20-live.json",
+    "dailyEditions": {
+      "he": 10,
+      "en": 10,
+      "ar": 10,
+      "ru": 10
+    },
+    "pendingInspectionFile": "content/completion/weighted-practice-dec20-live.json#activeInspectionPaths",
+    "pendingInspectionCount": 845,
+    "sourceHolds": "content/completion/weighted-practice-dec20-live.json#sourceHolds"
   }
 }
