@@ -140,3 +140,8 @@ body:has(.growth-workspace) .access-launch{display:none}
 .google-summary small, .google-summary a { display:block; margin-top:.5rem; }
 .google-summary h2 time { white-space:nowrap; }
 .growth-plain{list-style:none;margin:0;padding:0}.growth-plain li{overflow-wrap:anywhere}.growth-accounts td{overflow-wrap:anywhere}
+
+.daily-editions { margin-block: 1rem; }
+.daily-editions summary { cursor: pointer; padding: .8rem; color: #153958; background: #eef5ff; border-radius: .5rem; font-weight: 700; }
+.daily-editions[open] summary { margin-block-end: 1rem; }
+.daily-editions .missing-editions { display: block; margin-block: .4rem .9rem; overflow-wrap: anywhere; }
