@@ -2414,5 +2414,51 @@
         }
       ]
     }
+  },
+  "three-summers-data-evidence": {
+    "digest": "bf31e9a70e0f34893e0892dcd6e4685d850a8482ff8371ad1efc292a147793d2",
+    "revised": "2026-12-20",
+    "en": {
+      "title": "Three summer internships took a computing student from road images to public opinion",
+      "intro": "Boise State University reported on December 17 that computing doctoral candidate Mostofa Najmus Sakib will join Simplot as a data scientist. Over three summers he learned to work with very different kinds of evidence.",
+      "sections": [
+        {
+          "heading": "What can each record tell us?",
+          "text": "In 2024 Sakib built tools to spot uneven distribution of asphalt components in road construction images. A year later he used language models to study attitudes toward autonomous vehicles. His final internship, at Simplot, involved software that reads agricultural product labels. The question shifted from what a camera could see to what people and documents said."
+        },
+        {
+          "heading": "Try a transport puzzle",
+          "text": "You have a photograph of an empty bus stop and a note from a passenger describing a long wait. What does each record establish? Suggest another record that could tell you whether the bus usually runs late. Explain why a single day would leave room for doubt."
+        }
+      ]
+    },
+    "ar": {
+      "title": "ثلاث فترات تدريب صيفي تنقل طالب حوسبة من صور الطرق إلى دراسة الآراء",
+      "intro": "أعلنت جامعة بويزي ستيت في 17 ديسمبر أن مصطفى نجمُس ساكيب، الذي يختتم دراسته للدكتوراه في الحوسبة، سينضم إلى شركة سيمبلوت بصفة عالم بيانات. وقد تعامل في ثلاثة فصول صيف مع أنواع مختلفة من الأدلة.",
+      "sections": [
+        {
+          "heading": "ماذا يخبرنا كل مصدر؟",
+          "text": "في عام 2024 طوّر ساكيب أدوات تكتشف التوزيع غير المتجانس لمكوّنات الإسفلت في صور تعبيد الطرق. وفي العام التالي استخدم نماذج لغوية لدراسة المواقف من المركبات ذاتية القيادة. وفي تدريبه الأخير لدى سيمبلوت عمل على نظام يقرأ ملصقات المنتجات الزراعية. تغيّر السؤال من رصد ما تُظهره الكاميرا إلى فهم ما يقوله الناس وما تذكره الوثائق."
+        },
+        {
+          "heading": "لغز في محطة الحافلات",
+          "text": "لديكم صورة لمحطة حافلات خالية وملاحظة من راكبة تصف طول الانتظار. ماذا يمكن إثباته بكل مصدر؟ اقترحوا سجلاً إضافياً لمعرفة ما إذا كانت الحافلة تتأخر عادةً. لماذا لا يكفي سجل يوم واحد؟"
+        }
+      ]
+    },
+    "ru": {
+      "title": "От снимков дорог к изучению мнений за три летние стажировки",
+      "intro": "17 декабря Университет штата Бойсе сообщил, что Мостофа Наджмус Сакиб завершает обучение в докторантуре по вычислительным наукам и станет специалистом по анализу данных в компании Simplot. За три лета он научился работать с разными видами данных.",
+      "sections": [
+        {
+          "heading": "Что можно узнать из каждого источника?",
+          "text": "В 2024 году Сакиб разработал инструменты, которые по снимкам дорожных работ выявляют неравномерное распределение компонентов асфальта. Год спустя он использовал языковые модели для изучения мнений о беспилотных автомобилях. На последней стажировке в Simplot он работал над системой чтения этикеток сельскохозяйственных товаров. Теперь ему предстояло выяснять, что написано в документах."
+        },
+        {
+          "heading": "Задача об автобусной остановке",
+          "text": "У вас есть снимок пустой остановки и записка пассажирки, которая долго ждала автобуса. Какие выводы позволяет сделать каждый источник? Предложите ещё один источник, чтобы выяснить, часто ли автобус опаздывает. Объясните, почему данных за один день мало."
+        }
+      ]
+    }
   }
 }
