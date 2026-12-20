@@ -1128,3 +1128,17 @@ model SeoAutopilotLog {
   @@index([action, at])
   @@map("seo_autopilot_log")
 }
+
+/// Durable file storage (children's photos and avatars, class images and videos, paid editorial
+/// illustration masters). Kept in Postgres so the web service needs no persistent disk and can be
+/// deployed without downtime. Regenerable crops stay in a local per-instance cache, never here.
+model StoredFile {
+  key       String   @id
+  data      Bytes
+  size      Int
+  sha256    String
+  createdAt DateTime @default(now()) @map("created_at")
+  updatedAt DateTime @updatedAt @map("updated_at")
+
+  @@map("stored_file")
+}

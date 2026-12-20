@@ -217,12 +217,52 @@ export async function storageGcCycle(db: PrismaClient, opts: { maxDeletes?: numb
     "remaining", r.remaining,
     "kept", r.kept, "unrecognised", r.unknown, "recent", r.young,
   );
+  // Masters are durable in the database: delete rows no story references any more, after the
+  // same grace period. Refused when no image is referenced at all (wrong or empty database).
+  const db_ = await gcStoredMasters(db, new Set(images.map((i) => i.path)), {
+    dryRun: opts.dryRun,
+    maxDeletes: opts.maxDeletes ?? Number(process.env.KITA_STORAGE_GC_MAX || 2000),
+  });
+  console.info(
+    "Storage GC database" + (db_.refused ? " refused (" + db_.refused + ")" : opts.dryRun ? " dry-run" : ""),
+    "masters", db_.masters, "unreferenced", db_.candidates, "deleted", db_.deleted, mb(db_.deletedBytes),
+  );
   const after = await diskSpace(root);
   const [database] = await db.$queryRaw<{ bytes: bigint }[]>`SELECT pg_database_size(current_database()) AS bytes`;
+  const [stored] = await db.$queryRaw<{ files: bigint; bytes: bigint | null }[]>`SELECT count(*) AS files, sum(size) AS bytes FROM stored_file`;
   console.info("Storage capacity bytes", JSON.stringify({
     diskAvailable: after.available, diskTotal: after.total, databaseUsed: String(database.bytes),
+    storedFiles: String(stored.files), storedBytes: String(stored.bytes ?? 0),
     illustrationSpace: illustrationSpace(after.available),
     scannedMasterBytes: r.scannedMasterBytes, scannedCropBytes: r.scannedCropBytes,
   }));
   return r;
+}
+
+export type StoredGcResult = { masters: number; candidates: number; deleted: number; deletedBytes: number; refused?: string };
+
+/** Deletes database masters that no EditorialImage row references, older than the grace period. */
+export async function gcStoredMasters(
+  db: Pick<PrismaClient, "storedFile">,
+  referenced: Set<string>,
+  opts: { now?: number; graceMs?: number; maxDeletes?: number; dryRun?: boolean } = {},
+): Promise<StoredGcResult> {
+  const cutoff = new Date((opts.now ?? Date.now()) - (opts.graceMs ?? 2 * 3600000));
+  const rows = await db.storedFile.findMany({
+    where: { key: { startsWith: "editorial-images/" } },
+    select: { key: true, size: true, updatedAt: true },
+  });
+  const result: StoredGcResult = { masters: rows.length, candidates: 0, deleted: 0, deletedBytes: 0 };
+  if (referenced.size === 0 && rows.length > 0) return { ...result, refused: "no-image-rows" };
+  const victims = rows.filter((r) => !referenced.has(r.key) && r.updatedAt < cutoff && MASTER.test(r.key.split("/").pop() ?? ""));
+  result.candidates = victims.length;
+  if (opts.dryRun) return result;
+  for (const v of victims.slice(0, Math.max(0, opts.maxDeletes ?? 2000))) {
+    const { count } = await db.storedFile.deleteMany({ where: { key: v.key, updatedAt: { lt: cutoff } } });
+    if (count) {
+      result.deleted++;
+      result.deletedBytes += v.size;
+    }
+  }
+  return result;
 }

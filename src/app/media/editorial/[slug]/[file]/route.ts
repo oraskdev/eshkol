@@ -56,6 +56,8 @@ export async function GET(req: Request, { params }: { params: Promise<{ slug: st
   const key = "editorial-crops/" + slug + "/" + ratio + "-" + (image ? image.version + "-" + WATERMARK_REVISION : coverVersion(slug) ?? COVER_REVISION) + ".webp";
   let body = await storage.get(key);
   if (!body) {
+    // The renderer reads the master from the local cache; fetch it from the database first.
+    if (image) await storage.get(image.path);
     await render(key, image ? ["crops", image.path, slug, image.version, ratio] : ["cover", slug, pub.category, ratio]).catch(() => undefined);
     body = await storage.get(key);
   }
