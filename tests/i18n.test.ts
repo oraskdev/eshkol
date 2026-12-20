@@ -303,3 +303,12 @@ it("finds the content language of Arabic and Russian lessons and worksheets from
   expect(contentLangOfPath("/learn")).toBeNull();
   expect(contentLangOfPath("/news/ar-kg-tally-marks-five")).toBeNull();
 });
+
+it("keeps blank catalog searches out of the index on plain and localized URLs", () => {
+  for (const path of ["/learn?q=", "/magazine?q=book&q=", "/ru/news?q=", "/worksheets?level="]) {
+    expect(proxy(req(path)).headers.get("x-robots-tag"), path).toBe("noindex, follow");
+  }
+  for (const path of ["/learn?utm_source=", "/learn/median?q=", "/news/editorial?q="]) {
+    expect(proxy(req(path)).headers.has("x-robots-tag"), path).toBe(false);
+  }
+});

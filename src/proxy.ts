@@ -1,3 +1,4 @@
+import { isCatalogSearch } from "@/lib/seo/catalog-filters";
 import { NextResponse, type NextRequest } from "next/server";
 import { isLocale, LOCALE_COOKIE, LOCALE_HEADER, LOCALE_SOURCE_HEADER, PATH_HEADER, splitLocale } from "@/lib/i18n/config";
 
@@ -39,10 +40,20 @@ export function proxy(req: NextRequest) {
     h.set(LOCALE_HEADER, locale);
     h.set(LOCALE_SOURCE_HEADER, prefix ? "prefix" : "cookie");
   }
-  if (!prefix) return NextResponse.next({ request: { headers: h } });
+  // Next's "has" header rules skip empty query values. Match the metadata
+  // even when a form sends an empty field or a repeated key ending in one.
+  const emptyFilter = [...req.nextUrl.searchParams].some(([key, value]) =>
+    value === "" && isCatalogSearch(pathname, { [key]: value }),
+  );
+  if (!prefix) {
+    const res = NextResponse.next({ request: { headers: h } });
+    if (emptyFilter) res.headers.set("X-Robots-Tag", "noindex, follow");
+    return res;
+  }
   const url = req.nextUrl.clone();
   url.pathname = pathname;
   const res = NextResponse.rewrite(url, { request: { headers: h } });
+  if (emptyFilter) res.headers.set("X-Robots-Tag", "noindex, follow");
   if (saved !== prefix) res.cookies.set(LOCALE_COOKIE, prefix, { path: "/", maxAge: YEAR, sameSite: "lax" });
   return res;
 }

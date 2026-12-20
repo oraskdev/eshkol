@@ -247,6 +247,11 @@ try {
   // The sitemap crawl uses its own cookie jar: opening /ru/... or /ar/... remembers that
   // language (kita_locale), which would otherwise switch the browsing session below.
   const crawl = await request.newContext();
+  for (const path of ["/api/learning/preview/ws-fair-share-workshop", "/learn?q=", "/en/news?q="]) {
+    const response = await crawl.get(base + path);
+    assert.equal(response.status(), 200, path);
+    assert.match(response.headers()["x-robots-tag"] || "", /^noindex\b/i, path);
+  }
   const locations = async (path) =>
     [
       ...(await (await crawl.get(base + path)).text()).matchAll(
