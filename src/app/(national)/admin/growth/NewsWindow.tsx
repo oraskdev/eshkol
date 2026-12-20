@@ -1,3 +1,5 @@
+import { newsEditionReport } from "@/lib/growth/news-edition-report";
+import { LOCALE_NAMES, localePath } from "@/lib/i18n/config";
 import { dailyNewsTarget, publicationPace, publicationWindow } from "@/lib/growth/news-day";
 import { prisma } from "@/lib/db";
 import { heldNewsBySource, newsWindow, prefix, topicalNewsCounts } from "@/lib/growth/news-window";
@@ -45,16 +47,43 @@ function PublishedNews({ pace }: { pace: ReturnType<typeof publicationPace> | nu
   </>;
 }
 
+export function DailyEditions({ report }: { report: Awaited<ReturnType<typeof newsEditionReport>> | null }) {
+  if (!report) return <p role="status">נתוני הפרסום לפי שפה אינם זמינים כרגע.</p>;
+  return <details>
+    <summary>פורסמו היום בכל ארבע השפות {report.complete} מתוך {dailyNewsTarget} כתבות</summary>
+    <ul className="growth-bars" aria-label="מהדורות שפורסמו היום לפי שפה">
+      {report.languages.map(({ locale, count, remaining }) => <li key={locale}>
+        <div>
+          <a href={localePath(locale, "/news")} hrefLang={locale}>
+            <bdi lang={locale}>{LOCALE_NAMES[locale]}</bdi>
+          </a>
+          <span>פורסמו {count} · {remaining ? "חסרות ליעד " + remaining : "היעד הושג"}</span>
+        </div>
+      </li>)}
+    </ul>
+    {report.gaps.length > 0 && <>
+      <h4>תרגומים שדורשים השלמה או בדיקה לאחר תיקון</h4>
+      <ul>{report.gaps.map(({ slug, title, missing }) => <li key={slug}>
+        <a href={"/news/" + encodeURIComponent(slug)}><bdi>{title}</bdi></a>
+        {" · "}{missing.map(locale => <bdi key={locale} lang={locale}> {LOCALE_NAMES[locale]} </bdi>)}
+      </li>)}</ul>
+    </>}
+    <p className="growth-muted">הספירה מבוססת על כתבות שפורסמו היום לפי שעון ישראל ועל תרגומים שתואמים לנוסח הנוכחי. הופעה במנועי חיפוש נבדקת בנפרד.</p>
+  </details>;
+}
+
 export async function NewsWindow() {
   const now = new Date();
-  const [result, pace] = await Promise.all([
+  const [result, pace, editions] = await Promise.all([
     currentCandidates(now).catch(() => null),
     prisma.publication.findMany({ where: publicationWindow(now), select: { publishedAt: true } })
       .then(rows => publicationPace(now, rows)).catch(() => null),
+    newsEditionReport(now).catch(() => null),
   ]);
   return <section id="news-window" aria-labelledby="news-window-title">
     <h3 id="news-window-title">פרסום חדשות ובדיקת מועמדות</h3>
     <PublishedNews pace={pace} />
+    <DailyEditions report={editions} />
     <h4>אילו ידיעות ממתינות לבדיקה כעת?</h4>
     {result ? <Candidates result={result} /> : <p role="status">נתוני המועמדות לחדשות אינם זמינים כרגע.</p>}
   </section>;

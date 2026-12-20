@@ -1,3 +1,4 @@
+import { CountingReaders, countingStory } from "./CountingReaders";
 import { matchNews } from "@/lib/editorial/news-search";
 import { newsFeed } from "@/lib/editorial/news-editions";
 import { localePath } from "@/lib/i18n/config";
@@ -100,6 +101,7 @@ export async function Archive({
             ))}
           </nav>
         )}
+        {channel === "news" && !q && <CountingReaders locale={t.locale} showStory={rows.some(row => row.slug === countingStory)} />}
         <form className="library-filter">
           <label>
             {channel === "news" ? t("חיפוש בחדשות") : t("חיפוש במדריכים")}
