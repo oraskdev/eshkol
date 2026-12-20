@@ -1,3 +1,5 @@
+import { newsInspections } from "../src/lib/growth/news-inspections";
+import { SITE } from "../src/lib/public-site";
 import { ShelfSample, censusStory } from "@/components/editorial/ShelfSample";
 import { catalogReceipts } from "../src/lib/growth/news-catalog-receipts";
 import { afterAll, beforeEach, expect, it, vi } from "vitest";
@@ -6,7 +8,7 @@ import { renderToStaticMarkup } from "react-dom/server";
 import { prisma, resetDb } from "./helpers";
 import notices from "../content/news/education-notices.json";
 import { newsEditionReport, weeklyLanguages } from "../src/lib/growth/news-edition-report";
-import { CatalogSubmissions, DailyEditions, PreviousEditions } from "@/app/(national)/admin/growth/NewsWindow";
+import { CatalogInspections, CatalogSubmissions, DailyEditions, PreviousEditions } from "@/app/(national)/admin/growth/NewsWindow";
 import { CountingReaders, countingStory } from "@/components/editorial/CountingReaders";
 import { LOCALES, localePath } from "@/lib/i18n/config";
 
@@ -145,10 +147,58 @@ it.each(LOCALES)("checks the two shelf estimates and withdrawal behavior in %s",
   const values=[...html.matchAll(/<td>(\d+)<\/td>/g)].map(m=>Number(m[1]));
   expect(values).toEqual([50,6,150,2]);
   const [a,x,b,y]=values;
-  const result=html.split("</summary>").at(-1)!;
+  const result=html.split("<section")[0].split("</summary>").at(-1)!;
   expect(result).toContain(String(a*x/10+b*y/10));
   expect(html.split("<table")[0]).toContain(String((a+b)*(x+y)/20));
   expect(html).toContain(localePath(locale,"/news/"+censusStory));
   expect(render(false)).not.toContain('href=');
   expect(html.match(/scope="row"/g)).toHaveLength(2);
+});
+
+it.each(LOCALES)("checks each draw and the second estimate without scripts in %s", locale => {
+  const html = renderToStaticMarkup(createElement(ShelfSample, {locale,showStory:false}));
+  const choices = [...html.matchAll(/(\d+)\/50 (=|&gt;) (\d+)\/150/g)];
+  expect(choices).toHaveLength(3);
+  expect(choices.map(m=>Number(m[1]))).toEqual([10,5,15]);
+  for (const [, a, sign, b] of choices) {
+    expect(Number(a)+Number(b)).toBe(20);
+    expect(Number(a)*150/(Number(b)*50)).toBe(sign === "=" ? 1 : Number(a) === 10 ? 3 : 9);
+  }
+  expect(html).toContain("(3 + 4) × 10 = " + (200 * 7 / 20));
+});
+
+it("uses only live catalog records and never displays a provider-supplied URL", async () => {
+  const row = {section:"news",verdict:"PASS",inspectedAt:now,lastCrawlAt:new Date("2026-12-19T21:00Z")};
+  await prisma.seoUrlStatus.createMany({data:[
+    {...row,url:SITE+"/news",path:"/news"},
+    {...row,url:SITE+"/en/news",path:"/en/news",inSitemap:false},
+    {...row,url:SITE+"/ar/news",path:"/ar/news",googleCanonical:SITE+"/hidden-test"},
+    {...row,url:SITE+"/ru/news",path:"/ru/news",inspectedAt:null},
+    {...row,url:SITE+"/hidden-test",path:"/hidden-test"},
+  ]});
+  const rows = await newsInspections();
+  expect(rows.filter(r=>r.result)).toHaveLength(2);
+  expect(rows.find(r=>r.locale==="he")?.result).toMatchObject({older:true,status:"באינדקס"});
+  const html = renderToStaticMarkup(createElement(CatalogInspections,{rows}));
+  expect(html).toContain("Google בחרה כתובת אחרת");
+  expect(html).not.toContain("hidden-test");
+  expect(html.match(/באינדקס<\/strong>/g)).toHaveLength(1);
+  expect(html.match(/אין בדיקה שמורה/g)).toHaveLength(2);
+});
+
+it("distinguishes unavailable inspection storage from records awaiting inspection", async () => {
+  const empty = renderToStaticMarkup(createElement(CatalogInspections,{rows:await newsInspections()}));
+  expect(empty.match(/אין בדיקה שמורה/g)).toHaveLength(4);
+  const unavailable = renderToStaticMarkup(createElement(CatalogInspections,{rows:null}));
+  expect(unavailable).toContain('role="status"');
+  expect(unavailable).not.toContain("מתוך");
+});
+
+it("shows the latest inspection failure even if the previous canonical remains stored", async () => {
+  await prisma.seoUrlStatus.create({data:{
+    section:"news", url:SITE+"/news", path:"/news", inspectedAt:now,
+    verdict:"ERROR", coverageState:"Submitted and indexed", googleCanonical:SITE+"/another",
+  }});
+  const result = (await newsInspections()).find(r=>r.locale==="he")?.result;
+  expect(result?.status).toBe("הבדיקה נכשלה");
 });

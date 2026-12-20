@@ -1,3 +1,4 @@
+import { SamplingPlan } from "./SamplingPlan";
 import { localePath, type Locale } from "@/lib/i18n/config";
 import styles from "./CountingReaders.module.css";
 
@@ -67,6 +68,7 @@ export function ShelfSample({ locale, showStory }: { locale: Locale; showStory: 
       <p>{t.steps[1]} <bdi dir="ltr">15 × 2 = 30</bdi></p>
       <p>{t.answer}</p>
     </details>
+    <SamplingPlan locale={locale} />
     {showStory && <a href={localePath(locale, "/news/" + censusStory)}>{t.link}</a>}
   </details>;
 }

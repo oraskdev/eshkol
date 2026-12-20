@@ -1,3 +1,4 @@
+import { newsInspections } from "@/lib/growth/news-inspections";
 import { catalogReceipts, indexNowStateKey } from "@/lib/growth/news-catalog-receipts";
 import { newsEditionReport } from "@/lib/growth/news-edition-report";
 import { LOCALE_NAMES, localePath } from "@/lib/i18n/config";
@@ -140,9 +141,37 @@ export function CatalogSubmissions({ rows }: { rows: ReturnType<typeof catalogRe
   </details>;
 }
 
+function InspectionTime({ value }: { value: string }) {
+  return <time dateTime={value} dir="ltr">{value.slice(0,16).replace("T"," ")} UTC</time>;
+}
+
+export function CatalogInspections({ rows }: { rows: Awaited<ReturnType<typeof newsInspections>> | null }) {
+  if (!rows) return <p role="status">לא ניתן לקרוא כעת את בדיקות הכתובות של Google.</p>;
+  return <details className="daily-editions">
+    <summary>בדיקת עמודי החדשות ב־Google · תיעוד שמור ל־{rows.filter(r => r.result).length} מתוך {rows.length}</summary>
+    <p>התוצאות מתארות את מצב הכתובת בזמן הבדיקה האחרונה ב־Search Console. גם סריקה ביום העדכון אינה מוכיחה שהנוסח החדש נכלל באינדקס. פתיחת הדוח אינה שולחת בקשת בדיקה.</p>
+    <ul className="growth-bars weekly-languages news-inspections">
+      {rows.map(({locale, path, date, result}) => <li key={locale}>
+        <div>
+          <a href={path} hrefLang={locale}><bdi lang={locale}>{LOCALE_NAMES[locale]}</bdi></a>
+          {date && <span>עדכון <time dateTime={date} dir="ltr">{date}</time></span>}
+        </div>
+        {result ? <>
+          <div><span>בזמן הבדיקה</span><strong>{result.status}</strong></div>
+          <div><span>בדיקה</span><InspectionTime value={result.checked} /></div>
+          <div><span>סריקה אחרונה</span>{result.crawl ? <InspectionTime value={result.crawl} /> : <span>אין מועד שמור</span>}</div>
+          {result.older && <p><strong>הבדיקה או הסריקה קדמה לעדכון העמוד.</strong></p>}
+          <p>{result.hint}</p>
+        </> : <p>אין בדיקה שמורה לכתובת זו במפת האתר הנוכחית.</p>}
+      </li>)}
+    </ul>
+  </details>;
+}
+
 export async function NewsWindow() {
   const now = new Date();
-  const [receipts, result, editions] = await Promise.all([
+  const [inspections, receipts, result, editions] = await Promise.all([
+    newsInspections().catch(() => null),
     currentCatalogReceipts().catch(() => null),
     currentCandidates(now).catch(() => null),
     newsEditionReport(now).catch(() => null),
@@ -150,6 +179,7 @@ export async function NewsWindow() {
   return <section id="news-window" aria-labelledby="news-window-title">
     <h3 id="news-window-title">פרסום חדשות ובדיקת מועמדות</h3>
     <CatalogSubmissions rows={receipts} />
+    <CatalogInspections rows={inspections} />
     <PublishedNews pace={editions?.pace ?? null} />
     <DailyEditions report={editions} />
     {editions && <PreviousEditions report={editions} />}
