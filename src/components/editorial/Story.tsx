@@ -1,4 +1,4 @@
-import { editionsFor, newsAuthor, newsCopy } from "@/lib/editorial/news-editions";
+import { editionRevision, modifiedDate, editionsFor, newsAuthor, newsCopy } from "@/lib/editorial/news-editions";
 import { localePath, OG_LOCALE, dirOf } from "@/lib/i18n/config";
 import { NewsLanguages } from "./NewsLanguages";
 import { familyPath, familyStages } from "@/lib/learning/family-stages";
@@ -44,7 +44,7 @@ export async function storyMeta(channel: Channel, slug: string) {
   if (channel !== "news") return meta;
   return {...meta, authors:[{name:newsAuthor,url:SITE+"/news/editorial"}],
     openGraph:{...meta.openGraph, type:"article" as const, locale:OG_LOCALE[t.locale],
-      publishedTime:row.publishedAt!.toISOString(), modifiedTime:row.updatedAt.toISOString()}};
+      publishedTime:row.publishedAt!.toISOString(), modifiedTime:modifiedDate(row.updatedAt, editionRevision(slug, t.locale === "he" ? null : editionsFor(original)?.revised ?? null))}};
 }
 export async function Story({
   channel,
@@ -59,6 +59,9 @@ export async function Story({
   const row = channel === "news" ? newsCopy(original,reader.locale) : original;
   if (!row) notFound();
   const translated = channel === "news" && reader.locale !== "he";
+  const modified = modifiedDate(row.updatedAt, channel === "news"
+    ? editionRevision(slug, translated ? editionsFor(original)?.revised ?? null : null)
+    : null);
   const byline = channel === "news" ? newsAuthor : row.origin;
   // An Arabic or Russian guide keeps labels in its own language, whatever the reader's site language.
   const lang = textLang(row.title);
@@ -100,7 +103,7 @@ export async function Story({
       description: row.intro,
       image: images.schema,
       datePublished: row.publishedAt!.toISOString(),
-      dateModified: row.updatedAt.toISOString(),
+      dateModified: modified,
       author: {
         "@type": "Organization",
         name: byline,
@@ -165,8 +168,8 @@ export async function Story({
           <time dateTime={row.publishedAt!.toISOString()}>
             {publicDate(row.publishedAt!, t.locale)}
           </time>
-          {+row.updatedAt - +row.publishedAt! > 86400000 &&
-            " · " + t("עודכן") + " " + publicDate(row.updatedAt, t.locale)}
+          {Date.parse(modified) - +row.publishedAt! > 86400000 &&
+            " · " + t("עודכן") + " " + publicDate(new Date(modified), t.locale)}
         </p>
         <figure className="story-hero">
           <img

@@ -2460,5 +2460,63 @@
         }
       ]
     }
+  },
+  "library-of-congress-census-punch-cards": {
+    "digest": "26d1e01416ed46fc7b53f1b75008f5af00f5ecfc84e00c880405b392905c972e",
+    "revised": "2026-12-20",
+    "en": {
+      "title": "How did punch cards help count millions of census answers?",
+      "intro": "How does one person’s answer become part of a table describing a country? On December 8, the Library of Congress invited teachers to investigate the 1890 US census with their pupils. At the heart of the lesson is an electrical system that Herman Hollerith designed to process the responses.",
+      "sections": [
+        {
+          "heading": "What did a hole stand for?",
+          "text": "The US population had nearly doubled in the preceding thirty years, and census questions had grown more detailed. To handle the volume, clerks recorded answers by punching holes in cards. Machines could tally the results quickly and flag unusual combinations for a person to check. Ask the class why someone might want to investigate an unexpected combination. Is it necessarily a mistake?"
+        },
+        {
+          "heading": "Four questions for a historical source",
+          "text": "The Library builds the investigation around a problem, a system, its output and the tensions between them. Have each group choose one source from the post. What difficulty did people face? How did the system work? What can the resulting figures tell us? Finally, what detail of a person’s life might disappear when the answers are put into a table?"
+        },
+        {
+          "heading": "Our classroom experiment with books",
+          "text": "Imagine a library of 200 books. Make one card per book and punch a hole in every card for a poetry book. Counting all the punched cards gives an exact total. What if you shuffle the deck and draw just 20 cards at random? If six have holes, poetry makes up 30% of the sample. That gives an estimate of 60 poetry books in the library. Return the cards, shuffle and draw again. Compare your estimates with the full count. Why might the estimates change when the collection stays the same?"
+        }
+      ]
+    },
+    "ar": {
+      "title": "كيف ساعدت البطاقات المثقوبة في عدّ ملايين الإجابات في التعداد؟",
+      "intro": "كيف تصبح إجابة شخص واحد جزءًا من جدول يصف بلدًا بأكمله؟ في 8 ديسمبر دعت مكتبة الكونغرس المعلّمين إلى استكشاف تعداد سكان الولايات المتحدة لعام 1890 مع تلاميذهم. ويدور الدرس حول نظام كهربائي طوّره هيرمان هوليريث لمعالجة الإجابات.",
+      "sections": [
+        {
+          "heading": "ماذا يمثّل الثقب في البطاقة؟",
+          "text": "كاد عدد سكان الولايات المتحدة يتضاعف خلال الثلاثين سنة التي سبقت التعداد، وصارت الأسئلة أكثر تفصيلًا. ولمواجهة هذا الكمّ من البيانات، سجّل الموظفون إجابات السكان على هيئة ثقوب في البطاقات. أمكن للآلات جمع النتائج بسرعة ولفت انتباه الموظفين إلى مجموعات غير مألوفة من الإجابات لمراجعتها. اسألوا التلاميذ لماذا قد نحتاج إلى فحص إجابات غير متوقعة حين تجتمع معًا. هل يعني ذلك بالضرورة أن فيها خطأ؟"
+        },
+        {
+          "heading": "أربعة أسئلة لقراءة مصدر تاريخي",
+          "text": "ينظّم فريق المكتبة البحث حول المشكلة والنظام والنتيجة وما ينشأ بينها من توتّر. اطلبوا من كل مجموعة اختيار مصدر من التدوينة. ما الصعوبة التي حاول الناس تذليلها؟ كيف عمل النظام؟ ماذا نستطيع أن نستنتج من النتيجة؟ وأخيرًا، أيّ تفصيل من حياة الفرد قد يغيب عندما نضع الإجابات كلها في جدول واحد؟"
+        },
+        {
+          "heading": "تجربتنا الصفية مع الكتب",
+          "text": "تخيّلوا مكتبة فيها 200 كتاب. أعدّوا بطاقة لكل كتاب واثقبوا بطاقات كتب الشعر. يمكنكم معرفة عددها بدقّة إذا عددتم كل البطاقات المثقوبة. ماذا لو خلطتم البطاقات جيدًا وسحبتم 20 بطاقة عشوائيًا؟ إذا وجدتم ثقبًا في 6 بطاقات، فإن كتب الشعر تشكّل 30% من العيّنة. وهكذا نقدّر أن في المكتبة 60 كتابًا من كتب الشعر. أعيدوا البطاقات واخلطوها واسحبوا عيّنة جديدة. قارنوا التقديرات بالعدد الفعلي. لماذا قد تتغيّر تقديراتكم مع أن مجموعة الكتب بقيت كما هي؟"
+        }
+      ]
+    },
+    "ru": {
+      "title": "Как перфокарты помогли подсчитать миллионы ответов при переписи?",
+      "intro": "Как ответ одного человека попадает в таблицу, которая рассказывает о целой стране? 8 декабря Библиотека Конгресса США предложила учителям вместе с учениками изучить материалы переписи населения США 1890 года. В центре занятия — электрическая система, которую Герман Холлерит разработал для обработки ответов.",
+      "sections": [
+        {
+          "heading": "Что означало отверстие в карточке?",
+          "text": "За три десятилетия до переписи население США почти удвоилось, а вопросы стали подробнее. Чтобы справиться с объёмом работы, служащие кодировали ответы жителей, пробивая отверстия в карточках. Машины быстро подводили итоги и отмечали необычные сочетания ответов, чтобы их проверил человек. Обсудите в классе, почему такое сочетание стоит проверить. Всегда ли оно говорит об ошибке?"
+        },
+        {
+          "heading": "Четыре вопроса к историческому источнику",
+          "text": "Сотрудники библиотеки предлагают изучить проблему, систему, результат её работы и возникающие между ними противоречия. Пусть каждая группа выберет один источник из публикации. Какую трудность пытались преодолеть? Как работала система? Что можно узнать из полученных данных? Наконец, какая подробность из жизни человека может потеряться, когда все ответы сведут в одну таблицу?"
+        },
+        {
+          "heading": "Наш опыт с книгами для работы в классе",
+          "text": "Представьте библиотеку из 200 книг. Заведите карточку на каждую книгу и пробейте отверстия в карточках сборников стихов. Если пересчитать все карточки с отверстиями, мы узнаем точное число сборников. А если хорошо перемешать карточки и наугад вытянуть только 20? Допустим, в 6 из них есть отверстие. Значит, сборники стихов составляют 30% выборки. По нашей оценке, в библиотеке 60 сборников. Верните карточки, перемешайте и повторите опыт. Сравните свои оценки с точным числом. Почему оценки могут различаться, хотя набор книг остался прежним?"
+        }
+      ]
+    }
   }
 }

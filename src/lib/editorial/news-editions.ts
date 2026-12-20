@@ -26,11 +26,26 @@ export function newsCopy<T extends Original>(row:T, locale:Locale): T | null {
   const translations = editionsFor(row);
   return translations ? { ...row, ...translations[locale] } : null;
 }
+// The new cover changes the original as well as the three translations.
+const coverDates: Readonly<Record<string, string>> = {
+  "library-of-congress-census-punch-cards": "2026-12-20",
+};
+
+export function editionRevision(slug: string, translated: string | null) {
+  const art = Object.hasOwn(coverDates, slug) ? coverDates[slug] : null;
+  return art && (!translated || art > translated) ? art : translated;
+}
+
+export function modifiedDate(updatedAt: Date, revised: string | null) {
+  const updated = updatedAt.toISOString();
+  return revised && revised > updated.slice(0,10) ? revised : updated;
+}
+
 export function publicationVariants<T extends Original & {channel:string}>(row:T) {
   const entry = row.channel === "news" ? editionsFor(row) : null;
   const languages: readonly Locale[] = entry ? LOCALES : ["he"];
   return languages.map(language=>({
     ...row, language, title: language === "he" ? row.title : entry![language].title,
-    revised: language === "he" ? null : entry!.revised,
+    revised: editionRevision(row.slug, language === "he" ? null : entry!.revised),
   }));
 }

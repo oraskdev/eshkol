@@ -70,3 +70,14 @@ it("retains published dates and localized titles in the 48-hour news feed", asyn
     expect(entry).toContain(when.toISOString());
   }
 });
+
+it("keeps the December 13 census lesson with its three translations and revised cover", () => {
+  const row = batch.find(r => r.slug === "library-of-congress-census-punch-cards")!;
+  const copies = publicationVariants(row);
+  expect(copies).toHaveLength(4);
+  for (const item of copies) {
+    expect(item.revised).toBe("2026-12-20");
+    expect(newsCopy(row,item.language)!.sections).toHaveLength(3);
+  }
+  expect(publicationVariants({...row, intro:"correction"})).toHaveLength(1);
+});

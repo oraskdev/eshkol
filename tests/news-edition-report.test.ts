@@ -120,6 +120,7 @@ it.each(LOCALES)("offers all seven vote totals and a labeled result before hydra
   const html = renderToStaticMarkup(createElement(CountingReaders, {locale, showStory:false}));
   expect(html.match(/<option /g)).toHaveLength(7);
   expect(html).toContain('<label for=');
+  expect(html).toMatch(/<select [^>]*disabled/);
   expect(html).toContain('<output for=');
   expect(html).toContain('8 + 0 = 8');
   expect(html).toContain('2 + 6 = 8');
