@@ -102,6 +102,13 @@ export async function Archive({
             ))}
           </nav>
         )}
+        {channel === "news" && !q && rows.some(row => row.slug === "colombia-student-microgrid") && (
+          <p>
+            <a href={localePath(t.locale, "/news/colombia-student-microgrid") + "#energy-lab"}>
+              {t("מחשבון לכיתה · האם הסוללה תספיק למקרר עד הבוקר?")}
+            </a>
+          </p>
+        )}
         {channel === "news" && !q && <CountingReaders locale={t.locale} showStory={rows.some(row => row.slug === countingStory)} />}
         {channel === "news" && !q && <ShelfSample locale={t.locale} showStory={rows.some(row => row.slug === censusStory)} />}
         <form className="library-filter">

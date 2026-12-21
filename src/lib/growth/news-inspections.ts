@@ -30,15 +30,19 @@ export async function newsInspections(db = prisma) {
 type Today = Awaited<ReturnType<typeof import("./news-edition-report").newsEditionReport>>;
 
 // A date-only revision does not establish the order of two events on the same UTC day.
-export function editionTiming(article: Today["articles"][number], checked: string, crawl: string | null) {
+function compareRevision(article: Today["articles"][number], checked: string, crawl: string | null) {
   const { updated, revised } = article;
   const older = (at: string) => at < updated || (!!revised && at.slice(0, 10) < revised);
-  if (older(checked)) return "הבדיקה קדמה לעדכון המהדורה.";
-  if (crawl && older(crawl)) return "הסריקה האחרונה קדמה לעדכון המהדורה.";
-  if (!crawl) return "אין מועד סריקה שמור להשוואה.";
+  if (older(checked)) return { group:"older", timing:"הבדיקה קדמה לעדכון המהדורה." } as const;
+  if (crawl && older(crawl)) return { group:"older", timing:"הסריקה האחרונה קדמה לעדכון המהדורה." } as const;
+  if (!crawl) return { group:"unknown", timing:"אין מועד סריקה שמור להשוואה." } as const;
   if (revised && (checked.slice(0, 10) === revised || crawl.slice(0, 10) === revised))
-    return "אין שעת עדכון מדויקת באותו יום. סדר הפעולות אינו ידוע.";
-  return null;
+    return { group:"unknown", timing:"אין שעת עדכון מדויקת באותו יום. סדר הפעולות אינו ידוע." } as const;
+  return { group:"current", timing:null } as const;
+}
+
+export function editionTiming(...args: Parameters<typeof compareRevision>) {
+  return compareRevision(...args).timing;
 }
 
 export async function editionInspections({ articles }: Pick<Today, "articles">) {
@@ -50,7 +54,7 @@ export async function editionInspections({ articles }: Pick<Today, "articles">) 
   const byUrl = new Map(rows.map(row => [row.url, row]));
   return articles.map(article => {
     const record = byUrl.get(SITE + article.path);
-    if (!record?.inspectedAt) return { ...article, checked:null, crawl:null, timing:null, status:"אין בדיקה שמורה" };
+    if (!record?.inspectedAt) return { ...article, checked:null, crawl:null, group:"missing" as const, timing:null, status:"אין בדיקה שמורה" };
     const state = classifyState(record.verdict, record.coverageState);
     const conflict = state !== "error" && record.googleCanonical && record.googleCanonical !== record.url;
     const status = conflict ? "Google בחרה כתובת אחרת" :
@@ -58,7 +62,9 @@ export async function editionInspections({ articles }: Pick<Today, "articles">) 
     const checked = record.inspectedAt.toISOString();
     // A failed attempt can leave crawl fields from an older successful inspection.
     const crawl = state === "error" ? null : record.lastCrawlAt?.toISOString() ?? null;
-    const timing = state === "error" ? "נדרשת בדיקה חוזרת." : editionTiming(article, checked, crawl);
-    return { ...article, checked, crawl, timing, status };
+    const assessment = state === "error"
+      ? { group:"failed" as const, timing:"נדרשת בדיקה חוזרת." }
+      : compareRevision(article, checked, crawl);
+    return { ...article, checked, crawl, ...assessment, status };
   });
 }

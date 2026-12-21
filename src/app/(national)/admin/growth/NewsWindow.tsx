@@ -168,11 +168,25 @@ export function CatalogInspections({ rows }: { rows: Awaited<ReturnType<typeof n
   </details>;
 }
 
+const checkGroups = [
+  ["missing", "ללא בדיקה שמורה"],
+  ["failed", "הבדיקה נכשלה"],
+  ["older", "הבדיקה או הסריקה קדמו לעדכון"],
+  ["unknown", "אין די מידע להשוואת הזמנים"],
+  ["current", "הבדיקה והסריקה מעודכנות"],
+] as const;
+
 export function EditionInspections({ rows }: { rows: Awaited<ReturnType<typeof editionInspections>> | null }) {
   if (!rows) return <p role="status">נתוני הבדיקות של מהדורות היום אינם זמינים כרגע.</p>;
   if (!rows.length) return <p>עדיין אין מהדורות שפורסמו היום לבדיקה.</p>;
   return <details className="daily-editions">
     <summary>בדיקות Google לכתבות שפורסמו היום · {rows.filter(r => r.checked).length} מתוך {rows.length} מהדורות עם תיעוד</summary>
+    <ul aria-label="עדכניות הבדיקות לפי מהדורה">
+      {checkGroups.map(([key, label]) => (
+        <li key={key}>{label} · <strong>{rows.filter(r => r.group === key).length}</strong></li>
+      ))}
+    </ul>
+    <p>כל מהדורה נספרת פעם אחת. גם בדיקה וסריקה עדכניות אינן אישור להכללה באינדקס. פתחו שפה לבדיקת התוצאה של כל כתבה.</p>
     <p>לכל מהדורה מוצגת תוצאת הבדיקה השמורה במועד המצוין. הספירה כוללת גם בדיקות שנכשלו. בדיקה או סריקה שקדמה לעדכון אינה מעידה על הגרסה הנוכחית. היעדר בדיקה אינו מעיד על היעדר הכתבה מהאינדקס.</p>
     {LOCALES.map(locale => {
       const group = rows.filter(r => r.locale === locale);

@@ -1,0 +1,21 @@
+.lab {
+  margin-block: 1.5rem;
+  scroll-margin-block-start: 7rem;
+  padding: clamp(.8rem, 3vw, 1.6rem);
+  background: #edf7f5;
+  color: #132e47;
+  border-radius: 1rem;
+  border-inline-start: 4px solid #077266;
+  line-height: 1.65;
+  overflow-wrap: anywhere;
+}
+.lab h2 { color: inherit; margin-block-start: 0; }
+.controls { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 10rem), 1fr)); gap: .8rem; }
+.controls label { display: flex; flex-direction: column; gap: .4rem; justify-content: space-between; font-weight: 700; }
+.controls select { background: white; color: inherit; border: 1px solid #53707d; padding: .4rem .6rem; border-radius: .45rem; font: inherit; min-height: 44px; }
+.lab output { display: block; margin-top: 1rem; padding: .9rem; background: #153754; color: white; border-radius: .6rem; }
+.lab output span { display: block; font-weight: bold; }
+.lab :is(summary, a) { padding-block: .7rem; color: #055e57; }
+.lab summary { cursor: pointer; font-weight: 700; }
+.lab a { display: inline-block; text-decoration: underline; }
+.lab :focus-visible { outline: 3px solid #1d5291; outline-offset: 3px; }
