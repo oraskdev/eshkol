@@ -3,6 +3,15 @@ import type { Locale } from "../i18n/config";
 // Expose a link only after matching its public story in the requested language.
 export const activities = [
   {
+    slug: "wisconsin-supplier-pitch", anchor: "delivery-lab",
+    title: {
+      he: "ממוצע ואחוזים · איזה ספק עומד בזמני המשלוח?",
+      en: "Averages and percentages · Which supplier delivers on time?",
+      ar: "المتوسط والنسب المئوية · أي مورّد يسلّم في الموعد؟",
+      ru: "Среднее и проценты · Какой поставщик доставляет вовремя?",
+    },
+  },
+  {
     slug: "canada-computing-collections", anchor: "pixel-lab",
     title: {
       he: "אחסון תמונות · כמה בתים צריך לסמל שעשוי מפיקסלים?",

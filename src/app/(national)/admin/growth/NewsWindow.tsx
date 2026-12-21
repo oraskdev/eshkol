@@ -179,6 +179,8 @@ const checkGroups = [
 export function EditionInspections({ rows, day }: { day?: string; rows: Awaited<ReturnType<typeof editionInspections>> | null }) {
   if (!rows) return <p role="status">נתוני הבדיקות של מהדורות היום אינם זמינים כרגע.</p>;
   if (!rows.length) return <p>עדיין אין מהדורות שפורסמו היום לבדיקה.</p>;
+  const different = rows.filter(row => row.canonical === "different");
+  const same = rows.filter(row => row.canonical === "same").length;
   return <details className="daily-editions">
     <summary>בדיקות Google לכתבות שפורסמו היום · {rows.filter(r => r.checked).length} מתוך {rows.length} מהדורות עם תיעוד</summary>
     {day && <p>
@@ -187,6 +189,11 @@ export function EditionInspections({ rows, day }: { day?: string; rows: Awaited<
       </a>
       <br />יום הפרסום לפי שעון ישראל. זמני הבדיקה והסריקה בקובץ מוצגים לפי UTC. הקובץ משקף את הנתונים השמורים בעת ההורדה.
     </p>}
+    <h4>בחירת כתובת קנונית לפי הבדיקה השמורה</h4>
+    <p>כתובת המהדורה נבחרה ב־{same} מהדורות. כתובת אחרת נבחרה ב־{different.length} מהדורות.
+      {" "}אין נתון על הבחירה ב־{rows.length - same - different.length} מהדורות, כולל בדיקות שנכשלו.</p>
+    {different.length > 0 && <p>פתחו את השפות המסומנות ובדקו את הכתובת הקנונית ואת הקישורים בין השפות.
+      {" "}אם הבדיקה קדמה לתיקון, יש להשוות גם לבדיקה הבאה לפני שינוי העמוד.</p>}
     <ul aria-label="עדכניות הבדיקות לפי מהדורה">
       {checkGroups.map(([key, label]) => (
         <li key={key}>{label} · <strong>{rows.filter(r => r.group === key).length}</strong></li>
@@ -197,12 +204,14 @@ export function EditionInspections({ rows, day }: { day?: string; rows: Awaited<
     {LOCALES.map(locale => {
       const group = rows.filter(r => r.locale === locale);
       if (!group.length) return null;
+      const conflicts = group.filter(row => row.canonical === "different").length;
       const byTiming = checkGroups.flatMap(([key, label]) =>
         group.filter(row => row.group === key).map(row => ({ ...row, label }))
       );
       return <details key={locale}>
         <summary>
           <bdi lang={locale}>{LOCALE_NAMES[locale]}</bdi> · ללא בדיקה שמורה {group.filter(row => !row.checked).length} מתוך {group.length}
+          {conflicts > 0 && <> · כתובת אחרת נבחרה ב־{conflicts} מהדורות</>}
           {group.some(row => row.group === "failed") && <> · בדיקות שנכשלו {group.filter(row => row.group === "failed").length}</>}
           {group.some(row => row.group === "older") && <> · נתונים מלפני העדכון {group.filter(row => row.group === "older").length}</>}
         </summary>
