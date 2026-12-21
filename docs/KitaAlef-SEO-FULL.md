@@ -1,5 +1,9 @@
 # KitaAlef · Production, content and SEO acceptance
 
+[December 21 · Historical evidence and weekly translation review](KitaAlef-ARCHIVE-LAB-2026-12-21.md) · [Receipts](../content/completion/archive-lab-dec21-live.json)
+
+PR #705 shipped on 700301ddeb. The four Fromkin editions now include a historical evidence activity. All 1,280 live comparisons and 32 localized activity searches passed. Each language retained all ten reports. IndexNow acknowledged the four catalog paths with HTTP 200 at 2026-12-21T00:56:22.502Z on the earlier energy lab release. No fresh catalog receipt was observed. Keep 945 URLs pending inspection.
+
 [December 21 · Repeat bookings and weekly news gaps](KitaAlef-BOOKING-LAB-2026-12-21.md) · [Receipts](../content/completion/booking-lab-dec21-live.json)
 
 PR #703 shipped on 704a2022c2. The four York pilot editions now include a repeat booking activity. All 720 live comparisons and 28 localized activity searches passed. Each language retained all ten reports. IndexNow acknowledged the four catalog paths with HTTP 200 at 2026-12-21T00:56:22.502Z on the earlier energy lab release. No fresh catalog receipt was observed. Keep 945 URLs pending inspection.
