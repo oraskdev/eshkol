@@ -1,3 +1,4 @@
+import { LibraryLab } from "../src/components/editorial/LibraryLab";
 import { DeliveryLab } from "../src/components/editorial/DeliveryLab";
 import { PixelLab } from "../src/components/editorial/PixelLab";
 import { DiceLab } from "@/components/editorial/DiceLab";
@@ -364,4 +365,17 @@ it("explains both delivery measures in the server HTML of each language", () => 
   }
   expect(editionRevision("wisconsin-supplier-pitch", null)).toBe("2026-12-21");
   expect(editionRevision("wisconsin-supplier-pitch", "2026-12-22")).toBe("2026-12-22");
+});
+
+it("includes the library exception, three comparisons and worked examples before hydration", () => {
+  for (const locale of LOCALES) {
+    const html = renderToStaticMarkup(createElement(LibraryLab, {locale}));
+    expect(html.match(/disabled=""/g)).toHaveLength(3);
+    expect(html.match(/data-differs="true"/g)).toHaveLength(1);
+    expect(html.match(/data-differs="false"/g)).toHaveLength(2);
+    expect(html.match(/<li>/g)).toHaveLength(3);
+    expect(html).toContain('aria-live="polite"');
+  }
+  expect(editionRevision("ecu-plain-language-oversight", null)).toBe("2026-12-21");
+  expect(editionRevision("ecu-plain-language-oversight", "2026-12-22")).toBe("2026-12-22");
 });

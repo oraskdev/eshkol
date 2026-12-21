@@ -17,3 +17,7 @@
 }
 .lab .series { border-top: 1px solid #a2bac3; padding-block-start: .6rem; background: transparent; font-weight: bold; }
 .series bdi { font-family: monospace; font-size: 1.05em; }
+.lab output.decisions span { display: grid; justify-content: stretch; border-inline-start: .25rem solid #476383; background: #e6eff7; font-weight: normal; }
+.lab .decisions span[data-differs="true"] { border-color: #a33e12; background: #fff0da; }
+.lab .decisions span:first-child { border-color: #00675f; background: #d7f3ea; }
+.lab select { max-width: 100%; }

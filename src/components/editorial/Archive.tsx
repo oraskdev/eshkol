@@ -103,6 +103,13 @@ export async function Archive({
             ))}
           </nav>
         )}
+        <form className="library-filter">
+          <label>
+            {channel === "news" ? t("חיפוש בחדשות") : t("חיפוש במדריכים")}
+            <input name="q" maxLength={100} defaultValue={q} />
+          </label>
+          <button>{t("חיפוש")}</button>
+        </form>
         {channel === "news" && activities.map(activity =>
           rows.some(row => row.slug === activity.slug) && (
             <p key={activity.slug}>
@@ -114,13 +121,6 @@ export async function Archive({
         )}
         {channel === "news" && !q && <CountingReaders locale={t.locale} showStory={rows.some(row => row.slug === countingStory)} />}
         {channel === "news" && !q && <ShelfSample locale={t.locale} showStory={rows.some(row => row.slug === censusStory)} />}
-        <form className="library-filter">
-          <label>
-            {channel === "news" ? t("חיפוש בחדשות") : t("חיפוש במדריכים")}
-            <input name="q" maxLength={100} defaultValue={q} />
-          </label>
-          <button>{t("חיפוש")}</button>
-        </form>
         {t.locale === "he" && !q && !category && <FamilyLinks />}
         {overview
           ? Object.entries(categories).map(([key, [name]]) => {

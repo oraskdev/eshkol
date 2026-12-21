@@ -47,6 +47,7 @@ it("locates Wi-Fi activities with a keyboard space or a nonbreaking hyphen", () 
 
 it("finds the localized lab link only for a valid edition of the matching report", () => {
   for (const [slug, he, en, ar, ru] of [
+    ["ecu-plain-language-oversight", "קריאה ביקורתית", "critical reading", "القراءة النقدية", "критическое чтение"],
     ["wisconsin-supplier-pitch", "ממוצע ואחוזים", "averages and percentages", "المتوسط والنسب المئوية", "среднее и проценты"],
     ["canada-computing-collections", "אִחְסוּן תמונות", "IMAGE storage", "تخزين الصور", "хранение изображений"],
     ["missouri-game-reconstructions", "שתי קוביות", "probability with two dice", "بحجري نرد", "два кубика"],
