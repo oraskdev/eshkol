@@ -3,6 +3,15 @@ import type { Locale } from "../i18n/config";
 // Expose a link only after matching its public story in the requested language.
 export const activities = [
   {
+    slug: "okuma-research-and-fiction", anchor: "voice-lab",
+    title: {
+      he: "עובדה ובדיון · איך מבחינים בין קול המספר לדברי הסופרת?",
+      en: "Fact and fiction · How can we tell the narrator from the author?",
+      ar: "الحقيقة والخيال · كيف نميّز صوت الراوية من كلام الكاتبة؟",
+      ru: "Факт и вымысел · Как отличить голос автора от голоса рассказчицы?",
+    },
+  },
+  {
     slug: "york-documentation-study", anchor: "rate-lab",
     title: {
       he: "נקודות אחוז · איך משווים שיעורי השלמה בין שתי קבוצות?",

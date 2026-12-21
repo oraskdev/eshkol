@@ -157,30 +157,46 @@ export function ActivitySubmissions({ rows, report }: {
   rows: ReturnType<typeof newsReceipts>["activities"] | null;
   report: EditionReport | null;
 }) {
-  if (!rows || !report) return <p role="status">נתוני המסירה של פעילויות היום אינם זמינים כרגע.</p>;
-  const current = rows.filter(row => report.articles.some(a =>
-    a.path === row.path && a.revised === row.date && a.updated.slice(0,10) <= row.date));
-  if (!current.length) return <p>אין מהדורות מהיום עם פעילות להשוואה.</p>;
-  return <details className="daily-editions">
-    <summary>פעילויות בכתבות היום · אישורי IndexNow {current.filter(row => row.ack).length} מתוך {current.length}</summary>
-    <p>רק מהדורות שפורסמו היום ותואמות לגרסת הפעילות. הקבלה אינה מאשרת שהכתבה מופיעה בחיפוש.</p>
-    {LOCALES.map(locale => {
-      const editions = current.filter(row => row.locale === locale);
-      if (!editions.length) return null;
-      return <details key={locale}>
-        <summary><bdi lang={locale}>{LOCALE_NAMES[locale]}</bdi> · ללא אישור {editions.filter(row => !row.ack).length}</summary>
-        <ul className="growth-bars weekly-languages">
-          {editions.map(({path, anchor, title, ack}) => <li key={path}>
-            <div><a href={path+"#"+anchor} hrefLang={locale}><bdi lang={locale}>{title}</bdi></a></div>
-            {ack ? <div>
-              <span>{ack.status === 202 ? "ממתין לאימות מפתח (202)" : "התקבל (200)"}</span>
-              <time dateTime={ack.time} dir="ltr">{ack.time.slice(0,16).replace("T"," ")} UTC</time>
-            </div> : <div>אין אישור שמור</div>}
-          </li>)}
-        </ul>
-      </details>;
-    })}
-  </details>;
+  if (!rows || !report) return <p role="status">נתוני המסירה של הפעילויות אינם זמינים כרגע.</p>;
+  const byPath = new Map(rows.map(row => [row.path, row]));
+  function period(heading: string, articles: EditionReport["previousArticles"]) {
+    const current = articles.flatMap(article => {
+      const row = byPath.get(article.path);
+      if (!row || article.revised !== row.date || article.updated.slice(0,10) > row.date) return [];
+      // An earlier receipt cannot cover a later correction on the same UTC day.
+      const ack = row.ack && row.ack.time >= article.updated ? row.ack : null;
+      return [{ ...row, ack, published:article.date, stale:!!row.ack && !ack }];
+    });
+    if (!current.length) return <p>{heading} · אין מהדורות עם פעילות להשוואה.</p>;
+    const accepted = current.filter(row => row.ack?.status === 200).length;
+    const pending = current.filter(row => row.ack?.status === 202).length;
+    return <details className="daily-editions">
+      <summary>{heading} · אישורי IndexNow {accepted + pending} מתוך {current.length}</summary>
+      <p>התקבלו {accepted} · ממתינים לאימות מפתח {pending} · ללא אישור עדכני {current.length - accepted - pending}</p>
+      <p>תאריך הפרסום לפי שעון ישראל. כל מהדורת שפה נספרת בנפרד. הקבלה אינה מאשרת שהכתבה מופיעה בחיפוש.</p>
+      {LOCALES.map(locale => {
+        const editions = current.filter(row => row.locale === locale);
+        if (!editions.length) return null;
+        return <details key={locale}>
+          <summary><bdi lang={locale}>{LOCALE_NAMES[locale]}</bdi> · ללא אישור {editions.filter(row => !row.ack).length}</summary>
+          <ul className="growth-bars weekly-languages">
+            {editions.map(({path, anchor, title, ack, published, stale}) => <li key={path}>
+              <div><a href={path+"#"+anchor} hrefLang={locale}><bdi lang={locale}>{title}</bdi></a></div>
+              <div>פורסם <time dateTime={published} dir="ltr">{published.split("-").reverse().join("/")}</time></div>
+              {ack ? <div>
+                <span>{ack.status === 202 ? "ממתין לאימות מפתח (202)" : "התקבל (200)"}</span>
+                <time dateTime={ack.time} dir="ltr">{ack.time.slice(0,16).replace("T"," ")} UTC</time>
+              </div> : <div>{stale ? "האישור קדם לעדכון המהדורה" : "אין אישור שמור"}</div>}
+            </li>)}
+          </ul>
+        </details>;
+      })}
+    </details>;
+  }
+  return <>
+    {period("פעילויות בכתבות היום", report.articles.map(article => ({...article, date:report.date})))}
+    {period("פעילויות בשבעת הימים המלאים הקודמים", report.previousArticles)}
+  </>;
 }
 
 function InspectionTime({ value }: { value: string }) {
