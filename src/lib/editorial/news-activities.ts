@@ -3,6 +3,15 @@ import type { Locale } from "../i18n/config";
 // Expose a link only after matching its public story in the requested language.
 export const activities = [
   {
+    slug: "york-documentation-study", anchor: "rate-lab",
+    title: {
+      he: "נקודות אחוז · איך משווים שיעורי השלמה בין שתי קבוצות?",
+      en: "Percentage points · How do we compare completion rates?",
+      ar: "النقاط المئوية · كيف نقارن نسب الإنجاز في مجموعتين؟",
+      ru: "Процентные пункты · Как сравнить доли обработанных заявок?",
+    },
+  },
+  {
     slug: "fromkin-archive-proposals", anchor: "archive-lab",
     title: {
       he: "ראיות היסטוריות · מה מלמדים עצומה, פרוטוקול ויומן פתיחה?",

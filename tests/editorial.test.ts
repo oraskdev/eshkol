@@ -430,3 +430,16 @@ it("holds education notices whose publisher refuses access instead of failing th
     expect(publisherRefusal(Error(message))).toBe(false);
   expect(publisherRefusal("Publisher permissions require review")).toBe(false);
 });
+
+it("accepts only the reviewed Missouri biography change for the original microgrid publication", async () => {
+  const { matchesNoticeEvidence } = await import("../scripts/editorial/recheck");
+  const slug = "colombia-student-microgrid";
+  const prior = "3478bee03577f61f8ef80c235fe18e41ba3dd8de0c056d4303d4763be9255c62";
+  const reviewed = "bbba7a3c546c64ce4b614f0dd9267867dbab2ba5d239679541e00ad252db3ba9";
+  expect(matchesNoticeEvidence(slug, prior, reviewed)).toBe(true);
+  expect(matchesNoticeEvidence(slug, reviewed, reviewed)).toBe(true);
+  expect(matchesNoticeEvidence(slug, prior, null)).toBe(false);
+  expect(matchesNoticeEvidence(slug, prior, "0".repeat(64))).toBe(false);
+  expect(matchesNoticeEvidence(slug, reviewed, prior)).toBe(false);
+  expect(matchesNoticeEvidence("other", prior, reviewed)).toBe(false);
+});
