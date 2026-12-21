@@ -1,5 +1,9 @@
 # KitaAlef Growth Intelligence — implementation and acceptance
 
+[December 22 · Ten education reports and accessible news results](KitaAlef-NEWS-2026-12-22.md) · [Receipts](../content/completion/dec22-news-live.json)
+
+December 22 reached ten reports in each language. IndexNow acknowledged 40 of 40 article paths. IndexNow also acknowledged all four revised catalogs. Google and Bing indexing are unconfirmed. Keep 989 public URLs in the existing capped inspection workflow. Prioritize four catalogs, 40 new articles and pages with high impressions and few clicks. Keep the 20 held URLs separate.
+
 [December 21 · Fact and fiction · Seven days of activity receipts](KitaAlef-VOICE-LAB-2026-12-21.md) · [Receipts](../content/completion/voice-lab-dec21-live.json)
 
 PR #709 shipped on 23a198a0fc. The four Boise State editions now include an exercise on fact and fiction. All 1,280 live answer checks and 40 localized activity searches passed. Each language retained all ten reports. IndexNow acknowledged the four catalog paths with HTTP 200 at 2026-12-21T21:00:16.256Z for this release. The same request covered all 4 revised Boise State editions. The 36 unchanged activity pages retained their previous receipts. Keep 945 URLs pending inspection.

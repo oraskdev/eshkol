@@ -1,7 +1,7 @@
 {
   "specification": "Master Completion, Growth Intelligence & Autonomous Operations, sections 1–26",
-  "verifiedAt": "2026-12-21T21:01:48.327181+00:00",
-  "verifiedRelease": "23a198a0fc2169268427afc0c41f45ff06b8cf7a",
+  "verifiedAt": "2026-12-21T23:42:16.800863+00:00",
+  "verifiedRelease": "4a47c2bffa44f69e630efc1c6fa854bfc2167ca3",
   "worksheetsAutomation": "Automation_e58f29f628588191a7618304ed85e1d5",
   "growthAutomation": "Automation_129a876ce01081918ed3114a92204970",
   "terms": "Coverage pairs without age-matched primary evidence are tracked separately. Public URLs, distinct worked prompts, explanation sections, computer capabilities and provider index membership are different measurements.",
@@ -12,12 +12,12 @@
       "target": "Both active branches, PR 84 and subsequent approved PRs",
       "verifiedProductionCount": null,
       "remaining": "Future independent authoring may create new pending changes",
-      "qualityVerification": "#709 merged into both branches and reached Render after the completion rate activity and #708. No open daily-news55 PR.",
+      "qualityVerification": "Reconciled release 23a198a and documentation #710. Merged #711 and #712 after checks on each head. Both deployed in order. The daily-news55 PR #544 had merged.",
       "dependencies": "GitHub and Render deployment receipts",
       "status": "verified_release",
-      "productionEvidence": "content/completion/voice-lab-dec21-live.json",
+      "productionEvidence": "content/completion/dec22-news-live.json",
       "nextAction": "Review ancestry, preserve publisher changes and merge tested work.",
-      "lastCheckedAt": "2026-12-21T21:01:48.327181+00:00"
+      "lastCheckedAt": "2026-12-21T23:42:16.800863+00:00"
     },
     {
       "section": "2",
@@ -25,12 +25,12 @@
       "target": "All 26 specification sections, counts with evidence",
       "verifiedProductionCount": null,
       "remaining": "Open until item-level acceptance",
-      "qualityVerification": "Checked acceptance counts. One activity on four existing pages. No new report, standalone tool, worksheet, exercise-bank or canonical-page credit.",
+      "qualityVerification": "Verified inventory separately from the 40 newly published news pages. No worksheet or exercise-bank credit.",
       "dependencies": "Production crawl, receipts, authored-content review",
       "status": "in_progress",
-      "productionEvidence": "content/completion/voice-lab-dec21-live.json",
+      "productionEvidence": "content/completion/dec22-news-live.json",
       "nextAction": "Refresh counts and outstanding work from each validated release.",
-      "lastCheckedAt": "2026-12-21T21:01:48.327181+00:00"
+      "lastCheckedAt": "2026-12-21T23:42:16.800863+00:00"
     },
     {
       "section": "3",
@@ -106,12 +106,12 @@
       "target": "Google and Bing property evidence plus search opportunities",
       "verifiedProductionCount": null,
       "remaining": "Open until item-level acceptance",
-      "qualityVerification": "IndexNow acknowledged the four catalog paths with HTTP 200 at 2026-12-21T21:00:16.256Z for this release. The same request covered all 4 revised Boise State editions. The 36 unchanged activity pages retained their previous receipts. The release crawler verified 11,756 pages at 2026-12-21T21:00:13Z. Per-URL Google and Bing indexing of the revision and GA4 comparisons remain unconfirmed.",
+      "qualityVerification": "December 22 reached ten reports in each language. IndexNow acknowledged 40 of 40 article paths. IndexNow also acknowledged all four revised catalogs. Google and Bing indexing are unconfirmed. The release crawler verified 11,796 pages at 2026-12-21T23:40:39Z. GA4 status api-disabled.",
       "dependencies": "Property-authorized credentials and quotas",
       "status": "in_progress",
-      "productionEvidence": "content/completion/voice-lab-dec21-live.json",
+      "productionEvidence": "content/completion/dec22-news-live.json",
       "nextAction": "Verify provider property permissions, dimensional sync, freshness and index inspection.",
-      "lastCheckedAt": "2026-12-21T21:01:48.327181+00:00",
+      "lastCheckedAt": "2026-12-21T23:42:16.800863+00:00",
       "indexingHistoryEvidence": "content/completion/decimal-grids-live.json",
       "indexingHistoryVerification": "Stored Google snapshots separate indexed, inspected and unchecked URLs. Verified missing dates, empty history, stale totals, zero and unknown counts on an isolated database. Live privileged verification remains pending.",
       "inspectionSectionsEvidence": "content/completion/place-value-live.json",
@@ -274,12 +274,12 @@
       "target": "Mark, domain, QR and legibility across every export type",
       "verifiedProductionCount": null,
       "remaining": "Open until item-level acceptance",
-      "qualityVerification": "Verified ten Hebrew news originals, ten first-page previews, diagonal marks and QR destinations. The interactive activity is a web supplement. Protected originals retain their article content.",
+      "qualityVerification": "Checked ten protected Hebrew reports, first-page previews, diagonal marks and QR destinations across 10 PDF pages.",
       "dependencies": "Per-file PDF and decoded QR evidence",
       "status": "in_progress",
-      "productionEvidence": "content/completion/voice-lab-dec21-live.json",
+      "productionEvidence": "content/completion/dec22-news-live.json",
       "nextAction": "Extend live print evidence to remaining export types and old worksheets.",
-      "lastCheckedAt": "2026-12-21T21:01:48.327181+00:00"
+      "lastCheckedAt": "2026-12-21T23:42:16.800863+00:00"
     },
     {
       "section": "13",
@@ -314,12 +314,12 @@
       "target": "Independent verified discovery, publishing, corrections and retractions",
       "verifiedProductionCount": null,
       "remaining": "Verify sustained news publication, correction and retraction runs, source review holds and provider receipts.",
-      "qualityVerification": "10 reports per language before and after release. Verified all 40 bylines, editions, sources, dates, RSS links, images and both news maps. Prior week remains 21 short per language.",
+      "qualityVerification": "December 22 reached ten reports in each language. IndexNow acknowledged 40 of 40 article paths. IndexNow also acknowledged all four revised catalogs. Google and Bing indexing are unconfirmed. December 15–21 had 50 of 70 editions per language. The shortfall was 20 distinct stories, with all translations present for the published stories.",
       "dependencies": "Official sources and Render scheduler",
       "status": "in_progress",
-      "productionEvidence": "content/completion/voice-lab-dec21-live.json",
-      "nextAction": "Recheck the ten December 22 leads, correction holds and translation completeness before publishing.",
-      "lastCheckedAt": "2026-12-21T21:01:48.327181+00:00",
+      "productionEvidence": "content/completion/dec22-news-live.json",
+      "nextAction": "Recheck all five holds, the ten December 23 leads and any missing translations before publication.",
+      "lastCheckedAt": "2026-12-21T23:42:16.800863+00:00",
       "newsHoldsEvidence": "content/completion/division-news-live.json",
       "newsHoldsVerification": "Verified a previously missed Library of Congress teaching article against the first-party feed. Five isolated holds grouped by four reasons without free text. Live privileged verification remains pending.",
       "draftChecksEvidence": "content/completion/primes-draft-live.json",
@@ -351,12 +351,12 @@
       "target": "824 research groups, 4739 phrases and ongoing canonical discovery",
       "verifiedProductionCount": null,
       "remaining": "Open until item-level acceptance",
-      "qualityVerification": "Checked 15 sitemaps and 944 requested pages. Indexing unverified. Tested the four catalog links, amended article dates, local searches and reciprocal language metadata.",
+      "qualityVerification": "Checked 15 sitemaps and 988 requested pages. Indexing unverified. Verified all 40 bylines, localized search results, alternate links, publisher links and RSS entries.",
       "dependencies": "Crawl, keyword review, authorized providers",
       "status": "in_progress",
-      "productionEvidence": "content/completion/voice-lab-dec21-live.json",
+      "productionEvidence": "content/completion/dec22-news-live.json",
       "nextAction": "Review provider opportunity data when accessible and preserve canonical intent.",
-      "lastCheckedAt": "2026-12-21T21:01:48.327181+00:00",
+      "lastCheckedAt": "2026-12-21T23:42:16.800863+00:00",
       "lessonNavigationEvidence": "content/completion/sorting-links-live.json",
       "lessonNavigationCheck": "Matched by age, subject and language. Verified canonical links on ten live pages. Ranking and traffic outcomes remain unconfirmed.",
       "lastLessonCheck": "2026-12-12T14:28:51.605237+00:00",
@@ -371,12 +371,12 @@
       "target": 14,
       "verifiedProductionCount": 15,
       "remaining": "Search provider inspection receipts for individual URLs and review of remaining static revision dates.",
-      "qualityVerification": "Index and all 15 children passed. The rolling set matched all eligible NewsArticle dates. Google last logged nine sitemap submissions.",
+      "qualityVerification": "Validated the index and 15 children. The 48-hour sitemap matched the dated news inventory. All catalog revisions are dated December 22.",
       "dependencies": "Root index and both provider properties",
       "status": "in_progress",
-      "productionEvidence": "content/completion/voice-lab-dec21-live.json",
+      "productionEvidence": "content/completion/dec22-news-live.json",
       "nextAction": "Attach verified modification metadata to changed static lessons and confirm provider read evidence when authorized.",
-      "lastCheckedAt": "2026-12-21T21:01:48.327181+00:00",
+      "lastCheckedAt": "2026-12-21T23:42:16.800863+00:00",
       "indexingHistoryEvidence": "content/completion/decimal-grids-live.json",
       "indexingHistoryVerification": "Stored Google snapshots separate indexed, inspected and unchecked URLs. Verified missing dates, empty history, stale totals, zero and unknown counts on an isolated database. Live privileged verification remains pending.",
       "inspectionSectionsEvidence": "content/completion/place-value-live.json",
@@ -396,12 +396,12 @@
       "target": "Public centres, resource screens and both admin experiences",
       "verifiedProductionCount": null,
       "remaining": "Open until item-level acceptance",
-      "qualityVerification": "Checked all four catalogs, reading activities and five homepage totals from 320 through 1440 pixels. Tested accessible fallback and keyboard controls.",
+      "qualityVerification": "Tested the keyboard link and published counts on all four news catalogs from 320 through 1440 px. No horizontal overflow. Confirmed homepage totals.",
       "dependencies": "Public approval criteria, authenticated screenshots",
       "status": "in_progress",
-      "productionEvidence": "content/completion/voice-lab-dec21-live.json",
+      "productionEvidence": "content/completion/dec22-news-live.json",
       "nextAction": "Continue production screenshots and visual comparison on five viewport widths.",
-      "lastCheckedAt": "2026-12-21T21:01:48.327181+00:00",
+      "lastCheckedAt": "2026-12-21T23:42:16.800863+00:00",
       "calendarRangeEvidence": "content/completion/calendar-ranges-live.json",
       "calendarRangeVerification": "Private role tests verified ordered review links for ended schedules. New public date windows, calendar sitemap and print verified live. Live national session still unverified."
     },
@@ -411,12 +411,12 @@
       "target": "All approved public-first and protected-action journeys",
       "verifiedProductionCount": null,
       "remaining": "Open until item-level acceptance",
-      "qualityVerification": "Guest access to national pages and exports was denied. The installed PWA opened the four editions. Signed-in acceptance remains pending.",
+      "qualityVerification": "Checked no-script navigation and empty searches in all four languages. The production build and installed PWA passed CI.",
       "dependencies": "Local fixtures, production allowed accounts",
       "status": "in_progress",
-      "productionEvidence": "content/completion/dec17-news-live.json",
+      "productionEvidence": "content/completion/dec22-news-live.json",
       "nextAction": "Recheck accessibility, installed mode, offline boundaries and recovery flows.",
-      "lastCheckedAt": "2026-12-17T01:04:07.711831+00:00",
+      "lastCheckedAt": "2026-12-21T23:42:16.800863+00:00",
       "recoveryEvidence": "content/completion/image-sizing-live.json",
       "recoveryChecks": "Installed worker served offline navigation and returned online. Isolated replay of production worker preserved gateway status and filtered library URLs. Uncontrolled first visits remain exposed during restarts.",
       "budgetPracticeEvidence": "content/completion/paired-views-budget-live.json",
@@ -432,12 +432,12 @@
       "target": "Independent workers, persistent queues, budgets and recovery",
       "verifiedProductionCount": null,
       "remaining": "Open until item-level acceptance",
-      "qualityVerification": "No HTTP 502 responses in the observed Render deployment window. Existing release crawl completed.",
+      "qualityVerification": "Render logged 0 HTTP 502 responses in the observed window. The release crawler verified 11,796 pages at 2026-12-21T23:40:39Z.",
       "dependencies": "Render worker heartbeat and scheduled run receipts",
       "status": "in_progress",
-      "productionEvidence": "content/completion/voice-lab-dec21-live.json",
+      "productionEvidence": "content/completion/dec22-news-live.json",
       "nextAction": "Monitor the existing Render and hourly queues; prevent conflicting writes.",
-      "lastCheckedAt": "2026-12-21T21:01:48.327181+00:00",
+      "lastCheckedAt": "2026-12-21T23:42:16.800863+00:00",
       "newsHoldsEvidence": "content/completion/division-news-live.json",
       "newsHoldsVerification": "Verified a previously missed Library of Congress teaching article against the first-party feed. Five isolated holds grouped by four reasons without free text. Live privileged verification remains pending.",
       "draftChecksEvidence": "content/completion/primes-draft-live.json",
@@ -455,12 +455,12 @@
       "target": "Daily and weekly reports plus configurable deduplicated alerts",
       "verifiedProductionCount": null,
       "remaining": "Open until item-level acceptance",
-      "qualityVerification": "Existing checks for alerts and reports ran. External delivery remains unconfirmed.",
+      "qualityVerification": "Report and alert checks ran. No external delivery receipt confirmed.",
       "dependencies": "Consent aggregates, provider status and worker heartbeat",
       "status": "in_progress",
-      "productionEvidence": "content/completion/voice-lab-dec21-live.json",
+      "productionEvidence": "content/completion/dec22-news-live.json",
       "nextAction": "Verify closed-period reports, comparison thresholds and alert resolution.",
-      "lastCheckedAt": "2026-12-21T21:01:48.327181+00:00"
+      "lastCheckedAt": "2026-12-21T23:42:16.800863+00:00"
     },
     {
       "section": "23",
@@ -487,12 +487,12 @@
       "target": "Strict national role boundary, protected files and no private public caches",
       "verifiedProductionCount": null,
       "remaining": "Open until item-level acceptance",
-      "qualityVerification": "Anonymous requests to twelve national and export routes denied. The weekly CSV contains only public edition counts and gaps by language and date. Verified guest and cross-account denials on signed downloads.",
+      "qualityVerification": "Twelve anonymous requests to national analytics and export routes denied. Verified 401/403/200 access boundaries for protected Hebrew news files.",
       "dependencies": "Authorised accounts and regression tests",
       "status": "in_progress",
-      "productionEvidence": "content/completion/voice-lab-dec21-live.json",
+      "productionEvidence": "content/completion/dec22-news-live.json",
       "nextAction": "Verify all routes and exports under guest, classroom admin and super-admin roles.",
-      "lastCheckedAt": "2026-12-21T21:01:48.327181+00:00"
+      "lastCheckedAt": "2026-12-21T23:42:16.800863+00:00"
     },
     {
       "section": "25",
@@ -500,12 +500,12 @@
       "target": "Build, tests, live captures, full crawler, PWA, admin and public evidence",
       "verifiedProductionCount": null,
       "remaining": "Authorized production dashboard capture, provider outcomes, physical devices and unverified flows remain open.",
-      "qualityVerification": "Production build, desktop, mobile and installed-app workflows passed. All 1,280 answer checks passed live. Authenticated dashboard and live provider results remain open.",
+      "qualityVerification": "Both browser workflows passed. Local typecheck, 143 focused tests and 1,775 total tests passed using the Next.js Node baseline. Live signed-in national acceptance remains open.",
       "dependencies": "Current release and authorized production session",
       "status": "in_progress",
-      "productionEvidence": "content/completion/voice-lab-dec21-live.json",
+      "productionEvidence": "content/completion/dec22-news-live.json",
       "nextAction": "Attach production receipts and identify credentials or environments still needed.",
-      "lastCheckedAt": "2026-12-21T21:01:48.327181+00:00",
+      "lastCheckedAt": "2026-12-21T23:42:16.800863+00:00",
       "calendarRangeEvidence": "content/completion/calendar-ranges-live.json",
       "calendarRangeVerification": "Private role tests verified ordered review links for ended schedules. New public date windows, calendar sitemap and print verified live. Live national session still unverified.",
       "budgetPracticeEvidence": "content/completion/paired-views-budget-live.json",
@@ -534,12 +534,12 @@
       "target": "Russian site language (/ru) with complete interface translation, a Russian hub for olim (/russian) explaining the Israeli school system, and Russian lessons, worksheets and guides rendered left-to-right with Russian labels and print",
       "verifiedProductionCount": null,
       "remaining": "Russian lessons, worksheets and magazine guides are not yet authored; hub lists them automatically once published with lang ru",
-      "qualityVerification": "Russian catalog link, reading lesson, 320 live comparisons, three worked steps, print layout, RSS and alternates verified.",
+      "qualityVerification": "Verified all ten Russian editions and the Russian news archive links, keyboard flow, metadata, sitemap and RSS.",
       "dependencies": "Authored Russian content (editions with lang ru, lessons and worksheets with lang ru); native-speaker review of interface strings",
       "status": "in_progress",
-      "productionEvidence": "content/completion/voice-lab-dec21-live.json",
+      "productionEvidence": "content/completion/dec22-news-live.json",
       "nextAction": "Merge the Russian support branch, then author Russian lessons, worksheets and guides for olim and Russian-speaking students and verify /ru pages live.",
-      "lastCheckedAt": "2026-12-21T21:01:48.327181+00:00"
+      "lastCheckedAt": "2026-12-21T23:42:16.800863+00:00"
     }
   ],
   "content": {
@@ -627,9 +627,9 @@
       "qualityVerification": "102 of 137 registered education feeds had a successful check in the last 48 hours.",
       "dependencies": "Verified educational resources",
       "status": "complete",
-      "productionEvidence": "content/completion/voice-lab-dec21-live.json",
+      "productionEvidence": "content/completion/dec22-news-live.json",
       "nextAction": "Verify current production and complete remaining educational scope",
-      "lastCheckedAt": "2026-12-21T21:01:47.121Z"
+      "lastCheckedAt": "2026-12-21T23:42:06.401Z"
     },
     "publicPagesExcludingNews": {
       "target": 9600,
@@ -698,7 +698,7 @@
       "lastCheckedAt": "2026-12-20T01:12:37.722955+00:00"
     }
   },
-  "deployment": "dep-dckog6h42hec73dk3lr0",
+  "deployment": "dep-dckqri8n74is73cbmdcg",
   "automationReceipts": [
     {
       "id": "Automation_e58f29f628588191a7618304ed85e1d5",
@@ -1440,7 +1440,7 @@
   "blockers": {
     "xai": "Closed per owner 2026-12-08; not tracked.",
     "github_ci": "Resolved: GitHub Actions running and green on #194–#197.",
-    "news": "December 21 complete in all four languages. Previous seven days 49/70 per language. Keep 16 holds separate. Recheck ten December 22 leads before writing. Education feed health 102/100. See content/completion/voice-lab-dec21-live.json.",
+    "news": "December 22 reached ten reports in each language. IndexNow acknowledged 40 of 40 article paths. IndexNow also acknowledged all four revised catalogs. Google and Bing indexing are unconfirmed. December 15–21 had 50 of 70 editions per language. The shortfall was 20 distinct stories, with all translations present for the published stories. Recheck 20 held URLs and ten unpublished December 23 leads. Healthy feed count 102. See content/completion/dec22-news-live.json.",
     "deploy_downtime": "Accepted by owner 2026-12-08: not an issue once building stops."
   },
   "preschoolScienceVerification": {
@@ -2965,7 +2965,7 @@
       "/en/stock-market-for-kids/charts",
       "/ru/stock-market-for-kids/charts"
     ],
-    "nextAction": "Carry 945 activeInspectionPaths from content/completion/voice-lab-dec21-live.json through the existing capped inspection workflow. Prioritize the four catalogs, four Boise State editions and high-impression pages with few clicks. Keep 16 unavailable URLs separate."
+    "nextAction": "Keep 989 public URLs in the existing capped inspection workflow. Prioritize four catalogs, 40 new articles and pages with high impressions and few clicks. Keep the 20 held URLs separate. See content/completion/dec22-news-live.json."
   },
   "pairLabVerification": {
     "verifiedAt": "2026-12-14T15:26:19.661567+00:00",
@@ -3956,5 +3956,21 @@
     "pendingInspectionCount": 945,
     "sourceHolds": "content/completion/voice-lab-dec21-live.json#sourceHolds",
     "nextDay": "content/completion/voice-lab-dec21-live.json#leadsForReviewOnlyDec22"
+  },
+  "dec22NewsVerification": {
+    "verifiedAt": "2026-12-21T23:42:16.800863+00:00",
+    "release": "4a47c2bffa44f69e630efc1c6fa854bfc2167ca3",
+    "report": "docs/KitaAlef-NEWS-2026-12-22.md",
+    "evidence": "content/completion/dec22-news-live.json",
+    "dailyEditions": {
+      "he": 10,
+      "en": 10,
+      "ar": 10,
+      "ru": 10
+    },
+    "pendingInspectionFile": "content/completion/dec22-news-live.json#activeInspectionPaths",
+    "pendingInspectionCount": 989,
+    "sourceHolds": "content/completion/dec22-news-live.json#sourceHolds",
+    "nextDay": "content/completion/dec22-news-live.json#leadsForReviewOnlyDec23"
   }
 }
