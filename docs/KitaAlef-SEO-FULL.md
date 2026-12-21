@@ -1,5 +1,9 @@
 # KitaAlef · Production, content and SEO acceptance
 
+[December 21 · Fact and fiction · Seven days of activity receipts](KitaAlef-VOICE-LAB-2026-12-21.md) · [Receipts](../content/completion/voice-lab-dec21-live.json)
+
+PR #709 shipped on 23a198a0fc. The four Boise State editions now include an exercise on fact and fiction. All 1,280 live answer checks and 40 localized activity searches passed. Each language retained all ten reports. IndexNow acknowledged the four catalog paths with HTTP 200 at 2026-12-21T21:00:16.256Z for this release. The same request covered all 4 revised Boise State editions. The 36 unchanged activity pages retained their previous receipts. Keep 945 URLs pending inspection.
+
 [December 21 · Comparing rates and checking activity receipts](KitaAlef-RATE-LAB-2026-12-21.md) · [Receipts](../content/completion/rate-lab-dec21-live.json)
 
 PR #707 shipped on 0f7de32938. All four editions of the York research report now include a completion rate activity. All 540 live comparisons and 36 localized activity searches passed. Each language retained all ten reports. IndexNow acknowledged the four catalog paths with HTTP 200 at 2026-12-21T19:04:41.866Z for this release. The request also covered 36 article URLs with classroom activities, including the four revised York editions. Keep 945 URLs pending inspection.
