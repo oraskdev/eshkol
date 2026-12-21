@@ -47,6 +47,7 @@ it("locates Wi-Fi activities with a keyboard space or a nonbreaking hyphen", () 
 
 it("finds the localized lab link only for a valid edition of the matching report", () => {
   for (const [slug, he, en, ar, ru] of [
+    ["fromkin-archive-proposals", "ראיות היסטוריות", "historical evidence", "الأدلة التاريخية", "исторические свидетельства"],
     ["york-first-customer-pilot", "שימוש חוזר", "repeat bookings", "تكرار الحجز", "повторные бронирования"],
     ["groundwater-plan-representation", "הטיית מדגם", "sampling bias", "تحيز العينة", "смещение выборки"],
     ["ecu-plain-language-oversight", "קריאה ביקורתית", "critical reading", "القراءة النقدية", "критическое чтение"],

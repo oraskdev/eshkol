@@ -1,3 +1,4 @@
+import { ArchiveLab } from "../src/components/editorial/ArchiveLab";
 import { BookingLab } from "../src/components/editorial/BookingLab";
 import { SurveyLab } from "../src/components/editorial/SurveyLab";
 import { LibraryLab } from "../src/components/editorial/LibraryLab";
@@ -101,6 +102,12 @@ it("keeps corrected stories in their original Israel day for seven full days", a
   expect(html).toContain("/news/" + revised.slug);
   expect(html).not.toMatch(/private|too-old|\/news\/today|תיקון<\/a>/);
   await prisma.publication.update({where:{slug:revised.slug}, data:{intro:revised.intro}});
+  expect(html).toContain("כתבות שפורסמו 2 · בכל ארבע השפות 1 · כתבות לבדיקה 1");
+  expect(html).toContain("ימים ללא פרסום 5");
+  expect(html).toContain('המועד המוקדם ביותר עם תרגומים לבדיקה <time dateTime="2026-12-19"');
+  const updated = renderToStaticMarkup(createElement(PreviousEditions,{report: await newsEditionReport(now)}));
+  expect(updated).toContain("בכל ארבע השפות 2 · כתבות לבדיקה 0");
+  expect(updated).not.toContain("המועד המוקדם");
   expect((await newsEditionReport(now)).outstanding).toBe(0);
 });
 
@@ -410,6 +417,23 @@ it("shows the water survey limits and worked counterexample before hydration", (
   }
   expect(editionRevision("groundwater-plan-representation", null)).toBe("2026-12-21");
   expect(editionRevision("groundwater-plan-representation", "2026-12-22")).toBe("2026-12-22");
+});
+
+it("shows the petition and log disagreement before hydration in each language", () => {
+  const answers = {
+    he: ["שלישי", "חמישי", "אין ערב משותף"],
+    en: ["Tuesday", "Thursday", "No shared evening"],
+    ar: ["الثلاثاء", "الخميس", "لا أمسية مشتركة"],
+    ru: ["Вторник", "Четверг", "Нет общего вечера"],
+  };
+  for (const locale of LOCALES) {
+    const html = renderToStaticMarkup(createElement(ArchiveLab, {locale}));
+    expect(html.match(/disabled=""/g)).toHaveLength(3);
+    expect(html.match(/<li>/g)).toHaveLength(3);
+    expect(Array.from(html.matchAll(/<bdi>([^<]+)<\/bdi>/g), match => match[1])).toEqual(answers[locale]);
+  }
+  expect(editionRevision("fromkin-archive-proposals", null)).toBe("2026-12-21");
+  expect(editionRevision("fromkin-archive-proposals", "2026-12-22")).toBe("2026-12-22");
 });
 
 it("renders a complete seven-day booking example and the zero versus pending case before hydration", () => {
