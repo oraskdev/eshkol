@@ -1,5 +1,9 @@
 # KitaAlef · Production, content and SEO acceptance
 
+[December 21 · Delivery times and canonical choices](KitaAlef-DELIVERY-LAB-2026-12-21.md) · [Receipts](../content/completion/delivery-lab-dec21-live.json)
+
+PR #697 shipped on 001564d805. The four supplier editions now include a delivery time activity. All 1,120 live calculations and 16 localized activity searches passed. Each language retained all ten reports. IndexNow acknowledged the four catalog paths with HTTP 200 at 2026-12-21T00:56:22.502Z on the earlier energy lab release. No fresh catalog receipt was observed. Keep 945 URLs pending inspection.
+
 [December 21 · Pixel storage and news inspection priorities](KitaAlef-PIXEL-LAB-2026-12-21.md) · [Receipts](../content/completion/pixel-lab-dec21-live.json)
 
 PR #695 shipped on ca9b705ed0. The four computing history editions now include an icon storage activity. All 320 live calculations and 12 localized activity searches passed. Each language retained all ten reports. IndexNow acknowledged the four catalog paths with HTTP 200 at 2026-12-21T00:56:22.502Z on the earlier energy lab release. No fresh catalog receipt was observed. Keep 945 URLs pending inspection.
