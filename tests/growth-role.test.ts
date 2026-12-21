@@ -88,3 +88,51 @@ it("exports only current public editions and saved timing after Jerusalem midnig
     vi.useRealTimers();vi.restoreAllMocks();role.isSuperAdmin=false;
   }
 },30000);
+
+it("exports seven closed Jerusalem days without counting a quiet day as a translation gap", async () => {
+  const request=(params:string)=>GET(new Request("https://kitaalef.test/admin/growth/export?report=news-week&"+params));
+  role.isSuperAdmin=true;
+  vi.useFakeTimers({toFake:["Date"]});
+  vi.setSystemTime(new Date("2026-12-20T22:05:00Z"));
+  const network=vi.spyOn(globalThis,"fetch").mockRejectedValue(new Error("Provider call"));
+  try {
+    const query="day=2026-12-21";
+    expect((await request(query+"&report=news-editions")).status).toBe(400);
+    expect((await request(query+"&day=2026-12-21")).status).toBe(400);
+    expect((await request(query+"&path=private")).status).toBe(400);
+    expect((await request("day=2026-12-20")).status).toBe(409);
+    const {slug,title,intro,sections,resource}=notices.find(n=>n.slug==="missouri-game-reconstructions")!;
+    const row={slug,title,intro,sections,resource,publishedAt:new Date("2026-12-13T22:00Z"),
+      status:"PUBLISHED",origin:"test",category:"education",channel:"news",evidence:[],version:"1"};
+    await prisma.publication.createMany({data:[
+      row, {...row,slug:"unreviewed",title:"=PRIVATE",publishedAt:new Date("2026-12-20T21:59:59Z")},
+      {...row,slug:"prior",publishedAt:new Date(+row.publishedAt-1)},
+      {...row,slug:"today",publishedAt:new Date("2026-12-20T22:00Z")},
+      {...row,slug:"draft",status:"DRAFT"},
+    ]});
+    const result=await request(query);
+    expect(result.status).toBe(200);
+    expect(result.headers.get("content-disposition")).toContain("news-week-2026-12-14-2026-12-20.csv");
+    expect(result.headers.get("cache-control")).toBe("private, no-store");
+    expect(result.headers.get("x-robots-tag")).toBe("noindex");
+    const text=await result.text();
+    expect(text).not.toMatch(/PRIVATE|unreviewed|missouri|draft|today|2026-12-21/);
+    const lines=text.split("\r\n").slice(1);
+    expect(lines).toHaveLength(28);
+    expect(lines.slice(0,4).every(line=>line.endsWith('"1","1","0","10","9","9"'))).toBe(true);
+    expect(lines.slice(4,24).every(line=>line.endsWith('"0","0","0","10","10","10"'))).toBe(true);
+    expect(lines).toContain('"2026-12-20","he","1","1","0","10","9","9"');
+    for(const locale of ["en","ar","ru"])
+      expect(lines).toContain('"2026-12-20","'+locale+'","1","0","1","10","9","10"');
+    await prisma.publication.update({where:{slug},data:{intro:"correction"}});
+    expect(await (await request(query)).text()).toContain('"2026-12-14","ru","1","0","1","10","9","10"');
+    vi.spyOn(prisma.publication,"findMany").mockRejectedValueOnce(new Error("private error"));
+    const failed=await request(query);
+    expect(failed.status).toBe(503);
+    expect(failed.headers.get("content-disposition")).toBeNull();
+    expect(await failed.text()).not.toContain("private");
+    expect(network).not.toHaveBeenCalled();
+  } finally {
+    vi.useRealTimers();vi.restoreAllMocks();role.isSuperAdmin=false;
+  }
+},30000);
