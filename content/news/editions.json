@@ -3438,5 +3438,51 @@
         }
       ]
     }
+  },
+  "missouri-ornament-storyboards": {
+    "digest": "2799ea620cbf507b0fa279a483c3c92852573a32a194ad5936bcec37088fc9f5",
+    "revised": "2026-12-22",
+    "en": {
+      "title": "From a Missouri classroom to Ken Crow’s moving holiday ornaments",
+      "intro": "The University of Missouri profiled graduate Ken Crow, who designed hundreds of ornaments over four decades at Hallmark. Many combined light, sound and motion.",
+      "sections": [
+        {
+          "heading": "From a family photo to a design",
+          "text": "Crow studied art and journalism at Missouri. Century-old photographs of his grandfather inspired one ornament featuring his own children. What can a designer keep from a still image when adding a sequence of events?"
+        },
+        {
+          "heading": "Three frames on paper",
+          "text": "Draw an imaginary clock tower in three frames. First the hand moves, then the bell rings, then a window lights up. Use lines to represent sound. Can a partner reconstruct the order without a spoken explanation?"
+        }
+      ]
+    },
+    "ar": {
+      "title": "من قاعة الدرس في ميزوري إلى زينة الأعياد المتحركة التي صممها كين كرو",
+      "intro": "نشرت جامعة ميزوري تقريرًا عن خريجها كين كرو الذي صمم مئات قطع الزينة خلال أربعة عقود في شركة هولمارك. وجمعت أعمال كثيرة بين الضوء والصوت والحركة.",
+      "sections": [
+        {
+          "heading": "من صورة عائلية إلى فكرة تصميم",
+          "text": "درس كرو الفن والصحافة في ميزوري. وألهمته صور لجده تعود إلى نحو قرن مضى فصمم قطعة يظهر فيها أطفاله. ما الذي يمكن الاحتفاظ به من صورة ثابتة عند إضافة تسلسل زمني؟"
+        },
+        {
+          "heading": "ثلاث لقطات على الورق",
+          "text": "ارسموا برج ساعة خياليًا في ثلاث لقطات. يتحرك العقرب أولًا ثم يرن الجرس ثم تضيء نافذة. مثّلوا الصوت بخطوط. هل يستطيع زميل استعادة ترتيب الأحداث من دون شرح شفهي؟"
+        }
+      ]
+    },
+    "ru": {
+      "title": "От аудитории в Миссури до движущихся ёлочных игрушек Кена Кроу",
+      "intro": "Университет Миссури рассказал о выпускнике Кене Кроу. За четыре десятилетия в Hallmark он создал сотни украшений. Во многих сочетались свет, звук и движение.",
+      "sections": [
+        {
+          "heading": "От семейного снимка к замыслу",
+          "text": "Кроу изучал искусство и журналистику в Миссури. Столетние фотографии деда вдохновили его на создание игрушки с изображением собственных детей. Что можно сохранить от снимка, если добавить развитие событий во времени?"
+        },
+        {
+          "heading": "Три кадра на бумаге",
+          "text": "Нарисуйте вымышленную башню с часами в трёх кадрах. Сначала движется стрелка, затем звонит колокол, потом зажигается окно. Обозначьте звук линиями. Сможет ли одноклассник восстановить порядок без устного объяснения?"
+        }
+      ]
+    }
   }
 }
