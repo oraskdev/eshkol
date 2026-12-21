@@ -3,6 +3,15 @@ import type { Locale } from "../i18n/config";
 // Expose a link only after matching its public story in the requested language.
 export const activities = [
   {
+    slug: "groundwater-plan-representation", anchor: "survey-lab",
+    title: {
+      he: "הטיית מדגם · האם תוצאות סקר המים מייצגות את כל היישוב?",
+      en: "Sampling bias · Does the water survey represent the whole town?",
+      ar: "تحيّز العينة · هل يمثّل استطلاع المياه البلدة كلها؟",
+      ru: "Смещение выборки · Отражает ли опрос о воде мнение всего посёлка?",
+    },
+  },
+  {
     slug: "ecu-plain-language-oversight", anchor: "library-lab",
     title: {
       he: "קריאה ביקורתית · מה נשמט בתקציר של כללי הספרייה?",

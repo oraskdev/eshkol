@@ -1,3 +1,4 @@
+import { SurveyLab } from "./SurveyLab";
 import { LibraryLab } from "./LibraryLab";
 import { DeliveryLab } from "./DeliveryLab";
 import { PixelLab } from "./PixelLab";
@@ -204,6 +205,7 @@ export async function Story({
             <p>{s.text}</p>
           </section>
         ))}
+        {channel === "news" && slug === "groundwater-plan-representation" && <SurveyLab locale={t.locale} />}
         {channel === "news" && slug === "ecu-plain-language-oversight" && <LibraryLab locale={t.locale} />}
         {channel === "news" && slug === "wisconsin-supplier-pitch" && <DeliveryLab locale={t.locale} />}
         {channel === "news" && slug === "canada-computing-collections" && <PixelLab locale={t.locale} />}

@@ -1,3 +1,4 @@
+import { SurveyLab } from "../src/components/editorial/SurveyLab";
 import { LibraryLab } from "../src/components/editorial/LibraryLab";
 import { DeliveryLab } from "../src/components/editorial/DeliveryLab";
 import { PixelLab } from "../src/components/editorial/PixelLab";
@@ -378,4 +379,33 @@ it("includes the library exception, three comparisons and worked examples before
   }
   expect(editionRevision("ecu-plain-language-oversight", null)).toBe("2026-12-21");
   expect(editionRevision("ecu-plain-language-oversight", "2026-12-22")).toBe("2026-12-22");
+});
+
+it("limits the per-language canonical breakdown to current inspections with a current crawl", async () => {
+  await prisma.publication.create({data:story(countingStory)});
+  const rows = await editionInspections(await newsEditionReport(now));
+  const current = { ...rows[0], group:"current" as const, timing:null, checked:now.toISOString(), crawl:now.toISOString() };
+  const data = (["same","different","unknown"] as const).map((canonical,i) => ({
+    ...current, path:"/news/example-"+i, canonical,
+  }));
+  const html = renderToStaticMarkup(createElement(EditionInspections, {rows:[
+    ...data, {...current, group:"older", timing:"הבדיקה קדמה לעדכון המהדורה.", canonical:"different"}, rows[1],
+  ]}));
+  expect(html).toContain("בדיקה וסריקה עדכניות 3 מתוך 4");
+  expect(html).toContain("כתובת תואמת 1 · כתובת שונה 1 · בחירה לא ידועה 1");
+  expect(html).toContain("בדיקה וסריקה עדכניות 0 מתוך 1");
+  expect(html).toContain("אין עדיין בדיקה וסריקה עדכניות בשפה זו");
+});
+
+it("shows the water survey limits and worked counterexample before hydration", () => {
+  for (const locale of LOCALES) {
+    const html = renderToStaticMarkup(createElement(SurveyLab, {locale}));
+    expect(html.match(/disabled=""/g)).toHaveLength(3);
+    expect(html.match(/<li>/g)).toHaveLength(3);
+    expect(html).toContain("35 / 55");
+    expect(html).toContain("35–80");
+    expect(html).toContain("44");
+  }
+  expect(editionRevision("groundwater-plan-representation", null)).toBe("2026-12-21");
+  expect(editionRevision("groundwater-plan-representation", "2026-12-22")).toBe("2026-12-22");
 });

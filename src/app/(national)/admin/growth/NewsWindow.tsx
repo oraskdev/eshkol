@@ -207,17 +207,24 @@ export function EditionInspections({ rows, day }: { day?: string; rows: Awaited<
     {LOCALES.map(locale => {
       const group = rows.filter(r => r.locale === locale);
       if (!group.length) return null;
+      const current = group.filter(row => row.group === "current");
+      const aligned = current.filter(row => row.canonical === "same").length;
+      const changed = current.filter(row => row.canonical === "different").length;
       const conflicts = group.filter(row => row.canonical === "different").length;
       const byTiming = checkGroups.flatMap(([key, label]) =>
         group.filter(row => row.group === key).map(row => ({ ...row, label }))
       );
       return <details key={locale}>
         <summary>
-          <bdi lang={locale}>{LOCALE_NAMES[locale]}</bdi> · ללא בדיקה שמורה {group.filter(row => !row.checked).length} מתוך {group.length}
+          <bdi lang={locale}>{LOCALE_NAMES[locale]}</bdi> · בדיקה וסריקה עדכניות {current.length} מתוך {group.length}
+          {" "}· ללא בדיקה שמורה {group.filter(row => !row.checked).length} מתוך {group.length}
           {conflicts > 0 && <> · כתובת אחרת נבחרה ב־{conflicts} מהדורות</>}
           {group.some(row => row.group === "failed") && <> · בדיקות שנכשלו {group.filter(row => row.group === "failed").length}</>}
           {group.some(row => row.group === "older") && <> · נתונים מלפני העדכון {group.filter(row => row.group === "older").length}</>}
         </summary>
+        {current.length > 0
+          ? <p>רק במהדורות עם בדיקה וסריקה עדכניות · כתובת תואמת {aligned} · כתובת שונה {changed} · בחירה לא ידועה {current.length - aligned - changed}</p>
+          : <p>אין עדיין בדיקה וסריקה עדכניות בשפה זו. אי אפשר להסיק איזו כתובת נבחרה לגרסה הנוכחית.</p>}
         <ul className="growth-bars weekly-languages news-inspections">
           {byTiming.map(({path, title, status, checked, crawl, timing, updated, revised, label}) => <li key={path}>
             <a href={path} hrefLang={locale}><bdi lang={locale}>{title}</bdi></a>
