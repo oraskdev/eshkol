@@ -76,7 +76,7 @@ export function DiceLab({ locale }: { locale: Locale }) {
       <span>{t.exact} <bdi dir="ltr">{exact}/36</bdi></span>
       <span>{t.minimum} <bdi dir="ltr">{minimum}/36</bdi></span>
     </output>
-    <table>
+    <table className={styles.outcomes}>
       <caption>{t.caption}</caption>
       <thead><tr><td aria-hidden="true">+</td>{faces.map(n => <th scope="col" key={n}>{n}</th>)}</tr></thead>
       <tbody>{sums.map((row,i) => <tr key={i}>
