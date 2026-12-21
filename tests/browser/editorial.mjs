@@ -103,6 +103,16 @@ try {
     }),
     1,
   );
+  // Keyboard users can bypass the activities and land at the matching cards.
+  await page.goto(app + "/news?q=" + encodeURIComponent("קריאת לוחות"));
+  const skip = page.locator('a[href="#news-results"]');
+  await skip.focus();
+  await page.keyboard.press("Enter");
+  await page.waitForSelector("#news-results:focus");
+  assert.equal(await page.locator("#news-results bdi").textContent(),
+    "(" + await page.locator(".news-archive .story-card").count() + ")");
+  await page.keyboard.press("Tab");
+  assert.equal(await page.locator(".news-archive .story-card:first-child:focus").count(), 1);
   console.log(
     "Verified authorized editor publication from review, public evidence and actor audit; fixture removed.",
   );

@@ -181,20 +181,21 @@ it.each([200,202])("records HTTP %i for current catalog edits only and preserves
   }
 });
 
-it("submits reviewed classroom additions once even after a same-day catalog and publication ping", async () => {
-  const { newsReceipts, activityEditions, indexNowStateKey:key } = await import("../src/lib/growth/news-catalog-receipts");
+it("submits reviewed classroom additions once even when the catalog has a separate revision date", async () => {
+  const { newsReceipts, activityEditions, newsCatalogs, indexNowStateKey:key } = await import("../src/lib/growth/news-catalog-receipts");
   const { createHash } = await import("node:crypto");
   const path = "/en/news/york-documentation-study";
   const url = "https://kitaalef.com" + path;
   const catalog = "https://kitaalef.com/en/news";
   const date = activityEditions.find(row => row.path === path)!.date;
+  const catalogDate = newsCatalogs.find(row => row.path === "/en/news")!.date!;
   const urls = [catalog,url,"https://kitaalef.com/en/news/other"];
   await db.editorialOpportunity.deleteMany({where:{key}});
   try {
     expect(await submitIndexNow(db,site(urls).fetcher,commit)).toBe(3);
     const saved = () => db.editorialOpportunity.findUniqueOrThrow({where:{key}});
     const old = JSON.parse((await saved()).reason);
-    old.push("r:"+createHash("sha256").update(catalog+"#"+date).digest("hex").slice(0,12));
+    old.push("r:"+createHash("sha256").update(catalog+"#"+catalogDate).digest("hex").slice(0,12));
     await db.editorialOpportunity.update({where:{key},data:{reason:JSON.stringify(old)}});
     const posts: string[][] = [];
     function send(letter:string, lastmod:string, status:number) {
@@ -203,7 +204,7 @@ it("submits reviewed classroom additions once even after a same-day catalog and 
       const fetcher: typeof fetch = async (input,init) => {
         if (String(input).endsWith("/sitemaps/pages.xml")) {
           const xml = [...urls,url,url+"?draft=1"].map(u =>
-            "<url><loc>"+u+"</loc><lastmod>"+(u===catalog ? date : lastmod)+"</lastmod></url>").join("");
+            "<url><loc>"+u+"</loc><lastmod>"+(u===catalog ? catalogDate : lastmod)+"</lastmod></url>").join("");
           return new Response("<urlset>"+xml+"</urlset>");
         }
         if (String(input)==="https://www.bing.com/indexnow") {

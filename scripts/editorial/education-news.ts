@@ -22,6 +22,7 @@ const educationFeeds = new Set([
   "press-news-uga-edu", "press-today-usc-edu",
   "press-uwm-edu", "press-snexplores-org",
   "press-leedsunilibrary-wordpress-com", "press-yorku-ca",
+  "press-blogs-library-duke-edu", "press-unc-edu", "press-today-marquette-edu",
 ]);
 function noticeFeed(key: string) {
   return registry.find(

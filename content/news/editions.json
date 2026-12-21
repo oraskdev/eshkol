@@ -2978,5 +2978,465 @@
         }
       ]
     }
+  },
+  "shenkar-respectful-critique": {
+    "digest": "fb2cb0c9e791fb6be29305636ebf45db5df255ff3844adf554edd8b789d1d2be",
+    "revised": "2026-12-22",
+    "en": {
+      "title": "Shenkar asks its campus to confront racism while protecting debate",
+      "intro": "In a message to students and staff, Shenkar urged its community to respond to racism and defend everyone's ability to study and create safely.",
+      "sections": [
+        {
+          "heading": "Room to question ideas",
+          "text": "The college describes encounters between Jewish and Arab members of its campus as a source of creativity. It defends the freedom to challenge ideas and draws a line at humiliation or discrimination based on identity, religion or origin."
+        },
+        {
+          "heading": "A critique in the design studio",
+          "text": "Review a poster without judging its designer. Identify a detail that is hard to read and suggest a change. Yellow lettering disappears against white paper. How could you test whether a darker background helps?"
+        }
+      ]
+    },
+    "ar": {
+      "title": "شنكار تدعو مجتمعها إلى مواجهة العنصرية وصون حرية النقاش",
+      "intro": "دعت كلية شنكار طلابها وطواقمها إلى التصدي لمظاهر العنصرية وحماية حق كل فرد في الدراسة والإبداع بأمان.",
+      "sections": [
+        {
+          "heading": "مساحة لمساءلة الأفكار",
+          "text": "ترى الكلية في اللقاء بين اليهود والعرب في الحرم مصدرًا للإبداع. وتدافع الرسالة عن حرية نقد الأفكار وترفض الإهانة أو التمييز على أساس الهوية أو الدين أو الأصل."
+        },
+        {
+          "heading": "تدريب في مرسم التصميم",
+          "text": "ناقشوا ملصقًا من دون الحكم على مصممه. حدّدوا تفصيلًا تصعب قراءته واقترحوا تعديلًا. مثلًا، تكاد الحروف الصفراء تختفي على الورق الأبيض. كيف تختبرون أثر خلفية أغمق في سهولة القراءة؟"
+        }
+      ]
+    },
+    "ru": {
+      "title": "Колледж «Шенкар» призвал противостоять расизму и беречь свободу дискуссии",
+      "intro": "В обращении к студентам и сотрудникам колледж призвал реагировать на проявления расизма и защищать право каждого учиться и творить в безопасности.",
+      "sections": [
+        {
+          "heading": "О чём можно спорить",
+          "text": "Встречи евреев и арабов в кампусе обогащают творческую жизнь, говорится в обращении. Колледж защищает свободу оспаривать идеи и отвергает унижение и дискриминацию по признаку происхождения, религии или идентичности."
+        },
+        {
+          "heading": "Разбор плаката в мастерской",
+          "text": "Обсудите плакат без оценок его автора. Найдите деталь, которую трудно прочесть, и предложите правку. Например, жёлтые буквы теряются на белой бумаге. Как проверить, поможет ли более тёмный фон?"
+        }
+      ]
+    }
+  },
+  "berkeley-sticker-choices": {
+    "digest": "5f09abf8cd548f406cc0672bbdc19cea37b766e99a999c63083fb262a112d0e7",
+    "revised": "2026-12-22",
+    "en": {
+      "title": "Berkeley researchers used hidden stickers to study how children explore",
+      "intro": "Across six experiments children explored uncertain options more often than adults, even at a cost. Researchers recruited 247 children aged three to eight and 155 adults.",
+      "sections": [
+        {
+          "heading": "One box to open",
+          "text": "Children saw which box in one pair held stickers. In a second pair the same number went into one box out of sight. They could open just one box. Adults played online for money. The findings leave open what motivated each choice."
+        },
+        {
+          "heading": "Averages and outcomes",
+          "text": "Suppose the full box holds two stickers. A sure choice gives two. A random choice with even odds of two or zero gives an expected average of one. Why can no one receive that average in a single turn?"
+        }
+      ]
+    },
+    "ar": {
+      "title": "باحثون في بيركلي يدرسون حب الاستطلاع لدى الأطفال بملصقات مخبأة",
+      "intro": "في ست تجارب اختار الأطفال استكشاف المجهول أكثر من البالغين حتى مع احتمال خسارة المكافأة. استقطب الفريق 247 طفلًا بين الثالثة والثامنة و155 بالغًا.",
+      "sections": [
+        {
+          "heading": "صندوق واحد فقط",
+          "text": "شاهد الأطفال أين وُضعت الملصقات في أول صندوقين. وفي صندوقين آخرين أُخفي العدد نفسه في أحدهما بعيدًا عن أعينهم. سُمح بفتح صندوق واحد. أما البالغون فلعبوا عبر الإنترنت مقابل المال. ويبقى دافع الاختيار سؤالًا مفتوحًا."
+        },
+        {
+          "heading": "المتوسط ونتيجة الجولة",
+          "text": "لنفترض أن الصندوق الممتلئ يحوي ملصقين. الخيار المضمون يعطي ملصقين. عند تساوي فرص الحصول على اثنين أو صفر يكون المتوسط المتوقع ملصقًا واحدًا. لماذا يستحيل الحصول على هذا المتوسط في جولة واحدة؟"
+        }
+      ]
+    },
+    "ru": {
+      "title": "В Беркли изучили детское любопытство с помощью коробок с наклейками",
+      "intro": "В шести экспериментах дети чаще взрослых исследовали неизвестное даже с риском потерять приз. Учёные набрали 247 детей от трёх до восьми лет и 155 взрослых.",
+      "sections": [
+        {
+          "heading": "Открыть можно одну коробку",
+          "text": "В первой паре коробок дети видели, куда положили наклейки. Во второй столько же наклеек спрятали в одной из коробок тайком. Выбрать можно было лишь одну. Взрослые играли онлайн на деньги. Мотивы выбора ещё предстоит выяснить."
+        },
+        {
+          "heading": "Среднее и результат одного хода",
+          "text": "Пусть в полной коробке две наклейки. Верный выбор даёт две. При равных шансах получить две или ни одной в среднем ожидается одна. Почему за один ход невозможно получить ровно столько?"
+        }
+      ]
+    }
+  },
+  "see3d-tactile-requests": {
+    "digest": "9164f0a4e24689bf20a3d6eecd09dcb225347073d3a7a339fcbfda7d094fa118",
+    "revised": "2026-12-22",
+    "en": {
+      "title": "How See3D volunteers make tactile models around a learner’s question",
+      "intro": "Society for Science profiled See3D, a project founded by Caroline Karbowski that connects blind people with volunteers who design and print three-dimensional models.",
+      "sections": [
+        {
+          "heading": "Start with the request",
+          "text": "A whole building or a fragile object can be difficult to examine by touch. The international network makes each model for a particular person and purpose. The person who requested the model can keep it and explore it further."
+        },
+        {
+          "heading": "Two maps of one place",
+          "text": "Use string and card to plan raised maps of an imaginary schoolyard. Show its outline on one map and the route from the gate to the library on another. Which details would you omit from each to make the requested information easier to find?"
+        }
+      ]
+    },
+    "ar": {
+      "title": "كيف يصمم متطوعو See3D مجسمات ملموسة وفق أسئلة المتعلمين؟",
+      "intro": "عرضت جمعية Society for Science مبادرة أسستها كارولين كاربوسكي لتصل بين المكفوفين ومتطوعين يصممون مجسمات ويطبعونها بتقنية الطباعة ثلاثية الأبعاد.",
+      "sections": [
+        {
+          "heading": "البداية طلب محدد",
+          "text": "يصعب استكشاف مبنى كامل أو قطعة هشة باللمس. تصنع شبكة المتطوعين الدولية كل مجسم لشخص محدد وغرض يختاره. ويستطيع من طلب المجسم الاحتفاظ به ومواصلة استكشافه بيديه."
+        },
+        {
+          "heading": "خريطتان لمكان واحد",
+          "text": "استخدموا خيطًا وورقًا مقوى لتصميم خريطتين بارزتين لساحة مدرسة خيالية. بيّنوا حدود الساحة في الأولى والطريق من البوابة إلى المكتبة في الثانية. ما التفاصيل التي تستبعدونها لتسهيل العثور على المعلومة المطلوبة في كل خريطة؟"
+        }
+      ]
+    },
+    "ru": {
+      "title": "Как волонтёры See3D создают тактильные модели по запросам учащихся",
+      "intro": "Общество Society for Science рассказало о проекте Кэролайн Карбовски. Он связывает незрячих людей с волонтёрами, которые проектируют и печатают объёмные модели.",
+      "sections": [
+        {
+          "heading": "Всё начинается с вопроса",
+          "text": "Здание целиком или хрупкую вещь трудно исследовать на ощупь. Международная сеть добровольцев создаёт каждую модель для конкретного человека с учётом его задачи. Модель остаётся у заказчика, и он может продолжить изучать её."
+        },
+        {
+          "heading": "Две карты одного места",
+          "text": "Из нитки и картона сделайте две рельефные карты вымышленного школьного двора. На первой покажите очертания двора, на второй путь от ворот до библиотеки. Какие детали стоит убрать с каждой карты, чтобы нужное было легче найти?"
+        }
+      ]
+    }
+  },
+  "duke-archive-testing-machine": {
+    "digest": "6177e8b39352328ba8f2ca997e3868e3e4988989e27f7742c53317b8092255f6",
+    "revised": "2026-12-22",
+    "en": {
+      "title": "Duke students turn an archive find into a working lipstick test",
+      "intro": "Duke’s Rubenstein Library described how a testing device from the Consumer Reports archive inspired four first-year students to build a working demonstration.",
+      "sections": [
+        {
+          "heading": "Two bottles on a rail",
+          "text": "After comparing designs during the fall semester, the team built a machine that tests two lipstick brands at once. A rail carries identical water bottles toward the lips of a model face. The students showed their invention at the December 8 design expo."
+        },
+        {
+          "heading": "A fair classroom comparison",
+          "text": "Plan a test of two erasers. Starting with a dark line for one and a faint line for the other would cloud the result. How would you keep line thickness and stroke count constant and measure the mark left behind?"
+        }
+      ]
+    },
+    "ar": {
+      "title": "طلبة في جامعة ديوك يحوّلون قطعة أرشيفية إلى جهاز لاختبار أحمر الشفاه",
+      "intro": "روت مكتبة روبنشتاين بجامعة ديوك كيف ألهم جهاز في أرشيف Consumer Reports أربعة طلاب في السنة الأولى لبناء نموذج يعمل أمام الزوار.",
+      "sections": [
+        {
+          "heading": "زجاجتان على مسار واحد",
+          "text": "بعد مقارنة تصاميم مختلفة خلال فصل الخريف بنى الفريق جهازًا يختبر علامتين من أحمر الشفاه معًا. تتحرك زجاجتا ماء متماثلتان على سكة باتجاه شفتي مجسم وجه. وعرض الطلاب الجهاز في معرض التصميم يوم 8 ديسمبر."
+        },
+        {
+          "heading": "مقارنة عادلة في الصف",
+          "text": "صمموا اختبارًا لممحاتين. يصعب تفسير النتيجة إذا بدأتم بخط داكن لإحداهما وخط باهت للأخرى. كيف تثبّتون سمك الخط وعدد مرات المسح وتقيسون الأثر المتبقي؟"
+        }
+      ]
+    },
+    "ru": {
+      "title": "Студенты Дьюка превратили архивную находку в прибор для проверки помады",
+      "intro": "Библиотека Рубенштейна в Университете Дьюка рассказала, как прибор из архива Consumer Reports вдохновил четырёх первокурсников на создание действующей модели.",
+      "sections": [
+        {
+          "heading": "Две бутылки на направляющей",
+          "text": "Осенью команда сравнила варианты конструкции и собрала прибор для одновременной проверки помады двух марок. Одинаковые бутылки с водой движутся по направляющей к губам макета лица. Студенты показали прибор на выставке проектов 8 декабря."
+        },
+        {
+          "heading": "Как честно сравнить два ластика",
+          "text": "Если для одного ластика провести тёмную линию, а для другого бледную, результат трудно объяснить. Как сохранить одинаковую толщину линий и число движений ластиком? Предложите способ измерить оставшийся след."
+        }
+      ]
+    }
+  },
+  "boise-music-tour-budget": {
+    "digest": "35611d0208037404b1c25ee52cb7c1bcd9186e48798f5aac6960db8e0e9dd64d",
+    "revised": "2026-12-22",
+    "en": {
+      "title": "Who books McKenna Esteb’s shows? A lesson in managing a tour",
+      "intro": "Boise State profiled McKenna Esteb, a 2018 communication graduate who handles booking and marketing alongside her work as a musician.",
+      "sections": [
+        {
+          "heading": "Where the grant went",
+          "text": "Duck Club’s Eric Gilbert described the coordination involved in touring, down to parking the van. In 2024 Esteb and her band received a $10,000 grant that funded two tours lasting a week each."
+        },
+        {
+          "heading": "Read a budget carefully",
+          "text": "Imagine dividing that sum in a three-to-two ratio. Each of five shares is worth $2,000, giving the tours $6,000 and $4,000. What evidence would show how much the band actually spent on each trip?"
+        }
+      ]
+    },
+    "ar": {
+      "title": "من يحجز حفلات ماكينا إستب؟ درس في إدارة الجولات الموسيقية",
+      "intro": "نشرت جامعة بويزي ستيت تقريرًا عن ماكينا إستب، خريجة الاتصال عام 2018 التي تتولى الحجز والتسويق إلى جانب عملها الموسيقي.",
+      "sections": [
+        {
+          "heading": "أين صُرفت المنحة؟",
+          "text": "وصف إريك غيلبرت من شركة داك كلوب تفاصيل تنسيق الجولات حتى اختيار موقف للمركبة. في عام 2024 حصلت إستب وفرقتها على منحة قدرها 10,000 دولار موّلت جولتين استغرقت كل منهما أسبوعًا."
+        },
+        {
+          "heading": "قراءة الميزانية بدقة",
+          "text": "تخيلوا تقسيم المبلغ بنسبة ثلاثة إلى اثنين. قيمة كل حصة من الحصص الخمس 2,000 دولار، فتكون حصة الجولتين 6,000 و4,000 دولار. ما الدليل اللازم لمعرفة ما أنفقته الفرقة فعلًا في كل جولة؟"
+        }
+      ]
+    },
+    "ru": {
+      "title": "Кто договаривается о концертах Маккенны Эстеб и как устроены гастроли",
+      "intro": "Университет штата в Бойсе рассказал о Маккенне Эстеб. Выпускница программы по коммуникациям 2018 года совмещает музыку с организацией и продвижением концертов.",
+      "sections": [
+        {
+          "heading": "На что пошёл грант",
+          "text": "Эрик Гилберт из Duck Club описал детали планирования гастролей вплоть до парковки фургона. В 2024 году Эстеб и её группа получили грант в 10 000 долларов на две поездки по неделе каждая."
+        },
+        {
+          "heading": "Читаем бюджет внимательно",
+          "text": "Представьте, что сумму разделили в отношении три к двум. Каждая из пяти долей равна 2 000 долларов. На поездки пришлось бы 6 000 и 4 000. Какие документы помогли бы установить реальные расходы на каждую поездку?"
+        }
+      ]
+    }
+  },
+  "berkeley-shared-context": {
+    "digest": "51e9382a82475af49b5281f1530f2b1ea3bd8d1b84bfb5ecab6eb8cce932afe3",
+    "revised": "2026-12-22",
+    "en": {
+      "title": "What can two speakers assume? Berkeley offers a holiday conversation lesson",
+      "intro": "Ahead of holiday gatherings, UC Berkeley philosophy chair Seth Yalcin explained how shared information makes even a very short request intelligible.",
+      "sections": [
+        {
+          "heading": "What passing the salt assumes",
+          "text": "Two diners can take for granted that both know what salt is and where to find it. In the philosophy of language, Yalcin explains, speakers can have this common ground even as they disagree about an issue."
+        },
+        {
+          "heading": "Write for someone who just joined",
+          "text": "A new classmate reads “Meet there after class.” Underline the words that rely on prior knowledge. Rewrite the message with a meeting place and time. Ask a partner which questions are still open."
+        }
+      ]
+    },
+    "ar": {
+      "title": "ما الذي يفترضه المتحدثان؟ درس من بيركلي عن حوارات الأعياد",
+      "intro": "قبيل لقاءات الأعياد شرح سيث يالتشين، رئيس قسم الفلسفة في جامعة كاليفورنيا في بيركلي، كيف تجعل المعلومات المشتركة طلبًا قصيرًا مفهومًا.",
+      "sections": [
+        {
+          "heading": "ما الذي نفترضه حين نطلب الملح؟",
+          "text": "يمكن لشخصين على مائدة واحدة أن يفترضا أن كليهما يعرف ما هو الملح وأين يوجد. ويوضح يالتشين أن هذه الأرضية المشتركة في فلسفة اللغة ممكنة حتى مع اختلاف الآراء حول قضية ما."
+        },
+        {
+          "heading": "رسالة لزميل جديد",
+          "text": "تلقى زميل انضم اليوم رسالة تقول «نلتقي هناك بعد الدرس». ضعوا خطًا تحت الكلمات التي تحتاج إلى معرفة مسبقة. أعيدوا كتابة الرسالة مع تحديد المكان والوقت، ثم اسألوا زميلًا عما بقي غامضًا."
+        }
+      ]
+    },
+    "ru": {
+      "title": "Что уже знают собеседники? Урок из Беркли о разговорах за праздничным столом",
+      "intro": "В преддверии праздников глава кафедры философии Калифорнийского университета в Беркли Сет Ялчин объяснил, как общие сведения помогают понять даже короткую просьбу.",
+      "sections": [
+        {
+          "heading": "Что стоит за просьбой передать соль",
+          "text": "Двое за столом могут исходить из того, что оба знают, что такое соль и где она стоит. В философии языка, поясняет Ялчин, такая общая основа возможна и при расхождении во мнениях."
+        },
+        {
+          "heading": "Пишем новому однокласснику",
+          "text": "Новичок читает сообщение «Встречаемся там после урока». Подчеркните слова, которые требуют предварительных знаний. Укажите в новой версии место и время встречи. Спросите у соседа, какие вопросы остались."
+        }
+      ]
+    }
+  },
+  "carolina-summer-credits": {
+    "digest": "7f13a84df561864e1e5dae54bc07ad87d673a64220c31bf02746c24fe9cb2d3c",
+    "revised": "2026-12-22",
+    "en": {
+      "title": "From a basketball broadcast to a summer classroom at UNC",
+      "intro": "UNC Chapel Hill introduced four students and two researchers featured in a new 30-second commercial that premiered during a basketball broadcast.",
+      "sections": [
+        {
+          "heading": "Six weeks before the first term",
+          "text": "One participant, first-year student Sawyer Jones, earned seven credit hours through a six-week summer bridge program. It combines practical learning with community building to help students move from high school to university."
+        },
+        {
+          "heading": "Read an ad as a source",
+          "text": "Write down what Jones’s case tells you. Can it establish the average credit hours earned per participant? For that you would need the sum of credits earned by the whole group and the number of participants."
+        }
+      ]
+    },
+    "ar": {
+      "title": "من بث مباراة كرة سلة إلى فصل صيفي في جامعة نورث كارولينا",
+      "intro": "عرّفت جامعة نورث كارولينا في تشابل هيل بأربعة طلاب وباحثين اثنين ظهروا في إعلان جديد مدته ثلاثون ثانية عُرض أول مرة خلال بث مباراة كرة سلة.",
+      "sections": [
+        {
+          "heading": "ستة أسابيع قبل الفصل الأول",
+          "text": "من المشاركين سوير جونز، وهو طالب سنة أولى حصل على سبع ساعات معتمدة في برنامج صيفي دام ستة أسابيع. يجمع البرنامج بين التعلم العملي وبناء الروابط الاجتماعية لتيسير الانتقال من المدرسة الثانوية إلى الجامعة."
+        },
+        {
+          "heading": "الإعلان بوصفه مصدرًا",
+          "text": "اكتبوا ما تكشفه حالة جونز. هل تكفي لحساب متوسط الساعات المعتمدة لكل مشارك؟ تحتاجون إلى مجموع الساعات التي حصل عليها جميع المشاركين وإلى عددهم."
+        }
+      ]
+    },
+    "ru": {
+      "title": "От баскетбольной трансляции к летним занятиям в Университете Северной Каролины",
+      "intro": "Университет Северной Каролины в Чапел-Хилле представил четырёх студентов и двух исследователей из нового 30-секундного ролика. Его премьера состоялась во время трансляции баскетбольного матча.",
+      "sections": [
+        {
+          "heading": "Шесть недель перед первым семестром",
+          "text": "Один из участников, первокурсник Сойер Джонс, получил семь зачётных часов за шесть недель летней программы. Практические занятия и знакомство с университетским сообществом помогают перейти от школы к вузу."
+        },
+        {
+          "heading": "Что можно узнать из рекламы",
+          "text": "Запишите, что вам известно из истории Джонса. Достаточно ли её для расчёта среднего числа зачётных часов на участника? Потребуются сумма часов всех участников и их общее число."
+        }
+      ]
+    }
+  },
+  "marquette-glow-time-series": {
+    "digest": "ff95095640bc7b2c2b0139a6f645fa3d0c36692c6ba4c5a8f6f84b9de42df2f2",
+    "revised": "2026-12-22",
+    "en": {
+      "title": "How does a glow change overnight? Video from a Marquette physics class",
+      "intro": "Marquette University reported on a semester project involving about 120 environmental physics students. One student examined how the intensity of light emitted by tiny algae varied during the night.",
+      "sections": [
+        {
+          "heading": "What time adds to the picture",
+          "text": "The student made short videos documenting her observations and explaining the science. A single image captures only one instant. Comparing different moments calls for knowing when each clip was recorded."
+        },
+        {
+          "heading": "Plot a fictional series",
+          "text": "Use invented readings of three light units at eight, seven at nine and five at ten. Mark time horizontally and intensity vertically. The highest reading came at nine. Could a higher peak have occurred between readings?"
+        }
+      ]
+    },
+    "ar": {
+      "title": "كيف يتغير الوهج ليلًا؟ مقاطع من مساق الفيزياء في جامعة ماركيت",
+      "intro": "عرضت جامعة ماركيت مشروعًا امتد فصلًا دراسيًا وشارك فيه نحو 120 طالبًا في الفيزياء البيئية. بحثت إحدى الطالبات كيف تتغير شدة الضوء المنبعث من طحالب مجهرية خلال الليل.",
+      "sections": [
+        {
+          "heading": "ماذا يضيف الزمن إلى الصورة؟",
+          "text": "وثّقت الطالبة مشاهداتها في مقاطع قصيرة وشرحت الظاهرة. تعرض الصورة المفردة لحظة واحدة. ولمقارنة لحظات مختلفة نحتاج إلى معرفة وقت تسجيل كل مقطع."
+        },
+        {
+          "heading": "ارسموا سلسلة افتراضية",
+          "text": "افترضوا أن شدة الضوء كانت ثلاث وحدات عند الثامنة وسبعًا عند التاسعة وخمسًا عند العاشرة. ضعوا الزمن أفقيًا والشدة عموديًا. كانت أعلى قراءة عند التاسعة. هل يمكن أن تكون الشدة قد بلغت قيمة أعلى بين القراءات؟"
+        }
+      ]
+    },
+    "ru": {
+      "title": "Как меняется свечение за ночь? Видеонаблюдения с курса физики в Маркетте",
+      "intro": "Университет Маркетта рассказал о семестровом проекте примерно 120 слушателей курса экологической физики. Одна студентка изучала, как за ночь меняется яркость свечения микроводорослей.",
+      "sections": [
+        {
+          "heading": "Что даёт привязка ко времени",
+          "text": "Студентка сняла короткие видеоролики с наблюдениями и объяснением явления. Отдельное фото показывает лишь один момент. Для сравнения разных моментов важно знать время съёмки каждого фрагмента."
+        },
+        {
+          "heading": "График по условным данным",
+          "text": "Допустим, в восемь часов яркость составила три единицы, в девять семь, а в десять пять. Отложите время по горизонтали, яркость по вертикали. Наибольшее показание получили в девять. Мог ли между измерениями быть более высокий пик?"
+        }
+      ]
+    }
+  },
+  "missouri-sport-access": {
+    "digest": "268217443fd7182773e89e44bc793c7ae6fd87de77766da8eb0d1bddad900804",
+    "revised": "2026-12-22",
+    "en": {
+      "title": "Missouri marks 50 years since its athletics departments merged",
+      "intro": "The University of Missouri is revisiting the 1976–77 season, when it brought women's and men's sports into a single department with shared resources.",
+      "sections": [
+        {
+          "heading": "What an organizational change can tell us",
+          "text": "The university dates the merger to four years after the passage of Title IX, a US law addressing equality in education. Assessing how access to facilities changed would also require records of actual use."
+        },
+        {
+          "heading": "Read a practice schedule",
+          "text": "Imagine two teams sharing 30 hours of gym time. If one receives 18 hours, the other has 12 left. What information about team sizes and time slots would help you assess whether that division is fair?"
+        }
+      ]
+    },
+    "ar": {
+      "title": "جامعة ميزوري تحيي مرور خمسين عامًا على دمج قسمي الرياضة",
+      "intro": "تعود جامعة ميزوري إلى موسم 1976–1977 حين جمعت رياضة النساء ورياضة الرجال في قسم واحد بموارد مشتركة بعد أن كانت إدارتهما منفصلة.",
+      "sections": [
+        {
+          "heading": "ما الذي يكشفه تغيير الإدارة؟",
+          "text": "بحسب الجامعة جاء الدمج بعد أربع سنوات من إقرار الباب التاسع في التشريع الأمريكي المتعلق بالمساواة في التعليم. ولمعرفة كيف تغير الوصول إلى المرافق نحتاج أيضًا إلى سجلات الاستخدام الفعلي."
+        },
+        {
+          "heading": "قراءة جدول التدريب",
+          "text": "تخيّلوا فريقين يتقاسمان ثلاثين ساعة في صالة رياضية. إذا حصل أحدهما على 18 ساعة بقيت للآخر 12 ساعة. ما المعلومات التي تحتاجونها عن حجم الفريقين ومواعيد التدريب لتقييم عدالة التوزيع؟"
+        }
+      ]
+    },
+    "ru": {
+      "title": "Университет Миссури отмечает полвека со дня объединения спортивных отделов",
+      "intro": "Университет Миссури вновь обращается к сезону 1976–1977 годов. Тогда женский и мужской спорт перешли под управление единого отдела с общими ресурсами.",
+      "sections": [
+        {
+          "heading": "О чём говорит реорганизация",
+          "text": "По данным университета, отделы объединили через четыре года после принятия раздела IX американского законодательства о равенстве в образовании. Чтобы выяснить, как изменился доступ к залам, нужны ещё и записи об их использовании."
+        },
+        {
+          "heading": "Читаем расписание тренировок",
+          "text": "Представьте, что двум командам выделили 30 часов в зале. Если одной дали 18 часов, другой осталось 12. Какие сведения о числе игроков и времени занятий помогут оценить справедливость распределения?"
+        }
+      ]
+    }
+  },
+  "georgia-brain-model-grant": {
+    "digest": "465d2444cac0d62d783778e139e8286b3620aa9ce6277eaaf0dbf169e0990139",
+    "revised": "2026-12-22",
+    "en": {
+      "title": "Georgia researchers win funding to study brain folds and injury outcomes",
+      "intro": "The University of Georgia announced a $1,125,000 National Science Foundation award to investigate why similar head impacts can affect people differently.",
+      "sections": [
+        {
+          "heading": "An individual model and an open question",
+          "text": "The team plans to model individual brain structure and activity to examine the role of cortical folds and neural connections. The project is due to start in January 2027 and will train students in engineering, computing and neuroscience."
+        },
+        {
+          "heading": "Grant or conclusion?",
+          "text": "Write a headline limited to what has already happened. Then pose a question about what the model might explain. What would the team have to compare before it could report a research finding?"
+        }
+      ]
+    },
+    "ar": {
+      "title": "منحة لجامعة جورجيا لدراسة صلة طيات الدماغ بنتائج الإصابة",
+      "intro": "أعلنت جامعة جورجيا حصولها على منحة قدرها 1,125,000 دولار من مؤسسة العلوم الوطنية الأمريكية لدراسة اختلاف آثار الصدمات المتشابهة على الرأس من شخص لآخر.",
+      "sections": [
+        {
+          "heading": "نموذج فردي وسؤال مفتوح",
+          "text": "يخطط الفريق لتمثيل بنية الدماغ ونشاطه لدى كل فرد حاسوبيًا لفحص دور طيات القشرة والروابط العصبية. ومن المقرر بدء المشروع في يناير 2027 مع تدريب طلاب في الهندسة والحوسبة وعلوم الأعصاب."
+        },
+        {
+          "heading": "منحة أم استنتاج؟",
+          "text": "اكتبوا عنوانًا يقتصر على ما حدث بالفعل. ثم صوغوا سؤالًا عمّا قد يفسره النموذج. ما الذي يجب على الفريق مقارنته قبل الإعلان عن نتيجة بحثية؟"
+        }
+      ]
+    },
+    "ru": {
+      "title": "Университет Джорджии получил грант на изучение складок коры мозга и последствий травм",
+      "intro": "Университет Джорджии объявил о гранте Национального научного фонда США на 1 125 000 долларов. Учёные хотят выяснить, почему похожие удары по голове могут иметь разные последствия.",
+      "sections": [
+        {
+          "heading": "Индивидуальная модель и открытый вопрос",
+          "text": "Учёные планируют моделировать строение и активность мозга отдельных людей, чтобы изучить роль складок коры и нервных связей. Старт намечен на январь 2027 года. Проект предусматривает обучение студентов инженерных, компьютерных и нейронаучных специальностей."
+        },
+        {
+          "heading": "Грант или вывод?",
+          "text": "Составьте заголовок о том, что уже произошло. Затем задайте вопрос о том, что могла бы объяснить модель. Какие данные понадобится сопоставить, прежде чем сообщать о результате исследования?"
+        }
+      ]
+    }
   }
 }
