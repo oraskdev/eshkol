@@ -1,5 +1,9 @@
 # KitaAlef · Production, content and SEO acceptance
 
+[December 21 · Grade 4 physics, waves and energy](KitaAlef-GRADE-FOUR-PHYSICS-2026-12-21.md) · [Live checks](../content/completion/grade-four-physics-dec21-live.json) · [Eligible coverage](../content/completion/worksheet-eligible-status.json)
+
+Grade 4 physics reached ten distinct worksheets in each difficulty and ten in the union. Of 2,548 eligible difficulty cells, 1,378 meet the target and 1,170 remain open. Keep the 2,287 unmapped pairs in curriculum review.
+
 [December 21 · Dice probability and daily inspection CSV](KitaAlef-DICE-LAB-2026-12-21.md) · [Receipts](../content/completion/dice-lab-dec21-live.json)
 
 Compare two rules for finishing a board game in four languages. All 220 distance checks passed. National super-admins can export the current day’s saved inspection evidence. All ten daily stories remained available in each language. IndexNow acknowledged the four catalog paths with HTTP 200 at 2026-12-21T00:56:22.502Z on the earlier energy lab release. No fresh catalog receipt was observed. Keep 936 paths pending inspection.

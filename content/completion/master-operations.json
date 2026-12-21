@@ -1,7 +1,7 @@
 {
   "specification": "Master Completion, Growth Intelligence & Autonomous Operations, sections 1–26",
-  "verifiedAt": "2026-12-21T03:31:15.406036+00:00",
-  "verifiedRelease": "beb740f6cce523cea060cdb7a862b471c87da62b",
+  "verifiedAt": "2026-12-21T05:18:57.571507+00:00",
+  "verifiedRelease": "5b8e7a010e83383fd36ad46f646e6478d21f569d",
   "worksheetsAutomation": "Automation_e58f29f628588191a7618304ed85e1d5",
   "growthAutomation": "Automation_129a876ce01081918ed3114a92204970",
   "terms": "Coverage pairs without age-matched primary evidence are tracked separately. Public URLs, distinct worked prompts, explanation sections, computer capabilities and provider index membership are different measurements.",
@@ -179,33 +179,17 @@
       "section": "10",
       "requirement": "Worksheet coverage",
       "target": 2548,
-      "verifiedProductionCount": 1374,
-      "remaining": 1174,
-      "qualityVerification": "Grade 6 chemistry has ten distinct URLs in each difficulty and across the union. 337 of 637 eligible pairs reach ten at all levels. 300 cells remain empty.",
+      "verifiedProductionCount": 1378,
+      "remaining": 1170,
+      "qualityVerification": "Grade 4 physics has ten distinct URLs in each difficulty and across the union. 338 of 637 eligible pairs reach ten at all levels. 300 cells remain empty.",
       "dependencies": "age-matched-source-v1 production API",
       "status": "in_progress",
-      "productionEvidence": "content/completion/grade-six-chemistry-dec20-live.json",
-      "nextAction": "Reconcile GitHub, production and the live denominator. Select another single eligible cohort. Keep unmapped pairs separate and verify independent answer and print evidence.",
-      "lastCheckedAt": "2026-12-20T18:56:23.596126+00:00",
+      "productionEvidence": "content/completion/grade-four-physics-dec21-live.json",
+      "nextAction": "Refresh both branches and age-matched-source-v1 before choosing the next eligible pair. Grade 5 physics presently has four URLs in each difficulty. Verify distinct Grade 5 tasks and sources before publication. Retain the 19 general preschool URLs for separate age review.",
+      "lastCheckedAt": "2026-12-21T05:18:57.571507+00:00",
       "inventoryEvidence": "content/completion/worksheet-eligible-status.json",
       "preschoolAudit": {
-        "evidence": "content/completion/grade-five-area-live.json",
-        "decision": "Retain the service denominator. Require cohort evidence for general preschool entries before acceptance.",
         "thresholdChanges": [
-          {
-            "band": "גן 2–3",
-            "subject": "חשיבה מתמטית",
-            "level": "יישום",
-            "apiEntries": 10,
-            "specificEntries": 0
-          },
-          {
-            "band": "גן 2–3",
-            "subject": "מתמטיקה",
-            "level": "יישום",
-            "apiEntries": 15,
-            "specificEntries": 5
-          },
           {
             "band": "גן 3–4",
             "subject": "חשיבה מתמטית",
@@ -219,14 +203,56 @@
             "level": "יישום",
             "apiEntries": 10,
             "specificEntries": 0
+          },
+          {
+            "band": "גן 2–3",
+            "subject": "חשיבה מתמטית",
+            "level": "יישום",
+            "apiEntries": 10,
+            "specificEntries": 0
+          },
+          {
+            "band": "גן 2–3",
+            "subject": "מתמטיקה",
+            "level": "יישום",
+            "apiEntries": 15,
+            "specificEntries": 5
+          }
+        ],
+        "unionThresholdChanges": [
+          {
+            "band": "גן 3–4",
+            "subject": "חשיבה מתמטית",
+            "apiEntries": 13,
+            "specificEntries": 3
+          },
+          {
+            "band": "גן 4–5",
+            "subject": "חשיבה מתמטית",
+            "apiEntries": 10,
+            "specificEntries": 0
+          },
+          {
+            "band": "גן 2–3",
+            "subject": "חשיבה מתמטית",
+            "apiEntries": 10,
+            "specificEntries": 0
+          },
+          {
+            "band": "גן 2–3",
+            "subject": "מתמטיקה",
+            "apiEntries": 15,
+            "specificEntries": 5
           }
         ],
         "excludingGeneral": {
           "total": 2548,
-          "satisfied": 1240,
-          "remaining": 1308,
-          "empty": 382
-        }
+          "satisfied": 1374,
+          "remaining": 1174,
+          "empty": 327
+        },
+        "decision": "Keep published denominator. Require cohort evidence before treating a general preschool entry as accepted.",
+        "evidence": "content/completion/grade-four-physics-dec21-live.json#structuralAudit"
       }
     },
     {
@@ -235,12 +261,12 @@
       "target": "Every printable receives a usable preview, tasks and verified solutions",
       "verifiedProductionCount": null,
       "remaining": "Open until item-level acceptance",
-      "qualityVerification": "Ten Grade 6 chemistry URLs, 40 tasks and worked answers, 20 signed PDF pages, QR destinations, logo and watermark checks. Other cohorts remain open.",
+      "qualityVerification": "Ten Grade 4 physics URLs, 40 tasks and worked answers, 20 signed PDF pages, QR destinations, logo and watermark checks. Other cohorts remain open.",
       "dependencies": "Protected QA sessions and print receipts",
       "status": "in_progress",
-      "productionEvidence": "content/completion/grade-six-chemistry-dec20-live.json",
+      "productionEvidence": "content/completion/grade-four-physics-dec21-live.json",
       "nextAction": "Review the next eligible cohort, including individual print checks and worked answers.",
-      "lastCheckedAt": "2026-12-20T18:56:23.596126+00:00"
+      "lastCheckedAt": "2026-12-21T05:18:57.571507+00:00"
     },
     {
       "section": "12",
@@ -530,25 +556,25 @@
     },
     "lessons": {
       "target": 2000,
-      "verifiedProductionCount": 2069,
+      "verifiedProductionCount": 2071,
       "remaining": 0,
       "qualityVerification": "Each new lesson links to three investigations.",
       "dependencies": "Verified educational resources",
       "status": "met",
-      "productionEvidence": "content/completion/grade-six-chemistry-dec20-live.json",
+      "productionEvidence": "content/completion/grade-four-physics-dec21-live.json",
       "nextAction": "Verify current production and complete remaining educational scope",
-      "lastCheckedAt": "2026-12-20T18:56:23.596126+00:00"
+      "lastCheckedAt": "2026-12-21T05:18:57.571507+00:00"
     },
     "worksheets": {
       "target": 5000,
-      "verifiedProductionCount": 5944,
+      "verifiedProductionCount": 5950,
       "remaining": 0,
-      "qualityVerification": "Three new Grade 6 chemistry printables with 12 staged tasks. Existing URLs preserved.",
+      "qualityVerification": "Six new Grade 4 physics printables with 24 staged tasks. Existing URLs preserved.",
       "dependencies": "Verified educational resources",
       "status": "met",
-      "productionEvidence": "content/completion/grade-six-chemistry-dec20-live.json",
+      "productionEvidence": "content/completion/grade-four-physics-dec21-live.json",
       "nextAction": "Verify current production and complete remaining educational scope",
-      "lastCheckedAt": "2026-12-20T18:56:23.596126+00:00"
+      "lastCheckedAt": "2026-12-21T05:18:57.571507+00:00"
     },
     "toolsAndGames": {
       "target": 300,
@@ -607,14 +633,14 @@
     },
     "publicPagesExcludingNews": {
       "target": 9600,
-      "verifiedProductionCount": 10908,
+      "verifiedProductionCount": 10916,
       "remaining": 0,
-      "qualityVerification": "Editorial acceptance count. Three new worksheets, one lesson and one Grade 6 chemistry catalog checked on production.",
+      "qualityVerification": "Editorial acceptance count. Six new worksheets, two lessons and one Grade 4 physics catalog checked on production.",
       "dependencies": "Verified educational resources",
       "status": "met",
-      "productionEvidence": "content/completion/grade-six-chemistry-dec20-live.json",
+      "productionEvidence": "content/completion/grade-four-physics-dec21-live.json",
       "nextAction": "Verify current production and complete remaining educational scope",
-      "lastCheckedAt": "2026-12-20T18:56:23.596126+00:00"
+      "lastCheckedAt": "2026-12-21T05:18:57.571507+00:00"
     },
     "reviewedIntents": {
       "target": 824,
@@ -672,7 +698,7 @@
       "lastCheckedAt": "2026-12-20T01:12:37.722955+00:00"
     }
   },
-  "deployment": "dep-dck94l0n74is739rdu6g",
+  "deployment": "dep-dckamk49v7es73be00n0",
   "automationReceipts": [
     {
       "id": "Automation_e58f29f628588191a7618304ed85e1d5",
@@ -2939,7 +2965,7 @@
       "/en/stock-market-for-kids/charts",
       "/ru/stock-market-for-kids/charts"
     ],
-    "nextAction": "Carry 936 activeInspectionPaths from content/completion/dice-lab-dec21-live.json through the existing capped inspection workflow. Prioritize the four catalogs, four dice editions and high-impression pages with few clicks. Keep 16 unavailable URLs separate."
+    "nextAction": "Carry 945 activeInspectionPaths from content/completion/grade-four-physics-dec21-live.json in the existing capped URL Inspection job. Preserve source holds, recheck GA4, Bing, live national views and recrawl evidence."
   },
   "pairLabVerification": {
     "verifiedAt": "2026-12-14T15:26:19.661567+00:00",
@@ -3793,5 +3819,14 @@
     "pendingInspectionCount": 936,
     "sourceHolds": "content/completion/dice-lab-dec21-live.json#sourceHolds",
     "nextDay": "content/completion/dice-lab-dec21-live.json#leadsForReviewOnlyDec22"
+  },
+  "gradeFourPhysicsVerification": {
+    "verifiedAt": "2026-12-21T05:18:57.571507+00:00",
+    "release": "5b8e7a010e83383fd36ad46f646e6478d21f569d",
+    "report": "docs/KitaAlef-GRADE-FOUR-PHYSICS-2026-12-21.md",
+    "evidence": "content/completion/grade-four-physics-dec21-live.json",
+    "snapshot": "content/completion/worksheet-eligible-status.json",
+    "remainingCells": 1170,
+    "pendingInspectionFile": "content/completion/grade-four-physics-dec21-live.json#activeInspectionPaths"
   }
 }
