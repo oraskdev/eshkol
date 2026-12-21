@@ -110,6 +110,13 @@ export async function Archive({
           </label>
           <button>{t("חיפוש")}</button>
         </form>
+        {channel === "news" && rows.length > 0 && (
+          <p>
+            <a href="#news-results">
+              {q ? t("דילוג לתוצאות בחדשות") : t("דילוג לכתבות האחרונות")}
+            </a>
+          </p>
+        )}
         {channel === "news" && activities.map(activity =>
           rows.some(row => row.slug === activity.slug) && (
             <p key={activity.slug}>
@@ -122,6 +129,11 @@ export async function Archive({
         {channel === "news" && !q && <CountingReaders locale={t.locale} showStory={rows.some(row => row.slug === countingStory)} />}
         {channel === "news" && !q && <ShelfSample locale={t.locale} showStory={rows.some(row => row.slug === censusStory)} />}
         {t.locale === "he" && !q && !category && <FamilyLinks />}
+        {channel === "news" && rows.length > 0 && (
+          <h2 id="news-results" tabIndex={-1} style={{ scrollMarginTop: "7rem" }}>
+            {q ? t("תוצאות בחדשות") : t("כתבות מהחדשה לישנה")} <bdi>({rows.length})</bdi>
+          </h2>
+        )}
         {overview
           ? Object.entries(categories).map(([key, [name]]) => {
               const recent = rows.filter((r) => r.category === key).slice(0, 3);
