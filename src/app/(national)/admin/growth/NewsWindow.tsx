@@ -65,8 +65,16 @@ function EditionGaps({ gaps }: Pick<EditionReport, "gaps">) {
 }
 
 export function PreviousEditions({ report }: { report: EditionReport }) {
+  const published = report.previous.reduce((sum, day) => sum + day.published, 0);
+  const complete = report.previous.reduce((sum, day) => sum + day.complete, 0);
+  const oldestGap = report.previous.filter(day => day.complete < day.published).at(-1);
   return <details className="daily-editions">
     <summary>שבעת הימים הקודמים · תרגומים להשלמה או לבדיקה {report.outstanding}</summary>
+    <h4>כתבות ייחודיות בשבוע האחרון</h4>
+    <p>כתבות שפורסמו {published} · בכל ארבע השפות {complete} · כתבות לבדיקה {published - complete}</p>
+    <p>ימים ללא פרסום {report.previous.filter(day => !day.published).length}
+      {oldestGap && <> · המועד המוקדם ביותר עם תרגומים לבדיקה <time dateTime={oldestGap.date} dir="ltr">{oldestGap.date.split("-").reverse().join("/")}</time></>}
+    </p>
     <p>כל שורה מתייחסת ליום הפרסום בישראל. הספירה נבדקת מחדש מול הנוסח העדכני. יום ללא כתבות אינו יוצר פער תרגום.</p>
     <p>
       <a href={"/admin/growth/export?report=news-week&day="+report.date} download>הורדת דוח שבעת הימים המלאים לפי יום ושפה בקובץ CSV</a>

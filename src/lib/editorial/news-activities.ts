@@ -3,6 +3,15 @@ import type { Locale } from "../i18n/config";
 // Expose a link only after matching its public story in the requested language.
 export const activities = [
   {
+    slug: "fromkin-archive-proposals", anchor: "archive-lab",
+    title: {
+      he: "ראיות היסטוריות · מה מלמדים עצומה, פרוטוקול ויומן פתיחה?",
+      en: "Historical evidence · Do the petition, minutes and opening log agree?",
+      ar: "الأدلة التاريخية · هل تتفق العريضة والمحضر وسجلّ الفتح؟",
+      ru: "Исторические свидетельства · Совпадают ли петиция, протокол и журнал?",
+    },
+  },
+  {
     slug: "york-first-customer-pilot", anchor: "booking-lab",
     title: {
       he: "שימוש חוזר · איך מודדים חזרה להזמנת חדר לימוד?",
