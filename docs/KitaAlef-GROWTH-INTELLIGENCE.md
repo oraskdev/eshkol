@@ -1,5 +1,9 @@
 # KitaAlef Growth Intelligence — implementation and acceptance
 
+[December 21 · Repeat bookings and weekly news gaps](KitaAlef-BOOKING-LAB-2026-12-21.md) · [Receipts](../content/completion/booking-lab-dec21-live.json)
+
+PR #703 shipped on 704a2022c2. The four York pilot editions now include a repeat booking activity. All 720 live comparisons and 28 localized activity searches passed. Each language retained all ten reports. IndexNow acknowledged the four catalog paths with HTTP 200 at 2026-12-21T00:56:22.502Z on the earlier energy lab release. No fresh catalog receipt was observed. Keep 945 URLs pending inspection.
+
 [December 21 · Sampling bias and current inspection evidence](KitaAlef-SURVEY-LAB-2026-12-21.md) · [Receipts](../content/completion/survey-lab-dec21-live.json)
 
 PR #701 shipped on 5b9b394401. The four groundwater editions now include a sampling bias activity. All 540 live comparisons and 24 localized activity searches passed. Each language retained all ten reports. IndexNow acknowledged the four catalog paths with HTTP 200 at 2026-12-21T00:56:22.502Z on the earlier energy lab release. No fresh catalog receipt was observed. Keep 945 URLs pending inspection.
