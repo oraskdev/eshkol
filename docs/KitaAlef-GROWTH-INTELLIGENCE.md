@@ -1,5 +1,9 @@
 # KitaAlef Growth Intelligence — implementation and acceptance
 
+[December 21 · Pixel storage and news inspection priorities](KitaAlef-PIXEL-LAB-2026-12-21.md) · [Receipts](../content/completion/pixel-lab-dec21-live.json)
+
+PR #695 shipped on ca9b705ed0. The four computing history editions now include an icon storage activity. All 320 live calculations and 12 localized activity searches passed. Each language retained all ten reports. IndexNow acknowledged the four catalog paths with HTTP 200 at 2026-12-21T00:56:22.502Z on the earlier energy lab release. No fresh catalog receipt was observed. Keep 945 URLs pending inspection.
+
 [December 21 · Dice probability and daily inspection CSV](KitaAlef-DICE-LAB-2026-12-21.md) · [Receipts](../content/completion/dice-lab-dec21-live.json)
 
 Compare two rules for finishing a board game in four languages. All 220 distance checks passed. National super-admins can export the current day’s saved inspection evidence. All ten daily stories remained available in each language. IndexNow acknowledged the four catalog paths with HTTP 200 at 2026-12-21T00:56:22.502Z on the earlier energy lab release. No fresh catalog receipt was observed. Keep 936 paths pending inspection.

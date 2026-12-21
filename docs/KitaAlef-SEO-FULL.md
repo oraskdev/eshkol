@@ -1,5 +1,9 @@
 # KitaAlef · Production, content and SEO acceptance
 
+[December 21 · Pixel storage and news inspection priorities](KitaAlef-PIXEL-LAB-2026-12-21.md) · [Receipts](../content/completion/pixel-lab-dec21-live.json)
+
+PR #695 shipped on ca9b705ed0. The four computing history editions now include an icon storage activity. All 320 live calculations and 12 localized activity searches passed. Each language retained all ten reports. IndexNow acknowledged the four catalog paths with HTTP 200 at 2026-12-21T00:56:22.502Z on the earlier energy lab release. No fresh catalog receipt was observed. Keep 945 URLs pending inspection.
+
 [December 21 · Grade 4 physics, waves and energy](KitaAlef-GRADE-FOUR-PHYSICS-2026-12-21.md) · [Live checks](../content/completion/grade-four-physics-dec21-live.json) · [Eligible coverage](../content/completion/worksheet-eligible-status.json)
 
 Grade 4 physics reached ten distinct worksheets in each difficulty and ten in the union. Of 2,548 eligible difficulty cells, 1,378 meet the target and 1,170 remain open. Keep the 2,287 unmapped pairs in curriculum review.
