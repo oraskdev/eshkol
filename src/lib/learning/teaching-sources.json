@@ -19165,5 +19165,35 @@
     "url": "https://tealearn.tea.texas.gov/standards/teks-guide/S.6.6.B/2111",
     "checkedAt": "2026-12-20",
     "sourceSha256": "260be8cdd018fd290ebe9bb5715129ccc34577be9d31c37269f39ae3f63faad0"
+  },
+  {
+    "lesson": "waves-crest-spacing",
+    "sheets": [
+      "physics4-peaks",
+      "physics4-amplitude",
+      "physics4-float"
+    ],
+    "issuer": "New Jersey Department of Education",
+    "title": "Grade 4 Physical Science · 4-PS4-1",
+    "scope": "משרעת, אורך גל ותנועה של חפצים בהשפעת גלים. המקור משמש להתאמת הגיל והתוכן. הנתונים בדפי העבודה הם דוגמאות לימודיות מקוריות.",
+    "printLabel": "NJ Grade 4, 4-PS4-1",
+    "url": "https://www.nj.gov/education/standards/science/2026/kto5/4.shtml",
+    "checkedAt": "2026-12-21",
+    "sourceSha256": "419f78a40b707633e113bd9a9a7f3a4d07fb63267b3085317abaa01b5c058156"
+  },
+  {
+    "lesson": "motion-energy-evidence",
+    "sheets": [
+      "physics4-cart",
+      "physics4-collision",
+      "physics4-warmth"
+    ],
+    "issuer": "New Jersey Department of Education",
+    "title": "Grade 4 Physical Science · 4-PS3-1, 4-PS3-2, 4-PS3-3",
+    "scope": "מהירות ואנרגיית תנועה, מעבר חום והתנגשויות. המקור משמש להתאמת הגיל והתוכן. הנתונים בדפי העבודה הם דוגמאות לימודיות מקוריות.",
+    "printLabel": "NJ Grade 4, 4-PS3-1, 4-PS3-2, 4-PS3-3",
+    "url": "https://www.nj.gov/education/standards/science/2026/kto5/4.shtml",
+    "checkedAt": "2026-12-21",
+    "sourceSha256": "419f78a40b707633e113bd9a9a7f3a4d07fb63267b3085317abaa01b5c058156"
   }
 ]
