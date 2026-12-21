@@ -3,6 +3,15 @@ import type { Locale } from "../i18n/config";
 // Expose a link only after matching its public story in the requested language.
 export const activities = [
   {
+    slug: "york-first-customer-pilot", anchor: "booking-lab",
+    title: {
+      he: "שימוש חוזר · איך מודדים חזרה להזמנת חדר לימוד?",
+      en: "Repeat bookings · How long should we wait for a second booking?",
+      ar: "تكرار الحجز · كم ننتظر لقياس العودة إلى حجز غرفة للدراسة؟",
+      ru: "Повторные бронирования · Сколько дней наблюдать за участниками?",
+    },
+  },
+  {
     slug: "groundwater-plan-representation", anchor: "survey-lab",
     title: {
       he: "הטיית מדגם · האם תוצאות סקר המים מייצגות את כל היישוב?",

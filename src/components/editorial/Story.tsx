@@ -1,3 +1,4 @@
+import { BookingLab } from "./BookingLab";
 import { SurveyLab } from "./SurveyLab";
 import { LibraryLab } from "./LibraryLab";
 import { DeliveryLab } from "./DeliveryLab";
@@ -205,6 +206,7 @@ export async function Story({
             <p>{s.text}</p>
           </section>
         ))}
+        {channel === "news" && slug === "york-first-customer-pilot" && <BookingLab locale={t.locale} />}
         {channel === "news" && slug === "groundwater-plan-representation" && <SurveyLab locale={t.locale} />}
         {channel === "news" && slug === "ecu-plain-language-oversight" && <LibraryLab locale={t.locale} />}
         {channel === "news" && slug === "wisconsin-supplier-pitch" && <DeliveryLab locale={t.locale} />}

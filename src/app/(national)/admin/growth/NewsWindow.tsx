@@ -68,6 +68,10 @@ export function PreviousEditions({ report }: { report: EditionReport }) {
   return <details className="daily-editions">
     <summary>שבעת הימים הקודמים · תרגומים להשלמה או לבדיקה {report.outstanding}</summary>
     <p>כל שורה מתייחסת ליום הפרסום בישראל. הספירה נבדקת מחדש מול הנוסח העדכני. יום ללא כתבות אינו יוצר פער תרגום.</p>
+    <p>
+      <a href={"/admin/growth/export?report=news-week&day="+report.date} download>הורדת דוח שבעת הימים המלאים לפי יום ושפה בקובץ CSV</a>
+      <br />הקובץ כולל גם ימים ללא פרסום. מספר הכתבות והפער ליעד הכתבות חוזרים בכל שפה. לסיכום שבועי של כתבות יש לבחור שפה אחת בלבד.
+    </p>
     <h4>עמידה ביעד לפי שפה</h4>
     <p>הפער ליעד הוא סכום החוסרים היומיים ביחס ל־{dailyNewsTarget} כתבות בכל שפה. הספירה לבדיקה כוללת רק תרגומים חסרים או לא מעודכנים של כתבות קיימות. אין לחבר את שני המספרים.</p>
     <ul className="growth-bars weekly-languages" aria-label="פרסום לפי שפה בשבעת הימים המלאים">

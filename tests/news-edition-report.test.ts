@@ -1,3 +1,4 @@
+import { BookingLab } from "../src/components/editorial/BookingLab";
 import { SurveyLab } from "../src/components/editorial/SurveyLab";
 import { LibraryLab } from "../src/components/editorial/LibraryLab";
 import { DeliveryLab } from "../src/components/editorial/DeliveryLab";
@@ -96,6 +97,7 @@ it("keeps corrected stories in their original Israel day for seven full days", a
   expect(report.missingCopies).toBe(3);
   expect(report.pace.completed.map(d=>d.count)).toEqual(report.previous.map(d=>d.published));
   const html = renderToStaticMarkup(createElement(PreviousEditions,{report}));
+  expect(html).toContain("report=news-week&amp;day=2026-12-20");
   expect(html).toContain("/news/" + revised.slug);
   expect(html).not.toMatch(/private|too-old|\/news\/today|תיקון<\/a>/);
   await prisma.publication.update({where:{slug:revised.slug}, data:{intro:revised.intro}});
@@ -408,4 +410,18 @@ it("shows the water survey limits and worked counterexample before hydration", (
   }
   expect(editionRevision("groundwater-plan-representation", null)).toBe("2026-12-21");
   expect(editionRevision("groundwater-plan-representation", "2026-12-22")).toBe("2026-12-22");
+});
+
+it("renders a complete seven-day booking example and the zero versus pending case before hydration", () => {
+  for (const locale of LOCALES) {
+    const html = renderToStaticMarkup(createElement(BookingLab, {locale}));
+    expect(html.match(/disabled=""/g)).toHaveLength(3);
+    expect(html.match(/<li>/g)).toHaveLength(3);
+    expect(html).toContain("6 / 10");
+    expect(html).toContain("60%");
+    expect(html).toContain("55%");
+    expect(html).toMatch(/\s0%/);
+  }
+  expect(editionRevision("york-first-customer-pilot", null)).toBe("2026-12-21");
+  expect(editionRevision("york-first-customer-pilot", "2026-12-22")).toBe("2026-12-22");
 });
