@@ -1,0 +1,17 @@
+.lab { scroll-margin-block-start: 7rem; margin-block: 1.5rem; padding: clamp(.6rem,2vw,1.4rem); border: 1px solid #a2bac3; border-radius: 1rem; color: #153552; background: #fafcfc; overflow-wrap: anywhere; line-height: 1.6; }
+.lab h2 { margin-top: 0; color: inherit; }
+.lab label { display: flex; align-items: center; flex-wrap: wrap; gap: .6rem; font-weight: bold; }
+.lab select { padding: .5rem 1rem; border: 1px solid #3e697f; border-radius: .4rem; font: inherit; min-height: 44px; color: #153552; background: white; }
+.lab output { display: grid; gap: .55rem; margin-block: 1rem; }
+.lab output span { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: .25rem; border-inline-start: .25rem solid #00675f; padding: .55rem .75rem; background: #e2f5ef; }
+.lab output bdi { font-weight: bold; font-variant-numeric: tabular-nums; }
+.lab table { table-layout: fixed; width: 100%; max-width: 28rem; border-collapse: collapse; margin: 1rem auto; }
+.lab caption { text-align: start; padding-block-end: .6rem; }
+.lab :is(td,th) { font: bold clamp(.78rem,3.6vw,1.05rem)/2.1 Arial,sans-serif; text-align: center; padding: 0; border: 1px solid #a4bcc4; }
+.lab thead { background: #dbeafa; color: #173e7f; }
+.lab tbody th { background: #fbe4df; color: #852e24; }
+.lab [data-result="hit"] { color: white; background: #00675f; }
+.lab [data-result="past"] { background: #d9f2eb; }
+.lab details { border-top: 1px solid #b2c7d2; }
+.lab summary { padding-block: .8rem; color: #065e56; cursor: pointer; font-weight: bold; }
+.lab :focus-visible { outline: 3px solid #164da3; outline-offset: 3px; }

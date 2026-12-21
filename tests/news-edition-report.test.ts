@@ -1,3 +1,4 @@
+import { DiceLab } from "@/components/editorial/DiceLab";
 import { EnergyLab } from "@/components/editorial/EnergyLab";
 import { editionRevision } from "@/lib/editorial/news-editions";
 import { newsInspections, editionInspections, editionTiming } from "../src/lib/growth/news-inspections";
@@ -289,4 +290,27 @@ it("ships the same overnight energy problems and unit source without requiring h
   }
   expect(editionRevision("colombia-student-microgrid", null)).toBe("2026-12-21");
   expect(editionRevision("colombia-student-microgrid", "2026-12-22")).toBe("2026-12-22");
+});
+
+it("offers a daily export only when the dashboard has inspection rows", async () => {
+  await prisma.publication.create({data:story(countingStory)});
+  const daily = await newsEditionReport(now);
+  const rows = await editionInspections(daily);
+  const view = (data:typeof rows|null) => renderToStaticMarkup(createElement(EditionInspections,{rows:data,day:daily.date}));
+  expect(view(rows)).toContain("/admin/growth/export?report=news-editions&amp;day=2026-12-20");
+  expect(view([])).not.toContain("export?");
+  expect(view(null)).not.toContain("export?");
+});
+
+it("explains both dice rules in all editions without requiring scripts", () => {
+  for (const locale of LOCALES) {
+    const html = renderToStaticMarkup(createElement(DiceLab,{locale}));
+    expect(html.match(/data-result="hit"/g)).toHaveLength(6);
+    expect(html.match(/data-result="past"/g)).toHaveLength(15);
+    expect(html).toContain("21/36 − 15/36 = 6/36");
+    expect(html).toContain("6/36 − 5/36 = 1/36");
+    expect(html.match(/scope="row"/g)).toHaveLength(6);
+    expect(html.match(/scope="col"/g)).toHaveLength(6);
+  }
+  expect(editionRevision("missouri-game-reconstructions", null)).toBe("2026-12-21");
 });

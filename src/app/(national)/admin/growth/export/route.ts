@@ -1,3 +1,5 @@
+import { newsEditionReport } from "@/lib/growth/news-edition-report";
+import { editionInspections } from "@/lib/growth/news-inspections";
 import { navigationSection, publicNavigation, previewMetric, publicPreviewEvents } from "@/lib/growth/navigation";
 import { growthPeriod } from "@/lib/growth/period";
 import { requireZone } from "@/lib/auth/session";
@@ -14,6 +16,26 @@ export async function GET(request: Request) {
   const auth=await requireZone("admin");
   if(!auth.isSuperAdmin) return new Response("Forbidden",{status:403,headers:{"Cache-Control":"private, no-store"}});
   const q=new URL(request.url).searchParams;
+  if (q.get("report") === "news-editions") {
+    const headers = { "Cache-Control":"private, no-store", "X-Robots-Tag":"noindex" };
+    // Report only today's public editions. Reject stale dashboard links after midnight in Israel.
+    if (Array.from(q.keys()).some(key => key !== "report" && key !== "day") ||
+        q.getAll("report").length !== 1 || q.getAll("day").length !== 1)
+      return new Response("Invalid edition request", { status:400, headers });
+    try {
+      const report = await newsEditionReport(new Date());
+      if (q.get("day") !== report.date)
+        return new Response("Refresh the daily news report", { status:409, headers });
+      const rows = await editionInspections(report);
+      return csv([
+        ["jerusalem_day","language","public_path","updated_utc","revision_date","checked_utc","crawl_utc","evidence_timing","stored_result","timing_note"],
+        ...rows.map(row => [report.date, row.locale, row.path, row.updated, row.revised ?? "",
+          row.checked ?? "", row.crawl ?? "", row.group, row.status, row.timing ?? ""]),
+      ], "news-editions-"+report.date);
+    } catch {
+      return new Response("Edition records unavailable", { status:503, headers });
+    }
+  }
   const period=growthPeriod(Object.fromEntries(q));
   const {days,since,until}=period;
   if(period.invalid)return new Response("Invalid date range",{status:400,headers:{"Cache-Control":"private, no-store"}});

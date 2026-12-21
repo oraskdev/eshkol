@@ -1,3 +1,4 @@
+import notices from "../content/news/education-notices.json";
 import {it,expect,vi} from "vitest";
 import {afterAll, beforeEach} from "vitest";
 import {prisma, resetDb} from "./helpers";
@@ -27,4 +28,52 @@ it("restricts national navigation exports and publishes only eligible route tota
   const csv=await r.text();
   expect(csv.split("\r\n").slice(1)).toEqual([[start,dest,5,from,to].map(v=>'"'+v+'"').join(",")]);
   expect((await (await req(period+"&origin=games")).text()).split("\r\n")).toHaveLength(1);
+},30000);
+
+it("exports only current public editions and saved timing after Jerusalem midnight",async()=>{
+  role.isSuperAdmin=true;
+  const base="https://kitaalef.test/admin/growth/export?report=news-editions&day=";
+  const get=(date:string)=>GET(new Request(base+date));
+  const now=new Date("2026-12-20T22:04:00Z");
+  vi.useFakeTimers({toFake:["Date"]});
+  vi.setSystemTime(now);
+  const network=vi.spyOn(globalThis,"fetch").mockRejectedValue(new Error("Provider call"));
+  try {
+    const {slug,title,intro,sections,resource}=notices.find(n=>n.slug==="missouri-game-reconstructions")!;
+    const row={slug,title,intro,sections,resource,publishedAt:new Date("2026-12-20T22:00Z"),updatedAt:now,
+      status:"PUBLISHED",origin:"test",category:"education",channel:"news",evidence:[],version:"1"};
+    expect((await get("2026-12-20")).status).toBe(409);
+    expect((await get("2026-12-21&day=2026-12-20")).status).toBe(400);
+    expect((await (await get("2026-12-21")).text()).split("\r\n")).toHaveLength(1);
+    await prisma.publication.createMany({data:[
+      row,{...row,slug:"private-example",status:"DRAFT"},{...row,slug:"yesterday",publishedAt:new Date(+row.publishedAt-1)},
+      {...row,slug:"future",publishedAt:new Date(+now+1)},{...row,slug:"../../classroom"},
+    ]});
+    const path="/news/"+slug;
+    await prisma.seoUrlStatus.create({data:{section:"news",path,url:"https://kitaalef.com"+path,inspectedAt:now,
+      verdict:"ERROR",googleCanonical:"https://kitaalef.com/private-example",lastCrawlAt:new Date(+now-1000)}});
+    const result=await get("2026-12-21");
+    expect(result.status).toBe(200);
+    expect(result.headers.get("cache-control")).toContain("no-store");
+    expect(result.headers.get("x-robots-tag")).toBe("noindex");
+    expect(result.headers.get("content-disposition")).toContain("news-editions-2026-12-21.csv");
+    const body=await result.text();
+    expect(body.split("\r\n")).toHaveLength(5);
+    expect(body).toContain('"he","'+path+'"');
+    expect(body).toContain('"'+now.toISOString()+'","","failed"');
+    expect(body.match(/"missing"/g)).toHaveLength(3);
+    expect(body).not.toMatch(/private-example|classroom|yesterday|future/);
+    await prisma.publication.update({where:{slug},data:{intro:"תיקון",title:"=UNSAFE()"}});
+    const corrected=await (await get("2026-12-21")).text();
+    expect(corrected.split("\r\n")).toHaveLength(2);
+    expect(corrected).not.toMatch(/UNSAFE|\/en\/news/);
+    expect(network).not.toHaveBeenCalled();
+    vi.spyOn(prisma.publication,"findMany").mockRejectedValueOnce(new Error("private database error"));
+    const failed=await get("2026-12-21");
+    expect(failed.status).toBe(503);
+    expect(failed.headers.get("content-disposition")).toBeNull();
+    expect(await failed.text()).not.toContain("database");
+  } finally {
+    vi.useRealTimers();vi.restoreAllMocks();role.isSuperAdmin=false;
+  }
 },30000);
