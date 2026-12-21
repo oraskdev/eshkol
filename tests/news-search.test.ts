@@ -44,3 +44,21 @@ it("locates Wi-Fi activities with a keyboard space or a nonbreaking hyphen", () 
   }
   expect(matchNews(report, "he", "wifi")).toBeNull();
 });
+
+it("finds the localized lab link only for a valid edition of the matching report", () => {
+  for (const [slug, he, en, ar, ru] of [
+    ["canada-computing-collections", "אִחְסוּן תמונות", "IMAGE storage", "تخزين الصور", "хранение изображений"],
+    ["missouri-game-reconstructions", "שתי קוביות", "probability with two dice", "بحجري نرد", "два кубика"],
+    ["colombia-student-microgrid", "מחשבון אנרגיה", "energy calculator", "حاسبة الطاقة", "калькулятор энергии"],
+  ]) {
+    const report = originals.find(x => x.slug === slug)!;
+    for (const [language, query] of [["he", he], ["en", en], ["ar", ar], ["ru", ru]] as const) {
+      expect(matchNews(report, language, query)?.intro).toContain("·");
+      expect(matchNews(row, language, query)).toBeNull();
+      if (language !== "he") {
+        expect(matchNews({ ...report, intro: "תיקון" }, language, query)).toBeNull();
+        expect(matchNews(report, language, he)).toBeNull();
+      }
+    }
+  }
+});

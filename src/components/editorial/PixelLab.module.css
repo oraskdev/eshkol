@@ -1,0 +1,17 @@
+.lab { scroll-margin-block-start: 7rem; margin-block: 1.5rem; padding: clamp(.65rem,2vw,1.4rem); border: 1px solid #a2bac3; border-radius: 1rem; background: #f8fbfc; color: #153552; overflow-wrap: anywhere; line-height: 1.6; }
+.lab h2 { margin-top: 0; color: inherit; }
+.codes, .controls, .lab label, .lab output span { display: flex; flex-wrap: wrap; align-items: center; gap: .55rem; }
+.codes { justify-content: center; }
+.codes bdi { background: #ddeaf7; font: bold 1.1rem/2 monospace; padding-inline: .65rem; border-radius: .35rem; }
+.controls { gap: 1rem; }
+.lab label { flex: 1 1 15rem; font-weight: bold; justify-content: space-between; }
+.lab select { min-height: 44px; padding: .4rem .75rem; border: 1px solid #416680; border-radius: .4rem; font: inherit; color: inherit; background: white; }
+.lab output { display: grid; gap: .35rem; margin-block: 1rem; font-variant-numeric: tabular-nums; }
+.lab output span { padding: .55rem .7rem; justify-content: space-between; background: #e6eff7; }
+.lab output span:last-child { background: #d7f3ea; border-inline-start: .25rem solid #00675f; font-weight: bold; }
+.lab summary { padding-block: .8rem; color: #065e56; cursor: pointer; font-weight: bold; }
+.lab :focus-visible { outline: 3px solid #164da3; outline-offset: 3px; }
+@media print {
+  .lab details::details-content { content-visibility: visible; }
+  .lab output, .lab details { break-inside: avoid; }
+}
