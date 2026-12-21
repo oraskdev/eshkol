@@ -1,3 +1,4 @@
+import { LibraryLab } from "./LibraryLab";
 import { DeliveryLab } from "./DeliveryLab";
 import { PixelLab } from "./PixelLab";
 import { editionRevision, modifiedDate, editionsFor, newsAuthor, newsCopy } from "@/lib/editorial/news-editions";
@@ -203,6 +204,7 @@ export async function Story({
             <p>{s.text}</p>
           </section>
         ))}
+        {channel === "news" && slug === "ecu-plain-language-oversight" && <LibraryLab locale={t.locale} />}
         {channel === "news" && slug === "wisconsin-supplier-pitch" && <DeliveryLab locale={t.locale} />}
         {channel === "news" && slug === "canada-computing-collections" && <PixelLab locale={t.locale} />}
         {channel === "news" && slug === "missouri-game-reconstructions" && <DiceLab locale={t.locale} />}

@@ -3,6 +3,15 @@ import type { Locale } from "../i18n/config";
 // Expose a link only after matching its public story in the requested language.
 export const activities = [
   {
+    slug: "ecu-plain-language-oversight", anchor: "library-lab",
+    title: {
+      he: "קריאה ביקורתית · מה נשמט בתקציר של כללי הספרייה?",
+      en: "Critical reading · What changed in the library rules?",
+      ar: "القراءة النقدية · ما الذي تغيّر في قواعد المكتبة؟",
+      ru: "Критическое чтение · Что изменилось в правилах библиотеки?",
+    },
+  },
+  {
     slug: "wisconsin-supplier-pitch", anchor: "delivery-lab",
     title: {
       he: "ממוצע ואחוזים · איזה ספק עומד בזמני המשלוח?",

@@ -63,6 +63,17 @@ it("exports only current public editions and saved timing after Jerusalem midnig
     expect(body).toContain('"'+now.toISOString()+'","","failed"');
     expect(body.match(/"missing"/g)).toHaveLength(3);
     expect(body).not.toMatch(/private-example|classroom|yesterday|future/);
+    const lines = body.split("\r\n");
+    expect(lines[0]).toMatch(/"canonical_choice"$/);
+    expect(lines.slice(1).every(line => line.endsWith('"unknown"'))).toBe(true);
+    await prisma.seoUrlStatus.createMany({data:["en","ar"].map(language => ({
+      section:"news", path:"/"+language+path, url:"https://kitaalef.com/"+language+path, inspectedAt:now, verdict:"PASS",
+      googleCanonical:language === "en" ? "https://kitaalef.com/en"+path : "https://example.org/never-export",
+    }))});
+    const refreshed=await (await get("2026-12-21")).text();
+    expect(refreshed).toMatch(/"en","\/en\/news\/[^\r\n]+"same"$/m);
+    expect(refreshed).toMatch(/"ar","\/ar\/news\/[^\r\n]+"different"$/m);
+    expect(refreshed).not.toMatch(/never-export|private-example|https:/);
     await prisma.publication.update({where:{slug},data:{intro:"תיקון",title:"=UNSAFE()"}});
     const corrected=await (await get("2026-12-21")).text();
     expect(corrected.split("\r\n")).toHaveLength(2);

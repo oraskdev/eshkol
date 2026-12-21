@@ -28,9 +28,9 @@ export async function GET(request: Request) {
         return new Response("Refresh the daily news report", { status:409, headers });
       const rows = await editionInspections(report);
       return csv([
-        ["jerusalem_day","language","public_path","updated_utc","revision_date","checked_utc","crawl_utc","evidence_timing","stored_result","timing_note"],
+        ["jerusalem_day","language","public_path","updated_utc","revision_date","checked_utc","crawl_utc","evidence_timing","stored_result","timing_note","canonical_choice"],
         ...rows.map(row => [report.date, row.locale, row.path, row.updated, row.revised ?? "",
-          row.checked ?? "", row.crawl ?? "", row.group, row.status, row.timing ?? ""]),
+          row.checked ?? "", row.crawl ?? "", row.group, row.status, row.timing ?? "", row.canonical]),
       ], "news-editions-"+report.date);
     } catch {
       return new Response("Edition records unavailable", { status:503, headers });
