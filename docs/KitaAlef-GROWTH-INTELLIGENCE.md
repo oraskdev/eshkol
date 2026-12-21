@@ -1,5 +1,9 @@
 # KitaAlef Growth Intelligence — implementation and acceptance
 
+[December 21 · Comparing rates and checking activity receipts](KitaAlef-RATE-LAB-2026-12-21.md) · [Receipts](../content/completion/rate-lab-dec21-live.json)
+
+PR #707 shipped on 0f7de32938. All four editions of the York research report now include a completion rate activity. All 540 live comparisons and 36 localized activity searches passed. Each language retained all ten reports. IndexNow acknowledged the four catalog paths with HTTP 200 at 2026-12-21T19:04:41.866Z for this release. The request also covered 36 article URLs with classroom activities, including the four revised York editions. Keep 945 URLs pending inspection.
+
 [December 21 · Historical evidence and weekly translation review](KitaAlef-ARCHIVE-LAB-2026-12-21.md) · [Receipts](../content/completion/archive-lab-dec21-live.json)
 
 PR #705 shipped on 700301ddeb. The four Fromkin editions now include a historical evidence activity. All 1,280 live comparisons and 32 localized activity searches passed. Each language retained all ten reports. IndexNow acknowledged the four catalog paths with HTTP 200 at 2026-12-21T00:56:22.502Z on the earlier energy lab release. No fresh catalog receipt was observed. Keep 945 URLs pending inspection.
