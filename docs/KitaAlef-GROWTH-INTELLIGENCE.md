@@ -1,5 +1,9 @@
 # KitaAlef Growth Intelligence — implementation and acceptance
 
+[December 21 · Critical reading and canonical export](KitaAlef-LIBRARY-LAB-2026-12-21.md) · [Receipts](../content/completion/library-lab-dec21-live.json)
+
+PR #699 shipped on fb7df8a7ce. The four ECU editions now include a critical reading activity. All 360 live comparisons and 20 localized activity searches passed. Each language retained all ten reports. IndexNow acknowledged the four catalog paths with HTTP 200 at 2026-12-21T00:56:22.502Z on the earlier energy lab release. No fresh catalog receipt was observed. Keep 945 URLs pending inspection.
+
 [December 21 · Delivery times and canonical choices](KitaAlef-DELIVERY-LAB-2026-12-21.md) · [Receipts](../content/completion/delivery-lab-dec21-live.json)
 
 PR #697 shipped on 001564d805. The four supplier editions now include a delivery time activity. All 1,120 live calculations and 16 localized activity searches passed. Each language retained all ten reports. IndexNow acknowledged the four catalog paths with HTTP 200 at 2026-12-21T00:56:22.502Z on the earlier energy lab release. No fresh catalog receipt was observed. Keep 945 URLs pending inspection.
