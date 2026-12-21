@@ -1,5 +1,9 @@
 # KitaAlef Growth Intelligence — implementation and acceptance
 
+[December 21 · Overnight energy lab and Google inspection timing](KitaAlef-ENERGY-LAB-2026-12-21.md) · [Receipts](../content/completion/energy-lab-dec21-live.json)
+
+The microgrid report now has two worked problems and a calculator in four languages. All 600 combinations passed. All ten daily stories remained available in each language. IndexNow acknowledged all four dated catalog paths with HTTP 200 at 2026-12-21T00:56:22.502Z. Keep 936 paths pending inspection.
+
 [December 21 · Ten education reports in four languages](KitaAlef-NEWS-2026-12-21.md) · [Verification](../content/completion/dec21-news-live.json)
 
 All 40 editions were public on release `279a738e4f`. During the preceding seven days each language had 49 of 70 editions. IndexNow acknowledged 40 of 40 article paths. Keep 936 paths pending inspection and 16 held URLs separate.
