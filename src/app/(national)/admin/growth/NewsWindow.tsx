@@ -1,5 +1,5 @@
 import { editionInspections, newsInspections } from "@/lib/growth/news-inspections";
-import { catalogReceipts, indexNowStateKey } from "@/lib/growth/news-catalog-receipts";
+import { newsReceipts, indexNowStateKey } from "@/lib/growth/news-catalog-receipts";
 import { newsEditionReport } from "@/lib/growth/news-edition-report";
 import { LOCALES, LOCALE_NAMES, localePath } from "@/lib/i18n/config";
 import { dailyNewsTarget, publicationPace } from "@/lib/growth/news-day";
@@ -126,18 +126,18 @@ export function DailyEditions({ report }: { report: EditionReport | null }) {
   </details>;
 }
 
-async function currentCatalogReceipts() {
+async function currentNewsReceipts() {
   const state = await prisma.editorialOpportunity.findUnique({
     where: { key: indexNowStateKey }, select: { reason: true },
   });
-  return catalogReceipts(state?.reason ?? null);
+  return newsReceipts(state?.reason ?? null);
 }
 
-export function CatalogSubmissions({ rows }: { rows: ReturnType<typeof catalogReceipts> | null }) {
+export function CatalogSubmissions({ rows }: { rows: ReturnType<typeof newsReceipts>["catalogs"] | null }) {
   if (!rows) return <p role="status">נתוני המסירה של עמודי החדשות אינם זמינים כרגע.</p>;
   return <details className="daily-editions">
     <summary>מסירת עמודי החדשות ל־IndexNow · אישורי קבלה {rows.filter(r => r.ack).length} מתוך {rows.length}</summary>
-    <p>לכל שפה מוצגת התשובה שהתקבלה עבור תאריך העדכון של עמוד החדשות במפת האתר. גם לאחר קבלת הבקשה יש לבדוק בנפרד אם העמוד מופיע בתוצאות החיפוש.</p>
+    <p>לכל שפה מוצגת התשובה שהתקבלה עבור תאריך העדכון ורשימת הפעילויות הנוכחית בעמוד החדשות. גם לאחר קבלת הבקשה יש לבדוק בנפרד אם העמוד מופיע בתוצאות החיפוש.</p>
     <ul className="growth-bars weekly-languages">
       {rows.map(({locale, path, date, ack}) => <li key={locale}>
         <div>
@@ -150,6 +150,36 @@ export function CatalogSubmissions({ rows }: { rows: ReturnType<typeof catalogRe
         </> : <span>{date ? "אין אישור שמור לעדכון הזה" : "אין תאריך עדכון מאושר"}</span>}</div>
       </li>)}
     </ul>
+  </details>;
+}
+
+export function ActivitySubmissions({ rows, report }: {
+  rows: ReturnType<typeof newsReceipts>["activities"] | null;
+  report: EditionReport | null;
+}) {
+  if (!rows || !report) return <p role="status">נתוני המסירה של פעילויות היום אינם זמינים כרגע.</p>;
+  const current = rows.filter(row => report.articles.some(a =>
+    a.path === row.path && a.revised === row.date && a.updated.slice(0,10) <= row.date));
+  if (!current.length) return <p>אין מהדורות מהיום עם פעילות להשוואה.</p>;
+  return <details className="daily-editions">
+    <summary>פעילויות בכתבות היום · אישורי IndexNow {current.filter(row => row.ack).length} מתוך {current.length}</summary>
+    <p>רק מהדורות שפורסמו היום ותואמות לגרסת הפעילות. הקבלה אינה מאשרת שהכתבה מופיעה בחיפוש.</p>
+    {LOCALES.map(locale => {
+      const editions = current.filter(row => row.locale === locale);
+      if (!editions.length) return null;
+      return <details key={locale}>
+        <summary><bdi lang={locale}>{LOCALE_NAMES[locale]}</bdi> · ללא אישור {editions.filter(row => !row.ack).length}</summary>
+        <ul className="growth-bars weekly-languages">
+          {editions.map(({path, anchor, title, ack}) => <li key={path}>
+            <div><a href={path+"#"+anchor} hrefLang={locale}><bdi lang={locale}>{title}</bdi></a></div>
+            {ack ? <div>
+              <span>{ack.status === 202 ? "ממתין לאימות מפתח (202)" : "התקבל (200)"}</span>
+              <time dateTime={ack.time} dir="ltr">{ack.time.slice(0,16).replace("T"," ")} UTC</time>
+            </div> : <div>אין אישור שמור</div>}
+          </li>)}
+        </ul>
+      </details>;
+    })}
   </details>;
 }
 
@@ -260,14 +290,15 @@ export async function NewsWindow() {
   const now = new Date();
   const [inspections, receipts, result, editions] = await Promise.all([
     newsInspections().catch(() => null),
-    currentCatalogReceipts().catch(() => null),
+    currentNewsReceipts().catch(() => null),
     currentCandidates(now).catch(() => null),
     newsEditionReport(now).catch(() => null),
   ]);
   const checks = editions ? await editionInspections(editions).catch(() => null) : null;
   return <section id="news-window" aria-labelledby="news-window-title">
     <h3 id="news-window-title">פרסום חדשות ובדיקת מועמדות</h3>
-    <CatalogSubmissions rows={receipts} />
+    <CatalogSubmissions rows={receipts?.catalogs ?? null} />
+    <ActivitySubmissions rows={receipts?.activities ?? null} report={editions} />
     <CatalogInspections rows={inspections} />
     <PublishedNews pace={editions?.pace ?? null} />
     <DailyEditions report={editions} />

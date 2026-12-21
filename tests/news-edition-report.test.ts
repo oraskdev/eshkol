@@ -1,3 +1,4 @@
+import { RateLab } from "../src/components/editorial/RateLab";
 import { ArchiveLab } from "../src/components/editorial/ArchiveLab";
 import { BookingLab } from "../src/components/editorial/BookingLab";
 import { SurveyLab } from "../src/components/editorial/SurveyLab";
@@ -10,14 +11,14 @@ import { editionRevision } from "@/lib/editorial/news-editions";
 import { newsInspections, editionInspections, editionTiming } from "../src/lib/growth/news-inspections";
 import { SITE } from "../src/lib/public-site";
 import { ShelfSample, censusStory } from "@/components/editorial/ShelfSample";
-import { catalogReceipts } from "../src/lib/growth/news-catalog-receipts";
+import { catalogReceipts, newsReceipts, catalogAck, activityEditions } from "../src/lib/growth/news-catalog-receipts";
 import { afterAll, beforeEach, expect, it, vi } from "vitest";
 import { createElement } from "react";
 import { renderToStaticMarkup } from "react-dom/server";
 import { prisma, resetDb } from "./helpers";
 import notices from "../content/news/education-notices.json";
 import { newsEditionReport, weeklyLanguages } from "../src/lib/growth/news-edition-report";
-import { EditionInspections, CatalogInspections, CatalogSubmissions, DailyEditions, PreviousEditions } from "@/app/(national)/admin/growth/NewsWindow";
+import { ActivitySubmissions, EditionInspections, CatalogInspections, CatalogSubmissions, DailyEditions, PreviousEditions } from "@/app/(national)/admin/growth/NewsWindow";
 import { CountingReaders, countingStory } from "@/components/editorial/CountingReaders";
 import { LOCALES, localePath } from "@/lib/i18n/config";
 
@@ -419,6 +420,17 @@ it("shows the water survey limits and worked counterexample before hydration", (
   expect(editionRevision("groundwater-plan-representation", "2026-12-22")).toBe("2026-12-22");
 });
 
+it.each(LOCALES)("renders the day-three comparison and worked tie without scripting in %s", locale => {
+  const html = renderToStaticMarkup(createElement(RateLab, {locale}));
+  expect(html.match(/disabled=""/g)).toHaveLength(3);
+  expect(html.match(/<li>/g)).toHaveLength(3);
+  expect(html).toContain("6 / 20 = 30%");
+  expect(html).toContain("8 / 40 = 20%");
+  expect(html).toContain('<bdi dir="ltr">10</bdi>');
+  expect(html).toContain("50%");
+  expect(editionRevision("york-documentation-study", null)).toBe("2026-12-21");
+});
+
 it("shows the petition and log disagreement before hydration in each language", () => {
   const answers = {
     he: ["שלישי", "חמישי", "אין ערב משותף"],
@@ -448,4 +460,32 @@ it("renders a complete seven-day booking example and the zero versus pending cas
   }
   expect(editionRevision("york-first-customer-pilot", null)).toBe("2026-12-21");
   expect(editionRevision("york-first-customer-pilot", "2026-12-22")).toBe("2026-12-22");
+});
+
+it("shows only current published activities with a matching receipt and keeps pending validation distinct", async () => {
+  const slug = "york-documentation-study";
+  await prisma.publication.create({data: {...story(slug), updatedAt: now}});
+  const report = await newsEditionReport(now);
+  const rows = activityEditions.filter(row => row.path.endsWith("/"+slug));
+  const { activities } = newsReceipts(JSON.stringify([
+    rows[0].marker, catalogAck(rows[0].marker, 200, now),
+    rows[1].marker, catalogAck(rows[1].marker, 202, now),
+    catalogAck(rows[2].marker, 200, now), "https://example.org/private",
+  ]));
+  const html = renderToStaticMarkup(createElement(ActivitySubmissions,{report,rows:activities}));
+  expect(html).toContain("אישורי IndexNow 2 מתוך 4");
+  expect(html).toContain("ממתין לאימות מפתח (202)");
+  expect(html).toContain("התקבל (200)");
+  expect(html).not.toMatch(/example.org|archive-lab/);
+  expect(html.match(/#rate-lab/g)).toHaveLength(4);
+  const unavailable = renderToStaticMarkup(createElement(ActivitySubmissions,{report,rows:null}));
+  expect(unavailable).toContain('role="status"');
+  expect(unavailable).not.toContain("מתוך");
+  await prisma.publication.update({where:{slug}, data:{intro:"תיקון", updatedAt:now}});
+  const current = await newsEditionReport(now);
+  const changed = renderToStaticMarkup(createElement(ActivitySubmissions,{report:current,rows:activities}));
+  expect(changed).toContain("אישורי IndexNow 1 מתוך 1");
+  expect(changed).not.toContain("/en/news/");
+  const later = {...current,articles:current.articles.map(a=>({...a,updated:"2026-12-22T00:00:00Z"}))};
+  expect(renderToStaticMarkup(createElement(ActivitySubmissions,{report:later,rows:activities}))).not.toContain("#rate-lab");
 });

@@ -1,28 +1,40 @@
 import { createHash } from "node:crypto";
+import { activities } from "../editorial/news-activities";
+import { editionRevision } from "../editorial/news-editions";
 import { LOCALES, localePath } from "../i18n/config";
 import { measurementRevisions } from "../learning/measurement-revisions";
 import { SITE } from "../public-site";
 
 export const indexNowStateKey = "indexnow-sent";
 
-// Only the four reviewed catalog paths qualify. Never infer revisions from
-// arbitrary sitemap dates, article publication dates or filter parameters.
+// A catalog can gain another activity on the same day. Bind the receipt to
+// the reviewed links in this language, independently of the build commit.
+function revisionMarker(path: string, date: string, links: string[][]) {
+  return "r:" + createHash("sha256").update(JSON.stringify([SITE + path, date, links])).digest("hex").slice(0, 12);
+}
+
+export const activityEditions = LOCALES.flatMap(locale => activities.flatMap(({slug, anchor, title}) => {
+  const date = editionRevision(slug, null);
+  if (!date || !/^[a-z0-9]+(?:-[a-z0-9]+)*$/.test(slug)) return [];
+  const path = localePath(locale, "/news/" + slug);
+  const marker = revisionMarker(path, date, [[anchor, title[locale]]]);
+  return [{ locale, path, date, marker, anchor, title: title[locale] }];
+}));
+
 export const newsCatalogs = LOCALES.map(locale => {
   const path = localePath(locale, "/news");
   const date = measurementRevisions[path];
-  const marker = date
-    ? "r:" + createHash("sha256").update(SITE + path + "#" + date).digest("hex").slice(0, 12)
-    : null;
-  return { locale, path, date, marker };
+  const links = activities.map(({slug, anchor, title}) => [slug, anchor, title[locale]]);
+  return { locale, path, date, marker: date ? revisionMarker(path, date, links) : null };
 });
 
 // Retain the URL and revision markers for old workers. The extra r: entry
-// carries the response for this exact date, independent of later empty runs.
+// carries the response for this exact revision, independent of later empty runs.
 export function catalogAck(marker: string, status: 200 | 202, time: Date) {
   return marker + ":" + status + ":" + time.toISOString();
 }
 
-export function catalogReceipts(reason: string | null) {
+export function newsReceipts(reason: string | null) {
   const items: unknown = reason === null ? [] : JSON.parse(reason);
   if (!Array.isArray(items) || !items.every(item => typeof item === "string")) {
     throw new Error("Unreadable IndexNow record");
@@ -34,7 +46,14 @@ export function catalogReceipts(reason: string | null) {
       receipts.set(match[1], {status:Number(match[2]), time:match[3]});
     }
   }
-  return newsCatalogs.map(({marker, ...row}) => ({
-    ...row, ack: marker && items.includes(marker) ? receipts.get(marker) ?? null : null,
-  }));
+  const sent = new Set(items);
+  const ack = (marker: string | null) => marker && sent.has(marker) ? receipts.get(marker) ?? null : null;
+  return {
+    catalogs: newsCatalogs.map(({marker, ...row}) => ({ ...row, ack: ack(marker) })),
+    activities: activityEditions.map(({marker, ...row}) => ({ ...row, ack: ack(marker) })),
+  };
+}
+
+export function catalogReceipts(reason: string | null) {
+  return newsReceipts(reason).catalogs;
 }

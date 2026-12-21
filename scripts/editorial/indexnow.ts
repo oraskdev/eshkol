@@ -7,7 +7,7 @@ import { publicationVariants } from "../../src/lib/editorial/news-editions";
 import { localePath } from "../../src/lib/i18n/config";
 import { SITE } from "../../src/lib/public-site";
 
-import { catalogAck, indexNowStateKey as STATE, newsCatalogs } from "../../src/lib/growth/news-catalog-receipts";
+import { activityEditions, catalogAck, indexNowStateKey as STATE, newsCatalogs } from "../../src/lib/growth/news-catalog-receipts";
 import { measurementRevisions } from "../../src/lib/learning/measurement-revisions";
 
 // Keep the original URL hashes for rollback. A separate prefixed marker tracks
@@ -47,6 +47,7 @@ export function indexNowKey(dir = path.join(process.cwd(), "public")) {
 
 async function inventory(fetcher: typeof fetch) {
   const revisions = new Map<string, string>();
+  const news = new Map([...newsCatalogs, ...activityEditions].map(row => [row.path, row]));
   const index = parser.parse(await read(SITE + "/sitemap.xml", fetcher)).sitemapindex.sitemap as { loc: string }[];
   const urls = new Set<string>();
   for (const { loc } of index)
@@ -55,7 +56,7 @@ async function inventory(fetcher: typeof fetch) {
       const url = new URL(row.loc);
       if (url.origin !== SITE || url.href !== SITE + url.pathname) continue;
       urls.add(url.href);
-      const catalog = newsCatalogs.find(item => item.path === url.pathname);
+      const catalog = news.get(url.pathname);
       if (catalog?.marker && catalog.date === row.lastmod) revisions.set(url.href, catalog.marker);
       const revised = measurementRevisions[url.pathname];
       if (/^\/learn\/[a-z0-9-]+$/.test(url.pathname) && revised && revised >= REVISION_START && revised === row.lastmod) {
@@ -98,12 +99,18 @@ export async function submitIndexNow(db: PrismaClient, fetcher: typeof fetch = f
     const received = new Date();
     const catalogs = newsCatalogs.filter(({ path, marker }) =>
       marker && all.revisions.get(SITE + path) === marker && fresh.includes(SITE + path));
-    for (const { marker } of catalogs) {
+    const editions = activityEditions.filter(({ path, marker }) =>
+      all.revisions.get(SITE + path) === marker && fresh.includes(SITE + path));
+    for (const { marker } of [...catalogs, ...editions]) {
       if (marker) sent.add(catalogAck(marker, res.status, received));
     }
     if (catalogs.length) console.info("IndexNow news catalogs", JSON.stringify({
       commit, status: res.status, received: received.toISOString(),
       revisions: catalogs.map(({path,date}) => ({path,date})),
+    }));
+    if (editions.length) console.info("IndexNow news activities", JSON.stringify({
+      commit, status: res.status, received: received.toISOString(),
+      revisions: editions.map(({path,date}) => ({path,date})),
     }));
     for (const u of fresh) {
       sent.add(digest(u));
