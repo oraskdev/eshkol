@@ -1,0 +1,32 @@
+import type { Locale } from "../i18n/config";
+
+// Expose a link only after matching its public story in the requested language.
+export const activities = [
+  {
+    slug: "canada-computing-collections", anchor: "pixel-lab",
+    title: {
+      he: "אחסון תמונות · כמה בתים צריך לסמל שעשוי מפיקסלים?",
+      en: "Image storage · How many bytes do the pixels in an icon need?",
+      ar: "تخزين الصور · كم بايتًا نحتاج لتخزين بكسلات أيقونة؟",
+      ru: "Хранение изображений · Сколько байтов займут пиксели значка?",
+    },
+  },
+  {
+    slug: "missouri-game-reconstructions", anchor: "dice-lab",
+    title: {
+      he: "הסתברות עם שתי קוביות · מה הסיכוי לסיים בהטלה אחת?",
+      en: "Probability with two dice · What are the chances of finishing in one roll?",
+      ar: "الاحتمالات بحجرَي نرد · ما احتمال إنهاء اللعب برمية واحدة؟",
+      ru: "Вероятность и два кубика · Каковы шансы финишировать за один бросок?",
+    },
+  },
+  {
+    slug: "colombia-student-microgrid", anchor: "energy-lab",
+    title: {
+      he: "מחשבון אנרגיה · האם הסוללה תספיק למקרר עד הבוקר?",
+      en: "Energy calculator · Can the battery power a fridge until morning?",
+      ar: "حاسبة الطاقة · هل تكفي البطارية لتشغيل الثلاجة حتى الصباح؟",
+      ru: "Калькулятор энергии · Хватит ли холодильнику заряда до утра?",
+    },
+  },
+] satisfies { slug: string; anchor: string; title: Record<Locale, string> }[];

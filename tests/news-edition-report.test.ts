@@ -1,3 +1,4 @@
+import { PixelLab } from "../src/components/editorial/PixelLab";
 import { DiceLab } from "@/components/editorial/DiceLab";
 import { EnergyLab } from "@/components/editorial/EnergyLab";
 import { editionRevision } from "@/lib/editorial/news-editions";
@@ -275,6 +276,9 @@ it("counts mutually exclusive evidence ages without treating a failed check as a
   expect(rows.map(r => r.group)).toEqual(examples.map(r => r.title));
   expect(rows[1].crawl).toBeNull();
   const html = renderToStaticMarkup(createElement(EditionInspections,{rows}));
+  expect(html).toContain("בדיקות שנכשלו 1");
+  expect(html).toContain("נתונים מלפני העדכון 1");
+  expect([...html.matchAll(/href="\/news\/check-(\d)"/g)].map(m => m[1])).toEqual(["1","3","0","2","4"]);
   expect(html.split('aria-label="עדכניות הבדיקות לפי מהדורה"')[1].split("</ul>")[0].match(/<strong>1<\/strong>/g)).toHaveLength(5);
 });
 
@@ -313,4 +317,18 @@ it("explains both dice rules in all editions without requiring scripts", () => {
     expect(html.match(/scope="col"/g)).toHaveLength(6);
   }
   expect(editionRevision("missouri-game-reconstructions", null)).toBe("2026-12-21");
+});
+
+it("includes the icon storage model, worked comparisons and source before hydration", () => {
+  for (const locale of LOCALES) {
+    const html = renderToStaticMarkup(createElement(PixelLab, {locale}));
+    expect(html.match(/<select/g)).toHaveLength(2);
+    expect(html.match(/disabled=""/g)).toHaveLength(2);
+    expect(html).toContain("256 × 2 ÷ 8 = 64");
+    expect(html).toContain("32 × 32 × 2 ÷ 8 = 256");
+    expect(html).toContain("16 × 16 × 4 ÷ 8 = 128");
+    expect(html).toContain("https://www.w3.org/TR/png-3/#7Scanline");
+  }
+  expect(editionRevision("canada-computing-collections", null)).toBe("2026-12-21");
+  expect(editionRevision("canada-computing-collections", "2026-12-22")).toBe("2026-12-22");
 });

@@ -1,3 +1,4 @@
+import { activities } from "@/lib/editorial/news-activities";
 import { ShelfSample, censusStory } from "./ShelfSample";
 import { CountingReaders, countingStory } from "./CountingReaders";
 import { matchNews } from "@/lib/editorial/news-search";
@@ -102,19 +103,14 @@ export async function Archive({
             ))}
           </nav>
         )}
-        {channel === "news" && !q && rows.some(row => row.slug === "missouri-game-reconstructions") && (
-          <p>
-            <a href={localePath(t.locale, "/news/missouri-game-reconstructions") + "#dice-lab"}>
-              {t("פעילות בהסתברות · מה הסיכוי לסיים בהטלה אחת?")}
-            </a>
-          </p>
-        )}
-        {channel === "news" && !q && rows.some(row => row.slug === "colombia-student-microgrid") && (
-          <p>
-            <a href={localePath(t.locale, "/news/colombia-student-microgrid") + "#energy-lab"}>
-              {t("מחשבון לכיתה · האם הסוללה תספיק למקרר עד הבוקר?")}
-            </a>
-          </p>
+        {channel === "news" && activities.map(activity =>
+          rows.some(row => row.slug === activity.slug) && (
+            <p key={activity.slug}>
+              <a href={localePath(t.locale, "/news/" + activity.slug) + "#" + activity.anchor}>
+                {activity.title[t.locale]}
+              </a>
+            </p>
+          )
         )}
         {channel === "news" && !q && <CountingReaders locale={t.locale} showStory={rows.some(row => row.slug === countingStory)} />}
         {channel === "news" && !q && <ShelfSample locale={t.locale} showStory={rows.some(row => row.slug === censusStory)} />}

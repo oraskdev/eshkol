@@ -1,3 +1,4 @@
+import { activities } from "./news-activities";
 import type { Locale } from "../i18n/config";
 import { newsCopy } from "./news-editions";
 
@@ -26,6 +27,8 @@ export function matchNews<T extends Story>(row: T, language: Locale, query: stri
   if (!needle) return null;
   const matches = (s: string) => fold(s, language).includes(needle);
   if (matches(story.title) || matches(story.intro)) return story;
+  const activity = activities.find(item => item.slug === story.slug);
+  if (activity && matches(activity.title[language])) return { ...story, intro: activity.title[language] };
   if (!Array.isArray(story.sections)) return null;
   for (const part of story.sections) {
     if (typeof part?.text !== "string" || typeof part.heading !== "string") continue;

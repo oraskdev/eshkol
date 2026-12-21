@@ -169,8 +169,8 @@ export function CatalogInspections({ rows }: { rows: Awaited<ReturnType<typeof n
 }
 
 const checkGroups = [
-  ["missing", "ללא בדיקה שמורה"],
   ["failed", "הבדיקה נכשלה"],
+  ["missing", "ללא בדיקה שמורה"],
   ["older", "הבדיקה או הסריקה קדמו לעדכון"],
   ["unknown", "אין די מידע להשוואת הזמנים"],
   ["current", "הבדיקה והסריקה מעודכנות"],
@@ -197,11 +197,19 @@ export function EditionInspections({ rows, day }: { day?: string; rows: Awaited<
     {LOCALES.map(locale => {
       const group = rows.filter(r => r.locale === locale);
       if (!group.length) return null;
+      const byTiming = checkGroups.flatMap(([key, label]) =>
+        group.filter(row => row.group === key).map(row => ({ ...row, label }))
+      );
       return <details key={locale}>
-        <summary><bdi lang={locale}>{LOCALE_NAMES[locale]}</bdi> · ללא בדיקה שמורה {group.filter(row => !row.checked).length} מתוך {group.length}</summary>
+        <summary>
+          <bdi lang={locale}>{LOCALE_NAMES[locale]}</bdi> · ללא בדיקה שמורה {group.filter(row => !row.checked).length} מתוך {group.length}
+          {group.some(row => row.group === "failed") && <> · בדיקות שנכשלו {group.filter(row => row.group === "failed").length}</>}
+          {group.some(row => row.group === "older") && <> · נתונים מלפני העדכון {group.filter(row => row.group === "older").length}</>}
+        </summary>
         <ul className="growth-bars weekly-languages news-inspections">
-          {group.map(({path, title, status, checked, crawl, timing, updated, revised}) => <li key={path}>
+          {byTiming.map(({path, title, status, checked, crawl, timing, updated, revised, label}) => <li key={path}>
             <a href={path} hrefLang={locale}><bdi lang={locale}>{title}</bdi></a>
+            <div><span>עדכניות</span><strong>{label}</strong></div>
             <div><span>תוצאה שמורה</span><strong>{status}</strong></div>
             {checked && <>
               <div><span>עדכון המהדורה</span>{revised && revised >= updated.slice(0, 10)
