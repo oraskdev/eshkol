@@ -7,7 +7,8 @@
 .lab output bdi { font-weight: bold; font-variant-numeric: tabular-nums; }
 .lab table { table-layout: fixed; width: 100%; max-width: 28rem; border-collapse: collapse; margin: 1rem auto; }
 .lab caption { text-align: start; padding-block-end: .6rem; }
-.lab :is(td,th) { font: bold clamp(.78rem,3.6vw,1.05rem)/2.1 Arial,sans-serif; text-align: center; padding: 0; border: 1px solid #a4bcc4; }
+/* Keep two-digit sums with their markers inside the article’s narrow columns. */
+.lab .outcomes tr :is(td,th) { white-space: nowrap; font: bold clamp(.78rem,3.6vw,1.05rem)/2.1 Arial,sans-serif; text-align: center; padding: 0; border: 1px solid #a4bcc4; }
 .lab thead { background: #dbeafa; color: #173e7f; }
 .lab tbody th { background: #fbe4df; color: #852e24; }
 .lab [data-result="hit"] { color: white; background: #00675f; }
