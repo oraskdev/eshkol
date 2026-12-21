@@ -15,5 +15,9 @@ it("restricts reports and rejects national exports before data reads for ordinar
   const res=await GET(new Request("https://kitaalef.com/admin/growth/export"));
   expect(res.status).toBe(403);
   expect(res.headers.get("cache-control")).toContain("no-store");
+  const editions=await GET(new Request("https://kitaalef.com/admin/growth/export?report=news-editions&day=2026-12-21"));
+  expect(editions.status).toBe(403);
+  expect(editions.headers.get("content-disposition")).toBeNull();
+  expect(editions.headers.get("cache-control")).toContain("no-store");
   expect(net).not.toHaveBeenCalled();
 });

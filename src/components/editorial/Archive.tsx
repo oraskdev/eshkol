@@ -102,6 +102,13 @@ export async function Archive({
             ))}
           </nav>
         )}
+        {channel === "news" && !q && rows.some(row => row.slug === "missouri-game-reconstructions") && (
+          <p>
+            <a href={localePath(t.locale, "/news/missouri-game-reconstructions") + "#dice-lab"}>
+              {t("פעילות בהסתברות · מה הסיכוי לסיים בהטלה אחת?")}
+            </a>
+          </p>
+        )}
         {channel === "news" && !q && rows.some(row => row.slug === "colombia-student-microgrid") && (
           <p>
             <a href={localePath(t.locale, "/news/colombia-student-microgrid") + "#energy-lab"}>

@@ -176,11 +176,17 @@ const checkGroups = [
   ["current", "הבדיקה והסריקה מעודכנות"],
 ] as const;
 
-export function EditionInspections({ rows }: { rows: Awaited<ReturnType<typeof editionInspections>> | null }) {
+export function EditionInspections({ rows, day }: { day?: string; rows: Awaited<ReturnType<typeof editionInspections>> | null }) {
   if (!rows) return <p role="status">נתוני הבדיקות של מהדורות היום אינם זמינים כרגע.</p>;
   if (!rows.length) return <p>עדיין אין מהדורות שפורסמו היום לבדיקה.</p>;
   return <details className="daily-editions">
     <summary>בדיקות Google לכתבות שפורסמו היום · {rows.filter(r => r.checked).length} מתוך {rows.length} מהדורות עם תיעוד</summary>
+    {day && <p>
+      <a href={"/admin/growth/export?report=news-editions&day="+day} download>
+        הורדת בדיקות המהדורות בקובץ CSV · <bdi>{day}</bdi>
+      </a>
+      <br />יום הפרסום לפי שעון ישראל. זמני הבדיקה והסריקה בקובץ מוצגים לפי UTC. הקובץ משקף את הנתונים השמורים בעת ההורדה.
+    </p>}
     <ul aria-label="עדכניות הבדיקות לפי מהדורה">
       {checkGroups.map(([key, label]) => (
         <li key={key}>{label} · <strong>{rows.filter(r => r.group === key).length}</strong></li>
@@ -226,7 +232,7 @@ export async function NewsWindow() {
     <CatalogInspections rows={inspections} />
     <PublishedNews pace={editions?.pace ?? null} />
     <DailyEditions report={editions} />
-    <EditionInspections rows={checks} />
+    <EditionInspections rows={checks} day={editions?.date} />
     {editions && <PreviousEditions report={editions} />}
     <h4>אילו ידיעות ממתינות לבדיקה כעת?</h4>
     {result ? <Candidates result={result} /> : <p role="status">נתוני המועמדות לחדשות אינם זמינים כרגע.</p>}
