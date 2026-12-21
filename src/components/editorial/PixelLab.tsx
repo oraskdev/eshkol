@@ -2,7 +2,7 @@
 
 import { useEffect, useId, useState } from "react";
 import type { Locale } from "@/lib/i18n/config";
-import styles from "./PixelLab.module.css";
+import styles from "./ComparisonLab.module.css";
 
 const copy = {
   he: {

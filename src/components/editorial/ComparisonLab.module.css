@@ -8,10 +8,12 @@
 .lab select { min-height: 44px; padding: .4rem .75rem; border: 1px solid #416680; border-radius: .4rem; font: inherit; color: inherit; background: white; }
 .lab output { display: grid; gap: .35rem; margin-block: 1rem; font-variant-numeric: tabular-nums; }
 .lab output span { padding: .55rem .7rem; justify-content: space-between; background: #e6eff7; }
-.lab output span:last-child { background: #d7f3ea; border-inline-start: .25rem solid #00675f; font-weight: bold; }
+.lab output span:last-child, .lab output .rate { background: #d7f3ea; border-inline-start: .25rem solid #00675f; font-weight: bold; }
 .lab summary { padding-block: .8rem; color: #065e56; cursor: pointer; font-weight: bold; }
 .lab :focus-visible { outline: 3px solid #164da3; outline-offset: 3px; }
 @media print {
   .lab details::details-content { content-visibility: visible; }
   .lab output, .lab details { break-inside: avoid; }
 }
+.lab .series { border-top: 1px solid #a2bac3; padding-block-start: .6rem; background: transparent; font-weight: bold; }
+.series bdi { font-family: monospace; font-size: 1.05em; }

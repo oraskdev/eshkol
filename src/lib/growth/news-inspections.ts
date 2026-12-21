@@ -54,10 +54,12 @@ export async function editionInspections({ articles }: Pick<Today, "articles">) 
   const byUrl = new Map(rows.map(row => [row.url, row]));
   return articles.map(article => {
     const record = byUrl.get(SITE + article.path);
-    if (!record?.inspectedAt) return { ...article, checked:null, crawl:null, group:"missing" as const, timing:null, status:"אין בדיקה שמורה" };
+    if (!record?.inspectedAt) return { ...article, canonical:"unknown" as const, checked:null, crawl:null, group:"missing" as const, timing:null, status:"אין בדיקה שמורה" };
     const state = classifyState(record.verdict, record.coverageState);
-    const conflict = state !== "error" && record.googleCanonical && record.googleCanonical !== record.url;
-    const status = conflict ? "Google בחרה כתובת אחרת" :
+    // A failed lookup may leave a previous canonical behind. Keep provider URLs private.
+    const canonical = state === "error" || !record.googleCanonical ? "unknown" as const
+      : record.googleCanonical === record.url ? "same" as const : "different" as const;
+    const status = canonical === "different" ? "Google בחרה כתובת אחרת" :
       state === "uninspected" ? "אין מסקנה שמורה" : STATE_INFO[state].label;
     const checked = record.inspectedAt.toISOString();
     // A failed attempt can leave crawl fields from an older successful inspection.
@@ -65,6 +67,6 @@ export async function editionInspections({ articles }: Pick<Today, "articles">) 
     const assessment = state === "error"
       ? { group:"failed" as const, timing:"נדרשת בדיקה חוזרת." }
       : compareRevision(article, checked, crawl);
-    return { ...article, checked, crawl, ...assessment, status };
+    return { ...article, canonical, checked, crawl, ...assessment, status };
   });
 }

@@ -1,3 +1,4 @@
+import { DeliveryLab } from "../src/components/editorial/DeliveryLab";
 import { PixelLab } from "../src/components/editorial/PixelLab";
 import { DiceLab } from "@/components/editorial/DiceLab";
 import { EnergyLab } from "@/components/editorial/EnergyLab";
@@ -331,4 +332,36 @@ it("includes the icon storage model, worked comparisons and source before hydrat
   }
   expect(editionRevision("canada-computing-collections", null)).toBe("2026-12-21");
   expect(editionRevision("canada-computing-collections", "2026-12-22")).toBe("2026-12-22");
+});
+
+it("summarizes stored canonical decisions without counting failed, absent or empty records as agreement", async () => {
+  await prisma.publication.create({data:story(countingStory)});
+  const report = await newsEditionReport(now);
+  const [match, conflict, failed, unknown] = report.articles;
+  await prisma.seoUrlStatus.createMany({data:[match, conflict, failed, unknown].map(({path}, i) => ({
+    path, url:SITE+path, inspectedAt:now, section:"news", verdict:i === 2 ? "ERROR" : "PASS",
+    googleCanonical:i === 0 ? SITE+path : i === 3 ? null : SITE+"/private-reference",
+  }))});
+  const rows = await editionInspections(report);
+  expect(rows.map(row => row.canonical)).toEqual(["same","different","unknown","unknown"]);
+  const html = renderToStaticMarkup(createElement(EditionInspections,{rows}));
+  expect(html).toContain("כתובת המהדורה נבחרה ב־1");
+  expect(html).toContain("אין נתון על הבחירה ב־2");
+  expect(html.match(/כתובת אחרת נבחרה ב־1/g)).toHaveLength(2);
+  expect(html).not.toContain("private-reference");
+  await prisma.seoUrlStatus.updateMany({where:{path:conflict.path},data:{inSitemap:false}});
+  const updated = await editionInspections(report);
+  expect(updated[1].canonical).toBe("unknown");
+  expect(renderToStaticMarkup(createElement(EditionInspections,{rows:updated}))).not.toContain("פתחו את השפות המסומנות");
+});
+
+it("explains both delivery measures in the server HTML of each language", () => {
+  for (const locale of LOCALES) {
+    const html = renderToStaticMarkup(createElement(DeliveryLab, {locale})).replaceAll("<!-- -->", "");
+    expect(html.match(/disabled=""/g)).toHaveLength(2);
+    for (const result of ["25 ÷ 5 = 5", "4/5 = 80%", "20 ÷ 5 = 4", "3/5 = 60%", "(2 + 2 + 3 + 6 + 12) ÷ 5 = 5"])
+      expect(html).toContain(result);
+  }
+  expect(editionRevision("wisconsin-supplier-pitch", null)).toBe("2026-12-21");
+  expect(editionRevision("wisconsin-supplier-pitch", "2026-12-22")).toBe("2026-12-22");
 });
