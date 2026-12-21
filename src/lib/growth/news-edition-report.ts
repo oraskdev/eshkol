@@ -61,17 +61,20 @@ export async function newsEditionReport(now: Date) {
   const pace = publicationPace(now, rows);
   const daily = ({ date }: { date: string }) => editionsForDay(date, byDate.get(date) ?? []);
   const previous = pace.completed.map(daily);
+  // Build links only for correction-checked public editions. Use the same
+  // Jerusalem publication window for the historical receipt panel and CSV counts.
+  const articlesFor = ({ date }: {date: string}) => (byDate.get(date) ?? []).flatMap(row =>
+    /^[a-z0-9]+(?:-[a-z0-9]+)*$/.test(row.slug)
+      ? publicationVariants(row).map(({ language, title, revised }) => ({
+          revised, updated: new Date(Math.max(+row.updatedAt, +row.publishedAt!)).toISOString(),
+          locale: language, title, path: localePath(language, "/news/" + row.slug),
+        }))
+      : []);
   return {
     ...daily(pace.today),
-    // Only current, correction-checked public editions. Never build URLs for absent translations.
-    articles: (byDate.get(pace.today.date) ?? []).flatMap(row =>
-      /^[a-z0-9]+(?:-[a-z0-9]+)*$/.test(row.slug)
-        ? publicationVariants(row).map(({ language, title, revised }) => ({
-            // The cover or translation may have a date only. Keep that precision.
-            revised, updated: new Date(Math.max(+row.updatedAt, +row.publishedAt!)).toISOString(),
-            locale: language, title, path: localePath(language, "/news/" + row.slug),
-          }))
-        : []),
+    articles: articlesFor(pace.today),
+    previousArticles: pace.completed.flatMap(day =>
+      articlesFor(day).map(article => ({...article, date:day.date}))),
     pace,
     previous,
     weekly: weeklyLanguages(previous),

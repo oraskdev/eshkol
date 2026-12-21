@@ -1,3 +1,4 @@
+import { VoiceLab } from "../src/components/editorial/VoiceLab";
 import { RateLab } from "../src/components/editorial/RateLab";
 import { ArchiveLab } from "../src/components/editorial/ArchiveLab";
 import { BookingLab } from "../src/components/editorial/BookingLab";
@@ -420,6 +421,16 @@ it("shows the water survey limits and worked counterexample before hydration", (
   expect(editionRevision("groundwater-plan-representation", "2026-12-22")).toBe("2026-12-22");
 });
 
+it.each(LOCALES)("shows three original passages and a worked evidence check before hydration in %s", locale => {
+  const html = renderToStaticMarkup(createElement(VoiceLab, {locale}));
+  expect(html.match(/disabled=""/g)).toHaveLength(3);
+  expect(html.match(/<option /g)).toHaveLength(12);
+  expect(html.match(/<li>/g)).toHaveLength(3);
+  expect(html.match(/<bdi>/g)).toHaveLength(3);
+  expect(html).toContain({he:"יומן היציאות",en:"departure log",ar:"سجلّ المغادرة",ru:"журнал отправлений"}[locale]);
+  expect(editionRevision("okuma-research-and-fiction", null)).toBe("2026-12-21");
+});
+
 it.each(LOCALES)("renders the day-three comparison and worked tie without scripting in %s", locale => {
   const html = renderToStaticMarkup(createElement(RateLab, {locale}));
   expect(html.match(/disabled=""/g)).toHaveLength(3);
@@ -488,4 +499,35 @@ it("shows only current published activities with a matching receipt and keeps pe
   expect(changed).not.toContain("/en/news/");
   const later = {...current,articles:current.articles.map(a=>({...a,updated:"2026-12-22T00:00:00Z"}))};
   expect(renderToStaticMarkup(createElement(ActivitySubmissions,{report:later,rows:activities}))).not.toContain("#rate-lab");
+});
+
+it("moves activity receipts into the preceding week at Israel midnight and expires them after seven full days", async () => {
+  const slug = "okuma-research-and-fiction";
+  const publishedAt = new Date("2026-12-21T21:55:00Z");
+  const sent = new Date("2026-12-21T21:58:00Z");
+  await prisma.publication.create({data: {...story(slug), publishedAt, updatedAt: publishedAt}});
+  const items = activityEditions.filter(row => row.anchor === "voice-lab");
+  const { activities: rows } = newsReceipts(JSON.stringify([
+    items[0].marker, catalogAck(items[0].marker, 200, sent),
+    items[1].marker, catalogAck(items[1].marker, 202, sent),
+  ]));
+  async function panel(when: string) {
+    const report = await newsEditionReport(new Date(when));
+    return renderToStaticMarkup(createElement(ActivitySubmissions,{report,rows}));
+  }
+  expect(await panel("2026-12-21T21:59:59Z")).toContain("בכתבות היום · אישורי IndexNow 2 מתוך 4");
+  const midnight = await panel("2026-12-21T22:00:00Z");
+  expect(midnight).toContain("בשבעת הימים המלאים הקודמים · אישורי IndexNow 2 מתוך 4");
+  expect(midnight).toContain("התקבלו 1 · ממתינים לאימות מפתח 1 · ללא אישור עדכני 2");
+  expect(midnight.match(/#voice-lab/g)).toHaveLength(4);
+  expect(midnight).toContain("21/12/2026");
+  expect(await panel("2026-12-28T21:59:59Z")).toContain("#voice-lab");
+  expect(await panel("2026-12-28T22:00:00Z")).not.toContain("#voice-lab");
+  await prisma.publication.update({where:{slug},data:{intro:"תיקון",updatedAt:new Date(+sent + 1)}});
+  const revised = await panel("2026-12-21T22:00:00Z");
+  expect(revised).toContain("אישורי IndexNow 0 מתוך 1");
+  expect(revised).toContain("האישור קדם לעדכון המהדורה");
+  expect(revised).not.toContain("/en/news/");
+  await prisma.publication.update({where:{slug},data:{status:"DRAFT",updatedAt:sent}});
+  expect(await panel("2026-12-21T22:00:00Z")).not.toContain("#voice-lab");
 });
