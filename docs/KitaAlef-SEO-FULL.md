@@ -1,5 +1,9 @@
 # KitaAlef · Production, content and SEO acceptance
 
+[December 21 · Dice probability and daily inspection CSV](KitaAlef-DICE-LAB-2026-12-21.md) · [Receipts](../content/completion/dice-lab-dec21-live.json)
+
+Compare two rules for finishing a board game in four languages. All 220 distance checks passed. National super-admins can export the current day’s saved inspection evidence. All ten daily stories remained available in each language. IndexNow acknowledged the four catalog paths with HTTP 200 at 2026-12-21T00:56:22.502Z on the earlier energy lab release. No fresh catalog receipt was observed. Keep 936 paths pending inspection.
+
 [December 21 · Overnight energy lab and Google inspection timing](KitaAlef-ENERGY-LAB-2026-12-21.md) · [Receipts](../content/completion/energy-lab-dec21-live.json)
 
 The microgrid report now has two worked problems and a calculator in four languages. All 600 combinations passed. All ten daily stories remained available in each language. IndexNow acknowledged all four dated catalog paths with HTTP 200 at 2026-12-21T00:56:22.502Z. Keep 936 paths pending inspection.
