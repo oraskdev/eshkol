@@ -19195,5 +19195,35 @@
     "url": "https://www.nj.gov/education/standards/science/2026/kto5/4.shtml",
     "checkedAt": "2026-12-21",
     "sourceSha256": "419f78a40b707633e113bd9a9a7f3a4d07fb63267b3085317abaa01b5c058156"
+  },
+  {
+    "lesson": "gravity-local-down",
+    "sheets": [
+      "physics5-globe",
+      "physics5-toss",
+      "physics5-plumb"
+    ],
+    "issuer": "New Jersey Department of Education",
+    "title": "Grade 5 Science · 5-PS2-1",
+    "scope": "טיעון מבוסס ראיות על כיוון כוח הכבידה שמפעיל כדור הארץ. המקור משמש להתאמת הגיל והתוכן. הנתונים בדפי העבודה הם דוגמאות לימודיות מקוריות.",
+    "printLabel": "NJ Grade 5, 5-PS2-1",
+    "url": "https://www.nj.gov/education/standards/science/2026/kto5/5.shtml",
+    "checkedAt": "2026-12-22",
+    "sourceSha256": "b4e61cf12a49e7f015aca23cb7b5dd165e10e185b2f13c746ad3b55a586d3789"
+  },
+  {
+    "lesson": "shadow-tracks-in-the-yard",
+    "sheets": [
+      "physics5-compass",
+      "physics5-cloud",
+      "physics5-chalk"
+    ],
+    "issuer": "New Jersey Department of Education",
+    "title": "Grade 5 Science · 5-ESS1-2",
+    "scope": "ייצוג גרפי של שינויים באורך הצל ובכיוונו במהלך היום. המקור משמש להתאמת הגיל והתוכן. הנתונים בדפי העבודה הם דוגמאות לימודיות מקוריות.",
+    "printLabel": "NJ Grade 5, 5-ESS1-2",
+    "url": "https://www.nj.gov/education/standards/science/2026/kto5/5.shtml",
+    "checkedAt": "2026-12-22",
+    "sourceSha256": "b4e61cf12a49e7f015aca23cb7b5dd165e10e185b2f13c746ad3b55a586d3789"
   }
 ]
