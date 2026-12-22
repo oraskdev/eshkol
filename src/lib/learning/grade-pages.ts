@@ -32,6 +32,7 @@ export const GRADE_SUBJECTS = [
   { slug: "physics", label: "פיזיקה", phrase: () => "בפיזיקה" },
   { slug: "astronomy", label: "אסטרונומיה", phrase: () => "באסטרונומיה" },
   { slug: "chemistry", label: "כימיה", phrase: () => "בכימיה" },
+  { slug: "road-safety", label: "בטיחות בדרכים", phrase: () => "בנושא בטיחות בדרכים" },
   { slug: "biology", label: "ביולוגיה", phrase: () => "בביולוגיה" },
   { slug: "arabic", label: "ערבית", phrase: () => "בערבית" },
 ] as const;

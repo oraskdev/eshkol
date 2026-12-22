@@ -17198,25 +17198,33 @@
   },
   {
     "lesson": "helmet-fit-eyes-ears-mouth",
-    "sheets": [],
-    "issuer": "Safe Kids Worldwide (ארגון בינלאומי לבטיחות ילדים)",
-    "title": "Bike Safety Tips",
-    "scope": "הדף מתאר את בדיקת ההתאמה של קסדה: שפת הקסדה אצבע או שתיים מעל הגבות, רצועות בצורת V מתחת לאוזניים, וקסדה ש״מחבקת״ את הראש כשפותחים את הפה. העבודה בזוגות והכרטיס נכתבו לתרגול.",
-    "printLabel": "Safe Kids Worldwide, Bike Safety Tips",
-    "url": "https://www.safekids.org/tip/bike-safety-tips",
-    "checkedAt": "2026-12-06",
-    "sourceSha256": "2f8d074f1ff73b010184f76f0e767201796e3d7c4ef5e6fcec1401290b846321"
+    "sheets": [
+      "helmet-three-checks-n36",
+      "helmet-fix-it-cases-n36",
+      "bike-helmet-fit-check-game-t22"
+    ],
+    "issuer": "National Highway Traffic Safety Administration",
+    "title": "Fitting Your Bike Helmet",
+    "scope": "מיקום מעל הגבות, כיוון הרצועות, סגירת האבזם ובדיקת פתיחת הפה.",
+    "printLabel": "NHTSA, Bike Helmet Fit",
+    "url": "https://www.nhtsa.gov/sites/nhtsa.gov/files/8019_fitting-a-helmet.pdf",
+    "checkedAt": "2026-12-22",
+    "sourceSha256": "3b723e5f50f18ff26e1475938bb5cd52340b99121979f3dd9d9b91545625b457"
   },
   {
     "lesson": "booster-seat-until-eight",
-    "sheets": [],
-    "issuer": "ויקיפדיה",
-    "title": "מושב בטיחות",
-    "scope": "הערך מצטט את תקנה 83א לתקנות התעבורה, שלפיה ילד עד גיל 3 נוסע במושב בטיחות תקני וילד עד גיל 8 במושב בטיחות או במושב מגביה. כרטיסי המשפחות והפעילות נכתבו לתרגול.",
-    "printLabel": "ויקיפדיה, מושב בטיחות",
-    "url": "https://he.wikipedia.org/wiki/%D7%9E%D7%95%D7%A9%D7%91_%D7%91%D7%98%D7%99%D7%97%D7%95%D7%AA",
-    "checkedAt": "2026-12-06",
-    "sourceSha256": "db637798489028dbcb281b9873a953020265a1f135bd76d23f3bb25047fe541a"
+    "sheets": [
+      "booster-family-cards-n36",
+      "booster-short-trip-n36",
+      "booster-seat-true-false-t19"
+    ],
+    "issuer": "משרד הבריאות",
+    "title": "בטיחות ילדים ברכב והתאמת מושב מגביה",
+    "scope": "מיקום שני חלקי החגורה, כיפוף הברכיים ויציבות הישיבה. אין להסיק התאמה מהגיל לבדו.",
+    "printLabel": "משרד הבריאות, מושב מגביה",
+    "url": "https://me.health.gov.il/parenting/raising-children/safe-environment/outdoor-safety/booster-seat-safety/",
+    "checkedAt": "2026-12-22",
+    "sourceSha256": "6974b927973eb6b5d0c5152637856facde2c24d2b43cd71144a43e082c885074"
   },
   {
     "lesson": "diceware-passphrase-words",
@@ -19225,5 +19233,33 @@
     "url": "https://www.nj.gov/education/standards/science/2026/kto5/5.shtml",
     "checkedAt": "2026-12-22",
     "sourceSha256": "b4e61cf12a49e7f015aca23cb7b5dd165e10e185b2f13c746ad3b55a586d3789"
+  },
+  {
+    "lesson": "driveway-stop-and-check",
+    "sheets": [
+      "road3-gate",
+      "road3-clues"
+    ],
+    "issuer": "National Highway Traffic Safety Administration",
+    "title": "Child Pedestrian Safety Curriculum · Grades 2–3 · Lesson 1",
+    "scope": "עצירה ובדיקה לפני כניסה לחניה שחוצה מדרכה. התרחישים והמשימות מקוריים ומיועדים לתרגול בכיתה עם מבוגר.",
+    "printLabel": "NHTSA, Grades 2–3, Lesson 1",
+    "url": "https://www.nhtsa.gov/sites/nhtsa.gov/files/cpsc-23-lessonplan.pdf",
+    "checkedAt": "2026-12-22",
+    "sourceSha256": "7d2b89f3f8796fcec5db93aa1eb0239b236cdd39c342aba1fcd189bb9e75931f"
+  },
+  {
+    "lesson": "parking-lot-walk-together",
+    "sheets": [
+      "road3-route",
+      "road3-lost"
+    ],
+    "issuer": "National Highway Traffic Safety Administration",
+    "title": "Child Pedestrian Safety Curriculum · Grades 2–3 · Lesson 4",
+    "scope": "הליכה עם מבוגר בחניון ותגובה לחפץ שנפל. התרחישים והמשימות מקוריים ומיועדים לתרגול בכיתה עם מבוגר.",
+    "printLabel": "NHTSA, Grades 2–3, Lesson 4",
+    "url": "https://www.nhtsa.gov/sites/nhtsa.gov/files/cpsc-23-lessonplan.pdf",
+    "checkedAt": "2026-12-22",
+    "sourceSha256": "7d2b89f3f8796fcec5db93aa1eb0239b236cdd39c342aba1fcd189bb9e75931f"
   }
 ]
