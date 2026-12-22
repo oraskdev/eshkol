@@ -1,7 +1,7 @@
 {
   "specification": "Master Completion, Growth Intelligence & Autonomous Operations, sections 1–26",
-  "verifiedAt": "2026-12-22T05:27:22.021731+00:00",
-  "verifiedRelease": "e974195b4ecdbfcc1298b363694b4accd92b2c74",
+  "verifiedAt": "2026-12-22T06:53:18.880864+00:00",
+  "verifiedRelease": "94ceacc6404ee92cbde24644a5935b8e9f939b0c",
   "worksheetsAutomation": "Automation_e58f29f628588191a7618304ed85e1d5",
   "growthAutomation": "Automation_129a876ce01081918ed3114a92204970",
   "terms": "Coverage pairs without age-matched primary evidence are tracked separately. Public URLs, distinct worked prompts, explanation sections, computer capabilities and provider index membership are different measurements.",
@@ -12,12 +12,12 @@
       "target": "Both active branches, PR 84 and subsequent approved PRs",
       "verifiedProductionCount": null,
       "remaining": "Future independent authoring may create new pending changes",
-      "qualityVerification": "Reconciled release 23a198a and documentation #710. Merged #711 and #712 after checks on each head. Both deployed in order. The daily-news55 PR #544 had merged.",
+      "qualityVerification": "Reconciled #719 and live e974195. Regular merge #720 reached both branches and production. No open daily-news55 PR.",
       "dependencies": "GitHub and Render deployment receipts",
       "status": "verified_release",
-      "productionEvidence": "content/completion/dec22-news-live.json",
+      "productionEvidence": "content/completion/tour-budget-dec22-live.json",
       "nextAction": "Review ancestry, preserve publisher changes and merge tested work.",
-      "lastCheckedAt": "2026-12-21T23:42:16.800863+00:00"
+      "lastCheckedAt": "2026-12-22T06:53:18.880864+00:00"
     },
     {
       "section": "2",
@@ -38,12 +38,12 @@
       "target": "20 useful actionable sections on desktop, tablet and mobile",
       "verifiedProductionCount": null,
       "remaining": "Open until item-level acceptance",
-      "qualityVerification": "Kept seven completed Jerusalem days of activity receipts separate from today. Tested midnight, expiry, correction timing, missing data and withdrawn editions. Live signed-in acceptance is still open.",
+      "qualityVerification": "The dashboard flags activity editions with mismatched revisions and excludes them from receipt totals. Synthetic checks passed at five widths. Signed-in production review remains open.",
       "dependencies": "Authenticated super-admin review",
       "status": "in_progress",
-      "productionEvidence": "content/completion/voice-lab-dec21-live.json",
+      "productionEvidence": "content/completion/tour-budget-dec22-live.json",
       "nextAction": "Verify every section, date selector, drilldown, export, theme and access role.",
-      "lastCheckedAt": "2026-12-21T21:01:48.327181+00:00",
+      "lastCheckedAt": "2026-12-22T06:53:18.880864+00:00",
       "calendarInventoryEvidence": "content/completion/calendar-outlook-live.json",
       "indexingHistoryEvidence": "content/completion/decimal-grids-live.json",
       "indexingHistoryVerification": "Stored Google snapshots separate indexed, inspected and unchecked URLs. Verified missing dates, empty history, stale totals, zero and unknown counts on an isolated database. Live privileged verification remains pending.",
@@ -314,12 +314,12 @@
       "target": "Independent verified discovery, publishing, corrections and retractions",
       "verifiedProductionCount": null,
       "remaining": "Verify sustained news publication, correction and retraction runs, source review holds and provider receipts.",
-      "qualityVerification": "December 22 reached ten reports in each language. IndexNow acknowledged 40 of 40 article paths. IndexNow also acknowledged all four revised catalogs. Google and Bing indexing are unconfirmed. December 15–21 had 50 of 70 editions per language. The shortfall was 20 distinct stories, with all translations present for the published stories.",
+      "qualityVerification": "Ten reports were already live in each of four languages on December 22. No translation gaps. No publication dates changed. The existing crawler verified 11,819 canonicals at 06:51:25 UTC. IndexNow returned HTTP 200 for all four activities and all four catalogs at 06:51:27 UTC. Google and Bing indexing remain unconfirmed. Original sources, bylines, links, 30 images, four feeds and 48-hour membership passed.",
       "dependencies": "Official sources and Render scheduler",
       "status": "in_progress",
-      "productionEvidence": "content/completion/dec22-news-live.json",
+      "productionEvidence": "content/completion/tour-budget-dec22-live.json",
       "nextAction": "Recheck all five holds, the ten December 23 leads and any missing translations before publication.",
-      "lastCheckedAt": "2026-12-21T23:42:16.800863+00:00",
+      "lastCheckedAt": "2026-12-22T06:53:18.880864+00:00",
       "newsHoldsEvidence": "content/completion/division-news-live.json",
       "newsHoldsVerification": "Verified a previously missed Library of Congress teaching article against the first-party feed. Five isolated holds grouped by four reasons without free text. Live privileged verification remains pending.",
       "draftChecksEvidence": "content/completion/primes-draft-live.json",
@@ -351,12 +351,12 @@
       "target": "824 research groups, 4739 phrases and ongoing canonical discovery",
       "verifiedProductionCount": null,
       "remaining": "Open until item-level acceptance",
-      "qualityVerification": "Checked 15 sitemaps and 988 requested pages. Indexing unverified. Verified all 40 bylines, localized search results, alternate links, publisher links and RSS entries.",
+      "qualityVerification": "Checked 15 sitemaps and 1023 requested pages. Indexing unverified. All eight affected URLs returned 200 with matching canonicals. The existing crawler verified 11,819 canonicals at 06:51:25 UTC. IndexNow returned HTTP 200 for all four activities and all four catalogs at 06:51:27 UTC.",
       "dependencies": "Crawl, keyword review, authorized providers",
       "status": "in_progress",
-      "productionEvidence": "content/completion/dec22-news-live.json",
+      "productionEvidence": "content/completion/tour-budget-dec22-live.json",
       "nextAction": "Review provider opportunity data when accessible and preserve canonical intent.",
-      "lastCheckedAt": "2026-12-21T23:42:16.800863+00:00",
+      "lastCheckedAt": "2026-12-22T06:53:18.880864+00:00",
       "lessonNavigationEvidence": "content/completion/sorting-links-live.json",
       "lessonNavigationCheck": "Matched by age, subject and language. Verified canonical links on ten live pages. Ranking and traffic outcomes remain unconfirmed.",
       "lastLessonCheck": "2026-12-12T14:28:51.605237+00:00",
@@ -371,12 +371,12 @@
       "target": 14,
       "verifiedProductionCount": 15,
       "remaining": "Search provider inspection receipts for individual URLs and review of remaining static revision dates.",
-      "qualityVerification": "Validated the index and 15 children. The 48-hour sitemap matched the dated news inventory. All catalog revisions are dated December 22.",
+      "qualityVerification": "Validated the index and 15 children. All 80 eligible 48-hour URLs matched. The four catalogs and four activities carry December 22 dates.",
       "dependencies": "Root index and both provider properties",
       "status": "in_progress",
-      "productionEvidence": "content/completion/dec22-news-live.json",
+      "productionEvidence": "content/completion/tour-budget-dec22-live.json",
       "nextAction": "Attach verified modification metadata to changed static lessons and confirm provider read evidence when authorized.",
-      "lastCheckedAt": "2026-12-21T23:42:16.800863+00:00",
+      "lastCheckedAt": "2026-12-22T06:53:18.880864+00:00",
       "indexingHistoryEvidence": "content/completion/decimal-grids-live.json",
       "indexingHistoryVerification": "Stored Google snapshots separate indexed, inspected and unchecked URLs. Verified missing dates, empty history, stale totals, zero and unknown counts on an isolated database. Live privileged verification remains pending.",
       "inspectionSectionsEvidence": "content/completion/place-value-live.json",
@@ -455,12 +455,12 @@
       "target": "Daily and weekly reports plus configurable deduplicated alerts",
       "verifiedProductionCount": null,
       "remaining": "Open until item-level acceptance",
-      "qualityVerification": "Report and alert checks ran. No external delivery receipt confirmed.",
+      "qualityVerification": "Existing report and alert checks ran. Delivery has no verified receipt.",
       "dependencies": "Consent aggregates, provider status and worker heartbeat",
       "status": "in_progress",
-      "productionEvidence": "content/completion/dec22-news-live.json",
+      "productionEvidence": "content/completion/tour-budget-dec22-live.json",
       "nextAction": "Verify closed-period reports, comparison thresholds and alert resolution.",
-      "lastCheckedAt": "2026-12-21T23:42:16.800863+00:00"
+      "lastCheckedAt": "2026-12-22T06:53:18.880864+00:00"
     },
     {
       "section": "23",
@@ -487,12 +487,12 @@
       "target": "Strict national role boundary, protected files and no private public caches",
       "verifiedProductionCount": null,
       "remaining": "Open until item-level acceptance",
-      "qualityVerification": "Twelve anonymous requests to national analytics and export routes denied. Verified 401/403/200 access boundaries for protected Hebrew news files.",
+      "qualityVerification": "Twelve anonymous production requests redirected to login with noindex and no file response. Role-specific live tests remain open.",
       "dependencies": "Authorised accounts and regression tests",
       "status": "in_progress",
-      "productionEvidence": "content/completion/dec22-news-live.json",
+      "productionEvidence": "content/completion/tour-budget-dec22-live.json",
       "nextAction": "Verify all routes and exports under guest, classroom admin and super-admin roles.",
-      "lastCheckedAt": "2026-12-21T23:42:16.800863+00:00"
+      "lastCheckedAt": "2026-12-22T06:53:18.880864+00:00"
     },
     {
       "section": "25",
@@ -500,12 +500,12 @@
       "target": "Build, tests, live captures, full crawler, PWA, admin and public evidence",
       "verifiedProductionCount": null,
       "remaining": "Authorized production dashboard capture, provider outcomes, physical devices and unverified flows remain open.",
-      "qualityVerification": "Both browser workflows passed. Local typecheck, 143 focused tests and 1,775 total tests passed using the Next.js Node baseline. Live signed-in national acceptance remains open.",
+      "qualityVerification": "The production build, Chromium workflow, typecheck, 1,785 tests, 756 live calculation checks, no-JS examples and four PDF print checks passed. Live signed-in and physical print checks remain open.",
       "dependencies": "Current release and authorized production session",
       "status": "in_progress",
-      "productionEvidence": "content/completion/dec22-news-live.json",
+      "productionEvidence": "content/completion/tour-budget-dec22-live.json",
       "nextAction": "Attach production receipts and identify credentials or environments still needed.",
-      "lastCheckedAt": "2026-12-21T23:42:16.800863+00:00",
+      "lastCheckedAt": "2026-12-22T06:53:18.880864+00:00",
       "calendarRangeEvidence": "content/completion/calendar-ranges-live.json",
       "calendarRangeVerification": "Private role tests verified ordered review links for ended schedules. New public date windows, calendar sitemap and print verified live. Live national session still unverified.",
       "budgetPracticeEvidence": "content/completion/paired-views-budget-live.json",
@@ -534,12 +534,12 @@
       "target": "Russian site language (/ru) with complete interface translation, a Russian hub for olim (/russian) explaining the Israeli school system, and Russian lessons, worksheets and guides rendered left-to-right with Russian labels and print",
       "verifiedProductionCount": null,
       "remaining": "Russian lessons, worksheets and magazine guides are not yet authored; hub lists them automatically once published with lang ru",
-      "qualityVerification": "Verified all ten Russian editions and the Russian news archive links, keyboard flow, metadata, sitemap and RSS.",
+      "qualityVerification": "Verified all ten Russian news editions, RSS, metadata, catalog and activity search, keyboard use, PDF example and 189 calculations.",
       "dependencies": "Authored Russian content (editions with lang ru, lessons and worksheets with lang ru); native-speaker review of interface strings",
       "status": "in_progress",
-      "productionEvidence": "content/completion/dec22-news-live.json",
+      "productionEvidence": "content/completion/tour-budget-dec22-live.json",
       "nextAction": "Merge the Russian support branch, then author Russian lessons, worksheets and guides for olim and Russian-speaking students and verify /ru pages live.",
-      "lastCheckedAt": "2026-12-21T23:42:16.800863+00:00"
+      "lastCheckedAt": "2026-12-22T06:53:18.880864+00:00"
     }
   ],
   "content": {
@@ -698,7 +698,7 @@
       "lastCheckedAt": "2026-12-20T01:12:37.722955+00:00"
     }
   },
-  "deployment": "dep-dckvtmm0tbcc73eid0e0",
+  "deployment": "dep-dcl15jajnfac73bnnj7g",
   "automationReceipts": [
     {
       "id": "Automation_e58f29f628588191a7618304ed85e1d5",
@@ -1440,7 +1440,7 @@
   "blockers": {
     "xai": "Closed per owner 2026-12-08; not tracked.",
     "github_ci": "Resolved: GitHub Actions running and green on #194–#197.",
-    "news": "December 22 reached ten reports in each language. IndexNow acknowledged 40 of 40 article paths. IndexNow also acknowledged all four revised catalogs. Google and Bing indexing are unconfirmed. December 15–21 had 50 of 70 editions per language. The shortfall was 20 distinct stories, with all translations present for the published stories. Recheck 20 held URLs and ten unpublished December 23 leads. Healthy feed count 102. See content/completion/dec22-news-live.json.",
+    "news": "Ten reports were already live in each of four languages on December 22. No translation gaps. No publication dates changed. The existing crawler verified 11,819 canonicals at 06:51:25 UTC. IndexNow returned HTTP 200 for all four activities and all four catalogs at 06:51:27 UTC. Google and Bing indexing remain unconfirmed. December 15–21 reached 50/70 per language. Carry 20 withdrawn URLs and ten unpublished December 23 leads for review. The public feed health snapshot was 101. See content/completion/tour-budget-dec22-live.json.",
     "deploy_downtime": "Accepted by owner 2026-12-08: not an issue once building stops."
   },
   "preschoolScienceVerification": {
@@ -2965,7 +2965,7 @@
       "/en/stock-market-for-kids/charts",
       "/ru/stock-market-for-kids/charts"
     ],
-    "nextAction": "Carry 1024 activeInspectionPaths from content/completion/grade-four-road-safety-dec22-live.json in the existing capped URL Inspection job. Preserve source holds, recheck GA4, Bing, live national views and recrawl evidence."
+    "nextAction": "Carry 1,024 activeInspectionPaths from content/completion/tour-budget-dec22-live.json through the existing capped inspection job. Prioritize the eight changed URLs. Preserve 20 source holds. Verify signed-in national views, export privacy, GA4, Bing, report delivery and recrawl evidence."
   },
   "pairLabVerification": {
     "verifiedAt": "2026-12-14T15:26:19.661567+00:00",
@@ -3999,5 +3999,25 @@
     "snapshot": "content/completion/worksheet-eligible-status.json",
     "remainingCells": 1158,
     "pendingInspectionFile": "content/completion/grade-four-road-safety-dec22-live.json#activeInspectionPaths"
+  },
+  "tourBudgetVerification": {
+    "evidence": "content/completion/tour-budget-dec22-live.json",
+    "report": "docs/KitaAlef-TOUR-BUDGET-2026-12-22.md",
+    "verifiedAt": "2026-12-22T06:53:18.880864+00:00",
+    "release": "94ceacc6404ee92cbde24644a5935b8e9f939b0c",
+    "pr": 720,
+    "changedCanonicals": {
+      "/news/boise-music-tour-budget": "2026-12-22",
+      "/ar/news/boise-music-tour-budget": "2026-12-22",
+      "/ru/news/boise-music-tour-budget": "2026-12-22",
+      "/en/news/boise-music-tour-budget": "2026-12-22",
+      "/news": "2026-12-22",
+      "/ar/news": "2026-12-22",
+      "/en/news": "2026-12-22",
+      "/ru/news": "2026-12-22"
+    },
+    "summary": "Ten reports were already live in each of four languages on December 22. No translation gaps. No publication dates changed. The existing crawler verified 11,819 canonicals at 06:51:25 UTC. IndexNow returned HTTP 200 for all four activities and all four catalogs at 06:51:27 UTC. Google and Bing indexing remain unconfirmed.",
+    "activeInspectionPathCount": 1024,
+    "unpublishedLeads": 10
   }
 }

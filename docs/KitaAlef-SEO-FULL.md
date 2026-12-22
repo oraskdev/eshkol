@@ -1,5 +1,9 @@
 # KitaAlef · Production, content and SEO acceptance
 
+[December 22 · Concert ticket budgets and dashboard revision checks](KitaAlef-TOUR-BUDGET-2026-12-22.md) · [Receipts](../content/completion/tour-budget-dec22-live.json)
+
+Ten reports were already live in each of four languages on December 22. No translation gaps. No publication dates changed. The existing crawler verified 11,819 canonicals at 06:51:25 UTC. IndexNow returned HTTP 200 for all four activities and all four catalogs at 06:51:27 UTC. Google and Bing indexing remain unconfirmed. Keep 1,024 public paths under inspection and 20 held paths separate.
+
 [December 22 · Grade 4 road safety, crossings, turning vehicles and revised bicycle lighting guidance](KitaAlef-GRADE-FOUR-ROAD-SAFETY-2026-12-22.md) · [Live checks](../content/completion/grade-four-road-safety-dec22-live.json) · [Eligible coverage](../content/completion/worksheet-eligible-status.json)
 
 Grade 4 road safety reached ten distinct worksheets in each difficulty and ten in the union. Of 2,548 eligible difficulty cells, 1,390 meet the target and 1,158 remain open. Keep the 2,287 unmapped pairs in curriculum review.

@@ -1,5 +1,9 @@
 # KitaAlef Growth Intelligence — implementation and acceptance
 
+[December 22 · Concert ticket budgets and dashboard revision checks](KitaAlef-TOUR-BUDGET-2026-12-22.md) · [Receipts](../content/completion/tour-budget-dec22-live.json)
+
+Ten reports were already live in each of four languages on December 22. No translation gaps. No publication dates changed. The existing crawler verified 11,819 canonicals at 06:51:25 UTC. IndexNow returned HTTP 200 for all four activities and all four catalogs at 06:51:27 UTC. Google and Bing indexing remain unconfirmed. Keep 1,024 public paths under inspection and 20 held paths separate.
+
 [December 22 · Ten education reports and accessible news results](KitaAlef-NEWS-2026-12-22.md) · [Receipts](../content/completion/dec22-news-live.json)
 
 December 22 reached ten reports in each language. IndexNow acknowledged 40 of 40 article paths. IndexNow also acknowledged all four revised catalogs. Google and Bing indexing are unconfirmed. Keep 989 public URLs in the existing capped inspection workflow. Prioritize four catalogs, 40 new articles and pages with high impressions and few clicks. Keep the 20 held URLs separate.
