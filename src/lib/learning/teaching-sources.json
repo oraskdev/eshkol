@@ -19321,5 +19321,48 @@
     "url": "https://www.nhtsa.gov/sites/nhtsa.gov/files/cpsc-45-lessonplan.pdf",
     "checkedAt": "2026-12-22",
     "sourceSha256": "e3e5ad6edd904aae133f071593e094a9d7ef07be1957f10c7a0b8519f81a0c9c"
+  },
+  {
+    "lesson": "safer-school-route",
+    "sheets": [
+      "road6-routes",
+      "road6-map-key"
+    ],
+    "issuer": "UK Department for Transport · THINK!",
+    "title": "Map your journey · Ages 7–12",
+    "scope": "השוואת דרכי הליכה, איתור סיכון במפה ותכנון עם מבוגר. תרגול מקורי על נייר בנתונים בדויים, ללא יציאה לכביש.",
+    "printLabel": "THINK! · Ages 7–12 · Lesson 3",
+    "url": "https://www.think.gov.uk/resource/lesson-3-map-your-journey/",
+    "checkedAt": "2026-12-22",
+    "sourceSha256": "b16293c1430cb5c0569831ad774a7af037ec8a97fcd5002cd2c4c6b1dabb0309"
+  },
+  {
+    "lesson": "reaction-and-braking",
+    "sheets": [
+      "road6-stop-line",
+      "road6-missing-distance",
+      "road6-attention"
+    ],
+    "issuer": "UK Department for Transport · THINK!",
+    "title": "The science of stopping · Ages 7–12",
+    "scope": "השפעת הסחות דעת על זמן תגובה והבחנה בין מרחק תגובה למרחק בלימה. תרגול מקורי על נייר בנתונים בדויים, ללא יציאה לכביש.",
+    "printLabel": "THINK! · Ages 7–12 · Lesson 6",
+    "url": "https://www.think.gov.uk/resource/lesson-6-science-of-stopping/",
+    "checkedAt": "2026-12-22",
+    "sourceSha256": "153b32ea19184dd0692832589231041653fcb8e09414beba218406875ab84299"
+  },
+  {
+    "lesson": "road-safety-campaign",
+    "sheets": [
+      "road6-poster",
+      "road6-message-test"
+    ],
+    "issuer": "UK Department for Transport · THINK!",
+    "title": "Campaign spotlight · Ages 7–12",
+    "scope": "התאמת מסר בטיחות בדרכים לקהל צעיר ובדיקת בהירותו בכיתה. תרגול מקורי על נייר בנתונים בדויים, ללא יציאה לכביש.",
+    "printLabel": "THINK! · Ages 7–12 · Lesson 5",
+    "url": "https://www.think.gov.uk/resource/lesson-5-campaign-spotlight/",
+    "checkedAt": "2026-12-22",
+    "sourceSha256": "059c8d3bfde2dc2818c464d84bfb7a5a3edefde9f359e61b49f345d6a0496091"
   }
 ]
