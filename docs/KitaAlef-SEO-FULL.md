@@ -1,5 +1,9 @@
 # KitaAlef · Production, content and SEO acceptance
 
+[December 22 · Grade 4 road safety, crossings, turning vehicles and revised bicycle lighting guidance](KitaAlef-GRADE-FOUR-ROAD-SAFETY-2026-12-22.md) · [Live checks](../content/completion/grade-four-road-safety-dec22-live.json) · [Eligible coverage](../content/completion/worksheet-eligible-status.json)
+
+Grade 4 road safety reached ten distinct worksheets in each difficulty and ten in the union. Of 2,548 eligible difficulty cells, 1,390 meet the target and 1,158 remain open. Keep the 2,287 unmapped pairs in curriculum review.
+
 [December 22 · Grade 3 road safety, driveways, parking lots and revised passenger safety guidance](KitaAlef-GRADE-THREE-ROAD-SAFETY-2026-12-22.md) · [Live checks](../content/completion/grade-three-road-safety-dec22-live.json) · [Eligible coverage](../content/completion/worksheet-eligible-status.json)
 
 Grade 3 road safety reached ten distinct worksheets in each difficulty and ten in the union. Of 2,548 eligible difficulty cells, 1,386 meet the target and 1,162 remain open. Keep the 2,287 unmapped pairs in curriculum review.
