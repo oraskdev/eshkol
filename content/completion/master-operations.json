@@ -1,7 +1,7 @@
 {
   "specification": "Master Completion, Growth Intelligence & Autonomous Operations, sections 1–26",
-  "verifiedAt": "2026-12-22T03:27:04.392646+00:00",
-  "verifiedRelease": "af39ef2e05f70cc06cfacc47e708fb245b3c9b36",
+  "verifiedAt": "2026-12-22T05:27:22.021731+00:00",
+  "verifiedRelease": "e974195b4ecdbfcc1298b363694b4accd92b2c74",
   "worksheetsAutomation": "Automation_e58f29f628588191a7618304ed85e1d5",
   "growthAutomation": "Automation_129a876ce01081918ed3114a92204970",
   "terms": "Coverage pairs without age-matched primary evidence are tracked separately. Public URLs, distinct worked prompts, explanation sections, computer capabilities and provider index membership are different measurements.",
@@ -179,14 +179,14 @@
       "section": "10",
       "requirement": "Worksheet coverage",
       "target": 2548,
-      "verifiedProductionCount": 1386,
-      "remaining": 1162,
-      "qualityVerification": "Grade 3 road safety has ten distinct URLs in each difficulty and across the union. 340 of 637 eligible pairs reach ten at all levels. 300 cells remain empty.",
+      "verifiedProductionCount": 1390,
+      "remaining": 1158,
+      "qualityVerification": "Grade 4 road safety has ten distinct URLs in each difficulty and across the union. 341 of 637 eligible pairs reach ten at all levels. 300 cells remain empty.",
       "dependencies": "age-matched-source-v1 production API",
       "status": "in_progress",
-      "productionEvidence": "content/completion/grade-three-road-safety-dec22-live.json",
-      "nextAction": "Refresh both branches and the live age-matched-source-v1 coverage. Grade 4 road safety currently has six distinct worksheets in each difficulty. Review existing tasks and verify a grade-specific primary source before adding four. Keep the 19 general preschool URLs under separate review.",
-      "lastCheckedAt": "2026-12-22T03:27:04.392646+00:00",
+      "productionEvidence": "content/completion/grade-four-road-safety-dec22-live.json",
+      "nextAction": "Refresh both branches and the live age-matched-source-v1 coverage. Grade 5 road safety currently has six distinct worksheets in each difficulty. Review existing tasks and verify a grade-specific primary source before adding four. Keep the 19 general preschool URLs under separate review.",
+      "lastCheckedAt": "2026-12-22T05:27:22.021731+00:00",
       "inventoryEvidence": "content/completion/worksheet-eligible-status.json",
       "preschoolAudit": {
         "thresholdChanges": [
@@ -247,12 +247,12 @@
         ],
         "excludingGeneral": {
           "total": 2548,
-          "satisfied": 1382,
-          "remaining": 1166,
+          "satisfied": 1386,
+          "remaining": 1162,
           "empty": 327
         },
         "decision": "Keep published denominator. Require cohort evidence before treating a general preschool entry as accepted.",
-        "evidence": "content/completion/grade-three-road-safety-dec22-live.json#structuralAudit"
+        "evidence": "content/completion/grade-four-road-safety-dec22-live.json#structuralAudit"
       }
     },
     {
@@ -261,12 +261,12 @@
       "target": "Every printable receives a usable preview, tasks and verified solutions",
       "verifiedProductionCount": null,
       "remaining": "Open until item-level acceptance",
-      "qualityVerification": "Ten Grade 3 road safety URLs, 40 tasks and worked answers, 20 signed PDF pages, QR destinations, logo and watermark checks. Other cohorts remain open.",
+      "qualityVerification": "Ten Grade 4 road safety URLs, 40 tasks and worked answers, 20 signed PDF pages, QR destinations, logo and watermark checks. Other cohorts remain open.",
       "dependencies": "Protected QA sessions and print receipts",
       "status": "in_progress",
-      "productionEvidence": "content/completion/grade-three-road-safety-dec22-live.json",
+      "productionEvidence": "content/completion/grade-four-road-safety-dec22-live.json",
       "nextAction": "Review the next eligible cohort, including individual print checks and worked answers.",
-      "lastCheckedAt": "2026-12-22T03:27:04.392646+00:00"
+      "lastCheckedAt": "2026-12-22T05:27:22.021731+00:00"
     },
     {
       "section": "12",
@@ -556,25 +556,25 @@
     },
     "lessons": {
       "target": 2000,
-      "verifiedProductionCount": 2075,
+      "verifiedProductionCount": 2077,
       "remaining": 0,
-      "qualityVerification": "Each new lesson links to two pedestrian worksheets. Two earlier lessons were updated.",
+      "qualityVerification": "Each new lesson links to two pedestrian worksheets. Updated the earlier bicycle lighting lesson.",
       "dependencies": "Verified educational resources",
       "status": "met",
-      "productionEvidence": "content/completion/grade-three-road-safety-dec22-live.json",
+      "productionEvidence": "content/completion/grade-four-road-safety-dec22-live.json",
       "nextAction": "Verify current production and complete remaining educational scope",
-      "lastCheckedAt": "2026-12-22T03:27:04.392646+00:00"
+      "lastCheckedAt": "2026-12-22T05:27:22.021731+00:00"
     },
     "worksheets": {
       "target": 5000,
-      "verifiedProductionCount": 5960,
+      "verifiedProductionCount": 5964,
       "remaining": 0,
-      "qualityVerification": "Four new Grade 3 road safety printables with 16 tasks. Corrected six existing worksheets in place.",
+      "qualityVerification": "Four new Grade 4 road safety printables with 16 tasks. Corrected three existing worksheets in place.",
       "dependencies": "Verified educational resources",
       "status": "met",
-      "productionEvidence": "content/completion/grade-three-road-safety-dec22-live.json",
+      "productionEvidence": "content/completion/grade-four-road-safety-dec22-live.json",
       "nextAction": "Verify current production and complete remaining educational scope",
-      "lastCheckedAt": "2026-12-22T03:27:04.392646+00:00"
+      "lastCheckedAt": "2026-12-22T05:27:22.021731+00:00"
     },
     "toolsAndGames": {
       "target": 300,
@@ -633,14 +633,14 @@
     },
     "publicPagesExcludingNews": {
       "target": 9600,
-      "verifiedProductionCount": 10930,
+      "verifiedProductionCount": 10936,
       "remaining": 0,
-      "qualityVerification": "Editorial acceptance count. Four new worksheets, two new lessons and one Grade 3 road safety catalog checked on production.",
+      "qualityVerification": "Editorial acceptance count. Four new worksheets, two new lessons and one Grade 4 road safety catalog checked on production.",
       "dependencies": "Verified educational resources",
       "status": "met",
-      "productionEvidence": "content/completion/grade-three-road-safety-dec22-live.json",
+      "productionEvidence": "content/completion/grade-four-road-safety-dec22-live.json",
       "nextAction": "Verify current production and complete remaining educational scope",
-      "lastCheckedAt": "2026-12-22T03:27:04.392646+00:00"
+      "lastCheckedAt": "2026-12-22T05:27:22.021731+00:00"
     },
     "reviewedIntents": {
       "target": 824,
@@ -698,7 +698,7 @@
       "lastCheckedAt": "2026-12-20T01:12:37.722955+00:00"
     }
   },
-  "deployment": "dep-dcku4rou01pc73ei29g0",
+  "deployment": "dep-dckvtmm0tbcc73eid0e0",
   "automationReceipts": [
     {
       "id": "Automation_e58f29f628588191a7618304ed85e1d5",
@@ -2965,7 +2965,7 @@
       "/en/stock-market-for-kids/charts",
       "/ru/stock-market-for-kids/charts"
     ],
-    "nextAction": "Carry 1013 activeInspectionPaths from content/completion/grade-three-road-safety-dec22-live.json in the existing capped URL Inspection job. Preserve source holds, recheck GA4, Bing, live national views and recrawl evidence."
+    "nextAction": "Carry 1024 activeInspectionPaths from content/completion/grade-four-road-safety-dec22-live.json in the existing capped URL Inspection job. Preserve source holds, recheck GA4, Bing, live national views and recrawl evidence."
   },
   "pairLabVerification": {
     "verifiedAt": "2026-12-14T15:26:19.661567+00:00",
@@ -3990,5 +3990,14 @@
     "snapshot": "content/completion/worksheet-eligible-status.json",
     "remainingCells": 1162,
     "pendingInspectionFile": "content/completion/grade-three-road-safety-dec22-live.json#activeInspectionPaths"
+  },
+  "gradeFourRoadSafetyVerification": {
+    "verifiedAt": "2026-12-22T05:27:22.021731+00:00",
+    "release": "e974195b4ecdbfcc1298b363694b4accd92b2c74",
+    "report": "docs/KitaAlef-GRADE-FOUR-ROAD-SAFETY-2026-12-22.md",
+    "evidence": "content/completion/grade-four-road-safety-dec22-live.json",
+    "snapshot": "content/completion/worksheet-eligible-status.json",
+    "remainingCells": 1158,
+    "pendingInspectionFile": "content/completion/grade-four-road-safety-dec22-live.json#activeInspectionPaths"
   }
 }
