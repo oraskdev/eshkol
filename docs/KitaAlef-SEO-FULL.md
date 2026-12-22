@@ -1,5 +1,9 @@
 # KitaAlef · Production, content and SEO acceptance
 
+[December 22 · Grade 5 school bus safety and live coverage](KitaAlef-GRADE-FIVE-ROAD-SAFETY-2026-12-22.md) · [Receipts](../content/completion/grade-five-road-safety-dec22-live.json) · [Eligible coverage](../content/completion/worksheet-eligible-status.json)
+
+Grade 5 road safety reached ten worksheets per difficulty and ten distinct URLs in the union. Of 2,548 eligible cells, 1,394 meet the target and 1,154 remain open. Keep 2,287 unmapped pairs separate and carry 1,031 URLs for inspection. Google and Bing indexing for this release remains unconfirmed.
+
 [December 22 · Concert ticket budgets and dashboard revision checks](KitaAlef-TOUR-BUDGET-2026-12-22.md) · [Receipts](../content/completion/tour-budget-dec22-live.json)
 
 Ten reports were already live in each of four languages on December 22. No translation gaps. No publication dates changed. The existing crawler verified 11,819 canonicals at 06:51:25 UTC. IndexNow returned HTTP 200 for all four activities and all four catalogs at 06:51:27 UTC. Google and Bing indexing remain unconfirmed. Keep 1,024 public paths under inspection and 20 held paths separate.
