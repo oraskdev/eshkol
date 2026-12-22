@@ -1,7 +1,7 @@
 {
   "specification": "Master Completion, Growth Intelligence & Autonomous Operations, sections 1–26",
-  "verifiedAt": "2026-12-21T23:42:16.800863+00:00",
-  "verifiedRelease": "4a47c2bffa44f69e630efc1c6fa854bfc2167ca3",
+  "verifiedAt": "2026-12-22T01:23:57.549607+00:00",
+  "verifiedRelease": "de6d5356214a5b337d0d067f0948b0c5c7799592",
   "worksheetsAutomation": "Automation_e58f29f628588191a7618304ed85e1d5",
   "growthAutomation": "Automation_129a876ce01081918ed3114a92204970",
   "terms": "Coverage pairs without age-matched primary evidence are tracked separately. Public URLs, distinct worked prompts, explanation sections, computer capabilities and provider index membership are different measurements.",
@@ -179,14 +179,14 @@
       "section": "10",
       "requirement": "Worksheet coverage",
       "target": 2548,
-      "verifiedProductionCount": 1378,
-      "remaining": 1170,
-      "qualityVerification": "Grade 4 physics has ten distinct URLs in each difficulty and across the union. 338 of 637 eligible pairs reach ten at all levels. 300 cells remain empty.",
+      "verifiedProductionCount": 1382,
+      "remaining": 1166,
+      "qualityVerification": "Grade 5 physics has ten distinct URLs in each difficulty and across the union. 339 of 637 eligible pairs reach ten at all levels. 300 cells remain empty.",
       "dependencies": "age-matched-source-v1 production API",
       "status": "in_progress",
-      "productionEvidence": "content/completion/grade-four-physics-dec21-live.json",
-      "nextAction": "Refresh both branches and age-matched-source-v1 before choosing the next eligible pair. Grade 5 physics presently has four URLs in each difficulty. Verify distinct Grade 5 tasks and sources before publication. Retain the 19 general preschool URLs for separate age review.",
-      "lastCheckedAt": "2026-12-21T05:18:57.571507+00:00",
+      "productionEvidence": "content/completion/grade-five-physics-dec22-live.json",
+      "nextAction": "Refresh both branches and the live age-matched-source-v1 coverage. Grade 3 road safety has six distinct worksheets in each difficulty. Review existing tasks and verify a grade-specific primary source before adding four. Keep the 19 general preschool URLs under separate review.",
+      "lastCheckedAt": "2026-12-22T01:23:57.549607+00:00",
       "inventoryEvidence": "content/completion/worksheet-eligible-status.json",
       "preschoolAudit": {
         "thresholdChanges": [
@@ -247,12 +247,12 @@
         ],
         "excludingGeneral": {
           "total": 2548,
-          "satisfied": 1374,
-          "remaining": 1174,
+          "satisfied": 1378,
+          "remaining": 1170,
           "empty": 327
         },
         "decision": "Keep published denominator. Require cohort evidence before treating a general preschool entry as accepted.",
-        "evidence": "content/completion/grade-four-physics-dec21-live.json#structuralAudit"
+        "evidence": "content/completion/grade-five-physics-dec22-live.json#structuralAudit"
       }
     },
     {
@@ -261,12 +261,12 @@
       "target": "Every printable receives a usable preview, tasks and verified solutions",
       "verifiedProductionCount": null,
       "remaining": "Open until item-level acceptance",
-      "qualityVerification": "Ten Grade 4 physics URLs, 40 tasks and worked answers, 20 signed PDF pages, QR destinations, logo and watermark checks. Other cohorts remain open.",
+      "qualityVerification": "Ten Grade 5 physics URLs, 40 tasks and worked answers, 20 signed PDF pages, QR destinations, logo and watermark checks. Other cohorts remain open.",
       "dependencies": "Protected QA sessions and print receipts",
       "status": "in_progress",
-      "productionEvidence": "content/completion/grade-four-physics-dec21-live.json",
+      "productionEvidence": "content/completion/grade-five-physics-dec22-live.json",
       "nextAction": "Review the next eligible cohort, including individual print checks and worked answers.",
-      "lastCheckedAt": "2026-12-21T05:18:57.571507+00:00"
+      "lastCheckedAt": "2026-12-22T01:23:57.549607+00:00"
     },
     {
       "section": "12",
@@ -556,25 +556,25 @@
     },
     "lessons": {
       "target": 2000,
-      "verifiedProductionCount": 2071,
+      "verifiedProductionCount": 2073,
       "remaining": 0,
       "qualityVerification": "Each new lesson links to three investigations.",
       "dependencies": "Verified educational resources",
       "status": "met",
-      "productionEvidence": "content/completion/grade-four-physics-dec21-live.json",
+      "productionEvidence": "content/completion/grade-five-physics-dec22-live.json",
       "nextAction": "Verify current production and complete remaining educational scope",
-      "lastCheckedAt": "2026-12-21T05:18:57.571507+00:00"
+      "lastCheckedAt": "2026-12-22T01:23:57.549607+00:00"
     },
     "worksheets": {
       "target": 5000,
-      "verifiedProductionCount": 5950,
+      "verifiedProductionCount": 5956,
       "remaining": 0,
-      "qualityVerification": "Six new Grade 4 physics printables with 24 staged tasks. Existing URLs preserved.",
+      "qualityVerification": "Six new Grade 5 physics printables with 24 staged tasks. Existing URLs preserved.",
       "dependencies": "Verified educational resources",
       "status": "met",
-      "productionEvidence": "content/completion/grade-four-physics-dec21-live.json",
+      "productionEvidence": "content/completion/grade-five-physics-dec22-live.json",
       "nextAction": "Verify current production and complete remaining educational scope",
-      "lastCheckedAt": "2026-12-21T05:18:57.571507+00:00"
+      "lastCheckedAt": "2026-12-22T01:23:57.549607+00:00"
     },
     "toolsAndGames": {
       "target": 300,
@@ -633,14 +633,14 @@
     },
     "publicPagesExcludingNews": {
       "target": 9600,
-      "verifiedProductionCount": 10916,
+      "verifiedProductionCount": 10924,
       "remaining": 0,
-      "qualityVerification": "Editorial acceptance count. Six new worksheets, two lessons and one Grade 4 physics catalog checked on production.",
+      "qualityVerification": "Editorial acceptance count. Six new worksheets, two lessons and one Grade 5 physics catalog checked on production.",
       "dependencies": "Verified educational resources",
       "status": "met",
-      "productionEvidence": "content/completion/grade-four-physics-dec21-live.json",
+      "productionEvidence": "content/completion/grade-five-physics-dec22-live.json",
       "nextAction": "Verify current production and complete remaining educational scope",
-      "lastCheckedAt": "2026-12-21T05:18:57.571507+00:00"
+      "lastCheckedAt": "2026-12-22T01:23:57.549607+00:00"
     },
     "reviewedIntents": {
       "target": 824,
@@ -698,7 +698,7 @@
       "lastCheckedAt": "2026-12-20T01:12:37.722955+00:00"
     }
   },
-  "deployment": "dep-dckqri8n74is73cbmdcg",
+  "deployment": "dep-dcksbfon74is73cds5ag",
   "automationReceipts": [
     {
       "id": "Automation_e58f29f628588191a7618304ed85e1d5",
@@ -2965,7 +2965,7 @@
       "/en/stock-market-for-kids/charts",
       "/ru/stock-market-for-kids/charts"
     ],
-    "nextAction": "Keep 989 public URLs in the existing capped inspection workflow. Prioritize four catalogs, 40 new articles and pages with high impressions and few clicks. Keep the 20 held URLs separate. See content/completion/dec22-news-live.json."
+    "nextAction": "Carry 998 activeInspectionPaths from content/completion/grade-five-physics-dec22-live.json in the existing capped URL Inspection job. Preserve source holds, recheck GA4, Bing, live national views and recrawl evidence."
   },
   "pairLabVerification": {
     "verifiedAt": "2026-12-14T15:26:19.661567+00:00",
@@ -3972,5 +3972,14 @@
     "pendingInspectionCount": 989,
     "sourceHolds": "content/completion/dec22-news-live.json#sourceHolds",
     "nextDay": "content/completion/dec22-news-live.json#leadsForReviewOnlyDec23"
+  },
+  "gradeFivePhysicsVerification": {
+    "verifiedAt": "2026-12-22T01:23:57.549607+00:00",
+    "release": "de6d5356214a5b337d0d067f0948b0c5c7799592",
+    "report": "docs/KitaAlef-GRADE-FIVE-PHYSICS-2026-12-22.md",
+    "evidence": "content/completion/grade-five-physics-dec22-live.json",
+    "snapshot": "content/completion/worksheet-eligible-status.json",
+    "remainingCells": 1166,
+    "pendingInspectionFile": "content/completion/grade-five-physics-dec22-live.json#activeInspectionPaths"
   }
 }

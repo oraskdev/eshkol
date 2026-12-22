@@ -1,5 +1,9 @@
 # KitaAlef · Production, content and SEO acceptance
 
+[December 22 · Grade 5 physics, gravity and shadows](KitaAlef-GRADE-FIVE-PHYSICS-2026-12-22.md) · [Live checks](../content/completion/grade-five-physics-dec22-live.json) · [Eligible coverage](../content/completion/worksheet-eligible-status.json)
+
+Grade 5 physics reached ten distinct worksheets in each difficulty and ten in the union. Of 2,548 eligible difficulty cells, 1,382 meet the target and 1,166 remain open. Keep the 2,287 unmapped pairs in curriculum review.
+
 [December 22 · Ten education reports and accessible news results](KitaAlef-NEWS-2026-12-22.md) · [Receipts](../content/completion/dec22-news-live.json)
 
 December 22 reached ten reports in each language. IndexNow acknowledged 40 of 40 article paths. IndexNow also acknowledged all four revised catalogs. Google and Bing indexing are unconfirmed. Keep 989 public URLs in the existing capped inspection workflow. Prioritize four catalogs, 40 new articles and pages with high impressions and few clicks. Keep the 20 held URLs separate.
