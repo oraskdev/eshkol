@@ -3,6 +3,15 @@ import type { Locale } from "../i18n/config";
 // Expose a link only after matching its public story in the requested language.
 export const activities = [
   {
+    slug: "boise-music-tour-budget", anchor: "tour-budget",
+    title: {
+      he: "נקודת איזון · כמה כרטיסים צריך למכור להופעה?",
+      en: "Break-even point · How many concert tickets must we sell?",
+      ar: "نقطة التعادل · كم تذكرة علينا أن نبيع للحفل؟",
+      ru: "Точка безубыточности · Сколько билетов нужно продать на концерт?",
+    },
+  },
+  {
     slug: "okuma-research-and-fiction", anchor: "voice-lab",
     title: {
       he: "עובדה ובדיון · איך מבחינים בין קול המספר לדברי הסופרת?",

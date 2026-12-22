@@ -1,3 +1,4 @@
+import { TourBudget } from "./TourBudget";
 import { VoiceLab } from "./VoiceLab";
 import { RateLab } from "./RateLab";
 import { ArchiveLab } from "./ArchiveLab";
@@ -209,6 +210,7 @@ export async function Story({
             <p>{s.text}</p>
           </section>
         ))}
+        {channel === "news" && slug === "boise-music-tour-budget" && <TourBudget locale={t.locale} />}
         {channel === "news" && slug === "okuma-research-and-fiction" && <VoiceLab locale={t.locale} />}
         {channel === "news" && slug === "york-documentation-study" && <RateLab locale={t.locale} />}
         {channel === "news" && slug === "fromkin-archive-proposals" && <ArchiveLab locale={t.locale} />}

@@ -47,6 +47,7 @@ it("locates Wi-Fi activities with a keyboard space or a nonbreaking hyphen", () 
 
 it("finds the localized lab link only for a valid edition of the matching report", () => {
   for (const [slug, he, en, ar, ru] of [
+    ["boise-music-tour-budget", "נקודת איזון", "break-even point", "نقطة التعادل", "точка безубыточности"],
     ["okuma-research-and-fiction", "עובדה ובדיון", "fact and fiction", "الحقيقة والخيال", "факт и вымысел"],
     ["york-documentation-study", "נקודות אחוז", "percentage points", "النقاط المئوية", "процентные пункты"],
     ["fromkin-archive-proposals", "ראיות היסטוריות", "historical evidence", "الأدلة التاريخية", "исторические свидетельства"],
