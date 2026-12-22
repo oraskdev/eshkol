@@ -19293,5 +19293,33 @@
     "url": "https://www.nhtsa.gov/sites/nhtsa.gov/files/cpsc-45-lessonplan.pdf",
     "checkedAt": "2026-12-22",
     "sourceSha256": "e3e5ad6edd904aae133f071593e094a9d7ef07be1957f10c7a0b8519f81a0c9c"
+  },
+  {
+    "lesson": "school-bus-boarding",
+    "sheets": [
+      "road5-boarding",
+      "road5-waiting"
+    ],
+    "issuer": "National Highway Traffic Safety Administration",
+    "title": "Child Pedestrian Safety Curriculum · Grades 4–5 · Lesson 5: School Bus Safety",
+    "scope": "המתנה על המדרכה הרחק מהכביש, עלייה באות הנהג ושימוש במעקה. מצבים וטבלאות מקוריים לעבודה בכיתה על נייר בלבד.",
+    "printLabel": "NHTSA, Grades 4–5, Lesson 5",
+    "url": "https://www.nhtsa.gov/sites/nhtsa.gov/files/cpsc-45-lessonplan.pdf",
+    "checkedAt": "2026-12-22",
+    "sourceSha256": "e3e5ad6edd904aae133f071593e094a9d7ef07be1957f10c7a0b8519f81a0c9c"
+  },
+  {
+    "lesson": "school-bus-safe-exit",
+    "sheets": [
+      "road5-exit",
+      "road5-lost-item"
+    ],
+    "issuer": "National Highway Traffic Safety Administration",
+    "title": "Child Pedestrian Safety Curriculum · Grades 4–5 · Lesson 5: School Bus Safety",
+    "scope": "ירידה לאחר עצירה מלאה, התרחקות מהאוטובוס ובקשת עזרה כשחפץ נופל. מצבים וטבלאות מקוריים לעבודה בכיתה על נייר בלבד.",
+    "printLabel": "NHTSA, Grades 4–5, Lesson 5",
+    "url": "https://www.nhtsa.gov/sites/nhtsa.gov/files/cpsc-45-lessonplan.pdf",
+    "checkedAt": "2026-12-22",
+    "sourceSha256": "e3e5ad6edd904aae133f071593e094a9d7ef07be1957f10c7a0b8519f81a0c9c"
   }
 ]
