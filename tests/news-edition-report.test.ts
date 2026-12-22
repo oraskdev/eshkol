@@ -1,3 +1,4 @@
+import { TourBudget } from "../src/components/editorial/TourBudget";
 import { VoiceLab } from "../src/components/editorial/VoiceLab";
 import { RateLab } from "../src/components/editorial/RateLab";
 import { ArchiveLab } from "../src/components/editorial/ArchiveLab";
@@ -498,7 +499,14 @@ it("shows only current published activities with a matching receipt and keeps pe
   expect(changed).toContain("אישורי IndexNow 1 מתוך 1");
   expect(changed).not.toContain("/en/news/");
   const later = {...current,articles:current.articles.map(a=>({...a,updated:"2026-12-22T00:00:00Z"}))};
-  expect(renderToStaticMarkup(createElement(ActivitySubmissions,{report:later,rows:activities}))).not.toContain("#rate-lab");
+  const outdated = renderToStaticMarkup(createElement(ActivitySubmissions,{report:later,rows:activities}));
+  expect(outdated).not.toContain("#rate-lab");
+  expect(outdated).toContain("מהדורות לבדיקה חוזרת · 1");
+  expect(outdated).not.toContain("אישורי IndexNow");
+  const mixed = {...report,articles:report.articles.map((a,i)=>i ? a : {...a,revised:null})};
+  const some = renderToStaticMarkup(createElement(ActivitySubmissions,{report:mixed,rows:activities}));
+  expect(some).toContain("מהדורות לבדיקה חוזרת · 1");
+  expect(some.match(/#rate-lab/g)).toHaveLength(3);
 });
 
 it("moves activity receipts into the preceding week at Israel midnight and expires them after seven full days", async () => {
@@ -530,4 +538,19 @@ it("moves activity receipts into the preceding week at Israel midnight and expir
   expect(revised).not.toContain("/en/news/");
   await prisma.publication.update({where:{slug},data:{status:"DRAFT",updatedAt:sent}});
   expect(await panel("2026-12-21T22:00:00Z")).not.toContain("#voice-lab");
+});
+
+it("shows a complete concert budget with worked rounding and a capacity challenge before hydration", () => {
+  for (const locale of LOCALES) {
+    const html = renderToStaticMarkup(createElement(TourBudget, {locale}));
+    expect(html.match(/disabled=""/g)).toHaveLength(4);
+    expect(html).toContain("54 × 15 = 810");
+    expect(html).toContain("600 + 54 × 4 = 816");
+    expect(html).toContain("600 ÷ 11⌉ = 55");
+    expect(html).toContain("816 − 810 = 6");
+    expect(html).toContain("605");
+    expect(html).toContain("594");
+  }
+  expect(editionRevision("boise-music-tour-budget",null)).toBe("2026-12-22");
+  expect(editionRevision("boise-music-tour-budget","2026-12-23")).toBe("2026-12-23");
 });

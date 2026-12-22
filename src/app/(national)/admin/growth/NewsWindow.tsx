@@ -160,18 +160,30 @@ export function ActivitySubmissions({ rows, report }: {
   if (!rows || !report) return <p role="status">נתוני המסירה של הפעילויות אינם זמינים כרגע.</p>;
   const byPath = new Map(rows.map(row => [row.path, row]));
   function period(heading: string, articles: EditionReport["previousArticles"]) {
+    let unverified = 0;
     const current = articles.flatMap(article => {
       const row = byPath.get(article.path);
-      if (!row || article.revised !== row.date || article.updated.slice(0,10) > row.date) return [];
+      if (!row) return [];
+      if (article.revised !== row.date || article.updated.slice(0,10) > row.date) {
+        unverified++;
+        return [];
+      }
       // An earlier receipt cannot cover a later correction on the same UTC day.
       const ack = row.ack && row.ack.time >= article.updated ? row.ack : null;
       return [{ ...row, ack, published:article.date, stale:!!row.ack && !ack }];
     });
-    if (!current.length) return <p>{heading} · אין מהדורות עם פעילות להשוואה.</p>;
+    const warning = unverified > 0 && <p role="status">
+      מהדורות לבדיקה חוזרת · {unverified}. תאריך העדכון אינו תואם לגרסת הפעילות.
+      המהדורות האלה אינן נכללות בספירת האישורים.
+    </p>;
+    if (!current.length) return warning
+      ? <div><strong>{heading}</strong>{warning}</div>
+      : <p>{heading} · אין מהדורות עם פעילות להשוואה.</p>;
     const accepted = current.filter(row => row.ack?.status === 200).length;
     const pending = current.filter(row => row.ack?.status === 202).length;
     return <details className="daily-editions">
       <summary>{heading} · אישורי IndexNow {accepted + pending} מתוך {current.length}</summary>
+      {warning}
       <p>התקבלו {accepted} · ממתינים לאימות מפתח {pending} · ללא אישור עדכני {current.length - accepted - pending}</p>
       <p>תאריך הפרסום לפי שעון ישראל. כל מהדורת שפה נספרת בנפרד. הקבלה אינה מאשרת שהכתבה מופיעה בחיפוש.</p>
       {LOCALES.map(locale => {
