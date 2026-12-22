@@ -12557,14 +12557,18 @@
   },
   {
     "lesson": "bike-lights-reflect",
-    "sheets": [],
-    "issuer": "ויקיפדיה",
-    "title": "Bicycle lighting",
-    "scope": "הערך מסביר שתפקיד הפנסים ומחזירי האור הוא בעיקר להפוך את הרוכב לגלוי, מציין שמקומות רבים מחייבים אור לבן מלפנים ואדום מאחור, ומפרט את מחזירי האור שהתקן האמריקאי דורש. רשימת הבדיקה, הניסוי עם הפנס והשאלה נכתבו לתרגול.",
-    "printLabel": "Wikipedia (English), Bicycle lighting",
-    "url": "https://en.wikipedia.org/wiki/Bicycle_lighting",
-    "checkedAt": "2026-12-06",
-    "sourceSha256": "6c5df37b310266396e5c67dde3e348f7cbcd7d97afd505cc36cb22d42703d673"
+    "sheets": [
+      "bike-light-colors-check-n13",
+      "reflector-flashlight-test-n13",
+      "bike-lights-detective-t18"
+    ],
+    "issuer": "National Highway Traffic Safety Administration",
+    "title": "Bicycle Safety · Prepare Before Heading Out",
+    "scope": "פנס קדמי לבן, פנס אחורי אדום ומחזירי אור בחושך ובראות לקויה. הניסוי בכיתה ורשימות הבדיקה הם פעילויות מקוריות.",
+    "printLabel": "NHTSA, Bicycle Safety",
+    "url": "https://www.nhtsa.gov/road-safety/bicycle-safety",
+    "checkedAt": "2026-12-22",
+    "sourceSha256": "bc655f7b63401b0439730b092a010a3222cefbd2fe4714ba4880d7e83ec5a691"
   },
   {
     "lesson": "door-zone-reach",
@@ -19261,5 +19265,33 @@
     "url": "https://www.nhtsa.gov/sites/nhtsa.gov/files/cpsc-23-lessonplan.pdf",
     "checkedAt": "2026-12-22",
     "sourceSha256": "7d2b89f3f8796fcec5db93aa1eb0239b236cdd39c342aba1fcd189bb9e75931f"
+  },
+  {
+    "lesson": "crosswalk-clear-view",
+    "sheets": [
+      "road4-view",
+      "road4-detour"
+    ],
+    "issuer": "National Highway Traffic Safety Administration",
+    "title": "Child Pedestrian Safety Curriculum · Grades 4–5 · Lesson 2",
+    "scope": "בחירת מקום חצייה עם ראות לשני הצדדים והימנעות ממכשולים שמסתירים את התנועה. התרגילים והטבלאות מקוריים ומיועדים לעבודה על נייר עם מבוגר.",
+    "printLabel": "NHTSA, Grades 4–5, Lesson 2",
+    "url": "https://www.nhtsa.gov/sites/nhtsa.gov/files/cpsc-45-lessonplan.pdf",
+    "checkedAt": "2026-12-22",
+    "sourceSha256": "e3e5ad6edd904aae133f071593e094a9d7ef07be1957f10c7a0b8519f81a0c9c"
+  },
+  {
+    "lesson": "intersection-turning-traffic",
+    "sheets": [
+      "road4-turns",
+      "road4-signal"
+    ],
+    "issuer": "National Highway Traffic Safety Administration",
+    "title": "Child Pedestrian Safety Curriculum · Grades 4–5 · Lesson 3",
+    "scope": "בדיקה לכל הכיוונים בצומת, תשומת לב לרכב פונה והמשך בדיקת התנועה גם כשיש רמזור. התרגילים והטבלאות מקוריים ומיועדים לעבודה על נייר עם מבוגר.",
+    "printLabel": "NHTSA, Grades 4–5, Lesson 3",
+    "url": "https://www.nhtsa.gov/sites/nhtsa.gov/files/cpsc-45-lessonplan.pdf",
+    "checkedAt": "2026-12-22",
+    "sourceSha256": "e3e5ad6edd904aae133f071593e094a9d7ef07be1957f10c7a0b8519f81a0c9c"
   }
 ]
