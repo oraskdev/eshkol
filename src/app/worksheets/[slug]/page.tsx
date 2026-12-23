@@ -71,8 +71,8 @@ export default async function Page({ params }: Props) {
         <p>
           {bandLabel(w.band, t.locale)} · {t(w.level)} · PDF
         </p>
-        <h1>{w.title}</h1>
-        <p>{w.intro}</p>
+        <h1>{isolateMath(w.title)}</h1>
+        <p>{isolateMath(w.intro)}</p>
         <PrintPreview item={key} title={w.title} lang={w.lang} />
         <section className="resource-preview public-sample" id="worksheet-text-preview">
           <h2>{t("מתוך דף העבודה")}</h2>

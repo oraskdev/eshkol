@@ -1,3 +1,4 @@
+import { isolateMath } from "@/lib/learning/math-direction";
 import { localePath } from "@/lib/i18n/config";
 import { scaledGraph } from "@/lib/learning/scaled-graphs";
 import { practiceCounts, practiceHeadings } from "@/lib/learning/measurement-practice";
@@ -228,8 +229,8 @@ export async function LibrarySearch({
                 .filter(Boolean)
                 .join(" · ")}
             </small>
-            <strong>{r.title}</strong>
-            <p>{r.intro}</p>
+            <strong>{isolateMath(r.title)}</strong>
+            <p>{isolateMath(r.intro)}</p>
             {practiceOnly && (
               <span className={styles.count}>
                 {questions(r.practiceCount ?? 0)}

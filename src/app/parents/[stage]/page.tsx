@@ -1,3 +1,4 @@
+import { isolateMath } from "@/lib/learning/math-direction";
 import Link from "next/link";
 import { notFound } from "next/navigation";
 import { SiteFrame } from "@/components/marketing/SiteFrame";
@@ -64,8 +65,8 @@ export default async function Page({ params }: Props) {
         </nav>
         <header className={tracks ? "familyPlayHeader" : undefined}>
           <div>
-            <h1>{entry.title}</h1>
-            <p>{entry.intro}</p>
+            <h1>{isolateMath(entry.title)}</h1>
+            <p>{isolateMath(entry.intro)}</p>
             <div className="familyActions">
               {tracks && <a href="#play">למשחקים</a>}
               <a href="#try">{entry.grade ? "לתרגול המשותף" : "לפעילות"}</a>
@@ -118,16 +119,16 @@ export default async function Page({ params }: Props) {
           </section>
           <section id="try">
             <h2>{entry.activity}</h2>
-            <ol>{entry.steps.map(step => <li key={step}>{step}</li>)}</ol>
+            <ol>{entry.steps.map(step => <li key={step}>{isolateMath(step)}</li>)}</ol>
             <details>
               <summary>{entry.grade ? "פתרון והסבר" : "דוגמה לסיום הפעילות"}</summary>
-              <p>{entry.solution}</p>
+              <p>{isolateMath(entry.solution)}</p>
             </details>
           </section>
         </div>
         <section className="familyQuestion">
           <h2>{entry.question}</h2>
-          <p>{entry.answer}</p>
+          <p>{isolateMath(entry.answer)}</p>
         </section>
         <section className="familyLearn">
           <h2>עוד פעילויות לבחירה</h2>
@@ -135,14 +136,14 @@ export default async function Page({ params }: Props) {
             const lesson = findResource(slug)!;
             return <Link key={slug} href={"/learn/" + slug}>
               <span>{lesson.subject} · {entry.grade ? entry.label : lesson.band.replace(/([0-9])–([0-9])/, "$1 עד $2")}</span>
-              <strong>{lesson.title}</strong>
+              <strong>{isolateMath(lesson.title)}</strong>
             </Link>;
           })}</div>
         </section>
         <div className="familyPair familyReading">
           <section>
             <h2>במגזין להורים</h2>
-            {guide && <Link href={"/magazine/" + entry.edition}><strong>{guide.title}</strong><p>{guide.intro}</p></Link>}
+            {guide && <Link href={"/magazine/" + entry.edition}><strong>{isolateMath(guide.title)}</strong><p>{isolateMath(guide.intro)}</p></Link>}
             <Link href={"/magazine/category/" + (entry.grade ? "elementary" : "kindergarten")}>
               {entry.grade ? "לכל כתבות בית הספר היסודי" : "לכל כתבות הגן והגיל הרך"}
             </Link>

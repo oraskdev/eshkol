@@ -1,3 +1,4 @@
+import { isolateMath } from "@/lib/learning/math-direction";
 import "@/components/learning/public-preview.css";
 import Link from "next/link";
 import { notFound } from "next/navigation";
@@ -55,9 +56,9 @@ export default async function Page({ params }: Props) {
         <p>{t(topic)} · {arcade ? t("משחק עם רמות, ניקוד וכוכבים") : t("אתגר ליחיד")}</p>
         <h1>{title}</h1>
         {/* The game comes straight after the heading so the start button is near the top on a phone; the description follows it. */}
-        {!arcade && <p>{desc}</p>}
+        {!arcade && <p>{isolateMath(desc)}</p>}
         {arcade ? <ArcadeGame slug={k} title={title} /> : <PuzzlePlayer slug={k} title={title} />}
-        {arcade && <p>{desc}</p>}
+        {arcade && <p>{isolateMath(desc)}</p>}
         {arcade && steps && (
           <details className="game-steps">
             <summary>{t("החידה המקורית, צעד אחר צעד")}</summary>

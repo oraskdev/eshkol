@@ -1,3 +1,4 @@
+import { isolateMath } from "@/lib/learning/math-direction";
 import Link from "next/link";
 import { normalizeSearch } from "@/lib/learning/search";
 import { studioItems } from "@/lib/learning/studio";
@@ -69,8 +70,8 @@ export function ToolDirectory({ query }: { query: string }) {
       <div className="resource-grid">
         {items.map((i) => (
           <Link key={i.href} href={i.href}>
-            <strong>{i.title}</strong>
-            <p>{i.detail}</p>
+            <strong>{isolateMath(i.title)}</strong>
+            <p>{isolateMath(i.detail)}</p>
           </Link>
         ))}
       </div>

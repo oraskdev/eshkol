@@ -1,3 +1,4 @@
+import { isolateMath } from "@/lib/learning/math-direction";
 import { FamilyLinks } from "@/components/learning/FamilyLinks";
 import { studioItems } from "@/lib/learning/studio";
 import { LibrarySearch } from "./LibrarySearch";
@@ -90,8 +91,8 @@ export async function Hub({
             <div className="resource-grid">
               {studioItems.map((s) => (
                 <Link key={s.slug} href={"/studio/" + s.slug}>
-                  <strong>{s.title}</strong>
-                  <p>{s.intro}</p>
+                  <strong>{isolateMath(s.title)}</strong>
+                  <p>{isolateMath(s.intro)}</p>
                 </Link>
               ))}
             </div>

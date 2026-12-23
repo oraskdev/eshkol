@@ -158,8 +158,8 @@ export async function WorksheetFinder({ selection, page }: { selection: Selectio
             <small>
               {bandName(w.band)} · {t(w.subjects[0])}
             </small>
-            <strong>{w.title}</strong>
-            <p>{w.intro}</p>
+            <strong>{isolateMath(w.title)}</strong>
+            <p>{isolateMath(w.intro)}</p>
             <span className="worksheet-card-sample"><span dir="ltr" className="worksheet-mini-brand">KitaAlef</span><span>{isolateMath(w.sample)}</span></span>
             <small>
               {w.levels.length > 1 ? t("ארבע רמות תרגול") : t(w.levels[0])}

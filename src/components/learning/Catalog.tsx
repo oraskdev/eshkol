@@ -1,3 +1,4 @@
+import { isolateMath } from "@/lib/learning/math-direction";
 import { CalendarText } from "@/components/learning/CalendarText";
 import { notFound } from "next/navigation";
 import { resultPage } from "@/lib/learning/result-pages";
@@ -259,8 +260,8 @@ export async function Catalog({
           {list.map((tool) => (
             <Link key={tool.slug} href={"/tools/" + tool.slug}>
               <small>{t(tool.group)}</small>
-              <strong>{tool.title}</strong>
-              <p>{tool.description}</p>
+              <strong>{isolateMath(tool.title)}</strong>
+              <p>{isolateMath(tool.description)}</p>
             </Link>
           ))}
         </div>
@@ -408,8 +409,8 @@ export async function Catalog({
             <small>
               {bandName(r.band, t)} · {t(r.subject)}
             </small>
-            <strong>{r.title}</strong>
-            {(center !== "parents" || q || band || subject) && <p>{r.intro}</p>}
+            <strong>{isolateMath(r.title)}</strong>
+            {(center !== "parents" || q || band || subject) && <p>{isolateMath(r.intro)}</p>}
           </Link>
         ))}
       </div>
