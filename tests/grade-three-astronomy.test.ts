@@ -76,7 +76,7 @@ it("checks the omitted planets, journey lengths, swap, folds and clues from sola
 
 it("links only populated astronomy grades and retains the exact third-grade union",()=>{
   const pages=gradeSubjectPages().filter(p=>p.subject.slug==="astronomy");
-  expect(pages.map(p=>p.grade.slug)).toEqual(["3","4","5","6","7","8","9"]);
+  expect(pages.map(p=>p.grade.slug)).toEqual(["3","4","5","6","7","8","9","10","11","12"]);
   const sheets=gradeSubjectSheets("ג","אסטרונומיה");
   expect(new Set(sheets.map(w=>w.slug)).size).toBe(14);
   expect(sheets.every(w=>w.levels.length===4)).toBe(true);
