@@ -3,6 +3,7 @@ import { prisma } from "../db";
 import { installPublicCatalogue, type Worksheet } from "./editorial-supplement";
 import { installSolutions, type Exercise } from "./editorial-solutions";
 import { reviewedWorksheetBand } from "./worksheet-age-review";
+import { reviewedLesson, reviewedLessonSheet } from "./editorial-lesson-review";
 import type { Resource } from "./catalog";
 let fingerprint = "";
 export async function refreshEditorialLibrary() {
@@ -45,16 +46,23 @@ export async function refreshEditorialLibrary() {
     sheets: Worksheet[] = [];
   const keys: Record<string, Exercise[]> = {},
     practice: Record<string, string[]> = {};
+  // Lessons whose age band or subject was corrected in review, keyed by slug: [as stored, as corrected].
+  const corrected = new Map<string, [Resource, Resource]>();
   for (const row of rows) {
-    lessons.push(row.lesson as unknown as Resource);
-    sheets.push(...(row.worksheets as unknown as Worksheet[]));
+    const stored = row.lesson as unknown as Resource;
+    const lesson = reviewedLesson(stored);
+    if (lesson !== stored) corrected.set(stored.slug, [stored, lesson]);
+    lessons.push(lesson);
+    sheets.push(...(row.worksheets as unknown as Worksheet[]).map((sheet) => reviewedLessonSheet(sheet, stored, lesson)));
     practice[row.slug] = row.practice as string[];
     Object.assign(keys, row.answers);
   }
   for (const row of await prisma.editorialPrintable.findMany({
     select: { slug: true, worksheet: true, answers: true },
   })) {
-    sheets.push(row.worksheet as unknown as Worksheet);
+    const sheet = row.worksheet as unknown as Worksheet;
+    const fix = corrected.get(sheet.topic);
+    sheets.push(fix ? reviewedLessonSheet(sheet, fix[0], fix[1]) : sheet);
     keys[row.slug] = row.answers as unknown as Exercise[];
   }
   // Both snapshots are installed synchronously. Only the public metadata goes into the browser-facing catalogue.

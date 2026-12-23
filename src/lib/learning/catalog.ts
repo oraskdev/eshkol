@@ -1,6 +1,8 @@
 import type { ContentLang } from "../i18n/config";
 import { editorialPublic } from "./editorial-supplement";
 import additionalLessons from "./additional-lessons.json";
+import editorialSnapshot from "./editorial-lesson-snapshot.json";
+import { reviewedLesson } from "./editorial-lesson-review";
 import sequences from "./lesson-sequences.json";
 // Public editorial catalogue. Answer keys and printable originals live in server-only modules.
 export const bands = [
@@ -467,10 +469,19 @@ export const resources = catalogue.map((lesson) => {
   };
 });
 export const allResources = () => resources.concat(editorialPublic().lessons);
+/**
+ * Lessons published from the editorial database, copied from their public pages on 2026-12-23,
+ * with the reviewed age band and subject applied.
+ * The database copy always wins. The snapshot only lets a worksheet written in the repository name
+ * one of these lessons as its topic and still resolve where the database is empty (tests, a cold start).
+ * It is not part of allResources(), so catalogue counts, listings and sitemaps are unchanged.
+ */
+export const editorialSnapshotLessons = (editorialSnapshot as Resource[]).map(reviewedLesson);
 export function findResource(slug: unknown) {
   return (
     resources.find((r) => r.slug === slug) ??
-    editorialPublic().lessons.find((r) => r.slug === slug)
+    editorialPublic().lessons.find((r) => r.slug === slug) ??
+    editorialSnapshotLessons.find((r) => r.slug === slug)
   );
 }
 export const actions = [
