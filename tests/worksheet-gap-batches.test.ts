@@ -11,6 +11,7 @@ type Stage = { level: string; prompt: string };
 type Sheet = (typeof index)[number] & { stages: Stage[]; subjects: string[]; preview: string };
 const batch = index.filter((w) => /-g\d+$/.test(w.slug)) as Sheet[];
 const key = answers as Record<string, { prompt: string; answer: string; why: string }[]>;
+const SPECIALTIES = ["הסתברות", "אופטימיזציה", "גאומטריה אנליטית", "אלגוריתמים"];
 
 it("gives every coverage-gap worksheet four graded stages, an existing lesson and a worked answer per stage", () => {
   expect(batch.length).toBeGreaterThanOrEqual(18);
@@ -18,7 +19,10 @@ it("gives every coverage-gap worksheet four graded stages, an existing lesson an
   for (const w of batch) {
     const lesson = findResource(w.topic);
     expect(lesson, w.slug + " topic").toBeTruthy();
-    expect(w.subjects, w.slug).toEqual([lesson!.subject]);
+    // The lesson's own subject comes first; a lab sheet may add one specialist subject it practises.
+    expect(w.subjects[0], w.slug).toBe(lesson!.subject);
+    expect(w.subjects.length, w.slug).toBeLessThanOrEqual(2);
+    if (w.subjects[1]) expect(SPECIALTIES, w.slug).toContain(w.subjects[1]);
     expect(w.level).toBe("מדורג");
     expect(w.stages.map((s: Stage) => s.level), w.slug).toEqual(facets.levels);
     for (const s of w.stages) expect(s.prompt.startsWith(s.level + " · "), w.slug).toBe(true);
