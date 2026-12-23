@@ -1419,6 +1419,24 @@
       "merge": "d3d9bed",
       "scope": "Zero-downtime deploys: durable files moved from the Render persistent disk into Postgres (StoredFile, additive migration) with a local per-instance cache; regenerable crops cache-only; disk backfill verified by SHA-256; illustration masters saved to the database; database master GC; Postgres advisory lock so overlapping instances never run the news radar or editorial writer twice",
       "verified": "Backfill verified in production 2026-12-20 17:27 and again 22:39 UTC: 1,458 files, 321,038,555 bytes, 0 failed. With owner approval the disk dsk-dc66j0tg1s2s73fa8hv0 was deleted and STORAGE_DIR removed (2026-12-20 ~22:45 UTC). Switch-over deploy dep-dck5k8rtqb8s73fufn9g (279a738) live 23:00:53: one failed health poll (2 s) versus ~80 s per deploy before; worker lock handed over 15 s after the old instance stopped; 'Release checkpoint archived'; pages and news images 200 from the empty cache. Pending: confirm the next ordinary deploy shows no failed polls"
+    },
+    {
+      "pr": "https://github.com/oraskdev/eshkol/pull/725",
+      "merge": "4c6b280",
+      "scope": "News report for 23 December, written and checked against its official source after 34 hours without news: 'berkeley-plant-poisons-spices' (UC Berkeley News, 21 December 2026), five verified paragraphs, English, Arabic and Russian editions, original illustration",
+      "verified": "Published 2026-12-23 10:05 UTC. Page 200, index and follow, self-canonical, 13 language alternates, en/ar/ru 200, image 200 (webp), listed in sitemaps/recent-news.xml. tests/browser/discovery.mjs against production: 15 sitemaps, 1 page, passed. Indexing unverified"
+    },
+    {
+      "pr": "https://github.com/oraskdev/eshkol/pull/726, /pull/727, /pull/728, /pull/729",
+      "merge": "e6f2f97, d10bed2, 2bfcb02, 5726409",
+      "scope": "Worksheet coverage gap: 710 new four-stage worksheets with a worked answer per stage (18 with slugs ending -g1 and -g2, 692 ending -g3) for the subject, grade and level filters that showed fewer than ten sheets. Written in the repository, no content API. Includes 35 lab sheets for probability, optimisation, analytic geometry (grades 10 to 12) and algorithms (grades 4 to 6). Astronomy grade pages for grades 10 to 12 now listed; grade-subject pages 123 to 137. Guard test tests/worksheet-gap-batches.test.ts",
+      "verified": "Live 2026-12-23 12:59 UTC on release 5726409: /api/learning/worksheet-coverage filters below ten went from 1,154 to 341 of 2,548 (empty 300 to 237), worksheets 5,986 to 6,678. In the repository catalogue the count went from 852 to 36. discovery.mjs against production passed for 13 sampled worksheet pages and /worksheets/grades/10/astronomy (15 sitemaps each run). Every quoted verse checked against the source text; numeric answers recomputed by script. Remaining 341: 36 are study skills (grades 4 to 6, 10 to 12) and Hebrew calendar (grades 7 to 9), which have only Russian-language lessons at those ages and need new Hebrew lessons; 305 belong to 86 subject and grade pairs whose lessons exist only in the production editorial database, so repository worksheets cannot attach to them. Indexing unverified"
+    },
+    {
+      "pr": "https://github.com/oraskdev/eshkol/pull/730",
+      "merge": "a256834",
+      "scope": "Games: all 58 arcade games play-tested on a 360x640 phone by independent testers, fixed, re-tested on the production build and fixed again. Engine: full-screen play on phones with a one-row top bar, explanation banner over the top bar for every mistake, start button under the game's name, one heart per mistake, level time limits shown before starting, moving timer bars, left-to-right popups, records only on a win. Games: no repeats within a level, blind tapping loses, lanes for falling objects, nearest-target map taps, losing rules and undo for logic puzzles, targets of at least 40px, left-to-right maths. Catalogue descriptions updated for 18 games; game pages' last-modified date 2026-12-23",
+      "verified": "Live 2026-12-23 15:09 UTC on release a256834. Against production at 360x640: all 58 games open full-screen, top bar fits, pause and sound on screen, nothing scrollable, no tap target under 40px, no page errors; start buttons at y=343 to 400. Targeted production checks: a double tap on a wrong answer costs one heart in four games and the banner ends above the stage; blind coin tapping in shekel-shop loses after 16 taps; a tap on the middle of the boat sails in river-crossing; sort-network swaps any two cars. discovery.mjs against production passed for /games and six game pages (15 sitemaps). 242 game tests; full suite 1,960 of 1,961 locally (tests/news-headers.test.ts fails only in the build container, passes in CI). Known limits: hard number-bisection tiles are 32px with a confirm button; coordinate-hunt medium cells are 38px on a 320px-wide phone. Indexing unverified"
     }
   ],
   "hostingPlan": {
