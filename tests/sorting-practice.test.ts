@@ -127,8 +127,8 @@ it("keeps public lessons linked only within a matching age band, language and su
 });
 
 it("keeps ordered card sequences readable in RTL prompts without altering the data",()=>{
-  expect(isolateMath("סדרו 6, 1, 4, 2, 7.")).toBe("סדרו \u20666, 1, 4, 2, 7\u2069.");
-  expect(isolateMath("7, 3, 8 וגם 3, 7, 8")).toBe("\u20667, 3, 8\u2069 וגם \u20663, 7, 8\u2069");
+  expect(isolateMath("סדרו 6, 1, 4, 2, 7.").replace(/\u00a0/g, " ")).toBe("סדרו \u20666, 1, 4, 2, 7\u2069.");
+  expect(isolateMath("7, 3, 8 וגם 3, 7, 8").replace(/\u00a0/g, " ")).toBe("\u20667, 3, 8\u2069 וגם \u20663, 7, 8\u2069");
   expect(isolateMath("1,000, 2,000, 3,000")).toBe("1,000, 2,000, 3,000");
   expect(isolateMath("1, 2/3, 4")).toBe("1, 2/3, 4");
 });

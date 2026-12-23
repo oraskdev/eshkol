@@ -88,3 +88,6 @@
 @media screen and (max-width: 540px) {
   .hub-calendars:lang(ru) .public-sample thead th { padding-inline: .1rem; font-size: .875rem; }
 }
+
+/* Instructions are written as separate steps: keep a visible gap between them. */
+.portal .resource-page section p + p { margin-block-start: .75rem; }

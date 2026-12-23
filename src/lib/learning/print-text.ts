@@ -14,7 +14,7 @@ function wrappedLines(pdf: PDFKit.PDFDocument, value: string, width: number) {
     const chunks = isolateMath(paragraph.trim()).match(/(?:\u2066[^\u2069]*\u2069|[^\s\u2066])+|\s+/gu) ?? [];
     const parts = chunks.flatMap(chunk => {
       if (!chunk.includes("\u2066")) return [chunk];
-      const raw = chunk.replace(/[\u2066\u2069]/gu, "");
+      const raw = chunk.replace(/[\u2066\u2069]/gu, "").replace(/\u00a0/gu, " ");
       return pdf.widthOfString(raw) <= width ? [raw] : raw.match(/\S+|\s+/g) ?? [];
     });
     for (const part of parts) {
@@ -53,7 +53,7 @@ export function printText(
   }
   const height = pdf.currentLineHeight(true);
   for (const line of wrappedLines(pdf, value, options.width)) {
-    const display = isolateMath(line);
+    const display = isolateMath(line).replace(/\u00a0/gu, " ");
     const levels = bidi.getEmbeddingLevels(display, "rtl");
     const clusters = [...graphemes.segment(display)];
     const starts: number[] = [];

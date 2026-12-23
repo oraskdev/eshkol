@@ -54,18 +54,19 @@ it.each([
   ["המשפט \"I have 3 cats.\" נכון", "I have 3 cats."],
   ["בכתיב בינרי 101 | 010 = 111 דולקות", "101 | 010 = 111"],
   ["בכתיב בינרי 110 & 100 = 100 דולקת אחת", "110 & 100 = 100"],
+  ["עונים עם 's: It is Maya's", "'s"],
   ["הקצוות A(1, 7) ו־B(5, 1) נתונים", "A(1, 7)"],
   ["נחשב x.strip(' _') ונקבל תשובה", "x.strip(' _')"],
   ["נחשב len(x.split(',')) ונקבל 3", "len(x.split(','))"],
   ["נחשב x[:3] ונקבל תשובה", "x[:3]"],
 ])("reads left to right inside Hebrew: %s", (text, equation) => {
-  expect(seen(isolateMath(text))).toContain(equation);
+  expect(seen(isolateMath(text)).replace(/\u00a0/g, " ")).toContain(equation);
 });
 
 it("does not change the words of the text, and running it twice changes nothing", () => {
   const text = "השיפוע הוא (6 - 2) / (3 - 1) = 2, והנקודה (1, 2) על הישר. גם 4 * 3 = 12.";
   const once = isolateMath(text);
-  expect(once.replace(/[\u2066\u2069]/g, "")).toBe(text);
+  expect(once.replace(/[\u2066\u2069]/g, "").replace(/\u00a0/g, " ")).toBe(text);
   expect(isolateMath(once)).toBe(once);
 });
 
@@ -84,5 +85,10 @@ it.each([
 });
 
 it("keeps unmatched brackets of the sentence outside the equation", () => {
-  expect(isolateMath("(למשל 3 + 4 = 7)")).toBe("(למשל \u20663 + 4 = 7\u2069)");
+  expect(isolateMath("(למשל 3 + 4 = 7)")).toBe("(למשל \u20663\u00a0+\u00a04\u00a0=\u00a07\u2069)");
+});
+
+it("keeps a short equation on one line and lets a long one wrap", () => {
+  expect(isolateMath("שכיחות 10 × 0.8 = 8 תלמידים")).toBe("שכיחות \u206610\u00a0×\u00a00.8\u00a0=\u00a08\u2069 תלמידים");
+  expect(isolateMath("סכום 100 + 200 + 300 + 400 = 1000 יחד")).not.toContain("\u00a0");
 });

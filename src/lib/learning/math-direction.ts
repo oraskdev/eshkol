@@ -30,7 +30,9 @@ const OTHER = String.raw`\n"“”״«»\u2066\u2069\p{Script=Hebrew}\p{Script=A
 const QUOTED = `(?<=["“”״«])(?=[^${OTHER}]*[a-zA-Z])[^\\s${OTHER}](?:[^${OTHER}]*[^\\s${OTHER}])?(?=["“”״»])`;
 const WORD = "(?:[a-zA-Z][a-zA-Z'’,-]*|_{2,},?)";
 const SENTENCE = `(?<![\\p{L}\\d_])(?:[A-Z][a-zA-Z'’,]*(?:[ ]${WORD}){1,20}[?!]|(?=[a-zA-Z'’, -]*__)${WORD}(?:[ ]${WORD}){1,20}[?!.]?)`;
-const ENGLISH = new RegExp(`${QUOTED}|${SENTENCE}`, "gu");
+// A lone English ending, as in: עונים עם 's.
+const ENDING = String.raw`(?<=[ \t(])['’](?:s|re|ve|ll|d|m|t)(?![\p{L}\d_])`;
+const ENGLISH = new RegExp(`${QUOTED}|${SENTENCE}|${ENDING}`, "gu");
 // Older lessons were saved with isolates around parts of an equation, which scramble it.
 const SAVED_ISOLATE = new RegExp(`\\u2066([\\d\\s+−×÷*·=<>≤≥≠≈±→^:/.,()%□?√₪${LETTER}-]*)\\u2069`, "gu");
 
@@ -64,14 +66,16 @@ function isMath(text: string) {
   return new RegExp(`\\d[/-][${LETTER}]|[${LETTER}][/-]\\d`).test(text) && /\//.test(text);
 }
 
+/** Sets the direction of equations, code and English examples. A short equation also stays on one line. */
 export function isolateMath(text: string) {
   return text
+    .replace(/\u2066[^\u2069]*\u2069/gu, (saved) => saved.replace(/\u00a0/gu, " "))
     .replace(SAVED_ISOLATE, "$1")
     .replace(ENGLISH, (example) => "\u2066" + example + "\u2069")
     .split(/(\u2066[^\u2069]*\u2069)/u)
     .map((part, i) => (i % 2 ? part : part.replace(MATH, (match) => {
       const [before, expression, after] = balanced(match);
-      return isMath(expression) ? before + "\u2066" + expression + "\u2069" + after : match;
+      return isMath(expression) ? before + "\u2066" + (expression.length <= 16 ? expression.replace(/ /gu, "\u00a0") : expression) + "\u2069" + after : match;
     })))
     .join("");
 }
