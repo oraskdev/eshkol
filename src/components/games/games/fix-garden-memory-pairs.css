@@ -1,0 +1,14 @@
+/* garden-memory-pairs: on a phone the cards share the whole screen; words on the cards are large. */
+.mem .ag-prompt { margin-block-start: 0.4rem; }
+.mem .mem-face svg { inline-size: auto; block-size: 78%; max-inline-size: 82%; }
+.mem .mem-face b { font-size: clamp(1.3rem, 5.8vw, 1.9rem); }
+/* Eight cards: four in a row on a wide screen, two in a row on a phone held upright (set below). */
+.mem .mem-cols-2 { grid-template-columns: repeat(4, minmax(0, 1fr)) !important; }
+@media (max-width: 760px), (max-height: 560px) and (pointer: coarse) {
+  .mem .mem-grid { flex: 1 1 auto; grid-auto-rows: minmax(4.4rem, 1fr); max-inline-size: none; gap: 0.5rem; padding: 0.55rem; }
+  .mem .mem-card { aspect-ratio: auto; min-block-size: 4.4rem; }
+  .mem .mem-cols-2 { grid-template-columns: repeat(2, minmax(0, 1fr)) !important; }
+}
+/* The line under the top bar is always one line, so the cards do not move when the note about the clock gives way to the instruction. */
+.mem .ag-prompt { font-size: clamp(1.15rem, 5.2vw, 1.6rem); white-space: nowrap; }
+.mem .ag-prompt.mem-note { color: #a3195b; }

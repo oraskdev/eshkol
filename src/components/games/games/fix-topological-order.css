@@ -1,0 +1,24 @@
+/* Tasks in order: the "after: ..." line is what the player has to read, so it gets a readable size. */
+.to .to-card { padding: 0.45rem 0.6rem; }
+.to .to-card strong { font-size: 1.08rem; line-height: 1.3; }
+.to .to-card small { font-size: 0.95rem; line-height: 1.3; color: #4a4263; }
+.to .to-card.is-bad small { color: #fff; }
+.to .to-line li { font-size: 0.9rem; }
+/* Eight tasks and their rule list fit a 360x640 screen unscaled: tighter rules and cards. */
+.to .to-line { margin-block-start: 0.45rem; }
+.to .to-rules { margin-block-start: 0.4rem; padding-block: 0.3rem; font-size: 0.9rem; line-height: 1.35; }
+.to .to-cards { gap: 0.4rem; padding: 0.5rem 0.6rem; }
+.to .to-card { min-block-size: 3.4rem; padding: 0.35rem 0.6rem; }
+/* Two columns of cards on a 320px phone as well (one column made eight rows). */
+.to .to-cards { grid-template-columns: repeat(auto-fit, minmax(min(100%, 8.4rem), 1fr)); }
+/* Eight numbered places stay on one row on a 320px phone. */
+.to .to-line { gap: 0.25rem; }
+.to .to-line li { min-inline-size: 1.9rem; min-block-size: 1.9rem; padding-inline: 0.4rem; }
+@media (max-width: 340px) {
+  /* 320x568: eight tasks and their rule list fit unscaled. The rule list is wider and tighter, the cards lower. */
+  .to .to-line { margin-block-start: 0.35rem; }
+  .to .to-rules { margin: 0.35rem 0.4rem 0; padding: 0.25rem 0.5rem; font-size: 0.875rem; line-height: 1.25; }
+  .to .to-cards { gap: 0.3rem 0.4rem; padding: 0.4rem 0.4rem 0.45rem; }
+  .to .to-card { min-block-size: 3rem; padding: 0.2rem 0.5rem; }
+  .to .to-card strong { font-size: 1rem; line-height: 1.2; }
+}

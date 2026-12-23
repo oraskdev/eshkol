@@ -1,0 +1,37 @@
+/* Clock: a big clock in the middle, the train on a rail above it as the timer, answers at the bottom. */
+.ct .ct-ask { font-size: clamp(1.15rem, 4.8vw, 1.45rem); line-height: 1.3; }
+.ct .ct-ask b { font-size: 1.25em; color: #4f1ba8; unicode-bidi: isolate; }
+.ct .ct-words { white-space: nowrap; }
+.ct .ct-rail { flex: none; inline-size: auto; block-size: 2.6rem; margin: 0.3rem 0.6rem 0; }
+.ct .ct-train { inline-size: 6rem; max-block-size: 100%; }
+.ct .ct-station { flex: 1; display: flex; align-items: center; justify-content: center; padding: 0.35rem 0.5rem; }
+.ct .ct-clock { position: relative; flex: none; inline-size: min(100% - 0.5rem, 19rem, max(44dvh, 13rem)); aspect-ratio: 1; }
+.ct.is-set .ct-clock { inline-size: min(100% - 0.5rem, 19rem, max(42dvh, 13rem)); }
+/* Four tickets take two rows: a slightly smaller clock keeps everything on a short phone. */
+.ct:has(.ct-tickets.is-four) .ct-clock { inline-size: min(100% - 0.5rem, 19rem, max(39dvh, 13rem)); }
+.ct .ct-face { display: block; inline-size: 100%; block-size: 100%; }
+.ct .ct-clock.is-ok .ct-face circle:first-child { stroke: #2fcf6f; }
+.ct .ct-clock.is-bad .ct-face circle:first-child { stroke: #ff5fa2; }
+/* The twelve numbers of the clock that is being set are buttons. 19.5% of the clock is at least 40px. */
+.ct .ct-num { position: absolute; translate: -50% -50%; inline-size: 19.5%; aspect-ratio: 1; display: grid; place-items: center; padding: 0; border: 2px solid #d6c2ff; border-radius: 50%; background: #f6f1ff; color: #231942; font-size: clamp(1.25rem, 5.6vw, 1.6rem); font-weight: 900; line-height: 1; }
+.ct .ct-num:active { scale: 0.92; }
+.ct .ct-num.is-on.is-h { background: #231942; border-color: #231942; color: #fff; }
+.ct .ct-num.is-on.is-m { background: #ff5fa2; border-color: #c2185b; color: #fff; }
+.ct .ct-set { display: grid; gap: 0.5rem; padding: 0.2rem 0.6rem 0.8rem; }
+.ct .ct-hands { display: grid; grid-template-columns: 1fr 1fr; gap: 0.5rem; }
+.ct .ct-pick { display: flex; flex-wrap: wrap; align-items: center; justify-content: center; gap: 0.1rem 0.4rem; min-block-size: 3.2rem; padding: 0.3rem 0.4rem; border: 3px solid transparent; border-radius: 1rem; background: #fff; color: #231942; font-size: 1.1rem; font-weight: 800; line-height: 1.15; box-shadow: 0 4px 0 #d6c2ff; }
+.ct .ct-pick small { font-size: 0.95rem; font-weight: 700; color: #5b5275; }
+.ct .ct-pick i { flex: none; block-size: 0.5rem; border-radius: 0.3rem; }
+.ct .ct-pick.is-h i { inline-size: 1.1rem; background: #231942; }
+.ct .ct-pick.is-m i { inline-size: 1.9rem; block-size: 0.35rem; background: #ff5fa2; }
+.ct .ct-pick.is-on { border-color: #7c3aed; background: #f6f1ff; box-shadow: 0 4px 0 #7c3aed; }
+.ct .ct-go { justify-self: stretch; min-block-size: 3.4rem; font-size: 1.35rem; }
+.ct .ct-tickets { grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 0.45rem; }
+.ct .ct-tickets.is-four { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+.ct .ct-ticket { min-block-size: 4rem; padding: 0.35rem 0.2rem; }
+.ct .ct-ticket b { font-size: clamp(1.45rem, 6.4vw, 1.8rem); unicode-bidi: isolate; }
+.ct .ct-ticket small { font-size: 1.1rem; line-height: 1.15; }
+/* The shell resets every button with `.arcade button { font: inherit }`, which outranks `.ag-choice` and `.arcade-start`: weight and size are set here again. */
+.ct .ag-choice, .ct .arcade-start { font-weight: 800; }
+/* After a wrong answer the confirm button sleeps until the answer is changed. */
+.ct .ct-go:disabled { opacity: 0.45; box-shadow: none; transform: none; cursor: default; }

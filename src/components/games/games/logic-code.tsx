@@ -1,9 +1,10 @@
 "use client";
-import { useState } from "react";
+import { useEffect, useRef, useState } from "react";
 import { defineGame, type PlayProps } from "../engine/types";
 import { useKeys } from "../engine/hooks";
-import { clueHolds, clueText, codeRound, TOKEN_HE, type Clue, type Token } from "@/lib/games/word-logic";
+import { brokenRules, clueHolds, clueText, codePrize, codeRound, TOKEN_HE, type Clue, type Token } from "@/lib/games/word-logic";
 import { isButtonKey, isUndoKey, useBoards, WinBurst } from "./puzzle-kit";
+import "./fix-logic-code.css";
 
 const ORD = ["ראשון", "שני", "שלישי", "רביעי", "חמישי"];
 
@@ -26,6 +27,10 @@ function Play({ api }: PlayProps) {
   const [slots, setSlots] = useState<(Token | null)[]>(() => Array(size).fill(null));
   const [checked, setChecked] = useState(false);
   const [shake, setShake] = useState(false);
+  // Wrong orders tried on this code. Guessing every order is not free: from the third wrong try the prize shrinks.
+  const [tries, setTries] = useState(0);
+  const shakeTimer = useRef<number | undefined>(undefined);
+  useEffect(() => () => window.clearTimeout(shakeTimer.current), []);
   const flow = useBoards(api);
   const full = slots.every(Boolean);
   const live = api.level === 0;
@@ -53,18 +58,22 @@ function Play({ api }: PlayProps) {
 
   function check(next: (Token | null)[]) {
     const ord = next as Token[];
-    const failing = r.clues.filter((c) => !clueHolds(c, ord)).length;
-    if (failing === 0) {
-      flow.solve(30 + size * 10, "פיצחתם את הקוד!", { x: 50, y: 40 }, () => {
+    if (r.clues.every((c) => clueHolds(c, ord))) {
+      flow.solve(codePrize(size, tries), "פיצחתם את הקוד!", { x: 50, y: 40 }, () => {
         const nr = codeRound(api.level, Math.random);
         setR(nr);
         setSlots(Array(nr.tokens.length).fill(null));
         setChecked(false);
+        setTries(0);
       });
     } else {
       setShake(true);
-      window.setTimeout(() => setShake(false), 500);
-      api.miss(failing === 1 ? "כלל אחד לא מתקיים" : failing + " כללים לא מתקיימים");
+      window.clearTimeout(shakeTimer.current);
+      shakeTimer.current = window.setTimeout(() => setShake(false), 500);
+      const n = tries + 1;
+      setTries(n);
+      // The message names a broken rule, and from the third wrong order says what it costs.
+      api.miss(brokenRules(r.clues, ord, size) + (n > 2 && codePrize(size, n) < codePrize(size, n - 1) ? " הפרס ירד ל־" + codePrize(size, n) + "." : ""));
     }
   }
 
@@ -138,6 +147,9 @@ function Play({ api }: PlayProps) {
           <button type="button" className="pk-go" disabled={!full || flow.busy} onClick={() => { setChecked(true); check(slots); }}>בדיקה</button>
         </div>
       )}
+      <p className={"lc-prize" + (tries > 2 ? " is-down" : "")}>
+        פרס על הקוד: <b dir="ltr">{codePrize(size, tries)}</b>{tries >= 2 ? " · כל טעות נוספת מורידה 10" : " נקודות"}
+      </p>
       <WinBurst show={flow.busy} text="הקוד נפתח!" />
     </div>
   );
@@ -149,7 +161,7 @@ export default defineGame({
   howTo: "קראו את הכללים וסדרו את הצורות במקומות, מהראשון (מימין) ועד האחרון. יש סידור אחד בלבד שבו כל הכללים מתקיימים.",
   controls: "הקישו על צורה כדי להכניס אותה למקום הפנוי הבא, ועל צורה במקום כדי להוציא אותה. במקלדת: מקשי המספרים, Z להוצאה, Enter לבדיקה.",
   levels: [
-    { name: "קל", hint: "שלוש צורות, כל כלל נבדק מיד" },
+    { name: "קל", hint: "שלוש צורות, כל כלל נבדק מיד; ניחושים מורידים ניקוד" },
     { name: "בינוני", hint: "ארבע צורות" },
     { name: "מאתגר", hint: "חמש צורות, בודקים בסוף" },
   ],

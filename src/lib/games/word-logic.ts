@@ -127,3 +127,16 @@ export function codeRound(level: number, rng: Rng): { tokens: Token[]; secret: T
 
 export const solutionsFor = (tokens: Token[], clues: Clue[]) => permutations(tokens).filter((o) => clues.every((c) => clueHolds(c, o)));
 
+/** Points for a cracked code. The first two wrong orders are free; every further one takes 10 points, down to 10. */
+export const codePrize = (size: number, wrongTries: number) => Math.max(10, 30 + size * 10 - Math.max(0, wrongTries - 2) * 10);
+/** What to tell the player about an order that breaks rules: how many, and one of them in words. */
+export function brokenRules(clues: Clue[], order: Token[], size: number): string {
+  const failing = clues.filter((c) => !clueHolds(c, order));
+  if (!failing.length) return "";
+  return (failing.length === 1 ? "כלל אחד לא מתקיים: " : failing.length + " כללים לא מתקיימים. למשל: ") + clueText(failing[0], size) + ".";
+}
+/** Seconds without a move after which the easy word chain marks the word that fits. */
+export const CHAIN_HINT_SECONDS = 6;
+/** After a wrong word, taps on words are ignored this long: a double tap is one mistake, not two. */
+export const CHAIN_MISS_HOLD_MS = 600;
+export const chainTapHeld = (now: number, lastMiss: number) => now - lastMiss < CHAIN_MISS_HOLD_MS;

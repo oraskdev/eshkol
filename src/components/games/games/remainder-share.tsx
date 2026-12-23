@@ -1,9 +1,11 @@
 "use client";
-import { useRef, useState } from "react";
+import { useEffect, useRef, useState } from "react";
 import { defineGame, type PlayProps } from "../engine/types";
+import { toastMs } from "../engine/GameShell";
 import { useCountdown, useKeys } from "../engine/hooks";
-import { sameShare, shareQuestion, shareSeconds, type Share, type ShareQuestion } from "@/lib/games/measures";
+import { sameShare, shareFact, shareKey, shareQuestion, shareSeconds, shareWhy, type Share, type ShareQuestion } from "@/lib/games/measures";
 import "./new-games.css";
+import "./fix-remainder-share.css";
 
 const HATS = ["#e53935", "#2e86de", "#2fbf5f", "#7c3aed", "#ff8a3d", "#ff5fa2", "#231942", "#d99a00", "#00a3a3"];
 const shareText = (s: Share) => s.q + " לכל אחד, נשארו " + s.r;
@@ -27,6 +29,10 @@ function Pirate({ hat, coins, show }: { hat: string; coins: number; show: boolea
 }
 
 function Play({ api }: PlayProps) {
+  const used = useRef(new Set<string>());
+  const timers = useRef<number[]>([]);
+  const later = (fn: () => void, ms: number) => { timers.current.push(window.setTimeout(fn, ms)); };
+  useEffect(() => () => timers.current.forEach((id) => window.clearTimeout(id)), []);
   const [q, setQ] = useState<ShareQuestion>(() => shareQuestion(api.level, Math.random));
   const [picked, setPicked] = useState<number | null>(null);
   const [dealt, setDealt] = useState(false);
@@ -35,34 +41,35 @@ function Play({ api }: PlayProps) {
   const secs = shareSeconds(api.level);
 
   function next() {
-    setQ((p) => shareQuestion(api.level, Math.random, p.total));
+    used.current.add(shareKey(q));
+    setQ(shareQuestion(api.level, Math.random, q.total, used.current));
     setPicked(null);
     setDealt(false);
     lock.current = false;
     setKey((k) => k + 1);
   }
-  const fact = () => q.total + " : " + q.groups + " = " + q.answer.q + (q.answer.r ? " (שארית " + q.answer.r + ")" : "");
+  const fact = () => shareFact(q);
   const left = useCountdown(secs, !api.paused && !lock.current, () => {
     lock.current = true;
     setDealt(true);
     api.miss("הזמן עבר. " + fact());
-    window.setTimeout(next, 1600);
+    // The next treasure waits until the explanation has left the screen: it covers the question.
+    later(next, toastMs("הזמן עבר. " + fact()) + 300);
   }, key);
 
   function choose(i: number) {
     if (api.paused || lock.current || i >= q.choices.length) return;
+    lock.current = true;
     setPicked(i);
+    setDealt(true);
     const c = q.choices[i];
     if (sameShare(c, q.answer)) {
-      lock.current = true;
-      setDealt(true);
-      api.hit(10 + Math.round(left), { x: 50, y: 30 });
-      api.announce("נכון! " + fact() + ". " + (q.answer.r ? "התוכי מקבל את השארית." : "לא נשאר כלום לתוכי."));
-      window.setTimeout(() => { api.roundDone(); next(); }, api.reducedMotion ? 500 : 1500);
+      api.hit(10 + Math.round(left), { x: 50, y: 24 });
+      later(() => { api.roundDone(); next(); }, api.reducedMotion ? 500 : 1500);
     } else {
-      const why = c.r >= q.groups ? "נשארו " + c.r + " מטבעות, ואפשר לתת לכל פיראט עוד אחד" : c.q * q.groups + c.r !== q.total ? c.q + " × " + q.groups + " + " + c.r + " זה לא " + q.total : "בדקו שוב";
-      api.miss(why);
-      window.setTimeout(() => setPicked((p) => (p === i ? null : p)), 800);
+      // The coins are dealt out so the right answer can be seen, and a new treasure comes: a second guess is never rewarded.
+      api.miss(shareWhy(q, c));
+      later(next, toastMs(shareWhy(q, c)) + 300);
     }
   }
   useKeys((e) => {
@@ -72,7 +79,7 @@ function Play({ api }: PlayProps) {
 
   return (
     <div className="rs">
-      <p className="ag-prompt">מחלקים <b>{q.total}</b> מטבעות זהב שווה בשווה בין <b>{q.groups}</b> פיראטים</p>
+      <p className="ag-prompt rs-ask">מחלקים <b>{q.total}</b> מטבעות זהב שווה בשווה בין <b>{q.groups}</b> פיראטים</p>
       <div className="ag-bar" aria-hidden="true"><i style={{ inlineSize: (left / secs) * 100 + "%" }} /></div>
       <div className="rs-ship" key={key}>
         <div className="rs-chest" aria-hidden="true">
@@ -84,7 +91,7 @@ function Play({ api }: PlayProps) {
           </svg>
           <b>{dealt ? 0 : q.total}</b>
         </div>
-        <div className="rs-crew">
+        <div className={"rs-crew" + (q.groups > 5 ? " is-many" : "")}>
           {Array.from({ length: q.groups }, (_, i) => <Pirate key={i} hat={HATS[i % HATS.length]} coins={q.answer.q} show={dealt} />)}
         </div>
         <div className="rs-parrot" aria-hidden="true">
@@ -99,9 +106,9 @@ function Play({ api }: PlayProps) {
       </div>
       <div className="ag-choices rs-choices">
         {q.choices.map((c, i) => (
-          <button key={key + "-" + i} type="button" className={"ag-choice" + (picked === i ? (sameShare(c, q.answer) ? " is-right" : " is-wrong") : "")} onClick={() => choose(i)} aria-label={"תשובה " + (i + 1) + ": " + shareText(c)}>
-            <span>{c.q} לכל אחד</span>
-            <small>שארית {c.r}</small>
+          <button key={key + "-" + i} type="button" className={"ag-choice" + (picked !== null && sameShare(c, q.answer) ? " is-right" : picked === i ? " is-wrong" : "")} onClick={() => choose(i)} aria-label={"תשובה " + (i + 1) + ": " + shareText(c)}>
+            <span><b>{c.q}</b> לכל אחד</span>
+            <small>שארית <b>{c.r}</b></small>
           </button>
         ))}
       </div>

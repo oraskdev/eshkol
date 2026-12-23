@@ -1,0 +1,32 @@
+/* israel-map-quest: a map as tall as the screen, readable names, a magnifier for dots that sit close together. */
+.im .ag-prompt { margin-block-start: 0.4rem; padding: 0.35rem 0.9rem; font-size: clamp(1.15rem, 5.2vw, 1.5rem); }
+.im .im-map { position: relative; display: flex; justify-content: center; padding: 0.3rem; }
+.im .im-map > svg { display: block; block-size: min(66vh, 38rem); aspect-ratio: 460 / 640; inline-size: auto; max-inline-size: 100%; border-radius: 0.8rem; cursor: pointer; touch-action: manipulation; }
+.im .im-hit { fill: transparent; outline: none; }
+.im .im-hit:focus-visible { fill: rgb(255 197 49 / 0.55); }
+.im .im-dot { fill: #fff; stroke: #4f1ba8; pointer-events: none; }
+.im .im-place.is-right .im-dot { fill: #2fcf6f; stroke: #14613a; }
+.im .im-place.is-wrong .im-dot { fill: #e0245e; stroke: #7a0d33; }
+.im .im-place.is-answer .im-dot { fill: #ffc531; stroke: #7a4b00; }
+.im .im-ring { fill: none; stroke: #ffc531; stroke-width: 4; pointer-events: none; animation: im-ring 0.9s ease-out infinite; transform-box: fill-box; transform-origin: center; }
+@keyframes im-ring { from { transform: scale(0.5); opacity: 1; } to { transform: scale(1.25); opacity: 0.15; } }
+.im .im-label { font-weight: 800; fill: #231942; paint-order: stroke; stroke: #fff; stroke-linejoin: round; pointer-events: none; }
+.im .im-place.is-right .im-label { fill: #14613a; }
+.im .im-place.is-wrong .im-label { fill: #a3195b; }
+.im .im-plane path { transform: scale(0.8); }
+.im .im-help { margin: 0 0 0.35rem; font-size: 0.85rem; }
+.im .im-go { align-self: center; min-block-size: 2.9rem; margin: 0 0 0.45rem; padding: 0.4rem 1.4rem; border: 0; border-radius: 1rem; background: #ffc531; color: #3a157a; font-size: 1.15rem; font-weight: 800; box-shadow: 0 4px 0 #d99a00; }
+.im .im-lens-wrap { position: absolute; inset: 0; z-index: 6; display: grid; place-items: center; background: rgb(35 25 66 / 0.4); border-radius: 0.8rem; }
+.im .im-lens { inline-size: min(15.5rem, 100% - 1rem); padding: 0.4rem; border-radius: 1.1rem; background: #fff; box-shadow: 0 10px 26px -8px rgb(35 25 66 / 0.7); }
+.im .im-lens p { margin: 0 0 0.3rem; text-align: center; font-size: 1rem; font-weight: 800; color: #3a157a; }
+.im .im-lens svg { display: block; inline-size: 100%; block-size: auto; aspect-ratio: 1; max-inline-size: none; border-radius: 0.8rem; cursor: pointer; touch-action: manipulation; }
+/* Full-screen play on a phone: the map takes all the height that is left. */
+@media (max-width: 760px), (max-height: 560px) and (pointer: coarse) {
+  .im .im-map { flex: 1 1 17rem; min-block-size: 17rem; }
+  .im .im-map > svg { position: absolute; inset: 0.3rem; inline-size: calc(100% - 0.6rem); block-size: calc(100% - 0.6rem); max-inline-size: none; aspect-ratio: auto; }
+}
+/* The drawing has a strip above the northern border, so a banner over the top of the map does not hide Mount Hermon. */
+.im .im-map > svg { aspect-ratio: 460 / 690; }
+@media (max-width: 760px), (max-height: 560px) and (pointer: coarse) { .im .im-map > svg { aspect-ratio: auto; } }
+/* The taller drawing is shown a little smaller, so the names on the map are written a little larger (still inside the room measured for them). */
+.im .im-map > svg .im-label { font-size: 20px; }

@@ -1,0 +1,16 @@
+/* hebrew-word-builder: big bold letters on the tiles, tiles that never shrink under a finger's size. */
+.wb .ag-prompt { margin-block-start: 0.4rem; }
+.wb .wb-clue { font-size: clamp(1.2rem, 5.2vw, 1.55rem); line-height: 1.3; }
+.wb .wb-slots { gap: 0.4rem; padding-block: 1.1rem 0.7rem; }
+.wb .wb-slot { inline-size: clamp(2.6rem, 12vw, 3.4rem); block-size: clamp(3rem, 13.5vw, 3.8rem); font-size: clamp(1.8rem, 8.5vw, 2.4rem); }
+.wb .wb-slots.is-shown .wb-slot { border-style: solid; border-color: #ffc531; background: #fff6d8; }
+.wb .wb-tiles { gap: 0.55rem; padding: 0.7rem 0.5rem; }
+.wb .wb-tile { inline-size: clamp(3.1rem, 15vw, 4rem); block-size: clamp(3.1rem, 15vw, 4rem); font-size: clamp(1.9rem, 9vw, 2.5rem); font-weight: 900; line-height: 1; }
+/* A used tile fades but keeps its size, so the row does not jump and no tile gets too small to tap. */
+.wb .wb-tile.is-used { opacity: 0.22; transform: none; }
+.wb .wb-help { font-size: 1rem; }
+/* All the boxes of a word stand in one row: a long word gets narrower boxes and smaller gaps (--n is the number of letters). */
+.wb .wb-slots { flex-wrap: nowrap; --gap: 0.4rem; gap: var(--gap); padding-inline: 0.5rem; }
+.wb .wb-slots.is-long { --gap: 0.25rem; }
+.wb .wb-slot { flex: none; box-sizing: border-box; inline-size: min(clamp(2.6rem, 12vw, 3.4rem), calc((100% - (var(--n) - 1) * var(--gap)) / var(--n))); }
+.wb .wb-slots.is-long .wb-slot { border-width: 2px; }

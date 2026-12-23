@@ -1,0 +1,14 @@
+/* Pizza shop: on a phone held upright the pizzas are big enough to count the slices (two above, one below). */
+.fp .fp-order .ag-prompt { font-size: clamp(1.2rem, 5vw, 1.6rem); }
+.fp .fp-frac { font-size: 1.3em; font-variant-numeric: tabular-nums; }
+.fp .fp-note { display: block; font-size: 0.72em; font-weight: 700; color: #5b5275; }
+.fp .fp-belt { justify-items: center; }
+.fp .fp-pizza { inline-size: 100%; max-inline-size: 13rem; }
+.fp .fp-help { font-size: 1rem; margin-block: 0.4rem 0.6rem; color: #3d3560; }
+@media (max-width: 520px) and (min-height: 540px) {
+  .fp .fp-belt { grid-template-columns: repeat(2, minmax(0, 1fr)); align-content: center; }
+  .fp .fp-pizza { max-inline-size: 10.5rem; }
+  .fp .fp-pizza:nth-child(3) { grid-column: 1 / -1; inline-size: calc(50% - 0.25rem); }
+  /* Big pizzas sit close together: the chosen one grows only a little so it does not cover its neighbours. */
+  .fp .fp-pizza.is-right { transform: scale(1.04); }
+}

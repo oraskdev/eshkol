@@ -1,0 +1,25 @@
+/* Turtle on a phone: one bar row, a field that shrinks with the screen height and a two-row pad on the
+   hardest level, so the whole game fits 360x640 unscaled and the undo and restart buttons keep their size.
+   Budget (px) on the hardest level: prompt 45, bar 52, field up to 304 + 8, pad 120, hint 32. */
+.tp .ag-prompt { margin-block-start: 0.4rem; padding-block: 0.35rem; font-size: clamp(1.125rem, 4.6vw, 1.35rem); }
+.tp .pk-bar { padding-block-start: 0.45rem; }
+@media (max-width: 340px) {
+  /* 320px phones: slimmer chips keep the bar on one row. */
+  .tp .pk-bar { gap: 0.3rem; padding-inline: 0.3rem; }
+  .tp .pk-moves { padding-inline: 0.5rem; }
+  .tp .pk-btn { padding-inline: 0.45rem; }
+}
+@media (max-width: 760px) {
+  .tp .tp-field { inline-size: min(calc(100% - 1rem), 22rem, max(11rem, calc(100vh - 21rem))); }
+  @supports (block-size: 100dvh) {
+    .tp .tp-field { inline-size: min(calc(100% - 1rem), 22rem, max(11rem, calc(100dvh - 21rem))); }
+  }
+}
+.tp .tp-aim { fill: none; stroke: #2f8f44; stroke-width: 0.07; stroke-linecap: round; stroke-linejoin: round; stroke-dasharray: 0.12 0.1; opacity: 0.75; }
+.tp .tp-pad { padding: 0.4rem 0.4rem 0; max-inline-size: 100%; }
+.tp .tp-pad .ag-choice { min-height: 3.25rem; }
+.tp .tp-pad.is-free { display: grid; grid-template-columns: repeat(5, minmax(0, 1fr)); gap: 0.35rem; align-self: stretch; }
+.tp .tp-pad.is-free .tp-turn { display: grid; justify-items: center; align-content: center; min-inline-size: 0; min-height: 3.5rem; padding: 0.1rem 0; font-size: clamp(1.15rem, 5.6vw, 1.4rem); line-height: 1.1; }
+.tp .tp-pad.is-free .tp-turn small { font-size: 0.95rem; line-height: 1; opacity: 0.7; }
+.tp .tp-pad.is-free .tp-fwd { grid-column: 1 / -1; }
+.tp .pk-hint { margin: 0.3rem 0.5rem 0.4rem; }

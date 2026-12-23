@@ -1,0 +1,28 @@
+/* Market stall: big coins with their value written under them, and a tray that uses the height of the screen. */
+.ss .ss-stall { gap: 0.8rem; padding: 1.1rem 0.5rem 0.5rem; }
+.ss .ss-buyer { inline-size: clamp(4.2rem, 20vw, 5.4rem); }
+.ss .ss-tag { padding: 0.5rem 1.1rem; }
+.ss .ss-good { font-size: 1.15rem; }
+.ss .ss-tag b { font-size: clamp(1.9rem, 9vw, 2.5rem); line-height: 1.15; }
+.ss .ss-sum { font-size: 1.05rem; font-weight: 700; display: grid; justify-items: center; }
+.ss .ss-sum b { font-size: 1.5rem; unicode-bidi: isolate; }
+.ss .ss-undo { inline-size: 3rem; block-size: 3rem; font-size: 1.6rem; }
+.ss .ss-till { align-items: end; gap: 0.3rem 0.45rem; padding: 0.2rem 0.4rem 0.8rem; }
+.ss .ss-money { display: grid; justify-items: center; gap: 0; inline-size: clamp(3.9rem, 20vw, 5rem); min-block-size: 0; padding: 0.1rem; border-radius: 0.9rem; color: #231942; }
+.ss .ss-money.is-note { inline-size: clamp(6rem, 31vw, 7.6rem); border-radius: 0.9rem; }
+.ss .ss-cap { font-size: 1.05rem; font-weight: 800; line-height: 1.2; white-space: nowrap; }
+.ss .ss-praise { display: block; padding: 0.2rem 0.5rem; border-radius: 0.7rem; background: #2fcf6f; color: #fff; font-size: 1.15rem; line-height: 1.2; text-align: center; animation: arcade-bump 0.4s; }
+/* The tray has a fixed number of places in a fixed grid (two rows), so the board never grows or shrinks as coins are added. */
+.ss .ss-tray { flex: 1 1 auto; grid-template-columns: 1fr auto auto; grid-template-rows: 3rem minmax(0, 1fr); align-items: center; gap: 0.35rem 0.6rem; margin: 0.5rem; padding: 0.45rem 0.5rem 0.5rem; }
+.ss .ss-tray.is-full { animation: arcade-shake 0.35s; background: #c2185b; }
+.ss .ss-sum, .ss .ss-room { display: grid; justify-items: center; font-size: 0.95rem; font-weight: 700; line-height: 1.15; white-space: nowrap; }
+.ss .ss-sum { justify-self: start; }
+.ss .ss-sum b { line-height: 1.15; }
+.ss .ss-room b { font-size: 1.3rem; unicode-bidi: isolate; }
+.ss .ss-praise { white-space: normal; max-inline-size: 9rem; padding: 0.15rem 0.5rem; font-size: 1.05rem; line-height: 1.1; }
+.ss .ss-pile { grid-column: 1 / -1; display: grid; grid-template-rows: repeat(2, minmax(2.25rem, 1fr)); gap: 0.25rem; align-self: stretch; max-block-size: 13rem; }
+.ss .ss-slot { position: relative; min-inline-size: 0; border: 2px dashed rgb(255 255 255 / 0.55); border-radius: 0.6rem; background: rgb(0 0 0 / 0.12); }
+.ss .ss-slot.is-on { border-style: solid; border-color: transparent; background: rgb(255 255 255 / 0.16); }
+.ss .ss-slot svg { position: absolute; inset: 1px; inline-size: calc(100% - 2px); block-size: calc(100% - 2px); animation: ss-drop 0.3s cubic-bezier(0.2, 1.4, 0.4, 1) both; }
+/* A note in a narrow place: the number stays readable. */
+.ss .ss-slot.is-note svg text { font-size: 30px; }

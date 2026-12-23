@@ -1,45 +1,60 @@
 "use client";
-import { useState } from "react";
+import { useEffect, useRef, useState } from "react";
 import { defineGame, type PlayProps } from "../engine/types";
 import { useKeys } from "../engine/hooks";
-import { missingNeeds, projectsFor, taskReady, type Project } from "@/lib/games/code-puzzles";
-import { pick, shuffle } from "@/lib/games/rng";
-import { isButtonKey, isUndoKey, useBoards, WinBurst } from "./puzzle-kit";
+import { missingNeeds, projectBag, taskReady, type Project } from "@/lib/games/code-puzzles";
+import { shuffle } from "@/lib/games/rng";
+import { isButtonKey, isUndoKey, stageSpot, useBoards, WinBurst } from "./puzzle-kit";
+import "./fix-topological-order.css";
 
 type Deal = { p: Project; order: number[] };
 
-function deal(level: number, avoid?: string): Deal {
-  const list = projectsFor(level).filter((p) => p.name !== avoid);
-  const p = pick(Math.random, list);
-  return { p, order: shuffle(Math.random, p.tasks.map((_, i) => i)) };
-}
-
 function Play({ api }: PlayProps) {
-  const [d, setD] = useState<Deal>(() => deal(api.level));
+  // A shuffled bag for the whole run: no project comes up twice until every project of the level was played.
+  const bag = useRef<Project[]>([]);
+  const deal = (): Deal => {
+    if (!bag.current.length) bag.current = projectBag(api.level, Math.random);
+    const p = bag.current.pop()!;
+    return { p, order: shuffle(Math.random, p.tasks.map((_, i) => i)) };
+  };
+  const [d, setD] = useState<Deal>(deal);
   const [done, setDone] = useState<number[]>([]);
   const [bad, setBad] = useState<number | null>(null);
+  // On the easy level the padlocks are a help that appears after the first wrong tap in a project.
+  // Showing them from the start left nothing to think about: any card without a lock was right.
+  const [slipped, setSlipped] = useState(false);
   const flow = useBoards(api);
+  const badTimer = useRef<number | undefined>(undefined);
+  useEffect(() => () => window.clearTimeout(badTimer.current), []);
   const { p, order } = d;
-  const locks = api.level === 0;
+  const locks = api.level === 0 && slipped;
   const rulesOnTop = api.level === 2;
 
-  function choose(i: number) {
+  function choose(i: number, el?: Element | null) {
     if (api.paused || flow.busy || done.includes(i)) return;
     if (!taskReady(p, done, i)) {
       const miss = missingNeeds(p, done, i);
       setBad(i);
-      window.setTimeout(() => setBad(null), 500);
-      api.miss("עוד לא! קודם צריך: " + miss.map((n) => p.tasks[n]).join(" ו"));
+      window.clearTimeout(badTimer.current);
+      badTimer.current = window.setTimeout(() => setBad(null), 500);
+      setSlipped(true);
+      api.miss("עוד לא! קודם צריך: " + miss.map((n) => p.tasks[n]).join(" ו") + ".");
       return;
     }
     api.sfx("pop");
     const next = [...done, i];
     setDone(next);
-    api.hit(5, { x: 50, y: 80 });
+    // The popup rises from the card that was tapped. A chosen card leaves and the next one slides into its
+    // place, so quick taps land on one spot: each hit starts 48px lower than the one before, below the earlier
+    // popup, which is already on its way up. Cards in the top half count down from the card, the others down to it.
+    const turn = (next.length - 1) % 3;
+    const high = (stageSpot(el)?.y ?? 60) < 50;
+    api.hit(5, stageSpot(el, (high ? -turn : 2 - turn) * 48) ?? { x: 20 + (next.length % 4) * 20, y: 60 + turn * 9 });
     if (next.length === p.tasks.length) {
       flow.solve(20 + p.tasks.length * 4, p.name + ": סיימתם!", { x: 50, y: 30 }, () => {
-        setD(deal(api.level, p.name));
+        setD(deal());
         setDone([]);
+        setSlipped(false);
       });
     }
   }
@@ -47,7 +62,7 @@ function Play({ api }: PlayProps) {
   useKeys((e) => {
     if (isButtonKey(e)) return;
     const k = Number(e.key);
-    if (k >= 1 && k <= order.length) { e.preventDefault(); choose(order[k - 1]); }
+    if (k >= 1 && k <= order.length) { e.preventDefault(); choose(order[k - 1], document.querySelector(`[data-task="${order[k - 1]}"]`)); }
     else if (isUndoKey(e) && done.length && !flow.busy) { e.preventDefault(); setDone(done.slice(0, -1)); }
   }, !api.paused);
 
@@ -76,7 +91,8 @@ function Play({ api }: PlayProps) {
               key={i}
               type="button"
               className={"to-card" + (locks && !ready ? " is-locked" : "") + (bad === i ? " is-bad" : "")}
-              onClick={() => choose(i)}
+              data-task={i}
+              onClick={(e) => choose(i, e.currentTarget)}
               aria-label={p.tasks[i] + (p.needs[i].length && !rulesOnTop ? ". צריך קודם: " + needText(i) : "") + " (מקש " + (k + 1) + ")"}
             >
               <kbd aria-hidden="true">{k + 1}</kbd>
@@ -99,10 +115,10 @@ function Play({ api }: PlayProps) {
 export default defineGame({
   slug: "topological-order",
   title: "בונים לפי תלות",
-  howTo: "לכל פרויקט יש משימות, ויש משימות שאפשר לעשות רק אחרי משימות אחרות. בחרו בכל פעם משימה שכל מה שהיא צריכה כבר נעשה, עד שהפרויקט מוכן.",
+  howTo: "לכל פרויקט יש משימות, ויש משימות שאפשר לעשות רק אחרי משימות אחרות. קראו מה כתוב על כל כרטיס ובחרו בכל פעם משימה שכל מה שהיא צריכה כבר נעשה, עד שהפרויקט מוכן. בחירה מוקדמת מדי עולה לב.",
   controls: "הקישו על משימה, או לחצו על המספר שלה. Z מבטל את הבחירה האחרונה.",
   levels: [
-    { name: "קל", hint: "מנעולים מראים מה עוד לא מוכן" },
+    { name: "קל", hint: "עד שש משימות; אחרי טעות, מנעולים מראים מה עוד לא מוכן" },
     { name: "בינוני", hint: "בלי מנעולים, קוראים מה צריך קודם" },
     { name: "מאתגר", hint: "פרויקטים גדולים, הכללים ברשימה" },
   ],

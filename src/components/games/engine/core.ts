@@ -41,9 +41,12 @@ export const applyRound = (run: Run): Run => ({ ...run, round: run.round + 1 });
 
 export const isOutOfLives = (run: Run, maxLives: number) => maxLives > 0 && run.lives <= 0;
 
-/** Seconds left on the clock turn into points, but only for a cleared level. */
+/**
+ * Seconds left on the clock turn into points, but only for a cleared level. Two points a second,
+ * at most 120, so speed is a bonus on top of the points earned by playing well, not most of the score.
+ */
 export const timeBonus = (secondsLeft: number | undefined, won: boolean) =>
-  won && secondsLeft && secondsLeft > 0 ? Math.round(secondsLeft) * 5 : 0;
+  won && secondsLeft && secondsLeft > 0 ? Math.min(120, Math.round(secondsLeft) * 2) : 0;
 
 export type StarInput = { won: boolean; mistakes: number; rounds: number; level: number; secondsLeft?: number };
 
@@ -81,12 +84,12 @@ export function saveBest(storage: () => StorageLike | undefined, slug: string, l
 
 export const SOUND_KEY = "kita-arcade-sound";
 
-/** Sound starts muted and stays muted unless the player turned it on before. */
+/** Sound is on unless the player muted it before. It only starts after the first tap on "start". */
 export function readSoundOn(storage: () => StorageLike | undefined): boolean {
   try {
-    return storage()?.getItem(SOUND_KEY) === "on";
+    return storage()?.getItem(SOUND_KEY) !== "off";
   } catch {
-    return false;
+    return true;
   }
 }
 
@@ -102,4 +105,13 @@ export function saveSoundOn(storage: () => StorageLike | undefined, on: boolean)
 export const clock = (seconds: number) => {
   const s = Math.max(0, Math.ceil(seconds));
   return Math.floor(s / 60) + ":" + String(s % 60).padStart(2, "0");
+};
+
+/** One mistake costs one heart: a second miss inside this window (a double tap, a repeated confirm) is ignored. */
+export const MISS_GAP_MS = 900;
+
+/** The sentence shown when the last heart is lost: the game's own explanation, then why the run ended. */
+export const lostText = (text?: string) => {
+  const why = (text ?? "").replace(/\s*נסו שוב[.!]?\s*$/, "").replace(/[.!?]?\s*$/, "");
+  return why ? why + ". נגמרו הלבבות." : "נגמרו הלבבות. נסו שוב!";
 };

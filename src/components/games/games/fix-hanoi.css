@@ -1,0 +1,4 @@
+/* Ring tower: the undo and restart bar sits above the pegs, the hint below; thicker rings are easier to read. */
+.hn .hn-pegs { padding-block: 0.6rem 0.3rem; }
+.hn .hn-ring { block-size: 1.5rem; }
+.hn .pk-hint { margin-block-end: 0.7rem; }

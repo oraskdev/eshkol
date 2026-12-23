@@ -1,14 +1,16 @@
 "use client";
-import { useMemo, useRef, useState } from "react";
+import { useEffect, useMemo, useRef, useState } from "react";
 import { defineGame, type PlayProps } from "../engine/types";
 import { keyDir, useCountdown, useKeys, useSwipe, type Dir } from "../engine/hooks";
 import { makeMaze, mazeCoins, mazeSeconds, mazeSize, mazeStep, type Maze } from "@/lib/games/grids";
 import "./games.css";
+import "./fix-maze.css";
 
-function fresh(level: number) {
-  const n = mazeSize(level);
+/** `round` is the number of the maze in the level (0, 1, 2): each one is a size bigger than the last. */
+function fresh(level: number, round: number) {
+  const n = mazeSize(level, round);
   const maze = makeMaze(n, n, Math.random);
-  return { maze, coins: mazeCoins(maze, 3, Math.random) };
+  return { maze, coins: mazeCoins(maze, 3, Math.random), seconds: mazeSeconds(level, round) };
 }
 
 function Walls({ maze }: { maze: Maze }) {
@@ -25,24 +27,26 @@ function Walls({ maze }: { maze: Maze }) {
 }
 
 function Play({ api }: PlayProps) {
-  const [{ maze, coins }, setLevelMaze] = useState(() => fresh(api.level));
+  const round = useRef(0);
+  const [{ maze, coins, seconds }, setLevelMaze] = useState(() => fresh(api.level, 0));
   const [pos, setPos] = useState(0);
   const [got, setGot] = useState<number[]>([]);
   const [mazeKey, setMazeKey] = useState(0);
   const [done, setDone] = useState(false);
   const field = useRef<HTMLDivElement>(null);
   const exit = maze.w * maze.h - 1;
-  const seconds = mazeSeconds(api.level);
+  const leave = useRef<number | undefined>(undefined);
+  useEffect(() => () => window.clearTimeout(leave.current), []);
 
   function next() {
-    setLevelMaze(fresh(api.level));
+    setLevelMaze(fresh(api.level, round.current));
     setPos(0);
     setGot([]);
     setDone(false);
     setMazeKey((k) => k + 1);
   }
   const left = useCountdown(seconds, !api.paused && !done, () => {
-    api.miss("נגמר הזמן במבוך הזה. הנה מבוך חדש");
+    api.miss("נגמר הזמן במבוך הזה. הנה מבוך חדש באותו גודל.");
     next();
   }, mazeKey);
 
@@ -59,7 +63,11 @@ function Play({ api }: PlayProps) {
     if (n === exit) {
       setDone(true);
       api.hit(20 + Math.round(left), at);
-      window.setTimeout(() => { api.roundDone("יצאתם מהמבוך!"); next(); }, api.reducedMotion ? 300 : 800);
+      leave.current = window.setTimeout(() => {
+        round.current += 1;
+        api.roundDone("יצאתם מהמבוך! הבא גדול יותר");
+        next();
+      }, api.reducedMotion ? 300 : 800);
     }
   }
   useKeys((e) => { const d = keyDir(e); if (d) { e.preventDefault(); step(d); } }, !api.paused);
@@ -98,12 +106,12 @@ function Play({ api }: PlayProps) {
 export default defineGame({
   slug: "maze",
   title: "המבוך הסגור",
-  howTo: "הובילו את הכדור הוורוד מהפינה העליונה אל הדלת הירוקה לפני שהזמן נגמר. מטבעות בדרך שווים נקודות. כל מבוך חדש וגדול יותר.",
+  howTo: "הובילו את הכדור הוורוד מהפינה העליונה אל הדלת הירוקה לפני שהזמן נגמר. מטבעות בדרך שווים נקודות. כל מבוך חדש וגדול יותר מהקודם. מבוך שהזמן שלו נגמר עולה לב.",
   controls: "חצים או WASD, החלקה על המבוך או כפתורי הכיוון.",
   levels: [
-    { name: "קל", hint: "מבוך 6×6" },
-    { name: "בינוני", hint: "מבוך 8×8" },
-    { name: "מאתגר", hint: "מבוך 11×11" },
+    { name: "קל", hint: "מבוכים 5×5, 6×6 ו־7×7" },
+    { name: "בינוני", hint: "מבוכים 7×7, 8×8 ו־9×9" },
+    { name: "מאתגר", hint: "מבוכים 9×9, 10×10 ו־11×11" },
   ],
   lives: 3,
   rounds: () => 3,

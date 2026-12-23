@@ -1,43 +1,62 @@
 "use client";
-import { useState } from "react";
+import { useEffect, useRef, useState } from "react";
 import { defineGame, type PlayProps } from "../engine/types";
 import { useCountdown, useKeys } from "../engine/hooks";
-import { trainPattern, trainSeconds, type Pattern } from "@/lib/games/numbers";
+import { trainMaker, trainSeconds, type Pattern } from "@/lib/games/numbers";
 import { TOKEN_NAMES, TrainToken } from "./art";
 import "./games.css";
+import "./fix-pattern-train.css";
 
 function Cargo({ p, value }: { p: Pattern; value: string }) {
   return p.kind === "numbers" ? <b className="pt-num">{value}</b> : <TrainToken token={value} />;
 }
 const say = (p: Pattern, v: string) => (p.kind === "numbers" ? v : TOKEN_NAMES[v] ?? v);
+/** Every shape has its own colour, so the shape alone names a car: "עיגול". */
+const shape = (v: string) => (TOKEN_NAMES[v] ?? v).split(" ")[0];
+/**
+ * The rule of the train in words, for the explanation after a mistake. For numbers it names only the size
+ * of the jump: the train is read from the engine on the right, and a child who reads it from the left sees
+ * the same jump in the other direction.
+ */
+const ruleText = (p: Pattern) =>
+  p.kind === "numbers"
+    ? "הכלל: קפיצה של " + Math.abs(p.step) + " בין קרון לקרון"
+    : "הדפוס חוזר: " + [...p.rule, ...p.rule].slice(0, p.rule.length > 3 ? 4 : p.rule.length * 2).map(shape).join(", ");
 
 function Play({ api }: PlayProps) {
-  const [p, setP] = useState<Pattern>(() => trainPattern(api.level, Math.random));
+  const [nextTrain] = useState(() => trainMaker(api.level, Math.random));
+  const [p, setP] = useState<Pattern>(() => nextTrain());
   const [picked, setPicked] = useState<string | null>(null);
-  const [leaving, setLeaving] = useState(false);
+  // "leaving": solved. "shown": time ran out and the answer is in the empty car.
+  const [phase, setPhase] = useState<"play" | "leaving" | "shown">("play");
   const [key, setKey] = useState(0);
+  const timers = useRef<number[]>([]);
+  useEffect(() => () => timers.current.forEach((t) => window.clearTimeout(t)), []);
+  const later = (fn: () => void, ms: number) => { timers.current.push(window.setTimeout(fn, ms)); };
 
   function next() {
-    setP(trainPattern(api.level, Math.random));
+    setP(nextTrain());
     setPicked(null);
-    setLeaving(false);
+    setPhase("play");
     setKey((k) => k + 1);
   }
-  const left = useCountdown(trainSeconds(api.level), !api.paused && !leaving, () => {
-    api.miss("הרכבת יצאה. התשובה הייתה " + say(p, p.answer));
-    next();
+  const left = useCountdown(trainSeconds(api.level), !api.paused && phase === "play", () => {
+    setPhase("shown");
+    api.miss("הרכבת יצאה. " + ruleText(p) + ".");
+    later(next, api.reducedMotion ? 1400 : 2200);
   }, key);
 
   function choose(v: string) {
-    if (api.paused || leaving) return;
+    if (api.paused || phase !== "play") return;
     setPicked(v);
     if (v === p.answer) {
-      setLeaving(true);
-      api.hit(10 + Math.round(left), { x: 50, y: 40 });
-      window.setTimeout(() => { api.roundDone("הרכבת יצאה לדרך!"); next(); }, api.reducedMotion ? 300 : 1100);
+      setPhase("leaving");
+      // Above the train, below the question.
+      api.hit(10 + Math.round(left), { x: 50, y: 30 });
+      later(() => { api.roundDone(); next(); }, api.reducedMotion ? 300 : 1100);
     } else {
-      api.miss("זה לא ממשיך את הדפוס");
-      window.setTimeout(() => setPicked(null), 600);
+      api.miss(ruleText(p) + ".");
+      later(() => setPicked(null), 600);
     }
   }
   useKeys((e) => {
@@ -45,22 +64,29 @@ function Play({ api }: PlayProps) {
     if (i >= 0 && i < p.choices.length) { e.preventDefault(); choose(p.choices[i]); }
   }, !api.paused);
 
+  const filled = phase !== "play";
   return (
     <div className="pt">
       <p className="ag-prompt">מה מגיע בקרון הריק?</p>
       <div className="ag-bar" aria-hidden="true"><i style={{ inlineSize: (left / trainSeconds(api.level)) * 100 + "%" }} /></div>
       <div className="pt-rail">
         {/* Trains travel right to left, so the first car is on the right, like Hebrew text. */}
-        <div key={key} role="img" className={"pt-train" + (leaving ? " is-leaving" : "")} aria-label={"הרכבת: " + p.cars.map((c) => say(p, c)).join(", ") + ", ואז קרון ריק"}>
+        <div
+          key={key}
+          role="img"
+          className={"pt-train" + (phase === "leaving" ? " is-leaving" : "")}
+          aria-label={"הרכבת: " + p.seq.map((c, i) => (i === p.gap ? "קרון ריק" : say(p, c))).join(", ")}
+        >
           <span className="pt-engine" aria-hidden="true">
             <svg viewBox="0 0 60 50"><rect x="14" y="14" width="40" height="26" rx="5" fill="#e53935" /><rect x="34" y="4" width="16" height="16" rx="3" fill="#e53935" /><rect x="38" y="8" width="8" height="8" fill="#cfe9ff" /><rect x="4" y="22" width="12" height="10" fill="#e53935" /><circle cx="22" cy="42" r="6" fill="#231942" /><circle cx="44" cy="42" r="6" fill="#231942" /></svg>
           </span>
-          {p.cars.map((c, i) => (
+          {p.seq.map((c, i) => i === p.gap ? (
+            <span key={i} className={"pt-car is-empty" + (filled ? " is-filled" : "")} aria-hidden="true">
+              {filled ? <Cargo p={p} value={p.answer} /> : "?"}
+            </span>
+          ) : (
             <span key={i} className="pt-car" aria-hidden="true"><Cargo p={p} value={c} /></span>
           ))}
-          <span className={"pt-car is-empty" + (leaving ? " is-filled" : "")} aria-hidden="true">
-            {leaving ? <Cargo p={p} value={p.answer} /> : "?"}
-          </span>
         </div>
       </div>
       <div className="ag-choices pt-choices" role="group" aria-label="מה שמים בקרון">
@@ -77,11 +103,11 @@ function Play({ api }: PlayProps) {
 export default defineGame({
   slug: "pattern-train",
   title: "רכבת הדפוסים",
-  howTo: "בכל קרון יש צורה או מספר לפי חוקיות. גלו את החוק ובחרו מה מגיע בקרון הריק, לפני שהרכבת יוצאת.",
+  howTo: "בכל קרון יש צורה או מספר לפי חוקיות. גלו את החוק ובחרו מה מגיע בקרון הריק, לפני שהרכבת יוצאת. הקרון הריק לא תמיד האחרון!",
   controls: "הקישו על תשובה, או לחצו 1, 2 או 3.",
   levels: [
-    { name: "קל", hint: "דפוס של שתי צורות" },
-    { name: "בינוני", hint: "דפוסים של שלוש: אבג, אאב, אבב" },
+    { name: "קל", hint: "דפוסים קצרים של שתיים או שלוש צורות" },
+    { name: "בינוני", hint: "דפוסים ארוכים של שלוש או ארבע צורות" },
     { name: "מאתגר", hint: "סדרות מספרים: קפיצות קבועות" },
   ],
   lives: 3,

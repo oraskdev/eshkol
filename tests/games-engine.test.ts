@@ -2,7 +2,7 @@ import { describe, expect, it } from "vitest";
 import { readFileSync } from "node:fs";
 import {
   applyHit, applyMiss, applyRound, bestKey, clock, defaultStars, isOutOfLives, multiplier, newRun,
-  readBest, readSoundOn, saveBest, saveSoundOn, timeBonus,
+  readBest, readSoundOn, saveBest, saveSoundOn, timeBonus, lostText, MISS_GAP_MS,
 } from "../src/components/games/engine/core";
 import { seeded, nearMisses, shuffle } from "../src/lib/games/rng";
 import { arcadeIndex, ARCADE_SLUGS, REBUILT_GAMES } from "../src/lib/learning/arcade-index";
@@ -46,9 +46,18 @@ describe("arcade engine scoring", () => {
     expect(defaultStars({ won: true, mistakes: 2, rounds: 5, level: 0 })).toBe(2);
     expect(defaultStars({ won: true, mistakes: 3, rounds: 5, level: 0 })).toBe(1);
     expect(defaultStars({ won: false, mistakes: 0, rounds: 5, level: 0 })).toBe(0);
-    expect(timeBonus(12.4, true)).toBe(60);
+    expect(timeBonus(12.4, true)).toBe(24);
+    expect(timeBonus(500, true)).toBe(120); // capped: speed never outweighs the points for playing well
     expect(timeBonus(12, false)).toBe(0);
     expect(clock(65)).toBe("1:05");
+  });
+
+  it("ends a lost run with the game's explanation and counts a repeated tap as one mistake", () => {
+    expect(lostText()).toBe("נגמרו הלבבות. נסו שוב!");
+    expect(lostText("לא מספיק: נשארו 2 מושבים ריקים. נסו שוב.")).toBe("לא מספיק: נשארו 2 מושבים ריקים. נגמרו הלבבות.");
+    expect(lostText("זה ריבוע")).toBe("זה ריבוע. נגמרו הלבבות.");
+    expect(MISS_GAP_MS).toBeGreaterThanOrEqual(600); // longer than a double tap
+    expect(MISS_GAP_MS).toBeLessThanOrEqual(1200); // short enough that blind tapping still loses
   });
 
   it("keeps best scores and the sound choice in storage, and survives blocked storage", () => {
@@ -58,13 +67,15 @@ describe("arcade engine scoring", () => {
     expect(saveBest(() => s, "maze", 1, 90)).toBe(false);
     expect(readBest(() => s, "maze", 1)).toBe(120);
     expect(s.getItem(bestKey("maze", 1))).toBe("120");
-    expect(readSoundOn(() => s)).toBe(false); // muted by default
+    expect(readSoundOn(() => s)).toBe(true); // on by default
+    saveSoundOn(() => s, false);
+    expect(readSoundOn(() => s)).toBe(false); // a mute is remembered
     saveSoundOn(() => s, true);
     expect(readSoundOn(() => s)).toBe(true);
     const blocked = memoryStorage(true);
     expect(readBest(() => blocked, "maze", 0)).toBe(0);
     expect(() => saveBest(() => blocked, "maze", 0, 10)).not.toThrow();
-    expect(readSoundOn(() => blocked)).toBe(false);
+    expect(readSoundOn(() => blocked)).toBe(true);
     expect(readBest(() => undefined, "maze", 0)).toBe(0);
   });
 

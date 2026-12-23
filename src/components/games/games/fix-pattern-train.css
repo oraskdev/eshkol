@@ -1,0 +1,15 @@
+/* Pattern train: the train sits in the middle of the phone screen with cars as big as the width allows,
+   and big answer buttons at the bottom. */
+.pt .ag-prompt { font-size: clamp(1.25rem, 5.5vw, 1.7rem); }
+.pt .pt-rail { margin-block: auto 0; padding-inline: 0.3rem; }
+.pt .pt-train { display: flex; align-items: flex-end; gap: 0.2rem; }
+.pt .pt-car { flex: 1 1 0; min-inline-size: 0; padding: 0.2rem; font-size: clamp(1.25rem, 6.5vw, 2rem); }
+.pt .pt-engine { flex: 1 1 0; min-inline-size: 0; }
+.pt .pt-num { font-size: clamp(1.2rem, 6vw, 1.9rem); font-variant-numeric: tabular-nums; unicode-bidi: isolate; }
+.pt .pt-car.is-empty { box-shadow: 0 0 0 3px rgb(124 58 237 / 0.25); }
+.pt .pt-choices { display: flex; gap: 0.6rem; padding: 0.6rem 0.7rem; }
+.pt .pt-choices .ag-choice { flex: 1 1 0; min-inline-size: 0; min-height: 5.5rem; font-size: clamp(1.8rem, 9vw, 2.4rem); }
+.pt .pt-choices .ag-choice svg { inline-size: 3.6rem; }
+/* The shape sits in the middle of its answer button in both text directions. */
+.pt .pt-choices .ag-choice { display: grid; place-items: center; padding: 0.2rem; }
+.pt .pt-choices .ag-choice svg { display: block; margin: auto; }

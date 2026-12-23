@@ -1,0 +1,9 @@
+/* Decimal rocket: the number line fills the stage, with large labels and the whole sky as the touch area. */
+.dr .dr-space { flex: 1; display: grid; align-content: center; padding: 0.4rem 0.4rem 0; }
+.dr .dr-space svg { inline-size: min(100%, 30rem, max(58dvh, 14rem) * 200 / 230); margin-inline: auto; }
+.dr .dr-controls { gap: 0.6rem; padding: 0.5rem 0.5rem 0.9rem; }
+.dr .dr-controls .ag-choice { min-inline-size: 4.4rem; min-block-size: 3.6rem; font-size: 1.7rem; }
+.dr .dr-controls .arcade-start { min-block-size: 3.6rem; }
+/* The shell resets every button with `.arcade button { font: inherit }`, which outranks `.ag-choice` and `.arcade-start`: weight and size are set here again. */
+.dr .ag-choice, .dr .arcade-start { font-weight: 800; }
+.dr .dr-controls .arcade-start { font-size: 1.35rem; }

@@ -2,7 +2,7 @@
 import { useCallback, useEffect, useMemo, useRef, useState } from "react";
 import {
   applyHit, applyMiss, applyRound, clock, defaultStars, isOutOfLives, multiplier, newRun,
-  readBest, readSoundOn, saveBest, saveSoundOn, timeBonus, type Run,
+  readBest, readSoundOn, saveBest, saveSoundOn, timeBonus, type Run, MISS_GAP_MS, lostText,
 } from "./core";
 import { playSfx, setSoundEnabled, type Sfx } from "./sound";
 import { useCountdown, useReducedMotion } from "./hooks";
@@ -12,9 +12,14 @@ import "./arcade.css";
 const store = () => (typeof window === "undefined" ? undefined : window.localStorage);
 
 type Screen = "title" | "play" | "over";
+/** Must match the full-screen media query in arcade.css. */
+const FULLSCREEN_QUERY = "(max-width: 760px), (max-height: 560px) and (pointer: coarse)";
 type Result = { won: boolean; stars: number; score: number; best: number; newBest: boolean; reason: string; bonus: number };
 type Popup = { id: number; text: string; x: number; y: number; bad?: boolean };
-
+type Toast = { id: number; text: string; bad: boolean };
+/** How long an explanation stays on screen: longer text gets more reading time. */
+export const toastMs = (text: string) => Math.min(6000, 2200 + text.length * 45);
+export { MISS_GAP_MS, lostText };
 function logPlay(slug: string) {
   // Signed-in learners keep their activity history; anonymous play sends nothing.
   fetch("/api/learning/auth", { credentials: "same-origin" })
@@ -42,7 +47,7 @@ function Clock({ seconds, running, onEnd, attempt, leftRef }: {
     <span role="timer" className={"arcade-chip arcade-clock" + (low ? " is-low" : "")} aria-label={"זמן שנותר " + Math.ceil(left) + " שניות"}>
       <svg viewBox="0 0 20 20" aria-hidden="true"><circle cx="10" cy="11" r="7" fill="none" stroke="currentColor" strokeWidth="2" /><path d="M10 7v4l3 2M8 2h4" stroke="currentColor" strokeWidth="2" fill="none" strokeLinecap="round" /></svg>
       <span dir="ltr">{clock(left)}</span>
-      <i style={{ inlineSize: Math.round((left / seconds) * 100) + "%" }} aria-hidden="true" />
+      <i style={{ "--left": Math.max(0, Math.min(1, left / seconds)) } as React.CSSProperties} aria-hidden="true" />
     </span>
   );
 }
@@ -86,13 +91,19 @@ export function GameShell({ def }: { def: GameDef }) {
   const [popups, setPopups] = useState<Popup[]>([]);
   const [flash, setFlash] = useState<"" | "hit" | "miss">("");
   const [message, setMessage] = useState("");
+  const [toast, setToast] = useState<Toast | null>(null);
+  const toastTimer = useRef<number | undefined>(undefined);
   const [sound, setSound] = useState(false);
   const [bests, setBests] = useState<number[]>([]);
   const runRef = useRef(run);
   const overRef = useRef(true);
+  const attemptRef = useRef(0);
+  const lastMiss = useRef(0);
   const leftRef = useRef(0);
   const logged = useRef(false);
   const stage = useRef<HTMLDivElement>(null);
+  const root = useRef<HTMLElement>(null);
+  const fit = useRef<HTMLDivElement>(null);
   const again = useRef<HTMLButtonElement>(null);
   const popId = useRef(0);
   const rounds = def.rounds(level);
@@ -110,7 +121,16 @@ export function GameShell({ def }: { def: GameDef }) {
     setRun(next);
   };
   const sfx = useCallback((name: Sfx) => playSfx(name), []);
-  const announce = useCallback((text: string) => setMessage(text), []);
+  // Explanations ("why was that wrong", a fact after a right answer) are shown on screen,
+  // not only read out to screen readers.
+  const say = useCallback((text: string, bad: boolean) => {
+    setMessage(text);
+    window.clearTimeout(toastTimer.current);
+    setToast({ id: Date.now(), text, bad });
+    toastTimer.current = window.setTimeout(() => setToast(null), toastMs(text));
+  }, []);
+  const announce = useCallback((text: string) => say(text, false), [say]);
+  useEffect(() => () => window.clearTimeout(toastTimer.current), []);
   const pulse = useCallback((kind: "hit" | "miss") => {
     setFlash(kind);
     window.setTimeout(() => setFlash((f) => (f === kind ? "" : f)), 380);
@@ -131,23 +151,29 @@ export function GameShell({ def }: { def: GameDef }) {
       ? (def.stars ?? defaultStars)({ won, mistakes: r.mistakes, rounds, level, secondsLeft: seconds ? leftRef.current : undefined })
       : 0;
     const old = readBest(store, def.slug, level);
-    const newBest = saveBest(store, def.slug, level, score);
-    setBests((b) => b.map((v, i) => (i === level ? Math.max(v, score) : v)));
-    setResult({ won, stars, score, best: Math.max(old, score), newBest, bonus, reason: reason ?? (won ? "עברתם את השלב!" : "") });
+    // Only a cleared level can set a record: "new best" under a lost run reads as a mistake.
+    const newBest = won ? saveBest(store, def.slug, level, score) : false;
+    if (won) setBests((b) => b.map((v, i) => (i === level ? Math.max(v, score) : v)));
+    setResult({ won, stars, score, best: won ? Math.max(old, score) : old, newBest, bonus, reason: reason ?? (won ? "עברתם את השלב!" : "") });
     setScreen("over");
     setPaused(false);
     playSfx(won ? "win" : "lose");
     setMessage((won ? "ניצחון! " : "המשחק נגמר. ") + "ניקוד " + score + ". " + stars + " כוכבים.");
   }, [def, level, rounds, seconds]);
 
-  const api: GameApi = useMemo(() => ({
+  // A timer left over from a finished attempt must not score in the next one: each attempt gets
+  // its own api object, and calls from an older attempt are ignored.
+  const api: GameApi = useMemo(() => {
+    const mine = attempt;
+    const stale = () => overRef.current || attemptRef.current !== mine;
+    return {
     level,
     round: run.round,
     rounds,
     paused,
     reducedMotion: reduced,
     hit(points = 10, at) {
-      if (overRef.current) return;
+      if (stale()) return;
       const before = multiplier(runRef.current.combo);
       const { run: next, gained } = applyHit(runRef.current, points);
       commit(next);
@@ -157,37 +183,46 @@ export function GameShell({ def }: { def: GameDef }) {
       popup("+" + gained + (up ? " ×" + multiplier(next.combo) : ""), at?.x ?? 50, at?.y ?? 40);
     },
     miss(text) {
-      if (overRef.current) return;
+      if (stale()) return;
+      const now = performance.now();
+      if (now - lastMiss.current < MISS_GAP_MS) return;
+      lastMiss.current = now;
       const next = applyMiss(runRef.current, def.lives);
       commit(next);
       playSfx("bad");
       pulse("miss");
-      if (text) setMessage(text);
-      if (isOutOfLives(next, def.lives)) finish(false, "נגמרו הלבבות. נסו שוב!");
+      if (text) say(text, true);
+      if (isOutOfLives(next, def.lives)) finish(false, lostText(text));
     },
     roundDone(text) {
-      if (overRef.current) return;
+      if (stale()) return;
       const next = applyRound(runRef.current);
       commit(next);
       if (next.round >= rounds) finish(true);
       else {
         playSfx("level");
-        setMessage(text ?? "סבב " + next.round + " מתוך " + rounds + " הושלם");
+        // A game's own message for the finished round ("the rival took the last match") is shown on screen.
+        if (text) say(text, false);
+        else setMessage("סבב " + next.round + " מתוך " + rounds + " הושלם");
       }
     },
-    end(won, text) { finish(won, text); },
-    announce,
+    end(won, text) { if (!stale()) finish(won, text); },
+    announce(text) { if (!stale()) announce(text); },
     sfx,
+    };
     // eslint-disable-next-line react-hooks/exhaustive-deps
-  }), [level, run.round, rounds, paused, reduced, attempt, finish]);
+  }, [level, run.round, rounds, paused, reduced, attempt, finish]);
 
   function start(l = level) {
     setLevel(l);
-    setAttempt((a) => a + 1);
+    attemptRef.current = attempt + 1;
+    setAttempt(attempt + 1);
     commit(newRun(def.lives));
     setResult(null);
     setPaused(false);
     setPopups([]);
+    setToast(null);
+    lastMiss.current = 0;
     overRef.current = false;
     leftRef.current = def.seconds?.(l) ?? 0;
     setScreen("play");
@@ -197,8 +232,55 @@ export function GameShell({ def }: { def: GameDef }) {
       logged.current = true;
       logPlay(def.slug);
     }
-    requestAnimationFrame(() => stage.current?.focus({ preventScroll: true }));
+    requestAnimationFrame(() => {
+      stage.current?.focus({ preventScroll: true });
+      // On large screens the game stays in the page: bring its top bar (score, lives, clock) into view.
+      const el = root.current;
+      if (el && !window.matchMedia(FULLSCREEN_QUERY).matches) {
+        const r = el.getBoundingClientRect();
+        if (r.top < 0 || r.bottom > window.innerHeight) el.scrollIntoView({ block: r.height > window.innerHeight ? "start" : "nearest", behavior: "auto" });
+      }
+    });
   }
+
+  // On phones the game takes over the whole screen while it is played, so the board, the
+  // controls and the top bar are all visible at once. The page behind must not scroll.
+  useEffect(() => {
+    if (screen === "title" || !window.matchMedia(FULLSCREEN_QUERY).matches) return;
+    const html = document.documentElement;
+    const before = html.style.overflow;
+    html.style.overflow = "hidden";
+    html.classList.add("arcade-fullscreen");
+    return () => {
+      html.style.overflow = before;
+      html.classList.remove("arcade-fullscreen");
+    };
+  }, [screen]);
+
+  // Full-screen play on a short phone: if a board is still taller than the screen, scale the
+  // whole board down so nothing is cut off and nothing needs scrolling in the middle of a game.
+  useEffect(() => {
+    if (screen !== "play") return;
+    const st = stage.current, el = fit.current;
+    if (!st || !el || typeof ResizeObserver === "undefined") return;
+    const mq = window.matchMedia(FULLSCREEN_QUERY);
+    let raf = 0;
+    const apply = () => {
+      cancelAnimationFrame(raf);
+      raf = requestAnimationFrame(() => {
+        const natural = el.offsetHeight, room = st.clientHeight;
+        const scale = mq.matches && natural > room + 1 ? Math.max(0.6, room / natural) : 1;
+        el.style.transform = scale < 1 ? "scale(" + scale.toFixed(3) + ")" : "";
+        // A scaled box keeps its full layout height; pull the bottom up so the stage cannot scroll into blank space.
+        el.style.marginBlockEnd = scale < 1 ? Math.floor(natural * scale - natural) + "px" : "";
+      });
+    };
+    const ro = new ResizeObserver(apply);
+    ro.observe(st);
+    ro.observe(el);
+    apply();
+    return () => { ro.disconnect(); cancelAnimationFrame(raf); el.style.transform = ""; el.style.marginBlockEnd = ""; };
+  }, [screen, attempt]);
 
   useEffect(() => {
     if (screen === "over") requestAnimationFrame(() => again.current?.focus({ preventScroll: true }));
@@ -240,6 +322,7 @@ export function GameShell({ def }: { def: GameDef }) {
 
   return (
     <section
+      ref={root}
       className={"arcade" + (reduced ? " is-reduced" : "")}
       dir="rtl"
       data-arcade={def.slug}
@@ -247,16 +330,21 @@ export function GameShell({ def }: { def: GameDef }) {
       aria-label={"משחק: " + def.title}
       style={{ "--arcade-a": def.theme[0], "--arcade-b": def.theme[1] } as React.CSSProperties}
     >
+      {/* The explanation banner covers the top bar for a few seconds, never the question on the stage. */}
+      {toast && !paused && screen === "play" && (
+        <p key={toast.id} className={"arcade-toast" + (toast.bad ? " is-bad" : "")} aria-hidden="true">{toast.text}</p>
+      )}
       <header className="arcade-hud">
         <span className="arcade-chip arcade-score">
-          <b data-testid="arcade-score">{run.score}</b> נק׳
+          <b data-testid="arcade-score">{run.score}</b> <span className="arcade-unit">נק׳</span>
         </span>
         {screen === "play" && run.combo >= 2 && (
           <span className="arcade-chip arcade-combo" key={run.combo}>רצף {run.combo}{multiplier(run.combo) > 1 ? " ×" + multiplier(run.combo) : ""}</span>
         )}
         {screen !== "title" && (
           <span className="arcade-chip">
-            {def.roundLabel ?? "סבב"} {Math.min(run.round + (screen === "play" ? 1 : 0), rounds)}/{rounds}
+            <span className="arcade-unit">{def.roundLabel ?? "סבב"} </span>
+            <span dir="ltr">{Math.min(run.round + (screen === "play" ? 1 : 0), rounds)}/{rounds}</span>
           </span>
         )}
         {def.lives > 0 && screen !== "title" && <Hearts lives={run.lives} max={def.lives} />}
@@ -279,7 +367,9 @@ export function GameShell({ def }: { def: GameDef }) {
         <div className="arcade-panel">
           <h2 className="arcade-title">{def.title}</h2>
           <p className="arcade-how">{def.howTo}</p>
-          <p className="arcade-controls">{def.controls}</p>
+          <button type="button" className="arcade-start" onClick={() => start(level)} data-testid="arcade-start">
+            התחילו לשחק · {def.levels[level].name}
+          </button>
           <fieldset className="arcade-levels">
             <legend>בחרו רמה</legend>
             {def.levels.map((l, i) => (
@@ -287,13 +377,13 @@ export function GameShell({ def }: { def: GameDef }) {
                 <input type="radio" name={def.slug + "-level"} checked={i === level} onChange={() => setLevel(i)} />
                 <strong>{l.name}</strong>
                 <small>{l.hint}</small>
+                {/* A level clock is a losing rule, so the player is told before starting. */}
+                {def.seconds?.(i) ? <small className="arcade-limit">זמן לרמה: <span dir="ltr">{clock(def.seconds(i)!)}</span></small> : null}
                 {bests[i] > 0 && <em>שיא: {bests[i]}</em>}
               </label>
             ))}
           </fieldset>
-          <button type="button" className="arcade-start" onClick={() => start(level)} data-testid="arcade-start">
-            התחילו לשחק
-          </button>
+          <p className="arcade-controls">{def.controls}</p>
         </div>
       )}
 
@@ -305,7 +395,9 @@ export function GameShell({ def }: { def: GameDef }) {
           className={"arcade-stage" + (flash ? " is-" + flash : "")}
           aria-label={def.title + ": " + def.levels[level].name}
         >
-          <Play key={attempt} api={api} />
+          <div ref={fit} className="arcade-fit">
+            <Play key={attempt} api={api} />
+          </div>
           {popups.map((p) => (
             <span key={p.id} className={"arcade-pop" + (p.bad ? " is-bad" : "")} style={{ left: p.x + "%", top: p.y + "%" }} aria-hidden="true">
               {p.text}
@@ -341,7 +433,7 @@ export function GameShell({ def }: { def: GameDef }) {
             ניקוד: <b data-testid="arcade-final">{result.score}</b>
             {result.bonus > 0 && <small> (כולל בונוס זמן {result.bonus})</small>}
           </p>
-          <p className="arcade-best">{result.newBest ? "שיא חדש!" : "השיא שלכם: " + result.best}</p>
+          {(result.newBest || result.best > 0) && <p className="arcade-best">{result.newBest ? "שיא חדש!" : "השיא שלכם: " + result.best}</p>}
           <div className="arcade-actions">
             {nextLevel !== null && (
               <button type="button" className="arcade-start" onClick={() => start(nextLevel)}>

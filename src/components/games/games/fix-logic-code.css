@@ -1,0 +1,12 @@
+/* logic-code: rules in a size a child can read, and the prize that guessing eats away. */
+.lc .lc-clues { margin-block-start: 0.45rem; padding-block: 0.4rem; gap: 0.15rem; font-size: clamp(1.125rem, 4.9vw, 1.25rem); line-height: 1.3; }
+.lc .lc-slots { margin-block-start: 0.55rem; }
+/* All the shapes stay in one row, also five of them on a narrow phone. */
+.lc .lc-tray { flex-wrap: nowrap; gap: 0.35rem; padding-block: 0.55rem 0.4rem; }
+.lc .lc-token { flex: 0 1 4.2rem; inline-size: auto; min-inline-size: 0; padding-inline: 0.15rem; }
+.lc .lc-token svg { inline-size: min(2.6rem, 100%); }
+.lc .lc-slots small { font-size: 0.9rem; }
+.lc .lc-token small { font-size: 0.95rem; }
+.lc .lc-prize { margin: 0 0.5rem 0.35rem; text-align: center; font-size: 0.98rem; font-weight: 700; line-height: 1.25; color: #5b5275; }
+.lc .lc-prize b { font-size: 1.2rem; color: #1d7a4f; }
+.lc .lc-prize.is-down b { color: #c2185b; }

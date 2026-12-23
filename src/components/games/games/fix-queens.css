@@ -1,0 +1,7 @@
+/* Queens on a short phone: the board gives way so the bar and the hint stay on the screen unscaled. */
+@media (max-width: 760px) {
+  .qn .qn-board { inline-size: min(calc(100% - 1rem), 24rem, max(11rem, calc(100vh - 19.5rem))); }
+  @supports (block-size: 100dvh) {
+    .qn .qn-board { inline-size: min(calc(100% - 1rem), 24rem, max(11rem, calc(100dvh - 19.5rem))); }
+  }
+}

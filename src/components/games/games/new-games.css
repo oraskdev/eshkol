@@ -33,7 +33,8 @@
 .ct-face { display: block; inline-size: 100%; }
 .ct-hand { transform-origin: 60px 60px; transition: transform 0.8s cubic-bezier(0.3, 0.8, 0.3, 1); }
 .ct-rail { position: relative; block-size: 4rem; border-block-end: 4px solid #5b5275; overflow: hidden; }
-.ct-train { position: absolute; bottom: 0; inline-size: 6rem; transition: inset-inline-end 0.1s linear; }
+/* No transition while it rides: its position is set every frame, and a restarted transition never moves. */
+.ct-train { position: absolute; bottom: 0; inline-size: 6rem; }
 .ct-train.is-gone { inset-inline-end: 110% !important; transition: inset-inline-end 0.9s ease-in; }
 .ct-tickets { grid-template-columns: repeat(auto-fit, minmax(min(100%, 7rem), 1fr)); }
 .ct-ticket { display: grid; gap: 0.1rem; padding: 0.35rem; border: 2px dashed #d6c2ff; }

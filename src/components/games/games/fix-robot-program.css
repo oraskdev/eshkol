@@ -1,0 +1,23 @@
+/* Robot program on a phone: everything fits a 360x640 screen unscaled, so slots and buttons keep their size.
+   Budget (px): prompt 45, board up to 272 + 8, program two rows of seven 98, commands 59, actions 53, hint 32. */
+.rp .ag-prompt { margin-block-start: 0.4rem; padding-block: 0.35rem; font-size: clamp(1.125rem, 4.6vw, 1.35rem); }
+.rp .rp-board { margin-block-start: 0.5rem; }
+@media (max-width: 760px) {
+  /* The board gives way to the controls: it shrinks with the screen height, the tap targets do not. */
+  .rp .rp-board { inline-size: min(calc(100% - 1rem), 18rem, max(11rem, calc(100vh - 23rem))); }
+  @supports (block-size: 100dvh) {
+    .rp .rp-board { inline-size: min(calc(100% - 1rem), 18rem, max(11rem, calc(100dvh - 23rem))); }
+  }
+}
+.rp .rp-prog { display: grid; grid-template-columns: repeat(7, minmax(0, 2.75rem)); justify-content: center; gap: 0.25rem; margin: 0.4rem 0.25rem 0; max-inline-size: calc(100% - 0.5rem); }
+.rp .rp-prog li { inline-size: auto; block-size: auto; aspect-ratio: 1; font-size: 0.85rem; }
+.rp .rp-pad { padding: 0.4rem 0.4rem 0.15rem; grid-template-columns: repeat(3, minmax(0, 6.5rem)); justify-content: center; max-inline-size: 100%; }
+.rp .rp-cmd { min-height: 3.1rem; padding: 0.25rem; line-height: 1.1; }
+.rp .rp-cmd svg { inline-size: 1.6rem; block-size: 1.6rem; }
+.rp .rp-cmd:disabled { opacity: 0.5; }
+.rp .rp-actions { padding: 0.3rem 0.3rem 0; }
+.rp .pk-hint { margin: 0.25rem 0.5rem 0.4rem; }
+/* The flag is centred on its cell with `translate`. The shared float animation animates `translate` too and
+   dropped that offset, which drew the flag half a cell down and to the right of the real goal. */
+.rp .rp-flag { animation: fix-rp-flag 1.4s ease-in-out infinite; }
+@keyframes fix-rp-flag { 0%, 100% { translate: -50% -50%; } 50% { translate: -50% calc(-50% - 4px); } }

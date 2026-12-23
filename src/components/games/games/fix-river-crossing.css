@@ -1,0 +1,40 @@
+/* River crossing: seats and the shortest solution in one line, and five passengers in one row on a phone. */
+.rc .rc-info { margin: 0.35rem 0.6rem 0; text-align: center; font-size: 0.9rem; font-weight: 700; color: #1d5f8a; }
+.rc .rc-rules { margin-block-start: 0.3rem; }
+.rc .rc-critter { inline-size: min(3.9rem, calc((100% - 1.2rem) / 5)); min-inline-size: 2.75rem; }
+.rc .rc-critter small { font-size: 0.8rem; }
+/* Short phones: the banks and the water give a little, the buttons do not. */
+.rc .rc-bank { min-block-size: 6.2rem; }
+.rc .rc-water { block-size: clamp(6.2rem, calc(100vh - 29rem), 7.2rem); }
+@supports (block-size: 100dvh) {
+  .rc .rc-water { block-size: clamp(6.2rem, calc(100dvh - 29rem), 7.2rem); }
+}
+@media (max-width: 340px) {
+  /* 320px phones: slimmer chips keep the bar on one row. */
+  .rc .pk-bar { gap: 0.3rem; padding-inline: 0.3rem; }
+  .rc .pk-moves { padding-inline: 0.5rem; }
+  .rc .pk-btn { padding-inline: 0.45rem; }
+}
+/* The boat: all of it sails, and the hull is drawn in front so a tap on the wood never takes a passenger off.
+   Only a passenger's own picture (a real button) takes that passenger off. The green button beside it sails too. */
+.rc .rc-boat { inset-inline-start: calc((100% - 5.6rem) / 2); }
+.rc .rc-boat.is-down { inset-block-start: calc(100% - 4.2rem); }
+.rc .rc-hull { min-block-size: 4rem; padding: 0 0.6rem 1rem; cursor: pointer; }
+.rc .rc-hullart { block-size: 1.5rem; z-index: 2; }
+.rc .rc-farmer { padding-block-end: 0.3rem; }
+.rc .rc-rider { display: grid; align-content: end; justify-items: center; inline-size: 2.75rem; block-size: 3rem; padding: 0 0 0.3rem; border: 0; border-radius: 0.8rem 0.8rem 0 0; background: rgb(255 255 255 / 0.45); }
+.rc .rc-sail { position: absolute; z-index: 3; inset-inline-end: 0.4rem; inset-block-start: 50%; translate: 0 -50%; display: grid; justify-items: center; align-content: center; inline-size: 5rem; min-block-size: 3.4rem; padding: 0.2rem 0.3rem; font-size: 1.05rem; line-height: 1.2; }
+.rc .rc-sail i { font-style: normal; font-size: 0.8rem; }
+@media (max-height: 600px) {
+  /* Short phones (320x568): four rules and five passengers fit without scaling the board down. */
+  .rc .rc-rules { gap: 0.2rem; margin-block-start: 0.25rem; }
+  .rc .rc-rules li { line-height: 1.25; }
+  .rc .rc-info { margin-block-start: 0.25rem; line-height: 1.3; }
+  .rc .rc-scene { margin-block: 0.3rem; }
+  .rc .rc-bank { min-block-size: 5.6rem; padding-block: 0.2rem 0.35rem; }
+  .rc .rc-label { line-height: 1.3; }
+  .rc .rc-critter svg { inline-size: 2.5rem; block-size: 2.5rem; }
+  .rc .rc-water { block-size: 5.6rem; }
+}
+/* The banks share the spare height, so the scene reaches the bottom of the stage on taller phones. */
+.rc .rc-bank { flex: 1 0 auto; }

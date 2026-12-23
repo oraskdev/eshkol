@@ -1,0 +1,6 @@
+/* english-picture-words: the words in the bubbles are large and bold enough to read on a phone. */
+.ew .ew-bubble { padding: 0.3rem 0.35rem; font-size: clamp(1.25rem, 5.6vw, 1.5rem); font-weight: 800; }
+.ew .ew-sea { flex: 1 1 18rem; }
+/* A bubble is as wide as its lane less a gap (0.4rem, BUBBLE_GAP_REM), whatever the word: bubbles stay inside the sea and apart. */
+.ew .ew-bubble { box-sizing: border-box; inline-size: calc(100% / var(--lanes, 4) - 0.4rem); min-inline-size: 0; max-inline-size: 7rem; padding-inline: 0; white-space: nowrap; }
+.ew .ew-bubble.is-long { font-size: clamp(1.05rem, 4.9vw, 1.5rem); }

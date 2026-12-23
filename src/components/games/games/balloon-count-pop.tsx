@@ -1,67 +1,95 @@
 "use client";
 import { useRef, useState } from "react";
 import { defineGame, type PlayProps } from "../engine/types";
-import { useKeys } from "../engine/hooks";
+import { useKeys, useLoop } from "../engine/hooks";
 import { useFallers } from "../engine/fallers";
-import { balloonOrder } from "@/lib/games/numbers";
+import { balloonRounds, balloonRule, balloonSpawn, LANES, type BalloonRound } from "@/lib/games/numbers";
 import "./games.css";
+import "./fix-balloon-count-pop.css";
 
 const COLORS = ["#ff5fa2", "#35b8ff", "#2fcf6f", "#ff8a3d", "#7c3aed", "#ffc531"];
+/** A balloon that floats away only costs a heart when it was the wanted one for at least this long. */
+const FAIR_SECONDS = 4;
+
+/** What comes now, said so that a mistake teaches the count. */
+function rightNow(r: BalloonRound, popped: number) {
+  const want = r.seq[popped];
+  return popped === 0 ? "מתחילים ב־" + want : "אחרי " + r.seq[popped - 1] + " בא " + want;
+}
 
 function Play({ api }: PlayProps) {
-  const order = balloonOrder(api.level);
-  const [popped, setPopped] = useState(0);
-  const poppedRef = useRef(0);
-  const speed = [7, 9, 11][api.level];
-  const want = order[poppedRef.current];
+  const [rounds] = useState(() => balloonRounds(api.level, Math.random));
+  // Each lane has its own steady speed, so balloons in one lane never catch up with each other.
+  const [speeds] = useState(() => LANES.map(() => [8, 10, 12][api.level] + Math.random() * 2));
+  const [at, setAt] = useState({ round: 0, popped: 0 });
+  const ref = useRef(at);
+  const waited = useRef(0);
+  const open = api.level === 0;
+  const round = rounds[Math.min(at.round, rounds.length - 1)];
+  const want = round.seq[at.popped];
 
-  const f = useFallers<{ n: number; c: number }>({
+  const move = (next: { round: number; popped: number }) => { ref.current = next; waited.current = 0; setAt(next); };
+  useLoop((dt) => { waited.current += dt; }, !api.paused);
+
+  const f = useFallers<{ n: number; lane: number; c: number }>({
     running: !api.paused,
     spawnEvery: api.level === 0 ? 0.9 : 0.75,
-    max: api.level === 0 ? 5 : 7,
+    max: LANES.length,
     spawn: (list) => {
-      const live = list.filter((b) => !b.gone).map((b) => b.data.n);
-      const remaining = order.slice(poppedRef.current);
-      // The balloon that is needed next is always on its way up.
-      const n = !live.includes(remaining[0]) ? remaining[0] : remaining[Math.floor(Math.random() * Math.min(remaining.length, 4))];
-      if (n === undefined) return null;
-      const x = 12 + Math.random() * 76;
-      return { x, y: 104, vx: (Math.random() - 0.5) * 3, vy: -(speed + Math.random() * 3), data: { n, c: Math.floor(Math.random() * COLORS.length) } };
+      const r = rounds[ref.current.round];
+      if (!r) return null;
+      const s = balloonSpawn(r, ref.current.popped, list.filter((b) => !b.gone).map((b) => b.data), Math.random);
+      return s && { x: LANES[s.lane], y: 108, vx: 0, vy: -speeds[s.lane], data: { ...s, c: Math.floor(Math.random() * COLORS.length) } };
+    },
+    onExit: (b) => {
+      const r = rounds[ref.current.round];
+      if (!r || b.data.n !== r.seq[ref.current.popped] || waited.current < FAIR_SECONDS) return;
+      waited.current = 0;
+      api.miss("הבלון " + b.data.n + " ברח! " + rightNow(r, ref.current.popped) + ". פוצצו אותו בזמן.");
     },
   });
 
   function pop(id: number, n: number, x: number, y: number) {
     if (api.paused) return;
-    if (n === order[poppedRef.current]) {
-      f.pop(id);
-      api.sfx("pop");
-      poppedRef.current += 1;
-      setPopped(poppedRef.current);
-      api.hit(10, { x, y });
-      if (poppedRef.current >= order.length) {
-        poppedRef.current = 0;
-        setPopped(0);
-        f.clear();
-        api.roundDone("ספרתם את כל הבלונים!");
-      }
-    } else {
-      api.miss("עכשיו מחפשים את " + order[poppedRef.current]);
+    const { round: ri, popped } = ref.current;
+    const r = rounds[ri];
+    if (!r) return;
+    if (n !== r.seq[popped]) {
+      api.miss(rightNow(r, popped) + ", לא " + n + ".");
+      return;
     }
+    f.pop(id);
+    api.sfx("pop");
+    // The field starts under the question and the number line: keep the popup below them.
+    api.hit(10, { x, y: Math.max(30, 17 + y * 0.83) });
+    if (popped + 1 < r.seq.length) {
+      move({ round: ri, popped: popped + 1 });
+      return;
+    }
+    const next = rounds[ri + 1];
+    move({ round: ri + 1, popped: 0 });
+    f.clear();
+    api.roundDone(next ? "יופי! עכשיו " + balloonRule(next) + ", " + rightNow(next, 0) : undefined);
   }
   useKeys((e) => {
-    const k = e.key === "0" ? 10 : Number(e.key);
-    if (!k) return;
-    const b = f.current.current.find((x) => !x.gone && x.data.n === k && x.y < 100);
+    const lane = Number(e.key) - 1;
+    const b = f.current.current.find((x) => !x.gone && x.data.lane === lane && x.y < 100);
     if (b) { e.preventDefault(); pop(b.id, b.data.n, b.x, b.y); }
   }, !api.paused);
 
   return (
     <div className="bp">
       <p className="ag-prompt">
-        {api.level === 2 ? "ספירה לאחור! " : ""}פוצצו את הבלון <b className="bp-want">{want}</b>
+        {open ? <>פוצצו את הבלון <b className="bp-want">{want}</b></>
+          : at.popped === 0 ? <>{balloonRule(round)}. מתחילים ב־<b className="bp-want">{want}</b></>
+          : <>{balloonRule(round)}. מה בא אחרי <b className="bp-want">{round.seq[at.popped - 1]}</b>?</>}
       </p>
       <ol className="bp-track" aria-label="התקדמות הספירה">
-        {order.map((n, i) => <li key={n} className={i < popped ? "is-done" : i === popped ? "is-now" : ""}>{n}</li>)}
+        {round.seq.map((n, i) => (
+          <li key={i} className={i < at.popped ? "is-done" : i === at.popped ? "is-now" : ""}>
+            {open || i < at.popped || (i === 0 && at.popped === 0) ? n : "?"}
+          </li>
+        ))}
       </ol>
       <div className="ag-field bp-sky">
         {f.items.map((b) => (
@@ -91,12 +119,12 @@ function Play({ api }: PlayProps) {
 export default defineGame({
   slug: "balloon-count-pop",
   title: "בלוני הספירה",
-  howTo: "בלונים עם מספרים עפים למעלה. פוצצו אותם לפי סדר הספירה: קודם 1, אחר כך 2 וכך הלאה. בלון לא נכון מוריד לב.",
-  controls: "הקישו על הבלון. במקלדת: הקלידו את המספר (0 הוא 10).",
+  howTo: "בלונים עם מספרים עפים למעלה. פוצצו אותם לפי סדר הספירה. בכל סבב סופרים אחרת: מהתחלה אחרת, בקפיצות או לאחור. בלון לא נכון, או בלון נכון שברח, מורידים לב.",
+  controls: "הקישו על הבלון. במקלדת: המקשים 1 עד 5 לפי המסלול של הבלון, משמאל לימין.",
   levels: [
-    { name: "קל", hint: "סופרים מ־1 עד 5" },
-    { name: "בינוני", hint: "סופרים מ־1 עד 10, בלונים מהירים" },
-    { name: "מאתגר", hint: "ספירה לאחור מ־10 עד 1" },
+    { name: "קל", hint: "סופרים 5 מספרים עד 10, כל פעם מהתחלה אחרת" },
+    { name: "בינוני", hint: "עד 20, גם בקפיצות של 2, בלי לראות מה הבא" },
+    { name: "מאתגר", hint: "ספירה לאחור מ־10 ומ־20, גם בקפיצות של 2" },
   ],
   lives: 3,
   rounds: () => 3,

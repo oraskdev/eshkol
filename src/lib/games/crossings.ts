@@ -109,17 +109,44 @@ export function makeRiver(cast: CritterId[], seats: number): River {
   return r;
 }
 
-/** A solvable board for the level. Level 0 is the classic three-passenger puzzle with a random cast. */
-export function riverRound(level: number, rng: Rng): River {
-  const shape = riverShape(level);
-  if (shape.size === 3) return makeRiver(shuffle(rng, pick(rng, CHAINS)), 1);
-  for (let tries = 0; tries < 400; tries++) {
-    const cast = shuffle(rng, ALL_CRITTERS).slice(0, shape.size);
-    const r = makeRiver(cast, shape.seats);
-    if (r.dangers.length >= shape.size - 1 && r.par >= shape.minPar) return r;
+/** Three passengers with a single pair of rivals and a harmless third: a shorter puzzle than the classic one. */
+const WARM_UPS: CritterId[][] = [
+  ["wolf", "goat", "seeds"], ["fox", "hen", "cabbage"], ["cat", "mouse", "cabbage"], ["dog", "cat", "cheese"],
+  ["hen", "seeds", "dog"], ["mouse", "cheese", "goat"],
+];
+
+const pools = new Map<string, CritterId[][]>();
+/** Every group of `size` passengers that makes a real puzzle: at least `dangers` pairs of rivals and `minPar` crossings. */
+export function riverPool(size: number, seats: number, dangers: number, minPar: number): CritterId[][] {
+  const key = [size, seats, dangers, minPar].join();
+  let pool = pools.get(key);
+  if (!pool) {
+    pool = [];
+    const go = (from: number, cast: CritterId[]) => {
+      if (cast.length === size) {
+        const r = makeRiver(cast, seats);
+        if (r.dangers.length >= dangers && r.par >= minPar) pool!.push(cast);
+        return;
+      }
+      for (let i = from; i < ALL_CRITTERS.length; i++) go(i + 1, [...cast, ALL_CRITTERS[i]]);
+    };
+    go(0, []);
+    pools.set(key, pool);
   }
-  // Known good fallbacks.
-  return level === 1 ? makeRiver(["wolf", "goat", "cabbage", "hen"], 2) : makeRiver(["fox", "hen", "seeds", "cat", "mouse"], 2);
+  return pool;
+}
+
+/**
+ * A solvable board for the level. `board` is the number of the river in the level, and the two rivers of
+ * the first two levels are different puzzles. Easy: first one pair of rivals (five crossings), then the
+ * classic chain of three (seven). Medium: four passengers, first with two seats (five crossings), then
+ * with one seat (nine). Without `board` the level's main puzzle comes back.
+ */
+export function riverRound(level: number, rng: Rng, board?: number): River {
+  const shape = riverShape(level);
+  if (shape.size === 3) return makeRiver(shuffle(rng, pick(rng, board === 0 ? WARM_UPS : CHAINS)), 1);
+  if (shape.size === 4 && board !== undefined && board > 0) return makeRiver(shuffle(rng, pick(rng, riverPool(4, 1, 2, 9))), 1);
+  return makeRiver(shuffle(rng, pick(rng, riverPool(shape.size, shape.seats, shape.size - 1, shape.minPar))), shape.seats);
 }
 
 export const dangerText = (r: River, pair: [number, number]) =>
@@ -226,9 +253,28 @@ export const jugDone = (s: number[], target: number) => s.includes(target);
 const JUG_SETS = [
   [[3, 5], [2, 5], [3, 4], [4, 5], [3, 7], [2, 7]],
   [[4, 7], [5, 8], [3, 8], [5, 9], [4, 9], [7, 9], [5, 7]],
-  [[3, 5, 8], [3, 7, 10], [4, 5, 9], [2, 5, 9], [3, 4, 9], [5, 6, 11]],
+  // Three jugs: the large one holds what the two small ones hold together, and every set has long measurements.
+  [[3, 10, 13], [4, 9, 13], [5, 8, 13], [6, 7, 13], [5, 7, 12], [5, 6, 11], [3, 8, 11], [4, 7, 11], [2, 9, 11], [5, 10, 12]],
 ];
-const JUG_PAR = [[2, 6], [4, 10], [5, 10]];
+/**
+ * Fewest moves of a board, by level. The ranges do not overlap, so every board of a level needs more moves
+ * than every board of the level before it: 4 to 6, then 8 (with two jugs the count is always even), then 9 to 12.
+ * Easy starts at four: "fill, pour" is not a puzzle.
+ */
+export const JUG_PAR = [[4, 6], [7, 8], [9, 12]];
+
+/** Why a move changes nothing, in words for the player; null when the move does something. */
+export function jugNoop(caps: number[], s: number[], m: JugMove): string | null {
+  if (m.kind !== "pour") {
+    if (m.kind === "fill") return s[m.jug] === caps[m.jug] ? "הכלי הזה כבר מלא עד הסוף" : null;
+    return s[m.jug] === 0 ? "הכלי הזה כבר ריק" : null;
+  }
+  if (s[m.from] === 0) return "הכלי שבחרתם ריק, אין ממנו מה למזוג. מלאו אותו קודם";
+  if (s[m.to] === caps[m.to]) return "הכלי השני כבר מלא, אין בו מקום לעוד מים";
+  return null;
+}
+
+export const jugKey = (j: Jugs) => j.caps.join() + ">" + j.target;
 
 export function jugRound(level: number, rng: Rng): Jugs {
   const l = Math.min(level, 2);

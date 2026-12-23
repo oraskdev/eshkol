@@ -1,0 +1,16 @@
+/* Number path: big digits that scale with the board, a walker that shows the running sum, and a rejected
+   last square that keeps its number visible (the hatched "end" style used to win over the red one). */
+.ps .ps-grid .ps-cell { font-size: clamp(1.5rem, calc(44vw / var(--n, 3)), 3rem); line-height: 1; }
+.ps .ps-grid .ps-cell.is-bad,
+.ps .ps-grid .ps-cell.is-end.is-bad:not(.is-on) { background: #ff5fa2; color: #fff; box-shadow: 0 3px 0 #c2185b; }
+.ps .ps-grid .ps-ball { inline-size: auto; min-inline-size: 1.75rem; aspect-ratio: auto; block-size: 1.5rem; padding: 0 0.35rem; border-radius: 999px; border: 2px solid #fff; background: #7c3aed; color: #fff; font-size: 0.95rem; font-weight: 800; line-height: 1; display: grid; place-items: center; translate: -50% -50%; font-variant-numeric: tabular-nums; z-index: 2; }
+.ps .ps-grid .ps-ball.is-exact { background: #1d9a50; }
+.ps .ps-pad .pk-btn { min-inline-size: 6.5rem; justify-content: center; font-size: 1.05rem; }
+.ps .ps-target { font-size: 1.3em; }
+@media (max-width: 760px) {
+  /* The board gives way so the prompt, the bar and the two step buttons all stay on a 360x640 screen unscaled. */
+  .ps .ps-grid { inline-size: min(calc(100% - 1rem), 23rem, max(11rem, calc(100vh - 20rem))); }
+  @supports (block-size: 100dvh) {
+    .ps .ps-grid { inline-size: min(calc(100% - 1rem), 23rem, max(11rem, calc(100dvh - 20rem))); }
+  }
+}

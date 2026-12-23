@@ -1,0 +1,25 @@
+/* Place value: full-width + and − buttons stacked around the digit, so every button is finger sized. */
+.pv .pv-ask { font-size: clamp(1.15rem, 4.8vw, 1.45rem); line-height: 1.3; }
+.pv .pv-ask .pv-target { display: inline-block; font-size: 1.2em; }
+.pv .pv-floor { gap: 0.3rem; padding: 0.4rem; }
+.pv .pv-col { grid-template-rows: auto minmax(5.6rem, 1fr) auto auto auto; gap: 0.2rem; padding: 0.3rem 0.2rem; }
+.pv .pv-name { font-size: 1rem; }
+.pv .pv-stack { min-block-size: 5.6rem; align-self: stretch; overflow: hidden; }
+.pv .pv-digit { font-size: 2rem; line-height: 1.1; }
+.pv .pv-btn { inline-size: 100%; min-inline-size: 2.75rem; block-size: 3rem; border-radius: 0.8rem; font-size: 1.8rem; line-height: 1; touch-action: manipulation; -webkit-touch-callout: none; }
+.pv .pv-btn:active { transform: translateY(2px); }
+.pv .pv-out { padding: 0.1rem 0.5rem 0.7rem; gap: 0.5rem 0.8rem; }
+.pv .pv-built { font-size: 1.15rem; font-weight: 700; }
+.pv .pv-built b { font-size: 1.5rem; }
+.pv .pv-ship { min-block-size: 3.2rem; }
+/* Nine rods wrap into two rows in a narrow column: keep both rows inside the stack on a short phone. */
+.pv .pv-b1 { block-size: clamp(4rem, 12dvh, 5.5rem); }
+/* The shell resets every button with `.arcade button { font: inherit }`, which outranks `.ag-choice` and `.arcade-start`: weight and size are set here again. */
+.pv .pv-btn { font-weight: 900; }
+.pv .pv-ship { font-weight: 800; font-size: 1.25rem; }
+/* Every block is visible: flats and cubes sit three in a row without overlapping, so six hundreds look like six. */
+.pv .pv-b0 { inline-size: 1rem; }
+.pv .pv-b2, .pv .pv-b3 { inline-size: calc((100% - 8px) / 3); max-inline-size: 2.6rem; }
+.pv .pv-stack2 .pv-b2, .pv .pv-stack3 .pv-b3 { margin-block-start: 0; }
+/* After a wrong answer the confirm button sleeps until the answer is changed. */
+.pv .pv-ship:disabled { opacity: 0.45; box-shadow: none; transform: none; cursor: default; }

@@ -44,9 +44,12 @@ export const LOOK_ALIKE: [string, string][] = [
 export type LetterRound = { target: string; name: string; hint: string; pool: string[] };
 
 /** Easy: letters with different shapes. Medium: a look-alike joins the rain. Hard: final versus regular letters. */
-export function letterRound(level: number, rng: Rng, previous?: string): LetterRound {
+export function letterRound(level: number, rng: Rng, previous: string | readonly string[] = []): LetterRound {
+  // Letters that were already asked in this run do not come back until every other letter had its turn.
+  const used = typeof previous === "string" ? [previous] : previous;
+  const fresh = <T,>(all: T[], ok: (x: T) => boolean) => { const left = all.filter(ok); return left.length ? left : all; };
   if (level >= 2) {
-    const f = pick(rng, FINALS.filter((x) => x.letter !== previous));
+    const f = pick(rng, fresh(FINALS, (x) => !used.includes(x.letter) && !used.includes(x.plain)));
     const useFinal = rng() < 0.5;
     const target = useFinal ? f.letter : f.plain;
     const name = useFinal ? f.name : LETTERS.find((l) => l.letter === f.plain)!.name;
@@ -55,14 +58,14 @@ export function letterRound(level: number, rng: Rng, previous?: string): LetterR
     return { target, name, hint, pool: [f.letter === target ? f.plain : f.letter, ...sample(rng, others.filter((x) => x !== f.letter && x !== f.plain), 3)] };
   }
   if (level === 1) {
-    const pair = pick(rng, LOOK_ALIKE.filter(([a, b]) => a !== previous && b !== previous));
+    const pair = pick(rng, fresh(LOOK_ALIKE, ([a, b]) => !used.includes(a) && !used.includes(b)));
     const [target, twin] = rng() < 0.5 ? pair : [pair[1], pair[0]];
     const info = LETTERS.find((l) => l.letter === target) ?? { name: "מם סופית", word: "ים" };
     const hint = target === "ם" ? "בסוף המילה ים" : "כמו " + info.word;
     const others = LETTERS.map((l) => l.letter).filter((x) => x !== target && x !== twin);
     return { target, name: info.name, hint, pool: [twin, twin, ...sample(rng, others, 2)] };
   }
-  const info = pick(rng, LETTERS.filter((l) => l.letter !== previous));
+  const info = pick(rng, fresh(LETTERS, (l) => !used.includes(l.letter)));
   const blocked = new Set(LOOK_ALIKE.filter((p) => p.includes(info.letter)).flat());
   const others = LETTERS.map((l) => l.letter).filter((x) => x !== info.letter && !blocked.has(x));
   return { target: info.letter, name: info.name, hint: "כמו " + info.word, pool: sample(rng, others, 4) };
@@ -71,23 +74,23 @@ export function letterRound(level: number, rng: Rng, previous?: string): LetterR
 /** Each falling letter is the target about one time in three. */
 export const rainLetter = (r: LetterRound, rng: Rng) => (rng() < 0.36 ? r.target : r.pool[int(rng, 0, r.pool.length - 1)]);
 
-/** Words with a clue. Spelling follows the full (vowel-less) spelling used in Israeli first grade books. */
+/** Words with a clue. Spelling follows the full (vowel-less) spelling used in Israeli first grade books. Easy clues are two or three words long. */
 export const WORDS: { word: string; clue: string; level: number }[] = [
-  { word: "דג", clue: "שוחה במים ויש לו סנפירים", level: 0 },
-  { word: "גן", clue: "כאן ילדים קטנים משחקים ולומדים", level: 0 },
-  { word: "ים", clue: "הרבה מים מלוחים וגלים", level: 0 },
-  { word: "עץ", clue: "צמח גבוה עם גזע וענפים", level: 0 },
-  { word: "סוס", clue: "דוהר מהר ויש לו רעמה", level: 0 },
-  { word: "בית", clue: "המקום שבו גרים", level: 0 },
+  { word: "דג", clue: "שוחה במים", level: 0 },
+  { word: "גן", clue: "ילדים משחקים בו", level: 0 },
+  { word: "ים", clue: "מים וגלים", level: 0 },
+  { word: "עץ", clue: "יש לו ענפים", level: 0 },
+  { word: "סוס", clue: "דוהר מהר", level: 0 },
+  { word: "בית", clue: "גרים בו", level: 0 },
   { word: "אור", clue: "ההפך מחושך", level: 0 },
-  { word: "שמש", clue: "מאירה בשמיים ביום", level: 0 },
-  { word: "ירח", clue: "מאיר בשמיים בלילה", level: 0 },
-  { word: "פרח", clue: "צומח בגינה, צבעוני וריחני", level: 0 },
-  { word: "חלב", clue: "משקה לבן שמקבלים מפרה", level: 0 },
-  { word: "ספר", clue: "קוראים בו סיפור", level: 0 },
-  { word: "כלב", clue: "חבר נאמן שנובח", level: 0 },
-  { word: "ענן", clue: "ממנו יורד גשם", level: 0 },
-  { word: "גזר", clue: "ירק כתום שארנבים אוהבים", level: 0 },
+  { word: "שמש", clue: "מאירה ביום", level: 0 },
+  { word: "ירח", clue: "מאיר בלילה", level: 0 },
+  { word: "פרח", clue: "צומח בגינה", level: 0 },
+  { word: "חלב", clue: "משקה לבן", level: 0 },
+  { word: "ספר", clue: "קוראים בו", level: 0 },
+  { word: "כלב", clue: "נובח הב הב", level: 0 },
+  { word: "ענן", clue: "מוריד גשם", level: 0 },
+  { word: "גזר", clue: "ירק כתום", level: 0 },
   { word: "חתול", clue: "אומר מיאו ואוהב ללקק חלב", level: 1 },
   { word: "תפוח", clue: "פרי עגול, אדום או ירוק", level: 1 },
   { word: "כדור", clue: "בועטים בו במגרש", level: 1 },
@@ -111,15 +114,30 @@ export const WORDS: { word: string; clue: string; level: number }[] = [
 
 export type WordRound = { word: string; clue: string; tiles: string[] };
 
-/** Letter tiles are the word's letters, shuffled; from the medium level two extra letters join as decoys. */
+/** The word's own letters in the order they were dealt (extra letters left out). */
+export const dealtOrder = (r: { word: string; tiles: string[] }) => r.tiles.filter((t) => r.word.includes(t)).join("");
+
+/**
+ * Letter tiles are the word's letters, shuffled, plus extra letters that are not in the word: one for a
+ * two-letter word at the easy level, two from the medium level on. The word's letters are never dealt in
+ * the right order, and never simply backwards when another order exists.
+ */
 export function wordRound(level: number, rng: Rng, used: readonly string[] = []): WordRound {
   const pool = WORDS.filter((w) => w.level === Math.min(level, 2) && !used.includes(w.word));
   const w = pick(rng, pool.length ? pool : WORDS.filter((x) => x.level === Math.min(level, 2)));
   const letters = [...w.word];
-  const decoys = level === 0 ? [] : sample(rng, LETTERS.map((l) => l.letter).filter((l) => !letters.includes(l)), 2);
+  // An extra letter is never the regular form of a final letter in the word (נ next to ן would be a trap).
+  const taken = new Set([...letters, ...FINALS.filter((f) => letters.includes(f.letter)).map((f) => f.plain)]);
+  const decoys = sample(rng, LETTERS.map((l) => l.letter).filter((l) => !taken.has(l)), level === 0 ? (letters.length === 2 ? 1 : 0) : 2);
+  const back = letters.slice().reverse().join("");
   let tiles = shuffle(rng, [...letters, ...decoys]);
-  // Never show the answer already in order.
-  if (tiles.join("") === w.word) tiles = tiles.reverse();
+  for (let i = 0; i < 60; i++) {
+    const order = dealtOrder({ word: w.word, tiles });
+    if (order !== w.word && (order !== back || letters.length < 3)) break;
+    tiles = shuffle(rng, tiles);
+  }
+  // Two letters can only be in order or backwards: backwards it is.
+  if (dealtOrder({ word: w.word, tiles }) === w.word) tiles = tiles.reverse();
   return { word: w.word, clue: w.clue, tiles };
 }
 

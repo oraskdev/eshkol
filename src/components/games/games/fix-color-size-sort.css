@@ -1,0 +1,6 @@
+/* color-size-sort: basket names in bold, large type (button text is otherwise reset to the page size). */
+.cs .cs-bin { font-size: clamp(1.1rem, 4.9vw, 1.35rem); font-weight: 900; line-height: 1.1; }
+/* The toy's place is set on every frame: a transition on it would make the toy lag far behind its real place
+   (it used to crawl near the top and then drop). Only the jump into a basket is animated. */
+.cs .cs-toy { transition: none; }
+.cs .cs-toy.is-ok, .cs .cs-toy.is-bad { transition: left 0.45s cubic-bezier(0.3, 0.8, 0.3, 1), top 0.45s ease-in, opacity 0.45s; }

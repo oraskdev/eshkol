@@ -1,0 +1,13 @@
+/* food-chain-builder: wide creature cards with large names, a wider tower with readable names. */
+.fc .ag-prompt { margin-block-start: 0.4rem; font-size: clamp(1.15rem, 5vw, 1.5rem); }
+.fc .fc-body { grid-template-columns: minmax(0, 0.82fr) minmax(0, 1.1fr); gap: 0.5rem; padding: 0.5rem; }
+.fc .fc-tower { gap: 0.7rem; }
+.fc .fc-slot { min-block-size: 3rem; padding: 0.2rem 0.35rem; font-size: clamp(1rem, 4.4vw, 1.2rem); line-height: 1.15; }
+.fc .fc-slot svg { inline-size: 2rem; }
+.fc .fc-empty { font-size: 1.3rem; }
+.fc .fc-arrow { font-size: 0.85rem; }
+.fc .fc-cards { grid-template-columns: 1fr; gap: 0.5rem; align-content: center; }
+.fc .fc-card { display: flex; align-items: center; justify-content: flex-start; gap: 0.45rem; min-block-size: 3.2rem; padding: 0.25rem 0.55rem; font-size: clamp(1.2rem, 5.4vw, 1.4rem); font-weight: 800; line-height: 1.1; text-align: start; }
+.fc .fc-card svg { inline-size: 2.6rem; flex: none; }
+.fc .fc-card.is-used { transform: none; }
+.fc .fc-help { font-size: 0.92rem; }

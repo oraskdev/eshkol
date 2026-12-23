@@ -1,0 +1,20 @@
+/* Maze: the shared float animation moves a coin by whole cells inside the SVG (its pixels are maze cells
+   there), which pushed top-row coins out of the picture. Coins pulse in place instead. */
+.mz .mz-coin { animation: fix-mz-coin 1.2s ease-in-out infinite; transform-box: fill-box; transform-origin: center; }
+@keyframes fix-mz-coin { 0%, 100% { transform: scale(0.86); } 50% { transform: scale(1.1); } }
+/* The time bar is a full-width strip above the maze. */
+.mz .ag-bar { align-self: stretch; inline-size: auto; block-size: 0.6rem; }
+/* Direction buttons: full finger size, and the pad sits at the bottom of a tall phone screen. */
+.mz .mz-field { margin-block: 0.5rem auto; }
+.mz .mz-pad { grid-template-columns: repeat(3, 3.4rem); margin-block: 0.6rem 0.8rem; }
+.mz .mz-pad button { block-size: 3.1rem; font-size: 1.3rem; }
+/* Short phones: the maze gives way so the direction buttons keep their size. */
+@media (max-width: 760px) {
+  .mz .mz-field { inline-size: min(calc(100% - 1rem), 26rem, max(11rem, calc(100vh - 18rem))); }
+  @supports (block-size: 100dvh) {
+    .mz .mz-field { inline-size: min(calc(100% - 1rem), 26rem, max(11rem, calc(100dvh - 18rem))); }
+  }
+}
+/* The fill is redrawn on every frame. A CSS transition on top of that restarts on every frame and, in Chrome,
+   never gets going, so the bar stayed full for the whole maze. Without the transition it shrinks smoothly. */
+.mz .ag-bar i { transition: none; }

@@ -26,6 +26,34 @@ export function overPar(api: GameApi, moves: number, par: number) {
   if (moves > par && (moves - par) % 3 === 0) api.miss("עברתם את מספר המהלכים המומלץ. אפשר לבטל מהלך ולחשוב שוב");
 }
 
+/**
+ * Move budget for the puzzles that are lost by aimless play. Call it after a move that did not solve the
+ * board. It warns once when three moves are left; when none are left it costs a heart and returns true,
+ * and the caller puts the board back to its start. Undo gives moves back, thinking time costs nothing.
+ */
+export function outOfMoves(api: GameApi, moves: number, budget: number, unit = "מהלכים") {
+  if (moves >= budget) {
+    api.miss("נגמרו " + budget + " ה" + unit + ", והכול חזר להתחלה. כדאי לתכנן כמה צעדים קדימה.");
+    return true;
+  }
+  if (budget - moves === 3) api.announce("נשארו רק 3 " + unit + ". אפשר לבטל או להתחיל מחדש.");
+  return false;
+}
+
+/**
+ * Where an element sits on the stage, as the percentages `api.hit` expects, so a "+points" popup appears on it.
+ * `raise` lifts the spot by that many pixels (lowers it when negative): quick taps that land on the same
+ * place pass different lifts, so their popups stand apart instead of on top of each other.
+ */
+export function stageSpot(el: Element | null | undefined, raise = 0): { x: number; y: number } | undefined {
+  const stage = el?.closest(".arcade-stage");
+  if (!el || !stage) return undefined;
+  const a = el.getBoundingClientRect(), s = stage.getBoundingClientRect();
+  if (!s.width || !s.height) return undefined;
+  const pct = (v: number) => Math.max(8, Math.min(92, Math.round(v * 100)));
+  return { x: pct((a.left + a.width / 2 - s.left) / s.width), y: pct((a.top + a.height / 2 - raise - s.top) / s.height) };
+}
+
 /** Enter and Space on a focused button already click it; global key handlers skip them. */
 export const isButtonKey = (e: KeyboardEvent) =>
   (e.key === "Enter" || e.key === " ") && (e.target as HTMLElement | null)?.tagName === "BUTTON";
@@ -59,14 +87,17 @@ export function useBoards(api: GameApi) {
   };
 }
 
-export function PuzzleBar({ moves, par, parLabel = "הכי מעט: ", onUndo, onRestart, canUndo, children }: {
-  moves: number; par?: number; parLabel?: string; onUndo?: () => void; onRestart?: () => void; canUndo?: boolean; children?: React.ReactNode;
+export function PuzzleBar({ moves, par, parLabel = "הכי מעט: ", budget, label = "מהלכים", onUndo, onRestart, canUndo, children }: {
+  moves: number; par?: number; parLabel?: string;
+  /** Moves allowed on this board; shown as "moves/budget". */
+  budget?: number;
+  label?: string; onUndo?: () => void; onRestart?: () => void; canUndo?: boolean; children?: React.ReactNode;
 }) {
   const good = par !== undefined && moves <= par;
   return (
     <div className="pk-bar">
       <span className={"pk-moves" + (par !== undefined && !good ? " is-over" : "")} aria-live="off">
-        מהלכים <b>{moves}</b>
+        {label} <span dir="ltr"><b>{moves}</b>{budget !== undefined && "/" + budget}</span>
         {par !== undefined && <small> · {parLabel}{par}</small>}
       </span>
       {children}
@@ -107,7 +138,8 @@ export function WinBurst({ show, text = "פתרתם!" }: { show: boolean; text?:
 export function TimeBar({ left, total }: { left: number; total: number }) {
   return (
     <div className="ag-bar" aria-hidden="true">
-      <i style={{ inlineSize: Math.max(0, (left / total) * 100) + "%" }} />
+      {/* Redrawn every frame: a CSS transition here would restart on every frame and freeze the bar. */}
+      <i style={{ inlineSize: Math.max(0, (left / total) * 100) + "%", transition: "none" }} />
     </div>
   );
 }

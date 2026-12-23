@@ -1,0 +1,14 @@
+/* Equation balance: steps are plain operations on both sides, then the child works out x. */
+.eb .eb-eq { align-self: center; margin: 0.6rem 0 0; padding: 0.25rem 1.1rem; border-radius: 1rem; background: #fff; box-shadow: 0 3px 0 #d6c2ff; color: #231942; font-size: clamp(1.8rem, 8.4vw, 2.4rem); font-weight: 900; line-height: 1.3; unicode-bidi: isolate; white-space: nowrap; }
+.eb .eb-scale { flex: 1; align-content: center; padding-block-start: 1.2rem; }
+.eb .eb-pan { min-block-size: 9rem; }
+.eb .eb-bag { inline-size: clamp(2.3rem, 12vw, 2.9rem); }
+.eb .eb-weight { inline-size: clamp(3.2rem, 17vw, 4rem); }
+.eb .eb-balloon { inline-size: clamp(2.7rem, 14vw, 3.4rem); }
+.eb .eb-unknown { display: grid; place-items: center; inline-size: 3.2rem; block-size: 3.2rem; border-radius: 0.6rem; border: 3px dashed #7c3aed; background: #f6f1ff; color: #4f1ba8; font-size: 2rem; }
+.eb .eb-say { margin: 0.6rem auto 0; font-size: clamp(1.15rem, 4.8vw, 1.35rem); font-weight: 800; line-height: 1.35; min-block-size: 4.2rem; display: grid; align-items: center; }
+.eb .eb-choices { grid-template-columns: repeat(3, minmax(0, 1fr)); min-block-size: 5.6rem; }
+.eb .eb-choices .ag-choice { min-block-size: 4.2rem; padding: 0.3rem 0.2rem; place-items: center; }
+.eb .eb-choices .ag-choice b { font-size: clamp(1.5rem, 7vw, 1.9rem); unicode-bidi: isolate; white-space: nowrap; }
+/* The shell resets every button with `.arcade button { font: inherit }`, which outranks `.ag-choice` and `.arcade-start`: weight and size are set here again. */
+.eb .ag-choice { font-weight: 800; }

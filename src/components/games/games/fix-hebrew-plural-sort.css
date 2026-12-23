@@ -1,0 +1,14 @@
+/* hebrew-plural-sort: big tunnel names, the right tunnel lights up after a mistake. */
+.hp .ag-prompt { margin-block-start: 0.4rem; }
+.hp .hp-hill { flex: 1 1 16rem; }
+.hp .hp-word { font-size: clamp(1.5rem, 7vw, 2.1rem); }
+/* The cart's place is set on every frame: a transition on it would make the cart lag far behind (it used to
+   stay near the top and then count as missed). Only the turn into a tunnel is animated. */
+.hp .hp-cart { transition: none; }
+.hp .hp-cart.is-ok { transition: left 0.5s ease-in, top 0.5s ease-in, opacity 0.5s; }
+/* A wrongly sent word stays in view while it rolls into the tunnel it belongs to. */
+.hp .hp-cart.is-bad { transition: left 0.7s ease-in-out, top 0.7s ease-in-out; }
+.hp .hp-cart.is-bad .hp-word { border-color: #e0245e; }
+.hp .hp-gate { min-block-size: 4.8rem; font-size: clamp(1.3rem, 6vw, 1.6rem); font-weight: 900; transition: transform 0.15s; }
+.hp .hp-gate.is-answer { outline: 4px solid #ffc531; outline-offset: 2px; transform: scale(1.04); animation: hp-here 0.5s ease-in-out 3 alternate; }
+@keyframes hp-here { from { filter: brightness(1); } to { filter: brightness(1.3); } }

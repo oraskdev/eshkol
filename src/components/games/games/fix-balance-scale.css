@@ -1,0 +1,7 @@
+/* Balance scale fixes: two weight slots per row on every phone, bigger labels, weights that pop in where they stand. */
+.bs .bs-tray { grid-template-columns: repeat(auto-fit, minmax(min(100%, 8.5rem), 1fr)); }
+.bs .bs-slot b { font-size: 1.1rem; }
+.bs .bs-seg button { font-size: 0.95rem; }
+.bs .bs-read { font-size: 1.05rem; }
+/* The pop-in animation scales the weight around its own base, not around the corner of the picture. */
+.bs .bs-w { transform-box: fill-box; transform-origin: 50% 100%; }

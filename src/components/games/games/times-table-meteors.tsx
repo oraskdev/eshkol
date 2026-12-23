@@ -1,58 +1,81 @@
 "use client";
-import { useRef, useState } from "react";
+import { useEffect, useRef, useState } from "react";
 import { defineGame, type PlayProps } from "../engine/types";
-import { useKeys } from "../engine/hooks";
+import { useKeys, useLoop } from "../engine/hooks";
 import { useFallers } from "../engine/fallers";
-import { tableQuestion, type Product } from "@/lib/games/numbers";
+import { METEOR_LAND, METEOR_SLOTS, METEOR_START, meteorSpeed, tableMaker, type Product } from "@/lib/games/numbers";
 import "./games.css";
+import "./fix-times-table-meteors.css";
+
+/** "5 כפול 7 הם 35": safe inside right-to-left text, unlike "5 × 7 = 35". */
+const inWords = (q: Product) => q.a + " כפול " + q.b + " הם " + q.answer;
 
 function Play({ api }: PlayProps) {
-  const [q, setQ] = useState<Product>(() => tableQuestion(api.level, Math.random));
+  const [nextQ] = useState(() => tableMaker(api.level, Math.random));
+  const [q, setQ] = useState<Product>(() => nextQ());
   const qRef = useRef(q);
   const qid = useRef(0);
+  // Between a shot or a landing and the next question nothing can be shot.
+  const locked = useRef(false);
+  const sent = useRef(0);
   const [laser, setLaser] = useState<{ x: number; y: number; k: number } | null>(null);
-  const speed = [6, 7, 8][api.level] + api.round * 0.35;
+  const speed = meteorSpeed(api.level, api.round);
+  const timers = useRef<number[]>([]);
+  useEffect(() => () => timers.current.forEach((t) => window.clearTimeout(t)), []);
+  const later = (fn: () => void, ms: number) => { timers.current.push(window.setTimeout(fn, ms)); };
 
-  // A wave of four meteors per question: the product and three near misses.
-  const f = useFallers<{ n: number; q: number }>({
+  // A wave of four meteors per question, one per column: the product and three near misses.
+  const f = useFallers<{ n: number; q: number; slot: number }>({
     running: !api.paused,
-    spawnEvery: 0.45,
+    spawnEvery: 0.4,
     max: 4,
-    spawn: (list) => {
-      const cur = qRef.current;
-      const mine = list.filter((m) => !m.gone && m.data.q === qid.current);
-      const values = [cur.answer, ...cur.decoys].filter((v) => !mine.some((m) => m.data.n === v));
-      if (!values.length) return null;
-      const slot = 4 - values.length;
-      return { x: 14 + slot * 24 + (Math.random() - 0.5) * 8, y: -8 - Math.random() * 4, vx: 0, vy: speed, data: { n: values[Math.floor(Math.random() * values.length)], q: qid.current } };
-    },
-    onExit: (m) => {
-      if (m.data.n === qRef.current.answer && m.data.q === qid.current) {
-        api.miss("המטאור " + m.data.n + " נחת. " + qRef.current.a + " × " + qRef.current.b + " = " + qRef.current.answer);
-        nextQuestion();
-      }
+    spawn: () => {
+      // Each column is filled once per question: a meteor that was shot or fell away does not come back.
+      const slot = sent.current;
+      if (locked.current || slot >= qRef.current.wave.length) return null;
+      sent.current += 1;
+      // Meteors appear inside the field, under the question card, never behind it.
+      return { x: METEOR_SLOTS[slot] + (Math.random() - 0.5) * 3, y: METEOR_START, vx: 0, vy: speed, data: { n: qRef.current.wave[slot], q: qid.current, slot } };
     },
   });
 
   function nextQuestion() {
-    const n = tableQuestion(api.level, Math.random);
+    const n = nextQ();
     qRef.current = n;
     qid.current += 1;
+    sent.current = 0;
+    locked.current = false;
     setQ(n);
     f.clear();
   }
+  /** A mistake ends the question: the answer was just shown, so shooting it now would be a gift. */
+  function fail(text: string) {
+    locked.current = true;
+    api.miss(text);
+    later(nextQuestion, 900);
+  }
+
+  // The right meteor reaching the city is a miss.
+  useLoop(() => {
+    if (locked.current) return;
+    const cur = qRef.current;
+    if (f.current.current.some((m) => !m.gone && m.data.q === qid.current && m.data.n === cur.answer && m.y >= METEOR_LAND))
+      fail("המטאור " + cur.answer + " נחת על העיר. " + inWords(cur) + ".");
+  }, !api.paused);
 
   function shoot(id: number, n: number, x: number, y: number) {
-    if (api.paused) return;
+    if (api.paused || locked.current) return;
+    const cur = qRef.current;
     setLaser({ x, y, k: id });
-    if (n === qRef.current.answer) {
-      f.pop(id);
+    f.pop(id);
+    if (n === cur.answer) {
+      locked.current = true;
       api.sfx("pop");
-      api.hit(10, { x, y });
-      window.setTimeout(() => { api.roundDone(); nextQuestion(); }, 200);
+      // The field starts under the question card: keep the popup off the card.
+      api.hit(10, { x, y: Math.max(26, 13 + y * 0.87) });
+      later(() => { api.roundDone(); nextQuestion(); }, 250);
     } else {
-      f.pop(id);
-      api.miss(qRef.current.a + " × " + qRef.current.b + " אינו " + n);
+      fail(inWords(cur) + ", לא " + n + ".");
     }
   }
   useKeys((e) => {
@@ -95,12 +118,12 @@ function Play({ api }: PlayProps) {
 export default defineGame({
   slug: "times-table-meteors",
   title: "מטאורי לוח הכפל",
-  howTo: "מטאורים עם מספרים נופלים על העיר. ירו רק במטאור שעליו התשובה לתרגיל הכפל, לפני שהוא נוחת.",
+  howTo: "מטאורים עם מספרים נופלים על העיר. ירו רק במטאור שעליו התשובה לתרגיל הכפל, לפני שהוא נוחת. ירי במטאור אחר מוריד לב.",
   controls: "הקישו על המטאור. במקלדת: 1–4 לפי הסדר משמאל לימין.",
   levels: [
     { name: "קל", hint: "לוחות 2, 5 ו־10" },
-    { name: "בינוני", hint: "לוחות 2 עד 6" },
-    { name: "מאתגר", hint: "כל לוח הכפל עד 10×10" },
+    { name: "בינוני", hint: "לוחות 2 עד 6, מטאורים מהירים יותר" },
+    { name: "מאתגר", hint: "כל לוח הכפל עד 10×10, מהר" },
   ],
   lives: 3,
   rounds: () => 12,

@@ -174,7 +174,7 @@ describe("number-bond-catch", () => {
       for (const s of seeds) {
         const rng = seeded(s);
         const b = bondQuestion(level, rng);
-        expect(b.part + b.missing).toBe([5, 10, 20][level]);
+        expect([[4, 5, 6], [10], [20]][level]).toContain(b.part + b.missing);
         expect(b.missing).toBeGreaterThanOrEqual(0);
         expect(bondDecoy(b, rng)).not.toBe(b.missing);
       }
@@ -264,7 +264,7 @@ describe("hebrew-word-builder", () => {
           expect(i).toBeGreaterThanOrEqual(0);
           pool.splice(i, 1);
         }
-        expect(pool).toHaveLength(level === 0 ? 0 : 2);
+        expect(pool).toHaveLength(level === 0 ? (letters.length === 2 ? 1 : 0) : 2); // a two-letter word gets one extra letter
       }
     expect(nextLetterOk("כלב", 0, "כ")).toBe(true);
     expect(nextLetterOk("כלב", 1, "ב")).toBe(false);
@@ -284,7 +284,7 @@ describe("israel-map-quest", () => {
       expect(q.y).toBeLessThan(MAP_H);
       expect(placeAt(2, q.x + 2, q.y - 2)?.name).toBe(p.name);
     }
-    expect(placesFor(0).map((p) => p.name)).toEqual(["ירושלים", "תל אביב–יפו", "חיפה", "באר שבע", "אילת"]);
+    expect(placesFor(0).map((p) => p.name)).toEqual(["ירושלים", "תל אביב–יפו", "חיפה", "באר שבע", "אילת", "טבריה", "אשדוד", "נתניה"]);
     for (const level of levels) for (const s of seeds) expect(placesFor(level)).toContain(mapQuestion(level, seeded(s)));
   });
 });
@@ -298,8 +298,8 @@ describe("science-sorting-belt", () => {
     }
     expect(binOf(2, "עטלף")).toBe(0); // a bat is a mammal
     expect(binOf(2, "פינגווין")).toBe(1); // a penguin is a bird
-    expect(binOf(1, "אלמוג")).toBe(1); // coral is an animal
-    expect(binOf(0, "פטרייה")).toBe(0); // a mushroom is alive
+    expect(binOf(1, "כריש")).toBe(2); // a shark is a fish
+    expect(binOf(0, "קקטוס")).toBe(1); // a cactus is a plant
     for (const level of levels) expect(beltItems(level, seeded(level))).toHaveLength(sortRounds);
   });
 });
@@ -309,17 +309,18 @@ describe("pattern-train", () => {
     for (const level of levels)
       for (const s of seeds) {
         const p = trainPattern(level, seeded(s));
-        expect(p.choices).toHaveLength(3);
-        expect(new Set(p.choices).size).toBe(3);
+        // Shape trains offer only cargo that is on the train, so a two-shape train has two choices.
+        expect(p.choices.length).toBeGreaterThanOrEqual(2);
+        expect(new Set(p.choices).size).toBe(p.choices.length);
         expect(p.choices).toContain(p.answer);
+        expect(p.seq[p.gap]).toBe(p.answer);
         if (p.kind === "numbers") {
-          const nums = [...p.cars, p.answer].map(Number);
+          const nums = p.seq.map(Number);
           const step = nums[1] - nums[0];
           for (let i = 1; i < nums.length; i++) expect(nums[i] - nums[i - 1]).toBe(step);
         } else {
-          const period = level === 0 ? 2 : 3;
-          const all = [...p.cars, p.answer];
-          for (let i = period; i < all.length; i++) expect(all[i]).toBe(all[i - period]);
+          const period = p.rule.length;
+          for (let i = period; i < p.seq.length; i++) expect(p.seq[i]).toBe(p.seq[i - period]);
         }
       }
   });
@@ -340,8 +341,8 @@ import {
   nimWinningTake, OPS,
 } from "../src/lib/games/number-puzzles";
 import {
-  edgeHeading, inversions, isSorted, isValidOrder, PROJECTS, projectsFor, robotPar, robotRound, robotWon, runRobot,
-  sameHeading, sortRound, taskReady, turtleRound, unitSteps, type Cmd,
+  edgeHeading, isSorted, isValidOrder, PROJECTS, projectsFor, robotPar, robotRound, robotWon, runRobot,
+  sameHeading, sortPar, sortRound, swapCars, taskReady, turtleRound, unitSteps, type Cmd,
 } from "../src/lib/games/code-puzzles";
 import { canFollow, chainRound, CHAIN_WORDS, clueHolds, clueText, codeRound, isChain, lastLetter, solutionsFor } from "../src/lib/games/word-logic";
 
@@ -539,7 +540,7 @@ describe("fraction-fill", () => {
       for (const s of seeds) {
         const f = fillRound(level, seeded(s));
         expect(f.target).toBeLessThan(f.den);
-        expect(fillSums(f.cups, f.pours).has(f.target)).toBe(true);
+        expect(fillSums(f.cups, f.least).has(f.target - f.start)).toBe(true);
       }
   });
 });
@@ -617,7 +618,7 @@ describe("turtle-polygon", () => {
         const n = o.points.length;
         for (let i = 0; i < n; i++) {
           const turn = (((edgeHeading(o, (i + 1) % n) - edgeHeading(o, i)) % 360) + 360) % 360;
-          if (level === 2) expect(sameHeading(turn, o.turn)).toBe(true);
+          if (level === 2) expect([45, 60, 90, 120, 135]).toContain(Math.round(turn));
           else expect([0, 90, 270]).toContain(Math.round(turn));
         }
       }
@@ -625,19 +626,21 @@ describe("turtle-polygon", () => {
 });
 
 describe("sort-network", () => {
-  it("needs as many neighbour swaps as there are inversions", () => {
-    expect(inversions([3, 1, 4, 2])).toBe(3);
+  it("needs as many swaps of any two cars as there are cars minus cycles", () => {
+    expect(sortPar([3, 1, 4, 2])).toBe(3);
+    expect(sortPar([2, 1, 4, 3])).toBe(2);
     for (const level of levels)
       for (const s of seeds.slice(0, 20)) {
         const cars = sortRound(level, seeded(s));
+        const order = [...cars].sort((x, y) => x - y);
         let a = cars.slice(), swaps = 0;
         while (!isSorted(a)) {
-          const i = a.findIndex((v, j) => j > 0 && a[j - 1] > v);
-          a = a.slice();
-          [a[i - 1], a[i]] = [a[i], a[i - 1]];
+          // Bring the right car to the first wrong place: every such swap puts one more car in its final place.
+          const i = a.findIndex((v, j) => v !== order[j]);
+          a = swapCars(a, i, a.indexOf(order[i])).cars;
           swaps++;
         }
-        expect(swaps).toBe(inversions(cars));
+        expect(swaps).toBe(sortPar(cars));
       }
   });
 });
@@ -722,7 +725,7 @@ describe("what-comes-next", () => {
         const q = sequenceRound(level, seeded(s));
         expect(RULES_BY_LEVEL[level]).toContain(q.rule);
         expect(q.cards).toHaveLength(3);
-        expect(q.choices).toHaveLength(3);
+        expect(q.choices).toHaveLength(4);
         expect(q.choices.filter((c) => sameCard(c, q.answer))).toHaveLength(1);
         for (let i = 0; i < q.choices.length; i++) for (let j = i + 1; j < q.choices.length; j++) expect(sameCard(q.choices[i], q.choices[j])).toBe(false);
         const all = [...q.cards, q.answer];
@@ -795,7 +798,7 @@ describe("place-value-factory", () => {
         expect(t.target).toBeGreaterThanOrEqual(10 ** (t.places - 1));
         expect(placeValue(placeDigits(t.target, t.places))).toBe(t.target);
         if (level === 2) expect(t.prompt.split(" + ").reduce((sum, part) => sum + Number(part.replace(/,/g, "")), 0)).toBe(t.target);
-        else expect(t.prompt).toBe(String(t.target));
+        else expect(t.prompt).not.toBe(String(t.target)); // said in words or as a mixed-up sum, never as plain digits
       }
   });
 });
@@ -1001,7 +1004,7 @@ describe("food-chain-builder", () => {
     for (const level of levels)
       for (const s of seeds) {
         const r = foodChainRound(level, seeded(s));
-        expect([...r.cards].sort()).toEqual(r.links.map((_, i) => i));
+        expect([...r.cards].sort()).toEqual([...r.links, ...(level >= 1 ? [r.decoy] : [])].map((_, i) => i)); // one extra card from the medium level
         expect(r.cards.every((v, i) => v === i)).toBe(false);
       }
   });

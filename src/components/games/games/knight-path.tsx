@@ -1,46 +1,55 @@
 "use client";
-import { useState } from "react";
+import { useEffect, useRef, useState } from "react";
 import { defineGame, type PlayProps } from "../engine/types";
 import { keyDir, useKeys } from "../engine/hooks";
 import { knightRound, knightTargets, type Knight } from "@/lib/games/boards";
+import { moveBudget, unseen } from "@/lib/games/grids";
 import { KnightPiece, StarGem } from "./puzzle-art";
-import { boardPoints, isButtonKey, isUndoKey, overPar, PuzzleBar, useBoards, useHistory, WinBurst } from "./puzzle-kit";
+import { boardPoints, isButtonKey, isUndoKey, outOfMoves, PuzzleBar, useBoards, useHistory, WinBurst } from "./puzzle-kit";
 
 type Walk = { pos: number; got: number[]; trail: number[] };
 
 function Play({ api }: PlayProps) {
-  const [k, setK] = useState<Knight>(() => knightRound(api.level, Math.random));
+  const used = useRef(new Set<string>());
+  const deal = () => unseen(() => knightRound(api.level, Math.random), (b) => [b.start, b.stars.join(), b.blocks.join()].join("|"), used.current);
+  const [k, setK] = useState<Knight>(deal);
   const h = useHistory<Walk>(() => ({ pos: k.start, got: [], trail: [k.start] }));
   const flow = useBoards(api);
   const [cursor, setCursor] = useState(k.start);
   const [bad, setBad] = useState<number | null>(null);
+  const badTimer = useRef<number | undefined>(undefined);
+  useEffect(() => () => window.clearTimeout(badTimer.current), []);
   const n = k.size;
   const w = h.now;
   const moves = knightTargets(n, w.pos, k.blocks);
+  const budget = moveBudget(k.par);
 
   function tap(i: number) {
     if (api.paused || flow.busy) return;
     setCursor(i);
     if (i === w.pos) return;
-    if (k.blocks.includes(i)) { api.announce("זאת משבצת חסומה"); return; }
+    if (k.blocks.includes(i)) { api.sfx("bad"); api.announce("על סלע אי אפשר לנחות. קפצו רק אל נקודה ירוקה"); return; }
     if (!moves.includes(i)) {
       setBad(i);
-      window.setTimeout(() => setBad(null), 450);
-      api.miss("פרש זז שתי משבצות בכיוון אחד ומשבצת אחת הצידה, כמו האות L");
+      window.clearTimeout(badTimer.current);
+      badTimer.current = window.setTimeout(() => setBad(null), 450);
+      api.miss("פרש קופץ כמו האות L: שתי משבצות לכיוון אחד ואחת הצידה. קפצו אל נקודה ירוקה.");
       return;
     }
     const got = k.stars.includes(i) && !w.got.includes(i) ? [...w.got, i] : w.got;
     if (got.length > w.got.length) api.sfx("pop"); else api.sfx("tap");
-    h.push({ pos: i, got, trail: [...w.trail, i] });
     const m = h.moves + 1;
+    const step = { pos: i, got, trail: [...w.trail, i] };
     if (got.length === k.stars.length) {
-      flow.solve(boardPoints(m, k.par), "הפרש אסף את כל הכוכבים!", { x: (((i % n) + 0.5) / n) * 100, y: 30 + (Math.floor(i / n) / n) * 60 }, () => {
-        const next = knightRound(api.level, Math.random);
+      h.push(step);
+      flow.solve(boardPoints(m, k.par), m <= k.par ? "כל הכוכבים, בהכי מעט קפיצות!" : "הפרש אסף את כל הכוכבים!", { x: (((i % n) + 0.5) / n) * 100, y: 30 + (Math.floor(i / n) / n) * 60 }, () => {
+        const next = deal();
         setK(next);
         h.load({ pos: next.start, got: [], trail: [next.start] });
         setCursor(next.start);
       });
-    } else overPar(api, m, k.par);
+    } else if (outOfMoves(api, m, budget, "קפיצות")) { h.restart(); setCursor(k.start); }
+    else h.push(step);
   }
 
   useKeys((e) => {
@@ -60,8 +69,8 @@ function Play({ api }: PlayProps) {
 
   return (
     <div className="kp">
-      <p className="ag-prompt pk-prompt">אספו את כל הכוכבים בקפיצות של פרש</p>
-      <PuzzleBar moves={h.moves} par={k.par} parLabel="אפשר ב־" onUndo={h.undo} onRestart={h.restart} canUndo={h.moves > 0}>
+      <p className="ag-prompt pk-prompt">אספו את הכוכבים בקפיצות פרש</p>
+      <PuzzleBar moves={h.moves} budget={budget} label="קפיצות" onUndo={h.undo} onRestart={h.restart} canUndo={h.moves > 0 && !flow.busy}>
         <span className="pk-moves">כוכבים <b>{w.got.length}</b>/{k.stars.length}</span>
       </PuzzleBar>
       <div className="kp-board" dir="ltr" style={{ gridTemplateColumns: `repeat(${n}, 1fr)` }} role="group" aria-label={"לוח " + n + " על " + n}>
@@ -90,7 +99,7 @@ function Play({ api }: PlayProps) {
           <KnightPiece />
         </span>
       </div>
-      <p className="pk-hint">נקודות ירוקות מראות לאן הפרש יכול לקפוץ עכשיו. סלעים חוסמים נחיתה.</p>
+      <p className="pk-hint">נקודה ירוקה: לשם הפרש יכול לקפוץ · אפשר ב־{k.par} קפיצות</p>
       <WinBurst show={flow.busy} text="כל הכוכבים!" />
     </div>
   );
@@ -99,14 +108,14 @@ function Play({ api }: PlayProps) {
 export default defineGame({
   slug: "knight-path",
   title: "מסלול הפרש",
-  howTo: "הפרש קופץ שתי משבצות בכיוון אחד ומשבצת אחת בניצב, בצורת L. אספו את כל הכוכבים בכמה שפחות קפיצות.",
+  howTo: "הפרש קופץ שתי משבצות בכיוון אחד ומשבצת אחת בניצב, בצורת L. אספו את כל הכוכבים בכמה שפחות קפיצות. הקשה על משבצת שהפרש לא יכול לקפוץ אליה עולה לב, וגם לוח שנגמרו בו הקפיצות.",
   controls: "הקישו על משבצת עם נקודה ירוקה כדי לקפוץ. במקלדת: חצים ו־Enter, Z לביטול.",
   levels: [
     { name: "קל", hint: "לוח 5×5 ושני כוכבים" },
     { name: "בינוני", hint: "לוח 6×6, שלושה כוכבים וסלעים" },
     { name: "מאתגר", hint: "לוח 7×7 וארבעה כוכבים" },
   ],
-  lives: 0,
+  lives: 3,
   rounds: () => 3,
   roundLabel: "לוח",
   theme: ["#3a157a", "#35b8ff"],

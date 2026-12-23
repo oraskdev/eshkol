@@ -1,0 +1,18 @@
+/* science-sorting-belt: three bins, the right bin lights up after a mistake, and a fact that can be read. */
+.sb .ag-prompt { margin-block-start: 0.4rem; font-size: clamp(1.1rem, 4.6vw, 1.45rem); }
+.sb .sb-belt { flex: 1 1 15rem; }
+.sb .sb-item { font-size: clamp(1.45rem, 6.5vw, 2rem); padding: 0.5rem 1.1rem; }
+/* The item's place is set on every frame: a transition on it would make the item lag far behind (it used to
+   crawl near the top and then "fall" from there). Only the flight into a bin is animated. */
+.sb .sb-item { transition: none; }
+.sb .sb-item.is-fly { opacity: 0; transition: left 0.45s ease-in, top 0.45s ease-in, opacity 0.45s; }
+/* A wrongly sorted item stays in view while it travels to the bin it belongs to. */
+.sb .sb-item.is-fly.is-bad { opacity: 1; border-color: #e0245e; transition: left 0.6s ease-in-out, top 0.6s ease-in-out; }
+.sb .sb-fact { inset-inline: 0.5rem; bottom: 0.4rem; padding: 0.4rem 0.6rem; border-radius: 0.8rem; background: #fff; box-shadow: 0 2px 0 #d6c2ff; font-size: 1rem; font-weight: 600; line-height: 1.4; color: #231942; z-index: 1; }
+.sb .sb-bins { gap: 0.4rem; padding: 0.45rem; }
+.sb .sb-bin { min-block-size: 4.6rem; padding: 0.4rem 0.2rem; font-size: clamp(1.2rem, 5.6vw, 1.45rem); font-weight: 900; line-height: 1.15; transition: transform 0.15s; }
+.sb .sb-bin svg { inline-size: 2.6rem; }
+.sb .sb-bin-2 { background: #b3541e; box-shadow: 0 4px 0 #7a3812; }
+.sb .sb-bin.is-right { animation: arcade-bump 0.3s; }
+.sb .sb-bin.is-answer { outline: 4px solid #ffc531; outline-offset: 2px; transform: scale(1.06); animation: sb-here 0.5s ease-in-out 3 alternate; }
+@keyframes sb-here { from { filter: brightness(1); } to { filter: brightness(1.35); } }

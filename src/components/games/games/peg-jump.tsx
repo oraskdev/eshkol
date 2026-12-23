@@ -1,30 +1,37 @@
 "use client";
-import { useEffect, useState } from "react";
+import { useEffect, useRef, useState } from "react";
 import { defineGame, type PlayProps } from "../engine/types";
 import { keyDir, useKeys } from "../engine/hooks";
-import { pegLegal, pegRound, type PegBoard } from "@/lib/games/boards";
+import { pegKey, pegLegal, pegRound, type PegBoard } from "@/lib/games/boards";
+import { unseen } from "@/lib/games/grids";
 import { isButtonKey, isUndoKey, PuzzleBar, useBoards, useHistory, WinBurst } from "./puzzle-kit";
+import "./fix-peg-jump.css";
 
 /** ids[hole] is the id of the peg in that hole, or -1. Ids let pegs slide instead of jumping out of place. */
 type Ids = number[];
 
 const COLORS = ["#ff5fa2", "#35b8ff", "#2fcf6f", "#ff8a3d", "#7c3aed", "#ffc531"];
 
-function fresh(level: number) {
-  const r = pegRound(level, Math.random);
+/** A starting position this run has not had yet (a row and its mirror image count as the same one). */
+function fresh(level: number, used: Set<string>) {
+  const r = unseen(() => pegRound(level, Math.random), (g) => pegKey(g.board, g.pegs), used);
   let id = 0;
   return { board: r.board, ids: r.pegs.map((p) => (p ? id++ : -1)) };
 }
 
 function Play({ api }: PlayProps) {
-  const [init] = useState(() => fresh(api.level));
+  const used = useRef(new Set<string>());
+  const [init] = useState(() => fresh(api.level, used.current));
   const [b, setBoard] = useState<PegBoard>(init.board);
   const h = useHistory<Ids>(() => init.ids);
   const flow = useBoards(api);
   const [sel, setSel] = useState<number | null>(null);
   const [cursor, setCursor] = useState(0);
   const [gone, setGone] = useState<{ id: number; hole: number } | null>(null);
-  const [undos, setUndos] = useState(0);
+  const [nope, setNope] = useState<number | null>(null);
+  const timers = useRef<number[]>([]);
+  useEffect(() => () => timers.current.forEach((t) => window.clearTimeout(t)), []);
+  const later = (fn: () => void, ms: number) => { timers.current.push(window.setTimeout(fn, ms)); };
   const [stuckWarned, setStuckWarned] = useState(false);
   const ids = h.now;
   const pegs = ids.map((i) => i >= 0);
@@ -36,7 +43,7 @@ function Play({ api }: PlayProps) {
   useEffect(() => {
     if (stuck && !stuckWarned && !flow.busy) {
       setStuckWarned(true);
-      api.miss("אין יותר קפיצות. בטלו מהלך ונסו דרך אחרת");
+      api.miss("נתקעתם: נשארו " + left + " יתדות ואין אף קפיצה. בטלו מהלך ונסו דרך אחרת.");
     }
     if (!stuck && stuckWarned) setStuckWarned(false);
     // eslint-disable-next-line react-hooks/exhaustive-deps
@@ -54,16 +61,16 @@ function Play({ api }: PlayProps) {
         next[f] = -1;
         next[o] = -1;
         setGone({ id: ids[o], hole: o });
-        window.setTimeout(() => setGone(null), 380);
+        later(() => setGone(null), 380);
         setSel(null);
         api.sfx("pop");
         h.push(next);
         if (left - 1 === 1) {
-          flow.solve(Math.max(30, 100 + left * 5 - undos * 10), "נשארה יתד אחת!", { x: 50, y: 50 }, () => {
-            const g = fresh(api.level);
+          // Undo is part of solving, as the instructions say, so it does not change the points.
+          flow.solve(110, "נשארה יתד אחת!", { x: 50, y: 50 }, () => {
+            const g = fresh(api.level, used.current);
             setBoard(g.board);
             h.load(g.ids);
-            setUndos(0);
           });
         }
         return;
@@ -71,19 +78,21 @@ function Play({ api }: PlayProps) {
       if (hole === sel) { setSel(null); return; }
     }
     if (pegs[hole]) {
-      if (!legal.some(([f]) => f === hole)) { api.sfx("tap"); api.announce("ליתד הזאת אין קפיצה עכשיו"); setSel(hole); return; }
+      if (!legal.some(([f]) => f === hole)) { api.sfx("bad"); api.announce("ליתד הזאת אין קפיצה עכשיו: צריך יתד שכנה וחור ריק מיד אחריה"); setSel(hole); return; }
       api.sfx("tap");
       setSel(hole);
-      api.announce("נבחרה יתד. הקישו על חור ירוק כדי לקפוץ");
     } else if (sel !== null) {
-      api.miss("יתד קופצת רק מעל יתד שכנה אל חור ריק");
+      // A slip of the finger, not a decision: it is explained and shaken, but only getting stuck costs a heart.
+      setNope(hole);
+      later(() => setNope(null), 400);
+      api.sfx("bad");
+      api.announce("אי אפשר לקפוץ לשם. יתד קופצת מעל יתד שכנה אל החור הריק שמיד אחריה");
     }
   }
 
   function undo() {
     if (flow.busy || h.moves === 0) return;
     setSel(null);
-    setUndos((u) => u + 1);
     h.undo();
   }
 
@@ -114,7 +123,7 @@ function Play({ api }: PlayProps) {
   return (
     <div className="pj">
       <p className="ag-prompt pk-prompt">קפצו עם יתד מעל שכנה אל חור ריק. השאירו יתד אחת בלבד!</p>
-      <PuzzleBar moves={h.moves} onUndo={undo} onRestart={() => { setSel(null); h.restart(); }} canUndo={h.moves > 0}>
+      <PuzzleBar moves={h.moves} onUndo={undo} onRestart={() => { setSel(null); h.restart(); }} canUndo={h.moves > 0 && !flow.busy}>
         <span className="pk-moves">נותרו <b>{left}</b> יתדות</span>
       </PuzzleBar>
       <div className={"pj-board is-" + b.kind + (flow.busy ? " is-solved" : "")} dir="ltr">
@@ -127,7 +136,7 @@ function Play({ api }: PlayProps) {
               type="button"
               data-hole={i}
               tabIndex={i === cursor ? 0 : -1}
-              className={"pj-hole" + (target ? " is-target" : "") + (sel === i ? " is-sel" : "")}
+              className={"pj-hole" + (target ? " is-target" : "") + (sel === i ? " is-sel" : "") + (nope === i ? " is-nope" : "")}
               style={{ left: p.x + "%", top: p.y + "%" }}
               onClick={() => tap(i)}
               aria-label={"חור " + (i + 1) + (pegs[i] ? ", יש בו יתד" : ", ריק") + (sel === i ? ", נבחר" : "") + (target ? ", אפשר לקפוץ לכאן" : "")}
@@ -152,14 +161,14 @@ function Play({ api }: PlayProps) {
 export default defineGame({
   slug: "peg-jump",
   title: "קפיצת יתדות",
-  howTo: "יתד קופצת מעל יתד שכנה אל חור ריק שמעבר לה, והיתד שדילגו עליה יוצאת מהלוח. תכננו את הקפיצות כך שתישאר יתד אחת בלבד.",
+  howTo: "יתד קופצת מעל יתד שכנה אל חור ריק שמעבר לה, והיתד שדילגו עליה יוצאת מהלוח. תכננו את הקפיצות כך שתישאר יתד אחת בלבד. מי שנתקע בלי אף קפיצה מאבד לב, ואז אפשר לבטל מהלכים ולנסות דרך אחרת. ביטול מהלך אינו מוריד נקודות.",
   controls: "הקישו על יתד ואז על חור ירוק. במקלדת: חצים ו־Enter, Z לביטול.",
   levels: [
-    { name: "קל", hint: "שורה של שבעה חורים" },
-    { name: "בינוני", hint: "משולש של עשרה חורים" },
+    { name: "קל", hint: "ארבע יתדות, בשורה של שבעה חורים או במשולש קטן" },
+    { name: "בינוני", hint: "משולש של עשרה חורים ושש יתדות" },
     { name: "מאתגר", hint: "משולש של 15 חורים ועשר יתדות" },
   ],
-  lives: 0,
+  lives: 3,
   rounds: () => 3,
   roundLabel: "לוח",
   theme: ["#8b5a2b", "#ffc531"],

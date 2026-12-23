@@ -1,0 +1,7 @@
+/* Balloons: five lanes across the field. A balloon is narrower than a lane at every screen width. */
+.bp .bp-balloon svg { inline-size: clamp(3.2rem, 15.5vw, 4.4rem); }
+.bp .bp-balloon { z-index: 3; }
+/* The number line stays on one row, also with ten two-digit numbers on a 320px phone. */
+.bp .bp-track { flex-wrap: nowrap; gap: 0.2rem; padding-inline: 0.3rem; }
+.bp .bp-track li { flex: 0 1 2rem; min-inline-size: 0; padding-inline: 0; font-size: 1.05rem; line-height: 1.6; font-variant-numeric: tabular-nums; }
+.bp .bp-want { unicode-bidi: isolate; }

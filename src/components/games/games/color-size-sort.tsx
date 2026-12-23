@@ -1,9 +1,10 @@
 "use client";
-import { useRef, useState } from "react";
+import { useEffect, useRef, useState } from "react";
 import { defineGame, type PlayProps } from "../engine/types";
 import { useKeys, useLoop } from "../engine/hooks";
-import { binForToy, chuteSeconds, nextToy, sortBins, TOY_COLORS, toyName, type Toy } from "@/lib/games/early";
+import { binForToy, chuteSeconds, sortBins, theToy, TOY_COLORS, toyName, toyRun, type Toy } from "@/lib/games/early";
 import "./new-games.css";
+import "./fix-color-size-sort.css";
 
 export function ToyPicture({ toy }: { toy: Toy }) {
   const c = TOY_COLORS[toy.color];
@@ -20,13 +21,17 @@ export function ToyPicture({ toy }: { toy: Toy }) {
 
 function Play({ api }: PlayProps) {
   const bins = sortBins(api.level);
-  const [toy, setToy] = useState<Toy>(() => nextToy(api.level, Math.random));
+  // Every toy of the level once, shuffled: the same toy never slides down twice in a run.
+  const [run] = useState<Toy[]>(() => toyRun(api.level, Math.random));
   const [pos, setPos] = useState(0);
   const posRef = useRef(0);
   const done = useRef(0);
   const busy = useRef(false);
   const [fly, setFly] = useState<{ bin: number; ok: boolean } | null>(null);
   const [n, setN] = useState(0);
+  const toy = run[n % run.length];
+  const timer = useRef<number | undefined>(undefined);
+  useEffect(() => () => window.clearTimeout(timer.current), []);
   const binX = (i: number) => ((bins.length - i - 0.5) / bins.length) * 100; // first basket on the right
 
   function next() {
@@ -35,7 +40,6 @@ function Play({ api }: PlayProps) {
     posRef.current = 0;
     setPos(0);
     setFly(null);
-    setToy((t) => nextToy(api.level, Math.random, t));
     setN((k) => k + 1);
   }
 
@@ -47,8 +51,8 @@ function Play({ api }: PlayProps) {
       busy.current = true;
       const right = binForToy(api.level, toy);
       setFly({ bin: right, ok: false });
-      api.miss("ה" + toyName(toy) + " שייך לסל " + bins[right].label);
-      window.setTimeout(next, 800);
+      api.miss(theToy(toy) + " נפל. הוא שייך לסל: " + bins[right].label + ".");
+      timer.current = window.setTimeout(next, 800);
     }
   }, !api.paused);
 
@@ -60,10 +64,10 @@ function Play({ api }: PlayProps) {
     if (i === right) {
       api.sfx("pop");
       api.hit(10 + Math.round((100 - posRef.current) / 10), { x: binX(i), y: 72 });
-      window.setTimeout(() => { api.roundDone(); next(); }, api.reducedMotion ? 250 : 520);
+      timer.current = window.setTimeout(() => { api.roundDone(); next(); }, api.reducedMotion ? 250 : 520);
     } else {
-      api.miss("זה " + toyName(toy) + ". הוא שייך לסל " + bins[right].label);
-      window.setTimeout(next, 800);
+      api.miss("זה " + toyName(toy) + ". הוא שייך לסל: " + bins[right].label + ".");
+      timer.current = window.setTimeout(next, 800);
     }
   }
   useKeys((e) => {
