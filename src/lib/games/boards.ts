@@ -132,8 +132,17 @@ export function triangleBoard(rows: number): PegBoard {
   return { kind: "triangle", holes, jumps };
 }
 
-export const pegShape = (level: number) =>
-  [{ board: () => lineBoard(7), jumps: 3 }, { board: () => triangleBoard(4), jumps: 5 }, { board: () => triangleBoard(5), jumps: 9 }][Math.min(level, 2)];
+/**
+ * Boards of each level and the number of jumps that clears them. Easy mixes two small boards with four pegs,
+ * a row of seven holes and the small triangle: the row alone has only three different puzzles.
+ */
+const PEG_SHAPES = [
+  [{ board: () => lineBoard(7), jumps: 3 }, { board: () => triangleBoard(4), jumps: 3 }],
+  [{ board: () => triangleBoard(4), jumps: 5 }],
+  [{ board: () => triangleBoard(5), jumps: 9 }],
+];
+
+export const pegShapes = (level: number) => PEG_SHAPES[Math.min(level, 2)];
 
 export const pegLegal = (board: PegBoard, pegs: boolean[]) =>
   board.jumps.filter(([f, o, t]) => pegs[f] && pegs[o] && !pegs[t]);
@@ -148,11 +157,53 @@ export function pegJump(pegs: boolean[], [f, o, t]: [number, number, number]): b
 
 export const pegCount = (pegs: boolean[]) => pegs.filter(Boolean).length;
 
-/** Built backwards from a single peg, so it can always be cleared down to one peg. */
+/** The ways a board can be turned or flipped onto itself, each as the hole that every hole moves to. */
+export function pegSymmetries(board: PegBoard): number[][] {
+  const n = board.holes.length;
+  if (board.kind === "line") return [board.holes.map((_, i) => n - 1 - i)];
+  const rows = Math.round((Math.sqrt(8 * n + 1) - 1) / 2);
+  const index = (r: number, c: number) => (r * (r + 1)) / 2 + c;
+  const turn: number[] = [], flip: number[] = [];
+  for (let r = 0; r < rows; r++)
+    for (let c = 0; c <= r; c++) {
+      turn.push(index(rows - 1 - r + c, rows - 1 - r));
+      flip.push(index(r, r - c));
+    }
+  const then = (a: number[], b: number[]) => a.map((i) => b[i]);
+  const turn2 = then(turn, turn);
+  return [turn, turn2, flip, then(flip, turn), then(flip, turn2)];
+}
+
+/**
+ * Names a starting position. A row and its mirror image are the same puzzle, and so are a triangle and its
+ * turned or flipped copies, so they share a name.
+ */
+export function pegKey(board: PegBoard, pegs: boolean[]): string {
+  let best = pegs.map(Number).join("");
+  for (const move of pegSymmetries(board)) {
+    const turned: number[] = [];
+    pegs.forEach((p, i) => { turned[move[i]] = Number(p); });
+    const k = turned.join("");
+    if (k < best) best = k;
+  }
+  return board.kind + ":" + best;
+}
+
+/** True when some sequence of jumps ends with more than one peg and no jump left: the board needs planning. */
+export function pegCanStick(board: PegBoard, pegs: boolean[]): boolean {
+  if (pegCount(pegs) <= 1) return false;
+  const legal = pegLegal(board, pegs);
+  return !legal.length || legal.some((j) => pegCanStick(board, pegJump(pegs, j)));
+}
+
+/**
+ * Built backwards from a single peg, so it can always be cleared down to one peg. On the two small levels
+ * a board on which every order of jumps works is dealt again: there would be nothing to plan.
+ */
 export function pegRound(level: number, rng: Rng): { board: PegBoard; pegs: boolean[]; solution: [number, number, number][] } {
-  const shape = pegShape(level);
-  const board = shape.board();
   for (let tries = 0; tries < 200; tries++) {
+    const shape = pick(rng, pegShapes(level));
+    const board = shape.board();
     let pegs = board.holes.map(() => false);
     pegs[int(rng, 0, board.holes.length - 1)] = true;
     const back: [number, number, number][] = [];
@@ -166,7 +217,7 @@ export function pegRound(level: number, rng: Rng): { board: PegBoard; pegs: bool
       pegs[j[1]] = true;
       back.push(j);
     }
-    if (back.length === shape.jumps) return { board, pegs, solution: back.reverse() };
+    if (back.length === shape.jumps && (shape.jumps > 5 || pegCanStick(board, pegs))) return { board, pegs, solution: back.reverse() };
   }
   throw new Error("peg board");
 }
@@ -281,6 +332,10 @@ export function mapRound(level: number, rng: Rng): MapBoard {
 /** Neighbouring regions that already have this colour. */
 export const mapClash = (edges: [number, number][], paint: number[], region: number, color: number) =>
   edges.filter(([a, b]) => a === region || b === region).map(([a, b]) => (a === region ? b : a)).filter((o) => paint[o] === color);
+
+/** True when every colour is already used by a neighbour, so the region cannot be painted until a neighbour changes. */
+export const mapStuck = (m: MapBoard, paint: number[], region: number) =>
+  Array.from({ length: m.colors }, (_, c) => c).every((c) => mapClash(m.edges, paint, region, c).length > 0);
 
 export const mapDone = (m: MapBoard, paint: number[]) =>
   paint.length === m.regions && paint.every((c) => c >= 0) && m.edges.every(([a, b]) => paint[a] !== paint[b]);

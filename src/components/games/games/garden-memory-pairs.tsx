@@ -1,22 +1,29 @@
 "use client";
 import { useEffect, useRef, useState } from "react";
 import { defineGame, type PlayProps } from "../engine/types";
-import { isPair, memoryDeck, memoryLayout, wordFor, type MemoryCard } from "@/lib/games/memory";
+import { isPair, memoryDeck, memoryLayout, memoryStars, PEEK_NOTE, peekMs, peekNoteMs, wordFor, type MemoryCard } from "@/lib/games/memory";
 import { GardenPicture } from "./art";
 import "./games.css";
+import "./fix-garden-memory-pairs.css";
 
 function Play({ api }: PlayProps) {
   const [deck] = useState<MemoryCard[]>(() => memoryDeck(api.level, Math.random));
   const [open, setOpen] = useState<number[]>([]);
   const [found, setFound] = useState<Set<string>>(new Set());
   const [peek, setPeek] = useState(true);
+  // The level clock runs from the first moment; the child is told so while the cards are shown.
+  const [note, setNote] = useState(true);
   const busy = useRef(false);
   const { cols } = memoryLayout(api.level);
+  const timers = useRef<number[]>([]);
+  useEffect(() => () => { timers.current.forEach((t) => window.clearTimeout(t)); }, []);
+  const later = (fn: () => void, ms: number) => { timers.current.push(window.setTimeout(fn, ms)); };
 
   // A short look at every card before they flip face down.
   useEffect(() => {
-    const t = window.setTimeout(() => setPeek(false), api.level === 0 ? 1600 : 1200);
-    return () => window.clearTimeout(t);
+    const t = window.setTimeout(() => setPeek(false), peekMs(api.level));
+    const n = window.setTimeout(() => setNote(false), peekNoteMs(api.level));
+    return () => { window.clearTimeout(t); window.clearTimeout(n); };
   }, [api.level]);
 
   function flip(card: MemoryCard) {
@@ -28,27 +35,29 @@ function Play({ api }: PlayProps) {
     const [a, b] = next.map((id) => deck.find((c) => c.id === id)!);
     busy.current = true;
     if (isPair(a, b)) {
-      window.setTimeout(() => {
+      later(() => {
         setFound((f) => new Set(f).add(a.pair));
         setOpen([]);
         busy.current = false;
         api.hit(20, { x: 50, y: 50 });
-        api.roundDone("מצאתם זוג: " + wordFor(a.pair));
+        // Matching a picture to its written word is said out loud; two equal pictures need no words.
+        api.roundDone(api.level >= 2 ? "המילה " + wordFor(a.pair) + " מתאימה לציור." : undefined);
       }, 350);
     } else {
-      window.setTimeout(() => {
-        api.miss();
+      // The two cards are named, then they stay open a moment longer so their places can be remembered.
+      api.miss("לא זוג: " + wordFor(a.pair) + " ו" + wordFor(b.pair) + ". זכרו איפה הם!");
+      later(() => {
         setOpen([]);
         busy.current = false;
-      }, 900);
+      }, 1100);
     }
   }
 
   const label = (c: MemoryCard) => (c.face === "word" ? "המילה " : "ציור ") + wordFor(c.pair);
   return (
     <div className="mem">
-      <p className="ag-prompt">{api.level >= 2 ? "התאימו כל ציור למילה שלו" : "מצאו את כל הזוגות"}</p>
-      <div className="mem-grid" style={{ gridTemplateColumns: `repeat(${cols}, minmax(0, 1fr))` }}>
+      <p className={"ag-prompt" + (note ? " mem-note" : "")} aria-live="polite">{note ? PEEK_NOTE : api.level >= 2 ? "התאימו כל ציור למילה שלו" : "מצאו את כל הזוגות"}</p>
+      <div className={"mem-grid mem-cols-" + cols} style={{ gridTemplateColumns: `repeat(${cols}, minmax(0, 1fr))` }}>
         {deck.map((c, i) => {
           const shown = peek || open.includes(c.id) || found.has(c.pair);
           return (
@@ -82,14 +91,14 @@ export default defineGame({
   howTo: "הציצו בקלפים, הם יתהפכו. פתחו שניים בכל פעם ומצאו את כל הזוגות לפני שייגמר הזמן. ברמה המאתגרת מתאימים ציור למילה הכתובה.",
   controls: "הקישו על קלף או עברו בין הקלפים במקש Tab ולחצו Enter.",
   levels: [
-    { name: "קל", hint: "3 זוגות, דקה שלמה" },
+    { name: "קל", hint: "4 זוגות, דקה שלמה" },
     { name: "בינוני", hint: "6 זוגות" },
     { name: "מאתגר", hint: "8 זוגות: ציור ומילה" },
   ],
   lives: 0,
   rounds: (l) => memoryLayout(l).pairs,
   seconds: (l) => [60, 90, 120][l],
-  stars: ({ won, mistakes, rounds }) => (!won ? 0 : mistakes <= Math.ceil(rounds / 2) ? 3 : mistakes <= rounds ? 2 : 1),
+  stars: ({ won, mistakes, rounds }) => (won ? memoryStars(mistakes, rounds) : 0),
   roundLabel: "זוג",
   theme: ["#2fcf6f", "#35b8ff"],
   Play,

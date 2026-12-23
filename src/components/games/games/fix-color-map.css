@@ -1,0 +1,8 @@
+/* Map colouring: the region letter is centred with `translate`, so its shake has to keep that offset. */
+.cmap .cmap-tag.is-flash { animation: fix-cmap-shake 0.35s; }
+@keyframes fix-cmap-shake { 25% { translate: calc(-50% - 5px) -50%; } 75% { translate: calc(-50% + 5px) -50%; } }
+/* Letters are finger targets on a phone. */
+.cmap .cmap-tag { inline-size: 2.5rem; block-size: 2.5rem; font-size: 1.1rem; }
+/* Three brushes in one row on a 320px phone. */
+.cmap .cmap-palette { gap: 0.4rem; padding-inline: 0.4rem; }
+.cmap .cmap-brush { padding-inline: 0.65rem; }

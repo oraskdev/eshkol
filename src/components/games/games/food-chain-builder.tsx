@@ -1,9 +1,12 @@
 "use client";
-import { useRef, useState } from "react";
+import { useEffect, useRef, useState } from "react";
 import { defineGame, type PlayProps } from "../engine/types";
 import { useCountdown, useKeys } from "../engine/hooks";
-import { chainKey, chainRound, chainSeconds, type ChainRound, type Critter } from "@/lib/games/world";
+import { chainRun, chainSeconds, decoyWhy, type ChainRound, type Critter } from "@/lib/games/world";
 import "./new-games.css";
+import "./fix-food-chain-builder.css";
+
+const ROUNDS = 8;
 
 export function CritterIcon({ kind }: { kind: Critter }) {
   const p: Record<Critter, React.ReactNode> = {
@@ -28,16 +31,24 @@ export function CritterIcon({ kind }: { kind: Critter }) {
 }
 
 function Play({ api }: PlayProps) {
-  const [r, setR] = useState<ChainRound>(() => chainRound(api.level, Math.random));
+  // The chains of a run are all different; a chain that ran out of time adds one more.
+  const [run] = useState<ChainRound[]>(() => chainRun(api.level, Math.random, ROUNDS + 4));
+  const [step, setStep] = useState(0);
+  const r = run[step % run.length];
   const [placed, setPlaced] = useState(0);
   const [wrong, setWrong] = useState<number | null>(null);
   const [key, setKey] = useState(0);
   const lock = useRef(false);
+  const timers = useRef<number[]>([]);
+  useEffect(() => () => { timers.current.forEach((t) => window.clearTimeout(t)); }, []);
+  const later = (fn: () => void, ms: number) => { timers.current.push(window.setTimeout(fn, ms)); };
   const secs = chainSeconds(api.level);
   const n = r.links.length;
+  /** A card is a link of the chain, or (index n) the creature that does not belong. */
+  const cardOf = (link: number) => (link < n ? r.links[link] : r.decoy!);
 
   function next() {
-    setR((p) => chainRound(api.level, Math.random, chainKey(p)));
+    setStep((k) => k + 1);
     setPlaced(0);
     setWrong(null);
     lock.current = false;
@@ -48,7 +59,7 @@ function Play({ api }: PlayProps) {
     lock.current = true;
     setPlaced(n);
     api.miss("הזמן עבר. השרשרת: " + order());
-    window.setTimeout(next, 1800);
+    later(next, 3200);
   }, key);
 
   function tap(link: number) {
@@ -57,17 +68,22 @@ function Play({ api }: PlayProps) {
       const p = placed + 1;
       setPlaced(p);
       setWrong(null);
-      api.hit(5, { x: 50, y: 85 - (link / n) * 60 });
+      // The popup opens next to the tower slot that was just filled.
+      api.hit(5, { x: 80, y: 84 - ((link + 0.5) / n) * 62 });
       if (p === n) {
         lock.current = true;
-        api.hit(10 + Math.round(left), { x: 50, y: 20 });
+        api.hit(10 + Math.round(left), { x: 30, y: 30 });
         api.announce("שרשרת מזון שלמה: " + order());
-        window.setTimeout(() => { api.roundDone(); next(); }, api.reducedMotion ? 500 : 1300);
+        later(() => { api.roundDone(); next(); }, api.reducedMotion ? 1200 : 2600);
       }
     } else {
       setWrong(link);
-      api.miss(placed === 0 ? "השרשרת מתחילה בצמח, שמייצר מזון מאור השמש" : "לא " + r.links[link][0] + ". מי ניזון מ" + r.links[placed - 1][0] + "?");
-      window.setTimeout(() => setWrong((w) => (w === link ? null : w)), 700);
+      api.miss(
+        link === n ? decoyWhy(r)
+          : placed === 0 ? "השרשרת מתחילה בצמח, שמייצר מזון מאור השמש."
+          : "לא " + r.links[link][0] + ". מי ניזון מ" + r.links[placed - 1][0] + "?",
+      );
+      later(() => setWrong((w) => (w === link ? null : w)), 700);
     }
   }
   useKeys((e) => {
@@ -90,7 +106,7 @@ function Play({ api }: PlayProps) {
         </ol>
         <div className="fc-cards" role="group" aria-label="יצורים">
           {r.cards.map((link, i) => {
-            const [name, kind] = r.links[link];
+            const [name, kind] = cardOf(link);
             const used = link < placed;
             return (
               <button key={link} type="button" className={"fc-card" + (used ? " is-used" : "") + (wrong === link ? " is-wrong" : "")} onClick={() => tap(link)} disabled={used} aria-label={name + " (מקש " + (i + 1) + ")"}>
@@ -109,15 +125,15 @@ function Play({ api }: PlayProps) {
 export default defineGame({
   slug: "food-chain-builder",
   title: "מגדל שרשרת המזון",
-  howTo: "בנו את מגדל האנרגיה מלמטה למעלה: קודם הצמח שמייצר מזון, אחר כך מי שאוכל אותו, וכך עד הטורף שבראש השרשרת.",
+  howTo: "בנו את מגדל האנרגיה מלמטה למעלה: קודם הצמח שמייצר מזון, אחר כך מי שאוכל אותו, וכך עד הטורף שבראש השרשרת. מהרמה הבינונית מסתתר בין הכרטיסים יצור אחד שלא שייך לשרשרת.",
   controls: "הקישו על היצורים לפי הסדר. במקלדת: מקשי המספרים לפי סדר הכרטיסים.",
   levels: [
     { name: "קל", hint: "שרשראות של שלוש חוליות" },
-    { name: "בינוני", hint: "ארבע חוליות, ביבשה ובים" },
-    { name: "מאתגר", hint: "חמש חוליות, עם עיט הנחשים" },
+    { name: "בינוני", hint: "ארבע חוליות, ויצור אחד שלא שייך" },
+    { name: "מאתגר", hint: "חמש חוליות, ויצור אחד שלא שייך" },
   ],
   lives: 3,
-  rounds: () => 8,
+  rounds: () => ROUNDS,
   roundLabel: "שרשרת",
   theme: ["#2fbf5f", "#8b5a2b"],
   Play,

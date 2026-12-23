@@ -1,0 +1,6 @@
+/* Number bonds: the field fills the phone screen between the exercise and the arrow buttons. */
+.nb { display: flex; flex-direction: column; flex: 1; }
+.nb .nb-sky { touch-action: none; }
+.nb .nb-drop { inline-size: 3.2rem; block-size: 3.2rem; font-size: 1.6rem; font-variant-numeric: tabular-nums; }
+.nb .nb-pad { padding: 0.5rem 0.5rem 0.7rem; gap: 0.8rem; }
+.nb .nb-pad button { inline-size: 6rem; block-size: 3.2rem; font-size: 1.5rem; }

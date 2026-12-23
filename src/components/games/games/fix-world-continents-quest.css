@@ -1,0 +1,32 @@
+/* world-continents-quest: a taller map, clear right / wrong / answer marks, no focus box after a tap. */
+.wq .ag-prompt { margin-block-start: 0.5rem; padding: 0.6rem 1.1rem; font-size: clamp(1.2rem, 6.2vw, 1.75rem); line-height: 1.3; }
+.wq .wc-map { flex: 1 1 auto; display: grid; align-content: center; padding: 0.3rem; }
+.wq .wc-map svg { display: block; inline-size: 100%; max-inline-size: 34rem; margin-inline: auto; block-size: auto; border-radius: 0.8rem; touch-action: manipulation; }
+.wq .wc-map .wc-land, .wq .wc-map .wc-ocean { outline: none; }
+.wq .wc-map .wc-land:focus, .wq .wc-map .wc-land:focus-visible,
+.wq .wc-map .wc-ocean:focus, .wq .wc-map .wc-ocean:focus-visible { outline: none; filter: none; }
+.wq .wc-map .wc-land:hover { filter: none; }
+.wq.is-keys .wc-map .wc-land:focus polygon { stroke: #231942; stroke-width: 2.6; }
+.wq.is-keys .wc-map .wc-ocean:focus .wc-wave { fill: #3a157a; stroke: #ffc531; stroke-width: 2.5; }
+.wq .wc-map .wc-ocean:hover .wc-wave { fill: #1d6fa5; }
+.wq .wc-map .wc-land.is-right polygon, .wq .wc-map .wc-land.is-answer polygon { fill: #0f9d58; stroke: #fff; stroke-width: 2.2; }
+.wq .wc-map .wc-land.is-wrong polygon { fill: url(#wq-no); stroke: #7a0d33; stroke-width: 1.6; }
+.wq .wc-map .wc-land.is-answer polygon { animation: wq-blink 0.7s ease-in-out infinite alternate; }
+.wq .wc-map .wc-ocean .wc-wave { fill: #1d6fa5; stroke: #fff; stroke-width: 1.4; }
+.wq .wc-map .wc-ocean.is-right .wc-wave, .wq .wc-map .wc-ocean.is-answer .wc-wave { fill: #0f9d58; stroke: #fff; stroke-width: 3; }
+.wq .wc-map .wc-ocean.is-wrong .wc-wave { fill: url(#wq-no); stroke: #7a0d33; stroke-width: 2; }
+.wq .wc-map .wc-ocean.is-answer .wc-wave { animation: wq-blink 0.7s ease-in-out infinite alternate; }
+@keyframes wq-blink { from { opacity: 1; } to { opacity: 0.55; } }
+.wq .wc-map .wc-label { font-size: 15px; font-weight: 900; fill: #231942; paint-order: stroke; stroke: #fff; stroke-width: 4px; stroke-linejoin: round; pointer-events: none; }
+.wq .wc-label.is-right, .wq .wc-label.is-answer { fill: #0b6b3a; }
+.wq .wc-label.is-wrong { fill: #a3195b; }
+.wq .wc-help { margin-block-end: 0.4rem; font-size: 0.85rem; }
+.wq .wc-map .wc-ocean .wc-reach { fill: none; stroke: none; }
+/* The key under the map fills the space the map cannot use. */
+.wq .wq-legend { display: flex; flex-wrap: wrap; justify-content: center; gap: 0.35rem 0.5rem; margin: 0 0.4rem 0.35rem; padding: 0; list-style: none; }
+.wq .wq-legend li { display: inline-flex; align-items: center; gap: 0.35rem; padding: 0.25rem 0.6rem; border-radius: 1rem; background: #fff; box-shadow: 0 2px 0 #e3d9bd; font-size: 1rem; font-weight: 700; line-height: 1.3; color: #231942; white-space: nowrap; }
+.wq .wq-key { flex: none; inline-size: 1.15rem; block-size: 1.15rem; border-radius: 0.3rem; border: 1.5px solid #5b5275; }
+.wq .wq-key.is-land { background: linear-gradient(135deg, #ffc531 50%, #ff8a3d 50%); }
+.wq .wq-key.is-sea { border-radius: 50%; border-color: #fff; background: #1d6fa5; box-shadow: 0 0 0 3px #7cc8f5; }
+.wq .wq-key.is-right { background: #0f9d58; border-color: #0b6b3a; }
+.wq .wq-key.is-wrong { background: repeating-linear-gradient(45deg, #c2185b 0 3px, #fff 3px 6px); border-color: #7a0d33; }

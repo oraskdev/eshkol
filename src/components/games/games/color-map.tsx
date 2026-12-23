@@ -1,9 +1,11 @@
 "use client";
-import { useMemo, useState } from "react";
+import { useEffect, useMemo, useRef, useState } from "react";
 import { defineGame, type PlayProps } from "../engine/types";
 import { keyDir, useKeys } from "../engine/hooks";
-import { mapClash, mapDone, mapRound, type MapBoard } from "@/lib/games/boards";
+import { mapClash, mapDone, mapRound, mapStuck, type MapBoard } from "@/lib/games/boards";
+import { unseen } from "@/lib/games/grids";
 import { isButtonKey, isUndoKey, PuzzleBar, useBoards, useHistory, WinBurst } from "./puzzle-kit";
+import "./fix-color-map.css";
 
 const PAINT = [
   { name: "אדום", fill: "#ff6b6b" },
@@ -13,7 +15,11 @@ const PAINT = [
 const LETTERS = "אבגדהוזחטיכלמנ";
 
 function Play({ api }: PlayProps) {
-  const [m, setM] = useState<MapBoard>(() => mapRound(api.level, Math.random));
+  const used = useRef(new Set<string>());
+  const deal = () => unseen(() => mapRound(api.level, Math.random), (b) => b.cells.join(""), used.current);
+  const [m, setM] = useState<MapBoard>(deal);
+  const flashTimer = useRef<number | undefined>(undefined);
+  useEffect(() => () => window.clearTimeout(flashTimer.current), []);
   const h = useHistory<number[]>(() => Array(m.regions).fill(-1));
   const flow = useBoards(api);
   const [brush, setBrush] = useState(0);
@@ -52,8 +58,12 @@ function Play({ api }: PlayProps) {
     const clash = mapClash(m.edges, paint, region, brush);
     if (clash.length) {
       setFlash([region, ...clash]);
-      window.setTimeout(() => setFlash([]), 700);
-      api.miss("לאזור " + LETTERS[region] + " יש גבול משותף עם אזור " + LETTERS[clash[0]] + " שכבר צבוע ב" + PAINT[brush].name);
+      window.clearTimeout(flashTimer.current);
+      flashTimer.current = window.setTimeout(() => setFlash([]), 700);
+      // One heart for a colour a neighbour already has. When no colour is free the way out is a neighbour, not this region.
+      api.miss(mapStuck(m, paint, region)
+        ? "השכנים של אזור " + LETTERS[region] + " כבר צבועים בכל שלושת הצבעים. שנו קודם צבע של שכן."
+        : "אזור " + LETTERS[region] + " נוגע באזור " + LETTERS[clash[0]] + " שכבר צבוע ב" + PAINT[brush].name + ". צריך לו צבע אחר.");
       return;
     }
     api.sfx("pop");
@@ -61,7 +71,7 @@ function Play({ api }: PlayProps) {
     h.push(next);
     if (mapDone(m, next)) {
       flow.solve(30 + m.regions * 6, "המפה צבועה!", { x: 50, y: 45 }, () => {
-        const nm = mapRound(api.level, Math.random);
+        const nm = deal();
         setM(nm);
         h.load(Array(nm.regions).fill(-1));
         setCursor(0);
@@ -87,7 +97,7 @@ function Play({ api }: PlayProps) {
   return (
     <div className="cmap">
       <p className="ag-prompt pk-prompt">צבעו את המפה בשלושה צבעים. שכנים לא באותו צבע!</p>
-      <PuzzleBar moves={h.moves} onUndo={h.undo} onRestart={h.restart} canUndo={h.moves > 0}>
+      <PuzzleBar moves={h.moves} onUndo={h.undo} onRestart={h.restart} canUndo={h.moves > 0 && !flow.busy}>
         <span className="pk-moves">נשארו <b>{left}</b> אזורים</span>
       </PuzzleBar>
       <div className={"cmap-field" + (flow.busy ? " is-solved" : "")} dir="ltr" style={{ aspectRatio: m.w + " / " + m.h }}>
@@ -136,14 +146,14 @@ function Play({ api }: PlayProps) {
 export default defineGame({
   slug: "color-map",
   title: "צביעת המפה",
-  howTo: "צבעו כל אזור במפה באחד משלושה צבעים. שני אזורים עם גבול משותף חייבים לקבל צבעים שונים. נגיעה רק בפינה אינה גבול.",
+  howTo: "צבעו כל אזור במפה באחד משלושה צבעים. שני אזורים עם גבול משותף חייבים לקבל צבעים שונים. נגיעה רק בפינה אינה גבול. ניסיון לצבוע אזור בצבע של שכן שלו עולה לב, ויש שלושה לבבות. ביטול ומחיקה אינם עולים דבר.",
   controls: "בחרו צבע והקישו על אזור. הקשה נוספת באותו צבע מוחקת. במקלדת: 1–3 לצבע, חצים לבחירת אזור, Enter לצביעה, Z לביטול.",
   levels: [
     { name: "קל", hint: "שישה אזורים" },
     { name: "בינוני", hint: "שמונה אזורים" },
     { name: "מאתגר", hint: "11 אזורים" },
   ],
-  lives: 0,
+  lives: 3,
   rounds: () => 3,
   seconds: (l) => [120, 150, 180][l],
   roundLabel: "מפה",

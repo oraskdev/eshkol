@@ -2,9 +2,11 @@
 import { useEffect, useRef, useState } from "react";
 import { defineGame, type PlayProps } from "../engine/types";
 import { useKeys } from "../engine/hooks";
-import { robotRound, robotWon, runRobot, type Cmd, type Robot } from "@/lib/games/code-puzzles";
+import { robotFault, robotRound, runRobot, type Cmd, type Robot } from "@/lib/games/code-puzzles";
+import { unseen } from "@/lib/games/grids";
 import { Battery, RobotFace } from "./puzzle-art";
 import { boardPoints, isButtonKey, isUndoKey, useBoards, WinBurst } from "./puzzle-kit";
+import "./fix-robot-program.css";
 
 const CMD: Record<Cmd, { label: string; say: string; icon: React.ReactNode }> = {
   F: { label: "קדימה", say: "צעד קדימה", icon: <path d="M12 20V5M6 11l6-6 6 6" /> },
@@ -16,14 +18,30 @@ const Icon = ({ c }: { c: Cmd }) => (
 );
 
 function Play({ api }: PlayProps) {
-  const [b, setB] = useState<Robot>(() => robotRound(api.level, Math.random));
-  const [prog, setProg] = useState<Cmd[]>([]);
+  const used = useRef(new Set<string>());
+  const deal = () => unseen(() => robotRound(api.level, Math.random), (r) => [r.start, r.dir, r.goal, r.walls.join(), r.batteries.join()].join("|"), used.current);
+  const [b, setB] = useState<Robot>(deal);
+  const [prog, setProgram] = useState<Cmd[]>([]);
   const [step, setStep] = useState(-1);
   const [crash, setCrash] = useState(false);
+  // Debugging is the game: the first failed run of every mission is free, later ones cost a heart.
+  const [fails, setFails] = useState(0);
+  const [fault, setFault] = useState("");
   const flow = useBoards(api);
   const timer = useRef<number | undefined>(undefined);
+  const after = useRef<number | undefined>(undefined);
   const running = step >= 0;
-  useEffect(() => () => window.clearInterval(timer.current), []);
+  useEffect(() => () => { window.clearInterval(timer.current); window.clearTimeout(after.current); }, []);
+  const setProg = (p: Cmd[]) => { setProgram(p); setFault(""); };
+
+  function failed(reason: string) {
+    setFault(reason);
+    if (fails === 0) {
+      api.sfx("bad");
+      api.announce(reason + ". הטעות הראשונה במשימה חינם: תקנו ונסו שוב.");
+    } else api.miss(reason + ". תקנו את התוכנית ונסו שוב.");
+    setFails(fails + 1);
+  }
 
   const result = runRobot(b, prog);
   const shownAt = running ? Math.min(step, result.frames.length - 1) : 0;
@@ -48,23 +66,23 @@ function Play({ api }: PlayProps) {
       if (hit >= 0 && i > hit) {
         window.clearInterval(timer.current);
         setCrash(true);
-        api.miss("בום! בפקודה " + (hit + 1) + " הרובוט נתקע בקיר. תקנו את התוכנית");
-        window.setTimeout(() => { setCrash(false); setStep(-1); }, 900);
+        failed(robotFault(b, prog));
+        after.current = window.setTimeout(() => { setCrash(false); setStep(-1); }, 900);
         return;
       }
       if (i >= frames.length) {
         window.clearInterval(timer.current);
-        const last = frames[frames.length - 1];
-        if (robotWon(b, last)) {
-          flow.solve(boardPoints(prog.length, b.par), "הרובוט הגיע!", { x: 50, y: 45 }, () => {
-            const nb = robotRound(api.level, Math.random);
-            setB(nb);
+        const reason = robotFault(b, prog);
+        if (!reason) {
+          flow.solve(boardPoints(prog.length, b.par), prog.length <= b.par ? "הרובוט הגיע בתוכנית הקצרה ביותר!" : "הרובוט הגיע!", { x: 50, y: 30 }, () => {
+            setB(deal());
             setProg([]);
+            setFails(0);
             setStep(-1);
           });
         } else {
-          api.miss(last.got.length < b.batteries.length ? "הרובוט לא אסף את כל הסוללות" : "הרובוט עצר לפני הדגל");
-          window.setTimeout(() => setStep(-1), 700);
+          failed(reason);
+          after.current = window.setTimeout(() => setStep(-1), 700);
         }
         return;
       }
@@ -86,7 +104,7 @@ function Play({ api }: PlayProps) {
   const pos = (p: number) => ({ left: (((p % n) + 0.5) / n) * 100 + "%", top: ((Math.floor(p / n) + 0.5) / n) * 100 + "%" });
   return (
     <div className="rp">
-      <p className="ag-prompt pk-prompt">כתבו תוכנית שמביאה את הרובוט לדגל{b.batteries.length ? " ואוספת את הסוללות" : ""}</p>
+      <p className="ag-prompt pk-prompt">{b.batteries.length ? (b.batteries.length === 1 ? "אספו את הסוללה והגיעו לדגל" : "אספו את הסוללות והגיעו לדגל") : "הביאו את הרובוט אל הדגל"}</p>
       <div className="rp-board" dir="ltr" style={{ gridTemplateColumns: `repeat(${n}, 1fr)`, "--n": n } as React.CSSProperties} aria-label={"לוח " + n + " על " + n} role="img">
         {Array.from({ length: n * n }, (_, i) => (
           <span key={i} className={"rp-cell" + (b.walls.includes(i) ? " is-wall" : "")} />
@@ -120,7 +138,7 @@ function Play({ api }: PlayProps) {
         <button type="button" className="pk-btn" onClick={() => setProg([])} disabled={running || !prog.length}>ניקוי</button>
         <button type="button" className="pk-go" onClick={run} disabled={running || !prog.length}>▶ הפעלה</button>
       </div>
-      <p className="pk-hint">פקודות: {prog.length}/{b.limit} · התוכנית הקצרה ביותר: {b.par}. הפניות הן לפי הכיוון של הרובוט.</p>
+      <p className={"pk-hint" + (fault ? " is-warn" : "")}>{fault ? fault + ". תקנו ונסו שוב" : "עד " + b.limit + " פקודות · הכי קצר " + b.par + (fails === 0 ? " · טעות ראשונה חינם" : "")}</p>
       <WinBurst show={flow.busy} text="הרובוט הגיע!" />
     </div>
   );
@@ -129,7 +147,7 @@ function Play({ api }: PlayProps) {
 export default defineGame({
   slug: "robot-program",
   title: "מתכנתים רובוט",
-  howTo: "בונים תוכנית של פקודות: צעד קדימה, פנייה ימינה ופנייה שמאלה, לפי הכיוון שהרובוט מסתכל אליו. לוחצים הפעלה ובודקים אם הרובוט מגיע לדגל בלי להיתקע בקיר.",
+  howTo: "בונים תוכנית של פקודות: צעד קדימה, פנייה ימינה ופנייה שמאלה, לפי הכיוון שהרובוט מסתכל אליו. לוחצים הפעלה ובודקים אם הרובוט מגיע לדגל בלי להיתקע בקיר. ההרצה הראשונה שנכשלת בכל משימה היא חינם, כל כישלון נוסף עולה לב.",
   controls: "הקישו על פקודות כדי להוסיף אותן, ועל פקודה בתוכנית כדי למחוק אותה. במקלדת: חץ למעלה קדימה, חצים ימינה ושמאלה לפנייה, Enter להפעלה, Z למחיקה.",
   levels: [
     { name: "קל", hint: "לוח 5×5 ופקודות רזרבה" },

@@ -1,0 +1,12 @@
+/* Bridge: the crossing button turns into a warning when the torch will not last for the chosen walkers. */
+.br .pk-go.is-over { background: #ff5fa2; box-shadow: 0 4px 0 #c2185b; }
+.br .pk-go { min-inline-size: 12rem; }
+/* Time is what counts on the bridge: the bar shows the minutes left and the undo and restart buttons in one row. */
+.br .pk-bar > .pk-moves:first-child { display: none; }
+/* Five walkers stay in one row on a 320px phone. */
+.br .br-walker { inline-size: min(3.4rem, calc((100% - 1rem) / 5)); }
+@media (max-width: 340px) {
+  .br .pk-bar { gap: 0.3rem; padding-inline: 0.3rem; }
+  .br .pk-moves { padding-inline: 0.5rem; }
+  .br .pk-btn { padding-inline: 0.45rem; }
+}

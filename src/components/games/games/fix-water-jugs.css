@@ -1,0 +1,8 @@
+/* Water jugs: a move that changes nothing shakes the jug it was tried on. */
+.wj .wj-pick.is-noop { background: #ffe1ef; animation: arcade-shake 0.35s; }
+.wj .wj-cap { font-size: 1.15rem; }
+.wj .wj-act { font-size: 0.95rem; }
+@media (max-width: 340px) {
+  /* Three jugs side by side on a 320px phone: slightly smaller art so the fill and empty buttons keep their size. */
+  .wj .wj-art { inline-size: min(100%, 5.4rem); }
+}

@@ -1,9 +1,11 @@
 "use client";
-import { useState } from "react";
+import { useEffect, useRef, useState } from "react";
 import { defineGame, type PlayProps } from "../engine/types";
 import { useKeys } from "../engine/hooks";
-import { edgeHeading, sameHeading, TURN_CHOICES, turtleRound, type Outline } from "@/lib/games/code-puzzles";
-import { boardPoints, isButtonKey, isUndoKey, overPar, PuzzleBar, useBoards, useHistory, WinBurst } from "./puzzle-kit";
+import { edgeHeading, outlineClockwise, outlineKey, sameHeading, TURN_CHOICES, turtleRound, type Outline } from "@/lib/games/code-puzzles";
+import { moveBudget, unseen } from "@/lib/games/grids";
+import { boardPoints, isButtonKey, isUndoKey, outOfMoves, PuzzleBar, useBoards, useHistory, WinBurst } from "./puzzle-kit";
+import "./fix-turtle-polygon.css";
 
 type T = { v: number; h: number; drawn: number[] };
 const begin = (o: Outline): T => ({ v: 0, h: edgeHeading(o, 0), drawn: [] });
@@ -21,24 +23,40 @@ function Turtle() {
 }
 
 function Play({ api }: PlayProps) {
-  const [o, setO] = useState<Outline>(() => turtleRound(api.level, Math.random));
+  const used = useRef(new Set<string>());
+  /**
+   * `round` is the number of the drawing in the level. On the grid levels the second drawing goes the
+   * other way round from the first (`before`), so one of them needs left turns and the other right turns.
+   */
+  const deal = (round: number, before?: Outline) =>
+    unseen(
+      () => turtleRound(api.level, Math.random, { round, flip: before && round === 1 ? outlineClockwise(before) : undefined }),
+      // On the hardest level a shape turned another way is still the same shape.
+      (o) => (api.level === 2 ? o.name : outlineKey(o)),
+      used.current,
+    );
+  const [o, setO] = useState<Outline>(() => deal(0));
   const h = useHistory<T>(() => begin(o));
   const flow = useBoards(api);
   const [bump, setBump] = useState(false);
+  const bumpTimer = useRef<number | undefined>(undefined);
+  useEffect(() => () => window.clearTimeout(bumpTimer.current), []);
   const free = api.level === 2;
   const t = h.now;
   const n = o.points.length;
+  const budget = moveBudget(o.par);
 
   function commit(next: T) {
-    h.push(next);
     const m = h.moves + 1;
     if (next.drawn.length === n) {
-      flow.solve(boardPoints(m, o.par), "הצב צייר " + o.name + "!", { x: 50, y: 45 }, () => {
-        const no = turtleRound(api.level, Math.random);
+      h.push(next);
+      flow.solve(boardPoints(m, o.par), "הצב צייר " + o.name + (m <= o.par ? " בהכי מעט מהלכים!" : "!"), { x: 50, y: 30 }, () => {
+        const no = deal(api.round + 1, o);
         setO(no);
         h.load(begin(no));
       });
-    } else overPar(api, m, o.par);
+    } else if (outOfMoves(api, m, budget)) h.restart();
+    else h.push(next);
   }
 
   function forward() {
@@ -48,8 +66,9 @@ function Play({ api }: PlayProps) {
     const back = !t.drawn.includes(prev) && sameHeading(t.h, edgeHeading(o, prev) + 180);
     if (!ahead && !back) {
       setBump(true);
-      window.setTimeout(() => setBump(false), 420);
-      api.miss("בכיוון הזה הצב יוצא מהקו. סובבו אותו קודם");
+      window.clearTimeout(bumpTimer.current);
+      bumpTimer.current = window.setTimeout(() => setBump(false), 420);
+      api.miss(free ? "בכיוון הזה הצב יוצא מהקו המקווקו. בטלו את הפנייה ובחרו זווית אחרת." : "בכיוון הזה הצב יוצא מהקו המקווקו. סובבו אותו קודם.");
       return;
     }
     api.sfx("pop");
@@ -60,7 +79,6 @@ function Play({ api }: PlayProps) {
     if (api.paused || flow.busy) return;
     api.sfx("tap");
     commit({ ...t, h: t.h + deg });
-    api.announce((deg > 0 ? "פנייה ימינה ב־" : "פנייה שמאלה ב־") + Math.abs(deg) + " מעלות");
   }
 
   useKeys((e) => {
@@ -83,10 +101,8 @@ function Play({ api }: PlayProps) {
 
   return (
     <div className="tp">
-      <p className="ag-prompt pk-prompt">עזרו לצב לצייר {o.name} ולחזור הביתה</p>
-      <PuzzleBar moves={h.moves} par={o.par} parLabel="אפשר ב־" onUndo={h.undo} onRestart={h.restart} canUndo={h.moves > 0}>
-        <span className="pk-moves">צלעות <b>{t.drawn.length}</b>/{n}</span>
-      </PuzzleBar>
+      <p className="ag-prompt pk-prompt">ציירו: {o.name}</p>
+      <PuzzleBar moves={h.moves} budget={budget} onUndo={h.undo} onRestart={h.restart} canUndo={h.moves > 0 && !flow.busy} />
       <div className="tp-field">
         <svg viewBox={vb.join(" ")} role="img" aria-label={"צוירו " + t.drawn.length + " צלעות מתוך " + n}>
           {!free && Array.from({ length: Math.ceil(size) + 2 }, (_, i) => {
@@ -100,19 +116,21 @@ function Play({ api }: PlayProps) {
           })}
           <circle cx={o.points[0][0]} cy={o.points[0][1]} r={sw * 2} fill="#ffc531" stroke="#d99a00" strokeWidth={sw / 2} />
           <g className={"tp-turtle" + (bump ? " is-bump" : "")} style={{ transform: `translate(${px}px, ${py}px) rotate(${t.h}deg) scale(${size / 6})` }}>
+            {/* A pointer that shows where the next step forward leads, so a turn can be checked before walking. */}
+            <path d="M0.62 0h0.95M1.36 -0.14l0.24 0.14-0.24 0.14" className="tp-aim" />
             <Turtle />
           </g>
         </svg>
       </div>
-      <div className="tp-pad" dir="ltr" role="group" aria-label="פקודות לצב">
+      <div className={"tp-pad" + (free ? " is-free" : "")} dir="ltr" role="group" aria-label="פקודות לצב">
         {free ? (
           <>
-            <button type="button" className="ag-choice tp-fwd" onClick={forward} aria-label="קדימה (חץ למעלה)">קדימה</button>
             {TURN_CHOICES.map((a, i) => (
               <button key={a} type="button" className="ag-choice tp-turn" onClick={() => turn(a)} aria-label={"פנייה ימינה ב־" + a + " מעלות (מקש " + (i + 1) + ")"}>
-                ↻ {a}°
+                <small aria-hidden="true">↻</small>{a}°
               </button>
             ))}
+            <button type="button" className="ag-choice tp-fwd" onClick={forward} aria-label="קדימה (חץ למעלה)">קדימה</button>
           </>
         ) : (
           <>
@@ -122,7 +140,7 @@ function Play({ api }: PlayProps) {
           </>
         )}
       </div>
-      <p className="pk-hint">{free ? "במצולע משוכלל כל הפניות שוות, וסכום הפניות סביב הצורה הוא 360°." : "הצב מתחיל בנקודה הצהובה. הוא מצייר רק כשהוא מתקדם לאורך הקו המקווקו."}</p>
+      <p className="pk-hint">{free ? "החץ הירוק מראה לאן הצב פונה" : "הצב מצייר רק לאורך הקו המקווקו"} · אפשר ב־{o.par} מהלכים</p>
       <WinBurst show={flow.busy} text={o.name + "!"} />
     </div>
   );
@@ -131,14 +149,14 @@ function Play({ api }: PlayProps) {
 export default defineGame({
   slug: "turtle-polygon",
   title: "הצב החוזר הביתה",
-  howTo: "הצב מצייר קו בכל צעד קדימה. סובבו אותו והתקדמו לאורך הקו המקווקו עד שכל הצורה מצוירת והוא חוזר לנקודה הצהובה. ברמה המאתגרת בוחרים בעצמכם בכמה מעלות לפנות.",
+  howTo: "הצב מצייר קו בכל צעד קדימה. סובבו אותו והתקדמו לאורך הקו המקווקו עד שכל הצורה מצוירת והוא חוזר לנקודה הצהובה. ברמה המאתגרת בוחרים בעצמכם בכמה מעלות לפנות. צעד שיוצא מהקו עולה לב, וגם ציור שנגמרו בו המהלכים.",
   controls: "כפתורי פנייה וקדימה. במקלדת: חץ למעלה קדימה, חצים ימינה ושמאלה לפנייה. ברמה המאתגרת מקשים 1–5 לבחירת זווית. Z לביטול.",
   levels: [
-    { name: "קל", hint: "ריבועים ומלבנים על משבצות" },
+    { name: "קל", hint: "ריבועים ומלבנים, פעם ימינה ופעם שמאלה" },
     { name: "בינוני", hint: "צורות עם פינה פנימית" },
-    { name: "מאתגר", hint: "משולש, מחומש, משושה ומתומן" },
+    { name: "מאתגר", hint: "טרפז, מעוין, בית: בכל פינה זווית אחרת" },
   ],
-  lives: 0,
+  lives: 3,
   rounds: () => 3,
   roundLabel: "ציור",
   theme: ["#2f8f44", "#35b8ff"],

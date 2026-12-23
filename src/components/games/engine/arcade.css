@@ -20,7 +20,9 @@
 .arcade *,
 .arcade *::before,
 .arcade *::after { box-sizing: border-box; }
-.arcade button { font: inherit; cursor: pointer; }
+/* :where keeps this reset weaker than any class, so a button's own font size and weight apply. */
+:where(.arcade) button { font: inherit; }
+.arcade button { cursor: pointer; }
 .arcade button:focus-visible,
 .arcade [tabindex]:focus-visible,
 .arcade input:focus-visible + strong { outline: 3px solid #ffc531; outline-offset: 2px; }
@@ -52,7 +54,8 @@
 .arcade-hearts svg.is-lost { fill: rgb(255 255 255 / 0.35); transform: scale(0.8); }
 .arcade-clock svg { inline-size: 1.05rem; block-size: 1.05rem; }
 .arcade-clock span { font-variant-numeric: tabular-nums; }
-.arcade-clock i { position: absolute; inset-block-end: 0; inset-inline-start: 0.6rem; block-size: 3px; max-inline-size: calc(100% - 1.2rem); background: #2fcf6f; border-radius: 3px; }
+.arcade-clock i { position: absolute; inset-block-end: 0; inset-inline-start: 0.6rem; block-size: 3px; inline-size: calc((100% - 1.2rem) * var(--left, 1)); background: #2fcf6f; border-radius: 3px; }
+.arcade-limit { font-weight: 700; color: #4f1ba8; }
 .arcade-clock.is-low { background: #ff5fa2; }
 .arcade-clock.is-low i { background: #fff; }
 .arcade-tools { margin-inline-start: auto; display: inline-flex; gap: 0.35rem; }
@@ -123,6 +126,8 @@
 .arcade-actions { display: flex; flex-wrap: wrap; gap: 0.5rem; justify-content: center; }
 
 .arcade-stage { outline: none; display: flex; flex-direction: column; }
+/* Wraps the game so the shell can scale a tall board to a short phone screen. */
+.arcade-fit { flex: 1 0 auto; min-inline-size: 0; display: flex; flex-direction: column; transform-origin: 50% 0; }
 .arcade-stage.is-hit { box-shadow: inset 0 0 0 4px #2fcf6f; }
 .arcade-stage.is-miss { box-shadow: inset 0 0 0 4px #ff5fa2; animation: arcade-shake 0.35s; }
 .arcade-pop {
@@ -136,8 +141,38 @@
   animation: arcade-rise 0.9s ease-out forwards;
   z-index: 20;
   white-space: nowrap;
+  direction: ltr;
+  unicode-bidi: isolate;
+  white-space: nowrap;
 }
 .arcade-pop.is-bad { color: #c2185b; }
+/* Explanation after a mistake or a fact after a right answer: visible, over the top of the stage. */
+.arcade { position: relative; }
+.arcade-toast {
+  position: absolute;
+  inset-block-start: 0.3rem;
+  inset-inline: 0.3rem;
+  z-index: 30;
+  margin: 0;
+  min-block-size: 2.9rem;
+  display: grid;
+  place-items: center;
+  padding: 0.4rem 0.7rem;
+  border-radius: 0.9rem;
+  background: #1f7a4d;
+  color: #fff;
+  font-size: clamp(0.92rem, 3.7vw, 1.1rem);
+  font-weight: 700;
+  line-height: 1.3;
+  text-align: center;
+  text-wrap: balance;
+  box-shadow: 0 6px 18px -6px rgb(35 25 66 / 0.6);
+  pointer-events: none;
+  animation: arcade-toast-in 0.22s ease-out;
+}
+.arcade-toast.is-bad { background: #a3195b; }
+@keyframes arcade-toast-in { from { opacity: 0; transform: translateY(-0.6rem); } to { opacity: 1; transform: none; } }
+.arcade.is-reduced .arcade-toast { animation: none; }
 .arcade-pause {
   position: absolute;
   inset: 0;
@@ -201,8 +236,9 @@
 .ag-choice:active { transform: translateY(3px); box-shadow: 0 1px 0 #d6c2ff; }
 .ag-choice.is-right { background: #2fcf6f; color: #fff; }
 .ag-choice.is-wrong { background: #ff5fa2; color: #fff; animation: arcade-shake 0.35s; }
-.ag-bar { block-size: 0.5rem; margin: 0.4rem 0.8rem 0; border-radius: 1rem; background: #ebe0ff; overflow: hidden; }
-.ag-bar i { display: block; block-size: 100%; background: linear-gradient(90deg, #ff5fa2, #ffc531, #2fcf6f); transition: inline-size 0.1s linear; }
+.ag-bar { align-self: stretch; flex: none; block-size: 0.5rem; margin: 0.4rem 0.8rem 0; border-radius: 1rem; background: #ebe0ff; overflow: hidden; }
+/* No transition: games redraw the bar every frame, and a transition restarted each frame never moves. */
+.ag-bar i { display: block; block-size: 100%; background: linear-gradient(90deg, #ff5fa2, #ffc531, #2fcf6f); }
 .ag-faller {
   position: absolute;
   transform: translate(-50%, -50%);
@@ -235,4 +271,74 @@
   .arcade { padding: 0.4rem; border-radius: 1rem; }
   .arcade-chip { font-size: 0.85rem; padding: 0.2rem 0.45rem; }
   .arcade-panel { padding: 0.8rem 0.6rem; }
+}
+
+/* Phones: while a game is played (and on its result screen) it fills the whole screen, above the
+   site header and the bottom bar. The same query is used in GameShell.tsx (FULLSCREEN_QUERY). */
+@media (max-width: 760px), (max-height: 560px) and (pointer: coarse) {
+  .arcade[data-screen="play"],
+  .arcade[data-screen="over"] {
+    position: fixed;
+    inset: 0;
+    z-index: 80;
+    margin: 0;
+    max-width: none;
+    block-size: 100dvh;
+    border-radius: 0;
+    display: flex;
+    flex-direction: column;
+    padding: max(0.35rem, env(safe-area-inset-top)) max(0.35rem, env(safe-area-inset-right)) max(0.35rem, env(safe-area-inset-bottom)) max(0.35rem, env(safe-area-inset-left));
+  }
+  .arcade[data-screen="play"] .arcade-hud,
+  .arcade[data-screen="over"] .arcade-hud { flex: none; padding-block-end: 0.35rem; }
+  .arcade[data-screen="play"] .arcade-stage,
+  .arcade[data-screen="over"] .arcade-panel {
+    flex: 1;
+    min-height: 0;
+    overflow-y: auto;
+    overscroll-behavior: contain;
+    border-radius: 0.9rem;
+  }
+  .arcade[data-screen="play"] .arcade-icon { inline-size: 2.5rem; block-size: 2.5rem; }
+  /* The game fills the screen: a falling-object field stretches, and answer buttons sit at the
+     bottom where thumbs reach instead of leaving an empty band under the board. */
+  .arcade[data-screen="play"] .arcade-fit > * { flex: 1 0 auto; }
+  .arcade[data-screen="play"] .arcade-fit > :has(> .ag-field) { display: flex; flex-direction: column; }
+  .arcade[data-screen="play"] .arcade-fit > * > .ag-choices:last-child { margin-block-start: auto; padding-block-end: 0.9rem; }
+  /* One row for the top bar even on a 320px phone. */
+  .arcade[data-screen="play"] .arcade-hud { flex-wrap: nowrap; gap: 0.25rem; }
+  .arcade[data-screen="play"] .arcade-chip { padding-inline: 0.5rem; font-size: 0.88rem; white-space: nowrap; flex: 0 1 auto; min-inline-size: 0; overflow: hidden; }
+  .arcade[data-screen="play"] .arcade-score,
+  .arcade[data-screen="play"] .arcade-clock { flex: none; }
+  /* The streak shows in the "+points ×2" popup; a chip for it would push pause and sound off the screen. */
+  .arcade[data-screen="play"] .arcade-combo { display: none; }
+  .arcade[data-screen="play"] .arcade-tools { gap: 0.25rem; flex: none; }
+}
+@media (max-width: 400px) {
+  .arcade[data-screen="play"] .arcade-chip { padding-inline: 0.4rem; font-size: 0.82rem; }
+  .arcade[data-screen="play"] .arcade-hearts svg { inline-size: 0.95rem; block-size: 0.9rem; }
+  /* Numbers only: "3/8" instead of "סבב 3/8", "120" instead of "120 נק׳". */
+  .arcade[data-screen="play"] .arcade-unit { display: none; }
+}
+@media (max-width: 339px) {
+  .arcade[data-screen="play"] .arcade-icon { inline-size: 2.2rem; block-size: 2.2rem; border-radius: 0.7rem; }
+  /* Room for "12/12" next to a three-digit score, hearts and a clock on a 320px screen. */
+  .arcade[data-screen="play"] .arcade-hud { gap: 0.18rem; }
+  .arcade[data-screen="play"] .arcade-chip { padding-inline: 0.3rem; font-size: 0.76rem; overflow: visible; }
+  .arcade[data-screen="play"] .arcade-hearts svg { inline-size: 0.82rem; block-size: 0.78rem; }
+  .arcade[data-screen="play"] .arcade-clock svg { display: none; }
+}
+/* Phones: the start button comes straight after the title, above the instructions, so a long
+   instruction text can never push it behind the site's bottom bar. */
+@media (max-width: 760px) {
+  .arcade[data-screen="title"] .arcade-title { order: -2; }
+  .arcade[data-screen="title"] .arcade-start { order: -1; }
+}
+
+@media (max-width: 760px) {
+  .arcade[data-screen="title"] .arcade-panel { padding: 0.8rem; gap: 0.55rem; min-height: 0; }
+  .arcade[data-screen="title"] .arcade-how { font-size: 1rem; line-height: 1.45; }
+  .arcade[data-screen="title"] .arcade-start { font-size: 1.15rem; }
+  .arcade[data-screen="title"] .arcade-levels { gap: 0.4rem; }
+  .arcade[data-screen="title"] .arcade-levels label { padding: 0.45rem 0.5rem; }
 }

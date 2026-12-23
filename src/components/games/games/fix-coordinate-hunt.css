@@ -1,0 +1,17 @@
+/* Coordinates: a square grid as wide as the phone allows; every grid cell is a tap target. */
+.ch .ag-prompt { font-size: clamp(1.2rem, 5vw, 1.6rem); }
+.ch .ch-target { font-size: 1.25em; }
+.ch .ag-bar { align-self: stretch; block-size: 0.6rem; }
+.ch .ch-field { inline-size: min(100%, 30rem, max(14rem, calc(100dvh - 15rem))); margin: auto; touch-action: manipulation; }
+.ch .ch-cell { fill: transparent; cursor: pointer; }
+/* Only a real mouse hovers: on a touch screen the last tapped cell would stay shaded. */
+@media (hover: hover) { .ch .ch-cell:hover { fill: rgb(124 58 237 / 0.12); } }
+.ch .ch-dot { fill: #b79cf2; pointer-events: none; }
+.ch .ch-num text, .ch .ch-axis { pointer-events: none; paint-order: stroke; stroke: #fff; stroke-width: 0.9px; stroke-linejoin: round; }
+.ch .ch-num text { fill: #3d3560; font-weight: 700; }
+.ch .ch-axis { fill: #3a157a; font-weight: 700; font-style: italic; }
+.ch .ch-cursor { fill: rgb(124 58 237 / 0.15); stroke: #7c3aed; stroke-width: 0.7px; stroke-dasharray: 1.6 1.2; pointer-events: none; }
+.ch .ch-ok, .ch .ch-bad, .ch .ch-was { pointer-events: none; }
+.ch .ch-was { fill: #ffc531; opacity: 0.85; stroke: #d99a00; stroke-width: 0.8px; animation: ch-was 0.6s ease-in-out infinite alternate; transform-box: fill-box; transform-origin: center; }
+@keyframes ch-was { to { transform: scale(1.25); } }
+.ch .ch-help { margin: 0.2rem 0.6rem 0.6rem; font-size: 1rem; line-height: 1.4; text-align: center; color: #3d3560; }

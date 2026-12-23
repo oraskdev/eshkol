@@ -1,11 +1,13 @@
 "use client";
-import { useState } from "react";
+import { useEffect, useRef, useState } from "react";
 import { defineGame, type PlayProps } from "../engine/types";
 import { useKeys } from "../engine/hooks";
-import { saleKey, saleQuestion, salePay, saleSave, type Sale } from "@/lib/games/algebra";
+import { SALE_ITEMS, saleKey, saleQuestion, saleWhy, type Sale } from "@/lib/games/algebra";
 import "./new-games.css";
+import "./fix-percent-sale-dash.css";
 
-const ITEMS: [string, React.ReactNode][] = [
+/** Pictures by product name; the names and the price range of each product live in SALE_ITEMS. */
+const PICS: [string, React.ReactNode][] = [
   ["אופניים", <g key="b"><circle cx="16" cy="40" r="11" fill="none" stroke="#231942" strokeWidth="3" /><circle cx="48" cy="40" r="11" fill="none" stroke="#231942" strokeWidth="3" /><path d="M16 40 28 22h16l4 18M28 22l6 18h14M24 18h8" stroke="#e53935" strokeWidth="3" fill="none" /></g>],
   ["נעלי ספורט", <g key="s"><path d="M6 36q2-14 14-14l8 6q14 4 26 4 6 0 6 8v6H6Z" fill="#35b8ff" stroke="#231942" strokeWidth="2.5" /><path d="M6 44h54" stroke="#fff" strokeWidth="3" /></g>],
   ["כדורגל", <g key="f"><circle cx="32" cy="32" r="22" fill="#fff" stroke="#231942" strokeWidth="2.5" /><path d="m32 22 9 7-3 10h-12l-3-10Z" fill="#231942" /></g>],
@@ -16,15 +18,18 @@ const ITEMS: [string, React.ReactNode][] = [
 ];
 
 function Play({ api }: PlayProps) {
+  const used = useRef(new Set<string>());
+  const timers = useRef<number[]>([]);
+  const later = (fn: () => void, ms: number) => { timers.current.push(window.setTimeout(fn, ms)); };
+  useEffect(() => () => timers.current.forEach((id) => window.clearTimeout(id)), []);
   const [s, setS] = useState<Sale>(() => saleQuestion(api.level, Math.random));
-  const [item, setItem] = useState(() => Math.floor(Math.random() * ITEMS.length));
   const [picked, setPicked] = useState<number | null>(null);
   const [bags, setBags] = useState(0);
   const [key, setKey] = useState(0);
 
   function next() {
-    setS((p) => saleQuestion(api.level, Math.random, saleKey(p)));
-    setItem((i) => (i + 1 + Math.floor(Math.random() * (ITEMS.length - 1))) % ITEMS.length);
+    used.current.add(saleKey(s));
+    setS(saleQuestion(api.level, Math.random, saleKey(s), used.current, s.item));
     setPicked(null);
     setKey((k) => k + 1);
   }
@@ -35,11 +40,10 @@ function Play({ api }: PlayProps) {
     if (v === s.answer) {
       setBags((b) => b + 1);
       api.hit(15, { x: 50, y: 45 });
-      window.setTimeout(() => { api.roundDone(); next(); }, api.reducedMotion ? 300 : 700);
+      later(() => { api.roundDone(); next(); }, api.reducedMotion ? 300 : 700);
     } else {
-      const save = saleSave(s.price, s.pct);
-      api.miss(s.pct + "% מ־" + s.price + " הם " + save + " ₪, לכן " + (s.ask === "pay" ? "משלמים " + salePay(s.price, s.pct) : "חוסכים " + save) + " ₪");
-      window.setTimeout(() => { setPicked(null); next(); }, 1300);
+      api.miss(saleWhy(s));
+      later(() => { setPicked(null); next(); }, 2800);
     }
   }
   useKeys((e) => {
@@ -47,7 +51,8 @@ function Play({ api }: PlayProps) {
     if (i >= 0 && i < 3) { e.preventDefault(); choose(i); }
   }, !api.paused);
 
-  const [name, pic] = ITEMS[item];
+  const name = SALE_ITEMS[s.item].name;
+  const pic = PICS.find(([n]) => n === name)?.[1];
   return (
     <div className="ps">
       <p className="ag-prompt">{s.ask === "pay" ? "כמה משלמים אחרי ההנחה?" : "כמה שקלים חוסכים בהנחה?"}</p>
@@ -55,7 +60,7 @@ function Play({ api }: PlayProps) {
         <div className="ps-product" key={key}>
           <svg viewBox="0 0 64 64" aria-hidden="true">{pic}</svg>
           <span className="ps-name">{name}</span>
-          <span className="ps-old" aria-label={"מחיר מלא " + s.price + " שקלים"}><s>{s.price} ₪</s></span>
+          <span className="ps-old" aria-label={"מחיר מלא " + s.price + " שקלים"}><small>מחיר מלא</small> <b>{s.price.toLocaleString("en-US")} ₪</b></span>
           <span className="ps-stamp" aria-label={"הנחה של " + s.pct + " אחוז"}><span dir="ltr">−{s.pct}%</span></span>
         </div>
         <div className="ps-bag" aria-label={"קניות שהושלמו: " + bags}>
@@ -66,7 +71,7 @@ function Play({ api }: PlayProps) {
       <div className="ag-choices ps-choices">
         {s.choices.map((v, i) => (
           <button key={key + "-" + i} type="button" className={"ag-choice" + (picked === i ? (v === s.answer ? " is-right" : " is-wrong") : "") + (picked !== null && picked !== i && v === s.answer ? " is-right" : "")} onClick={() => choose(i)} aria-label={v + " שקלים (מקש " + (i + 1) + ")"}>
-            {v} ₪
+            {v.toLocaleString("en-US")} ₪
           </button>
         ))}
       </div>

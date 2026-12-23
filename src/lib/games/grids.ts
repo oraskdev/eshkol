@@ -1,6 +1,23 @@
 // Board logic for the light grid, sliding tiles, maze and ring tower games.
 import { int, type Rng } from "./rng";
 
+/**
+ * Moves allowed on one puzzle board before it has to be started again (which costs a heart).
+ * Three times the shortest solution, and never fewer than six spare moves: only aimless play runs out.
+ */
+export const moveBudget = (par: number) => Math.max(par * 3, par + 6);
+
+/**
+ * Draws boards until one comes up that this run has not seen, and remembers it. `key` names a board.
+ * When the pool is exhausted the last draw is returned, so the game never hangs.
+ */
+export function unseen<T>(make: () => T, key: (board: T) => string, used: Set<string>, tries = 60): T {
+  let board = make();
+  for (let i = 0; i < tries && used.has(key(board)); i++) board = make();
+  used.add(key(board));
+  return board;
+}
+
 /* ---------- Lights: pressing a cell flips it and its four neighbours. ---------- */
 export function pressLight(board: readonly boolean[], size: number, i: number): boolean[] {
   const next = board.slice();
@@ -26,10 +43,16 @@ export function scrambleLights(size: number, presses: number, rng: Rng): { board
   return { board: pressLight(Array(size * size).fill(false), size, 0), solution: [0] };
 }
 export const allDark = (board: readonly boolean[]) => board.every((b) => !b);
+/** Presses allowed on one board: four times the par, because this puzzle is explored by trying. Random pressing still runs out. */
+export const lightsBudget = (level: number) => lightsPresses(level) * 4;
+/** A bigger board is worth more: 60, 80 and 100 points at par, five fewer for each extra press. */
+export const lightsPoints = (size: number, moves: number, par: number) => Math.max(size * 5, size * 20 - Math.max(0, moves - par) * 5);
 
 /* ---------- Sliding tiles: 0 is the gap. ---------- */
 export const slidingSize = (level: number) => [3, 3, 4][Math.min(level, 2)];
 export const slidingShuffle = (level: number) => [10, 24, 36][Math.min(level, 2)];
+/** Slides allowed on one board. Far more than a careful solver needs, far fewer than random sliding takes. */
+export const slidingBudget = (level: number) => [60, 140, 300][Math.min(level, 2)];
 export const solvedTiles = (size: number) => Array.from({ length: size * size }, (_, i) => (i + 1) % (size * size));
 export function neighbours(size: number, i: number) {
   const r = Math.floor(i / size), c = i % size;
@@ -66,7 +89,8 @@ export const isSolved = (tiles: readonly number[]) => tiles.every((t, i) => t ==
 
 /* ---------- Maze: perfect maze (one path between any two cells). ---------- */
 export type Maze = { w: number; h: number; /** walls[i] = [top, right, bottom, left] */ walls: boolean[][] };
-export const mazeSize = (level: number) => [6, 8, 11][Math.min(level, 2)];
+/** Each maze in a level is one cell wider and taller than the one before it. `round` is 0, 1 or 2; left out, it is the last and largest. */
+export const mazeSize = (level: number, round = 2) => [5, 7, 9][Math.min(level, 2)] + Math.max(0, Math.min(round, 2));
 export function makeMaze(w: number, h: number, rng: Rng): Maze {
   const walls = Array.from({ length: w * h }, () => [true, true, true, true]);
   const seen = new Set<number>([0]);
@@ -120,7 +144,8 @@ export function mazeCoins(m: Maze, count: number, rng: Rng): number[] {
   }
   return [...out];
 }
-export const mazeSeconds = (level: number) => [45, 60, 80][Math.min(level, 2)];
+/** Time for one maze grows with its size: 45 seconds for 5×5 up to 81 for 11×11. */
+export const mazeSeconds = (level: number, round = 2) => 15 + mazeSize(level, round) * 6;
 
 /* ---------- Ring tower: pegs hold ring sizes bottom to top. ---------- */
 export const towerRings = (level: number) => [3, 4, 5][Math.min(level, 2)];

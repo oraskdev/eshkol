@@ -1,0 +1,19 @@
+/* Number machine fixes: a taller machine with a big display and the target beside it, and operation
+   buttons that fill the free part of the screen. */
+.tmc .pk-prompt { font-size: clamp(1.1rem, 5vw, 1.35rem); }
+.tmc .tmc-screen { left: 8.67%; top: 12.94%; inline-size: 55.33%; block-size: 65.88%; font-size: clamp(2.6rem, 17vw, 4.6rem); line-height: 1; }
+.tmc .tmc-goal {
+  position: absolute; left: 66.67%; top: 57.65%; inline-size: 26%; block-size: 22.35%;
+  display: flex; align-items: center; justify-content: center; gap: 0.3rem;
+  color: #fff; font-weight: 900; line-height: 1; pointer-events: none;
+}
+.tmc .tmc-goal small { font-size: 0.8rem; font-weight: 800; }
+.tmc .tmc-goal b { font-size: clamp(1.25rem, 6.5vw, 1.7rem); font-variant-numeric: tabular-nums; }
+.tmc .tmc-tape li { font-size: 1.1rem; }
+.tmc .tmc-ops { flex: 1 1 auto; grid-template-columns: repeat(3, 1fr); grid-auto-rows: minmax(4.2rem, 1fr); max-block-size: 9rem; }
+.tmc .tmc-ops.is-2, .tmc .tmc-ops.is-4 { grid-template-columns: repeat(2, 1fr); }
+.tmc .tmc-ops.is-4 { max-block-size: 14rem; }
+.tmc .tmc-op { font-size: clamp(2rem, 10vw, 2.6rem); }
+.tmc .tmc-op.is-off { opacity: 0.55; }
+.tmc .tmc-op.is-wrong { opacity: 1; }
+.tmc .pk-bar { padding-block-end: 0.7rem; }

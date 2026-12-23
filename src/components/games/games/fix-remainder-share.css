@@ -1,0 +1,25 @@
+/* Pirates: a big scene. The chest and the parrot sit above the deck, and every label has its own readable badge. */
+.rs .rs-ask { font-size: clamp(1.15rem, 4.8vw, 1.4rem); line-height: 1.35; }
+.rs .rs-ask b { font-size: 1.25em; color: #4f1ba8; }
+.rs .rs-ship { flex: 1; display: grid; grid-template-columns: 1fr 1fr; grid-template-areas: "chest parrot" "crew crew"; align-content: space-evenly; align-items: end; justify-items: center; gap: 0.3rem 0.4rem; padding: 0.3rem 0.4rem; background: none; }
+.rs .rs-chest { grid-area: chest; inline-size: clamp(3.8rem, 11.5dvh, 6.5rem); gap: 0.1rem; }
+.rs .rs-chest b { padding: 0 0.7rem; border-radius: 999px; background: #fff; color: #4a2f14; font-size: 1.4rem; line-height: 1.2; box-shadow: 0 2px 0 #e3d9bd; }
+.rs .rs-parrot { grid-area: parrot; inline-size: auto; max-inline-size: 9rem; gap: 0.15rem; }
+.rs .rs-parrot svg { inline-size: clamp(2.8rem, 9dvh, 3.8rem); }
+.rs .rs-parrot small { padding: 0.15rem 0.6rem; border-radius: 0.8rem; background: #fff; color: #231942; font-size: 1rem; font-weight: 800; line-height: 1.25; box-shadow: 0 2px 0 #e3d9bd; }
+.rs .rs-parrot .rs-coins { max-inline-size: 100%; }
+/* The deck is a plank under the crew, not a band that hides the labels of the chest and the parrot. */
+.rs .rs-crew { grid-area: crew; justify-self: stretch; max-inline-size: none; gap: 0.2rem 0.25rem; padding: 0.4rem 0.4rem 0.6rem; border-radius: 0.9rem; background: #8b5a2b; box-shadow: inset 0 -0.5rem 0 #6f4520; }
+.rs .rs-pirate { inline-size: clamp(3rem, 16vw, 3.8rem); gap: 0.1rem; }
+.rs .rs-crew.is-many .rs-pirate { inline-size: clamp(2.3rem, min(13vw, 7dvh), 3rem); }
+.rs .rs-coins { max-inline-size: 100%; gap: 1.5px; min-block-size: 0.6rem; }
+.rs .rs-crew.is-many .rs-coins i { inline-size: 0.44rem; block-size: 0.44rem; }
+.rs .rs-coins i { inline-size: 0.55rem; block-size: 0.55rem; }
+.rs .rs-count { font-size: 1.05rem; padding: 0 0.45rem; line-height: 1.2; }
+.rs .rs-choices { grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 0.45rem; }
+/* Three answers side by side on a 320px phone: the numbers are large, the words around them smaller, each on one line. */
+.rs .rs-choices .ag-choice { min-block-size: 4rem; padding: 0.3rem 0.1rem; font-size: clamp(0.95rem, 4.8vw, 1.2rem); line-height: 1.2; }
+.rs .rs-choices small { font-size: inherit; font-weight: 800; }
+.rs .rs-choices b { font-size: clamp(1.45rem, 6.6vw, 1.8rem); }
+/* The shell resets every button with `.arcade button { font: inherit }`, which outranks `.ag-choice` and `.arcade-start`: weight and size are set here again. */
+.rs .ag-choice { font-weight: 800; }

@@ -1,9 +1,11 @@
 "use client";
-import { useRef, useState } from "react";
+import { useEffect, useRef, useState } from "react";
 import { defineGame, type PlayProps } from "../engine/types";
+import { toastMs } from "../engine/GameShell";
 import { useCountdown, useKeys } from "../engine/hooks";
-import { fewestPieces, moneyFor, shekels, shopPrice, shopSeconds, type Money } from "@/lib/games/measures";
+import { TRAY_COLUMNS, moneyCaption, moneyFor, shekels, shopPrice, shopSeconds, trayPlaces, trayState, type Money } from "@/lib/games/measures";
 import "./new-games.css";
+import "./fix-shekel-shop.css";
 
 const GOODS = [
   ["תפוחים", "#e53935"], ["לחם", "#d99a00"], ["גבינה", "#ffc531"], ["פרחים", "#ff5fa2"], ["ענבים", "#7c3aed"], ["אבטיח", "#2fbf5f"], ["תמרים", "#8b5a2b"], ["מלפפונים", "#1a7a3a"],
@@ -31,26 +33,39 @@ export function MoneyPiece({ m }: { m: Money }) {
         <circle cx="27" cy="27" r={r} fill={m.value === 1000 ? "#c9ced6" : fill} stroke="#5b5275" strokeWidth="2" />
       )}
       {m.value === 1000 && <circle cx="27" cy="27" r="15" fill="#e2b13c" />}
-      <text x="27" y="32" textAnchor="middle" fontSize={m.value === 50 ? 13 : 15} fontWeight="900" fill="#231942">{m.value === 10 ? "10" : m.value === 50 ? "½" : m.value / 100}</text>
+      {/* Agorot coins say so on the coin, so 10 agorot is never read as 10 shekels. */}
+      <text x="27" y={gold ? 28 : 32} textAnchor="middle" fontSize={m.value === 50 ? 15 : gold ? 13 : 15} fontWeight="900" fill="#231942">{m.value === 10 ? "10" : m.value === 50 ? "½" : m.value / 100}</text>
+      {gold && <text x="27" y={m.value === 10 ? 37 : 39} textAnchor="middle" fontSize="8.5" fontWeight="800" fill="#231942">{m.value === 10 ? "אג׳" : "שקל"}</text>}
     </svg>
   );
 }
 
 function Play({ api }: PlayProps) {
   const till = moneyFor(api.level);
+  const used = useRef(new Set<string>());
+  const timers = useRef<number[]>([]);
+  const later = (fn: () => void, ms: number) => { timers.current.push(window.setTimeout(fn, ms)); };
+  useEffect(() => () => timers.current.forEach((id) => window.clearTimeout(id)), []);
   const [price, setPrice] = useState(() => shopPrice(api.level, Math.random));
   const [good, setGood] = useState(() => Math.floor(Math.random() * GOODS.length));
   const [tray, setTray] = useState<Money[]>([]);
   const [key, setKey] = useState(0);
   const [mood, setMood] = useState<"wait" | "happy" | "sad">("wait");
+  const [praise, setPraise] = useState("");
   const lock = useRef(false);
   const total = tray.reduce((s, m) => s + m.value, 0);
   const secs = shopSeconds(api.level);
+  // The tray has two places more than the fewest pieces: a pile of the smallest coin does not fit.
+  const places = trayPlaces(price, till.map((x) => x.value));
+  const cols = TRAY_COLUMNS[Math.min(api.level, 2)];
+  const big = till.some((m) => m.note) ? "מטבעות ושטרות גדולים יותר" : "מטבעות גדולים יותר";
 
   function next() {
-    setPrice((p) => shopPrice(api.level, Math.random, p));
+    used.current.add(String(price));
+    setPrice(shopPrice(api.level, Math.random, price, used.current));
     setGood((g) => (g + 1 + Math.floor(Math.random() * (GOODS.length - 1))) % GOODS.length);
     setTray([]);
+    setPraise("");
     setMood("wait");
     lock.current = false;
     setKey((k) => k + 1);
@@ -58,26 +73,37 @@ function Play({ api }: PlayProps) {
   const left = useCountdown(secs, !api.paused && !lock.current, () => {
     lock.current = true;
     setMood("sad");
-    api.miss("הקונה הלך. היה צריך לשלם " + shekels(price));
-    window.setTimeout(next, 1000);
+    const why = "הקונה הלך. היה צריך לשלם " + shekels(price) + (total ? ", ושמתם " + shekels(total) : "");
+    api.miss(why);
+    // The next buyer waits until the explanation has left the screen: it covers the price.
+    later(next, toastMs(why) + 300);
   }, key);
 
+  // After a mistake the tray empties; taps in between are ignored, so one slip is one mistake.
+  function spill(why: string) {
+    lock.current = true;
+    api.miss(why);
+    later(() => { setTray([]); lock.current = false; }, 900);
+  }
   function add(m: Money) {
-    if (api.paused || lock.current) return;
+    if (api.paused || lock.current || tray.length >= places) return;
     api.sfx("tap");
     const t = [...tray, m];
     const sum = t.reduce((s, x) => s + x.value, 0);
+    const state = trayState(t.map((x) => x.value), price, places);
     setTray(t);
-    if (sum === price) {
+    if (state === "paid") {
       lock.current = true;
       setMood("happy");
-      const thrifty = t.length === fewestPieces(price, till.map((x) => x.value));
+      const thrifty = t.length === places - 2;
       api.hit(10 + Math.round(left / 2) + (thrifty ? 5 : 0), { x: 50, y: 35 });
-      api.announce("שולם בדיוק " + shekels(price) + (thrifty ? ". ובמספר המטבעות הקטן ביותר!" : ""));
-      window.setTimeout(() => { api.roundDone(thrifty ? "תשלום מדויק וחסכוני!" : "תשלום מדויק!"); next(); }, api.reducedMotion ? 400 : 1000);
-    } else if (sum > price) {
-      api.miss("שמתם " + shekels(sum) + ", יותר מ־" + shekels(price) + ". נסו שוב");
-      window.setTimeout(() => setTray([]), 450);
+      // Said on the tray, not in a banner: a banner would hide the next buyer's price.
+      setPraise(thrifty ? "מדויק וחסכוני!" : "תשלום מדויק!");
+      later(() => { api.roundDone(); next(); }, api.reducedMotion ? 500 : 1200);
+    } else if (state === "over") {
+      spill("שמתם " + shekels(sum) + ", יותר מ־" + shekels(price) + ". המגש התרוקן, נסו שוב");
+    } else if (state === "full") {
+      spill("המגש מלא ועדיין חסרים " + shekels(price - sum) + ". נסו " + big);
     }
   }
   function undo() {
@@ -106,17 +132,21 @@ function Play({ api }: PlayProps) {
         </div>
       </div>
       <div className="ag-bar" aria-hidden="true"><i style={{ inlineSize: (left / secs) * 100 + "%" }} /></div>
-      <div className={"ss-tray" + (total > price ? " is-over" : "")} aria-label={"בקופה " + shekels(total) + " מתוך " + shekels(price)}>
-        <span className="ss-sum">שמתם: <b dir="ltr">{shekels(total)}</b></span>
-        <div className="ss-pile">
-          {tray.map((m, i) => <span key={i} className={"ss-in" + (m.note ? " is-note" : "")}><MoneyPiece m={m} /></span>)}
-        </div>
+      <div className={"ss-tray" + (total > price ? " is-over" : "") + (total < price && tray.length >= places ? " is-full" : "")} aria-label={"על המגש " + shekels(total) + " מתוך " + shekels(price) + ", " + tray.length + " מתוך " + places + " מקומות"}>
+        <span className="ss-sum" aria-live="polite">{praise ? <strong className="ss-praise">{praise}</strong> : <>שמתם <b dir="ltr">{shekels(total)}</b></>}</span>
+        <span className="ss-room" data-testid="shop-places">מקומות <b dir="ltr">{tray.length}/{places}</b></span>
         <button type="button" className="ss-undo" onClick={undo} disabled={!tray.length} aria-label="הוציאו את האחרון (Backspace)">↶</button>
+        <div className="ss-pile" style={{ gridTemplateColumns: "repeat(" + cols + ", 1fr)" }}>
+          {Array.from({ length: places }, (_, i) => (
+            <span key={i} className={"ss-slot" + (tray[i] ? " is-on" + (tray[i].note ? " is-note" : "") : "")}>{tray[i] && <MoneyPiece m={tray[i]} />}</span>
+          ))}
+        </div>
       </div>
       <div className="ss-till" role="group" aria-label="קופה">
         {till.map((m, i) => (
-          <button key={m.value} type="button" className={"ss-money" + (m.note ? " is-note" : "")} onClick={() => add(m)} aria-label={m.label + " (מקש " + (i + 1) + ")"}>
+          <button key={m.value} type="button" className={"ss-money" + (m.note ? " is-note" : "")} onClick={() => add(m)} aria-label={moneyCaption(m) + " (מקש " + (i + 1) + ")"}>
             <MoneyPiece m={m} />
+            <small className="ss-cap">{moneyCaption(m)}</small>
           </button>
         ))}
       </div>
@@ -127,7 +157,7 @@ function Play({ api }: PlayProps) {
 export default defineGame({
   slug: "shekel-shop",
   title: "הדוכן בשוק",
-  howTo: "קונים מגיעים לדוכן. שלמו בדיוק את המחיר במטבעות ובשטרות של ישראל, לפני שהקונה מתעייף. תשלום במספר המטבעות הקטן ביותר מקבל בונוס.",
+  howTo: "קונים מגיעים לדוכן. שלמו בדיוק את המחיר במטבעות ובשטרות של ישראל, לפני שהקונה מתעייף. על המגש יש מעט מקומות, אז בחרו מטבעות גדולים. תשלום במספר המטבעות הקטן ביותר מקבל בונוס.",
   controls: "הקישו על מטבע או שטר. במקלדת: מקשי המספרים לפי הסדר, ו־Backspace מוציא את האחרון.",
   levels: [
     { name: "קל", hint: "מטבעות של 1, 2, 5 ו־10 שקלים, עד 19 ₪" },

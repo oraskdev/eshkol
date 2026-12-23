@@ -14,8 +14,8 @@ export const ENGLISH_WORDS: { en: string; he: string; level: number; alike: [str
   { en: "tree", he: "עץ", level: 0, alike: ["three", "free", "true"] },
   { en: "flower", he: "פרח", level: 0, alike: ["floor", "follow", "flow"] },
   { en: "apple", he: "תפוח", level: 0, alike: ["able", "angle", "apply"] },
-  { en: "ball", he: "כדור", level: 1, alike: ["bell", "bill", "doll"] },
-  { en: "house", he: "בית", level: 1, alike: ["horse", "mouse", "hose"] },
+  { en: "ball", he: "כדור", level: 0, alike: ["bell", "bill", "doll"] },
+  { en: "house", he: "בית", level: 0, alike: ["horse", "mouse", "hose"] },
   { en: "car", he: "מכונית", level: 1, alike: ["cat", "jar", "card"] },
   { en: "book", he: "ספר", level: 1, alike: ["look", "boot", "cook"] },
   { en: "bus", he: "אוטובוס", level: 1, alike: ["bug", "box", "bun"] },
@@ -32,15 +32,31 @@ export const ENGLISH_WORDS: { en: string; he: string; level: number; alike: [str
 export const wordsFor = (level: number) => ENGLISH_WORDS.filter((w) => w.level <= Math.min(level, 1));
 export type WordRound = { en: string; he: string; options: string[] };
 
-/** Three bubbles at the first level, four after that. The hard level uses words that look alike. */
-export function englishRound(level: number, rng: Rng, previous?: string): WordRound {
+/**
+ * Three bubbles at the first level, four after that. The hard level uses words that look alike.
+ * `previous` is the last word, or every word already asked in this run: none of them is asked again
+ * until the whole pool was used.
+ */
+export function englishRound(level: number, rng: Rng, previous: string | readonly string[] = []): WordRound {
   const pool = wordsFor(level);
-  let w = pick(rng, pool);
-  if (w.en === previous) w = pool[(pool.indexOf(w) + 1) % pool.length];
+  const used = typeof previous === "string" ? [previous] : previous;
+  const fresh = pool.filter((p) => !used.includes(p.en));
+  const last = used[used.length - 1];
+  const w = pick(rng, fresh.length ? fresh : pool.filter((p) => p.en !== last));
   const count = level === 0 ? 2 : 3;
   const wrong = level >= 2 ? sample(rng, w.alike, count) : sample(rng, pool.filter((p) => p.en !== w.en).map((p) => p.en), count);
   return { en: w.en, he: w.he, options: shuffle(rng, [w.en, ...wrong]) };
 }
+
+/**
+ * Bubbles rise in lanes, one lane per option. A bubble is as wide as its lane less `BUBBLE_GAP_REM`
+ * (set in the game's style sheet) and its centre is the centre of the lane, so bubbles never touch
+ * each other and never cross the edge of the field. `x` is a percentage of the field.
+ */
+export const BUBBLE_GAP_REM = 0.4;
+export const bubbleX = (lane: number, lanes: number) => (100 / lanes) * (lane + 0.5);
+/** Words from this length get a slightly smaller type, so six letters fit a bubble on a 320px phone. */
+export const LONG_WORD = 6;
 
 /* ---------- Hebrew: singular and plural, masculine and feminine ---------- */
 export type GrammarSet = { gates: [string, string]; title: string; items: { word: string; gate: 0 | 1; tip?: string }[] };
@@ -50,8 +66,8 @@ export const GRAMMAR_SETS: GrammarSet[] = [
     title: "יחיד או רבים?",
     gates: ["יחיד", "רבים"],
     items: [
-      ...["ילד", "ילדה", "ספר", "מחברת", "כלב", "עוגה", "שולחן", "כיסא", "פרח", "ציפור", "עץ", "חלון", "תפוח", "מכונית", "כדור", "נעל"].map((word) => ({ word, gate: 0 as const })),
-      ...["ילדים", "ילדות", "ספרים", "מחברות", "כלבים", "עוגות", "שולחנות", "כיסאות", "פרחים", "ציפורים", "עצים", "חלונות", "תפוחים", "מכוניות", "כדורים", "נעליים"].map((word) => ({ word, gate: 1 as const })),
+      ...["ילד", "ילדה", "ספר", "מחברת", "כלב", "עוגה", "שולחן", "כיסא", "פרח", "ציפור", "עץ", "חלון", "תפוח", "מכונית", "כדור", "נעל"].map((word) => ({ word, gate: 0 as const, tip: "מדברים על אחד בלבד" })),
+      ...["ילדים", "ילדות", "ספרים", "מחברות", "כלבים", "עוגות", "שולחנות", "כיסאות", "פרחים", "ציפורים", "עצים", "חלונות", "תפוחים", "מכוניות", "כדורים", "נעליים"].map((word) => ({ word, gate: 1 as const, tip: "מדברים על יותר מאחד" })),
     ],
   },
   {
@@ -74,6 +90,10 @@ export const GRAMMAR_SETS: GrammarSet[] = [
       { word: "בית", gate: 0, tip: "אומרים בית גדול, לכן בית זכר" },
       { word: "פה", gate: 0, tip: "אומרים פה פתוח, לכן פה זכר" },
       { word: "שירות", gate: 0, tip: "אומרים שירות טוב, לכן שירות זכר" },
+      { word: "תה", gate: 0, tip: "אומרים תה חם, לכן תה זכר" },
+      { word: "אריה", gate: 0, tip: "אומרים אריה גדול, לכן אריה זכר" },
+      { word: "משקה", gate: 0, tip: "אומרים משקה קר, לכן משקה זכר" },
+      { word: "מבנה", gate: 0, tip: "אומרים מבנה גבוה, לכן מבנה זכר" },
       { word: "עיר", gate: 1, tip: "אומרים עיר גדולה, לכן עיר נקבה" },
       { word: "ארץ", gate: 1, tip: "אומרים ארץ יפה, לכן ארץ נקבה" },
       { word: "אבן", gate: 1, tip: "אומרים אבן כבדה, לכן אבן נקבה" },
@@ -82,12 +102,20 @@ export const GRAMMAR_SETS: GrammarSet[] = [
       { word: "אוזן", gate: 1, tip: "אומרים אוזן קטנה, לכן אוזן נקבה" },
       { word: "כוס", gate: 1, tip: "אומרים כוס מלאה, לכן כוס נקבה" },
       { word: "ציפור", gate: 1, tip: "אומרים ציפור קטנה, לכן ציפור נקבה" },
+      { word: "יד", gate: 1, tip: "אומרים יד ימנית, לכן יד נקבה" },
+      { word: "אש", gate: 1, tip: "אומרים אש גדולה, לכן אש נקבה" },
+      { word: "דרך", gate: 1, tip: "אומרים דרך ארוכה, לכן דרך נקבה" },
+      { word: "נעל", gate: 1, tip: "אומרים נעל חדשה, לכן נעל נקבה" },
     ],
   },
 ];
 export const grammarSet = (level: number) => GRAMMAR_SETS[Math.min(level, GRAMMAR_SETS.length - 1)];
 export const grammarRounds = 12;
-/** Twelve words with both gates well represented: six from each side. */
+/** Why a word goes to its tunnel: shown after a mistake. */
+export const grammarWhy = (set: GrammarSet, w: { word: string; gate: 0 | 1; tip?: string }) =>
+  // The tricky words carry the whole sentence ("אומרים לילה טוב, לכן לילה זכר").
+  w.tip && w.tip.includes("לכן") ? w.tip + "." : w.word + ": " + set.gates[w.gate] + (w.tip ? ". " + w.tip + "." : ".");
+/** Twelve different words with both gates well represented: six from each side. */
 export function grammarWords(level: number, rng: Rng) {
   const set = grammarSet(level);
   const a = sample(rng, set.items.filter((i) => i.gate === 0), grammarRounds / 2);

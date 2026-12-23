@@ -1,9 +1,11 @@
 "use client";
-import { useState } from "react";
+import { useEffect, useRef, useState } from "react";
 import { defineGame, type PlayProps } from "../engine/types";
 import { keyDir, useKeys } from "../engine/hooks";
 import { queenAttacks, queenConflict, queensDone, queensRound, type Cell } from "@/lib/games/boards";
+import { unseen } from "@/lib/games/grids";
 import { boardPoints, isButtonKey, isUndoKey, PuzzleBar, useBoards, useHistory, WinBurst } from "./puzzle-kit";
+import "./fix-queens.css";
 
 function Crown({ fixed }: { fixed?: boolean }) {
   return (
@@ -16,7 +18,11 @@ function Crown({ fixed }: { fixed?: boolean }) {
 }
 
 function Play({ api }: PlayProps) {
-  const [board, setBoard] = useState(() => queensRound(api.level, Math.random));
+  const used = useRef(new Set<string>());
+  const deal = () => unseen(() => queensRound(api.level, Math.random), (q) => q.fixed.r + "," + q.fixed.c + ":" + q.solution.join(""), used.current);
+  const [board, setBoard] = useState(deal);
+  const clashTimer = useRef<number | undefined>(undefined);
+  useEffect(() => () => window.clearTimeout(clashTimer.current), []);
   const h = useHistory<Cell[]>(() => []);
   const flow = useBoards(api);
   const [cursor, setCursor] = useState(0);
@@ -41,8 +47,10 @@ function Play({ api }: PlayProps) {
     const enemy = queenConflict(queens, { r, c });
     if (enemy) {
       setClash({ a: enemy, b: { r, c } });
-      api.miss("המלכה בשורה " + (enemy.r + 1) + " מאיימת על המשבצת הזאת");
-      window.setTimeout(() => setClash(null), 1000);
+      const how = enemy.r === r ? "היא באותה שורה" : enemy.c === c ? "היא באותו טור" : "היא באותו אלכסון";
+      api.miss("כאן אי אפשר: המלכה שבשורה " + (enemy.r + 1) + " מאיימת על המשבצת, " + how + ".");
+      window.clearTimeout(clashTimer.current);
+      clashTimer.current = window.setTimeout(() => setClash(null), 1000);
       return;
     }
     api.sfx("pop");
@@ -51,7 +59,7 @@ function Play({ api }: PlayProps) {
     if (queensDone(n, [board.fixed, ...next])) {
       const moves = h.moves + 1;
       flow.solve(boardPoints(moves, n - 1), "כל " + n + " המלכות בטוחות!", { x: 50, y: 50 }, () => {
-        setBoard(queensRound(api.level, Math.random));
+        setBoard(deal());
         h.load([]);
       });
     }
@@ -78,8 +86,8 @@ function Play({ api }: PlayProps) {
 
   return (
     <div className="qn">
-      <p className="ag-prompt pk-prompt">הציבו {n} מלכות כך שאף מלכה לא מאיימת על אחרת</p>
-      <PuzzleBar moves={h.moves} onUndo={h.undo} onRestart={h.restart} canUndo={h.moves > 0}>
+      <p className="ag-prompt pk-prompt">הציבו {n} מלכות שלא מאיימות זו על זו</p>
+      <PuzzleBar moves={h.moves} onUndo={h.undo} onRestart={h.restart} canUndo={h.moves > 0 && !flow.busy}>
         <span className="pk-moves">מלכות <b>{queens.length}</b>/{n}</span>
       </PuzzleBar>
       <div className={"qn-board" + (flow.busy ? " is-solved" : "")} style={{ gridTemplateColumns: `repeat(${n}, 1fr)` }} dir="ltr" role="group" aria-label={"לוח " + n + " על " + n}>
@@ -110,14 +118,14 @@ function Play({ api }: PlayProps) {
 export default defineGame({
   slug: "queens",
   title: "מלכות בטוחות",
-  howTo: "מלכה מאיימת על כל המשבצות בשורה, בטור ובאלכסונים שלה. הציבו מלכה בכל שורה כך שאף מלכה לא נמצאת בטווח של מלכה אחרת. מלכה סגולה אחת כבר קבועה בלוח.",
+  howTo: "מלכה מאיימת על כל המשבצות בשורה, בטור ובאלכסונים שלה. הציבו מלכה בכל שורה כך שאף מלכה לא נמצאת בטווח של מלכה אחרת. מלכה סגולה אחת כבר קבועה בלוח. הצבה על משבצת מאוימת עולה לב; להסיר מלכה מותר תמיד.",
   controls: "הקישו על משבצת כדי להציב או להסיר מלכה. במקלדת: חצים ו־Enter, Z לביטול.",
   levels: [
     { name: "קל", hint: "לוח 4×4 עם סימון מאוימים" },
     { name: "בינוני", hint: "לוח 5×5 עם סימון מאוימים" },
     { name: "מאתגר", hint: "לוח 6×6 בלי סימונים" },
   ],
-  lives: 0,
+  lives: 4,
   rounds: () => 3,
   roundLabel: "לוח",
   theme: ["#3a157a", "#ff5fa2"],

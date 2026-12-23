@@ -1,9 +1,13 @@
 "use client";
-import { useEffect, useState } from "react";
+import { useEffect, useRef, useState } from "react";
 import { defineGame, type PlayProps } from "../engine/types";
+import { toastMs } from "../engine/GameShell";
 import { useCountdown, useKeys } from "../engine/hooks";
-import { BUS_SEATS, busRound, busSeconds, checkBus, type BusRound } from "@/lib/games/ten-bus";
+import { BUS_SEATS, busFact, busRun, busSeconds, busSolutions, busWhy, checkBus, leftOutText, rabbitsText, type BusRound } from "@/lib/games/ten-bus";
 import "./games.css";
+import "./fix-ten-bus.css";
+
+const ROUNDS = 8;
 
 type Phase = "arrive" | "board" | "full" | "leave";
 
@@ -29,7 +33,7 @@ function Bus({ seated, boarded, phase }: { seated: number; boarded: number; phas
       <circle cx="80" cy="132" r="18" fill="#231942" /><circle cx="80" cy="132" r="7" fill="#9a95b5" />
       <circle cx="255" cy="132" r="18" fill="#231942" /><circle cx="255" cy="132" r="7" fill="#9a95b5" />
       {outside > 0 && (
-        <text x="170" y="162" textAnchor="middle" fontSize="15" fontWeight="800" fill="#c2185b">{outside} לא נכנסו!</text>
+        <text x="170" y="162" textAnchor="middle" fontSize="15" fontWeight="800" fill="#c2185b">{leftOutText(outside)}</text>
       )}
     </svg>
   );
@@ -44,7 +48,10 @@ function Group({ n }: { n: number }) {
 }
 
 function Play({ api }: PlayProps) {
-  const [r, setR] = useState<BusRound>(() => busRound(api.level, Math.random));
+  // The buses of the run are dealt in advance, so the same bus does not come twice. A bus that left empty adds one.
+  const [run] = useState<BusRound[]>(() => busRun(api.level, Math.random, ROUNDS + 4));
+  const [step, setStep] = useState(0);
+  const r = run[step % run.length];
   const [chosen, setChosen] = useState<number[]>([]);
   const [phase, setPhase] = useState<Phase>("arrive");
   const [wrong, setWrong] = useState<number[]>([]);
@@ -56,13 +63,12 @@ function Play({ api }: PlayProps) {
     const t = window.setTimeout(() => setPhase("board"), api.reducedMotion ? 50 : 650);
     return () => window.clearTimeout(t);
   }, [phase, api.reducedMotion]);
-  useEffect(() => {
-    api.announce("אוטובוס מספר " + (api.round + 1) + ": יושבים " + r.seated + ". " + (r.pick === 2 ? "בחרו שתי קבוצות שימלאו אותו בדיוק." : "איזו קבוצה תמלא אותו בדיוק?"));
-    // eslint-disable-next-line react-hooks/exhaustive-deps
-  }, [busKey]);
+  const timers = useRef<number[]>([]);
+  useEffect(() => () => { timers.current.forEach((t) => window.clearTimeout(t)); }, []);
+  const later = (fn: () => void, ms: number) => { timers.current.push(window.setTimeout(fn, ms)); };
 
   function nextBus() {
-    setR(busRound(api.level, Math.random));
+    setStep((n) => n + 1);
     setChosen([]);
     setWrong([]);
     setPhase("arrive");
@@ -70,8 +76,13 @@ function Play({ api }: PlayProps) {
   }
 
   const left = useCountdown(busSeconds(api.level), phase === "board" && !api.paused, () => {
-    api.miss("האוטובוס יצא לפני שהתמלא");
-    if (!api.paused) window.setTimeout(nextBus, 500);
+    const answer = busSolutions(r)[0].map((i) => r.groups[i]);
+    const why = "האוטובוס יצא לא מלא. " + busFact(r.seated, answer) + ".";
+    api.miss(why);
+    // The bus drives off, and the next one comes only when the explanation has left the screen.
+    setChosen([]);
+    setPhase("leave");
+    later(nextBus, toastMs(why) + 100);
   }, busKey);
 
   function choose(i: number) {
@@ -85,13 +96,16 @@ function Play({ api }: PlayProps) {
     if (result === "full") {
       setPhase("full");
       api.hit(10 + Math.round(left), { x: 50, y: 30 });
-      window.setTimeout(() => setPhase("leave"), api.reducedMotion ? 300 : 900);
-      window.setTimeout(() => { api.roundDone("האוטובוס מלא ויוצא לדרך!"); nextBus(); }, api.reducedMotion ? 700 : 1600);
+      // The number fact is short and belongs to this bus: the next bus comes only after the banner is gone.
+      const fact = busFact(r.seated, next.map((c) => r.groups[c]));
+      api.announce(fact);
+      later(() => setPhase("leave"), toastMs(fact) - 800);
+      later(() => { api.roundDone(); nextBus(); }, toastMs(fact) + 100);
     } else {
       const total = r.seated + next.reduce((s, c) => s + r.groups[c], 0);
       setWrong(next);
-      api.miss(result === "under" ? "נשארו " + (BUS_SEATS - total) + " מושבים ריקים" : (total - BUS_SEATS) + " נוסעים נשארו בחוץ");
-      window.setTimeout(() => { setWrong([]); setChosen([]); }, 1100);
+      api.miss(busWhy(result, Math.abs(BUS_SEATS - total)));
+      later(() => { setWrong([]); setChosen([]); }, 1100);
     }
   }
 
@@ -109,15 +123,16 @@ function Play({ api }: PlayProps) {
       <div className="tb-road">
         <Bus key={busKey} seated={r.seated} boarded={boarded} phase={phase} />
       </div>
-      <p className="tb-count">יושבים {r.seated} חתולים · מקומות ריקים: ?</p>
-      <div className="ag-choices tb-choices" role="group" aria-label="קבוצות בתחנה">
+      {/* From the medium level the child counts the cats on the bus; the number is not printed. */}
+      <p className="tb-count">{api.level === 0 ? <>יושבים {r.seated} חתולים · מקומות ריקים: ?</> : "ספרו: כמה מושבים ריקים באוטובוס?"}</p>
+      <div className={"ag-choices tb-choices" + (r.groups.length === 4 ? " tb-four" : "")} role="group" aria-label="קבוצות בתחנה">
         {r.groups.map((g, i) => (
           <button
             key={busKey + "-" + i}
             type="button"
             className={"ag-choice tb-choice" + (chosen.includes(i) ? (wrong.includes(i) ? " is-wrong" : phase === "full" || phase === "leave" ? " is-right" : " is-picked") : "")}
             aria-pressed={chosen.includes(i)}
-            aria-label={"קבוצה של " + g + " ארנבים"}
+            aria-label={"קבוצה של " + rabbitsText(g)}
             onClick={() => choose(i)}
           >
             <Group n={g} />
@@ -136,11 +151,11 @@ export default defineGame({
   controls: "הקישו על קבוצה, או לחצו על המקשים 1–4.",
   levels: [
     { name: "קל", hint: "יושבים 5 עד 9, חסרים מעט" },
-    { name: "בינוני", hint: "כל השלמה ל־10, פחות זמן" },
+    { name: "בינוני", hint: "כל השלמה ל־10, סופרים לבד, פחות זמן" },
     { name: "מאתגר", hint: "צריך שתי קבוצות יחד" },
   ],
   lives: 3,
-  rounds: () => 8,
+  rounds: () => ROUNDS,
   roundLabel: "אוטובוס",
   theme: ["#ff8a3d", "#ffc531"],
   Play,

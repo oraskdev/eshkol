@@ -1,0 +1,17 @@
+/* Measures: three equal, full-size answers (the "=" answer is as big as the other two) and a readable question. */
+.me .me-top { align-items: center; padding: 0.4rem 0.5rem 0; }
+.me .me-robot { inline-size: clamp(3.6rem, 17vw, 5rem); }
+.me .me-q { margin: 0; font-size: clamp(1.15rem, 5vw, 1.45rem); line-height: 1.35; }
+.me .me-mid { flex: 1; display: grid; align-content: center; min-block-size: 1rem; }
+.me .me-scale svg { inline-size: min(100% - 1rem, 24rem); margin: 0 auto; }
+.me .me-choices,
+.me .me-choices.is-compare { grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 0.45rem; }
+.me .me-choices .ag-choice { min-block-size: 4.6rem; padding: 0.3rem 0.15rem; font-size: clamp(1.25rem, 5.6vw, 1.6rem); }
+.me .me-measure { display: grid; justify-items: center; gap: 0.05rem; line-height: 1.1; }
+.me .me-measure b { font-size: clamp(1.35rem, 6.2vw, 1.8rem); unicode-bidi: isolate; white-space: nowrap; }
+.me .me-measure small { font-size: clamp(1.15rem, 5vw, 1.3rem); font-weight: 800; white-space: nowrap; }
+.me .me-help { margin: 0 0.5rem 0.7rem; font-size: 0.95rem; line-height: 1.4; }
+/* The shell resets every button with `.arcade button { font: inherit }`, which outranks `.ag-choice` and `.arcade-start`: weight and size are set here again. */
+.me .ag-choice { font-weight: 800; }
+.me .me-pan { font-size: 11px; font-weight: 900; fill: #231942; paint-order: stroke; stroke: #fffdf6; stroke-width: 3px; }
+.me .me-mid > .me-robot { inline-size: min(48%, 32dvh, 12rem); margin: 0 auto; }

@@ -1,12 +1,23 @@
 "use client";
-import { useRef, useState } from "react";
+import { useEffect, useRef, useState } from "react";
 import { defineGame, type PlayProps } from "../engine/types";
 import { keyDir, useKeys, useSwipe } from "../engine/hooks";
 import { pathNext, pathRound, type PathBoard } from "@/lib/games/boards";
+import { unseen } from "@/lib/games/grids";
 import { isButtonKey, isUndoKey, PuzzleBar, useBoards, useHistory, WinBurst } from "./puzzle-kit";
+import "./fix-path-sum.css";
 
 function Play({ api }: PlayProps) {
-  const [p, setP] = useState<PathBoard>(() => pathRound(api.level, Math.random));
+  const used = useRef(new Set<string>());
+  const deal = () => unseen(() => pathRound(api.level, Math.random), (b) => b.cells.join() + ">" + b.target, used.current);
+  const [p, setP] = useState<PathBoard>(deal);
+  const badTimer = useRef<number | undefined>(undefined);
+  useEffect(() => () => window.clearTimeout(badTimer.current), []);
+  const flashBad = (i: number) => {
+    setBad(i);
+    window.clearTimeout(badTimer.current);
+    badTimer.current = window.setTimeout(() => setBad(null), 600);
+  };
   const h = useHistory<number[]>(() => [0]);
   const flow = useBoards(api);
   const [bad, setBad] = useState<number | null>(null);
@@ -22,22 +33,20 @@ function Play({ api }: PlayProps) {
     if (!next.includes(i)) { if (!path.includes(i)) api.announce("זזים רק משבצת אחת ימינה או למטה"); return; }
     const s = sum + p.cells[i];
     if (s > p.target) {
-      setBad(i);
-      window.setTimeout(() => setBad(null), 500);
-      api.miss("הסכום יהיה " + s + ", יותר מ־" + p.target + ". נסו דרך אחרת");
+      flashBad(i);
+      api.miss(sum + " ועוד " + p.cells[i] + " הם " + s + ", יותר מ־" + p.target + ". צריך דרך אחרת.");
       return;
     }
     if (i === end && s !== p.target) {
-      setBad(i);
-      window.setTimeout(() => setBad(null), 500);
-      api.miss("הגעתם לסוף עם " + s + " ולא " + p.target + ". בטלו כמה צעדים ונסו דרך אחרת");
+      flashBad(i);
+      api.miss("בפינה הסכום יוצא " + s + " ולא " + p.target + ". בטלו כמה צעדים, צריך דרך אחרת.");
       return;
     }
     api.sfx("tap");
     h.push([...path, i]);
     if (i === end) {
       flow.solve(30 + p.size * 15, "הגעתם בדיוק ל־" + p.target + "!", { x: 80, y: 80 }, () => {
-        setP(pathRound(api.level, Math.random));
+        setP(deal());
         h.load([0]);
       });
     }
@@ -60,12 +69,12 @@ function Play({ api }: PlayProps) {
   const ar = Math.floor(at / p.size), ac = at % p.size;
   return (
     <div className="ps">
-      <p className="ag-prompt pk-prompt">מהפינה העליונה לפינה התחתונה, רק ימינה או למטה. סכום מדויק: <b className="ps-target">{p.target}</b></p>
-      <PuzzleBar moves={h.moves} onUndo={h.undo} onRestart={h.restart} canUndo={h.moves > 0}>
+      <p className="ag-prompt pk-prompt">לכו ימינה או למטה עד הפינה. סכום מדויק: <b className="ps-target">{p.target}</b></p>
+      <PuzzleBar moves={h.moves} onUndo={h.undo} onRestart={h.restart} canUndo={h.moves > 0 && !flow.busy}>
         <span className={"pk-moves ps-sum" + (sum === p.target ? " is-exact" : "")}>סכום <b>{sum}</b> / {p.target}</span>
       </PuzzleBar>
       <div className="ps-meter" aria-hidden="true"><i style={{ inlineSize: ratio * 100 + "%" }} /></div>
-      <div ref={field} className="ps-grid" dir="ltr" style={{ gridTemplateColumns: `repeat(${p.size}, 1fr)` }} role="group" aria-label="לוח המספרים">
+      <div ref={field} className="ps-grid" dir="ltr" style={{ gridTemplateColumns: `repeat(${p.size}, 1fr)`, "--n": p.size } as React.CSSProperties} role="group" aria-label="לוח המספרים">
         {p.cells.map((v, i) => {
           const on = path.includes(i);
           const can = next.includes(i);
@@ -82,7 +91,8 @@ function Play({ api }: PlayProps) {
             </button>
           );
         })}
-        <span className="ps-ball" style={{ left: ((ac + 0.5) / p.size) * 100 + "%", top: ((ar + 0.5) / p.size) * 100 + "%" }} aria-hidden="true" />
+        {/* The walker carries the running sum, in the corner of its square so the square's own number stays readable. */}
+        <span className={"ps-ball" + (sum === p.target ? " is-exact" : "")} style={{ left: ((ac + 0.2) / p.size) * 100 + "%", top: ((ar + 0.18) / p.size) * 100 + "%" }} aria-hidden="true">{sum}</span>
       </div>
       <div className="ps-pad">
         <button type="button" className="pk-btn" onClick={() => dir("right")} aria-label="צעד ימינה">ימינה →</button>
@@ -96,14 +106,14 @@ function Play({ api }: PlayProps) {
 export default defineGame({
   slug: "path-sum",
   title: "שביל הסכום",
-  howTo: "צאו מהפינה השמאלית העליונה והגיעו לפינה הימנית התחתונה. זזים רק ימינה או למטה, ומחברים את כל המספרים בדרך. הסכום צריך להיות בדיוק המספר המבוקש.",
+  howTo: "צאו מהפינה השמאלית העליונה והגיעו לפינה הימנית התחתונה. זזים רק ימינה או למטה, ומחברים את כל המספרים בדרך. הסכום צריך להיות בדיוק המספר המבוקש. צעד שמביא לסכום שגוי עולה לב, ויש שלושה לבבות: סכום שעובר את המספר המבוקש בדרך, או סכום לא מדויק בפינה. ביטול צעדים אינו עולה דבר.",
   controls: "הקישו על משבצת מוארת, החליקו או השתמשו בחצים ימינה ולמטה. חץ שמאלה או Z מבטלים צעד.",
   levels: [
     { name: "קל", hint: "לוח 3×3 ומספרים עד 5" },
     { name: "בינוני", hint: "לוח 4×4 ומספרים עד 9" },
     { name: "מאתגר", hint: "לוח 5×5, הרבה דרכים" },
   ],
-  lives: 0,
+  lives: 3,
   rounds: () => 3,
   seconds: (l) => [120, 150, 180][l],
   roundLabel: "שביל",

@@ -1,0 +1,9 @@
+/* Last match fixes: the recap of a lost game is easy to read, the table fills the free space, bigger take buttons. */
+.nim .pk-prompt { font-size: clamp(1.1rem, 5vw, 1.35rem); }
+.nim .nim-table { flex: 1 1 auto; align-content: center; max-block-size: 14rem; }
+.nim .nim-log { font-size: 1.05rem; padding-inline: 0.6rem; line-height: 1.4; }
+.nim .nim-log.is-recap { color: #a3195b; font-weight: 800; font-size: 1.1rem; }
+.nim .nim-take .ag-choice { min-block-size: 3.6rem; font-size: clamp(1.2rem, 5.6vw, 1.4rem); }
+/* All take buttons share one row of equal columns, also four of them on a 320px phone. */
+.nim .nim-take { grid-template-columns: none; grid-auto-flow: column; grid-auto-columns: minmax(0, 1fr); gap: 0.4rem; padding-inline: 0.5rem; }
+.nim .nim-take .ag-choice { min-inline-size: 0; padding-inline: 0.15rem; white-space: nowrap; }

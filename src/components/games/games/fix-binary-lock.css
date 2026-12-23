@@ -1,0 +1,13 @@
+/* Binary lock: the timer bar is visible, all the switches sit in one row and use the height of a phone. */
+.bl .ag-bar { align-self: stretch; block-size: 0.6rem; }
+.bl .bl-vault { inline-size: min(78%, 17rem); margin-block: auto 0.2rem; }
+.bl .bl-now { margin: 0.2rem 0.4rem 0; font-size: 1.15rem; text-align: center; }
+.bl .bl-moves { margin: 0 0 auto; font-size: 1rem; font-weight: 700; color: #5b5275; }
+.bl .bl-moves.is-low { color: #c2185b; }
+.bl .bl-switches { flex-wrap: nowrap; align-self: stretch; gap: 0.3rem; padding: 0.6rem 0.4rem 0.8rem; }
+.bl .bl-switch { flex: 1 1 0; min-inline-size: 0; max-inline-size: 4.6rem; inline-size: auto; block-size: 7rem; align-items: center; padding: 0.5rem 0.1rem; }
+.bl .bl-lever { inline-size: 1.5rem; block-size: 3.4rem; }
+.bl .bl-lever::after { block-size: 1.2rem; }
+.bl .bl-switch.is-on .bl-lever::after { inset-block-end: 2.05rem; }
+.bl .bl-switch b { font-size: 1.45rem; line-height: 1.2; }
+.bl .bl-switches.is-shown .bl-switch.is-on { box-shadow: 0 0 0 3px #ffc531; }

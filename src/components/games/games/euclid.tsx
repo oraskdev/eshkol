@@ -1,35 +1,46 @@
 "use client";
-import { useState } from "react";
+import { useEffect, useRef, useState } from "react";
 import { defineGame, type PlayProps } from "../engine/types";
 import { useKeys } from "../engine/hooks";
-import { euclidCut, euclidRound, euclidSteps, gcd } from "@/lib/games/number-puzzles";
-import { boardPoints, isButtonKey, PuzzleBar, useBoards, WinBurst } from "./puzzle-kit";
+import { euclidCut, euclidFit, euclidRound, gcd, gcdChoices } from "@/lib/games/number-puzzles";
+import { isButtonKey, useBoards, WinBurst } from "./puzzle-kit";
+import "./fix-euclid.css";
 
 type Rect = { x: number; y: number; w: number; h: number };
 type Sq = { x: number; y: number; s: number; step: number };
 const HUES = ["#ff5fa2", "#35b8ff", "#2fcf6f", "#ff8a3d", "#7c3aed", "#ffc531"];
 
 function Play({ api }: PlayProps) {
-  const [pair, setPair] = useState(() => euclidRound(api.level, Math.random));
+  const used = useRef(new Set<string>());
+  const [pair, setPair] = useState(() => euclidRound(api.level, Math.random, used.current));
   const [rect, setRect] = useState<Rect>({ x: 0, y: 0, w: pair.a, h: pair.b });
   const [squares, setSquares] = useState<Sq[]>([]);
   const [moves, setMoves] = useState(0);
   const [bad, setBad] = useState<number | null>(null);
+  // Set once the whole rectangle is cut: the answers for "what is the greatest common divisor".
+  const [choices, setChoices] = useState<number[] | null>(null);
+  const [status, setStatus] = useState("");
   const flow = useBoards(api);
-  const done = flow.busy;
+  const badTimer = useRef<number | undefined>(undefined);
+  useEffect(() => () => window.clearTimeout(badTimer.current), []);
+  const done = choices !== null;
   const long = Math.max(rect.w, rect.h), short = Math.min(rect.w, rect.h);
-  const par = euclidSteps(pair.a, pair.b);
+  const g = gcd(pair.a, pair.b);
+
+  function wrong(k: number, text: string) {
+    setBad(k);
+    window.clearTimeout(badTimer.current);
+    badTimer.current = window.setTimeout(() => setBad(null), 450);
+    api.miss(text + ".");
+  }
 
   function cut(k: number) {
-    if (api.paused || flow.busy) return;
-    const r = euclidCut(rect.w, rect.h, k);
-    if (!r) {
-      setBad(k);
-      window.setTimeout(() => setBad(null), 450);
-      api.miss("ב־" + long + " נכנסים רק " + Math.floor(long / short) + " ריבועים של " + short);
-      return;
-    }
-    api.sfx("pop");
+    if (api.paused || flow.busy || done) return;
+    const fit = euclidFit(rect.w, rect.h);
+    // Only the cut that removes every whole square is right: one square at a time is not a way through.
+    if (k > fit) return wrong(k, fit === 1 ? "ב־" + long + " נכנס רק ריבוע אחד של " + short + ", לא " + k : "ב־" + long + " נכנסים רק " + fit + " ריבועים של " + short + ", לא " + k);
+    if (k < fit) return wrong(k, "ב־" + long + " נכנסים " + fit + " ריבועים של " + short + ", לא " + k);
+    const r = euclidCut(rect.w, rect.h, k)!;
     const horizontal = rect.w >= rect.h;
     const add: Sq[] = Array.from({ length: k }, (_, j) => ({
       x: horizontal ? rect.x + j * short : rect.x,
@@ -37,70 +48,95 @@ function Play({ api }: PlayProps) {
       s: short,
       step: moves,
     }));
-    const m = moves + 1;
-    setMoves(m);
+    setMoves(moves + 1);
+    setSquares([...squares, ...add]);
+    api.hit(10, { x: 50, y: 20 });
     if (r.done) {
-      setSquares([...squares, ...add]);
       setRect({ x: 0, y: 0, w: 0, h: 0 });
-      const g = gcd(pair.a, pair.b);
-      api.announce("המלבן התחלק כולו לריבועים של " + g + ". המחלק המשותף הגדול של " + pair.a + " ו־" + pair.b + " הוא " + g);
-      flow.solve(boardPoints(m, par, 60), "המחלק המשותף הגדול הוא " + g, { x: 50, y: 40 }, () => {
-        const p = euclidRound(api.level, Math.random);
-        setPair(p);
-        setRect({ x: 0, y: 0, w: p.a, h: p.b });
-        setSquares([]);
-        setMoves(0);
-      });
+      setChoices(gcdChoices(pair.a, pair.b, Math.random));
+      setStatus("המלבן התחלק כולו לריבועים שווים של " + short + ". מהו המחלק המשותף הגדול של " + pair.a + " ו־" + pair.b + "?");
       return;
     }
-    setSquares([...squares, ...add]);
     setRect(horizontal ? { x: rect.x + k * short, y: rect.y, w: r.w, h: r.h } : { x: rect.x, y: rect.y + k * short, w: r.w, h: r.h });
-    api.announce("נשאר מלבן של " + r.w + " על " + r.h);
+    setStatus("נשאר מלבן של " + r.w + " על " + r.h);
+  }
+
+  function answer(v: number) {
+    if (api.paused || flow.busy || !choices) return;
+    if (v !== g) {
+      const off = pair.a % v ? pair.a : pair.b % v ? pair.b : 0;
+      return wrong(v, off ? off + " לא מתחלק ב־" + v + ". המחלק המשותף הוא צלע הריבוע הירוק" : v + " מחלק את שניהם, אבל יש גדול ממנו: צלע הריבוע הירוק");
+    }
+    flow.solve(40, "המחלק המשותף הגדול של " + pair.a + " ו־" + pair.b + " הוא " + g + ", צלע הריבוע האחרון", { x: 50, y: 40 }, () => {
+      const p = euclidRound(api.level, Math.random, used.current);
+      setPair(p);
+      setRect({ x: 0, y: 0, w: p.a, h: p.b });
+      setSquares([]);
+      setMoves(0);
+      setChoices(null);
+      setStatus("");
+    });
   }
 
   useKeys((e) => {
     if (isButtonKey(e)) return;
     const k = Number(e.key);
-    if (k >= 1 && k <= 5) { e.preventDefault(); cut(k); }
+    if (choices) { if (k >= 1 && k <= choices.length) { e.preventDefault(); answer(choices[k - 1]); } }
+    else if (k >= 1 && k <= 5) { e.preventDefault(); cut(k); }
   }, !api.paused);
 
-  const scale = Math.min(300 / pair.a, 190 / pair.b);
+  const scale = Math.min(284 / pair.a, 190 / pair.b);
   const W = pair.a * scale, H = pair.b * scale;
-  const g = gcd(pair.a, pair.b);
   const lastStep = squares.length ? squares[squares.length - 1].step : -1;
+  // The sides are written outside the picture, under it and to its right. What is left always touches
+  // the right and the bottom edge, so the two numbers can never land on each other or on a square.
+  const dim = done ? { x: pair.a - g, y: pair.b - g, w: g, h: g } : rect;
+  const ink = done ? "#1d7a4f" : "#4f1ba8";
+  const bx0 = dim.x * scale, bx1 = (dim.x + dim.w) * scale, by0 = dim.y * scale, by1 = (dim.y + dim.h) * scale;
 
   return (
     <div className="eu">
-      <p className="ag-prompt pk-prompt">חתכו מהמלבן ריבועים גדולים ככל האפשר עד שלא נשאר כלום</p>
-      <PuzzleBar moves={moves} par={par} parLabel="אפשר ב־">
+      <p className="ag-prompt pk-prompt">חתכו את המלבן לריבועים עד שלא נשאר כלום</p>
+      <div className="pk-bar">
         <span className="pk-moves">מלבן <b dir="ltr">{pair.a}×{pair.b}</b></span>
-      </PuzzleBar>
+        <span className="pk-moves">חיתוכים <b>{moves}</b></span>
+      </div>
       <div className="eu-field">
-        <svg viewBox={`-8 -8 ${W + 16} ${H + 16}`} role="img" aria-label={done ? "המלבן חולק לריבועים" : "נשאר מלבן של " + rect.w + " על " + rect.h} direction="ltr">
+        <svg viewBox={`-8 -8 ${W + 54} ${H + 36}`} role="img" aria-label={done ? "המלבן חולק כולו לריבועים. הריבועים האחרונים בגודל " + g + " על " + g : "נשאר מלבן של " + rect.w + " על " + rect.h} direction="ltr">
           <rect x="0" y="0" width={W} height={H} fill="#f6f1ff" stroke="#3a157a" strokeWidth="2" />
           {squares.map((q, i) => {
             const finalSq = done && q.step === lastStep;
             return (
               <g key={i} className={"eu-sq" + (q.step === lastStep ? " is-new" : "")} style={{ animationDelay: (i % 6) * 0.05 + "s" }}>
                 <rect x={q.x * scale} y={q.y * scale} width={q.s * scale} height={q.s * scale} fill={finalSq ? "#2fcf6f" : HUES[q.step % HUES.length]} fillOpacity={finalSq ? 0.9 : 0.55} stroke="#fff" strokeWidth="2" />
-                {q.s * scale > 26 && <text x={(q.x + q.s / 2) * scale} y={(q.y + q.s / 2) * scale + 5} textAnchor="middle" fontSize={Math.min(18, q.s * scale * 0.4)} fontWeight="900" fill="#231942">{q.s}</text>}
+                {q.s * scale > 26 && <text x={(q.x + q.s / 2) * scale} y={(q.y + q.s / 2) * scale + 6} textAnchor="middle" fontSize={Math.min(20, q.s * scale * 0.45)} fontWeight="900" fill="#231942">{q.s}</text>}
               </g>
             );
           })}
-          {!done && rect.w > 0 && (
-            <g>
-              <rect x={rect.x * scale} y={rect.y * scale} width={rect.w * scale} height={rect.h * scale} fill="#fff" stroke="#7c3aed" strokeWidth="3" strokeDasharray="6 4" className="eu-rest" />
-              <text x={(rect.x + rect.w / 2) * scale} y={rect.y * scale + 16} textAnchor="middle" fontSize="13" fontWeight="800" fill="#4f1ba8">{rect.w}</text>
-              <text x={rect.x * scale + 6} y={(rect.y + rect.h / 2) * scale + 4} fontSize="13" fontWeight="800" fill="#4f1ba8">{rect.h}</text>
+          {!done && rect.w > 0 && <rect x={bx0} y={by0} width={bx1 - bx0} height={by1 - by0} fill="#fff" stroke="#7c3aed" strokeWidth="3" strokeDasharray="6 4" className="eu-rest" />}
+          {dim.w > 0 && (
+            <g className="eu-dim" stroke={ink} strokeWidth="2" fill={ink}>
+              <path d={`M${bx0} ${H + 8}H${bx1}M${bx0} ${H + 4}v8M${bx1} ${H + 4}v8M${W + 8} ${by0}V${by1}M${W + 4} ${by0}h8M${W + 4} ${by1}h8`} fill="none" />
+              <text x={Math.min((bx0 + bx1) / 2, W - 4)} y={H + 26} textAnchor="middle" fontSize="16" fontWeight="900" stroke="none">{dim.w}</text>
+              <text x={W + 15} y={Math.max(8, (by0 + by1) / 2 + 6)} fontSize="16" fontWeight="900" stroke="none">{dim.h}</text>
             </g>
           )}
         </svg>
       </div>
-      {done ? (
-        <p className="eu-answer">המחלק המשותף הגדול של {pair.a} ו־{pair.b} הוא <b>{g}</b></p>
+      {choices ? (
+        <>
+          <p className="eu-ask">כל המלבן התחלק לריבועים ירוקים שווים. מהו המחלק המשותף הגדול של <b>{pair.a}</b> ו־<b>{pair.b}</b>?</p>
+          <div className="eu-cuts is-pick" role="group" aria-label="המחלק המשותף הגדול">
+            {choices.map((v, i) => (
+              <button key={v} type="button" className={"ag-choice" + (bad === v ? " is-wrong" : "") + (flow.busy && v === g ? " is-right" : "")} onClick={() => answer(v)} aria-label={v + " (מקש " + (i + 1) + ")"}>
+                {v}
+              </button>
+            ))}
+          </div>
+        </>
       ) : (
         <>
-          <p className="eu-ask">כמה ריבועים של <b>{short}</b> לחתוך מהצלע של <b>{long}</b>?</p>
+          <p className="eu-ask">כמה ריבועים של <b>{short}</b> נכנסים בצלע של <b>{long}</b>?</p>
           <div className="eu-cuts" role="group" aria-label="מספר ריבועים לחיתוך">
             {[1, 2, 3, 4, 5].map((k) => (
               <button key={k} type="button" className={"ag-choice" + (bad === k ? " is-wrong" : "")} onClick={() => cut(k)} aria-label={"לחתוך " + k + " ריבועים"}>
@@ -110,6 +146,7 @@ function Play({ api }: PlayProps) {
           </div>
         </>
       )}
+      <p className="arcade-sr" role="status" aria-live="polite">{status}</p>
       <WinBurst show={flow.busy} text={"מחלק משותף: " + g} />
     </div>
   );
@@ -118,8 +155,8 @@ function Play({ api }: PlayProps) {
 export default defineGame({
   slug: "euclid",
   title: "מרוץ המחלק המשותף",
-  howTo: "בכל תור חותכים מהמלבן ריבועים שהצלע שלהם היא הצלע הקצרה. כשהמלבן מתחלק כולו לריבועים שווים, הצלע שלהם היא המחלק המשותף הגדול של שני המספרים. כמה שיותר ריבועים בחיתוך אחד, פחות תורות.",
-  controls: "הקישו על מספר הריבועים לחיתוך, או לחצו על המקשים 1–5.",
+  howTo: "בכל תור חותכים מהמלבן את כל הריבועים השלמים שנכנסים בו: הצלע שלהם היא הצלע הקצרה. עונים כמה ריבועים נכנסים. כשהמלבן מתחלק כולו לריבועים שווים, הצלע שלהם היא המחלק המשותף הגדול של שני המספרים, ובוחרים אותו.",
+  controls: "הקישו על מספר הריבועים שנכנסים, ובסוף על המחלק המשותף. במקלדת: המקשים 1–5.",
   levels: [
     { name: "קל", hint: "צלעות עד 24" },
     { name: "בינוני", hint: "צלעות עד 60" },

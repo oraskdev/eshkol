@@ -1,0 +1,8 @@
+/* Peg jump: the wooden triangle is 28% wider than the board of holes, so the board is narrow enough for the
+   wood to stay inside a 349px stage, and it starts low enough for the tip to clear the undo and restart buttons. */
+.pj .pj-board.is-triangle { inline-size: min(calc((100% - 1rem) / 1.28), 20rem); margin-block: 2.6rem 1.2rem; }
+/* A row of seven holes: each hole is a full finger target. */
+.pj .pj-board.is-line .pj-hole { inline-size: clamp(2.2rem, 13.8%, 3.6rem); }
+.pj .pj-hole.is-nope { animation: fix-pj-nope 0.35s; outline: 3px solid #ff5fa2; outline-offset: 2px; }
+/* The hole is centred with `translate`, so its shake has to keep that offset. */
+@keyframes fix-pj-nope { 25% { translate: calc(-50% - 5px) -50%; } 75% { translate: calc(-50% + 5px) -50%; } }

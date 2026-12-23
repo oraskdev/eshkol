@@ -2,8 +2,9 @@
 import { useEffect, useRef, useState } from "react";
 import { defineGame, type PlayProps } from "../engine/types";
 import { useKeys } from "../engine/hooks";
-import { nimReply, nimRound } from "@/lib/games/number-puzzles";
+import { nimMistake, nimReply, nimRound } from "@/lib/games/number-puzzles";
 import { isButtonKey, useBoards, WinBurst } from "./puzzle-kit";
+import "./fix-parity-nim.css";
 
 type Turn = "you" | "rival" | "over";
 
@@ -17,7 +18,10 @@ function Match({ state }: { state: "" | "hover" | "you" | "rival" }) {
 }
 
 function Play({ api }: PlayProps) {
-  const [game, setGame] = useState(() => nimRound(api.level, Math.random));
+  const used = useRef(new Set<string>());
+  const [game, setGame] = useState(() => nimRound(api.level, Math.random, used.current));
+  // The player's turns in this game, for the recap when the rival wins.
+  const turns = useRef<{ before: number; took: number }[]>([]);
   const [pile, setPile] = useState(game.pile);
   const [turn, setTurn] = useState<Turn>("you");
   const [hover, setHover] = useState(0);
@@ -28,7 +32,8 @@ function Play({ api }: PlayProps) {
   useEffect(() => () => window.clearTimeout(timer.current), []);
 
   function newGame() {
-    const g = nimRound(api.level, Math.random);
+    const g = nimRound(api.level, Math.random, used.current);
+    turns.current = [];
     setGame(g);
     setPile(g.pile);
     setTurn("you");
@@ -38,6 +43,7 @@ function Play({ api }: PlayProps) {
   function take(n: number) {
     if (api.paused || flow.busy || turn !== "you" || n < 1 || n > Math.min(game.take, pile)) return;
     api.sfx("pop");
+    turns.current.push({ before: pile, took: n });
     setHover(0);
     setLeaving({ n, who: "you" });
     setTurn("rival");
@@ -59,13 +65,21 @@ function Play({ api }: PlayProps) {
           setLeaving(null);
           const after = left - r;
           setPile(after);
-          setLog("היריב לקח " + r + ". נשארו " + after + ".");
-          api.announce("היריב לקח " + r + ". נשארו " + after + " גפרורים. תורכם");
           if (after === 0) {
+            // One line on why the rival could win: the turn where a winning take was missed.
+            const slip = nimMistake(turns.current, game.take);
+            const why = !slip ? "נסו להשאיר לו מספר שמתחלק ב־" + (game.take + 1)
+              : slip.best === slip.before ? "כשהיו " + slip.before + " גפרורים אפשר היה לקחת את כולם ולנצח"
+              : "כשהיו " + slip.before + " כדאי היה לקחת " + slip.best + " ולהשאיר " + (slip.before - slip.best) + ", שמתחלק ב־" + (game.take + 1);
             setTurn("over");
-            api.miss("היריב לקח את הגפרור האחרון. משחק חדש!");
-            timer.current = window.setTimeout(newGame, 1400);
-          } else setTurn("you");
+            setLog("היריב לקח " + r + " וניצח. " + why + ".");
+            api.miss("היריב ניצח. " + why + ".");
+            // Time to read the recap before the next game is dealt.
+            timer.current = window.setTimeout(newGame, 4200);
+          } else {
+            setLog("היריב לקח " + r + ". נשארו " + after + ". תורכם!");
+            setTurn("you");
+          }
         }, api.reducedMotion ? 100 : 550);
       }, api.reducedMotion ? 150 : 700);
     }, api.reducedMotion ? 100 : 450);
@@ -95,7 +109,7 @@ function Play({ api }: PlayProps) {
       <div className="nim-table" dir="ltr" aria-label={"על השולחן " + pile + " גפרורים"} role="img">
         {Array.from({ length: shown }, (_, i) => <Match key={i} state={state(i)} />)}
       </div>
-      <p className="nim-log" aria-hidden="true">{log || "\u00a0"}</p>
+      <p className={"nim-log" + (turn === "over" && pile === 0 && !flow.busy ? " is-recap" : "")} role="status" aria-live="polite">{log || "\u00a0"}</p>
       <div className="nim-take" role="group" aria-label="כמה לקחת">
         {Array.from({ length: game.take }, (_, i) => i + 1).map((n) => (
           <button
@@ -126,7 +140,7 @@ export default defineGame({
   howTo: "משחקים נגד יריב ממוחשב. בכל תור לוקחים גפרור אחד או כמה, עד המספר המותר. מי שלוקח את הגפרור האחרון מנצח. גלו את המספרים שכדאי להשאיר ליריב.",
   controls: "הקישו על כמה גפרורים לקחת, או לחצו על מקשי המספרים.",
   levels: [
-    { name: "קל", hint: "7 עד 10 גפרורים, לוקחים 1–2" },
+    { name: "קל", hint: "5 עד 13 גפרורים, לוקחים 1–2" },
     { name: "בינוני", hint: "עד 20 גפרורים, לוקחים 1–3" },
     { name: "מאתגר", hint: "עד 30 גפרורים, 1–4, יריב חכם" },
   ],

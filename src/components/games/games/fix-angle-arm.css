@@ -1,0 +1,14 @@
+/* Angles: the naming level is a 2x2 grid of answers under a big turned angle; the cannon levels show the balloons before the shot. */
+.aa .aa-field { flex: 1; display: grid; align-content: center; padding: 0.4rem 0.5rem 0; }
+.aa .aa-field svg { inline-size: 100%; max-inline-size: 30rem; }
+.aa .aa-field.is-name svg { inline-size: min(100%, 21rem, max(46dvh, 13rem)); cursor: default; touch-action: manipulation; }
+.aa .aa-size { paint-order: stroke; stroke: #fff; stroke-width: 4px; }
+.aa .aa-kinds { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+.aa .aa-kinds .ag-choice { min-block-size: 3.6rem; font-size: 1.5rem; }
+.aa .aa-controls { gap: 0.5rem; padding: 0.5rem 0.5rem 0.9rem; flex-wrap: nowrap; }
+.aa .aa-controls .ag-choice { min-inline-size: 3.8rem; min-block-size: 3.4rem; font-size: 1.3rem; }
+.aa .aa-read { min-inline-size: 3.6rem; }
+.aa .aa-fire { min-block-size: 3.4rem; padding-inline: 1rem; }
+/* The shell resets every button with `.arcade button { font: inherit }`, which outranks `.ag-choice` and `.arcade-start`: weight and size are set here again. */
+.aa .ag-choice, .aa .arcade-start { font-weight: 800; }
+.aa .aa-fire { font-size: 1.35rem; }

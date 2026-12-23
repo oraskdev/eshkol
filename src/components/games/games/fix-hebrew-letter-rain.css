@@ -1,0 +1,12 @@
+/* hebrew-letter-rain: the sky fills the screen, bigger drops, and a row that counts caught and fallen drops. */
+.lr { display: flex; flex-direction: column; }
+.lr .lr-sky { flex: 1 1 18rem; }
+.lr .lr-card { margin-block-start: 0.4rem; padding-block: 0.3rem; }
+.lr .lr-card small { font-size: 0.95rem; color: #4a4263; }
+.lr .lr-marks { display: flex; justify-content: center; gap: 0.9rem; }
+.lr .lr-marks .lr-dots { align-items: center; }
+.lr .lr-card .lr-marks small { font-size: 0.85rem; font-weight: 700; }
+.lr .lr-slips i.is-on { background: #e0245e; }
+.lr .lr-drop { min-inline-size: 3.25rem; min-block-size: 3.25rem; }
+.lr .lr-drop svg { display: block; inline-size: clamp(3.25rem, 16vw, 4rem); block-size: auto; }
+.lr .lr-drop b { font-size: clamp(1.7rem, 8vw, 2.2rem); }

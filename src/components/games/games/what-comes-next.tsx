@@ -1,9 +1,12 @@
 "use client";
-import { useMemo, useRef, useState } from "react";
+import { useEffect, useMemo, useRef, useState } from "react";
 import { defineGame, type PlayProps } from "../engine/types";
 import { useCountdown, useKeys } from "../engine/hooks";
-import { RULE_HINTS, sameCard, sequenceRound, sequenceSeconds, type SeqCard, type SeqIcon, type Sequence } from "@/lib/games/early";
+import { RULE_HINTS, sameCard, SEQ_CHOICES, sequenceRun, sequenceSeconds, type SeqCard, type SeqIcon, type Sequence } from "@/lib/games/early";
 import "./new-games.css";
+import "./fix-what-comes-next.css";
+
+const ROUNDS = 10;
 
 const COLORS = ["#ff5fa2", "#35b8ff", "#2fbf5f", "#ff8a3d", "#7c3aed"];
 const SCALE = [0.55, 0.75, 0.95, 1.18];
@@ -14,6 +17,8 @@ function Item({ icon, color, size, turn }: { icon: SeqIcon; color: string; size:
     <g transform={`scale(${s}) rotate(${turn})`}>
       {icon === "dot" && <circle r="9" fill={color} stroke="#231942" strokeWidth="1.5" />}
       {icon === "arrow" && <path d="M0 -12 10 -1H4v12h-8V-1h-6Z" fill={color} stroke="#231942" strokeWidth="1.5" strokeLinejoin="round" />}
+      {icon === "star" && <path d="m0-13 3.8 8 8.7 1-6.4 6 1.7 8.7L0 6.4l-7.8 4.3 1.7-8.7-6.4-6 8.7-1Z" fill={color} stroke="#231942" strokeWidth="1.4" strokeLinejoin="round" />}
+      {icon === "heart" && <path d="M0 11-10 0a6 6 0 0 1 10-6.5A6 6 0 0 1 10 0Z" fill={color} stroke="#231942" strokeWidth="1.4" strokeLinejoin="round" />}
       {icon === "flower" && (
         <g>
           {[0, 72, 144, 216, 288].map((a) => <ellipse key={a} cx="0" cy="-8" rx="5" ry="8" fill={color} transform={`rotate(${a})`} />)}
@@ -24,9 +29,9 @@ function Item({ icon, color, size, turn }: { icon: SeqIcon; color: string; size:
   );
 }
 
-const RADIUS: Record<SeqIcon, number> = { dot: 9, arrow: 12, flower: 16 };
+const RADIUS: Record<SeqIcon, number> = { dot: 9, arrow: 12, flower: 16, star: 13.5, heart: 12 };
 const layout = (n: number) => {
-  const cols = n <= 1 ? 1 : n <= 4 ? 2 : n <= 6 ? 3 : 4;
+  const cols = n <= 1 ? 1 : n <= 4 ? 2 : n <= 9 ? 3 : 4;
   const rows = Math.ceil(n / cols);
   return { cols, rows, cell: 64 / Math.max(cols, rows) };
 };
@@ -52,27 +57,39 @@ export function SeqPicture({ card, icon, color, fit }: { card: SeqCard; icon: Se
   );
 }
 
+const ICON_NAMES: Record<SeqIcon, string> = { dot: "עיגולים", arrow: "חצים", flower: "פרחים", star: "כוכבים", heart: "לבבות" };
 const describe = (c: SeqCard, icon: SeqIcon) =>
-  c.count + " " + (icon === "arrow" ? "חצים" : icon === "flower" ? "פרחים" : "עיגולים") + ", גודל " + (c.size + 1) + (icon === "arrow" ? ", מסובב " + c.turn + " מעלות" : "");
+  c.count + " " + ICON_NAMES[icon] + ", גודל " + (c.size + 1) + (icon === "arrow" ? ", מסובב " + c.turn + " מעלות" : "");
 
 function Play({ api }: PlayProps) {
-  const [q, setQ] = useState<Sequence>(() => sequenceRound(api.level, Math.random));
+  // Every puzzle of a run is different. Mistakes can add a few puzzles, so the run is a little longer than the level.
+  const [run] = useState<Sequence[]>(() => sequenceRun(api.level, Math.random, ROUNDS + 4));
+  const [step, setStep] = useState(0);
+  const q = run[step % run.length];
   const [picked, setPicked] = useState<number | null>(null);
+  const [reveal, setReveal] = useState(false);
   const [key, setKey] = useState(0);
   const lock = useRef(false);
+  const told = useRef(new Set<string>());
+  const timers = useRef<number[]>([]);
+  useEffect(() => () => { timers.current.forEach((t) => window.clearTimeout(t)); }, []);
+  const later = (fn: () => void, ms: number) => { timers.current.push(window.setTimeout(fn, ms)); };
   const color = COLORS[q.color];
   const fit = useMemo(() => sequenceFit([...q.cards, ...q.choices], q.icon), [q]);
 
   function next() {
-    setQ((p) => sequenceRound(api.level, Math.random, p.rule));
+    setStep((n) => n + 1);
     setPicked(null);
+    setReveal(false);
     lock.current = false;
     setKey((k) => k + 1);
   }
   const left = useCountdown(sequenceSeconds(api.level), !api.paused && !lock.current, () => {
     lock.current = true;
-    api.miss("הזמן עבר. " + RULE_HINTS[q.rule]);
-    window.setTimeout(next, 900);
+    // The missing card is shown, so the rule can be seen before the next puzzle.
+    setReveal(true);
+    api.miss("הזמן עבר. " + RULE_HINTS[q.rule] + ".");
+    later(next, 2400);
   }, key);
 
   function choose(i: number) {
@@ -81,20 +98,21 @@ function Play({ api }: PlayProps) {
     if (sameCard(q.choices[i], q.answer)) {
       lock.current = true;
       api.sfx("pop");
-      api.hit(10 + Math.round(left), { x: 50, y: 30 });
-      api.announce("נכון! " + RULE_HINTS[q.rule]);
-      window.setTimeout(() => { api.roundDone(); next(); }, api.reducedMotion ? 350 : 900);
+      api.hit(10 + Math.round(left), { x: 50, y: 52 });
+      // The rule is put into words the first time it is solved.
+      if (!told.current.has(q.rule)) { told.current.add(q.rule); api.announce("נכון! " + RULE_HINTS[q.rule] + "."); }
+      later(() => { api.roundDone(); next(); }, api.reducedMotion ? 350 : 900);
     } else {
-      api.miss("לא זה. רמז: " + RULE_HINTS[q.rule]);
-      window.setTimeout(() => setPicked(null), 700);
+      api.miss("לא זה. רמז: " + RULE_HINTS[q.rule] + ".");
+      later(() => setPicked(null), 700);
     }
   }
   useKeys((e) => {
     const i = Number(e.key) - 1;
-    if (i >= 0 && i < 3) { e.preventDefault(); choose(i); }
+    if (i >= 0 && i < SEQ_CHOICES) { e.preventDefault(); choose(i); }
   }, !api.paused);
 
-  const solved = lock.current && picked !== null && sameCard(q.choices[picked], q.answer);
+  const solved = reveal || (lock.current && picked !== null && sameCard(q.choices[picked], q.answer));
   return (
     <div className="wn">
       <p className="ag-prompt">מה בא אחר כך?</p>
@@ -121,7 +139,7 @@ function Play({ api }: PlayProps) {
           <button
             key={key + "-" + i}
             type="button"
-            className={"ag-choice" + (picked === i ? (sameCard(c, q.answer) ? " is-right" : " is-wrong") : "")}
+            className={"ag-choice" + (picked === i ? (sameCard(c, q.answer) ? " is-right" : " is-wrong") : reveal && sameCard(c, q.answer) ? " is-right" : "")}
             onClick={() => choose(i)}
             aria-label={"תשובה " + (i + 1) + ": " + describe(c, q.icon)}
           >
@@ -137,14 +155,14 @@ export default defineGame({
   slug: "what-comes-next",
   title: "מה בא אחר כך?",
   howTo: "הזחל אוסף כרטיסים לפי חוק. הסתכלו מה משתנה מכרטיס לכרטיס ובחרו את הכרטיס הבא, לפני שהזמן נגמר.",
-  controls: "הקישו על התשובה. במקלדת: 1, 2 או 3.",
+  controls: "הקישו על התשובה. במקלדת: 1, 2, 3 או 4.",
   levels: [
-    { name: "קל", hint: "עוד אחד בכל פעם, גדל או קטן" },
+    { name: "קל", hint: "אחד יותר, אחד פחות, גדל או קטן" },
     { name: "בינוני", hint: "סיבובים וספירה לאחור" },
     { name: "מאתגר", hint: "קפיצות של שניים ושני חוקים יחד" },
   ],
   lives: 3,
-  rounds: () => 10,
+  rounds: () => ROUNDS,
   roundLabel: "סדרה",
   theme: ["#2fbf5f", "#35b8ff"],
   Play,

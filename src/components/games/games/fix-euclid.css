@@ -1,0 +1,9 @@
+/* Euclid's rectangle fixes: a bigger question, bigger answer buttons and a picture that leaves room for both. */
+.eu .pk-prompt { font-size: clamp(1.1rem, 5vw, 1.35rem); }
+.eu .eu-field svg { max-block-size: min(16rem, 40dvh); margin-inline: auto; }
+.eu .eu-ask { font-size: clamp(1.15rem, 5.2vw, 1.3rem); line-height: 1.4; }
+.eu .eu-ask b { font-size: 1.15em; color: #4f1ba8; }
+.eu .eu-field { flex: 1 1 auto; display: grid; align-content: center; }
+.eu .eu-cuts { padding-block-end: 0.9rem; }
+.eu .eu-cuts.is-pick { grid-template-columns: repeat(4, 1fr); }
+.eu .eu-cuts .ag-choice { min-block-size: 3.5rem; font-size: 1.6rem; }

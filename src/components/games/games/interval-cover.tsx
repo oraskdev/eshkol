@@ -1,35 +1,36 @@
 "use client";
-import { useState } from "react";
+import { useEffect, useRef, useState } from "react";
 import { defineGame, type PlayProps } from "../engine/types";
 import { keyDir, useKeys } from "../engine/hooks";
-import { coverCounts, coverRound, type Cover, type Segment } from "@/lib/games/number-puzzles";
+import { coverCounts, coverRound, coverShelf, type Cover } from "@/lib/games/number-puzzles";
 import { isButtonKey, useBoards, WinBurst } from "./puzzle-kit";
+import "./fix-interval-cover.css";
 
 const HUES = ["#ff5fa2", "#35b8ff", "#2fcf6f", "#ff8a3d", "#7c3aed", "#ffc531", "#14b8a6", "#e53935", "#6366f1", "#a3e635", "#f472b6"];
 
-/** Greedy rows so pieces on the shelf never overlap each other. */
-function shelfRows(pieces: Segment[]): number[] {
-  const ends: number[] = [];
-  const order = pieces.map((p, i) => i).sort((x, y) => pieces[x].a - pieces[y].a);
-  const row = Array(pieces.length).fill(0);
-  for (const i of order) {
-    let r = ends.findIndex((e) => e < pieces[i].a);
-    if (r < 0) { r = ends.length; ends.push(0); }
-    ends[r] = pieces[i].b;
-    row[i] = r;
-  }
-  return row;
+type Board = { c: Cover; rows: number[] };
+
+/** A new line with its shelf. The shelf is shuffled so that the exact cover is never one row read from left to right. */
+function deal(level: number, used: Set<string>): Board {
+  const c = coverRound(level, Math.random, used);
+  return { c, rows: coverShelf(c, Math.random) };
 }
 
 function Play({ api }: PlayProps) {
-  const [c, setC] = useState<Cover>(() => coverRound(api.level, Math.random));
+  const used = useRef(new Set<string>());
+  const [board, setBoard] = useState<Board>(() => deal(api.level, used.current));
+  const { c, rows } = board;
   const [on, setOn] = useState<boolean[]>(() => c.pieces.map(() => false));
   const [bad, setBad] = useState<number | null>(null);
+  const [warn, setWarn] = useState("");
   const [cursor, setCursor] = useState(0);
   const [moves, setMoves] = useState(0);
   const flow = useBoards(api);
+  // Pieces that already cost a heart on this line: trying the same blocked piece again is free.
+  const blamed = useRef(new Set<number>());
+  const badTimer = useRef<number | undefined>(undefined);
+  useEffect(() => () => window.clearTimeout(badTimer.current), []);
   const counts = coverCounts(c.n, c.pieces, on);
-  const rows = shelfRows(c.pieces);
   const nRows = Math.max(...rows) + 1;
   const covered = counts.filter((x) => x === 1).length;
   const w = 100 / c.n;
@@ -41,23 +42,35 @@ function Play({ api }: PlayProps) {
     const next = on.slice();
     next[i] = !on[i];
     if (next[i]) {
-      const clash = counts.slice(p.a - 1, p.b).some((x) => x > 0);
-      if (clash) {
+      const block = c.pieces.find((q, j) => on[j] && q.a <= p.b && p.a <= q.b);
+      if (block) {
+        // The piece bounces back. Ranges are written in words: a dash between numbers flips in Hebrew text.
+        const name = (q: { a: number; b: number }) => (q.a === q.b ? "המקטע של " + q.a : "המקטע מ־" + q.a + " עד " + q.b);
+        const text = name(p) + " עולה על " + name(block) + " שכבר על הישר";
         setBad(i);
-        window.setTimeout(() => setBad(null), 450);
-        api.miss("המקטע " + p.a + "–" + p.b + " עולה על משבצת שכבר מכוסה");
+        setWarn(text + ". הרימו אחד מהם או בחרו מקטע אחר.");
+        window.clearTimeout(badTimer.current);
+        badTimer.current = window.setTimeout(() => setBad(null), 450);
+        if (blamed.current.has(i)) api.sfx("bad");
+        else {
+          blamed.current.add(i);
+          api.miss(text + ".");
+        }
         return;
       }
       api.sfx("pop");
     } else api.sfx("tap");
+    setWarn("");
     setOn(next);
     setMoves((m) => m + 1);
     const nc = coverCounts(c.n, c.pieces, next);
     if (nc.every((x) => x === 1)) {
       flow.solve(30 + c.n * 3 - Math.max(0, moves + 1 - c.solution.length) * 3, "הישר מכוסה בדיוק פעם אחת!", { x: 50, y: 70 }, () => {
-        const nc2 = coverRound(api.level, Math.random);
-        setC(nc2);
-        setOn(nc2.pieces.map(() => false));
+        const nb = deal(api.level, used.current);
+        blamed.current.clear();
+        setBoard(nb);
+        setOn(nb.c.pieces.map(() => false));
+        setWarn("");
         setMoves(0);
         setCursor(0);
       });
@@ -97,10 +110,10 @@ function Play({ api }: PlayProps) {
   };
 
   return (
-    <div className="ic">
+    <div className={"ic is-n" + c.n}>
       <p className="ag-prompt pk-prompt">כסו כל משבצת מ־1 עד {c.n} בדיוק פעם אחת</p>
       <div className="pk-bar"><span className="pk-moves">מכוסות <b>{covered}</b>/{c.n}</span><span className="pk-moves">מהלכים <b>{moves}</b></span></div>
-      <div className="ic-area" dir="ltr">
+      <div className="ic-area" dir="ltr" style={{ "--n": c.n } as React.CSSProperties}>
         <div className="ic-shelf" style={{ blockSize: nRows * 3.1 + "rem" }}>
           {c.pieces.map((_, i) => piece(i, false))}
         </div>
@@ -111,7 +124,7 @@ function Play({ api }: PlayProps) {
           {c.pieces.map((_, i) => (on[i] ? piece(i, true) : null))}
         </div>
       </div>
-      <p className="pk-hint">הקישו על מקטע כדי להוריד אותו אל הישר, ועל מקטע שעל הישר כדי להרים אותו. מקטעים לא יכולים לעלות זה על זה.</p>
+      <p className={"pk-hint" + (warn ? " is-warn" : "")} aria-live="polite">{warn || "הקישו על מקטע כדי להניח אותו על הישר או להרים אותו. מקטעים לא יכולים לעלות זה על זה."}</p>
       <WinBurst show={flow.busy} text="כיסוי מושלם!" />
     </div>
   );

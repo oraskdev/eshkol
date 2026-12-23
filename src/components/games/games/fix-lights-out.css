@@ -1,0 +1,5 @@
+/* Lights: the count of presses lives in the bar (a chip that never wraps), with undo and restart next to it. */
+.lo .lo-grid { padding-block: 0.7rem 0.6rem; }
+.lo .lo-left { margin: 0 0.6rem 0.7rem; font-size: 1rem; line-height: 1.5; }
+.lo .lo-left b { font-size: 1.2rem; color: #ffc531; }
+.lo .lo-par { white-space: nowrap; }

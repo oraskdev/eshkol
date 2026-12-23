@@ -1,0 +1,35 @@
+/* Elevator: a scrolling building with finger-sized floors. A tap chooses a floor, the big button sends the lift. */
+.en { --en-row: 2.9rem; }
+.en .en-task { padding-inline: 0.3rem; }
+.en .en-task .ag-prompt { font-size: clamp(1.15rem, 5vw, 1.45rem); line-height: 1.3; }
+.en .en-expr { margin: 0.25rem 0 0; font-size: clamp(1.7rem, 8vw, 2.2rem); line-height: 1.15; unicode-bidi: isolate; white-space: nowrap; }
+.en .en-body { flex: 1 1 0; min-block-size: auto; display: grid; grid-template-columns: minmax(0, 1fr) clamp(7rem, 33vw, 8.5rem); grid-template-rows: minmax(min-content, 1fr); gap: 0.45rem; padding: 0.45rem; align-items: stretch; justify-content: stretch; }
+/* The shaft takes the height that is left; the building scrolls inside it. */
+.en .en-shaft { position: relative; min-block-size: 20rem; border-radius: 0.7rem; overflow: hidden; box-shadow: 0 0 0 2px #231942; }
+.en .en-building { position: absolute; inset: 0; display: block; block-size: auto; padding: 0; border-radius: 0; overflow-x: hidden; overflow-y: auto; overscroll-behavior: contain; -webkit-overflow-scrolling: touch; touch-action: pan-y; background: #8b5a2b; }
+.en .en-floors { position: relative; display: grid; grid-auto-rows: var(--en-row); padding-inline-start: 3.1rem; background: linear-gradient(#bfe3ff 0 calc(var(--en-row) * 10), #8b5a2b 0); }
+/* The lift shaft beside the floors. */
+.en .en-floors::before { content: ""; position: absolute; inset-block: 0; inset-inline-start: 0; inline-size: 3.1rem; background: repeating-linear-gradient(#3a2a55 0 2px, #4b3a6b 2px var(--en-row)); }
+.en .en-floor { display: flex; align-items: center; justify-content: center; gap: 0.4rem; min-block-size: 0; padding: 0; border: 0; border-block-end: 2px solid rgb(35 25 66 / 0.25); background: rgb(255 255 255 / 0.6); color: #231942; font-size: 1.45rem; font-weight: 900; line-height: 1; touch-action: pan-y; }
+.en .en-floor small { font-size: 0.9rem; font-weight: 800; }
+.en .en-floor.is-under { background: rgb(255 240 220 / 0.16); color: #fff; }
+.en .en-floor.is-ground { background: #2fbf5f; color: #fff; }
+.en .en-floor.is-sel { outline: 0; background: #ffc531; color: #231942; box-shadow: inset 0 0 0 3px #231942; }
+.en .en-floor.is-answer { background: #1f9d55; color: #fff; box-shadow: inset 0 0 0 3px #fff; animation: arcade-bump 0.4s; }
+.en .en-car { position: absolute; inset-inline-start: 0.25rem; inline-size: 2.6rem; block-size: var(--en-row); translate: none; display: grid; place-items: center; padding-block: 0.15rem; transition: top 0.8s cubic-bezier(0.4, 0, 0.3, 1); pointer-events: none; z-index: 2; }
+.en .en-car svg { block-size: 100%; inline-size: auto; max-inline-size: 100%; }
+.en .en-panel { display: flex; flex-direction: column; align-items: stretch; justify-content: flex-end; gap: 0.45rem; min-inline-size: 0; }
+.en .en-help { margin: 0 0 auto; padding: 0.4rem 0.3rem; border-radius: 0.8rem; background: rgb(255 255 255 / 0.85); font-size: 1rem; line-height: 1.35; font-weight: 700; color: #3a157a; text-align: center; }
+.en .en-help p { margin: 0; }
+.en .en-help p + p { margin-block-start: 0.35rem; padding-block-start: 0.35rem; border-block-start: 1px dashed #b9a6e6; }
+.en .en-help span[dir="ltr"] { display: inline-block; font-size: 1.15rem; font-weight: 900; color: #231942; white-space: nowrap; }
+.en .en-pick { margin: 0; font-size: 1rem; white-space: nowrap; font-weight: 800; color: #3a157a; text-align: center; line-height: 1.2; }
+.en .en-display { min-inline-size: 0; padding: 0.35rem 0.4rem; border-radius: 0.7rem; background: #231942; color: #ffc531; font: 900 2.1rem/1.1 ui-monospace, monospace; text-align: center; unicode-bidi: isolate; }
+.en .en-panel .ag-choice { inline-size: 100%; min-block-size: clamp(2.9rem, 9dvh, 3.4rem); font-size: 1.6rem; }
+.en .en-go { inline-size: 100%; min-block-size: clamp(3.3rem, 10.5dvh, 4rem); padding-inline: 0.4rem; font-size: 1.6rem; justify-self: stretch; }
+@media (min-width: 761px) {
+  .en .en-body { grid-template-columns: minmax(0, 20rem) 11rem; justify-content: center; }
+  .en .en-shaft { min-block-size: 26rem; }
+}
+/* The shell resets every button with `.arcade button { font: inherit }`, which outranks `.ag-choice` and `.arcade-start`: weight and size are set here again. */
+.en .ag-choice, .en .arcade-start { font-weight: 800; }

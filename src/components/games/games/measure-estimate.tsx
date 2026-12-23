@@ -1,9 +1,11 @@
 "use client";
-import { useRef, useState } from "react";
+import { useEffect, useRef, useState } from "react";
 import { defineGame, type PlayProps } from "../engine/types";
+import { toastMs } from "../engine/GameShell";
 import { useCountdown, useKeys } from "../engine/hooks";
 import { estimateKey, estimateQuestion, estimateSeconds, type EstimateQuestion } from "@/lib/games/measures";
 import "./new-games.css";
+import "./fix-measure-estimate.css";
 
 type Side = "left" | "right" | "equal";
 const SIDE_TEXT: Record<Side, string> = { left: "השמאלי", right: "הימני", equal: "שניהם שווים" };
@@ -22,7 +24,17 @@ function Robot({ mood }: { mood: "think" | "yes" | "no" }) {
   );
 }
 
+/** "1,000 מ׳" as a number over its unit, so three answers fit side by side on a phone. */
+function Measure({ text }: { text: string }) {
+  const [n, ...unit] = text.split(" ");
+  return <span className="me-measure"><b dir="ltr">{n}</b><small>{unit.join(" ")}</small></span>;
+}
+
 function Play({ api }: PlayProps) {
+  const used = useRef(new Set<string>());
+  const timers = useRef<number[]>([]);
+  const later = (fn: () => void, ms: number) => { timers.current.push(window.setTimeout(fn, ms)); };
+  useEffect(() => () => timers.current.forEach((id) => window.clearTimeout(id)), []);
   const [q, setQ] = useState<EstimateQuestion>(() => estimateQuestion(api.level, Math.random));
   const [picked, setPicked] = useState<string | null>(null);
   const [mood, setMood] = useState<"think" | "yes" | "no">("think");
@@ -33,33 +45,35 @@ function Play({ api }: PlayProps) {
   const answer = q.answer;
 
   function next() {
-    setQ((p) => estimateQuestion(api.level, Math.random, estimateKey(p)));
+    used.current.add(estimateKey(q));
+    setQ(estimateQuestion(api.level, Math.random, estimateKey(q), used.current));
     setPicked(null);
     setMood("think");
     lock.current = false;
     setKey((k) => k + 1);
   }
-  const explain = () => (q.kind === "pick" ? "התשובה הסבירה: " + q.answer : q.left + " לעומת " + q.right + ": " + (q.answer === "equal" ? "שווים" : "הכבד או הארוך הוא " + (q.answer === "left" ? q.left : q.right)));
   const left = useCountdown(secs, !api.paused && !lock.current, () => {
     lock.current = true;
     setMood("no");
     setPicked(answer);
-    api.miss("הזמן עבר. " + explain());
-    window.setTimeout(next, 1300);
+    api.miss("הזמן עבר. " + q.why);
+    // The next question waits until the explanation has left the screen: it covers the question.
+    later(next, toastMs("הזמן עבר. " + q.why) + 300);
   }, key);
 
   function choose(v: string) {
     if (api.paused || lock.current) return;
+    lock.current = true;
     setPicked(v);
     if (v === answer) {
-      lock.current = true;
       setMood("yes");
-      api.hit(10 + Math.round(left), { x: 50, y: 40 });
-      window.setTimeout(() => { api.roundDone(); next(); }, api.reducedMotion ? 400 : 1000);
+      api.hit(10 + Math.round(left), { x: 50, y: 46 });
+      later(() => { api.roundDone(); next(); }, api.reducedMotion ? 400 : 1000);
     } else {
+      // The right answer lights up with its reason and the next question comes: a second guess is never rewarded.
       setMood("no");
-      api.miss("לא סביר. " + (q.kind === "compare" ? "המירו לאותה יחידה והשוו" : "חשבו על הגודל במציאות"));
-      window.setTimeout(() => { setPicked((p) => (p === v ? null : p)); setMood("think"); }, 800);
+      api.miss(q.why);
+      later(next, toastMs(q.why) + 300);
     }
   }
   useKeys((e) => {
@@ -70,40 +84,48 @@ function Play({ api }: PlayProps) {
     if (q.kind === "compare" && e.key === "=") { e.preventDefault(); choose("equal"); }
   }, !api.paused);
 
-  const tilt = q.kind === "compare" && lock.current ? (q.answer === "left" ? -12 : q.answer === "right" ? 12 : 0) : 0;
+  const done = picked !== null;
+  const tilt = q.kind === "compare" && done ? (q.answer === "left" ? -12 : q.answer === "right" ? 12 : 0) : 0;
   return (
     <div className="me">
       <div className="me-top">
-        <Robot mood={mood} />
+        {q.kind === "compare" && <Robot mood={mood} />}
         <p className="ag-prompt me-q">{q.prompt}</p>
       </div>
       <div className="ag-bar" aria-hidden="true"><i style={{ inlineSize: (left / secs) * 100 + "%" }} /></div>
-      {q.kind === "compare" && (
-        <div className="me-scale" dir="ltr" aria-hidden="true">
-          <svg viewBox="0 0 200 90">
-            <path d="M100 30v52M80 86h40" stroke="#5b5275" strokeWidth="5" strokeLinecap="round" />
-            <g className="me-beam" style={{ transform: `rotate(${tilt}deg)` }}>
-              <rect x="14" y="26" width="172" height="7" rx="3" fill="#7c3aed" />
-              <path d="M30 30 18 52h24ZM170 30l-12 22h24Z" fill="none" stroke="#5b5275" strokeWidth="2" />
-              <rect x="6" y="50" width="48" height="8" rx="4" fill="#ffc531" />
-              <rect x="146" y="50" width="48" height="8" rx="4" fill="#ffc531" />
-            </g>
-            <circle cx="100" cy="30" r="6" fill="#ffc531" stroke="#231942" strokeWidth="2" />
-          </svg>
-        </div>
-      )}
+      <div className="me-mid">
+        {/* The robot asks the estimating questions from the middle of the screen; in a comparison the scale stands there. */}
+        {q.kind === "pick" && <Robot mood={mood} />}
+        {q.kind === "compare" && (
+          <div className="me-scale" dir="ltr" aria-hidden="true">
+            <svg viewBox="-8 0 216 96">
+              <path d="M100 30v52M80 86h40" stroke="#5b5275" strokeWidth="5" strokeLinecap="round" />
+              <g className="me-beam" style={{ transform: `rotate(${tilt}deg)` }}>
+                <rect x="14" y="26" width="172" height="7" rx="3" fill="#7c3aed" />
+                <path d="M30 30 18 52h24ZM170 30l-12 22h24Z" fill="none" stroke="#5b5275" strokeWidth="2" />
+                <rect x="6" y="50" width="48" height="8" rx="4" fill="#ffc531" />
+                <rect x="146" y="50" width="48" height="8" rx="4" fill="#ffc531" />
+                {/* The two measures hang under the pans, clear of the hanger lines; the beam tilts to the larger one only after the answer. */}
+                <text className="me-pan" x="30" y="71" textAnchor="middle" direction="rtl">{q.left}</text>
+                <text className="me-pan" x="170" y="71" textAnchor="middle" direction="rtl">{q.right}</text>
+              </g>
+              <circle cx="100" cy="30" r="6" fill="#ffc531" stroke="#231942" strokeWidth="2" />
+            </svg>
+          </div>
+        )}
+      </div>
       <div className={"ag-choices me-choices" + (q.kind === "compare" ? " is-compare" : "")} key={key} dir={q.kind === "compare" ? "ltr" : undefined}>
         {(q.kind === "compare" ? (["left", "equal", "right"] as Side[]) : options).map((v) => {
-          const label = q.kind === "compare" ? (v === "left" ? q.left : v === "right" ? q.right : "=") : v;
+          const label = q.kind === "compare" ? (v === "left" ? q.left : v === "right" ? q.right : "שווים") : v;
           return (
             <button
               key={v}
               type="button"
-              className={"ag-choice" + (picked === v ? (v === answer ? " is-right" : " is-wrong") : "")}
+              className={"ag-choice" + (done && v === answer ? " is-right" : picked === v ? " is-wrong" : "")}
               onClick={() => choose(v)}
               aria-label={q.kind === "compare" ? (v === "equal" ? "שניהם שווים (=)" : label + " (" + SIDE_TEXT[v as Side] + ")") : label + " (מקש " + (options.indexOf(v) + 1) + ")"}
             >
-              <span dir="rtl">{label}</span>
+              {q.kind === "compare" && v !== "equal" ? <Measure text={label} /> : q.kind === "compare" ? <span className="me-measure" dir="rtl"><b>=</b><small>שווים</small></span> : /\d/.test(label) ? <Measure text={label} /> : <span dir="rtl">{label}</span>}
             </button>
           );
         })}

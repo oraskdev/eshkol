@@ -1,0 +1,26 @@
+/* Halving search fixes: every board fits the width of a phone with nothing clipped, numbers sized to
+   their tiles, and on the 100 board a chosen tile with a big dig button. */
+.nb2 .pk-prompt { font-size: clamp(1.1rem, 5vw, 1.35rem); }
+.nb2 .nb2-clue { font-size: 1.15rem; line-height: 1.35; }
+.nb2 .nb2-grid { inline-size: min(calc(100% - 0.4rem), 30rem); }
+/* A tile takes its size from the column, never the other way round, so a row can not grow past the frame. */
+.nb2 .nb2-tile { min-block-size: 0; min-inline-size: 0; }
+.nb2 .nb2-grid.is-c5 .nb2-tile { font-size: 1.6rem; }
+.nb2 .nb2-grid.is-c7 { gap: 2px; padding: 4px; }
+.nb2 .nb2-grid.is-c7 .nb2-tile { font-size: 1.3rem; }
+/* The 100 board: digits as large as a tile allows, 15px or more. Only "100" has three digits, so it alone is set smaller and tighter. */
+.nb2 .nb2-grid.is-c10 { gap: 2px; padding: 2px; border-radius: 0.7rem; }
+.nb2 .nb2-grid.is-c10 .nb2-tile { font-size: clamp(1.05rem, 5.3vw, 1.2rem); font-weight: 800; line-height: 1; border-radius: 0.35rem; }
+.nb2 .nb2-grid.is-c10 .nb2-tile[data-n="100"] { font-size: clamp(0.94rem, 4.7vw, 1.06rem); letter-spacing: -0.06em; }
+.nb2 .nb2-tile.is-chosen { background: #ffe28a; box-shadow: 0 0 0 3px #7c3aed; transform: scale(1.18); z-index: 2; }
+.nb2 .nb2-dig { align-self: center; min-inline-size: min(80%, 16rem); margin: 0.5rem auto 0.6rem; }
+/* The ring of a chosen tile in an edge column stays inside the stage. */
+.nb2 .nb2-grid.is-c10 .nb2-tile.is-chosen { transform: scale(1.12); }
+/* Short phones (320x568): less air around the 100 board, so the shell does not have to shrink the board and its digits. */
+@media (max-height: 620px) {
+  .nb2.is-big .pk-prompt { margin-block-start: 0.25rem; padding: 0.35rem 0.4rem; max-inline-size: calc(100% - 0.4rem); }
+  .nb2.is-big .pk-bar { padding-block-start: 0.25rem; }
+  .nb2.is-big .nb2-clue { margin-block-start: 0.25rem; line-height: 1.25; }
+  .nb2.is-big .nb2-grid { margin-block-start: 0.3rem; }
+  .nb2.is-big .nb2-dig { margin-block: 0.3rem; }
+}

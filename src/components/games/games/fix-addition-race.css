@@ -1,0 +1,12 @@
+/* Race: the track on top, a big question in the middle, big answer buttons at the bottom of the phone screen. */
+.ar .ar-lane { block-size: 3.6rem; }
+.ar .ar-car { top: 50%; translate: 0 -50%; inline-size: clamp(3.2rem, 15%, 4.6rem); }
+.ar .ar-streak { display: flex; align-items: center; justify-content: center; gap: 0.35rem; margin: 0; font-size: 0.95rem; font-weight: 700; color: #5b5275; }
+.ar .ar-streak i { inline-size: 0.9rem; block-size: 0.9rem; border-radius: 50%; background: #ebe0ff; }
+.ar .ar-streak i.is-on { background: #ffc531; box-shadow: 0 0 0 2px #d99a00; }
+.ar .ar-streak span { margin-inline-start: 0.3rem; }
+.ar .ar-streak.is-turbo { color: #1d7a4f; }
+.ar .ar-q { margin-block: auto 0.4rem; font-size: clamp(2rem, 10vw, 3rem); padding: 0.6rem 1.4rem; unicode-bidi: isolate; }
+.ar .ar-answer { color: #1d7a4f; }
+.ar .ag-choices { grid-template-columns: repeat(3, minmax(0, 1fr)); padding-block-start: 0.8rem; }
+.ar .ag-choice { min-height: 4.6rem; font-size: clamp(1.7rem, 8vw, 2.3rem); }

@@ -1,0 +1,15 @@
+/* Line laser: the grid leaves room for the equation and the knobs on a short phone. */
+.ll .ll-field { inline-size: min(calc(100% - 0.6rem), 26rem, max(42dvh, 14rem)); }
+.ll .ll-eq { margin: 0.2rem 0 0; font-size: 1.5rem; line-height: 1.3; unicode-bidi: isolate; }
+/* Two knobs fit side by side on a 320px phone, with the fire button full width under them. */
+.ll .ll-controls { gap: 0.4rem; padding: 0.4rem 0.5rem 0.7rem; }
+.ll .ll-knob { gap: 0.15rem; padding: 0.15rem 0.2rem 0.25rem; }
+.ll .ll-knob small { font-size: 0.95rem; line-height: 1.35; }
+.ll .ll-knob .ag-choice { inline-size: 2.75rem; min-block-size: 2.75rem; font-size: 1.5rem; }
+.ll .ll-knob b { min-inline-size: 2.5rem; font-size: 1.2rem; unicode-bidi: isolate; white-space: nowrap; }
+.ll .ll-controls .arcade-start { flex: 1 1 8rem; min-block-size: 3rem; padding-block: 0.4rem; }
+/* The shell resets every button with `.arcade button { font: inherit }`, which outranks `.ag-choice` and `.arcade-start`: weight and size are set here again. */
+.ll .ag-choice, .ll .arcade-start { font-weight: 800; }
+.ll .ll-controls .arcade-start { font-size: 1.35rem; }
+/* After a wrong answer the confirm button sleeps until the answer is changed. */
+.ll .ll-controls .arcade-start:disabled { opacity: 0.45; box-shadow: none; transform: none; cursor: default; }

@@ -1,4 +1,4 @@
-// Coding and ordering puzzles: robot programs, turtle drawing, adjacent-swap sorting
+// Coding and ordering puzzles: robot programs, turtle drawing, sorting by swaps
 // and doing tasks in an order that respects their dependencies.
 import { int, pick, shuffle, type Rng } from "./rng";
 
@@ -71,10 +71,11 @@ export function robotPar(b: Omit<Robot, "par" | "limit">): number {
   return -1;
 }
 
+// The longest program is 14 commands (par + slack), which is two rows of seven slots on a phone.
 const ROBOT_SHAPES = [
   { size: 5, walls: 4, batteries: 0, par: [4, 8], slack: 3 },
   { size: 6, walls: 7, batteries: 1, par: [7, 12], slack: 2 },
-  { size: 6, walls: 8, batteries: 2, par: [10, 15], slack: 1 },
+  { size: 6, walls: 8, batteries: 2, par: [9, 13], slack: 1 },
 ];
 
 export function robotRound(level: number, rng: Rng): Robot {
@@ -89,6 +90,16 @@ export function robotRound(level: number, rng: Rng): Robot {
     if (par < s.par[0] || par > s.par[1]) continue;
     return { size: s.size, walls, start, dir, goal, batteries, par, limit: par + s.slack };
   }
+}
+
+/** What went wrong in a run that did not win, in words for the player; "" for a winning run. */
+export function robotFault(b: Robot, program: Cmd[]): string {
+  const { frames, crash } = runRobot(b, program);
+  if (crash >= 0) return "בום! בפקודה " + (crash + 1) + " הרובוט נתקע בקיר";
+  const last = frames[frames.length - 1];
+  if (robotWon(b, last)) return "";
+  if (last.got.length < b.batteries.length) return b.batteries.length - last.got.length === 1 ? "הרובוט לא אסף סוללה אחת" : "הרובוט לא אסף את כל הסוללות";
+  return "התוכנית נגמרה והרובוט עוד לא על הדגל";
 }
 
 /* ───────────── Turtle drawing ───────────── */
@@ -111,18 +122,63 @@ export function unitSteps(corners: Pt[]): Pt[] {
   return out;
 }
 
-function gridOutline(corners: Pt[], name: string): Outline {
-  const points = unitSteps(corners);
+/**
+ * `corners` go clockwise on the screen (only right turns on a rectangle). With `flip` the turtle walks
+ * the same outline the other way round, so it needs left turns instead.
+ */
+function gridOutline(corners: Pt[], name: string, flip = false): Outline {
+  const points = unitSteps(flip ? [corners[0], ...corners.slice(1).reverse()] : corners);
   // One step per unit edge, plus one turn at every corner except the starting one.
   return { points, turn: 90, par: points.length + corners.length - 1, name };
 }
 
-export function turtleRound(level: number, rng: Rng): Outline {
-  if (level === 0) {
-    const w = int(rng, 1, 3), h = int(rng, 1, 3);
-    return gridOutline([[0, 0], [w, 0], [w, h], [0, h]], w === h ? "ריבוע" : "מלבן");
+/** Turn angles offered on the hardest level. Every corner of every shape there needs exactly one of them. */
+export const TURN_CHOICES = [45, 60, 90, 120, 135];
+
+const R2 = Math.SQRT2;
+/** Each side as [length, right turn after it]. `start` fixes the first heading so the shape stands upright. */
+type Walk = { name: string; sides: [number, number][]; start?: number };
+/** Every corner is the same turn: one decision for the whole shape. */
+export const REGULAR_WALKS: Walk[] = [
+  { name: "משולש שווה צלעות", sides: [[1, 120], [1, 120], [1, 120]] },
+  { name: "ריבוע", sides: [[1, 90], [1, 90], [1, 90], [1, 90]] },
+  { name: "משושה משוכלל", sides: [[1, 60], [1, 60], [1, 60], [1, 60], [1, 60], [1, 60]] },
+  { name: "מתומן משוכלל", sides: [[1, 45], [1, 45], [1, 45], [1, 45], [1, 45], [1, 45], [1, 45], [1, 45]] },
+];
+/** Corners with different turns: the angle has to be read off the outline at each corner. */
+export const MIXED_WALKS: Walk[] = [
+  { name: "טרפז", sides: [[2, 120], [1, 60], [1, 60], [1, 120]] },
+  { name: "מעוין", sides: [[1, 60], [1, 120], [1, 60], [1, 120]] },
+  { name: "מקבילית", sides: [[2, 45], [1, 135], [2, 45], [1, 135]] },
+  { name: "משולש ישר זווית", sides: [[1, 90], [1, 135], [R2, 135]] },
+  { name: "טרפז ישר זווית", sides: [[2, 90], [1, 90], [1, 45], [R2, 135]] },
+  { name: "בית", sides: [[2, 90], [1, 45], [R2, 90], [R2, 45], [1, 90]], start: 180 },
+];
+
+function walkOutline(w: Walk, start: number): Outline {
+  const points: Pt[] = [[0, 0]];
+  let heading = start;
+  for (const [len, turn] of w.sides.slice(0, -1)) {
+    const [x, y] = points[points.length - 1];
+    const a = (heading * Math.PI) / 180;
+    points.push([x + Math.cos(a) * len, y + Math.sin(a) * len]);
+    heading += turn;
   }
-  if (level === 1) {
+  const turns = new Set(w.sides.map((s) => s[1]));
+  return { points, turn: turns.size === 1 ? w.sides[0][1] : 0, par: w.sides.length * 2 - 1, name: w.name };
+}
+
+/**
+ * `opts.flip` picks the walking direction on the grid levels (random when left out); `opts.round` is the
+ * number of the drawing on the hardest level: the first is a regular polygon, the rest mix their angles.
+ */
+export function turtleRound(level: number, rng: Rng, opts: { flip?: boolean; round?: number } = {}): Outline {
+  if (level < 2) {
+    const flip = opts.flip ?? rng() < 0.5;
+    if (level === 0) {
+      const w = int(rng, 1, 3), h = int(rng, 1, 3);
+      return gridOutline([[0, 0], [w, 0], [w, h], [0, h]], w === h ? "ריבוע" : "מלבן", flip);
+    }
     const w = int(rng, 2, 4), h = int(rng, 2, 4);
     const cw = int(rng, 1, w - 1), ch = int(rng, 1, h - 1);
     const shapes: Pt[][] = [
@@ -130,52 +186,96 @@ export function turtleRound(level: number, rng: Rng): Outline {
       [[0, 0], [cw, 0], [cw, ch], [w, ch], [w, h], [0, h]],
     ];
     if (w >= 3) shapes.push([[0, 0], [1, 0], [1, ch], [w - 1, ch], [w - 1, 0], [w, 0], [w, h], [0, h]]);
-    return gridOutline(pick(rng, shapes), "צורה במשבצות");
+    return gridOutline(pick(rng, shapes), "צורה במשבצות", flip);
   }
-  const sides = pick(rng, [3, 4, 5, 6, 8]);
-  const turn = 360 / sides;
-  const start = pick(rng, [0, 90, 180, 270]);
-  const points: Pt[] = [[0, 0]];
-  for (let i = 1; i < sides; i++) {
-    const [x, y] = points[i - 1];
-    const a = ((start + (i - 1) * turn) * Math.PI) / 180;
-    points.push([x + Math.cos(a), y + Math.sin(a)]);
-  }
-  const name = { 3: "משולש שווה צלעות", 4: "ריבוע", 5: "מחומש משוכלל", 6: "משושה משוכלל", 8: "מתומן משוכלל" }[sides]!;
-  return { points, turn, par: sides * 2 - 1, name };
+  const w = pick(rng, opts.round === 0 ? REGULAR_WALKS : opts.round === undefined ? [...REGULAR_WALKS, ...MIXED_WALKS] : MIXED_WALKS);
+  return walkOutline(w, w.start ?? pick(rng, [0, 90, 180, 270]));
 }
+
+/** True when the outline runs clockwise on the screen, so its outer corners are right turns. */
+export function outlineClockwise(o: Outline) {
+  let area = 0;
+  o.points.forEach(([x, y], i) => {
+    const [nx, ny] = o.points[(i + 1) % o.points.length];
+    area += x * ny - nx * y;
+  });
+  return area > 0;
+}
+
+/**
+ * Names one drawing, so a level never asks for the same one twice. The same outline walked the other
+ * way round, or from another corner, has the same name.
+ */
+export const outlineKey = (o: Outline) => o.name + ":" + o.points.map((p) => p.map((v) => Math.round(v * 100)).join(",")).sort().join(";");
 
 /** Heading in degrees (screen coordinates, 0 = right, 90 = down) of outline edge i. */
 export const edgeHeading = (o: Outline, i: number) => headingOf(o.points[i], o.points[(i + 1) % o.points.length]);
 
 export const sameHeading = (a: number, b: number) => Math.abs((((a - b) % 360) + 540) % 360 - 180) < 1;
 
-/** Turn angles offered for a regular polygon: the right one and near misses. */
-export const TURN_CHOICES = [45, 60, 72, 90, 120];
 
-/* ───────────── Adjacent-swap sorting ───────────── */
+/* ───────────── Sorting by swapping any two cars ───────────── */
 
-export const inversions = (a: number[]) => {
-  let n = 0;
-  for (let i = 0; i < a.length; i++) for (let j = i + 1; j < a.length; j++) if (a[i] > a[j]) n++;
-  return n;
+/** For each place in the train, whether the car standing there is already in its final place. */
+export const carsHome = (cars: number[]) => {
+  const order = [...cars].sort((a, b) => a - b);
+  return cars.map((v, i) => v === order[i]);
 };
 
+/**
+ * The fewest swaps of any two cars that sort the train: the number of cars minus the number of cycles of
+ * the arrangement (a car in its final place is a cycle of its own). A swap inside one cycle brings the
+ * train one swap closer; a swap between two cycles pushes it one swap away, so careless swaps cost moves.
+ */
+export function sortPar(cars: number[]): number {
+  const order = [...cars].sort((a, b) => a - b);
+  const seen = cars.map(() => false);
+  let cycles = 0;
+  for (let i = 0; i < cars.length; i++) {
+    if (seen[i]) continue;
+    cycles++;
+    for (let j = i; !seen[j]; j = order.indexOf(cars[j])) seen[j] = true;
+  }
+  return cars.length - cycles;
+}
+
+// At most six cars: on a 360px phone that keeps every car at least 44px wide. `par` is the range of fewest swaps.
 export const sortShape = (level: number) =>
-  [{ cars: 4, max: 9, inv: [2, 4] }, { cars: 6, max: 20, inv: [5, 9] }, { cars: 7, max: 99, inv: [9, 15] }][Math.min(level, 2)];
+  [{ cars: 4, min: 1, max: 9, par: [2, 3] }, { cars: 5, min: 1, max: 20, par: [3, 4] }, { cars: 6, min: 10, max: 99, par: [4, 5] }][Math.min(level, 2)];
 
 export function sortRound(level: number, rng: Rng): number[] {
   const s = sortShape(level);
   for (;;) {
     const set = new Set<number>();
-    while (set.size < s.cars) set.add(int(rng, 1, s.max));
+    while (set.size < s.cars) set.add(int(rng, s.min, s.max));
     const cars = shuffle(rng, [...set]);
-    const inv = inversions(cars);
-    if (inv >= s.inv[0] && inv <= s.inv[1]) return cars;
+    const par = sortPar(cars);
+    if (par >= s.par[0] && par <= s.par[1]) return cars;
   }
 }
 
 export const isSorted = (a: number[]) => a.every((v, i) => i === 0 || a[i - 1] < v);
+
+/**
+ * Swaps the cars at places i and j; any two cars may be swapped, not only neighbours. `idle` says both
+ * cars already stood in their final place, so the swap can only spoil the train. `wasted` says the train
+ * is now one swap further from sorted than it was.
+ */
+export function swapCars(cars: number[], i: number, j: number): { cars: number[]; idle: boolean; wasted: boolean } {
+  const home = carsHome(cars);
+  const next = cars.slice();
+  [next[i], next[j]] = [next[j], next[i]];
+  return { cars: next, idle: home[i] && home[j], wasted: sortPar(next) > sortPar(cars) };
+}
+
+/**
+ * Swaps allowed on one train. Every wasted swap needs a second swap to repair it, so one careless swap
+ * still fits (par + 2) and a second one does not.
+ */
+export const sortBudget = (par: number) => par + 3;
+
+/** Full points for sorting in the fewest swaps, eight fewer for each extra swap. */
+export const sortPoints = (moves: number, par: number) => Math.max(20, 20 + par * 6 - Math.max(0, moves - par) * 8);
 
 /* ───────────── Tasks with dependencies ───────────── */
 
@@ -232,10 +332,44 @@ export const PROJECTS: Project[] = [
     tasks: ["קובעים תאריך", "מכינים רשימת אורחים", "שולחים הזמנות", "קונים בלונים", "מנפחים בלונים", "מקבלים את האורחים"],
     needs: [[], [0], [1], [], [3], [2, 4]],
   },
+  {
+    name: "מכינים פיצה",
+    tasks: ["לשים בצק", "מחכים שהבצק יתפח", "מחממים את התנור", "מרדדים את הבצק", "מורחים רוטב עגבניות", "מפזרים גבינה", "אופים בתנור", "חותכים למשולשים"],
+    needs: [[], [0], [], [1], [3], [4], [2, 5], [6]],
+  },
+  {
+    name: "הצגה בכיתה",
+    tasks: ["בוחרים סיפור", "מחלקים תפקידים", "לומדים את הטקסט", "מכינים תלבושות", "מציירים תפאורה", "עושים חזרה כללית", "מציגים מול ההורים"],
+    needs: [[], [0], [1], [1], [0], [2, 3, 4], [5]],
+  },
+  {
+    name: "גינת ירק",
+    tasks: ["בוחרים ערוגה", "מנכשים עשבים", "מוסיפים קומפוסט", "קונים זרעים", "זורעים", "משקים", "קוטפים ירקות"],
+    needs: [[], [0], [1], [], [2, 3], [4], [5]],
+  },
+  {
+    name: "עיתון כיתתי",
+    tasks: ["בוחרים שם לעיתון", "מחלקים נושאים לכותבים", "כותבים כתבות", "מצלמים תמונות", "בודקים שגיאות כתיב", "מעצבים את העמודים", "מדפיסים", "מחלקים לכיתות"],
+    needs: [[], [0], [1], [1], [2], [3, 4], [5], [6]],
+  },
+  {
+    name: "יוצאים לטיול",
+    tasks: ["בוחרים יעד", "בודקים את תחזית מזג האוויר", "מכינים רשימת ציוד", "אורזים תיק", "ממלאים בקבוק מים", "נועלים נעלי הליכה", "יוצאים לדרך"],
+    needs: [[], [0], [1], [2], [], [], [3, 4, 5]],
+  },
+  {
+    name: "מכינים סלט פירות",
+    tasks: ["שוטפים ידיים", "שוטפים את הפירות", "מקלפים את התפוז", "חותכים את הפירות", "שמים בקערה", "סוחטים מעל מיץ לימון", "מערבבים ומגישים"],
+    needs: [[], [], [0, 1], [0, 1], [2, 3], [4], [5]],
+  },
 ];
 
+/** Easy: up to six tasks. Medium: six or seven. Hard: seven or eight, with the rules in a list. */
 export const projectsFor = (level: number) =>
-  PROJECTS.filter((p) => (level === 0 ? p.tasks.length <= 6 : level === 1 ? p.tasks.length >= 6 : p.tasks.length >= 7));
+  PROJECTS.filter((p) => (level === 0 ? p.tasks.length <= 6 : level === 1 ? p.tasks.length === 6 || p.tasks.length === 7 : p.tasks.length >= 7));
+
+/** The projects of a level in a random order, for a run in which no project comes up twice. */
+export const projectBag = (level: number, rng: Rng) => shuffle(rng, projectsFor(level));
 
 export const taskReady = (p: Project, done: number[], i: number) => !done.includes(i) && p.needs[i].every((n) => done.includes(n));
 

@@ -1,9 +1,11 @@
 "use client";
-import { useRef, useState } from "react";
+import { useEffect, useRef, useState } from "react";
 import { defineGame, type PlayProps } from "../engine/types";
+import { toastMs } from "../engine/GameShell";
 import { keyDir, useCountdown, useKeys } from "../engine/hooks";
-import { PLACE_NAMES, placeSeconds, placeTask, placeValue, type PlaceTask } from "@/lib/games/measures";
+import { barConfirm, confirmBarred, PLACE_NAMES, placeSeconds, placeTask, placeValue, WRONG_HOLD_MS, type ConfirmBar, type PlaceTask } from "@/lib/games/measures";
 import "./new-games.css";
+import "./fix-place-value-factory.css";
 
 const COLORS = ["#ffc531", "#35b8ff", "#2fbf5f", "#ff5fa2"];
 
@@ -35,27 +37,71 @@ function Block({ place }: { place: number }) {
   );
 }
 
+/** A button that repeats while it is held down, so nine blocks do not need nine taps. */
+function HoldButton({ onStep, className, label, children }: { onStep: () => void; className: string; label: string; children: React.ReactNode }) {
+  const step = useRef(onStep);
+  step.current = onStep;
+  const timer = useRef<number | undefined>(undefined);
+  const stop = () => { window.clearTimeout(timer.current); window.clearInterval(timer.current); timer.current = undefined; };
+  useEffect(() => stop, []);
+  return (
+    <button
+      type="button"
+      className={className}
+      aria-label={label}
+      onPointerDown={(e) => {
+        if (e.button > 0) return;
+        stop();
+        step.current();
+        timer.current = window.setTimeout(() => { timer.current = window.setInterval(() => step.current(), 150); }, 450);
+      }}
+      onPointerUp={stop}
+      onPointerLeave={stop}
+      onPointerCancel={stop}
+      onContextMenu={(e) => e.preventDefault()}
+      // Keyboard and assistive activation arrive as a click without a pointer press (detail 0).
+      onClick={(e) => { if (e.detail === 0) step.current(); }}
+    >
+      {children}
+    </button>
+  );
+}
+
 function Play({ api }: PlayProps) {
+  const used = useRef(new Set<string>());
   const [task, setTask] = useState<PlaceTask>(() => placeTask(api.level, Math.random));
   const [counts, setCounts] = useState<number[]>(() => Array(task.places).fill(0));
   const [sel, setSel] = useState(0);
   const [truck, setTruck] = useState(false);
   const [key, setKey] = useState(0);
   const lock = useRef(false);
+  const timers = useRef<number[]>([]);
+  const later = (fn: () => void, ms: number) => { timers.current.push(window.setTimeout(fn, ms)); };
+  useEffect(() => () => timers.current.forEach((id) => window.clearTimeout(id)), []);
   const secs = placeSeconds(api.level);
   const built = placeValue(counts);
+  const num = (n: number) => n.toLocaleString("en-US");
+  const answerKey = counts.join(",");
+  // A wrong answer cannot be confirmed again: the button sleeps for a second and until the answer is changed.
+  const [bar, setBar] = useState<ConfirmBar | null>(null);
+  const [, wake] = useState(0);
+  const barred = confirmBarred(bar, answerKey, Date.now());
+  const sleep = () => { setBar(barConfirm(answerKey, Date.now())); later(() => wake((n) => n + 1), WRONG_HOLD_MS + 30); };
 
   function next() {
-    setTask((t) => placeTask(api.level, Math.random, t.target));
+    used.current.add(String(task.target));
+    setTask(placeTask(api.level, Math.random, task.target, used.current));
     setCounts(Array(task.places).fill(0));
     setTruck(false);
+    setBar(null);
     lock.current = false;
     setKey((k) => k + 1);
   }
   const left = useCountdown(secs, !api.paused && !lock.current, () => {
     lock.current = true;
-    api.miss("הזמן עבר. המספר היה " + task.target.toLocaleString("en-US"));
-    window.setTimeout(next, 1100);
+    const why = "הזמן עבר. המספר היה " + num(task.target);
+    api.miss(why);
+    later(next, toastMs(why) + 300);
   }, key);
 
   function change(place: number, d: number) {
@@ -65,14 +111,15 @@ function Play({ api }: PlayProps) {
     api.sfx("tap");
   }
   function ship() {
-    if (api.paused || lock.current) return;
+    if (api.paused || lock.current || confirmBarred(bar, answerKey, Date.now())) return;
     if (built === task.target) {
       lock.current = true;
       setTruck(true);
-      api.hit(10 + Math.round(left / 2), { x: 50, y: 30 });
-      window.setTimeout(() => { api.roundDone("המשאית יצאה עם " + task.target.toLocaleString("en-US")); next(); }, api.reducedMotion ? 400 : 1000);
+      api.hit(10 + Math.round(left / 4), { x: 50, y: 42 });
+      later(() => { api.roundDone(); next(); }, api.reducedMotion ? 400 : 1000);
     } else {
-      api.miss("בניתם " + built.toLocaleString("en-US") + ", וצריך " + task.target.toLocaleString("en-US"));
+      sleep();
+      api.miss("בניתם " + num(built) + ", וצריך " + num(task.target));
     }
   }
   useKeys((e) => {
@@ -83,13 +130,21 @@ function Play({ api }: PlayProps) {
     if (d === "right") { e.preventDefault(); setSel((s) => Math.max(0, s - 1)); }
     if (d === "up") { e.preventDefault(); change(sel, 1); }
     if (d === "down" || e.key === "Backspace") { e.preventDefault(); change(sel, -1); }
-    if (e.key === "Enter" || e.key === " ") { e.preventDefault(); ship(); }
+    if (e.key === "Enter" || e.key === " ") {
+      // Enter on a focused + or − button presses that button; anywhere else it sends the truck.
+      if ((e.target as HTMLElement | null)?.closest?.(".pv-btn")) return;
+      e.preventDefault();
+      ship();
+    }
   }, !api.paused);
 
   const places = Array.from({ length: task.places }, (_, i) => task.places - 1 - i); // thousands … ones, left to right
   return (
-    <div className="pv">
-      <p className="ag-prompt">בנו את המספר <b dir="ltr" className="pv-target">{api.level === 2 ? task.prompt : task.target}</b></p>
+    <div className={"pv pv-places" + task.places}>
+      <p className="ag-prompt pv-ask">
+        <span>בנו את המספר</span>{" "}
+        {task.form === "words" ? <b className="pv-target">{task.prompt}</b> : <b dir="ltr" className="pv-target">{task.prompt}</b>}
+      </p>
       <div className="ag-bar" aria-hidden="true"><i style={{ inlineSize: (left / secs) * 100 + "%" }} /></div>
       <div className="pv-floor" dir="ltr">
         {places.map((p) => (
@@ -98,17 +153,16 @@ function Play({ api }: PlayProps) {
             <div className={"pv-stack pv-stack" + p} aria-hidden="true">
               {Array.from({ length: counts[p] }, (_, i) => <Block key={i} place={p} />)}
             </div>
-            <span className="pv-digit">{counts[p]}</span>
-            <span className="pv-btns">
-              <button type="button" className="pv-btn" onClick={() => change(p, -1)} aria-label={"הורידו מה" + PLACE_NAMES[p]}>−</button>
-              <button type="button" className="pv-btn is-add" onClick={() => change(p, 1)} aria-label={"הוסיפו ל" + PLACE_NAMES[p] + " (מקש " + (p + 1) + ")"}>+</button>
-            </span>
+            <HoldButton className="pv-btn is-add" onStep={() => change(p, 1)} label={"הוסיפו ל" + PLACE_NAMES[p] + " (מקש " + (p + 1) + ")"}>+</HoldButton>
+            <span className="pv-digit" aria-label={PLACE_NAMES[p] + ": " + counts[p]}>{counts[p]}</span>
+            <HoldButton className="pv-btn" onStep={() => change(p, -1)} label={"הורידו מה" + PLACE_NAMES[p]}>−</HoldButton>
           </div>
         ))}
       </div>
       <div className="pv-out">
-        <span className="pv-built" aria-live="polite">בניתם: <b dir="ltr">{built.toLocaleString("en-US")}</b></span>
-        <button type="button" className="arcade-start pv-ship" onClick={ship} data-testid="pv-ship">שלחו במשאית</button>
+        {/* The running total is a scaffold for the easy level only; later the child checks the columns alone. */}
+        {api.level === 0 && <span className="pv-built" aria-live="polite">בניתם: <b dir="ltr">{num(built)}</b></span>}
+        <button type="button" className="arcade-start pv-ship" onClick={ship} disabled={barred} data-testid="pv-ship">שלחו במשאית</button>
         <svg className={"pv-truck" + (truck ? " is-go" : "")} viewBox="0 0 80 40" aria-hidden="true">
           <rect x="2" y="8" width="48" height="22" rx="3" fill="#ff8a3d" /><path d="M50 14h16l10 10v6H50Z" fill="#7c3aed" />
           <circle cx="16" cy="32" r="6" fill="#231942" /><circle cx="62" cy="32" r="6" fill="#231942" />
@@ -121,15 +175,15 @@ function Play({ api }: PlayProps) {
 export default defineGame({
   slug: "place-value-factory",
   title: "מפעל המספרים",
-  howTo: "המפעל צריך לשלוח מספר. בנו אותו מקוביות: יחידות, מוטות של עשר, לוחות של מאה וקוביות של אלף, ושלחו במשאית לפני שהזמן נגמר.",
-  controls: "הקישו על + ו־−. במקלדת: חצים לבחירת עמודה, למעלה ולמטה להוספה ולהורדה, Enter לשליחה. המקשים 1–4 מוסיפים יחידות, עשרות, מאות ואלפים.",
+  howTo: "המפעל צריך לשלוח מספר, והוא כתוב במילים או כתרגיל חיבור. בנו אותו מקוביות: יחידות, מוטות של עשר, לוחות של מאה וקוביות של אלף, ושלחו במשאית לפני שהזמן נגמר.",
+  controls: "הקישו על + ו־−, או החזיקו אותם לחוצים כדי להוסיף מהר. במקלדת: חצים לבחירת עמודה, למעלה ולמטה להוספה ולהורדה, Enter לשליחה. המקשים 1–4 מוסיפים יחידות, עשרות, מאות ואלפים.",
   levels: [
-    { name: "קל", hint: "עשרות ויחידות, עד 99" },
-    { name: "בינוני", hint: "מאות, גם עם אפס כמו 405" },
+    { name: "קל", hint: "עשרות ויחידות, עד 99, במילים או כתרגיל" },
+    { name: "בינוני", hint: "מאות, גם עם אפס כמו ארבע מאות וחמש" },
     { name: "מאתגר", hint: "אלפים, והמספר כתוב כתרגיל מעורבב" },
   ],
   lives: 3,
-  rounds: () => 8,
+  rounds: (level) => [8, 7, 6][level] ?? 6,
   roundLabel: "משלוח",
   theme: ["#35b8ff", "#7c3aed"],
   Play,
