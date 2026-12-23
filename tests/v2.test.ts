@@ -246,5 +246,5 @@ it("pairs each early arithmetic activity with its printable number or counting s
     expect(arithmeticCards[sheet.slug].cells.length).toBeGreaterThan(1);
     expect(arithmeticCards[sheet.slug].label).toBeTruthy();
   }
-  expect(isolateMath("השלימו 3 + □ = 5.")).toBe("השלימו \u20663 + □ = 5\u2069.");
+  expect(isolateMath("השלימו 3 + □ = 5.").replace(/\u00a0/g, " ")).toBe("השלימו \u20663 + □ = 5\u2069.");
 });

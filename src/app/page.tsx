@@ -1,5 +1,6 @@
 import { MarketFeature } from "./stock-market-for-kids/MarketFeature";
 import { FamilyLinks } from "@/components/learning/FamilyLinks";
+import { reviewedGuide } from "@/lib/editorial/guide-review";
 import Link from "next/link";
 import { redirect } from "next/navigation";
 import { prisma } from "@/lib/db";
@@ -85,6 +86,7 @@ export default async function Home({
       }),
     ),
   );
+  const guides = stories.map((row) => reviewedGuide(row));
   return (
     <SiteFrame>
       <LegacyContact />
@@ -308,7 +310,7 @@ export default async function Home({
               <Link href="/magazine">{t("לכל המדריכים") + " " + arrow}</Link>
             </div>
             <div className="home-articles">
-              {stories.map((s) => (
+              {guides.map((s) => (
                 <Link key={s.slug} href={"/magazine/" + s.slug}>
                   <h3>{s.title}</h3>
                   <p>{s.intro}</p>

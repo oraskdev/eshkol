@@ -162,8 +162,8 @@ export default async function ResourcePage({ params }: Props) {
         <p>
           {bandLabel(r.band, t.locale)} · {t(r.subject)}
         </p>
-        <h1>{r.title}</h1>
-        <p>{r.intro}</p>
+        <h1>{isolateMath(r.title)}</h1>
+        <p>{isolateMath(r.intro)}</p>
         <PrintPreview item={r.slug} title={r.title} lang={r.lang} />
         {r.method && (
           <section>
@@ -282,7 +282,7 @@ export default async function ResourcePage({ params }: Props) {
         {r.pitfall && (
           <section>
             <h2>{t("נקודה לבדיקה")}</h2>
-            <p>{r.pitfall}</p>
+            <p>{isolateMath(r.pitfall)}</p>
           </section>
         )}
         {explanation && <section id="worked-explanation" className="resource-preview"><h2>{isolateMath(explanation.title)}</h2><p>{isolateMath(explanation.problem)}</p><ol>{explanation.steps.map(step=><li key={step}>{isolateMath(step)}</li>)}</ol><h3>{t("בדיקה עצמית")}</h3><p>{isolateMath(explanation.check)}</p></section>}
@@ -407,7 +407,7 @@ export default async function ResourcePage({ params }: Props) {
             <ul>
               {relatedSheets.map((w) => (
                 <li key={w.slug}>
-                  <Link href={"/worksheets/" + w.slug}>{w.title}</Link>
+                  <Link href={"/worksheets/" + w.slug}>{isolateMath(w.title)}</Link>
                 </li>
               ))}
             </ul>
@@ -421,7 +421,7 @@ export default async function ResourcePage({ params }: Props) {
               {neighbours.map(lesson => (
                 <li key={lesson.slug}>
                   <Link prefetch={false} href={"/learn/" + lesson.slug}>
-                    <bdi>{lesson.title}</bdi><span aria-hidden="true">{arrow}</span>
+                    <bdi>{isolateMath(lesson.title)}</bdi><span aria-hidden="true">{arrow}</span>
                   </Link>
                 </li>
               ))}

@@ -1,3 +1,6 @@
+import { reviewedGuide } from "@/lib/editorial/guide-review";
+import { measurementRevisions } from "@/lib/learning/measurement-revisions";
+import { isolateMath } from "@/lib/learning/math-direction";
 import { TourBudget } from "./TourBudget";
 import { VoiceLab } from "./VoiceLab";
 import { RateLab } from "./RateLab";
@@ -72,7 +75,7 @@ export async function Story({
   const translated = channel === "news" && reader.locale !== "he";
   const modified = modifiedDate(row.updatedAt, channel === "news"
     ? editionRevision(slug, translated ? editionsFor(original)?.revised ?? null : null)
-    : null);
+    : measurementRevisions["/magazine/" + slug] ?? null);
   const byline = channel === "news" ? newsAuthor : row.origin;
   // An Arabic or Russian guide keeps labels in its own language, whatever the reader's site language.
   const lang = textLang(row.title);
@@ -172,8 +175,8 @@ export async function Story({
           )}
         </nav>
         {channel === "news" && editionsFor(original) && <NewsLanguages path={path} locale={t.locale} />}
-        <h1>{row.title}</h1>
-        <p>{row.intro}</p>
+        <h1>{isolateMath(row.title)}</h1>
+        <p>{isolateMath(row.intro)}</p>
         <p>
           <Link href="/news/editorial">{byline}</Link> ·{" "}
           <time dateTime={row.publishedAt!.toISOString()}>
@@ -198,7 +201,7 @@ export async function Story({
             <ol>
               {sectionsOf(row.sections).map((s, i) => (
                 <li key={i}>
-                  <a href={"#section-" + i}>{s.heading}</a>
+                  <a href={"#section-" + i}>{isolateMath(s.heading)}</a>
                 </li>
               ))}
             </ol>
@@ -206,8 +209,8 @@ export async function Story({
         )}
         {sectionsOf(row.sections).map((s, i) => (
           <section key={s.heading} id={"section-" + i}>
-            <h2>{s.heading}</h2>
-            <p>{s.text}</p>
+            <h2>{isolateMath(s.heading)}</h2>
+            <p>{isolateMath(s.text)}</p>
           </section>
         ))}
         {channel === "news" && slug === "boise-music-tour-budget" && <TourBudget locale={t.locale} />}
@@ -261,7 +264,7 @@ export async function Story({
           <p key={stage.slug} lang="he" dir="rtl"><Link href={familyPath(stage)}>{stage.title}</Link></p>
         )}
         <Link href={"/learn/" + row.resource}>
-          {findResource(row.resource)?.title}
+          {isolateMath(findResource(row.resource)?.title ?? "")}
         </Link>
         {channel === "magazine" &&
           allWorksheets()
@@ -269,14 +272,14 @@ export async function Story({
             .map((w) => (
               <p key={w.slug}>
                 <Link href={"/worksheets/" + w.slug}>
-                  {t("דף העבודה למדריך")} · {w.title}
+                  {t("דף העבודה למדריך")} · {isolateMath(w.title)}
                 </Link>
               </p>
             ))}
         <ul>
-          {related.map((s) => (
+          {related.map((s) => reviewedGuide(s)).map((s) => (
             <li key={s.slug}>
-              <Link href={"/" + channel + "/" + s.slug}>{s.title}</Link>
+              <Link href={"/" + channel + "/" + s.slug}>{isolateMath(s.title)}</Link>
             </li>
           ))}
         </ul>

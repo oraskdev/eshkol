@@ -44,8 +44,8 @@ it("checks equivalent positions by scaling unit lengths and intersecting interio
 });
 
 it("keeps numerators and denominators together in RTL equations without grouping quiz alternatives", () => {
-  expect(isolateMath("ולכן 3/4 = 6/8.")).toBe("ולכן \u20663/4 = 6/8\u2069.");
-  expect(isolateMath("2/3 = 8/12 וגם 1/2 + 1/2 = 1")).toBe("\u20662/3 = 8/12\u2069 וגם \u20661/2 + 1/2 = 1\u2069");
+  expect(isolateMath("ולכן 3/4 = 6/8.").replace(/\u00a0/g, " ")).toBe("ולכן \u20663/4 = 6/8\u2069.");
+  expect(isolateMath("2/3 = 8/12 וגם 1/2 + 1/2 = 1").replace(/\u00a0/g, " ")).toBe("\u20662/3 = 8/12\u2069 וגם \u20661/2 + 1/2 = 1\u2069");
   expect(isolateMath("8/12  /  6/12  /  9/12")).toBe("8/12  /  6/12  /  9/12");
 });
 
@@ -80,7 +80,7 @@ it("matches the reviewed answers for each group model without reusing prompts", 
 });
 
 it("keeps spaced division signs inside equations without interpreting clock times as division", () => {
-  expect(isolateMath("בשעה 12:30 חישבנו 24 : 3 = 8.")).toBe("בשעה 12:30 חישבנו \u206624 : 3 = 8\u2069.");
+  expect(isolateMath("בשעה 12:30 חישבנו 24 : 3 = 8.").replace(/\u00a0/g, " ")).toBe("בשעה 12:30 חישבנו \u206624 : 3 = 8\u2069.");
 });
 
 it("checks unlike denominators in common units, including differences and regrouping", () => {

@@ -1,3 +1,4 @@
+import { isolateMath } from "@/lib/learning/math-direction";
 import "@/components/learning/public-preview.css";
 import Link from "next/link";
 import { notFound } from "next/navigation";
@@ -49,16 +50,16 @@ export default async function Page({ params }: Props) {
           <Link href="/">{tr("בית")}</Link> / <Link href="/tools">{tr("כלים")}</Link>
         </nav>
         <p>{t.group}</p>
-        <h1>{t.title}</h1>
-        <p>{t.description}</p>
+        <h1>{isolateMath(t.title)}</h1>
+        <p>{isolateMath(t.description)}</p>
         <section className="resource-preview public-sample" aria-label={tr("תצוגה מקדימה")}>
           <h2>{tr("איך מחשבים?")}</h2>
-          <p>{t.rule}</p>
+          <p>{isolateMath(t.rule)}</p>
           <h3>{tr("דוגמה פתורה")}</h3>
           <dl>
             {t.fields.map(([label, example]) => (
               <div key={label}>
-                <dt>{label}</dt>
+                <dt>{isolateMath(label)}</dt>
                 <dd>
                   <bdi>{example}</bdi>
                 </dd>
@@ -67,7 +68,7 @@ export default async function Page({ params }: Props) {
           </dl>
           <p>
             <strong>{tr("תוצאה")} · </strong>
-            <bdi>{t.calculate(t.fields.map((f) => Number(f[1])))}</bdi>
+            <bdi>{isolateMath(String(t.calculate(t.fields.map((f) => Number(f[1])))))}</bdi>
           </p>
         </section>
         <ResourceActions

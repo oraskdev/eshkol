@@ -387,7 +387,7 @@ export async function worksheetPDF(
         y = 190;
       }
       printText(pdf.fontSize(13), line, 48, y, { width: 495, align });
-      y += height + 12;
+      y = Math.max(y + height, pdf.y) + 12;
     }
     return finish();
   }
@@ -472,16 +472,22 @@ export async function worksheetPDF(
         pdf.stroke().restore();
       }
     }
-  } else
-    printable(r).forEach((line, i) => {
-      const y = 215 + i * 122;
-      printText(pdf.fontSize(15), line, 48, y, { align, width: 494 });
-      pdf
-        .moveTo(52, y + 71)
-        .lineTo(541, y + 71)
-        .strokeColor("#918b9a")
-        .stroke();
-    });
+  } else {
+    // A long example pushes the questions down instead of running through the first answer line.
+    const [example, ...tasks] = printable(r);
+    printText(pdf.fontSize(15), example, 48, 215, { align, width: 494 });
+    let y = Math.max(337, pdf.y + 28);
+    for (const task of tasks) {
+      if (y + 71 > 712) {
+        page(L("דף עבודה") + " · " + L("המשך"));
+        y = 215;
+      }
+      printText(pdf.fontSize(15), task, 48, y, { align, width: 494 });
+      const line = Math.max(y + 71, pdf.y + 22);
+      pdf.moveTo(52, line).lineTo(541, line).strokeColor("#918b9a").stroke();
+      y = line + 32;
+    }
+  }
   page(L("פתרונות והנחיות"));
   const q = question(r.slug);
   printText(pdf.fontSize(16), q.prompt, 48, 225, {

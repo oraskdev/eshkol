@@ -1,5 +1,7 @@
+import textReview from "./text-review-paths.json";
+
 // UTC date of the most recent substantive learning resource edit, retained across builds.
-export const measurementRevisions: Readonly<Partial<Record<string, string>>> = {
+const recorded: Record<string, string> = {
   "/learn/rectangle-pushed-parallelogram-area": "2026-12-17",
   "/learn/grid-triangle-enclosing-rectangle": "2026-12-17",
   // Practice bank with worked solutions first added to these lessons on 17 December.
@@ -787,3 +789,8 @@ export const measurementRevisions: Readonly<Partial<Record<string, string>>> = {
   "/learn/understanding-vocabulary": "2026-12-23",
   "/learn/understanding-words-in-context": "2026-12-23",
 };
+
+/** Pages whose text was corrected in the site-wide review for errors and unclear wording. */
+const reviewed = Object.fromEntries(textReview.paths.map((path) => [path, textReview.date]));
+
+export const measurementRevisions: Readonly<Partial<Record<string, string>>> = { ...recorded, ...reviewed };

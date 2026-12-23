@@ -193,7 +193,7 @@ export async function mapXML(file: string, now = new Date()) {
           SITE +
           xml(localePath(r.language, "/" + r.channel + "/" + r.slug)) +
           "</loc><lastmod>" +
-          modifiedDate(r.updatedAt, r.revised) +
+          modifiedDate(r.updatedAt, r.revised ?? (r.channel === "magazine" ? measurementRevisions["/magazine/" + r.slug] ?? null : null)) +
           "</lastmod>" + r.links +
           (recent
             ? "<news:news><news:publication><news:name>KitaNews</news:name><news:language>" + r.language + "</news:language></news:publication><news:publication_date>" +

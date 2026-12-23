@@ -245,7 +245,7 @@ it("exposes the editorial modification date for revised measurement material acr
     ["learning", "/learn/mixtures-after-rest", "2026-12-20"],
     ["learning", "/learn/closed-mixture-mass", "2026-12-20"],
     ["worksheets", "/worksheets/chem4-layers", "2026-12-20"],
-    ["worksheets", "/worksheets/chem4-grains", "2026-12-20"],
+    ["worksheets", "/worksheets/chem4-grains", "2026-12-24"],
     ["worksheets", "/worksheets/chem4-sieve", "2026-12-20"],
     ["worksheets", "/worksheets/chem4-jar", "2026-12-20"],
     ["worksheets", "/worksheets/chem4-cap", "2026-12-20"],

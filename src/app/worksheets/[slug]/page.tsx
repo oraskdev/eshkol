@@ -1,3 +1,4 @@
+import { methodBlocks } from "@/lib/learning/method-blocks";
 import { worksheetDescription } from "@/lib/seo-copy";
 import { isolateMath } from "@/lib/learning/math-direction";
 import { PrintPreview } from "@/components/learning/PrintPreview";
@@ -39,7 +40,6 @@ export default async function Page({ params }: Props) {
   // Labels follow the sheet's own language (Arabic, Russian), else the reader's language.
   const t = w.lang ? translatorFor(w.lang) : await getT();
   const arrow = arrowOf(t.locale);
-  const [instructions, ...code] = w.method.split("\n");
   const firstTrail = trailIllustrations[w.slug]?.[0];
   const ratings = await prisma.learningItem.aggregate({
     where: { slug: key, rating: { not: null } },
@@ -71,17 +71,20 @@ export default async function Page({ params }: Props) {
         <p>
           {bandLabel(w.band, t.locale)} · {t(w.level)} · PDF
         </p>
-        <h1>{w.title}</h1>
-        <p>{w.intro}</p>
+        <h1>{isolateMath(w.title)}</h1>
+        <p>{isolateMath(w.intro)}</p>
         <PrintPreview item={key} title={w.title} lang={w.lang} />
         <section className="resource-preview public-sample" id="worksheet-text-preview">
           <h2>{t("מתוך דף העבודה")}</h2>
-          <p>{isolateMath(instructions)}</p>
-          {code.length > 0 && (
-            <pre dir="ltr" className="worksheet-program">
-              <code>{code.join("\n")}</code>
+          {methodBlocks(w.method).map((block, i) => block.kind === "code" ? (
+            <pre key={i} dir="ltr" className="worksheet-program">
+              <code>{block.text}</code>
             </pre>
-          )}
+          ) : block.ltr ? (
+            <p key={i} dir="ltr">{block.text}</p>
+          ) : (
+            <p key={i}>{isolateMath(block.text)}</p>
+          ))}
           {table && (
             <div className="worksheet-table-scroll" role="region" aria-label="טבלת נתונים לתרגול" tabIndex={0}>
             <table className="worksheet-data-table">
@@ -155,7 +158,7 @@ export default async function Page({ params }: Props) {
           )}
           {!w.stages && (
             <blockquote
-              style={code.length ? { whiteSpace: "pre-wrap" } : undefined}
+              style={w.preview.includes("\n") ? { whiteSpace: "pre-wrap" } : undefined}
             >
               {isolateMath(w.preview)}
             </blockquote>

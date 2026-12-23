@@ -4,6 +4,7 @@ import { installPublicCatalogue, type Worksheet } from "./editorial-supplement";
 import { installSolutions, type Exercise } from "./editorial-solutions";
 import { reviewedWorksheetBand } from "./worksheet-age-review";
 import { reviewedLesson, reviewedLessonSheet } from "./editorial-lesson-review";
+import { reviewedAnswers, reviewedQuestion, withReviewedSheet, withReviewedText } from "./editorial-text-review";
 import type { Resource } from "./catalog";
 let fingerprint = "";
 export async function refreshEditorialLibrary() {
@@ -52,10 +53,11 @@ export async function refreshEditorialLibrary() {
     const stored = row.lesson as unknown as Resource;
     const lesson = reviewedLesson(stored);
     if (lesson !== stored) corrected.set(stored.slug, [stored, lesson]);
-    lessons.push(lesson);
+    lessons.push(withReviewedText(lesson));
     sheets.push(...(row.worksheets as unknown as Worksheet[]).map((sheet) => reviewedLessonSheet(sheet, stored, lesson)));
-    practice[row.slug] = row.practice as string[];
-    Object.assign(keys, row.answers);
+    practice[row.slug] = reviewedQuestion(row.slug, row.practice as string[]);
+    for (const [slug, answers] of Object.entries(row.answers as unknown as Record<string, Exercise[]>))
+      keys[slug] = reviewedAnswers(slug, answers);
   }
   for (const row of await prisma.editorialPrintable.findMany({
     select: { slug: true, worksheet: true, answers: true },
@@ -63,13 +65,14 @@ export async function refreshEditorialLibrary() {
     const sheet = row.worksheet as unknown as Worksheet;
     const fix = corrected.get(sheet.topic);
     sheets.push(fix ? reviewedLessonSheet(sheet, fix[0], fix[1]) : sheet);
-    keys[row.slug] = row.answers as unknown as Exercise[];
+    keys[row.slug] = reviewedAnswers(row.slug, row.answers as unknown as Exercise[]);
   }
   // Both snapshots are installed synchronously. Only the public metadata goes into the browser-facing catalogue.
   installPublicCatalogue({
     lessons,
-    sheets: sheets.map((sheet) => {
-      const band = reviewedWorksheetBand(sheet);
+    sheets: sheets.map((stored) => {
+      const sheet = withReviewedSheet(stored);
+      const band = reviewedWorksheetBand(stored);
       return band === sheet.band ? sheet : { ...sheet, band };
     }),
     canonicals: [

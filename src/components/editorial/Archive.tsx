@@ -1,3 +1,4 @@
+import { isolateMath } from "@/lib/learning/math-direction";
 import { activities } from "@/lib/editorial/news-activities";
 import { ShelfSample, censusStory } from "./ShelfSample";
 import { CountingReaders, countingStory } from "./CountingReaders";
@@ -6,10 +7,11 @@ import { newsFeed } from "@/lib/editorial/news-editions";
 import { localePath } from "@/lib/i18n/config";
 import { NewsLanguages } from "./NewsLanguages";
 import { FamilyLinks } from "@/components/learning/FamilyLinks";
-import { titleAttrs } from "@/lib/i18n/config";
+import { textLang, titleAttrs, type ContentLang } from "@/lib/i18n/config";
 import Link from "next/link";
 import { SiteFrame } from "@/components/marketing/SiteFrame";
 import { prisma } from "@/lib/db";
+import { reviewedGuide, reviewedGuidesMatching } from "@/lib/editorial/guide-review";
 import { imageVersions, storyImage } from "@/lib/editorial/images";
 import { categories, type Category } from "@/lib/editorial/categories";
 import {
@@ -19,6 +21,8 @@ import {
   type Channel,
 } from "@/lib/editorial/read";
 import { getT } from "@/lib/i18n/server";
+
+const guideLanguages: [ContentLang, string][] = [["ar", "מדריכים בערבית"], ["ru", "מדריכים ברוסית"]];
 
 export async function Archive({
   channel,
@@ -42,7 +46,7 @@ export async function Archive({
       publishedAt: { lte: new Date() },
       ...(category ? { category } : {}),
       ...(q && channel !== "news"
-        ? { OR: [{ title: { contains: q } }, { intro: { contains: q } }] }
+        ? { OR: [{ title: { contains: q } }, { intro: { contains: q } }, { slug: { in: reviewedGuidesMatching(q) } }] }
         : {}),
     },
     orderBy: [{ publishedAt: "desc" }, { title: "asc" }],
@@ -58,8 +62,11 @@ export async function Archive({
   const rows = channel === "news" && (localized || q) ? publications.flatMap(row => {
     const match = matchNews({ ...row, sections: "sections" in row ? row.sections : null }, t.locale, q);
     return match ? [match] : [];
-  }) : publications;
+  }) : publications.map((row) => reviewedGuide(row));
   const overview = channel === "magazine" && !category && !q;
+  // Guides written in Arabic or Russian get their own labelled sections instead of mixing into the Hebrew list.
+  const inLanguage = (lang?: ContentLang) => channel === "news" ? (lang ? [] : rows) : rows.filter((r) => textLang(r.title) === lang);
+  const main = inLanguage();
   const versions = await imageVersions(rows.map((r) => r.slug));
   function cards(group: typeof rows) {
     return (
@@ -77,8 +84,8 @@ export async function Archive({
             <small>
               {t(categoryName(r.category))} · {publicDate(r.publishedAt!, t.locale)}
             </small>
-            <strong {...titleAttrs(r.title)}>{r.title}</strong>
-            <p {...titleAttrs(r.title)}>{r.intro}</p>
+            <strong {...titleAttrs(r.title)}>{isolateMath(r.title)}</strong>
+            <p {...titleAttrs(r.title)}>{isolateMath(r.intro)}</p>
           </Link>
         ))}
       </div>
@@ -136,7 +143,7 @@ export async function Archive({
         )}
         {overview
           ? Object.entries(categories).map(([key, [name]]) => {
-              const recent = rows.filter((r) => r.category === key).slice(0, 3);
+              const recent = main.filter((r) => r.category === key).slice(0, 3);
               return (
                 recent.length > 0 && (
                   <section key={key}>
@@ -151,7 +158,23 @@ export async function Archive({
                 )
               );
             })
-          : cards(rows)}
+          : cards(main)}
+        {guideLanguages.map(([lang, name]) => {
+          const group = inLanguage(lang);
+          return group.length > 0 && (
+            <section key={lang} id={"guides-" + lang}>
+              <h2>{t(name)}</h2>
+              {cards(overview ? group.slice(0, 6) : group)}
+              {overview && (
+                <nav aria-label={t(name)} className="learn-buttons">
+                  {Object.entries(categories).filter(([key]) => group.some((r) => r.category === key)).map(([key, [title]]) => (
+                    <Link key={key} href={"/magazine/category/" + key + "#guides-" + lang}>{t(title)}</Link>
+                  ))}
+                </nav>
+              )}
+            </section>
+          );
+        })}
         {!rows.length && (
           <p>
             {q

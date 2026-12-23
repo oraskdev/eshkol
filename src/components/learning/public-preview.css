@@ -19,7 +19,7 @@
 @media(max-width:36rem){.print-preview-toolbar strong{flex-basis:100%}.print-preview-toolbar{gap:.35rem .75rem;justify-content:flex-start}}
 
 .public-sample {position:relative;isolation:isolate}
-.public-sample::after {content:"";position:absolute;inset:0;pointer-events:none;background:url('/icons/lockup.webp') center / min(44%,15rem) auto no-repeat;opacity:.13;z-index:1}
+.public-sample::after {content:"";position:absolute;inset:0;pointer-events:none;background:url('/icons/lockup.webp') center / min(44%,15rem) auto no-repeat;opacity:.08;z-index:-1}
 @media print {.print-preview-dialog,.print-preview figcaption a {display:none}}
 .worksheet-result {display:flex;flex-direction:column;min-width:0;align-self:start;border:1px solid #d3dfdf;border-radius:.9rem;background:var(--paper,white);overflow:hidden}
 .portal .worksheet-result > a {padding:1rem 1.1rem;background:transparent;border:0;border-radius:0}
@@ -88,3 +88,6 @@
 @media screen and (max-width: 540px) {
   .hub-calendars:lang(ru) .public-sample thead th { padding-inline: .1rem; font-size: .875rem; }
 }
+
+/* Instructions are written as separate steps: keep a visible gap between them. */
+.portal .resource-page section p + p { margin-block-start: .75rem; }

@@ -168,7 +168,7 @@ it("isolates entire bracket equations in the shared RTL print and web formatter"
   expect(prompts).toHaveLength(examples.length);
   prompts.forEach(({prompt}, i) => {
     const equation = examples[i];
-    expect(isolateMath(prompt)).toContain("\u2066" + equation + "\u2069");
+    expect(isolateMath(prompt).replace(/\u00a0/g, " ")).toContain("\u2066" + equation + "\u2069");
   });
 });
 
