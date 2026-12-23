@@ -10,7 +10,7 @@ const ABSOLUTE = String.raw`\|(?![ \t|])[^|\n\p{Script=Hebrew}\p{Script=Arabic}]
 const POINT = `\\([ ]?[−-]?(?:${NUMBER}|${NAME})(?:,[ ]?[−-]?(?:${NUMBER}|${NAME})){1,2}[ ]?\\)`;
 const VALUE = `(?:${ABSOLUTE}|[$€₪]?${NUMBER}(?:[${LETTER}][${LETTER}\\d₀-₉⁰¹²³⁴-⁹⁻ⁿ]{0,3}(?![\\p{L}\\d]))?(?:[ ]?₪)?|${NAME}|□|_{2,})`;
 const TERM = `(?:${POINT}|[(\\[]*[−-]?√?[(\\[]*${VALUE}[)\\]]*[⁰¹²³⁴-⁹⁻ⁿ]*%?)`;
-const OPERATOR = String.raw`[ \t]*[+−×÷*·=<>≤≥≠≈±→^][ \t]*|[ \t]+[:/-][ \t]+|[/-]`;
+const OPERATOR = String.raw`[ \t]*[+−×÷*·=<>≤≥≠≈±→^][ \t]*|[ \t]+[:/&|-][ \t]+|[/-]`;
 const EXPRESSION = `${TERM}(?:(?:${OPERATOR}|(?=√|\\())${TERM})*(?:[ \\t]*=(?:[ \\t]*\\?)?)?`;
 // Three or more numbers separated by ", " are an ordered list. A thousands separator has no space.
 const LIST = String.raw`(?<![\d.,/−-])[−-]?\d+(?:,[ \t]+[−-]?\d+){2,}(?![\d/]|[.,]\d)`;
@@ -24,6 +24,13 @@ const CODE = String.raw`(?<![\p{L}\d_])(?![a-zA-Z]\()[a-zA-Z_][\w.]*(?:\([^\p{Sc
 // A spreadsheet formula such as =B2+$E$1.
 const FORMULA = String.raw`(?<![a-zA-Z\d)\]][ ]?)=(?=[A-Z$(]*\$?[A-Z]{1,8}\$?[\d(])[A-Z$\d+\-*/().:;,]*[A-Z\d)]`;
 const MATH = new RegExp(`${FORMULA}|${PAIR}|${LIST}|${CODE}|(?<!\\p{L}['′׳])(?<![\\p{L}\\p{M}\\d_.,/₪$€])${EXPRESSION}(?![\\p{L}\\d_])`, "gu");
+// An English example inside a Hebrew line, with its own question mark, full stop or blank: ״Where is the
+// cat?״ or She ___ to school. Without an isolate the mark or the blank jumps to the other end.
+const OTHER = String.raw`\n"“”״«»\u2066\u2069\p{Script=Hebrew}\p{Script=Arabic}\p{Script=Cyrillic}`;
+const QUOTED = `(?<=["“”״«])(?=[^${OTHER}]*[a-zA-Z])[^\\s${OTHER}](?:[^${OTHER}]*[^\\s${OTHER}])?(?=["“”״»])`;
+const WORD = "(?:[a-zA-Z][a-zA-Z'’,-]*|_{2,},?)";
+const SENTENCE = `(?<![\\p{L}\\d_])(?:[A-Z][a-zA-Z'’,]*(?:[ ]${WORD}){1,20}[?!]|(?=[a-zA-Z'’, -]*__)${WORD}(?:[ ]${WORD}){1,20}[?!.]?)`;
+const ENGLISH = new RegExp(`${QUOTED}|${SENTENCE}`, "gu");
 // Older lessons were saved with isolates around parts of an equation, which scramble it.
 const SAVED_ISOLATE = new RegExp(`\\u2066([\\d\\s+−×÷*·=<>≤≥≠≈±→^:/.,()%□?√₪${LETTER}-]*)\\u2069`, "gu");
 
@@ -58,8 +65,13 @@ function isMath(text: string) {
 }
 
 export function isolateMath(text: string) {
-  return text.replace(SAVED_ISOLATE, "$1").replace(MATH, (match) => {
-    const [before, expression, after] = balanced(match);
-    return isMath(expression) ? before + "\u2066" + expression + "\u2069" + after : match;
-  });
+  return text
+    .replace(SAVED_ISOLATE, "$1")
+    .replace(ENGLISH, (example) => "\u2066" + example + "\u2069")
+    .split(/(\u2066[^\u2069]*\u2069)/u)
+    .map((part, i) => (i % 2 ? part : part.replace(MATH, (match) => {
+      const [before, expression, after] = balanced(match);
+      return isMath(expression) ? before + "\u2066" + expression + "\u2069" + after : match;
+    })))
+    .join("");
 }

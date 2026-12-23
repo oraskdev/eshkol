@@ -1,5 +1,6 @@
 import { localePath, type Locale } from "@/lib/i18n/config";
 import { newsCopy } from "@/lib/editorial/news-editions";
+import { reviewedGuide } from "@/lib/editorial/guide-review";
 import { prisma } from "@/lib/db";
 import { respondXML, xml } from "@/lib/editorial/feeds";
 import { SITE } from "@/lib/public-site";
@@ -21,7 +22,7 @@ export async function GET(
     }),
     rows = published.flatMap(r=>{
       const item = newsCopy(r,locale);
-      return item ? [item] : [];
+      return item ? [reviewedGuide(item)] : [];
     }),
     versions = await imageVersions(rows.map((r) => r.slug));
   const name = channel === "magazine" ? "מגזין" : {he:"חדשות",en:"Education news",ru:"Новости образования",ar:"أخبار التعليم"}[locale];

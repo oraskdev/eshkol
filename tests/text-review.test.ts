@@ -1,7 +1,7 @@
 import { expect, it, vi } from "vitest";
 vi.mock("server-only", () => ({}));
 import guides from "../src/lib/editorial/guide-review.json";
-import { reviewedSections } from "../src/lib/editorial/guide-review";
+import { reviewedGuide, reviewedGuidesMatching, reviewedSections, type GuideReview } from "../src/lib/editorial/guide-review";
 import questions from "../src/lib/learning/editorial-question-review.json";
 import sheets from "../src/lib/learning/editorial-sheet-review.json";
 import snapshot from "../src/lib/learning/editorial-lesson-snapshot.json";
@@ -17,7 +17,8 @@ import type { Worksheet } from "../src/lib/learning/editorial-supplement";
 type Item = { prompt: string; answer: string; why: string };
 type Change = { i: number; was: string; heading?: string; text?: string };
 const reviewedSheets = Object.entries(sheets as Record<string, { title?: string; intro?: string; method?: string; items: Item[] }>);
-const changes = Object.entries(guides as Record<string, Change[]>);
+const changes = Object.entries(guides as Record<string, GuideReview>).map(([slug, g]): [string, Change[]] => [slug, g.sections ?? []]);
+const titles = Object.entries(guides as Record<string, GuideReview>).filter(([, g]) => g.title);
 
 // One word written with letters of two alphabets, invisible direction characters, or leftovers of markup.
 const broken = /[א-ת][ء-يa-zA-Zа-яА-Я]|[ء-ي][א-תa-zA-Z]|[a-zA-Z][א-תء-ي]|[\u2066-\u2069\u200e\u200f\u202a-\u202e\ufffd]|\*\*|`|undefined|NaN/;
@@ -54,7 +55,7 @@ it("contains no broken words, direction characters or markup", () => {
     ...snapshot.map((l): [string, unknown] => [l.slug, [l.title, l.intro, l.example, l.method, l.pitfall]]),
     ...Object.entries(questions),
     ...reviewedSheets,
-    ...changes.map(([slug, list]): [string, unknown] => [slug, list.flatMap((c) => [c.heading ?? "", c.text ?? ""])]),
+    ...Object.entries(guides as Record<string, GuideReview>).map(([slug, g]): [string, unknown] => [slug, [g.title, g.intro, g.sections?.flatMap((c) => [c.heading, c.text])]]),
     ...repoSheets.map((w): [string, unknown] => [w.slug, [w.title, w.intro, w.method, answers[w.slug as keyof typeof answers]]]),
   ];
   const found = all.flatMap(([slug, value]) => texts(value).filter((t) => broken.test(t)).map((t) => slug + ": " + broken.exec(t)![0]));
@@ -85,15 +86,26 @@ it("applies the reviewed text and leaves later publications as stored", () => {
 it("replaces or removes guide sections only where the original heading still matches", () => {
   for (const [slug, list] of changes) {
     expect(new Set(list.map((c) => c.i)).size, slug).toBe(list.length);
-    const size = Math.max(...list.map((c) => c.i)) + 1;
+    const size = Math.max(0, ...list.map((c) => c.i + 1));
     const original = Array.from({ length: size }, (_, i) => ({ heading: list.find((c) => c.i === i)?.was ?? "פרק " + i, text: "ישן" }));
     const result = reviewedSections(slug, original);
-    expect(result, slug).toHaveLength(size - list.filter((c) => !c.text).length);
-    for (const change of list) if (change.text) expect(result, slug).toContainEqual({ heading: change.heading ?? change.was, text: change.text });
+    expect(result, slug).toHaveLength(size - list.filter((c) => !c.text && !c.heading).length);
+    for (const change of list) if (change.text || change.heading) expect(result, slug).toContainEqual({ heading: change.heading ?? change.was, text: change.text ?? "ישן" });
     const edited = original.map((s) => ({ ...s, heading: s.heading + " (עודכן)" }));
     expect(reviewedSections(slug, edited), slug).toEqual(edited);
   }
   expect(reviewedSections("published-later", [{ heading: "א", text: "ב" }])).toEqual([{ heading: "א", text: "ב" }]);
+});
+
+it("shows reviewed guide titles and finds a guide by its new title", () => {
+  expect(titles.length).toBeGreaterThan(20);
+  expect(new Set(titles.map(([, g]) => g.title)).size).toBe(titles.length);
+  const [slug, guide] = titles[0];
+  expect(reviewedGuide({ slug, title: "ישן", intro: "ישן" })).toEqual({ slug, title: guide.title, intro: guide.intro ?? "ישן" });
+  expect(reviewedGuide({ slug, title: "ישן" })).toEqual({ slug, title: guide.title });
+  expect(reviewedGuidesMatching(guide.title!)).toContain(slug);
+  const news = { slug: "news-story", title: "ידיעה", intro: "פתיח" };
+  expect(reviewedGuide(news)).toBe(news);
 });
 
 it("records the revision date of every changed page", () => {

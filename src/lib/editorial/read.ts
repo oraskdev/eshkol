@@ -2,7 +2,7 @@ import "server-only";
 import { cache } from "react";
 import { prisma } from "@/lib/db";
 import { categories, type Category, type Section } from "./categories";
-import { reviewedSections } from "./guide-review";
+import { reviewedGuide, reviewedSections } from "./guide-review";
 import { DATE_LOCALE, type Locale } from "@/lib/i18n/config";
 export type Channel = "magazine" | "news";
 export const channelName = {
@@ -19,7 +19,7 @@ export const getPublication = cache(async (channel: Channel, slug: string) => {
     },
   });
   if (!row || channel !== "magazine") return row;
-  return { ...row, sections: reviewedSections(slug, sectionsOf(row.sections)) };
+  return { ...reviewedGuide(row), sections: reviewedSections(slug, sectionsOf(row.sections)) };
 });
 export async function publicationAction(key: string) {
   const match = /^(magazine|news)-([a-z0-9-]{1,68})$/.exec(key);

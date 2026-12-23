@@ -1,3 +1,4 @@
+import { reviewedGuide } from "@/lib/editorial/guide-review";
 import { measurementRevisions } from "@/lib/learning/measurement-revisions";
 import { isolateMath } from "@/lib/learning/math-direction";
 import { TourBudget } from "./TourBudget";
@@ -276,7 +277,7 @@ export async function Story({
               </p>
             ))}
         <ul>
-          {related.map((s) => (
+          {related.map((s) => reviewedGuide(s)).map((s) => (
             <li key={s.slug}>
               <Link href={"/" + channel + "/" + s.slug}>{isolateMath(s.title)}</Link>
             </li>

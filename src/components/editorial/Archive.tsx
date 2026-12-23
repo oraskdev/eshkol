@@ -11,6 +11,7 @@ import { textLang, titleAttrs, type ContentLang } from "@/lib/i18n/config";
 import Link from "next/link";
 import { SiteFrame } from "@/components/marketing/SiteFrame";
 import { prisma } from "@/lib/db";
+import { reviewedGuide, reviewedGuidesMatching } from "@/lib/editorial/guide-review";
 import { imageVersions, storyImage } from "@/lib/editorial/images";
 import { categories, type Category } from "@/lib/editorial/categories";
 import {
@@ -45,7 +46,7 @@ export async function Archive({
       publishedAt: { lte: new Date() },
       ...(category ? { category } : {}),
       ...(q && channel !== "news"
-        ? { OR: [{ title: { contains: q } }, { intro: { contains: q } }] }
+        ? { OR: [{ title: { contains: q } }, { intro: { contains: q } }, { slug: { in: reviewedGuidesMatching(q) } }] }
         : {}),
     },
     orderBy: [{ publishedAt: "desc" }, { title: "asc" }],
@@ -61,7 +62,7 @@ export async function Archive({
   const rows = channel === "news" && (localized || q) ? publications.flatMap(row => {
     const match = matchNews({ ...row, sections: "sections" in row ? row.sections : null }, t.locale, q);
     return match ? [match] : [];
-  }) : publications;
+  }) : publications.map((row) => reviewedGuide(row));
   const overview = channel === "magazine" && !category && !q;
   // Guides written in Arabic or Russian get their own labelled sections instead of mixing into the Hebrew list.
   const inLanguage = (lang?: ContentLang) => channel === "news" ? (lang ? [] : rows) : rows.filter((r) => textLang(r.title) === lang);
@@ -162,10 +163,10 @@ export async function Archive({
           const group = inLanguage(lang);
           return group.length > 0 && (
             <section key={lang} id={"guides-" + lang}>
-              <h2>{name}</h2>
+              <h2>{t(name)}</h2>
               {cards(overview ? group.slice(0, 6) : group)}
               {overview && (
-                <nav aria-label={name} className="learn-buttons">
+                <nav aria-label={t(name)} className="learn-buttons">
                   {Object.entries(categories).filter(([key]) => group.some((r) => r.category === key)).map(([key, [title]]) => (
                     <Link key={key} href={"/magazine/category/" + key + "#guides-" + lang}>{t(title)}</Link>
                   ))}
