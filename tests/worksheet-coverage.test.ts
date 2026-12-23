@@ -44,13 +44,17 @@ it("retains every released filter and counts each printable once", () => {
 });
 it("resumes editorial cells while respecting an existing lease and review holds", () => {
   const now = new Date();
-  const first = coverageCandidate(worksheets, resources, new Map(), now)!;
+  // The repository catalogue no longer has a filter below ten sheets, so the scheduler is exercised
+  // on the catalogue as it was before the coverage batches (slugs ending -g<number>).
+  expect(coverageCandidate(worksheets, resources, new Map(), now)).toBeUndefined();
+  const papers = worksheets.filter((w) => !/-g\d+$/.test(w.slug));
+  const first = coverageCandidate(papers, resources, new Map(), now)!;
   expect(first.level).toBeTruthy();
   expect(first.source).toMatch(/^\/(learn|games|tools|worksheets)\//);
   for (const state of ["RUNNING", "HOLD", "PUBLISHED"]) {
     expect(
       coverageCandidate(
-        worksheets,
+        papers,
         resources,
         new Map([[first.key, { state, assessedAt: now }]]),
         now,
@@ -59,7 +63,7 @@ it("resumes editorial cells while respecting an existing lease and review holds"
   }
   expect(
     coverageCandidate(
-      worksheets,
+      papers,
       resources,
       new Map([[first.key, { state: "REVISE", assessedAt: now }]]),
       now,

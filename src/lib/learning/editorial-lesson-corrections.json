@@ -1,0 +1,323 @@
+{
+ "budgeting-decisions": {
+  "band": "ד׳–ו׳",
+  "subject": "חינוך פיננסי",
+  "was": {
+   "band": "גן 2–3",
+   "subject": "כסף"
+  },
+  "reason": "Learner writes a list of expenses, ranks them and checks sums of shekel prices (30+15+10) against a 50 NIS budget, which needs reading, writing and two-digit addition; 'כסף' is an artefact label."
+ },
+ "colors-in-context-grade-1": {
+  "subject": "אנגלית",
+  "was": {
+   "band": "א׳–ג׳",
+   "subject": "קריאה באנגלית"
+  },
+  "reason": "The lesson is an English colour-vocabulary lesson built on four English sentences, and 'קריאה באנגלית' is a one-lesson label that duplicates the established subject אנגלית."
+ },
+ "comparatives-evidence": {
+  "band": "ד׳–ו׳",
+  "subject": "חשבון וקריאת נתונים",
+  "was": {
+   "band": "ז׳–ט׳",
+   "subject": "אנגלית והבנת הנקרא"
+  },
+  "reason": "The text contains no English at all: the learner reads a two-row table of lengths in centimetres, subtracts 14 from 20 and avoids inferring weight, which is upper-primary data reading, not junior-high English."
+ },
+ "create-a-map": {
+  "band": "גן 4–5",
+  "subject": "יצירה והתבוננות",
+  "was": {
+   "band": "גן 2–3",
+   "subject": "מפת משחק"
+  },
+  "reason": "Children agree on symbols (circle for beach, square for castle) and draw a shared map with an adult, symbolic representation beyond ages 2-3 that fits kindergarten creative work; 'מפת משחק' is a lesson title, not a subject."
+ },
+ "create-a-story": {
+  "band": "א׳–ג׳",
+  "subject": "עברית והבעה",
+  "was": {
+   "band": "גן 2–3",
+   "subject": "כתיבת סיפור"
+  },
+  "reason": "Learner writes an imaginative story with a setting, characters, events and described feelings, which requires independent writing; 'כתיבת סיפור' is a lesson title, not a subject."
+ },
+ "cup-edge-roll": {
+  "band": "גן 5–6",
+  "subject": "מדעים",
+  "was": {
+   "band": "גן 2–3",
+   "subject": "משחק וחקר חפצים"
+  },
+  "reason": "Children work in groups, measure sliding and rolling distances with a ruler, record the results and hear an explanation in terms of forces, which is a kindergarten science experiment rather than toddler object play."
+ },
+ "email-register": {
+  "subject": "עברית",
+  "was": {
+   "band": "ז׳–ט׳",
+   "subject": "אנגלית והבנת הנקרא"
+  },
+  "reason": "Every example message is written in Hebrew (to a friend and to an instructor) and no English appears, so the lesson teaches Hebrew register in written messages, not English."
+ },
+ "emotion-connection": {
+  "subject": "שפה וסיפור",
+  "was": {
+   "band": "גן 4–5",
+   "subject": "ספרות"
+  },
+  "reason": "The label 'ספרות' is the secondary-school literature subject and has no other preschool lesson; this is a kindergarten talk about how a story character feels."
+ },
+ "frequency-histogram": {
+  "subject": "סטטיסטיקה",
+  "was": {
+   "band": "ז׳–ט׳",
+   "subject": "אלגברה וגאומטריה"
+  },
+  "reason": "The lesson is about class width, density height and frequency in a histogram, which is statistics rather than algebra or geometry."
+ },
+ "identifying-changes": {
+  "band": "אקדמיה",
+  "subject": "קריאה אקדמית ושיטות מחקר",
+  "was": {
+   "band": "גן 4–5",
+   "subject": "מתמטיקה"
+  },
+  "reason": "The lesson asks whether score changes in a treated and an untreated group come from the treatment or from confounding factors, which is research-design reasoning for university students, not mathematics for ages 4-5."
+ },
+ "katav-ketav": {
+  "band": "ד׳–ו׳",
+  "subject": "הבעה וקריאה",
+  "was": {
+   "band": "גן 5–6",
+   "subject": "שפה"
+  },
+  "reason": "Learners write and then expand a persuasive caption for a photo of a restaurant so that readers want to visit, a written-expression task for grades 4-6."
+ },
+ "katav-kituv": {
+  "band": "ד׳–ו׳",
+  "subject": "הבעה וקריאה",
+  "was": {
+   "band": "גן 3–4",
+   "subject": "שפה"
+  },
+  "reason": "Learners write a full enriched picture caption that conveys feelings to readers, a written-expression task for grades 4-6 that preschoolers who cannot write cannot do."
+ },
+ "line-symmetry-fold": {
+  "band": "ז׳–ט׳",
+  "was": {
+   "band": "ד׳–ו׳",
+   "subject": "מתמטיקה"
+  },
+  "reason": "The whole lesson works with coordinate pairs such as A(1, 2) and a mirror line given by the equation x=3, which the Israeli curriculum places in junior high, not grades 4-6."
+ },
+ "measuring-drip-rate": {
+  "band": "ד׳–ו׳",
+  "was": {
+   "band": "גן 3–4",
+   "subject": "מדעים"
+  },
+  "reason": "Learners time a drip for 5 minutes, record counts every 30 seconds, add them and state a rate in drops per minute, which needs clock timing and rate calculation at grades 4-6."
+ },
+ "measuring-lengths": {
+  "band": "א׳–ג׳",
+  "was": {
+   "band": "גן 2–3",
+   "subject": "מתמטיקה"
+  },
+  "reason": "Learner measures lines with a ruler in centimetres, writes the lengths down and orders 3, 5 and 7 cm, which is grade 2 measurement."
+ },
+ "mistakes-in-budgeting": {
+  "band": "ד׳–ו׳",
+  "subject": "חינוך פיננסי",
+  "was": {
+   "band": "גן 2–3",
+   "subject": "כסף"
+  },
+  "reason": "Learner plans a 50 NIS weekly budget across three expenses and separates wants from needs, which needs two-digit arithmetic and abstract planning; 'כסף' is an artefact label."
+ },
+ "number-line-interpretation": {
+  "band": "א׳–ג׳",
+  "was": {
+   "band": "גן 3–4",
+   "subject": "מתמטיקה"
+  },
+  "reason": "Learners place written numerals on a partly blank number line by counting equal intervals rather than tick marks, a grades 1-2 number-line skill that 3-4 year olds cannot do."
+ },
+ "paper-outline": {
+  "band": "ד׳–ו׳",
+  "subject": "חשיבה הנדסית וקריאת מידע",
+  "was": {
+   "band": "גן 2–3",
+   "subject": "חומרים ותכונותיהם"
+  },
+  "reason": "Learner measures height and width in centimetres (20 cm, 10 cm), weighs materials and reasons about load and strength for a stable model, which is upper-primary design work; the label is a one-off topic name."
+ },
+ "paper-spiral": {
+  "band": "א׳–ג׳",
+  "subject": "אמנות חזותית",
+  "was": {
+   "band": "גן 5–6",
+   "subject": "ציור ספירלות"
+  },
+  "reason": "Learners draw a spiral on squared paper with line gaps measured in centimetres (1, 2 and 1.5 cm), which needs ruler measurement from grades 2-3, and 'ציור ספירלות' is a lesson title rather than a subject."
+ },
+ "passive-agent": {
+  "subject": "עברית",
+  "was": {
+   "band": "ז׳–ט׳",
+   "subject": "אנגלית והבנת הנקרא"
+  },
+  "reason": "All example sentences are Hebrew active and passive sentences (for example the team measured the rope) with no English, so this is Hebrew grammar, not English."
+ },
+ "question-sentences-grade-3": {
+  "band": "ז׳–ט׳",
+  "subject": "מתמטיקה",
+  "was": {
+   "band": "גן 2–3",
+   "subject": "עברית"
+  },
+  "reason": "The lesson computes with negative numbers and brackets, e.g. -2 + (3 - 5) = -4, which is grade 7 signed-number arithmetic and mathematics, not Hebrew for ages 2-3."
+ },
+ "reading-comprehension-grade-8": {
+  "band": "ד׳–ו׳",
+  "was": {
+   "band": "ז׳–ט׳",
+   "subject": "עברית ואוריינות"
+  },
+  "reason": "The practice text is a four-sentence fairy tale and the question is answered by copying one sentence, which is primary-school reading comprehension far below grades 7-9.",
+  "subject": "עברית והבנת הנקרא"
+ },
+ "reporting-changes": {
+  "band": "א׳–ג׳",
+  "was": {
+   "band": "גן 4–5",
+   "subject": "מתמטיקה"
+  },
+  "reason": "Learners write down two test scores, subtract two-digit numbers (90 - 75 = 15) and write a report sentence, which needs writing and grade 2-3 subtraction."
+ },
+ "rhyming-creation": {
+  "subject": "שפה ומשחק בגן",
+  "was": {
+   "band": "גן 3–4",
+   "subject": "שפה"
+  },
+  "reason": "A rhyming game for ages 3-4; after the writing lessons were moved to school bands it was the only lesson left under the broad label 'שפה' at this age, and it belongs with the other preschool language games."
+ },
+ "saving-goals": {
+  "band": "ד׳–ו׳",
+  "subject": "חינוך פיננסי",
+  "was": {
+   "band": "גן 2–3",
+   "subject": "כסף"
+  },
+  "reason": "Learner divides a price by a weekly saving amount (100/20, 120/30) to find the number of weeks, which is division with three-digit numbers; 'כסף' is an artefact label."
+ },
+ "sensitivity-budget-exercise": {
+  "band": "ד׳–ו׳",
+  "was": {
+   "band": "גן 4–5",
+   "subject": "מתמטיקה"
+  },
+  "reason": "Learners divide a 100 shekel budget by item prices (100 ÷ 20, 100 ÷ 25) and compare the results after a price change, which needs division and money reasoning from grade 4."
+ },
+ "sentence-structure-practice": {
+  "band": "א׳–ג׳",
+  "subject": "עברית",
+  "was": {
+   "band": "גן 3–4",
+   "subject": "שפה"
+  },
+  "reason": "Learners write sentences and place commas and full stops between ideas, punctuation that is taught in Hebrew lessons in grades 2-3."
+ },
+ "shifting-numbers": {
+  "band": "א׳–ג׳",
+  "was": {
+   "band": "גן 2–3",
+   "subject": "מתמטיקה"
+  },
+  "reason": "Learner computes written additions such as 5+3=8 and 10+5=15 and distinguishes the change from the final result, which is early-primary arithmetic."
+ },
+ "stamp-design": {
+  "subject": "אמנות חזותית",
+  "was": {
+   "band": "גן 4–5",
+   "subject": "אומנות"
+  },
+  "reason": "The label 'אומנות' is a one-off used by this lesson only; drawing and decorating a paper stamp design is visual art."
+ },
+ "subtracting-with-visuals": {
+  "band": "גן 5–6",
+  "was": {
+   "band": "גן 3–4",
+   "subject": "מתמטיקה"
+  },
+  "reason": "Subtraction facts within 10 with cubes (10 - 4, 7 - 3) and the idea of the remaining amount belong to the last kindergarten year, two bands above ages 3-4 who only count small sets."
+ },
+ "tone-in-communication": {
+  "band": "ד׳–ו׳",
+  "subject": "הבעה וקריאה",
+  "was": {
+   "band": "גן 2–3",
+   "subject": "כתיבה"
+  },
+  "reason": "Learner rewrites a written message postponing a meeting from formal to friendly register without changing the facts, a written-expression skill; 'כתיבה' is a one-lesson label."
+ },
+ "toy-instructions": {
+  "subject": "משחק ותנועה",
+  "was": {
+   "band": "גן 2–3",
+   "subject": "חינוך גופני"
+  },
+  "reason": "The activity is about understanding spoken instructions through toy play (jump, run, turn), not physical education, and 'חינוך גופני' is a one-lesson label."
+ },
+ "understanding-antonyms": {
+  "band": "גן 4–5",
+  "was": {
+   "band": "גן 2–3",
+   "subject": "עברית"
+  },
+  "reason": "Children must name word pairs with opposite meaning and use them in contrast sentences about yesterday and today and in a what-if question, which is beyond the speech of 2-3 year olds; it is an oral kindergarten vocabulary activity."
+ },
+ "understanding-parity": {
+  "band": "א׳–ג׳",
+  "was": {
+   "band": "גן 2–3",
+   "subject": "מתמטיקה"
+  },
+  "reason": "The lesson defines even and odd numbers by divisibility by 2 without remainder and generalises that even plus one is odd, which is grade 2-3 arithmetic."
+ },
+ "understanding-research-questions": {
+  "band": "אקדמיה",
+  "subject": "קריאה אקדמית ושיטות מחקר",
+  "was": {
+   "band": "גן 2–3",
+   "subject": "מדעים"
+  },
+  "reason": "The lesson teaches choosing the unit of analysis (people versus activity hours) from a research question in a study of exercise and heart health, a research-methods concept."
+ },
+ "understanding-synonyms": {
+  "band": "א׳–ג׳",
+  "was": {
+   "band": "גן 2–3",
+   "subject": "עברית"
+  },
+  "reason": "Learners replace a repeated word with a synonym while writing a birthday story and check it fits the sentence, which needs reading and writing at grades 1-3."
+ },
+ "understanding-vocabulary": {
+  "band": "א׳–ג׳",
+  "was": {
+   "band": "גן 2–3",
+   "subject": "עברית"
+  },
+  "reason": "Learners choose a more general new word to avoid repeating a word in a multi-sentence description and the lesson refers to understanding what they read, an early-primary expression skill rather than ages 2-3."
+ },
+ "understanding-words-in-context": {
+  "band": "א׳–ג׳",
+  "was": {
+   "band": "גן 2–3",
+   "subject": "עברית"
+  },
+  "reason": "The lesson starts by reading a short text and working out time words such as 'after' from the written sentence, which requires reading at grades 1-3."
+ }
+}

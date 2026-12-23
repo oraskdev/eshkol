@@ -19321,5 +19321,38 @@
     "url": "https://www.nhtsa.gov/sites/nhtsa.gov/files/cpsc-45-lessonplan.pdf",
     "checkedAt": "2026-12-22",
     "sourceSha256": "e3e5ad6edd904aae133f071593e094a9d7ef07be1957f10c7a0b8519f81a0c9c"
+  },
+  {
+    "lesson": "test-prep-split-over-days",
+    "sheets": [],
+    "issuer": "ויקיפדיה",
+    "title": "Study skills",
+    "scope": "הערך מסביר שבלמידה מרווחת מחלקים מפגש לימוד ארוך אחד לכמה מפגשים קצרים, גם בימים נפרדים, במקום לדחוס את כל החומר למפגש אחד, שזמן הלמידה אינו מתארך ושהחומר נזכר לזמן ארוך יותר, ומונה את הבחינה העצמית בין דרכי הלמידה היעילות. טבלאות ההכנה, הדוגמאות והשאלה נכתבו לתרגול.",
+    "printLabel": "Wikipedia (English), Study skills",
+    "url": "https://en.wikipedia.org/wiki/Study_skills",
+    "checkedAt": "2026-12-23",
+    "sourceSha256": "335f1d359a253f06120208563c782ef9a8994238e024c224b5cdfeccb2f339ec"
+  },
+  {
+    "lesson": "spaced-repetition-self-testing-schedule",
+    "sheets": [],
+    "issuer": "ויקיפדיה",
+    "title": "Spaced repetition",
+    "scope": "הערך מתאר חזרה מרווחת במרווחים הולכים וגדלים, מייחס את ראשיתה להרמן אבינגהאוס ולעקומת השכחה בשנות ה־80 של המאה ה־19, מביא את ההצעה משנת 1932 למרווחים של יום, יומיים, ארבעה ימים ושמונה ימים, ומסביר שבשיטת לייטנר כרטיס שנענה נכון עובר לקבוצה הבאה וכרטיס שגוי חוזר לראשונה. לוחות התאריכים, הכרטיסים לדוגמה והשאלה נכתבו לתרגול.",
+    "printLabel": "Wikipedia (English), Spaced repetition",
+    "url": "https://en.wikipedia.org/wiki/Spaced_repetition",
+    "checkedAt": "2026-12-23",
+    "sourceSha256": "faaad25d633f6f40ed3ff14edf4c341e9fa8a9de326be9ea3673fcc5da04eec8"
+  },
+  {
+    "lesson": "hebrew-month-lengths-molad",
+    "sheets": [],
+    "issuer": "ויקיפדיה",
+    "title": "הלוח העברי",
+    "scope": "הערך מציין שאורכו הממוצע של החודש הסינודי הוא כ־29 ימים, 12 שעות ו־44 דקות, שחודש עברי מלא הוא בן 30 יום וחודש חסר בן 29, שהחודשים באים לסירוגין ורק חשוון וכסלו משתנים, שבשנה פשוטה יש 353 עד 355 ימים, ושמחזור הירח הממוצע בלוח הוא 29 ימים, 12 שעות ו־793 חלקים מתוך 1,080 בשעה. הטבלאות, המולדות לדוגמה והשאלה נכתבו לתרגול.",
+    "printLabel": "ויקיפדיה, הלוח העברי",
+    "url": "https://he.wikipedia.org/wiki/%D7%94%D7%9C%D7%95%D7%97_%D7%94%D7%A2%D7%91%D7%A8%D7%99",
+    "checkedAt": "2026-12-23",
+    "sourceSha256": "fa9dfcc05428caf52f15a3fc36249c5f321504c1fa16960d12ba2d463057b667"
   }
 ]
