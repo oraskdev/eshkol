@@ -2,6 +2,15 @@ import textReview from "./text-review-paths.json";
 
 // UTC date of the most recent substantive learning resource edit, retained across builds.
 const recorded: Record<string, string> = {
+  "/learn/story-pause-and-predict": "2026-12-27",
+  "/learn/two-events-retell": "2026-12-27",
+  "/worksheets/tell-drum-pause": "2026-12-27",
+  "/worksheets/tell-puddle-boot": "2026-12-27",
+  "/worksheets/tell-puppet-knock": "2026-12-27",
+  "/worksheets/tell-wind-hat": "2026-12-27",
+  "/worksheets/tell-sock-pair": "2026-12-27",
+  "/worksheets/tell-block-bridge": "2026-12-27",
+  "/worksheets/tell-paper-boat": "2026-12-27",
   "/learn/rectangle-pushed-parallelogram-area": "2026-12-17",
   "/learn/grid-triangle-enclosing-rectangle": "2026-12-17",
   // Practice bank with worked solutions first added to these lessons on 17 December.

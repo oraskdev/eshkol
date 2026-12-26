@@ -19354,5 +19354,36 @@
     "url": "https://he.wikipedia.org/wiki/%D7%94%D7%9C%D7%95%D7%97_%D7%94%D7%A2%D7%91%D7%A8%D7%99",
     "checkedAt": "2026-12-23",
     "sourceSha256": "fa9dfcc05428caf52f15a3fc36249c5f321504c1fa16960d12ba2d463057b667"
+  },
+  {
+    "lesson": "story-pause-and-predict",
+    "sheets": [
+      "tell-drum-pause",
+      "tell-puddle-boot",
+      "tell-puppet-knock",
+      "tell-wind-hat"
+    ],
+    "issuer": "Centers for Disease Control and Prevention",
+    "title": "Milestones by 4 Years",
+    "scope": "השלמת ההמשך בסיפור מוכר ושיחה על מה שיקרה בהמשך. הסיפורים והתנועות מקוריים ומיועדים למשחק משותף בלבד.",
+    "printLabel": "CDC, Milestones by 4 Years",
+    "url": "https://www.cdc.gov/act-early/milestones/4-years.html",
+    "checkedAt": "2026-12-27",
+    "sourceSha256": "109369bef83926e929244650949587d518b38e84bbe88b5ea9926f08b9c1e044"
+  },
+  {
+    "lesson": "two-events-retell",
+    "sheets": [
+      "tell-sock-pair",
+      "tell-block-bridge",
+      "tell-paper-boat"
+    ],
+    "issuer": "Centers for Disease Control and Prevention",
+    "title": "Milestones by 5 Years",
+    "scope": "סיפור עם שני אירועים ומענה לשאלות פשוטות בעקבות הקראה. התיווך לצעירים והסיפורים מקוריים ואינם כלי אבחון.",
+    "printLabel": "CDC, Milestones by 5 Years",
+    "url": "https://www.cdc.gov/act-early/milestones/5-years.html",
+    "checkedAt": "2026-12-27",
+    "sourceSha256": "8d46039ecda7c95e236d489bd2fdc340a642c93d89e7139e666e62c47e521886"
   }
 ]
