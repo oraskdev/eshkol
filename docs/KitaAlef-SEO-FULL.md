@@ -1,5 +1,9 @@
 # KitaAlef · Production, content and SEO acceptance
 
+[December 27 · Preschool storytelling for ages 4–5](KitaAlef-PRESCHOOL-STORY-2026-12-27.md) · [Live receipts](../content/completion/preschool-story-dec27-live.json) · [Coverage](../content/completion/worksheet-eligible-status.json)
+
+All 2,484 API cells and 621 unions reached ten URLs. Excluding generic preschool assignments leaves 36 difficulty cells requiring evidence or more materials. The accepted sample covers ten exact-age storytelling worksheets. Keep 2,086 inspection paths open and 20 withdrawn news paths separate. Search indexing remains unverified.
+
 [December 22 · Grade 5 school bus safety and live coverage](KitaAlef-GRADE-FIVE-ROAD-SAFETY-2026-12-22.md) · [Receipts](../content/completion/grade-five-road-safety-dec22-live.json) · [Eligible coverage](../content/completion/worksheet-eligible-status.json)
 
 Grade 5 road safety reached ten worksheets per difficulty and ten distinct URLs in the union. Of 2,548 eligible cells, 1,394 meet the target and 1,154 remain open. Keep 2,287 unmapped pairs separate and carry 1,031 URLs for inspection. Google and Bing indexing for this release remains unconfirmed.

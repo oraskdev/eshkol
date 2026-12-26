@@ -1,7 +1,7 @@
 {
   "specification": "Master Completion, Growth Intelligence & Autonomous Operations, sections 1–26",
-  "verifiedAt": "2026-12-22T08:36:57.372674+00:00",
-  "verifiedRelease": "6b7b355f0ba30c8ff23b145cfc57f9664d312d82",
+  "verifiedAt": "2026-12-26T23:09:04.703308+00:00",
+  "verifiedRelease": "7dd4bf21fa4b2f99fbf65f19fc435f6f5ac36c22",
   "worksheetsAutomation": "Automation_e58f29f628588191a7618304ed85e1d5",
   "growthAutomation": "Automation_129a876ce01081918ed3114a92204970",
   "terms": "Coverage pairs without age-matched primary evidence are tracked separately. Public URLs, distinct worked prompts, explanation sections, computer capabilities and provider index membership are different measurements.",
@@ -178,29 +178,169 @@
     {
       "section": "10",
       "requirement": "Worksheet coverage",
-      "target": 2548,
-      "verifiedProductionCount": 1394,
-      "remaining": 1154,
-      "qualityVerification": "Grade 5 road safety has ten distinct URLs in each difficulty and across the union. 342 of 637 eligible pairs reach ten at all levels. 300 cells remain empty.",
+      "target": 2484,
+      "verifiedProductionCount": 2484,
+      "remaining": 0,
+      "qualityVerification": "All 2484 API cells and all 621 URL unions passed. Excluding 41 unverified general preschool URLs leaves 36 cells below ten. Keep those in review until exact age evidence and acceptance pass.",
       "dependencies": "age-matched-source-v1 production API",
       "status": "in_progress",
-      "productionEvidence": "content/completion/grade-five-road-safety-dec22-live.json",
-      "nextAction": "Refresh both branches and the live age-matched-source-v1 coverage. Grade 6 road safety currently has three distinct worksheets per level. Check grade-specific sources and existing tasks before adding seven. Do not extend the Grades 4–5 bus lesson to Grade 6. Keep the 19 general preschool URLs under separate review.",
-      "lastCheckedAt": "2026-12-22T08:36:57.372674+00:00",
+      "productionEvidence": "content/completion/preschool-story-dec27-live.json",
+      "nextAction": "Prioritize ages 3–4 mathematical thinking. Check distinct age-specific tasks and source support. Do not count general preschool material automatically. Preserve the separate PR #724 and the owner’s releases.",
+      "lastCheckedAt": "2026-12-26T23:09:04.703308+00:00",
       "inventoryEvidence": "content/completion/worksheet-eligible-status.json",
       "preschoolAudit": {
         "thresholdChanges": [
           {
+            "band": "גן 5–6",
+            "subject": "שפה וסיפור",
+            "level": "בסיס",
+            "apiEntries": 11,
+            "specificEntries": 1
+          },
+          {
+            "band": "גן 5–6",
+            "subject": "שפה וסיפור",
+            "level": "ביניים",
+            "apiEntries": 11,
+            "specificEntries": 1
+          },
+          {
+            "band": "גן 5–6",
+            "subject": "שפה וסיפור",
+            "level": "יישום",
+            "apiEntries": 14,
+            "specificEntries": 1
+          },
+          {
+            "band": "גן 5–6",
+            "subject": "שפה וסיפור",
+            "level": "העמקה",
+            "apiEntries": 11,
+            "specificEntries": 1
+          },
+          {
+            "band": "גן 3–4",
+            "subject": "חשיבה מתמטית",
+            "level": "בסיס",
+            "apiEntries": 13,
+            "specificEntries": 3
+          },
+          {
+            "band": "גן 3–4",
+            "subject": "חשיבה מתמטית",
+            "level": "ביניים",
+            "apiEntries": 13,
+            "specificEntries": 3
+          },
+          {
             "band": "גן 3–4",
             "subject": "חשיבה מתמטית",
             "level": "יישום",
+            "apiEntries": 19,
+            "specificEntries": 3
+          },
+          {
+            "band": "גן 3–4",
+            "subject": "חשיבה מתמטית",
+            "level": "העמקה",
             "apiEntries": 13,
             "specificEntries": 3
+          },
+          {
+            "band": "גן 3–4",
+            "subject": "מודעות לצליל",
+            "level": "בסיס",
+            "apiEntries": 10,
+            "specificEntries": 0
+          },
+          {
+            "band": "גן 3–4",
+            "subject": "מודעות לצליל",
+            "level": "ביניים",
+            "apiEntries": 10,
+            "specificEntries": 0
+          },
+          {
+            "band": "גן 3–4",
+            "subject": "מודעות לצליל",
+            "level": "יישום",
+            "apiEntries": 12,
+            "specificEntries": 0
+          },
+          {
+            "band": "גן 3–4",
+            "subject": "מודעות לצליל",
+            "level": "העמקה",
+            "apiEntries": 10,
+            "specificEntries": 0
+          },
+          {
+            "band": "גן 3–4",
+            "subject": "שפה וסיפור",
+            "level": "בסיס",
+            "apiEntries": 10,
+            "specificEntries": 0
+          },
+          {
+            "band": "גן 3–4",
+            "subject": "שפה וסיפור",
+            "level": "ביניים",
+            "apiEntries": 10,
+            "specificEntries": 0
+          },
+          {
+            "band": "גן 3–4",
+            "subject": "שפה וסיפור",
+            "level": "יישום",
+            "apiEntries": 13,
+            "specificEntries": 0
+          },
+          {
+            "band": "גן 3–4",
+            "subject": "שפה וסיפור",
+            "level": "העמקה",
+            "apiEntries": 10,
+            "specificEntries": 0
+          },
+          {
+            "band": "גן 4–5",
+            "subject": "חשיבה מתמטית",
+            "level": "בסיס",
+            "apiEntries": 10,
+            "specificEntries": 0
+          },
+          {
+            "band": "גן 4–5",
+            "subject": "חשיבה מתמטית",
+            "level": "ביניים",
+            "apiEntries": 10,
+            "specificEntries": 0
           },
           {
             "band": "גן 4–5",
             "subject": "חשיבה מתמטית",
             "level": "יישום",
+            "apiEntries": 16,
+            "specificEntries": 0
+          },
+          {
+            "band": "גן 4–5",
+            "subject": "חשיבה מתמטית",
+            "level": "העמקה",
+            "apiEntries": 10,
+            "specificEntries": 0
+          },
+          {
+            "band": "גן 2–3",
+            "subject": "חשיבה מתמטית",
+            "level": "בסיס",
+            "apiEntries": 10,
+            "specificEntries": 0
+          },
+          {
+            "band": "גן 2–3",
+            "subject": "חשיבה מתמטית",
+            "level": "ביניים",
             "apiEntries": 10,
             "specificEntries": 0
           },
@@ -208,6 +348,55 @@
             "band": "גן 2–3",
             "subject": "חשיבה מתמטית",
             "level": "יישום",
+            "apiEntries": 16,
+            "specificEntries": 0
+          },
+          {
+            "band": "גן 2–3",
+            "subject": "חשיבה מתמטית",
+            "level": "העמקה",
+            "apiEntries": 10,
+            "specificEntries": 0
+          },
+          {
+            "band": "גן 2–3",
+            "subject": "מודעות לצליל",
+            "level": "בסיס",
+            "apiEntries": 10,
+            "specificEntries": 0
+          },
+          {
+            "band": "גן 2–3",
+            "subject": "מודעות לצליל",
+            "level": "ביניים",
+            "apiEntries": 10,
+            "specificEntries": 0
+          },
+          {
+            "band": "גן 2–3",
+            "subject": "מודעות לצליל",
+            "level": "יישום",
+            "apiEntries": 12,
+            "specificEntries": 0
+          },
+          {
+            "band": "גן 2–3",
+            "subject": "מודעות לצליל",
+            "level": "העמקה",
+            "apiEntries": 10,
+            "specificEntries": 0
+          },
+          {
+            "band": "גן 2–3",
+            "subject": "מתמטיקה",
+            "level": "בסיס",
+            "apiEntries": 10,
+            "specificEntries": 0
+          },
+          {
+            "band": "גן 2–3",
+            "subject": "מתמטיקה",
+            "level": "ביניים",
             "apiEntries": 10,
             "specificEntries": 0
           },
@@ -215,44 +404,109 @@
             "band": "גן 2–3",
             "subject": "מתמטיקה",
             "level": "יישום",
-            "apiEntries": 15,
-            "specificEntries": 5
+            "apiEntries": 16,
+            "specificEntries": 0
+          },
+          {
+            "band": "גן 2–3",
+            "subject": "מתמטיקה",
+            "level": "העמקה",
+            "apiEntries": 10,
+            "specificEntries": 0
+          },
+          {
+            "band": "גן 2–3",
+            "subject": "שפה וסיפור",
+            "level": "בסיס",
+            "apiEntries": 10,
+            "specificEntries": 0
+          },
+          {
+            "band": "גן 2–3",
+            "subject": "שפה וסיפור",
+            "level": "ביניים",
+            "apiEntries": 10,
+            "specificEntries": 0
+          },
+          {
+            "band": "גן 2–3",
+            "subject": "שפה וסיפור",
+            "level": "יישום",
+            "apiEntries": 13,
+            "specificEntries": 0
+          },
+          {
+            "band": "גן 2–3",
+            "subject": "שפה וסיפור",
+            "level": "העמקה",
+            "apiEntries": 10,
+            "specificEntries": 0
           }
         ],
         "unionThresholdChanges": [
           {
+            "band": "גן 5–6",
+            "subject": "שפה וסיפור",
+            "apiEntries": 14,
+            "specificEntries": 1
+          },
+          {
             "band": "גן 3–4",
             "subject": "חשיבה מתמטית",
-            "apiEntries": 13,
+            "apiEntries": 19,
             "specificEntries": 3
+          },
+          {
+            "band": "גן 3–4",
+            "subject": "מודעות לצליל",
+            "apiEntries": 12,
+            "specificEntries": 0
+          },
+          {
+            "band": "גן 3–4",
+            "subject": "שפה וסיפור",
+            "apiEntries": 13,
+            "specificEntries": 0
           },
           {
             "band": "גן 4–5",
             "subject": "חשיבה מתמטית",
-            "apiEntries": 10,
+            "apiEntries": 16,
             "specificEntries": 0
           },
           {
             "band": "גן 2–3",
             "subject": "חשיבה מתמטית",
-            "apiEntries": 10,
+            "apiEntries": 16,
+            "specificEntries": 0
+          },
+          {
+            "band": "גן 2–3",
+            "subject": "מודעות לצליל",
+            "apiEntries": 12,
             "specificEntries": 0
           },
           {
             "band": "גן 2–3",
             "subject": "מתמטיקה",
-            "apiEntries": 15,
-            "specificEntries": 5
+            "apiEntries": 16,
+            "specificEntries": 0
+          },
+          {
+            "band": "גן 2–3",
+            "subject": "שפה וסיפור",
+            "apiEntries": 13,
+            "specificEntries": 0
           }
         ],
         "excludingGeneral": {
-          "total": 2548,
-          "satisfied": 1390,
-          "remaining": 1158,
-          "empty": 327
+          "total": 2484,
+          "satisfied": 2448,
+          "remaining": 36,
+          "empty": 28
         },
         "decision": "Keep published denominator. Require cohort evidence before treating a general preschool entry as accepted.",
-        "evidence": "content/completion/grade-five-road-safety-dec22-live.json#structuralAudit"
+        "evidence": "content/completion/preschool-story-dec27-live.json#structuralAudit"
       }
     },
     {
@@ -261,12 +515,12 @@
       "target": "Every printable receives a usable preview, tasks and verified solutions",
       "verifiedProductionCount": null,
       "remaining": "Open until item-level acceptance",
-      "qualityVerification": "Ten Grade 5 road safety URLs, 40 tasks and worked answers, 20 signed PDF pages, QR destinations, logo and watermark checks. Other cohorts remain open.",
+      "qualityVerification": "Ten exact-age story sheets, 40 tasks checked against answer keys and live filtered HTML. Full catalogue acceptance still open.",
       "dependencies": "Protected QA sessions and print receipts",
       "status": "in_progress",
-      "productionEvidence": "content/completion/grade-five-road-safety-dec22-live.json",
+      "productionEvidence": "content/completion/preschool-story-dec27-live.json",
       "nextAction": "Review the next eligible cohort, including individual print checks and worked answers.",
-      "lastCheckedAt": "2026-12-22T08:36:57.372674+00:00"
+      "lastCheckedAt": "2026-12-26T23:09:04.703308+00:00"
     },
     {
       "section": "12",
@@ -274,12 +528,12 @@
       "target": "Mark, domain, QR and legibility across every export type",
       "verifiedProductionCount": null,
       "remaining": "Open until item-level acceptance",
-      "qualityVerification": "Checked ten protected Hebrew reports, first-page previews, diagonal marks and QR destinations across 10 PDF pages.",
+      "qualityVerification": "Ten authorized two-page originals, 20 decoded QR footers, logos, watermark and matching first-page previews. Physical printing unverified.",
       "dependencies": "Per-file PDF and decoded QR evidence",
       "status": "in_progress",
-      "productionEvidence": "content/completion/dec22-news-live.json",
+      "productionEvidence": "content/completion/preschool-story-dec27-live.json",
       "nextAction": "Extend live print evidence to remaining export types and old worksheets.",
-      "lastCheckedAt": "2026-12-21T23:42:16.800863+00:00"
+      "lastCheckedAt": "2026-12-26T23:09:04.703308+00:00"
     },
     {
       "section": "13",
@@ -556,25 +810,25 @@
     },
     "lessons": {
       "target": 2000,
-      "verifiedProductionCount": 2079,
+      "verifiedProductionCount": 2084,
       "remaining": 0,
-      "qualityVerification": "Each new lesson links to two original school bus worksheets.",
+      "qualityVerification": "Two read-aloud lessons, seven new exact-age printables and two corrected story activities. Counts use the production progress API.",
       "dependencies": "Verified educational resources",
       "status": "met",
-      "productionEvidence": "content/completion/grade-five-road-safety-dec22-live.json",
+      "productionEvidence": "content/completion/preschool-story-dec27-live.json",
       "nextAction": "Verify current production and complete remaining educational scope",
-      "lastCheckedAt": "2026-12-22T08:36:57.372674+00:00"
+      "lastCheckedAt": "2026-12-26T23:09:04.703308+00:00"
     },
     "worksheets": {
       "target": 5000,
-      "verifiedProductionCount": 5968,
+      "verifiedProductionCount": 7005,
       "remaining": 0,
-      "qualityVerification": "Four new Grade 5 road safety printables with 16 tasks. Preserved all six existing worksheets.",
+      "qualityVerification": "Two read-aloud lessons, seven new exact-age printables and two corrected story activities. Counts use the production progress API.",
       "dependencies": "Verified educational resources",
       "status": "met",
-      "productionEvidence": "content/completion/grade-five-road-safety-dec22-live.json",
+      "productionEvidence": "content/completion/preschool-story-dec27-live.json",
       "nextAction": "Verify current production and complete remaining educational scope",
-      "lastCheckedAt": "2026-12-22T08:36:57.372674+00:00"
+      "lastCheckedAt": "2026-12-26T23:09:04.703308+00:00"
     },
     "toolsAndGames": {
       "target": 300,
@@ -698,7 +952,7 @@
       "lastCheckedAt": "2026-12-20T01:12:37.722955+00:00"
     }
   },
-  "deployment": "dep-dcl2h6lckfvc73ajurc0",
+  "deployment": "dep-dco47fdckfvc739k6p7g",
   "automationReceipts": [
     {
       "id": "Automation_e58f29f628588191a7618304ed85e1d5",
@@ -2995,7 +3249,7 @@
       "/en/stock-market-for-kids/charts",
       "/ru/stock-market-for-kids/charts"
     ],
-    "nextAction": "Carry 1031 activeInspectionPaths from content/completion/grade-five-road-safety-dec22-live.json in the existing capped URL Inspection job. Preserve source holds, recheck GA4, Bing, live national views and recrawl evidence."
+    "nextAction": "Carry 2086 activeInspectionPaths from content/completion/preschool-story-dec27-live.json in the existing capped URL Inspection job. Preserve the 20 editorial holds. Submit only public canonical URLs."
   },
   "pairLabVerification": {
     "verifiedAt": "2026-12-14T15:26:19.661567+00:00",
@@ -4058,5 +4312,15 @@
     "snapshot": "content/completion/worksheet-eligible-status.json",
     "remainingCells": 1154,
     "pendingInspectionFile": "content/completion/grade-five-road-safety-dec22-live.json#activeInspectionPaths"
+  },
+  "preschoolStoryVerification": {
+    "verifiedAt": "2026-12-26T23:09:04.703308+00:00",
+    "release": "7dd4bf21fa4b2f99fbf65f19fc435f6f5ac36c22",
+    "report": "docs/KitaAlef-PRESCHOOL-STORY-2026-12-27.md",
+    "evidence": "content/completion/preschool-story-dec27-live.json",
+    "snapshot": "content/completion/worksheet-eligible-status.json",
+    "remainingCells": 0,
+    "exactAgeReview": 36,
+    "pendingInspectionFile": "content/completion/preschool-story-dec27-live.json#activeInspectionPaths"
   }
 }
