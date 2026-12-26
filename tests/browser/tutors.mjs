@@ -11,7 +11,7 @@ const db = new PrismaClient();
 const browser = await chromium.launch({ executablePath: process.env.CHROMIUM_PATH || "/usr/bin/chromium", args: ["--no-sandbox"] });
 // Letters only: the key is part of a tutor's name, and seven digits in a row are refused there as a phone number.
 const letters = (id) => id.slice(0, 8).replace(/\d/g, (d) => "ghijklmnop"[d]);
-const key = letters(randomUUID()), email = `tutor-${key}@example.invalid`, imported = `import-${key}@example.invalid`;
+const key = letters(randomUUID()), email = `tutor-${key}@example.invalid`, imported = `import-${key}@example.invalid`, parent = `parent-${key}@example.invalid`;
 const errors = [];
 let admin, room;
 const watch = (page) => page.on("pageerror", (e) => errors.push(e.message));
@@ -144,6 +144,65 @@ try {
   await mine.getByText("הפרטים נמחקו").waitFor();
   assert.equal(await db.tutorAd.count({ where: { contactEmail: imported } }), 0);
 
+  // Before the opening a parent finds no list and no tutor page; the super admin gets a preview.
+  const { id: annaId } = await db.tutorAd.findFirstOrThrow({ where: { owner: { email } } });
+  assert.equal((await mine.goto(base + "/tutors/" + annaId)).status(), 404);
+  await mine.goto(base + "/tutors?preview=1");
+  assert.equal(await mine.locator("#results").count(), 0);
+  await board.goto(base + "/tutors?preview=1&subject=math&grade=2");
+  assert.match(await board.locator("section", { has: board.locator("#results") }).innerText(), /חיפה/);
+  assert.doesNotMatch(await board.locator("article").first().innerText(), /Анна/);
+  await shot(board, "board-preview");
+  await board.goto(base + "/admin/growth/tutors");
+  assert.ok(await board.getByRole("button", { name: "פתיחת הלוח להורים" }).isDisabled());
+
+  // Open board. The server remembers the answer for a minute, so the test waits for the change.
+  await db.editorialSetting.upsert({ where: { key: "tutors-open" }, create: { key: "tutors-open", enabled: true }, update: { enabled: true } });
+  for (let i = 0; i < 40 && (await mine.request.get(base + "/tutors/" + annaId)).status() !== 200; i++) await mine.waitForTimeout(2000);
+  await mine.goto(base + "/tutors");
+  await mine.locator('select[name="subject"]').selectOption("math");
+  await mine.locator('input[name="city"]').fill("חיפה");
+  await fits(mine, "board");
+  await mine.locator("form[role=search] button").click();
+  await mine.waitForURL(/subject=math/);
+  assert.doesNotMatch(await mine.locator("article").first().innerText(), /Анна/);
+  assert.equal(await mine.locator('link[rel="canonical"]').getAttribute("href"), "https://kitaalef.com/tutors");
+  await shot(mine, "board");
+  await mine.getByRole("link", { name: /לפרטים ולפנייה/ }).first().click();
+  await mine.waitForURL("**/tutors/" + annaId);
+  assert.doesNotMatch(await mine.locator("article").innerText(), /Анна/);
+  await mine.locator('input[name="email"]').fill(parent);
+  await mine.locator('input[name="password"]').fill(randomUUID());
+  await mine.getByRole("button", { name: "פתיחת חשבון" }).click();
+  await mine.getByRole("alert").filter({ hasText: "בגיר" }).waitFor();
+  await mine.getByLabel("מלאו לי 18.").check();
+  await mine.getByRole("button", { name: "פתיחת חשבון" }).click();
+  await mine.getByText("אשרו את כתובת האימייל:").waitFor();
+  await db.learningAccount.update({ where: { email: parent }, data: { verifiedAt: new Date() } });
+  await mine.getByRole("button", { name: /אישרתי את הכתובת/ }).click();
+  await mine.locator('textarea[name="message"]').waitFor();
+  assert.match(await mine.locator("article").innerText(), /Анна/);
+  await mine.getByRole("button", { name: "שליחת ההודעה" }).click();
+  await mine.getByRole("alert").filter({ hasText: "20 עד 1,000" }).waitFor();
+  await mine.locator('textarea[name="message"]').fill("שלום, הבת שלי בכיתה ב׳ וצריכה עזרה בחיבור ובחיסור.");
+  await mine.getByRole("checkbox", { name: /אני מאשר/ }).check();
+  await fits(mine, "contact");
+  await shot(mine, "contact");
+  await mine.getByRole("button", { name: "שליחת ההודעה" }).click();
+  // No mail provider in the preview: the parent is told so and nothing is kept.
+  await mine.getByRole("alert").filter({ hasText: "לא נשלחה" }).waitFor();
+  assert.equal(await db.tutorContact.count({ where: { account: { email: parent } } }), 0);
+  await mine.locator("summary").filter({ hasText: "דיווח" }).click();
+  await mine.getByRole("button", { name: "שליחת הדיווח" }).click();
+  await mine.getByText("הדיווח התקבל").waitFor();
+  await board.goto(base + "/admin/growth/tutors");
+  await board.getByRole("button", { name: "המודעה תקינה, להשאיר" }).click();
+  await board.getByText("הדיווחים נמחקו").waitFor();
+  await shot(board, "admin-board");
+  await board.getByRole("button", { name: "סגירת הלוח להורים" }).click();
+  await board.getByText("הלוח נסגר להורים.").waitFor();
+  assert.equal((await mine.goto(base + "/tutors/" + annaId)).status(), 404);
+
   // The tutor edits, then removes the ad.
   page.on("dialog", (d) => d.accept());
   await page.getByRole("button", { name: "Изменить" }).click();
@@ -158,7 +217,8 @@ try {
   console.log("tutors: ok");
 } finally {
   await browser.close();
-  await db.learningAccount.deleteMany({ where: { email } });
+  await db.editorialSetting.deleteMany({ where: { key: "tutors-open" } });
+  await db.learningAccount.deleteMany({ where: { email: { in: [email, parent] } } });
   await db.tutorAd.deleteMany({ where: { contactEmail: { endsWith: imported } } });
   if (admin) await db.user.delete({ where: { id: admin.id } });
   if (room) await db.classRoom.delete({ where: { id: room.id } });

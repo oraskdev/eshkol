@@ -57,7 +57,7 @@ describe("tutors shown on a lesson", () => {
     expect((await tutorsFor(need, "he")).map((x) => x.priceMin)).toEqual([90]);
   });
   it("gives no name, description or id", async () => {
-    await add({ city: "חיפה" }, { contactEmail: "secret@example.com" });
+    await add({ city: "חיפה" }, { contactEmail: "secret@example.com", noticeAt: new Date() });
     const [one] = await tutorsFor(need, "he");
     expect(Object.keys(one).sort()).toEqual(["city", "grades", "langs", "places", "priceMax", "priceMin", "subjects"]);
     expect(JSON.stringify(one)).not.toMatch(/סודי|secret/);

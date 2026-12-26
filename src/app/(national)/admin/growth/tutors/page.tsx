@@ -3,9 +3,11 @@ import { notFound } from "next/navigation";
 import { requireZone } from "@/lib/auth/session";
 import { israelTime } from "@/lib/growth/accounts-filter";
 import { approvedAds, reviewQueue, tutorTotals } from "@/lib/tutors/ads";
-import { cityName, gradeName, PLACES, priceText, REJECT_REASONS, SUBJECTS, TEACH_LANGS, type TutorAdData } from "@/lib/tutors/options";
+import { boardCounts, boardOpen, OPEN_FROM } from "@/lib/tutors/board";
+import { HIDE_AFTER, reportedAds } from "@/lib/tutors/contact";
+import { cityName, gradeName, PLACES, priceText, REJECT_REASONS, REPORT_REASONS, type ReportReason, SUBJECTS, TEACH_LANGS, type TutorAdData } from "@/lib/tutors/options";
 import { scriptOf } from "@/lib/tutors/parse";
-import { decideAction, noticesAction, takeDownAction } from "./actions";
+import { boardAction, decideAction, keepAction, noticesAction, openingNoticesAction, takeDownAction } from "./actions";
 import { ImportForm } from "./ImportForm";
 import "../growth.css";
 
@@ -18,6 +20,7 @@ const SCRIPT_HE = { he: "עברית", ar: "ערבית", ru: "רוסית", latin:
 const MESSAGES: Record<string, string> = {
   approve: "המודעה אושרה.", reject: "המודעה הוחזרה לתיקון.", down: "המודעה הוסרה מהלוח.", notices: "ההודעות נשלחות עכשיו.",
   changed: "המודעה השתנתה או כבר טופלה. בדקו את הנוסח המעודכן.", read: "כדי לאשר יש לסמן שקראתם את כל הטקסט.",
+  opened: "הלוח פתוח להורים.", closed: "הלוח נסגר להורים.", few: "עוד אין מספיק מורים לפתיחה.", legal: "כדי לפתוח יש לסמן שהתנאים והפרטיות נבדקו.", kept: "המודעה נשארת בלוח והדיווחים נמחקו.",
 };
 
 function Ad({ ad }: { ad: TutorAdData }) {
@@ -39,9 +42,9 @@ export default async function TutorsAdmin({ searchParams }: { searchParams: Prom
   const auth = await requireZone("admin");
   if (!auth.isSuperAdmin) notFound();
   const q = await searchParams, page = Math.max(1, Math.min(1000, Math.trunc(Number(q.page)) || 1));
-  const [totals, queue, approved] = await Promise.all([tutorTotals(), reviewQueue(), approvedAds((page - 1) * PER_PAGE, PER_PAGE + 1)]);
+  const [open, board, reports, totals, queue, approved] = await Promise.all([boardOpen(), boardCounts(), reportedAds(), tutorTotals(), reviewQueue(), approvedAds((page - 1) * PER_PAGE, PER_PAGE + 1)]);
   const metrics: [string, number, string][] = [
-    ["מאושרים", totals.live, `פתיחה להורים: מ־30 מורים, מהם 15 בהכנה לכיתה א׳ (עכשיו ${totals.firstGrade})`],
+    ["מאושרים", totals.live, `בהכנה לכיתה א׳: ${totals.firstGrade}`],
     ["ממתינים לבדיקה", totals.pending, "היעד: תשובה תוך 48 שעות"],
     ["עוד לא אישרו אימייל", totals.unverified, "יופיעו כאן אחרי שיאשרו"],
     ["הוחזרו לתיקון", totals.returned, `מתוך הייבוא: ${totals.imported} מורים`],
@@ -49,11 +52,47 @@ export default async function TutorsAdmin({ searchParams }: { searchParams: Prom
   return (
     <div className="growth" dir="rtl">
       <header className="growth-header">
-        <div><span className="growth-kicker">מרכז הצמיחה</span><h1>מורים פרטיים</h1><p>לפני הפתיחה להורים מוצג באתר רק מספר המורים, החל מעשרה. תיבת המורים בעמודי השיעורים מוצגת בינתיים רק לך.</p></div>
+        <div><span className="growth-kicker">מרכז הצמיחה</span><h1>מורים פרטיים</h1><p>{open ? "הלוח פתוח להורים: רשימת המורים, הפנייה אליהם והתיבה בעמודי השיעורים." : "לפני הפתיחה להורים מוצג באתר רק מספר המורים, החל מעשרה. את הלוח ואת התיבה בעמודי השיעורים אפשר לראות בינתיים רק מכאן."}</p></div>
         <Link prefetch={false} className="growth-export" href="/tutors">לעמוד באתר</Link>
       </header>
       {q.m && MESSAGES[q.m] && <p role="status"><strong>{MESSAGES[q.m]}</strong></p>}
       <div className="growth-metrics">{metrics.map(([k, n, note]) => <div key={k} className="growth-metric"><span>{k}</span><strong>{n.toLocaleString("he-IL")}</strong><small>{note}</small></div>)}</div>
+
+      <section className="growth-panel" id="board">
+        <h2>{open ? "הלוח פתוח להורים" : "פתיחה להורים"}</h2>
+        <p>מורים שאפשר להציג: {board.tutors} מתוך {OPEN_FROM.tutors}. בהכנה לכיתה א׳: {board.firstGrade} מתוך {OPEN_FROM.firstGrade}.</p>
+        {open ? (
+          <>
+            {board.noticesLeft > 0 && <form action={openingNoticesAction} className="growth-period"><p>{board.noticesLeft} מודעות של מורים שביקשו הודעה על הפתיחה ועוד לא קיבלו. <button>שליחת ההודעות</button></p></form>}
+            <form action={boardAction} className="growth-period"><input type="hidden" name="open" value="0" /><button>סגירת הלוח להורים</button></form>
+          </>
+        ) : (
+          <>
+            <p><Link prefetch={false} href="/tutors?preview=1">תצוגה מקדימה של הלוח</Link></p>
+            <form action={boardAction} className="growth-period">
+              <input type="hidden" name="open" value="1" />
+              <label style={{ display: "flex", gap: ".5rem", alignItems: "center" }}><input type="checkbox" name="legal" />עורך דין בדק את התנאים, הפרטיות והכללים לעבודה עם קטינים</label>
+              <button disabled={!board.ready}>פתיחת הלוח להורים</button>
+            </form>
+            {!board.ready && <p className="growth-muted">הכפתור ייפתח כשיהיו מספיק מורים.</p>}
+          </>
+        )}
+      </section>
+
+      {reports.length > 0 && (
+        <section className="growth-panel" id="reports">
+          <h2>דיווחים על מודעות</h2>
+          <p className="growth-muted">אחרי {HIDE_AFTER} דיווחים מחשבונות שונים המודעה מוסתרת עד להחלטה שלך.</p>
+          {reports.map((r) => (
+            <article key={r.id} style={{ borderTop: "1px solid var(--line,#d5e2e7)", paddingBlock: "1rem" }}>
+              <p><strong>{r.hidden ? "מוסתרת" : "עדיין בלוח"}</strong> · {r.reasons.map((x) => REPORT_REASONS[x as ReportReason] ?? x).join(", ")}</p>
+              <Ad ad={r.ad} />
+              <form action={keepAction} className="growth-period"><input type="hidden" name="id" value={r.id} /><button>המודעה תקינה, להשאיר</button></form>
+              <form action={takeDownAction} className="growth-period"><input type="hidden" name="id" value={r.id} /><Reasons /><button>הסרה מהלוח</button></form>
+            </article>
+          ))}
+        </section>
+      )}
 
       <section className="growth-panel" id="queue">
         <h2>ממתינים לבדיקה</h2>
@@ -83,7 +122,7 @@ export default async function TutorsAdmin({ searchParams }: { searchParams: Prom
         <h2>הוספת מורים מקובץ</h2>
         <p className="growth-muted">רק מורים שאישרו פרסום בכתב. לכל אחד נשלחת הודעה עם קישור לצפייה בפרטים ולהסרה. הקובץ עצמו לא נשמר, ומספרי טלפון לא נקלטים.</p>
         <ImportForm />
-        {totals.noticesLeft > 0 && <form action={noticesAction}><p>{totals.noticesLeft} מורים עוד לא קיבלו הודעה. <button>שליחה חוזרת</button></p></form>}
+        {totals.noticesLeft > 0 && <form action={noticesAction} className="growth-period"><p>{totals.noticesLeft} מורים עוד לא קיבלו הודעה. <button>שליחה חוזרת</button></p></form>}
       </section>
 
       <section className="growth-panel" id="approved">

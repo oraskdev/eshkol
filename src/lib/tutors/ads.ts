@@ -109,12 +109,15 @@ export async function deleteTutorDataFor(tx: Tx, accountId: string, email: strin
 }
 
 /** Approved tutors, without accounts labelled as tests. */
-const approved = { live: { not: Prisma.AnyNull }, OR: [{ ownerId: null }, { owner: { qaSynthetic: false } }] } satisfies Prisma.TutorAdWhereInput;
+const approved = { live: { not: Prisma.AnyNull }, hiddenAt: null, OR: [{ ownerId: null }, { owner: { qaSynthetic: false } }] } satisfies Prisma.TutorAdWhereInput;
+/** What parents may see: approved, and an imported tutor has already been told about the ad. */
+export const shown = { AND: [approved, { OR: [{ contactEmail: null }, { ownerId: { not: null } }, { noticeAt: { not: null } }] }] } satisfies Prisma.TutorAdWhereInput;
+export const teaches = (path: "subjects" | "grades" | "places" | "langs", keys: string[]) =>
+  ({ OR: keys.map((k) => ({ live: { path: [path], array_contains: [k] } })) }) satisfies Prisma.TutorAdWhereInput;
 /** Approved ads that teach one of the subjects to one of the grades. */
 export async function approvedMatching(subjects: Subject[], grades: Grade[], take = 300) {
-  const has = (path: string, keys: string[]) => ({ OR: keys.map((k) => ({ live: { path: [path], array_contains: [k] } })) });
   const rows = await prisma.tutorAd.findMany({
-    where: { AND: [approved, has("subjects", subjects), has("grades", grades)] },
+    where: { AND: [shown, teaches("subjects", subjects), teaches("grades", grades)] },
     select: { id: true, live: true }, orderBy: { id: "asc" }, take,
   });
   return rows.map((r) => ({ id: r.id, ad: data(r.live)! }));
@@ -164,9 +167,11 @@ export async function decideAd(id: string, revision: number, decision: "approve"
     const { count } = await tx.tutorAd.updateMany({
       where: { id, revision, status: "PENDING" },
       data: decision === "approve"
-        ? { live: row.draft as Prisma.InputJsonValue, draft: Prisma.DbNull, status: "APPROVED", reason: null, approvedAt: new Date() }
+        ? { live: row.draft as Prisma.InputJsonValue, draft: Prisma.DbNull, status: "APPROVED", reason: null, approvedAt: new Date(), hiddenAt: null }
         : { status: "REJECTED", reason },
     });
+    // The reviewer has just read the text, so earlier reports are settled.
+    if (count && decision === "approve") await tx.tutorReport.deleteMany({ where: { adId: id } });
     return count ? { ok: true, mail: mailFor(row, decision === "approve" ? "approved" : "rejected", reason) } : { ok: false };
   });
 }
@@ -176,8 +181,9 @@ export async function takeDownAd(id: string, reason: string): Promise<{ ok: bool
   return prisma.$transaction(async (tx) => {
     const row = await tx.tutorAd.findFirst({ where: { id, live: { not: Prisma.AnyNull } }, select: recipient });
     if (!row) return { ok: false };
-    await tx.tutorAd.update({ where: { id }, data: { live: Prisma.DbNull, draft: (row.draft ?? row.live) as Prisma.InputJsonValue, status: "REJECTED", reason: reason as RejectReason, revision: { increment: 1 } } });
+    await tx.tutorReport.deleteMany({ where: { adId: id } });
+    await tx.tutorAd.update({ where: { id }, data: { live: Prisma.DbNull, draft: (row.draft ?? row.live) as Prisma.InputJsonValue, status: "REJECTED", reason: reason as RejectReason, hiddenAt: null, revision: { increment: 1 } } });
     return { ok: true, mail: mailFor(row, "removed", reason) };
   });
 }
-export { store as adJson };
+export { data as adData, store as adJson };

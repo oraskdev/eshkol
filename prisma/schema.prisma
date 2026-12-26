@@ -698,6 +698,8 @@ model LearningAccount {
   events           LearningEvent[]
   received         LearningDelivery[]
   tutorAds         TutorAd[]
+  tutorContacts    TutorContact[]
+  tutorReports     TutorReport[]
 
   @@index([createdAt])
 }
@@ -729,6 +731,12 @@ model TutorAd {
   /// utm_source of the invitation, when the link carried one.
   channel        String?
   approvedAt     DateTime?
+  /// Reported by several accounts: off the board until the super admin decides.
+  hiddenAt       DateTime?
+  /// The one e-mail about the opening went out.
+  openingSentAt  DateTime?
+  contacts       TutorContact[]
+  reports        TutorReport[]
   createdAt      DateTime         @default(now())
   updatedAt      DateTime         @updatedAt
 
@@ -1182,4 +1190,33 @@ model StoredFile {
   updatedAt DateTime @updatedAt @map("updated_at")
 
   @@map("stored_file")
+}
+
+/// A parent's message to a tutor. Sent by e-mail and deleted after 90 days.
+model TutorContact {
+  id        String          @id @default(cuid())
+  adId      String
+  ad        TutorAd         @relation(fields: [adId], references: [id], onDelete: Cascade)
+  accountId String
+  account   LearningAccount @relation(fields: [accountId], references: [id], onDelete: Cascade)
+  message   String
+  phone     String?
+  createdAt DateTime        @default(now())
+
+  @@index([accountId, createdAt])
+  @@index([adId])
+  @@index([createdAt])
+}
+
+model TutorReport {
+  id        String          @id @default(cuid())
+  adId      String
+  ad        TutorAd         @relation(fields: [adId], references: [id], onDelete: Cascade)
+  accountId String
+  account   LearningAccount @relation(fields: [accountId], references: [id], onDelete: Cascade)
+  reason    String
+  createdAt DateTime        @default(now())
+
+  @@unique([adId, accountId])
+  @@index([accountId])
 }

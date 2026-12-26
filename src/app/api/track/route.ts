@@ -35,6 +35,8 @@ export async function POST(req: NextRequest) {
   } else await presence;
   if (Math.random() < 0.02) await prisma.$transaction([
     prisma.pageView.deleteMany({where:{createdAt:{lt:new Date(now.getTime()-180*864e5)}}}),
+    // Parents' messages to tutors are kept for 90 days, as the privacy policy says.
+    prisma.tutorContact.deleteMany({where:{createdAt:{lt:new Date(now.getTime()-90*864e5)}}}),
     prisma.visitorPresence.deleteMany({where:{lastSeen:{lt:new Date(now.getTime()-864e5)}}}),
   ]);
   const response=empty();

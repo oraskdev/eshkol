@@ -4,6 +4,7 @@ import { hashToken, newToken } from "@/lib/auth/tokens";
 import { isValidEmail } from "@/lib/inbox";
 import { checkAd, type AdError } from "./ad";
 import { adJson, CONSENT_VERSION, optOutFingerprint } from "./ads";
+import { boardOpen } from "./board";
 import { mailLocale, sendTutorMail } from "./mail";
 import { findPlaces, findSubjects, gradesFromList, langsFromList, normalize, priceFromCell, scriptOf } from "./parse";
 import { LIMITS, type TutorAdData } from "./options";
@@ -149,6 +150,7 @@ export async function runImport(text: string, publish: boolean) {
 /** Tells imported tutors what is stored and how to remove it. Safe to run again: only unsent notices go out. */
 export async function sendImportNotices(send = sendTutorMail, pause = 600) {
   const rows = await prisma.tutorAd.findMany({ where: { contactEmail: { not: null }, noticeAt: null }, select: { id: true, contactEmail: true, locale: true, draft: true, live: true }, take: MAX_ROWS });
+  const open = await boardOpen();
   let sent = 0;
   for (const r of rows) {
     const token = newToken();
@@ -156,7 +158,7 @@ export async function sendImportNotices(send = sendTutorMail, pause = 600) {
     const { count } = await prisma.tutorAd.updateMany({ where: { id: r.id, noticeAt: null }, data: { manageToken: hashToken(token) } });
     if (!count) continue;
     const ad = (r.draft ?? r.live) as unknown as TutorAdData;
-    if (await send({ to: r.contactEmail!, locale: mailLocale(r.locale), name: ad.name, kind: "imported", token, key: "tutor-notice-" + hashToken(token).slice(0, 24) })) {
+    if (await send({ to: r.contactEmail!, locale: mailLocale(r.locale), name: ad.name, kind: "imported", open, token, key: "tutor-notice-" + hashToken(token).slice(0, 24) })) {
       await prisma.tutorAd.updateMany({ where: { id: r.id }, data: { noticeAt: new Date() } });
       sent++;
     }

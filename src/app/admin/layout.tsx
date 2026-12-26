@@ -3,6 +3,7 @@ import { requireZone } from "@/lib/auth/session";
 import { getBrand } from "@/lib/classroom";
 import { prisma } from "@/lib/db";
 import { waitingCount } from "@/lib/tutors/ads";
+import { reportedCount } from "@/lib/tutors/contact";
 
 const NAV = [
   { href: "/admin", label: "לוח בקרה", emoji: "📊" },
@@ -24,7 +25,7 @@ export default async function AdminLayout({ children }: { children: React.ReactN
   const auth = await requireZone("admin");
   const brand = await getBrand();
   const unread = await prisma.inboxMessage.count({ where: { direction: "IN", isRead: false } });
-  const tutors = auth.isSuperAdmin ? await waitingCount() : 0;
+  const tutors = auth.isSuperAdmin ? (await Promise.all([waitingCount(), reportedCount()])).reduce((a, b) => a + b) : 0;
   const nav = (auth.isSuperAdmin ? [{ href: "/admin/growth", label: "מרכז הצמיחה הארצי", emoji: "📈" }, { href: "/admin/growth/tutors", label: tutors ? `מורים פרטיים (${tutors})` : "מורים פרטיים", emoji: "🎓" }, ...NAV] : NAV).map((n) => (n.href === "/admin/inbox" && unread ? { ...n, label: `דואר (${unread})` } : n));
   return (
     <StaffShell brandName={brand.appNameHe} zoneLabel={auth.isSuperAdmin ? "ניהול ראשי" : "ניהול"} nav={nav} userName={auth.displayName}

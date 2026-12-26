@@ -2,6 +2,7 @@ import { learner, json, sameSiteJSON } from "@/lib/learning/access";
 import { requestLocale } from "@/lib/learning/account-links";
 import { rateLimit } from "@/lib/rate-limit";
 import { clientIp } from "@/lib/request";
+import { contactTutor, reportTutor } from "@/lib/tutors/contact";
 import { adByToken, precheck, removeByToken, removeMyAd, submitAd } from "@/lib/tutors/ads";
 
 export async function POST(req: Request) {
@@ -22,6 +23,10 @@ export async function POST(req: Request) {
   }
   if (!rateLimit("tutor-ad:" + account.id, 12, 60000)) return json({ error: "rate" }, 429);
   if (b.mode === "remove") return (await removeMyAd(account, b.id)) ? json({ ok: true }) : json({}, 404);
+  if (b.mode === "contact" || b.mode === "report") {
+    const { status, error } = await (b.mode === "contact" ? contactTutor : reportTutor)(account, b);
+    return json(error ? { error } : { ok: true }, status);
+  }
   if (b.mode !== "submit") return json({}, 400);
   const { status, error } = await submitAd(account, { ...b, locale: b.locale ?? requestLocale(req) });
   return json(status === 201 ? { ok: true, verified: !!account.verifiedAt } : { error }, status);
