@@ -19385,5 +19385,36 @@
     "url": "https://www.cdc.gov/act-early/milestones/5-years.html",
     "checkedAt": "2026-12-27",
     "sourceSha256": "8d46039ecda7c95e236d489bd2fdc340a642c93d89e7139e666e62c47e521886"
+  },
+  {
+    "lesson": "count-once-at-preschool",
+    "sheets": [
+      "play-count-sleepy-bears",
+      "play-count-clap-echo",
+      "play-count-laundry-basket",
+      "play-count-five-parking-places"
+    ],
+    "issuer": "Department for Education, England",
+    "title": "Development Matters · Mathematics · 3 and 4-year-olds",
+    "scope": "הנחיות המנייה לגיל שלוש וארבע כוללות התאמת מספר אחד לכל חפץ עד חמש והבנה שהמספר האחרון מתאר את הכמות. הפעילויות והדוגמאות מקוריות.",
+    "printLabel": "DfE, Development Matters, ages 3–4",
+    "url": "https://www.gov.uk/government/publications/development-matters--2/development-matters",
+    "checkedAt": "2026-12-27",
+    "sourceSha256": "20892ded3d72417881f995df9888607b90464f65c798c3467caa5476cad7d932"
+  },
+  {
+    "lesson": "more-less-by-pairing",
+    "sheets": [
+      "play-count-picnic-plates",
+      "play-count-books-spread-out",
+      "play-count-hat-shop"
+    ],
+    "issuer": "Department for Education, England",
+    "title": "Development Matters · Mathematics · 3 and 4-year-olds",
+    "scope": "ההנחיות לגיל שלוש וארבע כוללות השוואת כמויות בעזרת המילים יותר ופחות. משחקי ההתאמה, הסיפורים והפתרונות מקוריים.",
+    "printLabel": "DfE, Development Matters, ages 3–4",
+    "url": "https://www.gov.uk/government/publications/development-matters--2/development-matters",
+    "checkedAt": "2026-12-27",
+    "sourceSha256": "20892ded3d72417881f995df9888607b90464f65c798c3467caa5476cad7d932"
   }
 ]
