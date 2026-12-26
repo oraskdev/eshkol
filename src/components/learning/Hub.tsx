@@ -59,6 +59,7 @@ export async function Hub({
                   ["/magazine/category/kindergarten", "מדריכי הגן"],
                 ],
                 teachers: [
+                  ["/tutors", "פרסום שיעורים פרטיים בחינם"],
                   ["/tools/quiz-points", "בניית ניקוד למבחן"],
                   ["/magazine/exit-slip", "בניית פתק יציאה לשיעור"],
                   ["/dashboard#group-practice", "בוחן לקבוצה ובדיקה אוטומטית"],
@@ -71,10 +72,12 @@ export async function Hub({
                   ["/tools/required-final", "ציון יעד"],
                   ["/calendars#universities", "לוח אקדמי"],
                   ["/dashboard#plan-heading", "תוכנית לימוד וטיימר"],
+                  ["/tutors", "פרסום שיעורים פרטיים בחינם"],
                 ],
                 parents: [
                   ["/dashboard#plan-heading", "תוכנית הלמידה המשפחתית"],
                   ["/calendars", "תכנון חופשות"],
+                  ["/tutors", "מורים פרטיים"],
                   ["/magazine/category/parents", "רעיונות למשפחה"],
                 ],
               } as Record<string, string[][]>

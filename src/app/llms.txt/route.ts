@@ -8,6 +8,7 @@ export function GET() {
     `- [תרגול אנגלית לכיתה א׳](${SITE}/worksheets/collections/grade-1/english)`,
     `- [חדשות חינוך](${SITE}/news)`, `- [לוחות לימודים](${SITE}/calendars)`,
     `- [איך זה עובד](${SITE}/about)`, `- [רעיונות לוועד](${SITE}/class-committee-ideas)`,
+    `- [מורים פרטיים: הצטרפות בחינם](${SITE}/tutors): הרשמה מוקדמת של מורים פרטיים, מתחילים בהכנה לכיתה א׳. בעברית, בערבית, באנגלית וברוסית.`,
     ...guides.map(g => `- [${g.title}](${SITE}${guidePath(g)}): ${g.description}`),
     "", `קשר: ${SALES}`, `מפת האתר: ${SITE}/sitemap.xml`, ""];
   return new Response(lines.join("\n"),{headers:{"Content-Type":"text/plain; charset=utf-8"}});

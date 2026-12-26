@@ -1,6 +1,7 @@
 "use client";
 import { useState } from "react";
 import { useRouter } from "next/navigation";
+import { useT } from "@/lib/i18n/client";
 export async function accountRequest(body: unknown) {
   const r = await fetch("/api/learning/account", {
     method: "POST",
@@ -67,6 +68,7 @@ export function AccountPrivacy({
   );
 }
 export function RedeemLink({ kind }: { kind: string }) {
+  const t = useT();
   const [note, setNote] = useState(""),
     [done, setDone] = useState(false);
   return (
@@ -81,19 +83,19 @@ export function RedeemLink({ kind }: { kind: string }) {
             token: new URLSearchParams(location.hash.slice(1)).get("token"),
             password: data.get("password"),
           });
-          setNote(r.text || r.error);
+          setNote(t(r.text || r.error));
           if (r.text) {
             setDone(true);
             history.replaceState(null, "", location.pathname);
           }
         } catch {
-          setNote("הפעולה נכשלה. אפשר לנסות שוב.");
+          setNote(t("הפעולה נכשלה. אפשר לנסות שוב."));
         }
       }}
     >
       {kind === "reset" && (
         <label>
-          סיסמה חדשה{" "}
+          {t("סיסמה חדשה")}{" "}
           <input
             required
             type="password"
@@ -105,13 +107,13 @@ export function RedeemLink({ kind }: { kind: string }) {
         </label>
       )}
       <button disabled={done} className="market-button">
-        {kind === "unsubscribe"
+        {t(kind === "unsubscribe"
           ? "ביטול ההרשמה לדיוור"
           : kind === "delete"
             ? "אישור מחיקה לצמיתות"
             : kind === "reset"
               ? "שמירת הסיסמה"
-              : "אישור כתובת האימייל"}
+              : "אישור כתובת האימייל")}
       </button>
       <p role="status">{note}</p>
     </form>

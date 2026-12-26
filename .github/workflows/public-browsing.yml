@@ -48,4 +48,5 @@ jobs:
           export CHROMIUM_PATH="$(command -v google-chrome)"
           xvfb-run -a npm run test:browsing
           node tests/browser/study-plan.mjs
+          node tests/browser/tutors.mjs
           node tests/browser/group-learning.mjs

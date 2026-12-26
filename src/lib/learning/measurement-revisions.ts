@@ -466,6 +466,7 @@ const recorded: Record<string, string> = {
   "/parents/mishpahton": "2026-12-14",
   "/ru/stock-market-for-kids": "2026-12-14",
   "/ru/stock-market-for-kids/charts": "2026-12-14",
+  "/tutors": "2026-12-26",
   "/stock-market-for-kids": "2026-12-14",
   "/stock-market-for-kids/charts": "2026-12-14",
   "/worksheets/aquarium-fill-line": "2026-12-14",

@@ -26,6 +26,7 @@ export async function SiteFrame({ children }: { children: React.ReactNode }) {
         <Link id="contact-entry" href="/custom-apps#contact">
           {t("אפליקציות לכיתות ולגנים")}
         </Link>
+        <Link href="/tutors">{t("מורים פרטיים")}</Link>
         <Link href="/cookies">{t("מדיניות עוגיות")}</Link>
         <CookieSettingsButton />
         <Link href="/accessibility">{t("הצהרת נגישות")}</Link>

@@ -81,6 +81,7 @@ export default async function Dashboard() {
       }),
       prisma.learningPlan.findUnique({ where: { accountId: a.id } }),
     ]);
+  const tutorAds = await prisma.tutorAd.count({ where: { ownerId: a.id } });
   const groups = await prisma.learningAssignment.findMany({
     where: { ownerId: a.id },
     select: {
@@ -142,6 +143,14 @@ export default async function Dashboard() {
         <p>
           <Link href={href}>חומרים בשבילי</Link> ·{" "}
           <Link href="/calendars">לוחות שנה</Link>
+          {(tutorAds > 0 || a.persona === "מורה") && (
+            <>
+              {" · "}
+              <Link href="/tutors/join">
+                {tutorAds ? "מודעת המורה הפרטי שלי" : "פרסום שיעורים פרטיים בחינם"}
+              </Link>
+            </>
+          )}
         </p>
         <StudyPlan
           plan={plan}

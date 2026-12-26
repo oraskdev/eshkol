@@ -1,0 +1,174 @@
+import "server-only";
+import { createHmac } from "node:crypto";
+import { Prisma } from "@prisma/client";
+import { prisma } from "@/lib/db";
+import { hashToken } from "@/lib/auth/tokens";
+import { utmToken } from "@/lib/growth/signals";
+import { checkAd, type AdError } from "./ad";
+import { mailLocale, type TutorMail } from "./mail";
+import { LIMITS, REJECT_REASONS, type RejectReason, type TutorAdData } from "./options";
+
+export const CONSENT_VERSION = "tutor-ad-2026-12";
+/** The total is shown to the public only from this many approved tutors. */
+export const PUBLIC_COUNT_FROM = 10;
+
+type Account = { id: string; email: string; verifiedAt: Date | null };
+type Tx = Prisma.TransactionClient;
+const data = (v: Prisma.JsonValue | null) => v as unknown as TutorAdData | null;
+const store = (v: TutorAdData) => v as unknown as Prisma.InputJsonValue;
+
+/** Keyed, so a leaked table does not reveal which addresses opted out. */
+export function optOutFingerprint(email: string) {
+  const key = process.env.SESSION_SECRET || "dev-only-insecure-secret";
+  return createHmac("sha256", key).update("tutor-opt-out:" + email.trim().toLowerCase()).digest("hex");
+}
+async function deleteAd(tx: Tx, ad: { id: string; contactEmail: string | null }) {
+  await tx.tutorAd.deleteMany({ where: { id: ad.id } });
+  if (ad.contactEmail) await tx.tutorOptOut.createMany({ data: [{ fingerprint: optOutFingerprint(ad.contactEmail) }], skipDuplicates: true });
+}
+
+/** An imported ad belongs to whoever proves they own its e-mail address. */
+export async function claimImported(account: Account) {
+  if (!account.verifiedAt) return;
+  await prisma.tutorAd.updateMany({ where: { ownerId: null, contactEmail: account.email.toLowerCase() }, data: { ownerId: account.id } });
+}
+
+export type MyAd = { id: string; status: string; reason: string | null; ad: TutorAdData; live: boolean };
+export async function myAds(account: Account): Promise<MyAd[]> {
+  await claimImported(account);
+  const rows = await prisma.tutorAd.findMany({ where: { ownerId: account.id }, orderBy: { createdAt: "asc" } });
+  return rows.flatMap((r) => {
+    const ad = data(r.draft) ?? data(r.live);
+    return ad ? [{ id: r.id, status: r.status, reason: r.reason, ad, live: !!r.live }] : [];
+  });
+}
+
+export type SubmitResult = { status: 201 | 400 | 403 | 404 | 429; error?: AdError | "consent" | "limit" };
+/** The checks that need no account, so a tutor fixes the form before opening one. */
+export function precheck(input: unknown): { ad: TutorAdData; error?: undefined } | { ad?: undefined; error: AdError | "consent" } {
+  const b = (input && typeof input === "object" ? input : {}) as Record<string, unknown>;
+  const checked = checkAd(b.ad);
+  if (checked.error) return checked;
+  return b.adult === true && b.accurate === true && b.consent === true ? checked : { error: "consent" };
+}
+/**
+ * Saves a new ad or an edit for review. An unverified account may save, but its ad
+ * stays out of the review queue until the e-mail address is confirmed.
+ */
+export async function submitAd(account: Account, input: unknown): Promise<SubmitResult> {
+  const b = (input && typeof input === "object" ? input : {}) as Record<string, unknown>;
+  const checked = precheck(b);
+  if (!checked.ad) return { status: 400, error: checked.error };
+  const draft = store(checked.ad);
+  const common = {
+    draft, status: "PENDING", reason: null, locale: mailLocale(b.locale), openingNotice: b.openingNotice === true,
+    consentVersion: CONSENT_VERSION, consentAt: new Date(), consentMethod: "form",
+  };
+  return prisma.$transaction(async (tx) => {
+    // Same lock as account deletion, so an ad can never outlive its account and the limit holds.
+    const [locked] = await tx.$queryRaw<{ id: string }[]>`SELECT id FROM "LearningAccount" WHERE id=${account.id} FOR UPDATE`;
+    if (!locked) return { status: 403 } as const;
+    if (typeof b.id === "string" && b.id) {
+      const { count } = await tx.tutorAd.updateMany({ where: { id: b.id, ownerId: account.id }, data: { ...common, revision: { increment: 1 } } });
+      return { status: count ? 201 : 404 } as const;
+    }
+    if ((await tx.tutorAd.count({ where: { ownerId: account.id } })) >= LIMITS.ads) return { status: 429, error: "limit" } as const;
+    await tx.tutorAd.create({ data: { ...common, ownerId: account.id, channel: utmToken(b.channel) || null } });
+    return { status: 201 } as const;
+  });
+}
+
+export async function removeMyAd(account: Account, id: unknown) {
+  if (typeof id !== "string") return false;
+  return prisma.$transaction(async (tx) => {
+    const ad = await tx.tutorAd.findFirst({ where: { id, ownerId: account.id }, select: { id: true, contactEmail: true } });
+    if (ad) await deleteAd(tx, ad);
+    return !!ad;
+  });
+}
+
+const validToken = (token: unknown): token is string => typeof token === "string" && /^[\w-]{43}$/.test(token);
+/** The private link in the import notice: shows what is stored. */
+export async function adByToken(token: unknown) {
+  if (!validToken(token)) return null;
+  const row = await prisma.tutorAd.findUnique({ where: { manageToken: hashToken(token) }, select: { draft: true, live: true } });
+  return row && (data(row.draft) ?? data(row.live));
+}
+export async function removeByToken(token: unknown) {
+  if (!validToken(token)) return false;
+  return prisma.$transaction(async (tx) => {
+    const ad = await tx.tutorAd.findUnique({ where: { manageToken: hashToken(token) }, select: { id: true, contactEmail: true } });
+    if (ad) await deleteAd(tx, ad);
+    return !!ad;
+  });
+}
+/** Part of account deletion: an import that was never claimed holds the same address. */
+export async function deleteTutorDataFor(tx: Tx, accountId: string, email: string) {
+  const ads = await tx.tutorAd.findMany({ where: { OR: [{ ownerId: accountId }, { contactEmail: email.toLowerCase() }] }, select: { id: true, contactEmail: true } });
+  for (const ad of ads) await deleteAd(tx, ad);
+}
+
+/** Approved tutors, without accounts labelled as tests. */
+const approved = { live: { not: Prisma.AnyNull }, OR: [{ ownerId: null }, { owner: { qaSynthetic: false } }] } satisfies Prisma.TutorAdWhereInput;
+export const approvedCount = () => prisma.tutorAd.count({ where: approved });
+export async function publicTutorCount() {
+  const n = await approvedCount().catch(() => 0);
+  return n >= PUBLIC_COUNT_FROM ? n : null;
+}
+
+const waiting = { status: "PENDING", OR: [{ ownerId: null }, { owner: { verifiedAt: { not: null } } }] } satisfies Prisma.TutorAdWhereInput;
+export const waitingCount = () => prisma.tutorAd.count({ where: waiting });
+export async function reviewQueue(take = 50) {
+  const rows = await prisma.tutorAd.findMany({ where: waiting, orderBy: { updatedAt: "asc" }, take });
+  return rows.flatMap((r) => (r.draft ? [{ id: r.id, revision: r.revision, draft: data(r.draft)!, live: data(r.live), imported: !!r.contactEmail, updatedAt: r.updatedAt }] : []));
+}
+export async function approvedAds(skip = 0, take = 50) {
+  const rows = await prisma.tutorAd.findMany({ where: { live: { not: Prisma.AnyNull } }, orderBy: [{ approvedAt: "desc" }, { id: "asc" }], skip, take });
+  return rows.map((r) => ({ id: r.id, live: data(r.live)!, imported: !!r.contactEmail, approvedAt: r.approvedAt }));
+}
+export async function tutorTotals() {
+  const [live, firstGrade, pending, unverified, returned, imported, noticesLeft] = await Promise.all([
+    approvedCount(),
+    prisma.tutorAd.count({ where: { AND: [approved, { live: { path: ["subjects"], array_contains: ["first-grade"] } }] } }),
+    waitingCount(),
+    prisma.tutorAd.count({ where: { status: "PENDING", owner: { verifiedAt: null } } }),
+    prisma.tutorAd.count({ where: { status: "REJECTED" } }),
+    prisma.tutorAd.count({ where: { contactEmail: { not: null } } }),
+    prisma.tutorAd.count({ where: { contactEmail: { not: null }, noticeAt: null } }),
+  ]);
+  return { live, firstGrade, pending, unverified, returned, imported, noticesLeft };
+}
+
+const recipient = { id: true, revision: true, draft: true, live: true, locale: true, contactEmail: true, owner: { select: { email: true } } } satisfies Prisma.TutorAdSelect;
+type Decided = Prisma.TutorAdGetPayload<{ select: typeof recipient }>;
+function mailFor(row: Decided, kind: TutorMail["kind"], reason?: string): TutorMail | null {
+  const to = row.owner?.email ?? row.contactEmail, ad = data(row.draft) ?? data(row.live);
+  return to && ad ? { to, locale: mailLocale(row.locale), name: ad.name, kind, reason, key: `tutor-${row.id}-${row.revision}-${kind}` } : null;
+}
+
+/** Decides exactly the text the reviewer saw: a newer edit makes the decision fail. Returns the e-mail to send. */
+export async function decideAd(id: string, revision: number, decision: "approve" | "reject", reason?: string): Promise<{ ok: boolean; mail?: TutorMail | null }> {
+  if (decision === "reject" && !(reason && reason in REJECT_REASONS)) return { ok: false };
+  return prisma.$transaction(async (tx) => {
+    const row = await tx.tutorAd.findFirst({ where: { AND: [{ id, revision }, waiting] }, select: recipient });
+    if (!row?.draft) return { ok: false };
+    const { count } = await tx.tutorAd.updateMany({
+      where: { id, revision, status: "PENDING" },
+      data: decision === "approve"
+        ? { live: row.draft as Prisma.InputJsonValue, draft: Prisma.DbNull, status: "APPROVED", reason: null, approvedAt: new Date() }
+        : { status: "REJECTED", reason },
+    });
+    return count ? { ok: true, mail: mailFor(row, decision === "approve" ? "approved" : "rejected", reason) } : { ok: false };
+  });
+}
+/** Takes an approved ad off the board. The tutor keeps the text and may fix and resend it. */
+export async function takeDownAd(id: string, reason: string): Promise<{ ok: boolean; mail?: TutorMail | null }> {
+  if (!(reason in REJECT_REASONS)) return { ok: false };
+  return prisma.$transaction(async (tx) => {
+    const row = await tx.tutorAd.findFirst({ where: { id, live: { not: Prisma.AnyNull } }, select: recipient });
+    if (!row) return { ok: false };
+    await tx.tutorAd.update({ where: { id }, data: { live: Prisma.DbNull, draft: (row.draft ?? row.live) as Prisma.InputJsonValue, status: "REJECTED", reason: reason as RejectReason, revision: { increment: 1 } } });
+    return { ok: true, mail: mailFor(row, "removed", reason) };
+  });
+}
+export { store as adJson };

@@ -62,6 +62,28 @@ it("translates the Russian hub for new immigrants into every language", () => {
   expect(keys.filter((k) => !ALL_AR[k] || !ALL_EN[k] || !ALL_RU[k])).toEqual([]);
 });
 
+it("translates the tutors pages, their messages and the e-mail confirmation page into every language", async () => {
+  const { tutorDict } = await import("../src/lib/i18n/dict/tutors");
+  const { GRADE_LETTERS } = await import("../src/lib/tutors/options");
+  const literals = (files: string[]) => files.flatMap((f) => [...readFileSync(f, "utf8").matchAll(/"([^"\n]*[֐-׿][^"\n]*)"/g)].map((m) => m[1])).filter((k) => !(GRADE_LETTERS as readonly string[]).includes(k));
+  // The join form gets only the tutors dictionary, so everything it can show must be in that file.
+  const form = literals([
+    "src/app/tutors/page.tsx", "src/app/tutors/join/page.tsx", "src/app/tutors/manage/page.tsx",
+    "src/components/tutors/TutorJoin.tsx", "src/components/tutors/TutorManage.tsx", "src/components/tutors/AdView.tsx", "src/lib/tutors/options.ts",
+    "src/lib/tutors/mail.ts", "src/lib/learning/account-links.ts", "src/app/api/learning/auth/route.ts", "src/app/api/learning/oauth/route.ts",
+  ]);
+  expect(form.length).toBeGreaterThan(150);
+  // Translated with the page frame, and "מורה" is a stored value that is never shown.
+  const frame = new Set(["נתיב ניווט", "בית", "דפי עבודה", "מורה"]);
+  for (const locale of ["ar", "en", "ru"] as const)
+    expect(form.filter((k) => !tutorDict(locale)[k] && !frame.has(k)), locale).toEqual([]);
+  const page = literals(["src/app/learning-account/[kind]/page.tsx"]);
+  expect(page.filter((k) => !ALL_AR[k] || !ALL_EN[k] || !ALL_RU[k])).toEqual([]);
+  const redeem = readFileSync("src/components/learning/AccountPrivacy.tsx", "utf8").split("export function RedeemLink")[1];
+  const labels = [...redeem.matchAll(/"([^"\n]*[֐-׿][^"\n]*)"/g)].map((m) => m[1]);
+  expect(labels.filter((k) => !CHROME_AR[k] || !CHROME_EN[k] || !CHROME_RU[k])).toEqual([]);
+});
+
 it("keeps the remembered language on unprefixed links and ignores a forged header", () => {
   const res = proxy(new NextRequest("https://kitaalef.com/learn", { headers: { cookie: "kita_locale=en", "x-kita-locale": "ar" } }));
   expect(res.headers.get("x-middleware-request-x-kita-locale")).toBe("en");
