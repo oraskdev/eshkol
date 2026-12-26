@@ -89,16 +89,18 @@ export function readFilters(q: Query): Filters {
   if (max >= LIMITS.price[0] && max <= LIMITS.price[1]) f.max = max;
   return JSON.parse(JSON.stringify(f));
 }
-export type BoardItem = TutorSummary & { id: string; name?: string; description?: string };
+export type BoardItem = TutorSummary & { id: string; name?: string; description?: string; byPhone?: boolean };
 export const BOARD_PAGE = 20;
+/** Tutors who did not state it stay in the list, after those who match; the page says what to ask. */
+const orUnstated = (path: "grades" | "langs", key: string) => ({ OR: [teaches(path, [key]), { live: { path: [path], equals: [] } }] });
 /** One page of the board. The name and the description are added only for a signed-in reader. */
 export async function searchTutors(f: Filters, o: { locale: Locale; member: boolean; page?: number; now?: Date }) {
   const rows = await prisma.tutorAd.findMany({
     where: { AND: [
       shown,
       ...(f.subject ? [teaches("subjects", [f.subject])] : []),
-      ...(f.grade ? [teaches("grades", [f.grade])] : []),
-      ...(f.lang ? [teaches("langs", [f.lang])] : []),
+      ...(f.grade ? [orUnstated("grades", f.grade)] : []),
+      ...(f.lang ? [orUnstated("langs", f.lang)] : []),
       ...(f.online ? [teaches("places", ["online"])] : []),
       ...(f.city ? [{ live: { path: ["city"], equals: f.city } }] : []),
     ] },
@@ -107,13 +109,15 @@ export async function searchTutors(f: Filters, o: { locale: Locale; member: bool
   // A tutor whose price is by talk stays in the list: the parent can ask.
   const all = rows.map((r) => ({ id: r.id, ad: adData(r.live)! })).filter(({ ad }) => !f.max || ad.priceMin === null || ad.priceMin <= f.max);
   const pages = Math.max(1, Math.ceil(all.length / BOARD_PAGE)), page = Math.min(Math.max(1, o.page ?? 1), pages);
-  const items = fairOrder(all, o.locale, o.now ?? new Date()).slice((page - 1) * BOARD_PAGE, page * BOARD_PAGE)
+  const stated = ({ ad }: { ad: TutorAdData }) => (!f.grade || ad.grades.includes(f.grade)) && (!f.lang || ad.langs.includes(f.lang));
+  const ordered = fairOrder(all, o.locale, o.now ?? new Date());
+  const items = [...ordered.filter(stated), ...ordered.filter((r) => !stated(r))].slice((page - 1) * BOARD_PAGE, page * BOARD_PAGE)
     .map(({ id, ad }): BoardItem => ({ id, ...summary(ad), ...(o.member ? { name: ad.name, description: ad.description } : {}) }));
   return { items, total: all.length, page, pages };
 }
 export async function boardAd(id: string, member: boolean): Promise<BoardItem | null> {
   if (!/^[a-z0-9]{20,40}$/.test(id)) return null;
-  const row = await prisma.tutorAd.findFirst({ where: { AND: [{ id }, shown] }, select: { live: true } });
+  const row = await prisma.tutorAd.findFirst({ where: { AND: [{ id }, shown] }, select: { live: true, ownerId: true, contactPhone: true } });
   const ad = row && adData(row.live);
-  return ad ? { id, ...summary(ad), ...(member ? { name: ad.name, description: ad.description } : {}) } : null;
+  return ad ? { id, ...summary(ad), byPhone: !row.ownerId && !!row.contactPhone, ...(member ? { name: ad.name, description: ad.description } : {}) } : null;
 }

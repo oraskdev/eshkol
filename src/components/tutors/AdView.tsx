@@ -14,7 +14,7 @@ export function AdView({ ad, t, locale }: { ad: TutorAdData; t: (he: string) => 
   return (
     <div className={s.ad}>
       <h3><bdi>{ad.name}</bdi></h3>
-      <dl>{facts.map(([k, v]) => <div key={k}><dt>{t(k)}</dt><dd>{v}</dd></div>)}</dl>
+      <dl>{facts.map(([k, v]) => <div key={k}><dt>{t(k)}</dt><dd>{v || t("לא צוין")}</dd></div>)}</dl>
       <p dir="auto" className={s.text}>{ad.description}</p>
     </div>
   );

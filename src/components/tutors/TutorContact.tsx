@@ -27,7 +27,7 @@ const PARENT_TEXT = {
   register: "פתיחת חשבון", login: "כניסה",
 };
 
-export function TutorContact({ dict, id, account, google }: { dict: Dict; id: string; account: { email: string; verified: boolean } | null; google: boolean }) {
+export function TutorContact({ dict, id, byPhone, account, google }: { dict: Dict; id: string; byPhone: boolean; account: { email: string; verified: boolean } | null; google: boolean }) {
   const t = (he: string) => dict[he] ?? he, router = useRouter();
   const [error, setError] = useState(""), [busy, setBusy] = useState(false), [sent, setSent] = useState(false), [length, setLength] = useState(0);
   const started = useRef(false), done = useRef<HTMLDivElement>(null);
@@ -46,6 +46,8 @@ export function TutorContact({ dict, id, account, google }: { dict: Dict; id: st
   if (!account)
     return <Account t={t} google={google} error={error} setError={setError} busy={busy} setBusy={setBusy} words={PARENT_TEXT} persona="הורה" askAdult done={() => router.refresh()} />;
   if (!account.verified) return <Verify t={t} email={account.email} why="כדי לפנות למורה, אשרו את כתובת האימייל:" next={() => router.refresh()} />;
+
+  if (byPhone) return <><Phone t={t} id={id} /><Report t={t} id={id} /></>;
 
   async function submit(form: HTMLFormElement) {
     const data = new FormData(form);
@@ -87,6 +89,29 @@ export function TutorContact({ dict, id, account, google }: { dict: Dict; id: st
       </form>
       <Report t={t} id={id} />
     </>
+  );
+}
+
+/** A tutor without an e-mail: the number appears after a click, and every new number counts toward the daily limit. */
+function Phone({ t, id }: { t: (he: string) => string; id: string }) {
+  const [phone, setPhone] = useState(""), [error, setError] = useState(""), [busy, setBusy] = useState(false);
+  async function show() {
+    setBusy(true);
+    setError("");
+    const r = await tutorRequest({ mode: "phone", id });
+    setBusy(false);
+    if (r.status === 200 && r.data.phone) return setPhone(r.data.phone);
+    setError(t(ERRORS[String(r.data.error ?? "")] ?? "הפעולה לא הושלמה. נסו שוב בעוד דקה."));
+  }
+  return (
+    <section aria-labelledby="contact-title">
+      <h2 id="contact-title">{t("פנייה למורה")}</h2>
+      <p>{t("המורה הזה עונה בטלפון או בוואטסאפ. אל תכתבו בהודעה הראשונה שם מלא או פרטים מזהים של הילד.")}</p>
+      {phone
+        ? <p role="status" className={s.row}><a className="market-button" dir="ltr" href={"tel:" + phone}>{phone.replace(/^\+972(\d\d)(\d{3})(\d+)$/, "0$1-$2-$3")}</a><a href={"https://wa.me/" + phone.slice(1)} target="_blank" rel="noopener noreferrer nofollow">{t("הודעה בוואטסאפ")}</a></p>
+        : <p><button type="button" className="market-button" disabled={busy} onClick={() => void show()}>{t("הצגת הטלפון של המורה")}</button></p>}
+      {error && <p role="alert" className={s.error}>{error}</p>}
+    </section>
   );
 }
 

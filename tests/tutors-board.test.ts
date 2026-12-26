@@ -2,7 +2,7 @@ import { afterAll, beforeEach, describe, expect, it, vi } from "vitest";
 import { prisma, resetDb } from "./helpers";
 import { approvedAds, decideAd, reviewQueue, submitAd, takeDownAd } from "@/lib/tutors/ads";
 import { boardAd, boardCounts, boardOpen, readFilters, searchTutors, sendOpeningNotices, setBoardOpen } from "@/lib/tutors/board";
-import { contactTutor, keepReported, reportedAds, reportedCount, reportTutor } from "@/lib/tutors/contact";
+import { contactTutor, keepReported, reportedAds, reportedCount, reportTutor, tutorPhone } from "@/lib/tutors/contact";
 import { tutorMail, type TutorMail } from "@/lib/tutors/mail";
 import { EMPTY_AD, type TutorAdData } from "@/lib/tutors/options";
 import { parseIntent } from "@/lib/learning/intent";
@@ -137,6 +137,30 @@ describe("contacting a tutor", () => {
     await prisma.tutorAd.delete({ where: { id: b.id } });
     expect(await prisma.tutorContact.count()).toBe(0);
   });
+});
+
+describe("a tutor with only a phone number", () => {
+  const add = () => tutor({}, { ownerId: null, contactPhone: "+97250" + String(1e7 + n++).slice(1), noticeAt: new Date() });
+  it("shows the number only to a confirmed parent who asks, within the daily limit", async () => {
+    const ad = await add(), parent = await account();
+    await force(false);
+    expect((await tutorPhone(parent, { id: ad.id })).status).toBe(404);
+    await force();
+    expect(await boardAd(ad.id, true)).toMatchObject({ byPhone: true });
+    expect(JSON.stringify([await boardAd(ad.id, true), await searchTutors({}, { locale: "he", member: true })])).not.toContain("+972");
+    expect(await tutorPhone(await account(undefined, false), { id: ad.id })).toEqual({ status: 403, error: "verify" });
+    expect(await tutorPhone(parent, { id: ad.id })).toEqual({ status: 200, phone: ad.contactPhone });
+    expect((await tutorPhone(parent, { id: ad.id })).status).toBe(200);
+    for (let i = 0; i < 9; i++) expect((await tutorPhone(parent, { id: (await add()).id })).status).toBe(200);
+    expect(await tutorPhone(parent, { id: (await add()).id })).toEqual({ status: 429, error: "daily" });
+    expect((await tutorPhone(await account(), { id: (await tutor()).id })).status).toBe(404);
+  });
+});
+
+it("keeps tutors who did not state a grade or language, after those who match", async () => {
+  const blank = await tutor({ grades: [], langs: [] }), match = await tutor({ grades: ["3"] });
+  await tutor({ grades: ["9"] });
+  expect((await searchTutors({ grade: "3", lang: "he" }, { locale: "he", member: false })).items.map((x) => x.id)).toEqual([match.id, blank.id]);
 });
 
 describe("reports", () => {

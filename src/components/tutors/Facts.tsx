@@ -10,7 +10,12 @@ export function tutorFacts(ad: TutorSummary, t: T, locale: Locale) {
     [cityName(ad.city, locale), ...ad.places.map((p) => t(PLACES[p]))].filter(Boolean).join(", "),
     ad.langs.map((l) => t(TEACH_LANGS[l])).join(", "),
     priceText(ad, t),
-  ];
+  ].filter(Boolean);
+}
+/** What the tutor did not state, so that a parent knows what to ask. */
+export function notStated(ad: TutorSummary, t: T) {
+  const missing = [!ad.grades.length && "כיתות", !ad.places.length && "איפה מלמדים", !ad.langs.length && "שפות הוראה"].filter((x) => typeof x === "string");
+  return missing.length ? t("לא צוין:") + " " + missing.map((x) => t(x)).join(", ") + ". " + t("כדאי לשאול את המורה.") : "";
 }
 /** What a parent should do before a first lesson. Shown on the board and next to the contact form. */
 export function SafetyTips({ t }: { t: T }) {

@@ -1,7 +1,7 @@
 import Link from "next/link";
 import { notFound } from "next/navigation";
 import { SiteFrame } from "@/components/marketing/SiteFrame";
-import { SafetyTips, tutorFacts } from "@/components/tutors/Facts";
+import { notStated, SafetyTips, tutorFacts } from "@/components/tutors/Facts";
 import { TutorContact } from "@/components/tutors/TutorContact";
 import s from "@/components/tutors/tutors.module.css";
 import { googleEnabled } from "@/lib/auth/google";
@@ -28,10 +28,11 @@ export default async function Tutor({ params }: { params: Promise<{ id: string }
         <h1>{ad.subjects.map((k) => t(SUBJECTS[k])).join(", ")}</h1>
         {ad.name && <p><strong><bdi>{ad.name}</bdi></strong></p>}
         <ul>{tutorFacts(ad, t, t.locale).map((x, i) => <li key={i}>{x}</li>)}</ul>
+        {notStated(ad, t) && <p className={s.hint}>{notStated(ad, t)}</p>}
         {ad.description && <p dir="auto" className={s.text}>{ad.description}</p>}
         {view === "preview" && <p className={s.hint}>{t("תצוגה מקדימה: אי אפשר לשלוח פניות עד שהלוח ייפתח להורים.")}</p>}
         <div className={s.join}>
-          <TutorContact dict={tutorDict(t.locale)} id={ad.id} account={account && { email: account.email, verified: !!account.verifiedAt }} google={googleEnabled()} />
+          <TutorContact dict={tutorDict(t.locale)} id={ad.id} byPhone={!!ad.byPhone} account={account && { email: account.email, verified: !!account.verifiedAt }} google={googleEnabled()} />
         </div>
         <SafetyTips t={t} />
       </article>

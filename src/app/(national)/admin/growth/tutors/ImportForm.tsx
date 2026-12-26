@@ -20,12 +20,15 @@ export function ImportForm() {
     [rows, setRows] = useState<PreviewRow[] | null>(null),
     [note, setNote] = useState(""),
     [busy, setBusy] = useState(false),
-    [publish, setPublish] = useState(false);
+    [publish, setPublish] = useState(false),
+    [confirmed, setConfirmed] = useState(false);
   const ready = rows?.filter((r) => !r.problems.length && !r.known) ?? [];
+  const byPhone = ready.filter((r) => r.byPhone).length, ask = ready.some((r) => r.unconfirmed);
   const other = rows?.filter((r) => r.problems.length || r.known) ?? [];
   async function choose(file?: File) {
     setRows(null);
     setPublish(false);
+    setConfirmed(false);
     setNote("");
     if (!file) return;
     if (/\.xlsx?$/i.test(file.name)) return setNote("זה קובץ אקסל. שמרו אותו כ־CSV UTF-8 ובחרו שוב.");
@@ -43,8 +46,8 @@ export function ImportForm() {
   async function run() {
     setBusy(true);
     try {
-      const r = await importAction(text, publish);
-      setNote(r.error ?? `נוספו ${r.added} מורים, מהם ${r.approved} מאושרים. ההודעות אליהם נשלחות עכשיו.`);
+      const r = await importAction(text, publish, confirmed);
+      setNote(r.error ?? `נוספו ${r.added} מורים, מהם ${r.approved} מאושרים. הודעות האימייל נשלחות עכשיו. למורים עם טלפון בלבד שולחים מהרשימה למטה.`);
       if (!r.error) { setRows(null); setText(""); router.refresh(); }
     } catch {
       setNote("הייבוא לא הושלם. אפשר לבחור את הקובץ שוב; מי שכבר נוסף לא יוכפל.");
@@ -57,7 +60,7 @@ export function ImportForm() {
       <p role="status">{busy ? "רגע…" : note}</p>
       {rows && (
         <>
-          <p><strong>{ready.length}</strong> מוכנים להוספה · <strong>{other.length}</strong> לא יתווספו</p>
+          <p><strong>{ready.length}</strong> מוכנים להוספה · <strong>{other.length}</strong> לא יתווספו{byPhone > 0 && <> · <strong>{byPhone}</strong> עם טלפון בלבד</>}</p>
           {other.length > 0 && (
             <ul>{other.map((r) => <li key={r.line}>שורה {r.line} · <bdi>{r.name || "בלי שם"}</bdi>: {r.known ?? r.problems.join("; ")}</li>)}</ul>
           )}
@@ -65,7 +68,8 @@ export function ImportForm() {
             <>
               <details><summary>מי יתווסף</summary><ul>{ready.map((r) => <li key={r.line}><bdi>{r.name}</bdi>{r.foreign && " · לא בעברית, ימתין לאישור"}</li>)}</ul></details>
               <label style={{ display: "flex", gap: ".5rem" }}><input type="checkbox" checked={publish} onChange={(e) => setPublish(e.target.checked)} />קראתי את המודעות בעברית ואפשר לאשר אותן מיד</label>
-              <button type="button" disabled={busy} onClick={() => void run()}>הוספת {ready.length} מורים ושליחת הודעה לכל אחד</button>
+              {ask && <label style={{ display: "flex", gap: ".5rem" }}><input type="checkbox" checked={confirmed} onChange={(e) => setConfirmed(e.target.checked)} />כל המורים בקובץ אישרו לי לפרסם אותם ב־KitaAlef, ומלאו להם 18</label>}
+              <button type="button" disabled={busy || (ask && !confirmed)} onClick={() => void run()}>הוספת {ready.length} מורים ושליחת הודעה לכל אחד</button>
             </>
           )}
         </>

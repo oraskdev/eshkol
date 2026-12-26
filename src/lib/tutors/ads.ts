@@ -18,13 +18,14 @@ const data = (v: Prisma.JsonValue | null) => v as unknown as TutorAdData | null;
 const store = (v: TutorAdData) => v as unknown as Prisma.InputJsonValue;
 
 /** Keyed, so a leaked table does not reveal which addresses opted out. */
-export function optOutFingerprint(email: string) {
+export function optOutFingerprint(contact: string) {
   const key = process.env.SESSION_SECRET || "dev-only-insecure-secret";
-  return createHmac("sha256", key).update("tutor-opt-out:" + email.trim().toLowerCase()).digest("hex");
+  return createHmac("sha256", key).update("tutor-opt-out:" + contact.trim().toLowerCase()).digest("hex");
 }
-async function deleteAd(tx: Tx, ad: { id: string; contactEmail: string | null }) {
+async function deleteAd(tx: Tx, ad: { id: string; contactEmail: string | null; contactPhone: string | null }) {
   await tx.tutorAd.deleteMany({ where: { id: ad.id } });
-  if (ad.contactEmail) await tx.tutorOptOut.createMany({ data: [{ fingerprint: optOutFingerprint(ad.contactEmail) }], skipDuplicates: true });
+  const contact = ad.contactEmail ?? ad.contactPhone;
+  if (contact) await tx.tutorOptOut.createMany({ data: [{ fingerprint: optOutFingerprint(contact) }], skipDuplicates: true });
 }
 
 /** An imported ad belongs to whoever proves they own its e-mail address. */
@@ -81,7 +82,7 @@ export async function submitAd(account: Account, input: unknown): Promise<Submit
 export async function removeMyAd(account: Account, id: unknown) {
   if (typeof id !== "string") return false;
   return prisma.$transaction(async (tx) => {
-    const ad = await tx.tutorAd.findFirst({ where: { id, ownerId: account.id }, select: { id: true, contactEmail: true } });
+    const ad = await tx.tutorAd.findFirst({ where: { id, ownerId: account.id }, select: { id: true, contactEmail: true, contactPhone: true } });
     if (ad) await deleteAd(tx, ad);
     return !!ad;
   });
@@ -91,27 +92,34 @@ const validToken = (token: unknown): token is string => typeof token === "string
 /** The private link in the import notice: shows what is stored. */
 export async function adByToken(token: unknown) {
   if (!validToken(token)) return null;
-  const row = await prisma.tutorAd.findUnique({ where: { manageToken: hashToken(token) }, select: { draft: true, live: true } });
-  return row && (data(row.draft) ?? data(row.live));
+  const row = await prisma.tutorAd.findUnique({ where: { manageToken: hashToken(token) }, select: { draft: true, live: true, contactPhone: true } });
+  const ad = row && (data(row.draft) ?? data(row.live));
+  return ad ? { ad, byPhone: !!row.contactPhone } : null;
 }
 export async function removeByToken(token: unknown) {
   if (!validToken(token)) return false;
   return prisma.$transaction(async (tx) => {
-    const ad = await tx.tutorAd.findUnique({ where: { manageToken: hashToken(token) }, select: { id: true, contactEmail: true } });
+    const ad = await tx.tutorAd.findUnique({ where: { manageToken: hashToken(token) }, select: { id: true, contactEmail: true, contactPhone: true } });
     if (ad) await deleteAd(tx, ad);
     return !!ad;
   });
 }
+/** A tutor who was added with a phone number moves the ad to an account; from then on parents write by e-mail. */
+export async function claimByToken(account: Account, token: unknown) {
+  if (!validToken(token) || !account.verifiedAt) return false;
+  const { count } = await prisma.tutorAd.updateMany({ where: { manageToken: hashToken(token), ownerId: null, contactEmail: null }, data: { ownerId: account.id, contactPhone: null } });
+  return count > 0;
+}
 /** Part of account deletion: an import that was never claimed holds the same address. */
 export async function deleteTutorDataFor(tx: Tx, accountId: string, email: string) {
-  const ads = await tx.tutorAd.findMany({ where: { OR: [{ ownerId: accountId }, { contactEmail: email.toLowerCase() }] }, select: { id: true, contactEmail: true } });
+  const ads = await tx.tutorAd.findMany({ where: { OR: [{ ownerId: accountId }, { contactEmail: email.toLowerCase() }] }, select: { id: true, contactEmail: true, contactPhone: true } });
   for (const ad of ads) await deleteAd(tx, ad);
 }
 
 /** Approved tutors, without accounts labelled as tests. */
 const approved = { live: { not: Prisma.AnyNull }, hiddenAt: null, OR: [{ ownerId: null }, { owner: { qaSynthetic: false } }] } satisfies Prisma.TutorAdWhereInput;
 /** What parents may see: approved, and an imported tutor has already been told about the ad. */
-export const shown = { AND: [approved, { OR: [{ contactEmail: null }, { ownerId: { not: null } }, { noticeAt: { not: null } }] }] } satisfies Prisma.TutorAdWhereInput;
+export const shown = { AND: [approved, { OR: [{ contactEmail: null, contactPhone: null }, { ownerId: { not: null } }, { noticeAt: { not: null } }] }] } satisfies Prisma.TutorAdWhereInput;
 export const teaches = (path: "subjects" | "grades" | "places" | "langs", keys: string[]) =>
   ({ OR: keys.map((k) => ({ live: { path: [path], array_contains: [k] } })) }) satisfies Prisma.TutorAdWhereInput;
 /** Approved ads that teach one of the subjects to one of the grades. */
@@ -124,7 +132,7 @@ export async function approvedMatching(subjects: Subject[], grades: Grade[], tak
 }
 export const approvedCount = () => prisma.tutorAd.count({ where: approved });
 export async function publicTutorCount() {
-  const n = await approvedCount().catch(() => 0);
+  const n = await prisma.tutorAd.count({ where: shown }).catch(() => 0);
   return n >= PUBLIC_COUNT_FROM ? n : null;
 }
 
@@ -132,11 +140,11 @@ const waiting = { status: "PENDING", OR: [{ ownerId: null }, { owner: { verified
 export const waitingCount = () => prisma.tutorAd.count({ where: waiting });
 export async function reviewQueue(take = 50) {
   const rows = await prisma.tutorAd.findMany({ where: waiting, orderBy: { updatedAt: "asc" }, take });
-  return rows.flatMap((r) => (r.draft ? [{ id: r.id, revision: r.revision, draft: data(r.draft)!, live: data(r.live), imported: !!r.contactEmail, updatedAt: r.updatedAt }] : []));
+  return rows.flatMap((r) => (r.draft ? [{ id: r.id, revision: r.revision, draft: data(r.draft)!, live: data(r.live), imported: !!(r.contactEmail ?? r.contactPhone), updatedAt: r.updatedAt }] : []));
 }
 export async function approvedAds(skip = 0, take = 50) {
   const rows = await prisma.tutorAd.findMany({ where: { live: { not: Prisma.AnyNull } }, orderBy: [{ approvedAt: "desc" }, { id: "asc" }], skip, take });
-  return rows.map((r) => ({ id: r.id, live: data(r.live)!, imported: !!r.contactEmail, approvedAt: r.approvedAt }));
+  return rows.map((r) => ({ id: r.id, live: data(r.live)!, imported: !!(r.contactEmail ?? r.contactPhone), approvedAt: r.approvedAt }));
 }
 export async function tutorTotals() {
   const [live, firstGrade, pending, unverified, returned, imported, noticesLeft] = await Promise.all([
@@ -145,7 +153,7 @@ export async function tutorTotals() {
     waitingCount(),
     prisma.tutorAd.count({ where: { status: "PENDING", owner: { verifiedAt: null } } }),
     prisma.tutorAd.count({ where: { status: "REJECTED" } }),
-    prisma.tutorAd.count({ where: { contactEmail: { not: null } } }),
+    prisma.tutorAd.count({ where: { OR: [{ contactEmail: { not: null } }, { contactPhone: { not: null } }] } }),
     prisma.tutorAd.count({ where: { contactEmail: { not: null }, noticeAt: null } }),
   ]);
   return { live, firstGrade, pending, unverified, returned, imported, noticesLeft };

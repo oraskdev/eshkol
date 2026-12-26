@@ -1,7 +1,9 @@
 import { afterAll, beforeEach, describe, expect, it } from "vitest";
 import { prisma, resetDb } from "./helpers";
-import { adByToken, approvedAds, approvedCount, claimImported, decideAd, deleteTutorDataFor, myAds, publicTutorCount, removeByToken, removeMyAd, reviewQueue, submitAd, takeDownAd, tutorTotals } from "@/lib/tutors/ads";
-import { consentDate, previewImport, readImport, readTable, runImport, sendImportNotices } from "@/lib/tutors/import";
+import { adByToken, approvedAds, approvedCount, claimByToken, claimImported, decideAd, deleteTutorDataFor, myAds, publicTutorCount, removeByToken, removeMyAd, reviewQueue, submitAd, takeDownAd, tutorTotals } from "@/lib/tutors/ads";
+import { searchTutors } from "@/lib/tutors/board";
+import { israeliPhone } from "@/lib/tutors/parse";
+import { consentDate, phoneTutors, previewImport, readImport, readTable, runImport, sendImportNotices, whatsappNotice } from "@/lib/tutors/import";
 import { tutorMail, type TutorMail } from "@/lib/tutors/mail";
 import { EMPTY_AD } from "@/lib/tutors/options";
 
@@ -94,7 +96,7 @@ const line = (email: string, over: Record<number, string> = {}) => {
 };
 const file = (...lines: string[]) => "\uFEFF" + [HEAD, ...lines].join("\r\n") + "\r\n";
 
-describe("import of tutors who gave written consent", () => {
+describe("import of tutors who gave consent", () => {
   it("reads every table format Excel writes", () => {
     expect(readTable('a,b\n"x, ""y""\nz",2')).toEqual([["a", "b"], ['x, "y"\nz', "2"]]);
     expect(readTable("a;b\n1;2")).toEqual([["a", "b"], ["1", "2"]]);
@@ -108,12 +110,14 @@ describe("import of tutors who gave written consent", () => {
   it("accepts the template and explains every row it refuses", () => {
     const { rows } = readImport(file(line("a@example.com"), line("b@example.com", { 10: "לא", 11: "", 12: "", 13: "" }), line("bad"), line("a@example.com"), line("c@example.com", { 3: "בישול", 9: "קצר" }), line("d@example.com", { 9: "מלמדת קריאה וחשבון דרך משחק כבר שמונה שנים בגנים ובכיתות א. 050-1234567" })));
     expect(rows[0]).toMatchObject({ line: 2, problems: [], email: "a@example.com", method: "וואטסאפ", ad: { subjects: ["first-grade", "reading"], grades: ["k", "1"], city: "נתניה", places: ["home", "online"], langs: ["he", "fr"], priceMin: 120 } });
-    expect(rows[1].problems).toEqual(["אין אישור גיל 18 ומעלה", "אין אישור פרסום", "תאריך האישור חסר או לא תקין", "לא כתוב איך ניתן האישור"]);
-    expect(rows[2].problems).toEqual(["אימייל חסר או לא תקין"]);
+    expect(rows[1].problems).toEqual(["בקובץ כתוב שלא מלאו 18"]);
+    expect(rows[1].unconfirmed).toBe(true);
+    expect(rows[0].unconfirmed).toBe(false);
+    expect(rows[2]).toMatchObject({ problems: [], email: undefined, phone: "+972500000000" });
     expect(rows[3].problems).toEqual(["אותו אימייל מופיע פעמיים בקובץ"]);
     expect(rows[4].problems).toEqual(["לא זוהה תחום מהרשימה"]);
-    expect(rows[5].problems).toEqual(["יש קישור, אימייל או טלפון בשם או בתיאור"]);
-    expect(readImport("שם,אימייל\nא,ב").error).toMatch(/חסרות עמודות: .*אישור פרסום/);
+    expect(rows[5]).toMatchObject({ problems: [], ad: { description: "מלמדת קריאה וחשבון דרך משחק כבר שמונה שנים בגנים ובכיתות א." } });
+    expect(readImport("שם,אימייל\nא,ב").error).toMatch(/חסרות עמודות: .*תחומים/);
     expect(readImport("").error).toBe("הקובץ ריק.");
   });
 
@@ -138,7 +142,7 @@ describe("import of tutors who gave written consent", () => {
     expect(mails.map((m) => m.to)).toEqual(["a@example.com", "b@example.com"]);
     const { token } = mails[0];
     expect(tutorMail(mails[0]).button!.url).toBe("https://kitaalef.com/tutors/manage#token=" + token);
-    expect((await adByToken(token))?.name).toBe("דנה");
+    expect((await adByToken(token))?.ad.name).toBe("דנה");
     expect(await adByToken("x")).toBeNull();
     expect(await removeByToken("A".repeat(43))).toBe(false);
     expect(await removeByToken(token)).toBe(true);
@@ -160,6 +164,65 @@ describe("import of tutors who gave written consent", () => {
     await claimImported(b);
     await prisma.learningAccount.delete({ where: { id: b.id } });
     expect(await prisma.tutorAd.count()).toBe(0);
+  });
+});
+
+describe("a file as the owner has it", () => {
+  const head = "שם לתצוגה,אימייל,טלפון,תחומים,כיתות,עיר,איפה מלמדים,שפות הוראה,מחיר לשעה,תיאור,גיל 18 ומעלה (כן/לא)";
+  const own = (...rows: string[]) => [head, ...rows].join("\r\n");
+  const phoneOnly = 'יעל,,050-123-4567,"מתמטיקה, אנגלית","יסודי, חטיבה",חיפה,"בבית המורה, אונליין",,₪120,מלמדת בסבלנות. הכנה לכיתה א. צלצלו 050-1234567,';
+
+  it("keeps what is written, marks nothing it had to guess, and finds first-grade preparation in the text", () => {
+    const { rows, error } = readImport(own(phoneOnly, 'דן,dan@example.com,0521234567,מורה לגיטרה,,,,,,,כן', "רון,bad@,0531234567,עברית,גן,יפו,בית התלמיד,,,,", "גל,,0541234567,מתמטיקה,,,,,,,לא", "טל,,123,מתמטיקה,,,,,,,", "בר,,+972 50 123 4567,מתמטיקה,,,,,,,"));
+    expect(error).toBeUndefined();
+    expect(rows[0]).toMatchObject({ problems: [], phone: "+972501234567", email: undefined, unconfirmed: true, ad: { subjects: ["first-grade", "math", "english"], places: ["home", "online"], langs: [], priceMin: 120 } });
+    expect(rows[0].ad!.description).toBe("מלמדת בסבלנות. הכנה לכיתה א");
+    expect(rows[1]).toMatchObject({ problems: [], email: "dan@example.com", phone: undefined, ad: { subjects: ["music"], grades: [], places: [], langs: [], city: "", priceMin: null, description: "" } });
+    // A wrong address falls back to the phone number.
+    expect(rows[2]).toMatchObject({ problems: [], phone: "+972531234567", ad: { subjects: ["hebrew"], grades: ["kg", "k"], places: ["visit"] } });
+    expect(rows[3].problems).toEqual(["בקובץ כתוב שלא מלאו 18"]);
+    expect(rows[4].problems).toEqual(["מספר הטלפון אינו תקין"]);
+    expect(rows[5].problems).toEqual(["אותו טלפון מופיע פעמיים בקובץ"]);
+  });
+  it("is added only after the owner confirms approval and age for everyone", async () => {
+    const text = own(phoneOnly);
+    expect(await runImport(text, true)).toMatchObject({ added: 0, error: expect.stringContaining("הסכימו") });
+    expect(await prisma.tutorAd.count()).toBe(0);
+    expect(await runImport(text, true, true)).toEqual({ added: 1, approved: 1 });
+    expect(await runImport(text, true, true)).toEqual({ added: 0, approved: 0 });
+    expect((await prisma.tutorAd.findFirstOrThrow()).consentMethod).toBe("import: confirmed by the site owner for the whole file");
+  });
+  it("tells a phone-only tutor by WhatsApp, and the link lets them remove everything for good", async () => {
+    await runImport(own(phoneOnly), true, true);
+    const { rows, left } = await phoneTutors();
+    expect([left, rows.length, rows[0].mobile]).toEqual([1, 1, true]);
+    expect(JSON.stringify(rows)).not.toContain("972");
+    // Never told: not on the board and not in the public total.
+    expect((await searchTutors({}, { locale: "he", member: true })).total).toBe(0);
+    const url = new URL((await whatsappNotice(rows[0].id))!);
+    expect(url.origin + url.pathname).toBe("https://wa.me/972501234567");
+    const token = /#token=([\w-]{43})$/.exec(url.searchParams.get("text")!)![1];
+    expect((await phoneTutors()).left).toBe(0);
+    expect((await searchTutors({}, { locale: "he", member: true })).total).toBe(1);
+    expect(await adByToken(token)).toMatchObject({ byPhone: true, ad: { name: "יעל" } });
+    expect(await removeByToken(token)).toBe(true);
+    expect((await previewImport(own(phoneOnly))).rows[0].known).toBe("ביקש/ה להסיר את הפרטים, לא יתווסף");
+    expect(JSON.stringify(await prisma.tutorOptOut.findMany())).not.toContain("5012345");
+  });
+  it("moves to the tutor's own confirmed account, and the number is deleted", async () => {
+    await runImport(own(phoneOnly), true, true);
+    const token = /#token=([\w-]{43})/.exec(decodeURIComponent((await whatsappNotice((await phoneTutors()).rows[0].id))!))![1];
+    expect(await claimByToken(await account("new@example.com", false), token)).toBe(false);
+    const me = await account("yael@example.com");
+    expect(await claimByToken(me, token)).toBe(true);
+    expect(await claimByToken(await account("other@example.com"), token)).toBe(false);
+    expect(await myAds(me)).toMatchObject([{ live: true, ad: { name: "יעל" } }]);
+    expect(await prisma.tutorAd.count({ where: { contactPhone: { not: null } } })).toBe(0);
+  });
+  it("reads Israeli numbers only", () => {
+    expect(["050-123-4567", "+972 50 1234567", "972501234567", "0501234567"].map(israeliPhone)).toEqual(Array(4).fill("+972501234567"));
+    expect(israeliPhone("04-8123456")).toBe("+97248123456");
+    for (const bad of ["", "123", "050123456", "+1 212 555 0100", "05012345678"]) expect(israeliPhone(bad), bad).toBeUndefined();
   });
 });
 
