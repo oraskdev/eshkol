@@ -49,7 +49,7 @@ export default async function TutorsAdmin({ searchParams }: { searchParams: Prom
   return (
     <div className="growth" dir="rtl">
       <header className="growth-header">
-        <div><span className="growth-kicker">מרכז הצמיחה</span><h1>מורים פרטיים</h1><p>לפני הפתיחה להורים מוצג באתר רק מספר המורים, החל מעשרה.</p></div>
+        <div><span className="growth-kicker">מרכז הצמיחה</span><h1>מורים פרטיים</h1><p>לפני הפתיחה להורים מוצג באתר רק מספר המורים, החל מעשרה. תיבת המורים בעמודי השיעורים מוצגת בינתיים רק לך.</p></div>
         <Link prefetch={false} className="growth-export" href="/tutors">לעמוד באתר</Link>
       </header>
       {q.m && MESSAGES[q.m] && <p role="status"><strong>{MESSAGES[q.m]}</strong></p>}

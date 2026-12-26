@@ -1,3 +1,4 @@
+import { LessonTutors } from "@/components/tutors/LessonTutors";
 import { PriceSteps } from "@/components/learning/PriceSteps";
 import { MosaicLab } from "@/components/learning/MosaicLab";
 import { SlopeLab } from "@/components/learning/SlopeLab";
@@ -413,6 +414,7 @@ export default async function ResourcePage({ params }: Props) {
             </ul>
           </section>
         )}
+        <LessonTutors lesson={r} t={t} />
         {t.locale === "he" && <StatisticsPath current={r.slug} />}
         {neighbours.length > 0 && (
           <section className="lesson-neighbours" aria-labelledby="more-lessons">

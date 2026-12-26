@@ -9,7 +9,9 @@ const base = process.env.APP_URL, dsn = process.env.DATABASE_URL, shots = proces
 if (!base || !dsn || ![base, dsn].every((x) => new URL(x).hostname === "127.0.0.1") || !/preview|test/.test(new URL(dsn).pathname)) throw Error("Isolated preview required");
 const db = new PrismaClient();
 const browser = await chromium.launch({ executablePath: process.env.CHROMIUM_PATH || "/usr/bin/chromium", args: ["--no-sandbox"] });
-const key = randomUUID().slice(0, 8), email = `tutor-${key}@example.invalid`, imported = `import-${key}@example.invalid`;
+// Letters only: the key is part of a tutor's name, and seven digits in a row are refused there as a phone number.
+const letters = (id) => id.slice(0, 8).replace(/\d/g, (d) => "ghijklmnop"[d]);
+const key = letters(randomUUID()), email = `tutor-${key}@example.invalid`, imported = `import-${key}@example.invalid`;
 const errors = [];
 let admin, room;
 const watch = (page) => page.on("pageerror", (e) => errors.push(e.message));
@@ -102,6 +104,19 @@ try {
   await board.getByText("המודעה אושרה.").waitFor();
   await page.reload();
   await page.getByText("Одобрено").waitFor();
+
+  // The lesson box: closed to visitors, a labelled preview without the name for the super admin.
+  const lesson = base + "/learn/make-ten-bridge-addition";
+  assert.equal((await page.goto(lesson)).status(), 200);
+  assert.equal(await page.locator("#lesson-tutors").count(), 0);
+  await board.goto(lesson);
+  const box = board.locator("aside", { has: board.locator("#lesson-tutors") });
+  assert.match(await box.innerText(), /תצוגה מקדימה[\s\S]*חיפה[\s\S]*100–130/);
+  assert.doesNotMatch(await box.innerText(), /Анна/);
+  await shot(board, "lesson-preview");
+  await page.goto(base + "/ru/tutors/join");
+  await page.getByText("Одобрено").waitFor();
+  await board.goto(base + "/admin/growth/tutors", { waitUntil: "networkidle" });
 
   // Import, saved by Excel in the old Windows Hebrew encoding.
   const head = "שם לתצוגה,אימייל,תחומים,כיתות,עיר,איפה מלמדים,שפות הוראה,מחיר לשעה,תיאור,גיל 18 ומעלה,אישר פרסום,תאריך האישור,איך ניתן האישור";
