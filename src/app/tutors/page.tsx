@@ -5,12 +5,15 @@ import { getT } from "@/lib/i18n/server";
 import { localizedMetadata } from "@/lib/i18n/metadata";
 import { localePath, NUMBER_LOCALE } from "@/lib/i18n/config";
 import { publicTutorCount } from "@/lib/tutors/ads";
+import { Board } from "@/components/tutors/Board";
+import { learner } from "@/lib/learning/access";
+import { boardOpen, boardView, readFilters } from "@/lib/tutors/board";
 import { SUBJECTS } from "@/lib/tutors/options";
 import { utmToken } from "@/lib/growth/signals";
 import s from "@/components/tutors/tutors.module.css";
 
-// Free pre-registration for private tutors. Until the board opens to parents nothing about a
-// tutor is shown here except how many joined. Fully translated (TRANSLATED_PATHS).
+// The private tutors board. Until the owner opens it to parents this page only invites tutors,
+// and nothing about a tutor is shown except how many joined. Fully translated (TRANSLATED_PATHS).
 const PATH = "/tutors";
 const FAQ = [
   ["מי יכול להצטרף?", "כל מי שמלאו לו 18 ומלמד בעצמו: מורים, גננות, סטודנטים ומדריכים. לא חייבים תעודת הוראה, אבל כל מה שכתוב במודעה צריך להיות נכון."],
@@ -18,46 +21,64 @@ const FAQ = [
   ["צריך לגור בעיר מסוימת?", "לא. אפשר ללמד בכל יישוב בישראל, אצלכם או אצל התלמיד, וגם בזום מכל מקום."],
   ["מתי הלוח נפתח להורים?", "כשיהיו בו מספיק מורים, ובראשם מורים להכנה לכיתה א׳. מי שסימן זאת בטופס יקבל על כך אימייל אחד."],
 ] as const;
-export const generateMetadata = () =>
-  localizedMetadata(PATH, (t) =>
-    publicMetadata(
+export async function generateMetadata() {
+  const open = await boardOpen();
+  return localizedMetadata(PATH, (t) => open
+    ? publicMetadata(PATH, t("מורים פרטיים לפי מקצוע, כיתה ועיר | KitaAlef"), t("מוצאים מורה פרטי להכנה לכיתה א׳, קריאה, חשבון, אנגלית ועוד, בעיר שלכם או בזום, ופונים אליו דרך האתר בחינם."))
+    : publicMetadata(
       PATH,
       t("מורים פרטיים: פרסום שיעורים פרטיים בחינם | KitaAlef"),
       t("מורים פרטיים מצטרפים בחינם ללוח של KitaAlef: הכנה לכיתה א׳, קריאה, חשבון, אנגלית ועוד, פנים אל פנים או בזום."),
     ),
   );
+}
 
 export default async function Tutors({ searchParams }: { searchParams: Promise<Record<string, string | string[] | undefined>> }) {
   const t = await getT();
-  const [count, query] = await Promise.all([publicTutorCount(), searchParams]);
+  const [count, query, view, account] = await Promise.all([publicTutorCount(), searchParams, boardView(), learner()]);
+  const preview = view === "preview" && query.preview === "1", open = view === "open" || preview;
+  const faq = open ? FAQ.filter(([q]) => q !== "מתי הלוח נפתח להורים?") : FAQ;
   const channel = utmToken(query.utm_source);
   const join = "/tutors/join" + (channel ? "?utm_source=" + channel : "");
   const url = SITE + localePath(t.locale, PATH);
   const ld = [
-    { "@context": "https://schema.org", "@type": "WebPage", name: t("מורים פרטיים: הצטרפות בחינם"), url, inLanguage: t.locale },
+    { "@context": "https://schema.org", "@type": "WebPage", name: t(open ? "מורים פרטיים" : "מורים פרטיים: הצטרפות בחינם"), url, inLanguage: t.locale },
     breadcrumbLd([[t("בית"), localePath(t.locale, "/")], [t("מורים פרטיים"), localePath(t.locale, PATH)]]),
-    { "@context": "https://schema.org", "@type": "FAQPage", url, inLanguage: t.locale, mainEntity: FAQ.map(([q, a]) => ({ "@type": "Question", name: t(q), acceptedAnswer: { "@type": "Answer", text: t(a) } })) },
+    { "@context": "https://schema.org", "@type": "FAQPage", url, inLanguage: t.locale, mainEntity: faq.map(([q, a]) => ({ "@type": "Question", name: t(q), acceptedAnswer: { "@type": "Answer", text: t(a) } })) },
   ];
   return (
     <SiteFrame>
       <article className={"library " + s.page}>
         <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(ld).replace(/</g, "\\u003c") }} />
         <nav aria-label={t("נתיב ניווט")}><Link href="/">{t("בית")}</Link></nav>
+        {open ? <>
+          <header className={s.hero}>
+            <h1>{t("מורים פרטיים")}</h1>
+            <p>{t("מחפשים לפי תחום, כיתה, עיר ושפה, ופונים למורה דרך האתר. הכול בחינם.")}</p>
+            {preview && <p className={s.hint}>{t("תצוגה מקדימה: רק מנהלי האתר רואים את הלוח עד שהוא ייפתח להורים.")}</p>}
+          </header>
+          <Board t={t} filters={readFilters(query)} page={Math.trunc(Number(query.page)) || 1} member={!!account} preview={preview} />
+          <section aria-labelledby="teach">
+            <h2 id="teach">{t("מלמדים בעצמכם?")}</h2>
+            <p>{t("ממלאים מהטלפון בכמה דקות. כבר יש לכם מודעה? אפשר להדביק אותה.")}</p>
+            <Link className="market-button" href={join} prefetch={false}>{t("אני מורה, להצטרפות")}</Link>
+          </section>
+        </> :
         <header className={s.hero}>
           <h1>{t("מורים פרטיים: הצטרפות בחינם")}</h1>
           <p>{t("אנחנו פותחים לוח של מורים פרטיים לכל הכיתות והמקצועות, ומתחילים בהכנה לכיתה א׳. ההרשמה למורים כבר פתוחה. להורים הלוח ייפתח כשיהיו בו מספיק מורים.")}</p>
           {count !== null && <p className={s.count}>{t("מורים שכבר הצטרפו:")} <strong>{count.toLocaleString(NUMBER_LOCALE[t.locale])}</strong></p>}
           <Link className="market-button" href={join} prefetch={false}>{t("אני מורה, להצטרפות")}</Link>
           <p className={s.hint}>{t("ממלאים מהטלפון בכמה דקות. כבר יש לכם מודעה? אפשר להדביק אותה.")}</p>
-        </header>
+        </header>}
 
         <section aria-labelledby="how">
-          <h2 id="how">{t("איך זה עובד")}</h2>
+          <h2 id="how">{t(open ? "איך מצטרפים כמורים" : "איך זה עובד")}</h2>
           <ol>
             <li>{t("ממלאים מה מלמדים, לאילו כיתות, איפה, באילו שפות ובאיזה מחיר.")}</li>
             <li>{t("פותחים חשבון חינמי ומאשרים את האימייל.")}</li>
             <li>{t("אנחנו קוראים את המודעה, בדרך כלל תוך 48 שעות, ושולחים תשובה באימייל.")}</li>
-            <li>{t("כשהלוח נפתח להורים, המודעה מופיעה בו והורים פונים אליכם דרך האתר.")}</li>
+            <li>{t(open ? "המודעה מופיעה בלוח, והורים פונים אליכם דרך האתר." : "כשהלוח נפתח להורים, המודעה מופיעה בו והורים פונים אליכם דרך האתר.")}</li>
           </ol>
         </section>
 
@@ -70,9 +91,9 @@ export default async function Tutors({ searchParams }: { searchParams: Promise<R
         <section aria-labelledby="visible">
           <h2 id="visible">{t("מה יראו באתר")}</h2>
           <ul>
-            <li>{t("עד הפתיחה להורים: רק כמה מורים הצטרפו.")}</li>
-            <li>{t("אחרי הפתיחה, לכולם: תחום, כיתות, עיר, זום או פנים אל פנים, שפות ומחיר.")}</li>
-            <li>{t("אחרי הפתיחה, רק למי שנרשם לאתר: שם לתצוגה ותיאור.")}</li>
+            {!open && <li>{t("עד הפתיחה להורים: רק כמה מורים הצטרפו.")}</li>}
+            <li>{t(open ? "לכולם: תחום, כיתות, עיר, זום או פנים אל פנים, שפות ומחיר." : "אחרי הפתיחה, לכולם: תחום, כיתות, עיר, זום או פנים אל פנים, שפות ומחיר.")}</li>
+            <li>{t(open ? "רק למי שנרשם לאתר: שם לתצוגה ותיאור." : "אחרי הפתיחה, רק למי שנרשם לאתר: שם לתצוגה ותיאור.")}</li>
             <li>{t("האימייל שלכם לא יוצג בשום שלב.")}</li>
           </ul>
           <p>{t("אפשר לתקן או להסיר את המודעה בכל רגע.")}</p>
@@ -85,10 +106,10 @@ export default async function Tutors({ searchParams }: { searchParams: Promise<R
 
         <section aria-labelledby="faq">
           <h2 id="faq">{t("שאלות נפוצות")}</h2>
-          {FAQ.map(([q, a]) => <div key={q}><h3>{t(q)}</h3><p>{t(a)}</p></div>)}
+          {faq.map(([q, a]) => <div key={q}><h3>{t(q)}</h3><p>{t(a)}</p></div>)}
         </section>
 
-        <section aria-labelledby="parents">
+        {!open && <section aria-labelledby="parents">
           <h2 id="parents">{t("מחפשים מורה?")}</h2>
           <p>{t("הלוח עוד לא נפתח להורים. בינתיים יש באתר חומרים חינמיים לתרגול בבית:")}</p>
           <ul>
@@ -96,7 +117,7 @@ export default async function Tutors({ searchParams }: { searchParams: Promise<R
             <li><Link href="/worksheets">{t("דפי עבודה")}</Link></li>
             <li><Link href="/learn">{t("ספריית השיעורים")}</Link></li>
           </ul>
-        </section>
+        </section>}
         <p className={s.hint}>{t("KitaAlef קורא את נוסח המודעה בלבד, ואינו בודק תעודות, ניסיון או המלצות של מורים.")}</p>
       </article>
     </SiteFrame>

@@ -52,6 +52,16 @@ export const REJECT_REASONS = {
   person: "המודעה כוללת שם או פרטים של אדם אחר, או פרטים של ילדים.",
   content: "הטקסט אינו מתאים לאתר לימודים לילדים.",
 } as const;
+/** Why a parent reports an ad. */
+export const REPORT_REASONS = {
+  details: "הפרטים אינם נכונים",
+  scope: "זו לא מודעה של שיעורים פרטיים",
+  content: "הטקסט פוגעני או לא מתאים לילדים",
+  safety: "חשש לבטיחות של ילדים",
+} as const;
+export type ReportReason = keyof typeof REPORT_REASONS;
+export const CONTACT = { message: [20, 1000], perDay: 10 } as const;
+
 export type RejectReason = keyof typeof REJECT_REASONS;
 
 export type TutorAdData = {

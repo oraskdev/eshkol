@@ -6,6 +6,7 @@ import { getT } from "@/lib/i18n/server";
 import { tutorDict } from "@/lib/i18n/dict/tutors";
 import { learner } from "@/lib/learning/access";
 import { myAds } from "@/lib/tutors/ads";
+import { boardOpen } from "@/lib/tutors/board";
 import { utmToken } from "@/lib/growth/signals";
 
 export async function generateMetadata() {
@@ -14,7 +15,7 @@ export async function generateMetadata() {
 }
 
 export default async function Join({ searchParams }: { searchParams: Promise<Record<string, string | string[] | undefined>> }) {
-  const [t, account, query] = await Promise.all([getT(), learner(), searchParams]);
+  const [t, account, query, open] = await Promise.all([getT(), learner(), searchParams, boardOpen()]);
   const ads = account ? await myAds(account) : [];
   return (
     <SiteFrame>
@@ -26,6 +27,7 @@ export default async function Join({ searchParams }: { searchParams: Promise<Rec
           account={account && { email: account.email, verified: !!account.verifiedAt }}
           ads={ads}
           google={googleEnabled()}
+          open={open}
           channel={utmToken(query.utm_source)}
         />
       </article>

@@ -6,7 +6,7 @@ import type { TutorAdData } from "@/lib/tutors/options";
 import { AdView } from "./AdView";
 import { tutorRequest } from "./request";
 
-export function TutorManage({ dict }: { dict: Dict }) {
+export function TutorManage({ dict, open }: { dict: Dict; open: boolean }) {
   const t = (he: string) => dict[he] ?? he,
     locale = useLocale();
   const [ad, setAd] = useState<TutorAdData | null>(null),
@@ -31,7 +31,7 @@ export function TutorManage({ dict }: { dict: Dict }) {
   if (state === "ready" && ad)
     return (
       <>
-        <p>{t("אלה הפרטים ששמרנו. הלוח עוד לא פתוח להורים.")}</p>
+        <p>{t(open ? "אלה הפרטים שמופיעים בלוח המורים." : "אלה הפרטים ששמרנו. הלוח עוד לא פתוח להורים.")}</p>
         <AdView ad={ad} t={t} locale={locale} />
         <p><button className="market-button" disabled={busy} onClick={remove}>{t("הסרת כל הפרטים שלי")}</button></p>
         <p>{t("כדי לערוך את המודעה, פתחו חשבון חינמי עם כתובת האימייל שקיבלה את ההודעה.")} <a href="/tutors/join">{t("לעמוד המורים")}</a></p>

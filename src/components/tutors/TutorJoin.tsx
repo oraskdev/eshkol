@@ -7,6 +7,7 @@ import type { Dict } from "@/lib/i18n/config";
 import { CITIES } from "@/lib/tutors/cities";
 import { cityName, EMPTY_AD, GRADE_KEYS, gradeName, LIMITS, PLACE_KEYS, PLACES, REJECT_REASONS, SUBJECT_KEYS, SUBJECTS, TEACH_LANG_KEYS, TEACH_LANGS, type RejectReason, type TutorAdData } from "@/lib/tutors/options";
 import type { MyAd } from "@/lib/tutors/ads";
+import { Account, Verify } from "./Account";
 import { AdView } from "./AdView";
 import { tutorRequest } from "./request";
 import s from "./tutors.module.css";
@@ -34,12 +35,13 @@ const ERRORS: Record<string, string> = {
 };
 const FIELD: Record<string, string> = { contact: "description", priceMax: "priceMin", limit: "form", rate: "form" };
 
-export function TutorJoin({ dict, account, ads, google, channel }: {
+export function TutorJoin({ dict, account, ads, google, channel, open }: {
   dict: Dict;
   account: { email: string; verified: boolean } | null;
   ads: MyAd[];
   google: boolean;
   channel: string;
+  open: boolean;
 }) {
   const t = (he: string) => dict[he] ?? he,
     locale = useLocale(),
@@ -263,7 +265,7 @@ export function TutorJoin({ dict, account, ads, google, channel }: {
             {tick("accurate", t("הפרטים נכונים, והמודעה היא שלי."))}
             {tick("consent", t("אני מאשר/ת לפרסם את המודעה לפי מדיניות הפרטיות ותנאי השימוש."))}
             <p><a href="/privacy#tutors" target="_blank" rel="noopener">{t("מדיניות הפרטיות")}</a> · <a href="/terms#tutors" target="_blank" rel="noopener">{t("תנאי השימוש")}</a></p>
-            {tick("openingNotice", t("רשות: שלחו לי אימייל אחד כשהלוח נפתח להורים."))}
+            {!open && tick("openingNotice", t("רשות: שלחו לי אימייל אחד כשהלוח נפתח להורים."))}
           </fieldset>
           {error && <p role="alert" className={s.error}>{error}</p>}
           <p className={s.row}>
@@ -279,70 +281,3 @@ export function TutorJoin({ dict, account, ads, google, channel }: {
 }
 
 type T = (he: string) => string;
-function Verify({ t, email }: { t: T; email: string }) {
-  const [note, setNote] = useState(""), [busy, setBusy] = useState(false);
-  return (
-    <div className={s.verify}>
-      <p>{t("כדי שנוכל לבדוק את המודעה, אשרו את כתובת האימייל:")} <bdi>{email}</bdi></p>
-      <button type="button" disabled={busy} onClick={async () => {
-        setBusy(true);
-        const r = await tutorRequest({ mode: "verify" }, "/api/learning/account");
-        setBusy(false);
-        setNote(t(r.status === 200 ? "שלחנו קישור חדש. הוא תקף לחצי שעה. כדאי לבדוק גם בדואר הזבל." : "הקישור לא נשלח. נסו שוב מאוחר יותר."));
-      }}>{t("שליחת הקישור שוב")}</button>
-      <p role="status">{note}</p>
-    </div>
-  );
-}
-
-function Account({ t, google, error, setError, busy, setBusy, back, done }: {
-  t: T; google: boolean; error: string; setError: (v: string) => void; busy: boolean; setBusy: (v: boolean) => void; back: () => void; done: () => void;
-}) {
-  const [mode, setMode] = useState<"register" | "login">("register"), [note, setNote] = useState("");
-  const email = useRef<HTMLInputElement>(null);
-  async function submit(form: HTMLFormElement) {
-    setBusy(true);
-    setError("");
-    const r = await tutorRequest({ mode, ...Object.fromEntries(new FormData(form)), adult: true, persona: "מורה", action: "account", path: location.pathname }, "/api/learning/auth");
-    setBusy(false);
-    if (r.status === 200) done();
-    else setError(t(String(r.data.error || "הפעולה לא הושלמה. נסו שוב בעוד דקה.")));
-  }
-  async function viaGoogle() {
-    setBusy(true);
-    setError("");
-    const r = await tutorRequest({ adult: true, intent: { action: "account", slug: "tutors", url: location.pathname + location.search, scroll: 0 } }, "/api/learning/oauth");
-    if (r.data.url) return location.assign(r.data.url);
-    setBusy(false);
-    setError(t(String(r.data.error || "הפעולה לא הושלמה. נסו שוב בעוד דקה.")));
-  }
-  return (
-    <section className={s.form} aria-labelledby="tutor-account">
-      <h2 id="tutor-account">{t("צעד אחרון: חשבון חינמי")}</h2>
-      <p>{t("החשבון מאפשר לכם לערוך ולהסיר את המודעה. מיד אחרי הכניסה היא תישלח לבדיקה.")}</p>
-      {google && <button type="button" className="market-button" disabled={busy} onClick={() => void viaGoogle()}>{t("המשך עם Google")}</button>}
-      <div className={s.row}>
-        {(["register", "login"] as const).map((m) => (
-          <button key={m} type="button" aria-pressed={mode === m} onClick={() => { setMode(m); setError(""); setNote(""); }}>{t(m === "register" ? "חשבון חדש" : "כבר יש לי חשבון")}</button>
-        ))}
-      </div>
-      <form className={s.form} onSubmit={(e) => { e.preventDefault(); void submit(e.currentTarget); }}>
-        <label>{t("אימייל")}<input ref={email} name="email" type="email" dir="ltr" autoComplete="email" required maxLength={200} /></label>
-        <label>{t("סיסמה, לפחות 8 תווים")}<input name="password" type="password" dir="ltr" minLength={8} maxLength={72} required autoComplete={mode === "register" ? "new-password" : "current-password"} /></label>
-        {error && <p role="alert" className={s.error}>{error}</p>}
-        <p role="status">{note}</p>
-        <p className={s.row}>
-          <button className="market-button" disabled={busy}>{t(mode === "register" ? "פתיחת חשבון ושליחה" : "כניסה ושליחה")}</button>
-          <button type="button" onClick={back}>{t("חזרה לטופס")}</button>
-          {mode === "login" && (
-            <button type="button" onClick={async () => {
-              if (!email.current?.reportValidity()) return;
-              const r = await tutorRequest({ mode: "request-reset", email: email.current.value }, "/api/learning/account");
-              setNote(t(String(r.data.text || r.data.error || "הפעולה לא הושלמה. נסו שוב בעוד דקה.")));
-            }}>{t("שכחתי סיסמה")}</button>
-          )}
-        </p>
-      </form>
-    </section>
-  );
-}

@@ -5,7 +5,7 @@ export function emailEnabled(): boolean {
 
 const esc = (s: string) => s.replace(/[&<>"']/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" })[c]!);
 
-export async function sendEmail(to: string, subject: string, heading: string, text: string, button?: { label: string; url: string }, context: "class"|"learning"="class", idempotencyKey?:string, frame:{dir:"rtl"|"ltr";footer?:string}={dir:"rtl"}): Promise<boolean> {
+export async function sendEmail(to: string, subject: string, heading: string, text: string, button?: { label: string; url: string }, context: "class"|"learning"="class", idempotencyKey?:string, frame:{dir:"rtl"|"ltr";footer?:string;replyTo?:string}={dir:"rtl"}): Promise<boolean> {
   const key = process.env.RESEND_API_KEY;
   if (!key) return false;
   const html = `<div dir="${frame.dir}" style="font-family:Arial,sans-serif;max-width:480px;margin:auto;padding:24px;background:#f6f1ff;border-radius:20px;color:#231942">
@@ -17,7 +17,7 @@ export async function sendEmail(to: string, subject: string, heading: string, te
     const res = await fetch("https://api.resend.com/emails", {
       method: "POST",
       headers: { Authorization: `Bearer ${key}`, "Content-Type": "application/json",...(idempotencyKey?{"Idempotency-Key":idempotencyKey}:{}) },
-      body: JSON.stringify({ from: process.env.EMAIL_FROM || (context==="class"?"ESHKOL A1 <onboarding@resend.dev>":"KitaAlef <onboarding@resend.dev>"), to: [to], subject, html, text: button ? `${text}\n\n${button.url}` : text }),
+      body: JSON.stringify({ from: process.env.EMAIL_FROM || (context==="class"?"ESHKOL A1 <onboarding@resend.dev>":"KitaAlef <onboarding@resend.dev>"), to: [to], subject, html, text: button ? `${text}\n\n${button.url}` : text, ...(frame.replyTo?{reply_to:[frame.replyTo]}:{}) }),
       signal: AbortSignal.timeout(15_000),
     });
     return res.ok;

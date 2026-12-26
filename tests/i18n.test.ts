@@ -69,12 +69,13 @@ it("translates the tutors pages, their messages and the e-mail confirmation page
   // The join form gets only the tutors dictionary, so everything it can show must be in that file.
   const form = literals([
     "src/app/tutors/page.tsx", "src/app/tutors/join/page.tsx", "src/app/tutors/manage/page.tsx",
-    "src/components/tutors/TutorJoin.tsx", "src/components/tutors/TutorManage.tsx", "src/components/tutors/AdView.tsx", "src/components/tutors/LessonTutors.tsx", "src/lib/tutors/options.ts",
+    "src/components/tutors/TutorJoin.tsx", "src/components/tutors/TutorManage.tsx", "src/components/tutors/AdView.tsx", "src/components/tutors/LessonTutors.tsx", "src/components/tutors/Account.tsx", "src/components/tutors/TutorContact.tsx",
+    "src/components/tutors/Facts.tsx", "src/components/tutors/Board.tsx", "src/app/tutors/[id]/page.tsx", "src/lib/tutors/options.ts",
     "src/lib/tutors/mail.ts", "src/lib/learning/account-links.ts", "src/app/api/learning/auth/route.ts", "src/app/api/learning/oauth/route.ts",
   ]);
   expect(form.length).toBeGreaterThan(150);
-  // Translated with the page frame, and "מורה" is a stored value that is never shown.
-  const frame = new Set(["נתיב ניווט", "בית", "דפי עבודה", "מורה"]);
+  // Translated with the page frame, and "מורה" and "הורה" are stored values that are never shown.
+  const frame = new Set(["נתיב ניווט", "בית", "דפי עבודה", "חיפוש", "הכול", "מורה", "הורה"]);
   for (const locale of ["ar", "en", "ru"] as const)
     expect(form.filter((k) => !tutorDict(locale)[k] && !frame.has(k)), locale).toEqual([]);
   const page = literals(["src/app/learning-account/[kind]/page.tsx"]);

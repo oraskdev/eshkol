@@ -49,6 +49,8 @@ export async function GET() {
           openingNotice: true,
         },
       },
+      tutorContacts: { select: { message: true, phone: true, createdAt: true } },
+      tutorReports: { select: { reason: true, createdAt: true } },
       assigned: { select: { title: true, createdAt: true, expiresAt: true } },
       attempts: {
         select: {

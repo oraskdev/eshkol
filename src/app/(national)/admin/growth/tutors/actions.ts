@@ -5,6 +5,8 @@ import { revalidatePath } from "next/cache";
 import { requireZone } from "@/lib/auth/session";
 import { audit } from "@/lib/services/activity";
 import { decideAd, takeDownAd } from "@/lib/tutors/ads";
+import { boardOpen, sendOpeningNotices, setBoardOpen } from "@/lib/tutors/board";
+import { keepReported } from "@/lib/tutors/contact";
 import { previewImport, runImport, sendImportNotices } from "@/lib/tutors/import";
 import { sendTutorMail } from "@/lib/tutors/mail";
 
@@ -23,8 +25,8 @@ export async function decideAction(form: FormData) {
   const r = await decideAd(id, Number(form.get("revision")), decision, String(form.get("reason") ?? ""));
   if (r.ok) {
     await audit(auth.userId, decision === "approve" ? "TUTOR_AD_APPROVED" : "TUTOR_AD_REJECTED", id);
-    const { mail } = r;
-    if (mail) after(() => sendTutorMail(mail).then(() => {}));
+    const { mail } = r, open = await boardOpen();
+    if (mail) after(() => sendTutorMail({ ...mail, open }).then(() => {}));
   }
   revalidatePath(PAGE);
   redirect(PAGE + "?m=" + (r.ok ? decision : "changed") + "#queue");
@@ -64,4 +66,29 @@ export async function noticesAction() {
   await audit(auth.userId, "TUTOR_NOTICES_RESENT");
   after(() => sendImportNotices().then(() => {}));
   redirect(PAGE + "?m=notices");
+}
+
+export async function boardAction(form: FormData) {
+  const auth = await superAdmin();
+  const open = form.get("open") === "1";
+  if (open && form.get("legal") !== "on") redirect(PAGE + "?m=legal#board");
+  const ok = await setBoardOpen(open);
+  if (ok) await audit(auth.userId, open ? "TUTOR_BOARD_OPENED" : "TUTOR_BOARD_CLOSED");
+  if (ok && open) after(() => sendOpeningNotices().then(() => {}));
+  revalidatePath(PAGE);
+  redirect(PAGE + "?m=" + (ok ? (open ? "opened" : "closed") : "few") + "#board");
+}
+export async function openingNoticesAction() {
+  const auth = await superAdmin();
+  await audit(auth.userId, "TUTOR_OPENING_NOTICES_RESENT");
+  after(() => sendOpeningNotices().then(() => {}));
+  redirect(PAGE + "?m=notices#board");
+}
+export async function keepAction(form: FormData) {
+  const auth = await superAdmin();
+  const id = String(form.get("id") ?? "");
+  const ok = await keepReported(id);
+  if (ok) await audit(auth.userId, "TUTOR_REPORTS_CLEARED", id);
+  revalidatePath(PAGE);
+  redirect(PAGE + "?m=" + (ok ? "kept" : "changed") + "#reports");
 }
