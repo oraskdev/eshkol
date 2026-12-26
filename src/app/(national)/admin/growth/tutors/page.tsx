@@ -5,10 +5,12 @@ import { israelTime } from "@/lib/growth/accounts-filter";
 import { approvedAds, reviewQueue, tutorTotals } from "@/lib/tutors/ads";
 import { boardCounts, boardOpen, OPEN_FROM } from "@/lib/tutors/board";
 import { HIDE_AFTER, reportedAds } from "@/lib/tutors/contact";
+import { phoneTutors } from "@/lib/tutors/import";
 import { cityName, gradeName, PLACES, priceText, REJECT_REASONS, REPORT_REASONS, type ReportReason, SUBJECTS, TEACH_LANGS, type TutorAdData } from "@/lib/tutors/options";
 import { scriptOf } from "@/lib/tutors/parse";
 import { boardAction, decideAction, keepAction, noticesAction, openingNoticesAction, takeDownAction } from "./actions";
 import { ImportForm } from "./ImportForm";
+import { PhoneNotices } from "./PhoneNotices";
 import "../growth.css";
 
 export const dynamic = "force-dynamic";
@@ -27,8 +29,8 @@ function Ad({ ad }: { ad: TutorAdData }) {
   return (
     <>
       <h3><bdi>{ad.name}</bdi></h3>
-      <p>{ad.subjects.map((k) => SUBJECTS[k]).join(", ")} · {ad.grades.map((g) => gradeName(g, he, "he")).join(", ")}</p>
-      <p>{[cityName(ad.city, "he"), ...ad.places.map((p) => PLACES[p])].filter(Boolean).join(", ")} · {ad.langs.map((l) => TEACH_LANGS[l]).join(", ")} · {priceText(ad, he)}</p>
+      <p>{ad.subjects.map((k) => SUBJECTS[k]).join(", ")} · {ad.grades.map((g) => gradeName(g, he, "he")).join(", ") || "כיתות לא צוינו"}</p>
+      <p>{[cityName(ad.city, "he"), ...ad.places.map((p) => PLACES[p])].filter(Boolean).join(", ") || "מקום לא צוין"} · {ad.langs.map((l) => TEACH_LANGS[l]).join(", ") || "שפה לא צוינה"} · {priceText(ad, he)}</p>
       <p dir="auto" style={{ whiteSpace: "pre-line" }}>{ad.description}</p>
     </>
   );
@@ -42,7 +44,7 @@ export default async function TutorsAdmin({ searchParams }: { searchParams: Prom
   const auth = await requireZone("admin");
   if (!auth.isSuperAdmin) notFound();
   const q = await searchParams, page = Math.max(1, Math.min(1000, Math.trunc(Number(q.page)) || 1));
-  const [open, board, reports, totals, queue, approved] = await Promise.all([boardOpen(), boardCounts(), reportedAds(), tutorTotals(), reviewQueue(), approvedAds((page - 1) * PER_PAGE, PER_PAGE + 1)]);
+  const [phones, open, board, reports, totals, queue, approved] = await Promise.all([phoneTutors(), boardOpen(), boardCounts(), reportedAds(), tutorTotals(), reviewQueue(), approvedAds((page - 1) * PER_PAGE, PER_PAGE + 1)]);
   const metrics: [string, number, string][] = [
     ["מאושרים", totals.live, `בהכנה לכיתה א׳: ${totals.firstGrade}`],
     ["ממתינים לבדיקה", totals.pending, "היעד: תשובה תוך 48 שעות"],
@@ -120,10 +122,19 @@ export default async function TutorsAdmin({ searchParams }: { searchParams: Prom
 
       <section className="growth-panel" id="import">
         <h2>הוספת מורים מקובץ</h2>
-        <p className="growth-muted">רק מורים שאישרו פרסום בכתב. לכל אחד נשלחת הודעה עם קישור לצפייה בפרטים ולהסרה. הקובץ עצמו לא נשמר, ומספרי טלפון לא נקלטים.</p>
+        <p className="growth-muted">רק מורים שאישרו פרסום. מי שיש לו אימייל מקבל הודעה עם קישור לצפייה בפרטים ולהסרה, ולמי שיש רק טלפון שולחים אותה בוואטסאפ. מורה מופיע בלוח אחרי שההודעה נשלחה. מה שלא כתוב בקובץ יופיע באתר כ״לא צוין״. הקובץ עצמו לא נשמר.</p>
         <ImportForm />
         {totals.noticesLeft > 0 && <form action={noticesAction} className="growth-period"><p>{totals.noticesLeft} מורים עוד לא קיבלו הודעה. <button>שליחה חוזרת</button></p></form>}
       </section>
+
+      {phones.left > 0 && (
+        <section className="growth-panel" id="phones">
+          <h2>מורים עם טלפון בלבד</h2>
+          <p className="growth-muted">{phones.left.toLocaleString("he-IL")} עוד לא קיבלו הודעה. כל לחיצה פותחת הודעה מוכנה עם קישור אישי למורה, ונשאר רק לשלוח אותה. אחרי הלחיצה המורה יכול להופיע בלוח.</p>
+          <PhoneNotices rows={phones.rows.filter((r) => r.mobile).map((r) => ({ id: r.id, name: r.ad.name, about: r.ad.subjects.map((k) => SUBJECTS[k]).join(", ") }))} />
+          {phones.left > phones.rows.length && <p className="growth-muted">מוצגים {phones.rows.length} הראשונים. אחרי שליחה, רעננו את העמוד כדי לראות את הבאים.</p>}
+        </section>
+      )}
 
       <section className="growth-panel" id="approved">
         <h2>מאושרים</h2>

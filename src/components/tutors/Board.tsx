@@ -3,7 +3,7 @@ import { localePath, NUMBER_LOCALE, type Locale } from "@/lib/i18n/config";
 import { CITIES } from "@/lib/tutors/cities";
 import { searchTutors, type Filters } from "@/lib/tutors/board";
 import { cityName, GRADE_KEYS, gradeName, LIMITS, SUBJECT_KEYS, SUBJECTS, TEACH_LANG_KEYS, TEACH_LANGS } from "@/lib/tutors/options";
-import { SafetyTips, tutorFacts } from "./Facts";
+import { notStated, SafetyTips, tutorFacts } from "./Facts";
 import s from "./tutors.module.css";
 
 type T = ((he: string) => string) & { locale: Locale };
@@ -53,6 +53,7 @@ export async function Board({ t, filters, page, member, preview }: { t: T; filte
               <h3>{ad.subjects.map((k) => t(SUBJECTS[k])).join(", ")}</h3>
               {ad.name && <p><strong><bdi>{ad.name}</bdi></strong></p>}
               <p>{tutorFacts(ad, t, locale).join(" · ")}</p>
+              {notStated(ad, t) && <p className={s.hint}>{notStated(ad, t)}</p>}
               {ad.description && <p dir="auto" className={s.clip}>{ad.description}</p>}
               <Link prefetch={false} rel="nofollow" href={"/tutors/" + ad.id} aria-label={t("לפרטים ולפנייה למורה") + ": " + (ad.name ?? ad.subjects.map((k) => t(SUBJECTS[k])).join(", "))}>{t("לפרטים ולפנייה למורה")}</Link>
             </li>

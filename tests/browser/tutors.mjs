@@ -12,6 +12,7 @@ const browser = await chromium.launch({ executablePath: process.env.CHROMIUM_PAT
 // Letters only: the key is part of a tutor's name, and seven digits in a row are refused there as a phone number.
 const letters = (id) => id.slice(0, 8).replace(/\d/g, (d) => "ghijklmnop"[d]);
 const key = letters(randomUUID()), email = `tutor-${key}@example.invalid`, imported = `import-${key}@example.invalid`, parent = `parent-${key}@example.invalid`;
+const mobile = "05" + String(Math.floor(Math.random() * 1e8)).padStart(8, "0");
 const errors = [];
 let admin, room;
 const watch = (page) => page.on("pageerror", (e) => errors.push(e.message));
@@ -144,6 +145,33 @@ try {
   await mine.getByText("הפרטים נמחקו").waitFor();
   assert.equal(await db.tutorAd.count({ where: { contactEmail: imported } }), 0);
 
+  // The owner's own file: no approval column, a tutor with only a phone number and no grades.
+  await board.goto(base + "/admin/growth/tutors", { waitUntil: "networkidle" });
+  const own = "שם לתצוגה,אימייל,טלפון,תחומים,כיתות,עיר,איפה מלמדים,שפות הוראה,מחיר לשעה,תיאור,גיל 18 ומעלה (כן/לא)\r\n" + `יעל ${key},,${mobile},מורה לגיטרה,,חיפה,,,,"מלמדת גיטרה, צלצלו ${mobile}",`;
+  await board.locator('input[type="file"]').setInputFiles({ name: "own.csv", mimeType: "text/csv", buffer: Buffer.from(own) });
+  const add = board.getByRole("button", { name: "הוספת 1 מורים" });
+  await add.waitFor();
+  assert.ok(await add.isDisabled());
+  await board.getByRole("checkbox", { name: "אישרו לי לפרסם" }).check();
+  await board.getByRole("checkbox", { name: "קראתי את המודעות" }).check();
+  await shot(board, "import-own");
+  await add.click();
+  await board.getByText("נוספו 1 מורים").waitFor();
+  await board.context().route("https://wa.me/**", (r) => r.fulfill({ body: "whatsapp" }));
+  await board.context().route("https://api.whatsapp.com/**", (r) => r.fulfill({ body: "whatsapp" }));
+  const yael = board.locator("#phones li", { hasText: key });
+  await yael.waitFor();
+  const popup = board.waitForEvent("popup");
+  await yael.getByRole("button", { name: "שליחה בוואטסאפ" }).click();
+  const wa = await popup;
+  await wa.waitForURL("https://wa.me/**");
+  const notice = new URL(wa.url());
+  assert.equal(notice.pathname, "/972" + mobile.slice(1));
+  const own2 = notice.searchParams.get("text").match(/#token=([\w-]{43})/)[1];
+  await wa.close();
+  await shot(board, "phones");
+  const { id: yaelId } = await db.tutorAd.findUniqueOrThrow({ where: { contactPhone: "+972" + mobile.slice(1) } });
+
   // Before the opening a parent finds no list and no tutor page; the super admin gets a preview.
   const { id: annaId } = await db.tutorAd.findFirstOrThrow({ where: { owner: { email } } });
   assert.equal((await mine.goto(base + "/tutors/" + annaId)).status(), 404);
@@ -195,6 +223,22 @@ try {
   await mine.locator("summary").filter({ hasText: "דיווח" }).click();
   await mine.getByRole("button", { name: "שליחת הדיווח" }).click();
   await mine.getByText("הדיווח התקבל").waitFor();
+
+  // A tutor with only a phone number: what is missing is said, and the number appears after a click.
+  await mine.goto(base + "/tutors/" + yaelId);
+  assert.match(await mine.locator("article").innerText(), /לא צוין: כיתות, איפה מלמדים, שפות הוראה/);
+  assert.ok(!(await mine.content()).includes(mobile.slice(3)));
+  await mine.getByRole("button", { name: "הצגת הטלפון" }).click();
+  await mine.locator('a[href="tel:+972' + mobile.slice(1) + '"]').waitFor();
+  await fits(mine, "phone");
+  await shot(mine, "phone");
+  // The private link: view, then move the ad to an account, which deletes the number.
+  await mine.goto(base + "/tutors/manage#token=" + own2);
+  await mine.getByText("יעל " + key).waitFor();
+  await shot(mine, "manage-phone");
+  await mine.getByRole("button", { name: "העברת המודעה לחשבון שלי" }).click();
+  await mine.waitForURL("**/tutors/join");
+  assert.equal(await db.tutorAd.count({ where: { id: yaelId, contactPhone: null, owner: { email: parent } } }), 1);
   await board.goto(base + "/admin/growth/tutors");
   await board.getByRole("button", { name: "המודעה תקינה, להשאיר" }).click();
   await board.getByText("הדיווחים נמחקו").waitFor();
@@ -219,7 +263,7 @@ try {
   await browser.close();
   await db.editorialSetting.deleteMany({ where: { key: "tutors-open" } });
   await db.learningAccount.deleteMany({ where: { email: { in: [email, parent] } } });
-  await db.tutorAd.deleteMany({ where: { contactEmail: { endsWith: imported } } });
+  await db.tutorAd.deleteMany({ where: { OR: [{ contactEmail: { endsWith: imported } }, { contactPhone: "+972" + mobile.slice(1) }] } });
   if (admin) await db.user.delete({ where: { id: admin.id } });
   if (room) await db.classRoom.delete({ where: { id: room.id } });
   await db.$disconnect();

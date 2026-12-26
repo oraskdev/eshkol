@@ -67,28 +67,38 @@ export function canonicalCity(typed: string): string {
 const SUBJECT_WORDS: Record<Subject, RegExp> = {
   "first-grade": /הכנה ל?-?כיתה א|מוכנות לכיתה א|לקראת כיתה א|עולים לכיתה א|подготовк\S* к (?:школе|1|перв)|school readiness|first[- ]grade prep|prepar\S* for (?:first|1st) grade|التحضير للصف الأول|تحضير للصف الأول|préparation au cp/iu,
   reading: /קריאה|הקניית|чтени|reading|القراءة|قراءة|lecture/iu,
-  math: /מתמטיקה|חשבון|מתימטיקה|математик|арифметик|math|رياضيات|حساب|mathématiques/iu,
+  math: /מתמטיקה|סטטיסטיקה|חשבון|מתימטיקה|математик|арифметик|math|رياضيات|حساب|mathématiques/iu,
   hebrew: /לשון|(?:שיעורי|מורה ל|הוראת) ?עברית|иврит|hebrew (?:lessons|teacher|tutor)|اللغة العبرية|عبري/iu,
   "hebrew-new": /עברית לעולים|אולפן|ульпан|ulpan|иврит для (?:репатриант|олим)/iu,
   english: /אנגלית|английск|english|الإنجليزية|انجليزي|إنجليزي|anglais/iu,
   arabic: /(?:שיעורי|מורה ל|הוראת) ?ערבית|арабск|arabic|اللغة العربية/iu,
   russian: /(?:שיעורי|מורה ל|הוראת) ?רוסית|русск\S+ язык|russian (?:lessons|teacher|tutor)|اللغة الروسية/iu,
   french: /(?:שיעורי|מורה ל|הוראת) ?צרפתית|французск|french (?:lessons|teacher|tutor)|الفرنسية|cours de français/iu,
+  spanish: /(?:שיעורי|מורה ל|הוראת) ?ספרדית|испанск|spanish (?:lessons|teacher|tutor)|الإسبانية|cours d'espagnol/iu,
   science: /מדעים|естествознани|science|علوم/iu,
   physics: /פיזיקה|физик|physics|فيزياء|physique/iu,
   chemistry: /כימיה|хими|chemistry|كيمياء|chimie/iu,
   biology: /ביולוגיה|биологи|biology|بيولوجيا|أحياء|biologie/iu,
   history: /היסטוריה|אזרחות|истори|history|تاريخ|مدنيات|histoire/iu,
   literature: /ספרות|תנ״?ך|литератур|literature|أدب/iu,
-  computers: /מחשבים|תכנות|программирован|информатик|programming|coding|computer science|برمجة|حاسوب|informatique/iu,
+  economics: /כלכלה|חשבונאות|הנהלת חשבונות|מימון|שוק ההון|экономик|бухгалт|economics|accounting|اقتصاد|محاسبة|économie/iu,
+  computers: /מחשבים|מדעי המחשב|פוטושופ|סקצ׳אפ|אקסל|תלת מימד|תכנות|программирован|информатик|programming|coding|computer science|برمجة|حاسوب|informatique/iu,
   psychometric: /פסיכומטרי|психометр|psychometric|بسيخومتري/iu,
   "special-ed": /הוראה מתקנת|לקויות למידה|קשיי למידה|коррекцион|learning disabilit|remedial|تعليم مصحح|عسر تعلم/iu,
   homework: /שיעורי בית|שיעורי הבית|домашн\S+ задани|homework|واجبات|devoirs/iu,
-  music: /מוזיקה|מוסיקה|פסנתר|גיטרה|музык|фортепиано|piano|guitar|music|موسيقى/iu,
+  music: /מוזיקה|מוסיקה|פסנתר|גיטרה|גיטרות|אורגן|אורגנית|קלידים|חליל|חלילית|כינור|ויולה|צ׳לו|קלרינט|סקסופון|אקורדיון|מפוחית|חצוצרה|טרומבון|תופים|מתופ|יוקללי|מנדולינה|נבל|פיתוח קול|שירה(?! עברית)|סולפג|קריאת תווים|הלחנה|נגינה|הפקה אלקטרונית|מורה לעוד(?!\p{L})|музык|фортепиано|piano|guitar|music|موسيقى/iu,
 };
 export function findSubjects(text: string): Subject[] {
   const s = normalize(text);
   return SUBJECT_KEYS.filter((k) => SUBJECT_WORDS[k].test(s));
+}
+
+const LANGUAGE_CELL: Record<string, Subject> = { עברית: "hebrew", ערבית: "arabic", רוסית: "russian", צרפתית: "french", ספרדית: "spanish" };
+/** A list cell: here the bare name of a language means that the tutor teaches it. */
+export function subjectsFromList(cell: string): Subject[] {
+  const found = new Set(findSubjects(cell));
+  for (const part of normalize(cell).split(/[;,\n/]/)) if (Object.hasOwn(LANGUAGE_CELL, part.trim())) found.add(LANGUAGE_CELL[part.trim()]);
+  return SUBJECT_KEYS.filter((k) => found.has(k));
 }
 
 const L = "(י[אב]|[א-י])";
@@ -114,7 +124,7 @@ export function findGrades(text: string): Grade[] {
   if (/תיכון|בגרות|בגרויות|high school|bagrut|багрут|старш\S+ класс|الثانوي|بجروت/iu.test(rest)) add(range(10, 12));
   if (/גן חובה|טרום א׳?(?!\p{L})|подготовишк|pre-?k|روضة إلزامية/iu.test(rest)) add(["k"]);
   if (/גני ילדים|גן ילדים|גילאי (?:גן|3)|детск\S+ сад|дошкольник|preschool|kindergarten|روضة|رياض الأطفال/iu.test(rest)) add(["kg"]);
-  if (/סטודנטים|מבוגרים|взрослы|студент|adults|students at university|طلاب جامع|للكبار|adultes/iu.test(rest)) add(["adult"]);
+  if (/סטודנטים|אקדמי(?:ה|ת)|מבוגרים|взрослы|студент|adults|students at university|طلاب جامع|للكبار|adultes/iu.test(rest)) add(["adult"]);
   return ordered(found);
 }
 /** A list cell such as "גן חובה; א; ב" or "א-ו". */
@@ -124,14 +134,15 @@ export function gradesFromList(cell: string): Grade[] {
     const p = part.replace(/כית(?:ה|ות)/g, "").replace(/[׳״]/g, "").trim();
     const m = new RegExp(`^${L}(?:\\s*(?:-|עד)\\s*${L})?$`, "u").exec(p) ?? /^(\d{1,2})(?:\s*-\s*(\d{1,2}))?$/.exec(p);
     const n = (v: string) => LETTER_INDEX[v] ?? Number(v);
+    if (p === "גן") { found.add("kg"); found.add("k"); continue; }
     (m ? range(n(m[1]), n(m[2] ?? m[1])) : findGrades(part)).forEach((g) => found.add(g));
   }
   return ordered(found);
 }
 
 const PLACE_WORDS: Record<Place, RegExp> = {
-  home: /אצל המורה|אצלי|בבית המורה|בביתי|בקליניקה|у меня|у учителя|at my (?:place|home)|teacher's home|عندي|في بيت المعلم|chez moi/iu,
-  visit: /אצל התלמיד|בבית התלמיד|מגיע(?:ה|ים)? (?:עד |אל)|עד הבית|בבית הלקוח|у ученика|выезд|приезжаю|at your (?:place|home)|student's home|في بيت الطالب|أصل إلى|chez vous|à domicile/iu,
+  home: /אצל המורה|אצלי|בית המורה|בביתי|בקליניקה|у меня|у учителя|at my (?:place|home)|teacher's home|عندي|في بيت المعلم|chez moi/iu,
+  visit: /אצל התלמיד|בית התלמיד|מגיע(?:ה|ים)? (?:עד |אל)|עד הבית|בבית הלקוח|у ученика|выезд|приезжаю|at your (?:place|home)|student's home|في بيت الطالب|أصل إلى|chez vous|à domicile/iu,
   online: /זום|אונליין|און ליין|מקוון|מרחוק|zoom|онлайн|online|remote|زوم|أونلاين|عن بعد|en ligne|зум/iu,
 };
 export const findPlaces = (text: string): Place[] => {
@@ -197,3 +208,10 @@ export function parseAd(text: string): Omit<TutorAdData, "name"> {
     description,
   };
 }
+
+/** "+9725…" for an Israeli number in any usual spelling; undefined for anything else. */
+export function israeliPhone(text: string): string | undefined {
+  const m = /^(?:\+?972|0)0?([23489]\d{7}|[57]\d{8})$/.exec(normalize(text).replace(/[\s().-]/g, ""));
+  return m ? "+972" + m[1] : undefined;
+}
+export const isMobile = (phone: string) => /^\+9725/.test(phone);

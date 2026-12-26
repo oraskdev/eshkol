@@ -712,6 +712,8 @@ model TutorAd {
   owner          LearningAccount? @relation(fields: [ownerId], references: [id], onDelete: Cascade)
   /// Imported ads only: where the notice is sent and which account may claim the ad.
   contactEmail   String?          @unique
+  /// Imported ads without an e-mail only: "+972…", shown to a parent with a confirmed account who asks for it.
+  contactPhone   String?          @unique
   /// SHA-256 of the private view/remove link of an imported ad.
   manageToken    String?          @unique
   noticeAt       DateTime?

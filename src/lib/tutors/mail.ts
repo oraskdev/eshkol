@@ -69,6 +69,16 @@ export function tutorMail(m: TutorMail) {
   };
 }
 
+/** The same notice for a tutor who gave only a phone number, as one WhatsApp message. */
+export function phoneNotice(locale: Locale, name: string, token: string) {
+  const t = tr(locale);
+  return [
+    t("שלום {name},").replace("{name}", () => name),
+    t("לפי האישור שנתת לנו, הוספנו אותך ללוח המורים הפרטיים של KitaAlef. הורים שנרשמו לאתר יוכלו לראות את הטלפון שלך ולפנות אליך."),
+    t("כאן אפשר לראות מה נשמר, לערוך או להסיר הכול:") + "\n" + SITE + localePath(locale, "/tutors/manage") + "#token=" + token,
+  ].join("\n\n");
+}
+
 export async function sendTutorMail(m: TutorMail): Promise<boolean> {
   if (m.to.toLowerCase().endsWith(".invalid")) return false;
   const { subject, text, button } = tutorMail(m);
