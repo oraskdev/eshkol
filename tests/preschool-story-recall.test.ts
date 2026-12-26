@@ -17,6 +17,8 @@ it("offers ten story worksheets per level without counting general preschool she
   expect(stories).toHaveLength(7);
   for (const w of stories) {
     expect(w.levels).toEqual(levels);
+    // The printable renders the method and stages, while the catalogue intro stays online.
+    expect(w.method?.split("הסיפור להקראה: ")[1]?.length ?? 0).toBeGreaterThan(65);
     expect(w.subjects).toEqual(["שפה וסיפור"]);
     expect(findResource(w.topic)).toMatchObject({ band: age, subject: "שפה וסיפור" });
     const years = w.topic === topics[0] ? 4 : 5;
