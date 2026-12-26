@@ -9,7 +9,9 @@ const base = process.env.APP_URL, dsn = process.env.DATABASE_URL, shots = proces
 if (!base || !dsn || ![base, dsn].every((x) => new URL(x).hostname === "127.0.0.1") || !/preview|test/.test(new URL(dsn).pathname)) throw Error("Isolated preview required");
 const db = new PrismaClient();
 const browser = await chromium.launch({ executablePath: process.env.CHROMIUM_PATH || "/usr/bin/chromium", args: ["--no-sandbox"] });
-const key = randomUUID().slice(0, 8), email = `tutor-${key}@example.invalid`, imported = `import-${key}@example.invalid`, parent = `parent-${key}@example.invalid`;
+// Letters only: the key is part of a tutor's name, and seven digits in a row are refused there as a phone number.
+const letters = (id) => id.slice(0, 8).replace(/\d/g, (d) => "ghijklmnop"[d]);
+const key = letters(randomUUID()), email = `tutor-${key}@example.invalid`, imported = `import-${key}@example.invalid`, parent = `parent-${key}@example.invalid`;
 const errors = [];
 let admin, room;
 const watch = (page) => page.on("pageerror", (e) => errors.push(e.message));
