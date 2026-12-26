@@ -69,7 +69,7 @@ it("translates the tutors pages, their messages and the e-mail confirmation page
   // The join form gets only the tutors dictionary, so everything it can show must be in that file.
   const form = literals([
     "src/app/tutors/page.tsx", "src/app/tutors/join/page.tsx", "src/app/tutors/manage/page.tsx",
-    "src/components/tutors/TutorJoin.tsx", "src/components/tutors/TutorManage.tsx", "src/components/tutors/AdView.tsx", "src/lib/tutors/options.ts",
+    "src/components/tutors/TutorJoin.tsx", "src/components/tutors/TutorManage.tsx", "src/components/tutors/AdView.tsx", "src/components/tutors/LessonTutors.tsx", "src/lib/tutors/options.ts",
     "src/lib/tutors/mail.ts", "src/lib/learning/account-links.ts", "src/app/api/learning/auth/route.ts", "src/app/api/learning/oauth/route.ts",
   ]);
   expect(form.length).toBeGreaterThan(150);

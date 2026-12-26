@@ -58,3 +58,10 @@
 .page .subjects { list-style: none; padding: 0; display: flex; flex-wrap: wrap; gap: .5rem; }
 .subjects li { padding: .35rem .85rem; border-radius: 2rem; background: #ffffffb8; border: 1px solid #c9c4de; }
 .page h3 { margin: 1rem 0 .2rem; font-size: 1.1rem; line-height: 1.4; letter-spacing: 0; }
+
+.box { margin-block: 2rem; padding: 1.1rem 1.25rem; border: 1px solid #c9c4de; border-radius: .9rem; background: #ffffffb8; }
+.box h2 { margin: 0 0 .3rem; }
+.box ul { list-style: none; padding: 0; margin: .8rem 0; display: grid; gap: .6rem; }
+.box li { padding: .7rem .9rem; border-radius: .7rem; background: #f3f0fb; overflow-wrap: anywhere; }
+.box li strong { display: block; }
+.box small { display: block; color: #4c4764; font-size: .9rem; }

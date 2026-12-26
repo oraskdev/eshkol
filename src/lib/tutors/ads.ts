@@ -6,7 +6,7 @@ import { hashToken } from "@/lib/auth/tokens";
 import { utmToken } from "@/lib/growth/signals";
 import { checkAd, type AdError } from "./ad";
 import { mailLocale, type TutorMail } from "./mail";
-import { LIMITS, REJECT_REASONS, type RejectReason, type TutorAdData } from "./options";
+import { LIMITS, REJECT_REASONS, type Grade, type RejectReason, type Subject, type TutorAdData } from "./options";
 
 export const CONSENT_VERSION = "tutor-ad-2026-12";
 /** The total is shown to the public only from this many approved tutors. */
@@ -110,6 +110,15 @@ export async function deleteTutorDataFor(tx: Tx, accountId: string, email: strin
 
 /** Approved tutors, without accounts labelled as tests. */
 const approved = { live: { not: Prisma.AnyNull }, OR: [{ ownerId: null }, { owner: { qaSynthetic: false } }] } satisfies Prisma.TutorAdWhereInput;
+/** Approved ads that teach one of the subjects to one of the grades. */
+export async function approvedMatching(subjects: Subject[], grades: Grade[], take = 300) {
+  const has = (path: string, keys: string[]) => ({ OR: keys.map((k) => ({ live: { path: [path], array_contains: [k] } })) });
+  const rows = await prisma.tutorAd.findMany({
+    where: { AND: [approved, has("subjects", subjects), has("grades", grades)] },
+    select: { id: true, live: true }, orderBy: { id: "asc" }, take,
+  });
+  return rows.map((r) => ({ id: r.id, ad: data(r.live)! }));
+}
 export const approvedCount = () => prisma.tutorAd.count({ where: approved });
 export async function publicTutorCount() {
   const n = await approvedCount().catch(() => 0);

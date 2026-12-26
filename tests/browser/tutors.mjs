@@ -103,6 +103,19 @@ try {
   await page.reload();
   await page.getByText("Одобрено").waitFor();
 
+  // The lesson box: closed to visitors, a labelled preview without the name for the super admin.
+  const lesson = base + "/learn/make-ten-bridge-addition";
+  assert.equal((await page.goto(lesson)).status(), 200);
+  assert.equal(await page.locator("#lesson-tutors").count(), 0);
+  await board.goto(lesson);
+  const box = board.locator("aside", { has: board.locator("#lesson-tutors") });
+  assert.match(await box.innerText(), /תצוגה מקדימה[\s\S]*חיפה[\s\S]*100–130/);
+  assert.doesNotMatch(await box.innerText(), /Анна/);
+  await shot(board, "lesson-preview");
+  await page.goto(base + "/ru/tutors/join");
+  await page.getByText("Одобрено").waitFor();
+  await board.goto(base + "/admin/growth/tutors", { waitUntil: "networkidle" });
+
   // Import, saved by Excel in the old Windows Hebrew encoding.
   const head = "שם לתצוגה,אימייל,תחומים,כיתות,עיר,איפה מלמדים,שפות הוראה,מחיר לשעה,תיאור,גיל 18 ומעלה,אישר פרסום,תאריך האישור,איך ניתן האישור";
   const row = (mail, ok) => `דנה ${key},${mail},הכנה לכיתה א,גן חובה,נתניה,בזום,עברית,120,"מלמדת קריאה, חשבון וכתיבה דרך משחק, עם ניסיון של שמונה שנים בגני ילדים.",כן,${ok},26/12/2026,וואטסאפ`;
