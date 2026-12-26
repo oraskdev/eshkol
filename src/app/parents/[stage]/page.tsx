@@ -71,6 +71,7 @@ export default async function Page({ params }: Props) {
               {tracks && <a href="#play">למשחקים</a>}
               <a href="#try">{entry.grade ? "לתרגול המשותף" : "לפעילות"}</a>
               <a href="#list">לרשימת הבדיקה</a>
+              {["gan-hova", "kita-alef"].includes(entry.slug) && <Link href="/tutors">מורים פרטיים</Link>}
               {entry.grade && <Link href={"/worksheets/grades/" + entry.grade}>דפי עבודה ל{entry.label}</Link>}
             </div>
           </div>

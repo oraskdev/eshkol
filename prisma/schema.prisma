@@ -697,8 +697,49 @@ model LearningAccount {
   items            LearningItem[]
   events           LearningEvent[]
   received         LearningDelivery[]
+  tutorAds         TutorAd[]
 
   @@index([createdAt])
+}
+
+/// A private tutor's ad. `live` is the approved version, `draft` waits for review.
+model TutorAd {
+  id             String           @id @default(cuid())
+  /// NULL only for an ad imported with the tutor's written consent and not claimed yet.
+  ownerId        String?
+  owner          LearningAccount? @relation(fields: [ownerId], references: [id], onDelete: Cascade)
+  /// Imported ads only: where the notice is sent and which account may claim the ad.
+  contactEmail   String?          @unique
+  /// SHA-256 of the private view/remove link of an imported ad.
+  manageToken    String?          @unique
+  noticeAt       DateTime?
+  /// Site language of the publisher, for e-mails.
+  locale         String           @default("he")
+  draft          Json?
+  live           Json?
+  /// PENDING | APPROVED | REJECTED. A pending or rejected edit keeps the previous `live`.
+  status         String           @default("PENDING")
+  reason         String?
+  revision       Int              @default(1)
+  consentVersion String
+  consentAt      DateTime
+  consentMethod  String
+  /// Agreed to one e-mail when the board opens.
+  openingNotice  Boolean          @default(false)
+  /// utm_source of the invitation, when the link carried one.
+  channel        String?
+  approvedAt     DateTime?
+  createdAt      DateTime         @default(now())
+  updatedAt      DateTime         @updatedAt
+
+  @@index([status, updatedAt])
+  @@index([ownerId])
+}
+
+/// Keyed fingerprint of an address that removed its imported ad, so it is never imported again.
+model TutorOptOut {
+  fingerprint String   @id
+  at          DateTime @default(now())
 }
 
 model LearningContribution {

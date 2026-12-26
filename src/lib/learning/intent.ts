@@ -1,5 +1,6 @@
 import { actions, type Action } from "./catalog";
 import { publicBrowsingPath } from "../public-site";
+import { splitLocale } from "../i18n/config";
 export type Intent = {
   action: Action;
   slug: string;
@@ -24,7 +25,9 @@ export function parseIntent(data: unknown): Intent | null {
   )
     return null;
   const u = new URL(i.url, "https://kitaalef.com");
-  if (!publicBrowsingPath(u.pathname) && u.pathname !== "/dashboard")
+  // A language prefix (/ru/...) shows the same page, so it may be returned to as well.
+  const path = splitLocale(u.pathname)[1];
+  if (!publicBrowsingPath(path) && !["/dashboard", "/tutors/join"].includes(path))
     return null;
   return {
     action: i.action!,

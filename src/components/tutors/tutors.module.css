@@ -1,0 +1,60 @@
+.page { max-width: 52rem; }
+.hero { margin-block: 1rem 2rem; }
+.hero > p:first-of-type { font-size: 1.15rem; max-width: 42rem; }
+.page :is(ol, ul) { padding-inline-start: 1.4rem; display: grid; gap: .4rem; }
+.page ol { list-style: decimal; }
+.page ul { list-style: disc; }
+.page section { margin-block: 2rem; }
+.count strong { font-size: 1.4rem; }
+.hint { color: #4c4764; font-size: .95rem; }
+
+.join { max-width: 46rem; display: grid; gap: 1.5rem; }
+.top { scroll-margin-top: 6rem; outline: none; }
+.top:empty { display: none; }
+.form { display: grid; gap: 1.25rem; min-width: 0; }
+.form > label, .paste label, .price label { display: grid; gap: .35rem; font-weight: 600; min-width: 0; }
+.form small, .paste small { font-weight: 400; color: #4c4764; font-size: .9rem; }
+.join :is(input:not([type="checkbox"]), textarea) {
+  width: 100%; min-width: 0; min-height: 2.9rem; padding: .6rem .75rem; font: inherit; font-weight: 400;
+  color: #1d1836; background: #fff; border: 1px solid #857eaa; border-radius: .6rem;
+}
+.join fieldset { border: 0; margin: 0; padding: 0; min-width: 0; }
+.join legend { font-weight: 600; margin-bottom: .5rem; padding: 0; }
+.chips { display: flex; flex-wrap: wrap; gap: .5rem; }
+.chips label { position: relative; }
+.chips input { position: absolute; inset: 0; opacity: 0; width: 100%; height: 100%; cursor: pointer; margin: 0; }
+.chips span { display: inline-flex; align-items: center; min-height: 2.75rem; padding: .4rem .9rem; border: 1px solid #857eaa; border-radius: 2rem; background: #fff; color: #1d1836; }
+.chips input:checked + span { background: #503777; border-color: #503777; color: #fff; }
+.chips input:checked + span::before { content: "✓"; margin-inline-end: .4rem; }
+.chips input:focus-visible + span { outline: 3px solid #b54a09; outline-offset: 3px; }
+.price { display: grid; grid-template-columns: repeat(2, minmax(0, 9rem)); gap: .5rem 1rem; }
+.price :is(legend, small) { grid-column: 1 / -1; }
+.ticks { display: grid; gap: .6rem; }
+.tick { display: flex; gap: .7rem; align-items: flex-start; min-height: 2.75rem; padding-block: .4rem; }
+.tick input { width: 1.4rem; height: 1.4rem; flex: none; margin: .1rem 0 0; accent-color: #503777; }
+.tick a, .join p a { text-decoration: underline; }
+.paste { border: 1px solid #c9c4de; border-radius: .8rem; padding: .8rem 1rem; }
+.paste summary { cursor: pointer; font-weight: 600; min-height: 2rem; }
+.paste[open] { display: grid; gap: .8rem; }
+.row { display: flex; flex-wrap: wrap; gap: .6rem; align-items: center; }
+.join button:not(:global(.market-button)) { min-height: 2.75rem; padding: .5rem 1rem; border: 1px solid #503777; border-radius: .6rem; background: #fff; color: #503777; font: inherit; font-weight: 600; cursor: pointer; }
+.join button[aria-pressed="true"] { background: #503777; color: #fff; }
+.join button:disabled { opacity: .55; cursor: default; }
+.error { background: #fdecea; color: #8a1c12; border-radius: .6rem; padding: .7rem 1rem; }
+.done { background: #e4f6ec; color: #12432a; border-radius: .8rem; padding: 1rem 1.2rem; }
+.verify { background: #fff6dc; color: #4d3a05; border-radius: .8rem; padding: 1rem 1.2rem; display: grid; gap: .6rem; justify-items: start; }
+.done h2 { margin-top: 0; }
+.mine { border: 1px solid #c9c4de; border-radius: .8rem; padding: 1rem 1.2rem; margin-block: .8rem; }
+.status { font-weight: 700; color: #6b4a00; }
+.status[data-status="APPROVED"] { color: #12603a; }
+.status[data-status="REJECTED"] { color: #8a1c12; }
+.ad h3 { margin: 0 0 .5rem; }
+.ad dl { display: grid; gap: .3rem; margin: 0; }
+.ad dl div { display: flex; flex-wrap: wrap; gap: .4rem; }
+.ad dt { font-weight: 600; }
+.ad dt::after { content: ":"; }
+.ad dd { margin: 0; min-width: 0; overflow-wrap: anywhere; }
+.text { white-space: pre-line; overflow-wrap: anywhere; margin-top: .6rem; }
+.page .subjects { list-style: none; padding: 0; display: flex; flex-wrap: wrap; gap: .5rem; }
+.subjects li { padding: .35rem .85rem; border-radius: 2rem; background: #ffffffb8; border: 1px solid #c9c4de; }
+.page h3 { margin: 1rem 0 .2rem; font-size: 1.1rem; line-height: 1.4; letter-spacing: 0; }

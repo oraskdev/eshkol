@@ -6,6 +6,7 @@ import { hashToken, newToken } from "@/lib/auth/tokens";
 import { hashPassword } from "@/lib/auth/password";
 import { rateLimit } from "@/lib/rate-limit";
 import { clientIp } from "@/lib/request";
+import { claimImported, deleteTutorDataFor } from "@/lib/tutors/ads";
 import {
   learner,
   json,
@@ -15,6 +16,7 @@ import {
 export async function GET() {
   const a = await learner();
   if (!a) return json({}, 401);
+  await claimImported(a);
   const data = await prisma.learningAccount.findUnique({
     where: { id: a.id },
     select: {
@@ -31,6 +33,20 @@ export async function GET() {
           status: true,
           createdAt: true,
           consent: true,
+        },
+      },
+      tutorAds: {
+        select: {
+          draft: true,
+          live: true,
+          status: true,
+          reason: true,
+          createdAt: true,
+          approvedAt: true,
+          consentVersion: true,
+          consentAt: true,
+          consentMethod: true,
+          openingNotice: true,
         },
       },
       assigned: { select: { title: true, createdAt: true, expiresAt: true } },
@@ -118,6 +134,11 @@ export async function POST(req: Request) {
         await tx.publication.deleteMany({
           where: { slug: { in: community.map((c) => "community-" + c.id) } },
         });
+        const { email } = await tx.learningAccount.findUniqueOrThrow({
+          where,
+          select: { email: true },
+        });
+        await deleteTutorDataFor(tx, link.accountId, email);
         await tx.learningAccount.delete({ where });
       } else {
         await tx.learningAccount.update({

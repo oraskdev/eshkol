@@ -17,6 +17,7 @@ const more = [
   ["/kindergarten", "גנים וגננות"],
   ["/coloring", "דפי צביעה לגן"],
   ["/teachers", "מורים"],
+  ["/tutors", "מורים פרטיים"],
   ["/parents", "הורים"],
   ["/students", "סטודנטים"],
   ["/games", "משחקים"],

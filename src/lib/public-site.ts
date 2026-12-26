@@ -42,6 +42,8 @@ export const PUBLIC_PATHS = [
   "/about",
   // Guide for new immigrants (olim) and Russian-speaking students, with Russian materials.
   "/russian",
+  // Free pre-registration for private tutors.
+  "/tutors",
   "/stock-market-for-kids",
   "/stock-market-for-kids/charts",
   "/class-committee-ideas",

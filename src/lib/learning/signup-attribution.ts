@@ -11,7 +11,7 @@ export type SignupMethod = "email" | "google";
 /** Public, crawlable first path segments. Anything else (accounts, admin, classroom, API) is never stored. */
 const PUBLIC_SECTIONS = new Set([
   "learn", "worksheets", "coloring", "magazine", "news", "games", "tools", "calculators",
-  "calendars", "studio", "activities", "kindergarten", "teachers", "parents", "students",
+  "calendars", "studio", "activities", "kindergarten", "teachers", "parents", "students", "tutors",
   "bagrut", "psychometric", "class-committee-ideas", "custom-apps", "about", "rss",
 ]);
 

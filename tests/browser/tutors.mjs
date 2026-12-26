@@ -1,0 +1,151 @@
+// A tutor joins from a phone in Russian, the super admin reviews the ad and imports a file of
+// tutors who gave consent. Runs only against an isolated local preview database.
+import assert from "node:assert/strict";
+import { createHash, randomBytes, randomUUID } from "node:crypto";
+import { PrismaClient } from "@prisma/client";
+import { chromium } from "playwright-core";
+
+const base = process.env.APP_URL, dsn = process.env.DATABASE_URL, shots = process.env.SHOTS;
+if (!base || !dsn || ![base, dsn].every((x) => new URL(x).hostname === "127.0.0.1") || !/preview|test/.test(new URL(dsn).pathname)) throw Error("Isolated preview required");
+const db = new PrismaClient();
+const browser = await chromium.launch({ executablePath: process.env.CHROMIUM_PATH || "/usr/bin/chromium", args: ["--no-sandbox"] });
+const key = randomUUID().slice(0, 8), email = `tutor-${key}@example.invalid`, imported = `import-${key}@example.invalid`;
+const errors = [];
+let admin, room;
+const watch = (page) => page.on("pageerror", (e) => errors.push(e.message));
+const shot = (page, name) => shots && page.screenshot({ path: `${shots}/${name}.png`, fullPage: true });
+const fits = async (page, name) => assert.ok(await page.evaluate(() => document.documentElement.scrollWidth <= innerWidth + 1), name + " scrolls sideways");
+try {
+  // Pages in every language: right direction, own canonical, no Hebrew left in the text around the form.
+  const phone = await browser.newContext({ viewport: { width: 390, height: 844 }, hasTouch: true, isMobile: true });
+  const page = await phone.newPage();
+  watch(page);
+  for (const [prefix, dir] of [["", "rtl"], ["/ar", "rtl"], ["/en", "ltr"]]) {
+    const res = await page.goto(base + prefix + "/tutors");
+    assert.equal(res.status(), 200);
+    assert.match(res.headers()["x-robots-tag"], /^index/);
+    assert.equal(await page.locator("html").getAttribute("dir"), dir);
+    assert.equal(await page.locator('link[rel="canonical"]').getAttribute("href"), "https://kitaalef.com" + prefix + "/tutors");
+    if (prefix) assert.doesNotMatch(await page.locator("article").innerText(), /[א-ת]/);
+    await fits(page, prefix + "/tutors");
+    await shot(page, "tutors" + prefix.replace("/", "-"));
+    await page.goto(base + prefix + "/tutors/join");
+    await page.locator("#tutor-form").waitFor();
+    await fits(page, prefix + "/tutors/join");
+    if (prefix) assert.doesNotMatch(await page.locator("article").innerText(), /[א-ת]/);
+    await shot(page, "join" + prefix.replace("/", "-"));
+  }
+
+  // The invitation's channel follows the tutor into the form.
+  await page.goto(base + "/ru/tutors?utm_source=fb-olim");
+  await page.locator('a.market-button[href*="/tutors/join"]').click();
+  await page.waitForURL(/tutors\/join\?utm_source=fb-olim/);
+  assert.match((await page.request.get(page.url())).headers()["x-robots-tag"], /noindex/);
+  const send = page.locator("#tutor-form button.market-button");
+  await send.click();
+  await page.getByRole("alert").filter({ hasText: "имя для показа" }).waitFor();
+  await page.locator("details summary").filter({ hasText: "вставить" }).click();
+  await page.locator("details textarea").fill("Репетитор по математике в Хайфе и онлайн, 1-3 классы, подготовка к школе. Восемь лет работаю с детьми, учу считать через игру. Цена 100-130 шекелей. Тел. 050-123-4567");
+  await page.getByRole("button", { name: "Заполнить форму из объявления" }).click();
+  await page.waitForFunction(() => document.querySelector("#tutor-city").value === "Хайфа");
+  assert.equal(await page.locator("#tutor-priceMin").inputValue(), "100");
+  assert.equal(await page.locator("#tutor-grades input:checked").count(), 3);
+  assert.doesNotMatch(await page.locator("#tutor-description").inputValue(), /4567/);
+  await page.locator("#tutor-name").fill("Анна");
+  await send.click();
+  await page.getByRole("alert").filter({ hasText: "три подтверждения" }).waitFor();
+  for (const i of [0, 1, 2]) await page.locator("#tutor-consent input").nth(i).check();
+  const description = await page.locator("#tutor-description").inputValue();
+  await page.locator("#tutor-description").fill(description + " 050 123 45 67");
+  await send.click();
+  // Mistakes are shown before an account is asked for.
+  await page.getByRole("alert").filter({ hasText: "телефоны" }).waitFor();
+  await page.locator("#tutor-description").fill(description);
+  await send.click();
+  // Signed-out visitors open an account; the form survives a reload in between.
+  await page.locator("#tutor-account").waitFor();
+  await page.reload();
+  await page.waitForFunction(() => document.querySelector("#tutor-name")?.value === "Анна");
+  await page.locator("#tutor-form button.market-button").click();
+  await page.locator('input[name="email"]').fill(email);
+  await page.locator('input[name="password"]').fill(randomUUID());
+  await shot(page, "account-ru");
+  await page.locator("form button.market-button").click();
+  await page.getByRole("status").filter({ hasText: "Объявление получено" }).waitFor();
+  await page.getByText("Ожидает подтверждения e-mail").waitFor();
+  await fits(page, "after sending");
+  await shot(page, "sent-ru");
+  assert.equal(await page.evaluate(() => localStorage.getItem("kita_tutor_draft")), null);
+  const saved = await db.tutorAd.findFirstOrThrow({ where: { owner: { email } } });
+  assert.deepEqual([saved.status, saved.locale, saved.channel, saved.live, saved.draft.city], ["PENDING", "ru", "fb-olim", null, "חיפה"]);
+
+  // Super admin: nothing to review until the address is confirmed.
+  if (!(await db.classRoom.count())) room = await db.classRoom.create({ data: { slug: "tutors-preview-" + key } });
+  const token = randomBytes(32).toString("base64url");
+  admin = await db.user.create({
+    data: { email: `admin-${key}@example.invalid`, displayName: "בדיקה", role: "ADMIN", isSuperAdmin: true, sessions: { create: { tokenHash: createHash("sha256").update(token).digest("hex"), expiresAt: new Date(Date.now() + 36e5) } } },
+  });
+  const desk = await browser.newContext({ viewport: { width: 1280, height: 900 } });
+  await desk.addCookies([{ name: "eshkol_session", value: token, url: base }]);
+  const board = await desk.newPage();
+  watch(board);
+  assert.equal((await board.goto(base + "/admin/growth/tutors")).status(), 200);
+  assert.equal(await board.getByText("Анна").count(), 0);
+  await db.learningAccount.update({ where: { email }, data: { verifiedAt: new Date() } });
+  await board.reload();
+  const card = board.locator("article").filter({ hasText: "Анна" });
+  await card.getByRole("button", { name: "אישור", exact: true }).click();
+  await board.getByText("כדי לאשר יש לסמן").waitFor();
+  await card.getByRole("checkbox").check();
+  await shot(board, "admin");
+  await card.getByRole("button", { name: "אישור", exact: true }).click();
+  await board.getByText("המודעה אושרה.").waitFor();
+  await page.reload();
+  await page.getByText("Одобрено").waitFor();
+
+  // Import, saved by Excel in the old Windows Hebrew encoding.
+  const head = "שם לתצוגה,אימייל,תחומים,כיתות,עיר,איפה מלמדים,שפות הוראה,מחיר לשעה,תיאור,גיל 18 ומעלה,אישר פרסום,תאריך האישור,איך ניתן האישור";
+  const row = (mail, ok) => `דנה ${key},${mail},הכנה לכיתה א,גן חובה,נתניה,בזום,עברית,120,"מלמדת קריאה, חשבון וכתיבה דרך משחק, עם ניסיון של שמונה שנים בגני ילדים.",כן,${ok},26/12/2026,וואטסאפ`;
+  const bytes = Buffer.from([...[head, row(imported, "כן"), row("x-" + imported, "לא")].join("\r\n")].map((c) => (c >= "א" && c <= "ת" ? c.charCodeAt(0) - 0x5d0 + 0xe0 : c.charCodeAt(0))));
+  await board.locator('input[type="file"]').setInputFiles({ name: "teachers.csv", mimeType: "text/csv", buffer: bytes });
+  await board.getByText("אין אישור פרסום").waitFor();
+  await board.getByRole("checkbox", { name: "קראתי את המודעות" }).check();
+  await shot(board, "import");
+  await board.getByRole("button", { name: "הוספת 1 מורים" }).click();
+  await board.getByText("נוספו 1 מורים, מהם 1 מאושרים").waitFor();
+  assert.equal(await db.tutorAd.count({ where: { contactEmail: { endsWith: imported } } }), 1);
+
+  // The private link shows the details and deletes them.
+  const link = randomBytes(32).toString("base64url");
+  await db.tutorAd.update({ where: { contactEmail: imported }, data: { manageToken: createHash("sha256").update(link).digest("hex"), noticeAt: new Date() } });
+  const visitor = await browser.newContext({ viewport: { width: 390, height: 844 } });
+  const mine = await visitor.newPage();
+  watch(mine);
+  mine.on("dialog", (d) => d.accept());
+  await mine.goto(base + "/tutors/manage#token=" + link);
+  await mine.getByText("דנה " + key).waitFor();
+  await shot(mine, "manage");
+  await mine.getByRole("button", { name: "הסרת כל הפרטים שלי" }).click();
+  await mine.getByText("הפרטים נמחקו").waitFor();
+  assert.equal(await db.tutorAd.count({ where: { contactEmail: imported } }), 0);
+
+  // The tutor edits, then removes the ad.
+  page.on("dialog", (d) => d.accept());
+  await page.getByRole("button", { name: "Изменить" }).click();
+  await page.locator("#tutor-priceMin").fill("110");
+  for (const i of [0, 1, 2]) await page.locator("#tutor-consent input").nth(i).check();
+  await page.locator("#tutor-form button.market-button").click();
+  await page.getByText("Предыдущая версия по-прежнему одобрена").waitFor();
+  await page.getByRole("button", { name: "Удалить" }).click();
+  await page.waitForFunction(() => !document.querySelector("#my-ads"));
+  assert.equal(await db.tutorAd.count({ where: { owner: { email } } }), 0);
+  assert.deepEqual(errors, []);
+  console.log("tutors: ok");
+} finally {
+  await browser.close();
+  await db.learningAccount.deleteMany({ where: { email } });
+  await db.tutorAd.deleteMany({ where: { contactEmail: { endsWith: imported } } });
+  if (admin) await db.user.delete({ where: { id: admin.id } });
+  if (room) await db.classRoom.delete({ where: { id: room.id } });
+  await db.$disconnect();
+}

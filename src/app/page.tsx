@@ -135,6 +135,7 @@ export default async function Home({
               {hebrewContent && <Link href="/parents/kita-alef">{t("משחקים לכיתה א׳")}</Link>}
               <Link href="/coloring"><PortalIcon name="shapes" />{t("דפי צביעה לגן")}</Link>
               <Link href="/bagrut"><PortalIcon name="notebook-pen" />{t("בגרויות")}</Link>
+              <Link href="/tutors"><PortalIcon name="users-round" />{t("מורים פרטיים")}</Link>
               {t.locale === "he" && Date.now() < Date.parse("2026-12-14T00:00:00+02:00") && (
                 <Link href="/hanukkah"><PortalIcon name="calendar-days" />{t("חנוכה")}</Link>
               )}
