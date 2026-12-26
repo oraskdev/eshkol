@@ -1,3 +1,4 @@
+import worksheetRelease from "./worksheet-publication-paths.json";
 import textReview from "./text-review-paths.json";
 
 // UTC date of the most recent substantive learning resource edit, retained across builds.
@@ -803,4 +804,8 @@ const recorded: Record<string, string> = {
 /** Pages whose text was corrected in the site-wide review for errors and unclear wording. */
 const reviewed = Object.fromEntries(textReview.paths.map((path) => [path, textReview.date]));
 
-export const measurementRevisions: Readonly<Partial<Record<string, string>>> = { ...recorded, ...reviewed };
+// Worksheet releases #726–729 and #732 added 1,030 sheets and 14 grade pages.
+// Later page edits and text reviews take priority over the first public date.
+const published = Object.fromEntries(worksheetRelease.paths.map(path => [path, worksheetRelease.date]));
+
+export const measurementRevisions: Readonly<Partial<Record<string, string>>> = { ...published, ...recorded, ...reviewed };
