@@ -1703,6 +1703,18 @@
       "merge": "5b71674",
       "scope": "Readability and sense review of the whole site. Rewritten: 290 editorial lessons with check questions, their 502 worksheets with answer keys (493 changed, 9 kept), 65 programming and maths lessons, 207 worksheets that printed bare code tuples, and wrong or repeated sections, titles, intros and headings of 464 magazine guides. Text of database items is applied on read from reviewed repository files (editorial-lesson-snapshot.json, editorial-question-review.json, editorial-sheet-review.json, guide-review.json); no database write or migration. Display: equations, code, coordinates and English examples keep their direction inside Hebrew on pages and in PDFs, worksheet instructions show as paragraphs, long examples no longer overlap tasks in PDFs, Arabic and Russian guides have their own magazine sections. No URL changed; 1,532 changed paths carry the date 2026-12-24 (text-review-paths.json).",
       "verified": "Render release 5b716740 live 2026-12-23T23:05Z. All 1,532 changed paths opened in production: 200, one H1, reviewed guide titles present. discovery.mjs passed for 8 changed paths and 15 sitemaps; live counts 2,082 lessons, 6,998 worksheets, 2,260 guides, 400 colouring pages, 60 games. No application errors logged since the release. 1,064 lesson and worksheet PDFs scanned before release without overlapping or cut-off text. Indexing not verified. Pending: a native Arabic speaker should review the rewritten lessons that teach Arabic."
+    },
+    {
+      "pr": "https://github.com/oraskdev/eshkol/pull/740",
+      "relatedPrs": [
+        "https://github.com/oraskdev/eshkol/pull/737",
+        "https://github.com/oraskdev/eshkol/pull/738",
+        "https://github.com/oraskdev/eshkol/pull/739"
+      ],
+      "merge": "baed8f1",
+      "deploy": "dep-dco49rmu5ums73fjtehg",
+      "scope": "Private tutors board, stage 1: free tutor sign-up in four languages, tutor list with filters and contact page for parents (closed until the super admin opens it), tutor box at the end of lessons (hidden while the board is closed), and an admin import for tutor files whose approval the owner confirms for the whole file, with e-mail or prepared WhatsApp notice.",
+      "verified": "2026-12-26 production release baed8f1: /tutors in he/ar/en/ru 200 and indexable with the joining page; discovery.mjs passed for /tutors and /learn/make-ten-bridge-addition; no tutor box for visitors; unknown /tutors/<id> 404; admin page redirects visitors to sign-in; privacy text updated; no error logs since the deploy. No tutors imported yet; board closed. Open: PR 738 CI failed once on an intermittent 32 px scroll shift after Google sign-in, passed on re-run, cause unknown. Submission to search engines and indexing not checked."
     }
   ],
   "hostingPlan": {
