@@ -1,7 +1,19 @@
+import worksheetRelease from "./worksheet-publication-paths.json";
 import textReview from "./text-review-paths.json";
 
 // UTC date of the most recent substantive learning resource edit, retained across builds.
 const recorded: Record<string, string> = {
+  "/worksheets/home-routine-picture-order-n24": "2026-12-27",
+  "/worksheets/story-missing-picture-t19": "2026-12-27",
+  "/learn/story-pause-and-predict": "2026-12-27",
+  "/learn/two-events-retell": "2026-12-27",
+  "/worksheets/tell-drum-pause": "2026-12-27",
+  "/worksheets/tell-puddle-boot": "2026-12-27",
+  "/worksheets/tell-puppet-knock": "2026-12-27",
+  "/worksheets/tell-wind-hat": "2026-12-27",
+  "/worksheets/tell-sock-pair": "2026-12-27",
+  "/worksheets/tell-block-bridge": "2026-12-27",
+  "/worksheets/tell-paper-boat": "2026-12-27",
   "/learn/rectangle-pushed-parallelogram-area": "2026-12-17",
   "/learn/grid-triangle-enclosing-rectangle": "2026-12-17",
   // Practice bank with worked solutions first added to these lessons on 17 December.
@@ -794,4 +806,8 @@ const recorded: Record<string, string> = {
 /** Pages whose text was corrected in the site-wide review for errors and unclear wording. */
 const reviewed = Object.fromEntries(textReview.paths.map((path) => [path, textReview.date]));
 
-export const measurementRevisions: Readonly<Partial<Record<string, string>>> = { ...recorded, ...reviewed };
+// Worksheet releases #726–729 and #732 added 1,030 sheets and 14 grade pages.
+// Later page edits and text reviews take priority over the first public date.
+const published = Object.fromEntries(worksheetRelease.paths.map(path => [path, worksheetRelease.date]));
+
+export const measurementRevisions: Readonly<Partial<Record<string, string>>> = { ...published, ...recorded, ...reviewed };
