@@ -111,6 +111,19 @@ it("exposes the editorial modification date for revised measurement material acr
   // Each build has one document per sitemap. Check every URL against that same document.
   const documents = new Map<string, string>();
   for (const [map, path, lastmod] of [
+    ["learning", "/learn/notice-one-more", "2026-12-27"],
+    ["learning", "/learn/inside-and-outside", "2026-12-27"],
+    ["learning", "/learn/compare-two-sizes", "2026-12-27"],
+    ["worksheets", "/worksheets/toddler-math-bunny-bus", "2026-12-27"],
+    ["worksheets", "/worksheets/toddler-math-laundry-line", "2026-12-27"],
+    ["worksheets", "/worksheets/toddler-math-window-birds", "2026-12-27"],
+    ["worksheets", "/worksheets/toddler-math-picnic-bowls", "2026-12-27"],
+    ["worksheets", "/worksheets/toddler-math-nesting-cups", "2026-12-27"],
+    ["worksheets", "/worksheets/toddler-math-duck-pond", "2026-12-27"],
+    ["worksheets", "/worksheets/toddler-math-toy-ferry", "2026-12-27"],
+    ["worksheets", "/worksheets/toddler-math-towel-beds", "2026-12-27"],
+    ["worksheets", "/worksheets/toddler-math-foam-towers", "2026-12-27"],
+    ["worksheets", "/worksheets/toddler-math-box-doors", "2026-12-27"],
     ["learning", "/learn/five-in-two-groups", "2026-12-27"],
     ["learning", "/learn/repeat-a-pattern-in-motion", "2026-12-27"],
     ["learning", "/learn/length-same-start", "2026-12-27"],

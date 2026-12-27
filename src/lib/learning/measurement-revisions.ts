@@ -3,6 +3,19 @@ import textReview from "./text-review-paths.json";
 
 // UTC date of the most recent substantive learning resource edit, retained across builds.
 const recorded: Record<string, string> = {
+  "/learn/notice-one-more": "2026-12-27",
+  "/learn/inside-and-outside": "2026-12-27",
+  "/learn/compare-two-sizes": "2026-12-27",
+  "/worksheets/toddler-math-bunny-bus": "2026-12-27",
+  "/worksheets/toddler-math-laundry-line": "2026-12-27",
+  "/worksheets/toddler-math-window-birds": "2026-12-27",
+  "/worksheets/toddler-math-picnic-bowls": "2026-12-27",
+  "/worksheets/toddler-math-nesting-cups": "2026-12-27",
+  "/worksheets/toddler-math-duck-pond": "2026-12-27",
+  "/worksheets/toddler-math-toy-ferry": "2026-12-27",
+  "/worksheets/toddler-math-towel-beds": "2026-12-27",
+  "/worksheets/toddler-math-foam-towers": "2026-12-27",
+  "/worksheets/toddler-math-box-doors": "2026-12-27",
   "/learn/five-in-two-groups": "2026-12-27",
   "/learn/repeat-a-pattern-in-motion": "2026-12-27",
   "/learn/length-same-start": "2026-12-27",
