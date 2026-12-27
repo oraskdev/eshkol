@@ -70,3 +70,19 @@ it("finds the localized lab link only for a valid edition of the matching report
     }
   }
 });
+
+it("links the time and grant lessons only while the source digest matches", async () => {
+  const {default: sky} = await import("./fixtures/skywatch-december-2026.json");
+  const grant = originals.find(x => x.slug === "carolina-award-average-bound")!;
+  for (const [lang, time, bound] of [
+    ["he", "חישוב משך זמן", "חסם תחתון"],
+    ["ar", "الزمن المنقضي", "الحد الأدنى"],
+    ["en", "elapsed time", "lower bound"],
+    ["ru", "промежуток времени", "нижняя граница"],
+  ] as const) {
+    for (const [story, query] of [[sky,time],[grant,bound]] as const) {
+      expect(matchNews(story,lang,query)?.intro).toContain("·");
+      expect(matchNews({...story,sections:[]},lang,query)).toBeNull();
+    }
+  }
+});

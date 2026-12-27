@@ -3,7 +3,7 @@ import { activities } from "@/lib/editorial/news-activities";
 import { ShelfSample, censusStory } from "./ShelfSample";
 import { CountingReaders, countingStory } from "./CountingReaders";
 import { matchNews } from "@/lib/editorial/news-search";
-import { newsFeed } from "@/lib/editorial/news-editions";
+import { editionsFor, newsFeed } from "@/lib/editorial/news-editions";
 import { localePath } from "@/lib/i18n/config";
 import { NewsLanguages } from "./NewsLanguages";
 import { FamilyLinks } from "@/components/learning/FamilyLinks";
@@ -51,7 +51,7 @@ export async function Archive({
     },
     orderBy: [{ publishedAt: "desc" }, { title: "asc" }],
     select: {
-      ...(channel === "news" && (localized || q) ? { sections:true } : {}),
+      ...(channel === "news" ? { sections:true } : {}),
       title: true,
       intro: true,
       slug: true,
@@ -63,6 +63,12 @@ export async function Archive({
     const match = matchNews({ ...row, sections: "sections" in row ? row.sections : null }, t.locale, q);
     return match ? [match] : [];
   }) : publications.map((row) => reviewedGuide(row));
+  // Verify against the original text, before translation and search excerpts.
+  const linkedActivities = channel === "news" ? activities.filter(activity => {
+    const original = publications.find(row => row.slug === activity.slug);
+    return original && editionsFor({ ...original, sections: "sections" in original ? original.sections : null })
+      && rows.some(row => row.slug === activity.slug);
+  }) : [];
   const overview = channel === "magazine" && !category && !q;
   // Guides written in Arabic or Russian get their own labelled sections instead of mixing into the Hebrew list.
   const inLanguage = (lang?: ContentLang) => channel === "news" ? (lang ? [] : rows) : rows.filter((r) => textLang(r.title) === lang);
@@ -124,15 +130,13 @@ export async function Archive({
             </a>
           </p>
         )}
-        {channel === "news" && activities.map(activity =>
-          rows.some(row => row.slug === activity.slug) && (
-            <p key={activity.slug}>
-              <a href={localePath(t.locale, "/news/" + activity.slug) + "#" + activity.anchor}>
-                {activity.title[t.locale]}
-              </a>
-            </p>
-          )
-        )}
+        {linkedActivities.map(activity => (
+          <p key={activity.slug}>
+            <a href={localePath(t.locale, "/news/" + activity.slug) + "#" + activity.anchor}>
+              {activity.title[t.locale]}
+            </a>
+          </p>
+        ))}
         {channel === "news" && !q && <CountingReaders locale={t.locale} showStory={rows.some(row => row.slug === countingStory)} />}
         {channel === "news" && !q && <ShelfSample locale={t.locale} showStory={rows.some(row => row.slug === censusStory)} />}
         {t.locale === "he" && !q && !category && <FamilyLinks />}

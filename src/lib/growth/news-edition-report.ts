@@ -43,6 +43,18 @@ export function weeklyLanguages(days: Pick<ReturnType<typeof editionsForDay>, "p
   });
 }
 
+// Count each story once. Multiple missing translations can affect one story.
+// Cap each day separately so excess coverage never offsets another day's gap.
+export function weeklyCompletion(days: {published: number; complete: number}[]) {
+  let daysMet = 0, missingStories = 0, incompleteStories = 0;
+  for (const {published, complete} of days) {
+    if (complete >= dailyNewsTarget) daysMet++;
+    missingStories += Math.max(0, dailyNewsTarget - published);
+    incompleteStories += Math.max(0, Math.min(published, dailyNewsTarget) - complete);
+  }
+  return {daysMet, missingStories, incompleteStories};
+}
+
 export async function newsEditionReport(now: Date) {
   // Recheck against the current text, including corrections made after midnight.
   const rows = await prisma.publication.findMany({
@@ -78,6 +90,7 @@ export async function newsEditionReport(now: Date) {
     pace,
     previous,
     weekly: weeklyLanguages(previous),
+    completion: weeklyCompletion(previous),
     outstanding: previous.reduce((n, day) => n + day.missingCopies, 0),
   };
 }

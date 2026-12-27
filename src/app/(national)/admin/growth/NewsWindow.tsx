@@ -67,9 +67,15 @@ function EditionGaps({ gaps }: Pick<EditionReport, "gaps">) {
 export function PreviousEditions({ report }: { report: EditionReport }) {
   const published = report.previous.reduce((sum, day) => sum + day.published, 0);
   const complete = report.previous.reduce((sum, day) => sum + day.complete, 0);
+  const { daysMet, missingStories, incompleteStories } = report.completion;
   const oldestGap = report.previous.filter(day => day.complete < day.published).at(-1);
   return <details className="daily-editions">
     <summary>שבעת הימים הקודמים · תרגומים להשלמה או לבדיקה {report.outstanding}</summary>
+    <h4>היעד היומי בכל ארבע השפות</h4>
+    <p>ב־{daysMet} מתוך {report.previous.length} ימים היו לפחות {dailyNewsTarget} כתבות עם כל התרגומים.</p>
+    <p>ליעדי הימים המלאים חסרו {missingStories + incompleteStories} כתבות בארבע שפות.
+      {" "}מתוכן {missingStories} לא פורסמו ו־{incompleteStories} פורסמו עם תרגומים חסרים או לא מעודכנים.
+      {" "}כל כתבה נספרת פעם אחת גם אם חסר לה יותר מתרגום אחד.</p>
     <h4>כתבות ייחודיות בשבוע האחרון</h4>
     <p>כתבות שפורסמו {published} · בכל ארבע השפות {complete} · כתבות לבדיקה {published - complete}</p>
     <p>ימים ללא פרסום {report.previous.filter(day => !day.published).length}
