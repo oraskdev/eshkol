@@ -1,5 +1,7 @@
 # Worksheet UX and curriculum correction — integrated with latest preview implementation
 
+[December 27 at 11:13 UTC · Coverage recheck and Grade 6 road safety](KitaAlef-WORKSHEET-RECHECK-2026-12-27.md) · [Verification receipts](../content/completion/worksheet-grade-six-recheck-dec27.json)
+
 [December 27 · Preschool listening and story activities](KitaAlef-PRESCHOOL-LISTENING-2026-12-27.md) · [Live evidence](../content/completion/preschool-listening-dec27-live.json)
 
 All 2,484 eligible difficulty cells and 621 unique-URL unions reached ten without general preschool labels. The latest checks cover 39 live signed PDFs and previews, plus 6,579 locally rendered printables. Historical item review remains open.

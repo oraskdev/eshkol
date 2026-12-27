@@ -1,5 +1,7 @@
 # KitaAlef · Production, content and SEO acceptance
 
+[December 27 at 11:13 UTC · Coverage recheck and Grade 6 road safety](KitaAlef-WORKSHEET-RECHECK-2026-12-27.md) · [Verification receipts](../content/completion/worksheet-grade-six-recheck-dec27.json)
+
 [December 27 · Preschool listening and story activities](KitaAlef-PRESCHOOL-LISTENING-2026-12-27.md) · [Live evidence](../content/completion/preschool-listening-dec27-live.json)
 
 The live catalog now has 7,081 worksheets and 2,104 lessons. All 15 current child maps passed. Carry 2,244 public paths for URL Inspection.
