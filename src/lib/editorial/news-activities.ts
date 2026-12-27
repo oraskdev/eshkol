@@ -3,6 +3,15 @@ import type { Locale } from "../i18n/config";
 // Expose a link only after matching its public story in the requested language.
 export const activities = [
   {
+    slug: "leeds-winter-study-access", anchor: "study-window-lab",
+    title: {
+      he: "חפיפה בין שעות · מתי יש זמן לפגישת ייעוץ בספרייה?",
+      en: "Overlapping schedules · When can you meet a library adviser?",
+      ar: "تداخل المواعيد · متى يمكنك لقاء المرشدة في المكتبة؟",
+      ru: "Пересечение расписаний · Когда можно встретиться с консультантом в библиотеке?",
+    },
+  },
+  {
     slug: "milwaukee-credentials-count", anchor: "credential-lab",
     title: {
       he: "ספירה ללא כפילויות · כמה אנשים קיבלו תואר או תעודה?",

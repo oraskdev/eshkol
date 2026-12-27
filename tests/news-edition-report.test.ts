@@ -645,3 +645,37 @@ it("links translation work to the oldest affected Jerusalem day and excludes dra
     report: await newsEditionReport(new Date("2027-01-01T12:00Z")),
   }))).not.toContain("משימות תרגום לפי שפה");
 });
+
+it("keeps the story cap closed while a first translation and a correction are outstanding", async () => {
+  const changed = story("leeds-winter-study-access");
+  const slugs = [
+    "carolina-award-average-bound",
+    "georgia-grow-back-campus-design",
+    "marquette-campus-maintenance-window",
+    "marquette-king-service-series",
+    "marquette-views-users-sessions",
+    "milgo-registration-application-window",
+    "milwaukee-credentials-count",
+    "science-fair-alumni-grid-questions",
+  ];
+  await prisma.publication.createMany({data: [
+    ...slugs.map(story),
+    { ...changed, intro: "תיקון לפרסום" },
+    { ...changed, slug: "awaiting-translation" },
+  ]});
+  const report = await newsEditionReport(now);
+  const html = renderToStaticMarkup(createElement(DailyEditions, {report}));
+  expect(report.published).toBe(10);
+  expect(html).toContain("מכסת הכתבות להיום מלאה");
+  expect(html).toContain("השלימו 6 תרגומים עבור 2 כתבות קיימות");
+  expect(html).toContain("לתרגום ראשון 3 · לבדיקה לאחר שינוי במקור 3");
+  expect(html.match(/תרגומים להשלמה בכתבות קיימות 2/g)).toHaveLength(3);
+  expect(html).not.toContain("תיקון לפרסום");
+});
+
+it("shows actual capacity on a quiet day without inventing translation work", async () => {
+  const html = renderToStaticMarkup(createElement(DailyEditions, {report:await newsEditionReport(now)}));
+  expect(html).toContain("מקומות פנויים עד לתקרה היומית 10");
+  expect(html).not.toContain("תחילה השלימו");
+  expect(html).not.toContain("זמינות בארבע השפות");
+});

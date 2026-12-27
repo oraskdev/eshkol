@@ -139,8 +139,20 @@ export function PreviousEditions({ report }: { report: EditionReport }) {
 
 export function DailyEditions({ report }: { report: EditionReport | null }) {
   if (!report) return <p role="status">נתוני הפרסום לפי שפה אינם זמינים כרגע.</p>;
+  const slots = Math.max(0, dailyNewsTarget - report.published);
+  const reviews = report.gaps.reduce((total, gap) => total + (gap.needsReview ? gap.missing.length : 0), 0);
   return <details className="daily-editions">
     <summary>כתבות מהיום בכל ארבע השפות · {report.complete} מתוך {dailyNewsTarget}</summary>
+    <h4>מה נותר לפרסם היום?</h4>
+    <p>כתבות שפורסמו {report.published} · מקומות פנויים עד לתקרה היומית {slots}</p>
+    {report.missingCopies > 0 ? <p>
+      תחילה השלימו {report.missingCopies} תרגומים עבור {report.gaps.length} כתבות קיימות.
+      {" "}לתרגום ראשון {report.missingCopies - reviews} · לבדיקה לאחר שינוי במקור {reviews}.
+      {" "}השלמת תרגום אינה תופסת מקום של כתבה חדשה.
+    </p> : report.published > 0 && <p>כל הכתבות שפורסמו היום זמינות בארבע השפות.</p>}
+    <p>{slots
+      ? "פרסמו רק ידיעות חדשות שעברו אימות מקור ובדיקת כפילויות."
+      : "מכסת הכתבות להיום מלאה. אפשר להמשיך בתיקונים ובבדיקת תרגומים."}</p>
     <ul className="growth-bars" aria-label="מהדורות שפורסמו היום לפי שפה">
       {report.languages.map(({ locale, count, remaining }) => <li key={locale}>
         <div>
@@ -148,6 +160,7 @@ export function DailyEditions({ report }: { report: EditionReport | null }) {
             <bdi lang={locale}>{LOCALE_NAMES[locale]}</bdi>
           </a>
           <span>פורסמו {count} · {remaining ? "חסרות ליעד " + remaining : "היעד הושג"}</span>
+          {count < report.published && <span>תרגומים להשלמה בכתבות קיימות {report.published - count}</span>}
         </div>
       </li>)}
     </ul>

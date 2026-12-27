@@ -102,3 +102,11 @@ it("only links the counting exercise from a verified Milwaukee edition", () => {
     expect(matchNews({...row,sections:[]},locale,term)).toBeNull();
   }
 });
+
+it("matches the library exercise in each language only while the source copy matches", () => {
+  const row = originals.find(x => x.slug === "leeds-winter-study-access")!;
+  for (const [locale, term] of [["he","חפיפה בין שעות"],["en","overlapping schedules"],["ar","تداخل المواعيد"],["ru","пересечение расписаний"]] as const) {
+    expect(matchNews(row,locale,term)?.intro).toContain("·");
+    expect(matchNews({...row,sections:[]},locale,term)).toBeNull();
+  }
+});
