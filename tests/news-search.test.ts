@@ -86,3 +86,11 @@ it("links the time and grant lessons only while the source digest matches", asyn
     }
   }
 });
+
+it("finds the audience activity only for the current article in each language", () => {
+  const row = originals.find(x => x.slug === "marquette-views-users-sessions")!;
+  for (const [locale, term] of [["he","מדידת קהל"],["en","audience measurement"],["ar","قياس الجمهور"],["ru","анализ аудитории"]] as const) {
+    expect(matchNews(row,locale,term)?.intro).toContain("·");
+    expect(matchNews({...row,sections:[]},locale,term)).toBeNull();
+  }
+});

@@ -50,7 +50,7 @@ it("counts distinct published stories since Israel midnight and flags corrected 
   expect(report.complete).toBe(1);
   expect(report.languages).toEqual(LOCALES.map(locale => ({locale,
     count: locale === "he" ? 2 : 1, remaining: locale === "he" ? 8 : 9})));
-  expect(report.gaps).toEqual([{slug:revised.slug,title:revised.title,missing:["ar","en","ru"]}]);
+  expect(report.gaps).toEqual([{slug:revised.slug,title:revised.title,needsReview:true,missing:["ar","en","ru"]}]);
   const html = renderToStaticMarkup(createElement(DailyEditions, { report }));
   expect(html).toContain("/news/" + revised.slug);
   expect(html).not.toContain("תיקון לפני תרגום");
@@ -607,4 +607,19 @@ it("orders publication, lesson, provider acknowledgements and same-day correctio
   }));
   expect(render(before)).toContain("אישורי IndexNow 0 מתוך 4");
   expect(render(after)).toContain("אישורי IndexNow 4 מתוך 4");
+});
+
+it("distinguishes originals without a translation record from stale editions without exposing their text", async () => {
+  const row = story("marquette-views-users-sessions");
+  await prisma.publication.createMany({ data: [
+    { ...row, slug: "first-translation" },
+    { ...row, title: "תיקון לכותרת" },
+    { ...row, slug: "held-translation", status: "DRAFT" },
+  ] });
+  const report = await newsEditionReport(now);
+  expect(report.gaps.map(g => [g.slug,g.needsReview])).toEqual([
+    ["first-translation",false], [row.slug,true],
+  ]);
+  expect(report.missingCopies).toBe(6);
+  expect(report.articles.map(a => a.locale)).toEqual(["he","he"]);
 });

@@ -1,6 +1,6 @@
 import { prisma } from "../db";
 import { israelDate } from "../dates";
-import { publicationVariants } from "../editorial/news-editions";
+import { hasTranslationRecord, publicationVariants } from "../editorial/news-editions";
 import { LOCALES, localePath } from "../i18n/config";
 import { dailyNewsTarget, publicationPace, publicationWindow } from "./news-day";
 
@@ -12,7 +12,7 @@ function editionsForDay(date: string, rows: Publication[]) {
     const copies = publicationVariants(row);
     for (const { language } of copies) counts[language]++;
     const missing = LOCALES.filter(locale => !copies.some(c => c.language === locale));
-    return missing.length ? [{ slug: row.slug, title: row.title, missing }] : [];
+    return missing.length ? [{ slug: row.slug, title: row.title, missing, needsReview: hasTranslationRecord(row.slug) }] : [];
   });
   return {
     date,
