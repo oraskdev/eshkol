@@ -267,8 +267,14 @@ function InspectionTime({ value }: { value: string }) {
 
 export function CatalogInspections({ rows }: { rows: Awaited<ReturnType<typeof newsInspections>> | null }) {
   if (!rows) return <p role="status">לא ניתן לקרוא כעת את בדיקות הכתובות של Google.</p>;
+  const current = rows.filter(row => row.result?.group === "current").length;
+  const failures = rows.filter(row => row.result?.group === "failed").length;
+  const older = rows.filter(row => row.result?.group === "older").length;
+  const unknown = rows.filter(row => row.result?.group === "unknown").length;
   return <details className="daily-editions">
     <summary>בדיקת עמודי החדשות ב־Google · תיעוד שמור ל־{rows.filter(r => r.result).length} מתוך {rows.length}</summary>
+    <p>בדיקה וסריקה אחרי העדכון ב־{current} מתוך {rows.length} עמודי חדשות.</p>
+    <p>נתונים קודמים {older} · סדר זמנים לא ידוע {unknown} · בדיקות שנכשלו {failures} · ללא תיעוד {rows.filter(row => !row.result).length}</p>
     <p>התוצאות מתארות את מצב הכתובת בזמן הבדיקה האחרונה ב־Search Console. גם סריקה ביום העדכון אינה מוכיחה שהנוסח החדש נכלל באינדקס. פתיחת הדוח אינה שולחת בקשת בדיקה.</p>
     <ul className="growth-bars weekly-languages news-inspections">
       {rows.map(({locale, path, date, result}) => <li key={locale}>
@@ -281,6 +287,9 @@ export function CatalogInspections({ rows }: { rows: Awaited<ReturnType<typeof n
           <div><span>בדיקה</span><InspectionTime value={result.checked} /></div>
           <div><span>סריקה אחרונה</span>{result.crawl ? <InspectionTime value={result.crawl} /> : <span>אין מועד שמור</span>}</div>
           {result.older && <p><strong>הבדיקה או הסריקה קדמה לעדכון העמוד.</strong></p>}
+          {result.group === "current" && <p>הבדיקה והסריקה תואמות למועד העדכון האחרון.</p>}
+          {result.group === "unknown" && <p>אין די מידע לקבוע אם הסריקה משקפת את העדכון האחרון.</p>}
+          {result.group === "failed" && <p>הבדיקה נכשלה. נתוני סריקה מבדיקה קודמת אינם מוצגים.</p>}
           <p>{result.hint}</p>
         </> : <p>אין בדיקה שמורה לכתובת זו במפת האתר הנוכחית.</p>}
       </li>)}

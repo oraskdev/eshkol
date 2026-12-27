@@ -1,6 +1,5 @@
 import assert from "node:assert/strict";
-import { readFileSync } from "node:fs";
-import { execFileSync } from "node:child_process";
+import { printActivity, withNewsFixture } from "./news-fixture.mjs";
 
 const slug = "georgia-grow-back-campus-design";
 const langs = ["he", "ar", "en", "ru"];
@@ -48,23 +47,9 @@ export async function checkMap(browser, base) {
           el.getBoundingClientRect().left >= -1 && el.getBoundingClientRect().right <= innerWidth + 1 &&
           Array.from(el.querySelectorAll("label")).every(l => l.getBoundingClientRect().height >= 44)));
         if (width === 320) {
-          const print = await context.newPage();
-          try {
-            const html = await lab.evaluate(el => {
-              const copy = el.cloneNode(true);
-              copy.querySelectorAll("input").forEach((input,i) => input.toggleAttribute("checked", el.querySelectorAll("input")[i].checked));
-              return '<html dir="'+getComputedStyle(el).direction+'"><head>' +
-                Array.from(document.querySelectorAll('link[rel="stylesheet"]')).map(l => '<link rel="stylesheet" href="'+l.href+'">').join("") +
-                '</head><body>'+copy.outerHTML+'</body></html>';
-            });
-            await print.setContent(html);
-            await print.evaluate(() => document.fonts.ready);
-            const pdf = await print.pdf({format:"A4",printBackground:true});
-            const text = execFileSync("pdftotext", ["-", "-"], {input:pdf,encoding:"utf8"});
-            assert.equal(text.split("\f").filter(x=>x.trim()).length, 1);
-            assert.match(text,/6/);
-            assert.match(text,/1/);
-          } finally { await print.close(); }
+          const text = await printActivity(context, lab);
+          assert.match(text,/6/);
+          assert.match(text,/1/);
         }
         await lab.locator("summary").focus();
         await page.keyboard.press("Enter");
@@ -78,16 +63,6 @@ export async function checkMap(browser, base) {
   } finally { await context.close(); }
 }
 
-// Only the isolated browser suite may seed a fixture. Never edit a prior publication.
-export async function verifyPlantingMap(browser, base, db) {
-  assert.ok(["localhost","127.0.0.1"].includes(new URL(base).hostname));
-  const notices = JSON.parse(readFileSync("content/news/education-notices.json","utf8"));
-  const {title,intro,sections,resource,url,announcedAt} = notices.find(x=>x.slug===slug);
-  await db.publication.create({data:{
-    slug,title,intro,sections,resource,publishedAt:new Date(),status:"PUBLISHED",
-    origin:"test",category:"education",channel:"news",version:"1",
-    evidence:[{url,published:announcedAt,retrieved:announcedAt}]
-  }});
-  try { await checkMap(browser, base); }
-  finally { await db.publication.delete({where:{slug}}); }
+export function verifyPlantingMap(browser, base, db) {
+  return withNewsFixture(browser, base, db, slug, checkMap);
 }

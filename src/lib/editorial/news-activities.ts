@@ -3,6 +3,15 @@ import type { Locale } from "../i18n/config";
 // Expose a link only after matching its public story in the requested language.
 export const activities = [
   {
+    slug: "science-fair-alumni-grid-questions", anchor: "energy-shift",
+    title: {
+      he: "צריכת חשמל לפי שעה · איך מקטינים את שיא הצריכה?",
+      en: "Hourly electricity use · Which schedule lowers the peak?",
+      ar: "استهلاك الكهرباء بالساعة · أيّ موعد يخفض ذروة الاستهلاك؟",
+      ru: "Расход электроэнергии по часам · Как снизить пик потребления?",
+    },
+  },
+  {
     slug: "georgia-grow-back-campus-design", anchor: "planting-map",
     title: {
       he: "מקרא מפה · איך מבדילים בין עצים קיימים למקומות מוצעים לשתילה?",

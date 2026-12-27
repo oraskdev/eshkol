@@ -118,3 +118,11 @@ it("finds the map key in matching editions and hides the activity on correction"
     expect(matchNews({...row,sections:[]},locale,term)).toBeNull();
   }
 });
+
+it("offers the hourly electricity comparison only on reviewed copies", () => {
+  const row = originals.find(x => x.slug === "science-fair-alumni-grid-questions")!;
+  for (const [locale, term] of [["he","צריכת חשמל לפי שעה"],["en","hourly electricity use"],["ar","استهلاك الكهرباء بالساعة"],["ru","расход электроэнергии по часам"]] as const) {
+    expect(matchNews(row,locale,term)?.intro).toContain("·");
+    expect(matchNews({...row,sections:[]},locale,term)).toBeNull();
+  }
+});
