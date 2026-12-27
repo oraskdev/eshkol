@@ -170,12 +170,12 @@ export function ActivitySubmissions({ rows, report }: {
     const current = articles.flatMap(article => {
       const row = byPath.get(article.path);
       if (!row) return [];
-      if (article.revised !== row.date || article.updated.slice(0,10) > row.date) {
+      if (article.revised !== row.date || article.updated.slice(0, row.date.length) > row.date) {
         unverified++;
         return [];
       }
       // An earlier receipt cannot cover a later correction on the same UTC day.
-      const ack = row.ack && row.ack.time >= article.updated ? row.ack : null;
+      const ack = row.ack && row.ack.time >= article.updated && row.ack.time >= row.date ? row.ack : null;
       return [{ ...row, ack, published:article.date, stale:!!row.ack && !ack }];
     });
     const warning = unverified > 0 && <p role="status">

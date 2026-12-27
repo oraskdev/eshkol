@@ -181,10 +181,11 @@ it.each([200,202])("records HTTP %i for current catalog edits only and preserves
   }
 });
 
-it("submits reviewed classroom additions once even when the catalog has a separate revision date", async () => {
+it.each(["york-documentation-study", "carolina-award-average-bound"])(
+  "submits a reviewed classroom addition once for %s with a separate catalog revision", async slug => {
   const { newsReceipts, activityEditions, newsCatalogs, indexNowStateKey:key } = await import("../src/lib/growth/news-catalog-receipts");
   const { createHash } = await import("node:crypto");
-  const path = "/en/news/york-documentation-study";
+  const path = "/en/news/" + slug;
   const url = "https://kitaalef.com" + path;
   const catalog = "https://kitaalef.com/en/news";
   const date = activityEditions.find(row => row.path === path)!.date;

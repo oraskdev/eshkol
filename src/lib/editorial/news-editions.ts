@@ -30,7 +30,8 @@ export function newsCopy<T extends Original>(row:T, locale:Locale): T | null {
 const sharedRevisions: Readonly<Record<string, string>> = {
   "library-of-congress-primary-source-module": "2026-12-27",
   "library-of-congress-economics-newspaper-ad": "2026-12-27",
-  "carolina-award-average-bound": "2026-12-27",
+  // First live lesson release 7ff9f822. The original story appeared earlier that day.
+  "carolina-award-average-bound": "2026-12-27T07:33:01.109Z",
   "skywatch-2026-12-13": "2026-12-27",
   "boise-music-tour-budget": "2026-12-22",
   "okuma-research-and-fiction": "2026-12-21",
@@ -53,7 +54,9 @@ export function editionRevision(slug: string, translated: string | null) {
 
 export function modifiedDate(updatedAt: Date, revised: string | null) {
   const updated = updatedAt.toISOString();
-  return revised && revised > updated.slice(0,10) ? revised : updated;
+  // Revisions are UTC dates or full UTC instants. A date alone sorts before
+  // a timestamp on that day, preserving a more precise publication or correction.
+  return revised && revised > updated ? revised : updated;
 }
 
 export function publicationVariants<T extends Original & {channel:string}>(row:T) {
