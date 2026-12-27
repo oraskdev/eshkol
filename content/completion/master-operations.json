@@ -4154,5 +4154,18 @@
     "missingEditions": 0,
     "roleAcceptance": "Production guest and synthetic role checks only.",
     "pendingInspectionFile": "content/completion/credential-lab-dec27-live.json#activeInspectionPaths"
+  },
+  "worksheetReleaseRecheck": {
+    "checkedAt": "2026-12-27T15:17:46.681715+00:00",
+    "release": "1067186bb149ec8d789606717c466b016b4eda64",
+    "report": "docs/KitaAlef-WORKSHEET-SCIENCE-34-2026-12-27.md",
+    "evidence": "content/completion/worksheet-1067186b-live.json",
+    "eligibleCells": 2484,
+    "belowMinimum": 0,
+    "verifiedUnions": 621,
+    "reviewOnlyCount": 2150,
+    "pendingInspectionFile": "content/completion/credential-lab-dec27-live.json#activeInspectionPaths",
+    "pendingCount": 2261,
+    "pendingPullRequest": 724
   }
 }

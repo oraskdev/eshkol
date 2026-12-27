@@ -1,5 +1,7 @@
 # Worksheet UX and curriculum correction — integrated with latest preview implementation
 
+[December 27 at 15:17 UTC · Worksheet recheck on 1067186b](KitaAlef-WORKSHEET-SCIENCE-34-2026-12-27.md) · [Receipts for 2,484 cells and 621 unions](../content/completion/worksheet-1067186b-live.json)
+
 [December 27 at 13:12 UTC · Science for ages 3–4 and full coverage check](KitaAlef-WORKSHEET-SCIENCE-34-2026-12-27.md) · [Receipts and 2,261 paths awaiting inspection](../content/completion/worksheet-science-34-recheck-dec27.json)
 
 [December 27 at 11:13 UTC · Coverage recheck and Grade 6 road safety](KitaAlef-WORKSHEET-RECHECK-2026-12-27.md) · [Verification receipts](../content/completion/worksheet-grade-six-recheck-dec27.json)
