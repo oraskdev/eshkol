@@ -1,3 +1,4 @@
+import { checkRelease } from "./release-map.mjs";
 import { verifyPlantingMap } from "./planting-map.mjs";
 import { verifyPriceSteps } from "./price-steps.mjs";
 import { verifyArcadeAccess } from "./arcade-access.mjs";
@@ -158,6 +159,7 @@ async function entry(
 const existing = suffix + "@example.invalid";
 let profile;
 try {
+  await checkRelease(browser);
   for (const [path, accept, essential] of [
     ["/en", "Allow visitor analytics", "Essential only"],
     ["/ar", "السماح بإحصاءات الزيارات", "الملفات الضرورية فقط"],
