@@ -1,3 +1,4 @@
+import { verifyPlantingMap } from "./planting-map.mjs";
 import { verifyPriceSteps } from "./price-steps.mjs";
 import { verifyArcadeAccess } from "./arcade-access.mjs";
 import { verifyMosaicLab } from "./mosaic-lab.mjs";
@@ -230,6 +231,7 @@ try {
   await verifyCompareRectangles(browser, base);
   await verifyChangeLab(browser, base);
   await verifyMinuteLab(browser, base);
+  await verifyPlantingMap(browser, base, db);
   await verifyPairLab(browser, base);
   await verifyDiscovery(browser, base, [
     "/learn/fraction-benchmark", "/learn/equivalent-fractions-number-line",

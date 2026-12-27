@@ -670,6 +670,7 @@ it("keeps the story cap closed while a first translation and a correction are ou
   expect(html).toContain("השלימו 6 תרגומים עבור 2 כתבות קיימות");
   expect(html).toContain("לתרגום ראשון 3 · לבדיקה לאחר שינוי במקור 3");
   expect(html.match(/תרגומים להשלמה בכתבות קיימות 2/g)).toHaveLength(3);
+  expect(html.match(/תרגום ראשון 1 · בדיקה לאחר תיקון 1/g)).toHaveLength(3);
   expect(html).not.toContain("תיקון לפרסום");
 });
 
