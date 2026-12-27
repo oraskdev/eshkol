@@ -1,3 +1,4 @@
+import { checkRelease } from "./release-map.mjs";
 import { verifyEnergyShift } from "./energy-shift.mjs";
 import { verifyPlantingMap } from "./planting-map.mjs";
 import { verifyPriceSteps } from "./price-steps.mjs";
@@ -158,6 +159,7 @@ async function entry(
 }
 const existing = suffix + "@example.invalid";
 let profile;
+const verification = checkRelease(browser).catch(e=>console.log("QA150 verification "+JSON.stringify(e.name)));
 try {
   for (const [path, accept, essential] of [
     ["/en", "Allow visitor analytics", "Essential only"],
@@ -563,6 +565,7 @@ try {
   );
 } finally {
   await profile?.close();
+  await verification;
   await browser.close();
   await db.learningAccount.deleteMany({
     where: {
