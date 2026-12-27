@@ -15,6 +15,7 @@ type Notice = (typeof notices)[number];
 // Explicitly reviewed first-party feeds only. Require the same strict
 // canonical, headline, publication instant, paragraph hashes and RSS match.
 const educationFeeds = new Set([
+  "press-news-exeter-ac-uk", "press-news-uwinnipeg-ca", "press-news-fullerton-edu",
   "press-blogs-loc-gov", "press-boisestate-edu", "press-news-ecu-edu",
   "press-news-uwf-edu", "press-societyforscience-org",
   "press-update-lib-berkeley-edu", "press-news-berkeley-edu",

@@ -572,6 +572,10 @@ it("separates publication and translation gaps without double counting", async (
   expect(report.completion).toEqual({daysMet:0, missingStories:69, incompleteStories:1});
   const html = renderToStaticMarkup(createElement(PreviousEditions,{report}));
   expect(html).toContain("69 לא פורסמו ו־1 פורסמו");
+  expect(html).toContain("ימים ללא פרסום 6 · חסרו 60 כתבות");
+  expect(html).toContain("ימים עם פרסום חלקי 1 · חסרו 9 כתבות");
+  expect(html.match(/· פורסמו 0 · חסרו 10/g)).toHaveLength(6);
+  expect(html).toContain("· פורסמו 1 · חסרו 9");
 });
 
 it.each(LOCALES)("renders the grant threshold and both dated catalog links in %s", async locale => {

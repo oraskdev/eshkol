@@ -72,6 +72,9 @@ export function PreviousEditions({ report }: { report: EditionReport }) {
   const complete = report.previous.reduce((sum, day) => sum + day.complete, 0);
   const { daysMet, missingStories, incompleteStories } = report.completion;
   const reviews = report.previous.flatMap(day => day.gaps).filter(gap => gap.needsReview).length;
+  const quietDays = report.previous.filter(day => day.published === 0).length;
+  const partialDays = report.previous.filter(day => day.published > 0 && day.published < dailyNewsTarget).length;
+  const quietShortfall = quietDays * dailyNewsTarget;
   const oldestGap = report.previous.filter(day => day.complete < day.published).at(-1);
   // Count work per language, including only stories with a published original.
   const work = report.previous.flatMap(day => day.gaps.map(gap => ({ ...gap, date: day.date })));
@@ -82,6 +85,18 @@ export function PreviousEditions({ report }: { report: EditionReport }) {
     <p>ליעדי הימים המלאים חסרו {missingStories + incompleteStories} כתבות בארבע שפות.
       {" "}מתוכן {missingStories} לא פורסמו ו־{incompleteStories} פורסמו עם תרגומים חסרים או לא מעודכנים.
       {" "}כל כתבה נספרת פעם אחת גם אם חסר לה יותר מתרגום אחד.</p>
+    {missingStories > 0 && <details>
+      <summary>מתי נוצר הפער של {missingStories} כתבות מקור?</summary>
+      <p>ימים ללא פרסום {quietDays} · חסרו {quietShortfall} כתבות.
+        {" "}ימים עם פרסום חלקי {partialDays} · חסרו {missingStories - quietShortfall} כתבות.</p>
+      <ul>{report.previous.filter(day => day.published < dailyNewsTarget).map(day =>
+        <li key={day.date}>
+          <time dateTime={day.date} dir="ltr">{day.date.split("-").reverse().join("/")}</time>
+          {" "}· פורסמו {day.published} · חסרו {dailyNewsTarget - day.published}
+        </li>
+      )}</ul>
+      <p className="growth-muted">הפירוט מיועד לתכנון ימי הפרסום הבאים. תרגום כתבה קיימת אינו משנה את מספר כתבות המקור באותו יום.</p>
+    </details>}
     <h4>כתבות ייחודיות בשבוע האחרון</h4>
     <p>כתבות שפורסמו {published} · בכל ארבע השפות {complete} · כתבות לבדיקה {published - complete}</p>
     {published > complete && <p>מתוך הכתבות לבדיקה, ב־{reviews} יש תרגומים שלא הותאמו לנוסח הנוכחי. ל־{published - complete - reviews} אין רשומת תרגום. הספירה היא לפי כתבה, גם כשחסרות כמה שפות.</p>}
