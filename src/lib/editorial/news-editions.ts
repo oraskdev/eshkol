@@ -21,6 +21,11 @@ export function editionsFor(row: Original) {
   const entry = catalogue[row.slug];
   return entry.digest === originalDigest(row) ? entry : null;
 }
+// Only used for a published original with missing translations. A digest
+// mismatch means the existing translations need review against the current text.
+export function hasTranslationRecord(slug: string) {
+  return Object.hasOwn(catalogue, slug);
+}
 export function newsCopy<T extends Original>(row:T, locale:Locale): T | null {
   if (locale === "he") return row;
   const translations = editionsFor(row);
@@ -28,6 +33,7 @@ export function newsCopy<T extends Original>(row:T, locale:Locale): T | null {
 }
 // Shared artwork and classroom activities change all four pages.
 const sharedRevisions: Readonly<Record<string, string>> = {
+  "marquette-views-users-sessions": "2026-12-27T11:49:41.000Z",
   "library-of-congress-primary-source-module": "2026-12-27",
   "library-of-congress-economics-newspaper-ad": "2026-12-27",
   // First live lesson release 7ff9f822. The original story appeared earlier that day.

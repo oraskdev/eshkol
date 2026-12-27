@@ -1,0 +1,25 @@
+.scenarios {
+  margin: 0;
+  padding: 0;
+  border: 0;
+  min-inline-size: 0;
+}
+.scenarios legend { font-weight: 700; padding: 0; }
+.scenarios label:has(input[type="radio"]) {
+  display: grid;
+  grid-template-columns: auto minmax(0, 1fr);
+  gap: .65rem;
+  min-height: 44px;
+  margin-block: .4rem;
+  padding: .4rem .75rem;
+  border: 1px solid #9daebd;
+  border-radius: .5rem;
+  background: white;
+  font-weight: 400;
+  cursor: pointer;
+}
+.scenarios input[type="radio"] { width: 1.15rem; height: 1.15rem; margin: 0; accent-color: #00675f; }
+.scenarios label:has(input:checked) { background: #d7f3ea; border-color: #00675f; }
+@media print {
+  .scenarios label:has(input[type="radio"]) { min-height: 0; padding-block: .15rem; break-inside: avoid; }
+}

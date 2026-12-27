@@ -53,9 +53,12 @@ type EditionReport = Awaited<ReturnType<typeof newsEditionReport>>;
 
 function EditionGaps({ gaps }: Pick<EditionReport, "gaps">) {
   if (!gaps.length) return null;
+  const reviews = gaps.filter(gap => gap.needsReview).length;
   return <>
       <h4>תרגומים שדורשים השלמה או בדיקה לאחר תיקון</h4>
-      <ul>{gaps.map(({ slug, title, missing }) => <li key={slug}>
+      <p>כתבות עם תרגומים שנדרש לבדוק מול הנוסח הנוכחי {reviews} · כתבות ללא רשומת תרגום {gaps.length - reviews}</p>
+      <ul>{gaps.map(({ slug, title, missing, needsReview }) => <li key={slug}>
+        <strong>{needsReview ? "בדיקת התאמה למקור" : "תרגום ראשון"}</strong>{" "}
         <a href={"/news/" + encodeURIComponent(slug)}><bdi>{title}</bdi></a>
         <span className="missing-editions">חסרים תרגומים לשפות {missing.map((locale, i) => <span key={locale}>
           {i > 0 && " · "}<bdi lang={locale}>{LOCALE_NAMES[locale]}</bdi>
@@ -68,6 +71,7 @@ export function PreviousEditions({ report }: { report: EditionReport }) {
   const published = report.previous.reduce((sum, day) => sum + day.published, 0);
   const complete = report.previous.reduce((sum, day) => sum + day.complete, 0);
   const { daysMet, missingStories, incompleteStories } = report.completion;
+  const reviews = report.previous.flatMap(day => day.gaps).filter(gap => gap.needsReview).length;
   const oldestGap = report.previous.filter(day => day.complete < day.published).at(-1);
   return <details className="daily-editions">
     <summary>שבעת הימים הקודמים · תרגומים להשלמה או לבדיקה {report.outstanding}</summary>
@@ -78,6 +82,7 @@ export function PreviousEditions({ report }: { report: EditionReport }) {
       {" "}כל כתבה נספרת פעם אחת גם אם חסר לה יותר מתרגום אחד.</p>
     <h4>כתבות ייחודיות בשבוע האחרון</h4>
     <p>כתבות שפורסמו {published} · בכל ארבע השפות {complete} · כתבות לבדיקה {published - complete}</p>
+    {published > complete && <p>מתוך הכתבות לבדיקה, ב־{reviews} יש תרגומים שלא הותאמו לנוסח הנוכחי. ל־{published - complete - reviews} אין רשומת תרגום. הספירה היא לפי כתבה, גם כשחסרות כמה שפות.</p>}
     <p>ימים ללא פרסום {report.previous.filter(day => !day.published).length}
       {oldestGap && <> · המועד המוקדם ביותר עם תרגומים לבדיקה <time dateTime={oldestGap.date} dir="ltr">{oldestGap.date.split("-").reverse().join("/")}</time></>}
     </p>

@@ -3,6 +3,15 @@ import type { Locale } from "../i18n/config";
 // Expose a link only after matching its public story in the requested language.
 export const activities = [
   {
+    slug: "marquette-views-users-sessions", anchor: "audience-lab",
+    title: {
+      he: "מדידת קהל · מה ההבדל בין צפיות, ביקורים ומשתמשים?",
+      en: "Audience measurement · How do views, sessions and users differ?",
+      ar: "قياس الجمهور · ما الفرق بين المشاهدات والزيارات والمستخدمين؟",
+      ru: "Анализ аудитории · Чем различаются просмотры, сеансы и пользователи?",
+    },
+  },
+  {
     slug: "carolina-award-average-bound", anchor: "grant-lab",
     title: {
       he: "חסם תחתון · מה אפשר לדעת על ממוצע המענקים?",
