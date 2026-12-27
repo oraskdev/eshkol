@@ -3,6 +3,24 @@ import type { Locale } from "../i18n/config";
 // Expose a link only after matching its public story in the requested language.
 export const activities = [
   {
+    slug: "carolina-award-average-bound", anchor: "grant-lab",
+    title: {
+      he: "חסם תחתון · מה אפשר לדעת על ממוצע המענקים?",
+      en: "Lower bound · What can we infer about the average grant?",
+      ar: "الحد الأدنى · ماذا نعرف عن متوسّط المنح؟",
+      ru: "Нижняя граница · Что известно о среднем размере гранта?",
+    },
+  },
+  {
+    slug: "skywatch-2026-12-13", anchor: "midnight-lab",
+    title: {
+      he: "חישוב משך זמן · כמה דקות עברו בחציית חצות?",
+      en: "Elapsed time · How many minutes passed across midnight?",
+      ar: "الزمن المنقضي · كم دقيقة مرّت عبر منتصف الليل؟",
+      ru: "Промежуток времени · Сколько минут прошло через полночь?",
+    },
+  },
+  {
     slug: "boise-music-tour-budget", anchor: "tour-budget",
     title: {
       he: "נקודת איזון · כמה כרטיסים צריך למכור להופעה?",

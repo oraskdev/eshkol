@@ -19,7 +19,7 @@ import { createElement } from "react";
 import { renderToStaticMarkup } from "react-dom/server";
 import { prisma, resetDb } from "./helpers";
 import notices from "../content/news/education-notices.json";
-import { newsEditionReport, weeklyLanguages } from "../src/lib/growth/news-edition-report";
+import { newsEditionReport, weeklyLanguages, weeklyCompletion } from "../src/lib/growth/news-edition-report";
 import { ActivitySubmissions, EditionInspections, CatalogInspections, CatalogSubmissions, DailyEditions, PreviousEditions } from "@/app/(national)/admin/growth/NewsWindow";
 import { CountingReaders, countingStory } from "@/components/editorial/CountingReaders";
 import { LOCALES, localePath } from "@/lib/i18n/config";
@@ -553,4 +553,31 @@ it("shows a complete concert budget with worked rounding and a capacity challeng
   }
   expect(editionRevision("boise-music-tour-budget",null)).toBe("2026-12-22");
   expect(editionRevision("boise-music-tour-budget","2026-12-23")).toBe("2026-12-23");
+});
+
+it("separates publication and translation gaps without double counting", async () => {
+  expect(weeklyCompletion([
+    {published: 12, complete: 11}, {published: 10, complete: 9},
+    {published: 7, complete: 5}, {published: 0, complete: 0},
+  ])).toEqual({daysMet:1, missingStories:13, incompleteStories:3});
+  const row = story("carolina-award-average-bound");
+  await prisma.publication.createMany({data: [
+    row, { ...row, slug: "awaiting-review", publishedAt: new Date(+now - 86400000) },
+  ]});
+  const report = await newsEditionReport(now);
+  expect(report.outstanding).toBe(3);
+  expect(report.completion).toEqual({daysMet:0, missingStories:69, incompleteStories:1});
+  const html = renderToStaticMarkup(createElement(PreviousEditions,{report}));
+  expect(html).toContain("69 לא פורסמו ו־1 פורסמו");
+});
+
+it.each(LOCALES)("renders the grant threshold and both dated catalog links in %s", async locale => {
+  const {GrantLab} = await import("../src/components/editorial/GrantLab");
+  const html = renderToStaticMarkup(createElement(GrantLab,{locale}));
+  expect(html).toContain('id="grant-lab"');
+  expect(html).toContain(locale === "ru" ? "11 × 12,36 = 135,96" : "11 × 12.36 = 135.96");
+  expect(html).toContain("141");
+  for (const anchor of ["grant-lab", "midnight-lab"]) {
+    expect(activityEditions.find(item => item.locale === locale && item.anchor === anchor)?.date).toBe("2026-12-27");
+  }
 });
