@@ -10,7 +10,7 @@ import { PixelLab } from "../src/components/editorial/PixelLab";
 import { DiceLab } from "@/components/editorial/DiceLab";
 import { EnergyLab } from "@/components/editorial/EnergyLab";
 import { editionRevision, modifiedDate } from "@/lib/editorial/news-editions";
-import { newsInspections, editionInspections, editionTiming } from "../src/lib/growth/news-inspections";
+import { catalogTiming, newsInspections, editionInspections, editionTiming } from "../src/lib/growth/news-inspections";
 import { SITE } from "../src/lib/public-site";
 import { ShelfSample, censusStory } from "@/components/editorial/ShelfSample";
 import { catalogReceipts, newsReceipts, catalogAck, activityEditions } from "../src/lib/growth/news-catalog-receipts";
@@ -216,10 +216,11 @@ it("distinguishes unavailable inspection storage from records awaiting inspectio
 it("shows the latest inspection failure even if the previous canonical remains stored", async () => {
   await prisma.seoUrlStatus.create({data:{
     section:"news", url:SITE+"/news", path:"/news", inspectedAt:now,
-    verdict:"ERROR", coverageState:"Submitted and indexed", googleCanonical:SITE+"/another",
+    verdict:"ERROR", coverageState:"Submitted and indexed", googleCanonical:SITE+"/another", lastCrawlAt:now,
   }});
   const result = (await newsInspections()).find(r=>r.locale==="he")?.result;
   expect(result?.status).toBe("הבדיקה נכשלה");
+  expect(result).toMatchObject({group:"failed",crawl:null,older:false});
 });
 
 it("limits inspection links to today's actual editions after corrections", async () => {
@@ -679,4 +680,16 @@ it("shows actual capacity on a quiet day without inventing translation work", as
   expect(html).toContain("מקומות פנויים עד לתקרה היומית 10");
   expect(html).not.toContain("תחילה השלימו");
   expect(html).not.toContain("זמינות בארבע השפות");
+});
+
+it("separates undated catalog checks from confirmed post-revision crawls", () => {
+  const date = "2026-12-27", morning = date+"T08:00:00.000Z", noon = date+"T12:00:00.000Z";
+  const next = "2026-12-28T02:00:00.000Z";
+  expect(catalogTiming(date, next, noon)).toBe("unknown");
+  expect(catalogTiming(date, next, next)).toBe("current");
+  expect(catalogTiming(noon, next, morning)).toBe("older");
+  expect(catalogTiming(morning, next, noon)).toBe("current");
+  expect(catalogTiming(date, next, null)).toBe("unknown");
+  expect(catalogTiming(undefined, next, noon)).toBe("unknown");
+  expect(catalogTiming(morning, noon, next)).toBe("unknown");
 });

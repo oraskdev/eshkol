@@ -16,15 +16,27 @@ export async function newsInspections(db = prisma) {
     const state = classifyState(row.verdict, row.coverageState);
     const conflict = state !== "error" && !!row.googleCanonical && row.googleCanonical !== row.url;
     const checked = row.inspectedAt.toISOString();
-    const crawl = row.lastCrawlAt?.toISOString() ?? null;
-    // A revision date has no time of day. A same-day crawl cannot prove which text Google saw.
-    const older = !!date && (checked.slice(0,10) < date || (!!crawl && crawl.slice(0,10) < date));
+    // Failed refreshes can leave crawl and canonical values from an earlier result.
+    const crawl = state === "error" ? null : row.lastCrawlAt?.toISOString() ?? null;
+    const group = state === "error" ? "failed" : catalogTiming(date, checked, crawl);
+    const older = group === "older";
     const status = conflict ? "Google בחרה כתובת אחרת" :
       state === "uninspected" ? "אין מסקנה שמורה" : STATE_INFO[state].label;
-    const hint = conflict ? "בדקו את הקישור הקנוני ואת קישורי השפות בעמוד." :
-      state === "uninspected" || (older && state === "indexed") ? "בדקו את תוצאת הבדיקה הבאה." : STATE_INFO[state].hint;
-    return { ...catalog, result: { checked, crawl, older, status, hint } };
+    const hint = state === "error" ? STATE_INFO.error.hint :
+      group !== "current" ? "המתינו לבדיקה ולסריקה אחרי עדכון העמוד לפני הסקת מסקנות." :
+      conflict ? "בדקו את הקישור הקנוני ואת קישורי השפות בעמוד." :
+      state === "uninspected" ? "בדקו את תוצאת הבדיקה הבאה." : STATE_INFO[state].hint;
+    return { ...catalog, result: { checked, crawl, older, group, status, hint } };
   });
+}
+
+// The catalog may have changed several times on a single UTC date.
+export function catalogTiming(date: string | undefined | null, checked: string, crawl: string | null) {
+  if (!date) return "unknown";
+  if (checked < date || (crawl && crawl < date)) return "older";
+  if (!crawl || crawl > checked) return "unknown";
+  if (date.length === 10 && (checked.startsWith(date) || crawl.startsWith(date))) return "unknown";
+  return "current";
 }
 
 type Today = Awaited<ReturnType<typeof import("./news-edition-report").newsEditionReport>>;

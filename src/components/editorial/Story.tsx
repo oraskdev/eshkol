@@ -1,3 +1,4 @@
+import { EnergyShift } from "./EnergyShift";
 import { PlantingMap } from "./PlantingMap";
 import { reviewedGuide } from "@/lib/editorial/guide-review";
 import { measurementRevisions } from "@/lib/learning/measurement-revisions";
@@ -220,6 +221,7 @@ export async function Story({
           </section>
         ))}
         {channel === "news" && slug === "boise-music-tour-budget" && <TourBudget locale={t.locale} />}
+        {channel === "news" && slug === "science-fair-alumni-grid-questions" && editionsFor(original) && <EnergyShift locale={t.locale} />}
         {channel === "news" && slug === "georgia-grow-back-campus-design" && editionsFor(original) && <PlantingMap locale={t.locale} />}
         {channel === "news" && slug === "leeds-winter-study-access" && editionsFor(original) && <StudyWindowLab locale={t.locale} />}
         {channel === "news" && slug === "milwaukee-credentials-count" && editionsFor(original) && <CredentialLab locale={t.locale} />}

@@ -1,0 +1,9 @@
+.readings { table-layout: fixed; width: 100%; border-collapse: collapse; margin-block: 1rem; font-variant-numeric: tabular-nums; }
+.readings caption { padding-block: .55rem; font-weight: bold; }
+.readings th, .readings td { text-align: center; padding: .4rem .2rem; border: 1px solid #91acb8; overflow-wrap: anywhere; }
+.readings thead { background: #ddeaf7; }
+.readings strong { display: inline-block; padding-inline: .55rem; border-radius: .35rem; background: #065e56; color: white; }
+@media print {
+  .readings { break-inside: avoid; }
+  .readings strong { color: black; background: white; text-decoration: underline; }
+}
