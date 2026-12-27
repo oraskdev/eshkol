@@ -1,5 +1,9 @@
 # Worksheet UX and curriculum correction — integrated with latest preview implementation
 
+[December 27 · Preschool listening and story activities](KitaAlef-PRESCHOOL-LISTENING-2026-12-27.md) · [Live evidence](../content/completion/preschool-listening-dec27-live.json)
+
+All 2,484 eligible difficulty cells and 621 unique-URL unions reached ten without general preschool labels. The latest checks cover 39 live signed PDFs and previews, plus 6,579 locally rendered printables. Historical item review remains open.
+
 This change supersedes PR #69. It preserves the newer public first-page PDF raster preview, protected originals, current content batches and existing canonical URLs.
 
 - Age-dependent subjects and age-matched generation targets, not the Cartesian product of every subject and age. Unsupported pairs need curriculum assessment; they are not completed targets.

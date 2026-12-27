@@ -1,5 +1,9 @@
 # KitaAlef · Production, content and SEO acceptance
 
+[December 27 · Preschool listening and story activities](KitaAlef-PRESCHOOL-LISTENING-2026-12-27.md) · [Live evidence](../content/completion/preschool-listening-dec27-live.json)
+
+The live catalog now has 7,081 worksheets and 2,104 lessons. All 15 current child maps passed. Carry 2,244 public paths for URL Inspection.
+
 [December 27 · Grant lesson and weekly news gaps](KitaAlef-GRANT-LAB-2026-12-27.md) · [Live checks](../content/completion/grant-lab-dec27-live.json)
 
 The four news catalogs link to both activities. All 40 daily editions remain live. The exact grant revision is recorded separately from its publication time. Carry 2,199 public URLs for inspection.
