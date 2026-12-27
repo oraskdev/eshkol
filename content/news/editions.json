@@ -4176,5 +4176,143 @@
         }
       ]
     }
+  },
+  "georgia-grow-back-campus-design": {
+    "digest": "cdf766693b49068280f7d2d0fcf96f93c372f550abbce78f4bf4e85031156ee4",
+    "revised": "2026-12-27",
+    "en": {
+      "title": "Georgia students build an augmented reality app for a tree recovery project",
+      "intro": "The University of Georgia’s 2026 review includes an undergraduate project to help the Greater Augusta community restore tree cover after Hurricane Helene.",
+      "sections": [
+        {
+          "heading": "What the team made",
+          "text": "Students in the New Media Institute certificate programme built a web-based augmented reality app for Grow Back with the Community Foundation for the Central Savannah River Area. The review describes an information tool and gives no count of surviving trees."
+        },
+        {
+          "heading": "Design a map key",
+          "text": "Draw a fictional yard. Mark an existing tree with a circle and a proposed planting with a triangle. Four circles and three triangles mean four trees already stand there. Explain how omitting the key could change a reader’s count."
+        }
+      ]
+    },
+    "ar": {
+      "title": "طلبة جورجيا يطوّرون تطبيق واقع معزّز لمشروع استعادة الغطاء الشجري",
+      "intro": "عرضت جامعة جورجيا في حصيلة عام 2026 مشروعًا لطلبة اللقب الأول يساعد مجتمع أوغستا الكبرى على استعادة الغطاء الشجري بعد إعصار هيلين.",
+      "sections": [
+        {
+          "heading": "ماذا طوّر الفريق؟",
+          "text": "أنجز طلبة برنامج الشهادة في معهد الإعلام الجديد تطبيق ويب بالواقع المعزّز لمشروع غرو باك بالتعاون مع المؤسسة المجتمعية لمنطقة نهر سافانا الوسطى. يصف التقرير أداة معلومات ولا يحدّد عدد الأشجار التي بقيت حيّة."
+        },
+        {
+          "heading": "مفتاح خريطة للصف",
+          "text": "ارسموا ساحة خيالية. مثّلوا الشجرة القائمة بدائرة ومكان الغرس المقترح بمثلث. إذا وجدتم أربع دوائر وثلاثة مثلثات فهناك أربع شجرات قائمة فقط. اشرحوا كيف يؤثّر غياب المفتاح على العدّ."
+        }
+      ]
+    },
+    "ru": {
+      "title": "Студенты в Джорджии создали приложение дополненной реальности для восстановления леса",
+      "intro": "В обзоре Университета Джорджии за 2026 год отмечен студенческий проект в помощь жителям Огасты и окрестностей, восстанавливающим лес после урагана «Хелен».",
+      "sections": [
+        {
+          "heading": "Что сделала команда",
+          "text": "Студенты программы Института новых медиа вместе с фондом местных сообществ среднего течения Саванны создали для Grow Back веб-приложение с дополненной реальностью. Обзор описывает информационный инструмент и не сообщает, сколько деревьев прижилось."
+        },
+        {
+          "heading": "Условные знаки",
+          "text": "Нарисуйте вымышленный двор. Обозначьте растущие деревья кружками, а места будущих посадок треугольниками. Четыре кружка и три треугольника означают, что сейчас растут четыре дерева. Объясните, как без легенды можно ошибиться в подсчёте."
+        }
+      ]
+    }
+  },
+  "carolina-award-average-bound": {
+    "digest": "b9ad65fa418e589c275110995c6a63e81719045c53fd480313aeefc29beff6c5",
+    "revised": "2026-12-27",
+    "en": {
+      "title": "UNC reports eleven large research awards since July",
+      "intro": "The University of North Carolina at Chapel Hill says eleven large awards since July total more than $136 million. What can students calculate without an exact total?",
+      "sections": [
+        {
+          "heading": "Read the scope",
+          "text": "The university’s review discusses large awards and highlights research including efforts to make liquid fuels from sunlight. For the reported group, the divisor is the number of awards in that group."
+        },
+        {
+          "heading": "Reason before rounding",
+          "text": "Is the mean above $12 million? At a mean of $12 million, eleven awards would total $132 million. The reported total exceeds that, so the mean is higher. This tells us little about the smallest individual award."
+        }
+      ]
+    },
+    "ar": {
+      "title": "جامعة كارولاينا الشمالية تعلن حصولها على 11 منحة بحثية كبيرة منذ يوليو",
+      "intro": "أفادت جامعة كارولاينا الشمالية في تشابل هيل بأن قيمة 11 منحة كبيرة تلقّتها منذ يوليو تجاوزت 136 مليون دولار. ماذا نحسب دون معرفة المجموع الدقيق؟",
+      "sections": [
+        {
+          "heading": "نطاق الأرقام",
+          "text": "تعرض الجامعة منحًا كبيرة وتشير إلى أبحاث منها تطوير وقود سائل باستخدام ضوء الشمس. لحساب المتوسّط للمجموعة المذكورة نقسم على عدد المنح فيها."
+        },
+        {
+          "heading": "قبل التقريب",
+          "text": "هل المتوسّط أكبر من 12 مليون دولار؟ لو بلغ المتوسّط 12 مليونًا لكان مجموع المنح الإحدى عشرة 132 مليونًا. المجموع المعلن أكبر، ولذلك فالمتوسّط أعلى. ولا يحدّد ذلك قيمة أصغر منحة."
+        }
+      ]
+    },
+    "ru": {
+      "title": "Университет Северной Каролины сообщил об 11 крупных научных грантах с июля",
+      "intro": "По данным Университета Северной Каролины в Чапел-Хилле, с июля общая сумма 11 крупных грантов превысила 136 миллионов долларов. Что можно вычислить без точной суммы?",
+      "sections": [
+        {
+          "heading": "Границы данных",
+          "text": "В обзоре крупных грантов университет упоминает среди научных направлений получение жидкого топлива с помощью солнечного света. Для среднего по указанной группе нужен делитель, равный числу грантов в ней."
+        },
+        {
+          "heading": "Рассуждаем до округления",
+          "text": "Превышает ли среднее 12 миллионов долларов? При среднем в 12 миллионов сумма 11 грантов составила бы 132 миллиона. Опубликованная сумма выше, значит, выше и среднее. Размер самого маленького гранта из этого не следует."
+        }
+      ]
+    }
+  },
+  "science-fair-alumni-grid-questions": {
+    "digest": "bb984515e7854dc149accd797d00d44b5f920fc2d01e7a083ed5da3e026d9542",
+    "revised": "2026-12-27",
+    "en": {
+      "title": "Science competition alumni tackle two different power grid questions",
+      "intro": "In December, the Society for Science profiled eight alumni it says appear on the 2027 Forbes 30 Under 30 lists. Two work on different energy problems.",
+      "sections": [
+        {
+          "heading": "Two planning tasks",
+          "text": "The Society describes a 2017 international science fair alumna who co-founded a company that schedules industrial battery charging and discharging. A 2021 Broadcom MASTERS alumnus co-founded a venture helping developers plan grid connections."
+        },
+        {
+          "heading": "Pick a data source",
+          "text": "Given an hourly electricity table and a connection approval checklist, where would you find a factory’s peak hour? Use the table. The checklist tracks connection steps but gives no hourly consumption."
+        }
+      ]
+    },
+    "ar": {
+      "title": "خريجان من مسابقات العلوم يتناولان سؤالين مختلفين عن شبكة الكهرباء",
+      "intro": "عرضت جمعية سوسايتي فور ساينس في ديسمبر ثمانية من خريجي برامجها قالت إنهم ضمن قوائم فوربس لمن هم دون الثلاثين لعام 2027. ويعمل اثنان منهم في الطاقة.",
+      "sections": [
+        {
+          "heading": "مهمّتان للتخطيط",
+          "text": "تصف الجمعية خرّيجة معرض العلوم الدولي لعام 2017 شاركت في تأسيس شركة لجدولة شحن البطاريات الصناعية وتفريغها. وشارك خرّيج مسابقة برودكوم ماسترز لعام 2021 في تأسيس مشروع يساعد المطوّرين على التخطيط للربط بالشبكة."
+        },
+        {
+          "heading": "اختيار البيانات",
+          "text": "أمامكم جدول استهلاك الكهرباء بالساعة وقائمة موافقات الربط. أين تجدون ساعة الذروة في مصنع؟ في الجدول. تبيّن القائمة مراحل الربط لكنها لا تعرض الاستهلاك كل ساعة."
+        }
+      ]
+    },
+    "ru": {
+      "title": "Выпускники научных конкурсов решают две разные задачи для электросетей",
+      "intro": "В декабре Society for Science представило восемь выпускников своих программ, которые, по его данным, вошли в списки Forbes «30 до 30» на 2027 год. Двое работают в энергетике.",
+      "sections": [
+        {
+          "heading": "Две задачи планирования",
+          "text": "По сообщению общества, участница международной научной ярмарки 2017 года стала соучредителем компании по планированию заряда и разряда промышленных батарей. Участник Broadcom MASTERS 2021 года помог создать проект для планирования подключения к сети."
+        },
+        {
+          "heading": "Выбираем данные",
+          "text": "Есть таблица почасового потребления и перечень согласований подключения. Где найти час максимальной нагрузки завода? В таблице. Перечень показывает этапы подключения, но не потребление по часам."
+        }
+      ]
+    }
   }
 }
