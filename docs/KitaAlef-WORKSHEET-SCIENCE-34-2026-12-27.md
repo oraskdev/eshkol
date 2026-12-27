@@ -2,7 +2,21 @@
 
 [Live receipts](../content/completion/worksheet-science-34-recheck-dec27.json) · [Full coverage and curriculum review lists](../content/completion/worksheet-eligible-status.json) · [Master tracker](../content/completion/master-operations.json)
 
-## Production reconciliation
+## Release 1067186b · 15:17 UTC
+
+[Current worksheet receipts](../content/completion/worksheet-1067186b-live.json) · [Release, build and provider receipts](KitaAlef-CREDENTIAL-LAB-2026-12-27.md)
+
+Both branches were at `167c1b95` with evidence changes since Render deployed `1067186b`. The only pending PR was the conflicting [Grade 6 batch](https://github.com/oraskdev/eshkol/pull/724). It remains excluded. The growth release changed no worksheet content or rendering code.
+
+The fresh public recount matched every row in the linked coverage and curriculum lists. All 2,484 named cells and 621 distinct URL unions passed. The 2,150 curriculum review pairs remain separate. The earlier print audit still matched all 6,579 static records, including the task and answer digests. Restricting the count to 6,528 eligible audited printables still gives a minimum of ten at each level and across levels. No additional publication was needed.
+
+For ages 3–4 science, the four public filters again returned ten each and thirteen combined. All 17 worksheet and lesson pages retained their metadata, links and dates. All 13 newly retrieved protected originals and first-page previews passed, including 26 PDF footer codes. Guest and other-account file requests returned 401 and 403 respectively. Browser checks passed from 320 to 1440 px and the installed app at 420 px. Automated checks found no violations. Contrast and label checks still require manual review.
+
+All 7,081 worksheet URLs had sitemap dates, including the 1,044 historical updates dated December 23. The sitemap index and 15 children passed. Homepage counts matched 2,104 lessons, 7,081 worksheets, 2,260 magazine items, 400 coloring pages and 60 games.
+
+At 15:10 UTC the existing publisher verified 13,035 canonical URLs. IndexNow acknowledged eight News revisions only. The nine Search Console submissions at 10:49 UTC and the inspection summary of 7,010 indexed out of 12,938 at 04:00 UTC both predate deployment. Bing Webmaster reporting remains unconfigured here. Carry all [2,261 inspection paths](../content/completion/credential-lab-dec27-live.json) under the existing quota. No new worksheet indexing verdicts were available.
+
+## Earlier production reconciliation
 
 At 13:12 UTC Render was serving `b64dd5d4` from `claude/affectionate-wozniak-jp5i6d` after the [production build and browser checks](https://github.com/oraskdev/eshkol/actions/runs/52104187492/job/161111924493). Both production and `kitaalef-v2-handoff` were at `3637b8a1` with evidence changes since deployment. [PR 724](https://github.com/oraskdev/eshkol/pull/724) remains separate. Its conflicting Grade 6 road safety changes at `dd6080d5` contributed no new worksheets or lessons to this count. No new worksheet, change to an existing public page or deployment was needed.
 
