@@ -1,5 +1,7 @@
 # Worksheet UX and curriculum correction — integrated with latest preview implementation
 
+[December 27 at 13:12 UTC · Science for ages 3–4 and full coverage check](KitaAlef-WORKSHEET-SCIENCE-34-2026-12-27.md) · [Receipts and 2,261 paths awaiting inspection](../content/completion/worksheet-science-34-recheck-dec27.json)
+
 [December 27 at 11:13 UTC · Coverage recheck and Grade 6 road safety](KitaAlef-WORKSHEET-RECHECK-2026-12-27.md) · [Verification receipts](../content/completion/worksheet-grade-six-recheck-dec27.json)
 
 [December 27 · Preschool listening and story activities](KitaAlef-PRESCHOOL-LISTENING-2026-12-27.md) · [Live evidence](../content/completion/preschool-listening-dec27-live.json)
