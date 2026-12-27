@@ -1,5 +1,7 @@
 # KitaAlef Growth Intelligence — implementation and acceptance
 
+[December 27 · Schoolyard map and daily correction workload](KitaAlef-PLANTING-MAP-2026-12-27.md) · [Release evidence](../content/completion/planting-map-dec27-live.json)
+
 [December 27 · Library schedules and daily translation workload](KitaAlef-STUDY-WINDOW-2026-12-27.md) · [Production evidence](../content/completion/study-window-dec27-live.json)
 
 [December 27 · Counting credentials and reviewing translations by language](KitaAlef-CREDENTIAL-LAB-2026-12-27.md) · [Production evidence](../content/completion/credential-lab-dec27-live.json)
