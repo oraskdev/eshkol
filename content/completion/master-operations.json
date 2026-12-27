@@ -1,7 +1,7 @@
 {
   "specification": "Master Completion, Growth Intelligence & Autonomous Operations, sections 1–26",
-  "verifiedAt": "2026-12-26T23:09:04.703308+00:00",
-  "verifiedRelease": "7dd4bf21fa4b2f99fbf65f19fc435f6f5ac36c22",
+  "verifiedAt": "2026-12-27T00:00:55.007245+00:00",
+  "verifiedRelease": "13ac7d0255396a7df22504a6b9e10715fff32207",
   "worksheetsAutomation": "Automation_e58f29f628588191a7618304ed85e1d5",
   "growthAutomation": "Automation_129a876ce01081918ed3114a92204970",
   "terms": "Coverage pairs without age-matched primary evidence are tracked separately. Public URLs, distinct worked prompts, explanation sections, computer capabilities and provider index membership are different measurements.",
@@ -181,12 +181,12 @@
       "target": 2484,
       "verifiedProductionCount": 2484,
       "remaining": 0,
-      "qualityVerification": "All 2484 API cells and all 621 URL unions passed. Excluding 41 unverified general preschool URLs leaves 36 cells below ten. Keep those in review until exact age evidence and acceptance pass.",
+      "qualityVerification": "All 2484 API cells and all 621 URL unions passed. Excluding 41 unverified general preschool URLs leaves 32 cells below ten. Keep those in review until exact age evidence and acceptance pass.",
       "dependencies": "age-matched-source-v1 production API",
       "status": "in_progress",
-      "productionEvidence": "content/completion/preschool-story-dec27-live.json",
-      "nextAction": "Prioritize ages 3–4 mathematical thinking. Check distinct age-specific tasks and source support. Do not count general preschool material automatically. Preserve the separate PR #724 and the owner’s releases.",
-      "lastCheckedAt": "2026-12-26T23:09:04.703308+00:00",
+      "productionEvidence": "content/completion/preschool-counting-dec27-live.json",
+      "nextAction": "Prioritize ages 4–5 mathematical thinking. Check distinct age-specific tasks and source support. Do not count general preschool material automatically. Preserve the separate PR #724 and the owner’s releases.",
+      "lastCheckedAt": "2026-12-27T00:00:55.007245+00:00",
       "inventoryEvidence": "content/completion/worksheet-eligible-status.json",
       "preschoolAudit": {
         "thresholdChanges": [
@@ -217,34 +217,6 @@
             "level": "העמקה",
             "apiEntries": 11,
             "specificEntries": 1
-          },
-          {
-            "band": "גן 3–4",
-            "subject": "חשיבה מתמטית",
-            "level": "בסיס",
-            "apiEntries": 13,
-            "specificEntries": 3
-          },
-          {
-            "band": "גן 3–4",
-            "subject": "חשיבה מתמטית",
-            "level": "ביניים",
-            "apiEntries": 13,
-            "specificEntries": 3
-          },
-          {
-            "band": "גן 3–4",
-            "subject": "חשיבה מתמטית",
-            "level": "יישום",
-            "apiEntries": 19,
-            "specificEntries": 3
-          },
-          {
-            "band": "גן 3–4",
-            "subject": "חשיבה מתמטית",
-            "level": "העמקה",
-            "apiEntries": 13,
-            "specificEntries": 3
           },
           {
             "band": "גן 3–4",
@@ -452,12 +424,6 @@
           },
           {
             "band": "גן 3–4",
-            "subject": "חשיבה מתמטית",
-            "apiEntries": 19,
-            "specificEntries": 3
-          },
-          {
-            "band": "גן 3–4",
             "subject": "מודעות לצליל",
             "apiEntries": 12,
             "specificEntries": 0
@@ -501,12 +467,12 @@
         ],
         "excludingGeneral": {
           "total": 2484,
-          "satisfied": 2448,
-          "remaining": 36,
+          "satisfied": 2452,
+          "remaining": 32,
           "empty": 28
         },
         "decision": "Keep published denominator. Require cohort evidence before treating a general preschool entry as accepted.",
-        "evidence": "content/completion/preschool-story-dec27-live.json#structuralAudit"
+        "evidence": "content/completion/preschool-counting-dec27-live.json#structuralAudit"
       }
     },
     {
@@ -515,12 +481,12 @@
       "target": "Every printable receives a usable preview, tasks and verified solutions",
       "verifiedProductionCount": null,
       "remaining": "Open until item-level acceptance",
-      "qualityVerification": "Ten exact-age story sheets, 40 tasks checked against answer keys and live filtered HTML. Full catalogue acceptance still open.",
+      "qualityVerification": "Ten exact-age mathematical thinking sheets, 40 tasks checked against answer keys and live filtered HTML. Full catalogue acceptance still open.",
       "dependencies": "Protected QA sessions and print receipts",
       "status": "in_progress",
-      "productionEvidence": "content/completion/preschool-story-dec27-live.json",
+      "productionEvidence": "content/completion/preschool-counting-dec27-live.json",
       "nextAction": "Review the next eligible cohort, including individual print checks and worked answers.",
-      "lastCheckedAt": "2026-12-26T23:09:04.703308+00:00"
+      "lastCheckedAt": "2026-12-27T00:00:55.007245+00:00"
     },
     {
       "section": "12",
@@ -531,9 +497,9 @@
       "qualityVerification": "Ten authorized two-page originals, 20 decoded QR footers, logos, watermark and matching first-page previews. Physical printing unverified.",
       "dependencies": "Per-file PDF and decoded QR evidence",
       "status": "in_progress",
-      "productionEvidence": "content/completion/preschool-story-dec27-live.json",
+      "productionEvidence": "content/completion/preschool-counting-dec27-live.json",
       "nextAction": "Extend live print evidence to remaining export types and old worksheets.",
-      "lastCheckedAt": "2026-12-26T23:09:04.703308+00:00"
+      "lastCheckedAt": "2026-12-27T00:00:55.007245+00:00"
     },
     {
       "section": "13",
@@ -810,25 +776,25 @@
     },
     "lessons": {
       "target": 2000,
-      "verifiedProductionCount": 2084,
+      "verifiedProductionCount": 2086,
       "remaining": 0,
-      "qualityVerification": "Two read-aloud lessons, seven new exact-age printables and two corrected story activities. Counts use the production progress API.",
+      "qualityVerification": "Two lessons and seven new exact-age worksheets for counting and comparison. Counts use the production progress API.",
       "dependencies": "Verified educational resources",
       "status": "met",
-      "productionEvidence": "content/completion/preschool-story-dec27-live.json",
+      "productionEvidence": "content/completion/preschool-counting-dec27-live.json",
       "nextAction": "Verify current production and complete remaining educational scope",
-      "lastCheckedAt": "2026-12-26T23:09:04.703308+00:00"
+      "lastCheckedAt": "2026-12-27T00:00:55.007245+00:00"
     },
     "worksheets": {
       "target": 5000,
-      "verifiedProductionCount": 7005,
+      "verifiedProductionCount": 7012,
       "remaining": 0,
-      "qualityVerification": "Two read-aloud lessons, seven new exact-age printables and two corrected story activities. Counts use the production progress API.",
+      "qualityVerification": "Two lessons and seven new exact-age worksheets for counting and comparison. Counts use the production progress API.",
       "dependencies": "Verified educational resources",
       "status": "met",
-      "productionEvidence": "content/completion/preschool-story-dec27-live.json",
+      "productionEvidence": "content/completion/preschool-counting-dec27-live.json",
       "nextAction": "Verify current production and complete remaining educational scope",
-      "lastCheckedAt": "2026-12-26T23:09:04.703308+00:00"
+      "lastCheckedAt": "2026-12-27T00:00:55.007245+00:00"
     },
     "toolsAndGames": {
       "target": 300,
@@ -952,7 +918,7 @@
       "lastCheckedAt": "2026-12-20T01:12:37.722955+00:00"
     }
   },
-  "deployment": "dep-dco47fdckfvc739k6p7g",
+  "deployment": "dep-dco4vldckfvc739l2770",
   "automationReceipts": [
     {
       "id": "Automation_e58f29f628588191a7618304ed85e1d5",
@@ -3261,7 +3227,7 @@
       "/en/stock-market-for-kids/charts",
       "/ru/stock-market-for-kids/charts"
     ],
-    "nextAction": "Carry 2086 activeInspectionPaths from content/completion/preschool-story-dec27-live.json in the existing capped URL Inspection job. Preserve the 20 editorial holds. Submit only public canonical URLs."
+    "nextAction": "Carry 2095 activeInspectionPaths from content/completion/preschool-counting-dec27-live.json in the existing capped URL Inspection job. Keep the 20 withdrawn paths separate."
   },
   "pairLabVerification": {
     "verifiedAt": "2026-12-14T15:26:19.661567+00:00",
@@ -4334,5 +4300,15 @@
     "remainingCells": 0,
     "exactAgeReview": 36,
     "pendingInspectionFile": "content/completion/preschool-story-dec27-live.json#activeInspectionPaths"
+  },
+  "preschoolCountingVerification": {
+    "verifiedAt": "2026-12-27T00:00:55.007245+00:00",
+    "release": "13ac7d0255396a7df22504a6b9e10715fff32207",
+    "report": "docs/KitaAlef-PRESCHOOL-COUNTING-2026-12-27.md",
+    "evidence": "content/completion/preschool-counting-dec27-live.json",
+    "snapshot": "content/completion/worksheet-eligible-status.json",
+    "remainingCells": 0,
+    "exactAgeReview": 32,
+    "pendingInspectionFile": "content/completion/preschool-counting-dec27-live.json#activeInspectionPaths"
   }
 }
