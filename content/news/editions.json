@@ -4912,5 +4912,51 @@
         }
       ]
     }
+  },
+  "colby-photography-exposure-time": {
+    "digest": "2cc4a0d31a356a56b66375bc194de442ccb34ff3ed1861f7f10c6fb9720d33a8",
+    "revised": "2026-12-27",
+    "en": {
+      "title": "Colby counts less than half a second of exposure across about 100 photographs",
+      "intro": "How long does a camera take to record a year on campus? In a December 22 gallery, Colby College added up exposure times for its initial selection of photographs.",
+      "sections": [
+        {
+          "heading": "What the photographers timed",
+          "text": "Across roughly a hundred single exposures, Colby says the shutter was open for less than half a second in total. A graduation and a play share the collection with raindrops on a leaf. The sum measures moments when light reached the camera. It leaves out waiting, framing and editing."
+        },
+        {
+          "heading": "What can we infer about one frame?",
+          "text": "Assume exactly 100 pictures for this exercise. Half a second is 500 milliseconds. A total below that puts the mean below five milliseconds per photo. One exposure could still be longer. Six milliseconds for one frame and four for each of the other 99 would add up to 402 milliseconds."
+        }
+      ]
+    },
+    "ar": {
+      "title": "كلية كولبي تحسب أقل من نصف ثانية من التعريض لنحو مئة صورة",
+      "intro": "كم تحتاج الكاميرا لتوثيق عام في الحرم الجامعي؟ في معرض نشرته كلية كولبي يوم 22 ديسمبر جمع المصورون أزمنة التعريض للصور التي اختاروها في المرحلة الأولى.",
+      "sections": [
+        {
+          "heading": "ماذا قاس المصورون؟",
+          "text": "تقول الكلية إن مجموع الوقت الذي ظل فيه الغالق مفتوحا لنحو مئة صورة التقطت كل منها بتعريض واحد كان أقل من نصف ثانية. يضم المعرض التخرج وعرضا مسرحيا وقطرات مطر على ورقة نبات. يقيس المجموع لحظات دخول الضوء ويستبعد الانتظار واختيار الإطار والتحرير."
+        },
+        {
+          "heading": "ماذا نعرف عن صورة واحدة؟",
+          "text": "لنفترض في التمرين أن العدد مئة صورة بالضبط. نصف الثانية يساوي 500 جزء من الألف من الثانية. إذا قل المجموع عن ذلك فالمتوسط أقل من خمسة أجزاء من الألف للصورة. قد يستغرق تعريض واحد وقتا أطول. ستة أجزاء لصورة وأربعة لكل صورة من الصور التسع والتسعين الأخرى تعطي 402 جزء من الألف من الثانية."
+        }
+      ]
+    },
+    "ru": {
+      "title": "В колледже Колби сложили выдержки сотни фотографий и получили меньше полусекунды",
+      "intro": "Сколько времени нужно камере, чтобы запечатлеть год в кампусе? В галерее от 22 декабря колледж Колби подсчитал суммарную выдержку снимков первоначальной подборки.",
+      "sections": [
+        {
+          "heading": "Что засекали фотографы",
+          "text": "По данным колледжа, для примерно ста кадров с однократной экспозицией затвор был открыт в сумме меньше половины секунды. В подборке рядом с вручением дипломов и спектаклем есть капли дождя на листе. Подсчёт охватывает время поступления света, исключая ожидание, выбор кадра и обработку."
+        },
+        {
+          "heading": "Что известно об одном кадре",
+          "text": "Для задачи примем число снимков равным ста. Полсекунды — это 500 миллисекунд. При меньшей сумме средняя выдержка будет меньше пяти миллисекунд. Отдельная выдержка может оказаться длиннее. Шесть миллисекунд для одного кадра и по четыре для остальных 99 дадут в сумме 402 миллисекунды."
+        }
+      ]
+    }
   }
 }
