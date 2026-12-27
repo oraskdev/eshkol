@@ -1,7 +1,7 @@
 {
   "specification": "Master Completion, Growth Intelligence & Autonomous Operations, sections 1–26",
-  "verifiedAt": "2026-12-27T08:27:18.307598+00:00",
-  "verifiedRelease": "322e0ee4dc24ef635188b7c84b6d43e3d1a9b23b",
+  "verifiedAt": "2026-12-27T10:51:47.807716+00:00",
+  "verifiedRelease": "021d4eb0ce959aa37ff254f7df5938f454d2b825",
   "worksheetsAutomation": "Automation_e58f29f628588191a7618304ed85e1d5",
   "growthAutomation": "Automation_129a876ce01081918ed3114a92204970",
   "terms": "Coverage pairs without age-matched primary evidence are tracked separately. Public URLs, distinct worked prompts, explanation sections, computer capabilities and provider index membership are different measurements.",
@@ -183,128 +183,24 @@
       "target": 2484,
       "verifiedProductionCount": 2484,
       "remaining": 0,
-      "qualityVerification": "All 2484 API cells and all 621 URL unions passed. Excluding 41 unverified general preschool URLs leaves 12 cells below ten. Keep those in review until exact age evidence and acceptance pass.",
+      "qualityVerification": "All 2,484 levels and 621 unions reached ten distinct URLs even when restricted to locally print-tested static resources with specific age bands. Full content review tracked separately under 11.",
       "dependencies": "age-matched-source-v1 production API",
-      "status": "in_progress",
-      "productionEvidence": "content/completion/preschool-stories-23-dec27-live.json",
-      "nextAction": "Prioritize ages 3–4 sound awareness. Check distinct age-specific tasks and source support. Do not count general preschool material automatically. Preserve the separate PR #724 and the owner’s releases.",
-      "lastCheckedAt": "2026-12-27T04:22:35.667434+00:00",
+      "status": "met",
+      "productionEvidence": "content/completion/preschool-listening-dec27-live.json",
+      "nextAction": "Recheck on release or eligibility changes. Keep unsupported pairs separate pending age-matched sources. Preserve PR 724.",
+      "lastCheckedAt": "2026-12-27T10:51:47.807716+00:00",
       "inventoryEvidence": "content/completion/worksheet-eligible-status.json",
       "preschoolAudit": {
-        "thresholdChanges": [
-          {
-            "band": "גן 5–6",
-            "subject": "שפה וסיפור",
-            "level": "בסיס",
-            "apiEntries": 11,
-            "specificEntries": 1
-          },
-          {
-            "band": "גן 5–6",
-            "subject": "שפה וסיפור",
-            "level": "ביניים",
-            "apiEntries": 11,
-            "specificEntries": 1
-          },
-          {
-            "band": "גן 5–6",
-            "subject": "שפה וסיפור",
-            "level": "יישום",
-            "apiEntries": 14,
-            "specificEntries": 1
-          },
-          {
-            "band": "גן 5–6",
-            "subject": "שפה וסיפור",
-            "level": "העמקה",
-            "apiEntries": 11,
-            "specificEntries": 1
-          },
-          {
-            "band": "גן 3–4",
-            "subject": "מודעות לצליל",
-            "level": "בסיס",
-            "apiEntries": 10,
-            "specificEntries": 0
-          },
-          {
-            "band": "גן 3–4",
-            "subject": "מודעות לצליל",
-            "level": "ביניים",
-            "apiEntries": 10,
-            "specificEntries": 0
-          },
-          {
-            "band": "גן 3–4",
-            "subject": "מודעות לצליל",
-            "level": "יישום",
-            "apiEntries": 12,
-            "specificEntries": 0
-          },
-          {
-            "band": "גן 3–4",
-            "subject": "מודעות לצליל",
-            "level": "העמקה",
-            "apiEntries": 10,
-            "specificEntries": 0
-          },
-          {
-            "band": "גן 2–3",
-            "subject": "מודעות לצליל",
-            "level": "בסיס",
-            "apiEntries": 10,
-            "specificEntries": 0
-          },
-          {
-            "band": "גן 2–3",
-            "subject": "מודעות לצליל",
-            "level": "ביניים",
-            "apiEntries": 10,
-            "specificEntries": 0
-          },
-          {
-            "band": "גן 2–3",
-            "subject": "מודעות לצליל",
-            "level": "יישום",
-            "apiEntries": 12,
-            "specificEntries": 0
-          },
-          {
-            "band": "גן 2–3",
-            "subject": "מודעות לצליל",
-            "level": "העמקה",
-            "apiEntries": 10,
-            "specificEntries": 0
-          }
-        ],
-        "unionThresholdChanges": [
-          {
-            "band": "גן 5–6",
-            "subject": "שפה וסיפור",
-            "apiEntries": 14,
-            "specificEntries": 1
-          },
-          {
-            "band": "גן 3–4",
-            "subject": "מודעות לצליל",
-            "apiEntries": 12,
-            "specificEntries": 0
-          },
-          {
-            "band": "גן 2–3",
-            "subject": "מודעות לצליל",
-            "apiEntries": 12,
-            "specificEntries": 0
-          }
-        ],
+        "thresholdChanges": [],
+        "unionThresholdChanges": [],
         "excludingGeneral": {
           "total": 2484,
-          "satisfied": 2472,
-          "remaining": 12,
-          "empty": 8
+          "satisfied": 2484,
+          "remaining": 0,
+          "empty": 0
         },
         "decision": "Keep published denominator. Require cohort evidence before treating a general preschool entry as accepted.",
-        "evidence": "content/completion/preschool-stories-23-dec27-live.json#structuralAudit"
+        "evidence": "content/completion/preschool-listening-dec27-live.json#structuralAudit"
       }
     },
     {
@@ -313,12 +209,12 @@
       "target": "Every printable receives a usable preview, tasks and verified solutions",
       "verifiedProductionCount": null,
       "remaining": "Open until item-level acceptance",
-      "qualityVerification": "Ten exact-age storytelling sheets, 40 tasks checked against answer keys and live filtered HTML. Full catalogue acceptance still open.",
+      "qualityVerification": "116 new tasks and answers, 4 retained tasks, 15 public filters. All 6,579 static PDFs checked for key presence and structure.",
       "dependencies": "Protected QA sessions and print receipts",
       "status": "in_progress",
-      "productionEvidence": "content/completion/preschool-stories-23-dec27-live.json",
-      "nextAction": "Review the next eligible cohort, including individual print checks and worked answers.",
-      "lastCheckedAt": "2026-12-27T04:22:35.667434+00:00"
+      "productionEvidence": "content/completion/preschool-listening-dec27-live.json",
+      "nextAction": "Review historical age fit and answer correctness item by item. Keep general preschool labels outside the exact-age acceptance count.",
+      "lastCheckedAt": "2026-12-27T10:51:47.807716+00:00"
     },
     {
       "section": "12",
@@ -326,12 +222,12 @@
       "target": "Mark, domain, QR and legibility across every export type",
       "verifiedProductionCount": null,
       "remaining": "Open until item-level acceptance",
-      "qualityVerification": "Ten authorized two-page originals, 20 decoded QR footers, logos, watermark and matching first-page previews. Physical printing unverified.",
+      "qualityVerification": "39 protected two-page originals, 78 decoded QR footers, logos, watermarks and first-page previews. Separately checked 13,158 locally rendered pages.",
       "dependencies": "Per-file PDF and decoded QR evidence",
       "status": "in_progress",
-      "productionEvidence": "content/completion/preschool-stories-23-dec27-live.json",
-      "nextAction": "Extend live print evidence to remaining export types and old worksheets.",
-      "lastCheckedAt": "2026-12-27T04:22:35.667434+00:00"
+      "productionEvidence": "content/completion/preschool-listening-dec27-live.json",
+      "nextAction": "Complete remaining signed export and assistive technology checks. Physical printing unverified.",
+      "lastCheckedAt": "2026-12-27T10:51:47.807716+00:00"
     },
     {
       "section": "13",
@@ -611,25 +507,25 @@
     },
     "lessons": {
       "target": 2000,
-      "verifiedProductionCount": 2098,
+      "verifiedProductionCount": 2104,
       "remaining": 0,
-      "qualityVerification": "Three lessons and ten new exact-age worksheets for repeated phrases, actions and choosing an ending. Counts use the production progress API.",
+      "qualityVerification": "Six supporting lessons and 29 exact-age Hebrew preschool printables verified on production. Counts from the production progress API.",
       "dependencies": "Verified educational resources",
       "status": "met",
-      "productionEvidence": "content/completion/preschool-stories-23-dec27-live.json",
+      "productionEvidence": "content/completion/preschool-listening-dec27-live.json",
       "nextAction": "Verify current production and complete remaining educational scope",
-      "lastCheckedAt": "2026-12-27T04:22:35.667434+00:00"
+      "lastCheckedAt": "2026-12-27T10:51:47.807716+00:00"
     },
     "worksheets": {
       "target": 5000,
-      "verifiedProductionCount": 7052,
+      "verifiedProductionCount": 7081,
       "remaining": 0,
-      "qualityVerification": "Three lessons and ten new exact-age worksheets for repeated phrases, actions and choosing an ending. Counts use the production progress API.",
+      "qualityVerification": "Six supporting lessons and 29 exact-age Hebrew preschool printables verified on production. Counts from the production progress API.",
       "dependencies": "Verified educational resources",
       "status": "met",
-      "productionEvidence": "content/completion/preschool-stories-23-dec27-live.json",
+      "productionEvidence": "content/completion/preschool-listening-dec27-live.json",
       "nextAction": "Verify current production and complete remaining educational scope",
-      "lastCheckedAt": "2026-12-27T04:22:35.667434+00:00"
+      "lastCheckedAt": "2026-12-27T10:51:47.807716+00:00"
     },
     "toolsAndGames": {
       "target": 300,
@@ -753,7 +649,7 @@
       "lastCheckedAt": "2026-12-20T01:12:37.722955+00:00"
     }
   },
-  "deployment": "dep-dcocblfb9u1s73es7hg0",
+  "deployment": "dep-dcoe0hm1egvs73bfjimg",
   "automationReceipts": [
     {
       "id": "Automation_e58f29f628588191a7618304ed85e1d5",
@@ -3062,7 +2958,7 @@
       "/en/stock-market-for-kids/charts",
       "/ru/stock-market-for-kids/charts"
     ],
-    "nextAction": "Carry 2,199 active URLs through the existing capped inspection workflow, prioritizing these revisions. Keep the 20 withdrawn and 12 unpublished paths out. Check source access, freshness, corrections, all four feeds and any daily-news55 PR before the next news batch. Verify signed-in production views separately. See content/completion/grant-lab-dec27-live.json."
+    "nextAction": "Carry 2244 activeInspectionPaths from content/completion/preschool-listening-dec27-live.json in the existing capped URL Inspection job. Preserve the 20 editorial holds and unpublished URLs. Submit only public canonical URLs."
   },
   "pairLabVerification": {
     "verifiedAt": "2026-12-14T15:26:19.661567+00:00",
@@ -4205,5 +4101,16 @@
       751
     ],
     "activeInspectionPaths": 2199
+  },
+  "preschoolListeningVerification": {
+    "verifiedAt": "2026-12-27T10:51:47.807716+00:00",
+    "release": "021d4eb0ce959aa37ff254f7df5938f454d2b825",
+    "report": "docs/KitaAlef-PRESCHOOL-LISTENING-2026-12-27.md",
+    "evidence": "content/completion/preschool-listening-dec27-live.json",
+    "snapshot": "content/completion/worksheet-eligible-status.json",
+    "remainingCells": 0,
+    "exactAgeReview": 0,
+    "printAudit": "content/completion/worksheet-print-audit-dec27.json",
+    "pendingInspectionFile": "content/completion/preschool-listening-dec27-live.json#activeInspectionPaths"
   }
 }
