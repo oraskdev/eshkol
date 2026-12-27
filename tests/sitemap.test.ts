@@ -111,6 +111,19 @@ it("exposes the editorial modification date for revised measurement material acr
   // Each build has one document per sitemap. Check every URL against that same document.
   const documents = new Map<string, string>();
   for (const [map, path, lastmod] of [
+    ["learning", "/learn/join-a-refrain", "2026-12-27"],
+    ["learning", "/learn/act-out-one-word", "2026-12-27"],
+    ["learning", "/learn/choose-a-story-ending", "2026-12-27"],
+    ["worksheets", "/worksheets/story23-bear-gate", "2026-12-27"],
+    ["worksheets", "/worksheets/story23-wind-hat", "2026-12-27"],
+    ["worksheets", "/worksheets/story23-tiny-truck", "2026-12-27"],
+    ["worksheets", "/worksheets/story23-rain-boots", "2026-12-27"],
+    ["worksheets", "/worksheets/story23-snail-awake", "2026-12-27"],
+    ["worksheets", "/worksheets/story23-pillow-bakery", "2026-12-27"],
+    ["worksheets", "/worksheets/story23-blanket-tug", "2026-12-27"],
+    ["worksheets", "/worksheets/story23-garden-pick", "2026-12-27"],
+    ["worksheets", "/worksheets/story23-kitten-ride", "2026-12-27"],
+    ["worksheets", "/worksheets/story23-quiet-light", "2026-12-27"],
     ["learning", "/learn/retell-three-moments", "2026-12-27"],
     ["learning", "/learn/why-in-a-story", "2026-12-27"],
     ["learning", "/learn/voices-in-a-story", "2026-12-27"],
