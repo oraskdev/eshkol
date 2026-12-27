@@ -181,7 +181,7 @@ it.each([200,202])("records HTTP %i for current catalog edits only and preserves
   }
 });
 
-it.each(["york-documentation-study", "carolina-award-average-bound", "marquette-views-users-sessions"])(
+it.each(["york-documentation-study", "carolina-award-average-bound", "marquette-views-users-sessions", "milwaukee-credentials-count"])(
   "submits a reviewed classroom addition once for %s with a separate catalog revision", async slug => {
   const { newsReceipts, activityEditions, newsCatalogs, indexNowStateKey:key } = await import("../src/lib/growth/news-catalog-receipts");
   const { createHash } = await import("node:crypto");

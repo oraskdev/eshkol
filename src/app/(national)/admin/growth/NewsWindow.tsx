@@ -73,6 +73,8 @@ export function PreviousEditions({ report }: { report: EditionReport }) {
   const { daysMet, missingStories, incompleteStories } = report.completion;
   const reviews = report.previous.flatMap(day => day.gaps).filter(gap => gap.needsReview).length;
   const oldestGap = report.previous.filter(day => day.complete < day.published).at(-1);
+  // Count work per language, including only stories with a published original.
+  const work = report.previous.flatMap(day => day.gaps.map(gap => ({ ...gap, date: day.date })));
   return <details className="daily-editions">
     <summary>שבעת הימים הקודמים · תרגומים להשלמה או לבדיקה {report.outstanding}</summary>
     <h4>היעד היומי בכל ארבע השפות</h4>
@@ -102,9 +104,26 @@ export function PreviousEditions({ report }: { report: EditionReport }) {
         <div><span>פער ליעד {shortfall}</span><strong>לבדיקה {missing}</strong></div>
       </li>)}
     </ul>
+    {report.outstanding > 0 && <>
+      <h4>מאיפה להתחיל את עבודת התרגום?</h4>
+      <p>פתחו את יום הפרסום המוקדם ביותר בכל שפה כדי להשוות את התרגום למקור העדכני. כתבה אחת יכולה לדרוש עבודה בכמה שפות.</p>
+      <ul aria-label="משימות תרגום לפי שפה">
+        {report.weekly.map(({ locale }) => {
+          const pending = work.filter(gap => gap.missing.includes(locale));
+          const first = pending.at(-1);
+          if (!first) return null;
+          const review = pending.filter(gap => gap.needsReview).length;
+          return <li key={locale}>
+            <bdi lang={locale}>{LOCALE_NAMES[locale]}</bdi>
+            {" · "}לתרגום ראשוני {pending.length - review} · להשוואה לאחר עדכון {review}
+            {" · "}<a href={`#news-editions-${first.date}`}>ליום הפרסום המוקדם ביותר <time dateTime={first.date} dir="ltr">{first.date.split("-").reverse().join("/")}</time></a>
+          </li>;
+        })}
+      </ul>
+    </>}
     <h4>בדיקה לפי יום פרסום</h4>
     {report.previous.map(day => <details key={day.date}>
-      <summary>
+      <summary id={`news-editions-${day.date}`}>
         <time dateTime={day.date} dir="ltr">{day.date.split("-").reverse().join("/")}</time>
         {" · "}{day.published ? `בכל השפות ${day.complete} מתוך ${day.published} · לבדיקה ${day.missingCopies} תרגומים` : "אין כתבות שפורסמו"}
       </summary>
