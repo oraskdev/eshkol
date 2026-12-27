@@ -1,5 +1,9 @@
 # KitaAlef Growth Intelligence — implementation and acceptance
 
+[December 27 · Counting credentials and reviewing translations by language](KitaAlef-CREDENTIAL-LAB-2026-12-27.md) · [Production evidence](../content/completion/credential-lab-dec27-live.json)
+
+All 40 daily editions remain live. Carry 2,261 public paths for inspection.
+
 [December 27 · Counting readers and reviewing translations](KitaAlef-AUDIENCE-LAB-2026-12-27.md) · [Live receipts](../content/completion/audience-lab-dec27-live.json)
 
 All 40 daily editions remain live. IndexNow acknowledged four News catalogs and four activity revisions. Carry 2,244 public paths for inspection.
