@@ -1,5 +1,9 @@
 # KitaAlef · Production, content and SEO acceptance
 
+[December 27 · Counting and comparing at ages 3–4](KitaAlef-PRESCHOOL-COUNTING-2026-12-27.md) · [Live checks](../content/completion/preschool-counting-dec27-live.json) · [Coverage](../content/completion/worksheet-eligible-status.json)
+
+Ten exact-age mathematical thinking worksheets per level. All 2,484 official cells and 621 URL unions pass. Excluding undifferentiated preschool labels leaves 32 cells below ten. Carry 2,095 public inspection paths separately from 20 held news URLs. Google and Bing indexing of the new URLs remains unconfirmed.
+
 [December 27 · Preschool storytelling for ages 4–5](KitaAlef-PRESCHOOL-STORY-2026-12-27.md) · [Live receipts](../content/completion/preschool-story-dec27-live.json) · [Coverage](../content/completion/worksheet-eligible-status.json)
 
 All 2,484 API cells and 621 unions reached ten URLs. Excluding generic preschool assignments leaves 36 difficulty cells requiring evidence or more materials. The accepted sample covers ten exact-age storytelling worksheets. Keep 2,086 inspection paths open and 20 withdrawn news paths separate. Search indexing remains unverified.
