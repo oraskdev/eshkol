@@ -1,7 +1,7 @@
 {
   "specification": "Master Completion, Growth Intelligence & Autonomous Operations, sections 1–26",
-  "verifiedAt": "2026-12-27T06:42:59.623487+00:00",
-  "verifiedRelease": "8c36247254432384dce0c2fb72239d3bfcf7b8b0",
+  "verifiedAt": "2026-12-27T08:27:18.307598+00:00",
+  "verifiedRelease": "322e0ee4dc24ef635188b7c84b6d43e3d1a9b23b",
   "worksheetsAutomation": "Automation_e58f29f628588191a7618304ed85e1d5",
   "growthAutomation": "Automation_129a876ce01081918ed3114a92204970",
   "terms": "Coverage pairs without age-matched primary evidence are tracked separately. Public URLs, distinct worked prompts, explanation sections, computer capabilities and provider index membership are different measurements.",
@@ -12,12 +12,13 @@
       "target": "Both active branches, PR 84 and subsequent approved PRs",
       "verifiedProductionCount": null,
       "remaining": "Future independent authoring may create new pending changes",
-      "qualityVerification": "PRs 748 and 749 merged normally and reached production and handoff. No daily-news55 PR. Preserved owner PR 724.",
+      "qualityVerification": "Regular merges of PRs 750 and 751 reached production and handoff. Owner PR 724 stayed open. No daily-news55 PR.",
       "dependencies": "GitHub and Render deployment receipts",
       "status": "verified_release",
-      "productionEvidence": "content/completion/dec27-news-live.json",
+      "productionEvidence": "content/completion/grant-lab-dec27-live.json",
       "nextAction": "Review ancestry, preserve publisher changes and merge tested work.",
-      "lastCheckedAt": "2026-12-27T06:42:59.623487+00:00"
+      "lastCheckedAt": "2026-12-27T08:27:18.307598+00:00",
+      "grantLabEvidence": "content/completion/grant-lab-dec27-live.json"
     },
     {
       "section": "2",
@@ -38,12 +39,12 @@
       "target": "20 useful actionable sections on desktop, tablet and mobile",
       "verifiedProductionCount": null,
       "remaining": "Open until item-level acceptance",
-      "qualityVerification": "The dashboard flags activity editions with mismatched revisions and excludes them from receipt totals. Synthetic checks passed at five widths. Signed-in production review remains open.",
+      "qualityVerification": "The national dashboard separates missing stories from incomplete sets of translations for seven closed Jerusalem dates. Production guest redirects passed on 12 pages and exports. Five-width role view checked with synthetic data only. Signed-in production acceptance is pending.",
       "dependencies": "Authenticated super-admin review",
       "status": "in_progress",
-      "productionEvidence": "content/completion/tour-budget-dec22-live.json",
+      "productionEvidence": "content/completion/grant-lab-dec27-live.json",
       "nextAction": "Verify every section, date selector, drilldown, export, theme and access role.",
-      "lastCheckedAt": "2026-12-22T06:53:18.880864+00:00",
+      "lastCheckedAt": "2026-12-27T08:27:18.307598+00:00",
       "calendarInventoryEvidence": "content/completion/calendar-outlook-live.json",
       "indexingHistoryEvidence": "content/completion/decimal-grids-live.json",
       "indexingHistoryVerification": "Stored Google snapshots separate indexed, inspected and unchecked URLs. Verified missing dates, empty history, stale totals, zero and unknown counts on an isolated database. Live privileged verification remains pending.",
@@ -61,7 +62,8 @@
       "newsWindowChecks": "Matched held records to current topics and tested hidden, empty and all-held states in isolated tests. Production guest restrictions passed. Live signed-in provider comparison remains unconfirmed.",
       "ga4ComparisonEvidence": "content/completion/ga4-days-geometry-live.json",
       "ga4ComparisonChecks": "Compared the latest closed property date to the prior day and week from visible active-user rows. Isolated role and error tests passed. Live authenticated comparison is pending.",
-      "googleAccountAccessEvidence": "content/completion/ga4-days-geometry-live.json"
+      "googleAccountAccessEvidence": "content/completion/ga4-days-geometry-live.json",
+      "grantLabEvidence": "content/completion/grant-lab-dec27-live.json"
     },
     {
       "section": "4",
@@ -364,12 +366,12 @@
       "target": "Independent verified discovery, publishing, corrections and retractions",
       "verifiedProductionCount": null,
       "remaining": "Verify sustained news publication, correction and retraction runs, source review holds and provider receipts.",
-      "qualityVerification": "December 27 reached ten distinct education reports and 40 editions in Jerusalem. All four catalogs have 84 reports. Three older stories gained nine translations without changing publication dates. Al-Qasemi returned HTTP 403 when Render requested its robots.txt file. Three unpublished stories remain subject to fresh verification. Healthy education feeds at last check numbered 99 of 137.",
+      "qualityVerification": "All ten December 27 reports had four editions at intake and after both releases. No new stories or translations required. Each catalog has 84 stories. Of 137 education and academic feeds, 100 passed within 48 hours. Three unpublished Al-Qasemi reports stay on hold after Render received HTTP 403 for publisher robots.txt.",
       "dependencies": "Official sources and Render scheduler",
       "status": "in_progress",
-      "productionEvidence": "content/completion/dec27-news-live.json",
-      "nextAction": "Carry 2,199 active paths through the existing capped URL Inspection workflow. Keep 20 withdrawn paths separate and exclude all 12 unpublished Al-Qasemi paths. Recheck publisher access and the seven-day window. Reconcile the four news catalogs, feeds and any daily-news55 PR before the next batch.",
-      "lastCheckedAt": "2026-12-27T06:42:59.623487+00:00",
+      "productionEvidence": "content/completion/grant-lab-dec27-live.json",
+      "nextAction": "Carry 2,199 active URLs through the existing capped inspection workflow, prioritizing these revisions. Keep the 20 withdrawn and 12 unpublished paths out. Check source access, freshness, corrections, all four feeds and any daily-news55 PR before the next news batch. Verify signed-in production views separately.",
+      "lastCheckedAt": "2026-12-27T08:27:18.307598+00:00",
       "newsHoldsEvidence": "content/completion/division-news-live.json",
       "newsHoldsVerification": "Verified a previously missed Library of Congress teaching article against the first-party feed. Five isolated holds grouped by four reasons without free text. Live privileged verification remains pending.",
       "draftChecksEvidence": "content/completion/primes-draft-live.json",
@@ -379,7 +381,8 @@
       "geographySourceEvidence": "content/completion/group-statistics-live.json",
       "geographySourceVerification": "Checked four first-party pages against their feed. The updated parser accepted three article bodies and rejected one containing contact information. Source extraction alone earns no publication credit.",
       "newsWindowEvidence": "content/completion/news-window-shopping-live.json",
-      "newsWindowChecks": "Matched held records to current topics and tested hidden, empty and all-held states in isolated tests. Production guest restrictions passed. Live signed-in provider comparison remains unconfirmed."
+      "newsWindowChecks": "Matched held records to current topics and tested hidden, empty and all-held states in isolated tests. Production guest restrictions passed. Live signed-in provider comparison remains unconfirmed.",
+      "grantLabEvidence": "content/completion/grant-lab-dec27-live.json"
     },
     {
       "section": "16",
@@ -401,19 +404,20 @@
       "target": "824 research groups, 4739 phrases and ongoing canonical discovery",
       "verifiedProductionCount": null,
       "remaining": "Open until item-level acceptance",
-      "qualityVerification": "All 65 discovery paths and all 15 child sitemaps passed. IndexNow acknowledged the 40 new URLs with HTTP 200. The nine Search Console sitemap submissions on December 26 at 10:45 UTC and the December 27 04:00 UTC inspection snapshot of 7,010 indexed among 12,938 predate this release. No individual Google or Bing indexing or traffic evidence for this batch. Local Bing Webmaster reporting is unconfigured. The GA4 property read returned api-disabled.",
+      "qualityVerification": "IndexNow returned HTTP 200 for 12 of 12 current catalog and activity revisions. Search Console recorded nine sitemap submissions on December 26 at 10:45 UTC. The December 27 04:00 UTC aggregate reported 7,010 indexed out of 12,938 before these releases. No URL-level Google or Bing indexing or traffic confirmation for these revisions. Local Bing Webmaster reporting was unconfigured and GA4 returned api-disabled.",
       "dependencies": "Crawl, keyword review, authorized providers",
       "status": "in_progress",
-      "productionEvidence": "content/completion/dec27-news-live.json",
+      "productionEvidence": "content/completion/grant-lab-dec27-live.json",
       "nextAction": "Review provider opportunity data when accessible and preserve canonical intent.",
-      "lastCheckedAt": "2026-12-27T06:42:59.623487+00:00",
+      "lastCheckedAt": "2026-12-27T08:27:18.307598+00:00",
       "lessonNavigationEvidence": "content/completion/sorting-links-live.json",
       "lessonNavigationCheck": "Matched by age, subject and language. Verified canonical links on ten live pages. Ranking and traffic outcomes remain unconfirmed.",
       "lastLessonCheck": "2026-12-12T14:28:51.605237+00:00",
       "statisticsPathEvidence": "content/completion/image-sizing-live.json",
       "statisticsPathChecks": "Seven linked lesson pages and the library entry checked in rendered HTML. Search indexing and audience outcomes unconfirmed.",
       "searchResultEvidence": "content/completion/ga4-days-geometry-live.json",
-      "searchResultChecks": "Verified visible headings, titles, descriptions, Open Graph titles and unchanged canonical URLs for ten lessons and two academic calendars. Search display and indexing decisions remain with the providers."
+      "searchResultChecks": "Verified visible headings, titles, descriptions, Open Graph titles and unchanged canonical URLs for ten lessons and two academic calendars. Search display and indexing decisions remain with the providers.",
+      "grantLabEvidence": "content/completion/grant-lab-dec27-live.json"
     },
     {
       "section": "18",
@@ -421,12 +425,12 @@
       "target": 14,
       "verifiedProductionCount": 15,
       "remaining": "Search provider inspection receipts for individual URLs and review of remaining static revision dates.",
-      "qualityVerification": "All 15 child maps and the index passed schema checks. 336 regular news URLs and 40 in the 48-hour sitemap.",
+      "qualityVerification": "Index and all 15 children passed. All four grant editions carry the exact 07:33:01.109 UTC revision. 336 regular news URLs and 40 in the 48-hour sitemap.",
       "dependencies": "Root index and both provider properties",
       "status": "in_progress",
-      "productionEvidence": "content/completion/dec27-news-live.json",
+      "productionEvidence": "content/completion/grant-lab-dec27-live.json",
       "nextAction": "Attach verified modification metadata to changed static lessons and confirm provider read evidence when authorized.",
-      "lastCheckedAt": "2026-12-27T06:42:59.623487+00:00",
+      "lastCheckedAt": "2026-12-27T08:27:18.307598+00:00",
       "indexingHistoryEvidence": "content/completion/decimal-grids-live.json",
       "indexingHistoryVerification": "Stored Google snapshots separate indexed, inspected and unchecked URLs. Verified missing dates, empty history, stale totals, zero and unknown counts on an isolated database. Live privileged verification remains pending.",
       "inspectionSectionsEvidence": "content/completion/place-value-live.json",
@@ -438,7 +442,8 @@
       "shoppingLessonEvidence": "content/completion/news-window-shopping-live.json",
       "shoppingLessonChecks": "Validated sitemap index, 14 content maps, languages, canonical URLs and revision dates of two updated lessons. Indexing remains unconfirmed.",
       "geometryLessonEvidence": "content/completion/ga4-days-geometry-live.json",
-      "geometryLessonChecks": "Validated sitemap index, 14 content maps, languages, canonical URLs and revision dates of two updated lessons. Indexing remains unconfirmed."
+      "geometryLessonChecks": "Validated sitemap index, 14 content maps, languages, canonical URLs and revision dates of two updated lessons. Indexing remains unconfirmed.",
+      "grantLabEvidence": "content/completion/grant-lab-dec27-live.json"
     },
     {
       "section": "19",
@@ -672,14 +677,14 @@
     },
     "healthyNewsSources": {
       "target": 100,
-      "verifiedProductionCount": 99,
-      "remaining": 1,
-      "qualityVerification": "99 of 137 registered education feeds had a successful check in the last 48 hours.",
+      "verifiedProductionCount": 100,
+      "remaining": 0,
+      "qualityVerification": "100 of 137 registered education and academic feeds passed within 48 hours.",
       "dependencies": "Verified educational resources",
-      "status": "in_progress",
-      "productionEvidence": "content/completion/dec27-news-live.json",
-      "nextAction": "Verify current production and complete remaining educational scope",
-      "lastCheckedAt": "2026-12-27T06:42:59.623487+00:00"
+      "status": "met",
+      "productionEvidence": "content/completion/grant-lab-dec27-live.json",
+      "nextAction": "Monitor the rolling 48-hour source window and reverify held publishers.",
+      "lastCheckedAt": "2026-12-27T08:27:18.307598+00:00"
     },
     "publicPagesExcludingNews": {
       "target": 9600,
@@ -748,7 +753,7 @@
       "lastCheckedAt": "2026-12-20T01:12:37.722955+00:00"
     }
   },
-  "deployment": "dep-dcoaqc3bc2fs7385vqug",
+  "deployment": "dep-dcocblfb9u1s73es7hg0",
   "automationReceipts": [
     {
       "id": "Automation_e58f29f628588191a7618304ed85e1d5",
@@ -1532,7 +1537,7 @@
   "blockers": {
     "xai": "Closed per owner 2026-12-08; not tracked.",
     "github_ci": "Resolved: GitHub Actions running and green on #194–#197.",
-    "news": "December 27 reached ten distinct education reports and 40 editions in Jerusalem. All four catalogs have 84 reports. Three older stories gained nine translations without changing publication dates. Al-Qasemi returned HTTP 403 when Render requested its robots.txt file. Three unpublished stories remain subject to fresh verification. Healthy education feeds at last check numbered 99 of 137.",
+    "news": "All ten December 27 reports had four editions at intake and after both releases. No new stories or translations required. Each catalog has 84 stories. Of 137 education and academic feeds, 100 passed within 48 hours. Three unpublished Al-Qasemi reports stay on hold after Render received HTTP 403 for publisher robots.txt.",
     "deploy_downtime": "Accepted by owner 2026-12-08: not an issue once building stops."
   },
   "preschoolScienceVerification": {
@@ -3057,7 +3062,7 @@
       "/en/stock-market-for-kids/charts",
       "/ru/stock-market-for-kids/charts"
     ],
-    "nextAction": "Carry 2,199 active paths through the existing capped URL Inspection workflow. Keep 20 withdrawn paths separate and exclude all 12 unpublished Al-Qasemi paths. Recheck publisher access and the seven-day window. Reconcile the four news catalogs, feeds and any daily-news55 PR before the next batch. See content/completion/dec27-news-live.json."
+    "nextAction": "Carry 2,199 active URLs through the existing capped inspection workflow, prioritizing these revisions. Keep the 20 withdrawn and 12 unpublished paths out. Check source access, freshness, corrections, all four feeds and any daily-news55 PR before the next news batch. Verify signed-in production views separately. See content/completion/grant-lab-dec27-live.json."
   },
   "pairLabVerification": {
     "verifiedAt": "2026-12-14T15:26:19.661567+00:00",
@@ -4188,5 +4193,17 @@
     "evidence": "content/completion/dec27-news-live.json",
     "inspectionsPending": 2199,
     "shortfall": 0
+  },
+  "grantLabVerification": {
+    "report": "docs/KitaAlef-GRANT-LAB-2026-12-27.md",
+    "evidence": "content/completion/grant-lab-dec27-live.json",
+    "release": "322e0ee4dc24ef635188b7c84b6d43e3d1a9b23b",
+    "verifiedAt": "2026-12-27T08:27:18.307598+00:00",
+    "deployment": "dep-dcocblfb9u1s73es7hg0",
+    "prs": [
+      750,
+      751
+    ],
+    "activeInspectionPaths": 2199
   }
 }
