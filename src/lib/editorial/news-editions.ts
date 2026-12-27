@@ -28,6 +28,9 @@ export function newsCopy<T extends Original>(row:T, locale:Locale): T | null {
 }
 // Shared artwork and classroom activities change all four pages.
 const sharedRevisions: Readonly<Record<string, string>> = {
+  "library-of-congress-primary-source-module": "2026-12-27",
+  "library-of-congress-economics-newspaper-ad": "2026-12-27",
+  "skywatch-2026-12-13": "2026-12-27",
   "boise-music-tour-budget": "2026-12-22",
   "okuma-research-and-fiction": "2026-12-21",
   "york-documentation-study": "2026-12-21",

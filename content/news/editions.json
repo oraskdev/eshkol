@@ -3542,5 +3542,639 @@
         }
       ]
     }
+  },
+  "milgo-registration-application-window": {
+    "digest": "a493412a8c0bcd313270d9574c86f6cf00ae243066999f7a48df72c8bea5a95b",
+    "revised": "2026-12-27",
+    "en": {
+      "title": "Mil-GO scholarship applicants face two January deadlines",
+      "intro": "The Academic College of Tel Aviv–Yaffo lists separate dates for opening an account and completing a Mil-GO application. It quotes a ceiling of NIS 12,480 for undergraduate and preparatory students.",
+      "sections": [
+        {
+          "heading": "Check the first deadline",
+          "text": "The college says registration runs from 16 December to 14 January. It lists 28 January for submissions by registered applicants and notes differences between institutions. Confirm dates with your institution and Perach."
+        },
+        {
+          "heading": "Test a calendar",
+          "text": "Mark both dates. What could go wrong if you wait until 20 January to create an account? According to the notice, registered students can still finish applications then, but registration has closed."
+        }
+      ]
+    },
+    "ar": {
+      "title": "موعدان في يناير لطلب منحة ميل جو للعام الدراسي الحالي",
+      "intro": "تميّز الكلية الأكاديمية تل أبيب يافا بين فتح حساب وإتمام طلب المنحة. وتذكر حدًا أقصى قدره 12,480 شيكلًا لطلبة اللقب الأول والسنة التحضيرية.",
+      "sections": [
+        {
+          "heading": "متى يبدأ التسجيل؟",
+          "text": "بحسب الكلية بدأ التسجيل في 16 ديسمبر وينتهي في 14 يناير. وتذكر 28 يناير لتقديم الطلبات للمسجّلين مع اختلافات بين المؤسسات. تحقّقوا من الموعد لدى مؤسستكم وفي موقع بيرح."
+        },
+        {
+          "heading": "اختبار التقويم",
+          "text": "ضعوا علامتين على التاريخين. ماذا لو انتظرتم حتى 20 يناير لفتح حساب؟ وفق الإعلان يستطيع المسجّلون حينها إكمال الطلب، لكن فترة التسجيل تكون قد انتهت."
+        }
+      ]
+    },
+    "ru": {
+      "title": "Для заявки на стипендию Mil-GO важны два январских срока",
+      "intro": "Академический колледж Тель-Авива и Яффо разделяет регистрацию и подачу заявки. Для студентов бакалавриата и подготовительных программ указан максимум в 12 480 шекелей.",
+      "sections": [
+        {
+          "heading": "Первый срок",
+          "text": "По данным колледжа, регистрация идёт с 16 декабря до 14 января. Для подачи документов после регистрации указано 28 января, но сроки в разных учреждениях могут отличаться. Сверьтесь со своим вузом и сайтом «Перах»."
+        },
+        {
+          "heading": "Проверка календаря",
+          "text": "Отметьте обе даты. Что случится, если отложить создание аккаунта до 20 января? В этот день можно ещё закончить подачу заявки, но регистрация по указанному графику уже закрыта."
+        }
+      ]
+    }
+  },
+  "qasemi-parent-dialogue": {
+    "digest": "bef8dee8c4926445541738b88c73ac662953c7dc2758934c37228917678d1190",
+    "revised": "2026-12-27",
+    "en": {
+      "title": "Al-Qasemi brings educators together to discuss working with parents",
+      "intro": "The centre for parenting and family in Arab society at Al-Qasemi Academy reported a 23 December meeting on educational leadership and work with parents.",
+      "sections": [
+        {
+          "heading": "Who joined the conversation",
+          "text": "The guidance team met with a supervisor of educational counselling. The centre identified stronger communication between families, schools and community institutions as a goal of the partnership."
+        },
+        {
+          "heading": "Invite a reply",
+          "text": "Rewrite “Please return the book tomorrow” so a family can raise a difficulty. Try adding “What return arrangement would work for you?” Check whether the deadline is still clear."
+        }
+      ]
+    },
+    "ar": {
+      "title": "أكاديمية القاسمي تجمع تربويين لبحث العمل مع الأهالي",
+      "intro": "أعلن المركز القطري للوالدية والأسرة في المجتمع العربي بأكاديمية القاسمي عن لقاء عُقد في 23 ديسمبر حول القيادة التربوية والعمل مع الأهالي.",
+      "sections": [
+        {
+          "heading": "من شارك في الحوار؟",
+          "text": "التقى طاقم الإرشاد مفتّشة الاستشارة التربوية. ووضع المركز تعزيز التواصل بين الأسرة والمؤسسات التعليمية والمجتمعية ضمن أهداف الشراكة."
+        },
+        {
+          "heading": "رسالة تتيح الردّ",
+          "text": "أعيدوا صياغة «يرجى إعادة الكتاب غدًا» بحيث تستطيع الأسرة توضيح أي صعوبة تواجهها. جرّبوا إضافة «ما الطريقة المناسبة لكم لإعادته؟» ثم افحصوا إن كان الموعد ما زال واضحًا."
+        }
+      ]
+    },
+    "ru": {
+      "title": "В академии «Аль-Касеми» обсудили общение педагогов с родителями",
+      "intro": "Центр по работе с родителями и семьями в арабском обществе при академии «Аль-Касеми» сообщил о встрече 23 декабря, посвящённой работе с родителями и руководству в образовании.",
+      "sections": [
+        {
+          "heading": "Кто участвовал",
+          "text": "Методисты встретились с инспектором службы педагогического консультирования. Одной из целей центр назвал укрепление связи семьи со школой и местными организациями."
+        },
+        {
+          "heading": "Как пригласить к ответу",
+          "text": "Измените просьбу «Пожалуйста, верните книгу завтра», чтобы семья могла сообщить о трудностях. Добавьте «Как вам было бы удобно её вернуть?» и проверьте, остался ли срок понятным."
+        }
+      ]
+    }
+  },
+  "baqa-arabic-letter-landscape": {
+    "digest": "c838f971bbda54454330572997fce4b7be78d277d7a34560576cf66824773261",
+    "revised": "2026-12-27",
+    "en": {
+      "title": "A Baqa al-Gharbiyye exhibition finds Arabic letters in shop signs",
+      "intro": "Al-Qasemi’s Arabic language and literature institute reported on its Root exhibition and a picture-and-word workshop with the community centre and Baqa al-Gharbiyye municipality.",
+      "sections": [
+        {
+          "heading": "Letters in the landscape",
+          "text": "Artist Haya Kawar looked for Arabic letters in streets and shop signs. After the exhibition, participants explored how a written word relates to an image in a hands-on workshop."
+        },
+        {
+          "heading": "Draw a sign",
+          "text": "Write باب, meaning door, and sketch an imaginary shop entrance around it. Compare the first and last ب. The first joins the alif, while the alif does not join the next letter."
+        }
+      ]
+    },
+    "ar": {
+      "title": "معرض «جذر» في باقة الغربية يبحث عن الحروف على لافتات المتاجر",
+      "intro": "أعلن مجمع القاسمي للغة العربية وآدابها عن معرض «جذر» وورشة «بين الصورة والكلمة» بالتعاون مع المركز الجماهيري وبلدية باقة الغربية.",
+      "sections": [
+        {
+          "heading": "حروف في المشهد اليومي",
+          "text": "بحثت الفنانة هيا قعوار عن الحروف العربية في الشوارع وعلى لافتات المحلّات. وفي الورشة التي أعقبت المعرض خاض المشاركون تجربة عملية لاستكشاف الصلة بين الكلمة المكتوبة والصورة."
+        },
+        {
+          "heading": "ارسموا لافتة",
+          "text": "اكتبوا كلمة «باب» وارسموا حولها مدخل متجر خيالي. قارنوا شكل الباء في أول الكلمة وآخرها. تتصل الباء الأولى بالألف، أمّا الألف فلا تتصل بالحرف الذي يليها."
+        }
+      ]
+    },
+    "ru": {
+      "title": "Выставка в Бака-эль-Гарбия ищет арабские буквы на вывесках магазинов",
+      "intro": "Институт арабского языка и литературы «Аль-Касеми» рассказал о выставке «Корень» и мастерской о слове и изображении при участии общинного центра и муниципалитета Бака-эль-Гарбия.",
+      "sections": [
+        {
+          "heading": "Буквы на улице",
+          "text": "Художница Хая Кавар искала арабские буквы на улицах и вывесках. После выставки участники мастерской на практике изучили связь написанного слова с изображением."
+        },
+        {
+          "heading": "Нарисуйте вывеску",
+          "text": "Напишите باب, что означает «дверь», и нарисуйте вокруг вход в вымышленный магазин. Сравните первую и последнюю буквы ب. Первая соединяется с алифом, а алиф со следующей буквой не соединяется."
+        }
+      ]
+    }
+  },
+  "baqa-language-interviews": {
+    "digest": "fcf1a96967669b084536c5585661eafa0051baaefe9eb99cd658e195690b6f35",
+    "revised": "2026-12-27",
+    "en": {
+      "title": "Al-Qasemi students take Arabic quizzes to the streets of Baqa",
+      "intro": "Members of the Arabic enthusiasts’ circle at Al-Qasemi’s language and literature institute held interviews and competitions with residents of Baqa al-Gharbiyye.",
+      "sections": [
+        {
+          "heading": "Two settings for conversation",
+          "text": "The institute says students also ran campus stations and brought language and culture quizzes into lectures. On the street they combined competitions with interviews."
+        },
+        {
+          "heading": "From quiz to interview",
+          "text": "Compare “What does مكتبة mean when borrowing books?” with “How did you choose your last book?” The first expects “library”. The second invites different stories. Write a follow-up that requires no personal details."
+        }
+      ]
+    },
+    "ar": {
+      "title": "طلبة القاسمي ينقلون مسابقات العربية إلى شوارع باقة الغربية",
+      "intro": "نظّم المشاركون في حلقة محبّي العربية بمجمع القاسمي للغة العربية وآدابها مقابلات ومسابقات مع الجمهور في باقة الغربية ضمن فعاليات الاحتفاء باللغة.",
+      "sections": [
+        {
+          "heading": "مكانان للحوار",
+          "text": "ذكر المجمع أن الطلبة أداروا أيضًا محطّات داخل الأكاديمية ودخلوا قاعات المحاضرات بمسابقات لغوية وثقافية. وفي الشارع جمعوا بين المسابقات والمقابلات."
+        },
+        {
+          "heading": "من مسابقة إلى مقابلة",
+          "text": "قارنوا بين «أين نستعير الكتب في المدرسة؟» و«كيف اخترت آخر كتاب قرأته؟». الجواب المتوقّع للأول هو المكتبة، أما الثاني فيفتح المجال لقصص مختلفة. صوغوا سؤال متابعة لا يطلب بيانات شخصية."
+        }
+      ]
+    },
+    "ru": {
+      "title": "Студенты «Аль-Касеми» провели викторины об арабском языке на улицах Баки",
+      "intro": "Участники кружка любителей арабского языка при институте «Аль-Касеми» устроили конкурсы и провели интервью с жителями Бака-эль-Гарбия.",
+      "sections": [
+        {
+          "heading": "Две площадки",
+          "text": "По сообщению института, студенты также организовали площадки в кампусе и пришли на лекции с викторинами о языке и культуре. На улице они сочетали конкурсы с интервью."
+        },
+        {
+          "heading": "От викторины к интервью",
+          "text": "Сравните вопросы «Что означает مكتبة, когда берут книги на время?» и «Как вы выбрали последнюю книгу?». В первом случае ожидается ответ «библиотека», а во втором возможны разные истории. Задайте уточняющий вопрос без личных данных."
+        }
+      ]
+    }
+  },
+  "leeds-winter-study-access": {
+    "digest": "86808f4461607559b5880b29b532eb5afbbedcc0a2fe148d2373beb9422da878",
+    "revised": "2026-12-27",
+    "en": {
+      "title": "Leeds winter study plans depend on two library schedules",
+      "intro": "Leeds University Library says Laidlaw Library offers study space during part of the winter break while study support services pause.",
+      "sections": [
+        {
+          "heading": "What stays open",
+          "text": "During the 24 December to 1 January shutdown, students can borrow books on opening days and book workshops for the new year. Laidlaw closes on 25 and 26 December and 1 January."
+        },
+        {
+          "heading": "Check before travelling",
+          "text": "A student plans to borrow a book and consult Skills@Library on 29 December. Which task must wait? The support service is on break. For borrowing, check that day’s opening hours."
+        }
+      ]
+    },
+    "ar": {
+      "title": "الدراسة في ليدز خلال العطلة تتطلّب مراجعة جدولين للمكتبة",
+      "intro": "أعلنت مكتبة جامعة ليدز أن مكتبة ليدلو تتيح أماكن للدراسة في بعض أيام عطلة الشتاء فيما تتوقف خدمات دعم الدراسة.",
+      "sections": [
+        {
+          "heading": "الخدمات المتاحة",
+          "text": "أثناء الإغلاق من 24 ديسمبر إلى 1 يناير يمكن في أيام العمل استعارة الكتب وحجز ورش للعام الجديد. وتغلق ليدلو أيام 25 و26 ديسمبر و1 يناير."
+        },
+        {
+          "heading": "قبل الذهاب",
+          "text": "تخطط طالبة لاستعارة كتاب واستشارة فريق مهارات الدراسة في 29 ديسمبر. ماذا تؤجّل؟ خدمة الدعم متوقفة خلال العطلة. أمّا للاستعارة فعليها مراجعة ساعات العمل في ذلك اليوم."
+        }
+      ]
+    },
+    "ru": {
+      "title": "На зимних каникулах в Лидсе студентам пригодятся два расписания",
+      "intro": "Библиотека Университета Лидса сообщила, что в часть каникул в библиотеке Лейдлоу можно будет заниматься, пока службы учебной поддержки отдыхают.",
+      "sections": [
+        {
+          "heading": "Что доступно",
+          "text": "В период закрытия университета с 24 декабря по 1 января в дни работы библиотеки можно брать книги и записываться на занятия нового года. Лейдлоу закрыта 25 и 26 декабря и 1 января."
+        },
+        {
+          "heading": "Перед поездкой",
+          "text": "Студентка хочет 29 декабря взять книгу и обратиться в Skills@Library. Что придётся отложить? Консультации приостановлены на каникулы. Для получения книги нужно уточнить часы работы в этот день."
+        }
+      ]
+    }
+  },
+  "scrambler-library-translators": {
+    "digest": "40a0dc39848906b67716b64d0f4d46484824e749feefe3d0d50f2ee3bcfecc1c",
+    "revised": "2026-12-27",
+    "en": {
+      "title": "Berkeley library traces Scrambler’s path from zine to translated books",
+      "intro": "UC Berkeley’s library highlighted Scrambler, an independent press in Davis, California, whose list opens a route into short fiction and poetry across languages.",
+      "sections": [
+        {
+          "heading": "How the format changed",
+          "text": "According to the profile, Jeremy Spencer founded the project in 2003 as a zine. The press now publishes original books and translations, including work by authors from Argentina and Brazil. The library points readers to UC Library Search."
+        },
+        {
+          "heading": "Read two catalogue fields",
+          "text": "Compare the language and contributor fields of a book record. Does an English text mean it was written in English? Look for a translator credit or a note about the original language before deciding."
+        }
+      ]
+    },
+    "ar": {
+      "title": "مكتبة بيركلي تتتبّع رحلة سكرامبلر من نشرة مستقلة إلى كتب مترجمة",
+      "intro": "سلّطت مكتبة جامعة كاليفورنيا في بيركلي الضوء على دار سكرامبلر المستقلة في ديفيس بكاليفورنيا، والتي تتيح قراءة قصص وشعر بلغات مختلفة.",
+      "sections": [
+        {
+          "heading": "تحوّل في شكل النشر",
+          "text": "وفق عرض المكتبة أسّس جيريمي سبنسر المشروع عام 2003 في شكل نشرة مستقلة. وتنشر الدار الآن كتبًا أصلية وترجمات، منها أعمال لكتّاب من الأرجنتين والبرازيل. وتحيل المكتبة إلى فهرس الجامعة."
+        },
+        {
+          "heading": "حقلان في الفهرس",
+          "text": "قارنوا حقل اللغة بأسماء المساهمين في سجلّ كتاب. هل تعني الإنجليزية أن المؤلّف كتب بها؟ ابحثوا عن اسم مترجم أو ملاحظة عن اللغة الأصلية قبل الإجابة."
+        }
+      ]
+    },
+    "ru": {
+      "title": "Библиотека Беркли проследила путь Scrambler от самиздата до переводных книг",
+      "intro": "Библиотека Калифорнийского университета в Беркли представила независимое издательство Scrambler из Дейвиса, выпускающее рассказы и стихи на разных языках.",
+      "sections": [
+        {
+          "heading": "Как менялся формат",
+          "text": "По данным библиотеки, в 2003 году Джереми Спенсер начал с самодельного журнала. Сейчас издательство выпускает оригинальные книги и переводы, в том числе произведения авторов из Аргентины и Бразилии. Читателей направляют в каталог UC Library Search."
+        },
+        {
+          "heading": "Два поля каталога",
+          "text": "Сопоставьте язык книги со списком участников издания. Если текст английский, на каком языке его написали? Перед выводом найдите имя переводчика или пометку о языке оригинала."
+        }
+      ]
+    }
+  },
+  "marquette-king-service-series": {
+    "digest": "f755234d622702c442c13ae92bf5d458bdc5fac2200c5befc349163796757b6a",
+    "revised": "2026-12-27",
+    "en": {
+      "title": "Marquette links service and discussion in January’s King series",
+      "intro": "Marquette University announced a January series honouring Dr. Martin Luther King Jr. that combines community service with discussions of leadership and justice.",
+      "sections": [
+        {
+          "heading": "Where local experience enters",
+          "text": "Marquette plans panels and reflection on the experiences of Milwaukee leaders. Students, faculty and staff will have several ways to examine King’s teachings across the month."
+        },
+        {
+          "heading": "What counts as evidence?",
+          "text": "Prepare a class discussion about a library project. Compare a volunteer count with a reader’s account of finding a book. Which describes participation and which documents an outcome for one person?"
+        }
+      ]
+    },
+    "ar": {
+      "title": "جامعة ماركيت تجمع الخدمة والحوار في سلسلة يناير لتكريم مارتن لوثر كينغ",
+      "intro": "أعلنت جامعة ماركيت سلسلة في يناير لتكريم الدكتور مارتن لوثر كينغ الابن تجمع بين خدمة المجتمع ونقاشات عن القيادة والعدالة.",
+      "sections": [
+        {
+          "heading": "أين تحضر التجربة المحلية؟",
+          "text": "تخطّط الجامعة لجلسات حوار وتأمّل في تجارب قيادات من ميلووكي. وسيتمكّن الطلبة وأعضاء هيئة التدريس والموظفون من دراسة أفكار كينغ بطرق متعدّدة خلال الشهر."
+        },
+        {
+          "heading": "ما الذي يصلح دليلًا؟",
+          "text": "حضّروا نقاشًا عن مبادرة في مكتبة. قارنوا عدد المتطوعين بشهادة قارئة عثرت على كتاب. أيهما يصف حجم المشاركة وأيهما يوثّق نتيجة لشخص واحد؟"
+        }
+      ]
+    },
+    "ru": {
+      "title": "Университет Маркетта соединит помощь городу и дискуссии в программе памяти Кинга",
+      "intro": "Университет Маркетта объявил о январской серии в память о Мартине Лютере Кинге-младшем. В программе общественная работа и обсуждение лидерства и справедливости.",
+      "sections": [
+        {
+          "heading": "Опыт города",
+          "text": "Университет запланировал дискуссии и разбор опыта лидеров Милуоки. В течение месяца студенты, преподаватели и сотрудники смогут по-разному познакомиться с идеями Кинга."
+        },
+        {
+          "heading": "Что считать свидетельством?",
+          "text": "Подготовьте обсуждение библиотечного проекта. Сопоставьте число волонтёров и рассказ читательницы, нашедшей книгу. Что показывает масштаб участия, а что описывает результат для одного человека?"
+        }
+      ]
+    }
+  },
+  "milwaukee-credentials-count": {
+    "digest": "d36c66c0c1d89adfd7851a057ea5643f6110c7d7a94f1a76d6a74538e3f071f9",
+    "revised": "2026-12-27",
+    "en": {
+      "title": "Milwaukee graduation figures change when certificates enter the count",
+      "intro": "The University of Wisconsin–Milwaukee reported its 135th commencement. Its breakdown offers a chance to check what a total measures before adding the numbers.",
+      "sections": [
+        {
+          "heading": "Four degree categories",
+          "text": "UWM listed 1,191 bachelor’s, 334 master’s, 70 doctoral and 23 associate degrees. The list also includes 82 graduate certificates."
+        },
+        {
+          "heading": "Change the counting unit",
+          "text": "Add the four degree categories to get 1,618. Include the certificates for 1,700 awards across those five categories. Can we infer the number of different recipients from that sum? We would need to know whether the groups overlap."
+        }
+      ]
+    },
+    "ar": {
+      "title": "شهادات الدراسات العليا تغيّر مجموع المؤهلات في حفل ميلووكي",
+      "intro": "نشرت جامعة ويسكونسن في ميلووكي حصيلة حفل التخرّج رقم 135. ويتيح تفصيل المؤهلات فحص ما يمثّله المجموع قبل جمع الأعداد.",
+      "sections": [
+        {
+          "heading": "أربع فئات للدرجات",
+          "text": "أحصت الجامعة 1,191 درجة بكالوريوس و334 ماجستير و70 دكتوراه و23 درجة جامعية متوسطة. وتضمّ القائمة أيضًا 82 شهادة دراسات عليا."
+        },
+        {
+          "heading": "غيّروا وحدة العدّ",
+          "text": "يبلغ مجموع الدرجات في الفئات الأربع 1,618. ومع الشهادات يصبح المجموع 1,700 مؤهّل في الفئات الخمس. هل نستنتج عدد الأشخاص المختلفين من هذا المجموع؟ يلزم معرفة إن كان هناك تداخل بين المجموعات."
+        }
+      ]
+    },
+    "ru": {
+      "title": "Как меняется итог выпуска в Милуоки при учёте сертификатов",
+      "intro": "Висконсинский университет в Милуоки подвёл итоги 135-й церемонии выпуска. Разбивка помогает уточнить, что именно мы считаем, прежде чем складывать числа.",
+      "sections": [
+        {
+          "heading": "Четыре вида степеней",
+          "text": "Университет указал 1 191 степень бакалавра, 334 магистерские, 70 докторских и 23 степени ассоциата. В перечень вошли также 82 сертификата последипломного образования."
+        },
+        {
+          "heading": "Изменим единицу счёта",
+          "text": "Сложите четыре вида степеней и получите 1 618. Вместе с сертификатами в пяти категориях будет 1 700 документов. Можно ли узнать число разных получателей из этой суммы? Нужно знать, пересекаются ли группы."
+        }
+      ]
+    }
+  },
+  "marquette-views-users-sessions": {
+    "digest": "3eb85c9b350a859c70977a5570b0aff65444fe6b941556a3a6a7200aafc70d61",
+    "revised": "2026-12-27",
+    "en": {
+      "title": "Marquette Today crosses 1.5 million annual page views",
+      "intro": "Marquette University says its news site passed 1.5 million annual views for the first time in 2026. The growth rate depends on the measure readers choose.",
+      "sections": [
+        {
+          "heading": "Three rates of change",
+          "text": "The site reported year-on-year increases of 27.2% in views, 39.9% in visits and 57.2% in users. One visit can involve several page views."
+        },
+        {
+          "heading": "Test a headline",
+          "text": "Subtract the growth rate for views from that for users. The difference is 30 percentage points. Did the site add more users than views in absolute numbers? We need the starting totals for both measures to answer."
+        }
+      ]
+    },
+    "ar": {
+      "title": "موقع ماركيت اليوم يتجاوز مليونًا ونصف مليون مشاهدة سنوية",
+      "intro": "أعلنت جامعة ماركيت أن موقعها الإخباري تجاوز في 2026 مليونًا ونصف مليون مشاهدة سنوية لأول مرة. ويتغيّر معدّل النمو باختلاف المؤشر.",
+      "sections": [
+        {
+          "heading": "ثلاث نسب للتغيّر",
+          "text": "سجّل الموقع زيادة سنوية قدرها 27.2% في المشاهدات و39.9% في الزيارات و57.2% في المستخدمين. وقد تشمل زيارة واحدة مشاهدات لصفحات عدّة."
+        },
+        {
+          "heading": "اختبروا عنوانًا",
+          "text": "اطرحوا نسبة نمو المشاهدات من نسبة نمو المستخدمين. الفارق 30 نقطة مئوية. هل زاد عدد المستخدمين أكثر من عدد المشاهدات بالقيم المطلقة؟ نحتاج إلى العدد الأصلي لكل مؤشر للإجابة."
+        }
+      ]
+    },
+    "ru": {
+      "title": "У сайта Marquette Today впервые свыше полутора миллионов просмотров за год",
+      "intro": "Университет Маркетта сообщил, что в 2026 году его новостной сайт впервые преодолел рубеж в 1,5 миллиона просмотров за год. Темп роста зависит от показателя.",
+      "sections": [
+        {
+          "heading": "Три темпа роста",
+          "text": "По сравнению с прошлым годом просмотры выросли на 27,2%, посещения на 39,9%, а число пользователей на 57,2%. За одно посещение можно открыть несколько страниц."
+        },
+        {
+          "heading": "Проверим заголовок",
+          "text": "Вычтите темп роста просмотров из темпа роста числа пользователей. Разница равна 30 процентным пунктам. Можно ли утверждать, что в штуках пользователей прибавилось больше, чем просмотров? Для ответа нужны исходные значения обоих показателей."
+        }
+      ]
+    }
+  },
+  "marquette-campus-maintenance-window": {
+    "digest": "2991fb891b3667e13a8fbe60399e1e5e9415a0dee5027a603488b807b742b6c3",
+    "revised": "2026-12-27",
+    "en": {
+      "title": "Marquette identifies when January network work could affect online study",
+      "intro": "Marquette University scheduled a campus network upgrade for 7 January. A possible interruption in the first hour could affect access to the online learning platform.",
+      "sections": [
+        {
+          "heading": "Two morning stages",
+          "text": "IT staff say internet, phone and learning platform access may be disrupted from 4 to 5 am campus time. Work continues until 8 am with no further outages expected in that second stage."
+        },
+        {
+          "heading": "Plan a submission",
+          "text": "Draw a line from 4 to 8 and shade only the hour at risk. What fraction of the four hours is that? One quarter. For a 4.30 am deadline, save a local copy and check whether early submission is possible."
+        }
+      ]
+    },
+    "ar": {
+      "title": "جامعة ماركيت تحدّد متى قد تؤثّر أعمال الشبكة في التعلّم عبر الإنترنت",
+      "intro": "حدّدت جامعة ماركيت يوم 7 يناير لتحديث شبكة الحرم الجامعي. وقد يؤثّر انقطاع محتمل في الساعة الأولى على الوصول إلى منصّة التعلّم.",
+      "sections": [
+        {
+          "heading": "مرحلتان صباحًا",
+          "text": "بحسب فريق التقنية قد تتأثر خدمات الإنترنت والهاتف ومنصّة التعلّم بين الرابعة والخامسة صباحًا بتوقيت الحرم. يستمر العمل حتى الثامنة ولا يُتوقّع انقطاع آخر في المرحلة الثانية."
+        },
+        {
+          "heading": "خطّة لتسليم واجب",
+          "text": "ارسموا خطًا من الرابعة إلى الثامنة وظلّلوا ساعة الانقطاع المحتمل. ما حصّتها من الساعات الأربع؟ الربع. إذا كان التسليم في الرابعة والنصف احفظوا نسخة محلية وافحصوا إمكانية التسليم المبكر."
+        }
+      ]
+    },
+    "ru": {
+      "title": "Университет Маркетта уточнил, когда работы в сети могут затронуть онлайн-учёбу",
+      "intro": "Университет Маркетта запланировал обновление сети кампуса на 7 января. В первый час возможны перебои с доступом к учебной платформе.",
+      "sections": [
+        {
+          "heading": "Два утренних этапа",
+          "text": "По данным технической службы, интернет, телефоны и платформа могут работать с перебоями с 4 до 5 утра по времени кампуса. Работы продолжатся до 8 утра. На втором этапе новых отключений не ожидают."
+        },
+        {
+          "heading": "Спланируйте сдачу работы",
+          "text": "Начертите шкалу от 4 до 8 и закрасьте час возможного сбоя. Какую долю четырёх часов он занимает? Четверть. Если срок сдачи в 4 утра 30 минут, сохраните локальную копию и уточните, можно ли отправить работу заранее."
+        }
+      ]
+    }
+  },
+  "library-of-congress-primary-source-module": {
+    "digest": "40641367bb4d7b1b8fa1a9babf73819e762019da77758914bbf21381b071683e",
+    "revised": "2026-12-27",
+    "en": {
+      "title": "A Library of Congress module for teachers looking for historical documents",
+      "intro": "On 2 December 2026 the US Library of Congress announced a self-paced module for educators. It asks a practical question before a history lesson begins. How can you find one object in a vast collection that a class can examine together?",
+      "sections": [
+        {
+          "heading": "From topic to object",
+          "text": "The browser-based module introduces types of primary sources on the library site, points to teaching materials and offers practice searching the collections. For teachers in Israel, a teaching page may suggest a discussion, while a specific photograph, map or document gives everyone something to inspect."
+        },
+        {
+          "heading": "Keep a two-row search log",
+          "text": "Take a familiar subject such as the trip to school. Try one English keyword, then add a place or format. For each attempt record the query, one promising title and what you would check before using it. One map of the right place may be more useful than a long list of unrelated items."
+        },
+        {
+          "heading": "What can the object tell us?",
+          "text": "Have two pairs exchange logs. Ask the readers to identify one visible detail and one question requiring the catalogue, such as when the document was made. This KitaAlef exercise helps teachers see how students distinguish observations from information in a record."
+        }
+      ]
+    },
+    "ar": {
+      "title": "وحدة من مكتبة الكونغرس تساعد المعلّمين على العثور على وثيقة تاريخية",
+      "intro": "أعلنت مكتبة الكونغرس الأميركية في 2 ديسمبر 2026 إتاحة وحدة يتعلّم فيها المعلّمون بالوتيرة التي تناسبهم. وتنطلق من سؤال يسبق درس التاريخ. كيف نختار من مجموعة ضخمة مادة واحدة يستطيع الصف فحصها معًا؟",
+      "sections": [
+        {
+          "heading": "من الموضوع إلى الوثيقة",
+          "text": "تعرّف الوحدة، عبر المتصفح، بأنواع المصادر الأولية على موقع المكتبة، وتحيل إلى مواد تعليمية وتتيح التدرب على البحث. وللمعلّم في إسرائيل أن يستعين بصفحة تعليمية لبدء نقاش ثم يختار صورة أو خريطة أو وثيقة محدّدة يتفحّصها الجميع."
+        },
+        {
+          "heading": "سجلّ بحث من سطرين",
+          "text": "اختاروا موضوعًا مألوفًا كالذهاب إلى المدرسة. جرّبوا كلمة إنجليزية ثم أضيفوا اسم مكان أو نوع المادة. سجّلوا في كل محاولة عبارة البحث وعنوان مادة واعدة وما يلزم التحقّق منه قبل استخدامها. قد تكون خريطة واحدة للمكان المطلوب أنفع من قائمة طويلة لا تخصّه."
+        },
+        {
+          "heading": "ماذا نستنتج من المادة؟",
+          "text": "يتبادل فريقان من طالبين سجلّيهما. يحدّد القارئ تفصيلًا يراه وسؤالًا يحتاج إلى مراجعة الفهرس، كتاريخ إعداد الوثيقة. يساعد هذا التمرين المقترح من فريق كيتا ألف على تمييز الملاحظة المباشرة من معلومات السجلّ."
+        }
+      ]
+    },
+    "ru": {
+      "title": "Как найти документ для урока истории с помощью модуля Библиотеки Конгресса",
+      "intro": "2 декабря 2026 года Библиотека Конгресса США сообщила о выходе модуля для самостоятельной работы педагогов. Как найти в огромном собрании один предмет, который класс сможет изучить вместе?",
+      "sections": [
+        {
+          "heading": "От темы к документу",
+          "text": "В браузере можно познакомиться с видами первоисточников на сайте библиотеки, открыть материалы для преподавания и потренироваться в поиске. Учителю в Израиле страница с рекомендациями подскажет тему обсуждения, а конкретная фотография, карта или документ даст классу материал для наблюдения."
+        },
+        {
+          "heading": "Две строки поискового дневника",
+          "text": "Возьмите знакомую тему, например дорогу в школу. Введите одно слово по-английски, затем добавьте место или вид материала. Для каждой попытки запишите запрос, название одной подходящей находки и то, что нужно проверить перед уроком. Одна карта нужной местности порой полезнее длинного списка находок из других мест."
+        },
+        {
+          "heading": "О чём расскажет сам предмет?",
+          "text": "Предложите двум парам обменяться записями. Пусть читатели укажут одну видимую деталь и один вопрос к каталогу, например о дате создания документа. Упражнение команды KitaAlef помогает понять, как ученики отделяют наблюдение от сведений из каталога."
+        }
+      ]
+    }
+  },
+  "library-of-congress-economics-newspaper-ad": {
+    "digest": "9665274a5019d580f30ffe3662eb38bc9253c22384e803aa7c7f22aa251b5de2",
+    "revised": "2026-12-27",
+    "en": {
+      "title": "A 1933 car advertisement becomes an economics lesson at the Library of Congress",
+      "intro": "Who built the car, and who chose what to say about it? In a Library of Congress activity, students read a Chevrolet advertisement from The Evening Star in two stages to identify the factors of production the advertiser chose to highlight.",
+      "sections": [
+        {
+          "heading": "Read the top first",
+          "text": "The library suggests showing just the top and asking what caught the students’ attention. Collect observations, supply historical context and reveal the lower half. Which initial guesses does the text support, and which need revising?"
+        },
+        {
+          "heading": "Look for four factors",
+          "text": "Mark references to land and natural resources, labour, capital and entrepreneurship. The library asks why the company paying for the space might give labour such prominence. Who wrote the message and whom did they hope to reach?"
+        },
+        {
+          "heading": "An open question in the second column",
+          "text": "In pairs, put one detail and its connection to a factor in the first column. In the second, write a question it leaves open. A reference to workers might prompt a question about how tasks were divided in the factory. Suggest another source, perhaps a photograph of the assembly line, and explain what it could add."
+        }
+      ]
+    },
+    "ar": {
+      "title": "مكتبة الكونغرس تقترح درسًا في الاقتصاد من إعلان سيارة عام 1933",
+      "intro": "من صنع السيارة ومن قرّر ما يُقال عنها؟ في نشاط لمكتبة الكونغرس يقرأ الطلاب إعلانًا لشفروليه في صحيفة ذا إيفنينغ ستار على مرحلتين لتمييز عوامل الإنتاج التي اختار المعلِن إبرازها.",
+      "sections": [
+        {
+          "heading": "البداية من أعلى الإعلان",
+          "text": "تقترح المكتبة عرض القسم العلوي وسؤال الطلاب عمّا لفت انتباههم. بعد جمع الملاحظات يوضّح المعلّم السياق التاريخي ويعرض النصف السفلي. أيّ التخمينات الأولى يؤيّدها النص وأيّها يحتاج إلى تعديل؟"
+        },
+        {
+          "heading": "البحث عن أربعة عوامل",
+          "text": "علّموا المقاطع التي تشير إلى الأرض والموارد الطبيعية والعمل ورأس المال وريادة الأعمال. تسأل المكتبة لماذا قد تخصّص الشركة التي دفعت ثمن الإعلان مساحة بارزة للعمل. من صاغ الرسالة ومن أراد مخاطبته؟"
+        },
+        {
+          "heading": "سؤال مفتوح في العمود الثاني",
+          "text": "يسجّل كل طالبين في العمود الأول تفصيلًا وصلته بأحد العوامل، وفي الثاني سؤالًا يتركه التفصيل مفتوحًا. فقد يدفع ذكر العمّال إلى التساؤل عن تقسيم العمل في المصنع. اقترحوا مصدرًا آخر كصورة لخط التجميع واشرحوا ما قد تضيفه."
+        }
+      ]
+    },
+    "ru": {
+      "title": "Библиотека Конгресса предлагает изучать экономику по авторекламе 1933 года",
+      "intro": "Кто построил автомобиль и кто решил, что о нём рассказывать? В задании Библиотеки Конгресса ученики в два этапа читают рекламу Chevrolet из газеты The Evening Star и выясняют, какие факторы производства выделил рекламодатель.",
+      "sections": [
+        {
+          "heading": "Сначала верхняя часть",
+          "text": "Библиотека предлагает показать верх объявления и спросить, что привлекло внимание. Соберите наблюдения, объясните исторический контекст и откройте нижнюю часть. Какие догадки подтверждает текст и какие нужно пересмотреть?"
+        },
+        {
+          "heading": "Четыре фактора производства",
+          "text": "Отметьте упоминания земли и природных ресурсов, труда, капитала и предпринимательства. Библиотека спрашивает, зачем оплатившей объявление компании так подчёркивать роль труда. Кто составил текст и на какого читателя он рассчитывал?"
+        },
+        {
+          "heading": "Вопрос во второй колонке",
+          "text": "В парах запишите в первой колонке одну деталь и её связь с фактором производства, а во второй оставшийся вопрос. Упоминание рабочих может вызвать вопрос о разделении труда на заводе. Предложите ещё один источник, например снимок сборочной линии, и объясните, что он поможет узнать."
+        }
+      ]
+    }
+  },
+  "skywatch-2026-12-13": {
+    "digest": "f4831a2e25bec090c32b59ad18dcfe6a1231ca8b21c2d694b08897effda88566",
+    "revised": "2026-12-27",
+    "en": {
+      "title": "NASA’s December 2026 sky guide places the Geminid peak across two dates",
+      "intro": "NASA’s monthly guide names the night of 13–14 December as the expected peak of the Geminid meteor shower. The example helps students distinguish an astronomical forecast from a recorded observation.",
+      "sections": [
+        {
+          "heading": "Two dates for one night",
+          "text": "NASA Science published the What’s Up guide on 1 December 2026. The events list gives two consecutive dates because the peak window crosses midnight. The publication date and the event date are separate."
+        },
+        {
+          "heading": "Try a timeline in science class",
+          "text": "Draw a line through midnight and mark two imaginary observations twenty minutes apart. Explain how an event can continue as the calendar changes. In a separate table, record the prediction and what one would need to measure to know what was visible from a particular place."
+        },
+        {
+          "heading": "What the guide tells us",
+          "text": "A peak forecast estimates timing. The number of meteors an observer sees also depends on viewing conditions. A class log can record time, duration and general sky conditions. Keep personal locations private."
+        }
+      ]
+    },
+    "ar": {
+      "title": "دليل ناسا لسماء ديسمبر 2026 يضع ذروة شهب التوأميات بين يومين",
+      "intro": "يشير دليل ناسا الشهري إلى ليلة 13 إلى 14 ديسمبر موعدًا متوقعًا لذروة شهب التوأميات. يتيح المثال للصف التمييز بين توقّع فلكي ورصد مسجّل بالفعل.",
+      "sections": [
+        {
+          "heading": "تاريخان لليلة واحدة",
+          "text": "نُشر دليل سلسلة واتس أب على موقع ناسا العلمي في 1 ديسمبر 2026. يورد جدول الأحداث تاريخين متتاليين لأن فترة الذروة تعبر منتصف الليل. وللدليل تاريخ نشر مستقل عن موعد الظاهرة."
+        },
+        {
+          "heading": "خط زمني في درس العلوم",
+          "text": "ارسموا خطًا يعبر منتصف الليل وحدّدوا عليه لحظتي رصد افتراضيتين بينهما عشرون دقيقة. اشرحوا كيف يستمر الحدث مع تغيّر اليوم. سجّلوا في جدول منفصل ما يتوقّعه الدليل وما يلزم قياسه لمعرفة ما شوهد من مكان معيّن."
+        },
+        {
+          "heading": "حدود التوقّع",
+          "text": "يقدّر التوقّع وقت الذروة. ويتوقف عدد الشهب التي يراها الراصد أيضًا على ظروف الرصد. يكفي للصف تسجيل الساعة والمدة وحالة السماء عمومًا. حافظوا على خصوصية أماكنكم."
+        }
+      ]
+    },
+    "ru": {
+      "title": "В обзоре неба НАСА на декабрь 2026 года пик Геминид приходится на ночь с 13 на 14 декабря",
+      "intro": "В ежемесячном обзоре НАСА указан ожидаемый пик метеорного потока Геминиды. На этом примере класс может научиться отличать астрономический прогноз от результатов наблюдения.",
+      "sections": [
+        {
+          "heading": "Две даты одной ночи",
+          "text": "Обзор серии What’s Up вышел на научном сайте НАСА 1 декабря 2026 года. В перечне событий стоят два соседних числа, поскольку ожидаемый период максимума захватывает полночь. Дата выхода обзора указана отдельно от даты явления."
+        },
+        {
+          "heading": "Шкала времени на уроке",
+          "text": "Нарисуйте шкалу с отметкой полуночи и обозначьте два воображаемых наблюдения с интервалом в двадцать минут. Объясните, как одно событие продолжается при смене даты. В отдельной таблице запишите прогноз и то, что нужно измерить, чтобы выяснить, что было видно из определённого места."
+        },
+        {
+          "heading": "Что можно узнать из обзора",
+          "text": "Прогноз даёт примерное время пика. Число видимых метеоров зависит и от условий наблюдения. Для школьного журнала достаточно времени, длительности и общего состояния неба. Личные координаты оставьте при себе."
+        }
+      ]
+    }
   }
 }
