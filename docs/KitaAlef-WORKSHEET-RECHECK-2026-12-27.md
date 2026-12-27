@@ -1,0 +1,21 @@
+# Worksheet coverage recheck · December 27, 2026 at 11:13 UTC
+
+[Live verification receipts](../content/completion/worksheet-grade-six-recheck-dec27.json) · [Counts and curriculum assessment](../content/completion/worksheet-eligible-status.json) · [Previous release and inspection list](../content/completion/preschool-listening-dec27-live.json)
+
+**Zero eligible coverage gaps.** The [coverage API](https://kitaalef.com/api/learning/worksheet-coverage) and [worksheet sitemap](https://kitaalef.com/sitemaps/worksheets.xml) still agree. No new worksheets were needed.
+
+Render deployment `dep-dcoe0hm1egvs73bfjimg` and the [production progress endpoint](https://kitaalef.com/api/editorial/progress) identify release `021d4eb0ce959aa37ff254f7df5938f454d2b825`. Both branches started at `a368802b`, which adds evidence and documentation to that release. [PR 724](https://github.com/oraskdev/eshkol/pull/724) conflicts with the current branch. Its seven worksheet and three lesson URLs are absent from the published inventory. The PR remains open for separate editorial and conflict review.
+
+## Counts and acceptance
+
+- The live inventory contains 7,081 standalone worksheets. The audit used only the 621 eligible subject and cohort pairs in `age-matched-source-v1`. All 2,484 named difficulty cells have at least ten distinct URLs. All 621 sets formed by combining the four difficulties equal their corresponding all-level sets. The 2,150 unmapped combinations remain in `curriculumReviewByBand`.
+- Independent expansion found 7,069 eligible URLs across 26,050 pair memberships. The other twelve standalone URLs remain excluded. The stricter recount matched the [same-release local PDF audit](../content/completion/worksheet-print-audit-dec27.json) using 6,528 eligible static worksheets without relying on general preschool labels or dynamic-only items. Minimum counts for both levels and unions were ten.
+- Grade 6 road safety has ten age-matched worksheets spanning grades 4–6. All five filtered views showed the same ten unique links with correct stage anchors. The [lesson](https://kitaalef.com/learn/bike-lights-reflect) links to all ten and each links back. We checked 40 tasks against expected responses, including controlled comparisons, overlapping sets, equipment faults and low visibility. The [NHTSA guidance](https://www.nhtsa.gov/road-safety/bicycle-safety) still matches the cited source digest. The equipment guidance is distinct from the grade assignment.
+- Fresh protected downloads covered the ten bicycle sheets, three preschool sheets and one previously corrected footer. All 14 first-page previews and 28 PDF footer QR codes matched their public pages. Anonymous action and file requests returned 401, other-account file requests returned 403 and authorized downloads returned 200 with no-store. Private routes stayed noindex.
+- The bicycle and preschool listening journeys passed at 320, 390, 430, 768 and 1,440 pixels, including retry, keyboard zoom and focus return. Both installed-app journeys passed at 420 pixels. Automated accessibility checks found no violations in the sample. Icon labels and contrast require manual review. Physical printing, full assistive technology testing and historical item-level acceptance remain open.
+
+## Discovery and search
+
+The homepage counts matched the catalogs with 2,104 lessons, 7,081 worksheets, 2,260 magazine entries, 400 coloring pages and 60 games. The index and all 15 child sitemaps passed. The 45 previously checked detail pages, homepage and eleven bicycle pages passed discovery checks. Bicycle pages retained December 22 or 23 dates. The 1,044 previously audited December 23 dates were unchanged. Filter views remained noindex.
+
+The last available Google inspection summary at 04:00 UTC reported 7,010 of 12,938 URLs indexed before this deployment. At 10:49 UTC the release crawler verified 13,035 canonicals, IndexNow reported 35 submissions and Search Console reported nine sitemap resubmissions. These are the prior release receipts. No additional submissions were triggered. Bing Webmaster reporting remains unconfigured in the verification environment. Keep all 2,244 unresolved public paths in the existing capped inspection workflow and preserve editorial holds. URL-specific indexing and traffic remain unconfirmed.

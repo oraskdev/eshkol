@@ -4112,5 +4112,14 @@
     "exactAgeReview": 0,
     "printAudit": "content/completion/worksheet-print-audit-dec27.json",
     "pendingInspectionFile": "content/completion/preschool-listening-dec27-live.json#activeInspectionPaths"
+  },
+  "worksheetCoverageRecheck": {
+    "checkedAt": "2026-12-27T11:13:28.598857+00:00",
+    "release": "021d4eb0ce959aa37ff254f7df5938f454d2b825",
+    "report": "docs/KitaAlef-WORKSHEET-RECHECK-2026-12-27.md",
+    "evidence": "content/completion/worksheet-grade-six-recheck-dec27.json",
+    "unresolvedURLs": "content/completion/preschool-listening-dec27-live.json#activeInspectionPaths",
+    "pendingCount": 2244,
+    "pendingPullRequest": 724
   }
 }
