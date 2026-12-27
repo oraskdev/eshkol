@@ -3294,7 +3294,8 @@
         "heading": "אותו אוסף, שתי תערוכות",
         "text": "כתבו על שישה כרטיסים שמות של חפצים בתיק. בחרו שלושה לתערוכה על תיקונים ושלושה לתערוכה על צבע. בחרו לפחות חפץ אחד פעמיים. כתבו ליד חפץ משותף שתי תוויות שונות והסבירו איזה פרט נעלם בכל גרסה."
       }
-    ]
+    ],
+    "verifiedFullSyndication": true
   },
   {
     "source": "press-news-berkeley-edu",
@@ -3605,6 +3606,112 @@
       {
         "heading": "שאלה למנחה",
         "text": "חלקו דף לשתי עמודות. בראשונה רשמו משימה שאפשר לבצע בכיתה, כמו השוואת שני חתכי קרקעית. בשנייה כתבו איזה מידע צריך לבקש מצוות המחקר כדי לפרש אותם. התחילו ביחידות העומק ובמרחק שבין נקודות המדידה."
+      }
+    ]
+  },
+  {
+    "source": "press-khanacademy-blog",
+    "url": "https://blog.khanacademy.org/innovating-without-cutting-corners-when-new-kinds-of-assessment-still-have-to-meet-the-standard/",
+    "sourceTitle": "Innovating Without Cutting Corners: When New Kinds of Assessment Still Have to Meet the Standard",
+    "announcedAt": "2026-12-22T20:34:47.000Z",
+    "markers": [
+      "Author: Kristen DiCerbo, Khan Acade",
+      "A trustworthy assessment makes thre",
+      "A new assessment like Explain Your",
+      "The early results show why that mat",
+      "That is why we are asking a second"
+    ],
+    "verifiedParagraphHashes": [
+      "cb3e9b01eddbfeeb1c323e9be7ba588274baf654b2c66a77518945c87dcede98",
+      "d0bf7bbe4be10e53d9e26f9941bd623792a659e99b95b18e973a803451a315ad",
+      "536b23e2884503e3d1ad2a99e4ecfc4bc4f2307dbfda52247a5533d8869d37fd",
+      "c5f1a6b67283a61665d27437f0151a3ba9c7b557d562b6d840f5a7562dcae1a2",
+      "b08ad1f76361315f6e6d89b7ad8eb7feb27f24fac5179902a6b5118f6b652218"
+    ],
+    "slug": "khan-explanation-assessment",
+    "eventDate": null,
+    "sourceScope": "דיווח המבוסס על הפרסום המקורי המקושר. הפעילות לכיתה נכתבה במערכת כיתה א׳.",
+    "resource": "fair-test",
+    "title": "באקדמיית חאן בוחנים מה מתגלה כשמבקשים הסבר נוסף לתשובה במתמטיקה",
+    "intro": "תשובה ראשונה אינה תמיד מספיקה כדי להבין איך תלמיד חושב. ברשומה מ־22 בדצמבר מציגה קריסטן דיצ׳רבו מאקדמיית חאן שאלה למפתחי הערכה בשיחה עם בינה מלאכותית. מה יוכל המורה לעשות עם המידע שיתקבל?",
+    "sections": [
+      {
+        "heading": "מה קרה בשתי שאלות",
+        "text": "בנתונים מוקדמים שהביאה דיצ׳רבו, כ־20% מהמשיבים לפריט באלגברה ו־36.1% מהמשיבים לפריט בגאומטריה הפגינו הבנה בסוף השיחה שלא נראתה בתשובה הראשונה. כל שיעור מתייחס לשאלה מסוימת. הנתונים לבדם אינם מגלים אם השיחה לימדה רעיון חדש או אפשרה להסביר ידע קיים."
+      },
+      {
+        "heading": "נסו לשאול בלי לגלות את הדרך",
+        "text": "תלמידה כתבה שחצי ושתי רביעיות שווים. אפשר לשאול איך תוכיח זאת בציור. אם ציירה שני מלבנים בגדלים שונים, שאלו מה צריך להישאר קבוע להשוואת השטחים הצבועים. בדקו אם שמרה על אותו שטח לשלם לפני שתחליטו מה לתרגל."
+      }
+    ]
+  },
+  {
+    "source": "press-americanfolkloresociety-org",
+    "url": "https://americanfolkloresociety.org/start-planning-2027-annual-meeting/",
+    "sourceTitle": "Start Planning Now to Participate in the 2027 Annual Meeting",
+    "announcedAt": "2026-12-22T14:45:08.000Z",
+    "markers": [
+      "News Start Planning Now to Particip",
+      "Please consider the theme of the co",
+      "The window for submitting proposals"
+    ],
+    "verifiedParagraphHashes": [
+      "b11303e7992c713b4ff7acae5012e6af2344280cafdac8451b034ec43a88042b",
+      "7556b3fd5171565bf69c80b4122173200672838440146908143038d07aa9299e",
+      "e095fd9a9517aba99c080a23f1f4d3964d62cc32dac10e7323f616a64f93c46f"
+    ],
+    "slug": "folklore-oral-history-proposal",
+    "eventDate": "2027-03-01",
+    "sourceScope": "דיווח המבוסס על הפרסום המקורי המקושר. הפעילות לכיתה נכתבה במערכת כיתה א׳.",
+    "resource": "history-primary-vs-secondary-sources",
+    "title": "חוקרי פולקלור והיסטוריה שבעל פה מתכננים מפגש משותף בשיקגו",
+    "intro": "האם הצעה לתערוכה צריכה להתאים לנושא הכנס? האגודה האמריקאית לפולקלור הבהירה ב־22 בדצמבר כיצד היא מתייחסת לנושא שבחרה למפגש המשותף עם האגודה להיסטוריה שבעל פה.",
+    "sections": [
+      {
+        "heading": "מה לבחירה ומה נקבע מראש",
+        "text": "המפגש מתוכנן לשיקגו ב־3 עד 6 בנובמבר 2027. הנושא עוסק בין השאר בסיפורים ובמסורות חיות. לפי המארגנים, הקשר אליו נתון לבחירה ואינו משפיע על הקבלה. אפשר להציע בין השאר כרזה, סדנה או תערוכה. המועד האחרון שנמסר הוא 1 במרץ 2027 בשעה 23:59 לפי שעון מזרח ארצות הברית."
+      },
+      {
+        "heading": "מזיכרון לכרזה",
+        "text": "דמיינו שארוחה קהילתית עברה מהחצר לאולם. כתבו שאלה פתוחה על השינוי ותארו איזה פרט אפשר לבדוק בהזמנה מודפסת. ההזמנה יכולה להעיד היכן תוכנן האירוע. כדי להבין איך הרגיש המעבר אפשר לשאול מה השתנה במפגש בין המשתתפים. השתמשו בדוגמה בדיונית ללא פרטים אישיים."
+      }
+    ]
+  },
+  {
+    "source": "press-hechingerreport-org",
+    "url": "https://hechingerreport.org/college-closure-tracker/",
+    "sourceTitle": "College Closure Tracker",
+    "announcedAt": "2026-12-23T16:23:01.000Z",
+    "markers": [
+      "The Hechinger Report created this p",
+      "Data as of December 15, 2026.",
+      "A note on enrollment data. We use t",
+      "Our tracker displays institution cl",
+      "Our tracker includes ITT Technical",
+      "Each week our editors review new an"
+    ],
+    "verifiedParagraphHashes": [
+      "d7823f91d27b3779619b6f47b881029e1d10c03655003e892a5ab7717aef32b0",
+      "565ad4ab2aa8ea3aa2f8078bc02475176fb93be64a81ed4043ff2dddb422ad17",
+      "b20fdf23b8fd008e2f0a0524ee8794b5b2598b9da29602894fd5dcda6ad1d726",
+      "449e2f53220dcc1b60f53708972fd65c66fee62a11268de8921095fe04df35d6",
+      "30cc156ae22bf9b9e0e70b0602b722221fa70efa1afb9e4003ad1fad6475d18f",
+      "549787b202869d05274a9399b9dadd9f9a42cbd34cd88a78987bd8d3e0b595ce"
+    ],
+    "slug": "hechinger-institution-campus-count",
+    "eventDate": null,
+    "sourceScope": "דיווח המבוסס על הפרסום המקורי המקושר. הפעילות לכיתה נכתבה במערכת כיתה א׳.",
+    "resource": "source-reading",
+    "title": "איך סופרים מוסד עם כמה קמפוסים במעקב אחר סגירת מכללות בארצות הברית",
+    "intro": "האם סגירת שלושה סניפים היא שלוש סגירות של מכללות? בפרסום מ־23 בדצמבר מסבירה מערכת הצ׳ינגר ריפורט את כללי הספירה במאגר שהיא מנהלת. הנתונים בעמוד מסומנים כנכונים ל־15 בדצמבר.",
+    "sections": [
+      {
+        "heading": "מה מופיע בשורה אחת",
+        "text": "המערכת בודקת מדי שבוע נתונים ממקורות פדרליים. היא מונה סגירה של מוסד שלם ומוציאה מהספירה סגירה נפרדת של סניף. אם קמפוס נסגר ובהמשך נסגר המוסד כולו, הסגירה נספרת פעם אחת. בשדה מספר הלומדים משאירים תא ריק כאשר אי אפשר לאמת את הנתון."
+      },
+      {
+        "heading": "בנו טבלה עם שתי יחידות ספירה",
+        "text": "במקרה דמיוני נסגרו בינואר שני סניפים של מכללה וביוני נסגר האתר האחרון והמכללה הפסיקה לפעול. בטבלת אתרים רשמו שלוש סגירות. בטבלת מוסדות רשמו אחת ביוני. אם מספר הלומדים חסר, הסבירו מדוע הצבת אפס תיצור טענה שאין לה ראיה."
       }
     ]
   }

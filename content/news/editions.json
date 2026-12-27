@@ -4774,5 +4774,143 @@
         }
       ]
     }
+  },
+  "khan-explanation-assessment": {
+    "digest": "1b8626adc23dff25bfeef8a0380a5acf954791ebd190abbdda21b6844fe44507",
+    "revised": "2026-12-27",
+    "en": {
+      "title": "Khan Academy asks what a follow-up question reveals in maths",
+      "intro": "A first answer can leave a student’s reasoning hidden. In a December 22 post, Khan Academy’s Kristen DiCerbo asks what a teacher can do with information from a conversation with AI.",
+      "sections": [
+        {
+          "heading": "What changed on two items",
+          "text": "In early figures cited by DiCerbo, about 20% of respondents on one algebra item and 36.1% on one geometry item showed understanding by the end of the conversation that was absent from their first reply. Each figure concerns a particular question. The numbers alone cannot tell whether students learned a new idea or found a way to express existing knowledge."
+        },
+        {
+          "heading": "Ask without supplying the method",
+          "text": "A student writes that one half equals two quarters. Ask for a drawing to support the claim. If the rectangles differ in size, ask what must stay constant to compare shaded areas. Check whether the wholes have equal area before choosing the next exercise."
+        }
+      ]
+    },
+    "ar": {
+      "title": "أكاديمية خان تسأل ماذا يكشف سؤال متابعة في الرياضيات",
+      "intro": "قد لا تظهر طريقة التفكير في الإجابة الأولى. في تدوينة يوم 22 ديسمبر تسأل كريستن ديتشيربو من أكاديمية خان كيف يمكن للمعلم استخدام ما يظهر في حوار مع الذكاء الاصطناعي.",
+      "sections": [
+        {
+          "heading": "ماذا تغير في سؤالين؟",
+          "text": "بحسب نتائج أولية أوردتها الكاتبة أظهر نحو 20٪ من المجيبين عن سؤال في الجبر و36.1٪ عن سؤال في الهندسة فهما في نهاية الحوار لم يظهر في الرد الأول. تخص كل نسبة سؤالا بعينه. لا تكفي الأرقام لمعرفة إن كان الطلبة تعلموا فكرة جديدة أم استطاعوا التعبير عن معرفة سابقة."
+        },
+        {
+          "heading": "اسأل دون تقديم الطريقة",
+          "text": "كتبت طالبة أن النصف يساوي ربعين. اطلب منها توضيح ذلك بالرسم. إذا اختلف حجم المستطيلين فاسأل عما يجب تثبيته لمقارنة المساحتين الملونتين. تحقق من تساوي مساحة الكل في الرسمين قبل اختيار التمرين التالي."
+        }
+      ]
+    },
+    "ru": {
+      "title": "В Академии Хана изучают, что даёт уточняющий вопрос по математике",
+      "intro": "Первый ответ может скрывать ход мысли ученика. В записи от 22 декабря Кристен ДиЧербо из Академии Хана спрашивает, как учителю использовать сведения из разговора с ИИ.",
+      "sections": [
+        {
+          "heading": "Что изменилось в двух заданиях",
+          "text": "По приведённым автором предварительным данным, около 20% отвечавших на один вопрос по алгебре и 36,1% отвечавших на один вопрос по геометрии к концу разговора показали понимание, которого не было видно в первом ответе. Каждое число относится к отдельному заданию. По ним нельзя определить, усвоили ли ученики новую идею или смогли объяснить уже известное."
+        },
+        {
+          "heading": "Спросите, не подсказывая способ",
+          "text": "Ученица написала, что половина равна двум четвертям. Попросите показать это на рисунке. Если прямоугольники разного размера, спросите, что нужно сохранить для сравнения закрашенных площадей. Проверьте равенство площадей целых фигур перед выбором следующего задания."
+        }
+      ]
+    }
+  },
+  "folklore-oral-history-proposal": {
+    "digest": "6cdd2c0e63ff96a2879b2ec2a690eee4bbb336ee344050cc6560b427e08e6e75",
+    "revised": "2026-12-27",
+    "en": {
+      "title": "Folklore and oral history societies plan a joint Chicago meeting",
+      "intro": "Must an exhibition proposal fit the conference theme? In a December 22 announcement the American Folklore Society explained how it will treat the theme of its joint meeting with the Oral History Association.",
+      "sections": [
+        {
+          "heading": "Choices and deadlines",
+          "text": "The meeting is scheduled for November 3 to 6, 2027, in Chicago. The theme touches on stories and living traditions. Organizers say following it is optional and has no bearing on acceptance. Formats include posters, workshops and exhibits. The stated proposal deadline is March 1, 2027, at 11:59 pm US Eastern time."
+        },
+        {
+          "heading": "From memory to poster",
+          "text": "Imagine a community meal moved from a courtyard to a hall. Write an open question about the change and identify a detail a printed invitation could establish. It can show the planned venue. To explore the experience, ask how the move changed the way people met. Use a fictional example without personal details."
+        }
+      ]
+    },
+    "ar": {
+      "title": "جمعيتا الفولكلور والتاريخ الشفهي تخططان للقاء مشترك في شيكاغو",
+      "intro": "هل يجب أن يطابق مقترح المعرض موضوع المؤتمر؟ أوضحت جمعية الفولكلور الأمريكية في 22 ديسمبر موقفها من موضوع اللقاء المشترك مع جمعية التاريخ الشفهي.",
+      "sections": [
+        {
+          "heading": "الخيارات والمواعيد",
+          "text": "من المقرر عقد اللقاء في شيكاغو من 3 إلى 6 نوفمبر 2027. يتناول الموضوع القصص والتقاليد الحية. يقول المنظمون إن الالتزام به اختياري ولا يؤثر في القبول. تشمل الصيغ الملصقات والورش والمعارض. آخر موعد معلن للمقترحات هو الأول من مارس 2027 الساعة 11:59 مساء بتوقيت شرق الولايات المتحدة."
+        },
+        {
+          "heading": "من الذاكرة إلى الملصق",
+          "text": "تخيّل انتقال وجبة جماعية من فناء إلى قاعة. اكتب سؤالا مفتوحا عن التغيير وحدد معلومة يمكن إثباتها بدعوة مطبوعة. قد تبيّن الدعوة المكان المخطط له. ولفهم التجربة اسأل كيف تغير تلاقي الناس بعد الانتقال. استخدم مثالا خياليا بلا تفاصيل شخصية."
+        }
+      ]
+    },
+    "ru": {
+      "title": "Общества фольклора и устной истории планируют общую встречу в Чикаго",
+      "intro": "Обязана ли заявка на выставку соответствовать теме конференции? 22 декабря Американское фольклорное общество пояснило роль темы совместной встречи с Ассоциацией устной истории.",
+      "sections": [
+        {
+          "heading": "Что можно выбрать и когда подать заявку",
+          "text": "Встреча намечена на 3–6 ноября 2027 года в Чикаго. Тема охватывает рассказы и живые традиции. По словам организаторов, следовать ей можно по желанию, и на отбор это не влияет. Среди форматов есть плакаты, мастерские и выставки. Срок подачи заявок истекает 1 марта 2027 года в 23:59 по восточному времени США."
+        },
+        {
+          "heading": "От воспоминания к плакату",
+          "text": "Представьте, что общий ужин перенесли из двора в зал. Составьте открытый вопрос о перемене и укажите, что можно выяснить из печатного приглашения. Оно покажет запланированное место. Чтобы узнать о впечатлениях, спросите, как переезд изменил общение гостей. Используйте вымышленный пример без личных данных."
+        }
+      ]
+    }
+  },
+  "hechinger-institution-campus-count": {
+    "digest": "905ac9465e35405e76cf0b67a188353217f93fa703646b9c4a864068bdcc3a46",
+    "revised": "2026-12-27",
+    "en": {
+      "title": "How a US college closure tracker counts an institution with several campuses",
+      "intro": "Do three branch closures mean three colleges closed? In a December 23 publication The Hechinger Report explains the counting rules for its tracker. The page dates its data to December 15.",
+      "sections": [
+        {
+          "heading": "What makes one record",
+          "text": "The newsroom checks federal data weekly. It counts institutional closures and excludes a branch closing on its own. If a campus closes and the whole institution later shuts down, the tracker counts one closure. An enrollment field stays blank when the number cannot be verified."
+        },
+        {
+          "heading": "Build two tables with different units",
+          "text": "Imagine two branches of one college close in January. In June the last site closes and the college ceases operations. Record three closures in a table of sites and one in June in a table of institutions. If enrollment is unknown, explain why entering zero would make an unsupported claim."
+        }
+      ]
+    },
+    "ar": {
+      "title": "كيف يحسب سجل إغلاق الكليات الأمريكية مؤسسة لها عدة فروع؟",
+      "intro": "هل يعني إغلاق ثلاثة فروع إغلاق ثلاث كليات؟ في منشور يوم 23 ديسمبر شرح موقع هيتشينغر ريبورت قواعد العد في سجله. يبيّن الموقع أن البيانات تعود إلى 15 ديسمبر.",
+      "sections": [
+        {
+          "heading": "ما الذي يمثله سجل واحد؟",
+          "text": "يتحقق فريق التحرير أسبوعيا من البيانات الفدرالية. يحسب إغلاق المؤسسة ويستبعد إغلاق فرع منفرد. إذا أغلق فرع ثم أغلقت المؤسسة بأكملها لاحقا يسجل إغلاقا واحدا. تظل خانة عدد الدارسين فارغة إذا تعذر التحقق من العدد."
+        },
+        {
+          "heading": "جدولان بوحدتين مختلفتين",
+          "text": "تخيّل إغلاق فرعين لكلية واحدة في يناير. في يونيو أغلق الموقع الأخير وتوقفت الكلية عن العمل. سجّل ثلاثة إغلاقات في جدول المواقع وإغلاقا واحدا في يونيو في جدول المؤسسات. إذا غاب عدد الدارسين فاشرح لماذا يُعد إدخال الصفر ادعاء بلا دليل."
+        }
+      ]
+    },
+    "ru": {
+      "title": "Как в США учитывают закрытие колледжа с несколькими кампусами",
+      "intro": "Означает ли закрытие трёх филиалов, что закрылись три колледжа? В публикации от 23 декабря редакция The Hechinger Report объясняет правила своего реестра. Данные на странице датированы 15 декабря.",
+      "sections": [
+        {
+          "heading": "Что означает одна запись",
+          "text": "Редакция еженедельно проверяет федеральные данные. Она учитывает закрытие учреждения целиком и исключает отдельное закрытие филиала. Если сначала закрывается кампус, а позже и всё учреждение, в реестре будет одно закрытие. Поле численности студентов оставляют пустым, если число проверить не удалось."
+        },
+        {
+          "heading": "Две таблицы с разными единицами",
+          "text": "Представьте, что в январе у колледжа закрылись два филиала. В июне закрылся последний корпус и колледж прекратил работу. В таблице объектов запишите три закрытия, в таблице учреждений одно в июне. Если число студентов неизвестно, объясните, почему запись нуля была бы бездоказательной."
+        }
+      ]
+    }
   }
 }
