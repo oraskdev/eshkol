@@ -1,5 +1,7 @@
 # KitaAlef · Production, content and SEO acceptance
 
+[December 27 · Library schedules and daily translation workload](KitaAlef-STUDY-WINDOW-2026-12-27.md) · [Production evidence](../content/completion/study-window-dec27-live.json)
+
 [December 27 at 15:17 UTC · Worksheet recheck on 1067186b](KitaAlef-WORKSHEET-SCIENCE-34-2026-12-27.md) · [Receipts for 2,484 cells and 621 unions](../content/completion/worksheet-1067186b-live.json)
 
 [December 27 · Counting credentials and reviewing translations by language](KitaAlef-CREDENTIAL-LAB-2026-12-27.md) · [Production evidence](../content/completion/credential-lab-dec27-live.json)
