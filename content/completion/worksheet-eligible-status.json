@@ -1,9 +1,9 @@
 {
-  "checkedUTC": "2026-12-27T02:59:25.439948+00:00",
+  "checkedUTC": "2026-12-27T04:21:31.745233+00:00",
   "origin": "https://kitaalef.com",
   "policy": "age-matched-source-v1",
   "target": 10,
-  "uniqueWorksheets": 7042,
+  "uniqueWorksheets": 7052,
   "total": 2484,
   "passed": 2484,
   "below": 0,
@@ -15749,25 +15749,25 @@
       "גן 2–3",
       "שפה וסיפור",
       "בסיס",
-      10
+      20
     ],
     [
       "גן 2–3",
       "שפה וסיפור",
       "ביניים",
-      10
+      20
     ],
     [
       "גן 2–3",
       "שפה וסיפור",
       "יישום",
-      13
+      23
     ],
     [
       "גן 2–3",
       "שפה וסיפור",
       "העמקה",
-      10
+      20
     ]
   ],
   "allLevelsFields": [
@@ -18879,7 +18879,7 @@
     [
       "גן 2–3",
       "שפה וסיפור",
-      13
+      23
     ]
   ],
   "curriculumReviewByBand": {
@@ -21068,7 +21068,7 @@
       "תנ״ך וקריאה צמודה"
     ]
   },
-  "release": "60fb0b13827d212376a9f3321cfb9db44c25c457",
+  "release": "2acdccbe71885e7c4f6d40fcfe86edbb6430ccaf",
   "missingLevelPlacements": 0,
   "reviewOnlyCount": 2150
 }

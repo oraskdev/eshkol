@@ -1,5 +1,10 @@
 # KitaAlef · Production, content and SEO acceptance
 
+[December 27 · Ages 2–3 oral storytelling](KitaAlef-PRESCHOOL-STORIES-23-2026-12-27.md) · [Live evidence](../content/completion/preschool-stories-23-dec27-live.json) · [Coverage](../content/completion/worksheet-eligible-status.json)
+
+Ten exact-age storytelling worksheets per level. All 2,484 official cells and 621 URL unions pass. Excluding general preschool labels leaves 12 cells below ten. Carry 2,147 public paths for inspection.
+
+
 [December 27 · Ages 3–4 oral storytelling](KitaAlef-PRESCHOOL-STORIES-34-2026-12-27.md) · [Live evidence](../content/completion/preschool-stories-34-dec27-live.json) · [Coverage](../content/completion/worksheet-eligible-status.json)
 
 Ten exact-age storytelling worksheets per level. All 2,484 official cells and 621 URL unions pass. Excluding general preschool labels leaves 16 cells below ten. Carry 2,134 public paths for inspection.
