@@ -1,5 +1,10 @@
 # KitaAlef · Production, content and SEO acceptance
 
+[December 27 · Ten education reports and three completed archives](KitaAlef-NEWS-2026-12-27.md) · [Live receipts](../content/completion/dec27-news-live.json)
+
+December 27 reached ten distinct education reports and 40 editions in Jerusalem. All four catalogs have 84 reports. Three older stories gained nine translations without changing publication dates. Al-Qasemi returned HTTP 403 when Render requested its robots.txt file. Three unpublished stories remain subject to fresh verification. Healthy education feeds at last check numbered 99 of 137. All 65 discovery paths and all 15 child sitemaps passed. IndexNow acknowledged the 40 new URLs with HTTP 200. The nine Search Console sitemap submissions on December 26 at 10:45 UTC and the December 27 04:00 UTC inspection snapshot of 7,010 indexed among 12,938 predate this release. No individual Google or Bing indexing or traffic evidence for this batch. Local Bing Webmaster reporting is unconfigured. The GA4 property read returned api-disabled.
+
+
 [December 27 · Ages 2–3 oral storytelling](KitaAlef-PRESCHOOL-STORIES-23-2026-12-27.md) · [Live evidence](../content/completion/preschool-stories-23-dec27-live.json) · [Coverage](../content/completion/worksheet-eligible-status.json)
 
 Ten exact-age storytelling worksheets per level. All 2,484 official cells and 621 URL unions pass. Excluding general preschool labels leaves 12 cells below ten. Carry 2,147 public paths for inspection.

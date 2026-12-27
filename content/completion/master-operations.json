@@ -1,7 +1,7 @@
 {
   "specification": "Master Completion, Growth Intelligence & Autonomous Operations, sections 1–26",
-  "verifiedAt": "2026-12-27T04:22:35.667434+00:00",
-  "verifiedRelease": "2acdccbe71885e7c4f6d40fcfe86edbb6430ccaf",
+  "verifiedAt": "2026-12-27T06:42:59.623487+00:00",
+  "verifiedRelease": "8c36247254432384dce0c2fb72239d3bfcf7b8b0",
   "worksheetsAutomation": "Automation_e58f29f628588191a7618304ed85e1d5",
   "growthAutomation": "Automation_129a876ce01081918ed3114a92204970",
   "terms": "Coverage pairs without age-matched primary evidence are tracked separately. Public URLs, distinct worked prompts, explanation sections, computer capabilities and provider index membership are different measurements.",
@@ -12,12 +12,12 @@
       "target": "Both active branches, PR 84 and subsequent approved PRs",
       "verifiedProductionCount": null,
       "remaining": "Future independent authoring may create new pending changes",
-      "qualityVerification": "Reconciled #719 and live e974195. Regular merge #720 reached both branches and production. No open daily-news55 PR.",
+      "qualityVerification": "PRs 748 and 749 merged normally and reached production and handoff. No daily-news55 PR. Preserved owner PR 724.",
       "dependencies": "GitHub and Render deployment receipts",
       "status": "verified_release",
-      "productionEvidence": "content/completion/tour-budget-dec22-live.json",
+      "productionEvidence": "content/completion/dec27-news-live.json",
       "nextAction": "Review ancestry, preserve publisher changes and merge tested work.",
-      "lastCheckedAt": "2026-12-22T06:53:18.880864+00:00"
+      "lastCheckedAt": "2026-12-27T06:42:59.623487+00:00"
     },
     {
       "section": "2",
@@ -364,12 +364,12 @@
       "target": "Independent verified discovery, publishing, corrections and retractions",
       "verifiedProductionCount": null,
       "remaining": "Verify sustained news publication, correction and retraction runs, source review holds and provider receipts.",
-      "qualityVerification": "Ten reports were already live in each of four languages on December 22. No translation gaps. No publication dates changed. The existing crawler verified 11,819 canonicals at 06:51:25 UTC. IndexNow returned HTTP 200 for all four activities and all four catalogs at 06:51:27 UTC. Google and Bing indexing remain unconfirmed. Original sources, bylines, links, 30 images, four feeds and 48-hour membership passed.",
+      "qualityVerification": "December 27 reached ten distinct education reports and 40 editions in Jerusalem. All four catalogs have 84 reports. Three older stories gained nine translations without changing publication dates. Al-Qasemi returned HTTP 403 when Render requested its robots.txt file. Three unpublished stories remain subject to fresh verification. Healthy education feeds at last check numbered 99 of 137.",
       "dependencies": "Official sources and Render scheduler",
       "status": "in_progress",
-      "productionEvidence": "content/completion/tour-budget-dec22-live.json",
-      "nextAction": "Recheck all five holds, the ten December 23 leads and any missing translations before publication.",
-      "lastCheckedAt": "2026-12-22T06:53:18.880864+00:00",
+      "productionEvidence": "content/completion/dec27-news-live.json",
+      "nextAction": "Carry 2,199 active paths through the existing capped URL Inspection workflow. Keep 20 withdrawn paths separate and exclude all 12 unpublished Al-Qasemi paths. Recheck publisher access and the seven-day window. Reconcile the four news catalogs, feeds and any daily-news55 PR before the next batch.",
+      "lastCheckedAt": "2026-12-27T06:42:59.623487+00:00",
       "newsHoldsEvidence": "content/completion/division-news-live.json",
       "newsHoldsVerification": "Verified a previously missed Library of Congress teaching article against the first-party feed. Five isolated holds grouped by four reasons without free text. Live privileged verification remains pending.",
       "draftChecksEvidence": "content/completion/primes-draft-live.json",
@@ -401,12 +401,12 @@
       "target": "824 research groups, 4739 phrases and ongoing canonical discovery",
       "verifiedProductionCount": null,
       "remaining": "Open until item-level acceptance",
-      "qualityVerification": "Checked 15 sitemaps and 1023 requested pages. Indexing unverified. All eight affected URLs returned 200 with matching canonicals. The existing crawler verified 11,819 canonicals at 06:51:25 UTC. IndexNow returned HTTP 200 for all four activities and all four catalogs at 06:51:27 UTC.",
+      "qualityVerification": "All 65 discovery paths and all 15 child sitemaps passed. IndexNow acknowledged the 40 new URLs with HTTP 200. The nine Search Console sitemap submissions on December 26 at 10:45 UTC and the December 27 04:00 UTC inspection snapshot of 7,010 indexed among 12,938 predate this release. No individual Google or Bing indexing or traffic evidence for this batch. Local Bing Webmaster reporting is unconfigured. The GA4 property read returned api-disabled.",
       "dependencies": "Crawl, keyword review, authorized providers",
       "status": "in_progress",
-      "productionEvidence": "content/completion/tour-budget-dec22-live.json",
+      "productionEvidence": "content/completion/dec27-news-live.json",
       "nextAction": "Review provider opportunity data when accessible and preserve canonical intent.",
-      "lastCheckedAt": "2026-12-22T06:53:18.880864+00:00",
+      "lastCheckedAt": "2026-12-27T06:42:59.623487+00:00",
       "lessonNavigationEvidence": "content/completion/sorting-links-live.json",
       "lessonNavigationCheck": "Matched by age, subject and language. Verified canonical links on ten live pages. Ranking and traffic outcomes remain unconfirmed.",
       "lastLessonCheck": "2026-12-12T14:28:51.605237+00:00",
@@ -421,12 +421,12 @@
       "target": 14,
       "verifiedProductionCount": 15,
       "remaining": "Search provider inspection receipts for individual URLs and review of remaining static revision dates.",
-      "qualityVerification": "Validated the index and 15 children. All 80 eligible 48-hour URLs matched. The four catalogs and four activities carry December 22 dates.",
+      "qualityVerification": "All 15 child maps and the index passed schema checks. 336 regular news URLs and 40 in the 48-hour sitemap.",
       "dependencies": "Root index and both provider properties",
       "status": "in_progress",
-      "productionEvidence": "content/completion/tour-budget-dec22-live.json",
+      "productionEvidence": "content/completion/dec27-news-live.json",
       "nextAction": "Attach verified modification metadata to changed static lessons and confirm provider read evidence when authorized.",
-      "lastCheckedAt": "2026-12-22T06:53:18.880864+00:00",
+      "lastCheckedAt": "2026-12-27T06:42:59.623487+00:00",
       "indexingHistoryEvidence": "content/completion/decimal-grids-live.json",
       "indexingHistoryVerification": "Stored Google snapshots separate indexed, inspected and unchecked URLs. Verified missing dates, empty history, stale totals, zero and unknown counts on an isolated database. Live privileged verification remains pending.",
       "inspectionSectionsEvidence": "content/completion/place-value-live.json",
@@ -672,25 +672,25 @@
     },
     "healthyNewsSources": {
       "target": 100,
-      "verifiedProductionCount": 102,
-      "remaining": 0,
-      "qualityVerification": "102 of 137 registered education feeds had a successful check in the last 48 hours.",
+      "verifiedProductionCount": 99,
+      "remaining": 1,
+      "qualityVerification": "99 of 137 registered education feeds had a successful check in the last 48 hours.",
       "dependencies": "Verified educational resources",
-      "status": "complete",
-      "productionEvidence": "content/completion/dec22-news-live.json",
+      "status": "in_progress",
+      "productionEvidence": "content/completion/dec27-news-live.json",
       "nextAction": "Verify current production and complete remaining educational scope",
-      "lastCheckedAt": "2026-12-21T23:42:06.401Z"
+      "lastCheckedAt": "2026-12-27T06:42:59.623487+00:00"
     },
     "publicPagesExcludingNews": {
       "target": 9600,
-      "verifiedProductionCount": 10942,
+      "verifiedProductionCount": 12045,
       "remaining": 0,
-      "qualityVerification": "Editorial acceptance count. Four new worksheets, two new lessons and one Grade 5 road safety catalog checked on production.",
+      "qualityVerification": "Production acceptanceCounts on December 27. Generated drafts excluded.",
       "dependencies": "Verified educational resources",
       "status": "met",
-      "productionEvidence": "content/completion/grade-five-road-safety-dec22-live.json",
+      "productionEvidence": "content/completion/dec27-news-live.json",
       "nextAction": "Verify current production and complete remaining educational scope",
-      "lastCheckedAt": "2026-12-22T08:36:57.372674+00:00"
+      "lastCheckedAt": "2026-12-27T06:42:59.623487+00:00"
     },
     "reviewedIntents": {
       "target": 824,
@@ -716,14 +716,14 @@
     },
     "workedExercises": {
       "target": 50000,
-      "verifiedProductionCount": 53538,
+      "verifiedProductionCount": 53539,
       "remaining": 0,
-      "qualityVerification": "49,293 bank questions and 4,245 other accepted exercises. Checked 24 new rate-change prompts, answers and worked solutions against independent exact arithmetic.",
+      "qualityVerification": "Production acceptanceCounts on December 27. Generated drafts excluded.",
       "dependencies": "Verified educational resources",
       "status": "met",
-      "productionEvidence": "content/completion/rate-change-dec20-live.json",
+      "productionEvidence": "content/completion/dec27-news-live.json",
       "nextAction": "Sample age fit, clarity and mathematical variety in each skill. Preserve the independent solver and repeat delivery checks on revision.",
-      "lastCheckedAt": "2026-12-20T20:59:28.687751+00:00"
+      "lastCheckedAt": "2026-12-27T06:42:59.623487+00:00"
     },
     "detailedExplanations": {
       "target": 1000,
@@ -748,7 +748,7 @@
       "lastCheckedAt": "2026-12-20T01:12:37.722955+00:00"
     }
   },
-  "deployment": "dep-dco8qg0m7kps7395c9f0",
+  "deployment": "dep-dcoaqc3bc2fs7385vqug",
   "automationReceipts": [
     {
       "id": "Automation_e58f29f628588191a7618304ed85e1d5",
@@ -1532,7 +1532,7 @@
   "blockers": {
     "xai": "Closed per owner 2026-12-08; not tracked.",
     "github_ci": "Resolved: GitHub Actions running and green on #194–#197.",
-    "news": "Ten reports were already live in each of four languages on December 22. No translation gaps. No publication dates changed. The existing crawler verified 11,819 canonicals at 06:51:25 UTC. IndexNow returned HTTP 200 for all four activities and all four catalogs at 06:51:27 UTC. Google and Bing indexing remain unconfirmed. December 15–21 reached 50/70 per language. Carry 20 withdrawn URLs and ten unpublished December 23 leads for review. The public feed health snapshot was 101. See content/completion/tour-budget-dec22-live.json.",
+    "news": "December 27 reached ten distinct education reports and 40 editions in Jerusalem. All four catalogs have 84 reports. Three older stories gained nine translations without changing publication dates. Al-Qasemi returned HTTP 403 when Render requested its robots.txt file. Three unpublished stories remain subject to fresh verification. Healthy education feeds at last check numbered 99 of 137.",
     "deploy_downtime": "Accepted by owner 2026-12-08: not an issue once building stops."
   },
   "preschoolScienceVerification": {
@@ -3057,7 +3057,7 @@
       "/en/stock-market-for-kids/charts",
       "/ru/stock-market-for-kids/charts"
     ],
-    "nextAction": "Carry 2147 activeInspectionPaths from content/completion/preschool-stories-23-dec27-live.json in the existing capped URL Inspection job. Preserve the 20 editorial holds. Submit only public canonical URLs."
+    "nextAction": "Carry 2,199 active paths through the existing capped URL Inspection workflow. Keep 20 withdrawn paths separate and exclude all 12 unpublished Al-Qasemi paths. Recheck publisher access and the seven-day window. Reconcile the four news catalogs, feeds and any daily-news55 PR before the next batch. See content/completion/dec27-news-live.json."
   },
   "pairLabVerification": {
     "verifiedAt": "2026-12-14T15:26:19.661567+00:00",
@@ -4180,5 +4180,13 @@
     "remainingCells": 0,
     "exactAgeReview": 12,
     "pendingInspectionFile": "content/completion/preschool-stories-23-dec27-live.json#activeInspectionPaths"
+  },
+  "dec27NewsVerification": {
+    "verifiedAt": "2026-12-27T06:42:59.623487+00:00",
+    "release": "8c36247254432384dce0c2fb72239d3bfcf7b8b0",
+    "report": "docs/KitaAlef-NEWS-2026-12-27.md",
+    "evidence": "content/completion/dec27-news-live.json",
+    "inspectionsPending": 2199,
+    "shortfall": 0
   }
 }
