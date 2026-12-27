@@ -3,6 +3,7 @@ import { measurementRevisions } from "@/lib/learning/measurement-revisions";
 import { isolateMath } from "@/lib/learning/math-direction";
 import { TourBudget } from "./TourBudget";
 import { VoiceLab } from "./VoiceLab";
+import { CredentialLab } from "./CredentialLab";
 import { AudienceLab } from "./AudienceLab";
 import { GrantLab } from "./GrantLab";
 import { MidnightLab } from "./MidnightLab";
@@ -217,6 +218,7 @@ export async function Story({
           </section>
         ))}
         {channel === "news" && slug === "boise-music-tour-budget" && <TourBudget locale={t.locale} />}
+        {channel === "news" && slug === "milwaukee-credentials-count" && editionsFor(original) && <CredentialLab locale={t.locale} />}
         {channel === "news" && slug === "marquette-views-users-sessions" && editionsFor(original) && <AudienceLab locale={t.locale} />}
         {channel === "news" && slug === "carolina-award-average-bound" && editionsFor(original) && <GrantLab locale={t.locale} />}
         {channel === "news" && slug === "skywatch-2026-12-13" && editionsFor(original) && <MidnightLab locale={t.locale} />}

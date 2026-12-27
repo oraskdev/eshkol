@@ -623,3 +623,25 @@ it("distinguishes originals without a translation record from stale editions wit
   expect(report.missingCopies).toBe(6);
   expect(report.articles.map(a => a.locale)).toEqual(["he","he"]);
 });
+
+it("links translation work to the oldest affected Jerusalem day and excludes drafts and today", async () => {
+  const row = story("milwaukee-credentials-count");
+  const publishedAt = new Date("2026-12-16T22:00Z");
+  await prisma.publication.createMany({ data: [
+    { ...row, publishedAt, slug: "initial-copy" },
+    { ...row, publishedAt: new Date("2026-12-19T16:00Z"), intro: "תיקון" },
+    { ...row, slug: "current-copy" },
+    { ...row, publishedAt, slug: "future-copy", status: "DRAFT" },
+  ] });
+  const report = await newsEditionReport(now);
+  expect(report.outstanding).toBe(6);
+  const html = renderToStaticMarkup(createElement(PreviousEditions, { report }));
+  expect(html.match(/לתרגום ראשוני 1 · להשוואה לאחר עדכון 1/g)).toHaveLength(3);
+  expect(html.match(/href="#news-editions-2026-12-17"/g)).toHaveLength(3);
+  expect(html).toContain('<summary id="news-editions-2026-12-17">');
+  expect(html).not.toContain("future-copy");
+  expect(html).not.toContain("current-copy");
+  expect(renderToStaticMarkup(createElement(PreviousEditions, {
+    report: await newsEditionReport(new Date("2027-01-01T12:00Z")),
+  }))).not.toContain("משימות תרגום לפי שפה");
+});

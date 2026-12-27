@@ -94,3 +94,11 @@ it("finds the audience activity only for the current article in each language", 
     expect(matchNews({...row,sections:[]},locale,term)).toBeNull();
   }
 });
+
+it("only links the counting exercise from a verified Milwaukee edition", () => {
+  const row = originals.find(x => x.slug === "milwaukee-credentials-count")!;
+  for (const [locale, term] of [["he","ספירה ללא כפילויות"],["en","avoiding double counting"],["ar","العد دون تكرار"],["ru","подсчёт без повторов"]] as const) {
+    expect(matchNews(row,locale,term)?.intro).toContain("·");
+    expect(matchNews({...row,sections:[]},locale,term)).toBeNull();
+  }
+});
