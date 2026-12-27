@@ -32,7 +32,7 @@ type Today = Awaited<ReturnType<typeof import("./news-edition-report").newsEditi
 // A date-only revision does not establish the order of two events on the same UTC day.
 function compareRevision(article: Today["articles"][number], checked: string, crawl: string | null) {
   const { updated, revised } = article;
-  const older = (at: string) => at < updated || (!!revised && at.slice(0, 10) < revised);
+  const older = (at: string) => at < updated || (!!revised && at < revised);
   if (older(checked)) return { group:"older", timing:"הבדיקה קדמה לעדכון המהדורה." } as const;
   if (crawl && older(crawl)) return { group:"older", timing:"הסריקה האחרונה קדמה לעדכון המהדורה." } as const;
   if (!crawl) return { group:"unknown", timing:"אין מועד סריקה שמור להשוואה." } as const;

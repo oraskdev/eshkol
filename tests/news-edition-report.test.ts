@@ -9,7 +9,7 @@ import { DeliveryLab } from "../src/components/editorial/DeliveryLab";
 import { PixelLab } from "../src/components/editorial/PixelLab";
 import { DiceLab } from "@/components/editorial/DiceLab";
 import { EnergyLab } from "@/components/editorial/EnergyLab";
-import { editionRevision } from "@/lib/editorial/news-editions";
+import { editionRevision, modifiedDate } from "@/lib/editorial/news-editions";
 import { newsInspections, editionInspections, editionTiming } from "../src/lib/growth/news-inspections";
 import { SITE } from "../src/lib/public-site";
 import { ShelfSample, censusStory } from "@/components/editorial/ShelfSample";
@@ -476,7 +476,9 @@ it("renders a complete seven-day booking example and the zero versus pending cas
 
 it("shows only current published activities with a matching receipt and keeps pending validation distinct", async () => {
   const slug = "york-documentation-study";
-  await prisma.publication.create({data: {...story(slug), updatedAt: now}});
+  // A receipt on December 20 cannot acknowledge the December 21 activity.
+  const now = new Date("2026-12-21T05:00:00Z");
+  await prisma.publication.create({data: {...story(slug), publishedAt: now, updatedAt: now}});
   const report = await newsEditionReport(now);
   const rows = activityEditions.filter(row => row.path.endsWith("/"+slug));
   const { activities } = newsReceipts(JSON.stringify([
@@ -578,6 +580,31 @@ it.each(LOCALES)("renders the grant threshold and both dated catalog links in %s
   expect(html).toContain(locale === "ru" ? "11 × 12,36 = 135,96" : "11 × 12.36 = 135.96");
   expect(html).toContain("141");
   for (const anchor of ["grant-lab", "midnight-lab"]) {
-    expect(activityEditions.find(item => item.locale === locale && item.anchor === anchor)?.date).toBe("2026-12-27");
+    expect(activityEditions.find(item => item.locale === locale && item.anchor === anchor)?.date)
+      .toBe(anchor === "grant-lab" ? "2026-12-27T07:33:01.109Z" : "2026-12-27");
   }
+});
+
+it("orders publication, lesson, provider acknowledgements and same-day corrections", async () => {
+  const slug = "carolina-award-average-bound";
+  const before = "2026-12-27T06:39:39.246Z";
+  const lesson = "2026-12-27T07:33:01.109Z";
+  const after = "2026-12-27T08:00:00.000Z";
+  const revised = editionRevision(slug, "2026-12-27");
+  expect(modifiedDate(new Date(before), revised)).toBe(lesson);
+  expect(modifiedDate(new Date(after), revised)).toBe(after);
+  expect(modifiedDate(new Date(before), "2026-12-27")).toBe(before);
+  const publishedAt = new Date(before);
+  await prisma.publication.create({data: {...story(slug), publishedAt, updatedAt: publishedAt}});
+  const report = await newsEditionReport(new Date(after));
+  expect(report.articles).toHaveLength(4);
+  for (const item of report.articles) {
+    expect(editionTiming(item, after, before)).toContain("הסריקה האחרונה קדמה");
+    expect(editionTiming(item, after, lesson)).toBeNull();
+  }
+  const render = (time: string) => renderToStaticMarkup(createElement(ActivitySubmissions, {
+    report, rows: activityEditions.map(row => ({...row, ack: {time, status: 200 as const}})),
+  }));
+  expect(render(before)).toContain("אישורי IndexNow 0 מתוך 4");
+  expect(render(after)).toContain("אישורי IndexNow 4 מתוך 4");
 });
