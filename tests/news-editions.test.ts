@@ -3,6 +3,7 @@ import { readFileSync } from "node:fs";
 import art from "../content/news/art/versions.json";
 import editions from "../content/news/editions.json";
 import originals from "../content/news/education-notices.json";
+import skywatch from "./fixtures/skywatch-december-2026.json";
 import { prisma } from "../src/lib/db";
 import { mapXML, xml } from "../src/lib/editorial/feeds";
 import { newsAuthor, newsCopy, publicationVariants, editionsFor } from "../src/lib/editorial/news-editions";
@@ -11,7 +12,7 @@ import { localePath } from "../src/lib/i18n/config";
 import { SITE } from "../src/lib/public-site";
 
 afterEach(() => vi.restoreAllMocks());
-const rows = originals.filter(row => Object.hasOwn(editions, row.slug));
+const rows = [...originals, skywatch].filter(row => Object.hasOwn(editions, row.slug));
 const when = new Date("2026-12-14T19:00:00Z");
 const batch = rows.map(r=>({...r,channel:"news",publishedAt:when,updatedAt:when}));
 
@@ -98,4 +99,16 @@ it("links all reviewed news editions in both directions and drops alternates on 
   const corrected = await (await mapXML("news", when)).text();
   expect(corrected).toContain("<loc>" + SITE + path + "</loc>");
   expect(corrected).not.toMatch(/hreflang|\/(en|ru|ar)\/news\//);
+});
+
+it("keeps the archived sky guide tied to the verified Hebrew copy and its original date", () => {
+  const guide = { ...skywatch, channel: "news", publishedAt: new Date("2026-12-03T15:19:37.199Z") };
+  const variants = publicationVariants(guide);
+  expect(variants).toHaveLength(4);
+  for (const item of variants) {
+    expect(item.revised).toBe("2026-12-27");
+    expect(newsCopy(guide, item.language)?.publishedAt).toEqual(guide.publishedAt);
+    expect(newsCopy(guide, item.language)?.sections).toHaveLength(3);
+  }
+  expect(editionsFor({ ...guide, title: guide.title + "!" })).toBeNull();
 });
