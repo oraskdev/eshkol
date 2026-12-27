@@ -111,6 +111,19 @@ it("exposes the editorial modification date for revised measurement material acr
   // Each build has one document per sitemap. Check every URL against that same document.
   const documents = new Map<string, string>();
   for (const [map, path, lastmod] of [
+    ["learning", "/learn/five-in-two-groups", "2026-12-27"],
+    ["learning", "/learn/repeat-a-pattern-in-motion", "2026-12-27"],
+    ["learning", "/learn/length-same-start", "2026-12-27"],
+    ["worksheets", "/worksheets/math-play-folding-fingers", "2026-12-27"],
+    ["worksheets", "/worksheets/math-play-blanket-hide", "2026-12-27"],
+    ["worksheets", "/worksheets/math-play-two-garages", "2026-12-27"],
+    ["worksheets", "/worksheets/math-play-five-flowerpots", "2026-12-27"],
+    ["worksheets", "/worksheets/math-play-tap-and-wave", "2026-12-27"],
+    ["worksheets", "/worksheets/math-play-two-quiet-one-loud", "2026-12-27"],
+    ["worksheets", "/worksheets/math-play-shape-train", "2026-12-27"],
+    ["worksheets", "/worksheets/math-play-paper-runway", "2026-12-27"],
+    ["worksheets", "/worksheets/math-play-block-path-gaps", "2026-12-27"],
+    ["worksheets", "/worksheets/math-play-pencil-measure", "2026-12-27"],
     ["learning", "/learn/count-once-at-preschool", "2026-12-27"],
     ["learning", "/learn/more-less-by-pairing", "2026-12-27"],
     ["worksheets", "/worksheets/play-count-sleepy-bears", "2026-12-27"],
