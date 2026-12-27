@@ -1,5 +1,7 @@
 # KitaAlef · Production, content and SEO acceptance
 
+[December 27 at 13:12 UTC · Science for ages 3–4 and full coverage check](KitaAlef-WORKSHEET-SCIENCE-34-2026-12-27.md) · [Receipts and 2,261 paths awaiting inspection](../content/completion/worksheet-science-34-recheck-dec27.json)
+
 [December 27 · Counting readers and reviewing translations](KitaAlef-AUDIENCE-LAB-2026-12-27.md) · [Live receipts](../content/completion/audience-lab-dec27-live.json)
 
 All 40 daily editions remain live. IndexNow acknowledged four News catalogs and four activity revisions. Carry 2,244 public paths for inspection.

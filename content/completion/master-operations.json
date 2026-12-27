@@ -266,7 +266,7 @@
       "dependencies": "Official sources and Render scheduler",
       "status": "in_progress",
       "productionEvidence": "content/completion/audience-lab-dec27-live.json",
-      "nextAction": "Carry all 2,244 public paths in the existing capped URL Inspection job. Prioritize the four Marquette editions and News catalog pages. Hold 20 withdrawn and 12 unpublished paths separately. Keep the ten-story cap.",
+      "nextAction": "Carry all 2,261 public paths from worksheetScience34Recheck.pendingInspectionFile in the existing capped URL Inspection job. Prioritize the four Marquette editions and News catalog pages. Hold 20 withdrawn and 12 unpublished paths separately. Keep the ten-story cap.",
       "lastCheckedAt": "2026-12-27T13:03:55.442655+00:00",
       "newsHoldsEvidence": "content/completion/division-news-live.json",
       "newsHoldsVerification": "Verified a previously missed Library of Congress teaching article against the first-party feed. Five isolated holds grouped by four reasons without free text. Live privileged verification remains pending.",
@@ -304,7 +304,7 @@
       "dependencies": "Crawl, keyword review, authorized providers",
       "status": "in_progress",
       "productionEvidence": "content/completion/audience-lab-dec27-live.json",
-      "nextAction": "Carry all 2,244 public paths in the existing capped URL Inspection job. Prioritize the four Marquette editions and News catalog pages. Hold 20 withdrawn and 12 unpublished paths separately. Keep the ten-story cap.",
+      "nextAction": "Carry all 2,261 public paths from worksheetScience34Recheck.pendingInspectionFile in the existing capped URL Inspection job. Prioritize the four Marquette editions and News catalog pages. Hold 20 withdrawn and 12 unpublished paths separately. Keep the ten-story cap.",
       "lastCheckedAt": "2026-12-27T13:03:55.442655+00:00",
       "lessonNavigationEvidence": "content/completion/sorting-links-live.json",
       "lessonNavigationCheck": "Matched by age, subject and language. Verified canonical links on ten live pages. Ranking and traffic outcomes remain unconfirmed.",
@@ -2958,7 +2958,7 @@
       "/en/stock-market-for-kids/charts",
       "/ru/stock-market-for-kids/charts"
     ],
-    "nextAction": "Carry all 2,244 public paths in the existing capped URL Inspection job. Prioritize the four Marquette editions and News catalog pages. Hold 20 withdrawn and 12 unpublished paths separately. Keep the ten-story cap."
+    "nextAction": "Carry all 2,261 public paths from worksheetScience34Recheck.pendingInspectionFile in the existing capped URL Inspection job. Prioritize the four Marquette editions and News catalog pages. Hold 20 withdrawn and 12 unpublished paths separately. Keep the ten-story cap."
   },
   "pairLabVerification": {
     "verifiedAt": "2026-12-14T15:26:19.661567+00:00",
@@ -4131,5 +4131,18 @@
     "missingEditions": 0,
     "roleAcceptance": "Production guest and synthetic role checks only.",
     "pendingInspectionFile": "content/completion/audience-lab-dec27-live.json#activeInspectionPaths"
+  },
+  "worksheetScience34Recheck": {
+    "checkedAt": "2026-12-27T13:12:29.021285+00:00",
+    "release": "b64dd5d4b561ac4c4a4900b58b077fd280fc58ad",
+    "report": "docs/KitaAlef-WORKSHEET-SCIENCE-34-2026-12-27.md",
+    "evidence": "content/completion/worksheet-science-34-recheck-dec27.json",
+    "pendingInspectionFile": "content/completion/worksheet-science-34-recheck-dec27.json#activeInspectionPaths",
+    "pendingCount": 2261,
+    "pendingPullRequest": 724,
+    "eligibleCells": 2484,
+    "belowMinimum": 0,
+    "verifiedUnions": 621,
+    "reviewOnlyCount": 2150
   }
 }
