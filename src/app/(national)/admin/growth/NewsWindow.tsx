@@ -154,15 +154,22 @@ export function DailyEditions({ report }: { report: EditionReport | null }) {
       ? "פרסמו רק ידיעות חדשות שעברו אימות מקור ובדיקת כפילויות."
       : "מכסת הכתבות להיום מלאה. אפשר להמשיך בתיקונים ובבדיקת תרגומים."}</p>
     <ul className="growth-bars" aria-label="מהדורות שפורסמו היום לפי שפה">
-      {report.languages.map(({ locale, count, remaining }) => <li key={locale}>
-        <div>
-          <a href={localePath(locale, "/news")} hrefLang={locale}>
-            <bdi lang={locale}>{LOCALE_NAMES[locale]}</bdi>
-          </a>
-          <span>פורסמו {count} · {remaining ? "חסרות ליעד " + remaining : "היעד הושג"}</span>
-          {count < report.published && <span>תרגומים להשלמה בכתבות קיימות {report.published - count}</span>}
-        </div>
-      </li>)}
+      {report.languages.map(({ locale, count, remaining }) => {
+        const pending = report.gaps.filter(gap => gap.missing.includes(locale));
+        const corrections = pending.filter(gap => gap.needsReview).length;
+        return <li key={locale}>
+          <div>
+            <a href={localePath(locale, "/news")} hrefLang={locale}>
+              <bdi lang={locale}>{LOCALE_NAMES[locale]}</bdi>
+            </a>
+            <span>פורסמו {count} · {remaining ? "חסרות ליעד " + remaining : "היעד הושג"}</span>
+            {pending.length > 0 && <>
+              <span>תרגומים להשלמה בכתבות קיימות {pending.length}</span>
+              <span>תרגום ראשון {pending.length - corrections} · בדיקה לאחר תיקון {corrections}</span>
+            </>}
+          </div>
+        </li>;
+      })}
     </ul>
     <EditionGaps gaps={report.gaps} />
     <p className="growth-muted">הספירה מבוססת על כתבות שפורסמו היום לפי שעון ישראל ועל תרגומים שתואמים לנוסח הנוכחי. הופעה במנועי חיפוש נבדקת בנפרד.</p>

@@ -3,6 +3,15 @@ import type { Locale } from "../i18n/config";
 // Expose a link only after matching its public story in the requested language.
 export const activities = [
   {
+    slug: "georgia-grow-back-campus-design", anchor: "planting-map",
+    title: {
+      he: "מקרא מפה · איך מבדילים בין עצים קיימים למקומות מוצעים לשתילה?",
+      en: "Map key · How do you tell existing trees from proposed planting sites?",
+      ar: "مفتاح الخريطة · كيف نميّز الأشجار الموجودة من مواقع الزراعة المقترحة؟",
+      ru: "Условные знаки · Как отличить деревья от мест для посадки?",
+    },
+  },
+  {
     slug: "leeds-winter-study-access", anchor: "study-window-lab",
     title: {
       he: "חפיפה בין שעות · מתי יש זמן לפגישת ייעוץ בספרייה?",

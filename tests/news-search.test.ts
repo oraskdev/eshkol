@@ -110,3 +110,11 @@ it("matches the library exercise in each language only while the source copy mat
     expect(matchNews({...row,sections:[]},locale,term)).toBeNull();
   }
 });
+
+it("finds the map key in matching editions and hides the activity on correction", () => {
+  const row = originals.find(x => x.slug === "georgia-grow-back-campus-design")!;
+  for (const [locale, term] of [["he","מקרא מפה"],["en","map key"],["ar","مفتاح الخريطة"],["ru","условные знаки"]] as const) {
+    expect(matchNews(row,locale,term)?.intro).toContain("·");
+    expect(matchNews({...row,sections:[]},locale,term)).toBeNull();
+  }
+});

@@ -1,0 +1,19 @@
+.key { display: flex; flex-wrap: wrap; gap: .5rem 1.5rem; }
+.yard {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: .35rem;
+  padding: .65rem;
+  list-style: none;
+  background: #e1f1e7;
+  border: 1px solid #58816c;
+  border-radius: .8rem;
+}
+.yard li { display: flex; align-items: center; justify-content: center; gap: .25rem; min-height: 3rem; margin: 0; font-weight: bold; }
+.yard li:last-child { grid-column: 2; }
+.yard b, .key b { color: #145536; font-size: 1.45rem; line-height: 1; }
+.sites { min-inline-size: 0; padding: 0; margin: 0; border: 0; }
+.sites legend { max-inline-size: 100%; padding: 0; }
+.sites label { min-height: 44px; flex-wrap: nowrap; justify-content: flex-start; cursor: pointer; }
+.sites input { flex: none; width: 1.25rem; height: 1.25rem; accent-color: #065e56; }
+.hidden { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); white-space: nowrap; }
