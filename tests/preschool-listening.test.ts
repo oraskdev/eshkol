@@ -53,3 +53,12 @@ it("keeps spoken word answers faithful to the Hebrew sounds", () => {
   expect(answers["sound34-sea"][2].answer).toContain("גדול");
   expect(answers["sound34-hare"][2].answer).toContain("זנב");
 });
+
+it.each(["blend-sounds-into-word", "sound-boxes-count-sounds"])(
+  "keeps the linked IES source credit concise for the %s print footer",
+  (topic) => {
+    const source = findTeachingSource(topic);
+    expect(source?.printLabel).toMatch(/^IES What Works Clearinghouse, Foundational Skills.*K–3$/);
+    expect(source?.url).toContain("ies.ed.gov/ncee/wwc/");
+  },
+);
