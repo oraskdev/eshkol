@@ -1,5 +1,9 @@
 # KitaAlef Growth Intelligence — implementation and acceptance
 
+[December 27 · Counting readers and reviewing translations](KitaAlef-AUDIENCE-LAB-2026-12-27.md) · [Live receipts](../content/completion/audience-lab-dec27-live.json)
+
+All 40 daily editions remain live. IndexNow acknowledged four News catalogs and four activity revisions. Carry 2,244 public paths for inspection.
+
 [December 27 · Grant lesson and weekly news gaps](KitaAlef-GRANT-LAB-2026-12-27.md) · [Live checks](../content/completion/grant-lab-dec27-live.json)
 
 The four news catalogs link to both activities. All 40 daily editions remain live. The exact grant revision is recorded separately from its publication time. Carry 2,199 public URLs for inspection.

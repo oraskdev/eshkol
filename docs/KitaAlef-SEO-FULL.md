@@ -1,5 +1,9 @@
 # KitaAlef · Production, content and SEO acceptance
 
+[December 27 · Counting readers and reviewing translations](KitaAlef-AUDIENCE-LAB-2026-12-27.md) · [Live receipts](../content/completion/audience-lab-dec27-live.json)
+
+All 40 daily editions remain live. IndexNow acknowledged four News catalogs and four activity revisions. Carry 2,244 public paths for inspection.
+
 [December 27 at 11:13 UTC · Coverage recheck and Grade 6 road safety](KitaAlef-WORKSHEET-RECHECK-2026-12-27.md) · [Verification receipts](../content/completion/worksheet-grade-six-recheck-dec27.json)
 
 [December 27 · Preschool listening and story activities](KitaAlef-PRESCHOOL-LISTENING-2026-12-27.md) · [Live evidence](../content/completion/preschool-listening-dec27-live.json)
