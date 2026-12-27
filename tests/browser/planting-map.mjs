@@ -8,7 +8,8 @@ const langs = ["he", "ar", "en", "ru"];
 export async function checkMap(browser, base) {
   const origin = new URL(base).origin;
   assert.ok(["localhost", "127.0.0.1", "kitaalef.com"].includes(new URL(origin).hostname));
-  const page = await browser.newPage({ serviceWorkers: "block", reducedMotion: "reduce" });
+  const context = await browser.newContext({ serviceWorkers: "block", reducedMotion: "reduce" });
+  const page = await context.newPage();
   try {
     await page.context().addCookies([{ url: origin, name: "kita_traffic_v1", value: "essential" }]);
     await page.route("**/*", route => route.request().url().startsWith(origin + "/") && route.request().method() === "GET" ? route.continue() : route.abort());
@@ -47,7 +48,7 @@ export async function checkMap(browser, base) {
           el.getBoundingClientRect().left >= -1 && el.getBoundingClientRect().right <= innerWidth + 1 &&
           Array.from(el.querySelectorAll("label")).every(l => l.getBoundingClientRect().height >= 44)));
         if (width === 320) {
-          const print = await page.context().newPage();
+          const print = await context.newPage();
           try {
             const html = await lab.evaluate(el => {
               const copy = el.cloneNode(true);
@@ -74,7 +75,7 @@ export async function checkMap(browser, base) {
       await counts(4,3);
       console.log("Planting map",lang,"5 widths, keyboard, four totals, reset and A4 passed");
     }
-  } finally { await page.close(); }
+  } finally { await context.close(); }
 }
 
 // Only the isolated browser suite may seed a fixture. Never edit a prior publication.
