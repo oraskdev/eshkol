@@ -45,6 +45,9 @@ type Today = Awaited<ReturnType<typeof import("./news-edition-report").newsEditi
 function compareRevision(article: Today["articles"][number], checked: string, crawl: string | null) {
   const { updated, revised } = article;
   const older = (at: string) => at < updated || (!!revised && at < revised);
+  // The saved response cannot attest to a crawl that happened after the lookup.
+  if (crawl && crawl > checked)
+    return { group:"unknown", timing:"מועד הסריקה מאוחר ממועד הבדיקה. נדרשת בדיקה חוזרת." } as const;
   if (older(checked)) return { group:"older", timing:"הבדיקה קדמה לעדכון המהדורה." } as const;
   if (crawl && older(crawl)) return { group:"older", timing:"הסריקה האחרונה קדמה לעדכון המהדורה." } as const;
   if (!crawl) return { group:"unknown", timing:"אין מועד סריקה שמור להשוואה." } as const;

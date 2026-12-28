@@ -1,3 +1,4 @@
+import { verifyForecast } from "./forecast.mjs";
 import { verifyEnergyShift } from "./energy-shift.mjs";
 import { verifyPlantingMap } from "./planting-map.mjs";
 import { verifyPriceSteps } from "./price-steps.mjs";
@@ -233,6 +234,7 @@ try {
   await verifyChangeLab(browser, base);
   await verifyMinuteLab(browser, base);
   await verifyPlantingMap(browser, base, db);
+  await verifyForecast(browser, base, db);
   await verifyEnergyShift(browser, base, db);
   await verifyPairLab(browser, base);
   await verifyDiscovery(browser, base, [

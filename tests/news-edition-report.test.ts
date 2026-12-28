@@ -697,3 +697,19 @@ it("separates undated catalog checks from confirmed post-revision crawls", () =>
   expect(catalogTiming(undefined, next, noon)).toBe("unknown");
   expect(catalogTiming(morning, noon, next)).toBe("unknown");
 });
+
+it("keeps impossible crawl chronology out of the current edition totals", async () => {
+  await prisma.publication.create({data:story(countingStory)});
+  const report = await newsEditionReport(now);
+  const article = report.articles[0];
+  const path = article.path;
+  const checked = new Date(+now + 60000);
+  const later = new Date(+checked + 1000);
+  await prisma.seoUrlStatus.create({data:{section:"news", url:SITE+path, path,
+    inspectedAt:checked, lastCrawlAt:later, verdict:"PASS", googleCanonical:SITE+path}});
+  const rows = await editionInspections(report);
+  expect(rows.find(row => row.path === path)).toMatchObject({group:"unknown", crawl:later.toISOString()});
+  expect(renderToStaticMarkup(createElement(EditionInspections,{rows}))).toContain("מועד הסריקה מאוחר ממועד הבדיקה");
+  expect(editionTiming({...article, updated:checked.toISOString(), revised:null},
+    checked.toISOString(), checked.toISOString())).toBeNull();
+});

@@ -33,6 +33,7 @@ export function newsCopy<T extends Original>(row:T, locale:Locale): T | null {
 }
 // Shared artwork and classroom activities change all four pages.
 const sharedRevisions: Readonly<Record<string, string>> = {
+  "exeter-contrail-prediction": "2026-12-28T01:48:39.000Z",
   "science-fair-alumni-grid-questions": "2026-12-27T19:47:35.000Z",
   "georgia-grow-back-campus-design": "2026-12-27T17:47:33.000Z",
   "leeds-winter-study-access": "2026-12-27T15:52:25.000Z",
