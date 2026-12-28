@@ -12,10 +12,10 @@ const lesson = "hanukkah-one-jar-eight-days";
 const subject = "חגים ומועדים";
 const levels = ["בסיס", "ביניים", "יישום", "העמקה"];
 
-it("connects the original holiday URL to Grades 1–3 without adding preschool or Grade 4", () => {
+it("connects the original holiday URL to Grade 3 without promoting adjacent grades", () => {
   const papers = worksheets.filter(w => w.slug === sheet);
   const topics = resources.filter(r => r.slug === lesson);
-  expect(topics).toMatchObject([{ band: "א׳–ג׳", subject }]);
+  expect(topics).toMatchObject([{ band: "ג", subject }]);
   expect(papers).toMatchObject([{ band: topics[0].band, topic: lesson, subjects: [subject] }]);
   expect(papers[0].stages?.map(s => s.level)).toEqual(levels);
   expect(papers[0].stages?.map(s => s.prompt)).toEqual(answers[sheet].map(a => a.prompt));
@@ -23,10 +23,12 @@ it("connects the original holiday URL to Grades 1–3 without adding preschool o
   const rows = worksheetEntries(papers, topics);
   for (const band of ["גן 4–5", "גן 5–6", "א", "ב", "ג", "ד"]) {
     for (const level of ["", ...levels]) {
-      expect(rows.some(row => matchWorksheet(row, { band, subject, level }))).toBe(["א", "ב", "ג"].includes(band));
+      expect(rows.some(row => matchWorksheet(row, { band, subject, level }))).toBe(band === "ג");
     }
   }
-  expect(worksheetSourcesForBand(rows, topics, "ג").has(subject)).toBe(true);
+  for (const band of ["א", "ב", "ג"]) {
+    expect(worksheetSourcesForBand(rows, topics, band).has(subject)).toBe(band === "ג");
+  }
   expect(findTeachingSource(sheet)?.url).toBe("https://www.sefaria.org/Shabbat.21b.10");
   expect(findTeachingSource(lesson)).toEqual(findTeachingSource(sheet));
   for (const path of ["/learn/" + lesson, "/worksheets/" + sheet, "/learn/hanukkiah-candles-each-night"]) {
