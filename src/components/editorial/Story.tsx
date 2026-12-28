@@ -1,3 +1,4 @@
+import { ExposureLab } from "./ExposureLab";
 import { ForecastLab } from "./ForecastLab";
 import { EnergyShift } from "./EnergyShift";
 import { PlantingMap } from "./PlantingMap";
@@ -222,6 +223,7 @@ export async function Story({
           </section>
         ))}
         {channel === "news" && slug === "boise-music-tour-budget" && <TourBudget locale={t.locale} />}
+        {channel === "news" && slug === "colby-photography-exposure-time" && editionsFor(original) && <ExposureLab locale={t.locale} />}
         {channel === "news" && slug === "exeter-contrail-prediction" && editionsFor(original) && <ForecastLab locale={t.locale} />}
         {channel === "news" && slug === "science-fair-alumni-grid-questions" && editionsFor(original) && <EnergyShift locale={t.locale} />}
         {channel === "news" && slug === "georgia-grow-back-campus-design" && editionsFor(original) && <PlantingMap locale={t.locale} />}

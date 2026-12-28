@@ -3,6 +3,15 @@ import type { Locale } from "../i18n/config";
 // Expose a link only after matching its public story in the requested language.
 export const activities = [
   {
+    slug: "colby-photography-exposure-time", anchor: "exposure-lab",
+    title: {
+      he: "זמן חשיפה ממוצע · מה הגבול לתמונה האחרונה?",
+      en: "Mean exposure time · How long can the last shot take?",
+      ar: "متوسط زمن التعريض · كم يمكن أن يستغرق التقاط الصورة الأخيرة؟",
+      ru: "Средняя выдержка · Сколько времени остаётся на последний кадр?",
+    },
+  },
+  {
     slug: "exeter-contrail-prediction", anchor: "forecast-lab",
     title: {
       he: "בדיקת תחזית · מה ההבדל בין דיוק התחזיות לשיעור הגילוי?",

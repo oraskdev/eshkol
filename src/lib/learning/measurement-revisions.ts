@@ -175,10 +175,10 @@ const recorded: Record<string, string> = {
   "/learn/linear-search-worst-case": "2026-12-17",
   "/learn/binary-search-interval": "2026-12-17",
   // The four catalogs now link to the interactive forecast exercise.
-  "/news": "2026-12-28T01:48:39.000Z",
-  "/ar/news": "2026-12-28T01:48:39.000Z",
-  "/ru/news": "2026-12-28T01:48:39.000Z",
-  "/en/news": "2026-12-28T01:48:39.000Z",
+  "/news": "2026-12-28T05:43:38.000Z",
+  "/ar/news": "2026-12-28T05:43:38.000Z",
+  "/ru/news": "2026-12-28T05:43:38.000Z",
+  "/en/news": "2026-12-28T05:43:38.000Z",
   "/news/editorial": "2026-12-14",
   // First published in 8e2e54f on 14 December, including the translated editions.
   "/ar/stock-market-for-kids": "2026-12-14",

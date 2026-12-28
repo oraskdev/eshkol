@@ -713,3 +713,23 @@ it("keeps impossible crawl chronology out of the current edition totals", async 
   expect(editionTiming({...article, updated:checked.toISOString(), revised:null},
     checked.toISOString(), checked.toISOString())).toBeNull();
 });
+
+it("counts each story once and separates missing editions from incomplete inspection evidence", async () => {
+  await prisma.publication.createMany({data:[story(countingStory),{...story("three-summers-data-evidence"),intro:"תיקון"}]});
+  const report = await newsEditionReport(now);
+  expect(report.articles).toHaveLength(5);
+  const paths = report.articles.map(row => row.path);
+  const at = new Date(Math.max(...report.articles.map(r=>Date.parse(r.updated)),+now) + 86400000);
+  await prisma.seoUrlStatus.createMany({data:paths.map(path => ({
+    path, url:SITE+path, section:"news", inspectedAt:at, lastCrawlAt:at, verdict:"PASS",
+  }))});
+  const view = async () => renderToStaticMarkup(createElement(EditionInspections, {rows:await editionInspections(report)}));
+  const html = await view();
+  expect(html).toContain("<strong>1 מתוך 2</strong>");
+  expect(html).toContain("חסרה מהדורה");
+  expect(html).not.toContain("ממתינים לבדיקה ולסריקה");
+  await prisma.seoUrlStatus.updateMany({where:{path:"/en/news/"+countingStory},data:{verdict:"ERROR"}});
+  const retry = await view();
+  expect(retry).toContain("<strong>0 מתוך 2</strong>");
+  expect(retry).toContain("ממתינים לבדיקה ולסריקה");
+});
