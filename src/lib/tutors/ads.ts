@@ -146,17 +146,51 @@ export async function approvedAds(skip = 0, take = 50) {
   const rows = await prisma.tutorAd.findMany({ where: { live: { not: Prisma.AnyNull } }, orderBy: [{ approvedAt: "desc" }, { id: "asc" }], skip, take });
   return rows.map((r) => ({ id: r.id, live: data(r.live)!, imported: !!(r.contactEmail ?? r.contactPhone), approvedAt: r.approvedAt }));
 }
+type TutorTotals = {
+  accounts: number;
+  verifiedAccounts: number;
+  approvedAccounts: number;
+  listings: number;
+  unclaimed: number;
+  live: number;
+  firstGrade: number;
+  pending: number;
+  unverified: number;
+  returned: number;
+  imported: number;
+  noticesLeft: number;
+};
+
+// Current inventory only. An edit can be pending while the previous version is live.
+// Count accounts in Postgres so no owner identifiers leave the aggregate query.
 export async function tutorTotals() {
-  const [live, firstGrade, pending, unverified, returned, imported, noticesLeft] = await Promise.all([
-    approvedCount(),
-    prisma.tutorAd.count({ where: { AND: [approved, { live: { path: ["subjects"], array_contains: ["first-grade"] } }] } }),
-    waitingCount(),
-    prisma.tutorAd.count({ where: { status: "PENDING", owner: { verifiedAt: null } } }),
-    prisma.tutorAd.count({ where: { status: "REJECTED" } }),
-    prisma.tutorAd.count({ where: { OR: [{ contactEmail: { not: null } }, { contactPhone: { not: null } }] } }),
-    prisma.tutorAd.count({ where: { contactEmail: { not: null }, noticeAt: null } }),
-  ]);
-  return { live, firstGrade, pending, unverified, returned, imported, noticesLeft };
+  const [totals] = await prisma.$queryRaw<TutorTotals[]>`
+    WITH inventory AS (
+      SELECT ad."ownerId", ad.status, a."verifiedAt" IS NOT NULL AS verified,
+        ad.live IS NOT NULL AND ad.live <> 'null'::jsonb AND ad."hiddenAt" IS NULL AS approved,
+        ad.live->'subjects' @> '["first-grade"]'::jsonb AS first_grade,
+        ad."contactEmail" IS NOT NULL OR ad."contactPhone" IS NOT NULL AS imported,
+        ad."contactEmail" IS NOT NULL AND ad."noticeAt" IS NULL AS needs_notice
+      FROM "TutorAd" ad
+      LEFT JOIN "LearningAccount" a ON a.id = ad."ownerId"
+      WHERE ad."ownerId" IS NULL OR a."qaSynthetic" = false
+    )
+    SELECT
+      count(DISTINCT "ownerId")::int AS accounts,
+      count(DISTINCT "ownerId") FILTER (WHERE verified)::int AS "verifiedAccounts",
+      count(DISTINCT "ownerId") FILTER (WHERE approved)::int AS "approvedAccounts",
+      count(*)::int AS listings,
+      count(*) FILTER (WHERE "ownerId" IS NULL)::int AS unclaimed,
+      count(*) FILTER (WHERE approved)::int AS live,
+      count(*) FILTER (WHERE approved AND first_grade)::int AS "firstGrade",
+      count(*) FILTER (WHERE status = 'PENDING' AND ("ownerId" IS NULL OR verified))::int AS pending,
+      count(*) FILTER (WHERE status = 'PENDING' AND "ownerId" IS NOT NULL AND NOT verified)::int AS unverified,
+      count(*) FILTER (WHERE status = 'REJECTED')::int AS returned,
+      count(*) FILTER (WHERE imported)::int AS imported,
+      count(*) FILTER (WHERE needs_notice)::int AS "noticesLeft"
+    FROM inventory
+  `;
+  return totals;
 }
 
 const recipient = { id: true, revision: true, draft: true, live: true, locale: true, contactEmail: true, owner: { select: { email: true } } } satisfies Prisma.TutorAdSelect;

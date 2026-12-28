@@ -1,6 +1,6 @@
 import { afterAll, beforeEach, describe, expect, it, vi } from "vitest";
 import { prisma, resetDb } from "./helpers";
-import { approvedAds, decideAd, reviewQueue, submitAd, takeDownAd } from "@/lib/tutors/ads";
+import { approvedAds, tutorTotals, decideAd, reviewQueue, submitAd, takeDownAd } from "@/lib/tutors/ads";
 import { boardAd, boardCounts, boardOpen, readFilters, searchTutors, sendOpeningNotices, setBoardOpen } from "@/lib/tutors/board";
 import { contactTutor, keepReported, reportedAds, reportedCount, reportTutor, tutorPhone } from "@/lib/tutors/contact";
 import { tutorMail, type TutorMail } from "@/lib/tutors/mail";
@@ -225,4 +225,28 @@ it("returns from Google to a tutor's page and to nothing else under it", () => {
   expect(to("/ru/tutors/cmjk3x9ab0000abcd1234efgh")).toBe("/ru/tutors/cmjk3x9ab0000abcd1234efgh");
   expect(to("/tutors/manage")).toBeUndefined();
   expect(to("/tutors/a/b")).toBeUndefined();
+});
+
+describe("national tutor totals", () => {
+  it("counts accounts once across ads and keeps unclaimed listings separate", async () => {
+    expect(await tutorTotals()).toMatchObject({ accounts: 0, listings: 0, unclaimed: 0 });
+    const first = await tutor({ subjects: ["first-grade"] });
+    await tutor({}, { ownerId: first.ownerId, status: "PENDING" });
+    const unclaimed = await tutor({}, { ownerId: null, contactEmail: "unclaimed@example.com" });
+    const unverified = await account(undefined, false);
+    await prisma.tutorAd.create({ data: { ...consent, ownerId: unverified.id, draft: EMPTY_AD } });
+    const hidden = await tutor({}, { hiddenAt: new Date() });
+    const test = await tutor({}, { status: "PENDING" });
+    await prisma.learningAccount.update({ where: { id: test.ownerId! }, data: { qaSynthetic: true } });
+    expect(await tutorTotals()).toEqual({
+      accounts: 3, verifiedAccounts: 2, approvedAccounts: 1, listings: 5,
+      unclaimed: 1, live: 3, firstGrade: 1, pending: 1, unverified: 1,
+      returned: 0, imported: 1, noticesLeft: 1,
+    });
+    expect(await boardCounts()).toMatchObject({ tutors: 2, firstGrade: 1, ready: false });
+    await prisma.tutorAd.update({ where: { id: unclaimed.id }, data: { ownerId: hidden.ownerId } });
+    expect(await tutorTotals()).toMatchObject({ accounts: 3, approvedAccounts: 2, unclaimed: 0 });
+    await prisma.tutorAd.deleteMany({ where: { ownerId: first.ownerId } });
+    expect(await tutorTotals()).toMatchObject({ accounts: 2, listings: 3, approvedAccounts: 1, firstGrade: 0 });
+  });
 });

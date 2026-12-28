@@ -46,23 +46,30 @@ export default async function TutorsAdmin({ searchParams }: { searchParams: Prom
   const q = await searchParams, page = Math.max(1, Math.min(1000, Math.trunc(Number(q.page)) || 1));
   const [phones, open, board, reports, totals, queue, approved] = await Promise.all([phoneTutors(), boardOpen(), boardCounts(), reportedAds(), tutorTotals(), reviewQueue(), approvedAds((page - 1) * PER_PAGE, PER_PAGE + 1)]);
   const metrics: [string, number, string][] = [
-    ["מאושרים", totals.live, `בהכנה לכיתה א׳: ${totals.firstGrade}`],
+    ["חשבונות עם מודעה", totals.accounts, "כל חשבון נספר פעם אחת, גם אם שלח כמה מודעות"],
+    ["חשבונות עם אימייל מאומת", totals.verifiedAccounts, "מתוך החשבונות עם מודעה"],
+    ["חשבונות עם מודעה מאושרת", totals.approvedAccounts, "כולל מודעה מאושרת שעריכתה בבדיקה"],
+    ["כל המודעות", totals.listings, `ללא חשבון מקושר: ${totals.unclaimed}`],
+    ["מודעות מאושרות", totals.live, `בהכנה לכיתה א׳: ${totals.firstGrade}`],
     ["ממתינים לבדיקה", totals.pending, "היעד: תשובה תוך 48 שעות"],
     ["עוד לא אישרו אימייל", totals.unverified, "יופיעו כאן אחרי שיאשרו"],
-    ["הוחזרו לתיקון", totals.returned, `מתוך הייבוא: ${totals.imported} מורים`],
+    ["הוחזרו לתיקון", totals.returned, "אפשר לשלוח שוב לאחר תיקון"],
   ];
   return (
     <div className="growth" dir="rtl">
       <header className="growth-header">
-        <div><span className="growth-kicker">מרכז הצמיחה</span><h1>מורים פרטיים</h1><p>{open ? "הלוח פתוח להורים: רשימת המורים, הפנייה אליהם והתיבה בעמודי השיעורים." : "לפני הפתיחה להורים מוצג באתר רק מספר המורים, החל מעשרה. את הלוח ואת התיבה בעמודי השיעורים אפשר לראות בינתיים רק מכאן."}</p></div>
+        <div><span className="growth-kicker">מרכז הצמיחה</span><h1>מורים פרטיים</h1><p>{open ? "הלוח פתוח להורים: רשימת המורים, הפנייה אליהם והתיבה בעמודי השיעורים." : "לפני הפתיחה להורים מוצג באתר רק מספר המודעות הזמינות, החל מעשר. את הלוח ואת התיבה בעמודי השיעורים אפשר לראות בינתיים רק מכאן."}</p></div>
         <Link prefetch={false} className="growth-export" href="/tutors">לעמוד באתר</Link>
       </header>
       {q.m && MESSAGES[q.m] && <p role="status"><strong>{MESSAGES[q.m]}</strong></p>}
+      <h2>כמה מורים הצטרפו?</h2>
+      <p className="growth-muted">הנתונים מתייחסים למודעות הקיימות כרגע, ללא חשבונות בדיקה. חשבון שנטל אחריות על מודעה מיובאת נכלל בספירה. מחיקת המודעה האחרונה מוציאה את החשבון מהספירה.</p>
       <div className="growth-metrics">{metrics.map(([k, n, note]) => <div key={k} className="growth-metric"><span>{k}</span><strong>{n.toLocaleString("he-IL")}</strong><small>{note}</small></div>)}</div>
 
       <section className="growth-panel" id="board">
         <h2>{open ? "הלוח פתוח להורים" : "פתיחה להורים"}</h2>
-        <p>מורים שאפשר להציג: {board.tutors} מתוך {OPEN_FROM.tutors}. בהכנה לכיתה א׳: {board.firstGrade} מתוך {OPEN_FROM.firstGrade}.</p>
+        <p>מודעות שאפשר להציג: {board.tutors} מתוך {OPEN_FROM.tutors}. בהכנה לכיתה א׳: {board.firstGrade} מתוך {OPEN_FROM.firstGrade}.</p>
+        {!open && !board.ready && <p>כדי להגיע לסף הפתיחה חסרות {Math.max(0, OPEN_FROM.tutors - board.tutors)} מודעות בסך הכול. להשלמת היעד בהכנה לכיתה א׳ חסרות {Math.max(0, OPEN_FROM.firstGrade - board.firstGrade)} מודעות בתחום זה. כל מודעה בתחום נספרת גם ביעד הכללי.</p>}
         {open ? (
           <>
             {board.noticesLeft > 0 && <form action={openingNoticesAction} className="growth-period"><p>{board.noticesLeft} מודעות של מורים שביקשו הודעה על הפתיחה ועוד לא קיבלו. <button>שליחת ההודעות</button></p></form>}
