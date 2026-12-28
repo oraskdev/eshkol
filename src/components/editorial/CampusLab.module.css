@@ -1,0 +1,9 @@
+.campuses { display: grid; gap: .65rem; grid-template-columns: repeat(auto-fit, minmax(min(100%, 15rem), 1fr)); }
+.campuses fieldset { min-width: 0; margin: 0; padding: .55rem; border: 1px solid #8299a9; border-radius: .6rem; }
+.campuses legend { font-weight: bold; padding-inline: .3rem; }
+.campuses fieldset label { display: grid; grid-template-columns: auto 1fr; min-height: 44px; cursor: pointer; }
+.campuses input { width: 1.25rem; height: 1.25rem; accent-color: #00675f; margin: 0; }
+@media print {
+  .campuses { grid-template-columns: repeat(2, 1fr); break-inside: avoid; }
+  .campuses fieldset label { min-height: 2rem; }
+}

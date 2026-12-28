@@ -733,3 +733,30 @@ it("counts each story once and separates missing editions from incomplete inspec
   expect(retry).toContain("<strong>0 מתוך 2</strong>");
   expect(retry).toContain("ממתינים לבדיקה ולסריקה");
 });
+
+it("requires a current PASS on each edition's own URL for a four-language indexing confirmation", async () => {
+  await prisma.publication.create({data:story(countingStory)});
+  const report = await newsEditionReport(now);
+  const at = new Date(Math.max(...report.articles.map(r => Date.parse(r.updated)), +now) + 86400000);
+  await prisma.seoUrlStatus.createMany({data:report.articles.map(({path}) => ({
+    path, url:SITE+path, section:"news", inspectedAt:at, lastCrawlAt:at,
+    googleCanonical:SITE+path, verdict:"PASS", coverageState:"Submitted and indexed",
+  }))});
+  const view = async () => renderToStaticMarkup(createElement(EditionInspections, {rows:await editionInspections(report)}));
+  const heading = "אישור הכללה באינדקס בכל ארבע השפות · <strong>";
+  expect(await view()).toContain(heading+"1 מתוך 1");
+  const path = "/ru/news/"+countingStory;
+  for (const data of [
+    {googleCanonical:SITE+"/private-test"},
+    {googleCanonical:null},
+    {googleCanonical:SITE+path, verdict:"NEUTRAL"},
+    {verdict:"ERROR"},
+    {verdict:"PASS", lastCrawlAt:new Date(0)},
+  ]) {
+    await prisma.seoUrlStatus.updateMany({where:{path},data});
+    const html = await view();
+    expect(html).toContain(heading+"0 מתוך 1");
+    expect(html).not.toContain("private-test");
+    expect(html.includes("בדיקות עדכניות ללא אישור")).toBe(data.verdict !== "ERROR" && !("lastCrawlAt" in data));
+  }
+});
