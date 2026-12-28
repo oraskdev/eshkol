@@ -4166,7 +4166,10 @@
     "reviewOnlyCount": 2150,
     "pendingInspectionFile": "content/completion/forecast-dec28-live.json#activeInspectionPaths",
     "pendingCount": 2301,
-    "pendingPullRequest": 724
+    "pendingPullRequest": 724,
+    "lastPublicCheck": "2026-12-28T05:12:17+00:00",
+    "cellsAtMinimum": 1052,
+    "unionsAtMinimum": 116
   },
   "studyWindowVerification": {
     "verifiedAt": "2026-12-27T17:13:03.471309+00:00",

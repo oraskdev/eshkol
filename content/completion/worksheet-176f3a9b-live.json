@@ -597,5 +597,102 @@
     "pr724Head": "dd6080d5e06dd276b60041aa7fbc7fc04d736d2f"
   },
   "worksheetInspectionPaths": 1542,
-  "indexing": "No new worksheet submission. Eight acknowledged revisions were for News. No new individual Google inspection verdicts available here."
+  "indexing": "No new worksheet submission. Eight acknowledged revisions were for News. No new individual Google inspection verdicts available here.",
+  "latestPublicRecheck": {
+    "checkedAt": "2026-12-28T05:12:17+00:00",
+    "release": "176f3a9be7248e093ce48b75c4caee6cb9aa865a",
+    "branchBase": "73f2f4a01b10b16b9d94d50e2d4362be640f4da3",
+    "inventoryCheckedAt": "2026-12-28T05:11:16.593657+00:00",
+    "gradeSixCheckedAt": "2026-12-28T05:11:13.588621+00:00",
+    "matchedInputHashes": true,
+    "identicalCellsAndUnions": true,
+    "identicalCurriculumReview": true,
+    "publishedMinimum": {
+      "cellsAtTen": 1052,
+      "unionsAtTen": 116,
+      "byLevel": {
+        "בסיס": 310,
+        "ביניים": 309,
+        "העמקה": 313,
+        "יישום": 120
+      },
+      "byBand": {
+        "א": 30,
+        "ב": 52,
+        "ג": 44,
+        "ד": 70,
+        "ה": 70,
+        "ו": 69,
+        "ז": 89,
+        "ח": 93,
+        "ט": 92,
+        "י": 70,
+        "יא": 70,
+        "יב": 70,
+        "אקדמיה": 58,
+        "גן 5–6": 51,
+        "גן 3–4": 51,
+        "גן 4–5": 55,
+        "גן 2–3": 18
+      }
+    },
+    "staticMinimum": {
+      "cellsAtTen": 1192,
+      "unionsAtTen": 219,
+      "byLevel": {
+        "בסיס": 321,
+        "ביניים": 321,
+        "יישום": 226,
+        "העמקה": 324
+      },
+      "byBand": {
+        "א": 36,
+        "ב": 55,
+        "ג": 47,
+        "ד": 78,
+        "ה": 79,
+        "ו": 78,
+        "ז": 98,
+        "ח": 102,
+        "ט": 100,
+        "י": 74,
+        "יא": 74,
+        "יב": 74,
+        "אקדמיה": 63,
+        "גן 5–6": 57,
+        "גן 3–4": 67,
+        "גן 4–5": 74,
+        "גן 2–3": 36
+      }
+    },
+    "unchangedChecks": [
+      "recounts",
+      "taskDistinctness",
+      "gradeSixLive",
+      "discovery"
+    ],
+    "livePreviewCodes": 10,
+    "localPdfCodes": 20,
+    "scope": "Fresh public HTML, previews and guest denials. Re-decoded stored build PDFs matching signed audit hashes. Earlier mobile, installed and signed results apply to this same release. No production account used.",
+    "providers": {
+      "inspections": [
+        "2026-12-28T02:50:36.568503814Z",
+        "SEO coverage done 2 inspected 0 IndexNow 7138/13075 indexed"
+      ],
+      "sitemaps": [
+        "2026-12-27T10:49:28.332103671Z",
+        "Search Console sitemap resubmit submitted 9 sitemap(s)"
+      ],
+      "crawl": [
+        "2026-12-28T03:51:41.312090315Z",
+        "KitaAlef verified release canonicals 176f3a9be7248e093ce48b75c4caee6cb9aa865a 13075"
+      ],
+      "submit": [
+        "2026-12-28T03:51:44.244192995Z",
+        "IndexNow submitted {\"urls\":8,\"known\":13087}"
+      ],
+      "bing": false
+    },
+    "pendingCount": 2301
+  }
 }

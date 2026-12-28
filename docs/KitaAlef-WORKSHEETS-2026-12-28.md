@@ -4,6 +4,22 @@
 
 **All 2,484 eligible difficulty cells passed.** Each has at least ten distinct canonical worksheet URLs. For each of 621 subject and age pairs, the union of the four named difficulty sets exactly matched the independent all-level set. No new worksheet was required.
 
+## Public recheck · 05:12 UTC
+
+The release and both live input hashes were unchanged. Independent recounts matched every cell, union and curriculum review entry. The public library has **1,052 cells and 116 unions exactly at ten**. Before removing or reassigning a paper, check the affected sets in the [coverage list](../content/completion/worksheet-eligible-status.json). A single URL can serve several sets.
+
+| Difficulty | Published cells at ten | Static age-matched cells at ten |
+| --- | ---: | ---: |
+| בסיס | 310 | 321 |
+| ביניים | 309 | 321 |
+| יישום | 120 | 226 |
+| העמקה | 313 | 324 |
+| Total | 1,052 | 1,192 |
+
+The stricter static count also has 219 unions at ten. All sets meet the target. No new material was added. PR #724 remains open and excluded.
+
+The five Grade 6 filters, 12 discovery routes, five homepage counters, 15 child maps and guest denials passed again. Ten fresh live preview codes and twenty local PDF footer codes resolved to the correct worksheets. The local PDFs matched the prior signed-file hashes. The same-release installed app and authenticated test results below retain their original dates. The provider receipts and 2,301 pending paths remain unchanged.
+
 ## Release and eligibility
 
 Render deployment `dep-dcot3op5efls73fbfkvg` and the public progress API agreed on `176f3a9be7248e093ce48b75c4caee6cb9aa865a`. Both release branches started at `dfcf04d26d9ec846d1d62df8d55cbc918265b6fc`, with five evidence files beyond the live commit. No application code, job settings or publication dates changed in this check.
