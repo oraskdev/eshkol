@@ -1,5 +1,7 @@
 # KitaAlef · Production, content and SEO acceptance
 
+[December 28 · Preschool 5–6 · English listening](KitaAlef-PRESCHOOL-ENGLISH-2026-12-28.md) · [Live checks](../content/completion/worksheet-874ab680-live.json)
+
 [December 28 · Russian preschool geometry and measurement](KitaAlef-GEOMETRY-RU-2026-12-28.md) · [Live verification](../content/completion/geometry-ru-dec28-live.json)
 
 [December 28 · Preschool 5–6 · Hanukkah story clues](KitaAlef-PRESCHOOL-HANUKKAH-2026-12-28.md) · [Live checks](../content/completion/worksheet-eed9fe22-live.json)
