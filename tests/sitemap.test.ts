@@ -111,7 +111,9 @@ it("exposes the editorial modification date for revised measurement material acr
   // Each build has one document per sitemap. Check every URL against that same document.
   const documents = new Map<string, string>();
   for (const [map, path, lastmod] of [
-    ["learning", "/learn/story-clue-garden", "2026-12-27"],
+    ["worksheets", "/worksheets/hanukkah-story-kg", "2026-12-28"],
+    ["learning", "/learn/story-clue-garden", "2026-12-28"],
+    ["learning", "/learn/kindergarten-story-word-from-action", "2026-12-28"],
     ["learning", "/learn/story-ending-change", "2026-12-27"],
     ["learning", "/learn/rhythm-in-names", "2026-12-27"],
     ["learning", "/learn/listen-start-end", "2026-12-27"],

@@ -62,3 +62,34 @@ it.each(["blend-sounds-into-word", "sound-boxes-count-sounds"])(
     expect(source?.url).toContain("ies.ed.gov/ncee/wwc/");
   },
 );
+
+it("covers every preschool 5–6 story level with exact-age story lessons, including Hanukkah", () => {
+  const stories = worksheetEntries().filter(r =>
+    r.band === "גן 5–6" && r.subjects.includes("שפה וסיפור") &&
+    findResource(r.topic)?.band === r.band && findResource(r.topic)?.subject === "שפה וסיפור"
+  );
+  for (const level of levels) {
+    const slugs = new Set(stories.filter(r => r.levels.includes(level)).map(r => r.slug));
+    expect(slugs.size).toBeGreaterThanOrEqual(10);
+    expect(slugs.has("hanukkah-story-kg")).toBe(true);
+  }
+  expect(findTeachingSource("hanukkah-story-kg")?.lesson).toBe("story-clue-garden");
+});
+
+it("checks the speaking roles and the clues heard before and after the instrument changes", () => {
+  const rows = answers["hanukkah-story-kg"];
+  expect(rows.map(r => r.prompt.split(" · ")[0])).toEqual(levels);
+  expect(rows[0].answer).toContain("עומר שר ונועה ניגנה");
+  const props = [
+    { name: "התוף", round: true, bells: false },
+    { name: "החישוק", round: true, bells: true },
+    { name: "המקל", round: false, bells: true },
+  ];
+  expect(rows[1].answer).toEqual(props.filter(p => p.bells).map(p => p.name).join(" ו") + ".");
+  expect(props.filter(p => p.round && p.bells).map(p => p.name)).toEqual(["החישוק"]);
+  expect(rows[2].answer).toContain("בחישוק עם הפעמונים");
+  const final = props.filter(p => p.round && !p.bells);
+  expect(final).toHaveLength(1);
+  expect(rows[3].answer.startsWith(final[0].name + ".")).toBe(true);
+  expect(rows[3].why).toContain("חיקוי של תיפוף");
+});
