@@ -183,12 +183,12 @@
       "target": 2484,
       "verifiedProductionCount": 2484,
       "remaining": 0,
-      "qualityVerification": "All 2,484 levels and 621 unions reached ten distinct URLs even when restricted to locally print-tested static resources with specific age bands. Full content review tracked separately under 11.",
+      "qualityVerification": "Live coverage and canonical URLs agree. All 2,484 difficulty cells and 621 unions passed again with 6,528 static age-matched sheets and distinct task sets.",
       "dependencies": "age-matched-source-v1 production API",
       "status": "met",
-      "productionEvidence": "content/completion/preschool-listening-dec27-live.json",
+      "productionEvidence": "content/completion/worksheet-176f3a9b-live.json",
       "nextAction": "Recheck on release or eligibility changes. Keep unsupported pairs separate pending age-matched sources. Preserve PR 724.",
-      "lastCheckedAt": "2026-12-27T10:51:47.807716+00:00",
+      "lastCheckedAt": "2026-12-28T04:42:46+00:00",
       "inventoryEvidence": "content/completion/worksheet-eligible-status.json",
       "preschoolAudit": {
         "thresholdChanges": [],
@@ -209,12 +209,12 @@
       "target": "Every printable receives a usable preview, tasks and verified solutions",
       "verifiedProductionCount": null,
       "remaining": "Open until item-level acceptance",
-      "qualityVerification": "116 new tasks and answers, 4 retained tasks, 15 public filters. All 6,579 static PDFs checked for key presence and structure.",
+      "qualityVerification": "Checked 25,804 task records for completeness and distinct prompts within sheets. The 40 Grade 6 safety tasks matched reviewed digests. Historical semantic review remains open.",
       "dependencies": "Protected QA sessions and print receipts",
       "status": "in_progress",
-      "productionEvidence": "content/completion/preschool-listening-dec27-live.json",
+      "productionEvidence": "content/completion/worksheet-176f3a9b-live.json",
       "nextAction": "Review historical age fit and answer correctness item by item. Keep general preschool labels outside the exact-age acceptance count.",
-      "lastCheckedAt": "2026-12-27T10:51:47.807716+00:00"
+      "lastCheckedAt": "2026-12-28T04:42:46+00:00"
     },
     {
       "section": "12",
@@ -222,12 +222,12 @@
       "target": "Mark, domain, QR and legibility across every export type",
       "verifiedProductionCount": null,
       "remaining": "Open until item-level acceptance",
-      "qualityVerification": "39 protected two-page originals, 78 decoded QR footers, logos, watermarks and first-page previews. Separately checked 13,158 locally rendered pages.",
+      "qualityVerification": "All 13,158 locally built PDF page footers and 6,579 preview codes resolved to the intended URLs. Ten signed originals tested locally and ten corresponding live previews checked. No fresh production login.",
       "dependencies": "Per-file PDF and decoded QR evidence",
       "status": "in_progress",
-      "productionEvidence": "content/completion/preschool-listening-dec27-live.json",
+      "productionEvidence": "content/completion/worksheet-176f3a9b-live.json",
       "nextAction": "Complete remaining signed export and assistive technology checks. Physical printing unverified.",
-      "lastCheckedAt": "2026-12-27T10:51:47.807716+00:00"
+      "lastCheckedAt": "2026-12-28T04:42:46+00:00"
     },
     {
       "section": "13",
@@ -4156,16 +4156,16 @@
     "pendingInspectionFile": "content/completion/credential-lab-dec27-live.json#activeInspectionPaths"
   },
   "worksheetReleaseRecheck": {
-    "checkedAt": "2026-12-27T15:17:46.681715+00:00",
-    "release": "1067186bb149ec8d789606717c466b016b4eda64",
-    "report": "docs/KitaAlef-WORKSHEET-SCIENCE-34-2026-12-27.md",
-    "evidence": "content/completion/worksheet-1067186b-live.json",
+    "checkedAt": "2026-12-28T04:42:46+00:00",
+    "release": "176f3a9be7248e093ce48b75c4caee6cb9aa865a",
+    "report": "docs/KitaAlef-WORKSHEETS-2026-12-28.md",
+    "evidence": "content/completion/worksheet-176f3a9b-live.json",
     "eligibleCells": 2484,
     "belowMinimum": 0,
     "verifiedUnions": 621,
     "reviewOnlyCount": 2150,
-    "pendingInspectionFile": "content/completion/credential-lab-dec27-live.json#activeInspectionPaths",
-    "pendingCount": 2261,
+    "pendingInspectionFile": "content/completion/forecast-dec28-live.json#activeInspectionPaths",
+    "pendingCount": 2301,
     "pendingPullRequest": 724
   },
   "studyWindowVerification": {

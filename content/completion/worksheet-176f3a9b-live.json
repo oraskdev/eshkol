@@ -1,0 +1,601 @@
+{
+  "checkedAt": "2026-12-28T04:42:46+00:00",
+  "release": "176f3a9be7248e093ce48b75c4caee6cb9aa865a",
+  "report": "docs/KitaAlef-WORKSHEETS-2026-12-28.md",
+  "evidence": "content/completion/worksheet-176f3a9b-live.json",
+  "eligibleCells": 2484,
+  "belowMinimum": 0,
+  "verifiedUnions": 621,
+  "reviewOnlyCount": 2150,
+  "pendingInspectionFile": "content/completion/forecast-dec28-live.json#activeInspectionPaths",
+  "pendingCount": 2301,
+  "pendingPullRequest": 724,
+  "deploy": {
+    "id": "dep-dcot3op5efls73fbfkvg",
+    "status": "live",
+    "commit": "176f3a9be7248e093ce48b75c4caee6cb9aa865a",
+    "finishedAt": "2026-12-28T03:18:52.152641Z"
+  },
+  "policy": "age-matched-source-v1",
+  "summary": {
+    "total": 2484,
+    "satisfied": 2484,
+    "remaining": 0,
+    "empty": 0
+  },
+  "publicCount": 7081,
+  "recounts": {
+    "api": {
+      "eligibleUrls": 7069,
+      "memberships": 26050,
+      "cells": 2484,
+      "passed": 2484,
+      "unions": 621,
+      "unionPassed": 621,
+      "minimum": 10,
+      "minUnion": 10,
+      "gaps": []
+    },
+    "exact": {
+      "eligibleUrls": 7028,
+      "memberships": 25822,
+      "cells": 2484,
+      "passed": 2484,
+      "unions": 621,
+      "unionPassed": 621,
+      "minimum": 10,
+      "minUnion": 10,
+      "gaps": []
+    },
+    "staticUniqueTasks": {
+      "eligibleUrls": 6528,
+      "memberships": 23811,
+      "cells": 2484,
+      "passed": 2484,
+      "unions": 621,
+      "unionPassed": 621,
+      "minimum": 10,
+      "minUnion": 10,
+      "gaps": []
+    },
+    "tasks": 25804,
+    "graded": 6067,
+    "review": 2150
+  },
+  "countsAndCurriculum": "content/completion/worksheet-eligible-status.json",
+  "inputSHA256": {
+    "worksheet-coverage": "3b815aedae881f1aa89b8bca48c263036237cb400e64333eed4f5f364cede04b",
+    "worksheets.xml": "11b44d8caa11c12860664f0542a4aa3ff905787461b58e526a911899b2208cf0"
+  },
+  "strictRule": "Exclude unmapped subjects, general preschool labels, held ages and nonstatic papers. Require unique URL, distinct prompt/answer/rationale arrays and ten distinct task records for every named level. Single-level papers contribute all three tasks only at their assigned difficulty.",
+  "staticBuild": {
+    "staticWorksheets": 6579,
+    "pdfPages": 13158,
+    "previewDimensions": {
+      "(839, 1186)": 6579
+    },
+    "issues": {},
+    "orderedManifestSha256": "e0d67bc6a79993294a3d95125bf1b9cfa7af78ee08ddcab08f70f5040a0cbe78",
+    "manifestRule": "worksheet-index order. Compact JSON UTF-8 array of [slug, page count, sha256 of compact JSON task array, sha256 of first-page WebP].",
+    "test": "PyMuPDF rendered bottom left footer at 2x on every page. ZXing decoded each footer and each first-page image to the exact canonical. Parsed page counts, branding and domain text. Dimensions verified separately using actual raster size after nominal 840px rounding.",
+    "gradeSixTaskDigestsMatched": 40
+  },
+  "taskDistinctness": {
+    "distinctFullTaskArrays": 6579,
+    "cellsWithTenDifferentStageRecords": 2484,
+    "minDistinctPromptsAtLevel": 10,
+    "minDistinctTaskRecordsAtLevel": 10
+  },
+  "gradeSixLive": {
+    "checkedAt": "2026-12-28T04:19:25.857721+00:00",
+    "filters": [
+      {
+        "url": "https://kitaalef.com/worksheets?band=%D7%95&subject=%D7%91%D7%98%D7%99%D7%97%D7%95%D7%AA+%D7%91%D7%93%D7%A8%D7%9B%D7%99%D7%9D&level=",
+        "level": "",
+        "slugs": [
+          "bike-light-check-steps-in-order-g3",
+          "bike-light-check-table-four-bikes-g3",
+          "bike-light-colors-check-n13",
+          "bike-lights-detective-t18",
+          "bike-lights-when-dark-fog-rain-diary-g3",
+          "fair-test-clean-dusty-reflector-g3",
+          "hidden-bike-light-what-blocks-it-g3",
+          "light-source-or-reflector-sorting-g3",
+          "reflector-flashlight-test-n13",
+          "seen-for-sure-lights-limits-g3"
+        ]
+      },
+      {
+        "url": "https://kitaalef.com/worksheets?band=%D7%95&subject=%D7%91%D7%98%D7%99%D7%97%D7%95%D7%AA+%D7%91%D7%93%D7%A8%D7%9B%D7%99%D7%9D&level=%D7%91%D7%A1%D7%99%D7%A1",
+        "level": "בסיס",
+        "slugs": [
+          "bike-light-check-steps-in-order-g3",
+          "bike-light-check-table-four-bikes-g3",
+          "bike-light-colors-check-n13",
+          "bike-lights-detective-t18",
+          "bike-lights-when-dark-fog-rain-diary-g3",
+          "fair-test-clean-dusty-reflector-g3",
+          "hidden-bike-light-what-blocks-it-g3",
+          "light-source-or-reflector-sorting-g3",
+          "reflector-flashlight-test-n13",
+          "seen-for-sure-lights-limits-g3"
+        ]
+      },
+      {
+        "url": "https://kitaalef.com/worksheets?band=%D7%95&subject=%D7%91%D7%98%D7%99%D7%97%D7%95%D7%AA+%D7%91%D7%93%D7%A8%D7%9B%D7%99%D7%9D&level=%D7%91%D7%99%D7%A0%D7%99%D7%99%D7%9D",
+        "level": "ביניים",
+        "slugs": [
+          "bike-light-check-steps-in-order-g3",
+          "bike-light-check-table-four-bikes-g3",
+          "bike-light-colors-check-n13",
+          "bike-lights-detective-t18",
+          "bike-lights-when-dark-fog-rain-diary-g3",
+          "fair-test-clean-dusty-reflector-g3",
+          "hidden-bike-light-what-blocks-it-g3",
+          "light-source-or-reflector-sorting-g3",
+          "reflector-flashlight-test-n13",
+          "seen-for-sure-lights-limits-g3"
+        ]
+      },
+      {
+        "url": "https://kitaalef.com/worksheets?band=%D7%95&subject=%D7%91%D7%98%D7%99%D7%97%D7%95%D7%AA+%D7%91%D7%93%D7%A8%D7%9B%D7%99%D7%9D&level=%D7%99%D7%99%D7%A9%D7%95%D7%9D",
+        "level": "יישום",
+        "slugs": [
+          "bike-light-check-steps-in-order-g3",
+          "bike-light-check-table-four-bikes-g3",
+          "bike-light-colors-check-n13",
+          "bike-lights-detective-t18",
+          "bike-lights-when-dark-fog-rain-diary-g3",
+          "fair-test-clean-dusty-reflector-g3",
+          "hidden-bike-light-what-blocks-it-g3",
+          "light-source-or-reflector-sorting-g3",
+          "reflector-flashlight-test-n13",
+          "seen-for-sure-lights-limits-g3"
+        ]
+      },
+      {
+        "url": "https://kitaalef.com/worksheets?band=%D7%95&subject=%D7%91%D7%98%D7%99%D7%97%D7%95%D7%AA+%D7%91%D7%93%D7%A8%D7%9B%D7%99%D7%9D&level=%D7%94%D7%A2%D7%9E%D7%A7%D7%94",
+        "level": "העמקה",
+        "slugs": [
+          "bike-light-check-steps-in-order-g3",
+          "bike-light-check-table-four-bikes-g3",
+          "bike-light-colors-check-n13",
+          "bike-lights-detective-t18",
+          "bike-lights-when-dark-fog-rain-diary-g3",
+          "fair-test-clean-dusty-reflector-g3",
+          "hidden-bike-light-what-blocks-it-g3",
+          "light-source-or-reflector-sorting-g3",
+          "reflector-flashlight-test-n13",
+          "seen-for-sure-lights-limits-g3"
+        ]
+      }
+    ],
+    "pages": [
+      {
+        "url": "https://kitaalef.com/worksheets/bike-light-colors-check-n13",
+        "title": "בדיקת פנסים באופניים. מה רואים מלפנים ומאחור? · דף עבודה",
+        "description": "מתאימים את צבע האור למיקום הפנס ובודקים מה מסתיר אותו. דף עבודה להדפסה לכיתות ד׳–ו׳, עם תשובות.",
+        "h1": "בדיקת פנסים באופניים. מה רואים מלפנים ומאחור?",
+        "lastmod": "2026-12-22"
+      },
+      {
+        "url": "https://kitaalef.com/worksheets/reflector-flashlight-test-n13",
+        "title": "ניסוי בכיתה. מה משתנה כשמכסים מחזיר אור? · דף עבודה | KitaAlef",
+        "description": "מפרידים בין מקור האור לחומר שמחזיר אותו ומתכננים השוואה הוגנת. דף עבודה להדפסה לכיתות ד׳–ו׳, עם תשובות.",
+        "h1": "ניסוי בכיתה. מה משתנה כשמכסים מחזיר אור?",
+        "lastmod": "2026-12-22"
+      },
+      {
+        "url": "https://kitaalef.com/worksheets/bike-lights-detective-t18",
+        "title": "בלשי אופניים. מה חסר ברשימת הציוד? · דף עבודה | KitaAlef",
+        "description": "מאתרים טעויות בצבע ובנראות וסופרים זוגות אופניים בלי לספור אותם פעמיים. דף עבודה להדפסה לכיתות ד׳–ו׳, עם תשובות.",
+        "h1": "בלשי אופניים. מה חסר ברשימת הציוד?",
+        "lastmod": "2026-12-22"
+      },
+      {
+        "url": "https://kitaalef.com/worksheets/light-source-or-reflector-sorting-g3",
+        "title": "מפיק אור או מחזיר אור? ממיינים שישה חפצים לשתי קבוצות · דף עבודה",
+        "description": "ממיינים חפצים לשתי קבוצות, מפיקי אור ומחזירי אור, ומסבירים מה כל אחד מהם צריך כדי שיראו אותו בחושך. דף עבודה להדפסה לכיתות ד׳–ו׳, עם תשובות.",
+        "h1": "מפיק אור או מחזיר אור? ממיינים שישה חפצים לשתי קבוצות",
+        "lastmod": "2026-12-23"
+      },
+      {
+        "url": "https://kitaalef.com/worksheets/bike-light-check-table-four-bikes-g3",
+        "title": "קוראים טבלת בדיקה: אילו אופניים מוכנים לרכיבה בחושך? · דף עבודה",
+        "description": "קוראים תוצאות של בדיקת פנסים ומחזירי אור בארבעה זוגות אופניים ומחליטים מה צריך לתקן בכל אחד. דף עבודה להדפסה לכיתות ד׳–ו׳, עם תשובות.",
+        "h1": "קוראים טבלת בדיקה: אילו אופניים מוכנים לרכיבה בחושך?",
+        "lastmod": "2026-12-23"
+      },
+      {
+        "url": "https://kitaalef.com/worksheets/hidden-bike-light-what-blocks-it-g3",
+        "title": "פנס דולק שלא רואים: מה מסתיר את האור באופניים? · דף עבודה",
+        "description": "קוראים שלושה מקרים שבהם פנס או מחזיר אור אינו נראה, מזהים מה מסתיר אותו ומציעים איך לסדר זאת עם מבוגר. דף עבודה להדפסה לכיתות ד׳–ו׳, עם תשובות.",
+        "h1": "פנס דולק שלא רואים: מה מסתיר את האור באופניים?",
+        "lastmod": "2026-12-23"
+      },
+      {
+        "url": "https://kitaalef.com/worksheets/fair-test-clean-dusty-reflector-g3",
+        "title": "ניסוי הוגן: מחזיר אור נקי מול מחזיר אור מאובק · דף עבודה",
+        "description": "קוראים תוצאות של ניסוי שבודק איך לכלוך משפיע על מחזיר אור, ומוצאים טעות בתכנון של קבוצה אחרת. דף עבודה להדפסה לכיתות ד׳–ו׳, עם תשובות.",
+        "h1": "ניסוי הוגן: מחזיר אור נקי מול מחזיר אור מאובק",
+        "lastmod": "2026-12-23"
+      },
+      {
+        "url": "https://kitaalef.com/worksheets/seen-for-sure-lights-limits-g3",
+        "title": "בטוח שראו אותי? מה פנסים ומחזירי אור לא מבטיחים · דף עבודה",
+        "description": "קוראים סיפור על רכיבה בערב ומחליטים מה אפשר לדעת בוודאות ומה אי אפשר לדעת רק מכך שלרוכב יש פנס. דף עבודה להדפסה לכיתות ד׳–ו׳, עם תשובות.",
+        "h1": "בטוח שראו אותי? מה פנסים ומחזירי אור לא מבטיחים",
+        "lastmod": "2026-12-23"
+      },
+      {
+        "url": "https://kitaalef.com/worksheets/bike-light-check-steps-in-order-g3",
+        "title": "סדר הבדיקה: מה עושים קודם כשבודקים פנסים ומחזירי אור? · דף עבודה",
+        "description": "מסדרים חמישה שלבים של בדיקת פנסים ומחזירי אור לפי הסדר הנכון, ומחליטים מה עושים כשמתגלה תקלה. דף עבודה להדפסה לכיתות ד׳–ו׳, עם תשובות.",
+        "h1": "סדר הבדיקה: מה עושים קודם כשבודקים פנסים ומחזירי אור?",
+        "lastmod": "2026-12-23"
+      },
+      {
+        "url": "https://kitaalef.com/worksheets/bike-lights-when-dark-fog-rain-diary-g3",
+        "title": "מתי צריך פנסים? חושך, ערפל וגשם ביומן הרכיבה · דף עבודה",
+        "description": "קוראים יומן רכיבה של חמישה ימים ומחליטים באילו ימים היה צריך פנס לבן מלפנים, פנס אדום מאחור ומחזירי אור. דף עבודה להדפסה לכיתות ד׳–ו׳, עם תשובות.",
+        "h1": "מתי צריך פנסים? חושך, ערפל וגשם ביומן הרכיבה",
+        "lastmod": "2026-12-23"
+      },
+      {
+        "url": "https://kitaalef.com/learn/bike-lights-reflect",
+        "title": "פנסים ומחזירי אור באופניים. איך בודקים מה רואים בחושך? | KitaAlef",
+        "description": "בבדיקה עם מבוגר מבחינים בין שני סוגי אביזרים. פנס תקין ודולק מפיק אור. מחזיר אור זקוק לאור שמגיע אליו ממקור אחר. עם דוגמה ברורה.",
+        "h1": "פנסים ומחזירי אור באופניים. איך בודקים מה רואים בחושך?",
+        "lastmod": "2026-12-22"
+      }
+    ],
+    "previews": [
+      {
+        "slug": "bike-light-colors-check-n13",
+        "sha256": "8455b081e7b7ff04087f354c3aca195deb5057261a36f9fee4f0295c71c5fb1b",
+        "previouslyVerified": true
+      },
+      {
+        "slug": "reflector-flashlight-test-n13",
+        "sha256": "09b98a19d096e045cec08f0496dc70623aafa10ad379711aa8389e4209532bf9",
+        "previouslyVerified": true
+      },
+      {
+        "slug": "bike-lights-detective-t18",
+        "sha256": "6c923e45417e7d95848b2703122821e1c5929f51657e72421f00c66aba03fe2f",
+        "previouslyVerified": true
+      },
+      {
+        "slug": "light-source-or-reflector-sorting-g3",
+        "sha256": "515e1a93c256c5b13974f0b7c7f3ab9a4d338d0cc8c44ed51a6b9ba5b159e548",
+        "previouslyVerified": true
+      },
+      {
+        "slug": "bike-light-check-table-four-bikes-g3",
+        "sha256": "5fa724795514d34ef956cb30bfbaf854a1a07e9394f221898256c4e2baf94859",
+        "previouslyVerified": true
+      },
+      {
+        "slug": "hidden-bike-light-what-blocks-it-g3",
+        "sha256": "163f4a50072df794f5da51c74d2028e8ea9c2aeb73820d25c7a3bf8d2d071ddc",
+        "previouslyVerified": true
+      },
+      {
+        "slug": "fair-test-clean-dusty-reflector-g3",
+        "sha256": "6ca456bebe2b7408804e8a2ab3b1ddb9b270664e67023c462ccfb9d86395b2de",
+        "previouslyVerified": true
+      },
+      {
+        "slug": "seen-for-sure-lights-limits-g3",
+        "sha256": "02ccbddaddc3b7f182c7b165d3516066bd9325a59da380237f9fa578128a29a2",
+        "previouslyVerified": true
+      },
+      {
+        "slug": "bike-light-check-steps-in-order-g3",
+        "sha256": "cd329774af7e6fc298f0bb2f7dfd0a5868f77d456eac429571c0d12d9d290061",
+        "previouslyVerified": true
+      },
+      {
+        "slug": "bike-lights-when-dark-fog-rain-diary-g3",
+        "sha256": "29504238558707119f56ae06e8ba9333c7eecdb35f685ab7602c61381590b62f",
+        "previouslyVerified": true
+      }
+    ],
+    "lessonLinks": 10,
+    "source": "https://www.nhtsa.gov/road-safety/bicycle-safety",
+    "sourceDigest": "bc655f7b63401b0439730b092a010a3222cefbd2fe4714ba4880d7e83ec5a691",
+    "sameSourceBytes": true,
+    "pr724Absent": [
+      "/worksheets/road6-routes",
+      "/worksheets/road6-map-key",
+      "/worksheets/road6-stop-line",
+      "/worksheets/road6-missing-distance",
+      "/worksheets/road6-attention",
+      "/worksheets/road6-poster",
+      "/worksheets/road6-message-test",
+      "/learn/safer-school-route",
+      "/learn/reaction-and-braking",
+      "/learn/road-safety-campaign"
+    ],
+    "guestaction": 401,
+    "guestfile": 401
+  },
+  "anonymousFileStatus": 401,
+  "localSignedOriginals": [
+    {
+      "slug": "bike-light-colors-check-n13",
+      "originalSHA256": "d31de5f5fe1ffa6a6e710d3697ba51df2aef4fe97ef253bb7aa12a5c46591b44",
+      "pages": 2,
+      "footerQR": [
+        "https://kitaalef.com/worksheets/bike-light-colors-check-n13",
+        "https://kitaalef.com/worksheets/bike-light-colors-check-n13"
+      ],
+      "previewMatchedLive": true,
+      "previewQR": "https://kitaalef.com/worksheets/bike-light-colors-check-n13",
+      "guest": 401,
+      "crossAccount": 403,
+      "owner": 200,
+      "noStore": true,
+      "noindex": true
+    },
+    {
+      "slug": "reflector-flashlight-test-n13",
+      "originalSHA256": "e3bd184b06523b25b74e00f43aeb98dcb6d447ea02493dacb69360deb9dab36f",
+      "pages": 2,
+      "footerQR": [
+        "https://kitaalef.com/worksheets/reflector-flashlight-test-n13",
+        "https://kitaalef.com/worksheets/reflector-flashlight-test-n13"
+      ],
+      "previewMatchedLive": true,
+      "previewQR": "https://kitaalef.com/worksheets/reflector-flashlight-test-n13",
+      "guest": 401,
+      "crossAccount": 403,
+      "owner": 200,
+      "noStore": true,
+      "noindex": true
+    },
+    {
+      "slug": "bike-lights-detective-t18",
+      "originalSHA256": "dcf11aa84a5456cb85a27be218f7554f26abf0a1c6105934132b1d3a327e9150",
+      "pages": 2,
+      "footerQR": [
+        "https://kitaalef.com/worksheets/bike-lights-detective-t18",
+        "https://kitaalef.com/worksheets/bike-lights-detective-t18"
+      ],
+      "previewMatchedLive": true,
+      "previewQR": "https://kitaalef.com/worksheets/bike-lights-detective-t18",
+      "guest": 401,
+      "crossAccount": 403,
+      "owner": 200,
+      "noStore": true,
+      "noindex": true
+    },
+    {
+      "slug": "light-source-or-reflector-sorting-g3",
+      "originalSHA256": "4bb5a5096585ebe91fba77484b97866b7160e0afafa8335dc7e58a724b23ed63",
+      "pages": 2,
+      "footerQR": [
+        "https://kitaalef.com/worksheets/light-source-or-reflector-sorting-g3",
+        "https://kitaalef.com/worksheets/light-source-or-reflector-sorting-g3"
+      ],
+      "previewMatchedLive": true,
+      "previewQR": "https://kitaalef.com/worksheets/light-source-or-reflector-sorting-g3",
+      "guest": 401,
+      "crossAccount": 403,
+      "owner": 200,
+      "noStore": true,
+      "noindex": true
+    },
+    {
+      "slug": "bike-light-check-table-four-bikes-g3",
+      "originalSHA256": "e2a7bea96df5ae55c3f114faf94561b5e0a4d7fb4c5c83d5d09930b8fa3e923b",
+      "pages": 2,
+      "footerQR": [
+        "https://kitaalef.com/worksheets/bike-light-check-table-four-bikes-g3",
+        "https://kitaalef.com/worksheets/bike-light-check-table-four-bikes-g3"
+      ],
+      "previewMatchedLive": true,
+      "previewQR": "https://kitaalef.com/worksheets/bike-light-check-table-four-bikes-g3",
+      "guest": 401,
+      "crossAccount": 403,
+      "owner": 200,
+      "noStore": true,
+      "noindex": true
+    },
+    {
+      "slug": "hidden-bike-light-what-blocks-it-g3",
+      "originalSHA256": "5c0f926aab82674f055a74205eef04821304a89e73ec755261c15e0199ea2108",
+      "pages": 2,
+      "footerQR": [
+        "https://kitaalef.com/worksheets/hidden-bike-light-what-blocks-it-g3",
+        "https://kitaalef.com/worksheets/hidden-bike-light-what-blocks-it-g3"
+      ],
+      "previewMatchedLive": true,
+      "previewQR": "https://kitaalef.com/worksheets/hidden-bike-light-what-blocks-it-g3",
+      "guest": 401,
+      "crossAccount": 403,
+      "owner": 200,
+      "noStore": true,
+      "noindex": true
+    },
+    {
+      "slug": "fair-test-clean-dusty-reflector-g3",
+      "originalSHA256": "b4825bae8550976ea60cc889e7fe2344066771dede7e83f6268853c0002afb2d",
+      "pages": 2,
+      "footerQR": [
+        "https://kitaalef.com/worksheets/fair-test-clean-dusty-reflector-g3",
+        "https://kitaalef.com/worksheets/fair-test-clean-dusty-reflector-g3"
+      ],
+      "previewMatchedLive": true,
+      "previewQR": "https://kitaalef.com/worksheets/fair-test-clean-dusty-reflector-g3",
+      "guest": 401,
+      "crossAccount": 403,
+      "owner": 200,
+      "noStore": true,
+      "noindex": true
+    },
+    {
+      "slug": "seen-for-sure-lights-limits-g3",
+      "originalSHA256": "33e1c6b34d62e404a7e005f8c54f33fff3e80f5c3308aa682364689f37ebb4b4",
+      "pages": 2,
+      "footerQR": [
+        "https://kitaalef.com/worksheets/seen-for-sure-lights-limits-g3",
+        "https://kitaalef.com/worksheets/seen-for-sure-lights-limits-g3"
+      ],
+      "previewMatchedLive": true,
+      "previewQR": "https://kitaalef.com/worksheets/seen-for-sure-lights-limits-g3",
+      "guest": 401,
+      "crossAccount": 403,
+      "owner": 200,
+      "noStore": true,
+      "noindex": true
+    },
+    {
+      "slug": "bike-light-check-steps-in-order-g3",
+      "originalSHA256": "754d6cd50e96f191bb4cf65fef4bef687902074173eb8c7ef86f0924006e66ce",
+      "pages": 2,
+      "footerQR": [
+        "https://kitaalef.com/worksheets/bike-light-check-steps-in-order-g3",
+        "https://kitaalef.com/worksheets/bike-light-check-steps-in-order-g3"
+      ],
+      "previewMatchedLive": true,
+      "previewQR": "https://kitaalef.com/worksheets/bike-light-check-steps-in-order-g3",
+      "guest": 401,
+      "crossAccount": 403,
+      "owner": 200,
+      "noStore": true,
+      "noindex": true
+    },
+    {
+      "slug": "bike-lights-when-dark-fog-rain-diary-g3",
+      "originalSHA256": "92884de816c54ab9702a18785b5f1db9379d7ef7279fd96081245bed5cf9e011",
+      "pages": 2,
+      "footerQR": [
+        "https://kitaalef.com/worksheets/bike-lights-when-dark-fog-rain-diary-g3",
+        "https://kitaalef.com/worksheets/bike-lights-when-dark-fog-rain-diary-g3"
+      ],
+      "previewMatchedLive": true,
+      "previewQR": "https://kitaalef.com/worksheets/bike-lights-when-dark-fog-rain-diary-g3",
+      "guest": 401,
+      "crossAccount": 403,
+      "owner": 200,
+      "noStore": true,
+      "noindex": true
+    }
+  ],
+  "priorSignedLiveEvidence": "content/completion/worksheet-grade-six-recheck-dec27.json#printEvidence",
+  "liveSignedBlocker": "No authorized production test account available. No new live account created.",
+  "publicBrowser": [
+    {
+      "width": 320,
+      "card": true,
+      "detail": true,
+      "focus": true,
+      "gate": true,
+      "violations": [],
+      "review": [
+        "color-contrast"
+      ]
+    },
+    {
+      "width": 390,
+      "card": true,
+      "detail": true,
+      "focus": true,
+      "gate": true,
+      "violations": [],
+      "review": [
+        "color-contrast"
+      ]
+    },
+    {
+      "width": 430,
+      "card": true,
+      "detail": true,
+      "focus": true,
+      "gate": true,
+      "violations": [],
+      "review": [
+        "color-contrast"
+      ]
+    },
+    {
+      "width": 768,
+      "card": true,
+      "detail": true,
+      "focus": true,
+      "gate": true,
+      "violations": [],
+      "review": [
+        "color-contrast"
+      ]
+    },
+    {
+      "width": 1440,
+      "card": true,
+      "detail": true,
+      "focus": true,
+      "gate": true,
+      "violations": [],
+      "review": [
+        "color-contrast"
+      ]
+    }
+  ],
+  "zoomRetry320": true,
+  "installedPWA": {
+    "width": 500,
+    "standalone": true,
+    "url": "https://kitaalef.com/worksheets/bike-light-colors-check-n13#stage-1",
+    "dialog": true
+  },
+  "contrast": "Automated review flagged a background pseudo-element. Navy rgb(20,39,70) on white under 8% watermark remained above 9:1 under worst-case opacity bounds.",
+  "buildTests": {
+    "focusedTests": 22,
+    "files": 8,
+    "protectedPairs": 6979,
+    "journey": [
+      "Desktop, public SEO, all action guards, PDFs and classroom isolation passed.",
+      "Mobile email login, Google success and cancellation with selected rating, scroll, URL and consented conversion passed.",
+      "Installed PWA: anonymous browsing, dismissal, email resume, print continuation, session, service worker and offline fallback passed."
+    ]
+  },
+  "discovery": "Public inventory {\n  '/learn': 2104,\n  '/worksheets': 7081,\n  '/magazine': 2260,\n  '/coloring': 400,\n  '/games': 60\n} Homepage [\n  '2,104שיעורים מוסברים',\n  '7,081דפי עבודה עם תשובות',\n  '2,260מדריכים במגזין',\n  '400דפי צביעה',\n  '60משחקי למידה'\n]\nChecked 15 sitemaps and 12 requested pages. Indexing unverified.",
+  "checkedPaths": [
+    "/worksheets",
+    "/learn/bike-lights-reflect",
+    "/worksheets/bike-light-colors-check-n13",
+    "/worksheets/reflector-flashlight-test-n13",
+    "/worksheets/bike-lights-detective-t18",
+    "/worksheets/light-source-or-reflector-sorting-g3",
+    "/worksheets/bike-light-check-table-four-bikes-g3",
+    "/worksheets/hidden-bike-light-what-blocks-it-g3",
+    "/worksheets/fair-test-clean-dusty-reflector-g3",
+    "/worksheets/seen-for-sure-lights-limits-g3",
+    "/worksheets/bike-light-check-steps-in-order-g3",
+    "/worksheets/bike-lights-when-dark-fog-rain-diary-g3"
+  ],
+  "providerReceipts": {
+    "sitemaps": [
+      "2026-12-27T10:49:28.332103671Z",
+      "Search Console sitemap resubmit submitted 9 sitemap(s)"
+    ],
+    "inspections": [
+      "2026-12-28T02:50:36.568503814Z",
+      "SEO coverage done 2 inspected 0 IndexNow 7138/13075 indexed"
+    ],
+    "crawl": [
+      "2026-12-28T03:51:41.312090315Z",
+      "KitaAlef verified release canonicals 176f3a9be7248e093ce48b75c4caee6cb9aa865a 13075"
+    ],
+    "submit": [
+      "2026-12-28T03:51:44.244192995Z",
+      "IndexNow submitted {\"urls\":8,\"known\":13087}"
+    ],
+    "bingWebmasterKeyPresent": false,
+    "branchBase": "dfcf04d26d9ec846d1d62df8d55cbc918265b6fc",
+    "pr724Head": "dd6080d5e06dd276b60041aa7fbc7fc04d736d2f"
+  },
+  "worksheetInspectionPaths": 1542,
+  "indexing": "No new worksheet submission. Eight acknowledged revisions were for News. No new individual Google inspection verdicts available here."
+}
