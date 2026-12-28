@@ -3,6 +3,15 @@ import type { Locale } from "../i18n/config";
 // Expose a link only after matching its public story in the requested language.
 export const activities = [
   {
+    slug: "exeter-contrail-prediction", anchor: "forecast-lab",
+    title: {
+      he: "בדיקת תחזית · מה ההבדל בין דיוק התחזיות לשיעור הגילוי?",
+      en: "Checking a forecast · How do precision and recall differ?",
+      ar: "فحص التوقعات · ما الفرق بين الدقة ونسبة الاكتشاف؟",
+      ru: "Проверяем прогноз · Чем точность отличается от полноты?",
+    },
+  },
+  {
     slug: "science-fair-alumni-grid-questions", anchor: "energy-shift",
     title: {
       he: "צריכת חשמל לפי שעה · איך מקטינים את שיא הצריכה?",
