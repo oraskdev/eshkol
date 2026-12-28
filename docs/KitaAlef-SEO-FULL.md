@@ -1,5 +1,7 @@
 # KitaAlef · Production, content and SEO acceptance
 
+[December 28 · Campus closures and indexing evidence](KitaAlef-CAMPUS-2026-12-28.md) · [Live receipts](../content/completion/campus-dec28-live.json)
+
 [December 28 · Live worksheet coverage and lesson age review](KitaAlef-WORKSHEET-SOURCES-2026-12-28.md) · [Source and print receipts](../content/completion/worksheet-cb11d8be-live.json)
 
 [December 28 · Mean exposure and inspection gaps](KitaAlef-EXPOSURE-2026-12-28.md) · [Live receipts](../content/completion/exposure-dec28-live.json)
