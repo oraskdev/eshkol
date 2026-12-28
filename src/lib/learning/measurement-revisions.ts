@@ -3,6 +3,13 @@ import textReview from "./text-review-paths.json";
 
 // UTC date of the most recent substantive learning resource edit, retained across builds.
 const recorded: Record<string, string> = {
+  "/learn/ru-preschool-count-once": "2026-12-28",
+  "/learn/ru-preschool-match-pairs": "2026-12-28",
+  "/learn/ru-preschool-repeat-a-pattern": "2026-12-28",
+  "/russian": "2026-12-28",
+  "/ru/russian": "2026-12-28",
+  "/ar/russian": "2026-12-28",
+  "/en/russian": "2026-12-28",
   "/worksheets/hanukkah-reading-grandma-dreidel": "2026-12-28",
   "/worksheets/story-order-seed-v4": "2026-12-28",
   "/worksheets/morning-routine-sequence-v4": "2026-12-28",

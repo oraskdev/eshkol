@@ -1,0 +1,35 @@
+.play {
+  padding: clamp(12px, 3vw, 24px);
+  margin-block: 24px;
+  border-radius: 18px;
+  border: 1px solid #acc9e4;
+  background: #f3f8ff;
+  color: #142746;
+  overflow-wrap: anywhere;
+}
+.diagram { width: max-content; margin: 20px auto; }
+.diagram span {
+  display: inline-block;
+  width: clamp(24px, 7vw, 44px);
+  font: bold clamp(20px, 6vw, 34px)/1.35 system-ui, sans-serif;
+  text-align: center;
+  color: #225095;
+}
+.diagram div:nth-child(even) span { color: #943f17; }
+.answers { display: flex; flex-wrap: wrap; gap: 10px; margin-top: 16px; }
+.play button {
+  font: inherit;
+  font-weight: 700;
+  cursor: pointer;
+  padding: 10px 14px;
+  min-width: 48px;
+  min-height: 48px;
+  max-width: 100%;
+  border: 2px solid #23559c;
+  border-radius: 12px;
+  color: #163968;
+  background: white;
+}
+.play button[aria-pressed=true], .play .next { color: white; background: #194885; }
+.play button:disabled { background: #e4ebf5; color: #485e7b; border-color: #97aac5; cursor: default; }
+.play button:focus-visible, .play h2:focus-visible { outline: 3px solid #983908; outline-offset: 3px; }
