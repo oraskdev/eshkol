@@ -174,10 +174,11 @@ const recorded: Record<string, string> = {
   "/learn/binomial-probability-exactly-k": "2026-12-17",
   "/learn/linear-search-worst-case": "2026-12-17",
   "/learn/binary-search-interval": "2026-12-17",
-  "/news": "2026-12-27",
-  "/ar/news": "2026-12-27",
-  "/ru/news": "2026-12-27",
-  "/en/news": "2026-12-27",
+  // All four catalogs gained the Colby story at the verified write time on December 28.
+  "/news": "2026-12-28T00:21:44.896Z",
+  "/ar/news": "2026-12-28T00:21:44.896Z",
+  "/ru/news": "2026-12-28T00:21:44.896Z",
+  "/en/news": "2026-12-28T00:21:44.896Z",
   "/news/editorial": "2026-12-14",
   // First published in 8e2e54f on 14 December, including the translated editions.
   "/ar/stock-market-for-kids": "2026-12-14",
