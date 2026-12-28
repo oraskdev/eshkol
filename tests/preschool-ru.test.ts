@@ -7,6 +7,9 @@ import explanations from "../src/lib/learning/lesson-explanations.json";
 import { measurementRevisions } from "../src/lib/learning/measurement-revisions";
 
 const lessons = {
+  "ru-preschool-sort-shapes": ["גן 3–4", "Квадрат"],
+  "ru-preschool-picture-votes": ["גן 4–5", "На два"],
+  "ru-preschool-hidden-stars": ["גן 5–6", "Четыре"],
   "ru-preschool-count-once": ["גן 4–5", "Пять"],
   "ru-preschool-match-pairs": ["גן 5–6", "Две тарелки"],
   "ru-preschool-repeat-a-pattern": ["גן 4–5", "Цветок, лист"],
@@ -84,4 +87,34 @@ it("checks the triangles by side count and measures the drawn paths by unit inte
   expect(d).toHaveLength(4);
   expect(e.length - f.length).toBe(3);
   expect(paths.map(r => r.answer)).toEqual(["Нижняя", "Четыре", "Три"]);
+});
+
+it("checks the sort rule, the position of both squares and the printed exception", () => {
+  const [left, three, edges] = russianPlay["ru-preschool-sort-shapes"]!;
+  const names: Record<string, string> = { "▲": "Треугольник", "■": "Квадрат", "●": "Круг" };
+  expect(left.picture.split(" ").filter(s => s !== "●").map(s => names[s])).toEqual([left.answer]);
+  expect(three.picture.split(" ").filter(s => s === "▲").map(s => names[s])).toEqual([three.answer]);
+  expect(edges.picture.split(" ")).toEqual(["■", "▲", "■"]);
+  expect(edges.answer).toBe("По краям");
+  expect(questions["ru-preschool-sort-shapes"][1]).toBe(names["■"]);
+});
+
+it("recounts the votes from the two rows and computes the hidden part from each whole", () => {
+  const charts = russianPlay["ru-preschool-picture-votes"]!;
+  const rows = charts.map(r => {
+    expect(r.labels).toHaveLength(2);
+    return r.picture.split("\n").map(line => line.split(" ").filter(s => s === "●").length);
+  });
+  expect(charts[0].answer).toBe(charts[0].labels![rows[0].indexOf(Math.max(...rows[0]))]);
+  expect(rows[1][0]).toBe(rows[1][1]);
+  expect(charts[1].answer).toBe("Поровну");
+  expect(Number(charts[2].answer)).toBe(rows[2][0] + rows[2][1]);
+  const rounds = russianPlay["ru-preschool-hidden-stars"]!;
+  expect(rounds.map(r => r.total)).toEqual([3, 4, 5]);
+  for (const r of rounds) {
+    expect(r.picture.split(" ").every(s => s === "★")).toBe(true);
+    expect(Number(r.answer) + r.picture.split(" ").length).toBe(r.total);
+  }
+  expect(questions["ru-preschool-picture-votes"][1]).toBe(["", "На один", "На два"][4 - 2]);
+  expect(questions["ru-preschool-hidden-stars"][1]).toBe(["", "Одна", "Две", "Три", "Четыре"][5 - 1]);
 });
