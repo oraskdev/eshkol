@@ -1,3 +1,4 @@
+import { verifyCampus } from "./campus.mjs";
 import { verifyExposure } from "./exposure.mjs";
 import { verifyForecast } from "./forecast.mjs";
 import { verifyEnergyShift } from "./energy-shift.mjs";
@@ -235,6 +236,7 @@ try {
   await verifyChangeLab(browser, base);
   await verifyMinuteLab(browser, base);
   await verifyPlantingMap(browser, base, db);
+  await verifyCampus(browser, base, db);
   await verifyExposure(browser, base, db);
   await verifyForecast(browser, base, db);
   await verifyEnergyShift(browser, base, db);

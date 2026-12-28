@@ -69,7 +69,7 @@ export async function editionInspections({ articles }: Pick<Today, "articles">) 
   const byUrl = new Map(rows.map(row => [row.url, row]));
   return articles.map(article => {
     const record = byUrl.get(SITE + article.path);
-    if (!record?.inspectedAt) return { ...article, canonical:"unknown" as const, checked:null, crawl:null, group:"missing" as const, timing:null, status:"אין בדיקה שמורה" };
+    if (!record?.inspectedAt) return { ...article, confirmed:false, canonical:"unknown" as const, checked:null, crawl:null, group:"missing" as const, timing:null, status:"אין בדיקה שמורה" };
     const state = classifyState(record.verdict, record.coverageState);
     // A failed lookup may leave a previous canonical behind. Keep provider URLs private.
     const canonical = state === "error" || !record.googleCanonical ? "unknown" as const
@@ -82,6 +82,8 @@ export async function editionInspections({ articles }: Pick<Today, "articles">) 
     const assessment = state === "error"
       ? { group:"failed" as const, timing:"נדרשת בדיקה חוזרת." }
       : compareRevision(article, checked, crawl);
-    return { ...article, canonical, checked, crawl, ...assessment, status };
+    // Require direct evidence for this revision and URL, even if an older coverage label survives.
+    const confirmed = assessment.group === "current" && canonical === "same" && record.verdict === "PASS";
+    return { ...article, confirmed, canonical, checked, crawl, ...assessment, status };
   });
 }

@@ -3,6 +3,15 @@ import type { Locale } from "../i18n/config";
 // Expose a link only after matching its public story in the requested language.
 export const activities = [
   {
+    slug: "hechinger-institution-campus-count", anchor: "campus-lab",
+    title: {
+      he: "סגירת קמפוסים · כמה מכללות נסגרו?",
+      en: "Campus closures · How many colleges closed?",
+      ar: "إغلاق الفروع الجامعية · كم كلية أُغلقت؟",
+      ru: "Закрытие кампусов · Сколько колледжей закрылось?",
+    },
+  },
+  {
     slug: "colby-photography-exposure-time", anchor: "exposure-lab",
     title: {
       he: "זמן חשיפה ממוצע · מה הגבול לתמונה האחרונה?",

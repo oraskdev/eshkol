@@ -334,13 +334,19 @@ function StoryChecks({ rows }: { rows: Awaited<ReturnType<typeof editionInspecti
     const pending = LOCALES.filter(locale => !missing.includes(locale) &&
       !editions.some(row => row.locale === locale && row.group === "current"));
     const original = editions.find(row => row.locale === "he") ?? editions[0];
-    return { slug, original, missing, pending };
+    const unconfirmed = editions.filter(row => row.group === "current" && !row.confirmed);
+    return { slug, original, missing, pending, unconfirmed };
   });
   const gaps = coverage.filter(row => row.missing.length || row.pending.length);
+  const unresolved = coverage.filter(row => row.unconfirmed.length);
+  const confirmed = coverage.filter(row => !row.missing.length && !row.pending.length && !row.unconfirmed.length);
   return <>
     <h4>עדכניות הבדיקות לפי כתבה</h4>
     <p>בדיקה וסריקה עדכניות בכל ארבע השפות · <strong>{stories.size - gaps.length} מתוך {stories.size}</strong> כתבות.
       {" "}הספירה מתייחסת למועד הבדיקה והסריקה בלבד. היא אינה מעידה על הכללה באינדקס או על התאמת הכתובת הקנונית.</p>
+    <p>אישור הכללה באינדקס בכל ארבע השפות · <strong>{confirmed.length} מתוך {stories.size}</strong> כתבות.
+      {" "}נדרשות בדיקה וסריקה עדכניות, תוצאת <bdi>PASS</bdi> וכתובת קנונית תואמת בכל שפה.
+      היעדר אישור אינו מוכיח שהעמוד הוסר.</p>
     {gaps.length > 0 && <details>
       <summary>כתבות שדורשות השלמה או בדיקה חוזרת · {gaps.length}</summary>
       <ul>
@@ -350,6 +356,15 @@ function StoryChecks({ rows }: { rows: Awaited<ReturnType<typeof editionInspecti
           {pending.length > 0 && <div>ממתינים לבדיקה ולסריקה עדכניות · {pending.map(l => LOCALE_NAMES[l]).join(" · ")}</div>}
         </li>)}
       </ul>
+    </details>}
+    {unresolved.length > 0 && <details>
+      <summary>בדיקות עדכניות ללא אישור לכתובת המהדורה · {unresolved.length} כתבות</summary>
+      <ul>{unresolved.map(({ slug, unconfirmed }) => <li key={slug}>
+        {unconfirmed.map(row => <div key={row.path}>
+          <bdi lang={row.locale}>{row.title}</bdi>
+          {" "}· {LOCALE_NAMES[row.locale]} · {row.canonical === "unknown" ? "בחירת הכתובת אינה ידועה" : row.canonical === "different" ? row.status : "אין תוצאה חיובית מפורשת"}
+        </div>)}
+      </li>)}</ul>
     </details>}
   </>;
 }
