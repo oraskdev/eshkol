@@ -1,5 +1,7 @@
 # Worksheet UX and curriculum correction — integrated with latest preview implementation
 
+[December 28 · Grades 1–3 English listening](KitaAlef-EARLY-ENGLISH-2026-12-28.md) · [Live checks](../content/completion/worksheet-aa5e8b91-live.json)
+
 [December 28 · Live worksheet coverage and lesson age review](KitaAlef-WORKSHEET-SOURCES-2026-12-28.md) · [Source and print receipts](../content/completion/worksheet-cb11d8be-live.json)
 
 [December 28 · Worksheet coverage and Grade 6 verification](KitaAlef-WORKSHEETS-2026-12-28.md) · [Live counts and print checks](../content/completion/worksheet-176f3a9b-live.json)
