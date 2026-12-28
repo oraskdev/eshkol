@@ -320,6 +320,40 @@ const checkGroups = [
   ["current", "הבדיקה והסריקה מעודכנות"],
 ] as const;
 
+function StoryChecks({ rows }: { rows: Awaited<ReturnType<typeof editionInspections>> }) {
+  // The language prefix varies. The final public slug identifies the shared story.
+  const stories = new Map<string, typeof rows>();
+  for (const row of rows) {
+    const slug = row.path.slice(row.path.lastIndexOf("/") + 1);
+    const group = stories.get(slug) ?? [];
+    group.push(row);
+    stories.set(slug, group);
+  }
+  const coverage = Array.from(stories, ([slug, editions]) => {
+    const missing = LOCALES.filter(locale => !editions.some(row => row.locale === locale));
+    const pending = LOCALES.filter(locale => !missing.includes(locale) &&
+      !editions.some(row => row.locale === locale && row.group === "current"));
+    const original = editions.find(row => row.locale === "he") ?? editions[0];
+    return { slug, original, missing, pending };
+  });
+  const gaps = coverage.filter(row => row.missing.length || row.pending.length);
+  return <>
+    <h4>עדכניות הבדיקות לפי כתבה</h4>
+    <p>בדיקה וסריקה עדכניות בכל ארבע השפות · <strong>{stories.size - gaps.length} מתוך {stories.size}</strong> כתבות.
+      {" "}הספירה מתייחסת למועד הבדיקה והסריקה בלבד. היא אינה מעידה על הכללה באינדקס או על התאמת הכתובת הקנונית.</p>
+    {gaps.length > 0 && <details>
+      <summary>כתבות שדורשות השלמה או בדיקה חוזרת · {gaps.length}</summary>
+      <ul>
+        {gaps.map(({slug, original, missing, pending}) => <li key={slug}>
+          <bdi lang={original.locale}>{original.title}</bdi>
+          {missing.length > 0 && <div>חסרה מהדורה · {missing.map(l => LOCALE_NAMES[l]).join(" · ")}</div>}
+          {pending.length > 0 && <div>ממתינים לבדיקה ולסריקה עדכניות · {pending.map(l => LOCALE_NAMES[l]).join(" · ")}</div>}
+        </li>)}
+      </ul>
+    </details>}
+  </>;
+}
+
 export function EditionInspections({ rows, day }: { day?: string; rows: Awaited<ReturnType<typeof editionInspections>> | null }) {
   if (!rows) return <p role="status">נתוני הבדיקות של מהדורות היום אינם זמינים כרגע.</p>;
   if (!rows.length) return <p>עדיין אין מהדורות שפורסמו היום לבדיקה.</p>;
@@ -336,6 +370,7 @@ export function EditionInspections({ rows, day }: { day?: string; rows: Awaited<
       {" "}<bdi>same</bdi> מציין את כתובת המהדורה, <bdi>different</bdi> מציין כתובת אחרת
       ו־<bdi>unknown</bdi> מציין שאין נתון זמין. הקוד אינו אישור להכללה באינדקס.
     </p>}
+    <StoryChecks rows={rows} />
     <h4>בחירת כתובת קנונית לפי הבדיקה השמורה</h4>
     <p>כתובת המהדורה נבחרה ב־{same} מהדורות. כתובת אחרת נבחרה ב־{different.length} מהדורות.
       {" "}אין נתון על הבחירה ב־{rows.length - same - different.length} מהדורות, כולל בדיקות שנכשלו.</p>
