@@ -8,6 +8,14 @@ import styles from "./RussianPlay.module.css";
 const rotation: Record<string, number> = { "▲": 0, "▶": 90, "▼": 180, "◀": 270 };
 
 function Shape({ symbol }: { symbol: string }) {
+  if (symbol === "●" || symbol === "★") {
+    return (
+      <svg viewBox="0 0 40 40" aria-hidden="true">
+        {symbol === "●" ? <circle cx="20" cy="20" r="15" /> :
+          <polygon points="20,1 25,14 39,15 28,24 32,38 20,30 8,38 12,24 1,15 15,14" />}
+      </svg>
+    );
+  }
   if (symbol === "◆" || symbol === "■") {
     return <svg viewBox="0 0 40 40" aria-hidden="true">
       <rect x="7" y="7" width="26" height="26" transform={symbol === "◆" ? "rotate(45 20 20)" : undefined} />
