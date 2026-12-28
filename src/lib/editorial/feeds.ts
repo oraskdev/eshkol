@@ -1,5 +1,5 @@
 import firstPublished from "../../../content/seo/first-published.json";
-import { modifiedDate, publicationVariants } from "./news-editions";
+import { editionsFor, modifiedDate, publicationVariants } from "./news-editions";
 import { LOCALES, localePath, TRANSLATED_PATHS } from "@/lib/i18n/config";
 import { measurementRevisions } from "@/lib/learning/measurement-revisions";
 import { prisma } from "@/lib/db";
@@ -131,9 +131,38 @@ function alternates(path: string) {
     '<xhtml:link rel="alternate" hreflang="x-default" href="' + xml(SITE + path) + '"/>';
 }
 
-function sitemapEntry(path: string, extra = "") {
+// A News archive also changes when a story appears. Use the same public
+// window and translation digest as Archive. Don't use build or request time.
+async function latestNewsCard(now: Date, translated: boolean) {
+  const where = { channel: "news", status: "PUBLISHED" as const, publishedAt: { lte: now } };
+  if (!translated) {
+    const row = await prisma.publication.findFirst({
+      where, orderBy: { publishedAt: "desc" }, select: { publishedAt: true },
+    });
+    return row?.publishedAt?.toISOString();
+  }
+  // Translations are approved together. Walk past pending corrections,
+  // loading only a bounded number of article bodies at once.
+  const take = 20;
+  const page = (cursor?: string) => prisma.publication.findMany({
+    where,
+    orderBy: [{ publishedAt: "desc" }, { slug: "asc" }],
+    ...(cursor ? { cursor: { slug: cursor }, skip: 1 } : {}),
+    take,
+    select: { slug: true, title: true, intro: true, publishedAt: true, sections: true },
+  });
+  let rows = await page();
+  for (;;) {
+    const newest = rows.find(row => editionsFor(row));
+    if (newest || rows.length < take) return newest?.publishedAt?.toISOString();
+    rows = await page(rows[rows.length - 1].slug);
+  }
+}
+
+function sitemapEntry(path: string, extra = "", latestCard?: string) {
   // A recorded revision wins; otherwise the date the page was first published (git history).
-  const revised = measurementRevisions[path] ?? (firstPublished as Record<string, string>)[path];
+  const recorded = measurementRevisions[path] ?? (firstPublished as Record<string, string>)[path];
+  const revised = latestCard && (!recorded || latestCard > recorded) ? latestCard : recorded;
   return "<url><loc>" + xml(SITE + path) + "</loc>" +
     (revised ? "<lastmod>" + revised + "</lastmod>" : "") + extra + "</url>";
 }
@@ -207,16 +236,19 @@ export async function mapXML(file: string, now = new Date()) {
       .join("");
   } else if (map === "languages") {
     // Arabic, English and Russian versions of fully translated pages, each listing every language.
+    const latest = await latestNewsCard(now, true);
     const paths = [...TRANSLATED_PATHS];
     content = paths
-      .flatMap((path) => LOCALES.filter((l) => l !== "he").map((l) => sitemapEntry(localePath(l, path), alternates(path))))
+      .flatMap((path) => LOCALES.filter((l) => l !== "he").map((l) => sitemapEntry(localePath(l, path), alternates(path), path === "/news" ? latest : undefined)))
       .slice(offset, offset + sitemapPageSize)
       .join("");
-  } else
+  } else {
+    const latest = map === "site" ? await latestNewsCard(now, false) : undefined;
     content = (publicGroups().get(map) ?? [])
       .slice(offset, offset + sitemapPageSize)
-      .map((path) => sitemapEntry(path, TRANSLATED_PATHS.has(path) ? alternates(path) : ""))
+      .map((path) => sitemapEntry(path, TRANSLATED_PATHS.has(path) ? alternates(path) : "", path === "/news" ? latest : undefined))
       .join("");
+  }
   if (page > 1 && !content) return new Response(null, { status: 404 });
   return respondXML(
     '<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">' +
