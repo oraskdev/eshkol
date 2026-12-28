@@ -1,5 +1,7 @@
 # KitaAlef Growth Intelligence — implementation and acceptance
 
+[December 28 · Russian preschool sorting, votes and hidden quantities](KitaAlef-PICTURE-VOTES-2026-12-28.md) · [Live verification](../content/completion/picture-votes-dec28-live.json)
+
 [December 28 · Russian preschool geometry and measurement](KitaAlef-GEOMETRY-RU-2026-12-28.md) · [Live verification](../content/completion/geometry-ru-dec28-live.json)
 
 [December 28 · Russian preschool math](KitaAlef-PRESCHOOL-RU-2026-12-28.md) · [Live verification](../content/completion/preschool-ru-dec28-live.json)

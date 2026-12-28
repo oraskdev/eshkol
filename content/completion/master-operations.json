@@ -1,7 +1,7 @@
 {
   "specification": "Master Completion, Growth Intelligence & Autonomous Operations, sections 1–26",
-  "verifiedAt": "2026-12-28T19:26:17+00:00",
-  "verifiedRelease": "874ab6804174119842d29e55b2ce3bb575c60b8b",
+  "verifiedAt": "2026-12-28T21:00:42+00:00",
+  "verifiedRelease": "ffd55e65a53b517e5aecc42bddfbebcdd50fe38c",
   "worksheetsAutomation": "Automation_e58f29f628588191a7618304ed85e1d5",
   "growthAutomation": "Automation_129a876ce01081918ed3114a92204970",
   "terms": "Coverage pairs without age-matched primary evidence are tracked separately. Public URLs, distinct worked prompts, explanation sections, computer capabilities and provider index membership are different measurements.",
@@ -12,12 +12,12 @@
       "target": "Both active branches, PR 84 and subsequent approved PRs",
       "verifiedProductionCount": null,
       "remaining": "Future independent authoring may create new pending changes",
-      "qualityVerification": "Regular merge #773 reached production and handoff. Conflicting PR #724 is excluded.",
+      "qualityVerification": "PR 774 merged normally. Active branches aligned. Preserve conflicting worksheet PR 724.",
       "dependencies": "GitHub and Render deployment receipts",
       "status": "verified_release",
-      "productionEvidence": "content/completion/worksheet-874ab680-live.json",
+      "productionEvidence": "content/completion/picture-votes-dec28-live.json",
       "nextAction": "Review ancestry, preserve publisher changes and merge tested work.",
-      "lastCheckedAt": "2026-12-28T19:26:17+00:00",
+      "lastCheckedAt": "2026-12-28T21:00:42+00:00",
       "grantLabEvidence": "content/completion/grant-lab-dec27-live.json"
     },
     {
@@ -156,9 +156,9 @@
       "qualityVerification": "Preschool activities added to the Russian hub with direct links and worked explanations. Content totals passed. Continue age and language reviews.",
       "dependencies": "Curriculum, sources and editorial proof",
       "status": "verified_release",
-      "productionEvidence": "content/completion/geometry-ru-dec28-live.json",
+      "productionEvidence": "content/completion/picture-votes-dec28-live.json",
       "nextAction": "Sample learner-facing skills and grade suitability. Preserve the separate worksheet track.",
-      "lastCheckedAt": "2026-12-28T18:09:55+00:00",
+      "lastCheckedAt": "2026-12-28T21:00:42+00:00",
       "clockReadingEvidence": "content/completion/clock-reading-live.json",
       "lengthExplorerEvidence": "content/completion/length-explorer-live.json",
       "massVolumeLabEvidence": "content/completion/mass-volume-lab-live.json",
@@ -265,9 +265,9 @@
       "qualityVerification": "All 40 December 28 editions verified again after deployment. Ten source checks passed. Four held stories remain unpublished.",
       "dependencies": "Official sources and Render scheduler",
       "status": "in_progress",
-      "productionEvidence": "content/completion/geometry-ru-dec28-live.json",
+      "productionEvidence": "content/completion/picture-votes-dec28-live.json",
       "nextAction": "Keep the daily cap closed on December 28. Check UNCG before December 29 at 14:54 UTC, verify publisher holds and screen for duplicates.",
-      "lastCheckedAt": "2026-12-28T18:09:55+00:00",
+      "lastCheckedAt": "2026-12-28T21:00:42+00:00",
       "newsHoldsEvidence": "content/completion/division-news-live.json",
       "newsHoldsVerification": "Verified a previously missed Library of Congress teaching article against the first-party feed. Five isolated holds grouped by four reasons without free text. Live privileged verification remains pending.",
       "draftChecksEvidence": "content/completion/primes-draft-live.json",
@@ -300,12 +300,12 @@
       "target": "824 research groups, 4739 phrases and ongoing canonical discovery",
       "verifiedProductionCount": null,
       "remaining": "Open until item-level acceptance",
-      "qualityVerification": "Discovery passed for all 15 sitemaps and 54 public pages. Pending inspection paths retained separately.",
+      "qualityVerification": "Discovery passed for all 15 sitemaps and 57 public pages. Pending inspection paths retained separately.",
       "dependencies": "Crawl, keyword review, authorized providers",
       "status": "in_progress",
-      "productionEvidence": "content/completion/geometry-ru-dec28-live.json",
-      "nextAction": "Keep 2,345 active paths and 298 additional unresolved URLs for the existing inspection runner. Prioritize new lessons and high-impression opportunities.",
-      "lastCheckedAt": "2026-12-28T18:09:55+00:00",
+      "productionEvidence": "content/completion/picture-votes-dec28-live.json",
+      "nextAction": "Keep 2,360 active paths and 288 additional unresolved URLs for the existing inspection runner. Prioritize new lessons and high-impression opportunities.",
+      "lastCheckedAt": "2026-12-28T21:00:42+00:00",
       "lessonNavigationEvidence": "content/completion/sorting-links-live.json",
       "lessonNavigationCheck": "Matched by age, subject and language. Verified canonical links on ten live pages. Ranking and traffic outcomes remain unconfirmed.",
       "lastLessonCheck": "2026-12-12T14:28:51.605237+00:00",
@@ -441,9 +441,9 @@
       "qualityVerification": "Isolated national dashboard and CSV restricted to the super-admin. Live anonymous report gates passed. Authenticated production access remains untested.",
       "dependencies": "Authorised accounts and regression tests",
       "status": "in_progress",
-      "productionEvidence": "content/completion/geometry-ru-dec28-live.json",
+      "productionEvidence": "content/completion/picture-votes-dec28-live.json",
       "nextAction": "Verify all routes and exports under guest, classroom admin and super-admin roles.",
-      "lastCheckedAt": "2026-12-28T18:09:55+00:00"
+      "lastCheckedAt": "2026-12-28T21:00:42+00:00"
     },
     {
       "section": "25",
@@ -485,12 +485,12 @@
       "target": "Russian site language (/ru) with complete interface translation, a Russian hub for olim (/russian) explaining the Israeli school system, and Russian lessons, worksheets and guides rendered left-to-right with Russian labels and print",
       "verifiedProductionCount": null,
       "remaining": "Native-language review, additional preschool subjects and Russian guide coverage assessment.",
-      "qualityVerification": "Three Russian preschool lessons and nine interactive rounds live. Four localized hubs list 141 lessons and 270 worksheets. Lesson print QR and signed local owner checks passed.",
+      "qualityVerification": "Three Russian preschool lessons and nine interactive rounds live. Four localized hubs list 144 lessons and 270 worksheets. Lesson print QR and signed local owner checks passed.",
       "dependencies": "Authored Russian content (editions with lang ru, lessons and worksheets with lang ru); native-speaker review of interface strings",
       "status": "in_progress",
-      "productionEvidence": "content/completion/geometry-ru-dec28-live.json",
+      "productionEvidence": "content/completion/picture-votes-dec28-live.json",
       "nextAction": "Review more early years topics with primary sources. Coordinate any worksheet needs with the worksheet track.",
-      "lastCheckedAt": "2026-12-28T18:09:55+00:00"
+      "lastCheckedAt": "2026-12-28T21:00:42+00:00"
     }
   ],
   "content": {
@@ -507,14 +507,14 @@
     },
     "lessons": {
       "target": 2000,
-      "verifiedProductionCount": 2114,
+      "verifiedProductionCount": 2117,
       "remaining": 0,
-      "qualityVerification": "Current public totals after revising ten English listening sheets and adding two age-specific lessons. No new worksheet URLs.",
+      "qualityVerification": "Three Russian preschool lessons with detailed explanations verified in production. Nine in-page rounds are excluded from the exercise total.",
       "dependencies": "Verified educational resources",
       "status": "met",
-      "productionEvidence": "content/completion/worksheet-874ab680-live.json",
+      "productionEvidence": "content/completion/picture-votes-dec28-live.json",
       "nextAction": "Verify current production and complete remaining educational scope",
-      "lastCheckedAt": "2026-12-28T19:26:17+00:00"
+      "lastCheckedAt": "2026-12-28T21:00:42+00:00"
     },
     "worksheets": {
       "target": 5000,
@@ -584,14 +584,14 @@
     },
     "publicPagesExcludingNews": {
       "target": 9600,
-      "verifiedProductionCount": 12090,
+      "verifiedProductionCount": 12093,
       "remaining": 0,
-      "qualityVerification": "Current public totals after revising ten English listening sheets and adding two age-specific lessons. No new worksheet URLs.",
+      "qualityVerification": "Three Russian preschool lessons with detailed explanations verified in production. Nine in-page rounds are excluded from the exercise total.",
       "dependencies": "Verified educational resources",
       "status": "met",
-      "productionEvidence": "content/completion/worksheet-874ab680-live.json",
+      "productionEvidence": "content/completion/picture-votes-dec28-live.json",
       "nextAction": "Verify current production and complete remaining educational scope",
-      "lastCheckedAt": "2026-12-28T19:26:17+00:00"
+      "lastCheckedAt": "2026-12-28T21:00:42+00:00"
     },
     "reviewedIntents": {
       "target": 824,
@@ -619,23 +619,23 @@
       "target": 50000,
       "verifiedProductionCount": 53539,
       "remaining": 0,
-      "qualityVerification": "Current public totals after revising ten English listening sheets and adding two age-specific lessons. No new worksheet URLs.",
+      "qualityVerification": "Three Russian preschool lessons with detailed explanations verified in production. Nine in-page rounds are excluded from the exercise total.",
       "dependencies": "Verified educational resources",
       "status": "met",
-      "productionEvidence": "content/completion/worksheet-874ab680-live.json",
+      "productionEvidence": "content/completion/picture-votes-dec28-live.json",
       "nextAction": "Sample age fit, clarity and mathematical variety in each skill. Preserve the independent solver and repeat delivery checks on revision.",
-      "lastCheckedAt": "2026-12-28T19:26:17+00:00"
+      "lastCheckedAt": "2026-12-28T21:00:42+00:00"
     },
     "detailedExplanations": {
       "target": 1000,
-      "verifiedProductionCount": 1031,
+      "verifiedProductionCount": 1034,
       "remaining": 0,
       "qualityVerification": "Three Russian preschool lessons with detailed explanations verified in production. Nine in-page rounds are excluded from the exercise total.",
       "dependencies": "Verified educational resources",
       "status": "complete",
-      "productionEvidence": "content/completion/geometry-ru-dec28-live.json",
+      "productionEvidence": "content/completion/picture-votes-dec28-live.json",
       "nextAction": "Verify current production and complete remaining educational scope",
-      "lastCheckedAt": "2026-12-28T18:09:55+00:00"
+      "lastCheckedAt": "2026-12-28T21:00:42+00:00"
     },
     "calendarAndInstitutionPages": {
       "target": 300,
@@ -649,7 +649,7 @@
       "lastCheckedAt": "2026-12-20T01:12:37.722955+00:00"
     }
   },
-  "deployment": "dep-dcpaoja9lscs73e1d89g",
+  "deployment": "dep-dcpc4dtckfvc73b82p7g",
   "automationReceipts": [
     {
       "id": "Automation_e58f29f628588191a7618304ed85e1d5",
@@ -4272,16 +4272,16 @@
     "productionAccess": "Guest boundary verified. Signed-in tutor totals remain private and unverified."
   },
   "russianPreschoolVerification": {
-    "report": "docs/KitaAlef-GEOMETRY-RU-2026-12-28.md",
-    "evidence": "content/completion/geometry-ru-dec28-live.json",
-    "checkedAt": "2026-12-28T18:09:55+00:00",
-    "release": "d5b058d7c1b36bb96e1a160057383301ddc77c9c",
+    "report": "docs/KitaAlef-PICTURE-VOTES-2026-12-28.md",
+    "evidence": "content/completion/picture-votes-dec28-live.json",
+    "checkedAt": "2026-12-28T21:00:42+00:00",
+    "release": "ffd55e65a53b517e5aecc42bddfbebcdd50fe38c",
     "live": {
-      "preschool": 6,
+      "preschool": 9,
       "school": 135,
       "worksheets": 270
     },
-    "pendingCount": 2345,
-    "additionalURLsWithoutVerdicts": 298
+    "pendingCount": 2360,
+    "additionalURLsWithoutVerdicts": 288
   }
 }
