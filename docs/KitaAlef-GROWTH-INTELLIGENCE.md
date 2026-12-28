@@ -1,5 +1,7 @@
 # KitaAlef Growth Intelligence — implementation and acceptance
 
+[December 28 · Mean exposure and inspection gaps](KitaAlef-EXPOSURE-2026-12-28.md) · [Live receipts](../content/completion/exposure-dec28-live.json)
+
 [December 28 · Forecast precision and crawl timing](KitaAlef-FORECAST-2026-12-28.md) · [Live receipts](../content/completion/forecast-dec28-live.json)
 
 [December 28 · Ten reports in four languages and weekly publication gaps](KitaAlef-NEWS-2026-12-28.md) · [Live receipts](../content/completion/news-dec28-live.json)

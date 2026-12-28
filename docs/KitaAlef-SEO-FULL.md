@@ -1,5 +1,7 @@
 # KitaAlef · Production, content and SEO acceptance
 
+[December 28 · Mean exposure and inspection gaps](KitaAlef-EXPOSURE-2026-12-28.md) · [Live receipts](../content/completion/exposure-dec28-live.json)
+
 [December 28 · Worksheet coverage and Grade 6 verification](KitaAlef-WORKSHEETS-2026-12-28.md) · [Live counts and print checks](../content/completion/worksheet-176f3a9b-live.json)
 
 [December 28 · Forecast precision and crawl timing](KitaAlef-FORECAST-2026-12-28.md) · [Live receipts](../content/completion/forecast-dec28-live.json)
