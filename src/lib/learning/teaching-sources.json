@@ -7563,14 +7563,19 @@
   },
   {
     "lesson": "story-sequence-order",
-    "sheets": [],
-    "issuer": "ויקיפדיה",
-    "title": "עלילה",
-    "scope": "הערך מגדיר עלילה כרצף אירועים שבו כל אירוע משפיע על הבא לפי סיבה ותוצאה, ומביא את קביעת אריסטו שלעלילה יש התחלה, אמצע וסוף. הסיפורים הקצרים, משחק התמונות ושאלת התרגול נכתבו לתרגול.",
-    "printLabel": "Wikipedia (Hebrew), עלילה",
-    "url": "https://he.wikipedia.org/wiki/%D7%A2%D7%9C%D7%99%D7%9C%D7%94",
-    "checkedAt": "2026-12-06",
-    "sourceSha256": "d067a9ecd63dffb9c89d99320b1e2295c62ac1b463f7eaeded559069e30c0765"
+    "sheets": [
+      "hanukkah-reading-grandma-dreidel",
+      "story-order-seed-v4",
+      "morning-routine-sequence-v4",
+      "story-order-find-mistake-t11"
+    ],
+    "issuer": "Institute of Education Sciences, U.S. Department of Education",
+    "title": "Improving Reading Comprehension in Kindergarten Through 3rd Grade",
+    "scope": "המלצה 2 במדריך מציעה לזהות את חלקי הסיפור ולסדר תמונות של אירועים עם קוראים צעירים. הסיפורים והמשימות בעברית נכתבו באתר.",
+    "printLabel": "IES, Reading Comprehension K–3, Recommendation 2",
+    "url": "https://ies.ed.gov/ncee/wwc/Docs/PracticeGuide/readingcomp_pg_092810.pdf",
+    "checkedAt": "2026-12-28",
+    "sourceSha256": "aac552fabdcb56006630441200f2fc4911a1fee3f330d64f06de8f7671691128"
   },
   {
     "lesson": "picture-place-words",
