@@ -1,7 +1,7 @@
 {
   "specification": "Master Completion, Growth Intelligence & Autonomous Operations, sections 1–26",
-  "verifiedAt": "2026-12-28T10:25:03+00:00",
-  "verifiedRelease": "aa5e8b911086db11d41955ddc1a242a06e4263d2",
+  "verifiedAt": "2026-12-28T11:59:55+00:00",
+  "verifiedRelease": "8ae23e8030ed3454c6059590286920603f7745a2",
   "worksheetsAutomation": "Automation_e58f29f628588191a7618304ed85e1d5",
   "growthAutomation": "Automation_129a876ce01081918ed3114a92204970",
   "terms": "Coverage pairs without age-matched primary evidence are tracked separately. Public URLs, distinct worked prompts, explanation sections, computer capabilities and provider index membership are different measurements.",
@@ -12,12 +12,12 @@
       "target": "Both active branches, PR 84 and subsequent approved PRs",
       "verifiedProductionCount": null,
       "remaining": "Future independent authoring may create new pending changes",
-      "qualityVerification": "Regular merge #767 reached production and handoff. Conflicting PR #724 is excluded.",
+      "qualityVerification": "Regular merge #768 reached both active branches and Render. Worksheet PR #724 remains independent.",
       "dependencies": "GitHub and Render deployment receipts",
       "status": "verified_release",
-      "productionEvidence": "content/completion/worksheet-aa5e8b91-live.json",
+      "productionEvidence": "content/completion/tutors-dec28-live.json",
       "nextAction": "Review ancestry, preserve publisher changes and merge tested work.",
-      "lastCheckedAt": "2026-12-28T10:25:03+00:00",
+      "lastCheckedAt": "2026-12-28T11:59:55+00:00",
       "grantLabEvidence": "content/completion/grant-lab-dec27-live.json"
     },
     {
@@ -39,12 +39,12 @@
       "target": "20 useful actionable sections on desktop, tablet and mobile",
       "verifiedProductionCount": null,
       "remaining": "Open until item-level acceptance",
-      "qualityVerification": "The national dashboard requires four fresh inspections with explicit PASS and matching canonical choices to confirm a story across languages. Synthetic keyboard and accessibility checks passed at five widths. Database tests passed. Signed-in production review remains open.",
+      "qualityVerification": "Tutor totals now distinguish current accounts, verified accounts, approved accounts, all listings and unclaimed ads. Only the isolated super-admin saw metrics. Production sign-in remains unverified.",
       "dependencies": "Authenticated super-admin review",
       "status": "in_progress",
-      "productionEvidence": "content/completion/campus-dec28-live.json",
+      "productionEvidence": "content/completion/tutors-dec28-live.json",
       "nextAction": "Verify every section, date selector, drilldown, export, theme and access role.",
-      "lastCheckedAt": "2026-12-28T08:56:23+00:00",
+      "lastCheckedAt": "2026-12-28T11:59:55+00:00",
       "calendarInventoryEvidence": "content/completion/calendar-outlook-live.json",
       "indexingHistoryEvidence": "content/completion/decimal-grids-live.json",
       "indexingHistoryVerification": "Stored Google snapshots separate indexed, inspected and unchecked URLs. Verified missing dates, empty history, stale totals, zero and unknown counts on an isolated database. Live privileged verification remains pending.",
@@ -95,12 +95,12 @@
       "target": "Complete measured funnel for supported journeys",
       "verifiedProductionCount": null,
       "remaining": "Open until item-level acceptance",
-      "qualityVerification": "See linked release receipts and documented gaps",
+      "qualityVerification": "Count distinct current accounts with at least one listing. Exclude synthetic owners. An imported listing may be claimed. The snapshot cannot measure lifetime signups, unique people or acquisition attribution.",
       "dependencies": "Opted-in journeys and provider outcomes",
       "status": "in_progress",
-      "productionEvidence": "https://kitaalef.com/api/editorial/progress",
+      "productionEvidence": "content/completion/tutors-dec28-live.json",
       "nextAction": "Separate attempts, verified completions, unknown and attribution.",
-      "lastCheckedAt": "2026-12-05T00:10:53.967886+00:00"
+      "lastCheckedAt": "2026-12-28T11:59:55+00:00"
     },
     {
       "section": "6",
@@ -438,12 +438,12 @@
       "target": "Strict national role boundary, protected files and no private public caches",
       "verifiedProductionCount": null,
       "remaining": "Open until item-level acceptance",
-      "qualityVerification": "Twelve anonymous production requests redirected to login with noindex and no file response. Role-specific live tests remain open.",
+      "qualityVerification": "Anonymous production checks protected the tutor dashboard and 12 report routes. Isolated guests, teachers and ordinary admins received no tutor metrics. Keep authenticated production acceptance open.",
       "dependencies": "Authorised accounts and regression tests",
       "status": "in_progress",
-      "productionEvidence": "content/completion/tour-budget-dec22-live.json",
+      "productionEvidence": "content/completion/tutors-dec28-live.json",
       "nextAction": "Verify all routes and exports under guest, classroom admin and super-admin roles.",
-      "lastCheckedAt": "2026-12-22T06:53:18.880864+00:00"
+      "lastCheckedAt": "2026-12-28T11:59:55+00:00"
     },
     {
       "section": "25",
@@ -451,12 +451,12 @@
       "target": "Build, tests, live captures, full crawler, PWA, admin and public evidence",
       "verifiedProductionCount": null,
       "remaining": "Authorized production dashboard capture, provider outcomes, physical devices and unverified flows remain open.",
-      "qualityVerification": "2,127 tests, production build and desktop, mobile and installed journeys passed. Compared 70 printable pairs. Verified 12 anonymous protections, four activities and 40 printed editions.",
+      "qualityVerification": "2,130 tests, typecheck, production build and CI browser journeys passed. Live checks covered 48 URLs and 15 sitemaps. Provider receipts and exceptions are in the tutor report.",
       "dependencies": "Current release and authorized production session",
       "status": "in_progress",
-      "productionEvidence": "content/completion/campus-dec28-live.json",
+      "productionEvidence": "content/completion/tutors-dec28-live.json",
       "nextAction": "Attach production receipts and identify credentials or environments still needed.",
-      "lastCheckedAt": "2026-12-28T08:56:23+00:00",
+      "lastCheckedAt": "2026-12-28T11:59:55+00:00",
       "calendarRangeEvidence": "content/completion/calendar-ranges-live.json",
       "calendarRangeVerification": "Private role tests verified ordered review links for ended schedules. New public date windows, calendar sitemap and print verified live. Live national session still unverified.",
       "budgetPracticeEvidence": "content/completion/paired-views-budget-live.json",
@@ -649,7 +649,7 @@
       "lastCheckedAt": "2026-12-20T01:12:37.722955+00:00"
     }
   },
-  "deployment": "dep-dcp2q8bbc2fs7392tcc0",
+  "deployment": "dep-dcp46vjbc2fs7394p5sg",
   "automationReceipts": [
     {
       "id": "Automation_e58f29f628588191a7618304ed85e1d5",
@@ -4261,5 +4261,14 @@
       "/ru/news/hechinger-institution-campus-count"
     ],
     "pendingInspectionFile": "content/completion/campus-dec28-live.json#activeInspectionPaths"
+  },
+  "tutorVerification": {
+    "report": "docs/KitaAlef-TUTORS-2026-12-28.md",
+    "evidence": "content/completion/tutors-dec28-live.json",
+    "checkedAt": "2026-12-28T11:59:55+00:00",
+    "openPR": 724,
+    "activeInspectionPaths": 2330,
+    "additionalReview": 301,
+    "productionAccess": "Guest boundary verified. Signed-in tutor totals remain private and unverified."
   }
 }

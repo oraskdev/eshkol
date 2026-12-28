@@ -1,0 +1,26 @@
+# Tutor accounts and listing examples · December 28, 2026
+
+[PR 768](https://github.com/oraskdev/eshkol/pull/768) reached both active branches. They began at `8425b4ba`, six evidence files ahead of the live worksheet release `aa5e8b91`. Render deployment `dep-dcp46vjbc2fs7394p5sg` began serving `8ae23e8030ed3454c6059590286920603f7745a2` at 11:24 UTC. Public progress still reported that release at 11:59 UTC. [Verification file](../content/completion/tutors-dec28-live.json) · [Build and browser run](https://github.com/oraskdev/eshkol/actions/runs/52279756520)
+
+## Counting tutors
+
+The national super-admin tutor screen shows how many distinct accounts currently own an ad, how many have verified email and how many have at least one approved ad that has not been hidden. A single owner can have several listings. The database aggregates counts in a single query, excluding synthetic owners. Unclaimed listings count separately. Claiming an import links it to an account. Removing an account’s last ad removes that account from the total. An edit waiting for review may still have an approved version. Avoid adding these overlapping groups or interpreting them as lifetime signups.
+
+The existing opening thresholds still use listings eligible for display, including the requirement for first-grade preparation. The page shows the gap for each threshold. The public count remains suppressed below ten. No changes to eligibility, consent, approval, pricing, contacts or board state.
+
+The [Hebrew](https://kitaalef.com/tutors), [Arabic](https://kitaalef.com/ar/tutors), [English](https://kitaalef.com/en/tutors) and [Russian](https://kitaalef.com/ru/tutors) pages include two original examples and checks. Matching five drawn buttons to five in a different arrangement leaves none unmatched. Four rounds of four cards distribute 16 of 17, leaving one. The examples invite teachers to describe their own practice without student names or contact details. No new lesson or worksheet credit.
+
+## Acceptance and limits
+
+- TypeScript, 2,130 tests and production builds passed. The new 320 px check reproduced a CSV picker overflow before the fix. The final tutor journey passed with CI vowel settings, one isolated classroom and synthetic accounts. It exercised Russian signup, email confirmation, review, both CSV import types, management and removal.
+- Isolated guest and teacher requests redirected. An ordinary admin received 404 and a super-admin received 200. All four responses were private, no-store and noindex. The live guest request redirected to login with those protections. Twelve other anonymous report checks returned no CSV. Live authenticated metrics remain unverified. No production test account or private screenshot was published.
+- The dashboard and four public pages fit at 320, 390, 430, 768 and 1440 px. The public examples opened by keyboard. Axe reported no violations on the four public articles at both extremes. Headings, FAQ data, descriptions, canonicals, reciprocal language links and December 28 revision dates matched. Joining and management stayed noindex.
+- Discovery passed 15 child maps including the 48-hour feed, plus 48 public pages. Homepage totals matched 2,106 lessons, 7,081 worksheets, 2,260 magazine entries, 400 coloring pages and 60 games. Acceptance counts separately show 2,246 guides, 53,539 worked exercises, 1,025 detailed explanations, 330 tools and games, 300 calendar and institution pages and 12,082 public pages excluding news. Keep the [worksheet acceptance record](KitaAlef-EARLY-ENGLISH-2026-12-28.md) and PR 724 separate.
+
+## News and search
+
+At 10:42 and again after deployment, the Jerusalem day had ten distinct reports in all four languages. Shortfall zero. No daily-news55 PR was open. No new report or translation was needed. All 40 articles passed visible and structured KitaAlef Team credit, dates, original source links, full text, metadata, reciprocal alternates and print checks. Each catalog linked all ten. RSS and both sitemaps agreed. The regular map held 376 editions, the recent map 80. All 40 illustration variants matched the local assets. Local source checks passed for 14 candidates. Four additional candidates remain unpublished. Keep existing source holds and daily caps.
+
+December 29 leads stay unpublished. Recheck the UNCG processing-time story before 14:54 UTC and the Beit Berl source on the production network. The puzzle call and Hawaii courses still have timestamp mismatches. The trend reader returned ten usable phrases with no match for the three rescored leads.
+
+Search Console logged nine sitemap submissions at 11:25 UTC. Its 02:50 UTC summary reported two inspections and 7,138 of 13,075 indexed sitewide before this release. The release crawler verified 13,077 canonicals at 11:58 UTC. IndexNow sent zero URLs. The runner handles dated revisions for lessons and selected news paths. No individual indexing result for the tutor edits was observed. Carry 2,330 active paths and 301 additional unresolved URLs within existing quotas. Bing reporting lacks a configured key and GA4 reported API disabled. Report and alert checks ran. Delivery remains unverified. Longer-term provider, authenticated production and per-item review work stays open in the [master tracker](../content/completion/master-operations.json).

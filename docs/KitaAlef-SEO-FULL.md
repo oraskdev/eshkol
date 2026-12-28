@@ -1,5 +1,7 @@
 # KitaAlef · Production, content and SEO acceptance
 
+[December 28 · Tutor accounts, listings and example lessons](KitaAlef-TUTORS-2026-12-28.md) · [Live verification](../content/completion/tutors-dec28-live.json)
+
 [December 28 · Grades 1–3 English listening](KitaAlef-EARLY-ENGLISH-2026-12-28.md) · [Live checks](../content/completion/worksheet-aa5e8b91-live.json)
 
 [December 28 · Campus closures and indexing evidence](KitaAlef-CAMPUS-2026-12-28.md) · [Live receipts](../content/completion/campus-dec28-live.json)
