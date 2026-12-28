@@ -33,6 +33,7 @@ export function RussianPlay({ rounds }: { rounds: NonNullable<(typeof russianPla
   const [index, setIndex] = useState(0);
   const [choice, setChoice] = useState("");
   const round = rounds[index];
+  const hidden = round.total ? round.total - round.picture.split(" ").length : 0;
   const solved = choice === round.answer;
   const last = index === rounds.length - 1;
 
@@ -42,12 +43,21 @@ export function RussianPlay({ rounds }: { rounds: NonNullable<(typeof russianPla
       <p>Взрослый читает задание вслух. Ребёнок может показать ответ.</p>
       <div aria-live="polite" aria-atomic="true">
         <strong>Задание {index + 1} из {rounds.length}</strong>
-        <div className={round.tiles ? styles.paths : styles.diagram} role="img" aria-label={round.spoken}>
+        {round.labels && <p>Одна точка — один голос.</p>}
+        <div className={round.tiles ? styles.paths : styles.diagram} role="img"
+          aria-label={hidden && solved ? round.spoken + " Открыли ещё " + hidden + "." : round.spoken}>
           {round.picture.split("\n").map((row, i) => (
-            <div key={i}>{row.split(" ").map((symbol, j) => <span key={j} data-empty={symbol === "□" || undefined}>
+            <div key={i}>
+              {round.labels && <b className={styles.label}>{round.labels[i]}</b>}
+              {row.split(" ").map((symbol, j) => <span key={j} data-empty={symbol === "□" || undefined}>
                 {round.tiles ? null : <Shape symbol={symbol} />}
-              </span>)}</div>
+              </span>)}
+            </div>
           ))}
+          {hidden > 0 && <div className={styles.cloth}>
+            {solved ? Array.from({ length: hidden }, (_, i) =>
+              <span key={i}><Shape symbol="★" /></span>) : "?"}
+          </div>}
         </div>
         <strong id="play-question">{round.prompt}</strong>
       </div>
