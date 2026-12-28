@@ -19,7 +19,7 @@ import { createElement } from "react";
 import { renderToStaticMarkup } from "react-dom/server";
 import { prisma, resetDb } from "./helpers";
 import notices from "../content/news/education-notices.json";
-import { newsEditionReport, weeklyLanguages, weeklyCompletion } from "../src/lib/growth/news-edition-report";
+import { editionStreak, newsEditionReport, weeklyLanguages, weeklyCompletion } from "../src/lib/growth/news-edition-report";
 import { ActivitySubmissions, EditionInspections, CatalogInspections, CatalogSubmissions, DailyEditions, PreviousEditions } from "@/app/(national)/admin/growth/NewsWindow";
 import { CountingReaders, countingStory } from "@/components/editorial/CountingReaders";
 import { LOCALES, localePath } from "@/lib/i18n/config";
@@ -759,4 +759,20 @@ it("requires a current PASS on each edition's own URL for a four-language indexi
     expect(html).not.toContain("private-test");
     expect(html.includes("בדיקות עדכניות ללא אישור")).toBe(data.verdict !== "ERROR" && !("lastCrawlAt" in data));
   }
+});
+
+it("limits the four-language streak to completed dates and separates the last shortfall", () => {
+  const days = [10, 10, 6, 0, 10, 10, 10].map((complete, index) => ({
+    date: "2026-12-" + (28 - index), complete, published: index === 2 ? 9 : complete,
+  }));
+  expect(editionStreak(days)).toEqual({
+    current: 2, longest: 3,
+    interruption: { date: "2026-12-26", originals: 1, translations: 3 },
+  });
+  expect(editionStreak(days.slice(3))).toMatchObject({
+    current: 0, interruption: { originals: 10, translations: 0 },
+  });
+  expect(editionStreak([{ date: "2026-12-28", published: 12, complete: 9 }]))
+    .toMatchObject({ interruption: { originals: 0, translations: 1 } });
+  expect(editionStreak(days.slice(4))).toEqual({ current: 3, longest: 3, interruption: null });
 });

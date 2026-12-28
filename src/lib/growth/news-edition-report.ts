@@ -55,6 +55,25 @@ export function weeklyCompletion(days: {published: number; complete: number}[]) 
   return {daysMet, missingStories, incompleteStories};
 }
 
+// The report supplies consecutive completed Jerusalem dates, newest first.
+// Do not let today's partial count or a surplus on another date mask a break.
+export function editionStreak(days: { date: string; published: number; complete: number }[]) {
+  let longest = 0, run = 0;
+  const latestGap = days.find(day => day.complete < dailyNewsTarget);
+  for (const day of days) {
+    run = day.complete >= dailyNewsTarget ? run + 1 : 0;
+    longest = Math.max(run, longest);
+  }
+  if (!latestGap) return { current: days.length, longest, interruption: null };
+  const { date, published, complete } = latestGap;
+  const originals = Math.max(0, dailyNewsTarget - published);
+  return {
+    current: days.indexOf(latestGap),
+    longest,
+    interruption: { date, originals, translations: dailyNewsTarget - complete - originals },
+  };
+}
+
 export async function newsEditionReport(now: Date) {
   // Recheck against the current text, including corrections made after midnight.
   const rows = await prisma.publication.findMany({

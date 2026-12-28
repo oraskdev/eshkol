@@ -4958,5 +4958,465 @@
         }
       ]
     }
+  },
+  "uncg-document-wait": {
+    "digest": "f5c3a4926a8c3fab241109cc7e1ef555da2166729b5872a22f99e019fcb5e335",
+    "revised": "2026-12-28",
+    "en": {
+      "title": "UNCG reports shorter processing times for international student forms",
+      "intro": "The University of North Carolina Greensboro has changed how it handles I-20 requests. What exactly does its clock measure?",
+      "sections": [
+        {
+          "heading": "A different route for documents",
+          "text": "Admitted students upload documents directly to a portal. Staff check them and route requests for issuance, with automatic updates along the way. Graduate students joined the process in July."
+        },
+        {
+          "heading": "Put two ranges on a line",
+          "text": "UNCG says typical processing fell from seven to ten days to one to three days. Mark both intervals. The nearest ends are four days apart. The figures tell us nothing about the wait for a visa."
+        }
+      ]
+    },
+    "ar": {
+      "title": "جامعة كارولاينا الشمالية في غرينزبورو تقلّص وقت معالجة استمارات الطلبة الدوليين",
+      "intro": "غيّرت الجامعة طريقة معالجة طلبات إصدار استمارة I-20. متى يبدأ حساب المدة ومتى ينتهي؟",
+      "sections": [
+        {
+          "heading": "مسار الوثائق",
+          "text": "يرفع الطلبة المقبولون الوثائق مباشرة إلى البوابة. يراجعها الموظفون ويحيلون طلبات الإصدار، وتصل التحديثات آليًا. وشملت الآلية طلبة الدراسات العليا في تموز."
+        },
+        {
+          "heading": "فترتان على خط واحد",
+          "text": "تقول الجامعة إن المدة المعتادة تراجعت من سبعة إلى عشرة أيام إلى يوم واحد حتى ثلاثة أيام. حدّدوا الفترتين. تفصل أربعة أيام بين أقرب طرفين. ولا تكشف الأرقام مدة انتظار التأشيرة."
+        }
+      ]
+    },
+    "ru": {
+      "title": "Университет Северной Каролины в Гринсборо ускорил оформление документов иностранных студентов",
+      "intro": "Университет изменил порядок обработки заявок на форму I-20. Какой именно срок удалось сократить?",
+      "sections": [
+        {
+          "heading": "Путь документов",
+          "text": "Зачисленные студенты загружают документы на портал. Сотрудники проверяют их и передают заявки на оформление формы. Уведомления приходят автоматически. В июле к системе подключили и студентов последипломных программ."
+        },
+        {
+          "heading": "Два отрезка на одной прямой",
+          "text": "По данным университета, обычный срок обработки снизился с 7–10 до 1–3 дней. Отметьте оба интервала. Между их ближайшими концами четыре дня. Сколько придётся ждать визу, по этим данным определить нельзя."
+        }
+      ]
+    }
+  },
+  "qasemi-family-conversation": {
+    "digest": "dd7f8759d16c421bc09de7c4676b5c57e27d0c4d45ecfa500627e5faa5710574",
+    "revised": "2026-12-28",
+    "en": {
+      "title": "Al-Qasemi closes parenting series with families from Meiser",
+      "intro": "Mothers and preschool children from Meiser joined the closing meeting at Al-Qasemi Academy. How can a child take the lead in telling a shared story?",
+      "sections": [
+        {
+          "heading": "A meeting after several workshops",
+          "text": "The parenting and family centre dates the gathering to December 24. Social services and early childhood education staff from the Menashe Regional Council were involved in the series."
+        },
+        {
+          "heading": "Let the child go first",
+          "text": "Here is a home activity after a game. Set out two objects you used. Ask the child which came first. Repeat what you heard and give the child a chance to correct you before adding your memory."
+        }
+      ]
+    },
+    "ar": {
+      "title": "القاسمي تختتم سلسلة لقاءات حول الوالدية بمشاركة عائلات من ميسر",
+      "intro": "شاركت أمهات وأطفال من روضات وبساتين ميسر في اللقاء الختامي بأكاديمية القاسمي. كيف نعطي الطفل دور الراوي لتجربة مشتركة؟",
+      "sections": [
+        {
+          "heading": "لقاء بعد سلسلة من الجلسات",
+          "text": "ذكر المركز القطري للوالدية والأسرة أن اللقاء عُقد في 24 كانون الأول. وشارك في الإشراف على السلسلة مختصون من الخدمات الاجتماعية والتربية للطفولة المبكرة في مجلس منشة الإقليمي."
+        },
+        {
+          "heading": "ليبدأ الطفل بالسرد",
+          "text": "نقترح بعد لعبة عائلية وضع غرضين استعملتموهما أمام الطفل. اسألوه أيهما استُعمل أولًا. أعيدوا ما فهمتموه واتركوا له فرصة تصحيح الرواية قبل إضافة ما تذكرونه أنتم."
+        }
+      ]
+    },
+    "ru": {
+      "title": "Академия Аль-Касеми завершила цикл встреч для родителей вместе с семьями из Мейсера",
+      "intro": "Мамы и дошкольники из Мейсера пришли на заключительную встречу в академию. Как дать ребёнку первым рассказать об общем событии?",
+      "sections": [
+        {
+          "heading": "Кто организовал встречи",
+          "text": "По сообщению центра по работе с семьями, встреча прошла 24 декабря. В проведении цикла участвовали специалисты по социальной работе и дошкольному образованию регионального совета Менаше."
+        },
+        {
+          "heading": "Первое слово за ребёнком",
+          "text": "Предлагаем упражнение для дома. Положите перед ребёнком два предмета из только что законченной игры. Спросите, какой понадобился первым. Повторите ответ и дайте ребёнку поправить вас, прежде чем поделиться своими воспоминаниями."
+        }
+      ]
+    }
+  },
+  "qasemi-arabic-mural": {
+    "digest": "f182cc658af827a8024b321f4c1afabc9c759c75b6ee61c29c29d707e3a17f9a",
+    "revised": "2026-12-28",
+    "en": {
+      "title": "Al-Qasemi and Yamma school unveil a mural for reading Arabic in public",
+      "intro": "A line of literature looks different on a wall. A project led by Al-Qasemi’s Arabic language and literature academy brings the choice of words together with calligraphy.",
+      "sections": [
+        {
+          "heading": "Choosing the line",
+          "text": "The academy says the partners agreed on the text. Calligrapher Ahmad Zoabi shaped the lettering. The project works with different local partners in each community."
+        },
+        {
+          "heading": "One letter in two words",
+          "text": "Write بيت and كلب. Find ب at the start of the first word and the end of the second. How does its connection to its neighbour change? Look for the dot that stays below it."
+        }
+      ]
+    },
+    "ar": {
+      "title": "مجمع القاسمي ومدرسة يمّة يدشّنان جداريّة للقراءة في الحيّز العام",
+      "intro": "كيف يتغيّر وقع بيت الشعر حين نراه على جدار؟ يجمع مشروع مجمع القاسمي للغة العربية وآدابها بين اختيار النص وفن الخط.",
+      "sections": [
+        {
+          "heading": "اختيار العبارة",
+          "text": "أوضح المجمع أن اختيار النص جرى بالتنسيق مع الشركاء وأن الخط من أعمال أحمد زعبي. ويتعاون مشروع جداريّة بلد مع شركاء محليين مختلفين في كل بلدة."
+        },
+        {
+          "heading": "حرف في كلمتين",
+          "text": "اكتبوا كلمتَي بيت وكلب. ابحثوا عن الباء في أول الكلمة الأولى وآخر الثانية. كيف يتغيّر اتصالها بالحرف المجاور؟ لاحظوا النقطة التي تبقى تحت الحرف في الحالتين."
+        }
+      ]
+    },
+    "ru": {
+      "title": "Аль-Касеми и школа Ямма открыли настенную композицию с арабской каллиграфией",
+      "intro": "Как меняется восприятие стихотворной строки на стене? Проект Академии арабского языка и литературы Аль-Касеми объединил выбор текста и искусство письма.",
+      "sections": [
+        {
+          "heading": "Как выбрали строку",
+          "text": "По сообщению академии, текст согласовали с местными партнёрами. Над надписью работал каллиграф Ахмад Зуаби. В каждом населённом пункте к проекту привлекают новых участников."
+        },
+        {
+          "heading": "Одна буква в двух словах",
+          "text": "Напишите بيت и كلب. Найдите ب в начале первого слова и в конце второго. Как меняется соединение с соседней буквой? Обратите внимание на точку, которая остаётся внизу."
+        }
+      ]
+    }
+  },
+  "berkeley-oakland-air-grid": {
+    "digest": "d496a6c9108985c74aecf4cf1cee4f7837b002c901685b396c5aaf1a3ce519d8",
+    "revised": "2026-12-28",
+    "en": {
+      "title": "Berkeley researchers map West Oakland air pollution in 150-metre squares",
+      "intro": "Where does a pollutant enter the air and where does it collect? A new UC Berkeley explainer shows why a map needs layers.",
+      "sections": [
+        {
+          "heading": "What goes into the model",
+          "text": "The team combined fixed and mobile monitoring with wind direction, transport routes and local knowledge. Its West Oakland model uses data from 2017. The map cannot tell us what the air is like today."
+        },
+        {
+          "heading": "Draw the wind",
+          "text": "Draw three adjacent squares. Put a source in the western square and draw an arrow showing wind moving east. Choose another spot downwind for a monitor. What prediction would a reading there test?"
+        }
+      ]
+    },
+    "ar": {
+      "title": "باحثون في بيركلي يرسمون خريطة تلوّث الهواء في غرب أوكلاند بمربعات ضلعها 150 مترًا",
+      "intro": "أين يدخل الملوّث إلى الهواء وأين يتجمّع؟ يشرح تقرير جديد من جامعة كاليفورنيا في بيركلي أهمية تعدد طبقات الخريطة.",
+      "sections": [
+        {
+          "heading": "بيانات النموذج",
+          "text": "جمع الفريق بين قياسات ثابتة ومتنقلة واتجاه الرياح ومسارات النقل والمعرفة المحلية. اعتمد نموذج غرب أوكلاند على بيانات عام 2017، فلا يمكن استنتاج جودة الهواء اليوم منه."
+        },
+        {
+          "heading": "ارسموا الرياح",
+          "text": "ارسموا ثلاثة مربعات متجاورة. ضعوا مصدرًا للانبعاث في المربع الغربي وسهمًا لرياح تهب نحو الشرق. اختاروا موقع قياس آخر في اتجاه الريح. ما التوقع الذي يمكن اختباره هناك؟"
+        }
+      ]
+    },
+    "ru": {
+      "title": "В Беркли составили карту загрязнения воздуха в Западном Окленде по квадратам со стороной 150 метров",
+      "intro": "Где вещество попадает в воздух и где накапливается? Новый материал Калифорнийского университета в Беркли объясняет пользу многослойных карт.",
+      "sections": [
+        {
+          "heading": "Из чего собрали модель",
+          "text": "Команда совместила данные стационарных и передвижных датчиков со сведениями о ветре, транспортных маршрутах и наблюдениями местных жителей. В основе модели лежат данные 2017 года. Судить по ней о сегодняшнем воздухе нельзя."
+        },
+        {
+          "heading": "Нарисуйте ветер",
+          "text": "Начертите в ряд три квадрата. Поместите источник выбросов на западе и покажите стрелкой ветер на восток. Выберите ещё одну точку измерения по направлению ветра. Какое предположение вы проверите?"
+        }
+      ]
+    }
+  },
+  "clemson-first-veterinary-term": {
+    "digest": "f952e2353b0da7ca2d6dd65471700f555c9746e3f3bd7422ae52d2a98a7819bd",
+    "revised": "2026-12-28",
+    "en": {
+      "title": "Clemson looks back at its first veterinary class moving from lectures to practice",
+      "intro": "The veterinary college’s year in review describes three stages in the first students’ training. How precise a timeline can readers build?",
+      "sections": [
+        {
+          "heading": "The August sequence",
+          "text": "Orientation began on August 17. On August 20 students went from morning lectures to an afternoon skills lab. Several weeks into term they practised with dogs and cats volunteered by members of the campus community."
+        },
+        {
+          "heading": "Where the date runs out",
+          "text": "Mark orientation, the lab and the animal sessions on a timeline. The first two have dates. Show the third as an approximate band. Explain why choosing a single day would add information the account does not give."
+        }
+      ]
+    },
+    "ar": {
+      "title": "كليمسون تستعيد انتقال أول دفعة في الطب البيطري من المحاضرات إلى التطبيق",
+      "intro": "يعرض التقرير السنوي لكلية الطب البيطري بجامعة كليمسون ثلاث محطات في تدريب الطلبة. ما مقدار الدقة الممكنة عند رسم خط زمني؟",
+      "sections": [
+        {
+          "heading": "البداية في آب",
+          "text": "بدأ التعريف بالكلية في 17 آب. وفي 20 آب انتقل الطلبة من محاضرات الصباح إلى مختبر المهارات بعد الظهر. وبعد أسابيع تدربوا مع كلاب وقطط تطوّع أفراد من مجتمع الجامعة بإحضارها."
+        },
+        {
+          "heading": "أين ينتهي التاريخ المحدّد؟",
+          "text": "ضعوا التعريف والمختبر ولقاءات الحيوانات على خط زمني. للمحطتين الأوليين تاريخان واضحان. مثّلوا الثالثة بشريط تقريبي واشرحوا لماذا يضيف اختيار يوم بعينه معلومة لا يوردها التقرير."
+        }
+      ]
+    },
+    "ru": {
+      "title": "Университет Клемсона рассказал о первых практических занятиях будущих ветеринаров",
+      "intro": "В годовом обзоре ветеринарного колледжа описаны три этапа обучения первого набора. Насколько точно можно восстановить их даты?",
+      "sections": [
+        {
+          "heading": "Августовское расписание",
+          "text": "Знакомство с колледжем началось 17 августа. Уже 20 августа после утренних лекций студенты отправились в учебную лабораторию. Через несколько недель они занимались с собаками и кошками, которых добровольно привели сотрудники и студенты."
+        },
+        {
+          "heading": "Где заканчивается точность",
+          "text": "Отметьте на шкале времени знакомство, лабораторию и занятия с животными. Для первых двух событий есть даты. Третье обозначьте полосой и объясните, почему нельзя выбрать конкретный день."
+        }
+      ]
+    }
+  },
+  "clemson-internship-goal": {
+    "digest": "4a3accfba402d8b0bf88e098fcf31c8a4d591dfe84251e65ecf698f467695fe7",
+    "revised": "2026-12-28",
+    "en": {
+      "title": "Clemson revisits a 500-student internship goal as career director prepares to retire",
+      "intro": "Neil Burton is due to retire on December 31. Clemson University’s announcement looks back at how its campus internship programme grew.",
+      "sections": [
+        {
+          "heading": "The original target",
+          "text": "The programme aimed to employ 500 students with faculty and staff mentors by 2020. Clemson says it passed that mark by the end of 2014 and later regularly served more than a thousand students."
+        },
+        {
+          "heading": "What a headcount leaves out",
+          "text": "Compare two questions. Did participation reach the target? Did every intern get useful feedback? Underline the question the figures answer. Suggest one way to investigate the other."
+        }
+      ]
+    },
+    "ar": {
+      "title": "كليمسون تعود إلى هدف تدريب 500 طالب مع اقتراب تقاعد مدير مركز التطوير المهني",
+      "intro": "من المقرر أن يتقاعد نيل بيرتون في 31 كانون الأول. وفي إعلانها استعرضت جامعة كليمسون تطوّر برنامج التدريب في الحرم الجامعي.",
+      "sections": [
+        {
+          "heading": "الهدف الأول",
+          "text": "استهدف البرنامج تشغيل 500 طالب بإشراف أعضاء هيئة التدريس والموظفين بحلول 2020. وتقول الجامعة إنها تجاوزت العدد بنهاية 2014، ثم صار العدد يتخطى الألف بانتظام."
+        },
+        {
+          "heading": "ما الذي لا يكشفه العدد؟",
+          "text": "قارنوا سؤالين. هل بلغ عدد المشاركين الهدف؟ وهل تلقّى كل متدرّب ملاحظات مفيدة؟ حدّدوا السؤال الذي تجيب عنه الأرقام واقترحوا طريقة للتحقق من الآخر."
+        }
+      ]
+    },
+    "ru": {
+      "title": "В Клемсоне вспомнили о цели в 500 стажёров перед уходом директора центра карьеры",
+      "intro": "Нил Бёртон планирует выйти на пенсию 31 декабря. В сообщении о смене руководства университет проследил развитие программы стажировок в кампусе.",
+      "sections": [
+        {
+          "heading": "Первый ориентир",
+          "text": "К 2020 году планировали дать работу 500 студентам под руководством преподавателей и сотрудников. По данным университета, рубеж преодолели уже к концу 2014 года. Позднее число участников регулярно превышало тысячу."
+        },
+        {
+          "heading": "О чём молчат цифры",
+          "text": "Сравните два вопроса. Достигнута ли цель по числу участников? Каждый ли стажёр получил полезный отзыв? Отметьте вопрос, на который отвечают цифры, и предложите способ проверить второй."
+        }
+      ]
+    }
+  },
+  "colby-algae-research-film": {
+    "digest": "0e16b4a1288b40cec4126598062fe0231736a3031a7a5ec01d304c1d52e29aec",
+    "revised": "2026-12-28",
+    "en": {
+      "title": "Colby’s video review puts an open question about algae on screen",
+      "intro": "Colby College included a January course on possible uses of algae in its year-end film collection. How should an editor write a headline when the answer is still open?",
+      "sections": [
+        {
+          "heading": "What the film describes",
+          "text": "Colby describes students working with Bigelow Laboratory and MDI Biological Laboratory through a Maine research initiative. Pharmaceutical applications are one line of inquiry. The account reports no proven treatment."
+        },
+        {
+          "heading": "Edit the headline",
+          "text": "An editor suggests “Algae have solved the problem.” Replace it with a headline naming the investigators and what they want to find out. What evidence would a claim of success require?"
+        }
+      ]
+    },
+    "ar": {
+      "title": "فيلم في حصاد كولبي السنوي يطرح سؤالًا مفتوحًا عن الطحالب",
+      "intro": "ضمّت كلية كولبي إلى مجموعة أفلامها السنوية مساقًا في كانون الثاني يتناول الاستخدامات المحتملة للطحالب. كيف نصوغ عنوانًا حين يبقى السؤال مفتوحًا؟",
+      "sections": [
+        {
+          "heading": "ماذا يعرض الفيلم؟",
+          "text": "تصف الكلية تعاون الطلبة مع مختبر بيغلو ومختبر MDI البيولوجي ضمن مبادرة بحثية في ولاية مين. من مجالات البحث التطبيقات الدوائية. ولا يذكر الوصف علاجًا ثبتت فعاليته."
+        },
+        {
+          "heading": "حرّروا العنوان",
+          "text": "اقترح محرّر عنوان «الطحالب حلّت المشكلة». استبدلوه بعنوان يسمّي الباحثين ويبيّن ما يريدون معرفته. ما الدليل اللازم للقول إن البحث نجح؟"
+        }
+      ]
+    },
+    "ru": {
+      "title": "Фильм из годовой подборки колледжа Колби ставит открытый вопрос о водорослях",
+      "intro": "Колледж включил в подборку ролик о январском курсе по возможным применениям водорослей. Как написать заголовок, пока ответ неизвестен?",
+      "sections": [
+        {
+          "heading": "Что показали в фильме",
+          "text": "Колби рассказывает о работе студентов с лабораторией Бигелоу и биологической лабораторией MDI в рамках проекта штата Мэн. Одно из направлений связано с разработкой лекарств. О доказанной эффективности лечения в описании речи нет."
+        },
+        {
+          "heading": "Задание редактору",
+          "text": "Предложен заголовок «Водоросли решили проблему». Замените его таким, из которого понятно, кто ведёт исследование и на какой вопрос ищет ответ. Какие данные нужны для вывода об успехе?"
+        }
+      ]
+    }
+  },
+  "stockholm-student-research-choices": {
+    "digest": "2f299408f640ae465655f50e5550cf25e7b28441de7f40baa18f8b08ad7aed9a",
+    "revised": "2026-12-28",
+    "en": {
+      "title": "Three young researchers ask Michael Woodford how to choose a question",
+      "intro": "In an account published by the Society for Science, economist Michael Woodford recalls a Stockholm conversation about choosing what to study as artificial intelligence develops.",
+      "sections": [
+        {
+          "heading": "What the students wanted to know",
+          "text": "The three award recipients asked how to recognise a topic worth investigating and what will remain worth studying as technology changes. Woodford stressed the value of continuing to learn."
+        },
+        {
+          "heading": "Make it testable",
+          "text": "Start with a broad subject such as reading. Narrow it down. Do subheadings shorten the time needed to locate a date in a passage? Decide what the two versions of the passage must keep identical."
+        }
+      ]
+    },
+    "ar": {
+      "title": "باحثون شبان ثلاثة يسألون مايكل وودفورد كيف يختارون سؤال البحث",
+      "intro": "في مادة نشرتها جمعية العلوم استعاد الاقتصادي مايكل وودفورد حوارًا في ستوكهولم حول اختيار موضوع للدراسة مع تطور الذكاء الاصطناعي.",
+      "sections": [
+        {
+          "heading": "ماذا أرادوا أن يعرفوا؟",
+          "text": "سأل الفائزون الثلاثة بجوائز علمية كيف يميّزون موضوعًا يستحق البحث، وماذا سيظل جديرًا بالدراسة مع تغيّر التكنولوجيا. وشدّد وودفورد على قيمة مواصلة التعلّم."
+        },
+        {
+          "heading": "اجعلوا السؤال قابلًا للاختبار",
+          "text": "ابدؤوا بموضوع واسع كالقراءة ثم ضيّقوا السؤال. هل تقصّر العناوين الفرعية الوقت اللازم للعثور على تاريخ في نص؟ حدّدوا ما يجب أن يبقى متطابقًا في نسختي النص."
+        }
+      ]
+    },
+    "ru": {
+      "title": "Трое молодых исследователей спросили Майкла Вудфорда, как выбрать тему исследования",
+      "intro": "В материале Общества науки экономист Майкл Вудфорд вспомнил разговор в Стокгольме о выборе направления учёбы в эпоху искусственного интеллекта.",
+      "sections": [
+        {
+          "heading": "Что интересовало собеседников",
+          "text": "Трое обладателей научных наград спросили, как распознать достойную исследования тему и что стоит изучать в условиях технологических перемен. Вудфорд отметил ценность умения продолжать учиться."
+        },
+        {
+          "heading": "Как проверить идею",
+          "text": "Начните с широкой темы, например чтения. Сузьте вопрос. Помогают ли подзаголовки быстрее найти дату в тексте? Решите, что должно остаться одинаковым в двух версиях отрывка."
+        }
+      ]
+    }
+  },
+  "hechinger-school-insurance-percent": {
+    "digest": "d5fbb61faf3d1939d729128d622f96a8fd69c8a2bf2cf99da9dec9726379a717",
+    "revised": "2026-12-28",
+    "en": {
+      "title": "School budget reporting puts a 15 percent insurance increase in context",
+      "intro": "Ariel Gilreath’s reporting for The Hechinger Report examines pressure on US school budgets. In El Paso, identifying what rose is essential to reading the figures.",
+      "sections": [
+        {
+          "heading": "Two different units",
+          "text": "The report describes a 20 million dollar shortfall in the El Paso school district’s health insurance fund and a 15 percent increase in premiums. The percentage applies to the premium. The dollar amount measures the fund’s deficit."
+        },
+        {
+          "heading": "Work backwards",
+          "text": "In a fictional example the new payment is 230 dollars. Divide by 1.15 to recover the original 200 dollars. Check by adding 30 dollars. These practice amounts are unrelated to the district’s actual rates."
+        }
+      ]
+    },
+    "ar": {
+      "title": "تقرير عن ميزانيات المدارس يضع زيادة أقساط التأمين بنسبة 15 بالمئة في سياقها",
+      "intro": "تبحث الصحفية أرييل غيلريث في تقرير نشره موقع هيتشنغر الضغوط على ميزانيات المدارس الأمريكية. لفهم أرقام إل باسو يجب تحديد ما ارتفع بالضبط.",
+      "sections": [
+        {
+          "heading": "وحدتان مختلفتان",
+          "text": "يذكر التقرير أن منطقة إل باسو التعليمية واجهت عجزًا قدره 20 مليون دولار في صندوق التأمين الصحي ورفعت الأقساط بنسبة 15 بالمئة. تنطبق النسبة على القسط، أما مبلغ العجز فيقاس بالدولار."
+        },
+        {
+          "heading": "احسبوا القيمة السابقة",
+          "text": "في مثال افتراضي أصبح القسط 230 دولارًا. اقسموا على 1.15 لتحصلوا على 200 دولار قبل الزيادة. أضيفوا 30 دولارًا للتحقق. أرقام التمرين لا تمثل أسعار المنطقة."
+        }
+      ]
+    },
+    "ru": {
+      "title": "Как читать данные о росте страховых взносов на 15 процентов в школьном округе",
+      "intro": "В материале для The Hechinger Report журналистка Ариэль Гилрит исследует нагрузку на школьные бюджеты США. В случае Эль-Пасо важно понять, какой именно показатель вырос.",
+      "sections": [
+        {
+          "heading": "Две единицы измерения",
+          "text": "По данным издания, школьный округ столкнулся с дефицитом в 20 миллионов долларов в фонде медицинского страхования и повысил взносы на 15 процентов. Процент относится к размеру взноса. Дефицит измеряется в долларах."
+        },
+        {
+          "heading": "Обратный расчёт",
+          "text": "Пусть в условном примере новый взнос равен 230 долларам. Разделите на 1,15 и получите прежние 200 долларов. Для проверки прибавьте 30 долларов. Это учебные суммы, реальные ставки округа в задаче не используются."
+        }
+      ]
+    }
+  },
+  "beit-berl-adult-learning": {
+    "digest": "a4888f00ef148c96f0eedacba30b4de36dfa58669c9af0507a93213090184950",
+    "revised": "2026-12-28",
+    "en": {
+      "title": "Beit Berl highlights teaching skills used in adult training",
+      "intro": "A Beit Berl College overview of career paths for teaching certificate holders raises a practical question. How should an explanation change when the audience changes?",
+      "sections": [
+        {
+          "heading": "What the college describes",
+          "text": "Alongside school teaching, the college discusses curriculum planning and leading groups in organisations. These are possible roles. The overview provides no placement figures from which to estimate an applicant’s chances."
+        },
+        {
+          "heading": "One instruction for two audiences",
+          "text": "Write instructions for finding a book by its shelf label. Prepare one version for a class visiting the library for the first time and another for experienced staff. Mark the details you dropped and explain why."
+        }
+      ]
+    },
+    "ar": {
+      "title": "بيت بيرل تعرض مهارات تدريس تُستخدم في تدريب البالغين",
+      "intro": "يثير عرض الكلية الأكاديمية بيت بيرل للمسارات المهنية لحملة شهادة التدريس سؤالًا عمليًا. كيف يتغيّر الشرح عندما يتغيّر الجمهور؟",
+      "sections": [
+        {
+          "heading": "ما الذي تعرضه الكلية؟",
+          "text": "إلى جانب التعليم المدرسي تتناول الكلية تخطيط المناهج وإرشاد مجموعات في المؤسسات. هذه أمثلة لأدوار محتملة. ولا يقدم العرض أرقام توظيف تسمح بتقدير فرص المتقدم."
+        },
+        {
+          "heading": "التعليمات نفسها لجمهورين",
+          "text": "اكتبوا خطوات العثور على كتاب بحسب علامة الرف. أعدّوا نسخة لصف يزور المكتبة للمرة الأولى وأخرى لموظفين يعرفونها. حدّدوا ما حذفتموه في النسخة الثانية وفسّروا السبب."
+        }
+      ]
+    },
+    "ru": {
+      "title": "Колледж Бейт-Берл рассказал о применении педагогических навыков в обучении взрослых",
+      "intro": "Обзор карьерных путей для обладателей преподавательского свидетельства поднимает практический вопрос. Как изменить объяснение при смене аудитории?",
+      "sections": [
+        {
+          "heading": "Какие варианты описаны",
+          "text": "Помимо работы в школе колледж упоминает разработку учебных программ и ведение групп в организациях. Это примеры возможных ролей. В обзоре нет статистики трудоустройства, позволяющей оценить шансы соискателя."
+        },
+        {
+          "heading": "Одна инструкция для двух аудиторий",
+          "text": "Напишите, как найти книгу по обозначению на полке. Подготовьте вариант для класса, впервые пришедшего в библиотеку, и вариант для опытных сотрудников. Отметьте, какие подробности вы убрали и почему."
+        }
+      ]
+    }
   }
 }

@@ -1,6 +1,6 @@
 import { editionInspections, newsInspections } from "@/lib/growth/news-inspections";
 import { newsReceipts, indexNowStateKey } from "@/lib/growth/news-catalog-receipts";
-import { newsEditionReport } from "@/lib/growth/news-edition-report";
+import { editionStreak, newsEditionReport } from "@/lib/growth/news-edition-report";
 import { LOCALES, LOCALE_NAMES, localePath } from "@/lib/i18n/config";
 import { dailyNewsTarget, publicationPace } from "@/lib/growth/news-day";
 import { prisma } from "@/lib/db";
@@ -72,6 +72,7 @@ export function PreviousEditions({ report }: { report: EditionReport }) {
   const complete = report.previous.reduce((sum, day) => sum + day.complete, 0);
   const { daysMet, missingStories, incompleteStories } = report.completion;
   const reviews = report.previous.flatMap(day => day.gaps).filter(gap => gap.needsReview).length;
+  const { current, longest, interruption } = editionStreak(report.previous);
   const quietDays = report.previous.filter(day => day.published === 0).length;
   const partialDays = report.previous.filter(day => day.published > 0 && day.published < dailyNewsTarget).length;
   const quietShortfall = quietDays * dailyNewsTarget;
@@ -82,6 +83,14 @@ export function PreviousEditions({ report }: { report: EditionReport }) {
     <summary>שבעת הימים הקודמים · תרגומים להשלמה או לבדיקה {report.outstanding}</summary>
     <h4>היעד היומי בכל ארבע השפות</h4>
     <p>ב־{daysMet} מתוך {report.previous.length} ימים היו לפחות {dailyNewsTarget} כתבות עם כל התרגומים.</p>
+    <p>רצף עמידה ביעד עד אתמול, בימים {current} · הרצף הארוך בשבוע הנבדק {longest}</p>
+    {interruption && <p>
+      הפער האחרון היה ב־<a href={`#news-editions-${interruption.date}`}>
+        <time dateTime={interruption.date} dir="ltr">{interruption.date.split("-").reverse().join("/")}</time>
+      </a>.
+      {" "}להשגת היעד באותו יום חסרו {interruption.originals} כתבות מקור
+      {" "}והשלמת תרגומים ל־{interruption.translations} כתבות שפורסמו.
+    </p>}
     <p>ליעדי הימים המלאים חסרו {missingStories + incompleteStories} כתבות בארבע שפות.
       {" "}מתוכן {missingStories} לא פורסמו ו־{incompleteStories} פורסמו עם תרגומים חסרים או לא מעודכנים.
       {" "}כל כתבה נספרת פעם אחת גם אם חסר לה יותר מתרגום אחד.</p>
