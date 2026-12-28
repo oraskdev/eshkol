@@ -108,6 +108,9 @@ it("assigns each static canonical to one ordinary child and repeats only recent 
 });
 
 it("exposes the editorial modification date for revised measurement material across builds", async () => {
+  // Isolate the manual revision dates from published cards in other fixtures.
+  vi.spyOn(prisma.publication, "findFirst").mockResolvedValue(null);
+  vi.spyOn(prisma.publication, "findMany").mockResolvedValue([]);
   // Each build has one document per sitemap. Check every URL against that same document.
   const documents = new Map<string, string>();
   for (const [map, path, lastmod] of [
@@ -589,4 +592,26 @@ it("gives Hebrew source pages the same sitemap links as their translations", asy
     expect(source[url.replace(/\.com\/(en|ar|ru)(\/|$)/, ".com/")]).toEqual(links);
   }
   expect(source["https://kitaalef.com/about"]).toEqual([]);
+});
+
+it("dates news hubs from the newest eligible card in each language, even after corrections", async () => {
+  const now = new Date("2026-12-30T11:00:00Z");
+  const publishedAt = new Date("2026-12-29T06:30:00Z");
+  const { default: notices } = await import("../content/news/education-notices.json");
+  const card = notices.find(n => n.slug === "vermont-writing-technology")!;
+  const original = vi.spyOn(prisma.publication, "findFirst").mockResolvedValue({publishedAt: now} as never);
+  const copies = vi.spyOn(prisma.publication, "findMany")
+    .mockResolvedValueOnce(Array.from({length:20}, (_, i) => ({
+      ...card, slug: i ? "pending-" + i : card.slug, title: "Corrected", publishedAt: now,
+    })) as never)
+    .mockResolvedValueOnce([{...card, publishedAt}] as never);
+  const site = await (await mapXML("site", now)).text();
+  const translations = await (await mapXML("languages", now)).text();
+  const where = {channel:"news", status:"PUBLISHED", publishedAt:{lte:now}};
+  expect(original).toHaveBeenCalledWith(expect.objectContaining({where}));
+  expect(copies).toHaveBeenLastCalledWith(expect.objectContaining({where, cursor:{slug:"pending-19"}, skip:1}));
+  expect(site).toContain("/news</loc><lastmod>" + now.toISOString());
+  for (const lang of ["en", "ar", "ru"]) {
+    expect(translations).toContain("/" + lang + "/news</loc><lastmod>" + publishedAt.toISOString());
+  }
 });

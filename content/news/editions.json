@@ -5418,5 +5418,143 @@
         }
       ]
     }
+  },
+  "vermont-writing-technology": {
+    "digest": "cd94676a44bcee80b4e9463c86f0aa4d7333d68e77b89dfc46642a7559bdb73f",
+    "revised": "2026-12-28",
+    "en": {
+      "title": "Vermont writing class compares a mural with an AI portrait",
+      "intro": "What can an image of factory workers tell us about technological choices? Laura Pappano’s reporting for The Hechinger Report traces a writing lesson from looking to arguing a point.",
+      "sections": [
+        {
+          "heading": "Three images in a classroom",
+          "text": "High school teacher Molly Tonino displayed work by Diego Rivera, a photograph of a fulfilment centre and an AI-generated portrait among other images. She asked students to consider when people might decline to use a technology."
+        },
+        {
+          "heading": "From description to claim",
+          "text": "Find a textbook photograph of a machine. Write down one visible detail and one claim about its effect on workers. What would you ask a worker to test that claim? Keep your imagined answer separate from the visible evidence."
+        }
+      ]
+    },
+    "ar": {
+      "title": "طلاب في حصة كتابة بفيرمونت يقارنون بين جداريّة وصورة أنتجها الذكاء الاصطناعي",
+      "intro": "ماذا تخبرنا صورة لعمّال مصنع عن خياراتنا التقنية؟ تتابع لورا بابانو في تقرير لموقع هيتشنغر درسًا ينتقل من التأمل إلى بناء الحجّة.",
+      "sections": [
+        {
+          "heading": "ثلاث صور في الصف",
+          "text": "عرضت معلمة المرحلة الثانوية مولي تونينو أعمالًا منها لوحة لدييغو ريفيرا وصورة لمركز تجهيز الطلبات وصورة شخصية مولّدة بالذكاء الاصطناعي. وسألت الطلاب متى قد يختار الناس الاستغناء عن تقنية متاحة."
+        },
+        {
+          "heading": "من الوصف إلى الادّعاء",
+          "text": "اختاروا من الكتاب المدرسي صورة لآلة. اكتبوا تفصيلًا ظاهرًا وادّعاءً عن أثر الآلة على العمال. ماذا تسألون أحدهم للتحقق من الادّعاء؟ افصلوا بين الإجابة المتخيّلة والدليل المرئي."
+        }
+      ]
+    },
+    "ru": {
+      "title": "В Вермонте на уроке письма сравнили настенную роспись с портретом, созданным ИИ",
+      "intro": "Что изображение рабочих завода говорит о выборе технологий? В репортаже Лоры Паппано для The Hechinger Report школьники переходят от наблюдения к аргументации.",
+      "sections": [
+        {
+          "heading": "Три изображения в классе",
+          "text": "Учительница Молли Тонино показала старшеклассникам работу Диего Риверы, фотографию центра обработки заказов и портрет, созданный ИИ. Она предложила обсудить, когда люди могут отказаться от доступной технологии."
+        },
+        {
+          "heading": "От описания к выводу",
+          "text": "Найдите в учебнике фотографию машины. Запишите одну видимую деталь и предположение о влиянии машины на рабочих. Что вы спросили бы у рабочего для проверки этой мысли? Отделите воображаемый ответ от наблюдения."
+        }
+      ]
+    }
+  },
+  "exeter-observation-timeframe": {
+    "digest": "ea14c00d59d54ea1cea80eb3e3e78b50013919ebc0b7e9aa9484e651fc9276c5",
+    "revised": "2026-12-28",
+    "en": {
+      "title": "Exeter outlines a year of observation in a four-year research project",
+      "intro": "The PUREMIND project concerns young people’s mental health. Its announcement illustrates why readers need to distinguish the length of one phase from the life of the project.",
+      "sections": [
+        {
+          "heading": "What happens when",
+          "text": "Exeter leads a strand focused on ages 11 to 25. The plan includes 12 months of observation, with a comparison of outcomes planned later. The announcement establishes no finding about which support works."
+        },
+        {
+          "heading": "Read the study design",
+          "text": "Divide a four-year strip into 48 months and shade 12. What fraction have you marked? One quarter. Use a weather example to explain why two measures moving together cannot by themselves establish cause. No personal information is needed."
+        }
+      ]
+    },
+    "ar": {
+      "title": "جامعة إكستر تعرض سنة من الملاحظة ضمن مشروع بحثي يمتد أربع سنوات",
+      "intro": "يتناول مشروع PUREMIND الصحة النفسية للشباب. يوضح الإعلان أهمية التمييز بين مدة مرحلة واحدة ومدة المشروع بأكمله.",
+      "sections": [
+        {
+          "heading": "ماذا يحدث ومتى؟",
+          "text": "تقود إكستر جانبًا يركز على الأعمار من 11 إلى 25 عامًا. تشمل الخطة 12 شهرًا من الملاحظة، مع مقارنة للنتائج في مرحلة لاحقة. لا يحسم الإعلان أي وسائل الدعم أكثر فعالية."
+        },
+        {
+          "heading": "اقرؤوا تصميم الدراسة",
+          "text": "قسّموا شريطًا لأربع سنوات إلى 48 شهرًا ولوّنوا 12 منها. ما الكسر الملوّن؟ ربع الشريط. استخدموا مثالًا عن الطقس لشرح لماذا لا يكفي تغيّر مقياسين معًا لإثبات السببية. لا تجمعوا أي معلومات شخصية."
+        }
+      ]
+    },
+    "ru": {
+      "title": "Эксетерский университет описал год наблюдений в рамках четырёхлетнего исследования",
+      "intro": "Проект PUREMIND посвящён психическому здоровью молодых людей. На его примере можно увидеть разницу между сроком одного этапа и длительностью всего исследования.",
+      "sections": [
+        {
+          "heading": "Что и когда изучают",
+          "text": "Эксетер руководит направлением для возрастной группы от 11 до 25 лет. На наблюдение отведено 12 месяцев. Сравнить результаты планируют позже. Из объявления нельзя заключить, какой вид поддержки эффективнее."
+        },
+        {
+          "heading": "Читаем план исследования",
+          "text": "Разделите полосу длиной в четыре года на 48 месяцев. Закрасьте 12 из них. Какая доля получилась? Четверть. На примере погоды объясните, почему связь двух показателей сама по себе не доказывает причинность. Личные данные не нужны."
+        }
+      ]
+    }
+  },
+  "washu-light-magnetism": {
+    "digest": "06ab0a1e5698defa3687510e8a67fca10cce55a99afb210c71fb637baac0f3a0",
+    "revised": "2026-12-28",
+    "en": {
+      "title": "WashU physicist receives five years of support to study light and magnetism",
+      "intro": "Xi Wang has received an 875,000 dollar grant from the US Department of Energy. What can readers establish today and what remains a research goal?",
+      "sections": [
+        {
+          "heading": "A question about thin layers",
+          "text": "Washington University in St. Louis says Wang will explore using light to control magnetism in atomically thin magnetic semiconductors. More energy-efficient information processing is a long-term aim."
+        },
+        {
+          "heading": "Funding versus results",
+          "text": "Divide the grant by five. The arithmetic mean is 175,000 dollars a year even if payments differ. Which two measurements would you ask for to compare the energy used by two systems doing the same job?"
+        }
+      ]
+    },
+    "ar": {
+      "title": "منحة لخمس سنوات لدراسة الضوء والمغناطيسية في جامعة واشنطن بسانت لويس",
+      "intro": "حصلت باحثة الفيزياء شي وانغ على منحة بقيمة 875 ألف دولار من وزارة الطاقة الأمريكية. ما الذي نعرفه اليوم وما الذي ما زال هدفًا للبحث؟",
+      "sections": [
+        {
+          "heading": "سؤال عن طبقات رقيقة",
+          "text": "تقول الجامعة إن وانغ ستبحث طرق التحكم بالضوء في مغناطيسية أشباه موصلات مغناطيسية رقيقة على المستوى الذري. ومن الأهداف البعيدة معالجة المعلومات بطاقة أقل."
+        },
+        {
+          "heading": "التمويل والنتائج",
+          "text": "اقسموا المنحة على خمسة. المتوسط الحسابي 175 ألف دولار سنويًا حتى لو اختلفت الدفعات. ما القياسان اللذان تطلبونهما لمقارنة استهلاك الطاقة في نظامين ينفّذان المهمة نفسها؟"
+        }
+      ]
+    },
+    "ru": {
+      "title": "Физик из Вашингтонского университета в Сент-Луисе получила пятилетний грант на изучение света и магнетизма",
+      "intro": "Си Ван получила от Министерства энергетики США грант в 875 тысяч долларов. Что уже известно и что пока остаётся целью исследования?",
+      "sections": [
+        {
+          "heading": "Вопрос о тонких слоях",
+          "text": "По сообщению университета, Ван будет изучать, как с помощью света управлять магнетизмом в магнитных полупроводниках атомарной толщины. Одна из долгосрочных целей — уменьшить расход энергии при обработке информации."
+        },
+        {
+          "heading": "Деньги и результаты",
+          "text": "Разделите сумму на пять. В среднем получится 175 тысяч долларов в год, даже если выплаты различаются. Какие два измерения вы запросили бы для сравнения энергозатрат двух систем, выполняющих одинаковую задачу?"
+        }
+      ]
+    }
   }
 }
