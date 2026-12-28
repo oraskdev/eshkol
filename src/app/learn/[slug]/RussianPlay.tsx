@@ -4,6 +4,31 @@ import { useState } from "react";
 import type { russianPlay } from "@/lib/learning/preschool-ru";
 import styles from "./RussianPlay.module.css";
 
+// Use the same triangle in each orientation, independent of font support.
+const rotation: Record<string, number> = { "▲": 0, "▶": 90, "▼": 180, "◀": 270 };
+
+function Shape({ symbol }: { symbol: string }) {
+  if (symbol === "●" || symbol === "★") {
+    return (
+      <svg viewBox="0 0 40 40" aria-hidden="true">
+        {symbol === "●" ? <circle cx="20" cy="20" r="15" /> :
+          <polygon points="20,1 25,14 39,15 28,24 32,38 20,30 8,38 12,24 1,15 15,14" />}
+      </svg>
+    );
+  }
+  if (symbol === "◆" || symbol === "■") {
+    return <svg viewBox="0 0 40 40" aria-hidden="true">
+      <rect x="7" y="7" width="26" height="26" transform={symbol === "◆" ? "rotate(45 20 20)" : undefined} />
+    </svg>;
+  }
+  if (symbol in rotation) {
+    return <svg viewBox="0 0 40 40" aria-hidden="true">
+      <polygon points="20,4 38,35 2,35" transform={`rotate(${rotation[symbol]} 20 20)`} />
+    </svg>;
+  }
+  return symbol;
+}
+
 export function RussianPlay({ rounds }: { rounds: NonNullable<(typeof russianPlay)[string]> }) {
   const [index, setIndex] = useState(0);
   const [choice, setChoice] = useState("");
@@ -17,9 +42,11 @@ export function RussianPlay({ rounds }: { rounds: NonNullable<(typeof russianPla
       <p>Взрослый читает задание вслух. Ребёнок может показать ответ.</p>
       <div aria-live="polite" aria-atomic="true">
         <strong>Задание {index + 1} из {rounds.length}</strong>
-        <div className={styles.diagram} role="img" aria-label={round.spoken}>
+        <div className={round.tiles ? styles.paths : styles.diagram} role="img" aria-label={round.spoken}>
           {round.picture.split("\n").map((row, i) => (
-            <div key={i}>{row.split(" ").map((symbol, j) => <span key={j}>{symbol}</span>)}</div>
+            <div key={i}>{row.split(" ").map((symbol, j) => <span key={j} data-empty={symbol === "□" || undefined}>
+                {round.tiles ? null : <Shape symbol={symbol} />}
+              </span>)}</div>
           ))}
         </div>
         <strong id="play-question">{round.prompt}</strong>

@@ -10,6 +10,9 @@ const lessons = {
   "ru-preschool-count-once": ["גן 4–5", "Пять"],
   "ru-preschool-match-pairs": ["גן 5–6", "Две тарелки"],
   "ru-preschool-repeat-a-pattern": ["גן 4–5", "Цветок, лист"],
+  "ru-preschool-above-below": ["גן 3–4", "Солнце"],
+  "ru-preschool-turn-a-triangle": ["גן 4–5", "Три"],
+  "ru-preschool-measure-paths": ["גן 5–6", "Пять"],
 };
 
 it("publishes the preschool activities with the right age, source and worked answers", () => {
@@ -52,4 +55,33 @@ it("reconstructs the missing terms from the first pair, including a gap inside a
     const missing = row.flatMap((s,i) => s === "?" ? [names[row[i % 2]]] : []);
     expect(r.answer.toLowerCase()).toBe(missing.join(" и "));
   }
+});
+
+it("reads the floors relative to the named shape even when the occupants swap", () => {
+  const [above, below, star] = russianPlay["ru-preschool-above-below"]!;
+  expect(above.picture.split("\n")).toEqual(["●", "■"]);
+  expect(below.picture.split("\n")).toEqual(["■", "●"]);
+  expect([above.answer, below.answer]).toEqual(["Круг", "Круг"]);
+  expect(star.picture.split("\n").indexOf("★")).toBeGreaterThan(star.picture.split("\n").indexOf("▲"));
+  expect(star.answer).toBe("Под треугольником");
+});
+
+it("checks the triangles by side count and measures the drawn paths by unit intervals", () => {
+  const sides: Record<string, number> = { "◆": 4, "■": 4, "▶": 3, "▼": 3, "▲": 3, "◀": 3 };
+  const [position, count, rotated] = russianPlay["ru-preschool-turn-a-triangle"]!;
+  const edges = (picture: string) => picture.split(" ").map(s => sides[s]);
+  expect(edges(position.picture)).toEqual([4, 3]);
+  expect(position.answer).toBe("Справа");
+  expect(edges(count.picture).filter(n => n === 3)).toHaveLength(2);
+  expect(count.answer).toBe("Два");
+  expect(edges(rotated.picture)).toEqual([3, 3, 3]);
+  expect(rotated.answer).toBe("Любая из трёх");
+  const paths = russianPlay["ru-preschool-measure-paths"]!;
+  const [[a, b], [c, d], [e, f]] = paths.map(r => r.picture.split("\n").map(row => row.split(" ")));
+  expect(b.length).toBeGreaterThan(a.length);
+  expect(d.filter(t => t === "□")).toHaveLength(1);
+  expect(d.map(() => "■")).toEqual(c);
+  expect(d).toHaveLength(4);
+  expect(e.length - f.length).toBe(3);
+  expect(paths.map(r => r.answer)).toEqual(["Нижняя", "Четыре", "Три"]);
 });

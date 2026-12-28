@@ -10,7 +10,7 @@
 .diagram { width: max-content; margin: 20px auto; }
 .diagram span {
   display: inline-block;
-  width: clamp(24px, 7vw, 44px);
+  width: clamp(30px, 9vw, 48px);
   font: bold clamp(20px, 6vw, 34px)/1.35 system-ui, sans-serif;
   text-align: center;
   color: #225095;
@@ -30,6 +30,31 @@
   color: #163968;
   background: white;
 }
+.play .next { margin-top: 12px; }
 .play button[aria-pressed=true], .play .next { color: white; background: #194885; }
 .play button:disabled { background: #e4ebf5; color: #485e7b; border-color: #97aac5; cursor: default; }
 .play button:focus-visible, .play h2:focus-visible { outline: 3px solid #983908; outline-offset: 3px; }
+
+.paths {
+  width: max-content;
+  margin: 20px auto;
+  color: #225095;
+}
+.paths div { display: flex; }
+.paths div + div { color: #943f17; margin-top: 12px; }
+.paths span {
+  width: clamp(24px, 8vw, 44px);
+  aspect-ratio: 1;
+  background: currentColor;
+  box-shadow: inset 0 0 0 1px white;
+  outline: 1px solid currentColor;
+}
+.paths [data-empty] {
+  background: transparent;
+  outline: 2px dashed currentColor;
+  outline-offset: -3px;
+}
+@media (forced-colors: active) {
+  .paths span { forced-color-adjust: none; color: CanvasText; box-shadow: inset 0 0 0 1px Canvas; }
+}
+.diagram svg { width: 100%; vertical-align: middle; fill: currentColor; }
