@@ -1,5 +1,7 @@
 # Worksheet UX and curriculum correction — integrated with latest preview implementation
 
+[December 28 · Live worksheet coverage and lesson age review](KitaAlef-WORKSHEET-SOURCES-2026-12-28.md) · [Source and print receipts](../content/completion/worksheet-cb11d8be-live.json)
+
 [December 28 · Worksheet coverage and Grade 6 verification](KitaAlef-WORKSHEETS-2026-12-28.md) · [Live counts and print checks](../content/completion/worksheet-176f3a9b-live.json)
 
 [December 27 at 15:17 UTC · Worksheet recheck on 1067186b](KitaAlef-WORKSHEET-SCIENCE-34-2026-12-27.md) · [Receipts for 2,484 cells and 621 unions](../content/completion/worksheet-1067186b-live.json)
