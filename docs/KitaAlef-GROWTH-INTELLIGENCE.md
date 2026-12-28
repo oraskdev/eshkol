@@ -1,5 +1,7 @@
 # KitaAlef Growth Intelligence — implementation and acceptance
 
+[December 28 · Ten reports in four languages and weekly publication gaps](KitaAlef-NEWS-2026-12-28.md) · [Live receipts](../content/completion/news-dec28-live.json)
+
 [December 27 · Hourly energy comparison and catalog inspection timing](KitaAlef-ENERGY-SHIFT-2026-12-27.md) · [Release evidence](../content/completion/energy-shift-dec27-live.json)
 
 [December 27 · Schoolyard map and daily correction workload](KitaAlef-PLANTING-MAP-2026-12-27.md) · [Release evidence](../content/completion/planting-map-dec27-live.json)
