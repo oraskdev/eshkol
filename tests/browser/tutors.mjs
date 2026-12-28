@@ -23,7 +23,7 @@ try {
   const phone = await browser.newContext({ viewport: { width: 390, height: 844 }, hasTouch: true, isMobile: true });
   const page = await phone.newPage();
   watch(page);
-  for (const [prefix, dir] of [["", "rtl"], ["/ar", "rtl"], ["/en", "ltr"]]) {
+  for (const [prefix, dir] of [["", "rtl"], ["/ar", "rtl"], ["/en", "ltr"], ["/ru", "ltr"]]) {
     const res = await page.goto(base + prefix + "/tutors");
     assert.equal(res.status(), 200);
     assert.match(res.headers()["x-robots-tag"], /^index/);
@@ -99,6 +99,9 @@ try {
   const board = await desk.newPage();
   watch(board);
   assert.equal((await board.goto(base + "/admin/growth/tutors")).status(), 200);
+  await board.setViewportSize({ width: 320, height: 840 });
+  await fits(board, "tutor totals and CSV picker");
+  await board.setViewportSize({ width: 1280, height: 900 });
   const counts = board.locator(".growth-metric strong");
   const initial = (await counts.allTextContents()).map(n => Number(n.replaceAll(",", "")));
   assert.ok(initial[0] >= 1 && initial[1] < initial[0] && initial[3] >= initial[0]);
