@@ -183,12 +183,12 @@
       "target": 2484,
       "verifiedProductionCount": 2484,
       "remaining": 0,
-      "qualityVerification": "Live coverage and canonical URLs agree. All 2,484 difficulty cells and 621 unions passed again with 6,528 static age-matched sheets and distinct task sets.",
+      "qualityVerification": "2,484 cells and 621 unions passed the published and stricter static recounts. 272 live lesson canonicals support all eligible pairs. 2,150 pairs remain for curriculum review.",
       "dependencies": "age-matched-source-v1 production API",
       "status": "met",
-      "productionEvidence": "content/completion/worksheet-176f3a9b-live.json",
+      "productionEvidence": "content/completion/worksheet-cb11d8be-live.json",
       "nextAction": "Recheck on release or eligibility changes. Keep unsupported pairs separate pending age-matched sources. Preserve PR 724.",
-      "lastCheckedAt": "2026-12-28T04:42:46+00:00",
+      "lastCheckedAt": "2026-12-28T07:18:48+00:00",
       "inventoryEvidence": "content/completion/worksheet-eligible-status.json",
       "preschoolAudit": {
         "thresholdChanges": [],
@@ -209,12 +209,12 @@
       "target": "Every printable receives a usable preview, tasks and verified solutions",
       "verifiedProductionCount": null,
       "remaining": "Open until item-level acceptance",
-      "qualityVerification": "Checked 25,804 task records for completeness and distinct prompts within sheets. The 40 Grade 6 safety tasks matched reviewed digests. Historical semantic review remains open.",
+      "qualityVerification": "25,804 task records checked structurally. 40 Grade 6 answers matched reviewed digests. 67 reciprocal lesson links need age review, including 60 with disjoint bands.",
       "dependencies": "Protected QA sessions and print receipts",
       "status": "in_progress",
-      "productionEvidence": "content/completion/worksheet-176f3a9b-live.json",
-      "nextAction": "Review historical age fit and answer correctness item by item. Keep general preschool labels outside the exact-age acceptance count.",
-      "lastCheckedAt": "2026-12-28T04:42:46+00:00"
+      "productionEvidence": "content/completion/worksheet-cb11d8be-live.json",
+      "nextAction": "Review the 67 links in sourceReview.review, starting with Grade 1 English. Continue historical age and answer review. Exclude general preschool labels from exact-age evidence.",
+      "lastCheckedAt": "2026-12-28T07:18:48+00:00"
     },
     {
       "section": "12",
@@ -222,12 +222,12 @@
       "target": "Mark, domain, QR and legibility across every export type",
       "verifiedProductionCount": null,
       "remaining": "Open until item-level acceptance",
-      "qualityVerification": "All 13,158 locally built PDF page footers and 6,579 preview codes resolved to the intended URLs. Ten signed originals tested locally and ten corresponding live previews checked. No fresh production login.",
+      "qualityVerification": "Rechecked 13,158 local PDF footers, 6,579 local previews, ten live previews and ten locally signed downloads. No fresh production login.",
       "dependencies": "Per-file PDF and decoded QR evidence",
       "status": "in_progress",
-      "productionEvidence": "content/completion/worksheet-176f3a9b-live.json",
+      "productionEvidence": "content/completion/worksheet-cb11d8be-live.json",
       "nextAction": "Complete remaining signed export and assistive technology checks. Physical printing unverified.",
-      "lastCheckedAt": "2026-12-28T04:42:46+00:00"
+      "lastCheckedAt": "2026-12-28T07:18:48+00:00"
     },
     {
       "section": "13",
@@ -4156,20 +4156,21 @@
     "pendingInspectionFile": "content/completion/credential-lab-dec27-live.json#activeInspectionPaths"
   },
   "worksheetReleaseRecheck": {
-    "checkedAt": "2026-12-28T04:42:46+00:00",
-    "release": "176f3a9be7248e093ce48b75c4caee6cb9aa865a",
-    "report": "docs/KitaAlef-WORKSHEETS-2026-12-28.md",
-    "evidence": "content/completion/worksheet-176f3a9b-live.json",
+    "checkedAt": "2026-12-28T07:18:48+00:00",
+    "release": "cb11d8be7d090c675e35728a4b621a824db5ca19",
+    "report": "docs/KitaAlef-WORKSHEET-SOURCES-2026-12-28.md",
+    "evidence": "content/completion/worksheet-cb11d8be-live.json",
     "eligibleCells": 2484,
     "belowMinimum": 0,
     "verifiedUnions": 621,
     "reviewOnlyCount": 2150,
-    "pendingInspectionFile": "content/completion/forecast-dec28-live.json#activeInspectionPaths",
+    "pendingInspectionFile": "content/completion/exposure-dec28-live.json#activeInspectionPaths",
     "pendingCount": 2301,
     "pendingPullRequest": 724,
-    "lastPublicCheck": "2026-12-28T05:12:17+00:00",
     "cellsAtMinimum": 1052,
-    "unionsAtMinimum": 116
+    "unionsAtMinimum": 116,
+    "lessonReviewCount": 67,
+    "additionalURLsWithoutVerdicts": 321
   },
   "studyWindowVerification": {
     "verifiedAt": "2026-12-27T17:13:03.471309+00:00",
