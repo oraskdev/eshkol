@@ -1,5 +1,7 @@
 # KitaAlef · Production, content and SEO acceptance
 
+[December 28 · Grade 3 · Hanukkah reading](KitaAlef-GRADE3-HANUKKAH-2026-12-28.md) · [Live checks](../content/completion/worksheet-832d3c46-live.json)
+
 [December 28 · Russian preschool sorting, votes and hidden quantities](KitaAlef-PICTURE-VOTES-2026-12-28.md) · [Live verification](../content/completion/picture-votes-dec28-live.json)
 
 [December 28 · Preschool 5–6 · English listening](KitaAlef-PRESCHOOL-ENGLISH-2026-12-28.md) · [Live checks](../content/completion/worksheet-874ab680-live.json)
