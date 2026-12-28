@@ -1,5 +1,7 @@
 # Worksheet UX and curriculum correction — integrated with latest preview implementation
 
+[December 28 · Preschool 5–6 · Hanukkah story clues](KitaAlef-PRESCHOOL-HANUKKAH-2026-12-28.md) · [Live checks](../content/completion/worksheet-eed9fe22-live.json)
+
 [December 28 · Grades 1–3 Hebrew story order](KitaAlef-HEBREW-STORY-ORDER-2026-12-28.md) · [Live checks](../content/completion/worksheet-066d4249-live.json)
 
 [December 28 · Grades 1–3 English listening](KitaAlef-EARLY-ENGLISH-2026-12-28.md) · [Live checks](../content/completion/worksheet-aa5e8b91-live.json)
