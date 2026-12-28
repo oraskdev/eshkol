@@ -16,6 +16,7 @@ import s from "@/components/tutors/tutors.module.css";
 // and nothing about a tutor is shown except how many joined. Fully translated (TRANSLATED_PATHS).
 const PATH = "/tutors";
 const FAQ = [
+  ["איך לכתוב מודעה לשיעורים פרטיים?", "ציינו למי מתאים השיעור, תארו משימה אחת והסבירו איך תבדקו מה התלמיד הבין. השאירו שמות תלמידים, מספרי טלפון וקישורים מחוץ לתיאור."],
   ["מי יכול להצטרף?", "כל מי שמלאו לו 18 ומלמד בעצמו: מורים, גננות, סטודנטים ומדריכים. לא חייבים תעודת הוראה, אבל כל מה שכתוב במודעה צריך להיות נכון."],
   ["אפשר ללמד בשפה שאינה עברית?", "כן. אפשר לכתוב את המודעה וללמד בעברית, בערבית, ברוסית, באנגלית, בצרפתית, באמהרית, בספרדית או באוקראינית."],
   ["צריך לגור בעיר מסוימת?", "לא. אפשר ללמד בכל יישוב בישראל, אצלכם או אצל התלמיד, וגם בזום מכל מקום."],
@@ -28,7 +29,7 @@ export async function generateMetadata() {
     : publicMetadata(
       PATH,
       t("מורים פרטיים: פרסום שיעורים פרטיים בחינם | KitaAlef"),
-      t("מורים פרטיים מצטרפים בחינם ללוח של KitaAlef: הכנה לכיתה א׳, קריאה, חשבון, אנגלית ועוד, פנים אל פנים או בזום."),
+      t("מורים פרטיים יכולים לפרסם מודעה בחינם. קראו דוגמאות לתיאור שיעור הכנה לכיתה א׳ ושיעור חשבון, ובדקו אילו פרטים יראו ההורים."),
     ),
   );
 }
@@ -67,7 +68,7 @@ export default async function Tutors({ searchParams }: { searchParams: Promise<R
         <header className={s.hero}>
           <h1>{t("מורים פרטיים: הצטרפות בחינם")}</h1>
           <p>{t("אנחנו פותחים לוח של מורים פרטיים לכל הכיתות והמקצועות, ומתחילים בהכנה לכיתה א׳. ההרשמה למורים כבר פתוחה. להורים הלוח ייפתח כשיהיו בו מספיק מורים.")}</p>
-          {count !== null && <p className={s.count}>{t("מורים שכבר הצטרפו:")} <strong>{count.toLocaleString(NUMBER_LOCALE[t.locale])}</strong></p>}
+          {count !== null && <p className={s.count}>{t("מודעות מוכנות לפרסום")} <strong>{count.toLocaleString(NUMBER_LOCALE[t.locale])}</strong></p>}
           <Link className="market-button" href={join} prefetch={false}>{t("אני מורה, להצטרפות")}</Link>
           <p className={s.hint}>{t("ממלאים מהטלפון בכמה דקות. כבר יש לכם מודעה? אפשר להדביק אותה.")}</p>
         </header>}
@@ -82,6 +83,21 @@ export default async function Tutors({ searchParams }: { searchParams: Promise<R
           </ol>
         </section>
 
+        <section aria-labelledby="lesson-examples" className={s.examples}>
+          <h2 id="lesson-examples">{t("דוגמאות לתיאור שיעור פרטי")}</h2>
+          <p>{t("אלה דוגמאות להמחשה. בחרו פעילות שאתם באמת מלמדים ותארו אותה במילים שלכם.")}</p>
+          <details open>
+            <summary>{t("הכנה לכיתה א׳ · כמה כפתורים יש?")}</summary>
+            <blockquote>{t("בשיעור ההכנה לכיתה א׳ נצייר חמישה כפתורים בשורה ונמנה אותם יחד. נצייר אותם שוב במעגל. נשאל אם הכמות השתנתה ונבדוק בהתאמה של כל כפתור בשורה לכפתור במעגל.")}</blockquote>
+            <p>{t("איך בודקים? בכל ציור יש חמישה כפתורים. אחרי שמחברים את הזוגות לא נשאר כפתור בודד.")}</p>
+          </details>
+          <details>
+            <summary>{t("חשבון לכיתה ד׳ · חלוקה עם שארית")}</summary>
+            <blockquote>{t("בשיעור חשבון לכיתה ד׳ נחלק 17 קלפים בין ארבעה שחקנים. נחלק בכל סבב קלף אחד לכל שחקן. נבדוק כמה קיבל כל אחד, כמה נשארו ולמה אי אפשר להשלים עוד סבב.")}</blockquote>
+            <p>{t("איך בודקים? ארבעה סבבים מחלקים 16 קלפים. לכל שחקן יש ארבעה קלפים ונשאר קלף אחד. לעוד סבב דרושים ארבעה.")}</p>
+          </details>
+        </section>
+
         <section aria-labelledby="subjects">
           <h2 id="subjects">{t("באילו תחומים אפשר ללמד")}</h2>
           <ul className={s.subjects}>{Object.values(SUBJECTS).map((name) => <li key={name}>{t(name)}</li>)}</ul>
@@ -91,7 +107,7 @@ export default async function Tutors({ searchParams }: { searchParams: Promise<R
         <section aria-labelledby="visible">
           <h2 id="visible">{t("מה יראו באתר")}</h2>
           <ul>
-            {!open && <li>{t("עד הפתיחה להורים: רק כמה מורים הצטרפו.")}</li>}
+            {!open && <li>{t("עד פתיחת הלוח יוצג רק מספר המודעות הזמינות, החל מעשר מודעות.")}</li>}
             <li>{t(open ? "לכולם: תחום, כיתות, עיר, זום או פנים אל פנים, שפות ומחיר." : "אחרי הפתיחה, לכולם: תחום, כיתות, עיר, זום או פנים אל פנים, שפות ומחיר.")}</li>
             <li>{t(open ? "רק למי שנרשם לאתר: שם לתצוגה ותיאור." : "אחרי הפתיחה, רק למי שנרשם לאתר: שם לתצוגה ותיאור.")}</li>
             <li>{t("האימייל שלכם לא יוצג בשום שלב.")}</li>

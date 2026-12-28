@@ -55,8 +55,8 @@ export function ImportForm() {
     setBusy(false);
   }
   return (
-    <div className="growth-period" style={{ display: "grid" }}>
-      <label>קובץ CSV של מורים שאישרו פרסום<input type="file" accept=".csv,.tsv,.txt,text/csv" disabled={busy} onChange={(e) => void choose(e.target.files?.[0])} /></label>
+    <div className="growth-period" style={{ display: "grid", gridTemplateColumns: "minmax(0, 1fr)" }}>
+      <label style={{ gridTemplateColumns: "minmax(0, 1fr)" }}>קובץ CSV של מורים שאישרו פרסום<input style={{ width: "100%", minWidth: 0 }} type="file" accept=".csv,.tsv,.txt,text/csv" disabled={busy} onChange={(e) => void choose(e.target.files?.[0])} /></label>
       <p role="status">{busy ? "רגע…" : note}</p>
       {rows && (
         <>
