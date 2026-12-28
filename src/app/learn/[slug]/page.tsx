@@ -1,3 +1,6 @@
+import { RussianPlay } from "./RussianPlay";
+import { russianPlay } from "@/lib/learning/preschool-ru";
+import { findTeachingSource } from "@/lib/learning/teaching-source";
 import { LessonTutors } from "@/components/tutors/LessonTutors";
 import { PriceSteps } from "@/components/learning/PriceSteps";
 import { MosaicLab } from "@/components/learning/MosaicLab";
@@ -120,6 +123,8 @@ export default async function ResourcePage({ params }: Props) {
   const explanation=explanations[r.slug];
   const relatedCalculator = instruments.find(tool => tool.lesson?.[0] === r.slug);
   const neighbours = lessonNeighbours(r, allResources());
+  const rounds = russianPlay[r.slug];
+  const earlyMathSource = rounds && findTeachingSource(r.slug);
   const relatedSheets = allWorksheets().filter((w) => w.topic === r.slug);
   const ratings = await prisma.learningItem.aggregate({
     where: { slug: r.slug, rating: { not: null } },
@@ -139,6 +144,7 @@ export default async function ResourcePage({ params }: Props) {
     isAccessibleForFree: true,
     publisher: { "@type": "Organization", name: "KitaAlef", url: SITE },
     ...(revised ? { dateModified: revised } : {}),
+    ...(earlyMathSource ? { citation: earlyMathSource.url } : {}),
     ...(r.sourceGuide
       ? { isBasedOn: SITE + "/magazine/" + r.sourceGuide.slug }
       : {}),
@@ -165,6 +171,7 @@ export default async function ResourcePage({ params }: Props) {
         </p>
         <h1>{isolateMath(r.title)}</h1>
         <p>{isolateMath(r.intro)}</p>
+        {rounds && <RussianPlay rounds={rounds} />}
         <PrintPreview item={r.slug} title={r.title} lang={r.lang} />
         {r.method && (
           <section>
@@ -368,7 +375,7 @@ export default async function ResourcePage({ params }: Props) {
         {relatedCalculator && <p><Link href={"/tools/"+relatedCalculator.slug}>{relatedCalculator.title} ←</Link></p>}
         {r.slug === "volume-displacement" && <p><Link href="/learn/floating-solid-with-sinker">איך מודדים חפץ שנשאר על פני המים?</Link></p>}
         {r.slug === "floating-solid-with-sinker" && <p><Link href="/learn/floating-boat-payload">לניסוי המשך: כמה מטען תישא סירת דגם?</Link></p>}
-        <DataCitation slug={r.slug} />
+        {!earlyMathSource && <DataCitation slug={r.slug} />}
         {r.slug === "memory-board-evidence" && (
           <p>
             <Link href="/games/garden-memory-pairs">
@@ -390,6 +397,13 @@ export default async function ResourcePage({ params }: Props) {
               {r.sourceGuide.title}
             </Link>
           </p>
+        )}
+        {earlyMathSource && (
+          <section>
+            <h2>Для взрослых</h2>
+            <p>{earlyMathSource.scope} <a href={earlyMathSource.url} hrefLang="en">{earlyMathSource.title} (PDF, на английском)</a></p>
+            <Link href="/ru/russian#preschool">Все занятия для дошкольников на русском языке</Link>
+          </section>
         )}
         <ResourceActions
           slug={r.slug}

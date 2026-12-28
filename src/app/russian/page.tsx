@@ -5,7 +5,7 @@ import { getT } from "@/lib/i18n/server";
 import { localizedMetadata } from "@/lib/i18n/metadata";
 import { bandLabel } from "@/lib/i18n/grades";
 import { arrowOf, contentAttrs, localePath } from "@/lib/i18n/config";
-import { russianMaterials } from "@/lib/learning/russian";
+import { groupRussianLessons, russianMaterials } from "@/lib/learning/russian";
 
 // A guide for new immigrants (olim) and Russian-speaking students: the Israeli school system in
 // brief, the help immigrant students get, and every lesson and worksheet written in Russian.
@@ -30,6 +30,7 @@ export default async function RussianHub() {
   const t = await getT();
   const arrow = arrowOf(t.locale);
   const { lessons, sheets } = russianMaterials();
+  const { preschool, school } = groupRussianLessons(lessons);
   // Russian titles and intros read left to right, whatever the page language.
   const ru = contentAttrs("ru");
   return (
@@ -57,6 +58,13 @@ export default async function RussianHub() {
         <h1>{t("לעולים חדשים ולתלמידים דוברי רוסית")}</h1>
         <p>{t("הגעתם לישראל או שאתם לומדים בבית ספר ישראלי ומדברים רוסית בבית? כאן מוסבר בקצרה איך בנויה מערכת החינוך, איזו עזרה מגיעה לתלמידים עולים ואיפה אפשר למצוא חומרי לימוד ברוסית.")}</p>
 
+        {preschool.length > 0 && (
+          <nav className="grade-links" aria-label={t("חומרי לימוד ברוסית")}>
+            <a href="#preschool">{t("פעילויות לגיל הגן ברוסית")}</a>
+            {school.length > 0 && <a href="#school-lessons">{t("שיעורים ברוסית")}</a>}
+            {sheets.length > 0 && <a href="#russian-sheets">{t("דפי עבודה ברוסית")}</a>}
+          </nav>
+        )}
         <section aria-labelledby="school-system">
           <h2 id="school-system">{t("איך בנויה מערכת החינוך")}</h2>
           {STAGES.map(([title, text]) => (
@@ -93,11 +101,14 @@ export default async function RussianHub() {
             </>
           ) : (
             <>
-              {lessons.length > 0 && (
-                <>
-                  <h3>{t("שיעורים ברוסית")}</h3>
+              {[
+                { id: "preschool", label: t("פעילויות לגיל הגן ברוסית"), items: preschool },
+                { id: "school-lessons", label: t("שיעורים ברוסית"), items: school },
+              ].map(({ id, label, items }) => items.length > 0 && (
+                <section key={id} aria-labelledby={id}>
+                  <h3 id={id} tabIndex={-1}>{label}</h3>
                   <div className="resource-grid">
-                    {lessons.map((r) => (
+                    {items.map((r) => (
                       <Link key={r.slug} href={"/learn/" + r.slug} {...ru}>
                         <small>{bandLabel(r.band, "ru")}</small>
                         <strong>{r.title}</strong>
@@ -105,11 +116,11 @@ export default async function RussianHub() {
                       </Link>
                     ))}
                   </div>
-                </>
-              )}
+                </section>
+              ))}
               {sheets.length > 0 && (
                 <>
-                  <h3>{t("דפי עבודה ברוסית")}</h3>
+                  <h3 id="russian-sheets" tabIndex={-1}>{t("דפי עבודה ברוסית")}</h3>
                   <div className="resource-grid">
                     {sheets.map((w) => (
                       <Link key={w.slug} href={"/worksheets/" + w.slug} {...ru}>
