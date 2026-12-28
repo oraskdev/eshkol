@@ -1,5 +1,7 @@
 # KitaAlef · Production, content and SEO acceptance
 
+[December 28 · Russian preschool math](KitaAlef-PRESCHOOL-RU-2026-12-28.md) · [Live verification](../content/completion/preschool-ru-dec28-live.json)
+
 [December 28 · Grades 1–3 Hebrew story order](KitaAlef-HEBREW-STORY-ORDER-2026-12-28.md) · [Live checks](../content/completion/worksheet-066d4249-live.json)
 
 [December 28 · Tutor accounts, listings and example lessons](KitaAlef-TUTORS-2026-12-28.md) · [Live verification](../content/completion/tutors-dec28-live.json)
