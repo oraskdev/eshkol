@@ -8725,24 +8725,24 @@
   ],
   "en-entrance-archive": [
     {
-      "prompt": "בסיס · תנאי כניסה לארכיון — איזה מקום או חפץ מופיע בשלט?",
-      "answer": "דלפק הארכיון.",
-      "why": "רמז לבדיקה: Archive desk. Request a reader pass before entering, unless your group leader has already collected one for you."
+      "prompt": "בסיס · מה על כל מבקר להציג בכניסה? העתיקו שתי מילים באנגלית.",
+      "answer": "photo ID – תעודה עם תמונה.",
+      "why": "המילה Everyone כוללת גם את בעלי הכרטיס."
     },
     {
-      "prompt": "ביניים · מה צריך לעשות לפי השלט?",
-      "answer": "לבקש כרטיס קורא לפני הכניסה אם המדריך לא אסף כרטיס עבורכם.",
-      "why": "רמז לבדיקה: Archive desk. Request a reader pass before entering, unless your group leader has already collected one for you."
+      "prompt": "ביניים · המדריכה הזמינה כרטיס לנועה אך טרם אספה אותו. האם נועה פטורה מפנייה לדלפק? נמקו.",
+      "answer": "לא. במצב הזה נועה צריכה לבקש כרטיס לפני הכניסה.",
+      "why": "החריג דורש איסוף בפועל. הזמנה בלבד אינה מספיקה."
     },
     {
-      "prompt": "יישום · חלצו מן השלט פרט שצריך לשמור גם כשמבצעים את ההוראה. מה הוא מגביל?",
-      "answer": "before entering קובע מתי מטפלים בכרטיס.",
-      "why": "רמז לבדיקה: Archive desk. Request a reader pass before entering, unless your group leader has already collected one for you."
+      "prompt": "יישום · המדריך כבר אסף כרטיס לאמיר. כתבו לו באנגלית מה אפשר לדלג עליו ומה עדיין חובה לעשות.",
+      "answer": "You can skip the desk, but show photo ID at the door.",
+      "why": "אמיר עומד בתנאי שאחרי unless. הדרישה בדלת נותרת בתוקף."
     },
     {
-      "prompt": "העמקה · איזו טעות בקריאה עלולה לגרום לפעולה אחרת?",
-      "answer": "unless מסמן חריג. כרטיס שאסף המדריך מייתר בקשה נוספת.",
-      "why": "רמז לבדיקה: Archive desk. Request a reader pass before entering, unless your group leader has already collected one for you."
+      "prompt": "העמקה · האם אפשר לקבוע שצילום תעודה בטלפון יתקבל? נסחו שאלה באנגלית שתכריע בספק.",
+      "answer": "חסר מידע. Is a photo of my ID on my phone acceptable?",
+      "why": "תעודה עם תמונה וצילום של תעודה הם דברים שונים. הכלל אינו מפרט באיזו צורה להציג אותה."
     }
   ],
   "en-entrance-repository": [
@@ -8857,24 +8857,24 @@
   ],
   "en-lost-sketch": [
     {
-      "prompt": "בסיס · בירור בעלות על פנקס — מהו החפץ שמחפשים?",
-      "answer": "פנקס רישום.",
-      "why": "רמז לבדיקה: The missing sketchbook has no title. Its first leaf is torn, and the final page folds out into a map."
+      "prompt": "בסיס · ציינו את שני סימני הזיהוי בדפי הפנקס ואת מקומם.",
+      "answer": "הדף הראשון קרוע. הדף האחרון נפתח למפה.",
+      "why": "המילים first ו־last מצמידות כל תכונה לדף אחר."
     },
     {
-      "prompt": "ביניים · אילו שני פרטים יחד יעזרו לזהות אותו?",
-      "answer": "דף ראשון קרוע ודף אחרון שנפתח למפה.",
-      "why": "רמז לבדיקה: The missing sketchbook has no title. Its first leaf is torn, and the final page folds out into a map."
+      "prompt": "ביניים · לפנקס א כריכה בלי כותרת ודף ראשון קרוע. בדף האחרון מצוירת מפה שאינה נפתחת. מה פוסל אותו?",
+      "answer": "המפה בדף האחרון צריכה להיפתח בקיפול. הציור הקבוע אינו מתאים.",
+      "why": "הביטוי folds out מתאר פעולה שאפשר לבצע בדף ולא רק את תוכן הציור."
     },
     {
-      "prompt": "יישום · נסחו שאלת זיהוי שהתשובה לה בטקסט, וענו עליה לפי התיאור.",
-      "answer": "Where is the map? On the final page.",
-      "why": "רמז לבדיקה: The missing sketchbook has no title. Its first leaf is torn, and the final page folds out into a map."
+      "prompt": "יישום · בפנקסים ב וג כל הסימנים זהים מלבד הדף האחרון, שטרם נבדק. שאלו באנגלית על תכונה שתעזור בזיהוי.",
+      "answer": "Does the last page fold out into a map?",
+      "why": "בירור על עצם קיומה של מפה יחמיץ את צורת הפתיחה."
     },
     {
-      "prompt": "העמקה · מה אפשר לשלול בעזרת התיאור?",
-      "answer": "פנקס עם מפה בעמוד הראשון בלבד אינו עומד בתיאור.",
-      "why": "רמז לבדיקה: The missing sketchbook has no title. Its first leaf is torn, and the final page folds out into a map."
+      "prompt": "העמקה · פנקס ב מתאים לכל סימני הדפים והכריכה אך אין עליו עיפרון. האם אפשר לפסול אותו או להוכיח שהוא היחיד שמתאים?",
+      "answer": "אי אפשר לפסול אותו וגם אין הוכחה לייחודו.",
+      "why": "ייתכן שהעיפרון נפל. גם הדף האחרון של פנקס ג טרם נבדק."
     }
   ],
   "en-lost-sample": [
@@ -8989,24 +8989,24 @@
   ],
   "en-orders-revision": [
     {
-      "prompt": "בסיס · עריכת כותרת לפי משוב — מה הפעולה הראשונה?",
-      "answer": "בודקים את הראיות.",
-      "why": "רמז לבדיקה: Revise the heading only after checking the evidence. Once the new heading fits, send the draft to the editor."
+      "prompt": "בסיס · איזו פעולה קודמת לשינוי הראשון בכותרת? העתיקו את הביטוי באנגלית.",
+      "answer": "checking the evidence – בדיקת הראיות.",
+      "why": "המילים only after מציבות את הבדיקה לפני העריכה."
     },
     {
-      "prompt": "ביניים · מה מבצעים אחריה?",
-      "answer": "מתקנים את הכותרת ושולחים את הטיוטה אחרי שבודקים שהיא מתאימה.",
-      "why": "רמז לבדיקה: Revise the heading only after checking the evidence. Once the new heading fits, send the draft to the editor."
+      "prompt": "ביניים · מהן שתי הפעולות הנדרשות אם הכותרת המוצעת מבטיחה יותר מדי?",
+      "answer": "לנסח אותה מחדש ולבקש שוב השוואה לדיווח.",
+      "why": "המילה again מחזירה אותנו לבדיקה של חבר או חברה לכיתה."
     },
     {
-      "prompt": "יישום · אתרו מילת סדר או קשר זמן. הסבירו איזה חלק של ההוראה היא מחברת.",
-      "answer": "Once מתנה את השליחה בהתאמת הכותרת.",
-      "why": "רמז לבדיקה: Revise the heading only after checking the evidence. Once the new heading fits, send the draft to the editor."
+      "prompt": "יישום · חבר כתב: Rewrite the heading and send it immediately. תקנו את ההוראה באנגלית כך שתכלול את תנאי השליחה.",
+      "answer": "Rewrite it and ask again. Send it only after your classmate approves it.",
+      "why": "ניסוח חדש עוד לא מבטיח התאמה לדיווח."
     },
     {
-      "prompt": "העמקה · מה עלול להשתבש אם הופכים את הסדר?",
-      "answer": "שליחה לפני הבדיקה עלולה להפיץ כותרת שאינה נתמכת.",
-      "why": "רמז לבדיקה: Revise the heading only after checking the evidence. Once the new heading fits, send the draft to the editor."
+      "prompt": "העמקה · נעשו שני סבבי השוואה. האם מכאן נובע שהטיוטה מוכנה לשליחה? הדגימו שני סיומים אפשריים.",
+      "answer": "לא. ייתכן שהכותרת אושרה בסבב השני וייתכן שגם אז נדרשה עריכה.",
+      "why": "התוצאה של הבדיקה האחרונה קובעת. ההודעה אינה מגבילה את מספר הסבבים."
     }
   ],
   "en-orders-protocol": [
@@ -9121,24 +9121,24 @@
   ],
   "en-people-representative": [
     {
-      "prompt": "בסיס · מכתב לנציגת ועדה — מי מקבל את ההודעה?",
-      "answer": "נציגת או נציג הכיתה.",
-      "why": "רמז לבדיקה: Dear representative, please collect comments from your class. I will present them at the meeting. Signed, the chair."
+      "prompt": "בסיס · מי כתבה את המכתב ולמי הוא מיועד? סמנו את הפנייה ואת החתימה.",
+      "answer": "מאיה, יושבת ראש הוועדה, כתבה לנציג או לנציגת הכיתה.",
+      "why": "הפנייה היא לנציג הכיתה. שם הכותבת ותפקידה מופיעים בסיום."
     },
     {
-      "prompt": "ביניים · מה מבקשים ממנו?",
-      "answer": "לאסוף הערות מהכיתה.",
-      "why": "רמז לבדיקה: Dear representative, please collect comments from your class. I will present them at the meeting. Signed, the chair."
+      "prompt": "ביניים · מה מציינת המילה it במשפט על יום חמישי ומי יציג את הדבר הזה?",
+      "answer": "היא מציינת את התקציר. מאיה תציג אותו.",
+      "why": "התקציר הוא שם עצם ביחיד. הכינוי I במכתב מתייחס לכותבת."
     },
     {
-      "prompt": "יישום · המחיזו תשובה של הנמען באנגלית ובה הפעולה המתאימה.",
-      "answer": "I will collect our class comments, משיב הנציג.",
-      "why": "רמז לבדיקה: Dear representative, please collect comments from your class. I will present them at the meeting. Signed, the chair."
+      "prompt": "יישום · השיבו באנגלית בשם נציג הכיתה. התחייבו לשליחת התוצר במועד ולשמירה על פרטיות.",
+      "answer": "I will send you a summary without names by Tuesday.",
+      "why": "בתשובה הנציג הוא הדובר ולכן I מתייחס אליו כעת."
     },
     {
-      "prompt": "העמקה · איזו מילה או פנייה עזרה לכם לזהות את התפקיד?",
-      "answer": "Dear representative פונה לנציג ואילו the chair הוא החותם והמציג.",
-      "why": "רמז לבדיקה: Dear representative, please collect comments from your class. I will present them at the meeting. Signed, the chair."
+      "prompt": "העמקה · נטען שמאיה דרשה מהנציג להגיע ביום חמישי. האם הדבר נדרש, נאסר או נשאר פתוח? הביאו נימוק.",
+      "answer": "הדבר נשאר פתוח. מאיה ציינה מה היא תציג ולא מי חייב להגיע.",
+      "why": "הוראת המועד לנציג מתייחסת למשלוח התקציר בלבד."
     }
   ],
   "en-people-reviewer": [
@@ -9253,24 +9253,24 @@
   ],
   "en-place-drawer": [
     {
-      "prompt": "בסיס · מיקומו של מסמך בכספת מדומה — איזה חפץ מחפשים?",
-      "answer": "התיקייה הירוקה.",
-      "why": "רמז לבדיקה: Look for the green folder in the drawer beneath the blue one. The loose papers above it are unrelated."
+      "prompt": "בסיס · מהו החפץ המבוקש ומה צבע המגירה המשמשת נקודת ייחוס?",
+      "answer": "מחפשים את התיקייה הירוקה. מגירת הייחוס כחולה.",
+      "why": "המילה green מתארת את התיקייה ואילו blue מתארת את מגירה 2."
     },
     {
-      "prompt": "ביניים · היכן הוא ביחס לנקודת הייחוס?",
-      "answer": "במגירה שמתחת למגירה הכחולה.",
-      "why": "רמז לבדיקה: Look for the green folder in the drawer beneath the blue one. The loose papers above it are unrelated."
+      "prompt": "ביניים · באיזו מגירה נמצאת התיקייה? הסבירו איך כיוון המספור משפיע על התשובה.",
+      "answer": "במגירה 3, מיד מתחת למגירה הכחולה שמספרה 2.",
+      "why": "המספרים גדלים כלפי מטה. יורדים מקום אחד ולכן מוסיפים אחת."
     },
     {
-      "prompt": "יישום · חברו הוראת איתור קצרה באנגלית שמשמרת את היחס המרחבי.",
-      "answer": "Open the drawer beneath the blue one.",
-      "why": "רמז לבדיקה: Look for the green folder in the drawer beneath the blue one. The loose papers above it are unrelated."
+      "prompt": "יישום · כתבו הוראה באנגלית שמציינת את מספר המגירה הנכונה ואת מה שאסור להזיז.",
+      "answer": "Open drawer 3. Leave the loose papers in the top drawer.",
+      "why": "המגירה העליונה היא הראשונה במספור. הניירות שבה אינם התיקייה."
     },
     {
-      "prompt": "העמקה · איזה מיקום דומה לכאורה יהיה שגוי?",
-      "answer": "הדפים הרופפים מלמעלה אינם התיקייה.",
-      "why": "רמז לבדיקה: Look for the green folder in the drawer beneath the blue one. The loose papers above it are unrelated."
+      "prompt": "העמקה · מדוע מגירה 4 שגויה? אילו מספרים היו אפשריים אילו נמחקה רק המילה directly?",
+      "answer": "מגירה 4 נמצאת מתחת למגירה 2 אך אינה צמודה אליה. בלי דרישת הצמידות גם 3 וגם 4 אפשריות.",
+      "why": "המילה directly מצמצמת את האפשרויות למגירה הבאה בלבד."
     }
   ],
   "en-place-figure": [
@@ -9385,24 +9385,24 @@
   ],
   "en-contrast-accounts": [
     {
-      "prompt": "בסיס · שני תיאורים של מפגש — אילו שני דברים משווים?",
-      "answer": "שני תיאורי העדים.",
-      "why": "רמז לבדיקה: Both witnesses recall a bell, yet only the second places it before the announcement."
+      "prompt": "בסיס · אילו שני צלילים שמעו שני העדים?",
+      "answer": "את הצלצול ואת ההודעה.",
+      "why": "בשתי העדויות מופיעים bell וגם announcement."
     },
     {
-      "prompt": "ביניים · במה הם שונים לפי הטקסט?",
-      "answer": "רק השני קובע שהצלצול קדם להודעה.",
-      "why": "רמז לבדיקה: Both witnesses recall a bell, yet only the second places it before the announcement."
+      "prompt": "ביניים · סדרו לפי העד השני את סגירת החלון, הצלצול וההודעה. אילו מילים עזרו לכם?",
+      "answer": "סגירת החלון, הצלצול ואז ההודעה. already ו־before מסמנים קדימות.",
+      "why": "סגירת החלון כבר הושלמה בזמן הצלצול. ההודעה באה אחריו."
     },
     {
-      "prompt": "יישום · העבירו את ההשוואה לשתי עמודות ותנו לכל עמודה תכונה הנתמכת במקור.",
-      "answer": "עד ראשון: זוכר צלצול; עד שני: זוכר צלצול לפני הודעה.",
-      "why": "רמז לבדיקה: Both witnesses recall a bell, yet only the second places it before the announcement."
+      "prompt": "יישום · נסחו באנגלית משפט אחד ששני העדים יכולים לאשר ומשפט שרק השני מאשר לגבי סדר הצלילים.",
+      "answer": "Both heard a bell. Only the second witness says the bell came first.",
+      "why": "עדות על שמיעת צליל אינה קובעת את מקומו ברצף."
     },
     {
-      "prompt": "העמקה · איזו מסקנה אינה נתמכת בהשוואה?",
-      "answer": "אין להסיק שהעד הראשון הכחיש את הצלצול.",
-      "why": "רמז לבדיקה: Both witnesses recall a bell, yet only the second places it before the announcement."
+      "prompt": "העמקה · האם העד הראשון סותר את השני? שנו רק משפט אחד בעדות הראשונה כך שתיווצר סתירה מפורשת.",
+      "answer": "אין סתירה. אפשר להחליף את המשפט השני בעדות הראשונה במשפט The announcement came before the bell.",
+      "why": "חוסר זיכרון מאפשר את שני הסדרים. בנוסח החדש כל עד קובע סדר הפוך."
     }
   ],
   "en-contrast-studies": [
@@ -9517,24 +9517,24 @@
   ],
   "en-choice-placement": [
     {
-      "prompt": "בסיס · מודעת התמחות באנגלית — מהם שני תנאי הבחירה?",
-      "answer": "קבלת מתחילים ופעילות בימי שישי.",
-      "why": "רמז לבדיקה: Select a placement that accepts beginners and runs on Fridays."
+      "prompt": "בסיס · מהם שני תנאי ההתאמה של המועמד או המועמדת?",
+      "answer": "אפשרות להתקבל ללא ניסיון ופעילות ביום שישי.",
+      "why": "המילים beginner וגם only on Fridays מתארות שתי מגבלות שונות."
     },
     {
-      "prompt": "ביניים · איזו אפשרות מתאימה?",
-      "answer": "Studio M.",
-      "why": "רמז לבדיקה: Select a placement that accepts beginners and runs on Fridays."
+      "prompt": "ביניים · אילו שתי הצעות מקבלות מתחילים ומדוע אחת מהן בכל זאת נפסלת?",
+      "answer": "M וגם R מקבלות מתחילים. R פועלת רק ביום חמישי.",
+      "why": "עמידה בתנאי הניסיון אינה מבטיחה התאמה ליום הפנוי."
     },
     {
-      "prompt": "יישום · שנו תנאי אחד כך שהאפשרות האחרת תתאים. ציינו איזה תנאי נשאר.",
-      "answer": "להחליף קבלת מתחילים בדרישת ניסיון ולהשאיר יום שישי.",
-      "why": "רמז לבדיקה: Select a placement that accepts beginners and runs on Fridays."
+      "prompt": "יישום · בחרו סטודיו מתאים וכתבו לו באנגלית בקשה להצטרף שמציינת את שתי המגבלות.",
+      "answer": "Dear Studio M, I am a beginner and can only attend on Fridays. May I join?",
+      "why": "רק M עומד בשני התנאים יחד. ציוד מסופק בכל המקומות."
     },
     {
-      "prompt": "העמקה · מדוע האפשרות האחרת נפסלת?",
-      "answer": "Studio K דורש ניסיון.",
-      "why": "רמז לבדיקה: Select a placement that accepts beginners and runs on Fridays."
+      "prompt": "העמקה · אם גם יום חמישי יתפנה, מה תהיה רשימת האפשרויות המלאה? מדוע K עדיין בחוץ?",
+      "answer": "האפשרויות הן M ו־R. בסטודיו K עדיין נדרש ניסיון.",
+      "why": "השינוי משפיע רק על ימי הזמינות של המועמד ולא על הניסיון שלו."
     }
   ],
   "en-choice-journal": [
@@ -9649,24 +9649,24 @@
   ],
   "en-missing-grant": [
     {
-      "prompt": "בסיס · בירור זכאות לפי הודעה — איזה פרט כבר ידוע?",
-      "answer": "אפשר להגיש טיוטת תקציב לפני מאי.",
-      "why": "רמז לבדיקה: Applicants may submit a draft budget before May. The notice gives no information about age restrictions."
+      "prompt": "בסיס · איזה מסמך חובה להגיש ועד איזה תאריך?",
+      "answer": "תקציב סופי עד 10 במאי.",
+      "why": "הפועל must נוגע לתקציב הסופי."
     },
     {
-      "prompt": "ביניים · איזו שאלה נשארה פתוחה?",
-      "answer": "האם יש מגבלת גיל?",
-      "why": "רמז לבדיקה: Applicants may submit a draft budget before May. The notice gives no information about age restrictions."
+      "prompt": "ביניים · אדם שלח טיוטה באפריל. האם עליו לשלוח עוד מסמך? צטטו את המילים שמכריעות זאת.",
+      "answer": "כן, תקציב סופי. including those who sent a draft.",
+      "why": "ההכללה המפורשת מונעת פירוש של הטיוטה כתחליף למסמך הסופי."
     },
     {
-      "prompt": "יישום · הוסיפו להודעה תשובה אפשרית באנגלית. סמנו בעל פה שמדובר בפרט שהמצאתם.",
-      "answer": "Applicants must be over eighteen מציע תנאי שאינו מופיע בהודעה.",
-      "why": "רמז לבדיקה: Applicants may submit a draft budget before May. The notice gives no information about age restrictions."
+      "prompt": "יישום · בת 17 רוצה להגיש בקשה. כתבו באנגלית שאלה ישירה על זכאותה בלי להניח שקיימת מגבלת גיל.",
+      "answer": "Can I apply if I am 17 years old?",
+      "why": "ההודעה מפרטת מסמכים ומועדים אך אינה מציינת גיל."
     },
     {
-      "prompt": "העמקה · כתבו שאלה קצרה באנגלית שתברר את הפרט.",
-      "answer": "Is there an age limit for applicants?",
-      "why": "רמז לבדיקה: Applicants may submit a draft budget before May. The notice gives no information about age restrictions."
+      "prompt": "העמקה · סווגו בנפרד: חובה לשלוח טיוטה באפריל. רק בני 18 ומעלה רשאים להגיש. איזו טענה נסתרת ואיזו אינה מוכרעת?",
+      "answer": "הראשונה נסתרת כי may מציין רשות. לגבי השנייה חסר מידע.",
+      "why": "היעדר מגבלת גיל בטקסט גם אינו מוכיח שכל גיל מתאים."
     }
   ],
   "en-missing-data": [
@@ -9781,24 +9781,24 @@
   ],
   "en-time-deadline": [
     {
-      "prompt": "בסיס · דחיית מועד הגשה — מה תוכנן בהתחלה?",
-      "answer": "הגשת הצעה עד הצהריים.",
-      "why": "רמז לבדיקה: The proposal deadline moves from noon to 5 p.m. on the same date. The word limit remains binding."
+      "prompt": "בסיס · מה היה המועד המקורי ומה התאריך שנותר בתוקף?",
+      "answer": "המועד המקורי היה בצהריים, בשעה 12:00 ביום 12 ביוני. התאריך נשאר 12 ביוני.",
+      "why": "המילה noon מציינת את אמצע היום."
     },
     {
-      "prompt": "ביניים · מה השתנה?",
-      "answer": "אפשר להגיש עד חמש אחר הצהריים באותו יום.",
-      "why": "רמז לבדיקה: The proposal deadline moves from noon to 5 p.m. on the same date. The word limit remains binding."
+      "prompt": "ביניים · כמה שעות נוספו? כתבו את השעה החדשה בשעון של 24 שעות.",
+      "answer": "נוספו חמש שעות. השעה החדשה היא 17:00.",
+      "why": "סופרים מהשעה 12:00 עד 17:00 באותו תאריך."
     },
     {
-      "prompt": "יישום · כתבו פתק עדכון באנגלית עם הפרט החדש ועם פרט שנשמר.",
-      "answer": "The deadline is 5 p.m.; the word limit stays.",
-      "why": "רמז לבדיקה: The proposal deadline moves from noon to 5 p.m. on the same date. The word limit remains binding."
+      "prompt": "יישום · ב־12 ביוני התקבלו 250 מילים בדיוק ב־17:00 ועוד הצעה בת 251 מילים ב־16:55. איזו עומדת בשני התנאים?",
+      "answer": "רק הראשונה. השנייה מוקדמת מספיק אך חורגת במילה אחת.",
+      "why": "המילה by כוללת את שעת הסיום. מגבלת המילים מאפשרת בדיוק 250."
     },
     {
-      "prompt": "העמקה · איזה פרט מהתכנון עדיין תקף?",
-      "answer": "מגבלת המילים עדיין חלה.",
-      "why": "רמז לבדיקה: The proposal deadline moves from noon to 5 p.m. on the same date. The word limit remains binding."
+      "prompt": "העמקה · הצעה בת 240 מילים התקבלה ב־17:01 באותו יום. כתבו באנגלית מדוע קיצור נוסף לא יפתור את הבעיה.",
+      "answer": "It is one minute late. Cutting words cannot change the arrival time.",
+      "why": "אורך ההצעה תקין מלכתחילה. התנאי שהופר הוא זמן הקבלה."
     }
   ],
   "en-time-panel": [
@@ -9913,24 +9913,24 @@
   ],
   "en-evidence-survey": [
     {
-      "prompt": "בסיס · היקף טענה מתוך דיווח באנגלית — מה אפשר לקבוע מתוך הטקסט?",
-      "answer": "אצל המשיבים היה רוב לפגישה המוקדמת.",
-      "why": "רמז לבדיקה: Of the eighteen volunteers who replied, eleven preferred the earlier meeting. No other members were asked."
+      "prompt": "בסיס · כמה חברים יש במועדון וכמה ענו? העתיקו את המילה שמציינת את מספר המשיבים.",
+      "answer": "במועדון 30 חברים. השיבו 18, באנגלית Eighteen.",
+      "why": "המילים volunteered to answer מתייחסות לחלק מחברי המועדון."
     },
     {
-      "prompt": "ביניים · אילו מילים הן הראיה שלכם?",
-      "answer": "eleven מתוך eighteen volunteers who replied.",
-      "why": "רמז לבדיקה: Of the eighteen volunteers who replied, eleven preferred the earlier meeting. No other members were asked."
+      "prompt": "ביניים · האם המועד המוקדם קיבל רוב בקרב המשיבים? הראו בשתי דרכים.",
+      "answer": "כן. 11 גדול מ־7 וגם גדול מ־9, שהם מחצית מ־18.",
+      "why": "שתי האפשרויות קיבלו יחד את כל 18 הקולות."
     },
     {
-      "prompt": "יישום · נסחו שאלה אחת באנגלית שהתשובה לה נמצאת במילים הנתונות.",
-      "answer": "How many volunteers replied? Eighteen.",
-      "why": "רמז לבדיקה: Of the eighteen volunteers who replied, eleven preferred the earlier meeting. No other members were asked."
+      "prompt": "יישום · כמה חברים לא נשאלו? נסחו באנגלית כותרת שמציינת במדויק על מי אפשר לדווח.",
+      "answer": "12 לא נשאלו. Eleven of 18 respondents prefer the early meeting.",
+      "why": "מחסרים 18 מתוך 30. הכותרת מתייחסת רק למי שענו."
     },
     {
-      "prompt": "העמקה · מה עדיין אי אפשר לדעת?",
-      "answer": "אין די ראיות להעדפת כלל החברים.",
-      "why": "רמז לבדיקה: Of the eighteen volunteers who replied, eleven preferred the earlier meeting. No other members were asked."
+      "prompt": "העמקה · תנו שתי חלוקות אפשריות של קולות החברים שלא נשאלו. באחת יהיה רוב למוקדם במועדון כולו ובשנייה למאוחר.",
+      "answer": "אם כולם יבחרו במוקדם יתקבלו 23 מול 7. אם כולם יבחרו במאוחר יתקבלו 11 מול 19.",
+      "why": "בכל דוגמה נספרים 30 חברים. שתי התוצאות מתאימות לסקר ולכן אין מסקנה על הרוב במועדון."
     }
   ],
   "en-evidence-abstract": [
