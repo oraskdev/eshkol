@@ -1,0 +1,314 @@
+{
+  "release": "511fed6621a6142b29059ef34a3b4e7efe1b83a8",
+  "checkedAt": "2026-12-29T16:27:39.247788+00:00",
+  "scope": "Isolated Next production build with local owner and second account. Public release checks recorded separately after deployment.",
+  "source": "https://curriculum.gov.bc.ca/curriculum/mathematics/4/core",
+  "independentChecks": {
+    "class-kiosk-change": "Corrected change 19, refund balance 28, minimum five coins",
+    "reserve-first-week": "Discount alternatives leave +1 or -1",
+    "fair-savings-calendar": "15 remaining, 7 for the alternative gift, at least 8 per week over two weeks",
+    "bundle-price-choice": "28 minimum, 29 without a large pack",
+    "market-half-shekel": "5.50 change, 0.50 short, no positive exact 10 pair",
+    "borrow-or-buy-stage": "Four shows 36/28/32, five 45/32/32, six 54/36/32",
+    "lost-ledger-line": "Missing 8, uncorrected 44, duplicate 12",
+    "repair-kit-share": "Equal groups transfer 10 in five coins, per-child refunds 6 and 2",
+    "donation-match-limit": "Extra 1 adds 2, totals 76 and 78",
+    "rainy-day-deposit": "Cash 2 initially after renting both, 26 after returns. Sequential play ends at 11"
+  },
+  "printedText": [
+    {
+      "slug": "class-kiosk-change",
+      "promptAndPassageTokens": 95,
+      "solutionTokens": 107,
+      "missingPrompt": 0,
+      "missingSolution": 0
+    },
+    {
+      "slug": "reserve-first-week",
+      "promptAndPassageTokens": 88,
+      "solutionTokens": 80,
+      "missingPrompt": 0,
+      "missingSolution": 0
+    },
+    {
+      "slug": "fair-savings-calendar",
+      "promptAndPassageTokens": 98,
+      "solutionTokens": 84,
+      "missingPrompt": 0,
+      "missingSolution": 0
+    },
+    {
+      "slug": "bundle-price-choice",
+      "promptAndPassageTokens": 88,
+      "solutionTokens": 114,
+      "missingPrompt": 0,
+      "missingSolution": 0
+    },
+    {
+      "slug": "market-half-shekel",
+      "promptAndPassageTokens": 79,
+      "solutionTokens": 80,
+      "missingPrompt": 0,
+      "missingSolution": 0
+    },
+    {
+      "slug": "borrow-or-buy-stage",
+      "promptAndPassageTokens": 88,
+      "solutionTokens": 96,
+      "missingPrompt": 0,
+      "missingSolution": 0
+    },
+    {
+      "slug": "lost-ledger-line",
+      "promptAndPassageTokens": 92,
+      "solutionTokens": 87,
+      "missingPrompt": 0,
+      "missingSolution": 0
+    },
+    {
+      "slug": "repair-kit-share",
+      "promptAndPassageTokens": 91,
+      "solutionTokens": 101,
+      "missingPrompt": 0,
+      "missingSolution": 0
+    },
+    {
+      "slug": "donation-match-limit",
+      "promptAndPassageTokens": 88,
+      "solutionTokens": 96,
+      "missingPrompt": 0,
+      "missingSolution": 0
+    },
+    {
+      "slug": "rainy-day-deposit",
+      "promptAndPassageTokens": 99,
+      "solutionTokens": 112,
+      "missingPrompt": 0,
+      "missingSolution": 0
+    }
+  ],
+  "signedPDFs": [
+    {
+      "slug": "class-kiosk-change",
+      "originalSHA256": "69ee8f2f2027ed73d6dca665d94c9d6ab5db8b4619004790af55cdd1ef44bb11",
+      "pages": 2,
+      "footerQR": [
+        "https://kitaalef.com/worksheets/class-kiosk-change",
+        "https://kitaalef.com/worksheets/class-kiosk-change"
+      ],
+      "previewQR": "https://kitaalef.com/worksheets/class-kiosk-change",
+      "guest": 401,
+      "crossAccount": 403,
+      "owner": 200,
+      "noStore": true,
+      "noindex": true,
+      "previewSHA256": "1512b8fab3f9a6ec7b049d1d4b3eef8379244e470d1acefd9be812ab565b5f14"
+    },
+    {
+      "slug": "reserve-first-week",
+      "originalSHA256": "83a053e71c32f72f3e55c16b11fc87a878c5596ad840760807d6c0ab867c1a11",
+      "pages": 2,
+      "footerQR": [
+        "https://kitaalef.com/worksheets/reserve-first-week",
+        "https://kitaalef.com/worksheets/reserve-first-week"
+      ],
+      "previewQR": "https://kitaalef.com/worksheets/reserve-first-week",
+      "guest": 401,
+      "crossAccount": 403,
+      "owner": 200,
+      "noStore": true,
+      "noindex": true,
+      "previewSHA256": "eb2469d7840beefd6797928c08f66aace805ab842eeb96053451f78da184401c"
+    },
+    {
+      "slug": "fair-savings-calendar",
+      "originalSHA256": "34a7da205c69e9c3b6343fc1a4444992695b27db9b2a0c1081ce29de75904c7f",
+      "pages": 2,
+      "footerQR": [
+        "https://kitaalef.com/worksheets/fair-savings-calendar",
+        "https://kitaalef.com/worksheets/fair-savings-calendar"
+      ],
+      "previewQR": "https://kitaalef.com/worksheets/fair-savings-calendar",
+      "guest": 401,
+      "crossAccount": 403,
+      "owner": 200,
+      "noStore": true,
+      "noindex": true,
+      "previewSHA256": "9c1d5546dc43c787a70890389d2e4bd0073811d2abe1cb5c7d69b4256b5f605b"
+    },
+    {
+      "slug": "bundle-price-choice",
+      "originalSHA256": "550a5554ac9b341382d7671e3981b6b9d8a9e05af71bc1ca55764f1f30fc5232",
+      "pages": 2,
+      "footerQR": [
+        "https://kitaalef.com/worksheets/bundle-price-choice",
+        "https://kitaalef.com/worksheets/bundle-price-choice"
+      ],
+      "previewQR": "https://kitaalef.com/worksheets/bundle-price-choice",
+      "guest": 401,
+      "crossAccount": 403,
+      "owner": 200,
+      "noStore": true,
+      "noindex": true,
+      "previewSHA256": "6fc1d2338649a097362f329131aafccd1d617bbd341f62bcbef3821a047642a7"
+    },
+    {
+      "slug": "market-half-shekel",
+      "originalSHA256": "7633d795f8a3b137f247855420d296dc65bd49249af2ddf973fc748276c85ca8",
+      "pages": 2,
+      "footerQR": [
+        "https://kitaalef.com/worksheets/market-half-shekel",
+        "https://kitaalef.com/worksheets/market-half-shekel"
+      ],
+      "previewQR": "https://kitaalef.com/worksheets/market-half-shekel",
+      "guest": 401,
+      "crossAccount": 403,
+      "owner": 200,
+      "noStore": true,
+      "noindex": true,
+      "previewSHA256": "683f6deba9910d8d0b547076ce45eb1d6f61eb403421ab007ba4883cf7cd8fb9"
+    },
+    {
+      "slug": "borrow-or-buy-stage",
+      "originalSHA256": "35cf53ebc2db2dcc97a83264bc3b6eb8ff12ac5111eb4b3b7ebbdcf2cccb2029",
+      "pages": 2,
+      "footerQR": [
+        "https://kitaalef.com/worksheets/borrow-or-buy-stage",
+        "https://kitaalef.com/worksheets/borrow-or-buy-stage"
+      ],
+      "previewQR": "https://kitaalef.com/worksheets/borrow-or-buy-stage",
+      "guest": 401,
+      "crossAccount": 403,
+      "owner": 200,
+      "noStore": true,
+      "noindex": true,
+      "previewSHA256": "d4eb4da546dd4857c9e36f8ae71930e61c6da84b2b433cf9b71a42a3bdf17116"
+    },
+    {
+      "slug": "lost-ledger-line",
+      "originalSHA256": "51ab8c310a28ae6828cd3c7c0716049407ec0af43da53062d9df865cd2cabea2",
+      "pages": 2,
+      "footerQR": [
+        "https://kitaalef.com/worksheets/lost-ledger-line",
+        "https://kitaalef.com/worksheets/lost-ledger-line"
+      ],
+      "previewQR": "https://kitaalef.com/worksheets/lost-ledger-line",
+      "guest": 401,
+      "crossAccount": 403,
+      "owner": 200,
+      "noStore": true,
+      "noindex": true,
+      "previewSHA256": "f3b7f7603e0ce3d3bbdbc35b274709190cad1bb9b9a05cf8deb6d3c3cc30bdd1"
+    },
+    {
+      "slug": "repair-kit-share",
+      "originalSHA256": "b8ed93c6fc802e440cdab7dba3b87a44885a70642928782212de497ea6f5217c",
+      "pages": 2,
+      "footerQR": [
+        "https://kitaalef.com/worksheets/repair-kit-share",
+        "https://kitaalef.com/worksheets/repair-kit-share"
+      ],
+      "previewQR": "https://kitaalef.com/worksheets/repair-kit-share",
+      "guest": 401,
+      "crossAccount": 403,
+      "owner": 200,
+      "noStore": true,
+      "noindex": true,
+      "previewSHA256": "09d5827d21da5b70a3c1d532ccfd71640111e33aa7289e1ea1ee97bd89675bb4"
+    },
+    {
+      "slug": "donation-match-limit",
+      "originalSHA256": "b0d8399cfc103e6f0857f52ce9c0dce5cec0b1262de6bc6838ddc007662a3fb3",
+      "pages": 2,
+      "footerQR": [
+        "https://kitaalef.com/worksheets/donation-match-limit",
+        "https://kitaalef.com/worksheets/donation-match-limit"
+      ],
+      "previewQR": "https://kitaalef.com/worksheets/donation-match-limit",
+      "guest": 401,
+      "crossAccount": 403,
+      "owner": 200,
+      "noStore": true,
+      "noindex": true,
+      "previewSHA256": "c2c73da3aa57b86aed44a8153c0289f17290d3169efedce03fe5717dc9ed00b6"
+    },
+    {
+      "slug": "rainy-day-deposit",
+      "originalSHA256": "e01db923fb4ba438afa4b51f479378bedc0efaa653e6f83b81de0ae4556bb664",
+      "pages": 2,
+      "footerQR": [
+        "https://kitaalef.com/worksheets/rainy-day-deposit",
+        "https://kitaalef.com/worksheets/rainy-day-deposit"
+      ],
+      "previewQR": "https://kitaalef.com/worksheets/rainy-day-deposit",
+      "guest": 401,
+      "crossAccount": 403,
+      "owner": 200,
+      "noStore": true,
+      "noindex": true,
+      "previewSHA256": "3304e893a6550ad61b3ea94e290112c7f0922a5e402329380dc2c2a84da55e93"
+    }
+  ],
+  "worksheets": {
+    "class-kiosk-change": [
+      "866435af24c82075b46f3b209f9f63f01885aaf1351da4f4f0bc9d3ee84ded8f",
+      "2f291be77413754d17a277e2a0f1313f14ca43cd564dee63ab5b5f3a9e8da742",
+      "8d9c5e10da72de9cdb5c8637378c849d5ab4e2ea9c4292823c7b4fdf28701873",
+      "1042cc5e9cd321b52d103d8f7658db02263d6140eef9d0f0db84f59275607823"
+    ],
+    "reserve-first-week": [
+      "761c4cf21cdbec949aeb8bea2d1d2ed02b48eab35d6d66c295bba79913e6f496",
+      "0d025db9260e4c54db2fc9e0d1bafa732cdc98e4d3a489b29dd762dcfa29c487",
+      "a503856c4078bb61ecc217d8d03067d7226fe138d58e0f9699582ec242630df1",
+      "81481798fe10777c503fc31cf42ff534fe60c6386c7560ca8f5e19f759d660a4"
+    ],
+    "fair-savings-calendar": [
+      "c78e736b8e3576d9f3e9bfbac118fa4047c8e435651d4fc318b0fabbe0c2c879",
+      "85a183d74c49b7c7c31e7340e10e4a63d0e4c7233a83c92cceed8d65f10a7271",
+      "795ecb9e4564b08ce90221cca227d0431c6f9ca73327e066a2b744467073c64c",
+      "6268a3030d67e8445a1f58a19098b41d007fb605b0dbaec9153237f4dc1f5e95"
+    ],
+    "bundle-price-choice": [
+      "4af50d0fee2eb5f49afb4f0bf29ef95c35f67c040e9e6ae575b5e43add723ae0",
+      "a2d374c9eb5b237a1a49518057f990dafd8838c582ef8b4da8903e63af389997",
+      "46e71de6151d16293663b6ecb74c1045246e9e8b79663b9e76a43fe2606a327c",
+      "66353ae39f62ecd4ec7a1633420fc240dc83fe1bb500383c2c6ee14ee1eb9d4f"
+    ],
+    "market-half-shekel": [
+      "66097ee436bf480b37ab6e846d6882736171380d885180b3df4ab1ec7c93577e",
+      "43e17f7acbcd9ffd05f40050cffb346b51dde63bd9c03acf334a45937e979d28",
+      "e2462d555576af54adf4b00e92c7ce5fe62498533fb97de7c704ef9b3aaeca5b",
+      "6c6dcd00e848aa067061765753fda7763e180417e3a0a6b0066f74a6cf24924c"
+    ],
+    "borrow-or-buy-stage": [
+      "d899ccd814ffbd05822d48ccc54df76b0b88b63c98a9fffc55776f4e13c4a395",
+      "e7d0828150f0d338fc7537ac86abe54c8f0ac2945493b1e7b92931078c534850",
+      "5a10be42ce9c85d8883cecfa9ff6357623fc34a398df6f6d8e889986728717e1",
+      "106f744817ed7893dadcd3c2b377ab4d6f21b8acf52adf89d808b0473cb977d1"
+    ],
+    "lost-ledger-line": [
+      "4ddba3a22c780c6bcd2e28b55c1e53352a98379a5eb8c1813af9633290074430",
+      "f07a36eab49de726635421846bedf24c0a506c435a4d5b1bcb13492d141a57ff",
+      "c4070fcb01f21e972bec14a004cb52741a9491e9f97222cd108bb3b779f9faa3",
+      "9a984314c04b4da7ed87f87252109edc75f27153ce3a9fc5910de58c7e98f515"
+    ],
+    "repair-kit-share": [
+      "e58f632a7f53547198ffb57a0e28b74f7d5316eeec22dc196f37aba045190c2b",
+      "3487f9af2e40fc76ae546d736a1b58dab98658b0367832f3871695ff47ece439",
+      "6f9d94af876fef05aa699eb47f0fa3b266f8c4c0aa96d029bc542e0fde2068cc",
+      "0efc0bac140650771cc997c0a4833713f0719dfe62e0fbf87e1ad42a4a384396"
+    ],
+    "donation-match-limit": [
+      "c23cdf08676f67b2cf41e48e0ae158ffce1c797f153e3fb85a25fdf7d131b947",
+      "ee99c284af314afa4373c517cd0f1789797e91c528b79b3de4123767e0252b15",
+      "0d3cf6f88235f7cbb7c0335eafb760c67151efaafac9d784c92299db82f4515d",
+      "794d10adf7787565e5959f967e9171799e7f6c759f57be6a0f9f590f71a5e79e"
+    ],
+    "rainy-day-deposit": [
+      "4c3ec617f19612381cc8e83e8a926865a7b88112d469893c5429b9fef427c81c",
+      "d2cc2feb3965fd990b239ba3b73ced85c921289521e25c4af9a88f65c5046825",
+      "b8207a8a05b714620185ba25fa1b606ea731dad19c85848ad57d735b80dd8af0",
+      "15214a6230ce7dd149db54fcb77b189bfab7772f38e7632134a2d7a90ce80451"
+    ]
+  }
+}
