@@ -13,7 +13,8 @@ it("offers high school readers a B1 lesson with a pass condition and nine claims
   const slug = "english-notice-inference";
   const matches = resources.filter(row => row.slug === slug);
   expect(matches).toMatchObject([{band: "י׳–י״ב", subject: "אנגלית"}]);
-  expect(findTeachingSource(slug)).toMatchObject({sheets: [], title: "LearnEnglish Teens – B1 reading"});
+  expect(findTeachingSource(slug)?.sheets).toHaveLength(10);
+  expect(findTeachingSource(slug)).toMatchObject({title: "LearnEnglish Teens – B1 reading"});
   expect(measurementRevisions["/learn/"+slug]).toBeTruthy();
   expect(matches[0].example).toContain("unless you have already uploaded a copy");
   expect(questions[slug][1]).toBe("להביא את הכרטיס ביום שישי");

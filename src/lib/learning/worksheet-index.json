@@ -5209,34 +5209,34 @@
   },
   {
     "slug": "en-entrance-archive",
-    "title": "תנאי כניסה לארכיון",
-    "topic": "english-workshop-entrance",
+    "title": "כרטיס קורא לארכיון – מתי חל החריג?",
+    "topic": "english-notice-inference",
     "subjects": [
       "אנגלית",
       "קריאה באנגלית",
       "אנגלית והבנת הנקרא"
     ],
     "band": "י׳–י״ב",
-    "intro": "קריאת שלטים באנגלית דרך תנאי כניסה לארכיון. איזה מקום או חפץ מופיע בשלט? מדגימים בעזרת הקטע ומתקדמים לנימוק עצמאי.",
-    "method": "Archive desk. Request a reader pass before entering, unless your group leader has already collected one for you.",
-    "preview": "בסיס · תנאי כניסה לארכיון — איזה מקום או חפץ מופיע בשלט?",
+    "intro": "קוראים את כללי הכניסה לארכיון באנגלית. מבחינים בין הזמנת כרטיס לאיסוף בפועל ובודקים מתי גם מי שפטור מהתור חייב להציג תעודה.",
+    "method": "Archive desk | Request a reader pass here before entering unless your group leader has already collected one for you. A booking alone is not a pass. Everyone must show photo ID at the door, even if they have a pass.",
+    "preview": "בסיס · מה על כל מבקר להציג בכניסה? העתיקו שתי מילים באנגלית.",
     "level": "מדורג",
     "stages": [
       {
         "level": "בסיס",
-        "prompt": "בסיס · תנאי כניסה לארכיון — איזה מקום או חפץ מופיע בשלט?"
+        "prompt": "בסיס · מה על כל מבקר להציג בכניסה? העתיקו שתי מילים באנגלית."
       },
       {
         "level": "ביניים",
-        "prompt": "ביניים · מה צריך לעשות לפי השלט?"
+        "prompt": "ביניים · המדריכה הזמינה כרטיס לנועה אך טרם אספה אותו. האם נועה פטורה מפנייה לדלפק? נמקו."
       },
       {
         "level": "יישום",
-        "prompt": "יישום · חלצו מן השלט פרט שצריך לשמור גם כשמבצעים את ההוראה. מה הוא מגביל?"
+        "prompt": "יישום · המדריך כבר אסף כרטיס לאמיר. כתבו לו באנגלית מה אפשר לדלג עליו ומה עדיין חובה לעשות."
       },
       {
         "level": "העמקה",
-        "prompt": "העמקה · איזו טעות בקריאה עלולה לגרום לפעולה אחרת?"
+        "prompt": "העמקה · האם אפשר לקבוע שצילום תעודה בטלפון יתקבל? נסחו שאלה באנגלית שתכריע בספק."
       }
     ]
   },
@@ -5403,34 +5403,34 @@
   },
   {
     "slug": "en-lost-sketch",
-    "title": "בירור בעלות על פנקס",
-    "topic": "english-workshop-lost",
+    "title": "זיהוי פנקס רישום לפי תיאור באנגלית",
+    "topic": "english-notice-inference",
     "subjects": [
       "אנגלית",
       "קריאה באנגלית",
       "אנגלית והבנת הנקרא"
     ],
     "band": "י׳–י״ב",
-    "intro": "זיהוי חפץ לפי תיאור באנגלית דרך בירור בעלות על פנקס. מהו החפץ שמחפשים? מדגימים בעזרת הקטע ומתקדמים לנימוק עצמאי.",
-    "method": "The missing sketchbook has no title. Its first leaf is torn, and the final page folds out into a map.",
-    "preview": "בסיס · בירור בעלות על פנקס — מהו החפץ שמחפשים?",
+    "intro": "משווים פנקסים שהגיעו לאבדות ומציאות. מאתרים פרט שפוסל מועמד ובוחרים שאלה שיכולה להבחין בין שני פנקסים דומים.",
+    "method": "Lost sketchbook | There is no title on the cover. The first page is torn. The last page folds out into a map. A pencil was clipped to the cover yesterday, but it may have fallen off.",
+    "preview": "בסיס · ציינו את שני סימני הזיהוי בדפי הפנקס ואת מקומם.",
     "level": "מדורג",
     "stages": [
       {
         "level": "בסיס",
-        "prompt": "בסיס · בירור בעלות על פנקס — מהו החפץ שמחפשים?"
+        "prompt": "בסיס · ציינו את שני סימני הזיהוי בדפי הפנקס ואת מקומם."
       },
       {
         "level": "ביניים",
-        "prompt": "ביניים · אילו שני פרטים יחד יעזרו לזהות אותו?"
+        "prompt": "ביניים · לפנקס א כריכה בלי כותרת ודף ראשון קרוע. בדף האחרון מצוירת מפה שאינה נפתחת. מה פוסל אותו?"
       },
       {
         "level": "יישום",
-        "prompt": "יישום · נסחו שאלת זיהוי שהתשובה לה בטקסט, וענו עליה לפי התיאור."
+        "prompt": "יישום · בפנקסים ב וג כל הסימנים זהים מלבד הדף האחרון, שטרם נבדק. שאלו באנגלית על תכונה שתעזור בזיהוי."
       },
       {
         "level": "העמקה",
-        "prompt": "העמקה · מה אפשר לשלול בעזרת התיאור?"
+        "prompt": "העמקה · פנקס ב מתאים לכל סימני הדפים והכריכה אך אין עליו עיפרון. האם אפשר לפסול אותו או להוכיח שהוא היחיד שמתאים?"
       }
     ]
   },
@@ -5597,34 +5597,34 @@
   },
   {
     "slug": "en-orders-revision",
-    "title": "עריכת כותרת לפי משוב",
-    "topic": "english-workshop-orders",
+    "title": "עריכת כותרת באנגלית לפי סדר הבדיקות",
+    "topic": "english-notice-inference",
     "subjects": [
       "אנגלית",
       "קריאה באנגלית",
       "אנגלית והבנת הנקרא"
     ],
     "band": "י׳–י״ב",
-    "intro": "סדר פעולות בהוראות באנגלית דרך עריכת כותרת לפי משוב. מה הפעולה הראשונה? מדגימים בעזרת הקטע ומתקדמים לנימוק עצמאי.",
-    "method": "Revise the heading only after checking the evidence. Once the new heading fits, send the draft to the editor.",
-    "preview": "בסיס · עריכת כותרת לפי משוב — מה הפעולה הראשונה?",
+    "intro": "עורכים ידיעה לעיתון בית הספר. משחזרים את סדר העבודה לפי מילות זמן ומתקנים הוראה שמובילה לשליחת טיוטה מוקדם מדי.",
+    "method": "Editor’s note | Revise the heading only after checking the evidence. Ask a classmate to compare the new heading with the report. If the heading promises too much, rewrite it and ask again. Send the draft only when your classmate confirms that it fits.",
+    "preview": "בסיס · איזו פעולה קודמת לשינוי הראשון בכותרת? העתיקו את הביטוי באנגלית.",
     "level": "מדורג",
     "stages": [
       {
         "level": "בסיס",
-        "prompt": "בסיס · עריכת כותרת לפי משוב — מה הפעולה הראשונה?"
+        "prompt": "בסיס · איזו פעולה קודמת לשינוי הראשון בכותרת? העתיקו את הביטוי באנגלית."
       },
       {
         "level": "ביניים",
-        "prompt": "ביניים · מה מבצעים אחריה?"
+        "prompt": "ביניים · מהן שתי הפעולות הנדרשות אם הכותרת המוצעת מבטיחה יותר מדי?"
       },
       {
         "level": "יישום",
-        "prompt": "יישום · אתרו מילת סדר או קשר זמן. הסבירו איזה חלק של ההוראה היא מחברת."
+        "prompt": "יישום · חבר כתב: Rewrite the heading and send it immediately. תקנו את ההוראה באנגלית כך שתכלול את תנאי השליחה."
       },
       {
         "level": "העמקה",
-        "prompt": "העמקה · מה עלול להשתבש אם הופכים את הסדר?"
+        "prompt": "העמקה · נעשו שני סבבי השוואה. האם מכאן נובע שהטיוטה מוכנה לשליחה? הדגימו שני סיומים אפשריים."
       }
     ]
   },
@@ -5791,34 +5791,34 @@
   },
   {
     "slug": "en-people-representative",
-    "title": "מכתב לנציגת ועדה",
-    "topic": "english-workshop-people",
+    "title": "מי אוסף ומי מציג? קריאת מכתב ועדה",
+    "topic": "english-notice-inference",
     "subjects": [
       "אנגלית",
       "קריאה באנגלית",
       "אנגלית והבנת הנקרא"
     ],
     "band": "י׳–י״ב",
-    "intro": "למי פונים בהודעה באנגלית דרך מכתב לנציגת ועדה. מי מקבל את ההודעה? מדגימים בעזרת הקטע ומתקדמים לנימוק עצמאי.",
-    "method": "Dear representative, please collect comments from your class. I will present them at the meeting. Signed, the chair.",
-    "preview": "בסיס · מכתב לנציגת ועדה — מי מקבל את ההודעה?",
+    "intro": "מזהים את הכותבת והנמען במכתב באנגלית. עוקבים אחר כינויי הגוף ובודקים כיצד משמעות המילה I משתנה כשעונים למכתב.",
+    "method": "Dear class representative, please collect comments from your class and send me a summary by Tuesday. I will present it at the meeting on Thursday. Please leave names out of the summary. Maya, committee chair",
+    "preview": "בסיס · מי כתבה את המכתב ולמי הוא מיועד? סמנו את הפנייה ואת החתימה.",
     "level": "מדורג",
     "stages": [
       {
         "level": "בסיס",
-        "prompt": "בסיס · מכתב לנציגת ועדה — מי מקבל את ההודעה?"
+        "prompt": "בסיס · מי כתבה את המכתב ולמי הוא מיועד? סמנו את הפנייה ואת החתימה."
       },
       {
         "level": "ביניים",
-        "prompt": "ביניים · מה מבקשים ממנו?"
+        "prompt": "ביניים · מה מציינת המילה it במשפט על יום חמישי ומי יציג את הדבר הזה?"
       },
       {
         "level": "יישום",
-        "prompt": "יישום · המחיזו תשובה של הנמען באנגלית ובה הפעולה המתאימה."
+        "prompt": "יישום · השיבו באנגלית בשם נציג הכיתה. התחייבו לשליחת התוצר במועד ולשמירה על פרטיות."
       },
       {
         "level": "העמקה",
-        "prompt": "העמקה · איזו מילה או פנייה עזרה לכם לזהות את התפקיד?"
+        "prompt": "העמקה · נטען שמאיה דרשה מהנציג להגיע ביום חמישי. האם הדבר נדרש, נאסר או נשאר פתוח? הביאו נימוק."
       }
     ]
   },
@@ -5985,34 +5985,34 @@
   },
   {
     "slug": "en-place-drawer",
-    "title": "מיקומו של מסמך בכספת מדומה",
-    "topic": "english-workshop-place",
+    "title": "איתור התיקייה הירוקה במגירות הארכיון",
+    "topic": "english-notice-inference",
     "subjects": [
       "אנגלית",
       "קריאה באנגלית",
       "אנגלית והבנת הנקרא"
     ],
     "band": "י׳–י״ב",
-    "intro": "מילות מקום באנגלית במפת חפצים דרך מיקומו של מסמך בכספת מדומה. איזה חפץ מחפשים? מדגימים בעזרת הקטע ומתקדמים לנימוק עצמאי.",
-    "method": "Look for the green folder in the drawer beneath the blue one. The loose papers above it are unrelated.",
-    "preview": "בסיס · מיקומו של מסמך בכספת מדומה — איזה חפץ מחפשים?",
+    "intro": "מתרגמים הוראות מיקום באנגלית לסידור של ארבע מגירות. מפרידים בין נקודת הייחוס, המגירה המבוקשת וחפץ שמסיח את הדעת.",
+    "method": "File cabinet | Four drawers are numbered 1 to 4 from top to bottom. Drawer 2 is blue. Look for the green folder in the drawer directly beneath the blue drawer. Leave the loose papers in the top drawer where they are.",
+    "preview": "בסיס · מהו החפץ המבוקש ומה צבע המגירה המשמשת נקודת ייחוס?",
     "level": "מדורג",
     "stages": [
       {
         "level": "בסיס",
-        "prompt": "בסיס · מיקומו של מסמך בכספת מדומה — איזה חפץ מחפשים?"
+        "prompt": "בסיס · מהו החפץ המבוקש ומה צבע המגירה המשמשת נקודת ייחוס?"
       },
       {
         "level": "ביניים",
-        "prompt": "ביניים · היכן הוא ביחס לנקודת הייחוס?"
+        "prompt": "ביניים · באיזו מגירה נמצאת התיקייה? הסבירו איך כיוון המספור משפיע על התשובה."
       },
       {
         "level": "יישום",
-        "prompt": "יישום · חברו הוראת איתור קצרה באנגלית שמשמרת את היחס המרחבי."
+        "prompt": "יישום · כתבו הוראה באנגלית שמציינת את מספר המגירה הנכונה ואת מה שאסור להזיז."
       },
       {
         "level": "העמקה",
-        "prompt": "העמקה · איזה מיקום דומה לכאורה יהיה שגוי?"
+        "prompt": "העמקה · מדוע מגירה 4 שגויה? אילו מספרים היו אפשריים אילו נמחקה רק המילה directly?"
       }
     ]
   },
@@ -6179,34 +6179,34 @@
   },
   {
     "slug": "en-contrast-accounts",
-    "title": "שני תיאורים של מפגש",
-    "topic": "english-workshop-contrast",
+    "title": "שני עדים וצלצול אחד – מה אפשר לקבוע?",
+    "topic": "english-notice-inference",
     "subjects": [
       "אנגלית",
       "קריאה באנגלית",
       "אנגלית והבנת הנקרא"
     ],
     "band": "י׳–י״ב",
-    "intro": "איך מזהים ניגוד במשפט באנגלית דרך שני תיאורים של מפגש. אילו שני דברים משווים? מדגימים בעזרת הקטע ומתקדמים לנימוק עצמאי.",
-    "method": "Both witnesses recall a bell, yet only the second places it before the announcement.",
-    "preview": "בסיס · שני תיאורים של מפגש — אילו שני דברים משווים?",
+    "intro": "קוראים שתי עדויות באנגלית. מפרידים בין סדר אירועים ידוע לבין פרט שנשכח ובוחרים ניסוח שמכבד את גבולות העדות.",
+    "method": "First witness: I heard the bell and the announcement. I cannot recall which came first. Second witness: I heard the bell just before the announcement. I had already closed the window when the bell rang.",
+    "preview": "בסיס · אילו שני צלילים שמעו שני העדים?",
     "level": "מדורג",
     "stages": [
       {
         "level": "בסיס",
-        "prompt": "בסיס · שני תיאורים של מפגש — אילו שני דברים משווים?"
+        "prompt": "בסיס · אילו שני צלילים שמעו שני העדים?"
       },
       {
         "level": "ביניים",
-        "prompt": "ביניים · במה הם שונים לפי הטקסט?"
+        "prompt": "ביניים · סדרו לפי העד השני את סגירת החלון, הצלצול וההודעה. אילו מילים עזרו לכם?"
       },
       {
         "level": "יישום",
-        "prompt": "יישום · העבירו את ההשוואה לשתי עמודות ותנו לכל עמודה תכונה הנתמכת במקור."
+        "prompt": "יישום · נסחו באנגלית משפט אחד ששני העדים יכולים לאשר ומשפט שרק השני מאשר לגבי סדר הצלילים."
       },
       {
         "level": "העמקה",
-        "prompt": "העמקה · איזו מסקנה אינה נתמכת בהשוואה?"
+        "prompt": "העמקה · האם העד הראשון סותר את השני? שנו רק משפט אחד בעדות הראשונה כך שתיווצר סתירה מפורשת."
       }
     ]
   },
@@ -6373,34 +6373,34 @@
   },
   {
     "slug": "en-choice-placement",
-    "title": "מודעת התמחות באנגלית",
-    "topic": "english-workshop-choice",
+    "title": "בחירת התמחות באנגלית לפי שני תנאים",
+    "topic": "english-notice-inference",
     "subjects": [
       "אנגלית",
       "קריאה באנגלית",
       "אנגלית והבנת הנקרא"
     ],
     "band": "י׳–י״ב",
-    "intro": "בחירה לפי שני תנאים באנגלית דרך מודעת התמחות באנגלית. מהם שני תנאי הבחירה? מדגימים בעזרת הקטע ומתקדמים לנימוק עצמאי.",
-    "method": "Select a placement that accepts beginners and runs on Fridays. Studio K meets on Fridays but requires experience. Studio M welcomes beginners every Friday.",
-    "preview": "בסיס · מודעת התמחות באנגלית — מהם שני תנאי הבחירה?",
+    "intro": "בודקים שלוש הצעות להתמחות על פי ניסיון נדרש ויום הפעילות. בוחנים כיצד שינוי בתנאי אחד משפיע על רשימת האפשרויות.",
+    "method": "Work placement | You are a beginner and can attend only on Fridays. Studio K meets every Friday and requires experience. Studio M welcomes beginners every Friday. Studio R welcomes beginners on Thursdays only. All three studios provide equipment.",
+    "preview": "בסיס · מהם שני תנאי ההתאמה של המועמד או המועמדת?",
     "level": "מדורג",
     "stages": [
       {
         "level": "בסיס",
-        "prompt": "בסיס · מודעת התמחות באנגלית — מהם שני תנאי הבחירה?"
+        "prompt": "בסיס · מהם שני תנאי ההתאמה של המועמד או המועמדת?"
       },
       {
         "level": "ביניים",
-        "prompt": "ביניים · איזו אפשרות מתאימה?"
+        "prompt": "ביניים · אילו שתי הצעות מקבלות מתחילים ומדוע אחת מהן בכל זאת נפסלת?"
       },
       {
         "level": "יישום",
-        "prompt": "יישום · שנו תנאי אחד כך שהאפשרות האחרת תתאים. ציינו איזה תנאי נשאר."
+        "prompt": "יישום · בחרו סטודיו מתאים וכתבו לו באנגלית בקשה להצטרף שמציינת את שתי המגבלות."
       },
       {
         "level": "העמקה",
-        "prompt": "העמקה · מדוע האפשרות האחרת נפסלת?"
+        "prompt": "העמקה · אם גם יום חמישי יתפנה, מה תהיה רשימת האפשרויות המלאה? מדוע K עדיין בחוץ?"
       }
     ]
   },
@@ -6567,34 +6567,34 @@
   },
   {
     "slug": "en-missing-grant",
-    "title": "בירור זכאות לפי הודעה",
-    "topic": "english-workshop-missing",
+    "title": "בקשת מענק – רשות, חובה ומידע חסר",
+    "topic": "english-notice-inference",
     "subjects": [
       "אנגלית",
       "קריאה באנגלית",
       "אנגלית והבנת הנקרא"
     ],
     "band": "י׳–י״ב",
-    "intro": "מה חסר בהודעה באנגלית דרך בירור זכאות לפי הודעה. איזה פרט כבר ידוע? מדגימים בעזרת הקטע ומתקדמים לנימוק עצמאי.",
-    "method": "Applicants may submit a draft budget before May. The notice gives no information about age restrictions.",
-    "preview": "בסיס · בירור זכאות לפי הודעה — איזה פרט כבר ידוע?",
+    "intro": "מפרידים בין הצעה לשלוח טיוטת תקציב לחובת הגשה של תקציב סופי. מנסחים באנגלית שאלת הבהרה על גיל הזכאות.",
+    "method": "Grant notice | Applicants may send a draft budget for feedback before May. Every applicant must submit a final budget by 10 May, including those who sent a draft. Feedback is available by email only.",
+    "preview": "בסיס · איזה מסמך חובה להגיש ועד איזה תאריך?",
     "level": "מדורג",
     "stages": [
       {
         "level": "בסיס",
-        "prompt": "בסיס · בירור זכאות לפי הודעה — איזה פרט כבר ידוע?"
+        "prompt": "בסיס · איזה מסמך חובה להגיש ועד איזה תאריך?"
       },
       {
         "level": "ביניים",
-        "prompt": "ביניים · איזו שאלה נשארה פתוחה?"
+        "prompt": "ביניים · אדם שלח טיוטה באפריל. האם עליו לשלוח עוד מסמך? צטטו את המילים שמכריעות זאת."
       },
       {
         "level": "יישום",
-        "prompt": "יישום · הוסיפו להודעה תשובה אפשרית באנגלית. סמנו בעל פה שמדובר בפרט שהמצאתם."
+        "prompt": "יישום · בת 17 רוצה להגיש בקשה. כתבו באנגלית שאלה ישירה על זכאותה בלי להניח שקיימת מגבלת גיל."
       },
       {
         "level": "העמקה",
-        "prompt": "העמקה · כתבו שאלה קצרה באנגלית שתברר את הפרט."
+        "prompt": "העמקה · סווגו בנפרד: חובה לשלוח טיוטה באפריל. רק בני 18 ומעלה רשאים להגיש. איזו טענה נסתרת ואיזו אינה מוכרעת?"
       }
     ]
   },
@@ -6761,34 +6761,34 @@
   },
   {
     "slug": "en-time-deadline",
-    "title": "דחיית מועד הגשה",
-    "topic": "english-workshop-time",
+    "title": "שינוי שעת הגשה בלי שינוי במגבלת המילים",
+    "topic": "english-notice-inference",
     "subjects": [
       "אנגלית",
       "קריאה באנגלית",
       "אנגלית והבנת הנקרא"
     ],
     "band": "י׳–י״ב",
-    "intro": "קריאת מועד ושינוי בלוח באנגלית דרך דחיית מועד הגשה. מה תוכנן בהתחלה? מדגימים בעזרת הקטע ומתקדמים לנימוק עצמאי.",
-    "method": "The proposal deadline moves from noon to 5 p.m. on the same date. The word limit remains binding.",
-    "preview": "בסיס · דחיית מועד הגשה — מה תוכנן בהתחלה?",
+    "intro": "מחשבים את תוספת הזמן בהודעת עדכון באנגלית. בודקים הצעות גבול לפי השעה ומספר המילים יחד.",
+    "method": "Proposal update | The deadline on 12 June has moved from noon to 5 p.m. on the same day. Proposals received by 5 p.m. are on time. The limit of 250 words still applies. Shorter proposals are welcome.",
+    "preview": "בסיס · מה היה המועד המקורי ומה התאריך שנותר בתוקף?",
     "level": "מדורג",
     "stages": [
       {
         "level": "בסיס",
-        "prompt": "בסיס · דחיית מועד הגשה — מה תוכנן בהתחלה?"
+        "prompt": "בסיס · מה היה המועד המקורי ומה התאריך שנותר בתוקף?"
       },
       {
         "level": "ביניים",
-        "prompt": "ביניים · מה השתנה?"
+        "prompt": "ביניים · כמה שעות נוספו? כתבו את השעה החדשה בשעון של 24 שעות."
       },
       {
         "level": "יישום",
-        "prompt": "יישום · כתבו פתק עדכון באנגלית עם הפרט החדש ועם פרט שנשמר."
+        "prompt": "יישום · ב־12 ביוני התקבלו 250 מילים בדיוק ב־17:00 ועוד הצעה בת 251 מילים ב־16:55. איזו עומדת בשני התנאים?"
       },
       {
         "level": "העמקה",
-        "prompt": "העמקה · איזה פרט מהתכנון עדיין תקף?"
+        "prompt": "העמקה · הצעה בת 240 מילים התקבלה ב־17:01 באותו יום. כתבו באנגלית מדוע קיצור נוסף לא יפתור את הבעיה."
       }
     ]
   },
@@ -6955,34 +6955,34 @@
   },
   {
     "slug": "en-evidence-survey",
-    "title": "היקף טענה מתוך דיווח באנגלית",
-    "topic": "english-workshop-evidence",
+    "title": "סקר באנגלית – רוב המשיבים או רוב המועדון?",
+    "topic": "english-notice-inference",
     "subjects": [
       "אנגלית",
       "קריאה באנגלית",
       "אנגלית והבנת הנקרא"
     ],
     "band": "י׳–י״ב",
-    "intro": "מציאת מילים שתומכות בתשובה באנגלית דרך היקף טענה מתוך דיווח באנגלית. מה אפשר לקבוע מתוך הטקסט? מדגימים בעזרת הקטע ומתקדמים לנימוק עצמאי.",
-    "method": "Of the eighteen volunteers who replied, eleven preferred the earlier meeting. No other members were asked.",
-    "preview": "בסיס · היקף טענה מתוך דיווח באנגלית — מה אפשר לקבוע מתוך הטקסט?",
+    "intro": "בודקים מה באמת מלמד סקר על מועד מפגש. מזהים את קבוצת המשיבים ובונים שתי דוגמאות מספריות שמובילות למסקנות שונות.",
+    "method": "Club survey | The club has 30 members. Eighteen members volunteered to answer. Eleven of them chose the early meeting and the other seven chose the late meeting. The remaining members were not asked.",
+    "preview": "בסיס · כמה חברים יש במועדון וכמה ענו? העתיקו את המילה שמציינת את מספר המשיבים.",
     "level": "מדורג",
     "stages": [
       {
         "level": "בסיס",
-        "prompt": "בסיס · היקף טענה מתוך דיווח באנגלית — מה אפשר לקבוע מתוך הטקסט?"
+        "prompt": "בסיס · כמה חברים יש במועדון וכמה ענו? העתיקו את המילה שמציינת את מספר המשיבים."
       },
       {
         "level": "ביניים",
-        "prompt": "ביניים · אילו מילים הן הראיה שלכם?"
+        "prompt": "ביניים · האם המועד המוקדם קיבל רוב בקרב המשיבים? הראו בשתי דרכים."
       },
       {
         "level": "יישום",
-        "prompt": "יישום · נסחו שאלה אחת באנגלית שהתשובה לה נמצאת במילים הנתונות."
+        "prompt": "יישום · כמה חברים לא נשאלו? נסחו באנגלית כותרת שמציינת במדויק על מי אפשר לדווח."
       },
       {
         "level": "העמקה",
-        "prompt": "העמקה · מה עדיין אי אפשר לדעת?"
+        "prompt": "העמקה · תנו שתי חלוקות אפשריות של קולות החברים שלא נשאלו. באחת יהיה רוב למוקדם במועדון כולו ובשנייה למאוחר."
       }
     ]
   },
