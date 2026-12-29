@@ -1,3 +1,4 @@
+import { NewsActivities } from "./NewsActivities";
 import { NewsEvidence } from "./NewsEvidence";
 import evidence from "./NewsEvidence.module.css";
 import { isolateMath } from "@/lib/learning/math-direction";
@@ -177,7 +178,7 @@ export async function Archive({
           );
         })}
         {channel === "news" && (!q || linkedActivities.length > 0) && (
-          <section aria-labelledby="news-activities">
+          <NewsActivities>
             <h2 id="news-activities" tabIndex={-1} style={{ scrollMarginTop: "7rem" }}>{t("מהחדשות אל הכיתה")}</h2>
             {!q && <NewsEvidence locale={t.locale} available={linkedActivities} />}
             {q && <ul className={evidence.matches}>
@@ -202,7 +203,7 @@ export async function Archive({
                 </ul>
               </MoreItems>
             </>}
-          </section>
+          </NewsActivities>
         )}
         {t.locale === "he" && !q && !category && <FamilyLinks />}
         {!q && <JoinStrip kind="story" />}

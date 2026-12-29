@@ -20,6 +20,7 @@ export async function checkNewsHeadlines(browser, base) {
     for (const [lang, query] of Object.entries(queries)) {
       const path = (lang === "he" ? "" : "/" + lang) + "/news";
       const target = path + "/" + price + "#original-price";
+      await page.setViewportSize({width:320,height:660});
       const res = await page.goto(origin + path, {waitUntil:"domcontentloaded"});
       assert.equal(res.status(), 200);
       await page.evaluate(() => document.fonts.ready);
@@ -30,8 +31,16 @@ export async function checkNewsHeadlines(browser, base) {
       assert.deepEqual(await lesson.locator("a").evaluateAll(els => els.map(a => a.getAttribute("href"))),
         [target,path+"/"+campus+"#campus-lab"]);
       assert.equal(await lesson.evaluate(el => el.closest("[lang]").lang),lang);
-      const answers = lesson.locator("summary");
-      for (let i=0; i<2; i++) await answers.nth(i).press("Enter");
+      for (const tag of ["SUMMARY","A","SUMMARY","A"]) {
+        await page.keyboard.press("Tab");
+        await page.waitForFunction(expected => {
+          const el = document.activeElement;
+          if (el.tagName !== expected || !el.closest('[aria-labelledby="headline-evidence"]')) return false;
+          const r = el.getBoundingClientRect();
+          return el.contains(document.elementFromPoint(r.x + r.width/2, r.y + r.height/2));
+        }, tag, { timeout: 5000 });
+        if (tag === "SUMMARY") await page.keyboard.press("Enter");
+      }
       assert.equal(await lesson.locator("details[open]").count(),2);
       for (const width of [320,390,430,768,1440]) {
         await page.setViewportSize({width,height:850});
