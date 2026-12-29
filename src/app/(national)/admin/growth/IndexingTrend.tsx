@@ -3,6 +3,12 @@ import { indexingTrend, inspectionStates, sectionCoverage } from "@/lib/growth/i
 
 const count = (n: number | null | undefined) => n == null ? "—" : n.toLocaleString("he-IL");
 
+const change = new Intl.NumberFormat("en-US", { signDisplay: "exceptZero" });
+const metrics = [
+  ["totalUrls", "במפות"], ["inspected", "נבדקו"], ["indexed", "באינדקס"],
+  ["unconfirmed", "ללא אישור"], ["uninspected", "טרם נבדקו"],
+] as const;
+
 export async function IndexingTrend() {
   const rows = await prisma.seoCoverageSnapshot.findMany({
     select: { date: true, totalUrls: true, inspected: true, indexed: true, bySection:true, byState:true, updatedAt: true },
@@ -12,6 +18,7 @@ export async function IndexingTrend() {
   if (!trend) return <p id="indexing-history" role="status">{rows
     ? "אין עדיין נתוני אינדוקס תקינים. מפת האתר לבדה אינה מעידה על אינדוקס."
     : "טעינת נתוני האינדוקס נכשלה. נסו שוב מאוחר יותר."}</p>;
+  const { comparison } = trend;
   const iso = trend.updatedAt.toISOString();
   const latest = trend.days[0].counts!;
   const totals = { ...latest, indexed: latest.indexed ?? 0 };
@@ -22,6 +29,23 @@ export async function IndexingTrend() {
     <p>עדכון הסיכום האחרון<br/><time dateTime={iso} dir="ltr">{iso.slice(0, 16).replace("T"," ")} UTC</time></p>
     {trend.stale && <p role="status">הסיכום בן יומיים לפחות. כדאי לבדוק את תהליך העדכון.</p>}
     <p>לכל כתובת מוצגת תוצאת הבדיקה האחרונה הידועה במועד הסיכום. הבדיקות נערכו בתאריכים שונים. עלייה יכולה לנבוע מבדיקת כתובות נוספות.</p>
+    <details id="indexing-comparison">
+      <summary>מה השתנה לעומת היום הקודם?</summary>
+      <p>מ־<bdi dir="ltr">{trend.days[1].date}</bdi> עד <bdi dir="ltr">{latest.date}</bdi></p>
+      {comparison ? <>
+        <ul className="indexing-days" role="list"><li>
+          <strong>שינוי נטו במספר הכתובות</strong>
+          <dl>{metrics.map(([key, label]) => {
+            const delta = comparison[key];
+            return <div key={key}><dt>{label}</dt><dd>
+              <bdi dir="ltr">{delta == null ? "—" : change.format(delta)}</bdi>
+            </dd></div>;
+          })}</dl>
+        </li></ul>
+        {comparison.indexed == null && <p>באחד הסיכומים אין בדיקות, ולכן אי אפשר להשוות תוצאות אינדוקס.</p>}
+        <p>הרכב הכתובות במפות עשוי להשתנות. ההפרשים אינם מראים כמה בדיקות נערכו ביום אחד או אילו כתובות נוספו לאינדקס של Google.</p>
+      </> : <p>אין סיכום תקין ליום הקודם. לא ניתן לחשב את השינוי היומי.</p>}
+    </details>
     <details id="indexing-sections">
       <summary>בדיקות לפי תחום באתר · <bdi dir="ltr">{latest.date}</bdi></summary>
       <p>התחומים מסודרים לפי מספר הכתובות שנבדקו ללא אישור אינדוקס. גם שגיאת בדיקה נכללת כאן. כתובות שטרם נבדקו נספרות בנפרד.</p>

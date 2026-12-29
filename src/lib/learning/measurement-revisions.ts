@@ -13,6 +13,7 @@ const recorded: Record<string, string> = {
   "/worksheets/en-missing-grant": "2026-12-29",
   "/worksheets/en-time-deadline": "2026-12-29",
   "/worksheets/en-evidence-survey": "2026-12-29",
+  "/learn/class-fair-budget": "2026-12-29",
   "/learn/english-notice-inference": "2026-12-29",
   "/worksheets/en-entrance-exhibit": "2026-12-29",
   "/worksheets/en-lost-bottle": "2026-12-29",

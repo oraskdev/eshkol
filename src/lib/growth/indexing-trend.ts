@@ -36,7 +36,18 @@ export function indexingTrend(rows: Snapshot[], now: Date) {
       } : null,
     };
   });
-  return { days, updatedAt: last.updatedAt, stale: +now - +last.updatedAt >= 48 * 3600000 };
+  // Compare consecutive snapshots only. A count difference cannot tell us
+  // which URLs changed status, or how many inspections ran during that day.
+  const prior = days[1].counts;
+  const indexed = prior?.indexed != null && last.inspected ? last.indexed - prior.indexed : null;
+  const comparison = prior ? {
+    totalUrls: last.totalUrls - prior.totalUrls,
+    inspected: last.inspected - prior.inspected,
+    uninspected: last.totalUrls - last.inspected - prior.uninspected,
+    indexed,
+    unconfirmed: indexed == null ? null : last.inspected - prior.inspected - indexed,
+  } : null;
+  return { days, comparison, updatedAt: last.updatedAt, stale: +now - +last.updatedAt >= 48 * 3600000 };
 }
 
 // Stored breakdowns can predate the current section taxonomy. Only publish a

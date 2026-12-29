@@ -19,6 +19,7 @@ import { PairLab } from "./PairLab";
 import { EqualRows } from "./EqualRows";
 import { JumpLine } from "./JumpLine";
 import { PracticeList } from "./PracticeList";
+import { FairBudget } from "./FairBudget";
 import { NoticeLab } from "./NoticeLab";
 import { PracticeBank } from "./PracticeBank";
 import { lessonBank } from "@/lib/learning/practice-bank";
@@ -127,7 +128,7 @@ export default async function ResourcePage({ params }: Props) {
   const neighbours = lessonNeighbours(r, allResources());
   const rounds = russianPlay[r.slug];
   const earlyMathSource = rounds && findTeachingSource(r.slug);
-  const lessonSource = r.slug === "english-notice-inference" ? findTeachingSource(r.slug) : earlyMathSource;
+  const lessonSource = ["english-notice-inference", "class-fair-budget"].includes(r.slug) ? findTeachingSource(r.slug) : earlyMathSource;
   const relatedSheets = allWorksheets().filter((w) => w.topic === r.slug);
   const ratings = await prisma.learningItem.aggregate({
     where: { slug: r.slug, rating: { not: null } },
@@ -297,6 +298,9 @@ export default async function ResourcePage({ params }: Props) {
             {t("דירוג הקוראים")} · {ratings._avg.rating?.toFixed(1)} {t("מתוך 5")} ({ratings._count.rating})
           </p>
         )}
+        {r.slug === "class-fair-budget" && <FairBudget />}
+        {r.slug === "class-fair-budget" && <p><Link href="/learn/shekels-agorot-change">לתרגול נוסף בחישוב עודף בשקלים ובאגורות</Link></p>}
+        {r.slug === "shekels-agorot-change" && <p><Link href="/learn/class-fair-budget">כמה נשאר לקניית כרטיסים ביריד הכיתה?</Link></p>}
         {r.slug === "english-notice-inference" && <NoticeLab />}
         {r.pitfall && (
           <section>
