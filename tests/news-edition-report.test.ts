@@ -776,3 +776,17 @@ it("limits the four-language streak to completed dates and separates the last sh
     .toMatchObject({ interruption: { originals: 0, translations: 1 } });
   expect(editionStreak(days.slice(4))).toEqual({ current: 3, longest: 3, interruption: null });
 });
+
+it("counts current HTTP 200 catalog receipts separately from pending and stale receipts", () => {
+  const date = "2026-12-29T00:00:00.000Z";
+  const stale = "2026-12-28T23:59:59.999Z";
+  const rows = catalogReceipts(null).map((row, i) => ({
+    ...row, date,
+    ack: i === 3 ? null : {time: i === 2 ? stale : date, status: i === 1 ? 202 : 200},
+  }));
+  const report = renderToStaticMarkup(createElement(CatalogSubmissions, {rows}));
+  expect(report).toContain("התקבלו 1 מתוך 4");
+  expect(report).toContain("ממתינים לאימות מפתח 1 · ללא אישור עדכני 2");
+  expect(report.match(/אין אישור שמור/g)).toHaveLength(2);
+  expect(report).not.toContain(stale);
+});

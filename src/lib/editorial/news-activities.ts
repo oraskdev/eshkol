@@ -1,7 +1,15 @@
 import type { Locale } from "../i18n/config";
 
+export const originalPriceTitle = {
+  he: "אחוזים הפוכים · מה היה המחיר לפני ההתייקרות?",
+  en: "Reverse percentages · What was the price before the increase?",
+  ar: "النسبة المئوية العكسية · كم كان السعر قبل الزيادة؟",
+  ru: "Обратные проценты · Какой была цена до повышения?",
+} satisfies Record<Locale, string>;
+
 // Expose a link only after matching its public story in the requested language.
 export const activities = [
+  { slug: "hechinger-school-insurance-percent", anchor: "original-price", title: originalPriceTitle },
   {
     slug: "hechinger-institution-campus-count", anchor: "campus-lab",
     title: {
