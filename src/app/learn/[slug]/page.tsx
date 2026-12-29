@@ -19,6 +19,7 @@ import { PairLab } from "./PairLab";
 import { EqualRows } from "./EqualRows";
 import { JumpLine } from "./JumpLine";
 import { PracticeList } from "./PracticeList";
+import { MedianLab } from "./MedianLab";
 import { LoopTrace } from "./LoopTrace";
 import { FairBudget } from "./FairBudget";
 import { NoticeLab } from "./NoticeLab";
@@ -129,7 +130,7 @@ export default async function ResourcePage({ params }: Props) {
   const neighbours = lessonNeighbours(r, allResources());
   const rounds = russianPlay[r.slug];
   const earlyMathSource = rounds && findTeachingSource(r.slug);
-  const lessonSource = ["english-notice-inference", "class-fair-budget", "loop-counter-and-value"].includes(r.slug) ? findTeachingSource(r.slug) : earlyMathSource;
+  const lessonSource = ["english-notice-inference", "class-fair-budget", "loop-counter-and-value", "replace-or-add-median"].includes(r.slug) ? findTeachingSource(r.slug) : earlyMathSource;
   const relatedSheets = allWorksheets().filter((w) => w.topic === r.slug);
   const ratings = await prisma.learningItem.aggregate({
     where: { slug: r.slug, rating: { not: null } },
@@ -299,6 +300,8 @@ export default async function ResourcePage({ params }: Props) {
             {t("דירוג הקוראים")} · {ratings._avg.rating?.toFixed(1)} {t("מתוך 5")} ({ratings._count.rating})
           </p>
         )}
+        {r.slug === "replace-or-add-median" && <MedianLab />}
+        {r.slug === "mean-vs-median-skew" && <p><Link href="/learn/replace-or-add-median">מה קורה לחציון כשמוסיפים מדידה במקום לתקן אותה?</Link></p>}
         {r.slug === "loop-counter-and-value" && <LoopTrace />}
         {r.slug === "off-by-one-loop-trace" && <p><Link href="/learn/loop-counter-and-value">תרגול בטבלת מעקב – מה ההבדל בין מונה הלולאה לניקוד?</Link></p>}
         {r.slug === "class-fair-budget" && <FairBudget />}

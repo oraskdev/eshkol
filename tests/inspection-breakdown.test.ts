@@ -1,5 +1,5 @@
 import { expect, it } from "vitest";
-import { inspectionStates, sectionChanges, sectionCoverage } from "../src/lib/growth/indexing-trend";
+import { indexingTrend, reasonChanges, inspectionStates, sectionChanges, sectionCoverage } from "../src/lib/growth/indexing-trend";
 import { SECTIONS } from "../src/lib/seo/autopilot";
 
 const totals = {totalUrls:100, inspected:70, indexed:39};
@@ -69,4 +69,19 @@ it("requires results on both days for a verdict change when a section appears or
   }};
   expect(sectionChanges(after, before)?.map(r=>[r.label,r.delta.inspected,r.delta.indexed,r.delta.unconfirmed]))
     .toEqual([["כלים ומחשבונים",-10,null,null],["מגזין",10,null,null]]);
+});
+
+it("reconciles offsetting inspection reasons without inferring URL transitions", () => {
+  const now = new Date("2026-12-29T08:00:00Z");
+  const row = { ...totals, date:"2026-12-29", updatedAt:now, byState:states };
+  const prior = { ...row, date:"2026-12-28", byState:{indexed:39, discovered:28, duplicate:3, uninspected:30} };
+  const changes = reasonChanges(indexingTrend([row,prior],now)!.days)!;
+  expect(changes.map(r=>[r.before,r.after,r.delta])).toEqual([[0,4,4],[28,27,-1],[3,0,-3]]);
+  expect(changes[2].hint).toBeUndefined();
+  expect(changes[0].hint).toBeTruthy();
+  expect(reasonChanges(indexingTrend([row,{...prior,byState:states}],now)!.days)).toEqual([]);
+  for (const other of [
+    {...prior,date:"2026-12-27"}, {...prior,byState:{}}, {...prior,byState:{...states,error:3}},
+    {...prior,inspected:0,indexed:0,byState:{uninspected:100}},
+  ]) expect(reasonChanges(indexingTrend([row,other],now)!.days)).toBeNull();
 });

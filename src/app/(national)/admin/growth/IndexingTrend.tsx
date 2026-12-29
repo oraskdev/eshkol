@@ -1,5 +1,5 @@
 import { prisma } from "@/lib/db";
-import { indexingTrend, inspectionStates, sectionChanges, sectionCoverage } from "@/lib/growth/indexing-trend";
+import { indexingTrend, inspectionStates, reasonChanges, sectionChanges, sectionCoverage } from "@/lib/growth/indexing-trend";
 
 const count = (n: number | null | undefined) => n == null ? "—" : n.toLocaleString("he-IL");
 
@@ -30,6 +30,7 @@ export async function IndexingTrend() {
   const { comparison } = trend;
   const iso = trend.updatedAt.toISOString();
   const latest = trend.days[0].counts!;
+  const reasons = reasonChanges(trend.days);
   const changes = sectionChanges(latest, trend.days[1].counts);
   const totals = { ...latest, indexed: latest.indexed ?? 0 };
   const sections = sectionCoverage(latest.bySection, totals, latest.byState);
@@ -58,6 +59,25 @@ export async function IndexingTrend() {
                 {changes.map(({label, delta}) => <li key={label}>
                   <strong>{label}</strong>
                   <ChangeCounts values={delta} />
+                </li>)}
+              </ul>
+            </>}
+        </details>
+        <details id="indexing-reason-changes">
+          <summary>אילו תוצאות בדיקה השתנו בכתובות ללא אישור?</summary>
+          {!reasons ? <p>להשוואה דרושות בדיקות עם פירוט תוצאות שתואם לסיכום בכל אחד משני הימים.</p>
+            : !reasons.length ? <p>מספר הכתובות בכל סוג תוצאה נשאר זהה.</p>
+            : <>
+              <p>מוצגות רק תוצאות שהמספר שלהן השתנה. שגיאת בדיקה משאירה את מצב האינדוקס לא ידוע.</p>
+              <ul className="indexing-days" role="list">
+                {reasons.map(row => <li key={row.label}>
+                  <strong>{row.label}</strong>
+                  <dl>
+                    <div><dt>בסיכום הקודם</dt><dd>{count(row.before)}</dd></div>
+                    <div><dt>בסיכום האחרון</dt><dd>{count(row.after)}</dd></div>
+                    <div><dt>שינוי</dt><dd><bdi dir="ltr">{change.format(row.delta)}</bdi></dd></div>
+                  </dl>
+                  {row.hint && <p>{row.hint}</p>}
                 </li>)}
               </ul>
             </>}

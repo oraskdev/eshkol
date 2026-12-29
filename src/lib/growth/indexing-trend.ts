@@ -138,3 +138,24 @@ export function sectionChanges(current: Inventory & { bySection?: unknown }, pre
     return Object.values(delta).some(value => value != null && value !== 0) ? [{ label, delta }] : [];
   }).sort((a,b) => b.delta.uninspected - a.delta.uninspected);
 }
+
+// A reason may disappear or emerge even when the unconfirmed total is flat.
+// Missing keys mean zero only within a fully reconciled breakdown.
+export function reasonChanges(days: NonNullable<ReturnType<typeof indexingTrend>>["days"]) {
+  const read = (day: typeof days[number] | undefined) => {
+    const row = day?.counts;
+    if (!row?.inspected || row.indexed == null) return null;
+    return inspectionStates(row.byState, { ...row, indexed: row.indexed });
+  };
+  const current = read(days[0]);
+  const previous = read(days[1]);
+  if (!current || !previous) return null;
+  const labels = new Set([...current, ...previous].map(row => row.label));
+  return Array.from(labels).flatMap(label => {
+    const now = current.find(row => row.label === label);
+    const then = previous.find(row => row.label === label);
+    const before = then?.count ?? 0;
+    const after = now?.count ?? 0;
+    return before === after ? [] : [{ label, before, after, delta: after - before, hint: now?.hint }];
+  }).sort((a, b) => b.delta - a.delta);
+}
