@@ -1,5 +1,7 @@
 # KitaAlef · Production, content and SEO acceptance
 
+[December 29 · Grade 4 financial literacy and worksheet gaps](KitaAlef-GRADE4-BUDGET-2026-12-29.md) · [Live checks](../content/completion/worksheet-b535c650-live.json)
+
 [December 29 · Tracing loops and comparing search coverage by section](KitaAlef-LOOP-TRACE-2026-12-29.md) · [Live checks](../content/completion/loop-trace-dec29-live.json)
 
 [December 29 · Grade 4 class fair budget and daily inspection changes](KitaAlef-FAIR-BUDGET-2026-12-29.md) · [Live checks](../content/completion/fair-budget-dec29-live.json)
