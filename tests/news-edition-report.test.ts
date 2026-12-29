@@ -488,7 +488,7 @@ it("shows only current published activities with a matching receipt and keeps pe
     catalogAck(rows[2].marker, 200, now), "https://example.org/private",
   ]));
   const html = renderToStaticMarkup(createElement(ActivitySubmissions,{report,rows:activities}));
-  expect(html).toContain("אישורי IndexNow 2 מתוך 4");
+  expect(html).toContain("אישורי IndexNow 1 מתוך 4 · ממתינים לאימות 1");
   expect(html).toContain("ממתין לאימות מפתח (202)");
   expect(html).toContain("התקבל (200)");
   expect(html).not.toMatch(/example.org|archive-lab/);
@@ -526,9 +526,9 @@ it("moves activity receipts into the preceding week at Israel midnight and expir
     const report = await newsEditionReport(new Date(when));
     return renderToStaticMarkup(createElement(ActivitySubmissions,{report,rows}));
   }
-  expect(await panel("2026-12-21T21:59:59Z")).toContain("בכתבות היום · אישורי IndexNow 2 מתוך 4");
+  expect(await panel("2026-12-21T21:59:59Z")).toContain("בכתבות היום · אישורי IndexNow 1 מתוך 4 · ממתינים לאימות 1");
   const midnight = await panel("2026-12-21T22:00:00Z");
-  expect(midnight).toContain("בשבעת הימים המלאים הקודמים · אישורי IndexNow 2 מתוך 4");
+  expect(midnight).toContain("בשבעת הימים המלאים הקודמים · אישורי IndexNow 1 מתוך 4 · ממתינים לאימות 1");
   expect(midnight).toContain("התקבלו 1 · ממתינים לאימות מפתח 1 · ללא אישור עדכני 2");
   expect(midnight.match(/#voice-lab/g)).toHaveLength(4);
   expect(midnight).toContain("21/12/2026");
