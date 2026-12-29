@@ -21,7 +21,7 @@ import { findColoring } from "@/lib/learning/coloring";
 import { getT } from "@/lib/i18n/server";
 import "@/components/learning/auth.css";
 import { LocaleProvider } from "@/lib/i18n/client";
-import { gradeLabel } from "@/lib/i18n/grades";
+import { gradeName } from "@/lib/i18n/grades";
 import { accountDict } from "@/lib/i18n/dict/account";
 import { learner } from "@/lib/learning/access";
 import { prisma } from "@/lib/db";
@@ -192,7 +192,7 @@ export default async function Dashboard() {
         <StudyPlan
           plan={plan}
           grades={grades}
-          gradeNames={Object.fromEntries(grades.map((g) => [g, t.locale === "he" || !/[׳״]/.test(g) ? t(g) : gradeLabel(g.replace(/[׳״]/g, ""), t.locale)]))}
+          gradeNames={Object.fromEntries(grades.map((g) => [g, t.locale === "he" ? g : gradeName(g, t)]))}
           saved={saved}
           resources={resources}
         />

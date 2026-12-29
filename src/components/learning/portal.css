@@ -643,10 +643,12 @@ body:has(.portal) .consent-notice {
   text-decoration: underline;
   text-underline-offset: 4px;
 }
-@media (max-width: 840px) {
+@media (max-width: 1080px) {
   .portal .top-tools > a.top-login {
     display: none;
   }
+}
+@media (max-width: 840px) {
   .portal .top-tools > a.top-account {
     padding: 0 11px;
   }
@@ -656,11 +658,13 @@ body:has(.portal) .consent-notice {
     display: none;
   }
   .portal-top img {
-    width: 100px;
-    min-width: 88px;
+    width: 88px;
   }
   .portal-top > div {
     gap: 6px;
+  }
+  .top-tools {
+    gap: 2px;
   }
   .continue-block ul {
     grid-template-columns: minmax(0, 1fr);
@@ -782,4 +786,17 @@ html[dir="ltr"] .portal :is(.resource-grid, .home-articles, .library, .my-cards)
 }
 .shelves > .more-items[open] {
   flex-basis: 100%;
+}
+@media (max-width: 360px) {
+  .portal-top img {
+    width: 72px;
+  }
+  .top-tools {
+    gap: 0;
+  }
+  .portal .top-tools > a.top-account {
+    padding: 0 7px;
+    font-size: 14px;
+    margin-inline-end: 0;
+  }
 }
