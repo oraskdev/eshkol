@@ -33,6 +33,6 @@ export function MedianLab() {
       : <>הממוצע בתיקון הוא {rows[0].mean} ובהוספה {rows[1].mean}. נסו זמן ארוך יותר.</>}
       {" "}החציון בתיקון הוא {rows[0].median} דקות ובהוספה {rows[1].median} דקות. כל שלושת הזמנים לבחירה גדולים מ־12, ולכן מקומם בסוף הרשימה.</p>
     <Link href="/learn/mean-vs-median-skew">איזה מדד מתאר טוב יותר נסיעה טיפוסית?</Link>
-    <Link href="/worksheets/median-outlier">דף עבודה להעמקה – זמני המתנה ותוצאה חריגה</Link>
+    <Link href="/worksheets/median-outlier#stage-4">שאלת העמקה – שחזור זמן המתנה חסר לפי הממוצע</Link>
   </section>;
 }

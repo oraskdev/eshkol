@@ -24,6 +24,8 @@ const recorded: Record<string, string> = {
   "/worksheets/donation-match-limit": "2026-12-29",
   "/worksheets/rainy-day-deposit": "2026-12-29",
   "/learn/weekly-budget": "2026-12-29",
+  "/worksheets/median-outlier": "2026-12-29",
+  "/learn/median": "2026-12-29",
   "/learn/replace-or-add-median": "2026-12-29",
   "/learn/loop-counter-and-value": "2026-12-29",
   "/learn/class-fair-budget": "2026-12-29",
