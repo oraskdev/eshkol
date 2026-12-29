@@ -1,5 +1,7 @@
 # KitaAlef · Production, content and SEO acceptance
 
+[December 29 · Grades 10–12 English reading and worksheet coverage](KitaAlef-HIGH-SCHOOL-READING-2026-12-29.md) · [Live checks](../content/completion/worksheet-27616221-live.json)
+
 [December 29 · High school English notices and catalog acknowledgements](KitaAlef-NOTICE-INFERENCE-2026-12-29.md) · [Live checks](../content/completion/notice-inference-dec29-live.json)
 
 [December 29 · Grade 10 English review and worksheet counts](KitaAlef-WORKSHEET-ENGLISH-10-2026-12-29.md) · [Live evidence](../content/completion/worksheet-920f25f2-live.json)
