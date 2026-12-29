@@ -8703,24 +8703,24 @@
   ],
   "en-entrance-exhibit": [
     {
-      "prompt": "בסיס · הנחיה בכניסה לתערוכה — איזה מקום או חפץ מופיע בשלט?",
-      "answer": "הכניסה לתערוכה ובה דגם.",
-      "why": "רמז לבדיקה: Exhibit entrance. Visitors may photograph the model, but keep the flash off."
+      "prompt": "בסיס · מה אפשר לעשות בשני החדרים? העתיקו את שתי המילים המציינות היכן.",
+      "answer": "לצייר. הביטוי הוא both rooms.",
+      "why": "המילה both כוללת את חדר הדגם ואת חדר הסרט."
     },
     {
-      "prompt": "ביניים · מה צריך לעשות לפי השלט?",
-      "answer": "אפשר לצלם את הדגם עם מבזק כבוי.",
-      "why": "רמז לבדיקה: Exhibit entrance. Visitors may photograph the model, but keep the flash off."
+      "prompt": "ביניים · טל מצלמת את הדגם מאחורי הקו עם מבזק. איזה כלל קיימה ואיזה הפרה?",
+      "answer": "היא עמדה מאחורי הקו הכחול אך הפעילה מבזק.",
+      "why": "מקום העמידה מתאים. ההוראה Keep your flash off חלה גם שם."
     },
     {
-      "prompt": "יישום · חלצו מן השלט פרט שצריך לשמור גם כשמבצעים את ההוראה. מה הוא מגביל?",
-      "answer": "keep the flash off קובע כיצד מצלמים.",
-      "why": "רמז לבדיקה: Exhibit entrance. Visitors may photograph the model, but keep the flash off."
+      "prompt": "יישום · כתבו באנגלית הודעה לחבר שרוצה ליצור תמונה בחדר הסרט. הציעו דרך מותרת.",
+      "answer": "Put your phone away and draw a picture.",
+      "why": "ההצעה משלבת את הוראת אחסון הטלפון עם הרשות לצייר."
     },
     {
-      "prompt": "העמקה · איזו טעות בקריאה עלולה לגרום לפעולה אחרת?",
-      "answer": "האיסור נוגע למבזק. המילה may מתירה צילום.",
-      "why": "רמז לבדיקה: Exhibit entrance. Visitors may photograph the model, but keep the flash off."
+      "prompt": "העמקה · מדריך כתב שאסור לצלם בשום מקום. הפריכו זאת בדוגמה הכוללת את שני התנאים.",
+      "answer": "אפשר לצלם את הדגם מאחורי הקו הכחול כשהמבזק כבוי.",
+      "why": "המילים may take photos מעניקות רשות מוגבלת. דוגמה מותרת אחת מפריכה איסור גורף."
     }
   ],
   "en-entrance-archive": [
@@ -8835,24 +8835,24 @@
   ],
   "en-lost-bottle": [
     {
-      "prompt": "בסיס · החזרת בקבוק לבעלים — מהו החפץ שמחפשים?",
-      "answer": "בקבוק.",
-      "why": "רמז לבדיקה: My bottle looks silver in the photo. Check the lid: mine is square and the name is written underneath."
+      "prompt": "בסיס · ציירו את צורת המכסה המבוקש וסמנו היכן לחפש את השם.",
+      "answer": "מציירים ריבוע ומסמנים את תחתית הבקבוק מבחוץ.",
+      "why": "המילה square מתארת את המכסה והביטוי on the bottom ממקם את השם."
     },
     {
-      "prompt": "ביניים · אילו שני פרטים יחד יעזרו לזהות אותו?",
-      "answer": "מכסה מרובע ושם בצד התחתון.",
-      "why": "רמז לבדיקה: My bottle looks silver in the photo. Check the lid: mine is square and the name is written underneath."
+      "prompt": "ביניים · אילו שני בקבוקים נשארים אם בודקים רק את המכסה? מה פוסל את השלישי?",
+      "answer": "נשארים B ו־C. לבקבוק A מכסה עגול.",
+      "why": "מכסה מרובע הוא תנאי הכרחי, אך הוא משותף לשני בקבוקים."
     },
     {
-      "prompt": "יישום · נסחו שאלת זיהוי שהתשובה לה בטקסט, וענו עליה לפי התיאור.",
-      "answer": "What shape is the lid? Square.",
-      "why": "רמז לבדיקה: My bottle looks silver in the photo. Check the lid: mine is square and the name is written underneath."
+      "prompt": "יישום · כתבו לצוות באנגלית איזה בקבוק לבדוק ומדוע פסלתם את השני בעל אותו מכסה.",
+      "answer": "Check C. The name on B is on the side.",
+      "why": "רק בבקבוק C מתקיימים גם תנאי המכסה וגם תנאי מיקום השם."
     },
     {
-      "prompt": "העמקה · מה אפשר לשלול בעזרת התיאור?",
-      "answer": "אין להסתמך על מראה כסוף בתמונה בלבד.",
-      "why": "רמז לבדיקה: My bottle looks silver in the photo. Check the lid: mine is square and the name is written underneath."
+      "prompt": "העמקה · אם אי אפשר לראות את הכיתוב באף בקבוק, האם הצבע בתמונה מספיק להכרעה? נמקו.",
+      "answer": "לא. אין מידע על הצבע של כל אחד מהמועמדים.",
+      "why": "התמונה מתוארת בהודעת הבעלים בלבד. צריך להשוות את הכיתוב בפועל לפני מסירה."
     }
   ],
   "en-lost-sketch": [
@@ -8967,24 +8967,24 @@
   ],
   "en-orders-clip": [
     {
-      "prompt": "בסיס · הכנת קטע שמע להגשה — מה הפעולה הראשונה?",
-      "answer": "מאזינים לכל הקטע.",
-      "why": "רמז לבדיקה: Listen to the whole clip before cutting it. Save a copy after you choose the excerpt."
+      "prompt": "בסיס · מה שומעים במלואו ומה משמיעים פעמיים?",
+      "answer": "שומעים את הריאיון השלם ומשמיעים פעמיים את הקטע הקצר.",
+      "why": "whole מתאר את הריאיון ואילו twice מתייחס להשמעת הקטע."
     },
     {
-      "prompt": "ביניים · מה מבצעים אחריה?",
-      "answer": "בוחרים וגוזרים קטע ושומרים עותק אחרי הבחירה.",
-      "why": "רמז לבדיקה: Listen to the whole clip before cutting it. Save a copy after you choose the excerpt."
+      "prompt": "ביניים · סדרו את הכרטיסים לפי ההוראות. א – גזירת העותק, ב – שמירת עותק, ג – בחירת קטע.",
+      "answer": "ג, ב, א.",
+      "why": "הוראת השמירה באה אחרי הבחירה. חייב להיות עותק לפני שגוזרים ממנו."
     },
     {
-      "prompt": "יישום · אתרו מילת סדר או קשר זמן. הסבירו איזה חלק של ההוראה היא מחברת.",
-      "answer": "after מחבר את שמירת העותק לבחירה שכבר הושלמה.",
-      "why": "רמז לבדיקה: Listen to the whole clip before cutting it. Save a copy after you choose the excerpt."
+      "prompt": "יישום · הקטע כבר נחתך בעותק והושמע פעם אחת. כתבו באנגלית את שתי הפעולות הבאות.",
+      "answer": "Play the clip once more. Then send it to the radio team.",
+      "why": "השמעה נוספת משלימה שתיים. רק אחר כך מגיע שלב השליחה."
     },
     {
-      "prompt": "העמקה · מה עלול להשתבש אם הופכים את הסדר?",
-      "answer": "חיתוך מוקדם עלול להשמיט הקשר שטרם שמענו.",
-      "why": "רמז לבדיקה: Listen to the whole clip before cutting it. Save a copy after you choose the excerpt."
+      "prompt": "העמקה · עורך מציע לגזור תחילה את המקור ואז להעתיק. איזה מידע עלול ללכת לאיבוד? צטטו הוראה מגינה.",
+      "answer": "שאר הריאיון עלול להימחק. ההוראה היא Cut the copy only.",
+      "why": "העתקת גרסה מקוצרת לא תשיב משפט שהוסר. עותק מלא לפני הגזירה מגן על המקור."
     }
   ],
   "en-orders-revision": [
@@ -9099,24 +9099,24 @@
   ],
   "en-people-actors": [
     {
-      "prompt": "בסיס · מודעת חזרה לבמה — מי מקבל את ההודעה?",
-      "answer": "השחקנים.",
-      "why": "רמז לבדיקה: To the actors: meet at five. Crew members may finish the set earlier. התייחסו לפגישה."
+      "prompt": "בסיס · מי בונה את התפאורה ובאיזו שעה?",
+      "answer": "צוות הבמה בשעה ארבע.",
+      "why": "אחרי הפנייה Stage crew מופיעים זמן ההגעה ותכלית המפגש."
     },
     {
-      "prompt": "ביניים · מה מבקשים ממנו?",
-      "answer": "להיפגש בשעה חמש.",
-      "why": "רמז לבדיקה: To the actors: meet at five. Crew members may finish the set earlier. התייחסו לפגישה."
+      "prompt": "ביניים · למי מתייחסת המילה You בהוראה על הכלים? מצאו שני רמזים.",
+      "answer": "לצוות הבמה. הפנייה הקודמת היא לצוות והוא בונה את התפאורה.",
+      "why": "גם רצף המשפטים וגם הקשר בין כלי עבודה לבנייה תומכים בזיהוי."
     },
     {
-      "prompt": "יישום · המחיזו תשובה של הנמען באנגלית ובה הפעולה המתאימה.",
-      "answer": "We will meet at five, מתחייבים השחקנים.",
-      "why": "רמז לבדיקה: To the actors: meet at five. Crew members may finish the set earlier. התייחסו לפגישה."
+      "prompt": "יישום · שחקנית שואלת באנגלית מתי ואיפה עליה להיות בשני המפגשים. השיבו במשפט אחד.",
+      "answer": "Meet in the hall at five and be on stage at six.",
+      "why": "ההוראה הראשונה מיועדת לשחקנים והחזרה המשותפת נוגעת גם להם."
     },
     {
-      "prompt": "העמקה · איזו מילה או פנייה עזרה לכם לזהות את התפקיד?",
-      "answer": "To the actors מציין נמען; crew members מקבלים מידע אחר.",
-      "why": "רמז לבדיקה: To the actors: meet at five. Crew members may finish the set earlier. התייחסו לפגישה."
+      "prompt": "העמקה · שחקן טוען שגם המשפחות חייבות לעמוד על הבמה בשש בגלל המילה Everyone. מה מחליש את הפירוש?",
+      "answer": "המשפחות מגיעות רק בשבע. בשש הכוונה לשחקנים ולצוות הבמה.",
+      "why": "המשפט האחרון מצמצם את קבוצת הנמענים הסבירה של הוראת החזרה."
     }
   ],
   "en-people-representative": [
@@ -9231,24 +9231,24 @@
   ],
   "en-place-station": [
     {
-      "prompt": "בסיס · הנחיות לעמדת מפה — איזה חפץ מחפשים?",
-      "answer": "עמדת המפות.",
-      "why": "רמז לבדיקה: Find the map stand opposite the exit, just beyond the water fountain when you walk from the hall."
+      "prompt": "בסיס · מה פוגשים קודם ביציאה מהאולם, את המזרקה או את בית הקפה? העתיקו מילת סדר.",
+      "answer": "את בית הקפה. מילת הסדר היא then.",
+      "why": "המזרקה מוזכרת אחרי המילה המציינת את התחנה הבאה."
     },
     {
-      "prompt": "ביניים · היכן הוא ביחס לנקודת הייחוס?",
-      "answer": "מול היציאה, אחרי הברזייה לבאים מהאולם.",
-      "why": "רמז לבדיקה: Find the map stand opposite the exit, just beyond the water fountain when you walk from the hall."
+      "prompt": "ביניים · סמנו בשרטוט את הדוכן ואת היציאה משני צדי הדרך. איזה מהם מימין בהליכה מהאולם?",
+      "answer": "הדוכן מימין והיציאה מולו משמאל.",
+      "why": "on your right מציין את צד הדוכן. opposite מציין את היחס ליציאה."
     },
     {
-      "prompt": "יישום · חברו הוראת איתור קצרה באנגלית שמשמרת את היחס המרחבי.",
-      "answer": "Walk past the fountain and look opposite the exit.",
-      "why": "רמז לבדיקה: Find the map stand opposite the exit, just beyond the water fountain when you walk from the hall."
+      "prompt": "יישום · חבר עומד ליד המזרקה ופניו בכיוון ההליכה מהאולם. כתבו לו באנגלית איך להגיע לרציף.",
+      "answer": "Walk to the map stand. Turn left and go through the exit to Platform 2.",
+      "why": "הדוכן נמצא מעט אחרי המזרקה ומשמש נקודת ציון לפנייה."
     },
     {
-      "prompt": "העמקה · איזה מיקום דומה לכאורה יהיה שגוי?",
-      "answer": "עמדה לפני הברזייה מאותו כיוון אינה מתאימה.",
-      "why": "רמז לבדיקה: Find the map stand opposite the exit, just beyond the water fountain when you walk from the hall."
+      "prompt": "העמקה · עברתם את הדוכן בכמה צעדים והסתובבתם לכיוון האולם. באיזה צד יהיה הדוכן ומה יישאר מולו?",
+      "answer": "הדוכן יהיה משמאל והיציאה תישאר מולו.",
+      "why": "כיוון ההליכה התהפך ולכן ימין ושמאל התחלפו. המיקום של שני העצמים זה ביחס לזה נשמר."
     }
   ],
   "en-place-drawer": [
@@ -9363,24 +9363,24 @@
   ],
   "en-contrast-notebooks": [
     {
-      "prompt": "בסיס · השוואת מחברות לפרויקט — אילו שני דברים משווים?",
-      "answer": "מחברת הכיס ומחברת השולחן.",
-      "why": "רמז לבדיקה: Unlike the pocket notebook, the desk notebook opens flat. Both have the same number of pages."
+      "prompt": "בסיס · איזה נתון זהה בשתי המחברות? העתיקו את המילה המסמנת את הדמיון.",
+      "answer": "בשתיהן 80 עמודים. המילה היא Both.",
+      "why": "הנתון הראשון חל על שתי המחברות יחד."
     },
     {
-      "prompt": "ביניים · במה הם שונים לפי הטקסט?",
-      "answer": "מחברת השולחן נפתחת שטוחה והאחרת אינה נפתחת כך.",
-      "why": "רמז לבדיקה: Unlike the pocket notebook, the desk notebook opens flat. Both have the same number of pages."
+      "prompt": "ביניים · מי נפתחת לגמרי על השולחן? הסבירו איזה תפקיד יש למילה Unlike.",
+      "answer": "מחברת השולחן. המילה מסמנת ניגוד למחברת הכיס.",
+      "why": "שם המוצר הראשון במשפט הוא נקודת ההשוואה. התכונה מתארת את המוצר שאחרי הפסיק."
     },
     {
-      "prompt": "יישום · העבירו את ההשוואה לשתי עמודות ותנו לכל עמודה תכונה הנתמכת במקור.",
-      "answer": "מחברת כיס: אינה נפתחת שטוחה; מחברת שולחן: opens flat.",
-      "why": "רמז לבדיקה: Unlike the pocket notebook, the desk notebook opens flat. Both have the same number of pages."
+      "prompt": "יישום · יש לכם שמונה ליש״ט ואתם רוצים לשאת מחברת בכיס המעיל המתואר. איזו תקנו וכמה יישאר?",
+      "answer": "את מחברת הכיס. יישארו שתי ליש״ט.",
+      "why": "היא נכנסת לכיס ועולה שש ליש״ט. שמונה פחות שש שווה שתיים."
     },
     {
-      "prompt": "העמקה · איזו מסקנה אינה נתמכת בהשוואה?",
-      "answer": "אין בסיס לקביעה שיש בה יותר עמודים.",
-      "why": "רמז לבדיקה: Unlike the pocket notebook, the desk notebook opens flat. Both have the same number of pages."
+      "prompt": "העמקה · תלמידה רוצה גם פתיחה שטוחה וגם התאמה לכיס. האם העלאת התקציב לעשר ליש״ט תפתור את הבעיה?",
+      "answer": "לא. מחברת השולחן רחבה מדי ומחברת הכיס אינה נפתחת שטוח.",
+      "why": "התקציב החדש מאפשר לשלם על כל אחת בנפרד, אך אינו משנה את התכונות שלהן."
     }
   ],
   "en-contrast-accounts": [
@@ -9495,24 +9495,24 @@
   ],
   "en-choice-museum": [
     {
-      "prompt": "בסיס · בחירת סיור לקבוצה — מהם שני תנאי הבחירה?",
-      "answer": "פחות משעה וזמן לצייר.",
-      "why": "רמז לבדיקה: Choose a tour under one hour with time to sketch. Red Tour lasts 45 minutes with a drawing stop. Gold Tour lasts 50 minutes with no stops."
+      "prompt": "בסיס · מהם שני תנאי הקבוצה? מצאו במודעה מילה נוספת הקשורה לפעולה sketch.",
+      "answer": "פחות משעה וזמן לצייר. המילה הנוספת היא drawing.",
+      "why": "הבקשה והצעות הסיור משתמשות במילים שונות לתיאור אותה פעילות."
     },
     {
-      "prompt": "ביניים · איזו אפשרות מתאימה?",
-      "answer": "Red Tour.",
-      "why": "רמז לבדיקה: Choose a tour under one hour with time to sketch. Red Tour lasts 45 minutes with a drawing stop. Gold Tour lasts 50 minutes with no stops."
+      "prompt": "ביניים · איזה סיור נפסל רק בגלל משכו ואיזה רק בגלל היעדר עצירה?",
+      "answer": "הירוק נפסל בגלל הזמן והזהוב בגלל היעדר עצירה.",
+      "why": "שעה בדיוק אינה פחות משעה. חמישים דקות מתאימות, אך בסיור הזהוב אין עצירות."
     },
     {
-      "prompt": "יישום · שנו תנאי אחד כך שהאפשרות האחרת תתאים. ציינו איזה תנאי נשאר.",
-      "answer": "לוותר על עצירת הרישום ולהשאיר את מגבלת השעה.",
-      "why": "רמז לבדיקה: Choose a tour under one hour with time to sketch. Red Tour lasts 45 minutes with a drawing stop. Gold Tour lasts 50 minutes with no stops."
+      "prompt": "יישום · בחרו סיור מתאים וכתבו באנגלית המלצה הכוללת משך ופעילות.",
+      "answer": "Choose the Red Tour. It lasts 45 minutes and includes a drawing stop.",
+      "why": "רק הסיור האדום קצר משישים דקות וכולל עצירה לרישום."
     },
     {
-      "prompt": "העמקה · מדוע האפשרות האחרת נפסלת?",
-      "answer": "סיור Gold קצר מספיק אך אין בו עצירת רישום.",
-      "why": "רמז לבדיקה: Choose a tour under one hour with time to sketch. Red Tour lasts 45 minutes with a drawing stop. Gold Tour lasts 50 minutes with no stops."
+      "prompt": "העמקה · החליפו את מגבלת הזמן בביטוי no more than one hour. איזה סיור מצטרף ומדוע הזהוב עדיין בחוץ?",
+      "answer": "הירוק מצטרף לאדום כי כעת מותרת שעה בדיוק. בזהוב עדיין אין עצירה.",
+      "why": "שינוי הגבול מוסיף את הערך שישים ואינו מבטל את דרישת הציור."
     }
   ],
   "en-choice-placement": [
@@ -9627,24 +9627,24 @@
   ],
   "en-missing-poster": [
     {
-      "prompt": "בסיס · קול קורא לתערוכת כרזות — איזה פרט כבר ידוע?",
-      "answer": "מועד ההגשה יום שלישי ומותר כל נושא.",
-      "why": "רמז לבדיקה: Submit one poster by Tuesday. All themes are welcome. The printer needs the dimensions."
+      "prompt": "בסיס · מתי מוסרים את הכרזה ומתי היא תודפס?",
+      "answer": "מוסרים עד יום שלישי וההדפסה ביום שישי.",
+      "why": "by מציינת מועד אחרון למסירה. המשפט על הדפסה מתייחס ליום אחר."
     },
     {
-      "prompt": "ביניים · איזו שאלה נשארה פתוחה?",
-      "answer": "מה גודל הכרזה המבוקש?",
-      "why": "רמז לבדיקה: Submit one poster by Tuesday. All themes are welcome. The printer needs the dimensions."
+      "prompt": "ביניים · האם הנושא חסר בטעות? השוו בין בחירת הנושא לבין מיקום שם המועדון.",
+      "answer": "הנושא פתוח לבחירה. את שם המועדון חייבים למקם בתחתית.",
+      "why": "All themes are welcome מעניק חופש בבחירה אחת בלבד."
     },
     {
-      "prompt": "יישום · הוסיפו להודעה תשובה אפשרית באנגלית. סמנו בעל פה שמדובר בפרט שהמצאתם.",
-      "answer": "A4 is fine מציע גודל.",
-      "why": "רמז לבדיקה: Submit one poster by Tuesday. All themes are welcome. The printer needs the dimensions."
+      "prompt": "יישום · נסחו באנגלית שאלה למארגנים כדי לקבל את שני הנתונים שחסרים לבית הדפוס, כולל יחידה.",
+      "answer": "What width and height should the poster have in centimetres?",
+      "why": "הדרישה מציינת שני ממדים ויחידה, אך אין ערך מספרי לאף ממד."
     },
     {
-      "prompt": "העמקה · כתבו שאלה קצרה באנגלית שתברר את הפרט.",
-      "answer": "What size should the poster be?",
-      "why": "רמז לבדיקה: Submit one poster by Tuesday. All themes are welcome. The printer needs the dimensions."
+      "prompt": "העמקה · התקבלה תשובה שהכרזה ברוחב 40 ס״מ. תלמיד הסיק שגם גובהה 40 ס״מ. איזו הנחה הוסיף וכיצד תבדקו אותה?",
+      "answer": "הוא הניח שהכרזה ריבועית. נבקש אישור לגובה בסנטימטרים.",
+      "why": "רוחב אחד מתאים גם למלבנים בגבהים שונים. אין בהודעה דרישה לצורת ריבוע."
     }
   ],
   "en-missing-grant": [
@@ -9759,24 +9759,24 @@
   ],
   "en-time-train": [
     {
-      "prompt": "בסיס · עדכון נסיעה ברכבת — מה תוכנן בהתחלה?",
-      "answer": "יציאה בשעה 10:15.",
-      "why": "רמז לבדיקה: The 10:15 train will leave at 10:35. Platform 2 and the final stop remain the same."
+      "prompt": "בסיס · העתיקו את שעת היציאה החדשה ואת מספר הרציף. איזה פרט נשאר קבוע?",
+      "answer": "היציאה בשעה 10:35 מרציף 2. הרציף לא השתנה.",
+      "why": "המילה now מצביעה על העדכון, ואילו as usual מתייחס לרציף."
     },
     {
-      "prompt": "ביניים · מה השתנה?",
-      "answer": "היציאה נדחתה בעשרים דקות.",
-      "why": "רמז לבדיקה: The 10:15 train will leave at 10:35. Platform 2 and the final stop remain the same."
+      "prompt": "ביניים · מה משך האיחור ומה משך הנסיעה? הראו כיצד מצאתם כל אחד מהם.",
+      "answer": "האיחור עשרים דקות והנסיעה עשרים דקות.",
+      "why": "את האיחור מחשבים מההפרש בין 10:15 ל־10:35. משך הנסיעה כתוב במפורש."
     },
     {
-      "prompt": "יישום · כתבו פתק עדכון באנגלית עם הפרט החדש ועם פרט שנשמר.",
-      "answer": "The train leaves at 10:35 from Platform 2.",
-      "why": "רמז לבדיקה: The 10:15 train will leave at 10:35. Platform 2 and the final stop remain the same."
+      "prompt": "יישום · בהנחה שהרכבת תצא בזמן המעודכן, מתי תגיעו וכמה דקות יישארו עד יציאת הרכבת הבאה?",
+      "answer": "נגיע בשעה 10:55 ויישארו חמש דקות.",
+      "why": "מוסיפים עשרים דקות לשעת היציאה החדשה ומשווים לשעה 11:00."
     },
     {
-      "prompt": "העמקה · איזה פרט מהתכנון עדיין תקף?",
-      "answer": "הרציף והיעד האחרון נשארו כשהיו.",
-      "why": "רמז לבדיקה: The 10:15 train will leave at 10:35. Platform 2 and the final stop remain the same."
+      "prompt": "העמקה · האם תספיקו לעבור בין הרציפים לפי ההודעה? חשבו את שעת היציאה המוקדמת ביותר להמשך שתאפשר שבע דקות הליכה.",
+      "answer": "לא. שעת היציאה המוקדמת המתאימה היא 11:02.",
+      "why": "חסרות שתי דקות. שבע דקות אחרי 10:55 הן חמש דקות עד השעה העגולה ועוד שתיים."
     }
   ],
   "en-time-deadline": [
@@ -9891,24 +9891,24 @@
   ],
   "en-evidence-wildlife": [
     {
-      "prompt": "בסיס · הפרדה בין תצפית לניחוש באנגלית — מה אפשר לקבוע מתוך הטקסט?",
-      "answer": "נצפו שתי עקבות ליד המים.",
-      "why": "רמז לבדיקה: At dawn we saw two tracks beside the water. We did not see the animal that made them."
+      "prompt": "בסיס · איפה נמצאו העקבות ומה היה אורכה של כל עקבה?",
+      "answer": "בבוץ ליד הבריכה. אורך כל עקבה היה חמישה סנטימטרים.",
+      "why": "המילה Each מייחסת את המידה לכל עקבה בנפרד."
     },
     {
-      "prompt": "ביניים · אילו מילים הן הראיה שלכם?",
-      "answer": "we saw two tracks.",
-      "why": "רמז לבדיקה: At dawn we saw two tracks beside the water. We did not see the animal that made them."
+      "prompt": "ביניים · איזו מילה מסמנת שהשועל הוא השערה? העתיקו גם את המילים שמבהירות מה לא ראו.",
+      "answer": "המילה היא thinks והביטוי הוא saw no animal.",
+      "why": "היומן מייחס את הרעיון למאיה ומציין במפורש את גבול התצפית."
     },
     {
-      "prompt": "יישום · נסחו שאלה אחת באנגלית שהתשובה לה נמצאת במילים הנתונות.",
-      "answer": "How many tracks did we see? Two.",
-      "why": "רמז לבדיקה: At dawn we saw two tracks beside the water. We did not see the animal that made them."
+      "prompt": "יישום · כתבו באנגלית כיתוב לתמונה הכולל מקום ומספר בלי לזהות את בעל החיים.",
+      "answer": "Two tracks in the mud beside the pond.",
+      "why": "הכיתוב כולל רק את מה שתואר בתצפית, בלי לקבוע מין או כוונה."
     },
     {
-      "prompt": "העמקה · מה עדיין אי אפשר לדעת?",
-      "answer": "אין עדות ישירה לזהות החיה.",
-      "why": "רמז לבדיקה: At dawn we saw two tracks beside the water. We did not see the animal that made them."
+      "prompt": "העמקה · חבר טוען שהגשם מחק את העקבות. מה תומך בכך ואיזו תצפית חסרה כדי לחזק את הטענה?",
+      "answer": "ירד גשם לפני הביקור השני. חסר תיעוד של העקבות בזמן הגשם.",
+      "why": "סדר האירועים מתאים להשערה. תמונות רצופות היו מאפשרות לבדוק אם המים טשטשו את הסימנים או שמשהו אחר קרה."
     }
   ],
   "en-evidence-survey": [
