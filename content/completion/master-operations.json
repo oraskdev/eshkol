@@ -1,6 +1,6 @@
 {
   "specification": "Master Completion, Growth Intelligence & Autonomous Operations, sections 1–26",
-  "verifiedAt": "2026-12-29T04:03:43+00:00",
+  "verifiedAt": "2026-12-29T04:12:13+00:00",
   "verifiedRelease": "6e27af1bf92628f2dde944d5279fac5a1dc0c0e7",
   "worksheetsAutomation": "Automation_e58f29f628588191a7618304ed85e1d5",
   "growthAutomation": "Automation_129a876ce01081918ed3114a92204970",
@@ -183,12 +183,12 @@
       "target": 2496,
       "verifiedProductionCount": 2496,
       "remaining": 0,
-      "qualityVerification": "All 2,496 eligible cells and 624 unique URL unions passed. Verified 273 live source lessons. Keep 2,147 unsupported pairs in assessment.",
+      "qualityVerification": "Recounted 2,496 eligible difficulty cells and 624 URL unions. All passed, including the stricter same-grade lesson and distinct-prompt check. Verified 119 live unions at ten. Keep 2,147 pairs separate.",
       "dependencies": "age-matched-source-v1 production API",
       "status": "met",
-      "productionEvidence": "content/completion/worksheet-54877446-live.json",
+      "productionEvidence": "content/completion/worksheet-6e27af1b-live.json",
       "nextAction": "Recheck on release or eligibility changes. Keep unsupported pairs separate pending age-matched sources. Preserve PR 724.",
-      "lastCheckedAt": "2026-12-29T02:19:04+00:00",
+      "lastCheckedAt": "2026-12-29T04:12:13+00:00",
       "inventoryEvidence": "content/completion/worksheet-eligible-status.json",
       "preschoolAudit": {
         "thresholdChanges": [],
@@ -209,12 +209,12 @@
       "target": "Every printable receives a usable preview, tasks and verified solutions",
       "verifiedProductionCount": null,
       "remaining": "Open until item-level acceptance",
-      "qualityVerification": "Reviewed forty answers over four levels. Every eligible cell now has at least ten distinct prompts on static worksheets linked to age-matched lessons. Of the 34 other links to review, 27 have disjoint bands and seven have partial overlap.",
+      "qualityVerification": "34 links remain for editorial age review, with 27 disjoint and 7 partial overlaps. Excluding mismatched grades leaves every eligible cell at ten or higher.",
       "dependencies": "Protected QA sessions and print receipts",
       "status": "in_progress",
-      "productionEvidence": "content/completion/worksheet-54877446-live.json",
+      "productionEvidence": "content/completion/worksheet-6e27af1b-live.json",
       "nextAction": "Review Grade 10 English reading links next. Retain supported exact-age assignments.",
-      "lastCheckedAt": "2026-12-29T02:19:04+00:00"
+      "lastCheckedAt": "2026-12-29T04:12:13+00:00"
     },
     {
       "section": "12",
@@ -222,12 +222,12 @@
       "target": "Mark, domain, QR and legibility across every export type",
       "verifiedProductionCount": null,
       "remaining": "Open until item-level acceptance",
-      "qualityVerification": "Verified all 13,158 static local PDF footers and 6,579 preview codes. Ten public worksheet previews matched the build. Production guest gates checked. Authenticated production downloads remain unverified.",
+      "qualityVerification": "Ten live previews matched regenerated originals. Checked signed local access and 20 QR footers. Prior full static print audit remains linked. Live guests denied. Privileged live downloads and physical printing unverified.",
       "dependencies": "Per-file PDF and decoded QR evidence",
       "status": "in_progress",
-      "productionEvidence": "content/completion/worksheet-54877446-live.json",
+      "productionEvidence": "content/completion/worksheet-6e27af1b-live.json",
       "nextAction": "Complete remaining signed export and assistive technology checks. Physical printing unverified.",
-      "lastCheckedAt": "2026-12-29T02:19:04+00:00"
+      "lastCheckedAt": "2026-12-29T04:12:13+00:00"
     },
     {
       "section": "13",
@@ -520,12 +520,12 @@
       "target": 5000,
       "verifiedProductionCount": 7081,
       "remaining": 0,
-      "qualityVerification": "Current public totals after revising ten English reading worksheets and adding one lesson. No new worksheet URLs.",
+      "qualityVerification": "7,081 standalone URLs matched the production worksheet sitemap. No additions or removals.",
       "dependencies": "Verified educational resources",
       "status": "met",
-      "productionEvidence": "content/completion/worksheet-54877446-live.json",
+      "productionEvidence": "content/completion/worksheet-6e27af1b-live.json",
       "nextAction": "Verify current production and complete remaining educational scope",
-      "lastCheckedAt": "2026-12-29T02:19:04+00:00"
+      "lastCheckedAt": "2026-12-29T04:12:13+00:00"
     },
     "toolsAndGames": {
       "target": 300,
@@ -4175,15 +4175,15 @@
     "pendingInspectionFile": "content/completion/credential-lab-dec27-live.json#activeInspectionPaths"
   },
   "worksheetReleaseRecheck": {
-    "checkedAt": "2026-12-29T02:19:04+00:00",
-    "release": "54877446d2b07d5d67c893c64d1eb657b7ecd638",
-    "report": "docs/KitaAlef-ENGLISH-READING-2026-12-29.md",
-    "evidence": "content/completion/worksheet-54877446-live.json",
+    "checkedAt": "2026-12-29T04:12:13+00:00",
+    "release": "6e27af1bf92628f2dde944d5279fac5a1dc0c0e7",
+    "report": "docs/KitaAlef-WORKSHEET-RECHECK-2026-12-29.md",
+    "evidence": "content/completion/worksheet-6e27af1b-live.json",
     "eligibleCells": 2496,
     "belowMinimum": 0,
     "verifiedUnions": 624,
     "reviewOnlyCount": 2147,
-    "pendingInspectionFile": "content/completion/worksheet-54877446-live.json#activeInspectionPaths",
+    "pendingInspectionFile": "content/completion/worksheet-6e27af1b-live.json#activeInspectionPaths",
     "pendingCount": 2414,
     "pendingPullRequest": 724,
     "cellsAtMinimum": 1064,
