@@ -1,5 +1,7 @@
 # Worksheet UX and curriculum correction — integrated with latest preview implementation
 
+[December 29 · Grades 10–12 English reading and worksheet coverage](KitaAlef-HIGH-SCHOOL-READING-2026-12-29.md) · [Live checks](../content/completion/worksheet-27616221-live.json)
+
 [December 29 · Grade 10 English review and worksheet counts](KitaAlef-WORKSHEET-ENGLISH-10-2026-12-29.md) · [Live evidence](../content/completion/worksheet-920f25f2-live.json)
 
 [December 29 · Worksheet coverage and language breakdown](KitaAlef-WORKSHEET-LANGUAGES-2026-12-29.md) · [Live evidence](../content/completion/worksheet-f2252956-live.json)
