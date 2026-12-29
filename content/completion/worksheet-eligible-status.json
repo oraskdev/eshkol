@@ -1,9 +1,9 @@
 {
-  "checkedUTC": "2026-12-29T19:56:40.629081+00:00",
+  "checkedUTC": "2026-12-29T22:54:37.630367+00:00",
   "origin": "https://kitaalef.com",
   "policy": "age-matched-source-v1",
   "target": 10,
-  "uniqueWorksheets": 7081,
+  "uniqueWorksheets": 7088,
   "total": 2520,
   "passed": 2520,
   "below": 0,
@@ -1070,25 +1070,25 @@
       "א",
       "מדעים",
       "בסיס",
-      12
+      19
     ],
     [
       "א",
       "מדעים",
       "ביניים",
-      12
+      19
     ],
     [
       "א",
       "מדעים",
       "יישום",
-      12
+      19
     ],
     [
       "א",
       "מדעים",
       "העמקה",
-      12
+      19
     ],
     [
       "א",
@@ -16044,7 +16044,7 @@
     [
       "א",
       "מדעים",
-      12
+      19
     ],
     [
       "א",
@@ -21329,7 +21329,7 @@
       "תנ״ך וקריאה צמודה"
     ]
   },
-  "release": "b6c619d3da2c12d8f376f23ed34c33ca6abdac07",
+  "release": "6eeec2b9ce57ad11aaedb6234b5bd71ed14ad044",
   "missingLevelPlacements": 0,
   "reviewOnlyCount": 2141
 }
