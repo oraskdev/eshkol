@@ -1,5 +1,7 @@
 # KitaAlef · Production, content and SEO acceptance
 
+[December 29 · Worksheet coverage after the account and News releases](KitaAlef-WORKSHEET-RECHECK-2026-12-29.md) · [Live evidence](../content/completion/worksheet-6e27af1b-live.json)
+
 [December 29 · Reverse percentages and catalog submission status](KitaAlef-ORIGINAL-PRICE-2026-12-29.md) · [Live checks](../content/completion/original-price-dec29-live.json)
 
 [December 29 · Grades 7–9 · Reading English notices](KitaAlef-ENGLISH-READING-2026-12-29.md) · [Live checks](../content/completion/worksheet-54877446-live.json)
