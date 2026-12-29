@@ -1,5 +1,7 @@
 # KitaAlef Growth Intelligence — implementation and acceptance
 
+[December 29 · High school English notices and catalog acknowledgements](KitaAlef-NOTICE-INFERENCE-2026-12-29.md) · [Live checks](../content/completion/notice-inference-dec29-live.json)
+
 [December 29 · News activities by skill and receipts by language](KitaAlef-NEWS-SKILLS-2026-12-29.md) · [Live checks](../content/completion/news-skills-dec29-live.json)
 
 [December 29 · Headline practice and classroom search](KitaAlef-HEADLINES-2026-12-29.md) · [Live checks](../content/completion/headlines-dec29-live.json)
