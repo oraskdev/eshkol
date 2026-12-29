@@ -1,0 +1,15 @@
+.lab { margin-block: 1.5rem; padding: clamp(.65rem, 2vw, 1.2rem); background: #eef6fa; border: 1px solid #a2c3d2; border-radius: 1.2rem; color: #163451; }
+.lab :is(h2,h3,p) { margin-block: .55rem; color: inherit; }
+.choices, .grid { display: flex; gap: .6rem; flex-wrap: wrap; }
+.choices button { flex: 1 1 4rem; background: white; color: #114762; border: 2px solid #175771; border-radius: .7rem; min-height: 48px; font: inherit; font-weight: bold; cursor: pointer; }
+.choices button[aria-pressed=true] { color: white; background: #114762; box-shadow: inset 0 -4px #70d7bc; }
+.lab :is(button,a) { scroll-margin-block: 9rem; }
+.lab :focus-visible { outline: 3px solid #98340a; outline-offset: 3px; }
+.panel { flex: 1 1 17rem; min-width: 0; border-radius: .8rem; background: white; padding: .7rem; }
+.panel h3 { font-size: 1.05rem; }
+.panel ol { display: grid; list-style: none; grid-auto-flow: column; grid-auto-columns: 1fr; padding: 0; margin: .7rem 0; text-align: center; }
+.panel li { padding: 0; margin: 0; font-variant-numeric: tabular-nums; }
+.panel mark { display: block; border-radius: .45rem; background: #ffefbc; color: #583b00; outline: 2px solid #895500; outline-offset: -2px; font-weight: bold; }
+.panel bdi { display: inline-block; }
+.lab a { display: block; padding-block: .6rem; text-decoration: underline; color: #104d7b; }
+@media print { .lab { display: none; } }
