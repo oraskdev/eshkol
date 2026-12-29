@@ -1,0 +1,8 @@
+.options { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 8.5rem), 1fr)); gap: .5rem; min-width: 0; margin: 1rem 0; padding: 0; border: none; }
+.options legend { margin-bottom: .45rem; font-weight: 700; max-width: 100%; }
+.options.options label { justify-content: center; padding: .5rem; border-radius: .55rem; border: 1px solid #54728c; min-height: 44px; background: white; cursor: pointer; }
+.options label:has(:checked) { background: #d7f3ea; box-shadow: inset 0 0 0 2px #00675f; }
+.options input { width: 1.2rem; height: 1.2rem; accent-color: #00675f; margin: 0; }
+@media print {
+  .options { grid-template-columns: repeat(4, 1fr); break-inside: avoid; }
+}

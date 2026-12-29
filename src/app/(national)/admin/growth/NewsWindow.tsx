@@ -209,11 +209,18 @@ async function currentNewsReceipts() {
 
 export function CatalogSubmissions({ rows }: { rows: ReturnType<typeof newsReceipts>["catalogs"] | null }) {
   if (!rows) return <p role="status">נתוני המסירה של עמודי החדשות אינם זמינים כרגע.</p>;
+  const current = rows.map(row => ({
+    ...row,
+    ack: row.date && row.ack && row.ack.time >= row.date ? row.ack : null,
+  }));
+  const accepted = current.filter(row => row.ack?.status === 200).length;
+  const pending = current.filter(row => row.ack?.status === 202).length;
   return <details className="daily-editions">
-    <summary>מסירת עמודי החדשות ל־IndexNow · אישורי קבלה {rows.filter(r => r.ack).length} מתוך {rows.length}</summary>
+    <summary>מסירת עמודי החדשות ל־IndexNow · התקבלו {accepted} מתוך {current.length}</summary>
+    <p>ממתינים לאימות מפתח {pending} · ללא אישור עדכני {current.length - accepted - pending}</p>
     <p>לכל שפה מוצגת התשובה שהתקבלה עבור תאריך העדכון ורשימת הפעילויות הנוכחית בעמוד החדשות. גם לאחר קבלת הבקשה יש לבדוק בנפרד אם העמוד מופיע בתוצאות החיפוש.</p>
     <ul className="growth-bars weekly-languages">
-      {rows.map(({locale, path, date, ack}) => <li key={locale}>
+      {current.map(({locale, path, date, ack}) => <li key={locale}>
         <div>
           <a href={path} hrefLang={locale}><bdi lang={locale}>{LOCALE_NAMES[locale]}</bdi></a>
           {date && <time dateTime={date} dir="ltr">{date}</time>}

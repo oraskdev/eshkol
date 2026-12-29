@@ -1,3 +1,4 @@
+import { OriginalPrice } from "./OriginalPrice";
 import { CampusLab } from "./CampusLab";
 import { ExposureLab } from "./ExposureLab";
 import { ForecastLab } from "./ForecastLab";
@@ -224,6 +225,7 @@ export async function Story({
           </section>
         ))}
         {channel === "news" && slug === "boise-music-tour-budget" && <TourBudget locale={t.locale} />}
+        {channel === "news" && slug === "hechinger-school-insurance-percent" && editionsFor(original) && <OriginalPrice locale={t.locale} />}
         {channel === "news" && slug === "hechinger-institution-campus-count" && editionsFor(original) && <CampusLab locale={t.locale} />}
         {channel === "news" && slug === "colby-photography-exposure-time" && editionsFor(original) && <ExposureLab locale={t.locale} />}
         {channel === "news" && slug === "exeter-contrail-prediction" && editionsFor(original) && <ForecastLab locale={t.locale} />}

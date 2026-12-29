@@ -1,3 +1,4 @@
+import { verifyOriginalPrice } from "./original-price.mjs";
 import { verifyCampus } from "./campus.mjs";
 import { verifyExposure } from "./exposure.mjs";
 import { verifyForecast } from "./forecast.mjs";
@@ -241,6 +242,7 @@ try {
   await verifyMinuteLab(browser, base);
   await verifyPlantingMap(browser, base, db);
   await verifyCampus(browser, base, db);
+  await verifyOriginalPrice(browser, base, db);
   await verifyExposure(browser, base, db);
   await verifyForecast(browser, base, db);
   await verifyEnergyShift(browser, base, db);

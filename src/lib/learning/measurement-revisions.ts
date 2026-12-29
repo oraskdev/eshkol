@@ -254,11 +254,11 @@ const recorded: Record<string, string> = {
   "/learn/linear-search-worst-case": "2026-12-17",
   "/learn/binary-search-interval": "2026-12-17",
   "/about": "2026-12-29",
-  // The four catalogs now link to the campus closure exercise.
-  "/news": "2026-12-28T07:45:46.000Z",
-  "/ar/news": "2026-12-28T07:45:46.000Z",
-  "/ru/news": "2026-12-28T07:45:46.000Z",
-  "/en/news": "2026-12-28T07:45:46.000Z",
+  // The four catalogs now link to the original price exercise.
+  "/news": "2026-12-29T02:49:08.847Z",
+  "/ar/news": "2026-12-29T02:49:08.847Z",
+  "/ru/news": "2026-12-29T02:49:08.847Z",
+  "/en/news": "2026-12-29T02:49:08.847Z",
   "/news/editorial": "2026-12-14",
   // First published in 8e2e54f on 14 December, including the translated editions.
   "/ar/stock-market-for-kids": "2026-12-14",

@@ -33,6 +33,7 @@ export function newsCopy<T extends Original>(row:T, locale:Locale): T | null {
 }
 // Shared artwork and classroom activities change all four pages.
 const sharedRevisions: Readonly<Record<string, string>> = {
+  "hechinger-school-insurance-percent": "2026-12-29T02:49:08.847Z",
   "hechinger-institution-campus-count": "2026-12-28T07:45:46.000Z",
   "colby-photography-exposure-time": "2026-12-28T05:43:38.000Z",
   "exeter-contrail-prediction": "2026-12-28T01:48:39.000Z",
