@@ -19,6 +19,7 @@ import { PairLab } from "./PairLab";
 import { EqualRows } from "./EqualRows";
 import { JumpLine } from "./JumpLine";
 import { PracticeList } from "./PracticeList";
+import { TreeDiary } from "./TreeDiary";
 import { MedianLab } from "./MedianLab";
 import { LoopTrace } from "./LoopTrace";
 import { FairBudget } from "./FairBudget";
@@ -130,7 +131,7 @@ export default async function ResourcePage({ params }: Props) {
   const neighbours = lessonNeighbours(r, allResources());
   const rounds = russianPlay[r.slug];
   const earlyMathSource = rounds && findTeachingSource(r.slug);
-  const lessonSource = ["english-notice-inference", "class-fair-budget", "loop-counter-and-value", "replace-or-add-median"].includes(r.slug) ? findTeachingSource(r.slug) : earlyMathSource;
+  const lessonSource = ["english-notice-inference", "class-fair-budget", "loop-counter-and-value", "replace-or-add-median", "tree-season-clues"].includes(r.slug) ? findTeachingSource(r.slug) : earlyMathSource;
   const relatedSheets = allWorksheets().filter((w) => w.topic === r.slug);
   const ratings = await prisma.learningItem.aggregate({
     where: { slug: r.slug, rating: { not: null } },
@@ -300,6 +301,8 @@ export default async function ResourcePage({ params }: Props) {
             {t("דירוג הקוראים")} · {ratings._avg.rating?.toFixed(1)} {t("מתוך 5")} ({ratings._count.rating})
           </p>
         )}
+        {r.slug === "tree-season-clues" && <TreeDiary />}
+        {r.slug === "plant-roots-hold-and-drink" && <p><Link href="/learn/tree-season-clues">עץ נשיר או ירוק עד? השוו את העלים בעונות השנה</Link></p>}
         {r.slug === "replace-or-add-median" && <MedianLab />}
         {r.slug === "mean-vs-median-skew" && <p><Link href="/learn/replace-or-add-median">מה קורה לחציון כשמוסיפים מדידה במקום לתקן אותה?</Link></p>}
         {r.slug === "loop-counter-and-value" && <LoopTrace />}

@@ -16,7 +16,9 @@ import { requireZone } from "@/lib/auth/session";
 import { prisma } from "@/lib/db";
 import { nationalTraffic, nationalPresence } from "@/lib/growth/national-traffic";
 import { allResources, labels, type Action } from "@/lib/learning/catalog";
-import { allWorksheets } from "@/lib/learning/worksheet-catalog";
+import { hebrewCoverage } from "@/lib/growth/hebrew-coverage";
+import { HebrewCoverage } from "./HebrewCoverage";
+import { allWorksheets, worksheets } from "@/lib/learning/worksheet-catalog";
 import { worksheetEntries, worksheetSourcesForBand, matchWorksheet, worksheetOptions } from "@/lib/learning/worksheet-filters";
 import { grades } from "@/lib/learning/search";
 import { LiveRefresh } from "@/app/admin/visitors/LiveRefresh";
@@ -74,6 +76,7 @@ function Rows({rows}: {rows: {name:string; count:number}[]}) {
   return <ul className="growth-bars">{rows.map(r=><li key={r.name}><div><span dir="auto">{r.name}</span><b>{fmt(r.count)}</b></div><div className="growth-bar"><i style={{width:100*r.count/max+"%"}}/></div></li>)}</ul>;
 }
 function coverage() {
+  const hebrew = hebrewCoverage(worksheets);
   const lessons=allResources(), entries=worksheetEntries(undefined,lessons);
   const options=worksheetOptions(entries);
   const cohorts=[...new Set([...grades,...options.bands.filter(b=>b.startsWith("גן ")||b==="אקדמיה")])];
@@ -83,6 +86,7 @@ function coverage() {
   for(const row of entries) for(const {band,subjects} of eligible){
     if(!matchWorksheet(row,{band})) continue;
     for(const subject of row.subjects) if(subjects.includes(subject)) for(const level of row.levels){
+      hebrew.record(row,band,subject,level);
       const k=key(band,subject,level);
       if(!counts.has(k)) counts.set(k,new Set());
       counts.get(k)!.add(row.slug);
@@ -92,7 +96,7 @@ function coverage() {
   const rows=eligible.map(({band})=>{const all=cells.filter(c=>c.band===band);return {band,total:all.length,passed:all.filter(c=>c.count>=10).length};});
   const core=/^(חשבון|מתמטיקה|עברית|אנגלית|מדעים|מוכנות לקריאה|מוטוריקה עדינה)$/u;
   const missing=cells.filter(c=>c.count<10).sort((a,b)=>Number(core.test(b.subject))-Number(core.test(a.subject))||a.count-b.count||a.band.localeCompare(b.band,"he")).slice(0,12);
-  return {total:cells.length,passed:cells.filter(c=>c.count>=10).length,rows,missing};
+  return {hebrew:hebrew.summarize(cells),total:cells.length,passed:cells.filter(c=>c.count>=10).length,rows,missing};
 }
 
 export default async function GrowthPage({searchParams}:{searchParams:Promise<GrowthSelection>}) {
@@ -209,7 +213,8 @@ export default async function GrowthPage({searchParams}:{searchParams:Promise<Gr
       <div className="growth-bar"><i style={{width:cov.total?100*cov.passed/cov.total+"%":"0%"}}/></div>
       <p className="growth-muted">מבוסס על מיפוי גיל ומקור לימודי. לא כולל נושאים שלא מופו; אינו מדד ביקוש או אישור משרד החינוך.</p>
       <div className="growth-table"><table><thead><tr><th>שכבה</th><th>הושלמו</th><th>חסרים</th><th>כיסוי</th></tr></thead><tbody>{cov.rows.map(r=><tr key={r.band}><td>{r.band}</td><td>{fmt(r.passed)} / {fmt(r.total)}</td><td>{fmt(r.total-r.passed)}</td><td>{rate(r.passed,r.total)}</td></tr>)}</tbody></table></div>
-      <h3>הזדמנויות תוכן — עדיפות ראשונית למקצועות הליבה</h3><div className="growth-table"><table><thead><tr><th>גיל</th><th>מקצוע</th><th>רמה</th><th>דפים קיימים</th><th>השלמה</th></tr></thead><tbody>{cov.missing.map(c=><tr key={JSON.stringify([c.band,c.subject,c.level])}><td>{c.band}</td><td>{c.subject}</td><td>{c.level}</td><td>{c.count}</td><td><Link prefetch={false} href={"/worksheets?"+new URLSearchParams({band:c.band,subject:c.subject,level:c.level}).toString()}>חסרים {10-c.count} ←</Link></td></tr>)}</tbody></table></div>
+      {cov.missing.length > 0 && <><h3>הזדמנויות תוכן — עדיפות ראשונית למקצועות הליבה</h3><div className="growth-table"><table><thead><tr><th>גיל</th><th>מקצוע</th><th>רמה</th><th>דפים קיימים</th><th>השלמה</th></tr></thead><tbody>{cov.missing.map(c=><tr key={JSON.stringify([c.band,c.subject,c.level])}><td>{c.band}</td><td>{c.subject}</td><td>{c.level}</td><td>{c.count}</td><td><Link prefetch={false} href={"/worksheets?"+new URLSearchParams({band:c.band,subject:c.subject,level:c.level}).toString()}>חסרים {10-c.count} ←</Link></td></tr>)}</tbody></table></div></>}
+      <HebrewCoverage summary={cov.hebrew}/>
     </Panel></div>
     <Panel id="cost" title="עלויות ותפעול"><div className="growth-mini-metrics"><Metric label="הוצאות עריכה החודש" value={"$"+((spend._sum.billedMicros??0)/1e6).toFixed(2)} hint="ספר חיובים פנימי, UTC; לא חשבונית ספק"/><Metric label="חיובים שמורים שטרם נסגרו" value={"$"+((reserve._sum.reservedMicros??0)/1e6).toFixed(2)} hint="התחייבויות AI בעריכה בלבד"/></div><p className="growth-muted">לא כולל תשתית, חדשות ממקורות בתשלום או חיובי AI אחרים שאינם בספר העריכה.</p></Panel>
     <AnalyticsComparison period={period} counts={traffic.byDay}/>
