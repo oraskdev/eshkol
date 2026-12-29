@@ -1,5 +1,7 @@
 # KitaAlef · Production, content and SEO acceptance
 
+[December 29 · Adding or replacing a measurement and comparing inspection results](KitaAlef-MEDIAN-LAB-2026-12-29.md) · [Live checks](../content/completion/median-lab-dec29-live.json)
+
 [December 29 · Grade 4 financial literacy and worksheet gaps](KitaAlef-GRADE4-BUDGET-2026-12-29.md) · [Live checks](../content/completion/worksheet-b535c650-live.json)
 
 [December 29 · Tracing loops and comparing search coverage by section](KitaAlef-LOOP-TRACE-2026-12-29.md) · [Live checks](../content/completion/loop-trace-dec29-live.json)
