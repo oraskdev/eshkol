@@ -26,7 +26,9 @@ export async function generateMetadata({ params }: Props) {
   return publicMetadata(
     path,
     `${heading} להדפסה – חינם, עם פתרונות | KitaAlef`,
-    `${sheets.length} ${heading} להדפסה. כל דף בארבע רמות קושי, מבסיסי ועד העמקה, עם פתרונות מלאים להורה ולמורה. חינם, מוכן ל-PDF.`,
+    path === "/worksheets/grades/1/science"
+      ? `${sheets.length} ${heading} להדפסה. חוקרים שורשים, ממיינים עלים ומשווים עצים בעונות השנה. ארבע רמות בכל דף, עם תצוגה מקדימה ופתרונות להורים ולמורים.`
+      : `${sheets.length} ${heading} להדפסה. כל דף בארבע רמות קושי, מבסיסי ועד העמקה, עם פתרונות מלאים להורה ולמורה. חינם, מוכן ל-PDF.`,
   );
 }
 
@@ -48,6 +50,21 @@ export default async function Page({ params }: Props) {
             ולהתקדם, או לתת לכל ילד את הרמה המתאימה לו. לכל דף יש פתרונות מלאים, תצוגה מקדימה והורדה כ-PDF.
           </p>
         </header>
+        {path === "/worksheets/grades/1/science" && (
+          <section aria-labelledby="plant-activities">
+            <h2 id="plant-activities">מה אפשר לגלות על עץ אחד?</h2>
+            <p>
+              התחילו במפת העץ וציירו את הגזע והענפים. אחר כך פתחו את{" "}
+              <Link href="/learn/tree-season-clues">יומן העצים המצויר</Link>{" "}
+              ושאלו מה השתנה בין הקיץ לחורף. אם אין ציור של החורף, האם אפשר לדעת מה קרה לעלים?
+            </p>
+            <p>
+              לתרגול בבית בחרו עץ שרואים מהחלון. ציירו אותו היום, כתבו תאריך וחזרו לאותו חלון בעונה אחרת.
+              לסיום בדקו <Link href="/learn/plant-roots-hold-and-drink">מה עושים השורשים מתחת לאדמה</Link>.
+              אפשר להקריא את ההוראות ולתת לילדים לענות בציור או בעל פה.
+            </p>
+          </section>
+        )}
         <div className="resource-grid">
           {sheets.slice(0, 60).map((w) => (
             <Link key={w.slug} href={"/worksheets/" + w.slug} lang={w.lang}>
