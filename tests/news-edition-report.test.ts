@@ -790,6 +790,7 @@ it("counts current HTTP 200 catalog receipts separately from pending and stale r
   const report = renderToStaticMarkup(createElement(CatalogSubmissions, {rows}));
   expect(report).toContain("התקבלו 1 מתוך 4");
   expect(report).toContain("ממתינים לאימות מפתח 1 · ללא אישור עדכני 2");
-  expect(report.match(/אין אישור שמור/g)).toHaveLength(2);
-  expect(report).not.toContain(stale);
+  expect(report.match(/אין אישור שמור/g)).toHaveLength(1);
+  expect(report).toContain("האישור השמור התקבל לפני העדכון");
+  expect(report).toContain('dateTime="' + stale + '"');
 });

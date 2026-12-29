@@ -43,7 +43,13 @@ export function newsReceipts(reason: string | null) {
   for (const item of items) {
     const match = /^(r:[a-f0-9]{12}):(200|202):(\d{4}-\d\d-\d\dT\d\d:\d\d:\d\d\.\d{3}Z)$/.exec(item);
     if (match && Number.isFinite(Date.parse(match[3]))) {
-      receipts.set(match[1], {status:Number(match[2]), time:match[3]});
+      const [, marker, code, time] = match;
+      // Reject calendar overflow and pick the latest response even after a ledger merge.
+      if (new Date(time).toISOString() !== time) continue;
+      const previous = receipts.get(marker);
+      if (!previous || previous.time < time || (previous.time === time && code === "200")) {
+        receipts.set(marker, { status: Number(code), time });
+      }
     }
   }
   const sent = new Set(items);
