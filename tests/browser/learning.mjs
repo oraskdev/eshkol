@@ -1,3 +1,4 @@
+import { verifyNoticeFocus } from "./notice-focus.mjs";
 import { verifyNewsHeadlines } from "./news-headlines.mjs";
 import { verifyOriginalPrice } from "./original-price.mjs";
 import { verifyCampus } from "./campus.mjs";
@@ -228,6 +229,7 @@ try {
   await verifyFractionStrips(browser, base);
   await verifyDecimalGrids(browser, base);
   await verifyDivisionLab(browser, base);
+  await verifyNoticeFocus(browser, base);
   await verifyRatioLab(browser, base);
   await verifyBinarySwitches(browser, base);
   await verifySortingPredictions(browser, base);
