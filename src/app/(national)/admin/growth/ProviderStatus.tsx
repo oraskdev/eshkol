@@ -7,8 +7,9 @@ const when = (d: Date | null | undefined) =>
 /** Private operations status of the paid AI authoring pipeline (super admin only, never public). */
 export async function ProviderStatus() {
   const dayAgo = new Date(Date.now() - 86_400_000);
-  const [circuit, lastOk, results, drafts] = await Promise.all([
+  const [circuit, xai, lastOk, results, drafts] = await Promise.all([
     prisma.providerCircuit.findUnique({ where: { provider: "openai" } }),
+    prisma.providerCircuit.findUnique({ where: { provider: "xai-text" } }),
     prisma.editorialCharge.findFirst({ where: { result: "METERED" }, orderBy: { createdAt: "desc" }, select: { createdAt: true, task: true, model: true } }),
     prisma.editorialCharge.groupBy({ by: ["result"], where: { createdAt: { gte: dayAgo } }, _count: { _all: true } }),
     prisma.editorialLearningDraft.count(),
@@ -16,6 +17,8 @@ export async function ProviderStatus() {
   const open = circuit?.state === "open";
   const category = (circuit?.category ?? null) as FailureCategory | null;
   const needsOwner = open && category ? NEEDS_OWNER.includes(category) : false;
+  const xaiCategory = xai?.state === "open" ? ((xai.category ?? null) as FailureCategory | null) : null;
+  const backup = !!process.env.XAI_API_KEY;
   return (
     <section id="ai-provider" className="growth-panel">
       <h2>ניהול אוטומציה — כתיבת תוכן בעזרת AI</h2>
@@ -35,6 +38,11 @@ export async function ProviderStatus() {
           <strong>{when(circuit?.lastSuccessAt)}</strong>
         </div>
         <div className="growth-metric">
+          <span>גיבוי לחדשות ב־xAI</span>
+          <strong>{!backup ? "אין מפתח" : xaiCategory ? (NEEDS_OWNER.includes(xaiCategory) ? "מושהה — נדרשת פעולה" : "מושהה זמנית") : "מוכן"}</strong>
+          <small>{backup && xaiCategory ? CATEGORY_HE[xaiCategory] : "החדשות עוברות אליו כשאין אשראי ב־OpenAI. שאר התכנים לא."}</small>
+        </div>
+        <div className="growth-metric">
           <span>מועד פתיחת הבקשה האחרונה שנמדדה (כל הספקים)</span>
           <strong>{when(lastOk?.createdAt)}</strong>
           <small>{lastOk ? <><bdi>{lastOk.model}</bdi> · <bdi>{lastOk.task}</bdi></> : "אין רישום"}</small>
@@ -47,7 +55,7 @@ export async function ProviderStatus() {
       </div>
       {open && circuit?.code && <p className="growth-muted">קוד מהספק: <code dir="ltr">{circuit.code}</code></p>}
       {needsOwner && category === "quota" && (
-        <p role="status"><b>מה צריך לעשות:</b> לטעון אשראי בחשבון OpenAI של הארגון (Settings → Billing). אין צורך לשנות דבר באתר — הכתיבה תתחדש מעצמה בבדיקה הבאה שתצליח.</p>
+        <p role="status"><b>מה צריך לעשות:</b> לטעון אשראי בחשבון OpenAI (Settings → Billing), או בחשבון xAI (console.x.ai → Billing) אם רוצים שרק החדשות ימשיכו. מספיק אחד מהם. אין צורך לשנות דבר באתר — הכתיבה תתחדש מעצמה בבדיקה הבאה שתצליח.</p>
       )}
       {needsOwner && category === "auth" && <p role="status"><b>מה צריך לעשות:</b> להחליף את מפתח ה-API במשתני הסביבה של השרת.</p>}
       <h3>רישומי הבקשות מכלל הספקים ב־24 השעות האחרונות</h3>

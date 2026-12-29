@@ -12,6 +12,12 @@ export function gradeLabel(g: string, locale: Locale) {
   return "כיתה " + (g.length === 1 ? g + "׳" : g[0] + "״" + g[1]);
 }
 
+/** A stored grade such as "ג׳" or "י״א" by its number; a word such as "גן" or "אקדמיה" from the dictionary. */
+export function gradeName(g: string, t: ((he: string) => string) & { locale: Locale }) {
+  const letters = g.replace(/[׳״]/g, "");
+  return ORDER.includes(letters) ? gradeLabel(letters, t.locale) : t(g);
+}
+
 /**
  * "א׳–ג׳" → "الصفوف 1–3" / "Grades 1–3" / "Классы 1–3";
  * "גן 5–6" → "الروضة (5–6)" / "Kindergarten (5–6)" / "Детский сад (5–6)".

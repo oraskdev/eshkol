@@ -496,3 +496,57 @@ it("records just the first failed evidence check and leaves verified articles al
     fail.mockClear();
   }
 });
+
+it("reads university newsrooms but skips headlines about one person, sport or internal notices", async () => {
+  const { institutionFeedKeys, newsTier } = await import("../scripts/editorial/institution-news");
+  const keys = institutionFeedKeys();
+  for (const k of ["press-news-clemson-edu", "press-today-uconn-edu", "press-plymouth-ac-uk"]) expect(keys).toContain(k);
+  expect(newsTier("University opens four AI courses in spring 2027")).toBeGreaterThan(0);
+  for (const t of [
+    "Neil Example retiring as director of the Center for Career Education",
+    "Two engineering faculty named dean of research",
+    "College football team wins again",
+    "School of Education 2026 year in review",
+    "Alumna donates to the campus library",
+  ]) expect(newsTier(t), t).toBe(0);
+});
+
+it("reads the story, not the cards of other stories, when a site uses <article> only for cards", () => {
+  const page = article.slice(0, article.indexOf("<article>")) +
+    "<main><h1>" + title + "</h1>" + paragraphs.map((p) => "<p>" + p + "</p>").join("") +
+    '<article><h3>Other story</h3><p>A different story about a different subject that must never become evidence for this report.</p></article></main>';
+  expect(institutionEvidence(url, title, when, page)!.excerpts).toEqual(paragraphs);
+});
+
+it("leaves out a contact paragraph and one passing sensitive mention, but never a sensitive story", () => {
+  const extra = (...ps: string[]) => article.replace("</article>", ps.map((p) => "<p>" + p + "</p>").join("") + "</article>");
+  const contact = "For questions about the workshop write to the education team at maps@example.org before the first meeting.";
+  const passing = "The room was last used for a public debate held before the municipal election in the spring of last year.";
+  expect(institutionEvidence(url, title, when, extra(contact, passing))!.excerpts).toEqual(paragraphs);
+  expect(institutionEvidence(url, title, when, extra(passing, passing + " Another election followed."))).toBeNull();
+  expect(institutionEvidence(url, title, when, article.replace("two anonymous map legends", "two election map legends"))).toBeNull();
+});
+
+it("waits without touching the candidates when no AI account has credit, and moves news to xAI when only OpenAI is empty", async () => {
+  const { newsProvider, newsCreditPause } = await import("../scripts/editorial/model");
+  vi.stubEnv("OPENAI_API_KEY", "local-fixture");
+  vi.stubEnv("KITA_EDITORIAL_MODEL", "on");
+  vi.stubEnv("KITA_TEXT_PROVIDER", "openai");
+  const now = new Date(when);
+  const open = (provider: string, category: string) =>
+    db.providerCircuit.create({ data: { provider, state: "open", category, retryAt: new Date(+now + 3600000), failures: 1 } });
+  await open("openai", "quota");
+  expect(await newsCreditPause(db, now)).toBe("quota");
+  await db.newsRecord.create({ data: { key, source: source.key, url, title, eventAt: now, status: "REVIEW_REQUIRED",
+    stages: ["FETCHED", "CLASSIFIED", "REVIEW_REQUIRED"], evidence: [] } });
+  const calls = vi.fn();
+  vi.stubGlobal("fetch", calls);
+  await publishInstitutionReport(db, now);
+  expect(calls).not.toHaveBeenCalled();
+  expect(await db.editorialOpportunity.count({ where: { key: wire } })).toBe(0);
+  vi.stubEnv("XAI_API_KEY", "local-fixture");
+  expect(await newsProvider(db, now)).toBe("xai");
+  expect(await newsCreditPause(db, now)).toBeNull();
+  await open("xai-text", "auth");
+  expect(await newsCreditPause(db, now)).toBe("auth");
+});

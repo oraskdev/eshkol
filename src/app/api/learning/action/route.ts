@@ -14,6 +14,7 @@ import { memoryRound } from "@/lib/learning/memory";
 import { publicationAction } from "@/lib/editorial/read";
 import { prisma } from "@/lib/db";
 import { json, learner, sameSiteJSON } from "@/lib/learning/access";
+import { googleEnabled } from "@/lib/auth/google";
 import { actions, findResource } from "@/lib/learning/catalog";
 import {
   contentTitle,
@@ -35,19 +36,19 @@ const clientKey = (req: Request) =>
 export async function POST(req: Request) {
   if (!sameSiteJSON(req)) return json({}, 403);
   const signedIn = await learner();
+  const mustSignIn = () => json({ error: "authentication_required", google: googleEnabled() }, 401);
   const b = await req.json().catch(() => null);
   if (!b || typeof b.slug !== "string" || !actions.includes(b.action))
-    return signedIn ? json({}, 400) : json({ error: "authentication_required" }, 401);
+    return signedIn ? json({}, 400) : mustSignIn();
   // The two public activity games can be played without an account: rounds are signed tokens,
   // nothing is stored for guests, and guests share one per-IP rate bucket.
-  const guest = !signedIn && b.action === "play" && GUEST_PLAY.includes(b.slug);
-  if (!signedIn && !guest) return json({ error: "authentication_required" }, 401);
+  // A public link is public: anyone may share it, and nothing is stored for guests.
+  const guest = !signedIn && (b.action === "share" || (b.action === "play" && GUEST_PLAY.includes(b.slug)));
+  if (!signedIn && !guest) return mustSignIn();
   const account = signedIn || { id: "guest", verifiedAt: null };
   const bucket = signedIn ? signedIn.id : "guest:" + clientKey(req);
   if (!rateLimit("learning-action:" + bucket, guest ? 60 : 150, 60000))
     return json({ error: "יותר מדי פעולות. נסו שוב בעוד דקה." }, 429);
-  if (b.action === "account" && b.slug === "dashboard")
-    return json({ dashboard: true });
   const { slug, action } = b,
     game = slug.startsWith("game-") ? gameEntry(slug.slice(5)) : undefined,
     color = findColoring(slug),
@@ -80,7 +81,7 @@ export async function POST(req: Request) {
     return json({}, 400);
   if (studio && !["generate", "share", "save", "report"].includes(action))
     return json({}, 400);
-  if (color && !["download","print","share"].includes(action)) return json({},400);
+  if (color && !["download","print","share","save"].includes(action)) return json({},400);
   if (!color && !studio && !tool && !game && !sheet && !article && !contentTitle(slug))
     return json({}, 404);
   const id = { accountId: account.id, slug };

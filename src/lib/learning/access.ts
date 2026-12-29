@@ -33,13 +33,27 @@ export async function learner() {
   });
   return session && session.expiresAt > new Date() ? session.account : null;
 }
+const SESSION_DAYS = 60;
 export async function openLearningSession(accountId: string) {
   const token = newToken(),
-    expires = new Date(Date.now() + 60 * 864e5);
+    expires = new Date(Date.now() + SESSION_DAYS * 864e5);
   await prisma.learningSession.create({
     data: { token: hashToken(token), accountId, expiresAt: expires },
   });
   (await cookies()).set(learningCookie, token, { ...cookieOptions, expires });
+}
+/** People who keep coming back stay signed in: a valid session gets its 60 days again, at most once a day. */
+export async function renewLearningSession() {
+  const jar = await cookies(),
+    token = jar.get(learningCookie)?.value;
+  if (!token) return;
+  const now = Date.now(),
+    expires = new Date(now + SESSION_DAYS * 864e5);
+  const renewed = await prisma.learningSession.updateMany({
+    where: { token: hashToken(token), expiresAt: { gt: new Date(now), lt: new Date(now + (SESSION_DAYS - 1) * 864e5) } },
+    data: { expiresAt: expires },
+  });
+  if (renewed.count) jar.set(learningCookie, token, { ...cookieOptions, expires });
 }
 export async function countConversion(
   action: unknown,

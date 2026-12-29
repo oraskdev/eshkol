@@ -8,58 +8,76 @@ import { findStudio } from "@/lib/learning/studio";
 import { findTool } from "@/lib/learning/tool-catalog";
 import { gameEntry } from "@/lib/learning/game-index";
 import { findWorksheet } from "@/lib/learning/worksheet-catalog";
-import { AccountPrivacy } from "@/components/learning/AccountPrivacy";
+import { digestEnabled } from "@/lib/email";
+import { AccountPrivacy, WeeklyGuide } from "@/components/learning/AccountPrivacy";
 import Link from "next/link";
 import { SiteFrame } from "@/components/marketing/SiteFrame";
 import { AccountControls } from "@/components/learning/AccountControls";
-import { ResourceActions } from "@/components/learning/ResourceActions";
+import { JoinPanel } from "@/components/learning/JoinPanel";
+import { JoinWhy } from "@/components/learning/JoinWhy";
+import { SavedList, type SavedRow } from "@/components/learning/SavedList";
+import { googleEnabled } from "@/lib/auth/google";
+import { findColoring } from "@/lib/learning/coloring";
+import { getT } from "@/lib/i18n/server";
+import "@/components/learning/auth.css";
+import { LocaleProvider } from "@/lib/i18n/client";
+import { gradeName } from "@/lib/i18n/grades";
+import { accountDict } from "@/lib/i18n/dict/account";
 import { learner } from "@/lib/learning/access";
 import { prisma } from "@/lib/db";
 import { findResource, labels, type Action } from "@/lib/learning/catalog";
 import { findGuide } from "@/lib/activity-guides";
-export const metadata = {
-  title: "האזור שלי",
-  robots: { index: false, follow: false },
-};
-function resourceLink(slug: string) {
+export async function generateMetadata() {
+  const t = await getT();
+  return { title: { absolute: t("האזור שלי") + " | KitaAlef" }, robots: { index: false, follow: false } };
+}
+type Place = { href: string; title: string; kind: string };
+const ARTICLE = /^(magazine|news)-(.+)$/;
+/** What a stored key points to. `titles` holds the headlines of the articles on this page. */
+function resourceLink(slug: string, titles: Map<string, string>): Place {
   const studio = findStudio(slug),
     tool = findTool(slug),
     game = slug.startsWith("game-") && gameEntry(slug.slice(5)),
-    sheet = findWorksheet(slug);
-  if (studio) return { href: "/studio/" + studio.slug, title: studio.title };
-  if (tool) return { href: "/tools/" + tool.slug, title: tool.title };
-  if (game) return { href: "/games/" + game[0], title: game[1] };
-  if (sheet) return { href: "/worksheets/" + sheet.slug, title: sheet.title };
-  const article = /^(magazine|news)-(.+)$/.exec(slug);
+    sheet = findWorksheet(slug),
+    color = findColoring(slug);
+  if (studio) return { href: "/studio/" + studio.slug, title: studio.title, kind: "ערכה" };
+  if (tool) return { href: "/tools/" + tool.slug, title: tool.title, kind: "כלי" };
+  if (game) return { href: "/games/" + game[0], title: game[1], kind: "משחק" };
+  if (sheet) return { href: "/worksheets/" + sheet.slug, title: sheet.title, kind: "דף עבודה" };
+  if (color) return { href: "/coloring/" + color.slug, title: color.name, kind: "דף צביעה" };
+  const article = ARTICLE.exec(slug);
   if (article)
     return {
       href: "/" + article[1] + "/" + article[2],
-      title: "לפרסום ששמרתם · " + article[2],
+      title: titles.get(slug) ?? article[2],
+      kind: article[1] === "news" ? "כתבה" : "מדריך",
     };
   const r = findResource(slug);
   return {
     href: (r ? "/learn/" : "/activities/") + slug,
     title: r?.title ?? findGuide(slug)?.title ?? slug,
+    kind: r ? "שיעור" : "פעילות",
   };
 }
-function item(slug: string) {
-  const r = resourceLink(slug);
-  return <Link href={r.href}>{r.title}</Link>;
+async function articleTitles(keys: string[]) {
+  const wanted = [...new Set(keys)].flatMap((k) => { const m = ARTICLE.exec(k); return m ? [{ channel: m[1], slug: m[2] }] : []; });
+  if (!wanted.length) return new Map<string, string>();
+  const rows = await prisma.publication.findMany({ where: { OR: wanted }, select: { channel: true, slug: true, title: true } });
+  return new Map(rows.map((r) => [r.channel + "-" + r.slug, r.title]));
 }
 export default async function Dashboard() {
-  const a = await learner();
+  const [a, t] = await Promise.all([learner(), getT()]);
   if (!a)
     return (
       <SiteFrame>
         <section className="library">
-          <h1 id="account">האזור שלי</h1>
-          <p>היכנסו כדי לראות חומרים ששמרתם, הורדות ותכנים ששיתפו איתכם.</p>
-          <ResourceActions
-            slug="dashboard"
-            title="חשבון הלמידה"
-            available={["account"]}
-          />
-          <Link href="/learn">המשך לספרייה</Link>
+          <h1 id="account">{t("האזור שלי")}</h1>
+          <p>{t("כאן מחכים החומרים ששמרתם, תוכנית הלמידה והדפים שהורדתם. פותחים חשבון חינמי או נכנסים לחשבון קיים.")}</p>
+          <div className="join-layout">
+            <JoinWhy />
+            <div className="join-card"><JoinPanel next="/dashboard" google={googleEnabled()} startMode="register" /></div>
+          </div>
+          <p><Link href="/learn">{t("המשך לספרייה בלי חשבון")}</Link></p>
         </section>
       </SiteFrame>
     );
@@ -118,9 +136,19 @@ export default async function Dashboard() {
   });
   const plan = readPlan(privatePlan?.data);
   const saved = items.filter((i) => i.saved).map((i) => i.slug);
+  const titles = await articleTitles([...items, ...recent, ...received].map((x) => x.slug).concat(plan.entries.map((e) => e.slug)));
+  const place = (slug: string) => resourceLink(slug, titles);
   const resources = [
     ...new Set([...saved, ...plan.entries.map((e) => e.slug)]),
-  ].map((slug) => ({ slug, ...resourceLink(slug) }));
+  ].map((slug) => ({ slug, ...place(slug) }));
+  // The last things used, newest first and each once: the quickest way back in.
+  const last = [...new Set(recent.filter((e) => e.slug !== "dashboard").map((e) => e.slug))].slice(0, 6).map((slug) => ({ slug, ...place(slug) }));
+  const collection: SavedRow[] = [...items]
+    .sort((x, y) => Number(y.saved) - Number(x.saved))
+    .map((i) => ({
+      slug: i.slug, ...place(i.slug), saved: i.saved,
+      note: [i.completed && t("הושלם"), i.rating && t("הדירוג שלי") + " " + i.rating + "/5"].filter(Boolean).join(" · "),
+    }));
   const href =
     a.persona === "גננת או גנן"
       ? "/kindergarten"
@@ -129,91 +157,95 @@ export default async function Dashboard() {
         : a.persona?.includes("סטודנט")
           ? "/students"
           : "/learn";
+  const topics = allAssignmentTopics().map((slug) => ({ slug, title: findResource(slug)?.title ?? slug }));
   return (
     <SiteFrame>
-      <section className="library">
-        <h1 id="account">האזור שלי</h1>
-        <p dir="ltr">{a.email}</p>
-        <AccountControls current={a.persona} />
-        <AccountPrivacy
-          subscribed={!!subscription}
-          verified={!!a.verifiedAt}
-          receiving={a.receiveResources}
-        />
-        <p>
-          <Link href={href}>חומרים בשבילי</Link> ·{" "}
-          <Link href="/calendars">לוחות שנה</Link>
+      <LocaleProvider locale={t.locale} dict={accountDict(t.locale)}>
+      <section className="library my-area">
+        <h1 id="account">{t("האזור שלי")}</h1>
+        <p className="my-email"><bdi>{a.email}</bdi></p>
+        <p className="learn-buttons">
+          <Link href={href}>{t("חומרים בשבילי")}</Link>
+          <Link href="/worksheets">{t("דפי עבודה")}</Link>
+          <Link href="/games">{t("משחקים")}</Link>
+          <Link href="/calendars">{t("לוחות שנה")}</Link>
           {(tutorAds > 0 || a.persona === "מורה") && (
-            <>
-              {" · "}
-              <Link href="/tutors/join">
-                {tutorAds ? "מודעת המורה הפרטי שלי" : "פרסום שיעורים פרטיים בחינם"}
-              </Link>
-            </>
+            <Link href="/tutors/join">{t(tutorAds ? "מודעת המורה הפרטי שלי" : "פרסום שיעורים פרטיים בחינם")}</Link>
           )}
         </p>
+        {last.length > 0 && (
+          <>
+            <h2>{t("ממשיכים מאיפה שעצרתם")}</h2>
+            <ul className="my-cards">
+              {last.map((r) => <li key={r.slug}><Link href={r.href}><small>{t(r.kind)}</small><strong dir="auto">{r.title}</strong></Link></li>)}
+            </ul>
+          </>
+        )}
+        <h2 id="saved">{t("האוסף וההתקדמות שלי")}</h2>
+        {collection.length ? <SavedList rows={collection} /> : (
+          <p className="my-empty">
+            {t("עוד לא שמרתם כלום. בכל שיעור, דף או משחק יש כפתור ״שמירה באוסף״, והוא יופיע כאן.")}{" "}
+            <Link href={href}>{t("לבחירת חומר ראשון")}</Link>
+          </p>
+        )}
+        {digestEnabled() && <WeeklyGuide verified={!!a.verifiedAt} subscribed={!!subscription} />}
         <StudyPlan
           plan={plan}
           grades={grades}
+          gradeNames={Object.fromEntries(grades.map((g) => [g, t.locale === "he" ? g : gradeName(g, t)]))}
           saved={saved}
           resources={resources}
         />
         <GroupPractice
           verified={!!a.verifiedAt}
           groups={groupsForView}
-          topics={allAssignmentTopics().map((slug) => ({
-            slug,
-            title: findResource(slug)?.title ?? slug,
-          }))}
+          topics={topics}
         />
         <CommunityActivity
           verified={!!a.verifiedAt}
-          topics={allAssignmentTopics().map((slug) => ({
-            slug,
-            title: findResource(slug)?.title ?? slug,
-          }))}
+          topics={topics}
           history={submissions.map((s) => ({
             title: communityMaterial.parse(s.material).title,
             status: s.status,
           }))}
         />
-        <h2 id="saved">האוסף וההתקדמות שלי</h2>
-        {items.length ? (
-          <ul>
-            {items.map((i) => (
-              <li key={i.slug}>
-                {item(i.slug)} {i.saved && " · נשמר"}{" "}
-                {i.rating && " · דירוג " + i.rating} {i.completed && " · הושלם"}
-              </li>
-            ))}
-          </ul>
-        ) : (
-          <p>כאן יופיעו משאבים ששמרתם ותרגילים שהשלמתם.</p>
-        )}
-        <h2 id="received">שיתפו איתי</h2>
+        <h2 id="received">{t("שיתפו איתי")}</h2>
         <p>
           {a.receiveResources ? (
             <>
-              קוד קבלה למשאב מהספרייה · <b dir="ltr">{a.shareCode}</b>
+              {t("קוד קבלה למשאב מהספרייה")} · <b dir="ltr">{a.shareCode}</b>
             </>
           ) : (
-            "קבלת משאבים כבויה. אפשר להפעיל אותה בהגדרות הפרטיות לאחר אימות האימייל."
+            t("קבלת משאבים כבויה. אפשר להפעיל אותה בהגדרות הפרטיות לאחר אימות האימייל.")
           )}
         </p>
         <ul>
-          {received.map((i) => (
-            <li key={i.slug}>{item(i.slug)}</li>
-          ))}
+          {received.map((i) => {
+            const r = place(i.slug);
+            return <li key={i.slug}><Link href={r.href}><bdi>{r.title}</bdi></Link></li>;
+          })}
         </ul>
-        <h2 id="downloads">הורדות ופעילות אחרונה</h2>
-        <ul>
-          {recent.map((e) => (
-            <li key={e.id}>
-              {labels[e.kind as Action] || e.kind} · {item(e.slug)}
-            </li>
-          ))}
-        </ul>
+        <h2 id="downloads">{t("הורדות ופעילות אחרונה")}</h2>
+        {recent.length ? (
+          <details>
+            <summary>{t("הצגת הרשימה")} ({recent.length})</summary>
+            <ul>
+              {recent.map((e) => {
+                const r = place(e.slug);
+                return <li key={e.id}>{t(labels[e.kind as Action] || e.kind)} · <Link href={r.href}><bdi>{r.title}</bdi></Link></li>;
+              })}
+            </ul>
+          </details>
+        ) : <p>{t("כאן יופיעו דפים שהורדתם ומשחקים ששיחקתם.")}</p>}
+        <h2 id="settings">{t("הגדרות החשבון")}</h2>
+        <AccountControls current={a.persona} />
+        <AccountPrivacy
+          subscribed={!!subscription}
+          verified={!!a.verifiedAt}
+          receiving={a.receiveResources}
+        />
       </section>
+      </LocaleProvider>
     </SiteFrame>
   );
 }

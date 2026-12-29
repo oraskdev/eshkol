@@ -13,8 +13,10 @@ const QUOTA_CODES = new Set(["insufficient_quota", "credit_balance_exhausted", "
 
 /** Keep only a short machine code from a provider error body. Never the message text. */
 export function sanitizeProviderCode(body: unknown): string | null {
-  const e = body && typeof body === "object" ? (body as { error?: { type?: unknown; code?: unknown } }).error : null;
+  const e = body && typeof body === "object" ? (body as { error?: { type?: unknown; code?: unknown } | string }).error : null;
   if (!e) return null;
+  // xAI reports a blocked balance as a plain sentence. Keep only the matching machine code.
+  if (typeof e === "string") return /credits?\b|spending limit/i.test(e) ? "credit_balance_exhausted" : null;
   const clean = (v: unknown) => (typeof v === "string" ? v.toLowerCase().replace(/[^a-z0-9_]/g, "").slice(0, 40) : "");
   const parts = [clean(e.type), clean(e.code)].filter(Boolean);
   return parts.length ? parts.join("/") : null;
@@ -23,7 +25,9 @@ export function sanitizeProviderCode(body: unknown): string | null {
 /** Map an HTTP status (+ sanitized code) to a breaker category, or null if the breaker should not trip. */
 export function classifyFailure(status: number | "transport", code: string | null): FailureCategory | null {
   if (status === "transport") return "transient";
-  if (status === 429) return code && code.split("/").some((p) => QUOTA_CODES.has(p)) ? "quota" : "rate";
+  const noCredit = !!code && code.split("/").some((p) => QUOTA_CODES.has(p));
+  if (status === 429) return noCredit ? "quota" : "rate";
+  if ((status === 402 || status === 403) && noCredit) return "quota";
   if (status === 401 || status === 403) return "auth";
   if (status >= 500) return "transient";
   return null; // 400/404 etc. are request problems, not provider availability

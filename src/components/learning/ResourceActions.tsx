@@ -1,11 +1,11 @@
 "use client";
 import { isolateMath } from "@/lib/learning/math-direction";
 import { useEffect, useId, useRef, useState } from "react";
-import { actions, labels, personas, type Action } from "@/lib/learning/catalog";
+import { actions, labels, type Action } from "@/lib/learning/catalog";
 import { supportsSheet, findResource } from "@/lib/learning/catalog";
 import { findStudio, studioThemes } from "@/lib/learning/studio";
 import { findTool } from "@/lib/learning/tool-catalog";
-import { accountRequest } from "./AccountPrivacy";
+import { AuthForm } from "./AuthForm";
 import { useRouter } from "next/navigation";
 import { libraryVersion } from "@/lib/learning/versions";
 import type { Intent } from "@/lib/learning/intent";
@@ -78,8 +78,7 @@ export function ResourceActions({
         ? "download"
         : available[0];
   const modal = useRef<HTMLDialogElement>(null);
-  const [pending, setPending] = useState<Intent | null>(null),
-    [mode, setMode] = useState<"register" | "login">("register");
+  const [pending, setPending] = useState<Intent | null>(null);
   const [busy, setBusy] = useState(false),
     [error, setError] = useState(""),
     [result, setResult] = useState<Result>({});
@@ -88,7 +87,6 @@ export function ResourceActions({
     [rating, setRating] = useState(""),
     [code, setCode] = useState(""),
     [recipe, setRecipe] = useState(findStudio(slug) ? "garden" : "דף תרגול"),
-    [adult, setAdult] = useState(false),
     [google, setGoogle] = useState(false);
   const [format, setFormat] = useState("pdf");
   const tool = findTool(slug);
@@ -118,22 +116,14 @@ export function ResourceActions({
       version: i.version,
     });
     if (response.status === 401) {
+      setGoogle(!!response.data.google);
       setPending(i);
-      setMode("register");
       modal.current?.showModal();
       void post("auth", { mode: "prompt", action: i.action }).catch(() => {});
-      void fetch("/api/learning/auth")
-        .then((r) => r.json())
-        .then((r) => setGoogle(r.google))
-        .catch(() => {});
       return;
     }
     if (response.status !== 200)
-      throw new Error(response.data.error || t("הפעולה לא הושלמה. נסו שוב."));
-    if (response.data.dashboard) {
-      location.reload();
-      return;
-    }
+      throw new Error(t(response.data.error || "הפעולה לא הושלמה. נסו שוב."));
     const next = response.data as Result;
     if (i.action === "play") setRound(next);
     else setResult(next);
@@ -220,22 +210,13 @@ export function ResourceActions({
       }
     });
   }, [slug]);
-  async function submit(form: HTMLFormElement) {
-    if (!pending) return;
-    const data = Object.fromEntries(new FormData(form));
-    const response = await post("auth", {
-      ...data,
-      mode,
-      adult,
-      action: pending.action,
-      // Public pathname only (no query/fragment); the server re-validates it.
-      path: location.pathname,
-    });
-    if (response.status !== 200) throw new Error(response.data.error);
-    if (!modal.current?.open) return;
+  /** The account is open: close the window, let the page know, and finish what was asked. */
+  function signedIn() {
+    if (!pending || !modal.current?.open) return;
     const i = pending;
     dismiss();
-    await resume(i);
+    router.refresh();
+    void run(() => resume(i));
   }
   function option(action: Action) {
     if (action === "download" && findResource(slug))
@@ -409,10 +390,14 @@ export function ResourceActions({
   const extra = available.filter(
     (a) => a !== primary && !direct.includes(a) && a !== "send",
   );
-  const glyph: Partial<Record<Action, string>> = {
+  const glyph: Partial<Record<Action, React.ReactNode>> = {
     print: "▤",
     share: "↗",
-    save: "♧",
+    save: (
+      <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" strokeWidth="2" strokeLinejoin="round" style={{ display: "inline-block", verticalAlign: "-2px" }}>
+        <path d="M6 3h12v18l-6-4.5-6 4.5Z" />
+      </svg>
+    ),
     rate: "☆",
   };
   return (
@@ -645,139 +630,14 @@ export function ResourceActions({
         >
           ×
         </button>
-        <img src="/icons/icon.svg" width="46" height="46" alt="KitaAlef" />
         <h2 id={componentId + "-auth"}>
           {pending ? actionLabel(pending.action) : t("כניסה")} · {title}
         </h2>
-        <p>
-          {t("חשבון למידה חינמי מאפשר להמשיך בדיוק מכאן. אפשר לסגור ולחזור לקריאה בכל רגע.")}
-        </p>
-        <div className="learn-buttons">
-          {(["register", "login"] as const).map((m) => (
-            <button
-              type="button"
-              key={m}
-              aria-pressed={mode === m}
-              onClick={() => {
-                setMode(m);
-                setError("");
-              }}
-            >
-              {m === "register" ? t("הרשמה חינם") : t("כבר יש לי חשבון")}
-            </button>
-          ))}
-        </div>
-        <form
-          onSubmit={(e) => {
-            e.preventDefault();
-            const form = e.currentTarget;
-            void run(() => submit(form));
-          }}
-        >
-          <label>
-            {t("אימייל")}
-            <input
-              name="email"
-              type="email"
-              autoComplete="email"
-              required
-              dir="ltr"
-              maxLength={200}
-            />
-          </label>
-          <label>
-            {t("סיסמה · לפחות 8 תווים")}
-            <input
-              name="password"
-              type="password"
-              minLength={8}
-              maxLength={72}
-              autoComplete={
-                mode === "register" ? "new-password" : "current-password"
-              }
-              required
-              dir="ltr"
-            />
-          </label>
-          {mode === "register" && (
-            <label>
-              {t("למי מיועדים החומרים? (רשות)")}
-              <select name="persona">
-                <option value="">{t("בחירה בהמשך")}</option>
-                {personas.map((p) => (
-                  <option key={p} value={p}>{t(p)}</option>
-                ))}
-              </select>
-            </label>
-          )}
-          {(mode === "register" || google) && (
-            <label className="agree">
-              <input
-                type="checkbox"
-                checked={adult}
-                required={mode === "register"}
-                onChange={(e) => setAdult(e.target.checked)}
-              />
-              {t("אני בגיר/ה ופותח/ת חשבון לעצמי או למשפחתי.")}
-            </label>
-          )}
-          <small>
-            {t("פרטי הכניסה משמשים את כיתה אלף קום לניהול חשבון הלמידה.")}{" "}
-            <a href="/privacy" target="_blank" rel="noopener">
-              {t("פרטיות")}
-            </a>{" "}
-            ·{" "}
-            <a href="/terms" target="_blank" rel="noopener">
-              {t("תנאים")}
-            </a>
-          </small>
-          <button disabled={busy} className="market-button">
-            {mode === "register" ? t("הרשמה והמשך") : t("כניסה והמשך")}
-          </button>
-          {mode === "login" && (
-            <button
-              type="button"
-              onClick={async (e) => {
-                const email = (
-                  e.currentTarget.form?.elements.namedItem(
-                    "email",
-                  ) as HTMLInputElement
-                )?.value;
-                if (!email) {
-                  setError(t("יש להזין אימייל לאיפוס הסיסמה."));
-                  return;
-                }
-                try {
-                  const r = await accountRequest({
-                    mode: "request-reset",
-                    email,
-                  });
-                  setError(r.text || r.error);
-                } catch {
-                  setError(t("נסו שוב מאוחר יותר."));
-                }
-              }}
-            >
-              {t("שכחתי סיסמה")}
-            </button>
-          )}
-          {google && (
-            <button
-              type="button"
-              disabled={busy}
-              onClick={() =>
-                void run(async () => {
-                  const r = await post("oauth", { intent: pending, adult });
-                  if (!r.data.url) throw new Error(r.data.error);
-                  location.assign(r.data.url);
-                })
-              }
-            >
-              {t("המשך עם Google")}
-            </button>
-          )}
-        </form>
-        {error && <p role="alert">{error}</p>}
+        <p>{t("פותחים חשבון חינמי פעם אחת, וממשיכים בדיוק מכאן. מהיום אפשר גם לשמור, להוריד ולהדפיס.")}</p>
+        {pending && (
+          <AuthForm key={pending.action + error} t={t} action={pending.action} path={location.pathname} intent={pending}
+            google={google} startError={error} onDone={signedIn} />
+        )}
       </dialog>
     </section>
   );

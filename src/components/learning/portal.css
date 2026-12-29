@@ -583,3 +583,220 @@ body:has(.portal) .consent-notice {
     font-size: 0.9rem;
   }
 }
+.portal .top-tools > a.top-account,
+.portal .top-tools > a.top-login {
+  width: auto;
+  display: inline-flex;
+  align-items: center;
+  font-size: 15px;
+  font-weight: 650;
+  white-space: nowrap;
+}
+.portal .top-tools > a.top-account {
+  background: #1763db;
+  color: white;
+  padding: 0 16px;
+  margin-inline-end: 4px;
+  gap: 0.3em;
+  border-radius: 12px;
+}
+.portal .top-tools > a.top-account:hover {
+  background: #0f4fb5;
+}
+.portal .top-tools > a.top-login {
+  background: none;
+  padding: 0 10px;
+  color: #1158bb;
+}
+.portal-directory .menu-account {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  margin: 0 0 12px;
+}
+.portal-directory .menu-account .join-go {
+  padding: 8px 18px;
+}
+.continue-block ul {
+  list-style: none;
+  margin: 0 0 8px;
+  padding: 0;
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 10px;
+}
+.continue-block li a {
+  display: block;
+  height: 100%;
+  background: white;
+  border: 1px solid #dce4ed;
+  border-radius: 14px;
+  padding: 12px 16px;
+}
+.continue-block li strong {
+  display: block;
+  unicode-bidi: plaintext;
+}
+.continue-block .section-head button {
+  min-height: 44px;
+  color: #125bbc;
+  text-decoration: underline;
+  text-underline-offset: 4px;
+}
+@media (max-width: 1080px) {
+  .portal .top-tools > a.top-login {
+    display: none;
+  }
+}
+@media (max-width: 840px) {
+  .portal .top-tools > a.top-account {
+    padding: 0 11px;
+  }
+}
+@media (max-width: 480px) {
+  .top-account > span {
+    display: none;
+  }
+  .portal-top img {
+    width: 88px;
+  }
+  .portal-top > div {
+    gap: 6px;
+  }
+  .top-tools {
+    gap: 2px;
+  }
+  .continue-block ul {
+    grid-template-columns: minmax(0, 1fr);
+  }
+}
+.more-items {
+  margin: 0 0 16px;
+}
+.more-items > summary {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  width: fit-content;
+  min-height: 48px;
+  padding: 8px 20px;
+  border: 1px solid #b9cbe0;
+  border-radius: 12px;
+  background: white;
+  color: #125bbc;
+  font-weight: 650;
+  cursor: pointer;
+}
+.more-items > summary::after {
+  content: "▾";
+}
+.more-items[open] > summary::after {
+  content: "▴";
+}
+.list-groups {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin: 12px 0;
+}
+.list-groups a {
+  display: inline-flex;
+  align-items: center;
+  min-height: 44px;
+  padding: 6px 14px;
+  border: 1px solid #ccd7e3;
+  border-radius: 10px;
+  background: white;
+  color: #125bbc;
+}
+.portal .library :is(h2, h3)[id] {
+  scroll-margin-top: 16px;
+}
+.portal .resource-grid.game-grid {
+  grid-template-columns: repeat(auto-fill, minmax(min(100%, 230px), 1fr));
+}
+.portal .game-grid > a {
+  display: flex;
+  flex-direction: column;
+  padding: 0 0 16px;
+  overflow: hidden;
+}
+.portal .game-grid > a > :not(img) {
+  margin-inline: 16px;
+}
+.game-grid img {
+  width: 100%;
+  height: auto;
+  aspect-ratio: 16 / 10;
+  object-fit: cover;
+  background: #e6eefb;
+}
+.game-grid .game-go {
+  display: inline-flex;
+  align-items: center;
+  margin-top: auto;
+  padding-top: 10px;
+  color: #1158bb;
+  font-weight: 700;
+}
+@media (max-width: 600px) {
+  .portal .resource-grid.game-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 10px;
+  }
+  .portal .game-grid > a > :not(img) {
+    margin-inline: 12px;
+  }
+  .portal .game-grid strong {
+    font-size: 17px;
+  }
+  .portal .game-grid p {
+    display: none;
+  }
+}
+.hebrew-note {
+  margin: 0 0 12px;
+  color: #405771;
+}
+.hebrew-note a {
+  color: #125bbc;
+  text-decoration: underline;
+}
+/* Hebrew titles and text inside an English or Russian page: each block takes its own direction, so punctuation lands on the right side. */
+html[dir="ltr"] .portal :is(.resource-grid, .home-articles, .library, .my-cards) :is(h1, h2, h3, p, li, strong, summary, blockquote, td, th, dt, dd, legend, figcaption) {
+  unicode-bidi: plaintext;
+}
+.russian-hub h3,
+.market-article h3 {
+  margin: 1.4rem 0 0.4rem;
+  font-size: 1.2rem;
+}
+.portal-top img {
+  flex: none;
+}
+.shelves {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: flex-start;
+  gap: 10px;
+  margin-block: 16px;
+}
+.shelves > .more-items {
+  margin: 0;
+}
+.shelves > .more-items[open] {
+  flex-basis: 100%;
+}
+@media (max-width: 360px) {
+  .portal-top img {
+    width: 72px;
+  }
+  .top-tools {
+    gap: 0;
+  }
+  .portal .top-tools > a.top-account {
+    padding: 0 7px;
+    font-size: 14px;
+    margin-inline-end: 0;
+  }
+}

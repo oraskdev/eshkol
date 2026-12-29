@@ -1,5 +1,6 @@
 import Link from "next/link";
 import { SiteFrame } from "@/components/marketing/SiteFrame";
+import { MoreItems } from "@/components/learning/MoreItems";
 import { publicMetadata, SITE } from "@/lib/public-site";
 import { getT } from "@/lib/i18n/server";
 import { localizedMetadata } from "@/lib/i18n/metadata";
@@ -33,6 +34,26 @@ export default async function RussianHub() {
   const { preschool, school } = groupRussianLessons(lessons);
   // Russian titles and intros read left to right, whatever the page language.
   const ru = contentAttrs("ru");
+  type Item = { slug: string; band: string; title: string; intro: string };
+  const grid = (items: readonly Item[], base: string) => (
+    <div className="resource-grid">
+      {items.map((r) => (
+        <Link key={r.slug} href={base + r.slug} prefetch={false} {...ru}>
+          <small>{bandLabel(r.band, "ru")}</small>
+          <strong>{r.title}</strong>
+          <p>{r.intro}</p>
+        </Link>
+      ))}
+    </div>
+  );
+  // A short list is shown whole. A long one opens by age, so a parent finds the right shelf at once.
+  const cards = (items: readonly Item[], base: string) => items.length <= 12 ? grid(items, base) :
+    <div className="shelves">{[...new Set(items.map((r) => r.band))]
+      .sort((a, b) => bandLabel(a, "ru").localeCompare(bandLabel(b, "ru"), "ru", { numeric: true }))
+      .map((band) => {
+        const own = items.filter((r) => r.band === band);
+        return <MoreItems key={band} count={own.length} title={bandLabel(band, t.locale)}>{grid(own, base)}</MoreItems>;
+      })}</div>;
   return (
     <SiteFrame>
       <article className="library russian-hub">
@@ -107,29 +128,13 @@ export default async function RussianHub() {
               ].map(({ id, label, items }) => items.length > 0 && (
                 <section key={id} aria-labelledby={id}>
                   <h3 id={id} tabIndex={-1}>{label}</h3>
-                  <div className="resource-grid">
-                    {items.map((r) => (
-                      <Link key={r.slug} href={"/learn/" + r.slug} {...ru}>
-                        <small>{bandLabel(r.band, "ru")}</small>
-                        <strong>{r.title}</strong>
-                        <p>{r.intro}</p>
-                      </Link>
-                    ))}
-                  </div>
+                  {cards(items, "/learn/")}
                 </section>
               ))}
               {sheets.length > 0 && (
                 <>
                   <h3 id="russian-sheets" tabIndex={-1}>{t("דפי עבודה ברוסית")}</h3>
-                  <div className="resource-grid">
-                    {sheets.map((w) => (
-                      <Link key={w.slug} href={"/worksheets/" + w.slug} {...ru}>
-                        <small>{bandLabel(w.band, "ru")}</small>
-                        <strong>{w.title}</strong>
-                        <p>{w.intro}</p>
-                      </Link>
-                    ))}
-                  </div>
+                  {cards(sheets, "/worksheets/")}
                 </>
               )}
             </>

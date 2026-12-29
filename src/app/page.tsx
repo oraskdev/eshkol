@@ -8,6 +8,8 @@ import { SiteFrame } from "@/components/marketing/SiteFrame";
 import { LegacyContact } from "@/components/marketing/LegacyContact";
 import { findGuide } from "@/lib/activity-guides";
 import { publicMetadata, SITE, OPERATOR, SALES, BRAND_ALTERNATES } from "@/lib/public-site";
+import { ContinueReading } from "@/components/learning/Continue";
+import { JoinStrip } from "@/components/learning/JoinStrip";
 import { PortalIcon } from "@/components/learning/PortalIcon";
 import { grades } from "@/lib/learning/search";
 import { allResources, resources } from "@/lib/learning/catalog";
@@ -61,9 +63,9 @@ export default async function Home({
     guides: guideCount,
   };
   const offers = [
-    { href: "/learn", image: "lessons", title: "ספריית שיעורים", count: counts.lessons, unit: "שיעורים", text: "כל שיעור מסביר רעיון אחד: דוגמה פתורה, דרך עבודה בכיתה, טעות נפוצה ושאלת בדיקה עם הסבר. מהגן ועד האקדמיה." },
+    { href: "/learn", image: "lessons", title: "ספריית שיעורים", count: counts.lessons, unit: "שיעורים בספרייה", text: "כל שיעור מסביר רעיון אחד: דוגמה פתורה, דרך עבודה בכיתה, טעות נפוצה ושאלת בדיקה עם הסבר. מהגן ועד האקדמיה." },
     { href: "/worksheets", image: "worksheets", title: "דפי עבודה להדפסה", count: counts.worksheets, unit: "דפים", text: "דפים מדורגים בארבע רמות, מבסיס ועד העמקה, עם דף תשובות ונימוק לכל שאלה. מדפיסים ומתחילים." },
-    { href: "/games", image: "games", title: "משחקי למידה", count: counts.games, unit: "משחקים", text: "עולמות משחק צבעוניים לחשבון, לאותיות, לקשב ולזיכרון, שמתאימים לגן ולבית הספר היסודי." },
+    { href: "/games", image: "games", title: "משחקי למידה", count: counts.games, unit: "משחקים חינם", text: "עולמות משחק צבעוניים לחשבון, לאותיות, לקשב ולזיכרון, שמתאימים לגן ולבית הספר היסודי." },
     { href: "/coloring", image: "coloring", title: "דפי צביעה", count: counts.coloring, unit: "ציורים", text: "ציורים בקווי מתאר גדולים לפי נושאים, עם תצוגה מקדימה ופעילות קצרה שמלווה כל ציור." },
     { href: "/magazine", image: "magazine", title: "מגזין ומדריכים", count: counts.guides, unit: "מדריכים", text: "מדריכים מעשיים להורים, לגננות ולמורים: פעילות מוכנה, מספרים לתרגול, טעויות שכדאי להכיר ובדיקת הבנה." },
     { href: "/calendars", image: "calendar", title: "לוח שנה וחופשות", count: 0, unit: "", text: "חופשות, חגים ומועדי לימודים לכל השנה, כדי לתכנן מראש את הלמידה, המבחנים והחופש." },
@@ -162,6 +164,8 @@ export default async function Home({
               </Link>
             ))}
         </section>
+        <ContinueReading />
+        <JoinStrip kind="home" />
         <section className="home-block" aria-labelledby="offers-title">
           <div className="section-head">
             <h2 id="offers-title">{t("כל מה שמחכה לכם ב־KitaAlef")}</h2>

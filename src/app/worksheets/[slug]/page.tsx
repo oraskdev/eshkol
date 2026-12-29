@@ -1,6 +1,7 @@
 import { methodBlocks } from "@/lib/learning/method-blocks";
 import { worksheetDescription } from "@/lib/seo-copy";
 import { isolateMath } from "@/lib/learning/math-direction";
+import { JoinStrip } from "@/components/learning/JoinStrip";
 import { PrintPreview } from "@/components/learning/PrintPreview";
 import {
   symbolDescription,
@@ -74,6 +75,20 @@ export default async function Page({ params }: Props) {
         <h1>{isolateMath(w.title)}</h1>
         <p>{isolateMath(w.intro)}</p>
         <PrintPreview item={key} title={w.title} lang={w.lang} />
+        <ResourceActions
+          slug={key}
+          title={w.title}
+          lang={w.lang}
+          available={[
+            "download",
+            "print",
+            "share",
+            "save",
+            "rate",
+            "send",
+            "report",
+          ]}
+        />
         <section className="resource-preview public-sample" id="worksheet-text-preview">
           <h2>{t("מתוך דף העבודה")}</h2>
           {methodBlocks(w.method).map((block, i) => block.kind === "code" ? (
@@ -168,29 +183,12 @@ export default async function Page({ params }: Props) {
           {t("דפי A4")} · {t(w.stages ? "ארבע משימות מדורגות" : "שלוש משימות")}{" "}
           {t("ועמוד פתרונות עם נימוקים")} · {t("יצירה מקורית של KitaAlef")}
         </p>
-        <p>
-          {ratings._count.rating
-            ? ratings._avg.rating?.toFixed(1) +
-              " " + t("מתוך 5") + " · " +
-              ratings._count.rating +
-              " " + t("דירוגים")
-            : t("טרם התקבלו דירוגים")}
-        </p>
+        {ratings._count.rating > 0 && (
+          <p>
+            {ratings._avg.rating?.toFixed(1)} {t("מתוך 5")} · {ratings._count.rating} {t("דירוגים")}
+          </p>
+        )}
         <DataCitation slug={w.slug} topic={w.topic} />
-        <ResourceActions
-          slug={key}
-          title={w.title}
-          lang={w.lang}
-          available={[
-            "download",
-            "print",
-            "share",
-            "save",
-            "rate",
-            "send",
-            "report",
-          ]}
-        />
         {w.sourceGuide && (
           <p>
             {t("הרחבה במגזין")} ·{" "}
@@ -202,6 +200,7 @@ export default async function Page({ params }: Props) {
         <Link href={w.relatedPath ?? "/learn/" + w.topic}>
           {t("להסבר ולתרגול בנושא")} {arrow}
         </Link>
+        <JoinStrip kind="sheet" />
       </article>
     </SiteFrame>
   );

@@ -59,8 +59,16 @@ export const healthyFeed = (r: {
     checked - latest <= 60 * day
   );
 };
+// University newsrooms report on their own courses, research and campuses, so they are first-party
+// sources too. Each one is already registered and checked in source-checks.json.
+const canadian = /(?:^|\.)(?:brocku|mun|ubc|uwinnipeg|westernu|uwindsor|yorku)\.ca$/;
+export function academicHost(url: string) {
+  if (!URL.canParse(url)) return false;
+  const host = new URL(url).hostname;
+  return /\.(?:edu|edu\.au|ac\.uk|ac\.za|ac\.il)$/.test(host) || canadian.test(host);
+}
 export const sources = registry.filter(
-  (r) => r.locality === "IL" || (teachingFeeds.has(r.key) && healthyFeed(r)),
+  (r) => r.locality === "IL" || ((teachingFeeds.has(r.key) || academicHost(r.url)) && healthyFeed(r)),
 );
 export const institutionFeedKeys = () => sources.map((s) => s.key);
 export const focus =
@@ -68,11 +76,17 @@ export const focus =
 // Second tier: general education and learning news, tried only when no first-tier item is
 // left. The restricted filter and the model's accuracy, privacy and usefulness review still apply.
 const broad =
-  /חינוך|חינוכי|בית ספר|בתי ספר|בתי הספר|למידה|לימודי|הוראה|מורים|מורות|תוכנית לימודים|תכנית לימודים|מדעי?|מוזיאו|ספרי[יה]|אוניברסיט|אקדמי|מחקר|קורס|שנת הלימודים|מתמטיק|קריאה|כתיבה|אוריינות|מוזיק|אומנות|אמנות|היסטורי|גאוגרפ|טבע|סביבה|education|school|curricul|learning|teach|science|museum|librar|research|\bSTEM\b|literacy|math|reading|history|geograph|astronom|nature/i;
+  /חינוך|חינוכי|בית ספר|בתי ספר|בתי הספר|למידה|לימודי|הוראה|מורים|מורות|תוכנית לימודים|תכנית לימודים|מדעי?|מוזיאו|ספרי[יה]|אוניברסיט|אקדמי|מחקר|קורס|שנת הלימודים|מתמטיק|קריאה|כתיבה|אוריינות|מוזיק|אומנות|אמנות|היסטורי|גאוגרפ|טבע|סביבה|education|school|curricul|learning|teach|science|museum|librar|research|\bSTEM\b|literacy|math|reading|history|geograph|astronom|nature|campus|universit|college|courses?\b|scholarship|faculty|academ|laborator|scientist|engineer/i;
 export const topical = (s: string) => focus.test(s) || broad.test(s);
 /** 2: teaching-resource item (first tier), 1: general education news, 0: not eligible. */
+// Headlines about one person, sport, fundraising or internal notices are never publishable here. Dropping them
+// before the model is called keeps the daily budget for stories that can be written.
+export const personal =
+  /\bobituar|in memoriam|\bremember(?:s|ing)\b|\bmourns?\b|passed away|\bretir(?:es|ed|ing|ement)\b|\bappointed\b|\bnamed (?:as |the |new |interim )*(?:dean|director|president|provost|chair|vice)|\balum(?:na|nae|nus|ni)?\b|\bathletic|\bfootball|\bbasketball|\bsoccer|\bvolleyball|\bcoach(?:es)?\b|\btouchdown|\bdonat(?:es|ed|ion)|\bdonors?\b|\bdr\. |year in review|annual report|happy holidays|holiday cheer|\bcommittee\b.*\d{4}/i;
+export const eligibleTitle = (title: string) =>
+  topical(title) && !restricted.test(title) && !personal.test(title);
 export const newsTier = (title: string) =>
-  restricted.test(title) ? 0 : focus.test(title) ? 2 : broad.test(title) ? 1 : 0;
+  restricted.test(title) || personal.test(title) ? 0 : focus.test(title) ? 2 : broad.test(title) ? 1 : 0;
 // Sensitive subjects are never reported. Generic words for children, pupils or youth
 // are allowed on their own (most Hebrew education headlines contain them); harm
 // contexts (abuse, violence, death, injury, accidents, crime, arrests, suicide,

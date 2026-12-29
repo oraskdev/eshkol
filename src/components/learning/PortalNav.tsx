@@ -4,6 +4,8 @@ import { usePathname } from "next/navigation";
 import { useEffect, useRef, useState } from "react";
 import { Wordmark } from "@/components/brand/Wordmark";
 import { PortalIcon } from "./PortalIcon";
+import { RememberPage } from "./Continue";
+import "./auth.css";
 import { stripLocale, useLocale, useNativeFrame, useSiteHref, useT } from "@/lib/i18n/client";
 import { arrowOf, LOCALES, LOCALE_NAMES, localePath } from "@/lib/i18n/config";
 const destinations = [
@@ -29,14 +31,34 @@ const more = [
   ["/custom-apps", "אפליקציות לכיתות ולגנים"],
 ];
 type InstallEvent = Event & { prompt: () => Promise<void> };
-export function PortalNav() {
-  const path = stripLocale(usePathname()),
+/** Keeps a returning visitor signed in: once a day the session's 60 days start again. */
+function useFreshSession(signedIn: boolean) {
+  useEffect(() => {
+    if (!signedIn) return;
+    const key = "kita_session_day", today = new Date().toISOString().slice(0, 10);
+    try {
+      if (localStorage.getItem(key) === today) return;
+      localStorage.setItem(key, today);
+    } catch {
+      return;
+    }
+    void fetch("/api/learning/auth", { cache: "no-store" }).catch(() => {});
+  }, [signedIn]);
+}
+export function PortalNav({ signedIn = false }: { signedIn?: boolean }) {
+  const here = usePathname(),
+    path = stripLocale(here),
     t = useT(),
     locale = useLocale(),
     native = useNativeFrame(),
     href = useSiteHref(),
     menu = useRef<HTMLDialogElement>(null),
     [install, setInstall] = useState<InstallEvent | null>(null);
+  useFreshSession(signedIn);
+  // Signing up returns to the page the visitor was reading.
+  const from = ["/", "/join", "/dashboard"].includes(path) ? "" : "next=" + encodeURIComponent(here);
+  const join = href("/join") + (from ? "?" + from : ""),
+    login = href("/join") + "?" + (from ? from + "&" : "") + "mode=login";
   useEffect(() => {
     menu.current?.close();
   }, [path]);
@@ -57,6 +79,7 @@ export function PortalNav() {
     path === url || (url !== "/" && path.startsWith(url + "/"));
   return (
     <>
+      <RememberPage />
       <header className="portal-top">
         <div>
           <Link href={href("/")} aria-label={"KitaAlef — " + t("דף הבית")}>
@@ -80,6 +103,14 @@ export function PortalNav() {
             ))}
           </nav>
           <span className="top-tools">
+            {signedIn ? (
+              <Link className="top-account" href="/dashboard" prefetch={false}>{t("האזור שלי")}</Link>
+            ) : path !== "/join" && (
+              <>
+                <Link className="top-login" href={login} prefetch={false}>{t("כניסה")}</Link>
+                <Link className="top-account" href={join} prefetch={false}>{t("הרשמה")}<span>{" " + t("חינם")}</span></Link>
+              </>
+            )}
             <button
               aria-label={t("תפריט נגישות")}
               aria-haspopup="dialog"
@@ -124,6 +155,14 @@ export function PortalNav() {
           ×
         </button>
         <h2>{t("גלו את KitaAlef")}</h2>
+        {signedIn ? (
+          <Link className="menu-account" href="/dashboard" prefetch={false}>{t("האזור האישי שלי")} {arrowOf(locale)}</Link>
+        ) : (
+          <p className="menu-account">
+            <Link className="join-go" href={join} prefetch={false}>{t("הרשמה חינם")}</Link>
+            <Link href={login} prefetch={false}>{t("כבר יש לי חשבון")}</Link>
+          </p>
+        )}
         <div>
           {more.map(([u, label]) => (
             <Link href={href(u)} key={u} onClick={() => menu.current?.close()}>
@@ -138,7 +177,6 @@ export function PortalNav() {
             </a>
           ))}
         </nav>
-        <Link href="/dashboard">{t("האזור האישי שלי")} {arrowOf(locale)}</Link>
         <details>
           <summary>{t("הוספה למסך הבית")}</summary>
           {install ? (

@@ -15,6 +15,10 @@ export default async function LoginPage({ searchParams }: { searchParams: Promis
   if (auth && !e) redirect(homeFor(auth.activeRole));
   return (
     <PublicShell title="כניסה להורים" subtitle="גם המורה והמנהל נכנסים מכאן" emoji="🔑">
+      <p className="mb-4 rounded-2xl bg-sky-50 px-4 py-3 text-center text-sky-900">
+        כאן נכנסים רק לכיתה פרטית.{" "}
+        <Link href="/join?mode=login" className="font-bold underline">לחשבון של אתר KitaAlef – הרשמה וכניסה</Link>
+      </p>
       {e === "nochild" && (
         <p className="mb-4 rounded-2xl bg-amber-50 px-4 py-3 text-amber-800">החשבון הזה לא מקושר כרגע לילד/ה. פנו למנהל הכיתה לקבלת קוד הזמנה חדש.</p>
       )}

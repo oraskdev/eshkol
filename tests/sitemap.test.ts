@@ -225,6 +225,8 @@ it("exposes the editorial modification date for revised measurement material acr
     ["worksheets", "/worksheets/bike-light-check-table-four-bikes-g3", "2026-12-23"],
     ["learning", "/learn/floating-boat-payload", "2026-12-10"],
     ["tools", "/tools/displaced-volume-per-object", "2026-12-05"],
+    ["site", "/about", "2026-12-29"],
+    ["games", "/games", "2026-12-29"],
     ["site", "/news", "2026-12-28T07:45:46.000Z"],
     ["languages", "/ar/news", "2026-12-28T07:45:46.000Z"],
     ["languages", "/en/news", "2026-12-28T07:45:46.000Z"],

@@ -20,20 +20,21 @@ type Toast = { id: number; text: string; bad: boolean };
 /** How long an explanation stays on screen: longer text gets more reading time. */
 export const toastMs = (text: string) => Math.min(6000, 2200 + text.length * 45);
 export { MISS_GAP_MS, lostText };
-function logPlay(slug: string) {
+function logPlay(slug: string, onGuest: () => void) {
   // Signed-in learners keep their activity history; anonymous play sends nothing.
   fetch("/api/learning/auth", { credentials: "same-origin" })
     .then((r) => (r.ok ? r.json() : null))
-    .then((s) =>
-      s?.signedIn
+    .then((s) => {
+      if (s && !s.signedIn) onGuest();
+      return s?.signedIn
         ? fetch("/api/learning/action", {
             method: "POST",
             credentials: "same-origin",
             headers: { "Content-Type": "application/json" },
             body: JSON.stringify({ slug: "game-" + slug, action: "play" }),
           })
-        : null,
-    )
+        : null;
+    })
     .catch(() => {});
 }
 
@@ -94,6 +95,7 @@ export function GameShell({ def }: { def: GameDef }) {
   const [toast, setToast] = useState<Toast | null>(null);
   const toastTimer = useRef<number | undefined>(undefined);
   const [sound, setSound] = useState(false);
+  const [guest, setGuest] = useState(false);
   const [bests, setBests] = useState<number[]>([]);
   const runRef = useRef(run);
   const overRef = useRef(true);
@@ -230,7 +232,7 @@ export function GameShell({ def }: { def: GameDef }) {
     playSfx("whoosh");
     if (!logged.current) {
       logged.current = true;
-      logPlay(def.slug);
+      logPlay(def.slug, () => setGuest(true));
     }
     requestAnimationFrame(() => {
       stage.current?.focus({ preventScroll: true });
@@ -447,6 +449,13 @@ export function GameShell({ def }: { def: GameDef }) {
               בחירת רמה
             </button>
           </div>
+          {/* Said to the adult, after a win only, and never in the way of the next round. */}
+          {guest && result.won && (
+            <p className="arcade-parents">
+              להורים: חשבון חינמי שומר את המשחקים והדפים שלכם במקום אחד.{" "}
+              <a href={"/join?next=" + encodeURIComponent("/games/" + def.slug)}>הרשמה חינם</a>
+            </p>
+          )}
         </div>
       )}
       <p className="arcade-sr" role="status" aria-live="polite" aria-atomic="true">{message}</p>

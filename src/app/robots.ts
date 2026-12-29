@@ -11,6 +11,7 @@ const PRIVATE = [
   "/teacher",
   "/parent",
   "/login",
+  "/join",
   "/forgot",
   "/reset",
   "/invite",

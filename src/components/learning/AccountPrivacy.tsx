@@ -19,6 +19,7 @@ export function AccountPrivacy({
   receiving: boolean;
   subscribed: boolean;
 }) {
+  const t = useT();
   const [note, setNote] = useState("");
   const router = useRouter();
   async function go(mode: string) {
@@ -27,44 +28,71 @@ export function AccountPrivacy({
         mode,
         enabled: mode === "newsletter" ? !subscribed : !receiving,
       });
-      setNote(r.error || r.text || "ההעדפה נשמרה.");
+      setNote(t(r.error || r.text || "ההעדפה נשמרה."));
       if (r.ok) router.refresh();
     } catch {
-      setNote("שגיאת חיבור. נסו שוב.");
+      setNote(t("שגיאת חיבור. נסו שוב."));
     }
   }
   return (
     <details>
-      <summary>החשבון והפרטיות שלי</summary>
+      <summary>{t("החשבון והפרטיות שלי")}</summary>
       <div className="learn-buttons">
         {!verified && (
           <button onClick={() => go("verify")}>
-            שליחת קישור לאימות האימייל
+            {t("שליחת קישור לאימות האימייל")}
           </button>
         )}
         {verified && (
           <button onClick={() => go("receive")}>
             {receiving
-              ? "ביטול קבלת שיתופים והחלפת הקוד"
-              : "הפעלת קבלת משאבים בקוד אישי"}
+              ? t("ביטול קבלת שיתופים והחלפת הקוד")
+              : t("הפעלת קבלת משאבים בקוד אישי")}
           </button>
         )}
         {verified && (
           <button onClick={() => go("newsletter")}>
             {subscribed
-              ? "ביטול הדיוור השבועי"
-              : "הרשמה מרצון למדריכים באימייל פעם בשבוע"}
+              ? t("ביטול הדיוור השבועי")
+              : t("הרשמה מרצון למדריכים באימייל פעם בשבוע")}
           </button>
         )}
         <a href="/api/learning/account" download>
-          ייצוא הנתונים שלי
+          {t("ייצוא הנתונים שלי")}
         </a>
         <button onClick={() => go("delete")}>
-          בקשת קישור למחיקת חשבון הלמידה
+          {t("בקשת קישור למחיקת חשבון הלמידה")}
         </button>
       </div>
       <p role="status">{note}</p>
     </details>
+  );
+}
+/** The weekly e-mail, offered in plain sight. Only a confirmed address can turn it on, and only by its owner's click. */
+export function WeeklyGuide({ verified, subscribed }: { verified: boolean; subscribed: boolean }) {
+  const router = useRouter(), t = useT();
+  const [note, setNote] = useState(""), [busy, setBusy] = useState(false);
+  if (subscribed) return null;
+  return (
+    <aside className="join-strip">
+      <p>
+        <strong>{t("מדריך אחד בשבוע לאימייל")}</strong>
+        {verified ? t("ביום שישי: שלושה מדריכים ועדכונים חדשים. אפשר לבטל בלחיצה.") : t("קודם מאשרים את כתובת האימייל. שלחנו קישור בהרשמה, ואפשר לשלוח שוב.")}
+      </p>
+      <button type="button" className="join-go" disabled={busy} onClick={async () => {
+        setBusy(true);
+        try {
+          const r = await accountRequest(verified ? { mode: "newsletter", enabled: true } : { mode: "verify" });
+          setNote(t(r.error || r.text || "ההעדפה נשמרה."));
+          if (r.ok) router.refresh();
+        } catch {
+          setNote(t("שגיאת חיבור. נסו שוב."));
+        } finally {
+          setBusy(false);
+        }
+      }}>{verified ? t("הרשמה למדריך השבועי") : t("שליחת קישור האישור")}</button>
+      {note && <span role="status">{note}</span>}
+    </aside>
   );
 }
 export function RedeemLink({ kind }: { kind: string }) {

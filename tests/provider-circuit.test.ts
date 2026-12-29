@@ -100,3 +100,11 @@ describe("shared circuit across tracks", () => {
     expect((await prisma.providerCircuit.findUniqueOrThrow({ where: { provider: "openai" } })).failures).toBe(1);
   });
 });
+
+it("recognises an empty xAI balance without keeping the provider's sentence", async () => {
+  const { sanitizeProviderCode, classifyFailure } = await import("../src/lib/provider-circuit");
+  const code = sanitizeProviderCode({ code: "permission", error: "Your team 1234 has used all available credits or reached its monthly spending limit." });
+  expect(code).toBe("credit_balance_exhausted");
+  expect(classifyFailure(403, code)).toBe("quota");
+  expect(classifyFailure(403, sanitizeProviderCode({ error: "Invalid key abc" }))).toBe("auth");
+});

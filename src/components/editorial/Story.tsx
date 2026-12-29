@@ -26,6 +26,7 @@ import { DiceLab } from "./DiceLab";
 import { EnergyLab } from "./EnergyLab";
 import { NewsLanguages } from "./NewsLanguages";
 import { familyPath, familyStages } from "@/lib/learning/family-stages";
+import { JoinStrip } from "@/components/learning/JoinStrip";
 import { PrintPreview } from "@/components/learning/PrintPreview";
 import { allWorksheets } from "@/lib/learning/worksheet-catalog";
 import Link from "next/link";
@@ -204,7 +205,6 @@ export async function Story({
             fetchPriority="high"
           />
         </figure>
-        {!translated && <PrintPreview item={key} title={row.title} lang={lang} />}
         {sectionsOf(row.sections).length > 3 && (
           <details>
             <summary>{t("תוכן המדריך")}</summary>
@@ -303,17 +303,12 @@ export async function Story({
             </li>
           ))}
         </ul>
-        <p>
-          {t("דירוג השימושיות")} ·{" "}
-          {rating._count.rating
-            ? rating._avg.rating?.toFixed(1) +
-              " " +
-              t("מתוך 5") +
-              " (" +
-              rating._count.rating +
-              ")"
-            : t("טרם התקבלו דירוגים")}
-        </p>
+        {rating._count.rating > 0 && (
+          <p>
+            {t("דירוג השימושיות")} · {rating._avg.rating?.toFixed(1)} {t("מתוך 5")} ({rating._count.rating})
+          </p>
+        )}
+        <PrintPreview item={key} title={row.title} lang={lang} />
         <ResourceActions
           version={row.version}
           slug={key}
@@ -322,6 +317,7 @@ export async function Story({
           available={["download", "print", "share", "save", "rate", "report"]}
         />
         </>}
+        <JoinStrip kind="story" />
         <Link href={"/news/editorial#corrections"}>{t("בקשת תיקון")}</Link>
       </article>
     </SiteFrame>

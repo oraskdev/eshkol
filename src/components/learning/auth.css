@@ -1,0 +1,46 @@
+.auth-form { display: grid; gap: 14px; }
+.auth-form form { display: grid; gap: 10px; }
+.auth-form label { display: grid; gap: 4px; font-weight: 600; }
+.auth-form input:not([type="checkbox"]) { min-height: 48px; font-size: 16px; padding: 8px 12px; background: #fff; border: 1px solid #8296ad; border-radius: 10px; width: 100%; }
+.auth-form .agree { display: flex; align-items: center; gap: 10px; min-height: 44px; font-weight: 500; cursor: pointer; }
+.auth-form .agree input { width: 22px; height: 22px; flex: none; }
+.auth-form button { min-height: 48px; cursor: pointer; font-weight: 650; }
+.auth-form .market-button { width: 100%; border-radius: 10px; }
+.auth-tabs { display: grid; grid-template-columns: 1fr 1fr; gap: 4px; padding: 4px; background: #e8eef6; border-radius: 12px; }
+.auth-form .auth-tabs button { border: 0; border-radius: 9px; background: transparent; color: #142746; min-height: 44px; }
+.auth-form .auth-tabs button[aria-pressed="true"] { background: #fff; color: #1158bb; box-shadow: 0 1px 4px #14274626; }
+.auth-form .auth-google { display: flex; align-items: center; justify-content: center; gap: 10px; width: 100%; background: #fff; color: #1f1f1f; border: 1px solid #747775; border-radius: 10px; font-size: 16px; }
+.auth-or { display: flex; align-items: center; gap: 10px; margin: 0; color: #475c74; font-size: 14px; }
+.auth-or::before, .auth-or::after { content: ""; flex: 1; border-top: 1px solid #cfdae4; }
+.auth-form .auth-plain { justify-self: start; min-height: 36px; background: none; border: 0; padding: 0; color: #125bbc; text-decoration: underline; text-underline-offset: 4px; font-weight: 500; }
+.auth-form .auth-error { margin: 0; padding: 10px 12px; border-radius: 10px; background: #fdecec; color: #8f1d1d; }
+.auth-form .auth-note { margin: 0; }
+.auth-form .auth-note:empty { display: none; }
+.auth-form small a { text-decoration: underline; }
+
+.join-layout { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 420px); gap: 32px; align-items: start; margin-top: 20px; }
+.join-card { background: #fff; border: 1px solid #dce4ed; border-radius: 18px; padding: 22px; box-shadow: 0 10px 30px #1427460f; }
+.join-why { list-style: none; margin: 0; padding: 0; display: grid; gap: 14px; }
+.join-why li { display: grid; grid-template-columns: 40px 1fr; gap: 12px; align-items: start; }
+.join-why .portal-icon { display: grid; place-items: center; width: 40px; height: 40px; border-radius: 12px; background: #e6f0ff; color: #1158bb; font-size: 20px; }
+.join-why strong { display: block; }
+.join-why span { color: #405771; }
+.join-strip { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 12px 24px; margin: 28px 0 8px; padding: 18px 20px; border: 1px solid #b9d2f6; border-radius: 16px; background: #edf4ff; }
+.join-strip p { margin: 0; flex: 1 1 260px; }
+.join-strip strong { display: block; font-size: 18px; }
+.join-strip nav { display: flex; flex-wrap: wrap; align-items: center; gap: 8px 16px; }
+.portal .join-go { display: inline-flex; align-items: center; justify-content: center; min-height: 44px; padding: 8px 18px; border-radius: 10px; background: #1763db; color: #fff !important; font-weight: 650; text-decoration: none !important; }
+.portal .join-in { display: inline-flex; align-items: center; min-height: 44px; color: #125bbc; text-decoration: underline; text-underline-offset: 4px; }
+@media (max-width: 840px) {
+  .join-layout { grid-template-columns: minmax(0, 1fr); gap: 24px; }
+  .join-layout > .join-card { order: -1; }
+}
+.my-area .my-email { color: #475c74; }
+.my-area .learn-buttons a { display: inline-flex; align-items: center; min-height: 44px; padding: 8px 16px; border: 1px solid #ccd7e3; border-radius: 10px; background: #fff; color: #125bbc; }
+.my-cards { list-style: none; margin: 0 0 20px; padding: 0; display: grid; grid-template-columns: repeat(auto-fill, minmax(min(100%, 250px), 1fr)); gap: 10px; }
+.my-cards li { display: flex; flex-direction: column; background: #fff; border: 1px solid #dce4ed; border-radius: 14px; }
+.my-cards a { flex: 1; padding: 12px 16px; }
+.my-cards strong { display: block; unicode-bidi: plaintext; }
+.my-cards button { align-self: start; min-height: 44px; padding: 0 16px; color: #475c74; text-decoration: underline; font-size: 14px; }
+.my-empty { padding: 18px 20px; border-radius: 14px; background: #edf4ff; }
+.my-empty a { color: #125bbc; text-decoration: underline; }

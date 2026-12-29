@@ -1,12 +1,14 @@
 "use client";
+import { useT } from "@/lib/i18n/client";
 import { useState } from "react";
 import { personas } from "@/lib/learning/catalog";
 export function AccountControls({ current }: { current: string | null }) {
+  const t = useT();
   const [note, setNote] = useState("");
   return (
     <div className="learn-buttons">
       <label>
-        התפקיד שלי{" "}
+        {t("התפקיד שלי")}{" "}
         <select
           defaultValue={current || ""}
           onChange={async (e) => {
@@ -19,12 +21,12 @@ export function AccountControls({ current }: { current: string | null }) {
               }),
             });
             if (r.ok) location.reload();
-            else setNote("ההעדפה לא נשמרה.");
+            else setNote(t("ההעדפה לא נשמרה."));
           }}
         >
-          <option value="">ללא העדפה</option>
+          <option value="">{t("ללא העדפה")}</option>
           {personas.map((x) => (
-            <option key={x}>{x}</option>
+            <option key={x} value={x}>{t(x)}</option>
           ))}
         </select>
       </label>
@@ -38,7 +40,7 @@ export function AccountControls({ current }: { current: string | null }) {
           if (r.ok) location.assign("/");
         }}
       >
-        יציאה מחשבון הלמידה
+        {t("יציאה מחשבון הלמידה")}
       </button>
       <span role="status">{note}</span>
     </div>

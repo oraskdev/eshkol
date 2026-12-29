@@ -1,13 +1,8 @@
 import type { PrismaClient } from "@prisma/client";
 import { createHash } from "node:crypto";
-import { sendEmail } from "../../src/lib/email";
+import { digestEnabled, sendEmail } from "../../src/lib/email";
 export async function weeklyDigest(db: PrismaClient, now = new Date()) {
-  if (
-    !process.env.RESEND_API_KEY ||
-    !process.env.EMAIL_FROM ||
-    process.env.KITA_DIGEST === "off"
-  )
-    return;
+  if (!digestEnabled()) return;
   const local = new Intl.DateTimeFormat("en-GB", {
     timeZone: "Asia/Jerusalem",
     weekday: "short",

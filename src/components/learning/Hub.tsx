@@ -42,6 +42,12 @@ export async function Hub({
           <h1>{title}</h1>
           <p>{desc}</p>
         </header>}
+        {t.locale !== "he" && (
+          <p className="hebrew-note">
+            {t("רוב החומרים כתובים בעברית.")}{" "}
+            {t.locale === "ru" && <Link href="/russian#russian-materials">{t("לחומרים בשפה שלכם")}</Link>}
+          </p>
+        )}
         {t.locale === "he" && center === "games" &&
           <Link href="/parents/kita-alef">{t("משחקים לכיתה א׳")}</Link>}
         {t.locale === "he" && (center === "parents" || center === "kindergarten") &&

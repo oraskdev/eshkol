@@ -6,16 +6,20 @@ import "@/components/learning/portal.css";
 import "@/components/learning/home.css";
 import { PortalNav } from "@/components/learning/PortalNav";
 import Link from "next/link";
+import { cookies } from "next/headers";
 import { getT } from "@/lib/i18n/server";
+import { learningCookie } from "@/lib/learning/access";
 
 export async function SiteFrame({ children }: { children: React.ReactNode }) {
-  const t = await getT();
+  const [t, jar] = await Promise.all([getT(), cookies()]);
+  // The cookie lives exactly as long as the session, so no database read is needed on public pages.
+  const signedIn = jar.has(learningCookie);
   return (
     <div className="market portal" data-no-nikud>
       <a className="skip-content" href="#site-content">
         {t("דילוג לתוכן")}
       </a>
-      <PortalNav />
+      <PortalNav signedIn={signedIn} />
       <main id="site-content" tabIndex={-1}>
         {children}
       </main>
@@ -23,6 +27,8 @@ export async function SiteFrame({ children }: { children: React.ReactNode }) {
         <Link href="/" className="market-wordmark" dir="ltr">
           <Wordmark />
         </Link>
+        <Link href="/about">{t("על KitaAlef")}</Link>
+        {signedIn ? <Link href="/dashboard" prefetch={false}>{t("האזור שלי")}</Link> : <Link href="/join" prefetch={false}>{t("הרשמה חינם או כניסה")}</Link>}
         <Link id="contact-entry" href="/custom-apps#contact">
           {t("אפליקציות לכיתות ולגנים")}
         </Link>

@@ -6,6 +6,8 @@ import { matchNews } from "@/lib/editorial/news-search";
 import { editionsFor, newsFeed } from "@/lib/editorial/news-editions";
 import { localePath } from "@/lib/i18n/config";
 import { NewsLanguages } from "./NewsLanguages";
+import { JoinStrip } from "@/components/learning/JoinStrip";
+import { MoreItems } from "@/components/learning/MoreItems";
 import { FamilyLinks } from "@/components/learning/FamilyLinks";
 import { textLang, titleAttrs, type ContentLang } from "@/lib/i18n/config";
 import Link from "next/link";
@@ -22,6 +24,8 @@ import {
 } from "@/lib/editorial/read";
 import { getT } from "@/lib/i18n/server";
 
+/** Cards shown at once; older ones are folded below. */
+const FIRST = 18;
 const guideLanguages: [ContentLang, string][] = [["ar", "מדריכים בערבית"], ["ru", "מדריכים ברוסית"]];
 
 export async function Archive({
@@ -124,23 +128,6 @@ export async function Archive({
           <button>{t("חיפוש")}</button>
         </form>
         {channel === "news" && rows.length > 0 && (
-          <p>
-            <a href="#news-results">
-              {q ? t("דילוג לתוצאות בחדשות") : t("דילוג לכתבות האחרונות")}
-            </a>
-          </p>
-        )}
-        {linkedActivities.map(activity => (
-          <p key={activity.slug}>
-            <a href={localePath(t.locale, "/news/" + activity.slug) + "#" + activity.anchor}>
-              {activity.title[t.locale]}
-            </a>
-          </p>
-        ))}
-        {channel === "news" && !q && <CountingReaders locale={t.locale} showStory={rows.some(row => row.slug === countingStory)} />}
-        {channel === "news" && !q && <ShelfSample locale={t.locale} showStory={rows.some(row => row.slug === censusStory)} />}
-        {t.locale === "he" && !q && !category && <FamilyLinks />}
-        {channel === "news" && rows.length > 0 && (
           <h2 id="news-results" tabIndex={-1} style={{ scrollMarginTop: "7rem" }}>
             {q ? t("תוצאות בחדשות") : t("כתבות מהחדשה לישנה")} <bdi>({rows.length})</bdi>
           </h2>
@@ -162,7 +149,12 @@ export async function Archive({
                 )
               );
             })
-          : cards(main)}
+          : (
+            <>
+              {cards(main.slice(0, FIRST))}
+              <MoreItems count={main.length - FIRST} title={t(channel === "news" ? "כתבות קודמות" : "עוד מדריכים במדור")}>{cards(main.slice(FIRST))}</MoreItems>
+            </>
+          )}
         {guideLanguages.map(([lang, name]) => {
           const group = inLanguage(lang);
           return group.length > 0 && (
@@ -179,6 +171,26 @@ export async function Archive({
             </section>
           );
         })}
+        {channel === "news" && !q && (
+          <section aria-labelledby="news-activities">
+            <h2 id="news-activities">{t("מהחדשות אל הכיתה")}</h2>
+            <CountingReaders locale={t.locale} showStory={rows.some(row => row.slug === countingStory)} />
+            <ShelfSample locale={t.locale} showStory={rows.some(row => row.slug === censusStory)} />
+            <MoreItems count={linkedActivities.length} title={t("שאלות לכיתה מתוך הכתבות")}>
+              <ul>
+                {linkedActivities.map(activity => (
+                  <li key={activity.slug}>
+                    <a href={localePath(t.locale, "/news/" + activity.slug) + "#" + activity.anchor}>
+                      {activity.title[t.locale]}
+                    </a>
+                  </li>
+                ))}
+              </ul>
+            </MoreItems>
+          </section>
+        )}
+        {t.locale === "he" && !q && !category && <FamilyLinks />}
+        {!q && <JoinStrip kind="story" />}
         {!rows.length && (
           <p>
             {q
