@@ -1,3 +1,4 @@
+import { NewsSkills, SkillJump } from "./NewsSkills";
 import { NewsActivities } from "./NewsActivities";
 import { NewsEvidence } from "./NewsEvidence";
 import evidence from "./NewsEvidence.module.css";
@@ -131,7 +132,10 @@ export async function Archive({
           <button>{t("חיפוש")}</button>
         </form>
         {channel === "news" && (!q || linkedActivities.length > 0) && (
-          <a href="#news-activities" className={evidence.jump}>{t("מהחדשות אל הכיתה")}</a>
+          <div className={evidence.jumps}>
+            <a href="#news-activities" className={evidence.jump}>{t("מהחדשות אל הכיתה")}</a>
+            {!q && linkedActivities.length > 0 && <SkillJump locale={t.locale} />}
+          </div>
         )}
         {channel === "news" && rows.length > 0 && (
           <h2 id="news-results" tabIndex={-1} style={{ scrollMarginTop: "7rem" }}>
@@ -191,17 +195,7 @@ export async function Archive({
             {!q && <>
               <CountingReaders locale={t.locale} showStory={rows.some(row => row.slug === countingStory)} />
               <ShelfSample locale={t.locale} showStory={rows.some(row => row.slug === censusStory)} />
-              <MoreItems count={linkedActivities.length} title={t("שאלות לכיתה מתוך הכתבות")}>
-                <ul>
-                  {linkedActivities.map(activity => (
-                    <li key={activity.slug}>
-                      <a href={localePath(t.locale, "/news/" + activity.slug) + "#" + activity.anchor}>
-                        {activity.title[t.locale]}
-                      </a>
-                    </li>
-                  ))}
-                </ul>
-              </MoreItems>
+              <NewsSkills locale={t.locale} available={linkedActivities} />
             </>}
           </NewsActivities>
         )}

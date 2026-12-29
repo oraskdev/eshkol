@@ -30,3 +30,35 @@
   .lesson details::details-content { content-visibility: visible; }
   .jump { display: none; }
 }
+
+.jumps { display: flex; flex-wrap: wrap; column-gap: 1.5rem; }
+.skills { margin-block: 1.25rem; line-height: 1.6; overflow-wrap: anywhere; }
+.skills h3 { scroll-margin-top: 7rem; }
+.skills > details {
+  background: white;
+  border: 1px solid #b7cee5;
+  border-radius: .75rem;
+  padding-inline: 1rem;
+  margin-top: .65rem;
+  color: #143658;
+}
+.skills summary {
+  cursor: pointer;
+  font-weight: 700;
+  color: #07564f;
+  padding-block: .8rem;
+  min-height: 44px;
+}
+.skills details details {
+  background: #f2f8ff;
+  border-inline-start: .25rem solid #00675f;
+  padding-inline: .8rem;
+  margin-block: .6rem;
+}
+.skills details details p { padding-bottom: .75rem; }
+.skills :focus-visible { outline: 3px solid #1452a0; outline-offset: 2px; }
+@media print {
+  .jumps { display: none; }
+  .skills details[open] { break-inside: avoid; }
+  .skills details[open] details::details-content { content-visibility: visible; }
+}

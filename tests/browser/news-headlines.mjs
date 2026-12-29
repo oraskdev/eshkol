@@ -51,6 +51,27 @@ export async function checkNewsHeadlines(browser, base) {
       const text = await printActivity(ctx,lesson);
       for (const n of ["72","120","60"]) assert.ok(text.includes(n));
       await page.setViewportSize({width:320,height:850});
+      await page.locator('a[href="#news-skills"]').press("Enter");
+      await page.locator("#news-skills:target").waitFor();
+      const group = page.locator('section[aria-labelledby="news-skills"] > details').first();
+      const skill = {he:"אחוזים ותקציב",en:"Percentages and budgets",ar:"النسب المئوية والميزانية",ru:"Проценты и бюджет"}[lang];
+      assert.ok((await group.locator("summary").first().innerText()).includes(skill));
+      await group.locator("summary").first().press("Enter");
+      await group.locator("details summary").press("Enter");
+      assert.match(await group.locator("details p").innerText(), /100/);
+      assert.equal(await group.locator("a").first().getAttribute("href"),target);
+      for (const width of [320,390,430,768,1440]) {
+        await page.setViewportSize({width,height:850});
+        assert.ok(await group.evaluate(el => el.scrollWidth <= el.clientWidth + 1 &&
+          Array.from(el.querySelectorAll("summary,a")).every(n => n.getBoundingClientRect().height >= 44)));
+      }
+      const print = await printActivity(ctx,group);
+      assert.ok(print.includes("100") && print.includes("80"));
+      const bySkill = await page.goto(origin+path+"?q="+encodeURIComponent(skill),{waitUntil:"domcontentloaded"});
+      assert.equal(bySkill.status(),200);
+      assert.equal(await page.locator('section[aria-labelledby="news-activities"] a[href="'+target+'"]').count(),1);
+      assert.equal(await page.locator("#news-skills").count(),0);
+      await page.setViewportSize({width:320,height:850});
       const search = await page.goto(origin+path+"?q="+encodeURIComponent(query),{waitUntil:"domcontentloaded"});
       assert.equal(search.status(),200);
       const robots = await page.locator('meta[name="robots"]').evaluateAll(els=>els.map(el=>el.content));

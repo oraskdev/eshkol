@@ -530,6 +530,8 @@ it("moves activity receipts into the preceding week at Israel midnight and expir
   const midnight = await panel("2026-12-21T22:00:00Z");
   expect(midnight).toContain("בשבעת הימים המלאים הקודמים · אישורי IndexNow 1 מתוך 4 · ממתינים לאימות 1");
   expect(midnight).toContain("התקבלו 1 · ממתינים לאימות מפתח 1 · ללא אישור עדכני 2");
+  expect(midnight).toContain("התקבלו 0 מתוך 1 · ממתינים לאימות מפתח 1");
+  expect(midnight.match(/ללא אישור שמור 1/g)).toHaveLength(2);
   expect(midnight.match(/#voice-lab/g)).toHaveLength(4);
   expect(midnight).toContain("21/12/2026");
   expect(await panel("2026-12-28T21:59:59Z")).toContain("#voice-lab");
@@ -538,6 +540,7 @@ it("moves activity receipts into the preceding week at Israel midnight and expir
   const revised = await panel("2026-12-21T22:00:00Z");
   expect(revised).toContain("אישורי IndexNow 0 מתוך 1");
   expect(revised).toContain("האישור קדם לעדכון המהדורה");
+  expect(revised).toContain("התקבלו 0 מתוך 1 · אישור קודם לעדכון 1");
   expect(revised).not.toContain("/en/news/");
   await prisma.publication.update({where:{slug},data:{status:"DRAFT",updatedAt:sent}});
   expect(await panel("2026-12-21T22:00:00Z")).not.toContain("#voice-lab");

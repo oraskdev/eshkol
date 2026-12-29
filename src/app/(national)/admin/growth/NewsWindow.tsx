@@ -270,8 +270,17 @@ export function ActivitySubmissions({ rows, report }: {
       {LOCALES.map(locale => {
         const editions = current.filter(row => row.locale === locale);
         if (!editions.length) return null;
+        const confirmed = editions.filter(row => row.ack?.status === 200).length;
+        const waiting = editions.filter(row => row.ack?.status === 202).length;
+        const outdated = editions.filter(row => row.stale).length;
+        const missing = editions.filter(row => !row.ack && !row.stale).length;
         return <details key={locale}>
-          <summary><bdi lang={locale}>{LOCALE_NAMES[locale]}</bdi> · ללא אישור {editions.filter(row => !row.ack).length}</summary>
+          <summary>
+            <bdi lang={locale}>{LOCALE_NAMES[locale]}</bdi> · התקבלו {confirmed} מתוך {editions.length}
+            {waiting > 0 && <> · ממתינים לאימות מפתח {waiting}</>}
+            {outdated > 0 && <> · אישור קודם לעדכון {outdated}</>}
+            {missing > 0 && <> · ללא אישור שמור {missing}</>}
+          </summary>
           <ul className="growth-bars weekly-languages">
             {editions.map(({path, anchor, title, ack, published, stale}) => <li key={path}>
               <div><a href={path+"#"+anchor} hrefLang={locale}><bdi lang={locale}>{title}</bdi></a></div>
