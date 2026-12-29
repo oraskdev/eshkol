@@ -1,6 +1,6 @@
 {
   "specification": "Master Completion, Growth Intelligence & Autonomous Operations, sections 1–26",
-  "verifiedAt": "2026-12-29T06:00:42+00:00",
+  "verifiedAt": "2026-12-29T06:19:34+00:00",
   "verifiedRelease": "f2252956d9d4381a40c9aab391c0e3c0e44af417",
   "worksheetsAutomation": "Automation_e58f29f628588191a7618304ed85e1d5",
   "growthAutomation": "Automation_129a876ce01081918ed3114a92204970",
@@ -186,9 +186,9 @@
       "qualityVerification": "Recounted 2,496 eligible difficulty cells and 624 URL unions. All passed, including the stricter same-grade lesson and distinct-prompt check. Verified 119 live unions at ten. Keep 2,147 pairs separate.",
       "dependencies": "age-matched-source-v1 production API",
       "status": "met",
-      "productionEvidence": "content/completion/worksheet-6e27af1b-live.json",
+      "productionEvidence": "content/completion/worksheet-f2252956-live.json",
       "nextAction": "Recheck on release or eligibility changes. Keep unsupported pairs separate pending age-matched sources. Preserve PR 724.",
-      "lastCheckedAt": "2026-12-29T04:12:13+00:00",
+      "lastCheckedAt": "2026-12-29T06:19:34+00:00",
       "inventoryEvidence": "content/completion/worksheet-eligible-status.json",
       "preschoolAudit": {
         "thresholdChanges": [],
@@ -212,9 +212,9 @@
       "qualityVerification": "34 links remain for editorial age review, with 27 disjoint and 7 partial overlaps. Excluding mismatched grades leaves every eligible cell at ten or higher.",
       "dependencies": "Protected QA sessions and print receipts",
       "status": "in_progress",
-      "productionEvidence": "content/completion/worksheet-6e27af1b-live.json",
+      "productionEvidence": "content/completion/worksheet-f2252956-live.json",
       "nextAction": "Review Grade 10 English reading links next. Retain supported exact-age assignments.",
-      "lastCheckedAt": "2026-12-29T04:12:13+00:00"
+      "lastCheckedAt": "2026-12-29T06:19:34+00:00"
     },
     {
       "section": "12",
@@ -225,9 +225,9 @@
       "qualityVerification": "Ten live previews matched regenerated originals. Checked signed local access and 20 QR footers. Prior full static print audit remains linked. Live guests denied. Privileged live downloads and physical printing unverified.",
       "dependencies": "Per-file PDF and decoded QR evidence",
       "status": "in_progress",
-      "productionEvidence": "content/completion/worksheet-6e27af1b-live.json",
+      "productionEvidence": "content/completion/worksheet-f2252956-live.json",
       "nextAction": "Complete remaining signed export and assistive technology checks. Physical printing unverified.",
-      "lastCheckedAt": "2026-12-29T04:12:13+00:00"
+      "lastCheckedAt": "2026-12-29T06:19:34+00:00"
     },
     {
       "section": "13",
@@ -523,9 +523,10 @@
       "qualityVerification": "7,081 standalone URLs matched the production worksheet sitemap. No additions or removals.",
       "dependencies": "Verified educational resources",
       "status": "met",
-      "productionEvidence": "content/completion/worksheet-6e27af1b-live.json",
+      "productionEvidence": "content/completion/worksheet-f2252956-live.json",
       "nextAction": "Verify current production and complete remaining educational scope",
-      "lastCheckedAt": "2026-12-29T04:12:13+00:00"
+      "lastCheckedAt": "2026-12-29T06:19:34+00:00",
+      "languageReview": "Separate from age-matched-source-v1. 109 cells across 28 eligible pairs have fewer than ten Hebrew worksheets. With a same-grade linked lesson the figure is 125 cells across 32 pairs. See the worksheetReleaseRecheck language evidence."
     },
     "toolsAndGames": {
       "target": 300,
@@ -4175,21 +4176,26 @@
     "pendingInspectionFile": "content/completion/credential-lab-dec27-live.json#activeInspectionPaths"
   },
   "worksheetReleaseRecheck": {
-    "checkedAt": "2026-12-29T04:12:13+00:00",
-    "release": "6e27af1bf92628f2dde944d5279fac5a1dc0c0e7",
-    "report": "docs/KitaAlef-WORKSHEET-RECHECK-2026-12-29.md",
-    "evidence": "content/completion/worksheet-6e27af1b-live.json",
+    "checkedAt": "2026-12-29T06:19:34+00:00",
+    "release": "f2252956d9d4381a40c9aab391c0e3c0e44af417",
+    "report": "docs/KitaAlef-WORKSHEET-LANGUAGES-2026-12-29.md",
+    "evidence": "content/completion/worksheet-f2252956-live.json",
     "eligibleCells": 2496,
     "belowMinimum": 0,
     "verifiedUnions": 624,
     "reviewOnlyCount": 2147,
-    "pendingInspectionFile": "content/completion/worksheet-6e27af1b-live.json#activeInspectionPaths",
+    "pendingInspectionFile": "content/completion/worksheet-f2252956-live.json#activeInspectionPaths",
     "pendingCount": 2414,
     "pendingPullRequest": 724,
     "cellsAtMinimum": 1064,
     "unionsAtMinimum": 119,
     "lessonReviewCount": 34,
-    "additionalURLsWithoutVerdicts": 276
+    "additionalURLsWithoutVerdicts": 276,
+    "hebrewOnlyBelowTen": 109,
+    "hebrewOnlyPairsBelowTen": 28,
+    "hebrewSameGradeLessonBelowTen": 125,
+    "hebrewSameGradeLessonPairsBelowTen": 32,
+    "languageEvidence": "content/completion/worksheet-f2252956-live.json#languageAudit"
   },
   "studyWindowVerification": {
     "verifiedAt": "2026-12-27T17:13:03.471309+00:00",

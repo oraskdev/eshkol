@@ -1,5 +1,7 @@
 # Worksheet UX and curriculum correction — integrated with latest preview implementation
 
+[December 29 · Worksheet coverage and language breakdown](KitaAlef-WORKSHEET-LANGUAGES-2026-12-29.md) · [Live evidence](../content/completion/worksheet-f2252956-live.json)
+
 [December 29 · Worksheet coverage after the account and News releases](KitaAlef-WORKSHEET-RECHECK-2026-12-29.md) · [Live evidence](../content/completion/worksheet-6e27af1b-live.json)
 
 [December 29 · Grades 7–9 · Reading English notices](KitaAlef-ENGLISH-READING-2026-12-29.md) · [Live checks](../content/completion/worksheet-54877446-live.json)
@@ -26,7 +28,7 @@
 
 [December 27 · Preschool listening and story activities](KitaAlef-PRESCHOOL-LISTENING-2026-12-27.md) · [Live evidence](../content/completion/preschool-listening-dec27-live.json)
 
-All 2,484 eligible difficulty cells and 621 unique-URL unions reached ten without general preschool labels. The latest checks cover 39 live signed PDFs and previews, plus 6,579 locally rendered printables. Historical item review remains open.
+As of December 29, all 2,496 eligible difficulty cells and 624 unique-URL unions reached ten even after excluding general preschool labels. A separate language review found 109 cells with fewer than ten Hebrew worksheets. The current sample covers ten live previews and ten protected originals on an isolated production build. The previous full render covered 6,579 static printables. Historical item review remains open.
 
 This change supersedes PR #69. It preserves the newer public first-page PDF raster preview, protected originals, current content batches and existing canonical URLs.
 
