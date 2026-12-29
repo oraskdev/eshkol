@@ -22,3 +22,18 @@ it("does not turn missing or impossible coverage into a metric", () => {
     expect(indexingTrend([{...last,...change}],now)).toBeNull();
   }
 });
+
+it("compares only consecutive valid days and distinguishes missing inspections from zero results", () => {
+  const prior = { ...last, date: "2026-12-09", totalUrls: 110, inspected: 65, indexed: 8 };
+  expect(indexingTrend([prior, last], now)?.comparison).toEqual({
+    totalUrls: 10, inspected: 0, indexed: -8, unconfirmed: 8, uninspected: 10,
+  });
+  for (const day of [{ ...prior, date: "2026-12-08" }, { ...prior, inspected: 7 }]) {
+    expect(indexingTrend([last, day], now)?.comparison).toBeNull();
+  }
+  for (const days of [[{ ...prior, inspected: 0, indexed: 0 }, last], [prior, { ...last, inspected: 0 }]]) {
+    expect(indexingTrend(days, now)?.comparison).toMatchObject({
+      indexed: null, unconfirmed: null, totalUrls: 10,
+    });
+  }
+});

@@ -1,0 +1,13 @@
+.lab { padding: clamp(.75rem,3vw,1.5rem); border: 1px solid #99b9c6; border-radius: 1rem; background: #f5faff; color: #142746; margin-block: 1.5rem; }
+.lab fieldset { border: 0; padding: 0; margin: 0; min-width: 0; }
+.lab legend { font-weight: bold; margin-bottom: .6rem; }
+.group, .stepper, .row { display: flex; align-items: center; gap: .5rem; flex-wrap: wrap; }
+.row { border-top: 1px solid #b4cad8; padding-block: .8rem; justify-content: space-between; }
+.stepper b { min-width: 2ch; text-align: center; }
+.lab button { padding: .5rem .75rem; min-width: 44px; min-height: 44px; font: inherit; font-weight: bold; border-radius: .7rem; border: 1px solid #115954; background: white; color: #115954; cursor: pointer; }
+.lab button[aria-pressed="true"] { background: #115954; color: white; box-shadow: inset 0 0 0 3px white; }
+.lab button[aria-disabled="true"] { color: #596471; border-color: #8e9ba9; background: #eff3f6; cursor: default; }
+.lab button:focus-visible { outline: 3px solid #1b45b5; outline-offset: 2px; }
+.result { background: #e3f4ee; padding: .85rem; border-inline-start: 4px solid #115954; margin-block: .75rem 1.2rem; }
+.result p { margin: .3rem 0 0; }
+@media print { .lab { display: none; } }
