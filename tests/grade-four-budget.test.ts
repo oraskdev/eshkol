@@ -109,3 +109,14 @@ it("balances the ledger, transfers and capped donations, then simulates refundab
   expect(play([1,0,2])).toBe(-1);
   check(9,[[upfront[0],games[0][1]],[],[40-upfront[0]-upfront[1],40-games[0][0]-games[1][0]],[play([2,0,1])]]);
 });
+
+it("ties all forty current decisions and solutions to the reviewed Grade 4 print files", async () => {
+  const { workedTaskDigest } = await import("../src/lib/editorial/verified-worksheet-tasks");
+  const { default: reviews } = await import("../content/completion/verified-worksheet-tasks.json");
+  const receipt = "grade-four-budget-print-2026-12-29.json";
+  const print = JSON.parse(readFileSync("content/completion/" + receipt, "utf8"));
+  const worksheets = Object.fromEntries(names.map(name => [name, answers[name].map(workedTaskDigest)]));
+  expect(print.worksheets).toEqual(worksheets);
+  expect(reviews.find(r => r.receipt === receipt)).toEqual({ receipt, release: print.release, worksheets });
+  expect(print.signedPDFs.map((pdf: {slug: string}) => pdf.slug)).toEqual(names);
+});
