@@ -227,10 +227,10 @@ it("exposes the editorial modification date for revised measurement material acr
     ["tools", "/tools/displaced-volume-per-object", "2026-12-05"],
     ["site", "/about", "2026-12-29"],
     ["games", "/games", "2026-12-29"],
-    ["site", "/news", "2026-12-29T04:51:48.277Z"],
-    ["languages", "/ar/news", "2026-12-29T04:51:48.277Z"],
-    ["languages", "/en/news", "2026-12-29T04:51:48.277Z"],
-    ["languages", "/ru/news", "2026-12-29T04:51:48.277Z"],
+    ["site", "/news", "2026-12-29T06:43:45.890Z"],
+    ["languages", "/ar/news", "2026-12-29T06:43:45.890Z"],
+    ["languages", "/en/news", "2026-12-29T06:43:45.890Z"],
+    ["languages", "/ru/news", "2026-12-29T06:43:45.890Z"],
     ["site", "/stock-market-for-kids", "2026-12-14"],
     ["languages", "/ru/stock-market-for-kids/charts", "2026-12-14"],
     ["languages", "/ar/stock-market-for-kids", "2026-12-14"],
@@ -598,7 +598,7 @@ it("gives Hebrew source pages the same sitemap links as their translations", asy
 
 it("dates news hubs from the newest eligible card in each language, even after corrections", async () => {
   const now = new Date("2026-12-30T11:00:00Z");
-  const publishedAt = new Date("2026-12-29T06:30:00Z");
+  const publishedAt = new Date("2026-12-30T06:30:00Z");
   const { default: notices } = await import("../content/news/education-notices.json");
   const card = notices.find(n => n.slug === "vermont-writing-technology")!;
   const original = vi.spyOn(prisma.publication, "findFirst").mockResolvedValue({publishedAt: now} as never);

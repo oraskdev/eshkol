@@ -254,11 +254,11 @@ const recorded: Record<string, string> = {
   "/learn/linear-search-worst-case": "2026-12-17",
   "/learn/binary-search-interval": "2026-12-17",
   "/about": "2026-12-29",
-  // The four News catalogs now include a headline lesson and direct activity links from search.
-  "/news": "2026-12-29T04:51:48.277Z",
-  "/ar/news": "2026-12-29T04:51:48.277Z",
-  "/ru/news": "2026-12-29T04:51:48.277Z",
-  "/en/news": "2026-12-29T04:51:48.277Z",
+  // News catalogs group classroom activities by skill and include worked examples.
+  "/news": "2026-12-29T06:43:45.890Z",
+  "/ar/news": "2026-12-29T06:43:45.890Z",
+  "/ru/news": "2026-12-29T06:43:45.890Z",
+  "/en/news": "2026-12-29T06:43:45.890Z",
   "/news/editorial": "2026-12-14",
   // First published in 8e2e54f on 14 December, including the translated editions.
   "/ar/stock-market-for-kids": "2026-12-14",
