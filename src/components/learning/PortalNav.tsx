@@ -108,7 +108,7 @@ export function PortalNav({ signedIn = false }: { signedIn?: boolean }) {
             ) : path !== "/join" && (
               <>
                 <Link className="top-login" href={login} prefetch={false}>{t("כניסה")}</Link>
-                <Link className="top-account" href={join} prefetch={false}>{t("הרשמה")}<span>{t("חינם")}</span></Link>
+                <Link className="top-account" href={join} prefetch={false}>{t("הרשמה")}<span>{" " + t("חינם")}</span></Link>
               </>
             )}
             <button

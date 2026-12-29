@@ -21,6 +21,7 @@ import { findColoring } from "@/lib/learning/coloring";
 import { getT } from "@/lib/i18n/server";
 import "@/components/learning/auth.css";
 import { LocaleProvider } from "@/lib/i18n/client";
+import { gradeLabel } from "@/lib/i18n/grades";
 import { accountDict } from "@/lib/i18n/dict/account";
 import { learner } from "@/lib/learning/access";
 import { prisma } from "@/lib/db";
@@ -162,7 +163,7 @@ export default async function Dashboard() {
       <LocaleProvider locale={t.locale} dict={accountDict(t.locale)}>
       <section className="library my-area">
         <h1 id="account">{t("האזור שלי")}</h1>
-        <p dir="ltr" className="my-email">{a.email}</p>
+        <p className="my-email"><bdi>{a.email}</bdi></p>
         <p className="learn-buttons">
           <Link href={href}>{t("חומרים בשבילי")}</Link>
           <Link href="/worksheets">{t("דפי עבודה")}</Link>
@@ -191,6 +192,7 @@ export default async function Dashboard() {
         <StudyPlan
           plan={plan}
           grades={grades}
+          gradeNames={Object.fromEntries(grades.map((g) => [g, t.locale === "he" || !/[׳״]/.test(g) ? t(g) : gradeLabel(g.replace(/[׳״]/g, ""), t.locale)]))}
           saved={saved}
           resources={resources}
         />

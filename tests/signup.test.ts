@@ -56,7 +56,7 @@ it("offers the weekly email only when it can really be sent", () => {
 });
 
 it("keeps the sign-up page out of search", () => {
-  expect(JSON.stringify(robots())).toContain('"/join"');
+  expect(JSON.stringify(robots())).toContain('"/join$"');
 });
 
 it("has a picture for every game", () => {

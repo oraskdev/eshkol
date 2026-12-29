@@ -11,11 +11,14 @@ export function StudyPlan({
   saved,
   resources,
   grades,
+  gradeNames,
 }: {
   plan: Plan;
   saved: string[];
   resources: Resource[];
   grades: string[];
+  /** Each grade in the reader's language; the stored value stays Hebrew. */
+  gradeNames: Record<string, string>;
 }) {
   const t = useT(),
     router = useRouter(),
@@ -102,7 +105,7 @@ export function StudyPlan({
             {t("שכבה")}
             <select name="grade">
               {grades.map((g) => (
-                <option key={g} value={g}>{t(g)}</option>
+                <option key={g} value={g}>{gradeNames[g] ?? g}</option>
               ))}
             </select>
           </label>
@@ -110,7 +113,7 @@ export function StudyPlan({
         </form>
         {plan.profiles.map((p) => (
           <p key={p.id}>
-            {p.label} · {p.grade}{" "}
+            {p.label} · {gradeNames[p.grade] ?? p.grade}{" "}
             <button
               type="button"
               disabled={busy}
