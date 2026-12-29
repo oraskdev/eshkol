@@ -5176,34 +5176,34 @@
   },
   {
     "slug": "en-entrance-exhibit",
-    "title": "הנחיה בכניסה לתערוכה",
-    "topic": "english-workshop-entrance",
+    "title": "מותר לצלם בתערוכה? קוראים שלט באנגלית",
+    "topic": "english-notice-evidence",
     "subjects": [
       "אנגלית",
       "קריאה באנגלית",
       "אנגלית והבנת הנקרא"
     ],
     "band": "ז׳–ט׳",
-    "intro": "קריאת שלטים באנגלית דרך הנחיה בכניסה לתערוכה. איזה מקום או חפץ מופיע בשלט? מדגימים בעזרת הקטע ומתקדמים לנימוק עצמאי.",
-    "method": "Exhibit entrance. Visitors may photograph the model, but keep the flash off.",
-    "preview": "בסיס · הנחיה בכניסה לתערוכה — איזה מקום או חפץ מופיע בשלט?",
+    "intro": "בכניסה לתערוכה מוצב שלט ובו שלושה כללים. קראו אותו באנגלית והכינו הנחיות לחברים שמגיעים עם טלפון ומחברת.",
+    "method": "Welcome to the model town! You may take photos of the model from behind the blue line. Keep your flash off. Please put your phone away in the film room. You can draw in both rooms.",
+    "preview": "בסיס · מה אפשר לעשות בשני החדרים? העתיקו את שתי המילים המציינות היכן.",
     "level": "מדורג",
     "stages": [
       {
         "level": "בסיס",
-        "prompt": "בסיס · הנחיה בכניסה לתערוכה — איזה מקום או חפץ מופיע בשלט?"
+        "prompt": "בסיס · מה אפשר לעשות בשני החדרים? העתיקו את שתי המילים המציינות היכן."
       },
       {
         "level": "ביניים",
-        "prompt": "ביניים · מה צריך לעשות לפי השלט?"
+        "prompt": "ביניים · טל מצלמת את הדגם מאחורי הקו עם מבזק. איזה כלל קיימה ואיזה הפרה?"
       },
       {
         "level": "יישום",
-        "prompt": "יישום · חלצו מן השלט פרט שצריך לשמור גם כשמבצעים את ההוראה. מה הוא מגביל?"
+        "prompt": "יישום · כתבו באנגלית הודעה לחבר שרוצה ליצור תמונה בחדר הסרט. הציעו דרך מותרת."
       },
       {
         "level": "העמקה",
-        "prompt": "העמקה · איזו טעות בקריאה עלולה לגרום לפעולה אחרת?"
+        "prompt": "העמקה · מדריך כתב שאסור לצלם בשום מקום. הפריכו זאת בדוגמה הכוללת את שני התנאים."
       }
     ]
   },
@@ -5370,34 +5370,34 @@
   },
   {
     "slug": "en-lost-bottle",
-    "title": "החזרת בקבוק לבעלים",
-    "topic": "english-workshop-lost",
+    "title": "בקבוק אבוד בספרייה – זיהוי לפי תיאור באנגלית",
+    "topic": "english-notice-evidence",
     "subjects": [
       "אנגלית",
       "קריאה באנגלית",
       "אנגלית והבנת הנקרא"
     ],
     "band": "ז׳–ט׳",
-    "intro": "זיהוי חפץ לפי תיאור באנגלית דרך החזרת בקבוק לבעלים. מהו החפץ שמחפשים? מדגימים בעזרת הקטע ומתקדמים לנימוק עצמאי.",
-    "method": "My bottle looks silver in the photo. Check the lid: mine is square and the name is written underneath.",
-    "preview": "בסיס · החזרת בקבוק לבעלים — מהו החפץ שמחפשים?",
+    "intro": "שלושה בקבוקים דומים הגיעו לספרייה. פענחו את הודעת הבעלים ובדקו אילו סימנים מאפשרים לצוות להחזיר את הבקבוק הנכון.",
+    "method": "My bottle looks silver in the photo. It has a square lid and my name is on the bottom. Bottle A has a round lid and a name on the bottom. B has a square lid and a name on the side. C has a square lid and a name on the bottom.",
+    "preview": "בסיס · ציירו את צורת המכסה המבוקש וסמנו היכן לחפש את השם.",
     "level": "מדורג",
     "stages": [
       {
         "level": "בסיס",
-        "prompt": "בסיס · החזרת בקבוק לבעלים — מהו החפץ שמחפשים?"
+        "prompt": "בסיס · ציירו את צורת המכסה המבוקש וסמנו היכן לחפש את השם."
       },
       {
         "level": "ביניים",
-        "prompt": "ביניים · אילו שני פרטים יחד יעזרו לזהות אותו?"
+        "prompt": "ביניים · אילו שני בקבוקים נשארים אם בודקים רק את המכסה? מה פוסל את השלישי?"
       },
       {
         "level": "יישום",
-        "prompt": "יישום · נסחו שאלת זיהוי שהתשובה לה בטקסט, וענו עליה לפי התיאור."
+        "prompt": "יישום · כתבו לצוות באנגלית איזה בקבוק לבדוק ומדוע פסלתם את השני בעל אותו מכסה."
       },
       {
         "level": "העמקה",
-        "prompt": "העמקה · מה אפשר לשלול בעזרת התיאור?"
+        "prompt": "העמקה · אם אי אפשר לראות את הכיתוב באף בקבוק, האם הצבע בתמונה מספיק להכרעה? נמקו."
       }
     ]
   },
@@ -5564,34 +5564,34 @@
   },
   {
     "slug": "en-orders-clip",
-    "title": "הכנת קטע שמע להגשה",
-    "topic": "english-workshop-orders",
+    "title": "עריכת קטע שמע – סדר פעולות בהוראות באנגלית",
+    "topic": "english-notice-evidence",
     "subjects": [
       "אנגלית",
       "קריאה באנגלית",
       "אנגלית והבנת הנקרא"
     ],
     "band": "ז׳–ט׳",
-    "intro": "סדר פעולות בהוראות באנגלית דרך הכנת קטע שמע להגשה. מה הפעולה הראשונה? מדגימים בעזרת הקטע ומתקדמים לנימוק עצמאי.",
-    "method": "Listen to the whole clip before cutting it. Save a copy after you choose the excerpt.",
-    "preview": "בסיס · הכנת קטע שמע להגשה — מה הפעולה הראשונה?",
+    "intro": "עורכי הפודקאסט קיבלו הוראות לשמירה על ההקלטה המקורית. הפכו אותן לרשימת בדיקה ותקנו תקלה בסדר העבודה.",
+    "method": "Listen to the whole interview before you choose a short clip. After you choose it, save a copy of the full recording. Cut the copy only. Play the short clip twice before you send it to the school radio team.",
+    "preview": "בסיס · מה שומעים במלואו ומה משמיעים פעמיים?",
     "level": "מדורג",
     "stages": [
       {
         "level": "בסיס",
-        "prompt": "בסיס · הכנת קטע שמע להגשה — מה הפעולה הראשונה?"
+        "prompt": "בסיס · מה שומעים במלואו ומה משמיעים פעמיים?"
       },
       {
         "level": "ביניים",
-        "prompt": "ביניים · מה מבצעים אחריה?"
+        "prompt": "ביניים · סדרו את הכרטיסים לפי ההוראות. א – גזירת העותק, ב – שמירת עותק, ג – בחירת קטע."
       },
       {
         "level": "יישום",
-        "prompt": "יישום · אתרו מילת סדר או קשר זמן. הסבירו איזה חלק של ההוראה היא מחברת."
+        "prompt": "יישום · הקטע כבר נחתך בעותק והושמע פעם אחת. כתבו באנגלית את שתי הפעולות הבאות."
       },
       {
         "level": "העמקה",
-        "prompt": "העמקה · מה עלול להשתבש אם הופכים את הסדר?"
+        "prompt": "העמקה · עורך מציע לגזור תחילה את המקור ואז להעתיק. איזה מידע עלול ללכת לאיבוד? צטטו הוראה מגינה."
       }
     ]
   },
@@ -5758,34 +5758,34 @@
   },
   {
     "slug": "en-people-actors",
-    "title": "מודעת חזרה לבמה",
-    "topic": "english-workshop-people",
+    "title": "מי מגיע לחזרה? קוראים הודעת תיאטרון באנגלית",
+    "topic": "english-notice-evidence",
     "subjects": [
       "אנגלית",
       "קריאה באנגלית",
       "אנגלית והבנת הנקרא"
     ],
     "band": "ז׳–ט׳",
-    "intro": "למי פונים בהודעה באנגלית דרך מודעת חזרה לבמה. מי מקבל את ההודעה? מדגימים בעזרת הקטע ומתקדמים לנימוק עצמאי.",
-    "method": "To the actors: meet at five. Crew members may finish the set earlier. התייחסו לפגישה.",
-    "preview": "בסיס · מודעת חזרה לבמה — מי מקבל את ההודעה?",
+    "intro": "הודעת התיאטרון פונה לשחקנים, לצוות הבמה ולשתי הקבוצות יחד. בנו לכל קבוצה לוח זמנים בלי להחליף בין הנמענים.",
+    "method": "Actors, meet in the hall at five. Stage crew, come to the hall at four to build the set. You may leave your tools in the store room. Everyone must be on stage at six for the final practice. Families arrive at seven.",
+    "preview": "בסיס · מי בונה את התפאורה ובאיזו שעה?",
     "level": "מדורג",
     "stages": [
       {
         "level": "בסיס",
-        "prompt": "בסיס · מודעת חזרה לבמה — מי מקבל את ההודעה?"
+        "prompt": "בסיס · מי בונה את התפאורה ובאיזו שעה?"
       },
       {
         "level": "ביניים",
-        "prompt": "ביניים · מה מבקשים ממנו?"
+        "prompt": "ביניים · למי מתייחסת המילה You בהוראה על הכלים? מצאו שני רמזים."
       },
       {
         "level": "יישום",
-        "prompt": "יישום · המחיזו תשובה של הנמען באנגלית ובה הפעולה המתאימה."
+        "prompt": "יישום · שחקנית שואלת באנגלית מתי ואיפה עליה להיות בשני המפגשים. השיבו במשפט אחד."
       },
       {
         "level": "העמקה",
-        "prompt": "העמקה · איזו מילה או פנייה עזרה לכם לזהות את התפקיד?"
+        "prompt": "העמקה · שחקן טוען שגם המשפחות חייבות לעמוד על הבמה בשש בגלל המילה Everyone. מה מחליש את הפירוש?"
       }
     ]
   },
@@ -5952,34 +5952,34 @@
   },
   {
     "slug": "en-place-station",
-    "title": "הנחיות לעמדת מפה",
-    "topic": "english-workshop-place",
+    "title": "מהאולם לרציף – הוראות דרך באנגלית בתחנה",
+    "topic": "english-notice-evidence",
     "subjects": [
       "אנגלית",
       "קריאה באנגלית",
       "אנגלית והבנת הנקרא"
     ],
     "band": "ז׳–ט׳",
-    "intro": "מילות מקום באנגלית במפת חפצים דרך הנחיות לעמדת מפה. איזה חפץ מחפשים? מדגימים בעזרת הקטע ומתקדמים לנימוק עצמאי.",
-    "method": "Find the map stand opposite the exit, just beyond the water fountain when you walk from the hall.",
-    "preview": "בסיס · הנחיות לעמדת מפה — איזה חפץ מחפשים?",
+    "intro": "בדרך לרכבת צריך לאסוף מפה ולמצוא את הרציף. שרטטו מסלול לפי מילות מקום ובדקו מה משתנה כשהולכים בכיוון ההפוך.",
+    "method": "From the hall, walk straight past the cafe and then the water fountain. The map stand is just beyond the fountain on your right. The exit is opposite the stand. Turn left at the stand and go through the exit to reach Platform 2.",
+    "preview": "בסיס · מה פוגשים קודם ביציאה מהאולם, את המזרקה או את בית הקפה? העתיקו מילת סדר.",
     "level": "מדורג",
     "stages": [
       {
         "level": "בסיס",
-        "prompt": "בסיס · הנחיות לעמדת מפה — איזה חפץ מחפשים?"
+        "prompt": "בסיס · מה פוגשים קודם ביציאה מהאולם, את המזרקה או את בית הקפה? העתיקו מילת סדר."
       },
       {
         "level": "ביניים",
-        "prompt": "ביניים · היכן הוא ביחס לנקודת הייחוס?"
+        "prompt": "ביניים · סמנו בשרטוט את הדוכן ואת היציאה משני צדי הדרך. איזה מהם מימין בהליכה מהאולם?"
       },
       {
         "level": "יישום",
-        "prompt": "יישום · חברו הוראת איתור קצרה באנגלית שמשמרת את היחס המרחבי."
+        "prompt": "יישום · חבר עומד ליד המזרקה ופניו בכיוון ההליכה מהאולם. כתבו לו באנגלית איך להגיע לרציף."
       },
       {
         "level": "העמקה",
-        "prompt": "העמקה · איזה מיקום דומה לכאורה יהיה שגוי?"
+        "prompt": "העמקה · עברתם את הדוכן בכמה צעדים והסתובבתם לכיוון האולם. באיזה צד יהיה הדוכן ומה יישאר מולו?"
       }
     ]
   },
@@ -6146,34 +6146,34 @@
   },
   {
     "slug": "en-contrast-notebooks",
-    "title": "השוואת מחברות לפרויקט",
-    "topic": "english-workshop-contrast",
+    "title": "איזו מחברת מתאימה? השוואת מוצרים באנגלית",
+    "topic": "english-notice-evidence",
     "subjects": [
       "אנגלית",
       "קריאה באנגלית",
       "אנגלית והבנת הנקרא"
     ],
     "band": "ז׳–ט׳",
-    "intro": "איך מזהים ניגוד במשפט באנגלית דרך השוואת מחברות לפרויקט. אילו שני דברים משווים? מדגימים בעזרת הקטע ומתקדמים לנימוק עצמאי.",
-    "method": "Unlike the pocket notebook, the desk notebook opens flat. Both have the same number of pages.",
-    "preview": "בסיס · השוואת מחברות לפרויקט — אילו שני דברים משווים?",
+    "intro": "שתי מחברות נראות דומות במודעה. השוו ביניהן לפי אופן הפתיחה, מספר הדפים והמחיר, ובחרו מחברת לפי צורך מוגדר.",
+    "method": "Both notebooks have 80 pages. Unlike the pocket notebook, the desk notebook opens flat. The pocket notebook fits in a small coat pocket and costs six pounds. The desk notebook costs nine pounds and is too wide for that pocket.",
+    "preview": "בסיס · איזה נתון זהה בשתי המחברות? העתיקו את המילה המסמנת את הדמיון.",
     "level": "מדורג",
     "stages": [
       {
         "level": "בסיס",
-        "prompt": "בסיס · השוואת מחברות לפרויקט — אילו שני דברים משווים?"
+        "prompt": "בסיס · איזה נתון זהה בשתי המחברות? העתיקו את המילה המסמנת את הדמיון."
       },
       {
         "level": "ביניים",
-        "prompt": "ביניים · במה הם שונים לפי הטקסט?"
+        "prompt": "ביניים · מי נפתחת לגמרי על השולחן? הסבירו איזה תפקיד יש למילה Unlike."
       },
       {
         "level": "יישום",
-        "prompt": "יישום · העבירו את ההשוואה לשתי עמודות ותנו לכל עמודה תכונה הנתמכת במקור."
+        "prompt": "יישום · יש לכם שמונה ליש״ט ואתם רוצים לשאת מחברת בכיס המעיל המתואר. איזו תקנו וכמה יישאר?"
       },
       {
         "level": "העמקה",
-        "prompt": "העמקה · איזו מסקנה אינה נתמכת בהשוואה?"
+        "prompt": "העמקה · תלמידה רוצה גם פתיחה שטוחה וגם התאמה לכיס. האם העלאת התקציב לעשר ליש״ט תפתור את הבעיה?"
       }
     ]
   },
@@ -6340,34 +6340,34 @@
   },
   {
     "slug": "en-choice-museum",
-    "title": "בחירת סיור לקבוצה",
-    "topic": "english-workshop-choice",
+    "title": "בחירת סיור במוזיאון לפי שני תנאים באנגלית",
+    "topic": "english-notice-evidence",
     "subjects": [
       "אנגלית",
       "קריאה באנגלית",
       "אנגלית והבנת הנקרא"
     ],
     "band": "ז׳–ט׳",
-    "intro": "בחירה לפי שני תנאים באנגלית דרך בחירת סיור לקבוצה. מהם שני תנאי הבחירה? מדגימים בעזרת הקטע ומתקדמים לנימוק עצמאי.",
-    "method": "Choose a tour under one hour with time to sketch. Red Tour lasts 45 minutes with a drawing stop. Gold Tour lasts 50 minutes with no stops.",
-    "preview": "בסיס · בחירת סיור לקבוצה — מהם שני תנאי הבחירה?",
+    "intro": "קבוצת אמנות מחפשת סיור קצר עם זמן לרישום. השוו שלוש הצעות ובדקו כיצד שינוי קטן במגבלת הזמן משפיע על הבחירה.",
+    "method": "Our group needs a tour under one hour with time to sketch. The Red Tour lasts 45 minutes and includes a drawing stop. The Gold Tour lasts 50 minutes with no stops. The Green Tour lasts exactly one hour and includes two drawing stops.",
+    "preview": "בסיס · מהם שני תנאי הקבוצה? מצאו במודעה מילה נוספת הקשורה לפעולה sketch.",
     "level": "מדורג",
     "stages": [
       {
         "level": "בסיס",
-        "prompt": "בסיס · בחירת סיור לקבוצה — מהם שני תנאי הבחירה?"
+        "prompt": "בסיס · מהם שני תנאי הקבוצה? מצאו במודעה מילה נוספת הקשורה לפעולה sketch."
       },
       {
         "level": "ביניים",
-        "prompt": "ביניים · איזו אפשרות מתאימה?"
+        "prompt": "ביניים · איזה סיור נפסל רק בגלל משכו ואיזה רק בגלל היעדר עצירה?"
       },
       {
         "level": "יישום",
-        "prompt": "יישום · שנו תנאי אחד כך שהאפשרות האחרת תתאים. ציינו איזה תנאי נשאר."
+        "prompt": "יישום · בחרו סיור מתאים וכתבו באנגלית המלצה הכוללת משך ופעילות."
       },
       {
         "level": "העמקה",
-        "prompt": "העמקה · מדוע האפשרות האחרת נפסלת?"
+        "prompt": "העמקה · החליפו את מגבלת הזמן בביטוי no more than one hour. איזה סיור מצטרף ומדוע הזהוב עדיין בחוץ?"
       }
     ]
   },
@@ -6534,34 +6534,34 @@
   },
   {
     "slug": "en-missing-poster",
-    "title": "קול קורא לתערוכת כרזות",
-    "topic": "english-workshop-missing",
+    "title": "הזמנת הדפסה באנגלית – מה חסר בהודעה?",
+    "topic": "english-notice-evidence",
     "subjects": [
       "אנגלית",
       "קריאה באנגלית",
       "אנגלית והבנת הנקרא"
     ],
     "band": "ז׳–ט׳",
-    "intro": "מה חסר בהודעה באנגלית דרך קול קורא לתערוכת כרזות. איזה פרט כבר ידוע? מדגימים בעזרת הקטע ומתקדמים לנימוק עצמאי.",
-    "method": "Submit one poster by Tuesday. All themes are welcome. The printer needs the dimensions.",
-    "preview": "בסיס · קול קורא לתערוכת כרזות — איזה פרט כבר ידוע?",
+    "intro": "מערכת העיתון צריכה לשלוח כרזה להדפסה. הפרידו בין פרטים שנמסרו, בחירה חופשית ומידע שצריך לבקש מהמארגנים.",
+    "method": "Send one poster to the school office by Tuesday. All themes are welcome. Put the club name at the bottom. We will print the posters on Friday. The printer needs the width and height in centimetres before work can start.",
+    "preview": "בסיס · מתי מוסרים את הכרזה ומתי היא תודפס?",
     "level": "מדורג",
     "stages": [
       {
         "level": "בסיס",
-        "prompt": "בסיס · קול קורא לתערוכת כרזות — איזה פרט כבר ידוע?"
+        "prompt": "בסיס · מתי מוסרים את הכרזה ומתי היא תודפס?"
       },
       {
         "level": "ביניים",
-        "prompt": "ביניים · איזו שאלה נשארה פתוחה?"
+        "prompt": "ביניים · האם הנושא חסר בטעות? השוו בין בחירת הנושא לבין מיקום שם המועדון."
       },
       {
         "level": "יישום",
-        "prompt": "יישום · הוסיפו להודעה תשובה אפשרית באנגלית. סמנו בעל פה שמדובר בפרט שהמצאתם."
+        "prompt": "יישום · נסחו באנגלית שאלה למארגנים כדי לקבל את שני הנתונים שחסרים לבית הדפוס, כולל יחידה."
       },
       {
         "level": "העמקה",
-        "prompt": "העמקה · כתבו שאלה קצרה באנגלית שתברר את הפרט."
+        "prompt": "העמקה · התקבלה תשובה שהכרזה ברוחב 40 ס״מ. תלמיד הסיק שגם גובהה 40 ס״מ. איזו הנחה הוסיף וכיצד תבדקו אותה?"
       }
     ]
   },
@@ -6728,34 +6728,34 @@
   },
   {
     "slug": "en-time-train",
-    "title": "עדכון נסיעה ברכבת",
-    "topic": "english-workshop-time",
+    "title": "הרכבת מתעכבת – קוראים עדכון נסיעה באנגלית",
+    "topic": "english-notice-evidence",
     "subjects": [
       "אנגלית",
       "קריאה באנגלית",
       "אנגלית והבנת הנקרא"
     ],
     "band": "ז׳–ט׳",
-    "intro": "קריאת מועד ושינוי בלוח באנגלית דרך עדכון נסיעה ברכבת. מה תוכנן בהתחלה? מדגימים בעזרת הקטע ומתקדמים לנימוק עצמאי.",
-    "method": "The 10:15 train will leave at 10:35. Platform 2 and the final stop remain the same.",
-    "preview": "בסיס · עדכון נסיעה ברכבת — מה תוכנן בהתחלה?",
+    "intro": "בהודעת תחנה מופיעים זמני היציאה של שתי רכבות. זהו איזו מהן מתעכבת ובדקו אם נותר די זמן להחליף רכבת.",
+    "method": "The 10:15 train to Lake Park will now leave at 10:35 from Platform 2 as usual. The trip takes 20 minutes. Your next train leaves Lake Park at 11:00. Allow at least seven minutes to walk between the two platforms at Lake Park.",
+    "preview": "בסיס · העתיקו את שעת היציאה החדשה ואת מספר הרציף. איזה פרט נשאר קבוע?",
     "level": "מדורג",
     "stages": [
       {
         "level": "בסיס",
-        "prompt": "בסיס · עדכון נסיעה ברכבת — מה תוכנן בהתחלה?"
+        "prompt": "בסיס · העתיקו את שעת היציאה החדשה ואת מספר הרציף. איזה פרט נשאר קבוע?"
       },
       {
         "level": "ביניים",
-        "prompt": "ביניים · מה השתנה?"
+        "prompt": "ביניים · מה משך האיחור ומה משך הנסיעה? הראו כיצד מצאתם כל אחד מהם."
       },
       {
         "level": "יישום",
-        "prompt": "יישום · כתבו פתק עדכון באנגלית עם הפרט החדש ועם פרט שנשמר."
+        "prompt": "יישום · בהנחה שהרכבת תצא בזמן המעודכן, מתי תגיעו וכמה דקות יישארו עד יציאת הרכבת הבאה?"
       },
       {
         "level": "העמקה",
-        "prompt": "העמקה · איזה פרט מהתכנון עדיין תקף?"
+        "prompt": "העמקה · האם תספיקו לעבור בין הרציפים לפי ההודעה? חשבו את שעת היציאה המוקדמת ביותר להמשך שתאפשר שבע דקות הליכה."
       }
     ]
   },
@@ -6922,34 +6922,34 @@
   },
   {
     "slug": "en-evidence-wildlife",
-    "title": "הפרדה בין תצפית לניחוש באנגלית",
-    "topic": "english-workshop-evidence",
+    "title": "עקבות ליד המים – תצפית והשערה באנגלית",
+    "topic": "english-notice-evidence",
     "subjects": [
       "אנגלית",
       "קריאה באנגלית",
       "אנגלית והבנת הנקרא"
     ],
     "band": "ז׳–ט׳",
-    "intro": "מציאת מילים שתומכות בתשובה באנגלית דרך הפרדה בין תצפית לניחוש באנגלית. מה אפשר לקבוע מתוך הטקסט? מדגימים בעזרת הקטע ומתקדמים לנימוק עצמאי.",
-    "method": "At dawn we saw two tracks beside the water. We did not see the animal that made them.",
-    "preview": "בסיס · הפרדה בין תצפית לניחוש באנגלית — מה אפשר לקבוע מתוך הטקסט?",
+    "intro": "חברות במועדון הטבע מצאו עקבות. קראו את יומן השטח והחליטו מה אפשר לכתוב בכיתוב לתמונה ואילו טענות דורשות ראיה נוספת.",
+    "method": "At dawn we found two tracks in the mud beside the pond. Each track was five centimetres long. We took a photo but saw no animal. Maya thinks a fox came to drink. It rained at noon. When we returned in the afternoon, the tracks were gone.",
+    "preview": "בסיס · איפה נמצאו העקבות ומה היה אורכה של כל עקבה?",
     "level": "מדורג",
     "stages": [
       {
         "level": "בסיס",
-        "prompt": "בסיס · הפרדה בין תצפית לניחוש באנגלית — מה אפשר לקבוע מתוך הטקסט?"
+        "prompt": "בסיס · איפה נמצאו העקבות ומה היה אורכה של כל עקבה?"
       },
       {
         "level": "ביניים",
-        "prompt": "ביניים · אילו מילים הן הראיה שלכם?"
+        "prompt": "ביניים · איזו מילה מסמנת שהשועל הוא השערה? העתיקו גם את המילים שמבהירות מה לא ראו."
       },
       {
         "level": "יישום",
-        "prompt": "יישום · נסחו שאלה אחת באנגלית שהתשובה לה נמצאת במילים הנתונות."
+        "prompt": "יישום · כתבו באנגלית כיתוב לתמונה הכולל מקום ומספר בלי לזהות את בעל החיים."
       },
       {
         "level": "העמקה",
-        "prompt": "העמקה · מה עדיין אי אפשר לדעת?"
+        "prompt": "העמקה · חבר טוען שהגשם מחק את העקבות. מה תומך בכך ואיזו תצפית חסרה כדי לחזק את הטענה?"
       }
     ]
   },
