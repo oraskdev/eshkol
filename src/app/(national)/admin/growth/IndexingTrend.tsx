@@ -1,5 +1,5 @@
 import { prisma } from "@/lib/db";
-import { indexingTrend, inspectionStates, sectionCoverage } from "@/lib/growth/indexing-trend";
+import { indexingTrend, inspectionStates, sectionChanges, sectionCoverage } from "@/lib/growth/indexing-trend";
 
 const count = (n: number | null | undefined) => n == null ? "—" : n.toLocaleString("he-IL");
 
@@ -8,6 +8,15 @@ const metrics = [
   ["totalUrls", "במפות"], ["inspected", "נבדקו"], ["indexed", "באינדקס"],
   ["unconfirmed", "ללא אישור"], ["uninspected", "טרם נבדקו"],
 ] as const;
+
+function ChangeCounts({ values }: { values: Record<typeof metrics[number][0], number | null> }) {
+  return <dl>{metrics.map(([key, label]) => {
+    const delta = values[key];
+    return <div key={key}><dt>{label}</dt><dd>
+      <bdi dir="ltr">{delta == null ? "—" : change.format(delta)}</bdi>
+    </dd></div>;
+  })}</dl>;
+}
 
 export async function IndexingTrend() {
   const rows = await prisma.seoCoverageSnapshot.findMany({
@@ -21,6 +30,7 @@ export async function IndexingTrend() {
   const { comparison } = trend;
   const iso = trend.updatedAt.toISOString();
   const latest = trend.days[0].counts!;
+  const changes = sectionChanges(latest, trend.days[1].counts);
   const totals = { ...latest, indexed: latest.indexed ?? 0 };
   const sections = sectionCoverage(latest.bySection, totals, latest.byState);
   const states = inspectionStates(latest.byState, totals);
@@ -35,14 +45,23 @@ export async function IndexingTrend() {
       {comparison ? <>
         <ul className="indexing-days" role="list"><li>
           <strong>שינוי נטו במספר הכתובות</strong>
-          <dl>{metrics.map(([key, label]) => {
-            const delta = comparison[key];
-            return <div key={key}><dt>{label}</dt><dd>
-              <bdi dir="ltr">{delta == null ? "—" : change.format(delta)}</bdi>
-            </dd></div>;
-          })}</dl>
+          <ChangeCounts values={comparison} />
         </li></ul>
         {comparison.indexed == null && <p>באחד הסיכומים אין בדיקות, ולכן אי אפשר להשוות תוצאות אינדוקס.</p>}
+        <details id="indexing-section-changes">
+          <summary>באילו תחומים השתנו המספרים?</summary>
+          {!changes ? <p>אין פירוט תואם לפי תחום בשני הימים הדרושים להשוואה.</p>
+            : !changes.length ? <p>לא חל שינוי בסכומים לפי תחום. ייתכן שהכתובות עצמן השתנו.</p>
+            : <>
+              <p>מוצגים רק תחומים שבהם חל שינוי בסכומים, לפי העלייה במספר הכתובות שטרם נבדקו. מקף מציין שבאחד הימים לא היו תוצאות בדיקה בתחום.</p>
+              <ul className="indexing-days" role="list">
+                {changes.map(({label, delta}) => <li key={label}>
+                  <strong>{label}</strong>
+                  <ChangeCounts values={delta} />
+                </li>)}
+              </ul>
+            </>}
+        </details>
         <p>הרכב הכתובות במפות עשוי להשתנות. ההפרשים אינם מראים כמה בדיקות נערכו ביום אחד או אילו כתובות נוספו לאינדקס של Google.</p>
       </> : <p>אין סיכום תקין ליום הקודם. לא ניתן לחשב את השינוי היומי.</p>}
     </details>

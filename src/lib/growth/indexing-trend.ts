@@ -39,14 +39,7 @@ export function indexingTrend(rows: Snapshot[], now: Date) {
   // Compare consecutive snapshots only. A count difference cannot tell us
   // which URLs changed status, or how many inspections ran during that day.
   const prior = days[1].counts;
-  const indexed = prior?.indexed != null && last.inspected ? last.indexed - prior.indexed : null;
-  const comparison = prior ? {
-    totalUrls: last.totalUrls - prior.totalUrls,
-    inspected: last.inspected - prior.inspected,
-    uninspected: last.totalUrls - last.inspected - prior.uninspected,
-    indexed,
-    unconfirmed: indexed == null ? null : last.inspected - prior.inspected - indexed,
-  } : null;
+  const comparison = prior ? changeInCounts(last, prior) : null;
   return { days, comparison, updatedAt: last.updatedAt, stale: +now - +last.updatedAt >= 48 * 3600000 };
 }
 
@@ -54,6 +47,17 @@ export function indexingTrend(rows: Snapshot[], now: Date) {
 // breakdown if it reconciles exactly with the selected day's three totals.
 
 type Totals = Pick<Snapshot, "totalUrls" | "indexed" | "inspected">;
+type Inventory = Omit<Totals, "indexed"> & { indexed: number | null };
+
+function changeInCounts(current: Inventory, previous: Inventory) {
+  const totalUrls = current.totalUrls - previous.totalUrls;
+  const inspected = current.inspected - previous.inspected;
+  const indexed = current.inspected && previous.inspected && current.indexed != null && previous.indexed != null
+    ? current.indexed - previous.indexed : null;
+  return { totalUrls, inspected, uninspected: totalUrls - inspected,
+    indexed, unconfirmed: indexed == null ? null : inspected - indexed };
+}
+
 function record(value: unknown): value is Record<string, unknown> {
   return typeof value === "object" && value !== null && !Array.isArray(value);
 }
@@ -113,4 +117,24 @@ export function inspectionStates(data: unknown, totals: Totals) {
   if (sum !== totals.totalUrls || (data.indexed ?? 0) !== totals.indexed ||
       (data.uninspected ?? 0) !== totals.totalUrls - totals.inspected) return null;
   return rows.sort((a,b) => b.count - a.count);
+}
+
+// sectionCoverage omits empty sections only after checking the entire taxonomy.
+// A missing breakdown must never be interpreted as an empty inventory.
+export function sectionChanges(current: Inventory & { bySection?: unknown }, previous: (Inventory & { bySection?: unknown }) | null) {
+  if (!previous) return null;
+  const read = (day: typeof current) => {
+    const rows = sectionCoverage(day.bySection, { ...day, indexed: day.indexed ?? 0 });
+    return rows && new Map(rows.map(row => [row.label, {
+      totalUrls: row.total, inspected: row.inspected, indexed: row.indexed,
+    }]));
+  };
+  const latest = read(current);
+  const earlier = read(previous);
+  if (!latest || !earlier) return null;
+  const empty = { totalUrls: 0, inspected: 0, indexed: null };
+  return SECTIONS.map(key => SECTION_LABEL[key]).flatMap(label => {
+    const delta = changeInCounts(latest.get(label) ?? empty, earlier.get(label) ?? empty);
+    return Object.values(delta).some(value => value != null && value !== 0) ? [{ label, delta }] : [];
+  }).sort((a,b) => b.delta.uninspected - a.delta.uninspected);
 }

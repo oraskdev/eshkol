@@ -1,5 +1,5 @@
 import { expect, it } from "vitest";
-import { inspectionStates, sectionCoverage } from "../src/lib/growth/indexing-trend";
+import { inspectionStates, sectionChanges, sectionCoverage } from "../src/lib/growth/indexing-trend";
 import { SECTIONS } from "../src/lib/seo/autopilot";
 
 const totals = {totalUrls:100, inspected:70, indexed:39};
@@ -45,4 +45,28 @@ it("only assigns states reconciled with both section totals and the global histo
     const bad = {...data, tools:{...nested.tools, states}};
     expect(sectionCoverage(bad, summary, all)?.map(row => row.states)).toEqual([null,null]);
   }
+});
+
+it("reveals shifts hidden by equal global totals without inventing Google outcomes", () => {
+  const prior = { ...totals, bySection: sections };
+  const today = { ...totals, bySection: {
+    ...sections, learn: {...sections.learn, total: 60}, news: {...sections.news, total: 30},
+  }};
+  expect(sectionChanges(today, prior)).toEqual([
+    { label: "חדשות", delta: {totalUrls:5, inspected:0, indexed:null, uninspected:5, unconfirmed:null} },
+    { label: "שיעורים", delta: {totalUrls:-5, inspected:0, indexed:0, uninspected:-5, unconfirmed:0} },
+  ]);
+  expect(sectionChanges(prior, prior)).toEqual([]);
+  expect(sectionChanges(today, null)).toBeNull();
+  expect(sectionChanges(today, {...prior, totalUrls: 101})).toBeNull();
+  expect(sectionChanges({...today, bySection:{}}, prior)).toBeNull();
+});
+
+it("requires results on both days for a verdict change when a section appears or disappears", () => {
+  const before = { ...totals, bySection: sections };
+  const after = { ...totals, bySection: { ...sections,
+    tools: {total:0, inspected:0, indexed:0}, magazine: sections.tools,
+  }};
+  expect(sectionChanges(after, before)?.map(r=>[r.label,r.delta.inspected,r.delta.indexed,r.delta.unconfirmed]))
+    .toEqual([["כלים ומחשבונים",-10,null,null],["מגזין",10,null,null]]);
 });
