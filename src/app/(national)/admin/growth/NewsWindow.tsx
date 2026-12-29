@@ -263,7 +263,7 @@ export function ActivitySubmissions({ rows, report }: {
     const accepted = current.filter(row => row.ack?.status === 200).length;
     const pending = current.filter(row => row.ack?.status === 202).length;
     return <details className="daily-editions">
-      <summary>{heading} · אישורי IndexNow {accepted + pending} מתוך {current.length}</summary>
+      <summary>{heading} · אישורי IndexNow {accepted} מתוך {current.length}{pending > 0 && <> · ממתינים לאימות {pending}</>}</summary>
       {warning}
       <p>התקבלו {accepted} · ממתינים לאימות מפתח {pending} · ללא אישור עדכני {current.length - accepted - pending}</p>
       <p>תאריך הפרסום לפי שעון ישראל. כל מהדורת שפה נספרת בנפרד. הקבלה אינה מאשרת שהכתבה מופיעה בחיפוש.</p>

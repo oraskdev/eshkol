@@ -1,3 +1,5 @@
+import { NewsEvidence } from "./NewsEvidence";
+import evidence from "./NewsEvidence.module.css";
 import { isolateMath } from "@/lib/learning/math-direction";
 import { activities } from "@/lib/editorial/news-activities";
 import { ShelfSample, censusStory } from "./ShelfSample";
@@ -127,6 +129,9 @@ export async function Archive({
           </label>
           <button>{t("חיפוש")}</button>
         </form>
+        {channel === "news" && (!q || linkedActivities.length > 0) && (
+          <a href="#news-activities" className={evidence.jump}>{t("מהחדשות אל הכיתה")}</a>
+        )}
         {channel === "news" && rows.length > 0 && (
           <h2 id="news-results" tabIndex={-1} style={{ scrollMarginTop: "7rem" }}>
             {q ? t("תוצאות בחדשות") : t("כתבות מהחדשה לישנה")} <bdi>({rows.length})</bdi>
@@ -171,22 +176,32 @@ export async function Archive({
             </section>
           );
         })}
-        {channel === "news" && !q && (
+        {channel === "news" && (!q || linkedActivities.length > 0) && (
           <section aria-labelledby="news-activities">
-            <h2 id="news-activities">{t("מהחדשות אל הכיתה")}</h2>
-            <CountingReaders locale={t.locale} showStory={rows.some(row => row.slug === countingStory)} />
-            <ShelfSample locale={t.locale} showStory={rows.some(row => row.slug === censusStory)} />
-            <MoreItems count={linkedActivities.length} title={t("שאלות לכיתה מתוך הכתבות")}>
-              <ul>
-                {linkedActivities.map(activity => (
-                  <li key={activity.slug}>
-                    <a href={localePath(t.locale, "/news/" + activity.slug) + "#" + activity.anchor}>
-                      {activity.title[t.locale]}
-                    </a>
-                  </li>
-                ))}
-              </ul>
-            </MoreItems>
+            <h2 id="news-activities" tabIndex={-1} style={{ scrollMarginTop: "7rem" }}>{t("מהחדשות אל הכיתה")}</h2>
+            {!q && <NewsEvidence locale={t.locale} available={linkedActivities} />}
+            {q && <ul className={evidence.matches}>
+              {linkedActivities.map(({slug, anchor, title}) => (
+                <li key={slug}>
+                  <a href={localePath(t.locale, "/news/" + slug) + "#" + anchor}>{title[t.locale]}</a>
+                </li>
+              ))}
+            </ul>}
+            {!q && <>
+              <CountingReaders locale={t.locale} showStory={rows.some(row => row.slug === countingStory)} />
+              <ShelfSample locale={t.locale} showStory={rows.some(row => row.slug === censusStory)} />
+              <MoreItems count={linkedActivities.length} title={t("שאלות לכיתה מתוך הכתבות")}>
+                <ul>
+                  {linkedActivities.map(activity => (
+                    <li key={activity.slug}>
+                      <a href={localePath(t.locale, "/news/" + activity.slug) + "#" + activity.anchor}>
+                        {activity.title[t.locale]}
+                      </a>
+                    </li>
+                  ))}
+                </ul>
+              </MoreItems>
+            </>}
           </section>
         )}
         {t.locale === "he" && !q && !category && <FamilyLinks />}

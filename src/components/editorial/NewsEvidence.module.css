@@ -1,0 +1,32 @@
+.lesson {
+  margin-block: 1rem;
+  padding: clamp(.8rem, 2vw, 1.5rem);
+  background: #f2f8ff;
+  color: #143658;
+  border: 1px solid #b7cee5;
+  border-radius: 1rem;
+  line-height: 1.65;
+  overflow-wrap: anywhere;
+}
+.lesson ol { padding-inline-start: 1.5rem; margin-bottom: 0; }
+.lesson li::marker { font-weight: bold; }
+.lesson li + li { border-block-start: 1px solid #b7cee5; padding-block-start: .5rem; margin-top: .75rem; }
+.lesson a, .lesson summary, .jump, .matches a {
+  display: block;
+  padding-block: .65rem;
+  min-height: 44px;
+  color: #07564f;
+  font-weight: 700;
+  cursor: pointer;
+  text-decoration: underline;
+  text-underline-offset: .16em;
+}
+.lesson summary { display: list-item; }
+.lesson details[open] { background: white; padding-inline: .75rem; border-inline-start: .24rem solid #00675f; }
+.lesson :focus-visible, .jump:focus-visible, .matches a:focus-visible { outline: 3px solid #1452a0; outline-offset: 2px; }
+.matches { padding-inline-start: 1.35rem; overflow-wrap: anywhere; }
+@media print {
+  .lesson li { break-inside: avoid; }
+  .lesson details::details-content { content-visibility: visible; }
+  .jump { display: none; }
+}
