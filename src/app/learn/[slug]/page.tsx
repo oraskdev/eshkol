@@ -43,6 +43,7 @@ import { practicePrompts, practiceHeadings, isMiddlePractice } from "@/lib/learn
 import { measurementRevisions } from "@/lib/learning/measurement-revisions";
 import { explanations } from "@/lib/learning/explanations";
 import { isolateMath } from "@/lib/learning/math-direction";
+import { JoinStrip } from "@/components/learning/JoinStrip";
 import { PrintPreview } from "@/components/learning/PrintPreview";
 import { DataCitation } from "@/components/learning/DataCitation";
 import Link from "next/link";
@@ -173,6 +174,17 @@ export default async function ResourcePage({ params }: Props) {
         <p>{isolateMath(r.intro)}</p>
         {rounds && <RussianPlay rounds={rounds} />}
         <PrintPreview item={r.slug} title={r.title} lang={r.lang} />
+        <ResourceActions
+          slug={r.slug}
+          title={r.title}
+          lang={r.lang}
+          available={actions.filter(
+            (a) =>
+              a !== "play" &&
+              a !== "account" &&
+              (a !== "calculate" || r.slug === "weighted-grade"),
+          )}
+        />
         {r.method && (
           <section>
             <h2>{t("דרך עבודה")}</h2>
@@ -278,15 +290,11 @@ export default async function ResourcePage({ params }: Props) {
         <PerimeterModel slug={r.slug} />
         {graph && <ScaledGraph graph={graph} />}
         <p>{t("קובץ ה־PDF נועד להדפסה על דף A4 וכולל עמוד הנחיות.")}</p>
-        <p>
-          {t("דירוג הקוראים")} ·{" "}
-          {ratings._count.rating
-            ? ratings._avg.rating?.toFixed(1) +
-              " " + t("מתוך 5") + " (" +
-              ratings._count.rating +
-              ")"
-            : t("טרם התקבלו דירוגים")}
-        </p>
+        {ratings._count.rating > 0 && (
+          <p>
+            {t("דירוג הקוראים")} · {ratings._avg.rating?.toFixed(1)} {t("מתוך 5")} ({ratings._count.rating})
+          </p>
+        )}
         {r.pitfall && (
           <section>
             <h2>{t("נקודה לבדיקה")}</h2>
@@ -405,17 +413,6 @@ export default async function ResourcePage({ params }: Props) {
             <Link href="/ru/russian#preschool">Все занятия для дошкольников на русском языке</Link>
           </section>
         )}
-        <ResourceActions
-          slug={r.slug}
-          title={r.title}
-          lang={r.lang}
-          available={actions.filter(
-            (a) =>
-              a !== "play" &&
-              a !== "account" &&
-              (a !== "calculate" || r.slug === "weighted-grade"),
-          )}
-        />
         {relatedSheets.length > 0 && (
           <section>
             <h2>{t("תרגול על דף")}</h2>
@@ -428,6 +425,7 @@ export default async function ResourcePage({ params }: Props) {
             </ul>
           </section>
         )}
+        <JoinStrip kind="lesson" />
         <LessonTutors lesson={r} t={t} />
         {t.locale === "he" && <StatisticsPath current={r.slug} />}
         {neighbours.length > 0 && (

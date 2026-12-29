@@ -26,6 +26,10 @@ export async function sendEmail(to: string, subject: string, heading: string, te
   }
 }
 
+/** The Friday digest goes out only with a sender set up, so the site offers it only then. */
+export const digestEnabled = () =>
+  !!process.env.RESEND_API_KEY && !!process.env.EMAIL_FROM && process.env.KITA_DIGEST !== "off";
+
 /** Domain we send from / receive at, taken from EMAIL_FROM (e.g. "kitaalef.com"). */
 export function mailDomain(): string | null {
   const m = /@([a-z0-9.-]+\.[a-z]{2,})>?\s*$/i.exec(process.env.EMAIL_FROM || "");

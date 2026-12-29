@@ -1,4 +1,5 @@
 "use client";
+import { useT } from "@/lib/i18n/client";
 import { useState } from "react";
 import { useRouter } from "next/navigation";
 type MyGroup = {
@@ -24,7 +25,8 @@ export function GroupPractice({
   topics: { slug: string; title: string }[];
   verified: boolean;
 }) {
-  const router = useRouter(),
+  const t = useT(),
+    router = useRouter(),
     [busy, setBusy] = useState(false),
     [note, setNote] = useState(""),
     [quiz, setQuiz] = useState<OpenQuiz | null>(null),
@@ -40,12 +42,12 @@ export function GroupPractice({
       });
       const j = await r.json();
       if (!r.ok) {
-        setNote(j.error ?? "הפעולה לא הושלמה. בדקו את החיבור ונסו שוב.");
+        setNote(t(j.error ?? "הפעולה לא הושלמה. בדקו את החיבור ונסו שוב."));
         return null;
       }
       return j;
     } catch {
-      setNote("שגיאת חיבור. נסו שוב.");
+      setNote(t("שגיאת חיבור. נסו שוב."));
       return null;
     } finally {
       setBusy(false);
@@ -53,9 +55,9 @@ export function GroupPractice({
   }
   return (
     <section className="study-plan" id="group-practice">
-      <h2>משימות לקבוצה</h2>
+      <h2>{t("משימות לקבוצה")}</h2>
       <details>
-        <summary>פתרון משימה באמצעות קוד</summary>
+        <summary>{t("פתרון משימה באמצעות קוד")}</summary>
         <form
           onSubmit={async (e) => {
             e.preventDefault();
@@ -71,7 +73,7 @@ export function GroupPractice({
           }}
         >
           <label>
-            קוד מהיוצר
+            {t("קוד מהיוצר")}
             <input
               name="code"
               dir="ltr"
@@ -80,7 +82,7 @@ export function GroupPractice({
               maxLength={32}
             />
           </label>
-          <button disabled={busy}>פתיחת המשימה</button>
+          <button disabled={busy}>{t("פתיחת המשימה")}</button>
         </form>
         {quiz && (
           <>
@@ -88,7 +90,7 @@ export function GroupPractice({
             {quiz.result ? (
               <>
                 <p role="status">
-                  תוצאה: {quiz.result.score} מתוך {quiz.result.total}
+                  {t("תוצאה:")}{" "}{quiz.result.score}{" "}{t("מתוך")}{" "}{quiz.result.total}
                 </p>
                 {quiz.feedback && (
                   <ul>
@@ -122,18 +124,16 @@ export function GroupPractice({
                     ))}
                   </fieldset>
                 ))}
-                <button disabled={busy}>הגשה לבדיקה</button>
+                <button disabled={busy}>{t("הגשה לבדיקה")}</button>
               </form>
             )}
           </>
         )}
       </details>
       <details>
-        <summary>יצירת בוחן ובדיקת התוצאות</summary>
+        <summary>{t("יצירת בוחן ובדיקת התוצאות")}</summary>
         <p>
-          בחרו עד שמונה שאלות ושתפו את הקוד בעצמכם. הקוד פעיל ל־30 יום או עד
-          לסגירת המשימה. מתקבלת הגשה אחת לחשבון. ליוצר מוצגים מספר ההגשות והציון
-          הממוצע בקבוצה.
+          {t("בחרו עד שמונה שאלות ושתפו את הקוד בעצמכם. הקוד פעיל ל־30 יום או עד לסגירת המשימה. מתקבלת הגשה אחת לחשבון. ליוצר מוצגים מספר ההגשות והציון הממוצע בקבוצה.")}
         </p>
         {verified ? (
           <form
@@ -143,7 +143,7 @@ export function GroupPractice({
                 f = new FormData(form);
               const chosen = f.getAll("topics");
               if (!chosen.length || chosen.length > 8) {
-                setNote("בחרו בין שאלה אחת לשמונה שאלות.");
+                setNote(t("בחרו בין שאלה אחת לשמונה שאלות."));
                 return;
               }
               if (
@@ -155,27 +155,27 @@ export function GroupPractice({
               ) {
                 form.reset();
                 router.refresh();
-                setNote("המשימה נוצרה. הקוד מופיע ברשימה.");
+                setNote(t("המשימה נוצרה. הקוד מופיע ברשימה."));
               }
             }}
           >
             <label>
-              כותרת הבוחן
+              {t("כותרת הבוחן")}
               <input required minLength={2} maxLength={80} name="title" />
             </label>
             <fieldset>
-              <legend>בחירת שאלות ממאגר הלמידה</legend>
-              {topics.map((t) => (
-                <label key={t.slug}>
-                  <input type="checkbox" name="topics" value={t.slug} />
-                  {t.title}
+              <legend>{t("בחירת שאלות ממאגר הלמידה")}</legend>
+              {topics.map((q) => (
+                <label key={q.slug}>
+                  <input type="checkbox" name="topics" value={q.slug} />
+                  {q.title}
                 </label>
               ))}
             </fieldset>
-            <button disabled={busy}>יצירת משימה</button>
+            <button disabled={busy}>{t("יצירת משימה")}</button>
           </form>
         ) : (
-          <p>ליצירת משימות יש לאמת את האימייל דרך הגדרות החשבון.</p>
+          <p>{t("ליצירת משימות יש לאמת את האימייל דרך הגדרות החשבון.")}</p>
         )}
         {groups.map((g) => (
           <article key={g.code}>
@@ -183,7 +183,7 @@ export function GroupPractice({
             {g.active ? (
               <>
                 <p>
-                  קוד לקבוצה <code dir="ltr">{g.code}</code>
+                  {t("קוד לקבוצה")}{" "}<code dir="ltr">{g.code}</code>
                 </p>
                 <button
                   type="button"
@@ -191,18 +191,18 @@ export function GroupPractice({
                   onClick={async () => {
                     if (await act({ op: "close", code: g.code })) {
                       router.refresh();
-                      setNote("המשימה נסגרה להגשות.");
+                      setNote(t("המשימה נסגרה להגשות."));
                     }
                   }}
                 >
-                  סגירת המשימה
+                  {t("סגירת המשימה")}
                 </button>
               </>
             ) : (
-              <p>המשימה סגורה.</p>
+              <p>{t("המשימה סגורה.")}</p>
             )}
             <p>
-              {g.count} הגשות {g.mean != null && " · ממוצע " + g.mean + "%"}
+              {g.count}{" "}{t("הגשות")}{" "}{g.mean != null && t(" · ממוצע ") + g.mean + "%"}
             </p>
           </article>
         ))}

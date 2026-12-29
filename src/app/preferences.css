@@ -16,4 +16,5 @@ html[data-access~="contrast"] body :is(main,header,footer,section,article,aside,
 html[data-access~="contrast"] body a{color:#8cfaff!important}html[data-access~="contrast"] body :focus-visible{outline:3px solid #ffed79!important}
 html[data-access~="still"],html[data-access~="still"] *{scroll-behavior:auto!important}html[data-access~="still"] *,html[data-access~="still"] *::before,html[data-access~="still"] *::after{animation:none!important;transition:none!important}
 :where(.access-launch,.consent-notice button,.site-prefs button,.site-prefs a):focus-visible{outline:3px solid #8e51de;outline-offset:3px}
+@media (max-width:640px){.access-launch{top:auto;bottom:.7rem}}
 @media print{.access-launch,.consent-notice,.site-prefs{display:none!important}}

@@ -24,11 +24,14 @@ import {
   learner,
   learningCookie,
   openLearningSession,
+  renewLearningSession,
   sameSiteJSON,
 } from "@/lib/learning/access";
 
 export async function GET() {
-  return json({ signedIn: !!(await learner()), google: googleEnabled() });
+  const signedIn = !!(await learner());
+  if (signedIn) await renewLearningSession();
+  return json({ signedIn, google: googleEnabled() });
 }
 export async function POST(req: Request) {
   if ((await getAuth())?.childView)

@@ -2,6 +2,7 @@ import { isolateMath } from "@/lib/learning/math-direction";
 import { CalendarText } from "@/components/learning/CalendarText";
 import { notFound } from "next/navigation";
 import { resultPage } from "@/lib/learning/result-pages";
+import { MoreItems } from "./MoreItems";
 import { ResultPages } from "./ResultPages";
 import { ToolDirectory } from "./ToolDirectory";
 import { calendars, findCalendarPeriods, validCalendarDay } from "@/lib/learning/calendar-collections";
@@ -57,6 +58,29 @@ export async function Calendars({ institution, q, on, through }: { institution?:
   });
   const today = toDateInput(israelDate()),
     next = schoolVacations.find((v) => v.end >= today);
+  const calendarGrid = (rows: typeof results) => (
+    <div className="resource-grid">
+      {rows.map(({ calendar: c, periods: matches }) => (
+        <Link key={c.slug} href={localePath(t.locale, "/calendars/" + c.slug) + selection} prefetch={false}>
+          <strong><CalendarText>{c.title}</CalendarText></strong>
+          <p><CalendarText>{c.scope}</CalendarText></p>
+          {matches.length > 0 && <ul>{matches.map(([name, start, end]) => (
+            <li key={name + start + end}>{name} · <time dateTime={start}>{formatter.format(Date.parse(start))}</time>
+              {end !== start && <> – <time dateTime={end}>{formatter.format(Date.parse(end))}</time></>}
+            </li>
+          ))}</ul>}
+        </Link>
+      ))}
+    </div>
+  );
+  // Dates that are all behind us go last, and institutions abroad get a shelf of their own.
+  const over = (c: (typeof calendars)[number]) => c.dates.every(([, , end]) => end < today);
+  const abroad = (c: (typeof calendars)[number]) => !new URL(c.source).hostname.endsWith(".il");
+  const shelves: [string, typeof results][] = [
+    ["לוחות בישראל", results.filter(({ calendar: c }) => !over(c) && !abroad(c))],
+    ["לימודים בחו״ל ולוחות בין־לאומיים", results.filter(({ calendar: c }) => !over(c) && abroad(c))],
+    ["מועדים שכבר חלפו", results.filter(({ calendar: c }) => over(c))],
+  ];
   return (
     <>
       <a href="#calendar-directory">{t("לוחות ייעודיים לפי מוסד ומסגרת")}</a>
@@ -125,19 +149,13 @@ export async function Calendars({ institution, q, on, through }: { institution?:
       {invalidDate ? <p role="alert">{through ? t("בחרו תאריכים תקינים. תאריך הסיום צריך לחול ביום ההתחלה או אחריו.") : t("יש לבחור תאריך תקין.")}</p> : filtered && (
         <p role="status">{results.length ? t("לוחות שנמצאו: {n}").replace("{n}", formatNumber(results.length, t.locale)) : t("לא נמצאו לוחות מתאימים. נסו תאריך אחר או חיפוש קצר יותר.")}</p>
       )}
-      <div className="resource-grid">
-        {results.map(({ calendar: c, periods: matches }) => (
-          <Link key={c.slug} href={localePath(t.locale, "/calendars/" + c.slug) + selection}>
-            <strong><CalendarText>{c.title}</CalendarText></strong>
-            <p><CalendarText>{c.scope}</CalendarText></p>
-            {matches.length > 0 && <ul>{matches.map(([name, start, end]) => (
-              <li key={name + start + end}>{name} · <time dateTime={start}>{formatter.format(Date.parse(start))}</time>
-                {end !== start && <> – <time dateTime={end}>{formatter.format(Date.parse(end))}</time></>}
-              </li>
-            ))}</ul>}
-          </Link>
-        ))}
-      </div>
+      {filtered ? calendarGrid(results) : shelves.map(([name, own], i) => own.length > 0 && (
+        <section key={name}>
+          <h3>{t(name)}</h3>
+          {i === 0 && calendarGrid(own.slice(0, 12))}
+          <MoreItems count={i === 0 ? own.length - 12 : own.length}>{calendarGrid(i === 0 ? own.slice(12) : own)}</MoreItems>
+        </section>
+      ))}
       <h2 id="universities">{t("לוחות שנה אקדמיים לפי מוסד")}</h2>
       <p>
         {t(
@@ -238,6 +256,16 @@ export async function Catalog({
         normalizeSearch(q),
       ),
     );
+    const card = (tool: (typeof instruments)[number]) => (
+      <Link key={tool.slug} href={"/tools/" + tool.slug} prefetch={false}>
+        <small>{t(tool.group)}</small>
+        <strong>{isolateMath(tool.title)}</strong>
+        <p>{isolateMath(tool.description)}</p>
+      </Link>
+    );
+    // Without a search the calculators are shelved by subject, biggest shelf first.
+    const groups = [...new Set(list.map((tool) => tool.group))].sort((a, b) =>
+      list.filter((tool) => tool.group === b).length - list.filter((tool) => tool.group === a).length);
     return (
       <>
         <form className="library-filter">
@@ -257,14 +285,16 @@ export async function Catalog({
               <p>{t("חישוב לפי משקל העבודה והמבחן.")}</p>
             </Link>
           )}
-          {list.map((tool) => (
-            <Link key={tool.slug} href={"/tools/" + tool.slug}>
-              <small>{t(tool.group)}</small>
-              <strong>{isolateMath(tool.title)}</strong>
-              <p>{isolateMath(tool.description)}</p>
-            </Link>
-          ))}
+          {q && list.map(card)}
         </div>
+        {!q && <div className="shelves">{groups.map((group) => {
+          const own = list.filter((tool) => tool.group === group);
+          return (
+            <MoreItems key={group} count={own.length} title={t(group)}>
+              <div className="resource-grid">{own.map(card)}</div>
+            </MoreItems>
+          );
+        })}</div>}
         {!list.length && (
           <p>
             {t("לא נמצאו כלים נוספים לחיפוש הזה.")}{" "}
@@ -424,16 +454,18 @@ export async function Catalog({
     </>
   );
 }
-/** The /games list; topic labels follow the reader's language, game titles stay as written. */
+/** The /games list with a picture of every game. Topic labels follow the reader's language, game titles stay as written. */
 async function GameIndex() {
   const t = await getT();
   return (
-    <div className="resource-grid">
-      {publicGames.map(({ href, title, description, subject }) => (
+    <div className="resource-grid game-grid">
+      {publicGames.map(({ href, title, description, subject }, i) => (
         <Link key={href} href={href}>
-          {subject && <small>{t(subject)}</small>}
-          <strong>{title}</strong>
-          <p>{description}</p>
+          <img src={"/game-shots/" + href.split("/").pop() + ".webp"} width="480" height="300" alt="" loading={i < 4 ? "eager" : "lazy"} decoding="async" />
+          <small>{t(subject ?? "פעילות לכיתה")}</small>
+          <strong dir="auto">{title}</strong>
+          <p dir="auto">{description}</p>
+          <span className="game-go">{t("לשחק")} {arrowOf(t.locale)}</span>
         </Link>
       ))}
     </div>

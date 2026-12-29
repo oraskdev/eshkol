@@ -24,6 +24,12 @@ import tutorsRu from "./tutors.ru.json";
 import subjectsAr from "./subjects.ar.json";
 import subjectsEn from "./subjects.en.json";
 import subjectsRu from "./subjects.ru.json";
+import siteAr from "./site.ar.json";
+import siteEn from "./site.en.json";
+import siteRu from "./site.ru.json";
+import accountAr from "./account.ar.json";
+import accountEn from "./account.en.json";
+import accountRu from "./account.ru.json";
 import worksheetsAr from "./worksheets.ar.json";
 import worksheetsEn from "./worksheets.en.json";
 import worksheetsRu from "./worksheets.ru.json";
@@ -31,6 +37,6 @@ import worksheetsRu from "./worksheets.ru.json";
 /** Strings client components need (shipped with every page): see ./chrome.ts. */
 export { CHROME_AR, CHROME_EN, CHROME_RU } from "./chrome";
 /** Everything, for server rendering. */
-export const ALL_AR: Dict = { ...chromeAr, ...homeAr, ...subjectsAr, ...lessonAr, ...libraryAr, ...worksheetsAr, ...editorialAr, ...olimAr, ...tutorsAr };
-export const ALL_EN: Dict = { ...chromeEn, ...homeEn, ...subjectsEn, ...lessonEn, ...libraryEn, ...worksheetsEn, ...editorialEn, ...olimEn, ...tutorsEn };
-export const ALL_RU: Dict = { ...chromeRu, ...homeRu, ...subjectsRu, ...lessonRu, ...libraryRu, ...worksheetsRu, ...editorialRu, ...olimRu, ...tutorsRu };
+export const ALL_AR: Dict = { ...chromeAr, ...homeAr, ...subjectsAr, ...lessonAr, ...libraryAr, ...worksheetsAr, ...editorialAr, ...olimAr, ...tutorsAr, ...accountAr, ...siteAr };
+export const ALL_EN: Dict = { ...chromeEn, ...homeEn, ...subjectsEn, ...lessonEn, ...libraryEn, ...worksheetsEn, ...editorialEn, ...olimEn, ...tutorsEn, ...accountEn, ...siteEn };
+export const ALL_RU: Dict = { ...chromeRu, ...homeRu, ...subjectsRu, ...lessonRu, ...libraryRu, ...worksheetsRu, ...editorialRu, ...olimRu, ...tutorsRu, ...accountRu, ...siteRu };

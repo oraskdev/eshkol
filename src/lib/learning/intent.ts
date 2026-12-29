@@ -27,7 +27,7 @@ export function parseIntent(data: unknown): Intent | null {
   const u = new URL(i.url, "https://kitaalef.com");
   // A language prefix (/ru/...) shows the same page, so it may be returned to as well.
   const path = splitLocale(u.pathname)[1];
-  if (!publicBrowsingPath(path) && !["/dashboard", "/tutors/join"].includes(path) && !/^\/tutors\/[a-z0-9]{20,40}$/.test(path))
+  if (!publicBrowsingPath(path) && !["/dashboard", "/join", "/tutors/join"].includes(path) && !/^\/tutors\/[a-z0-9]{20,40}$/.test(path))
     return null;
   return {
     action: i.action!,

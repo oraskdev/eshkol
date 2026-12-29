@@ -342,3 +342,5 @@
   .arcade[data-screen="title"] .arcade-levels { gap: 0.4rem; }
   .arcade[data-screen="title"] .arcade-levels label { padding: 0.45rem 0.5rem; }
 }
+.arcade-parents { margin: 14px auto 0; max-width: 34em; font-size: 14px; }
+.arcade-parents a { display: inline-block; padding: 8px 4px; font-weight: 700; color: inherit; text-decoration: underline; text-underline-offset: 4px; }

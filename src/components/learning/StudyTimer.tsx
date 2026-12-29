@@ -1,6 +1,8 @@
 "use client";
+import { useT } from "@/lib/i18n/client";
 import { useEffect, useState } from "react";
 export function StudyTimer() {
+  const t = useT();
   const [minutes, setMinutes] = useState(25),
     [left, setLeft] = useState(1500),
     [end, setEnd] = useState<number | null>(null),
@@ -24,13 +26,12 @@ export function StudyTimer() {
   }
   return (
     <details>
-      <summary>טיימר ללמידה מרוכזת</summary>
+      <summary>{t("טיימר ללמידה מרוכזת")}</summary>
       <p>
-        בחרו משימה אחת, הגדירו זמן לעבודה והשאירו את העמוד פתוח. בסיום בדקו מה
-        הצלחתם להשלים.
+        {t("בחרו משימה אחת, הגדירו זמן לעבודה והשאירו את העמוד פתוח. בסיום בדקו מה הצלחתם להשלים.")}
       </p>
       <label>
-        משך התרגול בדקות
+        {t("משך התרגול בדקות")}
         <input
           type="number"
           value={minutes}
@@ -48,7 +49,7 @@ export function StudyTimer() {
         />
       </label>
       <p>
-        <bdi role="timer" aria-label="זמן שנותר">
+        <bdi role="timer" aria-label={t("זמן שנותר")}>
           {Math.floor(left / 60)
             .toString()
             .padStart(2, "0")}
@@ -57,7 +58,7 @@ export function StudyTimer() {
       </p>
       {end === null ? (
         <button type="button" onClick={begin}>
-          {started && left > 0 ? "המשך תרגול" : "הפעלת הטיימר"}
+          {started && left > 0 ? t("המשך תרגול") : t("הפעלת הטיימר")}
         </button>
       ) : (
         <button
@@ -67,7 +68,7 @@ export function StudyTimer() {
             setEnd(null);
           }}
         >
-          השהיה
+          {t("השהיה")}
         </button>
       )}
       {started && (
@@ -79,10 +80,10 @@ export function StudyTimer() {
             setLeft(minutes * 60);
           }}
         >
-          איפוס
+          {t("איפוס")}
         </button>
       )}
-      <p role="status">{started && left === 0 ? "זמן התרגול הסתיים." : ""}</p>
+      <p role="status">{started && left === 0 ? t("זמן התרגול הסתיים.") : ""}</p>
     </details>
   );
 }

@@ -206,8 +206,12 @@ try {
   await page.keyboard.press("Escape");
   const post = (action, value, slug = "median") =>
     req.post(base + "/api/learning/action", { data: { slug, action, value } });
-  for (const action of actions)
+  for (const action of actions.filter(name => name !== "share"))
     assert.equal((await post(action)).status(), 401, action);
+  // A link to a public page is not worth an account: guests share it, and nothing is stored for them.
+  const guestShare = await post("share");
+  assert.equal(guestShare.status(), 200);
+  assert.match(await guestShare.text(), /https:\/\/kitaalef.com\/learn\/median/);
   for (const mode of ["download", "print"])
     assert.equal(
       (await req.get(base + pdfPath + "&mode=" + mode)).status(),

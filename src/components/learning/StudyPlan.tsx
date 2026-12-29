@@ -1,6 +1,7 @@
 "use client";
 import Link from "next/link";
 import { StudyTimer } from "./StudyTimer";
+import { useT } from "@/lib/i18n/client";
 import { useState } from "react";
 import { useRouter } from "next/navigation";
 import type { StudyPlan as Plan } from "@/lib/learning/plan";
@@ -16,7 +17,8 @@ export function StudyPlan({
   resources: Resource[];
   grades: string[];
 }) {
-  const router = useRouter(),
+  const t = useT(),
+    router = useRouter(),
     [busy, setBusy] = useState(false),
     [notice, setNotice] = useState(""),
     [person, setPerson] = useState("*"),
@@ -44,20 +46,20 @@ export function StudyPlan({
       if (!r.ok) {
         setNotice(
           r.status === 409
-            ? "כבר יש פרופיל בשם הזה."
+            ? t("כבר יש פרופיל בשם הזה.")
             : r.status === 422
-              ? "הגעתם למספר הפריטים המרבי."
+              ? t("הגעתם למספר הפריטים המרבי.")
               : r.status === 401
-                ? "החיבור הסתיים. היכנסו שוב."
-                : "לא ניתן לשמור את השינוי. בדקו את הפרטים ונסו שוב.",
+                ? t("החיבור הסתיים. היכנסו שוב.")
+                : t("לא ניתן לשמור את השינוי. בדקו את הפרטים ונסו שוב."),
         );
         return false;
       }
-      setNotice("השינוי נשמר.");
+      setNotice(t("השינוי נשמר."));
       router.refresh();
       return true;
     } catch {
-      setNotice("שגיאת חיבור. נסו שוב.");
+      setNotice(t("שגיאת חיבור. נסו שוב."));
       return false;
     } finally {
       setBusy(false);
@@ -65,13 +67,12 @@ export function StudyPlan({
   }
   return (
     <section className="study-plan" aria-labelledby="plan-heading">
-      <h2 id="plan-heading">תוכנית הלמידה שלי</h2>
+      <h2 id="plan-heading">{t("תוכנית הלמידה שלי")}</h2>
       <p>
-        סדרו משאבים בתיקיות, תכננו תאריך ללמידה ועקבו אחר ההשלמה. התוכנית גלויה
-        רק בחשבון הזה.
+        {t("סדרו משאבים בתיקיות, תכננו תאריך ללמידה ועקבו אחר ההשלמה. התוכנית גלויה רק בחשבון הזה.")}
       </p>
       <details>
-        <summary>פרופילים למשפחה</summary>
+        <summary>{t("פרופילים למשפחה")}</summary>
         <form
           onSubmit={async (e) => {
             e.preventDefault();
@@ -88,24 +89,24 @@ export function StudyPlan({
           }}
         >
           <label>
-            כינוי לפרופיל
+            {t("כינוי לפרופיל")}
             <input
               required
               name="label"
               maxLength={48}
               autoComplete="off"
-              placeholder="למשל, קוראת צעירה"
+              placeholder={t("למשל, קוראת צעירה")}
             />
           </label>
           <label>
-            שכבה
+            {t("שכבה")}
             <select name="grade">
               {grades.map((g) => (
-                <option key={g}>{g}</option>
+                <option key={g} value={g}>{t(g)}</option>
               ))}
             </select>
           </label>
-          <button disabled={busy}>הוספת פרופיל</button>
+          <button disabled={busy}>{t("הוספת פרופיל")}</button>
         </form>
         {plan.profiles.map((p) => (
           <p key={p.id}>
@@ -118,13 +119,13 @@ export function StudyPlan({
                   setPerson("*");
               }}
             >
-              הסרת הפרופיל {p.label}
+              {t("הסרת הפרופיל")}{" "}{p.label}
             </button>
           </p>
         ))}
       </details>
       <details>
-        <summary>הוספת משאב לתיקייה או ללוח הלמידה</summary>
+        <summary>{t("הוספת משאב לתיקייה או ללוח הלמידה")}</summary>
         {saved.length ? (
           <form
             onSubmit={async (e) => {
@@ -144,7 +145,7 @@ export function StudyPlan({
             }}
           >
             <label>
-              משאב מהאוסף
+              {t("משאב מהאוסף")}
               <select name="slug">
                 {saved.map((slug) => (
                   <option key={slug} value={slug}>
@@ -154,13 +155,13 @@ export function StudyPlan({
               </select>
             </label>
             <label>
-              תיקייה
+              {t("תיקייה")}
               <input
                 required
                 name="folder"
                 list="plan-folders"
                 maxLength={48}
-                placeholder="למשל, הכנה למבחן"
+                placeholder={t("למשל, הכנה למבחן")}
               />
             </label>
             <datalist id="plan-folders">
@@ -169,9 +170,9 @@ export function StudyPlan({
               ))}
             </datalist>
             <label>
-              פרופיל
+              {t("פרופיל")}
               <select name="profile">
-                <option value="">התוכנית שלי</option>
+                <option value="">{t("התוכנית שלי")}</option>
                 {plan.profiles.map((p) => (
                   <option value={p.id} key={p.id}>
                     {p.label}
@@ -180,15 +181,15 @@ export function StudyPlan({
               </select>
             </label>
             <label>
-              תאריך למידה (רשות)
+              {t("תאריך למידה (רשות)")}
               <input type="date" name="date" />
             </label>
-            <button disabled={busy}>הוספה לתוכנית</button>
+            <button disabled={busy}>{t("הוספה לתוכנית")}</button>
           </form>
         ) : (
           <p>
-            לאחר שמירת משאב מהספרייה תוכלו להוסיף אותו לתוכנית.{" "}
-            <Link href="/learn">בחירת משאב</Link>
+            {t("לאחר שמירת משאב מהספרייה תוכלו להוסיף אותו לתוכנית.")}{" "}
+            <Link href="/learn">{t("בחירת משאב")}</Link>
           </p>
         )}
       </details>
@@ -196,12 +197,12 @@ export function StudyPlan({
         <>
           <div className="plan-filters">
             <label>
-              תצוגה לפי פרופיל
+              {t("תצוגה לפי פרופיל")}
               <select
                 value={person}
                 onChange={(e) => setPerson(e.target.value)}
               >
-                <option value="*">כל הפרופילים</option>
+                <option value="*">{t("כל הפרופילים")}</option>
                 {plan.profiles.map((p) => (
                   <option key={p.id} value={p.id}>
                     {p.label}
@@ -210,12 +211,12 @@ export function StudyPlan({
               </select>
             </label>
             <label>
-              תצוגה לפי תיקייה
+              {t("תצוגה לפי תיקייה")}
               <select
                 value={folder}
                 onChange={(e) => setFolder(e.target.value)}
               >
-                <option value="*">כל התיקיות</option>
+                <option value="*">{t("כל התיקיות")}</option>
                 {folders.map((f) => (
                   <option key={f}>{f}</option>
                 ))}
@@ -223,8 +224,7 @@ export function StudyPlan({
             </label>
           </div>
           <p>
-            {visible.filter((e) => e.done).length} מתוך {visible.length} משימות
-            הושלמו
+            {visible.filter((e) => e.done).length}{" "}{t("מתוך")}{" "}{visible.length}{" "}{t("משימות הושלמו")}
           </p>
           <ul>
             {visible.map((e) => {
@@ -258,7 +258,7 @@ export function StudyPlan({
                           box.checked = e.done;
                       }}
                     />
-                    הושלם
+                    {t("הושלם")}
                   </label>
                   <button
                     type="button"
@@ -268,7 +268,7 @@ export function StudyPlan({
                         setFolder("*");
                     }}
                   >
-                    הסרה מהתוכנית
+                    {t("הסרה מהתוכנית")}
                   </button>
                 </li>
               );

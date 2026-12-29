@@ -1,4 +1,5 @@
 import { isolateMath } from "@/lib/learning/math-direction";
+import { getT } from "@/lib/i18n/server";
 import Link from "next/link";
 import { normalizeSearch } from "@/lib/learning/search";
 import { studioItems } from "@/lib/learning/studio";
@@ -37,10 +38,11 @@ const destinations = [
   })),
 ];
 
-export function ToolDirectory({ query }: { query: string }) {
+export async function ToolDirectory({ query }: { query: string }) {
+  const tr = await getT();
   const term = normalizeSearch(query.trim());
   const matches = (text: string) => normalizeSearch(text).includes(term);
-  const items = destinations.filter((s) => matches(s.title + " " + s.detail));
+  const items = destinations.filter((s) => matches(s.title + " " + s.detail) || matches(tr(s.title) + " " + tr(s.detail)));
   // Preserve direct discovery of individual calculators from an existing /tools?q= link.
   if (term) {
     for (const t of instruments) {
@@ -62,22 +64,22 @@ export function ToolDirectory({ query }: { query: string }) {
     <>
       <form className="library-filter" action="/tools">
         <label>
-          מה תרצו להכין או לחשב?
+          {tr("מה תרצו להכין או לחשב?")}
           <input id="catalog-search" name="q" defaultValue={query} />
         </label>
-        <button>חיפוש</button>
+        <button>{tr("חיפוש")}</button>
       </form>
       <div className="resource-grid">
         {items.map((i) => (
           <Link key={i.href} href={i.href}>
-            <strong>{isolateMath(i.title)}</strong>
-            <p>{isolateMath(i.detail)}</p>
+            <strong dir="auto">{isolateMath(tr(i.title))}</strong>
+            <p dir="auto">{isolateMath(tr(i.detail))}</p>
           </Link>
         ))}
       </div>
       {!items.length && (
         <p>
-          לא נמצא כלי מתאים. <Link href="/tools">הצגת כל סוגי הכלים</Link>
+          {tr("לא נמצא כלי מתאים.")}{" "}<Link href="/tools">{tr("הצגת כל סוגי הכלים")}</Link>
         </p>
       )}
     </>

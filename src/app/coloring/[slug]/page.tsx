@@ -3,6 +3,7 @@ import {notFound} from "next/navigation";
 import {SiteFrame} from "@/components/marketing/SiteFrame";
 import {PrintPreview} from "@/components/learning/PrintPreview";
 import {ResourceActions} from "@/components/learning/ResourceActions";
+import {JoinStrip} from "@/components/learning/JoinStrip";
 import {findColoring,coloringPrompt,coloringPages} from "@/lib/learning/coloring";
 import {publicMetadata,SITE} from "@/lib/public-site";
 import {getT} from "@/lib/i18n/server";
@@ -25,8 +26,9 @@ export default async function Page({params}:Props){
     <script type="application/ld+json" dangerouslySetInnerHTML={{__html:JSON.stringify({"@context":"https://schema.org","@type":"LearningResource",name:title,description:coloringPrompt(p),inLanguage:"he",educationalLevel:"גן",learningResourceType:"דף צביעה",url:SITE+"/coloring/"+p.slug,image:SITE+"/coloring-thumbs/"+p.slug+".webp"}).replace(/</g,"\\u003c")}}/>
     <nav aria-label={t("נתיב ניווט")}><Link href="/kindergarten">{t("מרכז הגן")}</Link> / <Link href="/coloring">{t("דפי צביעה")}</Link> / <Link href={"/coloring?topic="+encodeURIComponent(p.category)}>{t(p.category)}</Link></nav>
     <h1>{title}</h1><p>{coloringPrompt(p)}</p>
-    <PrintPreview item={key} title={title}/><ResourceActions slug={key} title={title} available={["download","print","share"]}/>
+    <PrintPreview item={key} title={title}/><ResourceActions slug={key} title={title} available={["download","print","share","save"]}/>
     <p>{p.author==="KitaAlef" ? t("איור מקורי של KitaAlef.") : <>{t("איור של")} {p.author} {t("למיזם")} <a href={source}>OpenMoji</a>. {t("עימוד והנחיה בעברית מאת KitaAlef. האיור המעובד זמין ברישיון")} <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>.</>}</p>
     <Link href={"/coloring/"+peers[(pos+1)%peers.length].slug}>{t("עוד דף צביעה")} · {peers[(pos+1)%peers.length].name} {arrow}</Link>
+    <JoinStrip kind="color"/>
   </article></SiteFrame>;
 }
