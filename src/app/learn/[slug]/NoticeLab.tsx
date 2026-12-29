@@ -1,6 +1,7 @@
 "use client";
 
 import { useState } from "react";
+import { revealControl } from "../../../components/learning/reveal-control";
 import styles from "./notice-lab.module.css";
 
 const outcomes = ["יש תמיכה בטקסט", "יש סתירה לטקסט", "חסר מידע"] as const;
@@ -57,7 +58,7 @@ function EvidenceCheck({ claim, number }: { claim: Claim; number: number }) {
 }
 
 export function NoticeLab() {
-  return <section id="notice-lab" aria-labelledby="notice-heading">
+  return <section onFocus={revealControl} id="notice-lab" aria-labelledby="notice-heading">
     <h2 id="notice-heading">מה כתוב ומה רק נדמה לנו?</h2>
     <p>בכל הודעה דמיונית נסו למצוא מילים שמוכיחות או סותרות כל טענה. אם שתי האפשרויות עדיין פתוחות, בחרו ״חסר מידע״. אחרי כל בחירה יופיע הסבר.</p>
     {notices.map(({ title, text, claims }) => <div key={title}>
