@@ -1,5 +1,7 @@
 # KitaAlef Growth Intelligence — implementation and acceptance
 
+[December 29 · Reverse percentages and catalog submission status](KitaAlef-ORIGINAL-PRICE-2026-12-29.md) · [Live checks](../content/completion/original-price-dec29-live.json)
+
 [December 29 · Education news, weekly coverage and archive dates](KitaAlef-NEWS-2026-12-29.md) · [Live checks](../content/completion/news-dec29-live.json)
 
 [December 28 · Russian preschool sorting, votes and hidden quantities](KitaAlef-PICTURE-VOTES-2026-12-28.md) · [Live verification](../content/completion/picture-votes-dec28-live.json)
