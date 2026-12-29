@@ -2,6 +2,8 @@ import { createHash } from "node:crypto";
 import translations from "../../../content/news/editions.json";
 import { LOCALES, type Locale } from "../i18n/config";
 
+export const recentNewsLimit = 1000;
+export const recentNewsDuration = 48 * 3600000;
 export const newsAuthor = "KitaAlef Team";
 export const newsFeed = (lang: Locale) => "/rss/news" + (lang === "he" ? "" : "-" + lang) + ".xml";
 

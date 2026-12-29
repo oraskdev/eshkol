@@ -51,6 +51,25 @@ function PublishedNews({ pace }: { pace: ReturnType<typeof publicationPace> | nu
 
 type EditionReport = Awaited<ReturnType<typeof newsEditionReport>>;
 
+export function RecentEditions({ data }: { data: EditionReport["recent"] | null }) {
+  if (!data) return <p role="status">נתוני מפת החדשות ל־48 שעות אינם זמינים כרגע.</p>;
+  const when = data.next && new Intl.DateTimeFormat("he-IL", {
+    timeZone: "Asia/Jerusalem", dateStyle: "short", timeStyle: "medium",
+  }).format(new Date(data.next));
+  return <details className="daily-editions" id="recent-news-window">
+    <summary>מפת החדשות ל־48 שעות · {data.stories} כתבות · {data.editions} מהדורות</summary>
+    <p>החישוב לפי זמן הפרסום המקורי והתרגומים שתואמים כעת למקור. הופעה במפה אינה אישור לאינדוקס בגוגל.</p>
+    {data.limited && <p>הספירה מוגבלת למהדורות שנכנסות במפה.</p>}
+    {data.next && <p>מועד היציאה הקרוב לפי שעון ישראל · <time dir="ltr" dateTime={data.next}>{when}</time></p>}
+    <ul className="growth-bars">{data.languages.map(({ locale, count, expiring }) =>
+      <li key={locale}><div>
+        <bdi lang={locale}>{LOCALE_NAMES[locale]}</bdi>
+        <span>במפה {count}{data.next && <> · יוצאות במועד הקרוב {expiring}</>}</span>
+      </div></li>)}</ul>
+    <a href="/sitemaps/recent-news.xml">בדיקת מפת החדשות הציבורית</a>
+  </details>;
+}
+
 function EditionGaps({ gaps }: Pick<EditionReport, "gaps">) {
   if (!gaps.length) return null;
   const reviews = gaps.filter(gap => gap.needsReview).length;
@@ -484,6 +503,7 @@ export async function NewsWindow() {
     <CatalogInspections rows={inspections} />
     <PublishedNews pace={editions?.pace ?? null} />
     <DailyEditions report={editions} />
+    <RecentEditions data={editions?.recent ?? null} />
     <EditionInspections rows={checks} day={editions?.date} />
     {editions && <PreviousEditions report={editions} />}
     <h4>אילו ידיעות ממתינות לבדיקה כעת?</h4>
