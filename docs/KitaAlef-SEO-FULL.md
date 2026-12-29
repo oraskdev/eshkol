@@ -1,5 +1,7 @@
 # KitaAlef · Production, content and SEO acceptance
 
+[December 29 · Grade 4 class fair budget and daily inspection changes](KitaAlef-FAIR-BUDGET-2026-12-29.md) · [Live checks](../content/completion/fair-budget-dec29-live.json)
+
 [December 29 · Grades 10–12 English reading and worksheet coverage](KitaAlef-HIGH-SCHOOL-READING-2026-12-29.md) · [Live checks](../content/completion/worksheet-27616221-live.json)
 
 [December 29 · High school English notices and catalog acknowledgements](KitaAlef-NOTICE-INFERENCE-2026-12-29.md) · [Live checks](../content/completion/notice-inference-dec29-live.json)
