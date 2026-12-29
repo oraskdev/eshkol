@@ -211,6 +211,7 @@ export function CatalogSubmissions({ rows }: { rows: ReturnType<typeof newsRecei
   if (!rows) return <p role="status">נתוני המסירה של עמודי החדשות אינם זמינים כרגע.</p>;
   const current = rows.map(row => ({
     ...row,
+    stale: row.date && row.ack && row.ack.time < row.date ? row.ack.time : null,
     ack: row.date && row.ack && row.ack.time >= row.date ? row.ack : null,
   }));
   const accepted = current.filter(row => row.ack?.status === 200).length;
@@ -218,9 +219,10 @@ export function CatalogSubmissions({ rows }: { rows: ReturnType<typeof newsRecei
   return <details className="daily-editions">
     <summary>מסירת עמודי החדשות ל־IndexNow · התקבלו {accepted} מתוך {current.length}</summary>
     <p>ממתינים לאימות מפתח {pending} · ללא אישור עדכני {current.length - accepted - pending}</p>
+    <p>אישור שקדם לעדכון {current.filter(row => row.stale).length} · ללא תשובה שמורה לעדכון {current.filter(row => row.date && !row.stale && !row.ack).length} · ללא מועד עדכון {current.filter(row => !row.date).length}</p>
     <p>לכל שפה מוצגת התשובה שהתקבלה עבור תאריך העדכון ורשימת הפעילויות הנוכחית בעמוד החדשות. גם לאחר קבלת הבקשה יש לבדוק בנפרד אם העמוד מופיע בתוצאות החיפוש.</p>
     <ul className="growth-bars weekly-languages">
-      {current.map(({locale, path, date, ack}) => <li key={locale}>
+      {current.map(({locale, path, date, ack, stale}) => <li key={locale}>
         <div>
           <a href={path} hrefLang={locale}><bdi lang={locale}>{LOCALE_NAMES[locale]}</bdi></a>
           {date && <time dateTime={date} dir="ltr">{date}</time>}
@@ -228,6 +230,9 @@ export function CatalogSubmissions({ rows }: { rows: ReturnType<typeof newsRecei
         <div>{ack ? <>
           <span>{ack.status === 202 ? "התקבל וממתין לאימות המפתח (202)" : "הבקשה התקבלה (200)"}</span>
           <time dateTime={ack.time} dir="ltr">{ack.time.slice(0,16).replace("T"," ")} UTC</time>
+        </> : stale ? <>
+          <span>האישור השמור התקבל לפני העדכון</span>
+          <time dateTime={stale} dir="ltr">{stale.slice(0,16).replace("T"," ")} UTC</time>
         </> : <span>{date ? "אין אישור שמור לעדכון הזה" : "אין תאריך עדכון מאושר"}</span>}</div>
       </li>)}
     </ul>

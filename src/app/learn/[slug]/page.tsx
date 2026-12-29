@@ -19,6 +19,7 @@ import { PairLab } from "./PairLab";
 import { EqualRows } from "./EqualRows";
 import { JumpLine } from "./JumpLine";
 import { PracticeList } from "./PracticeList";
+import { NoticeLab } from "./NoticeLab";
 import { PracticeBank } from "./PracticeBank";
 import { lessonBank } from "@/lib/learning/practice-bank";
 import { BinarySteps } from "@/components/learning/BinarySteps";
@@ -126,6 +127,7 @@ export default async function ResourcePage({ params }: Props) {
   const neighbours = lessonNeighbours(r, allResources());
   const rounds = russianPlay[r.slug];
   const earlyMathSource = rounds && findTeachingSource(r.slug);
+  const lessonSource = r.slug === "english-notice-inference" ? findTeachingSource(r.slug) : earlyMathSource;
   const relatedSheets = allWorksheets().filter((w) => w.topic === r.slug);
   const ratings = await prisma.learningItem.aggregate({
     where: { slug: r.slug, rating: { not: null } },
@@ -145,7 +147,7 @@ export default async function ResourcePage({ params }: Props) {
     isAccessibleForFree: true,
     publisher: { "@type": "Organization", name: "KitaAlef", url: SITE },
     ...(revised ? { dateModified: revised } : {}),
-    ...(earlyMathSource ? { citation: earlyMathSource.url } : {}),
+    ...(lessonSource ? { citation: lessonSource.url } : {}),
     ...(r.sourceGuide
       ? { isBasedOn: SITE + "/magazine/" + r.sourceGuide.slug }
       : {}),
@@ -295,6 +297,7 @@ export default async function ResourcePage({ params }: Props) {
             {t("דירוג הקוראים")} · {ratings._avg.rating?.toFixed(1)} {t("מתוך 5")} ({ratings._count.rating})
           </p>
         )}
+        {r.slug === "english-notice-inference" && <NoticeLab />}
         {r.pitfall && (
           <section>
             <h2>{t("נקודה לבדיקה")}</h2>

@@ -1,0 +1,29 @@
+.passage, .feedback {
+  padding: 1rem;
+  background: #f0f7ff;
+  color: #16334e;
+  border-inline-start: 4px solid #326590;
+  text-align: start;
+  line-height: 1.7;
+}
+.claim { min-inline-size: 0; margin: 1.25rem 0; border: 0; padding: 0; }
+.claim legend { max-inline-size: 100%; font-weight: 700; padding: 0; }
+.options { display: flex; gap: .5rem; flex-wrap: wrap; margin-block: .6rem; }
+.options button {
+  font: inherit;
+  border-radius: .65rem;
+  border: 1px solid #17645e;
+  background: white;
+  color: #11554f;
+  min-height: 44px;
+  padding: .45rem .85rem;
+  cursor: pointer;
+}
+.options button[aria-pressed="true"] {
+  color: white;
+  background: #11554f;
+  box-shadow: inset 0 0 0 3px white;
+}
+.options button:focus-visible { outline: 3px solid #1841a3; outline-offset: 2px; }
+.feedback strong, .feedback q { display: block; }
+.feedback q { text-align: left; }
