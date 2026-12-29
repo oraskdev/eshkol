@@ -226,7 +226,7 @@ it("exposes the editorial modification date for revised measurement material acr
     ["learning", "/learn/floating-boat-payload", "2026-12-10"],
     ["tools", "/tools/displaced-volume-per-object", "2026-12-05"],
     ["site", "/about", "2026-12-29"],
-    ["site", "/games", "2026-12-29"],
+    ["games", "/games", "2026-12-29"],
     ["site", "/news", "2026-12-28T07:45:46.000Z"],
     ["languages", "/ar/news", "2026-12-28T07:45:46.000Z"],
     ["languages", "/en/news", "2026-12-28T07:45:46.000Z"],
