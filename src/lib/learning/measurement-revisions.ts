@@ -253,6 +253,7 @@ const recorded: Record<string, string> = {
   "/learn/binomial-probability-exactly-k": "2026-12-17",
   "/learn/linear-search-worst-case": "2026-12-17",
   "/learn/binary-search-interval": "2026-12-17",
+  "/about": "2026-12-29",
   // The four catalogs now link to the campus closure exercise.
   "/news": "2026-12-28T07:45:46.000Z",
   "/ar/news": "2026-12-28T07:45:46.000Z",
@@ -740,7 +741,7 @@ const recorded: Record<string, string> = {
   "/learn/skip-count-by-fives-ones-digit": "2026-12-14",
   "/learn/near-doubles-add-one": "2026-12-14",
   "/learn/equals-sign-both-sides": "2026-12-17",
-  "/games": "2026-12-23",
+  "/games": "2026-12-29",
   "/games/ten-bus": "2026-12-23",
   "/games/garden-memory-pairs": "2026-12-23",
   "/games/lights-out": "2026-12-23",
