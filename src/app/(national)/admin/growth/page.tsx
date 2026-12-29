@@ -149,7 +149,7 @@ export default async function GrowthPage({searchParams}:{searchParams:Promise<Gr
   const gap=cov.missing[0];
   if(gap) recommendations.push({title:"להשלים פער במקצוע ליבה או בנושא ממופה",why:gap.band+" · "+gap.subject+" · "+gap.level+" · חסרים "+(10-gap.count)+" דפים ליעד. עדיפות תוכן ראשונית, לא נתוני ביקוש.",href:"#growth-coverage"});
   const circuit=await prisma.providerCircuit.findUnique({where:{provider:"openai"}});
-  if(circuit?.state==="open"&&circuit.category==="quota") recommendations.unshift({title:"כתיבת התוכן האוטומטית מושהית — נגמר האשראי",why:"ספק ה-AI מחזיר insufficient_quota. נדרשת טעינת אשראי בחשבון OpenAI; הכתיבה תתחדש מעצמה. האתר ממשיך לפעול.",href:"#ai-provider"});
+  if(circuit?.state==="open"&&circuit.category==="quota") recommendations.unshift({title:"כותב החדשות האוטומטי מושהה — נגמר האשראי",why:"יש לטעון אשראי בחשבון OpenAI או בחשבון xAI, ומספיק אחד מהם לחדשות. הכתיבה תתחדש מעצמה. האתר ממשיך לפעול.",href:"#ai-provider"});
   const disk=await cachedStorageUsage();
   if(disk.total&&disk.used/disk.total>=0.85) recommendations.unshift({title:"דיסק האחסון כמעט מלא",why:"בשימוש "+Math.round(100*disk.used/disk.total)+"% מהדיסק הקבוע. כשהוא מתמלא, איורים חדשים וקבצים שמועלים נכשלים. כדאי לבדוק את המרווח שנותר מעל סף האיורים ואת התיקיות הגדולות.",href:"#storage"});
   if(!gscConfigured) recommendations.push({title:"לחבר נתוני חיפוש אמיתיים",why:"אין תצורת Search Console. אי אפשר לדרג הזדמנויות לפי חשיפות ומיקומים אמיתיים עד לחיבור.",href:"/admin/analytics/search"});

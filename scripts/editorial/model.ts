@@ -1,6 +1,7 @@
 import type { PrismaClient } from "@prisma/client";
 import {
   classifyFailure,
+  NEEDS_OWNER,
   nextRetryDelay,
   retryAfterMs,
   sanitizeProviderCode,
@@ -48,6 +49,25 @@ export function textProvider(): "xai" | "openai" | null {
   if (process.env.KITA_EDITORIAL_MODEL === "off") return null;
   if (process.env.XAI_API_KEY && process.env.KITA_TEXT_PROVIDER !== "openai") return "xai";
   return process.env.OPENAI_API_KEY ? "openai" : null;
+}
+/**
+ * News may move from OpenAI to the owner's xAI key while the OpenAI account has no credit or its key
+ * is refused. xAI is approved for daily news only, so no other stage moves, and never the other way.
+ */
+export async function newsProvider(db: PrismaClient, now = new Date()): Promise<"xai" | "openai" | null> {
+  const chosen = textProvider();
+  if (chosen !== "openai" || !process.env.XAI_API_KEY) return chosen;
+  return (await needsOwner(db, PROVIDER, now)) ? "xai" : "openai";
+}
+async function needsOwner(db: PrismaClient, provider: string, now: Date) {
+  const c = await db.providerCircuit.findUnique({ where: { provider } });
+  const waiting = c?.state === "open" && c.retryAt !== null && c.retryAt > now;
+  return waiting && NEEDS_OWNER.includes(c.category as FailureCategory) ? c.category : null;
+}
+/** Why no account can write news right now ("quota" or "auth"), or null when one can be tried. */
+export async function newsCreditPause(db: PrismaClient, now = new Date()) {
+  const provider = await newsProvider(db, now);
+  return provider ? needsOwner(db, provider === "xai" ? XAI_TEXT_PROVIDER : PROVIDER, now) : null;
 }
 /** True when some text provider is configured for the editorial tracks. */
 export const textModelEnabled = () => textProvider() !== null;
@@ -137,7 +157,7 @@ export async function writeJson(
   schema?: Record<string, unknown>,
   useDefaultModel = false,
 ): Promise<unknown> {
-  const provider = textProvider();
+  const provider = isNewsStage(stage) ? await newsProvider(db) : textProvider();
   if (!provider) throw new ProviderPause(3600000, "disabled");
   const xai = provider === "xai";
   const key = (xai ? process.env.XAI_API_KEY : process.env.OPENAI_API_KEY)!;
