@@ -1412,6 +1412,25 @@
       "deploy": "dep-dco49rmu5ums73fjtehg",
       "scope": "Private tutors board, stage 1: free tutor sign-up in four languages, tutor list with filters and contact page for parents (closed until the super admin opens it), tutor box at the end of lessons (hidden while the board is closed), and an admin import for tutor files whose approval the owner confirms for the whole file, with e-mail or prepared WhatsApp notice.",
       "verified": "2026-12-26 production release baed8f1: /tutors in he/ar/en/ru 200 and indexable with the joining page; discovery.mjs passed for /tutors and /learn/make-ten-bridge-addition; no tutor box for visitors; unknown /tutors/<id> 404; admin page redirects visitors to sign-in; privacy text updated; no error logs since the deploy. No tutors imported yet; board closed. Open: PR 738 CI failed once on an intermittent 32 px scroll shift after Google sign-in, passed on re-run, cause unknown. Submission to search engines and indexing not checked."
+    },
+    {
+      "pr": "https://github.com/oraskdev/eshkol/pull/779",
+      "merge": "92a01b9",
+      "deploy": "dep-dcphm35ckfvc73bgekpg",
+      "scope": "News writer fixes (more admitted sources, card-only source pages, one late sensitive paragraph no longer drops a whole story, second provider for news only, pause when credit is out); free sign-up page and sign-up/login buttons across the site; continue-reading list; translated personal area; guest sharing; saved coloring pages; long lists folded with every link kept in the HTML; news stories before activities; pictures on the games list; about page rewritten; wording fixes in four languages.",
+      "affectedPaths": [
+        "/",
+        "/about",
+        "/games",
+        "/news",
+        "/calendars",
+        "/calculators",
+        "/coloring",
+        "/russian",
+        "/join (noindex)",
+        "/dashboard (noindex)"
+      ],
+      "verified": "2026-12-29 production release 92a01b956d09802465d0dbe7c0dcebd898698b5e: discovery.mjs passed for /games /about /calculators /calendars /coloring /russian /news /learn/frequency-histogram /worksheets/fair-share-workshop (15 sitemaps; 2119 lessons, 7081 worksheets, 2260 guides, 400 coloring pages, 60 games); /join 200 and noindex in he, no horizontal overflow on 8 pages at phone and desktop width, guest share returns a link, no error logs since the deploy. A real account was not created on production; sign-up, save, logout and login were tested on a local production build. Submission to search engines and indexing not checked. Open: automatic news writing needs provider credit from the owner."
     }
   ],
   "hostingPlan": {
