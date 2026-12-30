@@ -1,3 +1,4 @@
+import notices from "../../../content/news/education-notices.json";
 import { activities } from "../editorial/news-activities";
 import { prisma } from "../db";
 import { israelDate } from "../dates";
@@ -137,11 +138,31 @@ export function recentEditions(now: Date, rows: (Publication & { publishedAt: Da
   };
 }
 
+// Only a reviewed primary URL can supply a display label. Ignore extra
+// evidence (feeds, agendas) and never pass raw evidence to the report.
+const primaryLinks = new Map(notices.map(row => [row.slug, row.url]));
+export function dailyNewsSources(stories: readonly { slug: string; evidence: unknown }[]) {
+  const counts = new Map<string, number>();
+  let unmatched = 0;
+  for (const { slug, evidence } of stories) {
+    const url = primaryLinks.get(slug);
+    if (!url || !Array.isArray(evidence) || !evidence.some(item => item?.url === url)) {
+      unmatched++;
+      continue;
+    }
+    const host = new URL(url).hostname;
+    counts.set(host, (counts.get(host) ?? 0) + 1);
+  }
+  const hosts = Array.from(counts, ([host, count]) => ({ host, count }))
+    .sort((a,b) => b.count - a.count || a.host.localeCompare(b.host));
+  return { hosts, unmatched };
+}
+
 export async function newsEditionReport(now: Date) {
   // Recheck against the current text, including corrections made after midnight.
   const rows = await prisma.publication.findMany({
     where: publicationWindow(now),
-    select: { channel: true, slug: true, title: true, intro: true, sections: true, publishedAt: true, updatedAt: true },
+    select: { evidence: true, channel: true, slug: true, title: true, intro: true, sections: true, publishedAt: true, updatedAt: true },
     orderBy: { slug: "asc" },
   });
   const byDate = new Map<string, typeof rows>();
@@ -166,6 +187,7 @@ export async function newsEditionReport(now: Date) {
       : []);
   return {
     ...daily(pace.today),
+    sources: dailyNewsSources(byDate.get(pace.today.date) ?? []),
     recent: recentEditions(now, rows),
     articles: articlesFor(pace.today),
     previousArticles: pace.completed.flatMap(day =>
