@@ -11,6 +11,21 @@ export const generateStaticParams = () =>
 export const dynamicParams = false;
 
 const studyChallenges: Record<string, { question: string; hint: string; solution: string }> = {
+  "10": {
+    question: "איך מזהים פער בין תחושת שליטה לתוצאה?",
+    hint: "ציפיתם להצליח בשבע שאלות מתוך שמונה. בשש עניתם נכון, אבל בשתיים מהן רק אחרי רמז. בכמה שאלות טעיתם בתחזית אם היעד היה מענה עצמאי?",
+    solution: "רק ארבע תשובות היו עצמאיות. ציפיתם לשבע ולכן הפער הוא שלוש שאלות. בפעם הבאה הגדירו מראש מה נחשב הצלחה.",
+  },
+  "11": {
+    question: "באיזה נושא מתחילים לחזור כשמספר הטעויות זהה?",
+    hint: "טעיתם פעמיים בזיהוי טענה מתוך חמש שאלות ופעמיים בניסוח מסקנה מתוך עשר שאלות. התחילו בתחום ששיעור הטעויות בו גבוה יותר.",
+    solution: "בזיהוי טענה שיעור הטעויות הוא ארבעים אחוזים ובניסוח מסקנה עשרים אחוזים. לפי הכלל מתחילים בזיהוי טענה.",
+  },
+  "12": {
+    question: "איך בודקים אם אפשר להסביר פתרון גם בבגרות?",
+    hint: "אתמול פתרתם תרגיל בעזרת פתרון לדוגמה. הציעו בדיקה שתבחין בין זכירת המספרים לבין הבנת הבחירה בדרך הפתרון.",
+    solution: "פתרו בלי מחברת שאלה חדשה עם אותו עיקרון ונתונים אחרים. בדקו בנפרד את נימוק הבחירה ואת החישוב. הצלחה בשאלה אחת עדיין אינה מבטיחה הצלחה בבחינה.",
+  },
   "7": {
     question: "איך בונים שאלה שאינה מגלה את התשובה?",
     hint: "בסיכום כתוב שהאימון הועבר לאולם בגלל הגשם. שנו את השאלה האם האימון הועבר לאולם כך שתבדוק גם את המקום וגם את הסיבה.",
@@ -62,7 +77,9 @@ export async function generateMetadata({ params }: Props) {
   return publicMetadata(
     path,
     `${heading} להדפסה – חינם, עם פתרונות | KitaAlef`,
-    subject.slug === "study-skills"
+    subject.slug === "study-skills" && Number(grade.slug) >= 10
+      ? `${sheets.length} ${heading} עם פתרונות. ${studyChallenges[grade.slug].question} מתרגלים הערכה עצמית ובחירת נושאים לחזרה לפני מבחן.`
+      : subject.slug === "study-skills"
       ? `${sheets.length} ${heading} עם פתרונות. ${studyChallenges[grade.slug].question} מתרגלים שליפה מהזיכרון, תכנון חזרות וניתוח טעויות.`
       : subject.slug === "statistics"
       ? `${sheets.length} ${heading} עם פתרונות. ${barChallenges[grade.slug].question} מתרגלים קריאת צירים, השוואת כמויות ובדיקת מסקנות.`
@@ -103,10 +120,13 @@ export default async function Page({ params }: Props) {
             <h2 id="study-workshop">{study.question}</h2>
             <p>{study.hint}</p>
             <details><summary>בדקו את הפתרון</summary><p>{study.solution}</p></details>
-            <p>
+            {Number(grade.slug) >= 10 ? <p>
+              התחילו בשיעור <Link href="/learn/evidence-for-revision">איך יודעים על מה לחזור לפני מבחן בתיכון?</Link>{" "}
+              נסו את המחוון לבדיקת הסבר או חשבו כיצד לחלק את זמן החזרה לפי שיעור הטעויות.
+            </p> : <p>
               התחילו בשיעור <Link href="/learn/recall-and-review">איך בודקים מה זוכרים בלי להציץ בסיכום?</Link>{" "}
               בחרו דף לפי המטרה שלכם. לתכנון זמן נסו לוח חזרות, ולבדיקת התקדמות מלאו יומן טעויות.
-            </p>
+            </p>}
           </section>
         )}
         {challenge && (
