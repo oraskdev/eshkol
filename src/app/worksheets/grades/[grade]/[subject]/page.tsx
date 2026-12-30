@@ -10,6 +10,24 @@ export const generateStaticParams = () =>
   gradeSubjectPages().map((p) => ({ grade: p.grade.slug, subject: p.subject.slug }));
 export const dynamicParams = false;
 
+const barChallenges: Record<string, { question: string; hint: string; solution: string }> = {
+  "4": {
+    question: "איך יודעים כמה ספרים מייצגת עמודה?",
+    hint: "בעמודה של ספרי הרפתקאות יש חמש משבצות. כל משבצת מציינת שתי השאלות. ציירו לידה עמודה לספרי שירה שהושאלו שש פעמים. מה הפער?",
+    solution: "העמודות בגובה חמש ושלוש משבצות. ההפרש הוא שתי משבצות, כלומר ארבע השאלות.",
+  },
+  "5": {
+    question: "כיצד משחזרים גובה של עמודה חסרה?",
+    hint: "במשתלה נמכרו בסך הכול עשרים וארבעה שתילים משני סוגים. עמודת הנענע בגובה ארבע משבצות, וכל משבצת מציינת שלושה שתילים. נסו לשחזר את עמודת המרווה.",
+    solution: "נמכרו שנים עשר שתילי נענע. נותרו שנים עשר שתילי מרווה, ולכן גם העמודה שלהם בגובה ארבע משבצות.",
+  },
+  "6": {
+    question: "מתי העמודה הנמוכה מייצגת מספר גדול יותר?",
+    hint: "בתרשים אחד כל משבצת מייצגת שלושה נוסעים ובשני כל משבצת מייצגת חמישה. האם שבע משבצות בתרשים הראשון מייצגות יותר מחמש בשני?",
+    solution: "בראשון עשרים ואחד נוסעים ובשני עשרים וחמישה. בסולם משותף של נוסע אחד למשבצת העמודה השנייה תהיה גבוהה בארבע משבצות.",
+  },
+};
+
 type Props = { params: Promise<{ grade: string; subject: string }> };
 
 async function load(params: Props["params"]) {
@@ -22,11 +40,13 @@ async function load(params: Props["params"]) {
 }
 
 export async function generateMetadata({ params }: Props) {
-  const { path, sheets, heading } = await load(params);
+  const { path, grade, subject, sheets, heading } = await load(params);
   return publicMetadata(
     path,
     `${heading} להדפסה – חינם, עם פתרונות | KitaAlef`,
-    path === "/worksheets/grades/1/measurement"
+    subject.slug === "statistics"
+      ? `${sheets.length} ${heading} עם פתרונות. ${barChallenges[grade.slug].question} מתרגלים קריאת צירים, השוואת כמויות ובדיקת מסקנות.`
+      : path === "/worksheets/grades/1/measurement"
       ? `${sheets.length} דפי עבודה לכיתה א׳ עם פתרונות. משווים סרטים, מודדים אורך בקוביות, מתקנים רווחים וחפיפות, קוראים שעון ומכירים את לוח השנה.`
       : path === "/worksheets/grades/3/geometry"
       ? `${sheets.length} דפי גאומטריה לכיתה ג׳ להדפסה עם פתרונות. מחשבים היקף, משלימים צלע חסרה, משווים שטחים על רשת משבצות ומזהים זוויות ישרות.`
@@ -40,6 +60,7 @@ export async function generateMetadata({ params }: Props) {
 
 export default async function Page({ params }: Props) {
   const { grade, subject, path, sheets, heading } = await load(params);
+  const challenge = subject.slug === "statistics" && barChallenges[grade.slug];
   const siblings = gradeSubjectPages().filter((p) => p.grade.slug === grade.slug && p.subject.slug !== subject.slug);
   const sameSubject = gradeSubjectPages().filter((p) => p.subject.slug === subject.slug && p.grade.slug !== grade.slug);
   return (
@@ -56,6 +77,17 @@ export default async function Page({ params }: Props) {
             ולהתקדם, או לתת לכל ילד את הרמה המתאימה לו. לכל דף יש פתרונות מלאים, תצוגה מקדימה והורדה כ-PDF.
           </p>
         </header>
+        {challenge && (
+          <section aria-labelledby="bar-comparison">
+            <h2 id="bar-comparison">{challenge.question}</h2>
+            <p>{challenge.hint}</p>
+            <details><summary>בדקו את הפתרון</summary><p>{challenge.solution}</p></details>
+            <p>
+              בשיעור <Link href="/learn/paired-bars-comparison">איך משווים זוגות של עמודות</Link> תמצאו דוגמה עם מקרא.
+              בחרו דף לתרגול של קריאת ערכים, חישוב הפרשים או בדיקת טענה בעזרת נתונים.
+            </p>
+          </section>
+        )}
         {path === "/worksheets/grades/1/measurement" && (
           <section aria-labelledby="length-workshop">
             <h2 id="length-workshop">איך שתי מדידות של אותו פס נותנות מספרים שונים?</h2>

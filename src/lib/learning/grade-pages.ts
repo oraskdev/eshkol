@@ -33,6 +33,7 @@ export const GRADE_SUBJECTS = [
   { slug: "astronomy", label: "אסטרונומיה", phrase: () => "באסטרונומיה" },
   { slug: "chemistry", label: "כימיה", phrase: () => "בכימיה" },
   { slug: "road-safety", label: "בטיחות בדרכים", phrase: () => "בנושא בטיחות בדרכים" },
+  { slug: "statistics", label: "סטטיסטיקה", phrase: () => "בסטטיסטיקה וקריאת דיאגרמות", grades: ["4", "5", "6"] },
   { slug: "measurement", label: "מדידה וזמן", phrase: () => "במדידת אורך וזמן", grades: ["1"] },
   { slug: "holidays", label: "חגים ומועדים", phrase: () => "בנושא חגים ומועדים", grades: ["9"] },
   { slug: "biology", label: "ביולוגיה", phrase: () => "בביולוגיה" },
