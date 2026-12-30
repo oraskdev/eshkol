@@ -1,5 +1,7 @@
 # KitaAlef · Production, content and SEO acceptance
 
+[December 30 · Follow-up surveys and classroom activity coverage](KitaAlef-FOLLOW-UP-2026-12-30.md) · [Live checks](../content/completion/follow-up-dec30-live.json)
+
 [December 30 · Grades 7–9 study skills and Hebrew worksheet gaps](KitaAlef-STUDY-SKILLS-2026-12-30.md) · [Live checks](../content/completion/worksheet-6f425e9a-live.json)
 
 [December 30 · Reading archival evidence in four languages](KitaAlef-ARCHIVE-EVIDENCE-2026-12-30.md) · [Live checks](../content/completion/archive-evidence-dec30-live.json)
