@@ -91,7 +91,8 @@ export function recentEditions(now: Date, rows: (Publication & { publishedAt: Da
       // remain visible while its translations and classroom links are on hold.
       const activity = activityBySlug.has(row.slug) && variants.length === LOCALES.length;
       return variants.map(copy => ({
-        slug: row.slug, locale: copy.language, activity, until: +row.publishedAt! + recentNewsDuration,
+        slug: row.slug, locale: copy.language, title: copy.title, activity,
+        complete: variants.length === LOCALES.length, until: +row.publishedAt! + recentNewsDuration,
       }));
     });
   const included = entries.slice(0, recentNewsLimit);
@@ -105,10 +106,20 @@ export function recentEditions(now: Date, rows: (Publication & { publishedAt: Da
         href: localePath(item.locale, "/news/" + item.slug) + "#" + activity.anchor,
       }] : [];
     });
+  // The first edition is always Hebrew. Count each story once, even at the
+  // sitemap limit. Never propose a new activity while translations are held.
+  const withoutActivity = included.filter(item => item.locale === "he" && !item.activity);
+  const candidates = withoutActivity.filter(item => item.complete).reverse().map(item => ({
+    title: item.title,
+    href: localePath("he", "/news/" + item.slug),
+    expires: new Date(item.until).toISOString(),
+  }));
   return {
     stories: new Set(included.map(item => item.slug)).size,
     editions: included.length,
     limited: entries.length > included.length,
+    candidates,
+    awaitingEditions: withoutActivity.length - candidates.length,
     leavingActivities: links(true),
     laterActivities: links(false),
     next: first === undefined ? null : new Date(first).toISOString(),
