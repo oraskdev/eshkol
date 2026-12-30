@@ -235,15 +235,17 @@ it("only records grade revisions with matching live lastmod, after a successful 
   const { gradeCollections, newsReceipts, indexNowStateKey: key } = await import("../src/lib/growth/news-catalog-receipts");
   const grade = gradeCollections.find(row => row.path === "/worksheets/grades/1")!;
   const parents = [4, 5, 6].map(n => "/worksheets/grades/" + n);
-  const urls = [grade.path, ...parents, ...parents.map(p => p + "/statistics"),
+  const expected = [grade.path, ...parents.flatMap(p => [p, p + "/study-skills"])];
+  const revisions = new Map(gradeCollections.map(row => [row.path, row.date]));
+  const urls = [...expected, ...parents.map(p => p + "/statistics"),
     "/worksheets/grades/1/measurement", "/worksheets/unrelated"].map(p => "https://kitaalef.com" + p);
   const clean = () => db.editorialOpportunity.deleteMany({ where: { key } });
   const saved = async () => (await db.editorialOpportunity.findUniqueOrThrow({where: {key}})).reason;
-  const live = (release: string, date: string, status: number) => {
+  const live = (release: string, date: string | null, status: number) => {
     const mock = site(urls, release);
     const fetcher = (async (url: string, init?: RequestInit) => {
       if (url.endsWith("/sitemaps/pages.xml")) return new Response("<urlset>" +
-        urls.map(u => `<url><loc>${u}</loc><lastmod>${date}</lastmod></url>`).join("") + "</urlset>");
+        urls.map(u => `<url><loc>${u}</loc><lastmod>${date ?? revisions.get(new URL(u).pathname) ?? "2026-12-29"}</lastmod></url>`).join("") + "</urlset>");
       const res = await mock.fetcher(url, init);
       return init?.method === "POST" ? new Response("", {status}) : res;
     }) as typeof fetch;
@@ -256,16 +258,16 @@ it("only records grade revisions with matching live lastmod, after a successful 
     expect(await submitIndexNow(db, live(second, "2026-12-29", 200).fetcher, second)).toBe(0);
     const prior = await saved();
     const third = "c".repeat(40);
-    await expect(submitIndexNow(db, live(third, grade.date, 429).fetcher, third)).rejects.toThrow("429");
+    await expect(submitIndexNow(db, live(third, null, 429).fetcher, third)).rejects.toThrow("429");
     expect(await saved()).toBe(prior);
-    const ok = live(third, grade.date, 202);
-    expect(await submitIndexNow(db, ok.fetcher, third)).toBe(4);
-    expect(ok.posts[0].urlList).toEqual(urls.slice(0, 4));
+    const ok = live(third, null, 202);
+    expect(await submitIndexNow(db, ok.fetcher, third)).toBe(expected.length);
+    expect(ok.posts[0].urlList).toEqual(urls.slice(0, expected.length));
     const received = newsReceipts(await saved()).grades.filter(r => r.ack?.status === 202);
-    expect(received.map(r => r.path)).toEqual([grade.path, ...parents]);
+    expect(received.map(r => r.path)).toEqual(expected);
     expect(newsReceipts(await saved()).grades.find(r => r.path === grade.path)?.ack?.status).toBe(202);
     const next = "d".repeat(40);
-    expect(await submitIndexNow(db, live(next, grade.date, 200).fetcher, next)).toBe(0);
+    expect(await submitIndexNow(db, live(next, null, 200).fetcher, next)).toBe(0);
   } finally {
     await clean();
   }

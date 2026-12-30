@@ -3,6 +3,12 @@ import textReview from "./text-review-paths.json";
 
 // UTC date of the most recent substantive learning resource edit, retained across builds.
 const recorded: Record<string, string> = {
+  "/worksheets/grades/6/study-skills": "2026-12-30T22:08:55.593Z",
+  "/worksheets/grades/5/study-skills": "2026-12-30T22:08:55.593Z",
+  "/worksheets/grades/4/study-skills": "2026-12-30T22:08:55.593Z",
+  "/learn/make-revision-cards": "2026-12-30T22:08:55.593Z",
+  "/worksheets/study-clues-g46": "2026-12-30T22:08:55.593Z",
+  "/worksheets/study-hints-g46": "2026-12-30T22:08:55.593Z",
   "/worksheets/grades/12": "2026-12-30",
   "/worksheets/grades/11": "2026-12-30",
   "/worksheets/grades/10": "2026-12-30",
@@ -26,9 +32,9 @@ const recorded: Record<string, string> = {
   "/worksheets/recall-feedback-g789": "2026-12-30",
   "/worksheets/recall-cues-g789": "2026-12-30",
   "/worksheets/recall-calendar-g789": "2026-12-30",
-  "/worksheets/grades/6": "2026-12-30",
-  "/worksheets/grades/5": "2026-12-30",
-  "/worksheets/grades/4": "2026-12-30",
+  "/worksheets/grades/6": "2026-12-30T22:08:55.593Z",
+  "/worksheets/grades/5": "2026-12-30T22:08:55.593Z",
+  "/worksheets/grades/4": "2026-12-30T22:08:55.593Z",
   "/worksheets/grades/6/statistics": "2026-12-30",
   "/worksheets/grades/5/statistics": "2026-12-30",
   "/worksheets/grades/4/statistics": "2026-12-30",
