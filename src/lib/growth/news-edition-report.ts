@@ -1,6 +1,6 @@
 import { prisma } from "../db";
 import { israelDate } from "../dates";
-import { hasTranslationRecord, publicationVariants } from "../editorial/news-editions";
+import { hasTranslationRecord, publicationVariants, recentNewsDuration, recentNewsLimit } from "../editorial/news-editions";
 import { LOCALES, localePath } from "../i18n/config";
 import { dailyNewsTarget, publicationPace, publicationWindow } from "./news-day";
 
@@ -74,6 +74,31 @@ export function editionStreak(days: { date: string; published: number; complete:
   };
 }
 
+// Measure the same published rows as the rolling sitemap, independent of
+// calendar days. Corrections can remove translations but never reset the clock.
+export function recentEditions(now: Date, rows: (Publication & { publishedAt: Date | null })[]) {
+  const from = +now - recentNewsDuration;
+  const entries = rows.filter(r => r.channel === "news" && r.publishedAt &&
+      +r.publishedAt >= from && +r.publishedAt <= +now)
+    .sort((a,b) => +b.publishedAt! - +a.publishedAt! || a.slug.localeCompare(b.slug))
+    .slice(0, recentNewsLimit)
+    .flatMap(row => publicationVariants(row).map(copy => ({
+      slug: row.slug, locale: copy.language, until: +row.publishedAt! + recentNewsDuration,
+    })));
+  const included = entries.slice(0, recentNewsLimit);
+  const first = included.at(-1)?.until;
+  return {
+    stories: new Set(included.map(item => item.slug)).size,
+    editions: included.length,
+    limited: entries.length > included.length,
+    next: first === undefined ? null : new Date(first).toISOString(),
+    languages: LOCALES.map(locale => {
+      const items = included.filter(item => item.locale === locale);
+      return {locale, count: items.length, expiring: items.filter(item => item.until === first).length};
+    }),
+  };
+}
+
 export async function newsEditionReport(now: Date) {
   // Recheck against the current text, including corrections made after midnight.
   const rows = await prisma.publication.findMany({
@@ -103,6 +128,7 @@ export async function newsEditionReport(now: Date) {
       : []);
   return {
     ...daily(pace.today),
+    recent: recentEditions(now, rows),
     articles: articlesFor(pace.today),
     previousArticles: pace.completed.flatMap(day =>
       articlesFor(day).map(article => ({...article, date:day.date}))),

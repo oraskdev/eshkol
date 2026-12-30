@@ -5556,5 +5556,465 @@
         }
       ]
     }
+  },
+  "springs-valley-bird-count": {
+    "digest": "b4cbd50ca1e35d55c0cd7dc83e5cbcfdf6c34a2eb616f90ce9736e6f98e192c4",
+    "revised": "2026-12-29",
+    "en": {
+      "title": "Bird survey finds more species at a restored fishpond in Israel’s Valley of Springs",
+      "intro": "Researchers from Ben-Gurion University and the Society for the Protection of Nature in Israel compared two reservoirs. They counted more birds and more species at the restored site.",
+      "sections": [
+        {
+          "heading": "A view from the bank",
+          "text": "The team compared the former fishpond with an operating reservoir that had not been restored. It points to gently sloping banks, vegetation, mud and a range of water depths as features that can accommodate wetland birds."
+        },
+        {
+          "heading": "Two ways to count",
+          "text": "Imagine ten birds of one species at site A and six birds of three species at B. Which site has more birds? Which has more species? Give both sites equal observation time in a class survey."
+        }
+      ]
+    },
+    "ar": {
+      "title": "رصد أنواع أكثر من الطيور في بركة أسماك أُعيد تأهيلها في وادي الينابيع",
+      "intro": "قارن باحثون من جامعة بن غوريون وجمعية حماية الطبيعة في إسرائيل بين خزانين للمياه. وسجلوا في الموقع الذي أُعيد تأهيله عددًا أكبر من الطيور وتنوعًا أكبر في الأنواع.",
+      "sections": [
+        {
+          "heading": "ماذا نرى عند الضفة؟",
+          "text": "قارن الفريق بركة الأسماك السابقة بخزان يُستخدم لتخزين المياه ولم يخضع للتأهيل. وأشار إلى أن الضفاف قليلة الانحدار والنباتات والطين وتفاوت عمق المياه توفر بيئات تناسب طيور الأراضي الرطبة."
+        },
+        {
+          "heading": "طريقتان للعد",
+          "text": "تخيلوا عشرة طيور من نوع واحد في الموقع الأول وستة طيور من ثلاثة أنواع في الثاني. أين يزيد عدد الطيور وأين يزيد عدد الأنواع؟ خصصوا وقتًا متساويًا للرصد في الموقعين عند إجراء مقارنة صفية."
+        }
+      ]
+    },
+    "ru": {
+      "title": "В восстановленном рыбном пруду в Долине источников нашли больше видов птиц",
+      "intro": "Исследователи из Университета Бен-Гуриона и Общества охраны природы Израиля сравнили два водоёма. На восстановленном участке они насчитали больше птиц и больше видов.",
+      "sections": [
+        {
+          "heading": "Что видно с берега",
+          "text": "Бывший рыбный пруд сравнили с действующим водохранилищем, где восстановительных работ не было. Учёные отметили роль пологих берегов, растительности, ила и участков разной глубины для водно-болотных птиц."
+        },
+        {
+          "heading": "Два способа подсчёта",
+          "text": "Представьте, что на первом участке десять птиц одного вида, а на втором шесть птиц трёх видов. Где больше птиц, а где больше видов? Для сравнения отведите на наблюдение одинаковое время."
+        }
+      ]
+    }
+  },
+  "berkeley-virtual-city-route": {
+    "digest": "68dc0ef4e163546c742352cc2f011a20f50d3622116649cacd1ae00c27c84699",
+    "revised": "2026-12-29",
+    "en": {
+      "title": "Berkeley maps navigation in the brain as volunteers drive through a virtual city",
+      "intro": "A University of California, Berkeley team identified 11 areas of the cerebral cortex involved in navigation. Volunteers drove in a game while the researchers recorded brain activity using functional MRI.",
+      "sections": [
+        {
+          "heading": "From planning to braking",
+          "text": "Tasks ranged from plotting a route to steering and stopping at a sign. The team also built a computer model combining 38 theories of brain function during navigation. The theory count and the region count describe different things."
+        },
+        {
+          "heading": "Close a street on paper",
+          "text": "Mark two routes to a library and close one street. Write down what changes in the plan and what the driver will do at the next turn. Which answers can you check using the map alone?"
+        }
+      ]
+    },
+    "ar": {
+      "title": "باحثون في بيركلي يرصدون نشاط الدماغ أثناء القيادة في مدينة افتراضية",
+      "intro": "حدد فريق من جامعة كاليفورنيا في بيركلي 11 منطقة في القشرة الدماغية تشارك في الملاحة. قاد متطوعون سيارات في لعبة بينما سجل الباحثون نشاط الدماغ بالتصوير الوظيفي بالرنين المغناطيسي.",
+      "sections": [
+        {
+          "heading": "من التخطيط إلى التوقف",
+          "text": "شملت المهام تخطيط الطريق والتوجيه والتوقف عند إشارة. وبنى الفريق نموذجًا حاسوبيًا يجمع 38 نظرية عن عمل الدماغ أثناء الملاحة. عدد النظريات وعدد المناطق يصفان أمرين مختلفين."
+        },
+        {
+          "heading": "أغلقوا شارعًا على الورق",
+          "text": "ارسموا طريقين إلى المكتبة وأغلقوا شارعًا واحدًا. اكتبوا ما يتغير في الخطة وما سيفعله السائق عند المنعطف التالي. أي الإجابات يمكن التحقق منها بالخريطة وحدها؟"
+        }
+      ]
+    },
+    "ru": {
+      "title": "В Беркли изучили работу мозга водителей в виртуальном городе",
+      "intro": "Команда Калифорнийского университета в Беркли выявила 11 участков коры головного мозга, участвующих в навигации. Добровольцы вели машину в игре, а исследователи записывали активность мозга с помощью функциональной МРТ.",
+      "sections": [
+        {
+          "heading": "От выбора пути до торможения",
+          "text": "Участники планировали путь, поворачивали и останавливались у знака. В компьютерной модели учёные объединили 38 теорий о работе мозга при навигации. Число теорий и число участков мозга описывают разные вещи."
+        },
+        {
+          "heading": "Закройте улицу на бумаге",
+          "text": "Отметьте два пути к библиотеке и закройте одну улицу. Запишите, как изменится план и что сделает водитель на ближайшем повороте. Какие ответы можно проверить по одной лишь карте?"
+        }
+      ]
+    }
+  },
+  "milwaukee-cafeteria-forecast": {
+    "digest": "101e7812eb1095ce7bcb1889ee7cce7ab5273bbc267f1c3ba3072d87a6778b04",
+    "revised": "2026-12-29",
+    "en": {
+      "title": "Milwaukee business students design a forecast for campus food orders",
+      "intro": "At the University of Wisconsin–Milwaukee, business students worked with cafeteria managers to plan AI systems for predicting how much food to order.",
+      "sections": [
+        {
+          "heading": "How would the team measure success?",
+          "text": "Dijo Alexander’s class took on a problem outside the classroom. The university identifies two possible benefits after implementation, less waste and easier transfers of surplus food to the campus pantry. The report gives no measured savings yet."
+        },
+        {
+          "heading": "Errors in opposite directions",
+          "text": "Suppose the forecast is 120 meals one day and 90 the next, with demand of 105 each day. The total is right, yet one day has 15 extra meals and the next is short by 15. What daily measure would you show alongside the total?"
+        }
+      ]
+    },
+    "ar": {
+      "title": "طلاب إدارة الأعمال في ميلووكي يصممون نظامًا لتوقع طلبات الطعام في الجامعة",
+      "intro": "تعاون طلاب إدارة الأعمال في جامعة ويسكونسن في ميلووكي مع مديري المقصف لتصميم أنظمة تعتمد على الذكاء الاصطناعي لتوقع كميات الطعام المطلوب شراؤها.",
+      "sections": [
+        {
+          "heading": "كيف نقيس النجاح؟",
+          "text": "تناول طلاب ديجو ألكسندر مسألة عملية خارج الصف. وترى الجامعة أن التطبيق قد يقلل الهدر ويسهل نقل الفائض إلى مخزن المساعدات الغذائية في الحرم. ولم ينشر التقرير قياسات للتوفير الفعلي بعد."
+        },
+        {
+          "heading": "خطآن في اتجاهين مختلفين",
+          "text": "لنفترض أن التوقع كان 120 وجبة في يوم و90 في اليوم التالي، بينما بلغ الطلب 105 كل يوم. المجموع صحيح، لكن هناك فائضًا من 15 وجبة في يوم وعجزًا بالمقدار نفسه في الآخر. أي مقياس يومي تضيفون إلى المجموع؟"
+        }
+      ]
+    },
+    "ru": {
+      "title": "Студенты в Милуоки разработали схему прогноза заказов для университетской столовой",
+      "intro": "Студенты школы бизнеса Висконсинского университета в Милуоки вместе с руководителями столовой спроектировали системы прогнозирования закупок с помощью искусственного интеллекта.",
+      "sections": [
+        {
+          "heading": "Как оценить результат",
+          "text": "На курсе Диджо Александера студенты решали практическую задачу. Университет предполагает, что внедрение систем поможет сократить отходы и упростить передачу излишков в пункт продовольственной помощи кампуса. Данных о фактической экономии пока нет."
+        },
+        {
+          "heading": "Ошибки в разные стороны",
+          "text": "Пусть прогноз на два дня составил 120 и 90 порций, а спрос каждый день был равен 105. Сумма верна, но в первый день осталось 15 порций, а во второй не хватило 15. Какой ежедневный показатель стоит добавить к сумме?"
+        }
+      ]
+    }
+  },
+  "colby-senate-archive": {
+    "digest": "607912d459be7df0baa273dd37d1aa21c1228b2e61c887bedc90e099608fb74d",
+    "revised": "2026-12-29",
+    "en": {
+      "title": "Colby College prepares for more than 750 boxes of Senate papers",
+      "intro": "On December 29, Senator Susan Collins announced plans to donate material from 30 years in the US Senate to the college in Maine.",
+      "sections": [
+        {
+          "heading": "What will archivists sort?",
+          "text": "Alongside the paperwork, staff will process digital files and 125 framed photographs and display items. The collection will also include the chair Collins used on the Senate floor."
+        },
+        {
+          "heading": "Match a question to a source",
+          "text": "Consider a speech and a chair from the same chamber. Which helps establish the senator’s stated position and which tells you about the working environment? Look for a voting record to establish how she voted."
+        }
+      ]
+    },
+    "ar": {
+      "title": "كلية كولبي تستعد لاستقبال أكثر من 750 صندوقًا من وثائق مجلس الشيوخ",
+      "intro": "أعلنت السيناتورة سوزان كولينز في 29 ديسمبر عزمها التبرع للكلية في ولاية مين بمواد من ثلاثين سنة قضتها في مجلس الشيوخ الأمريكي.",
+      "sections": [
+        {
+          "heading": "ماذا سيفرز أمناء الأرشيف؟",
+          "text": "إلى جانب الأوراق سيتعامل الفريق مع ملفات رقمية و125 قطعة من الصور المؤطرة والمعروضات. وتضم المجموعة أيضًا الكرسي الذي جلست عليه كولينز في قاعة المجلس."
+        },
+        {
+          "heading": "لكل سؤال مصدر مناسب",
+          "text": "قارنوا بين خطاب وكرسي من القاعة نفسها. أيهما يكشف الموقف المعلن للسيناتورة وأيهما يوضح بيئة العمل؟ ابحثوا عن سجل التصويت لمعرفة كيف صوتت فعليًا."
+        }
+      ]
+    },
+    "ru": {
+      "title": "Колледж Колби готовится принять более 750 коробок с документами из Сената",
+      "intro": "29 декабря сенатор Сьюзан Коллинз объявила, что передаст колледжу в штате Мэн материалы за 30 лет работы в Сенате США.",
+      "sections": [
+        {
+          "heading": "Что предстоит разобрать архивистам",
+          "text": "Помимо бумаг сотрудники обработают цифровые файлы и 125 фотографий в рамках и выставочных предметов. В собрание войдёт и кресло Коллинз из зала Сената."
+        },
+        {
+          "heading": "Подберите источник к вопросу",
+          "text": "Сравните речь и кресло из одного зала. Что поможет узнать публичную позицию сенатора, а что расскажет об условиях работы? Чтобы установить, как она голосовала, найдите протокол голосования."
+        }
+      ]
+    }
+  },
+  "utah-enamel-sample": {
+    "digest": "8393f8fff971ca3d332f31505f3ca2e20ea400ca85bf507f54af51c5704a3036",
+    "revised": "2026-12-29",
+    "en": {
+      "title": "What did extinct mammals eat? Utah study highlights the risk of relying on one tooth",
+      "intro": "Research begun during undergraduate geology studies at the University of Utah examined variation in carbon isotope ratios in tooth enamel. The team used data on 807 modern hoofed mammals from 21 species.",
+      "sections": [
+        {
+          "heading": "Differences within a population",
+          "text": "Across 47 populations, average variation was highest among animals that mix grasses with parts of trees and shrubs. A single specimen may give an incomplete picture of a population’s diet."
+        },
+        {
+          "heading": "Try a small sample",
+          "text": "Write 2, 3, 3, 4 and 9 on cards. If you draw 9 first, how many other cards resemble it? Explain why even an accurate measurement of one tooth could mislead."
+        }
+      ]
+    },
+    "ar": {
+      "title": "ماذا أكلت الثدييات المنقرضة؟ دراسة من يوتا توضح حدود الاعتماد على سن واحدة",
+      "intro": "بدأ البحث ضمن دراسة الجيولوجيا في جامعة يوتا وتناول اختلاف نسب نظائر الكربون في مينا الأسنان. استخدم الفريق بيانات عن 807 حيوانات حافرية معاصرة من 21 نوعًا.",
+      "sections": [
+        {
+          "heading": "اختلافات داخل المجموعة",
+          "text": "بين 47 مجموعة، كان متوسط التباين أكبر لدى الحيوانات التي تجمع في غذائها بين الأعشاب وأجزاء الأشجار والشجيرات. وقد تعطي عينة واحدة صورة ناقصة عن غذاء المجموعة."
+        },
+        {
+          "heading": "جربوا عينة صغيرة",
+          "text": "اكتبوا الأعداد 2 و3 و3 و4 و9 على بطاقات. إذا سحبتم 9 أولًا، فكم بطاقة أخرى تشبهها؟ اشرحوا كيف قد يضللنا قياس دقيق لسن واحدة."
+        }
+      ]
+    },
+    "ru": {
+      "title": "Чем питались вымершие млекопитающие? Исследование в Юте показало ограниченность выборки из одного зуба",
+      "intro": "Работа началась во время учёбы на геологическом факультете Университета Юты. Исследователи изучили разброс соотношений изотопов углерода в зубной эмали по данным о 807 современных копытных 21 вида.",
+      "sections": [
+        {
+          "heading": "Различия внутри популяции",
+          "text": "Среди 47 популяций средний разброс был наибольшим у животных, которые едят и траву, и части деревьев и кустарников. Один образец может дать неполную картину питания популяции."
+        },
+        {
+          "heading": "Опыт с малой выборкой",
+          "text": "Напишите на карточках 2, 3, 3, 4 и 9. Если первой вы вытащили девятку, сколько других карточек на неё похожи? Объясните, почему даже точный анализ одного зуба может ввести в заблуждение."
+        }
+      ]
+    }
+  },
+  "hawaii-agriculture-grants": {
+    "digest": "7feeaf22cb6d7300b4d59b758418707ed61e2d7d3c111a5b4ce6e267fa549d60",
+    "revised": "2026-12-29",
+    "en": {
+      "title": "Seven grants for agricultural education in Hawaiʻi will fund field experience",
+      "intro": "The University of Hawaiʻi reports more than $6.48 million in federal grants. Five institutions in the system will participate in programs preparing students for agricultural careers.",
+      "sections": [
+        {
+          "heading": "What will students do?",
+          "text": "Projects will run for three or four years. One brings together four campuses to combine agricultural science with Indigenous knowledge, internships and financial support for students."
+        },
+        {
+          "heading": "What remains for four projects?",
+          "text": "Three grants of $1.5 million each total $4.5 million. That leaves more than $1.98 million for the other four. Keep the words “more than” because the announced total gives a lower bound."
+        }
+      ]
+    },
+    "ar": {
+      "title": "سبع منح للتعليم الزراعي في هاواي تمول تدريبًا ميدانيًا",
+      "intro": "أعلنت جامعة هاواي عن منح اتحادية تتجاوز قيمتها الإجمالية 6.48 مليون دولار. وستشارك خمس مؤسسات تابعة للجامعة في برامج لإعداد الطلاب لمهن زراعية.",
+      "sections": [
+        {
+          "heading": "ماذا سيفعل الطلاب؟",
+          "text": "تستمر المشاريع ثلاث سنوات أو أربعًا. ويجمع أحدها أربعة فروع لربط العلوم الزراعية بمعارف السكان الأصليين والتدريب المهني والدعم المالي للطلاب."
+        },
+        {
+          "heading": "كم يتبقى لأربعة مشاريع؟",
+          "text": "تبلغ قيمة كل من ثلاث منح 1.5 مليون دولار، أي 4.5 ملايين معًا. فيتبقى للمنح الأربع الأخرى أكثر من 1.98 مليون دولار. حافظوا على عبارة «أكثر من» لأن المبلغ المعلن يحدد حدًا أدنى."
+        }
+      ]
+    },
+    "ru": {
+      "title": "Семь грантов на аграрное образование на Гавайях помогут оплатить полевую практику",
+      "intro": "Гавайский университет сообщил о федеральных грантах на сумму свыше 6,48 млн долларов. В подготовке специалистов для сельского хозяйства примут участие пять учебных заведений системы.",
+      "sections": [
+        {
+          "heading": "Чему будут учиться студенты",
+          "text": "Проекты рассчитаны на три или четыре года. В одном из них четыре кампуса объединят аграрные науки, знания коренных народов, стажировки и финансовую поддержку студентов."
+        },
+        {
+          "heading": "Сколько осталось на четыре проекта",
+          "text": "Три гранта по 1,5 млн долларов дают 4,5 млн. На остальные четыре приходится более 1,98 млн долларов. Сохраните слова «более», ведь в сообщении указан нижний предел общей суммы."
+        }
+      ]
+    }
+  },
+  "hilo-hawaiian-word": {
+    "digest": "d8d5e67b3046d622d1b307bb08cde519d0ad16595e42cd24b9633134046e4abd",
+    "revised": "2026-12-29",
+    "en": {
+      "title": "How do you carve an idea? Hilo explains its Hawaiian word of the year",
+      "intro": "In its weekly vocabulary roundup, the University of Hawaiʻi revisited kālai, the 2026 selection of the College of Hawaiian Language in Hilo.",
+      "sections": [
+        {
+          "heading": "From timber to text",
+          "text": "The word refers to carving or shaping deliberately, as when a log becomes a voyaging canoe. The doubled form kālailai conveys analysis, taking something apart to distinguish sound elements from unsound ones."
+        },
+        {
+          "heading": "Two uses of shape",
+          "text": "Write one sentence about shaping a tool and another about shaping an argument. Mark what changes and what stays in each. In which sentence does shaping involve physical material?"
+        }
+      ]
+    },
+    "ar": {
+      "title": "كيف ننحت فكرة؟ في هيلو يشرحون كلمة العام بلغة هاواي",
+      "intro": "في حصيلة مبادرة الكلمات الأسبوعية عادت جامعة هاواي إلى كلمة kālai التي اختارتها كلية لغة هاواي في هيلو لعام 2026.",
+      "sections": [
+        {
+          "heading": "من الخشب إلى النص",
+          "text": "تعني الكلمة النحت أو التشكيل بقصد، مثل تحويل جذع شجرة إلى زورق للرحلات. وتعبر الصيغة المكررة kālailai عن التحليل وتفكيك العناصر لتمييز السليم منها من غير السليم."
+        },
+        {
+          "heading": "استعمالان للتشكيل",
+          "text": "اكتبوا جملة عن تشكيل أداة وأخرى عن تشكيل حجة. حددوا ما يتغير وما يبقى في كل حالة. في أي جملة يتناول التشكيل مادة ملموسة؟"
+        }
+      ]
+    },
+    "ru": {
+      "title": "Как придать форму мысли? В Хило объяснили выбор слова года на гавайском языке",
+      "intro": "Подводя итоги еженедельной рубрики о словах, Гавайский университет вернулся к слову kālai. Его выбрал на 2026 год Колледж гавайского языка в Хило.",
+      "sections": [
+        {
+          "heading": "От дерева к тексту",
+          "text": "Слово означает резьбу или целенаправленное придание формы, например превращение бревна в морское каноэ. Удвоенная форма kālailai передаёт идею анализа, разбора на части и оценки их обоснованности."
+        },
+        {
+          "heading": "Два значения формы",
+          "text": "Напишите по предложению о том, как придать форму инструменту и мысли. Отметьте, что меняется и что сохраняется. В каком случае речь идёт о работе с материалом?"
+        }
+      ]
+    }
+  },
+  "clemson-solar-commute": {
+    "digest": "ca0a2f71d592c17c4ecfbca3db8afaa57a83ad7938c8f67a50b4ad53d5ca1826",
+    "revised": "2026-12-29",
+    "en": {
+      "title": "Can a solar car generate more energy than it uses on a commute?",
+      "intro": "In its 2026 review, Clemson University returned to Deep Orange 17, an electric prototype unveiled in August and developed with BMW’s research and development team.",
+      "sections": [
+        {
+          "heading": "Which conditions count?",
+          "text": "The design aims for a positive energy balance on a typical day of urban commuting. It combines solar technology, lightweight construction and vehicle controls. Journey time and sunlight exposure can vary from day to day."
+        },
+        {
+          "heading": "Test a daily balance",
+          "text": "In a fictional example the car generates 8 kilowatt-hours and uses 6. The next day it generates 4 and uses 7. What is the combined balance? A surplus of 2 followed by a deficit of 3 leaves a shortfall of one kilowatt-hour."
+        }
+      ]
+    },
+    "ar": {
+      "title": "هل تنتج سيارة شمسية طاقة تفوق استهلاكها في رحلة العمل؟",
+      "intro": "عادت جامعة كليمسون في حصيلة عام 2026 إلى نموذج ديب أورانج 17 الكهربائي الذي كشفته في أغسطس وطوّرته بالتعاون مع فريق البحث والتطوير في شركة بي إم دبليو.",
+      "sections": [
+        {
+          "heading": "ما ظروف الاختبار؟",
+          "text": "يهدف التصميم إلى تحقيق فائض في الطاقة خلال يوم اعتيادي من التنقل للعمل داخل المدينة. ويجمع بين الطاقة الشمسية والبناء الخفيف وأنظمة التحكم. وقد تختلف مدة الرحلة والتعرض للشمس يوميًا."
+        },
+        {
+          "heading": "احسبوا رصيد يومين",
+          "text": "في مثال افتراضي أنتجت السيارة 8 كيلوواط ساعات واستهلكت 6، ثم أنتجت 4 واستهلكت 7 في اليوم التالي. ما الحصيلة؟ فائض قدره 2 يتبعه عجز قدره 3 يترك عجزًا إجماليًا قدره كيلوواط ساعة واحدة."
+        }
+      ]
+    },
+    "ru": {
+      "title": "Сможет ли солнечный автомобиль выработать больше энергии, чем потратит на поездки на работу?",
+      "intro": "В обзоре за 2026 год Университет Клемсона вернулся к электромобилю Deep Orange 17. Прототип, представленный в августе, разработан вместе с исследовательским подразделением BMW.",
+      "sections": [
+        {
+          "heading": "Какие условия важны",
+          "text": "Цель проекта — получить избыток энергии за обычный день поездок на работу по городу. Конструкция сочетает солнечные элементы, лёгкие материалы и системы управления. Длительность поездок и освещения меняется каждый день."
+        },
+        {
+          "heading": "Баланс за два дня",
+          "text": "В условном примере автомобиль выработал 8 киловатт-часов и израсходовал 6, а на следующий день выработал 4 и потратил 7. Каков итог? После избытка в 2 и дефицита в 3 остаётся нехватка одного киловатт-часа."
+        }
+      ]
+    }
+  },
+  "manoa-followup-student-study": {
+    "digest": "fdeb5312ceb1a72ae209d03ab6d42009d83bb0a35e736ca69cbe2ad6a5f326e8",
+    "revised": "2026-12-29",
+    "en": {
+      "title": "Hawaiʻi medical students followed up three months after community screening",
+      "intro": "The University of Hawaiʻi at Mānoa reports that ten medical students investigated obstacles to follow-up care in Pearl City.",
+      "sections": [
+        {
+          "heading": "Between referral and visit",
+          "text": "More than 80 people took part in faculty-supervised screening in May. The students contacted participants three months later. Cost and transportation were among the obstacles reported."
+        },
+        {
+          "heading": "Who is missing from the table?",
+          "text": "Make columns for people screened, people referred and people who responded later. To calculate the response rate among those referred, identify how many of them replied and how many received referrals. The screening total alone cannot tell you that rate."
+        }
+      ]
+    },
+    "ar": {
+      "title": "طلاب طب في هاواي يتابعون المشاركين بعد ثلاثة أشهر من فحص مجتمعي",
+      "intro": "أفادت جامعة هاواي في مانوا بأن عشرة طلاب طب درسوا العقبات التي تعترض متابعة الرعاية في بيرل سيتي.",
+      "sections": [
+        {
+          "heading": "بين الإحالة والزيارة",
+          "text": "شارك أكثر من 80 شخصًا في فحوص بإشراف أساتذة في مايو. وتواصل الطلاب مع المشاركين بعد ثلاثة أشهر. وكانت التكلفة والمواصلات من بين الصعوبات المذكورة."
+        },
+        {
+          "heading": "من ينقص الجدول؟",
+          "text": "أنشئوا أعمدة لأعداد من خضعوا للفحص ومن تلقوا إحالات ومن ردوا لاحقًا. لحساب نسبة الرد بين المحالين نحتاج عدد من رد منهم وإجمالي المحالين. لا يكفي عدد المفحوصين وحده."
+        }
+      ]
+    },
+    "ru": {
+      "title": "Студенты-медики на Гавайях связались с участниками обследования спустя три месяца",
+      "intro": "По сообщению Гавайского университета в Маноа, десять студентов-медиков выясняли, что мешает жителям Перл-Сити продолжить обследование и лечение.",
+      "sections": [
+        {
+          "heading": "От направления до визита",
+          "text": "В мае более 80 человек прошли обследование под руководством преподавателей. Через три месяца студенты связались с участниками. Среди препятствий были расходы и транспортные трудности."
+        },
+        {
+          "heading": "Кого не хватает в таблице",
+          "text": "Составьте три столбца для числа обследованных, получивших направление и ответивших позже. Чтобы вычислить долю ответивших среди получивших направление, нужны число ответивших из этой группы и её размер. Одного числа обследованных недостаточно."
+        }
+      ]
+    }
+  },
+  "clemson-historian-flag": {
+    "digest": "6ac5eab646983c4303051f2329e4bd52e8cdd238203aacec4d63421ed7af1927",
+    "revised": "2026-12-29",
+    "en": {
+      "title": "A flag and two volumes recall Clemson’s first university historian",
+      "intro": "Clemson University has published a tribute to Jerome “Jerry” Reel, its first official historian, who died on December 26. Alongside teaching history, he documented the institution where he taught.",
+      "sections": [
+        {
+          "heading": "A century on a flag",
+          "text": "In 1989 Reel chaired the centennial committee and worked with Connie Floyd on the centennial flag. He also wrote a two-volume history of the university."
+        },
+        {
+          "heading": "What gets left out?",
+          "text": "Choose two symbols for a class flag and write a paragraph about the same year. Ask a classmate what they can learn from the flag alone and which event they understand only after reading the paragraph."
+        }
+      ]
+    },
+    "ar": {
+      "title": "علم ومجلدان يرويان سيرة أول مؤرخ رسمي لجامعة كليمسون",
+      "intro": "نشرت جامعة كليمسون تأبينًا لجيروم «جيري» ريل، أول مؤرخ رسمي لها، الذي توفي في 26 ديسمبر. وإلى جانب تدريس التاريخ وثّق ريل تاريخ المؤسسة التي درّس فيها.",
+      "sections": [
+        {
+          "heading": "قرن على علم واحد",
+          "text": "ترأس ريل عام 1989 لجنة الاحتفال بالمئوية وصمم بالتعاون مع كوني فلويد علم المناسبة. كما كتب تاريخ الجامعة في مجلدين."
+        },
+        {
+          "heading": "ما الذي يغيب عن الصورة؟",
+          "text": "اختاروا رمزين لعلم الصف واكتبوا فقرة عن العام نفسه. اطلبوا من زميل تحديد ما يمكن معرفته من العلم وحده والحدث الذي لا يفهمه إلا بعد قراءة الفقرة."
+        }
+      ]
+    },
+    "ru": {
+      "title": "Флаг и два тома истории напоминают о первом официальном историке Университета Клемсона",
+      "intro": "Университет Клемсона опубликовал воспоминания о своём первом официальном историке Джероме «Джерри» Риле, который умер 26 декабря. Он преподавал историю и собирал материалы об университете, где работал.",
+      "sections": [
+        {
+          "heading": "Столетие на флаге",
+          "text": "В 1989 году Рил возглавлял комитет по празднованию столетия и вместе с Конни Флойд разработал юбилейный флаг. Он также написал историю университета в двух томах."
+        },
+        {
+          "heading": "Что осталось за рамками",
+          "text": "Выберите два символа для флага класса и напишите абзац о том же учебном годе. Попросите одноклассника сказать, что можно узнать по флагу и какое событие становится понятным только после чтения текста."
+        }
+      ]
+    }
   }
 }

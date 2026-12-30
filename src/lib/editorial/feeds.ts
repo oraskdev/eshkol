@@ -1,5 +1,5 @@
 import firstPublished from "../../../content/seo/first-published.json";
-import { editionsFor, modifiedDate, publicationVariants } from "./news-editions";
+import { editionsFor, modifiedDate, publicationVariants, recentNewsLimit as recentLimit, recentNewsDuration } from "./news-editions";
 import { LOCALES, localePath, TRANSLATED_PATHS } from "@/lib/i18n/config";
 import { measurementRevisions } from "@/lib/learning/measurement-revisions";
 import { prisma } from "@/lib/db";
@@ -72,7 +72,6 @@ export function sitemapGroup(path: string) {
 }
 // Even a full shard of our bounded, ASCII canonical slugs stays below 50 MiB.
 export const sitemapPageSize = 50000;
-const recentLimit = 1000;
 // Keep every news story and its language variants in the same shard.
 const shardSize = (map:string) => map === "news" ? Math.floor(sitemapPageSize/LOCALES.length) : sitemapPageSize;
 function publicGroups() {
@@ -190,7 +189,7 @@ export async function mapXML(file: string, now = new Date()) {
           status: "PUBLISHED",
           publishedAt: {
             lte: now,
-            ...(recent ? { gte: new Date(+now - 48 * 3600000) } : {}),
+            ...(recent ? { gte: new Date(+now - recentNewsDuration) } : {}),
           },
         },
         orderBy: recent

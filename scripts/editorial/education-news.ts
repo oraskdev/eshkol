@@ -15,6 +15,7 @@ type Notice = (typeof notices)[number];
 // Explicitly reviewed first-party feeds only. Require the same strict
 // canonical, headline, publication instant, paragraph hashes and RSS match.
 const educationFeeds = new Set([
+  "press-hawaii-edu", "press-attheu-utah-edu",
   "press-news-colby-edu",
   "press-khanacademy-blog", "press-americanfolkloresociety-org", "press-hechingerreport-org",
   "press-news-exeter-ac-uk", "press-news-uwinnipeg-ca", "press-news-fullerton-edu",
@@ -129,6 +130,55 @@ export function checkAgenda(agenda: Agenda, raw: string) {
   );
 }
 
+// These newsrooms use a site title or a search label before the article.
+// Require one article heading and a second matching publisher title.
+function primaryTitle(n: Notice, raw: string, main: string) {
+  const utah = n.source === "press-attheu-utah-edu";
+  const teva = n.source === "press-teva-org-il";
+  if (!utah && !teva)
+    return plain(raw.match(/<h1\b[^>]*>([^]*?)<\/h1>/i)?.[1] ?? "");
+  const headings = [...main.matchAll(/<h1\b([^>]*)>([^]*?)<\/h1>/gi)]
+    .filter(h => !teva || attribute(h[1], "class") === "heading__big");
+  if (headings.length !== 1) return "";
+  const title = plain(headings[0][2]);
+  const tags = raw.match(/<meta\b[^>]+>/gi)?.filter(t => attribute(t, "property") === "og:title");
+  const suffix = utah ? " - @theU" : " | החברה להגנת הטבע";
+  return tags?.length === 1 && plain(attribute(tags[0], "content") ?? "") === title + suffix ? title : "";
+}
+
+function publisherInstant(n: Notice, raw: string, main: string) {
+  if (n.source === "press-blogs-loc-gov") return libraryPublicationDay(raw, n.announcedAt);
+  const instant = Date.parse(n.announcedAt);
+  if (n.source === "press-attheu-utah-edu") {
+    const times = main.match(/<time\b[^>]*>/gi);
+    if (times?.length !== 1 || attribute(times[0], "class") !== "timeago") return false;
+    const value = attribute(times[0], "datetime") ?? "";
+    return /^\d{10}$/.test(value) && Number(value) * 1000 === instant;
+  }
+  if (n.source !== "press-hawaii-edu") return false;
+  // The University publishes a linked Article and WebPage. Both must
+  // describe this canonical and agree with the exact RSS instant.
+  const nodes: Record<string, unknown>[] = [];
+  for (const [, attrs, body] of raw.matchAll(/<script\b([^>]*)>([^]*?)<\/script>/gi)) {
+    if (attribute(attrs, "type") !== "application/ld+json") continue;
+    try {
+      const graph = JSON.parse(body)?.["@graph"];
+      if (Array.isArray(graph)) nodes.push(...graph.filter(x => x && typeof x === "object"));
+    } catch { return false; }
+  }
+  const articles = nodes.filter(x => x["@type"] === "Article");
+  const pages = nodes.filter(x => x["@type"] === "WebPage");
+  if (articles.length !== 1 || pages.length !== 1) return false;
+  const [article] = articles, [page] = pages;
+  const ref = article.mainEntityOfPage;
+  return article["@id"] === n.url + "#article" && page.url === n.url &&
+    page["@id"] === n.url + "#webpage" && !!ref && typeof ref === "object" &&
+    "@id" in ref && ref["@id"] === page["@id"] &&
+    typeof article.headline === "string" && plain(article.headline) === n.sourceTitle &&
+    [article, page].every(x => typeof x.datePublished === "string" &&
+      /(?:Z|[+-]\d\d:\d\d)$/.test(x.datePublished) && Date.parse(x.datePublished) === instant);
+}
+
 export function noticeVersion(
   n: Notice,
   raw: string,
@@ -157,14 +207,11 @@ export function noticeVersion(
     published
       ? Date.parse(attribute(published, "content") ?? "") !==
         Date.parse(n.announcedAt)
-      : !(
-          n.source === "press-blogs-loc-gov" &&
-          libraryPublicationDay(raw, n.announcedAt)
-        )
+      : !publisherInstant(n, raw, main)
   )
     return hold("published timestamp mismatch");
   if (
-    plain(raw.match(/<h1\b[^>]*>([^]*?)<\/h1>/i)?.[1] ?? "") !== n.sourceTitle
+    primaryTitle(n, raw, main) !== n.sourceTitle
   )
     return hold("headline mismatch");
   return verifyNoticeBody(n, main, hold);
