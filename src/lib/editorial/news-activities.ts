@@ -35,8 +35,16 @@ export const bridgeRouteTitle = {
   ru: "Карта мостов · Какой путь до библиотеки короче?",
 } satisfies Record<Locale, string>;
 
+export const archiveEvidenceTitle = {
+  he: "קריאת מסמכים · מה ההצבעה לא מגלה?",
+  en: "Reading records · What can a vote tell us?",
+  ar: "قراءة الوثائق · ماذا يخبرنا التصويت؟",
+  ru: "Читаем документы · О чём говорит голосование?",
+} satisfies Record<Locale, string>;
+
 // Expose a link only after matching its public story in the requested language.
 export const activities = [
+  { slug: "colby-senate-archive", anchor: "archive-evidence", title: archiveEvidenceTitle },
   { slug: "berkeley-virtual-city-route", anchor: "bridge-route", title: bridgeRouteTitle },
   { slug: "clemson-solar-commute", anchor: "solar-storage", title: solarStorageTitle },
   { slug: "milwaukee-cafeteria-forecast", anchor: "meal-forecast", title: mealForecastTitle },

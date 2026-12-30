@@ -96,20 +96,21 @@ export function recentEditions(now: Date, rows: (Publication & { publishedAt: Da
     });
   const included = entries.slice(0, recentNewsLimit);
   const first = included.at(-1)?.until;
-  return {
-    stories: new Set(included.map(item => item.slug)).size,
-    editions: included.length,
-    limited: entries.length > included.length,
-    // Link only included editions in the earliest expiry group. Never copy
-    // unreviewed publisher text or classroom data into the report.
-    leavingActivities: included.flatMap(item => {
-      const activity = item.activity && item.until === first && activityBySlug.get(item.slug);
+  // Only link fully reviewed editions actually included in this map.
+  const links = (leaving: boolean) => included.flatMap(item => {
+      const activity = item.activity && (item.until === first) === leaving && activityBySlug.get(item.slug);
       return activity ? [{
         locale: item.locale,
         title: activity.title[item.locale],
         href: localePath(item.locale, "/news/" + item.slug) + "#" + activity.anchor,
       }] : [];
-    }),
+    });
+  return {
+    stories: new Set(included.map(item => item.slug)).size,
+    editions: included.length,
+    limited: entries.length > included.length,
+    leavingActivities: links(true),
+    laterActivities: links(false),
     next: first === undefined ? null : new Date(first).toISOString(),
     languages: LOCALES.map(locale => {
       const items = included.filter(item => item.locale === locale);
