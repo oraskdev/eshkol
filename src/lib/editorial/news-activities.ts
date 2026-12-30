@@ -28,8 +28,16 @@ export const solarStorageTitle = {
   ru: "Запас солнечной энергии · Сколько останется на завтра?",
 } satisfies Record<Locale, string>;
 
+export const bridgeRouteTitle = {
+  he: "מפת הגשרים · מהי הדרך הקצרה לספרייה?",
+  en: "Bridge map · Which route to the library is shortest?",
+  ar: "خريطة الجسور · ما أقصر طريق إلى المكتبة؟",
+  ru: "Карта мостов · Какой путь до библиотеки короче?",
+} satisfies Record<Locale, string>;
+
 // Expose a link only after matching its public story in the requested language.
 export const activities = [
+  { slug: "berkeley-virtual-city-route", anchor: "bridge-route", title: bridgeRouteTitle },
   { slug: "clemson-solar-commute", anchor: "solar-storage", title: solarStorageTitle },
   { slug: "milwaukee-cafeteria-forecast", anchor: "meal-forecast", title: mealForecastTitle },
   { slug: "springs-valley-bird-count", anchor: "bird-count", title: birdCountTitle },

@@ -29,11 +29,12 @@ export const newsCatalogs = LOCALES.map(locale => {
   return { locale, path, date, marker: date ? revisionMarker(path, date, links) : null };
 });
 
-// Start with the five previously published collections revised on rollout day.
-// The three first publications on that date were already sent by URL.
+// Rollout-day first publications already sent by URL. Exclude only these
+// exact revisions so later changes to existing grade hubs cannot be dropped.
 const rollout = "2026-12-30";
-const revisedAtRollout = new Set(["/1", "/1/math", "/3", "/3/math", "/9"]
-  .map(suffix => "/worksheets/grades" + suffix));
+const firstPublishedAtRollout = new Set([
+  "1/measurement", "3/geometry", "9/holidays", "4/statistics", "5/statistics", "6/statistics",
+].map(suffix => "/worksheets/grades/" + suffix));
 export const gradeCollections = GRADE_PAGES.flatMap(grade => {
   const base = gradePath(grade);
   const pages = [{ path: base, label: `דפי עבודה ${grade.name}` },
@@ -41,7 +42,7 @@ export const gradeCollections = GRADE_PAGES.flatMap(grade => {
       .map(s => ({ path: base + "/" + s.slug, label: `דפי עבודה ${s.phrase(grade.band)} ${grade.name}` }))];
   return pages.flatMap(({ path, label }) => {
     const date = measurementRevisions[path];
-    if (!date || date < rollout || (date === rollout && !revisedAtRollout.has(path))) return [];
+    if (!date || date < rollout || (date === rollout && firstPublishedAtRollout.has(path))) return [];
     return [{ path, label, date, marker: revisionMarker(path, date, []) }];
   });
 });
