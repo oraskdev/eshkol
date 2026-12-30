@@ -3,6 +3,14 @@ import textReview from "./text-review-paths.json";
 
 // UTC date of the most recent substantive learning resource edit, retained across builds.
 const recorded: Record<string, string> = {
+  "/worksheets/grades/3": "2026-12-30",
+  "/worksheets/grades/3/geometry": "2026-12-30",
+  "/worksheets/grades/3/math": "2026-12-30",
+  "/learn/perimeter-around-the-edge": "2026-12-30",
+  "/worksheets/perimeter-gardens-g3": "2026-12-30",
+  "/worksheets/perimeter-tiles-g3": "2026-12-30",
+  "/worksheets/perimeter-trail-g3": "2026-12-30",
+  "/worksheets/perimeter-ribbon-g3": "2026-12-30",
   "/worksheets/grades/9": "2026-12-30",
   "/worksheets/grades/9/holidays": "2026-12-30",
   "/learn/festival-month-messengers": "2026-12-30",

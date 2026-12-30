@@ -26,7 +26,9 @@ export async function generateMetadata({ params }: Props) {
   return publicMetadata(
     path,
     `${heading} להדפסה – חינם, עם פתרונות | KitaAlef`,
-    path === "/worksheets/grades/9/holidays"
+    path === "/worksheets/grades/3/geometry"
+      ? `${sheets.length} דפי גאומטריה לכיתה ג׳ להדפסה עם פתרונות. מחשבים היקף, משלימים צלע חסרה, משווים שטחים על רשת משבצות ומזהים זוויות ישרות.`
+      : path === "/worksheets/grades/9/holidays"
       ? `${sheets.length} דפי עבודה לכיתה ט׳ עם פתרונות. משווים בין ראשי השנים במשנה, מתחקים אחר שליחי החודשים ומשחזרים את מסלול המשואות לקראת החגים.`
       : path === "/worksheets/grades/1/science"
       ? `${sheets.length} ${heading} להדפסה. חוקרים שורשים, ממיינים עלים ומשווים עצים בעונות השנה. ארבע רמות בכל דף, עם תצוגה מקדימה ופתרונות להורים ולמורים.`
@@ -52,6 +54,28 @@ export default async function Page({ params }: Props) {
             ולהתקדם, או לתת לכל ילד את הרמה המתאימה לו. לכל דף יש פתרונות מלאים, תצוגה מקדימה והורדה כ-PDF.
           </p>
         </header>
+        {path === "/worksheets/grades/3/geometry" && (
+          <section aria-labelledby="boundary-or-area">
+            <h2 id="boundary-or-area">מה סופרים על השפה ומה סופרים בפנים?</h2>
+            <p>
+              ציירו על דף משבצות מלבן של שתי שורות ושלוש עמודות. צבעו את שש המשבצות שבתוכו.
+              עכשיו עברו בעיפרון על הקו המקיף אותו. ספרתם עשרה קטעים? בשיעור על{" "}
+              <Link href="/learn/perimeter-around-the-edge">היקף ושטח</Link> תמצאו דרך לבדוק.
+            </p>
+            <p>
+              בחרו בדף המסגרת לתרגול צלע חסרה או בדף האריחים לחקירה בעזרת ציור.
+              בדף הגינות נסו למצוא שני מלבנים שונים שאפשר להקיף באותו חוט.
+              בדקו בעזרת פינה של דף נייר אם בכל פינה של המלבן יש זווית ישרה.
+            </p>
+          </section>
+        )}
+        {path === "/worksheets/grades/3/math" && (
+          <p>
+            לתרגול חיבור וחיסור דרך מדידה, עברו ל<Link href="/worksheets/grades/3/geometry">דפי גאומטריה לכיתה ג׳</Link>.
+            התחילו ב<Link href="/worksheets/perimeter-ribbon-g3">סרט סביב מסגרת</Link> או עקבו אחר{" "}
+            <Link href="/worksheets/perimeter-trail-g3">מסלול הליכה סגור</Link>.
+          </p>
+        )}
         {path === "/worksheets/grades/1/science" && (
           <section aria-labelledby="plant-activities">
             <h2 id="plant-activities">מה אפשר לגלות על עץ אחד?</h2>
