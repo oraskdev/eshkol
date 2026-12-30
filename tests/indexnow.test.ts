@@ -230,3 +230,39 @@ it.each(["york-documentation-study", "carolina-award-average-bound", "marquette-
     await db.editorialOpportunity.deleteMany({where:{key}});
   }
 });
+
+it("only records grade revisions with matching live lastmod, after a successful response", async () => {
+  const { gradeCollections, newsReceipts, indexNowStateKey: key } = await import("../src/lib/growth/news-catalog-receipts");
+  const grade = gradeCollections.find(row => row.path === "/worksheets/grades/1")!;
+  const urls = [grade.path, "/worksheets/grades/1/measurement", "/worksheets/unrelated"].map(p => "https://kitaalef.com" + p);
+  const clean = () => db.editorialOpportunity.deleteMany({ where: { key } });
+  const saved = async () => (await db.editorialOpportunity.findUniqueOrThrow({where: {key}})).reason;
+  const live = (release: string, date: string, status: number) => {
+    const mock = site(urls, release);
+    const fetcher = (async (url: string, init?: RequestInit) => {
+      if (url.endsWith("/sitemaps/pages.xml")) return new Response("<urlset>" +
+        urls.map(u => `<url><loc>${u}</loc><lastmod>${date}</lastmod></url>`).join("") + "</urlset>");
+      const res = await mock.fetcher(url, init);
+      return init?.method === "POST" ? new Response("", {status}) : res;
+    }) as typeof fetch;
+    return {fetcher, posts: mock.posts};
+  };
+  await clean();
+  try {
+    expect(await submitIndexNow(db, site(urls).fetcher, commit)).toBe(3);
+    const second = "b".repeat(40);
+    expect(await submitIndexNow(db, live(second, "2026-12-29", 200).fetcher, second)).toBe(0);
+    const prior = await saved();
+    const third = "c".repeat(40);
+    await expect(submitIndexNow(db, live(third, grade.date, 429).fetcher, third)).rejects.toThrow("429");
+    expect(await saved()).toBe(prior);
+    const ok = live(third, grade.date, 202);
+    expect(await submitIndexNow(db, ok.fetcher, third)).toBe(1);
+    expect(ok.posts[0].urlList).toEqual([urls[0]]);
+    expect(newsReceipts(await saved()).grades.find(r => r.path === grade.path)?.ack?.status).toBe(202);
+    const next = "d".repeat(40);
+    expect(await submitIndexNow(db, live(next, grade.date, 200).fetcher, next)).toBe(0);
+  } finally {
+    await clean();
+  }
+});

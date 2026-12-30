@@ -1,4 +1,5 @@
 import { afterEach, expect, it, vi } from "vitest";
+import { measurementRevisions } from "../src/lib/learning/measurement-revisions";
 import { PUBLIC_PATHS } from "../src/lib/public-site";
 import { prisma } from "../src/lib/db";
 import {
@@ -227,10 +228,10 @@ it("exposes the editorial modification date for revised measurement material acr
     ["tools", "/tools/displaced-volume-per-object", "2026-12-05"],
     ["site", "/about", "2026-12-29"],
     ["games", "/games", "2026-12-29"],
-    ["site", "/news", "2026-12-30T05:44:24.650Z"],
-    ["languages", "/ar/news", "2026-12-30T05:44:24.650Z"],
-    ["languages", "/en/news", "2026-12-30T05:44:24.650Z"],
-    ["languages", "/ru/news", "2026-12-30T05:44:24.650Z"],
+    ["site", "/news", "2026-12-30T08:47:10.261Z"],
+    ["languages", "/ar/news", "2026-12-30T08:47:10.261Z"],
+    ["languages", "/en/news", "2026-12-30T08:47:10.261Z"],
+    ["languages", "/ru/news", "2026-12-30T08:47:10.261Z"],
     ["site", "/stock-market-for-kids", "2026-12-14"],
     ["languages", "/ru/stock-market-for-kids/charts", "2026-12-14"],
     ["languages", "/ar/stock-market-for-kids", "2026-12-14"],
@@ -597,8 +598,11 @@ it("gives Hebrew source pages the same sitemap links as their translations", asy
 });
 
 it("dates news hubs from the newest eligible card in each language, even after corrections", async () => {
-  const now = new Date("2026-12-30T11:00:00Z");
-  const publishedAt = new Date("2026-12-30T06:30:00Z");
+  // Exercise the case where the card is newer than every reviewed catalog edit.
+  const latest = Math.max(...["/news", "/en/news", "/ar/news", "/ru/news"]
+    .map(path => Date.parse(measurementRevisions[path]!)));
+  const publishedAt = new Date(latest + 60_000);
+  const now = new Date(latest + 120_000);
   const { default: notices } = await import("../content/news/education-notices.json");
   const card = notices.find(n => n.slug === "vermont-writing-technology")!;
   const original = vi.spyOn(prisma.publication, "findFirst").mockResolvedValue({publishedAt: now} as never);

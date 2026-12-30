@@ -3,7 +3,7 @@
 import { useState } from "react";
 import type { Locale } from "@/lib/i18n/config";
 import { mealForecastTitle } from "@/lib/editorial/news-activities";
-import styles from "./MealForecast.module.css";
+import styles from "./ClassroomLab.module.css";
 
 const copy = {
   he: {

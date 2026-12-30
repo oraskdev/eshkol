@@ -21,8 +21,16 @@ export const mealForecastTitle = {
   ru: "Прогноз порций · Как верная сумма скрывает нехватку?",
 } satisfies Record<Locale, string>;
 
+export const solarStorageTitle = {
+  he: "סוללה סולארית · כמה אנרגיה נשארת למחר?",
+  en: "Solar storage · How much energy can we save for tomorrow?",
+  ar: "تخزين الطاقة الشمسية · كم نحتفظ للغد؟",
+  ru: "Запас солнечной энергии · Сколько останется на завтра?",
+} satisfies Record<Locale, string>;
+
 // Expose a link only after matching its public story in the requested language.
 export const activities = [
+  { slug: "clemson-solar-commute", anchor: "solar-storage", title: solarStorageTitle },
   { slug: "milwaukee-cafeteria-forecast", anchor: "meal-forecast", title: mealForecastTitle },
   { slug: "springs-valley-bird-count", anchor: "bird-count", title: birdCountTitle },
   { slug: "hechinger-school-insurance-percent", anchor: "original-price", title: originalPriceTitle },

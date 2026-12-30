@@ -1,5 +1,6 @@
 import { editionInspections, newsInspections } from "@/lib/growth/news-inspections";
-import { newsReceipts, indexNowStateKey } from "@/lib/growth/news-catalog-receipts";
+import { currentSubmissions } from "./GradeSubmissions";
+import { newsReceipts } from "@/lib/growth/news-catalog-receipts";
 import { editionStreak, newsEditionReport } from "@/lib/growth/news-edition-report";
 import { LOCALES, LOCALE_NAMES, localePath } from "@/lib/i18n/config";
 import { dailyNewsTarget, publicationPace } from "@/lib/growth/news-day";
@@ -229,13 +230,6 @@ export function DailyEditions({ report }: { report: EditionReport | null }) {
     <EditionGaps gaps={report.gaps} />
     <p className="growth-muted">הספירה מבוססת על כתבות שפורסמו היום לפי שעון ישראל ועל תרגומים שתואמים לנוסח הנוכחי. הופעה במנועי חיפוש נבדקת בנפרד.</p>
   </details>;
-}
-
-async function currentNewsReceipts() {
-  const state = await prisma.editorialOpportunity.findUnique({
-    where: { key: indexNowStateKey }, select: { reason: true },
-  });
-  return newsReceipts(state?.reason ?? null);
 }
 
 export function CatalogSubmissions({ rows }: { rows: ReturnType<typeof newsReceipts>["catalogs"] | null }) {
@@ -503,7 +497,7 @@ export async function NewsWindow() {
   const now = new Date();
   const [inspections, receipts, result, editions] = await Promise.all([
     newsInspections().catch(() => null),
-    currentNewsReceipts().catch(() => null),
+    currentSubmissions(),
     currentCandidates(now).catch(() => null),
     newsEditionReport(now).catch(() => null),
   ]);
