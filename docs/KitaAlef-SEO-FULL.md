@@ -1,5 +1,7 @@
 # KitaAlef · Production, content and SEO acceptance
 
+[December 30 · Ten education reports and the rolling news window](KitaAlef-NEWS-2026-12-30.md) · [Live checks](../content/completion/news-dec30-live.json)
+
 [December 30 · Grade 1 science and worksheet gaps](KitaAlef-GRADE1-TREES-2026-12-30.md) · [Live checks](../content/completion/worksheet-6eeec2b9-live.json)
 
 [December 29 · Grade 1 science and Hebrew worksheet coverage](KitaAlef-TREE-DIARY-2026-12-29.md) · [Live checks](../content/completion/tree-diary-dec29-live.json)
