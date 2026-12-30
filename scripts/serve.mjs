@@ -10,7 +10,11 @@ function withPool(url, limit) {
   if (!url || /[?&]connection_limit=/.test(url)) return url;
   return url + (url.includes("?") ? "&" : "?") + "connection_limit=" + limit + "&pool_timeout=20";
 }
-const web = spawn("node", ["node_modules/next/dist/bin/next", "start"], {
+// Keep idle connections open longer than the proxy in front of us does. With Node's 5-second
+// default the server closes them first, and a request the proxy sends on one at that moment
+// comes back to the visitor as a 502.
+const KEEP_ALIVE_MS = "120000";
+const web = spawn("node", ["node_modules/next/dist/bin/next", "start", "--keepAliveTimeout", KEEP_ALIVE_MS], {
   stdio: "inherit",
   env: {
     ...process.env,

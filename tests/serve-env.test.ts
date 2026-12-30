@@ -17,3 +17,11 @@ describe("serve.mjs runner environment", () => {
     expect(writer).not.toContain('"GSC_SERVICE_ACCOUNT_JSON"');
   });
 });
+
+describe("serve.mjs web server", () => {
+  it("keeps idle proxy connections open well past Node's 5-second default", () => {
+    const serve = readFileSync("scripts/serve.mjs", "utf8");
+    expect(serve).toContain('"start", "--keepAliveTimeout", KEEP_ALIVE_MS]');
+    expect(Number(serve.match(/KEEP_ALIVE_MS = "(\d+)"/)?.[1])).toBeGreaterThanOrEqual(70_000);
+  });
+});
