@@ -800,3 +800,10 @@ html[dir="ltr"] .portal :is(.resource-grid, .home-articles, .library, .my-cards)
     margin-inline-end: 0;
   }
 }
+
+/* A4 portrait also matches the mobile breakpoint. Keep the dock off each sheet. */
+@media print {
+  .portal-dock {
+    display: none;
+  }
+}
