@@ -1,5 +1,7 @@
 # Worksheet UX and curriculum correction — integrated with latest preview implementation
 
+[December 30 · Grade 9 holidays and Hebrew worksheet coverage](KitaAlef-GRADE9-FESTIVALS-2026-12-30.md) · [Live checks](../content/completion/worksheet-bde1b145-live.json)
+
 [December 30 · Grade 1 science and worksheet gaps](KitaAlef-GRADE1-TREES-2026-12-30.md) · [Live checks](../content/completion/worksheet-6eeec2b9-live.json)
 
 [December 29 · Grades 7–9 statistics and worksheet gaps](KitaAlef-MEDIAN-OUTLIER-2026-12-29.md) · [Live checks](../content/completion/worksheet-b6c619d3-live.json)

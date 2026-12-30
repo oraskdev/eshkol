@@ -1,5 +1,7 @@
 # KitaAlef · Production, content and SEO acceptance
 
+[December 30 · Grade 9 holidays and Hebrew worksheet coverage](KitaAlef-GRADE9-FESTIVALS-2026-12-30.md) · [Live checks](../content/completion/worksheet-bde1b145-live.json)
+
 [December 30 · Ten education reports and the rolling news window](KitaAlef-NEWS-2026-12-30.md) · [Live checks](../content/completion/news-dec30-live.json)
 
 [December 30 · Grade 1 science and worksheet gaps](KitaAlef-GRADE1-TREES-2026-12-30.md) · [Live checks](../content/completion/worksheet-6eeec2b9-live.json)

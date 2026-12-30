@@ -1,9 +1,9 @@
 {
-  "checkedUTC": "2026-12-29T22:54:37.630367+00:00",
+  "checkedUTC": "2026-12-30T01:58:22.967813+00:00",
   "origin": "https://kitaalef.com",
   "policy": "age-matched-source-v1",
   "target": 10,
-  "uniqueWorksheets": 7088,
+  "uniqueWorksheets": 7095,
   "total": 2520,
   "passed": 2520,
   "below": 0,
@@ -9782,25 +9782,25 @@
       "ט",
       "חגים ומועדים",
       "בסיס",
-      11
+      18
     ],
     [
       "ט",
       "חגים ומועדים",
       "ביניים",
-      11
+      18
     ],
     [
       "ט",
       "חגים ומועדים",
       "יישום",
-      11
+      18
     ],
     [
       "ט",
       "חגים ומועדים",
       "העמקה",
-      11
+      18
     ],
     [
       "ט",
@@ -17859,7 +17859,7 @@
     [
       "ט",
       "חגים ומועדים",
-      11
+      18
     ],
     [
       "ט",
@@ -21329,7 +21329,7 @@
       "תנ״ך וקריאה צמודה"
     ]
   },
-  "release": "6eeec2b9ce57ad11aaedb6234b5bd71ed14ad044",
+  "release": "bde1b14500ebd2b4ce2b46d2736438474cfe2b49",
   "missingLevelPlacements": 0,
   "reviewOnlyCount": 2141
 }
