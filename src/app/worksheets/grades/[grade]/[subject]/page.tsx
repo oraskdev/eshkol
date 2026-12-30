@@ -10,6 +10,24 @@ export const generateStaticParams = () =>
   gradeSubjectPages().map((p) => ({ grade: p.grade.slug, subject: p.subject.slug }));
 export const dynamicParams = false;
 
+const studyChallenges: Record<string, { question: string; hint: string; solution: string }> = {
+  "7": {
+    question: "איך בונים שאלה שאינה מגלה את התשובה?",
+    hint: "בסיכום כתוב שהאימון הועבר לאולם בגלל הגשם. שנו את השאלה האם האימון הועבר לאולם כך שתבדוק גם את המקום וגם את הסיבה.",
+    solution: "לאן הועבר האימון ומדוע? אחרי ניסיון בלי הסיכום בדקו בנפרד אם ציינתם את האולם ואת הגשם.",
+  },
+  "8": {
+    question: "איך מחלקים חזרות בין ימים פנויים?",
+    hint: "כבר תרגלתם ביום שני. נותרו שלישי, רביעי וחמישי. בחרו עוד שני מועדים כך שהפער הראשון יהיה ארוך מהשני.",
+    solution: "רביעי וחמישי. משני לרביעי עוברים יומיים ומרביעי לחמישי יום אחד. זהו פתרון לאילוץ הלוח בתרגיל.",
+  },
+  "9": {
+    question: "מתי אותו ציון מסתיר שינוי בלמידה?",
+    hint: "בכל אחת משתי בדיקות עניתם נכון על שישה פריטים. בראשונה נזקקתם לשני רמזים בשני פריטים שונים ובשנייה לא נעזרתם ברמזים. השוו הצלחות עצמאיות.",
+    solution: "בראשונה ארבע תשובות עצמאיות ובשנייה שש. כדי להשוות את רמת השליטה צריך לבדוק גם אם השאלות היו דומות בקושי.",
+  },
+};
+
 const barChallenges: Record<string, { question: string; hint: string; solution: string }> = {
   "4": {
     question: "איך יודעים כמה ספרים מייצגת עמודה?",
@@ -44,7 +62,9 @@ export async function generateMetadata({ params }: Props) {
   return publicMetadata(
     path,
     `${heading} להדפסה – חינם, עם פתרונות | KitaAlef`,
-    subject.slug === "statistics"
+    subject.slug === "study-skills"
+      ? `${sheets.length} ${heading} עם פתרונות. ${studyChallenges[grade.slug].question} מתרגלים שליפה מהזיכרון, תכנון חזרות וניתוח טעויות.`
+      : subject.slug === "statistics"
       ? `${sheets.length} ${heading} עם פתרונות. ${barChallenges[grade.slug].question} מתרגלים קריאת צירים, השוואת כמויות ובדיקת מסקנות.`
       : path === "/worksheets/grades/1/measurement"
       ? `${sheets.length} דפי עבודה לכיתה א׳ עם פתרונות. משווים סרטים, מודדים אורך בקוביות, מתקנים רווחים וחפיפות, קוראים שעון ומכירים את לוח השנה.`
@@ -60,6 +80,7 @@ export async function generateMetadata({ params }: Props) {
 
 export default async function Page({ params }: Props) {
   const { grade, subject, path, sheets, heading } = await load(params);
+  const study = subject.slug === "study-skills" && studyChallenges[grade.slug];
   const challenge = subject.slug === "statistics" && barChallenges[grade.slug];
   const siblings = gradeSubjectPages().filter((p) => p.grade.slug === grade.slug && p.subject.slug !== subject.slug);
   const sameSubject = gradeSubjectPages().filter((p) => p.subject.slug === subject.slug && p.grade.slug !== grade.slug);
@@ -77,6 +98,17 @@ export default async function Page({ params }: Props) {
             ולהתקדם, או לתת לכל ילד את הרמה המתאימה לו. לכל דף יש פתרונות מלאים, תצוגה מקדימה והורדה כ-PDF.
           </p>
         </header>
+        {study && (
+          <section aria-labelledby="study-workshop">
+            <h2 id="study-workshop">{study.question}</h2>
+            <p>{study.hint}</p>
+            <details><summary>בדקו את הפתרון</summary><p>{study.solution}</p></details>
+            <p>
+              התחילו בשיעור <Link href="/learn/recall-and-review">איך בודקים מה זוכרים בלי להציץ בסיכום?</Link>{" "}
+              בחרו דף לפי המטרה שלכם. לתכנון זמן נסו לוח חזרות, ולבדיקת התקדמות מלאו יומן טעויות.
+            </p>
+          </section>
+        )}
         {challenge && (
           <section aria-labelledby="bar-comparison">
             <h2 id="bar-comparison">{challenge.question}</h2>
