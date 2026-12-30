@@ -48,6 +48,17 @@ export async function checkNewsHeadlines(browser, base) {
           el.getBoundingClientRect().left >= -1 && el.getBoundingClientRect().right <= innerWidth + 1 &&
           Array.from(el.querySelectorAll("summary,a")).every(n => n.getBoundingClientRect().height >= 44)));
       }
+      // The isolated lesson print omits the site navigation. Also check the whole page.
+      await page.setViewportSize({ width: 794, height: 1123 });
+      const dock = page.locator(".portal-dock");
+      assert.ok(await dock.isVisible());
+      await page.emulateMedia({ media: "print" });
+      try {
+        assert.ok(await dock.isHidden(), "A4 output must not overlay the article with mobile navigation");
+        assert.ok(await lesson.isVisible());
+      } finally {
+        await page.emulateMedia({ media: "screen" });
+      }
       const text = await printActivity(ctx,lesson);
       for (const n of ["72","120","60"]) assert.ok(text.includes(n));
       await page.setViewportSize({width:320,height:850});
