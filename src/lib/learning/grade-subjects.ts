@@ -14,7 +14,10 @@ export function gradeSubjectSheets(band: string, label: string, entries = worksh
 export function gradeSubjectPages() {
   const entries = worksheetEntries();
   return GRADE_PAGES.flatMap((g) =>
-    GRADE_SUBJECTS.filter((s) => gradeSubjectSheets(g.band, s.label, entries).length >= MIN_SUBJECT_SHEETS).map((s) => ({
+    GRADE_SUBJECTS.filter((s) =>
+      (!("grades" in s) || s.grades.some(grade => grade === g.slug)) &&
+      gradeSubjectSheets(g.band, s.label, entries).length >= MIN_SUBJECT_SHEETS
+    ).map((s) => ({
       grade: g,
       subject: s,
       path: gradePath(g) + "/" + s.slug,
