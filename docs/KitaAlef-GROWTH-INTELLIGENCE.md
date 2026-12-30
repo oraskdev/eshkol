@@ -1,5 +1,7 @@
 # KitaAlef Growth Intelligence — implementation and acceptance
 
+[December 30 · Comparing annual grant budgets in four languages](KitaAlef-ANNUAL-BUDGET-2026-12-30.md) · [Live checks](../content/completion/annual-budget-dec30-live.json)
+
 [December 30 · Follow-up surveys and classroom activity coverage](KitaAlef-FOLLOW-UP-2026-12-30.md) · [Live checks](../content/completion/follow-up-dec30-live.json)
 
 [December 30 · Reading archival evidence in four languages](KitaAlef-ARCHIVE-EVIDENCE-2026-12-30.md) · [Live checks](../content/completion/archive-evidence-dec30-live.json)
