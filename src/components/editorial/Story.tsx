@@ -24,6 +24,7 @@ import { PixelLab } from "./PixelLab";
 import { editionRevision, modifiedDate, editionsFor, newsAuthor, newsCopy } from "@/lib/editorial/news-editions";
 import { localePath, OG_LOCALE, dirOf } from "@/lib/i18n/config";
 import { DiceLab } from "./DiceLab";
+import { MealForecast } from "./MealForecast";
 import { BirdCount } from "./BirdCount";
 import { EnergyLab } from "./EnergyLab";
 import { NewsLanguages } from "./NewsLanguages";
@@ -225,6 +226,7 @@ export async function Story({
             <p>{isolateMath(s.text)}</p>
           </section>
         ))}
+        {channel === "news" && slug === "milwaukee-cafeteria-forecast" && editionsFor(original) && <MealForecast locale={t.locale} />}
         {channel === "news" && slug === "springs-valley-bird-count" && editionsFor(original) && <BirdCount locale={t.locale} />}
         {channel === "news" && slug === "boise-music-tour-budget" && <TourBudget locale={t.locale} />}
         {channel === "news" && slug === "hechinger-school-insurance-percent" && editionsFor(original) && <OriginalPrice locale={t.locale} />}

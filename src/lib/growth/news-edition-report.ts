@@ -77,7 +77,7 @@ export function editionStreak(days: { date: string; published: number; complete:
 
 // Measure the same published rows as the rolling sitemap, independent of
 // calendar days. Corrections can remove translations but never reset the clock.
-const activitySlugs = new Set(activities.map(item => item.slug));
+const activityBySlug = new Map<string, typeof activities[number]>(activities.map(item => [item.slug, item]));
 
 export function recentEditions(now: Date, rows: (Publication & { publishedAt: Date | null })[]) {
   const from = +now - recentNewsDuration;
@@ -89,7 +89,7 @@ export function recentEditions(now: Date, rows: (Publication & { publishedAt: Da
       const variants = publicationVariants(row);
       // Match the archive's reviewed activity links. A corrected original can
       // remain visible while its translations and classroom links are on hold.
-      const activity = activitySlugs.has(row.slug) && variants.length === LOCALES.length;
+      const activity = activityBySlug.has(row.slug) && variants.length === LOCALES.length;
       return variants.map(copy => ({
         slug: row.slug, locale: copy.language, activity, until: +row.publishedAt! + recentNewsDuration,
       }));
@@ -100,6 +100,16 @@ export function recentEditions(now: Date, rows: (Publication & { publishedAt: Da
     stories: new Set(included.map(item => item.slug)).size,
     editions: included.length,
     limited: entries.length > included.length,
+    // Link only included editions in the earliest expiry group. Never copy
+    // unreviewed publisher text or classroom data into the report.
+    leavingActivities: included.flatMap(item => {
+      const activity = item.activity && item.until === first && activityBySlug.get(item.slug);
+      return activity ? [{
+        locale: item.locale,
+        title: activity.title[item.locale],
+        href: localePath(item.locale, "/news/" + item.slug) + "#" + activity.anchor,
+      }] : [];
+    }),
     next: first === undefined ? null : new Date(first).toISOString(),
     languages: LOCALES.map(locale => {
       const items = included.filter(item => item.locale === locale);

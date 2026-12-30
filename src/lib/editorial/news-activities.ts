@@ -14,8 +14,16 @@ export const birdCountTitle = {
   ru: "Подсчёт птиц · У какого пруда заметили больше видов?",
 } satisfies Record<Locale, string>;
 
+export const mealForecastTitle = {
+  he: "תחזית ארוחות · איך הסכום הנכון מסתיר מחסור?",
+  en: "Meal forecasts · How can the right total hide a shortage?",
+  ar: "توقّع عدد الوجبات · كيف يخفي المجموع الصحيح نقصًا؟",
+  ru: "Прогноз порций · Как верная сумма скрывает нехватку?",
+} satisfies Record<Locale, string>;
+
 // Expose a link only after matching its public story in the requested language.
 export const activities = [
+  { slug: "milwaukee-cafeteria-forecast", anchor: "meal-forecast", title: mealForecastTitle },
   { slug: "springs-valley-bird-count", anchor: "bird-count", title: birdCountTitle },
   { slug: "hechinger-school-insurance-percent", anchor: "original-price", title: originalPriceTitle },
   {
