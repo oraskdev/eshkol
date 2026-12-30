@@ -61,10 +61,13 @@ export function RecentEditions({ data }: { data: EditionReport["recent"] | null 
     <p>החישוב לפי זמן הפרסום המקורי והתרגומים שתואמים כעת למקור. הופעה במפה אינה אישור לאינדוקס בגוגל.</p>
     {data.limited && <p>הספירה מוגבלת למהדורות שנכנסות במפה.</p>}
     {data.next && <p>מועד היציאה הקרוב לפי שעון ישראל · <time dir="ltr" dateTime={data.next}>{when}</time></p>}
-    <ul className="growth-bars">{data.languages.map(({ locale, count, expiring }) =>
+    <p>מהדורה נספרת עם פעילות אם ארכיון החדשות מקשר ממנה לתרגול מאומת. הספירה מודדת זמינות לקוראים, ללא מעקב אחר תלמידים. כשהכתבה יוצאת מהמפה היא עדיין זמינה בארכיון.</p>
+    <ul className="growth-bars">{data.languages.map(({ locale, count, expiring, withActivity, expiringWithActivity }) =>
       <li key={locale}><div>
         <bdi lang={locale}>{LOCALE_NAMES[locale]}</bdi>
-        <span>במפה {count}{data.next && <> · יוצאות במועד הקרוב {expiring}</>}</span>
+        <span>במפה {count} · עם פעילות {withActivity}
+          {data.next && <><br />יוצאות במועד הקרוב {expiring} · מתוכן עם פעילות {expiringWithActivity}</>}
+        </span>
       </div></li>)}</ul>
     <a href="/sitemaps/recent-news.xml">בדיקת מפת החדשות הציבורית</a>
   </details>;

@@ -1,3 +1,4 @@
+import { activities } from "../editorial/news-activities";
 import { prisma } from "../db";
 import { israelDate } from "../dates";
 import { hasTranslationRecord, publicationVariants, recentNewsDuration, recentNewsLimit } from "../editorial/news-editions";
@@ -76,15 +77,23 @@ export function editionStreak(days: { date: string; published: number; complete:
 
 // Measure the same published rows as the rolling sitemap, independent of
 // calendar days. Corrections can remove translations but never reset the clock.
+const activitySlugs = new Set(activities.map(item => item.slug));
+
 export function recentEditions(now: Date, rows: (Publication & { publishedAt: Date | null })[]) {
   const from = +now - recentNewsDuration;
   const entries = rows.filter(r => r.channel === "news" && r.publishedAt &&
       +r.publishedAt >= from && +r.publishedAt <= +now)
     .sort((a,b) => +b.publishedAt! - +a.publishedAt! || a.slug.localeCompare(b.slug))
     .slice(0, recentNewsLimit)
-    .flatMap(row => publicationVariants(row).map(copy => ({
-      slug: row.slug, locale: copy.language, until: +row.publishedAt! + recentNewsDuration,
-    })));
+    .flatMap(row => {
+      const variants = publicationVariants(row);
+      // Match the archive's reviewed activity links. A corrected original can
+      // remain visible while its translations and classroom links are on hold.
+      const activity = activitySlugs.has(row.slug) && variants.length === LOCALES.length;
+      return variants.map(copy => ({
+        slug: row.slug, locale: copy.language, activity, until: +row.publishedAt! + recentNewsDuration,
+      }));
+    });
   const included = entries.slice(0, recentNewsLimit);
   const first = included.at(-1)?.until;
   return {
@@ -94,7 +103,12 @@ export function recentEditions(now: Date, rows: (Publication & { publishedAt: Da
     next: first === undefined ? null : new Date(first).toISOString(),
     languages: LOCALES.map(locale => {
       const items = included.filter(item => item.locale === locale);
-      return {locale, count: items.length, expiring: items.filter(item => item.until === first).length};
+      const expiring = items.filter(item => item.until === first);
+      return {
+        locale, count: items.length, expiring: expiring.length,
+        withActivity: items.filter(item => item.activity).length,
+        expiringWithActivity: expiring.filter(item => item.activity).length,
+      };
     }),
   };
 }

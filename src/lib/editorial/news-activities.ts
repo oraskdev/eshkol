@@ -7,8 +7,16 @@ export const originalPriceTitle = {
   ru: "Обратные проценты · Какой была цена до повышения?",
 } satisfies Record<Locale, string>;
 
+export const birdCountTitle = {
+  he: "ספירת ציפורים · איפה נצפו יותר מינים?",
+  en: "Bird count · Which pond had more species on record?",
+  ar: "عدّ الطيور · عند أي بركة رصدنا أنواعًا أكثر؟",
+  ru: "Подсчёт птиц · У какого пруда заметили больше видов?",
+} satisfies Record<Locale, string>;
+
 // Expose a link only after matching its public story in the requested language.
 export const activities = [
+  { slug: "springs-valley-bird-count", anchor: "bird-count", title: birdCountTitle },
   { slug: "hechinger-school-insurance-percent", anchor: "original-price", title: originalPriceTitle },
   {
     slug: "hechinger-institution-campus-count", anchor: "campus-lab",
