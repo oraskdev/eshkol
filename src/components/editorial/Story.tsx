@@ -24,6 +24,7 @@ import { PixelLab } from "./PixelLab";
 import { editionRevision, modifiedDate, editionsFor, newsAuthor, newsCopy } from "@/lib/editorial/news-editions";
 import { localePath, OG_LOCALE, dirOf } from "@/lib/i18n/config";
 import { DiceLab } from "./DiceLab";
+import { ArchiveEvidence } from "./ArchiveEvidence";
 import { BridgeRoute } from "./BridgeRoute";
 import { SolarStorage } from "./SolarStorage";
 import { MealForecast } from "./MealForecast";
@@ -228,6 +229,7 @@ export async function Story({
             <p>{isolateMath(s.text)}</p>
           </section>
         ))}
+        {channel === "news" && slug === "colby-senate-archive" && editionsFor(original) && <ArchiveEvidence locale={t.locale} />}
         {channel === "news" && slug === "berkeley-virtual-city-route" && editionsFor(original) && <BridgeRoute locale={t.locale} />}
         {channel === "news" && slug === "clemson-solar-commute" && editionsFor(original) && <SolarStorage locale={t.locale} />}
         {channel === "news" && slug === "milwaukee-cafeteria-forecast" && editionsFor(original) && <MealForecast locale={t.locale} />}

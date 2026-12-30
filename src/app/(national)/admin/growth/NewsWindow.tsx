@@ -71,15 +71,18 @@ export function RecentEditions({ data }: { data: EditionReport["recent"] | null 
         </span>
       </div></li>)}</ul>
     <a href="/sitemaps/recent-news.xml">בדיקת מפת החדשות הציבורית</a>
-    {data.leavingActivities.length > 0 && <details>
-      <summary>פעילויות במהדורות שיוצאות מהמפה במועד הקרוב · {data.leavingActivities.length}</summary>
+    {[
+      { label: "פעילויות במהדורות שיוצאות מהמפה במועד הקרוב", links: data.leavingActivities },
+      { label: "פעילויות במהדורות שיוצאות מהמפה במועד מאוחר יותר", links: data.laterActivities },
+    ].map(({ label, links }) => links.length > 0 && <details key={label}>
+      <summary>{label} · {links.length}</summary>
       <p>פתחו את התרגיל בשפת המהדורה כדי לבדוק אותו לפני השיתוף. הקישור יישאר זמין גם לאחר היציאה מהמפה.</p>
-      <ul>{data.leavingActivities.map(link =>
+      <ul>{links.map(link =>
         <li key={link.href}>
           <bdi lang={link.locale}>{LOCALE_NAMES[link.locale]}</bdi>{" · "}
           <a href={link.href} hrefLang={link.locale} lang={link.locale} dir="auto">{link.title}</a>
         </li>)}</ul>
-    </details>}
+    </details>)}
   </details>;
 }
 

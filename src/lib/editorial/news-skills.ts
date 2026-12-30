@@ -35,7 +35,7 @@ export const newsSkills: Skill[] = [
     },
   },
   {
-    anchors: ["planting-map", "voice-lab", "archive-lab", "library-lab"],
+    anchors: ["planting-map", "voice-lab", "archive-lab", "library-lab", "archive-evidence"],
     copy: {
       he: ["בדיקת מקורות", "בפרוטוקול נכתב שההצעה לפתוח חדר קריאה אושרה. בכותרת נכתב שהחדר כבר פתוח. איזה מסמך כדאי לבקש?", "חפשו יומן כניסות מתוארך או דיווח על יום הפתיחה. הפרוטוקול מעיד על החלטה. עד שתימצא ראיה לביצוע, כותרת מדויקת תהיה ״אושרה פתיחת חדר קריאה״."],
       en: ["Checking sources", "Meeting minutes say a proposal to open a reading room passed. A headline says the room is open. What record would you request?", "Look for a dated visitor log or an opening-day report. The minutes document a decision. Until you have evidence it happened, write “Reading room plan approved”."],
