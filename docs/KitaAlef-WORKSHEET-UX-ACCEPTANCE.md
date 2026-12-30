@@ -1,5 +1,7 @@
 # Worksheet UX and curriculum correction — integrated with latest preview implementation
 
+[December 30 · Grouped bar charts and Hebrew worksheet coverage](KitaAlef-GROUPED-BARS-2026-12-30.md) · [Live checks](../content/completion/worksheet-526d52dd-live.json)
+
 [December 30 · Grade 1 measurement and Hebrew worksheet coverage](KitaAlef-GRADE1-LENGTH-2026-12-30.md) · [Live checks](../content/completion/worksheet-7c338b06-live.json)
 
 [December 30 · Grade 3 geometry and Hebrew worksheet coverage](KitaAlef-GRADE3-PERIMETER-2026-12-30.md) · [Live checks](../content/completion/worksheet-fe9c8581-live.json)
@@ -44,7 +46,7 @@
 
 [December 27 · Preschool listening and story activities](KitaAlef-PRESCHOOL-LISTENING-2026-12-27.md) · [Live evidence](../content/completion/preschool-listening-dec27-live.json)
 
-As of December 30, all 2,520 eligible difficulty cells and 630 unique-URL unions reached ten even after excluding general preschool labels. The separate Hebrew-only review found 105 cells below ten. Thirteen worksheet links still need age review. Checks covered 6,586 static printables, seven new live previews and their protected originals on an isolated production build.
+As of December 30, all 2,520 eligible difficulty cells and 630 unique-URL unions reached ten even after excluding general preschool labels. The separate Hebrew-only review found 81 cells below ten in 21 pairs. Thirteen worksheet links still need age review. Checked 6,605 static printables, four new live previews and their protected originals on an isolated production build.
 
 This change supersedes PR #69. It preserves the newer public first-page PDF raster preview, protected originals, current content batches and existing canonical URLs.
 
