@@ -24,6 +24,7 @@ import { PixelLab } from "./PixelLab";
 import { editionRevision, modifiedDate, editionsFor, newsAuthor, newsCopy } from "@/lib/editorial/news-editions";
 import { localePath, OG_LOCALE, dirOf } from "@/lib/i18n/config";
 import { DiceLab } from "./DiceLab";
+import { GrantYears } from "./GrantYears";
 import { FollowUp } from "./FollowUp";
 import { ArchiveEvidence } from "./ArchiveEvidence";
 import { BridgeRoute } from "./BridgeRoute";
@@ -230,6 +231,7 @@ export async function Story({
             <p>{isolateMath(s.text)}</p>
           </section>
         ))}
+        {channel === "news" && slug === "hawaii-agriculture-grants" && editionsFor(original) && <GrantYears locale={t.locale} />}
         {channel === "news" && slug === "manoa-followup-student-study" && editionsFor(original) && <FollowUp locale={t.locale} />}
         {channel === "news" && slug === "colby-senate-archive" && editionsFor(original) && <ArchiveEvidence locale={t.locale} />}
         {channel === "news" && slug === "berkeley-virtual-city-route" && editionsFor(original) && <BridgeRoute locale={t.locale} />}

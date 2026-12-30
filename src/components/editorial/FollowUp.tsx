@@ -1,9 +1,8 @@
 "use client";
 
-import { useState } from "react";
+import { NumericActivity } from "./NumericActivity";
 import type { Locale } from "@/lib/i18n/config";
 import { followUpTitle } from "@/lib/editorial/news-activities";
-import styles from "./ClassroomLab.module.css";
 
 const copy = {
   he: {
@@ -49,36 +48,5 @@ const choices = [
 const key = [1, 3, 0, 2];
 
 export function FollowUp({ locale }: { locale: Locale }) {
-  const t = copy[locale];
-  const [answers, setAnswers] = useState<Record<number, string>>({});
-  const [checked, setChecked] = useState(false);
-  const correct = (id: number) => answers[id] === String(key[id]);
-  return <section id="follow-up" tabIndex={-1} className={styles.lab} aria-labelledby="follow-up-title">
-    <h2 id="follow-up-title">{followUpTitle[locale]}</h2>
-    <p>{t.intro}</p>
-    <dl className={styles.records}>{t.records.map((record, i) => <div key={i}>
-      <dt>{t.rounds[i]}</dt><dd>{record}</dd>
-    </div>)}</dl>
-    <div className={styles.evidence}>
-      {t.questions.map((question, id) => <label key={id}>
-        {question}
-        <select dir={answers[id] ? "ltr" : undefined} value={answers[id] ?? ""} onChange={event => {
-          setAnswers({...answers, [id]: event.target.value});
-          setChecked(false);
-        }}>
-          <option value="">{t.pick}</option>
-          {choices[id].map((value, i) => <option dir="ltr" value={i} key={value}>{value}</option>)}
-        </select>
-        {checked && <span>{!answers[id] ? t.missing : correct(id) ? t.right : t.retry}</span>}
-      </label>)}
-    </div>
-    <div className={styles.actions}>
-      <button type="button" onClick={() => setChecked(true)}>{t.check}</button>
-      <button type="button" onClick={() => { setAnswers({}); setChecked(false); }}>{t.reset}</button>
-    </div>
-    <div role="status" aria-atomic="true">{checked && <strong>{t.score} · <bdi dir="ltr">{t.questions.filter((_,i) => correct(i)).length} / 4</bdi></strong>}</div>
-    <details><summary>{t.key}</summary>
-      <ol>{key.map((value, i) => <li key={i}><strong dir="ltr">{choices[i][value]}</strong> · {t.reasons[i]}</li>)}</ol>
-    </details>
-  </section>;
+  return <NumericActivity anchor="follow-up" title={followUpTitle[locale]} text={copy[locale]} choices={choices} solutions={key} />;
 }

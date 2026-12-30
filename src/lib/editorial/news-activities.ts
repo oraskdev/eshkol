@@ -35,6 +35,13 @@ export const bridgeRouteTitle = {
   ru: "Карта мостов · Какой путь до библиотеки короче?",
 } satisfies Record<Locale, string>;
 
+export const grantYearsTitle = {
+  he: "תקציב שנתי · איך משווים מענקים לתקופות שונות?",
+  en: "Annual budget · How do you compare grants of different lengths?",
+  ar: "الميزانية السنوية · كيف نقارن منحًا لمدد مختلفة؟",
+  ru: "Годовой бюджет · Как сравнить гранты на разные сроки?",
+} satisfies Record<Locale, string>;
+
 export const followUpTitle = {
   he: "סקר מעקב · איך מחשבים שיעור מענה?",
   en: "Follow-up survey · How do you calculate the response rate?",
@@ -51,6 +58,7 @@ export const archiveEvidenceTitle = {
 
 // Expose a link only after matching its public story in the requested language.
 export const activities = [
+  { slug: "hawaii-agriculture-grants", anchor: "grant-years", title: grantYearsTitle },
   { slug: "manoa-followup-student-study", anchor: "follow-up", title: followUpTitle },
   { slug: "colby-senate-archive", anchor: "archive-evidence", title: archiveEvidenceTitle },
   { slug: "berkeley-virtual-city-route", anchor: "bridge-route", title: bridgeRouteTitle },

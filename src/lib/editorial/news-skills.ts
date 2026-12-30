@@ -8,7 +8,7 @@ type Skill = {
 
 export const newsSkills: Skill[] = [
   {
-    anchors: ["original-price", "grant-lab", "tour-budget", "rate-lab", "delivery-lab"],
+    anchors: ["original-price", "grant-lab", "tour-budget", "rate-lab", "delivery-lab", "grant-years"],
     copy: {
       he: ["אחוזים ותקציב", "תקציב מועדון עלה ב־25% ואז ירד ב־20%. האם נותר יותר כסף מבתחילה?", "נתחיל ב־80 שקלים. נוסיף רבע ונגיע ל־100. כעת נפחית חמישית מ־100 ונחזור ל־80. בכל שלב חישבנו אחוז מסכום אחר."],
       en: ["Percentages and budgets", "A club budget rises by 25% and then falls by 20%. Is there more money than at the start?", "Start with 80. Add a quarter to reach 100. Now take away a fifth of 100 and you are back at 80. The two percentages use different starting amounts."],
