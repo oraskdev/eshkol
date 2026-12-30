@@ -3,6 +3,13 @@ import textReview from "./text-review-paths.json";
 
 // UTC date of the most recent substantive learning resource edit, retained across builds.
 const recorded: Record<string, string> = {
+  "/worksheets/grades/1/math": "2026-12-30",
+  "/worksheets/grades/1/measurement": "2026-12-30",
+  "/learn/compare-length-paper-strip": "2026-12-30",
+  "/worksheets/length-footprints-g1": "2026-12-30",
+  "/worksheets/length-ribbons-g1": "2026-12-30",
+  "/worksheets/length-bridge-g1": "2026-12-30",
+  "/worksheets/length-train-g1": "2026-12-30",
   "/worksheets/grades/3": "2026-12-30",
   "/worksheets/grades/3/geometry": "2026-12-30",
   "/worksheets/grades/3/math": "2026-12-30",
@@ -44,7 +51,7 @@ const recorded: Record<string, string> = {
   "/learn/weekly-budget": "2026-12-29",
   "/worksheets/median-outlier": "2026-12-29",
   "/learn/median": "2026-12-29",
-  "/worksheets/grades/1": "2026-12-29",
+  "/worksheets/grades/1": "2026-12-30",
   "/worksheets/grades/1/science": "2026-12-29",
   "/worksheets/tree-two-yards-g1": "2026-12-29",
   "/worksheets/tree-same-place-g1": "2026-12-29",

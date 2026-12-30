@@ -26,7 +26,9 @@ export async function generateMetadata({ params }: Props) {
   return publicMetadata(
     path,
     `${heading} להדפסה – חינם, עם פתרונות | KitaAlef`,
-    path === "/worksheets/grades/3/geometry"
+    path === "/worksheets/grades/1/measurement"
+      ? `${sheets.length} דפי עבודה לכיתה א׳ עם פתרונות. משווים סרטים, מודדים אורך בקוביות, מתקנים רווחים וחפיפות, קוראים שעון ומכירים את לוח השנה.`
+      : path === "/worksheets/grades/3/geometry"
       ? `${sheets.length} דפי גאומטריה לכיתה ג׳ להדפסה עם פתרונות. מחשבים היקף, משלימים צלע חסרה, משווים שטחים על רשת משבצות ומזהים זוויות ישרות.`
       : path === "/worksheets/grades/9/holidays"
       ? `${sheets.length} דפי עבודה לכיתה ט׳ עם פתרונות. משווים בין ראשי השנים במשנה, מתחקים אחר שליחי החודשים ומשחזרים את מסלול המשואות לקראת החגים.`
@@ -54,6 +56,28 @@ export default async function Page({ params }: Props) {
             ולהתקדם, או לתת לכל ילד את הרמה המתאימה לו. לכל דף יש פתרונות מלאים, תצוגה מקדימה והורדה כ-PDF.
           </p>
         </header>
+        {path === "/worksheets/grades/1/measurement" && (
+          <section aria-labelledby="length-workshop">
+            <h2 id="length-workshop">איך שתי מדידות של אותו פס נותנות מספרים שונים?</h2>
+            <p>
+              ציירו פס באורך שש משבצות. הקיפו בכל פעם שתי משבצות יחד. כמה זוגות קיבלתם?
+              נסו את אותה בדיקה עם <Link href="/worksheets/length-footprints-g1">צעדי הבובות</Link>.
+              אפשר להקריא את המשימות ולענות בציור.
+            </p>
+            <p>
+              השוו בין חפצים בעזרת <Link href="/learn/compare-length-paper-strip">פס נייר מסומן</Link> או תרגלו{" "}
+              <Link href="/learn/grade-one-repeat-a-length-unit">מדידה חוזרת באותה יחידה</Link>.
+              לתרגול הזמן, ציירו מחוגים בשעה עגולה ואז חצי שעה אחר כך. בדקו מה השתנה בכל מחוג.
+            </p>
+          </section>
+        )}
+        {path === "/worksheets/grades/1/math" && (
+          <p>
+            לתרגול ספירה והשוואה עברו ל<Link href="/worksheets/grades/1/measurement">דפי מדידה וזמן לכיתה א׳</Link>.
+            בנו <Link href="/worksheets/length-train-g1">רכבת קוביות</Link> או חפשו{" "}
+            <Link href="/worksheets/length-bridge-g1">רווחים וחפיפות בשביל</Link>.
+          </p>
+        )}
         {path === "/worksheets/grades/3/geometry" && (
           <section aria-labelledby="boundary-or-area">
             <h2 id="boundary-or-area">מה סופרים על השפה ומה סופרים בפנים?</h2>
