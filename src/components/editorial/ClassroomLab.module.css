@@ -24,3 +24,5 @@
   .lab output { background: white; color: black; }
   .lab button { display: none; }
 }
+.map { display: block; width: min(100%, 25rem); margin: 1rem auto; background: white; border-radius: .75rem; }
+@media print { .map { max-width: 16rem; } }

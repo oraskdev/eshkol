@@ -1,3 +1,5 @@
+// Initialize the same async storage Next uses before loading its route matcher.
+import "next/dist/server/node-environment-baseline";
 import { it, expect } from "vitest";
 import { unstable_getResponseFromNextConfig } from "next/experimental/testing/server";
 import config from "../next.config";

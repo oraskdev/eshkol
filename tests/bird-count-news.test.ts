@@ -2,7 +2,8 @@ import { createElement } from "react";
 import { renderToStaticMarkup } from "react-dom/server";
 import { expect, it, vi } from "vitest";
 import { BirdCount } from "../src/components/editorial/BirdCount";
-import { birdCountTitle } from "../src/lib/editorial/news-activities";
+import { activities, birdCountTitle } from "../src/lib/editorial/news-activities";
+import { publicationVariants } from "../src/lib/editorial/news-editions";
 import { matchNews } from "../src/lib/editorial/news-search";
 import { recentEditions } from "../src/lib/growth/news-edition-report";
 import { LOCALES } from "../src/lib/i18n/config";
@@ -26,8 +27,12 @@ it.each(LOCALES)("shows the initial survey, solution and activity search in %s",
 });
 
 it("counts only links on reviewed editions leaving in the first expiry group", () => {
-  const later = { ...notices.find(n => n.slug === "berkeley-virtual-city-route")!,
-    channel: "news", publishedAt: now };
+  // Any previously plain edition can gain an activity in a later release.
+  const linked = new Set<string>(activities.map(a => a.slug));
+  const plain = notices.find(n => !linked.has(n.slug) &&
+    publicationVariants({ ...n, channel: "news", publishedAt: now }).length === LOCALES.length);
+  expect(plain).toBeDefined();
+  const later = { ...plain!, channel: "news", publishedAt: now };
   for (const item of recentEditions(now, [later, row]).languages) {
     expect(item).toMatchObject({ count: 2, expiring: 1, withActivity: 1, expiringWithActivity: 1 });
   }
