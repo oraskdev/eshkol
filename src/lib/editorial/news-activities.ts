@@ -35,6 +35,13 @@ export const bridgeRouteTitle = {
   ru: "Карта мостов · Какой путь до библиотеки короче?",
 } satisfies Record<Locale, string>;
 
+export const followUpTitle = {
+  he: "סקר מעקב · איך מחשבים שיעור מענה?",
+  en: "Follow-up survey · How do you calculate the response rate?",
+  ar: "استبيان المتابعة · كيف نحسب نسبة الاستجابة؟",
+  ru: "Повторный опрос · Как рассчитать долю ответивших?",
+} satisfies Record<Locale, string>;
+
 export const archiveEvidenceTitle = {
   he: "קריאת מסמכים · מה ההצבעה לא מגלה?",
   en: "Reading records · What can a vote tell us?",
@@ -44,6 +51,7 @@ export const archiveEvidenceTitle = {
 
 // Expose a link only after matching its public story in the requested language.
 export const activities = [
+  { slug: "manoa-followup-student-study", anchor: "follow-up", title: followUpTitle },
   { slug: "colby-senate-archive", anchor: "archive-evidence", title: archiveEvidenceTitle },
   { slug: "berkeley-virtual-city-route", anchor: "bridge-route", title: bridgeRouteTitle },
   { slug: "clemson-solar-commute", anchor: "solar-storage", title: solarStorageTitle },
