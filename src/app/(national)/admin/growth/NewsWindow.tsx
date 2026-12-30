@@ -71,11 +71,12 @@ export function RecentEditions({ data }: { data: EditionReport["recent"] | null 
         </span>
       </div></li>)}</ul>
     <details id="activity-candidates">
-      <summary>כתבות בארבע שפות ללא תרגול מקושר · {data.candidates.length}</summary>
+      <summary>כתבות בארבע שפות ללא תרגול מקושר · {data.candidates.length} · מתוכן יצאו ממפת החדשות בשש השעות הקרובות {data.dueSoon}</summary>
       <p>כל כתבה נספרת פעם אחת. הראשונות ברשימה יצאו ראשונות ממפת החדשות. לפני הכנת תרגול בדקו את המקור ואת התאמתו לגיל הלומדים.</p>
       <p>כתבות ללא תרגול מקושר שממתינות להשלמת מהדורות או לבדיקה חוזרת · {data.awaitingEditions}</p>
       {data.candidates.length > 0 && <ol>{data.candidates.map(item =>
         <li key={item.href}>
+          {item.withinSixHours && <strong>עד שש שעות במפת החדשות · </strong>}
           <a href={item.href} lang="he">{item.title}</a>{" · "}
           <time dir="ltr" dateTime={item.expires}>{new Date(item.expires).toLocaleString("he-IL", {
             timeZone: "Asia/Jerusalem", dateStyle: "short", timeStyle: "short",

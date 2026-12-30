@@ -113,12 +113,14 @@ export function recentEditions(now: Date, rows: (Publication & { publishedAt: Da
     title: item.title,
     href: localePath("he", "/news/" + item.slug),
     expires: new Date(item.until).toISOString(),
+    withinSixHours: item.until <= +now + 6 * 3600000,
   }));
   return {
     stories: new Set(included.map(item => item.slug)).size,
     editions: included.length,
     limited: entries.length > included.length,
     candidates,
+    dueSoon: candidates.filter(item => item.withinSixHours).length,
     awaitingEditions: withoutActivity.length - candidates.length,
     leavingActivities: links(true),
     laterActivities: links(false),
