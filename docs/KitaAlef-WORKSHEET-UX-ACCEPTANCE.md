@@ -1,5 +1,7 @@
 # Worksheet UX and curriculum correction — integrated with latest preview implementation
 
+[December 30 · Grade 1 measurement and Hebrew worksheet coverage](KitaAlef-GRADE1-LENGTH-2026-12-30.md) · [Live checks](../content/completion/worksheet-7c338b06-live.json)
+
 [December 30 · Grade 3 geometry and Hebrew worksheet coverage](KitaAlef-GRADE3-PERIMETER-2026-12-30.md) · [Live checks](../content/completion/worksheet-fe9c8581-live.json)
 
 [December 30 · Grade 9 holidays and Hebrew worksheet coverage](KitaAlef-GRADE9-FESTIVALS-2026-12-30.md) · [Live checks](../content/completion/worksheet-bde1b145-live.json)
