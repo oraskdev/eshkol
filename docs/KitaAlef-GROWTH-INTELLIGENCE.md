@@ -1,5 +1,7 @@
 # KitaAlef Growth Intelligence — implementation and acceptance
 
+[December 30 · Bridge routes and grade collection receipts](KitaAlef-BRIDGE-ROUTE-2026-12-30.md) · [Live checks](../content/completion/bridge-route-dec30-live.json)
+
 [December 30 · Solar storage and grade collection submissions](KitaAlef-SOLAR-STORAGE-2026-12-30.md) · [Live checks](../content/completion/solar-storage-dec30-live.json)
 
 [December 30 · Forecasting cafeteria demand in four languages](KitaAlef-MEAL-FORECAST-2026-12-30.md) · [Live checks](../content/completion/meal-forecast-dec30-live.json)

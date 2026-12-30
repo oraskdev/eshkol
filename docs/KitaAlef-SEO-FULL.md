@@ -1,5 +1,7 @@
 # KitaAlef · Production, content and SEO acceptance
 
+[December 30 · Bridge routes and grade collection receipts](KitaAlef-BRIDGE-ROUTE-2026-12-30.md) · [Live checks](../content/completion/bridge-route-dec30-live.json)
+
 [December 30 · Grouped bar charts and Hebrew worksheet coverage](KitaAlef-GROUPED-BARS-2026-12-30.md) · [Live checks](../content/completion/worksheet-526d52dd-live.json)
 
 [December 30 · Solar storage and grade collection submissions](KitaAlef-SOLAR-STORAGE-2026-12-30.md) · [Live checks](../content/completion/solar-storage-dec30-live.json)
