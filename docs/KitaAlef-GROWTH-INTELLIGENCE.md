@@ -1,5 +1,7 @@
 # KitaAlef Growth Intelligence — implementation and acceptance
 
+[December 30 · Comparing bird counts in four languages](KitaAlef-BIRD-COUNT-2026-12-30.md) · [Live checks](../content/completion/bird-count-dec30-live.json)
+
 [December 30 · Ten education reports and the rolling news window](KitaAlef-NEWS-2026-12-30.md) · [Live checks](../content/completion/news-dec30-live.json)
 
 [December 29 · Grade 1 science and Hebrew worksheet coverage](KitaAlef-TREE-DIARY-2026-12-29.md) · [Live checks](../content/completion/tree-diary-dec29-live.json)
