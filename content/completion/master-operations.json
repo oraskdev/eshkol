@@ -1,7 +1,7 @@
 {
   "specification": "Master Completion, Growth Intelligence & Autonomous Operations, sections 1–26",
-  "verifiedAt": "2026-12-30T19:00:36.213Z",
-  "verifiedRelease": "7df21a4ee4e3439ebc637e11fca5b94f2b44998c",
+  "verifiedAt": "2026-12-30T20:35:14+00:00",
+  "verifiedRelease": "fd4e0cd385241d197e91c46c14b9365536f4774a",
   "worksheetsAutomation": "Automation_e58f29f628588191a7618304ed85e1d5",
   "growthAutomation": "Automation_129a876ce01081918ed3114a92204970",
   "terms": "Coverage pairs without age-matched primary evidence are tracked separately. Public URLs, distinct worked prompts, explanation sections, computer capabilities and provider index membership are different measurements.",
@@ -186,9 +186,9 @@
       "qualityVerification": "All 2,520 eligible difficulty cells and 630 URL unions reached ten. The 2,141 curriculum review pairs remain separate.",
       "dependencies": "age-matched-source-v1 production API",
       "status": "met",
-      "productionEvidence": "content/completion/worksheet-6f425e9a-live.json",
+      "productionEvidence": "content/completion/worksheet-fd4e0cd3-live.json",
       "nextAction": "Recheck on release or eligibility changes. Keep unsupported pairs separate pending age-matched sources. Preserve PR 724.",
-      "lastCheckedAt": "2026-12-30T17:28:23+00:00",
+      "lastCheckedAt": "2026-12-30T20:35:14+00:00",
       "inventoryEvidence": "content/completion/worksheet-eligible-status.json",
       "preschoolAudit": {
         "thresholdChanges": [],
@@ -209,12 +209,12 @@
       "target": "Every printable receives a usable preview, tasks and verified solutions",
       "verifiedProductionCount": null,
       "remaining": "Open until item-level acceptance",
-      "qualityVerification": "Study skills in grades 7–9 increased from six Hebrew worksheets to ten per level. Verified 16 tasks on retrieval and review.",
+      "qualityVerification": "Study skills in grades 10–12 increased from four Hebrew worksheets to ten per level. Verified 24 tasks on forecasting, explanations, priorities, transfer, comparison and counterexamples.",
       "dependencies": "Protected QA sessions and print receipts",
       "status": "in_progress",
-      "productionEvidence": "content/completion/worksheet-6f425e9a-live.json",
+      "productionEvidence": "content/completion/worksheet-fd4e0cd3-live.json",
       "nextAction": "Thirteen worksheet links still need age review. Six have no grade overlap. Keep Hebrew-specific gaps separate from the eligibility floor.",
-      "lastCheckedAt": "2026-12-30T17:28:23+00:00"
+      "lastCheckedAt": "2026-12-30T20:35:14+00:00"
     },
     {
       "section": "12",
@@ -222,12 +222,12 @@
       "target": "Mark, domain, QR and legibility across every export type",
       "verifiedProductionCount": null,
       "remaining": "Open until item-level acceptance",
-      "qualityVerification": "All 6,609 static papers checked for page count, preview and QR. Verified all four new papers and solution texts against the protected originals on an isolated build.",
+      "qualityVerification": "All 6,615 static papers checked for page count, preview and QR. Verified all six new papers and solution texts against the protected originals on an isolated build.",
       "dependencies": "Per-file PDF and decoded QR evidence",
       "status": "in_progress",
-      "productionEvidence": "content/completion/worksheet-6f425e9a-live.json",
+      "productionEvidence": "content/completion/worksheet-fd4e0cd3-live.json",
       "nextAction": "Complete remaining signed export and assistive technology checks. Physical printing unverified.",
-      "lastCheckedAt": "2026-12-30T17:28:23+00:00"
+      "lastCheckedAt": "2026-12-30T20:35:14+00:00"
     },
     {
       "section": "13",
@@ -300,12 +300,12 @@
       "target": "824 research groups, 4739 phrases and ongoing canonical discovery",
       "verifiedProductionCount": null,
       "remaining": "Open until item-level acceptance",
-      "qualityVerification": "IndexNow responses for four revised articles and four catalogs are recorded for 7df21a4e. Keep 2,535 active paths and 253 additional URLs pending individual inspection.",
+      "qualityVerification": "Updated discovery and verified 2,548 active paths and 253 additional URLs in public sitemaps. Individual indexing unresolved.",
       "dependencies": "Crawl, keyword review, authorized providers",
       "status": "in_progress",
-      "productionEvidence": "content/completion/follow-up-dec30-live.json",
-      "nextAction": "Carry 2,535 active paths and 253 other unresolved URLs through existing inspection quotas. Include the eleven grades 7–9 study skills paths.",
-      "lastCheckedAt": "2026-12-30T19:00:10+00:00",
+      "productionEvidence": "content/completion/worksheet-fd4e0cd3-live.json",
+      "nextAction": "Carry 2,548 active paths and 253 other unresolved URLs through existing inspection quotas. Include the thirteen grades 10–12 study skills paths.",
+      "lastCheckedAt": "2026-12-30T20:35:14+00:00",
       "lessonNavigationEvidence": "content/completion/sorting-links-live.json",
       "lessonNavigationCheck": "Matched by age, subject and language. Verified canonical links on ten live pages. Ranking and traffic outcomes remain unconfirmed.",
       "lastLessonCheck": "2026-12-12T14:28:51.605237+00:00",
@@ -321,12 +321,12 @@
       "target": 14,
       "verifiedProductionCount": 15,
       "remaining": "Search provider inspection receipts for individual URLs and review of remaining static revision dates.",
-      "qualityVerification": "Verified 13,216 distinct canonical URLs and 15 sitemap children. Four articles and four catalogs share the reviewed revision date.",
+      "qualityVerification": "Verified all 15 sitemap children, including News. Confirmed December 30 lastmod for six papers, six catalog pages and one lesson (UTC).",
       "dependencies": "Root index and both provider properties",
       "status": "in_progress",
-      "productionEvidence": "content/completion/follow-up-dec30-live.json",
+      "productionEvidence": "content/completion/worksheet-fd4e0cd3-live.json",
       "nextAction": "Attach verified modification metadata to changed static lessons and confirm provider read evidence when authorized.",
-      "lastCheckedAt": "2026-12-30T19:00:10+00:00",
+      "lastCheckedAt": "2026-12-30T20:35:14+00:00",
       "indexingHistoryEvidence": "content/completion/decimal-grids-live.json",
       "indexingHistoryVerification": "Stored Google snapshots separate indexed, inspected and unchecked URLs. Verified missing dates, empty history, stale totals, zero and unknown counts on an isolated database. Live privileged verification remains pending.",
       "inspectionSectionsEvidence": "content/completion/place-value-live.json",
@@ -347,12 +347,12 @@
       "target": "Public centres, resource screens and both admin experiences",
       "verifiedProductionCount": null,
       "remaining": "Open until item-level acceptance",
-      "qualityVerification": "Verified 44 news paths at five widths, 88 main region accessibility checks and 40 A4 prints. Checked keyboard scoring, reset and disclosure in four languages.",
+      "qualityVerification": "Tested grades 10–12 study skills discovery, six worksheets and linked pages from 320 to 1440 px. Checked keyboard behavior and Chromium installation.",
       "dependencies": "Public approval criteria, authenticated screenshots",
       "status": "in_progress",
-      "productionEvidence": "content/completion/follow-up-dec30-live.json",
+      "productionEvidence": "content/completion/worksheet-fd4e0cd3-live.json",
       "nextAction": "Continue production screenshots and visual comparison on five viewport widths.",
-      "lastCheckedAt": "2026-12-30T19:00:10+00:00",
+      "lastCheckedAt": "2026-12-30T20:35:14+00:00",
       "calendarRangeEvidence": "content/completion/calendar-ranges-live.json",
       "calendarRangeVerification": "Private role tests verified ordered review links for ended schedules. New public date windows, calendar sitemap and print verified live. Live national session still unverified."
     },
@@ -445,9 +445,9 @@
       "nextAction": "Verify all routes and exports under guest, classroom admin and super-admin roles.",
       "lastCheckedAt": "2026-12-30T19:00:10+00:00",
       "worksheetChecks": {
-        "checkedAt": "2026-12-30T17:28:23+00:00",
-        "receipt": "content/completion/worksheet-6f425e9a-live.json",
-        "scope": "Ten production guest denials. Isolated owner and cross-account download tests. No production account used."
+        "checkedAt": "2026-12-30T20:35:14+00:00",
+        "receipt": "content/completion/worksheet-fd4e0cd3-live.json",
+        "scope": "Fourteen production guest denials. Isolated owner and cross-account download tests. No production account used."
       }
     },
     {
@@ -471,9 +471,9 @@
       "geometryPracticeEvidence": "content/completion/ga4-days-geometry-live.json",
       "geometryPracticeChecks": "Checked signed lesson prints, guest gates, offline fallback, reconnection and exercise controls at five widths. National and classroom roles used local fixtures.",
       "worksheetChecks": {
-        "checkedAt": "2026-12-30T17:28:23+00:00",
-        "receipt": "content/completion/worksheet-6f425e9a-live.json",
-        "scope": "Ten production guest denials. Isolated owner and cross-account download tests. No production account used."
+        "checkedAt": "2026-12-30T20:35:14+00:00",
+        "receipt": "content/completion/worksheet-fd4e0cd3-live.json",
+        "scope": "Fourteen production guest denials. Isolated owner and cross-account download tests. No production account used."
       }
     },
     {
@@ -485,9 +485,9 @@
       "qualityVerification": "Thirteen worksheet links still need age review. Six have no grade overlap. Keep Hebrew-specific gaps separate from the eligibility floor.",
       "dependencies": "Verified schedules and durable repository state",
       "status": "in_progress",
-      "productionEvidence": "content/completion/worksheet-6f425e9a-live.json",
+      "productionEvidence": "content/completion/worksheet-fd4e0cd3-live.json",
       "nextAction": "Continue live product work until remaining targets and quality criteria pass.",
-      "lastCheckedAt": "2026-12-30T17:28:23+00:00"
+      "lastCheckedAt": "2026-12-30T20:35:14+00:00"
     },
     {
       "section": "27",
@@ -517,26 +517,26 @@
     },
     "lessons": {
       "target": 2000,
-      "verifiedProductionCount": 2129,
+      "verifiedProductionCount": 2130,
       "remaining": 0,
-      "qualityVerification": "Production acceptance count on 6f425e9a was 2,129. Includes the new recall and review lesson.",
+      "qualityVerification": "Production acceptance count on fd4e0cd3 was 2,130. Read from the public progress endpoint after publication.",
       "dependencies": "Verified educational resources",
       "status": "met",
-      "productionEvidence": "content/completion/worksheet-6f425e9a-live.json",
+      "productionEvidence": "content/completion/worksheet-fd4e0cd3-live.json",
       "nextAction": "Verify current production and complete remaining educational scope",
-      "lastCheckedAt": "2026-12-30T17:28:23+00:00"
+      "lastCheckedAt": "2026-12-30T20:35:14+00:00"
     },
     "worksheets": {
       "target": 5000,
-      "verifiedProductionCount": 7111,
+      "verifiedProductionCount": 7117,
       "remaining": 0,
-      "qualityVerification": "7,111 standalone worksheets matched the sitemap. Study skills in grades 7–9 increased from six Hebrew worksheets to ten per level. Verified 16 tasks on retrieval and review. Thirteen worksheet links still need age review. Six have no grade overlap. Keep Hebrew-specific gaps separate from the eligibility floor.",
+      "qualityVerification": "7,117 standalone worksheets matched the sitemap. Study skills in grades 10–12 increased from four Hebrew worksheets to ten per level. Verified 24 tasks on forecasting, explanations, priorities, transfer, comparison and counterexamples. Thirteen worksheet links still need age review. Six have no grade overlap. Keep Hebrew-specific gaps separate from the eligibility floor.",
       "dependencies": "Verified educational resources",
       "status": "met",
-      "productionEvidence": "content/completion/worksheet-6f425e9a-live.json",
+      "productionEvidence": "content/completion/worksheet-fd4e0cd3-live.json",
       "nextAction": "Verify current production and complete remaining educational scope",
-      "lastCheckedAt": "2026-12-30T17:28:23+00:00",
-      "languageReview": "Separate from official coverage. 69 cells across 18 pairs have fewer than ten distinct Hebrew-instruction worksheets. Including the same-grade lesson requirement gives 73 cells across 19 pairs."
+      "lastCheckedAt": "2026-12-30T20:35:14+00:00",
+      "languageReview": "Separate from official coverage. 57 cells across 15 pairs have fewer than ten distinct Hebrew-instruction worksheets. Including the same-grade lesson requirement gives 61 cells across 16 pairs."
     },
     "toolsAndGames": {
       "target": 300,
@@ -595,14 +595,14 @@
     },
     "publicPagesExcludingNews": {
       "target": 9600,
-      "verifiedProductionCount": 12135,
+      "verifiedProductionCount": 12142,
       "remaining": 0,
-      "qualityVerification": "Production acceptance count on 6f425e9a was 12,135. Excluded search results and level filters.",
+      "qualityVerification": "Production acceptance count on fd4e0cd3 was 12,142. Read from the public progress endpoint after publication.",
       "dependencies": "Verified educational resources",
       "status": "met",
-      "productionEvidence": "content/completion/worksheet-6f425e9a-live.json",
+      "productionEvidence": "content/completion/worksheet-fd4e0cd3-live.json",
       "nextAction": "Verify current production and complete remaining educational scope",
-      "lastCheckedAt": "2026-12-30T17:28:23+00:00"
+      "lastCheckedAt": "2026-12-30T20:35:14+00:00"
     },
     "reviewedIntents": {
       "target": 824,
@@ -630,23 +630,23 @@
       "target": 50000,
       "verifiedProductionCount": 53539,
       "remaining": 0,
-      "qualityVerification": "Production acceptance count on 6f425e9a was 53,539. Worksheet stages were not added to the count manually.",
+      "qualityVerification": "Production acceptance count on fd4e0cd3 was 53,539. Read from the public progress endpoint after publication.",
       "dependencies": "Verified educational resources",
       "status": "met",
-      "productionEvidence": "content/completion/worksheet-6f425e9a-live.json",
+      "productionEvidence": "content/completion/worksheet-fd4e0cd3-live.json",
       "nextAction": "Sample age fit, clarity and mathematical variety in each skill. Preserve the independent solver and repeat delivery checks on revision.",
-      "lastCheckedAt": "2026-12-30T17:28:23+00:00"
+      "lastCheckedAt": "2026-12-30T20:35:14+00:00"
     },
     "detailedExplanations": {
       "target": 1000,
       "verifiedProductionCount": 1034,
       "remaining": 0,
-      "qualityVerification": "Production acceptance count on 6f425e9a was 1,034. No extra credit for worksheet answers.",
+      "qualityVerification": "Production acceptance count on fd4e0cd3 was 1,034. Read from the public progress endpoint after publication.",
       "dependencies": "Verified educational resources",
       "status": "complete",
-      "productionEvidence": "content/completion/worksheet-6f425e9a-live.json",
+      "productionEvidence": "content/completion/worksheet-fd4e0cd3-live.json",
       "nextAction": "Verify current production and complete remaining educational scope",
-      "lastCheckedAt": "2026-12-30T17:28:23+00:00"
+      "lastCheckedAt": "2026-12-30T20:35:14+00:00"
     },
     "calendarAndInstitutionPages": {
       "target": 300,
@@ -660,7 +660,7 @@
       "lastCheckedAt": "2026-12-29T22:06:32+00:00"
     }
   },
-  "deployment": "dep-dcqkhf3ncjis739iie1g",
+  "deployment": "dep-dcqlt3mk1f9s73955jkg",
   "automationReceipts": [
     {
       "id": "Automation_e58f29f628588191a7618304ed85e1d5",
@@ -4186,26 +4186,31 @@
     "pendingInspectionFile": "content/completion/credential-lab-dec27-live.json#activeInspectionPaths"
   },
   "worksheetReleaseRecheck": {
-    "checkedAt": "2026-12-30T17:28:23+00:00",
-    "release": "6f425e9ab424087f269ba46d26f71b48d498da09",
-    "report": "docs/KitaAlef-STUDY-SKILLS-2026-12-30.md",
-    "evidence": "content/completion/worksheet-6f425e9a-live.json",
+    "checkedAt": "2026-12-30T20:35:14+00:00",
+    "release": "fd4e0cd385241d197e91c46c14b9365536f4774a",
+    "report": "docs/KitaAlef-SENIOR-STUDY-2026-12-30.md",
+    "evidence": "content/completion/worksheet-fd4e0cd3-live.json",
     "eligibleCells": 2520,
     "belowMinimum": 0,
     "verifiedUnions": 630,
     "reviewOnlyCount": 2141,
-    "pendingInspectionFile": "content/completion/worksheet-6f425e9a-live.json#activeInspectionPaths",
-    "pendingCount": 2535,
+    "pendingInspectionFile": "content/completion/worksheet-fd4e0cd3-live.json#activeInspectionPaths",
+    "pendingCount": 2548,
     "pendingPullRequest": 724,
-    "cellsAtMinimum": 1088,
-    "unionsAtMinimum": 125,
+    "cellsAtMinimum": 1076,
+    "unionsAtMinimum": 122,
     "lessonReviewCount": 13,
     "additionalURLsWithoutVerdicts": 253,
-    "hebrewOnlyBelowTen": 69,
-    "hebrewOnlyPairsBelowTen": 18,
-    "hebrewSameGradeLessonBelowTen": 73,
-    "hebrewSameGradeLessonPairsBelowTen": 19,
-    "languageEvidence": "content/completion/worksheet-6f425e9a-live.json#languageAudit"
+    "hebrewOnlyBelowTen": 57,
+    "hebrewOnlyPairsBelowTen": 15,
+    "hebrewSameGradeLessonBelowTen": 61,
+    "hebrewSameGradeLessonPairsBelowTen": 16,
+    "languageEvidence": "content/completion/worksheet-fd4e0cd3-live.json#languageAudit",
+    "searchReceipts": "content/completion/worksheet-fd4e0cd3-live.json#providerReceipts",
+    "indexNowGradePaths": 6,
+    "indexNowBatchStatus": 200,
+    "indexNowSubmitted": 13,
+    "googleInspection": "Pre-release only. Individual results for the 13 changed paths remain unresolved."
   },
   "studyWindowVerification": {
     "verifiedAt": "2026-12-27T17:13:03.471309+00:00",
