@@ -11,6 +11,21 @@ export const generateStaticParams = () =>
 export const dynamicParams = false;
 
 const studyChallenges: Record<string, { question: string; hint: string; solution: string }> = {
+  "4": {
+    question: "איך שואלים על מקום בלי לגלות אותו בשאלה?",
+    hint: "בכיתה שלנו מניחים עבודות גמורות במגש הכחול. מה אפשר לשאול במקום ״האם שמים עבודות במגש הכחול?״",
+    solution: "לאן מעבירים עבודה גמורה ומה צבע הכלי? הפכו את הכרטיסייה ובדקו אם זכרתם גם את המגש וגם את הצבע הכחול.",
+  },
+  "5": {
+    question: "כמה תשובות זכרנו בלי עזרה?",
+    hint: "פתרתם נכון תשע כרטיסיות. בשלוש מהן ביקשתם רמז. כמה הצלחתם לפתור בלי רמז, ואילו כדאי לבדוק שוב?",
+    solution: "שש כרטיסיות נפתרו בלי רמז. נבדוק שוב את השלוש שבהן קיבלנו עזרה וננסה לענות לפני שנקבל רמז.",
+  },
+  "6": {
+    question: "איך בודקים אם הסבר מלא גם כשהמילים שונות?",
+    hint: "במפתח כתוב שסוגרים את הקופסה כדי שהחלקים לא יתפזרו. עניתם ״שמים את המכסה כדי שכל החלקים יישארו בפנים״. מה נשווה?",
+    solution: "נבדוק את הפעולה ואת המטרה. המכסה סוגר את הקופסה והשארת החלקים בפנים מונעת פיזור. שני הרעיונות נשמרו.",
+  },
   "10": {
     question: "איך מזהים פער בין תחושת שליטה לתוצאה?",
     hint: "ציפיתם להצליח בשבע שאלות מתוך שמונה. בשש עניתם נכון, אבל בשתיים מהן רק אחרי רמז. בכמה שאלות טעיתם בתחזית אם היעד היה מענה עצמאי?",
@@ -77,7 +92,9 @@ export async function generateMetadata({ params }: Props) {
   return publicMetadata(
     path,
     `${heading} להדפסה – חינם, עם פתרונות | KitaAlef`,
-    subject.slug === "study-skills" && Number(grade.slug) >= 10
+    subject.slug === "study-skills" && Number(grade.slug) <= 6
+      ? `${sheets.length} ${heading} עם פתרונות. ${studyChallenges[grade.slug].question} מכינים כרטיסיות חזרה ומתרגלים בדיקה עצמית בלי רמז.`
+      : subject.slug === "study-skills" && Number(grade.slug) >= 10
       ? `${sheets.length} ${heading} עם פתרונות. ${studyChallenges[grade.slug].question} מתרגלים הערכה עצמית ובחירת נושאים לחזרה לפני מבחן.`
       : subject.slug === "study-skills"
       ? `${sheets.length} ${heading} עם פתרונות. ${studyChallenges[grade.slug].question} מתרגלים שליפה מהזיכרון, תכנון חזרות וניתוח טעויות.`
@@ -120,7 +137,10 @@ export default async function Page({ params }: Props) {
             <h2 id="study-workshop">{study.question}</h2>
             <p>{study.hint}</p>
             <details><summary>בדקו את הפתרון</summary><p>{study.solution}</p></details>
-            {Number(grade.slug) >= 10 ? <p>
+            {Number(grade.slug) <= 6 ? <p>
+              התחילו בשיעור <Link href="/learn/make-revision-cards">איך מכינים כרטיסיות חזרה ובודקים מה זוכרים לבד?</Link>{" "}
+              תרגלו ניסוח שאלות או השוו בין שני ניסיונות כדי לבחור כרטיסיות לחזרה.
+            </p> : Number(grade.slug) >= 10 ? <p>
               התחילו בשיעור <Link href="/learn/evidence-for-revision">איך יודעים על מה לחזור לפני מבחן בתיכון?</Link>{" "}
               נסו את המחוון לבדיקת הסבר או חשבו כיצד לחלק את זמן החזרה לפי שיעור הטעויות.
             </p> : <p>
