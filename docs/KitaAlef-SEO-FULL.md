@@ -1,5 +1,7 @@
 # KitaAlef · Production, content and SEO acceptance
 
+[December 30 · Forecasting cafeteria demand in four languages](KitaAlef-MEAL-FORECAST-2026-12-30.md) · [Live checks](../content/completion/meal-forecast-dec30-live.json)
+
 [December 30 · Grade 3 geometry and Hebrew worksheet coverage](KitaAlef-GRADE3-PERIMETER-2026-12-30.md) · [Live checks](../content/completion/worksheet-fe9c8581-live.json)
 
 [December 30 · Comparing bird counts in four languages](KitaAlef-BIRD-COUNT-2026-12-30.md) · [Live checks](../content/completion/bird-count-dec30-live.json)

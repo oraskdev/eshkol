@@ -1,5 +1,7 @@
 # KitaAlef Growth Intelligence — implementation and acceptance
 
+[December 30 · Forecasting cafeteria demand in four languages](KitaAlef-MEAL-FORECAST-2026-12-30.md) · [Live checks](../content/completion/meal-forecast-dec30-live.json)
+
 [December 30 · Comparing bird counts in four languages](KitaAlef-BIRD-COUNT-2026-12-30.md) · [Live checks](../content/completion/bird-count-dec30-live.json)
 
 [December 30 · Ten education reports and the rolling news window](KitaAlef-NEWS-2026-12-30.md) · [Live checks](../content/completion/news-dec30-live.json)
