@@ -1,5 +1,7 @@
 # KitaAlef · Production, content and SEO acceptance
 
+[December 30 · Grouped bar charts and Hebrew worksheet coverage](KitaAlef-GROUPED-BARS-2026-12-30.md) · [Live checks](../content/completion/worksheet-526d52dd-live.json)
+
 [December 30 · Solar storage and grade collection submissions](KitaAlef-SOLAR-STORAGE-2026-12-30.md) · [Live checks](../content/completion/solar-storage-dec30-live.json)
 
 [December 30 · Grade 1 measurement and Hebrew worksheet coverage](KitaAlef-GRADE1-LENGTH-2026-12-30.md) · [Live checks](../content/completion/worksheet-7c338b06-live.json)
