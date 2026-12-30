@@ -55,7 +55,7 @@ it("recomputes forecast errors, revision thresholds, costs and eligibility", () 
   const rates = [3/12,2/4,4/10];
   const minutes = rates.map(r=>r>=0.4?20:10);
   const revised = minutes[0]+(1/4>=0.4?20:10)+minutes[2];
-  expect(nums("priority")).toEqual([rates.map(r=>r*100),[4],[...minutes,minutes.reduce((a,b)=>a+b)],[revised,50-revised]]);
+  expect(nums("priority")).toEqual([rates.map(r=>r*100),[4],[...minutes,minutes.reduce<number>((a,b)=>a+b, 0)],[revised,50-revised]]);
   expect(nums("transfer")).toEqual([[5*4,30,30+5*4],[24+6*8],[(90-24)/6,90-24,24,90],[12,5,12+7*5,7]]);
   expect(nums("comparison")).toEqual([[30,9,15,7,9-7],[],[40/2],[]]);
   const result = (deadline:number) => [[3,1],[4,2],[5,3],[6,3]].map(([day,n])=>day<=deadline && n>=2);
