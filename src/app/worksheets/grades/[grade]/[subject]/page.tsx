@@ -26,7 +26,9 @@ export async function generateMetadata({ params }: Props) {
   return publicMetadata(
     path,
     `${heading} להדפסה – חינם, עם פתרונות | KitaAlef`,
-    path === "/worksheets/grades/1/science"
+    path === "/worksheets/grades/9/holidays"
+      ? `${sheets.length} דפי עבודה לכיתה ט׳ עם פתרונות. משווים בין ראשי השנים במשנה, מתחקים אחר שליחי החודשים ומשחזרים את מסלול המשואות לקראת החגים.`
+      : path === "/worksheets/grades/1/science"
       ? `${sheets.length} ${heading} להדפסה. חוקרים שורשים, ממיינים עלים ומשווים עצים בעונות השנה. ארבע רמות בכל דף, עם תצוגה מקדימה ופתרונות להורים ולמורים.`
       : `${sheets.length} ${heading} להדפסה. כל דף בארבע רמות קושי, מבסיסי ועד העמקה, עם פתרונות מלאים להורה ולמורה. חינם, מוכן ל-PDF.`,
   );
@@ -62,6 +64,20 @@ export default async function Page({ params }: Props) {
               לתרגול בבית בחרו עץ שרואים מהחלון. ציירו אותו היום, כתבו תאריך וחזרו לאותו חלון בעונה אחרת.
               לסיום בדקו <Link href="/learn/plant-roots-hold-and-drink">מה עושים השורשים מתחת לאדמה</Link>.
               אפשר להקריא את ההוראות ולתת לילדים לענות בציור או בעל פה.
+            </p>
+          </section>
+        )}
+        {path === "/worksheets/grades/9/holidays" && (
+          <section aria-labelledby="festival-choices">
+            <h2 id="festival-choices">מתי מתחילה השנה ואיך יודעים שהגיע החג?</h2>
+            <p>
+              התחילו ב<Link href="/learn/tu-bishvat-mishnah-new-year-trees">ארבעה ראשי שנים במשנה</Link> ובדקו
+              למה צריך יותר מתאריך אחד. בשלושת הדפים על ט״ו בשבט תוכלו להבחין בין תאריך לאילן למנהג הנטיעות.
+            </p>
+            <p>
+              המשיכו ל<Link href="/learn/festival-month-messengers">שליחים ומשואות</Link>. בחרו בדף המסלול
+              לעבודה בזוגות, ביומן האיתות לבדיקת זמני תגובה או בלוח ניסן כדי לגלות מה קורה כששני כפרים
+              מתחילים לספור בימים שונים. לסיום כתבו מסקנה אחת שהמשנה תומכת בה ושאלה שנותרה פתוחה.
             </p>
           </section>
         )}

@@ -137,7 +137,8 @@ export function publicMetadata(
 
 // The browser's static catalogue can predate a grade hub enabled by published worksheets.
 const gradeSubjectRoutes = new Set(GRADE_PAGES.flatMap(grade =>
-  GRADE_SUBJECTS.map(subject => gradePath(grade) + "/" + subject.slug)
+  GRADE_SUBJECTS.filter(s => !("grades" in s) || s.grades.some(id => id === grade.slug))
+    .map(subject => gradePath(grade) + "/" + subject.slug)
 ));
 
 export function publicBrowsingPath(path: string) {
