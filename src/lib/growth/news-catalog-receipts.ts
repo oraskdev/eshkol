@@ -2,6 +2,7 @@ import { createHash } from "node:crypto";
 import { activities } from "../editorial/news-activities";
 import { editionRevision } from "../editorial/news-editions";
 import { LOCALES, localePath } from "../i18n/config";
+import { GRADE_PAGES, GRADE_SUBJECTS, gradePath } from "../learning/grade-pages";
 import { measurementRevisions } from "../learning/measurement-revisions";
 import { SITE } from "../public-site";
 
@@ -26,6 +27,23 @@ export const newsCatalogs = LOCALES.map(locale => {
   const date = measurementRevisions[path];
   const links = activities.map(({slug, anchor, title}) => [slug, anchor, title[locale]]);
   return { locale, path, date, marker: date ? revisionMarker(path, date, links) : null };
+});
+
+// Start with the five previously published collections revised on rollout day.
+// The three first publications on that date were already sent by URL.
+const rollout = "2026-12-30";
+const revisedAtRollout = new Set(["/1", "/1/math", "/3", "/3/math", "/9"]
+  .map(suffix => "/worksheets/grades" + suffix));
+export const gradeCollections = GRADE_PAGES.flatMap(grade => {
+  const base = gradePath(grade);
+  const pages = [{ path: base, label: `דפי עבודה ${grade.name}` },
+    ...GRADE_SUBJECTS.filter(s => !("grades" in s) || s.grades.some(g => g === grade.slug))
+      .map(s => ({ path: base + "/" + s.slug, label: `דפי עבודה ${s.phrase(grade.band)} ${grade.name}` }))];
+  return pages.flatMap(({ path, label }) => {
+    const date = measurementRevisions[path];
+    if (!date || date < rollout || (date === rollout && !revisedAtRollout.has(path))) return [];
+    return [{ path, label, date, marker: revisionMarker(path, date, []) }];
+  });
 });
 
 // Retain the URL and revision markers for old workers. The extra r: entry
@@ -55,6 +73,10 @@ export function newsReceipts(reason: string | null) {
   const sent = new Set(items);
   const ack = (marker: string | null) => marker && sent.has(marker) ? receipts.get(marker) ?? null : null;
   return {
+    grades: gradeCollections.map(({marker, ...row}) => {
+      const result = ack(marker);
+      return { ...row, ack: result && Date.parse(result.time) >= Date.parse(row.date) ? result : null };
+    }),
     catalogs: newsCatalogs.map(({marker, ...row}) => ({ ...row, ack: ack(marker) })),
     activities: activityEditions.map(({marker, ...row}) => ({ ...row, ack: ack(marker) })),
   };
