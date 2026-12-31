@@ -7,7 +7,19 @@ import { englishExplanations } from "../src/lib/learning/english-explanations";
 import { explanations } from "../src/lib/learning/explanations";
 import { measurementRevisions } from "../src/lib/learning/measurement-revisions";
 
+const workshopAnswers = {
+  "english-workshop-lost": "E",
+  "english-workshop-people": "Tom",
+  "english-workshop-place": "box",
+  "english-workshop-contrast": "blue",
+  "english-workshop-choice": "Drama",
+  "english-workshop-missing": "What time do we meet?",
+  "english-workshop-time": "three",
+  "english-workshop-evidence": "The grass is wet.",
+};
+
 const answers = {
+  ...workshopAnswers,
   "english-phrasal-verb-particle": "Please pick it up.",
   "english-subject-object-questions": "Who did Rami thank?",
   "english-past-continuous-interrupted": "Maya was drawing when the phone rang.",
@@ -20,7 +32,7 @@ const answers = {
 
 it.each(Object.entries(answers))("keeps %s age-matched with a separate answer and readable English", (slug, answer) => {
   const lesson = allResources().find(item => item.slug === slug);
-  expect(lesson).toMatchObject({ band: "ז׳–ט׳", subject: "אנגלית" });
+  expect(lesson).toMatchObject({ band: Object.hasOwn(workshopAnswers, slug) ? "ד׳–ו׳" : "ז׳–ט׳", subject: "אנגלית" });
   expect(lesson?.lang ?? "he").toBe("he");
   const example = englishExplanations[slug];
   expect(explanations[slug]).toBe(example);
@@ -43,4 +55,15 @@ it("gives each English lesson an independent problem and transfer question", () 
   const items = Object.values(englishExplanations);
   const tasks = items.flatMap(item => [item.problem, item.check]);
   expect(new Set(tasks).size).toBe(tasks.length);
+});
+
+it.each(Object.keys(workshopAnswers))("links %s to a different reciprocal reading task in grades 4–6", slug => {
+  const example = englishExplanations[slug];
+  const next = example.companion!;
+  expect(next.slug).not.toBe(slug);
+  expect(Object.hasOwn(workshopAnswers, next.slug)).toBe(true);
+  expect(englishExplanations[next.slug].companion?.slug).toBe(slug);
+  const html = renderToStaticMarkup(createElement(EnglishExample, { example }));
+  expect(html).toContain('href="/learn/' + next.slug + '#worked-explanation"');
+  expect(html).toContain(next.label);
 });
