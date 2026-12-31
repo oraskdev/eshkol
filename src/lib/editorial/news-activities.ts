@@ -35,6 +35,13 @@ export const bridgeRouteTitle = {
   ru: "Карта мостов · Какой путь до библиотеки короче?",
 } satisfies Record<Locale, string>;
 
+export const mapLayersTitle = {
+  he: "השוואת מפות · איפה סומנו עצים לאורך השנים?",
+  en: "Comparing maps · Which plots had trees over the years?",
+  ar: "مقارنة الخرائط · أين رُصدت الأشجار على مر السنين؟",
+  ru: "Сравнение карт · Где отмечали деревья в разные годы?",
+} satisfies Record<Locale, string>;
+
 export const lightEnergyTitle = {
   he: "הספק ואנרגיה · כמה חשמל דרוש לתמונה חדה?",
   en: "Power and energy · How much electricity does a sharp image take?",
@@ -86,6 +93,7 @@ export const archiveEvidenceTitle = {
 
 // Expose a link only after matching its public story in the requested language.
 export const activities = [
+  { slug: "hilo-geography-boards", anchor: "map-layers", title: mapLayersTitle },
   { slug: "washu-light-patterns", anchor: "light-energy", title: lightEnergyTitle },
   { slug: "maui-preschool-books", anchor: "seed-story", title: seedStoryTitle },
   { slug: "gardner-degree-share", anchor: "degree-share", title: degreeShareTitle },
