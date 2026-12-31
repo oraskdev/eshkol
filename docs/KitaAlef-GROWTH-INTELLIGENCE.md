@@ -1,5 +1,7 @@
 # KitaAlef Growth Intelligence — implementation and acceptance
 
+[January 1 · Ten education reports and source verification, deployment pending](KitaAlef-NEWS-2027-01-01.md) · [Evidence](../content/completion/news-jan01-pending.json)
+
 [December 31 · Grades 4–6 English reading and January leads, deployment pending](KitaAlef-ENGLISH-READING-2026-12-31.md) · [Evidence](../content/completion/english-reading-dec31-pending.json)
 
 [December 31 · English lesson gaps and eight self-checks, deployment pending](KitaAlef-ENGLISH-SELF-CHECKS-2026-12-31.md) · [Evidence](../content/completion/english-self-checks-dec31-pending.json)
