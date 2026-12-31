@@ -1,5 +1,7 @@
 # KitaAlef · Production, content and SEO acceptance
 
+[December 31 · Energy per batch and weekly activity totals by publisher, deployment pending](KitaAlef-BATCH-ENERGY-2026-12-31.md) · [Checks](../content/completion/batch-energy-dec31-pending.json)
+
 [December 31 · Counting interns and opening weekly gaps by publisher, deployment pending](KitaAlef-INTERN-COUNT-2026-12-31.md) · [Checks](../content/completion/intern-count-dec31-pending.json)
 
 [December 31 · Reading depth profiles and weekly gaps by source, deployment pending](KitaAlef-SEABED-PROFILE-2026-12-31.md) · [Checks](../content/completion/seabed-profile-dec31-pending.json)
