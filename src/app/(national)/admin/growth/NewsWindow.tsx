@@ -168,6 +168,30 @@ function EditionGaps({ gaps }: Pick<EditionReport, "gaps">) {
   </>;
 }
 
+export function ActivityWeek({ days }: { days: EditionReport["previous"] | null }) {
+  if (!days) return <p role="status">נתוני התרגול השבועיים אינם זמינים כרגע.</p>;
+  const linked = days.reduce((sum, day) => sum + day.linked, 0);
+  const complete = days.reduce((sum, day) => sum + day.complete, 0);
+  const held = days.reduce((sum, day) => sum + day.gaps.length, 0);
+  return <details id="news-activity-week" className="daily-editions">
+    <summary>תרגול בכתבות משבעת הימים המלאים האחרונים · {complete - linked} כתבות מוכנות להוספת תרגול</summary>
+    <p>לפי תאריך הפרסום בישראל, ללא היום הנוכחי. כל כתבה נספרת פעם אחת לפי מצבה כעת, גם אחרי שיצאה ממפת החדשות.</p>
+    <p>עם תרגול מקושר {linked} מתוך {complete} כתבות בארבע שפות · בהמתנה להשלמת מהדורות או לבדיקתן {held}</p>
+    <ul>{days.map(day => <li key={day.date}>
+      <time dir="ltr" dateTime={day.date}>{day.date}</time>{" · "}
+      {day.published === 0 ? "לא פורסמו כתבות" : <>
+        עם תרגול {day.linked} · ללא תרגול בארבע שפות {day.unlinked.length} · בהמתנה {day.gaps.length}
+        {day.unlinked.length > 0 && <details>
+          <summary>פתיחת הכתבות ללא תרגול מקושר</summary>
+          <ul>{day.unlinked.map(item => <li key={item.href}>
+            <a href={item.href} hrefLang="he"><bdi>{item.title}</bdi></a>
+          </li>)}</ul>
+        </details>}
+      </>}
+    </li>)}</ul>
+  </details>;
+}
+
 export function PreviousEditions({ report }: { report: EditionReport }) {
   const published = report.previous.reduce((sum, day) => sum + day.published, 0);
   const complete = report.previous.reduce((sum, day) => sum + day.complete, 0);
@@ -590,6 +614,7 @@ export async function NewsWindow() {
     <PublishedNews pace={editions?.pace ?? null} />
     <DailyEditions report={editions} />
     <RecentEditions data={editions?.recent ?? null} />
+    <ActivityWeek days={editions?.previous ?? null} />
     <EditionInspections rows={checks} day={editions?.date} />
     {editions && <PreviousEditions report={editions} />}
     <h4>אילו ידיעות ממתינות לבדיקה כעת?</h4>

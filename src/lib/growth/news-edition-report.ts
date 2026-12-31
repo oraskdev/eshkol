@@ -11,16 +11,24 @@ type Publication = Parameters<typeof publicationVariants>[0];
 
 function editionsForDay(date: string, rows: Publication[]) {
   const counts = { he: 0, ar: 0, en: 0, ru: 0 };
+  // Count originals against today's reviewed catalog, even after the
+  // 48-hour news sitemap has stopped listing the article.
+  const unlinked: { title: string; href: string }[] = [];
   const gaps = rows.flatMap(row => {
     const copies = publicationVariants(row);
     for (const { language } of copies) counts[language]++;
     const missing = LOCALES.filter(locale => !copies.some(c => c.language === locale));
+    if (!missing.length && !activityBySlug.has(row.slug)) {
+      unlinked.push({title: row.title, href: localePath("he", "/news/" + encodeURIComponent(row.slug))});
+    }
     return missing.length ? [{ slug: row.slug, title: row.title, missing, needsReview: hasTranslationRecord(row.slug) }] : [];
   });
   return {
     date,
     published: rows.length,
     complete: rows.length - gaps.length,
+    linked: rows.length - gaps.length - unlinked.length,
+    unlinked,
     gaps,
     missingCopies: gaps.reduce((total, row) => total + row.missing.length, 0),
     languages: LOCALES.map(locale => ({

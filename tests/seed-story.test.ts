@@ -43,7 +43,7 @@ it("orders publisher deadlines, counts urgent originals once and omits held, unm
   const first = verified("hawaii-research-list",48);
   const second = verified("utah-two-guitars",42);
   const data = recentEditions(now,[
-    verified("utah-sardinia-recipes",41),second,verified("hilo-geography-boards",44),first,
+    verified("utah-sardinia-recipes",41),second,verified("meiji-cultural-return",44),first,
     verified("utah-stream-cities",47),verified("maui-preschool-books",47),
     {...verified("utah-ski-steering",47),sections:[]},
     paper("utah-sardinia-recipes",48),
