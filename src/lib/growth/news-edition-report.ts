@@ -9,11 +9,11 @@ import { dailyNewsTarget, publicationPace, publicationWindow } from "./news-day"
 
 type Publication = Parameters<typeof publicationVariants>[0];
 
-function editionsForDay(date: string, rows: Publication[]) {
+function editionsForDay(date: string, rows: (Publication & { evidence: unknown })[]) {
   const counts = { he: 0, ar: 0, en: 0, ru: 0 };
   // Count originals against today's reviewed catalog, even after the
   // 48-hour news sitemap has stopped listing the article.
-  const unlinked: { title: string; href: string }[] = [];
+  const unlinked: { title: string; href: string; host: string | null }[] = [];
   const anchors: string[] = [];
   const gaps = rows.flatMap(row => {
     const copies = publicationVariants(row);
@@ -22,7 +22,11 @@ function editionsForDay(date: string, rows: Publication[]) {
     const activity = activityBySlug.get(row.slug);
     if (!missing.length && activity) anchors.push(activity.anchor);
     if (!missing.length && !activity) {
-      unlinked.push({title: row.title, href: localePath("he", "/news/" + encodeURIComponent(row.slug))});
+      unlinked.push({
+        title: row.title,
+        href: localePath("he", "/news/" + encodeURIComponent(row.slug)),
+        host: primaryHost(row.slug, row.evidence),
+      });
     }
     return missing.length ? [{ slug: row.slug, title: row.title, missing, needsReview: hasTranslationRecord(row.slug) }] : [];
   });
@@ -73,8 +77,26 @@ export function weeklyActivitySkills(days: Pick<ReturnType<typeof editionsForDay
   });
 }
 
+// Only count fully translated originals still missing an activity. Never derive
+// a public label from arbitrary evidence URLs or count an unknown as a publisher.
+export function weeklyActivitySources(days: Pick<ReturnType<typeof editionsForDay>, "date" | "unlinked">[]) {
+  const groups = new Map<string | null, { stories: number; dates: Set<string> }>();
+  for (const day of days) {
+    for (const { host } of day.unlinked) {
+      const group = groups.get(host) ?? { stories: 0, dates: new Set<string>() };
+      group.stories++;
+      group.dates.add(day.date);
+      groups.set(host, group);
+    }
+  }
+  return Array.from(groups, ([host, group]) => ({
+    host, stories: group.stories, dates: group.dates.size,
+  })).sort((a, b) => Number(!a.host) - Number(!b.host)
+    || b.stories - a.stories || (a.host ?? "").localeCompare(b.host ?? ""));
+}
+
 // Rank ready originals only. Keep the chronological rows in their existing order.
-export function weeklyActivityPriority(days: Pick<ReturnType<typeof editionsForDay>, "date" | "unlinked">[]) {
+export function weeklyActivityPriority(days: readonly { date: string; unlinked: readonly unknown[] }[]) {
   const gaps = days.filter(day => day.unlinked.length > 0)
     .sort((a, b) => b.unlinked.length - a.unlinked.length || a.date.localeCompare(b.date));
   const top = gaps[0];
