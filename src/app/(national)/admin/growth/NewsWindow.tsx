@@ -404,6 +404,12 @@ export function DailyEditions({ report }: { report: EditionReport | null }) {
           <div aria-hidden="true" className="growth-bar"><i style={{width: 100 * count / report.published + "%"}} /></div>
         </li>)}
       </ul>}
+      {report.supporting.required > 0 && <div id="supporting-receipts">
+        <h5>אסמכתאות נוספות לכתבות היום</h5>
+        <p>ב־{report.supporting.matched} מתוך {report.supporting.required} כתבות שדרשו מקור נוסף נשמר תיעוד תואם לשני המקורות בעת הפרסום. הספירה אינה בדיקה חוזרת של האתרים כעת.</p>
+        {report.supporting.matched < report.supporting.required &&
+          <p>יש לבדוק את תיעוד המקורות של {report.supporting.required - report.supporting.matched} כתבות לפני שימוש חוזר.</p>}
+      </div>}
       {report.sources.unmatched > 0 && <p>כתבות ללא התאמה למקור ראשי מאומת · {report.sources.unmatched}</p>}
     </section>}
     <p className="growth-muted">הספירה מבוססת על כתבות שפורסמו היום לפי שעון ישראל ועל תרגומים שתואמים לנוסח הנוכחי. הופעה במנועי חיפוש נבדקת בנפרד.</p>
