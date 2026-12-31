@@ -1,5 +1,7 @@
 # KitaAlef · Production, content and SEO acceptance
 
+[December 31 · Grades 7–9 Hebrew calendar worksheets and live coverage](KitaAlef-CALENDAR-WINDOWS-2026-12-31.md) · [Checks](../content/completion/worksheet-calendar-dec31-pending.json)
+
 [December 31 · Survey nonresponse and the weekly publisher gap export, deployment pending](KitaAlef-SURVEY-BOUNDS-2026-12-31.md) · [Checks](../content/completion/survey-bounds-dec31-pending.json)
 
 [December 31 · Energy per batch and weekly activity totals by publisher, deployment pending](KitaAlef-BATCH-ENERGY-2026-12-31.md) · [Checks](../content/completion/batch-energy-dec31-pending.json)

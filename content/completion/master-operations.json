@@ -1,6 +1,6 @@
 {
   "specification": "Master Completion, Growth Intelligence & Autonomous Operations, sections 1–26",
-  "verifiedAt": "2026-12-31T19:10:18+00:00",
+  "verifiedAt": "2026-12-31T19:39:26+00:00",
   "verifiedRelease": "60cf3eaf82fcbee2bd990ddb1fcf3e5da4eaeb69",
   "worksheetsAutomation": "Automation_e58f29f628588191a7618304ed85e1d5",
   "growthAutomation": "Automation_129a876ce01081918ed3114a92204970",
@@ -717,9 +717,9 @@
       "qualityVerification": "7,121 standalone worksheets matched the sitemap. Science and space in grades 4–6 now has 10 Hebrew worksheets in basic, intermediate and advanced and 13 in application. Verified eight planetary year tasks. Thirteen worksheet links still need age review. Six have no grade overlap. Keep Hebrew-specific gaps separate from the eligibility floor.",
       "dependencies": "Verified educational resources",
       "status": "met",
-      "productionEvidence": "content/completion/worksheet-civics-dec31-pending.json",
-      "nextAction": "Verify civics on the first successful release containing #816. Preserve the Hebrew diagnostic and separate curriculum review.",
-      "lastCheckedAt": "2026-12-31T07:17:46+00:00",
+      "productionEvidence": "content/completion/worksheet-calendar-dec31-pending.json",
+      "nextAction": "After deployment verify #816 and #829, all unique URL sets and same-age lesson links, Hebrew availability, protected originals and actual search receipts.",
+      "lastCheckedAt": "2026-12-31T19:39:26+00:00",
       "languageReview": "Separate from official coverage. 36 cells across 9 pairs have fewer than ten distinct Hebrew-instruction worksheets. Including the same-grade lesson requirement gives 40 cells across 10 pairs."
     },
     "toolsAndGames": {
@@ -1661,7 +1661,8 @@
     "seabedProfile": "Render canceled the #825 build because the included pipeline minutes ran out. Verify #816, #817, #818, #819, #820, #821, #822, #823, #824 and #825 after deployment. Keep the original queue and spending limits.",
     "internCount": "Render canceled the #826 build because the included pipeline minutes ran out. Verify #816, #817, #818, #819, #820, #821, #822, #823, #824, #825 and #826 after deployment. Keep the original queue and spending limits.",
     "batchEnergy": "Render canceled the #827 build because the included pipeline minutes ran out. Verify #816, #817, #818, #819, #820, #821, #822, #823, #824, #825, #826 and #827 after deployment. Keep the original queue and spending limits.",
-    "surveyBounds": "Render canceled the #828 build because the included pipeline minutes ran out. Verify #816, #817, #818, #819, #820, #821, #822, #823, #824, #825, #826, #827 and #828 after deployment. Keep the original queue and spending limits."
+    "surveyBounds": "Render canceled the #828 build because the included pipeline minutes ran out. Verify #816, #817, #818, #819, #820, #821, #822, #823, #824, #825, #826, #827 and #828 after deployment. Keep the original queue and spending limits.",
+    "worksheetCalendar": "Render canceled #829 after this billing period ran out of build minutes. No release credit. Keep the nine paths plus pending civics and growth URLs open."
   },
   "preschoolScienceVerification": {
     "verifiedAt": "2026-12-10T09:20:53.383155+00:00",
@@ -4437,16 +4438,18 @@
       "inspectionUTC": "2026-12-31T03:19:24.108148822Z"
     },
     "latestLiveRecheck": {
-      "checkedAt": "2026-12-31T13:19:11+00:00",
+      "checkedAt": "2026-12-31T19:39:26+00:00",
       "release": "60cf3eaf82fcbee2bd990ddb1fcf3e5da4eaeb69",
       "eligibleCells": 2520,
-      "verifiedUnions": 630,
       "belowMinimum": 0,
+      "verifiedUnions": 630,
+      "report": "docs/KitaAlef-CALENDAR-WINDOWS-2026-12-31.md",
+      "evidence": "content/completion/worksheet-calendar-dec31-pending.json",
       "unpublishedCivics": 5,
-      "earlierGradePages": 2,
-      "unchangedNewsPages": 28,
-      "evidence": "content/completion/worksheet-civics-dec31-pending.json#worksheetRecheckAfter822",
-      "searchReceipts": "content/completion/worksheet-civics-dec31-pending.json#worksheetRecheckAfter822/render/events"
+      "unpublishedCalendar": 6,
+      "earlierGradePages": 5,
+      "unchangedNewsPages": 52,
+      "searchReceipts": "content/completion/worksheet-calendar-dec31-pending.json#providers"
     }
   },
   "studyWindowVerification": {
@@ -5541,5 +5544,54 @@
     },
     "storiesWithLinkedActivity": 30,
     "storiesWithoutLinkedActivity": 93
+  },
+  "worksheetCalendarRecheck": {
+    "checkedAt": "2026-12-31T19:39:26+00:00",
+    "release": "60cf3eaf82fcbee2bd990ddb1fcf3e5da4eaeb69",
+    "deploy": "dep-dcqu5n6k1f9s739g5ka0",
+    "report": "docs/KitaAlef-CALENDAR-WINDOWS-2026-12-31.md",
+    "evidence": "content/completion/worksheet-calendar-dec31-pending.json",
+    "eligibleCells": 2520,
+    "belowMinimum": 0,
+    "verifiedUnions": 630,
+    "reviewOnlyCount": 2141,
+    "pendingInspectionFile": "content/completion/worksheet-civics-dec31-pending.json#activeInspectionPaths",
+    "pendingCount": 2604,
+    "pendingPullRequest": 724,
+    "cellsAtMinimum": 1055,
+    "unionsAtMinimum": 119,
+    "lessonReviewCount": 13,
+    "additionalURLsWithoutVerdicts": 253,
+    "hebrewOnlyBelowTen": 36,
+    "hebrewOnlyPairsBelowTen": 9,
+    "hebrewSameGradeLessonBelowTen": 40,
+    "hebrewSameGradeLessonPairsBelowTen": 10,
+    "languageEvidence": "content/completion/worksheet-civics-dec31-pending.json#languageAudit",
+    "pendingDeployment": {
+      "pr": 829,
+      "base": "4cd35bd0948750b6d57934469ff85f604a9fd4d0",
+      "branch": "claude/affectionate-wozniak-jp5i6d",
+      "handoff": "kitaalef-v2-handoff",
+      "head": "0687c8c2e16af7eb83cbde41878abcd33270a2b3",
+      "commit": "48802ecd85218b1f54fec9d21dfc3d1d7d2025b5",
+      "workflow": 53024337301,
+      "ci": "success",
+      "deploy": "dep-dcraublbedkc73bjal00",
+      "status": "build_failed",
+      "at": "2026-12-31T19:38:23.285650595Z",
+      "reason": "==> Build canceled: your workspace has run out of build pipeline minutes for the current billing period.",
+      "live": "60cf3eaf82fcbee2bd990ddb1fcf3e5da4eaeb69"
+    },
+    "pendingPaths": [
+      "/worksheets/archive-month-tabs-g789",
+      "/worksheets/calendar-sequence-g789",
+      "/learn/hebrew-cycle-windows",
+      "/worksheets/grades/7/hebrew-calendar",
+      "/worksheets/grades/8/hebrew-calendar",
+      "/worksheets/grades/9/hebrew-calendar",
+      "/worksheets/grades/7",
+      "/worksheets/grades/8",
+      "/worksheets/grades/9"
+    ]
   }
 }
