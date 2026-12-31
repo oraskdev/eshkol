@@ -372,10 +372,10 @@ const recorded: Record<string, string> = {
   "/learn/binary-search-interval": "2026-12-17",
   "/about": "2026-12-29",
   // News catalogs group classroom activities by skill and include worked examples.
-  "/news": "2026-12-31T10:50:51.383Z",
-  "/ar/news": "2026-12-31T10:50:51.383Z",
-  "/ru/news": "2026-12-31T10:50:51.383Z",
-  "/en/news": "2026-12-31T10:50:51.383Z",
+  "/news": "2026-12-31T11:52:49.867Z",
+  "/ar/news": "2026-12-31T11:52:49.867Z",
+  "/ru/news": "2026-12-31T11:52:49.867Z",
+  "/en/news": "2026-12-31T11:52:49.867Z",
   "/news/editorial": "2026-12-14",
   // First published in 8e2e54f on 14 December, including the translated editions.
   "/ar/stock-market-for-kids": "2026-12-14",

@@ -35,6 +35,13 @@ export const bridgeRouteTitle = {
   ru: "Карта мостов · Какой путь до библиотеки короче?",
 } satisfies Record<Locale, string>;
 
+export const recipeScaleTitle = {
+  he: "שינוי כמויות במתכון · לכמה מנות יספיקו הפירות?",
+  en: "Scaling a recipe · How many servings can the fruit make?",
+  ar: "تعديل كميات الوصفة · كم حصة تكفي الفواكه؟",
+  ru: "Пересчёт ингредиентов · На сколько порций хватит фруктов?",
+} satisfies Record<Locale, string>;
+
 export const mapLayersTitle = {
   he: "השוואת מפות · איפה סומנו עצים לאורך השנים?",
   en: "Comparing maps · Which plots had trees over the years?",
@@ -93,6 +100,7 @@ export const archiveEvidenceTitle = {
 
 // Expose a link only after matching its public story in the requested language.
 export const activities = [
+  { slug: "utah-sardinia-recipes", anchor: "recipe-scale", title: recipeScaleTitle },
   { slug: "hilo-geography-boards", anchor: "map-layers", title: mapLayersTitle },
   { slug: "washu-light-patterns", anchor: "light-energy", title: lightEnergyTitle },
   { slug: "maui-preschool-books", anchor: "seed-story", title: seedStoryTitle },

@@ -1,7 +1,7 @@
 import { editionInspections, newsInspections } from "@/lib/growth/news-inspections";
 import { currentSubmissions } from "./GradeSubmissions";
 import { newsReceipts } from "@/lib/growth/news-catalog-receipts";
-import { editionStreak, newsEditionReport } from "@/lib/growth/news-edition-report";
+import { editionStreak, newsEditionReport, weeklyActivitySkills } from "@/lib/growth/news-edition-report";
 import { LOCALES, LOCALE_NAMES, localePath } from "@/lib/i18n/config";
 import { dailyNewsTarget, publicationPace } from "@/lib/growth/news-day";
 import { prisma } from "@/lib/db";
@@ -173,10 +173,19 @@ export function ActivityWeek({ days }: { days: EditionReport["previous"] | null 
   const linked = days.reduce((sum, day) => sum + day.linked, 0);
   const complete = days.reduce((sum, day) => sum + day.complete, 0);
   const held = days.reduce((sum, day) => sum + day.gaps.length, 0);
+  const skills = weeklyActivitySkills(days);
   return <details id="news-activity-week" className="daily-editions">
     <summary>תרגול בכתבות משבעת הימים המלאים האחרונים · {complete - linked} כתבות מוכנות להוספת תרגול</summary>
     <p>לפי תאריך הפרסום בישראל, ללא היום הנוכחי. כל כתבה נספרת פעם אחת לפי מצבה כעת, גם אחרי שיצאה ממפת החדשות.</p>
     <p>עם תרגול מקושר {linked} מתוך {complete} כתבות בארבע שפות · בהמתנה להשלמת מהדורות או לבדיקתן {held}</p>
+    {complete > 0 && <section aria-labelledby="week-skill-coverage">
+      <h4 id="week-skill-coverage">מיומנויות בתרגול השבועי · {skills.filter(s => s.stories > 0).length} מתוך {skills.length}</h4>
+      <p>רק כתבות עם תרגול מקושר וארבע מהדורות מלאות נכללות כאן. כמה כתבות באותו יום נספרות כתאריך פרסום אחד בכל מיומנות.</p>
+      <ul>{skills.map(skill => <li key={skill.label}>
+        <strong>{skill.label}</strong>{" · "}
+        {skill.stories ? <>כתבות {skill.stories} · ימי פרסום {skill.dates}</> : "ללא תרגול מקושר השבוע"}
+      </li>)}</ul>
+    </section>}
     <ul>{days.map(day => <li key={day.date}>
       <time dir="ltr" dateTime={day.date}>{day.date}</time>{" · "}
       {day.published === 0 ? "לא פורסמו כתבות" : <>
