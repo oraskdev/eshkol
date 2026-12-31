@@ -1,5 +1,7 @@
 # KitaAlef · Production, content and SEO acceptance
 
+[December 31 · English lesson gaps and eight self-checks, deployment pending](KitaAlef-ENGLISH-SELF-CHECKS-2026-12-31.md) · [Evidence](../content/completion/english-self-checks-dec31-pending.json)
+
 [December 31 · Click-through rates and weekly activity coverage, deployment pending](KitaAlef-READING-RATES-2026-12-31.md) · [Evidence](../content/completion/reading-rates-dec31-pending.json)
 
 [December 31 · Grades 7–9 Hebrew calendar worksheets and live coverage](KitaAlef-CALENDAR-WINDOWS-2026-12-31.md) · [Checks](../content/completion/worksheet-calendar-dec31-pending.json)
