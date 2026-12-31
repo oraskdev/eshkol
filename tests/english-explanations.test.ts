@@ -7,7 +7,19 @@ import { englishExplanations } from "../src/lib/learning/english-explanations";
 import { explanations } from "../src/lib/learning/explanations";
 import { measurementRevisions } from "../src/lib/learning/measurement-revisions";
 
+const grammarAnswers = {
+  "en-can-for-ability": "Amir can dive.",
+  "en-can-i-can-you-requests": "Can you hold the map?",
+  "en-verb-es-spelling": "studies",
+  "en-ing-form-spelling": "swimming",
+  "en-frequency-words": "The gates are often open.",
+  "en-object-pronouns": "us",
+  "en-some-or-any": "any",
+  "en-at-in-on-places-addresses": "on",
+};
+
 const workshopAnswers = {
+  ...grammarAnswers,
   "english-workshop-lost": "E",
   "english-workshop-people": "Tom",
   "english-workshop-place": "box",
@@ -57,7 +69,7 @@ it("gives each English lesson an independent problem and transfer question", () 
   expect(new Set(tasks).size).toBe(tasks.length);
 });
 
-it.each(Object.keys(workshopAnswers))("links %s to a different reciprocal reading task in grades 4–6", slug => {
+it.each(Object.keys(workshopAnswers))("links %s to a different reciprocal practice task in grades 4–6", slug => {
   const example = englishExplanations[slug];
   const next = example.companion!;
   expect(next.slug).not.toBe(slug);
@@ -66,4 +78,17 @@ it.each(Object.keys(workshopAnswers))("links %s to a different reciprocal readin
   const html = renderToStaticMarkup(createElement(EnglishExample, { example }));
   expect(html).toContain('href="/learn/' + next.slug + '#worked-explanation"');
   expect(html).toContain(next.label);
+});
+
+it.each(Object.entries(grammarAnswers))("offers two distinct choices and a retry hint for %s", (slug, answer) => {
+  const example = englishExplanations[slug];
+  const choice = example.choice!;
+  expect(choice.alternative).not.toEqual(answer);
+  expect(choice.hint).toMatch(/[א-ת]/);
+  const html = renderToStaticMarkup(createElement(EnglishExample, { example }));
+  const options = html.split('role="group"')[1].split('role="status"')[0];
+  expect(options.match(/aria-pressed="false"/g)).toHaveLength(2);
+  expect(options).toContain(">" + choice.alternative + "<");
+  expect(options).toContain(">" + answer + "<");
+  expect(options.indexOf(">" + answer + "<") < options.indexOf(">" + choice.alternative + "<")).toBe(choice.answerFirst);
 });

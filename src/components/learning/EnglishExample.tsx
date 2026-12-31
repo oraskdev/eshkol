@@ -1,4 +1,5 @@
 import Link from "next/link";
+import { EnglishChoice } from "./EnglishChoice";
 import type { EnglishExample as Example } from "@/lib/learning/english-explanations";
 import styles from "./EnglishExample.module.css";
 
@@ -18,6 +19,7 @@ export function EnglishExample({ example }: { example: Example }) {
       <ol>{example.steps.map(step => <li key={step}>{bilingual(step)}</li>)}</ol>
       <h3>בדיקה עצמית</h3>
       <p>{bilingual(example.check)}</p>
+      {example.choice && <EnglishChoice key={example.check} answer={example.answer} choice={example.choice} />}
       <details>
         <summary>הצגת תשובה והסבר</summary>
         <p dir="ltr" lang="en"><strong>{example.answer}</strong></p>

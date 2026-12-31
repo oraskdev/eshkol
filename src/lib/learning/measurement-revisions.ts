@@ -3,6 +3,14 @@ import textReview from "./text-review-paths.json";
 
 // UTC date of the most recent substantive learning resource edit, retained across builds.
 const recorded: Record<string, string> = {
+  "/learn/en-can-for-ability": "2026-12-31T23:54:46.568Z",
+  "/learn/en-can-i-can-you-requests": "2026-12-31T23:54:46.568Z",
+  "/learn/en-verb-es-spelling": "2026-12-31T23:54:46.568Z",
+  "/learn/en-ing-form-spelling": "2026-12-31T23:54:46.568Z",
+  "/learn/en-frequency-words": "2026-12-31T23:54:46.568Z",
+  "/learn/en-object-pronouns": "2026-12-31T23:54:46.568Z",
+  "/learn/en-some-or-any": "2026-12-31T23:54:46.568Z",
+  "/learn/en-at-in-on-places-addresses": "2026-12-31T23:54:46.568Z",
   "/worksheets/arabic-news-verbs-g1012": "2026-12-31T22:18:11.048Z",
   "/worksheets/arabic-joining-g1012": "2026-12-31T22:18:11.048Z",
   "/worksheets/arabic-school-scope-g1012": "2026-12-31T22:18:11.048Z",
