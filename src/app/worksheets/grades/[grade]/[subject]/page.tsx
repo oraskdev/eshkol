@@ -106,12 +106,27 @@ async function load(params: Props["params"]) {
   return { ...page, sheets, heading, scienceWithSpace };
 }
 
+const civicsCases: Record<string, { question: string; hint: string; solution: string }> = {
+  "5": {
+    question: "איך שומעים גם את מי שלא מדבר באספה?",
+    hint: "הכיתה בוחרת משחק לטיול. רק מי שרוצה לדבר מול כולם הציע משחק. הציעו עוד דרך לאסוף רעיונות לפני הבחירה.",
+    solution: "אפשר להניח תיבה לפתקים בלי שמות ולקרוא את ההצעות לפני ההצבעה. כך אפשר להציע משחק בלי לדבר מול קהל.",
+  },
+  "6": {
+    question: "מה מותר ללמוד מסקר שבו השתתף רק חלק מהכיתה?",
+    hint: "מתוך 30 תלמידים השיבו 12 לסקר על הארכת ההפסקה. תשעה תמכו ושלושה התנגדו. האם רוב הכיתה תומך בהצעה?",
+    solution: "יש רוב בקרב המשיבים בלבד. 18 תלמידים לא השיבו. כדי לדעת שיש רוב בכיתה צריך לשמוע על תמיכה של לפחות 16 תלמידים, ולכן חסרים לפחות שבעה תומכים.",
+  },
+};
+
 export async function generateMetadata({ params }: Props) {
   const { path, grade, subject, sheets, heading, scienceWithSpace } = await load(params);
   return publicMetadata(
     path,
     `${heading} להדפסה – חינם, עם פתרונות | KitaAlef`,
-    subject.slug === "space-science"
+    subject.slug === "civics"
+      ? `${sheets.length} ${heading} עם פתרונות. ${civicsCases[grade.slug].question} מתרגלים קבלת החלטות במועצת התלמידים, פרטיות והשתתפות בבחירות.`
+      : subject.slug === "space-science"
       ? `${sheets.length} ${heading} עם פתרונות. ${spaceChallenges[grade.slug].question} חוקרים את מופעי הירח ומשווים אורכי שנים בכוכבי הלכת.`
       : scienceWithSpace
       ? `${sheets.length} ${heading} להדפסה עם פתרונות ברמות שונות. מתרגלים תצפית, השוואה והסקת מסקנות. התחילו בהשוואת זמני הקפה סביב השמש.`
@@ -137,6 +152,7 @@ export async function generateMetadata({ params }: Props) {
 
 export default async function Page({ params }: Props) {
   const { grade, subject, path, sheets, heading, scienceWithSpace } = await load(params);
+  const civics = subject.slug === "civics" && civicsCases[grade.slug];
   const space = subject.slug === "space-science" && spaceChallenges[grade.slug];
   const study = subject.slug === "study-skills" && studyChallenges[grade.slug];
   const challenge = subject.slug === "statistics" && barChallenges[grade.slug];
@@ -172,6 +188,17 @@ export default async function Page({ params }: Props) {
               כדי לבדוק אם רמז אחד מספיק לזיהוי כוכב לכת, השוו בין <Link href="/worksheets/orbit-labels-g46">לוחות השנה בתערוכה</Link>.
             </p>
             <Link href={gradePath(grade) + "/space-science"}>עוד דפי מדע וחלל {grade.name}</Link>
+          </section>
+        )}
+        {civics && (
+          <section aria-labelledby="civics-case">
+            <h2 id="civics-case">{civics.question}</h2>
+            <p>{civics.hint}</p>
+            <details><summary>בדקו את הנימוק</summary><p>{civics.solution}</p></details>
+            <p>
+              קראו על <Link href="/learn/students-have-a-say">הזכות להשמיע דעה בבית הספר</Link>.{" "}
+              בדף על החצר תתכננו הפסקות לשתי קבוצות. בדף על הפניות תנסחו הודעה בלי לחשוף מי כתב כל פתק.
+            </p>
           </section>
         )}
         {space && (
