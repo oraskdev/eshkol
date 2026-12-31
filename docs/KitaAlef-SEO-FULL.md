@@ -1,5 +1,7 @@
 # KitaAlef · Production, content and SEO acceptance
 
+[December 31 · Ten education reports and daily source counts](KitaAlef-NEWS-2026-12-31.md) · [Live checks](../content/completion/news-dec31-live.json)
+
 [December 31 · Grades 4–6 study skills and Hebrew worksheet gaps](KitaAlef-REVISION-CARDS-2026-12-31.md) · [Live checks](../content/completion/worksheet-d82732e3-live.json)
 
 [December 30 · Comparing annual grant budgets in four languages](KitaAlef-ANNUAL-BUDGET-2026-12-30.md) · [Live checks](../content/completion/annual-budget-dec30-live.json)
