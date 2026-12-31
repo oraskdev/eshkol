@@ -12,7 +12,7 @@ const db = new PrismaClient();
 const dir = mkdtempSync(path.join(tmpdir(), "kita-img-"));
 const slugs = ["test-img-news-a", "test-img-news-b"];
 
-async function fixture(slug: string, offsetMs: number) {
+async function fixture(slug: string, publishedAt: Date) {
   await db.publication.create({
     data: {
       slug,
@@ -26,7 +26,7 @@ async function fixture(slug: string, offsetMs: number) {
       evidence: [],
       status: "PUBLISHED",
       version: "1",
-      publishedAt: new Date(Date.now() - offsetMs),
+      publishedAt,
     },
   });
 }
@@ -47,8 +47,10 @@ beforeEach(async () => {
   await cleanup();
   vi.stubEnv("STORAGE_DIR", dir);
   vi.stubEnv("XAI_API_KEY", "test-fixture");
-  await fixture(slugs[0], 1000);
-  await fixture(slugs[1], 2000);
+  // Both timestamps share one clock reading, even when a DB write takes over a second.
+  const now = Date.now();
+  await fixture(slugs[0], new Date(now - 1000));
+  await fixture(slugs[1], new Date(now - 2000));
 });
 afterEach(async () => {
   vi.unstubAllEnvs();
