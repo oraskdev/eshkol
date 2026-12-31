@@ -57,6 +57,11 @@ export function weeklyActivitySkills(days: Pick<ReturnType<typeof editionsForDay
         date: day.date,
         href: localePath("he", "/news/" + activity.slug) + "#" + anchor,
         title: activity.title.he,
+        translations: LOCALES.filter(locale => locale !== "he").map(locale => ({
+          locale,
+          title: activity.title[locale],
+          href: localePath(locale, "/news/" + activity.slug) + "#" + anchor,
+        })),
       }];
     }));
     return {

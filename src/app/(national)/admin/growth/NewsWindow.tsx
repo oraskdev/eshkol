@@ -197,6 +197,13 @@ export function ActivityWeek({ days }: { days: EditionReport["previous"] | null 
           <ul>{skill.examples.map(example => <li key={example.href}>
             <time dir="ltr" dateTime={example.date}>{example.date}</time>{" · "}
             <a href={example.href} hrefLang="he"><bdi>{example.title}</bdi></a>
+            <ul>{example.translations.map(({ locale, title, href }) => (
+              <li key={locale}>
+                <a href={href} hrefLang={locale} lang={locale} dir={locale === "ar" ? "rtl" : "ltr"}>
+                  <bdi>{LOCALE_NAMES[locale]} · {title}</bdi>
+                </a>
+              </li>
+            ))}</ul>
           </li>)}</ul>
         </details>}
       </li>)}</ul>
