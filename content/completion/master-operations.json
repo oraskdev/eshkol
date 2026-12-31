@@ -192,7 +192,7 @@
       "status": "met",
       "productionEvidence": "content/completion/worksheet-civics-dec31-pending.json",
       "nextAction": "Verify the seven pending #816 paths when build minutes are available. Keep PR #724 separate and retain the curriculum assessment list.",
-      "lastCheckedAt": "2026-12-31T06:46:22+00:00",
+      "lastCheckedAt": "2026-12-31T07:17:46+00:00",
       "inventoryEvidence": "content/completion/worksheet-eligible-status.json",
       "preschoolAudit": {
         "thresholdChanges": [],
@@ -552,7 +552,7 @@
       "status": "met",
       "productionEvidence": "content/completion/worksheet-civics-dec31-pending.json",
       "nextAction": "Verify civics on the first successful release containing #816. Preserve the Hebrew diagnostic and separate curriculum review.",
-      "lastCheckedAt": "2026-12-31T06:46:22+00:00",
+      "lastCheckedAt": "2026-12-31T07:17:46+00:00",
       "languageReview": "Separate from official coverage. 36 cells across 9 pairs have fewer than ten distinct Hebrew-instruction worksheets. Including the same-grade lesson requirement gives 40 cells across 10 pairs."
     },
     "toolsAndGames": {
@@ -4256,6 +4256,16 @@
       "worksheetInventoryUnchanged": true,
       "unresolved": 2857,
       "inspectionUTC": "2026-12-31T03:19:24.108148822Z"
+    },
+    "latestLiveRecheck": {
+      "checkedAt": "2026-12-31T07:17:46+00:00",
+      "release": "60cf3eaf82fcbee2bd990ddb1fcf3e5da4eaeb69",
+      "evidence": "content/completion/worksheet-civics-dec31-pending.json#civicsRecheck",
+      "eligibleCells": 2520,
+      "verifiedUnions": 630,
+      "belowMinimum": 0,
+      "unpublishedCivics": 5,
+      "earlierGradePages": 2
     }
   },
   "studyWindowVerification": {
