@@ -1,5 +1,7 @@
 # KitaAlef · Production, content and SEO acceptance
 
+[December 31 · Park map comparisons and weekly activity coverage, deployment pending](KitaAlef-MAP-LAYERS-2026-12-31.md) · [Checks](../content/completion/map-layers-dec31-pending.json)
+
 [December 31 · Power and energy exercise and translation review, deployment pending](KitaAlef-LIGHT-ENERGY-2026-12-31.md) · [Checks](../content/completion/light-energy-dec31-pending.json)
 
 [December 31 · Preschool picture sequencing and activity deadlines by publisher, deployment pending](KitaAlef-SEED-STORY-2026-12-31.md) · [Checks](../content/completion/seed-story-dec31-pending.json)
