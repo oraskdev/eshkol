@@ -38,7 +38,7 @@ it("splits source gaps by correction state without exposing evidence or inflatin
   const other = paper("maui-preschool-books", 5);
   const data = recentEditions(now, [
     verified(row), verified(second), verified({...other, sections: []}),
-    {...paper("washu-light-patterns", 3), evidence: [{url:"https://private.invalid/notes"}]},
+    {...paper("hilo-geography-boards", 3), evidence: [{url:"https://private.invalid/notes"}]},
     verified(paper("hilo-geography-boards", 48.01)), verified(paper("utah-ski-steering", -1)),
   ]);
   expect(data.stories).toBe(4);

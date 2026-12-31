@@ -44,7 +44,7 @@ export const newsSkills: Skill[] = [
     },
   },
   {
-    anchors: ["forecast-lab", "energy-shift", "pixel-lab", "dice-lab", "energy-lab", "solar-storage", "bridge-route"],
+    anchors: ["forecast-lab", "energy-shift", "pixel-lab", "dice-lab", "energy-lab", "solar-storage", "bridge-route", "light-energy"],
     copy: {
       he: ["מודלים וחיזוי", "שני מכשירים צורכים 40 ואט כל אחד ופועלים שעה כל אחד. אם נפעיל אותם בזה אחר זה במקום יחד, מה יקרה להספק השיא ולצריכת האנרגיה?", "יחד הם דורשים 80 ואט במשך שעה. בזה אחר זה הם דורשים 40 ואט במשך שעתיים. הספק השיא יורד בחצי, וצריכת האנרגיה נשארת 80 ואט־שעה."],
       en: ["Models and predictions", "Two 40-watt devices each run for one hour. If we run them in turn instead of together, what happens to peak power and total energy?", "Together they draw 80 watts for one hour. In turn they draw 40 watts for two hours. Peak power halves and total energy stays at 80 watt-hours."],

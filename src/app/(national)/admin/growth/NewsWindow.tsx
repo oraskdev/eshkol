@@ -83,6 +83,20 @@ export function RecentEditions({ data }: { data: EditionReport["recent"] | null 
         </li>
       )}</ul>
     </details>
+    {data.editionHolds.length > 0 && <details id="recent-edition-holds">
+      <summary>מהדורות לטיפול לפני הוספת תרגול · {data.editionHolds.length} כתבות</summary>
+      <p>פתחו את המקור בעברית ובדקו אילו שפות חסרות. המועד מציין מתי הכתבה תצא ממפת החדשות גם אם עודכנה בינתיים.</p>
+      <ol>{data.editionHolds.map(item =>
+        <li key={item.href}>
+          <a href={item.href} hrefLang="he">{item.title}</a>
+          <br />{item.needsReview ? "בדקו מחדש את התרגומים מול המקור המעודכן" : "השלימו תרגומים"}
+          {" · "}{item.missing.map(locale => LOCALE_NAMES[locale]).join(" · ")}
+          <br />יציאה מהמפה לפי שעון ישראל{" "}
+          <time dir="ltr" dateTime={item.expires}>{new Date(item.expires).toLocaleString("he-IL", {
+            timeZone: "Asia/Jerusalem", dateStyle: "short", timeStyle: "short",
+          })}</time>
+        </li>)}</ol>
+    </details>}
     <details id="activity-sources">
       <summary>פערי תרגול לפי מקור במפת החדשות · {data.candidates.length} כתבות בארבע שפות ללא תרגול</summary>
       <p>כל כתבה נספרת פעם אחת לפי אתר המקור שאומת. בראש הרשימה מקורות עם יותר כתבות בארבע שפות ללא תרגול מקושר. השלימו תחילה מהדורות שחסרות או דורשות בדיקה.</p>

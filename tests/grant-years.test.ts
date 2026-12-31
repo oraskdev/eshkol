@@ -42,7 +42,13 @@ it("flags only ready stories with six hours or less left, including the exact bo
   expect(data.awaitingEditions).toBe(1);
   const html = renderToStaticMarkup(createElement(RecentEditions, {data}));
   expect(html.match(/עד שש שעות במפת החדשות/g)).toHaveLength(1);
-  expect(html).not.toContain(held.title);
+  // A held original belongs only in the restricted translation review list.
+  const review = html.match(/<details id="recent-edition-holds">[\s\S]*?<\/details>/)?.[0];
+  expect(review).toContain('href="/news/' + held.slug + '"');
+  expect(review).toContain(held.title);
+  const outsideReview = html.replace(review!, "");
+  expect(outsideReview).not.toContain(held.title);
+  expect(outsideReview).not.toContain(held.slug);
   expect(recentEditions(now, [paper(urgent.slug, 48.01), row]).dueSoon).toBe(0);
   expect(renderToStaticMarkup(createElement(RecentEditions, {data: null}))).not.toContain("שש שעות");
 });

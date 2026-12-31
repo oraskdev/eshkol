@@ -35,6 +35,13 @@ export const bridgeRouteTitle = {
   ru: "Карта мостов · Какой путь до библиотеки короче?",
 } satisfies Record<Locale, string>;
 
+export const lightEnergyTitle = {
+  he: "הספק ואנרגיה · כמה חשמל דרוש לתמונה חדה?",
+  en: "Power and energy · How much electricity does a sharp image take?",
+  ar: "القدرة والطاقة · كم نحتاج من الكهرباء لعرض صورة واضحة؟",
+  ru: "Мощность и энергия · Сколько электричества нужно для чёткого изображения?",
+} satisfies Record<Locale, string>;
+
 export const seedStoryTitle = {
   he: "סדר תמונות לגן · איך זרע של שעועית נובט?",
   en: "Preschool picture sequence · How does a bean seed sprout?",
@@ -79,6 +86,7 @@ export const archiveEvidenceTitle = {
 
 // Expose a link only after matching its public story in the requested language.
 export const activities = [
+  { slug: "washu-light-patterns", anchor: "light-energy", title: lightEnergyTitle },
   { slug: "maui-preschool-books", anchor: "seed-story", title: seedStoryTitle },
   { slug: "gardner-degree-share", anchor: "degree-share", title: degreeShareTitle },
   { slug: "utah-stream-cities", anchor: "stream-means", title: streamMeansTitle },
