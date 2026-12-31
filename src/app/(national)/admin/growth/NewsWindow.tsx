@@ -1,7 +1,7 @@
 import { editionInspections, newsInspections } from "@/lib/growth/news-inspections";
 import { currentSubmissions } from "./GradeSubmissions";
 import { newsReceipts } from "@/lib/growth/news-catalog-receipts";
-import { editionStreak, newsEditionReport, weeklyActivitySkills } from "@/lib/growth/news-edition-report";
+import { editionStreak, newsEditionReport, weeklyActivityPriority, weeklyActivitySkills } from "@/lib/growth/news-edition-report";
 import { LOCALES, LOCALE_NAMES, localePath } from "@/lib/i18n/config";
 import { dailyNewsTarget, publicationPace } from "@/lib/growth/news-day";
 import { prisma } from "@/lib/db";
@@ -174,10 +174,18 @@ export function ActivityWeek({ days }: { days: EditionReport["previous"] | null 
   const complete = days.reduce((sum, day) => sum + day.complete, 0);
   const held = days.reduce((sum, day) => sum + day.gaps.length, 0);
   const skills = weeklyActivitySkills(days);
+  const priority = weeklyActivityPriority(days);
   return <details id="news-activity-week" className="daily-editions">
     <summary>תרגול בכתבות משבעת הימים המלאים האחרונים · {complete - linked} כתבות מוכנות להוספת תרגול</summary>
     <p>לפי תאריך הפרסום בישראל, ללא היום הנוכחי. כל כתבה נספרת פעם אחת לפי מצבה כעת, גם אחרי שיצאה ממפת החדשות.</p>
     <p>עם תרגול מקושר {linked} מתוך {complete} כתבות בארבע שפות · בהמתנה להשלמת מהדורות או לבדיקתן {held}</p>
+    {priority && <p>
+      ימי פרסום עם כתבות מוכנות ללא תרגול מקושר {priority.daysWithGaps} מתוך {days.length}.{" "}
+      <a href={"#activity-gap-" + priority.date}>
+        לפער הגדול ביותר · <bdi>{priority.date}</bdi> · מספר כתבות {priority.count}
+      </a>
+      {priority.tied > 1 && <> · יש {priority.tied} ימים עם אותו פער. הקישור מוביל למוקדם שבהם.</>}
+    </p>}
     {complete > 0 && <section aria-labelledby="week-skill-coverage">
       <h4 id="week-skill-coverage">מיומנויות בתרגול השבועי · {skills.filter(s => s.stories > 0).length} מתוך {skills.length}</h4>
       <p>רק כתבות עם תרגול מקושר וארבע מהדורות מלאות נכללות כאן. כמה כתבות באותו יום נספרות כתאריך פרסום אחד בכל מיומנות.</p>
@@ -191,7 +199,9 @@ export function ActivityWeek({ days }: { days: EditionReport["previous"] | null 
       {day.published === 0 ? "לא פורסמו כתבות" : <>
         עם תרגול {day.linked} · ללא תרגול בארבע שפות {day.unlinked.length} · בהמתנה {day.gaps.length}
         {day.unlinked.length > 0 && <details>
-          <summary>פתיחת הכתבות ללא תרגול מקושר</summary>
+          <summary id={"activity-gap-" + day.date}>
+            פתיחת הכתבות ללא תרגול מקושר ליום <bdi>{day.date}</bdi>
+          </summary>
           <ul>{day.unlinked.map(item => <li key={item.href}>
             <a href={item.href} hrefLang="he"><bdi>{item.title}</bdi></a>
           </li>)}</ul>
