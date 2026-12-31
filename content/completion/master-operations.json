@@ -1,6 +1,6 @@
 {
   "specification": "Master Completion, Growth Intelligence & Autonomous Operations, sections 1–26",
-  "verifiedAt": "2026-12-31T13:09:20+00:00",
+  "verifiedAt": "2026-12-31T13:19:11+00:00",
   "verifiedRelease": "60cf3eaf82fcbee2bd990ddb1fcf3e5da4eaeb69",
   "worksheetsAutomation": "Automation_e58f29f628588191a7618304ed85e1d5",
   "growthAutomation": "Automation_129a876ce01081918ed3114a92204970",
@@ -4342,15 +4342,16 @@
       "inspectionUTC": "2026-12-31T03:19:24.108148822Z"
     },
     "latestLiveRecheck": {
-      "checkedAt": "2026-12-31T08:16:10+00:00",
+      "checkedAt": "2026-12-31T13:19:11+00:00",
       "release": "60cf3eaf82fcbee2bd990ddb1fcf3e5da4eaeb69",
       "eligibleCells": 2520,
       "verifiedUnions": 630,
       "belowMinimum": 0,
       "unpublishedCivics": 5,
       "earlierGradePages": 2,
-      "unchangedNewsPages": 8,
-      "evidence": "content/completion/worksheet-civics-dec31-pending.json#postGrowthRecheck"
+      "unchangedNewsPages": 28,
+      "evidence": "content/completion/worksheet-civics-dec31-pending.json#worksheetRecheckAfter822",
+      "searchReceipts": "content/completion/worksheet-civics-dec31-pending.json#worksheetRecheckAfter822/render/events"
     }
   },
   "studyWindowVerification": {

@@ -33402,5 +33402,1000 @@
       "other": "content/completion/worksheet-civics-dec31-pending.json#additionalURLsWithoutInspectionEvidence"
     },
     "discovery": "Public inventory {\n  '/learn': 2132,\n  '/worksheets': 7121,\n  '/magazine': 2260,\n  '/coloring': 400,\n  '/games': 60\n} Homepage [\n  '2,132שיעורים מוסברים',\n  '7,121דפי עבודה עם תשובות',\n  '2,260מדריכים במגזין',\n  '400דפי צביעה',\n  '60משחקי למידה'\n]\nChecked 15 sitemaps and 12 requested pages. Indexing unverified."
+  },
+  "worksheetRecheckAfter822": {
+    "checkedAt": "2026-12-31T13:19:11+00:00",
+    "release": "60cf3eaf82fcbee2bd990ddb1fcf3e5da4eaeb69",
+    "eligibleCells": 2520,
+    "verifiedUnions": 630,
+    "belowMinimum": 0,
+    "unpublishedCivics": 5,
+    "earlierGradePages": 2,
+    "unchangedNewsPages": 28,
+    "productionBranch": "claude/affectionate-wozniak-jp5i6d",
+    "handoff": "kitaalef-v2-handoff",
+    "bothTips": "396a81ebf48f6695710d9a65174887b27f556680",
+    "deploy": "dep-dcqu5n6k1f9s739g5ka0",
+    "failedCommits": [
+      "4cf07ef4bf96b5281988d1d1d83e18ebe34d0dd6",
+      "d09f3f5930a2a451ac621c187111dc1453427f16",
+      "3aa211271b4a701376c6a47031984c3963d3dfcf",
+      "11c7515c704698a8a2695b91f383b260d3e318f7",
+      "ca10fdce1d6e4a09226a00133823071d3f5c506e",
+      "261ab43dc6244a5e78fa71d5fca276a631d14bfa",
+      "fbd95504eeb48b07df27cbc9143c19a3e1ce07df"
+    ],
+    "render": {
+      "events": [
+        [
+          "2026-12-31T13:15:36.588864126Z",
+          "Search Console sitemap resubmit submitted 9 sitemap(s)"
+        ],
+        [
+          "2026-12-31T03:19:24.108148822Z",
+          "SEO coverage done 1 inspected 1 IndexNow 7262/13278 indexed"
+        ],
+        [
+          "2026-12-31T05:55:32.540981158Z",
+          "KitaAlef verified release canonicals 60cf3eaf82fcbee2bd990ddb1fcf3e5da4eaeb69 13278"
+        ],
+        [
+          "2026-12-31T05:55:35.4480188Z",
+          "IndexNow submitted {\"urls\":8,\"known\":13294}"
+        ],
+        [
+          "2026-12-31T05:55:35.256779925Z",
+          "IndexNow news catalogs {\"commit\":\"60cf3eaf82fcbee2bd990ddb1fcf3e5da4eaeb69\",\"status\":200,\"received\":\"2026-12-31T05:55:35.256Z\",\"revisions\":[{\"path\":\"/news\",\"date\":\"2026-12-31T04:45:42.388Z\"},{\"path\":\"/ar/news\",\"date\":\"2026-12-31T04:45:42.388Z\"},{\"path\":\"/en/news\",\"date\":\"2026-12-31T04:45:42.388Z\"},{\"path\":\"/ru/news\",\"date\":\"2026-12-31T04:45:42.388Z\"}]}"
+        ],
+        [
+          "2026-12-31T05:55:35.256886997Z",
+          "IndexNow news activities {\"commit\":\"60cf3eaf82fcbee2bd990ddb1fcf3e5da4eaeb69\",\"status\":200,\"received\":\"2026-12-31T05:55:35.256Z\",\"revisions\":[{\"path\":\"/news/utah-stream-cities\",\"date\":\"2026-12-31T04:45:42.388Z\"},{\"path\":\"/ar/news/utah-stream-cities\",\"date\":\"2026-12-31T04:45:42.388Z\"},{\"path\":\"/en/news/utah-stream-cities\",\"date\":\"2026-12-31T04:45:42.388Z\"},{\"path\":\"/ru/news/utah-stream-cities\",\"date\":\"2026-12-31T04:45:42.388Z\"}]}"
+        ]
+      ],
+      "failures": [
+        {
+          "id": "dep-dcr576tckfvc73euq7tg",
+          "status": "build_failed",
+          "commit": "4cf07ef4bf96b5281988d1d1d83e18ebe34d0dd6",
+          "finish": "2026-12-31T13:07:41.637527Z",
+          "pr": 822,
+          "logs": [
+            [
+              "2026-12-31T13:07:39.626438438Z",
+              "==> Build canceled: your workspace has run out of build pipeline minutes for the current billing period."
+            ]
+          ]
+        },
+        {
+          "id": "dep-dcr4d2vf3r2c7387e190",
+          "status": "build_failed",
+          "commit": "d09f3f5930a2a451ac621c187111dc1453427f16",
+          "finish": "2026-12-31T12:11:57.573087Z",
+          "pr": 821,
+          "logs": [
+            [
+              "2026-12-31T12:11:55.742722666Z",
+              "==> Build canceled: your workspace has run out of build pipeline minutes for the current billing period."
+            ]
+          ]
+        },
+        {
+          "id": "dep-dcr3gf7b9u1s73fmqbvg",
+          "status": "build_failed",
+          "commit": "3aa211271b4a701376c6a47031984c3963d3dfcf",
+          "finish": "2026-12-31T11:10:54.919321Z",
+          "pr": 820,
+          "logs": [
+            [
+              "2026-12-31T11:10:53.272041174Z",
+              "==> Build canceled: your workspace has run out of build pipeline minutes for the current billing period."
+            ]
+          ]
+        },
+        {
+          "id": "dep-dcr2miei0phs73eqv57g",
+          "status": "build_failed",
+          "commit": "11c7515c704698a8a2695b91f383b260d3e318f7",
+          "finish": "2026-12-31T10:15:39.876026Z",
+          "pr": 819,
+          "logs": [
+            [
+              "2026-12-31T10:15:38.104253664Z",
+              "==> Build canceled: your workspace has run out of build pipeline minutes for the current billing period."
+            ]
+          ]
+        },
+        {
+          "id": "dep-dcr1n00m7kps73ao0h10",
+          "status": "build_failed",
+          "commit": "ca10fdce1d6e4a09226a00133823071d3f5c506e",
+          "finish": "2026-12-31T09:08:19.276848Z",
+          "pr": 818,
+          "logs": [
+            [
+              "2026-12-31T09:08:17.657327462Z",
+              "==> Build canceled: your workspace has run out of build pipeline minutes for the current billing period."
+            ]
+          ]
+        },
+        {
+          "id": "dep-dcr0qsdckfvc73ep1j60",
+          "status": "build_failed",
+          "commit": "261ab43dc6244a5e78fa71d5fca276a631d14bfa",
+          "finish": "2026-12-31T08:08:19.662598Z",
+          "pr": 817,
+          "logs": [
+            [
+              "2026-12-31T08:08:17.909765979Z",
+              "==> Build canceled: your workspace has run out of build pipeline minutes for the current billing period."
+            ]
+          ]
+        },
+        {
+          "id": "dep-dcqvi7lbedkc7388c9cg",
+          "status": "build_failed",
+          "commit": "fbd95504eeb48b07df27cbc9143c19a3e1ce07df",
+          "finish": "2026-12-31T06:41:37.310602Z",
+          "pr": 816,
+          "logs": [
+            [
+              "2026-12-31T06:41:35.571155992Z",
+              "==> Build canceled: your workspace has run out of build pipeline minutes for the current billing period."
+            ]
+          ]
+        }
+      ],
+      "live": [
+        "dep-dcqu5n6k1f9s739g5ka0",
+        "live",
+        "60cf3eaf82fcbee2bd990ddb1fcf3e5da4eaeb69",
+        "2026-12-31T05:20:51.11168Z"
+      ]
+    },
+    "pending": {
+      "checkedAt": "2026-12-31T13:14:37.859746+00:00",
+      "release": "60cf3eaf82fcbee2bd990ddb1fcf3e5da4eaeb69",
+      "records": [
+        {
+          "path": "/worksheets/yard-committee-g56",
+          "http": 404,
+          "liveLastmod": null
+        },
+        {
+          "path": "/worksheets/private-notes-g56",
+          "http": 404,
+          "liveLastmod": null
+        },
+        {
+          "path": "/learn/students-have-a-say",
+          "http": 404,
+          "liveLastmod": null
+        },
+        {
+          "path": "/worksheets/grades/5/civics",
+          "http": 404,
+          "liveLastmod": null
+        },
+        {
+          "path": "/worksheets/grades/6/civics",
+          "http": 404,
+          "liveLastmod": null
+        },
+        {
+          "path": "/worksheets/grades/5",
+          "http": 200,
+          "liveLastmod": "2026-12-31T02:49:55.715Z"
+        },
+        {
+          "path": "/worksheets/grades/6",
+          "http": 200,
+          "liveLastmod": "2026-12-31T02:49:55.715Z"
+        }
+      ]
+    },
+    "stability": {
+      "at": "2026-12-31T13:16:05.981140+00:00",
+      "release": "60cf3eaf82fcbee2bd990ddb1fcf3e5da4eaeb69",
+      "inventoryUnchanged": true,
+      "preMergeNewsLastmod": {
+        "/news": "2026-12-31T04:45:42.388Z",
+        "/news/gardner-degree-share": "2026-12-31T00:32:13.303Z",
+        "/en/news": "2026-12-31T04:45:42.388Z",
+        "/en/news/gardner-degree-share": "2026-12-31T00:32:13.303Z",
+        "/ar/news": "2026-12-31T04:45:42.388Z",
+        "/ar/news/gardner-degree-share": "2026-12-31T00:32:13.303Z",
+        "/ru/news": "2026-12-31T04:45:42.388Z",
+        "/ru/news/gardner-degree-share": "2026-12-31T00:32:13.303Z",
+        "/news/maui-preschool-books": "2026-12-31T00:32:11.962Z",
+        "/en/news/maui-preschool-books": "2026-12-31T00:32:11.962Z",
+        "/ar/news/maui-preschool-books": "2026-12-31T00:32:11.962Z",
+        "/ru/news/maui-preschool-books": "2026-12-31T00:32:11.962Z",
+        "/news/washu-light-patterns": "2026-12-31T01:16:21.129Z",
+        "/en/news/washu-light-patterns": "2026-12-31T01:16:21.129Z",
+        "/ar/news/washu-light-patterns": "2026-12-31T01:16:21.129Z",
+        "/ru/news/washu-light-patterns": "2026-12-31T01:16:21.129Z",
+        "/news/hilo-geography-boards": "2026-12-31T00:32:24.668Z",
+        "/en/news/hilo-geography-boards": "2026-12-31T00:32:24.668Z",
+        "/ar/news/hilo-geography-boards": "2026-12-31T00:32:24.668Z",
+        "/ru/news/hilo-geography-boards": "2026-12-31T00:32:24.668Z",
+        "/news/utah-sardinia-recipes": "2026-12-31T00:32:26.504Z",
+        "/en/news/utah-sardinia-recipes": "2026-12-31T00:32:26.504Z",
+        "/ar/news/utah-sardinia-recipes": "2026-12-31T00:32:26.504Z",
+        "/ru/news/utah-sardinia-recipes": "2026-12-31T00:32:26.504Z",
+        "/news/uncg-document-wait": "2026-12-28T23:28:47.861Z",
+        "/en/news/uncg-document-wait": "2026-12-28T23:28:47.861Z",
+        "/ar/news/uncg-document-wait": "2026-12-28T23:28:47.861Z",
+        "/ru/news/uncg-document-wait": "2026-12-28T23:28:47.861Z"
+      }
+    },
+    "eligibleCoverage": {
+      "total": 2520,
+      "satisfied": 2520,
+      "remaining": 0,
+      "empty": 0
+    },
+    "counts": {
+      "api": {
+        "eligibleUrls": 7109,
+        "memberships": 26226,
+        "cells": 2520,
+        "passed": 2520,
+        "unions": 630,
+        "unionPassed": 630,
+        "minimum": 10,
+        "minUnion": 10,
+        "gaps": []
+      },
+      "exact": {
+        "eligibleUrls": 7068,
+        "memberships": 25998,
+        "cells": 2520,
+        "passed": 2520,
+        "unions": 630,
+        "unionPassed": 630,
+        "minimum": 10,
+        "minUnion": 10,
+        "gaps": []
+      },
+      "staticUniqueTasks": {
+        "eligibleUrls": 6568,
+        "memberships": 23987,
+        "cells": 2520,
+        "passed": 2520,
+        "unions": 630,
+        "unionPassed": 630,
+        "minimum": 10,
+        "minUnion": 10,
+        "gaps": []
+      },
+      "tasks": 25965,
+      "graded": 6108,
+      "review": 2141
+    },
+    "sameLesson": {
+      "rule": "Additional diagnostic only. Count distinct prompts at each level only when the worksheet’s own linked lesson covers the exact band. Official eligibility stays unchanged.",
+      "below": [],
+      "reviewPapers": 13,
+      "disjoint": 6
+    },
+    "matchedCells": 2520,
+    "matchedMinimum": 10,
+    "perBand": [
+      {
+        "band": "א",
+        "eligibleSubjects": 18,
+        "levelsAtTen": 30,
+        "unionsAtTen": 3
+      },
+      {
+        "band": "ב",
+        "eligibleSubjects": 27,
+        "levelsAtTen": 52,
+        "unionsAtTen": 10
+      },
+      {
+        "band": "ג",
+        "eligibleSubjects": 34,
+        "levelsAtTen": 44,
+        "unionsAtTen": 8
+      },
+      {
+        "band": "ד",
+        "eligibleSubjects": 49,
+        "levelsAtTen": 63,
+        "unionsAtTen": 6
+      },
+      {
+        "band": "ה",
+        "eligibleSubjects": 50,
+        "levelsAtTen": 63,
+        "unionsAtTen": 7
+      },
+      {
+        "band": "ו",
+        "eligibleSubjects": 50,
+        "levelsAtTen": 62,
+        "unionsAtTen": 7
+      },
+      {
+        "band": "ז",
+        "eligibleSubjects": 59,
+        "levelsAtTen": 93,
+        "unionsAtTen": 3
+      },
+      {
+        "band": "ח",
+        "eligibleSubjects": 59,
+        "levelsAtTen": 97,
+        "unionsAtTen": 4
+      },
+      {
+        "band": "ט",
+        "eligibleSubjects": 61,
+        "levelsAtTen": 96,
+        "unionsAtTen": 6
+      },
+      {
+        "band": "י",
+        "eligibleSubjects": 44,
+        "levelsAtTen": 74,
+        "unionsAtTen": 11
+      },
+      {
+        "band": "יא",
+        "eligibleSubjects": 44,
+        "levelsAtTen": 74,
+        "unionsAtTen": 11
+      },
+      {
+        "band": "יב",
+        "eligibleSubjects": 44,
+        "levelsAtTen": 74,
+        "unionsAtTen": 11
+      },
+      {
+        "band": "אקדמיה",
+        "eligibleSubjects": 21,
+        "levelsAtTen": 58,
+        "unionsAtTen": 4
+      },
+      {
+        "band": "גן 5–6",
+        "eligibleSubjects": 21,
+        "levelsAtTen": 51,
+        "unionsAtTen": 9
+      },
+      {
+        "band": "גן 3–4",
+        "eligibleSubjects": 18,
+        "levelsAtTen": 51,
+        "unionsAtTen": 8
+      },
+      {
+        "band": "גן 4–5",
+        "eligibleSubjects": 22,
+        "levelsAtTen": 55,
+        "unionsAtTen": 8
+      },
+      {
+        "band": "גן 2–3",
+        "eligibleSubjects": 9,
+        "levelsAtTen": 18,
+        "unionsAtTen": 3
+      }
+    ],
+    "previousManifest": "content/completion/worksheet-fc6b18ce-live.json#staticBuild",
+    "manifestMatched": 6619,
+    "existingPrintPages": 13238,
+    "repeatChecks": "Exact match to the recorded input hashes, counts, level prompt audit, matched lesson sets, language review, all floor and language filter result hashes, 15 child sitemap hashes, public pages, guest gates, ten civics previews and road safety results.",
+    "filterIntervals": {
+      "floor": {
+        "start": "2026-12-31T13:14:04.637449+00:00",
+        "end": "2026-12-31T13:17:31.054752+00:00"
+      },
+      "langfilters": {
+        "start": "2026-12-31T13:14:05.349115+00:00",
+        "end": "2026-12-31T13:15:28.781460+00:00"
+      }
+    },
+    "sourceRefresh": {
+      "url": "https://www.unicef.org/child-rights-convention/convention-text",
+      "refreshHTTP": 403,
+      "at": "2026-12-31T13:14:05.978026+00:00",
+      "savedSourceSHA256": "68ecdc4479689fd95d6f0caaf3d06c4e53f764f725fd0ff341574737ca308317",
+      "checks": [
+        "Article 12",
+        "right to express those views freely",
+        "due weight in accordance with the age and maturity of the child",
+        "Article 16",
+        "arbitrary or unlawful interference with his or her privacy"
+      ],
+      "schedules": [
+        "BRRB",
+        "RBBR"
+      ]
+    },
+    "nasaRecheck": {
+      "sha256": "716b8334d5cc200ce24a87f15b24a7ff878ffd04e200ec943cd28894cdecce5e",
+      "originalByteMatch": false,
+      "verifiedFacts": 6
+    },
+    "ballot": {
+      "at": "2026-12-31T13:14:08.870483+00:00",
+      "worksheet": "/worksheets/class-secret-ballot-count-g3",
+      "lesson": "/learn/knesset-voting-and-candidacy-age",
+      "backlink": true,
+      "titleSearch": true,
+      "searchNoindex": true,
+      "guest": [
+        [
+          "action",
+          401
+        ],
+        [
+          "file",
+          401
+        ]
+      ]
+    },
+    "browser": {
+      "url": "https://kitaalef.com/worksheets/class-secret-ballot-count-g3",
+      "results": [
+        {
+          "width": 320,
+          "card": true,
+          "detail": true,
+          "focus": true,
+          "gate": true,
+          "violations": [],
+          "review": [
+            "color-contrast"
+          ]
+        },
+        {
+          "width": 390,
+          "card": true,
+          "detail": true,
+          "focus": true,
+          "gate": true,
+          "violations": [],
+          "review": [
+            "color-contrast"
+          ]
+        },
+        {
+          "width": 430,
+          "card": true,
+          "detail": true,
+          "focus": true,
+          "gate": true,
+          "violations": [],
+          "review": [
+            "color-contrast"
+          ]
+        },
+        {
+          "width": 768,
+          "card": true,
+          "detail": true,
+          "focus": true,
+          "gate": true,
+          "violations": [],
+          "review": [
+            "color-contrast"
+          ]
+        },
+        {
+          "width": 1440,
+          "card": true,
+          "detail": true,
+          "focus": true,
+          "gate": true,
+          "violations": [],
+          "review": [
+            "color-contrast"
+          ]
+        }
+      ]
+    },
+    "installed": {
+      "width": 500,
+      "standalone": true,
+      "url": "https://kitaalef.com/worksheets/class-secret-ballot-count-g3#stage-1",
+      "dialog": true
+    },
+    "contrast": {
+      "check": "Computed foreground and first opaque background. With an 8% image over white, use a black image for the lower bound.",
+      "reviewed": 18,
+      "ratios": {
+        "5.46": 2,
+        "7.36": 4,
+        "12.39": 12
+      },
+      "minimum": 5.46
+    },
+    "signedOriginals": "Reopened two existing local civics originals and two planetary years originals. Matched prior hashes and decoded every footer. No authorized production signature available.",
+    "inspectionQueue": {
+      "active": 2604,
+      "additional": 253,
+      "reference": "content/completion/worksheet-civics-dec31-pending.json#activeInspectionPaths",
+      "other": "content/completion/worksheet-civics-dec31-pending.json#additionalURLsWithoutInspectionEvidence"
+    },
+    "discovery": "Public inventory {\n  '/learn': 2132,\n  '/worksheets': 7121,\n  '/magazine': 2260,\n  '/coloring': 400,\n  '/games': 60\n} Homepage [\n  '2,132שיעורים מוסברים',\n  '7,121דפי עבודה עם תשובות',\n  '2,260מדריכים במגזין',\n  '400דפי צביעה',\n  '60משחקי למידה'\n]\nChecked 15 sitemaps and 12 requested pages. Indexing unverified.",
+    "floorAnalysis": {
+      "all": {
+        "band": null,
+        "pairs": 630,
+        "cells": 2520,
+        "officialCellsAtMinimum": 1055,
+        "matchedCellsAtMinimum": 1197,
+        "matchedUnionsAtMinimum": 224,
+        "officialUnionsAtMinimum": 119,
+        "byLevel": {
+          "בסיס": 323,
+          "ביניים": 321,
+          "יישום": 229,
+          "העמקה": 324
+        }
+      },
+      "byBand": [
+        {
+          "band": "א",
+          "pairs": 18,
+          "cells": 72,
+          "officialCellsAtMinimum": 30,
+          "matchedCellsAtMinimum": 36,
+          "matchedUnionsAtMinimum": 9,
+          "officialUnionsAtMinimum": 3,
+          "byLevel": {
+            "בסיס": 9,
+            "ביניים": 9,
+            "יישום": 9,
+            "העמקה": 9
+          }
+        },
+        {
+          "band": "ב",
+          "pairs": 27,
+          "cells": 108,
+          "officialCellsAtMinimum": 52,
+          "matchedCellsAtMinimum": 55,
+          "matchedUnionsAtMinimum": 13,
+          "officialUnionsAtMinimum": 10,
+          "byLevel": {
+            "בסיס": 14,
+            "ביניים": 14,
+            "יישום": 13,
+            "העמקה": 14
+          }
+        },
+        {
+          "band": "ג",
+          "pairs": 34,
+          "cells": 136,
+          "officialCellsAtMinimum": 44,
+          "matchedCellsAtMinimum": 47,
+          "matchedUnionsAtMinimum": 11,
+          "officialUnionsAtMinimum": 8,
+          "byLevel": {
+            "בסיס": 12,
+            "ביניים": 12,
+            "יישום": 11,
+            "העמקה": 12
+          }
+        },
+        {
+          "band": "ד",
+          "pairs": 49,
+          "cells": 196,
+          "officialCellsAtMinimum": 63,
+          "matchedCellsAtMinimum": 71,
+          "matchedUnionsAtMinimum": 14,
+          "officialUnionsAtMinimum": 6,
+          "byLevel": {
+            "בסיס": 19,
+            "ביניים": 19,
+            "יישום": 14,
+            "העמקה": 19
+          }
+        },
+        {
+          "band": "ה",
+          "pairs": 50,
+          "cells": 200,
+          "officialCellsAtMinimum": 63,
+          "matchedCellsAtMinimum": 73,
+          "matchedUnionsAtMinimum": 16,
+          "officialUnionsAtMinimum": 7,
+          "byLevel": {
+            "בסיס": 19,
+            "ביניים": 19,
+            "יישום": 16,
+            "העמקה": 19
+          }
+        },
+        {
+          "band": "ו",
+          "pairs": 50,
+          "cells": 200,
+          "officialCellsAtMinimum": 62,
+          "matchedCellsAtMinimum": 72,
+          "matchedUnionsAtMinimum": 15,
+          "officialUnionsAtMinimum": 7,
+          "byLevel": {
+            "בסיס": 19,
+            "ביניים": 19,
+            "יישום": 15,
+            "העמקה": 19
+          }
+        },
+        {
+          "band": "ז",
+          "pairs": 59,
+          "cells": 236,
+          "officialCellsAtMinimum": 93,
+          "matchedCellsAtMinimum": 102,
+          "matchedUnionsAtMinimum": 12,
+          "officialUnionsAtMinimum": 3,
+          "byLevel": {
+            "בסיס": 30,
+            "ביניים": 29,
+            "יישום": 13,
+            "העמקה": 30
+          }
+        },
+        {
+          "band": "ח",
+          "pairs": 59,
+          "cells": 236,
+          "officialCellsAtMinimum": 97,
+          "matchedCellsAtMinimum": 106,
+          "matchedUnionsAtMinimum": 13,
+          "officialUnionsAtMinimum": 4,
+          "byLevel": {
+            "בסיס": 31,
+            "ביניים": 30,
+            "יישום": 14,
+            "העמקה": 31
+          }
+        },
+        {
+          "band": "ט",
+          "pairs": 61,
+          "cells": 244,
+          "officialCellsAtMinimum": 96,
+          "matchedCellsAtMinimum": 104,
+          "matchedUnionsAtMinimum": 14,
+          "officialUnionsAtMinimum": 6,
+          "byLevel": {
+            "בסיס": 30,
+            "ביניים": 29,
+            "יישום": 15,
+            "העמקה": 30
+          }
+        },
+        {
+          "band": "י",
+          "pairs": 44,
+          "cells": 176,
+          "officialCellsAtMinimum": 74,
+          "matchedCellsAtMinimum": 78,
+          "matchedUnionsAtMinimum": 15,
+          "officialUnionsAtMinimum": 11,
+          "byLevel": {
+            "בסיס": 21,
+            "ביניים": 21,
+            "יישום": 15,
+            "העמקה": 21
+          }
+        },
+        {
+          "band": "יא",
+          "pairs": 44,
+          "cells": 176,
+          "officialCellsAtMinimum": 74,
+          "matchedCellsAtMinimum": 78,
+          "matchedUnionsAtMinimum": 15,
+          "officialUnionsAtMinimum": 11,
+          "byLevel": {
+            "בסיס": 21,
+            "ביניים": 21,
+            "יישום": 15,
+            "העמקה": 21
+          }
+        },
+        {
+          "band": "יב",
+          "pairs": 44,
+          "cells": 176,
+          "officialCellsAtMinimum": 74,
+          "matchedCellsAtMinimum": 78,
+          "matchedUnionsAtMinimum": 15,
+          "officialUnionsAtMinimum": 11,
+          "byLevel": {
+            "בסיס": 21,
+            "ביניים": 21,
+            "יישום": 15,
+            "העמקה": 21
+          }
+        },
+        {
+          "band": "אקדמיה",
+          "pairs": 21,
+          "cells": 84,
+          "officialCellsAtMinimum": 58,
+          "matchedCellsAtMinimum": 63,
+          "matchedUnionsAtMinimum": 9,
+          "officialUnionsAtMinimum": 4,
+          "byLevel": {
+            "בסיס": 18,
+            "ביניים": 18,
+            "יישום": 9,
+            "העמקה": 18
+          }
+        },
+        {
+          "band": "גן 5–6",
+          "pairs": 21,
+          "cells": 84,
+          "officialCellsAtMinimum": 51,
+          "matchedCellsAtMinimum": 57,
+          "matchedUnionsAtMinimum": 12,
+          "officialUnionsAtMinimum": 9,
+          "byLevel": {
+            "בסיס": 15,
+            "ביניים": 15,
+            "יישום": 12,
+            "העמקה": 15
+          }
+        },
+        {
+          "band": "גן 3–4",
+          "pairs": 18,
+          "cells": 72,
+          "officialCellsAtMinimum": 51,
+          "matchedCellsAtMinimum": 67,
+          "matchedUnionsAtMinimum": 15,
+          "officialUnionsAtMinimum": 8,
+          "byLevel": {
+            "בסיס": 17,
+            "ביניים": 17,
+            "יישום": 16,
+            "העמקה": 17
+          }
+        },
+        {
+          "band": "גן 4–5",
+          "pairs": 22,
+          "cells": 88,
+          "officialCellsAtMinimum": 55,
+          "matchedCellsAtMinimum": 74,
+          "matchedUnionsAtMinimum": 17,
+          "officialUnionsAtMinimum": 8,
+          "byLevel": {
+            "בסיס": 18,
+            "ביניים": 19,
+            "יישום": 18,
+            "העמקה": 19
+          }
+        },
+        {
+          "band": "גן 2–3",
+          "pairs": 9,
+          "cells": 36,
+          "officialCellsAtMinimum": 18,
+          "matchedCellsAtMinimum": 36,
+          "matchedUnionsAtMinimum": 9,
+          "officialUnionsAtMinimum": 3,
+          "byLevel": {
+            "בסיס": 9,
+            "ביניים": 9,
+            "יישום": 9,
+            "העמקה": 9
+          }
+        }
+      ],
+      "languageShortfalls": [
+        {
+          "band": "ה",
+          "subject": "אזרחות",
+          "hebrewByLevel": {
+            "בסיס": 8,
+            "ביניים": 8,
+            "יישום": 8,
+            "העמקה": 8
+          },
+          "matchedByLevel": {
+            "בסיס": 10,
+            "ביניים": 10,
+            "יישום": 10,
+            "העמקה": 10
+          },
+          "matchedUnion": 10
+        },
+        {
+          "band": "ו",
+          "subject": "אזרחות",
+          "hebrewByLevel": {
+            "בסיס": 8,
+            "ביניים": 8,
+            "יישום": 8,
+            "העמקה": 8
+          },
+          "matchedByLevel": {
+            "בסיס": 10,
+            "ביניים": 10,
+            "יישום": 10,
+            "העמקה": 10
+          },
+          "matchedUnion": 10
+        },
+        {
+          "band": "ז",
+          "subject": "לוח השנה",
+          "hebrewByLevel": {
+            "בסיס": 8,
+            "ביניים": 8,
+            "יישום": 8,
+            "העמקה": 8
+          },
+          "matchedByLevel": {
+            "בסיס": 10,
+            "ביניים": 10,
+            "יישום": 10,
+            "העמקה": 10
+          },
+          "matchedUnion": 10
+        },
+        {
+          "band": "ח",
+          "subject": "לוח השנה",
+          "hebrewByLevel": {
+            "בסיס": 8,
+            "ביניים": 8,
+            "יישום": 8,
+            "העמקה": 8
+          },
+          "matchedByLevel": {
+            "בסיס": 10,
+            "ביניים": 10,
+            "יישום": 10,
+            "העמקה": 10
+          },
+          "matchedUnion": 10
+        },
+        {
+          "band": "ט",
+          "subject": "לוח השנה",
+          "hebrewByLevel": {
+            "בסיס": 8,
+            "ביניים": 8,
+            "יישום": 8,
+            "העמקה": 8
+          },
+          "matchedByLevel": {
+            "בסיס": 10,
+            "ביניים": 10,
+            "יישום": 10,
+            "העמקה": 10
+          },
+          "matchedUnion": 10
+        },
+        {
+          "band": "י",
+          "subject": "ערבית",
+          "hebrewByLevel": {
+            "בסיס": 6,
+            "ביניים": 6,
+            "יישום": 6,
+            "העמקה": 6
+          },
+          "matchedByLevel": {
+            "בסיס": 12,
+            "ביניים": 12,
+            "יישום": 12,
+            "העמקה": 12
+          },
+          "matchedUnion": 12
+        },
+        {
+          "band": "יא",
+          "subject": "ערבית",
+          "hebrewByLevel": {
+            "בסיס": 6,
+            "ביניים": 6,
+            "יישום": 6,
+            "העמקה": 6
+          },
+          "matchedByLevel": {
+            "בסיס": 12,
+            "ביניים": 12,
+            "יישום": 12,
+            "העמקה": 12
+          },
+          "matchedUnion": 12
+        },
+        {
+          "band": "יב",
+          "subject": "ערבית",
+          "hebrewByLevel": {
+            "בסיס": 6,
+            "ביניים": 6,
+            "יישום": 6,
+            "העמקה": 6
+          },
+          "matchedByLevel": {
+            "בסיס": 12,
+            "ביניים": 12,
+            "יישום": 12,
+            "העמקה": 12
+          },
+          "matchedUnion": 12
+        },
+        {
+          "band": "גן 5–6",
+          "subject": "ערבית",
+          "hebrewByLevel": {
+            "בסיס": 4,
+            "ביניים": 4,
+            "יישום": 4,
+            "העמקה": 4
+          },
+          "matchedByLevel": {
+            "בסיס": 10,
+            "ביניים": 10,
+            "יישום": 10,
+            "העמקה": 10
+          },
+          "matchedUnion": 10
+        }
+      ]
+    },
+    "independentExamples": {
+      "checkedAt": "2026-12-31T13:17:37.913679+00:00",
+      "scope": "Independent arithmetic against the stated exercises. Legal exceptions and eligibility rules remain for primary-source review.",
+      "values": {
+        "class-secret-ballot-count-g3": {
+          "absent": 2,
+          "valid": 28,
+          "plurality": 13,
+          "majority": false
+        },
+        "voting-age-by-birth-date-g3": {
+          "onOrBeforeCutoff": [
+            true,
+            false,
+            true,
+            true
+          ]
+        },
+        "voting-age-family-election-day-x2": {
+          "countsByThreshold": [
+            4,
+            3
+          ]
+        },
+        "school-ages-na1": {
+          "agesInRange": 2,
+          "inclusiveYears": 3
+        }
+      }
+    },
+    "closingInventory": "2026-12-31T13:19:10.321Z",
+    "liveInputs": {
+      "api/learning/worksheet-coverage": "c8bdb7eb62b3c16addf5dfba0666f0f4ababa02859d0441410317808d648ccfd",
+      "sitemaps/worksheets.xml": "da2fe36df8b71259264442d6e386496ca7cfe5b62ee800061c74db8ed06ff2c0",
+      "sitemaps/learning.xml": "da2d6f9a61114ac43d985b385ad4ee65bf38f2a828bd91c6ef7319be355bf391"
+    },
+    "sourceHold": {
+      "url": "https://main.knesset.gov.il/EN/activity/Documents/BasicLawsPDF/BasicLawTheKnesset.pdf",
+      "http": 473,
+      "at": "2026-12-31T13:17:02Z",
+      "reason": "Unavailable. Check the statutory exceptions with a current official text."
+    },
+    "sitemapCheck": "2026-12-31T13:15:06.750786+00:00",
+    "pendingRoadSafety": "2026-12-31T13:15:20.569353+00:00",
+    "searchNote": "Nine sitemap submissions on December 31. The earlier IndexNow receipts concern News. No individual verdict for pending civics URLs.",
+    "scope": "Read-only live verification. No new worksheet, release or provider submission triggered. See the earlier print and authorization receipts for the isolated build."
   }
 }
