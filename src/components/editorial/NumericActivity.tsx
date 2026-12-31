@@ -1,6 +1,6 @@
 "use client";
 
-import { useState } from "react";
+import { useState, type ReactNode } from "react";
 import styles from "./ClassroomLab.module.css";
 
 type Text = {
@@ -32,12 +32,13 @@ function revealControl(control: HTMLElement) {
   });
 }
 
-export function NumericActivity({ anchor, title, text: t, choices, solutions }: {
+export function NumericActivity({ anchor, title, text: t, choices, solutions, pictures }: {
   anchor: string;
   title: string;
   text: Text;
   choices: string[][];
   solutions: number[];
+  pictures?: readonly ReactNode[];
 }) {
   const [answers, setAnswers] = useState<Record<number, string>>({});
   const [checked, setChecked] = useState(false);
@@ -45,8 +46,8 @@ export function NumericActivity({ anchor, title, text: t, choices, solutions }: 
   return <section id={anchor} tabIndex={-1} className={styles.lab} onFocus={event => revealControl(event.target)} aria-labelledby={anchor + "-title"}>
     <h2 id={anchor + "-title"}>{title}</h2>
     <p>{t.intro}</p>
-    <dl className={styles.records}>{t.records.map((record, i) => <div key={i}>
-      <dt>{t.rounds[i]}</dt><dd>{record}</dd>
+    <dl className={styles.records} data-pictures={pictures ? "" : undefined}>{t.records.map((record, i) => <div key={i}>
+      <dt>{t.rounds[i]}</dt><dd>{pictures?.[i]}{record}</dd>
     </div>)}</dl>
     <div className={styles.evidence} data-numeric="">
       {t.questions.map((question, id) => <label key={id}>

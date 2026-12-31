@@ -27,6 +27,19 @@
 .map { display: block; width: min(100%, 25rem); margin: 1rem auto; background: white; border-radius: .75rem; }
 @media print { .map { max-width: 16rem; } }
 .records { display: grid; gap: .7rem; }
+.records[data-pictures] { grid-template-columns: repeat(3, minmax(0, 1fr)); margin-block: 1rem; }
+.records[data-pictures] > div { border: 1px solid #9caac2; border-radius: .65rem; padding: .5rem; text-align: center; }
+.records[data-pictures] svg { display: block; width: min(100%, 9rem); height: auto; margin: .25rem auto; }
+@media screen and (max-width: 580px) {
+  .records[data-pictures] { grid-template-columns: 1fr; }
+  .records[data-pictures] > div { display: grid; grid-template-columns: 5rem 1fr; text-align: start; column-gap: .75rem; }
+  .records[data-pictures] dt { grid-column: 2; }
+  .records[data-pictures] dd { display: contents; }
+  .records[data-pictures] svg { grid-area: 1 / 1 / 3 / 2; align-self: center; }
+}
+@media print {
+  .records[data-pictures] svg { width: 5rem; }
+}
 .records dt { font-weight: 700; }
 .records dd { margin: 0; }
 .evidence { display: grid; gap: 1rem; }

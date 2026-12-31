@@ -95,6 +95,20 @@ export function RecentEditions({ data }: { data: EditionReport["recent"] | null 
         )}</ul>}
       {data.candidates.length > 0 && <a href="#activity-candidates">לרשימת הכתבות לפי מועד היציאה מהמפה</a>}
     </details>
+    {data.sourceDeadlines.length > 0 && <details id="activity-deadlines">
+      <summary>איזו כתבה תצא ראשונה ממפת החדשות בכל מקור?</summary>
+      <p>לכל מקור מאומת מוצגת הכתבה הקרובה ביותר ליציאה מבין הכתבות בארבע שפות שעדיין אין להן תרגול מקושר. השעות לפי שעון ישראל. הכתבות יישארו בארכיון.</p>
+      <ol>{data.sourceDeadlines.map(({ host, next, dueSoon }) =>
+        <li key={host}>
+          <strong><bdi dir="ltr">{host}</bdi></strong>{" · "}
+          <time dateTime={next.expires} dir="ltr">{new Date(next.expires).toLocaleString("he-IL", {
+            timeZone: "Asia/Jerusalem", dateStyle: "short", timeStyle: "short",
+          })}</time>
+          <br /><a lang="he" href={next.href}>{next.title}</a>
+          <br />כתבות ללא תרגול שיצאו ממקור זה בשש השעות הקרובות · {dueSoon}
+        </li>
+      )}</ol>
+    </details>}
     <details id="activity-candidates">
       <summary>כתבות בארבע שפות ללא תרגול מקושר · {data.candidates.length} · מתוכן יצאו ממפת החדשות בשש השעות הקרובות {data.dueSoon}</summary>
       <p>כל כתבה נספרת פעם אחת. הראשונות ברשימה יצאו ראשונות ממפת החדשות. לפני הכנת תרגול בדקו את המקור ואת התאמתו לגיל הלומדים.</p>

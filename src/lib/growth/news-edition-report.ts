@@ -114,6 +114,7 @@ export function recentEditions(now: Date, rows: (Publication & { publishedAt: Da
   // sitemap limit. Never propose a new activity while translations are held.
   const withoutActivity = included.filter(item => item.locale === "he" && !item.activity);
   const candidates = withoutActivity.filter(item => item.complete).reverse().map(item => ({
+    host: item.host,
     title: item.title,
     href: localePath("he", "/news/" + item.slug),
     expires: new Date(item.until).toISOString(),
@@ -145,7 +146,18 @@ export function recentEditions(now: Date, rows: (Publication & { publishedAt: Da
   }
   const bySource = [...sources.values()].sort((a, b) =>
     b.ready - a.ready || b.held - a.held || (a.host ?? "").localeCompare(b.host ?? ""));
+  // Candidates are already ordered by expiry. Keep the earliest deadline
+  // for each verified publisher, without assigning unknown evidence a host.
+  const deadlines = new Map<string, { next: typeof candidates[number]; dueSoon: number }>();
+  for (const item of candidates) {
+    if (!item.host) continue;
+    const deadline = deadlines.get(item.host) ?? { next: item, dueSoon: 0 };
+    if (item.withinSixHours) deadline.dueSoon++;
+    deadlines.set(item.host, deadline);
+  }
+  const sourceDeadlines = Array.from(deadlines, ([host, value]) => ({ host, ...value }));
   return {
+    sourceDeadlines,
     bySource,
     skills,
     stories: new Set(included.map(item => item.slug)).size,
