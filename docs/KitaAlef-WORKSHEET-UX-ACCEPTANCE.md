@@ -1,5 +1,7 @@
 # Worksheet UX and curriculum correction — integrated with latest preview implementation
 
+[December 31 · Live worksheet recount and pending grades 5–6 civics](KitaAlef-CIVICS-2026-12-31.md) · [Evidence](../content/completion/worksheet-civics-dec31-pending.json)
+
 [December 31 · Planetary years for grades 4–6 · Hebrew worksheet gaps](KitaAlef-PLANETARY-YEARS-2026-12-31.md) · [Live checks](../content/completion/worksheet-fc6b18ce-live.json)
 
 [December 31 · Grades 4–6 study skills and Hebrew worksheet gaps](KitaAlef-REVISION-CARDS-2026-12-31.md) · [Live checks](../content/completion/worksheet-d82732e3-live.json)
