@@ -1,5 +1,7 @@
 # KitaAlef Growth Intelligence — implementation and acceptance
 
+[December 31 · Click-through rates and weekly activity coverage, deployment pending](KitaAlef-READING-RATES-2026-12-31.md) · [Evidence](../content/completion/reading-rates-dec31-pending.json)
+
 [December 31 · Survey nonresponse and the weekly publisher gap export, deployment pending](KitaAlef-SURVEY-BOUNDS-2026-12-31.md) · [Checks](../content/completion/survey-bounds-dec31-pending.json)
 
 [December 31 · Energy per batch and weekly activity totals by publisher, deployment pending](KitaAlef-BATCH-ENERGY-2026-12-31.md) · [Checks](../content/completion/batch-energy-dec31-pending.json)
