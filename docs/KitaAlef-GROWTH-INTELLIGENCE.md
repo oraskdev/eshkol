@@ -1,5 +1,7 @@
 # KitaAlef Growth Intelligence — implementation and acceptance
 
+[December 31 · Missing measurements and weekly skill links, deployment pending](KitaAlef-MONITOR-DAYS-2026-12-31.md) · [Checks](../content/completion/monitor-days-dec31-pending.json)
+
 [December 31 · Processing time ranges and weekly activity priorities, deployment pending](KitaAlef-WAIT-RANGES-2026-12-31.md) · [Checks](../content/completion/wait-ranges-dec31-pending.json)
 
 [December 31 · Recipe proportions and weekly skills, deployment pending](KitaAlef-RECIPE-SCALE-2026-12-31.md) · [Checks](../content/completion/recipe-scale-dec31-pending.json)
