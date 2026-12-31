@@ -43,15 +43,27 @@ function editionsForDay(date: string, rows: Publication[]) {
   };
 }
 
+const activityByAnchor = new Map(activities.map(activity => [activity.anchor, activity]));
+
 // Count original stories and distinct publication dates independently.
 // Multiple activities on one busy date must not suggest wider daily coverage.
-export function weeklyActivitySkills(days: Pick<ReturnType<typeof editionsForDay>, "anchors">[]) {
+export function weeklyActivitySkills(days: Pick<ReturnType<typeof editionsForDay>, "date" | "anchors">[]) {
   return newsSkills.map(skill => {
-    const perDay = days.map(day => day.anchors.filter(anchor => skill.anchors.includes(anchor)).length);
+    // Only anchors from fully published, source-matched editions can supply links.
+    const examples = days.flatMap(day => day.anchors.flatMap(anchor => {
+      const activity = activityByAnchor.get(anchor);
+      if (!activity || !skill.anchors.includes(anchor)) return [];
+      return [{
+        date: day.date,
+        href: localePath("he", "/news/" + activity.slug) + "#" + anchor,
+        title: activity.title.he,
+      }];
+    }));
     return {
+      examples,
       label: skill.copy.he[0],
-      stories: perDay.reduce((total, count) => total + count, 0),
-      dates: perDay.filter(count => count > 0).length,
+      stories: examples.length,
+      dates: new Set(examples.map(example => example.date)).size,
     };
   });
 }

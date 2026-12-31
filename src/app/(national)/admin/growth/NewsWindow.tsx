@@ -192,6 +192,13 @@ export function ActivityWeek({ days }: { days: EditionReport["previous"] | null 
       <ul>{skills.map(skill => <li key={skill.label}>
         <strong>{skill.label}</strong>{" · "}
         {skill.stories ? <>כתבות {skill.stories} · ימי פרסום {skill.dates}</> : "ללא תרגול מקושר השבוע"}
+        {skill.examples.length > 0 && <details>
+          <summary>פתיחת תרגילים במיומנות <bdi>{skill.label}</bdi></summary>
+          <ul>{skill.examples.map(example => <li key={example.href}>
+            <time dir="ltr" dateTime={example.date}>{example.date}</time>{" · "}
+            <a href={example.href} hrefLang="he"><bdi>{example.title}</bdi></a>
+          </li>)}</ul>
+        </details>}
       </li>)}</ul>
     </section>}
     <ul>{days.map(day => <li key={day.date}>

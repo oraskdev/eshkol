@@ -35,6 +35,13 @@ export const bridgeRouteTitle = {
   ru: "Карта мостов · Какой путь до библиотеки короче?",
 } satisfies Record<Locale, string>;
 
+export const monitorDaysTitle = {
+  he: "מדידות לאורך מסלול · כמה נתונים חסרים?",
+  en: "Measurements along a route · How many readings are missing?",
+  ar: "القياس على طول مسار · كم قراءة مفقودة؟",
+  ru: "Измерения вдоль маршрута · Сколько значений пропущено?",
+} satisfies Record<Locale, string>;
+
 export const waitRangesTitle = {
   he: "השוואת טווחי זמן · כמה ימים נחסכו בטיפול בטופס?",
   en: "Comparing time ranges · How many processing days were saved?",
@@ -107,6 +114,7 @@ export const archiveEvidenceTitle = {
 
 // Expose a link only after matching its public story in the requested language.
 export const activities = [
+  { slug: "berkeley-oakland-air-grid", anchor: "monitor-days", title: monitorDaysTitle },
   { slug: "uncg-document-wait", anchor: "wait-ranges", title: waitRangesTitle },
   { slug: "utah-sardinia-recipes", anchor: "recipe-scale", title: recipeScaleTitle },
   { slug: "hilo-geography-boards", anchor: "map-layers", title: mapLayersTitle },
