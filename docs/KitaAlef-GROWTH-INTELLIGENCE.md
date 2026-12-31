@@ -1,5 +1,7 @@
 # KitaAlef Growth Intelligence — implementation and acceptance
 
+[December 31 · Stream averages in four languages and newsroom skill coverage](KitaAlef-STREAM-MEANS-2026-12-31.md) · [Live checks](../content/completion/stream-means-dec31-live.json)
+
 [December 31 · Ten education reports and daily source counts](KitaAlef-NEWS-2026-12-31.md) · [Live checks](../content/completion/news-dec31-live.json)
 
 [December 30 · Comparing annual grant budgets in four languages](KitaAlef-ANNUAL-BUDGET-2026-12-30.md) · [Live checks](../content/completion/annual-budget-dec30-live.json)

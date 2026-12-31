@@ -1,7 +1,7 @@
 {
   "specification": "Master Completion, Growth Intelligence & Autonomous Operations, sections 1–26",
-  "verifiedAt": "2026-12-31T03:57:45+00:00",
-  "verifiedRelease": "fc6b18ce2e3f8a636788fc44d9d35abe563a713b",
+  "verifiedAt": "2026-12-31T05:58:54+00:00",
+  "verifiedRelease": "60cf3eaf82fcbee2bd990ddb1fcf3e5da4eaeb69",
   "worksheetsAutomation": "Automation_e58f29f628588191a7618304ed85e1d5",
   "growthAutomation": "Automation_129a876ce01081918ed3114a92204970",
   "terms": "Coverage pairs without age-matched primary evidence are tracked separately. Public URLs, distinct worked prompts, explanation sections, computer capabilities and provider index membership are different measurements.",
@@ -12,12 +12,12 @@
       "target": "Both active branches, PR 84 and subsequent approved PRs",
       "verifiedProductionCount": null,
       "remaining": "Future independent authoring may create new pending changes",
-      "qualityVerification": "PRs #811 and #812 merged normally to both branches. PR #724 stayed separate.",
+      "qualityVerification": "Regular merge of #815 to both branches. Release verified on Render. Worksheet PR #724 remains separate.",
       "dependencies": "GitHub and Render deployment receipts",
       "status": "verified_release",
-      "productionEvidence": "content/completion/news-dec31-live.json",
+      "productionEvidence": "content/completion/stream-means-dec31-live.json",
       "nextAction": "Review ancestry, preserve publisher changes and merge tested work.",
-      "lastCheckedAt": "2026-12-31T01:48:28+00:00",
+      "lastCheckedAt": "2026-12-31T05:58:54+00:00",
       "grantLabEvidence": "content/completion/grant-lab-dec27-live.json"
     },
     {
@@ -31,7 +31,8 @@
       "status": "in_progress",
       "productionEvidence": "content/completion/dec22-news-live.json",
       "nextAction": "Refresh counts and outstanding work from each validated release.",
-      "lastCheckedAt": "2026-12-21T23:42:16.800863+00:00"
+      "lastCheckedAt": "2026-12-21T23:42:16.800863+00:00",
+      "streamMeansEvidence": "content/completion/stream-means-dec31-live.json"
     },
     {
       "section": "3",
@@ -39,12 +40,12 @@
       "target": "20 useful actionable sections on desktop, tablet and mobile",
       "verifiedProductionCount": null,
       "remaining": "Open until item-level acceptance",
-      "qualityVerification": "Tested daily primary source counts with ten public story fixtures and four roles. The report returns only matching source host names and counts. No production super-admin session used.",
+      "qualityVerification": "The national news panel counts distinct reviewed stories by skill and shows the effect of the next expiry. Verified five periods and four roles locally. Signed-in live access remains unverified.",
       "dependencies": "Authenticated super-admin review",
       "status": "in_progress",
-      "productionEvidence": "content/completion/news-dec31-live.json",
+      "productionEvidence": "content/completion/stream-means-dec31-live.json",
       "nextAction": "Verify every section, date selector, drilldown, export, theme and access role.",
-      "lastCheckedAt": "2026-12-31T01:48:28+00:00",
+      "lastCheckedAt": "2026-12-31T05:58:54+00:00",
       "calendarInventoryEvidence": "content/completion/calendar-outlook-live.json",
       "indexingHistoryEvidence": "content/completion/decimal-grids-live.json",
       "indexingHistoryVerification": "Stored Google snapshots separate indexed, inspected and unchecked URLs. Verified missing dates, empty history, stale totals, zero and unknown counts on an isolated database. Live privileged verification remains pending.",
@@ -119,7 +120,8 @@
       "inspectionSectionsEvidence": "content/completion/place-value-live.json",
       "inspectionSectionsVerification": "Verified the latest section totals and independent sitewide outcomes on an isolated database. Missing or inconsistent data is unavailable. Live privileged verification remains pending.",
       "inspectionSectionEvidence": "content/completion/two-way-inspection-live.json",
-      "inspectionSectionChecks": "The saved inspection snapshot now records state counts by section. The dashboard validates both margins before showing issue-specific steps. Verified in isolation with browser and database tests. Await scheduled provider data and a production national-admin comparison."
+      "inspectionSectionChecks": "The saved inspection snapshot now records state counts by section. The dashboard validates both margins before showing issue-specific steps. Verified in isolation with browser and database tests. Await scheduled provider data and a production national-admin comparison.",
+      "streamMeansEvidence": "content/completion/stream-means-dec31-live.json"
     },
     {
       "section": "7",
@@ -175,7 +177,8 @@
       "binaryStorageEvidence": "content/completion/binary-storage-live.json",
       "sortingLinksEvidence": "content/completion/sorting-links-live.json",
       "practiceBankEvidence": "content/completion/practice-bank-live.json",
-      "inventoryEvidence": "content/completion/weighted-practice-dec20-live.json"
+      "inventoryEvidence": "content/completion/weighted-practice-dec20-live.json",
+      "streamMeansEvidence": "content/completion/stream-means-dec31-live.json"
     },
     {
       "section": "10",
@@ -262,12 +265,12 @@
       "target": "Independent verified discovery, publishing, corrections and retractions",
       "verifiedProductionCount": null,
       "remaining": "Verify sustained news publication, correction and retraction runs, source review holds and provider receipts.",
-      "qualityVerification": "Ten stories in all four languages. Verified 40 titles, bylines, full text, language links, answer examples, illustrations and news feeds. The Al-Qasemi notice remained on hold.",
+      "qualityVerification": "December 31 has ten stories and 40 complete editions. Verified the revised activity and worked answers in four languages. All 68 held paths returned 404.",
       "dependencies": "Official sources and Render scheduler",
       "status": "in_progress",
-      "productionEvidence": "content/completion/news-dec31-live.json",
+      "productionEvidence": "content/completion/stream-means-dec31-live.json",
       "nextAction": "Keep Stockholm under correction review and Al-Qasemi on hold while the publisher refuses the robots check. Recheck both January 1 leads before any publication.",
-      "lastCheckedAt": "2026-12-31T01:48:28+00:00",
+      "lastCheckedAt": "2026-12-31T05:58:54+00:00",
       "newsHoldsEvidence": "content/completion/division-news-live.json",
       "newsHoldsVerification": "Verified a previously missed Library of Congress teaching article against the first-party feed. Five isolated holds grouped by four reasons without free text. Live privileged verification remains pending.",
       "draftChecksEvidence": "content/completion/primes-draft-live.json",
@@ -300,12 +303,12 @@
       "target": "824 research groups, 4739 phrases and ongoing canonical discovery",
       "verifiedProductionCount": null,
       "remaining": "Open until item-level acceptance",
-      "qualityVerification": "Updated discovery and verified 2,604 active paths and 253 additional URLs in public sitemaps. Individual indexing unresolved.",
+      "qualityVerification": "Eight existing URLs passed live discovery. IndexNow returned HTTP 200. Carry 2,604 active and 253 additional URLs forward for inspection.",
       "dependencies": "Crawl, keyword review, authorized providers",
       "status": "in_progress",
-      "productionEvidence": "content/completion/worksheet-fc6b18ce-live.json",
+      "productionEvidence": "content/completion/stream-means-dec31-live.json",
       "nextAction": "Carry 2,604 active paths and 253 other unresolved URLs through existing inspection quotas. Include the twelve grades 4–6 science and space paths.",
-      "lastCheckedAt": "2026-12-31T03:57:45+00:00",
+      "lastCheckedAt": "2026-12-31T05:58:54+00:00",
       "lessonNavigationEvidence": "content/completion/sorting-links-live.json",
       "lessonNavigationCheck": "Matched by age, subject and language. Verified canonical links on ten live pages. Ranking and traffic outcomes remain unconfirmed.",
       "lastLessonCheck": "2026-12-12T14:28:51.605237+00:00",
@@ -321,12 +324,12 @@
       "target": 14,
       "verifiedProductionCount": 15,
       "remaining": "Search provider inspection receipts for individual URLs and review of remaining static revision dates.",
-      "qualityVerification": "Verified all 15 sitemap children, including News. Confirmed December 31 lastmod for two papers, nine catalog pages and one lesson (UTC).",
+      "qualityVerification": "All 15 child maps passed. The 492 regular news URLs include all 80 editions in the 48-hour window. The eight revised paths have matching modification dates.",
       "dependencies": "Root index and both provider properties",
       "status": "in_progress",
-      "productionEvidence": "content/completion/worksheet-fc6b18ce-live.json",
+      "productionEvidence": "content/completion/stream-means-dec31-live.json",
       "nextAction": "Attach verified modification metadata to changed static lessons and confirm provider read evidence when authorized.",
-      "lastCheckedAt": "2026-12-31T03:57:45+00:00",
+      "lastCheckedAt": "2026-12-31T05:58:54+00:00",
       "indexingHistoryEvidence": "content/completion/decimal-grids-live.json",
       "indexingHistoryVerification": "Stored Google snapshots separate indexed, inspected and unchecked URLs. Verified missing dates, empty history, stale totals, zero and unknown counts on an isolated database. Live privileged verification remains pending.",
       "inspectionSectionsEvidence": "content/completion/place-value-live.json",
@@ -347,12 +350,12 @@
       "target": "Public centres, resource screens and both admin experiences",
       "verifiedProductionCount": null,
       "remaining": "Open until item-level acceptance",
-      "qualityVerification": "Tested grades 4–6 science and space discovery, two worksheets and linked pages from 320 to 1440 px. Checked keyboard behavior and Chromium installation.",
+      "qualityVerification": "Checked the four news hubs and articles at five widths from 320 to 1440. Activity axe and keyboard checks passed. Physical devices remain open.",
       "dependencies": "Public approval criteria, authenticated screenshots",
       "status": "in_progress",
-      "productionEvidence": "content/completion/worksheet-fc6b18ce-live.json",
+      "productionEvidence": "content/completion/stream-means-dec31-live.json",
       "nextAction": "Continue production screenshots and visual comparison on five viewport widths.",
-      "lastCheckedAt": "2026-12-31T03:57:45+00:00",
+      "lastCheckedAt": "2026-12-31T05:58:54+00:00",
       "calendarRangeEvidence": "content/completion/calendar-ranges-live.json",
       "calendarRangeVerification": "Private role tests verified ordered review links for ended schedules. New public date windows, calendar sitemap and print verified live. Live national session still unverified."
     },
@@ -362,12 +365,12 @@
       "target": "All approved public-first and protected-action journeys",
       "verifiedProductionCount": null,
       "remaining": "Open until item-level acceptance",
-      "qualityVerification": "Production build and browser journeys passed. Anonymous requests to 12 protected paths redirected to login without CSV responses and carried noindex.",
+      "qualityVerification": "GitHub installed PWA journeys passed. Production redirected 14 anonymous national requests to login, including exports.",
       "dependencies": "Local fixtures, production allowed accounts",
       "status": "in_progress",
-      "productionEvidence": "content/completion/news-dec28-live.json",
+      "productionEvidence": "content/completion/stream-means-dec31-live.json",
       "nextAction": "Recheck accessibility, installed mode, offline boundaries and recovery flows.",
-      "lastCheckedAt": "2026-12-28T01:41:35+00:00",
+      "lastCheckedAt": "2026-12-31T05:58:54+00:00",
       "recoveryEvidence": "content/completion/image-sizing-live.json",
       "recoveryChecks": "Installed worker served offline navigation and returned online. Isolated replay of production worker preserved gateway status and filtered library URLs. Uncontrolled first visits remain exposed during restarts.",
       "budgetPracticeEvidence": "content/completion/paired-views-budget-live.json",
@@ -398,7 +401,8 @@
       "geographySourceEvidence": "content/completion/group-statistics-live.json",
       "geographySourceVerification": "Checked four first-party pages against their feed. The updated parser accepted three article bodies and rejected one containing contact information. Source extraction alone earns no publication credit.",
       "newsWindowEvidence": "content/completion/news-window-shopping-live.json",
-      "newsWindowChecks": "Matched held records to current topics and tested hidden, empty and all-held states in isolated tests. Production guest restrictions passed. Live signed-in provider comparison remains unconfirmed."
+      "newsWindowChecks": "Matched held records to current topics and tested hidden, empty and all-held states in isolated tests. Production guest restrictions passed. Live signed-in provider comparison remains unconfirmed.",
+      "streamMeansEvidence": "content/completion/stream-means-dec31-live.json"
     },
     {
       "section": "22",
@@ -411,7 +415,8 @@
       "status": "in_progress",
       "productionEvidence": "content/completion/news-dec30-live.json",
       "nextAction": "Verify closed-period reports, comparison thresholds and alert resolution.",
-      "lastCheckedAt": "2026-12-30T01:11:10+00:00"
+      "lastCheckedAt": "2026-12-30T01:11:10+00:00",
+      "streamMeansEvidence": "content/completion/stream-means-dec31-live.json"
     },
     {
       "section": "23",
@@ -430,7 +435,8 @@
       "storageCheck": "The owner panel compares free disk space against the illustration reserve. Isolated role checks passed. Live privileged confirmation and actual infrastructure invoices remain open.",
       "lastStorageCheck": "2026-12-12T13:18:45.246576+00:00",
       "variantEvidence": "content/completion/image-sizing-live.json",
-      "variantChecks": "One requested cover variant wrote one file in an isolated comparison. Two sizes each of an illustrated story and a fallback cover remained byte-identical across deployment. No live disk savings inferred."
+      "variantChecks": "One requested cover variant wrote one file in an isolated comparison. Two sizes each of an illustrated story and a fallback cover remained byte-identical across deployment. No live disk savings inferred.",
+      "streamMeansEvidence": "content/completion/stream-means-dec31-live.json"
     },
     {
       "section": "24",
@@ -438,12 +444,12 @@
       "target": "Strict national role boundary, protected files and no private public caches",
       "verifiedProductionCount": null,
       "remaining": "Open until item-level acceptance",
-      "qualityVerification": "Super admin allowed. Guests, classroom admins and teachers denied in isolated role checks. Live anonymous checks included private views and exports.",
+      "qualityVerification": "No private dashboard material returned to anonymous requests. Local role and export tests passed. No privileged production session.",
       "dependencies": "Authorised accounts and regression tests",
       "status": "in_progress",
-      "productionEvidence": "content/completion/news-dec31-live.json",
+      "productionEvidence": "content/completion/stream-means-dec31-live.json",
       "nextAction": "Verify all routes and exports under guest, classroom admin and super-admin roles.",
-      "lastCheckedAt": "2026-12-31T01:48:28+00:00",
+      "lastCheckedAt": "2026-12-31T05:58:54+00:00",
       "worksheetChecks": {
         "checkedAt": "2026-12-31T03:57:45+00:00",
         "receipt": "content/completion/worksheet-fc6b18ce-live.json",
@@ -456,12 +462,12 @@
       "target": "Build, tests, live captures, full crawler, PWA, admin and public evidence",
       "verifiedProductionCount": null,
       "remaining": "Authorized production dashboard capture, provider outcomes, physical devices and unverified flows remain open.",
-      "qualityVerification": "Recorded IndexNow, sitemap and inspection logs. GA4 returned api-disabled. Completion logs do not verify report or alert delivery.",
+      "qualityVerification": "Recorded the release, browser checks, A4 prints, IndexNow acknowledgments and pre-release Search Console aggregates. Provider attribution and delivery remain unverified.",
       "dependencies": "Current release and authorized production session",
       "status": "in_progress",
-      "productionEvidence": "content/completion/news-dec31-live.json",
+      "productionEvidence": "content/completion/stream-means-dec31-live.json",
       "nextAction": "Attach production receipts and identify credentials or environments still needed.",
-      "lastCheckedAt": "2026-12-31T01:48:28+00:00",
+      "lastCheckedAt": "2026-12-31T05:58:54+00:00",
       "calendarRangeEvidence": "content/completion/calendar-ranges-live.json",
       "calendarRangeVerification": "Private role tests verified ordered review links for ended schedules. New public date windows, calendar sitemap and print verified live. Live national session still unverified.",
       "budgetPracticeEvidence": "content/completion/paired-views-budget-live.json",
@@ -487,7 +493,8 @@
       "status": "in_progress",
       "productionEvidence": "content/completion/worksheet-fc6b18ce-live.json",
       "nextAction": "Continue live product work until remaining targets and quality criteria pass.",
-      "lastCheckedAt": "2026-12-31T03:57:45+00:00"
+      "lastCheckedAt": "2026-12-31T03:57:45+00:00",
+      "streamMeansEvidence": "content/completion/stream-means-dec31-live.json"
     },
     {
       "section": "27",
@@ -500,7 +507,8 @@
       "status": "in_progress",
       "productionEvidence": "content/completion/picture-votes-dec28-live.json",
       "nextAction": "Review more early years topics with primary sources. Coordinate any worksheet needs with the worksheet track.",
-      "lastCheckedAt": "2026-12-28T21:00:42+00:00"
+      "lastCheckedAt": "2026-12-28T21:00:42+00:00",
+      "streamMeansEvidence": "content/completion/stream-means-dec31-live.json"
     }
   ],
   "content": {
@@ -511,9 +519,9 @@
       "qualityVerification": "Production acceptance counts for the verified release. Sitemap counts and unreviewed publications are excluded from acceptance.",
       "dependencies": "Verified educational resources",
       "status": "met",
-      "productionEvidence": "content/completion/dec20-news-live.json",
+      "productionEvidence": "content/completion/stream-means-dec31-live.json",
       "nextAction": "Verify current production and complete remaining educational scope",
-      "lastCheckedAt": "2026-12-29T22:06:32+00:00"
+      "lastCheckedAt": "2026-12-31T05:58:17.762Z"
     },
     "lessons": {
       "target": 2000,
@@ -522,9 +530,9 @@
       "qualityVerification": "Production acceptance count on fc6b18ce was 2,132. Read from the public progress endpoint after publication.",
       "dependencies": "Verified educational resources",
       "status": "met",
-      "productionEvidence": "content/completion/worksheet-fc6b18ce-live.json",
+      "productionEvidence": "content/completion/stream-means-dec31-live.json",
       "nextAction": "Verify current production and complete remaining educational scope",
-      "lastCheckedAt": "2026-12-31T03:57:45+00:00"
+      "lastCheckedAt": "2026-12-31T05:58:17.762Z"
     },
     "worksheets": {
       "target": 5000,
@@ -545,9 +553,9 @@
       "qualityVerification": "Live editorial acceptance inventory. Individual play checks and source reliability over time are separate.",
       "dependencies": "Verified educational resources",
       "status": "complete",
-      "productionEvidence": "content/completion/weighted-practice-dec20-live.json",
+      "productionEvidence": "content/completion/stream-means-dec31-live.json",
       "nextAction": "Verify current production and complete remaining educational scope",
-      "lastCheckedAt": "2026-12-29T22:06:32+00:00"
+      "lastCheckedAt": "2026-12-31T05:58:17.762Z"
     },
     "games": {
       "target": 30,
@@ -556,9 +564,9 @@
       "qualityVerification": "Live editorial acceptance inventory. Individual play checks and source reliability over time are separate.",
       "dependencies": "Verified educational resources",
       "status": "complete",
-      "productionEvidence": "content/completion/weighted-practice-dec20-live.json",
+      "productionEvidence": "content/completion/stream-means-dec31-live.json",
       "nextAction": "Verify current production and complete remaining educational scope",
-      "lastCheckedAt": "2026-12-29T22:06:32+00:00"
+      "lastCheckedAt": "2026-12-31T05:58:17.762Z"
     },
     "calendarPages": {
       "target": 100,
@@ -567,9 +575,9 @@
       "qualityVerification": "Resource-level acceptance receipts and live catalogue; further review tracked separately",
       "dependencies": "Verified educational resources",
       "status": "complete",
-      "productionEvidence": "content/completion/dec20-news-live.json",
+      "productionEvidence": "content/completion/stream-means-dec31-live.json",
       "nextAction": "Verify current production and complete remaining educational scope",
-      "lastCheckedAt": "2026-12-29T22:06:32+00:00"
+      "lastCheckedAt": "2026-12-31T05:58:17.762Z"
     },
     "institutions": {
       "target": 40,
@@ -578,9 +586,9 @@
       "qualityVerification": "Resource-level acceptance receipts and live catalogue; further review tracked separately",
       "dependencies": "Verified educational resources",
       "status": "complete",
-      "productionEvidence": "content/completion/dec20-news-live.json",
+      "productionEvidence": "content/completion/stream-means-dec31-live.json",
       "nextAction": "Verify current production and complete remaining educational scope",
-      "lastCheckedAt": "2026-12-29T22:06:32+00:00"
+      "lastCheckedAt": "2026-12-31T05:58:17.762Z"
     },
     "healthyNewsSources": {
       "target": 100,
@@ -589,9 +597,9 @@
       "qualityVerification": "Public progress endpoint measured at 2026-12-31T01:48:11.073Z",
       "dependencies": "Verified educational resources",
       "status": "met",
-      "productionEvidence": "content/completion/news-dec31-live.json",
+      "productionEvidence": "content/completion/stream-means-dec31-live.json",
       "nextAction": "Recheck the 48-hour education feed count on the existing worker. Keep failed or stale feeds outside the total.",
-      "lastCheckedAt": "2026-12-31T01:48:28+00:00"
+      "lastCheckedAt": "2026-12-31T05:58:17.762Z"
     },
     "publicPagesExcludingNews": {
       "target": 9600,
@@ -600,9 +608,9 @@
       "qualityVerification": "Production acceptance count on fc6b18ce was 12,148. Read from the public progress endpoint after publication.",
       "dependencies": "Verified educational resources",
       "status": "met",
-      "productionEvidence": "content/completion/worksheet-fc6b18ce-live.json",
+      "productionEvidence": "content/completion/stream-means-dec31-live.json",
       "nextAction": "Verify current production and complete remaining educational scope",
-      "lastCheckedAt": "2026-12-31T03:57:45+00:00"
+      "lastCheckedAt": "2026-12-31T05:58:17.762Z"
     },
     "reviewedIntents": {
       "target": 824,
@@ -611,9 +619,9 @@
       "qualityVerification": "Resource-level acceptance receipts and live catalogue; further review tracked separately",
       "dependencies": "Verified educational resources",
       "status": "complete",
-      "productionEvidence": "content/completion/dec20-news-live.json",
+      "productionEvidence": "content/completion/stream-means-dec31-live.json",
       "nextAction": "Verify current production and complete remaining educational scope",
-      "lastCheckedAt": "2026-12-29T22:06:32+00:00"
+      "lastCheckedAt": "2026-12-31T05:58:17.762Z"
     },
     "reviewedPhrases": {
       "target": 4739,
@@ -622,9 +630,9 @@
       "qualityVerification": "Resource-level acceptance receipts and live catalogue; further review tracked separately",
       "dependencies": "Verified educational resources",
       "status": "complete",
-      "productionEvidence": "content/completion/dec20-news-live.json",
+      "productionEvidence": "content/completion/stream-means-dec31-live.json",
       "nextAction": "Verify current production and complete remaining educational scope",
-      "lastCheckedAt": "2026-12-29T22:06:32+00:00"
+      "lastCheckedAt": "2026-12-31T05:58:17.762Z"
     },
     "workedExercises": {
       "target": 50000,
@@ -633,9 +641,9 @@
       "qualityVerification": "Production acceptance count on fc6b18ce was 53,539. Read from the public progress endpoint after publication.",
       "dependencies": "Verified educational resources",
       "status": "met",
-      "productionEvidence": "content/completion/worksheet-fc6b18ce-live.json",
+      "productionEvidence": "content/completion/stream-means-dec31-live.json",
       "nextAction": "Sample age fit, clarity and mathematical variety in each skill. Preserve the independent solver and repeat delivery checks on revision.",
-      "lastCheckedAt": "2026-12-31T03:57:45+00:00"
+      "lastCheckedAt": "2026-12-31T05:58:17.762Z"
     },
     "detailedExplanations": {
       "target": 1000,
@@ -644,9 +652,9 @@
       "qualityVerification": "Production acceptance count on fc6b18ce was 1,034. Read from the public progress endpoint after publication.",
       "dependencies": "Verified educational resources",
       "status": "complete",
-      "productionEvidence": "content/completion/worksheet-fc6b18ce-live.json",
+      "productionEvidence": "content/completion/stream-means-dec31-live.json",
       "nextAction": "Verify current production and complete remaining educational scope",
-      "lastCheckedAt": "2026-12-31T03:57:45+00:00"
+      "lastCheckedAt": "2026-12-31T05:58:17.762Z"
     },
     "calendarAndInstitutionPages": {
       "target": 300,
@@ -655,12 +663,12 @@
       "qualityVerification": "300 unique sets of dates and titles. Checked the canonical, caption, official links and all 2,885 rows against the live release. For the twelve additions, verified 168 rows against 13 source publications and checked all twelve A4 prints.",
       "dependencies": "Verified educational resources",
       "status": "met",
-      "productionEvidence": "content/completion/dec20-news-live.json",
+      "productionEvidence": "content/completion/stream-means-dec31-live.json",
       "nextAction": "Review changed schedules and source failures. Keep the current 300 distinct calendars useful and revisit expired entries.",
-      "lastCheckedAt": "2026-12-29T22:06:32+00:00"
+      "lastCheckedAt": "2026-12-31T05:58:17.762Z"
     }
   },
-  "deployment": "dep-dcqse35bedkc7384tm0g",
+  "deployment": "dep-dcqu5n6k1f9s739g5ka0",
   "automationReceipts": [
     {
       "id": "Automation_e58f29f628588191a7618304ed85e1d5",
@@ -4897,5 +4905,25 @@
       "source.washu.edu": 1
     },
     "nextDayLeads": "content/completion/news-dec31-live.json#nextDayLeads"
+  },
+  "streamMeansVerification": {
+    "report": "docs/KitaAlef-STREAM-MEANS-2026-12-31.md",
+    "evidence": "content/completion/stream-means-dec31-live.json",
+    "checkedAt": "2026-12-31T05:58:54+00:00",
+    "release": "60cf3eaf82fcbee2bd990ddb1fcf3e5da4eaeb69",
+    "deployment": "dep-dcqu5n6k1f9s739g5ka0",
+    "stories": 10,
+    "counts": {
+      "he": 10,
+      "en": 10,
+      "ar": 10,
+      "ru": 10
+    },
+    "shortfall": 0,
+    "activity": "stream-means",
+    "indexNowAcknowledged": 8,
+    "pendingInspectionFile": "content/completion/stream-means-dec31-live.json#activeInspectionPaths",
+    "inspectionPending": 2604,
+    "additionalUnresolved": 253
   }
 }
