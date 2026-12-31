@@ -1,7 +1,7 @@
 import { editionInspections, newsInspections } from "@/lib/growth/news-inspections";
 import { currentSubmissions } from "./GradeSubmissions";
 import { newsReceipts } from "@/lib/growth/news-catalog-receipts";
-import { editionStreak, newsEditionReport, weeklyActivityPriority, weeklyActivitySkills, weeklyActivitySources } from "@/lib/growth/news-edition-report";
+import { editionStreak, newsEditionReport, weeklyActivityDays, weeklyActivityPriority, weeklyActivitySkills, weeklyActivitySources } from "@/lib/growth/news-edition-report";
 import { LOCALES, LOCALE_NAMES, localePath } from "@/lib/i18n/config";
 import { dailyNewsTarget, publicationPace } from "@/lib/growth/news-day";
 import { prisma } from "@/lib/db";
@@ -175,11 +175,26 @@ export function ActivityWeek({ days, day }: { days: EditionReport["previous"] | 
   const held = days.reduce((sum, day) => sum + day.gaps.length, 0);
   const skills = weeklyActivitySkills(days);
   const priority = weeklyActivityPriority(days);
+  const coverage = weeklyActivityDays(days);
   const sources = weeklyActivitySources(days);
   return <details id="news-activity-week" className="daily-editions">
     <summary>תרגול בכתבות משבעת הימים המלאים האחרונים · {complete - linked} כתבות מוכנות להוספת תרגול</summary>
     <p>לפי תאריך הפרסום בישראל, ללא היום הנוכחי. כל כתבה נספרת פעם אחת לפי מצבה כעת, גם אחרי שיצאה ממפת החדשות.</p>
     <p>עם תרגול מקושר {linked} מתוך {complete} כתבות בארבע שפות · בהמתנה להשלמת מהדורות או לבדיקתן {held}</p>
+    <section aria-labelledby="week-activity-days">
+      <h4 id="week-activity-days">כיסוי התרגול לפי ימי פרסום</h4>
+      {coverage.ready > 0 ? <p>
+        ימים עם כתבות בארבע שפות {coverage.ready} · תרגול לכל הכתבות המוכנות {coverage.full} ·
+        תרגול לחלקן {coverage.partial} · ללא תרגול {coverage.uncovered.length}
+      </p> : <p>אין עדיין כתבות בארבע שפות בתקופה זו.</p>}
+      {coverage.excluded > 0 && <p>ימים ללא כתבה מוכנה בארבע שפות שהוצאו מהחישוב {coverage.excluded}</p>}
+      {coverage.uncovered.length > 0 && <>
+        <p>בחרו יום להוספת התרגול הראשון שלו, מהישן לחדש.</p>
+        <ul>{coverage.uncovered.map(date => <li key={date}>
+          <a href={"#activity-gap-" + date}>כתבות ללא תרגול ביום <time dir="ltr" dateTime={date}>{date}</time></a>
+        </li>)}</ul>
+      </>}
+    </section>
     {priority && <p>
       ימי פרסום עם כתבות מוכנות ללא תרגול מקושר {priority.daysWithGaps} מתוך {days.length}.{" "}
       <a href={"#activity-gap-" + priority.date}>

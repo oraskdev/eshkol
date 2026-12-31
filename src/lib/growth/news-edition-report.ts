@@ -106,6 +106,20 @@ export function weeklyActivitySources(days: Pick<ReturnType<typeof editionsForDa
     || b.stories - a.stories || (a.host ?? "").localeCompare(b.host ?? ""));
 }
 
+// A day with no complete editions cannot tell us anything about activity coverage.
+export function weeklyActivityDays(days: readonly Pick<ReturnType<typeof editionsForDay>, "date" | "linked" | "complete">[]) {
+  const ready = days.filter(day => day.complete > 0);
+  const uncovered = ready.filter(day => day.linked === 0).map(day => day.date).sort();
+  const full = ready.filter(day => day.linked === day.complete).length;
+  return {
+    ready: ready.length,
+    full,
+    partial: ready.length - full - uncovered.length,
+    uncovered,
+    excluded: days.length - ready.length,
+  };
+}
+
 // Rank ready originals only. Keep the chronological rows in their existing order.
 export function weeklyActivityPriority(days: readonly { date: string; unlinked: readonly unknown[] }[]) {
   const gaps = days.filter(day => day.unlinked.length > 0)

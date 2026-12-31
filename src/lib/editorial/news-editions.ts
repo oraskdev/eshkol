@@ -38,6 +38,7 @@ const sharedRevisions: Readonly<Record<string, string>> = {
   "clemson-internship-goal": "2026-12-31T16:50:17.675Z",
   "washu-light-magnetism": "2026-12-31T17:47:04.558Z",
   "marquette-king-service-series": "2026-12-31T18:50:50.377Z",
+  "hawaii-research-list": "2026-12-31T19:46:24.471Z",
   "boise-geology-mentoring": "2026-12-31T15:50:15.347Z",
   "exeter-mistletoe-record-scale": "2026-12-31T14:50:59.325Z",
   "berkeley-oakland-air-grid": "2026-12-31T13:49:57.983Z",
