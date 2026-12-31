@@ -106,6 +106,24 @@ async function load(params: Props["params"]) {
   return { ...page, sheets, heading, scienceWithSpace };
 }
 
+const arabicReading: Record<string, { question: string; sentence: string; solution: string }> = {
+  "10": {
+    question: "איזו מילה מראה שהספרים מיועדים לכל תלמיד?",
+    sentence: "لكل طالب حق اختيار كتاب من المكتبة.",
+    solution: "המילה كل כוללת כל תלמיד. בפתיחה לכל תלמיד, האות ل מציינת למי ניתנת הזכות לבחור ספר מהספרייה.",
+  },
+  "11": {
+    question: "למה חוזר הכינוי בסוף המשפט על התערוכה?",
+    sentence: "زار الطلاب المعرض وكتبوا تقريرا عنه.",
+    solution: "הכינוי ه במילה عنه מתייחס לתערוכה, المعرض, שהיא שם בזכר בערבית. התלמידים ביקרו בתערוכה וכתבו עליה דוח.",
+  },
+  "12": {
+    question: "האם מותר להגיש ארבע הצעות לעיתון?",
+    sentence: "يمكن لكل طالب تقديم ثلاثة اقتراحات على الأكثر.",
+    solution: "לא. הביטוי على الأكثر מציב גבול עליון של שלוש הצעות. אילו היה כתוב على الأقل, שלוש היו המינימום וגם ארבע היו אפשריות.",
+  },
+};
+
 const calendarCases: Record<string, { question: string; hint: string; solution: string }> = {
   "7": {
     question: "כמה דפים צריך ליומן חודשי של שנתיים?",
@@ -142,7 +160,9 @@ export async function generateMetadata({ params }: Props) {
   return publicMetadata(
     path,
     `${heading} להדפסה – חינם, עם פתרונות | KitaAlef`,
-    subject.slug === "hebrew-calendar"
+    subject.slug === "arabic" && arabicReading[grade.slug]
+      ? `${sheets.length} ${heading} עם פתרונות. ${arabicReading[grade.slug].question} תרגול הבנת הנקרא בערבית ספרותית, כינויים ומילות יחס.`
+      : subject.slug === "hebrew-calendar"
       ? `${sheets.length} ${heading} עם פתרונות. ${calendarCases[grade.slug].question} מתרגלים ספירת חודשים, שנים מעוברות וחישובי מולד.`
       : subject.slug === "civics"
       ? `${sheets.length} ${heading} עם פתרונות. ${civicsCases[grade.slug].question} מתרגלים קבלת החלטות במועצת התלמידים, פרטיות והשתתפות בבחירות.`
@@ -172,6 +192,7 @@ export async function generateMetadata({ params }: Props) {
 
 export default async function Page({ params }: Props) {
   const { grade, subject, path, sheets, heading, scienceWithSpace } = await load(params);
+  const reading = subject.slug === "arabic" && arabicReading[grade.slug];
   const calendar = subject.slug === "hebrew-calendar" && calendarCases[grade.slug];
   const civics = subject.slug === "civics" && civicsCases[grade.slug];
   const space = subject.slug === "space-science" && spaceChallenges[grade.slug];
@@ -209,6 +230,14 @@ export default async function Page({ params }: Props) {
               כדי לבדוק אם רמז אחד מספיק לזיהוי כוכב לכת, השוו בין <Link href="/worksheets/orbit-labels-g46">לוחות השנה בתערוכה</Link>.
             </p>
             <Link href={gradePath(grade) + "/space-science"}>עוד דפי מדע וחלל {grade.name}</Link>
+          </section>
+        )}
+        {reading && (
+          <section aria-labelledby="arabic-reading-question">
+            <h2 id="arabic-reading-question">{reading.question}</h2>
+            <p lang="ar" dir="rtl">{reading.sentence}</p>
+            <details><summary>בדקו את התשובה</summary><p>{reading.solution}</p></details>
+            <Link href="/learn/arabic-rights-close-reading">קריאה מדויקת של סעיף בערבית ותרגומו לעברית</Link>
           </section>
         )}
         {calendar && (
