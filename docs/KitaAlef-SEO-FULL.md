@@ -1,5 +1,7 @@
 # KitaAlef · Production, content and SEO acceptance
 
+[December 31 · Planetary years for grades 4–6 · Hebrew worksheet gaps](KitaAlef-PLANETARY-YEARS-2026-12-31.md) · [Live checks](../content/completion/worksheet-fc6b18ce-live.json)
+
 [December 31 · Ten education reports and daily source counts](KitaAlef-NEWS-2026-12-31.md) · [Live checks](../content/completion/news-dec31-live.json)
 
 [December 31 · Grades 4–6 study skills and Hebrew worksheet gaps](KitaAlef-REVISION-CARDS-2026-12-31.md) · [Live checks](../content/completion/worksheet-d82732e3-live.json)
