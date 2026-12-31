@@ -25,6 +25,7 @@ import { editionRevision, modifiedDate, editionsFor, newsAuthor, newsCopy } from
 import { localePath, OG_LOCALE, dirOf } from "@/lib/i18n/config";
 import { DiceLab } from "./DiceLab";
 import { InternCount } from "./InternCount";
+import { BatchEnergy } from "./BatchEnergy";
 import { SeabedProfile } from "./SeabedProfile";
 import { StripScale } from "./StripScale";
 import { MonitorDays } from "./MonitorDays";
@@ -245,6 +246,7 @@ export async function Story({
         {channel === "news" && slug === "utah-stream-cities" && editionsFor(original) && <StreamMeans locale={t.locale} />}
         {channel === "news" && slug === "gardner-degree-share" && editionsFor(original) && <DegreeShare locale={t.locale} />}
         {channel === "news" && slug === "clemson-internship-goal" && editionsFor(original) && <InternCount locale={t.locale} />}
+        {channel === "news" && slug === "washu-light-magnetism" && editionsFor(original) && <BatchEnergy locale={t.locale} />}
         {channel === "news" && slug === "boise-geology-mentoring" && editionsFor(original) && <SeabedProfile locale={t.locale} />}
         {channel === "news" && slug === "exeter-mistletoe-record-scale" && editionsFor(original) && <StripScale locale={t.locale} />}
         {channel === "news" && slug === "berkeley-oakland-air-grid" && editionsFor(original) && <MonitorDays locale={t.locale} />}
