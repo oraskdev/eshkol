@@ -1,6 +1,6 @@
 {
   "specification": "Master Completion, Growth Intelligence & Autonomous Operations, sections 1–26",
-  "verifiedAt": "2026-12-31T17:11:26+00:00",
+  "verifiedAt": "2026-12-31T18:08:54+00:00",
   "verifiedRelease": "60cf3eaf82fcbee2bd990ddb1fcf3e5da4eaeb69",
   "worksheetsAutomation": "Automation_e58f29f628588191a7618304ed85e1d5",
   "growthAutomation": "Automation_129a876ce01081918ed3114a92204970",
@@ -29,7 +29,8 @@
       "monitorDaysPendingEvidence": "content/completion/monitor-days-dec31-pending.json",
       "stripScalePendingEvidence": "content/completion/strip-scale-dec31-pending.json",
       "seabedProfilePendingEvidence": "content/completion/seabed-profile-dec31-pending.json",
-      "internCountPendingEvidence": "content/completion/intern-count-dec31-pending.json"
+      "internCountPendingEvidence": "content/completion/intern-count-dec31-pending.json",
+      "batchEnergyPendingEvidence": "content/completion/batch-energy-dec31-pending.json"
     },
     {
       "section": "2",
@@ -53,7 +54,8 @@
       "monitorDaysPendingEvidence": "content/completion/monitor-days-dec31-pending.json",
       "stripScalePendingEvidence": "content/completion/strip-scale-dec31-pending.json",
       "seabedProfilePendingEvidence": "content/completion/seabed-profile-dec31-pending.json",
-      "internCountPendingEvidence": "content/completion/intern-count-dec31-pending.json"
+      "internCountPendingEvidence": "content/completion/intern-count-dec31-pending.json",
+      "batchEnergyPendingEvidence": "content/completion/batch-energy-dec31-pending.json"
     },
     {
       "section": "3",
@@ -95,7 +97,8 @@
       "monitorDaysPendingEvidence": "content/completion/monitor-days-dec31-pending.json",
       "stripScalePendingEvidence": "content/completion/strip-scale-dec31-pending.json",
       "seabedProfilePendingEvidence": "content/completion/seabed-profile-dec31-pending.json",
-      "internCountPendingEvidence": "content/completion/intern-count-dec31-pending.json"
+      "internCountPendingEvidence": "content/completion/intern-count-dec31-pending.json",
+      "batchEnergyPendingEvidence": "content/completion/batch-energy-dec31-pending.json"
     },
     {
       "section": "4",
@@ -162,7 +165,8 @@
       "monitorDaysPendingEvidence": "content/completion/monitor-days-dec31-pending.json",
       "stripScalePendingEvidence": "content/completion/strip-scale-dec31-pending.json",
       "seabedProfilePendingEvidence": "content/completion/seabed-profile-dec31-pending.json",
-      "internCountPendingEvidence": "content/completion/intern-count-dec31-pending.json"
+      "internCountPendingEvidence": "content/completion/intern-count-dec31-pending.json",
+      "batchEnergyPendingEvidence": "content/completion/batch-energy-dec31-pending.json"
     },
     {
       "section": "7",
@@ -222,7 +226,8 @@
       "streamMeansEvidence": "content/completion/stream-means-dec31-live.json",
       "stripScalePendingEvidence": "content/completion/strip-scale-dec31-pending.json",
       "seabedProfilePendingEvidence": "content/completion/seabed-profile-dec31-pending.json",
-      "internCountPendingEvidence": "content/completion/intern-count-dec31-pending.json"
+      "internCountPendingEvidence": "content/completion/intern-count-dec31-pending.json",
+      "batchEnergyPendingEvidence": "content/completion/batch-energy-dec31-pending.json"
     },
     {
       "section": "10",
@@ -251,7 +256,8 @@
       },
       "stripScalePendingEvidence": "content/completion/strip-scale-dec31-pending.json",
       "seabedProfilePendingEvidence": "content/completion/seabed-profile-dec31-pending.json",
-      "internCountPendingEvidence": "content/completion/intern-count-dec31-pending.json"
+      "internCountPendingEvidence": "content/completion/intern-count-dec31-pending.json",
+      "batchEnergyPendingEvidence": "content/completion/batch-energy-dec31-pending.json"
     },
     {
       "section": "11",
@@ -340,7 +346,8 @@
       "monitorDaysPendingEvidence": "content/completion/monitor-days-dec31-pending.json",
       "stripScalePendingEvidence": "content/completion/strip-scale-dec31-pending.json",
       "seabedProfilePendingEvidence": "content/completion/seabed-profile-dec31-pending.json",
-      "internCountPendingEvidence": "content/completion/intern-count-dec31-pending.json"
+      "internCountPendingEvidence": "content/completion/intern-count-dec31-pending.json",
+      "batchEnergyPendingEvidence": "content/completion/batch-energy-dec31-pending.json"
     },
     {
       "section": "16",
@@ -386,7 +393,8 @@
       "monitorDaysPendingEvidence": "content/completion/monitor-days-dec31-pending.json",
       "stripScalePendingEvidence": "content/completion/strip-scale-dec31-pending.json",
       "seabedProfilePendingEvidence": "content/completion/seabed-profile-dec31-pending.json",
-      "internCountPendingEvidence": "content/completion/intern-count-dec31-pending.json"
+      "internCountPendingEvidence": "content/completion/intern-count-dec31-pending.json",
+      "batchEnergyPendingEvidence": "content/completion/batch-energy-dec31-pending.json"
     },
     {
       "section": "18",
@@ -423,7 +431,8 @@
       "monitorDaysPendingEvidence": "content/completion/monitor-days-dec31-pending.json",
       "stripScalePendingEvidence": "content/completion/strip-scale-dec31-pending.json",
       "seabedProfilePendingEvidence": "content/completion/seabed-profile-dec31-pending.json",
-      "internCountPendingEvidence": "content/completion/intern-count-dec31-pending.json"
+      "internCountPendingEvidence": "content/completion/intern-count-dec31-pending.json",
+      "batchEnergyPendingEvidence": "content/completion/batch-energy-dec31-pending.json"
     },
     {
       "section": "19",
@@ -448,7 +457,8 @@
       "monitorDaysPendingEvidence": "content/completion/monitor-days-dec31-pending.json",
       "stripScalePendingEvidence": "content/completion/strip-scale-dec31-pending.json",
       "seabedProfilePendingEvidence": "content/completion/seabed-profile-dec31-pending.json",
-      "internCountPendingEvidence": "content/completion/intern-count-dec31-pending.json"
+      "internCountPendingEvidence": "content/completion/intern-count-dec31-pending.json",
+      "batchEnergyPendingEvidence": "content/completion/batch-energy-dec31-pending.json"
     },
     {
       "section": "20",
@@ -480,7 +490,8 @@
       "monitorDaysPendingEvidence": "content/completion/monitor-days-dec31-pending.json",
       "stripScalePendingEvidence": "content/completion/strip-scale-dec31-pending.json",
       "seabedProfilePendingEvidence": "content/completion/seabed-profile-dec31-pending.json",
-      "internCountPendingEvidence": "content/completion/intern-count-dec31-pending.json"
+      "internCountPendingEvidence": "content/completion/intern-count-dec31-pending.json",
+      "batchEnergyPendingEvidence": "content/completion/batch-energy-dec31-pending.json"
     },
     {
       "section": "21",
@@ -514,7 +525,8 @@
       "monitorDaysPendingEvidence": "content/completion/monitor-days-dec31-pending.json",
       "stripScalePendingEvidence": "content/completion/strip-scale-dec31-pending.json",
       "seabedProfilePendingEvidence": "content/completion/seabed-profile-dec31-pending.json",
-      "internCountPendingEvidence": "content/completion/intern-count-dec31-pending.json"
+      "internCountPendingEvidence": "content/completion/intern-count-dec31-pending.json",
+      "batchEnergyPendingEvidence": "content/completion/batch-energy-dec31-pending.json"
     },
     {
       "section": "22",
@@ -577,7 +589,8 @@
       "monitorDaysPendingEvidence": "content/completion/monitor-days-dec31-pending.json",
       "stripScalePendingEvidence": "content/completion/strip-scale-dec31-pending.json",
       "seabedProfilePendingEvidence": "content/completion/seabed-profile-dec31-pending.json",
-      "internCountPendingEvidence": "content/completion/intern-count-dec31-pending.json"
+      "internCountPendingEvidence": "content/completion/intern-count-dec31-pending.json",
+      "batchEnergyPendingEvidence": "content/completion/batch-energy-dec31-pending.json"
     },
     {
       "section": "25",
@@ -614,7 +627,8 @@
       "monitorDaysPendingEvidence": "content/completion/monitor-days-dec31-pending.json",
       "stripScalePendingEvidence": "content/completion/strip-scale-dec31-pending.json",
       "seabedProfilePendingEvidence": "content/completion/seabed-profile-dec31-pending.json",
-      "internCountPendingEvidence": "content/completion/intern-count-dec31-pending.json"
+      "internCountPendingEvidence": "content/completion/intern-count-dec31-pending.json",
+      "batchEnergyPendingEvidence": "content/completion/batch-energy-dec31-pending.json"
     },
     {
       "section": "26",
@@ -639,7 +653,8 @@
       "monitorDaysPendingEvidence": "content/completion/monitor-days-dec31-pending.json",
       "stripScalePendingEvidence": "content/completion/strip-scale-dec31-pending.json",
       "seabedProfilePendingEvidence": "content/completion/seabed-profile-dec31-pending.json",
-      "internCountPendingEvidence": "content/completion/intern-count-dec31-pending.json"
+      "internCountPendingEvidence": "content/completion/intern-count-dec31-pending.json",
+      "batchEnergyPendingEvidence": "content/completion/batch-energy-dec31-pending.json"
     },
     {
       "section": "27",
@@ -739,12 +754,12 @@
       "target": 100,
       "verifiedProductionCount": 101,
       "remaining": 0,
-      "qualityVerification": "Public progress endpoint measured at 2026-12-31T01:48:11.073Z",
+      "qualityVerification": "Public progress reported 101 healthy education feeds in the previous 48 hours on the unchanged production release.",
       "dependencies": "Verified educational resources",
       "status": "met",
-      "productionEvidence": "content/completion/stream-means-dec31-live.json",
+      "productionEvidence": "content/completion/batch-energy-dec31-pending.json",
       "nextAction": "Recheck the 48-hour education feed count on the existing worker. Keep failed or stale feeds outside the total.",
-      "lastCheckedAt": "2026-12-31T05:58:17.762Z"
+      "lastCheckedAt": "2026-12-31T18:07:53.586Z"
     },
     "publicPagesExcludingNews": {
       "target": 9600,
@@ -1628,7 +1643,8 @@
     "monitorDays": "Render canceled the #823 build because the included pipeline minutes ran out. Verify #816, #817, #818, #819, #820, #821, #822 and #823 after deployment. Keep the original queue and spending limits.",
     "stripScale": "Render canceled the #824 build because the included pipeline minutes ran out. Verify #816, #817, #818, #819, #820, #821, #822, #823 and #824 after deployment. Keep the original queue and spending limits.",
     "seabedProfile": "Render canceled the #825 build because the included pipeline minutes ran out. Verify #816, #817, #818, #819, #820, #821, #822, #823, #824 and #825 after deployment. Keep the original queue and spending limits.",
-    "internCount": "Render canceled the #826 build because the included pipeline minutes ran out. Verify #816, #817, #818, #819, #820, #821, #822, #823, #824, #825 and #826 after deployment. Keep the original queue and spending limits."
+    "internCount": "Render canceled the #826 build because the included pipeline minutes ran out. Verify #816, #817, #818, #819, #820, #821, #822, #823, #824, #825 and #826 after deployment. Keep the original queue and spending limits.",
+    "batchEnergy": "Render canceled the #827 build because the included pipeline minutes ran out. Verify #816, #817, #818, #819, #820, #821, #822, #823, #824, #825, #826 and #827 after deployment. Keep the original queue and spending limits."
   },
   "preschoolScienceVerification": {
     "verifiedAt": "2026-12-10T09:20:53.383155+00:00",
@@ -5439,6 +5455,36 @@
     "inspectionPending": 2604,
     "additionalUnresolved": 253,
     "commit": "47b52fc79eed000cc0feb8dfb8b68f3c56f865b5",
+    "status": "Merged, Render pipeline minutes exhausted. No live credit.",
+    "dailyCounts": {
+      "he": 10,
+      "en": 10,
+      "ar": 10,
+      "ru": 10
+    },
+    "storiesWithLinkedActivity": 30,
+    "storiesWithoutLinkedActivity": 93
+  },
+  "batchEnergyPending": {
+    "checkedAt": "2026-12-31T18:08:54+00:00",
+    "report": "docs/KitaAlef-BATCH-ENERGY-2026-12-31.md",
+    "evidence": "content/completion/batch-energy-dec31-pending.json",
+    "release": "60cf3eaf82fcbee2bd990ddb1fcf3e5da4eaeb69",
+    "deployment": "dep-dcqu5n6k1f9s739g5ka0",
+    "pendingPaths": [
+      "/news",
+      "/news/washu-light-magnetism",
+      "/en/news",
+      "/en/news/washu-light-magnetism",
+      "/ar/news",
+      "/ar/news/washu-light-magnetism",
+      "/ru/news",
+      "/ru/news/washu-light-magnetism"
+    ],
+    "pendingRevision": "2026-12-31T17:47:04.558Z",
+    "inspectionPending": 2604,
+    "additionalUnresolved": 253,
+    "commit": "96c75ecca7aeb5cef594dc7004e52b21d7c2e49a",
     "status": "Merged, Render pipeline minutes exhausted. No live credit.",
     "dailyCounts": {
       "he": 10,
