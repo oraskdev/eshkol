@@ -80,17 +80,18 @@ export function weeklyActivitySkills(days: Pick<ReturnType<typeof editionsForDay
 // Only count fully translated originals still missing an activity. Never derive
 // a public label from arbitrary evidence URLs or count an unknown as a publisher.
 export function weeklyActivitySources(days: Pick<ReturnType<typeof editionsForDay>, "date" | "unlinked">[]) {
-  const groups = new Map<string | null, { stories: number; dates: Set<string> }>();
+  const groups = new Map<string | null, { date: string; title: string; href: string }[]>();
   for (const day of days) {
-    for (const { host } of day.unlinked) {
-      const group = groups.get(host) ?? { stories: 0, dates: new Set<string>() };
-      group.stories++;
-      group.dates.add(day.date);
+    for (const { host, title, href } of day.unlinked) {
+      const group = groups.get(host) ?? [];
+      group.push({ date: day.date, title, href });
       groups.set(host, group);
     }
   }
   return Array.from(groups, ([host, group]) => ({
-    host, stories: group.stories, dates: group.dates.size,
+    host, stories: group.length,
+    dates: new Set(group.map(item => item.date)).size,
+    articles: group.sort((a, b) => a.date.localeCompare(b.date) || a.href.localeCompare(b.href)),
   })).sort((a, b) => Number(!a.host) - Number(!b.host)
     || b.stories - a.stories || (a.host ?? "").localeCompare(b.host ?? ""));
 }
