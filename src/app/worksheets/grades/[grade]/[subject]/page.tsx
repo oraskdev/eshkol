@@ -1,7 +1,7 @@
 import Link from "next/link";
 import { notFound } from "next/navigation";
 import { SiteFrame } from "@/components/marketing/SiteFrame";
-import { gradePath } from "@/lib/learning/grade-pages";
+import { gradePath, SPACE_GRADES } from "@/lib/learning/grade-pages";
 import { gradeSubjectPages, gradeSubjectSheets } from "@/lib/learning/grade-subjects";
 import { SITE, publicMetadata } from "@/lib/public-site";
 
@@ -102,16 +102,19 @@ async function load(params: Props["params"]) {
   if (!page) notFound();
   const sheets = gradeSubjectSheets(page.grade.band, page.subject.label);
   const heading = `דפי עבודה ${page.subject.phrase(page.grade.band)} ${page.grade.name}`;
-  return { ...page, sheets, heading };
+  const scienceWithSpace = subject === "science" && SPACE_GRADES.some(slug => slug === grade);
+  return { ...page, sheets, heading, scienceWithSpace };
 }
 
 export async function generateMetadata({ params }: Props) {
-  const { path, grade, subject, sheets, heading } = await load(params);
+  const { path, grade, subject, sheets, heading, scienceWithSpace } = await load(params);
   return publicMetadata(
     path,
     `${heading} להדפסה – חינם, עם פתרונות | KitaAlef`,
     subject.slug === "space-science"
       ? `${sheets.length} ${heading} עם פתרונות. ${spaceChallenges[grade.slug].question} חוקרים את מופעי הירח ומשווים אורכי שנים בכוכבי הלכת.`
+      : scienceWithSpace
+      ? `${sheets.length} ${heading} להדפסה עם פתרונות ברמות שונות. מתרגלים תצפית, השוואה והסקת מסקנות. התחילו בהשוואת זמני הקפה סביב השמש.`
       : subject.slug === "study-skills" && Number(grade.slug) <= 6
       ? `${sheets.length} ${heading} עם פתרונות. ${studyChallenges[grade.slug].question} מכינים כרטיסיות חזרה ומתרגלים בדיקה עצמית בלי רמז.`
       : subject.slug === "study-skills" && Number(grade.slug) >= 10
@@ -133,7 +136,7 @@ export async function generateMetadata({ params }: Props) {
 }
 
 export default async function Page({ params }: Props) {
-  const { grade, subject, path, sheets, heading } = await load(params);
+  const { grade, subject, path, sheets, heading, scienceWithSpace } = await load(params);
   const space = subject.slug === "space-science" && spaceChallenges[grade.slug];
   const study = subject.slug === "study-skills" && studyChallenges[grade.slug];
   const challenge = subject.slug === "statistics" && barChallenges[grade.slug];
@@ -148,11 +151,29 @@ export default async function Page({ params }: Props) {
         </nav>
         <header className="hub-banner">
           <h1>{heading} להדפסה</h1>
-          <p>
-            {sheets.length} דפים חינמיים. בכל דף ארבע רמות: בסיסי, ביניים, יישום והעמקה, כך שאפשר להתחיל מהקל
-            ולהתקדם, או לתת לכל ילד את הרמה המתאימה לו. לכל דף יש פתרונות מלאים, תצוגה מקדימה והורדה כ-PDF.
-          </p>
+          {scienceWithSpace || space ? (
+            <p>
+              {sheets.length} דפים חינמיים עם תצוגה מקדימה ופתרונות להדפסה.
+              ב־{sheets.filter(sheet => sheet.levels.length === 4).length} מהם יש ארבע רמות באותו דף.
+              בשאר הדפים מתמקדים ברמה אחת.
+            </p>
+          ) : (
+            <p>
+              {sheets.length} דפים חינמיים. בכל דף ארבע רמות: בסיסי, ביניים, יישום והעמקה, כך שאפשר להתחיל מהקל
+              ולהתקדם, או לתת לכל ילד את הרמה המתאימה לו. לכל דף יש פתרונות מלאים, תצוגה מקדימה והורדה כ-PDF.
+            </p>
+          )}
         </header>
+        {scienceWithSpace && (
+          <section aria-labelledby="orbit-activities">
+            <h2 id="orbit-activities">איך מודדים שנה בכוכב לכת אחר?</h2>
+            <p>
+              כדי להבחין בין חציית סימון להשלמת הקפה, סמנו זמנים ב<Link href="/worksheets/orbit-log-g46">יומן התצפית בכוכב חמה</Link>.
+              כדי לבדוק אם רמז אחד מספיק לזיהוי כוכב לכת, השוו בין <Link href="/worksheets/orbit-labels-g46">לוחות השנה בתערוכה</Link>.
+            </p>
+            <Link href={gradePath(grade) + "/space-science"}>עוד דפי מדע וחלל {grade.name}</Link>
+          </section>
+        )}
         {space && (
           <section aria-labelledby="space-workshop">
             <h2 id="space-workshop">{space.question}</h2>
