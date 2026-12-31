@@ -35,6 +35,13 @@ export const bridgeRouteTitle = {
   ru: "Карта мостов · Какой путь до библиотеки короче?",
 } satisfies Record<Locale, string>;
 
+export const surveyBoundsTitle = {
+  he: "הטיה באי־מענה · האם הסקר מייצג את כל הקוראים?",
+  en: "Nonresponse bias · Does a survey represent every reader?",
+  ar: "تحيّز عدم الاستجابة · هل يمثّل الاستطلاع جميع القرّاء؟",
+  ru: "Смещение из-за неответов · Представлены ли в опросе все читатели?",
+} satisfies Record<Locale, string>;
+
 export const batchEnergyTitle = {
   he: "צריכת אנרגיה · מתי כדאי לעבור למערכת אחרת?",
   en: "Energy use · When does switching systems save energy?",
@@ -144,6 +151,7 @@ export const archiveEvidenceTitle = {
 export const activities = [
   { slug: "clemson-internship-goal", anchor: "intern-count", title: internCountTitle },
   { slug: "washu-light-magnetism", anchor: "batch-energy", title: batchEnergyTitle },
+  { slug: "marquette-king-service-series", anchor: "survey-bounds", title: surveyBoundsTitle },
   { slug: "boise-geology-mentoring", anchor: "seabed-profile", title: seabedProfileTitle },
   { slug: "exeter-mistletoe-record-scale", anchor: "strip-scale", title: stripScaleTitle },
   { slug: "berkeley-oakland-air-grid", anchor: "monitor-days", title: monitorDaysTitle },

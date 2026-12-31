@@ -168,7 +168,7 @@ function EditionGaps({ gaps }: Pick<EditionReport, "gaps">) {
   </>;
 }
 
-export function ActivityWeek({ days }: { days: EditionReport["previous"] | null }) {
+export function ActivityWeek({ days, day }: { days: EditionReport["previous"] | null; day?: string }) {
   if (!days) return <p role="status">נתוני התרגול השבועיים אינם זמינים כרגע.</p>;
   const linked = days.reduce((sum, day) => sum + day.linked, 0);
   const complete = days.reduce((sum, day) => sum + day.complete, 0);
@@ -191,6 +191,13 @@ export function ActivityWeek({ days }: { days: EditionReport["previous"] | null 
       <summary>כתבות ללא תרגול לפי מקור · {complete - linked} כתבות בארבע שפות</summary>
       <p>כל כתבה נספרת פעם אחת. ימי הפרסום נספרים בנפרד לכל מקור. המקור מזוהה רק אם הקישור בפרסום תואם למקור שנבדק.</p>
       <p>לכל מקור מוצג מספר הכתבות ללא תרגול מתוך כלל הכתבות שלו שפורסמו בארבע השפות באותו שבוע. ימי הפרסום נספרים רק לכתבות ללא תרגול.</p>
+      {day && <p>
+        <a href={"/admin/growth/export?report=news-activity-gaps&day=" + day} download>
+          הורדת פערי תרגול לפי מקור בקובץ CSV
+        </a>
+        <br />הקובץ כולל רק מקורות עם פערים ואת התאריך המוקדם ביותר של כתבה ללא תרגול בכל מקור.
+        כשאין התאמה למקור שנבדק, השדות של שם המקור, סך הכתבות ומספר הכתבות עם תרגול נשארים ריקים.
+      </p>}
       <ul>{sources.map(({ host, stories, dates, articles, complete: total }) => <li key={host ?? "unmatched"}>
         <strong>{host ? <bdi dir="ltr">{host}</bdi> : "ללא התאמה למקור שנבדק"}</strong>
         {" · "}כתבות {stories} · ימי פרסום {dates}
@@ -666,7 +673,7 @@ export async function NewsWindow() {
     <PublishedNews pace={editions?.pace ?? null} />
     <DailyEditions report={editions} />
     <RecentEditions data={editions?.recent ?? null} />
-    <ActivityWeek days={editions?.previous ?? null} />
+    <ActivityWeek days={editions?.previous ?? null} day={editions?.date} />
     <EditionInspections rows={checks} day={editions?.date} />
     {editions && <PreviousEditions report={editions} />}
     <h4>אילו ידיעות ממתינות לבדיקה כעת?</h4>

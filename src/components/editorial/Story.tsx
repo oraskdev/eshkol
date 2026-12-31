@@ -26,6 +26,7 @@ import { localePath, OG_LOCALE, dirOf } from "@/lib/i18n/config";
 import { DiceLab } from "./DiceLab";
 import { InternCount } from "./InternCount";
 import { BatchEnergy } from "./BatchEnergy";
+import { SurveyBounds } from "./SurveyBounds";
 import { SeabedProfile } from "./SeabedProfile";
 import { StripScale } from "./StripScale";
 import { MonitorDays } from "./MonitorDays";
@@ -247,6 +248,7 @@ export async function Story({
         {channel === "news" && slug === "gardner-degree-share" && editionsFor(original) && <DegreeShare locale={t.locale} />}
         {channel === "news" && slug === "clemson-internship-goal" && editionsFor(original) && <InternCount locale={t.locale} />}
         {channel === "news" && slug === "washu-light-magnetism" && editionsFor(original) && <BatchEnergy locale={t.locale} />}
+        {channel === "news" && slug === "marquette-king-service-series" && editionsFor(original) && <SurveyBounds locale={t.locale} />}
         {channel === "news" && slug === "boise-geology-mentoring" && editionsFor(original) && <SeabedProfile locale={t.locale} />}
         {channel === "news" && slug === "exeter-mistletoe-record-scale" && editionsFor(original) && <StripScale locale={t.locale} />}
         {channel === "news" && slug === "berkeley-oakland-air-grid" && editionsFor(original) && <MonitorDays locale={t.locale} />}

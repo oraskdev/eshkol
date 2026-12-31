@@ -136,3 +136,52 @@ it("exports seven closed Jerusalem days without counting a quiet day as a transl
     vi.useRealTimers();vi.restoreAllMocks();role.isSuperAdmin=false;
   }
 },30000);
+
+it("exports the weekly activity gaps without article records or unreviewed hosts", async () => {
+  const request=(query="day=2026-12-31")=>GET(new Request("https://kitaalef.test/admin/growth/export?report=news-activity-gaps&"+query));
+  const network=vi.spyOn(globalThis,"fetch").mockRejectedValue(new Error("Provider call"));
+  vi.useFakeTimers({toFake:["Date"]});
+  vi.setSystemTime(new Date("2026-12-30T22:05:00Z"));
+  try {
+    role.isSuperAdmin=false;
+    expect((await request()).status).toBe(403);
+    role.isSuperAdmin=true;
+    expect((await request("day=2026-12-31&day=2026-12-30")).status).toBe(400);
+    expect((await request("day=2026-12-31&path=private")).status).toBe(400);
+    expect((await request("day=2026-12-30")).status).toBe(409);
+    expect((await (await request()).text()).split("\r\n")).toHaveLength(1);
+
+    function story(key:string, day:number) {
+      const {slug,title,intro,sections,resource,url}=notices.find(n=>n.slug===key)!;
+      return {slug,title,intro,sections,resource,publishedAt:new Date(Date.UTC(2026,11,day,22)),
+        status:"PUBLISHED",origin:"test",category:"education",channel:"news",evidence:[{url}],version:"1"};
+    }
+    await prisma.publication.createMany({data:[
+      story("marquette-king-service-series",26),
+      story("marquette-verify-unexpected-requests",27),
+      story("marquette-campus-maintenance-window",23),
+      {...story("utah-ski-steering",29),evidence:[{url:"https://unreviewed.invalid/"}]},
+      {...story("marquette-views-users-sessions",28),intro:"private correction"},
+      {...story("utah-two-guitars",28),status:"DRAFT"},
+      story("clemson-historian-flag",30),
+    ]});
+    const result=await request();
+    expect(result.status).toBe(200);
+    expect(result.headers.get("content-disposition")).toContain("news-activity-gaps-2026-12-24-2026-12-30.csv");
+    expect(result.headers.get("x-robots-tag")).toBe("noindex");
+    expect(result.headers.get("cache-control")).toBe("private, no-store");
+    const lines=(await result.text()).split("\r\n");
+    expect(lines.slice(1)).toEqual([
+      '"2026-12-24","2026-12-30","matched","today.marquette.edu","3","1","2","2","2026-12-24"',
+      '"2026-12-24","2026-12-30","unmatched","","","","1","1","2026-12-30"',
+    ]);
+    vi.spyOn(prisma.publication,"findMany").mockRejectedValueOnce(new Error("private database error"));
+    const failed=await request();
+    expect(failed.status).toBe(503);
+    expect(failed.headers.get("content-disposition")).toBeNull();
+    expect(await failed.text()).not.toContain("private");
+    expect(network).not.toHaveBeenCalled();
+  } finally {
+    vi.useRealTimers();vi.restoreAllMocks();role.isSuperAdmin=false;
+  }
+},30000);
