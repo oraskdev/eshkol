@@ -1,7 +1,7 @@
 import { editionInspections, newsInspections } from "@/lib/growth/news-inspections";
 import { currentSubmissions } from "./GradeSubmissions";
 import { newsReceipts } from "@/lib/growth/news-catalog-receipts";
-import { editionStreak, newsEditionReport, weeklyActivityPriority, weeklyActivitySkills } from "@/lib/growth/news-edition-report";
+import { editionStreak, newsEditionReport, weeklyActivityPriority, weeklyActivitySkills, weeklyActivitySources } from "@/lib/growth/news-edition-report";
 import { LOCALES, LOCALE_NAMES, localePath } from "@/lib/i18n/config";
 import { dailyNewsTarget, publicationPace } from "@/lib/growth/news-day";
 import { prisma } from "@/lib/db";
@@ -175,6 +175,7 @@ export function ActivityWeek({ days }: { days: EditionReport["previous"] | null 
   const held = days.reduce((sum, day) => sum + day.gaps.length, 0);
   const skills = weeklyActivitySkills(days);
   const priority = weeklyActivityPriority(days);
+  const sources = weeklyActivitySources(days);
   return <details id="news-activity-week" className="daily-editions">
     <summary>תרגול בכתבות משבעת הימים המלאים האחרונים · {complete - linked} כתבות מוכנות להוספת תרגול</summary>
     <p>לפי תאריך הפרסום בישראל, ללא היום הנוכחי. כל כתבה נספרת פעם אחת לפי מצבה כעת, גם אחרי שיצאה ממפת החדשות.</p>
@@ -186,6 +187,14 @@ export function ActivityWeek({ days }: { days: EditionReport["previous"] | null 
       </a>
       {priority.tied > 1 && <> · יש {priority.tied} ימים עם אותו פער. הקישור מוביל למוקדם שבהם.</>}
     </p>}
+    {sources.length > 0 && <details id="week-activity-sources">
+      <summary>כתבות ללא תרגול לפי מקור · {complete - linked} כתבות בארבע שפות</summary>
+      <p>כל כתבה נספרת פעם אחת. ימי הפרסום נספרים בנפרד לכל מקור. המקור מזוהה רק אם הקישור בפרסום תואם למקור שנבדק.</p>
+      <ul>{sources.map(({ host, stories, dates }) => <li key={host ?? "unmatched"}>
+        <strong>{host ? <bdi dir="ltr">{host}</bdi> : "ללא התאמה למקור שנבדק"}</strong>
+        {" · "}כתבות {stories} · ימי פרסום {dates}
+      </li>)}</ul>
+    </details>}
     {complete > 0 && <section aria-labelledby="week-skill-coverage">
       <h4 id="week-skill-coverage">מיומנויות בתרגול השבועי · {skills.filter(s => s.stories > 0).length} מתוך {skills.length}</h4>
       <p>רק כתבות עם תרגול מקושר וארבע מהדורות מלאות נכללות כאן. כמה כתבות באותו יום נספרות כתאריך פרסום אחד בכל מיומנות.</p>
@@ -218,6 +227,7 @@ export function ActivityWeek({ days }: { days: EditionReport["previous"] | null 
           </summary>
           <ul>{day.unlinked.map(item => <li key={item.href}>
             <a href={item.href} hrefLang="he"><bdi>{item.title}</bdi></a>
+            {" · "}{item.host ? <bdi dir="ltr">{item.host}</bdi> : "ללא התאמה למקור שנבדק"}
           </li>)}</ul>
         </details>}
       </>}

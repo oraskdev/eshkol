@@ -35,6 +35,13 @@ export const bridgeRouteTitle = {
   ru: "Карта мостов · Какой путь до библиотеки короче?",
 } satisfies Record<Locale, string>;
 
+export const seabedProfileTitle = {
+  he: "קריאת חתך עומק · מה קורה בין שתי מדידות?",
+  en: "Reading a depth profile · What happens between soundings?",
+  ar: "قراءة مقطع الأعماق · ماذا يحدث بين قياسين؟",
+  ru: "Профиль глубин · Что происходит между замерами?",
+} satisfies Record<Locale, string>;
+
 export const stripScaleTitle = {
   he: "יחס וקנה מידה · מה פירוש יותר מפי 30?",
   en: "Ratios and scale · What does more than 30 times mean?",
@@ -121,6 +128,7 @@ export const archiveEvidenceTitle = {
 
 // Expose a link only after matching its public story in the requested language.
 export const activities = [
+  { slug: "boise-geology-mentoring", anchor: "seabed-profile", title: seabedProfileTitle },
   { slug: "exeter-mistletoe-record-scale", anchor: "strip-scale", title: stripScaleTitle },
   { slug: "berkeley-oakland-air-grid", anchor: "monitor-days", title: monitorDaysTitle },
   { slug: "uncg-document-wait", anchor: "wait-ranges", title: waitRangesTitle },

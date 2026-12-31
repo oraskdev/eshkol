@@ -35,6 +35,7 @@ export function newsCopy<T extends Original>(row:T, locale:Locale): T | null {
 }
 // Shared artwork and classroom activities change all four pages.
 const sharedRevisions: Readonly<Record<string, string>> = {
+  "boise-geology-mentoring": "2026-12-31T15:50:15.347Z",
   "exeter-mistletoe-record-scale": "2026-12-31T14:50:59.325Z",
   "berkeley-oakland-air-grid": "2026-12-31T13:49:57.983Z",
   "uncg-document-wait": "2026-12-31T12:47:35.737Z",
