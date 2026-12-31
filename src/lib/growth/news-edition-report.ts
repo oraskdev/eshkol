@@ -91,12 +91,15 @@ export function recentEditions(now: Date, rows: (Publication & { publishedAt: Da
       const variants = publicationVariants(row);
       // Match the archive's reviewed activity links. A corrected original can
       // remain visible while its translations and classroom links are on hold.
-      const activity = activityBySlug.has(row.slug) && variants.length === LOCALES.length;
+      // Check the publication before truncating the map. A clipped alternate
+      // is still published and must never trigger a translation request.
+      const missing = LOCALES.filter(locale => !variants.some(v => v.language === locale));
+      const activity = activityBySlug.has(row.slug) && !missing.length;
       const host = primaryHost(row.slug, row.evidence);
       return variants.map(copy => ({
         host,
         slug: row.slug, locale: copy.language, title: copy.title, activity,
-        complete: variants.length === LOCALES.length, until: +row.publishedAt! + recentNewsDuration,
+        missing, complete: !missing.length, until: +row.publishedAt! + recentNewsDuration,
       }));
     });
   const included = entries.slice(0, recentNewsLimit);
@@ -113,6 +116,13 @@ export function recentEditions(now: Date, rows: (Publication & { publishedAt: Da
   // The first edition is always Hebrew. Count each story once, even at the
   // sitemap limit. Never propose a new activity while translations are held.
   const withoutActivity = included.filter(item => item.locale === "he" && !item.activity);
+  const editionHolds = withoutActivity.filter(item => !item.complete).reverse().map(item => ({
+    href: localePath("he", "/news/" + item.slug),
+    title: item.title,
+    missing: item.missing,
+    needsReview: hasTranslationRecord(item.slug),
+    expires: new Date(item.until).toISOString(),
+  }));
   const candidates = withoutActivity.filter(item => item.complete).reverse().map(item => ({
     host: item.host,
     title: item.title,
@@ -165,7 +175,8 @@ export function recentEditions(now: Date, rows: (Publication & { publishedAt: Da
     limited: entries.length > included.length,
     candidates,
     dueSoon: candidates.filter(item => item.withinSixHours).length,
-    awaitingEditions: withoutActivity.length - candidates.length,
+    editionHolds,
+    awaitingEditions: editionHolds.length,
     leavingActivities: links(true),
     laterActivities: links(false),
     next: first === undefined ? null : new Date(first).toISOString(),

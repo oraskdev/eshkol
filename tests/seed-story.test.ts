@@ -46,7 +46,7 @@ it("orders publisher deadlines, counts urgent originals once and omits held, unm
     verified("utah-sardinia-recipes",41),second,verified("hilo-geography-boards",44),first,
     verified("utah-stream-cities",47),verified("maui-preschool-books",47),
     {...verified("utah-ski-steering",47),sections:[]},
-    paper("washu-light-patterns",48),
+    paper("utah-sardinia-recipes",48),
   ]);
   expect(data.sourceDeadlines.map(x=>[x.host,x.next.href,x.dueSoon])).toEqual([
     ["www.hawaii.edu","/news/"+first.slug,2],

@@ -42,8 +42,13 @@ it("lists complete stories without an activity once in expiry order and separate
   expect(data.awaitingEditions).toBe(1);
   const html = renderToStaticMarkup(createElement(RecentEditions,{data}));
   expect(html).toContain(first.title);
-  expect(html).not.toContain(row.slug);
-  expect(html).not.toContain(held.title);
+  // A held original belongs only in the restricted translation review list.
+  const review = html.match(/<details id="recent-edition-holds">[\s\S]*?<\/details>/)?.[0];
+  expect(review).toContain('href="/news/' + held.slug + '"');
+  expect(review).toContain(held.title);
+  const outsideReview = html.replace(review!, "");
+  expect(outsideReview).not.toContain(held.title);
+  expect(outsideReview).not.toContain(held.slug);
   expect(recentEditions(now,[])).toMatchObject({candidates:[],awaitingEditions:0});
   expect(renderToStaticMarkup(createElement(RecentEditions,{data:null}))).not.toContain("activity-candidates");
 });
