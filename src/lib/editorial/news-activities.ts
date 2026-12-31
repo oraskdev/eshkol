@@ -35,6 +35,13 @@ export const bridgeRouteTitle = {
   ru: "Карта мостов · Какой путь до библиотеки короче?",
 } satisfies Record<Locale, string>;
 
+export const waitRangesTitle = {
+  he: "השוואת טווחי זמן · כמה ימים נחסכו בטיפול בטופס?",
+  en: "Comparing time ranges · How many processing days were saved?",
+  ar: "مقارنة الفترات الزمنية · كم يومًا وفّرنا في معالجة الاستمارة؟",
+  ru: "Сравнение сроков · Сколько дней удалось сэкономить при обработке формы?",
+} satisfies Record<Locale, string>;
+
 export const recipeScaleTitle = {
   he: "שינוי כמויות במתכון · לכמה מנות יספיקו הפירות?",
   en: "Scaling a recipe · How many servings can the fruit make?",
@@ -100,6 +107,7 @@ export const archiveEvidenceTitle = {
 
 // Expose a link only after matching its public story in the requested language.
 export const activities = [
+  { slug: "uncg-document-wait", anchor: "wait-ranges", title: waitRangesTitle },
   { slug: "utah-sardinia-recipes", anchor: "recipe-scale", title: recipeScaleTitle },
   { slug: "hilo-geography-boards", anchor: "map-layers", title: mapLayersTitle },
   { slug: "washu-light-patterns", anchor: "light-energy", title: lightEnergyTitle },

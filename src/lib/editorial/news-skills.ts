@@ -26,7 +26,7 @@ export const newsSkills: Skill[] = [
     },
   },
   {
-    anchors: ["exposure-lab", "study-window-lab", "midnight-lab", "booking-lab"],
+    anchors: ["exposure-lab", "study-window-lab", "midnight-lab", "booking-lab", "wait-ranges"],
     copy: {
       he: ["חישוב זמן", "שידור התחיל בשעה 23:48 ונגמר בשעה 00:17 למחרת. באמצע הייתה הפסקה של שש דקות. כמה דקות של תוכן שודרו?", "עד חצות עברו 12 דקות ואחריו עוד 17. מתוך 29 דקות השידור נפחית שש דקות הפסקה. נותרו 23 דקות של תוכן."],
       en: ["Time calculations", "A broadcast runs from 23:48 to 00:17 the next day with a six-minute break. How many minutes of programme content aired?", "Count 12 minutes to midnight and 17 after it. Subtract the six-minute break from those 29 minutes to get 23 minutes of content."],

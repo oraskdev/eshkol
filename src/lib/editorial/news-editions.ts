@@ -35,6 +35,7 @@ export function newsCopy<T extends Original>(row:T, locale:Locale): T | null {
 }
 // Shared artwork and classroom activities change all four pages.
 const sharedRevisions: Readonly<Record<string, string>> = {
+  "uncg-document-wait": "2026-12-31T12:47:35.737Z",
   "utah-sardinia-recipes": "2026-12-31T11:52:49.867Z",
   "hilo-geography-boards": "2026-12-31T10:50:51.383Z",
   "washu-light-patterns": "2026-12-31T09:47:39.342Z",

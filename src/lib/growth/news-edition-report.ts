@@ -56,6 +56,19 @@ export function weeklyActivitySkills(days: Pick<ReturnType<typeof editionsForDay
   });
 }
 
+// Rank ready originals only. Keep the chronological rows in their existing order.
+export function weeklyActivityPriority(days: Pick<ReturnType<typeof editionsForDay>, "date" | "unlinked">[]) {
+  const gaps = days.filter(day => day.unlinked.length > 0)
+    .sort((a, b) => b.unlinked.length - a.unlinked.length || a.date.localeCompare(b.date));
+  const top = gaps[0];
+  return top ? {
+    date: top.date,
+    count: top.unlinked.length,
+    daysWithGaps: gaps.length,
+    tied: gaps.filter(day => day.unlinked.length === top.unlinked.length).length,
+  } : null;
+}
+
 // A quiet news day misses the publication target without creating translation work.
 // Calculate the shortfall per date so a historical surplus cannot erase it.
 export function weeklyLanguages(days: Pick<ReturnType<typeof editionsForDay>, "published" | "languages">[]) {
