@@ -70,6 +70,19 @@ export function RecentEditions({ data }: { data: EditionReport["recent"] | null 
           {data.next && <><br />יוצאות במועד הקרוב {expiring} · מתוכן עם פעילות {expiringWithActivity}</>}
         </span>
       </div></li>)}</ul>
+    <details id="recent-activity-skills">
+      <summary>מיומנויות בתרגול · {data.skills.filter(skill => skill.stories > 0).length} מתוך {data.skills.length}</summary>
+      <p>כל כתבה עם תרגול מאומת נספרת פעם אחת, גם אם יש לה ארבע מהדורות. התחזית מתייחסת רק לכתבות שכבר במפה. הפעילויות יישארו זמינות בארכיון.</p>
+      <ul>{data.skills.map(skill =>
+        <li key={skill.label}>
+          <strong>{skill.label}</strong>{" · "}
+          {skill.stories === 0 ? "אין כרגע תרגול במפה" : <>
+            כעת {skill.stories} · ייצאו במועד הקרוב {skill.expiring} · יישארו {skill.remaining}
+            {skill.remaining === 0 && <strong> · כל התרגולים בתחום יצאו מהמפה</strong>}
+          </>}
+        </li>
+      )}</ul>
+    </details>
     <details id="activity-candidates">
       <summary>כתבות בארבע שפות ללא תרגול מקושר · {data.candidates.length} · מתוכן יצאו ממפת החדשות בשש השעות הקרובות {data.dueSoon}</summary>
       <p>כל כתבה נספרת פעם אחת. הראשונות ברשימה יצאו ראשונות ממפת החדשות. לפני הכנת תרגול בדקו את המקור ואת התאמתו לגיל הלומדים.</p>

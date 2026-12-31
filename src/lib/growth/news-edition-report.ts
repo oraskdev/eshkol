@@ -1,4 +1,5 @@
 import notices from "../../../content/news/education-notices.json";
+import { newsSkills } from "../editorial/news-skills";
 import { activities } from "../editorial/news-activities";
 import { prisma } from "../db";
 import { israelDate } from "../dates";
@@ -116,7 +117,21 @@ export function recentEditions(now: Date, rows: (Publication & { publishedAt: Da
     expires: new Date(item.until).toISOString(),
     withinSixHours: item.until <= +now + 6 * 3600000,
   }));
+  // Hebrew leads each reviewed set. Count one story per skill even if the
+  // sitemap limit clips some of its translations.
+  const reviewed = included.filter(item => item.locale === "he" && item.activity);
+  const skills = newsSkills.map(skill => {
+    const matches = reviewed.filter(item => skill.anchors.includes(activityBySlug.get(item.slug)!.anchor));
+    const expiring = matches.filter(item => item.until === first).length;
+    return {
+      label: skill.copy.he[0],
+      stories: matches.length,
+      expiring,
+      remaining: matches.length - expiring,
+    };
+  });
   return {
+    skills,
     stories: new Set(included.map(item => item.slug)).size,
     editions: included.length,
     limited: entries.length > included.length,
