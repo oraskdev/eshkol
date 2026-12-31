@@ -81,7 +81,7 @@ export function editionStreak(days: { date: string; published: number; complete:
 // calendar days. Corrections can remove translations but never reset the clock.
 const activityBySlug = new Map<string, typeof activities[number]>(activities.map(item => [item.slug, item]));
 
-export function recentEditions(now: Date, rows: (Publication & { publishedAt: Date | null })[]) {
+export function recentEditions(now: Date, rows: (Publication & { publishedAt: Date | null; evidence?: unknown })[]) {
   const from = +now - recentNewsDuration;
   const entries = rows.filter(r => r.channel === "news" && r.publishedAt &&
       +r.publishedAt >= from && +r.publishedAt <= +now)
@@ -92,7 +92,9 @@ export function recentEditions(now: Date, rows: (Publication & { publishedAt: Da
       // Match the archive's reviewed activity links. A corrected original can
       // remain visible while its translations and classroom links are on hold.
       const activity = activityBySlug.has(row.slug) && variants.length === LOCALES.length;
+      const host = primaryHost(row.slug, row.evidence);
       return variants.map(copy => ({
+        host,
         slug: row.slug, locale: copy.language, title: copy.title, activity,
         complete: variants.length === LOCALES.length, until: +row.publishedAt! + recentNewsDuration,
       }));
@@ -130,7 +132,21 @@ export function recentEditions(now: Date, rows: (Publication & { publishedAt: Da
       remaining: matches.length - expiring,
     };
   });
+  // Aggregate the exact same in-window stories as the candidate list.
+  // A missing source match must not be mistaken for a translation hold.
+  const sources = new Map<string | null, { host: string | null; reviewed: number; ready: number; held: number }>();
+  for (const { locale, host, activity, complete } of included) {
+    if (locale !== "he") continue;
+    const group = sources.get(host) ?? { host, reviewed: 0, ready: 0, held: 0 };
+    if (activity) group.reviewed++;
+    else if (complete) group.ready++;
+    else group.held++;
+    sources.set(host, group);
+  }
+  const bySource = [...sources.values()].sort((a, b) =>
+    b.ready - a.ready || b.held - a.held || (a.host ?? "").localeCompare(b.host ?? ""));
   return {
+    bySource,
     skills,
     stories: new Set(included.map(item => item.slug)).size,
     editions: included.length,
@@ -156,16 +172,21 @@ export function recentEditions(now: Date, rows: (Publication & { publishedAt: Da
 // Only a reviewed primary URL can supply a display label. Ignore extra
 // evidence (feeds, agendas) and never pass raw evidence to the report.
 const primaryLinks = new Map(notices.map(row => [row.slug, row.url]));
+function primaryHost(slug: string, evidence: unknown) {
+  const url = primaryLinks.get(slug);
+  return url && Array.isArray(evidence) && evidence.some(item => item?.url === url)
+    ? new URL(url).hostname : null;
+}
+
 export function dailyNewsSources(stories: readonly { slug: string; evidence: unknown }[]) {
   const counts = new Map<string, number>();
   let unmatched = 0;
   for (const { slug, evidence } of stories) {
-    const url = primaryLinks.get(slug);
-    if (!url || !Array.isArray(evidence) || !evidence.some(item => item?.url === url)) {
+    const host = primaryHost(slug, evidence);
+    if (!host) {
       unmatched++;
       continue;
     }
-    const host = new URL(url).hostname;
     counts.set(host, (counts.get(host) ?? 0) + 1);
   }
   const hosts = Array.from(counts, ([host, count]) => ({ host, count }))

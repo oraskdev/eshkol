@@ -19,6 +19,19 @@ type Text = {
   missing: string;
 };
 
+// A fixed navigation bar can cover a control that the browser considers
+// scrolled into view. Check after native Tab scrolling, without moving focus.
+function revealControl(control: HTMLElement) {
+  if (!control.matches("select:focus-visible, button:focus-visible, summary:focus-visible")) return;
+  requestAnimationFrame(() => {
+    if (document.activeElement !== control) return;
+    const { left, width, top, bottom } = control.getBoundingClientRect();
+    const visible = [top + 2, bottom - 2].every(y =>
+      control.contains(document.elementFromPoint(left + width / 2, y)));
+    if (!visible) control.scrollIntoView({ block: "center", behavior: "instant" });
+  });
+}
+
 export function NumericActivity({ anchor, title, text: t, choices, solutions }: {
   anchor: string;
   title: string;
@@ -29,13 +42,13 @@ export function NumericActivity({ anchor, title, text: t, choices, solutions }: 
   const [answers, setAnswers] = useState<Record<number, string>>({});
   const [checked, setChecked] = useState(false);
   const correct = (id: number) => answers[id] === String(solutions[id]);
-  return <section id={anchor} tabIndex={-1} className={styles.lab} aria-labelledby={anchor + "-title"}>
+  return <section id={anchor} tabIndex={-1} className={styles.lab} onFocus={event => revealControl(event.target)} aria-labelledby={anchor + "-title"}>
     <h2 id={anchor + "-title"}>{title}</h2>
     <p>{t.intro}</p>
     <dl className={styles.records}>{t.records.map((record, i) => <div key={i}>
       <dt>{t.rounds[i]}</dt><dd>{record}</dd>
     </div>)}</dl>
-    <div className={styles.evidence}>
+    <div className={styles.evidence} data-numeric="">
       {t.questions.map((question, id) => <label key={id}>
         {question}
         <select dir={answers[id] ? "ltr" : undefined} value={answers[id] ?? ""} onChange={event => {

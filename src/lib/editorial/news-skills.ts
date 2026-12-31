@@ -17,7 +17,7 @@ export const newsSkills: Skill[] = [
     },
   },
   {
-    anchors: ["campus-lab", "credential-lab", "audience-lab", "survey-lab", "bird-count", "meal-forecast", "follow-up", "stream-means"],
+    anchors: ["campus-lab", "credential-lab", "audience-lab", "survey-lab", "bird-count", "meal-forecast", "follow-up", "stream-means", "degree-share"],
     copy: {
       he: ["קריאת נתונים", "ספרייה רשמה 24 השאלות. כל קורא שאל ספר אחד או שניים. מה המספר הקטן ביותר והגדול ביותר של קוראים אפשריים?", "אם כולם שאלו שני ספרים, היו 12 קוראים. אם כולם שאלו ספר אחד, היו 24. הנתון על ההשאלות לבדו אינו מגלה כמה אנשים שאלו ספרים."],
       en: ["Reading data", "A library records 24 loans. Each borrower took one or two books. What are the fewest and most borrowers possible?", "If everyone took two books, there were 12 borrowers. If everyone took one, there were 24. The loan count alone cannot tell us how many people borrowed books."],

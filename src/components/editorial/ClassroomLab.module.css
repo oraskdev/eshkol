@@ -38,4 +38,7 @@
   .evidence { gap: .4rem; }
   .evidence label, .records div { break-inside: avoid; }
   .evidence select { min-height: 0; padding: .1rem; }
+  .evidence[data-numeric] select { display: none; }
+  .evidence[data-numeric] label::after { content: ""; height: 1.35rem; border-bottom: 1px solid currentColor; }
+  .lab :focus-visible { outline: none; }
 }

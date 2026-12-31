@@ -35,6 +35,13 @@ export const bridgeRouteTitle = {
   ru: "Карта мостов · Какой путь до библиотеки короче?",
 } satisfies Record<Locale, string>;
 
+export const degreeShareTitle = {
+  he: "אחוזים · איך ייתכן שיש יותר בעלי תואר אבל שיעורם נמוך יותר?",
+  en: "Percentages · How can more people have degrees yet make up a smaller share?",
+  ar: "النسب المئوية · كيف يكون عدد حملة الشهادات أكبر ونسبتهم أقل؟",
+  ru: "Проценты · Как число людей с дипломом может быть больше, а их доля меньше?",
+} satisfies Record<Locale, string>;
+
 export const streamMeansTitle = {
   he: "ממוצעים · איך שתי מגמות הפוכות נעלמות כשמאחדים נתונים?",
   en: "Averages · How can two opposite trends disappear when we combine data?",
@@ -65,6 +72,7 @@ export const archiveEvidenceTitle = {
 
 // Expose a link only after matching its public story in the requested language.
 export const activities = [
+  { slug: "gardner-degree-share", anchor: "degree-share", title: degreeShareTitle },
   { slug: "utah-stream-cities", anchor: "stream-means", title: streamMeansTitle },
   { slug: "hawaii-agriculture-grants", anchor: "grant-years", title: grantYearsTitle },
   { slug: "manoa-followup-student-study", anchor: "follow-up", title: followUpTitle },
