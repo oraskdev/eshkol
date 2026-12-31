@@ -327,6 +327,22 @@ export async function permittedPage(url: string) {
     throw Error("Publisher permissions require review");
   return retrieve(url);
 }
+// Supporting pages are selected during editorial review. Never follow a URL
+// supplied by fetched HTML. Keep these checks on the correction path too.
+export function supportingVersion(
+  primary: string,
+  source: NonNullable<Notice["supportingSource"]>,
+  page: string,
+) {
+  const title = plain(page.match(/<title\b[^>]*>([^]*?)<\/title>/i)?.[1] ?? "");
+  const canonical = page.match(/<link\b[^>]+>/gi)?.find(tag => attribute(tag, "rel") === "canonical");
+  if (!title || title !== source.title || !source.paragraphHashes.length ||
+      (canonical && urlIdentity(attribute(canonical, "href")) !== urlIdentity(source.url))) return null;
+  const hashes = new Set(Array.from(page.matchAll(/<p\b[^>]*>([^]*?)<\/p>/gi), p => digest(plain(p[1]))));
+  if (!source.paragraphHashes.every(hash => hashes.has(hash))) return null;
+  return digest(JSON.stringify([primary, source.url, source.title, source.paragraphHashes]));
+}
+
 export async function checkNotice(url: string) {
   const notice = notices.find((n) => n.url === url);
   if (!notice) return null;
@@ -381,6 +397,11 @@ export async function checkNotice(url: string) {
     const xml = await permittedPage(feed.url);
     if (xml) version = syndicatedNoticeVersion(notice, xml);
     if (requireBoth && version !== primary) return null;
+  }
+  if (version && notice.supportingSource) {
+    const source = notice.supportingSource;
+    const page = await permittedPage(source.url);
+    version = page ? supportingVersion(version, source, page) : null;
   }
   if (!version || !notice.agenda) return version;
   const agenda = notice.agenda;
@@ -519,6 +540,12 @@ export async function publishEducationNotices(
           claimHash: version,
           scope: n.sourceScope,
         },
+        ...(n.supportingSource ? [{
+          url: n.supportingSource.url,
+          retrieved: now.toISOString(),
+          claimHash: version,
+          scope: "הפרסום הנוסף אומת מול הכותרת והפסקאות ששימשו לכתבה.",
+        }] : []),
         {
           url: registry.find((r) => r.key === n.source)!.url,
           retrieved: now.toISOString(),

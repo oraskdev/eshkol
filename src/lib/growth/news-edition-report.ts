@@ -319,6 +319,24 @@ export function dailyNewsSources(stories: readonly { slug: string; evidence: unk
   return { hosts, unmatched };
 }
 
+const supportingLinks = new Map(notices.map(row => [row.slug, row.supportingSource?.url]));
+
+// Measure stored publication receipts. The RSS feed and unrelated links
+// cannot satisfy a story's requirement for a second reviewed page.
+export function supportingReceipts(stories: readonly { slug: string; evidence: unknown }[]) {
+  let required = 0, matched = 0;
+  for (const { slug, evidence } of stories) {
+    const url = supportingLinks.get(slug);
+    if (!url) continue;
+    required++;
+    if (!Array.isArray(evidence)) continue;
+    const primary = evidence.find(item => item?.url === primaryLinks.get(slug));
+    if (typeof primary?.claimHash === "string" && /^[a-f0-9]{64}$/.test(primary.claimHash) &&
+        evidence.some(item => item?.url === url && item.claimHash === primary.claimHash)) matched++;
+  }
+  return { required, matched };
+}
+
 export async function newsEditionReport(now: Date) {
   // Recheck against the current text, including corrections made after midnight.
   const rows = await prisma.publication.findMany({
@@ -349,6 +367,7 @@ export async function newsEditionReport(now: Date) {
   return {
     ...daily(pace.today),
     sources: dailyNewsSources(byDate.get(pace.today.date) ?? []),
+    supporting: supportingReceipts(byDate.get(pace.today.date) ?? []),
     recent: recentEditions(now, rows),
     articles: articlesFor(pace.today),
     previousArticles: pace.completed.flatMap(day =>
