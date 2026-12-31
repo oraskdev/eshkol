@@ -1,0 +1,29 @@
+.example {
+  scroll-margin-block-start: 7rem;
+  overflow-wrap: anywhere;
+}
+
+.example li + li {
+  margin-block-start: .6rem;
+}
+
+.example summary {
+  cursor: pointer;
+  color: #123f68;
+  background: #edf6ff;
+  border-radius: .6rem;
+  padding: .75rem 1rem;
+  min-height: 44px;
+  font-weight: 700;
+}
+
+.example summary:focus-visible {
+  outline: 3px solid #1763db;
+  outline-offset: 2px;
+}
+
+@media print {
+  .example, .example details { break-inside: avoid; }
+  .example details:not([open]) { display: none; }
+  .example summary { display: none; }
+}

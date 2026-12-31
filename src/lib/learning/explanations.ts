@@ -1,3 +1,4 @@
+import { englishExplanations } from "./english-explanations";
 import measurementExplanations from "./measurement-explanations.json";
 import lessonExplanations from "./lesson-explanations.json";
 import { statisticsExplanations } from "./statistics-explanations";
@@ -5,6 +6,7 @@ import { statisticsExplanations } from "./statistics-explanations";
 // Reviewed examples: each block is part of its canonical lesson and has its own worked check.
 export const explanations:Record<string,{title:string;problem:string;steps:string[];check:string}>={
   ...statisticsExplanations,
+  ...englishExplanations,
   ...measurementExplanations,
   ...lessonExplanations,
   "numbers-you-can-move":{title:"למה השורה הארוכה יותר יכולה להכיל פחות פקקים?",problem:"הניחו חמישה פקקים צמודים. לידם הניחו ארבעה פקקים רחוקים זה מזה עד שהשורה שלהם ארוכה יותר. באיזו שורה יש פקק שאין לו בן זוג?",steps:["העבירו פקק אחד מהשורה הצפופה אל מול כל פקק בשורה המרווחת. הזיזו בכל פעם פקק שכבר נספר כדי שלא תשתמשו בו פעמיים.","אחרי ארבע התאמות נגמרת השורה המרווחת. בשורה של חמשת הפקקים נותר פקק אחד, אף שהשורה המקורית הייתה קצרה יותר.","החליפו את הרווחים בין הפקקים בלי להוסיף או להוציא פקק. האורך של השורה משתנה עם הרווחים. מספר הפקקים נשמר."],check:"עכשיו הוסיפו פקק אחד לשורה המרווחת. אפשר לבנות חמישה זוגות שלמים. בקשו מהילדה להראות את השוויון בידיים לפני שאומרים אותו במילים."},
