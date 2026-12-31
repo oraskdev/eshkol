@@ -6476,5 +6476,51 @@
         }
       ]
     }
+  },
+  "washu-light-patterns": {
+    "digest": "abdcec4cc4688023cc233052a4fb8a1686f7de8688ed9611b7ff5684b30e6623",
+    "revised": "2026-12-31",
+    "en": {
+      "title": "How to test energy savings in a light display under study in St. Louis",
+      "intro": "Two labs at Washington University in St. Louis aim to change patterns of light faster and use electricity more efficiently. The US National Science Foundation awarded the project $500,000 over three years.",
+      "sections": [
+        {
+          "heading": "Three measures for one device",
+          "text": "The engineers plan to examine programming speed, electrical efficiency and optical efficiency. The announcement sets research goals. Measuring improvement will require test results against a reference device."
+        },
+        {
+          "heading": "Which uses less energy per change?",
+          "text": "In a fictional classroom example one device makes 60 changes using 12 joules and another makes 100 using 15 joules. Divide energy by changes to get 0.20 and 0.15 joules per change. Why would you also compare image quality?"
+        }
+      ]
+    },
+    "ar": {
+      "title": "كيف نختبر توفير الطاقة في شاشات الضوء؟ مشروع بحثي في سانت لويس",
+      "intro": "يسعى مختبران في جامعة واشنطن في سانت لويس إلى تسريع تغيير أنماط الضوء وتحسين كفاءة استهلاك الكهرباء. خصصت المؤسسة الوطنية الأمريكية للعلوم نصف مليون دولار للمشروع على مدى ثلاث سنوات.",
+      "sections": [
+        {
+          "heading": "ثلاثة مقاييس لجهاز واحد",
+          "text": "يخطط المهندسون لدراسة سرعة البرمجة والكفاءة الكهربائية والكفاءة البصرية. يعرض الإعلان أهداف البحث. ولقياس مقدار التحسن ستلزم نتائج اختبارات مقارنة بجهاز مرجعي."
+        },
+        {
+          "heading": "أي جهاز يستهلك أقل لكل تغيير؟",
+          "text": "في مثال صفي افتراضي يُجري جهاز 60 تغييرًا باستخدام 12 جول ويُجري آخر 100 تغيير باستخدام 15 جول. اقسموا الطاقة على عدد التغييرات فتحصلون على 0.20 و0.15 جول لكل تغيير. لماذا ينبغي أيضًا مقارنة جودة الصورة؟"
+        }
+      ]
+    },
+    "ru": {
+      "title": "Как проверить экономию энергии в световом дисплее из проекта в Сент-Луисе",
+      "intro": "Две лаборатории Вашингтонского университета в Сент-Луисе планируют ускорить смену световых узоров и повысить эффективность использования электричества. Национальный научный фонд США выделил на три года полмиллиона долларов.",
+      "sections": [
+        {
+          "heading": "Три показателя одного устройства",
+          "text": "Инженеры изучат скорость программирования, электрическую и оптическую эффективность. В сообщении изложены цели проекта. Для измерения улучшений понадобятся результаты испытаний в сравнении с эталонным устройством."
+        },
+        {
+          "heading": "Сколько энергии уходит на одну смену узора?",
+          "text": "В условной задаче один прибор меняет узор 60 раз за 12 джоулей, другой 100 раз за 15 джоулей. Разделите энергию на число смен. Получится 0,20 и 0,15 джоуля за смену. Почему стоит сравнить ещё и качество изображения?"
+        }
+      ]
+    }
   }
 }
