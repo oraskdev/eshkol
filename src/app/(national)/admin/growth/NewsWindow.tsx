@@ -244,6 +244,17 @@ export function DailyEditions({ report }: { report: EditionReport | null }) {
       })}
     </ul>
     <EditionGaps gaps={report.gaps} />
+    {report.published > 0 && <section aria-labelledby="daily-news-sources">
+      <h4 id="daily-news-sources">מאילו אתרים הגיעו הכתבות היום?</h4>
+      <p>לכל כתבה נספר אתר מקור אחד, גם כשיש לה ארבע מהדורות. הספירה לפי שם המתחם של המקור הראשי שתואם לאסמכתה השמורה.</p>
+      {report.sources.hosts.length > 0 && <ul className="growth-bars">
+        {report.sources.hosts.map(({ host, count }) => <li key={host}>
+          <div><bdi dir="ltr">{host}</bdi><span>{count} מתוך {report.published}</span></div>
+          <div aria-hidden="true" className="growth-bar"><i style={{width: 100 * count / report.published + "%"}} /></div>
+        </li>)}
+      </ul>}
+      {report.sources.unmatched > 0 && <p>כתבות ללא התאמה למקור ראשי מאומת · {report.sources.unmatched}</p>}
+    </section>}
     <p className="growth-muted">הספירה מבוססת על כתבות שפורסמו היום לפי שעון ישראל ועל תרגומים שתואמים לנוסח הנוכחי. הופעה במנועי חיפוש נבדקת בנפרד.</p>
   </details>;
 }
