@@ -3,6 +3,14 @@ import textReview from "./text-review-paths.json";
 
 // UTC date of the most recent substantive learning resource edit, retained across builds.
 const recorded: Record<string, string> = {
+  "/learn/english-phrasal-verb-particle": "2026-12-31T20:48:45.893Z",
+  "/learn/english-subject-object-questions": "2026-12-31T20:48:45.893Z",
+  "/learn/english-past-continuous-interrupted": "2026-12-31T20:48:45.893Z",
+  "/learn/en-will-or-going-to": "2026-12-31T20:48:45.893Z",
+  "/learn/en-adjective-order": "2026-12-31T20:48:45.893Z",
+  "/learn/en-email-sign-off": "2026-12-31T20:48:45.893Z",
+  "/learn/en-scanning-details": "2026-12-31T20:48:45.893Z",
+  "/learn/en-its-or-it-is": "2026-12-31T20:48:45.893Z",
   "/worksheets/archive-month-tabs-g789": "2026-12-31T19:18:33.774Z",
   "/worksheets/calendar-sequence-g789": "2026-12-31T19:18:33.774Z",
   "/learn/hebrew-cycle-windows": "2026-12-31T19:18:33.774Z",

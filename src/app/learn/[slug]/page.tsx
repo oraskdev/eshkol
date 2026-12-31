@@ -46,6 +46,8 @@ import { PerimeterModel } from "@/components/learning/PerimeterModel";
 import { AreaModel } from "@/components/learning/AreaModel";
 import { practicePrompts, practiceHeadings, isMiddlePractice } from "@/lib/learning/measurement-practice";
 import { measurementRevisions } from "@/lib/learning/measurement-revisions";
+import { englishExplanations } from "@/lib/learning/english-explanations";
+import { EnglishExample } from "@/components/learning/EnglishExample";
 import { explanations } from "@/lib/learning/explanations";
 import { isolateMath } from "@/lib/learning/math-direction";
 import { JoinStrip } from "@/components/learning/JoinStrip";
@@ -127,6 +129,7 @@ export default async function ResourcePage({ params }: Props) {
   const rates = bank.items[focusedStart]?.family === "rate-change";
   const firstIndex = Math.max(0, focusedStart);
   const explanation=explanations[r.slug];
+  const englishExample = Object.hasOwn(englishExplanations, r.slug) ? englishExplanations[r.slug] : null;
   const relatedCalculator = instruments.find(tool => tool.lesson?.[0] === r.slug);
   const neighbours = lessonNeighbours(r, allResources());
   const rounds = russianPlay[r.slug];
@@ -178,6 +181,7 @@ export default async function ResourcePage({ params }: Props) {
         </p>
         <h1>{isolateMath(r.title)}</h1>
         <p>{isolateMath(r.intro)}</p>
+        {englishExample && <p><a href="#worked-explanation">לדוגמה פתורה ולבדיקה עצמית באנגלית</a></p>}
         {rounds && <RussianPlay rounds={rounds} />}
         <PrintPreview item={r.slug} title={r.title} lang={r.lang} />
         <ResourceActions
@@ -320,7 +324,7 @@ export default async function ResourcePage({ params }: Props) {
             <p>{isolateMath(r.pitfall)}</p>
           </section>
         )}
-        {explanation && <section id="worked-explanation" className="resource-preview"><h2>{isolateMath(explanation.title)}</h2><p>{isolateMath(explanation.problem)}</p><ol>{explanation.steps.map(step=><li key={step}>{isolateMath(step)}</li>)}</ol><h3>{t("בדיקה עצמית")}</h3><p>{isolateMath(explanation.check)}</p></section>}
+        {englishExample ? <EnglishExample example={englishExample} /> : explanation && <section id="worked-explanation" className="resource-preview"><h2>{isolateMath(explanation.title)}</h2><p>{isolateMath(explanation.problem)}</p><ol>{explanation.steps.map(step=><li key={step}>{isolateMath(step)}</li>)}</ol><h3>{t("בדיקה עצמית")}</h3><p>{isolateMath(explanation.check)}</p></section>}
         {graph && <GraphBuilder kind={graph.kind} key={r.slug} />}
         {rectangle && <CompareRectangles key={r.slug} mode={rectangle} />}
         {exchange && <ExchangeLab key={r.slug} mode={exchange} />}
