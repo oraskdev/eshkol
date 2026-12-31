@@ -10,6 +10,24 @@ export const generateStaticParams = () =>
   gradeSubjectPages().map((p) => ({ grade: p.grade.slug, subject: p.subject.slug }));
 export const dynamicParams = false;
 
+const spaceChallenges: Record<string, { question: string; hint: string; solution: string }> = {
+  "4": {
+    question: "איך מדגימים שנה בעזרת כדור ומנורה?",
+    hint: "המנורה מייצגת את השמש. סמנו נקודת התחלה ליד המנורה. האם מספיק לסובב את הכדור ביד במקום?",
+    solution: "כדי להדגים שנה מעבירים את הכדור מסביב למנורה עד שחוזרים לנקודת ההתחלה. סיבוב הכדור ביד מדגים סיבוב סביב הציר.",
+  },
+  "5": {
+    question: "האם שלוש שנים בנוגה ארוכות משנה במאדים?",
+    hint: "שנה בנוגה נמשכת כ־225 ימי ארץ ובמאדים כ־687 ימי ארץ. השוו בעזרת חיבור חוזר.",
+    solution: "שלוש פעמים 225 הן 675 ימי ארץ. לפי הערכים המעוגלים חסרים עוד 12 ימים כדי להגיע לשנה במאדים.",
+  },
+  "6": {
+    question: "מתי אפשר לדעת בוודאות שהושלמה שנה בדגם?",
+    hint: "הדגם חוזר לסימון בכל 88 ימים. הצטרפתם לצפייה 20 ימים לפני חזרה לסימון. כמה זמן נדרש כדי לראות הקפה שלמה מהסימון ועד אליו?",
+    solution: "צריך לצפות 108 ימים. תחילה מחכים 20 ימים עד לסימון, ואז סופרים 88 ימים נוספים עד החזרה הבאה.",
+  },
+};
+
 const studyChallenges: Record<string, { question: string; hint: string; solution: string }> = {
   "4": {
     question: "איך שואלים על מקום בלי לגלות אותו בשאלה?",
@@ -92,7 +110,9 @@ export async function generateMetadata({ params }: Props) {
   return publicMetadata(
     path,
     `${heading} להדפסה – חינם, עם פתרונות | KitaAlef`,
-    subject.slug === "study-skills" && Number(grade.slug) <= 6
+    subject.slug === "space-science"
+      ? `${sheets.length} ${heading} עם פתרונות. ${spaceChallenges[grade.slug].question} חוקרים את מופעי הירח ומשווים אורכי שנים בכוכבי הלכת.`
+      : subject.slug === "study-skills" && Number(grade.slug) <= 6
       ? `${sheets.length} ${heading} עם פתרונות. ${studyChallenges[grade.slug].question} מכינים כרטיסיות חזרה ומתרגלים בדיקה עצמית בלי רמז.`
       : subject.slug === "study-skills" && Number(grade.slug) >= 10
       ? `${sheets.length} ${heading} עם פתרונות. ${studyChallenges[grade.slug].question} מתרגלים הערכה עצמית ובחירת נושאים לחזרה לפני מבחן.`
@@ -114,6 +134,7 @@ export async function generateMetadata({ params }: Props) {
 
 export default async function Page({ params }: Props) {
   const { grade, subject, path, sheets, heading } = await load(params);
+  const space = subject.slug === "space-science" && spaceChallenges[grade.slug];
   const study = subject.slug === "study-skills" && studyChallenges[grade.slug];
   const challenge = subject.slug === "statistics" && barChallenges[grade.slug];
   const siblings = gradeSubjectPages().filter((p) => p.grade.slug === grade.slug && p.subject.slug !== subject.slug);
@@ -132,6 +153,17 @@ export default async function Page({ params }: Props) {
             ולהתקדם, או לתת לכל ילד את הרמה המתאימה לו. לכל דף יש פתרונות מלאים, תצוגה מקדימה והורדה כ-PDF.
           </p>
         </header>
+        {space && (
+          <section aria-labelledby="space-workshop">
+            <h2 id="space-workshop">{space.question}</h2>
+            <p>{space.hint}</p>
+            <details><summary>בדקו את הפתרון</summary><p>{space.solution}</p></details>
+            <p>
+              התחילו בשיעור <Link href="/learn/planetary-years">למה שנה בכוכב חמה קצרה משנה בכדור הארץ?</Link>{" "}
+              לתרגול על ציר זמן בחרו ביומן התצפית. לזיהוי כוכבי לכת לפי רמזים נסו את דף לוחות השנה.
+            </p>
+          </section>
+        )}
         {study && (
           <section aria-labelledby="study-workshop">
             <h2 id="study-workshop">{study.question}</h2>
