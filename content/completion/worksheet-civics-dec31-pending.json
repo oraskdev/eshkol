@@ -32996,5 +32996,411 @@
     },
     "discovery": "Public inventory {\n  '/learn': 2132,\n  '/worksheets': 7121,\n  '/magazine': 2260,\n  '/coloring': 400,\n  '/games': 60\n} Homepage [\n  '2,132שיעורים מוסברים',\n  '7,121דפי עבודה עם תשובות',\n  '2,260מדריכים במגזין',\n  '400דפי צביעה',\n  '60משחקי למידה'\n]\nChecked 15 sitemaps and 12 requested pages. Indexing unverified.",
     "signedReview": "Reopened the two isolated civics originals, compared SHA256 with prior signed responses and checked QR codes on all four pages and both first-page previews. No authenticated production download. The live worksheets have eight distinct Hebrew tasks per level and two in Arabic. The two held Hebrew papers are excluded."
+  },
+  "postGrowthRecheck": {
+    "checkedAt": "2026-12-31T08:16:10+00:00",
+    "release": "60cf3eaf82fcbee2bd990ddb1fcf3e5da4eaeb69",
+    "eligibleCells": 2520,
+    "verifiedUnions": 630,
+    "belowMinimum": 0,
+    "unpublishedCivics": 5,
+    "earlierGradePages": 2,
+    "unchangedNewsPages": 8,
+    "productionBranch": "claude/affectionate-wozniak-jp5i6d",
+    "handoff": "kitaalef-v2-handoff",
+    "bothTips": "bdfa784123e1dea4abfc29f867a2868907746f79",
+    "deploy": "dep-dcqu5n6k1f9s739g5ka0",
+    "failedCommits": [
+      "fbd95504eeb48b07df27cbc9143c19a3e1ce07df",
+      "261ab43dc6244a5e78fa71d5fca276a631d14bfa"
+    ],
+    "render": {
+      "events": [
+        [
+          "2026-12-30T12:30:45.577677195Z",
+          "Search Console sitemap resubmit submitted 9 sitemap(s)"
+        ],
+        [
+          "2026-12-31T03:19:24.108148822Z",
+          "SEO coverage done 1 inspected 1 IndexNow 7262/13278 indexed"
+        ],
+        [
+          "2026-12-31T05:55:32.540981158Z",
+          "KitaAlef verified release canonicals 60cf3eaf82fcbee2bd990ddb1fcf3e5da4eaeb69 13278"
+        ],
+        [
+          "2026-12-31T05:55:35.4480188Z",
+          "IndexNow submitted {\"urls\":8,\"known\":13294}"
+        ],
+        [
+          "2026-12-31T05:55:35.256779925Z",
+          "IndexNow news catalogs {\"commit\":\"60cf3eaf82fcbee2bd990ddb1fcf3e5da4eaeb69\",\"status\":200,\"received\":\"2026-12-31T05:55:35.256Z\",\"revisions\":[{\"path\":\"/news\",\"date\":\"2026-12-31T04:45:42.388Z\"},{\"path\":\"/ar/news\",\"date\":\"2026-12-31T04:45:42.388Z\"},{\"path\":\"/en/news\",\"date\":\"2026-12-31T04:45:42.388Z\"},{\"path\":\"/ru/news\",\"date\":\"2026-12-31T04:45:42.388Z\"}]}"
+        ],
+        [
+          "2026-12-31T05:55:35.256886997Z",
+          "IndexNow news activities {\"commit\":\"60cf3eaf82fcbee2bd990ddb1fcf3e5da4eaeb69\",\"status\":200,\"received\":\"2026-12-31T05:55:35.256Z\",\"revisions\":[{\"path\":\"/news/utah-stream-cities\",\"date\":\"2026-12-31T04:45:42.388Z\"},{\"path\":\"/ar/news/utah-stream-cities\",\"date\":\"2026-12-31T04:45:42.388Z\"},{\"path\":\"/en/news/utah-stream-cities\",\"date\":\"2026-12-31T04:45:42.388Z\"},{\"path\":\"/ru/news/utah-stream-cities\",\"date\":\"2026-12-31T04:45:42.388Z\"}]}"
+        ]
+      ],
+      "failed": [
+        [
+          "2026-12-31T06:41:35.571155992Z",
+          "==> Build canceled: your workspace has run out of build pipeline minutes for the current billing period."
+        ],
+        [
+          "2026-12-31T08:08:17.909765979Z",
+          "==> Build canceled: your workspace has run out of build pipeline minutes for the current billing period."
+        ]
+      ]
+    },
+    "pending": {
+      "checkedAt": "2026-12-31T08:11:56.987927+00:00",
+      "release": "60cf3eaf82fcbee2bd990ddb1fcf3e5da4eaeb69",
+      "records": [
+        {
+          "path": "/worksheets/yard-committee-g56",
+          "http": 404,
+          "liveLastmod": null
+        },
+        {
+          "path": "/worksheets/private-notes-g56",
+          "http": 404,
+          "liveLastmod": null
+        },
+        {
+          "path": "/learn/students-have-a-say",
+          "http": 404,
+          "liveLastmod": null
+        },
+        {
+          "path": "/worksheets/grades/5/civics",
+          "http": 404,
+          "liveLastmod": null
+        },
+        {
+          "path": "/worksheets/grades/6/civics",
+          "http": 404,
+          "liveLastmod": null
+        },
+        {
+          "path": "/worksheets/grades/5",
+          "http": 200,
+          "liveLastmod": "2026-12-31T02:49:55.715Z"
+        },
+        {
+          "path": "/worksheets/grades/6",
+          "http": 200,
+          "liveLastmod": "2026-12-31T02:49:55.715Z"
+        }
+      ]
+    },
+    "stability": {
+      "at": "2026-12-31T08:14:54.471182+00:00",
+      "release": "60cf3eaf82fcbee2bd990ddb1fcf3e5da4eaeb69",
+      "inventoryUnchanged": true,
+      "preMergeNewsLastmod": {
+        "/news": "2026-12-31T04:45:42.388Z",
+        "/news/gardner-degree-share": "2026-12-31T00:32:13.303Z",
+        "/en/news": "2026-12-31T04:45:42.388Z",
+        "/en/news/gardner-degree-share": "2026-12-31T00:32:13.303Z",
+        "/ar/news": "2026-12-31T04:45:42.388Z",
+        "/ar/news/gardner-degree-share": "2026-12-31T00:32:13.303Z",
+        "/ru/news": "2026-12-31T04:45:42.388Z",
+        "/ru/news/gardner-degree-share": "2026-12-31T00:32:13.303Z"
+      }
+    },
+    "eligibleCoverage": {
+      "total": 2520,
+      "satisfied": 2520,
+      "remaining": 0,
+      "empty": 0
+    },
+    "counts": {
+      "api": {
+        "eligibleUrls": 7109,
+        "memberships": 26226,
+        "cells": 2520,
+        "passed": 2520,
+        "unions": 630,
+        "unionPassed": 630,
+        "minimum": 10,
+        "minUnion": 10,
+        "gaps": []
+      },
+      "exact": {
+        "eligibleUrls": 7068,
+        "memberships": 25998,
+        "cells": 2520,
+        "passed": 2520,
+        "unions": 630,
+        "unionPassed": 630,
+        "minimum": 10,
+        "minUnion": 10,
+        "gaps": []
+      },
+      "staticUniqueTasks": {
+        "eligibleUrls": 6568,
+        "memberships": 23987,
+        "cells": 2520,
+        "passed": 2520,
+        "unions": 630,
+        "unionPassed": 630,
+        "minimum": 10,
+        "minUnion": 10,
+        "gaps": []
+      },
+      "tasks": 25965,
+      "graded": 6108,
+      "review": 2141
+    },
+    "sameLesson": {
+      "rule": "Additional diagnostic only. Count distinct prompts at each level only when the worksheet’s own linked lesson covers the exact band. Official eligibility stays unchanged.",
+      "below": [],
+      "reviewPapers": 13,
+      "disjoint": 6
+    },
+    "matchedCells": 2520,
+    "matchedMinimum": 10,
+    "perBand": [
+      {
+        "band": "א",
+        "eligibleSubjects": 18,
+        "levelsAtTen": 30,
+        "unionsAtTen": 3
+      },
+      {
+        "band": "ב",
+        "eligibleSubjects": 27,
+        "levelsAtTen": 52,
+        "unionsAtTen": 10
+      },
+      {
+        "band": "ג",
+        "eligibleSubjects": 34,
+        "levelsAtTen": 44,
+        "unionsAtTen": 8
+      },
+      {
+        "band": "ד",
+        "eligibleSubjects": 49,
+        "levelsAtTen": 63,
+        "unionsAtTen": 6
+      },
+      {
+        "band": "ה",
+        "eligibleSubjects": 50,
+        "levelsAtTen": 63,
+        "unionsAtTen": 7
+      },
+      {
+        "band": "ו",
+        "eligibleSubjects": 50,
+        "levelsAtTen": 62,
+        "unionsAtTen": 7
+      },
+      {
+        "band": "ז",
+        "eligibleSubjects": 59,
+        "levelsAtTen": 93,
+        "unionsAtTen": 3
+      },
+      {
+        "band": "ח",
+        "eligibleSubjects": 59,
+        "levelsAtTen": 97,
+        "unionsAtTen": 4
+      },
+      {
+        "band": "ט",
+        "eligibleSubjects": 61,
+        "levelsAtTen": 96,
+        "unionsAtTen": 6
+      },
+      {
+        "band": "י",
+        "eligibleSubjects": 44,
+        "levelsAtTen": 74,
+        "unionsAtTen": 11
+      },
+      {
+        "band": "יא",
+        "eligibleSubjects": 44,
+        "levelsAtTen": 74,
+        "unionsAtTen": 11
+      },
+      {
+        "band": "יב",
+        "eligibleSubjects": 44,
+        "levelsAtTen": 74,
+        "unionsAtTen": 11
+      },
+      {
+        "band": "אקדמיה",
+        "eligibleSubjects": 21,
+        "levelsAtTen": 58,
+        "unionsAtTen": 4
+      },
+      {
+        "band": "גן 5–6",
+        "eligibleSubjects": 21,
+        "levelsAtTen": 51,
+        "unionsAtTen": 9
+      },
+      {
+        "band": "גן 3–4",
+        "eligibleSubjects": 18,
+        "levelsAtTen": 51,
+        "unionsAtTen": 8
+      },
+      {
+        "band": "גן 4–5",
+        "eligibleSubjects": 22,
+        "levelsAtTen": 55,
+        "unionsAtTen": 8
+      },
+      {
+        "band": "גן 2–3",
+        "eligibleSubjects": 9,
+        "levelsAtTen": 18,
+        "unionsAtTen": 3
+      }
+    ],
+    "previousManifest": "content/completion/worksheet-fc6b18ce-live.json#staticBuild",
+    "manifestMatched": 6619,
+    "existingPrintPages": 13238,
+    "repeatChecks": "Exact match to the recorded input hashes, counts, level prompt audit, matched lesson sets, language review, all floor and language filter result hashes, 15 child sitemap hashes, public pages, guest gates, ten civics previews and road safety results.",
+    "filterIntervals": {
+      "floor": {
+        "start": "2026-12-31T08:12:05.496918+00:00",
+        "end": "2026-12-31T08:15:12.085168+00:00"
+      },
+      "langfilters": {
+        "start": "2026-12-31T08:12:15.107075+00:00",
+        "end": "2026-12-31T08:13:26.808682+00:00"
+      }
+    },
+    "sourceRefresh": {
+      "url": "https://www.unicef.org/child-rights-convention/convention-text",
+      "refreshHTTP": 403,
+      "at": "2026-12-31T08:13:48Z",
+      "savedSourceSHA256": "68ecdc4479689fd95d6f0caaf3d06c4e53f764f725fd0ff341574737ca308317",
+      "checks": [
+        "Article 12",
+        "right to express those views freely",
+        "due weight in accordance with the age and maturity of the child",
+        "Article 16",
+        "arbitrary or unlawful interference with his or her privacy"
+      ],
+      "schedules": [
+        "BRRB",
+        "RBBR"
+      ]
+    },
+    "nasaRecheck": {
+      "sha256": "814364e17964cc1b9c8da2ad53eb6b0d7de64d2b27833c4552c75d6f32e896f2",
+      "originalByteMatch": false,
+      "verifiedFacts": 6
+    },
+    "ballot": {
+      "at": "2026-12-31T08:14:14.489124+00:00",
+      "worksheet": "/worksheets/class-secret-ballot-count-g3",
+      "lesson": "/learn/knesset-voting-and-candidacy-age",
+      "backlink": true,
+      "titleSearch": true,
+      "searchNoindex": true,
+      "guest": [
+        [
+          "action",
+          401
+        ],
+        [
+          "file",
+          401
+        ]
+      ]
+    },
+    "browser": {
+      "url": "https://kitaalef.com/worksheets/class-secret-ballot-count-g3",
+      "results": [
+        {
+          "width": 320,
+          "card": true,
+          "detail": true,
+          "focus": true,
+          "gate": true,
+          "violations": [],
+          "review": [
+            "color-contrast"
+          ]
+        },
+        {
+          "width": 390,
+          "card": true,
+          "detail": true,
+          "focus": true,
+          "gate": true,
+          "violations": [],
+          "review": [
+            "color-contrast"
+          ]
+        },
+        {
+          "width": 430,
+          "card": true,
+          "detail": true,
+          "focus": true,
+          "gate": true,
+          "violations": [],
+          "review": [
+            "color-contrast"
+          ]
+        },
+        {
+          "width": 768,
+          "card": true,
+          "detail": true,
+          "focus": true,
+          "gate": true,
+          "violations": [],
+          "review": [
+            "color-contrast"
+          ]
+        },
+        {
+          "width": 1440,
+          "card": true,
+          "detail": true,
+          "focus": true,
+          "gate": true,
+          "violations": [],
+          "review": [
+            "color-contrast"
+          ]
+        }
+      ]
+    },
+    "installed": {
+      "width": 500,
+      "standalone": true,
+      "url": "https://kitaalef.com/worksheets/class-secret-ballot-count-g3#stage-1",
+      "dialog": true
+    },
+    "contrast": {
+      "check": "Computed foreground and first opaque background. With an 8% image over white, use a black image for the lower bound.",
+      "reviewed": 18,
+      "ratios": {
+        "5.46": 2,
+        "7.36": 4,
+        "12.39": 12
+      },
+      "minimum": 5.46
+    },
+    "signedOriginals": "Reopened two existing local civics originals and two planetary years originals. Matched prior hashes and decoded every footer. No authorized production signature available.",
+    "inspectionQueue": {
+      "active": 2604,
+      "additional": 253,
+      "reference": "content/completion/worksheet-civics-dec31-pending.json#activeInspectionPaths",
+      "other": "content/completion/worksheet-civics-dec31-pending.json#additionalURLsWithoutInspectionEvidence"
+    },
+    "discovery": "Public inventory {\n  '/learn': 2132,\n  '/worksheets': 7121,\n  '/magazine': 2260,\n  '/coloring': 400,\n  '/games': 60\n} Homepage [\n  '2,132שיעורים מוסברים',\n  '7,121דפי עבודה עם תשובות',\n  '2,260מדריכים במגזין',\n  '400דפי צביעה',\n  '60משחקי למידה'\n]\nChecked 15 sitemaps and 12 requested pages. Indexing unverified."
   }
 }

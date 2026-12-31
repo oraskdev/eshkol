@@ -1,8 +1,8 @@
 # KitaAlef · Production, content and SEO acceptance
 
-[December 31 · Degree shares and activity gaps by news source, deployment pending](KitaAlef-DEGREE-SHARE-2026-12-31.md) · [Checks](../content/completion/degree-share-dec31-pending.json)
+[December 31 at 08:16 UTC · Worksheet coverage and pending grades 5–6 civics](KitaAlef-CIVICS-2026-12-31.md) · [Evidence](../content/completion/worksheet-civics-dec31-pending.json)
 
-[December 31 · Live worksheet recount and pending grades 5–6 civics](KitaAlef-CIVICS-2026-12-31.md) · [Evidence](../content/completion/worksheet-civics-dec31-pending.json)
+[December 31 · Degree shares and activity gaps by news source, deployment pending](KitaAlef-DEGREE-SHARE-2026-12-31.md) · [Checks](../content/completion/degree-share-dec31-pending.json)
 
 [December 31 · Stream averages in four languages and newsroom skill coverage](KitaAlef-STREAM-MEANS-2026-12-31.md) · [Live checks](../content/completion/stream-means-dec31-live.json)
 
