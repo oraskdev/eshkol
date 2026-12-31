@@ -1,6 +1,6 @@
 {
   "specification": "Master Completion, Growth Intelligence & Autonomous Operations, sections 1–26",
-  "verifiedAt": "2026-12-31T12:13:09+00:00",
+  "verifiedAt": "2026-12-31T13:09:20+00:00",
   "verifiedRelease": "60cf3eaf82fcbee2bd990ddb1fcf3e5da4eaeb69",
   "worksheetsAutomation": "Automation_e58f29f628588191a7618304ed85e1d5",
   "growthAutomation": "Automation_129a876ce01081918ed3114a92204970",
@@ -24,7 +24,8 @@
       "seedStoryPendingEvidence": "content/completion/seed-story-dec31-pending.json",
       "lightEnergyPendingEvidence": "content/completion/light-energy-dec31-pending.json",
       "mapLayersPendingEvidence": "content/completion/map-layers-dec31-pending.json",
-      "recipeScalePendingEvidence": "content/completion/recipe-scale-dec31-pending.json"
+      "recipeScalePendingEvidence": "content/completion/recipe-scale-dec31-pending.json",
+      "waitRangesPendingEvidence": "content/completion/wait-ranges-dec31-pending.json"
     },
     {
       "section": "2",
@@ -43,7 +44,8 @@
       "seedStoryPendingEvidence": "content/completion/seed-story-dec31-pending.json",
       "lightEnergyPendingEvidence": "content/completion/light-energy-dec31-pending.json",
       "mapLayersPendingEvidence": "content/completion/map-layers-dec31-pending.json",
-      "recipeScalePendingEvidence": "content/completion/recipe-scale-dec31-pending.json"
+      "recipeScalePendingEvidence": "content/completion/recipe-scale-dec31-pending.json",
+      "waitRangesPendingEvidence": "content/completion/wait-ranges-dec31-pending.json"
     },
     {
       "section": "3",
@@ -80,7 +82,8 @@
       "seedStoryPendingEvidence": "content/completion/seed-story-dec31-pending.json",
       "lightEnergyPendingEvidence": "content/completion/light-energy-dec31-pending.json",
       "mapLayersPendingEvidence": "content/completion/map-layers-dec31-pending.json",
-      "recipeScalePendingEvidence": "content/completion/recipe-scale-dec31-pending.json"
+      "recipeScalePendingEvidence": "content/completion/recipe-scale-dec31-pending.json",
+      "waitRangesPendingEvidence": "content/completion/wait-ranges-dec31-pending.json"
     },
     {
       "section": "4",
@@ -142,7 +145,8 @@
       "seedStoryPendingEvidence": "content/completion/seed-story-dec31-pending.json",
       "lightEnergyPendingEvidence": "content/completion/light-energy-dec31-pending.json",
       "mapLayersPendingEvidence": "content/completion/map-layers-dec31-pending.json",
-      "recipeScalePendingEvidence": "content/completion/recipe-scale-dec31-pending.json"
+      "recipeScalePendingEvidence": "content/completion/recipe-scale-dec31-pending.json",
+      "waitRangesPendingEvidence": "content/completion/wait-ranges-dec31-pending.json"
     },
     {
       "section": "7",
@@ -309,7 +313,8 @@
       "seedStoryPendingEvidence": "content/completion/seed-story-dec31-pending.json",
       "lightEnergyPendingEvidence": "content/completion/light-energy-dec31-pending.json",
       "mapLayersPendingEvidence": "content/completion/map-layers-dec31-pending.json",
-      "recipeScalePendingEvidence": "content/completion/recipe-scale-dec31-pending.json"
+      "recipeScalePendingEvidence": "content/completion/recipe-scale-dec31-pending.json",
+      "waitRangesPendingEvidence": "content/completion/wait-ranges-dec31-pending.json"
     },
     {
       "section": "16",
@@ -350,7 +355,8 @@
       "seedStoryPendingEvidence": "content/completion/seed-story-dec31-pending.json",
       "lightEnergyPendingEvidence": "content/completion/light-energy-dec31-pending.json",
       "mapLayersPendingEvidence": "content/completion/map-layers-dec31-pending.json",
-      "recipeScalePendingEvidence": "content/completion/recipe-scale-dec31-pending.json"
+      "recipeScalePendingEvidence": "content/completion/recipe-scale-dec31-pending.json",
+      "waitRangesPendingEvidence": "content/completion/wait-ranges-dec31-pending.json"
     },
     {
       "section": "18",
@@ -382,7 +388,8 @@
       "seedStoryPendingEvidence": "content/completion/seed-story-dec31-pending.json",
       "lightEnergyPendingEvidence": "content/completion/light-energy-dec31-pending.json",
       "mapLayersPendingEvidence": "content/completion/map-layers-dec31-pending.json",
-      "recipeScalePendingEvidence": "content/completion/recipe-scale-dec31-pending.json"
+      "recipeScalePendingEvidence": "content/completion/recipe-scale-dec31-pending.json",
+      "waitRangesPendingEvidence": "content/completion/wait-ranges-dec31-pending.json"
     },
     {
       "section": "19",
@@ -402,7 +409,8 @@
       "seedStoryPendingEvidence": "content/completion/seed-story-dec31-pending.json",
       "lightEnergyPendingEvidence": "content/completion/light-energy-dec31-pending.json",
       "mapLayersPendingEvidence": "content/completion/map-layers-dec31-pending.json",
-      "recipeScalePendingEvidence": "content/completion/recipe-scale-dec31-pending.json"
+      "recipeScalePendingEvidence": "content/completion/recipe-scale-dec31-pending.json",
+      "waitRangesPendingEvidence": "content/completion/wait-ranges-dec31-pending.json"
     },
     {
       "section": "20",
@@ -429,7 +437,8 @@
       "seedStoryPendingEvidence": "content/completion/seed-story-dec31-pending.json",
       "lightEnergyPendingEvidence": "content/completion/light-energy-dec31-pending.json",
       "mapLayersPendingEvidence": "content/completion/map-layers-dec31-pending.json",
-      "recipeScalePendingEvidence": "content/completion/recipe-scale-dec31-pending.json"
+      "recipeScalePendingEvidence": "content/completion/recipe-scale-dec31-pending.json",
+      "waitRangesPendingEvidence": "content/completion/wait-ranges-dec31-pending.json"
     },
     {
       "section": "21",
@@ -458,7 +467,8 @@
       "seedStoryPendingEvidence": "content/completion/seed-story-dec31-pending.json",
       "lightEnergyPendingEvidence": "content/completion/light-energy-dec31-pending.json",
       "mapLayersPendingEvidence": "content/completion/map-layers-dec31-pending.json",
-      "recipeScalePendingEvidence": "content/completion/recipe-scale-dec31-pending.json"
+      "recipeScalePendingEvidence": "content/completion/recipe-scale-dec31-pending.json",
+      "waitRangesPendingEvidence": "content/completion/wait-ranges-dec31-pending.json"
     },
     {
       "section": "22",
@@ -516,7 +526,8 @@
       "seedStoryPendingEvidence": "content/completion/seed-story-dec31-pending.json",
       "lightEnergyPendingEvidence": "content/completion/light-energy-dec31-pending.json",
       "mapLayersPendingEvidence": "content/completion/map-layers-dec31-pending.json",
-      "recipeScalePendingEvidence": "content/completion/recipe-scale-dec31-pending.json"
+      "recipeScalePendingEvidence": "content/completion/recipe-scale-dec31-pending.json",
+      "waitRangesPendingEvidence": "content/completion/wait-ranges-dec31-pending.json"
     },
     {
       "section": "25",
@@ -548,7 +559,8 @@
       "seedStoryPendingEvidence": "content/completion/seed-story-dec31-pending.json",
       "lightEnergyPendingEvidence": "content/completion/light-energy-dec31-pending.json",
       "mapLayersPendingEvidence": "content/completion/map-layers-dec31-pending.json",
-      "recipeScalePendingEvidence": "content/completion/recipe-scale-dec31-pending.json"
+      "recipeScalePendingEvidence": "content/completion/recipe-scale-dec31-pending.json",
+      "waitRangesPendingEvidence": "content/completion/wait-ranges-dec31-pending.json"
     },
     {
       "section": "26",
@@ -568,7 +580,8 @@
       "seedStoryPendingEvidence": "content/completion/seed-story-dec31-pending.json",
       "lightEnergyPendingEvidence": "content/completion/light-energy-dec31-pending.json",
       "mapLayersPendingEvidence": "content/completion/map-layers-dec31-pending.json",
-      "recipeScalePendingEvidence": "content/completion/recipe-scale-dec31-pending.json"
+      "recipeScalePendingEvidence": "content/completion/recipe-scale-dec31-pending.json",
+      "waitRangesPendingEvidence": "content/completion/wait-ranges-dec31-pending.json"
     },
     {
       "section": "27",
@@ -1552,7 +1565,8 @@
     "seedStory": "Render canceled the #818 build because the included pipeline minutes ran out. Verify #816, #817 and #818 after deployment. Keep the original queue and spending limits.",
     "lightEnergy": "Render canceled the #819 build because the included pipeline minutes ran out. Verify #816, #817, #818 and #819 after deployment. Keep the original queue and spending limits.",
     "mapLayers": "Render canceled the #820 build because the included pipeline minutes ran out. Verify #816, #817, #818, #819 and #820 after deployment. Keep the original queue and spending limits.",
-    "recipeScale": "Render canceled the #821 build because the included pipeline minutes ran out. Verify #816, #817, #818, #819, #820 and #821 after deployment. Keep the original queue and spending limits."
+    "recipeScale": "Render canceled the #821 build because the included pipeline minutes ran out. Verify #816, #817, #818, #819, #820 and #821 after deployment. Keep the original queue and spending limits.",
+    "waitRanges": "Render canceled the #822 build because the included pipeline minutes ran out. Verify #816, #817, #818, #819, #820, #821 and #822 after deployment. Keep the original queue and spending limits."
   },
   "preschoolScienceVerification": {
     "verifiedAt": "2026-12-10T09:20:53.383155+00:00",
@@ -5212,6 +5226,36 @@
     "inspectionPending": 2604,
     "additionalUnresolved": 253,
     "commit": "d09f3f5930a2a451ac621c187111dc1453427f16",
+    "status": "Merged, Render pipeline minutes exhausted. No live credit.",
+    "dailyCounts": {
+      "he": 10,
+      "en": 10,
+      "ar": 10,
+      "ru": 10
+    },
+    "storiesWithLinkedActivity": 30,
+    "storiesWithoutLinkedActivity": 93
+  },
+  "waitRangesPending": {
+    "checkedAt": "2026-12-31T13:09:20+00:00",
+    "report": "docs/KitaAlef-WAIT-RANGES-2026-12-31.md",
+    "evidence": "content/completion/wait-ranges-dec31-pending.json",
+    "release": "60cf3eaf82fcbee2bd990ddb1fcf3e5da4eaeb69",
+    "deployment": "dep-dcqu5n6k1f9s739g5ka0",
+    "pendingPaths": [
+      "/news",
+      "/news/uncg-document-wait",
+      "/en/news",
+      "/en/news/uncg-document-wait",
+      "/ar/news",
+      "/ar/news/uncg-document-wait",
+      "/ru/news",
+      "/ru/news/uncg-document-wait"
+    ],
+    "pendingRevision": "2026-12-31T12:47:35.737Z",
+    "inspectionPending": 2604,
+    "additionalUnresolved": 253,
+    "commit": "4cf07ef4bf96b5281988d1d1d83e18ebe34d0dd6",
     "status": "Merged, Render pipeline minutes exhausted. No live credit.",
     "dailyCounts": {
       "he": 10,

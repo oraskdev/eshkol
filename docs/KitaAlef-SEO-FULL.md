@@ -1,5 +1,7 @@
 # KitaAlef · Production, content and SEO acceptance
 
+[December 31 · Processing time ranges and weekly activity priorities, deployment pending](KitaAlef-WAIT-RANGES-2026-12-31.md) · [Checks](../content/completion/wait-ranges-dec31-pending.json)
+
 [December 31 · Recipe proportions and weekly skills, deployment pending](KitaAlef-RECIPE-SCALE-2026-12-31.md) · [Checks](../content/completion/recipe-scale-dec31-pending.json)
 
 [December 31 · Park map comparisons and weekly activity coverage, deployment pending](KitaAlef-MAP-LAYERS-2026-12-31.md) · [Checks](../content/completion/map-layers-dec31-pending.json)
