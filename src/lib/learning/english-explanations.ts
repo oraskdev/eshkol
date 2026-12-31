@@ -7,6 +7,7 @@ export type EnglishExample = {
   check: string;
   answer: string;
   reason: string;
+  companion?: { slug: string; label: string };
 };
 
 export const englishExplanations: Record<string, EnglishExample> = {
@@ -105,5 +106,109 @@ export const englishExplanations: Record<string, EnglishExample> = {
     check: "חתול בדיוק סיים לאכול. השלימו בשתי הצורות הקצרות המתאימות ״___ just finished ___ lunch.״",
     answer: "It’s just finished its lunch.",
     reason: "כאן הקיצור הראשון מתרחב ל־״It has״ כחלק מהזמן הווה מושלם. המילה השנייה מציינת שזו הארוחה של החתול.",
+  },
+  "english-workshop-lost": {
+    title: "איזה תיק מתאים לכל הרמזים?",
+    problem: "בפתק כתוב ״My bag is green. It has a yellow star.״ על המדף שלושה תיקים. ״A: green, yellow sun. B: blue, yellow star. C: green, yellow star.״ איזה תיק להחזיר?",
+    steps: [
+      "המילה ״green״ מתארת את התיק. מסמנים את ״A״ ואת ״C״. התיק הכחול יוצא מהרשימה.",
+      "במשפט השני מחפשים צורה וצבע יחד. ״a yellow star״ הוא כוכב צהוב. על תיק ״A״ יש שמש צהובה.",
+      "חוזרים לשני המשפטים. רק תיק ״C״ ירוק וגם נושא כוכב צהוב.",
+    ],
+    check: "״My hat is blue. It has a red fish.״ בחרו כובע וכתבו את האות שלו. ״D: red, blue fish. E: blue, red fish. F: blue, red bird.״",
+    answer: "E",
+    reason: "בכובע ״D״ הצבעים הפוכים. בכובע ״F״ הצבעים נכונים אבל מצוירת ציפור. רק בכובע ״E״ הדג אדום והכובע כחול.",
+    companion: { slug: "english-workshop-choice", label: "בחירת פעילות לפי שני תנאים" },
+  },
+  "english-workshop-people": {
+    title: "מי צריך להביא מברשת?",
+    problem: "על הדלת תלוי פתק. ״To the art club: Bring a brush on Monday. From: Dan, the teacher.״ מי צריך להביא מברשת?",
+    steps: [
+      "מוצאים את ״To״ בתחילת הפתק. אחריה מופיע שם הקבוצה שמקבלת אותו, ״the art club״.",
+      "מזהים את הבקשה ״Bring a brush״. היא מופנית למי שקורא את הפתק כחבר בחוג.",
+      "המילה ״From״ מציינת שדן כתב את הפתק. לכן חברי חוג האמנות הם שצריכים להביא מברשת.",
+    ],
+    check: "״To: Tom. Please bring the ball for Mia. From: Sam.״ מי קיבל את הבקשה להביא את הכדור? כתבו את שמו באנגלית.",
+    answer: "Tom",
+    reason: "השם ״Tom״ בא אחרי ״To״. המילים ״for Mia״ מראות למי הכדור מיועד, ובסוף סם חתם על הבקשה.",
+    companion: { slug: "english-workshop-missing", label: "בדיקה אם ההודעה כוללת את כל הפרטים" },
+  },
+  "english-workshop-place": {
+    title: "מה נמצא בין שני חפצים?",
+    problem: "שלושה חפצים מונחים בשורה. סדר החפצים משמאל לימין הוא ״a cup, a key, a book״. השלימו ״The ___ is between the cup and the book.״",
+    steps: [
+      "מסמנים את שני החפצים המוזכרים אחרי ״between״. הכוס נמצאת בתחילת הרשימה והספר בסופה.",
+      "המילה ״between״ פירושה בין. מחפשים את החפץ שבאמצע השורה.",
+      "באמצע נמצא מפתח. משלימים ״The key is between the cup and the book.״",
+    ],
+    check: "הסדר משמאל לימין הוא ״a pen, a bell, a box, a map״. העתיקו מילה אחת להשלמה. ״The ___ is between the bell and the map.״",
+    answer: "box",
+    reason: "מתחילים בפעמון ומתקדמים עד המפה. בדרך פוגשים רק את הקופסה. העט מופיע עוד לפני הפעמון.",
+    companion: { slug: "english-workshop-evidence", label: "מציאת המילים שמוכיחות את התשובה" },
+  },
+  "english-workshop-contrast": {
+    title: "מה משתנה אחרי המילה ״but״?",
+    problem: "קראו ״I like apples, but I don’t like apple cake.״ האם כדאי להציע לדוברת עוגת תפוחים אם היא רוצה משהו שהיא אוהבת?",
+    steps: [
+      "בחלק הראשון קוראים ״I like apples״. הדוברת אוהבת תפוחים.",
+      "המילה ״but״ מאותתת על ניגוד. עוצרים ומחפשים מה שונה בחלק השני.",
+      "המילים ״don’t like״ מתייחסות לעוגת התפוחים. למרות הטעם המשותף, הדוברת אינה אוהבת את העוגה.",
+    ],
+    check: "״The red kite is big, but it can’t fly. The blue kite is small, but it can fly.״ איזה עפיפון אפשר להעיף? כתבו את הצבע באנגלית.",
+    answer: "blue",
+    reason: "אחרי תיאור העפיפון האדום מופיע ״can’t fly״. על הכחול כתוב ״can fly״. הגודל לבדו אינו עונה על השאלה.",
+    companion: { slug: "english-workshop-time", label: "קריאת שינוי בתוכנית של החוג" },
+  },
+  "english-workshop-choice": {
+    title: "איזה חוג מתאים גם ליום וגם למחיר?",
+    problem: "לרוני יש זמן רק ביום שני ותקציב של עד חמישה שקלים. האפשרויות הן ״Art: Monday, 7 shekels. Chess: Tuesday, 4 shekels. Music: Monday, 5 shekels.״",
+    steps: [
+      "מחפשים ״Monday״. חוג האמנות וחוג המוזיקה מתקיימים ביום המתאים. שחמט מתקיים בשלישי.",
+      "משווים רק את מחירי החוגים שנותרו. שבעה שקלים חורגים מהתקציב. חמישה שקלים מתאימים בדיוק.",
+      "קוראים שוב את השורה ״Music: Monday, 5 shekels.״ שני התנאים מתקיימים באותו חוג.",
+    ],
+    check: "אפשר להגיע רק ביום שישי ולשלם עד שישה שקלים. העתיקו את שם החוג המתאים. ״Dance: Friday, 8 shekels. Drama: Friday, 6 shekels. Yoga: Sunday, 3 shekels.״",
+    answer: "Drama",
+    reason: "חוג הדרמה מתקיים בשישי ועולה בדיוק שישה שקלים. ריקוד יקר מדי ויוגה מתקיימת ביום אחר.",
+    companion: { slug: "english-workshop-lost", label: "זיהוי תיק לפי צבע וסמל" },
+  },
+  "english-workshop-missing": {
+    title: "האם אפשר לדעת היכן נפגשים?",
+    problem: "כדי להגיע למפגש צריך לדעת יום, שעה ומקום. קראו ״Book club: Thursday at four. Bring a book.״ איזו שאלה כדאי לשלוח למארגנים?",
+    steps: [
+      "המילה ״Thursday״ מספקת את היום. הצירוף ״at four״ מספק את השעה.",
+      "הבקשה ״Bring a book״ מסבירה מה להביא. גם אם רגילים לקרוא בספרייה, הפתק אינו אומר שהמפגש שם.",
+      "חסר מקום. אפשר לשאול ״Where do we meet?״ כדי לקבל את הפרט החסר.",
+    ],
+    check: "״Chess club: Friday in Room 6.״ בחרו שאלה על הפרט החסר והעתיקו אותה. ״Where do we meet?״ או ״What time do we meet?״",
+    answer: "What time do we meet?",
+    reason: "יום שישי וחדר שש כבר כתובים. המספר שש מופיע ליד ״Room״ ולכן הוא מספר החדר. צריך עדיין לברר את השעה.",
+    companion: { slug: "english-workshop-people", label: "זיהוי הנמען והכותב בפתק" },
+  },
+  "english-workshop-time": {
+    title: "איזו שעה לרשום אחרי שינוי בלוח?",
+    problem: "בלוח כתוב ״Dance: Tuesday at three.״ אחר כך מתקבלת הודעה ״New time for dance: Tuesday at five.״ מתי מתחיל החוג?",
+    steps: [
+      "בודקים שהמילה ״dance״ מופיעה בשני המקומות. שתי ההודעות עוסקות באותו חוג.",
+      "הצירוף ״New time״ מסמן שהשעה בהודעה המאוחרת מחליפה את השעה הקודמת.",
+      "היום נשאר שלישי. מחליפים את השעה שלוש בחמש ורושמים ״Tuesday at five״.",
+    ],
+    check: "״Art: Sunday at two. Music: Sunday at four. Update: Art starts at three.״ באיזו שעה מתחיל חוג האמנות כעת? כתבו את המספר במילה באנגלית.",
+    answer: "three",
+    reason: "העדכון מזכיר את ״Art״ ומשנה את השעה משתיים לשלוש. השעה ארבע שייכת לחוג המוזיקה.",
+    companion: { slug: "english-workshop-contrast", label: "זיהוי ניגוד בעזרת מילת קישור" },
+  },
+  "english-workshop-evidence": {
+    title: "אילו מילים מראות שהדלת פתוחה?",
+    problem: "קראו ״The shop is closed. The door is open. A cat is inside.״ מצאו משפט שמוכיח שהדלת פתוחה.",
+    steps: [
+      "השאלה עוסקת בדלת. מחפשים את המילה ״door״ ומסמנים את המשפט שלה.",
+      "בודקים מה כתוב על הדלת. המילה ״open״ אומרת שהיא פתוחה. המילה ״closed״ במשפט הראשון מתארת את החנות.",
+      "מעתיקים את המשפט ״The door is open.״ הוא כולל גם את החפץ וגם את מצבו. מיקום החתול לבדו אינו מוכיח דבר על הדלת.",
+    ],
+    check: "״It is cold. The grass is wet. The path is dry.״ העתיקו משפט שלם שמוכיח שהדשא רטוב.",
+    answer: "The grass is wet.",
+    reason: "במשפט שבחרנו מופיעות גם ״grass״ וגם ״wet״. השביל יבש, ומכך שקר אי אפשר להסיק שהדשא רטוב.",
+    companion: { slug: "english-workshop-place", label: "קריאת רמזים על מיקום חפצים בשורה" },
   },
 };

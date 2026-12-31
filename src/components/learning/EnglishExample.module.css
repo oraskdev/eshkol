@@ -22,7 +22,13 @@
   outline-offset: 2px;
 }
 
+.companion a {
+  text-decoration: underline;
+  text-underline-offset: .18em;
+}
+
 @media print {
+  .companion { display: none; }
   .example, .example details { break-inside: avoid; }
   .example details:not([open]) { display: none; }
   .example summary { display: none; }

@@ -1,3 +1,4 @@
+import Link from "next/link";
 import type { EnglishExample as Example } from "@/lib/learning/english-explanations";
 import styles from "./EnglishExample.module.css";
 
@@ -22,6 +23,14 @@ export function EnglishExample({ example }: { example: Example }) {
         <p dir="ltr" lang="en"><strong>{example.answer}</strong></p>
         <p>{bilingual(example.reason)}</p>
       </details>
+      {example.companion && (
+        <p className={styles.companion}>
+          לתרגול נוסף באנגלית –{" "}
+          <Link href={"/learn/" + example.companion.slug + "#worked-explanation"} prefetch={false}>
+            {example.companion.label}
+          </Link>
+        </p>
+      )}
     </section>
   );
 }
