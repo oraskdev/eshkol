@@ -27,6 +27,7 @@ import { DiceLab } from "./DiceLab";
 import { InternCount } from "./InternCount";
 import { BatchEnergy } from "./BatchEnergy";
 import { SurveyBounds } from "./SurveyBounds";
+import { ReadingRates } from "./ReadingRates";
 import { SeabedProfile } from "./SeabedProfile";
 import { StripScale } from "./StripScale";
 import { MonitorDays } from "./MonitorDays";
@@ -249,6 +250,7 @@ export async function Story({
         {channel === "news" && slug === "clemson-internship-goal" && editionsFor(original) && <InternCount locale={t.locale} />}
         {channel === "news" && slug === "washu-light-magnetism" && editionsFor(original) && <BatchEnergy locale={t.locale} />}
         {channel === "news" && slug === "marquette-king-service-series" && editionsFor(original) && <SurveyBounds locale={t.locale} />}
+        {channel === "news" && slug === "hawaii-research-list" && editionsFor(original) && <ReadingRates locale={t.locale} />}
         {channel === "news" && slug === "boise-geology-mentoring" && editionsFor(original) && <SeabedProfile locale={t.locale} />}
         {channel === "news" && slug === "exeter-mistletoe-record-scale" && editionsFor(original) && <StripScale locale={t.locale} />}
         {channel === "news" && slug === "berkeley-oakland-air-grid" && editionsFor(original) && <MonitorDays locale={t.locale} />}
