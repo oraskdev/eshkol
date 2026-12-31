@@ -83,6 +83,18 @@ export function RecentEditions({ data }: { data: EditionReport["recent"] | null 
         </li>
       )}</ul>
     </details>
+    <details id="activity-sources">
+      <summary>פערי תרגול לפי מקור במפת החדשות · {data.candidates.length} כתבות בארבע שפות ללא תרגול</summary>
+      <p>כל כתבה נספרת פעם אחת לפי אתר המקור שאומת. בראש הרשימה מקורות עם יותר כתבות בארבע שפות ללא תרגול מקושר. השלימו תחילה מהדורות שחסרות או דורשות בדיקה.</p>
+      {data.bySource.length === 0 ? <p>אין כתבות במפה כעת.</p> :
+        <ul>{data.bySource.map(({ host, reviewed, ready, held }) =>
+          <li key={host ?? "unmatched"}>
+            <strong>{host ? <bdi dir="ltr">{host}</bdi> : "ללא התאמה למקור מאומת"}</strong>
+            <br />בארבע שפות ללא תרגול {ready} · עם תרגול {reviewed} · בהמתנה לבדיקת מהדורות {held}
+          </li>
+        )}</ul>}
+      {data.candidates.length > 0 && <a href="#activity-candidates">לרשימת הכתבות לפי מועד היציאה מהמפה</a>}
+    </details>
     <details id="activity-candidates">
       <summary>כתבות בארבע שפות ללא תרגול מקושר · {data.candidates.length} · מתוכן יצאו ממפת החדשות בשש השעות הקרובות {data.dueSoon}</summary>
       <p>כל כתבה נספרת פעם אחת. הראשונות ברשימה יצאו ראשונות ממפת החדשות. לפני הכנת תרגול בדקו את המקור ואת התאמתו לגיל הלומדים.</p>
