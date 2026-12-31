@@ -1,0 +1,1960 @@
+{
+  "checkedAt": "2026-12-31T08:09:49+00:00",
+  "report": "docs/KitaAlef-DEGREE-SHARE-2026-12-31.md",
+  "evidence": "content/completion/degree-share-dec31-pending.json",
+  "release": "60cf3eaf82fcbee2bd990ddb1fcf3e5da4eaeb69",
+  "deployment": "dep-dcqu5n6k1f9s739g5ka0",
+  "previousEvidence": "content/completion/stream-means-dec31-live.json",
+  "pendingDeployment": {
+    "pr": 817,
+    "base": "4e0e765d0afe21764cb3d4345b84d0e0ddb293ec",
+    "branch": "claude/affectionate-wozniak-jp5i6d",
+    "handoff": "kitaalef-v2-handoff",
+    "head": "9abdceaec0e03a33d6ed59c520c87c3d9e34a3da",
+    "commit": "261ab43dc6244a5e78fa71d5fca276a631d14bfa",
+    "workflow": 52926541498,
+    "ci": "success",
+    "deploy": "dep-dcr0qsdckfvc73ep1j60",
+    "status": "build_failed",
+    "at": "2026-12-31T08:08:17.909765979Z",
+    "reason": "==> Build canceled: your workspace has run out of build pipeline minutes for the current billing period.",
+    "live": "60cf3eaf82fcbee2bd990ddb1fcf3e5da4eaeb69"
+  },
+  "pendingPaths": [
+    "/news",
+    "/news/gardner-degree-share",
+    "/en/news",
+    "/en/news/gardner-degree-share",
+    "/ar/news",
+    "/ar/news/gardner-degree-share",
+    "/ru/news",
+    "/ru/news/gardner-degree-share"
+  ],
+  "pendingRevision": "2026-12-31T07:50:56.545Z",
+  "pendingWorksheetEvidence": "content/completion/worksheet-civics-dec31-pending.json",
+  "pendingWorksheetPaths": [
+    "/worksheets/yard-committee-g56",
+    "/worksheets/private-notes-g56",
+    "/learn/students-have-a-say",
+    "/worksheets/grades/5/civics",
+    "/worksheets/grades/6/civics",
+    "/worksheets/grades/5",
+    "/worksheets/grades/6"
+  ],
+  "pendingRoadSafety": {
+    "checkedAt": "2026-12-31T06:43:26.229682+00:00",
+    "pr": 724,
+    "head": "dd6080d5e06dd276b60041aa7fbc7fc04d736d2f",
+    "mergeable": false,
+    "excluded": [
+      "/worksheets/road6-attention",
+      "/worksheets/road6-map-key",
+      "/worksheets/road6-message-test",
+      "/worksheets/road6-missing-distance",
+      "/worksheets/road6-poster",
+      "/worksheets/road6-routes",
+      "/worksheets/road6-stop-line",
+      "/learn/reaction-and-braking",
+      "/learn/road-safety-campaign",
+      "/learn/safer-school-route"
+    ],
+    "live": [
+      {
+        "level": "",
+        "paths": [
+          "/worksheets/bike-light-check-steps-in-order-g3",
+          "/worksheets/bike-light-check-table-four-bikes-g3",
+          "/worksheets/bike-light-colors-check-n13",
+          "/worksheets/bike-lights-detective-t18",
+          "/worksheets/bike-lights-when-dark-fog-rain-diary-g3",
+          "/worksheets/fair-test-clean-dusty-reflector-g3",
+          "/worksheets/hidden-bike-light-what-blocks-it-g3",
+          "/worksheets/light-source-or-reflector-sorting-g3",
+          "/worksheets/reflector-flashlight-test-n13",
+          "/worksheets/seen-for-sure-lights-limits-g3"
+        ],
+        "url": "https://kitaalef.com/worksheets?band=%D7%95&subject=%D7%91%D7%98%D7%99%D7%97%D7%95%D7%AA+%D7%91%D7%93%D7%A8%D7%9B%D7%99%D7%9D"
+      },
+      {
+        "level": "בסיס",
+        "paths": [
+          "/worksheets/bike-light-check-steps-in-order-g3",
+          "/worksheets/bike-light-check-table-four-bikes-g3",
+          "/worksheets/bike-light-colors-check-n13",
+          "/worksheets/bike-lights-detective-t18",
+          "/worksheets/bike-lights-when-dark-fog-rain-diary-g3",
+          "/worksheets/fair-test-clean-dusty-reflector-g3",
+          "/worksheets/hidden-bike-light-what-blocks-it-g3",
+          "/worksheets/light-source-or-reflector-sorting-g3",
+          "/worksheets/reflector-flashlight-test-n13",
+          "/worksheets/seen-for-sure-lights-limits-g3"
+        ],
+        "url": "https://kitaalef.com/worksheets?band=%D7%95&subject=%D7%91%D7%98%D7%99%D7%97%D7%95%D7%AA+%D7%91%D7%93%D7%A8%D7%9B%D7%99%D7%9D&level=%D7%91%D7%A1%D7%99%D7%A1"
+      },
+      {
+        "level": "ביניים",
+        "paths": [
+          "/worksheets/bike-light-check-steps-in-order-g3",
+          "/worksheets/bike-light-check-table-four-bikes-g3",
+          "/worksheets/bike-light-colors-check-n13",
+          "/worksheets/bike-lights-detective-t18",
+          "/worksheets/bike-lights-when-dark-fog-rain-diary-g3",
+          "/worksheets/fair-test-clean-dusty-reflector-g3",
+          "/worksheets/hidden-bike-light-what-blocks-it-g3",
+          "/worksheets/light-source-or-reflector-sorting-g3",
+          "/worksheets/reflector-flashlight-test-n13",
+          "/worksheets/seen-for-sure-lights-limits-g3"
+        ],
+        "url": "https://kitaalef.com/worksheets?band=%D7%95&subject=%D7%91%D7%98%D7%99%D7%97%D7%95%D7%AA+%D7%91%D7%93%D7%A8%D7%9B%D7%99%D7%9D&level=%D7%91%D7%99%D7%A0%D7%99%D7%99%D7%9D"
+      },
+      {
+        "level": "יישום",
+        "paths": [
+          "/worksheets/bike-light-check-steps-in-order-g3",
+          "/worksheets/bike-light-check-table-four-bikes-g3",
+          "/worksheets/bike-light-colors-check-n13",
+          "/worksheets/bike-lights-detective-t18",
+          "/worksheets/bike-lights-when-dark-fog-rain-diary-g3",
+          "/worksheets/fair-test-clean-dusty-reflector-g3",
+          "/worksheets/hidden-bike-light-what-blocks-it-g3",
+          "/worksheets/light-source-or-reflector-sorting-g3",
+          "/worksheets/reflector-flashlight-test-n13",
+          "/worksheets/seen-for-sure-lights-limits-g3"
+        ],
+        "url": "https://kitaalef.com/worksheets?band=%D7%95&subject=%D7%91%D7%98%D7%99%D7%97%D7%95%D7%AA+%D7%91%D7%93%D7%A8%D7%9B%D7%99%D7%9D&level=%D7%99%D7%99%D7%A9%D7%95%D7%9D"
+      },
+      {
+        "level": "העמקה",
+        "paths": [
+          "/worksheets/bike-light-check-steps-in-order-g3",
+          "/worksheets/bike-light-check-table-four-bikes-g3",
+          "/worksheets/bike-light-colors-check-n13",
+          "/worksheets/bike-lights-detective-t18",
+          "/worksheets/bike-lights-when-dark-fog-rain-diary-g3",
+          "/worksheets/fair-test-clean-dusty-reflector-g3",
+          "/worksheets/hidden-bike-light-what-blocks-it-g3",
+          "/worksheets/light-source-or-reflector-sorting-g3",
+          "/worksheets/reflector-flashlight-test-n13",
+          "/worksheets/seen-for-sure-lights-limits-g3"
+        ],
+        "url": "https://kitaalef.com/worksheets?band=%D7%95&subject=%D7%91%D7%98%D7%99%D7%97%D7%95%D7%AA+%D7%91%D7%93%D7%A8%D7%9B%D7%99%D7%9D&level=%D7%94%D7%A2%D7%9E%D7%A7%D7%94"
+      }
+    ]
+  },
+  "before": {
+    "day": "2026-12-31",
+    "checked": "2026-12-31T07:42:39.376096+00:00",
+    "zone": "Asia/Jerusalem",
+    "rssAndSitemaps": {
+      "he": 10,
+      "en": 10,
+      "ar": 10,
+      "ru": 10
+    },
+    "missing": {
+      "he": [],
+      "en": [],
+      "ar": [],
+      "ru": []
+    },
+    "slugs": [
+      "gardner-degree-share",
+      "hawaii-research-list",
+      "hilo-geography-boards",
+      "maui-preschool-books",
+      "meiji-cultural-return",
+      "utah-sardinia-recipes",
+      "utah-ski-steering",
+      "utah-stream-cities",
+      "utah-two-guitars",
+      "washu-light-patterns"
+    ],
+    "matched": true
+  },
+  "after": {
+    "day": "2026-12-31",
+    "checked": "2026-12-31T08:08:26.907096+00:00",
+    "zone": "Asia/Jerusalem",
+    "rssAndSitemaps": {
+      "he": 10,
+      "en": 10,
+      "ar": 10,
+      "ru": 10
+    },
+    "missing": {
+      "he": [],
+      "en": [],
+      "ar": [],
+      "ru": []
+    },
+    "slugs": [
+      "gardner-degree-share",
+      "hawaii-research-list",
+      "hilo-geography-boards",
+      "maui-preschool-books",
+      "meiji-cultural-return",
+      "utah-sardinia-recipes",
+      "utah-ski-steering",
+      "utah-stream-cities",
+      "utah-two-guitars",
+      "washu-light-patterns"
+    ],
+    "matched": true
+  },
+  "shortfallByLanguage": {
+    "he": 0,
+    "en": 0,
+    "ar": 0,
+    "ru": 0
+  },
+  "homepage": {
+    "/learn": 2132,
+    "/worksheets": 7121,
+    "/magazine": 2260,
+    "/coloring": 400,
+    "/games": 60
+  },
+  "publicationCheck": {
+    "asOf": "2026-12-31T08:08:55.701661+00:00",
+    "rssTitlesGUIDDates": {
+      "he": 10,
+      "en": 10,
+      "ar": 10,
+      "ru": 10
+    },
+    "regular": 492,
+    "within48h": 80,
+    "oldest": "2026-12-30T00:34:57.355Z",
+    "latest": "2026-12-31T01:15:48.654Z",
+    "progress": {
+      "release": "60cf3eaf82fcbee2bd990ddb1fcf3e5da4eaeb69",
+      "counts": {
+        "guides": 2246,
+        "lessons": 2132,
+        "worksheets": 7121,
+        "workedExercises": 53539,
+        "detailedExplanations": 1034,
+        "calendarAndInstitutionPages": 300,
+        "games": 60,
+        "toolsAndGames": 330,
+        "calendarPages": 300,
+        "institutions": 56,
+        "healthyNewsSources": 101,
+        "publicPagesExcludingNews": 12148,
+        "reviewedIntents": 824,
+        "reviewedPhrases": 4739
+      },
+      "asOf": "2026-12-31T08:08:53.530Z"
+    }
+  },
+  "publicActivityCoverage": {
+    "today": {
+      "stories": 10,
+      "linked": 1,
+      "withoutLinkedActivity": 9,
+      "missingByNoticeHost": {
+        "source.washu.edu": 1,
+        "www.hawaii.edu": 4,
+        "attheu.utah.edu": 4
+      },
+      "missing": [
+        "gardner-degree-share",
+        "hawaii-research-list",
+        "hilo-geography-boards",
+        "maui-preschool-books",
+        "meiji-cultural-return",
+        "utah-sardinia-recipes",
+        "utah-ski-steering",
+        "utah-two-guitars",
+        "washu-light-patterns"
+      ]
+    },
+    "rolling": {
+      "stories": 20,
+      "linked": 8,
+      "withoutLinkedActivity": 12,
+      "missingByNoticeHost": {
+        "source.washu.edu": 1,
+        "www.hawaii.edu": 5,
+        "attheu.utah.edu": 5,
+        "news.clemson.edu": 1
+      },
+      "missing": [
+        "clemson-historian-flag",
+        "gardner-degree-share",
+        "hawaii-research-list",
+        "hilo-geography-boards",
+        "hilo-hawaiian-word",
+        "maui-preschool-books",
+        "meiji-cultural-return",
+        "utah-enamel-sample",
+        "utah-sardinia-recipes",
+        "utah-ski-steering",
+        "utah-two-guitars",
+        "washu-light-patterns"
+      ]
+    },
+    "archive": {
+      "stories": 123,
+      "linked": 30,
+      "withoutLinkedActivity": 93,
+      "missingByNoticeHost": {
+        "showme.missouri.edu": 6,
+        "www.hawaii.edu": 5,
+        "blogs.loc.gov": 5,
+        "news.uga.edu": 4,
+        "today.usc.edu": 2,
+        "news.ecu.edu": 2,
+        "attheu.utah.edu": 5,
+        "uwm.edu": 1,
+        "news.clemson.edu": 7,
+        "www.yorku.ca": 3,
+        "news.uwf.edu": 4,
+        "today.marquette.edu": 4,
+        "blogs.library.duke.edu": 1,
+        "news.colby.edu": 1,
+        "www.boisestate.edu": 14,
+        "news.berkeley.edu": 8,
+        "www.societyforscience.org": 2,
+        "www.mta.ac.il": 1,
+        "news.exeter.ac.uk": 2,
+        "americanfolkloresociety.org": 1,
+        "www.snexplores.org": 1,
+        "source.washu.edu": 2,
+        "leedsunilibrary.wordpress.com": 2,
+        "www.uncg.edu": 1,
+        "news.fullerton.edu": 1,
+        "update.lib.berkeley.edu": 3,
+        "w3.braude.ac.il": 2,
+        "www.unc.edu": 1,
+        "blog.khanacademy.org": 1,
+        "hechingerreport.org": 1
+      },
+      "missing": [
+        "bampfa-film-archive-class",
+        "berkeley-alegria-bilingual-books",
+        "berkeley-clocks-in-orbit",
+        "berkeley-learning-beyond-campus",
+        "berkeley-negative-emotions-research",
+        "berkeley-oakland-air-grid",
+        "berkeley-plant-poisons-spices",
+        "berkeley-shared-context",
+        "berkeley-sticker-choices",
+        "berkeley-ukraine-library-search",
+        "boise-ai-ethics-artificial-meaning",
+        "boise-baja-team-clock",
+        "boise-bergen-storytelling-class",
+        "boise-flora-photo-gaps",
+        "boise-geology-mentoring",
+        "boise-graduates-and-awards",
+        "boise-microelectronics-center-chips",
+        "boise-microscope-commercialization",
+        "boise-peer-review-teaching",
+        "boise-space-engineering-curriculum",
+        "braude-ai-exponential-growth-class",
+        "braude-patent-application-headline",
+        "carolina-summer-credits",
+        "clemson-first-veterinary-term",
+        "clemson-forest-pilot-feasibility",
+        "clemson-historian-flag",
+        "clemson-internship-goal",
+        "clemson-mural-public-art",
+        "clemson-shark-field-samples",
+        "clemson-student-benefits-desk",
+        "colby-algae-research-film",
+        "duke-archive-testing-machine",
+        "ecu-score-scholarships",
+        "ecu-three-libraries-student-needs",
+        "exeter-mistletoe-record-scale",
+        "exeter-observation-timeframe",
+        "folklore-oral-history-proposal",
+        "fullerton-design-city-symposium",
+        "gardner-degree-share",
+        "georgia-brain-model-grant",
+        "georgia-rural-medical-training",
+        "goldfarb-art-book-design",
+        "hawaii-research-list",
+        "hilo-geography-boards",
+        "hilo-hawaiian-word",
+        "idaho-cyber-mentors-career",
+        "idaho-rural-clinical-placements",
+        "khan-explanation-assessment",
+        "leeds-library-data-tools",
+        "leeds-wikipedia-source-edit",
+        "libera-comedy-logic-classroom",
+        "library-congress-currency-trust",
+        "library-congress-sledding-primary-sources",
+        "library-of-congress-census-punch-cards",
+        "library-of-congress-economics-newspaper-ad",
+        "library-of-congress-primary-source-module",
+        "marquette-campus-maintenance-window",
+        "marquette-glow-time-series",
+        "marquette-king-service-series",
+        "marquette-verify-unexpected-requests",
+        "maui-preschool-books",
+        "meiji-cultural-return",
+        "milgo-registration-application-window",
+        "milwaukee-student-housing-studios",
+        "missouri-classroom-evening-study",
+        "missouri-farm-drone-degree",
+        "missouri-ornament-storyboards",
+        "missouri-sport-access",
+        "mizzou-fashion-student-editor",
+        "mizzou-journalism-law-newsroom",
+        "pensacola-marine-engineering-labs",
+        "pensacola-shift-communication",
+        "rise-research-school-day",
+        "safari-guide-two-audiences",
+        "scrambler-library-translators",
+        "see3d-tactile-requests",
+        "three-summers-data-evidence",
+        "uga-alumni-growth-ranking",
+        "uga-simulation-classroom-capacity",
+        "uncg-document-wait",
+        "usc-los-angeles-map-essays",
+        "usc-lucas-visual-storytelling",
+        "utah-enamel-sample",
+        "utah-sardinia-recipes",
+        "utah-ski-steering",
+        "utah-two-guitars",
+        "uwf-fisheries-robot-hand",
+        "uwf-honors-credit-thresholds",
+        "vermont-writing-technology",
+        "washu-light-magnetism",
+        "washu-light-patterns",
+        "york-teaching-award-nominations",
+        "york-winter-canadian-readings"
+      ]
+    }
+  },
+  "activityDefinition": "Distinct story-card paths with a matching activity anchor in all four catalogs. Absence of a link says nothing about inline questions. Source groups from news notices. Counts are not usage.",
+  "sourceChecks": {
+    "at": "2026-12-31T07:45:06.851671+00:00",
+    "rows": [
+      {
+        "name": "trends",
+        "url": "https://trends.google.com/trending/rss?geo=IL",
+        "status": 200,
+        "sha256": "ed22eb8febb53209c6df8f84336667185c6480bbe0fbd032ca3728c3c7602c74"
+      },
+      {
+        "name": "utah",
+        "url": "https://attheu.utah.edu/feed/",
+        "status": 200,
+        "sha256": "92f3646623fbf8c0ab5e0024c28543171f347691387886d5c38651c29385d289"
+      },
+      {
+        "name": "hawaii",
+        "url": "https://www.hawaii.edu/news/feed/",
+        "status": 200,
+        "sha256": "fe00afc24e484579b7c64144719893acb87225d7ab83bfb6411e60cc6e0e8a64"
+      },
+      {
+        "name": "lead0",
+        "url": "https://www.hawaii.edu/news/2026/12/28/kaana-manao-giving-thanks-part-2/",
+        "status": 200,
+        "sha256": "4b1e72d3f4df64f6897a29af021c00a7a5141a43615e3e8b0801ceac6b1a9afc",
+        "lead": {
+          "title": "Kaʻana Manaʻo: Giving thanks, part 2",
+          "url": "https://www.hawaii.edu/news/2026/12/28/kaana-manao-giving-thanks-part-2/",
+          "published": "2026-12-28T23:11:34+00:00",
+          "source": "press-hawaii-edu",
+          "feed": "https://www.hawaii.edu/news/feed/",
+          "angle": "How does an eight-week summer course differ from a registered apprenticeship? Verify the Maui College program details and distinguish a partner column from independent evidence.",
+          "reviewOn": "2027-01-01",
+          "status": "Lead only. Recheck relevance, date, rights and corrections before use."
+        },
+        "matchingTitle": true,
+        "canonical": true,
+        "published": []
+      },
+      {
+        "name": "lead1",
+        "url": "https://attheu.utah.edu/facultystaff/winning-mindset/",
+        "status": 200,
+        "sha256": "2e175c22bd9df0e7a0c1f0e1a8b16e7027af5d9532ae674d248573566364387e",
+        "lead": {
+          "title": "‘Winning Mindset’",
+          "url": "https://attheu.utah.edu/facultystaff/winning-mindset/",
+          "published": "2026-12-30T18:03:57+00:00",
+          "source": "press-attheu-utah-edu",
+          "feed": "https://attheu.utah.edu/feed/",
+          "angle": "For a new year time diary, compare a stated goal with time actually spent. Check the date of the 2025 profile and explain that the 2026 reminder offers advice, not measured results.",
+          "reviewOn": "2027-01-01",
+          "status": "Lead only. Recheck relevance, date, rights and corrections before use."
+        },
+        "matchingTitle": true,
+        "canonical": true,
+        "published": []
+      },
+      {
+        "name": "maui-preschool-books",
+        "url": "https://www.hawaii.edu/news/2026/12/30/maui-preschools-ag-science/",
+        "status": 200,
+        "sha256": "ce0c245886c4081187cc670f59af7c5f3cd3bc8e6dd79a7674d8d29c520d6baf"
+      },
+      {
+        "name": "utah-stream-cities",
+        "url": "https://attheu.utah.edu/research/urban-streams-carry-chemical-fingerprints-of-how-cities-grew/",
+        "status": 200,
+        "sha256": "06225bc9c0a6f38f7ff6aa82e5250661c5222724e2f7c401827af7e5a2b5ea75"
+      },
+      {
+        "name": "gardner-degree-share",
+        "url": "https://attheu.utah.edu/facultystaff/higher-educational-attainment-linked-to-greater-regional-economic-prosperity/",
+        "status": 200,
+        "sha256": "005ff6b0acd234b75fd6a27d6a8300ff5662fd78a6a97f363c10085280188afc"
+      },
+      {
+        "name": "utah-ski-steering",
+        "url": "https://attheu.utah.edu/facultystaff/reclaiming-the-mountain/",
+        "status": 200,
+        "sha256": "dcd9a390f89029359bf00275ae94a0ac01189c07228072170456080168b6a72d"
+      },
+      {
+        "name": "hilo-geography-boards",
+        "url": "https://www.hawaii.edu/news/2026/12/30/apcg-conference-2026/",
+        "status": 200,
+        "sha256": "b529412c8d1f9c4e27a5df3cbd00359d5a45ccdc13373189a41154be4f7f41a3"
+      },
+      {
+        "name": "utah-two-guitars",
+        "url": "https://attheu.utah.edu/facultystaff/joy-in-rhythm/",
+        "status": 200,
+        "sha256": "eb933b82b292244c06f8d6f7b0e56e2d207e8f608d5160be4aaee1c5b3eb6c0d"
+      },
+      {
+        "name": "utah-sardinia-recipes",
+        "url": "https://attheu.utah.edu/facultystaff/cooking-with-amore/",
+        "status": 200,
+        "sha256": "f8dfa61980f936f3b658e9439da444fe72b13f36ea8eba0548e2923db984e2ef"
+      },
+      {
+        "name": "meiji-cultural-return",
+        "url": "https://www.hawaii.edu/news/2026/12/28/lessons-in-kuleana-with-japan/",
+        "status": 200,
+        "sha256": "9c90587572f4d6a7888e7c35bcfbc0b110689914e7997c6c2ffdf0cb3b46603b"
+      },
+      {
+        "name": "hawaii-research-list",
+        "url": "https://www.hawaii.edu/news/2026/12/28/top-uh-research-stories-in-2026/",
+        "status": 200,
+        "sha256": "068902ceb3d5a0bbe59a5becbf9ef7333997ed0a1e2b4a2863cc04498e93346f"
+      },
+      {
+        "name": "washu-light-patterns",
+        "url": "https://source.washu.edu/2026/12/more-speed-less-power-the-target-of-new-light-shaping-devices/",
+        "status": 200,
+        "sha256": "bfd2b68317b77bf729a9be895a7fd1d04c211bb01fd13bd9b5cf91f78b7ef9e1"
+      }
+    ]
+  },
+  "noticeChecks": {
+    "terms": 7,
+    "results": [
+      {
+        "slug": "maui-preschool-books",
+        "verified": true,
+        "issue": "",
+        "rss": true,
+        "trend": 0
+      },
+      {
+        "slug": "utah-stream-cities",
+        "verified": true,
+        "issue": "",
+        "rss": true,
+        "trend": 0
+      },
+      {
+        "slug": "gardner-degree-share",
+        "verified": true,
+        "issue": "",
+        "rss": true,
+        "trend": 0
+      },
+      {
+        "slug": "utah-ski-steering",
+        "verified": true,
+        "issue": "",
+        "rss": true,
+        "trend": 0
+      },
+      {
+        "slug": "hilo-geography-boards",
+        "verified": true,
+        "issue": "",
+        "rss": true,
+        "trend": 0
+      },
+      {
+        "slug": "utah-two-guitars",
+        "verified": true,
+        "issue": "",
+        "rss": true,
+        "trend": 0
+      },
+      {
+        "slug": "utah-sardinia-recipes",
+        "verified": true,
+        "issue": "",
+        "rss": true,
+        "trend": 0
+      },
+      {
+        "slug": "meiji-cultural-return",
+        "verified": true,
+        "issue": "",
+        "rss": true,
+        "trend": 0
+      },
+      {
+        "slug": "hawaii-research-list",
+        "verified": true,
+        "issue": "",
+        "rss": true,
+        "trend": 0
+      },
+      {
+        "slug": "washu-light-patterns",
+        "verified": true,
+        "issue": "",
+        "rss": null,
+        "trend": 0
+      }
+    ]
+  },
+  "nextDayLeads": [
+    {
+      "title": "Kaʻana Manaʻo: Giving thanks, part 2",
+      "url": "https://www.hawaii.edu/news/2026/12/28/kaana-manao-giving-thanks-part-2/",
+      "published": "2026-12-28T23:11:34+00:00",
+      "source": "press-hawaii-edu",
+      "feed": "https://www.hawaii.edu/news/feed/",
+      "angle": "How does an eight-week summer course differ from a registered apprenticeship? Verify the Maui College program details and distinguish a partner column from independent evidence.",
+      "reviewOn": "2027-01-01",
+      "status": "Lead only. Recheck relevance, date, rights and corrections before use.",
+      "reviewNote": "The publisher distinguishes summer training, pre-apprenticeship and registered apprenticeship. Check program availability and dates independently before giving enrollment advice. The partner column alone is insufficient."
+    },
+    {
+      "title": "‘Winning Mindset’",
+      "url": "https://attheu.utah.edu/facultystaff/winning-mindset/",
+      "published": "2026-12-30T18:03:57+00:00",
+      "source": "press-attheu-utah-edu",
+      "feed": "https://attheu.utah.edu/feed/",
+      "angle": "For a new year time diary, compare a stated goal with time actually spent. Check the date of the 2025 profile and explain that the 2026 reminder offers advice, not measured results.",
+      "reviewOn": "2027-01-01",
+      "status": "Lead only. Recheck relevance, date, rights and corrections before use.",
+      "reviewNote": "The original canonical and page confirm Winter 2025. Treat the Dec 30 reminder as advice. Use an original time diary in class. Avoid reproducing the excerpt or inferring outcomes.",
+      "originalProfile": {
+        "url": "https://magazine.utah.edu/issues/winter-2025/winning-mindset/",
+        "status": 200,
+        "at": "2026-12-31T07:52:07.190305+00:00",
+        "sha256": "2269b9b68b2e288adb0e70beb6a5fa17f1d40fb57c41d39fe94fe505a00cd1fd",
+        "headings": [
+          "Winning Mindset"
+        ],
+        "canonical": [
+          "https://magazine.utah.edu/issues/winter-2025/winning-mindset/"
+        ],
+        "published": [],
+        "winter": true
+      }
+    }
+  ],
+  "heldChecks": {
+    "at": "2026-12-31T08:09:04.683143+00:00",
+    "responseCodes": {
+      "/ar/news/baqa-arabic-letter-landscape": 404,
+      "/ar/news/baqa-language-interviews": 404,
+      "/ar/news/beit-berl-adult-learning": 404,
+      "/ar/news/beit-berl-primary-teacher-observation": 404,
+      "/ar/news/beit-berl-tech-teaching-practicum": 404,
+      "/ar/news/berkeley-twisted-light-ion-pair": 404,
+      "/ar/news/boise-treasure-valley-water-models": 404,
+      "/ar/news/cordoba-ai-historical-spelling": 404,
+      "/ar/news/qasemi-arabic-mural": 404,
+      "/ar/news/qasemi-family-conversation": 404,
+      "/ar/news/qasemi-parent-dialogue": 404,
+      "/ar/news/qasemi-pharmacy-theory": 404,
+      "/ar/news/shenkar-curators-exhibition-choices": 404,
+      "/ar/news/shenkar-respectful-critique": 404,
+      "/ar/news/stockholm-student-research-choices": 404,
+      "/ar/news/wifi-materials-classroom-test": 404,
+      "/ar/news/winnipeg-return-lecture-calendar": 404,
+      "/en/news/baqa-arabic-letter-landscape": 404,
+      "/en/news/baqa-language-interviews": 404,
+      "/en/news/beit-berl-adult-learning": 404,
+      "/en/news/beit-berl-primary-teacher-observation": 404,
+      "/en/news/beit-berl-tech-teaching-practicum": 404,
+      "/en/news/berkeley-twisted-light-ion-pair": 404,
+      "/en/news/boise-treasure-valley-water-models": 404,
+      "/en/news/cordoba-ai-historical-spelling": 404,
+      "/en/news/qasemi-arabic-mural": 404,
+      "/en/news/qasemi-family-conversation": 404,
+      "/en/news/qasemi-parent-dialogue": 404,
+      "/en/news/qasemi-pharmacy-theory": 404,
+      "/en/news/shenkar-curators-exhibition-choices": 404,
+      "/en/news/shenkar-respectful-critique": 404,
+      "/en/news/stockholm-student-research-choices": 404,
+      "/en/news/wifi-materials-classroom-test": 404,
+      "/en/news/winnipeg-return-lecture-calendar": 404,
+      "/news/baqa-arabic-letter-landscape": 404,
+      "/news/baqa-language-interviews": 404,
+      "/news/beit-berl-adult-learning": 404,
+      "/news/beit-berl-primary-teacher-observation": 404,
+      "/news/beit-berl-tech-teaching-practicum": 404,
+      "/news/berkeley-twisted-light-ion-pair": 404,
+      "/news/boise-treasure-valley-water-models": 404,
+      "/news/cordoba-ai-historical-spelling": 404,
+      "/news/qasemi-arabic-mural": 404,
+      "/news/qasemi-family-conversation": 404,
+      "/news/qasemi-parent-dialogue": 404,
+      "/news/qasemi-pharmacy-theory": 404,
+      "/news/shenkar-curators-exhibition-choices": 404,
+      "/news/shenkar-respectful-critique": 404,
+      "/news/stockholm-student-research-choices": 404,
+      "/news/wifi-materials-classroom-test": 404,
+      "/news/winnipeg-return-lecture-calendar": 404,
+      "/ru/news/baqa-arabic-letter-landscape": 404,
+      "/ru/news/baqa-language-interviews": 404,
+      "/ru/news/beit-berl-adult-learning": 404,
+      "/ru/news/beit-berl-primary-teacher-observation": 404,
+      "/ru/news/beit-berl-tech-teaching-practicum": 404,
+      "/ru/news/berkeley-twisted-light-ion-pair": 404,
+      "/ru/news/boise-treasure-valley-water-models": 404,
+      "/ru/news/cordoba-ai-historical-spelling": 404,
+      "/ru/news/qasemi-arabic-mural": 404,
+      "/ru/news/qasemi-family-conversation": 404,
+      "/ru/news/qasemi-parent-dialogue": 404,
+      "/ru/news/qasemi-pharmacy-theory": 404,
+      "/ru/news/shenkar-curators-exhibition-choices": 404,
+      "/ru/news/shenkar-respectful-critique": 404,
+      "/ru/news/stockholm-student-research-choices": 404,
+      "/ru/news/wifi-materials-classroom-test": 404,
+      "/ru/news/winnipeg-return-lecture-calendar": 404
+    }
+  },
+  "productionAnonymous": [
+    {
+      "path": "/admin/growth",
+      "status": 307,
+      "login": true,
+      "noindex": true,
+      "noStore": true,
+      "noData": true
+    },
+    {
+      "path": "/admin/growth/export",
+      "status": 307,
+      "login": true,
+      "noindex": true,
+      "noStore": true,
+      "noData": true
+    },
+    {
+      "path": "/admin/growth/accounts",
+      "status": 307,
+      "login": true,
+      "noindex": true,
+      "noStore": true,
+      "noData": true
+    },
+    {
+      "path": "/admin/growth/navigation",
+      "status": 307,
+      "login": true,
+      "noindex": true,
+      "noStore": true,
+      "noData": true
+    },
+    {
+      "path": "/admin/growth/previews",
+      "status": 307,
+      "login": true,
+      "noindex": true,
+      "noStore": true,
+      "noData": true
+    },
+    {
+      "path": "/admin/growth/operations",
+      "status": 307,
+      "login": true,
+      "noindex": true,
+      "noStore": true,
+      "noData": true
+    },
+    {
+      "path": "/admin/growth/joiners",
+      "status": 307,
+      "login": true,
+      "noindex": true,
+      "noStore": true,
+      "noData": true
+    },
+    {
+      "path": "/admin/growth/downloads",
+      "status": 307,
+      "login": true,
+      "noindex": true,
+      "noStore": true,
+      "noData": true
+    },
+    {
+      "path": "/admin/growth/tutors",
+      "status": 307,
+      "login": true,
+      "noindex": true,
+      "noStore": true,
+      "noData": true
+    },
+    {
+      "path": "/admin/growth/export?report=navigation",
+      "status": 307,
+      "login": true,
+      "noindex": true,
+      "noStore": true,
+      "noData": true
+    },
+    {
+      "path": "/admin/growth/export?report=previews",
+      "status": 307,
+      "login": true,
+      "noindex": true,
+      "noStore": true,
+      "noData": true
+    },
+    {
+      "path": "/admin/growth/export?report=news-editions&day=2026-12-31",
+      "status": 307,
+      "login": true,
+      "noindex": true,
+      "noStore": true,
+      "noData": true
+    },
+    {
+      "path": "/admin/growth/export?report=news-week&day=2026-12-31",
+      "status": 307,
+      "login": true,
+      "noindex": true,
+      "noStore": true,
+      "noData": true
+    },
+    {
+      "path": "/admin/growth/export?report=news-week&day=2026-12-30",
+      "status": 307,
+      "login": true,
+      "noindex": true,
+      "noStore": true,
+      "noData": true
+    }
+  ],
+  "searchLogs": [
+    [
+      "2026-12-30T12:30:45.577677195Z",
+      "Search Console sitemap resubmit submitted 9 sitemap(s)"
+    ],
+    [
+      "2026-12-31T03:19:24.108148822Z",
+      "SEO coverage done 1 inspected 1 IndexNow 7262/13278 indexed"
+    ],
+    [
+      "2026-12-31T05:55:32.540981158Z",
+      "KitaAlef verified release canonicals 60cf3eaf82fcbee2bd990ddb1fcf3e5da4eaeb69 13278"
+    ],
+    [
+      "2026-12-31T05:55:35.4480188Z",
+      "IndexNow submitted {\"urls\":8,\"known\":13294}"
+    ],
+    [
+      "2026-12-31T05:55:35.256779925Z",
+      "IndexNow news catalogs {\"commit\":\"60cf3eaf82fcbee2bd990ddb1fcf3e5da4eaeb69\",\"status\":200,\"received\":\"2026-12-31T05:55:35.256Z\",\"revisions\":[{\"path\":\"/news\",\"date\":\"2026-12-31T04:45:42.388Z\"},{\"path\":\"/ar/news\",\"date\":\"2026-12-31T04:45:42.388Z\"},{\"path\":\"/en/news\",\"date\":\"2026-12-31T04:45:42.388Z\"},{\"path\":\"/ru/news\",\"date\":\"2026-12-31T04:45:42.388Z\"}]}"
+    ],
+    [
+      "2026-12-31T05:55:35.256886997Z",
+      "IndexNow news activities {\"commit\":\"60cf3eaf82fcbee2bd990ddb1fcf3e5da4eaeb69\",\"status\":200,\"received\":\"2026-12-31T05:55:35.256Z\",\"revisions\":[{\"path\":\"/news/utah-stream-cities\",\"date\":\"2026-12-31T04:45:42.388Z\"},{\"path\":\"/ar/news/utah-stream-cities\",\"date\":\"2026-12-31T04:45:42.388Z\"},{\"path\":\"/en/news/utah-stream-cities\",\"date\":\"2026-12-31T04:45:42.388Z\"},{\"path\":\"/ru/news/utah-stream-cities\",\"date\":\"2026-12-31T04:45:42.388Z\"}]}"
+    ]
+  ],
+  "searchScope": "Prior release only. No individual Google verdict or new IndexNow acknowledgment for this revision. Existing unresolved lists carried forward by reference.",
+  "activeInspectionPathsFile": "content/completion/stream-means-dec31-live.json#activeInspectionPaths",
+  "additionalUnresolvedFile": "content/completion/stream-means-dec31-live.json#additionalURLsWithoutInspectionEvidence",
+  "inspectionPending": 2604,
+  "additionalUnresolved": 253,
+  "start": {
+    "release": "60cf3eaf82fcbee2bd990ddb1fcf3e5da4eaeb69",
+    "counts": {
+      "guides": 2246,
+      "lessons": 2132,
+      "worksheets": 7121,
+      "workedExercises": 53539,
+      "detailedExplanations": 1034,
+      "calendarAndInstitutionPages": 300,
+      "games": 60,
+      "toolsAndGames": 330,
+      "calendarPages": 300,
+      "institutions": 56,
+      "healthyNewsSources": 101,
+      "publicPagesExcludingNews": 12148,
+      "reviewedIntents": 824,
+      "reviewedPhrases": 4739
+    },
+    "asOf": "2026-12-31T08:08:33.369Z"
+  },
+  "recheck": {
+    "release": "60cf3eaf82fcbee2bd990ddb1fcf3e5da4eaeb69",
+    "counts": {
+      "guides": 2246,
+      "lessons": 2132,
+      "worksheets": 7121,
+      "workedExercises": 53539,
+      "detailedExplanations": 1034,
+      "calendarAndInstitutionPages": 300,
+      "games": 60,
+      "toolsAndGames": 330,
+      "calendarPages": 300,
+      "institutions": 56,
+      "healthyNewsSources": 101,
+      "publicPagesExcludingNews": 12148,
+      "reviewedIntents": 824,
+      "reviewedPhrases": 4739
+    },
+    "asOf": "2026-12-31T08:08:51.944Z"
+  },
+  "mapCounts": {
+    "/sitemaps/site.xml": 28,
+    "/sitemaps/learning.xml": 2133,
+    "/sitemaps/worksheets.xml": 7292,
+    "/sitemaps/kindergarten.xml": 402,
+    "/sitemaps/teachers.xml": 7,
+    "/sitemaps/parents.xml": 9,
+    "/sitemaps/students.xml": 1,
+    "/sitemaps/exams.xml": 2,
+    "/sitemaps/games.xml": 61,
+    "/sitemaps/tools.xml": 272,
+    "/sitemaps/calendar.xml": 301,
+    "/sitemaps/magazine.xml": 2260,
+    "/sitemaps/news.xml": 492,
+    "/sitemaps/recent-news.xml": 80,
+    "/sitemaps/languages.xml": 18
+  },
+  "distinctSitemapURLs": 13278,
+  "articles": [
+    {
+      "path": "/news/gardner-degree-share",
+      "published": "2026-12-31T00:31:29.841Z",
+      "modified": "2026-12-31T00:32:13.303Z",
+      "issues": []
+    },
+    {
+      "path": "/en/news/gardner-degree-share",
+      "published": "2026-12-31T00:31:29.841Z",
+      "modified": "2026-12-31T00:32:13.303Z",
+      "issues": []
+    },
+    {
+      "path": "/ar/news/gardner-degree-share",
+      "published": "2026-12-31T00:31:29.841Z",
+      "modified": "2026-12-31T00:32:13.303Z",
+      "issues": []
+    },
+    {
+      "path": "/ru/news/gardner-degree-share",
+      "published": "2026-12-31T00:31:29.841Z",
+      "modified": "2026-12-31T00:32:13.303Z",
+      "issues": []
+    },
+    {
+      "path": "/news/hawaii-research-list",
+      "published": "2026-12-31T00:31:29.841Z",
+      "modified": "2026-12-31T00:32:47.691Z",
+      "issues": []
+    },
+    {
+      "path": "/en/news/hawaii-research-list",
+      "published": "2026-12-31T00:31:29.841Z",
+      "modified": "2026-12-31T00:32:47.691Z",
+      "issues": []
+    },
+    {
+      "path": "/ar/news/hawaii-research-list",
+      "published": "2026-12-31T00:31:29.841Z",
+      "modified": "2026-12-31T00:32:47.691Z",
+      "issues": []
+    },
+    {
+      "path": "/ru/news/hawaii-research-list",
+      "published": "2026-12-31T00:31:29.841Z",
+      "modified": "2026-12-31T00:32:47.691Z",
+      "issues": []
+    },
+    {
+      "path": "/news/hilo-geography-boards",
+      "published": "2026-12-31T00:31:29.841Z",
+      "modified": "2026-12-31T00:32:24.668Z",
+      "issues": []
+    },
+    {
+      "path": "/en/news/hilo-geography-boards",
+      "published": "2026-12-31T00:31:29.841Z",
+      "modified": "2026-12-31T00:32:24.668Z",
+      "issues": []
+    },
+    {
+      "path": "/ar/news/hilo-geography-boards",
+      "published": "2026-12-31T00:31:29.841Z",
+      "modified": "2026-12-31T00:32:24.668Z",
+      "issues": []
+    },
+    {
+      "path": "/ru/news/hilo-geography-boards",
+      "published": "2026-12-31T00:31:29.841Z",
+      "modified": "2026-12-31T00:32:24.668Z",
+      "issues": []
+    },
+    {
+      "path": "/news/maui-preschool-books",
+      "published": "2026-12-31T00:31:29.841Z",
+      "modified": "2026-12-31T00:32:11.962Z",
+      "issues": []
+    },
+    {
+      "path": "/en/news/maui-preschool-books",
+      "published": "2026-12-31T00:31:29.841Z",
+      "modified": "2026-12-31T00:32:11.962Z",
+      "issues": []
+    },
+    {
+      "path": "/ar/news/maui-preschool-books",
+      "published": "2026-12-31T00:31:29.841Z",
+      "modified": "2026-12-31T00:32:11.962Z",
+      "issues": []
+    },
+    {
+      "path": "/ru/news/maui-preschool-books",
+      "published": "2026-12-31T00:31:29.841Z",
+      "modified": "2026-12-31T00:32:11.962Z",
+      "issues": []
+    },
+    {
+      "path": "/news/meiji-cultural-return",
+      "published": "2026-12-31T00:31:29.841Z",
+      "modified": "2026-12-31T00:32:37.540Z",
+      "issues": []
+    },
+    {
+      "path": "/en/news/meiji-cultural-return",
+      "published": "2026-12-31T00:31:29.841Z",
+      "modified": "2026-12-31T00:32:37.540Z",
+      "issues": []
+    },
+    {
+      "path": "/ar/news/meiji-cultural-return",
+      "published": "2026-12-31T00:31:29.841Z",
+      "modified": "2026-12-31T00:32:37.540Z",
+      "issues": []
+    },
+    {
+      "path": "/ru/news/meiji-cultural-return",
+      "published": "2026-12-31T00:31:29.841Z",
+      "modified": "2026-12-31T00:32:37.540Z",
+      "issues": []
+    },
+    {
+      "path": "/news/utah-sardinia-recipes",
+      "published": "2026-12-31T00:31:29.841Z",
+      "modified": "2026-12-31T00:32:26.504Z",
+      "issues": []
+    },
+    {
+      "path": "/en/news/utah-sardinia-recipes",
+      "published": "2026-12-31T00:31:29.841Z",
+      "modified": "2026-12-31T00:32:26.504Z",
+      "issues": []
+    },
+    {
+      "path": "/ar/news/utah-sardinia-recipes",
+      "published": "2026-12-31T00:31:29.841Z",
+      "modified": "2026-12-31T00:32:26.504Z",
+      "issues": []
+    },
+    {
+      "path": "/ru/news/utah-sardinia-recipes",
+      "published": "2026-12-31T00:31:29.841Z",
+      "modified": "2026-12-31T00:32:26.504Z",
+      "issues": []
+    },
+    {
+      "path": "/news/utah-ski-steering",
+      "published": "2026-12-31T00:31:29.841Z",
+      "modified": "2026-12-31T00:32:14.099Z",
+      "issues": []
+    },
+    {
+      "path": "/en/news/utah-ski-steering",
+      "published": "2026-12-31T00:31:29.841Z",
+      "modified": "2026-12-31T00:32:14.099Z",
+      "issues": []
+    },
+    {
+      "path": "/ar/news/utah-ski-steering",
+      "published": "2026-12-31T00:31:29.841Z",
+      "modified": "2026-12-31T00:32:14.099Z",
+      "issues": []
+    },
+    {
+      "path": "/ru/news/utah-ski-steering",
+      "published": "2026-12-31T00:31:29.841Z",
+      "modified": "2026-12-31T00:32:14.099Z",
+      "issues": []
+    },
+    {
+      "path": "/news/utah-stream-cities",
+      "published": "2026-12-31T00:31:29.841Z",
+      "modified": "2026-12-31T04:45:42.388Z",
+      "issues": []
+    },
+    {
+      "path": "/en/news/utah-stream-cities",
+      "published": "2026-12-31T00:31:29.841Z",
+      "modified": "2026-12-31T04:45:42.388Z",
+      "issues": []
+    },
+    {
+      "path": "/ar/news/utah-stream-cities",
+      "published": "2026-12-31T00:31:29.841Z",
+      "modified": "2026-12-31T04:45:42.388Z",
+      "issues": []
+    },
+    {
+      "path": "/ru/news/utah-stream-cities",
+      "published": "2026-12-31T00:31:29.841Z",
+      "modified": "2026-12-31T04:45:42.388Z",
+      "issues": []
+    },
+    {
+      "path": "/news/utah-two-guitars",
+      "published": "2026-12-31T00:31:29.841Z",
+      "modified": "2026-12-31T00:32:25.642Z",
+      "issues": []
+    },
+    {
+      "path": "/en/news/utah-two-guitars",
+      "published": "2026-12-31T00:31:29.841Z",
+      "modified": "2026-12-31T00:32:25.642Z",
+      "issues": []
+    },
+    {
+      "path": "/ar/news/utah-two-guitars",
+      "published": "2026-12-31T00:31:29.841Z",
+      "modified": "2026-12-31T00:32:25.642Z",
+      "issues": []
+    },
+    {
+      "path": "/ru/news/utah-two-guitars",
+      "published": "2026-12-31T00:31:29.841Z",
+      "modified": "2026-12-31T00:32:25.642Z",
+      "issues": []
+    },
+    {
+      "path": "/news/washu-light-patterns",
+      "published": "2026-12-31T01:15:48.654Z",
+      "modified": "2026-12-31T01:16:21.129Z",
+      "issues": []
+    },
+    {
+      "path": "/en/news/washu-light-patterns",
+      "published": "2026-12-31T01:15:48.654Z",
+      "modified": "2026-12-31T01:16:21.129Z",
+      "issues": []
+    },
+    {
+      "path": "/ar/news/washu-light-patterns",
+      "published": "2026-12-31T01:15:48.654Z",
+      "modified": "2026-12-31T01:16:21.129Z",
+      "issues": []
+    },
+    {
+      "path": "/ru/news/washu-light-patterns",
+      "published": "2026-12-31T01:15:48.654Z",
+      "modified": "2026-12-31T01:16:21.129Z",
+      "issues": []
+    }
+  ],
+  "images": [
+    {
+      "path": "/media/editorial/gardner-degree-share/square.webp?v=c3",
+      "bytes": 15552,
+      "sha256": "594a7fa548a0f1d58f00f74895c862e61c1ac4ff2f71a62e9f0c6d70748df0d6",
+      "sameAsLocal": true
+    },
+    {
+      "path": "/media/editorial/gardner-degree-share/standard.webp?v=c3",
+      "bytes": 14510,
+      "sha256": "872c46c7b0176be3eab45db81d73a676f6c850ec0e8f07f6806c3443f6ddcc17",
+      "sameAsLocal": true
+    },
+    {
+      "path": "/media/editorial/gardner-degree-share/wide.webp?v=c3",
+      "bytes": 11884,
+      "sha256": "0f657e1556121418319543335daf5418b5acba9809c515ff370c35d8464e070b",
+      "sameAsLocal": true
+    },
+    {
+      "path": "/media/editorial/hawaii-research-list/square.webp?v=c3",
+      "bytes": 21066,
+      "sha256": "6fdf1774e3754472ca9a0ad686f25527e6c297840af1d6dac943f56ee9704d81",
+      "sameAsLocal": true
+    },
+    {
+      "path": "/media/editorial/hawaii-research-list/standard.webp?v=c3",
+      "bytes": 18564,
+      "sha256": "159389fb175422edd4e944f98ea864afbdf2f84e694ec0ddf497d7af50291408",
+      "sameAsLocal": true
+    },
+    {
+      "path": "/media/editorial/hawaii-research-list/wide.webp?v=c3",
+      "bytes": 14820,
+      "sha256": "bbc8eee97904ff2ccd9c3409cd5c251140ef86a08f61fb0d4247f17676fb137b",
+      "sameAsLocal": true
+    },
+    {
+      "path": "/media/editorial/hilo-geography-boards/square.webp?v=c3",
+      "bytes": 18708,
+      "sha256": "e3d67fe2fa1801b381553befd4253fc98fb85a5fbc3c675ae353bbe6ceb36473",
+      "sameAsLocal": true
+    },
+    {
+      "path": "/media/editorial/hilo-geography-boards/standard.webp?v=c3",
+      "bytes": 17436,
+      "sha256": "f2e1dfd8c01ab97b4ed8835c462dc6a953e3efcdeacffa74c888d20fdb713462",
+      "sameAsLocal": true
+    },
+    {
+      "path": "/media/editorial/hilo-geography-boards/wide.webp?v=c3",
+      "bytes": 13702,
+      "sha256": "e9cf6fea283f8c1409faf29665eb6f91277367c96a44dcf75b6d093acf702fbf",
+      "sameAsLocal": true
+    },
+    {
+      "path": "/media/editorial/maui-preschool-books/square.webp?v=c3",
+      "bytes": 24900,
+      "sha256": "e8898f05986d0479aecf5b66feccc4121714736d4f821a9792133388d5a483f5",
+      "sameAsLocal": true
+    },
+    {
+      "path": "/media/editorial/maui-preschool-books/standard.webp?v=c3",
+      "bytes": 21718,
+      "sha256": "9418f8a86dc0c29403c874599de49460a6c6fda2b1acaf5b0a3c39443e77e747",
+      "sameAsLocal": true
+    },
+    {
+      "path": "/media/editorial/maui-preschool-books/wide.webp?v=c3",
+      "bytes": 16698,
+      "sha256": "20534bb79ab1423aa8c400c491cdc5f734e4a775a738caf1f9b85e2115e381cf",
+      "sameAsLocal": true
+    },
+    {
+      "path": "/media/editorial/meiji-cultural-return/square.webp?v=c3",
+      "bytes": 24168,
+      "sha256": "92925b51e85bc32210306fde72826942241cb5166f1fa1ba907c8926818483bc",
+      "sameAsLocal": true
+    },
+    {
+      "path": "/media/editorial/meiji-cultural-return/standard.webp?v=c3",
+      "bytes": 21292,
+      "sha256": "c1b4d5a0039ccae34c9f6ba0f7b848968633a15bd066664be9affa5157a1a898",
+      "sameAsLocal": true
+    },
+    {
+      "path": "/media/editorial/meiji-cultural-return/wide.webp?v=c3",
+      "bytes": 16434,
+      "sha256": "3196978d3cc5b1a46661493080011f465fe99ba77db4ecddd0919c94fc5b19f8",
+      "sameAsLocal": true
+    },
+    {
+      "path": "/media/editorial/utah-sardinia-recipes/square.webp?v=c3",
+      "bytes": 34784,
+      "sha256": "69925461e7906650c57c35f69fba316d9d50104340915c2485eb73fd5a378ee6",
+      "sameAsLocal": true
+    },
+    {
+      "path": "/media/editorial/utah-sardinia-recipes/standard.webp?v=c3",
+      "bytes": 28342,
+      "sha256": "2fcb55751947140f06f2d613e32f04cfabef9a62a95cc1fafb830e8bc57c4177",
+      "sameAsLocal": true
+    },
+    {
+      "path": "/media/editorial/utah-sardinia-recipes/wide.webp?v=c3",
+      "bytes": 21974,
+      "sha256": "42ee4e040099c5d6584af907dc27843750fa4c60d6a87007d056eeaa88c766ed",
+      "sameAsLocal": true
+    },
+    {
+      "path": "/media/editorial/utah-ski-steering/square.webp?v=c3",
+      "bytes": 26782,
+      "sha256": "06fee0582c570f3090f9bd3c55bfb9e13cee3b4349d34f254144248e73b8c3ba",
+      "sameAsLocal": true
+    },
+    {
+      "path": "/media/editorial/utah-ski-steering/standard.webp?v=c3",
+      "bytes": 23180,
+      "sha256": "40f85e5b179aa170de87a765eceff41e163f923cd248fd7ae88a2f860dfa1ca3",
+      "sameAsLocal": true
+    },
+    {
+      "path": "/media/editorial/utah-ski-steering/wide.webp?v=c3",
+      "bytes": 17898,
+      "sha256": "641ea7f82915368da81a266ae1694d971f91edce22341851a51800b63b9f9ca4",
+      "sameAsLocal": true
+    },
+    {
+      "path": "/media/editorial/utah-stream-cities/square.webp?v=c3",
+      "bytes": 26052,
+      "sha256": "a3f5fa9707d6ef0b9fbd3852b7f14ef831ab5b5f1a608f95836f09c861654ffe",
+      "sameAsLocal": true
+    },
+    {
+      "path": "/media/editorial/utah-stream-cities/standard.webp?v=c3",
+      "bytes": 22568,
+      "sha256": "2e083eb5a95949e4db9c6bf0dc3a386cf2864f55e056d951220f7b8c422926db",
+      "sameAsLocal": true
+    },
+    {
+      "path": "/media/editorial/utah-stream-cities/wide.webp?v=c3",
+      "bytes": 17408,
+      "sha256": "936dc311b4b815598d7da0a67eebaba079d8fe066c8629389390cfb1dcd999e6",
+      "sameAsLocal": true
+    },
+    {
+      "path": "/media/editorial/utah-two-guitars/square.webp?v=c3",
+      "bytes": 25296,
+      "sha256": "086b96b400992d67ce397eaff7730a9bb0287d794aa0c9f0f0a09cf5eb806efb",
+      "sameAsLocal": true
+    },
+    {
+      "path": "/media/editorial/utah-two-guitars/standard.webp?v=c3",
+      "bytes": 21374,
+      "sha256": "b43ec91a2640757335a40bd888a3b8e10d4ced778c501e6ce7b0ef2c9e9110ce",
+      "sameAsLocal": true
+    },
+    {
+      "path": "/media/editorial/utah-two-guitars/wide.webp?v=c3",
+      "bytes": 16584,
+      "sha256": "26d41b4c87afcbedd2b071f3d08fbbe702b995b1ff74894de36e8fafd8e7766b",
+      "sameAsLocal": true
+    },
+    {
+      "path": "/media/editorial/washu-light-patterns/square.webp?v=c3",
+      "bytes": 23640,
+      "sha256": "c05a1ee783b31a70e62084b272b7692535a044f2904d2a8fd75da008d793c044",
+      "sameAsLocal": true
+    },
+    {
+      "path": "/media/editorial/washu-light-patterns/standard.webp?v=c3",
+      "bytes": 20578,
+      "sha256": "81a76650ee41e349f15da8f85a30144d5dc5bcea9bb8a95cad05c3e33835f825",
+      "sameAsLocal": true
+    },
+    {
+      "path": "/media/editorial/washu-light-patterns/wide.webp?v=c3",
+      "bytes": 16104,
+      "sha256": "ab02b19e624c779acd1fa1e091639b99be1ab05e72fb7daeeda018bd58e963e7",
+      "sameAsLocal": true
+    },
+    {
+      "path": "/media/editorial/gardner-degree-share/card.webp?v=c3",
+      "bytes": 6442,
+      "sha256": "9809d62b37f39908b65ac1b2079e8c3f24a2f3290533eeb02d33d13d6626eead",
+      "sameAsLocal": true
+    },
+    {
+      "path": "/media/editorial/hawaii-research-list/card.webp?v=c3",
+      "bytes": 8050,
+      "sha256": "d950c19eff358562479d56dc707f4749a1882363c4ffb4599fcd78bd517f5233",
+      "sameAsLocal": true
+    },
+    {
+      "path": "/media/editorial/hilo-geography-boards/card.webp?v=c3",
+      "bytes": 7624,
+      "sha256": "f5334b11100ba952b00292a21fea088ee2f86d155dea13940ec11af88603d567",
+      "sameAsLocal": true
+    },
+    {
+      "path": "/media/editorial/maui-preschool-books/card.webp?v=c3",
+      "bytes": 8790,
+      "sha256": "3f659e126661435b642254a595e278b357b6190de7f0349ca7768ce6c60676c4",
+      "sameAsLocal": true
+    },
+    {
+      "path": "/media/editorial/meiji-cultural-return/card.webp?v=c3",
+      "bytes": 8546,
+      "sha256": "c716516653354b6ecb618b0467493567aaeab4e52dafba78722b1c7cbb99b321",
+      "sameAsLocal": true
+    },
+    {
+      "path": "/media/editorial/utah-sardinia-recipes/card.webp?v=c3",
+      "bytes": 11018,
+      "sha256": "6f89b488ac04908db73d98e3ba39810e3f1835cdb84c5ac56e909910cae5a159",
+      "sameAsLocal": true
+    },
+    {
+      "path": "/media/editorial/utah-ski-steering/card.webp?v=c3",
+      "bytes": 9216,
+      "sha256": "f0d45cdf6c80ab817016412ae4f99fb8eb6611e299cc2c48cd3b1c5709738f61",
+      "sameAsLocal": true
+    },
+    {
+      "path": "/media/editorial/utah-stream-cities/card.webp?v=c3",
+      "bytes": 9150,
+      "sha256": "94eb341689a7c614c353ccb7cf3070a8d2a83c25ff8209f3f648197e75e6a5c8",
+      "sameAsLocal": true
+    },
+    {
+      "path": "/media/editorial/utah-two-guitars/card.webp?v=c3",
+      "bytes": 8508,
+      "sha256": "8dff7fbdfd442c60f51a04bd99f1554e4f537e05153aa705c773f2edb098d920",
+      "sameAsLocal": true
+    },
+    {
+      "path": "/media/editorial/washu-light-patterns/card.webp?v=c3",
+      "bytes": 8770,
+      "sha256": "2ed92e9221f42718ef34231427e95b0949cc0df0564b879a1744efc8beb8d6cd",
+      "sameAsLocal": true
+    }
+  ],
+  "catalogs": {
+    "he": {
+      "visible": 123,
+      "unique": 123,
+      "lastmod": "2026-12-31T04:45:42.388Z",
+      "linked": 10,
+      "target": true,
+      "search": true,
+      "noindex": true
+    },
+    "en": {
+      "visible": 123,
+      "unique": 123,
+      "lastmod": "2026-12-31T04:45:42.388Z",
+      "linked": 10,
+      "target": true,
+      "search": true,
+      "noindex": true
+    },
+    "ar": {
+      "visible": 123,
+      "unique": 123,
+      "lastmod": "2026-12-31T04:45:42.388Z",
+      "linked": 10,
+      "target": true,
+      "search": true,
+      "noindex": true
+    },
+    "ru": {
+      "visible": 123,
+      "unique": 123,
+      "lastmod": "2026-12-31T04:45:42.388Z",
+      "linked": 10,
+      "target": true,
+      "search": true,
+      "noindex": true
+    }
+  },
+  "catalogsNote": "Noindex applies to filtered searches for the previous stream activity. All four public catalogs are indexable.",
+  "isolatedChecks": {
+    "build": "Next production build passed. Local publication fixtures only.",
+    "tests": "231 files, 2312 tests passed with an isolated PostgreSQL database and temporary storage in memory. The first run hit low_space on nine image tests. No budget or storage guard changed.",
+    "pages": [
+      {
+        "path": "/news",
+        "title": [
+          "חדשות החינוך והלמידה | KitaAlef"
+        ],
+        "canonical": [
+          "https://kitaalef.com/news"
+        ],
+        "alternates": [
+          "https://kitaalef.com/news",
+          "https://kitaalef.com/ar/news",
+          "https://kitaalef.com/en/news",
+          "https://kitaalef.com/ru/news",
+          "https://kitaalef.com/news"
+        ],
+        "robots": [
+          "index, follow, max-image-preview:large"
+        ],
+        "modified": [],
+        "author": false,
+        "link": [
+          "/news/gardner-degree-share#degree-share"
+        ],
+        "key": []
+      },
+      {
+        "path": "/news/gardner-degree-share",
+        "title": [
+          "השכלה ושכר במחוזות בארה״ב ומדוע עשר נקודות אחוז אינן עשרה אחוזים"
+        ],
+        "canonical": [
+          "https://kitaalef.com/news/gardner-degree-share"
+        ],
+        "alternates": [
+          "https://kitaalef.com/news/gardner-degree-share",
+          "https://kitaalef.com/ar/news/gardner-degree-share",
+          "https://kitaalef.com/en/news/gardner-degree-share",
+          "https://kitaalef.com/ru/news/gardner-degree-share",
+          "https://kitaalef.com/news/gardner-degree-share"
+        ],
+        "robots": [
+          "index, follow, max-image-preview:large"
+        ],
+        "modified": [
+          "2026-12-31T07:50:56.545Z"
+        ],
+        "author": true,
+        "link": [],
+        "key": [
+          "6",
+          "40",
+          "30",
+          "10"
+        ]
+      },
+      {
+        "path": "/en/news",
+        "title": [
+          "Education and learning news | KitaAlef"
+        ],
+        "canonical": [
+          "https://kitaalef.com/en/news"
+        ],
+        "alternates": [
+          "https://kitaalef.com/news",
+          "https://kitaalef.com/ar/news",
+          "https://kitaalef.com/en/news",
+          "https://kitaalef.com/ru/news",
+          "https://kitaalef.com/news"
+        ],
+        "robots": [
+          "index, follow, max-image-preview:large"
+        ],
+        "modified": [],
+        "author": false,
+        "link": [
+          "/en/news/gardner-degree-share#degree-share"
+        ],
+        "key": []
+      },
+      {
+        "path": "/en/news/gardner-degree-share",
+        "title": [
+          "Degrees and pay in US counties show why ten percentage points matter"
+        ],
+        "canonical": [
+          "https://kitaalef.com/en/news/gardner-degree-share"
+        ],
+        "alternates": [
+          "https://kitaalef.com/news/gardner-degree-share",
+          "https://kitaalef.com/ar/news/gardner-degree-share",
+          "https://kitaalef.com/en/news/gardner-degree-share",
+          "https://kitaalef.com/ru/news/gardner-degree-share",
+          "https://kitaalef.com/news/gardner-degree-share"
+        ],
+        "robots": [
+          "index, follow, max-image-preview:large"
+        ],
+        "modified": [
+          "2026-12-31T07:50:56.545Z"
+        ],
+        "author": true,
+        "link": [],
+        "key": [
+          "6",
+          "40",
+          "30",
+          "10"
+        ]
+      },
+      {
+        "path": "/ar/news",
+        "title": [
+          "أخبار التربية والتعلّم | KitaAlef"
+        ],
+        "canonical": [
+          "https://kitaalef.com/ar/news"
+        ],
+        "alternates": [
+          "https://kitaalef.com/news",
+          "https://kitaalef.com/ar/news",
+          "https://kitaalef.com/en/news",
+          "https://kitaalef.com/ru/news",
+          "https://kitaalef.com/news"
+        ],
+        "robots": [
+          "index, follow, max-image-preview:large"
+        ],
+        "modified": [],
+        "author": false,
+        "link": [
+          "/ar/news/gardner-degree-share#degree-share"
+        ],
+        "key": []
+      },
+      {
+        "path": "/ar/news/gardner-degree-share",
+        "title": [
+          "نسبة حملة الشهادات والأجور في المقاطعات الأمريكية ومعنى عشر نقاط مئوية"
+        ],
+        "canonical": [
+          "https://kitaalef.com/ar/news/gardner-degree-share"
+        ],
+        "alternates": [
+          "https://kitaalef.com/news/gardner-degree-share",
+          "https://kitaalef.com/ar/news/gardner-degree-share",
+          "https://kitaalef.com/en/news/gardner-degree-share",
+          "https://kitaalef.com/ru/news/gardner-degree-share",
+          "https://kitaalef.com/news/gardner-degree-share"
+        ],
+        "robots": [
+          "index, follow, max-image-preview:large"
+        ],
+        "modified": [
+          "2026-12-31T07:50:56.545Z"
+        ],
+        "author": true,
+        "link": [],
+        "key": [
+          "6",
+          "40",
+          "30",
+          "10"
+        ]
+      },
+      {
+        "path": "/ru/news",
+        "title": [
+          "Новости образования и учёбы | KitaAlef"
+        ],
+        "canonical": [
+          "https://kitaalef.com/ru/news"
+        ],
+        "alternates": [
+          "https://kitaalef.com/news",
+          "https://kitaalef.com/ar/news",
+          "https://kitaalef.com/en/news",
+          "https://kitaalef.com/ru/news",
+          "https://kitaalef.com/news"
+        ],
+        "robots": [
+          "index, follow, max-image-preview:large"
+        ],
+        "modified": [],
+        "author": false,
+        "link": [
+          "/ru/news/gardner-degree-share#degree-share"
+        ],
+        "key": []
+      },
+      {
+        "path": "/ru/news/gardner-degree-share",
+        "title": [
+          "Дипломы и зарплаты в округах США и разница в десять процентных пунктов"
+        ],
+        "canonical": [
+          "https://kitaalef.com/ru/news/gardner-degree-share"
+        ],
+        "alternates": [
+          "https://kitaalef.com/news/gardner-degree-share",
+          "https://kitaalef.com/ar/news/gardner-degree-share",
+          "https://kitaalef.com/en/news/gardner-degree-share",
+          "https://kitaalef.com/ru/news/gardner-degree-share",
+          "https://kitaalef.com/news/gardner-degree-share"
+        ],
+        "robots": [
+          "index, follow, max-image-preview:large"
+        ],
+        "modified": [
+          "2026-12-31T07:50:56.545Z"
+        ],
+        "author": true,
+        "link": [],
+        "key": [
+          "6",
+          "40",
+          "30",
+          "10"
+        ]
+      }
+    ],
+    "modified": {
+      "https://kitaalef.com/news": "2026-12-31T07:50:56.545Z",
+      "https://kitaalef.com/ar/news": "2026-12-31T07:50:56.545Z",
+      "https://kitaalef.com/en/news": "2026-12-31T07:50:56.545Z",
+      "https://kitaalef.com/ru/news": "2026-12-31T07:50:56.545Z",
+      "https://kitaalef.com/news/gardner-degree-share": "2026-12-31T07:50:56.545Z",
+      "https://kitaalef.com/ar/news/gardner-degree-share": "2026-12-31T07:50:56.545Z",
+      "https://kitaalef.com/en/news/gardner-degree-share": "2026-12-31T07:50:56.545Z",
+      "https://kitaalef.com/ru/news/gardner-degree-share": "2026-12-31T07:50:56.545Z"
+    },
+    "search": {
+      "he": {
+        "term": "שיעורם נמוך יותר",
+        "found": true,
+        "filteredNoindex": true,
+        "modified": "2026-12-31T07:50:56.545Z",
+        "publishedFixture": "2026-12-31T01:15:48.654Z",
+        "byline": "KitaAlef Team",
+        "reciprocal": true
+      },
+      "en": {
+        "term": "make up a smaller share",
+        "found": true,
+        "filteredNoindex": true,
+        "modified": "2026-12-31T07:50:56.545Z",
+        "publishedFixture": "2026-12-31T01:15:48.654Z",
+        "byline": "KitaAlef Team",
+        "reciprocal": true
+      },
+      "ar": {
+        "term": "ونسبتهم أقل",
+        "found": true,
+        "filteredNoindex": true,
+        "modified": "2026-12-31T07:50:56.545Z",
+        "publishedFixture": "2026-12-31T01:15:48.654Z",
+        "byline": "KitaAlef Team",
+        "reciprocal": true
+      },
+      "ru": {
+        "term": "а их доля меньше",
+        "found": true,
+        "filteredNoindex": true,
+        "modified": "2026-12-31T07:50:56.545Z",
+        "publishedFixture": "2026-12-31T01:15:48.654Z",
+        "byline": "KitaAlef Team",
+        "reciprocal": true
+      }
+    },
+    "browser": [
+      {
+        "route": "/news",
+        "widths": [
+          320,
+          390,
+          430,
+          768,
+          1440
+        ],
+        "violations": []
+      },
+      {
+        "route": "/news/gardner-degree-share",
+        "widths": [
+          320,
+          390,
+          430,
+          768,
+          1440
+        ],
+        "violations": [],
+        "key": [
+          "6",
+          "40",
+          "30",
+          "10"
+        ]
+      },
+      {
+        "route": "/en/news",
+        "widths": [
+          320,
+          390,
+          430,
+          768,
+          1440
+        ],
+        "violations": []
+      },
+      {
+        "route": "/en/news/gardner-degree-share",
+        "widths": [
+          320,
+          390,
+          430,
+          768,
+          1440
+        ],
+        "violations": [],
+        "key": [
+          "6",
+          "40",
+          "30",
+          "10"
+        ]
+      },
+      {
+        "route": "/ar/news",
+        "widths": [
+          320,
+          390,
+          430,
+          768,
+          1440
+        ],
+        "violations": []
+      },
+      {
+        "route": "/ar/news/gardner-degree-share",
+        "widths": [
+          320,
+          390,
+          430,
+          768,
+          1440
+        ],
+        "violations": [],
+        "key": [
+          "6",
+          "40",
+          "30",
+          "10"
+        ]
+      },
+      {
+        "route": "/ru/news",
+        "widths": [
+          320,
+          390,
+          430,
+          768,
+          1440
+        ],
+        "violations": []
+      },
+      {
+        "route": "/ru/news/gardner-degree-share",
+        "widths": [
+          320,
+          390,
+          430,
+          768,
+          1440
+        ],
+        "violations": [],
+        "key": [
+          "6",
+          "40",
+          "30",
+          "10"
+        ]
+      }
+    ],
+    "keyboard320x640": {
+      "degree-share": {
+        "en": 7,
+        "ar": 7,
+        "he": 7,
+        "ru": 7
+      },
+      "stream-means": {
+        "he": 7,
+        "ru": 7,
+        "en": 7,
+        "ar": 7
+      }
+    },
+    "print": [
+      {
+        "language": "he",
+        "pages": 4,
+        "activity": [
+          2
+        ],
+        "sha256": "49171a2248e3fdb43297f1a5c47cb5cd6890ece1c5f307319485c97d66705f6d"
+      },
+      {
+        "language": "en",
+        "pages": 3,
+        "activity": [
+          2
+        ],
+        "sha256": "0c1913c3421338bfe2abcd0439a0e601c370c6e8afac0019a153dda332fa80c7"
+      },
+      {
+        "language": "ar",
+        "pages": 3,
+        "activity": [
+          2
+        ],
+        "sha256": "7c84476c60905fbe070c0f088cb0d8a17cc040cbee3f0dd21fa12e8530840540"
+      },
+      {
+        "language": "ru",
+        "pages": 3,
+        "activity": [
+          2
+        ],
+        "sha256": "5dd1038cc30a9c3675ad6a10c7164e2e8d95d7cf980ea1229ab1a47b036058c1"
+      }
+    ],
+    "answers": [
+      "54 − 48 = 6 people",
+      "48 / 120 = 40%",
+      "54 / 180 = 30%",
+      "40 − 30 = 10 percentage points"
+    ],
+    "auth": [
+      {
+        "role": "guest",
+        "dashboard": 307,
+        "exportStatus": 307,
+        "protectedRoutes": 12
+      },
+      {
+        "role": "ADMIN",
+        "dashboard": 404,
+        "exportStatus": 403,
+        "protectedRoutes": 12
+      },
+      {
+        "role": "TEACHER",
+        "dashboard": 307,
+        "exportStatus": 307,
+        "protectedRoutes": 12
+      },
+      {
+        "role": "super",
+        "dashboard": 200,
+        "exportStatus": 200,
+        "protectedRoutes": 12
+      }
+    ],
+    "panelWidths": [
+      [
+        320,
+        true
+      ],
+      [
+        390,
+        true
+      ],
+      [
+        430,
+        true
+      ],
+      [
+        768,
+        true
+      ],
+      [
+        1440,
+        true
+      ]
+    ],
+    "periods": 5,
+    "fixturesOnly": [
+      "www.hawaii.eduבארבע שפות ללא תרגול 4 · עם תרגול 0 · בהמתנה לבדיקת מהדורות 0",
+      "attheu.utah.eduבארבע שפות ללא תרגול 3 · עם תרגול 2 · בהמתנה לבדיקת מהדורות 0",
+      "source.washu.eduבארבע שפות ללא תרגול 1 · עם תרגול 0 · בהמתנה לבדיקת מהדורות 0"
+    ]
+  }
+}
