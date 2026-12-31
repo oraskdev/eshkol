@@ -35,6 +35,13 @@ export const bridgeRouteTitle = {
   ru: "Карта мостов · Какой путь до библиотеки короче?",
 } satisfies Record<Locale, string>;
 
+export const seedStoryTitle = {
+  he: "סדר תמונות לגן · איך זרע של שעועית נובט?",
+  en: "Preschool picture sequence · How does a bean seed sprout?",
+  ar: "ترتيب الصور للروضة · كيف تنبت بذرة الفاصوليا؟",
+  ru: "Картинки по порядку для дошкольников · Как прорастает фасоль?",
+} satisfies Record<Locale, string>;
+
 export const degreeShareTitle = {
   he: "אחוזים · איך ייתכן שיש יותר בעלי תואר אבל שיעורם נמוך יותר?",
   en: "Percentages · How can more people have degrees yet make up a smaller share?",
@@ -72,6 +79,7 @@ export const archiveEvidenceTitle = {
 
 // Expose a link only after matching its public story in the requested language.
 export const activities = [
+  { slug: "maui-preschool-books", anchor: "seed-story", title: seedStoryTitle },
   { slug: "gardner-degree-share", anchor: "degree-share", title: degreeShareTitle },
   { slug: "utah-stream-cities", anchor: "stream-means", title: streamMeansTitle },
   { slug: "hawaii-agriculture-grants", anchor: "grant-years", title: grantYearsTitle },
