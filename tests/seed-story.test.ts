@@ -54,7 +54,7 @@ it("orders publisher deadlines, counts urgent originals once and omits held, unm
   ]);
   expect(data.sourceDeadlines[0].next.expires).toBe(now.toISOString());
   expect(data.awaitingEditions).toBe(1);
-  expect(data.candidates).toHaveLength(5);
+  expect(data.candidates).toHaveLength(3);
   const view = (value: typeof data | null) => renderToStaticMarkup(createElement(RecentEditions,{data:value}));
   expect(view(data)).toContain("activity-deadlines");
   expect(view(null)).not.toContain("activity-deadlines");

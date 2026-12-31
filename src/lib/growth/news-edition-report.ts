@@ -14,11 +14,14 @@ function editionsForDay(date: string, rows: Publication[]) {
   // Count originals against today's reviewed catalog, even after the
   // 48-hour news sitemap has stopped listing the article.
   const unlinked: { title: string; href: string }[] = [];
+  const anchors: string[] = [];
   const gaps = rows.flatMap(row => {
     const copies = publicationVariants(row);
     for (const { language } of copies) counts[language]++;
     const missing = LOCALES.filter(locale => !copies.some(c => c.language === locale));
-    if (!missing.length && !activityBySlug.has(row.slug)) {
+    const activity = activityBySlug.get(row.slug);
+    if (!missing.length && activity) anchors.push(activity.anchor);
+    if (!missing.length && !activity) {
       unlinked.push({title: row.title, href: localePath("he", "/news/" + encodeURIComponent(row.slug))});
     }
     return missing.length ? [{ slug: row.slug, title: row.title, missing, needsReview: hasTranslationRecord(row.slug) }] : [];
@@ -27,7 +30,8 @@ function editionsForDay(date: string, rows: Publication[]) {
     date,
     published: rows.length,
     complete: rows.length - gaps.length,
-    linked: rows.length - gaps.length - unlinked.length,
+    linked: anchors.length,
+    anchors,
     unlinked,
     gaps,
     missingCopies: gaps.reduce((total, row) => total + row.missing.length, 0),
@@ -37,6 +41,19 @@ function editionsForDay(date: string, rows: Publication[]) {
       remaining: Math.max(0, dailyNewsTarget - counts[locale]),
     })),
   };
+}
+
+// Count original stories and distinct publication dates independently.
+// Multiple activities on one busy date must not suggest wider daily coverage.
+export function weeklyActivitySkills(days: Pick<ReturnType<typeof editionsForDay>, "anchors">[]) {
+  return newsSkills.map(skill => {
+    const perDay = days.map(day => day.anchors.filter(anchor => skill.anchors.includes(anchor)).length);
+    return {
+      label: skill.copy.he[0],
+      stories: perDay.reduce((total, count) => total + count, 0),
+      dates: perDay.filter(count => count > 0).length,
+    };
+  });
 }
 
 // A quiet news day misses the publication target without creating translation work.

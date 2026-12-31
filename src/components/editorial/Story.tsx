@@ -24,6 +24,7 @@ import { PixelLab } from "./PixelLab";
 import { editionRevision, modifiedDate, editionsFor, newsAuthor, newsCopy } from "@/lib/editorial/news-editions";
 import { localePath, OG_LOCALE, dirOf } from "@/lib/i18n/config";
 import { DiceLab } from "./DiceLab";
+import { RecipeScale } from "./RecipeScale";
 import { MapLayers } from "./MapLayers";
 import { LightEnergy } from "./LightEnergy";
 import { SeedStory } from "./SeedStory";
@@ -238,6 +239,7 @@ export async function Story({
         ))}
         {channel === "news" && slug === "utah-stream-cities" && editionsFor(original) && <StreamMeans locale={t.locale} />}
         {channel === "news" && slug === "gardner-degree-share" && editionsFor(original) && <DegreeShare locale={t.locale} />}
+        {channel === "news" && slug === "utah-sardinia-recipes" && editionsFor(original) && <RecipeScale locale={t.locale} />}
         {channel === "news" && slug === "hilo-geography-boards" && editionsFor(original) && <MapLayers locale={t.locale} />}
         {channel === "news" && slug === "washu-light-patterns" && editionsFor(original) && <LightEnergy locale={t.locale} />}
         {channel === "news" && slug === "maui-preschool-books" && editionsFor(original) && <SeedStory locale={t.locale} />}
