@@ -34,6 +34,7 @@ export const GRADE_SUBJECTS = [
   { slug: "astronomy", label: "אסטרונומיה", phrase: () => "באסטרונומיה" },
   { slug: "chemistry", label: "כימיה", phrase: () => "בכימיה" },
   { slug: "road-safety", label: "בטיחות בדרכים", phrase: () => "בנושא בטיחות בדרכים" },
+  { slug: "hebrew-calendar", label: "לוח השנה", phrase: () => "בנושא לוח השנה העברי", grades: ["7", "8", "9"] },
   { slug: "civics", label: "אזרחות", phrase: () => "באזרחות", grades: ["5", "6"] },
   { slug: "space-science", label: "מדע וחלל", phrase: () => "במדע וחלל", grades: SPACE_GRADES },
   { slug: "study-skills", label: "מיומנויות למידה", phrase: () => "במיומנויות למידה", grades: ["4", "5", "6", "7", "8", "9", "10", "11", "12"] },

@@ -3,6 +3,12 @@ import textReview from "./text-review-paths.json";
 
 // UTC date of the most recent substantive learning resource edit, retained across builds.
 const recorded: Record<string, string> = {
+  "/worksheets/archive-month-tabs-g789": "2026-12-31T19:18:33.774Z",
+  "/worksheets/calendar-sequence-g789": "2026-12-31T19:18:33.774Z",
+  "/learn/hebrew-cycle-windows": "2026-12-31T19:18:33.774Z",
+  "/worksheets/grades/7/hebrew-calendar": "2026-12-31T19:18:33.774Z",
+  "/worksheets/grades/8/hebrew-calendar": "2026-12-31T19:18:33.774Z",
+  "/worksheets/grades/9/hebrew-calendar": "2026-12-31T19:18:33.774Z",
   "/worksheets/yard-committee-g56": "2026-12-31T06:17:48.075Z",
   "/worksheets/private-notes-g56": "2026-12-31T06:17:48.075Z",
   "/learn/students-have-a-say": "2026-12-31T06:17:48.075Z",
@@ -36,8 +42,8 @@ const recorded: Record<string, string> = {
   "/worksheets/study-priority-g1012": "2026-12-30",
   "/worksheets/study-explanation-g1012": "2026-12-30",
   "/worksheets/study-confidence-g1012": "2026-12-30",
-  "/worksheets/grades/8": "2026-12-30",
-  "/worksheets/grades/7": "2026-12-30",
+  "/worksheets/grades/8": "2026-12-31T19:18:33.774Z",
+  "/worksheets/grades/7": "2026-12-31T19:18:33.774Z",
   "/worksheets/grades/9/study-skills": "2026-12-30",
   "/worksheets/grades/8/study-skills": "2026-12-30",
   "/worksheets/grades/7/study-skills": "2026-12-30",
@@ -72,7 +78,7 @@ const recorded: Record<string, string> = {
   "/worksheets/perimeter-tiles-g3": "2026-12-30",
   "/worksheets/perimeter-trail-g3": "2026-12-30",
   "/worksheets/perimeter-ribbon-g3": "2026-12-30",
-  "/worksheets/grades/9": "2026-12-30T16:10:46.693Z",
+  "/worksheets/grades/9": "2026-12-31T19:18:33.774Z",
   "/worksheets/grades/9/holidays": "2026-12-30",
   "/learn/festival-month-messengers": "2026-12-30",
   "/worksheets/festival-offset-g9": "2026-12-30",
