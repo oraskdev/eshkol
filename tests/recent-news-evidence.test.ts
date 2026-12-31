@@ -74,7 +74,12 @@ it("counts editions at the exact elapsed 48-hour boundary, including ties and co
   for(const row of report.languages) expect(row).toMatchObject({count:row.locale==="he"?3:2,expiring:2});
   const html = renderToStaticMarkup(createElement(RecentEditions,{data:report}));
   expect(html).toContain("/sitemaps/recent-news.xml");
-  expect(html).not.toContain("Correction");
+  expect(report.editionHolds).toMatchObject([{
+    href: "/news/clemson-solar-commute", needsReview: true, expires: past(-6).toISOString(),
+  }]);
+  const review = html.match(/<details id="recent-edition-holds">[\s\S]*?<\/details>/)?.[0];
+  expect(review).toContain("Correction");
+  expect(html.replace(review!, "")).not.toContain("Correction");
   expect(recentEditions(now,[]).next).toBeNull();
   expect(renderToStaticMarkup(createElement(RecentEditions,{data:null}))).toContain('role="status"');
 });
