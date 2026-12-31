@@ -1,6 +1,6 @@
 {
   "specification": "Master Completion, Growth Intelligence & Autonomous Operations, sections 1–26",
-  "verifiedAt": "2026-12-31T22:09:45+00:00",
+  "verifiedAt": "2026-12-31T22:43:56+00:00",
   "verifiedRelease": "60cf3eaf82fcbee2bd990ddb1fcf3e5da4eaeb69",
   "worksheetsAutomation": "Automation_e58f29f628588191a7618304ed85e1d5",
   "growthAutomation": "Automation_129a876ce01081918ed3114a92204970",
@@ -765,9 +765,9 @@
       "qualityVerification": "7,121 standalone worksheets matched the sitemap. Science and space in grades 4–6 now has 10 Hebrew worksheets in basic, intermediate and advanced and 13 in application. Verified eight planetary year tasks. Thirteen worksheet links still need age review. Six have no grade overlap. Keep Hebrew-specific gaps separate from the eligibility floor.",
       "dependencies": "Verified educational resources",
       "status": "met",
-      "productionEvidence": "content/completion/worksheet-calendar-dec31-pending.json",
-      "nextAction": "After deployment verify #816 and #829, all unique URL sets and same-age lesson links, Hebrew availability, protected originals and actual search receipts.",
-      "lastCheckedAt": "2026-12-31T19:39:26+00:00",
+      "productionEvidence": "content/completion/worksheet-arabic-jan01-pending.json",
+      "nextAction": "Verify #816, #829 and #833 on the next live release, including signed PDFs. Recount the Hebrew-instruction gaps before proceeding to Arabic ages 5–6.",
+      "lastCheckedAt": "2026-12-31T22:43:56+00:00",
       "languageReview": "Separate from official coverage. 36 cells across 9 pairs have fewer than ten distinct Hebrew-instruction worksheets. Including the same-grade lesson requirement gives 40 cells across 10 pairs."
     },
     "toolsAndGames": {
@@ -1713,7 +1713,8 @@
     "worksheetCalendar": "Render canceled #829 after this billing period ran out of build minutes. No release credit. Keep the nine paths plus pending civics and growth URLs open.",
     "readingRates": "Render canceled the #830 build because the included pipeline minutes ran out. Verify #816, #817, #818, #819, #820, #821, #822, #823, #824, #825, #826, #827, #828, #829 and #830 after deployment. Keep the original queue and spending limits.",
     "englishSelfChecks": "Render canceled #831 for lack of build minutes. Verify #816 through #831 together on production, covering 72 earlier paths and 8 English lessons. Preserve release queue, rollback and spend limits.",
-    "englishReading": "Render canceled #832 for lack of build minutes. Verify #816 through #832 together on production, covering 80 earlier paths and 8 English lessons. Preserve release queue, rollback and spend limits."
+    "englishReading": "Render canceled #832 for lack of build minutes. Verify #816 through #832 together on production, covering 80 earlier paths and 8 English lessons. Preserve release queue, rollback and spend limits.",
+    "worksheetArabicReading": "Render exhausted the build pipeline minutes. Carry 11 Arabic paths with the prior 88 paths. No live credit. Preserve the independent queue and spending limits."
   },
   "preschoolScienceVerification": {
     "verifiedAt": "2026-12-10T09:20:53.383155+00:00",
@@ -4489,18 +4490,22 @@
       "inspectionUTC": "2026-12-31T03:19:24.108148822Z"
     },
     "latestLiveRecheck": {
-      "checkedAt": "2026-12-31T19:39:26+00:00",
+      "checkedAt": "2026-12-31T22:43:56+00:00",
       "release": "60cf3eaf82fcbee2bd990ddb1fcf3e5da4eaeb69",
       "eligibleCells": 2520,
       "belowMinimum": 0,
       "verifiedUnions": 630,
-      "report": "docs/KitaAlef-CALENDAR-WINDOWS-2026-12-31.md",
-      "evidence": "content/completion/worksheet-calendar-dec31-pending.json",
+      "report": "docs/KitaAlef-ARABIC-READING-2027-01-01.md",
+      "evidence": "content/completion/worksheet-arabic-jan01-pending.json",
       "unpublishedCivics": 5,
       "unpublishedCalendar": 6,
-      "earlierGradePages": 5,
+      "earlierGradePages": 11,
       "unchangedNewsPages": 52,
-      "searchReceipts": "content/completion/worksheet-calendar-dec31-pending.json#providers"
+      "searchReceipts": "content/completion/worksheet-arabic-jan01-pending.json#searchReceipts",
+      "unpublishedArabic": 5,
+      "pendingPathCount": 99,
+      "unchangedNewsCatalogs": 4,
+      "earlierLessonPages": 16
     }
   },
   "studyWindowVerification": {
@@ -5762,5 +5767,75 @@
       "ar": 10,
       "ru": 10
     }
+  },
+  "worksheetArabicReadingRecheck": {
+    "checkedAt": "2026-12-31T22:43:56+00:00",
+    "release": "60cf3eaf82fcbee2bd990ddb1fcf3e5da4eaeb69",
+    "deploy": "dep-dcqu5n6k1f9s739g5ka0",
+    "report": "docs/KitaAlef-ARABIC-READING-2027-01-01.md",
+    "evidence": "content/completion/worksheet-arabic-jan01-pending.json",
+    "eligibleCells": 2520,
+    "belowMinimum": 0,
+    "verifiedUnions": 630,
+    "reviewOnlyCount": 2141,
+    "pendingInspectionFile": "content/completion/worksheet-civics-dec31-pending.json#activeInspectionPaths",
+    "pendingCount": 2604,
+    "pendingPullRequest": 724,
+    "cellsAtMinimum": 1055,
+    "unionsAtMinimum": 119,
+    "lessonReviewCount": 13,
+    "additionalURLsWithoutVerdicts": 253,
+    "hebrewOnlyBelowTen": 36,
+    "hebrewOnlyPairsBelowTen": 9,
+    "hebrewSameGradeLessonBelowTen": 40,
+    "hebrewSameGradeLessonPairsBelowTen": 10,
+    "languageEvidence": "content/completion/worksheet-civics-dec31-pending.json#languageAudit",
+    "pendingDeployment": {
+      "pr": 833,
+      "base": "86e4e0a3928bceaf4fbe2068881f7d322bdd7a25",
+      "branch": "claude/affectionate-wozniak-jp5i6d",
+      "handoff": "kitaalef-v2-handoff",
+      "head": "eba5e61c9b4818455f6ef437c385e938c3acb067",
+      "commit": "e58249a9bf84b10866d1959a81d408d837f4b0eb",
+      "workflow": 53047786210,
+      "ci": "success",
+      "deploy": "dep-dcrdjhivcj2c73an57f0",
+      "status": "build_failed",
+      "at": "2026-12-31T22:40:07.907298749Z",
+      "reason": "==> Build canceled: your workspace has run out of build pipeline minutes for the current billing period.",
+      "live": "60cf3eaf82fcbee2bd990ddb1fcf3e5da4eaeb69"
+    },
+    "pendingPaths": [
+      "/worksheets/arabic-news-verbs-g1012",
+      "/worksheets/arabic-joining-g1012",
+      "/worksheets/arabic-school-scope-g1012",
+      "/worksheets/arabic-science-reference-g1012",
+      "/learn/arabic-rights-close-reading",
+      "/worksheets/grades/10/arabic",
+      "/worksheets/grades/11/arabic",
+      "/worksheets/grades/12/arabic",
+      "/worksheets/grades/10",
+      "/worksheets/grades/11",
+      "/worksheets/grades/12"
+    ],
+    "newStandalonePaths": [
+      "/worksheets/arabic-news-verbs-g1012",
+      "/worksheets/arabic-joining-g1012",
+      "/worksheets/arabic-school-scope-g1012",
+      "/worksheets/arabic-science-reference-g1012",
+      "/learn/arabic-rights-close-reading"
+    ],
+    "newInspectionFollowUp": [
+      "/worksheets/arabic-news-verbs-g1012",
+      "/worksheets/arabic-joining-g1012",
+      "/worksheets/arabic-school-scope-g1012",
+      "/worksheets/arabic-science-reference-g1012",
+      "/learn/arabic-rights-close-reading",
+      "/worksheets/grades/10/arabic",
+      "/worksheets/grades/11/arabic",
+      "/worksheets/grades/12/arabic"
+    ],
+    "priorPendingFile": "content/completion/english-reading-dec31-pending.json#pendingAfterDeploy",
+    "priorPaths": 88
   }
 }
