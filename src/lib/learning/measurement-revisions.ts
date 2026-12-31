@@ -3,6 +3,14 @@ import textReview from "./text-review-paths.json";
 
 // UTC date of the most recent substantive learning resource edit, retained across builds.
 const recorded: Record<string, string> = {
+  "/worksheets/arabic-news-verbs-g1012": "2026-12-31T22:18:11.048Z",
+  "/worksheets/arabic-joining-g1012": "2026-12-31T22:18:11.048Z",
+  "/worksheets/arabic-school-scope-g1012": "2026-12-31T22:18:11.048Z",
+  "/worksheets/arabic-science-reference-g1012": "2026-12-31T22:18:11.048Z",
+  "/learn/arabic-rights-close-reading": "2026-12-31T22:18:11.048Z",
+  "/worksheets/grades/10/arabic": "2026-12-31T22:18:11.048Z",
+  "/worksheets/grades/11/arabic": "2026-12-31T22:18:11.048Z",
+  "/worksheets/grades/12/arabic": "2026-12-31T22:18:11.048Z",
   "/learn/english-phrasal-verb-particle": "2026-12-31T20:48:45.893Z",
   "/learn/english-subject-object-questions": "2026-12-31T20:48:45.893Z",
   "/learn/english-past-continuous-interrupted": "2026-12-31T20:48:45.893Z",
@@ -37,9 +45,9 @@ const recorded: Record<string, string> = {
   "/learn/make-revision-cards": "2026-12-30T22:08:55.593Z",
   "/worksheets/study-clues-g46": "2026-12-30T22:08:55.593Z",
   "/worksheets/study-hints-g46": "2026-12-30T22:08:55.593Z",
-  "/worksheets/grades/12": "2026-12-30",
-  "/worksheets/grades/11": "2026-12-30",
-  "/worksheets/grades/10": "2026-12-30",
+  "/worksheets/grades/12": "2026-12-31T22:18:11.048Z",
+  "/worksheets/grades/11": "2026-12-31T22:18:11.048Z",
+  "/worksheets/grades/10": "2026-12-31T22:18:11.048Z",
   "/worksheets/grades/12/study-skills": "2026-12-30",
   "/worksheets/grades/11/study-skills": "2026-12-30",
   "/worksheets/grades/10/study-skills": "2026-12-30",
