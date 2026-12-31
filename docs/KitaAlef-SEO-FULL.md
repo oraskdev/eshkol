@@ -1,5 +1,7 @@
 # KitaAlef · Production, content and SEO acceptance
 
+[December 31 at 13:19 UTC · Worksheet coverage and pending grades 5–6 civics](KitaAlef-CIVICS-2026-12-31.md) · [Evidence](../content/completion/worksheet-civics-dec31-pending.json)
+
 [December 31 · Processing time ranges and weekly activity priorities, deployment pending](KitaAlef-WAIT-RANGES-2026-12-31.md) · [Checks](../content/completion/wait-ranges-dec31-pending.json)
 
 [December 31 · Recipe proportions and weekly skills, deployment pending](KitaAlef-RECIPE-SCALE-2026-12-31.md) · [Checks](../content/completion/recipe-scale-dec31-pending.json)
@@ -9,8 +11,6 @@
 [December 31 · Power and energy exercise and translation review, deployment pending](KitaAlef-LIGHT-ENERGY-2026-12-31.md) · [Checks](../content/completion/light-energy-dec31-pending.json)
 
 [December 31 · Preschool picture sequencing and activity deadlines by publisher, deployment pending](KitaAlef-SEED-STORY-2026-12-31.md) · [Checks](../content/completion/seed-story-dec31-pending.json)
-
-[December 31 at 08:16 UTC · Worksheet coverage and pending grades 5–6 civics](KitaAlef-CIVICS-2026-12-31.md) · [Evidence](../content/completion/worksheet-civics-dec31-pending.json)
 
 [December 31 · Degree shares and activity gaps by news source, deployment pending](KitaAlef-DEGREE-SHARE-2026-12-31.md) · [Checks](../content/completion/degree-share-dec31-pending.json)
 

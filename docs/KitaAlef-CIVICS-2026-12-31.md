@@ -2,6 +2,47 @@
 
 **Publication blocked.** [PR #816](https://github.com/oraskdev/eshkol/pull/816) merged normally into `claude/affectionate-wozniak-jp5i6d` and `kitaalef-v2-handoff` at 06:41 UTC. Render canceled build `dep-dcqvi7lbedkc7388c9cg` for `fbd95504eeb48b07df27cbc9143c19a3e1ce07df` at 06:41:35 UTC because the workspace had exhausted this billing period’s build pipeline minutes. No extra deploy, subscription, cap change or worker was requested. No new civics material is credited to production.
 
+## Independent production check at 13:19 UTC
+
+**All 2,520 eligible groups and all 630 unique-URL unions passed.** The [coverage API](https://kitaalef.com/api/learning/worksheet-coverage) and [worksheet sitemap](https://kitaalef.com/sitemaps/worksheets.xml) agreed on 7,121 standalone worksheets. Of these, 7,109 contributed to at least one eligible pair. The sitemap has 7,292 entries including collection pages. Only the 630 pairs listed by `age-matched-source-v1` across 17 bands were eligible. The [curriculum list](../content/completion/worksheet-eligible-status.json) keeps 2,141 other pairs separate.
+
+| Count at exactly ten | Named difficulty groups | All-level unions |
+| --- | ---: | ---: |
+| Public eligibility rules | 1,055 | 119 |
+| Static worksheets with distinct prompts, complete answer records and a same-age lesson | 1,197 | 224 |
+
+The second check excluded generic preschool matches. All 36 groups for ages 2–3 had exactly ten under that check, as did 67 of 72 for ages 3–4 and 74 of 88 for ages 4–5. Recheck these groups first if an age assignment changes. Thirteen worksheet-to-lesson links still need review, six without age overlap. Neither the structural tests nor the matched print manifest constitute individual pedagogical review of all 25,965 task records.
+
+### Where Hebrew coverage is thinner
+
+These counts are per named level, across the four levels. They describe language availability separately from the mandatory denominator.
+
+| Cohort and subject | Hebrew worksheets per level | Groups below ten |
+| --- | ---: | ---: |
+| Ages 5–6, Arabic | 4 | 4 |
+| Grades 5–6, civics | 8 | 8 |
+| Grades 7–9, calendar | 8 | 12 |
+| Grades 10–12, Arabic | 6 | 12 |
+
+Requiring a same-age linked lesson as well adds Grade 3 measurement and time at nine, raising this diagnostic from 36 to 40 groups. The pending civics papers address eight groups if deployed and accepted. No additional batch was added to the pending release.
+
+### Grades 5–6 civics and print checks
+
+Both grades had the same ten live civics URLs, eight Hebrew and two Arabic, with different prompts at each level. All ten first-page previews matched the reviewed images and their QR codes resolved to the corresponding canonical pages. Title search, the lesson backlink and task navigation worked for the [secret ballot worksheet](https://kitaalef.com/worksheets/class-secret-ballot-count-g3). The class has 32 students and 30 voters. The 13, 11 and 4 valid votes total 28, so 13 wins a plurality without a majority. Independent calculations also matched the birthday cutoff, family age thresholds and inclusive school-year exercises under their stated assumptions. The Knesset PDF request returned HTTP 473. Current statutory exceptions remain unverified. UNICEF returned 403. The saved UNICEF source matched its recorded hash and Articles 12 and 16. The NASA page returned 200 and the six cited facts matched.
+
+The two pending worksheets still have distinct prompts and answers. Both valid two-day yard schedules were found. The privacy solution preserves a request for accessible storage without identifying the writer. Grayscale review of the saved student and answer pages found visible branding, watermark and footer space. All eight QR footers across the two civics and two planetary years originals decoded to the expected pages. These were signed downloads from isolated builds. No fresh authenticated production download or paper print was verified.
+
+All 119 minimum unions, 50 language and lesson review filters, 15 space science filters and five road safety results matched their live URL sets. The installed app opened the requested stage and showed the sign-in dialog. Card and detail checks passed at 320, 390, 430, 768 and 1440 pixels, including keyboard focus, preview failure recovery and guest gates. The lowest separately checked contrast ratio was 5.46 to 1. Anonymous action and file requests returned 401.
+
+### Pending release and search
+
+Both branches were at `396a81eb` before the evidence merge. Render still serves `60cf3eaf` on `dep-dcqu5n6k1f9s739g5ka0`. The seven automatic builds for #816–822 were canceled for exhausted pipeline minutes. The five new civics URLs remain absent from the sitemap and return 404. The two grade pages and [28 news URLs](KitaAlef-WAIT-RANGES-2026-12-31.md) still serve earlier versions. [PR #724](https://github.com/oraskdev/eshkol/pull/724) still conflicts. Its ten proposed URLs remain excluded. No Render retry or spending change was made.
+
+All 15 child sitemaps matched the prior receipts, with 13,278 distinct public URLs. Twelve discovery pages and all five homepage counts passed. The homepage showed 2,132 lessons, 7,121 worksheets, 2,260 magazine items, 400 coloring pages and 60 games. Search Console logged nine sitemap submissions on December 31 at 13:15 UTC. At 03:19 UTC the inspection job recorded one inspection and an aggregate of 7,262 of 13,278. The 05:55 UTC IndexNow receipts covered the earlier News changes. No individual Google or Bing indexing verdict was obtained. Keep 2,604 inspection paths and 253 additional URLs open. Recheck the seven civics paths after a successful deployment, including protected originals with a signed-in test account.
+
+[Current evidence](../content/completion/worksheet-civics-dec31-pending.json) · [Master tracker](../content/completion/master-operations.json)
+
+
 ## Independent live verification at 08:16 UTC
 
 Render still served `60cf3eaf`. Both branches were at `bdfa7841` when checked. Render canceled the automatic builds for #816 and [#817](KitaAlef-DEGREE-SHARE-2026-12-31.md) after the included pipeline minutes ran out. Five new civics paths returned 404 and were absent from the sitemaps. Two grade pages and eight news paths still served earlier versions. Keep all fifteen pending. PR #724 still conflicts. All ten of its proposed URLs remain excluded. No new batch, job, build retry or spending change was needed for the coverage check.
