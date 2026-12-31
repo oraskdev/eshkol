@@ -106,6 +106,24 @@ async function load(params: Props["params"]) {
   return { ...page, sheets, heading, scienceWithSpace };
 }
 
+const calendarCases: Record<string, { question: string; hint: string; solution: string }> = {
+  "7": {
+    question: "כמה דפים צריך ליומן חודשי של שנתיים?",
+    hint: "השנים הן 2 ו־3 במחזור. בשנה 2 יש 12 חודשים ובשנה 3 יש 13. דנה קנתה 24 דפים. האם יישאר דף לכריכה אחרי שתקצה דף לכל חודש?",
+    solution: "לחודשים עצמם צריך 25 דפים, וכריכה דורשת דף נוסף. כדי להשלים את היומן עם הכריכה חסרים לדנה שני דפים.",
+  },
+  "8": {
+    question: "האם שלוש שנים רצופות תמיד מכילות אותו מספר חודשים?",
+    hint: "בשנים 6 ו־8 יש 13 חודשים בכל שנה. בשנים 7 ו־9 יש 12 בכל שנה. השוו את השנים 6 עד 8 לשנים 7 עד 9 בלי לחשב שני סכומים מלאים.",
+    solution: "השנים 7 ו־8 משותפות לשתי הקבוצות. כשמחליפים את שנה 6 בשנה 9 מאבדים חודש אחד, ולכן המספר משתנה מ־38 ל־37.",
+  },
+  "9": {
+    question: "מה אפשר להסיק מ־62 חודשים בחמש שנים?",
+    hint: "בארכיון יש תיק לכל חודש בחמש שנים רצופות. בשנה פשוטה יש 12 חודשים ובמעוברת 13. כמה מהשנים מעוברות? האם הסכום קובע את שנת ההתחלה?",
+    solution: "בחמש שנים פשוטות היו 60 חודשים. שני החודשים העודפים מעידים על שתי שנים מעוברות. גם בשנים 2 עד 6 וגם בשנים 3 עד 7 המעוברות הן 3 ו־6, ולכן ההתחלה אינה נקבעת.",
+  },
+};
+
 const civicsCases: Record<string, { question: string; hint: string; solution: string }> = {
   "5": {
     question: "איך שומעים גם את מי שלא מדבר באספה?",
@@ -124,7 +142,9 @@ export async function generateMetadata({ params }: Props) {
   return publicMetadata(
     path,
     `${heading} להדפסה – חינם, עם פתרונות | KitaAlef`,
-    subject.slug === "civics"
+    subject.slug === "hebrew-calendar"
+      ? `${sheets.length} ${heading} עם פתרונות. ${calendarCases[grade.slug].question} מתרגלים ספירת חודשים, שנים מעוברות וחישובי מולד.`
+      : subject.slug === "civics"
       ? `${sheets.length} ${heading} עם פתרונות. ${civicsCases[grade.slug].question} מתרגלים קבלת החלטות במועצת התלמידים, פרטיות והשתתפות בבחירות.`
       : subject.slug === "space-science"
       ? `${sheets.length} ${heading} עם פתרונות. ${spaceChallenges[grade.slug].question} חוקרים את מופעי הירח ומשווים אורכי שנים בכוכבי הלכת.`
@@ -152,6 +172,7 @@ export async function generateMetadata({ params }: Props) {
 
 export default async function Page({ params }: Props) {
   const { grade, subject, path, sheets, heading, scienceWithSpace } = await load(params);
+  const calendar = subject.slug === "hebrew-calendar" && calendarCases[grade.slug];
   const civics = subject.slug === "civics" && civicsCases[grade.slug];
   const space = subject.slug === "space-science" && spaceChallenges[grade.slug];
   const study = subject.slug === "study-skills" && studyChallenges[grade.slug];
@@ -188,6 +209,14 @@ export default async function Page({ params }: Props) {
               כדי לבדוק אם רמז אחד מספיק לזיהוי כוכב לכת, השוו בין <Link href="/worksheets/orbit-labels-g46">לוחות השנה בתערוכה</Link>.
             </p>
             <Link href={gradePath(grade) + "/space-science"}>עוד דפי מדע וחלל {grade.name}</Link>
+          </section>
+        )}
+        {calendar && (
+          <section aria-labelledby="calendar-question">
+            <h2 id="calendar-question">{calendar.question}</h2>
+            <p>{calendar.hint}</p>
+            <details><summary>בדקו את החישוב</summary><p>{calendar.solution}</p></details>
+            <Link href="/learn/hebrew-cycle-windows">איך סופרים חודשים במעבר בין שני מחזורים?</Link>
           </section>
         )}
         {civics && (
