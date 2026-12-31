@@ -1,5 +1,7 @@
 # KitaAlef · Production, content and SEO acceptance
 
+[December 31 · Counting interns and opening weekly gaps by publisher, deployment pending](KitaAlef-INTERN-COUNT-2026-12-31.md) · [Checks](../content/completion/intern-count-dec31-pending.json)
+
 [December 31 · Reading depth profiles and weekly gaps by source, deployment pending](KitaAlef-SEABED-PROFILE-2026-12-31.md) · [Checks](../content/completion/seabed-profile-dec31-pending.json)
 
 [December 31 · Scale comparisons and translated activity links, deployment pending](KitaAlef-STRIP-SCALE-2026-12-31.md) · [Checks](../content/completion/strip-scale-dec31-pending.json)
