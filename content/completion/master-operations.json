@@ -1,6 +1,6 @@
 {
   "specification": "Master Completion, Growth Intelligence & Autonomous Operations, sections 1–26",
-  "verifiedAt": "2026-12-31T21:13:45+00:00",
+  "verifiedAt": "2026-12-31T22:09:45+00:00",
   "verifiedRelease": "60cf3eaf82fcbee2bd990ddb1fcf3e5da4eaeb69",
   "worksheetsAutomation": "Automation_e58f29f628588191a7618304ed85e1d5",
   "growthAutomation": "Automation_129a876ce01081918ed3114a92204970",
@@ -33,7 +33,8 @@
       "batchEnergyPendingEvidence": "content/completion/batch-energy-dec31-pending.json",
       "surveyBoundsPendingEvidence": "content/completion/survey-bounds-dec31-pending.json",
       "readingRatesPendingEvidence": "content/completion/reading-rates-dec31-pending.json",
-      "englishSelfChecksPendingEvidence": "content/completion/english-self-checks-dec31-pending.json"
+      "englishSelfChecksPendingEvidence": "content/completion/english-self-checks-dec31-pending.json",
+      "englishReadingPendingEvidence": "content/completion/english-reading-dec31-pending.json"
     },
     {
       "section": "2",
@@ -61,7 +62,8 @@
       "batchEnergyPendingEvidence": "content/completion/batch-energy-dec31-pending.json",
       "surveyBoundsPendingEvidence": "content/completion/survey-bounds-dec31-pending.json",
       "readingRatesPendingEvidence": "content/completion/reading-rates-dec31-pending.json",
-      "englishSelfChecksPendingEvidence": "content/completion/english-self-checks-dec31-pending.json"
+      "englishSelfChecksPendingEvidence": "content/completion/english-self-checks-dec31-pending.json",
+      "englishReadingPendingEvidence": "content/completion/english-reading-dec31-pending.json"
     },
     {
       "section": "3",
@@ -107,7 +109,8 @@
       "batchEnergyPendingEvidence": "content/completion/batch-energy-dec31-pending.json",
       "surveyBoundsPendingEvidence": "content/completion/survey-bounds-dec31-pending.json",
       "readingRatesPendingEvidence": "content/completion/reading-rates-dec31-pending.json",
-      "englishSelfChecksPendingEvidence": "content/completion/english-self-checks-dec31-pending.json"
+      "englishSelfChecksPendingEvidence": "content/completion/english-self-checks-dec31-pending.json",
+      "englishReadingPendingEvidence": "content/completion/english-reading-dec31-pending.json"
     },
     {
       "section": "4",
@@ -178,7 +181,8 @@
       "batchEnergyPendingEvidence": "content/completion/batch-energy-dec31-pending.json",
       "surveyBoundsPendingEvidence": "content/completion/survey-bounds-dec31-pending.json",
       "readingRatesPendingEvidence": "content/completion/reading-rates-dec31-pending.json",
-      "englishSelfChecksPendingEvidence": "content/completion/english-self-checks-dec31-pending.json"
+      "englishSelfChecksPendingEvidence": "content/completion/english-self-checks-dec31-pending.json",
+      "englishReadingPendingEvidence": "content/completion/english-reading-dec31-pending.json"
     },
     {
       "section": "7",
@@ -242,7 +246,8 @@
       "batchEnergyPendingEvidence": "content/completion/batch-energy-dec31-pending.json",
       "surveyBoundsPendingEvidence": "content/completion/survey-bounds-dec31-pending.json",
       "readingRatesPendingEvidence": "content/completion/reading-rates-dec31-pending.json",
-      "englishSelfChecksPendingEvidence": "content/completion/english-self-checks-dec31-pending.json"
+      "englishSelfChecksPendingEvidence": "content/completion/english-self-checks-dec31-pending.json",
+      "englishReadingPendingEvidence": "content/completion/english-reading-dec31-pending.json"
     },
     {
       "section": "10",
@@ -275,7 +280,8 @@
       "batchEnergyPendingEvidence": "content/completion/batch-energy-dec31-pending.json",
       "surveyBoundsPendingEvidence": "content/completion/survey-bounds-dec31-pending.json",
       "readingRatesPendingEvidence": "content/completion/reading-rates-dec31-pending.json",
-      "englishSelfChecksPendingEvidence": "content/completion/english-self-checks-dec31-pending.json"
+      "englishSelfChecksPendingEvidence": "content/completion/english-self-checks-dec31-pending.json",
+      "englishReadingPendingEvidence": "content/completion/english-reading-dec31-pending.json"
     },
     {
       "section": "11",
@@ -368,7 +374,8 @@
       "batchEnergyPendingEvidence": "content/completion/batch-energy-dec31-pending.json",
       "surveyBoundsPendingEvidence": "content/completion/survey-bounds-dec31-pending.json",
       "readingRatesPendingEvidence": "content/completion/reading-rates-dec31-pending.json",
-      "englishSelfChecksPendingEvidence": "content/completion/english-self-checks-dec31-pending.json"
+      "englishSelfChecksPendingEvidence": "content/completion/english-self-checks-dec31-pending.json",
+      "englishReadingPendingEvidence": "content/completion/english-reading-dec31-pending.json"
     },
     {
       "section": "16",
@@ -418,7 +425,8 @@
       "batchEnergyPendingEvidence": "content/completion/batch-energy-dec31-pending.json",
       "surveyBoundsPendingEvidence": "content/completion/survey-bounds-dec31-pending.json",
       "readingRatesPendingEvidence": "content/completion/reading-rates-dec31-pending.json",
-      "englishSelfChecksPendingEvidence": "content/completion/english-self-checks-dec31-pending.json"
+      "englishSelfChecksPendingEvidence": "content/completion/english-self-checks-dec31-pending.json",
+      "englishReadingPendingEvidence": "content/completion/english-reading-dec31-pending.json"
     },
     {
       "section": "18",
@@ -459,7 +467,8 @@
       "batchEnergyPendingEvidence": "content/completion/batch-energy-dec31-pending.json",
       "surveyBoundsPendingEvidence": "content/completion/survey-bounds-dec31-pending.json",
       "readingRatesPendingEvidence": "content/completion/reading-rates-dec31-pending.json",
-      "englishSelfChecksPendingEvidence": "content/completion/english-self-checks-dec31-pending.json"
+      "englishSelfChecksPendingEvidence": "content/completion/english-self-checks-dec31-pending.json",
+      "englishReadingPendingEvidence": "content/completion/english-reading-dec31-pending.json"
     },
     {
       "section": "19",
@@ -488,7 +497,8 @@
       "batchEnergyPendingEvidence": "content/completion/batch-energy-dec31-pending.json",
       "surveyBoundsPendingEvidence": "content/completion/survey-bounds-dec31-pending.json",
       "readingRatesPendingEvidence": "content/completion/reading-rates-dec31-pending.json",
-      "englishSelfChecksPendingEvidence": "content/completion/english-self-checks-dec31-pending.json"
+      "englishSelfChecksPendingEvidence": "content/completion/english-self-checks-dec31-pending.json",
+      "englishReadingPendingEvidence": "content/completion/english-reading-dec31-pending.json"
     },
     {
       "section": "20",
@@ -524,7 +534,8 @@
       "batchEnergyPendingEvidence": "content/completion/batch-energy-dec31-pending.json",
       "surveyBoundsPendingEvidence": "content/completion/survey-bounds-dec31-pending.json",
       "readingRatesPendingEvidence": "content/completion/reading-rates-dec31-pending.json",
-      "englishSelfChecksPendingEvidence": "content/completion/english-self-checks-dec31-pending.json"
+      "englishSelfChecksPendingEvidence": "content/completion/english-self-checks-dec31-pending.json",
+      "englishReadingPendingEvidence": "content/completion/english-reading-dec31-pending.json"
     },
     {
       "section": "21",
@@ -562,7 +573,8 @@
       "batchEnergyPendingEvidence": "content/completion/batch-energy-dec31-pending.json",
       "surveyBoundsPendingEvidence": "content/completion/survey-bounds-dec31-pending.json",
       "readingRatesPendingEvidence": "content/completion/reading-rates-dec31-pending.json",
-      "englishSelfChecksPendingEvidence": "content/completion/english-self-checks-dec31-pending.json"
+      "englishSelfChecksPendingEvidence": "content/completion/english-self-checks-dec31-pending.json",
+      "englishReadingPendingEvidence": "content/completion/english-reading-dec31-pending.json"
     },
     {
       "section": "22",
@@ -579,7 +591,8 @@
       "streamMeansEvidence": "content/completion/stream-means-dec31-live.json",
       "surveyBoundsPendingEvidence": "content/completion/survey-bounds-dec31-pending.json",
       "readingRatesPendingEvidence": "content/completion/reading-rates-dec31-pending.json",
-      "englishSelfChecksPendingEvidence": "content/completion/english-self-checks-dec31-pending.json"
+      "englishSelfChecksPendingEvidence": "content/completion/english-self-checks-dec31-pending.json",
+      "englishReadingPendingEvidence": "content/completion/english-reading-dec31-pending.json"
     },
     {
       "section": "23",
@@ -632,7 +645,8 @@
       "batchEnergyPendingEvidence": "content/completion/batch-energy-dec31-pending.json",
       "surveyBoundsPendingEvidence": "content/completion/survey-bounds-dec31-pending.json",
       "readingRatesPendingEvidence": "content/completion/reading-rates-dec31-pending.json",
-      "englishSelfChecksPendingEvidence": "content/completion/english-self-checks-dec31-pending.json"
+      "englishSelfChecksPendingEvidence": "content/completion/english-self-checks-dec31-pending.json",
+      "englishReadingPendingEvidence": "content/completion/english-reading-dec31-pending.json"
     },
     {
       "section": "25",
@@ -673,7 +687,8 @@
       "batchEnergyPendingEvidence": "content/completion/batch-energy-dec31-pending.json",
       "surveyBoundsPendingEvidence": "content/completion/survey-bounds-dec31-pending.json",
       "readingRatesPendingEvidence": "content/completion/reading-rates-dec31-pending.json",
-      "englishSelfChecksPendingEvidence": "content/completion/english-self-checks-dec31-pending.json"
+      "englishSelfChecksPendingEvidence": "content/completion/english-self-checks-dec31-pending.json",
+      "englishReadingPendingEvidence": "content/completion/english-reading-dec31-pending.json"
     },
     {
       "section": "26",
@@ -702,7 +717,8 @@
       "batchEnergyPendingEvidence": "content/completion/batch-energy-dec31-pending.json",
       "surveyBoundsPendingEvidence": "content/completion/survey-bounds-dec31-pending.json",
       "readingRatesPendingEvidence": "content/completion/reading-rates-dec31-pending.json",
-      "englishSelfChecksPendingEvidence": "content/completion/english-self-checks-dec31-pending.json"
+      "englishSelfChecksPendingEvidence": "content/completion/english-self-checks-dec31-pending.json",
+      "englishReadingPendingEvidence": "content/completion/english-reading-dec31-pending.json"
     },
     {
       "section": "27",
@@ -805,9 +821,9 @@
       "qualityVerification": "Public progress reported 112 healthy education feeds in the previous 48 hours on the unchanged production release.",
       "dependencies": "Verified educational resources",
       "status": "met",
-      "productionEvidence": "content/completion/english-self-checks-dec31-pending.json",
+      "productionEvidence": "content/completion/english-reading-dec31-pending.json",
       "nextAction": "Recheck the 48-hour education feed count on the existing worker. Keep failed or stale feeds outside the total.",
-      "lastCheckedAt": "2026-12-31T21:12:40.182Z"
+      "lastCheckedAt": "2026-12-31T22:08:28.107Z"
     },
     "publicPagesExcludingNews": {
       "target": 9600,
@@ -1696,7 +1712,8 @@
     "surveyBounds": "Render canceled the #828 build because the included pipeline minutes ran out. Verify #816, #817, #818, #819, #820, #821, #822, #823, #824, #825, #826, #827 and #828 after deployment. Keep the original queue and spending limits.",
     "worksheetCalendar": "Render canceled #829 after this billing period ran out of build minutes. No release credit. Keep the nine paths plus pending civics and growth URLs open.",
     "readingRates": "Render canceled the #830 build because the included pipeline minutes ran out. Verify #816, #817, #818, #819, #820, #821, #822, #823, #824, #825, #826, #827, #828, #829 and #830 after deployment. Keep the original queue and spending limits.",
-    "englishSelfChecks": "Render canceled #831 for lack of build minutes. Verify #816 through #831 together on production, covering 72 earlier paths and 8 English lessons. Preserve release queue, rollback and spend limits."
+    "englishSelfChecks": "Render canceled #831 for lack of build minutes. Verify #816 through #831 together on production, covering 72 earlier paths and 8 English lessons. Preserve release queue, rollback and spend limits.",
+    "englishReading": "Render canceled #832 for lack of build minutes. Verify #816 through #832 together on production, covering 80 earlier paths and 8 English lessons. Preserve release queue, rollback and spend limits."
   },
   "preschoolScienceVerification": {
     "verifiedAt": "2026-12-10T09:20:53.383155+00:00",
@@ -5688,5 +5705,62 @@
     "englishLessons": 109,
     "englishWithoutDetailedExplanationLive": 88,
     "additionalRevisionsToInspect": 8
+  },
+  "englishReadingPending": {
+    "checkedAt": "2026-12-31T22:09:45+00:00",
+    "report": "docs/KitaAlef-ENGLISH-READING-2026-12-31.md",
+    "evidence": "content/completion/english-reading-dec31-pending.json",
+    "release": "60cf3eaf82fcbee2bd990ddb1fcf3e5da4eaeb69",
+    "deployment": "dep-dcqu5n6k1f9s739g5ka0",
+    "pendingPaths": [
+      "/learn/english-workshop-lost",
+      "/learn/english-workshop-people",
+      "/learn/english-workshop-place",
+      "/learn/english-workshop-contrast",
+      "/learn/english-workshop-choice",
+      "/learn/english-workshop-missing",
+      "/learn/english-workshop-time",
+      "/learn/english-workshop-evidence"
+    ],
+    "pendingRevision": "2026-12-31T21:50:28.479Z",
+    "inspectionPending": 2604,
+    "additionalUnresolved": 253,
+    "commit": "f4a7639b98d04d83becfe2dc45e63f757a0b1052",
+    "status": "Merged. Render pipeline minutes exhausted. Verify all eight revisions after deployment.",
+    "dailyCounts": {
+      "he": 10,
+      "en": 10,
+      "ar": 10,
+      "ru": 10
+    },
+    "englishLessons": 109,
+    "englishWithoutDetailedExplanationLive": 88,
+    "revisionsAlreadyInInspectionList": 8,
+    "day": "2026-12-31",
+    "newDay": {
+      "day": "2027-01-01",
+      "checked": "2026-12-31T22:08:30.220326+00:00",
+      "zone": "Asia/Jerusalem",
+      "rssAndSitemaps": {
+        "he": 0,
+        "en": 0,
+        "ar": 0,
+        "ru": 0
+      },
+      "missing": {
+        "he": [],
+        "en": [],
+        "ar": [],
+        "ru": []
+      },
+      "slugs": [],
+      "matched": true
+    },
+    "januaryShortfall": {
+      "he": 10,
+      "en": 10,
+      "ar": 10,
+      "ru": 10
+    }
   }
 }
