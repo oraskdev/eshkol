@@ -32630,5 +32630,371 @@
     },
     "answerCheck": "Two feasible schedules by exhaustive enumeration. Verified eight tasks against reasons, poll arithmetic, privacy constraints and the unique accessible shelf placement. Cases are fictional.",
     "next": "Reconcile the live SHA and pending PRs after pipeline minutes renew. Verify a normal build including #816. Check all seven paths, age and level filters, print assets, access boundaries, discovery, sitemap dates and individual provider evidence before credit. No extra retries, spend or second worker."
+  },
+  "civicsRecheck": {
+    "checkedAt": "2026-12-31T07:17:46+00:00",
+    "release": "60cf3eaf82fcbee2bd990ddb1fcf3e5da4eaeb69",
+    "base": "dbd7b579873367b781a5863889274396981f86ba",
+    "providerCheck": {
+      "release": [
+        "dep-dcqu5n6k1f9s739g5ka0",
+        "live",
+        "60cf3eaf82fcbee2bd990ddb1fcf3e5da4eaeb69",
+        "2026-12-31T05:20:51.11168Z"
+      ],
+      "failed": [
+        "dep-dcqvi7lbedkc7388c9cg",
+        "build_failed",
+        "fbd95504eeb48b07df27cbc9143c19a3e1ce07df",
+        "2026-12-31T06:41:37.310602Z"
+      ],
+      "failure": [
+        "2026-12-31T06:41:35.571155992Z",
+        "==> Build canceled: your workspace has run out of build pipeline minutes for the current billing period."
+      ],
+      "sitemap": [
+        "2026-12-30T12:30:45.577677195Z",
+        "Search Console sitemap resubmit submitted 9 sitemap(s)"
+      ],
+      "inspection": [
+        "2026-12-31T03:19:24.108148822Z",
+        "SEO coverage done 1 inspected 1 IndexNow 7262/13278 indexed"
+      ],
+      "crawl": [
+        "2026-12-31T05:55:32.540981158Z",
+        "KitaAlef verified release canonicals 60cf3eaf82fcbee2bd990ddb1fcf3e5da4eaeb69 13278"
+      ],
+      "submit": [
+        "2026-12-31T05:55:35.4480188Z",
+        "IndexNow submitted {\"urls\":8,\"known\":13294}"
+      ],
+      "grades": [
+        "2026-12-31T03:56:34.495427876Z",
+        "IndexNow grade collections {\"commit\":\"fc6b18ce2e3f8a636788fc44d9d35abe563a713b\",\"status\":200,\"received\":\"2026-12-31T03:56:34.493Z\",\"revisions\":[{\"path\":\"/worksheets/grades/4\",\"date\":\"2026-12-31T02:49:55.715Z\"},{\"path\":\"/worksheets/grades/4/science\",\"date\":\"2026-12-31T02:49:55.715Z\"},{\"path\":\"/worksheets/grades/4/space-science\",\"date\":\"2026-12-31T02:49:55.715Z\"},{\"path\":\"/worksheets/grades/5\",\"date\":\"2026-12-31T02:49:55.715Z\"},{\"path\":\"/worksheets/grades/5/science\",\"date\":\"2026-12-31T02:49:55.715Z\"},{\"path\":\"/worksheets/grades/5/space-science\",\"date\":\"2026-12-31T02:49:55.715Z\"},{\"path\":\"/worksheets/grades/6\",\"date\":\"2026-12-31T02:49:55.715Z\"},{\"path\":\"/worksheets/grades/6/science\",\"date\":\"2026-12-31T02:49:55.715Z\"},{\"path\":\"/worksheets/grades/6/space-science\",\"date\":\"2026-12-31T02:49:55.715Z\"}]}"
+      ]
+    },
+    "observed": {
+      "checkedAt": "2026-12-31T07:15:34.412181+00:00",
+      "release": "60cf3eaf82fcbee2bd990ddb1fcf3e5da4eaeb69",
+      "records": [
+        {
+          "path": "/worksheets/yard-committee-g56",
+          "http": 404,
+          "liveLastmod": null
+        },
+        {
+          "path": "/worksheets/private-notes-g56",
+          "http": 404,
+          "liveLastmod": null
+        },
+        {
+          "path": "/learn/students-have-a-say",
+          "http": 404,
+          "liveLastmod": null
+        },
+        {
+          "path": "/worksheets/grades/5/civics",
+          "http": 404,
+          "liveLastmod": null
+        },
+        {
+          "path": "/worksheets/grades/6/civics",
+          "http": 404,
+          "liveLastmod": null
+        },
+        {
+          "path": "/worksheets/grades/5",
+          "http": 200,
+          "liveLastmod": "2026-12-31T02:49:55.715Z"
+        },
+        {
+          "path": "/worksheets/grades/6",
+          "http": 200,
+          "liveLastmod": "2026-12-31T02:49:55.715Z"
+        }
+      ]
+    },
+    "recount": {
+      "api": {
+        "eligibleUrls": 7109,
+        "memberships": 26226,
+        "cells": 2520,
+        "passed": 2520,
+        "unions": 630,
+        "unionPassed": 630,
+        "minimum": 10,
+        "minUnion": 10,
+        "gaps": []
+      },
+      "exact": {
+        "eligibleUrls": 7068,
+        "memberships": 25998,
+        "cells": 2520,
+        "passed": 2520,
+        "unions": 630,
+        "unionPassed": 630,
+        "minimum": 10,
+        "minUnion": 10,
+        "gaps": []
+      },
+      "staticUniqueTasks": {
+        "eligibleUrls": 6568,
+        "memberships": 23987,
+        "cells": 2520,
+        "passed": 2520,
+        "unions": 630,
+        "unionPassed": 630,
+        "minimum": 10,
+        "minUnion": 10,
+        "gaps": []
+      },
+      "tasks": 25965,
+      "graded": 6108,
+      "review": 2141
+    },
+    "repeatedChecks": "Recomputed grade, subject, difficulty and union counts, task and lesson checks, live language filters, 15 maps and the prior planetary batch on the live source tree. Identical coverage input hashes, matching sets, metadata and provider receipts. The 119 minimum filters were verified in the previous run.",
+    "civics": [
+      {
+        "path": "/worksheets/class-secret-ballot-count-g3",
+        "lastmod": "2026-12-23",
+        "lesson": "/learn/knesset-voting-and-candidacy-age",
+        "lang": "he",
+        "previewSha256": "7804429733008990e951a8f314edbc8ac7273818c7c0267a9f6c35c5a3492e39",
+        "qr": "https://kitaalef.com/worksheets/class-secret-ballot-count-g3"
+      },
+      {
+        "path": "/worksheets/resident-or-citizen-fix-mistakes-g3",
+        "lastmod": "2026-12-23",
+        "lesson": "/learn/knesset-voting-and-candidacy-age",
+        "lang": "he",
+        "previewSha256": "af7d60c55d12b14f1b591f7189f90b02113877daeda2c8df79eba70c17119e97",
+        "qr": "https://kitaalef.com/worksheets/resident-or-citizen-fix-mistakes-g3"
+      },
+      {
+        "path": "/worksheets/resign-before-running-for-knesset-g3",
+        "lastmod": "2026-12-23",
+        "lesson": "/learn/knesset-voting-and-candidacy-age",
+        "lang": "he",
+        "previewSha256": "9dc3ed50ecc4ec6b51483a5de05e8b2d09621d8e94be4be20ff6ed4083a9b221",
+        "qr": "https://kitaalef.com/worksheets/resign-before-running-for-knesset-g3"
+      },
+      {
+        "path": "/worksheets/school-ages-na1",
+        "lastmod": "2026-12-06",
+        "lesson": "/learn/ar-compulsory-education-right-duty",
+        "lang": "ar",
+        "previewSha256": "820fa5cadba2cbdd9ad85020af4e2e89b02230ff0cf47440d3da3ac851be7e48",
+        "qr": "https://kitaalef.com/worksheets/school-ages-na1"
+      },
+      {
+        "path": "/worksheets/school-duty-na1",
+        "lastmod": "2026-12-06",
+        "lesson": "/learn/ar-compulsory-education-right-duty",
+        "lang": "ar",
+        "previewSha256": "9719dfe24048533dba457589c25077f0a7118c89ddb4af4bccaf8610cf4ab2a3",
+        "qr": "https://kitaalef.com/worksheets/school-duty-na1"
+      },
+      {
+        "path": "/worksheets/voting-age-by-birth-date-g3",
+        "lastmod": "2026-12-23",
+        "lesson": "/learn/knesset-voting-and-candidacy-age",
+        "lang": "he",
+        "previewSha256": "0352811593a448cfba7c6a779778d92d15da5f29a05f23bb8bbfe9b4c81ca187",
+        "qr": "https://kitaalef.com/worksheets/voting-age-by-birth-date-g3"
+      },
+      {
+        "path": "/worksheets/voting-age-fact-or-opinion-g3",
+        "lastmod": "2026-12-23",
+        "lesson": "/learn/knesset-voting-and-candidacy-age",
+        "lang": "he",
+        "previewSha256": "a937cdbfdc148b816ec1116d7ec9b2b7688a34b546ee7b44ef9e232e0713f29e",
+        "qr": "https://kitaalef.com/worksheets/voting-age-fact-or-opinion-g3"
+      },
+      {
+        "path": "/worksheets/voting-age-family-election-day-x2",
+        "lastmod": "2026-12-06",
+        "lesson": "/learn/knesset-voting-and-candidacy-age",
+        "lang": "he",
+        "previewSha256": "48d97b71e90995b3bc3a7d5292246ea9ce5547785728227f577b95815e866f90",
+        "qr": "https://kitaalef.com/worksheets/voting-age-family-election-day-x2"
+      },
+      {
+        "path": "/worksheets/voting-age-sorting-cards-x2",
+        "lastmod": "2026-12-06",
+        "lesson": "/learn/knesset-voting-and-candidacy-age",
+        "lang": "he",
+        "previewSha256": "0e0ed2481b0b5fba72dc667439f92bcedc59c5d9faf3279e3c70d5e822215c9d",
+        "qr": "https://kitaalef.com/worksheets/voting-age-sorting-cards-x2"
+      },
+      {
+        "path": "/worksheets/voting-age-who-am-i-t6",
+        "lastmod": "2026-12-06",
+        "lesson": "/learn/knesset-voting-and-candidacy-age",
+        "lang": "he",
+        "previewSha256": "69bc4c87584581ddb5463521a48adbd5f9d9ce9b26168ad000f6b2dd437d1498",
+        "qr": "https://kitaalef.com/worksheets/voting-age-who-am-i-t6"
+      }
+    ],
+    "filters": [
+      [
+        "ה",
+        "אזרחות",
+        "",
+        10,
+        1,
+        "ce67fbbd7799f139484e9558e09b656b06763b8d5c4ed3b1f9790ca7819b6bad"
+      ],
+      [
+        "ה",
+        "אזרחות",
+        "בסיס",
+        10,
+        1,
+        "ce67fbbd7799f139484e9558e09b656b06763b8d5c4ed3b1f9790ca7819b6bad"
+      ],
+      [
+        "ה",
+        "אזרחות",
+        "ביניים",
+        10,
+        1,
+        "ce67fbbd7799f139484e9558e09b656b06763b8d5c4ed3b1f9790ca7819b6bad"
+      ],
+      [
+        "ה",
+        "אזרחות",
+        "יישום",
+        10,
+        1,
+        "ce67fbbd7799f139484e9558e09b656b06763b8d5c4ed3b1f9790ca7819b6bad"
+      ],
+      [
+        "ה",
+        "אזרחות",
+        "העמקה",
+        10,
+        1,
+        "ce67fbbd7799f139484e9558e09b656b06763b8d5c4ed3b1f9790ca7819b6bad"
+      ],
+      [
+        "ו",
+        "אזרחות",
+        "",
+        10,
+        1,
+        "ce67fbbd7799f139484e9558e09b656b06763b8d5c4ed3b1f9790ca7819b6bad"
+      ],
+      [
+        "ו",
+        "אזרחות",
+        "בסיס",
+        10,
+        1,
+        "ce67fbbd7799f139484e9558e09b656b06763b8d5c4ed3b1f9790ca7819b6bad"
+      ],
+      [
+        "ו",
+        "אזרחות",
+        "ביניים",
+        10,
+        1,
+        "ce67fbbd7799f139484e9558e09b656b06763b8d5c4ed3b1f9790ca7819b6bad"
+      ],
+      [
+        "ו",
+        "אזרחות",
+        "יישום",
+        10,
+        1,
+        "ce67fbbd7799f139484e9558e09b656b06763b8d5c4ed3b1f9790ca7819b6bad"
+      ],
+      [
+        "ו",
+        "אזרחות",
+        "העמקה",
+        10,
+        1,
+        "ce67fbbd7799f139484e9558e09b656b06763b8d5c4ed3b1f9790ca7819b6bad"
+      ]
+    ],
+    "previewCheck": "All ten civics previews matched the verified WebP hashes and decoded to their own canonical paths. Checked language, educational level, lesson links, four stage anchors and indexability.",
+    "browser": {
+      "url": "https://kitaalef.com/worksheets/class-secret-ballot-count-g3",
+      "results": [
+        {
+          "width": 320,
+          "card": true,
+          "detail": true,
+          "focus": true,
+          "gate": true,
+          "violations": [],
+          "review": [
+            "color-contrast"
+          ]
+        },
+        {
+          "width": 390,
+          "card": true,
+          "detail": true,
+          "focus": true,
+          "gate": true,
+          "violations": [],
+          "review": [
+            "color-contrast"
+          ]
+        },
+        {
+          "width": 430,
+          "card": true,
+          "detail": true,
+          "focus": true,
+          "gate": true,
+          "violations": [],
+          "review": [
+            "color-contrast"
+          ]
+        },
+        {
+          "width": 768,
+          "card": true,
+          "detail": true,
+          "focus": true,
+          "gate": true,
+          "violations": [],
+          "review": [
+            "color-contrast"
+          ]
+        },
+        {
+          "width": 1440,
+          "card": true,
+          "detail": true,
+          "focus": true,
+          "gate": true,
+          "violations": [],
+          "review": [
+            "color-contrast"
+          ]
+        }
+      ]
+    },
+    "pwa": {
+      "width": 500,
+      "standalone": true,
+      "url": "https://kitaalef.com/worksheets/class-secret-ballot-count-g3#stage-1",
+      "dialog": true
+    },
+    "contrast": {
+      "check": "Computed foreground and first opaque background. With an 8% image over white, use a black image for the lower bound.",
+      "reviewed": 18,
+      "ratios": {
+        "5.46": 2,
+        "7.36": 4,
+        "12.39": 12
+      },
+      "minimum": 5.46
+    },
+    "discovery": "Public inventory {\n  '/learn': 2132,\n  '/worksheets': 7121,\n  '/magazine': 2260,\n  '/coloring': 400,\n  '/games': 60\n} Homepage [\n  '2,132שיעורים מוסברים',\n  '7,121דפי עבודה עם תשובות',\n  '2,260מדריכים במגזין',\n  '400דפי צביעה',\n  '60משחקי למידה'\n]\nChecked 15 sitemaps and 12 requested pages. Indexing unverified.",
+    "signedReview": "Reopened the two isolated civics originals, compared SHA256 with prior signed responses and checked QR codes on all four pages and both first-page previews. No authenticated production download. The live worksheets have eight distinct Hebrew tasks per level and two in Arabic. The two held Hebrew papers are excluded."
   }
 }

@@ -2,6 +2,14 @@
 
 **Publication blocked.** [PR #816](https://github.com/oraskdev/eshkol/pull/816) merged normally into `claude/affectionate-wozniak-jp5i6d` and `kitaalef-v2-handoff` at 06:41 UTC. Render canceled build `dep-dcqvi7lbedkc7388c9cg` for `fbd95504eeb48b07df27cbc9143c19a3e1ce07df` at 06:41:35 UTC because the workspace had exhausted this billing period’s build pipeline minutes. No extra deploy, subscription, cap change or worker was requested. No new civics material is credited to production.
 
+## Civics recheck at 07:17 UTC
+
+The release, both branch tips and the build failure were unchanged at the start of this check. The coverage response, worksheet sitemap and lesson sitemap matched the recorded hashes. Rebuilding the URL sets confirmed all 2,520 difficulty groups and all 630 unions. The 50 language review filters matched live HTML. The five unpublished paths still returned 404. Both grade hubs retained their earlier versions.
+
+Grades 5 and 6 share ten live civics papers per level, eight in Hebrew and two in Arabic. Each paper had four task anchors, a matching lesson link and a self-canonical page. All ten watermarked previews matched the verified image hashes and decoded to their own worksheet URLs.
+
+The [secret ballot worksheet](https://kitaalef.com/worksheets/class-secret-ballot-count-g3) passed keyboard, retry, preview and sign-in checks at 320, 390, 430, 768 and 1440 pixels. The installed app opened the selected stage and required sign-in to save. Contrast review at both endpoint widths found a minimum ratio of 5.46 to 1. The signed civics files were rechecked from the isolated build. The production deployment and its search receipts remain pending.
+
 ## Current production
 
 Render deployment `dep-dcqu5n6k1f9s739g5ka0` and the public progress endpoint identified `60cf3eaf82fcbee2bd990ddb1fcf3e5da4eaeb69`. The only intervening changes before #816 were the stream activity verification records at `bede841c`. The [live API](https://kitaalef.com/api/learning/worksheet-coverage) and [worksheet sitemap](https://kitaalef.com/sitemaps/worksheets.xml) agreed on 7,121 standalone worksheet URLs. Under the API’s age-matched-source-v1 policy, 7,109 contribute to eligible combinations. Excluding generic preschool labels leaves 7,068 and the same passing totals.
