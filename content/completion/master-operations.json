@@ -1,6 +1,6 @@
 {
   "specification": "Master Completion, Growth Intelligence & Autonomous Operations, sections 1–26",
-  "verifiedAt": "2026-12-31T09:09:28+00:00",
+  "verifiedAt": "2026-12-31T10:16:50+00:00",
   "verifiedRelease": "60cf3eaf82fcbee2bd990ddb1fcf3e5da4eaeb69",
   "worksheetsAutomation": "Automation_e58f29f628588191a7618304ed85e1d5",
   "growthAutomation": "Automation_129a876ce01081918ed3114a92204970",
@@ -21,7 +21,8 @@
       "grantLabEvidence": "content/completion/grant-lab-dec27-live.json",
       "civicsPendingEvidence": "content/completion/worksheet-civics-dec31-pending.json",
       "degreeSharePendingEvidence": "content/completion/degree-share-dec31-pending.json",
-      "seedStoryPendingEvidence": "content/completion/seed-story-dec31-pending.json"
+      "seedStoryPendingEvidence": "content/completion/seed-story-dec31-pending.json",
+      "lightEnergyPendingEvidence": "content/completion/light-energy-dec31-pending.json"
     },
     {
       "section": "2",
@@ -37,7 +38,8 @@
       "lastCheckedAt": "2026-12-21T23:42:16.800863+00:00",
       "streamMeansEvidence": "content/completion/stream-means-dec31-live.json",
       "degreeSharePendingEvidence": "content/completion/degree-share-dec31-pending.json",
-      "seedStoryPendingEvidence": "content/completion/seed-story-dec31-pending.json"
+      "seedStoryPendingEvidence": "content/completion/seed-story-dec31-pending.json",
+      "lightEnergyPendingEvidence": "content/completion/light-energy-dec31-pending.json"
     },
     {
       "section": "3",
@@ -71,7 +73,8 @@
       "googleAccountAccessEvidence": "content/completion/ga4-days-geometry-live.json",
       "grantLabEvidence": "content/completion/grant-lab-dec27-live.json",
       "degreeSharePendingEvidence": "content/completion/degree-share-dec31-pending.json",
-      "seedStoryPendingEvidence": "content/completion/seed-story-dec31-pending.json"
+      "seedStoryPendingEvidence": "content/completion/seed-story-dec31-pending.json",
+      "lightEnergyPendingEvidence": "content/completion/light-energy-dec31-pending.json"
     },
     {
       "section": "4",
@@ -130,7 +133,8 @@
       "inspectionSectionChecks": "The saved inspection snapshot now records state counts by section. The dashboard validates both margins before showing issue-specific steps. Verified in isolation with browser and database tests. Await scheduled provider data and a production national-admin comparison.",
       "streamMeansEvidence": "content/completion/stream-means-dec31-live.json",
       "degreeSharePendingEvidence": "content/completion/degree-share-dec31-pending.json",
-      "seedStoryPendingEvidence": "content/completion/seed-story-dec31-pending.json"
+      "seedStoryPendingEvidence": "content/completion/seed-story-dec31-pending.json",
+      "lightEnergyPendingEvidence": "content/completion/light-energy-dec31-pending.json"
     },
     {
       "section": "7",
@@ -294,7 +298,8 @@
       "newsWindowChecks": "Matched held records to current topics and tested hidden, empty and all-held states in isolated tests. Production guest restrictions passed. Live signed-in provider comparison remains unconfirmed.",
       "grantLabEvidence": "content/completion/grant-lab-dec27-live.json",
       "degreeSharePendingEvidence": "content/completion/degree-share-dec31-pending.json",
-      "seedStoryPendingEvidence": "content/completion/seed-story-dec31-pending.json"
+      "seedStoryPendingEvidence": "content/completion/seed-story-dec31-pending.json",
+      "lightEnergyPendingEvidence": "content/completion/light-energy-dec31-pending.json"
     },
     {
       "section": "16",
@@ -332,7 +337,8 @@
       "grantLabEvidence": "content/completion/grant-lab-dec27-live.json",
       "civicsPendingEvidence": "content/completion/worksheet-civics-dec31-pending.json",
       "degreeSharePendingEvidence": "content/completion/degree-share-dec31-pending.json",
-      "seedStoryPendingEvidence": "content/completion/seed-story-dec31-pending.json"
+      "seedStoryPendingEvidence": "content/completion/seed-story-dec31-pending.json",
+      "lightEnergyPendingEvidence": "content/completion/light-energy-dec31-pending.json"
     },
     {
       "section": "18",
@@ -361,7 +367,8 @@
       "grantLabEvidence": "content/completion/grant-lab-dec27-live.json",
       "civicsPendingEvidence": "content/completion/worksheet-civics-dec31-pending.json",
       "degreeSharePendingEvidence": "content/completion/degree-share-dec31-pending.json",
-      "seedStoryPendingEvidence": "content/completion/seed-story-dec31-pending.json"
+      "seedStoryPendingEvidence": "content/completion/seed-story-dec31-pending.json",
+      "lightEnergyPendingEvidence": "content/completion/light-energy-dec31-pending.json"
     },
     {
       "section": "19",
@@ -378,7 +385,8 @@
       "calendarRangeEvidence": "content/completion/calendar-ranges-live.json",
       "calendarRangeVerification": "Private role tests verified ordered review links for ended schedules. New public date windows, calendar sitemap and print verified live. Live national session still unverified.",
       "degreeSharePendingEvidence": "content/completion/degree-share-dec31-pending.json",
-      "seedStoryPendingEvidence": "content/completion/seed-story-dec31-pending.json"
+      "seedStoryPendingEvidence": "content/completion/seed-story-dec31-pending.json",
+      "lightEnergyPendingEvidence": "content/completion/light-energy-dec31-pending.json"
     },
     {
       "section": "20",
@@ -402,7 +410,8 @@
       "geometryPracticeChecks": "Checked signed lesson prints, guest gates, offline fallback, reconnection and exercise controls at five widths. National and classroom roles used local fixtures.",
       "civicsPendingEvidence": "content/completion/worksheet-civics-dec31-pending.json",
       "degreeSharePendingEvidence": "content/completion/degree-share-dec31-pending.json",
-      "seedStoryPendingEvidence": "content/completion/seed-story-dec31-pending.json"
+      "seedStoryPendingEvidence": "content/completion/seed-story-dec31-pending.json",
+      "lightEnergyPendingEvidence": "content/completion/light-energy-dec31-pending.json"
     },
     {
       "section": "21",
@@ -428,7 +437,8 @@
       "newsWindowChecks": "Matched held records to current topics and tested hidden, empty and all-held states in isolated tests. Production guest restrictions passed. Live signed-in provider comparison remains unconfirmed.",
       "streamMeansEvidence": "content/completion/stream-means-dec31-live.json",
       "degreeSharePendingEvidence": "content/completion/degree-share-dec31-pending.json",
-      "seedStoryPendingEvidence": "content/completion/seed-story-dec31-pending.json"
+      "seedStoryPendingEvidence": "content/completion/seed-story-dec31-pending.json",
+      "lightEnergyPendingEvidence": "content/completion/light-energy-dec31-pending.json"
     },
     {
       "section": "22",
@@ -483,7 +493,8 @@
         "scope": "Six production guest denials. Isolated owner and cross-account download tests. No production account used."
       },
       "degreeSharePendingEvidence": "content/completion/degree-share-dec31-pending.json",
-      "seedStoryPendingEvidence": "content/completion/seed-story-dec31-pending.json"
+      "seedStoryPendingEvidence": "content/completion/seed-story-dec31-pending.json",
+      "lightEnergyPendingEvidence": "content/completion/light-energy-dec31-pending.json"
     },
     {
       "section": "25",
@@ -512,7 +523,8 @@
       },
       "civicsPendingEvidence": "content/completion/worksheet-civics-dec31-pending.json",
       "degreeSharePendingEvidence": "content/completion/degree-share-dec31-pending.json",
-      "seedStoryPendingEvidence": "content/completion/seed-story-dec31-pending.json"
+      "seedStoryPendingEvidence": "content/completion/seed-story-dec31-pending.json",
+      "lightEnergyPendingEvidence": "content/completion/light-energy-dec31-pending.json"
     },
     {
       "section": "26",
@@ -529,7 +541,8 @@
       "streamMeansEvidence": "content/completion/stream-means-dec31-live.json",
       "civicsPendingEvidence": "content/completion/worksheet-civics-dec31-pending.json",
       "degreeSharePendingEvidence": "content/completion/degree-share-dec31-pending.json",
-      "seedStoryPendingEvidence": "content/completion/seed-story-dec31-pending.json"
+      "seedStoryPendingEvidence": "content/completion/seed-story-dec31-pending.json",
+      "lightEnergyPendingEvidence": "content/completion/light-energy-dec31-pending.json"
     },
     {
       "section": "27",
@@ -1510,7 +1523,8 @@
     "deploy_downtime": "Accepted by owner 2026-12-08: not an issue once building stops.",
     "worksheetCivics": "Render canceled the #816 build on December 31 because this period’s pipeline minutes ran out. Keep the five new URLs and two grade updates pending. No cap or plan change.",
     "degreeShare": "Render canceled the #817 build because the included pipeline minutes ran out. Verify both #816 and #817 after deployment. Keep the original queue and spending limits.",
-    "seedStory": "Render canceled the #818 build because the included pipeline minutes ran out. Verify #816, #817 and #818 after deployment. Keep the original queue and spending limits."
+    "seedStory": "Render canceled the #818 build because the included pipeline minutes ran out. Verify #816, #817 and #818 after deployment. Keep the original queue and spending limits.",
+    "lightEnergy": "Render canceled the #819 build because the included pipeline minutes ran out. Verify #816, #817, #818 and #819 after deployment. Keep the original queue and spending limits."
   },
   "preschoolScienceVerification": {
     "verifiedAt": "2026-12-10T09:20:53.383155+00:00",
@@ -5080,6 +5094,36 @@
     "inspectionPending": 2604,
     "additionalUnresolved": 253,
     "commit": "ca10fdce1d6e4a09226a00133823071d3f5c506e",
+    "status": "Merged, Render pipeline minutes exhausted. No live credit.",
+    "dailyCounts": {
+      "he": 10,
+      "en": 10,
+      "ar": 10,
+      "ru": 10
+    },
+    "storiesWithLinkedActivity": 30,
+    "storiesWithoutLinkedActivity": 93
+  },
+  "lightEnergyPending": {
+    "checkedAt": "2026-12-31T10:16:50+00:00",
+    "report": "docs/KitaAlef-LIGHT-ENERGY-2026-12-31.md",
+    "evidence": "content/completion/light-energy-dec31-pending.json",
+    "release": "60cf3eaf82fcbee2bd990ddb1fcf3e5da4eaeb69",
+    "deployment": "dep-dcqu5n6k1f9s739g5ka0",
+    "pendingPaths": [
+      "/news",
+      "/news/washu-light-patterns",
+      "/en/news",
+      "/en/news/washu-light-patterns",
+      "/ar/news",
+      "/ar/news/washu-light-patterns",
+      "/ru/news",
+      "/ru/news/washu-light-patterns"
+    ],
+    "pendingRevision": "2026-12-31T09:47:39.342Z",
+    "inspectionPending": 2604,
+    "additionalUnresolved": 253,
+    "commit": "11c7515c704698a8a2695b91f383b260d3e318f7",
     "status": "Merged, Render pipeline minutes exhausted. No live credit.",
     "dailyCounts": {
       "he": 10,
