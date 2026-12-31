@@ -40,11 +40,11 @@ it("orders publisher deadlines, counts urgent originals once and omits held, unm
     const story = paper(slug,hours);
     return {...story, evidence: [{url:story.url}]};
   };
-  const first = verified("hawaii-research-list",48);
+  const first = verified("hilo-hawaiian-word",48);
   const second = verified("utah-two-guitars",42);
   const data = recentEditions(now,[
     verified("utah-sardinia-recipes",41),second,verified("meiji-cultural-return",44),first,
-    verified("utah-stream-cities",47),verified("maui-preschool-books",47),
+    verified("utah-stream-cities",47),verified("maui-preschool-books",47),verified("hawaii-research-list",48),
     {...verified("utah-ski-steering",47),sections:[]},
     paper("utah-sardinia-recipes",48),
   ]);
