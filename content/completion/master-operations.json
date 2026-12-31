@@ -1,6 +1,6 @@
 {
   "specification": "Master Completion, Growth Intelligence & Autonomous Operations, sections 1–26",
-  "verifiedAt": "2026-12-31T14:17:18+00:00",
+  "verifiedAt": "2026-12-31T15:12:09+00:00",
   "verifiedRelease": "60cf3eaf82fcbee2bd990ddb1fcf3e5da4eaeb69",
   "worksheetsAutomation": "Automation_e58f29f628588191a7618304ed85e1d5",
   "growthAutomation": "Automation_129a876ce01081918ed3114a92204970",
@@ -26,7 +26,8 @@
       "mapLayersPendingEvidence": "content/completion/map-layers-dec31-pending.json",
       "recipeScalePendingEvidence": "content/completion/recipe-scale-dec31-pending.json",
       "waitRangesPendingEvidence": "content/completion/wait-ranges-dec31-pending.json",
-      "monitorDaysPendingEvidence": "content/completion/monitor-days-dec31-pending.json"
+      "monitorDaysPendingEvidence": "content/completion/monitor-days-dec31-pending.json",
+      "stripScalePendingEvidence": "content/completion/strip-scale-dec31-pending.json"
     },
     {
       "section": "2",
@@ -47,7 +48,8 @@
       "mapLayersPendingEvidence": "content/completion/map-layers-dec31-pending.json",
       "recipeScalePendingEvidence": "content/completion/recipe-scale-dec31-pending.json",
       "waitRangesPendingEvidence": "content/completion/wait-ranges-dec31-pending.json",
-      "monitorDaysPendingEvidence": "content/completion/monitor-days-dec31-pending.json"
+      "monitorDaysPendingEvidence": "content/completion/monitor-days-dec31-pending.json",
+      "stripScalePendingEvidence": "content/completion/strip-scale-dec31-pending.json"
     },
     {
       "section": "3",
@@ -86,7 +88,8 @@
       "mapLayersPendingEvidence": "content/completion/map-layers-dec31-pending.json",
       "recipeScalePendingEvidence": "content/completion/recipe-scale-dec31-pending.json",
       "waitRangesPendingEvidence": "content/completion/wait-ranges-dec31-pending.json",
-      "monitorDaysPendingEvidence": "content/completion/monitor-days-dec31-pending.json"
+      "monitorDaysPendingEvidence": "content/completion/monitor-days-dec31-pending.json",
+      "stripScalePendingEvidence": "content/completion/strip-scale-dec31-pending.json"
     },
     {
       "section": "4",
@@ -150,7 +153,8 @@
       "mapLayersPendingEvidence": "content/completion/map-layers-dec31-pending.json",
       "recipeScalePendingEvidence": "content/completion/recipe-scale-dec31-pending.json",
       "waitRangesPendingEvidence": "content/completion/wait-ranges-dec31-pending.json",
-      "monitorDaysPendingEvidence": "content/completion/monitor-days-dec31-pending.json"
+      "monitorDaysPendingEvidence": "content/completion/monitor-days-dec31-pending.json",
+      "stripScalePendingEvidence": "content/completion/strip-scale-dec31-pending.json"
     },
     {
       "section": "7",
@@ -207,7 +211,8 @@
       "sortingLinksEvidence": "content/completion/sorting-links-live.json",
       "practiceBankEvidence": "content/completion/practice-bank-live.json",
       "inventoryEvidence": "content/completion/weighted-practice-dec20-live.json",
-      "streamMeansEvidence": "content/completion/stream-means-dec31-live.json"
+      "streamMeansEvidence": "content/completion/stream-means-dec31-live.json",
+      "stripScalePendingEvidence": "content/completion/strip-scale-dec31-pending.json"
     },
     {
       "section": "10",
@@ -233,7 +238,8 @@
         },
         "decision": "Keep published denominator. Require cohort evidence before treating a general preschool entry as accepted.",
         "evidence": "content/completion/worksheet-54877446-live.json#recounts"
-      }
+      },
+      "stripScalePendingEvidence": "content/completion/strip-scale-dec31-pending.json"
     },
     {
       "section": "11",
@@ -319,7 +325,8 @@
       "mapLayersPendingEvidence": "content/completion/map-layers-dec31-pending.json",
       "recipeScalePendingEvidence": "content/completion/recipe-scale-dec31-pending.json",
       "waitRangesPendingEvidence": "content/completion/wait-ranges-dec31-pending.json",
-      "monitorDaysPendingEvidence": "content/completion/monitor-days-dec31-pending.json"
+      "monitorDaysPendingEvidence": "content/completion/monitor-days-dec31-pending.json",
+      "stripScalePendingEvidence": "content/completion/strip-scale-dec31-pending.json"
     },
     {
       "section": "16",
@@ -362,7 +369,8 @@
       "mapLayersPendingEvidence": "content/completion/map-layers-dec31-pending.json",
       "recipeScalePendingEvidence": "content/completion/recipe-scale-dec31-pending.json",
       "waitRangesPendingEvidence": "content/completion/wait-ranges-dec31-pending.json",
-      "monitorDaysPendingEvidence": "content/completion/monitor-days-dec31-pending.json"
+      "monitorDaysPendingEvidence": "content/completion/monitor-days-dec31-pending.json",
+      "stripScalePendingEvidence": "content/completion/strip-scale-dec31-pending.json"
     },
     {
       "section": "18",
@@ -396,7 +404,8 @@
       "mapLayersPendingEvidence": "content/completion/map-layers-dec31-pending.json",
       "recipeScalePendingEvidence": "content/completion/recipe-scale-dec31-pending.json",
       "waitRangesPendingEvidence": "content/completion/wait-ranges-dec31-pending.json",
-      "monitorDaysPendingEvidence": "content/completion/monitor-days-dec31-pending.json"
+      "monitorDaysPendingEvidence": "content/completion/monitor-days-dec31-pending.json",
+      "stripScalePendingEvidence": "content/completion/strip-scale-dec31-pending.json"
     },
     {
       "section": "19",
@@ -418,7 +427,8 @@
       "mapLayersPendingEvidence": "content/completion/map-layers-dec31-pending.json",
       "recipeScalePendingEvidence": "content/completion/recipe-scale-dec31-pending.json",
       "waitRangesPendingEvidence": "content/completion/wait-ranges-dec31-pending.json",
-      "monitorDaysPendingEvidence": "content/completion/monitor-days-dec31-pending.json"
+      "monitorDaysPendingEvidence": "content/completion/monitor-days-dec31-pending.json",
+      "stripScalePendingEvidence": "content/completion/strip-scale-dec31-pending.json"
     },
     {
       "section": "20",
@@ -447,7 +457,8 @@
       "mapLayersPendingEvidence": "content/completion/map-layers-dec31-pending.json",
       "recipeScalePendingEvidence": "content/completion/recipe-scale-dec31-pending.json",
       "waitRangesPendingEvidence": "content/completion/wait-ranges-dec31-pending.json",
-      "monitorDaysPendingEvidence": "content/completion/monitor-days-dec31-pending.json"
+      "monitorDaysPendingEvidence": "content/completion/monitor-days-dec31-pending.json",
+      "stripScalePendingEvidence": "content/completion/strip-scale-dec31-pending.json"
     },
     {
       "section": "21",
@@ -478,7 +489,8 @@
       "mapLayersPendingEvidence": "content/completion/map-layers-dec31-pending.json",
       "recipeScalePendingEvidence": "content/completion/recipe-scale-dec31-pending.json",
       "waitRangesPendingEvidence": "content/completion/wait-ranges-dec31-pending.json",
-      "monitorDaysPendingEvidence": "content/completion/monitor-days-dec31-pending.json"
+      "monitorDaysPendingEvidence": "content/completion/monitor-days-dec31-pending.json",
+      "stripScalePendingEvidence": "content/completion/strip-scale-dec31-pending.json"
     },
     {
       "section": "22",
@@ -538,7 +550,8 @@
       "mapLayersPendingEvidence": "content/completion/map-layers-dec31-pending.json",
       "recipeScalePendingEvidence": "content/completion/recipe-scale-dec31-pending.json",
       "waitRangesPendingEvidence": "content/completion/wait-ranges-dec31-pending.json",
-      "monitorDaysPendingEvidence": "content/completion/monitor-days-dec31-pending.json"
+      "monitorDaysPendingEvidence": "content/completion/monitor-days-dec31-pending.json",
+      "stripScalePendingEvidence": "content/completion/strip-scale-dec31-pending.json"
     },
     {
       "section": "25",
@@ -572,7 +585,8 @@
       "mapLayersPendingEvidence": "content/completion/map-layers-dec31-pending.json",
       "recipeScalePendingEvidence": "content/completion/recipe-scale-dec31-pending.json",
       "waitRangesPendingEvidence": "content/completion/wait-ranges-dec31-pending.json",
-      "monitorDaysPendingEvidence": "content/completion/monitor-days-dec31-pending.json"
+      "monitorDaysPendingEvidence": "content/completion/monitor-days-dec31-pending.json",
+      "stripScalePendingEvidence": "content/completion/strip-scale-dec31-pending.json"
     },
     {
       "section": "26",
@@ -594,7 +608,8 @@
       "mapLayersPendingEvidence": "content/completion/map-layers-dec31-pending.json",
       "recipeScalePendingEvidence": "content/completion/recipe-scale-dec31-pending.json",
       "waitRangesPendingEvidence": "content/completion/wait-ranges-dec31-pending.json",
-      "monitorDaysPendingEvidence": "content/completion/monitor-days-dec31-pending.json"
+      "monitorDaysPendingEvidence": "content/completion/monitor-days-dec31-pending.json",
+      "stripScalePendingEvidence": "content/completion/strip-scale-dec31-pending.json"
     },
     {
       "section": "27",
@@ -1580,7 +1595,8 @@
     "mapLayers": "Render canceled the #820 build because the included pipeline minutes ran out. Verify #816, #817, #818, #819 and #820 after deployment. Keep the original queue and spending limits.",
     "recipeScale": "Render canceled the #821 build because the included pipeline minutes ran out. Verify #816, #817, #818, #819, #820 and #821 after deployment. Keep the original queue and spending limits.",
     "waitRanges": "Render canceled the #822 build because the included pipeline minutes ran out. Verify #816, #817, #818, #819, #820, #821 and #822 after deployment. Keep the original queue and spending limits.",
-    "monitorDays": "Render canceled the #823 build because the included pipeline minutes ran out. Verify #816, #817, #818, #819, #820, #821, #822 and #823 after deployment. Keep the original queue and spending limits."
+    "monitorDays": "Render canceled the #823 build because the included pipeline minutes ran out. Verify #816, #817, #818, #819, #820, #821, #822 and #823 after deployment. Keep the original queue and spending limits.",
+    "stripScale": "Render canceled the #824 build because the included pipeline minutes ran out. Verify #816, #817, #818, #819, #820, #821, #822, #823 and #824 after deployment. Keep the original queue and spending limits."
   },
   "preschoolScienceVerification": {
     "verifiedAt": "2026-12-10T09:20:53.383155+00:00",
@@ -5301,6 +5317,36 @@
     "inspectionPending": 2604,
     "additionalUnresolved": 253,
     "commit": "3c0b7987d599b4e79b0b057ada65a080400fba90",
+    "status": "Merged, Render pipeline minutes exhausted. No live credit.",
+    "dailyCounts": {
+      "he": 10,
+      "en": 10,
+      "ar": 10,
+      "ru": 10
+    },
+    "storiesWithLinkedActivity": 30,
+    "storiesWithoutLinkedActivity": 93
+  },
+  "stripScalePending": {
+    "checkedAt": "2026-12-31T15:12:09+00:00",
+    "report": "docs/KitaAlef-STRIP-SCALE-2026-12-31.md",
+    "evidence": "content/completion/strip-scale-dec31-pending.json",
+    "release": "60cf3eaf82fcbee2bd990ddb1fcf3e5da4eaeb69",
+    "deployment": "dep-dcqu5n6k1f9s739g5ka0",
+    "pendingPaths": [
+      "/news",
+      "/news/exeter-mistletoe-record-scale",
+      "/en/news",
+      "/en/news/exeter-mistletoe-record-scale",
+      "/ar/news",
+      "/ar/news/exeter-mistletoe-record-scale",
+      "/ru/news",
+      "/ru/news/exeter-mistletoe-record-scale"
+    ],
+    "pendingRevision": "2026-12-31T14:50:59.325Z",
+    "inspectionPending": 2604,
+    "additionalUnresolved": 253,
+    "commit": "b1be3d79d2dcd206b0afc095dd9d1858bd5161fb",
     "status": "Merged, Render pipeline minutes exhausted. No live credit.",
     "dailyCounts": {
       "he": 10,

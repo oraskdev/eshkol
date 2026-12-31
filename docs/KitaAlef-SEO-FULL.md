@@ -1,5 +1,7 @@
 # KitaAlef · Production, content and SEO acceptance
 
+[December 31 · Scale comparisons and translated activity links, deployment pending](KitaAlef-STRIP-SCALE-2026-12-31.md) · [Checks](../content/completion/strip-scale-dec31-pending.json)
+
 [December 31 · Missing measurements and weekly skill links, deployment pending](KitaAlef-MONITOR-DAYS-2026-12-31.md) · [Checks](../content/completion/monitor-days-dec31-pending.json)
 
 [December 31 at 13:19 UTC · Worksheet coverage and pending grades 5–6 civics](KitaAlef-CIVICS-2026-12-31.md) · [Evidence](../content/completion/worksheet-civics-dec31-pending.json)
