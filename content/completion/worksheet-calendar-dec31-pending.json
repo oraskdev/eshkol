@@ -1,0 +1,3313 @@
+{
+  "checkedAt": "2026-12-31T19:39:26+00:00",
+  "release": "60cf3eaf82fcbee2bd990ddb1fcf3e5da4eaeb69",
+  "deploy": "dep-dcqu5n6k1f9s739g5ka0",
+  "report": "docs/KitaAlef-CALENDAR-WINDOWS-2026-12-31.md",
+  "evidence": "content/completion/worksheet-calendar-dec31-pending.json",
+  "eligibleCells": 2520,
+  "belowMinimum": 0,
+  "verifiedUnions": 630,
+  "reviewOnlyCount": 2141,
+  "pendingInspectionFile": "content/completion/worksheet-civics-dec31-pending.json#activeInspectionPaths",
+  "pendingCount": 2604,
+  "pendingPullRequest": 724,
+  "cellsAtMinimum": 1055,
+  "unionsAtMinimum": 119,
+  "lessonReviewCount": 13,
+  "additionalURLsWithoutVerdicts": 253,
+  "hebrewOnlyBelowTen": 36,
+  "hebrewOnlyPairsBelowTen": 9,
+  "hebrewSameGradeLessonBelowTen": 40,
+  "hebrewSameGradeLessonPairsBelowTen": 10,
+  "languageEvidence": "content/completion/worksheet-civics-dec31-pending.json#languageAudit",
+  "pendingDeployment": {
+    "pr": 829,
+    "base": "4cd35bd0948750b6d57934469ff85f604a9fd4d0",
+    "branch": "claude/affectionate-wozniak-jp5i6d",
+    "handoff": "kitaalef-v2-handoff",
+    "head": "0687c8c2e16af7eb83cbde41878abcd33270a2b3",
+    "commit": "48802ecd85218b1f54fec9d21dfc3d1d7d2025b5",
+    "workflow": 53024337301,
+    "ci": "success",
+    "deploy": "dep-dcraublbedkc73bjal00",
+    "status": "build_failed",
+    "at": "2026-12-31T19:38:23.285650595Z",
+    "reason": "==> Build canceled: your workspace has run out of build pipeline minutes for the current billing period.",
+    "live": "60cf3eaf82fcbee2bd990ddb1fcf3e5da4eaeb69"
+  },
+  "pendingPaths": [
+    "/worksheets/archive-month-tabs-g789",
+    "/worksheets/calendar-sequence-g789",
+    "/learn/hebrew-cycle-windows",
+    "/worksheets/grades/7/hebrew-calendar",
+    "/worksheets/grades/8/hebrew-calendar",
+    "/worksheets/grades/9/hebrew-calendar",
+    "/worksheets/grades/7",
+    "/worksheets/grades/8",
+    "/worksheets/grades/9"
+  ],
+  "previousWorksheetEvidence": "content/completion/worksheet-civics-dec31-pending.json",
+  "previousGrowthEvidence": "content/completion/survey-bounds-dec31-pending.json",
+  "countsAndCurriculum": "content/completion/worksheet-eligible-status.json",
+  "policy": "age-matched-source-v1",
+  "eligibleCoverage": {
+    "total": 2520,
+    "satisfied": 2520,
+    "remaining": 0,
+    "empty": 0
+  },
+  "ageReview": [
+    "practice-big-small-nest-59051d6a4e38",
+    "practice-big-small-nest-a7615378ab26"
+  ],
+  "inputSHA256": {
+    "api/learning/worksheet-coverage": "c8bdb7eb62b3c16addf5dfba0666f0f4ababa02859d0441410317808d648ccfd",
+    "sitemaps/worksheets.xml": "da2fe36df8b71259264442d6e386496ca7cfe5b62ee800061c74db8ed06ff2c0",
+    "sitemaps/learning.xml": "da2d6f9a61114ac43d985b385ad4ee65bf38f2a828bd91c6ef7319be355bf391"
+  },
+  "recounts": {
+    "api": {
+      "eligibleUrls": 7109,
+      "memberships": 26226,
+      "cells": 2520,
+      "passed": 2520,
+      "unions": 630,
+      "unionPassed": 630,
+      "minimum": 10,
+      "minUnion": 10,
+      "gaps": []
+    },
+    "exact": {
+      "eligibleUrls": 7068,
+      "memberships": 25998,
+      "cells": 2520,
+      "passed": 2520,
+      "unions": 630,
+      "unionPassed": 630,
+      "minimum": 10,
+      "minUnion": 10,
+      "gaps": []
+    },
+    "staticUniqueTasks": {
+      "eligibleUrls": 6568,
+      "memberships": 23987,
+      "cells": 2520,
+      "passed": 2520,
+      "unions": 630,
+      "unionPassed": 630,
+      "minimum": 10,
+      "minUnion": 10,
+      "gaps": []
+    },
+    "tasks": 25965,
+    "graded": 6108,
+    "review": 2141
+  },
+  "taskDistinctness": {
+    "distinctFullTaskArrays": 6619,
+    "cellsWithTenDifferentStageRecords": 2520,
+    "minDistinctPromptsAtLevel": 10,
+    "minDistinctTaskRecordsAtLevel": 10
+  },
+  "directLinkCheck": {
+    "rule": "Additional diagnostic only. Count distinct prompts at each level only when the worksheet’s own linked lesson covers the exact band. Official eligibility stays unchanged.",
+    "below": [],
+    "reviewPapers": 13,
+    "disjoint": 6
+  },
+  "lessonReview": [
+    {
+      "worksheet": "/worksheets/hanukkah-candle-lighting-clock",
+      "worksheetBand": "א׳–ג׳",
+      "lesson": "/learn/clock-hour-half-hour",
+      "lessonBand": "א׳–ב׳",
+      "overlap": [
+        "א",
+        "ב"
+      ],
+      "reviewBands": [
+        "ג"
+      ]
+    },
+    {
+      "worksheet": "/worksheets/hanukkah-dreidel-probability",
+      "worksheetBand": "ז׳–ט׳",
+      "lesson": "/learn/dice-events",
+      "lessonBand": "ט׳–י״ב",
+      "overlap": [
+        "ט"
+      ],
+      "reviewBands": [
+        "ז",
+        "ח"
+      ]
+    },
+    {
+      "worksheet": "/worksheets/hanukkah-hasmonean-timeline",
+      "worksheetBand": "ז׳–ט׳",
+      "lesson": "/learn/timeline-bce-ce-no-year-zero",
+      "lessonBand": "ו׳–ח׳",
+      "overlap": [
+        "ז",
+        "ח"
+      ],
+      "reviewBands": [
+        "ט"
+      ]
+    },
+    {
+      "worksheet": "/worksheets/hanukkah-sufganiyot-fractions",
+      "worksheetBand": "ד׳–ו׳",
+      "lesson": "/learn/fraction-units-and-wholes",
+      "lessonBand": "ד",
+      "overlap": [
+        "ד"
+      ],
+      "reviewBands": [
+        "ה",
+        "ו"
+      ]
+    },
+    {
+      "worksheet": "/worksheets/hanukkah-sufganiyot-money",
+      "worksheetBand": "א׳–ג׳",
+      "lesson": "/learn/israeli-coins-make-amount",
+      "lessonBand": "ב׳",
+      "overlap": [
+        "ב"
+      ],
+      "reviewBands": [
+        "א",
+        "ג"
+      ]
+    },
+    {
+      "worksheet": "/worksheets/hanukkah-total-candles",
+      "worksheetBand": "א׳–ג׳",
+      "lesson": "/learn/two-digit-strategies",
+      "lessonBand": "ב",
+      "overlap": [
+        "ב"
+      ],
+      "reviewBands": [
+        "א",
+        "ג"
+      ]
+    },
+    {
+      "worksheet": "/worksheets/hanukkah-words-prefix-letters",
+      "worksheetBand": "א׳–ג׳",
+      "lesson": "/learn/hebrew-prefix-letters-moshe-vekalev",
+      "lessonBand": "ג׳",
+      "overlap": [
+        "ג"
+      ],
+      "reviewBands": [
+        "א",
+        "ב"
+      ]
+    },
+    {
+      "worksheet": "/worksheets/historical-witness",
+      "worksheetBand": "ז׳–ט׳",
+      "lesson": "/learn/source-reading",
+      "lessonBand": "י׳–י״ב",
+      "overlap": [],
+      "reviewBands": [
+        "ז",
+        "ח",
+        "ט"
+      ]
+    },
+    {
+      "worksheet": "/worksheets/hundreds-change",
+      "worksheetBand": "ד׳–ו׳",
+      "lesson": "/learn/weekly-budget",
+      "lessonBand": "ז׳–ט׳",
+      "overlap": [],
+      "reviewBands": [
+        "ד",
+        "ה",
+        "ו"
+      ]
+    },
+    {
+      "worksheet": "/worksheets/nested-loop-trace",
+      "worksheetBand": "ז׳–ט׳",
+      "lesson": "/learn/coding-loops",
+      "lessonBand": "ד׳–ו׳",
+      "overlap": [],
+      "reviewBands": [
+        "ז",
+        "ח",
+        "ט"
+      ]
+    },
+    {
+      "worksheet": "/worksheets/route-map-units",
+      "worksheetBand": "ד׳–ו׳",
+      "lesson": "/learn/map-scale",
+      "lessonBand": "ז׳–ט׳",
+      "overlap": [],
+      "reviewBands": [
+        "ד",
+        "ה",
+        "ו"
+      ]
+    },
+    {
+      "worksheet": "/worksheets/speed-with-stops",
+      "worksheetBand": "ז׳–ט׳",
+      "lesson": "/learn/average-speed",
+      "lessonBand": "י׳–י״ב",
+      "overlap": [],
+      "reviewBands": [
+        "ז",
+        "ח",
+        "ט"
+      ]
+    },
+    {
+      "worksheet": "/worksheets/triangle-altitudes",
+      "worksheetBand": "ד׳–ו׳",
+      "lesson": "/learn/triangle-area",
+      "lessonBand": "ז׳–ט׳",
+      "overlap": [],
+      "reviewBands": [
+        "ד",
+        "ה",
+        "ו"
+      ]
+    }
+  ],
+  "eligibleSourceFile": "content/completion/worksheet-civics-dec31-pending.json#sourceEvidence",
+  "hebrewGaps": [
+    [
+      "ה",
+      "אזרחות",
+      "בסיס",
+      8
+    ],
+    [
+      "ה",
+      "אזרחות",
+      "ביניים",
+      8
+    ],
+    [
+      "ה",
+      "אזרחות",
+      "יישום",
+      8
+    ],
+    [
+      "ה",
+      "אזרחות",
+      "העמקה",
+      8
+    ],
+    [
+      "ו",
+      "אזרחות",
+      "בסיס",
+      8
+    ],
+    [
+      "ו",
+      "אזרחות",
+      "ביניים",
+      8
+    ],
+    [
+      "ו",
+      "אזרחות",
+      "יישום",
+      8
+    ],
+    [
+      "ו",
+      "אזרחות",
+      "העמקה",
+      8
+    ],
+    [
+      "ז",
+      "לוח השנה",
+      "בסיס",
+      8
+    ],
+    [
+      "ז",
+      "לוח השנה",
+      "ביניים",
+      8
+    ],
+    [
+      "ז",
+      "לוח השנה",
+      "יישום",
+      8
+    ],
+    [
+      "ז",
+      "לוח השנה",
+      "העמקה",
+      8
+    ],
+    [
+      "ח",
+      "לוח השנה",
+      "בסיס",
+      8
+    ],
+    [
+      "ח",
+      "לוח השנה",
+      "ביניים",
+      8
+    ],
+    [
+      "ח",
+      "לוח השנה",
+      "יישום",
+      8
+    ],
+    [
+      "ח",
+      "לוח השנה",
+      "העמקה",
+      8
+    ],
+    [
+      "ט",
+      "לוח השנה",
+      "בסיס",
+      8
+    ],
+    [
+      "ט",
+      "לוח השנה",
+      "ביניים",
+      8
+    ],
+    [
+      "ט",
+      "לוח השנה",
+      "יישום",
+      8
+    ],
+    [
+      "ט",
+      "לוח השנה",
+      "העמקה",
+      8
+    ],
+    [
+      "י",
+      "ערבית",
+      "בסיס",
+      6
+    ],
+    [
+      "י",
+      "ערבית",
+      "ביניים",
+      6
+    ],
+    [
+      "י",
+      "ערבית",
+      "יישום",
+      6
+    ],
+    [
+      "י",
+      "ערבית",
+      "העמקה",
+      6
+    ],
+    [
+      "יא",
+      "ערבית",
+      "בסיס",
+      6
+    ],
+    [
+      "יא",
+      "ערבית",
+      "ביניים",
+      6
+    ],
+    [
+      "יא",
+      "ערבית",
+      "יישום",
+      6
+    ],
+    [
+      "יא",
+      "ערבית",
+      "העמקה",
+      6
+    ],
+    [
+      "יב",
+      "ערבית",
+      "בסיס",
+      6
+    ],
+    [
+      "יב",
+      "ערבית",
+      "ביניים",
+      6
+    ],
+    [
+      "יב",
+      "ערבית",
+      "יישום",
+      6
+    ],
+    [
+      "יב",
+      "ערבית",
+      "העמקה",
+      6
+    ],
+    [
+      "גן 5–6",
+      "ערבית",
+      "בסיס",
+      4
+    ],
+    [
+      "גן 5–6",
+      "ערבית",
+      "ביניים",
+      4
+    ],
+    [
+      "גן 5–6",
+      "ערבית",
+      "יישום",
+      4
+    ],
+    [
+      "גן 5–6",
+      "ערבית",
+      "העמקה",
+      4
+    ]
+  ],
+  "hebrewSameAgeLessonGaps": [
+    [
+      "ג",
+      "מדידה וזמן",
+      "בסיס",
+      9
+    ],
+    [
+      "ג",
+      "מדידה וזמן",
+      "ביניים",
+      9
+    ],
+    [
+      "ג",
+      "מדידה וזמן",
+      "יישום",
+      9
+    ],
+    [
+      "ג",
+      "מדידה וזמן",
+      "העמקה",
+      9
+    ],
+    [
+      "ה",
+      "אזרחות",
+      "בסיס",
+      8
+    ],
+    [
+      "ה",
+      "אזרחות",
+      "ביניים",
+      8
+    ],
+    [
+      "ה",
+      "אזרחות",
+      "יישום",
+      8
+    ],
+    [
+      "ה",
+      "אזרחות",
+      "העמקה",
+      8
+    ],
+    [
+      "ו",
+      "אזרחות",
+      "בסיס",
+      8
+    ],
+    [
+      "ו",
+      "אזרחות",
+      "ביניים",
+      8
+    ],
+    [
+      "ו",
+      "אזרחות",
+      "יישום",
+      8
+    ],
+    [
+      "ו",
+      "אזרחות",
+      "העמקה",
+      8
+    ],
+    [
+      "ז",
+      "לוח השנה",
+      "בסיס",
+      8
+    ],
+    [
+      "ז",
+      "לוח השנה",
+      "ביניים",
+      8
+    ],
+    [
+      "ז",
+      "לוח השנה",
+      "יישום",
+      8
+    ],
+    [
+      "ז",
+      "לוח השנה",
+      "העמקה",
+      8
+    ],
+    [
+      "ח",
+      "לוח השנה",
+      "בסיס",
+      8
+    ],
+    [
+      "ח",
+      "לוח השנה",
+      "ביניים",
+      8
+    ],
+    [
+      "ח",
+      "לוח השנה",
+      "יישום",
+      8
+    ],
+    [
+      "ח",
+      "לוח השנה",
+      "העמקה",
+      8
+    ],
+    [
+      "ט",
+      "לוח השנה",
+      "בסיס",
+      8
+    ],
+    [
+      "ט",
+      "לוח השנה",
+      "ביניים",
+      8
+    ],
+    [
+      "ט",
+      "לוח השנה",
+      "יישום",
+      8
+    ],
+    [
+      "ט",
+      "לוח השנה",
+      "העמקה",
+      8
+    ],
+    [
+      "י",
+      "ערבית",
+      "בסיס",
+      6
+    ],
+    [
+      "י",
+      "ערבית",
+      "ביניים",
+      6
+    ],
+    [
+      "י",
+      "ערבית",
+      "יישום",
+      6
+    ],
+    [
+      "י",
+      "ערבית",
+      "העמקה",
+      6
+    ],
+    [
+      "יא",
+      "ערבית",
+      "בסיס",
+      6
+    ],
+    [
+      "יא",
+      "ערבית",
+      "ביניים",
+      6
+    ],
+    [
+      "יא",
+      "ערבית",
+      "יישום",
+      6
+    ],
+    [
+      "יא",
+      "ערבית",
+      "העמקה",
+      6
+    ],
+    [
+      "יב",
+      "ערבית",
+      "בסיס",
+      6
+    ],
+    [
+      "יב",
+      "ערבית",
+      "ביניים",
+      6
+    ],
+    [
+      "יב",
+      "ערבית",
+      "יישום",
+      6
+    ],
+    [
+      "יב",
+      "ערבית",
+      "העמקה",
+      6
+    ],
+    [
+      "גן 5–6",
+      "ערבית",
+      "בסיס",
+      4
+    ],
+    [
+      "גן 5–6",
+      "ערבית",
+      "ביניים",
+      4
+    ],
+    [
+      "גן 5–6",
+      "ערבית",
+      "יישום",
+      4
+    ],
+    [
+      "גן 5–6",
+      "ערבית",
+      "העמקה",
+      4
+    ]
+  ],
+  "floor": {
+    "start": "2026-12-31T19:16:24.527471+00:00",
+    "end": "2026-12-31T19:19:15.689810+00:00",
+    "atMinimum": 119,
+    "topicReview": 0,
+    "fields": [
+      "age",
+      "subject",
+      "level or empty for union",
+      "URLs",
+      "pages",
+      "SHA256 of sorted paths joined by LF"
+    ],
+    "test": "Live HTML unique result links match the exact live API set. Every response must have noindex and point to the unfiltered catalog canonical.",
+    "rows": [
+      [
+        "א",
+        "בטיחות בדרכים",
+        "",
+        10,
+        1,
+        "b5aac2197dac7250aea32dbbfbafb82be2ece17813c672f7bddee4c5cd39bbfb"
+      ],
+      [
+        "א",
+        "לוח שנה",
+        "",
+        10,
+        1,
+        "e43383b3d4aa6a2c8ae583cbe401b52c682bcde242d4f46138f8d704bd9e6f4c"
+      ],
+      [
+        "א",
+        "עברית והבנת הנקרא",
+        "",
+        10,
+        1,
+        "0eeed1e012c450ca57ea957616edc8abe84e8a16ecdb30a83d60d934d658a791"
+      ],
+      [
+        "אקדמיה",
+        "אלגוריתמים",
+        "",
+        10,
+        1,
+        "76bab57301da3df11d2a60d34953825aadb10d17a02f0cc8a475e7b5ed5a3b8a"
+      ],
+      [
+        "אקדמיה",
+        "חיפוש בינארי",
+        "",
+        10,
+        1,
+        "76bab57301da3df11d2a60d34953825aadb10d17a02f0cc8a475e7b5ed5a3b8a"
+      ],
+      [
+        "אקדמיה",
+        "כלכלה",
+        "",
+        10,
+        1,
+        "77b7cdf138a230a476179678f081383d68fc0dc9ad60d12c9427c36488fddcc7"
+      ],
+      [
+        "אקדמיה",
+        "מדעי המחשב",
+        "",
+        10,
+        1,
+        "76bab57301da3df11d2a60d34953825aadb10d17a02f0cc8a475e7b5ed5a3b8a"
+      ],
+      [
+        "ב",
+        "בטיחות בדרכים",
+        "",
+        10,
+        1,
+        "13786939c806aca33b202bf18d92661a4f113ceff979bbb6760ce8d15130f67a"
+      ],
+      [
+        "ב",
+        "בריאות והרגלים",
+        "",
+        10,
+        1,
+        "373deef84c800d071a1843bb4469651556ff5f347ce417977da0c6b9623b0c56"
+      ],
+      [
+        "ב",
+        "גאוגרפיה",
+        "",
+        10,
+        1,
+        "af6f824a7b4bfc9a8bcde5104985f53c9ca86dd716364e9b0d769d1288c3a057"
+      ],
+      [
+        "ב",
+        "היסטוריה",
+        "",
+        10,
+        1,
+        "e2ac404488520c444348464aac132813c8d92972f0eb5df89f8a31f1270ccdcd"
+      ],
+      [
+        "ב",
+        "לוח שנה",
+        "",
+        10,
+        1,
+        "91f32504230ebdabd8af0c7b6f780e268ef39a38c578bf1ce7d380ae1d49800c"
+      ],
+      [
+        "ב",
+        "מדעי הסביבה",
+        "",
+        10,
+        1,
+        "23929f806338a1411b23853c3605f08c53d7675d3f032260de484b6573f19d61"
+      ],
+      [
+        "ב",
+        "מוזיקה",
+        "",
+        10,
+        1,
+        "bd6b4cb82cc06088adcd0a45dfd710a815c8a125cd5e9b64bbe74668ea0bf7aa"
+      ],
+      [
+        "ב",
+        "מוזיקה וקצב",
+        "",
+        10,
+        1,
+        "f8ad712059c583f73e0928cf29a15be6130e386dfea94dd1dbe933f0a8d20689"
+      ],
+      [
+        "ב",
+        "תנ״ך",
+        "",
+        10,
+        1,
+        "de07304e095f502eff4b641f2e9d3cc959319218cb5e8fa2d8c16a1b7c7c9a52"
+      ],
+      [
+        "ב",
+        "תנ״ך וקריאה צמודה",
+        "",
+        10,
+        1,
+        "de07304e095f502eff4b641f2e9d3cc959319218cb5e8fa2d8c16a1b7c7c9a52"
+      ],
+      [
+        "ג",
+        "בריאות והרגלים",
+        "",
+        10,
+        1,
+        "373deef84c800d071a1843bb4469651556ff5f347ce417977da0c6b9623b0c56"
+      ],
+      [
+        "ג",
+        "היסטוריה",
+        "",
+        10,
+        1,
+        "e2ac404488520c444348464aac132813c8d92972f0eb5df89f8a31f1270ccdcd"
+      ],
+      [
+        "ג",
+        "חגים ומועדים",
+        "",
+        10,
+        1,
+        "6b83e455c4ca5cbe1ed193b8ccb7601e1f9186eca3446c1d1e1407ace6b8d88f"
+      ],
+      [
+        "ג",
+        "כימיה",
+        "",
+        10,
+        1,
+        "c3d7a8ade1b55ef5e3aab267b585b05ba1ecb81d16748a0b9f3e25aa73a8e5e6"
+      ],
+      [
+        "ג",
+        "לוח השנה",
+        "",
+        10,
+        1,
+        "2a04938bf6e50f72c50dd527bf9aa90ad4a7906c5a6441b7eb7d4a5da5f78fa7"
+      ],
+      [
+        "ג",
+        "מוזיקה",
+        "",
+        10,
+        1,
+        "bd6b4cb82cc06088adcd0a45dfd710a815c8a125cd5e9b64bbe74668ea0bf7aa"
+      ],
+      [
+        "ג",
+        "תנ״ך",
+        "",
+        10,
+        1,
+        "de07304e095f502eff4b641f2e9d3cc959319218cb5e8fa2d8c16a1b7c7c9a52"
+      ],
+      [
+        "ג",
+        "תנ״ך וקריאה צמודה",
+        "",
+        10,
+        1,
+        "de07304e095f502eff4b641f2e9d3cc959319218cb5e8fa2d8c16a1b7c7c9a52"
+      ],
+      [
+        "גן 2–3",
+        "אנגלית",
+        "",
+        10,
+        1,
+        "481ed0107b11cab0f0f50b3eb7185a9b7e63d48f2ccf852b6b15e09e8a6b16ef"
+      ],
+      [
+        "גן 2–3",
+        "חושים",
+        "",
+        10,
+        1,
+        "84bdf34651ba5284b0304846401f59d071e2673ed66358fcbf81a111d83c4d4b"
+      ],
+      [
+        "גן 2–3",
+        "מוזיקה וקצב",
+        "",
+        10,
+        1,
+        "2300e82ece34ed63c9a32ce7368b488b647b6f6fed15eb7bf7fb4478664f626f"
+      ],
+      [
+        "גן 3–4",
+        "אנגלית",
+        "",
+        10,
+        1,
+        "82fb5aa4afc28e056952ff2a0b856a81a7091c2b56d0466e2a3ad071e13f71be"
+      ],
+      [
+        "גן 3–4",
+        "בריאות והרגלים",
+        "",
+        10,
+        1,
+        "68d2a302ee67ff4553d0edbc0885d85bc1b36b2cf31b9e5b7db43810402cb0a2"
+      ],
+      [
+        "גן 3–4",
+        "גאומטריה",
+        "",
+        10,
+        1,
+        "6c225f1e84ce1e21bfc9699b2441da7e1f77072b57edff37c095d2bdca93695d"
+      ],
+      [
+        "גן 3–4",
+        "חושים",
+        "",
+        10,
+        1,
+        "2667e3361e378c8a83c1535450b8306d729d5a7a8b09134c6f7784852611af7e"
+      ],
+      [
+        "גן 3–4",
+        "מדידה",
+        "",
+        10,
+        1,
+        "77586633b0750cf9cb9ae0ba758d9dac3e17a0f90fb7b59afecbf0ef240b376e"
+      ],
+      [
+        "גן 3–4",
+        "מוזיקה וקצב",
+        "",
+        10,
+        1,
+        "2783deec13a2e77b8181b88534bf1462f1643e4cd5af3fea52fedc0ce31c23e4"
+      ],
+      [
+        "גן 3–4",
+        "עברית",
+        "",
+        10,
+        1,
+        "b555b3f216951c89cb0a6c862b1cae2088375d2089c1bda3de48457c872ec6e3"
+      ],
+      [
+        "גן 3–4",
+        "ראייה מרחבית וגאומטריה",
+        "",
+        10,
+        1,
+        "6c225f1e84ce1e21bfc9699b2441da7e1f77072b57edff37c095d2bdca93695d"
+      ],
+      [
+        "גן 4–5",
+        "אנגלית",
+        "",
+        10,
+        1,
+        "045693286ebf794e43f17d9e8e6181775bc8289fad00bf234bacc4455b4d18e9"
+      ],
+      [
+        "גן 4–5",
+        "בטיחות בדרכים",
+        "",
+        10,
+        1,
+        "84371e4ddab7a0cafa5355634736754f163581a89ea5941ecce3e5e135993a45"
+      ],
+      [
+        "גן 4–5",
+        "בריאות והרגלים",
+        "",
+        10,
+        1,
+        "c1e46a593814c9d44cfd3a4610f09e74feb46037f61546a2e985eede0f1b9f01"
+      ],
+      [
+        "גן 4–5",
+        "גאומטריה",
+        "",
+        10,
+        1,
+        "0e517f24ea8477cb61ceec2d7b65eab3db9a8eba5977c12ce3e79dd965d38b99"
+      ],
+      [
+        "גן 4–5",
+        "חגים ומועדים",
+        "",
+        10,
+        1,
+        "55bb85d62f30a98e2d570426af4c0104260d0da235cb8364abf6865c55b5fe94"
+      ],
+      [
+        "גן 4–5",
+        "יצירה וחגים",
+        "",
+        10,
+        1,
+        "85dff2882b3b32c4c1d7e8f30af8cd7ebe919ea567775c87ec515169fde0326a"
+      ],
+      [
+        "גן 4–5",
+        "מוזיקה וקצב",
+        "",
+        10,
+        1,
+        "0857e56c70552e635d55a13ed39f1d039120cb11e6592ebe7c2b2884c6fdd9b9"
+      ],
+      [
+        "גן 4–5",
+        "מוכנות לקריאה",
+        "",
+        10,
+        1,
+        "ba2ae59d13e7ce75906d61dfa724c0080ea739ed4cfc27e7015245b152fe2af9"
+      ],
+      [
+        "גן 5–6",
+        "בריאות והרגלים",
+        "",
+        10,
+        1,
+        "dbc81d0d65f091fa22f75e53a42c5ca60975d53e545446bc13026fd835a0d782"
+      ],
+      [
+        "גן 5–6",
+        "חשבון",
+        "",
+        10,
+        1,
+        "03bf8be6ab8c73b6cb7ef80d8e166aba386e78d2e534af1c95b9629a20d590da"
+      ],
+      [
+        "גן 5–6",
+        "מדידה",
+        "",
+        10,
+        1,
+        "e7332c5f76e860732b88d5c52c7d6dae3dbd5f995f3863c4fa6c7a45420e26aa"
+      ],
+      [
+        "גן 5–6",
+        "מוזיקה וקצב",
+        "",
+        10,
+        1,
+        "17a5e8b56e2fd6a5eff9d61779aa202d25e661d3043c5a7475622fdd086280b8"
+      ],
+      [
+        "גן 5–6",
+        "מוטוריקה עדינה",
+        "",
+        10,
+        1,
+        "bfa2b1151cefcf74adc6c240dc7d543c0722cb128cf5e6a969ccfee3713196db"
+      ],
+      [
+        "גן 5–6",
+        "משחקי תנועה והקשבה",
+        "",
+        10,
+        1,
+        "e4909d35ef83d3f860eadc59fe4e3b6727f1cf2b41208817ccd9e92f9bcadd12"
+      ],
+      [
+        "גן 5–6",
+        "ערבית",
+        "",
+        10,
+        1,
+        "65cbded9a8e9297480d2571f3360d5f4d62fdab4708e96b5cfadee81af2f3154"
+      ],
+      [
+        "גן 5–6",
+        "ראייה מרחבית וגאומטריה",
+        "",
+        10,
+        1,
+        "40e96d0edbfce76a08485ca312629982828f1531476933f1d76ab62a9d9fc487"
+      ],
+      [
+        "גן 5–6",
+        "תכנון ורצף",
+        "",
+        10,
+        1,
+        "a1477f2e8109ca78566a634d68204fd759fb4ac46c18c776e944234f3b394222"
+      ],
+      [
+        "ד",
+        "אלגוריתמים",
+        "",
+        10,
+        1,
+        "567ef1a082248c1defcb01e14b2e1383e91b99c748675c0481351bc9939cce17"
+      ],
+      [
+        "ד",
+        "אנגלית והבנת הנקרא",
+        "",
+        10,
+        1,
+        "4d4a2cd3bb05a96e9187fbbdb33c74b7b7f04678714ef5c138451479e388a1f0"
+      ],
+      [
+        "ד",
+        "כימיה",
+        "",
+        10,
+        1,
+        "11bcdde70c514f0d1dbaca4d95e68e04a7cfe8466ff1ec4b1056a2ef63f83933"
+      ],
+      [
+        "ד",
+        "מוזיקה",
+        "",
+        10,
+        1,
+        "bd6b4cb82cc06088adcd0a45dfd710a815c8a125cd5e9b64bbe74668ea0bf7aa"
+      ],
+      [
+        "ד",
+        "פיזיקה",
+        "",
+        10,
+        1,
+        "52996f0603e1e6e992bc21894b087521db29c8380699e2fe83472c3a9618aacb"
+      ],
+      [
+        "ד",
+        "קריאה באנגלית",
+        "",
+        10,
+        1,
+        "4d4a2cd3bb05a96e9187fbbdb33c74b7b7f04678714ef5c138451479e388a1f0"
+      ],
+      [
+        "ה",
+        "אזרחות",
+        "",
+        10,
+        1,
+        "ce67fbbd7799f139484e9558e09b656b06763b8d5c4ed3b1f9790ca7819b6bad"
+      ],
+      [
+        "ה",
+        "אלגוריתמים",
+        "",
+        10,
+        1,
+        "567ef1a082248c1defcb01e14b2e1383e91b99c748675c0481351bc9939cce17"
+      ],
+      [
+        "ה",
+        "אנגלית והבנת הנקרא",
+        "",
+        10,
+        1,
+        "4d4a2cd3bb05a96e9187fbbdb33c74b7b7f04678714ef5c138451479e388a1f0"
+      ],
+      [
+        "ה",
+        "כימיה",
+        "",
+        10,
+        1,
+        "9eabc659dfacc8a6134b32e792dc52882d8b9b23e5068caaf0a34e21b8a50858"
+      ],
+      [
+        "ה",
+        "מוזיקה",
+        "",
+        10,
+        1,
+        "bd6b4cb82cc06088adcd0a45dfd710a815c8a125cd5e9b64bbe74668ea0bf7aa"
+      ],
+      [
+        "ה",
+        "פיזיקה",
+        "",
+        10,
+        1,
+        "b4353e589a4bc69e5764ed4756803191bf6669dbc6c5c87afe3b2d083b1511a0"
+      ],
+      [
+        "ה",
+        "קריאה באנגלית",
+        "",
+        10,
+        1,
+        "4d4a2cd3bb05a96e9187fbbdb33c74b7b7f04678714ef5c138451479e388a1f0"
+      ],
+      [
+        "ו",
+        "אזרחות",
+        "",
+        10,
+        1,
+        "ce67fbbd7799f139484e9558e09b656b06763b8d5c4ed3b1f9790ca7819b6bad"
+      ],
+      [
+        "ו",
+        "אלגוריתמים",
+        "",
+        10,
+        1,
+        "567ef1a082248c1defcb01e14b2e1383e91b99c748675c0481351bc9939cce17"
+      ],
+      [
+        "ו",
+        "אנגלית והבנת הנקרא",
+        "",
+        10,
+        1,
+        "4d4a2cd3bb05a96e9187fbbdb33c74b7b7f04678714ef5c138451479e388a1f0"
+      ],
+      [
+        "ו",
+        "בטיחות בדרכים",
+        "",
+        10,
+        1,
+        "26aa2fa2685ce14e8411d3d378cafe7939b164e02b54202fb67af59dad3db852"
+      ],
+      [
+        "ו",
+        "כימיה",
+        "",
+        10,
+        1,
+        "46e15a065e0629279482fc4b19a2a0f8157fb6fba6de2858db5f4883d8b20942"
+      ],
+      [
+        "ו",
+        "מוזיקה",
+        "",
+        10,
+        1,
+        "bd6b4cb82cc06088adcd0a45dfd710a815c8a125cd5e9b64bbe74668ea0bf7aa"
+      ],
+      [
+        "ו",
+        "קריאה באנגלית",
+        "",
+        10,
+        1,
+        "4d4a2cd3bb05a96e9187fbbdb33c74b7b7f04678714ef5c138451479e388a1f0"
+      ],
+      [
+        "ז",
+        "אמנות חזותית",
+        "",
+        10,
+        1,
+        "d40129c197c207d96e9bc6b60a96799751c0ff86b5e2cc0f58013e3a49da00d4"
+      ],
+      [
+        "ז",
+        "לוח השנה",
+        "",
+        10,
+        1,
+        "4d4e886617646412aca763ca2a0ce8356ccde0d54123756b3aaf07214c6bf6c2"
+      ],
+      [
+        "ז",
+        "קריאה באנגלית",
+        "",
+        10,
+        1,
+        "50ed88d15c6fd79ccb1a5879f0501c7e56d3896473faa1f2534cb50ce15751f7"
+      ],
+      [
+        "ח",
+        "אמנות חזותית",
+        "",
+        10,
+        1,
+        "d40129c197c207d96e9bc6b60a96799751c0ff86b5e2cc0f58013e3a49da00d4"
+      ],
+      [
+        "ח",
+        "לוח השנה",
+        "",
+        10,
+        1,
+        "4d4e886617646412aca763ca2a0ce8356ccde0d54123756b3aaf07214c6bf6c2"
+      ],
+      [
+        "ח",
+        "עברית ואוריינות",
+        "",
+        10,
+        1,
+        "5da986263c050757e3d3c304696049647e9301f116dc109cca873865b8e64a95"
+      ],
+      [
+        "ח",
+        "קריאה באנגלית",
+        "",
+        10,
+        1,
+        "50ed88d15c6fd79ccb1a5879f0501c7e56d3896473faa1f2534cb50ce15751f7"
+      ],
+      [
+        "ט",
+        "אמנות חזותית",
+        "",
+        10,
+        1,
+        "d40129c197c207d96e9bc6b60a96799751c0ff86b5e2cc0f58013e3a49da00d4"
+      ],
+      [
+        "ט",
+        "בטיחות בדרכים",
+        "",
+        10,
+        1,
+        "0ee263b312cf94ba099142925dfb48338232539770a598ec5d4707d267715d43"
+      ],
+      [
+        "ט",
+        "בריאות והרגלים",
+        "",
+        10,
+        1,
+        "2adb6bab83ed7b87f3e1b3bbdbf4ebfc678821f72d7a71f0c885b56495a9a3d6"
+      ],
+      [
+        "ט",
+        "לוח השנה",
+        "",
+        10,
+        1,
+        "4d4e886617646412aca763ca2a0ce8356ccde0d54123756b3aaf07214c6bf6c2"
+      ],
+      [
+        "ט",
+        "עברית ואוריינות",
+        "",
+        10,
+        1,
+        "39a1f1c84b8ceb210d4394ed11394eacd81f09e505fa55413f51fa200da02e09"
+      ],
+      [
+        "ט",
+        "קריאה באנגלית",
+        "",
+        10,
+        1,
+        "50ed88d15c6fd79ccb1a5879f0501c7e56d3896473faa1f2534cb50ce15751f7"
+      ],
+      [
+        "י",
+        "אופטימיזציה",
+        "",
+        10,
+        1,
+        "41e87b4c6a0fd98819b6ddc61caeee68c8647f31c6784c82e1fa63d38f2046ea"
+      ],
+      [
+        "י",
+        "אוריינות נתונים",
+        "",
+        10,
+        1,
+        "2b76a58fd3b17a13a4a69e1d4f7a3887b95b8d7d89d570296b086ebfcb7b969f"
+      ],
+      [
+        "י",
+        "אנגלית והבנת הנקרא",
+        "",
+        10,
+        1,
+        "735ed2554234dcf6cc891795545028b5a852780a5d377cf7b93dae6231369cdf"
+      ],
+      [
+        "י",
+        "אסטרונומיה",
+        "",
+        10,
+        1,
+        "ff46cbbe4682279b7774b5b2307771e9cbf4e0c6cdd894cb5f0bbc339e0d5bb8"
+      ],
+      [
+        "י",
+        "גאוגרפיה",
+        "",
+        10,
+        1,
+        "3e55b53330e6deb795319d2a5f96032b54cb545a6fb4109216aec89d9b9cd9a8"
+      ],
+      [
+        "י",
+        "גאומטריה אנליטית",
+        "",
+        10,
+        1,
+        "48efc18da50f8f0194ad70275f89c0b9e27ed91c85a8f473ddb6d5f7611c66ca"
+      ],
+      [
+        "י",
+        "הסתברות",
+        "",
+        10,
+        1,
+        "d9e842ad531f78d9ac14eecec8f131a3b97310fbe436d3affde290dfaccb5660"
+      ],
+      [
+        "י",
+        "מדעי הסביבה",
+        "",
+        10,
+        1,
+        "853105fbe400ccba687a9da14222e7f1f918242eca1281b9c779f3859801955f"
+      ],
+      [
+        "י",
+        "קריאה באנגלית",
+        "",
+        10,
+        1,
+        "735ed2554234dcf6cc891795545028b5a852780a5d377cf7b93dae6231369cdf"
+      ],
+      [
+        "י",
+        "תנ״ך וספרות",
+        "",
+        10,
+        1,
+        "760cc2df8fc5932ad3fade47b77839e0513550dc1b1ad21517f121740cfbd641"
+      ],
+      [
+        "י",
+        "תנ״ך וקריאה צמודה",
+        "",
+        10,
+        1,
+        "e083902e7eb00c4d73bfe67c847fc67a837427da9dd570846d8773dbeabe243d"
+      ],
+      [
+        "יא",
+        "אופטימיזציה",
+        "",
+        10,
+        1,
+        "41e87b4c6a0fd98819b6ddc61caeee68c8647f31c6784c82e1fa63d38f2046ea"
+      ],
+      [
+        "יא",
+        "אוריינות נתונים",
+        "",
+        10,
+        1,
+        "2b76a58fd3b17a13a4a69e1d4f7a3887b95b8d7d89d570296b086ebfcb7b969f"
+      ],
+      [
+        "יא",
+        "אנגלית והבנת הנקרא",
+        "",
+        10,
+        1,
+        "735ed2554234dcf6cc891795545028b5a852780a5d377cf7b93dae6231369cdf"
+      ],
+      [
+        "יא",
+        "אסטרונומיה",
+        "",
+        10,
+        1,
+        "ff46cbbe4682279b7774b5b2307771e9cbf4e0c6cdd894cb5f0bbc339e0d5bb8"
+      ],
+      [
+        "יא",
+        "גאוגרפיה",
+        "",
+        10,
+        1,
+        "3e55b53330e6deb795319d2a5f96032b54cb545a6fb4109216aec89d9b9cd9a8"
+      ],
+      [
+        "יא",
+        "גאומטריה אנליטית",
+        "",
+        10,
+        1,
+        "48efc18da50f8f0194ad70275f89c0b9e27ed91c85a8f473ddb6d5f7611c66ca"
+      ],
+      [
+        "יא",
+        "הסתברות",
+        "",
+        10,
+        1,
+        "d9e842ad531f78d9ac14eecec8f131a3b97310fbe436d3affde290dfaccb5660"
+      ],
+      [
+        "יא",
+        "מדעי הסביבה",
+        "",
+        10,
+        1,
+        "853105fbe400ccba687a9da14222e7f1f918242eca1281b9c779f3859801955f"
+      ],
+      [
+        "יא",
+        "קריאה באנגלית",
+        "",
+        10,
+        1,
+        "735ed2554234dcf6cc891795545028b5a852780a5d377cf7b93dae6231369cdf"
+      ],
+      [
+        "יא",
+        "תנ״ך וספרות",
+        "",
+        10,
+        1,
+        "760cc2df8fc5932ad3fade47b77839e0513550dc1b1ad21517f121740cfbd641"
+      ],
+      [
+        "יא",
+        "תנ״ך וקריאה צמודה",
+        "",
+        10,
+        1,
+        "e083902e7eb00c4d73bfe67c847fc67a837427da9dd570846d8773dbeabe243d"
+      ],
+      [
+        "יב",
+        "אופטימיזציה",
+        "",
+        10,
+        1,
+        "41e87b4c6a0fd98819b6ddc61caeee68c8647f31c6784c82e1fa63d38f2046ea"
+      ],
+      [
+        "יב",
+        "אוריינות נתונים",
+        "",
+        10,
+        1,
+        "2b76a58fd3b17a13a4a69e1d4f7a3887b95b8d7d89d570296b086ebfcb7b969f"
+      ],
+      [
+        "יב",
+        "אנגלית והבנת הנקרא",
+        "",
+        10,
+        1,
+        "735ed2554234dcf6cc891795545028b5a852780a5d377cf7b93dae6231369cdf"
+      ],
+      [
+        "יב",
+        "אסטרונומיה",
+        "",
+        10,
+        1,
+        "ff46cbbe4682279b7774b5b2307771e9cbf4e0c6cdd894cb5f0bbc339e0d5bb8"
+      ],
+      [
+        "יב",
+        "גאוגרפיה",
+        "",
+        10,
+        1,
+        "3e55b53330e6deb795319d2a5f96032b54cb545a6fb4109216aec89d9b9cd9a8"
+      ],
+      [
+        "יב",
+        "גאומטריה אנליטית",
+        "",
+        10,
+        1,
+        "48efc18da50f8f0194ad70275f89c0b9e27ed91c85a8f473ddb6d5f7611c66ca"
+      ],
+      [
+        "יב",
+        "הסתברות",
+        "",
+        10,
+        1,
+        "d9e842ad531f78d9ac14eecec8f131a3b97310fbe436d3affde290dfaccb5660"
+      ],
+      [
+        "יב",
+        "מדעי הסביבה",
+        "",
+        10,
+        1,
+        "853105fbe400ccba687a9da14222e7f1f918242eca1281b9c779f3859801955f"
+      ],
+      [
+        "יב",
+        "קריאה באנגלית",
+        "",
+        10,
+        1,
+        "735ed2554234dcf6cc891795545028b5a852780a5d377cf7b93dae6231369cdf"
+      ],
+      [
+        "יב",
+        "תנ״ך וספרות",
+        "",
+        10,
+        1,
+        "760cc2df8fc5932ad3fade47b77839e0513550dc1b1ad21517f121740cfbd641"
+      ],
+      [
+        "יב",
+        "תנ״ך וקריאה צמודה",
+        "",
+        10,
+        1,
+        "e083902e7eb00c4d73bfe67c847fc67a837427da9dd570846d8773dbeabe243d"
+      ]
+    ]
+  },
+  "languageFilters": {
+    "staticURLs": 61,
+    "byLanguage": {
+      "he": 36,
+      "ru": 2,
+      "ar": 23
+    },
+    "start": "2026-12-31T19:17:00.002438+00:00",
+    "end": "2026-12-31T19:17:54.741350+00:00",
+    "atMinimum": 0,
+    "topicReview": 10,
+    "fields": [
+      "age",
+      "subject",
+      "level or empty for union",
+      "URLs",
+      "pages",
+      "SHA256 of sorted paths joined by LF"
+    ],
+    "test": "Live HTML unique result links match the exact live API set. Every response must have noindex and point to the unfiltered catalog canonical.",
+    "rows": [
+      [
+        "ג",
+        "מדידה וזמן",
+        "",
+        19,
+        1,
+        "e2e306e84abeff195be440a6c3e6fb8a2a72e0e9a356d8ba33104be687bbeed9"
+      ],
+      [
+        "ג",
+        "מדידה וזמן",
+        "בסיס",
+        19,
+        1,
+        "e2e306e84abeff195be440a6c3e6fb8a2a72e0e9a356d8ba33104be687bbeed9"
+      ],
+      [
+        "ג",
+        "מדידה וזמן",
+        "ביניים",
+        19,
+        1,
+        "e2e306e84abeff195be440a6c3e6fb8a2a72e0e9a356d8ba33104be687bbeed9"
+      ],
+      [
+        "ג",
+        "מדידה וזמן",
+        "יישום",
+        19,
+        1,
+        "e2e306e84abeff195be440a6c3e6fb8a2a72e0e9a356d8ba33104be687bbeed9"
+      ],
+      [
+        "ג",
+        "מדידה וזמן",
+        "העמקה",
+        19,
+        1,
+        "e2e306e84abeff195be440a6c3e6fb8a2a72e0e9a356d8ba33104be687bbeed9"
+      ],
+      [
+        "גן 5–6",
+        "ערבית",
+        "",
+        10,
+        1,
+        "65cbded9a8e9297480d2571f3360d5f4d62fdab4708e96b5cfadee81af2f3154"
+      ],
+      [
+        "גן 5–6",
+        "ערבית",
+        "בסיס",
+        10,
+        1,
+        "65cbded9a8e9297480d2571f3360d5f4d62fdab4708e96b5cfadee81af2f3154"
+      ],
+      [
+        "גן 5–6",
+        "ערבית",
+        "ביניים",
+        10,
+        1,
+        "65cbded9a8e9297480d2571f3360d5f4d62fdab4708e96b5cfadee81af2f3154"
+      ],
+      [
+        "גן 5–6",
+        "ערבית",
+        "יישום",
+        10,
+        1,
+        "65cbded9a8e9297480d2571f3360d5f4d62fdab4708e96b5cfadee81af2f3154"
+      ],
+      [
+        "גן 5–6",
+        "ערבית",
+        "העמקה",
+        10,
+        1,
+        "65cbded9a8e9297480d2571f3360d5f4d62fdab4708e96b5cfadee81af2f3154"
+      ],
+      [
+        "ה",
+        "אזרחות",
+        "",
+        10,
+        1,
+        "ce67fbbd7799f139484e9558e09b656b06763b8d5c4ed3b1f9790ca7819b6bad"
+      ],
+      [
+        "ה",
+        "אזרחות",
+        "בסיס",
+        10,
+        1,
+        "ce67fbbd7799f139484e9558e09b656b06763b8d5c4ed3b1f9790ca7819b6bad"
+      ],
+      [
+        "ה",
+        "אזרחות",
+        "ביניים",
+        10,
+        1,
+        "ce67fbbd7799f139484e9558e09b656b06763b8d5c4ed3b1f9790ca7819b6bad"
+      ],
+      [
+        "ה",
+        "אזרחות",
+        "יישום",
+        10,
+        1,
+        "ce67fbbd7799f139484e9558e09b656b06763b8d5c4ed3b1f9790ca7819b6bad"
+      ],
+      [
+        "ה",
+        "אזרחות",
+        "העמקה",
+        10,
+        1,
+        "ce67fbbd7799f139484e9558e09b656b06763b8d5c4ed3b1f9790ca7819b6bad"
+      ],
+      [
+        "ו",
+        "אזרחות",
+        "",
+        10,
+        1,
+        "ce67fbbd7799f139484e9558e09b656b06763b8d5c4ed3b1f9790ca7819b6bad"
+      ],
+      [
+        "ו",
+        "אזרחות",
+        "בסיס",
+        10,
+        1,
+        "ce67fbbd7799f139484e9558e09b656b06763b8d5c4ed3b1f9790ca7819b6bad"
+      ],
+      [
+        "ו",
+        "אזרחות",
+        "ביניים",
+        10,
+        1,
+        "ce67fbbd7799f139484e9558e09b656b06763b8d5c4ed3b1f9790ca7819b6bad"
+      ],
+      [
+        "ו",
+        "אזרחות",
+        "יישום",
+        10,
+        1,
+        "ce67fbbd7799f139484e9558e09b656b06763b8d5c4ed3b1f9790ca7819b6bad"
+      ],
+      [
+        "ו",
+        "אזרחות",
+        "העמקה",
+        10,
+        1,
+        "ce67fbbd7799f139484e9558e09b656b06763b8d5c4ed3b1f9790ca7819b6bad"
+      ],
+      [
+        "ז",
+        "לוח השנה",
+        "",
+        10,
+        1,
+        "4d4e886617646412aca763ca2a0ce8356ccde0d54123756b3aaf07214c6bf6c2"
+      ],
+      [
+        "ז",
+        "לוח השנה",
+        "בסיס",
+        10,
+        1,
+        "4d4e886617646412aca763ca2a0ce8356ccde0d54123756b3aaf07214c6bf6c2"
+      ],
+      [
+        "ז",
+        "לוח השנה",
+        "ביניים",
+        10,
+        1,
+        "4d4e886617646412aca763ca2a0ce8356ccde0d54123756b3aaf07214c6bf6c2"
+      ],
+      [
+        "ז",
+        "לוח השנה",
+        "יישום",
+        10,
+        1,
+        "4d4e886617646412aca763ca2a0ce8356ccde0d54123756b3aaf07214c6bf6c2"
+      ],
+      [
+        "ז",
+        "לוח השנה",
+        "העמקה",
+        10,
+        1,
+        "4d4e886617646412aca763ca2a0ce8356ccde0d54123756b3aaf07214c6bf6c2"
+      ],
+      [
+        "ח",
+        "לוח השנה",
+        "",
+        10,
+        1,
+        "4d4e886617646412aca763ca2a0ce8356ccde0d54123756b3aaf07214c6bf6c2"
+      ],
+      [
+        "ח",
+        "לוח השנה",
+        "בסיס",
+        10,
+        1,
+        "4d4e886617646412aca763ca2a0ce8356ccde0d54123756b3aaf07214c6bf6c2"
+      ],
+      [
+        "ח",
+        "לוח השנה",
+        "ביניים",
+        10,
+        1,
+        "4d4e886617646412aca763ca2a0ce8356ccde0d54123756b3aaf07214c6bf6c2"
+      ],
+      [
+        "ח",
+        "לוח השנה",
+        "יישום",
+        10,
+        1,
+        "4d4e886617646412aca763ca2a0ce8356ccde0d54123756b3aaf07214c6bf6c2"
+      ],
+      [
+        "ח",
+        "לוח השנה",
+        "העמקה",
+        10,
+        1,
+        "4d4e886617646412aca763ca2a0ce8356ccde0d54123756b3aaf07214c6bf6c2"
+      ],
+      [
+        "ט",
+        "לוח השנה",
+        "",
+        10,
+        1,
+        "4d4e886617646412aca763ca2a0ce8356ccde0d54123756b3aaf07214c6bf6c2"
+      ],
+      [
+        "ט",
+        "לוח השנה",
+        "בסיס",
+        10,
+        1,
+        "4d4e886617646412aca763ca2a0ce8356ccde0d54123756b3aaf07214c6bf6c2"
+      ],
+      [
+        "ט",
+        "לוח השנה",
+        "ביניים",
+        10,
+        1,
+        "4d4e886617646412aca763ca2a0ce8356ccde0d54123756b3aaf07214c6bf6c2"
+      ],
+      [
+        "ט",
+        "לוח השנה",
+        "יישום",
+        10,
+        1,
+        "4d4e886617646412aca763ca2a0ce8356ccde0d54123756b3aaf07214c6bf6c2"
+      ],
+      [
+        "ט",
+        "לוח השנה",
+        "העמקה",
+        10,
+        1,
+        "4d4e886617646412aca763ca2a0ce8356ccde0d54123756b3aaf07214c6bf6c2"
+      ],
+      [
+        "י",
+        "ערבית",
+        "",
+        12,
+        1,
+        "fc93c608a53e91a040bd439a7350d6ad512b25fc945f190174768077f0f0432c"
+      ],
+      [
+        "י",
+        "ערבית",
+        "בסיס",
+        12,
+        1,
+        "fc93c608a53e91a040bd439a7350d6ad512b25fc945f190174768077f0f0432c"
+      ],
+      [
+        "י",
+        "ערבית",
+        "ביניים",
+        12,
+        1,
+        "fc93c608a53e91a040bd439a7350d6ad512b25fc945f190174768077f0f0432c"
+      ],
+      [
+        "י",
+        "ערבית",
+        "יישום",
+        12,
+        1,
+        "fc93c608a53e91a040bd439a7350d6ad512b25fc945f190174768077f0f0432c"
+      ],
+      [
+        "י",
+        "ערבית",
+        "העמקה",
+        12,
+        1,
+        "fc93c608a53e91a040bd439a7350d6ad512b25fc945f190174768077f0f0432c"
+      ],
+      [
+        "יא",
+        "ערבית",
+        "",
+        12,
+        1,
+        "fc93c608a53e91a040bd439a7350d6ad512b25fc945f190174768077f0f0432c"
+      ],
+      [
+        "יא",
+        "ערבית",
+        "בסיס",
+        12,
+        1,
+        "fc93c608a53e91a040bd439a7350d6ad512b25fc945f190174768077f0f0432c"
+      ],
+      [
+        "יא",
+        "ערבית",
+        "ביניים",
+        12,
+        1,
+        "fc93c608a53e91a040bd439a7350d6ad512b25fc945f190174768077f0f0432c"
+      ],
+      [
+        "יא",
+        "ערבית",
+        "יישום",
+        12,
+        1,
+        "fc93c608a53e91a040bd439a7350d6ad512b25fc945f190174768077f0f0432c"
+      ],
+      [
+        "יא",
+        "ערבית",
+        "העמקה",
+        12,
+        1,
+        "fc93c608a53e91a040bd439a7350d6ad512b25fc945f190174768077f0f0432c"
+      ],
+      [
+        "יב",
+        "ערבית",
+        "",
+        12,
+        1,
+        "fc93c608a53e91a040bd439a7350d6ad512b25fc945f190174768077f0f0432c"
+      ],
+      [
+        "יב",
+        "ערבית",
+        "בסיס",
+        12,
+        1,
+        "fc93c608a53e91a040bd439a7350d6ad512b25fc945f190174768077f0f0432c"
+      ],
+      [
+        "יב",
+        "ערבית",
+        "ביניים",
+        12,
+        1,
+        "fc93c608a53e91a040bd439a7350d6ad512b25fc945f190174768077f0f0432c"
+      ],
+      [
+        "יב",
+        "ערבית",
+        "יישום",
+        12,
+        1,
+        "fc93c608a53e91a040bd439a7350d6ad512b25fc945f190174768077f0f0432c"
+      ],
+      [
+        "יב",
+        "ערבית",
+        "העמקה",
+        12,
+        1,
+        "fc93c608a53e91a040bd439a7350d6ad512b25fc945f190174768077f0f0432c"
+      ]
+    ]
+  },
+  "pendingRoadSafety": {
+    "checkedAt": "2026-12-31T19:16:23.395112+00:00",
+    "pr": 724,
+    "head": "dd6080d5e06dd276b60041aa7fbc7fc04d736d2f",
+    "mergeable": false,
+    "excluded": [
+      "/worksheets/road6-attention",
+      "/worksheets/road6-map-key",
+      "/worksheets/road6-message-test",
+      "/worksheets/road6-missing-distance",
+      "/worksheets/road6-poster",
+      "/worksheets/road6-routes",
+      "/worksheets/road6-stop-line",
+      "/learn/reaction-and-braking",
+      "/learn/road-safety-campaign",
+      "/learn/safer-school-route"
+    ],
+    "live": [
+      {
+        "level": "",
+        "paths": [
+          "/worksheets/bike-light-check-steps-in-order-g3",
+          "/worksheets/bike-light-check-table-four-bikes-g3",
+          "/worksheets/bike-light-colors-check-n13",
+          "/worksheets/bike-lights-detective-t18",
+          "/worksheets/bike-lights-when-dark-fog-rain-diary-g3",
+          "/worksheets/fair-test-clean-dusty-reflector-g3",
+          "/worksheets/hidden-bike-light-what-blocks-it-g3",
+          "/worksheets/light-source-or-reflector-sorting-g3",
+          "/worksheets/reflector-flashlight-test-n13",
+          "/worksheets/seen-for-sure-lights-limits-g3"
+        ],
+        "url": "https://kitaalef.com/worksheets?band=%D7%95&subject=%D7%91%D7%98%D7%99%D7%97%D7%95%D7%AA+%D7%91%D7%93%D7%A8%D7%9B%D7%99%D7%9D"
+      },
+      {
+        "level": "בסיס",
+        "paths": [
+          "/worksheets/bike-light-check-steps-in-order-g3",
+          "/worksheets/bike-light-check-table-four-bikes-g3",
+          "/worksheets/bike-light-colors-check-n13",
+          "/worksheets/bike-lights-detective-t18",
+          "/worksheets/bike-lights-when-dark-fog-rain-diary-g3",
+          "/worksheets/fair-test-clean-dusty-reflector-g3",
+          "/worksheets/hidden-bike-light-what-blocks-it-g3",
+          "/worksheets/light-source-or-reflector-sorting-g3",
+          "/worksheets/reflector-flashlight-test-n13",
+          "/worksheets/seen-for-sure-lights-limits-g3"
+        ],
+        "url": "https://kitaalef.com/worksheets?band=%D7%95&subject=%D7%91%D7%98%D7%99%D7%97%D7%95%D7%AA+%D7%91%D7%93%D7%A8%D7%9B%D7%99%D7%9D&level=%D7%91%D7%A1%D7%99%D7%A1"
+      },
+      {
+        "level": "ביניים",
+        "paths": [
+          "/worksheets/bike-light-check-steps-in-order-g3",
+          "/worksheets/bike-light-check-table-four-bikes-g3",
+          "/worksheets/bike-light-colors-check-n13",
+          "/worksheets/bike-lights-detective-t18",
+          "/worksheets/bike-lights-when-dark-fog-rain-diary-g3",
+          "/worksheets/fair-test-clean-dusty-reflector-g3",
+          "/worksheets/hidden-bike-light-what-blocks-it-g3",
+          "/worksheets/light-source-or-reflector-sorting-g3",
+          "/worksheets/reflector-flashlight-test-n13",
+          "/worksheets/seen-for-sure-lights-limits-g3"
+        ],
+        "url": "https://kitaalef.com/worksheets?band=%D7%95&subject=%D7%91%D7%98%D7%99%D7%97%D7%95%D7%AA+%D7%91%D7%93%D7%A8%D7%9B%D7%99%D7%9D&level=%D7%91%D7%99%D7%A0%D7%99%D7%99%D7%9D"
+      },
+      {
+        "level": "יישום",
+        "paths": [
+          "/worksheets/bike-light-check-steps-in-order-g3",
+          "/worksheets/bike-light-check-table-four-bikes-g3",
+          "/worksheets/bike-light-colors-check-n13",
+          "/worksheets/bike-lights-detective-t18",
+          "/worksheets/bike-lights-when-dark-fog-rain-diary-g3",
+          "/worksheets/fair-test-clean-dusty-reflector-g3",
+          "/worksheets/hidden-bike-light-what-blocks-it-g3",
+          "/worksheets/light-source-or-reflector-sorting-g3",
+          "/worksheets/reflector-flashlight-test-n13",
+          "/worksheets/seen-for-sure-lights-limits-g3"
+        ],
+        "url": "https://kitaalef.com/worksheets?band=%D7%95&subject=%D7%91%D7%98%D7%99%D7%97%D7%95%D7%AA+%D7%91%D7%93%D7%A8%D7%9B%D7%99%D7%9D&level=%D7%99%D7%99%D7%A9%D7%95%D7%9D"
+      },
+      {
+        "level": "העמקה",
+        "paths": [
+          "/worksheets/bike-light-check-steps-in-order-g3",
+          "/worksheets/bike-light-check-table-four-bikes-g3",
+          "/worksheets/bike-light-colors-check-n13",
+          "/worksheets/bike-lights-detective-t18",
+          "/worksheets/bike-lights-when-dark-fog-rain-diary-g3",
+          "/worksheets/fair-test-clean-dusty-reflector-g3",
+          "/worksheets/hidden-bike-light-what-blocks-it-g3",
+          "/worksheets/light-source-or-reflector-sorting-g3",
+          "/worksheets/reflector-flashlight-test-n13",
+          "/worksheets/seen-for-sure-lights-limits-g3"
+        ],
+        "url": "https://kitaalef.com/worksheets?band=%D7%95&subject=%D7%91%D7%98%D7%99%D7%97%D7%95%D7%AA+%D7%91%D7%93%D7%A8%D7%9B%D7%99%D7%9D&level=%D7%94%D7%A2%D7%9E%D7%A7%D7%94"
+      }
+    ]
+  },
+  "liveCalendar": [
+    {
+      "path": "/worksheets/calendar-ahead-of-moon-pairs-of-months-g4",
+      "lastmod": "2026-12-23",
+      "lesson": "/learn/hebrew-month-lengths-molad",
+      "lang": "he",
+      "previewSha256": "10f378e39984dc66d1e77c89e6284ca47bea60ba0fd4033d8499f15cdf3c2b28",
+      "qr": "https://kitaalef.com/worksheets/calendar-ahead-of-moon-pairs-of-months-g4"
+    },
+    {
+      "path": "/worksheets/days-between-hebrew-holidays-count-g4",
+      "lastmod": "2026-12-23",
+      "lesson": "/learn/hebrew-month-lengths-molad",
+      "lang": "he",
+      "previewSha256": "ecbe0e0791a9f2b79383f988168391d7bb93a3320c221a7698189fa0e58446d1",
+      "qr": "https://kitaalef.com/worksheets/days-between-hebrew-holidays-count-g4"
+    },
+    {
+      "path": "/worksheets/full-and-deficient-months-regular-year-g4",
+      "lastmod": "2026-12-23",
+      "lesson": "/learn/hebrew-month-lengths-molad",
+      "lang": "he",
+      "previewSha256": "307a47350a62b05208958c7433458a9cbcb2a01cf0eb14cbe43ba858e66f7e99",
+      "qr": "https://kitaalef.com/worksheets/full-and-deficient-months-regular-year-g4"
+    },
+    {
+      "path": "/worksheets/molad-parts-of-an-hour-convert-g4",
+      "lastmod": "2026-12-23",
+      "lesson": "/learn/hebrew-month-lengths-molad",
+      "lang": "he",
+      "previewSha256": "d760c8d6083554071f073ee0a62d0f72e9fb2927d805bc7a60b3d8c4c7b200a1",
+      "qr": "https://kitaalef.com/worksheets/molad-parts-of-an-hour-convert-g4"
+    },
+    {
+      "path": "/worksheets/molad-text-check-claims-and-fix-g4",
+      "lastmod": "2026-12-23",
+      "lesson": "/learn/hebrew-month-lengths-molad",
+      "lang": "he",
+      "previewSha256": "b27a0eb5e64190062d0eedf2cda6d9ed0e59479d216409cd52d9f8dcf0a5c184",
+      "qr": "https://kitaalef.com/worksheets/molad-text-check-claims-and-fix-g4"
+    },
+    {
+      "path": "/worksheets/next-molad-weekday-and-clock-time-g4",
+      "lastmod": "2026-12-23",
+      "lesson": "/learn/hebrew-month-lengths-molad",
+      "lang": "he",
+      "previewSha256": "6614bc5a2f908f587286b2b214313a354a715c34d63613a813a13d616de55c24",
+      "qr": "https://kitaalef.com/worksheets/next-molad-weekday-and-clock-time-g4"
+    },
+    {
+      "path": "/worksheets/rosh-chodesh-one-day-or-two-g4",
+      "lastmod": "2026-12-23",
+      "lesson": "/learn/hebrew-month-lengths-molad",
+      "lang": "he",
+      "previewSha256": "fb469a9ebd40b195894d7f1e7e8507533b36a75ffa74acbe583bc733fdc34e16",
+      "qr": "https://kitaalef.com/worksheets/rosh-chodesh-one-day-or-two-g4"
+    },
+    {
+      "path": "/worksheets/ru-hebrew-calendar-days-count-wr5",
+      "lastmod": "2026-12-06",
+      "lesson": "/learn/ru-hebrew-calendar-month-order",
+      "lang": "ru",
+      "previewSha256": "3fd11bab5233a8724467bdfe53330c6b419bd74eaceb5b270feeb39a25562861",
+      "qr": "https://kitaalef.com/worksheets/ru-hebrew-calendar-days-count-wr5"
+    },
+    {
+      "path": "/worksheets/ru-hebrew-months-order-quiz-wr5",
+      "lastmod": "2026-12-06",
+      "lesson": "/learn/ru-hebrew-calendar-month-order",
+      "lang": "ru",
+      "previewSha256": "af453d7e0e2b83691f99ee6d1dad7c5309da7f854b6b34bdcaf91c20f833694f",
+      "qr": "https://kitaalef.com/worksheets/ru-hebrew-months-order-quiz-wr5"
+    },
+    {
+      "path": "/worksheets/six-year-lengths-cheshvan-kislev-g4",
+      "lastmod": "2026-12-23",
+      "lesson": "/learn/hebrew-month-lengths-molad",
+      "lang": "he",
+      "previewSha256": "81754f075aa29d80a562b8e3a734ba8ed320014df92a744d87fa893cb8e0c751",
+      "qr": "https://kitaalef.com/worksheets/six-year-lengths-cheshvan-kislev-g4"
+    }
+  ],
+  "search": {
+    "at": "2026-12-31T19:27:35.254505+00:00",
+    "results": [
+      {
+        "slug": "calendar-ahead-of-moon-pairs-of-months-g4",
+        "backlink": true,
+        "titleSearch": true,
+        "filterNoindex": true
+      },
+      {
+        "slug": "days-between-hebrew-holidays-count-g4",
+        "backlink": true,
+        "titleSearch": true,
+        "filterNoindex": true,
+        "guest": {
+          "action": 401,
+          "file": 401
+        }
+      },
+      {
+        "slug": "full-and-deficient-months-regular-year-g4",
+        "backlink": true,
+        "titleSearch": true,
+        "filterNoindex": true
+      },
+      {
+        "slug": "molad-parts-of-an-hour-convert-g4",
+        "backlink": true,
+        "titleSearch": true,
+        "filterNoindex": true
+      },
+      {
+        "slug": "molad-text-check-claims-and-fix-g4",
+        "backlink": true,
+        "titleSearch": true,
+        "filterNoindex": true
+      },
+      {
+        "slug": "next-molad-weekday-and-clock-time-g4",
+        "backlink": true,
+        "titleSearch": true,
+        "filterNoindex": true
+      },
+      {
+        "slug": "rosh-chodesh-one-day-or-two-g4",
+        "backlink": true,
+        "titleSearch": true,
+        "filterNoindex": true
+      },
+      {
+        "slug": "ru-hebrew-calendar-days-count-wr5",
+        "backlink": true,
+        "titleSearch": true,
+        "filterNoindex": true
+      },
+      {
+        "slug": "ru-hebrew-months-order-quiz-wr5",
+        "backlink": true,
+        "titleSearch": true,
+        "filterNoindex": true
+      },
+      {
+        "slug": "six-year-lengths-cheshvan-kislev-g4",
+        "backlink": true,
+        "titleSearch": true,
+        "filterNoindex": true
+      }
+    ]
+  },
+  "liveBrowser": {
+    "widths": [
+      320,
+      1440
+    ],
+    "checks": 20,
+    "paths": [
+      "/worksheets/calendar-ahead-of-moon-pairs-of-months-g4",
+      "/worksheets/days-between-hebrew-holidays-count-g4",
+      "/worksheets/full-and-deficient-months-regular-year-g4",
+      "/worksheets/molad-parts-of-an-hour-convert-g4",
+      "/worksheets/molad-text-check-claims-and-fix-g4",
+      "/worksheets/next-molad-weekday-and-clock-time-g4",
+      "/worksheets/rosh-chodesh-one-day-or-two-g4",
+      "/worksheets/ru-hebrew-calendar-days-count-wr5",
+      "/worksheets/ru-hebrew-months-order-quiz-wr5",
+      "/worksheets/six-year-lengths-cheshvan-kislev-g4"
+    ],
+    "violations": 0,
+    "contrast": {
+      "check": "Computed foreground and first opaque background. With an 8% image over white, use a black image for the lower bound.",
+      "reviewed": 180,
+      "ratios": {
+        "5.46": 20,
+        "7.36": 40,
+        "12.39": 120
+      },
+      "minimum": 5.46
+    },
+    "axeWidths": [
+      320,
+      1440
+    ],
+    "browser": [
+      {
+        "width": 320,
+        "card": true,
+        "detail": true,
+        "focus": true,
+        "gate": true,
+        "violations": [],
+        "review": [
+          "color-contrast"
+        ]
+      },
+      {
+        "width": 390,
+        "card": true,
+        "detail": true,
+        "focus": true,
+        "gate": true,
+        "violations": [],
+        "review": [
+          "color-contrast"
+        ]
+      },
+      {
+        "width": 430,
+        "card": true,
+        "detail": true,
+        "focus": true,
+        "gate": true,
+        "violations": [],
+        "review": [
+          "color-contrast"
+        ]
+      },
+      {
+        "width": 768,
+        "card": true,
+        "detail": true,
+        "focus": true,
+        "gate": true,
+        "violations": [],
+        "review": [
+          "color-contrast"
+        ]
+      },
+      {
+        "width": 1440,
+        "card": true,
+        "detail": true,
+        "focus": true,
+        "gate": true,
+        "violations": [],
+        "review": [
+          "color-contrast"
+        ]
+      }
+    ],
+    "installed": {
+      "width": 500,
+      "standalone": true,
+      "url": "https://kitaalef.com/worksheets/days-between-hebrew-holidays-count-g4#stage-1",
+      "dialog": true
+    }
+  },
+  "homepage": {
+    "/learn": 2132,
+    "/worksheets": 7121,
+    "/magazine": 2260,
+    "/coloring": 400,
+    "/games": 60
+  },
+  "sitemaps": {
+    "checkedAt": "2026-12-31T19:39:12.396919+00:00",
+    "maps": {
+      "https://kitaalef.com/sitemaps/site.xml": {
+        "sha256": "7ca46f573bc5911b188e967ef4a408446348a6a9bd26f4d0e95713e1e04b7975",
+        "entries": 28
+      },
+      "https://kitaalef.com/sitemaps/learning.xml": {
+        "sha256": "da2d6f9a61114ac43d985b385ad4ee65bf38f2a828bd91c6ef7319be355bf391",
+        "entries": 2133
+      },
+      "https://kitaalef.com/sitemaps/worksheets.xml": {
+        "sha256": "da2fe36df8b71259264442d6e386496ca7cfe5b62ee800061c74db8ed06ff2c0",
+        "entries": 7292
+      },
+      "https://kitaalef.com/sitemaps/kindergarten.xml": {
+        "sha256": "c406285a7b7916fb4b03b1e6643ad403a074f582da21d9a845e646245d6ec511",
+        "entries": 402
+      },
+      "https://kitaalef.com/sitemaps/teachers.xml": {
+        "sha256": "954c310ca8339ac1e8feb9a4e6b65b6e9ee6782c89a7085f19cf4f800b0a5956",
+        "entries": 7
+      },
+      "https://kitaalef.com/sitemaps/parents.xml": {
+        "sha256": "adb91f4e6ef266bd95d1bc30113defa2f49b59396f43faf5bef09c84c7514c34",
+        "entries": 9
+      },
+      "https://kitaalef.com/sitemaps/students.xml": {
+        "sha256": "b135e0b443447426a62e78f0bfee64e35314bca735864d60597ab702c4e137c0",
+        "entries": 1
+      },
+      "https://kitaalef.com/sitemaps/exams.xml": {
+        "sha256": "6b92b1631d99035dd0178c18f4fca0ba46b359c5865cf5d726476a47415f0a13",
+        "entries": 2
+      },
+      "https://kitaalef.com/sitemaps/games.xml": {
+        "sha256": "eff904cf6255ecb7f3a7f765f0a48c60f84163782a4ca9f374b8704928e49da7",
+        "entries": 61
+      },
+      "https://kitaalef.com/sitemaps/tools.xml": {
+        "sha256": "8517b6bbb48bde3055eec39dc94cf0e3551bf01e3d25e996048a4561a3cb4f17",
+        "entries": 272
+      },
+      "https://kitaalef.com/sitemaps/calendar.xml": {
+        "sha256": "8542fe8d12487751f749fdf410c10ae8cbfd3b2723fc867a86195c8700abe119",
+        "entries": 301
+      },
+      "https://kitaalef.com/sitemaps/magazine.xml": {
+        "sha256": "5af18a30148f65a608766fc69fa669a524d8eaba526dfeba5e6dc534d878bb65",
+        "entries": 2260
+      },
+      "https://kitaalef.com/sitemaps/news.xml": {
+        "sha256": "7ba6b1ff19c4113bd6a487a5f7b0d060804a708d42d874d58b111c8c9d496862",
+        "entries": 492
+      },
+      "https://kitaalef.com/sitemaps/recent-news.xml": {
+        "sha256": "1c37b42f2fe485b262fc0bdd4d695ee8ba5c66911833887331f5197bb52ba012",
+        "entries": 80
+      },
+      "https://kitaalef.com/sitemaps/languages.xml": {
+        "sha256": "2b3544228cd750931511143e0ac5076478956a583ba93c0a2a3210ff51b771fa",
+        "entries": 18
+      }
+    },
+    "distinct": 13278,
+    "pendingPublic": 2857,
+    "restrictedMatches": 0
+  },
+  "discovery": "Public inventory {\n  '/learn': 2132,\n  '/worksheets': 7121,\n  '/magazine': 2260,\n  '/coloring': 400,\n  '/games': 60\n} Homepage [\n  '2,132שיעורים מוסברים',\n  '7,121דפי עבודה עם תשובות',\n  '2,260מדריכים במגזין',\n  '400דפי צביעה',\n  '60משחקי למידה'\n]\nChecked 15 sitemaps and 69 requested pages. Indexing unverified.",
+  "discoveryPaths": [
+    "/worksheets/calendar-ahead-of-moon-pairs-of-months-g4",
+    "/worksheets/days-between-hebrew-holidays-count-g4",
+    "/worksheets/full-and-deficient-months-regular-year-g4",
+    "/worksheets/molad-parts-of-an-hour-convert-g4",
+    "/worksheets/molad-text-check-claims-and-fix-g4",
+    "/worksheets/next-molad-weekday-and-clock-time-g4",
+    "/worksheets/rosh-chodesh-one-day-or-two-g4",
+    "/worksheets/ru-hebrew-calendar-days-count-wr5",
+    "/worksheets/ru-hebrew-months-order-quiz-wr5",
+    "/worksheets/six-year-lengths-cheshvan-kislev-g4",
+    "/learn/ru-hebrew-calendar-month-order",
+    "/learn/hebrew-month-lengths-molad",
+    "/worksheets/grades/5",
+    "/worksheets/grades/6",
+    "/worksheets/grades/7",
+    "/worksheets/grades/8",
+    "/worksheets/grades/9",
+    "/news",
+    "/news/marquette-king-service-series",
+    "/en/news",
+    "/en/news/marquette-king-service-series",
+    "/ar/news",
+    "/ar/news/marquette-king-service-series",
+    "/ru/news",
+    "/ru/news/marquette-king-service-series",
+    "/news/washu-light-magnetism",
+    "/en/news/washu-light-magnetism",
+    "/ar/news/washu-light-magnetism",
+    "/ru/news/washu-light-magnetism",
+    "/ar/news/berkeley-oakland-air-grid",
+    "/ar/news/boise-geology-mentoring",
+    "/ar/news/clemson-internship-goal",
+    "/ar/news/exeter-mistletoe-record-scale",
+    "/ar/news/gardner-degree-share",
+    "/ar/news/hilo-geography-boards",
+    "/ar/news/maui-preschool-books",
+    "/ar/news/uncg-document-wait",
+    "/ar/news/utah-sardinia-recipes",
+    "/ar/news/washu-light-patterns",
+    "/en/news/berkeley-oakland-air-grid",
+    "/en/news/boise-geology-mentoring",
+    "/en/news/clemson-internship-goal",
+    "/en/news/exeter-mistletoe-record-scale",
+    "/en/news/gardner-degree-share",
+    "/en/news/hilo-geography-boards",
+    "/en/news/maui-preschool-books",
+    "/en/news/uncg-document-wait",
+    "/en/news/utah-sardinia-recipes",
+    "/en/news/washu-light-patterns",
+    "/news/berkeley-oakland-air-grid",
+    "/news/boise-geology-mentoring",
+    "/news/clemson-internship-goal",
+    "/news/exeter-mistletoe-record-scale",
+    "/news/gardner-degree-share",
+    "/news/hilo-geography-boards",
+    "/news/maui-preschool-books",
+    "/news/uncg-document-wait",
+    "/news/utah-sardinia-recipes",
+    "/news/washu-light-patterns",
+    "/ru/news/berkeley-oakland-air-grid",
+    "/ru/news/boise-geology-mentoring",
+    "/ru/news/clemson-internship-goal",
+    "/ru/news/exeter-mistletoe-record-scale",
+    "/ru/news/gardner-degree-share",
+    "/ru/news/hilo-geography-boards",
+    "/ru/news/maui-preschool-books",
+    "/ru/news/uncg-document-wait",
+    "/ru/news/utah-sardinia-recipes",
+    "/ru/news/washu-light-patterns"
+  ],
+  "postMerge": {
+    "at": "2026-12-31T19:39:07.552317+00:00",
+    "release": "60cf3eaf82fcbee2bd990ddb1fcf3e5da4eaeb69",
+    "pages": {
+      "/worksheets/yard-committee-g56": {
+        "http": 404
+      },
+      "/worksheets/private-notes-g56": {
+        "http": 404
+      },
+      "/learn/students-have-a-say": {
+        "http": 404
+      },
+      "/worksheets/grades/5/civics": {
+        "http": 404
+      },
+      "/worksheets/grades/6/civics": {
+        "http": 404
+      },
+      "/worksheets/grades/5": {
+        "http": 200,
+        "lastmod": "2026-12-31T02:49:55.715Z"
+      },
+      "/worksheets/grades/6": {
+        "http": 200,
+        "lastmod": "2026-12-31T02:49:55.715Z"
+      },
+      "/worksheets/archive-month-tabs-g789": {
+        "http": 404
+      },
+      "/worksheets/calendar-sequence-g789": {
+        "http": 404
+      },
+      "/learn/hebrew-cycle-windows": {
+        "http": 404
+      },
+      "/worksheets/grades/7/hebrew-calendar": {
+        "http": 404
+      },
+      "/worksheets/grades/8/hebrew-calendar": {
+        "http": 404
+      },
+      "/worksheets/grades/9/hebrew-calendar": {
+        "http": 404
+      },
+      "/worksheets/grades/7": {
+        "http": 200,
+        "lastmod": "2026-12-30"
+      },
+      "/worksheets/grades/8": {
+        "http": 200,
+        "lastmod": "2026-12-30"
+      },
+      "/worksheets/grades/9": {
+        "http": 200,
+        "lastmod": "2026-12-30T16:10:46.693Z"
+      }
+    }
+  },
+  "pendingGrowth": {
+    "at": "2026-12-31T19:38:58.503936+00:00",
+    "release": "60cf3eaf82fcbee2bd990ddb1fcf3e5da4eaeb69",
+    "inventoryUnchanged": true,
+    "preMergeNewsLastmod": {
+      "/news": "2026-12-31T04:45:42.388Z",
+      "/news/gardner-degree-share": "2026-12-31T00:32:13.303Z",
+      "/en/news": "2026-12-31T04:45:42.388Z",
+      "/en/news/gardner-degree-share": "2026-12-31T00:32:13.303Z",
+      "/ar/news": "2026-12-31T04:45:42.388Z",
+      "/ar/news/gardner-degree-share": "2026-12-31T00:32:13.303Z",
+      "/ru/news": "2026-12-31T04:45:42.388Z",
+      "/ru/news/gardner-degree-share": "2026-12-31T00:32:13.303Z",
+      "/news/maui-preschool-books": "2026-12-31T00:32:11.962Z",
+      "/en/news/maui-preschool-books": "2026-12-31T00:32:11.962Z",
+      "/ar/news/maui-preschool-books": "2026-12-31T00:32:11.962Z",
+      "/ru/news/maui-preschool-books": "2026-12-31T00:32:11.962Z",
+      "/news/washu-light-patterns": "2026-12-31T01:16:21.129Z",
+      "/en/news/washu-light-patterns": "2026-12-31T01:16:21.129Z",
+      "/ar/news/washu-light-patterns": "2026-12-31T01:16:21.129Z",
+      "/ru/news/washu-light-patterns": "2026-12-31T01:16:21.129Z",
+      "/news/hilo-geography-boards": "2026-12-31T00:32:24.668Z",
+      "/en/news/hilo-geography-boards": "2026-12-31T00:32:24.668Z",
+      "/ar/news/hilo-geography-boards": "2026-12-31T00:32:24.668Z",
+      "/ru/news/hilo-geography-boards": "2026-12-31T00:32:24.668Z",
+      "/news/utah-sardinia-recipes": "2026-12-31T00:32:26.504Z",
+      "/en/news/utah-sardinia-recipes": "2026-12-31T00:32:26.504Z",
+      "/ar/news/utah-sardinia-recipes": "2026-12-31T00:32:26.504Z",
+      "/ru/news/utah-sardinia-recipes": "2026-12-31T00:32:26.504Z",
+      "/news/uncg-document-wait": "2026-12-28T23:28:47.861Z",
+      "/en/news/uncg-document-wait": "2026-12-28T23:28:47.861Z",
+      "/ar/news/uncg-document-wait": "2026-12-28T23:28:47.861Z",
+      "/ru/news/uncg-document-wait": "2026-12-28T23:28:47.861Z",
+      "/news/berkeley-oakland-air-grid": "2026-12-28T23:28:48.800Z",
+      "/en/news/berkeley-oakland-air-grid": "2026-12-28T23:28:48.800Z",
+      "/ar/news/berkeley-oakland-air-grid": "2026-12-28T23:28:48.800Z",
+      "/ru/news/berkeley-oakland-air-grid": "2026-12-28T23:28:48.800Z",
+      "/news/exeter-mistletoe-record-scale": "2026-12-27T22:45:55.787Z",
+      "/en/news/exeter-mistletoe-record-scale": "2026-12-27T22:45:55.787Z",
+      "/ar/news/exeter-mistletoe-record-scale": "2026-12-27T22:45:55.787Z",
+      "/ru/news/exeter-mistletoe-record-scale": "2026-12-27T22:45:55.787Z",
+      "/news/boise-geology-mentoring": "2026-12-27T22:46:07.234Z",
+      "/en/news/boise-geology-mentoring": "2026-12-27T22:46:07.234Z",
+      "/ar/news/boise-geology-mentoring": "2026-12-27T22:46:07.234Z",
+      "/ru/news/boise-geology-mentoring": "2026-12-27T22:46:07.234Z",
+      "/news/clemson-internship-goal": "2026-12-28T23:28:53.074Z",
+      "/en/news/clemson-internship-goal": "2026-12-28T23:28:53.074Z",
+      "/ar/news/clemson-internship-goal": "2026-12-28T23:28:53.074Z",
+      "/ru/news/clemson-internship-goal": "2026-12-28T23:28:53.074Z",
+      "/news/washu-light-magnetism": "2026-12-29T00:12:59.573Z",
+      "/en/news/washu-light-magnetism": "2026-12-29T00:12:59.573Z",
+      "/ar/news/washu-light-magnetism": "2026-12-29T00:12:59.573Z",
+      "/ru/news/washu-light-magnetism": "2026-12-29T00:12:59.573Z",
+      "/news/marquette-king-service-series": "2026-12-27T05:47:26.439Z",
+      "/en/news/marquette-king-service-series": "2026-12-27T05:47:26.439Z",
+      "/ar/news/marquette-king-service-series": "2026-12-27T05:47:26.439Z",
+      "/ru/news/marquette-king-service-series": "2026-12-27T05:47:26.439Z"
+    }
+  },
+  "pendingRevision": "2026-12-31T19:18:33.774Z",
+  "additionalUnresolvedFile": "content/completion/worksheet-civics-dec31-pending.json#additionalURLsWithoutInspectionEvidence",
+  "newPathsToInspectAfterDeployment": [
+    "/worksheets/archive-month-tabs-g789",
+    "/worksheets/calendar-sequence-g789",
+    "/learn/hebrew-cycle-windows",
+    "/worksheets/grades/7/hebrew-calendar",
+    "/worksheets/grades/8/hebrew-calendar",
+    "/worksheets/grades/9/hebrew-calendar"
+  ],
+  "providers": [
+    [
+      "2026-12-31T13:15:36.588864126Z",
+      "Search Console sitemap resubmit submitted 9 sitemap(s)"
+    ],
+    [
+      "2026-12-31T03:19:24.108148822Z",
+      "SEO coverage done 1 inspected 1 IndexNow 7262/13278 indexed"
+    ],
+    [
+      "2026-12-31T05:55:32.540981158Z",
+      "KitaAlef verified release canonicals 60cf3eaf82fcbee2bd990ddb1fcf3e5da4eaeb69 13278"
+    ],
+    [
+      "2026-12-31T05:55:35.4480188Z",
+      "IndexNow submitted {\"urls\":8,\"known\":13294}"
+    ],
+    [
+      "2026-12-31T05:55:35.256779925Z",
+      "IndexNow news catalogs {\"commit\":\"60cf3eaf82fcbee2bd990ddb1fcf3e5da4eaeb69\",\"status\":200,\"received\":\"2026-12-31T05:55:35.256Z\",\"revisions\":[{\"path\":\"/news\",\"date\":\"2026-12-31T04:45:42.388Z\"},{\"path\":\"/ar/news\",\"date\":\"2026-12-31T04:45:42.388Z\"},{\"path\":\"/en/news\",\"date\":\"2026-12-31T04:45:42.388Z\"},{\"path\":\"/ru/news\",\"date\":\"2026-12-31T04:45:42.388Z\"}]}"
+    ],
+    [
+      "2026-12-31T05:55:35.256886997Z",
+      "IndexNow news activities {\"commit\":\"60cf3eaf82fcbee2bd990ddb1fcf3e5da4eaeb69\",\"status\":200,\"received\":\"2026-12-31T05:55:35.256Z\",\"revisions\":[{\"path\":\"/news/utah-stream-cities\",\"date\":\"2026-12-31T04:45:42.388Z\"},{\"path\":\"/ar/news/utah-stream-cities\",\"date\":\"2026-12-31T04:45:42.388Z\"},{\"path\":\"/en/news/utah-stream-cities\",\"date\":\"2026-12-31T04:45:42.388Z\"},{\"path\":\"/ru/news/utah-stream-cities\",\"date\":\"2026-12-31T04:45:42.388Z\"}]}"
+    ]
+  ],
+  "providerScope": "The previous release has receipts. No fresh Google or Bing verdict is attributed to these changes.",
+  "localChecks": {
+    "scope": "Production build against isolated PostgreSQL, no production session or production PDF tickets. Both roles are synthetic. The ten prior WebP previews matched the public files.",
+    "build": "passed",
+    "focused": 25,
+    "testFiles": 243,
+    "tests": 2370,
+    "discovery": "Public inventory {\n  '/learn': 1844,\n  '/worksheets': 6623,\n  '/magazine': 251,\n  '/coloring': 400,\n  '/games': 60\n} Homepage [\n  '1,844שיעורים מוסברים',\n  '6,623דפי עבודה עם תשובות',\n  '251מדריכים במגזין',\n  '400דפי צביעה',\n  '60משחקי למידה'\n]\nChecked 15 sitemaps and 9 requested pages. Indexing unverified.",
+    "metadata": [
+      {
+        "path": "/worksheets/archive-month-tabs-g789",
+        "title": "חוצצים לארכיון החודשי בסוף מחזור של 19 שנה · דף עבודה | KitaAlef",
+        "description": "בארכיון בית הספר מכינים חוצץ לכל חודש. תכננו הזמנה לשש שנים רצופות ובדקו מה ישתנה אם יזיזו את תקופת התיעוד. דף עבודה להדפסה לכיתות ז׳–ט׳, עם תשובות.",
+        "lastmod": "2026-12-31T19:18:33.774Z"
+      },
+      {
+        "path": "/worksheets/calendar-sequence-g789",
+        "title": "שישה יומנים בלי תאריך – שחזור שנות המחזור העברי · דף עבודה",
+        "description": "על המדף עומדים שישה יומנים רצופים לפי הסדר. בכל יומן דף לכל חודש. שחזרו את מקומם במחזור בעזרת רמזים שמתקבלים בהדרגה.",
+        "lastmod": "2026-12-31T19:18:33.774Z"
+      },
+      {
+        "path": "/learn/hebrew-cycle-windows",
+        "title": "איך סופרים חודשים ברצף שנים בלוח העברי? · לוח השנה | KitaAlef",
+        "description": "שני ארכיונים שמרו תיק לכל חודש במשך שנתיים. באחד יש 24 תיקים ובשני 25. ייתכן ששניהם מלאים? עם דוגמה ברורה.",
+        "lastmod": "2026-12-31T19:18:33.774Z"
+      },
+      {
+        "path": "/worksheets/grades/7/hebrew-calendar",
+        "title": "דפי עבודה בנושא לוח השנה העברי לכיתה ז׳ להדפסה – חינם, עם פתרונות",
+        "description": "10 דפי עבודה בנושא לוח השנה העברי לכיתה ז׳ עם פתרונות. כמה דפים צריך ליומן חודשי של שנתיים? מתרגלים ספירת חודשים, שנים מעוברות וחישובי מולד.",
+        "lastmod": "2026-12-31T19:18:33.774Z"
+      },
+      {
+        "path": "/worksheets/grades/8/hebrew-calendar",
+        "title": "דפי עבודה בנושא לוח השנה העברי לכיתה ח׳ להדפסה – חינם, עם פתרונות",
+        "description": "10 דפי עבודה בנושא לוח השנה העברי לכיתה ח׳ עם פתרונות. האם שלוש שנים רצופות תמיד מכילות אותו מספר חודשים? מתרגלים ספירת חודשים, שנים מעוברות וחישובי מולד.",
+        "lastmod": "2026-12-31T19:18:33.774Z"
+      },
+      {
+        "path": "/worksheets/grades/9/hebrew-calendar",
+        "title": "דפי עבודה בנושא לוח השנה העברי לכיתה ט׳ להדפסה – חינם, עם פתרונות",
+        "description": "10 דפי עבודה בנושא לוח השנה העברי לכיתה ט׳ עם פתרונות. מה אפשר להסיק מ־62 חודשים בחמש שנים? מתרגלים ספירת חודשים, שנים מעוברות וחישובי מולד.",
+        "lastmod": "2026-12-31T19:18:33.774Z"
+      },
+      {
+        "path": "/worksheets/grades/7",
+        "title": "דפי עבודה לכיתה ז׳ להדפסה – חינם, עם פתרונות | KitaAlef",
+        "description": "1,501 דפי עבודה לכיתה ז׳ בחשבון, עברית, מדעים, אנגלית ועוד. כל דף בארבע רמות קושי, עם פתרונות להורה ולמורה, מוכן להדפסה ב-PDF וחינמי.",
+        "lastmod": "2026-12-31T19:18:33.774Z"
+      },
+      {
+        "path": "/worksheets/grades/8",
+        "title": "דפי עבודה לכיתה ח׳ להדפסה – חינם, עם פתרונות | KitaAlef",
+        "description": "1,516 דפי עבודה לכיתה ח׳ בחשבון, עברית, מדעים, אנגלית ועוד. כל דף בארבע רמות קושי, עם פתרונות להורה ולמורה, מוכן להדפסה ב-PDF וחינמי.",
+        "lastmod": "2026-12-31T19:18:33.774Z"
+      },
+      {
+        "path": "/worksheets/grades/9",
+        "title": "דפי עבודה לכיתה ט׳ להדפסה – חינם, עם פתרונות | KitaAlef",
+        "description": "1,872 דפי עבודה לכיתה ט׳ בחשבון, עברית, מדעים, אנגלית ועוד. כל דף בארבע רמות קושי, עם פתרונות להורה ולמורה, מוכן להדפסה ב-PDF וחינמי.",
+        "lastmod": "2026-12-31T19:18:33.774Z"
+      }
+    ],
+    "filters": [
+      [
+        "/worksheets?band=%D7%96&subject=%D7%9C%D7%95%D7%97+%D7%94%D7%A9%D7%A0%D7%94",
+        12
+      ],
+      [
+        "/worksheets?band=%D7%96&subject=%D7%9C%D7%95%D7%97+%D7%94%D7%A9%D7%A0%D7%94&level=%D7%91%D7%A1%D7%99%D7%A1",
+        12
+      ],
+      [
+        "/worksheets?band=%D7%96&subject=%D7%9C%D7%95%D7%97+%D7%94%D7%A9%D7%A0%D7%94&level=%D7%91%D7%99%D7%A0%D7%99%D7%99%D7%9D",
+        12
+      ],
+      [
+        "/worksheets?band=%D7%96&subject=%D7%9C%D7%95%D7%97+%D7%94%D7%A9%D7%A0%D7%94&level=%D7%99%D7%99%D7%A9%D7%95%D7%9D",
+        12
+      ],
+      [
+        "/worksheets?band=%D7%96&subject=%D7%9C%D7%95%D7%97+%D7%94%D7%A9%D7%A0%D7%94&level=%D7%94%D7%A2%D7%9E%D7%A7%D7%94",
+        12
+      ],
+      [
+        "/worksheets?band=%D7%97&subject=%D7%9C%D7%95%D7%97+%D7%94%D7%A9%D7%A0%D7%94",
+        12
+      ],
+      [
+        "/worksheets?band=%D7%97&subject=%D7%9C%D7%95%D7%97+%D7%94%D7%A9%D7%A0%D7%94&level=%D7%91%D7%A1%D7%99%D7%A1",
+        12
+      ],
+      [
+        "/worksheets?band=%D7%97&subject=%D7%9C%D7%95%D7%97+%D7%94%D7%A9%D7%A0%D7%94&level=%D7%91%D7%99%D7%A0%D7%99%D7%99%D7%9D",
+        12
+      ],
+      [
+        "/worksheets?band=%D7%97&subject=%D7%9C%D7%95%D7%97+%D7%94%D7%A9%D7%A0%D7%94&level=%D7%99%D7%99%D7%A9%D7%95%D7%9D",
+        12
+      ],
+      [
+        "/worksheets?band=%D7%97&subject=%D7%9C%D7%95%D7%97+%D7%94%D7%A9%D7%A0%D7%94&level=%D7%94%D7%A2%D7%9E%D7%A7%D7%94",
+        12
+      ],
+      [
+        "/worksheets?band=%D7%98&subject=%D7%9C%D7%95%D7%97+%D7%94%D7%A9%D7%A0%D7%94",
+        12
+      ],
+      [
+        "/worksheets?band=%D7%98&subject=%D7%9C%D7%95%D7%97+%D7%94%D7%A9%D7%A0%D7%94&level=%D7%91%D7%A1%D7%99%D7%A1",
+        12
+      ],
+      [
+        "/worksheets?band=%D7%98&subject=%D7%9C%D7%95%D7%97+%D7%94%D7%A9%D7%A0%D7%94&level=%D7%91%D7%99%D7%A0%D7%99%D7%99%D7%9D",
+        12
+      ],
+      [
+        "/worksheets?band=%D7%98&subject=%D7%9C%D7%95%D7%97+%D7%94%D7%A9%D7%A0%D7%94&level=%D7%99%D7%99%D7%A9%D7%95%D7%9D",
+        12
+      ],
+      [
+        "/worksheets?band=%D7%98&subject=%D7%9C%D7%95%D7%97+%D7%94%D7%A9%D7%A0%D7%94&level=%D7%94%D7%A2%D7%9E%D7%A7%D7%94",
+        12
+      ]
+    ],
+    "newPreviews": [
+      {
+        "slug": "archive-month-tabs-g789",
+        "sha256": "bb80f52af18afe0bc3737e50817835f9d472241dbb780883bfbbb4df110c2261"
+      },
+      {
+        "slug": "calendar-sequence-g789",
+        "sha256": "179217860fd5fd1592de596e9466037878c2b3b44e7620779d8fb8d2393cef94"
+      }
+    ],
+    "lessonSource": {
+      "lesson": "hebrew-cycle-windows",
+      "sheets": [],
+      "issuer": "רמב״ם",
+      "title": "משנה תורה, הלכות קידוש החודש, פרק ו׳, הלכות ד׳, י׳–י״א",
+      "scope": "המקור מפרט את מספר החודשים בשנה פשוטה ובשנה מעוברת ואת מקומן של שבע השנים המעוברות במחזור. סיפורי הארכיון והיומנים נכתבו לתרגול.",
+      "printLabel": "רמב״ם, הלכות קידוש החודש ו׳",
+      "url": "https://www.sefaria.org/Mishneh_Torah,_Sanctification_of_the_New_Month.6",
+      "checkedAt": "2026-12-31",
+      "sourceSha256": "134d2409cee710f05dbcd8b3091c1591cdb3b3c1ee3fd349c4a88423bbc264b9"
+    },
+    "primaryTextAPIsha256": "b5e23882fb15c1912a564a85dc7a6ca271a4cb0b42f396d22bce33301a2a311b",
+    "answers": {
+      "at": "2026-12-31T19:25:04.566993+00:00",
+      "leapPositionsFromChapter6": [
+        3,
+        6,
+        8,
+        11,
+        14,
+        17,
+        19
+      ],
+      "archiveYears": [
+        16,
+        17,
+        18,
+        19,
+        1,
+        2
+      ],
+      "months": [
+        12,
+        13,
+        12,
+        13,
+        12,
+        12
+      ],
+      "total": 74,
+      "packs": 5,
+      "shiftedTotal": 75,
+      "candidatesAfterEachClue": [
+        [
+          3,
+          6,
+          8,
+          17,
+          19
+        ],
+        [
+          3,
+          8,
+          19
+        ],
+        [
+          3,
+          8,
+          19
+        ],
+        [
+          3,
+          8,
+          19
+        ],
+        [
+          3
+        ]
+      ],
+      "lesson": 37,
+      "gradeExamples": [
+        26,
+        38,
+        37,
+        62
+      ],
+      "scope": "Independent arithmetic for both new worksheets, the lesson and the three grade examples. Spot checks of published month lengths, molad arithmetic using the given minute approximation, parts and holiday intervals."
+    },
+    "signed": [
+      {
+        "slug": "archive-month-tabs-g789",
+        "originalSHA256": "1ef483bc9bd9ced01895ca47033cf707832791785b3d9894019b9b079186e009",
+        "pages": 2,
+        "footerQR": [
+          "https://kitaalef.com/worksheets/archive-month-tabs-g789",
+          "https://kitaalef.com/worksheets/archive-month-tabs-g789"
+        ],
+        "previewMatchedBuild": true,
+        "previewQR": "https://kitaalef.com/worksheets/archive-month-tabs-g789",
+        "guest": 401,
+        "crossAccount": 403,
+        "owner": 200,
+        "noStore": true,
+        "noindex": true
+      },
+      {
+        "slug": "calendar-sequence-g789",
+        "originalSHA256": "aba4ac5d2bfb17cd1cd411b04f5fdabbf1ec9a51018c2eaaaf70ce383be384b2",
+        "pages": 2,
+        "footerQR": [
+          "https://kitaalef.com/worksheets/calendar-sequence-g789",
+          "https://kitaalef.com/worksheets/calendar-sequence-g789"
+        ],
+        "previewMatchedBuild": true,
+        "previewQR": "https://kitaalef.com/worksheets/calendar-sequence-g789",
+        "guest": 401,
+        "crossAccount": 403,
+        "owner": 200,
+        "noStore": true,
+        "noindex": true
+      }
+    ],
+    "existingSigned": [
+      {
+        "slug": "calendar-ahead-of-moon-pairs-of-months-g4",
+        "originalSHA256": "5d3fac47f4b384ac479412b5ecc0d08dfe1db466aacbfcc2570c15134688df5f",
+        "pages": 2,
+        "footerQR": [
+          "https://kitaalef.com/worksheets/calendar-ahead-of-moon-pairs-of-months-g4",
+          "https://kitaalef.com/worksheets/calendar-ahead-of-moon-pairs-of-months-g4"
+        ],
+        "previewMatchedLive": true,
+        "previewQR": "https://kitaalef.com/worksheets/calendar-ahead-of-moon-pairs-of-months-g4",
+        "guest": 401,
+        "crossAccount": 403,
+        "owner": 200,
+        "noStore": true,
+        "noindex": true
+      },
+      {
+        "slug": "days-between-hebrew-holidays-count-g4",
+        "originalSHA256": "ecb865db3d71b97b79ec7a9bfffae0a4254a34a15a9fd53f781f99e044987ef8",
+        "pages": 2,
+        "footerQR": [
+          "https://kitaalef.com/worksheets/days-between-hebrew-holidays-count-g4",
+          "https://kitaalef.com/worksheets/days-between-hebrew-holidays-count-g4"
+        ],
+        "previewMatchedLive": true,
+        "previewQR": "https://kitaalef.com/worksheets/days-between-hebrew-holidays-count-g4",
+        "guest": 401,
+        "crossAccount": 403,
+        "owner": 200,
+        "noStore": true,
+        "noindex": true
+      },
+      {
+        "slug": "full-and-deficient-months-regular-year-g4",
+        "originalSHA256": "4bcaf49839d5fd3a1fd0091d4c5be8e0c1379d8197201afec4af107d81f93f6a",
+        "pages": 2,
+        "footerQR": [
+          "https://kitaalef.com/worksheets/full-and-deficient-months-regular-year-g4",
+          "https://kitaalef.com/worksheets/full-and-deficient-months-regular-year-g4"
+        ],
+        "previewMatchedLive": true,
+        "previewQR": "https://kitaalef.com/worksheets/full-and-deficient-months-regular-year-g4",
+        "guest": 401,
+        "crossAccount": 403,
+        "owner": 200,
+        "noStore": true,
+        "noindex": true
+      },
+      {
+        "slug": "molad-parts-of-an-hour-convert-g4",
+        "originalSHA256": "649f45bb266ac2bfa17cb605a4a035eb506429dd12419e5bd6efdf4f1023d050",
+        "pages": 2,
+        "footerQR": [
+          "https://kitaalef.com/worksheets/molad-parts-of-an-hour-convert-g4",
+          "https://kitaalef.com/worksheets/molad-parts-of-an-hour-convert-g4"
+        ],
+        "previewMatchedLive": true,
+        "previewQR": "https://kitaalef.com/worksheets/molad-parts-of-an-hour-convert-g4",
+        "guest": 401,
+        "crossAccount": 403,
+        "owner": 200,
+        "noStore": true,
+        "noindex": true
+      },
+      {
+        "slug": "molad-text-check-claims-and-fix-g4",
+        "originalSHA256": "7f29d94394e35191dba0aa555f0134787f2b28ac5e3b33d3cd75155bfc4ec33c",
+        "pages": 2,
+        "footerQR": [
+          "https://kitaalef.com/worksheets/molad-text-check-claims-and-fix-g4",
+          "https://kitaalef.com/worksheets/molad-text-check-claims-and-fix-g4"
+        ],
+        "previewMatchedLive": true,
+        "previewQR": "https://kitaalef.com/worksheets/molad-text-check-claims-and-fix-g4",
+        "guest": 401,
+        "crossAccount": 403,
+        "owner": 200,
+        "noStore": true,
+        "noindex": true
+      },
+      {
+        "slug": "next-molad-weekday-and-clock-time-g4",
+        "originalSHA256": "e723afa241e075d9cf28526eb93fc0e33eef3d636367f4c523a50bd25be5a8db",
+        "pages": 2,
+        "footerQR": [
+          "https://kitaalef.com/worksheets/next-molad-weekday-and-clock-time-g4",
+          "https://kitaalef.com/worksheets/next-molad-weekday-and-clock-time-g4"
+        ],
+        "previewMatchedLive": true,
+        "previewQR": "https://kitaalef.com/worksheets/next-molad-weekday-and-clock-time-g4",
+        "guest": 401,
+        "crossAccount": 403,
+        "owner": 200,
+        "noStore": true,
+        "noindex": true
+      },
+      {
+        "slug": "rosh-chodesh-one-day-or-two-g4",
+        "originalSHA256": "70e9d9739050acab089bc2c7cdc65f2d07f8708a7991c812989353d0ad6ed436",
+        "pages": 2,
+        "footerQR": [
+          "https://kitaalef.com/worksheets/rosh-chodesh-one-day-or-two-g4",
+          "https://kitaalef.com/worksheets/rosh-chodesh-one-day-or-two-g4"
+        ],
+        "previewMatchedLive": true,
+        "previewQR": "https://kitaalef.com/worksheets/rosh-chodesh-one-day-or-two-g4",
+        "guest": 401,
+        "crossAccount": 403,
+        "owner": 200,
+        "noStore": true,
+        "noindex": true
+      },
+      {
+        "slug": "ru-hebrew-calendar-days-count-wr5",
+        "originalSHA256": "eb2c8275355cd318c42ea7421de82a1c70d74c878f86dc87d74ebebede5a2d46",
+        "pages": 2,
+        "footerQR": [
+          "https://kitaalef.com/worksheets/ru-hebrew-calendar-days-count-wr5",
+          "https://kitaalef.com/worksheets/ru-hebrew-calendar-days-count-wr5"
+        ],
+        "previewMatchedLive": true,
+        "previewQR": "https://kitaalef.com/worksheets/ru-hebrew-calendar-days-count-wr5",
+        "guest": 401,
+        "crossAccount": 403,
+        "owner": 200,
+        "noStore": true,
+        "noindex": true
+      },
+      {
+        "slug": "ru-hebrew-months-order-quiz-wr5",
+        "originalSHA256": "f567393baa33bbd3bd47af30afb34d2843125b8d223e475bf08b23427855b828",
+        "pages": 2,
+        "footerQR": [
+          "https://kitaalef.com/worksheets/ru-hebrew-months-order-quiz-wr5",
+          "https://kitaalef.com/worksheets/ru-hebrew-months-order-quiz-wr5"
+        ],
+        "previewMatchedLive": true,
+        "previewQR": "https://kitaalef.com/worksheets/ru-hebrew-months-order-quiz-wr5",
+        "guest": 401,
+        "crossAccount": 403,
+        "owner": 200,
+        "noStore": true,
+        "noindex": true
+      },
+      {
+        "slug": "six-year-lengths-cheshvan-kislev-g4",
+        "originalSHA256": "e13693a07ba8a4ab939b595f8cec517babfc779cd4595aacbab2e55e967eee15",
+        "pages": 2,
+        "footerQR": [
+          "https://kitaalef.com/worksheets/six-year-lengths-cheshvan-kislev-g4",
+          "https://kitaalef.com/worksheets/six-year-lengths-cheshvan-kislev-g4"
+        ],
+        "previewMatchedLive": true,
+        "previewQR": "https://kitaalef.com/worksheets/six-year-lengths-cheshvan-kislev-g4",
+        "guest": 401,
+        "crossAccount": 403,
+        "owner": 200,
+        "noStore": true,
+        "noindex": true
+      }
+    ],
+    "browser": {
+      "widths": [
+        320,
+        390,
+        430,
+        768,
+        1440
+      ],
+      "checks": 45,
+      "paths": [
+        "/learn/hebrew-cycle-windows",
+        "/worksheets/archive-month-tabs-g789",
+        "/worksheets/calendar-sequence-g789",
+        "/worksheets/grades/7",
+        "/worksheets/grades/7/hebrew-calendar",
+        "/worksheets/grades/8",
+        "/worksheets/grades/8/hebrew-calendar",
+        "/worksheets/grades/9",
+        "/worksheets/grades/9/hebrew-calendar"
+      ],
+      "violations": 0,
+      "contrast": {
+        "check": "Computed foreground and first opaque background. With an 8% image over white, use a black image for the lower bound.",
+        "reviewed": 44,
+        "ratios": {
+          "5.46": 6,
+          "7.36": 12,
+          "12.39": 24,
+          "14.02": 2
+        },
+        "minimum": 5.46
+      },
+      "axeWidths": [
+        320,
+        1440
+      ],
+      "browser": [
+        {
+          "width": 320,
+          "card": true,
+          "detail": true,
+          "focus": true,
+          "gate": true,
+          "violations": [],
+          "review": [
+            "color-contrast"
+          ]
+        },
+        {
+          "width": 390,
+          "card": true,
+          "detail": true,
+          "focus": true,
+          "gate": true,
+          "violations": [],
+          "review": [
+            "color-contrast"
+          ]
+        },
+        {
+          "width": 430,
+          "card": true,
+          "detail": true,
+          "focus": true,
+          "gate": true,
+          "violations": [],
+          "review": [
+            "color-contrast"
+          ]
+        },
+        {
+          "width": 768,
+          "card": true,
+          "detail": true,
+          "focus": true,
+          "gate": true,
+          "violations": [],
+          "review": [
+            "color-contrast"
+          ]
+        },
+        {
+          "width": 1440,
+          "card": true,
+          "detail": true,
+          "focus": true,
+          "gate": true,
+          "violations": [],
+          "review": [
+            "color-contrast"
+          ]
+        }
+      ],
+      "installed": {
+        "width": 500,
+        "standalone": true,
+        "url": "/worksheets/archive-month-tabs-g789#stage-1",
+        "dialog": true
+      }
+    },
+    "indexNow": {
+      "at": "2026-12-31T19:26:43.842Z",
+      "gradeRevisions": [
+        "/worksheets/grades/7",
+        "/worksheets/grades/7/hebrew-calendar",
+        "/worksheets/grades/8",
+        "/worksheets/grades/8/hebrew-calendar",
+        "/worksheets/grades/9",
+        "/worksheets/grades/9/hebrew-calendar"
+      ],
+      "lesson": "/learn/hebrew-cycle-windows",
+      "standalone": [
+        "/worksheets/archive-month-tabs-g789",
+        "/worksheets/calendar-sequence-g789"
+      ],
+      "scope": "Local sitemap and IndexNow rule check. No submissions."
+    }
+  }
+}
