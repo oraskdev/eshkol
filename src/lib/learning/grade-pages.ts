@@ -22,6 +22,7 @@ export const findGradePage = (slug: string) => GRADE_PAGES.find((g) => g.slug ==
 export const HANUKKAH = /חנוכ|סביבון|סופגני|מכבי|חשמונא|פך השמן|פך שמן/;
 
 /** Subject-by-grade pages: "/worksheets/grades/<grade>/<subject>", only where enough sheets exist. */
+export const SPACE_GRADES = ["4", "5", "6"] as const;
 export const GRADE_SUBJECTS = [
   { slug: "math", label: "מתמטיקה", phrase: (g: string) => (/^(גן|[א-ו])$/.test(g) ? "בחשבון" : "במתמטיקה") },
   { slug: "hebrew", label: "עברית", phrase: () => "בעברית" },
@@ -33,7 +34,7 @@ export const GRADE_SUBJECTS = [
   { slug: "astronomy", label: "אסטרונומיה", phrase: () => "באסטרונומיה" },
   { slug: "chemistry", label: "כימיה", phrase: () => "בכימיה" },
   { slug: "road-safety", label: "בטיחות בדרכים", phrase: () => "בנושא בטיחות בדרכים" },
-  { slug: "space-science", label: "מדע וחלל", phrase: () => "במדע וחלל", grades: ["4", "5", "6"] },
+  { slug: "space-science", label: "מדע וחלל", phrase: () => "במדע וחלל", grades: SPACE_GRADES },
   { slug: "study-skills", label: "מיומנויות למידה", phrase: () => "במיומנויות למידה", grades: ["4", "5", "6", "7", "8", "9", "10", "11", "12"] },
   { slug: "statistics", label: "סטטיסטיקה", phrase: () => "בסטטיסטיקה וקריאת דיאגרמות", grades: ["4", "5", "6"] },
   { slug: "measurement", label: "מדידה וזמן", phrase: () => "במדידת אורך וזמן", grades: ["1"] },

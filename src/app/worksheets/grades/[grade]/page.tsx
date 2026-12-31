@@ -4,7 +4,7 @@ import { SiteFrame } from "@/components/marketing/SiteFrame";
 import { worksheetEntries, matchWorksheet } from "@/lib/learning/worksheet-filters";
 import { allResources } from "@/lib/learning/catalog";
 import { matchesLearningBand } from "@/lib/learning/search";
-import { GRADE_PAGES, findGradePage, gradePath } from "@/lib/learning/grade-pages";
+import { SPACE_GRADES, GRADE_PAGES, findGradePage, gradePath } from "@/lib/learning/grade-pages";
 import { SITE, publicMetadata } from "@/lib/public-site";
 import { gradeSubjectPages } from "@/lib/learning/grade-subjects";
 
@@ -29,20 +29,23 @@ function collect(slug: string) {
   const lessons = allResources().filter(
     (r) => !r.lang && matchesLearningBand(r.band, g.band),
   );
-  return { g, sheets, subjects, lessons };
+  const spacePath = SPACE_GRADES.some(grade => grade === g.slug) ? gradePath(g) + "/space-science" : null;
+  return { g, sheets, subjects, lessons, spacePath };
 }
 
 export async function generateMetadata({ params }: Props) {
-  const { g, sheets } = collect((await params).grade);
+  const { g, sheets, spacePath } = collect((await params).grade);
   return publicMetadata(
     gradePath(g),
     `דפי עבודה ${g.name} להדפסה – חינם, עם פתרונות | KitaAlef`,
-    `${sheets.length.toLocaleString("he-IL")} דפי עבודה ${g.name} בחשבון, עברית, מדעים, אנגלית ועוד. כל דף בארבע רמות קושי, עם פתרונות להורה ולמורה, מוכן להדפסה ב-PDF וחינמי.`,
+    spacePath
+      ? `${sheets.length.toLocaleString("he-IL")} דפי עבודה ${g.name} להדפסה עם פתרונות. בחרו לפי מקצוע ורמת קושי. במדע וחלל תמצאו תרגול על מופעי הירח ועל אורך השנה בכוכבי הלכת.`
+      : `${sheets.length.toLocaleString("he-IL")} דפי עבודה ${g.name} בחשבון, עברית, מדעים, אנגלית ועוד. כל דף בארבע רמות קושי, עם פתרונות להורה ולמורה, מוכן להדפסה ב-PDF וחינמי.`,
   );
 }
 
 export default async function Page({ params }: Props) {
-  const { g, sheets, subjects, lessons } = collect((await params).grade);
+  const { g, sheets, subjects, lessons, spacePath } = collect((await params).grade);
   const shown = subjects.flatMap(([, list]) => list.slice(0, 12));
   const i = GRADE_PAGES.findIndex((x) => x.slug === g.slug);
   const near = [GRADE_PAGES[i - 1], GRADE_PAGES[i + 1]].filter(Boolean);
@@ -54,11 +57,19 @@ export default async function Page({ params }: Props) {
         </nav>
         <header className="hub-banner">
           <h1>דפי עבודה {g.name} להדפסה</h1>
-          <p>
-            {sheets.length.toLocaleString("he-IL")} דפי עבודה חינמיים {g.name}, מסודרים לפי מקצוע. בכל דף ארבע
-            רמות: בסיסי, ביניים, יישום והעמקה, ופתרונות מלאים להורה או למורה. אפשר להדפיס, להוריד כ-PDF או לשתף
-            עם הכיתה.
-          </p>
+          {spacePath ? (
+            <p>
+              {sheets.length.toLocaleString("he-IL")} דפי עבודה חינמיים {g.name} לפי מקצוע, עם פתרונות להדפסה.
+              יש דפים שמתמקדים ברמה אחת ודפים שמתקדמים מבסיס להעמקה.{" "}
+              <Link href={spacePath}>איך משווים בין אורכי השנים בכוכבי הלכת?</Link>
+            </p>
+          ) : (
+            <p>
+              {sheets.length.toLocaleString("he-IL")} דפי עבודה חינמיים {g.name}, מסודרים לפי מקצוע. בכל דף ארבע
+              רמות: בסיסי, ביניים, יישום והעמקה, ופתרונות מלאים להורה או למורה. אפשר להדפיס, להוריד כ-PDF או לשתף
+              עם הכיתה.
+            </p>
+          )}
         </header>
         {g.slug === "1" && <Link href="/parents/kita-alef">למשחקי אותיות, קריאה וחשבון לכיתה א׳</Link>}
         <nav className="grade-links" aria-label="דפי עבודה לפי מקצוע">
