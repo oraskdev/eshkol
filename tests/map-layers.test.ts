@@ -69,6 +69,7 @@ it("counts reviewed originals outside the rolling window and separates quiet, he
   expect(html.match(/לא פורסמו כתבות/g)).toHaveLength(6);
   expect(html.match(/href="[^"]+"/g)).toEqual([
     'href="#activity-gap-2026-12-24"',
+    'href="/news/utah-two-guitars"', // Publisher group, also available below by date.
     ...LOCALES.map(locale => 'href="' + localePath(locale, "/news/hilo-geography-boards") + '#map-layers"'),
     'href="/news/utah-two-guitars"',
   ]);

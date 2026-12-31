@@ -55,7 +55,7 @@ it("groups ready stories once per source with distinct Jerusalem dates and isola
     {...article("meiji-cultural-return",29),status:"DRAFT"},
   ]});
   const { previous } = await newsEditionReport(now);
-  expect(weeklyActivitySources(previous)).toEqual([
+  expect(weeklyActivitySources(previous).map(({host,stories,dates}) => ({ host, stories, dates }))).toEqual([
     {host:"attheu.utah.edu", stories:2, dates:1},
     {host:null, stories:1, dates:1},
   ]);
