@@ -4186,7 +4186,7 @@
     "pendingInspectionFile": "content/completion/credential-lab-dec27-live.json#activeInspectionPaths"
   },
   "worksheetReleaseRecheck": {
-    "checkedAt": "2026-12-31T03:57:45+00:00",
+    "checkedAt": "2026-12-31T04:11:04+00:00",
     "release": "fc6b18ce2e3f8a636788fc44d9d35abe563a713b",
     "report": "docs/KitaAlef-PLANETARY-YEARS-2026-12-31.md",
     "evidence": "content/completion/worksheet-fc6b18ce-live.json",
@@ -4211,7 +4211,31 @@
     "indexNowBatchStatus": 200,
     "indexNowSubmitted": 9,
     "initialIndexNowSubmitted": 12,
-    "googleInspection": "No individual verdicts for these 12 paths are available. Retain the existing queue."
+    "googleInspection": "No individual verdicts for these 12 paths are available. Retain the existing queue.",
+    "independentRecheck": {
+      "checkedAt": "2026-12-31T04:11:04+00:00",
+      "release": "fc6b18ce2e3f8a636788fc44d9d35abe563a713b",
+      "base": "f39f738a5d7145e19342f2cfd06b7c7b530178aa",
+      "note": "Rechecked both archived PDF hashes against the signed-download receipts. All four footer QR codes and both live preview codes resolved to the expected worksheet URLs. No production login.",
+      "apiUnique": 7121,
+      "eligibleUnique": 7109,
+      "matchedTaskMinimum": 10,
+      "eligibleUnions": 630,
+      "filterChecks": {
+        "atMinimum": 119,
+        "languageReview": 50,
+        "space": 15,
+        "roadSafety": 5
+      },
+      "sitemaps": 15,
+      "discoveryPaths": 12,
+      "widthChecks": 60,
+      "minimumReviewedContrast": 5.46,
+      "providerEvidence": "content/completion/worksheet-fc6b18ce-live.json#providerReceipts",
+      "unresolved": 2857,
+      "inspectionUTC": "2026-12-31T03:19:24.108148822Z",
+      "worksheetInventoryUnchanged": true
+    }
   },
   "studyWindowVerification": {
     "verifiedAt": "2026-12-27T17:13:03.471309+00:00",

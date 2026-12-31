@@ -98,6 +98,37 @@ Thirteen worksheets have a linked lesson that misses at least one assigned grade
 - Tested the twelve paths at 320, 390, 430, 768 and 1440 px in Chromium, with automated accessibility checks at the two extremes, keyboard checks and desktop PWA installation. Mobile sizes used emulation.
 - Verified the 15 science and space filters, two title searches, grade links, worksheet and lesson metadata, December 31 UTC modification times and indexable self-canonicals. Filter and search pages carry noindex and point to the catalog. Checked all 14 regular sitemap children and the News child. Homepage totals matched the catalogs with 7,121 worksheets, 2,132 lessons, 2,260 magazine entries, 400 coloring pages and 60 games.
 
+## Independent coverage check · 2026-12-31 04:11 UTC
+
+Render still served `fc6b18ce`. The handoff and production branches both pointed to `f39f738a`, which added release records only. The live API, worksheet and lesson sitemaps, age assignments, task counts and all 630 sets of distinct worksheet URLs matched the [release evidence](../content/completion/worksheet-fc6b18ce-live.json). The separate list of 2,141 pairs needing curriculum review has no effect on completion.
+
+Each row counts a subject once per cohort. A difficulty group counts only its own worksheets. The all-level count uses the union of their URLs. All groups passed. Columns showing exactly ten identify the groups where losing a worksheet could affect coverage.
+
+| Cohort | Eligible subjects | Difficulty groups | Groups at ten | Unions at ten | Pairs awaiting review |
+| --- | ---: | ---: | ---: | ---: | ---: |
+| א | 18 | 72 | 30 | 3 | 145 |
+| ב | 27 | 108 | 52 | 10 | 136 |
+| ג | 34 | 136 | 44 | 8 | 129 |
+| ד | 49 | 196 | 63 | 6 | 114 |
+| ה | 50 | 200 | 63 | 7 | 113 |
+| ו | 50 | 200 | 62 | 7 | 113 |
+| ז | 59 | 236 | 93 | 3 | 104 |
+| ח | 59 | 236 | 97 | 4 | 104 |
+| ט | 61 | 244 | 96 | 6 | 102 |
+| י | 44 | 176 | 74 | 11 | 119 |
+| יא | 44 | 176 | 74 | 11 | 119 |
+| יב | 44 | 176 | 74 | 11 | 119 |
+| אקדמיה | 21 | 84 | 58 | 4 | 142 |
+| גן 5–6 | 21 | 84 | 51 | 9 | 142 |
+| גן 3–4 | 18 | 72 | 51 | 8 | 145 |
+| גן 4–5 | 22 | 88 | 55 | 8 | 141 |
+| גן 2–3 | 9 | 36 | 18 | 3 | 154 |
+| Total | 630 | 2,520 | 1,055 | 119 | 2,141 |
+
+I rechecked all 119 public result sets at the minimum, 50 filters from the language review, 15 science and space filters and five grade 6 road safety filters. PR #724 still conflicts. Its seven proposed worksheets and three lessons remain unpublished and excluded. The four QR footers on the two archived originals decoded to their public worksheet URLs. The files matched the isolated signed-download hashes. Both production previews matched and all six guest requests returned 401. No production account was used.
+
+All five homepage counts matched the catalogs. The 14 regular sitemap files and News passed, as did all 12 canonical pages, 60 layout checks, accessibility checks and the installed Chromium PWA. The latest provider receipts below are unchanged. All 2,857 unresolved paths remain in the shared tracker. This check did not republish content, change lastmod or submit URLs.
+
 ## Search provider receipts
 
 The existing Search Console job logged nine sitemap submissions on December 30 at 12:30 UTC. On December 31 at 03:19 UTC the quota-limited job reported one inspection and 7,262 of 13,278 URLs indexed in aggregate. The receipt does not identify the URL or give a verdict for any of the twelve changed paths.
