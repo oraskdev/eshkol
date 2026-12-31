@@ -35,6 +35,13 @@ export const bridgeRouteTitle = {
   ru: "Карта мостов · Какой путь до библиотеки короче?",
 } satisfies Record<Locale, string>;
 
+export const streamMeansTitle = {
+  he: "ממוצעים · איך שתי מגמות הפוכות נעלמות כשמאחדים נתונים?",
+  en: "Averages · How can two opposite trends disappear when we combine data?",
+  ar: "المتوسطات · كيف يختفي اتجاهان متعاكسان عند دمج البيانات؟",
+  ru: "Средние значения · Как при объединении данных исчезают две противоположные тенденции?",
+} satisfies Record<Locale, string>;
+
 export const grantYearsTitle = {
   he: "תקציב שנתי · איך משווים מענקים לתקופות שונות?",
   en: "Annual budget · How do you compare grants of different lengths?",
@@ -58,6 +65,7 @@ export const archiveEvidenceTitle = {
 
 // Expose a link only after matching its public story in the requested language.
 export const activities = [
+  { slug: "utah-stream-cities", anchor: "stream-means", title: streamMeansTitle },
   { slug: "hawaii-agriculture-grants", anchor: "grant-years", title: grantYearsTitle },
   { slug: "manoa-followup-student-study", anchor: "follow-up", title: followUpTitle },
   { slug: "colby-senate-archive", anchor: "archive-evidence", title: archiveEvidenceTitle },

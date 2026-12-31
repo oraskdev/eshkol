@@ -24,6 +24,7 @@ import { PixelLab } from "./PixelLab";
 import { editionRevision, modifiedDate, editionsFor, newsAuthor, newsCopy } from "@/lib/editorial/news-editions";
 import { localePath, OG_LOCALE, dirOf } from "@/lib/i18n/config";
 import { DiceLab } from "./DiceLab";
+import { StreamMeans } from "./StreamMeans";
 import { GrantYears } from "./GrantYears";
 import { FollowUp } from "./FollowUp";
 import { ArchiveEvidence } from "./ArchiveEvidence";
@@ -231,6 +232,7 @@ export async function Story({
             <p>{isolateMath(s.text)}</p>
           </section>
         ))}
+        {channel === "news" && slug === "utah-stream-cities" && editionsFor(original) && <StreamMeans locale={t.locale} />}
         {channel === "news" && slug === "hawaii-agriculture-grants" && editionsFor(original) && <GrantYears locale={t.locale} />}
         {channel === "news" && slug === "manoa-followup-student-study" && editionsFor(original) && <FollowUp locale={t.locale} />}
         {channel === "news" && slug === "colby-senate-archive" && editionsFor(original) && <ArchiveEvidence locale={t.locale} />}
