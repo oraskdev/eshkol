@@ -24,6 +24,7 @@ import { PixelLab } from "./PixelLab";
 import { editionRevision, modifiedDate, editionsFor, newsAuthor, newsCopy } from "@/lib/editorial/news-editions";
 import { localePath, OG_LOCALE, dirOf } from "@/lib/i18n/config";
 import { DiceLab } from "./DiceLab";
+import { StripScale } from "./StripScale";
 import { MonitorDays } from "./MonitorDays";
 import { WaitRanges } from "./WaitRanges";
 import { RecipeScale } from "./RecipeScale";
@@ -241,6 +242,7 @@ export async function Story({
         ))}
         {channel === "news" && slug === "utah-stream-cities" && editionsFor(original) && <StreamMeans locale={t.locale} />}
         {channel === "news" && slug === "gardner-degree-share" && editionsFor(original) && <DegreeShare locale={t.locale} />}
+        {channel === "news" && slug === "exeter-mistletoe-record-scale" && editionsFor(original) && <StripScale locale={t.locale} />}
         {channel === "news" && slug === "berkeley-oakland-air-grid" && editionsFor(original) && <MonitorDays locale={t.locale} />}
         {channel === "news" && slug === "uncg-document-wait" && editionsFor(original) && <WaitRanges locale={t.locale} />}
         {channel === "news" && slug === "utah-sardinia-recipes" && editionsFor(original) && <RecipeScale locale={t.locale} />}

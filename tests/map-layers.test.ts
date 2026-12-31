@@ -67,6 +67,10 @@ it("counts reviewed originals outside the rolling window and separates quiet, he
   const html = renderToStaticMarkup(createElement(ActivityWeek,{days:previous}));
   expect(html).toContain("עם תרגול מקושר 1 מתוך 2");
   expect(html.match(/לא פורסמו כתבות/g)).toHaveLength(6);
-  expect(html.match(/href="[^"]+"/g)).toEqual(['href="#activity-gap-2026-12-24"', 'href="/news/hilo-geography-boards#map-layers"', 'href="/news/utah-two-guitars"']);
+  expect(html.match(/href="[^"]+"/g)).toEqual([
+    'href="#activity-gap-2026-12-24"',
+    ...LOCALES.map(locale => 'href="' + localePath(locale, "/news/hilo-geography-boards") + '#map-layers"'),
+    'href="/news/utah-two-guitars"',
+  ]);
   expect(renderToStaticMarkup(createElement(ActivityWeek,{days:null}))).toContain('role="status"');
 });

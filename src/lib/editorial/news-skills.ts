@@ -53,7 +53,7 @@ export const newsSkills: Skill[] = [
     },
   },
   {
-    anchors: ["recipe-scale"],
+    anchors: ["recipe-scale", "strip-scale"],
     copy: {
       he: ["יחס וכמויות", "לשלוש כוסות משקה דרושים 90 מ״ל מיץ. כמה מ״ל מיץ צריך לחמש כוסות באותו גודל ובאותו ריכוז?", "מחלקים 90 ב־3 ומקבלים 30 מ״ל מיץ לכוס. לחמש כוסות נצטרך 150 מ״ל מיץ."],
       en: ["Ratios and quantities", "Three glasses of punch use 90 ml of juice. How much juice makes five glasses of the same size and strength?", "Divide 90 by 3 for 30 ml of juice per glass. Five glasses need 150 ml of juice."],

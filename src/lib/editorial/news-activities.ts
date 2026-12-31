@@ -35,6 +35,13 @@ export const bridgeRouteTitle = {
   ru: "Карта мостов · Какой путь до библиотеки короче?",
 } satisfies Record<Locale, string>;
 
+export const stripScaleTitle = {
+  he: "יחס וקנה מידה · מה פירוש יותר מפי 30?",
+  en: "Ratios and scale · What does more than 30 times mean?",
+  ar: "النسبة ومقياس الرسم · ماذا يعني أكثر من 30 ضعفًا؟",
+  ru: "Отношения и масштаб · Что значит «более чем в 30 раз»?",
+} satisfies Record<Locale, string>;
+
 export const monitorDaysTitle = {
   he: "מדידות לאורך מסלול · כמה נתונים חסרים?",
   en: "Measurements along a route · How many readings are missing?",
@@ -114,6 +121,7 @@ export const archiveEvidenceTitle = {
 
 // Expose a link only after matching its public story in the requested language.
 export const activities = [
+  { slug: "exeter-mistletoe-record-scale", anchor: "strip-scale", title: stripScaleTitle },
   { slug: "berkeley-oakland-air-grid", anchor: "monitor-days", title: monitorDaysTitle },
   { slug: "uncg-document-wait", anchor: "wait-ranges", title: waitRangesTitle },
   { slug: "utah-sardinia-recipes", anchor: "recipe-scale", title: recipeScaleTitle },
