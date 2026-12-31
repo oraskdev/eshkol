@@ -190,9 +190,11 @@ export function ActivityWeek({ days }: { days: EditionReport["previous"] | null 
     {sources.length > 0 && <details id="week-activity-sources">
       <summary>כתבות ללא תרגול לפי מקור · {complete - linked} כתבות בארבע שפות</summary>
       <p>כל כתבה נספרת פעם אחת. ימי הפרסום נספרים בנפרד לכל מקור. המקור מזוהה רק אם הקישור בפרסום תואם למקור שנבדק.</p>
-      <ul>{sources.map(({ host, stories, dates, articles }) => <li key={host ?? "unmatched"}>
+      <p>לכל מקור מוצג מספר הכתבות ללא תרגול מתוך כלל הכתבות שלו שפורסמו בארבע השפות באותו שבוע. ימי הפרסום נספרים רק לכתבות ללא תרגול.</p>
+      <ul>{sources.map(({ host, stories, dates, articles, complete: total }) => <li key={host ?? "unmatched"}>
         <strong>{host ? <bdi dir="ltr">{host}</bdi> : "ללא התאמה למקור שנבדק"}</strong>
         {" · "}כתבות {stories} · ימי פרסום {dates}
+        {total !== null && <p>ללא תרגול מקושר {stories} מתוך {total} · עם תרגול {total - stories}</p>}
         <details>
           <summary>פתיחת כתבות ללא תרגול · <bdi>{host ?? "ללא התאמה למקור שנבדק"}</bdi></summary>
           <ul>{articles.map(({ date, href, title }) => <li key={href}>

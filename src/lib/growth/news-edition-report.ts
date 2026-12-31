@@ -15,12 +15,17 @@ function editionsForDay(date: string, rows: (Publication & { evidence: unknown }
   // 48-hour news sitemap has stopped listing the article.
   const unlinked: { title: string; href: string; host: string | null }[] = [];
   const anchors: string[] = [];
+  const linkedHosts: string[] = [];
   const gaps = rows.flatMap(row => {
     const copies = publicationVariants(row);
     for (const { language } of copies) counts[language]++;
     const missing = LOCALES.filter(locale => !copies.some(c => c.language === locale));
     const activity = activityBySlug.get(row.slug);
-    if (!missing.length && activity) anchors.push(activity.anchor);
+    if (!missing.length && activity) {
+      anchors.push(activity.anchor);
+      const host = primaryHost(row.slug, row.evidence);
+      if (host) linkedHosts.push(host);
+    }
     if (!missing.length && !activity) {
       unlinked.push({
         title: row.title,
@@ -36,6 +41,7 @@ function editionsForDay(date: string, rows: (Publication & { evidence: unknown }
     complete: rows.length - gaps.length,
     linked: anchors.length,
     anchors,
+    linkedHosts,
     unlinked,
     gaps,
     missingCopies: gaps.reduce((total, row) => total + row.missing.length, 0),
@@ -79,9 +85,11 @@ export function weeklyActivitySkills(days: Pick<ReturnType<typeof editionsForDay
 
 // Only count fully translated originals still missing an activity. Never derive
 // a public label from arbitrary evidence URLs or count an unknown as a publisher.
-export function weeklyActivitySources(days: Pick<ReturnType<typeof editionsForDay>, "date" | "unlinked">[]) {
+export function weeklyActivitySources(days: Pick<ReturnType<typeof editionsForDay>, "date" | "unlinked" | "linkedHosts">[]) {
+  const linkedCounts = new Map<string, number>();
   const groups = new Map<string | null, { date: string; title: string; href: string }[]>();
   for (const day of days) {
+    for (const host of day.linkedHosts) linkedCounts.set(host, (linkedCounts.get(host) ?? 0) + 1);
     for (const { host, title, href } of day.unlinked) {
       const group = groups.get(host) ?? [];
       group.push({ date: day.date, title, href });
@@ -89,6 +97,8 @@ export function weeklyActivitySources(days: Pick<ReturnType<typeof editionsForDa
     }
   }
   return Array.from(groups, ([host, group]) => ({
+    // Unmatched articles need not share a publisher, so they have no denominator.
+    complete: host ? group.length + (linkedCounts.get(host) ?? 0) : null,
     host, stories: group.length,
     dates: new Set(group.map(item => item.date)).size,
     articles: group.sort((a, b) => a.date.localeCompare(b.date) || a.href.localeCompare(b.href)),
