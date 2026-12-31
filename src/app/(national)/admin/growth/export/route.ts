@@ -1,5 +1,5 @@
 import { dailyNewsTarget } from "@/lib/growth/news-day";
-import { newsEditionReport } from "@/lib/growth/news-edition-report";
+import { newsEditionReport, weeklyActivitySources } from "@/lib/growth/news-edition-report";
 import { editionInspections } from "@/lib/growth/news-inspections";
 import { navigationSection, publicNavigation, previewMetric, publicPreviewEvents } from "@/lib/growth/navigation";
 import { growthPeriod } from "@/lib/growth/period";
@@ -18,9 +18,9 @@ export async function GET(request: Request) {
   if(!auth.isSuperAdmin) return new Response("Forbidden",{status:403,headers:{"Cache-Control":"private, no-store"}});
   const q=new URL(request.url).searchParams;
   const kind = q.get("report");
-  if (kind === "news-editions" || kind === "news-week") {
+  if (kind === "news-editions" || kind === "news-week" || kind === "news-activity-gaps") {
     const headers = { "Cache-Control":"private, no-store", "X-Robots-Tag":"noindex" };
-    // Both reports roll over at Jerusalem midnight. Never silently shift an old link.
+    // News reports roll over at Jerusalem midnight. Never silently shift an old link.
     if (Array.from(q.keys()).some(key => key !== "report" && key !== "day") ||
         q.getAll("report").length !== 1 || q.getAll("day").length !== 1)
       return new Response("Invalid edition request", { status:400, headers });
@@ -28,6 +28,19 @@ export async function GET(request: Request) {
       const report = await newsEditionReport(new Date());
       if (q.get("day") !== report.date)
         return new Response("Refresh the daily news report", { status:409, headers });
+      if (kind === "news-activity-gaps") {
+        const days = report.previous.slice().reverse();
+        const start = days[0].date, end = days[days.length - 1].date;
+        // Same groups as the weekly panel. Unknown sources do not share a denominator.
+        return csv([
+          ["from_jerusalem","through_jerusalem","source_match","publisher_host","complete_stories",
+            "with_activity","without_activity","days_with_gaps","oldest_gap_jerusalem"],
+          ...weeklyActivitySources(days).map(({ host, complete, stories, dates, articles }) => [
+            start, end, host ? "matched" : "unmatched", host ?? "", complete ?? "",
+            complete === null ? "" : complete - stories, stories, dates, articles[0].date,
+          ]),
+        ], "news-activity-gaps-"+start+"-"+end);
+      }
       if (kind === "news-week") {
         const days = report.previous.slice().reverse();
         return csv([
