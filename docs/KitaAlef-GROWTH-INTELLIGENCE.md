@@ -1,5 +1,7 @@
 # KitaAlef Growth Intelligence — implementation and acceptance
 
+[December 31 · Preschool picture sequencing and activity deadlines by publisher, deployment pending](KitaAlef-SEED-STORY-2026-12-31.md) · [Checks](../content/completion/seed-story-dec31-pending.json)
+
 [December 31 · Degree shares and activity gaps by news source, deployment pending](KitaAlef-DEGREE-SHARE-2026-12-31.md) · [Checks](../content/completion/degree-share-dec31-pending.json)
 
 [December 31 · Stream averages in four languages and newsroom skill coverage](KitaAlef-STREAM-MEANS-2026-12-31.md) · [Live checks](../content/completion/stream-means-dec31-live.json)
