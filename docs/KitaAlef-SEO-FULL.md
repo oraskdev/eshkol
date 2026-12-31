@@ -1,5 +1,7 @@
 # KitaAlef · Production, content and SEO acceptance
 
+[December 31 · Live worksheet recount and pending grades 5–6 civics](KitaAlef-CIVICS-2026-12-31.md) · [Evidence](../content/completion/worksheet-civics-dec31-pending.json)
+
 [December 31 · Stream averages in four languages and newsroom skill coverage](KitaAlef-STREAM-MEANS-2026-12-31.md) · [Live checks](../content/completion/stream-means-dec31-live.json)
 
 [December 31 · Planetary years for grades 4–6 · Hebrew worksheet gaps](KitaAlef-PLANETARY-YEARS-2026-12-31.md) · [Live checks](../content/completion/worksheet-fc6b18ce-live.json)
