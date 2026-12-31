@@ -1,5 +1,7 @@
 # Worksheet UX and curriculum correction — integrated with latest preview implementation
 
+[January 1 · Arabic reading worksheets for grades 10–12 and live coverage](KitaAlef-ARABIC-READING-2027-01-01.md) · [Checks](../content/completion/worksheet-arabic-jan01-pending.json)
+
 [December 31 · Grades 7–9 Hebrew calendar worksheets and live coverage](KitaAlef-CALENDAR-WINDOWS-2026-12-31.md) · [Checks](../content/completion/worksheet-calendar-dec31-pending.json)
 
 [December 31 at 13:19 UTC · Worksheet coverage and pending grades 5–6 civics](KitaAlef-CIVICS-2026-12-31.md) · [Evidence](../content/completion/worksheet-civics-dec31-pending.json)

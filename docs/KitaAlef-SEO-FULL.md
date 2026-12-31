@@ -1,5 +1,7 @@
 # KitaAlef · Production, content and SEO acceptance
 
+[January 1 · Arabic reading worksheets for grades 10–12 and live coverage](KitaAlef-ARABIC-READING-2027-01-01.md) · [Checks](../content/completion/worksheet-arabic-jan01-pending.json)
+
 [December 31 · Grades 4–6 English reading and January leads, deployment pending](KitaAlef-ENGLISH-READING-2026-12-31.md) · [Evidence](../content/completion/english-reading-dec31-pending.json)
 
 [December 31 · English lesson gaps and eight self-checks, deployment pending](KitaAlef-ENGLISH-SELF-CHECKS-2026-12-31.md) · [Evidence](../content/completion/english-self-checks-dec31-pending.json)
