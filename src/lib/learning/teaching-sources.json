@@ -1,5 +1,51 @@
 [
   {
+    "lesson": "ar-kg-syllable-clapping",
+    "sheets": [
+      "arabic-rhythm-path",
+      "arabic-syllable-puppets",
+      "arabic-beat-conductor"
+    ],
+    "issuer": "Australian Curriculum, Assessment and Reporting Authority",
+    "title": "Australian Curriculum Version 9.0 — Foundation Arabic",
+    "scope": "תוכנית היסוד בערבית של רשות החינוך האוסטרלית מציעה לחקות הגייה ולמחוא כפיים עם מילים. במשחקים שלנו מצמידים לכל הברה צעד או תנועה. המבוגר הוגה את המילים בערבית ספרותית בלי תנועת סיום.",
+    "printLabel": "ACARA · Foundation Arabic · AC9LAF01",
+    "url": "https://www.australiancurriculum.edu.au/content/dam/en/curriculum/ac-version-9/downloads/curriculum-workbook.xlsx",
+    "checkedAt": "2027-01-01",
+    "sourceSha256": "db446882d2c00cf7c085a03e250e2442fda6c44011fc114680c46c1dc7a822c3",
+    "worksheetsOnly": true
+  },
+  {
+    "lesson": "ar-kg-rhyming-words",
+    "sheets": [
+      "arabic-rhyme-doorbell",
+      "arabic-rhyme-market",
+      "arabic-rhyme-bridge"
+    ],
+    "issuer": "Australian Curriculum, Assessment and Reporting Authority",
+    "title": "Australian Curriculum Version 9.0 — Foundation Arabic",
+    "scope": "בתוכנית היסוד בערבית של רשות החינוך האוסטרלית הילדים משתתפים בפעילויות של חריזה וקצב. במשחקים שלנו משווים את התנועה האחרונה ואת הצלילים שאחריה במילים שנאמרות בלי תנועת סיום.",
+    "printLabel": "ACARA · Foundation Arabic · AC9LAF01",
+    "url": "https://www.australiancurriculum.edu.au/content/dam/en/curriculum/ac-version-9/downloads/curriculum-workbook.xlsx",
+    "checkedAt": "2027-01-01",
+    "sourceSha256": "db446882d2c00cf7c085a03e250e2442fda6c44011fc114680c46c1dc7a822c3",
+    "worksheetsOnly": true
+  },
+  {
+    "lesson": "elapsed-minutes-within-hour",
+    "sheets": [
+      "grade-three-sound-studio"
+    ],
+    "issuer": "Australian Curriculum, Assessment and Reporting Authority",
+    "title": "Australian Curriculum Version 9.0 — Year 3 Mathematics",
+    "scope": "בתוכנית לכיתה ג׳ משווים משכי זמן וקוראים שעות ודקות ברמת דיוק של דקה. סיפור האולפן וחישובי משך ההקלטה הם תרגול מקורי של צוות כיתה אלף.",
+    "printLabel": "ACARA · Year 3 · AC9M3M03 / AC9M3M04",
+    "url": "https://www.australiancurriculum.edu.au/content/dam/en/curriculum/ac-version-9/downloads/curriculum-workbook.xlsx",
+    "checkedAt": "2027-01-01",
+    "sourceSha256": "db446882d2c00cf7c085a03e250e2442fda6c44011fc114680c46c1dc7a822c3",
+    "worksheetsOnly": true
+  },
+  {
     "lesson": "path-endpoints",
     "sheets": [
       "string-ends-touch-q4",
@@ -4393,33 +4439,26 @@
   },
   {
     "lesson": "ar-kg-syllable-clapping",
-    "sheets": [
-      "arabic-rhythm-path",
-      "arabic-syllable-puppets",
-      "arabic-beat-conductor"
-    ],
-    "issuer": "Australian Curriculum, Assessment and Reporting Authority",
-    "title": "Australian Curriculum Version 9.0 — Foundation Arabic",
-    "scope": "يربط المنهج الأسترالي للعربية في السنة التأسيسية بين تقليد النطق والتصفيق مع الكلمات. تقسيم الكلمات المنطوقة في الوقف إلى مقاطع وربط كل مقطع بخطوة أو إشارة نشاط من إعداد كيتاألف.",
-    "printLabel": "ACARA · Foundation Arabic · AC9LAF01",
-    "url": "https://www.australiancurriculum.edu.au/content/dam/en/curriculum/ac-version-9/downloads/curriculum-workbook.xlsx",
-    "checkedAt": "2027-01-01",
-    "sourceSha256": "db446882d2c00cf7c085a03e250e2442fda6c44011fc114680c46c1dc7a822c3"
+    "sheets": [],
+    "issuer": "ويكيبيديا",
+    "title": "مقطع لفظي",
+    "scope": "يعرّف المقال المقطع بأنه وحدة من الوحدات التي ينقسم إليها صوت الكلام، ويقسّم الكلمات إلى أحادية المقطع مثل «أن» وثنائية المقطع مثل «فم» وثلاثية المقطع مثل «كتب»، ويعرض أنواع المقاطع في العربية الفصحى. نشاط التصفيق وكلمات التمرين كُتبت للتدريب.",
+    "printLabel": "ويكيبيديا، مقطع لفظي",
+    "url": "https://ar.wikipedia.org/wiki/%D9%85%D9%82%D8%B7%D8%B9_%D9%84%D9%81%D8%B8%D9%8A",
+    "checkedAt": "2026-12-05",
+    "sourceSha256": "7abf886cfc1b7703d37bcf7ad12c5aea88591a443606ee9dd954fac33467f2cd"
   },
   {
     "lesson": "ar-kg-rhyming-words",
     "sheets": [
-      "kindergarten-rhyme-luggage-arabic",
-      "arabic-rhyme-doorbell",
-      "arabic-rhyme-market",
-      "arabic-rhyme-bridge"
+      "kindergarten-rhyme-luggage-arabic"
     ],
     "issuer": "Australian Curriculum, Assessment and Reporting Authority",
     "title": "Australian Curriculum Version 9.0 — Foundation Arabic",
-    "scope": "يدعو منهج العربية للسنة التأسيسية إلى مشاركة الأطفال في الأغاني والقوافي بالتصفيق والإيقاع. يستمع الأطفال إلى أواخر الكلمات في الوقف ويختارون القافية حتى عندما يختلف المعنى. الألعاب والأمثلة من إعداد كيتاألف.",
+    "scope": "يدعو منهج العربية للسنة التأسيسية إلى مشاركة الأطفال في الأغاني والقوافي بالتصفيق والإيقاع. في لعبة الحقيبتين يستمع الأطفال إلى أواخر كلمات تُنطق بالوقف، ويجمعون الكلمات المتقافية. الأمثلة والمهام من إعداد كيتاألف.",
     "printLabel": "ACARA · Foundation Arabic · AC9LAF01",
     "url": "https://www.australiancurriculum.edu.au/content/dam/en/curriculum/ac-version-9/downloads/curriculum-workbook.xlsx",
-    "checkedAt": "2027-01-01",
+    "checkedAt": "2026-12-10",
     "sourceSha256": "db446882d2c00cf7c085a03e250e2442fda6c44011fc114680c46c1dc7a822c3"
   },
   {
@@ -11260,16 +11299,14 @@
   },
   {
     "lesson": "elapsed-minutes-within-hour",
-    "sheets": [
-      "grade-three-sound-studio"
-    ],
-    "issuer": "Australian Curriculum, Assessment and Reporting Authority",
-    "title": "Australian Curriculum Version 9.0 — Year 3 Mathematics",
-    "scope": "בתוכנית לכיתה ג׳ משווים משכי זמן וקוראים שעות ודקות ברמת דיוק של דקה. סיפור האולפן וחישובי משך ההקלטה הם תרגול מקורי של כיתה א׳.",
-    "printLabel": "ACARA · Year 3 · AC9M3M03 / AC9M3M04",
-    "url": "https://www.australiancurriculum.edu.au/content/dam/en/curriculum/ac-version-9/downloads/curriculum-workbook.xlsx",
-    "checkedAt": "2027-01-01",
-    "sourceSha256": "db446882d2c00cf7c085a03e250e2442fda6c44011fc114680c46c1dc7a822c3"
+    "sheets": [],
+    "issuer": "ויקיפדיה",
+    "title": "דקה",
+    "scope": "הערך מגדיר דקה כ־60 שניות ומסביר שחלוקת השעה ל־60 דקות נובעת ככל הנראה מהשפעת הבבלים. הספירה בקפיצות של 5 דקות, הפעילות עם שעון הקרטון והשאלה נכתבו לתרגול.",
+    "printLabel": "ויקיפדיה (עברית), דקה",
+    "url": "https://he.wikipedia.org/wiki/%D7%93%D7%A7%D7%94",
+    "checkedAt": "2026-12-06",
+    "sourceSha256": "6a66fa4e4849b64525e1307128eb805bffba1a03a5482f9e8423309065301778"
   },
   {
     "lesson": "word-problem-unknown-start-bar",

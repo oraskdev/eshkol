@@ -84,3 +84,33 @@ it("checks the recording schedule by walking minutes forward", () => {
   expect(rows[3].answer).toContain(clock(last));
   expect(31 - last).toBe(1);
 });
+
+it("leaves the original lesson and sibling references intact", () => {
+  for (const [topic, sibling] of [
+    ["ar-kg-syllable-clapping", "syllable-animals-wa2"],
+    ["ar-kg-rhyming-words", "rhyme-picture-pairs-wa2"],
+    ["elapsed-minutes-within-hour", "minutes-passed-clock-n6"],
+  ]) {
+    const source = findTeachingSource(topic);
+    expect(source).toBeDefined();
+    expect(source?.worksheetsOnly).toBeFalsy();
+    expect(findTeachingSource(sibling, topic)).toBe(source);
+  }
+});
+
+it("uses the final vowel and coda for the nursery rhyme groups", () => {
+  const words = oral.slice(3).flatMap(id => answers[id].map(r => r.prompt)).join(" ");
+  for (const [ending, group] of [
+    ["ِير", ["سَمِير", "أَمِير", "عَصِير"]],
+    ["ُوز", ["كُوز", "مُوز"]],
+    ["ِين", ["تِين", "طِين", "سِكِّين"]],
+    ["ُون", ["زَيْتُون", "لَيْمُون"]],
+    ["َد", ["وَلَد", "بَلَد", "أَسَد"]],
+    ["ِيد", ["جَدِيد", "بَعِيد", "سَعِيد"]],
+  ] as const) {
+    for (const word of group) {
+      expect(words).toContain(word);
+      expect(word.normalize("NFD").replaceAll("ّ", "").endsWith(ending)).toBe(true);
+    }
+  }
+});
